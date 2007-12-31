@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "640"
 title: "Bildungsgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/7632/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/7634/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2094"
 format: "pdf"
 ---
@@ -12,28 +12,34 @@ format: "pdf"
 640
 
 1
+Erlasstitel
 
 Bildungsgesetz
 
+SGS-Nr.
+
 640
 
-2
+GS-Nr.
 
-Verhalten gegenüber den Menschen und der Umwelt befähigen.
-Schülerinnen, Schüler und Auszubildende tragen ihrem Alter entsprechend zum
-Erfolg ihrer Ausbildung bei. Sie respektieren die Regeln der Schule.
-4
-Die Erziehungsberechtigten tragen die Verantwortung für die Erziehung ihrer
-Kinder. Sie fördern deren Leistungsbereitschaft und unterstützen die Arbeit der
-Schulen sowie der Lehrerinnen und Lehrer und anderen Ausbildenden.
-5
-Die Behörden fördern die interkommunale und interkantonale Zusammenarbeit
-im Bildungswesen und tragen zu einer kontinuierlichen Weiterentwicklung der in
-ihrer Obhut stehenden Schulen bei.
-6
-Die Schulen und ihre Behörden sowie die Dienststellen der Bildungs-, Kulturund Sportdirektion beachten bei ihrer Tätigkeit die Grundsätze der geschlechterdifferenzierten Pädagogik.
-3
+34.0637
 
+Erlass-Datum
+
+6. Juni 2002
+
+In Kraft seit
+
+1. August 2003
+
+Inkrafttreten der
+letzten Änderung
+
+1. Januar 2008 (rückwirkend)
+
+Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
+
+Bildungsgesetz
 Vom 6. Juni 2002 1
 
 GS 34.0637
@@ -47,6 +53,7 @@ Allgem eines
 
 §1
 Geltungsbereich
+1
 Dieses Gesetz regelt das Bildungswesen in den öffentlichen Schulen des
 Kantons und der Einwohnergemeinden.
 2
@@ -56,9 +63,6 @@ b. öffentliche Schulen und Bildungsinstitutionen mit eigener Rechtspersönlichk
 c. nichtstaatliche Ausbildungen und Schulen;
 d. Ausbildungsverhältnisse, die nicht dem Bundesgesetz über die Berufsbildung
 unterstellt sind, soweit der Regierungsrat sie diesem Gesetz unterstellt.
-
-1
-
 §2
 Ziel
 1
@@ -70,7 +74,52 @@ verpflichtet.
 Die angebotenen Bildungswege sind gleichwertig.
 Die Schulen, Lehrbetriebe und anderen Bildungsstätten vermitteln ihren Schülerinnen, Schülern oder Auszubildenden das für ihr Leben nötige Wissen und
 stärken ihr Selbstvertrauen. Sie achten dabei ihre geschlechtliche und kulturelle
+1
+
+In der Volksabstimmung vom22. September 2002 angenommen.
+
+81 - 1.9.2008
+
+2
+
+640
+
+640
+
+3
+
 Identität und geben ihnen Werte weiter, die sie zu einem verantwortungsvollen
+Verhalten gegenüber den Menschen und der Umwelt befähigen.
+3
+Schülerinnen, Schüler und Auszubildende tragen ihrem Alter entsprechend zum
+Erfolg ihrer Ausbildung bei. Sie respektieren die Regeln der Schule.
+4
+Die Erziehungsberechtigten tragen die Verantwortung für die Erziehung ihrer
+Kinder. Sie fördern deren Leistungsbereitschaft und unterstützen die Arbeit der
+Schulen sowie der Lehrerinnen und Lehrer und anderen Ausbildenden.
+5
+Die Behörden fördern die interkommunale und interkantonale Zusammenarbeit
+im Bildungswesen und tragen zu einer kontinuierlichen Weiterentwicklung der in
+ihrer Obhut stehenden Schulen bei.
+6
+Die Schulen und ihre Behörden sowie die Dienststellen der Bildungs-, Kulturund Sportdirektion beachten bei ihrer Tätigkeit die Grundsätze der geschlechterdifferenzierten Pädagogik.
+
+§5
+Massnahmen zur Integration
+1
+Die Integration der ausländischen sowie fremdsprachigen Schülerinnen und
+Schüler in die öffentlichen Schulen wird durch gezielte Massnahmen gefördert.
+2
+Die öffentlichen Schulen ermöglichen ihren fremdsprachigen Schülerinnen und
+Schülern den Besuch von Kursen zur Vermittlung der heimatlichen Sprache und
+Kultur. Sie stellen den nötigen Schulraum unentgeltlich zur Verfügung. Der
+Kursbesuch hat in der Regel ausserhalb der regulären Unterrichtszeit der Schülerinnen und Schüler zu erfolgen. Über Ausnahmen entscheidet die Schulleitung.
+3
+Kurse zur Vermittlung der heimatlichen Sprache und Kultur, welche in den
+Räumen der öffentlichen Schulen durchgeführt werden, bedürfen der Bewilligung
+der Bildungs-, Kultur- und Sportdirektion.
+4
+Das Nähere regelt die Verordnung.
 
 §3
 Begriffe
@@ -87,12 +136,18 @@ b. die berufliche Grundbildung, die Diplommittelschule und das Gymnasium
 bilden die Sekundarstufe II;
 c. die Universität, die Hochschule, die Fachhochschule und die Höhere Fachschule bilden zusammen die Tertiärstufe;
 d. die Erwachsenenbildung wird als Quartärstufe bezeichnet.
+
+1
+
 4
+
+2
 
 Lehrbetriebe sind Betriebe, in denen Jugendliche parallel zur Ausbildung an der
 Berufsschule eine Berufslehre absolvieren.
 §4
 Bildungsanspruch
+1
 Jedes Kind hat bis zum Abschluss der Sekundarstufe II Anspruch auf eine
 seinen Fähigkeiten entsprechende Bildung.
 2
@@ -103,39 +158,6 @@ ihnen gemässe Sonderschulung oder Ausbildung.
 4
 Die Schülerinnen und Schüler der öffentlichen Schulen haben Anspruch auf
 Gesundheitsförderung und Suchtprävention.
-1
-
-§5
-1
-
-In der Volksabstimmung vom22. September 2002 angenommen.
-
-79 - 1.9.2007
-
-Massnahmen zur Integration
-
-640
-
-4
-
-Die Integration der ausländischen sowie fremdsprachigen Schülerinnen und
-Schüler in die öffentlichen Schulen wird durch gezielte Massnahmen gefördert.
-2
-Die öffentlichen Schulen ermöglichen ihren fremdsprachigen Schülerinnen und
-Schülern den Besuch von Kursen zur Vermittlung der heimatlichen Sprache und
-Kultur. Sie stellen den nötigen Schulraum unentgeltlich zur Verfügung. Der
-Kursbesuch hat in der Regel ausserhalb der regulären Unterrichtszeit der Schülerinnen und Schüler zu erfolgen. Über Ausnahmen entscheidet die Schulleitung.
-3
-Kurse zur Vermittlung der heimatlichen Sprache und Kultur, welche in den
-Räumen der öffentlichen Schulen durchgeführt werden, bedürfen der Bewilligung
-der Bildungs-, Kultur- und Sportdirektion.
-4
-Das Nähere regelt die Verordnung.
-
-1
-
-3
-1
 
 §6
 Bildungsangebot
@@ -151,11 +173,6 @@ h. die Sonderschulung;
 i. die Musikschule;
 j. die Tertiärstufe;
 k. die Erwachsenenbildung.
-
-1
-
-2
-
 Das Bildungsangebot wird ergänzt durch die Schuldienste.
 
 §7
@@ -164,12 +181,38 @@ Schulpflicht
 Die Schulpflicht beginnt mit einem obligatorischen Kindergartenjahr.
 2
 Sie dauert 10 Jahre.
+§8
+Ausserkantonaler Schulbesuch
+Der Besuch ausserkantonaler staatlicher oder staatlich anerkannter Schulen
+steht grundsätzlich frei.
+2
+Ist eine finanzielle Leistung der Trägerschaft, ausgenommen Leistungen gemäss § 100 Absatz 2, damit verbunden, muss der ausserkantonale Schulbesuch
+durch die Bildungs-, Kultur- und Sportdirektion bewilligt werden.
 
+1
+
+81 - 1.9.2008
+
+640
+
+5
+
+§9
+Unentgeltlichkeit
 Für die im Kanton wohnenden Schülerinnen und Schüler sind an den öffentlichen Schulen des Kantons und der Einwohnergemeinden unentgeltlich:
 a. der Unterricht und die Spezielle Förderung an der Volksschule und der
 Sekundarstufe II;
 b. die Sonderschulung;
 c. die Lehrmittel, Schulmaterialien und Unterrichtshilfen an der Volksschule.
+
+d.
+e.
+f.
+
+4
+
+1
+
 2
 
 Für die im Kanton wohnenden Schülerinnen und Schüler bzw. Erwachsenen
@@ -181,7 +224,6 @@ d. die Beratung von Schülerinnen und Schülern mit einer Behinderung und
 ihren Erziehungsberechtigten.
 § 10
 Kostenbeiträge
-1
 Für folgende Bildungs-, Beratungs- und Betreuungsangebote und Unterrichtsmittel können die Einwohnergemeinden und der Kanton Kostenbeiträge erheben:
 a. die Veranstaltungen der Schulen ausserhalb des Unterrichts;
 b. den Unterricht und die Miete von Instrumenten an der Musikschule;
@@ -189,64 +231,18 @@ c. die Betreuung und Verpflegung ausserhalb des Unterrichts;
 d. die Lehrmittel ab der Sekundarstufe II;
 e. die Ausbildungen und Kursangebote in der Erwachsenenbildung.
 
-2
-
-Die Kostenbeiträge für den Unterricht an den Musikschulen dürfen einen Drittel
-der effektiven Kosten nicht überschreiten und sind so auszugestalten, dass der
-Musikunterricht für alle Schülerinnen und Schüler zugänglich ist.
-3
-Die Verordnung legt die in der Zuständigkeit des Kantons stehenden Kostenbeiträge fest.
-§ 11
-Klassengrössen
-Die öffentlichen Schulen des Kantons und der Einwohnergemeinden haben bei
-der Klassenbildung folgende Richt- und Höchstzahlen pro Klasse einzuhalten:
-Richtzahl
-Höchstzahl
-a. Kindergarten
-21
-24
-b. Primarschule
-22
-26
-c. Sekundarschule
-– Anforderungsniveau A
-20
-– Anforderungsniveau E und P
-22
-26
-d. Kleinklassen/Einführungsklassen
-10
-13
-
 1
 
-§8
-Ausserkantonaler Schulbesuch
-1
-Der Besuch ausserkantonaler staatlicher oder staatlich anerkannter Schulen
-steht grundsätzlich frei.
-2
-Ist eine finanzielle Leistung der Trägerschaft, ausgenommen Leistungen gemäss § 100 Absatz 2, damit verbunden, muss der ausserkantonale Schulbesuch
-durch die Bildungs-, Kultur- und Sportdirektion bewilligt werden.
-§9
-
-Unentgeltlichkeit
-
-79 - 1.9.2007
-
 640
-
-640
-
-5
-e.
-f.
-
+Kleinklassen/Einführungsklassen
 Berufsfachschule
 Gymnasium u. Diplommittelschule
 
+10
 22
 24
+
+13
 
 2
 
@@ -275,6 +271,33 @@ in einem Gemeindereglement von den umfassenden Blockzeiten abweichende
 Unterrichtszeiten festlegen.
 4
 Das Nähere regelt die Verordnung.
+1
+
+2
+
+Die Kostenbeiträge für den Unterricht an den Musikschulen dürfen einen Drittel
+der effektiven Kosten nicht überschreiten und sind so auszugestalten, dass der
+Musikunterricht für alle Schülerinnen und Schüler zugänglich ist.
+3
+Die Verordnung legt die in der Zuständigkeit des Kantons stehenden Kostenbeiträge fest.
+§ 11
+Klassengrössen
+Die öffentlichen Schulen des Kantons und der Einwohnergemeinden haben bei
+der Klassenbildung folgende Richt- und Höchstzahlen pro Klasse einzuhalten:
+Richtzahl
+Höchstzahl
+a. Kindergarten
+21
+24
+b. Primarschule
+22
+26
+c. Sekundarschule
+– Anforderungsniveau A
+20
+– Anforderungsniveau E und P
+22
+26
 
 1
 
@@ -293,21 +316,27 @@ Kanton
 Der Kanton ist Träger:
 a. der Sekundarschule und ihrer Speziellen Förderung (einschliesslich Werkjahr);
 b. der Berufsfachschule und ihrer Speziellen Förderung;
-c. der Diplommittelschule und ihrer Speziellen Förderung;
+81 - 1.9.2008
 
 6
 
 640
 
+7
+
+c.
 d.
 e.
 f.
 
+der Diplommittelschule und ihrer Speziellen Förderung;
 des Gymnasiums und seiner Speziellen Förderung;
 der Sonderschulung;
 der Erwachsenenbildung, sofern der Kanton Aufgaben des Bundes ausführt
 oder selber Ausbildungen anbietet;
 der Schuldienste.
+
+C.
 
 g.
 
@@ -327,7 +356,6 @@ h. sie stellen ihren Schülerinnen und Schülern Bibliotheken oder Mediotheken
 zur Verfügung.
 § 16
 Zusammenlegung und Übertragung von Aufgaben
-1
 Die Einwohnergemeinden können ihre Schulen mit anderen Einwohnergemeinden führen. Sie können Teile ihres Unterrichtsangebots an der Musikschule
 Privatschulen übertragen, sofern diese die an die öffentliche Musikschule gestellten Anforderungen erfüllen.
 2
@@ -337,46 +365,14 @@ seines Bildungsangebots Privatschulen übertragen, sofern diese die an die
 3
 Für die Übertragung der vom Kanton getragenen Bildungsangebote ist die
 Bildungs-, Kultur- und Sportdirektion zuständig.
-§ 17
-Öffentliche Schulen mit eigener Rechtspersönlichkeit
-Das Bildungsangebot von öffentlichen Schulen und Bildungsinstitutionen mit
-eigener Rechtspersönlichkeit umfasst die Universität und die Fachhochschule.
-
-C.
-79 - 1.9.2007
-
-Nichtstaatliche Ausbildungen und Schulen
 
 640
-
-7
+Nichtstaatliche Ausbildungen und Schulen
 
 § 18
 Berufliche Grundbildung in Lehrbetrieben
 Der praktische Teil der beruflichen Grundbildung in den Lehrbetrieben richtet sich
 nach den bundesrechtlichen und kantonalen Bestimmungen sowie dem Lehrvertrag.
-
-640
-
-8
-
-des freiwilligen Kindergartenjahres für einen regelmässigen Schulbesuch ihrer
-Kinder besorgt zu sein.
-4
-Der Kindergarten umfasst zwei Jahresstufen.
-§ 23
-Schulort
-Der Kindergarten wird in der Regel in der Wohngemeinde besucht.
-2
-Wird ein Kind tagsüber regelmässig in einer anderen Gemeinde des Kantons
-betreut, hat es Anspruch auf den Kindergartenbesuch in dieser Gemeinde, sofern
-seine Aufnahme nicht die Bildung einer zusätzlichen Klasse bedingt.
-3
-Die Verordnung legt den Beitrag fest, den die Wohngemeinde an die Gemeinde,
-in der das Kind tagsüber regelmässig betreut wird, zu bezahlen hat.
-
-1
-
 § 19
 Privatschulen, private Schulung
 1
@@ -391,7 +387,6 @@ Die Privatschulen und die private Schulung zu Hause unterstehen während der
 obligatorischen Schulzeit der Aufsicht der Bildungs-, Kultur- und Sportdirektion.
 § 20
 Christlicher Religionsunterricht
-1
 Der christliche Religionsunterricht wird durch die Landeskirchen und die anderen kantonal anerkannten Religionsgemeinschaften organisiert.
 2
 Die Schulen ermöglichen den Schülerinnen und Schülern die Teilnahme.
@@ -401,6 +396,15 @@ Verfügung.
 4
 Die Religionslehrerinnen und Religionslehrer nehmen an den Sitzungen des
 Lehrerinnen- und Lehrerkonvents ihrer Schule mit beratender Stimme teil.
+
+1
+
+1
+
+§ 17
+Öffentliche Schulen mit eigener Rechtspersönlichkeit
+Das Bildungsangebot von öffentlichen Schulen und Bildungsinstitutionen mit
+eigener Rechtspersönlichkeit umfasst die Universität und die Fachhochschule.
 
 Zweiter Teil: Schularten, Ausbildungen und Schuldienste
 A.
@@ -420,62 +424,40 @@ Stichtag legt die Verordnung fest.
 2
 Der Besuch des Kindergartens im Schuljahr vor dem Eintritt in die Primarschule
 ist obligatorisch.
-3
-Mit der Anmeldung verpflichten sich die Erziehungsberechtigten, auch während
-79 - 1.9.2007
-
-B.
-
-Primarschule
-
-§ 24
-Ziel
-Die Primarschule vermittelt den Schülerinnen und Schülern eine schulische
-Grundausbildung und bereitet sie auf den Besuch der Sekundarschule vor. Sie
-fördert die Persönlichkeitsentwicklung und die Selbstständigkeit ihrer Schülerinnen und Schüler.
-§ 25
-Eintritt und Dauer
-Kinder, die vor dem Stichtag das 6. Altersjahr zurückgelegt haben, treten in der
-Regel auf Beginn des nächsten Schuljahres in die Primarschule ein. Den Stichtag
-legt die Verordnung fest.
-2
-Bei überdurchschnittlich begabten und entwickelten Kindern entscheidet die
-Schulleitung auf Gesuch der Erziehungsberechtigten und auf Empfehlung der
-Lehrerin oder des Lehrers des Kindergartens, oder aufgrund der Abklärung durch
-die Fachstelle des Kantons, ob der Eintritt in die Primarschule um ein Jahr
-vorverlegt wird.
-3
-Bei Kindern, deren Schulreife fraglich ist, entscheidet die Schulleitung auf
-Gesuch der Erziehungsberechtigten oder aufgrund der Abklärung durch die
-Fachstelle des Kantons, ob der Eintritt in die Primarschule um ein Jahr hinausgeschoben wird oder ob eine Aufnahme in die Einführungsklasse erfolgt.
-4
-Die Primarschule umfasst fünf Jahresstufen.
-
-1
-
-§ 26
-Schulort
-Die Primarschule wird in der Regel in der Wohngemeinde besucht.
-2
-Wird ein Kind tagsüber regelmässig in einer anderen Gemeinde des Kantons
-betreut, hat es Anspruch auf den Primarschulbesuch in dieser Gemeinde, sofern
-seine Aufnahme nicht die Bildung einer zusätzlichen Klasse bedingt.
-
-1
+81 - 1.9.2008
 
 640
 
-10
+9
+
+Mit der Anmeldung verpflichten sich die Erziehungsberechtigten, auch während
+des freiwilligen Kindergartenjahres für einen regelmässigen Schulbesuch ihrer
+Kinder besorgt zu sein.
+4
+Der Kindergarten umfasst zwei Jahresstufen.
+
+3
+
+8
+3
 
 Die Verordnung legt den Beitrag fest, den die Wohngemeinde an die Gemeinde,
 in der das Kind tagsüber regelmässig betreut wird, zu bezahlen hat.
 
-D.
-
-9
-3
-
 C.
+§ 23
+Schulort
+1
+Der Kindergarten wird in der Regel in der Wohngemeinde besucht.
+2
+Wird ein Kind tagsüber regelmässig in einer anderen Gemeinde des Kantons
+betreut, hat es Anspruch auf den Kindergartenbesuch in dieser Gemeinde, sofern
+seine Aufnahme nicht die Bildung einer zusätzlichen Klasse bedingt.
+3
+Die Verordnung legt den Beitrag fest, den die Wohngemeinde an die Gemeinde,
+in der das Kind tagsüber regelmässig betreut wird, zu bezahlen hat.
+
+640
 
 Sekundarschule
 
@@ -495,6 +477,43 @@ c. das Anforderungsniveau P, welches den Eintritt in das Gymnasium ermöglicht.
 
 1
 
+B.
+
+Primarschule
+
+§ 24
+Ziel
+Die Primarschule vermittelt den Schülerinnen und Schülern eine schulische
+Grundausbildung und bereitet sie auf den Besuch der Sekundarschule vor. Sie
+fördert die Persönlichkeitsentwicklung und die Selbstständigkeit ihrer Schülerinnen und Schüler.
+§ 25
+Eintritt und Dauer
+1
+Kinder, die vor dem Stichtag das 6. Altersjahr zurückgelegt haben, treten in der
+Regel auf Beginn des nächsten Schuljahres in die Primarschule ein. Den Stichtag
+legt die Verordnung fest.
+2
+Bei überdurchschnittlich begabten und entwickelten Kindern entscheidet die
+Schulleitung auf Gesuch der Erziehungsberechtigten und auf Empfehlung der
+Lehrerin oder des Lehrers des Kindergartens, oder aufgrund der Abklärung durch
+die Fachstelle des Kantons, ob der Eintritt in die Primarschule um ein Jahr
+vorverlegt wird.
+3
+Bei Kindern, deren Schulreife fraglich ist, entscheidet die Schulleitung auf
+Gesuch der Erziehungsberechtigten oder aufgrund der Abklärung durch die
+Fachstelle des Kantons, ob der Eintritt in die Primarschule um ein Jahr hinausgeschoben wird oder ob eine Aufnahme in die Einführungsklasse erfolgt.
+4
+Die Primarschule umfasst fünf Jahresstufen.
+§ 26
+Schulort
+Die Primarschule wird in der Regel in der Wohngemeinde besucht.
+2
+Wird ein Kind tagsüber regelmässig in einer anderen Gemeinde des Kantons
+betreut, hat es Anspruch auf den Primarschulbesuch in dieser Gemeinde, sofern
+seine Aufnahme nicht die Bildung einer zusätzlichen Klasse bedingt.
+
+1
+
 2
 
 Die Schülerinnen und Schüler erhalten am Ende der Sekundarschule eine
@@ -505,12 +524,14 @@ Die Sekundarschule umfasst 4 Jahresstufen.
 
 § 29
 Schulkreise
-1
 Der Landrat legt die Schulkreise und innerhalb dieser die Schulorte und die
 Nebenschulorte der Sekundarschule fest.
 2
 An Nebenschulorten müssen mindestens zwei Anforderungsniveaus der gleichen Jahresstufe geführt und den Schülerinnen und Schülern die vollständige
 Palette der Frei- und Wahlfächer des Schulortes angeboten werden.
+
+1
+
 § 30
 Schulort
 Die Sekundarschule wird in der Regel im Schulkreis der Wohngemeinde besucht.
@@ -521,9 +542,13 @@ Schülerinnen und Schüler einem benachbarten Schulkreis zuweisen.
 
 1
 
-79 - 1.9.2007
+81 - 1.9.2008
 
 640
+
+10
+D.
+
 Berufliche Grundbildung
 
 § 31
@@ -532,6 +557,31 @@ Die Berufsfachschulen und die Lehrbetriebe führen die Auszubildenden zu einem
 Abschluss einer beruflichen Grundbildung sowie zur Fachhochschulreife. Sie
 vermitteln die zur Ausübung eines Berufes nötigen Kenntnisse und Fertigkeiten,
 fördern die Bereitschaft zur Fort- und Weiterbildung und stärken die Teamfähigkeit und Sozialkompetenz der Auszubildenden.
+
+640
+
+11
+II.
+
+Ausbildung in Lehrbetrieben
+
+§ 34
+Aufgabe
+Die Lehrbetriebe vermitteln den Auszubildenden die für die Ausübung eines
+Berufes notwendigen praktischen Fertigkeiten und Kenntnisse und unterstützen
+sie im Erreichen ihrer schulischen Ziele.
+§ 35
+Betriebliche Voraussetzungen
+Betriebe, die eine berufliche Grundbildung anbieten, erhalten vom Kanton die
+dafür notwendige Ausbildungsbewilligung, wenn die bundesrechtlichen Voraussetzungen erfüllt sind.
+2
+Mehrere Betriebe können sich zu einem Ausbildungsverbund zusammenschliessen.
+3
+Der Bildungsrat kann den Besuch von Fort- und Weiterbildungskursen für
+Ausbildungsverantwortliche in Lehrbetrieben obligatorisch erklären.
+4
+Das Nähere regelt die Verordnung.
+1
 
 I.
 
@@ -553,60 +603,7 @@ e. Brückenangebote, die den Übertritt von der Sekundarschule in die berufliche
 Grundbildung erleichtern;
 f. Fort- und Weiterbildungsangebote innerhalb der beruflichen Erwachsenenbildung;
 g. Massnahmen des Bundes oder des Kantons zur Förderung der Berufsbildung.
-§ 33
-Schulort
-Der Landrat legt die Schulorte der vom Kanton geführten Berufsfachschulen
-fest.
-2
-Die Auszubildenden mit einem Lehrvertrag besuchen die ihnen zugewiesene
-Berufsfachschule innerhalb oder ausserhalb des Kantons.
-3
-Das Nähere regelt die Verordnung.
 
-1
-
-II.
-
-Ausbildung in Lehrbetrieben
-
-640
-
-11
-
-§ 34
-Aufgabe
-Die Lehrbetriebe vermitteln den Auszubildenden die für die Ausübung eines
-Berufes notwendigen praktischen Fertigkeiten und Kenntnisse und unterstützen
-sie im Erreichen ihrer schulischen Ziele.
-§ 35
-Betriebliche Voraussetzungen
-Betriebe, die eine berufliche Grundbildung anbieten, erhalten vom Kanton die
-dafür notwendige Ausbildungsbewilligung, wenn die bundesrechtlichen Voraussetzungen erfüllt sind.
-2
-Mehrere Betriebe können sich zu einem Ausbildungsverbund zusammenschliessen.
-3
-Der Bildungsrat kann den Besuch von Fort- und Weiterbildungskursen für
-Ausbildungsverantwortliche in Lehrbetrieben obligatorisch erklären.
-4
-Das Nähere regelt die Verordnung.
-1
-
-Leistungsfähigkeit kann die Ausbildungszeit verlängert werden.
-§ 39
-Schulort
-1
-Der Landrat legt die Schulorte der vom Kanton geführten Diplommittelschulen
-fest. Diese können zusammen mit anderen Schulen der Sekundarstufe II geführt
-werden.
-2
-Der Regierungsrat legt auf Antrag des Bildungsrates fest, welche Diplomtypen
-an den einzelnen Diplommittelschulen geführt werden.
-3
-Wird ein Lehrgang innerhalb des Kantons an verschiedenen Schulorten angeboten, so werden die Schülerinnen und Schüler in der Regel derjenigen Diplommittelschule zugeteilt, die ihrem Wohnort am nächsten liegt.
-4
-Das Nähere regelt die Verordnung.
-
-F.
 § 36
 Lehrvertrag
 1
@@ -621,6 +618,16 @@ im gegenseitigen Einvernehmen und mit Zustimmung der zuständigen Stelle des
 Kantons verlängern.
 
 E.
+§ 33
+Schulort
+1
+Der Landrat legt die Schulorte der vom Kanton geführten Berufsfachschulen
+fest.
+2
+Die Auszubildenden mit einem Lehrvertrag besuchen die ihnen zugewiesene
+Berufsfachschule innerhalb oder ausserhalb des Kantons.
+3
+Das Nähere regelt die Verordnung.
 
 Diplommittelschule
 
@@ -634,49 +641,34 @@ und Schüler.
 Angebot und Dauer
 1
 Die Diplommittelschule umfasst folgende zwei Lehrgänge:
-a. die Diplommittelschule 2 (DMS 2) mit zwei Jahresstufen;
-b. die Diplommittelschule 3 (DMS 3) mit 3 Jahresstufen.
-2
 
-Für Schülerinnen und Schüler mit einer besonderen musischen oder sportlichen
-
-79 - 1.9.2007
+81 - 1.9.2008
 
 640
 
 12
+a.
+b.
 
-Gymnasium
+die Diplommittelschule 2 (DMS 2) mit zwei Jahresstufen;
+die Diplommittelschule 3 (DMS 3) mit 3 Jahresstufen.
 
-§ 40
-Ziel
-Das Gymnasium führt die Schülerinnen und Schüler auf wissenschaftlicher
-Grundlage zur Hochschulreife.
-Es entwickelt ihre Fähigkeit zu selbständigem und vernetztem Denken und ihre
-Sozialkompetenz.
-§ 41
-Angebot und Dauer
-Die Lehrpläne und Stundentafeln der Gymnasien richten sich nach den Bestimmungen des Bundes über die Maturitäts-Anerkennung und nach den entsprechenden interkantonalen Vereinbarungen.
 2
-Der Regierungsrat legt auf Antrag des Bildungsrates fest, welche Maturitätsprofile an den einzelnen Gymnasien geführt werden.
-3
-Die Ausbildung am Gymnasium umfasst 3 1/2 Jahresstufen.
-4
+
 Für Schülerinnen und Schüler mit einer besonderen musischen oder sportlichen
 Leistungsfähigkeit kann die Ausbildungszeit verlängert werden.
-5
-Das Nähere regelt die Verordnung.
-
-1
-
-§ 42
+§ 39
 Schulort
-Der Landrat legt die Schulorte des Gymnasiums fest.
+Der Landrat legt die Schulorte der vom Kanton geführten Diplommittelschulen
+fest. Diese können zusammen mit anderen Schulen der Sekundarstufe II geführt
+werden.
 2
-Die Schülerinnen und Schüler werden in der Regel jenem Gymnasium zugewiesen, das ihrem Wohnort am nächsten liegt.
+Der Regierungsrat legt auf Antrag des Bildungsrates fest, welche Diplomtypen
+an den einzelnen Diplommittelschulen geführt werden.
 3
+Wird ein Lehrgang innerhalb des Kantons an verschiedenen Schulorten angeboten, so werden die Schülerinnen und Schüler in der Regel derjenigen Diplommittelschule zugeteilt, die ihrem Wohnort am nächsten liegt.
+4
 Das Nähere regelt die Verordnung.
-1
 
 640
 
@@ -689,9 +681,43 @@ Spezielle Förderung
 Ziel
 Die Spezielle Förderung hilft Schülerinnen und Schülern mit einer speziellen
 Begabung, einer Lernbeeinträchtigung oder einem Lernrückstand, ihre Fähigkeiten soweit als möglich innerhalb der öffentlichen Schulen zu entwickeln.
+
+1
+
+F.
+
+Gymnasium
+
+§ 40
+Ziel
+Das Gymnasium führt die Schülerinnen und Schüler auf wissenschaftlicher
+Grundlage zur Hochschulreife.
+Es entwickelt ihre Fähigkeit zu selbständigem und vernetztem Denken und ihre
+Sozialkompetenz.
+§ 41
+Angebot und Dauer
+1
+Die Lehrpläne und Stundentafeln der Gymnasien richten sich nach den Bestimmungen des Bundes über die Maturitäts-Anerkennung und nach den entsprechenden interkantonalen Vereinbarungen.
+2
+Der Regierungsrat legt auf Antrag des Bildungsrates fest, welche Maturitätsprofile an den einzelnen Gymnasien geführt werden.
+3
+Die Ausbildung am Gymnasium umfasst 3 1/2 Jahresstufen.
+4
+Für Schülerinnen und Schüler mit einer besonderen musischen oder sportlichen
+Leistungsfähigkeit kann die Ausbildungszeit verlängert werden.
+5
+Das Nähere regelt die Verordnung.
+§ 42
+Schulort
+1
+Der Landrat legt die Schulorte des Gymnasiums fest.
+2
+Die Schülerinnen und Schüler werden in der Regel jenem Gymnasium zugewiesen, das ihrem Wohnort am nächsten liegt.
+3
+Das Nähere regelt die Verordnung.
+
 § 44
 Angebot
-1
 Die Spezielle Förderung umfasst an der Volksschule:
 a. die Einführungsklasse, in welcher Schülerinnen und Schüler die erste Jahresstufe der Primarschule in zwei Jahren absolvieren;
 b. die Kleinklasse für Schülerinnen und Schüler mit speziellen schulischen und
@@ -703,11 +729,15 @@ c. den Förderunterricht für Schülerinnen und Schüler mit besonderen Bedürfn
 Sprachentwicklung und Kommunikation;
 d. die Förderung von Schülerinnen und Schülern mit einer besonderen kognitiven, musischen oder sportlichen Leistungsfähigkeit;
 e. den Unterricht in Deutsch als Zweitsprache.
+
+1
+
 2
 
 Die Spezielle Förderung kann im Sinne einer Früherfassung von Beeinträchtigungen bereits vor dem Eintritt in den Kindergarten einsetzen.
 3
 Das Nähere regelt die Verordnung.
+
 § 45
 Inanspruchnahme
 Die Aufnahme einer Speziellen Förderung gemäss § 44 Absatz 1 Buchstabe a
@@ -726,7 +756,7 @@ gemäss § 44 Absatz 1 Buchstaben a bis e können Lektionenpauschalen vorgesehen
 Das Nähere regelt die Verordnung.
 1
 
-79 - 1.9.2007
+81 - 1.9.2008
 
 640
 
@@ -758,6 +788,7 @@ die Persönlichkeitsentwicklung, eine möglichst selbstständige Lebensführung 
 die soziale Integration von Schülerinnen und Schülern mit einer Behinderung.
 § 48
 Angebot
+1
 Das Angebot der Sonderschulung umfasst insbesondere:
 a. den Unterricht an speziellen Schulen;
 b. den Unterricht in teil- oder ganzstationären Einrichtungen;
@@ -768,9 +799,6 @@ e. die ausserschulische Betreuung und Verpflegung in Tageseinrichtungen;
 f. den Transport zum Unterricht, zu Stützmassnahmen oder zu Therapien,
 wenn aus behinderungsbedingten Gründen der Weg nicht selbstständig
 zurückgelegt werden kann.
-
-1
-
 2
 
 Der Kanton kann weitere Angebote einrichten und Ausbildungen für Schülerinnen und Schüler mit einer Behinderung finanziell unterstützen.
@@ -778,31 +806,21 @@ Der Kanton kann weitere Angebote einrichten und Ausbildungen für Schülerinnen 
 Das Nähere regelt die Verordnung.
 § 49
 Inanspruchnahme
+1
 Die Inanspruchnahme einer Sonderschulung setzt eine Abklärung durch eine
 vom Kanton bestimmte Fachstelle voraus.
 2
 Die Bewilligung zum Eintritt in eine Sonderschulung erteilt die Bildungs-, Kulturund Sportdirektion auf Antrag der Erziehungsberechtigten und der zuständigen
-
-1
+Behörde am Wohnsitz der Schülerinnen und Schüler.
 
 640
 
 15
-Behörde am Wohnsitz der Schülerinnen und Schüler.
-Die Sonderschulung kann vor dem Eintritt in den Kindergarten einsetzen.
-4
-Das Nähere regelt die Verordnung.
-
 3
+4
 
-640
-
-16
-
-c.2 er führt auf der Grundlage eines Vertrages mit dem Kanton Basel-Stadt die
-Universität Basel in gemeinsamer Trägerschaft;
-d. er bildet auf der Grundlage eines Vertrages mit den Kantonen Aargau, BaselStadt und Solothurn Lehrerinnen und Lehrer aus.
-2
+Die Sonderschulung kann vor dem Eintritt in den Kindergarten einsetzen.
+Das Nähere regelt die Verordnung.
 
 I.
 
@@ -815,7 +833,6 @@ Ausbildung und hilft ihnen, eine ganzheitliche Persönlichkeit und ein kulturell
 Bewusstsein zu entwickeln.
 § 51
 Angebot und Dauer
-1
 Die Ausbildung an der Musikschule ist freiwillig. Die Einwohnergemeinden sind
 verpflichtet, sie bis zum Abschluss der Sekundarstufe II anzubieten.
 2
@@ -823,6 +840,7 @@ Der Regierungsrat legt zusammen mit den Gemeinden das Mindestangebot des
 Unterrichts an den Musikschulen fest.
 3
 Das Nähere regelt die Verordnung.
+1
 
 J.
 
@@ -841,16 +859,30 @@ Aufgaben des Kantons
 Der Kanton hat auf der Tertiärstufe folgende Aufgaben:
 a. er sichert den Studierenden den Zugang zur tertiären Ausbildung;
 b. er führt auf der Grundlage eines Vertrages mit den Kantonen Aargau, BaselStadt und Solothurn die Fachhochschule Nordwestschweiz;
+2
+c. er führt auf der Grundlage eines Vertrages mit dem Kanton Basel-Stadt die
+Universität Basel in gemeinsamer Trägerschaft;
 
 1
+2
 
 Fassung vom 21. April 2005 (GS 35.852), in Kraft seit 1. Januar 2005.
+Fassung vom 13. Dezember 2006 (GS 36.88), in Kraft seit 1. Januar 2007.
 
-79 - 1.9.2007
+81 - 1.9.2008
+
+16
+
+640
+
+d.
+
+er bildet auf der Grundlage eines Vertrages mit den Kantonen Aargau, BaselStadt und Solothurn Lehrerinnen und Lehrer aus.
+
+2
 
 Der Kanton kann weitere Hochschul- und Fachhochschulverträge abschliessen
 und selber zusätzliche Fachhochschulen führen.
-
 K.
 
 Erwachsenenbildung
@@ -876,36 +908,9 @@ L.
 
 Schuldienste
 
-§ 56
-Ziel
-Die Schuldienste unterstützen und beraten Schülerinnen und Schüler, Erziehungsberechtigte, Lehrerinnen und Lehrer und andere Personen.
-§ 57
-Angebot
-1
-Das Angebot der kantonalen Schuldienste umfasst:
-a. die schulpsychologische und kinder- und jugendpsychiatrische Abklärung
-und Beratung von Schülerinnen und Schülern sowie die Beratung von Erziehungsberechtigten in Bezug auf ihre Kinder;
-b. den Schulsozialdienst ab der Sekundarschule;
-c. die Berufs- und Studienberatung von Schülerinnen und Schülern und Erwachsenen;
-1
-
-Fassung vom 13. Dezember 2006 (GS 36.88), in Kraft seit 1. Januar 2007.
-
-17
-
 640
 
-d.
-
-die Fortbildung, Beratung und Unterstützung der Lehrerinnen und Lehrer der
-öffentlichen Schulen des Kantons und der Einwohnergemeinden;
-die Beratung von Schülerinnen und Schülern mit einer Behinderung sowie
-ihrer Erziehungsberechtigten.
-
-e.
-2
-
-Das Nähere regelt die Verordnung.
+17
 
 Dritter Teil: Schulen des Kantons und der Einwohnergemeinden
 A.
@@ -926,7 +931,6 @@ Sie geben sich eine Haus- und Absenzenordnung.
 Das Nähere regelt die Verordnung.
 § 59
 Schulprogramm
-1
 Die Schulen legen im Schulprogramm periodisch fest, wie sie ihren Bildungsauftrag erfüllen wollen.
 2
 Das Schulprogramm gibt insbesondere Auskunft über:
@@ -936,55 +940,34 @@ c. die interne Evaluation;
 d. den Einsatz der im Rahmen des Budgets zugesprochenen Mittel;
 e. die Form der Mitsprache der Schülerinnen und Schüler;
 f. die Form der Zusammenarbeit mit den Erziehungsberechtigen.
+1
+
 3
+
+§ 56
+Ziel
+Die Schuldienste unterstützen und beraten Schülerinnen und Schüler, Erziehungsberechtigte, Lehrerinnen und Lehrer und andere Personen.
+§ 57
+Angebot
+1
+Das Angebot der kantonalen Schuldienste umfasst:
+a. die schulpsychologische und kinder- und jugendpsychiatrische Abklärung
+und Beratung von Schülerinnen und Schülern sowie die Beratung von Erziehungsberechtigten in Bezug auf ihre Kinder;
+b. den Schulsozialdienst ab der Sekundarschule;
+c. die Berufs- und Studienberatung von Schülerinnen und Schülern und Erwachsenen;
+d. die Fortbildung, Beratung und Unterstützung der Lehrerinnen und Lehrer der
+öffentlichen Schulen des Kantons und der Einwohnergemeinden;
+e. die Beratung von Schülerinnen und Schülern mit einer Behinderung sowie
+ihrer Erziehungsberechtigten.
+2
+
+Das Nähere regelt die Verordnung.
 
 Das Schulprogramm wird auf Antrag der Schulleitung durch den Schulrat
 genehmigt.
 4
 Das Nähere regelt die Verordnung.
 
-2
-
-Der Schulrat ist für die Durchführung der internen Evaluation verantwortlich und
-gewährleistet die Umsetzung der daraus resultierenden Massnahmen.
-3
-Die Bildungs-, Kultur- und Sportdirektion ist zuständig für die Durchführung der
-externen Evaluation der öffentlichen Schulen und der Privatschulen, welche der
-Aufsicht des Kantons unterstellt sind oder im Auftrag der Trägerschaft Schülerinnen und Schüler aufnehmen. Sie zieht aussenstehende Expertinnen und
-Experten bei und kann Evaluationsaufträge an Dritte erteilen.
-4
-Die Umsetzung der aus der externen Evaluation resultierenden Massnahmen
-wird für das kantonale Bildungswesen durch die Bildungs-, Kultur- und Sportdirektion gewährleistet, für die einzelne Schule durch deren Schulrat.
-5
-Das Nähere regelt die Verordnung.
-§ 61
-Interne Evaluation
-1
-Die Schulen sind frei in der Wahl der Evaluationsmethode. Sie legen im Schulprogramm die Kriterien fest, nach denen sie ihre Arbeit selber evaluieren.
-2
-Die Schulleitung wertet die Resultate der internen Evaluation zuhanden des
-Schulrates aus und setzt vom Schulrat beschlossene Massnahmen um.
-3
-Das Nähere regelt die Verordnung.
-§ 62
-Externe Evaluation
-1
-Die externe Evaluation vermittelt der Bildungs-, Kultur- und Sportdirektion
-Steuerungswissen. Den Schulen gibt sie Aufschluss darüber:
-a. wie ihre Arbeit in pädagogisch-fachlicher, personeller, organisatorischer und
-anderer Hinsicht beurteilt wird;
-b. wo im Vergleich zu anderen Schulen innerhalb und ausserhalb des Kantons
-ihre Stärken und Schwächen liegen;
-c. durch welche Massnahmen die Qualität ihrer Arbeit gezielt verbessert werden kann;
-d. ob die vorgegebenen Lernziele erreicht werden.
-2
-
-Der Bericht über die externe Evaluation richtet sich an den Schulrat und an die
-Bildungs-, Kultur- und Sportdirektion.
-3
-Das Nähere regelt die Verordnung.
-
-C.
 B.
 
 Qualitätssicherung
@@ -993,53 +976,79 @@ Qualitätssicherung
 Durchführung und Zuständigkeiten
 Die öffentlichen Schulen unterziehen sich regelmässig sowohl einer internen als
 auch einer externen Evaluation.
-
+2
+Der Schulrat ist für die Durchführung der internen Evaluation verantwortlich und
+gewährleistet die Umsetzung der daraus resultierenden Massnahmen.
+3
+Die Bildungs-, Kultur- und Sportdirektion ist zuständig für die Durchführung der
+externen Evaluation der öffentlichen Schulen und der Privatschulen, welche der
+Aufsicht des Kantons unterstellt sind oder im Auftrag der Trägerschaft Schülerinnen und Schüler aufnehmen. Sie zieht aussenstehende Expertinnen und
+Experten bei und kann Evaluationsaufträge an Dritte erteilen.
 1
 
-79 - 1.9.2007
+81 - 1.9.2008
 
 640
-
-18
-
-I.
-
-Schulbeteiligte
-Schülerinnen und Schüler
-
-§ 63
-Rechte, Mitsprache
-Die Schülerinnen und Schüler
-
-1
 
 19
 
 640
 
-a.
+Die Umsetzung der aus der externen Evaluation resultierenden Massnahmen
+wird für das kantonale Bildungswesen durch die Bildungs-, Kultur- und Sportdirektion gewährleistet, für die einzelne Schule durch deren Schulrat.
+5
+Das Nähere regelt die Verordnung.
 
-erhalten einen alters-, stufen- und geschlechtergerechten Unterricht, der in
-zeitgemässen Lehr- und Lernformen vermittelt wird;
-haben Anspruch auf Achtung ihrer Persönlichkeit, ihrer Fähigkeiten und ihrer
-geschlechtlichen Identität;
-erhalten von ihren Lehrerinnen und Lehrern und der Schulleitung Auskunft
-über sie betreffende Fragen;
+d.
+
 nehmen an Evaluationen über die Qualität ihrer Schulen und Ausbildungen
 teil.
 
-b.
-c.
-d.
+18
+4
+
+§ 61
+Interne Evaluation
+Die Schulen sind frei in der Wahl der Evaluationsmethode. Sie legen im Schulprogramm die Kriterien fest, nach denen sie ihre Arbeit selber evaluieren.
+2
+Die Schulleitung wertet die Resultate der internen Evaluation zuhanden des
+Schulrates aus und setzt vom Schulrat beschlossene Massnahmen um.
+3
+Das Nähere regelt die Verordnung.
+
 2
 
 In der Volksschule kann den Schülerinnen und Schülern in Sach- und Organisationsfragen ein Mitspracherecht eingeräumt werden. Ab der Sekundarstufe II
 besitzen sie in diesen Fragen ein Mitspracherecht.
 3
 Das Nähere regelt die Verordnung.
+
+1
+
+§ 62
+Externe Evaluation
+Die externe Evaluation vermittelt der Bildungs-, Kultur- und Sportdirektion
+Steuerungswissen. Den Schulen gibt sie Aufschluss darüber:
+a. wie ihre Arbeit in pädagogisch-fachlicher, personeller, organisatorischer und
+anderer Hinsicht beurteilt wird;
+b. wo im Vergleich zu anderen Schulen innerhalb und ausserhalb des Kantons
+ihre Stärken und Schwächen liegen;
+c. durch welche Massnahmen die Qualität ihrer Arbeit gezielt verbessert werden kann;
+d. ob die vorgegebenen Lernziele erreicht werden.
+
+1
+
+2
+
+Der Bericht über die externe Evaluation richtet sich an den Schulrat und an die
+Bildungs-, Kultur- und Sportdirektion.
+3
+Das Nähere regelt die Verordnung.
+
+C.
+
 § 64
 Pflichten
-1
 Die Schülerinnen und Schüler
 a. sind ihrem Alter und ihrer Schulstufe entsprechend für ihren Bildungsprozess
 mitverantwortlich;
@@ -1047,6 +1056,9 @@ b. tragen mit ihrem Verhalten zum Erfolg des Unterrichts sowie der Klassenund Sc
 c. besuchen den Unterricht und die Schulveranstaltungen lückenlos und begründen allfällige Abwesenheiten;
 d. halten die Weisungen der Lehrerinnen und Lehrer sowie der Schulbehörden
 ein und tragen zu Material und Einrichtung Sorge.
+
+1
+
 2
 
 Das Nähere regelt die Verordnung.
@@ -1060,25 +1072,65 @@ Die Beratung und Beurteilung unterstützt ihre Lern- und Persönlichkeitsentwick
 Ausbildungsgänge.
 3
 Das Nähere regelt die Verordnung.
+
 1
 
+Schulbeteiligte
 II.
 
-640
+I.
 
-20
+Erziehungsberechtigte
 
+Schülerinnen und Schüler
+
+§ 63
+Rechte, Mitsprache
+1
+Die Schülerinnen und Schüler
+a. erhalten einen alters-, stufen- und geschlechtergerechten Unterricht, der in
+zeitgemässen Lehr- und Lernformen vermittelt wird;
+b. haben Anspruch auf Achtung ihrer Persönlichkeit, ihrer Fähigkeiten und ihrer
+geschlechtlichen Identität;
+c. erhalten von ihren Lehrerinnen und Lehrern und der Schulleitung Auskunft
+über sie betreffende Fragen;
+
+§ 66
+Definition
+Erziehungsberechtigte sind Eltern oder andere Personen, die für die Betreuung
+von Kindern und Jugendlichen zuständig sind.
 § 67
 Rechte
 Die Erziehungsberechtigten werden:
 a. durch die Schulen am Bildungsprozess ihrer Kinder beteiligt;
 b. über ihre Kinder betreffende Fragen und die Arbeit in deren Klassen und
 Schulen regelmässig informiert;
-c. in die Evaluation der Schulen und des kantonalen Bildungswesens einbezogen;
-d. von den für ihre Kinder zuständigen Lehrerinnen und Lehrern und der Schulleitung auf ihr Verlangen angehört.
 
 1
 
+81 - 1.9.2008
+
+20
+
+640
+
+21
+
+640
+
+c.
+
+in die Evaluation der Schulen und des kantonalen Bildungswesens einbezogen;
+von den für ihre Kinder zuständigen Lehrerinnen und Lehrern und der Schulleitung auf ihr Verlangen angehört.
+
+c.
+
+werden von der Schulleitung und dem Schulrat in ihrer Arbeit unterstützt und
+auf ihr Verlangen angehört;
+erhalten über sie persönlich betreffende Vorkommnisse von der Schulleitung
+direkt Mitteilung.
+
+d.
 2
 
 Das Nähere regelt die Verordnung.
@@ -1095,6 +1147,25 @@ Organisationen der Erziehungsberechtigten können zu wichtigen Fragen und
 Erlassen im Bildungswesen zu Handen der zuständigen Behörde Stellung nehmen.
 4
 Das Nähere regelt die Verordnung.
+
+d.
+2
+
+Das Nähere regelt die Verordnung.
+
+§ 71
+Pflichten
+1
+Die Lehrerinnen und Lehrer
+a. unterrichten ihre Schülerinnen und Schüler im Rahmen der Lehrpläne und
+des Schulprogramms;
+b. beraten die Schülerinnen und Schüler und beurteilen deren Leistungen;
+c. wirken während der unterrichtsfreien Arbeitszeit an gemeinsamen Aufgaben
+der Schule und im Bildungswesen mit;
+d. beziehen die Schülerinnen und Schüler und die Erziehungsberechtigten in
+ihre Schularbeit ein.
+2
+
 § 69
 Pflichten
 1
@@ -1112,58 +1183,17 @@ werden.
 3
 Das Nähere regelt die Verordnung.
 
-Erziehungsberechtigte
 III.
-
-§ 66
-Definition
-Erziehungsberechtigte sind Eltern oder andere Personen, die für die Betreuung
-von Kindern und Jugendlichen zuständig sind.
-79 - 1.9.2007
 
 Lehrerinnen und Lehrer
 
 § 70
 Rechte
-1
 Die Lehrerinnen und Lehrer
-
-21
-
-640
-
-a.
-
-sind bei der Gestaltung des Unterrichts innerhalb der Lehrpläne und des
+a. sind bei der Gestaltung des Unterrichts innerhalb der Lehrpläne und des
 Schulprogramms frei;
-haben Anspruch auf Achtung ihrer Persönlichkeit, ihrer Privatsphäre und
+b. haben Anspruch auf Achtung ihrer Persönlichkeit, ihrer Privatsphäre und
 ihrer beruflichen Fähigkeiten;
-werden von der Schulleitung und dem Schulrat in ihrer Arbeit unterstützt und
-auf ihr Verlangen angehört;
-erhalten über sie persönlich betreffende Vorkommnisse von der Schulleitung
-direkt Mitteilung.
-
-b.
-c.
-d.
-2
-
-Das Nähere regelt die Verordnung.
-
-§ 71
-Pflichten
-Die Lehrerinnen und Lehrer
-a. unterrichten ihre Schülerinnen und Schüler im Rahmen der Lehrpläne und
-des Schulprogramms;
-b. beraten die Schülerinnen und Schüler und beurteilen deren Leistungen;
-c. wirken während der unterrichtsfreien Arbeitszeit an gemeinsamen Aufgaben
-der Schule und im Bildungswesen mit;
-d. beziehen die Schülerinnen und Schüler und die Erziehungsberechtigten in
-ihre Schularbeit ein.
-
-1
-
-2
 
 Die Schulleitung kann Lehrerinnen und Lehrer jährlich bis zu 2 Wochen zur
 Fortbildung während der Schulferien verpflichten.
@@ -1173,7 +1203,6 @@ Die Bildungs-, Kultur- und Sportdirektion kann Fortbildungsprogramme obligatoris
 Das Nähere regelt die Verordnung.
 § 72
 Beratung und Beurteilung
-1
 Die Lehrerinnen und Lehrer werden durch die Schulleitung beraten. Im Rahmen
 von Unterrichtsbesuchen und Mitarbeiterinnen- und Mitarbeitergesprächen
 beurteilt die Schulleitung ihre Leistungen regelmässig.
@@ -1182,35 +1211,60 @@ Die Lehrerinnen und Lehrer, deren berufliche Eignung in Zweifel gezogen wird,
 können die Vorwürfe durch eine kantonale Fachstelle abklären lassen.
 3
 Das Nähere regelt die Verordnung.
+1
+
 § 73
 Anstellungsvoraussetzungen
 Voraussetzung für eine unbefristete Anstellung als Lehrerin oder Lehrer ist der
 für die Schulart erforderliche Fähigkeitsausweis.
 2
 Das Nähere regelt die Verordnung.
+
+1
+
 1
 
 § 74
-
 Konvente
-
-79 - 1.9.2007
-
-640
-
-22
 1
-
 Die Lehrerinnen und Lehrer eines Schulhauses, einer Schule oder eines Schulkreises, die in der gleichen Schulart unterrichten oder der gleichen Schulorganisation angehören, bilden einen Lehrerinnen- und Lehrerkonvent.
 2
 Der Lehrerinnen- und Lehrerkonvent hat folgende Aufgaben und Rechte:
-a. er berät und unterstützt die Schulleitung in pädagogischen und organisatorischen Fragen;
-b. er beteiligt sich an der Ausarbeitung des Schulprogramms;
-c. er nimmt zu wichtigen Fragen der Schule und des Bildungswesens Stellung;
-d. er kann der Schulleitung Anträge stellen;
-e. er hat bei der Anstellung von Mitgliedern der Schulleitung gegenüber dem
+81 - 1.9.2008
+
+22
+
+640
+
+23
+
+640
+
+a.
+
+er berät und unterstützt die Schulleitung in pädagogischen und organisatorischen Fragen;
+er beteiligt sich an der Ausarbeitung des Schulprogramms;
+er nimmt zu wichtigen Fragen der Schule und des Bildungswesens Stellung;
+er kann der Schulleitung Anträge stellen;
+er hat bei der Anstellung von Mitgliedern der Schulleitung gegenüber dem
 Schulrat ein Vorschlagsrecht.
 
+d.
+
+sie nimmt die befristete Anstellung von Lehrerinnen und Lehrern vor und
+beantragt dem Schulrat die unbefristete Anstellung von Lehrerinnen und
+Lehrern;
+sie gewährleistet die schulinterne Fortbildung der Lehrerinnen und Lehrer;
+sie ist Beschwerdeinstanz bei Entscheiden der Lehrerinnen und Lehrer sowie
+von Klassenkonventen;
+sie erarbeitet das Schulprogramm;
+sie sorgt für die Umsetzung der Ergebnisse der internen und externen Evaluation;
+sie trifft Entscheide innerhalb der Budgetvorgaben.
+
+b.
+c.
+d.
+e.
 3
 
 Die Lehrerinnen und Lehrer einer Klasse bilden einen Klassenkonvent, in
@@ -1229,54 +1283,6 @@ Kantonalkonferenz vertreten, welcher die Arbeit der Konferenzen koordiniert und
 zu allen kantonalen Erlassen im Bildungswesen Stellung nimmt.
 3
 Das Nähere regelt die Verordnung.
-
-D.
-
-Leitung und Aufsicht
-
-I.
-
-Schulleitung
-
-§ 76
-Anstellung, Zusammensetzung
-Die Mitglieder der Schulleitung werden durch den Schulrat angestellt.
-2
-Besteht die Schulleitung aus mehreren Mitgliedern, sollen in ihr nach Möglichkeit beide Geschlechter vertreten sein. Das Nähere regelt die Verordnung.
-3
-Mindestens ein Mitglied der Schulleitung besitzt die für eine unbefristete Anstellung an der Schule erforderliche Ausbildung.
-1
-
-§ 77
-Aufgaben
-Die Schulleitung nimmt insbesondere folgende Aufgaben wahr:
-
-1
-
-23
-
-640
-
-a.
-
-sie führt die Schule in pädagogischer, personeller, organisatorischer und
-administrativer Hinsicht;
-sie sorgt für die Verbindung von Schule und Öffentlichkeit;
-sie berät und beaufsichtigt die Lehrerinnen und Lehrer und beurteilt ihre
-Leistungen;
-sie nimmt die befristete Anstellung von Lehrerinnen und Lehrern vor und
-beantragt dem Schulrat die unbefristete Anstellung von Lehrerinnen und
-Lehrern;
-sie gewährleistet die schulinterne Fortbildung der Lehrerinnen und Lehrer;
-sie ist Beschwerdeinstanz bei Entscheiden der Lehrerinnen und Lehrer sowie
-von Klassenkonventen;
-sie erarbeitet das Schulprogramm;
-sie sorgt für die Umsetzung der Ergebnisse der internen und externen Evaluation;
-sie trifft Entscheide innerhalb der Budgetvorgaben.
-
-b.
-c.
-d.
 
 e.
 f.
@@ -1297,6 +1303,9 @@ Zur Beurteilung des Unterrichts von Schulleitungsmitgliedern zieht er Fachperson
 1
 
 II.
+D.
+
+Leitung und Aufsicht
 
 Schulrat
 
@@ -1313,27 +1322,48 @@ erfolgt durch den Regierungsrat.
 4
 Lehrerinnen und Lehrer können nicht in den Schulrat der Schule, an der sie
 unterrichten, gewählt werden.
-
 1
+
+I.
+
+Schulleitung
+
+§ 76
+Anstellung, Zusammensetzung
+Die Mitglieder der Schulleitung werden durch den Schulrat angestellt.
+2
+Besteht die Schulleitung aus mehreren Mitgliedern, sollen in ihr nach Möglichkeit beide Geschlechter vertreten sein. Das Nähere regelt die Verordnung.
+3
+Mindestens ein Mitglied der Schulleitung besitzt die für eine unbefristete Anstellung an der Schule erforderliche Ausbildung.
+1
+
+§ 77
+Aufgaben
+1
+Die Schulleitung nimmt insbesondere folgende Aufgaben wahr:
+a. sie führt die Schule in pädagogischer, personeller, organisatorischer und
+administrativer Hinsicht;
+b. sie sorgt für die Verbindung von Schule und Öffentlichkeit;
+c. sie berät und beaufsichtigt die Lehrerinnen und Lehrer und beurteilt ihre
+Leistungen;
 
 § 80
-
 Mitgliederzahl, Konstituierung
-
-79 - 1.9.2007
-
-24
-
-640
-
-1
-
 Die Einwohnergemeinden legen für die von ihnen getragenen Schulen die
 Mitgliederzahl der Schulräte fest.
 2
 In die Schulräte des Kindergartens und der Primarschule delegiert der Gemeinderat der Trägergemeinde ein Mitglied aus seiner Mitte.
 3
 Der Regierungsrat legt die Mitgliederzahl der Schulräte der Sekundarschule
+
+1
+
+81 - 1.9.2008
+
+24
+
+640
+
 (ohne Werkjahr) vor jeder Neuwahl für jeden Schulkreis fest, wobei die einzelnen
 Gemeinden nach ihrer Einwohnerzahl berücksichtigt werden.
 Dem Schulort steht ein Vorwegmandat zu.
@@ -1351,10 +1381,10 @@ c. ab der Sekundarstufe II eine Vertretung der Schülerinnen und Schüler.
 1
 
 2
-
 Das Wahlverfahren für die Vertretung der Schülerinnen und Schüler der Sekundarstufe II bestimmt der Schulrat.
 3
 Das Nähere regelt die Verordnung.
+
 § 82
 Aufgaben
 Der Schulrat hat folgende Aufgaben:
@@ -1368,40 +1398,22 @@ f. er kann eine Anzahl von Tagen festlegen, an denen Schülerinnen und Schüler 
 g. er ist Beschwerdeinstanz bei Entscheiden der Schulleitung.
 § 83
 Präsidentinnen- und Präsidentenkonferenz
+1
 Die Präsidentinnen und Präsidenten der Schulräte der öffentlichen Schulen des
 Kantons und der Einwohnergemeinden bilden eine Konferenz.
 2
 Die Konferenz nimmt gegenüber der Bildungs-, Kultur- und Sportdirektion zu
-1
+wichtigen Erlassen und Anliegen im Bildungswesen Stellung.
+3
+Die Konferenz konstituiert sich selbst.
 
 25
 
 640
 
-wichtigen Erlassen und Anliegen im Bildungswesen Stellung.
-3
-Die Konferenz konstituiert sich selbst.
-
-26
-
-640
-
-a.
-b.
-c.
-
-sie beaufsichtigt die Lehrabschlussprüfungen;
-sie wählt Prüfungsexpertinnen und Prüfungsexperten;
-sie behandelt Beschwerden gegen Ergebnisse von Lehrabschlussprüfungen.
-
-2
-
-Das Nähere regelt die Verordnung.
-
 Vierter Teil: Kantonale Behörden
 § 84
 Wahl und Zusammensetzung des Bildungsrates
-1
 Der Bildungsrat setzt sich aus 12 Mitgliedern, die vom Landrat auf Vorschlag
 des Regierungsrates gewählt werden, sowie aus der Vorsteherin oder dem
 Vorsteher der Bildungs-, Kultur- und Sportdirektion zusammen.
@@ -1414,6 +1426,8 @@ des Kantons an.
 Die in Absatz 2 genannten Organisationen haben das Recht, dem Regierungsrat zu Handen des Landrates für ihre Vertreterinnen und Vertreter Wahlvorschläge zu unterbreiten.
 4
 Der Bildungsrat konstituiert sich selbst.
+1
+
 § 85
 Aufgaben des Bildungsrates
 Der Bildungsrat hat im Bereich der Volksschule und der Sekundarstufe II folgende Aufgaben:
@@ -1433,10 +1447,23 @@ i. er wählt 9 bis 11 Mitglieder in die Prüfungskommission für Lehrabschlusspr
 § 86
 Prüfungskommission für die Lehrabschlussprüfungen
 Die Prüfungskommission für Lehrabschlussprüfungen hat folgende Aufgaben:
+a. sie beaufsichtigt die Lehrabschlussprüfungen;
+b. sie wählt Prüfungsexpertinnen und Prüfungsexperten;
+c. sie behandelt Beschwerden gegen Ergebnisse von Lehrabschlussprüfungen.
 
 1
 
-79 - 1.9.2007
+2
+
+Das Nähere regelt die Verordnung.
+
+81 - 1.9.2008
+
+640
+
+27
+
+640
 
 § 87
 Bildungs-, Kultur- und Sportdirektion
@@ -1450,6 +1477,14 @@ schulfreien Tage fest;
 e. sie kann Fortbildungsprogramme für Lehrerinnen und Lehrer aller Schularten
 obligatorisch erklären;
 f. sie ist zuständig für alle gesetzlich nicht zugeordneten Aufgaben im kantonalen Bildungswesen.
+
+e.
+
+er legt die Schulorte der vom Kanton geführten Schulen der Sekundarstufe
+II fest und beschliesst über deren Angebote der Speziellen Förderung;
+
+26
+
 § 88
 Regierungsrat
 Der Regierungsrat hat folgende Aufgaben:
@@ -1469,29 +1504,15 @@ Landrat
 Der Landrat hat insbesondere folgende Aufgaben:
 a. er genehmigt die Zielsetzungen von Bildungskonzepten, welche Inhalt und
 Gliederung des kantonalen Bildungssystems oder den bisherigen Bildungsauftrag einzelner Schularten grundlegend verändern;
-
-27
-
-640
-
-b.
-
-er beschliesst, ob vom Regierungsrat veranlasste Schulversuche in eine
+b. er beschliesst, ob vom Regierungsrat veranlasste Schulversuche in eine
 definitive Regelung überführt werden;
-er nimmt aufgrund eines diesbezüglichen Berichtes des Regierungsrates alle
+c. er nimmt aufgrund eines diesbezüglichen Berichtes des Regierungsrates alle
 4 Jahre zur Qualität der öffentlichen Schulen im Kanton Stellung;
-er legt die Schulkreise, die Schulorte und die Nebenschulorte der Sekundarschule fest;
-er legt die Schulorte der vom Kanton geführten Schulen der Sekundarstufe
-II fest und beschliesst über deren Angebote der Speziellen Förderung;
-
-c.
-d.
-e.
+d. er legt die Schulkreise, die Schulorte und die Nebenschulorte der Sekundarschule fest;
 
 Fünfter Teil: Disziplinar- und Beschwerdewesen
 § 90
 Ordnungswidriges Verhalten von Schülerinnen und Schülern
-1
 Versäumen Schülerinnen und Schüler unentschuldigt den Unterricht oder
 verstossen sie vorsätzlich oder fahrlässig gegen Ordnung und Disziplin, ergreifen
 die Lehrerinnen und Lehrer, bei schweren Verstössen die Schulleitung, Massnahmen.
@@ -1504,9 +1525,10 @@ Der Schulrat hört die Erziehungsberechtigten und die Vormundschaftsbehörde
 an, wenn er den Ausschluss von Schülerinnen und Schülern erwägt. Der Ausschluss hebt die Schulpflicht nicht auf.
 4
 Das Nähere regelt die Verordnung.
+1
+
 § 91
 Beschwerden
-1
 Gegen Verfügungen von Lehrerinnen und Lehrern sowie Klassenkonventen
 kann innert 10 Tagen seit ihrer Eröffnung bei der Schulleitung Beschwerde
 erhoben werden.
@@ -1517,17 +1539,35 @@ beim Schulrat Beschwerde erhoben werden.
 Gegen Verfügungen und Entscheide der Bildungs-, Kultur- und Sportdirektion
 und des Schulrates kann innert 10 Tagen seit ihrer Eröffnung beim Regierungsrat
 Beschwerde erhoben werden.
+4
+Wird eine Disziplinarmassnahme gegen eine Schülerin oder einen Schüler
+verfügt, so haben weder der Lauf der Beschwerdefrist noch die Einreichung einer
+Beschwerde aufschiebende Wirkung, es sei denn, die Beschwerdeinstanz ordne
+diese Wirkung aus wichtigen Gründen ausdrücklich an.1
+1
+
+Sechster Teil: Schullasten
+A.
+
+Kostentragung
+
+§ 92
+Löhne des Schulpersonals
+Die Lohnkosten aller Mitarbeiterinnen und Mitarbeiter der öffentlichen Schulen
+1
+
+Ergänzung vom 10. Januar 2008 (GS 36.555), rückwirkend in Kraft seit 1. Januar 2008.
+
+81 - 1.9.2008
 
 640
 
 28
 
-§ 92
-Löhne des Schulpersonals
-Die Lohnkosten aller Mitarbeiterinnen und Mitarbeiter der öffentlichen Schulen
 des Kantons und der Einwohnergemeinden gehen zulasten der Trägerschaft.
 § 93
 Lehrmittel, Schulmaterialien, Unterrichtshilfen
+1
 Der Kanton trägt die Kosten der vom Bildungsrat beschlossenen Lehrmittel.
 2
 Die Trägerschaft übernimmt bis zum Abschluss der Sekundarstufe II die Kosten
@@ -1536,8 +1576,6 @@ diese nicht den Erziehungsberechtigten bzw. den Schülerinnen und Schülern
 überbunden werden.
 3
 In der beruflichen Grundbildung wird die Übernahme dieser Kosten im Lehrvertrag geregelt.
-1
-
 § 94
 Fortbildung
 1
@@ -1570,46 +1608,26 @@ Der Kanton leistet für die Kindergärten und die Primarschulen den Einwohnergem
 Schulleitungen und an die von ihm anerkannten Kosten für das Schulsekretariat.
 2
 Die Beiträge richten sich nach der Finanzausgleichsgesetzgebung.2
-
-1
-
-Sechster Teil: Schullasten
-A.
-
-Kostentragung
-1
-2
-
-79 - 1.9.2007
-
-Fassung vom 5. Juni 2003 (GS 34.1134), in Kraft seit 1. August 2003.
-Fassung vom 5. Juni 2003 (GS 34.1134), in Kraft seit 1. August 2003.
-
-640
-
-30
-
+3
 Der Kanton kann ausserordentliche Beiträge an Schulversuche leisten, welche
 in Schulen von Einwohnergemeinden durchgeführt werden.
+1
 
-C.
+1
+2
 
 29
 
 640
 
-3
-
 § 98
 Beiträge an die Berufsbildung
+1
 Der Kanton leistet Beiträge:
 a. an die Einrichtungen und Veranstaltungen der Berufsbildung, welche sich
 nach der Beitragsgewährung des Bundes richten. Vorbehalten bleiben
 Vereinbarungen mit Firmen und privatrechtlichen Organisationen;
 b. an die Prüfungskosten bei Lehrabschlussprüfungen.
-
-1
-
 2
 
 Die Beiträge des Kantons an die Einrichtungs- und Betriebskosten der betrieblichen Einführungskurse betragen 65 Prozent der vom Bund festgelegten anrechenbaren Kosten. Im Kantonsbeitrag ist der Bundesbeitrag inbegriffen.
@@ -1623,14 +1641,15 @@ Beiträge an Sonderschulbauten
 Der Kanton kann Beiträge an die Schulbaukosten von nichtstaatlichen Sonderschulen leisten.
 § 100
 Beiträge zum Besuch von Privatschulen
-1
 Der Kanton kann beim Besuch von Privatschulen Beiträge an das Schulgeld
 zugunsten der Erziehungsberechtigten ausrichten, sofern
 a. zwischen Kanton und Schule ein entsprechender Vertrag mit Leistungsauftrag besteht;
 b. die von Erziehungsberechtigten als Alternative zu den öffentlichen Volksschulen gewählte Schule über eine Betriebsbewilligung des Standortkantons
 verfügt.
-2
 
+1
+
+2
 Auf Gesuch der Privatschulen gemäss Absatz 1 Buchstabe b gewährt der
 Kanton für Schülerinnen und Schüler mit Wohnsitz im Kanton Basel-Landschaft
 einen jährlichen Beitrag an die Kosten zum Besuch einer Privatschule in der
@@ -1641,12 +1660,22 @@ Der Landrat kann zum Erhalt einer für den gesamten Bildungssektor wichtigen
 Privatschule zeitlich begrenzte Beiträge in Form von zinslosen Darlehen gewähren.
 4
 Das Nähere regelt die Verordnung.
-79 - 1.9.2007
+
+Fassung vom 5. Juni 2003 (GS 34.1134), in Kraft seit 1. August 2003.
+Fassung vom 5. Juni 2003 (GS 34.1134), in Kraft seit 1. August 2003.
+
+81 - 1.9.2008
+
+640
+
+30
+C.
 
 Schulbauten und -anlagen
 
 § 101
 Aufgaben der Trägerschaft
+1
 Die Schulbauten und -anlagen der öffentlichen Schulen des Kantons und der
 Einwohnergemeinden stehen in der Regel im Eigentum der Trägerschaft. Sie
 werden von dieser erstellt, finanziert und unterhalten.
@@ -1656,12 +1685,8 @@ gegenseitig ab und stellen einander freien Schulraum gegen angemessenes
 Entgelt zur Verfügung.
 3
 Das Nähere regelt die Verordnung.
-
-1
-
 § 102
 Eigentum und Nutzung der Sekundarschulbauten und -anlagen
-1
 Die Grundstücke der Sekundarschulbauten und -anlagen befinden sich in der
 Regel im Eigentum der Standortgemeinden.
 2
@@ -1675,6 +1700,25 @@ Schulzeit unentgeltlich für ihre Zwecke nutzen.
 4
 Das Nähere regelt die Verordnung.
 
+640
+
+31
+meindegesetz) vom 28. Mai 19701 wird wie folgt geändert: ...2
+
+B.
+
+Aufhebung bisherigen Rechts
+
+§ 106
+Aufhebung von Gesetzen
+Es werden folgende Gesetze aufgehoben:
+a. Schulgesetz vom 26. April 1979 3 ;
+b. Gesetz über die Berufsbildung vom 10. Juni 1985 4 ;
+c. Gesetz über die Beteiligung an der Universität Basel vom 19. Januar 1976 5 ;
+d. Dekret zum Schulgesetz vom 3. Dezember 1979 6 .
+
+1
+
 Siebter Teil: Schlussbestimmungen
 A.
 
@@ -1684,30 +1728,8 @@ A.
 Änderung des Personalgesetzes
 Das Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des
 Kantons (Personalgesetz) vom 25. September 1997 1 wird wie folgt geändert: ...2
-§ 104
-Änderung des Verwaltungsverfahrensgesetzes
-Das Verwaltungsverfahrensgesetz vom 13. Juni 1988 3 wird wie folgt geändert: ...4
-§ 105
-1
-2
-3
-4
 
-Änderung des Gemeindegesetzes
-
-GS 32.1008, SGS 150
-GS 34.666
-GS 29.677, SGS 175
-GS 34.666
-
-640
-
-31
-
-Das Gesetz über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz) vom 28. Mai 1970 1 wird wie folgt geändert: ...2
-
-B.
-
+C.
 I.7
 
 Übergangsbestimmungen
@@ -1725,10 +1747,28 @@ bestanden haben, können bis zu ihrer ordentlichen Auflösung gemäss den Richtu
 werden.
 § 109
 Unterrichtszeiten
-1
 Die Einführung umfassender Blockzeiten im Kindergarten und in der Primarschule hat innert 3 Jahren nach Inkrafttreten des Gesetzes zu erfolgen.
 2
 Einwohnergemeinden, welche für ihren Kindergarten oder ihre Primarschule von
+§ 12 Absatz 1 abweichende Unterrichtszeiten festlegen wollen, haben innert der
+
+1
+
+§ 104
+Änderung des Verwaltungsverfahrensgesetzes
+Das Verwaltungsverfahrensgesetz vom 13. Juni 1988 3 wird wie folgt geändert: ...4
+§ 105
+Änderung des Gemeindegesetzes
+Das Gesetz über die Organisation und die Verwaltung der Gemeinden (Ge1
+2
+3
+4
+
+GS 32.1008, SGS 150
+GS 34.666
+GS 29.677, SGS 175
+GS 34.666
+
 1
 2
 3
@@ -1737,28 +1777,6 @@ Einwohnergemeinden, welche für ihren Kindergarten oder ihre Primarschule von
 6
 7
 8
-
-§ 12 Absatz 1 abweichende Unterrichtszeiten festlegen wollen, haben innert der
-gleichen Frist das dafür gemäss § 12 Absatz 3 erforderliche Gemeindereglement
-zu erlassen.
-3
-Das Nähere regelt die Verordnung.
-
-Aufhebung bisherigen Rechts
-
-§ 106
-Aufhebung von Gesetzen
-Es werden folgende Gesetze aufgehoben:
-a. Schulgesetz vom 26. April 1979 3 ;
-b. Gesetz über die Berufsbildung vom 10. Juni 1985 4 ;
-c. Gesetz über die Beteiligung an der Universität Basel vom 19. Januar 1976 5 ;
-d. Dekret zum Schulgesetz vom 3. Dezember 1979 6 .
-
-C.
-
-640
-
-32
 
 GS 24.293, SGS 180
 GS 34.666
@@ -1769,21 +1787,26 @@ GS 27.245, SGS 640.1
 Ergänzung vom 14. Dezember 2005 (GS 35.901), rückwirkend in Kraft seit 1. August 2003.
 GS 27.169, SGS 640
 
-79 - 1.9.2007
+81 - 1.9.2008
 
+640
+
+32
+
+gleichen Frist das dafür gemäss § 12 Absatz 3 erforderliche Gemeindereglement
+zu erlassen.
+3
+Das Nähere regelt die Verordnung.
 § 110
 Sekundarschulen im Laufental
+1
 Das Anforderungsniveau P der Sekundarschulkreise Laufen und Zwingen wird
 aufgrund des Staatsvertrages der Kantone Solothurn und Basel-Landschaft vom
 13. November 2001 über die Führung des Regionalen Gymnasiums LaufentalThierstein längstens bis zum 31. Juli 2010 am Gymnasium Laufen geführt.
 2
 Der bisherige Sekundarschulkreis Grellingen-Duggingen wird auf Ende Schuljahr 2003/04 1 aufgelöst.
-
-1
-
 § 111
 Schulräte
-1
 Die bisherigen Schulpflegen und Aufsichtskommissionen werden mit Inkrafttreten des Bildungsgesetzes zu Schulräten.
 2
 Die Amtsperiode der Schulpflegen, welche am 31. Dezember 2003 ablaufen
@@ -1796,37 +1819,20 @@ neu gebildeten Sekundarschulen zuständig.
 4
 Die gemäss Schulgesetz vom 26. April 1979 2 ausschliesslich für Realschulen
 zuständigen Schulpflegen werden mit Inkrafttreten des Bildungsgesetzes aufgelöst.
+1
+
 § 112
 Bildungsrat
+1
 Die Amtszeit des Erziehungsrates und des Berufsbildungsrates läuft am 31. Juli
 2003 aus.
 2
 Die 1. Amtsperiode des Bildungsrates beginnt am 1. August 2003.
-
-1
-
 II.3
-
-Sekundarschulbauten und -anlagen
-
-§ 112a4
-Eigentum
-Die von der Sekundarschule genutzten Schulbauten und -anlagen stehen wäh1
-2
-3
-4
-
-31. Juli 2004
-GS 27.169, SGS 640
-Ergänzung vom 14. Dezember 2005 (GS 35.901), rückwirkend in Kraft seit 1. August 2003.
-Ergänzung vom 14. Dezember 2005 (GS 35.901), rückwirkend in Kraft seit 1. August 2003.
 
 640
 
-33
-
-rend der Dauer der Annuitätenzahlungen, jedoch höchstens bis zu ihrer Übernahme durch den Kanton, im Eigentum der Einwohnergemeinden.
-§ 112b 1 Aufgaben des Kantons
+§ 112b1 Aufgaben des Kantons
 Der Kanton als Schulträger hat in Bezug auf die von ihm genutzten Sekundarschulbauten und -anlagen folgende Aufgaben:
 a. er leistet den Einwohnergemeinden bis zur Übernahme jährliche Beiträge
 (Annuitäten) an die bisherigen Sekundarschulbauten und -anlagen für die
@@ -1841,7 +1847,8 @@ welche die Sekundarschule zusätzlich benötigt;
 e. er erstellt für die Sekundarschule ein Entwicklungs- und Investitionsprogramm;
 f. er stellt den Gemeinden die Sekundarschulbauten und -anlagen sowie die
 zugehörigen Sportplätze ausserhalb der Schulzeit unentgeltlich zur Verfügung.
-§ 112c 2 Aufgaben der Einwohnergemeinden
+§ 112c2
+Aufgaben der Einwohnergemeinden
 Die Einwohnergemeinden als Eigentümerinnen der von der Sekundarschule
 genutzten Schulbauten und -anlagen haben folgende Aufgaben:
 a. sie planen und errichten die von der Sekundarschule genutzten Schulbauten
@@ -1852,12 +1859,33 @@ d. sie unterhalten, ersetzen und erneuern das Schulmobiliar;
 e. sie stellen das Haus- und Reinigungspersonal an;
 f. sie stellen den Sekundarschulen kommunale Sportanlagen, insbesondere
 Frei- und Hallenbäder sowie Kunsteisbahnen, unentgeltlich zur Verfügung.
-3
 
-§ 112d
-Kommission
+Sekundarschulbauten und -anlagen
+
+§ 112a 4 Eigentum
+Die von der Sekundarschule genutzten Schulbauten und -anlagen stehen während der Dauer der Annuitätenzahlungen, jedoch höchstens bis zu ihrer Übernahme durch den Kanton, im Eigentum der Einwohnergemeinden.
 1
-Der Regierungsrat wählt für die Belange der Planung, Realisation und Koordina1
+2
+3
+4
+
+33
+
+31. Juli 2004
+GS 27.169, SGS 640
+Ergänzung vom 14. Dezember 2005 (GS 35.901), rückwirkend in Kraft seit 1. August 2003.
+Ergänzung vom 14. Dezember 2005 (GS 35.901), rückwirkend in Kraft seit 1. August 2003.
+
+§ 112d 3 Kommission
+Der Regierungsrat wählt für die Belange der Planung, Realisation und Koordination von Schulbauten eine Fachkommission aus 7 - 9 Mitgliedern.
+2
+Die Fachkommission berät und unterstützt die Einwohnergemeinden in Fragen
+der Sekundarschulbauten und -anlagen und stellt der Bildungs-, Kultur- und
+Sportdirektion zu allen diesbezüglichen Entscheiden Antrag.
+
+1
+
+1
 2
 3
 
@@ -1865,20 +1893,14 @@ Ergänzung vom 14. Dezember 2005 (GS 35.901), rückwirkend in Kraft seit 1. Augu
 Ergänzung vom 14. Dezember 2005 (GS 35.901), rückwirkend in Kraft seit 1. August 2003.
 Ergänzung vom 14. Dezember 2005 (GS 35.901), rückwirkend in Kraft seit 1. August 2003.
 
-79 - 1.9.2007
+81 - 1.9.2008
 
 640
 
 34
-
-tion von Schulbauten eine Fachkommission aus 7 - 9 Mitgliedern.
-Die Fachkommission berät und unterstützt die Einwohnergemeinden in Fragen
-der Sekundarschulbauten und -anlagen und stellt der Bildungs-, Kultur- und
-Sportdirektion zu allen diesbezüglichen Entscheiden Antrag.
 3
-Das Nähere regelt der Regierungsrat.
 
-2
+Das Nähere regelt der Regierungsrat.
 
 III.1
 
@@ -1908,6 +1930,7 @@ Unterhaltsbeiträge
 
 § 112f4
 Unterhaltsbeitrag bis Ende 2003
+1
 Für den Unterhalt der von der Sekundarschule genutzten Schulbauten und
 Schulanlagen entrichtet der Kanton vom 1. August 2003 bis 31. Dezember 2003
 einen pauschalen Unterhaltsbeitrag pro Klasse.
@@ -1916,11 +1939,14 @@ Der Unterhaltsbeitrag für bisherige Sekundarschulbauten und -anlagen entspricht
 3
 Der Unterhaltsbeitrag für bisherige Realschulbauten und -anlagen beträgt 80%
 des Betrages gemäss § 112g Absatz 2.
+§ 112g 5 Unterhaltsbeitrag ab 2004 für bisherige Sekundarschulbauten
 1
-
-§ 112g5 Unterhaltsbeitrag ab 2004 für bisherige Sekundarschulbauten
+Für den Unterhalt der von der Sekundarschule genutzten bisherigen Sekundarschulbauten und -anlagen entrichtet der Kanton ab 1. Januar 2004 einen
+pauschalen jährlichen Unterhaltsbeitrag pro Klasse. Massgebend ist die Anzahl
+der Klassen am 1. Februar des laufenden Jahres.
+2
+Der Unterhaltsbeitrag beträgt 34'000 Fr. pro Klasse.
 1
-Für den Unterhalt der von der Sekundarschule genutzten bisherigen Sekund1
 2
 3
 4
@@ -1932,16 +1958,12 @@ Ergänzung vom 14. Dezember 2005 (GS 35.901), rückwirkend in Kraft seit 1. Augu
 Ergänzung vom 14. Dezember 2005 (GS 35.901), rückwirkend in Kraft seit 1. August 2003.
 Ergänzung vom 14. Dezember 2005 (GS 35.901), rückwirkend in Kraft seit 1. August 2003.
 
-640
-
 35
 
-arschulbauten und -anlagen entrichtet der Kanton ab 1. Januar 2004 einen
-pauschalen jährlichen Unterhaltsbeitrag pro Klasse. Massgebend ist die Anzahl
-der Klassen am 1. Februar des laufenden Jahres.
-2
-Der Unterhaltsbeitrag beträgt 34'000 Fr. pro Klasse.
+640
+
 3
+
 Verändert sich der Landesindex der Konsumentenpreise um mehr als 10
 Punkte (Stand 1. Januar 2004: 102.5), so wird der Unterhaltsbeitrag im folgenden
 Jahr auf den Indexstand vom November des Vorjahres angepasst.
@@ -1957,7 +1979,6 @@ Der Unterhaltsbeitrag ab 1. Januar 2006 entspricht demjenigen gemäss § 112g
 Absätze 2 und 3.
 § 112i2
 Auszahlung
-1
 Die Auszahlung des Rests der Unterhaltsbeiträge für 2003 - 2005 erfolgt 30
 Tage nach Eintritt der Rechtskraft der Änderung dieses Gesetzes vom 14. Dezember 2005.
 2
@@ -1966,10 +1987,10 @@ a. für die bisherigen Sekundarschulbauten und -anlagen jeweils per 30. Juni des
 laufenden Jahres,
 b. für die bisherigen Realschulbauten und -anlagen jeweils per 31. August des
 laufenden Jahres.
-3
 
-§ 112k
-Verwendung
+1
+
+§ 112k 3 Verwendung
 Die Einwohnergemeinden verwenden die Unterhaltsbeiträge für folgende
 Zwecke:
 a. Personalkosten für Haus-, Reinigungs- und Verwaltungspersonal;
@@ -1978,8 +1999,14 @@ c. Anschaffung und Unterhalt von Haus- und Gartengeräten und -maschinen;
 d. Reinigungs- und Unterhaltsmaterialien;
 e. Wasser, Abwasser, Energie und Entsorgungskosten;
 f. Sachversicherungen;
+g. Unterhalt und Ersatz von Schulmobiliar.
 
 1
+
+2
+
+Sie erstatten dem Kanton auf Verlangen Bericht über die zweckgerichtete
+Verwendung der Unterhaltsbeiträge gemäss Absatz 1 Buchstaben b und g.
 
 1
 2
@@ -1989,17 +2016,11 @@ Ergänzung vom 14. Dezember 2005 (GS 35.901), rückwirkend in Kraft seit 1. Augu
 Ergänzung vom 14. Dezember 2005 (GS 35.901), rückwirkend in Kraft seit 1. August 2003.
 Ergänzung vom 14. Dezember 2005 (GS 35.901), rückwirkend in Kraft seit 1. August 2003.
 
-79 - 1.9.2007
+81 - 1.9.2008
 
 640
 
 36
-g. Unterhalt und Ersatz von Schulmobiliar.
-
-2
-Sie erstatten dem Kanton auf Verlangen Bericht über die zweckgerichtete
-Verwendung der Unterhaltsbeiträge gemäss Absatz 1 Buchstaben b und g.
-
 V.1
 
 Miete
@@ -2026,53 +2047,14 @@ Eintritt der Rechtskraft der Änderung dieses Gesetzes vom 14. Dezember 2005.
 Die Auszahlung des Mietzinses für die folgenden Jahre erfolgt jeweils per 31.
 August für das laufende Jahr.
 
-1
-
-§ 112n 4 Miete für Schulbauten des Kantons
-1
-Einwohnergemeinden, die für ihre Schulen Schulbauten und -anlagen des
-Kantons nutzen, entrichten dem Kanton einen pauschalen jährlichen Mietzins von
-31'000 Fr. pro Klasse.
-2
-Verändert sich der massgebliche Zinssatz von 3.25 Prozent (Zinssatz der
-Basellandschaftlichen Kantonalbank für 1. Hypotheken für Wohnbauten), erfolgt
-auf Beginn des nächsten Jahres eine Anpassung des Mietzinses. Dabei kommt
-der durchschnittliche Zinssatz der Vorjahres zur Anwendung.
-3
-Beschränkt sich die Nutzung ausschliesslich auf einzelne Klassenzimmer,
-Spezialräume oder auf kurze Zeiträume wird eine Reduktion der Miete vor1
-2
-3
-4
-
-Ergänzung vom 14. Dezember 2005 (GS 35.901), rückwirkend in Kraft seit 1. August 2003.
-Ergänzung vom 14. Dezember 2005 (GS 35.901), rückwirkend in Kraft seit 1. August 2003.
-Ergänzung vom 14. Dezember 2005 (GS 35.901), rückwirkend in Kraft seit 1. August 2003.
-Ergänzung vom 14. Dezember 2005 (GS 35.901), rückwirkend in Kraft seit 1. August 2003.
-
 640
 
 37
-genommen. Das Nähere regelt der Regierungsrat.
-
-VI.
-
-1
+VI.1
 
 Rückerstattung
 
-640
-
-38
-D.1
-
-Inkrafttreten
-
-§ 113
-Inkrafttreten
-Das Gesetz tritt mit Beginn des Schuljahres 2003/04 2 in Kraft.
-
-§ 112o2 Rückerstattungen der Einwohnergemeinden
+§ 112o 2 Rückerstattungen der Einwohnergemeinden
 1
 Die Einwohnergemeinden eines Sekundarschulkreises erstatten dem Kanton
 die Zahlungen zurück, die dieser als Unterhaltsbeitrag und als Mietzins für
@@ -2088,14 +2070,42 @@ a. die Anzahl der Klassen am 1. Februar des laufenden Jahres,
 b. der Mietzins am 1. Februar des laufenden Jahres,
 c. die Anzahl der Schülerinnen und Schüler am 1. November des Vorjahres,
 d. die Anzahl Einwohnerinnen und Einwohner am 31. Dezember des Vorjahres.
-§ 112p 3 Beginn und Fälligkeit
+
 1
+
+§ 112n4 Miete für Schulbauten des Kantons
+1
+Einwohnergemeinden, die für ihre Schulen Schulbauten und -anlagen des
+Kantons nutzen, entrichten dem Kanton einen pauschalen jährlichen Mietzins von
+31'000 Fr. pro Klasse.
+2
+Verändert sich der massgebliche Zinssatz von 3.25 Prozent (Zinssatz der
+Basellandschaftlichen Kantonalbank für 1. Hypotheken für Wohnbauten), erfolgt
+auf Beginn des nächsten Jahres eine Anpassung des Mietzinses. Dabei kommt
+der durchschnittliche Zinssatz der Vorjahres zur Anwendung.
+3
+Beschränkt sich die Nutzung ausschliesslich auf einzelne Klassenzimmer,
+Spezialräume oder auf kurze Zeiträume wird eine Reduktion der Miete vorgenommen. Das Nähere regelt der Regierungsrat.
+
+1
+2
+3
+4
+
+Ergänzung vom 14. Dezember 2005 (GS 35.901), rückwirkend in Kraft seit 1. August 2003.
+Ergänzung vom 14. Dezember 2005 (GS 35.901), rückwirkend in Kraft seit 1. August 2003.
+Ergänzung vom 14. Dezember 2005 (GS 35.901), rückwirkend in Kraft seit 1. August 2003.
+Ergänzung vom 14. Dezember 2005 (GS 35.901), rückwirkend in Kraft seit 1. August 2003.
+
+§ 112p 3 Beginn und Fälligkeit
 Die Rückerstattung ist erstmals für das Jahr 2006 geschuldet.
 2
 Die Rückerstattung ist jeweils am 31. August für das laufende Jahr fällig. Sie
 wird mit den Zahlungen für Unterhalt und Miete verrechnet.
-§ 112q4 Untersuchung und Aufhebung der Rückerstattung
+
 1
+
+§ 112q 4 Untersuchung und Aufhebung der Rückerstattung
 Der Regierungsrat berücksichtigt die Auswirkungen der §§ 112o und 112p in der
 Untersuchung, die er zusammen mit den Gemeinden hinsichtlich der Auswirkungen neuer Verfassungs-, Gesetzes- und Verordnungsbestimmungen von Bund
 und Kanton auf die Finanzen von Kanton und Gemeinden gemäss § 9 des
@@ -2103,6 +2113,7 @@ Finanzausgleichsgesetzes 5 durchzuführen hat.
 2
 Er wirkt darauf hin, dass die §§ 112o und 112p auf den 31. Dezember 2008 hin
 aufgehoben werden.
+1
 
 1
 2
@@ -2116,7 +2127,18 @@ Ergänzung vom 14. Dezember 2005 (GS 35.901), rückwirkend in Kraft seit 1. Augu
 Ergänzung vom 14. Dezember 2005 (GS 35.901), rückwirkend in Kraft seit 1. August 2003.
 GS 34.1130, SGS 185
 
-79 - 1.9.2007
+81 - 1.9.2008
+
+640
+
+38
+D. 1
+
+Inkrafttreten
+
+§ 113
+Inkrafttreten
+Das Gesetz tritt mit Beginn des Schuljahres 2003/04 2 in Kraft.
 
 1
 2
