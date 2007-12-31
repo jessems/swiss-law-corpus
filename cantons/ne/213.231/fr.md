@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "213.231"
 title: "Règlement d'application de l'ordonnance réglant le placement d'enfants à des fins d'entretien et en vue d'adoption"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/58919/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/58920/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11151"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de l'ordonnance réglant le placement d'enfants
 à des fins d'entretien et en vue d'adoption (RAOPEE)
 
 Etat au
-24 mai 2006
+1er janvier 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l’article 316 du code civil suisse1);
@@ -68,7 +68,7 @@ RSN 211.1
 4)
 RSN 213.31
 5)
-Teneur selon A du 24 mai 2006
+Teneur selon A du 24 mai 2006 (FO 2006 N°39)
 
 1
 
@@ -79,13 +79,14 @@ Champ
 d’application et
 principes
 
-Art. 4 1Les lieux de placement chez des particuliers, autres que les père et
+Art. 46) 1Les lieux de placement chez des particuliers, autres que les père et
 mère, ainsi que les conditions d’autorisation et de surveillance sont définis aux
 articles 4 à 12 de l’ordonnance.
 2
 
-Un lieu de placement ne peut accueillir, à titre payant ou gratuit, plus de trois
-enfants simultanément, sauf s’ils sont de la même fratrie.
+Un lieu de placement ne peut accueillir, à titre payant ou gratuit, plus de 5
+enfants simultanément dont 3 au maximum non scolarisés, sauf s'ils sont de la
+même fratrie.
 Placement
 Art. 5 Sur demande du service des étrangers, l’autorité procède à une
 d’enfants de
@@ -120,8 +121,8 @@ Ne sont notamment pas soumises à autorisation:
 autorité;
 – les institutions spécialisées soumises à la loi sur l’aide financière aux
 établissements spécialisés pour enfants et adolescents, du 22 novembre
-19676), et à la loi sur les mesures en faveur des invalides, du 11 décembre
-19727);
+19677), et à la loi sur les mesures en faveur des invalides, du 11 décembre
+19728);
 – les organisations de jeunesse, telles que mouvement scout, unions
 chrétiennes de jeunes gens, organisations de vacances et de camps,
 mouvements de jeunesse des Eglises reconnues, clubs sportifs et culturels,
@@ -131,20 +132,23 @@ aux membres d’une association.
 
 Les bâtiments abritant des camps et colonies de vacances ne sont pas
 soumis à autorisation.
+
+6)
+7)
+8)
+
+2
+
+Teneur selon A du 28 novembre 2007 (FO 2007 N° 91)
+RSN 832.10
+RSN 820.22
+
+213.231
 4
 
 Les institutions non soumises à autorisation, au sens du présent règlement,
 sont tenues de prendre toutes mesures utiles et nécessaires au respect et à la
 protection de l’enfant.
-6)
-7)
-
-2
-
-RSN 832.10
-RSN 820.22
-
-213.231
 Surveillance
 
 Art. 7 1Les institutions soumises à autorisation font l’objet d’une surveillance
@@ -168,7 +172,7 @@ ses objectifs.
 
 Espace
 
-Art. 9 1L’espace, la lumière et les équipements doivent être suffisants pour
+Art. 99) 1L’espace, la lumière et les équipements doivent être suffisants pour
 permettre aux enfants d’évoluer, aux parents d’être accueillis et au personnel
 de travailler.
 2
@@ -177,11 +181,11 @@ Pour les enfants de moins de trois ans, un lieu de repos séparé doit être
 aménagé.
 3
 
-Le personnel doit bénéficier d’une pièce séparée de l’espace réservé aux
+Le personnel doit bénéficier d’un espace séparé de l’espace réservé aux
 enfants.
 4
 
-Chaque enfant doit bénéficier d’un espace intérieur d’au moins 4 m2; ne sont
+Chaque enfant doit bénéficier d’un espace intérieur d’au moins 3 m2; ne sont
 pas pris en considération les meubles, la buanderie, la cuisine, l’espace
 réservé au personnel, les sanitaires, le lieu de repos des enfants, les corridors,
 la cave, les sous-sols et autres lieux de passage.
@@ -196,40 +200,44 @@ Personnel
 d’encadrement
 des enfants
 
-Art. 11 1Les enfants doivent être pris en charge selon un taux d’encadrement
-correspondant aux tranches d’âge suivantes:
-–
-–
-–
-–
-
-un adulte pour 4 enfants accueillis de moins de 12 mois;
-un adulte pour 6 enfants accueillis de 12 à 23 mois;
-un adulte pour 8 enfants accueillis de 24 à 35 mois;
-un adulte pour 10 enfants accueillis dès 36 mois.
-
+Art. 1110) 1Les enfants doivent être pris en charge selon un taux
+d’encadrement correspondant aux tranches d’âge suivantes:
+– un adulte pour 5 enfants accueillis de moins de 24 mois;
+– un adulte pour 8 enfants accueillis de 24 à 48 mois;
+– un adulte pour 15 enfants accueillis dès 48 mois.
 2
 
 Le taux d’encadrement des enfants est déterminé en fonction du nombre
 d’enfants accueillis, dans toutes les tranches d’âge, à compter de la catégorie
-des enfants de moins de 12 mois.
+des enfants de moins de 24 mois.
 3
 
 Le personnel doit correspondre en tout temps au taux d’encadrement.
 
 4
 
-Les stagiaires ne sont pas pris en compte pour déterminer le taux
-d’encadrement des enfants.
+Les stagiaires, les apprenantes et les apprenants ne sont pas pris en compte
+pour déterminer le taux d’encadrement des enfants.
+
+9)
+10)
+
+Teneur selon A du 28 novembre 2007 (FO 2007 N° 91)
+Teneur selon A du 28 novembre 2007 (FO 2007 N° 91)
+
+3
+
+213.231
+5
+
+La direction de l’institution doit assurer selon les activités proposées un
+encadrement des enfants adapté à leur âge et à leur autonomie.
 Dérogations
 
 Art. 12 Exceptionnellement, et selon l’âge des enfants accueillis, l’autorité
 peut accorder des dérogations relatives au taux d’encadrement ou à l’espace
 intérieur prévu.
 
-3
-
-213.231
 Mesures de
 sécurité
 
@@ -274,20 +282,32 @@ Formation du
 personnel
 d’encadrement
 
-Art. 18 1Le directeur ou la directrice d’un lieu d’accueil doit être au bénéfice
+Art. 1811) 1Le directeur ou la directrice d’un lieu d’accueil doit être au bénéfice
 d’une formation spécifique d’une école reconnue.
 2
 
 Le personnel d’encadrement des enfants dans les lieux d’accueil doit être au
 bénéfice d’un diplôme d’éducatrice ou d’éducateur de la petite enfance, délivré
 par une école reconnue ou d’un titre jugé équivalent.
+3
 
+Les titulaires d’un certificat fédéral de capacité d'assistant socio-éducatif ou
+d'assistante socio-éducative (CFC ASE) sont intégrés au personnel
+d’encadrement des enfants.
+
+11)
+
+4
+
+Teneur selon A du 28 novembre 2007 (FO 2007 N° 91)
+
+213.231
 Section 4: Exigences spécifiques aux lieux d’accueil à temps d’ouverture
 restreint
 Définition
 
-Art. 19 Sont des lieux d’accueil à temps d’ouverture restreint les institutions
-qui ne sont pas ouvertes en continu et qui ne proposent pas de repas principal.
+Art. 1912) Sont des lieux d’accueil à temps d’ouverture restreint les institutions
+qui ne sont pas ouvertes en continu.
 
 Concept
 institutionnel
@@ -302,19 +322,14 @@ personnel
 Art. 21 Le directeur ou la directrice du lieu d’accueil doit être au bénéfice
 d’une formation en lien avec l’enfance et l’activité proposée.
 
-4
-
-213.231
 CHAPITRE 4
 Procédure
 Demandes
-Art. 22 1Les demandes d’autorisation et de renouvellement sont soumises à
-d’autorisation et de l’autorité sur la base de formules ad hoc accompagnées d’un extrait du casier
-renouvellement
+d’autorisation
 
-judiciaire et d’un certificat médical de tout le personnel, y compris de la
-direction.
-
+Art. 2213) 1Les demandes d’autorisation sont soumises à l’autorité sur la base
+de formules ad hoc accompagnées d’un extrait du casier judiciaire et d’un
+certificat médical de tout le personnel, y compris de la direction.
 2
 
 De plus, pour les lieux de placement en institutions, les demandes sont
@@ -322,8 +337,8 @@ accompagnées d’un concept institutionnel et du contrat de travail de chaque
 employé.
 Enquête préalable
 
-Art. 23 L’autorité effectue une enquête préalable portant sur les lieux
-d’accueil avant de délivrer ou de renouveler une autorisation.
+Art. 2314) L’autorité effectue une enquête préalable portant sur les lieux
+d’accueil avant de délivrer une autorisation.
 
 Avis d’expert
 
@@ -339,8 +354,7 @@ l’institution.
 Durée de
 l’autorisation
 
-Art. 26 L’autorisation est valable deux ans. Selon les circonstances, sa durée
-peut être restreinte.
+Art. 2615) L’autorisation est valable pour une durée indéterminée.
 
 Affichage de
 l’autorisation
@@ -350,9 +364,9 @@ Art. 27 L’autorisation est affichée visiblement dans les lieux d’accueil.
 Devoir
 d’information
 
-Art. 28 La direction doit, en tout temps, communiquer à l’autorité toute
-modification ayant une incidence sur l’activité, l’organisation, le personnel et
-les enfants du lieu d’accueil.
+Art. 2816) La direction doit, en tout temps, communiquer à l’autorité toute
+modification ayant une incidence sur l’autorisation, l’activité, l’organisation, le
+personnel et les enfants du lieu d’accueil.
 
 Retrait
 d’autorisation
@@ -367,13 +381,28 @@ Art. 30
 
 La surveillance s’exerce conformément à l’article 19 de l’ordonnance.
 
+12)
+
+Teneur selon A du 28 novembre 2007 (FO 2007 N° 91)
+Teneur selon A du 28 novembre 2007 (FO 2007 N° 91)
+14)
+Teneur selon A du 28 novembre 2007 (FO 2007 N° 91)
+15)
+Teneur selon A du 28 novembre 2007 (FO 2007 N° 91)
+16)
+Teneur selon A du 28 novembre 2007 (FO 2007 N° 91)
+13)
+
+5
+
+213.231
 2
 
 Le rapport est communiqué à la direction du lieu d’accueil concerné.
 
 Emolument
 
-Art. 318) Un émolument de 700 francs est perçu à chaque demande
+Art. 3117) Un émolument de 700 francs est perçu à chaque demande
 d’enquête sociale en vue d’adoption.
 
 Voies de droit
@@ -387,25 +416,16 @@ Tribunal administratif.
 3
 
 La procédure de recours est régie par la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19799).
+administratives (LPJA), du 27 juin 197918).
 
-8)
-9)
-
-Teneur selon A du 10 décembre 2003 (FO 2003 N° 96)
-RSN 152.130
-
-5
-
-213.231
 CHAPITRE 5
 Dispositions finales
 Abrogation
 
 Art. 33 L’arrêté d’exécution de l’ordonnance fédérale réglant le placement
-d’enfants, du 28 octobre 198710), ainsi que l’arrêté concernant la perception
+d’enfants, du 28 octobre 198719), ainsi que l’arrêté concernant la perception
 d’émoluments pour les rapports d’enquête sociale établis en vue d’adoption ou
-de placement en vue d’adoption, du 5 juin 199711), sont abrogés.
+de placement en vue d’adoption, du 5 juin 199720), sont abrogés.
 
 Entrée en vigueur
 
@@ -420,10 +440,14 @@ Le présent règlement entre immédiatement en vigueur.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-10)
-11)
+17)
+
+Teneur selon A du 10 décembre 2003 (FO 2003 N° 96)
+RSN 152.130
+19)
+RLN XIII 76
+20)
+FO 1997 N° 44
+18)
 
 6
-
-RLN XIII 76
-FO 1997 N° 44
