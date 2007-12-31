@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "173.33"
 title: "LOI sur la rémunération et les pensions des juges cantonaux"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/98195/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/98207/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19250"
 format: "pdf"
 ---
@@ -27,11 +27,13 @@ vu le projet de loi présenté par le Conseil d'Etat
 décrète
 
 Art. 1
-Salaire 1, 2, 4, 8, 9, 10, 11
+Salaire 1, 2, 4, 8, 9, 10, 11, 13
 1
-Les juges cantonaux reçoivent un salaire annuel correspondant à 113,5 pour cent du salaire maximum découlant des
-articles 49, alinéas 2 et 3 (sans application de l'art. 51), de la loi du 9 juin 1947 sur le statut général des fonctions publiques
-cantonales A, en tenant compte du renchérissement (cf. art. 25, al. 1 et 2 LPers B).
+Les juges cantonaux exerçant leur fonction à temps complet reçoivent un salaire annuel correspondant à 113.5 pour cent
+du salaire maximum découlant des articles 49, alinéas 2 et 3 (sans application de l’art. 51), de la loi du 9 juin 1947 sur le
+statut général des fonctions publiques cantonales A, en tenant compte du renchérissement (cf. art. 25, al. 1 et 2 LPers B). Les
+juges cantonaux qui exercent leur fonction à temps partiel reçoivent un salaire proportionnel à celui prévu pour les juges
+cantonaux exerçant leur fonction à temps complet.
 2
 
 Les articles 28 et 30 à 33 de la loi sur le personnel de l'Etat de Vaud s'appliquent par analogie.
@@ -46,45 +48,33 @@ Art. 2
 Le président du Tribunal cantonal reçoit une indemnité annuelle de deux mille francs.
 
 Art. 2a
-Prévoyance professionnelle, cotisations 8, 10, 11
+Prévoyance professionnelle 8, 10, 11, 13
 1
-Les juges cantonaux versent à l'Etat une cotisation de 9 pour cent de leur salaire à titre de participation à leur prévoyance
-professionnelle.
+Les juges cantonaux sont affiliés à la Caisse de pensions de l’Etat de Vaud.
 Art. 2b 8, 10
 
 …
 
-Prévoyance garantie par l'Etat 3, 6, 7, 8
-a) Pension du juge cantonal
-1
-Les juges cantonaux ont droit à une pension lorsque:
-a. ils doivent résigner leur charge pour raison de santé;
-b. ils ne sont pas réélus après avoir exercé leur charge pendant quatre ans au moins;
-c. ils doivent résigner leur charge à l'âge de 65 ans, en application de l'article 48, alinéa 2, OJV A;
-d. ils quittent volontairement leur charge après l'avoir exercée pendant quinze ans au moins.
 Art. 3
+Indemnité en cas de non réélection 3, 6, 7, 8, 13
+1
+Le juge cantonal qui n’est pas réélu sans sa faute et sans avoir droit à une pension immédiate obtient une indemnité de
+départ calculée comme suit :
+–
+–
+
+une année du salaire annuel prévu à l’article 1 s’il a siégé moins de cinq ans consécutivement ;
+deux ans du salaire annuel prévu à l’article 1 s’il a siégé plus de cinq ans consécutivement.
+
+173.33
+
+L. rémunération des juges cantonaux
 
 2
 
 …
 
-Art. 4 7, 8, 11
-1
-
-La pension est égale à 50% du dernier salaire annuel touché conformément à l'article 1er, alinéa 1.
-
-2
-
-Si le juge a exercé sa charge plus de huit ans, le taux de 50 % est augmenté d'un pour cent pour chaque année en plus; il
-ne peut être supérieur à 55 %.
-3
-
-Si le juge a exercé sa charge moins de huit ans, dans le cas de l'article 3, alinéa 1, lettres b et c, le taux de 50 % est réduit
-d'un pour cent par année en moins.
-4
-
-Les fractions d'année comptent pour une année pleine.
-
+Art. 4 7, 8, 11, 13 …
 Art. 4a 3, 8
 
 …
@@ -93,114 +83,23 @@ Art. 5 3, 8
 
 …
 
-b) Pension de conjoint ou de partenaire enregistré
-Art. 6 8, 12
-1
-Le conjoint ou le partenaire enregistré d'un juge cantonal décédé en fonction ou alors qu'il était pensionné reçoit une
-pension durant sa viduité,
-a. s'il a un ou plusieurs enfants donnant droit à une pension d'enfant selon l'article 7;
-b. s'il a 45 ans révolus;
-c. s'il est invalide et a droit à une demi-rente de l'assurance-invalidité fédérale au moins.
+Art. 6 8, 12, 13 …
+Art. 6a 8, 12, 13 …
+Art. 6b 8, 12, 13 …
+Art. 7 3, 8, 13
 
-173.33
+…
 
-L. rémunération des juges cantonaux
-
-2
-
-La pension est égale à 60 % de la pension dont bénéficiait le juge ou dont il aurait bénéficié à la date de son décès s'il était
-devenu invalide.
-3
-
-Lorsque le mariage ou le partenariat enregistré a été contracté par un juge cantonal pensionné avec une personne d'au
-moins quinze ans plus jeune que lui, la pension, calculée selon l'alinéa 2, est réduite de 3 % par année complète de
-différence d'âge dépassant quinze ans, mais de 50 % au maximum. Aucune déduction n'est opérée si un enfant est issu du
-mariage.
-Art. 6a 8, 12
-1
-
-Lorsqu'il n'a pas droit à une pension selon l'article 6, le conjoint ou le partenaire enregistré d'un juge cantonal obtient une
-allocation unique qui s'élève
-– au quadruple de la pension de conjoint ou de partenaire selon l'article 6, s'il n'a pas 35 ans révolus lors du décès;
-– quintuple, s'il a entre 35 et 40 ans révolus lors du décès;
-– au sextuple, s'il a plus de 40 ans révolus lors du décès.
-2
-
-L'allocation est réduite de moitié si le mariage ou le partenariat enregistré a duré moins d'une année.
-
-Art. 6b 8, 12
-1
-
-Le conjoint divorcé ou le partenaire avec lequel le partenariat enregistré a été dissous est assimilé au conjoint ou
-partenaire survivant, lorsque le mariage ou le partenariat avait duré plus de dix ans.
-2
-
-Toutefois, il n'a droit à des prestations que dans la mesure où le décès le prive d'une pension alimentaire que lui devait le
-juge cantonal décédé.
-c) Pension d'enfant
-Art. 7 3, 8
-1
-Une pension est versée pour l'enfant d'un juge cantonal pensionné ou décédé, jusqu'à ce qu'il atteigne 18 ans révolus ou 25
-ans révolus s'il est en apprentissage, aux études ou s'il bénéficie de prestations en espèces de l'assurance-invalidité fédérale.
-2
-
-La pension est égale à 20 % de la pension dont bénéficiait le juge cantonal ou dont il aurait bénéficié à la date de son
-décès s'il était devenu invalide (art. 3, al.1, lettre a).
 Art. 7a 3, 5, 8 …
-Art. 8 3, 8, 11, 12 d) Réduction
-1
-La pension d'un ancien juge cantonal, les pensions de conjoint, de partenaire enregistré ou d'enfant sont réduites dans la
-mesure où, globalement ou cumulées avec
-– le traitement de fonctions publiques ou le revenu d'une autre activité lucrative du juge,
-– les prestations résultant de la loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité Aou toute
-autre rente, pension, prestation financière en tenant lieu, reçue en raison d'une autre fonction ou activité, pour lesquelles
-les primes ou les cotisations ont été payées en tout ou en partie par l'employeur,
-– les prestations de l'assurance-accidents fédérale B, de l'assurance militaire Cou d'une autre assurance-maladie ou
-accidents obligatoire en vertu de la législation fédérale,
-– les prestations de l'assurance-invalidité Dou de l'assurance-vieillesse et survivants fédérale E, à l'exception des rentes de
-vieillesse,
-– elles excèdent le traitement d'un juge cantonal en fonction (art. 1, al. 1)
-2
+13
+Art. 8 3, 8, 11, 12, …
 
-La comparaison se fait entre prestations de même nature; les prestations en capital versées à la place d'une rente, d'une
-pension ou d'un autre montant périodique sont converties en rente pour le calcul de la réduction.
-3
+Art. 9 8, 11, 13 …
+Art. 10 3, 8, 11, 13…
+Art. 11 3, 8, 10, 13…
+13
+Art. 11a 3, 8, 10,…
 
-La réduction s'opère proportionnellement sur chaque prestation.
-
-4
-
-Le calcul de la réduction est révisé en cas
-– de modification de la situation de famille,
-– de naissance, modification ou suppression du droit à l'une des prestations mentionnées à l'alinéa 1.
-e) Indexation
-Art. 9 8, 11
-1
-Les pensions mentionnées aux articles 3 à 7 sont indexées dans la même mesure que les pensions servies aux autres
-magistrats et collaborateurs de l'Etat de Vaud.
-Art. 10 3, 8, 11 f) Prestation de départ
-1
-Le juge cantonal qui quitte sa charge sans avoir droit à une pension obtient une prestation de départ égale à 22% du
-dernier salaire annuel touché, multipliée par le nombre d'années de fonctions. Les fractions d'année sont prises en
-considération.
-2
-
-Les articles 71 à 73 de la loi sur la Caisse de pensions de l'Etat de Vaud As'appliquent par analogie au transfert et au
-versement de la créance.
-
-Tribunal cantonal et Tribunal administratif
-
-173.33
-
-Art. 11 3, 8, 10 g) Loi fédérale sur la prévoyance
-1
-Les juges cantonaux ont droit au minimum aux prestations obligatoires selon la loi fédérale sur la prévoyance
-professionnelle A.
-Art. 11a
-Information 3, 8, 10
-1
-L'ancien juge cantonal ou ses ayants droit fournissent au Département des finances, à sa demande, tous renseignements
-permettant d'appliquer la présente loi.
 Art. 12 6, 8
 
 …
@@ -223,6 +122,15 @@ modification conformément à la législation abrogée sous laquelle elles sont 
 
 L'article 9 leur est applicable.
 
+Art. 15a
+Dispositions transitoires de la révision du 12 juin 2007 13
+1
+Les pensions qui ont pris cours avant la date d’entrée en vigueur de la modification du 12 juin 2007 ainsi que celles qui en
+découleront sont servies conformément aux dispositions abrogées sous lesquelles elles sont nées.
+2
+
+Les dispositions abrogées par la modification du 12 juin 2007 restent applicables aux juges cantonaux déjà en fonction
+avant l’entrée en vigueur de celle-ci.
 Art. 16
 1
 
@@ -230,74 +138,85 @@ Le Conseil d'Etat est chargé de la publication et de l'exécution de la présen
 
 Entrée en vigueur : 01.01.1968
 
-Historique des modifications (Lr-JC)
+Tableau des modifications ( Lr-JC )
 
 173.33
 
 en vigueur
 Etat au 01.01.2007
 
-lien vers arborescence systématique
-actes liés
-
-Loi sur la rémunération et les pensions des juges cantonaux (Lr-JC)
-lien vers acte en vigueur
-
+Loi sur la rémunération et les pensions des juges cantonaux (LrJC)
 du 06.12.1967
 
 (RA/FAO 1967 347)
 
-Entrée en vigueur le 01.01.1968
-
-(RA/FAO 1967 347)
-
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 29.11.1967 am 520
 
+1er débat :
 29.11.1967 am 537
 
+2ème débat :
 06.12.1967 pm 749
 
 173.33-01
 
-modif. en bloc le 08.12.1971
-
-(RA/FAO 1971 329)
-
-ev le 01.01.1972
+modif. en
 
 (RA/FAO 1971 329)
 
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 06.12.1971 pm 259
 
+1er débat :
 06.12.1971 pm 300
 
+2ème débat :
 08.12.1971 pm 621
 
 Art.
 1
 
+En vigueur le
+
+Etat
 Modification
 
-173.33-02
+ev le 01.01.1968
+
+(RA/FAO 1967 347)
+
+ev le 01.01.1972
+
+(RA/FAO 1971 329)
+
+bloc le 08.12.1971
 
 Alinéa(s)
 1a
 
-modif. en bloc le 27.11.1974
-
 (RA/FAO 1974 293)
+
+173.33-02
+
+modif. en
+
+EMPL :
+18.11.1974 pm 75
+
+1er débat :
+18.11.1974 pm 121
+
+2ème débat :
+27.11.1974 am 404
+
+Art.
+1
+
+En vigueur le
+
+Etat
+Modification
 
 historique article
 
@@ -305,48 +224,24 @@ ev le 01.01.1975
 
 (RA/FAO 1974 293)
 
-EMPL :
-
-1er débat :
-
-2ème débat :
-
-18.11.1974 pm 75
-
-18.11.1974 pm 121
-
-27.11.1974 am 404
-
-Art.
-1
-
-173.33-03
+bloc le 27.11.1974
 
 Alinéa(s)
 1a
 
-Modification
-
-modif. en bloc le 24.05.1978
-
 (RA/FAO 1978 148)
 
-historique article
+173.33-03
 
-ev le 26.07.1978
-
-(RA/FAO 1978 148)
+modif. en
 
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 16.05.1978 pm 492
 
+1er débat :
 16.05.1978 pm 507
 
+2ème débat :
 24.05.1978 am 834
 
 Art.
@@ -360,6 +255,9 @@ Art.
 11
 11a
 
+En vigueur le
+
+Etat
 Modification
 Introduction
 Modification
@@ -370,13 +268,38 @@ Modification
 Modification
 Introduction
 
-173.33-04
+historique article
+
+ev le 26.07.1978
+
+(RA/FAO 1978 148)
+
+bloc le 24.05.1978
 
 Alinéa(s)
 
-modif. en bloc le 26.02.1979
-
 (RA/FAO 1979 62)
+
+173.33-04
+
+modif. en
+
+EMPL :
+20.02.1979 pm 2128
+
+1er débat :
+20.02.1979 pm 2166
+
+2ème débat :
+26.02.1979 am 2281
+
+Art.
+1
+
+En vigueur le
+
+Etat
+Modification
 
 historique article
 historique article
@@ -392,63 +315,49 @@ ev le 01.07.1979
 
 (RA/FAO 1979 62)
 
-EMPL :
-
-1er débat :
-
-2ème débat :
-
-20.02.1979 pm 2128
-
-20.02.1979 pm 2166
-
-26.02.1979 am 2281
-
-Art.
-1
-
-Modification
+bloc le 26.02.1979
 
 Alinéa(s)
 1a
 
-historique article
-
 173.33-05
 
-modif. en bloc le 26.11.1979
+modif. en
 
 (RA/FAO 1979 473)
+
+historique article
 
 ev le 01.01.1980
 
 (RA/FAO 1979 473)
 
+bloc le 26.11.1979
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 21.11.1979 am 220
 
+1er débat :
 21.11.1979 am 226
 
+2ème débat :
 26.11.1979 pm 327
 
 Art.
 7a
 
-Introduction
+En vigueur le
 
-173.33-06
+Etat
+Introduction
 
 Alinéa(s)
 2
 
-modif. en bloc le 12.12.1979
-
 historique article
+
+173.33-06
+
+modif. en
 
 (RA/FAO 1979 594)
 
@@ -456,66 +365,68 @@ ev le 01.01.1981
 
 (RA/FAO 1979 594)
 
+bloc le 12.12.1979
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 05.12.1979 am 788
 
+1er débat :
 10.12.1979 pm 969
 
+2ème débat :
 12.12.1979 am 995
 
 Art.
 3
 12
 
-Modification
-Modification
+En vigueur le
 
-173.33-07
+Etat
+Modification
+Modification
 
 Alinéa(s)
 
-modif. en bloc le 17.09.1980
+173.33-07
 
-historique article
-historique article
+modif. en
 
 (RA/FAO 1980 266)
+
+historique article
+historique article
 
 ev le 01.01.1981
 
 (RA/FAO 1980 266)
 
+bloc le 17.09.1980
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 10.09.1980 pm 1363
 
+1er débat :
 10.09.1980 pm 1412
 
+2ème débat :
 17.09.1980 am 1647
 
 Art.
 3
 4
 
-Modification
-Modification
+En vigueur le
 
-173.33-08
+Etat
+Modification
+Modification
 
 Alinéa(s)
 2
 1
 
-modif. en bloc le 18.06.1984
+173.33-08
+
+modif. en
 
 historique article
 historique article
@@ -523,28 +434,23 @@ historique article
 (RA/FAO 1984 195)
 
 ev le 01.01.1985
+3ème débat :
+18.06.1984 am 1780
 
 (RA/FAO 1984 195)
 
+bloc le 18.06.1984
 EMPL :
+30.05 1984 pm 1042
 
 1er débat :
-
-2ème débat :
-
-3ème débat :
-
-30.05 1984 pm
-1042
-
-30.5.84pm 1322,5.6.84 am1396,pm1425,12.6.84
+30.5.84pm 1322,5.6.84
+am1396,pm1425,12.6.84
 pm1522
 
-13.06.1984 am 1669, 13.06.1984 pm
-1699
-
-18.06.1984 am
-1780
+2ème débat :
+13.06.1984 am 1669,
+13.06.1984 pm 1699
 
 Art.
 Titre
@@ -570,153 +476,152 @@ Titre
 14
 15
 
+En vigueur le
+
+Etat
+Modification
+Modification
+Introduction
+Introduction
+Abrogation
+Modification
+Modification
+Abrogation
+Abrogation
+Introduction
+Introduction
+Modification
+Modification
+Abrogation
+Modification
+Modification
+Modification
+Modification
+Abrogation
+Abrogation
+Abrogation
+Modification
+
 Alinéa(s)
 
 2
 1 b,c
 
-Modification
-Modification
-Introduction
-Introduction
-Abrogation
-Modification
-Modification
-Abrogation
-Abrogation
-Introduction
-Introduction
-Modification
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Abrogation
-Abrogation
-Modification
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+(RA/FAO 1987 221)
 
 173.33-09
 
-(RA/FAO 1987 221)
-
-modif. en bloc le 02.06.1987
-
-(RA/FAO 1987 221)
-
-ev le 01.01.1987
+modif. en
 
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 25.05.1987 pm 913
 
+1er débat :
 25.05.1987 pm 936
 
+2ème débat :
 02.06.1987 am 1203
 
 Art.
 1
 
+En vigueur le
+
+Etat
 Modification
 
 historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+
+ev le 01.01.1987
+
+(RA/FAO 1987 221)
+
+bloc le 02.06.1987
 
 Alinéa(s)
 1
 
+(RA/FAO 1990 187)
+
 173.33-10
 
-(RA/FAO 1990 187)
-
-modif. en bloc le 29.05.1990
-
-(RA/FAO 1990 187)
-
-ev le 01.04.1990
+modif. en
 
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 22.05.1990 am 621
 
+1er débat :
 22.05.1990 am 658
 
+2ème débat :
 29.05.1990 am 831
 
 Art.
 1
 2a
 2b
-11
-11a
 
+En vigueur le
+
+Etat
 Modification
 Modification
 Abrogation
-Modification
-Modification
+
+historique article
+
+ev le 01.04.1990
+
+(RA/FAO 1990 187)
+
+bloc le 29.05.1990
 
 Alinéa(s)
 1
 
-173.33-11
-lien vers version 11
+historique article
+historique article
+historique article
 
-modif. en bloc le 18.01.2005
+Modification
+Modification
 
-historique article
-historique article
-historique article
-historique article
-historique article
+11
+11a
 
 (RA/FAO 04.02.2005)
 
-ev le 01.03.2005
+173.33-11
 
-(RA/FAO 24.03.2005)
+modif. en
 
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 08.12.2004 pm 5995
 
+1er débat :
 08.12.2004 pm 6145, 6146
 
+2ème débat :
 18.01.2005 am 6974
 
 Art.
@@ -728,6 +633,26 @@ Titre
 9
 10
 
+En vigueur le
+
+Etat
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+
+historique article
+historique article
+
+ev le 01.03.2005
+
+(RA/FAO 24.03.2005)
+
+bloc le 18.01.2005
+
 Alinéa(s)
 
 1
@@ -735,78 +660,10 @@ Alinéa(s)
 1
 
 173.33-12
-lien vers version 12
-
-Art.
-6
-6a
-6b
-8
-
-Alinéa(s)
-1,3
-1
-1
-
-173.33-13
-lien vers version 13
-
-Art.
-1
-2a
-3
-4
-6
-6a
-6b
-7
-
-Alinéa(s)
-1
-
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-
-modif. en bloc le 19.12.2006
 
 (RA/FAO 29.12.2006)
 
-Modification
-Modification
-Modification
-Modification
-
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-
-le 12.06.2007
-
-Modification
-Modification
-Modification
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-
-(RA/FAO 29.06.2007)
-lien vers texte FAO
+modif. en
 
 historique article
 historique article
@@ -817,37 +674,55 @@ historique article
 
 ev le 01.01.2007
 
+(RA/FAO 20.02.2007)
+
+bloc le 19.12.2006
+Art.
+6
+6a
+6b
+8
+
+Alinéa(s)
+1,3
+
+En vigueur le
+
+Etat
+Modification
+Modification
+Modification
+Modification
+
+1
+1
+
+173.33-13
+
+(RA/FAO 29.06.2007)
+
+modif. en
+
+historique article
+historique article
+historique article
+historique article
+
 ev le 01.01.2008
 
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-
-(RA/FAO 20.02.2007)
-lien vers texte FAO
-
-historique article
-historique article
-historique article
-historique article
-
 (RA/FAO 21.08.2007)
-lien vers texte FAO
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
+bloc le 12.06.2007
+Actes liés
+Art.
+1
+2a
+3
+4
+6
+6a
+6b
+7
 8
 9
 10
@@ -855,8 +730,22 @@ historique article
 11a
 15
 
-a
+173.33-14
 
+Alinéa(s)
+1
+
+En vigueur le
+
+Etat
+Modification
+Modification
+Modification
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
 Abrogation
 Abrogation
 Abrogation
@@ -864,12 +753,7 @@ Abrogation
 Abrogation
 Introduction
 
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
+a
 
 historique article
 historique article
@@ -877,6 +761,28 @@ historique article
 historique article
 historique article
 historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+
+(RA/FAO 30.12.2008)
+
+modif. en
+bloc le 17.12.2008
+
+Actes liés
+Art.
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
 
 Tableau des commentaires (Lr-JC)
 
@@ -884,43 +790,23 @@ Tableau des commentaires (Lr-JC)
 
 en vigueur
 
-actes liés
 lien vers acte en vigueur
 
 Loi sur la rémunération et les pensions des juges cantonaux (Lr-JC)
 du 06.12.1967
-Art. Préambule lien vers article
-Comm. A : Actuellement loi du 12.12.1979 d'organisation judiciaire (RSV 173.01)
-Comm. B : Loi du 30.11.1954 sur l'organisation du ministère public (RSV 173.21)
+Préambule
+Comm. A : Actuellement loi du 12.12.1979 d'organisation judiciaire ( RSV 173.01)
+Comm. B : Loi du 30.11.1954 sur l’organisation du ministère public ( RSV 173.21)
 
 Art. 1
 
 lien vers article
-Comm. A : Actuellement loi du 12.11.2001 sur le personnel de l'Etat de Vaud (RSV 172.31)
-Comm. B : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (RSV 172.31)
+
+Comm. A : Actuellement loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
+Comm. B : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
 
 Art. 3
 
 lien vers article
-Comm. A : Loi du 12.12.1979 d'organisation judiciaire (RSV 173.01)
 
-Art. 8
-
-lien vers article
-Comm. A : Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité
-(RS 831.40)
-Comm. B : Loi fédérale du 20.03.1981 sur l¿assurance-accidents (RS 832.20)
-Comm. C : Loi fédérale du 19.06.1992 sur l'assurance militaire (RS 833.1)
-Comm. D : Loi fédérale du 19.06.1992 sur l'assurance militaire (RS 833.1)
-Comm. E : Loi fédérale du 19.06.1992 sur l'assurance militaire (RS 833.1)
-
-Art. 10
-
-lien vers article
-Comm. A : Loi du 18.06.1984 sur la Caisse de pensions de l'Etat de Vaud (RSV 172.43)
-
-Art. 11
-
-lien vers article
-Comm. A : Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité
-(RS 831.40)
+Comm. A : Loi du 12.12.1979 d'organisation judiciaire ( RSV 173.01)
