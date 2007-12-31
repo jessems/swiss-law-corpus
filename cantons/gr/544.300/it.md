@@ -3,150 +3,271 @@ jurisdiction: "GR"
 number: "544.300"
 title: "Gesetz über kantonale Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "it"
-version: "1991-08-15"
-source: "https://www.lexfind.ch/tolv/44747/it"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/44756/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8316"
 format: "pdf"
 ---
 
-544.300 Legge concernente le prestazioni complementari cantonali all'assicurazione per la vecchiaia, i
-superstiti e l'invalidità (Legge cantonale sulle prestazioni complementari)
-accettata dal Popolo il 27 marzo 1966 1
-Art.
+544.300
+
+Legge concernente le prestazioni complementari
+cantonali all'assicurazione per la vecchiaia, i
+superstiti e l'invalidità (Legge cantonale sulle
+prestazioni complementari)
+del 18 aprile 2007
+Il Gran Consiglio del Cantone dei Grigioni 1),
+visto l'art. 31 cpv. 1 della Costituzione cantonale 2);
+visto il messaggio del Governo del 9 gennaio 2007 3),
+decide:
+
+I.
+
+Prestazioni complementari
+
+Art. 1
+1
+Le prestazioni complementari servono a coprire il fabbisogno vitale delle Principio
+persone aventi diritto.
+2
+Il Cantone dei Grigioni concede prestazioni complementari nei limiti
+della legge federale sulle prestazioni complementari all'assicurazione per
+la vecchiaia, i superstiti e l'invalidità (LPC) 4).
+Art. 2
+La cerchia delle persone aventi diritto e i requisiti per il diritto a presta- Diritto a
+prestazioni
+zioni complementari si conformano alla LPC. 5)
+Art. 3
+Per quanto la presente legge non stabilisca diversamente, vengono appli- Diritto
+cate per analogia le prescrizioni della LPC 6), della relativa ordinanza sussidiario
+
+1) PGC 2006/2007, 981
+2) CSC 110.100
+3) Pagina 1937
+4) RS 831.30
+5) RS 831.30
+6) RS 831.30
+
+1.1.2008
 
 1
 
-Prestazioni complementari cantonali
+544.300
 
-Il Cantone accorda agli assegnatari di rendite dell'AVS e della AI le prestazioni complementari ai sensi delle legge
-federale su prestazioni complementari all'assicurazione per la vecchiaia e i superstiti e all'assicurazione per l'invalidità
-(legge federale). 2
-Art.
+Legge cantonale sulle prestazioni complementari
+(OPC-AVS/AI) 1) e della legge federale sull'assicurazione per la vecchiaia
+e per i superstiti (LAVS) 2).
 
+Spese in istituti
+
+Spese personali
+
+Computo della
+sostanza
+
+Rimborso di
+spese dovute a
+malattia e
+invalidità
+
+Limitazione del
+rimborso
+
+Art. 4
+In caso di soggiorno in un istituto vengono computate al massimo le
+tariffe massime stabilite dal Cantone per gli istituti da esso sostenuti con
+sussidi (case per anziani e di cura) rispettivamente le tasse da esso
+stabilite (istituzioni per invalidi).
+Art. 5
+Per le spese personali di persone che vivono permanentemente o per un
+lungo periodo in un istituto o in un ospedale viene concessa una percentuale del 27 percento dell'importo per il fabbisogno vitale generale per
+persone sole.
+Art. 6 3)
+Per beneficiari di rendite di vecchiaia in istituti o ospedali, nel primo anno
+di beneficio l'importo della sostanza deve essere computato quale reddito
+in ragione di un quinto.
+Art. 7
+1
+Ai beneficiari di prestazioni complementari annue vengono rimborsate
+nell'ambito della LPC 4) le spese comprovate dovute a malattia e
+invalidità, insorte nell'anno in corso.
 2
-
-Diritto alle prestazioni
-
-Nell'ambito della legislazione federale e cantonale esiste un diritto alle prestazioni complementari.
-Art.
-
-3
-
-Condizioni personali
-
-1 Hanno diritto alle prestazioni complementari i cittadini svizzeri domiciliati nel Cantone a cui spetta una rendita
-
-dell'assicurazione per la vecchiaia e i superstiti oppure una rendita o un assegno per invalidi senza aiuto
-dell'assicurazione per l'invalidità. 3
-2 Gli stranieri, gli apolidi e i rifugiati sono equiparati ai cittadini svizzeri se adempiono le condizioni di durata della dimora
-
-in Svizzera fissate nelle legge federale.
-Art.
-
-4
-
-Ammontare delle prestazioni
-
-La prestazione annuale corrisponde alla differenza tra il limite di reddito determinante e il reddito annuo.
-Art.
-
-5
-
-Limiti di reddito e reddito determinante
-
-Il Gran Consiglio stabilisce i limiti di reddito e precisa le modalità del reddito determinante e del relativo periodo di
-computo. 4
-Art.
-
-6 5
-
-Art.
-
-7
-
-Disposizioni penali
-
-Le disposizioni penali del diritto federale si applicano anche a reati contro la presente legge e contro le norme di
-esecuzione della stessa.
-Art.
-
-8
-
-Ordinanza d'esecuzione
-
-1 Il Gran Consiglio emana l'ordinanza necessaria per l'esecuzione della presente legge. 6 L'ordinanza contiene in
-
-ispecie, oltre alle disposizioni previste nell'articolo 5, norme sull'organizzazione e la procedura, l'obbligo d'informazione e
-l'obbligo di segretezza, l'inizio e l'estinzione del diritto alle prestazioni, la prescrizione, l'arrotondamento e il pagamento
-delle stesse nonché la restituzione di prestazioni ricevute indebitamente.
-2 Il Governo emana le necessarie disposizioni di attuazione. 7
-
-Art.
-
-9
-
-Diritto complementare
-
-1 Per le questioni non contemplate nella legislazione cantonale fanno stato la legge federale e la relativa ordinanza
-
-emanata dal Consiglio Federale.
-2 Si applica per analogia, dato il caso, la legislazione federale sull'assicurazione per la vecchiaia e i superstiti e per
-
-l'invalidità.
-Art.
-
-10
-
-Entrata in vigore e abrogazioni
-
-1 La presente legge entra in vigore il 1o gennaio 1966, se accettata dal Popolo e approvata dalla competente autorità
-
-federale. 8
-2 A tal data è abrogata la legge del 6 marzo 1960 sul versamento di indennità di previdenza per la vecchiaia e i
-
-superstiti. 9
-Art.
-
-11
-
-Disposizione transitoria
-
-Per gli anni 1966/68 la quota dovuta dai singoli comuni viene calcolata in base al numero degli abitanti risultante dal
-censimento federale del 1960.
-
-Note finali
+Il rimborso di spese dovute a malattia e invalidità comprende spese che
+sono insorte nel quadro di una fornitura delle prestazioni economica e
+adeguata e che non sono coperte da assicurazioni o terzi.
+Art. 8
+Il rimborso di spese dovute a malattia e invalidità è limitato ad al massimo:
+a) 25 000 franchi all'anno per le seguenti persone che vivono a casa:
+1. persone sole e vedove;
+2. coniugi o partner registrati di persone che vivono in un istituto o
+in un ospedale;
+b) 50 000 franchi all'anno per coniugi che vivono a casa;
+c) 10 000 franchi all'anno per orfani di entrambi i genitori che vivono a
+casa;
 1
 
-M 11 ott. 1965, 394; PGC 1965, 379
+1) RS 831.301
+2) RS 831.10
+3) Testo giusta art. 47 della legge sulla cura degli ammalati; CSC 506.000
+4) RS 831.30
 
 2
 
-RS 831.30
+1.1.2008
+
+Legge cantonale sulle prestazioni complementari
+
+544.300
+
+d)
+
+6 000 franchi all'anno per persone che vivono in un istituto o in un
+ospedale.
+2
+Per le persone che vivono a casa e hanno diritto a un assegno per grandi
+invalidi dell'AI o dell'assicurazione contro gli infortuni, l'importo
+massimo secondo il capoverso 1 lettera a sale a 90 000 franchi in caso di
+grande invalidità di grado elevato, se le spese per le cure e l'assistenza non
+sono coperte dall'assegno per grandi invalidi.
+3
+L'importo massimo viene aumentato conformemente al capoverso 2
+anche per beneficiari di un assegno per grandi invalidi dell'AVS che in
+precedenza hanno beneficiato di un assegno per grandi invalidi dell'AI.
+4
+Se la Confederazione modifica l'importo minimo delle spese dovute a
+malattia e invalidità, questi importi modificati valgono quali sussidi massimi per le spese dovute a malattia e invalidità.
+Art. 9
+1
+Le prestazioni obbligatorie fornite nell'ambito di assicurazioni sociali Fornitura delle
+obbligatorie sono considerate economiche e adeguate. Le spese per tratta- prestazioni
+economica e
+menti che esulano da quelli previsti dal catalogo delle prestazioni di adeguata
+un'assicurazione sociale obbligatoria non vengono di regola rimborsate.
+2
+Le spese per prestazioni fornite al di fuori del campo d'applicazione di
+assicurazioni sociali vengono eccezionalmente rimborsate se è comprovata la necessità dal profilo medico, l'economicità e l'adeguatezza.
+Art. 10
+Le spese fatturate non ancora pagate possono essere rimborsate diretta- Pagamento
+mente al creditore.
+
+II.
+
+Organizzazione e procedura
+
+Art. 11
+Il Governo vigila sull'attuazione della presente legge.
+
+Vigilanza
+
+Art. 12
+1
+L'Istituto delle assicurazioni sociali del Cantone dei Grigioni (IASG) Ufficio esecutivo
+attua la presente legge. All'interno dell'IASG l'esecuzione della presente
+legge compete alla Cassa di compensazione AVS.
+2
+Le spese amministrative risultanti dall'attuazione sono a carico della
+Confederazione e del Cantone.
+Art. 13
+I comuni forniscono alla Cassa di compensazione AVS le informazioni Partecipazione
+dei comuni
+necessarie all'attuazione della presente legge.
+1
+
+1.1.2008
 
 3
 
-Vedi gli art. 1 e 2 Disp., CSC 544.320
+544.300
+
+Legge cantonale sulle prestazioni complementari
+Le agenzie AVS adempiono ai compiti che si presentano nei comuni
+secondo le istruzioni della Cassa di compensazione AVS.
+3
+I comuni si assumono le relative spese amministrative.
+2
+
+Informazione
+
+Procedura
+
+Obbligo di fornire
+informazioni
+
+Obbligo di
+segretezza
+
+Art. 14
+La Cassa di compensazione AVS informa adeguatamente le possibili persone aventi diritto sulle prestazioni complementari.
+Art. 15
+Le domande di concessione di una prestazione complementare devono
+essere inoltrate all'agenzia comunale del luogo di domicilio del richiedente. Dopo la verifica della situazione personale e finanziaria, la
+domanda deve essere inoltrata alla Cassa di compensazione AVS, che
+decide in merito.
+Art. 16
+1
+Le autorità amministrative e giudiziarie del Cantone e dei comuni, i
+datori di lavoro e tutti i servizi che seguono il richiedente o il beneficiario
+della prestazione complementare sono tenute a fornire gratuitamente alla
+Cassa di compensazione AVS le informazioni necessarie all'esecuzione
+della presente legge e ad inoltrare la documentazione necessaria.
+2
+Chi richiede una prestazione complementare per se stesso o per un'altra
+persona, ne beneficia o è autorizzato a inoltrare una domanda, deve
+fornire alla Cassa di compensazione AVS tutte le informazioni in modo
+veritiero e mettere a disposizione la documentazione necessaria per la
+verifica delle condizioni determinanti, nonché comunicare mutamenti
+avvenuti nella situazione personale ed economica.
+Art. 17
+Gli organi incaricati dell'attuazione della legge devono mantenere il
+segreto nei confronti di terzi.
+
+III.
+Opposizione
+
+Ricorso
 
 4
 
-Vedi gli art. 2-4 OE, CSC 544.310
+Rimedi giuridici
+
+Art. 18
+Contro decisioni della Cassa di compensazione AVS gli interessati possono sollevare opposizione entro 30 giorni dalla comunicazione della
+decisione all'autorità decidente in forma scritta o – se si presentano personalmente – in forma orale.
+Art. 19
+Contro le decisioni su opposizione della Cassa di compensazione AVS
+può essere presentato ricorso entro 30 giorni dalla comunicazione della
+1.1.2008
+
+Legge cantonale sulle prestazioni complementari
+
+544.300
+
+decisione su opposizione al Tribunale amministrativo del Cantone dei
+Grigioni.
+
+IV.
+
+Disposizioni finali
+
+Art. 20
+Il Governo emana le necessarie disposizioni esecutive 1). Queste ultime Disposizioni
+stabiliscono in particolare quali spese dovute a malattia e invalidità pos- esecutive
+sono essere rimborsate nell'ambito del catalogo delle prestazioni secondo
+la LPC 2).
+Art. 21
+La legge concernente le prestazioni complementari cantonali all'assicura- Abrogazione del
+zione per la vecchiaia, i superstiti e l'invalidità del 27 marzo 1966 3) è diritto previgente
+abrogata.
+Art. 22
+Il Governo stabilisce l'entrata in vigore della presente legge 4).
+
+Entrata in vigore
+
+1) CSC 544.320
+2) RS 831.30
+3) AGS 1966, 147
+4) Posta in vigore il 1° gen. 2008 con DG del 27 nov. 2007
+
+1.1.2008
 
 5
-
-Abrogazione giusta CSC 710.600; AGS 1990, 2408
-
-6
-
-CSC 544.310
-
-7
-
-CSC 544.320
-
-8
-
-Approvata dal Consiglio federale il 30 mar. 1966
-
-9
-
-RC 1960, 109
