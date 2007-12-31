@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/361"
 title: "Ordinanza 3 dell' 11 agosto 1999 sull'asilo relativa al trattamento di dati personali (Ordinanza 3 sull'asilo, OAsi 3)"
 short: "OAsi 3"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-361-20070101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-361-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,87 +16,93 @@ relativa al trattamento di dati personali
 142.314
 
 (Ordinanza 3 sull’asilo, OAsi 3)
-dell’11 agosto 1999 (Stato 5 dicembre 2006)
+dell’11 agosto 1999 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
-visto l’articolo 119 della legge del 26 giugno 19981 sull’asilo (legge),
+visto l’articolo 119 della legge del 26 giugno 19981 sull’asilo (LAsi),
 ordina:
 Art. 1
 
 Trattamento di dati personali
-(art. 96)2
+(art. 96 LAsi; art. 31 LStr2 e art. 9 cpv. 2 lett. a LSISA3) 4
 
-1 Ufficio federale della migrazione3 (Ufficio federale) gestisce, per l’adempimento
-dei suoi compiti legali, i seguenti sistemi d’informazione:
+1 Ufficio federale della migrazione5 (UFM6) gestisce, per l’adempimento dei suoi
 
-a. e b. ...4
+compiti legali, i seguenti sistemi d’informazione:
+a. e b. ...7
 c.
 
 amministrazione dei prestiti;
 
 d.
 
-amministrazione dei documenti di viaggio;
+... 8
 
 e.
 
 documentazione giudiziaria turca;
 
-f.
+f.9
 
-amministrazione delle spese di assistenza;
+banca dati finanziamento asilo (Finasi);
 
 g.
 
-...5
+...10
 
 h.
 
 banca dati sui casi medici;
 
-i.6
+i.11
 
 banca dati aiuto individuale al ritorno;
 
-j.7
-
-banca dati LINGUA.
-
+j.12 banca dati LINGUA.
 2 Nella banca dati Artis sono raccolti documenti contenenti informazioni sui Paesi
 
 d’origine dei richiedenti l’asilo. Non vi figurano né dati personali particolarmente
-degni di protezione né profili della personalità. Se un documento proveniente da una
-fonte non pubblica contiene nomi di persone, il documento è anonimizzato prima di
-essere registrato nel sistema. Hanno accesso ai dati i collaboratori dell’Ufficio
-federale e del Tribunale amministrativo federale. 8 L’Ufficio federale può rendere
-
 RU 1999 2351
 1
 RS 142.31
 2
-I rinvii che figurano dopo i titoli degli articoli si riferiscono ai relativi articoli della legge.
+RS 142.20
 3
+LF del 20 giu. 2003 sul sistema d’informazione per il settore degli stranieri e dell’asilo
+(LSISA) (RS 142.51).
+4
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007
+5611).
+5
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
-4
+6
+Nuovo termine giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007
+5611). Di detta modifica é stato tenuto conto in tutto il presente testo.
+7
 Abrogate dal n. 5 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema d’informazione
 centrale sulla migrazione, con effetto dal 29 mag. 2006 (RS 142.513).
-5
-Abrogata dal n. I dell’O del 3 lug. 2001 (RU 2001 1752).
-6
-Introdotta dal n. I dell’O del 3 lug. 2001 (RU 2001 1752).
-7
-Introdotta dal n. I dell’O del 3 lug. 2001 (RU 2001 1752).
 8
-Nuovo testo del per. giusta il n. II 6 dell’O dell’8 nov. 2006 concernente l’adeguamento di
-ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
-federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+Abrogata dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5611).
+9
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007
+5611).
+10
+Abrogata dal n. I dell’O del 3 lug. 2001 (RU 2001 1752).
+11
+Introdotta dal n. I dell’O del 3 lug. 2001 (RU 2001 1752).
+12
+Introdotta dal n. I dell’O del 3 lug. 2001 (RU 2001 1752).
 
 142.314
 
 Cittadinanza. Domicilio. Dimora
 
-accessibile le informazioni registrate in Artis alle seguenti autorità mediante procedura di richiamo:
+degni di protezione né profili della personalità. Se un documento proveniente da una
+fonte non pubblica contiene nomi di persone, il documento è anonimizzato prima di
+essere registrato nel sistema. Hanno accesso ai dati i collaboratori dell’UFM e del
+Tribunale amministrativo federale.13 L’UFM può rendere accessibile le informazioni
+registrate in Artis alle seguenti autorità mediante procedura di richiamo:
 a.
 
 alle autorità cantonali di polizia degli stranieri;
@@ -109,65 +115,80 @@ richiedenti l’asilo;
 c.
 
 alle autorità analoghe di Stati esteri nonché alle organizzazioni internazionali,
-con le quali la Svizzera intrattiene uno scambio istituzionalizzato di informazione sui Paesi.9
+con le quali la Svizzera intrattiene uno scambio istituzionalizzato di informazione sui Paesi.14
 
 3 L’amministrazione dei prestiti gestisce i prestiti concessi ai rifugiati riconosciuti.
 
-Hanno accesso ai dati i collaboratori dell’Ufficio federale che si occupano dell’amministrazione dei prestiti.
-4 L’amministrazione dei documenti di viaggio serve all’allestimento, alla gestione e al
-
-trattamento automatizzati di documenti di viaggio svizzeri per stranieri senza documenti. Hanno accesso ai dati i collaboratori dell’Ufficio federale che si occupano
-della trattazione di domande per l’ottenimento di documenti di viaggio svizzeri.
+Hanno accesso ai dati i collaboratori dell’UFM che si occupano dell’amministrazione
+dei prestiti.
+4 ...15
 5 La documentazione giudiziaria turca è una banca dati di riferimento relativa ai
 
 documenti giudiziari turchi presentati da richiedenti l’asilo e la cui autenticità è stata
-confermata. Hanno accesso ai dati i collaboratori dell’Ufficio federale specializzati
-nell’analisi di documenti giuridici.
-6 L’amministrazione delle spese di assistenza registra i conteggi delle prestazioni di
+confermata. Hanno accesso ai dati i collaboratori dell’UFM specializzati nell’analisi
+di documenti giuridici.
+6 Nella banca dati Finasi sono registrati i dati necessari per il versamento delle somme
 
-assistenza fornite dai Cantoni o su loro mandato. Hanno accesso ai dati i collaboratori
-dell’Ufficio federale che si occupano dell’indennizzo delle prestazioni di assistenza ai
-Cantoni.
-7 ...10
+forfettarie giusta gli articoli 20, 22, 24, 26, 28 e 31 dell’ordinanza 2 dell’11 agosto
+1999 16 sull’asilo (OAsi 2) e l’articolo 18 dell’ordinanza del 24 ottobre 2007 17
+sull’integrazione degli stranieri (OIntS). Essa contiene i seguenti dati personali di
+rifugiati, rifugiati ammessi provvisoriamente e apolidi: cognome, nome, data di
+nascita, cittadinanza, attività lucrativa e numero personale. I dati sono registrati per
+motivi di controllo nella banca dati Finasi per una durata di tre anni. Trascorso questo
+termine i documenti designati dall’Archivio federale come non degni di essere
+archiviati sono cancellati. Hanno accesso ai dati tutti i collaboratori dell’UFM che si
+occupano del versamento delle somme forfettarie.18
+7 ...19
 8 La banca dati sui casi medici contiene fatti e decisioni relativi ai casi medici. Essa è
 
 intesa ad agevolare una prassi unitaria riguardo ai casi medici. Hanno accesso ai dati i
-collaboratori dell’Ufficio federale che si occupano dei casi medici.
-9 Nella banca dati aiuto individuale al ritorno sono registrati i conteggi degli aiuti
+collaboratori dell’UFM che si occupano dei casi medici.
+13
 
-individuali al ritorno versati ai richiedenti l’asilo. Hanno accesso alla banca dati i
-collaboratori dell’Ufficio federale che si occupano del controllo e della valutazione
-dell’aiuto individuale al ritorno.11
-10 Nella banca dati LINGUA sono registrati i nomi degli esperti nonché dei richiedenti l’asilo di cui è stata allestita una perizia LINGUA; il contenuto della perizia non
-figura nella banca dati. Hanno accesso ai dati i collaboratori del servizio LINGUA
-dell’Ufficio federale.12
-
-9
-10
-11
-12
+14
+15
+16
+17
+18
+19
 
 2
 
+Nuovo testo del per. giusta il n. II 6 dell’O dell’8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
+federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
 Nuovo testo giusta il n. I dell’O del 3 lug. 2001 (RU 2001 1752).
+Abrogato dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5611).
+RS 142.312
+RS 142.205
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007
+5611).
 Abrogato dal n. I dell’O del 3 lug. 2001 (RU 2001 1752).
-Introdotto dal n. I dell’O del 3 lug. 2001 (RU 2001 1752).
-Introdotto dal n. I dell’O del 3 lug. 2001 (RU 2001 1752).
 
 Ordinanza 3 sull'asilo
 
-Art. 2
-
 142.314
 
-Divieto di comunicare dati
-(art. 97 cpv. 1)
+9 Nella banca dati aiuto individuale al ritorno sono registrati i conteggi degli aiuti
+
+individuali al ritorno versati ai richiedenti l’asilo. Hanno accesso alla banca dati i
+collaboratori dell’UFM che si occupano del controllo e della valutazione dell’aiuto
+individuale al ritorno.20
+10 Nella banca dati LINGUA sono registrati i nomi degli esperti nonché dei richiedenti l’asilo di cui è stata allestita una perizia LINGUA; il contenuto della perizia non
+figura nella banca dati. Hanno accesso ai dati i collaboratori del servizio LINGUA
+dell’UFM.21
+
+Art. 222
+
+Divieto di comunicare i dati
+(art. 97 cpv. 1 e 2 LAsi)
 
 Le autorità federali e cantonali che intendono comunicare al Paese d’origine o di
 provenienza dati di richiedenti l’asilo, rifugiati riconosciuti e persone bisognose di
-protezione che si trovano in Svizzera devono dapprima accertarsi presso l’Ufficio
-federale che esiste una decisione esecutiva e che con la comunicazione non mettono in
-pericolo né le persone interessate né i loro congiunti.
+protezione che si trovano in Svizzera devono dapprima accertarsi presso l’UFM che in
+primo grado la domanda d’asilo è stata respinta o è stata emanata una decisione di non
+entrata nel merito o che con la comunicazione non mettono in pericolo né le persone
+interessate né i loro congiunti.
 Art. 3
 
 Comunicazione di dati allo scopo di acquisire documenti di viaggio
@@ -177,59 +198,118 @@ Se per l’esecuzione di un allontanamento è necessario trasmettere al Paese d�
 di provenienza le impronte digitali della persona interessata, da tale trasmissione non
 deve trasparire che la persona interessata ha presentato una domanda d’asilo in
 Svizzera.
-Art. 4
+Art. 423
 
-Comunicazione di dati personali a Stati terzi e a organizzazioni
-internazionali
-(art. 98)
+Collaborazione con le autorità preposte al perseguimento penale
+(art. 98a LAsi)
 
-1 La trasmissione dei dati può avvenire per via elettronica.
-2 Le impronte digitali e le fotografie sono considerate altri dati necessari per accertare
+L’UFM comunica alle competenti autorità preposte al perseguimento penale informazioni e mezzi di prova qualora sussistano seri motivi di sospettare che sia stato
+commesso un crimine di cui all’articolo 1 capoverso F lettere a e c della Convenzione
+del 28 luglio 195124 sullo statuto dei rifugiati.
+Art. 525
 
-l’identità di una persona conformemente all’articolo 98 capoverso 2 lettera c della
-legge.
-Art. 5
+Dati biometrici
+(art. 98b LAsi)
 
-Esame dattiloscopico
-(art. 99)
+1 Per accertare l’identità di richiedenti l’asilo e persone bisognose di protezione le
 
-1 Non sono prese le impronte digitali di fanciulli di età inferiore a 14 anni accompa-
+autorità competenti possono rilevare i seguenti dati biometrici:
+20
+21
+22
+23
+24
+25
 
-gnati da un genitore.
-2 Nei casi in cui la domanda è presentata dall’estero, al confine o in un Cantone, spetta
+Introdotto dal n. I dell’O del 3 lug. 2001 (RU 2001 1752).
+Introdotto dal n. I dell’O del 3 lug. 2001 (RU 2001 1752).
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007
+5611).
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007
+5611).
+RS 0.142.30
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007
+5611).
 
-alle autorità ivi competenti prendere impronte digitali e fotografie secondo le istruzioni
-dell’Ufficio federale. Nel caso di domande di persone che si trovano in carcere,
-l’Ufficio federale può copiare le impronte digitali disponibili, per motivi tecnici istruttori, presso il Dipartimento federale di giustizia e polizia e inserirle nella sua raccolta.
-3 L’Ufficio federale può incaricare ditte private di prendere le impronte digitali nei
-
-centri di registrazione, a condizione che tali ditte possano garantire l’osservanza delle
-disposizioni sulla protezione dei dati. Le impronte digitali e i relativi dati personali
-possono essere trasmessi per via elettronica.
-4 Se necessario per chiarire reati, l’Ufficio federale mette a disposizione degli organi
-
-di polizia che eseguono indagini copie delle proprie impronte digitali e fotografie.
-Questi dati possono essere trasmessi dagli organi di polizia ad autorità estere soltanto
-con il consenso dell’Ufficio federale.
-5 Se impronte digitali di uffici di polizia esteri (INTERPOL) concordano con quelli
-
-dell’Ufficio federale, quest’ultimo decide, giusta l’articolo 97 capoverso 1 della
-legge, circa l’ammissibilità della trasmissione del risultato alle autorità estere.
 3
 
 142.314
 
 Cittadinanza. Domicilio. Dimora
 
-Art. 6 a 813
+a.
+
+impronte digitali;
+
+b.
+
+fotografie.
+
+2 L’accesso ai dati di cui al capoverso 1 è retto dall’allegato 1 dell’ordinanza del
+
+12 aprile 2006 26 concernente il sistema d’informazione centrale sulla migrazione
+(ordinanza SIMIC). I dati biometrici sono registrati nel sistema AFIS. Esso non
+contiene dati personali relativi agli interessati.
+Art. 627
+
+Esame dei dati biometrici
+(art. 99 LAsi e art. 13 cpv. 2 LSISA28)
+
+1 Non sono rilevati i dati biometrici di fanciulli di età inferiore a 14 anni accompagnati
+
+da un genitore.
+2 Sono rilevati i dati biometrici di fanciulli di età inferiore a 14 anni non accompagnati
+
+unicamente se l’esame di tali dati consente di dedurre informazioni sulla loro identità.
+3 Nei casi in cui la domanda è presentata dall’estero, al confine, all’aeroporto o in un
+
+Cantone, spetta alle autorità ivi competenti rilevare i dati biometrici.
+4 Nel caso di domande di persone che si trovano in carcere, l’UFM esige dall’Ufficio
+
+federale di polizia (Fedpol) le impronte digitali rilevate dalla polizia. Vi appone il
+numero di controllo del processo e trasmette indi il modulo a Fedpol, che lo registra
+separatamente come modulo concernente l’asilo.
+5 L’UFM può incaricare ditte private di rilevare e esaminare i dati biometrici nei
+
+centri di registrazione e negli aeroporti, a condizione che tali ditte possano garantire
+l’osservanza delle disposizioni sulla protezione dei dati.
+6 Se necessario per chiarire reati, l’UFM mette i dati biometrici a disposizione degli
+
+organi di polizia che eseguono indagini. Questi dati possono essere trasmessi dagli
+organi di polizia ad autorità estere soltanto con il consenso dell’UFM.
+7 Se dati biometrici di uffici di polizia esteri (INTERPOL) concordano con quelli
+
+dell’UFM, quest’ultimo decide, giusta l’articolo 97 capoverso 1 della LAsi, circa
+l’ammissibilità della trasmissione del risultato alle autorità estere.
+Art. 7 a 829
 Art. 9
 
 Comunicazione in singoli casi
 
-1 L’Ufficio federale può, in singoli casi, comunicare alle autorità federali, cantonali e
+1 L’UFM può, in singoli casi, comunicare alle autorità federali, cantonali e comunali
 
-comunali nonché a organizzazioni private i dati personali di cui hanno bisogno per
+nonché a organizzazioni private i dati personali di cui hanno bisogno per
 l’adempimento dei loro compiti legali.
+26
+27
+
+28
+29
+
+4
+
+RS 142.513
+Abrogato dal n. 5 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema d’informazione
+centrale sulla migrazione (RS 142.513). Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in
+vigore dal 1° gen. 2008 (RU 2007 5611).
+RS 142.51
+Abrogati dal n. 5 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema d’informazione
+centrale sulla migrazione, con effetto dal 29 mag. 2006 (RS 142.513).
+
+Ordinanza 3 sull'asilo
+
+142.314
+
 2 Di norma i dati personali non sono comunicati a privati. In via eccezionale può
 
 essere comunicato l’indirizzo, se la persona che chiede l’informazione dimostra che
@@ -239,28 +319,28 @@ Art. 10
 
 Comunicazione di liste
 
-1 L’Ufficio federale può consegnare liste con dati personali alle autorità federali,
+1 L’UFM può consegnare liste con dati personali alle autorità federali, cantonali e
 
-cantonali e comunali nonché a organizzazioni private, se esse ne hanno bisogno per
+comunali nonché a organizzazioni private, se esse ne hanno bisogno per
 l’adempimento dei loro compiti legali e se il trattamento da parte dell’autorità
 richiedente è compatibile con lo scopo definito in materia dalla legge.
 2 La consegna di liste con dati personali a privati è vietata.
 
-Art. 1114
+Art. 1130
 Art. 12
 
 Sicurezza dei dati
 
-1 L’Ufficio
+1 L’UFM
 
-federale prende i provvedimenti tecnici e organizzativi appropriati
-secondo le disposizioni di protezione dei dati per prevenire la perdita, la falsificazione, la distruzione e il trattamento non autorizzato dei dati.
+prende i provvedimenti tecnici e organizzativi appropriati secondo le
+disposizioni di protezione dei dati per prevenire la perdita, la falsificazione, la distruzione e il trattamento non autorizzato dei dati.
 
-2 ...15
+2 ...31
 3 In caso di trasporto o di trasmissione di dati personali occorre garantire che non
 
 possano essere letti, copiati, modificati o cancellati senza autorizzazione.
-4 e 5 ...16
+4 e 5 ...32
 
 Art. 13
 
@@ -268,47 +348,28 @@ Archiviazione
 
 I dati che non sono più necessari vanno archiviati o distrutti. L’archiviazione o la
 distruzione dei dati avviene in collaborazione con l’Archivio federale.
-
-13
-14
-15
-16
-
-4
-
-Abrogati dal n. 5 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema d’informazione
-centrale sulla migrazione, con effetto dal 29 mag. 2006 (RS 142.513).
-Abrogato dal n. 5 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema d’informazione
-centrale sulla migrazione, con effetto dal 29 mag. 2006 (RS 142.513).
-Abrogato dal n. 5 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema d’informazione
-centrale sulla migrazione, con effetto dal 29 mag. 2006 (RS 142.513).
-Abrogati dal n. 5 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema d’informazione
-centrale sulla migrazione, con effetto dal 29 mag. 2006 (RS 142.513).
-
-Ordinanza 3 sull'asilo
-
 Art. 14
-
-142.314
 
 Statistica, pianificazione e ricerca
 
-1 ...17
-2 A scopo di ricerca o di pianificazione, l’Ufficio federale può comunicare dati per-
+1 ...33
+2 A scopo di ricerca o di pianificazione, l’UFM può comunicare dati personali ad
 
-sonali ad autorità, a università e a loro istituti nonché a organizzazioni private. I dati
-devono essere anonimizzati nella misura in cui lo scopo del trattamento lo consenta. I
-risultati vanno pubblicati in modo tale che le persone interessate non possano essere
-determinate. L’ulteriore trasmissione di tali dati è lecita unicamente con il consenso
-dell’Ufficio federale.
-Art. 15
+autorità, a università e a loro istituti nonché a organizzazioni private. I dati devono
+essere anonimizzati nella misura in cui lo scopo del trattamento lo consenta. I risultati
+vanno pubblicati in modo tale che le persone interessate non possano essere deter-
 
-Entrata in vigore
+30
+31
+32
+33
 
-La presente ordinanza entra in vigore il 1° ottobre 1999.
-
-17
-
+Abrogato dal n. 5 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema d’informazione
+centrale sulla migrazione, con effetto dal 29 mag. 2006 (RS 142.513).
+Abrogato dal n. 5 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema d’informazione
+centrale sulla migrazione, con effetto dal 29 mag. 2006 (RS 142.513).
+Abrogati dal n. 5 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema d’informazione
+centrale sulla migrazione, con effetto dal 29 mag. 2006 (RS 142.513).
 Abrogato dal n. 5 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema d’informazione
 centrale sulla migrazione, con effetto dal 29 mag. 2006 (RS 142.513).
 
@@ -318,22 +379,37 @@ centrale sulla migrazione, con effetto dal 29 mag. 2006 (RS 142.513).
 
 Cittadinanza. Domicilio. Dimora
 
-Allegati 1 e 218
+minate. L’ulteriore trasmissione di tali dati è lecita unicamente con il consenso
+dell’UFM.
+Art. 15
 
-18
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° ottobre 1999.
 
 6
-
-Abrogati dal n. 5 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema d’informazione
-centrale sulla migrazione, con effetto dal 29 mag. 2006 (RS 142.513).
 
 Ordinanza 3 sull'asilo
 
 142.314
+
+Allegati 1 e 234
+
+34
+
+Abrogati dal n. 5 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema d’informazione
+centrale sulla migrazione, con effetto dal 29 mag. 2006 (RS 142.513).
+
+7
+
+142.314
+
+Cittadinanza. Domicilio. Dimora
+
 Allegato 3
 
 Modifica del diritto vigente
-L’ordinanza del 18 novembre 199219 concernente il sistema AUPER
+L’ordinanza del 18 novembre 199235 concernente il sistema AUPER
 automatizzato di registrazione delle persone (ordinanza AUPER)
 è modificata come segue:
 Ingresso
@@ -357,18 +433,25 @@ Abrogati
 Art. 18
 ...
 
-19
+35
+
+8
 
 RS 142.315. Le modifiche qui appresso sono inserite nell’O menzionata.
 
-7
+Ordinanza 3 sull'asilo
 
 142.314
+
 Allegato 1
 ...
 Allegato 2
 Abrogato
 
-8
+9
+
+142.314
+
+10
 
 Cittadinanza. Domicilio. Dimora
