@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "916.51"
 title: "Verordnung über den Rebbau"
 lang: "de"
-version: "2006-05-15"
-source: "https://www.lexfind.ch/tolv/121890/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/121897/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22017"
 format: "pdf"
 ---
@@ -17,10 +17,8 @@ Verordnung
 über den Rebbau
 (vom 19. November 1980)1
 Der Regierungsrat,
-gestützt auf den Bundesbeschluss über Massnahmen zu Gunsten des
-Rebbaues vom 22. Juni 19796, die Verordnung über den Rebbau und den
-Absatz der Rebbauerzeugnisse (Weinstatut) vom 23. Dezember 19715
-und das Gesetz über die Förderung der Landwirtschaft (Landwirtschaftsgesetz) vom 2. September 19793,
+gestützt auf Art. 63 und Art. 64 des Bundesgesetzes über die Landwirtschaft vom 29. April 19985 und auf Art. 21 Abs. 2 der Verordnung über
+den Rebbau und die Einfuhr von Wein vom 14. November 2007 (Weinverordnung; WVO)6,9
 beschliesst:
 
 A. Organisation
@@ -29,8 +27,7 @@ Rebbaus obliegt
 a. Im
 Allgemeinen
 1. dem Regierungsrat;
-7
-2. der Baudirektion ;
+2. der Baudirektion7;
 3. dem Rebbaukommissariat als der Baudirektion7 unterstellter kantonaler Zentralstelle für den Rebbau;
 4. den Gemeinden, in denen Rebbau betrieben wird.
 2 Die Baudirektion7 ist zuständig für alle Aufgaben, die nicht ausdrücklich einer andern Stelle übertragen sind. Sie kann Aufgaben von
@@ -47,7 +44,8 @@ b. meldet dem Rebbaukommissariat unverzüglich einen erstmaligen
 oder besonders starken Befall durch Schädlinge oder Krankheiten;
 c. kontrolliert die Neupflanzungen;
 d. berät den Gemeinderat hinsichtlich des Beginns der Weinlese;
-1. 10. 06 - 54
+
+1. 10. 08 - 62
 
 1
 
@@ -146,7 +144,7 @@ und deren Überwachung;
 c. die Bestimmung des natürlichen Zuckergehaltes;
 d. die Ausstellung eines Wägungsattestes als Beleg für jeden kontrollierten Trauben- oder Weinposten zuhanden des Produzenten, des
 Käufers und des Rebbaukommissariates.
-1. 10. 06 - 54
+1. 10. 08 - 62
 
 3
 
@@ -174,7 +172,79 @@ und Verwertungsorganisationen die Qualitätsbezahlung.
 2 Die Gesundheitsdirektion setzt den Mindestzuckergehalt in Anwendung von § 47 der Vollzugsverordnung zur Bundesgesetzgebung
 über die Lebensmittel2 fest.
 
-D. Weitere Massnahmen
+D. Kontrollierte Ursprungsbezeichnung8
+Geltungsbereich
+
+§ 12 a.8 1 Die nachfolgenden Bestimmungen über die Verwendung
+von kontrollierten Ursprungsbezeichnungen gelten für die gewerbliche
+Weinerzeugung.
+2 Produzenten, die Land- oder Tafelweine produzieren wollen, melden die entsprechenden Rebflächen bis zum 31. Juli des Erntejahres
+beim Rebbaukommissariat.
+
+Weinbezeichnungen
+
+§ 12 b.8 1 Die Baudirektion legt die zulässigen Ursprungsbezeichnungen und die dazugehörigen geografischen Gebiete der Traubenproduktion fest.
+2 Sie kann Produktionsgebiete festlegen, welche die Gebiete mehrerer politischer Gemeinden umfassen. Sie legt fest, unter welchen
+Voraussetzungen und in welchem Masse Weine, die in einer Gemeinde
+eines Produktionsgebietes hergestellt worden sind, zur Ergänzung von
+Weinen einer anderen Gemeinde desselben Produktionsgebietes verwendet werden dürfen.
+3 Die Baudirektion kann die Festlegungen vornehmen, die nach
+der Weinverordnung6 den Kantonen obliegen.
+
+4
+
+Verordnung über den Rebbau
+
+916.51
+
+§ 12 c.8 1 Das Amt für Landschaft und Natur führt das Verzeich- Rebsortenliste
+nis der zugelassenen Rebsorten nach Art. 21 Abs. 2 lit. b WVO6. Im
+Verzeichnis werden die im Kanton zur gewerblichen Weinerzeugung
+angebauten Rebsorten aufgeführt.
+2 Die Rebsortenliste beruht auf dem kantonalen Rebbaukataster
+nach Art. 4 WVO6.
+§ 12 d.8 1 Weine dürfen mit einer kontrollierten Ursprungsbezeich- Kennzeichnung
+eines Weins
+nung nach § 12 b gekennzeichnet werden, wenn
+a. im betreffenden geografischen Gebiet zumindest die Trauben produziert worden sind,
+b. die Rebsorten in der Rebsortenliste aufgeführt sind,
+c. die Rebflächen nach der guten fachlichen Praxis bewirtschaftet
+werden,
+d. die Traubenposten die vom Amt für Landschaft und Natur festgelegten Mindestzuckergehalte nicht unterschreiten,
+e. die Erträge pro Flächeneinheit die vom Amt für Landschaft und
+Natur festgelegten Höchstwerte nicht überschreiten,
+f. die Weine nach den Methoden der guten önologischen Praxis
+bereitet worden sind,
+g. die Weine nach § 12 e analysiert und erfolgreich geprüft worden
+sind.
+2 Die kontrollierte Ursprungsbezeichnung setzt sich aus einer für
+den Wein zutreffenden Bezeichnung nach § 12 b Abs. 1 und einer der
+folgenden Ergänzungen zusammen:
+a. kontrollierte Ursprungsbezeichnung oder KUB,
+b. appellation d’origine contrôlée oder AOC,
+c. je eine der unter lit. a und b aufgeführten Bezeichnungen.
+§ 12 e.8 1 Analyse und sensorische Prüfung erfolgen am verkaufs- Analyse und
+sensorische
+fertigen Wein. Sie gelten für das betreffende Los.
+Prüfung
+2 Im Rahmen der Analyse werden mindestens der Alkoholgehalt
+und die gesamte schwefelige Säure festgestellt.
+3 Bei der sensorischen Prüfung werden das Aussehen, der Geruch
+und der Geschmack eines Weines beurteilt.
+4 Die Baudirektion regelt das Nähere, insbesondere Art und Umfang der Stichproben sowie die Gebühren.
+§ 12 f.8 Genügt ein Los den Anforderungen gemäss den §§ 12 d Ausschluss von
+und 12 e nicht, entzieht das Amt für Landschaft und Natur die kontrol- der kontrollierten Ursprungslierte Ursprungsbezeichnung.
+bezeichnung
+
+1. 10. 08 - 62
+
+5
+
+916.51
+
+Verordnung über den Rebbau
+
+E. Weitere Massnahmen9
 Rebbaustatistik
 
 § 13. Alle fünf Jahre führen die Gemeinden gemäss den Weisungen des Rebbaukommissariates eine Erhebung über den Rebbau in
@@ -196,22 +266,18 @@ des kantonalen Statistischen Amtes und der Gemeinden, jährlich nach
 Abschluss der Weinlese eine Erhebung über die Grösse der Weinernte
 und der Rebfläche durch.
 
-E. Schlussbestimmungen
+F. Schlussbestimmungen9
 Ausschluss von
 Unterstützungsmassnahmen
 
 § 16. Wer den Bestimmungen dieser Verordnung zuwiderhandelt, kann von den Unterstützungsmassnahmen ausgeschlossen werden.
 
-4
-
-Verordnung über den Rebbau
-
-916.51
+Aufhebung
+bisherigen
+Rechts
 
 § 17. 1 Die nachstehenden Verordnungen werden aufgehoben:
-Aufhebung
-a. die Verordnung über die Weinlesekontrolle vom 17. September 1959; bisherigen
-Rechts
+a. die Verordnung über die Weinlesekontrolle vom 17. September 1959;
 b. die Verordnung über die Beitragsleistung des Staates an die
 Erneuerung und die Neuanpflanzung von veredelten Reben vom
 16. April 1959.
@@ -219,7 +285,10 @@ Erneuerung und die Neuanpflanzung von veredelten Reben vom
 Staates an die Erneuerung und die Neuanpflanzung von veredelten
 Reben vom 16. April 19594 auferlegten Bedingungen bleiben weiterhin
 in Kraft.
-§ 18. Diese Verordnung tritt rückwirkend auf den 1. Oktober Inkrafttreten
+
+Inkrafttreten
+
+§ 18. Diese Verordnung tritt rückwirkend auf den 1. Oktober
 1980 in Kraft.
 
 1
@@ -228,10 +297,25 @@ OS 47, 554 und GS VII, 173. Vom Eidg. Volkswirtschaftsdepartement genehmigt am 2
 2 LS 817.1.
 3 LS 910.1.
 4 ZG 3, 459; OS 43, 812; OS 45, 547 und OS 46, 576.
-5 SR 916.140.
-6 SR 916.140.1.
-7 Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 314; ABl 2006, 1062). In Kraft
-seit 15. Mai 2006.
-1. 10. 06 - 54
+
+6
+
+Verordnung über den Rebbau
+
+916.51
 
 5
+
+SR 910.1.
+SR 916.140.
+7 Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 314; ABl 2006, 1062). In Kraft
+seit 15. Mai 2006.
+8 Eingefügt durch RRB vom 13. August 2008 (OS 63, 481; ABl 2008, 1422). In
+Kraft seit 1. Januar 2008.
+9 Fassung gemäss RRB vom 13. August 2008 (OS 63, 481; ABl 2008, 1422). In
+Kraft seit 1. Januar 2008.
+6
+
+1. 10. 08 - 62
+
+7
