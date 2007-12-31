@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "410.11"
 title: "Loi sur l’école enfantine, l’école primaire et l’école secondaire"
 lang: "fr"
-version: "2007-02-01"
-source: "https://www.lexfind.ch/tolv/47313/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/47315/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8887"
 format: "pdf"
 ---
@@ -451,8 +451,9 @@ Il est dispensé individuellement ou à des petits groupes.
 
 3
 
-II peut comprendre des mesures médico-éducatives (logopédie,
-psychomotricité, soutien psychopédagogique, etc.).
+II peut comprendre des mesures pédago-thérapeutiques qui recouvrent
+la logopédie, la psychomotricité, le service éducatif itinérant (SEI), le
+soutien et le conseil.30)
 Classes de
 soutien
 
@@ -480,7 +481,6 @@ compétence au directeur en ce qui concerne l’enseignement d’appui.
 
 Les enseignants concernés collaborent à l’accomplissement des
 mesures compensatoires.
-
 8
 
 410.11
@@ -2061,14 +2061,18 @@ I’équipement des écoles;
 l’administration des écoles, l’acquisition du matériel et des moyens
 d’enseignement courants;
 3. les dépenses dites générales comprenant :
-a) les traitements, les allocations, les indemnités, les gratifications
+a)
+les traitements, les allocations, les indemnités, les gratifications
 versés aux directeurs, enseignants et remplaçants ainsi que les
 contributions de l’employeur aux assurances sociales et à la
 Caisse de pensions de la République et Canton du Jura;
-b) les frais occasionnés par les transports d’élèves et reconnus au
+b)
+les frais occasionnés par les transports d’élèves et reconnus au
 sens de l’article 8, alinéa 2;
-c) les indemnités de déplacement versées aux enseignants
-conformé ment à l’article 91, alinéa 2.
+c)
+les indemnités de déplacement versées aux enseignants
+conformé ment à l’article 91, alinéa 2;
+d)31) les frais découlant des traitements pédago-thérapeutiques.
 
 35
 
@@ -2623,6 +2627,12 @@ Nouvelle teneur selon le ch. l de la loi du 22 novembre 2006, en vigueur depuis 
 29)
 Introduit par le ch. l de la loi du 22 novembre 2006, en vigueur depuis le 1er février
 2007
+30)
+Nouvelle teneur selon le ch. l de la loi du 26 septembre 2007, en vigueur depuis le
+1er janvier 2008
+31)
+Introduite par le ch. l de la loi du 26 septembre 2007, en vigueur depuis le 1er janvier
+2008
 2)
 
 45
