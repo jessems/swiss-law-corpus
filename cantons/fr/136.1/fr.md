@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "136.1"
 title: "Gesetz über die unentgeltliche Rechtspflege"
 lang: "fr"
-version: "2003-07-01"
-source: "https://www.lexfind.ch/tolv/28843/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/28844/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6104"
 format: "pdf"
 ---
@@ -32,11 +32,8 @@ des personnes morales.
 3 Les ressortissants étrangers bénéficient des mêmes droits que les Suisses
 et doivent satisfaire aux mêmes conditions.
 Art. 2
-
 Conditions générales
-
 1 En matière civile et administrative, la cause de l’intéressé ne doit pas
-
 apparaître d’emblée vouée à l’échec. L’assistance judiciaire doit en outre
 être refusée s’il apparaît que le procès ne serait pas engagé ou soutenu par
 une personne raisonnable plaidant à ses propres frais.
@@ -62,7 +59,7 @@ reçue par l’Etat.
 mettant fin à la cause.
 3 La décision du Service est sujette à recours conformément au code de
 procédure et de juridiction administrative. Toutefois, l’autorité de recours
-est le Tribunal administratif.
+est le Tribunal cantonal.
 Art. 3a
 Défenseur d’office
 Le défenseur d’office est désigné d’ordinaire parmi les avocats inscrits au
@@ -193,8 +190,9 @@ convenable, l’Etat l’indemnise conformément à l’article 17 al. 2,
 moyennant subrogation légale jusqu’à due concurrence de sa créance
 contre l’ancien bénéficiaire.
 Art. 15
+
 Recours
-1 Toute décision relative à l’octroi, au refus, au retrait de l’assistance
+décision relative à l’octroi, au refus, au retrait de l’assistance
 judiciaire et au changement de mandataire peut faire l’objet d’un recours
 en appel au Tribunal cantonal, dans le délai de dix jours dès la notification
 de la décision.
@@ -202,6 +200,8 @@ de la décision.
 a) la personne qui requiert l’assistance ou qui en a bénéficié ;
 b) la partie adverse ;
 c) le Service.
+1 Toute
+
 Art. 16
 Liste des frais et débours avancés
 1 Le greffier, une fois le jugement définitif, dresse la liste des frais dont la
@@ -285,11 +285,8 @@ Art. 23
 Défenseur d’office
 
 Art. 24
-
 Fixation de l’indemnité
-
 1 L’Etat paie au défenseur d’office, outre les indemnités de déplacement,
-
 un montant équitable fixé, sur présentation de sa liste de frais, par le
 président de l’autorité judiciaire compétente ou le juge d’instruction, qui
 tient compte des circonstances de la cause et du nombre des audiences.
@@ -335,8 +332,11 @@ Requête
 La demande d’assistance judiciaire est adressée par écrit à l’autorité saisie
 de la cause au fond.
 Art. 31
+
 Autorité compétente
+
 1 Les décisions concernant le droit à l’assistance judiciaire relèvent de la
+
 compétence de l’autorité saisie de la cause au fond ou, lorsque cette
 autorité a confié l’instruction de la cause à l’un de ses membres, à
 l’autorité déléguée.

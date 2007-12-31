@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "136.1"
 title: "Gesetz über die unentgeltliche Rechtspflege"
 lang: "de"
-version: "2003-07-01"
-source: "https://www.lexfind.ch/tolv/28843/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/28844/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6104"
 format: "pdf"
 ---
@@ -33,8 +33,11 @@ aber den juristischen Personen gewährt.
 3 Ausländische Staatsangehörige haben dieselben Rechte wie Schweizer
 Bürger und müssen dieselben Voraussetzungen erfüllen.
 Art. 2
+
 Allgemeine Voraussetzungen
+
 1 In Zivil- und Verwaltungssachen darf die Sache des Betroffenen nicht
+
 von vornherein aussichtslos erscheinen. Die unentgeltliche Rechtspflege
 muss zudem verweigert werden, wenn offensichtlich ist, dass eine
 vernünftige Person den Prozess auf eigene Kosten nicht führen würde.
@@ -66,7 +69,7 @@ verlangen kann.
 abschliessende Urteil rechtskräftig geworden ist.
 3 Der Entscheid des Amts kann mit Beschwerde nach dem Gesetz über die
 Verwaltungsrechtspflege angefochten werden. Beschwerdebehörde ist
-jedoch das Verwaltungsgericht.
+jedoch das Kantonsgericht.
 Art. 3a
 Amtlicher Rechtsbeistand
 Als amtlicher Rechtsbeistand wird normalerweise eine im Freiburger
@@ -162,9 +165,10 @@ die zuständige Behörde einen andern Anwalt bezeichnet.
 2 Innerhalb derselben Anwaltskanzlei können die Anwälte wechseln, ohne
 dass eine neue Bestellung notwendig ist. Die zuständige Behörde und das
 Amt müssen davon unverzüglich in Kenntnis gesetzt werden.
-3 Der von seinem Mandat entbundene Anwalt reicht sein Kostenverzeichnis
-innert zehn Tagen seit der Mitteilung des Beschlusses über den Wechsel
-des Beauftragten ein.
+3
+Der von seinem Mandat entbundene Anwalt reicht sein
+Kostenverzeichnis innert zehn Tagen seit der Mitteilung des Beschlusses
+über den Wechsel des Beauftragten ein.
 Art. 11
 Pflichten des amtlichen Rechtsbeistandes
 Den im Anwaltsgesetz des Bundes vorgesehenen Disziplinarstrafen
@@ -243,6 +247,7 @@ Unentgeltliche Rechtspflege – G
 
 vollstreckbarer Titel gegen die zur Bezahlung der Kosten verurteilte Partei
 nach Artikel 80 des Bundesgesetzes über Schuldbetreibung und Konkurs.
+
 Art. 17
 Obsiegen des Berechtigten
 1 Obsiegt die zur unentgeltlichen Rechtspflege zugelassene Partei im
@@ -277,12 +282,10 @@ Parteien
 Stehen beide Parteien im Genuss der unentgeltlichen Rechtspflege, so
 entschädigt der Staat die amtlichen Rechtsbeistände nach Artikel 17
 Abs. 2.
+
 Art. 20
-
 Entschädigung bei Vergleich
-
 1 Bei einem Vergleich entschädigt der Staat den amtlichen Rechtsbeistand
-
 nur, wenn der Präsident der für den Rechtsstreit zuständigen Behörde die
 ganze oder teilweise Übernahme der Kosten durch die zur unentgeltlichen
 Rechtspflege zugelassenen Partei genehmigt.
@@ -379,7 +382,6 @@ vorgenommenen Handlungen und, wenn nötig, die Belege der Auslagen.
 Erhält die Behörde das Verzeichnis nicht vor Erlass des Entscheides, so
 legt sie die Entschädigung von Amtes wegen und nach freiem Ermessen
 fest.
-
 8
 
 Unentgeltliche Rechtspflege – G
