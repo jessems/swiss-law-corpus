@@ -3,76 +3,79 @@ jurisdiction: "GR"
 number: "440.000"
 title: "Gesetz über die Förderung von Menschen mit Behinderungen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/46414/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/46431/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8698"
 format: "pdf"
 ---
 
-440.000 Gesetz über die Förderung von Menschen mit Behinderungen (Behindertengesetz) 1
-Vom Volke angenommen am 18. Februar 1979 2
+440.000
+
+Gesetz über die Förderung von Menschen mit
+Behinderungen (Behindertengesetz) 1)
+Vom Volke angenommen am 18. Februar 1979 2)
+
 I.
 
 Allgemeine Bestimmungen
-1 3
 
-Art.
+Art. 1 3)
+1
+Das Gesetz bezweckt die vorschulische, die schulische und die berufli- Zweck und
+che Förderung, Beschäftigung, Bildung und Betreuung sowie die soziale Geltungsbereich
+Integration von Personen mit Behinderungen.
+2
+Als behindert im Sinne dieses Gesetzes gelten Personen, die aufgrund
+von Beeinträchtigungen körperlicher, geistiger, psychischer, sprachlicher
+oder sensorischer Art so stark benachteiligt sind, dass ihre Teilnahme an
+Bildung, Erwerbsleben oder Gesellschaft gefährdet oder erschwert ist.
+3
+Unter die Bestimmungen dieses Gesetzes fallen Behinderte mit zivilrechtlichem Wohnsitz im Kanton Graubünden.
+Art. 1a 4)
+1
+FörderungsmassUnter die kantonalen Förderungsmassnahmen für Behinderte fallen:
+nahmen
+a) die Sonderschulung einschliesslich Massnahmen pädagogisch-therapeutischer Art;
+b) ... 5)
+c) die berufliche Ausbildung, Eingliederung und Wiedereingliederung;
+d) das behindertengerechte Bauen;
+e) Organisationen, Betriebe und Personen, welche die soziale und berufliche Integration behinderter Erwachsener unterstützen;
+f) Einrichtungen zur beruflichen und sozialen Integration behinderter
+Erwachsener.
+2
+Bei allen Massnahmen sind die Art der Behinderung, die Fähigkeiten
+und Bedürfnisse sowie die Selbstbestimmung der Behinderten zu berücksichtigen.
+1) Fassung gemäss Volksbeschluss vom 26. November 2000; B vom 14. Dezember
 
-Zweck und Geltungsbereich
+1999, 413; GRP 1999/2000, 939
+2) B vom 4. September 1978, 309; GRP 1978/79, 592
+3) Fassung gemäss Volksbeschluss vom 8. Juni 1997; B vom 10. September 1996,
 
-1 Das Gesetz bezweckt die vorschulische, die schulische und die berufliche Förderung, Beschäftigung, Bildung und
+484; GRP 1996/97, 527
+4) Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
+5) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
 
-Betreuung sowie die soziale Integration von Personen mit Behinderungen.
-2 Als behindert im Sinne dieses Gesetzes gelten Personen, die aufgrund von Beeinträchtigungen körperlicher, geistiger,
+1.07.2008
 
-psychischer, sprachlicher oder sensorischer Art so stark benachteiligt sind, dass ihre Teilnahme an Bildung,
-Erwerbsleben oder Gesellschaft gefährdet oder erschwert ist.
-3 Unter die Bestimmungen dieses Gesetzes fallen Behinderte mit zivilrechtlichem Wohnsitz im Kanton Graubünden.
+1
 
-1a 4
+440.000
 
-Art.
+Behindertengesetz
 
-Förderungsmassnahmen
+Gleichstellung
+der Geschlechter
 
-1 Unter die kantonalen Förderungsmassnahmen für Behinderte fallen:
+Art. 1b 1)
+Personen-, Funktions- und Berufsbezeichnungen in diesem Gesetz beziehen sich auf beide Geschlechter, soweit sich aus dem Sinn dieses Gesetzes
+nicht etwas anderes ergibt.
 
-a)
+Träger
 
-die Sonderschulung einschliesslich Massnahmen pädagogisch-therapeutischer Art;
+Anerkennung und
+Entzug der
+Anerkennung
 
-b)
-
-... 5
-
-c)
-
-die berufliche Ausbildung, Eingliederung und Wiedereingliederung;
-
-d)
-
-das behindertengerechte Bauen;
-
-e)
-
-Organisationen, Betriebe und Personen, welche die soziale und berufliche Integration behinderter Erwachsener
-unterstützen;
-
-f)
-
-Einrichtungen zur beruflichen und sozialen Integration behinderter Erwachsener.
-
-2 Bei allen Massnahmen sind die Art der Behinderung, die Fähigkeiten und Bedürfnisse sowie die Selbstbestimmung der
-
-Behinderten zu berücksichtigen.
-1b 6
-
-Art.
-
-Gleichstellung der Geschlechter
-
-Personen-, Funktions- und Berufsbezeichnungen in diesem Gesetz beziehen sich auf beide Geschlechter, soweit sich
-aus dem Sinn dieses Gesetzes nicht etwas anderes ergibt.
 II.
 
 Sonderschulung
@@ -80,158 +83,157 @@ Sonderschulung
 1.
 
 ALLGEMEINES
-2 7
 
-Art.
-
-Träger
-
-1 Träger von Sonderschulen als Durchführungsstellen sind Gemeinden, Gemeindeverbände oder private Institutionen.
-2 ...
-
-8
-
-3 Massnahmen der Sonderschulung, insbesondere pädagogisch-therapeutische Massnahmen, können auch von
-
-Einzelpersonen durchgeführt werden. Diese gelten ebenfalls als Durchführungsstellen im Sinne von Absatz 1.
-Art.
+Art. 2 2)
+1
+Träger von Sonderschulen als Durchführungsstellen sind Gemeinden,
+Gemeindeverbände oder private Institutionen.
+2
+... 3)
+3
+Massnahmen der Sonderschulung, insbesondere pädagogisch-therapeutische Massnahmen, können auch von Einzelpersonen durchgeführt werden. Diese gelten ebenfalls als Durchführungsstellen im Sinne von Absatz 1.
+Art. 3
+4)Durchführungsstellen bedürfen der Anerkennung durch das Departement.
+2
+Die Voraussetzungen für die Anerkennung und den Entzug der Anerkennung im Sinne dieses Gesetzes regelt die Regierung.
 1
 
-3
-
-Anerkennung und Entzug der Anerkennung
-
-9 Durchführungsstellen bedürfen der Anerkennung durch das Departement.
-
-2 Die Voraussetzungen für die Anerkennung und den Entzug der Anerkennung im Sinne dieses Gesetzes regelt die
-
-Regierung.
+Art. 4 5)
+Durchführung der Die Sonderschulung erfolgt in Heimen, besonderen Schulabteilungen, in
+Sonderschulung
+der Volksschule, in Familien sowie für pädagogisch-therapeutische Massnahmen auch durch Institutionen und Einzelpersonen.
 Art.
 
-4 10
+5 6)
 
-Durchführung der Sonderschulung
+Art. 5a 7)
+Subsidiäres Recht Soweit dieses Gesetz zur Sonderschulung keine besonderen Bestimmungen enthält, gelangen das Gesetz für die Volksschulen des Kantons Grau1) Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
+2) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
+3) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
+4) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
+5) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
+6) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
+7) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
 
-Die Sonderschulung erfolgt in Heimen, besonderen Schulabteilungen, in der Volksschule, in Familien sowie für
-pädagogisch-therapeutische Massnahmen auch durch Institutionen und Einzelpersonen.
+2
 
-Art.
+1.07.2008
 
-5 11
+Behindertengesetz
 
-Art.
+440.000
 
-5a 12
-
-Subsidiäres Recht
-
-Soweit dieses Gesetz zur Sonderschulung keine besonderen Bestimmungen enthält, gelangen das Gesetz für die
-Volksschulen des Kantons Graubünden sowie das Gesetz über die Kindergärten im Kanton Graubünden sinngemäss zur
-Anwendung.
+bünden sowie das Gesetz über die Kindergärten im Kanton Graubünden
+sinngemäss zur Anwendung.
 
 2.
+
+SONDERSCHULPFLICHT UND SCHULFÜHRUNG 1)
+
+Art. 6 2)
+Jedes im Kanton wohnhafte Kind, das infolge einer Behinderung die SonderschulVolksschule während der Dauer der obligatorischen Schulpflicht nicht be- pflicht
+suchen kann oder zur Teilnahme am Volksschulunterricht besonderer pädagogisch-therapeutischer Massnahmen bedarf, ist sonderschulpflichtig.
 Art.
 
-SONDERSCHULPFLICHT UND SCHULFÜHRUNG 13
-6 14
-
-Sonderschulpflicht
-
-Jedes im Kanton wohnhafte Kind, das infolge einer Behinderung die Volksschule während der Dauer der obligatorischen
-Schulpflicht nicht besuchen kann oder zur Teilnahme am Volksschulunterricht besonderer pädagogisch-therapeutischer
-Massnahmen bedarf, ist sonderschulpflichtig.
-Art.
-
-7 15
+7 3)
 
 Art.
 
-8 16
+8 4)
 
 3.
 
-... 17
+... 5)
 
 Art.
 
-9 18
+9 6)
 
-Art.
-
-10
-
-Rahmenlehrplan, Lehrmittel, Schülerzahl
-
+Art. 10
+Rahmenlehrplan,
 Die Regierung kann:
-a)
+Lehrmittel,
+a) Rahmenlehrpläne für die Sonderschulgruppen und -stufen erlassen;
+Schülerzahl
+b) Lehrmittel für die Sonderschulgruppen und -stufen empfehlen;
+c) Vorschriften über die Schülerzahlen in den einzelnen Klassen oder
+Gruppen erlassen.
+Art. 11 7)
+Der Information und der Zusammenarbeit mit den Erziehungsberechtigten Zusammenarbeit
+mit den
+ist besondere Beachtung zu schenken.
+Erziehungsberechtigten
 
-Rahmenlehrpläne für die Sonderschulgruppen und -stufen erlassen;
+1) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
+2) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
+3) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
+4) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
+5) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
+6) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
+7) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
 
-b)
+1.07.2008
 
-Lehrmittel für die Sonderschulgruppen und -stufen empfehlen;
+3
 
-c)
+440.000
 
-Vorschriften über die Schülerzahlen in den einzelnen Klassen oder Gruppen erlassen.
-
-Art.
-
-11 19
-
-Zusammenarbeit mit den Erziehungsberechtigten
-
-Der Information und der Zusammenarbeit mit den Erziehungsberechtigten ist besondere Beachtung zu schenken.
+Behindertengesetz
 
 4.
-Art.
+
+Anordnung der
+Sonderschulung
+
+Aufhebung der
+Sonderschulung
 
 ANORDNUNG UND AUFHEBUNG DER SONDERSCHULUNG
-12 20
 
-Anordnung der Sonderschulung
-
-1 Das Amt verfügt die Sonderschulung einschliesslich pädagogisch-therapeutische Massnahmen auf Antrag der vom
-
-Kanton anerkannten Fachdienste nach Anhören des zuständigen Schulrates und regelt die Durchführung. Der Antrag ist
-in Zusammenarbeit mit den gesetzlichen Vertretern zu stellen.
-2 Sonderschulmassnahmen können angeordnet werden für die Zeitspanne vor Beginn der Schulpflicht und bis zum
-
-Erreichen des zwanzigsten Altersjahres.
-Art.
-
-13 21
-
-Aufhebung der Sonderschulung
-
-Das Amt überprüft periodisch, ob die Sonderschulung der Behinderung angepasst und weiterzuführen, oder ob allenfalls
-die Aufhebung der Sonderschulmassnahmen möglich ist.
+Art. 12 1)
+1
+Das Amt verfügt die Sonderschulung einschliesslich pädagogisch-therapeutische Massnahmen auf Antrag der vom Kanton anerkannten Fachdienste nach Anhören des zuständigen Schulrates und regelt die Durchführung. Der Antrag ist in Zusammenarbeit mit den gesetzlichen Vertretern
+zu stellen.
+2
+Sonderschulmassnahmen können angeordnet werden für die Zeitspanne
+vor Beginn der Schulpflicht und bis zum Erreichen des zwanzigsten Altersjahres.
+Art. 13 2)
+Das Amt überprüft periodisch, ob die Sonderschulung der Behinderung
+angepasst und weiterzuführen, oder ob allenfalls die Aufhebung der Sonderschulmassnahmen möglich ist.
 
 5.
-Art.
 
 LEITUNG UND PERSONAL
-14
 
 Voraussetzungen
 
-Die Regierung bestimmt die Anforderungen, die als Voraussetzung zur Tätigkeit bei der Durchführung von
-Sonderschulmassnahmen an Leitung und Personal gestellt werden.
-Art.
-
-15
+Art. 14
+Die Regierung bestimmt die Anforderungen, die als Voraussetzung zur
+Tätigkeit bei der Durchführung von Sonderschulmassnahmen an Leitung
+und Personal gestellt werden.
 
 Besoldung
 
-Die Regierung setzt die anrechenbaren Besoldungen für die Leitung und das Personal fest.
-Art.
-
-16
+Art. 15
+Die Regierung setzt die anrechenbaren Besoldungen für die Leitung und
+das Personal fest.
 
 Fortbildung
 
-Der Kanton fördert die Fortbildung der Lehrer, Erzieher, Therapeuten usw. durch Veranstaltung von Kursen und
-Ausrichtung von Beiträgen an Kursbesuche. Er kann den Besuch von Fortbildungskursen obligatorisch erklären.
+Art. 16
+Der Kanton fördert die Fortbildung der Lehrer, Erzieher, Therapeuten
+usw. durch Veranstaltung von Kursen und Ausrichtung von Beiträgen an
+Kursbesuche. Er kann den Besuch von Fortbildungskursen obligatorisch
+erklären.
+
+1) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
+2) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
+
+4
+
+1.07.2008
+
+Behindertengesetz
 
 6.
 
@@ -241,57 +243,52 @@ A.
 
 Baubeiträge
 
-Art.
+440.000
 
-17 22
+Art. 17 1)
+Der Kanton leistet Beiträge an die Errichtung, den Ausbau und die Er- Grundsatz
+neuerung von Bauten, die von öffentlichen und gemeinnützigen privaten
+Institutionen zur Durchführung von Sonderschulmassnahmen erstellt werden.
+Art. 18 2)
+BeitragsberechtiDie Beitragsberechtigung beschränkt sich auf Institutionen:
+gung
+a) die in einer kantonalen Gesamtplanung über die Förderung behinderter Kinder und Jugendlicher eingeordnet sind,
+b) deren Trägerschaft eine wirtschaftliche Betriebsführung gewährleistet,
+c) deren Finanzierung sichergestellt ist und
+d) bei der die fachgerechte Ausgestaltung der Angebote durch Fachpersonal gewährleistet ist.
+Art. 19 3)
+Der Kanton leistet Baubeiträge an Sonderschulinstitutionen gemäss den BeitragsBestimmungen über Kauf- und Baubeiträge sowie Anschaffungsbeiträge bemessung
+im Erwachsenenbereich.
+Art. 20 4)
+Besteht eine dauernde Notwendigkeit, behinderte Kinder und Jugendliche Baubeiträge an
+bis zum vollendeten 20. Altersjahr in einer Sonderschule ausserhalb des ausserkantonale
+Sonderschulen
+Kantons Graubünden unterzubringen, kann der Kanton dem Träger zur Sicherung einer bestimmten Anzahl Plätze einen Baubeitrag gewähren. Die
+Artikel 17–19 gelten sinngemäss.
 
-Grundsatz
+1) Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
+2) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
+3) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
+4) Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
 
-Der Kanton leistet Beiträge an die Errichtung, den Ausbau und die Erneuerung von Bauten, die von öffentlichen und
-gemeinnützigen privaten Institutionen zur Durchführung von Sonderschulmassnahmen erstellt werden.
-Art.
+1.07.2008
 
-18 23
+5
 
-Beitragsberechtigung
+440.000
 
-Die Beitragsberechtigung beschränkt sich auf Institutionen:
-a)
+Beitragsberechtigung 4)
 
-die in einer kantonalen Gesamtplanung über die Förderung behinderter Kinder und Jugendlicher eingeordnet sind,
+Grundsätze
 
-b)
+Verweigerung
+von Beiträgen
 
-deren Trägerschaft eine wirtschaftliche Betriebsführung gewährleistet,
+Behindertengesetz
 
-c)
-
-deren Finanzierung sichergestellt ist und
-
-d)
-
-bei der die fachgerechte Ausgestaltung der Angebote durch Fachpersonal gewährleistet ist.
-
-Art.
-
-19 24
-
-Beitrags-bemessung
-
-Der Kanton leistet Baubeiträge an Sonderschulinstitutionen gemäss den Bestimmungen über Kauf- und Baubeiträge
-sowie Anschaffungsbeiträge im Erwachsenenbereich.
-Art.
-
-20 25
-
-Baubeiträge an ausserkantonale Sonderschulen
-
-Besteht eine dauernde Notwendigkeit, behinderte Kinder und Jugendliche bis zum vollendeten 20. Altersjahr in einer
-Sonderschule ausserhalb des Kantons Graubünden unterzubringen, kann der Kanton dem Träger zur Sicherung einer
-bestimmten Anzahl Plätze einen Baubeitrag gewähren. Die Artikel 17–19 gelten sinngemäss.
 B.
 
-Betriebsbeiträge 26
+Betriebsbeiträge 1)
 
 a)
 
@@ -299,170 +296,202 @@ Leistungen des Kantons
 
 aa)
 
-... 27
+... 2)
 
-Art.
+Art. 21 3)
+Kantonsbeiträge werden nur an Sonderschulen ausgerichtet, die vom
+Bund oder vom Kanton anerkannt sind und wenn die Sonderschulung
+vom Amt angeordnet worden ist.
+Art. 21a 5)
+1
+Beiträge werden nur für Aufwendungen gewährt, die für eine zweckmässige und wirtschaftliche Aufgabenerfüllung erforderlich sind.
+2
+Die Regierung erlässt Regelungen insbesondere über die zu erbringenden Leistungen, die Festsetzung der anrechenbaren Kosten und der auszurichtenden Beiträge sowie über die Ausrichtung von Teilzahlungen. Sie
+bestimmt die für die Genehmigung von Budget, Stellenplänen und Rechnung zuständige Stelle.
+3
+Im Rahmen eines von der Regierung genehmigten Sonderschulkonzepts
+kann das Departement befristete Pilotprojekte bewilligen.
+Art. 22 6)
+Beiträge können verweigert werden, wenn die Schule oder das Heim der
+Erziehungs- und Bildungsaufgabe nicht mehr genügt oder wenn die Weisungen des zuständigen Departementes missachtet werden.
 
-21 28
+1) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
+2) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
+3) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
+4) Fassung
 
-Grundsatz
+gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur
+Umsetzung des NFA-GR vom 9. Januar 2007, 1937; AGS 2007, KA 2007,
+1621; am 1. Januar 2008 in Kraft getreten;
+5) Fassung der Marginalie und von Absatz 1 sowie Einfügung der Absätze 2 und 3
+gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur Umsetzung des
+NFA-GR vom 9. Januar 2007, 1937; AGS 2007, KA 2007,, 1621; am 1. Januar
+2008 in Kraft getreten;
+6) Artikelnummer gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
 
-Kantonsbeiträge werden nur an Sonderschulen ausgerichtet, die vom Bund oder vom Kanton anerkannt sind und wenn
-die Sonderschulung vom Amt angeordnet worden ist.
-Art.
+6
 
-21a 29
+1.07.2008
 
-Regelungen der Regierung
+Behindertengesetz
 
-Die Regierung kann insbesondere über die zu erbringenden Leistungen, die Genehmigung von Kostenvoranschlägen
-und Stellenplänen, die Festsetzung der anrechenbaren Kosten sowie die auszurichtenden Beiträge Regelungen
-erlassen.
-Art.
+440.000
 
-22 30
-
-Verweigerung von Beiträgen
-
-Beiträge können verweigert werden, wenn die Schule oder das Heim der Erziehungs- und Bildungsaufgabe nicht mehr
-genügt oder wenn die Weisungen des zuständigen Departementes missachtet werden.
-Art.
-
-23 31
-
-Beschränkung auf Sonderschulberechtigte mit zivilrechtlichem Wohnsitz im Kanton
-Graubünden
-
-1 Beiträge werden nur für Sonderschulberechtigte mit zivilrechtlichem Wohnsitz im Kanton Graubünden ausgerichtet.
-2 Die Träger der Schule sind verpflichtet, für Sonderschulberechtigte mit Wohnsitz ausserhalb des Kantons Graubünden
-
-die entsprechenden Beiträge beim Wohnsitzkanton geltend zu machen. Die Kostengutsprache ist vor Beginn der
-
-Sonderschulung beim Wohnsitzkanton einzuholen.
-bb)
-
-... 32
-
-Art.
-
-24 33
-
-Art.
-
-25
-
+Art. 23 1)
+Beiträge werden nur für Sonderschulberechtigte mit zivilrechtlichem Beschränkung auf
+SonderschulWohnsitz im Kanton Graubünden ausgerichtet.
+berechtigte mit
+2
+Die Träger der Schule sind verpflichtet, für Sonderschulberechtigte mit zivilrechtlichem
+im
+Wohnsitz ausserhalb des Kantons Graubünden die entsprechenden Bei- Wohnsitz
+Kanton Grauträge beim Wohnsitzkanton geltend zu machen. Die Kostengutsprache ist bünden
+vor Beginn der Sonderschulung beim Wohnsitzkanton einzuholen.
 1
 
-Beitrags-bemessung
+bb)
 
-34 Der Kanton trägt die von Dritten nicht gedeckten anrechenbaren Kosten, höchstens aber das verbleibende Defizit.
-
-2 Institutionen, die nicht auf gemeinnütziger Basis geführt werden, haben keinen Anspruch auf Betriebsbeiträge.
+... 2)
 
 Art.
 
-26 35
+24 3)
+
+Art. 25
+1 4)
+Der Kanton trägt die von Dritten nicht gedeckten anrechenbaren Kos- Beitragsbemessung
+ten, höchstens aber das verbleibende Defizit.
+2
+Institutionen, die nicht auf gemeinnütziger Basis geführt werden, haben
+keinen Anspruch auf Betriebsbeiträge.
+Art.
+
+26 5)
 
 cc)
 
-... 36
+... 6)
 
+Art. 27 7)
+An die Sonderschulung, die von der eidgenössischen Invalidenversiche- Beiträge an
+rung nicht anerkannt ist, kann der Kanton Beiträge leisten. Beitragsbemes- Nicht-IV-Fälle
+sung und Ausrichtung der Beiträge richten sich nach den Bestimmungen
+über die Betriebsbeiträge an die Sonderschulung.
 Art.
 
-27 37
-
-Beiträge an Nicht-IV-Fälle
-
-An die Sonderschulung, die von der eidgenössischen Invalidenversicherung nicht anerkannt ist, kann der Kanton
-Beiträge leisten. Beitragsbemessung und Ausrichtung der Beiträge richten sich nach den Bestimmungen über die
-Betriebsbeiträge an die Sonderschulung.
-Art.
-
-28 38
+28 8)
 
 dd)
 
-... 39
+... 9)
 
-Art.
+1) Artikelnummer gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
+2) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
+3) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
+4) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
+5) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
+6) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
+7) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
+8) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
+9) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
 
-29 40
+1.07.2008
 
-Beiträge an pädagogisch-therapeutische Massnahmen
+7
 
+440.000
+
+Beiträge an
+pädagogischtherapeutische
+Massnahmen
+
+Behindertengesetz
+
+Art. 29 1)
 1
+An die Durchführung pädagogisch-therapeutischer Massnahmen, die
+von der Invalidenversicherung nicht übernommen werden, kann der Kanton Beiträge leisten. Das Departement legt deren Höhe fest.
+2
+... 2)
+3
+Der Kanton kann kantonsweit tätige Institutionen mit der Durchführung
+von pädagogisch-therapeutischen Massnahmen beauftragen. An den Betrieb dieser Institutionen können kostendeckende Beiträge geleistet werden. Die Bestimmungen über die Bemessung und Ausrichtung von Betriebsbeiträgen für die Sonderschulung gelten sinngemäss.
 
-An die Durchführung pädagogisch-therapeutischer Massnahmen, die von der Invalidenversicherung nicht
-übernommen werden, kann der Kanton Beiträge leisten. Das Departement legt deren Höhe fest.
-2 ...
-
-41
-
-3 Der Kanton kann kantonsweit tätige Institutionen mit der Durchführung von pädagogisch-therapeutischen Massnahmen
-
-beauftragen. An den Betrieb dieser Institutionen können kostendeckende Beiträge geleistet werden. Die Bestimmungen
-über die Bemessung und Ausrichtung von Betriebsbeiträgen für die Sonderschulung gelten sinngemäss.
 ee)
 
-... 42
+... 3)
 
-Art.
+Beiträge an die
+Sonderschulung
+ausserhalb des
+Kantons 5)
 
-30 43
+Art. 30 4)
+Der Kanton gewährt Beiträge an die Sonderschulung ausserhalb des Kantons, sofern diese notwendig ist und nicht im Kanton vermittelt werden
+kann.
 
-Beiträge an die Sonderschulung ausserhalb des Kantons 44
+Voraussetzungen,
+Höhe der
+Beiträge
 
-Der Kanton gewährt Beiträge an die Sonderschulung ausserhalb des Kantons, sofern diese notwendig ist und nicht im
-Kanton vermittelt werden kann.
-Art.
+Art. 31 6)
+Für die Beitragsleistung gelten die Bestimmungen über Betriebsbeiträge
+an die Sonderschulung sinngemäss.
 
-31 45
-
-Voraussetzungen, Höhe der Beiträge
-
-Für die Beitragsleistung gelten die Bestimmungen über Betriebsbeiträge an die Sonderschulung sinngemäss.
 b)
-Art.
+Beiträge der
+Gemeinden
 
-Leistungen der Gemeinden und der gesetzlichen Vertreter 46
-32 47
+Leistungen der Gemeinden und der gesetzlichen Vertreter 7)
 
-Beiträge der Gemeinden
+Art. 32 8)
+Die Wohngemeinde leistet für jeden Sonderschüler einen angemessenen
+Schulbeitrag pro Schultag oder Aufenthaltstag. Die Regierung setzt dessen
+Höhe fest. Sie orientiert sich dabei an den durchschnittlichen Aufwendungen der Gemeinden für einen Volksschüler.
 
-Die Wohngemeinde leistet für jeden Sonderschüler einen angemessenen Schulbeitrag pro Schultag oder Aufenthaltstag.
-Die Regierung setzt dessen Höhe fest. Sie orientiert sich dabei an den durchschnittlichen Aufwendungen der Gemeinden
-für einen Volksschüler.
-Art.
+1) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
+2) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
+3) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
+4) Artikelnummer gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
+5) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
+6) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
+7) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
+8) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
 
-32a 48
+8
 
-Beiträge der gesetzlichen Vertreter
+1.07.2008
 
-Die gesetzlichen Vertreter der Sonderschüler leisten pro Schultag oder Aufenthaltstag einen Kostgeldbeitrag. Die
-Regierung setzt dessen Höhe fest.
+Behindertengesetz
+
+440.000
+
+Art. 32a 1)
+Die gesetzlichen Vertreter der Sonderschüler leisten pro Schultag oder Beiträge der
+Aufenthaltstag einen Kostgeldbeitrag. Die Regierung setzt dessen Höhe gesetzlichen
+Vertreter
+fest.
+
 c)
 
 Abrechnungsverfahren
 
-Art.
-1
-
-33
-
-Zuständigkeit
-
-49 Abrechnungsverfahren und Auszahlung regelt das zuständige Departement. Es ist zuständig für den Abschluss von
-
-Tarifverträgen zwischen den Therapeuten zur Durchführung pädagogisch-therapeutischer Massnahmen und dem
-Bundesamt für Sozialversicherung.
-
-2 Das Departement kann die Prüfung der Betriebsrechnung von Sonderschulen der Finanzkontrolle übertragen.
+Art. 33
+1 2)
+Abrechnungsverfahren und Auszahlung regelt das zuständige Departe- Zuständigkeit
+ment. Es ist zuständig für den Abschluss von Tarifverträgen zwischen den
+Therapeuten zur Durchführung pädagogisch-therapeutischer Massnahmen
+und dem Bundesamt für Sozialversicherung.
+2
+Das Departement kann die Prüfung der Betriebsrechnung von Sonderschulen der Finanzkontrolle übertragen.
 
 III.
+
+... 3)
+
 Art.
 
-... 50
-34 51
+34 4)
 
 IV.
 
@@ -470,752 +499,652 @@ Förderung der Integration behinderter Erwachsener
 
 1.
 
-BERUFLICHE AUSBILDUNG, EINGLIEDERUNG UND WIEDEREINGLIEDERUNG
+BERUFLICHE AUSBILDUNG, EINGLIEDERUNG UND
+WIEDEREINGLIEDERUNG
 
-Art.
+Art. 35 5)
+1
+Der Kanton leistet Beiträge an Arbeits- und Beschäftigungsmöglichkei- Massnahmen
+ten im freien und geschützten Rahmen. Er beschäftigt nach Möglichkeit
+Behinderte.
+2
+Er kann Betriebe der Privatwirtschaft, welche Ausbildungs- und Arbeitsplätze für behinderte Erwachsene anbieten, durch Gewährung von Beiträgen und durch Beratung unterstützen.
+3
+Behinderte ausländische Arbeitskräfte werden Betrieben bei der Kontingentszuteilung für ausländische Arbeitskräfte nicht angerechnet, wenn sie
+zum Zweck der beruflichen Ausbildung, Eingliederung und Wiedereingliederung beschäftigt werden.
+1) Einfügung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
+2) Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
+3) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
+4) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
+5) Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
 
-35 52
+1.07.2008
 
-Massnahmen
+9
 
-1 Der Kanton leistet Beiträge an Arbeits- und Beschäftigungsmöglichkeiten im freien und geschützten Rahmen. Er
-
-beschäftigt nach Möglichkeit Behinderte.
-2 Er kann Betriebe der Privatwirtschaft, welche Ausbildungs- und Arbeitsplätze für behinderte Erwachsene anbieten,
-
-durch Gewährung von Beiträgen und durch Beratung unterstützen.
-3 Behinderte ausländische Arbeitskräfte werden Betrieben bei der Kontingentszuteilung für ausländische Arbeitskräfte
-
-nicht angerechnet, wenn sie zum Zweck der beruflichen Ausbildung, Eingliederung und Wiedereingliederung beschäftigt
-werden.
-Art.
-
-36 53
+440.000
 
 Beitragsvoraussetzungen
 
-Voraussetzung für die Gewährung von Beiträgen gemäss Artikel 35 Absatz 1 und 2 ist ein vom zuständigen
-Departement genehmigtes Projekt.
-Art.
-
-37 54
-
 Beitragshöhe
 
-Der Kanton übernimmt höchstens die behinderungsbedingten Mehrkosten, soweit diese nicht durch die eidgenössische
-Invalidenversicherung, sonstige Versicherungsträger oder anderweitig gedeckt sind.
+Behindertengesetz
+
+Art. 36 1)
+Voraussetzung für die Gewährung von Beiträgen gemäss Artikel 35 Absatz 1 und 2 ist ein vom zuständigen Departement genehmigtes Projekt.
+Art. 37 2)
+Der Kanton übernimmt höchstens die behinderungsbedingten Mehrkosten,
+soweit diese nicht durch die eidgenössische Invalidenversicherung, sonstige Versicherungsträger oder anderweitig gedeckt sind.
 
 2.
-Art.
-
-BEHINDERTENGERECHTES BAUEN
-38 55
-
 Massnahmen
-
-Der Kanton kann Beiträge für die behindertengerechte Gestaltung von Wohnungsbauten und Arbeitsstätten leisten.
-Art.
-
-39 56
 
 Beitragsvoraussetzungen
 
-Bei der Planung und Ausführung sind die anerkannten Normen für behindertengerechtes Bauen anzuwenden.
-Art.
-
-40 57
-
 Beitragshöhe
 
+Art. 38 3)
+Der Kanton kann Beiträge für die behindertengerechte Gestaltung von
+Wohnungsbauten und Arbeitsstätten leisten.
+Art. 39 4)
+Bei der Planung und Ausführung sind die anerkannten Normen für behindertengerechtes Bauen anzuwenden.
+Art. 40 5)
 Der Kanton kann bis zu 50 Prozent der behinderungsbedingten, nicht anderweitig gedeckten Mehrkosten übernehmen.
 
-3. ORGANISATIONEN, BETRIEBE UND PERSONEN, WELCHE DIE SOZIALE UND BERUFLICHE INTE-GRATION
-BEHINDERTER ERWACHSENER FÖRDERN
-Art.
-
-41 58
+3.
 
 Massnahmen
 
+BEHINDERTENGERECHTES BAUEN
+
+ORGANISATIONEN, BETRIEBE UND PERSONEN,
+WELCHE DIE SOZIALE UND BERUFLICHE INTEGRATION BEHINDERTER ERWACHSENER FÖRDERN
+
+Art. 41 6)
 Der Kanton kann Beiträge gewähren an:
-a)
+a) Organisationen, Betriebe und Personen, die das Wohnen, die Mobilität sowie die Fort- und Weiterbildung behinderter Erwachsener fördern;
+b) Beratungs- und Betreuungsdienste;
+c) die Durchführung von Aus-, Fort- und Weiterbildungskursen für
+Fachpersonal.
+1) Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
+2) Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
+3) Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
+4) Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
+5) Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
+6) Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
 
-Organisationen, Betriebe und Personen, die das Wohnen, die Mobilität sowie die Fort- und Weiterbildung
-behinderter Erwachsener fördern;
+10
 
-b)
+1.07.2008
 
-Beratungs- und Betreuungsdienste;
+Behindertengesetz
 
-c)
+440.000
 
-die Durchführung von Aus-, Fort- und Weiterbildungskursen für Fachpersonal.
+Art. 42 1)
+Voraussetzung für die Gewährung von Beiträgen ist eine vorgängige An- Beitragsvoraussetzungen
+erkennung des Angebotes durch das zuständige Departement.
+2
+Die Anerkennung wird gewährt, wenn
+a) das Angebot der kantonalen Bedarfsplanung entspricht;
+b) die Zweckmässigkeit des Angebotes ausgewiesen ist;
+c) Gewähr für eine zweckentsprechende Verwendung der Beiträge besteht.
+1
 
-Art.
-
-42 59
-
-Beitragsvoraussetzungen
-
-1 Voraussetzung für die Gewährung von Beiträgen ist eine vorgängige Anerkennung des Angebotes durch das
-
-zuständige Departement.
-
-2 Die Anerkennung wird gewährt, wenn
-
-a)
-
-das Angebot der kantonalen Bedarfsplanung entspricht;
-
-b)
-
-die Zweckmässigkeit des Angebotes ausgewiesen ist;
-
-c)
-
-Gewähr für eine zweckentsprechende Verwendung der Beiträge besteht.
-
-Art.
-
-43 60
-
-Beitragshöhe
-
-Der Kanton leistet Beiträge bis zu 80 Prozent der Aufwendungen, welche anderweitig nicht gedeckt werden können.
+Art. 43 2)
+Der Kanton leistet Beiträge bis zu 80 Prozent der Aufwendungen, welche Beitragshöhe
+anderweitig nicht gedeckt werden können.
 
 4.
-Art.
 
-EINRICHTUNGEN ZUR BERUFLICHEN UND SOZIALEN INTEGRATION BEHINDERTER ERWACHSENER
-44 61
+EINRICHTUNGEN ZUR BERUFLICHEN UND
+SOZIALEN INTEGRATION BEHINDERTER
+ERWACHSENER
 
-Massnahmen
+Art. 44 3)
+Der Kanton unterstützt Angebote von anerkannten Einrichtungen zur be- Massnahmen
+ruflichen und sozialen Integration behinderter Erwachsener.
+Art. 45 4)
+1
+Voraussetzung für die Gewährung von Betriebs-, Kauf-, Bau- und An- Beitragsvorausschaffungsbeiträgen ist die Anerkennung der Einrichtungen durch das setzungen
+zuständige Departement.
+2
+Die Anerkennung wird gewährt, wenn
+a) das Angebot der kantonalen Bedarfsplanung entspricht;
+b) eine Trägerschaft besteht, die eine wirtschaftliche und ertragsorientierte Betriebsführung gewährleistet;
+c) die Finanzierung sichergestellt ist;
+d) die fachgerechte Ausgestaltung der Angebote durch Fachpersonal gewährleistet ist.
 
-Der Kanton unterstützt Angebote von anerkannten Einrichtungen zur beruflichen und sozialen Integration behinderter
-Erwachsener.
-Art.
+1) Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
+2) Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
+3) Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
+4) Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
 
-45 62
+1.07.2008
 
-Beitragsvoraussetzungen
+11
 
-1 Voraussetzung für die Gewährung von Betriebs-, Kauf-, Bau- und Anschaffungsbeiträgen ist die Anerkennung der
+440.000
 
-Einrichtungen durch das zuständige Departement.
-2 Die Anerkennung wird gewährt, wenn
+Kantonale
+Bedarfsplanung
 
+Betriebsbeitrag
+a) Grundsatz
+
+b) Leistungsbezogener Beitrag
+
+Behindertengesetz
+
+Art. 45a 1)
+1
+Das zuständige Departement erstellt eine kantonale Bedarfsplanung.
+2
+Die kantonale Bedarfsplanung bildet die Grundlage:
 a)
-
-das Angebot der kantonalen Bedarfsplanung entspricht;
-
+für die Zuweisung von beitragsberechtigten Plätzen an die anerkannten Einrichtungen;
 b)
-
-eine Trägerschaft besteht, die eine wirtschaftliche und ertragsorientierte Betriebsführung gewährleistet;
-
+für die Beurteilung von Gesuchen der anerkannten Einrichtungen
+um Investitionsbeiträge.
+Art. 46 2)
+1
+Der Kanton gewährt den anerkannten Einrichtungen einen leistungsbezogenen Betriebsbeitrag.
+2
+Übersteigt der leistungsbezogene Betriebsbeitrag den maximalen
+Betriebsbeitrag, wird der Betriebsbeitrag auf den maximalen Betriebsbeitrag beschränkt.
+3
+Der Kanton übernimmt höchstens den anrechenbaren Aufwandüberschuss.
+Art. 46a 3)
+Der leistungsbezogene Betriebsbeitrag des Kantons errechnet sich anhand der Anzahl der anrechenbaren Aufenthaltstage oder Arbeitsstunden
+multipliziert mit dem Betriebsbeitrag pro anrechenbaren Aufenthaltstag
+beziehungsweise anrechenbare Arbeitsstunde.
+2
+Der Betriebsbeitrag pro anrechenbaren Aufenthaltstag oder anrechenbare
+Arbeitsstunde errechnet sich aus dem maximalen Betriebsbeitrag dividiert
+durch die Anzahl Plätze im Beitragsjahr und die Auslastung pro Platz im
+Jahr 2000.
+3
+Der Betriebsbeitrag pro anrechenbaren Aufenthaltstag oder anrechenbare
+Arbeitsstunde beträgt grundsätzlich maximal:
+a)
+125 Franken für Tagesstätten;
+b)
+155 Franken für Wohnheime ohne Beschäftigung;
 c)
-
-die Finanzierung sichergestellt ist;
-
+280 Franken für Wohnheime mit Beschäftigung;
 d)
+17 Franken für Werkstätten pro anrechenbare Arbeitsstunde.
+1
 
-die fachgerechte Ausgestaltung der Angebote durch Fachpersonal gewährleistet ist.
+1) Einfügung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur
 
-Art.
+Umsetzung des NFA-GR vom 9. Januar 2007, 1937; AGS 2007, KA 2007,
+1621; am 1. Januar 2008 in Kraft getreten.
+2) Fassung der Marginalie, der Absätze 1 und 2 sowie Einfügung von Absatz 3
+gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur Umsetzung des
+NFA-GR vom 9. Januar 2007, 1937; AGS 2007, KA 2007, 1621; am 1. Januar
+2008 in Kraft getreten.
+3) Einfügung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur
+Umsetzung des NFA-GR vom 9. Januar 2007, 1937; AGS 2007, KA 2007,
+1621; am 1. Januar 2008 in Kraft getreten.
 
-46 63
+12
 
-Betriebsbeiträge
+1.07.2008
 
-1 Der Kanton trägt die von der eidgenössischen Invalidenversicherung oder anderweitig nicht gedeckten Kosten,
+Behindertengesetz
 
-höchstens aber den anrechenbaren Aufwandüberschuss.
-2 Der Kanton kann im Rahmen der verfügbaren Mittel Vorschusszahlungen von höchstens 80 Prozent des
+440.000
 
-voraussichtlichen kantonalen Betriebsbeitrages leisten.
-Art.
+4
+Die Regierung kann für Einrichtungen, die im Jahr 2007 einen Kantonsbeitrag erhalten haben, die Beiträge gemäss Absatz 3 maximal im entsprechenden Umfang erhöhen.
 
-47 64
+Art. 46b 1)
+c) Maximaler
+Der maximale Betriebsbeitrag des Kantons wird wie folgt ermittelt:
+Beitrag
+a) der maximale Beitrag des Bundes für das Betriebsjahr 2007;
+b) zuzüglich des von der Regierung festgelegten Teuerungszuschlags;
+c) zuzüglich des zusätzlichen Beitrags des Kantons;
+d) zuzüglich der Platzzuschläge für ab dem Jahr 2008 gegenüber dem
+Vorjahr geschaffene und vom zuständigen Departement anerkannte
+zusätzliche Plätze;
+e) zuzüglich der Betreuungszuschläge für behinderte Personen mit einem vom zuständigen Amt bestätigten ab dem Jahr 2008 gegenüber
+dem Vorjahr erheblich intensiveren Betreuungsbedarf;
+f) zuzüglich der Betreuungszuschläge für ab dem Jahr 2008 gegenüber
+dem Vorjahr neu aufgenommene behinderte Personen mit einem vom
+zuständigen Amt bestätigten intensiven Betreuungsbedarf;
+g) abzüglich der im Betriebsjahr gewährten Platzzuschläge bei einer Reduktion der Plätze;
+h) abzüglich der ab dem Jahr 2008 gewährten Betreuungszuschläge
+beim Wegfall des Betreuungsbedarfs.
+Art. 46c 2)
+Der Kanton kann im Rahmen der verfügbaren Mittel Vorschusszahlungen d) Vorschussvon höchstens 100 Prozent des voraussichtlichen Betriebsbeitrages leis- zahlung
+ten.
+Art. 46d 3)
+Der Grosse Rat legt im Kantonsbudget je einen Kredit für Beiträge an Grosser Rat
+innerkantonale Einrichtungen und für ausserkantonale Platzierungen fest.
 
-Kauf- und Baubeiträge
+1) Einfügung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur
 
-Der Kanton gewährt Beiträge bis höchstens 80 Prozent der nicht durch Bundesbeiträge gedeckten anrechenbaren
-Kosten für den Kauf, für Neu-, Um- und Erweiterungsbauten, für die Sanierung bestehender Bauten sowie für den
-Erwerb der nötigen Grundstücke.
-Art.
+Umsetzung des NFA-GR vom 9. Januar 2007, 1937; AGS 2007, KA 2007,
+1621; am 1. Januar 2008 in Kraft getreten.
+2) Einfügung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur
+Umsetzung des NFA-GR vom 9. Januar 2007, 1937; AGS 2007, KA 2007,
+1621; am 1. Januar 2008 in Kraft getreten.
+3) Einfügung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur
+Umsetzung des NFA-GR vom 9. Januar 2007, 1937; AGS 2007, KA 2007,
+1621; am 1. Januar 2008 in Kraft getreten.
+1.07.2008
 
-48 65
+13
 
-Anschaffungsbeiträge
+440.000
 
-1 Der Kanton leistet einen Beitrag bis zu 30 Prozent der anrechenbaren Kosten der Anschaffung von Mobilien, die nicht
+Regierung
 
-in Zusammenhang mit einem bewilligungspflichtigen Bauvorhaben stehen und nicht über die Betriebsrechnung
-subventioniert werden.
-2 Das zuständige Departement setzt den Beitragssatz fest.
+Zusätzliche
+Beiträge des
+Kantons
 
-Art.
+Platz- und
+Betreuungszuschläge
 
-49 66
+Kauf- und
+Baubeiträge
 
-Ausserkantonale Einrichtungen
+Behindertengesetz
 
-1 Besteht eine Notwendigkeit, behinderte Erwachsene in einer Einrichtung ausserhalb des Kantons Graubünden
+Art. 46e 1)
+Die Regierung legt fest, welche Anteile des Kredites für innerkantonale
+Einrichtungen für die Ausrichtung der bisherigen Bundesbeiträge einschliesslich der Teuerung, die zusätzlichen Beiträge des Kantons, die
+Platzzuschläge und die Betreuungszuschläge verwendet werden.
+Art. 46f 2)
+Das zuständige Departement teilt den für die Ausrichtung zusätzlicher
+Beiträge des Kantons zur Verfügung stehenden Betrag entsprechend der
+im Jahr 2007 vorgenommenen Aufteilung der Beiträge des Kantons auf
+die einzelnen Einrichtungen auf.
+Art. 46g 3)
+1
+Das zuständige Departement legt jährlich für das Betriebsjahr die Höhe
+der Platz- und Betreuungszuschläge fest.
+2
+Die Platzzuschläge werden nach Angebotskategorien abgestuft.
+3
+Der Betreuungszuschlag wird pro zusätzliche Betreuungsstunde festgelegt.
+4
+Die in den Vorjahren gewährten Platz- und Betreuungszuschläge werden
+unter Vorbehalt der zur Verfügung stehenden Mittel grundsätzlich weiterhin ausgerichtet.
+5
+Platz- und Betreuungszuschläge werden nur ausgerichtet, wenn sie von
+den Einrichtungen bis zum festgelegten Termin dem zuständigen Amt beantragt werden.
+Art. 47 4)
+Der Kanton gewährt Beiträge von mindestens 35 Prozent und maximal 85
+Prozent der anrechenbaren Kosten für den Kauf, für Neu-, Um- und
+Erweiterungsbauten, für die Sanierung bestehender Bauten sowie für den
+Erwerb der notwendigen Grundstücke.
 
-unterzubringen, kann der Kanton anteilmässige Beiträge an das Betriebsdefizit leisten.
-2 Zur Sicherung einer Anzahl Plätze kann der Kanton auch anteilmässige Baubeiträge gewähren.
-3 Die Artikel 45 bis 47 gelten sinngemäss.
+1) Einfügung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur
 
-Art.
+Umsetzung des NFA-GR vom 9. Januar 2007, 1937; AGS 2007, KA 2007,
+1621; am 1. Januar 2008 in Kraft getreten.
+2) Einfügung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur
+Umsetzung des NFA-GR vom 9. Januar 2007, 1937; AGS 2007, KA 2007,
+1621; am 1. Januar 2008 in Kraft getreten.
+3) Einfügung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur
+Umsetzung des NFA-GR vom 9. Januar 2007, 1937; AGS 2007, KA 2007,
+1621; am 1. Januar 2008 in Kraft getreten.
+4) Fassung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur
+Umsetzung des NFA-GR vom 9. Januar 2007, 1937; AGS 2007, KA 2007,
+1621; am 1. Januar 2008 in Kraft getreten.
 
-50 67
+14
 
-Leistungsaufträge
+1.07.2008
 
-Die Regierung kann den anerkannten Einrichtungen Leistungsaufträge erteilen.
+Behindertengesetz
 
-51 68
+440.000
 
-Art.
+Art. 48 1)
+2)Der Kanton leistet eine Beitrag von mindestens 35 Prozent und maxi- Anschaffungsmal 65 Prozent der anrechenbaren Kosten der Anschaffung von Mobilien, beiträge
+die nicht im Zusammenhang mit einem bewilligungspflichtigen Bauvorhaben stehen und nicht über die Betriebsbeiträge subventioniert werden.
+2
+Das zuständige Departement setzt den Beitragssatz fest.
+1
 
-Trägerschaft des Kantons
+Art. 49 3)
+1
+Besteht die Notwendigkeit, behinderte Erwachsene in einer Einrichtung Ausserkantonale
+ausserhalb des Kantons Graubünden unterzubringen, leistet der Kanton Einrichtungen
+der betreffenden Einrichtung anteilmässig Betriebsbeiträge einschliesslich
+Kapitalzinsen und Abschreibungen. Der Kanton kann den Beitrag auch für
+den Fall leisten, dass die betreffende Person mit oder nach dem Eintritt in
+die Einrichtung den Wohnsitz an den Ort der Einrichtung verlegt. Voraussetzung für die Gewährung der Betriebsbeiträge ist die Zustimmung des
+Kantons zum Eintritt in die Einrichtung.
+2
+Die betreuten Personen haben sich entsprechend den bei einer Unterbringung in einer innerkantonalen Einrichtung geltenden Vorgaben an den
+Kosten zu beteiligen.
+3
+...
+Art. 50 4)
+Die Regierung kann den anerkannten Einrichtungen Leistungsaufträge er- Leistungsaufträge
+teilen.
+Art. 51 5)
+Der Kanton kann bei Bedarf eigene Einrichtungen zur beruflichen und so- Trägerschaft des
+Kantons
+zialen Integration behinderter Erwachsener errichten und betreiben.
 
-Der Kanton kann bei Bedarf eigene Einrichtungen zur beruflichen und sozialen Integration behinderter Erwachsener
-errichten und betreiben.
-52 69
+1) Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
+2) Fassung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur Um-
 
-Art.
+setzung des NFA-GR vom 9. Januar 2007, 1937; AGS 2007, KA 2007, 1621;
+am 1. Januar 2008 in Kraft getreten.
+3) Fassung der Absätze 1 und 2 sowie Aufhebung von Absatz 3 gemäss GRB vom
+18. April 2007; GRP 2006/2007, 981; B zur Umsetzung des NFA-GR vom 9.
+Januar 2007, 1937; AGS 2007, KA 2007, 1621; am 1. Januar 2008 in Kraft
+getreten.
+4) Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
+5) Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
+
+1.07.2008
+
+15
+
+440.000
+
+Behindertengesetz
 
 Betriebsbewilligung
 a) Bewilligungspflicht
 
-Der Betrieb von Einrichtungen zur beruflichen und sozialen Integration behinderter Erwachsener bedarf einer Bewilligung
-des zuständigen Departementes. Die Bewilligung ist zu befristen.
-53 70
-
-Art.
+Art. 52 1)
+Der Betrieb von Einrichtungen zur beruflichen und sozialen Integration
+behinderter Erwachsener bedarf einer Bewilligung des zuständigen Departementes. Die Bewilligung ist zu befristen.
 
 b) Bewilligungsvoraussetzungen
 
-1 Die Bewilligung wird erteilt oder erneuert, sofern
+Kostenbeteiligung der
+betreuten
+Personen
+a) Grundsatz
+b) Personen in
+Wohnheimen
 
-a)
+Art. 53 2)
+1
+Die Bewilligung wird erteilt oder erneuert, sofern
+a) eine ausreichende und fachlich qualifizierte Betreuung sowie eine
+einwandfreie Betriebsführung gewährleistet sind;
+b) die Räumlichkeiten dem Angebot entsprechen und zweckmässig eingerichtet sind;
+c) die finanziellen Verhältnisse offen ausgewiesen und von einer fachkundigen Revisionsstelle geprüft werden.
+2
+Die Bewilligung ist zu entziehen, wenn die Voraussetzungen nicht mehr
+erfüllt sind.
+Art. 53a 3)
+Die in vom Kanton mit Beiträgen unterstützten Einrichtungen betreuten
+Personen haben sich an den entsprechenden Kosten zu beteiligen.
+Art. 53b 4)
+1
+Die Taxen der Wohnheime entsprechen der Höhe der Taxen des Jahres
+2007 unter Berücksichtigung allfälliger Anpassungen:
+a) der Leistungen der IV,
+b) des für allein stehende zu Hause lebende Personen im ELG
+festgelegten Betrages für den allgemeinen Lebensbedarf und des
+Höchstbetrages für den Mietzins,
+c) der für die Prämienverbilligung massgebenden Prämien,
+d) der AHV-Mindestbeiträge,
+e) der Hilflosenentschädigung und
+f) des im kantonalen Gesetz über Ergänzungsleistungen festgelegten
+Betrages für persönliche Auslagen.
+2
+Die Taxen decken die Kosten für den allgemeinen Lebensbedarf und das
+Wohnen sowie einen Teil der behinderungsbedingten Kosten.
 
-eine ausreichende und fachlich qualifizierte Betreuung sowie eine einwandfreie Betriebsführung gewährleistet sind;
+1) Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
+2) Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
+3) Einfügung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur Um-
 
-b)
+setzung des NFA-GR vom 9. Januar 2007, 1937; AGS 2007, KA 2007, 1621;
+am 1. Januar 2008 in Kraft getreten.
+4) Einfügung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur Umsetzung des NFA-GR vom 9. Januar 2007, 1937; AGS 2007, KA 2007, 1621;
+am 1. Januar 2008 in Kraft getreten.
 
-die Räumlichkeiten dem Angebot entsprechen und zweckmässig eingerichtet sind;
+16
 
-c)
+1.07.2008
 
-die finanziellen Verhältnisse offen ausgewiesen und von einer fachkundigen Revisionsstelle geprüft werden.
+Behindertengesetz
 
-2 Die Bewilligung ist zu entziehen, wenn die Voraussetzungen nicht mehr erfüllt sind.
+440.000
+
+Kann eine Person infolge fehlender IV-Rente beziehungsweise fehlender
+Ergänzungsleistungen die Taxe nicht oder nicht vollständig bezahlen, so
+kann deren Taxe nach Genehmigung durch das zuständige Departement
+reduziert werden.
+4
+Wohnheime, die ihre Bewohner tagsüber von einer anderen Einrichtung
+betreuen lassen, haben einen Drittel der Hilflosenentschädigung der entsprechenden Personen an diese Einrichtung zu überweisen.
+5
+Nicht enthalten in den Taxen gemäss Absatz 1 sind Krankheits- und Behinderungskosten bis zu dem im kantonalen Gesetz über Ergänzungsleistungen festgelegten Maximalbetrag.
+3
+
+Art. 53c 1)
+1
+Personen, die nur tagsüber in einer Einrichtung betreut werden, haben c) Zu Hause
+sich bis zu einer von der Regierung festgelegten Stundenzahl an den lebende Personen
+behinderungsbedingten Kosten zu beteiligen. Die Kostenbeteiligung
+richtet sich nach der Anzahl Arbeits- und Beschäftigungsstunden. Bei der
+von der Regierung festgelegten Stundenzahl beträgt sie ein Sechstel der
+Hilflosenentschädigung der betreffenden Person.
+2
+Personen, die zu Hause leben und tagsüber in einer Einrichtung betreut
+werden, haben sich an den Kosten der Verpflegung nach den Ansätzen
+der AHV für die Bewertung des Naturallohnes zu beteiligen.
+Art. 53d 2)
+Bei der Abwesenheit einer Person hat das Wohnheim dieser pro angebro- d) Abwesenheitschenen Tag die volle Taxe in Rechnung zu stellen. Bei den übrigen Abwe- tage
+senheitstagen ist ein Drittel der Taxe in Rechnung zu stellen und um die
+Hilflosenentschädigung zu reduzieren.
+Art. 53e 3)
+1
+Das zuständige Amt darf zur Erfüllung seiner gesetzlichen Aufgaben be- Datenbearbeisonders schützenswerte Daten bearbeiten und geeignete Datenbearbei- tung
+tungssysteme betreiben.
+2
+Es darf Personendaten vorbehältlich spezieller Normen nur so lange aufbewahren, als dies notwendig ist.
+1) Einfügung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur Um-
+
+setzung des NFA-GR vom 9. Januar 2007, 1937; AGS 2007, KA 2007, 1621;
+am 1. Januar 2008 in Kraft getreten.
+2) Einfügung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur Umsetzung des NFA-GR vom 9. Januar 2007, 1937; AGS 2007, KA 2007, 1621;
+am 1. Januar 2008 in Kraft getreten.
+3) Einfügung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur Umsetzung des NFA-GR vom 9. Januar 2007, 1937; AGS 2007, KA 2007, 1621;
+am 1. Januar 2008 in Kraft getreten.
+1.07.2008
+
+17
+
+440.000
+
+Behindertengesetz
+Das zuständige Amt kann unter Sicherstellung der Einhaltung des Datenschutzes Dritte mit der Bearbeitung von besonders schützenswerten
+Personendaten beauftragen.
+
+3
+
+Rechtsmittel
+
+Beitragsgrundsätze
 
 V.
 
 Verfahren und Vollzug
-54 71
 
 Art.
 
-Zuständige Departemente
+54 1)
 
-1 Die Regierung bezeichnet das für die Sonderschulung und das für die Förderung der Integration Erwachsener mit
-
-Behinderungen zuständige Departement.
-2 ...
-
-72
-
-Art.
-1
-
-55
-
-Rechtsmittel
-
-73 Verfügungen des Amtes über die Anordnung und Aufhebung der Sonderschulung können mit Beschwerde an das
-
-Verwaltungsgericht weitergezogen werden.
-2 … 74
-
-Art.
-
-56 75
-
-Regierung
-
-Die Regierung überwacht das gesamte Behindertenwesen.
-Art.
-
-57 76
-
-Beratende Kommissionen
-
-Die Regierung wählt für die Sonderschulung und für die Förderung der Integration behinderter Erwachsener beratende
-Fachkommissionen.
-Art.
-
-58 77
-
-Beitragsgrundsätze
-
-1 Beiträge werden im Rahmen der vom Grossen Rat jährlich im Voranschlag festgelegten Kredite ausgerichtet.
-2 Die Regierung bestimmt die anrechenbaren Baukosten nach den Grundsätzen der Krankenpflegegesetzgebung. Bei
-
-der Festsetzung des Beitragssatzes des Kantons sind das Interesse des Kantons und die finanzielle Leistungsfähigkeit
-der Trägerschaft zu berücksichtigen. Für den Vollzug gelten die Bestimmungen der Krankenpflegegesetzgebung
-sinngemäss.
-3 Die Regierung legt, soweit erforderlich, die für die Bemessung der Betriebsbeiträge anrechenbaren Aufwendungen und
-
-Erträge fest.
-4 Anrechenbar sind ausschliesslich Kosten, die bei zweckmässiger wirtschaftlicher Betriebsorganisation tatsächlich
-
-anfallen und in unmittelbarem Zusammenhang mit der Förderung Behinderter stehen.
-5 Die Beiträge können an Bedingungen geknüpft und mit Auflagen verbunden werden.
-
-Art.
-
-59 78
-
-Grundsätze für die Betriebs- und Rechnungs-führung
-
-1 Die beitragsberechtigten Einrichtungen sind zu sparsamer, ihren Aufgaben angemessener Betriebsführung auf
-
-gemeinnütziger Basis verpflichtet.
-
-2 Die Regierung kann Vorschriften über die Betriebs- und Rechnungsführung, die Rechnungsablage, die Taxgestaltung,
-
-die Stellen- und Einreihungspläne sowie die Anstellungsbedingungen für das Personal der beitragsberechtigten
-Institutionen erlassen.
-Art.
-
-60 79
-
-Erstattung
-
-1 Zu Unrecht bezogene Beiträge sind zu erstatten. Der Rückforderungsanspruch verjährt 10 Jahre nach Ausrichtung der
-
-Beiträge.
-2 Werden Auflagen oder Bedingungen nicht eingehalten, sind die ausgerichteten Beiträge ganz oder teilweise zu
-
-erstatten.
-3 Wird eine vom Kanton mit Kauf- oder Baubeiträgen unterstützte Einrichtung vor Ablauf von 25 Betriebsjahren ihrer
-
-Zweckbestimmung entzogen, sind für jedes fehlende Jahr vier Prozent des ausgerichteten Beitrages zu erstatten.
-4 Die Rückerstattungspflicht für Kauf- und Baubeiträge ist als öffentlichrechtliche Eigentumsbeschränkung im Grundbuch
-
-anzumerken.
-VI.
-
-Schlussbestimmungen
-
-Art.
-
-61 80
-
-Vollzug
-
-Die Regierung erlässt die notwendigen Ausführungsbestimmungen. 81
-Art.
-
-62 82
-
-Abschluss von Vereinbarungen
-
-Die Regierung wird ermächtigt, im Rahmen dieses Gesetzes mit anderen Kantonen, dem Ausland und mit
-ausserkantonalen Organisationen verwaltungsrechtliche Vereinbarungen über die Förderung Behinderter
-abzuschliessen.
-Art.
-
-63 83
-
-Aufhebung bisherigen Rechts
-
-Mit dem Inkrafttreten dieses Gesetzes werden alle damit im Widerspruch stehenden Bestimmungen der kantonalen
-Gesetzgebung ausser Kraft gesetzt, insbesondere Artikel 3 Absatz 3 84 , Artikel 30 85 und Artikel 76 Ziffern 3 und 8 des
-Schulgesetzes 86 , Artikel 22 der Vollziehungsverordnung zum Schulgesetz 87 , das Gesetz über die Förderung der
-Eingliederung Invalider 88 samt Vollziehungsverordnung 89 dazu.
-Art.
-
-64 90
-
-Art.
-
-65 91
-
-Inkrafttreten
-
-Die Regierung bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes. 92
-Endnoten
-1
-
-Fassung gemäss Volksbeschluss vom 26. November 2000; B vom 14. Dezember 1999, 413; GRP 1999/2000, 939
-
+Art. 55
+1 2)
+Verfügungen des Amtes über die Anordnung und Aufhebung der Sonderschulung können mit Beschwerde an das Verwaltungsgericht weitergezogen werden.
 2
+… 3)
+Art.
 
-B vom 4. September 1978, 309; GRP 1978/79, 592
+56 4)
 
-3
+Art.
 
-Fassung gemäss Volksbeschluss vom 8. Juni 1997; B vom 10. September 1996, 484; GRP 1996/97, 527
+57 5)
 
-4
+Art. 58 6)
+1
+Beiträge werden im Rahmen der vom Grossen Rat jährlich im Voranschlag festgelegten Kredite ausgerichtet.
+2 7)
+Die Regierung bestimmt die anrechenbaren Baukosten. Bei der Festsetzung des Beitragssatzes des Kantons sind das Interesse des Kantons
+und die finanzielle Leistungsfähigkeit der Trägerschaft zu berücksichtigen.
 
-Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
+1) Aufgehoben gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur
 
-5
-
-Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
-
-6
-
-Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
-
-7
-
-Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
-
-8
-
-Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
-
-9
-
-Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
-
-10
-
-Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
-
-11
-
-Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
-
-12
-
-Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
-
-13
-
-Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
-
-14
-
-Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
-
-15
-
-Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
-
-16
-
-Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
-
-17
-
-Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
+Umsetzung des NFA-GR vom 9. Januar 2007, 1937; AGS 2007, KA 2007,
+1621; am 1. Januar 2008 in Kraft getreten.
+2) Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG),
+AGS 2006, KA 3317, am 1. Januar 2007 in Kraft getreten.
+3) Aufgehoben gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege
+(VRG), AGS 2006, KA 3317, am 1. Januar 2007 in Kraft getreten.
+4) Aufgehoben gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur
+Umsetzung des NFA-GR vom 9. Januar 2007, 1937; AGS 2007, KA 2007,
+1621; am 1. Januar 2008 in Kraft getreten.
+5) Aufgehoben gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur
+Umsetzung des NFA-GR vom 9. Januar 2007, 1937; AGS 2007, KA 2007,
+1621; am 1. Januar 2008 in Kraft getreten.
+6) Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
+7) Fassung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur Umsetzung des NFA-GR vom 9. Januar 2007, 1937; AGS 2007, KA 2007, 1621;
+am 1. Januar 2008 in Kraft getreten.
 
 18
 
-Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
+1.07.2008
+
+Behindertengesetz
+
+440.000
+
+3 1)
+Die Regierung legt die für die Bemessung der Betriebsbeiträge anrechenbaren Aufwendungen und Erträge fest.
+4
+Anrechenbar sind ausschliesslich Kosten, die bei zweckmässiger wirtschaftlicher Betriebsorganisation tatsächlich anfallen und in unmittelbarem Zusammenhang mit der Förderung Behinderter stehen.
+5
+Die Beiträge können an Bedingungen geknüpft und mit Auflagen verbunden werden.
+6 2)
+Einrichtungen haben vorgängig der Aufnahme von Personen mit ausserkantonalem Wohnsitz eine Garantie des Wohnsitzkantons für die
+Übernahme der anteilmässigen Betriebskosten einschliesslich Kapitalzinsen und Abschreibungen während des Aufenthaltes im Kanton einzuholen.
+Auf Grund fehlender Kostenübernahmegarantie entgangene Erträge werden bei der Ermittlung des Betriebsbeitrages in Abzug gebracht.
+
+Art. 58a 3)
+1
+Der anrechenbare Aufwandüberschuss kann bei inhaltlich oder zeitlich Beitragskürzung
+nicht gemäss den Vorgaben des zuständigen Departementes eingereichten
+Unterlagen um maximal 20 Prozent gekürzt werden.
+2
+Wenn den betreuten Personen über ihre Kostenbeteiligung gemäss Artikel 53a ff. hinausgehende Aufwendungen in Rechnung gestellt werden,
+wird der anrechenbare Aufwandüberschuss um den doppelten Betrag des
+über die Kostenbeteiligung hinausgehenden Rechnungsbetrages gekürzt.
+Art. 59 4)
+1
+Die beitragsberechtigten Einrichtungen sind zu sparsamer, ihren Aufga- Grundsätze für
+Betriebs- und
+ben angemessener Betriebsführung auf gemeinnütziger Basis verpflichtet. die
+Rechnungs2
+führung
+Die Regierung kann Vorschriften über die Betriebs- und Rechnungsführung, die Rechnungsablage, die Taxgestaltung, die Stellen- und Einreihungspläne sowie die Anstellungsbedingungen für das Personal der beitragsberechtigten Institutionen erlassen.
+
+1) Fassung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur Um-
+
+setzung des NFA-GR vom 9. Januar 2007, 1937; AGS 2007, KA 2007, 1621;
+am 1. Januar 2008 in Kraft getreten.
+2) Einfügung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur Umsetzung des NFA-GR vom 9. Januar 2007, 1937; AGS 2007, KA 2007, 1621;
+am 1. Januar 2008 in Kraft getreten.
+3) Einfügung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur Umsetzung des NFA-GR vom 9. Januar 2007, 1937; AGS 2007, KA 2007, 1621;
+am 1. Januar 2008 in Kraft getreten.
+4) Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
+
+1.07.2008
 
 19
 
-Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
+440.000
+
+Erstattung
+
+Behindertengesetz
+
+Art. 60 1)
+1
+Zu Unrecht bezogene Beiträge sind zu erstatten. Der Rückforderungsanspruch verjährt 10 Jahre nach Ausrichtung der Beiträge.
+2
+Werden Auflagen oder Bedingungen nicht eingehalten, sind die ausgerichteten Beiträge ganz oder teilweise zu erstatten.
+3
+Wird eine vom Kanton mit Kauf- oder Baubeiträgen unterstützte Einrichtung vor Ablauf von 25 Betriebsjahren ihrer Zweckbestimmung entzogen, sind für jedes fehlende Jahr vier Prozent des ausgerichteten Beitrages zu erstatten.
+4
+Die Rückerstattungspflicht für Kauf- und Baubeiträge ist als öffentlichrechtliche Eigentumsbeschränkung im Grundbuch anzumerken.
+
+VI.
+Vollzug
+
+Abschluss von
+Vereinbarungen
+
+Aufhebung
+bisherigen Rechts
+
+Schlussbestimmungen
+
+Art. 61 2)
+Die Regierung erlässt die notwendigen Ausführungsbestimmungen. 3)
+Art. 62 4)
+Die Regierung wird ermächtigt, im Rahmen dieses Gesetzes mit anderen
+Kantonen, dem Ausland und mit ausserkantonalen Organisationen verwaltungsrechtliche Vereinbarungen über die Förderung Behinderter abzuschliessen.
+Art. 63 5)
+Mit dem Inkrafttreten dieses Gesetzes werden alle damit im Widerspruch
+stehenden Bestimmungen der kantonalen Gesetzgebung ausser Kraft gesetzt, insbesondere Artikel 3 Absatz 3 6), Artikel 30 7) und Artikel 76 Ziffern 3 und 8 des Schulgesetzes 8), Artikel 22 der Vollziehungsverordnung
+zum Schulgesetz 9), das Gesetz über die Förderung der Eingliederung Invalider 10) samt Vollziehungsverordnung 11) dazu.
+1) Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
+2) Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
+3) BR 440.010 und BR 440.020
+4) Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
+5) Artikelnummerierung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu
+
+Art. 1
+6) AGS 1962, 18
+7) AGS 1962, 22
+8) AGS 1962, 31 bzw. 32
+9) Abs. 1-2 AGS 1973, 369; Abs. 3-4 AGS 1972, 118
+10) AGS 1973, 358
+11) AGS 1973, 360
 
 20
 
-Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
+1.07.2008
+
+Behindertengesetz
+
+Art.
+
+440.000
+
+64 1)
+
+Art. 65 2)
+Die Regierung bestimmt den Zeitpunkt des Inkrafttretens dieses Geset- Inkrafttreten
+zes. 3)
+
+1) Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
+2) Artikelnummerierung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu
+
+Art. 1
+3) Mit RB vom 9. Dezember 1997 mit Ausnahme von Art. 7 Abs. 2 auf den 1. Ja-
+
+nuar 1998 in Kraft gesetzt; Art. 7 Abs. 2 wird rückwirkend auf den 1. August
+1997 in Kraft gesetzt
+1.07.2008
 
 21
-
-Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
-
-22
-
-Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
-
-23
-
-Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
-
-24
-
-Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
-
-25
-
-Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
-
-26
-
-Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
-
-27
-
-Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
-
-28
-
-Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
-
-29
-
-Einfügung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
-
-30
-
-Artikelnummer gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
-
-31
-
-Artikelnummer gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
-
-32
-
-Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
-
-33
-
-Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
-
-34
-
-Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
-
-35
-
-Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
-
-36
-
-Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
-
-37
-
-Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
-
-38
-
-Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
-
-39
-
-Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
-
-40
-
-Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
-
-41
-
-Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
-
-42
-
-Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
-
-43
-
-Artikelnummer gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
-
-44
-
-Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
-
-45
-
-Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
-
-46
-
-Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
-
-47
-
-Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
-
-48
-
-Einfügung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
-
-49
-
-Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
-
-50
-
-Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
-
-51
-
-Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
-
-52
-
-Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
-
-53
-
-Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
-
-54
-
-Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
-
-55
-
-Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
-
-56
-
-Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
-
-57
-
-Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
-
-58
-
-Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
-
-59
-
-Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
-
-60
-
-Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
-
-61
-
-Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
-
-62
-
-Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
-
-63
-
-Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
-
-64
-
-Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
-
-65
-
-Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
-
-66
-
-Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
-
-67
-
-Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
-
-68
-
-Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
-
-69
-
-Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
-
-70
-
-Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
-
-71
-
-Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
-
-72
-
-Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
-
-73
-
-Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3317, am 1. Januar 2007
-in Kraft getreten.
-
-74
-
-Aufgehoben gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3317, am 1. Januar
-2007 in Kraft getreten.
-
-75
-
-Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
-
-76
-
-Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
-
-77
-
-Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
-
-78
-
-Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
-
-79
-
-Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
-
-80
-
-Fassung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
-
-81
-
-BR 440.010
-
-82
-
-Fassung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
-
-83
-
-Artikelnummerierung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
-
-84
-
-AGS 1962, 18
-
-85
-
-AGS 1962, 22
-
-86
-
-AGS 1962, 31 bzw. 32
-
-87
-
-Abs. 1-2 AGS 1973, 369; Abs. 3-4 AGS 1972, 118
-
-88
-
-AGS 1973, 358
-
-89
-
-AGS 1973, 360
-
-90
-
-Aufhebung gemäss Volksbeschluss vom 26. November 2000; siehe FN zum Titel
-
-91
-
-Artikelnummerierung gemäss Volksbeschluss vom 8. Juni 1997; siehe FN zu Art. 1
-
-92
-
-Mit RB vom 9. Dezember 1997 mit Ausnahme von Art. 7 Abs. 2 auf den 1. Januar 1998 in Kraft gesetzt; Art. 7 Abs. 2
-wird rückwirkend auf den 1. August 1997 in Kraft gesetzt
