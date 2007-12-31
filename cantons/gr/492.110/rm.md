@@ -1,0 +1,469 @@
+---
+jurisdiction: "GR"
+number: "492.110"
+title: "Sprachenverordnung des Kantons Graubünden"
+lang: "rm"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/51369/rm"
+lexfind: "https://www.lexfind.ch/fe/de/tol/9749"
+format: "pdf"
+---
+
+492.110
+
+Ordinaziun da linguas dal chantun Grischun
+(OLing)
+sa basond sin l'art. 45 da la constituziun chantunala 1)
+relaschada da la regenza ils 11 da december 2007
+
+I.
+
+Disposiziuns generalas
+
+Art. 1
+Champ
+Questa ordinaziun regla:
+d'applicaziun
+a) il diever da las linguas chantunalas uffizialas tras las autoritads
+chantunalas (cussegl grond, regenza ed administraziun);
+b) la translaziun da texts uffizials dal cussegl grond, da la regenza e da
+l'administraziun;
+c) la cumpetenza e la procedura en il sectur da la promoziun da la lingua
+rumantscha e taliana sco er tar il barat tranter las cuminanzas
+linguisticas chantunalas;
+d) la collavuraziun dal chantun cun las vischnancas, cun las
+corporaziuns regiunalas e cun las corporaziuns da vischnancas, cun
+ils districts, cun ils circuls sco er cun autras corporaziuns da dretg
+public tar la determinaziun da lur linguas uffizialas e da lur linguas da
+scola.
+Art. 2
+1
+La chanzlia chantunala maina il servetsch da translaziuns e coordinescha Cumpetenza
+1. chanzlia
+la lavur da translaziun en l'administraziun chantunala.
+chantunala
+2
+Ella cusseglia ils departaments ed ils posts da servetsch en dumondas da
+translaziun.
+3
+Ella po relaschar directivas davart la lavur da translaziun dals
+departaments e dals posts da servetsch sco er davart lur collavuraziun cun
+il servetsch da translaziuns.
+Art. 3
+En il rom da lur pussaivladads persunalas e professiunalas redigian ils 2. departaments e
+departaments ed ils posts da servetsch texts uffizials da lur champ da posts da servetsch
+cumpetenza en la lingua uffiziala respectiva.
+1
+
+1) DG 110.100
+
+1-1-2008
+
+1
+
+492.110
+
+Ordinaziun da linguas dal chantun Grischun (OLing)
+2
+Servetschs da translaziuns privats dastgan vegnir engaschads mo, sche
+soluziuns entaifer l'administraziun na pon betg vegnir concludidas a temp
+util.
+
+3. posts
+spezialisads per
+dumondas da
+linguas
+
+Art. 4
+1
+L'uffizi da cultura è il post spezialisà per dumondas generalas en connex
+cun las linguas naziunalas ed uffizialas dal chantun sco er en connex cun
+la promoziun da las linguas.
+2
+Il post da contact dal chantun per las vischnancas e per ils circuls en il
+sectur da las linguas communalas uffizialas è il post da servetsch
+cumpetent dal departament da finanzas e vischnancas; en il sectur da las
+linguas da scola è questa incumbensa chaussa dal post da servetsch
+cumpetent dal departament d'educaziun, cultura e protecziun da l'ambient.
+En dumondas specificas vegnan els sustegnids dal post spezialisà per
+dumondas da linguas.
+
+II.
+Publicaziuns
+
+Translaziuns
+
+2
+
+Linguas uffizialas dal chantun
+
+Art. 5
+1
+En tut las trais linguas uffizialas vegni publitgà:
+a) leschas, cunvegnas interchantunalas e conclus dal cussegl grond sco
+er ordinaziuns che duain vegnir publitgads en il cudesch da dretg
+grischun;
+b) explicaziuns davart las votaziuns dal pievel sco er cedels da votar e
+cedels electorals;
+c) publicaziuns en il fegl uffizial dal chantun sco er communicaziuns a
+las medias ed autras communicaziuns impurtantas dal cussegl grond,
+da la regenza, dals departaments e dals posts da servetsch,
+uschenavant ch'ellas sa drizzan a tut la populaziun dal chantun;
+d) directivas e circularas che sa drizzan a tut las vischnancas, ad autras
+corporaziuns da dretg public u ad autras organisaziuns en tut il
+chantun;
+e) sbozs preliminars da relaschs che van en consultaziun;
+f) respostas sin intervenziuns parlamentaras en il cussegl grond;
+g) chaus da brevs, cuvertas da brevs e paginas d'access a l'internet dals
+departaments e dals posts da servetsch;
+h) formulars ch'èn destinads a la publicitad.
+2
+Per communicaziuns e per formulars che sa drizzan ad in tschert circul
+da persunas u ch'èn d'ina impurtanza subordinada po il departament
+cumpetent permetter excepziuns.
+Art. 6
+1
+En rumantsch respectivamain en talian vegnan per regla translatadas:
+1-1-2008
+
+Ordinaziun da linguas dal chantun Grischun (OLing)
+
+492.110
+
+a)
+
+publicaziuns en il fegl uffizial dal chantun che sa drizzan spezialmain
+a la populaziun rumantscha respectivamain taliana;
+b) decisiuns e disposiziuns da la regenza e da l'administraziun che sa
+drizzan a persunas ed a vischnancas rumantschas respectivamain
+talianas. I vegn desistì da translatar las decisiuns e las disposiziuns,
+sche quellas sa refereschan ad inoltraziuns tudestgas;
+c) directivas e circularas che sa drizzan en spezial a vischnancas, ad
+autras corporaziuns da dretg public u ad autras organisaziuns en ils
+territoris rumantschs respectivamain talians;
+d) brevs a collavuraturas ed a collavuraturs rumantschs respectivamain
+talians da l'administraziun chantunala, premess che quellas e che
+quels giavischian explicitamain ina translaziun.
+2
+Rapports tecnics, expertisas, descripziuns e documents sumegliants èn
+exceptads da l'obligaziun da vegnir translatadas.
+Art. 7
+1
+Las autoritads chantunalas respundan inoltraziuns e dumondas en scrit Correspundenza
+en quella lingua chantunala uffiziala, en la quala questas inoltraziuns e
+dumondas èn vegnidas formuladas.
+2
+Inoltraziuns rumantschas vegnan respundidas en rumantsch grischun.
+Art. 8
+1
+Inscripziuns vi d'edifizis chantunals uffizials, vi d'auters edifizis dal Inscripziuns
+chantun ch'èn accessibels al public e vi da scolas dal chantun vegnan
+fatgas en la lingua uffiziala da la vischnanca, nua che tals edifizis sa
+chattan; a Cuira vegnan las inscripziuns vi da quests edifizis fatgas en tut
+las trais linguas uffizialas.
+2
+Sin tavlas dal lieu, sin mussavias, sin tavlas stradalas e sin signals da
+traffic per lung da las vias chantunalas vegnan duvradas mintgamai las
+linguas uffizialas dal lieu.
+3
+Dal rest valan las disposiziuns da l'ordinaziun federala dals 5 da
+settember 1979 davart la signalisaziun da las vias 1).
+
+III. Promoziun da la lingua rumantscha e taliana /
+barat tranter las cuminanzas linguisticas
+Art. 9
+1
+Las organisaziuns linguisticas che han il dretg da survegnir Promoziun da las
+contribuziuns, vul dir la lia rumantscha, la pro Grigioni italiano e l'agen- linguas
+1. instituziuns
+tura da novitads rumantscha, survegnan las contribuziuns federalas e a) cunvegna da
+prestaziun
+
+1) CS 741.21
+
+1-1-2008
+
+3
+
+492.110
+
+Ordinaziun da linguas dal chantun Grischun (OLing)
+chantunalas sin basa da cunvegnas da prestaziun. En quest connex vegn
+resguardada lur independenza instituziunala.
+2
+Las cunvegnas da prestaziun valan per 4 onns e ston cuntegnair en
+spezial ils suandants puncts:
+a) ina descripziun dals servetschs e dals projects cun l'effect che vegn
+prendì en mira sco er cun ils instruments ch'èn necessaris per mesirar
+quest effect;
+b) in plan da finanzas cun ina cumpilaziun da las expensas e dals
+retgavs che vegnan spetgads per furnir ils servetschs e per realisar ils
+projects.
+3
+Las cunvegnas da prestaziun ston vegnir accordadas cun il program da la
+regenza e cun il plan da finanzas dal chantun, e quai tant areguard il
+cuntegn sco er areguard il temp. Ellas ston vegnir approvadas da la
+regenza.
+
+b) rapport da
+planisaziun,
+rapport da gestiun
+
+c) contribuziuns
+dal chantun
+
+4
+
+Art. 10
+1
+Sin basa da las cunvegnas da prestaziun suttamettan las organisaziuns
+linguisticas in rapport da planisaziun a l'uffizi da cultura per l'onn da la
+dumonda, e quai fin il pli tard ils 30 da settember da l'onn precedent.
+2
+Il rapport da planisaziun sto cuntegnair en spezial ils suandants puncts:
+a) ina quantificaziun dals servetschs planisads ed ina specificaziun dals
+projects cun l'effect che vegn prendì en mira sco er cun ils
+instruments ch'èn necessaris per mesirar quest effect;
+b) in preventiv cun ina cumpilaziun da las expensas e dals retgavs che
+vegnan spetgads per l'onn da la dumonda.
+3
+Il pli tard fin ils 31 da matg da l'onn suandant suttamettan las
+organisaziuns linguisticas a l'uffizi da cultura in rapport da gestiun da
+l'onn passà che cuntegna il suandant:
+a) in rapport annual davart tut ils servetschs e davart tut ils projects
+realisads sco er davart lur effects;
+b) in quint annual che sa basa sin il plan dal conto dal preventiv.
+4
+Il rapport da planisaziun cun il preventiv sco er il rapport da gestiun cun
+il rapport annual e cun il quint annual ston vegnir approvads da la
+regenza.
+Art. 11
+1
+Las contribuziuns chantunalas a la lia rumantscha ed a la pro Grigioni
+italiano importan 10 fin 30 pertschient da las expensas totalas decisivas.
+Ensemen cun ils agids finanzials da la confederaziun na dastgan las
+contribuziuns chantunalas betg surpassar 75 pertschient da las expensas
+totalas decisivas tar la lia rumantscha e 95 pertschient da las expensas
+totalas decisivas tar la pro Grigioni italiano.
+
+1-1-2008
+
+Ordinaziun da linguas dal chantun Grischun (OLing)
+
+492.110
+
+2
+L'agentura da novitads rumantscha survegn ina contribuziun chantunala
+da 30 fin 50 pertschient da las expensas totalas decisivas.
+3
+Davart l'autezza da las contribuziuns decida il cussegl grond en il rom
+dal preventiv.
+
+Art. 12
+1
+Il cussegl grond fixescha mintga onn en il rom dal preventiv ils credits 2. projects e
+mesiras da
+per projects e per mesiras da promoziun spezialas.
+promoziun
+2
+Per la concessiun da contribuziuns a projects ed a mesiras da promoziun spezialas
+a) princips
+spezialas na pon vegnir fatgs valair nagins dretgs.
+3
+Per conceder contribuziuns annualas periodicas a mesiras da promoziun
+spezialas vegnan applitgadas las disposiziuns tenor ils artitgels 10 ed 11
+confurm al senn.
+Art. 13
+1
+Las dumondas per survegnir contribuziuns per projects e per mesiras da b) documents da
+promoziun spezialas en il senn da l'artitgel 12 da la lescha da linguas ston dumonda
+vegnir inoltradas en scrit – ensemen cun ils documents necessaris – a
+l'uffizi da cultura, e quai avant che cumenzar cun quests projects u cun
+questas mesiras.
+2
+Las dumondas ston cuntegnair en spezial:
+a) indicaziuns davart las petentas e davart ils petents;
+b) ina descripziun exacta dal project planisà;
+c) in preventiv dals custs detaglià sco er in plan da finanziaziun cun
+indicaziuns davart tut las contribuziuns da terzas persunas, cun las
+qualas i po vegnir fatg quint u las qualas èn gia vegnidas garantidas.
+3
+Sch'ils documents na bastan betg per giuditgar ina dumonda, pon vegnir
+pretendidas ulteriuras indicaziuns u ulteriurs documents.
+4
+L'uffizi da cultura examinescha e giuditgescha las dumondas e propona a
+l'autoritad che decida, da garantir ina contribuziun chantunala.
+Art. 14
+1
+c) autezza da las
+Las contribuziuns chantunalas importan:
+contribuziuns
+a) 10 fin 35 pertschient dals custs da mesiras generalas e da projects
+generals per mantegnair e per promover la lingua rumantscha e
+taliana;
+b) 15 fin 25 pertschient dals custs da mesiras e da projects per la
+chapientscha tranter las cuminanzas linguisticas chantunalas;
+c) 10 fin 15 pertschient dals custs betg cuvrids da gasettas e da revistas
+rumantschas e talianas per indemnisar prestaziuns che mantegnan la
+lingua;
+d) 25 fin 35 pertschient dals custs da l'elavuraziun, da la translaziun e da
+la publicaziun da lavurs scientificas davart las linguas chantunalas,
+1-1-2008
+
+5
+
+492.110
+
+Ordinaziun da linguas dal chantun Grischun (OLing)
+davart lur idioms e davart lur dialects, davart la plurilinguitad sco er
+davart la politica da linguas e da chapientscha;
+e) 15 fin 25 pertschient dals custs per translatar ovras litteraras en
+rumantsch;
+f) 25 fin 35 pertschient dals custs da curs da rumantsch u da talian per
+integrar persunas d'autras linguas;
+g) 30 fin 50 pertschient dals custs betg cuvrids per in institut per la
+plurilinguitad en il chantun Grischun, premess che la confederaziun
+sa participeschia almain en la medema dimensiun vi dals custs.
+2
+Las contribuziuns chantunalas pon vegnir garantidas sco contribuziuns à
+fonds perdu u sco garanzias da deficit.
+3
+Las contribuziuns vegnan concedidas en il rom dals credits disponibels.
+
+d) premissas per
+conceder e per
+calcular las
+contribuziuns
+
+e) scolas
+bilinguas
+
+Art. 15
+1
+Sch'in project è degn da vegnir promovì, dependa da la dumonda, sche
+las premissas per conceder contribuziuns tenor l'artitgel 12 alinea 2 da la
+lescha da linguas 1) èn dadas.
+2
+Entaifer la dimensiun da las tariffas da contribuziun vegnan las
+contribuziuns calculadas tenor:
+a) las pussaivladads finanzialas e las atgnas prestaziuns da las petentas e
+dals petents;
+b) l'impurtanza dal project per il chantun;
+c) l'effect per la promoziun da la lingua che vegn spetgà dal project;
+d) l'accessibladad per uschè bleras e per uschè differentas gruppas da la
+populaziun sco pussaivel;
+e) la seriusadad da l'approfundaziun en la materia.
+Art. 16
+1
+Als custs per installar scolas bilinguas u classas bilinguas en vischnancas
+tudestgas paja il chantun contribuziuns pauschalas da maximalmain 500
+francs per scolara e per scolar ed als custs per manar talas scolas en
+vischnancas monolinguas e plurilinguas paja il chantun maximalmain 400
+francs per scolara e per scolar.
+2
+L'autezza da las contribuziuns sa drizza tenor il dumber da scolaras e da
+scolars dal tip da scola correspundent. Las disposiziuns da subvenziun da
+l'ordinaziun davart la salarisaziun da las persunas d'instrucziun da la scola
+populara e da las persunas d'instrucziun da la scolina en il chantun
+Grischun 2) vegnan applitgadas confurm al senn.
+
+1) DG 492.100
+2) DG 421.080
+
+6
+
+1-1-2008
+
+Ordinaziun da linguas dal chantun Grischun (OLing)
+
+492.110
+
+Art. 17
+1
+Ils posts da servetsch cumpetents dal departament d'educaziun, cultura e Barat
+programs
+protecziun da l'ambient promovan sin tut ils stgalims da scola programs 1.
+chantunals
+da barat tranter las cuminanzas linguisticas chantunalas per classas da
+scola e per persunas d'instrucziun.
+2
+Ils meds finanzials per quests programs vegnan concedids dal cussegl
+grond en il rom dal preventiv.
+Art. 18
+1
+Instituziuns ch'èn responsablas per la scola e che dumondan 2. contribuziuns
+contribuziuns chantunalas per il barat da classas da scola e da persunas da promoziun
+d'instrucziun ston drizzar questas dumondas al post da servetsch
+cumpetent dal departament d'educaziun, cultura e protecziun da l'ambient.
+2
+L'autezza da las contribuziuns per in di da barat importa 90 francs per
+scolara u per scolar e maximalmain 450 francs per emna.
+3
+L'autezza da las contribuziuns per il barat d'ina persuna d'instrucziun
+importa 1 000 francs per emna da scola e maximalmain 10 000 francs per
+ina perioda da barat.
+4
+Las contribuziuns vegnan concedidas en il rom dals credits disponibels.
+
+IV. Linguas uffizialas e linguas da scola da las vischnancas
+Art. 19
+1
+Sche disposiziuns dal dretg communal vegnan relaschadas u midadas Approvaziun
+cun l'intent da midar la lingua uffiziala u la lingua da scola da la
+vischnanca, ston quests relaschs u questas midadas vegnir suttamess a la
+regenza per l'approvaziun.
+2
+En il rom da la procedura d'approvaziun examinescha la regenza, sche
+las premissas dal dretg surordinà èn vegnidas observadas, en spezial, sche
+la votaziun dal pievel è vegnida realisada confurm a l'obligaziun tenor
+l'artitgel 24 alinea 2 da la lescha da linguas 1).
+
+V.
+
+Disposiziuns finalas
+
+Art. 20
+Las directivas da la regenza concernent la translaziun da texts uffizials en Aboliziun dal
+dretg vertent
+talian ed en rumantsch dals 21 da schaner 1991 vegnan abolidas.
+Art. 21
+Las cunvegnas da prestaziun cun las organisaziuns linguisticas, vul dir Disposiziuns
+cun la lia rumantscha, cun la pro Grigioni italiano e cun l'agentura da transitoricas
+1. cunvegnas da
+novitads rumantscha, vegnan fatgas per l'emprima giada per la perioda da prestaziun
+1) DG 492.000
+
+1-1-2008
+
+7
+
+492.110
+
+Ordinaziun da linguas dal chantun Grischun (OLing)
+legislatura dals onns 2009 fin 2012. Fin a quest termin valan las
+regulaziuns vertentas.
+
+2. dumbraziun dal
+pievel
+
+Entrada en vigur
+
+Art. 22
+1
+Sche las datas che vegnan registradas da la confederaziun en il rom da la
+dumbraziun federala dal pievel u en il rom d'ina enquista da structura, che
+vegn fatga en furma d'ina emprova da controlla, na bastan betg per
+attribuir ina vischnanca ad in territori linguistic, procura il chantun ch'i
+vegnian fatgas enquistas supplementaras en questa vischnanca.
+2
+Resalvà resta il relasch da regulaziuns chantunalas en il rom da la
+realisaziun definitiva da la nova lescha federala davart la dumbraziun
+federala dal pievel 1).
+Art. 23
+Questa ordinaziun entra en vigur il 1. da schaner 2008.
+
+1) fegl uffizial federal 2007 4559
+
+8
+
+1-1-2008
