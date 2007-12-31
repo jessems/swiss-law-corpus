@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "643.72"
 title: "Tarif über Entschädigungen und Gebühren im Veterinärwesen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/75401/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/75403/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15013"
 format: "pdf"
 ---
@@ -357,7 +357,7 @@ Ziff.
 
 Fr. 10 Taxpunkte
 
-Veterinäramt
+Amt für Gesundheits- und Verbraucherschutz
 
 222.1 Handel
 222.11 Kanzleigebühr für Viehhandelspatent
@@ -397,9 +397,9 @@ Bescheinigung
 
 Ziff.
 
-Tierschutz
-
 23
+
+Tierschutz
 
 Ziff.
 
@@ -407,7 +407,7 @@ Ziff.
 
 Taxpunkte
 
-Veterinäramt
+Amt für Gesundheits- und Verbraucherschutz
 
 231.1 Bewilligung von Tierversuchen
 231.2 Anordnung eines Tierhalteverbotes
@@ -491,18 +491,19 @@ Tierkörper je nach Tierart, je Tier
 
 Schlussbestimmungen
 1. Der Tarif über Entschädigungen und Gebühren im Veterinärwesen vom
-9. Juli 199111 wird aufgehoben.
+9. Juli 199113 wird aufgehoben.
 2. Dieser Tarif wird ab 1. Mai 2001 angewendet.
 
 Der Präsident der Regierung:
-lic. iur. Anton Grüninger,
-Landammann
+lic. iur. Anton Grüninger
 Der Staatssekretär:
 lic. iur. Martin Gehrer
 
 1 In Vollzug ab 1. Mai 2001. Geändert durch Nachtrag vom 11. Dezember
 2001, nGS 37-12; Nachtrag zur VTG vom 20. Dezember 2005, nGS 41-14
-(sGS 643.12); II. Nachtrag vom 7. November 2006, nGS 41-79.
+(sGS 643.12); II. Nachtrag vom 7. November 2006, nGS 41-79; Abschnitt II
+Ziff. 30 des VI. Nachtrags zum GeschR vom 30. Oktober 2007, nGS 42-101
+(sGS 141.3).
 2 sGS 951.1.
 3 sGS 643.1.
 4 sGS 821.1.
@@ -511,7 +512,9 @@ lic. iur. Martin Gehrer
 7 Fassung gemäss II. Nachtrag.
 8 Fassung gemäss II. Nachtrag.
 9 Geändert durch Nachtrag zur VTG.
-10 Die Taxpunkte sind nicht anwenbar, da die Höchstbeträge in Â§ 15 der
+10 Die Taxpunkte sind nicht anwendbar, da die Höchstbeträge in Â§ 15 der
 interkantonalen Übereinkunft über den Viehhandel (Viehhandelskonkordat)
 vom 13. September 1943 (sGS 641.31) begrenzt sind.
-11 nGS 26-98 (sGS 643.72).
+11 Geändert durch VI. Nachtrag zum GeschR.
+12 Geändert durch VI. Nachtrag zum GeschR.
+13 nGS 26-98 (sGS 643.72).
