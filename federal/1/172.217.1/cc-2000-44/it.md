@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/44"
 title: "Ordinanza del 6 dicembre 1999 sull'organizzazione del Dipartimento federale dell'ambiente, dei trasporti, dell'energia e delle comunicazioni (Org-DATEC)"
 short: "Org-DATEC"
 lang: "it"
-version: "2007-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/44/20070901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-44-20070901-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/44/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-44-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ e delle comunicazioni
 172.217.1
 
 (Org-DATEC)
-del 6 dicembre 1999 (Stato 1° settembre 2007)
+del 6 dicembre 1999 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 43 capoverso 2 della legge federale del 21 marzo 19971
@@ -448,39 +448,37 @@ minerali destinata al traffico stradale, le esigenze imposte ai veicoli e alle
 persone nel traffico stradale, il comportamento nel traffico stradale, i percorsi pedonali e i sentieri, le piste ciclabili e le vie di comunicazione storiche
 (traffico lento);
 
-b.
-
-esercita l’alta vigilanza sulle strade d’importanza nazionale;
-
+b.18 costruisce, mantiene e gestisce le strade nazionali ed esercita l’alta vigilanza
+sul completamento della rete delle strade nazionali approvata come anche
+sulle strade d’importanza nazionale.
 c.
 
-...18
+...19
 
 4 L’USTRA è autorizzato a presentare ricorso davanti al Tribunale federale contro
 
-disposizioni cantonali di ultima istanza che riguardano la legislazione sulla circolazione stradale. Le autorità cantonali devono notificare queste disposizioni all’USTRA.19
+disposizioni cantonali di ultima istanza che riguardano la legislazione sulla circolazione stradale. Le autorità cantonali devono notificare queste disposizioni all’USTRA. Nel suo ambito di competenza, l’USTRA è legittimato a ricorrere anche
 
 17
 18
-
 19
 
 6
 
 Introdotta dal n. I dell’O del 26 ott. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5441).
+Nuovo testo giusta il n. II 2 dell’all. 4 dell’O del 7 nov. 2007 sulle strade nazionali, in
+vigore dal 1° gen. 2008 (RS 725.111).
 Abrogata dal n. II 12 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
 Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
 effetto dal 1° gen. 2007 (RU 2006 4705).
-Introdotta dal n. II 12 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
-Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore
-dal 1° gen. 2007 (RU 2006 4705).
 
 Organizzazione del DATEC
 
-Art. 11
-
 172.217.1
+
+contro decisioni del Tribunale amministrativo federale in materia di appalti pubblici.20 21
+Art. 11
 
 Ufficio federale delle comunicazioni
 
@@ -500,6 +498,9 @@ consentire una concorrenza efficace che comporti servizi di comunicazione
 competitivi.
 
 3 Per conseguire tali obiettivi, l’UFCOM svolge le seguenti funzioni:
+
+20
+21
 
 a.
 
@@ -528,7 +529,18 @@ prepara le decisioni all’attenzione della Commissione delle comunicazioni
 (art. 16), in particolare per quanto riguarda i piani di attribuzione delle frequenze, l’assegnazione degli elementi di indirizzo, la portabilità dei numeri,
 il rilascio di concessioni a fornitori di servizi di telecomunicazione, la Carrier Selection e l’interconnessione.
 
-Art. 1220
+Per. introdotto dal n. II 2 dell’all. 4 dell’O del 7 nov. 2007 sulle strade nazionali, in vigore
+dal 1° gen. 2008 (RS 725.111).
+Introdotto dal n. II 12 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze
+del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in
+vigore dal 1° gen. 2007 (RU 2006 4705).
+
+7
+
+172.217.1
+Art. 1222
+
+Cancelleria federale e dipartimenti federali
 
 Ufficio federale dell’ambiente
 
@@ -540,18 +552,8 @@ ambiente.
 obiettivi:
 a.
 
-20
-
 garantire la conservazione a lungo termine e l’utilizzazione sostenibile delle
 risorse naturali (suolo, acqua, foreste, aria, clima, diversità biologica e paesaggistica) ed eliminare i danni loro arrecati;
-Nuovo testo giusta il n. I dell’O del 26 ott. 2005, in vigore dal 1° gen. 2006
-(RU 2005 5441).
-
-7
-
-172.217.1
-
-Cancelleria federale e dipartimenti federali
 
 b.
 
@@ -578,7 +580,7 @@ quale base per la gestione delle risorse esegue un monitoraggio ambientale,
 informando sullo stato dell’ambiente e sulle possibilità di utilizzare le risorse
 naturali in modo equilibrato e di tutelarle.
 
-Art. 12a21
+Art. 12a23
 
 Ufficio federale dello sviluppo territoriale
 
@@ -589,6 +591,12 @@ dello sviluppo sostenibile.
 2 Conformemente al suo mandato politico, esso persegue in particolare i seguenti
 
 obiettivi:
+
+22
+23
+
+8
+
 a.
 
 promuovere lo sviluppo sostenibile;
@@ -606,6 +614,14 @@ d.
 
 rafforzare il sistema urbano svizzero e strutturare gli agglomerati;
 
+Nuovo testo giusta il n. I dell’O del 26 ott. 2005, in vigore dal 1° gen. 2006
+(RU 2005 5441).
+Introdotto dal n. I dell’O del 18 ott. 2000 (RU 2000 2611).
+
+Organizzazione del DATEC
+
+172.217.1
+
 e.
 
 interconnettere la città e la campagna e prendere in considerazione le esigenze delle regioni rurali;
@@ -615,10 +631,6 @@ f.
 coordinare i modi di trasporto.
 
 3 Per conseguire tali obiettivi, l’USTE svolge le seguenti funzioni:
-
-21
-
-8
 
 a.
 
@@ -633,17 +645,12 @@ gli sforzi volti a proteggere, e se del caso ripristinare, un paesaggio intatto;
 
 c.
 
-provvede, nell’adempimento dei compiti d’incidenza territoriale e sui trasporti, al coordinamento in seno alla Confederazione. In particolare, parIntrodotto dal n. I dell’O del 18 ott. 2000 (RU 2000 2611).
-
-Organizzazione del DATEC
-
-172.217.1
-
-tecipa all’elaborazione di concezioni e piani settoriali della Confederazione,
+provvede, nell’adempimento dei compiti d’incidenza territoriale e sui trasporti, al coordinamento in seno alla Confederazione. In particolare, partecipa all’elaborazione di concezioni e piani settoriali della Confederazione,
 elabora le basi generali per la pianificazione e la politica dei trasporti in vista
 di una politica coordinata dei trasporti della Confederazione e si impegna per
 una migliore considerazione del principio dello sviluppo sostenibile nelle
 politiche settoriali della Confederazione;
+
 d.
 
 coopera in tutto il suo ambito di attività, segnatamente con i Cantoni;
@@ -668,14 +675,26 @@ Art. 13
 
 Organi d’inchiesta indipendenti
 
-L’Ufficio d’inchiesta sugli infortuni ferroviari (art. 25 della LF del 21 dic. 194822
+L’Ufficio d’inchiesta sugli infortuni ferroviari (art. 25 della LF del 21 dic. 194824
 sulla navigazione aerea; LNA) e l’Ufficio d’inchiesta sugli infortuni ferroviari
-(art. 15 della LF del 20 dic. 195723 sulle ferrovie; LFerr) sono aggregati amministrativamente alla Segreteria generale.
-Art. 13a24
+(art. 15 della LF del 20 dic. 195725 sulle ferrovie; LFerr) sono aggregati amministrativamente alla Segreteria generale.
+
+24
+25
+
+RS 748.0
+RS 742.101
+
+9
+
+172.217.1
+Art. 13a26
+
+Cancelleria federale e dipartimenti federali
 
 Autorità di regolazione postale
 
-L’autorità di regolazione postale (art. 40 dell’O del 26 nov. 200325 sulle poste, OPO)
+L’autorità di regolazione postale (art. 40 dell’O del 26 nov. 200327 sulle poste, OPO)
 è aggregata amministrativamente alla Segreteria generale.
 Art. 14
 
@@ -690,45 +709,54 @@ mente all’UFCOM.
 3 La segreteria della Commissione d’arbitrato in materia ferroviaria è aggregata
 
 amministrativamente all’UFT.
-22
-23
-24
-25
-
-RS 748.0
-RS 742.101
-Introdotto dall’art. 46 dell’O del 26 nov. 2003 sulle poste, in vigore dal 1° gen. 2004
-(RS 783.01).
-RS 783.01
-
-9
-
-172.217.1
-
-Cancelleria federale e dipartimenti federali
 
 Sezione 2: Commissioni federali
 Art. 15
 
 Istanze di ricorso
 
-1 La Commissione federale sugli infortuni aeronautici (art. 26 LNA26) è aggregata
+1 La Commissione federale sugli infortuni aeronautici (art. 26 LNA28) è aggregata
 
 amministrativamente alla Segreteria generale.
 2 L’Autorità indipendente di ricorso in materia radiotelevisiva (art. 58 della LF del
 
-21 giu. 199127 sulla radiotelevisione) è aggregata amministrativamente alla Segreteria generale.
+21 giu. 199129 sulla radiotelevisione) è aggregata amministrativamente alla Segreteria generale.
 Art. 16
 
 Commissione delle comunicazioni
 
-La Commissione delle comunicazioni (art. 56 LTC28) è aggregata amministrativamente all’UFCOM.
+La Commissione delle comunicazioni (art. 56 LTC30) è aggregata amministrativamente all’UFCOM.
 Art. 17
 
 Commissione d’arbitrato in materia ferroviaria
 
-La Commissione d’arbitrato in materia ferroviaria (art. 40a LFerr29) è aggregata
+La Commissione d’arbitrato in materia ferroviaria (art. 40a LFerr31) è aggregata
 amministrativamente all’UFT.
+
+26
+27
+28
+29
+
+30
+31
+
+10
+
+Introdotto dall’art. 46 dell’O del 26 nov. 2003 sulle poste, in vigore dal 1° gen. 2004
+(RS 783.01).
+RS 783.01
+RS 748.0
+[RU 192 601, 1983 3354, 1997 2187 all. n. 4, 2000 1891 VIII 2, 2001 2790 all. n. 2,
+2002 1904 art. 36 n. 2, 2004 297 I 3, 2004 I 9 4929 art. 21 n. 3, 2006 1039 art. 2.
+RU 2007 737 all. n. I]. Vedi ora la LF del 24 mar. 2006 sulla radiotelevisione
+(RS 784.40).
+RS 784.10
+RS 742.101
+
+Organizzazione del DATEC
+
+172.217.1
 
 Capitolo 4: Disposizioni finali
 Art. 18
@@ -742,54 +770,43 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2000.
 
-26
-27
-
-28
-29
-
-10
-
-RS 748.0
-[RU 192 601, 1983 3354, 1997 2187 all. n. 4, 2000 1891 VIII 2, 2001 2790 all. n. 2,
-2002 1904 art. 36 n. 2, 2004 297 I 3, 2004 I 9 4929 art. 21 n. 3, 2006 1039 art. 2.
-RU 2007 737 all. n. I]. Vedi ora la LF del 24 mar. 2006 sulla radiotelevisione
-(RS 784.40).
-RS 784.10
-RS 742.101
-
-Organizzazione del DATEC
+11
 
 172.217.1
+
+Cancelleria federale e dipartimenti federali
+
 Allegato
 (art. 18)
 
 Diritto vigente: abrogazione e modifica
 1. L’ordinanza del Dipartimento federale dell’interno del
-12 giugno 199530 sul Servizio idrologico e geologico nazionale
+12 giugno 199532 sul Servizio idrologico e geologico nazionale
 è abrogata
-2. L’ordinanza del 25 novembre 199831 sull’organizzazione del Governo
+2. L’ordinanza del 25 novembre 199833 sull’organizzazione del Governo
 e dell’Amministrazione è modificata come segue:
 Allegato
 ...
 
-3. L’ordinanza del 9 maggio 197932 sui compiti dei dipartimenti,
+3. L’ordinanza del 9 maggio 197934 sui compiti dei dipartimenti,
 dei gruppi e degli uffici è modificata come segue:
 Art. 4 lett. i
 Abrogata
 Sezione 8 (art. 14 e 15)
 Abrogata
 
-4. L’ordinanza del 28 marzo 199033 sulle competenze delegate ai
+4. L’ordinanza del 28 marzo 199035 sulle competenze delegate ai
 dipartimenti e agli uffici loro subordinati è modificata come segue:
 Art. 7
 Abrogato
 
-30
-31
 32
-
 33
+34
+
+35
+
+12
 
 [RU 1995 3186]
 RS 172.010.1. Le modifiche qui appresso sono inserite nell’O menzionata.
@@ -800,23 +817,21 @@ RU 2001 267 art. 32 lett. a]
 [RU 1990 606 1591 n. I 3, 1996 2239, 1998 660, 1999 913 2179 art. 17 cpv. 3,
 2000 291 all. n. II 3 1239 art. 12 n. 2 1837 art. 19 n. 2. RU 2001 267 art. 32 lett. c]
 
-11
+Organizzazione del DATEC
 
 172.217.1
-
-Cancelleria federale e dipartimenti federali
 
 Sezione 7 (art. 22–26)
 Abrogata
 
-5. L’ordinanza del 2 novembre 199434 sulla sistemazione dei corsi
+5. L’ordinanza del 2 novembre 199436 sulla sistemazione dei corsi
 d’acqua è modificata come segue:
 Art. 18a
 ...
 Art. 26 cpv. 2
 ...
 
-6. L’ordinanza del 13 novembre 196235 sulle norme della circolazione
+6. L’ordinanza del 13 novembre 196237 sulle norme della circolazione
 stradale è modificata come segue:
 Sostituzione di espressioni
 1 Nell’articolo 67 capoverso 9 l’espressione «Dipartimento federale dell’ambiente,
@@ -838,19 +853,19 @@ Art. 83 cpv. 3
 Art. 97 cpv. 1 secondo periodo
 ...
 
-34
-35
-
-12
+36
+37
 
 RS 721.100.1. Le modifiche qui appresso sono inserite nell’O menzionata.
 RS 741.11. Le modifiche qui appresso sono inserite nell’O menzionata.
 
-Organizzazione del DATEC
+13
 
 172.217.1
 
-7. Il regolamento dell’11 gennaio 191836 concernente l’impianto e la
+Cancelleria federale e dipartimenti federali
+
+7. Il regolamento dell’11 gennaio 191838 concernente l’impianto e la
 tenuta del registro dei pegni sulle imprese di strade ferrate e di
 navigazione è modificato come segue:
 Titolo prima dell’articolo 21a
@@ -858,7 +873,7 @@ Titolo prima dell’articolo 21a
 Art. 21 a
 ...
 
-8. L’ordinanza del 5 settembre 197937 sulla segnaletica stradale è
+8. L’ordinanza del 5 settembre 197939 sulla segnaletica stradale è
 modificata come segue:
 Sostituzione di espressioni
 1 Negli articoli 12 capoverso 3, 29 capoverso 1, 58 capoverso 4 lettera c, 61, 89
@@ -869,26 +884,26 @@ capoverso 8 e 109 capoverso 2 l’espressione «DATEC» è sostituita da «USTRA
 Art. 115
 ...
 
-9. L’ordinanza del 18 dicembre 199138 concernente le strade di grande
+9. L’ordinanza del 18 dicembre 199140 concernente le strade di grande
 transito è modificata come segue:
 Art. 6 cpv. 2
 ...
 
-36
-37
 38
+39
+40
+
+14
 
 RS 742.211.1. Le modifiche qui appresso sono inserite nell’O menzionata.
 RS 741.21. Le modifiche qui appresso sono inserite nell’O menzionata.
 RS 741.272. Le modifiche qui appresso sono inserite nell’O menzionata.
 
-13
+Organizzazione del DATEC
 
 172.217.1
 
-Cancelleria federale e dipartimenti federali
-
-10. L’ordinanza del 20 novembre 195939 sull’assicurazione dei veicoli è
+10. L’ordinanza del 20 novembre 195941 sull’assicurazione dei veicoli è
 modificata come segue:
 Sostituzione di un’espressione
 Negli articoli 76a capoverso 1 primo periodo, nell’allegato 2 lettera A numero 2,
@@ -896,7 +911,7 @@ nell’allegato 3 lettera A numero 2 lettera d e numero 7 l’espressione «Dipa
 federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni» è sostituita
 da «Ufficio federale delle strade».
 
-11. L’ordinanza del 27 ottobre 197640 sull’ammissione alla circolazione
+11. L’ordinanza del 27 ottobre 197642 sull’ammissione alla circolazione
 di persone e veicoli è modificata come segue:
 Sostituzione di espressioni
 1 Negli articoli 14 capoverso
@@ -924,42 +939,36 @@ Art. 85 cpv. 5
 Art. 94 cpv. 7
 ...
 
-39
-40
-
-14
-
-RS 741.31. Le modifiche qui appresso sono inserite nell’O menzionata.
-RS 741.51. Le modifiche qui appresso sono inserite nell’O menzionata.
-
-Organizzazione del DATEC
-
-172.217.1
-
-Art. 130 cpv. 4
-...
-
-12. L’ordinanza del 19 giugno 199541 concernente l’approvazione del
-tipo di veicoli stradali è modificata come segue:
-Art. 45 cpv. 1
-...
-
-13. L’ordinanza del 6 maggio 198142 sulla durata del lavoro e del riposo
-dei conducenti professionali di veicoli leggeri per il trasporto di persone
-e di automobili pesanti è modificata come segue:
-Art. 32
-...
-
 41
 42
 
-RS 741.511. Le modifiche qui appresso sono inserite nell’O menzionata.
-RS 822.222. Le modifiche qui appresso sono inserite nell’O menzionata.
+RS 741.31. Le modifiche qui appresso sono inserite nell’O menzionata.
+RS 741.51. Le modifiche qui appresso sono inserite nell’O menzionata.
 
 15
 
 172.217.1
 
+Cancelleria federale e dipartimenti federali
+
+Art. 130 cpv. 4
+...
+
+12. L’ordinanza del 19 giugno 199543 concernente l’approvazione del
+tipo di veicoli stradali è modificata come segue:
+Art. 45 cpv. 1
+...
+
+13. L’ordinanza del 6 maggio 198144 sulla durata del lavoro e del riposo
+dei conducenti professionali di veicoli leggeri per il trasporto di persone
+e di automobili pesanti è modificata come segue:
+Art. 32
+...
+
+43
+44
+
 16
 
-Cancelleria federale e dipartimenti federali
+RS 741.511. Le modifiche qui appresso sono inserite nell’O menzionata.
+RS 822.222. Le modifiche qui appresso sono inserite nell’O menzionata.
