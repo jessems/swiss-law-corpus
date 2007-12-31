@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "190.1"
 title: "Gesetz über die Beziehungen zwischen den Kirchen und dem Staat"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/26599/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/26600/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5798"
 format: "pdf"
 ---
@@ -42,7 +42,6 @@ b) Kirchliche Körperschaften
 1 Die anerkannten Kirchen organisieren sich als kirchliche Körperschaften
 auf der Ebene der Pfarrei (Kirchgemeinde) und wenn nötig auf regionaler
 und kantonaler Ebene gemäss Kirchenstatut.
-
 1
 
 Beziehungen zwischen den Kirchen und dem Staat – G
@@ -54,7 +53,6 @@ Beziehungen zwischen den Kirchen und dem Staat – G
 Die Pfarreien (Kirchgemeinden) und die anderen kirchlichen
 Körperschaften sind öffentlich-rechtliche Körperschaften, die mit
 Rechtspersönlichkeit ausgestattet sind.
-
 Art. 4
 c) Juristische Personen des Kirchenrechts
 Das Bistum Lausanne, Genf und Freiburg, das Domkapitel St. Niklaus, das
@@ -69,6 +67,7 @@ Beziehungen zwischen den anerkannten Kirchen und dem Staat sind die
 Spezialgesetzgebung oder Vereinbarungen massgebend.
 2. KAPITEL
 Organisation der kirchlichen Körperschaften
+
 Art. 6
 Autonomie
 Die kirchlichen Körperschaften sind gegenüber dem Staat und den
@@ -124,8 +123,11 @@ Das Kirchenstatut bestimmt die Bedingungen für die Zugehörigkeit zu den
 kirchlichen Körperschaften. In den Grenzen des Artikels 49 der
 Bundesverfassung setzt es auch die Modalitäten des Austritts fest.
 Art. 10
+
 b) Stimmrecht und Wählbarkeit
+
 1 Jedes Mitglied, das Aktivbürger ist, ist in kirchlichen Angelegenheiten
+
 stimmfähig und wählbar. Es übt seine Rechte in der Pfarrei
 (Kirchgemeinde) seines Wohnsitzes aus oder in der Pfarrei
 (Kirchgemeinde), der es gemäss Statut angegliedert ist.
@@ -135,12 +137,11 @@ zuerkennen.
 vollendete sechzehnte Lebensjahr herabsetzen.
 Art. 11
 Interkantonale Vereinbarungen
-Die von den kirchlichen Körperschaften mit andern Kantonen
+1 Die von den kirchlichen Körperschaften mit andern Kantonen
 abgeschlossenen Vereinbarungen bedürfen der Genehmigung durch den
 Staatsrat, es sei denn, sie betreffen ausschliesslich seelsorgerische Belange.
 2 Der Staatsrat erteilt seine Genehmigung, wenn die Vereinbarungen dem
 kantonalen Recht und dem Bundesrecht nicht widersprechen.
-1
 
 3
 
@@ -207,15 +208,19 @@ Personen als auch die juristischen Personen besteuert werden; in diesem
 Fall müssen Einkommen und Vermögen, bzw. Gewinn und Kapital
 besteuert werden.
 Art. 16
+
 Steuerfuss
+
 1 Der Steuerfuss der Kirchensteuern ist in Prozenten der entsprechenden
+
 einfachen Kantonssteuer festgesetzt.
+
 2 Der maximale Steuerfuss beträgt:
+
 a) 20 % der einfachen Kantonssteuer für die natürlichen Personen;
 b) 10 % der einfachen Kantonssteuer für die juristischen Personen.
 Art. 17
 Berechnung
-1
 Unter Vorbehalt von Artikel 17a berechnen die Pfarreien
 (Kirchgemeinden) den Betrag der Kirchensteuern auf der Grundlage der
 kantonalen Veranlagungen und ziehen ihn ein. Der Staat und die
@@ -224,6 +229,7 @@ kostenlos zur Verfügung.
 2 Im Übrigen sind die Bestimmungen des Gesetzes über die direkten
 Kantonssteuern betreffend die Steuerveranlagung sowie den Steuerbezug
 und die Steuersicherung sinngemäss anwendbar.
+1
 
 5
 
@@ -246,7 +252,7 @@ Anhören der Pfarreiräte und der Exekutivräte der betroffenen kirchlichen
 Körperschaften fest.
 Art. 18
 Rechtsmittel
-1 Gegen die Unterstellung unter die Kirchensteuerpflicht, gegen die
+Gegen die Unterstellung unter die Kirchensteuerpflicht, gegen die
 irrtümliche Berücksichtigung des Datums des Kirchenaustritts sowie, unter
 Vorbehalt von Absatz 1bis, gegen die Festsetzung der Kirchensteuern kann
 die steuerpflichtige Person bei der Pfarreibehörde (Kirchgemeindebehörde)
@@ -254,14 +260,15 @@ Einsprache erheben.
 1bis Beim Bezug der Kirchensteuern durch ein Organ einer Gemeinde oder
 des Staates bestehen die gleichen Rechtsmittel, wie für die entsprechenden
 Gemeinde- und Kantonssteuern.
-2
-Die Einspracheentscheide sind mit Beschwerde an das
-Verwaltungsgericht anfechtbar.
-3 Das Verwaltungsgericht entscheidet auch über Streitigkeiten zwischen
+2 Die Einspracheentscheide sind mit Beschwerde an das Kantonsgericht
+anfechtbar.
+3 Das Kantonsgericht entscheidet auch über Streitigkeiten zwischen
 Pfarreien (Kirchgemeinden) betreffend die Steuerhoheit.
 4 Das Verfahren bestimmt sich durch sinngemässe Anwendung der
 Rechtsmittelbestimmungen des Gesetzes über die Kantonssteuern und im
 Übrigen durch das Gesetz über die Verwaltungsrechtspflege.
+1
+
 II. Überpfarreiliche oder kantonale Aufgaben und Finanzausgleich
 Art. 19
 Überpfarreiliche oder kantonale Aufgaben
@@ -305,11 +312,8 @@ namentlich im Bereich des Kulturgüterschutzes.
 Aufgaben der anerkannten Kirchen weder mit allgemeinen Hilfsgeldern
 noch auf andere Weise finanzieren.
 Art. 23
-
 Anstaltsseelsorge
-
 1 Die anerkannten Kirchen haben das Recht, in den Anstalten des Staates
-
 und der Gemeinden, insbesondere in den Spitälern, Schulen und
 Gefängnissen, die Seelsorge auszuüben.
 2 Die Ausübung der Seelsorge und die Vergütung werden vertraglich
@@ -441,8 +445,11 @@ anwendbar.
 anwendbaren Regeln (Art. 182-191 des Gesetzes über die Ausübung der
 bürgerlichen Rechte).
 Art. 33
+
 c) Übrige Delegierte
+
 1 Die Diözesanbehörde sorgt dafür, dass die in Artikel 31 Abs. 1 Bst. b und
+
 c vorgesehenen Delegierten bezeichnet werden. Sie sorgt für eine
 geografisch und sprachlich angemessene Verteilung der Delegierten der
 Priester.
@@ -472,8 +479,8 @@ Art. 35
 Fristen
 Wird das Statut innerhalb von fünf Jahren seit Inkrafttreten des 6. Kapitels
 dieses Gesetzes nicht angenommen oder wird das Statut in der kirchlichen
-Volksabstimmung verworfen, so wird eine zweite Kirchenversammlung für
-eine Dauer von drei Jahren ernannt. Die Artikel 31-34 sind anwendbar.
+Volksabstimmung verworfen, so wird eine zweite Kirchenversammlung
+für eine Dauer von drei Jahren ernannt. Die Artikel 31-34 sind anwendbar.
 Art. 36
 Finanzierung
 1 Die Kosten für die Schaffung und die Tätigkeit der provisorischen
@@ -503,12 +510,12 @@ Ist die Revision innerhalb von fünf Jahren seit Inkrafttreten des 6.
 Kapitels dieses Gesetzes nicht beendet oder wird die revidierte Verfassung
 in der kirchlichen Volksabstimmung verworfen, so wird ein zweites
 Revisionsverfahren für eine Dauer von drei Jahren eröffnet.
-
 7. KAPITEL
 Schlussbestimmungen
 Art. 38
+
 Regelung von Finanz- und Vermögensfragen
-1 Innerhalb von fünf Jahren nach dem Inkrafttreten dieses Gesetzes in
+von fünf Jahren nach dem Inkrafttreten dieses Gesetzes in
 seiner ständigen Ordnung regeln der Staat und die Gemeinden durch
 Vereinbarung mit den betroffenen Parteien endgültig die Probleme der
 Verpflichtungen in bezug auf die Rückgabe kirchlicher Güter oder andere,
@@ -521,6 +528,8 @@ der im Gesetz über die Enteignung vorgesehenen Beschwerde entscheidet.
 3 Bis zur endgültigen Regelung dieser Fragen bleiben die den kirchlichen
 Körperschaften und den juristischen Personen des Kirchenrechts vormals
 eingeräumten Rechte vorbehalten.
+1 Innerhalb
+
 Art. 39
 
 Bisheriges Recht
@@ -581,6 +590,7 @@ seiner ständigen Ordnung der bisherigen Gesetzgebung unterstellt.
 1) Datum des Inkrafttretens des Gesetzes in seiner Übergangsordnung: 1. März
 
 1992 (StRB 8.10.1991).
+
 2) Datum des Inkrafttretens des Gesetzes in seiner ständigen Ordnung: 1. Januar
 
 1998 (StRB 16.12.1997).
