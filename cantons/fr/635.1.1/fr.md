@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.1.1"
 title: "Gesetz über die Handänderungs- und Grundpfandrechtssteuern"
 lang: "fr"
-version: "2007-03-01"
-source: "https://www.lexfind.ch/tolv/25891/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/25896/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5697"
 format: "pdf"
 ---
@@ -260,8 +260,11 @@ Pour la cession ou la renonciation portant sur un droit d’acquérir un
 immeuble ou portant sur un droit de préemption, la base de calcul
 comprend la prestation due pour l’acquisition du droit.
 Art. 14
+
 b) Contrat d’entreprise et travaux en cours
+
 1 Si le transfert est lié à un contrat d’entreprise ou s’il se rapporte à un
+
 bâtiment en cours de construction, la base de calcul est déterminée par la
 valeur du bien-fonds et des travaux effectués au jour de la conclusion de
 l’acte donnant droit au transfert.
@@ -343,12 +346,9 @@ transfert.
 taux de ses centimes additionnels ainsi que de chaque modification de ce
 taux.
 Art. 23
-
 II. Gages immobiliers
-
 1 Les droits sur les gages immobiliers sont prélevés au taux de 0,75 %.
 2 Ils sont prélevés au taux de 0,40 % pour les gages immobiliers servant à
-
 garantir des prêts consentis par la Confédération en application de la
 législation sur l’encouragement de la construction et de l’accession à la
 propriété.
@@ -372,8 +372,11 @@ Droits de mutation et droits sur les gages immobiliers – L
 
 b) la Direction dont relève l’impôt sur les mutations immobilières 1) (ciaprès : la Direction) ;
 c) les Registres fonciers ;
-d) les Services financiers.
-2 Le Service cantonal des contributions communique sur demande les
+d) le service chargé de l’encaissement 1).
+1) Actuellement : Service financier cantonal.
+2
+
+Le Service cantonal des contributions communique sur demande les
 éléments nécessaires à l’application de la présente loi. Ces données
 peuvent être rendues accessibles au moyen d’une procédure d’appel
 électronique.
@@ -408,7 +411,6 @@ territoire de leur district.
 districts et qu’il ne puisse pas être procédé à des taxations distinctes, il
 appartient au Registre foncier auquel est rattaché l’immeuble ayant la plus
 grande surface de procéder à la taxation dans son ensemble.
-
 9
 
 Droits de mutation et droits sur les gages immobiliers – L
@@ -421,14 +423,19 @@ Registres fonciers statuent d’office sur les cas d’exonération non
 dévolus à la Direction et statuent sur les demandes en restitution de l’indu.
 
 Art. 28
-4. Services financiers
-1 Les Services financiers recouvrent et comptabilisent les droits, les
-centimes additionnels, les intérêts moratoires et les amendes.
-2 Ils prélèvent, pour l’Etat, une commission d’encaissement calculée sur le
+
+4. Service chargé de l’encaissement
+
+1 Le service chargé de l’encaissement recouvre et comptabilise les droits,
+
+les centimes additionnels, les intérêts moratoires et les amendes.
+
+2 Il prélève, pour l’Etat, une commission d’encaissement calculée sur le
+
 capital des centimes additionnels dus et dont le taux est fixé par le Conseil
 d’Etat.
-3 Ils sont compétents pour accorder un sursis et autoriser un versement par
-acomptes.
+3 Il est compétent pour accorder un sursis ou autoriser un versement par
+acomptes et requérir l’inscription de l’hypothèque légale.
 CHAPITRE V
 Taxation
 Art. 29
@@ -451,11 +458,8 @@ défaut, les Registres fonciers peuvent fixer les droits par appréciation sur
 la base des données dont ils disposent, au besoin après avoir soumis le cas
 à une commission d’estimation.
 Art. 30
-
 2. sans inscription au registre foncier
-
 1 Dans le cas où une inscription au registre foncier n’est pas nécessaire, le
-
 débiteur des droits ou son représentant à l’acte est tenu d’annoncer au
 Registre foncier compétent l’opération soumise aux droits ou la réalisation
 de la condition fondant le prélèvement des droits dans les trente jours dès
@@ -479,11 +483,8 @@ délais.
 4 La taxation se fait sur la base des pièces justificatives qui doivent être
 déposées lors de l’annonce. L’article 29 al. 2 à 4 est au surplus applicable.
 Art. 31
-
 II. Forme
-
 1 La taxation fait l’objet d’un bordereau daté et signé contenant la base
-
 d’imposition, le montant des droits et des centimes additionnels. Lorsque
 l’autorité de taxation s’écarte de la base de calcul résultant des éléments
 fournis par les parties, elle en indique les motifs essentiels.
@@ -500,14 +501,14 @@ I. Réclamation
 interjeter une réclamation.
 2 Une réclamation peut également être interjetée, dans les trente jours,
 contre les décisions relatives au rappel, à une contravention, à une
-restitution de l’indu ou à une exonération prise en application de l’article 9
-let. a à e.
+restitution de l’indu, à une exonération prise en application de l’article 9
+let. a à e ou à l’intérêt moratoire ou rémunératoire.
 Art. 33
 2. Autorités
 La Direction connaît des réclamations élevées à l’encontre des bordereaux,
 des décisions relatives au rappel, à une restitution de l’indu, à une
-exonération visée à l’article 9 let. a à e et à une contravention.
-
+exonération visée à l’article 9 let. a à e, à une contravention et à l’intérêt
+moratoire ou rémunératoire.
 11
 
 Droits de mutation et droits sur les gages immobiliers – L
@@ -543,7 +544,7 @@ Art. 37
 II. Recours
 1. Décisions sujettes à recours
 1 Les décisions sur réclamation peuvent faire l’objet d’un recours au
-Tribunal administratif.
+Tribunal cantonal.
 2 Les décisions concernant le sursis, le versement par acomptes et la remise
 ne sont pas susceptibles de recours.
 Art. 38
@@ -575,29 +576,29 @@ produire éventuellement de nouveaux moyens de preuve.
 Art. 41
 III. Révision
 Les décisions passées en force peuvent être révisées pour les motifs et
-selon la procédure prévus par le code de procédure et de juridiction
-administrative.
+selon la procédure prévus par les articles 188, 189 et 190 de la loi du 6 juin
+2000 sur les impôts cantonaux directs applicables par analogie.
 CHAPITRE VII
 Perception
 Art. 42
 I. Délai de paiement - Intérêt moratoire
-1 Les droits et les centimes additionnels doivent être payés aux Services
-financiers dans un délai de trente jours.
+Les droits et les centimes additionnels doivent être payés au service chargé
+de l’encaissement dans un délai de trente jours.
 2 Pour les droits et les centimes additionnels non payés dans le délai, il est
-dû dès l’échéance un intérêt moratoire dont le taux correspond à celui qui
-est fixé en application de l’article 207 al. 3 de la loi du 6 juin 2000 sur les
-impôts cantonaux directs.
+dû dès l’échéance un intérêt moratoire aux conditions fixées par la
+Direction.
 Art. 43
 II. Sommation - Poursuite
 1 Pour les droits et les centimes additionnels non payés dans les trente jours
-à partir de l’échéance, les Services financiers notifient une sommation au
-débiteur.
+à partir de l’échéance, le service chargé de l’encaissement notifie une
+sommation au débiteur.
 2 Si le paiement n’est pas effectué dans le délai fixé par la sommation, une
 poursuite peut être introduite.
 3 Si le débiteur n’a pas de domicile en Suisse ou si un séquestre a été
 ordonné sur tout ou partie de ses biens, une poursuite peut être introduite
 sans sommation préalable.
 4 Les frais de perception sont mis à la charge du débiteur.
+
 13
 
 Droits de mutation et droits sur les gages immobiliers – L
@@ -609,15 +610,9 @@ III. Garanties
 1 Le paiement des droits, des centimes additionnels et de l’intérêt moratoire
 est garanti par une hypothèque légale sans inscription au registre foncier,
 primant tous les gages immobiliers inscrits.
-2 A l’égard d’un tiers, la mise en œuvre de l’hypothèque ne peut être
-entreprise que jusqu’au terme des cinq ans à compter du jour où le premier
-bordereau constitutif de la créance est devenu exigible;
-ce délai spécial n’est toutefois pas applicable s’il est établi que le tiers a
-commis une soustraction ou participé à une soustraction lors du transfert
-fondant la créance ou lors d’un transfert portant sur le même objet. Il n’est
-par ailleurs pas applicable à l’égard du tiers économiquement identique au
-débiteur lors du transfert fondant la créance ni à l’égard des bénéficiaires
-d’une libéralité du débiteur.
+2 Si l’hypothèque légale est d’un montant supérieur à 1000 francs, elle
+n’est opposable au tiers de bonne foi que si elle a été inscrite au registre
+foncier dans les six mois à compter de l’entrée en force de la taxation.
 Art. 45
 
 IV. Sursis et acomptes
@@ -638,8 +633,8 @@ se trouve dans une situation telle que le paiement aurait pour lui des
 conséquences trop dures.
 2 La demande en remise doit être écrite, motivée et accompagnée des
 preuves nécessaires.
-3 La Direction statue après avoir requis le préavis de la commune
-créancière des centimes additionnels.
+3 La Direction statue à titre définitif, au besoin après avoir requis le préavis
+de la commune créancière des centimes additionnels.
 4 La demande en remise ne suspend pas le délai de réclamation.
 Art. 47
 VI. Rappel
@@ -647,13 +642,13 @@ VI. Rappel
 compétente ne pouvait pas connaître, une taxation définitive est restée
 incomplète, même en l’absence de faute du débiteur, l’autorité de taxation
 procède au rappel des droits et des centimes additionnels.
+2 L’application des dispositions pénales est réservée.
+
 14
 
 Droits de mutation et droits sur les gages immobiliers – L
 
 635.1.1
-
-2 L’application des dispositions pénales est réservée.
 
 Art. 48
 
@@ -687,13 +682,6 @@ Les décisions définitives prises en application de la présente loi portant
 obligation de payer une somme d’argent sont assimilées aux jugements
 exécutoires au sens de l’article 80 de la loi fédérale du 11 avril 1889 sur la
 poursuite pour dettes et la faillite.
-
-15
-
-Droits de mutation et droits sur les gages immobiliers – L
-
-635.1.1
-
 CHAPITRE VIII
 Dispositions pénales
 Art. 51
@@ -702,13 +690,22 @@ I. Contraventions
 1. Inobservation de prescriptions d’ordre
 1 Celui qui, malgré une sommation et sans qu’il y ait soustraction ni
 tentative de soustraction, enfreint intentionnellement ou par négligence une
+15
+
+Droits de mutation et droits sur les gages immobiliers – L
+
+635.1.1
+
 obligation qui lui incombe en vertu de la présente loi ou d’une mesure
 prise en application de celle-ci est passible d’une amende de 1000 francs
 au plus.
 2 Dans les cas graves ou de récidive, l’amende est de 10 000 francs au plus.
 Art. 52
+
 2. Inobservation du devoir d’informer et du devoir de diligence
+
 1 Celui qui, intentionnellement ou par négligence et sans participation à
+
 soustraction, n’informe pas le débiteur, ou son représentant à l’acte, de son
 obligation d’annoncer dans les délais une opération soumise aux droits est
 passible d’une amende de 1000 francs au plus.
@@ -732,13 +729,6 @@ quatre fois le montant des droits soustraits.
 2 Lorsque le débiteur annonce spontanément la soustraction, l’amende est
 en règle générale réduite jusqu’à la moitié des droits soustraits.
 3 Les droits et les centimes additionnels sont dus en plus de l’amende.
-
-16
-
-Droits de mutation et droits sur les gages immobiliers – L
-
-635.1.1
-
 Art. 54
 b) Tentative
 Le débiteur qui aura intentionnellement tenté de commettre une
@@ -749,6 +739,12 @@ c) Instigation et complicité
 1 Celui qui aura intentionnellement incité autrui à commettre une
 soustraction ou lui aura intentionnellement prêté assistance est passible, si
 la soustraction a été commise et indépendamment de la peine encourue par
+16
+
+Droits de mutation et droits sur les gages immobiliers – L
+
+635.1.1
+
 le débiteur, d’une amende de 10 000 francs au plus. Dans les cas graves ou
 de récidive, l’amende est de 20 000 francs au plus.
 2 En outre, le paiement solidaire des droits et des centimes additionnels
@@ -758,13 +754,18 @@ personne morale qui aura incité, prêté son assistance ou participé, dans
 l’exercice de son activité, à la soustraction commise par un tiers.
 Art. 56
 4. Contravention au profit d’une personne morale
-1 Lorsqu’une contravention a été commise au profit d’une personne
+Lorsqu’une contravention a été commise au profit d’une personne
 morale, celle-ci est punissable de l’amende.
 2 L’article 55 est par ailleurs réservé à l’égard des organes ou des
 représentants de la personne morale.
+1
+
 Art. 57
+
 5. Procédure
+
 1 La Direction informe le contrevenant de l’ouverture de la procédure et
+
 l’invite à présenter ses observations.
 2 Elle fixe le montant de l’amende en tenant compte du degré de
 culpabilité, des circonstances de l’acte et des conditions personnelles.
@@ -780,12 +781,6 @@ leur contenu est punissable d’une peine privative de liberté de trois ans au
 plus ou d’une peine pécuniaire.
 2 La répression de la soustraction des droits et des centimes additionnels est
 réservée.
-17
-
-Droits de mutation et droits sur les gages immobiliers – L
-
-635.1.1
-
 Art. 59
 2. Autorité - Règles applicables
 1 L’infraction visée à l’article 58 al. 1 est de la compétence du juge pénal
@@ -793,6 +788,13 @@ ordinaire.
 2 Les dispositions générales du code pénal suisse ainsi que la loi
 d’organisation judiciaire et le code de procédure pénale sont applicables
 sous réserve des règles spéciales figurant aux articles 65 et 66.
+
+17
+
+Droits de mutation et droits sur les gages immobiliers – L
+
+635.1.1
+
 CHAPITRE IX
 Prescription et péremption
 Art. 60
@@ -811,28 +813,19 @@ périme par dix ans à compter du jour où la taxation est devenue définitive,
 sous réserve d’une délai plus long du droit de sanctionner.
 Art. 62
 3. Créances
-La créance des droits et la créance des centimes additionnels se
+1 La créance des droits et la créance des centimes additionnels se
 prescrivent par cinq ans à compter du jour où elles sont devenues
 exigibles.
 2 La péremption est acquise par dix ans à compter de ce jour.
-1
-
 Art. 63
 4. Restitution de l’indu
 Le droit de demander la restitution de l’indu se périme par dix ans à
-compter du jour du paiement, sous réserve d’un délai plus long du droit de
-demander une révision.
+compter du jour du paiement.
 Art. 64
 5. Suspension et interruption de la prescription
 L’article 151 al. 2 et 3 de la loi du 6 juin 2000 sur les impôts cantonaux
 directs est applicable par analogie à la suspension et à l’interruption de la
 prescription.
-18
-
-Droits de mutation et droits sur les gages immobiliers – L
-
-635.1.1
-
 Art. 65
 
 II. Infractions
@@ -841,6 +834,13 @@ II. Infractions
 périme par cinq ans à compter de la commission de l’infraction.
 2 Il se périme par quinze ans pour les infractions prévues aux articles 53 à
 59.
+
+18
+
+Droits de mutation et droits sur les gages immobiliers – L
+
+635.1.1
+
 Art. 66
 2. Amendes
 1 Les amendes prononcées en application des articles 51 à 59 se prescrivent
@@ -874,18 +874,19 @@ Art. 70
 Code de procédure civile
 Le code du 28 avril 1953 de procédure civile (RSF 270.1) est modifié
 comme il suit:
-19
-
-Droits de mutation et droits sur les gages immobiliers – L
-
-635.1.1
-
 ...
 Art. 71
 4. Loi sur les impôts communaux et paroissiaux
 La loi du 10 mai 1963 sur les impôts communaux et paroissiaux (RSF
 632.1) est modifiée comme il suit:
 ...
+
+19
+
+Droits de mutation et droits sur les gages immobiliers – L
+
+635.1.1
+
 Art. 72
 
 5. Loi portant imposition spéciale des immeubles appartenant
@@ -920,17 +921,17 @@ Art. 77
 agricole
 La loi du 28 septembre 1993 sur l’impôt destiné à compenser la diminution
 de l’aire agricole (RSF 635.6.1) est modifiée comme il suit:
-20
-
-Droits de mutation et droits sur les gages immobiliers – L
-
-635.1.1
-
 ...
 Art. 78
 III. Entrée en vigueur
 Le Conseil d’Etat est chargé de l’exécution de la présente loi dont il fixe la
 date d’entrée en vigueur. 1)
 1) Date d’entrée en vigueur : 1er janvier 1997 (ACE 10.9.1996).
+
+20
+
+Droits de mutation et droits sur les gages immobiliers – L
+
+635.1.1
 
 21
