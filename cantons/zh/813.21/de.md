@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.21"
 title: "Verordnung über die Staatsbeiträge an die Krankenpflege"
 lang: "de"
-version: "2007-07-01"
-source: "https://zh.odat.ch/cc/813.21-057.html"
+version: "2008-01-01"
+source: "https://zh.odat.ch/cc/813.21-059.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22746"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -38,7 +38,7 @@ Der Staat gewährt nach den Bestimmungen dieser Verordnung Staatsbeiträge[^2]:
 
 <sup>2</sup> Die Gesundheitsdirektion bezeichnet die Krankenheimabteilungen in den Spitälern und die Pflegeabteilungen in den Altersheimen. Sie legt die anrechenbare Zahl Betten je Krankenheim und Pflegeabteilung fest.[^3]
 
-## A. Krankenhäuser mit Taxen im Rahmen der Taxordnung für die kantonalen Krankenhäuser 1. Voraussetzungen der Kostenanteile8
+## A. Krankenhäuser mit Taxen im Rahmen der Taxordnung für die kantonalen Krankenhäuser 1. Voraussetzungen der Kostenanteile9
 
 ###### § 3 Taxgestaltung und Einrichtung
 
@@ -223,9 +223,7 @@ Als kommunale und regionale Krankenhäuser gelten solche mit örtlich begrenztem
 
 <sup>4</sup> Für Investitionen von Pflegeabteilungen in Altersheimen gelten die für Altersheime massgebenden Beitragssätze.
 
-###### § 30[^5]
-
-###### § 31[^5]
+§§ 30 und 31.[^5]
 
 ###### § 32 Kostenbeteiligungspflicht der Gemeinden
 
@@ -303,30 +301,28 @@ Es können auch Subventionen[^2] an Krankenhäuser im Kanton Zürich gewährt we
 
 # V. Spitalexterne Kranken- und Gesundheitspflege[^9]
 
-###### § 47[^2] Berechtigung
+###### § 47[^10]
 
-Der Staat leistet Gemeinden und gemeinnützigen Körperschaften Kostenanteile an die Aufwendungen der Gemeindekrankenpflege, der Hauspflege und der Haushilfe.
+###### § 48[^11] Anrechenbarer Aufwand
 
-###### § 48 Beitragsberechnung
+Die Gesundheitsdirektion kann Richtlinien für die Berechnung des anrechenbaren Aufwands im Sinne von § 59 c des Gesundheitsgesetzes vom 4. November 1962[^12] erlassen.
 
-<sup>1</sup> Beitragsberechtigt sind 60% der Betriebsaufwendungen.[^9]
+###### § 49[^11] Staatsbeitragssatz
 
-<sup>2</sup> Die Kostenanteile werden nach dem Finanzkraftindex der zum Tätigkeitsgebiet der spitalexternen Kranken- und Gesundheitspflege gehörenden Gemeinden abgestuft.[^2]
+Die Staatsbeitragssätze gemäss § 59 d des Gesundheitsgesetzes vom 4. November 1962[^12] betragen:
 
-*Kostenanteile*
-
-| § 49.<sup>[^2]</sup> Finanzkraftindex | Die Kostenanteile betragen: Kostenanteil in % der beitragsberechtigten Betriebsaufwendungen |
+| Finanzkraftindex der Wohngemeinde | Staatsbeitragssatz |
 |---|---|
-| bis 103 | 40 |
-| 104–105 | 32 |
-| 106–107 | 24 |
-| 108–109 | 22 |
-| 110–111 | 20 |
-| 112–113 | 18 |
-| 114–115 | 16 |
-| 116–117 | 15 |
-| 118–119 | 14 |
-| 120 und mehr | 13 |
+| bis 103 | 50% |
+| 104–105 | 47% |
+| 106–107 | 44% |
+| 108–109 | 41% |
+| 110–111 | 38% |
+| 112–113 | 35% |
+| 114–115 | 32% |
+| 116–117 | 29% |
+| 118–119 | 27% |
+| 120 und mehr | 25% |
 
 # VI. Übergangsbestimmungen
 
@@ -345,19 +341,19 @@ Soweit nach der bisherigen Verordnung betreffend Staatsbeiträge an Krankenansta
 
 # VII. Schlussbestimmungen
 
-###### § 52[^10] Vollzugsauftrag
+###### § 52[^13] Vollzugsauftrag
 
 Soweit diese Verordnung nicht den Regierungsrat als zuständig erklärt, obliegt ihr Vollzug der Gesundheitsdirektion und bei Schulen für Krankenpflege- und Krankenhauspersonal der Bildungsdirektion. Die Direktionen können Ausführungsbestimmungen erlassen.
 
 ###### § 53 Kontrolle, Grenzen der Beitragsberechtigung
 
-<sup>1</sup> Die zuständigen Direktionen sind befugt, zur Überprüfung der Voraussetzungen und zur Berechnung der Beiträge Inspektionen durchzuführen und die Betriebsführung der Krankenhäuser und der anderen beitragsberechtigten Einrichtungen zu kontrollieren.[^10]
+<sup>1</sup> Die zuständigen Direktionen sind befugt, zur Überprüfung der Voraussetzungen und zur Berechnung der Beiträge Inspektionen durchzuführen und die Betriebsführung der Krankenhäuser und der anderen beitragsberechtigten Einrichtungen zu kontrollieren.[^13]
 
-<sup>2</sup> Den Organen der zuständigen Direktionen sind die erforderlichen Auskünfte sowie Einsicht in die Bücher und Belege zu gewähren.[^10]
+<sup>2</sup> Den Organen der zuständigen Direktionen sind die erforderlichen Auskünfte sowie Einsicht in die Bücher und Belege zu gewähren.[^13]
 
 <sup>3</sup> An unnötige, unzweckmässige oder unangemessene Aufwendungen werden keine Beiträge ausgerichtet.
 
-###### § 54[^10] Vorschusszahlungen
+###### § 54[^13] Vorschusszahlungen
 
 Die zuständigen Direktionen können auf Rechnung zugesicherter Beiträge für Bauten und kostspielige Anschaffungen, ausnahmsweise auch auf Rechnung künftiger Betriebsbeiträge, Vorschusszahlungen bewilligen.
 
@@ -369,7 +365,7 @@ Die zuständigen Direktionen können auf Rechnung zugesicherter Beiträge für B
 
 <sup>3</sup> Zurückgeforderte Beiträge sind vom Zeitpunkt ihrer Ausrichtung oder vom nachträglichen Wegfall ihres Rechtsgrundes an zu verzinsen; der Zinsfuss richtet sich nach dem jeweiligen Ansatz für Gemeindedarlehen der Zürcher Kantonalbank.
 
-###### § 56[^11]
+###### § 56[^14]
 
 ###### § 57 Ausnahmeregelungen durch den Regierungsrat
 
@@ -381,7 +377,7 @@ Die zuständigen Direktionen können auf Rechnung zugesicherter Beiträge für B
 
 ###### § 58 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt nach der Genehmigung durch den Kantonsrat[^12] am Tage nach ihrer Veröffentlichung im Amtsblatt in Kraft.
+<sup>1</sup> Diese Verordnung tritt nach der Genehmigung durch den Kantonsrat[^15] am Tage nach ihrer Veröffentlichung im Amtsblatt in Kraft.
 
 <sup>2</sup> Auf den gleichen Zeitpunkt werden die Verordnung betreffend Staatsbeiträge an Krankenanstalten und Krankenpflegeschulen vom 3. Dezember 1934 und die Verordnung über Staatsbeiträge an die Gemeindekranken- und Hauspflege sowie an die Anschaffung von Krankentransportwagen vom 23. Dezember 1954 aufgehoben.
 
@@ -396,6 +392,9 @@ Die zuständigen Direktionen können auf Rechnung zugesicherter Beiträge für B
 [^7]: Fassung gemäss RRB vom 16. Juli 2003 (OS 58, 204). In Kraft seit 1. Januar 2004.
 [^8]: LS 131.1.
 [^9]: Fassung gemäss RRB vom 30. Juli 1986 (OS 49, 796). In Kraft seit 1. Januar 1987 (OS 49, 798).
-[^10]: Fassung gemäss RRB vom 30. Januar 2002 (OS 57, 309). In Kraft seit 1. Januar 2002.
-[^11]: Aufgehoben durch RRB vom 16. November 2005 (OS 62, 141). In Kraft seit 1. Juli 2007.
-[^12]: Vom Kantonsrat genehmigt am 26. Februar 1968.
+[^10]: Aufgehoben durch RRB vom 11. April 2007 (OS 62, 597; ABl 2007, 915). In Kraft seit 1. Januar 2008.
+[^11]: Fassung gemäss RRB vom 11. April 2007 (OS 62, 597; ABl 2007, 915). In Kraft seit 1. Januar 2008.
+[^12]: LS 810.1.
+[^13]: Fassung gemäss RRB vom 30. Januar 2002 (OS 57, 309). In Kraft seit 1. Januar 2002.
+[^14]: Aufgehoben durch RRB vom 16. November 2005 (OS 62, 141). In Kraft seit 1. Juli 2007.
+[^15]: Vom Kantonsrat genehmigt am 26. Februar 1968.
