@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "322.1"
 title: "Jugendrechtspflegegesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/119698/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/119718/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21689"
 format: "pdf"
 ---
@@ -253,9 +253,10 @@ Vorladung und Vorführung, Mitteilungen
 1 Die formlose Einladung zum Erscheinen ist mit dem Einverständnis der Betroffenen gestattet. Sie ist
 
 aktenkundig zu machen.
-2 Die Vorführung von Jugendlichen erfolgt durch die Polizei. Die Inhaber der elterlichen Sorge sind
+2 Die Vorführung von Jugendlichen erfolgt durch die Kantonspolizei [Fassung vom 11. 3. 2007] . Die Inhaber
 
-unverzüglich zu orientieren, wenn der Vorführungszweck es nicht verbietet. [Fassung vom 8. 9. 2005]
+der elterlichen Sorge sind unverzüglich zu orientieren, wenn der Vorführungszweck es nicht verbietet.
+[Fassung vom 8. 9. 2005]
 3 Wo das Gesetz Mitteilungen an die Parteien vorsieht, haben diese in rechtsgenüglicher Form zu
 
 erfolgen. Sie sind unter Angabe ihres Inhalts, ihrer Form und der Zeit der Mitteilung aktenkundig zu
@@ -263,7 +264,7 @@ machen.
 4 Bei unbekanntem Aufenthalt gelten die Artikel 91 und 92 StrV sinngemäss. [Eingefügt am 8. 9. 2005]
 
 Art. 19 [Fassung vom 8. 9. 2005]
-Hilfspersonal
+Hilfspersonal, Kantonspolizei [Fassung vom 11. 3. 2007]
 Für amtliche Verrichtungen im Verkehr mit Jugendlichen und ihren Familien sind nach Möglichkeit Organe
 der Jugendrechtspflege in Anspruch zu nehmen.
 Art. 20
@@ -271,7 +272,6 @@ Form der gerichtlichen Verhandlung
 1 Die Bestimmungen des Gesetzes über das Strafverfahren [BSG 321.1] hinsichtlich der Form der
 
 gerichtlichen Verhandlungen sind sinngemäss anwendbar. [Fassung vom 15. 3. 1995]
-
 2 Das Protokoll der Verhandlungen des Kollegialgerichtes wird von der Gerichtssekretärin oder dem
 
 Gerichtssekretär, der Jugendgerichtsschreiberin oder dem Jugendgerichtsschreiber oder von den durch
@@ -339,8 +339,8 @@ Entscheid aufzunehmen. [Fassung vom 8. 9. 2005]
 vom 24. 3. 1994]
 
 5. Vorsorgliche Schutzmassnahmen [Fassung vom 8. 9. 2005]
-Art. 24 [Fassung vom 8. 9. 2005]
 
+Art. 24 [Fassung vom 8. 9. 2005]
 1 In jedem Verfahrensstadiumkann die Jugendgerichtspräsidentin oder der Jugendgerichtspräsident
 
 vorsorglich eine Schutzmassnahme nach Artikel 12 bis 15 JStG [SR 311.1] anordnen. Artikel 81 und 82
@@ -478,14 +478,15 @@ Jugendgericht unverzüglich Meldung zu erstatten.
 
 Art. 28
 Polizeiliche Erledigung
-1 Die Befugnis der Polizei, von Jugendlichen, die das 15. Altersjahr zurückgelegt haben, Ordnungsbussen
+1 Die Befugnis der Polizeiorgane des Kantons und der Gemeinden [Fassung vom 11. 3. 2007] , von
 
-einzuziehen, richtet sich nach Artikel 221 StrV [BSG 321.1]. [Fassung vom 8. 9. 2005]
-2 Die Polizei ist befugt, Jugendliche zwischen dem 10. und dem zurückgelegten 15. Altersjahr, welche
+Jugendlichen, die das 15. Altersjahr zurückgelegt haben, Ordnungsbussen einzuziehen, richtet sich nach
+Artikel 221 StrV [BSG 321.1]. [Fassung vom 8. 9. 2005]
+2 Die Kantonspolizei [Fassung vom 11. 3. 2007] ist befugt, Jugendliche zwischen dem 10. und dem
 
-eine Widerhandlung gegen die Strassenverkehrsgesetzgebung begangen haben, zum Besuch des
-Verkehrsunterrichts bei der Verkehrsinstruktion aufzubieten, wenn der festgestellte Verstoss in der
-Ordnungsbussenliste enthalten ist. [Fassung vom 8. 9. 2005]
+zurückgelegten 15. Altersjahr, welche eine Widerhandlung gegen die Strassenverkehrsgesetzgebung
+begangen haben, zum Besuch des Verkehrsunterrichts bei der Verkehrsinstruktion aufzubieten, wenn der
+festgestellte Verstoss in der Ordnungsbussenliste enthalten ist. [Fassung vom 8. 9. 2005]
 3 Artikel 2 und 10 des Bundesgesetzes [SR 741.03] sowie Artikel 2 und 3 der Verordnung des
 
 Bundesrates über Ordnungsbussen im Strassenverkehr [SR 741.031] sind sinngemäss auf die polizeiliche
@@ -506,7 +507,6 @@ dem zuständigen Gericht.
 die Begehung einer von Amtes wegen zu verfolgenden Handlung von Jugendlichen amtlich zur Kenntnis
 gelangt. Diese Verpflichtung entfällt, wenn die Jugendgerichtspräsidentin oder der
 Jugendgerichtspräsident als Vollzugsperson handelt und es sich um einen Fall von Artikel 21 JStG oder
-
 Artikel 4 StrV handelt.
 Art. 30
 Nichteintreten, Nichteröffnung [Fassung vom 8. 9. 2005]
@@ -571,10 +571,10 @@ Einspruch
 
 Einspruch erhoben werden. Zum Einspruch legitimiert sind die oder der Jugendliche und die gesetzlichen
 Vertreter. [Fassung vom 8. 9. 2005]
+
 2 Wird Einspruch erhoben, ist entsprechend den Bestimmungen über das mündliche Verfahren
 
 vorzugehen.
-
 3 Der Rückzug des Einspruchs hat keine zusätzlichen Kosten zur Folge.
 4 Der Einspruch gilt als zurückgezogen, wenn die Einsprecherin oder der Einsprecher einer
 
@@ -628,6 +628,7 @@ Beauftragten und ist für sie verantwortlich.
 
 Familien- und Gesundheitsverhältnisse von Jugendlichen deren Abholung für Einvernahmen, Arztvisiten
 sowie ärztliche Untersuchungen anzuordnen. Die Inhaber der elterlichen Sorge sind unverzüglich zu
+
 orientieren, wenn der Untersuchungszweck es nicht verbietet.
 4 Die Jugendgerichtspräsidentin oder der Jugendgerichtspräsident ist insbesondere befugt, die Dienste
 
@@ -692,11 +693,11 @@ Jugendstaatsanwaltschaft oder von der Generalprokuratur einen Antrag einholen. [
 liegt. Können sich diese nicht einigen, entscheidet die Jugendstaatsanwaltschaft. [Eingefügt am 8. 9. 2005]
 Art. 43 [Fassung vom 8. 9. 2005]
 Untersuchungshaft, Verfahren [Fassung vom 8. 9. 2005]
+
 1 Jugendliche werden spätestens innerhalb von 24 Stunden nach der Festnahme bzw. der Zuführung an
 
 Polizeiorgane des Kantons Bern durch die Jugendgerichtspräsidentin oder den Jugendgerichtspräsidenten
 einvernommen. Die Jugendgerichtspräsidentin oder der Jugendgerichtspräsident entscheidet spätestens
-
 innerhalb weiterer 24 Stunden über die Freilassung oder die Verhaftung oder setzt die entsprechenden
 Ersatzmassnahmen fest.
 2 Der Verhaftungsbeschluss ist der oder dem Jugendlichen und den gesetzlichen Vertretern schriftlich und
@@ -758,7 +759,6 @@ vom 8. 9. 2005].
 
 Gegenstände sowie einen Entscheid über die Entschädigung der angeschuldigten Person und die Kosten
 des Verfahrens. [Eingefügt am 8. 9. 2005]
-
 Art. 45a [Eingefügt am 8. 9. 2005]
 Einstellung
 1 Die Jugendgerichtspräsidentin oder der Jugendgerichtspräsident stellt das Verfahren ein, wenn
@@ -921,7 +921,6 @@ Einspruch
 2 Die Einsprachefrist beginnt mit der Zustellung des Urteils. Ist auf die Zustellung verzichtet worden,
 
 beginnt die Einsprachefrist mit der mündlichen Eröffnung des Urteils. [Fassung vom 8. 9. 2005]
-
 3 Der Einspruch bewirkt, dass die Jugendgerichtspräsidentin oder der Jugendgerichtspräsident das
 
 Verfahren nach Artikel 45 Absatz 1 oder Artikel 46 Absatz 1 weiterführt.
@@ -980,8 +979,8 @@ Verfahren eingestellt.
 4 Wenn die einleitenden Schritte zur Verhandlung in gesetzlicher Weise erfolgt sind, darf verhandelt
 
 werden, sofern während der Untersuchung eine Einvernahme erfolgt ist und lediglich eine Bestrafung in
-Frage kommt. Für die Wiedereinsetzung gelten die Bestimmungen von Artikel 362 ff. StrV [BSG 321.1]
 
+Frage kommt. Für die Wiedereinsetzung gelten die Bestimmungen von Artikel 362 ff. StrV [BSG 321.1]
 sinngemäss. [Fassung vom 15. 3. 1995]
 5 Wird das Verfahren eingestellt, werden die Akten zur Festnahme der betroffenen Jugendlichen [Fassung
 
@@ -1045,6 +1044,7 @@ nach freiem Ermessen.
 Art. 58 [Fassung vom 8. 9. 2005]
 Inhalt des Urteils
 1 Das Urteil lautet auf Freispruch oder stellt die strafbare Handlung mit oder ohne Rechtsfolge fest.
+
 2 Liegen zum Zeitpunkt der Beurteilung die Voraussetzungen der Strafverfolgung nicht vor oder wird von
 
 der Strafverfolgung in Anwendung von Art. 4 StrV abgesehen, wird im Urteil dem Verfahren keine weitere
@@ -1115,8 +1115,8 @@ sofern sie an der Verhandlung nicht vertreten war, mit der blossen Urteilsformel
 5.1 ... [Titel aufgehoben am 8. 9. 2005]
 Art. 60a [Eingefügt am 8. 9. 2005]
 Anwendungsbereich
-Die nachfolgenden Verfahrensregeln gelten für alle Entscheide nach einem Urteil, welche das JStG der
 
+Die nachfolgenden Verfahrensregeln gelten für alle Entscheide nach einem Urteil, welche das JStG der
 urteilenden Behörde zuweist, und für folgende Entscheide, welche nach JStG der Vollzugsbehörde
 obliegen:
 a
@@ -1201,6 +1201,7 @@ Art. 61c [Eingefügt am 8. 9. 2005]
 In den übrigen Fällen geht das Jugendgericht nach Artikel 61a vor.
 Art. 62
 Aufhebung des Verfahrens
+
 1 Fallen die Gründe, welche die Einleitung des Verfahrens veranlasst haben, später dahin, überweist die
 
 Jugendgerichtspräsidentin oder der Jugendgerichtspräsident die Akten mit einem begründeten
@@ -1247,8 +1248,8 @@ Jugendrechtsfälle sind von der zuständigen Strafkammer ausser der Reihe zu beu
 6.2 Appellation
 Art. 71 [Fassung vom 8. 9. 2005]
 Grundsatz
-Soweit das Gesetz nichts anderes bestimmt, gelten die Bestimmungen über das Hauptverfahren
 
+Soweit das Gesetz nichts anderes bestimmt, gelten die Bestimmungen über das Hauptverfahren
 sinngemäss.
 Art. 72 [Fassung vom 8. 9. 2005]
 Begriff, Umfang und Beschränkung
@@ -1535,3 +1536,5 @@ BAG 98–50, in Kraft am 1. 10. 1998
 BAG 07–17, in Kraft am 1. 1. 2007
 28.3.2006 G
 Kantonales Anwaltsgesetz, BAG 06–94 (Art. 47), in Kraft am 1. 1. 2007
+11.3.2007 G
+Polizeigesetz, BAG 07–91 (II.), in Kraft am 1. 1. 2008
