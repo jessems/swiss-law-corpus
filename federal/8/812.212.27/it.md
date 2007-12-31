@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/592"
 title: "Ordinanza del 18 agosto 2004 sui medicamenti per uso veterinario (Ordinanza sui medicamenti veterinari, OMVet)"
 short: "OMvet"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-592-20060101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-592-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui medicamenti per uso veterinario
 812.212.27
 
 (Ordinanza sui medicamenti veterinari, OMVet)
-del 18 agosto 2004 (Stato 13 dicembre 2005)
+del 18 agosto 2004 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 5 capoverso 2 lettera b, 42 capoverso 3, 44 e 82 capoverso 2
@@ -935,10 +935,7 @@ b.
 altre aziende di commercio al dettaglio il cui assortimento di medicamenti è
 costituito prevalentemente da medicamenti veterinari;
 
-c.
-
-aziende con animali da reddito.
-
+c.18 aziende registrate secondo l’articolo 3 capoverso 3 dell’ordinanza del 23 novembre 200519 sulla produzione primaria.
 2 Essi possono in particolare:
 
 a.
@@ -981,23 +978,35 @@ medicamenti veterinari consegnati ai singoli acquirenti nel loro settore di cont
 Servizio d’accreditamento svizzero (SAS) e gli organi di controllo, l’Istituto fissa in
 una direttiva tecnica forma e contenuto dei controlli. Con gli uffici federali competenti provvede a far sì che i controlli effettuati in virtù della presente ordinanza siano
 coordinati con i controlli nel settore di competenza di questi uffici.
+18
+19
+
+Nuovo testo giusta il n. 4 dell'all. all'O del 14 nov. 2007 sul coordinamento dei controlli,
+in vigore dal 1° gen. 2008 (RS 910.15).
+RS 916.020
 
 13
 
 812.212.27
-Art. 31
+Art. 3120
 
 Sostanze terapeutiche
 
-Frequenza dei controlli
+Frequenza e delega dei controlli
 
-1 Le aziende di commercio al dettaglio e le farmacie veterinarie private, che tengono
+1 Le aziende di commercio al dettaglio e le farmacie veterinarie private che tengono
 
-medicamenti per animali da reddito, devono essere controllate almeno ogni cinque
-anni, mentre gli studi per soli animali domestici e i detentori di animali da reddito
-almeno ogni dieci anni.
+medicamenti per animali da reddito devono essere controllate almeno ogni cinque
+anni, mentre gli studi per soli animali domestici almeno ogni dieci anni.
 2 Controlli supplementari sono effettuati in funzione dei rischi.
+3 La frequenza dei controlli delle aziende di produzione primaria è stabilita in base
 
+all’ordinanza del 14 novembre 200721 sul coordinamento dei controlli.
+4 Per i controlli i Cantoni possono avvalersi di organi di controllo accreditati secon-
+
+do la norma europea ISO/IEC 1702022 «Criteri generali per il funzionamento dei
+vari tipi di organismi che effettuano attività di ispezione» e secondo l’ordinanza del
+17 giugno 199623 sull’accreditamento e sulla designazione.
 Art. 32
 
 Obbligo di collaborazione
@@ -1055,27 +1064,35 @@ Requisiti posti agli organi di controllo
 1 Gli organi di controllo incaricati di eseguire controlli e ispezioni in virtù della
 
 presente ordinanza devono disporre di un sistema di gestione della qualità secondo
+20
+21
+22
+
+23
+
+14
+
+Nuovo testo giusta il n. 4 dell'all. all'O del 14 nov. 2007 sul coordinamento dei controlli,
+in vigore dal 1° gen. 2008 (RS 910.15).
+RS 910.15
+Il testo di questa norma può essere chiesto all’Associazione svizzera di normazione
+(SNV), Bürglistrasse 29, 8400 Winterthur (www.snv.ch), telefono: 052 224 54 82,
+fax: 052 224 54 74, indirizzo di posta elettronica: verkauf@snv.ch.
+RS 946.512
+
+Medicamenti veterinari
+
+812.212.27
+
 norme internazionali riconosciute ed essere accreditati conformemente all’ordinanza
-del 17 giugno 199618 sull’accreditamento e sulla designazione.
+del 17 giugno 199624 sull’accreditamento e sulla designazione.
 2 Gli ispettori devono disporre, nel loro settore specifico, di una qualifica sufficiente
 
 e di esperienza; devono inoltre perfezionarsi costantemente.
 3 Gli ispettori devono essere indipendenti dalle aziende che ispezionano. Nei casi di
 
-cui all’articolo 10 della legge federale del 20 dicembre 196819 sulla procedura
+cui all’articolo 10 della legge federale del 20 dicembre 196825 sulla procedura
 amministrativa devono ricusarsi.
-
-18
-19
-
-14
-
-RS 946.512
-RS 172.021
-
-Medicamenti veterinari
-
-812.212.27
 
 Sezione 2:
 Requisiti in materia di trattamento di dati sul consumo di medicamenti
@@ -1115,7 +1132,21 @@ autonomamente dati personali.
 
 rilevati.
 4 I dati possono essere pubblicati in forma anonima.
-5 Tutti i trattamenti sottostanno alla legge federale del 19 giugno 199220 sulla protezione dei dati.
+5 Tutti i trattamenti sottostanno alla legge federale del 19 giugno 199226 sulla protezione dei dati.
+
+24
+25
+26
+
+RS 946.512
+RS 172.021
+RS 235.1
+
+15
+
+812.212.27
+
+Sostanze terapeutiche
 
 Capitolo 6: Disposizioni finali
 Art. 37
@@ -1129,24 +1160,14 @@ Modifica dell’allegato 2
 
 Il Dipartimento dell’interno adegua regolarmente l’allegato 2 allo stato attuale della
 tecnica e della scienza.
-
-20
-
-RS 235.1
-
-15
-
-812.212.27
 Art. 39
-
-Sostanze terapeutiche
 
 Disposizione transitoria
 
-1 ...21
+1 ...27
 2 Gli organi di controllo devono soddisfare i requisiti di cui all’articolo 34 al più
 tardi entro cinque anni dall’entrata in vigore della presente ordinanza.
-3 ...22
+3 ...28
 4 Le premiscele di medicamenti, la cui informazione sul medicamento non contiene
 
 indicazioni sull’idoneità della miscela nel processo di lavorazione previsto (art. 19
@@ -1168,8 +1189,8 @@ Entrata in vigore
 
 2006.
 
-21
-22
+27
+28
 
 16
 
@@ -2162,11 +2183,11 @@ Allegato 3
 Modifica del diritto vigente
 Le seguenti ordinanze sono modificate come segue:
 
-1. Ordinanza del 17 ottobre 200123 sui medicamenti
+1. Ordinanza del 17 ottobre 200129 sui medicamenti
 Art. 29 cpv. 3
 ...
 
-2. Ordinanza del 1° marzo 199524 sull’igiene delle carni
+2. Ordinanza del 1° marzo 199530 sull’igiene delle carni
 Ingresso
 ...
 Art. 13
@@ -2180,10 +2201,10 @@ Art. 20
 Art. 47 cpv. 2
 Abrogato
 
-23
-24
+29
+30
 
-RS 812.212.21. La modificazione qui appresso è stata inserita nell’O menzionata.
+RS 812.212.21. La modifica qui appresso è inserita nell’O menzionata.
 [RU 1995 1666, 1998 1575 all. n. 1, 1999 1523 all. n.1, 2003 4955 art. 5, 2004 3079
 art. 43 cpv. 2 n.1. RU 2005 5493 all. n. 1]
 
@@ -2191,11 +2212,11 @@ art. 43 cpv. 2 n.1. RU 2005 5493 all. n. 1]
 
 812.212.27
 
-3. Ordinanza del 27 giugno 199525 sulle epizoozie
+3. Ordinanza del 27 giugno 199531 sulle epizoozie
 Art. 302 cpv. 3 lett. c
 Abrogata
 
-25
+31
 
 26
 
@@ -2206,7 +2227,7 @@ Sostanze terapeutiche
 Medicamenti veterinari
 
 812.212.27
-Allegato 426
+Allegato 432
 (art. 10a)
 
 Sostanze e preparati che non possono essere somministrati ad
@@ -2214,7 +2235,7 @@ animali da reddito
 Le sostanze e i preparati seguenti non possono essere somministrati ad animali da
 reddito:
 
-26
+32
 
 a.
 
