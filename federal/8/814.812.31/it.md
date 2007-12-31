@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/498"
 title: "Ordinanza del DFI del 28 giugno 2005 concernente l'autorizzazione speciale per la disinfezione dell'acqua nelle piscine collettive (OADAP)"
 short: "OADAP"
 lang: "it"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/498/20050801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-498-20050801-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/498/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-498-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’autorizzazione speciale per la disinfezione
 dell’acqua nelle piscine collettive
 (OADAP)
-del 28 giugno 2005 (Stato 26 luglio 2005)
+del 28 giugno 2005 (Stato 1° gennaio 2008)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 7 capoverso 3, 8 capoversi 3 e 4, 12 capoversi 3 e 4 nonché 23
@@ -248,7 +248,8 @@ nelle piscine collettive;
 e.
 
 tiene un elenco, che non è reso pubblico, dei provvedimenti decisi dalle
-autorità esecutive cantonali conformemente all’articolo 11 capoverso 1 oppure all’articolo 8 capoverso 5 ORRPChim;
+autorità esecutive cantonali conformemente all’articolo 11 capoverso 1
+oppure all’articolo 8 capoverso 5 ORRPChim;
 
 f.
 
@@ -292,10 +293,8 @@ Autorizzazione speciale per la disinfezione dell’acqua nelle piscine collettiv
 
 814.812.31
 
-Sezione 6: Ricorsi
+Sezione 6:6 ...
 Art. 13
-Contro le decisioni secondo la presente ordinanza può essere interposto ricorso alla
-Commissione di ricorso in materia di prodotti chimici.
 
 Sezione 7: Disposizioni finali
 Art. 14
@@ -310,6 +309,11 @@ Art. 15
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 2005.
+
+6
+
+Abrogata dal n. V 11 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 
 5
 
@@ -385,22 +389,20 @@ contro i quali si deve combattere nelle piscine
 collettive.
 
 2
-
-Legislazione in materia di protezione dell’ambiente, della salute
-e dei lavoratori
-
 2.1
 
-Leggi
-
 6
+
+Legislazione in materia di protezione dell’ambiente,
+della salute e dei lavoratori
+Leggi
 
 Sapere elencare e illustrare gli obiettivi e i
 contenuti essenziali delle leggi, delle ordinanze e
 delle direttive di cui bisogna tenere conto per un
-impiego appropriato e sicuro dei disinfettanti (in
-particolare i relativi atti normativi nelle l
-egislazioni in materia di prodotti chimici, salute
+impiego appropriato e sicuro dei disinfettanti
+(in particolare i relativi atti normativi nelle
+legislazioni in materia di prodotti chimici, salute
 e sicurezza sul lavoro, protezione dell’ambiente
 e trasporto di merci pericolose).
 
@@ -517,9 +519,9 @@ d’Informazione Tossicologica [Tox]).
 
 3.9
 
-Sorveglianza
-
 Protezione dell'equilibrio ecologico
+
+Sorveglianza
 
 Sapere citare e illustrare le misure per limitare e
 monitorare le possibili esposizioni a prodotti
@@ -546,21 +548,22 @@ Impiego e smaltimento appropriati
 
 Disinfezione
 
+Sapere illustrare i disinfettanti impiegati e le
+relative modalità di azione; conoscere e sapere
+applicare i corrispondenti procedimenti di
+disinfezione.
+
 4.2
 
 Scheda di dati di sicurezza Sapere spiegare e utilizzare le informazioni in una
 scheda di dati di sicurezza; in particolare gli aspetti
 essenziali riguardanti l’immagazzinamento,
-l’impiego e lo smaltimento dei disinfettanti utilizzati nell’azienda.
+l’impiego e lo smaltimento dei disinfettanti
+utilizzati nell’azienda.
 
 4.3
 
 Criteri di valutazione
-
-Sapere illustrare i disinfettanti impiegati e le
-relative modalità di azione; conoscere e sapere
-applicare i corrispondenti procedimenti di
-disinfezione.
 
 4.3.1 Sapere citare i parametri fisico-chimici e i
 metodi per determinare i disinfettanti
@@ -786,7 +789,7 @@ Allegato 3
 
 Esperienza professionale sufficiente
 1. Chi intende richiedere una conferma dell’UFSP in base all’esperienza professionale in Svizzera o in uno Stato dell’UE o dell’AELS, deve adempiere i requisiti fissati
-nell’articolo 3 della direttiva 74/556/CEE del Consiglio, del 4 giugno 19746, relativa
+nell’articolo 3 della direttiva 74/556/CEE del Consiglio, del 4 giugno 19747, relativa
 alle modalità delle misure transitorie nel settore delle attività attinenti al commercio e
 alla distribuzione dei prodotti tossici e alle attività che comportano l’utilizzazione
 professionale di tali prodotti, comprese le attività di intermediari.
@@ -828,7 +831,7 @@ beneficiario comprovi di aver ricevuto, per l’attività in questione, una form
 3. Esercita un’attività con funzioni dirigenziali in un’impresa chi ha svolto in
 un’azienda industriale o commerciale del settore professionale corrispondente:
 
-6
+7
 
 a.
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/498"
 title: "Ordonnance du DFI du 28 juin 2005 relative au permis pour l'emploi des désinfectants pour l'eau des piscines publiques (OPer-D)"
 short: "OPer-D"
 lang: "fr"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/498/20050801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-498-20050801-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/498/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-498-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du DFI
 relative au permis pour l’emploi des désinfectants
 pour l’eau des piscines publiques
 (OPer-D)
-du 28 juin 2005 (Etat le 26 juillet 2005)
+du 28 juin 2005 (Etat le 1er janvier 2008)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 7, al. 3, 8, al. 3 et 4, 12, al. 3 et 4, et 23, al. 1, de l’ordonnance du
@@ -117,9 +117,9 @@ formation professionnelle
 1 Est réputé équivalent au permis tout diplôme satisfaisant aux exigences de la pré-
 
 sente ordonnance.
-2 L’Office fédéral de la santé publique (OFSP) statue sur cette équivalence à la de-
+2 L’Office fédéral de la santé publique (OFSP) statue sur cette équivalence à la
 
-mande de l’école ou de l’institution de formation professionnelle concernée.
+demande de l’école ou de l’institution de formation professionnelle concernée.
 3 Le plan d’étude et le règlement d’examen doivent être joints à la demande.
 4 Le diplôme attestant une formation reconnue équivalente a valeur de permis.
 
@@ -127,8 +127,8 @@ Art. 5
 
 Attestation d’examen délivrée en vertu de l’ancien droit
 
-Toute personne titulaire d’une attestation d’examen l’autorisant à employer des désinfectants pour l’eau des piscines publiques en vertu de l’ancien droit est habilitée à
-demander un permis au sens de la présente ordonnance auprès d’un organe
+Toute personne titulaire d’une attestation d’examen l’autorisant à employer des
+désinfectants pour l’eau des piscines publiques en vertu de l’ancien droit est habilitée à demander un permis au sens de la présente ordonnance auprès d’un organe
 d’examen.
 Art. 6
 
@@ -280,26 +280,27 @@ Emoluments
 
 Art. 12
 1 Les émoluments perçus pour les examens sont régis par l’annexe 2, ch. 6.
-2 Les émoluments perçus pour l’exécution des autres dispositions de la présente or-
+2 Les émoluments perçus pour l’exécution des autres dispositions de la présente
 
-donnance sont régis par l’ordonnance du 18 mai 2005 sur les émoluments relatifs
+ordonnance sont régis par l’ordonnance du 18 mai 2005 sur les émoluments relatifs
 aux produits chimiques5.
 
-Section 6
+Section 66
 
-Recours
+...
 
 Art. 13
-Les décisions rendues en vertu de la présente ordonnance peuvent faire l’objet d’un
-recours devant la commission de recours en matière de produits chimiques.
 
 4
 5
+6
 
 4
 
 RS 813.12
 RS 813.153.1
+Abrogée par le ch. V 11 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
 Permis pour l’emploi des désinfectants pour l’eau des piscines publiques
 
@@ -313,7 +314,8 @@ Disposition transitoire
 
 814.812.31
 
-Toute personne titulaire d’une attestation d’examen l’autorisant à employer des désinfectants pour l’eau des piscines publiques en vertu de l’ancien droit peut encore
+Toute personne titulaire d’une attestation d’examen l’autorisant à employer des
+désinfectants pour l’eau des piscines publiques en vertu de l’ancien droit peut encore
 exercer cette activité sans permis jusqu’au 31 juillet 2007.
 Art. 15
 
@@ -357,8 +359,9 @@ pour la reproduction.
 
 1.3
 
-Toxicité des désinfectants Expliquer les effets toxiques des principaux désinfectants et leurs symptômes sur l’être humain
-(gaz chlorhydrique, hypochlorite).
+Toxicité des désinfectants Expliquer les effets toxiques des principaux
+désinfectants et leurs symptômes sur l’être
+humain (gaz chlorhydrique, hypochlorite).
 
 1.4
 
@@ -389,20 +392,22 @@ combattre la prolifération dans les piscines
 publiques.
 
 2
-
-Législation sur la protection de l’environnement,
-de la santé et des travailleurs
-
 2.1
-
-Lois
 
 6
 
+Législation sur la protection de l’environnement,
+de la santé et des travailleurs
+Lois
+
 Citer et commenter les objectifs et les dispositions
-essentielles des lois, des ordonnances et des directives relatives à l’utilisation sûre et correcte
-des désinfectants (en particulier des actes législatifs relatifs aux produits chimiques, à la santé et à
-la sécurité au travail, à la protection de l’environnement et au transport de marchandises dangereuses).
+essentielles des lois, des ordonnances et des
+directives relatives à l’utilisation sûre et correcte
+des désinfectants (en particulier des actes
+législatifs relatifs aux produits chimiques, à la
+santé et à la sécurité au travail, à la protection de
+l’environnement et au transport de marchandises
+dangereuses).
 
 Permis pour l’emploi des désinfectants pour l’eau des piscines publiques
 
@@ -519,9 +524,9 @@ données importantes d’une annonce d’urgence
 
 3.9
 
-Surveillance
-
 Protection de l'équilibre écologique
+
+Surveillance
 
 Citer et expliquer les mesures visant à limiter et à
 surveiller l’exposition éventuelle aux produits
@@ -547,7 +552,9 @@ Emploi et élimination appropriés
 
 Désinfection
 
-Enumérer les désinfectants utilisés dans l’entreprise et expliquer leurs effets, connaître et appliquer les procédés de désinfection correspondants.
+Enumérer les désinfectants utilisés dans l’entreprise et expliquer leurs effets, connaître et
+appliquer les procédés de désinfection
+correspondants.
 
 4.2
 
@@ -556,8 +563,8 @@ de sécurité
 
 Expliquer et interpréter les données figurant dans
 une fiche de données de sécurité, notamment les
-aspects essentiels relatifs à l’entreposage, à
-l’emploi et à l’élimination des désinfectants
+aspects essentiels relatifs à l’entreposage,
+à l’emploi et à l’élimination des désinfectants
 utilisés dans l’entreprise.
 
 4.3
@@ -631,7 +638,8 @@ Maniement correct des appareils
 Appareils
 
 Citer les principaux appareils et installations de
-désinfection de l’eau et expliquer leur fonctionnement.
+désinfection de l’eau et expliquer leur
+fonctionnement.
 
 5.2
 
@@ -639,7 +647,8 @@ Mise en oeuvre
 
 Savoir mettre en oeuvre les principaux appareils
 et installations de désinfection de l’eau et savoir
-détecter les éventuels problèmes de fonctionnement.
+détecter les éventuels problèmes de
+fonctionnement.
 
 9
 
@@ -792,10 +801,10 @@ professionnelle en Suisse ou dans un pays membre de l’UE ou de l’AELE doit s
 1974 relative aux modalités des mesures transitoires dans le domaine des activités
 relevant du commerce et de la distribution des produits toxiques et des activités
 comportant l’utilisation professionnelle de ces produits, y compris les activités
-d’intermédiaires6.
+d’intermédiaires7.
 2. Est réputée expérience professionnelle suffisante l’exercice de l’activité considérée:
 
-6
+7
 
 a.
 
@@ -822,7 +831,8 @@ e.
 
 pendant cinq années consécutives à titre dépendant lorsque le bénéficiaire
 prouve qu’il a reçu, pour l’activité en question, une formation préalable
-sanctionnée par un certificat officiellement reconnu ou jugée pleinement valable par un organisme professionnel compétent.
+sanctionnée par un certificat officiellement reconnu ou jugée pleinement
+valable par un organisme professionnel compétent.
 
 JOCE n° L 307 du 18.11.1974, p. 1. Le texte de cette directive peut être commandé contre
 facture ou consulté gratuitement auprès de l’organe de réception des notifications pour les
