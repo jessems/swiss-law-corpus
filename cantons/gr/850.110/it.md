@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "850.110"
 title: "Verordnung über die amtlichen Schätzungen"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/41075/it"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/41082/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7874"
 format: "pdf"
 ---
@@ -147,31 +147,44 @@ Circondari di stima
 Il Cantone viene suddiviso nei seguenti circondari di stima:
 Circondario di stima 1:
 
-Circoli di Coira, Rhäzüns, Schanfigg, Trins, Comuni di Praden e Tschiertschen;
+Circoli di Coira, Rhäzüns, Schanfigg, Trins, Comuni di
+Praden e Tschiertschen;
 
 Circondario di stima 2:
 
-Circoli di Fünf Dörfer, Jenaz, Klosters, Küblis, Luzein, Maienfeld, Schiers, Seewis;
+Circoli di Fünf Dörfer, Jenaz, Klosters, Küblis, Luzein,
+Maienfeld, Schiers, Seewis;
 
 Circondario di stima 3:
-Davos, Surses;
 
-Circoli di Alvaschein, Belfort, Bergün, Churwalden (senza i Comuni di Praden e Tschiertschen),
+Circoli di Alvaschein, Belfort, Bergün, Churwalden
+(senza i Comuni di Praden e Tschiertschen), Davos,
+Surses;
 
 Circondario di stima 4:
 
 Circoli di Disentis, Ilanz, Lugnez, Ruis, Safien;
 
-Circondario di stima 5: Circoli di Bregaglia, Brusio, Engadina Alta, (senza i Comuni di La Punt-Chamues-ch, Madulain,
-S-chanf e Zuoz), Poschiavo;
-Circondario di stima 6: Circoli di Ramosch, Suot Tasna, Sur Tasna, Val Müstair, Comuni di La Punt-Chamues-ch,
-Madulain, S-chanf e Zuoz;
+Circondario di stima 5:
+
+Circoli di Bregaglia, Brusio, Engadina Alta, (senza i
+Comuni di La Punt-Chamues-ch, Madulain, S-chanf e
+Zuoz), Poschiavo;
+
+Circondario di stima 6:
+
+Circoli di Ramosch, Suot Tasna, Sur Tasna, Val Müstair,
+Comuni di La Punt-Chamues-ch, Madulain, S-chanf e
+Zuoz;
+
 Circondario di stima 7:
+
+Circoli di Avers, Calanca, Domleschg, Mesocco,
+Rheinwald, Roveredo, Schams, Thusis.
+
 Art.
 
 6
-
-Circoli di Avers, Calanca, Domleschg, Mesocco, Rheinwald, Roveredo, Schams, Thusis.
 
 2. Competenza
 
@@ -215,9 +228,9 @@ Esecuzione della stima
 
 Introduzione
 
-1 I proprietari, l'Assicurazione fabbricati e le autorità fiscali cantonali possono richiedere in ogni momento, per iscritto e a
+1 I proprietari, l'Assicurazione fabbricati 4 e le autorità fiscali cantonali possono richiedere in ogni momento, per iscritto e
 
-proprie spese, una nuova stima del fondo al competente circondario di stima.
+a proprie spese, una nuova stima del fondo al competente circondario di stima.
 2 Se i proprietari omettono di richiedere per il loro fabbricato la stima entro sei mesi dall'ultimazione di lavori edilizi
 
 importanti, il fondo deve essere stimato d'ufficio o su proposta del comune.
@@ -436,8 +449,8 @@ sostanza, nonché le spese per l'approvvigionamento idrico, la pulizia delle str
 l'evacuazione delle acque, le spese per il custode, la manutenzione degli ascensori e degli impianti meccanici di
 lavaggio, la cura delle adiacenze, lo sgombero della neve, le antenne collettive e l'illuminazione generale, i premi
 per l'Assicurazione fabbricati, l'assicurazione di responsabilità civile del proprietario e l'assicurazione delle cose
-
 con lo 0,1 fino allo 0,5 percento;
+
 b)
 
 le spese di manutenzione e di riparazione del fabbricato e delle adiacenze con lo 0,7 fino al 2,2 percento;
@@ -516,19 +529,19 @@ Coefficiente di ponderazione
 
 a)
 
-0-1
+0–1
 
 per ville, case in campagna, case unifamiliari e bifamiliari;
 
 b)
 
-0.2 - 2
+0.2–2
 
 per case di abitazione con tre e più appartamenti;
 
 c)
 
-1 -6
+1–6
 
 per immobili del settore alberghiero, commerciali, artigianali e
 industriali.
@@ -554,7 +567,6 @@ prospettive future.
 2 Se mancano possibilità di confronto, il reddito locativo netto deve essere calcolato in base alla cifra d'affari degli ultimi
 
 tre anni.
-
 3 In caso di esercizi nuovi o di modifiche aziendali ed edilizie importanti è determinante la cifra d'affari attesa.
 
 2.
@@ -778,7 +790,6 @@ Procedura
 2 I fondi sovredificati con singoli alberi o piccoli gruppi di alberi che non costituiscono oggetto di sfruttamento forestale,
 
 vengono valutati direttamente dagli organi di stima.
-
 VI.
 
 Partecipazioni ai costi e tasse
@@ -803,11 +814,11 @@ Tasse per la procedura di stima
 
 1 I proprietari o i richiedenti devono versare le seguenti tasse:
 
+5 per la prima stima di fondi, nonché per nuove costruzioni, incluse parti costitutive e accessori: 1,2 per mille del
+
 a)
 
-per la prima stima di fondi, nonché per nuove costruzioni, incluse parti costitutive e accessori: 1,0 per mille del
 valore commerciale;
-
 b)
 
 per la prima stima di proprietà per piani, comproprietà con regolamento per l'uso e l'amministrazione, incluse parti
@@ -820,9 +831,9 @@ per le nuove stime se dall'ultima stima il fondo non ha subito alcuna modifica: 
 
 d)
 
-per le stime di revisione e le nuove stime se dall'ultima stima sono state eseguite trasformazioni o ristrutturazioni del
-fondo: 1,0 permille dell'importo impiegato; la tassa non può però superare l'importo per una prima stima;
+6 per le stime di revisione e le nuove stime se dall'ultima stima sono state eseguite trasformazioni o ristrutturazioni
 
+del fondo: 1,2 per mille dell'importo impiegato; la tassa non può però superare l'importo per una prima stima;
 e)
 
 per le stime di revisione e le nuove stime se dall'ultima stima è avvenuta una conversione in proprietà per piani o
@@ -843,15 +854,15 @@ Abrogazione del diritto previgente
 Con l'entrata in vigore della presente ordinanza sono abrogati i seguenti atti normativi:
 1.
 
-Disposizioni di attuazione dell'ordinanza sulle stime ufficiali del 25 settembre 2001 4 ;
+Disposizioni di attuazione dell'ordinanza sulle stime ufficiali del 25 settembre 2001 7 ;
 
 2.
 
-Regolamento per le stime del 25 settembre 2001 5 ;
+Regolamento per le stime del 25 settembre 2001 8 ;
 
 3.
 
-Tariffa delle spese e tasse delle stime ufficiali del 29 novembre 1999 6 .
+Tariffa delle spese e tasse delle stime ufficiali del 29 novembre 1999 9 .
 
 Art.
 
@@ -859,7 +870,7 @@ Art.
 
 Entrata in vigore
 
-La presente ordinanza entra in vigore insieme alla legge sulle stime ufficiali 7 .
+La presente ordinanza entra in vigore insieme alla legge sulle stime ufficiali 10 .
 Note finali
 1
 
@@ -875,16 +886,28 @@ RS 211.412.110
 
 4
 
-AGS 2001, FUC 2001_4191 e AGS 2004, FUC 2004_2186
+Ora Assicurazione fabbricati dei Grigioni
 
 5
 
-AGS 2001, FUC 2001_4180; AGS 2002, FUC 2002_3050 e AGS 2003, FUC_2003_3842
+Testo giusta DG del 3 dic. 2007; entra in vigore il 1° gen. 2008
 
 6
 
-AGS 1999, 4559; AGS 2003, FUC 2003_3843 e AGS 2003, FUC 2003_3970
+Testo giusta DG del 3 dic. 2007; entra in vigore il 1° gen. 2008
 
 7
+
+AGS 2001, FUC 2001_4191 e AGS 2004, FUC 2004_2186
+
+8
+
+AGS 2001, FUC 2001_4180; AGS 2002, FUC 2002_3050 e AGS 2003, FUC_2003_3842
+
+9
+
+AGS 1999, 4559; AGS 2003, FUC 2003_3843 e AGS 2003, FUC 2003_3970
+
+10
 
 1° gennaio 2007

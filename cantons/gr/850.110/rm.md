@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "850.110"
 title: "Verordnung über die amtlichen Schätzungen"
 lang: "rm"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/41075/rm"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/41082/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7874"
 format: "pdf"
 ---
@@ -25,7 +25,7 @@ Champ d'applicaziun
 uffizialas.
 2 Per bains immobigliars, nua che lur proprietarias e proprietaris u lur usufructuarias ed usufructuaris na ston betg pajar
 
-taglias sin il gudogn e sin il chapital sco er betg taglia supplementara, vegn da princip stimada mo la la valur da nov e la
+taglias sin il gudogn e sin il chapital sco er betg taglia supplementara, vegn da princip stimada mo la valur da nov e la
 valur actuala. Sin dumonda vegn er eruida la valur reala, la valur da rendita e la valur commerziala.
 Art.
 
@@ -83,8 +83,8 @@ Reglas da stimaziun
 regla vegnir stimads cumplessivamain. La valur totala sto vegnir repartida sin ils singuls bains immobigliars, tar implants
 idraulics e tar implants da transport sin las vischnancas, tenor lur valur.
 3 Tar stimaziuns singulas ston ils resultats da la stimaziun per regla vegnir communitgads entaifer 20 dis dapi la
-
 stimaziun.
+
 Art.
 
 4
@@ -169,14 +169,14 @@ Rueun, da Stussavgia;
 
 district da stimaziun 5:
 
-circuls da la Bregaglia, da Brusio, da l'Engiadin'auta
+circuls da la Bregaglia, da Brusio, da l'Engiadin'ota
 (senza las vischnancas da La Punt-Chamues-ch, da
 Madulain, da S-chanf e da Zuoz), dal Puschlav;
 
 district da stimaziun 6:
 
 circuls da Ramosch, da Suot Tasna, da Sur Tasna, da la
-Val Müstair, las vischnancas da La Punt - Chamues-ch,
+Val Müstair, las vischnancas da La Punt – Chamues-ch,
 da Madulain, da S-chanf e da Zuoz;
 
 district da stimaziun 7:
@@ -234,7 +234,7 @@ Art.
 
 Introducziun
 
-1 Las proprietarias ed ils proprietaris e l'institut d'assicuranza d'edifizis e las autoritads chantunalas da taglia pon
+1 Las proprietarias ed ils proprietaris e l'institut d'assicuranza d'edifizis 4 e las autoritads chantunalas da taglia pon
 
 pretender da tut temp en scrit sin agens custs ina stimaziun nova dal bain immobigliar, e quai tar il district da stimaziun
 cumpetent.
@@ -311,9 +311,9 @@ Art.
 
 b) edifizis vegls; edifizis istorics
 
-1 La valur da nov d'edifizis veglis sco er d'edifizis che han ina impurtanza istorica u da la tgira da monuments
+1 La valur da nov d'edifizis vegls sco er d'edifizis che han ina impurtanza istorica u da la tgira da monuments correspunda
 
-correspunda als custs stimads per la reconstrucziun en la moda da construcziun existenta u cumparegliabla.
+als custs stimads per la reconstrucziun en la moda da construcziun existenta u cumparegliabla.
 2 Tar edifizis vegls senza impurtanza istorica u da la tgir da monuments ston vegnir resguardadas las reglas vertentas da
 
 la scienza da construcziun e dal stadi actual da la tecnica.
@@ -334,7 +334,7 @@ VALUR REALA
 
 Noziun
 
-1 La valur reala serva sco valur d'agid per stimar la valur commerciala.
+1 La valur reala serva sco valur d'agid per stimar la valur commerziala.
 2 Ella sa cumpona da:
 
 a)
@@ -363,7 +363,7 @@ la valur actuala da las lavurs da conturn e da l'architectura d'iert;
 
 g)
 
-la valur actuala da las parts integralas e dals accessoris, uschenavnt ch'els na vegnan betg assicurads cun ils
+la valur actuala da las parts integralas e dals accessoris, uschenavant ch'els na vegnan betg assicurads cun ils
 edifizis.
 
 Art.
@@ -385,7 +385,7 @@ Art.
 2. svalitaziun economica
 
 La svalitaziun economica che po resultar spezialmain pervia da novas enconuschientschas en connex cun il material da
-construcziun, cun il comfort u cun novas metodas da fabricaziun sco er tras la sperdita dal potenzial d'utilisaziun sto
+construcziun, cun il confort u cun novas metodas da fabricaziun sco er tras la sperdita dal potenzial d'utilisaziun sto
 vegnir resguardada, uschenavant ch'ella n'è betg gia vegnida deducida tar la valur da nov.
 
 3.
@@ -397,7 +397,7 @@ VALUR DA LOCAZIUN E DA RENDITA
 Noziun
 
 1 La valur da rendita è la valur che vegn eruida sin fundament da la rendita da locaziun netta d'ina immobiglia.
-2 Sco rendita da locaziun netta vala per regla la media da la renditad da locaziun brutta dals ultims trais ons main ils
+2 Sco rendita da locaziun netta vala per regla la media da la rendita da locaziun brutta dals ultims trais onns main ils
 
 custs accessoris.
 Art.
@@ -448,7 +448,9 @@ Art.
 2 Ella variescha tut tenor il tip da l'object e vegn applitgada independentamain da las pussaivladads da la proprietaria u
 
 dal proprietari.
-3 L'uffizi cumpetent communitgescha als organs da stimaziun las tariffas dal tschains dal chapital che ston vegnir
+3 L'uffizi cumpetent
+
+communitgescha als organs da stimaziun las tariffas dal tschains dal chapital che ston vegnir
 
 applitgadas.
 Art.
@@ -505,7 +507,7 @@ VALUR COMMERZIALA
 
 Noziun
 
-La valur commerziala sa drizza tenor ils pretschs da vendita ch'ün vegnids obtegnids tar medems u sumegliants bains
+La valur commerziala sa drizza tenor ils pretschs da vendita ch'èn vegnids obtegnids tar medems u sumegliants bains
 immobigliars sut circumstanzas normalas.
 Art.
 
@@ -548,20 +550,20 @@ Coeffizient dal pais
 
 a)
 
-0-1
+0–1
 
 per villas, per chasas da champagna, per chasas d'ina e da dus
 famiglias;
 
 b)
 
-0.2 - 2
+0.2–2
 
 per chasas d'abitar cun trais e pliras abitaziuns;
 
 c)
 
-1 -6
+1–6
 
 per l'hotellaria, per immobiglias da fatschentas, da mastergn e
 d'industria.
@@ -605,7 +607,7 @@ d'ina concessiun.
 2 Stabiliments architectonics e bains immobigliars che servan directamain a render utilisabla la forza idraulica ston vegnir
 
 integrads en la valitaziun.
-3 Las valurs vegnan repartitdas sin las vischnancas pertutgadas a norma da las investiziuns.
+3 Las valurs vegnan repartidas sin las vischnancas pertutgadas a norma da las investiziuns.
 
 Art.
 
@@ -615,9 +617,10 @@ Stimaziun
 
 1 La stimaziun sa drizza spezialmain tenor la productivitad sco er tenor la grondezza e tenor la stabilitad dal stabiliment.
 2 La svieuta da la fatschenta dals ultims tschintg onns sto vegnir resguardada.
-3 La tariffa dal tschains dal chapital correspunda a la media da tschintg onns da la rendita d'obligaziuns federalas cun ina
+3
 
-durada da diesch onns.
+La tariffa dal tschains dal chapital correspunda a la media da tschintg onns da la rendita d'obligaziuns federalas cun
+ina durada da diesch onns.
 
 3.
 Art.
@@ -689,7 +692,7 @@ hotels, motels, hotels d'appartaments e garnis, pensiuns;
 
 b)
 
-chamonnas da clubs quartiers da massa, chasas da vacanzas, albiert per la giuventetgna;
+chamonas da clubs quartiers da massa, chasas da vacanzas, albiert per la giuventetgna;
 
 c)
 
@@ -701,13 +704,13 @@ plazzas da campar;
 
 e)
 
-locals per sutar, nightclus;
+locals per sautar, nightclus;
 
 f)
 
 chasas, convicts, restaurants da persunal, clinicas.
 
-2 Stabiliments che servan mo al manaschi da l'hotelleria, sco chasas da personal, stabiliments da sport, garaschas, irals
+2 Stabiliments che servan mo al manaschi da l’hotellaria, sco chasas da persunal, stabiliments da sport, garaschas, irals
 
 da tgeiels, bogns cuverts, parcs ed ierts d'hotels, ston vegnir stimads sco part dal manaschi.
 Art.
@@ -719,7 +722,7 @@ Manaschis accessorics e bains immobigliars
 1 Manaschis accessoris e parts d'in bain immobigliar che n'appartegnan betg al manaschi d'hotellaria ston vegnir stimads
 
 separadamain.
-2 Da quai fan part surtut negozis, kiosks, tancadis, manaschis agriculs ed abitaziuns da locaziun.
+2 Da quai fan part surtut negozis, kioscs, tancadis, manaschis agriculs ed abitaziuns da locaziun.
 
 Art.
 
@@ -836,14 +839,14 @@ Taxas per proceduras da stimaziun
 
 a)
 
-per l'emprima stimaziun da bains immobigliars sco er tar edifizis novs, inclusiv parts integralas ed accessoris 1,0
-promil da la valur commerziala;
+5 per l'emprima stimaziun da bains immobigliars sco er tar edifizis novs, inclusiv parts integralas ed accessoris, 1,2
 
+promil da la valur commerziala;
 b)
 
 per l'emprima stimaziun da proprietad en condomini, da cumproprietad cun urden da giudida e d'administraziun
-inclusiv parts integralas ed accessoris 1,2 promils da la valur commerziala, la quala vegn incassada a quint da las
-proprietarias e dals proprietaris tar l'administraziun da la cuminanza da proprietarias e da proprietaris en
+inclusiv parts integralas ed accessoris, 1,2 promils da la valur commerziala, la quala vegn incassada a quint da
+las proprietarias e dals proprietaris tar l'administraziun da la cuminanza da proprietarias e da proprietaris en
 condomini respectivamain tar ils singuls cumproprietaris;
 
 c)
@@ -853,10 +856,10 @@ valur commerziala;
 
 d)
 
-per stimaziuns da revisiun e per novas stimaziuns, sch’igl è vegnì fatg midadas u renovaziuns vi dal bain
-immobigliar dapi la davosa stimaziun 1,0 promil da l’import impundì latiers na dastga la taxa betg surpassar
-l’import d’ina emprima stimaziun;
+6 per stimaziuns da revisiun e per novas stimaziuns, sch’igl è vegnì fatg midadas u renovaziuns vi dal bain
 
+immobigliar dapi la davosa stimaziun, 1,2 promil da l’import impundì latiers na dastga la taxa betg surpassar
+l’import d’ina emprima stimaziun;
 e)
 
 per stimaziuns da revisiuns e per novas stimaziuns, sch'igl è vegnida fatga dapi l'ultima stimaziun ina
@@ -879,15 +882,15 @@ Aboliziun dal dretg vertent
 Ils suandants relaschs vegnan abolids cun l'entrada en vigur da questa ordinaziun:
 1.
 
-Las disposiziuns executivas tar l'ordinaziun davart las stimaziuns uffizialas dals 25 da settember 2001 4 ;
+Las disposiziuns executivas tar l'ordinaziun davart las stimaziuns uffizialas dals 25 da settember 2001 7 ;
 
 2.
 
-il reglament da stimaziun dals 25 da settember 2001 5 ;
+il reglament da stimaziun dals 25 da settember 2001 8 ;
 
 3.
 
-La tariffa da custs e da taxas per las stimaziuns uffizialas dals 29 da november 1999 6 .
+La tariffa da custs e da taxas per las stimaziuns uffizialas dals 29 da november 1999 9 .
 
 Art.
 
@@ -895,7 +898,7 @@ Art.
 
 Entrada en vigur
 
-Questa ordinaziun entra en vigur il medem mument sco la lescha davart las stimaziuns uffizialas 7 .
+Questa ordinaziun entra en vigur il medem mument sco la lescha davart las stimaziuns uffizialas 10 .
 annotaziun finala
 1
 
@@ -909,18 +912,26 @@ CS 211.412.11
 
 CS 211.412.110
 
-4
-
-CUL 2001, FUC 2001_4191 e CUL 2004, FUC 2004_2186
-
 5
 
-CUL 2001, FUC 2001_4180; CUL 2002, FUC 2002_3050 e CUL 2003, FUC 2003_3842
+versiun tenor CR dals 3 da december 2007; entrà en vigur il 1. da schaner 2008
 
 6
 
-CUL 1999, 4559; CUL 2003, FUC 2003_ 3843 e CUL 2003, FUC 2003_3970
+versiun tenor CR dals 3 da december 2007; entrà en vigur il 1. da schaner 2008
 
 7
+
+CUL 2001, FUC 2001_4191 e CUL 2004, FUC 2004_2186
+
+8
+
+CUL 2001, FUC 2001_4180; CUL 2002, FUC 2002_3050 e CUL 2003, FUC 2003_3842
+
+9
+
+CUL 1999, 4559; CUL 2003, FUC 2003_ 3843 e CUL 2003, FUC 2003_3970
+
+10
 
 1. da schaner 2007
