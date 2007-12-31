@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "451.100"
 title: "Wasserrechtsgesetz"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/82339/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/82341/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16702"
 format: "pdf-layout"
 ---
@@ -301,13 +301,15 @@ Der Wasserzins wird entsprechend dem Maximum nach Bundesgesetzgebung erhoben.
 
 <sup>3</sup> Er bestellt zur Vorbereitung und zum Vollzug der Geschäfte eine Wasserbau- oder Perimeterkommission.
 
-###### § 42 b) Regierungsrat
+###### § 42[^7] b) Regierungsrat
 
 <sup>1</sup> Der Regierungsrat übt die Oberaufsicht über das gesamte Wasserbauwesen aus.
 
 <sup>2</sup> Sofern die Bezirke ihre Aufgaben nicht oder ungenügend erfüllen, ordnet der Regierungsrat die erforderlichen Massnahmen von sich aus an, gegebenenfalls unter Kostenfolge für die Säumigen.
 
-###### § 43[^7] 2. Erhaltung und Wiederherstellung des natürlichen Zustandes
+<sup>3</sup> Der Regierungsrat ist für den Abschluss von Programmvereinbarungen mit dem Bund im Sinne des Bundesgesetzes über den Wasserbau vom 21. Juni 1991[^8] zuständig.
+
+###### § 43[^9] 2. Erhaltung und Wiederherstellung des natürlichen Zustandes
 
 <sup>1</sup> Behörden und Amtsstellen des Kantons, der Bezirke und Gemeinden sorgen dafür, dass öffentliche und private Gewässer als Lebensräume für einheimische Tier- und Pflanzenarten sowie als Landschaftselemente erhalten und wenn möglich verbessert werden.
 
@@ -339,11 +341,11 @@ Die Ausführung von Massnahmen im Sinne von § 44 dieses Gesetzes und der Unterh
 
 Zur Abklärung der Notwendigkeit einer Bachverbauung und des Umfanges des Pflichtenkreises ordnet der Regierungsrat auf Antrag des Bezirksrates eine technische Voruntersuchung an. Die Kosten trägt der Kanton.
 
-###### § 49 b) Entscheid über die Verbauung
+###### § 49[^10] b) Entscheid über die Verbauung
 
-<sup>1</sup> Ergibt sich, dass wasserbauliche Massnahmen notwendig sind, entscheidet der Regierungsrat nach Vorlage eines generellen Projektes über die Ausführung der Verbauung.
+<sup>1</sup> Der Regierungsrat entscheidet nach Vorlage eines Bauprojektes über die Ausführung von Verbauungen, welche in der Programmvereinbarung mit dem Bund enthalten sind, und sichert den finanziellen Beitrag zu.
 
-<sup>2</sup> Der Regierungsrat unterbreitet das Projekt zur Genehmigung und Subventionierung der zuständigen Bundesbehörde.
+<sup>2</sup> Der Regierungsrat kann auch die Ausführung von weitergehenden oder unvorhergesehenen Verbauungen, die nicht Bestandteil der Programmvereinbarung mit dem Bund sind, bewilligen und dafür finanzielle Beiträge zusichern.
 
 ###### § 50 c) Festlegung des Pflichtenkreises, Veranlagung
 
@@ -351,7 +353,7 @@ Zur Abklärung der Notwendigkeit einer Bachverbauung und des Umfanges des Pflich
 
 <sup>2</sup> Der als pflichtig Erklärte kann sowohl gegen den Einbezug in den Perimeter als auch gegen die Veranlagung bei der verfügenden Behörde Einsprache erheben. Der Einspracheentscheid kann nach den Vorschriften über die Verwaltungsrechtspflege durch Beschwerde an den Regierungsrat weitergezogen werden.
 
-###### § 51[^8] 6. Wuhrkorporationen – a) Errichtung
+###### § 51[^11] 6. Wuhrkorporationen – a) Errichtung
 
 <sup>1</sup> Die Perimeterpflichtigen eines Verbauungsprojektes bilden eine Wuhrkorporation.
 
@@ -363,11 +365,13 @@ Zur Abklärung der Notwendigkeit einer Bachverbauung und des Umfanges des Pflich
 
 <sup>2</sup> Sie führen unter Aufsicht der Bezirksräte die notwendigen Bau- und Unterhaltsarbeiten durch. Für die Vergebung und Ausführung von Arbeits- und Lieferungsaufträgen gelten die kantonalen Submissionsvorschriften.
 
-###### § 53 c) Ersatzvornahme
+###### § 53[^12] c) Ersatzvornahme
 
 <sup>1</sup> Kommt die Gründung einer Wuhrkorporation nicht zustande, oder verweigern die Organe einer Wuhrkorporation die ordnungsgemässe Erfüllung ihrer Pflichten, so übernimmt der Bezirksrat alle den Perimeterpflichtigen zufallenden Aufgaben, namentlich die Projektierung, die Krediterteilung, die Bauausführung und die Abrechnung.
 
 <sup>2</sup> Sämtliche dadurch dem Bezirk entstehende Kosten, einschliesslich der Bauzinsen und des Verwaltungsaufwands, gehen zu Lasten der Perimeterpflichtigen und werden vom Bezirksrat auf Grund des Lastenverzeichnisses eingezogen.
+
+<sup>3</sup> Die Wuhrkorporationen sind verpflichtet, dem Regierungsrat die für die Programmvereinbarung erforderlichen Grundlagen vorzulegen. Bei Verletzung der Mitwirkungspflicht können Subventionen teilweise oder ganz gestrichen werden.
 
 ###### § 54 d) Vorsorgliche Massnahmen
 
@@ -377,23 +381,27 @@ Die gleichen Befugnisse hat der Bezirksrat im Einvernehmen mit dem Regierungsrat
 
 Die auf Grund einer Wasserrechtskonzession oder eines ähnlichen Rechtstitels einem Unternehmen zufallenden Verbauungs- oder Unterhaltspflichten werden durch die Bildung eines Perimeters nicht aufgehoben oder eingeschränkt.
 
-###### § 56[^9] 8. Enteignung
+###### § 56[^13] 8. Enteignung
 
 <sup>1</sup> Muss zur Ausführung von Verbauungs-, Renaturierungs- oder Unterhaltsarbeiten an Gewässern privater Grund und Boden vorübergehend oder dauernd in Anspruch genommen werden, so kann der Bezirksrat die Enteignung verfügen.
 
 <sup>2</sup> Das Verfahren richtet sich nach den kantonalen Vorschriften über die Enteignung.
 
-###### § 57[^10] 9. Kantonsbeiträge – a) an Wasserverbauungen
+###### § 57[^14] 9. Bundes- und Kantonsbeiträge – a) an Wasserverbauungen und Behebung von Unwetterschäden
 
-<sup>1</sup> Der Regierungsrat ist ermächtigt, im Rahmen des Voranschlagskredites an Korrektionen und Verbauungen Kantonsbeiträge von 20 bis 26 Prozent der Baukosten auszurichten, sofern der Bezirk ebenfalls einen Beitrag in dieser Höhe leistet und auch der Bund das Projekt genehmigt und subventioniert.
+<sup>1</sup> Die Bundesbeiträge fallen an den Kanton.
 
-<sup>2</sup> Bei der Festlegung der Beitragshöhe ist der Bedeutung und dem Umfang des Projektes, der Grösse des Pflichtenkreises und der Zumutbarkeit der Restbelastung der Perimeterpflichtigen angemessen Rechnung zu tragen.
+<sup>2</sup> Der Regierungsrat ist ermächtigt, im Rahmen des Voranschlagskredites für Gewässerverbauungen im Sinne von § 49 Kantonsbeiträge von 50 bis 56 % der Baukosten auszurichten, sofern der Bezirk, in dem das Projekt verwirklicht wird, ebenfalls einen Beitrag von 20 bis 26 % leistet.
 
-###### § 58[^11] b) an Renaturierungen und andere Massnahmen
+<sup>3</sup> Bei der Festlegung der Beitragshöhe ist der Bedeutung und dem Umfang des Projektes, der Grösse des Pflichtenkreises und der Zumutbarkeit der Restbelastung der Perimeterpflichtigen angemessen Rechnung zu tragen.
 
-<sup>1</sup> Der Regierungsrat gewährt im Rahmen des Voranschlagskredites an die Renaturierung von Oberflächengewässern und an die Öffnung eingedolter Gewässer Kantonsbeiträge von 20 bis 26 Prozent der Baukosten, sofern der Bezirk ebenfalls einen Beitrag in gleicher Höhe leistet.
+<sup>4</sup> Der Kantonsrat kann an die Behebung von Schäden aus Unwettern oder sonstigen Naturereignissen einen Kantonsbeitrag bewilligen.
 
-<sup>2</sup> Der Kantonsrat kann an die Behebung von Schäden aus Unwettern oder sonstigen Naturereignissen einen Kantonsbeitrag bewilligen.
+###### § 58[^15] b) an Renaturierungen
+
+<sup>1</sup> Allfällige Bundesbeiträge werden an die Subventionsberechtigten weitergeleitet.
+
+<sup>2</sup> Der Regierungsrat gewährt im Rahmen des Voranschlagskredites an die Renaturierung von Oberflächengewässern und an die Öffnung eingedolter Gewässer Kantonsbeiträge von 20 bis 26 % der Baukosten, sofern der Bezirk ebenfalls einen Beitrag in gleicher Höhe leistet.
 
 # 5. Schlussbestimmungen
 
@@ -405,15 +413,15 @@ Der Kantonsrat regelt durch Verordnung die Nutzung des öffentlichen Strandboden
 
 Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Erlasse aufgehoben, insbesondere:
 
-- a) das Wasserrechtsgesetz vom 11. März 1908 mit den seitherigen Änderungen;[^12]
-- b) das Gesetz vom 6. Juli 1949 über eine Ergänzung des Wasserrechtsgesetzes;[^13]
-- c) die Verordnung vom 31. Januar 1918 betreffend die Festsetzung der kompetenten Behörden und des von diesen zu beobachtenden Verfahrens in Ausführung des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte;[^14]
-- d) der fünfte Titel des Einführungsgesetzes vom 5. April 1960 zum Bundesgesetz über den Schutz der Gewässer gegen Verunreinigung;[^15]
-- e) die schwyzerische Vollziehungsverordnung vom 28. November 1879 zum eidgenössischen Wasserbaupolizeigesetz;[^16]
-- f) das Ausführungsreglement vom 7. September 1898 zur kantonalen Vollziehungsverordnung zum eidgenössischen Wasserbaupolizeigesetz vom 28. November 1879;[^17]
-- g) das Gesetz vom 1. Dezember 1909 über die Fortleitung von Quellen ausser den Kanton;[^18]
-- h) das Expropriationsgesetz vom 12. März 1908 für die Erstellung von grösseren Wasserwerkanlagen;[^19]
-- i) die Vollziehungsverordnung vom 29. Juni 1926 zum Expropriationsgesetz für die Erstellung von grösseren Wasserwerken.[^20]
+- a) das Wasserrechtsgesetz vom 11. März 1908 mit den seitherigen Änderungen;[^16]
+- b) das Gesetz vom 6. Juli 1949 über eine Ergänzung des Wasserrechtsgesetzes;[^17]
+- c) die Verordnung vom 31. Januar 1918 betreffend die Festsetzung der kompetenten Behörden und des von diesen zu beobachtenden Verfahrens in Ausführung des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte;[^18]
+- d) der fünfte Titel des Einführungsgesetzes vom 5. April 1960 zum Bundesgesetz über den Schutz der Gewässer gegen Verunreinigung;[^19]
+- e) die schwyzerische Vollziehungsverordnung vom 28. November 1879 zum eidgenössischen Wasserbaupolizeigesetz;[^20]
+- f) das Ausführungsreglement vom 7. September 1898 zur kantonalen Vollziehungsverordnung zum eidgenössischen Wasserbaupolizeigesetz vom 28. November 1879;[^21]
+- g) das Gesetz vom 1. Dezember 1909 über die Fortleitung von Quellen ausser den Kanton;[^22]
+- h) das Expropriationsgesetz vom 12. März 1908 für die Erstellung von grösseren Wasserwerkanlagen;[^23]
+- i) die Vollziehungsverordnung vom 29. Juni 1926 zum Expropriationsgesetz für die Erstellung von grösseren Wasserwerken.[^24]
 
 ###### § 61 3. Delegation
 
@@ -427,26 +435,30 @@ Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Erlasse a
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bezeichnet den Zeitpunkt des Inkrafttretens.[^21]
+<sup>3</sup> Der Regierungsrat bezeichnet den Zeitpunkt des Inkrafttretens.[^25]
 
-[^1]: GS 16-313 mit Änderungen vom 14. September 1978 (EG zum ZGB, GS 17-97), vom 28. April 1989 (GS 17-846) und vom 19. April 2000 (V zum BG über den Schutz der Gewässer, Abl 2000 637).
-[^2]: Angenommen in der Volksabstimmung vom 2. Dezember 1973 mit 11 285 Ja gegen 6997 Nein (Abl 1973 1173); Änderung vom 28. Arpil 1989 in der Volksabstimmung vom 26. November 1989 mit 29 930 Ja gegen 11 745 Nein (Abl 1989 1140).
+[^1]: GS 16-313 mit Änderungen vom 14. September 1978 (EG zum ZGB, GS 17-97), vom 28. April 1989 (GS 17-846), vom 19. April 2000 (V zum BG über den Schutz der Gewässer, GS 19-591) und vom 28. März 2007 (Umsetzung NFA, GS 21-121c).
+[^2]: Angenommen in der Volksabstimmung vom 2. Dezember 1973 mit 11 285 Ja gegen 6997 Nein (Abl 1973 1173); Änderungen vom 28. April 1989 in der Volksabstimmung vom 26. November 1989 mit 29 930 Ja gegen 11 745 Nein (Abl 1989 1140) und vom 28. März 2007 in der Volksabstimmung vom 17. Juni 2007 mit 22 723 Ja gegen 7282 Nein (Abl 2007 1085).
 [^3]: Abs. 3 aufgehoben am 19. April 2000.
 [^4]: Abs. 2 in der Fassung vom 19. April 2000.
 [^5]: Fassung vom 26. April 1989.
 [^6]: Fassung vom 26. April 1989.
-[^7]: Fassung vom 19. April 2000.
-[^8]: Abs. 2 in der Fassung vom 14. September 1978.
-[^9]: Abs. 1 in der Fassung vom 19. April 2000.
-[^10]: Abs. 1 in der Fassung vom 26. April 1989.
-[^11]: Abs. 1 neu eingefügt am 19. April 2000, bisheriger Abs. wird zu Abs. 2.
-[^12]: GS 5-594, 9-131, 14-480.
-[^13]: GS 13-116.
-[^14]: GS 9-272.
-[^15]: GS 14-351.
-[^16]: RGS II 323, GS 2-432.
-[^17]: GS 3-51, 11-272.
-[^18]: GS 6-335.
-[^19]: GS 5-603.
-[^20]: GS 10-251.
-[^21]: In Kraft getreten am 1. Januar 1974 (GS 16-325); Änderung vom 28. April 1989 am 1. Januar 1990 (Abl 1989 1233) und vom 19. April 2000 am 1. Januar 2001 (Abl 2000 1900).
+[^7]: Abs. 3 neu eingefügt am 28. März 2007.
+[^8]: SR 721.100.
+[^9]: Fassung vom 19. April 2000.
+[^10]: Abs. 1 und 2 in der Fassung vom 28. März 2007.
+[^11]: Abs. 2 in der Fassung vom 14. September 1978.
+[^12]: Abs. 3 neu eingefügt am 28. März 2007.
+[^13]: Abs. 1 in der Fassung vom 19. April 2000.
+[^14]: Fassung vom 28. März 2007; Abs. 3 und 4 neu.
+[^15]: Fassung vom 28. März 2007.
+[^16]: GS 5-594, 9-131, 14-480.
+[^17]: GS 13-116.
+[^18]: GS 9-272.
+[^19]: GS 14-351.
+[^20]: RGS II 323, GS 2-432.
+[^21]: GS 3-51, 11-272.
+[^22]: GS 6-335.
+[^23]: GS 5-603.
+[^24]: GS 10-251.
+[^25]: In Kraft getreten am 1. Januar 1974 (GS 16-325); Änderungen vom 28. April 1989 am 1. Januar 1990 (Abl 1989 1233), vom 19. April 2000 am 1. Januar 2001 (Abl 2000 1900) und vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398).
