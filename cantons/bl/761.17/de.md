@@ -3,15 +3,15 @@ jurisdiction: "BL"
 number: "761.17"
 title: "Verordnung über den Kaminfegetarif"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/15218/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/15221/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3600"
 format: "pdf"
 ---
 
-761.17
-
 1
+
+761.17
 
 Verordnung
 über den Kaminfegetarif
@@ -35,7 +35,7 @@ Tarif festgelegten Vergütungen zu verlangen.
 Bei der ordentlichen Reinigungstour sind in den Tarifansätzen der Aufwand für
 die Voranzeige, den Arbeitsweg sowie die brandschutztechnische Kontrolle
 inbegriffen. Für Liegenschaften, in denen Regiearbeiten ausgeführt werden, kann
-ein dem Zeitaufwand entsprechender Weganteil separat berechnet werden.
+ein dem Zeitaufwand entsprechender W eganteil separat berechnet werden.
 3
 Die Mehrwertsteuer ist zusätzlich zu den Tarifansätzen geschuldet.
 4
@@ -58,7 +58,7 @@ Tarifpositionen
 
 GS 27.704, SGS 761
 
-77 - 1.9.2006
+80 - 1.1.2008
 
 2
 
@@ -72,172 +72,166 @@ Kamine aller Art mit 4 Geschossen
 Kamine aller Art mit 5 Geschossen
 b.3 Zuschlag für jedes weitere Geschoss
 c.4 Cheminées und Cheminéeöfen
-d. Cheminées als Einzelanlage, Warmluft- & Warmwassercheminées
+d. Cheminées als Einzelanlage, W armluft- & W armwassercheminées
 
-15.30
-17.50
-19.70
-21.80
-2.30
-24.20
+15.80
+18.00
+20.30
+22.50
+2.40
+24.90
 Regie
 
 § 45
 Rauchrohre und Rauchkanäle
-a. Rauchkanäle, Rauchrohre per m (2 Winkel = 1 m Rohr)
+a. Rauchkanäle, Rauchrohre per m (2 W inkel = 1 m Rohr)
 b. Ofenaufsätze aller Art
 
-4.30
-6.00
+4.40
+6.20
 
 § 56
 Kochherde
-a.7 Plattenherde bis 30cm Herdbreite
+7
+a. Plattenherde bis 30cm Herdbreite
 b.8 Plattenherde bis 60cm Herdbreite
 c.9 Plattenherde bis 90cm Herdbreite
 d. Zuschlag für Zentralheizung
 
-18.30
-22.00
-38.40
+18.80
+22.70
+39.60
 Regie
 
 § 6 10
 Sitzkünste
 a. Sitzkunst mit 1m Kanal
 
-31.30
+32.20
 
 § 711
 Öfen
 a.12 Kachelöfen und Haushaltbacköfen mit 1 m Kanal
+15.80
 b.13 Tragöfen mit Zugumlenkung mit 3 m Rauchrohr
-c.14 Warmlufteinsatzöfen mit Zusatzkasten und 1 m Rauchrohr
-
-15.30
-24.70
-27.10
+25.40
+c.14 W armlufteinsatzöfen mit Zusatzkasten und 1 m Rauchrohr
+27.90
+d.15 Zuschlag für Kachelwandzüge, Zusatzkasten mit Sturzzug oder 7.90
+W ärmeaustauschrohre
 
 1 Fassung vom 17. Dezember 2002 (GS 34.757), in Kraft seit 1. Januar 2003.
-2 Fassung vom 6. Dezember 2005 (GS 35.759), in Kraft seit 1. Januar 2006.
-3 Fassung vom 6. Dezember 2005 (GS 35.759), in Kraft seit 1. Januar 2006.
-4 Fassung vom 6. Dezember 2005 (GS 35.759), in Kraft seit 1. Januar 2006.
-5 Fassung vom 6. Dezember 2005 (GS 35.759), in Kraft seit 1. Januar 2006.
+2 Fassung vom 18. Dezember 2007 (GS 36.450), in Kraft seit 1. Januar 2008.
+3 Fassung vom 18. Dezember 2007 (GS 36.450), in Kraft seit 1. Januar 2008.
+4 Fassung vom 18. Dezember 2007 (GS 36.450), in Kraft seit 1. Januar 2008.
+5 Fassung vom 18. Dezember 2007 (GS 36.450), in Kraft seit 1. Januar 2008.
 6 Fassung vom 17. Dezember 2002 (GS 34.757), in Kraft seit 1. Januar 2003.
-7 Fassung vom 6. Dezember 2005 (GS 35.759), in Kraft seit 1. Januar 2006.
-8 Fassung vom 6. Dezember 2005 (GS 35.759), in Kraft seit 1. Januar 2006.
-9 Fassung vom 6. Dezember 2005 (GS 35.759), in Kraft seit 1. Januar 2006.
-10 Fassung vom 6. Dezember 2005 (GS 35.759), in Kraft seit 1. Januar 2006.
+7 Fassung vom 18. Dezember 2007 (GS 36.450), in Kraft seit 1. Januar 2008.
+8 Fassung vom 18. Dezember 2007 (GS 36.450), in Kraft seit 1. Januar 2008.
+9 Fassung vom 18. Dezember 2007 (GS 36.450), in Kraft seit 1. Januar 2008.
+10 Fassung vom 18. Dezember 2007 (GS 36.450), in Kraft seit 1. Januar 2008.
 11 Fassung vom 17. Dezember 2002 (GS 34.757), in Kraft seit 1. Januar 2003.
-12 Fassung vom 6. Dezember 2005 (GS 35.759), in Kraft seit 1. Januar 2006.
-13 Fassung vom 6. Dezember 2005 (GS 35.759), in Kraft seit 1. Januar 2006.
-14 Fassung vom 6. Dezember 2005 (GS 35.759), in Kraft seit 1. Januar 2006.
-
-761.17
+12 Fassung vom 18. Dezember 2007 (GS 36.450), in Kraft seit 1. Januar 2008.
+13 Fassung vom 18. Dezember 2007 (GS 36.450), in Kraft seit 1. Januar 2008.
+14 Fassung vom 18. Dezember 2007 (GS 36.450), in Kraft seit 1. Januar 2008.
+15 Fassung vom 18. Dezember 2007 (GS 36.450), in Kraft seit 1. Januar 2008.
 
 3
 
-d.15 Zuschlag für Kachelwandzüge, Zusatzkasten mit Sturzzug oder
-Wärmeaustauschrohre
-e.2 Zuschlag für Schalen-Verdampfungsbrenner
-f.3 Ölöfen mit 3 m Rauchrohr bis 8'600 kcal/h / 10 kW
-g.4 Grossölöfen, Leistung bis 25'800 kcal/h / 30 kW
+761.17
+
+e.16 Zuschlag für Schalen-Verdampfungsbrenner
+f.2 Ölöfen mit 3 m Rauchrohr bis 8'600 kcal/h / 10 kW
+g.3 Grossölöfen, Leistung bis 25'800 kcal/h / 30 kW
 h. Aus- und Einbau von Elektrozündungen, Ventilationen etc.
-
-7.70
-17.10
-26.10
-38.00
-Regie
-
-§8
-Zentralheizungskessel (Warmwasser und Niederdruckdampf)
-a.5 Heizkessel-Leistung bis und mit 60 000 kcal/h / 70 kW
+§ 84
+Zentralheizungskessel mit Ölbrenner
+a. Heizkessel-Leistung bis und mit 60 000 kcal/h / 70 kW
 bis 25'000 kcal/h / 29 kW
-54.10
 bis 30'000 kcal/h / 35 kW
-59.50
 bis 40'000 kcal/h / 46 kW
-63.40
 bis 60'000 kcal/h / 70 kW
-82.60
 In allen Positionen sind 3 m festmontierte Rauchrohre inbegriffen.
-b.6 Heizkessel-Leistung über 60 000 kcal/h / 70 kW
+b. Heizkessel-Leistung über 60 000 kcal/h / 70 kW
 bis 68'000 kcal/h / 79 kW
-86.60
 bis 76'000 kcal/h / 88 kW
-91.90
 bis 84'000 kcal/h / 98 kW
-97.20
 bis 92'000 kcal/h / 107 kW
-102.40
 bis 100'000 kcal/h / 116 kW
-107.50
 bis 108'000 kcal/h / 126 kW
-112.90
 bis 116'000 kcal/h / 135 kW
-118.20
 bis 124'000 kcal/h / 144 kW
-123.40
 bis 132'000 kcal/h / 154 kW
-128.70
 bis 140'000 kcal/h / 163 kW
-134.00
 bis 155'000 kcal/h / 174 kW
-137.80
 bis 200'000 kcal/h / 233 kW
-153.40
 bis 250'000 kcal/h / 291 kW
-169.70
 bis 300'000 kcal/h / 349 kW
-186.00
 bis 350'000 kcal/h / 407 kW
-202.20
 bis 400'000 kcal/h / 465 kW
-218.70
 bis 500'000 kcal/h / 581 kW
-244.90
 bis 600'000 kcal/h / 698 kW
-271.00
-
+bis 700'000 kcal/h / 814 kW
+bis 800'000 kcal/h / 930 kW
+bis 900'000 kcal/h / 1047 kW
+bis 1'000'000 kcal/h / 1163 kW
 1
 2
 3
 4
-5
-6
 
-Fassung vom 6. Dezember 2005 (GS 35.759), in Kraft seit 1. Januar 2006.
-Fassung vom 6. Dezember 2005 (GS 35.759), in Kraft seit 1. Januar 2006.
-Fassung vom 6. Dezember 2005 (GS 35.759), in Kraft seit 1. Januar 2006.
-Fassung vom 6. Dezember 2005 (GS 35.759), in Kraft seit 1. Januar 2006.
-Fassung vom 6. Dezember 2005 (GS 35.759), in Kraft seit 1. Januar 2006.
-Fassung vom 6. Dezember 2005 (GS 35.759), in Kraft seit 1. Januar 2006.
+Fassung vom 18. Dezember 2007 (GS 36.450), in Kraft seit 1. Januar 2008.
+Fassung vom 18. Dezember 2007 (GS 36.450), in Kraft seit 1. Januar 2008.
+Fassung vom 18. Dezember 2007 (GS 36.450), in Kraft seit 1. Januar 2008.
+Fassung vom 18. Dezember 2007 (GS 36.450), in Kraft seit 1. Januar 2008.
 
-77 - 1.9.2006
+80 - 1.1.2008
 
-761.17
+17.60
+26.90
+39.10
+Regie
+
+55.70
+61.30
+65.30
+85.10
+
+89.20
+94.70
+100.10
+105.50
+110.70
+116.30
+121.70
+127.10
+132.60
+138.00
+141.90
+158.00
+174.80
+191.60
+208.30
+225.30
+252.20
+279.10
+305.90
+332.80
+359.60
+386.60
 
 4
 
-bis 700'000 kcal/h / 814 kW
-297.00
-bis 800'000 kcal/h / 930 kW
-323.10
-bis 900'000 kcal/h / 1047 kW
-349.10
-bis 1'000'000 kcal/h / 1163 kW
-375.30
+761.17
+
 weitere 100'000 kcal/h / 116 kW Zuschlag:
-26.10
-c.1 Aus- und Einbau von Einbauten und Verbrennungshilfen wie Schamottsteinen, Turbulatoren und Regulatoren, Roste etc. für
-Heizkesselleistungen bis 100'000 kcal/h / 116 kW, pro Stück
+26.90
+c. Aus- und Einbau von Einbauten und Verbrennungshilfen wie Schamottsteinen, Turbulatoren und Regulatoren, Roste etc. für
+Heizkesselleistungen bis 100'000 kcal/h / 116 kW , pro Stück
 1.60
 für Heizkesselleistungen über 100'000 kcal/h / 116 kW
 Regie
-d. Heizkessel mit Gasfeuerung
-Regie
-e. De- und Remontage von Verschalungen, Ölbrennern, Einlegerosten, Regie
+d. De- und Remontage von Verschalungen, Ölbrennern, Einlegerosten, Regie
 Armaturen, automatischen Rauchgasklappen und Rauchgasventilatoren etc.
 §9
 Warmluftheizöfen
@@ -258,58 +252,62 @@ Zuschläge für besondere Arbeiten
 Für besondere Arbeiten können folgende Zuschläge erhoben werden:
 a. Einsteigen in Feuerungsanlagen
 Zuschlag 30%
-b.2 verlangte Rechnungsstellung
-8.10
-c.3 Mahnung einer unbezahlten Rechnung
-8.80
+b.1 verlangte Rechnungsstellung
+8.30
+c.2 Mahnung einer unbezahlten Rechnung
+9.10
 d. Ersatzmaterial
 nach Aufwand/Regie
 e. Verwendung spezieller Maschinen
 nach Aufwand/Regie
+f. verlangte Früh- und Spätarbeit (zwischen 18.00
+Zuschlag 50%
+und 07.00 Uhr) sowie Samstagsarbeit
+g. verlangte Sonntagsarbeit
+Zuschlag 100%
+h. Abfuhr und Entsorgung von Reinigungsrückstännach Aufwand/Regie
+den und -abwässern:
+i. Abdeckarbeiten und Abdeckmaterial
+nach Aufwand/Regie
 
 1
 2
-3
 
-Fassung vom 6. Dezember 2005 (GS 35.759), in Kraft seit 1. Januar 2006.
-Fassung vom 6. Dezember 2005 (GS 35.759), in Kraft seit 1. Januar 2006.
-Fassung vom 6. Dezember 2005 (GS 35.759), in Kraft seit 1. Januar 2006.
+Fassung vom 18. Dezember 2007 (GS 36.450), in Kraft seit 1. Januar 2008.
+Fassung vom 18. Dezember 2007 (GS 36.450), in Kraft seit 1. Januar 2008.
+
+5
 
 761.17
 
-5
-f.
-g.
-h.
-i.
-
-verlangte Früh- und Spätarbeit (zwischen 18.00
-und 07.00 Uhr) sowie Samstagsarbeit
-verlangte Sonntagsarbeit
-Abfuhr und Entsorgung von Reinigungsrückständen und -abwässern:
-Abdeckarbeiten und Abdeckmaterial
-
-Zuschlag 50%
-Zuschlag 100%
-nach Aufwand/Regie
-nach Aufwand/Regie
-
-§ 13
+§ 131
 Regiearbeiten
 Als Arbeiten, welche gemäss Zeitaufwand (Regie) zu vergüten sind, gelten
 insbesondere:
-a. Mehrarbeit bei abnormaler Verschmutzung (Glanzruss usw.);
-b. Ausbrennen, Ausschlämmen, Ausdämpfen, Auswaschen;
-c. Wegschaffen von Russ auf besonderes Verlangen;
-d. Reinigen von im Tarif nicht aufgeführten Anlagen;
-e.1 Kontrollieren oder Reinigen von gasbefeuerten Anlagen: Richtzeit 55 Minuten; bei komplizierten Anlagen oder bei schwierigen Abgasführungen effektiver Zeitaufwand;
-f. Extragänge und ausgefallene Arbeitszeit infolge Verschuldens oder spezieller Terminwünsche der Benützenden (Zeitaufwand);
-g. Instandstellungskosten;
-h. Kontrollarbeiten.
-
-761.17
+a. Zentralheizungskessel mit Gasbrenner
+b. Zentralheizungskessel mit festen Brennstoffen
+c. Mehrarbeit bei abnormaler Verschmutzung (Glanzruss usw.);
+d. Ausbrennen, Ausschlämmen, Ausdämpfen, Auswaschen;
+e. W egschaffen von Russ auf besonderes Verlangen;
+f. Reinigen von im Tarif nicht aufgeführten Anlagen;
+g. Kontrollieren oder Reinigen von gasbefeuerten Anlagen:
+atmosphärische Gasfeuerungen - einzelne Anlage
+Richtzeit: 55 Minuten
+atmosphärische Gasfeuerungen - zusammen mit
+Richtzeit: 40 Minuten
+Reinigung anderer Feuerungen
+atmosphärische Gasfeuerungen - kondensierendes
+gemäss § 15
+Gerät
+komplizierte Anlagen oder bei schwierigen Abgas- nach Aufwand / Regie;
+führungen
+h. Extragänge und ausgefallene Arbeitszeit infolge Verschuldens oder spezieller Terminwünsche der Benützenden (Zeitaufwand);
+i. Instandstellungskosten;
+j. Kontrollarbeiten.
 
 6
+
+761.17
 
 habenden neu festzulegen, wenn sie in einem offensichtlichen Missverhältnis
 zum Arbeitsaufwand stehen.
@@ -333,32 +331,39 @@ Diese Verordnung tritt am 1. Januar 1998 in Kraft.
 § 142
 Stundenlohnansätze für Regiearbeiten
 Die Vergütung nach Zeitaufwand wird gemäss folgenden Stundenlöhnen berechnet:
-a. Meisterin, Meister und Angestellte
-80.80
-b. Auszubildende
-41.00
-§ 153
+a.3 Meisterin, Meister und Angestellte
+83.20
+b.4 Auszubildende
+42.20
+§ 155
 Mindestrechnungsbetrag
 Mindestrechnungsbetrag pro bearbeitete Liegenschaft
 
 C.
 
-52.80
+56.20
 
 Rechtspflege
 
 § 16
 Zuständigkeit und Verfahren
+Das Brandschutz-Inspektorat der BGV ist ermächtigt, Rechnungen von Kreisin-
+
 1
-Das Brandschutz-Inspektorat der BGV ist ermächtigt, Rechnungen von Kreisin1
+
+1
 2
 3
+4
+5
 
+Fassung vom 18. Dezember 2007 (GS 36.450), in Kraft seit 1. Januar 2008.
 Fassung vom 6. Dezember 2005 (GS 35.759), in Kraft seit 1. Januar 2006.
-Fassung vom 6. Dezember 2005 (GS 35.759), in Kraft seit 1. Januar 2006.
-Fassung vom 17. Dezember 2002 (GS 34.757), in Kraft seit 1. Januar 2003.
+Fassung vom 18. Dezember 2007 (GS 36.450), in Kraft seit 1. Januar 2008.
+Fassung vom 18. Dezember 2007 (GS 36.450), in Kraft seit 1. Januar 2008.
+Fassung vom 18. Dezember 2007 (GS 36.450), in Kraft seit 1. Januar 2008.
 
-77 - 1.9.2006
+80 - 1.1.2008
 
 1
 
