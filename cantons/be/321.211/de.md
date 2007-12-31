@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "321.211"
 title: "Verordnung über die Ausnahmen von der Pflicht zur Vernichtung polizeilicher Daten"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/119748/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/119754/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21698"
 format: "pdf"
 ---
@@ -17,8 +17,8 @@ Verordnung
 Daten
 (Datenvernichtungsverordnung, DVV)
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 218 Absatz 4 des Gesetzes vom 15. März 1995 über das Strafverfahren [BSG 321.1]
-(StrV),
+gestützt auf Artikel 218 Absatz 4 des Gesetzes vom 15. März 1995 über das Strafverfahren (StrV [BSG
+321.1]),
 auf Antrag der Justiz-, Gemeinde- und Kirchendirektion,
 beschliesst:
 Art. 1 [Fassung vom 26. 4. 2006]
@@ -36,9 +36,10 @@ Strafverfolgung die weitere Aufbewahrung nicht mehr erfordert.
 Strafverfolgungsverjährung der in Frage stehenden Tat eingetreten ist.
 Art. 3
 Vermisste Personen
-1 Die Daten vermisster Personen werden von der Polizei bis am 31. Dezember des Jahres aufbewahrt, in
+1 Die Daten vermisster Personen werden von den Polizeiorganen des Kantons und der Gemeinden
 
-dem die Personen ihr 100. Altersjahr zurückgelegt hätten.
+[Fassung vom 17. 10. 2007] bis am 31. Dezember des Jahres aufbewahrt, in dem die Personen ihr 100.
+Altersjahr zurückgelegt hätten.
 2 Spätestens fünf Jahre nach dem Auffinden einer vermissten Person sind die Daten zu vernichten. Steht
 
 ein Verbrechen in Frage, so gilt die Frist gemäss Artikel 2 Absatz 2.
@@ -79,6 +80,8 @@ Der Staatsschreiber: Nuspliger
 Anhang
 5.8.1998 V
 BAG 98–53, in Kraft am 1. 11. 1998
-Änderung
+Änderungen
 26.4.2006 V
 BAG 06–52, in Kraft am 1. 1. 2007
+17.10.2007 V
+Polizeiverordnung, BAG 07–107 (Art. 17), in Kraft am 1. 1. 2008
