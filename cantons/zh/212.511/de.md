@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "212.511"
 title: "Verordnung des Obergerichts über die Organisation und Geschäftsführung der Obergerichtskanzlei"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/130640/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/130642/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23219"
 format: "pdf"
 ---
@@ -24,20 +24,20 @@ sowie der Kommissionen, die ganz oder zum Teil zusammengelegt
 werden können.
 § 2. Die Organisation der Obergerichtskanzlei im Rahmen dieser VerwaltungsVerordnung und die Aufsicht über die Geschäftsführung obliegen der kommission
 Verwaltungskommission des Obergerichtes. Sie erlässt eine Hausordnung und teilt die Räume zu.
-§ 3. Das Generalsekretariat behandelt alle Geschäfte, die nicht in Generalden Bereich der Kanzlei einer Kammer, eines angegliederten Gerichts sekretariat
-oder einer Kommission gehören.
-Der Generalsekretär oder die Generalsekretärin führt das Generalsekretariat und ist gleichzeitig Hausvorstand.
-Er oder sie wird unterstützt und vertreten:
+§ 3. 1 Das Generalsekretariat behandelt alle Geschäfte, die nicht Generalin den Bereich der Kanzlei einer Kammer, eines angegliederten sekretariat
+Gerichts oder einer Kommission gehören.
+2 Der Generalsekretär oder die Generalsekretärin führt das Generalsekretariat und ist gleichzeitig Hausvorstand.
+3 Er oder sie wird unterstützt und vertreten:4
 – durch den Stellvertreter oder die Stellvertreterin in allen Funktionen,
 – durch die Chefs oder die Chefinnen der Abteilungen Informatik,
-Logistik, Personal und Organisation, Rechnungswesen und Zentrale Dienste.
+Logistik, Finanzen und Controlling sowie Zentrale Dienste.
 § 4. Die Vorsitzenden der Kammern und die Präsidenten oder GerichtsPräsidentinnen der angegliederten Gerichte sind als Gerichtsvor- vorstände
 stände die Vorgesetzten der ihnen unterstellten Gerichtsschreiber und
 Gerichtsschreiberinnen sowie ihrer Kanzleivorstände.
 § 5. In den Kanzleien der angegliederten Gerichte amten deren KanzleiGerichtsschreiber oder Gerichtsschreiberinnen und in den Kammern vorstände
 des Obergerichts je ein Sekretär oder eine Sekretärin als Kanzleivorstand und Vorgesetzte des juristischen und nichtjuristischen Personals.
 
-1. 1. 06 - 51
+1. 1. 08 - 59
 
 1
 
@@ -48,12 +48,13 @@ Organisation und Geschäftsführung der Obergerichtskanzlei – V
 II. Allgemeine Bestimmungen
 Unterzeichnung
 
-§ 6. Verordnungen, Beschlüsse und Verfügungen allgemeiner Natur, welche öffentlich bekannt gemacht werden, sowie Kreisschreiben
-und Verträge werden vom Präsidenten oder der Präsidentin und dem
-oder der das Protokoll führenden juristischen Angestellten unterzeichnet.
-Schreiben an übergeordnete und an gleichgestellte Behörden werden vom Präsidenten oder von diesem und dem oder der das Protokoll
-führenden juristischen Angestellten unterzeichnet.
-Für Schreiben an andere Behörden und an Private bedarf es nur
+§ 6. 1 Verordnungen, Beschlüsse und Verfügungen allgemeiner
+Natur, welche öffentlich bekannt gemacht werden, sowie Kreisschreiben und Verträge werden vom Präsidenten oder der Präsidentin und
+dem oder der das Protokoll führenden juristischen Angestellten unterzeichnet.
+2 Schreiben an übergeordnete und an gleichgestellte Behörden
+werden vom Präsidenten oder von diesem und dem oder der das
+Protokoll führenden juristischen Angestellten unterzeichnet.
+3 Für Schreiben an andere Behörden und an Private bedarf es nur
 der Unterschrift des oder der juristischen Angestellten. Der Gerichtsvorstand kann die Unterzeichnung durch nichtjuristische Angestellte
 gestatten.
 
@@ -97,10 +98,12 @@ Obergerichtskanzlei vom 8. Dezember 1999.
 1
 
 OS 60, 542.
-212.51.
+LS 212.51.
 3 In Kraft seit 1. Januar 2006 (OS 60, 541).
+4 Fassung gemäss B des Obergerichts vom 17. Oktober 2007 (OS 62, 540). In
+Kraft seit 1. Januar 2008.
 2
 
-1. 1. 06 - 51
+1. 1. 08 - 59
 
 3
