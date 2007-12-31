@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.250"
 title: "Dekret über die Beteiligung am Personalaufwand der Volksschulen und Kindergärten"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/51/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/55/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10"
 format: "pdf"
 ---
@@ -66,42 +66,47 @@ Vollzeitstellen der betreffenden Funktion im Kanton.
 Der so errechnete pauschale Personalaufwand pro Vollzeitstelle wird
 proportional zur Anzahl beanspruchter Vollzeitstellen auf die Gemeinden
 und Gemeindeverbände verteilt.
+§ 3
+… 2)
+Der Regierungsrat legt nach Massgabe der Anzahl Schülerinnen und
+Schüler die Verteilung der Ressourcen auf die Gemeinden fest. Der
+weitergehende Personalaufwand wird den Gemeinden und Gemeindeverbänden vollumfänglich in Rechnung gestellt.
 
 Ressourcen
 für die
 Schulleitungen
 
+1
+
 Gemeindeanteil
+
+1
 
 Abwicklung der
 Beitragszahlungen
 
-Änderung
-bisherigen Rechts
-
-§ 3
-Der Personalaufwand der Schulleitungen beträgt 4 % des Personalaufwands gemäss § 1.
 2
-Der Regierungsrat legt nach Massgabe der Anzahl Schülerinnen und
-Schüler die Verteilung der Ressourcen auf die Gemeinden fest. Der
-weitergehende Personalaufwand wird den Gemeinden und Gemeindeverbänden vollumfänglich in Rechnung gestellt.
-1
 
-§ 4
+§ 4 3)
 Der von den Gemeinden zu tragende Anteil am Personalaufwand gemäss
-den §§ 1 und 3 beträgt 28.9 %.
+den §§ 1 und 3 beträgt 34.8 %.
+2
+Von diesem Anteil werden für den Ausgleich der NFA-Gesamtbilanz
+Kanton – Gemeinden jährlich 109.108 Mio. Franken in Abzug gebracht.
 § 5
+1
 Die Gemeinden und Gemeindeverbände haben ihre jährlichen Beiträge
 mit zwei Akontozahlungen jeweils im Mai und im November zu begleichen.
 2
 Die definitive Abrechnung erfolgt im Mai des folgenden Jahres basierend auf dem effektiven Personalaufwand des Vorjahres.
-1
 
-§ 6
-Das Dekret über die Löhne der Lehrpersonen (Lohndekret Lehrpersonen,
-LDLP) vom 24. August 2004 2) wird wie folgt geändert:
 1) SAR 411.210
-2) AGS 2004 S. 197 (SAR 411.210)
+2) Aufgehoben durch Dekret vom 20. Mai 2008, in Kraft seit 1. Januar 2006 (AGS
+
+2008 S. 181).
+3) Fassung gemäss Dekret vom 20. November 2007, in Kraft seit 1. Januar 2008
+
+(AGS 2007 S. 540).
 
 2
 
@@ -109,10 +114,30 @@ Gemeindebeteiligungsdekret, GbD
 
 411.250
 
+§ 6
+Das Dekret über die Löhne der Lehrpersonen (Lohndekret Lehrpersonen, Änderung
+bisherigen Rechts
+LDLP) vom 24. August 2004 1) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
+§ 7 2)
+1
+Im Jahr 2008 wird den Gemeinden zur Wiederherstellung der Kosten- Übergangsrecht
+neutralität in den Jahren 2006 und 2007 ein zusätzlicher Gemeindeanteil betreffend
+Aufgabenteilung
+von 24 Mio. Franken in Rechnung gestellt.
+Kanton –
+Gemeinden
+2
+Im Jahr 2009 wird den Gemeinden der Restbetrag in Rechnung gestellt,
+der zur Wiederherstellung der Kostenneutralität gemäss der im Jahr 2008
+aktualisierten Gesamtbilanz erforderlich ist.
 
-Inkrafttreten: 1. Januar 2006 1)
+Inkrafttreten: 1. Januar 2006 3)
 
-1) RRB vom 16. November 2005 (AGS 2005 S. 589)
+1) AGS 2004 S. 197 (SAR 411.210)
+2) Eingefügt durch Dekret vom 20. November 2007, in Kraft seit 1. Januar 2008
+
+(AGS 2007 S. 540).
+3) RRB vom 16. November 2005 (AGS 2005 S. 589)
 
 3
