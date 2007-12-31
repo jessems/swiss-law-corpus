@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.151"
 title: "Verordnung über die Gebühren in den Bereichen Gesundheit, Soziales und Zivilschutz"
 lang: "de"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/746/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/747/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/195"
 format: "pdf"
 ---
@@ -452,11 +452,11 @@ Bewilligungen an Therapieeinrichtungen im Suchtmittelbereich beträgt Einrichtun
 Sozialbereich
 Fr. 500.– bis Fr. 2'000.–.
 2
-Die Gebühr für die Behandlung von Gesuchen um Erteilung von
-Bewilligungen an stationäre Einrichtungen mit sozialer Zweckbestimmung beträgt Fr. 500.– bis Fr. 2'000.–.
+Die Gebühr für die Behandlung von Gesuchen um Erteilung von Bewilligungen an stationäre Pflegeeinrichtungen beträgt nach Massgabe des
+Aufwands Fr. 500.– bis Fr. 5'000.–. 7)
 3
-Die Gebühr für die Inspektion von stationären Einrichtungen im
-Sozialbereich beträgt Fr. 250.– bis Fr. 1'000.–.
+Die Gebühr für Inspektionen von stationären Pflegeeinrichtungen beträgt
+Fr. 250.– bis Fr. 1'000.–. 8)
 
 1) Aufgehoben durch Verordnung vom 4. Juli 2007, in Kraft seit 1. September
 
@@ -476,6 +476,12 @@ Sozialbereich beträgt Fr. 250.– bis Fr. 1'000.–.
 6) Eingefügt durch § 43 der Sozialhilfe- und Präventionsverordnung (SPV) vom
 
 28. August 2002, in Kraft seit 1. Januar 2003 (AGS 2002 S. 294).
+7) Fassung gemäss Ziff. II. der Pflegeverordnung (PflV) vom 14. November 2007,
+
+in Kraft seit 1. Januar 2008 (AGS 2007 S. 510).
+8) Fassung gemäss Ziff. II. der Pflegeverordnung (PflV) vom 14. November 2007,
+
+in Kraft seit 1. Januar 2008 (AGS 2007 S. 510).
 
 7
 
