@@ -4,8 +4,8 @@ sr: "360.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/19"
 title: "Verordnung vom 30. November 2001 über das Informationssystem der Bundeskriminalpolizei (JANUS-Verordnung)"
 lang: "de"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/19/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-19-20060401-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/19/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-19-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 über das Informationssystem der Bundeskriminalpolizei
 (JANUS-Verordnung)
-vom 30. November 2001 (Stand am 28. März 2006)
+vom 30. November 2001 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 11 Absatz 1, 12 Absatz 2, 13 Absatz 1 und 15
@@ -117,10 +117,9 @@ d.
 
 zur Bekämpfung des Menschenhandels nach dem Internationalen Übereinkommen vom 18. Mai 19047 zur Gewährleistung eines wirksamen Schutzes
 gegen das unter dem Namen «Mädchenhandel» bekannte verbrecherische
-Treiben, dem Internationalen Übereinkommen vom 4. Mai 19108 zur
-Bekämpfung des Mädchenhandels, dem Internationalen Übereinkommen
-vom 30. September 19219 zur Unterdrückung des Frauen- und Kinderhandels und dem Internationalen Abkommen vom 11. Oktober 193310 über die
-Unterdrückung des Handels mit volljährigen Frauen;
+Treiben, dem Internationalen Übereinkommen vom 4. Mai 19108 zur Bekämpfung des Mädchenhandels, dem Internationalen Übereinkommen vom
+30. September 19219 zur Unterdrückung des Frauen- und Kinderhandels und
+dem Internationalen Abkommen vom 11. Oktober 193310 über die Unterdrückung des Handels mit volljährigen Frauen;
 
 e.
 
@@ -136,8 +135,7 @@ StGB sowie den Artikeln 7 und 8 des ZentG;
 
 g.
 
-zur Bekämpfung der Geldwäscherei nach Artikel 340bis Absatz 1 StGB
-sowie den Artikeln 7 und 8 des ZentG;
+zur Bekämpfung der Geldwäscherei nach Artikel 340bis Absatz 1 StGB sowie den Artikeln 7 und 8 des ZentG;
 
 h.
 
@@ -165,6 +163,9 @@ der Staatsschutzkriminalität sowie zur Verfolgung der übrigen unter Artikel 34
 StGB aufgeführten Delikte notwendig sind, soweit diese in die Zuständigkeit des
 Bundes fallen. Diese Daten werden von den Daten gemäss den Absätzen 1 und 3
 getrennt bearbeitet. Ihre Bearbeitung richtet sich nach den Vorschriften des Bundesgesetzes vom 15. Juni 193413 über die Bundesstrafrechtspflege (BStP).
+2bis Im JANUS werden auch Daten bearbeitet, die vom Europäischen Polizeiamt
+(Europol) übermittelt werden. Die Bearbeitung dieser Daten richtet sich nach dem
+Abkommen vom 24. September 200414 zwischen der Schweizerischen Eidgenossenschaft und dem Europäischen Polizeiamt.15
 3 Die kantonalen Strafverfolgungsbehörden und die kriminalpolizeilichen Dienste
 
 der Kantone können im Subsystem «Journal» des JANUS Daten zur Bekämpfung
@@ -178,17 +179,17 @@ Struktur des JANUS
 Das JANUS setzt sich aus folgenden Subsystemen zusammen:
 
 13
+14
+15
 
 a.
 
 «Personen und Vorgänge» (PV); darin werden Daten und Informationen
-über Personen und die sie betreffenden Vorgänge registriert, die aus Vorermittlungen, gerichtspolizeilichen Ermittlungsverfahren oder allgemein
-zugänglichen Quellen gewonnen wurden;
+über Personen und die sie betreffenden Vorgänge registriert, die aus Vorermittlungen, gerichtspolizeilichen Ermittlungsverfahren oder allgemein zugänglichen Quellen gewonnen wurden;
 
 b.
 
-«Journal» (JO); darin werden Informationen aus Vorermittlungen, aus
-gerichtspolizeilichen Ermittlungsverfahren oder aus allgemein zugänglichen
+«Journal» (JO); darin werden Informationen aus Vorermittlungen, aus gerichtspolizeilichen Ermittlungsverfahren oder aus allgemein zugänglichen
 Quellen fallbezogen registriert (insbesondere Überwachungen des Fernmeldeverkehrs, Observationen, Ermittlungsjournale);
 
 c.
@@ -214,6 +215,17 @@ g.
 
 «Lagebericht» (LA); darin werden Berichte über die nationale und internationale Lage registriert;
 
+SR 312.0
+SR 0.360.268.2
+Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6707).
+
+3
+
+360.2
+
+Polizeikoordination und Dienstleistungen
+
 h.
 
 «Analysen» (AN); darin werden die Ergebnisse von Analyseaufträgen registriert;
@@ -221,14 +233,6 @@ h.
 i.
 
 «Blüte» (BL); darin werden sämtliche Falschgeldtypen und Fälschungstechniken registriert.
-
-SR 312.0
-
-3
-
-360.2
-
-Polizeikoordination und Dienstleistungen
 
 Art. 5
 
@@ -268,7 +272,7 @@ dazugehörigen Details bilden zusammen einen Datenblock.
 welche im Rahmen einer Vorermittlung, eines gerichtspolizeilichen Ermittlungsverfahrens nach Eröffnung durch die Untersuchungsbehörde oder aus allgemein
 zugänglichen Quellen erhoben worden sind, in drei entsprechend gekennzeichnete
 Kategorien unterteilt.
-Art. 5a14
+Art. 5a16
 
 Subsystem «Geschäfts- und Terminkontrolle» (GT)
 
@@ -279,6 +283,10 @@ Geschäfte beziehen, die natürliche und juristische Personen oder Objekte betre
 Es kann alle Mitteilungen beinhalten, insbesondere solche, die per Telefon, elektronischer Post und Briefpost an die Bundeskriminalpolizei gerichtet sind oder von ihr
 ausgehen.
 2 Es erlaubt den Zugriff auf:
+
+16
+
+4
 
 a.
 
@@ -294,24 +302,18 @@ zugänglichen Informationssystemen gemacht wurden;
 c.
 
 den Standort der Akten und Angaben über die Aktenausleihe.
-
-3 Die
-
-im Subsystem bearbeiteten Daten können nach Personen, Objekten oder
-Ereignissen klassifiziert werden. Sie können in anderen JANUS-Subsystemen bearbeitet werden, wenn die spezifischen Bestimmungen zu diesem Subsystem es erlauben. Daten, die nicht mit anderen Subsystemen verknüpft sind, werden drei Jahre
-nach deren Erfassung gelöscht.
-
-14
-
-4
-
 Eingefügt durch Ziff. I der V vom 10. März 2006 (AS 2006 941).
 
 JANUS-Verordnung
 
-Art. 6
-
 360.2
+
+3 Die im Subsystem bearbeiteten Daten können nach Personen, Objekten oder Er-
+
+eignissen klassifiziert werden. Sie können in anderen JANUS-Subsystemen bearbeitet werden, wenn die spezifischen Bestimmungen zu diesem Subsystem es erlauben.
+Daten, die nicht mit anderen Subsystemen verknüpft sind, werden drei Jahre nach
+deren Erfassung gelöscht.
+Art. 6
 
 Bearbeitete Daten
 
@@ -367,17 +369,16 @@ sein oder daraus Nutzen zu ziehen.
 JANUS Daten über Personen bearbeitet, die verdächtigt werden, entsprechende
 deliktische Aktivitäten auszuüben, darin verwickelt oder daran beteiligt zu sein oder
 daraus Nutzen zu ziehen.
-9 Zur Bekämpfung der Korruptionsdelikte nach den Artikeln 340 und 340bis Absatz
-
-1 StGB werden im JANUS Daten über Personen bearbeitet, die verdächtigt werden,
-entsprechende deliktische Aktivitäten auszuüben, darin verwickelt oder daran beteiligt zu sein oder daraus Nutzen zu ziehen.
-
 5
 
 360.2
 
 Polizeikoordination und Dienstleistungen
 
+9 Zur Bekämpfung der Korruptionsdelikte nach den Artikeln 340 und 340bis Absatz
+
+1 StGB werden im JANUS Daten über Personen bearbeitet, die verdächtigt werden,
+entsprechende deliktische Aktivitäten auszuüben, darin verwickelt oder daran beteiligt zu sein oder daraus Nutzen zu ziehen.
 10 Zur Bekämpfung der strafbaren Handlungen, die in die Zuständigkeit der kantonalen Behörden fallen, werden im JANUS Daten über Personen bearbeitet, die verdächtigt werden, entsprechende deliktische Aktivitäten auszuüben, darin verwickelt
 oder daran beteiligt zu sein oder daraus Nutzen zu ziehen.
 11 Daten von Drittpersonen, über welche keine Stammdaten angelegt worden sind,
@@ -392,21 +393,24 @@ Absätzen 1–10 bereits eröffneten Stamm, beziehungsweise Fall, in einem Zusam
 
 oder interkantonaler Ermittlungen im Sinne von Artikel 2 Buchstabe b des ZentG
 bearbeitet werden. Diese Daten werden in einer gesonderten Datenkategorie bearbeitet. Die Personen, die diese Daten erfasst haben, überprüfen sie spätestens drei Jahre
-nach deren Erfassung und vernichten sie, wenn sie nicht nach Massgabe der
-Absätze 1–13 bearbeitet werden können.15
+nach deren Erfassung und vernichten sie, wenn sie nicht nach Massgabe der Absätze 1–13 bearbeitet werden können.17
 Art. 7
 
 Herkunft der Daten
 
 Die im JANUS registrierten Daten stammen:
+
+17
+
+6
+
 a.
 
 von polizeilichen Ermittlungen des Bundes und der Kantone vor der Eröffnung eines gerichtspolizeilichen Ermittlungsverfahrens;
 
 b.
 
-von gerichtspolizeilichen Ermittlungen kantonaler Strafverfolgungs- und
-Polizeibehörden;
+von gerichtspolizeilichen Ermittlungen kantonaler Strafverfolgungs- und Polizeibehörden;
 
 c.
 
@@ -430,28 +434,22 @@ g.
 
 von allgemein zugänglichen Quellen.
 
+Eingefügt durch Ziff. I der V vom 10. März 2006 (AS 2006 941).
+
+JANUS-Verordnung
+
 Art. 8
+
+360.2
 
 Auskunftsrecht von betroffenen Personen
 
 Gesuche um Auskunft betreffend der im JANUS erfassten Daten nach ZentG richten
 sich nach Artikel 14 ZentG. Gesuche um Auskunft betreffend erfasste Daten nach
-Artikel 3 Absatz 2 richten sich nach Artikel 102bis BStP16.
-15
-16
-
-6
-
-Eingefügt durch Ziff. I der V vom 10. März 2006 (AS 2006 941).
-SR 312.0
-
-JANUS-Verordnung
-
+Artikel 3 Absatz 2 richten sich nach Artikel 102bis BStP18.
 Art. 9
 
-360.2
-
-Intranet JANUS und elektronische Post17
+Intranet JANUS und elektronische Post19
 
 1 Das Intranet JANUS ist ein geschlossenes und chiffriert betriebenes Kommuni-
 
@@ -462,7 +460,7 @@ Intranetdiensten;
 
 b.
 
-einer elektronischen Post.18
+einer elektronischen Post.20
 
 2 Das Bundesamt für Polizei (Bundesamt) stellt das Intranet JANUS nachfolgendem
 
@@ -489,7 +487,7 @@ Verwaltung und Ausbildung seiner Benützer beitragen.
 4 Die
 
 elektronische Post kann mit Ausnahme des Geschäftsinhalts des Intranet
-JANUS von der Bundeskriminalpolizei und anderen mit der Strafverfolgung betrauten Behörden benutzt werden, um einander Daten in sicherer Weise zu übermitteln.19
+JANUS von der Bundeskriminalpolizei und anderen mit der Strafverfolgung betrauten Behörden benutzt werden, um einander Daten in sicherer Weise zu übermitteln.21
 
 2. Abschnitt: Benützer und Zugriffsberechtigungen
 Art. 10
@@ -500,9 +498,10 @@ Zugriff im Allgemeinen
 
 wendig ist, durch ein Abrufverfahren Zugriff auf das JANUS:
 
-17
 18
 19
+20
+21
 
 a.
 
@@ -511,6 +510,17 @@ die Bundeskriminalpolizei;
 b.
 
 die Schweizerische Bundesanwaltschaft;
+
+SR 312.0
+Fassung gemäss Ziff. I der V vom 10. März 2006 (AS 2006 941).
+Fassung gemäss Ziff. I der V vom 10. März 2006 (AS 2006 941).
+Eingefügt durch Ziff. I der V vom 10. März 2006 (AS 2006 941).
+
+7
+
+360.2
+
+Polizeikoordination und Dienstleistungen
 
 c.
 
@@ -523,16 +533,6 @@ die Sektionen Analyse organisierte Kriminalität, Wirtschaftskriminalität und
 allgemeine Kriminalität sowie der Ausländerdienst des Dienstes für Analyse
 und Prävention;
 
-Fassung gemäss Ziff. I der V vom 10. März 2006 (AS 2006 941).
-Fassung gemäss Ziff. I der V vom 10. März 2006 (AS 2006 941).
-Eingefügt durch Ziff. I der V vom 10. März 2006 (AS 2006 941).
-
-7
-
-360.2
-
-Polizeikoordination und Dienstleistungen
-
 e.
 
 der Kontrolldienst des Bundesamtes (Kontrolldienst) und der Kontrolldienst
@@ -544,7 +544,7 @@ der Datenschutzberater des Bundesamtes;
 
 g.
 
-der Projektleiter und die Systemadministratoren.20
+der Projektleiter und die Systemadministratoren.22
 
 2 Den Stellen im Bundesamt, die keine Strafverfolgungsaufgaben wahrnehmen, aber
 
@@ -589,15 +589,7 @@ berechtigt sind.
 zeilichen Dienste und Strafverfolgungsbehörden, die dieses Verfahren selbst führen,
 Zugriff auf das Subsystem «Journal». Die im Bearbeitungsreglement bezeichneten
 Spezialisten der Bundeskriminalpolizei können ebenfalls auf diese Daten zugreifen.
-In besonders gelagerten Fällen können ihnen die für das Ermittlungsverfahren
-zuständigen kantonalen Behörden den Zugriff absprechen.
-3 Ist ein weiterer Kanton durch das Ermittlungsverfahren betroffen, können die Bun-
-
-deskriminalpolizei oder die zuständige kantonale Dienststelle der entsprechenden
-Behörde jenes Kantons das Zugriffsrecht ebenfalls einräumen. Sie nehmen vorher
-mit den für das Ermittlungsverfahren zuständigen kantonalen Behörden Kontakt auf.
-
-20
+22
 
 8
 
@@ -606,6 +598,13 @@ Fassung gemäss Ziff. I der V vom 10. März 2006 (AS 2006 941).
 JANUS-Verordnung
 
 360.2
+
+In besonders gelagerten Fällen können ihnen die für das Ermittlungsverfahren zuständigen kantonalen Behörden den Zugriff absprechen.
+3 Ist ein weiterer Kanton durch das Ermittlungsverfahren betroffen, können die Bun-
+
+deskriminalpolizei oder die zuständige kantonale Dienststelle der entsprechenden
+Behörde jenes Kantons das Zugriffsrecht ebenfalls einräumen. Sie nehmen vorher
+mit den für das Ermittlungsverfahren zuständigen kantonalen Behörden Kontakt auf.
 
 3. Abschnitt: Datenbearbeitung
 Art. 12
@@ -622,7 +621,7 @@ Inhalts und bereits vorhandener Daten.
 
 den Kontrolldienst die Daten in den Subsystemen «Personen und Vorgänge» und
 «Journal» provisorisch erfasst.
-Art. 12a21
+Art. 12a23
 
 Aktualität und Integrität der Daten
 
@@ -653,6 +652,16 @@ Informationen sowie alle übrigen, im System vorhandenen Daten.
 3 Mangelhafte Einträge werden vom Kontrolldienst korrigiert oder gelöscht. Wesent-
 
 liche Korrekturen und Löschungen teilt er der erfassenden Stelle vorgängig mit.
+23
+
+Eingefügt durch Ziff. I der V vom 10. März 2006 (AS 2006 941).
+
+9
+
+360.2
+
+Polizeikoordination und Dienstleistungen
+
 4 Der Kontrolldienst darf Einsicht in die kantonalen Dossiers verlangen, um die
 
 Einträge auf ihre Vereinbarkeit mit der vorliegenden Verordnung sowie mit den
@@ -660,17 +669,7 @@ Unterlagen hin zu überprüfen.
 5 Das Bundesamt regelt die Einzelheiten der Datenkontrolle im Bearbeitungsregle-
 
 ment.
-
-21
-
-Eingefügt durch Ziff. I der V vom 10. März 2006 (AS 2006 941).
-
-9
-
-360.2
 Art. 14
-
-Polizeikoordination und Dienstleistungen
 
 Periodische Gesamtüberprüfung der Daten in den Subsystemen
 «Personen und Vorgänge» und «Journal»
@@ -693,7 +692,7 @@ b.
 
 ob die Eintragungen in ihrer Gesamtheit pro Datenblock noch verhältnismässig und die Einträge insgesamt geeignet sind, eine Verdachtsgrundlage
 für weitere Abklärungen zu bilden. Sind diese Bedingungen nicht erfüllt,
-wird der gesamte Datenblock gelöscht.22
+wird der gesamte Datenblock gelöscht.24
 
 3 Angaben über Drittpersonen, die seit über drei Jahren registriert sind, ohne dass für
 
@@ -701,7 +700,7 @@ sie ein eigener Datenblock existiert, werden anlässlich der Gesamtüberprüfung
 anonymisiert, ausser wenn sie für ein konkretes Strafverfahren benötigt werden.
 Wenn solche Angaben zu Delikten im Bereich des organisierten Verbrechens in
 Bezug stehen, erfolgt die Anonymisierung, sofern die Daten seit über fünf Jahren
-registriert sind.23
+registriert sind.25
 Art. 15
 
 Schnittstellen
@@ -717,33 +716,31 @@ b.
 
 die Benützer in den Kantonen und beim Bund die in ihren Systemen enthaltenen Daten in das JANUS kopieren.
 
-2 Das Bundesamt regelt im Bearbeitungsreglement das Vorgehen im einzelnen.
+2 Das Bundesamt regelt im Bearbeitungsreglement das Vorgehen im Einzelnen.
 
-Art. 16
-
-Weitergabe von Daten an auskunftspflichtige Behörden
-
-1 Die Bundeskriminalpolizei kann, soweit dies zur Erlangung der von ihr benötigten
-
-Auskünfte und zur Begründung ihrer Amtshilfeersuchen nötig ist, im JANUS
-gespeicherte Personendaten an die folgenden, nach Artikel 4 ZentG zur Zusammenarbeit verpflichteten Behörden weitergeben:24
-a.
-
-22
-23
 24
+25
 
 10
 
-den Strafverfolgungsbehörden; insbesondere den Staatsanwaltschaften,
-Untersuchungsrichtern, Rechtshilfebehörden und den Organen der gerichtlichen Polizei des Bundes und der Kantone;
-Fassung gemäss Ziff. I der V vom 10. März 2006 (AS 2006 941).
 Fassung gemäss Ziff. I der V vom 10. März 2006 (AS 2006 941).
 Fassung gemäss Ziff. I der V vom 10. März 2006 (AS 2006 941).
 
 JANUS-Verordnung
 
+Art. 16
+
 360.2
+
+Weitergabe von Daten an auskunftspflichtige Behörden
+
+1 Die Bundeskriminalpolizei kann, soweit dies zur Erlangung der von ihr benötigten
+
+Auskünfte und zur Begründung ihrer Amtshilfeersuchen nötig ist, im JANUS gespeicherte Personendaten an die folgenden, nach Artikel 4 ZentG zur Zusammenarbeit verpflichteten Behörden weitergeben:26
+a.
+
+den Strafverfolgungsbehörden; insbesondere den Staatsanwaltschaften, Untersuchungsrichtern, Rechtshilfebehörden und den Organen der gerichtlichen
+Polizei des Bundes und der Kantone;
 
 b.
 
@@ -776,8 +773,7 @@ anderen Behörden, die für Bewilligungen im Zusammenhang mit dem Verkehr mit be
 
 2 Darüber hinaus kann die Bundeskriminalpolizei im JANUS gespeicherte Perso-
 
-nendaten folgenden Behörden zur Unterstützung deren gesetzlicher Aufgaben
-unaufgefordert oder auf begründete Anfrage hin weitergeben:
+nendaten folgenden Behörden zur Unterstützung deren gesetzlicher Aufgaben unaufgefordert oder auf begründete Anfrage hin weitergeben:
 a.
 
 den Behörden nach Absatz 1 Buchstabe a für deren Strafverfahren, gerichtspolizeiliche Ermittlungs- und Rechtshilfeverfahren;
@@ -793,31 +789,30 @@ den Behörden nach Absatz 1 Buchstabe d für die Wahrnehmung fremdenpolizeiliche
 3 Der Umfang und die Voraussetzungen der Auskunftspflichten sowie der Anfragen
 
 von Behörden nach Absatz 2 ergeben sich sinngemäss aus Artikel 4 Absätze 2–4 der
-Verordnung vom 30. November 200125 über die Wahrnehmung der kriminalpolizeilichen Aufgaben im Bundesamt für Polizei.
+Verordnung vom 30. November 200127 über die Wahrnehmung der kriminalpolizeilichen Aufgaben im Bundesamt für Polizei.
+
+26
+27
+
+Fassung gemäss Ziff. I der V vom 10. März 2006 (AS 2006 941).
+SR 360.1
+
+11
+
+360.2
 Art. 17
+
+Polizeikoordination und Dienstleistungen
 
 Weitergabe von Daten an weitere Empfänger
 
 1 Die Bundeskriminalpolizei kann, soweit dies zur Erlangung der von ihr benötigten
 
-Auskünfte und zur Begründung ihrer Amtshilfeersuchen nötig ist, im JANUS
-gespeicherte Personendaten folgenden weiteren Empfängern bekanntgeben:26
+Auskünfte und zur Begründung ihrer Amtshilfeersuchen nötig ist, im JANUS gespeicherte Personendaten folgenden weiteren Empfängern bekannt geben:28
 a.
-
-25
-26
 
 den Behörden anderer Länder, welche Strafverfolgungs- und Polizeifunktionen wahrnehmen, sofern die Voraussetzungen nach Artikel 13 Absatz 2
 ZentG erfüllt sind;
-
-SR 360.1
-Fassung gemäss Ziff. I der V vom 10. März 2006 (AS 2006 941).
-
-11
-
-360.2
-
-Polizeikoordination und Dienstleistungen
 
 b.
 
@@ -866,15 +861,15 @@ durch Personen im Ausland;
 
 l.
 
-nichtstaatlichen Organisationen, namentlich solchen, die sich für die
-Bekämpfung der kommerziellen sexuellen Ausbeutung einsetzen, soweit es
-um die Verhinderung und Aufdeckung spezieller Kriminalitätsformen geht;
+nichtstaatlichen Organisationen, namentlich solchen, die sich für die Bekämpfung der kommerziellen sexuellen Ausbeutung einsetzen, soweit es um
+die Verhinderung und Aufdeckung spezieller Kriminalitätsformen geht;
 
 m. den Aufsichtsbehörden des Bundes und der Kantone.
 2 Darüber hinaus kann die Bundeskriminalpolizei im JANUS gespeicherte Perso-
 
-nendaten folgenden Behörden zur Unterstützung deren gesetzlicher Aufgaben
-unaufgefordert oder auf begründete Anfrage hin weitergeben:
+nendaten folgenden Behörden zur Unterstützung deren gesetzlicher Aufgaben unaufgefordert oder auf begründete Anfrage hin weitergeben:
+
+28
 
 12
 
@@ -889,6 +884,12 @@ welche Strafverfolgungs- und Polizeiaufgaben wahrnehmen (namentlich
 EUROPOL und INTERPOL), für die Bearbeitung konkreter Fälle, sofern die
 Voraussetzungen nach Artikel 13 Absatz 2 ZentG erfüllt sind;
 
+Fassung gemäss Ziff. I der V vom 10. März 2006 (AS 2006 941).
+
+JANUS-Verordnung
+
+360.2
+
 c.
 
 den Finanzbehörden des Bundes und der Kantone für deren gerichtspolizeiliche Ermittlungen im Fiskalbereich;
@@ -902,13 +903,9 @@ e.
 
 der Eidgenössischen Bankenkommission zur Unterstützung derer Aufsichtstätigkeit im Rahmen der Banken-, Börsen- und Anlagefondsgesetzgebung, soweit es sich um gesicherte Informationen handelt, die für ein Verfahren benötigt werden oder ein solches in Gang setzen können;
 
-JANUS-Verordnung
-
-360.2
-
 f.
 
-der Kontrollstelle für Geldwäscherei zur Unterstützung derer Aufsichtstätigkeit im Rahmen des Geldwäschereigesetzes vom 10. Oktober 199727, soweit
+der Kontrollstelle für Geldwäscherei zur Unterstützung derer Aufsichtstätigkeit im Rahmen des Geldwäschereigesetzes vom 10. Oktober 199729, soweit
 es sich um gesicherte Informationen handelt, die für ein Verfahren benötigt
 werden oder ein solches in Gang setzen können;
 
@@ -923,17 +920,15 @@ von Artikel 2 Absatz 4 Buchstaben c und d des BWIS betrauten Bundesbehörden fü
 
 3 Zur Erfüllung ihrer Kontrollfunktionen werden den Aufsichtsbehörden des Bundes
 
-und der Kantone sowie dem Eidgenössischen Datenschutzbeauftragten auf Verlangen alle Personendaten bekanntgegeben.
+und der Kantone sowie dem Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten30 auf Verlangen alle Personendaten bekannt gegeben.
 Art. 18
 
 Weitere Bestimmungen zur Datenweitergabe
 
-1 Bei
+1 Bei der Weitergabe von Daten aus dem JANUS sind Verwertungsverbote zu be-
 
-der Weitergabe von Daten aus dem JANUS sind Verwertungsverbote zu
-beachten. Die Bundeskriminalpolizei darf Daten über Asylsuchende, anerkannte
+achten. Die Bundeskriminalpolizei darf Daten über Asylsuchende, anerkannte
 Flüchtlinge und vorläufig Aufgenommene erst nach Rücksprache mit dem zuständigen Bundesamt an ausländische Staaten weitergeben.
-
 2 Die
 
 Bundeskriminalpolizei verweigert eine Weitergabe von Daten aus dem
@@ -949,6 +944,19 @@ Bundeskriminalpolizei muss über diese Datenweitergabe informiert werden.
 
 und die Aktualität der Daten aus dem JANUS in Kenntnis zu setzen. Sie dürfen die
 Daten nur zu dem Zweck verwenden, für den sie ihnen weitergegeben werden. Sie
+29
+30
+
+SR 955.0
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+
+13
+
+360.2
+
+Polizeikoordination und Dienstleistungen
+
 sind auf die Verwendungsbeschränkung und darauf hinzuweisen, dass sich die Bundeskriminalpolizei vorbehält, Auskunft über die vorgenommene Verwendung zu
 verlangen.
 5 Die Weitergabe sowie Empfänger, Gegenstand und Grund des Auskunftsersuchens
@@ -962,16 +970,6 @@ Bearbeitung von Daten in externen Analysesystemen
 
 und dort zur Durchführung eines Analyseauftrages bearbeitet werden, der inhaltlich
 und zeitlich:
-27
-
-SR 955.0
-
-13
-
-360.2
-
-Polizeikoordination und Dienstleistungen
-
 a.
 
 von der Leitung der Bundeskriminalpolizei festzulegen ist; ein solcher Auftrag darf nur von dafür eigens ermächtigten Spezialisten der Bundeskriminalpolizei ausgeführt werden. Für Datenüberführungen, die den blossen
@@ -1001,14 +999,25 @@ diese neue Frist erst nach Ablauf der Gesamtaufbewahrungsdauer ab, wird letztere
 entsprechend verlängert.
 3 Die vorgängige Löschung nach den Artikeln 13 und 14 bleibt vorbehalten.
 
-Art. 2128
+Art. 2131
 
 Mitteilung der Löschung von Daten
 
 Werden Daten im JANUS gelöscht, ausgenommen bei Daten über Drittpersonen
 (Art. 14 Abs. 3), so sind die erfassenden Stellen vom Kontrolldienst vorgängig
 darüber zu informieren.
+
+31
+
+14
+
+Fassung gemäss Ziff. I der V vom 10. März 2006 (AS 2006 941).
+
+JANUS-Verordnung
+
 Art. 22
+
+360.2
 
 Anbietepflicht an das Bundesarchiv
 
@@ -1021,26 +1030,16 @@ persönlichen Dossier gehören. Dieses Angebot erfolgt spätestens, nachdem der 
 dazugehörige Vorgang oder das letzte dazugehörige Detail im JANUS gelöscht
 worden ist.
 
-28
-
-14
-
-Fassung gemäss Ziff. I der V vom 10. März 2006 (AS 2006 941).
-
-JANUS-Verordnung
-
-360.2
-
 4. Abschnitt: Organisatorische Massnahmen
-Art. 2329
+Art. 2332
 
 Datensicherheit
 
 Für die Gewährleistung der Datensicherheit gelten die Verordnung vom 14. Juni
-199330 zum Bundesgesetz über den Datenschutz, die Bundesinformatikverordnung
-vom 26. September 200331 sowie die Empfehlungen des Informatikstrategieorgans
+199333 zum Bundesgesetz über den Datenschutz, die Bundesinformatikverordnung
+vom 26. September 200334 sowie die Empfehlungen des Informatikstrategieorgans
 Bund.
-Art. 2432
+Art. 2435
 
 Protokollierung
 
@@ -1073,6 +1072,23 @@ Finanzierung
 1 Der Bund finanziert den Datentransport bis zum zentralen Anschlusspunkt bei den
 
 Kantonen.
+
+32
+33
+34
+35
+
+Fassung gemäss Ziff. I der V vom 10. März 2006 (AS 2006 941).
+SR 235.11
+SR 172.010.58
+Fassung gemäss Ziff. I der V vom 10. März 2006 (AS 2006 941).
+
+15
+
+360.2
+
+Polizeikoordination und Dienstleistungen
+
 2 Die Kantone übernehmen:
 
 a.
@@ -1093,33 +1109,17 @@ von den Kantonen verwendeten Endgeräte müssen den technischen Vorschriften des
 
 2 Das Bundesamt regelt die Einzelheiten im Bearbeitungsreglement.
 
-29
-30
-31
-32
-
-Fassung gemäss Ziff. I der V vom 10. März 2006 (AS 2006 941).
-SR 235.11
-SR 172.010.58
-Fassung gemäss Ziff. I der V vom 10. März 2006 (AS 2006 941).
-
-15
-
-360.2
-
-Polizeikoordination und Dienstleistungen
-
 5. Abschnitt: Schlussbestimmungen
 Art. 29
 
 Aufhebung bisherigen Rechts
 
-Die JANUS-Verordnung vom 17. Mai 200033 wird aufgehoben.
+Die JANUS-Verordnung vom 17. Mai 200036 wird aufgehoben.
 Art. 30
 
 Änderung bisherigen Rechts
 
-Die Verordnung vom 16. März 199834 über die Meldestelle für Geldwäscherei wird
+Die Verordnung vom 16. März 199837 über die Meldestelle für Geldwäscherei wird
 wie folgt geändert:
 Art. 3 Abs. 1 Bst. d
 ...
@@ -1129,8 +1129,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
-33
-34
+36
+37
 
 16
 
@@ -1141,9 +1141,9 @@ Anhang Ziff. II 6. AS 2004 4181 Art. 30]
 JANUS-Verordnung
 
 360.2
-Anhänge 1 und 235
+Anhänge 1 und 238
 
-35
+38
 
 Die Anhänge 1 und 2 zu dieser V und ihre Änd. werden in der Amtlichen und
 Systematischen Sammlung des Bundesrechts nicht veröffentlicht. Separatdrucke sind
