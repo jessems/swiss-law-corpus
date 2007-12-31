@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679"
 title: "Legge federale del 1<sup>o</sup> luglio 1966 sulla protezione della natura e del paesaggio (LPN)"
 short: "LPN"
 lang: "it"
-version: "2007-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20071201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1637_1694_1679-20071201-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1637_1694_1679-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione della natura e del paesaggio
 451
 
 (LPN)1
-del 1° luglio 1966 (Stato 1° dicembre 2007)
+del 1° luglio 1966 (Stato 1° gennaio 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 24sexies della Costituzione federale2;3
@@ -577,56 +577,54 @@ Promovimento della protezione della natura,
 della protezione del paesaggio e della conservazione
 dei monumenti storici da parte della Confederazione
 e provvedimenti federali39
-Art. 13
-Sussidi per la
-conservazione
-d’oggetti
-meritevoli di
-protezione
+Art. 1340
+Aiuti finanziari
+per la conservazione d’oggetti
+meritevoli
+di protezione
 
 1 La Confederazione può promuovere la protezione della natura e del
 
-paesaggio e la conservazione dei monumenti storici assegnando sussidi
-sino al 35 per cento delle spese per la conservazione e la manutenzione
-di paesaggi, località caratteristiche, luoghi storici, rarità naturali e
-monumenti culturali meritevoli di protezione, nonché per le acquisizioni e i lavori d’esplorazione e di documentazione necessari.40 Il
-sussidio è assegnato solamente se anche il Cantone contribuisce equamente alle spese. L’aliquota del sussidio è determinata secondo l’importanza dell’oggetto da proteggere (art. 4), l’ammontare delle spese e
-la capacità finanziaria del Cantone.41
-1bis L’aliquota del sussidio può essere elevata al massimo fino al 45 per
-cento delle spese se è dimostrato che l’aliquota prevista al capoverso 1
-non permette di finanziare i provvedimenti indispensabili.42
-2 L’assegnazione del sussidio può essere subordinata a condizioni per
+paesaggio e la conservazione dei monumenti storici assegnando ai
+Cantoni, nei limiti dei crediti stanziati e sulla base di accordi di programma, aiuti finanziari globali per la conservazione, l’acquisizione e
+la manutenzione di paesaggi, località caratteristiche, luoghi storici,
+rarità naturali e monumenti culturali meritevoli di protezione, nonché
+per i relativi lavori d’esplorazione e di documentazione.
+2 In casi eccezionali la Confederazione può accordare, mediante deci-
 
-la conservazione, manutenzione e cura dell’oggetto e delle sue adiacenze.
-3 I provvedimenti di protezione e di manutenzione prescritti costituiscono restrizioni di diritto pubblico della proprietà (art. 702 CC43).
+sione formale, aiuti finanziari a singoli progetti che richiedono una sua
+valutazione.
+3 L’importo degli aiuti finanziari è determinato in funzione dell’im-
+
+portanza degli oggetti da proteggere e dell’efficacia dei provvedimenti.
+4 Gli aiuti finanziari sono accordati soltanto se i provvedimenti sono
+
+attuati in modo economico e competente.
+5 I provvedimenti di protezione e di manutenzione prescritti costitui-
+
+scono restrizioni di diritto pubblico della proprietà (art. 702 CC41).
 Essi vincolano i proprietari fondiari interessati e devono essere menzionati nel registro fondiario su notificazione del Cantone. Il Consiglio
-federale disciplina le deroghe all’obbligo della menzione.44
-4 I Cantoni esaminano e valutano i singoli progetti e li attuano per fasi.
-Su questa base la Confederazione e i Cantoni stabiliscono un piano di
-finanziamento comune. Il Consiglio federale disciplina la procedura e
-la partecipazione dei Cantoni all’esecuzione dei suoi provvedimenti
-promozionali.45
+federale disciplina le deroghe all’obbligo della menzione.
+Art. 1442
+Sussidi alle
+associazioni
 
 39
 40
+
 41
 42
-43
-44
-45
+
+La Confederazione può assegnare sussidi alle associazioni di protezione della natura, di protezione del paesaggio o di conservazione dei
+monumenti storici aventi un’importanza nazionale, per le spese cagionate dalla loro opera nell’interesse pubblico.
 
 Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996
 (RU 1996 214 224; FF 1991 III 897).
-Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996
-(RU 1996 214 224; FF 1991 III 897).
-Nuovo testo giusta il n. I 421 della LF del 5 mag. 1977 su provvedimenti per equilibrare le
-finanze, in vigore dal 1° gen. 1978 (RU 1977 2249; FF 1977 I 793).
-Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996
-(RU 1996 214 224; FF 1991 III 897).
+Nuovo testo giusta il n. II 7 della LF del 6 ott. 2006 (Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in
+vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
 RS 210
-Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996
-(RU 1996 214 224; FF 1991 III 897).
-Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996
+Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996
 (RU 1996 214 224; FF 1991 III 897).
 
 9
@@ -635,14 +633,7 @@ Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996
 
 Protezione della natura e del paesaggio
 
-Art. 1446
-Sussidi alle
-associazioni
-
-La Confederazione può assegnare sussidi alle associazioni di protezione della natura, di protezione del paesaggio o di conservazione dei
-monumenti storici aventi un’importanza nazionale, per le spese cagionate dalla loro opera nell’interesse pubblico.
-Art. 14a47
-
+Art. 14a43
 Ricerca,
 formazione,
 relazioni
@@ -674,30 +665,34 @@ protezione
 1 La Confederazione può, mediante contratto o, qualora ciò non sia
 
 possibile, mediante espropriazione, acquistare o tutelare siti naturali,
-luoghi storici oppure rarità naturali e monumenti d’importanza nazionale. Può affidarne l’amministrazione a Cantoni, Comuni o associazioni.48
+luoghi storici oppure rarità naturali e monumenti d’importanza nazionale. Può affidarne l’amministrazione a Cantoni, Comuni o associazioni.44
 2 Per l’espropriazione è applicabile la legge federale del 20 giugno
-193049 sull’espropriazione.
+193045 sull’espropriazione.
 
 Art. 16
 Provvedimenti
 conservativi
 
+Allorché un pericolo imminente minacci un sito naturale secondo l’articolo 15, un luogo storico o un monumento culturale d’importanza
+nazionale, il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni oppure il Dipartimento federale
+dell’interno46 possono, con provvedimenti temporanei, sottoporlo alla
+protezione della Confederazione e far prendere le disposizioni conservative necessarie.47
+Art. 16a48
+
+Stanziamento
+dei sussidi
+
+43
+44
+45
 46
 47
 48
-49
-50
-51
 
 10
 
-Allorché un pericolo imminente minacci un sito naturale secondo l’articolo 15, un luogo storico o un monumento culturale d’importanza
-nazionale, il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni oppure il Dipartimento federale
-dell’interno50 possono, con provvedimenti temporanei, sottoporlo alla
-protezione della Confederazione e far prendere le disposizioni conservative necessarie.51
+L’Assemblea federale stanzia mediante decreto federale semplice crediti quadro di durata limitata per l’assegnazione di sussidi.
 
-Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996
-(RU 1996 214 224; FF 1991 III 897).
 Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996
 (RU 1996 214 224; FF 1991 III 897).
 Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996
@@ -707,25 +702,22 @@ Nuovo testo giusta il n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 198
 (RU 1988 254 257; FF 1985 II 1261).
 La designazione dell’unità amministrativa è stata adattata in applicazione
 dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
+Introdotto dal n. 9 dell’all. della LF del 5 ott. 1990 sui sussidi (RS 616.1). Nuovo testo
+giusta il n. II 7 della LF del 6 ott. 2006 (Nuova impostazione della perequazione
+finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1°
+gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
 
 451
 
 Legge federale
 
-Art. 16a52
-Assegnazione di
-sussidi
-
-L’Assemblea federale stabilisce, con il bilancio di previsione, l’importo massimo dei sussidi che possono essere assegnati durante l’anno
-di preventivo.
-Art. 1753
-
+Art. 1749
 Restituzione di
 sussidi
 
 Se un oggetto non è più meritevole di protezione, può essere chiesta la
 restituzione totale o parziale dei sussidi concessi.
-Art. 17a54
+Art. 17a50
 
 Perizie speciali
 
@@ -747,23 +739,28 @@ tenuto conto degli interessi agricoli e forestali degni di protezione.
 1bis Devono essere segnatamente protetti le zone ripuali, le praterie a
 carice e le paludi, le fitocenosi forestali rare, le siepi, i boschetti in terreni aperti, i prati secchi e altri siti che nell’equilibrio naturale hanno
 una funzione compensatrice o presentano condizioni favorevoli alle
-biocenosi.55
+biocenosi.51
 1ter Se, tenuto conto di tutti gli interessi, non è possibile evitare che gli
 
 interventi tecnici pregiudichino biotopi degni di protezione, chi opera
-l’intervento prende misure speciali onde assicurarne la migliore protezione possibile, il ripristino o una sostituzione confacente.56
+l’intervento prende misure speciali onde assicurarne la migliore protezione possibile, il ripristino o una sostituzione confacente.52
 2 Nella lotta contro gl’insetti, specialmente con sostanze velenose, si
 
 baderà a non compromettere le specie animali e vegetali meritevoli di
 protezione.
-52
-53
-54
-55
-56
+3 La Confederazione può promuovere, in luoghi idonei, la riacclima-
 
-Introdotto dal n. 9 dell’all. della LF del 5 ott. 1990 sui sussidi, in vigore dal 1° apr. 1991
-(RS 616.1).
+zione di specie che allo stato selvaggio sono estinte, o in pericolo
+d’estinguersi, in Svizzera.
+4 Sono riservate la legislazione federale sulla caccia e la protezione
+
+degli uccelli e quella sulla pesca.
+
+49
+50
+51
+52
+
 Nuovo testo giusta il n. 9 dell’all. della LF del 5 ott. 1990 sui sussidi, in vigore dal
 1° apr. 1991 (RS 616.1).
 Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996
@@ -779,14 +776,7 @@ dal 1° gen. 1985 (RS 814.01).
 
 Protezione della natura e del paesaggio
 
-3 La Confederazione può promuovere, in luoghi idonei, la riacclima-
-
-zione di specie che allo stato selvaggio sono estinte, o in pericolo
-d’estinguersi, in Svizzera.
-4 Sono riservate la legislazione federale sulla caccia e la protezione
-
-degli uccelli e quella sulla pesca.
-Art. 18a57
+Art. 18a53
 Biotopi
 d’importanza
 nazionale
@@ -802,9 +792,9 @@ provvedimenti e badano alla loro esecuzione.
 re i provvedimenti protettivi. Se un Cantone, nonostante diffida, non
 ordina tempestivamente i provvedimenti di protezione richiesti, il
 Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle
-comunicazioni58 può attuare direttamente i provvedimenti necessari e
+comunicazioni54 può attuare direttamente i provvedimenti necessari e
 addossare al Cantone una parte adeguata dei costi.
-Art. 18b59
+Art. 18b55
 Biotopi d’importanza regionale e
 locale e
 compensazione
@@ -818,23 +808,30 @@ d’importanza regionale e locale.
 insediamenti, i Cantoni provvedono a una compensazione ecologica
 con boschetti campestri, siepi, cespugli ripuali o altra vegetazione conforme alla natura e al sito. Deve essere tenuto conto degli interessi
 dell’utilizzazione agricola.
-Art. 18c60
+Art. 18c56
 Situazione dei
 proprietari
 fondiari e dei
 gestori
 
-57
-58
-59
-60
-
-12
-
 1 La protezione e la manutenzione dei biotopi sono assicurati possibil-
 
 mente in base ad accordi conclusi con i proprietari fondiari e i gestori e
 mediante un’adeguata utilizzazione agricola e forestale.
+2 I proprietari fondiari e i gestori che, nell’interesse della protezione
+
+perseguita, limitano l’utilizzazione attuale oppure forniscono una prestazione senza ricavarne un reddito economico corrispondente hanno
+diritto a un equo compenso.
+3 Se omette l’utilizzazione necessaria alla protezione perseguita, il pro-
+
+prietario fondiario deve tollerare l’utilizzazione da parte di terzi, ordinata dall’autorità.
+
+53
+54
+55
+56
+
+12
 
 Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988
 (RU 1988 254 257; FF 1985 II 1261).
@@ -849,35 +846,32 @@ Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988
 
 Legge federale
 
-2 I proprietari fondiari e i gestori che, nell’interesse della protezione
-
-perseguita, limitano l’utilizzazione attuale oppure forniscono una prestazione senza ricavarne un reddito economico corrispondente hanno
-diritto a un equo compenso.
-3 Se omette l’utilizzazione necessaria alla protezione perseguita, il pro-
-
-prietario fondiario deve tollerare l’utilizzazione da parte di terzi, ordinata dall’autorità.
 4 Se per conseguire la protezione perseguita è necessario acquistare
 
 terreni, i Cantoni hanno la facoltà d’espropriare. Nelle loro disposizioni d’esecuzione, possono dichiarare applicabile la legge federale del
-20 giugno 193061 sull’espropriazione, fermo stante che le opposizioni
+20 giugno 193057 sull’espropriazione, fermo stante che le opposizioni
 rimaste controverse sono decise dal governo cantonale. Se l’oggetto da
 proteggere si estende sul territorio di più Cantoni, è applicabile la
 legge federale sull’espropriazione.
-Art. 18d62
+Art. 18d58
 Finanziamento
 
-1 La Confederazione finanzia gli inventari dei biotopi d’importanza
+1 Nei limiti dei crediti stanziati e sulla base di accordi di programma,
 
-nazionale e contribuisce al finanziamento dei provvedimenti di protezione e di manutenzione accordando indennità che coprano il 60–90
-per cento delle spese. In casi eccezionali può assumersi le spese complessive.
-2 I Cantoni63 assumono le spese per la protezione e la manutenzione
-dei biotopi d’importanza regionale o locale e per la compensazione
-ecologica. La Confederazione vi partecipa con indennità fino al 50 per
-cento.
-3 Per la determinazione delle indennità secondo i capoversi 1 e 2, la
+la Confederazione accorda ai Cantoni indennità globali per la protezione e la manutenzione dei biotopi d’importanza nazionale, regionale
+e locale, nonché per la compensazione ecologica.
+2 In casi eccezionali, la Confederazione può accordare, mediante
+decisione formale, indennità a singoli progetti che richiedono una sua
+valutazione.
+3 L’importo delle indennità è determinato in funzione dell’importanza
 
-Confederazione tiene conto della capacità finanziaria dei Cantoni e del
-loro onere globale per la protezione delle zone palustri e dei biotopi.
+degli oggetti da proteggere e dell’efficacia dei provvedimenti.
+4 Le indennità sono accordate soltanto se i provvedimenti sono attuati
+
+in modo economico e competente.
+5 La Confederazione assume le spese per la designazione dei biotopi
+
+d’importanza nazionale.
 Art. 19
 Raccolta di
 piante selvatiche
@@ -886,10 +880,8 @@ d’animali;
 obbligo d’un
 permesso
 
-61
-62
-
-63
+57
+58
 
 La raccolta, a scopo di lucro, di piante selvatiche e la cattura d’animali
 viventi in libertà è sottoposta all’obbligo d’un permesso della competente autorità cantonale. Questa può restringere il permesso a specie,
@@ -900,10 +892,9 @@ specie protette.
 
 RS 711
 Introdotto dal n. I della LF del 19 giu. 1987 (RU 1988 254; FF 1985 II 1261). Nuovo testo
-giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 214 224;
-FF 1991 III 897).
-Testo rettificato dalla Commissione di redazione dell’Assemblea federale (art. 58, cpv. 1,
-LParl; RS 171.10).
+giusta il n. II 7 della LF del 6 ott. 2006 (Nuova impostazione della perequazione
+finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1°
+gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
 
 13
 
@@ -920,13 +911,13 @@ rari
 
 sotterramento, lo sradicamento, il trasporto, l’offerta in vendita, la vendita, la compera o la distruzione di piante rare. Può altresì prendere
 provvedimenti adeguati per proteggere specie animali minacciate o
-altrimenti meritevoli di protezione.64
+altrimenti meritevoli di protezione.59
 2 I Cantoni possono stabilire analoghi divieti per altre specie.
 3 Per motivi di protezione delle specie, il Consiglio federale può inol-
 
 tre vincolare a condizioni, limitare o vietare la produzione, la messa in
-commercio, l’importazione, l’esportazione e il transito di piante o prodotti vegetali.65
-Art. 2166
+commercio, l’importazione, l’esportazione e il transito di piante o prodotti vegetali.60
+Art. 2161
 Vegetazione
 ripuale
 
@@ -939,7 +930,7 @@ annientata.
 2 Nella misura consentita dalle circostanze, i Cantoni provvedono alla
 
 messa a dimora di vegetazione ripuale sulle rive che ne sono sprovviste o, per lo meno, alla realizzazione delle condizioni necessarie alla
-sua crescita.67
+sua crescita.62
 Art. 22
 Permessi
 straordinari
@@ -951,14 +942,14 @@ la cattura d’animali a scopo scientifico, didattico o terapeutico.
 2 Essa può autorizzare, per progetti che non possono essere realizzati
 
 altrove, la rimozione della vegetazione ripuale nei casi ammessi dalla
-legislazione sulla polizia delle opere idrauliche o da quella sulla protezione delle acque.68
+legislazione sulla polizia delle opere idrauliche o da quella sulla protezione delle acque.63
 
-64
-65
-66
-67
+59
+60
+61
+62
 
-68
+63
 
 14
 
@@ -982,8 +973,8 @@ Legge federale
 
 un altro atto normativo federale fondi la competenza di
 un’autorità federale di decidere circa un progetto, l’autorizzazione è
-rilasciata da questa autorità....69.70
-Art. 2371
+rilasciata da questa autorità....64.65
+Art. 2366
 Specie animali e
 vegetali estranee:
 autorizzazione
@@ -994,7 +985,7 @@ forestiere a un luogo o al Paese è necessario un permesso del Consiglio
 federale. Questa disposizione non concerne i chiusi, i giardini, i parchi
 né le aziende agricole e forestali.
 
-Capo IIIa:72
+Capo IIIa:67
 Paludi e zone palustri di particolare bellezza e
 d’importanza nazionale
 Art. 23a
@@ -1033,10 +1024,10 @@ interessati.
 4 La Confederazione finanzia l’inventariazione delle zone palustri di
 
 particolare bellezza e d’importanza nazionale.
-69
-70
-71
-72
+64
+65
+66
+67
 
 Per. abrogato dal n. I 3 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
 delle procedure d’approvazione dei piani (RU 1999 3071; FF 1998 2029).
@@ -1065,10 +1056,21 @@ scopi di protezione adeguati alle peculiarità delle zone palustri.
 
 di protezione. Prendono per tempo i provvedimenti di protezione e
 manutenzione appropriati. Gli articoli 18a capoverso 3 e 18c si applicano per analogia.
-3 La Confederazione accorda indennità pari al 60–90 per cento delle
+3 Nei limiti dei crediti stanziati e sulla base di accordi di programma,
 
-spese dei provvedimenti di protezione e manutenzione. Per determinare l’indennità tiene conto della capacità finanziaria dei Cantoni e del
-loro onere globale per la protezione delle zone palustri e dei biotopi.
+la Confederazione accorda ai Cantoni indennità globali per provvedimenti di protezione e manutenzione.68
+4 In
+
+casi eccezionali la Confederazione può accordare, mediante
+decisione formale, indennità a singoli progetti che richiedono una sua
+valutazione.69
+
+5 L’importo delle indennità è determinato in funzione dell’efficacia dei
+
+provvedimenti.70
+6 Le indennità sono accordate soltanto se i provvedimenti sono attuati
+
+in modo economico e competente.71
 Art. 23d
 Interventi di
 configurazione e
@@ -1083,6 +1085,17 @@ tipici delle zone medesime.
 2 Fermo restando il presupposto del capoverso 1, sono segnatamente
 
 ammissibili:
+
+68
+
+69
+
+70
+
+71
+
+16
+
 a.
 
 l’utilizzazione agricola e forestale;
@@ -1096,12 +1109,29 @@ c.
 
 misure per proteggere l’uomo da catastrofi naturali;
 
+Nuovo testo giusta il n. II 7 della LF del 6 ott. 2006 (Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
+in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+Introdotto dal n. II 7 della LF del 6 ott. 2006 (Nuova impostazione della perequazione
+finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal
+1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+Introdotto dal n. II 7 della LF del 6 ott. 2006 (Nuova impostazione della perequazione
+finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal
+1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+Introdotto dal n. II 7 della LF del 6 ott. 2006 (Nuova impostazione della perequazione
+finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal
+1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+
+451
+
+Legge federale
+
 d.
 
 gli impianti infrastrutturali occorrenti per l’applicazione delle
 lettere a a c.
 
-Capo IIIb:73 Parchi d’importanza nazionale
+Capo IIIb:72 Parchi d’importanza nazionale
 Art. 23e
 Definizione e
 categorie
@@ -1112,10 +1142,6 @@ parchi d’importanza nazionale sono territori con elevati valori
 naturali e paesaggistici.
 
 2 Si suddividono nelle seguenti categorie:
-
-73
-
-16
 
 a.
 
@@ -1128,13 +1154,6 @@ parco naturale regionale;
 c.
 
 parco naturale periurbano.
-
-Introdotto dal n. I della LF del 6 ott. 2006, in vigore dal 1° dic. 2007
-(RU 2007 5237 5240; FF 2005 1945).
-
-451
-
-Legge federale
 
 Art. 23f
 Parco nazionale
@@ -1174,11 +1193,23 @@ Art. 23g
 Parco naturale
 regionale
 
+72
+
 1 Un parco naturale regionale è un vasto territorio parzialmente urba-
 
 nizzato, che si contraddistingue in particolare per le sue caratteristiche
 di paesaggio naturale e rurale e presenta costruzioni ed impianti che si
 integrano nel contesto paesaggistico ed insediativo.
+
+Introdotto dal n. I della LF del 6 ott. 2006, in vigore dal 1° dic. 2007
+(RU 2007 5237 5240; FF 2005 1945).
+
+17
+
+451
+
+Protezione della natura e del paesaggio
+
 2 Il parco naturale regionale costituisce uno strumento per:
 
 a.
@@ -1205,12 +1236,6 @@ di tale funzione esso è inoltre utilizzato ai fini
 dell’educazione ambientale.
 
 3 Un parco naturale periurbano è costituito da:
-
-17
-
-451
-
-Protezione della natura e del paesaggio
 
 a.
 
@@ -1258,6 +1283,12 @@ servizi.
 3 Il marchio Parco e il marchio Prodotto sono conferiti a tempo deter-
 
 minato.
+18
+
+451
+
+Legge federale
+
 Art. 23k
 Aiuti finanziari
 
@@ -1280,12 +1311,6 @@ c.
 le misure sono economiche e vengono eseguite con perizia.
 
 2 L’entità degli aiuti finanziari dipende dall’efficacia delle misure.
-
-18
-
-451
-
-Legge federale
 
 Art. 23l
 Prescrizioni del
@@ -1323,7 +1348,7 @@ Grigioni
 
 1 Al parco nazionale già esistente nel Cantone dei Grigioni si applica
 
-la legge del 19 dicembre 198074 sul Parco nazionale.
+la legge del 19 dicembre 198073 sul Parco nazionale.
 2 La Confederazione può conferire il marchio Parco alla fondazione
 
 «Parco nazionale svizzero» già prima dell’eventuale ampliamento con
@@ -1332,31 +1357,9 @@ una zona periferica secondo l’articolo 23f capoverso 3 lettera b.
 
 tivato sulla base dell’articolo 23k.
 
-Capo IV:75 Disposizioni penali
-Art. 2476
-Delitti
-
-1 È punito con la detenzione fino a un anno o con la multa fino a
-
-100 000 franchi chiunque intenzionalmente e senza averne il diritto:
-a.77 distrugge o danneggia in modo grave una rarità naturale o un
-monumento protetti giusta la presente legge, un luogo storico
-protetto, un paesaggio naturale protetto oppure un biotopo protetto;
-
-74
-75
-
-76
-77
+73
 
 RS 454
-A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
-la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
-della LF del 13. dic. 2002 (RU 2006 3459).
-Nuovo testo giusta il n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988
-(RU 1988 254 257; FF 1985 II 1261).
-Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996
-(RU 1996 214 224; FF 1991 III 897).
 
 19
 
@@ -1364,60 +1367,60 @@ Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 199
 
 Protezione della natura e del paesaggio
 
+Capo IV:74 Disposizioni penali
+Art. 2475
+Delitti
+
+1 È punito con la detenzione fino a un anno o con la multa fino a
+
+100 000 franchi chiunque intenzionalmente e senza averne il diritto:
+a.76 distrugge o danneggia in modo grave una rarità naturale o un
+monumento protetti giusta la presente legge, un luogo storico
+protetto, un paesaggio naturale protetto oppure un biotopo protetto;
 b.
 
 dissoda, sotterra o annienta altrimenti la vegetazione ripuale ai
 sensi dell’articolo 21.
 
-c.78 distrugge o danneggia in modo grave una rarità naturale o antichità sotterrate di pregio scientifico79 (art. 724 cpv. 1 Codice
-civile svizzero, CC80).
-d.81 importa o esporta, fa transitare nel Paese o entra in possesso di
+c.77 distrugge o danneggia in modo grave una rarità naturale o antichità sotterrate di pregio scientifico78 (art. 724 cpv. 1 Codice
+civile svizzero, CC79).
+d.80 importa o esporta, fa transitare nel Paese o entra in possesso di
 piante o prodotti vegetali menzionati negli allegati I–III della
-Convenzione del 3 marzo 197382 sul commercio internazionale
+Convenzione del 3 marzo 197381 sul commercio internazionale
 delle specie di fauna e di flora selvatiche minacciate di estinzione violandone le disposizioni.
 2 Se l’autore ha agito per negligenza, la pena è dell’arresto o della
 
 multa fino a 40 000 franchi.
-Art. 24a83
+Art. 24a82
 Contravvenzioni
 
 È punito con la multa fino a 20 000 franchi chiunque:
 a.
 
-disattende una condizione o un onere che, richiamata la presente disposizione penale, gli sono imposti nell’assegnazione
-di un sussidio federale;
+74
 
-b.84 contravviene a una disposizione esecutiva emanata in virtù
-degli articoli 16, 18, 18a, 18b, 18c, 19, 20, 23c, 23d e 25a e la
-cui violazione è stata dichiarata punibile.
-c.
-
-senza averne diritto compie un atto sottoposto all’obbligo di un
-permesso giusta gli articoli 19, 22 capoverso 1 o 23.
-
-Art. 24b85
-Applicazione a
-persone
-giuridiche e a
-società
-commerciali
+75
+76
+77
 
 78
-
 79
 80
 81
 82
-83
-84
-85
-86
 
 20
 
-Sono applicabili gli articoli 6 e 7 della legge federale del 22 marzo
-197486 sul diritto penale amministrativo.
+disattende una condizione o un onere che, richiamata la presente disposizione penale, gli sono imposti nell’assegnazione
+di un sussidio federale;
 
+A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
+la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
+della LF del 13. dic. 2002 (RU 2006 3459).
+Nuovo testo giusta il n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988
+(RU 1988 254 257; FF 1985 II 1261).
+Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996
+(RU 1996 214 224; FF 1991 III 897).
 Introdotta dal n. I della LF del 24 mar. 1995 (RU 1996 214; FF 1991 III 897). Nuovo testo
 giusta l’art. 32 n. 4 della L del 20 giu. 2003 sul trasferimento dei beni culturali, in vigore
 dal 1° giu. 2005 (RS 444.1).
@@ -1429,59 +1432,66 @@ Introdotta dal n. I della LF del 21 giu. 1996, in vigore dal 1° lug. 1997
 RS 0.453
 Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988
 (RU 1988 254 257; FF 1985 II 1261).
-Nuovo testo giusta il n. I della LF del 21 giu. 1996, in vigore dal 1° lug. 1997
-(RU 1997 1152 1153; FF 1995 IV 589)
-Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988
-(RU 1988 254 257; FF 1985 II 1261).
-RS 313.0
 
 451
 
 Legge federale
 
-Art. 24c87
+b.83 contravviene a una disposizione esecutiva emanata in virtù
+degli articoli 16, 18, 18a, 18b, 18c, 19, 20, 23c, 23d e 25a e la
+cui violazione è stata dichiarata punibile.
+c.
+
+senza averne diritto compie un atto sottoposto all’obbligo di un
+permesso giusta gli articoli 19, 22 capoverso 1 o 23.
+
+Art. 24b84
+Applicazione a
+persone
+giuridiche e a
+società
+commerciali
+
+Sono applicabili gli articoli 6 e 7 della legge federale del 22 marzo
+197485 sul diritto penale amministrativo.
+
+Art. 24c86
 Confisca
 
-È applicabile l’articolo 58 del Codice penale svizzero88 sulla confisca
+È applicabile l’articolo 58 del Codice penale svizzero87 sulla confisca
 degli oggetti e dei vantaggi pecuniari illecitamente ottenuti.
-Art. 24d89
+Art. 24d88
 
 Azione penale
 
 1 L’azione penale spetta ai Cantoni.
-2 L’Ufficio federale di veterinaria90 persegue e punisce i reati di cui
+2 L’Ufficio federale di veterinaria89 persegue e punisce i reati di cui
 
 all’articolo 24 capoverso 1 lettera d conformemente alla legge federale
-del 22 marzo 197491 sul diritto penale amministrativo. Se, nel contempo, vi è infrazione doganale, l’inchiesta è condotta dall’Amministrazione delle dogane che emana anche il decreto penale con
-procedura abbreviata.92
-Art. 24e93
+del 22 marzo 197490 sul diritto penale amministrativo. Se, nel contempo, vi è infrazione doganale, l’inchiesta è condotta dall’Amministrazione delle dogane che emana anche il decreto penale con
+procedura abbreviata.91
+Art. 24e92
 Ripristino
 
+83
+84
+85
+86
 87
 88
 89
 90
 91
 92
-93
 
 Indipendentemente da un procedimento penale, chiunque danneggia
 una rarità naturale o un monumento protetti giusta la presente legge,
-un luogo storico protetto, un paesaggio naturale protetto, un biotopo o
-la vegetazione ripuale protetti può essere obbligato a:
-a.
 
-annullare i provvedimenti presi illecitamente;
-
-b.
-
-assumersi i costi per la riparazione dei danni;
-
-c.
-
-fornire un adeguato risarcimento se i danni non possono essere
-riparati.
-
+Nuovo testo giusta il n. I della LF del 21 giu. 1996, in vigore dal 1° lug. 1997
+(RU 1997 1152 1153; FF 1995 IV 589)
+Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988
+(RU 1988 254 257; FF 1985 II 1261).
+RS 313.0
 Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988
 (RU 1988 254 257; FF 1985 II 1261).
 RS 311.0. Ora: art. 69.
@@ -1502,9 +1512,24 @@ FF 1991 III 897).
 
 Protezione della natura e del paesaggio
 
-Capo V: Organizzazione e informazione94
-Art. 2595
-Organizzazione96
+un luogo storico protetto, un paesaggio naturale protetto, un biotopo o
+la vegetazione ripuale protetti può essere obbligato a:
+a.
+
+annullare i provvedimenti presi illecitamente;
+
+b.
+
+assumersi i costi per la riparazione dei danni;
+
+c.
+
+fornire un adeguato risarcimento se i danni non possono essere
+riparati.
+
+Capo V: Organizzazione e informazione93
+Art. 2594
+Organizzazione95
 
 1 Il Consiglio federale designa una o più commissioni consultive per la
 
@@ -1513,7 +1538,7 @@ dei monumenti storici.
 2 I Cantoni designano i servizi incaricati della protezione della natura e
 
 del paesaggio e della conservazione dei monumenti storici.
-Art. 25a97
+Art. 25a96
 Informazione e
 consulenza
 
@@ -1528,72 +1553,74 @@ raccomandano misure appropriate di protezione e conserva-
 zione.
 
 Capo VI: Disposizioni finali
-Art. 25b98
+Art. 25b97
 Ripristino di
 paludi e zone
 palustri
+
+93
+94
+95
+96
+97
+
+22
 
 1 I Cantoni designano gli impianti, le costruzioni e le modifiche della
 
 configurazione del terreno realizzati dopo il 1° giugno 1983 nelle
 paludi e nelle zone palustri di particolare bellezza e d’importanza
 nazionale contrari agli scopi della protezione e non autorizzati con
-decisione passata in giudicata in base a zone d’utilizzazione corrispondenti alla legge federale del 22 giugno 197999 sulla pianificazione del
-territorio.
-2 Nella zona palustre di Rothenthurm i Cantoni di Svitto e Zugo desi-
-
-gnano gli impianti, le costruzioni e le modifiche della configurazione
-del terreno realizzati dopo il 1° giugno 1983 e rientranti nell’ambito
-d’applicazione della disposizione transitoria dell’articolo 24sexies capoverso 5 della Costituzione federale100.
-94
+decisione passata in giudicata in base a zone d’utilizzazione corrispon-
 
 Nuovo testo giusta il n. 1 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997
 (RU 1997 1155 1176; FF 1993 II 1213).
-95
 Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996
 (RU 1996 214 224; FF 1991 III 897).
-96
 Introdotto dal n. 1 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997
 (RU 1997 1155 1176; FF 1993 II 1213).
-97
 Introdotto dal n. 1 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997
 (RU 1997 1155 1176; FF 1993 II 1213).
-98
 Originariamente art. 25a. Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal
 1° feb. 1996 (RU 1996 214 224; FF 1991 III 897).
-99
-RS 700
-100 [CS 1 3; RU 1962 803, 1988 352]. Vedi ora l’art. 78 cpv. 5 della Cost. federale del
-18 apr. 1999 (RS 101).
-
-22
 
 451
 
 Legge federale
 
+denti alla legge federale del 22 giugno 197998 sulla pianificazione del
+territorio.
+2 Nella zona palustre di Rothenthurm i Cantoni di Svitto e Zugo desi-
+
+gnano gli impianti, le costruzioni e le modifiche della configurazione
+del terreno realizzati dopo il 1° giugno 1983 e rientranti nell’ambito
+d’applicazione della disposizione transitoria dell’articolo 24sexies capoverso 5 della Costituzione federale99.
 3 Il ripristino dello stato originario è disposto dall’autorità cantonale o
 
 federale che sarebbe competente per decidere circa l’autorizzazione o
 l’esecuzione di corrispondenti progetti. In caso di ripristino dello stato
 originario dev’essere osservato il principio della proporzionalità.
-Art. 25c101
+Art. 25c100
 Art. 26
 Entrata in
-vigore102
+vigore101
 
 Il Consiglio federale stabilisce il giorno dell’entrata in vigore della
 presente legge. Esso dà le disposizioni d’applicazione necessarie.
-Data dell’entrata in vigore: 1° gennaio 1967103
+Data dell’entrata in vigore: 1° gennaio 1967102
 
-101
+98
+99
 
-Introdotto dal n. 2 dell’all. alla L del 21 mar. 2003 sull’ingegneria genetica (RS 814.91).
+RS 700
+[CS 1 3; RU 1962 803, 1988 352]. Vedi ora l’art. 78 cpv. 5 della Cost. federale del
+18 apr. 1999 (RS 101).
+100 Introdotto dal n. 2 dell’all. alla L del 21 mar. 2003 sull’ingegneria genetica (RS 814.91).
 Abrogato dal n. 43 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
 con effetto dal 1° gen. 2007 (RS 173.32).
-102 Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996
+101 Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996
 (RU 1996 214 224; FF 1991 III 897).
-103 DCF del 27 dic. 1966 (RU 1966 1687)
+102 DCF del 27 dic. 1966 (RU 1966 1687)
 
 23
 
