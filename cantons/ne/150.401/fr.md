@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "150.401"
 title: "Règlement d'exécution de la loi sur le guichet sécurisé unique"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/61148/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/61149/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11562"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Règlement d'exécution
 de la loi sur le guichet sécurisé unique (RELGSU)
 
 Etat au
-24 mai 2006
+er
+1 janvier 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le guichet sécurisé unique (LGSU), du 28 septembre 20041);
@@ -37,9 +38,9 @@ septembre 2004.
 
 Exploitant
 
-Art. 2 Le service du traitement de l'information (ci-après: STI) est l'exploitant
-du guichet sécurisé unique (ci-après: GSU) et accomplit les tâches qui lui sont
-dévolues par la LGSU.
+Art. 23) Le service informatique de l'Entité neuchâteloise (ci-après: SIEN) est
+l'exploitant du guichet sécurisé unique (ci-après: GSU) et accomplit les tâches
+qui lui sont dévolues par la LGSU.
 
 Commission du
 GSU
@@ -74,12 +75,13 @@ préalablement un contrat de collaboration avec le Conseil d’Etat.
 Le contrat de collaboration précise les clauses organisationnelles, financières
 et techniques de collaboration entre l’autorité cantonale ou communale et
 l'Etat.
-
 FO 2004 No 101
 1)
 RSN 150.40
 2)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+3)
+Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
 
 1
 
@@ -110,7 +112,7 @@ collaborateur de la chancellerie d’Etat ou de l’administration communale.
 Légalisation d'une
 signature
 
-Art. 6 1La légalisation est la déclaration par laquelle un fonctionnaire ou un
+Art. 64) 1La légalisation est la déclaration par laquelle un fonctionnaire ou un
 officier public atteste l'authenticité d'une signature apposée sur un acte.
 2
 
@@ -121,7 +123,16 @@ La légalisation est faite à la suite de la signature.
 Ont seuls qualité pour légaliser:
 
 a) les notaires;
-b) les présidentes ou présidents des tribunaux de district.
+b) les présidentes ou présidents des tribunaux de district;
+c) la représentation suisse compétente pour les Suissesses et les Suisses de
+l’étranger.
+Apostille
+
+Art. 6a5) L’apposition de l’apostille sur les contrats signés conformément aux
+règles de la Convention de La Haye, du 5 octobre 19616) est autorisée pour les
+Suissesses et les Suisses de l’étranger habitant trop loin d’une représentation
+suisse.
+
 Conclusion du
 Art. 7
 contrat d’utilisation
@@ -140,6 +151,18 @@ d’utilisation.
 Un exemplaire du contrat d’utilisation est retourné à l'utilisateur et l'autre
 conservé à la chancellerie d’Etat pour inscription dans le registre des
 utilisateurs.
+
+4)
+5)
+6)
+
+2
+
+Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
+Introduit par A du 10 décembre 2007 (FO 2007 N° 94)
+RS 0.172.030.4
+
+150.401
 Droits d'accès
 a) chancellerie
 d'Etat
@@ -162,9 +185,6 @@ Art. 10 Les représentants légaux qui justifient de leur pouvoir de
 représentation auprès de la chancellerie d’Etat se voient délivrer des droits
 d'accès conformément aux articles 8 et 9 du présent règlement.
 
-2
-
-150.401
 Mandataires
 
 Art. 11 1Conformément à l’article 22, alinéa 3, LGSU, la procuration doit, si
@@ -224,6 +244,10 @@ procurations
 Art. 14 1Le registre des procurations du GSU contient au moins les
 indications suivantes:
 a) le mandataire;
+
+3
+
+150.401
 b) le mandant;
 c) la date de la procuration;
 d) le statut de la procuration;
@@ -237,9 +261,6 @@ l’exploitant et aux partenaires.
 Tout utilisateur peut demander à consulter les informations du registre qui le
 concernent.
 
-3
-
-150.401
 CHAPITRE 3
 Prestations
 Mise en
@@ -289,12 +310,15 @@ Aucune donnée personnelle associée aux transactions n'étant conservée,
 l'exploitant ne peut donner aucune information sur les données transmises par
 le GSU.
 
+4
+
+150.401
 CHAPITRE 5
 Sécurité
 Audit de sécurité
 
-Art. 17 1Le service de l'inspection des finances de l'Etat est chargé
-d'effectuer, au minimum tous les 2 ans, un audit de sécurité du GSU.
+Art. 177) 1Le contrôle cantonal des finances est chargé d’effectuer, au
+minimum tous les 4 ans, un audit de sécurité du GSU.
 2
 
 Le service de l’inspection des finances de l’Etat peut mandater un consultant
@@ -306,10 +330,6 @@ Les buts de l'audit sont notamment:
 a) d'effectuer des tests d'intrusion permettant de valider le niveau de sécurité
 d'accès au GSU;
 b) d'analyser les vulnérabilités et d’évaluer les menaces associées au GSU;
-
-4
-
-150.401
 c) d'effectuer une revue de l'architecture du GSU et des processus liés.
 4
 
@@ -366,6 +386,13 @@ sont:
 Les serveurs extrêmement sensibles au sens de l'article 16 LGSU
 
 a) les serveurs qui enregistrent les votes cryptés;
+7)
+
+Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
+
+5
+
+150.401
 b) les serveurs qui gèrent les données liées aux droits d'accès des utilisateurs
 du GSU.
 2
@@ -379,10 +406,6 @@ c) le rapport d'intervention, contresigné par les deux personnes autorisées,
 doit être déposé dans un délai de 15 jours auprès de la chancellerie d'Etat;
 d) les rapports d'intervention sont archivés durant 18 mois, puis détruits par la
 chancellerie d'Etat.
-
-5
-
-150.401
 Environnement
 
 Art. 20 L'environnement dans lequel est installée l'infrastructure sécurisée du
@@ -407,12 +430,12 @@ chancellerie d’Etat ou l'administration communale est gratuite.
 
 L'émolument perçu pour la légalisation de la signature par les notaires est
 déterminé par l'article 13 de l'arrêté fixant le tarif des émoluments des notaires,
-du 20 janvier 19823).
+du 20 janvier 19828).
 3
 
 L'émolument perçu pour la légalisation de la signature par les présidentes ou
 présidents des tribunaux de district est déterminé par l'article 23, lettre b, de
-l'arrêté concernant le tarif des frais de procédure, du 10 août 19834).
+l'arrêté concernant le tarif des frais de procédure, du 10 août 19839).
 
 Gestion
 administrative
@@ -439,11 +462,17 @@ aux utilisateurs, sur la base d'émoluments déterminés.
 
 Ces coûts font l'objet d'une réglementation spéciale.
 
-Emoluments dus Art. 24
-par les partenaires
+8)
+9)
 
-Le contrat de collaboration fixe les émoluments dus par le partenaire
-à l’exploitant.
+6
+
+RSN 166.31
+RSN 164.11
+
+150.401
+Emoluments dus Art. 24 Le contrat de collaboration fixe les émoluments dus par le partenaire
+par les partenaires à l’exploitant.
 
 CHAPITRE 7
 Dispositions finales
@@ -465,10 +494,5 @@ Le présent règlement entre en vigueur le 1er janvier 2005.
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
-3)
-4)
 
-6
-
-RSN 166.31
-RSN 164.11
+7
