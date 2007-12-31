@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "952.11"
 title: "Ausführungsreglement zum Gesetz über die öffentlichen Gaststätten und den Tanz"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/26699/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/26700/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5812"
 format: "pdf"
 ---
@@ -118,8 +118,8 @@ eine
 Aufenthaltsbewilligung;
 g) eine Bestätigung des Friedensgerichts, dass der Gesuchsteller nicht
 handlungsunfähig ist;
-h) ein Leumundszeugnis, ausgestellt von den Behörden der Gemeinden, in
-denen der Gesuchsteller während der beiden letzten Jahre Wohnsitz
+h) ein Leumundszeugnis, ausgestellt von den Behörden der Gemeinden,
+in denen der Gesuchsteller während der beiden letzten Jahre Wohnsitz
 hatte;
 i) eine Erklärung des Betreibungs- und des Konkursamtes der
 Wohngemeinden der letzten fünf Jahre, worin bestätigt wird, dass
@@ -144,6 +144,13 @@ ihres Heimatstaates ausgestellten, als gleichwertig anerkannten Dokumente
 oder notwendigen Bescheinigungen einreichen.
 3 Die Unterlagen nach Absatz 1 Bst. d, e, g, h, i, k und l dürfen bei ihrer
 Einreichung nicht älter als drei Monate sein.
+4 Ist die in Absatz 1 Bst. l aufgeführte berufliche Voraussetzung nicht von
+vornherein erfüllt, so muss der Gesuchsteller die obligatorische
+Ausbildung im Rahmen des nächsten Kurses, der nach der Erteilung des
+Patentes durchgeführt wird, nachholen. Wird der Gesuchsteller zum Kurs
+zugelassen und liegt eine entsprechende Bestätigung vor, so wird ihm ein
+provisorisches Patent erteilt, das grundsätzlich höchstens zwölf Monate
+lang gültig ist.
 Art. 5
 b) für einen im Umbau befindlichen Betrieb
 Ist das Aufnahmevermögen der der Öffentlichkeit zugänglichen
@@ -156,8 +163,11 @@ Bei der Übernahme eines laufenden Betriebes ist das Gesuch zusammen
 mit den Unterlagen und Auskünften nach Artikel 4 Bst. d–l schriftlich an
 das Amt zu richten.
 Art. 7
+
 d) für eine zeitweilige Veranstaltung
+
 1 Das Patentgesuch für eine zeitweilige Veranstaltung ist schriftlich an den
+
 Oberamtmann zu richten; folgende Auskünfte sind beizulegen:
 a) der genaue Standort und das Aufnahmevermögen der Veranstaltung;
 b) die Art, das Datum und die Dauer der Veranstaltung;
@@ -169,23 +179,18 @@ Art. 8
 
 Patentzusicherung
 
-Art. 9
-
-Erstellung des Dossiers
-
-1 Das Amt kontrolliert die eingereichten Unterlagen und Auskünfte und
-
-erstellt das für die Prüfung des Gesuches erforderliche Dossier.
-Auf Verlangen der Entscheidbehörde kann es weitere Auskünfte
-einholen.
-2
-
 4
 
 Öffentliche Gaststätten und Tanz – R
 
 952.11
 
+Art. 9
+Erstellung des Dossiers
+1 Das Amt kontrolliert die eingereichten Unterlagen und Auskünfte und
+erstellt das für die Prüfung des Gesuches erforderliche Dossier.
+2 Auf Verlangen der Entscheidbehörde kann es weitere Auskünfte
+einholen.
 Art. 10
 Fristen
 1 Bevor ein Patentgesuch für eine neue öffentliche Gaststätte oder für den
@@ -216,6 +221,13 @@ c) beim Bau- und Raumplanungsamt;
 d) beim kantonalen Feuerinspektorat;
 e) beim Amt für Umwelt.
 2 Es holt ausserdem die Stellungnahme ein:
+
+5
+
+Öffentliche Gaststätten und Tanz – R
+
+952.11
+
 a) des Freiburger Tourismusverbandes: für Hotels oder hotelähnliche
 Betriebe;
 b) des Tiefbauamts, wenn die Umstände es rechtfertigen.
@@ -223,12 +235,6 @@ Art. 14
 ...
 
 b) Stellungnahme der beratenden Kommission
-
-5
-
-Öffentliche Gaststätten und Tanz – R
-
-952.11
 
 Art. 15
 Im Umbau befindlicher Betrieb
@@ -259,6 +265,12 @@ Art. 18
 
 Patentzusicherung
 
+6
+
+Öffentliche Gaststätten und Tanz – R
+
+952.11
+
 3. KAPITEL
 Fachkenntnisse (Art. 31-35 GTG)
 1. ABSCHNITT
@@ -268,15 +280,7 @@ Art. 19 und 20 Praktikum
 Art. 21
 Kurs
 1 Wer die Prüfung zur Erlangung des Fähigkeitsausweises ablegen will,
-muss vorgängig den vom Wirteverein des Kantons Freiburg (Gastro-
-
-6
-
-Öffentliche Gaststätten und Tanz – R
-
-952.11
-
-Freiburg) in Zusammenarbeit mit dem Amt organisierten vollständigen
+muss vorgängig den vom Wirteverein des Kantons Freiburg (GastroFreiburg) in Zusammenarbeit mit dem Amt organisierten obligatorischen
 Fachkurs besucht haben.
 2 Der Kurs wird in den beiden Amtssprachen des Kantons erteilt.
 Art. 22
@@ -285,34 +289,23 @@ Befreiung vom Kurs
 a) aufgrund von Fähigkeitsausweisen oder Diplomen
 1 Vom Kurs gemäss Artikel 29 teilweise befreit ist, wer:
 a) einen von einem anderen Kanton ausgestellten Fähigkeitsausweis für
-die Leitung eines Gastgewerbebetriebes besitzt, der bestätigt, dass die
-betreffende Person eine den Ausbildungsrichtlinien der nationalen
-Berufsverbände entsprechende Prüfung abgelegt hat;
+die Leitung eines Gastgewerbe- oder Hotelbetriebes besitzt;
 b) Inhaber des Diploms einer Hotelfachschule, des eidgenössischen
 Wirtediploms oder des Gastronomie-Betriebsleiterdiploms ist;
 c) die eidgenössische Meisterprüfung als Küchenchef oder Oberkellner
 abgelegt hat;
-d) einen eidgenössischen Fähigkeitsausweis als Koch, Hotel-Fachassistent
-oder Service-Fachangestellter besitzt, oder wer die Prüfung in einem
-oder mehreren Modulen des Vorbereitungskurses für die Erlangung des
-kantonalen Fähigkeitsausweises zur Führung einer öffentlichen
-Gaststätte bestanden hat;
-e) eine Bäuerinnenausbildung mit eidgenössischem Diplom, eine
-Ausbildung als bäuerlich-hauswirtschaftliche Angestellte oder als
-Haushaltleiterin mit eidgenössischem Diplom absolviert hat; die
-Befreiung gilt für Tätigkeiten im Rahmen des ländlichen Tourismus.
-2 Die nach Absatz 1 Bst. a und b befreiten Personen müssen den nächsten
-auf die Erteilung des Patentes folgenden Kurs besuchen.
+d) …
+e) …
+2…
 3 Das Amt kann, in Berücksichtigung bereits früher erworbener
 Fähigkeitsausweise und Diplome, weitere Gründe für eine teilweise
 Befreiung vom Kurs vorsehen.
 Art. 22a b) aufgrund erworbener Berufserfahrung
-1 Vom Kurs gemäss Artikel 29 teilweise befreit ist, wer bereits eine
+Vom Kurs gemäss Artikel 29 teilweise befreit ist, wer bereits eine
 Tätigkeit im Hotel- oder Gastgewerbe ausgeübt hat. Es gelten folgende
 Voraussetzungen:
-a) ununterbrochene dreijährige Tätigkeit als Selbständiger oder als
-Betriebsleiter. Die betreffende Tätigkeit darf nicht länger als zehn
-Jahre vor Einreichung des Patentgesuches beendet worden sein;
+
+1
 
 7
 
@@ -320,6 +313,9 @@ Jahre vor Einreichung des Patentgesuches beendet worden sein;
 
 952.11
 
+a) ununterbrochene dreijährige Tätigkeit als Selbständiger oder als
+Betriebsleiter. Die betreffende Tätigkeit darf nicht länger als zehn
+Jahre vor Einreichung des Patentgesuches beendet worden sein;
 b) ununterbrochene zweijährige Tätigkeit als Selbständiger oder als
 Betriebsleiter, wenn der Begünstigte für die betreffende Tätigkeit eine
 vorherige Ausbildung nachweist, die durch ein vom Kanton oder von
@@ -346,8 +342,11 @@ c) in leitender Stellung mit kaufmännischen und/oder technischen
 Aufgaben und mit der Verantwortung für eine oder mehrere
 Abteilungen des Unternehmens.
 Art. 23
+
 Einschreibung
+
 1 Wer am Kurs teilnehmen will, muss sich mit dem offiziellen Formular
+
 beim Amt einschreiben und die in Artikel 4 Bst. e–k aufgezählten
 Unterlagen und Auskünfte beibringen.
 2 ...
@@ -355,7 +354,6 @@ Art. 24
 Aufnahme
 1 Das Amt überprüft das Dossier jedes Kandidaten und entscheidet über
 seine Aufnahme.
-2 Es teilt dem Kandidaten seinen Entscheid mit und informiert GastroFreiburg.
 
 8
 
@@ -363,16 +361,19 @@ seine Aufnahme.
 
 952.11
 
+2 Es
+
+teilt dem Kandidaten seinen Entscheid mit und informiert GastroFreiburg.
 Art. 25
 Anzahl der Kurse
-1 Der Kurs wird jeweils dreimal innert einer Periode von achtzehn Monaten
-unter der Leitung von Gastro-Freiburg in Zusammenarbeit mit dem Amt
-durchgeführt.
-2 Liegen nicht genügend Einschreibungen vor, so kann ein Kurs pro Jahr
-gestrichen werden.
+Je nach Anzahl Einschreibungen werden alljährlich zwei bis drei Kurse in
+Zusammenarbeit mit dem Amt durchgeführt.
 Art. 26
+
 Gebühren
+
 1 Die Einschreibegebühr unterliegt der Zustimmung des Amts und wird je
+
 nach Kurs festgesetzt.
 2 Der Kandidat muss sie vor Beginn des Kurses entrichten.
 3 Zieht sich ein Kandidat aus entschuldbaren Gründen wie ärztlich
@@ -394,49 +395,58 @@ wegen Krankheit oder Unfall länger als einen Tag abwesend ist.
 4 Bei einer längeren Abwesenheit ohne triftigen Grund erstellt GastroFreiburg einen Bericht zuhanden des Amtes. Dieses entscheidet über einen
 Ausschluss.
 Art. 28
-Vollständiges Programm
-Das Kursprogramm wird im Einvernehmen mit dem Amt ausgearbeitet. Es
-umfasst die folgenden sechs Module:
-a) Gesetz über die öffentlichen Gaststätten – Sicherheitsaspekte;
-b) Führung und Organisation einer Gaststätte;
-c) Buchhaltung;
-d) Arbeitsrecht – Löhne – Allgemeine Rechtskenntnisse;
-e) Verkauf – Bedienung;
-f) Küche.
-
+Obligatorische Ausbildung
+Das Programm der obligatorischen Ausbildung wird im Einvernehmen mit
+dem Amt festgelegt und umfasst folgende Themen aus der Gesetzgebung:
+– Lebensmittelhygiene und -mikrobiologie;
+– Vorbeugung von Alkohol- und Suchtmittelmissbrauch;
+– Alkohol am Steuer;
+– Brandprävention;
+– Sicherheit am Arbeitsplatz;
+– öffentliche Gaststätten und Tanz;
+– Arbeitsrecht;
 9
 
 Öffentliche Gaststätten und Tanz – R
 
+–
+–
+–
+
 952.11
+
+Lohnabrechnungen und Sozialversicherungen;
+Fremdenpolizei;
+Schwarzarbeit.
 
 Art. 29
 Teilprogramm
-1 Die Personen nach Artikel 22 Abs. 1 Bst. a und b und Artikel 22a müssen
-den Kurs zur Gesetzgebung über die öffentlichen Gaststätten und den Tanz
-besuchen. Die Personen nach Artikel 22a müssen ausserdem den Kurs über
-die Hygiene, die Lebensmittel, das Arbeitsrecht und die Sicherheit am
-Arbeitsplatz besuchen.
-2 Die Personen nach Artikel 22 Abs. 1 Bst. c und d müssen den
-vollständigen Kurs besuchen, mit Ausnahme der Module, von denen sie
-befreit worden sind.
-3 Die Personen nach Artikel 22 Abs. 1 Bst. e erhalten für die Module
-«Küche» und «Buchhaltung» eine Dispens.
+1 In den Fällen nach Artikel 22 Abs. 1 Bst. a–c muss der Kandidat den
+Kurs zur Gesetzgebung über die öffentlichen Gaststätten und den Tanz
+besuchen.
+2 In den Fällen nach Artikel 22a muss der Kandidat den Kurs zur
+Gesetzgebung über die Lebensmittelhygiene und -mikrobiologie, über die
+öffentlichen Gaststätten und den Tanz, über die Sicherheit am Arbeitsplatz,
+über das Arbeitsrecht sowie über die Lohnabrechnungen und die
+Sozialversicherungen besuchen.
+3…
 4 Das Amt bestimmt die Module, die von den Personen nach Artikel 22
 Abs. 3 besucht werden müssen.
-5 In den Fällen nach Artikel 31 Abs. 3 des Gesetzes müssen die Kandidaten
-einen Kurs zur Gesetzgebung über die öffentlichen Gaststätten und den
-Tanz sowie Kurse über die Hygiene, über die Lebensmittel und über die
-Sicherheit am Arbeitsplatz besuchen. Sie müssen keine Prüfungen ablegen.
+5 In den Fällen nach Artikel 31 Abs. 3 des Gesetzes muss der Kandidat den
+Kurs zur Gesetzgebung über die Lebensmittelhygiene und -mikrobiologie,
+über die Gaststätten und den Tanz sowie über die Sicherheit am
+Arbeitsplatz besuchen. Er muss keine Prüfungen ablegen.
 2. ABSCHNITT
 Prüfung
 Art. 30
 Session
-1 Die Fachprüfungskommission (Prüfungskommission) organisiert die
+Die Fachprüfungskommission (Prüfungskommission) organisiert die
 Prüfungen und sorgt für deren ordnungsgemässen Ablauf.
 2 In der Regel wird unmittelbar nach jedem Modul die entsprechende
 Prüfung durchgeführt. Das Amt kann entscheiden, dass von dieser Regel
 abgewichen wird.
+1
+
 Art. 31
 Prüfungsstoff
 Die Prüfung umfasst alle Module, die der Kandidat nach den Artikeln 28
@@ -445,13 +455,12 @@ Art. 32
 Anmeldung
 1 Der Kandidat, der regelmässig am Kurs teilnimmt, wird von Amtes
 wegen zur Prüfung angemeldet.
-2 ...
-
 10
 
 952.11
 
 Öffentliche Gaststätten und Tanz – R
+2 ...
 
 Art. 33
 Gebühren
@@ -484,39 +493,26 @@ Noten
 Die Kenntnisse des Kandidaten werden gemäss folgender Skala benotet:
 Leistungen
 
+Bewertung
+
 a) In qualitativer und quantitativer Hinsicht
 überdurchschnittlich
+hervorragend
 b) Bis auf wenige Einzelheiten richtig und
 vollständig, für die Höchstnote aber nicht
 ganz ausreichend
+sehr gut
 c) Den Zielvorgaben entsprechend, mit
 unbedeutenden Fehlern
+gut
 d) Befriedigend, doch mit einigen Fehlern
-und kleineren Lücken
-e) Entspricht
-gerade
-noch
-den
-
-Bewertung
 
 Note
 
-hervorragend
-
 6
 
-sehr gut
-
 5,5
-
-gut
-
 5
-
-befriedigend
-
-4,5
 
 11
 
@@ -524,23 +520,35 @@ befriedigend
 
 Öffentliche Gaststätten und Tanz – R
 
+und kleineren Lücken
+e) Entspricht
+gerade
+noch
+den
 Mindestanforderungen,
 die
 ein
-Betriebsführer einer Gaststätte erfüllen genügend
+Betriebsführer einer Gaststätte erfüllen
 muss
 f) Fehler und Lücken, entspricht den
 Mindestanforderungen nicht mehr
-ungenügend
 g) Bedeutende Fehler und Lücken
+
+befriedigend
+
+4,5
+
+genügend
+
+4
+
+ungenügend
 schwach
 sehr schwach
 h) Schwere Fehler, unvollständig beantwortet schlecht
 sehr schlecht
 i) Wertlos oder überhaupt keine Antworten
 unbrauchbar
-
-4
 
 3,5
 3
@@ -551,12 +559,14 @@ unbrauchbar
 
 Art. 38
 Ergebnisse
-1 Nach Abschluss der Prüfungen übergeben die Experten der
+Nach Abschluss der Prüfungen übergeben die Experten der
 Prüfungskommission für jeden Kandidaten die Ergebnisse zusammen mit
 einem unterzeichneten Protokoll.
 2 Die Prüfungskommission beschliesst diese Ergebnisse und teilt sie unter
 Erwähnung der für jede Prüfung erhaltenen Note den Kandidaten mit.
 3 ...
+1
+
 Art. 39
 Bestandene Prüfung
 1 Die Prüfung in einem Modul ist bestanden, wenn der Kandidat
@@ -644,11 +654,8 @@ Art. 50
 Verlängerung
 
 Art. 51
-
 Verfall und Erneuerung
-
 1 Die Gültigkeitsdauer der Patente für öffentliche Gaststätten verfällt am
-
 31. Dezember; der Artikel 30 Abs. 2 GTG bleibt vorbehalten.
 2 Bevor ein Patent verlängert wird, holt das Amt die Stellungnahme des
 Oberamtmanns, der Gemeinde, des Kantonalen Laboratoriums und, für
@@ -680,6 +687,7 @@ Stellungnahme des Oberamtmanns ein.
 Gebühren und Abgaben (Art. 41, 42 und 48 GTG)
 1. ABSCHNITT
 Gebühren
+
 Art. 53
 Patenterteilung
 1 Für die Erteilung eines Patentes ist eine Gebühr nach folgendem Tarif zu
@@ -695,7 +703,7 @@ Fr.
 – Patent A, B, C, D, E oder F
 200
 1000
-– Patent G, H oder I
+– Patent G, H, I und T
 50
 600
 – Patent K
@@ -743,18 +751,15 @@ Für die Herabsetzung, die Aufhebung oder die Heraufsetzung der
 Altersgrenzen für den Zugang zu einer öffentlichen Gaststätte erhebt der
 Oberamtmann eine Gebühr von 50 bis 200 Franken.
 Art. 60
-
 Inkasso
-
 1 Das Amt wird mit dem Inkasso der Gebühren beauftragt.
 2 Für die in die Zuständigkeit des Oberamtmannes fallenden Entscheide
 werden die Gebühren vom Oberamt eingezogen.
-
 2. ABSCHNITT
 Betriebsabgaben
 Art. 61
 Einschätzungsverfahren
-Amt stellt den Inhabern von Patenten für öffentliche Gaststätten
+1 Das Amt stellt den Inhabern von Patenten für öffentliche Gaststätten
 alljährlich ein Einschätzungsformular zu, das innert dreissig Tagen
 ausgefüllt und unterzeichnet zurückgeschickt werden muss.
 2 Sofort nach Erhalt der Formulare übermittelt es diese gegebenenfalls dem
@@ -765,8 +770,6 @@ Auskünfte eingeholt oder eine Kontrolle vorgenommen hat.
 es auszufüllen, so setzt es die Abgabe durch Einschätzung aufgrund der
 ihm zur Verfügung stehenden Angaben fest.
 5 Die Abgabe wird jährlich erhoben.
-1 Das
-
 16
 
 Öffentliche Gaststätten und Tanz – R
@@ -784,24 +787,15 @@ gestützt auf die vorhandenen Informationen provisorisch fest.
 eingereicht hat, wird die Abgabe definitiv festgesetzt.
 Art. 63
 Rechtsmittel
-Gegen Entscheide über die Festsetzung der Betriebsabgabe für eine
+1 Gegen Entscheide über die Festsetzung der Betriebsabgabe für eine
 öffentliche Gaststätte kann beim Amt innert dreissig Tagen Einsprache
 erhoben werden.
-2
-Die
-Einspracheentscheide
-können
-mit
-Beschwerde
-beim
-Verwaltungsgericht angefochten werden.
-
-1
-
+2 Die Einspracheentscheide können mit Beschwerde beim Kantonsgericht
+angefochten werden.
 Art. 64
 Gebührentabelle
 Die jährliche Betriebsabgabe wird nach folgender Tabelle festgesetzt:
-a) Patente A, B, E, G, H und I
+a) Patente A, B, E, G, H, I und T
 Bruttoumsatz
 Fr.
 
@@ -893,8 +887,8 @@ Fr.
 
 Art. 65
 Inkasso
-1 Die Betriebsabgaben für die Patente A bis I werden vom Amt
-eingezogen.
+1 Die Betriebsabgaben für die Patente A–I sowie für das Patent T werden
+vom Amt eingezogen.
 2 Das Oberamt kassiert die Betriebsabgaben für das Patent K ein.
 3 Die Abgabe ist innert dreissig Tagen nach Erhalt der Rechnung zu
 entrichten.
@@ -936,11 +930,8 @@ herrscht.
 3 Die Bewilligung wird für längstens ein Jahr erteilt; danach nimmt der
 Oberamtmann eine Überprüfung vor.
 Art. 67
-
 Verlängerungen
-
 1 In den Fällen nach Artikel 48 Abs. 2 GTG verlangt der Betriebsführer
-
 beim Oberamt die Verlängerungsformulare für die seinen Bedürfnissen
 entsprechende Verlängerungszeit; er bezahlt die Gebühren im Voraus.
 2 Beschliesst der Betriebsführer, die Schliessungszeit hinauszuschieben, so
@@ -952,9 +943,11 @@ dieses sorgt dafür, dass jeder Betrieb die bewilligte Anzahl Stunden
 einhält.
 Art. 68
 Nächtliche Öffnung
-1 Der Oberamtmann kann einem Betrieb die nächtliche Öffnung
+Der Oberamtmann kann einem Betrieb die nächtliche Öffnung
 bewilligen, wenn dies insbesondere aufgrund des Standorts, des
 Aufnahmevermögens und des Rufs des Betriebes gerechtfertigt ist.
+1
+
 19
 
 Öffentliche Gaststätten und Tanz – R
@@ -982,11 +975,13 @@ ausnahmsweise nach 23.00 Uhr, spätestens jedoch bis eine Stunde nach
 Ende der Vorstellung betrieben werden.
 Art. 70
 b) Verlängerungen
-1 Auf begründetes und dem Oberamt vorgelegtes Gesuch hin kann ein
+begründetes und dem Oberamt vorgelegtes Gesuch hin kann ein
 Betrieb, dessen Betriebsführer ein Patent H hat, ausserhalb der im Patent
 vermerkten Öffnungszeiten betrieben werden.
 2 Unter diesen Umständen erteilt der Oberamtmann die Bewilligung nach
 Artikel 48 GTG.
+1 Auf
+
 Art. 71
 c) Fähigkeitsausweis
 Der Inhaber eines Patentes H muss im Besitz eines kantonalen
@@ -1145,8 +1140,11 @@ Fachkurs wird ab dem 1. Januar 1994 verlangt.
 einen Betrieb mit Patent H trug, für dessen Führung nach Artikel 31 Abs. 2
 GTG ein Fähigkeitsausweis verlangt wird, ist vom Praktikum befreit.
 Art. 87
+
 Betriebsabgabe
+
 1 Für die Patente für öffentliche Gaststätten ist ab dem 1. Januar 1993 eine
+
 Betriebsabgabe zu bezahlen, deren Betrag nach den Bestimmungen des
 neuen Rechts festgesetzt wird.
 2 Für das Jahr 1993 stützt sich die Einschätzungsbehörde für die Patente A,
