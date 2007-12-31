@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "642.21"
 title: "LOI sur l'estimation fiscale des immeubles"
 lang: "fr"
-version: "2006-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/9769b68b-fc2a-48c1-a2f3-67ced43444af/html"
+version: "2008-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/a506d5ce-b1dd-4f90-9263-c057a946115c/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21673"
 format: "portal-html"
 ---
@@ -114,7 +114,7 @@ décrète
 
 ###### Art. 15[^18]
 
-<sup>1</sup> Les décisions sur réclamation prises par la commission peuvent faire l'objet d'un recours au Tribunal administratif.
+<sup>1</sup> Les décisions sur réclamation prises par la commission peuvent faire l'objet d'un recours à la Cour de droit administratif et public.
 
 <sup>2</sup> Le recours s'exerce par acte écrit et motivé, adressé à l'autorité de recours dans les trente jours dès la notification de cette décision.
 
