@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.111"
 title: "Verordnung über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/101961/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/101991/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19815"
 format: "pdf"
 ---
@@ -224,6 +224,12 @@ anzunehmen.
 
 und Integrationsmassnahmen gilt grundsätzlich als zumutbar, sofern eine Person nicht aus
 gesundheitlichen Gründen oder wegen Betreuungsaufgaben daran verhindert ist.
+Art. 8h [Eingefügt am 17. 10. 2007]
+Krankenkassenprämien
+Bei der Berechnung der wirtschaftlichen Hilfe sind Prämienanteile der obligatorischen
+Krankenpflegeversicherung, welche den Betrag der Prämienverbilligung gemäss Artikel 11 der kantonalen
+Krankenversicherungsverordnung vom 25. Oktober 2000 (KKVV [Eingefügt am 17. 10. 2007] ) übersteigen,
+nicht als anrechenbarer Aufwand mit einzubeziehen.
 Art. 9
 Einkommenspfändung
 Die wirtschaftliche Hilfe wird bei einer laufenden Einkommenspfändung nach dem betreibungsrechtlichen
@@ -268,12 +274,12 @@ Anstalt, in einem Heim oder in einem Spital begründet keinen neuen Aufenthalt.
 3 Personen im Straf- und Massnahmenvollzug begründen in der Standortgemeinde der Straf- oder
 
 Massnahmenvollzugsanstalt keinen Aufenthalt im Sinne von Artikel 46 Absatz 2 SHG.
+
 Art. 13
 Vollzug ZUG
 1. Unterstützung
 Die wirtschaftliche Hilfe gemäss Artikel 30ff. SHG [BSG 860.1] gilt als Unterstützung im Sinne des ZUG.
 Art. 14
-
 2. Unterstützungsanzeigen
 1 Unterstützungspflichtige Gemeinden haben dem SOA binnen 30 Tagen seit dem
 
@@ -334,7 +340,6 @@ Art. 21 [Fassung vom 21. 9. 2005]
 
 Vermögen der beitragspflichtigen Burgergemeinden und burgerlichen Korporationen während der
 vierjährigen Bemessungsperiode.
-
 2 Die Beiträge betragen 3,3474 Prozent des massgebenden durchschnittlichen steuerbaren Einkommens
 
 und 0,0554 Prozent des durchschnittlichen steuerbaren Vermögens.
@@ -386,13 +391,13 @@ Ausgabenbefugnisse
 2 Die GEF bewilligt die Bau- und Investitionsbeiträge des Kantons im Rahmen der ihr gemäss Artikel 152
 
 der Verordnung vom 3. Dezember 2003 über die Steuerung von Finanzen und Leistungen (FLV [BSG
+
 621.1]) übertragenen Ausgabenbefugnisse.
 3 Sie bewilligt die Betriebsbeiträge des Kantons.
 4 Die Beiträge der Gemeinden werden von dem für die Bewilligung der Ausgabe zuständigen
 
 Gemeindeorgan bewilligt.
 Art. 27
-
 Festsetzung der Beiträge
 1 Die Beiträge an die Leistungserbringer werden grundsätzlich leistungsorientiert und soweit möglich
 
@@ -451,13 +456,13 @@ lastenausgleichsberechtigt im Rahmen der vorstehenden Bestimmungen über die Lei
 
 Ombudsstellen gemäss Artikel 21 SHG [BSG 860.1] und für besondere Massnahmen gemäss Artikel 73
 SHG.
+
 3 Als lastenausgleichsberechtigte Aufwendungen gemäss besonderer Gesetzgebung gelten die
 
 Aufwendungen im Rahmen der kantonalen Sozialhilfezuständigkeit gemäss Artikel 46 Absatz 4 SHG,
 abzüglich allfälliger Kostenvergütungen Dritter.
 4.2 Aufwand der Gemeinden
 Art. 33
-
 Wirtschaftliche Hilfe
 1 Die Leistungen der wirtschaftlichen Hilfe für bedürftige Personen sind lastenausgleichsberechtigt, soweit
 
@@ -520,9 +525,10 @@ Besoldungs- und Weiterbildungsaufwendungen
 
 Besoldung des Administrativpersonals der Sozialdienste werden mit Pauschalbeträgen in den
 Lastenausgleich einbezogen.
-2 Die Pauschale beträgt für jede bewilligte Fachpersonalstelle 148'700 Franken. Für das Fachpersonal in
+2 Die Pauschale beträgt für jede bewilligte Fachpersonalstelle 151 600 Franken [Fassung vom 9. 1. 2008] .
 
-berufsbegleitender Ausbildung wird die Pauschale um 21'200 Franken gekürzt. [Fassung vom 15. 1. 2007]
+Für das Fachpersonal in berufsbegleitender Ausbildung wird die Pauschale um 21'600 Franken [Fassung
+vom 9. 1. 2008] gekürzt. [Fassung vom 15. 1. 2007]
 3 Die GEF setzt die Pauschalen jeweils auf Jahresbeginn im Umfang der vom Regierungsrat für das
 
 Kantonspersonal beschlossenen Anpassung der Gehälter neu fest. [Fassung vom 21. 9. 2005]
@@ -534,12 +540,12 @@ sowie die Besoldungsaufwendungen für das dem Fachpersonal zugeordnete Administr
 
 Fachpersonals lastenausgleichsberechtigt.
 Art. 35
+
 Praktikantinnen und Praktikanten
 Lastenausgleichsberechtigt sind auch die effektiven Besoldungsaufwendungen für Personen, welche in
 einer Fachausbildung im Sozialbereich stehen und bei einem Sozialdienst ein Praktikum absolvieren.
 Art. 36
 Fachpersonal
-
 1 Als Fachpersonal gelten Personen, welche in einem Sozialdienst Klienten beraten oder betreuen und
 
 über eine abgeschlossene Ausbildung in Sozialarbeit oder Sozialpädagogik an einer Hochschule,
@@ -613,7 +619,6 @@ Art. 41
 1 Die Beiträge der Gemeinden an die Leistungserbringer im Bereich der institutionellen Sozialhilfe sind
 
 lastenausgleichsberechtigt, soweit sie im Rahmen der vorstehenden Bestimmungen über die
-
 Leistungsabgeltung (Art. 25ff.) und der Ermächtigung der GEF gewährt werden.
 2 Die Aufwendungen der Gemeinden für die Planung der institutionellen Leistungsangebote sind
 
@@ -669,6 +674,7 @@ einfordern.
 4 Sozialhilfeaufwendungen von Gemeinden, welche ihre statistischen Angaben trotz Mahnung nicht
 
 einreichen, können vom Lastenausgleich ausgeschlossen werden.
+
 5. Übergangs- und Schlussbestimmungen (Art. 84 bis 90 SHG)
 Art. 45
 Einführungsfristen
@@ -724,15 +730,14 @@ Unterstützung (Bemessungsverordnung, BemV),
 Lastenverteilung,
 5. Verordnung vom 23. Mai 1958 über die Hilfsstellen für kriegsgeschädigte Auslandschweizer und
 Rückwanderer.
+
 Art. 50
 Inkrafttreten
 1 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 2 Artikel 47 gilt bis zum Inkrafttreten der Änderung von Artikel 59 des Gesetzes vom 6. November 1996
 
 über die Fachhochschulen [Aufgehoben durch G vom 19. 6. 2003 über die Berner Fachhochschule, BSG
-
 435.411] (FaG).
-
 Bern, 24. Oktober 2001
 Im Namen des Regierungsrates
 Der Präsident: Luginbühl
@@ -761,3 +766,7 @@ Fassung festgesetzten Ansätzen für die Periode 2002-2005 erhoben.
 BAG 07–25, in Kraft am 1. 1. 2007
 17.1.2007 V
 BAG 07–26, in Kraft am 1. 4. 2007
+17.10.2007 V
+Kantonale Krankenversicherungsverordnung, BAG 07–106 (II.), in Kraft am 1. 1. 2008
+9.1.2008 V
+BAG 08–16, in Kraft am 1. 1. 2008

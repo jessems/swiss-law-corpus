@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.111"
 title: "Verordnung über die öffentliche Sozialhilfe"
 lang: "fr"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/101961/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/101991/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19815"
 format: "pdf"
 ---
@@ -225,6 +225,11 @@ autre que la leur.
 
 par des communes peut être exigée dès lors qu’aucune raison de santé ni aucune tâche de soins ou
 d’éducation ne s’y opposent.
+Art. 8h [Introduit le 17. 10. 2007]
+Primes d’assurance-maladie
+La part de la prime d’assurance-maladie dépassant le montant de la réduction des primes au sens de
+l’article 11 de l’ordonnance cantonale du 25 octobre 2000 sur l’assurance-maladie (OCAMal) [RSB
+842.111.1] n’est pas incluse en tant que dépense à prendre en compte dans le calcul de l’aide matérielle.
 Art. 9
 Saisie de revenu
 Lorsqu'une personne tributaire de l'aide sociale fait l'objet d'une saisie de revenu, le montant de l'aide
@@ -269,12 +274,12 @@ dans un établissement, un foyer ou un hôpital ne constitue pas un nouveau lieu
 
 comme commune de séjour au sens de l'article 46, alinéa 2 LASoc pour les personnes qui y sont placées.
 Art. 13
+
 Exécution de la LAS
 1. Assistance
 L'aide matérielle au sens des articles 30ss LASoc [RSB 860.1] est considérée comme assistance au sens
 de la LAS.
 Art. 14
-
 2. Avis d'assistance
 1 Les communes chargées de l'assistance sont tenues de notifier un avis d'assistance à l'OAS dans les
 
@@ -327,6 +332,7 @@ Contributions des biens de bourgeoisie
 2 Le calcul se fonde sur les données de la période comprise entre la troisième et la sixième année
 
 précédant le début de la période de contribution.
+
 Art. 21 [Teneur du 21. 9. 2005]
 2. Montant des contributions [Teneur du 21. 9. 2005]
 1 Sont déterminants pour la fixation des contributions le revenu et la fortune imposables des communes et
@@ -335,7 +341,6 @@ corporations bourgeoises tenues à contribution durant les quatre années de la 
 2 Les contributions se montent à 3,3474 pour cent du revenu imposable moyen déterminant et à 0,0554
 
 pour cent de la fortune imposable moyenne.
-
 3 Les contributions inférieures à 200 francs ne sont pas perçues.
 
 Art. 22 [Teneur du 21. 9. 2005]
@@ -386,6 +391,7 @@ l’article 152 de l’ordonnance du 3 décembre 2003 sur le pilotage des financ
 4 Les contributions communales sont autorisées par l’organe communal compétent en matière
 
 d’autorisation de dépenses.
+
 Art. 27
 Montant des contributions
 1 Les contributions allouées aux fournisseurs de prestations sont essentiellement orientées sur les
@@ -450,6 +456,7 @@ mesures particulières au sens de l'article 73 LASoc.
 spéciale les dépenses engagées dans le cadre de la compétence cantonale en matière d'aide sociale au
 sens de l'article 46, alinéa 4 LASoc, à l'exception des éventuels remboursements de tiers.
 4.2 Charges des communes
+
 Art. 33
 Aide matérielle
 1 Les prestations de l'aide sociale matérielle allouées aux personnes dans le besoin sont admises à la
@@ -515,9 +522,9 @@ Frais de traitement et de perfectionnement
 
 personnel spécialisé ainsi que pour les frais de traitement du personnel administratif employés par les
 services sociaux sont portées à la compensation des charges sur une base forfaitaire.
-2 Le forfait par poste de personnel spécialisé approuvé est de 148 700 francs [Teneur du 15. 1. 2007] . Il est
+2 Le forfait par poste de personnel spécialisé approuvé est de 151 600 francs [Teneur du 9. 1. 2008] . Il est
 
-réduit de 21 200 francs [Teneur du 15. 1. 2007] pour le personnel spécialisé suivant une formation en cours
+réduit de 21 600 francs [Teneur du 9. 1. 2008] pour le personnel spécialisé suivant une formation en cours
 d’emploi. [Teneur du 21. 9. 2005]
 3 La SAP adapte les forfaits le 1er janvier en fonction de l’évolution des salaires du personnel cantonal
 
@@ -531,6 +538,7 @@ d'allocations d'entretien sont admis à la compensation des charges en sus des f
 Art. 35
 Stagiaires
 Les dépenses effectives consenties pour les frais de traitement des personnes accomplissant un stage
+
 dans un service social dans le cadre d'une formation sociale spécialisée sont admis à la compensation des
 charges.
 Art. 36
@@ -538,7 +546,6 @@ Personnel spécialisé
 1 Sont considérées comme personnel spécialisé les personnes qui, dans un service social, conseillent ou
 
 encadrent la clientèle et disposent d'une formation en travail social ou en pédagogie sociale accomplie
-
 dans une université, une école spécialisée, une école supérieure spécialisée ou une haute école
 spécialisée, ainsi que les personnes qui suivent une telle formation en cours d'emploi. Le personnel
 spécialisé d'un service de tutelle est assimilé à celui d'un service social.
@@ -664,6 +671,7 @@ Données à fournir
 données statistiques des cas relevant de l'aide sociale et les dépenses d'aide sociale de l'exercice écoulé
 qui sont nécessaires pour procéder au décompte de compensation des charges et rédiger les rapports à
 remettre aux services fédéraux sur l'utilisation des subventions fédérales.
+
 2 L'OAS peut exiger que les communes lui soumettent le budget de leurs dépenses d'aide sociale ainsi
 
 qu'un relevé de leurs bouclements semestriels.
@@ -672,7 +680,6 @@ qu'un relevé de leurs bouclements semestriels.
 
 statistiques en dépit de rappels peuvent être exclues de la compensation des charges.
 5. Dispositions transitoires et dispositions finales (art. 84 à 90 LASoc)
-
 Art. 45
 Délais d'introduction
 1 Les communes doivent adapter leur organisation stratégique et opérationnelle (autorité sociale et
@@ -722,13 +729,13 @@ sociales (tarif médical social; RSB 811.923),
 d'assistance des personnes dans le besoin (ordonnance LAS, OLAS; RSB 860.121),
 3. ordonnance du 20 septembre 2000 sur le calcul de l'aide sociale matérielle (ordonnance sur
 l'aide matérielle, OAM; RSB 860.131),
+
 4. ordonnance du 27 octobre 1999 sur l'admission des frais de traitement à la répartition des
 charges (RSB 865.2),
 5. ordonnance du 23 mai 1958 concernant les bureaux auxiliaires pour l'aide aux Suisses de
 l'étranger et rapatriés (RSB 868.11).
 Art. 50
 Entrée en vigueur
-
 1 La présente ordonnance entre en vigueur le 1er janvier 2002.
 2 L'article 47 est applicable jusqu'à l'entrée en vigueur de la modification de l'article 59 de la loi du 6
 
@@ -743,7 +750,7 @@ Appendice
 ROB 01–77; en vigueur dès le 1. 1. 2002
 Modifications
 17.9.2003 O
-ROB 03–88; O sur la mise en uvre des mesures découlant de l'Examen stratégique des prestations
+ROB 03–88; O sur la mise en œuvre des mesures découlant de l'Examen stratégique des prestations
 publiques dans les domaines de compétence de la Direction de la police et des affaires militaires; en
 vigueur dès le 1. 1. 2004
 20.10.2004 O
@@ -762,3 +769,7 @@ dispositions actuelles de l’article 22, sur la base des montants fixés pour l
 ROB 07–25; en vigueur dès le 1. 1. 2007
 17.1.2007 O
 ROB 07–26; en vigueur dès le 1. 4. 2007
+17.10.2007 O
+ROB 07–106 (II.); O cantonale sur l'assurance-maladie (OCAMal); en vigueur dès le 1. 1. 2008
+9.1.2008 O
+ROB 08–16; en vigueur dès le 1. 1. 2008
