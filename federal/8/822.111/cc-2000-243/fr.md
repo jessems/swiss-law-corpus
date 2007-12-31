@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/243"
 title: "Ordonnance 1 du 10 mai 2000 relative à la loi sur le travail (OLT 1)"
 short: "OLT 1"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-243-20050101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-243-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative à la loi sur le travail
 822.111
 
 (OLT 1)
-du 10 mai 2000 (Etat le 11 mai 2004)
+du 10 mai 2000 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 40 de la loi du 13 mars 1964 sur le travail (loi, LTr)1,
@@ -63,19 +63,13 @@ RS 235.1
 
 822.111
 
-Protection des travailleurs
-
 Section 2
+
+Protection des travailleurs
 
 Entreprises: champ d’application
 
-Art. 3
-
-Entreprises familiales
-(art. 4, al. 3, LTr)
-
-Les art. 29, al. 1 à 3, 30 et 31 de la loi sont applicables aux jeunes gens membres de
-la famille, lorsqu’ils sont occupés conjointement à d’autres travailleurs.
+Art. 34
 Art. 4
 
 Entreprises fédérales, cantonales et communales
@@ -96,7 +90,7 @@ c.
 
 qui évacuent, incinèrent ou transforment des ordures, ainsi qu’aux entreprises d’approvisionnement en eau et aux stations d’épuration des eaux.
 
-Art. 4a4
+Art. 4a5
 
 Hôpitaux et cliniques publics
 
@@ -111,6 +105,7 @@ forme d’établissements de droit public sans personnalité juridique ou de cor
 postgrade en vue:
 
 4
+5
 
 2
 
@@ -122,6 +117,8 @@ b.
 
 de satisfaire aux critères d’admission d’ouverture de leur propre cabinet.
 
+Abrogé par l’art. 22 de l’O du 28 sept. 2007 sur la protection des jeunes travailleurs, avec
+effet au 1er janv. 2008 (RS 822.115).
 Introduit par le ch. I de l’O du 7 avril 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 2411).
 
@@ -170,9 +167,8 @@ c.
 pépinières et cultures fruitières, y compris les cultures de plantes vivaces et
 d’arbustes.
 
-2 Les art. 6 à 8, 29 à 32 et 45 à 65 de la loi s’appliquent aux entreprises qui sont
+2 ...6
 
-visées à l’al. 1 et forment des apprentis.
 Art. 7
 
 Etablissements publics et corporations de droit public
@@ -187,10 +183,12 @@ soient liés par des rapports de travail de droit public.
 sens de l’al. 1 sont soumis à la loi, et par conséquent à ses prescriptions sur la durée
 du travail et du repos, pour autant que le statut de la fonction publique ne prévoie
 pas de dispositions plus avantageuses.
-3 Les art. 4 et 4a sont réservés.5
+3 Les art. 4 et 4a sont réservés.7
+6
+7
 
-5
-
+Abrogé par l’art. 22 de l’O du 28 sept. 2007 sur la protection des jeunes travailleurs, avec
+effet au 1er janv. 2008 (RS 822.115).
 Introduit par le ch. I de l’O du 7 avril 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 2411).
 
@@ -223,7 +221,8 @@ par le droit public de l’Etat d’envoi;
 b.
 
 le personnel des missions permanentes auprès des organisations internationales avec lesquelles la Suisse a conclu un accord de siège, dans la mesure
-où il accomplit des tâches relevant de la puissance publique ou dans la mesure où ses relations de travail sont réglées par le droit public de l’Etat
+où il accomplit des tâches relevant de la puissance publique ou dans la
+mesure où ses relations de travail sont réglées par le droit public de l’Etat
 d’envoi;
 
 c.
@@ -283,7 +282,7 @@ Art. 12
 Médecins-assistants, éducateurs et assistants sociaux
 (art. 3, let. e, LTr)
 
-1 ...6
+1 ...8
 2 Sont réputées éducateurs les personnes ayant achevé une formation pédagogique
 
 spécialisée reconnue ou une formation de base suivie d’une formation complémentaire équivalente.
@@ -315,7 +314,7 @@ son domicile.
 4 Le temps qu’un travailleur consacre à une formation complémentaire ou continue,
 
 soit sur ordre de l’employeur, soit, en vertu de la loi, parce que son activité professionnelle l’exige, est réputé temps de travail.
-6
+8
 
 Abrogé par le ch. I de l’O du 7 avril 2004, avec effet au 1er janv. 2005 (RO 2004 2411).
 
@@ -1392,15 +1391,16 @@ vité visée à l’al. 1; il est répété tous les deux ans.
 3 Le médecin chargé de l’examen transmet ses conclusions quant à l’aptitude ou à la
 
 non-aptitude au travailleur, à l’employeur et à l’autorité compétente en la matière.
-4 Les travailleurs que le médecin déclare inaptes à cette forme de travail ou qui refu-
 
-sent de se soumettre à l’examen ne peuvent être affectés de nuit aux activités visées
 20
 
 O 1 relative à la loi sur le travail
 
 822.111
 
+4 Les travailleurs que le médecin déclare inaptes à cette forme de travail ou qui refu-
+
+sent de se soumettre à l’examen ne peuvent être affectés de nuit aux activités visées
 à l’al. 1. L’autorité compétente en la matière peut, sur requête et après avoir consulté
 le médecin chargé de l’examen, autoriser un travailleur qui n’est déclaré apte qu’à
 certaines conditions à exercer intégralement ou partiellement son activité de nuit,
@@ -1440,327 +1440,19 @@ le soutien de l’employeur aux travailleurs assumant des tâches d’éducation
 ou de prise en charge au sens de l’art. 36 de la loi, pour leur permettre
 d’assumer eux-mêmes ces charges ou de les confier à des tiers.
 
-Chapitre 4
-Section 1
-Art. 47
+Chapitre 49 ...
+Art. 47 à 59
 
-Protection spéciale des jeunes gens
-Activités interdites
-Activités interdites à tous les jeunes gens
-(art. 29, al. 3, LTr)
+9
 
-Il est interdit d’occuper les jeunes gens selon l’art. 29, al. 1, de la loi aux activités
-suivantes:
-a.
-
-service, entretien et maniement d’installations et appareils tels que machines,
-dispositifs de mise en marche, outils et engins de transport dont l’expérience
-prouve qu’ils comportent un risque élevé d’accident ou qu’ils soumettent les
-jeunes gens à des contraintes excessives d’ordre physique ou psychique;
-
-b.
-
-travaux qui comportent des risques élevés d’incendie, d’explosion, d’accident, de maladie ou d’empoisonnement;
+Abrogé par l’art. 22 de l’O du 28 sept. 2007 sur la protection des jeunes travailleurs, avec
+effet au 1er janv. 2008 (RS 822.115).
 
 21
 
 822.111
 
 Protection des travailleurs
-
-c.
-
-service et entretien de chaudières à vapeur ou à eau chaude; sont exceptées
-les chaudières à vapeur chauffées à l’aide de combustibles gazeux ou liquides ou à l’électricité visées à l’art. 8, al. 1, let. a et b, de l’ordonnance du
-9 avril 1925 concernant l’établissement et l’exploitation des générateurs de
-vapeur et des récipients de vapeur7, ainsi que les chaudières à eau chaude qui
-leur sont comparables quant à l’installation, au contenu et à la pression;
-
-d.
-
-service et entretien de récipients sous pression dont le contenu est nocif ou
-présente des risques d’incendie ou d’explosion;
-
-e.
-
-travaux souterrains dans les galeries et les mines.
-
-Art. 48
-
-Activités interdites aux jeunes gens de moins de 16 ans
-(art. 29, al. 3, LTr)
-
-Outre les activités fixées à l’art. 47 de la présente ordonnance, il est également interdit d’occuper les jeunes gens de moins de 16 ans aux activités suivantes:
-a.
-
-travaux exposant à de violentes secousses;
-
-b.
-
-utilisation de chalumeaux de soudage ou de découpage et maniement des
-appareils à gaz servant à leur fonctionnement, de même que soudage électrique;
-
-c.
-
-triage de matériaux usagés tels que chiffons, papiers et cartons, ainsi que de
-linge sale et non désinfecté, de crins, de soies de porc et de peaux;
-
-d.
-
-travaux exposant à une forte chaleur ou à un grand froid;
-
-e.
-
-levage, port ou déplacement de charges lourdes.
-
-Art. 49
-
-Activités interdites aux jeunes gens
-(art. 29, al. 3, LTr)
-
-Il est interdit d’occuper les jeunes gens:
-a.
-
-de moins de 16 ans révolus:
-1. dans les entreprises cinématographiques, les cirques et les entreprises
-de spectacles;
-2. au service de la clientèle dans les hôtels, restaurants et cafés;
-
-b.
-
-de moins de 18 ans révolus au service de la clientèle dans les entreprises de
-divertissement telles que boîtes de nuit, dancings, discothèques et bars.
-
-Art. 50
-
-Dérogations
-(art. 29, al. 3, LTr)
-
-1 Pour certaines professions qualifiées ou semi-qualifiées, l’office fédéral peut auto-
-
-riser des dérogations aux art. 47, 48, let. b, et 49 lorsque des motifs impérieux le
-justifient. Les autorisations peuvent être subordonnées à des conditions spéciales
-destinées à protéger les jeunes gens.
-7
-
-22
-
-RS 832.312.11
-
-O 1 relative à la loi sur le travail
-
-822.111
-
-2 Lorsque l’examen de fin d’apprentissage a lieu avant l’âge déterminant selon les
-
-art. 47 et 49, let. b, les interdictions prévues par ces articles ne s’appliquent pas à
-l’exercice de la profession apprise.
-
-Section 2
-
-Certificat médical
-
-Art. 51
-
-(art. 29, al. 4, LTr)
-
-1 Le Département fédéral de l’économie peut, après avoir pris l’avis de la Commis-
-
-sion fédérale du travail, désigner les activités auxquelles les jeunes gens ne peuvent
-être occupés que sur présentation d’un certificat médical. Cette pièce doit attester
-que l’intéressé est, avec ou sans réserve, apte à exercer l’activité mentionnée.
-2 Sont réservées les prescriptions cantonales plus strictes sur les certificats et exa-
-
-mens médicaux.
-
-Section 3
-
-Occupation de jeunes gens de moins de 15 ans
-
-Art. 52
-
-Occupation de jeunes gens de plus de 13 ans soumis à la scolarité
-obligatoire
-(art. 30, al. 2, LTr)
-
-1 Les jeunes gens de 13 ans révolus soumis à la scolarité obligatoire peuvent être
-
-engagés pour faire des courses hors de l’entreprise ou donner un coup de main dans
-le cadre d’activités sportives, ainsi que pour effectuer des travaux légers dans des
-magasins de vente au détail ou dans des entreprises sylvicoles, pour autant que ni
-leur santé ni leur travail scolaire n’en souffrent et que leur moralité soit sauvegardée.
-2 Les occupations énoncées à l’al. 1 ne sont admises que les jours ouvrables, entre
-
-6 heures et 20 heures; elles sont également admises, à titre exceptionnel, le dimanche et les jours fériés à l’occasion de manifestations particulières ou pour donner un
-coup de main dans le cadre d’activités sportives.
-3 L’occupation n’excède:
-
-a.
-
-ni 2 heures par journée entière de classe, ni 3 heures par demi-journée de
-congé scolaire, ni un total de 9 heures par semaine, pendant la période des
-classes;
-
-b.
-
-ni 3 heures par jour, ni un total de 15 heures par semaine, pendant la période
-des vacances scolaires.
-
-4 Les cantons peuvent subordonner ces occupations à la délivrance d’un permis ou
-
-obliger l’employeur à les annoncer.
-
-23
-
-822.111
-Art. 53
-
-Protection des travailleurs
-
-Occupation de jeunes gens de plus de 14 ans soumis à la scolarité
-obligatoire
-(art. 30, al. 2, LTr)
-
-1 Les jeunes gens de 14 ans révolus soumis à la scolarité obligatoire peuvent être
-
-occupés, en sus des activités énoncées à l’art. 52, à des travaux légers pendant la
-moitié, au maximum, des périodes de vacances scolaires d’au moins trois semaines,
-pour autant que ni leur santé ni leur travail scolaire n’en souffrent et que leur moralité soit sauvegardée.
-2 Les activités énoncées à l’al. 1 ne sont admises que les jours ouvrables, entre
-
-6 heures et 20 heures, et n’excèdent ni 8 heures par jour ni un total de 40 heures par
-semaine. Le repos quotidien est de 12 heures consécutives au moins.
-3 Les cantons peuvent subordonner ces activités à la délivrance d’un permis ou obli-
-
-ger l’employeur à les annoncer.
-Art. 54
-
-Occupation, aux fins de la préparation au choix d’une profession,
-de jeunes gens soumis à la scolarité obligatoire
-(art. 30, al. 2, LTr)
-
-1 Aux fins de se préparer au choix d’une profession, les jeunes gens soumis à la
-
-scolarité obligatoire peuvent, dès l’année civile au cours de laquelle ils atteignent
-l’âge de 14 ans, être occupés pour une courte durée à des travaux légers exécutés
-selon un programme établi par l’entreprise ou par les services d’orientation professionnelle, à condition que ni leur santé ni leur travail scolaire n’en souffrent et que
-leur moralité soit sauvegardée.
-2 Les occupations énoncées à l’al. 1 ne sont admises que les jours ouvrables, entre
-
-6 heures et 20 heures, et n’excèdent ni 8 heures par jour, ni un total de 40 heures par
-semaine. Le repos quotidien est de 12 heures consécutives au minimum.
-3 Les cantons peuvent subordonner ces activités à la délivrance d’un permis ou obli-
-
-ger l’employeur à les annoncer. Les permis concernant les stages préprofessionnels
-au sens de l’al. 1 peuvent être subordonnés à des conditions spécifiques destinées à
-protéger les jeunes gens, notamment à une couverture suffisante en cas d’accident.
-Art. 55
-
-Occupation de jeunes gens de moins de 15 ans libérés de la scolarité
-obligatoire
-(art. 30, al. 3, LTr)
-
-1 Dans
-
-les cantons où la scolarité obligatoire prend fin avant l’âge de 15 ans,
-l’autorité cantonale peut, dans les cas d’espèce, autoriser l’emploi régulier de jeunes
-gens de plus de 14 ans libérés de la scolarité obligatoire.
-
-2 La demande de permis est assortie d’un certificat médical établissant que l’adolescent n’est atteint d’aucune maladie ou infirmité ni d’aucun trouble de croissance qui
-s’opposerait à l’emploi prévu.
-
-24
-
-O 1 relative à la loi sur le travail
-
-822.111
-
-3 La délivrance du permis est subordonnée aux conditions que l’état de santé de
-
-l’adolescent lui permette d’exercer une activité régulière avant l’âge dit normal, que
-l’activité prévue ne risque pas de compromettre sa santé et que sa moralité soit sauvegardée.
-4 Les art. 56 à 59 sont applicables aux jeunes gens libérés de la scolarité obligatoire
-
-et exerçant une activité régulière avant l’âge dit normal.
-
-Section 4
-Durée du travail et du repos pour les jeunes gens de plus de 15 ans
-Art. 56
-
-Repos quotidien
-(art. 31, al. 2, LTr)
-
-1 La durée du repos quotidien des jeunes gens de plus de 15 ans est de 12 heures
-
-consécutives au minimum.
-2 Lorsque le repos hebdomadaire comprend un minimum de 36 heures consécutives,
-
-le repos quotidien peut être abaissé à 11 heures une fois par semaine.
-Art. 57
-
-Travail supplémentaire
-(art. 31, al. 3, LTr)
-
-Le travail supplémentaire, auquel les jeunes gens ne peuvent être affectés qu’à partir
-de l’âge de 16 ans, s’effectue uniquement les jours ouvrables et n’excède pas les
-limites du travail de jour.
-Art. 58
-
-Travail de nuit
-(art. 31, al. 4, LTr)
-
-1 L’autorité peut permettre que des jeunes gens de plus de 16 ans travaillent de nuit
-
-pour autant:
-a.
-
-que leur formation professionnelle l’exige; ou
-
-b.
-
-que leur collaboration soit nécessaire pour remédier à des perturbations de
-l’exploitation dues à la force majeure.
-
-2 L’office fédéral peut fixer les conditions spéciales auxquelles d’autres dérogations
-
-à l’interdiction de travailler de nuit pourront être autorisées.
-3 L’autorisation de travailler de nuit peut être subordonnée à des conditions spéciales
-
-destinées à protéger les jeunes gens.
-Art. 59
-
-Travail du dimanche
-(art. 31, al. 4, LTr)
-
-1 L’autorité peut permettre que des jeunes gens de plus de 16 ans travaillent le
-
-dimanche pour autant que cela soit:
-
-25
-
-822.111
-
-Protection des travailleurs
-
-a.
-
-indispensable à leur formation professionnelle; ou
-
-b.
-
-conforme à l’usage de la profession, dans les entreprises non industrielles;
-ou
-
-c.
-
-nécessaire pour remédier à des perturbations de l’exploitation dues à la force
-majeure.
-
-2 L’autorisation de travailler le dimanche est subordonnée à la condition que les jeu-
-
-nes gens disposent, la semaine précédente ou la semaine suivante, d’un repos compensatoire correspondant tombant un jour de travail et juxtaposé au repos quotidien.
-Lorsque le travail du dimanche empiète sur le matin et l’après-midi ou dure plus de
-5 heures, la durée minimale du repos compensatoire est de 24 heures consécutives.
 
 Chapitre 5
 Section 1
@@ -1808,12 +1500,6 @@ bénéficient, à partir de leur quatrième mois de grossesse, d’un repos quot
 
 jour à partir du sixième mois de grossesse.
 
-26
-
-O 1 relative à la loi sur le travail
-
-822.111
-
 Section 2
 
 Protection de la santé en cas de maternité
@@ -1835,6 +1521,13 @@ contraintes dangereuses pour la santé de la mère ou celle de l’enfant, l’e
 ces mesures est soumise, à intervalles de trois mois au maximum, à un contrôle
 périodique. En cas d’inaptitude à assurer la protection adéquate, les art. 64, al. 2, et
 65 sont applicables.
+
+22
+
+O 1 relative à la loi sur le travail
+
+822.111
+
 3 Est réputée travail pénible ou dangereux pour les femmes enceintes et les mères
 
 qui allaitent toute activité dont l’expérience a démontré l’impact préjudiciable sur
@@ -1888,14 +1581,7 @@ Analyse de risques; information
 
 pour l’enfant au sens de l’art. 62 est, en cas de maternité d’une travailleuse, tenue de
 confier l’analyse de risques qui s’impose à un spécialiste au sens des art. 11a ss de
-
-27
-
-822.111
-
-Protection des travailleurs
-
-l’ordonnance du 19 décembre 1983 sur la prévention des accidents8 et des prescriptions spécifiques sur l’obligation de faire appel à des spécialistes.
+l’ordonnance du 19 décembre 1983 sur la prévention des accidents10 et des prescriptions spécifiques sur l’obligation de faire appel à des spécialistes.
 2 L’analyse de risques précède l’entrée en service de femmes dans une entreprise ou
 
 partie d’entreprise au sens de l’art. 62, et est répétée lors de toute modification
@@ -1904,6 +1590,10 @@ importante des conditions de travail.
 
 sées par le spécialiste de la sécurité au travail, sont consignés par écrit. L’analyse de
 risques s’effectue en considération:
+
+10
+11
+
 a.
 
 des prescriptions énoncées à l’art. 62, al. 4;
@@ -1911,11 +1601,19 @@ des prescriptions énoncées à l’art. 62, al. 4;
 b.
 
 des prescriptions de l’ordonnance 3 du 18 août 1993 relative à la loi sur le
-travail9;
+travail11;
 
 c.
 
 de l’ordonnance du 19 décembre 1983 sur la prévention des accidents.
+RS 832.30
+RS 822.113
+
+23
+
+822.111
+
+Protection des travailleurs
 
 4 L’employeur veille à dispenser en temps utile aux femmes exerçant une activité
 
@@ -1939,12 +1637,6 @@ vail n’est pas complètement rétablie au cours des premiers mois suivant l’
 3 L’employeur transfère toute femme enceinte ou mère qui allaite à un poste équiva-
 
 lent mais qui ne présente aucun danger pour elle lorsque:
-
-8
-9
-
-28
-
 a.
 
 l’analyse de risques révèle un danger pour la sécurité ou la santé de la mère
@@ -1953,18 +1645,10 @@ appropriées; ou que
 
 b.
 
-les substances ou micro-organismes au contact desquels se trouve
-l’intéressée ou les activités qu’elle exerce présentent manifestement un
-potentiel de risque élevé au sens de l’art. 62, al. 4.
-
-RS 832.30
-RS 822.113
-
-O 1 relative à la loi sur le travail
+les substances ou micro-organismes au contact desquels se trouve l’intéressée ou les activités qu’elle exerce présentent manifestement un potentiel
+de risque élevé au sens de l’art. 62, al. 4.
 
 Art. 65
-
-822.111
 
 Travaux interdits au cours de la maternité
 (art. 35 LTr)
@@ -1979,6 +1663,9 @@ Travaux interdits
 
 Il est interdit d’occuper des femmes dans des chantiers de construction souterrains,
 hormis pour exercer:
+
+24
+
 a.
 
 des activités scientifiques;
@@ -1995,6 +1682,10 @@ d.
 
 des interventions de courte durée et de nature non manuelle.
 
+O 1 relative à la loi sur le travail
+
+822.111
+
 Chapitre 6
 Obligations particulières incombant à l’employeur et au travailleur
 Section 1
@@ -2006,7 +1697,7 @@ Règlement établi par convention ou par l’employeur
 
 1 La délégation des travailleurs est réputée librement élue lorsque son élection a lieu
 
-conformément aux art. 5 à 7 de la loi du 17 décembre 1993 sur la participation10.
+conformément aux art. 5 à 7 de la loi du 17 décembre 1993 sur la participation12.
 2 Lorsque l’employeur établit lui-même le règlement d’entreprise, il en affiche le
 
 projet dans l’entreprise, à un endroit bien en vue, ou le distribue aux travailleurs. Il
@@ -2020,20 +1711,7 @@ Communication du règlement
 1 L’employeur affiche le règlement d’entreprise à un endroit bien en vue ou le distri-
 
 bue aux travailleurs.
-2 Le règlement d’entreprise est remis à l’autorité cantonale.11
-
-10
-11
-
-RS 822.14
-Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002
-(RO 2002 1347).
-
-29
-
-822.111
-
-Protection des travailleurs
+2 Le règlement d’entreprise est remis à l’autorité cantonale.13
 
 Section 2
 
@@ -2054,7 +1732,20 @@ suffisamment tôt, en règle générale deux semaines au plus tard avant une int
 2 Sont réputées dispositions spéciales de protection selon l’art. 47, al. 1, let. b, de la
 
 loi les prescriptions de la loi et de la présente ordonnance sur la protection des jeunes gens et sur celle de la maternité, ainsi que la fixation de périodes de repos compensatoire pour le travail de nuit.
+
+12
+13
+
+RS 822.14
+Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1347).
+
+25
+
+822.111
 Art. 70
+
+Protection des travailleurs
 
 Information et instruction des travailleurs
 (art. 48 LTr)
@@ -2083,12 +1774,6 @@ de même pour les visites effectuées à l’improviste.
 communique aux travailleurs ou à leurs représentants dans
 l’entreprise les instructions données par l’autorité d’exécution
 
-30
-
-O 1 relative à la loi sur le travail
-
-822.111
-
 Section 3
 Obligations envers les organes d’exécution et de surveillance
 Art. 72
@@ -2111,6 +1796,9 @@ Registres et autres pièces
 1 Les registres et pièces au sens de l’art. 46 de la loi comportent toutes les données
 
 nécessaires à l’exécution de la loi, notamment:
+
+26
+
 a.
 
 l’identité du travailleur;
@@ -2119,6 +1807,10 @@ b.
 
 la nature de son activité, les dates du début et de la cessation de ses rapports
 de service;
+
+O 1 relative à la loi sur le travail
+
+822.111
 
 c.
 
@@ -2161,13 +1853,6 @@ la présence de raisons d’interdiction d’affectation ou les résultats des a
 2 Les registres et autres pièces sont conservés pendant un minimum de cinq ans à
 
 partir de l’expiration de leur validité.
-
-31
-
-822.111
-
-Protection des travailleurs
-
 3 Les
 
 organes d’exécution et de surveillance ont compétence, pour autant que
@@ -2186,6 +1871,12 @@ de surveillance pour chaque jeune travailleur.
 naissance ou d’origine ou, pour les étrangers nés hors de Suisse, par l’autorité de
 police compétente en la matière.
 
+27
+
+822.111
+
+Protection des travailleurs
+
 Chapitre 7
 Section 1
 
@@ -2199,12 +1890,7 @@ Office fédéral
 
 1 L’office fédéral représente le service de la Confédération auquel ressortit la pro-
 
-tection des travailleurs. Il est notamment chargé:12
-
-12
-
-32
-
+tection des travailleurs. Il est notamment chargé:14
 a.
 
 de contrôler et de coordonner l’application de la loi par les cantons et de
@@ -2241,13 +1927,6 @@ de contribuer aux efforts visant à la promotion de la santé au travail ainsi
 que de lancer et de promouvoir les projets de recherche sur le thème de la
 santé au travail;
 
-Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002
-(RO 2002 1347).
-
-O 1 relative à la loi sur le travail
-
-822.111
-
 h.
 
 d’assurer la gestion des relations publiques et des contacts internationaux
@@ -2262,7 +1941,7 @@ j.
 d’appliquer la procédure d’approbation des plans selon les art. 7 et 8 de la loi
 dans le cadre de la procédure fédérale coordonnée fixée à l’art. 62a à 62c de
 la loi du 21 mars 1997 sur l’organisation du gouvernement et de
-l’administration13.
+l’administration15.
 
 2 Les entreprises donnent à l’office fédéral accès à leurs locaux, pour autant que
 
@@ -2272,10 +1951,24 @@ l’exigent les tâches fixées à l’al. 1.
 intégralement ou partiellement certaines tâches incombant à un canton qui se trouve,
 faute de personnel, de formation ou d’infrastructure, dans l’impossibilité d’y faire
 face.
+
+14
+15
+
+28
+
+Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1347).
+RS 172.010
+
+O 1 relative à la loi sur le travail
+
+822.111
+
 4 L’office fédéral peut prescrire l’emploi de formulaires uniformes pour les deman-
 
 des, permis et approbations.
-Art. 7614
+Art. 7616
 
 Compétences territoriales des inspections fédérales
 
@@ -2300,27 +1993,9 @@ appliquer la loi et donner confirmation des mesures prises.
 
 tion du délai imparti, l’office fédéral ordonne l’exécution aux frais de l’employeur et
 sous réserve de sanctions pénales.
-4 Les
+4 ...17
 
-décisions de l’office fédéral peuvent, conformément à la loi fédérale du
-20 décembre 1968 sur la procédure administrative15, faire l’objet d’un recours
-devant la Commission fédérale de recours du Département fédéral de l’économie.
-
-13
-14
-15
-
-RS 172.010
-Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002
-(RO 2002 1347).
-RS 172.021
-
-33
-
-822.111
 Art. 78
-
-Protection des travailleurs
 
 Mesures concernant la haute surveillance
 (art. 42 LTr)
@@ -2330,9 +2005,11 @@ en partie ou en totalité contraires à la loi, l’office fédéral donne les d
 fédéral prend les mesures nécessaires au respect de la loi.
 
 Section 2
-Art. 79
 
 Cantons
+
+Art. 79
+
 Attributions
 (art. 41 LTr)
 
@@ -2341,8 +2018,22 @@ Attributions
 Confédération, elle incombe aux autorités cantonales, qui sont notamment chargées:
 a
 
+16
+17
+
 d’effectuer dans les entreprises les contrôles nécessaires pour s’assurer de
 l’observation des prescriptions de la loi et des ordonnances;
+
+Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1347).
+Abrogé par le ch. IV 37 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+
+29
+
+822.111
+
+Protection des travailleurs
 
 b.
 
@@ -2382,13 +2073,7 @@ base et de la formation complémentaire, et, d’autre part, les effectifs que c
 cantons est tenu d’affecter aux tâches de surveillance, en fonction du nombre
 d’entreprises, du volume et de la complexité des tâches.
 
-34
-
-O 1 relative à la loi sur le travail
-
 Art. 80
-
-822.111
 
 Communication et présentation de rapports
 (art. 41 LTr)
@@ -2423,10 +2108,17 @@ travail et celles qui sont nécessaires à l’exercice de la haute surveillance
 3 Les données que requiert l’office fédéral sont communiquées dans les trois mois
 
 qui suivent l’année de référence.
+
+30
+
+O 1 relative à la loi sur le travail
+
+822.111
+
 4 L’autorité cantonale envoie à l’office fédéral un exemplaire des permis concernant
 
 la durée du travail qu’elle a délivrés et l’informe des décisions et mesures prises en
-vertu des art. 51, al. 2 et 3, 52 et 53 de la loi.16
+vertu des art. 51, al. 2 et 3, 52 et 53 de la loi.18
 
 Section 3
 
@@ -2461,18 +2153,6 @@ cable aux autorités fédérales.
 4 La commission peut instituer des sous-commissions et faire appel au concours
 
 d’experts pour l’étude de questions déterminées.
-
-16
-
-Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002
-(RO 2002 1347).
-
-35
-
-822.111
-
-Protection des travailleurs
-
 5 Le Département fédéral de l’économie édicte un règlement intérieur d’entente avec
 
 la commission.
@@ -2493,7 +2173,17 @@ de la Commission fédérale du travail ainsi qu’aux experts consultés et aux 
 2 Les experts ou inspecteurs spécialisés auxquels il est fait appel sont informés par
 
 écrit de leur obligation de garder le secret à l’égard de tiers.
+18
+
+Nouvelle teneur selon le ch. I de l’O du 24 avril 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1347).
+
+31
+
+822.111
 Art. 83
+
+Protection des travailleurs
 
 Communication de données personnelles sensibles
 (art. 44a LTr)
@@ -2518,14 +2208,7 @@ ou autorisée exclusivement sous forme de données rendues anonymes.
 sumé lorsque la communication de données revêt pour le destinataire une extrême
 urgence, qu’elle est effectuée dans l’intérêt de la personne concernée et que toute
 prise de position est impossible en temps utile.
-
-36
-
-O 1 relative à la loi sur le travail
-
 Art. 84
-
-822.111
 
 Communication de données personnelles non sensibles
 (art. 44a LTr)
@@ -2540,15 +2223,20 @@ sur demande motivée, être communiquées à des tiers, pour autant qu’ils pui
 justifier d’un intérêt public ou privé important.
 
 Section 2
-Art. 85
 
 Systèmes d’information et de documentation
+
+Art. 85
+
 Registre des entreprises
 (art. 44b LTr)
 
 1 L’office fédéral tient, aux fins d’assumer ses tâches légales, un registre des entre-
 
 prises (RE) pour:
+
+32
+
 a.
 
 les entreprises industrielles selon l’art. 5 de la loi;
@@ -2562,7 +2250,11 @@ c.
 
 les entreprises visitées dans le cadre de la haute surveillance et de l’exécution;
 
+O 1 relative à la loi sur le travail
+
 d.
+
+822.111
 
 les entreprises soumises à la procédure d’approbation des plans selon l’art. 7,
 al. 4, LTr.
@@ -2610,13 +2302,7 @@ motif de l’inscription au registre.
 3 Pour autant que l’exige l’accomplissement de ses tâches, l’autorité cantonale tient,
 
 pour toutes les entreprises assujetties à la loi, un RE cantonal comportant les données citées à l’al. 2.
-
-37
-
-822.111
 Art. 86
-
-Protection des travailleurs
 
 Système automatisé d’information et de documentation
 (art. 44b LTr, art. 97a LAA)
@@ -2662,7 +2348,13 @@ la gestion des adresses.
 d’une connexion avec les systèmes automatisés d’information et de documentation
 gérés par les autorités d’exécution et de surveillance de la loi et de la loi fédérale du
 20 mars 1981 sur l’assurance-accidents, afin de permettre, sur la base d’une procédure d’appel, l’accès mutuel aux données.
+
+33
+
+822.111
 Art. 87
+
+Protection des travailleurs
 
 Echange de données et sécurité des données
 (art. 44, al. 2, et 44b, LTr)
@@ -2691,14 +2383,7 @@ la Confédération, par l’autorité compétente en la matière pour le canton.
 
 aux Archives fédérales, détruites cinq ans après l’expiration de leur validité. Ce délai
 ne s’applique pas aux données rendues anonymes et traitées à des fins de planification, de recherche ou de statistique.
-
-38
-
-O 1 relative à la loi sur le travail
-
 Art. 89
-
-822.111
 
 Protection des données
 (art. 16, al. 2, LPD, art. 44 à 46 LTr)
@@ -2720,7 +2405,17 @@ Dispositions finales
 Abrogation du droit en vigueur
 
 Art. 91
-L’ordonnance 1 du 14 janvier 1966 concernant la loi sur le travail17 est abrogée.
+L’ordonnance 1 du 14 janvier 1966 concernant la loi sur le travail19 est abrogée.
+19
+
+34
+
+[RO 1966 85 1587 ch. II, 1969 81 ch. II let. E ch. 1 376, 1972 880, 1974 1817,
+1977 2367, 1978 1707, 1979 643, 1989 2483, 2000 187 art. 22 al. 1 ch. 8]
+
+O 1 relative à la loi sur le travail
+
+822.111
 
 Section 2
 
@@ -2733,34 +2428,9 @@ droit
 
 Les permis concernant la durée de travail délivrés sur la base de l’ancienne loi conserveront leur validité jusqu’à leur expiration, sans excéder toutefois la date du
 31 mars 2003.
-Art. 93
-
-Application du nouveau droit
-
-1 Les entreprises contraintes, eu égard à l’introduction de la modification du 20 mars
-
-1998 de la loi18 et de la présente ordonnance, d’effectuer des adaptations majeures
-d’ordre organisationnel ou contractuel dans les domaines des conventions collectives
-de travail, des manuels ou règlements d’entreprise, des certifications ISO, des plans
-horaires ou des plans d’équipes sont, pour autant que ces adaptations soient irréalisables à la date de la mise en vigueur, autorisées à différer l’application de la modification du 20 mars 1998 de la loi et de la présente ordonnance au 31 janvier 2001.
-2 La modification du 20 mars 1998 de la loi et de la présente ordonnance constitue, à
-
-la date de leur mise en application dans les entreprises, un tout indissociable.
-3 Le droit en vigueur est applicable pendant le délai de transition.
-17
-18
-
-[RO 1966 85 1587 ch. II, 1969 81 ch. II let. E ch. 1 376, 1972 880, 1974 1817,
-1977 2367, 1978 1707, 1979 643, 1989 2483, 2000 187 art. 22 al. 1 ch. 8]
-RO 2000 1569
-
-39
-
-822.111
+Art. 9320
 
 Section 3
-
-Protection des travailleurs
 
 Entrée en vigueur
 
@@ -2770,17 +2440,20 @@ Art. 94
 
 des données (art. 83 à 91) entrent en vigueur simultanément avec la loi fédérale du
 24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement
-de données personnelles19.
+de données personnelles21.
 
-19
+20
+21
 
-40
-
+Abrogé par le ch. IV 37 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 RO 2000 1891 1914. Cette loi est entrée en vigueur le 1er sept. 2000.
+
+35
 
 822.111
 
-O 1 relative à la loi sur le travail
+Protection des travailleurs
 
 Annexe
 (art. 28, al. 4)
@@ -2813,11 +2486,11 @@ injection, soufflage ou extrusion, y compris les procédés d’ennoblissement s
 rattachant directement
 Travail de nuit et du dimanche pour tous les procédés de fabrication directs.
 
-41
+36
+
+O 1 relative à la loi sur le travail
 
 822.111
-
-Protection des travailleurs
 
 9. Procédés de travail chimiques, physiques et biologiques
 Travail de nuit et du dimanche pour les procédés de travail que des raisons techniques empêchent d’interrompre;
@@ -2864,11 +2537,11 @@ pour le maniement d’installations de coulage sous pression ou de filage;
 Travail de nuit et du dimanche pour le maniement d’installations de traitement
 thermique.
 
-42
-
-O 1 relative à la loi sur le travail
+37
 
 822.111
+
+Protection des travailleurs
 
 14. Construction de tunnels et de galeries
 Travail de nuit et du dimanche pour le creusement et les tâches imposées par la
@@ -2883,10 +2556,4 @@ Travail de nuit et du dimanche pour la production de circuits intégrés (micro�
 Travail de nuit et du dimanche pour la transformation de la matière première en
 verre.
 
-43
-
-822.111
-
-44
-
-Protection des travailleurs
+38
