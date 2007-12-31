@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "341.1.13"
 title: "Reglement über die Arbeitsdauer und die Arbeitszeit bestimmter Kategorien von Mitarbeitern der Anstalten von Bellechasse"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/21754/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/21756/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4964"
 format: "pdf"
 ---
@@ -19,8 +19,8 @@ Kategorien von Mitarbeitern der Anstalten von Bellechasse
 Der Staatsrat des Kantons Freiburg
 gestützt auf den Artikel 58 Abs. 2 des Gesetzes vom 17. Oktober 2001
 über das Staatspersonal (StPG);
-gestützt auf den Artikel 40 Abs. 2 des Reglements vom 17. Dezember 2002
-über das Staatspersonal (StPR);
+gestützt auf den Artikel 40 Abs. 2 des Reglements vom 17. Dezember
+2002 über das Staatspersonal (StPR);
 gestützt auf die Stellungnahme der Verwaltungskommission der Anstalten
 von Bellechasse;
 gestützt auf die Stellungnahme des Personalamtes des Staates;
@@ -50,15 +50,14 @@ Bedürfnissen fest, so dass der Dienst rund um die Uhr gewährleistet ist.
 
 1
 
-Anstalten von Bellechasse, Arbeitsdauer und Arbeitszeit von
-Mitarbeitern – R
+Anstalten von Bellechasse, Arbeitsdauer und Arbeitszeit – R
 
 341.1.13
 
 2 Die Mitarbeiter können verpflichtet werden, ihre ordentliche Arbeitszeit
+
 ganz oder teilweise während der Nacht, an Samstagen, Sonntagen und
 dienstfreien Tagen zu leisten.
-
 Art. 3
 
 Arbeitsdauer der dem Landwirtschaftsbetrieb unterstellten
@@ -96,12 +95,12 @@ Entschädigung für Nachtdienst, Dienst an Sonntagen oder
 dienstfreien Tagen
 1 Wird die ordentliche Arbeitszeit oder der Permanenzdienst während der
 Nacht, an einem Sonntag oder an einem dienstfreien Tag geleistet, so
-besteht Anspruch auf eine Entschädigung pro rata temporis von 40
+besteht Anspruch auf eine Entschädigung pro rata temporis von 44
 Franken je Nacht, je Sonntag oder je dienstfreien Tag. Anspruch auf beide
+
 2
 
-Anstalten von Bellechasse, Arbeitsdauer und Arbeitszeit von
-Mitarbeitern – R
+Anstalten von Bellechasse, Arbeitsdauer und Arbeitszeit – R
 
 341.1.13
 

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "341.1.13"
 title: "Reglement über die Arbeitsdauer und die Arbeitszeit bestimmter Kategorien von Mitarbeitern der Anstalten von Bellechasse"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/21754/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/21756/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4964"
 format: "pdf"
 ---
@@ -73,8 +73,11 @@ passer la nuit dans les Etablissements pour être en mesure d’intervenir en
 cas de besoin (service de permanence). Ce service est compensé à raison
 d’une heure de congé pour quatre heures de service.
 Art. 5
+
 b) Gardes de nuit et des extérieurs
+
 1 Les gardes de nuit et des extérieurs accomplissent leur horaire ordinaire
+
 de travail principalement la nuit. Pour une partie de l’effectif, l’horaire de
 travail débute ou se termine le jour, selon un système de rotation.
 2 Les gardes de nuit et des extérieurs sont tenus d’accomplir une partie de
@@ -88,7 +91,7 @@ Indemnité pour le travail accompli la nuit, le dimanche ou un
 jour chômé
 1 L’accomplissement de l’horaire ordinaire ou d’un service de permanence
 la nuit, le dimanche ou un jour chômé donne droit à une indemnité,
-calculée pro rata temporis, de 40 francs par nuit, par dimanche ou par jour
+calculée pro rata temporis, de 44 francs par nuit, par dimanche ou par jour
 chômé. Ces indemnités sont cumulées pour le travail de nuit accompli un
 dimanche ou un jour chômé.
 2 N’ont pas droit à l’indemnité de nuit :
