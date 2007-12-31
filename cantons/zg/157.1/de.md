@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "157.1"
 title: "Datenschutzgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/104568/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/104573/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20055"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ BGS 111.1
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 157.1
 c) Das Bearbeiten von Daten ist jeder Umgang mit Daten, namentlich solche
@@ -115,7 +115,7 @@ a) die Auftraggeberin oder der Auftraggeber dafür sorgt, dass die Daten nur
 so bearbeitet werden, wie sie oder er es selbst tun dürfte und
 b) keine gesetzliche oder vertragliche Geheimhaltungspflicht es verbietet.
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 157.1
 2
@@ -148,15 +148,17 @@ werden. Die Daten können nach einem oder mehreren der vorgenannten
 Merkmale sortiert bekannt gegeben werden. Gesuch und Auskunft erfolgen schriftlich. Dritte haben sich unterschriftlich zu verpflichten, die
 Daten ausschliesslich zum angegebenen Zweck zu verwenden und sie
 nicht weiterzugeben.
-d) Die Einwohnerkontrolle kann die Bekanntgabe von Daten verweigern, sofern dadurch schützenswerte Interessen der Betroffenen beeinträchtigt
-werden.
+d) Die Einwohnerkontrolle kann die Bekanntgabe von Daten verweigern, sofern
+dadurch schützenswerte Interessen der Betroffenen beeinträchtigt werden.
 3
-Für das Amt für Ausländerfragen sowie die Bürger- und Korporationsgemeinden gelten die Abs. 1 und 2 sinngemäss.
+Für das Amt für Migration2) sowie die Bürger- und Korporationsgemeinden gelten die Abs. 1 und 2 sinngemäss.
 1)
+2)
 
 4
 
 Fassung gemäss Änderung vom 26. Jan. 2006 (GS 28, 675); in Kraft am 8. April 2006.
+Fassung gemäss § 28 Ziff. 6 PolOrgG vom 30. Nov. 2006 (GS 29, 33); in Kraft am 1. Jan. 2008.
 
 157.1
 §9
@@ -196,7 +198,7 @@ Der Kanton und die Gemeinden führen über ihre Datensammlungen je
 öffentliche Register. Sie veröffentlichen diese alle zwei Jahre in geeigneter
 Form.
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 157.1
 Nicht in das Register aufgenommen werden Datensammlungen, die
@@ -285,7 +287,7 @@ Sie ist fachlich unabhängig. Administrativ ist sie der Staatskanzlei zugeordnet
 BGS 641.1
 
 7
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 157.1
 3
@@ -370,7 +372,7 @@ BGS 154.11
 2)
 
 9
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 157.1
 VI.
@@ -383,13 +385,13 @@ Inkrafttreten dieses Gesetzes dem neuen Recht an. Kanton und Gemeinden
 erstellen in derselben Frist das Register.
 2
 Folgende Gesetze werden wie folgt geändert: …
-a) Gesetz über die Kantonspolizei vom 31. Oktober 19661):
-b) Gesetz über die Veröffentlichung der Gesetze und das Amtsblatt des Kantons Zug vom 29. Januar 19812):
+a) …1)
+b) Gesetz über die Veröffentlichung der Gesetze und das Amtsblatt des Kantons Zug vom 29. Januar 19812).
 § 27
 Inkrafttreten
 Dieses Gesetz tritt nach unbenützter Referendumsfrist (§ 34 der Kantonsverfassung) oder nach der Annahme durch das Volk am Tage nach der Veröffentlichung im Amtsblatt in Kraft3).
 
-GS 19, 233 (BGS 512.1)
+Aufgehoben durch § 47 PolG vom 30. Nov. 2006 (GS 29, 11); in Kraft am 1. Jan. 2008.
 GS 22, 19 (BGS 152.3)
 3)
 Inkrafttreten am 9. Dezember 2000
