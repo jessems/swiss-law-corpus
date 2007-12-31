@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "781.110"
 title: "Dekret über die Umsetzung des Umweltschutzrechts"
 lang: "de"
-version: "2002-09-30"
-source: "https://www.lexfind.ch/tolv/441/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/442/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/94"
 format: "pdf"
 ---
@@ -53,8 +53,10 @@ Grossräumige Überwachung der Luftqualität, Erstellung der Massnahmenpläne so
 einer Feuerungswärmeleistung ab 70 Kilowatt sowie bei speziellen
 Anlagen mit Feuerungsabgasen wie Zementöfen, Verbrennungsanlagen für Siedlungsabfälle, Verbrennungsanlagen für
 Sonderabfälle, thermischen Nachverbrennungsanlagen und Deponiegasfackeln;
-c) Vollzug der Lärmschutzvorschriften betreffend National- und Kantonsstrassen sowie Anordnung von Schallschutzmassnahmen an
-bestehenden Gebäuden entlang von Anlagen nationaler und kantonaler Bedeutung, namentlich Eisenbahnanlagen, National- und Kantonsstrassen;
+c) 1) Vollzug der Lärmschutzvorschriften betreffend Kantonsstrassen
+sowie Anordnung von Schallschutzmassnahmen an bestehenden
+Gebäuden entlang von Anlagen nationaler und kantonaler Bedeutung,
+namentlich Eisenbahnanlagen und Kantonsstrassen;
 d) Vollzug der Vorschriften über umweltgefährdende Stoffe;
 e) Vollzug der Vorschriften über umweltgefährdende Organismen;
 f) Abfallplanung, Entsorgung von Sonderabfällen aus Haushalten,
@@ -65,9 +67,9 @@ g) Vollzug der Vorschriften über Getränkeverpackungen;
 h) Grossräumige Beobachtung des Bodens, Ermittlung der Schadstoffquellen und Festlegung weiterer Bodenschutzmassnahmen;
 i) Unterstützung des Bundes beim Vollzug der Verordnung über die
 Lenkungsabgabe auf flüchtigen organischen Verbindungen
-(VOCV) 1);
-k) 2) Vollzug der Verordnung über den Schutz vor nichtionisierender
-Strahlung (NISV) vom 23. Dezember 1999 3).
+(VOCV) 2);
+k) 3) Vollzug der Verordnung über den Schutz vor nichtionisierender
+Strahlung (NISV) vom 23. Dezember 1999 4).
 
 Gemeinsame
 Aufgaben von
@@ -77,15 +79,16 @@ Gemeinden
 § 3
 1
 Kanton und Gemeinden arbeiten bei der Anwendung des Umweltschutzrechts zusammen. Insbesondere können Kanton und Gemeinden
-miteinander Vereinbarungen über die Art der Aufgabenerfüllung mit
-Zielen und Programmen schliessen. Der Kanton berät die Gemeinden.
-2
-Die Gemeinden unterstützen den Kanton und erfüllen die übrigen Aufgaben des Umweltschutzrechts. Sie arbeiten untereinander und mit den
-1) SR 814.013.21
-2) Eingefügt durch Dekret vom 20. August 2002, in Kraft seit 30. September 2002
 
+1) Fassung gemäss Ziff. 5. des Dekrets zur Umsetzung der Neugestaltung des
+
+Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen im
+Kanton Aargau (NFA-Dekret Aargau, NFAD) vom 26. Juni 2007, in Kraft seit
+1. Januar 2008 (AGS 2007 S. 344).
+2) SR 814.013.21
+3) Eingefügt durch Dekret vom 20. August 2002, in Kraft seit 30. September 2002
 (AGS 2002 S. 246).
-3) SR 814.710
+4) SR 814.710
 
 2
 
@@ -93,6 +96,10 @@ Umweltschutzdekret
 
 781.110
 
+miteinander Vereinbarungen über die Art der Aufgabenerfüllung mit
+Zielen und Programmen schliessen. Der Kanton berät die Gemeinden.
+2
+Die Gemeinden unterstützen den Kanton und erfüllen die übrigen Aufgaben des Umweltschutzrechts. Sie arbeiten untereinander und mit den
 Gemeindeverbänden zusammen. Über Verträge der Gemeinden und
 Gemeindeverbände über die Kantonsgrenzen hinweg ist das Baudepartement 1) rechtzeitig vor deren Abschluss zu informieren.
 3
@@ -112,15 +119,10 @@ andere durch Abfälle belastete Standorte (Altlasten) auswirken;
 g) 3) Bewilligung der Errichtung und Änderung von Bauten und Anlagen
 im Geltungsbereich der Verordnung über den Schutz vor nichtionisierender Strahlung (NISV) vom 23. Dezember 1999.
 § 4
-1
 Das Baudepartement 4) ist die allgemein zuständige kantonale Vollzugs- Innerkantonale
 Organisation
 und Aufsichtsbehörde.
-5)
-2
-Die Abteilung für Umwelt des Baudepartements ist die kantonale
-Fachstelle für Umweltschutz im Sinne der Bundesvorschriften. Sie nimmt
-Aufgaben der Koordination, der Information und der Ausbildung für die
+1
 
 1) Heute: Departement Bau, Verkehr und Umwelt
 2) SR 814.012
@@ -128,7 +130,6 @@ Aufgaben der Koordination, der Information und der Ausbildung für die
 
 (AGS 2002 S. 246).
 4) Heute: Departement Bau, Verkehr und Umwelt
-5) Heute: Departement Bau, Verkehr und Umwelt
 
 3
 
@@ -136,7 +137,11 @@ Aufgaben der Koordination, der Information und der Ausbildung für die
 
 Umweltschutzdekret
 
-Tätigkeit der kantonalen Verwaltung sowie bei Gemeinden und Gemeindenverbänden wahr. 1)
+2
+Die Abteilung für Umwelt des Baudepartements 1) ist die kantonale
+Fachstelle für Umweltschutz im Sinne der Bundesvorschriften. Sie nimmt
+Aufgaben der Koordination, der Information und der Ausbildung für die
+Tätigkeit der kantonalen Verwaltung sowie bei Gemeinden und Gemeindenverbänden wahr. 2)
 3
 Der Regierungsrat kann bestimmte Aufgaben und Befugnisse anderen
 kantonalen Amtsstellen übertragen.
@@ -174,14 +179,13 @@ Wer Massnahmen nach dem Umweltschutzrecht von Bund und Kanton
 verursacht, trägt dafür die Kosten.
 2
 Für Amtshandlungen des Kantons bei der Umsetzung des Umweltschutzrechts ist das Dekret über die durch den Staat zu beziehenden
-Gebühren vom 23. November 1977 2) massgebend. Für Bewilligungen,
-Kontrollen und besondere Dienstleistungen wird eine kostendeckende
-Gebühr bis maximal Fr. 50'000.– erhoben.
+Gebühren vom 23. November 1977 3) massgebend. Für Bewilligungen,
 
-1) Fassung gemäss Dekret vom 20. August 2002, in Kraft seit 30. September 2002
+1) Heute: Departement Bau, Verkehr und Umwelt
+2) Fassung gemäss Dekret vom 20. August 2002, in Kraft seit 30. September 2002
 
 (AGS 2002 S. 246).
-2) SAR 661.110
+3) SAR 661.110
 
 4
 
@@ -189,6 +193,8 @@ Umweltschutzdekret
 
 781.110
 
+Kontrollen und besondere Dienstleistungen wird eine kostendeckende
+Gebühr bis maximal Fr. 50'000.– erhoben.
 § 7
 1
 Die zuständigen Behörden können Bewilligungen von einer angemes- Sicherheitsund
@@ -229,20 +235,20 @@ II. Luftreinhaltung
 1
 Der Regierungsrat bezeichnet die Gebiete, bei denen feststeht oder zu Massnahmenplan
 erwarten ist, dass übermässige Immissionen auftreten. Er erlässt einen Luftreinhaltung
-Massnahmenplan, soweit die Immissionen nicht von einer einzelnen stationären Anlage verursacht werden, und weist die Vollzugsbehörden an,
-diese Massnahmen innert einer Frist zu vollziehen.
 5
 
 781.110
 
 Umweltschutzdekret
 
+Massnahmenplan, soweit die Immissionen nicht von einer einzelnen stationären Anlage verursacht werden, und weist die Vollzugsbehörden an,
+diese Massnahmen innert einer Frist zu vollziehen.
+2
 Zur Verhinderung oder Beseitigung von übermässigen Immissionen, die
 von mehreren stationären Anlagen verursacht werden, kann der Regierungsrat die notwendigen Massnahmen durch Verordnung festlegen.
 3
 Der Regierungsrat überprüft die Verhältnisse alle fünf Jahre und erlässt
 bei Bedarf einen geänderten Massnahmenplan. Er informiert die Bevölkerung über die Wirksamkeit der in den Plänen enthaltenen Massnahmen.
-2
 
 Kontrolle und
 Messungen
@@ -269,22 +275,30 @@ Lärmbelastungskataster,
 Strassensanierungsprogramme und
 Mehrjahrespläne
 
-6
-
 § 12
 1
 Der Kanton und die Gemeinden koordinieren die Ermittlung der Lärmimmissionen an National-, Kantons-, Gemeinde- und Privatstrassen und
 integrieren die Ergebnisse in einen gesamtheitlichen Strassenlärmbelastungskataster.
 2
 Der Regierungsrat beschliesst nach Anhörung der betroffenen Gemeinden über die Sanierungsprogramme sowie die Mehrjahrespläne für die
-National- und Kantonsstrassen. Er stimmt sie auf die zur Verfügung stehenden Mittel ab.
-3
-Die Gemeinden erstellen die Sanierungsprogramme und Mehrjahrespläne für die übrigen Strassen und koordinieren mit dem Kanton die
-Weiterleitung an den Bund.
+Kantonsstrassen. Er stimmt sie auf die zur Verfügung stehenden Mittel
+ab. 1)
+
+1) Fassung gemäss Ziff. 5. des Dekrets zur Umsetzung der Neugestaltung des
+
+Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen im
+Kanton Aargau (NFA-Dekret Aargau, NFAD) vom 26. Juni 2007, in Kraft seit
+1. Januar 2008 (AGS 2007 S. 344).
+
+6
 
 Umweltschutzdekret
 
 781.110
+
+3
+Die Gemeinden erstellen die Sanierungsprogramme und Mehrjahrespläne für die übrigen Strassen und koordinieren mit dem Kanton die
+Weiterleitung an den Bund.
 
 IV. Umweltgefährdende Stoffe
 § 13
@@ -323,29 +337,29 @@ einer Betriebsbewilligung des Kantons. Wer Abfälle bloss sammelt oder von Abfä
 transportiert, benötigt keine Betriebsbewilligung.
 2
 Die Bewilligung wird erteilt, wenn auf Grund eines Konzepts über
-technische und organisatorische Vorkehren Gewähr für die umweltgerechte Entsorgung (einschliesslich der Behandlung oder Zwischenlagerung) der Abfälle besteht.
-3
-Die Bewilligung kann jederzeit eingeschränkt oder entzogen werden,
-wenn die Bewilligungsinhaberin oder der Bewilligungsinhaber die Voraussetzungen für die Erteilung nicht mehr erfüllt oder gegen Bestimmun7
+technische und organisatorische Vorkehren Gewähr für die umwelt7
 
 781.110
 
 Umweltschutzdekret
 
-gen, insbesondere der Umwelt- oder Gewässerschutzgesetzgebung, verstösst.
+gerechte Entsorgung (einschliesslich der Behandlung oder Zwischenlagerung) der Abfälle besteht.
+3
+Die Bewilligung kann jederzeit eingeschränkt oder entzogen werden,
+wenn die Bewilligungsinhaberin oder der Bewilligungsinhaber die Voraussetzungen für die Erteilung nicht mehr erfüllt oder gegen Bestimmungen, insbesondere der Umwelt- oder Gewässerschutzgesetzgebung, verstösst.
 
 Verunreinigter
 Aushub und
 Bodenverunreinigungen
 
 § 18
-1
 Wer auf einer Parzelle, bei der eine Verunreinigung besteht oder ein
 begründeter Verdacht dafür vorliegt, Boden ausheben und an einem
 anderen Ort wieder verwenden oder ablagern will, muss das Aushubmaterial vorgängig auf Schadstoffe untersuchen.
 2
 Ist das Aushubmaterial verunreinigt, muss die Bauherrschaft der
 zuständigen Behörde vorgängig Vorschläge zur umweltverträglichen Entsorgung (einschliesslich der Verwertung) unterbreiten.
+1
 
 VI. Bodenbelastungen
 
@@ -378,20 +392,19 @@ die nur eine Freihaltung bezwecken, ist keine UVP erforderlich.
 2
 Wird das Vorhaben in mehreren Verfahren öffentlich aufgelegt, wird die
 UVP möglichst frühzeitig und in jedem Verfahren so weit durchgeführt,
-wie die Auswirkungen des Projekts auf die Umwelt für den jeweiligen
-Entscheid bekannt sein müssen. Einwände gegen UVP-pflichtige Anlagen
-sind nur so weit zulässig, wie sie nicht im vorausgegangenen
-Verfahrensstadium vorgebracht werden konnten.
 
 Umweltschutzdekret
 
 781.110
 
+wie die Auswirkungen des Projekts auf die Umwelt für den jeweiligen
+Entscheid bekannt sein müssen. Einwände gegen UVP-pflichtige Anlagen
+sind nur so weit zulässig, wie sie nicht im vorausgegangenen
+Verfahrensstadium vorgebracht werden konnten.
 3
 Auf eine mehrstufige UVP darf verzichtet werden, wenn in der ersten
 Stufe das Vorhaben im Hinblick auf das Umweltrecht bereits umfassend
 beurteilt werden kann.
-
 § 21
 1
 Bei Vorhaben, die der UVP unterliegen, kündigt die Bewilligungs- Publikationsbehörde im kantonalen Amtsblatt und im amtlichen Publikationsorgan der vorschriften
