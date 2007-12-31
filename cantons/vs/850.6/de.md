@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.6"
 title: "Gesetz über die Eingliederung behinderter Menschen"
 lang: "de"
-version: "1996-05-01"
-source: "https://www.lexfind.ch/tolv/93562/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/93564/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18602"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Gesetz
 über die Eingliederung behinderter Menschen
 vom 31. Januar 1991
-
+______________________________________________________________
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 18 und 20 der Kantonsverfassung;
 auf Antrag des Staatsrates,
@@ -46,18 +46,16 @@ Art. 4
 Aufgabe des Staates
 1
 Der Staatsrat wacht über die Anwendung des vorliegenden Gesetzes.
+2
+Er wacht darüber, dass die für die Gemeinschaft im allgemeinen getroffenen
 
 850.6
--22
-
-Er wacht darüber, dass die für die Gemeinschaft im allgemeinen getroffenen
-Massnahmen ebenfalls der Situation der behinderten Menschen Rechnung
+-2Massnahmen ebenfalls der Situation der behinderten Menschen Rechnung
 tragen.
 3
 Das zuständige Departement, nachfolgend Departement genannt, plant in
 Zusammenarbeit mit den betroffenen Institutionen und Organisationen die
-allgemeinen Massnahmen zur Förderung der Eingliederung behinderter
-Menschen.
+allgemeinen Massnahmen zur Förderung der Eingliederung behinderter Menschen.
 4
 Es fördert den Verbleib zu Hause.
 5
@@ -95,15 +93,13 @@ medizinische Massnahmen ergriffen.
 2
 Es können Primarklassen mit reduziertem Bestand geschaffen werden, um
 die Eingliederung behinderter Schüler zu fördern.
+3
+Das mit der Anwendung der speziellen Massnahmen beauftragte Departement sorgt für eine gute Koordination mit dem für das vorliegende Gesetz
 
 850.6
--33
-
-Das mit der Anwendung der speziellen Massnahmen beauftragte Departement sorgt für eine gute Koordination mit dem für das vorliegende Gesetz
-verantwortlichen Departement.
+-3verantwortlichen Departement.
 4
-Die für die behinderten Schüler vorgesehenen Massnahmen können im
-Vorschulalter beginnen und sich bis zum erfüllten 20. Altersjahr erstrecken.
+Die für die behinderten Schüler vorgesehenen Massnahmen können im Vorschulalter beginnen und sich bis zum erfüllten 20. Altersjahr erstrecken.
 5
 Der Grosse Rat legt auf dem Dekretswege die Bestimmungen betreffend die
 speziellen Massnahmen fest.
@@ -134,25 +130,27 @@ Massnahmen
 Das Departement wirkt mit namentlich bei der allgemeinen und intellektuellen Ausbildung, bei der beruflichen Wiedereingliederung, bei der Organisation der Fortbildung, der Umschulung und der Weiterbildung der behinderten
 Menschen.
 2
-Das für die Berufsausbildung verantwortliche Departement ergreift im Einverständnis mit dem mit der Anwendung des vorliegenden Gesetzes beauftragten Departement Massnahmen zur Erleichterung der beruflichen Wiedereingliederung behinderter Menschen sowie des Zugangs zur Berufsausbildung und zu Berufsdiplomen.
+Das für die Berufsausbildung verantwortliche Departement ergreift im Einverständnis mit dem mit der Anwendung des vorliegenden Gesetzes beauftragten Departement Massnahmen zur Erleichterung der beruflichen Wiedereingliederung behinderter Menschen sowie des Zugangs zur Berufsausbildung
+und zu Berufsdiplomen.
 3
 Es kann solche Diplome schaffen.
 4
 Die Massnahmen müssen den behinderten Menschen zu Gute kommen, indem ihren Fähigkeiten und, soweit als möglich, ihren Wünschen Rechnung
 getragen wird.
-
-850.6
--4Art. 13
+Art. 13
 Lehrstellen
 1
 Die Gemeinwesen, die subventionierten Institutionen und der Privatsektor
-bemühen sich, den behinderten Menschen Lehrstellen und Plätze zur Durchführung von Eingliederungsmassnahmen zu reservieren.
+bemühen sich, den behinderten Menschen Lehrstellen und Plätze zur Durch-
+
+850.6
+-4führung von Eingliederungsmassnahmen zu reservieren.
 2
 Sie können, ausser dem genehmigten Kontingent, eine oder je nach der Anzahl der Ausbildungsplätze mehrere behinderte Personen ausbilden.
 Art. 14
 Beschäftigung
 Die Arbeitsmöglichkeiten für behinderte Menschen müssen im offenen und
-im geschützten Milieu angeboten werden.
+im geschützten M ilieu angeboten werden.
 Art. 15
 Privatsektor
 1
@@ -189,13 +187,13 @@ Wohnungen für behinderte Menschen
 1
 Das Departement fördert den Bau und die Anpassung von Wohnungen für
 behinderte Menschen.
-
-850.6
--52
-
+2
 Es kann beim Kauf, beim Bau oder beim Umbau eines Wohnobjektes für die
 zusätzlichen behinderungsbedingten Kosten eine finanzielle Hilfe gewähren.
-3
+
+850.6
+-53
+
 Es kann auch, falls notwendig, einem behinderten Menschen eine finanzielle
 Hilfe an seine Mietkosten gewähren.
 4
@@ -239,10 +237,11 @@ sind so zu erstellen, dass den Bedürfnissen der behinderten Menschen Rechnung g
 Kosten entstehen.
 4
 Die Erteilung der Baubewilligung oder der Betriebsbewilligung ist von der
-Einhaltung der vorliegenden Bestimmungen abhängig. Zu diesem Zweck er-
+Einhaltung der vorliegenden Bestimmungen abhängig. Zu diesem Zweck erlässt das Departement genaue Richtlinien zuhanden der zuständigen Gemeinde- und Kantonsbehörden. Es legt fest, welche durch das behindertengerechte
+Bauen bedingten Mehrflächen bei der Berechnung der Bruttogeschossfläche
 
 850.6
--6lässt das Departement genaue Richtlinien zuhanden der zuständigen Gemeinde- und Kantonsbehörden. Es legt fest, welche durch das behindertengerechte Bauen bedingten Mehrflächen bei der Berechnung der Bruttogeschossfläche in Abzug gebracht werden können.
+-6in Abzug gebracht werden können.
 5
 Für die Anpassung der bestehenden Gebäude und Anlagen an die Bedürfnisse der behinderten Menschen kann eine finanzielle Hilfe gewährt werden.
 6
@@ -258,7 +257,7 @@ behinderten Menschen namentlich durch Beratung, durch soziale, kulturelle
 und sportliche Aktivitäten sowie durch die Organisation von Freizeit und Ferien fördern, und kann sie finanziell unterstützen.
 
 5. Kapitel: Beiträge an die spezialisierten Institutionen
-Art. 25
+Art. 252
 Bedingungen
 Um, gestützt auf dieses Gesetz, einen Beitrag für den Bau oder den Betrieb zu
 erhalten, muss eine öffentliche oder private spezialisierte Institution folgende
@@ -267,42 +266,38 @@ a) durch den Staatsrat als gemeinnützig anerkannt sein;
 b) mit dem Staat einen gültigen Vertrag haben;
 c) nicht über genügend Mittel verfügen;
 d) einen zweckmässigen und wirtschaftlichen Betrieb gewährleisten;
-e) alle Rechte auf Beiträge der Invalidenversicherung und des Bundes nutzen;
+e) aufgehoben
 f) von den behinderten Menschen oder ihren Vertretern einen angemessenen
 Beitrag beziehen, dessen Höhe der Staatsrat festlegt.
-Art. 26
+Art. 262
 Anerkennung
 1
 Um als gemeinnützig anerkannt zu werden, muss eine spezialisierte Institution:
 a) ihre Daseinsberechtigung durch das angestrebte Ziel und den Bestand der
 zu betreuenden behinderten Menschen rechtfertigen;
 b) die Bedingungen des Departementes betreffend die funktionelle und geographische Verteilung der Aktivitäten beachten;
-c) die vorgeschriebenen Bedingungen der Invalidenversicherung erfüllen, um
-das Recht auf Beiträge zu erhalten..
+c) aufgehoben
 2
-Der Staatrat kann im Bedarfsfall spezialisierte Institutionen anerkennen,
-welche die unter Buchstabe c) dieses Artikels vorgesehenen Bedingungen
-nicht erfüllen.
-
-850.6
--7-
+Aufgehoben
 
 1. Investitionsbeiträge
 Art. 27
 Grundsatz
 1
 Der Staat gewährt Beiträge für den Kauf, den Bau, die Vergrösserung, die
-Renovation, die Anpassung, den Umbau und die Ausstattung von Einrichtungen.
+Renovation, die Anpassung, den Umbau und die Ausstattung von Einrichtun-
+
+850.6
+-7gen.
 2
 Das Gesetz vom 24. Juni 1980 über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle ist anwendbar.
-Art. 28
+Art. 282
 Ansatz
 1
-Der Subventionsansatz beträgt 10 bis 40 Prozent je nach den finanziellen
-Möglichkeiten der spezialisierten Institution und der Art der Investition.
+Der Subventionsansatz beträgt 45 bis 75 Prozent. Der Restbetrag wird über
+die Betriebsrechnung der Institutionen amortisiert.
 2
-Wenn der Bund seinen Beteiligungsmodus ändert, kann der Grosse Rat den
-Subventionsansatz anpassen.
+Aufgehoben
 Art. 29
 Rückzahlung
 Der Bezug eines Beitrages verpflichtet, das angestrebte Ziel während 30 Jahren zu verfolgen. Ein Einstellen der Tätigkeit oder eine Zweckentfremdung
@@ -319,7 +314,7 @@ Grundsatz
 Der Staat und die Gemeinden beteiligen sich an den Betriebskosten der Einrichtungen und Strukturen der spezialisierten Institutionen im Verhältnis zur
 Anzahl der aufgenommenen behinderten Menschen, die im Wallis wohnhaft
 sind.
-Art. 32
+Art. 322
 Höhe des Beitrages
 1
 Das Departement legt den Beitrag an die Betriebskosten fest, indem es der
@@ -328,15 +323,16 @@ Finanzkraft der spezialisierten Institutionen, der notwendigen Speisung namentli
 Bei der Berechnung des Defizites werden die eigenen Einnahmen, wie Vermögenserträge, Erträge aus Sammlungen und andere gleichartige Eingänge,
 nicht berücksichtigt.
 3
-Der Beitrag übersteigt in der Regel 80 Prozent des Defizites nicht. Wenn die
-eigenen Einnahmen des Geschäftsjahres den Saldo des verbleibenden Defizites nicht vollständig decken, kann der Staatsrat bei berechtigten Gründen die
+Handelt es sich um Institutionen ohne Leistungsauftrag, übersteigt der Beitrag in der Regel 80 Prozent des Defizits nicht. Wenn die eigenen Einnahmen
+des Geschäftsjahres den Saldo des verbleibenden Defizits nicht vollständig
+decken, kann der Staatsrat bei berechtigten Gründen entscheiden, dass der
+Staat die Differenz übernimmt.
+4
+Handelt es sich um Institutionen mit einem Leistungsauftrag, ist die Grenze
+von 80 Prozent des Defizits nicht anwendbar.
 
 850.6
--8Differenz übernehmen.
-4
-Wenn der Bund seinen Beteiligungsmodus ändert oder im Bedarfsfall, kann
-der Grosse Rat den Subventionsansatz anpassen.
-Art. 33
+-8Art. 33
 Plazierung ausserhalb des Kantons
 1
 Die Beiträge an die Betriebskosten für ausserhalb des Kantons gelegene Einrichtungen werden mit Ausnahme jener Fälle, für die der Staatsrat einen eigenen Vertrag abgeschlossen hat, ausschliesslich für behinderte Menschen gewährt, deren Plazierung vorgängig durch das Departement bewilligt wurde.
@@ -347,14 +343,16 @@ Art. 34
 Private Einrichtungen
 Im Bedarfsfall kann das Departement die Plazierung von behinderten Menschen in privaten Einrichtungen bewilligen und sich an den diesbezüglichen
 Kosten beteiligen.
-Art. 35
+Art. 352
 Aufteilung der Ausgaben für die Betriebsbeiträge
 1
 Die Gesamtausgaben für die Betriebskosten gemäss Artikel 31 bis 34 des
 vorliegenden Gesetzes werden zu einem Drittel auf die Gemeinden und zu
 zwei Dritteln auf den Staat verteilt.
 2
-Der Beitrag der Gemeinden wird im Verhältnis zur Bevölkerungszahl festgelegt.
+Die Beteiligung der Gemeinden wird gemäss den Kriterien des Gesetzes über
+die Harmonisierung der Finanzierung der Sozialsysteme sowie der Systeme
+für die soziale und berufliche Eingliederung aufgeteilt.
 
 6. Kapitel: Verschiedene Bestimmungen
 Art. 36
@@ -378,18 +376,18 @@ Diese kantonale Kommission ist ein beratendes Organ des Staatsrates in den
 Bereichen, welche die behinderten Menschen betreffen.
 3
 Sie berät das Departement namentlich in der Ausarbeitung der zur Anwendung
-des vorliegenden Gesetzes notwendigen Unterlagen, in der Planung der allgemeinen für die behinderten Menschen bestimmten Massnahmen und in
+des vorliegenden Gesetzes notwendigen Unterlagen, in der Planung der allgemeinen für die behinderten Menschen bestimmten Massnahmen und in der
+Förderung von vorbeugenden Massnahmen, in der Organisation und der
+Überwachung von Einrichtungen und Institutionen, welche behinderte Menschen aufnehmen.
 
 850.6
--9der Förderung von vorbeugenden Massnahmen, in der Organisation und der
-Überwachung von Einrichtungen und Institutionen, welche behinderte Menschen aufnehmen.
-Art. 38
+-9Art. 38
 Aufsicht
 Alle Einrichtungen, die behinderte Menschen aufnehmen, sind der Aufsicht
-des Departementes unterstellt und ihr Betrieb bedarf einer Bewilligung.
+des Departements unterstellt und ihr Betrieb bedarf einer Bewilligung.
 Art. 39
 Beschwerdeinstanz
-Gegen die Verfügungen des Departementes kann beim Staatsrat Beschwerde
+Gegen die Verfügungen des Departements kann beim Staatsrat Beschwerde
 eingereicht werden. Darüber hinaus sind die Bestimmungen des Gesetzes vom
 6. Oktober 1976 über das Verwaltungsverfahren und die Verwaltungsrechtspflege anwendbar.
 
@@ -416,14 +414,29 @@ So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den 31. Januar
 1991.
 Der Präsident des Grossen Rates: Bernard Premand
 Die Schriftführer: Hermann Fux, Jean-Dominique Cipolla
-Publikation
-In Kraft
 Titel und Änderungen
 G über die Eingliederung behinderter Menschen
 vom 31. Januar 1991
-GS/VS 1992, 9 1.3.1993
 1
-Subventionsgesetz vom 13. November 1995: n.: Art.
-3bis
-GS/VS 1996, 55 1.5.1996
-a.: aufgehoben; n .: neu; n.W. neuer Wortlaut
+Subventionsgesetz vom 13. November 1995: n.:
+Art. 3bis
+2
+Änderung vom 13. September 2007: n.W.: Art. 25,
+26. 28, 32, 35 (gültig bis 31.12.2010)
+a.: aufgehoben; n .: neu; n.W.: neuer Wortlaut
+
+Publikation
+
+In Kraft
+
+GS/VS 1992, 9
+
+1.3.1993
+
+GS/VS 1996, 55
+
+1.5.1996
+
+Abl. Nr. 52/2007
+
+1.1.2008
