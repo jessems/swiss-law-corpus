@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "671.71"
 title: "Verordnung zum Gesetz über die Abgeltung ökologischer Leistungen"
 lang: "de"
-version: "2002-04-22"
-source: "https://www.lexfind.ch/tolv/70548/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/70549/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13974"
 format: "pdf"
 ---
@@ -20,10 +20,10 @@ in Ausführung des Gesetzes über die Abgeltung ökologischer Leistungen vom
 22. September 19912
 als Verordnung:
 
-Zuständige Stelle des Staates
+Zuständige Stelle des Kantons
 Art. 1.3
-1 Das Planungsamt ist zuständige Stelle des Staates, soweit diese Verordnung
-nichts anderes bestimmt.
+1 Das Amt für Natur, Jagd und Fischerei ist zuständige Stelle des Kantons,
+soweit diese Verordnung nichts anderes bestimmt.
 2 Das Landwirtschaftsamt:
 a) wickelt den Zahlungsverkehr mit dem Bundesamt für Landwirtschaft ab;
 b) beantragt Bundesbeiträge nach der eidgenössischen
@@ -194,8 +194,8 @@ Verzeichnis und Übersichtsplan geben Auskunft über Lage, Objekttyp und
 Bewirtschafter der Flächen.
 Abrechnungsliste
 Art. 9.16
-1 Die politische Gemeinde reicht dem Planungsamt bis 1. September die
-Abrechnungsliste ein.
+1 Die politische Gemeinde reicht dem Amt für Natur, Jagd und Fischerei bis
+1. September die Abrechnungsliste ein.
 2
 Die Abrechnungsliste enthält:
 a) Namen der Beitragsempfänger mit Bestätigung der Berechtigung auf
@@ -235,8 +235,8 @@ c) Bäume und Sträucher bedecken nicht mehr als 50 Prozent der Fläche.
 
 1.2
 Beurteilung der Qualität
-a) Die vom Planungsamt bezeichnete Fachperson nimmt die Prüfung wenn immer
-möglich im Beisein des Bewirtschafters vor.
+a) Die vom Amt für Natur, Jagd und Fischerei bezeichnete Fachperson nimmt die
+Prüfung wenn immer möglich im Beisein des Bewirtschafters vor.
 b) Ein Randstreifen von 5 m Breite wird nicht in die Flächenbeurteilung einbezogen.
 Ausgenommen sind sehr schmale Parzellen.
 c) Die Qualität einer Parzelle wird auf Testflächen mit einem Radius von 3 m überprüft.
@@ -366,9 +366,9 @@ Wollgräser*
 Zittergras
 Zypressenblättrige
 Wolfsmilch
-* Mitteilung an das kantonale Planungsamt, wenn die Testfläche die erforderliche
-Mindestqualität nicht erreicht, aber auf der Fläche 1 oder 2 Arten mit * mit hoher
-Deckung oder 3 Arten mit * vorkommen.
+* Mitteilung an das kantonale Amt für Natur, Jagd und Fischerei, wenn die Testfläche
+die erforderliche Mindestqualität nicht erreicht, aber auf der Fläche 1 oder 2 Arten mit *
+mit hoher Deckung oder 3 Arten mit * vorkommen.
 
 2.
 Hecken, Feld- und Ufergehölze
@@ -459,13 +459,14 @@ Vernetzung
 1.
 Voraussetzungen für die Auszahlung von Vernetzungsbeiträgen
 Voraussetzungen für die Auszahlung von Vernetzungsbeiträgen sind:
-a) ein vom kantonalen Planungsamt genehmigtes Vernetzungsprojekt;
+a) ein vom kantonalen Amt für Natur, Jagd und Fischerei genehmigtes
+Vernetzungsprojekt;
 b) eine Bewirtschaftungsvereinbarung.
 
 2.
 Voraussetzungen für die Genehmigung des Vernetzungsprojektes
-Das kantonale Planungsamt genehmigt ein Vernetzungsprojekt, wenn dieses wenigstens
-folgende Elemente enthält:
+Das kantonale Am für Natur, Jagd und Fischerei genehmigt ein Vernetzungsprojekt,
+wenn dieses wenigstens folgende Elemente enthält:
 a) Zieldefinition;
 b) Perimeter (wenigstens 50 ha);
 c) Darstellung des Ausgangszustands;
@@ -481,21 +482,22 @@ Naturschutzflächen (insbesondere Pufferzonen);
 
 3.
 Kontrolle
-Die Projektleitung überprüft die Umsetzung der Ziele und informiert das kantonale
-Planungsamt in einem schriftlichen Bericht über den Stand der Arbeiten im dritten und
-sechsten Jahr der Vertragsperiode.
-Spätestens nach der ersten 6-jährigen Verpflichtungsperiode prüft das kantonale
-Planungsamt, ob die Teilnahme entsprechend dem Umsetzungskonzept zugenommen
-hat, so dass die Erreichung des Sollzustandes realistisch bleibt. Das kantonale
-Planungsamt entscheidet aufgrund des Ergebnisses dieser Überprüfung über
-Weiterführung oder Abbruch des Projektes.
+Die Projektleitung überprüft die Umsetzung der Ziele und informiert das kantonale Amt
+für Natur, Jagd und Fischerei in einem schriftlichen Bericht über den Stand der Arbeiten
+im dritten und sechsten Jahr der Vertragsperiode.
+Spätestens nach der ersten 6-jährigen Verpflichtungsperiode prüft das kantonale Amt für
+Natur, Jagd und Fischerei, ob die Teilnahme entsprechend dem Umsetzungskonzept
+zugenommen hat, so dass die Erreichung des Sollzustandes realistisch bleibt. Das
+kantonale Amt für Natur, Jagd und Fischerei entscheidet aufgrund des Ergebnisses dieser
+Überprüfung über Weiterführung oder Abbruch des Projektes.
 
 1 nGS 27-41; nGS 31-104. Im Amtsblatt veröffentlicht am 2. März 1992,
 ABl 1992, 532; in Vollzug ab 2. März 1992. Geändert durch Abschnitt II Ziff.
 34 des VII. Nachtrags zur EDBO-MS vom 15. Januar 1996, nGS 31-31 (sGS
-143.4); Nachtrag vom 9. April 2002, nGS 37-45.
+143.4); Nachtrag vom 9. April 2002, nGS 37-45; Abschnitt II Ziff. 33 des VI.
+Nachtrags zum GeschR vom 30. Oktober 2007, nGS 42-101 (sGS 141.3).
 2 sGS 671.7.
-3 Fassung gemäss Nachtrag.
+3 Geändert durch VI. Nachtrag zum GeschR.
 4 Fassung gemäss Nachtrag.
 5 Fassung gemäss Nachtrag.
 6 Gilt als zusätzliche ökologische Leistung gegenüber der eidg
@@ -517,11 +519,11 @@ SR 451.1).
 13 Fassung gemäss Nachtrag.
 14 Art. 8 GAöL, sGS 671.7.
 15 Fassung gemäss Nachtrag.
-16 Fassung gemäss Nachtrag.
+16 Geändert durch VI. Nachtrag zum GeschR.
 17 SR 910.14.
 18 Art. 15 GAöL, sGS 671.7.
 19 sGS 951.1.
 20 2. März 1992.
-21 Fassung gemäss Nachtrag
+21 Geändert durch VI. Nachtrag zum GeschR.
 22 SR 910.14.
-23 Fassung gemäss Nachtrag.
+23 Geändert durch VI. Nachtrag zum GeschR.
