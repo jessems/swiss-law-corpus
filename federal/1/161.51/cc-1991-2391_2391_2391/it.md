@@ -4,8 +4,8 @@ sr: "161.51"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/2391_2391_2391"
 title: "Ordinanza del 16 ottobre 1991 sui diritti politici degli Svizzeri all'estero"
 lang: "it"
-version: "2002-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2391_2391_2391/20020801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2391_2391_2391-20020801-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2391_2391_2391/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2391_2391_2391-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -60,12 +60,14 @@ g.
 
 Comune nel quale intendono esercitare i loro diritti (Comune di voto) e relativo Cantone.
 
-3 Come Comune di voto gli Svizzeri all’estero possono scegliere uno dei loro
-Comuni d’origine o di precedente domicilio. Se il diritto cantonale prevede un catalogo elettorale centrale, il Comune che tiene questo catalogo è considerato Comune
-di voto.
-4 Una volta scelto, il Comune di voto non può essere cambiato finché lo Svizzero
-all’estero è immatricolato presso la stessa rappresentanza.
+3 Come Comune di voto gli Svizzeri all’estero possono scegliere uno dei loro Comu-
 
+ni d’origine o di precedente domicilio. Se il diritto cantonale prevede un catalogo
+elettorale centrale, il Comune che tiene questo catalogo è considerato Comune di
+voto.
+4 Una volta scelto, il Comune di voto non può essere cambiato finché lo Svizzero
+
+all’estero è immatricolato presso la stessa rappresentanza.
 Art. 2
 
 Inoltro dell’annuncio
@@ -73,14 +75,13 @@ Inoltro dell’annuncio
 1 La rappresentanza inoltra l’annuncio al Comune di voto.
 2 Trasmette una copia dell’annuncio al Comune di origine.
 
-RU 1991 2391
 1
+
 RS 161.5
 
 1
 
 161.51
-
 Art. 3
 
 Diritti politici
@@ -92,7 +93,6 @@ Rinnovo dell’annuncio
 vano l’annuncio prima della scadenza di un termine di quattro anni dall’ultimo
 annuncio, sia per scritto, sia presentandosi di persona presso il Comune di voto.
 1bis L’annuncio può anche essere rinnovato per mezzo di un modulo prestampato. Il
-
 Comune di voto recapita almeno una volta all’anno, assieme al materiale di voto, un
 modulo prestampato a ogni Svizzero all’estero avente diritto di voto. Il modulo deve
 essere rispedito firmato e datato.2
@@ -112,8 +112,9 @@ Conferma dell’iscrizione
 1 Il Comune di voto conferma allo Svizzero all’estero, direttamente con il modulo
 
 previsto a tal fine, l’iscrizione nel catalogo elettorale e il rinnovo dell’annuncio giusta l’articolo 3.
-2 Se rifiuta l’iscrizione, il Comune di voto lo comunica all’interessato, alla rappresentanza e al Comune d’origine adducendone le ragioni.
+2 Se rifiuta l’iscrizione, il Comune di voto lo comunica all’interessato, alla rappre-
 
+sentanza e al Comune d’origine adducendone le ragioni.
 Art. 6
 
 Notifica di partenza e exmatricolazione
@@ -127,11 +128,12 @@ Cambiamento di domicilio all’interno dello stesso circondario
 consolare
 
 1 Lo Svizzero all’estero che cambia domicilio all’interno dello stesso circondario
+
 consolare deve notificarlo tempestivamente alla rappresentanza svizzera prima del
 prossimo scrutinio.
 2 La rappresentanza trasmette la notifica al Comune di voto. Questa notifica vale
-
 come rinnovo dell’annuncio ai sensi dell’articolo 3.
+
 Art. 8
 
 Radiazione dal catalogo elettorale
@@ -152,7 +154,7 @@ in caso di exmatricolazione;
 
 Introdotto dal n. I dell’O del 14 giu. 2002, in vigore dal 1° ago. 2002 (RU 2002 1758).
 
-Svizzeri all'estero – O
+Svizzeri all’estero – O
 
 161.51
 
@@ -193,9 +195,9 @@ all’estero.
 può essere recapitato per posta normale, sempreché la partecipazione tempestiva allo
 scrutinio non ne risulti compromessa.
 3 Se riceve troppo tardi il materiale di voto nonostante spedizione tempestiva o se la
-sua scheda perviene troppo tardi nel Comune di voto, l’avente diritto di voto non
-può far valere questo ritardo.
 
+sua scheda perviene troppo tardi nel Comune di voto, l’avente diritto di voto non può
+far valere questo ritardo.
 Art. 11
 
 Trasferimento all’estero o in un altro circondario consolare
@@ -219,7 +221,6 @@ RS 161.5
 3
 
 161.51
-
 Art. 13
 
 Diritti politici
@@ -255,23 +256,28 @@ al titolare della procura.
 Sezione 3: Firma di referendum e iniziative popolari
 Art. 16
 1 Gli Svizzeri all’estero che intendono firmare iniziative popolari o domande di
+
 referendum in materia federale indicano sulla lista delle firme il loro Comune di voto
 e il relativo Cantone.
-2 Come domicilio, indicano il loro domicilio all’estero (compresi lo Stato e il
-Comune).
+2 Come domicilio, indicano il loro domicilio all’estero (compresi lo Stato e il Comu-
+
+ne).
 3 L’attestazione del diritto di voto da parte del Comune di voto vale come rinnovo
+
 dell’annuncio giusta l’articolo 3.
 
 Sezione 4: Informazione
 Art. 17
-1 Il periodico «Rivista svizzera» informa gli Svizzeri all’estero sulle imminenti ed
+1 Il
 
-elezioni.
+periodico «Rivista svizzera» informa gli Svizzeri all’estero sulle imminenti
+votazioni ed elezioni.
+
 2 Il Dipartimento federale degli affari esteri provvede alla spedizione.
 
 4
 
-Svizzeri all'estero – O
+Svizzeri all’estero – O
 
 161.51
 
@@ -284,8 +290,8 @@ Esecuzione
 
 sente ordinanza.
 2 Distribuisce i moduli per l’annuncio giusta l’articolo 1 come pure per la conferma
-dell’iscrizione giusta l’articolo 5.
 
+dell’iscrizione giusta l’articolo 5.
 Art. 19
 
 Diritto previgente: abrogazione
