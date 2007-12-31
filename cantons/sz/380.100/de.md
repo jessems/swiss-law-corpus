@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "380.100"
 title: "Gesetz über die Sozialhilfe"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/83071/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/83072/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16821"
 format: "pdf-layout"
 ---
@@ -119,12 +119,14 @@ Dem zuständigen Departement obliegen:
 - e) Abklärungen für die Rechtspflege;
 - f) Vollzug von Aufträgen und Anordnungen der Fürsorge- und Vormundschaftsbehörden und Zusammenarbeit mit anderen Behörden.
 
-###### § 12 Organisation
+###### § 12[^3] Organisation
 
-Die Sozialhilfe der Gemeinden wird gewährt durch:
+<sup>1</sup> Die Sozialhilfe der Gemeinden wird gewährt durch:
 
 - a) private oder öffentliche Institutionen, denen die Gemeinden diese Aufgaben übertragen;
 - b) Sozialdienste einzelner oder mehrerer Gemeinden, sofern diese Aufgabe privaten oder öffentlichen Institutionen nicht übertragen wird.
+
+<sup>2</sup> Um Sozialhilfe fachgerecht zu gewähren, können mehrere Gemeinden einen regionalen Sozialdienst führen. Die Gemeinderäte der beteiligten Gemeinwesen schliessen dazu einen Zusammenarbeitsvertrag ab.
 
 ## 4. Spezialdienste und private Sozialdienste
 
@@ -160,7 +162,7 @@ Wer für seinen Lebensunterhalt und den seiner Familienangehörigen mit gleichem
 
 <sup>1</sup> Die wirtschaftliche Hilfe wird in der Regel in Bargeld, ausnahmsweise durch Erteilen von Gutsprachen oder auf andere Weise, gewährt.
 
-<sup>2</sup> Für Leistungen, die ein Hilfsempfänger von Dritten erwirkt (Ärzte, Spitäler, Wohnungsvermieter usw.) hat die Fürsorgebehörde nur einzustehen, soweit sie hiefür im voraus oder rechtzeitig Gutsprache geleistet hat.
+<sup>2</sup> Für Leistungen, die ein Hilfsempfänger von Dritten erwirkt (Ärzte, Spitäler, Wohnungsvermieter usw.) hat die Fürsorgebehörde nur einzustehen, soweit sie hiefür im Voraus oder rechtzeitig Gutsprache geleistet hat.
 
 <sup>3</sup> In dringenden Fällen, namentlich bei plötzlich eintretender Krankheit oder bei Unglücksfällen, darf die Gutsprache nicht verweigert werden, wenn die Hilfeleistung nach den Umständen sofort gewährt werden musste und die Gutsprache verlangt wird, sobald feststeht, dass für die Hilfeleistung keine andere Kostendeckung erwartet werden kann.
 
@@ -212,13 +214,15 @@ Begründet der Hilfsempfänger innerhalb des Kantons einen neuen Unterstützungs
 
 <sup>3</sup> Die Verwaltungskosten für die Vollstreckung von Unterhaltsansprüchen im Sinne von Art. 290 ZGB können dem Zahlungspflichtigen auferlegt werden.
 
-###### § 25 Rückerstattung
+###### § 25[^4] Rückerstattung
 
 <sup>1</sup> Wer wirtschaftliche Hilfe in Anspruch genommen hat, ist zur Rückerstattung verpflichtet, wenn er durch unwahre Angaben Leistungen erwirkt hat, oder wenn er finanziell in besonders günstige Verhältnisse gelangt ist.
 
 <sup>2</sup> Der Rückerstattungsanspruch erstreckt sich auf die Leistungen, die der Hilfsempfänger für sich selbst, seinen Ehegatten während der Ehe und seine Kinder während ihrer Unmündigkeit erhalten hat.
 
 <sup>3</sup> Gegenüber Erben von Personen, die wirtschaftliche Hilfe bezogen haben, erstreckt sich die Rückerstattungspflicht höchstens auf die empfangene Erbschaft unter Berücksichtigung des Verwandtschaftsgrades und der persönlichen Beziehungen zum Erblasser.
+
+<sup>3a</sup> Wirtschaftliche Hilfe, die als Vorschuss im Hinblick auf Leistungen einer Sozialversicherung, einer Privatversicherung oder eines Dritten gewährt worden ist und für die rückwirkend Nachzahlungen entrichtet werden, ist zurückzuerstatten. Das Vorschuss leistende Gemeinwesen kann bei der Versicherung oder beim Dritten die direkte Auszahlung der Nachzahlung im Umfang der geleisteten Vorschüsse verlangen.
 
 <sup>4</sup> Wirtschaftliche Hilfe, die jemand für sich während seiner Unmündigkeit oder bis zum Abschluss einer ordentlichen Ausbildung genossen hat, muss der Empfänger nicht zurückerstatten.
 
@@ -240,53 +244,16 @@ Verwandtenunterstützungen und Rückerstattungen sind von der Behörde des koste
 
 # IV. Heime und andere Betriebe
 
-###### § 28 Zuständigkeit
-
-<sup>1</sup> Die Gemeinden sind zuständig zur Errichtung, zum Unterhalt und zum Betrieb der erforderlichen Alters- und Pflegeheime, Bürgerheime sowie Kinderheime.
-
-<sup>2</sup> Mehrere Gemeinden können solche Heime in Form eines Zweckverbandes oder durch vertragliche Regelungen gemeinsam errichten und betreiben.
-
-<sup>3</sup> Anstelle der Gemeinden können Private solche Heime bauen und betreiben.
-
-###### § 29[^3] Kantonsbeiträge: – a) Alters- und Pflegeheime, Bürgerheime sowie Kinderheime
-
-<sup>1</sup> Der Kanton fördert den Neu- und Umbau von Alters- und Pflegeheimen, Bürgerheimen sowie Kinderheimen durch Gewährung von Beiträgen an die Gemeinden sowie an private gemeinnützige Institutionen.
-
-<sup>2</sup> Kantonsbeiträge werden nur gewährt, wenn das Bauvorhaben einem kommunalen oder regionalen Bedürfnis entspricht und sich die Standortgemeinde oder die interessierten Gemeinden des Einzugsgebietes an den Baukosten angemessen beteiligen.
-
-<sup>3</sup> Der Kantonsbeitrag beträgt 20 %.
-
-<sup>4</sup> Der Regierungsrat regelt die Höhe der anrechenbaren Kosten und entscheidet endgültig über den Beitrag.
-
-###### § 30 b) Ausserkantonale Heime und Betriebe
-
-<sup>1</sup> Der Kanton kann Bau- und Betriebsbeiträge an ausserkantonale Heime und andere Betriebe für Personen aller Altersstufen gewähren, die einer besonderen Behandlung und Betreuung bedürfen.
-
-<sup>2</sup> Voraussetzung ist, dass diese Heime oder Betriebe für den Vollzug dieses Gesetzes notwendig sind und innerhalb des Kantons keine gleichwertigen Einrichtungen in hinreichendem Masse zur Verfügung stehen.
-
-<sup>3</sup> Über Baubeiträge entscheidet unter Vorbehalt von § 30 Abs. 2 der Kantonsverfassung der Kantonsrat, über Betriebsbeiträge im Rahmen des Voranschlages der Regierungsrat.
-
-###### § 31 Bedingungen und Auflagen
-
-<sup>1</sup> Beitragszusicherungen können mit Auflagen und Bedingungen verbunden werden. Insbesondere kann verlangt werden, dass die Pensionstaxen in einem angemessenen Rahmen gehalten werden und dass die Heime hinsichtlich Standort den regionalen Bedürfnissen Rechnung tragen und baulich den besonderen Bedürfnissen der Gesundheit und Sicherheit genügen.
-
-<sup>2</sup> Bei Zweckentfremdung eines Heimes durch den Beitragsempfänger sind die Beiträge der öffentlichen Hand zurückzuerstatten. Die Rückerstattungspflicht erlischt nach 20 Jahren seit Baubeginn. Die Höhe der Rückerstattung richtet sich nach der Dauer der zweckentsprechenden Benützung.
-
-###### § 32 Bewilligungspflicht für private Heime
-
-<sup>1</sup> Zur Führung privater Heime und von Betrieben der privaten Sozialhilfe ist eine Bewilligung des Regierungsrates einzuholen.
-
-<sup>2</sup> Die Bewilligung wird erteilt, wenn die baulichen und betrieblichen Voraussetzungen der Zweckbestimmung des Heimes entsprechen.
+###### §§ 28 -32[^5]
 
 # V. Kostentragung
 
-###### § 33 Gemeinden
+###### § 33[^6] Gemeinden
 
 <sup>1</sup> Die Gemeinden tragen die Kosten:
 
 - a) der kommunalen Sozialhilfe;
-- b) der materiellen Hilfe, soweit die Gemeinde zahlungspflichtig ist;
-- c) des Baus, Unterhalts und Betriebes von Heimen gemäss § 28 des Gesetzes.
+- b) der materiellen Hilfe, soweit die Gemeinde zahlungspflichtig ist.
 
 <sup>2</sup> Sofern die Gemeinde bestimmte Aufgaben, die in ihren Zuständigkeitsbereich fallen, privaten Sozialdiensten überträgt, hat sie sich an den Kosten angemessen zu beteiligen.
 
@@ -318,9 +285,9 @@ Gegen Verfügungen der Fürsorgebehörde kann Beschwerde an den Regierungsrat er
 
 ###### § 38 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieses Gesetzes werden das Gesetz über die öffentliche Fürsorge vom 7. April 1965[^4] und die dazugehörende Vollziehungsverordnung vom 20. September 1965[^5] aufgehoben.
+Mit dem Inkrafttreten dieses Gesetzes werden das Gesetz über die öffentliche Fürsorge vom 7. April 1965[^7] und die dazugehörende Vollziehungsverordnung vom 20. September 1965[^8] aufgehoben.
 
-###### § 39[^6] Übergangsbestimmungen
+###### § 39[^9] Übergangsbestimmungen
 
 Mit dem Inkrafttreten dieses Gesetzes gehen die Hilfspflicht und die Kostentragung für wirtschaftliche Hilfe an bisher unterstützte Personen auf das nach neuem Gesetz zuständige Gemeinwesen über.
 
@@ -330,12 +297,15 @@ Mit dem Inkrafttreten dieses Gesetzes gehen die Hilfspflicht und die Kostentragu
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^7]
+<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^10]
 
-[^1]: GS 17-435 mit Änderungen vom 27. Januar 1994 (GS 18-508) und vom 7. Februar 2001 (Finanzausgleichsgesetz, Abl 2001 281).
+[^1]: GS 17-435 mit Änderungen vom 27. Januar 1994 (GS 18-508), vom 7. Februar 2001 (Finanzausgleichsgesetz, GS 20-41) und vom 28. März 2007 (SEG, GS 21-124b).
 [^2]: Angenommen in der Volksabstimmung vom 4. Dezember 1983 mit 12 026 Ja gegen 9338 Nein (Abl 1983 1061).
-[^3]: Abs. 3 in der Fassung vom 7. Februar 2001.
-[^4]: GS 15-77, 16-144.
-[^5]: GS 15-163.
-[^6]: Abs. 2 am 27. Januar 1994 aufgehoben.
-[^7]: 1. Januar 1985 (GS 17-442); Änderungen vom 27. Januar 1994 am 1. Januar 1996 (GS 18-509) und vom 7. Februar 2001 am 1. Januar 2002 (2001 970) in Kraft getreten.
+[^3]: Abs. 2 neu eingefügt am 28. März 2007.
+[^4]: Abs. 3a neu eingefügt am 28. März 2007.
+[^5]: Aufgehoben am 28. März 2007.
+[^6]: Abs. 1 Bst. c aufgehoben am 28. März 2007.
+[^7]: GS 15-77, 16-144.
+[^8]: GS 15-163.
+[^9]: Abs. 2 am 27. Januar 1994 aufgehoben.
+[^10]: 1. Januar 1985 (GS 17-442); Änderungen vom 27. Januar 1994 am 1. Januar 1996 (GS 18-509), vom 7. Februar 2001 am 1. Januar 2002 (Abl 2001 970) und vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2051) in Kraft getreten.
