@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/534"
 title: "Ordonnance du 22 août 2007 sur l'agrément et la surveillance des réviseurs (Ordonnance sur la surveillance de la révision, OSRev)"
 short: "OSRev"
 lang: "fr"
-version: "2007-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20070901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-534-20070901-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-534-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’agrément et la surveillance des réviseurs
 221.302.3
 
 (Ordonnance sur la surveillance de la révision, OSRev)
-du 22 août 2007 (Etat le 1er septembre 2007)
+du 22 août 2007 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral,
 vu les art. 10, al. 2, 15, al. 2, 21, al. 3, 33, al. 2, 39, al. 1, let. d, et 41 de la loi
@@ -1013,14 +1013,20 @@ Titre précédant l’art. 29a
 Art. 29a
 ...
 
+3. Ordonnance du 24 août 2005
+concernant l’organe de révision des fondations10
+Art. 1, al. 1 et 2
+...
 7
 8
 9
+10
 
 [RO 1992 1210]
 RS 172.010.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 RS 172.213.1. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
+RS 211.121.3. Les modifications mentionnées ci-dessous sont insérées dans ladite ordonnance.
 
 15
 
@@ -1028,10 +1034,6 @@ ordonnance.
 
 Dispositions complémentaires et d’exécution du CO
 
-3. Ordonnance du 24 août 2005
-concernant l’organe de révision des fondations10
-Art. 1, al. 1 et 2
-...
 Art. 2
 Abrogé
 
@@ -1049,186 +1051,72 @@ Art. 26a, al. 1
 Art. 5f
 ...
 
-10
+7. Ordonnance du 18 avril 1984
+sur la prévoyance professionnelle vieillesse, survivants et invalidité14
+Art. 33
+...
+Art. 36, al. 3
+...
+
 11
 12
 13
+14
 
 16
 
-RS 211.121.3. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
 RS 312.3. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
 RS 442.13. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 RS 747.301. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+RS 831.441.1. Les modifications mentionnées ci-dessous sont insérées dans ladite
+ordonnance.
 
 Ordonnance sur la surveillance de la révision
 
 221.302.3
 
-7. Ordonnance du 18 avril 1984
-sur la prévoyance professionnelle vieillesse, survivants et invalidité14
-Art. 33
-
-Conditions
-
-1 Sous réserve de l’al. 3, peuvent assumer la fonction d’organe de révision d’institu-
-
-tions de prévoyance professionnelle les personnes physiques et les entreprises qui
-sont agréées en qualité d’experts-réviseurs conformément à la loi du 16 décembre
-2005 sur la surveillance de la révision15.
-2 Le Contrôle fédéral des finances et les autorités cantonales de contrôle des finances
-
-peuvent également fonctionner comme organe de contrôle s’ils remplissent la condition visée à l’al. 1.
-3 Seules les entreprises agréées par l’Autorité fédérale de surveillance en matière de
-
-révision en qualité d’entreprises de révision soumises à la surveillance de l’Etat
-conformément à la loi du 16 décembre 2005 peuvent fonctionner comme organe de
-contrôle de fondations de placement.
-Art. 36, al. 3
-3 L’organe de contrôle est tenu d’informer immédiatement et directement l’autorité
-
-de surveillance si la situation de l’institution de prévoyance exige une intervention
-rapide, si son mandat prend fin ou si l’autorité fédérale de surveillance en matière de
-révision lui retire son agrément conformément à la loi sur la surveillance de la
-révision du 16 décembre 200516.
-
-8. Ordonnance du 27 juin 1995 sur l’assurance-maladie17
+8. Ordonnance du 27 juin 1995 sur l’assurance-maladie15
 Art. 86
-
-Organe de révision
-
-1 Chaque assureur désigne un organe de révision externe.
-2 Les dispositions du CO18 relatives à l’organe de révision des sociétés anonymes
-s’appliquent lorsque les assureurs ne sont pas assujettis à des prescriptions particulières.
-3 Peuvent assumer la fonction d’organe de révision:
-
-a.
-
-14
-15
-16
-17
-18
-19
-
-les personnes physiques et les entreprises agréées en qualité d’expertsréviseurs conformément à la loi du 16 décembre 2005 sur la surveillance de
-la révision19;
-
-RS 831.441.1
-RS 221.302
-RS 221.302
-RS 832.102
-RS 220
-RS 221.302
-
-17
-
-221.302.3
-b.
-
-Dispositions complémentaires et d’exécution du CO
-
-pour les caisses-maladie de droit public: les autorités publiques de contrôle
-des finances, à condition qu’elles soient agréées au sens de la let. a.
-
-4 La responsabilité de l’organe de révision est régie par le droit des sociétés anony-
-
-mes (art. 755 ss CO).
-5 Si, après sommation, l’assureur n’a pas désigné d’organe de révision, celui-ci est
-
-désigné par l’OFSP.
-6 Lorsqu’un organe de révision ne répond plus aux exigences posées aux al. 1 à 3, ou
-
-s’il n’accomplit sa tâche qu’en partie ou pas du tout, l’assureur doit en désigner un
-autre.
-7 L’OFSP peut adresser aux assureurs des instructions relatives au mandat à donner
-
-à l’organe de révision.
+...
 Art. 87, al. 1
-1 L’organe de révision procède chaque année à une révision ordinaire conformément
-
-aux dispositions du CO20 et de la présente ordonnance. Il vérifie en outre si l’administration offre toutes les garanties d’une gestion correcte et régulière, notamment si
-son organisation est adéquate et si elle observe les dispositions légales et internes.
-L’OFSP peut, au cas par cas, définir des éléments supplémentaires à vérifier.
+...
 Art. 88, al. 1 et 2
-1 L’organe de révision établit un rapport pour chaque révision annuelle conformé-
-
-ment aux dispositions du CO21.
-2 Deux exemplaires originaux complets et identiques de chaque rapport doivent être
-
-remis l’un à l’organe compétent de l’assureur et l’autre à l’OFSP. Les rapports
-concernant la révision annuelle doivent être présentés jusqu’au 31 mai du mois de
-l’année suivante, les rapports relatifs aux révisions intermédiaires dans un délai de
-trois mois après la réalisation des contrôles.
+...
 Disposition transitoire relative à la modification du 22 août 2007
-Les dispositions de la présente ordonnance concernant l’organe de révision s’appliquent à l’exercice qui commence à la date de l’entrée en vigueur de la présente
-modification ou au premier exercice suivant cette date.
+...
 
-20
-21
-
-18
-
-RS 220
-RS 220
-
-Ordonnance sur la surveillance de la révision
-
-221.302.3
-
-9. Ordonnance du 24 septembre 2004 sur les maisons de jeu22
+9. Ordonnance du 24 septembre 2004 sur les maisons de jeu16
 Art. 75, al. 1, 1bis et 1ter
-1 Les maisons de jeu sont tenues de confier chaque année la révision ordinaire de
+...
 
-leurs comptes annuels à un organe de révision économiquement et juridiquement
-indépendant de l’établissement. Les entreprises agréées en tant qu’expert-réviseur au
-sens de la loi du 16 décembre 2005 sur la surveillance de la révision23 peuvent
-exercer la fonction d’organe de révision.
-1bis Les honoraires annuels de l’entreprise de révision pour des prestations en
-matière de révision et d’autres services fournis à des maisons de jeu de même
-qu’aux sociétés réunies avec elles sous une direction unique (groupe) ne doivent pas
-dépasser 10 % de son chiffre d’affaires.
-1ter Peut être admise comme personne qui dirige la révision une personne physique
-
-qui:
-a.
-
-est agréée en tant qu’expert-réviseur au sens de la loi du 16 décembre 2005
-sur la surveillance de la révision, et
-
-b.
-
-dispose de connaissances approfondies dans le domaine des maisons de jeu
-et d’expérience en matière de révision des entreprises de jeu ou d’entreprises
-actives dans un autre domaine réglementé.
-
-10. Ordonnance du 22 novembre 2006 sur les placements collectifs24
+10. Ordonnance du 22 novembre 2006 sur les placements collectifs17
 Art. 136
 ...
 
 11. Ordonnance du 9 novembre 2005
-sur la surveillance des entreprises d’assurance privées25
+sur la surveillance des entreprises d’assurance privées18
 Art. 14, al. 2
 ...
-Art. 113
-...
 
-22
-23
-24
-25
+15
+16
+17
+18
 
-RS 935.521
-RS 221.302
+RS 832.102. Les modifications mentionnées ci-dessous sont insérées dans ladite
+ordonnance.
+RS 935.521. Les modifications mentionnées ci-dessous sont insérées dans ladite
+ordonnance.
 RS 951.311. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 RS 961.011. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
 
-19
+17
 
 221.302.3
+Art. 113
+...
 Art. 114, al. 1, let. b
 ...
 Art. 115
@@ -1238,6 +1126,6 @@ Art. 116
 Art. 216a
 ...
 
-20
+18
 
 Dispositions complémentaires et d’exécution du CO
