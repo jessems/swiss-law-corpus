@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "706.111"
 title: "Verordnung über die Leistungen des Kantons an Massnahmen und Entschädigungen im Interesse der Raumplanung"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/108594/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/108600/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20453"
 format: "pdf"
 ---
@@ -66,10 +66,50 @@ werden, das nach den Artikeln 7 oder 8 beitragsberechtigt ist.
 2 Der Beitrag richtet sich nach der Anzahl der der Region angehörenden Gemeinden und beträgt 5000 bis
 
 maximal 20 000 Franken pro Region.
-Art. 7
+Art. 6a [Eingefügt am 24. 10. 2007]
+Regionalkonferenzen
+1 An die Verwaltungskosten wird jeder Regionalkonferenz ein Grundbeitrag von 8000 bis 12 000 Franken
+
+sowie ein Pro-Kopf- Beitrag von 55 Rappen bis 1 Franken gewährt. Der Regierungsrat legt die Höhe des
+Pro-Kopf-Beitrags jährlich fest.
+2 Die für den Pro-Kopf-Beitrag massgebliche Einwohnerzahl wird nach Artikel 7 des Gesetzes vom 27.
+
+November 2000 über den Finanz- und Lastenausgleich (FILAG [BSG 631.1]) ermittelt.
+3 Der zweisprachigen Regionalkonferenz Biel/Bienne-Seeland-Jura bernois werden zusätzlich die
+
+ausgewiesenen Übersetzungskosten vergütet.
+4 Für die Erfüllung der regionalen Aufgaben nach den Vorgaben der Gesetzgebung über die
+
+Regionalpolitik gewährt der Kanton den Regionalkonferenzen zusätzlich zu den in Absatz 1 aufgeführten
+Beiträgen je einen Sockelbeitrag und einen leistungsabhängigen variablen Beitrag nach Massgabe
+insbesondere der folgenden Kriterien:
+a
+
+Anzahl der Gemeinden in der Region,
+
+b
+
+Anzahl und Bedeutung der Projekte im kantonalen Umsetzungsprogramm,
+
+c
+
+im Rechnungsjahr geleistete Arbeiten,
+
+d
+
+Eigenleistungen der Region.
+
+5 Die Beiträge nach Absatz 4 betragen gesamthaft höchstens 75 Prozent der Kosten für die Erfüllung der
+
+regionalen Aufgaben und werden durch die zuständige Stelle der Volkswirtschaftsdirektion ausgerichtet.
+Art. 7 [Fassung vom 24. 10. 2007]
 Planungen
-An regionale Planungen kann ein Beitrag von höchstens 50 Prozent der Kosten gewährt werden. Die
-Beitragshöhe bemisst sich nach dem kantonalen Interesse. [Fassung vom 22. 10. 2003]
+1 An regionale Planungen kann ein Beitrag von höchstens 75 Prozent der Kosten gewährt werden. Die
+
+Beitragshöhe bemisst sich nach dem kantonalen Interesse.
+2 An die regionalen Gesamtverkehrs- und Siedlungskonzepte (RGSK) nach Artikel 98a BauG werden
+
+Beiträge von 75 Prozent der Kosten ausgerichtet.
 III. Beiträge an Projekte (Grundlagen, Planungen und Massnahmen) nach Artikel 139 Absatz 1
 Buchstabe b BauG [BSG 721.0]
 Art. 8
@@ -103,6 +143,7 @@ werden können.
 IV. Verfahren und Aufsicht
 Art. 9
 Gesuch
+
 1 Vor der Aufnahme der Arbeiten ist beim Amt für Gemeinden und Raumordnung ein Beitragsgesuch zu
 
 stellen.
@@ -170,6 +211,7 @@ Zustimmung des Amtes für Gemeinden und Raumordnung.
 Energiedirektion.
 V. Beitragsberechtigte Organisationen und Mitgliedschaften
 Art. 15
+
 Beitragsberechtigte Organisationen
 Im Sinne von Artikel 139 Absatz 1 Buchstabe c des Baugesetzes [BSG 721.0] gelten folgende
 Organisationen als beitragsberechtigt:
@@ -215,7 +257,6 @@ d
 Conférence des offices romands d'aménagement du territoire et d'urbanisme (CORAT).
 
 VI. Inkrafttreten
-
 Art. 17
 Diese Verordnung tritt mit Ausnahme von Artikel 9 Absatz 3 auf den 1. September 1998 in Kraft. Artikel 9
 Absatz 3 tritt auf den 1. Januar 1999 in Kraft.
@@ -231,3 +272,5 @@ BAG 98–42, in Kraft am 1. 9. 1998 bzw. 1. 1. 1999
 BAG 01–63, in Kraft am 1. 10. 2001
 22.10.2003 V
 BAG 03–95, in Kraft am 1. 1. 2004 bzw. 1. 1. 2006 (Art. 15)
+24.10.2007 V
+über die Regionalkonferenzen, BAG 07–119 (Art. 12), in Kraft am 1. 1. 2008
