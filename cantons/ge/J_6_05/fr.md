@@ -3,13 +3,14 @@ jurisdiction: "GE"
 number: "J 6 05"
 title: "Loi sur l'office de la jeunesse"
 lang: "fr"
-version: "2007-01-27"
-source: "https://www.lexfind.ch/tolv/173238/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/173239/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31222"
 format: "pdf"
 ---
 
 Loi sur l'office de la jeunesse
+(LOJeun)
 
 J 6 05
 
@@ -38,8 +39,8 @@ d) service de protection de la jeunesse;
 e) service du tuteur général et d'entraide de la jeunesse;
 f) service des loisirs de la jeunesse;
 g) service d'études, de documentation et d'information.(2)
-2 En outre, l'office pour l'orientation, la formation professionnelle et continue, régi par la loi sur l'orientation, la formation professionnelle et le travail des jeunes gens, du 21 juin 1985,
-collabore avec les services de l'office de la jeunesse.(6)
+2 En outre, l'office pour l'orientation, la formation professionnelle et continue, régi par la loi sur la formation professionnelle, du 15 juin 2007, collabore avec les services de l'office de la
+jeunesse.(12)
 Art. 3 Appartenance
 1 L'office dépend du département chargé de l'instruction publique (ci-après : département).
 2 Dans son activité découlant de l'application du code civil, le service du tuteur général et d'entraide de la jeunesse dépend, en outre, des autorités de tutelle.
@@ -68,7 +69,7 @@ Chapitre II Les services
 Art. 8 Service de santé de la jeunesse
 1 Le service de santé de la jeunesse, sous la direction du médecin-chef, est compétent dans toutes les questions concernant l'hygiène et la santé des mineurs, en particulier de ceux
 qui fréquentent les écoles publiques et privées. Il ne pratique pas de traitements, à l'exception de sa section « clinique dentaire de la jeunesse », dirigée par un médecin-dentiste.
-2 Le service de santé de la jeunesse constitue le service médical scolaire au sens de l'article 27, alinéa 4, de la loi fédérale sur la formation professionnelle, du 19 avril 1978. (6)
+2 Le service de santé de la jeunesse constitue le service médical scolaire au sens de l'article 18, alinéas 2 et 3, de la loi sur la formation professionnelle, du 15 juin 2007. (12)
 Art. 9 Service médico-pédagogique
 1 Le service médico-pédagogique est compétent dans les questions concernant l'hygiène et la santé mentale des mineurs.
 2 Il s'occupe d'enfants et d'adolescents présentant des troubles psychologiques, des défauts de langage, certaines affections nerveuses, sensorielles ou motrices et qui peuvent
@@ -91,8 +92,8 @@ Art. 12 Service de protection de la jeunesse
 1 Le service de protection de la jeunesse assiste la famille dans sa tâche éducative, veille aux intérêts des mineurs et, s'il y a lieu, intervient pour assurer leur sauvegarde. Il assume la
 surveillance des mineurs placés hors du domicile de leurs parents.
 2 De plus, lorsqu'il y a lieu de statuer sur le sort des enfants ou de modifier une décision antérieure, le service est saisi de toute procédure tendant à des mesures protectrices de l'union
-conjugale, à la séparation de corps et au divorce.
 
+conjugale, à la séparation de corps et au divorce.
 3 Le directeur du service ou son suppléant ordonne, en cas de péril, le déplacement immédiat du mineur ou s'oppose à son enlèvement. Il peut ordonner le retrait de la garde et la
 suspension d'un droit à des relations personnelles. Il demande alors au plus tôt au Tribunal tutélaire la ratification des dispositions prises. Le service de protection de la jeunesse reste
 compétent pour toute autre mesure à prendre en ce domaine jusqu'à la décision du Tribunal tutélaire.(10)
@@ -171,6 +172,7 @@ Entrée en vigueur
 26.06.1998
 16.12.1999
 17.11.2006
+15.06.2007
 
 14.08.1959
 22.01.1965
@@ -183,6 +185,7 @@ Entrée en vigueur
 22.08.1998
 01.01.2000
 27.01.2007
+01.01.2008
 
 Modifications :
 1. n.t. : 2, 4/2; a. : 10
@@ -196,5 +199,4 @@ Modifications :
 9. n. : 9/5
 10. n. : 13/7; n.t. : 12/3
 11. n.t. : 17
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+12. n.t. : 2/2, 8/2
