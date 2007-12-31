@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.200"
 title: "Verordnung zur Arbeitszeit der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/13754/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/13756/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3323"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ falls der Betrieb nicht andere Arbeitszeiten erfordert.
 § 1 Abs. 1: RRB vom 24. 8. 2004 i.S. Lenkzeitgutschrift für BVB-Tramführerinnen und -führer sowie Bus- und Trolleybuschauffeusen und -chauffeure.
 
 1
-1. 1. 2005 69
+1. 1. 2008 78
 
 162.200
 
@@ -137,7 +137,7 @@ fest. Zudem wird für jede Mitarbeiterin und für jeden Mitarbeiter ein
 individuelles Jahrespensum für das entsprechende Kalenderjahr berechnet.
 
 3
-1. 1. 2005 69
+1. 1. 2008 78
 
 162.200
 
@@ -216,7 +216,7 @@ Ebenso werden arbeitsfreie Tage, die in einen unbezahlten Urlaub
 fallen, nicht ersetzt.
 
 5
-1. 1. 2005 69
+1. 1. 2008 78
 
 162.200
 
@@ -231,26 +231,37 @@ Feiertagen in der Zeit zwischen 20.00 und 06.00 Uhr.
 2
 Bei der Nachtbereitschaft halten sich Mitarbeiterinnen und Mitarbeiter an Werk-, Sonn- und Feiertagen in der Zeit zwischen 20.00 und
 06.00 Uhr am Arbeitsort für allfällige Arbeitseinsätze bereit.
-§ 24. Mitarbeiterinnen und Mitarbeiter die Nachtarbeit leisten, erhalten eine Nachtarbeitszulage von Fr. 6.50 pro Stunde.
+§ 24.2) Mitarbeiterinnen und Mitarbeiter die Nachtarbeit leisten, erhalten eine Nachtarbeitszulage von CHF 6.95 pro Stunde.
 2
-Mitarbeiterinnen und Mitarbeiter die Nachtbereitschaft leisten, erhalten eine Nachtbereitschaftszulage von Fr. 4.65 pro Stunde.
+Mitarbeiterinnen und Mitarbeiter, die Nachtbereitschaft leisten, erhalten eine Nachtbereitschaftszulage von CHF 5.00 pro Stunde.
 § 25. Die in § 24 genannten Ansätze werden um die Hälfte reduziert,
 wenn die Nachtarbeit bzw. die Nachtbereitschaft an einem Sonn- oder
 Feiertag erbracht wird und dafür eine Entschädigung gemäss den §§ 27
 und 28 dieser Verordnung ausgerichtet wird.
-§ 26. Die Nacht- und Nachtbereitschaftszulagen sind nicht pensionskassenversichert.
+§ 26.3)
 Sonn- und Feiertagsarbeit
 § 27. Für tatsächlich erbrachte Arbeitsleistungen, die an einem öffentlichen Ruhetage, in der Zeit zwischen 00.00 und 24.00 Uhr, erbracht werden, wird eine Sonn- oder Feiertagszulage gewährt.
-§ 28. Die Vergütungen betragen:
-– an Sonntagen . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 6.50 pro Stunde
-– an Feiertagen . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 13.–– pro Stunde
-2
-Die Sonn- und Feiertagsarbeitszulagen sind nicht pensionskassenversichert.
+§ 28.4) Die Vergütungen betragen:
+– an Sonntagen . . . . . . . . . . . . . . . . . . . . . . . .
+– an Feiertagen . . . . . . . . . . . . . . . . . . . . . . . .
+
+CHF 6.95 pro Stunde
+CHF 13.90 pro Stunde
+
 Pikett
 § 29. Als Pikett gilt die angeordnete und auf die sofortige Abrufmöglichkeit beschränkte Einsatzbereitschaft, die ausserhalb des angestammten Arbeitsortes und ausserhalb der vereinbarten Sollarbeitszeit
 geleistet wird.
 § 30. Die Anordnung von Pikett ausserhalb der ordentlichen Arbeitszeit darf von den durch die Departementsleitung zu bezeichnenden Führungsverantwortlichen nur in dringenden Fällen erfolgen und
 nur, solange dies die gegebene Situation bedingt.
+
+2)
+
+§§ 24, 28, und 31 in der Fassung des RRB vom 8. 1. 2008 (wirksam seit 1. 1. 2008;
+publiziert am 12. 1. 2008).
+3)
+§ 26 aufgehoben durch RRB vom 23. 10. 2007 (wirksam seit 1. 1. 2008).
+4)
+§ 28: Siehe Fussnote 2.
 
 6
 
@@ -258,10 +269,10 @@ ArbeitszeitV
 
 162.200
 
-§ 31. Wird Pikett geleistet, betragen die Vergütungen:
-– für Pikett an Werktagen . . . . . . . . . . . . . . . . . Fr. 2.70 pro Stunde
+§ 31.5) Wird Pikett geleistet, betragen die Vergütungen:
+– für Pikett an Werktagen . . . . . . . . . . . . . . . . CHF 2.90 pro Stunde
 – für Pikett an geplanten Ruhetagen
-sowie an Sonn- und Feiertagen . . . . . . . . . . . . Fr. 4.–– pro Stunde
+sowie an Sonn- und Feiertagen . . . . . . . . . . CHF 4.30 pro Stunde
 2
 Mitarbeitende in den Lohnklassen 18–28 haben keinen Anspruch auf
 eine Pikettdienstzulage.
@@ -292,8 +303,12 @@ einer unversicherten Zulage bewilligen. Eine solche Bewilligung ist zu
 befristen.
 § 37. Der Schichtbonus ist nicht pensionskassenversichert.
 
+5)
+
+§ 31: Siehe Fussnote 2.
+
 7
-1. 1. 2005 69
+1. 1. 2008 78
 
 162.200
 
@@ -371,7 +386,7 @@ der Kompensierung durch Ersatzfreizeit besteht, kann die Departementsleitung bzw
 Lohngesetzes eine angemessene Vergütung zusprechen.
 
 9
-1. 1. 2005 69
+1. 1. 2008 78
 
 162.200
 
