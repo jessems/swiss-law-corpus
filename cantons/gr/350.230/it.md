@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.230"
 title: "Verordnung über Gebühren und Entschädigung der im Strafverfahren mitwirkenden Personen sowie das Rechnungswesen"
 lang: "it"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/48178/it"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/48185/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9071"
 format: "pdf"
 ---
@@ -22,154 +22,124 @@ Aliquote di tasse
 1
 
 Mandati penali
+3 Decisione di competenza della Procura pubblica per
 
-3 Decisione di competenza della Procura
+contravvenzione
 
-pubblica per contravvenzione
-
-da fr.
-
-50.– a
-
-100.–
+da fr. 50.– a 100.–
 
 b)
 
 4 Istruttoria e decisione per contravvenzione
 
+da fr. 50.– a 750.–
+
 c)
 
 5 Istruttoria per crimini e delitti
 
-da fr.
-
-50.– a
-
-1 500.–
+da fr. 50.– a 1 500.–
 
 d)
 
 6 Decisione per crimini e delitti
 
-da fr.
-
-50.– a
-
-500.–
+da fr. 50.– a 500.–
 
 Art.
 
 2 7
 
+Istruttorie
+
+a)
+
 Istruttoria ad opera della Procura pubblica
+
+da fr. 80.– a 15 000.–
 
 b)
 
 Ricorso dinanzi al procuratore pubblico
+
+da fr. 120.– a 1 000.–
+
+Art.
+a)
+
 3 8
 
-da fr.
-da fr.
+Procedure giudiziarie, di ricorso e di appello
 
+9 Procedura dinanzi al Tribunale cantonale quale
+
+autorità d'appello
 b)
 
-Procedura dinanzi alla Commissione del
-Tribunale cantonale da fr. 80.– a 4 000.–
+... 10
 
 c)
 
-Procedimento dinanzi alla Camera di ricorso
+11 Procedura dinanzi al Tribunale cantonale quale
+
+da fr. 150.– a 10 000.–
+
+autorità di ricorso
+
+da fr. 80.– a 5 000.–
 
 d)
 
 Procedura dinanzi al tribunale distrettuale
 
-da fr.
+da fr. 80.– a 8 000.–
 
 e)
 
-Procedura dinanzi alla commissione del
-tribunale distrettuale da fr. 80.– a
+Procedura dinanzi alla commissione del tribunale
+distrettuale
 
-5 000.–
-
-b)
-
-4 10
-
-da fr.
-
-80.– a
-
-15 000.–
-1 000.–
-
-150.– a
-
-da fr.
-
-80.– a
-80.– a
-
-500.–
-
-Procedure penali concernenti i minorenni
-
-Procedura dinanzi alle autorità scolastiche
-giusta l'articolo 209 LGP 11 da fr. 20.– a
-Decisioni del magistrato dei minorenni
-quale giudice unico da fr. 30.– a
-
-c)
-
-Procedura dinanzi al tribunale dei
-minorenni da fr. 80.– a 1 300.–
-
-d)
-
-Procedura dinanzi alla Camera dei
-minorenni da fr. 80.– a 2 000.–
-
-Art.
-
-da fr.
-
-9 Procedura dinanzi al giudice competente
-
-per la carcerazione
-
-a)
-
-750.–
-
-Procedure giudiziarie, di ricorso e di appello
-
-Procedura dinanzi al Tribunale cantonale
-
-Art.
-
-80.– a
-120.– a
-
-a)
+da fr. 80.– a 5 000.–
 
 f)
 
-50.– a
+12 Procedura dinanzi al giudice competente per la
 
-Istruttorie
+carcerazione
+Art.
+
+4 13
+
+Procedure penali concernenti i minorenni
 
 a)
 
+... 14
+
+b)
+
+Decisioni del magistrato dei minorenni quale giudice
+unico
+
+c)
+d)
 Art.
 
-da fr.
+da fr. 80.– a 500.–
 
-5 12
+da fr. 30.– a 300.–
 
-200.–
+15 Procedura dinanzi alla commissione del tribunale
 
-300.–
+distrettuale quale tribunale dei minorenni
+
+da fr. 80.– a 1 300.–
+
+16 Procedura dinanzi al Tribunale cantonale
+
+da fr. 80.– a 1 300.–
+
+5 17
 
 Delitti contro l'onore e concorrenza sleale
 
@@ -177,61 +147,41 @@ a)
 
 Tentativo di conciliazione
 
+da fr. 50.– a 1 000.–
+
 b)
 
 Istruttoria
 
+da fr. 50.– a 2 000.–
+
 c)
 
-Ammissione a presentare la prova della
-verità da fr. 50.– a 2 000.–
+Ammissione a presentare la prova della verità
+
+da fr. 50.– a 2 000.–
 
 d)
 
 Procedura giudiziaria
 
-da fr.
-
-da fr.
-
-50.– a
-
-da fr.
-
-50.– a
-
-1 000.–
-
-2 000.–
-
-80.– a
-
-5 000.–
-
-10 000.–
-
-5 000.–
-8 000.–
+da fr. 80.– a 5 000.–
 
 e)
 
 Procedura d'appello
 
+da fr. 80.– a 6 000.–
+
 Art.
 
 6
-
-da fr.
-
-80.– a
-
-6 000.–
 
 Casi speciali
 
 Se un procedimento penale comprende un numero eccezionale di atti, presenta particolari difficoltà o si estende a più
 accusati, si possono sorpassare in modo adeguato le tasse massime.
-7 13
+7 18
 
 Art.
 
@@ -239,43 +189,33 @@ Tasse speciali non comprese nel procedimento penale
 
 Edizione di atti
 
-da fr.
-
-10.– a
+da fr. 10.– a 150.–
 
 Copie, per pagina
 
-fr.
-
-5.–
+fr. 5.–
 
 Copie fotostatiche, per foglio
+
+fr. 1.50
+
 Estratti e certificati
+
+da fr. 5.– a 20.–
+
 Art.
 
 8
 
-da fr.
-
-150.–
-
-fr.
-
-1.50
-
-5.– a
-
-20.–
-
 Procedimenti penali dinanzi ad autorità amministrative
 
-1 Nei procedimenti penali dinanzi ad autorità amministrative (art. 177 sgg. LGP 14 ) si applica la loro tariffa.
+1 Nei procedimenti penali dinanzi ad autorità amministrative (art. 177 sgg. LGP 19 ) si applica la loro tariffa.
 2 Le spese vengono calcolate per analogia secondo le disposizioni della presente ordinanza.
 
 II.
 
 Indennità dei difensori d'ufficio
-9 15
+9 20
 
 Art.
 
@@ -288,7 +228,7 @@ giudiziaria
 2 L'indennità viene stabilita dall'istanza che si occupa della causa.
 3 Gli esborsi in contanti e le indennità di viaggio vanno integralmente rimborsate al difensore d'ufficio.
 
-10 16
+10 21
 
 Art.
 
@@ -296,7 +236,7 @@ Calcolo
 
 Nel calcolare l'indennità si deve tenere giusto conto in particolare del tempo necessario impiegato per una difesa
 appropriata, del genere delle prestazioni come pure della difficoltà del caso dal punto di vista dei fatti e del diritto.
-11 17
+11 22
 
 Art.
 
@@ -317,7 +257,7 @@ Indennità dei testimoni e dei periti
 
 Art.
 
-13 18
+13 23
 
 Testimoni, informatori
 
@@ -326,10 +266,10 @@ Testimoni, informatori
 giorno.
 2
 
-19 In caso di grave perdita di tempo o di guadagno si può aumentare l'indennità complessiva al massimo fino a 200
+24 In caso di grave perdita di tempo o di guadagno si può aumentare l'indennità complessiva al massimo fino a 200
 
 franchi. Per i pasti principali da consumare fuori casa, per i pernottamenti e le spese di viaggio fanno stato le aliquote
-fissate per i funzionari e gli impiegati del Cantone. 20
+fissate per i funzionari e gli impiegati del Cantone. 25
 3 Le stesse aliquote valgono per gli informatori se l'istruttoria non deve essere estesa ad essi.
 4 Non hanno diritto a un'indennità di testimoni l'attore nei procedimenti per delitti contro l'onore, l'offesa al credito e la
 
@@ -340,35 +280,35 @@ Art.
 
 Periti
 
-1 Di regola il giudice istruttore, il magistrato dei minorenni o il presidente del tribunale stabiliscono l'onorario dei periti
+1
 
-prima d'impartire l'incarico. Se ciò non è possibile data l'ampiezza delle indagini e delle perizie, si chiederà di regola un
-preventivo dell'onorario presumibile.
+26 Di regola il giudice istruttore, il magistrato dei minorenni rispettivamente il presidente della camera stabiliscono
 
+l'onorario dei periti prima d'impartire l'incarico. Se ciò non è possibile data l'ampiezza delle indagini e delle perizie, si
+chiederà di regola un preventivo dell'onorario presumibile.
+27 Prima di impartire l'incarico per una perizia che probabilmente costerà più di 5000 franchi il giudice istruttore deve
+chiedere il consenso del procuratore pubblico se le circostanze lo permettono.
 2
 
-21 Prima di impartire l'incarico per una perizia che probabilmente costerà più di 5000 franchi il giudice istruttore deve
-
-chiedere il consenso del procuratore pubblico se le circostanze lo permettono.
 IV.
 
 Indennità delle persone giudiziarie e degli organi d'istruttoria penale che non hanno uno stipendio fisso
 
 Art.
 
-15 22
+15 28
 
 Art.
 
-16 23
+16 29
 
 Art.
 
-17 24
+17 30
 
 Art.
 
-18 25
+18 31
 
 V.
 
@@ -396,11 +336,11 @@ Procura pubblica
 agli atti un conteggio delle spese di istruttoria.
 2
 
-26 Una copia del conteggio va spedita all’Amministrazione delle finanze.
+32 Una copia del conteggio va spedita all’Amministrazione delle finanze.
 
 3
 
-27 Le garanzie ai sensi dell'articolo 73 LGP 28 e le cauzioni ai sensi dell'articolo 83b LGP sono da trasmettere senza
+33 Le garanzie ai sensi dell'articolo 73 LGP 34 e le cauzioni ai sensi dell'articolo 83b LGP sono da trasmettere senza
 
 indugio all'Amministrazione delle finanze. Conclusa l'istruttoria, la Procura pubblica comunica alla Ragioneria di Stato
 cosa si debba fare di queste garanzie e cauzioni.
@@ -410,11 +350,11 @@ cosa si debba fare di queste garanzie e cauzioni.
 Art.
 1
 
-21 29
+21 35
 
 Uffici di circolo e di distretto
 
-30 L'ufficio di circolo e l'ufficio di distretto provvedono a incassare le spese di procedura addebitate ai partecipanti. Essi
+36 L'ufficio di circolo e l'ufficio di distretto provvedono a incassare le spese di procedura addebitate ai partecipanti. Essi
 
 conteggiano con l’Amministrazione delle finanze le spese di istruttoria anticipate dal Cantone.
 2 Se nella sentenza le spese vengono solo parzialmente accollate ai partecipanti o se esse non possono essere
@@ -424,13 +364,13 @@ importo residuo verrà ripartito fra la cassa cantonale e la cassa di circolo ri
 delle spese di istruttoria e difesa con le spese giudiziarie.
 3
 
-31 L'ufficio di circolo e l'ufficio di distretto invieranno in tal caso all’Amministrazione delle finanze un attestato di perdita
+37 L'ufficio di circolo e l'ufficio di distretto invieranno in tal caso all’Amministrazione delle finanze un attestato di perdita
 
 allegando i documenti di incasso o un'ordinanza di radiazione motivata. La radiazione è ammessa solo dopo che il
 debitore sia stato escusso inutilmente o se è evidente che con l'esecuzione non si raggiungerebbe lo scopo.
 4
 
-32 L'indennità del difensore d'ufficio deve essere versata dalla cassa di circolo rispettivamente di distretto. Se le spese
+38 L'indennità del difensore d'ufficio deve essere versata dalla cassa di circolo rispettivamente di distretto. Se le spese
 
 di procedura vanno assunte dallo Stato o non sono incassabili entro 30 giorni, l'ufficio distrettuale rispettivamente di
 circolo potrà mettere in conto al Cantone l'indennità del difensore d'ufficio. Se in seguito le spese di procedura possono
@@ -442,11 +382,11 @@ anche se le spese non possono essere addossate a una persona partecipante al pro
 riscotibili.
 Art.
 
-22 33
+22 39
 
 Art.
 
-23 34
+23 40
 
 Tribunale cantonale
 
@@ -454,11 +394,11 @@ La cancelleria del Tribunale cantonale versa le indennità, mentre l’Amministr
 multe, le spese e altre somme spettanti alla Cassa cantonale.
 Art.
 
-24 35
+24 41
 
 Conteggi relativi alle garanzie e alle cauzioni
 
-1 Nel caso di crimini e delitti le garanzie (art. 73 LGP 36 e le cauzioni prestate (art. 83b LGP), una volta che sia prescritta
+1 Nel caso di crimini e delitti le garanzie (art. 73 LGP 42 e le cauzioni prestate (art. 83b LGP), una volta che sia prescritta
 
 l'azione penale spettano allo Stato, in caso di contravvenzioni all'ufficio di circolo competente per l'evasione della pratica.
 2 In tutti i casi il conteggio relativo alle cauzioni si conforma all'articolo 83b capoverso 3 LGP. Le garanzie versate in virtù
@@ -466,7 +406,7 @@ l'azione penale spettano allo Stato, in caso di contravvenzioni all'ufficio di c
 dell'articolo 73 LGP devono essere usate per saldare un'eventuale multa e indi le spese di procedura.
 Art.
 
-25 37
+25 43
 
 Invio delle decisioni
 
@@ -487,12 +427,12 @@ Disposizioni finali
 
 Art.
 
-27
+27 44
 
-Gravame
+Ricorso
 
-Per il gravame fanno stato le disposizioni dell'articolo 7 dell'ordinanza del Gran Consiglio sulle spese della procedura
-penale. 38
+Per il ricorso fanno stato le disposizioni dell'articolo 7 dell'ordinanza del Gran Consiglio sulle spese della procedura
+penale. 45
 Art.
 
 28
@@ -500,8 +440,8 @@ Art.
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1o gennaio 1975. Essa sostituisce l'ordinanza sulle indennità delle persone
-cooperanti al procedimento penale e la contabilità della procedura penale emanata il 13 dicembre 1958 39 e riveduta il
-14 settembre 1964 40 e il 6 dicembre 1971. 41
+cooperanti al procedimento penale e la contabilità della procedura penale emanata il 13 dicembre 1958 46 e riveduta il
+14 settembre 1964 47 e il 6 dicembre 1971. 48
 Note finali
 1
 
@@ -537,39 +477,45 @@ Testo giusta DG del 13 ago. 2002
 
 9
 
-Introduzione giusta DG del 27 mar. 2000
+Testo giusta ordinanza governativa sull'adeguamento e sull'abrogazione di ordinanze governative alla legge
+sull'organizzazione giudiziaria art. 1, n. 5, AGS 2007, FUC 1048; entrato in vigore il 1° gen. 2008
 
 10
 
-Testo giusta DG del 13 ago. 2002
+Abrogazione giusta ordinanza governativa sull'adeguamento e sull'abrogazione di ordinanze governative alla legge
+sull'organizzazione giudiziaria art. 1, n. 5; AGS 2007, FUC 1048; entrata in vigore il 1° gen. 2008
 
 11
 
-CSC 350.000
+Testo giusta ordinanza governativa sull'adeguamento e sull'abrogazione di ordinanze governative alla legge
+sull'organizzazione giudiziaria art. 1, n. 5, AGS 2007, FUC 1048; entrato in vigore il 1° gen. 2008
 
 12
 
-Testo giusta DG del 13 ago. 2002
+Introduzione giusta DG del 27 mar. 2000
 
 13
 
-Testo giusta DG del 9 dic. 1996
+Testo giusta DG del 13 ago. 2002
 
 14
 
-CSC 350.000
+Abrogazione giusta ordinanza governativa sull'adeguamento e sull'abrogazione di ordinanze governative alla legge
+sull'organizzazione giudiziaria art. 1, n. 5; AGS 2007, FUC 1048; entrata in vigore il 1° gen. 2008
 
 15
 
-Testo giusta DG del 9 dic. 1996
+Testo giusta ordinanza governativa sull'adeguamento e sull'abrogazione di ordinanze governative alla legge
+sull'organizzazione giudiziaria art. 1, n. 5, AGS 2007, FUC 1048; entrato in vigore il 1° gen. 2008
 
 16
 
-Testo giusta DG del 9 dic. 1996
+Testo giusta ordinanza governativa sull'adeguamento e sull'abrogazione di ordinanze governative alla legge
+sull'organizzazione giudiziaria art. 1, n. 5, AGS 2007, FUC 1048; entrato in vigore il 1° gen. 2008
 
 17
 
-Testo giusta DG del 9 dic. 1996
+Testo giusta DG del 13 ago. 2002
 
 18
 
@@ -577,11 +523,11 @@ Testo giusta DG del 9 dic. 1996
 
 19
 
-Testo giusta DG del 9 dic. 1996
+CSC 350.000
 
 20
 
-Art. 26 e segg. dell'ordinanza sul personale, CSC 170.410
+Testo giusta DG del 9 dic. 1996
 
 21
 
@@ -589,65 +535,65 @@ Testo giusta DG del 9 dic. 1996
 
 22
 
-Abrogazione giusta DG del 27 mar. 2000
+Testo giusta DG del 9 dic. 1996
 
 23
 
-Abrogazione giusta DG del 27 mar. 2000
+Testo giusta DG del 9 dic. 1996
 
 24
 
-Abrogazione giusta DG del 27 mar. 2000
+Testo giusta DG del 9 dic. 1996
 
 25
 
-Abrogazione giusta DG del 27 mar. 2000
+Art. 26 e segg. dell'ordinanza sul personale, CSC 170.410
 
 26
 
-Testo giusta DG del 13 ago. 2002
+Testo giusta ordinanza governativa sull'adeguamento e sull'abrogazione di ordinanze governative alla legge
+sull'organizzazione giudiziaria art. 1, n. 5, AGS 2007, FUC 1048; entrato in vigore il 1° gen. 2008
 
 27
 
-Testo giusta ordinanza governativa sull'adeguamento e sull'abrogazione di ordinanze governative alla legge
-sull'organizzazione giudiziaria art. 1, n. 5; AGS 2007, FUC 1049; entrato in vigore il 1° apr. 2007
+Testo giusta DG del 9 dic. 1996
 
 28
 
-CSC 350.000
+Abrogazione giusta DG del 27 mar. 2000
 
 29
 
-Testo giusta DG del 27 mar. 2000
+Abrogazione giusta DG del 27 mar. 2000
 
 30
 
-Testo giusta DG del 13 ago. 2002
+Abrogazione giusta DG del 27 mar. 2000
 
 31
 
-Testo giusta DG del 13 ago. 2002
+Abrogazione giusta DG del 27 mar. 2000
 
 32
+
+Testo giusta DG del 13 ago. 2002
+
+33
 
 Testo giusta ordinanza governativa sull'adeguamento e sull'abrogazione di ordinanze governative alla legge
 sull'organizzazione giudiziaria art. 1, n. 5; AGS 2007, FUC 1049; entrato in vigore il 1° apr. 2007
 
-33
-
-Abrogazione giusta DG del 27 mar. 2000
-
 34
 
-Testo giusta DG del 13 ago. 2002
+CSC 350.000
 
 35
 
-Testo giusta DG del 13 ago. 2002
+Testo giusta DG del 27 mar. 2000
 
 36
 
-CSC 350.000
+Testo giusta DG del 13 ago. 2002
 
 37
 
@@ -655,16 +601,46 @@ Testo giusta DG del 13 ago. 2002
 
 38
 
-RC 1958, 205
+Testo giusta ordinanza governativa sull'adeguamento e sull'abrogazione di ordinanze governative alla legge
+sull'organizzazione giudiziaria art. 1, n. 5; AGS 2007, FUC 1049; entrato in vigore il 1° apr. 2007
 
 39
 
-RC 1964, 523 (art. 1 e 5)
+Abrogazione giusta DG del 27 mar. 2000
 
 40
 
-CSC 320.000
+Testo giusta DG del 13 ago. 2002
 
 41
+
+Testo giusta DG del 13 ago. 2002
+
+42
+
+CSC 350.000
+
+43
+
+Testo giusta DG del 13 ago. 2002
+
+44
+
+Testo giusta ordinanza governativa sull'adeguamento e sull'abrogazione di ordinanze governative alla legge
+sull'organizzazione giudiziaria art. 1, n. 5, AGS 2007, FUC 1049; entrato in vigore il 1° gen. 2008
+
+45
+
+CSC 350.200
+
+46
+
+RC 1964, 523 (art. 1 e 5)
+
+47
+
+CSC 320.000
+
+48
 
 RC 1971, 141 (art. 1, 4, 5, 7 e 8)
