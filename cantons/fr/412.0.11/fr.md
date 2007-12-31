@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.0.11"
 title: "Reglement über den Mittelschulunterricht"
 lang: "fr"
-version: "2004-09-01"
-source: "https://www.lexfind.ch/tolv/29534/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/29537/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6199"
 format: "pdf"
 ---
@@ -198,14 +198,12 @@ Fonctionnement général de l’école
 1. Année scolaire (art. 18 LESS)
 Art. 21
 Calendrier scolaire
-calendrier scolaire fixe les dates du début et de la fin de l’année
+1 Le calendrier scolaire fixe les dates du début et de la fin de l’année
 scolaire, les périodes de vacances scolaires et éventuellement certaines
 manifestations particulières.
 2 La DICS veille à coordonner le calendrier scolaire du degré secondaire
 supérieur avec ceux des autres degrés d’enseignement compte tenu des
 dispositions légales ou réglementaires spécifiques.
-1 Le
-
 Art. 22
 Nombre et durée des leçons
 1 La DICS fixe le nombre des leçons hebdomadaires de chaque voie
@@ -234,11 +232,8 @@ durée supérieure à un jour, de même que l’octroi d’un congé à toute un
 école ou à plusieurs écoles relèvent de la compétence de la DICS, sur la
 proposition du directeur.
 Art. 25
-
 Dispenses et congés octroyés à un élève
-
 1 Le directeur peut déroger à l’obligation des élèves de fréquenter les cours
-
 du plan d’études soit par des dispenses de cours, soit par des congés, pour
 autant que ces dérogations ne nuisent pas à la formation de l’élève.
 2 Le directeur est compétent pour accorder à un élève jusqu’à quinze jours
@@ -259,11 +254,8 @@ direction lorsqu’il constate une absence non annoncée.
 3 Dans ce cas, la direction prend contact aussitôt avec l’élève ou les parents
 pour connaître les causes de l’absence.
 Art. 27
-
 b) Justification écrite
-
 1 La direction de l’école peut demander une justification écrite.
-
 6
 
 Enseignement secondaire supérieur – R
@@ -294,11 +286,8 @@ Principe
 L’effectif d’une classe du degré secondaire supérieur est de 14 élèves au
 minimum et de 27 élèves au maximum.
 Art. 31
-
 Dérogations
-
 1 Il peut être dérogé aux limites minimale et maximale des effectifs des
-
 classes lorsque des circonstances particulières justifient cette mesure,
 notamment :
 a) lorsqu’il s’agit d’une situation transitoire pour une année scolaire ;
@@ -337,9 +326,9 @@ entre établissements.
 4 Toutefois, l’effectif minimal de ces cours peut être abaissé lorsque la voie
 d’études l’impose, notamment lorsqu’il s’agit d’un cours obligatoire prévu
 par les dispositions de la réglementation concernant les certificats de
-maturité ou de la législation fédérale sur la formation professionnelle. Dans
-ce cas, le nombre de leçons hebdomadaires prévu à la grille-horaire doit
-être réduit en conséquence.
+maturité ou de la législation fédérale sur la formation professionnelle.
+Dans ce cas, le nombre de leçons hebdomadaires prévu à la grille-horaire
+doit être réduit en conséquence.
 1
 
 Art. 34
@@ -376,11 +365,8 @@ e) maturité professionnelle commerciale.
 des articles 8, 13 et 16 LESS.
 6. Utilisation des locaux scolaires par des tiers (art. 28 LESS)
 Art. 36
-
 Principes
-
 1 Les locaux, les installations et les équipements scolaires sont destinés en
-
 priorité à l’enseignement.
 2 Ils peuvent être mis à la disposition de tiers dans le cadre d’activités
 culturelles, sportives, associatives, voire privées, dans la mesure où il n’en
@@ -440,7 +426,6 @@ supérieur et de passage entre les voies d’études ou de formation de ces
 2 Les élèves provenant d’écoles publiques d’autres cantons peuvent être
 admis s’ils remplissent les conditions de passage dans les classes
 analogues de leur canton, sous réserve de rattrapages éventuels.
-
 10
 
 Enseignement secondaire supérieur – R
@@ -521,11 +506,8 @@ exceptionnelles le justifient, notamment en cas de maladie ou d’accident.
 un examen de promotion avant le début de l’année scolaire suivante.
 5. Santé des élèves (art. 38 LESS)
 Art. 47
-
 Santé physique et psychique des élèves
-
 1 Les directeurs, les proviseurs et les professeurs doivent vouer la plus
-
 grande attention à la santé physique et psychique ainsi qu’aux difficultés
 personnelles des élèves.
 2 Les directeurs prennent les mesures utiles pour que soient traités dans les
@@ -553,11 +535,8 @@ mobilier et de certains matériels scolaires répond aux exigences de l’articl
 38 al. 2 LESS et signale toute insuffisance à la DICS.
 6. Mesures éducatives et disciplinaires (art. 40 LESS)
 Art. 49
-
 Mesures éducatives préalables
-
 1 Si le comportement d’un élève ne donne pas satisfaction, les professeurs
-
 et la direction de l’école prennent toutes les mesures éducatives propres à
 améliorer l’attitude ou le travail de l’élève concerné.
 2 Ces mesures doivent être adaptées aux circonstances et à la personnalité
@@ -731,8 +710,9 @@ concerné, le cahier des charges particulières qui lui sont confiées au sens
 de l’article 44 LESS.
 2. Formation (art. 46 al. 3 LESS)
 Art. 62
+
 Titre requis
-1 Le candidat à un poste de professeur doit être titulaire d’un diplôme
+poste de professeur doit être titulaire d’un diplôme
 d’enseignement reconnu par la DICS, attestant d’une formation
 scientifique et pédagogique correspondant aux disciplines et degré
 d’études concernés.
@@ -742,6 +722,8 @@ reconnus conformément aux conventions intercantonales.
 s’il y a équivalence reconnue par la DICS entre sa formation et celle qui
 est agréée officiellement. La DICS requiert préalablement le préavis des
 instituts de formation concernés.
+1 Le candidat à un
+
 3. Activité complète (art. 50 LESS)
 Art. 63
 Horaire hebdomadaire
@@ -764,11 +746,8 @@ jour ses connaissances scientifiques et pédagogiques.
 dans ce cas, la législation sur le personnel de l’Etat en matière de congé ou
 de formation de longue durée s’applique.
 Art. 65
-
 Moment des cours
-
 1 Les cours de perfectionnement ont lieu en principe hors du temps de
-
 classe, notamment pour les cours organisés par la DICS.
 2 Toutefois, la DICS détermine de cas en cas si un cours peut avoir lieu
 durant le temps de classe.
@@ -782,14 +761,13 @@ Frais de cours
 1 Les frais des cours obligatoires de perfectionnement sont pris en charge
 
 par l’Etat.
-La DICS fixe les conditions de participation de l’Etat aux frais de
+2 La DICS fixe les conditions de participation de l’Etat aux frais de
 fréquentation de cours facultatifs.
-2
-
 5. Réunion de professeurs (art. 53 LESS)
+
 Art. 67
 Modalités et buts
-1 Le directeur réunit les professeurs de son établissement en séance
+Le directeur réunit les professeurs de son établissement en séance
 plénière une fois par année scolaire au moins. Il les réunit également au
 besoin selon les disciplines ou les fonctions particulières.
 2 Une réunion des professeurs peut être convoquée à la demande d’un tiers
@@ -800,6 +778,8 @@ côté, ils peuvent soumettre toute proposition relative à la marche de
 l’école.
 4 Les réunions de professeurs ont lieu, en principe, en dehors du temps de
 classe ; les dérogations relèvent de la DICS.
+1
+
 18
 
 Enseignement secondaire supérieur – R
@@ -814,8 +794,11 @@ CHAPITRE 6
 Organisation des écoles
 1. Commission d’école (art. 57 à 59 LESS)
 Art. 68
+
 Fonctionnement (art. 57 al. 5 LESS)
+
 1 Le président de la commission d’école réunit la commission en principe
+
 deux fois par année.
 2 La commission est en outre convoquée à la demande de la DICS, de la
 direction de l’école ou d’un tiers de ses membres ayant voix délibérative
@@ -864,9 +847,9 @@ linguistique, en concertation avec le directeur de l’école auquel il apporte
 sa collaboration en matière administrative.
 Art. 73
 Collaboration interne
-Chaque directeur réunit régulièrement les proviseurs ou les responsables de
-section. Il peut, au besoin ou sur demande, convoquer un représentant des
-professeurs ou le responsable du service administratif de l’école.
+Chaque directeur réunit régulièrement les proviseurs ou les responsables
+de section. Il peut, au besoin ou sur demande, convoquer un représentant
+des professeurs ou le responsable du service administratif de l’école.
 Art. 74
 Conférence cantonale des directeurs (art. 64 al. 1 LESS)
 1 La conférence cantonale des directeurs du degré secondaire supérieur se
@@ -1053,7 +1036,7 @@ locaux scolaires
 dans les vingt jours, faire l’objet d’une réclamation du requérant.
 2 La réclamation est adressée à la DICS.
 3 La décision de la DICS peut faire l’objet d’un recours au Tribunal
-administratif, selon la procédure prévue par le code de procédure et de
+cantonal, selon la procédure prévue par le code de procédure et de
 juridiction administrative.
 Art. 95
 

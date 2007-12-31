@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.0.11"
 title: "Reglement über den Mittelschulunterricht"
 lang: "de"
-version: "2004-09-01"
-source: "https://www.lexfind.ch/tolv/29534/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/29537/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6199"
 format: "pdf"
 ---
@@ -28,11 +28,8 @@ Gliederung des Unterrichts
 1. Gymnasialausbildung
 (Art. 9, 10 und 17 MSG)
 Art. 1
-
 Gymnasialer Maturitätsausweis
-
 1 Die Gymnasialausbildung bereitet gemäss der Gesetzgebung des Bundes
-
 über die Anerkennung der Maturitätsausweise auf die Erlangung des
 Maturitätsausweises vor.
 2 ...
@@ -147,9 +144,9 @@ Ausbildung, die auf verschiedene weiterführende Bildungsgänge wie für
 Berufe im Gesundheitswesen und einige naturwissenschaftliche und sozialerzieherische Berufe vorbereitet.
 Art. 14
 Organisation der Ausbildung (Art. 15 Abs. 2 MSG)
-1 Die Organisation der allgemeinen Vorbereitungsausbildung wird in einem
-besonderen Reglement der EKSD geregelt, das insbesondere die interne
-Gliederung der Schule, die Beförderungsbedingungen und die
+1 Die Organisation der allgemeinen Vorbereitungsausbildung wird in
+einem besonderen Reglement der EKSD geregelt, das insbesondere die
+interne Gliederung der Schule, die Beförderungsbedingungen und die
 Verhaltensregeln für die Schüler festlegt.
 2 Die allgemeine Vorbereitungsausbildung wird aufgrund des Programms
 und der Anforderungen gemäss den Weisungen für die Anerkennung der
@@ -214,11 +211,10 @@ Mittelschulen mit denjenigen der anderen Unterrichtsstufen gemäss den
 diesbezüglichen gesetzlichen und reglementarischen Bestimmungen.
 Art. 22
 Zahl und Dauer der Lektionen
-Die EKSD legt die Zahl der wöchentlichen Lektionen für jeden
+1 Die EKSD legt die Zahl der wöchentlichen Lektionen für jeden
 Bildungsgang im Rahmen der Lehrpläne fest.
 2 Eine Lektion dauert 50 Minuten einschliesslich Klassenzimmerwechsel.
 Die EKSD kann Ausnahmen bewilligen.
-1
 
 5
 
@@ -275,6 +271,7 @@ Mittelschulunterricht – R
 
 dem Schüler oder den Eltern Kontakt auf, um die Gründe der Absenz zu
 erfahren.
+
 Art. 27
 b) Schriftliche Entschuldigung
 1 Die Schuldirektion kann eine schriftliche Entschuldigung verlangen.
@@ -356,7 +353,6 @@ Art. 34
 Zuständigkeit
 1 Die EKSD entscheidet auf Stellungnahme des Direktors jeweils im Juni
 für das folgende Schuljahr über die Schaffung, die Zusammenlegung, die
-
 8
 
 Mittelschulunterricht – R
@@ -474,8 +470,11 @@ muss. Besondere Abkommen bleiben vorbehalten.
 2. Teilnahme am Schulleben
 (Art. 34 MSG)
 Art. 43
+
 Information und Befragung (Art. 34 Abs. 1 MSG)
+
 1 Die Schuldirektion trifft alle Massnahmen, die geeignet sind, die Schüler
+
 für das Schulleben, die Ausbildungsorganisation sowie die kulturellen,
 künstlerischen und sportlichen Aktivitäten zu interessieren.
 2 Sie informiert die Schüler in bezug auf die Schule, die Abteilung oder die
@@ -548,8 +547,11 @@ Beförderungsprüfung an.
 5. Gesundheit der Schüler
 (Art. 38 MSG)
 Art. 47
+
 Körperliche und seelische Gesundheit der Schüler
+
 1 Die Direktoren, die Vorsteher und die Lehrer müssen der körperlichen
+
 und seelischen Gesundheit sowie den persönlichen Schwierigkeiten der
 Schüler grösste Aufmerksamkeit schenken.
 2 Die Direktoren treffen in Übereinstimmung mit der EKSD und in
@@ -638,7 +640,7 @@ Abteilungsverantwortliche oder der Klassenlehrer für das Nachsitzen;
 c) der betreffende Lehrer für die Strafe gemäss Artikel 50 Abs. 2.
 Art. 53
 Verfahren
-1 Die zuständige Behörde ermittelt den Sachverhalt und sammelt die
+Die zuständige Behörde ermittelt den Sachverhalt und sammelt die
 erheblichen Beweise.
 2 Bevor eine Strafe verhängt wird, muss der betroffene Schüler angehört
 werden; vor jedem Entscheid über den vorübergehenden Ausschluss vom
@@ -650,6 +652,8 @@ oder Ausschluss, müssen die Eltern oder der volljährige Schüler schriftlich
 über das Vergehen und die Strafe informiert werden. Die Eltern des
 volljährigen Schülers sind ebenfalls zu informieren, wenn eine
 Unterhaltspflicht besteht.
+1
+
 7. Form der Entscheide
 (Art. 42 MSG)
 Art. 54
@@ -830,10 +834,12 @@ für die Organisation der Fortbildungskurse und die Möglichkeiten der
 Lehrer, diese Kurse zu besuchen.
 Art. 66
 Kurskosten
-1 Die Kosten der obligatorischen Fortbildungskurse werden vom Staat
+Kosten der obligatorischen Fortbildungskurse werden vom Staat
 übernommen.
 2 Die EKSD legt die Bedingungen für die Beteiligung des Staates an den
 Kosten des Besuchs von freiwilligen Kursen fest.
+1 Die
+
 5. Lehrerkonferenz
 (Art. 53 MSG)
 Art. 67
@@ -864,8 +870,11 @@ Organisation der Schulen
 1. Schulkommission
 (Art. 57–59 MSG)
 Art. 68
+
 Arbeitsweise (Art. 57 Abs. 5 MSG)
+
 1 Der Präsident der Schulkommission beruft die Kommission in der Regel
+
 zweimal pro Jahr ein.
 2 Die Kommission wird ausserdem einberufen auf Antrag der EKSD, der
 Schuldirektion oder eines Drittels ihrer Mitglieder mit beschliessender
@@ -927,12 +936,13 @@ Kantonale Direktorenkonferenz (Art. 64 Abs. 1 MSG)
 
 es die EKSD für nötig hält, mindestens jedoch einmal pro Jahr.
 2 Der Vertreter der EKSD hat den Vorsitz.
+
 Art. 75
 Kantonale Rektorenkonferenz (Art. 64 Abs. 3 MSG)
 1 Die kantonale Rektorenkonferenz organisiert sich selbst und tritt
 zusammen, sooft es ihr Präsident für nötig hält oder auf Antrag eines ihrer
-Mitglieder, mindestens jedoch einmal pro Quartal; auch die EKSD kann sie
-einberufen.
+Mitglieder, mindestens jedoch einmal pro Quartal; auch die EKSD kann
+sie einberufen.
 
 21
 
@@ -945,6 +955,7 @@ Mittelschulunterricht – R
 der Konferenz teilnehmen.
 3. Vorsteher
 (Art. 65 und 66 MSG)
+
 Art. 76
 Allgemeine Befugnisse (Art. 66 Abs. 3 MSG)
 Der Vorsteher hat innerhalb seiner Abteilung insbesondere die folgenden
@@ -963,8 +974,8 @@ Schulen
 Art. 77
 Entlastungen und Verwaltungspersonal
 Die Entlastungsstunden für die Verwaltung einer Schule und die Anzahl
-der Verwaltungsstellen werden in besonderen Bestimmungen des Staatsrats
-festgelegt.
+der Verwaltungsstellen werden in besonderen Bestimmungen des
+Staatsrats festgelegt.
 7. KAPITEL
 Finanzierung der Schulen
 (Art. 67 und 68 MSG)
@@ -1011,8 +1022,11 @@ Schlussprüfungen
 Die Gebühren für die Schlussprüfungen werden durch besondere
 Bestimmungen des Staatsrats festgelegt.
 Art. 84
+
 Kostenbegrenzung und finanzielle Unterstützung
+
 1 Die Schuldirektion und die Lehrer sorgen dafür, dass die individuellen
+
 Unterrichtskosten, die Gebühren für die kulturellen Aktivitäten und andere
 besondere Leistungen durch Koordinationsmassnahmen oder durch
 Mässigung bei den Zielen auf das Nötige beschränkt werden.
@@ -1120,7 +1134,7 @@ Benützungsgebühren kann der Gesuchsteller innert zwanzig Tagen
 Einsprache erheben.
 2 Die Einsprache ist an die EKSD zu richten.
 3 Gegen den Entscheid der EKSD kann gemäss Verfahren, das im Gesetz
-über die Verwaltungsrechtspflege vorgesehen ist, beim Verwaltungsgericht
+über die Verwaltungsrechtspflege vorgesehen ist, beim Kantonsgericht
 Beschwerde eingereicht werden.
 Art. 95
 
@@ -1225,3 +1239,9 @@ Art. 104
 aufgenommen und im Sonderdruck herausgegeben.
 
 28
+
+Mittelschulunterricht – R
+
+412.0.11
+
+29
