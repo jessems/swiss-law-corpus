@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "616.1"
 title: "Subventionsgesetz"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/20091/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/20093/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4623"
 format: "pdf"
 ---
@@ -218,7 +218,7 @@ Adaptation aux possibilités financières de l’Etat
 1 Le volume global des subventions de fonctionnement doit être adapté aux
 possibilités financières de l’Etat.
 2 Lorsque le total des subventions nettes de fonctionnement prévues au
-budget atteint 22 % du total du produit de la fiscalité cantonale, le Conseil
+budget atteint 41 % du total du produit de la fiscalité cantonale, le Conseil
 d’Etat propose au Grand Conseil des modifications législatives en matière
 5
 
