@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.800"
 title: "Verordnung betreffend die Anstellungsbedingungen der Hilfsassistentinnen bzw. -assistenten sowie der Assistentinnen und Assistenten in der Kantonalen Verwaltung Basel-Stadt"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/17923/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/17924/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4179"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ SG 162.100.
 SG 164.100.
 
 1
-1. 1. 2007 75
+1. 1. 2008 78
 
 162.800
 
@@ -78,15 +78,18 @@ Angeordnete Überstunden sind unter Berücksichtigung der betrieblichen Erforder
 3
 Hilfsassistentinnen bzw. -assistenten werden nur stundenweise beschäftigt.
 Vorsorge
-§ 7. Die Assistentinnen bzw. Assistenten der zahnmedizinischen
+§ 7.3) Die Assistentinnen bzw. Assistenten der zahnmedizinischen
 Fachrichtung haben sich unmittelbar bei Stellenantritt definitiv für die
-Versicherung bei der Vorsorgestiftung VSAO (Verband Schweizerischer Assistenz- und Oberärzte) oder für den Eintritt in die Pensionskasse des Basler Staatspersonals zu entscheiden.
+Versicherung bei der Vorsorgestiftung VSAO (Verband Schweizerischer Assistenz- und Oberärzte) oder für den Eintritt in die Pensionskasse Basel-Stadt zu entscheiden.
 2
-Die Hilfsassistentinnen bzw. -assistenten und Assistentinnen bzw.
-Assistenten der übrigen Fachrichtungen werden bei der Pensionskasse
-des Basler Staatspersonals versichert.
+Die Hilfsassistentinnen bzw. -assistenten bzw. Assistenten der übrigen Fachrichtungen werden bei der Pensionskasse Basel-Stadt versichert.
+
+3)
 
 2
+
+§§ 7, 9, 10 und 13 in der Fassung des RRB vom 8. 1. 2008 (wirksam seit 1. 1.
+2008).
 
 162.800
 
@@ -102,10 +105,10 @@ Die Kündigungsfrist des Arbeitsverhältnisses für Hilfsassistentinnen
 bzw. -assistenten beträgt für beide Vertragsparteien einen Monat.
 
 iv. lohn
-§ 9.3) Die Assistentinnen und Assistenten mit Abschlussexamen wie
+§ 9.4) Die Assistentinnen und Assistenten mit Abschlussexamen wie
 Diplom, Lizentiat oder Doktorat der Philosophisch-Historischen oder
 Philosophisch-Naturwissenschaftlichen Fakultäten oder mit einem anderen als äquivalent anerkannten Examen werden wie folgt entlöhnt
-(Wert 1. Januar 2007):
+(Wert 1. Januar 2008):
 Ansatz
 
 Im 1. halben Dienstjahr
@@ -122,24 +125,24 @@ Bruttolohn/Jahr
 inkl.
 13. Monatslohn
 
-CHF 61'953
+CHF 62'448
 
-CHF 67'115.75
+CHF 67'652.00
 
-CHF 68'526
-CHF 74'994
-CHF 80'223
-CHF 83'670
-CHF 87'873
+CHF 69'075
+CHF 75'594
+CHF 80'865
+CHF 84'339
+CHF 88'575
 
-CHF 74'236.50
-CHF 81'243.50
-CHF 86'908.25
-CHF 90'642.50
-CHF 95'195.75
+CHF 74'831.25
+CHF 81'893.50
+CHF 87'603.75
+CHF 91'367.25
+CHF 95'956.25
 
-§ 10.4) Die Assistentinnen und Assistenten mit Doktor- bzw. Staatsexamen in Zahnheilkunde werden an den Öffentlichen Zahnkliniken
-wie folgt entlöhnt (Wert 1. Januar 2007):
+§ 10.5) Die Assistentinnen und Assistenten mit Doktor- bzw. Staatsexamen in Zahnheilkunde werden an den Öffentlichen Zahnkliniken
+wie folgt entlöhnt (Wert 1. Januar 2008):
 Ansatz
 
 Im 1. Dienstjahr
@@ -147,6 +150,9 @@ Im 2. Dienstjahr
 Im 3. Dienstjahr
 Im 4. Dienstjahr
 im 5. Dienstjahr
+
+4)
+5)
 
 .............
 .............
@@ -159,27 +165,23 @@ Bruttolohn/Jahr
 inkl.
 13. Monatslohn
 
-CHF 65'127
-CHF 74'808
-CHF 84'114
-CHF 91'473
-CHF 94'740
+CHF 65'649
+CHF 75'405
+CHF 84'786
+CHF 92'205
+CHF 95'499
 
-CHF 70'554.25
-CHF 81'042.00
-CHF 91'123.50
-CHF 99'095.75
-CHF 102'635.00
+CHF 71'119.75
+CHF 81'688.75
+CHF 91'951.50
+CHF 99'888.75
+CHF 103'457.25
 
-3)
-
-§§ 9, 10 und 13 in der Fassung des RRB vom 19. 12. 2006 (wirksam seit 1. 1.
-2007).
-4)
+§ 9: Siehe Fussnote 3.
 § 10: Siehe Fussnote 3.
 
 3
-1. 1. 2007 75
+1. 1. 2008 78
 
 162.800
 
@@ -195,8 +197,8 @@ Der Lohn wird entsprechend der für das übrige Staatspersonal geltenden Regelun
 Lohnfestsetzung
 § 12. Die Lohnfestsetzung der Assistentinnen bzw. Assistenten erfolgt durch die zuständigen dezentralen Personaldienste.
 Entlöhnung der Hilfsassistentinnen bzw. -assistenten
-§ 13.5) Die Hilfsassistentinnen bzw. -assistenten erhalten einen Stundenlohn von CHF 19.80 (Wert 1. Januar 2007) zuzüglich Ferienentschädigung (CHF 1.65) und Anteil 13. Monatslohn (CHF 1.79). Total
-CHF 23.24. Dazu kommen allfällige Kinder- sowie Unterhaltszulagen.
+§ 13.6) Die Hilfsassistentinnen bzw. -assistenten erhalten einen Stundenlohn von CHF 19.96 (Wert 1. Januar 2008) zuzüglich Ferienentschädigung (CHF 1.66) und Anteil 13. Monatslohn (CHF 1.80). Total
+CHF 23.42. Dazu kommen allfällige Kinder- sowie Unterhaltszulagen.
 
 v. schlussbestimmungen
 § 14. Übersteigt der bisherige Lohnanspruch den Lohn gemäss den
@@ -206,10 +208,10 @@ gemäss den Bestimmungen dieser Verordnung eine frankenmässige
 Besserstellung erfolgt.
 § 15. Alle Verträge, welche ab dem Zeitpunkt des Inkrafttretens dieser Verordnung abgeschlossen werden, unterstehen den Bestimmungen dieser Verordnung.
 § 16. Diese Verordnung ist zu publizieren; sie wird per 1. Januar 2003
-wirksam.6)
+wirksam.7)
 
-5)
 6)
+7)
 
 4
 
