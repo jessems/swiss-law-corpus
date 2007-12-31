@@ -4,18 +4,19 @@ sr: "916.310.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/53"
 title: "Verordnung des BLW vom 7. Dezember 1998 über die Gewährung von Beiträgen in der Tierzucht"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/53/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-53-20070101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/53/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-53-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 916.310.31
 Verordnung des BLW
 über die Gewährung von Beiträgen in der Tierzucht
-vom 7. Dezember 1998 (Stand am 12. Dezember 2006)
+vom 7. Dezember 1998 (Stand am 1. Januar 2008)
 
 Das Bundesamt für Landwirtschaft,
-gestützt auf die Artikel 6 und 28 der Tierzuchtverordnung vom 7. Dezember 19981,
+gestützt auf die Artikel 13 Absatz 2 und 3 und 29 Absatz 3 der Tierzuchtverordnung
+vom 14. November 20071,2
 verordnet:
 
 1. Abschnitt:
@@ -25,14 +26,14 @@ Art. 1
 
 Herdebuchtiere
 
-1 Beiträge werden ausgerichtet für Equiden und für Tiere der Rinder-, Schweine-,
+1 Beiträge werden ausgerichtet für Equiden, für Tiere der Rinder-, Schweine-, Schaf-
 
-Schaf- und Ziegengattungen im zuchtfähigen Alter, die gekennzeichnet und im Herdebuch eingetragen sind und deren Eltern und Grosseltern in einem Herdebuch der
-gleichen Rasse eingetragen oder vermerkt sind.
+und Ziegengattung im zuchtfähigen Alter sowie für Neuweltkameliden im zuchtfähigen Alter, die gekennzeichnet und im Herdebuch eingetragen sind und deren
+Eltern und Grosseltern in einem Herdebuch der gleichen Rasse eingetragen oder
+vermerkt sind.3
 2 Stiere müssen mindestens neun Monate alt sein, Schafe und Ziegen mindestens
 
-sechs Monate.
-3 Rinder müssen mindestens fünf Monate trächtig sein.
+sechs Monate sowie Neuweltkameliden mindestens acht Monate.4
 4 Bei den Equiden sind nur Fohlen bis zu einem Alter von höchstens zwölf Monaten
 
 beitragsberechtigt.
@@ -48,30 +49,77 @@ Körpermerkmalen umfassen.
 2 Für ein und dasselbe Tier kann pro Jahr nur ein Beitrag ausbezahlt werden, unab-
 
 hängig davon, ob es ein- oder mehrmals beurteilt wurde.
+
+AS 1999 448
+1
+SR 916.310
+2
+Fassung gemäss Ziff. I der V des BLW vom 28. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6425).
+3
+Fassung gemäss Ziff. I der V des BLW vom 28. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6425).
+4
+Fassung gemäss Ziff. I der V des BLW vom 28. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6425).
+
+1
+
+916.310.31
 Art. 3
+
+Landwirtschaft
 
 Leistungsprüfungen
 
 An Leistungsprüfungen werden Beiträge ausgerichtet, wenn sie nach den von den
 anerkannten Zuchtorganisationen festgelegten Methoden durchgeführt werden,
 sofern diese internationalen Normen entsprechen.
+Art. 3a5
 
-AS 1999 448
-1
-SR 916.310
+Hengstprüfungen
 
-1
+1 Als Hengstprüfung in einer Station gelten mehrtägige Prüfungen, um die Eignung
 
-916.310.31
+eines Hengstes im Rahmen des Zuchtprogramms zu testen.
+2 Als Hengstprüfung im Felde gilt eine eintägige Prüfung, um die Eignung eines
 
-Landwirtschaft
+Hengstes im Rahmen des Zuchtprogramms zu testen.
+Art. 3b6
+
+Milchproben
+
+1 Beiträge für Milchproben im Rahmen der Milchleistungsprüfung werden unter
+
+Vorbehalt von Absatz 2 nach einer Laktationsdauer von mindestens 305 Tagen
+ausgerichtet.
+2 Beiträge für Milchproben im Rahmen der Milchleistungsprüfung werden bei einer
+
+Laktationsdauer von weniger als 305 Tagen nach Abschluss der Laktation ausgerichtet.
+3 Für eine Milchprobe im Rahmen einer Milchleistungsprüfung kann nur einmal ein
+
+Beitrag ausgerichtet werden.
+Art. 3c7
+
+Kürzung der Beiträge
+
+Beim Erreichen der jährlichen Höchstbeträge je Tierkategorie werden an erster
+Stelle die Beiträge für Leistungsprüfungen und an letzter Stelle die Herdebuchbeiträge gekürzt.
 
 2. Abschnitt: Exportbeiträge
 Art. 4
 
 Anforderungen an die Exporttiere
 
-Exportbeiträge werden an Zucht- und Nutztiere ausgerichtet, die:2
+Exportbeiträge werden an Zucht- und Nutztiere ausgerichtet, die:8
+
+5
+6
+7
+8
+
+2
+
 a.
 
 in der Schweiz geboren sind;
@@ -81,15 +129,25 @@ b.
 bezüglich Exterieur und Leistungen von überdurchschnittlicher Qualität
 sind;
 
+Eingefügt durch Ziff. I der V des BLW vom 28. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6425).
+Eingefügt durch Ziff. I der V des BLW vom 28. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6425).
+Eingefügt durch Ziff. I der V des BLW vom 28. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6425).
+Fassung gemäss Ziff. I der V des BLW vom 16. Dez. 2005, in Kraft seit 1. Febr. 2006
+(AS 2006 117).
+
+916.310.31
+
+Gewährung von Beiträgen in der Tierzucht
+
 c.
 
 gesund, unverletzt und in einem guten Nähr- und Pflegezustand sind;
 
-d.3
-
-eine offizielle Abstammungbescheinigung haben.
-
-Art. 54
+d.9 eine offizielle Abstammungbescheinigung haben.
+Art. 510
 
 Exportbeiträge für Tiere der Rindergattung
 
@@ -138,43 +196,32 @@ g.
 
 weibliche Jungtiere (10–20 Monate)
 
-600.5
+600.11
 
 2 Für die Ausfuhr in andere Länder werden für die einzelnen Tierkategorien um
 
 200 Franken höhere Beiträge ausgerichtet.
-3 Kühe dürfen höchsten 5 Jahre alt und höchstens seit 3 Monaten in Laktation sein.
-4 Trächtige Kühe und Rinder müssen seit mindestens 4 Monaten trächtig sein.
-5 Jungtiere
+3 Kühe dürfen höchsten fünf Jahre alt und höchstens seit drei Monaten in Laktation
 
-im Alter von 4–9 Monaten können mit oder ohne Abstammungsbescheinigung ausgeführt werden.
+sein.
+4 Trächtige Kühe und Rinder müssen seit mindestens drei Monaten trächtig sein.12
+5 Jungtiere im Alter von vier bis neun Monaten können mit oder ohne Abstam-
 
-2
-3
-4
-5
-
-2
-
-Fassung gemäss Ziff. I der V des BLW vom 16. Dez. 2005, in Kraft seit 1. Febr. 2006
-(AS 2006 117).
-Eingefügt durch Ziff. I der V des BLW vom 16. Dez. 2005, in Kraft seit 1. Febr. 2006
-(AS 2006 117).
-Fassung gemäss Ziff. I der V des BLW vom 16. Dez. 2005, in Kraft seit 1. Febr. 2006
-(AS 2006 117).
-Fassung gemäss Ziff. I der V des BLW vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5245).
-
-Gewährung von Beiträgen in der Tierzucht
-
-916.310.31
-
-Art. 66
-Art. 77
+mungsbescheinigung ausgeführt werden.
+Art. 613
+Art. 714
 
 Exportbeiträge für Equiden
 
 Die Exportbeiträge für Equiden der anerkannten Rassen betragen bei Tieren:
+
+9
+10
+11
+12
+13
+14
+
 a.
 
 zwischen 2–3 Jahren je Tier 1000 Franken;
@@ -183,28 +230,14 @@ b.
 
 zwischen 3–8 Jahren je Tier 1300 Franken.
 
-Art. 8
-
-Exportbeiträge für Schafe und Ziegen
-
-Die Exportbeiträge für Schafe und Ziegen betragen bei:
-a.
-
-Schafen zwischen 6 und 12 Monaten je Tier 100 Franken;
-zwischen 12 und 36 Monaten je Tier 200 Franken;
-
-b.
-
-Ziegen zwischen 6 und 12 Monaten je Tier 250 Franken;
-zwischen 12 und 36 Monaten je Tier 300 Franken.
-
-3. Abschnitt: Inkrafttreten
-Art. 9
-Diese Verordnung tritt am 1. Januar 1999 in Kraft.
-
-6
-7
-
+Eingefügt durch Ziff. I der V des BLW vom 16. Dez. 2005, in Kraft seit 1. Febr. 2006
+(AS 2006 117).
+Fassung gemäss Ziff. I der V des BLW vom 16. Dez. 2005, in Kraft seit 1. Febr. 2006
+(AS 2006 117).
+Fassung gemäss Ziff. I der V des BLW vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5245).
+Fassung gemäss Ziff. I der V des BLW vom 28. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6425).
 Aufgehoben durch Ziff. I der V des BLW vom 16. Dez. 2005, mit Wirkung seit
 1. Febr. 2006 (AS 2006 117).
 Fassung gemäss Ziff. I der V des BLW vom 16. Dez. 2005, in Kraft seit 1. Febr. 2006
@@ -213,7 +246,25 @@ Fassung gemäss Ziff. I der V des BLW vom 16. Dez. 2005, in Kraft seit 1. Febr. 
 3
 
 916.310.31
-
-4
+Art. 8
 
 Landwirtschaft
+
+Exportbeiträge für Schafe und Ziegen
+
+Die Exportbeiträge für Schafe und Ziegen betragen bei:
+a.
+
+Schafen zwischen 6 und 12 Monaten je Tier 100 Franken,
+zwischen 12 und 36 Monaten je Tier 200 Franken;
+
+b.
+
+Ziegen zwischen 6 und 12 Monaten je Tier 250 Franken,
+zwischen 12 und 36 Monaten je Tier 300 Franken.
+
+3. Abschnitt: Inkrafttreten
+Art. 9
+Diese Verordnung tritt am 1. Januar 1999 in Kraft.
+
+4
