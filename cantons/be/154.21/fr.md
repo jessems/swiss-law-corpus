@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "fr"
-version: "2007-11-01"
-source: "https://www.lexfind.ch/tolv/124481/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/124497/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -7197,802 +7197,513 @@ exonérées totalement ou
 partiellement des émoluments
 figurant dans la présente annexe.
 
-Annexe V C [Teneur du 26. 2. 1997]
-Emoluments de la police cantonale
+Annexe V C [Teneur du 17. 10. 2007]
+Emoluments de la Police cantonale (POCA)
 Les émoluments suivants sont exprimés en points. Leur équivalent en francs est obtenu en multipliant le
-nombre de points par la valeur du point indiquée à l'article 4 de la partie générale. Les émoluments fixés
-en fonction du temps sont régis par l'article 8 de la partie générale.
+nombre de points par la valeur du point indiquée à l'article 4, alinéa 2 de la partie générale. Les
+émoluments fixés en fonction du temps requis sont régis par l'article 8 de la partie générale.
 Points
 1.
 
-Frais de police en matière
-pénale
+Travail du personnel
 
-1.1 [Teneur du 17. 9. 2003]
+1.1
 
-Constats, expertises, évaluations, selon le temps requis
-enquêtes préliminaires (pour
-autant qu'une facture proforma ne
-soit pas indiquée)
+Instruction et travaux y relatifs
+avant ou après l’instruction,
+travail sur les lieux
 
 1.2
 
-Tests et mesures
-
-1.2.1
-
-Test de l'haleine
-
-25
-
-1.2.2
-
-Test rapide de l'urine D.A.R.T
-
-40
-
-1.2.3
-
-Test rapide de l'urine Triage 8
-
-80
-
-1.2.4 [Teneur du 17. 9. 2003]
-
-Transport de personnes à l'IML
-pour prise de sang
-
-selon le temps requis
-
-1.2.5
-
-Mesure de la charge des roues,
-par véhicule
-
-15
-
-1.2.6
-
-Emolument de base pour
-mesures du niveau sonore,
-appareils de test des freins,
-appareils de test des fumées de
-Diesel, actinométrie/mesure de
-véhicules, etc.
-
-15
+Constats, expertises, évaluations selon le temps requis
+et enquêtes préliminaires (dans
+la mesure imputable), mesures
+spécifiques (acoustique du bruit)
 
 1.3
 
-Matériel photo
+Transfert de personnes en
+établissement
 
-1.3.1
-
-Photos, détachées, par pièce
-
-1.3.2
-
-Photos radar et vidéo, imprimées 10
-
-1.3.3
-
-a) Photos radar et b) photos
-15
-noir/blanc, montage et inscription,
-13x18 cm, par pièce
-
-1.3.4
-
-Photos de divisions spécialisées
-(montage, inscription), par pièce
-
-20
-
-1.3.5
-
-Cassettes vidéo avec séquence
-d'enregistrement
-
-30
-
-1.3.6
-
-Exploitation Vidista, par
-exploitation
-
-40
+selon le temps requis
 
 1.4
 
-Plans
+Expertises et recherches dans
+les domaines spécifiques
 
-1.4.1
-
-Croquis
-
-25
-
-1.4.2
-
-Plans établis par des divisions
-spécialisées (format A4)
-
-80
-
-1.4.3
-
-Map (extraits de cartes A4) avec
-report des lieux d'accidents
-
-80
+selon le temps requis
 
 1.5
 
-Informations concernant des
-accidents
+Plans établis suite à des
+accidents, et autres plans
 
-1.5.1
-
-Brève information d'accident (par 10
-feuille)
-
-1.5.2
-
-Informations plein texte (par
-feuille)
-
-25
+selon le temps requis
 
 1.6
 
-Pièges à voleur, forfait
+Travail pour des tiers, sur mandat selon le temps requis
 
-50
+selon le temps requis
 
 1.7
 
-Utilisation de chiens policiers,
-forfait par chien
+Service d’ordre dépassant le
+service ordinaire de la police,
+avec service de piquet lors de
+manifestations, dans la mesure
+où aucune autre collectivité ne
+s’en charge
 
-40
+selon le temps requis
 
 1.8
 
-Des émoluments figurant dans
-d'autres rubriques sont
-également applicables dans des
-affaires pénales.
+Actions de recherche, par cas
+
+selon le temps requis
 
 2.
 
-Autres frais de police
+Moyens, matériel et appareils
+
+2.1
+
+Moyens d’engagement
 
 2.1.1
 
-Attestation pour les assurances
+Moyens généraux
+
+frais effectifs
 
 2.1.2
 
-Etablissement d'avis de perte de 20
-pièces de légitimation
+Utilisation de chiens de police,
+forfait par chien
 
-2.2 [Teneur du 17. 9. 2003]
+100
 
-Conseil et expertise d'affaires
-concernant la LCR
+2.1.3
+
+Piège à voleurs, forfait
+
+50
+
+2.2
+
+Matériel
+
+2.2.1
+
+Matériel général
+
+frais effectifs
+
+2.2.2
+
+Matériel d'engagement
+
+frais effectifs
+
+2.2.3
+
+Matériel photographique, par
+livraison
+
+50
+
+2.2.4
+
+Plans établis par des services
+spécialisés
+
+80
+
+2.2.5
+
+Matériel de signalisation en prêt
+par pièce et par jour
+
+20
 
 2.3
 
-Remise de carburant à la suite
-d'une panne
+Appareils
 
 2.3.1
 
-Essence/5 litres
-
-20
+Forfait pour utilisation d’appareil, 100
+y compris entretien (en
+supplément à un émolument
+prévu au chiffre 1)
 
 2.3.2
 
-Diesel/20 litres
+Bateau-grue «Mars-Uto»
 
-40
+2.3.2.1
 
-2.4
+Par intervention, avec ou sans
+croisillon et câbles
 
-Mesures du bruit
+50
 
-2.4.1 [Teneur du 17. 9. 2003]
+2.3.2.2
 
-Travail sur les lieux
+Bateau fixé à la grue en cale
+sèche, par jour
 
-10
+100
 
-30
+2.3.2.3
 
-selon le temps requis
-
-selon le temps requis
-
-2.4.2
-
-Taxe de base pour mesures
-simples à l'aide d'un
-sonomètre/bruit de l'industrie et
-de l'artisanat
-
-60
-
-2.4.3
-
-Taxe de base pour les mesures
-du niveau sonore et les
-enregistrements sur bande
-
-90
-
-2.5
-
-Cas OTR
-
-2.5.1
-
-Décision d'exemption, par
-personne
-
-2.5.2
-
-Autorisation pour l'emploi de
-40
-plusieurs disques de tachygraphe
-(taxis exclus)
-
-2.5.3 [Teneur du 17. 9. 2003]
-
-Expertises, recherches et
-évaluations supplémentaires
-
-selon le temps requis
-
-2.5.4
-
-Rappel pour renouvellements
-d'autorisations
+Stationnement d’un bateau en
+cale sèche, par jour
 
 20
 
-2.6
+2.3.3
 
-Emolument de dépôt pour des
-10
-véhicules séquestrés par la police
-(sans les cycles et cyclomoteurs),
-par jour
+Système d’immobilisation (p.ex.
+sabot), par jour
 
-2.7
-
-Récupération de véhicules
-abandonnés
-
-2.7.1
-
-Cycles et cyclomoteurs
-
-10
-
-2.7.2
-
-Motocycles
-
-30
-
-2.7.3
-
-Véhicules à moteur
-
-80
-
-2.8 [Teneur du 17. 9. 2003]
-
-Organisation, préparation et
-selon le temps requis
-escorte de transports spéciaux, y
-compris le temps d'attente
-(tolérance 15 min)
-
-2.9
-
-Utilisation d'appareils (détecteur
-de métaux, groupe électrogène
-de secours, indicateur de pH,
-caméra de mesure, PC
-autographe, appareils de la DIJ et
-de la section technique, etc.)
-
-2.9.1 [Teneur du 17. 9. 2003]
-
-Travail sur les lieux
-
-2.9.2
-
-Sans frais de maintenance, forfait 50
-
-2.9.3
-
-Avec frais de maintenance, forfait 100
-
-2.9.4
-
-Matériel de signalisation en prêt
-par pièce et jour (sans le
-transport)
-
-2.10
-
-Communications et informations
-au moyen d'appareils de
-télécommunication, forfait
-
-2.10.1
-
-Communications radio, télétype
-et fax (par page)
-
-10
-
-2.10.2
-
-En Suisse
-
-10
-
-2.10.3
-
-A l'étranger
-
-20
-
-2.10.4
-
-Information pour radiodiffusion et 15
-télédiffusion
-
-40
-
-selon le temps requis
-
-5–20
-
-2.10.5
-
-Communications téléphoniques
-
-2.11 [Teneur du 17. 9. 2003]
-
-Service d'ordre, y compris service selon le temps requis
-de piquet, dépassant le service
-ordinaire de la police (prestations
-fondamentales), lors de
-manifestations
-
-2.12
-
-Instruction aux institutions à but
-commercial, par heure de
-préparation et d'engagement
-
-2.13
-
-Documents de travail et manuels
-d'instruction
-
-2.13.1
-
-Transparents pour projecteurs
-(par feuille)
-
-5
-
-2.13.2
-
-Copies laser couleur, feuille A4
-
-10
-
-2.13.3
-
-Disquettes avec fichiers de
-données
-
-25
-
-2.13.4
-
-Statistique annuelle (cahier)
-
-30
-
-2.14
-
-Actions de recherches par cas,
-jusqu'au montant des frais
-effectifs
-
-2.15 [Teneur du 23. 3. 2005]
-
-Installations d'alarme en cas
-d'agression, d'effraction et
-d'incendie
-
-2.15.1 [Teneur du 23. 3. 2005]
-
-Installations avec raccordement
-direct à la police
-a
-
-frais effectifs
-
-80
-
-Emolument annuel pour:
-dispositif d'alarme en cas
-d'agression/d'effraction
-(type A)
-
-dispositif d'alarme en cas
-d'agression/d'effraction
-(type B)
-dispositif d'alarme incendie
-(type F)
-b
-
-Les installations d'alarme
-des édifices servant des
-buts purement idéaux (les
-musées, par exemple) sont
-exemptes d'émolument
-
-c
-
-Emolument unique pour le
-traitement et la mise en
-service, y compris
-l'élaboration du dispositif
-d'intervention, dispositifs
-d'alarme en cas d'incendie
-non inclus (payable au
-moment de la mise en
-service)
-
-600
-
-200
-
-200
-
-600
-
-2.15.2 [Teneur du 23. 3. 2005]
-
-Emolument pour fausse alarme
-(sauf alarme incendie) dans le
-cas d'une installation avec ou
-sans raccordement direct à la
-police, si un engagement policier
-est déclenché; facturation à partir
-de la deuxième fausse alarme en
-l'espace d'une année civile
-a
-
-pour les installations
-d'alarme avec
-raccordement à la police
-ou les installations où
-l'alarme est transmise à la
-Police cantonale par une
-centrale d'alarme privée
-via Alarmlink
-
-b
-
-pour les installations
-d'alarme où l'alarme est
-transmise à la Police
-cantonale par une centrale
-d'alarme privée au moyen
-du téléphone ou par un
-autre moyen (sans
-utilisation du système
-Alarmlink)
-
-c
-
-pour les installations
-d'alarme où l'alarme est
-directement transmise à la
-Police cantonale au moyen
-du téléphone ou par un
-autre moyen (sans passer
-par un raccordement à la
-police ou une centrale
-d'alarme privée)
-
-400
-
-450
-
-500
-
-2.15.3 [Abrogé le 23. 3. 2005]
-
-...
-
-2.16 [Teneur du 17. 9. 2003]
-
-Emolument pour le contrôle
-douanier sur les aérodromes
-
-selon le temps requis
-
-2.17
-
-Reprise durable de tâches
-relevant du domaine de la police
-locale
-
-frais effectifs
+50
 
 3.
 
-Emoluments pour l'utilisation
-de véhicules à moteur
+Véhicules
+
+3.1
+
+Emolument de base
 
 3.1.1
 
-Taxe de base pour voitures
-automobiles légères
+Emolument de base pour
+motocycles et voitures
 
 60
 
 3.1.2
 
-Taxe de base pour véhicules
-spéciaux (transporteurs de
-voitures, camions, cars,
-Luxomobile, voiture de
-commandement, etc.)
+Emolument de base pour
+véhicules spéciaux
 
 100
 
 3.1.3
 
-Taxe de base pour les transports 100
-(p. ex. De personnes
-accidentées, d'animaux, etc.)
+Emolument de base pour camion 1 000
+lance-eau, avec personnel (sauf
+règlement particulier)
 
 3.2
 
-Indemnité kilométrique
+Indemnisation d’utilisation
 
 3.2.1
 
-Voitures automobiles légères et
-motocycles, par km
+Motocycle, par km
 
-1.5
+1
 
 3.2.2
 
-Véhicules spéciaux, par km
+Voiture, par km
 
-2.5
+1,5
 
-3.3.1
+3.2.3
 
-Heure d'engagement de l'appareil 70
-Luxo
+Véhicule spécial, par km
 
-3.3.2 [Teneur du 17. 9. 2003]
+2,5
 
-Travail des collaborateurs ou
-collaboratrices
+3.2.4
 
-4.
+Véhicule spécial, par heure de
+fonctionnement (s’il n’y a pas
+d’indemnisation par km)
 
-Emoluments de la police des
-lacs
+70
 
-4.1 [Teneur du 17. 9. 2003]
+3.2.5
 
-Travail des collaborateurs ou
-collaboratrices
+Camion lance-eau, avec
+personnel, par 24 h (sauf
+règlement particulier
 
-selon le temps requis
+10 000
 
-4.2
-
-Utilisation de matériel, selon
-l'intervention
-
-50 à 1000
-
-4.3
-
-Matériel à remplacer
-(usure/endommagement)
-
-frais effectifs
-
-4.4
-
-Pompe centrifuge, par heure
-
-40
-
-4.5
-
-Plongées pour des particuliers,
-par heure
-
-100
-
-4.6
+3.3
 
 Bateaux
 
-4.6.1
+3.3.1
 
-Bateaux à rames, par heure
+Bateau à rames, par heure
 
-20
+50
 
-4.6.2
+3.3.2
 
-Bateaux avec moteur hors-bord,
+Bateau avec moteur hors-bord,
 par heure
 
 100
 
-4.6.3
+3.3.3
 
-Bateaux avec 1 moteur-bord, par 120
+Bateau avec moteur-bord, par
 heure
 
-4.6.4
+150
 
-Bateaux avec 2 moteurs-bord,
-par heure
+3.3.4
 
-4.7
+Bateau avec plusieurs moteursbord, par heure
 
-Frais de sauvetage lorsque le
-50
-signal de tempête est enclenché,
-supplément par intervention
+200
 
-4.8
+3.4
 
-Bateaux saisis: émoluments de
-dépôt sur des espaces ou dans
-des locaux appartenant à l'Etat,
-par jour
+Remorquage de véhicules
 
-4.9
+3.4.1
 
-Bateau-grue «Mars-Uto»
+Emolument de traitement,
+motocycles
 
-4.9.1
-
-Par intervention (durée maximale 50
-30 min), avec croisillon et câbles
-
-4.9.2
-
-Sans croisillon ni câbles (au-delà 40
-de 30 min, 30 francs de plus par
-tranche de 30 min)
-
-4.9.3
-
-Bateau fixé à la grue en cale
 100
-sèche pour réparation et entretien
-(y compris l'utilisation d'eau,
-forfaitaire), par jour
 
-4.9.4
+3.4.2
 
-Stationnement d'un bateau en
-cale sèche avec chariot de
-transport, par jour
+Emolument de traitement,
+voitures
 
-selon le temps requis
+150
 
-170
+3.4.3
 
+Frais de dépannage par une
+entreprise privée
+
+frais effectifs
+
+3.5
+
+Remise de carburant lors de
+pannes
+
+3.5.1
+
+Essence, 5 l
+
+20
+
+3.5.2
+
+Diesel, 20 l
+
+80
+
+3.6
+
+Dépôt
+
+3.6.1
+
+Emolument de dépôt pour
 10
+véhicules (sauf bateaux)
+séquestrés par la police, par jour
+(dès la levée)
 
+3.6.2
+
+Emolument de dépôt pour
 20
+bateaux séquestrés par la police,
+par jour (dès la levée)
 
-4.9.5
+4.
 
-Utilisation d'électricité, forfaitaire, 5
-par jour
+Alarme et intervention
 
-4.9.6
+4.1
 
-Indemnité pour désagréments
-liés à la non-utilisation de
-l'installation, malgré réservation
-préalable (décommander au
-moins 24h à l'avance)
+Emolument annuel pour dispositif
+d’alarme en cas d’agression,
+d’effraction ou d’incendie, avec
+raccordement direct à la police
 
-50
+4.1.1
 
-4.10
+Dispositif d’alarme
+effraction/agression (type A)
 
-Copies à partir des bandes
-d'enregistrement des
-anémomètres ou analyse de
-celles-ci
+600
 
-20
+4.1.2
 
-4.11
+Dispositif d’alarme
+effraction/agression (type B)
 
-Emoluments pour les recherches 80
-en relation avec des bateaux
-coulés lorsqu'il existe un danger
-de pollution des eaux, par heure
+200
+
+4.1.3
+
+Dispositif d’alarme incendie (type 200
+F)
+
+4.1.4
+
+Les installations d’alarme des
+édifices servant des buts
+purement idéels (p.ex. musées)
+sont exemptées.
+
+4.2
+
+Emolument unique pour le
+traitement et la mise en service,
+avec élaboration du dispositif
+d’intervention, mais sans
+dispositif d’alarme incendie
+
+600
+
+4.3
+
+Emolument pour fausse alarme
+(sauf alarme incendie) dans le
+cas d’une installation avec ou
+sans raccordement direct à la
+police, si un engagement policier
+est déclenché; facturation à partir
+de la deuxième fausse alarme
+survenue la même année civile
+
+4.3.1
+
+pour les installations d’alarme
+400
+avec raccordement à la police ou
+les installations où l’alarme est
+transmise à la Police cantonale
+par une centrale d’alarme privée
+via Alarmlink
+
+4.3.2
+
+pour les installations d’alarme où 450
+l’alarme est transmise à la Police
+cantonale par une centrale
+d’alarme privée au moyen du
+téléphone ou par un autre moyen
+(sans utilisation du système
+Alarmlink)
+
+4.3.3
+
+pour les installations d’alarme où 500
+l’alarme est directement
+transmise à la Police cantonale
+au moyen du téléphone ou par
+un autre moyen (sans passer par
+un raccordement à la police ou
+une centrale d’alarme privée)
 
 5.
 
-Divers
+Autres émoluments
 
 5.1
 
-Les émoluments selon les
-chiffres 2 à 4 de la présente
-annexe peuvent être réduits
-lorsque
+Formulaires et attestations
+
+5.1.1
+
+Attestations à l’intention des
+assurances
+
+5.1.2
+
+Etablissement d’avis de perte de 20
+pièces de légitimation
 
 5.2
 
-a
+Cas OTR
+
+5.2.1
+
+Décision d’exemption, par
+personne
+
+5.2.2
+
+Autorisation pour l’emploi de
+40
+plusieurs disques de tachygraphe
+(taxis exclus)
+
+5.2.3
+
+Rappel pour renouvellement
+d’autorisation
+
+6.
+
+Divers
+
+6.1
+
+Les émoluments de la présente
+annexe peuvent être réduits
+lorsque
+
+6.1.1
 
 la perception totale de
-l'émolument représenterait
-une rigueur manifeste;
+l’émolument ne respecterait
+manifestement pas le principe de
+proportionnalité
 
-b
+30
 
-l'acte officiel s'applique à
-une organisation
-permanente ou provisoire
-d'utilité publique ou de
-bienfaisance;
+40
 
-c
+20
 
-l'événement se situe dans
-l'intérêt culturel ou
-économique et plus
-particulièrement touristique
-d'un large public, sert à
-l'entraînement sportif d'un
-grand nombre de
-personnes ou poursuit des
-buts politiques dans le
-cadre de l'ordre juridique.
+6.1.2
 
-Le commandant ou la
-commandante de la police statue
-sur les demandes de réduction
-jusqu'à 5000 francs. Les
-demandes dépassant cette
-somme sont traitées par la
-Direction de la police et des
-affaires militaires (POM).
+l’acte administratif s’applique à
+une organisation permanente ou
+provisoire d’utilité publique ou de
+bienfaisance
+
+6.1.3
+
+l’événement se situe dans
+l’intérêt culturel ou économique
+et plus particulièrement
+touristique d’un large public, sert
+le sport populaire ou poursuit des
+buts politiques dans le cadre de
+l’ordre juridique
+
+6.2
+
+La POCA statue sur les
+demandes de réduction allant
+jusqu’à 5000 francs, la Direction
+de la police et des affaires
+militaires sur les demandes
+concernant une réduction plus
+importante.
 
 Annexe VI
 Emoluments de la Direction des finances
@@ -8183,8 +7894,6 @@ conseil et de l’orientation
 
 Autorisation d'écoles privées
 
-de 600 à 2400
-
 2.2
 
 Diplôme de conseiller d'éducation
@@ -8194,6 +7903,8 @@ conseillère d'éducation psychologue scolaire
 2.2.1 [Teneur du 25. 6. 2003]
 
 Colloque final
+
+de 600 à 2400
 
 300
 
@@ -8268,14 +7979,10 @@ fait d'apprentissage et pour les
 élèves des écoles privées
 spécialisées
 
-200
-
 3.6
 
 Ecoles professionnelles,
 réprimande écrite
-
-de 50 à 100
 
 3.7
 
@@ -8334,15 +8041,19 @@ de 10 à 50
 
 Office de l'enseignement
 supérieur
-
-20
-
 Les émoluments indiqués aux
 chiffres 4.1 et 4.2 comprennent
 les frais d'établissement des
 diplômes et des brevets ainsi que
 des certificats d'équivalence ou
 de reconnaissance.
+
+200
+
+de 50 à 100
+
+20
+
 4.1
 
 Brevet d'enseignant
@@ -8405,8 +8116,6 @@ Répétition, par branche
 Examen propédeutique
 
 75
-
-100
 
 4.1.9
 
@@ -8482,6 +8191,8 @@ Soleure), aux institutions de
 formation privées et aux
 particuliers par article emprunté
 
+100
+
 4.4.3
 
 Rappels
@@ -8546,7 +8257,6 @@ Annexe VIII
 Emoluments de la Direction des travaux publics, des transports et de l'énergie
 Les émoluments suivants sont exprimés en points. Leur équivalent en francs est obtenu en multipliant le
 nombre de points par la valeur du point indiquée à l'article 4 de la partie générale. Les émoluments fixés
-
 en fonction du temps sont régis par l'article 8 de la partie générale.
 La détermination précise du nombre de points à l'intérieur des fourchettes indiquées incombe aux offices,
 qui se référeront à des critères objectifs. Les émoluments qui, constituant des cas isolés, ne figurent pas
@@ -8597,6 +8307,7 @@ législation fédérale en la matière
 50 à 200
 
 Conduites
+
 Autorisations relatives à la
 construction et à l’exploitation
 d’installations de conduites
@@ -8630,7 +8341,6 @@ tiers dans les limites des
 distances minimales légales d’une
 installation existante ou en voie
 de réalisation
-
 Les frais découlant de l’activité
 exercée par l’Inspection fédérale
 des pipelines ou d’autres services
@@ -8675,6 +8385,10 @@ niveau de tolérance 3
 
 niveaux de tolérance 4 et 5
 
+8
+2
+0,5
+
 b
 
 Couche d'informations
@@ -8717,13 +8431,6 @@ d
 Couche d'informations
 altimétrie
 
-selon tarif de l'Office fédéral de
-topographie (swisstopo)
-
-8
-2
-0,5
-
 12
 3
 0,75
@@ -8732,6 +8439,8 @@ topographie (swisstopo)
 4
 1
 
+selon tarif de l'Office fédéral de
+topographie (swisstopo)
 2.1.2
 
 2.1.3
@@ -8756,11 +8465,6 @@ d
 plan du registre foncier
 (600x870 mm)
 
-gratuit
-50
-100
-100
-
 La remise des données peut être
 conclue par abonnement pour une
 période prolongée avec l'Office de
@@ -8775,6 +8479,11 @@ Couche d'informations
 points fixes et divisions
 administratives (émolument
 de base)
+
+gratuit
+50
+100
+100
 
 –
 
@@ -8825,18 +8534,6 @@ niveau de tolérance 3
 
 niveaux de tolérance 4 et 5
 
-1,2
-0,4
-0,1
-
-1,8
-0,6
-0,15
-
-2,4
-0,8
-0,2
-
 d
 
 Couche d'informations
@@ -8873,6 +8570,18 @@ communes [RSB 170.11],
 c
 
 les écoles,
+
+1,2
+0,4
+0,1
+
+1,8
+0,6
+0,15
+
+2,4
+0,8
+0,2
 
 d
 
@@ -8947,6 +8656,7 @@ frais de matériel (papier, film, etc.)
 Accès par des outils informatiques 200 à 1000
 aux données géographiques, par
 année civile
+
 L'émolument annuel est exigible
 au début de l'année civile. Si le
 droit d'accès n'est pas octroyé au
@@ -8954,7 +8664,6 @@ début de l'année civile,
 l'émolument annuel de la
 première année est dû pro rata
 temporis.
-
 2.6
 
 Accès par des outils informatiques
@@ -9073,14 +8782,14 @@ Caisse de pension bernoise
 et Caisse d'assurance du
 corps enseignant bernois
 
-5000 à 25000
-
-5000
-
 h
 
 Caisse de compensation du
 canton de Berne (CCB)
+
+5000 à 25000
+
+5000
 
 gratuit
 
@@ -9096,10 +8805,6 @@ Frais de préparation par heure
 2.9
 
 2.10
-
-2.11
-
-3.
 
 90
 
@@ -9128,11 +8833,15 @@ a
 
 émolument de base
 
+500 à 2500
+
 b
+2.11
+
+3.
 
 frais de traitement
 
-500 à 2500
 jusqu'à 4 pour mille de la
 somme du décompte
 
@@ -9157,6 +8866,7 @@ petites quantités
 
 5 à 25
 5 à 25
+
 50 à 250 par jour
 
 10 à 50
@@ -9190,11 +8900,6 @@ loi sur l’utilisation des eaux (LUE)
 
 Approbation du tracé des
 conduites au sens de la LAEE
-
-100 à 500
-
-gratuit
-
 a
 
 en cas de charge de travail
@@ -9209,6 +8914,9 @@ b
 traitement d’oppositions
 téméraires
 
+100 à 500
+
+gratuit
 400 à 4000
 
 200 à 2000
@@ -9303,6 +9011,11 @@ b
 
 avec utilisation du treuil
 
+c
+
+avec utilisation du treuil et
+des stabilisateurs
+
 120
 
 100 à 2000
@@ -9310,12 +9023,6 @@ gratuit
 
 250
 310
-
-c
-
-avec utilisation du treuil et
-des stabilisateurs
-
 340
 
 Les utilisations de longue durée
@@ -9417,7 +9124,6 @@ gestion des déchets
 
 Emoluments valables pour
 plusieurs sections
-
 a
 
 Autorisations en matière de
@@ -9432,10 +9138,6 @@ faisant pas l'objet d'une
 réglementation particulière
 ci-après
 
-100 à 4000
-
-gratuit
-
 Des émoluments différents des
 tarifs indiqués ci-dessous peuvent
 être appliqués aux prestations
@@ -9447,6 +9149,10 @@ tiers soumis au droit privé.
 
 Section «Traitement des eaux
 usées»
+
+100 à 4000
+
+gratuit
 
 Conseils et contrôles STEP:
 sont gratuits, les contrôles
@@ -9474,6 +9180,11 @@ d
 Diagnostic et suppression
 des dérangements
 
+200 à 500
+200 à 800
+300 à 800
+100 à 800
+
 Les émoluments applicables aux
 analyses de laboratoire se
 calculent selon le chiffre 4.9.
@@ -9493,17 +9204,13 @@ protection des eaux, cf. 4.1
 4.5
 
 Section «Gestion des déchets»
+
+4.6
+
 a
 
 Autorisations en matière de
 protection des eaux, cf. 4.1
-
-200 à 500
-200 à 800
-300 à 800
-100 à 800
-
-4.6
 
 b
 
@@ -9535,6 +9242,12 @@ f
 Autorisations de postes de
 collecte communaux
 
+Section «Protection des eaux
+souterraines, décharges et
+extractions de matériaux»
+
+200 à 3000
+
 200 à 1500
 
 1000 à 3000
@@ -9543,9 +9256,6 @@ collecte communaux
 
 100 à 300
 
-Section «Protection des eaux
-souterraines, décharges et
-extractions de matériaux»
 a
 
 Autorisations en matière de
@@ -9556,17 +9266,14 @@ b
 Extractions de matériaux
 (par 100 m3)
 
+1à5
+
 L'émolument est de 500 points au
 moins et de 20 000 points au
 plus.
 4.7
 
-200 à 3000
-
 Section «Contrôle des citernes»
-
-1à5
-
 a
 
 Autorisations de citerne: la
@@ -9629,6 +9336,11 @@ a
 
 Emolument de base
 
+b
+
+Tarif horaire ou journalier
+(sans le personnel)
+
 113 à 2700
 
 250
@@ -9640,10 +9352,6 @@ Emolument de base
 
 50 à 2000
 
-b
-
-Tarif horaire ou journalier
-(sans le personnel)
 Véhicules routiers
 
 300 à 1000
@@ -9698,14 +9406,8 @@ hydraulique [Teneur du 26. 10.
 sinistre sont soumises à leurs
 tarifs respectifs.
 c
+
 4.8.2
-
-En plus, par kilomètre
-
-Intervention d'autres véhicules
-
-2à6
-
 L'intervention d'autres véhicules
 tels que véhicules de pompiers,
 voitures d'équipement et
@@ -9713,6 +9415,13 @@ camions est facturée aux taux
 usuels prévus par les services
 de défense concernés ou les
 autres détenteurs de véhicules.
+
+En plus, par kilomètre
+
+Intervention d'autres véhicules
+
+2à6
+
 4.8.3
 
 4.8.4
@@ -9844,6 +9553,8 @@ subventions allouées par la
 Confédération pour les
 analyses sont réservées.
 
+5.
+
 e
 
 Les travaux confiés à des
@@ -9854,8 +9565,6 @@ l'émolument perçu pour les
 analyses.
 
 f
-
-5.
 
 Le remboursement des
 frais des expertises
@@ -9878,7 +9587,6 @@ traitement de demandes de
 dérogation et d'accès
 riverains, vérification de
 niveaux sonores, etc.
-
 120
 –
 
@@ -9914,6 +9622,8 @@ c
 Approbation de plans
 d'aménagement des eaux
 
+300 à 2000
+
 d
 
 Décisions concernant les
@@ -9921,9 +9631,6 @@ contributions d'une
 commune au coût des eaux
 d'une autre commune au
 sens de l'article 37 LAE
-
-300 à 2000
-
 [RSB 751.11]
 
 120
@@ -10010,6 +9717,7 @@ routes nationales [RS
 725.11]: travaux de
 construction à l'intérieur
 des zones réservées
+
 120
 –
 
@@ -10054,7 +9762,6 @@ l'ordonnance sur les routes
 nationales: transformations
 à proximité des routes
 nationales
-
 120
 –
 
@@ -10142,6 +9849,7 @@ en vertu des articles 59 et
 66 LCER [RSB 732.11]:
 approbation d'autorisations
 et de dérogations
+
 120
 –
 
@@ -10167,21 +9875,20 @@ construction des routes
 Emolument forfaitaire
 de base
 
-100 à 800
 –
-
-i
 
 Emolument de
 traitement
+
+100 à 800
+
+i
 
 Interventions en surface:
 dépôt de matériaux,
 installation de chantiers au
 sens de l'article 53 LCER
 [RSB 732.11]
-
-6. [Teneur du 17. 9. 1997]
 
 –
 
@@ -10215,19 +9922,21 @@ Elaboration de la décision
 Emolument forfaitaire de
 base
 
-–
-
-Emolument de traitement
-
-Emoluments de l'Office des
-transports publics
-
 5 à 50
 5 à 15
 
 120
 
+–
+
+Emolument de traitement
+
 100 à 800
+
+6. [Teneur du 17. 9. 1997]
+
+Emoluments de l'Office des
+transports publics
 
 6.1
 
@@ -10313,6 +10022,7 @@ de plus de 50 000 francs à 250
 
 de plus de 250 000 francs à 500 750
 000 francs
+
 de plus de 500 000 francs à 1
 000 000 francs
 
@@ -10413,6 +10123,7 @@ de plus de 600 000 francs à 700 380
 000 francs
 de plus de 700 000 francs à 800 430
 000 francs
+
 de plus de 800 000 francs à 900 490
 000 francs
 de plus de 900 000 francs à 1
@@ -10517,6 +10228,8 @@ de plus de 500 000 francs à 1
 
 200
 
+4.9
+
 de plus de 1 000 000 francs à 2
 000 000 francs
 
@@ -10525,8 +10238,6 @@ de plus de 1 000 000 francs à 2
 de plus de 2 000 000 francs
 
 500
-
-4.9
 
 Travaux préparatoires en vue
 d'un inventaire successoral
@@ -10619,16 +10330,14 @@ construire ordinaire: un
 pour mille des frais de
 construction
 
+100 à 20 000
+
 –
 
 Demande de permis de
 construire générale: 0,7
 pour mille des frais de
 construction
-
-100 à 20 000
-
-700 à 14 000
 
 –
 
@@ -10638,6 +10347,8 @@ d’exécution), consécutive
 à l’octroi d’un permis
 général: 0,5 pour mille des
 frais de construction
+
+700 à 14 000
 
 500 à 10 000
 
@@ -10735,8 +10446,6 @@ de jeu ou une machine à sous à
 jetons dans un établissement
 d'hôtellerie et de restauration
 
-150 à 500
-
 8.3.3
 
 Emolument annuel pour tout
@@ -10781,6 +10490,8 @@ nette jusqu'à 50 000 francs
 de plus de 50 000 francs à 100
 000 francs
 
+150 à 500
+
 80
 
 de plus de 100 000 francs à 200 135
@@ -10801,6 +10512,9 @@ de plus de 800 000 francs à 900 485
 000 francs
 de plus de 900 000 francs à 1
 000 000 francs
+
+540
+
 Un équivalent de 150 points est
 en outre dû par tranche
 supplémentaire d'un million de
@@ -10812,8 +10526,6 @@ francs.
 10.
 
 Divers
-
-540
 
 10.1
 
@@ -10882,6 +10594,7 @@ primes dans l'assurance-maladie obligatoire; en vigueur dès le 1. 1. 1996
 ROB 96–11 (art. 23); O sur les appareils de jeu (OAJ); en vigueur dès le 1. 3. 1996
 20.12.1995 O
 ROB 96–10; en vigueur dès le 1. 3. 1996
+
 24.4.1996 O
 ROB 96–35; en vigueur dès le 1. 7. 1996
 29.5.1996 O
@@ -10890,7 +10603,6 @@ ROB 96–41; en vigueur dès le 1. 8. 1996
 ROB 96–49 (art. 27); O sur les procédures de consultation et de corapport; en vigueur dès le 1. 8. 1996
 9.10.1996 O
 ROB 96–85 (II.); O concernant les examens d'admission à l'Université de Berne; en vigueur dès le 1. 1.
-
 1997
 23.10.1996 O
 ROB 96–96; (art. 15); O sur le contrôle des viandes; en vigueur dès le 1. 1. 1997
@@ -10935,6 +10647,7 @@ l'annexe II B. Celui-ci entre en vigueur le 1er avril 1999
 ROB 98–77 (art. 25); O sur l'imposition des véhicules routiers; en vigueur dès le 1. 1. 1999
 18.11.1998 O
 ROB 99–1; en vigueur dès le 1. 2. 1999
+
 28.4.1999 O
 ROB 99–42 (art. 24); O sur l'exécution du droit fédéral sur les armes; en vigueur dès le 1. 7. 1999
 12.5.1999 O
@@ -10942,7 +10655,6 @@ ROB 99–51; en vigueur dès le 1. 8. 1999
 19.5.1999 O
 ROB 99–53; en vigueur dès le 1. 8. 1999
 20.10.1999 O
-
 ROB 99–90; en vigueur dès le 1. 1. 2000
 27.10.1999 O
 ROB 99–92; en vigueur dès le 1. 1. 2000
@@ -10987,6 +10699,7 @@ santé publique, OSP); en vigueur dès le 1. 1. 2002
 ROB 01–81; en vigueur dès le 1. 1. 2002
 19.6.2002 O
 ROB 02–40; en vigueur dès le 1. 9. 2002
+
 18.9.2002 O
 ROB 02–58; en vigueur dès le 22. 8. 2002
 23.10.2002 O
@@ -10995,7 +10708,6 @@ ressortissants suisses (Ordonnance cantonale sur les documents d'identité, OCDI
 10. 2002
 23.10.2002 O
 ROB 02–86; en vigueur dès le 1. 1. 2003
-
 27.11.2002 O
 ROB 03–4; en vigueur dès le 1. 1. 2003
 27.11.2002 O
@@ -11041,6 +10753,7 @@ spécialisée (OAPEMSp); en vigueur dès le 1. 8. 2004
 ROB 04–55 (II.); O sur l'organisation et les tâches de la Direction de l’instruction publique (O d'organisation
 INS, OO INS); en vigueur dès le 1. 9. 2004
 20.10.2004 O
+
 ROB 04–77; en vigueur dès le 1. 1. 2005
 20.10.2004 O
 ROB 04–80; en vigueur dès le 1. 1. 2005
@@ -11049,7 +10762,6 @@ ROB 04–84 (art. 71); O cantonale sur la circulation routière (OCCR); en vigue
 20.10.2004 O
 ROB 04–86; O sur la mise en œuvre des mesures ESPP dans le domaine de compétence de la Direction
 des travaux publics, des transports et de l'énergie; en vigueur dès le 1. 1. 2005
-
 26.1.2005 O
 ROB 05–11 (II); O sur l'organisation et les tâches de la Direction des travaux publics, des transports et de
 l'énergie (O d'organisation TTE, OO TTE); en vigueur dès le 1. 4. 2005
@@ -11095,11 +10807,19 @@ ROB 06–117 (II); O sur la production et la commercialisation dans l'agricultur
 1. 1. 2007
 22.11.2006 O
 ROB 07–13; en vigueur dès le 1. 2. 2007
+
 23.5.2007 O
 ROB 07–68 (II); O portant introduction de la législation fédérale sur la protection des animaux (de durée
 limitée; OiPA); en vigueur dès le 1. 8. 2007
 20.6.2007 O
 ROB 07–75 (II); O concernant le système d'information sur les données relatives aux immeubles (O
 GRUDIS); en vigueur dès le 1. 9. 2007
+Disposition transitoire
+L’émolument de 2007 dû par les communes pour l’accès à GRUDIS est calculé en application de la
+présente modification à condition que cela soit plus favorable pour la commune. Dans le cas contraire,
+l’émolument de 2007 est déterminé conformément à l’ancien droit, pour autant que le droit d’accès ait été
+accordé à la commune avant l’entrée en vigueur de la présente modification.
 29.8.2007 O
 ROB 07–93; en vigueur dès le 1. 11. 2007
+17.10.2007 O
+ROB 07–108; en vigueur dès le 1. 1. 2008
