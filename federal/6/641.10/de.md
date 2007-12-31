@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/11_11_11"
 title: "Bundesgesetz vom 27. Juni 1973 über die Stempelabgaben (StG)"
 short: "StG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/11_11_11/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-11_11_11-20070101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/11_11_11/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-11_11_11-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 641.10
 
 (StG)
-vom 27. Juni 1973 (Stand am 19. Dezember 2006)
+vom 27. Juni 1973 (Stand am 1. Januar 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 41bis Absätze 1 Buchstabe a, 2 und 3 der Bundesverfassung1,2
@@ -30,17 +30,12 @@ Art. 1
 
 a.4 auf der Ausgabe folgender inländischer Urkunden:
 1. Aktien,
-2. Anteilscheine von Gesellschaften mit beschränkter Haftung und von
-Genossenschaften,
-2bis. Partizipationsscheine5,
+2.5 Stammanteile von Gesellschaften mit beschränkter Haftung und Anteilscheine von Genossenschaften,
+2bis. Partizipationsscheine6,
 3. Genussscheine,
 4. Obligationen,
 5. Geldmarktpapiere;
-b.6 auf dem Umsatz der folgenden inländischen und ausländischen Urkunden:
-1. Obligationen,
-2. Aktien,
-3. Anteilscheine von Gesellschaften mit beschränkter Haftung und von
-Genossenschaften,
+
 AS 1974 11
 1
 [BS 1 3; AS 1958 362, 1985 1026]. Den genannten Bestimmungen entsprechen heute die
@@ -55,11 +50,12 @@ BBl 1972 II 1278
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. April 1993
 (AS 1993 222 227; BBl 1991 IV 497 521).
 5
+Fassung gemäss Anhang Ziff. 6 des BG vom 16. Dez. 2005 (GmbH-Recht sowie
+Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft
+seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
+6
 Von der Redaktionskommission der BVers an die Revision des Aktienrechts
 vom 4. Okt. 1991 angepasst (OR – SR 220) und [Art. 33 GVG – AS 1974 1051].
-6
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. April 1993
-(AS 1993 222 227; BBl 1991 IV 497 521).
 
 1
 
@@ -67,10 +63,14 @@ Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. April 1993
 
 Steuern
 
-3bis. Partizipationsscheine7,
+b.7 auf dem Umsatz der folgenden inländischen und ausländischen Urkunden:
+1. Obligationen,
+2. Aktien,
+3.8 Stammanteile von Gesellschaften mit beschränkter Haftung und Anteilscheine von Genossenschaften,
+3bis. Partizipationsscheine9,
 4. Genussscheine,
-5.8 Anteile an kollektiven Kapitalanlagen gemäss Kollektivanlagengesetz
-vom 23. Juni 20069 (KAG),
+5.10 Anteile an kollektiven Kapitalanlagen gemäss Kollektivanlagengesetz
+vom 23. Juni 200611 (KAG),
 6. Papiere, die dieses Gesetz den Urkunden nach den Ziffern 1–5 gleichstellt;
 c.
 
@@ -82,29 +82,60 @@ stellt oder umgesetzt, so treten an ihre Stelle die der Feststellung der Rechtsv
 dienenden Geschäftsbücher oder sonstigen Urkunden.
 
 II. Anteile der Kantone
-Art. 210
+Art. 212
+
+7
+8
+
+9
+10
+11
+12
+
+2
+
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. April 1993
+(AS 1993 222 227; BBl 1991 IV 497 521).
+Fassung gemäss Anhang Ziff. 6 des BG vom 16. Dez. 2005 (GmbH-Recht sowie
+Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft
+seit 1. Jan. 2008 (AS 2007 4791 4839;
+BBl 2002 3148, 2004 3969).
+Von der Redaktionskommission der BVers an die Revision des Aktienrechts
+vom 4. Okt. 1991 angepasst (OR – SR 220) und [Art. 33 GVG – AS 1974 1051].
+Fassung gemäss Anhang Ziff. II 4 des Kollektivanlagengesetzes vom 23. Juni 2006,
+in Kraft seit 1. Jan. 2007 (SR 951.31).
+SR 951.31
+Aufgehoben durch Ziff. I des BG vom 5. Okt. 1984 (AS 1985 1963; BBl 1981 III 737).
+
+Stempelabgaben - BG
+
+641.10
 
 III. Verhältnis zum kantonalen Recht
 Art. 3
 1 Urkunden, welche dieses Gesetz als Gegenstand einer Stempelabgabe oder steuer-
 
 frei erklärt, dürfen von den Kantonen nicht mit gleichgearteten Abgaben oder Registrierungsgebühren belastet werden. Anstände, die sich auf Grund dieser Bestimmung
-ergeben, beurteilt das Bundesgericht als einzige Instanz (Art. 116 des Bundesrechtspflegegesetzes vom 16. Dez. 1943 – OG11).
+ergeben, beurteilt das Bundesgericht als einzige Instanz (Art. 116 des Bundesrechtspflegegesetzes vom 16. Dez. 1943 – OG13).
+2 Zu den steuerfreien Urkunden gehören auch die Frachturkunden im Gepäck-, Tier-
 
-7
-8
-9
-10
-11
+und Güterverkehr der Schweizerischen Bundesbahnen und der vom Bund konzessionierten Transportunternehmungen.14
 
-2
+IV. Begriffsbestimmungen
+Art. 4
+1 Inländer ist, wer im Inland Wohnsitz, dauernden Aufenthalt, statutarischen oder
 
-Von der Redaktionskommission der BVers an die Revision des Aktienrechts
-vom 4. Okt. 1991 angepasst (OR – SR 220) und [Art. 33 GVG – AS 1974 1051].
-Fassung gemäss Anhang Ziff. II 4 des Kollektivanlagengesetzes vom 23. Juni 2006, in
-Kraft seit 1. Jan. 2007 (SR 951.31).
-SR 951.31
-Aufgehoben durch Ziff. I des BG vom 5. Okt. 1984 (AS 1985 1963; BBl 1981 III 737).
+gesetzlichen Sitz hat oder als Unternehmen im inländischen Handelsregister eingetragen ist.
+2 Investmentgesellschaften mit festem Kapital nach Artikel 110 KAG15 werden in
+
+diesem Gesetz den Kapitalgesellschaften gleichgestellt.16
+
+13
+
+14
+15
+16
+
 [BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b
 767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450,
 1979 42, 1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang
@@ -120,28 +151,24 @@ Art. 11 Abs. 2, 2002 863 Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang 
 2004 1985 Anhang Ziff. II 1 4719 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7.
 AS 2006 1205 Art. 131 Abs. 1]. Siehe heute das Bundesgerichtsgesetz vom 17. Juni 2005
 (SR 173.110).
+Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Jan. 2000
+(AS 2000 322; BBl 1999 7922).
+SR 951.31
+Aufgehoben durch Ziff. I des BG vom 18. März 2005 (AS 2005 3577; BBl 2004 4899).
+Fassung gemäss Anhang Ziff. II 4 des Kollektivanlagengesetzes vom 23. Juni 2006,
+in Kraft seit 1. Jan. 2007 (SR 951.31).
 
-Stempelabgaben - BG
+3
 
 641.10
 
-2 Zu den steuerfreien Urkunden gehören auch die Frachturkunden im Gepäck-, Tier-
+Steuern
 
-und Güterverkehr der Schweizerischen Bundesbahnen und der vom Bund konzessionierten Transportunternehmungen.12
-
-IV. Begriffsbestimmungen
-Art. 4
-1 Inländer ist, wer im Inland Wohnsitz, dauernden Aufenthalt, statutarischen oder
-
-gesetzlichen Sitz hat oder als Unternehmen im inländischen Handelsregister eingetragen ist.
-2 Investmentgesellschaften mit festem Kapital nach Artikel 110 KAG13 werden in
-
-diesem Gesetz den Kapitalgesellschaften gleichgestellt.14
 3 Obligationen sind schriftliche, auf feste Beträge lautende Schuldanerkennungen,
 
 die zum Zwecke der kollektiven Kapitalbeschaffung oder Anlagegewährung oder der
 Konsolidierung von Verbindlichkeiten in einer Mehrzahl von Exemplaren ausgegeben werden, namentlich Anleihensobligationen mit Einschluss der Partialen von
-Anleihen, für welche ein Grundpfandrecht gemäss Artikel 875 des Zivilgesetzbuches15 besteht, Rententitel, Pfandbriefe, Kassenobligationen, Kassen- und Depositenscheine sowie Schuldbuchforderungen.16
+Anleihen, für welche ein Grundpfandrecht gemäss Artikel 875 des Zivilgesetzbuches17 besteht, Rententitel, Pfandbriefe, Kassenobligationen, Kassen- und Depositenscheine sowie Schuldbuchforderungen.18
 4 Den Obligationen gleichgestellt sind:
 
 a.
@@ -155,27 +182,36 @@ Ausweise über Unterbeteiligungen an Darlehensforderungen;
 c.
 
 in einer Mehrzahl ausgegebene, der kollektiven Kapitalbeschaffung dienende
-Buchforderungen.17
+Buchforderungen.19
 
 5 Geldmarktpapiere sind Obligationen mit einer festen Laufzeit von nicht mehr als
 
-zwölf Monaten.18
+zwölf Monaten.20
 
-12
-13
-14
+Erster Abschnitt: Emissionsabgabe
+I. Gegenstand der Abgabe
+Art. 5
 
-15
-16
+Beteiligungsrechte21
+
+1 Gegenstand der Abgabe sind:
+
+a.
+
 17
 18
+19
+20
+21
+22
 
-Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Jan. 2000
-(AS 2000 322; BBl 1999 7922).
-SR 951.31
-Aufgehoben durch Ziff. I des BG vom 18. März 2005 (AS 2005 3577; BBl 2004 4899).
-Fassung gemäss Anhang Ziff. II 4 des Kollektivanlagengesetzes vom 23. Juni 2006, in
-Kraft seit 1. Jan. 2007 (SR 951.31).
+4
+
+die entgeltliche oder unentgeltliche Begründung und Erhöhung des Nennwertes von Beteiligungsrechten in Form von:
+– Aktien inländischer Aktiengesellschaften und Kommanditaktiengesellschaften;
+– Stammanteilen inländischer Gesellschaften mit beschränkter Haftung;22
+– Genossenschaftsanteilen inländischer Genossenschaften;
+
 SR 210
 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. April 1993
 (AS 1993 222 227; BBl 1991 IV 497 521).
@@ -183,36 +219,27 @@ Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. April 1993
 (AS 1993 222 227; BBl 1991 IV 497 521).
 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. April 1993
 (AS 1993 222 227; BBl 1991 IV 497 521).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. April 1993
+(AS 1993 222 227; BBl 1991 IV 497 521).
+Fassung gemäss Anhang Ziff. 6 des BG vom 16. Dez. 2005 (GmbH-Recht sowie
+Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft
+seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
-3
+Stempelabgaben - BG
+
+–
+–
+b.
 
 641.10
 
-Steuern
-
-Erster Abschnitt: Emissionsabgabe
-I. Gegenstand der Abgabe
-Art. 5
-
-Beteiligungsrechte19
-
-1 Gegenstand der Abgabe sind:
-
-a.
-
-die entgeltliche oder unentgeltliche Begründung und Erhöhung des Nennwertes von Beteiligungsrechten in Form von:
-– Aktien inländischer Aktiengesellschaften und Kommanditaktiengesellschaften;
-– Stammeinlagen inländischer Gesellschaften mit beschränkter Haftung;
-– Genossenschaftsanteilen inländischer Genossenschaften;
-– Genussscheinen inländischer Gesellschaften oder Genossenschaften.
+Genussscheinen inländischer Gesellschaften oder Genossenschaften.
 Als Genussscheine gelten Urkunden über Ansprüche auf einen Anteil
 am Reingewinn oder am Liquidationsergebnis;
-– Partizipationsscheinen inländischer Gesellschaften, Genossenschaften
-oder gewerblicher Unternehmen des öffentlichen Rechts;20
+Partizipationsscheinen inländischer Gesellschaften, Genossenschaften
+oder gewerblicher Unternehmen des öffentlichen Rechts;23
 
-b.
-
-...21
+...24
 
 2 Der Begründung von Beteiligungsrechten im Sinne von Absatz 1 Buchstabe a sind
 
@@ -223,46 +250,17 @@ die Zuschüsse, die die Gesellschafter oder Genossenschafter ohne entsprechende 
 ohne dass das im Handelsregister eingetragene Gesellschaftskapital oder der
 einbezahlte Betrag der Genossenschaftsanteile erhöht wird;
 
-b.22 Der Handwechsel der Mehrheit der Aktien, Stammeinlagen oder Genossenschaftsanteile an einer inländischen Gesellschaft oder Genossenschaft, die
+b.25 der Handwechsel der Mehrheit der Aktien, Stammanteilen oder Genossenschaftsanteile an einer inländischen Gesellschaft oder Genossenschaft, die
 wirtschaftlich liquidiert oder in liquide Form gebracht worden ist;
 c.
 
-...23
+...26
 
-Art. 5a24
+Art. 5a27
 
 Obligationen und Geldmarktpapiere
 
 1 Gegenstand der Abgabe auf Obligationen und Geldmarktpapieren ist die Ausgabe:
-
-19
-20
-
-21
-22
-
-23
-24
-
-4
-
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. April 1993
-(AS 1993 222 227; BBl 1991 IV 497 521).
-Fünfter Strich eingefügt durch Ziff. III Art. 7 Ziff. 1 des BG vom 4. Okt. 1991 über die
-Änderung des OR (Die Aktiengesellschaft), in Kraft seit 1. Juli 1992 (SR 220 am Ende,
-SchlB zum Tit. XXVI).
-Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1993 222; BBl 1991 IV 497 521).
-Fassung gemäss Ziff. III Art. 7 Ziff. 1 des BG vom 4. Okt. 1991 über die Änderung des
-OR (Die Aktiengesellschaft), in Kraft seit 1. Juli 1992 (SR 220 am Ende, SchlB zum
-Tit. XXVI).
-Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1993 222;
-BBl 1991 IV 497 521).
-Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. April 1993
-(AS 1993 222 227; BBl 1991 IV 497 521).
-
-Stempelabgaben - BG
-
-641.10
 
 a.
 
@@ -277,6 +275,33 @@ von Geldmarktpapieren (Art. 4 Abs. 5) durch einen Inländer.
 
 gestellt. Als Erneuerung gelten die Erhöhung des Nennwertes, die Verlängerung der
 vertraglichen Laufzeit sowie die Veränderung der Zinsbedingungen bei Titeln, welche ausschliesslich auf Kündigung hin rückzahlbar sind.
+
+23
+
+24
+25
+
+26
+27
+
+Fünfter Strich eingefügt durch Ziff. III Art. 7 Ziff. 1 des BG vom 4. Okt. 1991 über die
+Änderung des OR (Die Aktiengesellschaft), in Kraft seit 1. Juli 1992 (SR 220 am Ende,
+SchlB zum Tit. XXVI).
+Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1993 222; BBl 1991 IV 497 521).
+Fassung gemäss Anhang Ziff. 6 des BG vom 16. Dez. 2005 (GmbH-Recht sowie
+Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft
+seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
+Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1993 222;
+BBl 1991 IV 497 521).
+Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. April 1993
+(AS 1993 222 227; BBl 1991 IV 497 521).
+
+5
+
+641.10
+
+Steuern
+
 Art. 6
 
 Ausnahmen
@@ -287,7 +312,8 @@ a.
 
 die Beteiligungsrechte an Aktiengesellschaften, Kommanditaktiengesellschaften, Gesellschaften mit beschränkter Haftung oder Genossenschaften,
 die sich, ohne einen Erwerbszweck zu verfolgen, entweder der Fürsorge für
-Bedürftige und Kranke, der Förderung des Kultus, des Unterrichts sowie anderer gemeinnütziger Zwecke oder der Beschaffung von Wohnungen zu
+Bedürftige und Kranke, der Förderung des Kultus, des Unterrichts sowie
+anderer gemeinnütziger Zwecke oder der Beschaffung von Wohnungen zu
 mässigen Mietzinsen oder der Gewährung von Bürgschaften widmen, sofern
 nach den Statuten
 – die Dividende auf höchstens 6 Prozent des einbezahlten Gesellschaftsoder Genossenschaftskapitals beschränkt,
@@ -295,21 +321,40 @@ nach den Statuten
 – bei der Auflösung der Gesellschaft oder Genossenschaft der nach Rückzahlung des einbezahlten Gesellschafts- oder Genossenschaftskapitals
 verbleibende Teil des Vermögens einem der erwähnten Zwecke zuzuwenden ist;
 
-abis.25 Beteiligungsrechte, die in Durchführung von Beschlüssen über Fusionen
+abis.28 Beteiligungsrechte, die in Durchführung von Beschlüssen über Fusionen
 oder diesen wirtschaftlich gleichkommende Zusammenschlüsse, Umwandlungen und Spaltungen von Aktiengesellschaften, Kommanditaktiengesellschaften, Gesellschaften mit beschränkter Haftung oder Genossenschaften
 begründet oder erhöht werden;
 b.
 
-die Beteiligungsrechte an Genossenschaften, solange die Leistungen der Genossenschafter im Sinne von Artikel 5 gesamthaft 50 000 Franken nicht erreichen;
+die Beteiligungsrechte an Genossenschaften, solange die Leistungen der
+Genossenschafter im Sinne von Artikel 5 gesamthaft 50 000 Franken nicht
+erreichen;
 
-c.26 die Beteiligungsrechte an Transportunternehmungen, die im Zusammenhang
+c.29 die Beteiligungsrechte an Transportunternehmungen, die im Zusammenhang
 mit Massnahmen nach den Artikeln 56 und 57 des Eisenbahngesetzes vom
-20. Dezember 195727 oder nach Artikel 20 Absatz 1 des Bundesgesetzes
+20. Dezember 195730 oder nach Artikel 20 Absatz 1 des Bundesgesetzes
+vom 20. März 199831 über die Schweizerischen Bundesbahnen begründet
+oder erhöht werden;
 
-25
+28
 
-26
-27
+29
+30
+31
+32
+
+6
+
+d.
+
+die Beteiligungsrechte, die unter Verwendung früherer Aufgelder und
+Zuschüsse der Gesellschafter oder Genossenschafter begründet oder erhöht
+werden, sofern die Gesellschaft oder Genossenschaft nachweist, dass sie auf
+diesen Leistungen die Abgabe entrichtet hat;
+
+e.
+
+...32
 
 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 (AS 1993 222; BBl 1991 IV 497).
 Fassung gemäss Anhang Ziff. 6 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit
@@ -317,57 +362,48 @@ Fassung gemäss Anhang Ziff. 6 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft se
 Fassung gemäss Anhang Ziff. 6 des BG vom 20. März 1998 über die Schweizerischen
 Bundesbahnen, in Kraft seit 1. Jan. 1999 (SR 742.31).
 SR 742.101
+SR 742.31
+Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1993 222;
+BBl 1991 IV 497 521).
 
-5
+Stempelabgaben - BG
 
 641.10
 
-Steuern
-
-vom 20. März 199828 über die Schweizerischen Bundesbahnen begründet
-oder erhöht werden;
-d.
-
-die Beteiligungsrechte, die unter Verwendung früherer Aufgelder und Zuschüsse der Gesellschafter oder Genossenschafter begründet oder erhöht
-werden, sofern die Gesellschaft oder Genossenschaft nachweist, dass sie auf
-diesen Leistungen die Abgabe entrichtet hat;
-
-e.
-
-...29
-
-f.30 die Zuschüsse, welche die Gesellschafter oder Genossenschafter mit der Übertragung von Arbeitsbeschaffungsreserven nach Artikel 12 des Bundesgesetzes vom 20. Dezember 198531 über die Bildung steuerbegünstigter Arbeitsbeschaffungsreserven leisten;
-g.32 die Beteiligungsrechte, die unter Verwendung eines Partizipationskapitals
+f.33 die Zuschüsse, welche die Gesellschafter oder Genossenschafter mit der
+Übertragung von Arbeitsbeschaffungsreserven nach Artikel 12 des Bundesgesetzes vom 20. Dezember 198534 über die Bildung steuerbegünstigter
+Arbeitsbeschaffungsreserven leisten;
+g.35 die Beteiligungsrechte, die unter Verwendung eines Partizipationskapitals
 begründet oder erhöht werden, sofern die Gesellschaft oder Genossenschaft
 nachweist, dass sie auf diesem Partizipationskapital die Abgabe entrichtet
 hat;
-h.33 die bei der Gründung oder Kapitalerhöhung einer Aktiengesellschaft, einer
+h.36 die bei der Gründung oder Kapitalerhöhung einer Aktiengesellschaft, einer
 Kommanditaktiengesellschaft oder einer Gesellschaft mit beschränkter Haftung entgeltlich ausgegebenen Beteiligungsrechte, soweit die Leistungen der
 Gesellschafter gesamthaft eine Million Franken nicht übersteigen;
-i.34 die Begründung von Anteilen von kollektiven Kapitalanlagen gemäss
-KAG35.
+i.37 die Begründung von Anteilen von kollektiven Kapitalanlagen gemäss
+KAG38.
 2 Fallen die Voraussetzungen der Abgabebefreiung dahin, so ist auf den noch beste-
 
-henden Beteiligungsrechten die Abgabe zu entrichten.36
+henden Beteiligungsrechten die Abgabe zu entrichten.39
 
-28
-29
-30
+II. Entstehung der Abgabeforderung
+Art. 7
+1 Die Abgabeforderung entsteht:
 
-31
-32
+a.40 bei Aktien, Partizipationsscheinen und bei Stammanteilen von Gesellschaften mit beschränkter Haftung: im Zeitpunkt der Eintragung der Begründung oder der Erhöhung der Beteiligungsrechte im Handelsregister;
 
 33
 
 34
 35
+
 36
 
-6
+37
+38
+39
+40
 
-SR 742.31
-Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1993 222;
-BBl 1991 IV 497 521).
 Eingefügt durch Art. 24 des ABRG vom 20. Dez. 1985 (SR 823.33). Fassung gemäss
 Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. April 1993 (AS 1993 222 227;
 BBl 1991 IV 497 521).
@@ -378,27 +414,26 @@ Tit. XXVI).
 Eingefügt durch Ziff. I des BG vom 24. März 1995 (AS 1995 4259; BBl 1995 I 89).
 Fassung gemäss Ziff. I des BG vom 18. März 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 3577; BBl 2004 4899).
-Eingefügt durch Anhang Ziff. II 4 des Kollektivanlagengesetzes vom 23. Juni 2006, in
-Kraft seit 1. Jan. 2007 (SR 951.31).
+Eingefügt durch Anhang Ziff. II 4 des Kollektivanlagengesetzes vom 23. Juni 2006,
+in Kraft seit 1. Jan. 2007 (SR 951.31).
 SR 951.31
 Im Sinne einer Berichtigung nach Art. 33 Abs. 1 GVG [AS 1974 1051] hat die
 Redaktionskommission der BVers den Passus «oder Anteilen an Anlagefonds» gestrichen.
+Fassung gemäss Anhang Ziff. 6 des BG vom 16. Dez. 2005 (GmbH-Recht sowie
+Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft
+seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 
-Stempelabgaben - BG
+7
 
 641.10
 
-II. Entstehung der Abgabeforderung
-Art. 7
-1 Die Abgabeforderung entsteht:
+Steuern
 
-a.37 bei Aktien, Partizipationsscheinen und bei Stammeinlagen von Gesellschaften mit beschränkter Haftung: im Zeitpunkt der Eintragung der Begründung
-oder Erhöhung der Beteiligungsrechte im Handelsregister;
-abis.38 bei Beteiligungsrechten, die im Verfahren der bedingten Kapitalerhöhung
+abis.41 bei Beteiligungsrechten, die im Verfahren der bedingten Kapitalerhöhung
 begründet werden: im Zeitpunkt ihrer Ausgabe;
 b.
 
-...39
+...42
 
 c.
 
@@ -412,25 +447,15 @@ e.
 
 bei Zuschüssen und bei einem Handwechsel der Mehrheit von Beteiligungsrechten: im Zeitpunkt des Zuschusses oder des Handwechsels;
 
-f.40 bei Obligationen und Geldmarktpapieren: im Zeitpunkt ihrer Ausgabe.
-2 ...41
+f.43 bei Obligationen und Geldmarktpapieren: im Zeitpunkt ihrer Ausgabe.
+2 ...44
 
 III. Abgabesätze und Berechnungsgrundlage
 Art. 8
 
-Beteiligungsrechte42
+Beteiligungsrechte45
 
-1 Die Abgabe auf Beteiligungsrechten beträgt 1 Prozent und wird berechnet:43
-
-37
-
-38
-
-39
-40
-41
-42
-43
+1 Die Abgabe auf Beteiligungsrechten beträgt 1 Prozent und wird berechnet:46
 
 a.
 
@@ -441,9 +466,28 @@ b.
 
 auf Zuschüssen: vom Betrag des Zuschusses;
 
-Fassung gemäss Ziff. III Art. 7 Ziff. 1 des BG vom 4. Okt. 1991 über die Änderung des
-OR (Die Aktiengesellschaft), in Kraft seit 1. Juli 1992 (SR 220 am Ende, SchlB zum
-Tit. XXVI).
+c.
+
+beim Handwechsel der Mehrheit von Beteiligungsrechten: vom Reinvermögen, das sich im Zeitpunkt des Handwechsels in der Gesellschaft oder
+Genossenschaft befindet, mindestens aber vom Nennwert aller bestehenden
+Beteiligungsrechte.
+
+2 ...47
+3 Sachen und Rechte sind zum Verkehrswert im Zeitpunkt ihrer Einbringung zu
+bewerten.
+
+41
+
+42
+43
+44
+45
+46
+
+47
+
+8
+
 Eingefügt durch Ziff. III Art. 7 Ziff. 1 des BG vom 4. Okt. 1991 über die Änderung des
 OR (Die Aktiengesellschaft), in Kraft seit 1. Juli 1992 (SR 220 am Ende, SchlB zum
 Tit. XXVI).
@@ -451,28 +495,19 @@ Aufgehoben durch Ziff. I 3 des BG vom 10. Okt. 1997 über die Reform der
 Unternehmensbesteuerung 1997 (AS 1998 669; BBl 1997 II 1164).
 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. April 1993
 (AS 1993 222 227; BBl 1991 IV 497 521).
-Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1993 222;
-BBl 1991 IV 497 521).
+Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1993 222; BBl 1991 IV 497 521).
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. April 1993
 (AS 1993 222 227; BBl 1991 IV 497 521).
 Fassung gemäss Ziff. I 3 des BG vom 10. Okt. 1997 über die Reform der
 Unternehmensbesteuerung 1997, in Kraft seit 1. April 1998 (AS 1998 669 677;
 BBl 1997 II 1164).
+Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1993 222; BBl 1991 IV 497 521).
 
-7
-
-641.10
-c.
-
-Steuern
-
-beim Handwechsel der Mehrheit von Beteiligungsrechten: vom Reinvermögen, das sich im Zeitpunkt des Handwechsels in der Gesellschaft oder Genossenschaft befindet, mindestens aber vom Nennwert aller bestehenden Beteiligungsrechte.
-
-2 ...44
-3 Sachen und Rechte sind zum Verkehrswert im Zeitpunkt ihrer Einbringung zu
-bewerten.
+Stempelabgaben - BG
 
 Art. 9
+
+641.10
 
 Besondere Fälle
 
@@ -480,59 +515,43 @@ Besondere Fälle
 
 a.
 
-...45
+...48
 
 b.
 
-...46
+...49
 
 c.
 
-...47
+...50
 
-d.48 auf unentgeltlich ausgegebenen Genussscheinen: 3 Franken je Genussschein;
-e.49 auf Beteiligungsrechten, die in Durchführung von Beschlüssen über die Fusion, Spaltung oder Umwandlung von Einzelfirmen, Handelsgesellschaften
-ohne juristische Persönlichkeit, Vereinen, Stiftungen oder Unternehmen des
-öffentlichen Rechts begründet oder erhöht werden, sofern der bisherige Rechtsträger während mindestens fünf Jahren bestand: 1 Prozent des Nennwerts, vorbehältlich der Ausnahmen in Artikel 6 Absatz 1 Buchstabe h. Über den Mehrwert wird nachträglich abgerechnet, soweit während den der Umstrukturierung
-nachfolgenden fünf Jahren die Beteiligungsrechte veräussert werden.
+d.51 auf unentgeltlich ausgegebenen Genussscheinen: 3 Franken je Genussschein;
+e.52 auf Beteiligungsrechten, die in Durchführung von Beschlüssen über die
+Fusion, Spaltung oder Umwandlung von Einzelunternehmen, Handelsgesellschaften ohne juristische Persönlichkeit, Vereinen, Stiftungen oder
+Unternehmen des öffentlichen Rechts begründet oder erhöht werden, sofern
+der bisherige Rechtsträger während mindestens fünf Jahren bestand:
+1 Prozent des Nennwerts, vorbehältlich der Ausnahmen in Artikel 6 Absatz 1
+Buchstabe h. Über den Mehrwert wird nachträglich abgerechnet, soweit während den der Umstrukturierung nachfolgenden fünf Jahren die Beteiligungsrechte veräussert werden.
 2 Von
 
 den Einzahlungen, die während eines Geschäftsjahres auf das Genossenschaftskapital gemacht werden, wird die Abgabe nur soweit erhoben, als diese Einzahlungen die Rückzahlungen auf dem Genossenschaftskapital während des gleichen
 Geschäftsjahres übersteigen.
-
-44
-45
-46
-47
-48
-
-49
-
-8
-
-Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1993 222;
-BBl 1991 IV 497 521).
-Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1993 222;
-BBl 1991 IV 497 521).
-Aufgehoben durch Ziff. I 3 des BG vom 10. Okt. 1997 über die Reform der
-Unternehmensbesteuerung 1997 (AS 1998 669; BBl 1997 II 1164).
-Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1993 222; BBl 1991 IV 497 521).
-Fassung gemäss Ziff. III Art. 7 Ziff. 1 des BG vom 4. Okt. 1991 über die Änderung
-des OR (Die Aktiengesellschaft), in Kraft seit 1. Juli 1992 (SR 220 am Ende, SchlB zum
-Tit. XXVI).
-Eingefügt durch Anhang Ziff. 6 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit
-1. Juli 2004 (SR 221.301).
-
-Stempelabgaben - BG
-
-Art. 9a50
-
-641.10
+Art. 9a53
 
 Obligationen und Geldmarktpapiere
 
 Die Abgabe auf Obligationen und Geldmarktpapieren (Art. 4 Abs. 3–5) wird vom
 Nominalwert berechnet und beträgt:
+
+48
+49
+50
+51
+
+52
+
+53
+
 a.
 
 bei Anleihensobligationen, Rententiteln, Pfandbriefen und Schuldbuchforderungen: 1,2 Promille für jedes volle oder angefangene Jahr der maximalen
@@ -548,33 +567,17 @@ c.
 bei Geldmarktpapieren: 0,6 Promille, berechnet für jeden Tag der Laufzeit je
 zu 1/360 dieses Abgabesatzes.
 
-IV. Abgabepflicht
-Art. 10
-1 Für Beteiligungsrechte ist die Gesellschaft oder Genossenschaft abgabepflichtig.51
-Für die beim Handwechsel der Mehrheit von Beteiligungsrechten (Art. 5 Abs. 2
-Bst. b) geschuldete Abgabe haftet der Veräusserer der Beteiligungsrechte solidarisch.
-2 ...52
-3 Für Obligationen und Geldmarktpapiere ist der inländische Schuldner, der die Titel
-
-ausgibt, abgabepflichtig. Die bei der Emission mitwirkenden Banken haften solidarisch für die Entrichtung der Abgabe.53
-4 Für Ausweise über Unterbeteiligungen an Darlehensforderungen gegen inländische
-
-Schuldner ist der Inländer, der solche Ausweise ausgibt, abgabepflichtig.54
-
-50
-51
-52
-53
-54
-
-Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. April 1993
-(AS 1993 222 227; BBl 1991 IV 497 521).
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. April 1993
-(AS 1993 222 227; BBl 1991 IV 497 521).
-Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1993 222;
-BBl 1991 IV 497 521).
-Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. April 1993
-(AS 1993 222 227; BBl 1991 IV 497 521).
+Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1993 222; BBl 1991 IV 497 521).
+Aufgehoben durch Ziff. I 3 des BG vom 10. Okt. 1997 über die Reform der
+Unternehmensbesteuerung 1997 (AS 1998 669; BBl 1997 II 1164).
+Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1993 222; BBl 1991 IV 497 521).
+Fassung gemäss Ziff. III Art. 7 Ziff. 1 des BG vom 4. Okt. 1991 über die Änderung
+des OR (Die Aktiengesellschaft), in Kraft seit 1. Juli 1992 (SR 220 am Ende, SchlB zum
+Tit. XXVI).
+Eingefügt durch Anhang Ziff. 6 des Fusionsgesetzes vom 3. Okt. 2003 (SR 221.301).
+Fassung gemäss Anhang Ziff. 6 des BG vom 16. Dez. 2005 (GmbH-Recht sowie
+Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft
+seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. April 1993
 (AS 1993 222 227; BBl 1991 IV 497 521).
 
@@ -584,20 +587,63 @@ Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. April 1993
 
 Steuern
 
+IV. Abgabepflicht
+Art. 10
+1 Für Beteiligungsrechte ist die Gesellschaft oder Genossenschaft abgabepflichtig.54
+Für die beim Handwechsel der Mehrheit von Beteiligungsrechten (Art. 5 Abs. 2
+Bst. b) geschuldete Abgabe haftet der Veräusserer der Beteiligungsrechte solidarisch.
+2 ...55
+3 Für Obligationen und Geldmarktpapiere ist der inländische Schuldner, der die Titel
+
+ausgibt, abgabepflichtig. Die bei der Emission mitwirkenden Banken haften solidarisch für die Entrichtung der Abgabe.56
+4 Für Ausweise über Unterbeteiligungen an Darlehensforderungen gegen inländische
+
+Schuldner ist der Inländer, der solche Ausweise ausgibt, abgabepflichtig.57
+
 V. Fälligkeit der Abgabeforderung
 Art. 11
 Die Abgabe wird fällig:
+
+54
+55
+56
+57
+58
+59
+
+10
+
 a.
 
 auf Genossenschaftsanteilen: 30 Tage nach der amtlichen Veranlagung;
 
-b.55 auf Beteiligungsrechten, Kassenobligationen und Geldmarktpapieren, die
-laufend ausgegeben werden56: 30 Tage nach Ablauf des Vierteljahres, in dem
+b.58
+
+auf Beteiligungsrechten, Kassenobligationen und Geldmarktpapieren, die
+laufend ausgegeben werden59: 30 Tage nach Ablauf des Vierteljahres, in dem
 die Abgabeforderung entstanden ist (Art. 7);
+
 c.
 
 in allen andern Fällen: 30 Tage nach Entstehung der Abgabeforderung
 (Art. 7).
+
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. April 1993
+(AS 1993 222 227; BBl 1991 IV 497 521).
+Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1993 222;
+BBl 1991 IV 497 521).
+Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. April 1993
+(AS 1993 222 227; BBl 1991 IV 497 521).
+Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. April 1993
+(AS 1993 222 227; BBl 1991 IV 497 521).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. April 1993
+(AS 1993 222 227; BBl 1991 IV 497 521).
+Von der Redaktionskommission der BVers an die Revision des Aktienrechts
+vom 4. Okt. 1991 angepasst (OR – SR 220) und [Art. 33 GVG – AS 1974 1051].
+
+Stempelabgaben - BG
+
+641.10
 
 VI. Stundung und Erlass der Abgabeforderung
 Art. 12
@@ -614,37 +660,24 @@ Regel
 1 Gegenstand der Abgabe ist die entgeltliche Übertragung von Eigentum an den in
 
 Absatz 2 bezeichneten Urkunden, sofern eine der Vertragsparteien oder einer der
-Vermittler Effektenhändler nach Absatz 3 ist.57
+Vermittler Effektenhändler nach Absatz 3 ist.60
 2 Steuerbare Urkunden sind:
+
+60
+61
+
+62
+63
+64
 
 a.
 
-55
-56
-57
-58
-
-10
-
-die von einem Inländer ausgegebenen
+die von einem Inländer ausgegebenen:
 1. Obligationen (Art. 4 Abs. 3 und 4),
-2. Aktien, Anteilscheine von Gesellschaften mit beschränkter Haftung und
-Genossenschaften, Partizipationsscheine58, Genussscheine,
+2.61 Aktien, Stammanteile von Gesellschaften mit beschränkter Haftung,
+Anteilscheine von Genossenschaften, Partizipationsscheine, Genussscheine,
+3.62 Anteile an kollektiven Kapitalanlagen gemäss KAG63;
 
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. April 1993
-(AS 1993 222 227; BBl 1991 IV 497 521).
-Von der Redaktionskommission der BVers an die Revision des Aktienrechts
-vom 4. Okt. 1991 angepasst (OR – SR 220) und [Art. 33 GVG – AS 1974 1051].
-Fassung gemäss Ziff. I des BG vom 18. März 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 3577; BBl 2004 4899).
-Von der Redaktionskommission der BVers an die Revision des Aktienrechts vom
-4. Okt. 1991 angepasst (OR – SR 220) und [Art. 33 GVG – AS 1974 1051].
-
-Stempelabgaben - BG
-
-641.10
-
-3.59 Anteile an kollektiven Kapitalanlagen gemäss KAG60;
 b.
 
 die von einem Ausländer ausgegebenen Urkunden, die in ihrer wirtschaftlichen Funktion den Titeln nach Buchstabe a gleichstehen. Der Bundesrat hat
@@ -654,13 +687,30 @@ die Entwicklung der Währungslage oder des Kapitalmarktes es erfordert;
 c.
 
 Ausweise über Unterbeteiligungen an Urkunden der in Buchstaben a und b
-bezeichneten Arten.61
+bezeichneten Arten.64
+
+Fassung gemäss Ziff. I des BG vom 18. März 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 3577; BBl 2004 4899).
+Fassung gemäss Anhang Ziff. 6 des BG vom 16. Dez. 2005 (GmbH-Recht sowie
+Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft
+seit 1. Jan. 2008 (AS 2007 4791 4839; BBl 2002 3148, 2004 3969).
+Fassung gemäss Anhang Ziff. II 4 des Kollektivanlagengesetzes vom 23. Juni 2006,
+in Kraft seit 1. Jan. 2007 (SR 951.31).
+SR 951.31
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. April 1993
+(AS 1993 222 227; BBl 1991 IV 497 521).
+
+11
+
+641.10
+
+Steuern
 
 3 Effektenhändler sind:
 
 a.
 
-die Banken und die bankähnlichen Finanzgesellschaften im Sinne des Bankengesetzes vom 8. November 193462 sowie die Schweizerische Nationalbank;
+die Banken und die bankähnlichen Finanzgesellschaften im Sinne des Bankengesetzes vom 8. November 193465 sowie die Schweizerische Nationalbank;
 
 b.
 
@@ -673,30 +723,32 @@ steuerbaren Urkunden zu vermitteln (Vermittler);
 
 c.
 
-...63
+...66
 
-d.64
-
-die nicht unter die Buchstaben a und b fallenden inländischen Aktiengesellschaften, Kommanditaktiengesellschaften, Gesellschaften mit beschränkter
+d.67 die nicht unter die Buchstaben a und b fallenden inländischen Aktiengesellschaften, Kommanditaktiengesellschaften, Gesellschaften mit beschränkter
 Haftung und Genossenschaften sowie inländischen Einrichtungen der beruflichen Vorsorge und der gebundenen Vorsorge, deren Aktiven nach Massgabe der letzten Bilanz zu mehr als 10 Millionen Franken aus steuerbaren
 Urkunden nach Absatz 2 bestehen;
-
-e.65 ausländische Mitglieder einer schweizerischen Börse für die an dieser Börse
+e.68 ausländische Mitglieder einer schweizerischen Börse für die an dieser Börse
 gehandelten inländischen Titel;
-59
-60
-61
-62
-63
+f.69 der Bund, die Kantone und die politischen Gemeinden samt ihren Anstalten,
+sofern sie in ihrer Rechnung für mehr als 10 Millionen Franken steuerbare
+Urkunden nach Absatz 2 ausweisen, sowie die inländischen Einrichtungen
+der Sozialversicherung.70
+4 Als inländische Einrichtungen der beruflichen Vorsorge und der gebundenen Vor-
 
-64
+sorge nach Absatz 3 Buchstabe d gelten:
 65
+66
 
-Fassung gemäss Anhang Ziff. II 4 des Kollektivanlagengesetzes vom 23. Juni 2006, in
-Kraft seit 1. Jan. 2007 (SR 951.31).
-SR 951.31
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. April 1993
-(AS 1993 222 227; BBl 1991 IV 497 521).
+67
+68
+
+69
+
+70
+
+12
+
 SR 952.0
 Aufgehoben durch Ziff. I des BG vom 15. Dez. 2000 über neue dringliche Massnahmen
 im Bereich der Umsatzabgabe, in Kraft bis zum 31. Dez. 2002 (AS 2000 2991;
@@ -710,61 +762,6 @@ Bereich der Umsatzabgabe, in Kraft bis zum 31. Dez. 2002 (AS 1999 1287;
 BBl 1999 1025) und verlängert durch Ziff. I des BG vom 21. Juni 2002 bis zum
 31. Dez. 2005 (AS 2002 3645; BBl 2002 3597). Fassung gemäss Ziff. I des BG vom
 18. März 2005, in Kraft seit 1. Jan. 2006 (AS 2005 3577; BBl 2004 4899).
-
-11
-
-641.10
-
-Steuern
-
-f.66 der Bund, die Kantone und die politischen Gemeinden samt ihren Anstalten,
-sofern sie in ihrer Rechnung für mehr als 10 Millionen Franken steuerbare
-Urkunden nach Absatz 2 ausweisen, sowie die inländischen Einrichtungen
-der Sozialversicherung.67
-4 Als inländische Einrichtungen der beruflichen Vorsorge und der gebundenen Vor-
-
-sorge nach Absatz 3 Buchstabe d gelten:
-a.
-
-die Einrichtungen nach Artikel 48 des Bundesgesetzes vom 25. Juni 198268
-über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)
-und nach Artikel 331 des Obligationenrechts69, der Sicherheitsfonds sowie
-die Auffangeinrichtung nach den Artikeln 56 und 60 BVG;
-
-b.
-
-Freizügigkeitsstiftungen nach den Artikeln 10 Absatz 3 und 19 der Verordnung vom 3. Oktober 199470 über die Freizügigkeit in der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge;
-
-c.
-
-die Träger der in Artikel 1 Absatz 1 Buchstabe b der Verordnung vom
-13. November 198571 über die steuerliche Abzugsberechtigung für Beiträge
-an anerkannte Vorsorgeformen erwähnten gebundenen Vorsorgeversicherungen und Vorsorgevereinbarungen;
-
-d.
-
-Anlagestiftungen, die sich der Anlage und der Verwaltung von Vermögen
-von Vorsorgeeinrichtungen nach den Buchstaben a–c widmen und unter der
-Stiftungsaufsicht des Bundes oder der Kantone stehen.72
-
-5 Als inländische Einrichtungen der Sozialversicherung nach Absatz 3 Buchstabe f
-
-gelten: der Ausgleichsfonds der Alters- und Hinterlassenenversicherung sowie der
-Ausgleichsfonds der Arbeitslosenversicherung.73
-
-66
-
-67
-68
-69
-70
-71
-72
-
-73
-
-12
-
 Eingefügt durch Ziff. I des BG vom 15. Dez. 2000 über neue dringliche Massnahmen im
 Bereich der Umsatzabgabe, in Kraft bis zum 31. Dez. 2002 (AS 2000 2991;
 BBl 2000 5835) und verlängert durch Ziff. I des BG vom 21. Juni 2002 bis zum
@@ -772,6 +769,61 @@ BBl 2000 5835) und verlängert durch Ziff. I des BG vom 21. Juni 2002 bis zum
 18. März 2005, in Kraft seit 1. Jan. 2006 (AS 2005 3577; BBl 2004 4899).
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. April 1993
 (AS 1993 222 227; BBl 1991 IV 497 521).
+
+Stempelabgaben - BG
+
+641.10
+
+a.
+
+die Einrichtungen nach Artikel 48 des Bundesgesetzes vom 25. Juni 198271
+über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)
+und nach Artikel 331 des Obligationenrechts72, der Sicherheitsfonds sowie
+die Auffangeinrichtung nach den Artikeln 56 und 60 BVG;
+
+b.
+
+Freizügigkeitsstiftungen nach den Artikeln 10 Absatz 3 und 19 der Verordnung vom 3. Oktober 199473 über die Freizügigkeit in der beruflichen
+Alters-, Hinterlassenen- und Invalidenvorsorge;
+
+c.
+
+die Träger der in Artikel 1 Absatz 1 Buchstabe b der Verordnung vom
+13. November 198574 über die steuerliche Abzugsberechtigung für Beiträge
+an anerkannte Vorsorgeformen erwähnten gebundenen Vorsorgeversicherungen und Vorsorgevereinbarungen;
+
+d.
+
+Anlagestiftungen, die sich der Anlage und der Verwaltung von Vermögen
+von Vorsorgeeinrichtungen nach den Buchstaben a–c widmen und unter der
+Stiftungsaufsicht des Bundes oder der Kantone stehen.75
+
+5 Als inländische Einrichtungen der Sozialversicherung nach Absatz 3 Buchstabe f
+
+gelten: der Ausgleichsfonds der Alters- und Hinterlassenenversicherung sowie der
+Ausgleichsfonds der Arbeitslosenversicherung.76
+Art. 14
+
+Ausnahmen
+
+1 Von der Abgabe sind ausgenommen:
+
+a.77 die Ausgabe inländischer Aktien, Stammanteile von Gesellschaften mit
+beschränkter Haftung und von Genossenschaften, Partizipationsscheine,
+Genussscheine, Anteile an kollektiven Kapitalanlagen gemäss KAG78, Obligationen und Geldmarktpapiere, einschliesslich der Festübernahme durch
+eine Bank oder Beteiligungsgesellschaft und der Zuteilung bei einer nachfolgenden Emission;
+
+71
+72
+73
+74
+75
+
+76
+
+77
+78
+
 SR 831.40
 SR 220
 SR 831.425
@@ -786,23 +838,20 @@ Bereich der Umsatzabgabe, in Kraft bis zum 31. Dez. 2002 (AS 2000 2991;
 BBl 2000 5835) und verlängert durch Ziff. I des BG vom 21. Juni 2002 bis zum
 31. Dez. 2005 (AS 2002 3646; BBl 2002 3597). Fassung gemäss Ziff. I des BG vom
 18. März 2005, in Kraft seit 1. Jan. 2006 (AS 2005 3577; BBl 2004 4899).
+Fassung gemäss Anhang Ziff. II 4 des Kollektivanlagengesetzes vom 23. Juni 2006,
+in Kraft seit 1. Jan. 2007 (SR 951.31).
+SR 951.31
 
-Stempelabgaben - BG
-
-Art. 14
+13
 
 641.10
 
-Ausnahmen
+Steuern
 
-1 Von der Abgabe sind ausgenommen:
-
-a.74 die Ausgabe inländischer Aktien, Anteilscheine75 von Gesellschaften mit beschränkter Haftung und von Genossenschaften, Partizipationsscheine, Genussscheine, Anteile an kollektiven Kapitalanlagen gemäss KAG76, Obligationen und Geldmarktpapiere, einschliesslich der Festübernahme durch eine
-Bank oder Beteiligungsgesellschaft und der Zuteilung bei einer nachfolgenden Emission;
-b.77 die Sacheinlage von Urkunden zur Liberierung in- oder ausländischer Aktien, Stammeinlagen von Gesellschaften mit beschränkter Haftung, Genossenschaftsanteile, Partizipationsscheine und Anteile von kollektiven Kapitalanlagen gemäss KAG;
+b.79 die Sacheinlage von Urkunden zur Liberierung in- oder ausländischer Aktien, Stammanteile von Gesellschaften mit beschränkter Haftung, Genossenschaftsanteile, Partizipationsscheine und Anteile von kollektiven Kapitalanlagen gemäss KAG;
 c.
 
-...78
+...80
 
 d.
 
@@ -812,31 +861,38 @@ e.
 
 die Rückgabe von Urkunden zur Tilgung;
 
-f.79 die Ausgabe von Obligationen ausländischer Schuldner, die auf eine fremde
+f.81 die Ausgabe von Obligationen ausländischer Schuldner, die auf eine fremde
 Währung lauten (Euroobligationen), sowie von Beteiligungsrechten an ausländischen Gesellschaften. Als Euroobligationen gelten ausschliesslich Titel,
 bei denen sowohl die Vergütung des Zinses als auch die Rückzahlung des
 Kapitals in einer fremden Währung erfolgen;
-g.80 der Handel mit in- und ausländischen Geldmarktpapieren;
-h.81 die Vermittlung oder der Kauf und Verkauf von ausländischen Obligationen,
+g.82 der Handel mit in- und ausländischen Geldmarktpapieren;
+h.83 die Vermittlung oder der Kauf und Verkauf von ausländischen Obligationen,
 soweit der Käufer oder der Verkäufer eine ausländische Vertragspartei ist;
+i.84 die mit einer Umstrukturierung, insbesondere einer Fusion, Spaltung oder
+Umwandlung verbundene Übertragung steuerbarer Urkunden von der übernommenen, spaltenden oder umwandelnden Unternehmung auf die aufnehmende oder umgewandelte Unternehmung;
+j.85 der Erwerb oder die Veräusserung von steuerbaren Urkunden im Rahmen
+von Umstrukturierungen nach den Artikeln 61 Absatz 3 und 64 Absatz 1bis
+des Bundesgesetzes vom 14. Dezember 199086 über die direkte Bundessteuer
+sowie bei der Übertragung von Beteiligungen von mindestens 20 Prozent am
+Grund- oder Stammkapital anderer Gesellschaften auf eine in- oder ausländische Konzerngesellschaft.
+2 ...87
 
-74
-75
-76
-77
-78
 79
 80
 81
+82
+83
 
-Fassung gemäss Anhang Ziff. II 4 des Kollektivanlagengesetzes vom 23. Juni 2006, in
-Kraft seit 1. Jan. 2007 (SR 951.31).
-Mit Inkrafttreten der Änderung vom 16. Dez. 2005 des Obligationenrechts (SR 220 GMbH-Recht), BBl 2005 7289: «Stammanteile».
-SR 951.31
-Fassung gemäss Anhang Ziff. II 4 des Kollektivanlagengesetzes vom 23. Juni 2006, in
-Kraft seit 1. Jan. 2007 (SR 951.31).
-Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1993 222;
-BBl 1991 IV 497 521).
+84
+85
+86
+87
+
+14
+
+Fassung gemäss Anhang Ziff. II 4 des Kollektivanlagengesetzes vom 23. Juni 2006,
+in Kraft seit 1. Jan. 2007 (SR 951.31).
+Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1993 222; BBl 1991 IV 497 521).
 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. April 1993
 (AS 1993 222 227; BBl 1991 IV 497 521).
 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. April 1993
@@ -847,27 +903,23 @@ Bereich der Umsatzabgabe, in Kraft bis zum 31. Dez. 2002 (AS 1999 1287;
 BBl 1999 1025) und verlängert durch Ziff. I des BG vom 21. Juni 2002 bis zum
 31. Dez. 2005 (AS 2002 3645; BBl 2002 3597). Fassung gemäss Ziff. I des BG vom
 18. März 2005, in Kraft seit 1. Jan. 2006 (AS 2005 3577; BBl 2004 4899).
+Eingefügt durch Anhang Ziff. 6 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit
+1. Juli 2004 (SR 221.301).
+Eingefügt durch Anhang Ziff. 6 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit
+1. Juli 2004 (SR 221.301).
+SR 642.11
+Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1993 222; BBl 1991 IV 497 521).
 
-13
+Stempelabgaben - BG
 
 641.10
 
-Steuern
-
-i.82 die mit einer Umstrukturierung, insbesondere einer Fusion, Spaltung oder
-Umwandlung verbundene Übertragung steuerbarer Urkunden von der übernommenen, spaltenden oder umwandelnden Unternehmung auf die aufnehmende oder umgewandelte Unternehmung;
-j.83 der Erwerb oder die Veräusserung von steuerbaren Urkunden im Rahmen
-von Umstrukturierungen nach den Artikeln 61 Absatz 3 und 64 Absatz 1bis
-des Bundesgesetzes vom 14. Dezember 199084 über die direkte Bundessteuer
-sowie bei der Übertragung von Beteiligungen von mindestens 20 Prozent am
-Grund- oder Stammkapital anderer Gesellschaften auf eine in- oder ausländische Konzerngesellschaft.
-2 ...85
 3 Der gewerbsmässige Effektenhändler gemäss Artikel 13 Absatz 3 Buchstabe a und
 
 b Ziffer 1 ist von dem auf ihn selbst entfallenden Teil der Abgaben befreit, soweit er
 Titel aus seinem Handelsbestand veräussert oder zur Äufnung dieses Bestandes
 erwirbt. Als Handelsbestand gelten die aus steuerbaren Urkunden zusammengesetzten Titelbestände, die sich aus der Handelstätigkeit der gewerbsmässigen Händler
-ergeben, nicht aber Beteiligungen und Bestände mit Anlagecharakter.86
+ergeben, nicht aber Beteiligungen und Bestände mit Anlagecharakter.88
 
 II. Entstehung der Abgabeforderung
 Art. 15
@@ -876,42 +928,20 @@ Art. 15
 
 forderung mit der Erfüllung des Geschäftes.
 
-82
-83
-84
-85
-86
-
-14
-
-Eingefügt durch Anhang Ziff. 6 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit
-1. Juli 2004 (SR 221.301).
-Eingefügt durch Anhang Ziff. 6 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit
-1. Juli 2004 (SR 221.301).
-SR 642.11
-Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1993 222;
-BBl 1991 IV 497 521).
-Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. April 1993
-(AS 1993 222 227; BBl 1991 IV 497 521).
-
-Stempelabgaben - BG
-
-641.10
-
 III. Abgabesatz und Berechnungsgrundlage
 Art. 16
 
-Regel87
+Regel89
 
 1 Die Abgabe wird auf dem Entgelt berechnet und beträgt:
 
 a.
 
-1,5 Promille88 für von einem Inländer ausgegebene Urkunden;
+1,5 Promille90 für von einem Inländer ausgegebene Urkunden;
 
 b.
 
-3 Promille89 für von einem Ausländer ausgegebene Urkunden.
+3 Promille91 für von einem Ausländer ausgegebene Urkunden.
 
 2 Besteht das Entgelt nicht in einer Geldsumme, so ist der Verkehrswert der verein-
 
@@ -927,12 +957,33 @@ Regel
 
 a.
 
+88
+89
+90
+91
+
 wenn er vermittelt: für jede Vertragspartei, die sich weder als registrierter
 Effektenhändler noch als von der Abgabe befreiter Anleger ausweist;
 
+Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. April 1993
+(AS 1993 222 227; BBl 1991 IV 497 521).
+Sachüberschrift eingefügt durch Ziff. I des BG vom 7. Okt. 1977, in Kraft seit
+1. April 1978 (AS 1978 201; BBl 1977 II 1453).
+Abgabesatz gemäss Ziff. I des BG vom 7. Okt. 1977, in Kraft seit 1. April 1978
+(AS 1978 201; BBl 1977 II 1453).
+Abgabesatz gemäss Ziff. I des BG vom 7. Okt. 1977, in Kraft seit 1. April 1978
+(AS 1978 201; BBl 1977 II 1453).
+
+15
+
+641.10
 b.
 
-wenn er Vertragspartei ist: für sich selbst und die Gegenpartei, die sich weder als registrierter Effektenhändler noch als von der Abgabe befreiter Anleger ausweist.90
+Steuern
+
+wenn er Vertragspartei ist: für sich selbst und die Gegenpartei, die sich
+weder als registrierter Effektenhändler noch als von der Abgabe befreiter
+Anleger ausweist.92
 
 3 Der Effektenhändler gilt als Vermittler, wenn er
 
@@ -948,37 +999,11 @@ c.
 
 die Urkunden am Tage ihres Erwerbs weiterveräussert.
 
-4 Die von Effektenhändlern nach Artikel 13 Absatz 3 Buchstabe e geschuldete Ab-
+4 Die
 
-gabe wird durch die betreffende schweizerische Börse entrichtet.91
-
-87
-88
-89
-90
-91
-
-Sachüberschrift eingefügt durch Ziff. I des BG vom 7. Okt. 1977, in Kraft seit
-1. April 1978 (AS 1978 201; BBl 1977 II 1453).
-Abgabesatz gemäss Ziff. I des BG vom 7. Okt. 1977, in Kraft seit 1. April 1978
-(AS 1978 201; BBl 1977 II 1453).
-Abgabesatz gemäss Ziff. I des BG vom 7. Okt. 1977, in Kraft seit 1. April 1978
-(AS 1978 201; BBl 1977 II 1453).
-Fassung gemäss Ziff. I des BG vom 18. März 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 3577; BBl 2004 4899).
-Eingefügt durch Ziff. I des BB vom 19. März 1999 über dringliche Massnahmen im
-Bereich der Umsatzabgabe, in Kraft bis zum 31. Dez. 2002 (AS 1999 1287;
-BBl 1999 1025) und verlängert durch Ziff. I des BG vom 21. Juni 2002 bis zum
-31. Dez. 2005 (AS 2002 3645; BBl 2002 3597). Fassung gemäss Ziff. I des BG vom
-18. März 2005, in Kraft seit 1. Jan. 2006 (AS 2005 3577; BBl 2004 4899).
-
-15
-
-641.10
-
-Steuern
-
-Art. 17a92
+von Effektenhändlern nach Artikel 13 Absatz 3 Buchstabe e geschuldete
+Abgabe wird durch die betreffende schweizerische Börse entrichtet.93
+Art. 17a94
 
 Von der Abgabe befreite Anleger
 
@@ -988,8 +1013,11 @@ a.
 
 ausländische Staaten und Zentralbanken;
 
-b.93 inländische kollektive Kapitalanlagen nach Artikel 7 KAG94;
-c.95 ausländische kollektive Kapitalanlagen nach Artikel 119 KAG;
+b.95
+
+inländische kollektive Kapitalanlagen nach Artikel 7 KAG96;
+
+c.97 ausländische kollektive Kapitalanlagen nach Artikel 119 KAG;
 d.
 
 ausländische Einrichtungen der Sozialversicherung;
@@ -1014,6 +1042,39 @@ ausländische Einrichtungen der Sozialversicherung gelten Einrichtungen,
 welche die gleichen Aufgaben wie inländische Einrichtungen nach Artikel 13 Absatz
 5 erfüllen und einer der Bundesaufsicht vergleichbaren Aufsicht unterstellt sind.
 
+92
+93
+
+94
+
+95
+96
+97
+
+16
+
+Fassung gemäss Ziff. I des BG vom 18. März 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 3577; BBl 2004 4899).
+Eingefügt durch Ziff. I des BB vom 19. März 1999 über dringliche Massnahmen im
+Bereich der Umsatzabgabe, in Kraft bis zum 31. Dez. 2002 (AS 1999 1287;
+BBl 1999 1025) und verlängert durch Ziff. I des BG vom 21. Juni 2002 bis zum
+31. Dez. 2005 (AS 2002 3645; BBl 2002 3597). Fassung gemäss Ziff. I des BG vom
+18. März 2005, in Kraft seit 1. Jan. 2006 (AS 2005 3577; BBl 2004 4899).
+Eingefügt durch Ziff. I des BG vom 15. Dez. 2000 über neue dringliche Massnahmen im
+Bereich der Umsatzabgabe, in Kraft bis zum 31. Dez. 2002 (AS 2000 2991;
+BBl 2000 5835) und verlängert durch Ziff. I des BG vom 21. Juni 2002 bis zum
+31. Dez. 2005 (AS 2002 3646; BBl 2002 3597). Fassung gemäss Ziff. I des BG vom
+18. März 2005, in Kraft seit 1. Jan. 2006 (AS 2005 3577; BBl 2004 4899).
+Fassung gemäss Anhang Ziff. II 4 des Kollektivanlagengesetzes vom 23. Juni 2006,
+in Kraft seit 1. Jan. 2007 (SR 951.31).
+SR 951.31
+Fassung gemäss Anhang Ziff. II 4 des Kollektivanlagengesetzes vom 23. Juni 2006,
+in Kraft seit 1. Jan. 2007 (SR 951.31).
+
+Stempelabgaben - BG
+
+641.10
+
 3 Als ausländische Einrichtungen der beruflichen Vorsorge gelten Einrichtungen:
 
 a.
@@ -1022,7 +1083,8 @@ die der Alters-, Hinterlassenen- und Invalidenvorsorge dienen;
 
 b.
 
-deren Mittel dauernd und ausschliesslich für die berufliche Vorsorge bestimmt sind; und
+deren Mittel dauernd und ausschliesslich für die berufliche Vorsorge
+bestimmt sind; und
 
 c.
 
@@ -1042,35 +1104,8 @@ andern Effektenhändler und gibt er sie während der Emission weiter, so ist er 
 dem auf ihn entfallenden Teil der Abgaben ausgenommen.
 3 Der Effektenhändler gilt ferner als Vertragspartei, wenn er Ausweise über Unter-
 
-beteiligungen an Darlehensforderungen ausgibt.96
-
-92
-
-93
-94
-95
-96
-
-16
-
-Eingefügt durch Ziff. I des BG vom 15. Dez. 2000 über neue dringliche Massnahmen im
-Bereich der Umsatzabgabe, in Kraft bis zum 31. Dez. 2002 (AS 2000 2991;
-BBl 2000 5835) und verlängert durch Ziff. I des BG vom 21. Juni 2002 bis zum
-31. Dez. 2005 (AS 2002 3646; BBl 2002 3597). Fassung gemäss Ziff. I des BG vom
-18. März 2005, in Kraft seit 1. Jan. 2006 (AS 2005 3577; BBl 2004 4899).
-Fassung gemäss Anhang Ziff. II 4 des Kollektivanlagengesetzes vom 23. Juni 2006, in
-Kraft seit 1. Jan. 2007 (SR 951.31).
-SR 951.31
-Fassung gemäss Anhang Ziff. II 4 des Kollektivanlagengesetzes vom 23. Juni 2006, in
-Kraft seit 1. Jan. 2007 (SR 951.31).
-Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. April 1993
-(AS 1993 222 227; BBl 1991 IV 497 521).
-
-Stempelabgaben - BG
-
-Art. 1997
-
-641.10
+beteiligungen an Darlehensforderungen ausgibt.98
+Art. 1999
 
 Geschäfte mit ausländischen Banken und Börsenagenten
 
@@ -1086,6 +1121,20 @@ Börse, soweit dieses Mitglied inländische Titel für eigene Rechnung handelt.
 V. Fälligkeit der Abgabeforderung
 Art. 20
 Die Abgabe wird 30 Tage nach Ablauf des Vierteljahres fällig, in dem die Abgabeforderung entstanden ist (Art. 15).
+
+98
+99
+
+Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. April 1993
+(AS 1993 222 227; BBl 1991 IV 497 521).
+Fassung gemäss Ziff. I des BG vom 18. März 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 3577; BBl 2004 4899).
+
+17
+
+641.10
+
+Steuern
 
 Dritter Abschnitt: Abgabe auf Versicherungsprämien
 I. Gegenstand der Abgabe
@@ -1108,32 +1157,14 @@ Art. 22
 Ausnahmen
 
 Von der Abgabe ausgenommen sind die Prämienzahlungen für die
-a.98 nichtrückkaufsfähige Lebensversicherung sowie die rückkaufsfähige Lebensversicherung mit periodischer Prämienzahlung; der Bundesrat legt in einer
+a.100 nichtrückkaufsfähige Lebensversicherung sowie die rückkaufsfähige Lebensversicherung mit periodischer Prämienzahlung; der Bundesrat legt in einer
 Verordnung die notwendigen Abgrenzungen fest;
-abis.99 Lebensversicherung, soweit diese der beruflichen Vorsorge im Sinne des
-BVG100 dient;
-97
-
-Fassung gemäss Ziff. I des BG vom 18. März 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 3577; BBl 2004 4899).
-98
-Fassung gemäss Ziff. I 3 des BG vom 10. Okt. 1997 über die Reform der
-Unternehmensbesteuerung 1997, in Kraft seit 1. April 1998 (AS 1998 669 677;
-BBl 1997 II 1164).
-99
-Eingefügt durch Ziff. I 3 des BG vom 10. Okt. 1997 über die Reform der
-Unternehmensbesteuerung 1997, in Kraft seit 1. April 1998 (AS 1998 669 677;
-BBl 1997 II 1164).
-100 SR 831.40
-
-17
-
-641.10
-
-Steuern
-
-ater.101 Lebensversicherung, welche von einem Versicherungsnehmer mit Wohnsitz im Ausland abgeschlossen wird;
+abis.101 Lebensversicherung, soweit diese der beruflichen Vorsorge im Sinne des
+BVG102 dient;
+ater.103 Lebensversicherung, welche von einem Versicherungsnehmer mit Wohnsitz im Ausland abgeschlossen wird;
 b.
+
+100
 
 Kranken- und Invaliditätsversicherung;
 
@@ -1165,9 +1196,26 @@ i.
 
 Rückversicherung;
 
+Fassung gemäss Ziff. I 3 des BG vom 10. Okt. 1997 über die Reform der
+Unternehmensbesteuerung 1997, in Kraft seit 1. April 1998 (AS 1998 669 677;
+BBl 1997 II 1164).
+101 Eingefügt durch Ziff. I 3 des BG vom 10. Okt. 1997 über die Reform der
+Unternehmensbesteuerung 1997, in Kraft seit 1. April 1998 (AS 1998 669 677;
+BBl 1997 II 1164).
+102 SR 831.40
+103 Eingefügt durch Ziff. I 3 des BG vom 10. Okt. 1997 über die Reform der
+Unternehmensbesteuerung 1997, in Kraft seit 1. April 1998 (AS 1998 669 677;
+BBl 1997 II 1164).
+
+18
+
+Stempelabgaben - BG
+
+641.10
+
 k.
 
-Kaskoversicherung für die in der Verordnung102 zu umschreibenden Luftfahrzeuge und Schiffe, die im Wesentlichen im Ausland der gewerbsmässigen Beförderung von Personen und Gütern dienen;
+Kaskoversicherung für die in der Verordnung104 zu umschreibenden Luftfahrzeuge und Schiffe, die im Wesentlichen im Ausland der gewerbsmässigen Beförderung von Personen und Gütern dienen;
 
 l.
 
@@ -1183,26 +1231,10 @@ III. Abgabesätze und Berechnungsgrundlage
 Art. 24
 1 Die Abgabe beträgt 5 Prozent der Barprämie; für die Lebensversicherung beträgt
 
-sie 2,5 Prozent der Barprämie.103
+sie 2,5 Prozent der Barprämie.105
 2 Die Abgabepflichtigen haben in ihren Büchern für jeden einzelnen Versicherungs-
 
 zweig die steuerbaren und die befreiten Prämien gesondert auszuweisen.
-
-101
-
-Eingefügt durch Ziff. I 3 des BG vom 10. Okt. 1997 über die Reform der
-Unternehmensbesteuerung 1997, in Kraft seit 1. April 1998 (AS 1998 669 677;
-BBl 1997 II 1164).
-102 V vom 3. Dez. 1973 über die Stempelabgaben (SR 641.101)
-103 Fassung gemäss Ziff. I 3 des BG vom 10. Okt. 1997 über die Reform der
-Unternehmensbesteuerung 1997, in Kraft seit 1. April 1998 (AS 1998 669 677;
-BBl 1997 II 1164).
-
-18
-
-Stempelabgaben - BG
-
-641.10
 
 IV. Abgabepflicht
 Art. 25
@@ -1212,6 +1244,20 @@ Versicherer abgeschlossen worden (Art. 21 Bst. b), so hat der inländische Versi
 V. Fälligkeit der Abgabeforderung
 Art. 26
 Die Abgabe wird 30 Tage nach Ablauf des Vierteljahres fällig, in dem die Abgabeforderung entstanden ist (Art. 23).
+
+104
+105
+
+V vom 3. Dez. 1973 über die Stempelabgaben (SR 641.101)
+Fassung gemäss Ziff. I 3 des BG vom 10. Okt. 1997 über die Reform der
+Unternehmensbesteuerung 1997, in Kraft seit 1. April 1998 (AS 1998 669 677;
+BBl 1997 II 1164).
+
+19
+
+641.10
+
+Steuern
 
 Vierter Abschnitt: Gemeinsame Bestimmungen für alle Abgaben
 I. Festsetzung der Abgaben
@@ -1237,17 +1283,23 @@ Währung, so ist er auf den Zeitpunkt der Entstehung der Abgabeforderung (Art. 7
 der Umrechnung das Mittel der Geld- und Briefkurse am letzten Werktage vor der
 Entstehung der Abgabeforderung zugrunde zu legen.
 
-19
-
-641.10
-
-Steuern
-
-III.104 Verzugszins105
+III.106 Verzugszins107
 Art. 29
 Auf Abgabebeträgen, die nach Ablauf der in den Artikeln 11, 20 und 26 geregelten
 Fälligkeitstermine ausstehen, ist ohne Mahnung ein Verzugszins geschuldet. Der
 Zinssatz wird vom Eidgenössischen Finanzdepartement bestimmt.
+
+106
+
+Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 4259 4260; BBl 1995 I 89).
+107 Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG – AS 1974 1051].
+
+20
+
+Stempelabgaben - BG
+
+641.10
 
 IV. Verjährung der Abgabeforderung
 Art. 30
@@ -1273,18 +1325,6 @@ Die Eidgenössische Steuerverwaltung erlässt für die Erhebung der Stempelabgab
 alle Weisungen, Verfügungen und Entscheide, die nicht ausdrücklich einer andern
 Behörde vorbehalten sind.
 
-104
-
-Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Jan. 1996
-(AS 1995 4259 4260; BBl 1995 I 89).
-105 Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG – AS 1974 1051].
-
-20
-
-Stempelabgaben - BG
-
-641.10
-
 II. Amtshilfe
 Art. 32
 1 Die Steuerbehörden der Kantone, Bezirke, Kreise und Gemeinden und die Eid-
@@ -1300,15 +1340,22 @@ darf nur verweigert werden, soweit ihr wesentliche öffentliche Interessen, insb
 oder die Auskunft die angegangene Behörde in der Durchführung ihrer Aufgabe
 wesentlich beeinträchtigen würde. Das Post-, Telefon- und Telegrafengeheimnis ist
 zu wahren.
+
+21
+
+641.10
+
+Steuern
+
 3 Anstände über die Auskunftspflicht von Verwaltungsbehörden des Bundes ent-
 
-scheidet der Bundesrat, Anstände über die Auskunftspflicht von Behörden der Kantone, Bezirke, Kreise und Gemeinden, sofern die kantonale Regierung das Auskunftsbegehren abgelehnt hat, das Bundesgericht (Art. 120 des Bundesgerichtsgesetzes vom 17. Juni 2005106).107
+scheidet der Bundesrat, Anstände über die Auskunftspflicht von Behörden der Kantone, Bezirke, Kreise und Gemeinden, sofern die kantonale Regierung das Auskunftsbegehren abgelehnt hat, das Bundesgericht (Art. 120 des Bundesgerichtsgesetzes vom 17. Juni 2005108).109
 4 Die mit öffentlich-rechtlichen Aufgaben betrauten Organisationen sind im Rahmen
 
 dieser Aufgaben gleich den Behörden zur Auskunft verpflichtet; Absatz 3 findet
 sinngemässe Anwendung.
 
-IIa.108 Datenbearbeitung
+IIa.110 Datenbearbeitung
 Art. 32a
 1 Die Eidgenössische Steuerverwaltung betreibt zur Erfüllung der Aufgaben nach
 
@@ -1319,22 +1366,6 @@ geben einander die Daten weiter, die für die Erfüllung ihrer Aufgaben dienlich
 können. Die Behörden nach Artikel 32 Absätze 2 und 4 geben der Eidgenössischen
 Steuerverwaltung die Daten weiter, die für die Durchführung dieses Gesetzes von
 Bedeutung sein können.
-106
-107
-
-SR 173.110
-Fassung gemäss Anhang Ziff. 51 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
-108 Eingefügt durch Ziff. VI 1 des BG vom 24. März 2000 über die Schaffung und die
-Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft
-seit 1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
-
-21
-
-641.10
-
-Steuern
-
 3 Die Daten werden einzeln, auf Listen oder auf elektronischen Datenträgern über-
 
 mittelt. Sie können auch mittels eines Abrufverfahrens zugänglich gemacht werden.
@@ -1347,6 +1378,22 @@ Verwenden, Verändern oder Zerstören sowie vor Diebstahl zu schützen.
 
 Organisation und den Betrieb des Informationssystems, über die Kategorien der zu
 erfassenden Daten, über die Zugriffs- und Bearbeitungsberechtigung, über die Aufbewahrungsdauer sowie die Archivierung und Vernichtung der Daten.
+
+108
+109
+
+SR 173.110
+Fassung gemäss Anhang Ziff. 51 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+110 Eingefügt durch Ziff. VI 1 des BG vom 24. März 2000 über die Schaffung und die
+Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft
+seit 1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
+
+22
+
+Stempelabgaben - BG
+
+641.10
 
 III. Schweigepflicht
 Art. 33
@@ -1362,7 +1409,8 @@ Pflicht zur Anzeige strafbarer Handlungen;
 
 b.
 
-gegenüber Organen der Rechtspflege und der Verwaltung, die vom Bundesrat allgemein oder vom Eidgenössischen Finanzdepartement109 im Einzelfalle zur Einholung amtlicher Auskünfte bei den mit dem Vollzug dieses Gesetzes betrauten Behörden ermächtigt worden sind.
+gegenüber Organen der Rechtspflege und der Verwaltung, die vom Bundesrat allgemein oder vom Eidgenössischen Finanzdepartement111 im Einzelfalle zur Einholung amtlicher Auskünfte bei den mit dem Vollzug dieses
+Gesetzes betrauten Behörden ermächtigt worden sind.
 
 B. Verfahren
 I. Abgabeerhebung
@@ -1377,20 +1425,9 @@ der Eidgenössischen Steuerverwaltung anzumelden.
 
 Abgabe (Art. 11, 20, 26) unaufgefordert die vorgeschriebene Abrechnung mit den
 Belegen einzureichen und gleichzeitig die Abgabe zu entrichten.
-
-109
-
-22
-
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
-
-Stempelabgaben - BG
-
-641.10
-
 3 Die Abgabe auf Anteilen und Zuschüssen an Genossenschaften wird durch die
 
-Eidgenössische Steuerverwaltung veranlagt und bezogen; die Verordnung110 regelt
+Eidgenössische Steuerverwaltung veranlagt und bezogen; die Verordnung112 regelt
 das Verfahren.
 Art. 35
 
@@ -1400,14 +1437,28 @@ Auskunft des Abgabepflichtigen
 
 sachen, die für die Abgabepflicht oder für die Abgabebemessung von Bedeutung
 sein können, nach bestem Wissen und Gewissen Auskunft zu erteilen; er hat insbesondere:
+
+111
+112
+
 a.
 
-Steuerabrechnungen, Steuererklärungen und Fragebogen vollständig und genau auszufüllen;
+Steuerabrechnungen, Steuererklärungen und Fragebogen vollständig und
+genau auszufüllen;
 
 b.
 
 seine Geschäftsbücher ordnungsgemäss zu führen und sie, die Belege und
 andere Urkunden auf Verlangen beizubringen.
+
+Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
+V vom 3. Dez. 1973 über die Stempelabgaben (SR 641.101)
+
+23
+
+641.10
+
+Steuern
 
 2 Die Bestreitung der Abgabepflicht entbindet nicht von der Auskunftspflicht.
 3 Wird die Auskunftspflicht bestritten, so trifft die Eidgenössische Steuerverwaltung
@@ -1443,23 +1494,22 @@ kommen ist, so ist ihm Gelegenheit zu geben, zu den erhobenen Aussetzungen Stell
 4 Lässt sich der Anstand nicht erledigen, so trifft die Eidgenössische Steuerverwal-
 
 tung einen Entscheid.
-
-110
-
-V vom 3. Dez. 1973 über die Stempelabgaben (SR 641.101)
-
-23
-
-641.10
-
-Steuern
-
 5 Die anlässlich einer Prüfung gemäss Absatz 1 oder 2 bei einer Bank oder Sparkasse
 
-im Sinne des Bankengesetzes vom 8. November 1934111, bei der Schweizerischen
+im Sinne des Bankengesetzes vom 8. November 1934113, bei der Schweizerischen
 Nationalbank oder bei einer Pfandbriefzentrale gemachten Feststellungen dürfen
 ausschliesslich für die Durchführung der Stempelabgaben verwendet werden. Das
 Bankgeheimnis ist zu wahren.
+
+113
+
+24
+
+SR 952.0
+
+Stempelabgaben - BG
+
+641.10
 
 II. Entscheide der Eidgenössischen Steuerverwaltung
 Art. 38
@@ -1480,10 +1530,10 @@ c.
 der Abgabepflichtige oder Mithaftende die gemäss Abrechnung geschuldete
 Abgabe nicht entrichtet.
 
-III. Einsprache112
+III. Einsprache114
 Art. 39
 
-...113
+...115
 
 1 Verfügungen und Entscheide der Eidgenössischen Steuerverwaltung können innert
 
@@ -1502,23 +1552,25 @@ nicht entspricht.
 5 Der Einspracheentscheid ist zu begründen und hat eine Rechtsmittelbelehrung zu
 enthalten.
 
-111
-112
+Art. 39a116
 
-SR 952.0
+114
+
 Fassung gemäss Anhang Ziff. 51 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 in Kraft seit 1. Jan. 2007 (SR 173.32).
-113 Aufgehoben durch Anhang Ziff. 51 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+115 Aufgehoben durch Anhang Ziff. 51 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+116 Eingefügt durch Anhang Ziff. 26 des BG vom 4. Okt. 1991 (AS 1992 288;
+BBl 1991 II 465). Aufgehoben durch Anhang Ziff. 51 des Verwaltungsgerichtsgesetzes
+vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (SR 173.32).
 
-24
-
-Stempelabgaben - BG
+25
 
 641.10
 
-Art. 39a114
-Art. 40115
+Steuern
+
+Art. 40117
 
 IV. Kosten
 Art. 41
@@ -1535,9 +1587,11 @@ Art. 42
 
 Betreibung
 
-1 Wird der Anspruch auf Abgaben, Zinsen und Kosten auf Mahnung hin nicht be-
+1 Wird
 
-friedigt, so ist Betreibung einzuleiten; vorbehalten bleibt die Eingabe in einem Konkurs.
+der Anspruch auf Abgaben, Zinsen und Kosten auf Mahnung hin nicht
+befriedigt, so ist Betreibung einzuleiten; vorbehalten bleibt die Eingabe in einem
+Konkurs.
 2 Ist die Abgabeforderung noch nicht rechtskräftig festgesetzt und wird sie bestritten,
 
 so unterbleibt ihre endgültige Kollokation, bis ein rechtskräftiger Abgabeentscheid
@@ -1565,63 +1619,60 @@ der Zahlungspflichtige mit der Zahlung der Abgabe in Verzug ist oder wiederholt 
 
 2 Die Sicherstellungsverfügung hat den Rechtsgrund der Sicherstellung, den sicher-
 
-zustellenden Betrag und die Stelle, welche die Sicherheiten entgegennimmt, anzugeben. Wird die Sicherstellung aufgrund von Absatz 1 Buchstaben a oder b angeord114
+zustellenden Betrag und die Stelle, welche die Sicherheiten entgegennimmt, anzugeben. Wird die Sicherstellung aufgrund von Absatz 1 Buchstaben a oder b angeordnet, so gilt die Sicherstellungsverfügung als Arrestbefehl im Sinne von Artikel 274
 
-Eingefügt durch Anhang Ziff. 26 des BG vom 4. Okt. 1991 (AS 1992 288;
-BBl 1991 II 465). Aufgehoben durch Anhang Ziff. 51 des Verwaltungsgerichtsgesetzes
-vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (SR 173.32).
-115 Aufgehoben durch Anhang Ziff. 51 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+117
+
+26
+
+Aufgehoben durch Anhang Ziff. 51 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 mit Wirkung seit 1. Jan. 2007 (SR 173.32).
 
-25
+Stempelabgaben - BG
 
 641.10
 
-Steuern
-
-net, so gilt die Sicherstellungsverfügung als Arrestbefehl im Sinne von Artikel 274
-des Bundesgesetzes über Schuldbetreibung und Konkurs116; die Einsprache gegen
-den Arrestbefehl ist ausgeschlossen.117
+des Bundesgesetzes über Schuldbetreibung und Konkurs118; die Einsprache gegen
+den Arrestbefehl ist ausgeschlossen.119
 3 Gegen
 
 Sicherstellungsverfügungen der Eidgenössischen Steuerverwaltung kann
-beim Bundesverwaltungsgericht Beschwerde geführt werden.118
+beim Bundesverwaltungsgericht Beschwerde geführt werden.120
 
 4 Beschwerden gegen Sicherstellungsverfügungen haben keine aufschiebende Wir-
 
-kung.119
-5 ...120
+kung.121
+5 ...122
 
 C. Revision und Erläuterung von Entscheiden
 Art. 44
 1 Auf die Revision und die Erläuterung von Entscheiden der Eidgenössischen Steu-
 
 erverwaltung werden die Artikel 66–69 des Verwaltungsverfahrensgesetzes vom
-20. Dezember 1968121 sinngemäss angewandt.
-2 ...122
+20. Dezember 1968123 sinngemäss angewandt.
+2 ...124
 
 Sechster Abschnitt: Strafbestimmungen
 A. Widerhandlungen
-I. Hinterziehung123
+I. Hinterziehung125
 Art. 45
 1 Wer vorsätzlich oder fahrlässig, zum eigenen oder zum Vorteil eines andern, dem
 
 Bunde Stempelabgaben vorenthält oder sich oder einem andern auf andere Weise
-einen unrechtmässigen Abgabevorteil verschafft, wird, sofern nicht die Strafbestimmung von Artikel 14 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974124
+einen unrechtmässigen Abgabevorteil verschafft, wird, sofern nicht die Strafbestimmung von Artikel 14 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974126
 zutrifft, wegen Hinterziehung mit Busse bis zu 30 000 Franken oder, sofern dies
-116
-117
+
 118
 119
-
 120
-
 121
+
 122
+
 123
 124
-
-26
+125
+126
 
 SR 281.1
 Fassung gemäss Anhang Ziff. 10 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
@@ -1640,13 +1691,15 @@ mit Wirkung seit 1. Jan. 2007 (SR 173.32).
 Fassung gemäss Ziff. 8 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
 SR 313.0
 
-Stempelabgaben - BG
+27
 
 641.10
 
+Steuern
+
 einen höheren Betrag ergibt, bis zum Dreifachen der hinterzogenen Abgabe oder des
-unrechtmässigen Vorteils bestraft.125
-2–4 ...126
+unrechtmässigen Vorteils bestraft.127
+2–4 ...128
 
 II. Abgabegefährdung
 Art. 46
@@ -1661,13 +1714,16 @@ nachkommt;
 b.
 
 in einer Steuererklärung, Aufstellung oder Abrechnung, in einem Antrag auf
-Befreiung, Rückerstattung, Stundung oder Erlass von Abgaben unwahre Angaben macht oder erhebliche Tatsachen verschweigt oder dabei unwahre Belege über erhebliche Tatsachen vorlegt;
+Befreiung, Rückerstattung, Stundung oder Erlass von Abgaben unwahre
+Angaben macht oder erhebliche Tatsachen verschweigt oder dabei unwahre
+Belege über erhebliche Tatsachen vorlegt;
 
-c.127 als Abgabepflichtiger oder auskunftspflichtiger Dritter unrichtige Auskünfte
+c.129 als Abgabepflichtiger oder auskunftspflichtiger Dritter unrichtige Auskünfte
 erteilt;
 d.
 
-der Pflicht zur ordnungsgemässen Führung und Aufbewahrung der Geschäftsbücher, Register und Belege zuwiderhandelt;
+der Pflicht zur ordnungsgemässen Führung und Aufbewahrung der
+Geschäftsbücher, Register und Belege zuwiderhandelt;
 
 e.
 
@@ -1678,17 +1734,17 @@ f.
 wahrheitswidrig erklärt, Effektenhändler zu sein oder nach Streichung im
 Register der Effektenhändler die abgegebenen Erklärungen nicht widerruft,
 
-wird, sofern nicht eine der Strafbestimmungen der Artikel 14-16 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974128 zutrifft, mit Busse bis zu 20 000 Franken
-bestraft.129
+wird, sofern nicht eine der Strafbestimmungen der Artikel 14-16 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974130 zutrifft, mit Busse bis zu 20 000 Franken
+bestraft.131
 2 Bei einer Widerhandlung im Sinne von Absatz 1 Buchstabe e bleibt die Strafver-
 
-folgung nach Artikel 285 des Strafgesetzbuches130 vorbehalten.
+folgung nach Artikel 285 des Strafgesetzbuches132 vorbehalten.
 
-125
-126
 127
 128
 129
+130
+131
 
 Fassung gemäss Ziff. 8 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
 Aufgehoben durch Ziff. 8 des Anhangs zum VStrR (SR 313.0).
@@ -1696,13 +1752,13 @@ Fassung gemäss Ziff. 8 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 31
 SR 313.0
 Fassung des letzten Satzes gemäss Ziff. 8 des Anhangs zum VStrR, in Kraft
 seit 1. Jan. 1975 (SR 313.0).
-130 SR 311.0
+132 SR 311.0
 
-27
+28
+
+Stempelabgaben - BG
 
 641.10
-
-Steuern
 
 III. Ordnungswidrigkeiten
 Art. 47
@@ -1715,30 +1771,28 @@ wird mit Busse bis zu 5000 Franken bestraft.
 2 Strafbar ist auch die fahrlässige Begehung.
 
 IV. Allgemeine Bestimmungen
-Art. 48–49131
+Art. 48–49133
 
-B. Verhältnis zum Verwaltungsstrafrechtsgesetz132
+B. Verhältnis zum Verwaltungsstrafrechtsgesetz134
 Art. 50
 1 Das
 
-Verwaltungsstrafrechtsgesetz vom 22. März 1974133 findet Anwendung;
+Verwaltungsstrafrechtsgesetz vom 22. März 1974135 findet Anwendung;
 verfolgende und urteilende Verwaltungsbehörde im Sinne jenes Gesetzes ist die
-Eidgenössische Steuerverwaltung.134
+Eidgenössische Steuerverwaltung.136
 
-2 ...135
+2 ...137
 
 Siebenter Abschnitt: Schluss- und Übergangsbestimmungen
 I. Anrechnung bezahlter Emissionsabgaben
-Art. 51136
+Art. 51138
 
-131
-132
 133
 134
 135
 136
-
-28
+137
+138
 
 Aufgehoben durch Ziff. 8 des Anhangs zum VStrR (SR 313.0).
 Fassung gemäss Ziff. 8 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0).
@@ -1748,13 +1802,15 @@ Aufgehoben durch Ziff. I des BG vom 5. Okt. 1984 (AS 1985 1963; BBl 1981 III 737
 Aufgehoben durch Ziff. I 3 des BG vom 10. Okt. 1997 über die Reform der
 Unternehmensbesteuerung 1997 (AS 1998 669; BBl 1997 II 1164).
 
-Stempelabgaben - BG
+29
 
 641.10
 
+Steuern
+
 II. Änderung des Verrechnungssteuergesetzes
 Art. 52
-Das Bundesgesetz vom 13. Oktober 1965137 über die Verrechnungssteuer wird wie
+Das Bundesgesetz vom 13. Oktober 1965139 über die Verrechnungssteuer wird wie
 folgt geändert:
 Art. 59
 ...
@@ -1767,16 +1823,16 @@ Art. 53
 
 a.
 
-das Bundesgesetz vom 4. Oktober 1917138 über die Stempelabgaben;
+das Bundesgesetz vom 4. Oktober 1917140 über die Stempelabgaben;
 
 b.
 
-das Bundesgesetz vom 15. Februar 1921139 betreffend Erlass und Stundung
+das Bundesgesetz vom 15. Februar 1921141 betreffend Erlass und Stundung
 von Stempelabgaben;
 
 c.
 
-das Bundesgesetz vom 24. Juni 1937140 über Ergänzung und Abänderung der
+das Bundesgesetz vom 24. Juni 1937142 über Ergänzung und Abänderung der
 eidgenössischen Stempelgesetzgebung.
 
 2 Die ausser Kraft gesetzten Bestimmungen bleiben in Bezug auf Abgabeforderun-
@@ -1788,32 +1844,38 @@ IV. Vollzug
 Art. 54
 Der Bundesrat erlässt die für den Vollzug erforderlichen Vorschriften.
 
-137
-138
 139
 140
+141
+142
+
+30
 
 SR 642.21. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 [BS 6 101; AS 1966 371 Art. 68 Ziff. I]
 [BS 6 126]
 [BS 6 165; AS 1966 371 Art. 68 Ziff. II]
 
-29
+Stempelabgaben - BG
 
 641.10
 
 V. Inkrafttreten
 Art. 55
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
-Datum des Inkrafttretens: 1. Juli 1974141
-Art. 21-26: 1. Januar 1975142
+Datum des Inkrafttretens: 1. Juli 1974143
+Art. 21-26: 1. Januar 1975144
 
-141
-142
-
-30
+143
+144
 
 BRB vom 30. Okt. 1973 (AS 1974 32)
 BRB vom 30. Okt. 1973 (AS 1974 32)
+
+31
+
+641.10
+
+32
 
 Steuern
