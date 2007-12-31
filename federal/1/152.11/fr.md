@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/371"
 title: "Ordonnance du 8 septembre 1999 relative à la loi fédérale sur l'archivage (Ordonnance sur l'archivage, OLAr)"
 short: "OLAr"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-371-20070101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-371-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative à la loi fédérale sur l’archivage
 152.11
 
 (Ordonnance sur l’archivage, OLAr)
-du 8 septembre 1999 (Etat le 19 décembre 2006)
+du 8 septembre 1999 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 24 de la loi fédérale du 26 juin 1998 sur l’archivage (loi, LAr)1,
@@ -649,9 +649,9 @@ Art. 15
 RS 172.021
 [RO 1966 942, 1973 1591]
 RS 235.11
-RS 172.015. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+[RO 1991 44, 1999 2424 art. 27 ch. 1. RO 2007 3401 art. 22 al. 1 let. a].
 RS 235.11. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 510.411. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+[RO 1990 887, 1999 2424 art. 27 ch. 3. RO 2007 3401 art. 22 al. 1 let. b].]
 
 152.11
 
@@ -933,7 +933,7 @@ Autorité indépendante d’examen des plaintes en matière de radio-télévisio
 (AIEP)
 
 L’art. 21 de l’O du 11 août 1999 concernant la Commission suisse de recours en matière
-d’asile est réservé (RS 142.317).
+d’asile est réservé [RO 1999 2413].
 
 152.11
 
@@ -1054,7 +1054,7 @@ E 1050.7
 
 Geschäftsprüfungskommissionen
 der eidg. Räte
-Zentrale Anlage 1969–1994
+Zentrale Ablage 1969–1994
 Geschäftsprüfungskommissionen
 der eidg. Räte: Zentrale Ablage
 1969–1994
@@ -1091,17 +1091,16 @@ ne vaut que pour les listes de
 signatures19.
 
 50 ans; cohérence assurée par
-rapport aux dispositions
-relatives à l’accès aux
-documents de la CEP DFJP
+rapport aux dispositions relatives à l’accès aux documents
+de la CEP DFJP
 50 ans; la haute surveillance
 sur l’activité de protection de
 l’Etat et des services
 d’information génère des
 documents ultra-confidentiels
 
-Nouvelle teneur selon le ch. I de l’O du DFI du 30 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5251).
+Nouvelle teneur selon le ch. I de l’O du DFI du 30 nov. 2007, en vigueur depuis le
+1er janv. 2008 (RO 2007 6989).
 Selon les art. 64 et 72 de la LF du 17 déc. 1976 sur les droits politiques (RS 161.1).
 Selon les art. 64 et 72 de la LF du 17 déc. 1976 sur les droits politiques (RS 161.1).
 
@@ -1131,69 +1130,69 @@ E 1060.1
 
 Parlamentarische Untersuchungskommission für das EJPD:
 Zentrale Ablage 1989–1990
-Parlamentarische Untersuchungskommission für das eidg. Militärdepartement:
-Zentrale Ablage 1990–1991
-Bundesversammlung: Sicherheitspolitische Kommissionen 1991
-Abteilung für politische Angelegenheiten und politische Direktion:
-Zentrale Ablage 1946–1979
-
-E 1060.2 (–)
-
-E 1070-03
-E 2001 (E)
-
-E 2001 (E)
-
-Abteilung für politische Angelegenheiten: Zentrale Ablage
-
-E 2001 (E)
-
-Abteilung für politische Angelegenheiten: Zentrale Ablage
-
-E 2001 (E)
-
-Abteilung für politische Angelegenheiten: Zentrale Ablage
-
-20
-
-50 ans; cohérence assurée par
-rapport aux dispositions
-relatives à l’accès aux
-documents de la CEP DFJP
-50 ans; vaut pour le versement
-2006/37
-50 ans; ne vaut que pour les
+Parlamentarische Untersuchungs50 ans; cohérence assurée par
+kommission für das eidg. Militärdeparte- rapport aux dispositions
+ment: Zentrale Ablage 1990–1991
+relatives à l’accès aux documents de la CEP DFJP
+Bundesversammlung: Sicherheitspoliti- 50 ans
+sche Kommissionen 1991
+Abteilung für politische Angelegen50 ans; ne vaut que pour les
+heiten und politische Direktion:
 documents produits dans
+Zentrale Ablage 1946–1979
 l’exercice de mandats de
 représentation des intérêts
 étrangers (réf. B.24), à
 l’exception des mandats qui ont
 été achevés avant 1966; sous
-réserve des accords avec les
-Etats-Unis d’Amérique et le
+réserve de l’accord avec le
 Japon portant sur des fonds de
 la Deuxième Guerre mondiale.
-Référence: B.31.22.1.1 en
+Abteilung für politische AngelegenRéférence: B.31.22.1.1 en
+heiten: Zentrale Ablage
 1978/84
 Jusqu’à l’abrogation de l’arrêté
 du Conseil fédéral du
 16.4.2003
-Référence: B.51.14.21.20 en
+Abteilung für politische AngelegenRéférence: B.51.14.21.20 en
+heiten: Zentrale Ablage
 1972/33; 1976/17; 1978/84;
 1980/83; 1982/58; 1987/78;
 1988/16
 Jusqu’à l’abrogation de l’arrêté
 du Conseil fédéral du
 16.4.2003
-Référence: B.51.14.21.20Uch
+Abteilung für politische AngelegenRéférence: B.51.14.21.20Uch
+heiten: Zentrale Ablage
 en 1978/84; 1987/78
 Jusqu’à l’abrogation de l’arrêté
 du Conseil fédéral du
 16.4.2003
+Abteilung für politische AngelegenRéférence: B.51.14.21.20.05a
+heiten: Zentrale Ablage
+en 1978/84; 1980/83; 1982/58
+Jusqu’à l’abrogation de l’arrêté
+du Conseil fédéral du
+16.4.2003
 
-Sous réserve de l’art. 7, al. 1, de l’O du 3 oct. sur l’adminisatrion du Parlement
-(RS 171.115), qui prévoit que les procès-verbaux des commissions relatifs
-à des actes législatifs sont disponibles après le vote final et, s’il y a lieu, après l’expiration
+E 1060.2 (–)
+
+E 1070-03
+E 2001 (E)-01
+
+E 2001 (E)-01
+
+E 2001 (E)-01
+
+E 2001 (E)-01
+
+E 2001 (E)-01
+
+20
+
+Sous réserve de l’art. 7, al. 1, de l’ordonnance du 3 octobre 2003 sur l’administration du
+Parlement (RS 171.115), qui prévoit que les procès-verbaux des commissions relatifs à
+des actes législatifs sont disponibles après le vote final et, s’il y a lieu, après l’expiration
 du délai référendaire ou après la votation populaire, à des fins scientifiques ou à des fins
 d’application du droit.
 
@@ -1209,47 +1208,42 @@ Désignation officielle du fonds
 
 Remarques
 
-E 2001 (E)
+E 2001 (E)-01
 
 Abteilung für politische Angelegenheiten: Zentrale Ablage
 
-E 2001 (E)
+E 2001 (E)-01
 
 Abteilung für politische Angelegenheiten: Zentrale Ablage
 
-E 2001 (E)
+E 2001 (E)-01
 
 Abteilung für politische Angelegenheiten: Zentrale Ablage
 
-E 2001 (E)
+E 2001 (E)-01
 
 Abteilung für politische Angelegenheiten: Zentrale Ablage
 
-E 2001 (E)
+E 2001 (E)-01
 
 Abteilung für politische Angelegenheiten: Zentrale Ablage
 
-E 2001 (E)
+E 2001 (E)-01
 
 Abteilung für politische Angelegenheiten: Zentrale Ablage
 
-E 2001 (E)
+E 2001 (E)-01
 
 Abteilung für politische Angelegenheiten: Zentrale Ablage
 
-E 2001 (E)
+E 2001 (E)-01
 
 Abteilung für politische Angelegenheiten: Zentrale Ablage
 
-E 2001 (E)
+E 2001 (E)-01
 
 Abteilung für politische Angelegenheiten: Zentrale Ablage
 
-Référence: B.51.14.21.20.05a
-en 1978/84; 1980/83; 1982/58
-Jusqu’à l’abrogation de l’arrêté
-du Conseil fédéral du
-16.4.2003
 Référence: B.51.14.21.20.08 en
 1982/58
 Jusqu’à l’abrogation de l’arrêté
@@ -1292,6 +1286,11 @@ Référence: C.41.157.0 en
 Jusqu’à l’abrogation de l’arrêté
 du Conseil fédéral du
 16.4.2003
+Référence: C.41.157.01 en
+1980/83
+Jusqu’à l’abrogation de l’arrêté
+du Conseil fédéral du
+16.4.2003
 
 18
 
@@ -1305,10 +1304,6 @@ Désignation officielle du fonds
 
 Remarques
 
-E 2001 (E)
-
-Abteilung für politische Angelegenheiten: Zentrale Ablage
-
 E 2001–02 (–)
 
 Liquidationsstelle, Abteilung und
@@ -1320,6 +1315,11 @@ E 2003–01 (A)
 Abteilung und Direktion für
 internationale Organisationen:
 Fremde Interessen 1955–1984
+
+E 2010 (A)
+
+Politische Direktion:
+Zentrale Ablage 1982–2000
 
 E 2010 (A)
 
@@ -1336,19 +1336,19 @@ Zentrale Ablage 1985–1994
 Konsularische und diplomatische
 Vertretungen der Schweiz ab 1848
 
-Référence: C.41.157.01 en
-1980/83
-Jusqu’à l’abrogation de l’arrêté
-du Conseil fédéral du
-16.4.2003
-50 ans; sous réserve des accords avec les Etats-Unis
-d’Amérique et le Japon portant
-sur des fonds de la Deuxième
-Guerre mondiale.
+50 ans; sous réserve de l’accord
+avec le Japon portant sur des
+fonds de la Deuxième Guerre
+mondiale.
 50 ans; à l’exception des
 documents produits dans
 l’exercice de mandats qui ont
 été achevés avant 1966.
+50 ans; ne vaut que pour les
+documents produits dans
+l’exercice de mandats de
+représentation des intérêts
+étrangers (réf. B.24).
 Référence: B.31.01 en 1991/17
 Jusqu’à l’abrogation de l’arrêté
 du Conseil fédéral du
@@ -1386,9 +1386,8 @@ représentation des intérêts
 sous la référence 82 et d’autres
 références), à l’exception des
 mandats qui ont été achevés
-avant 1966; sous réserve des
-accords avec les Etats-Unis
-d’Amérique et le Japon portant
+avant 1966; sous réserve de
+l’accord avec le Japon portant
 sur des fonds de la Deuxième
 Guerre mondiale.
 Référence: 521.7 en 1993/242
@@ -1584,7 +1583,7 @@ Direktion der Eidg. Bauten:
 Ingenieurbau (Tiefbau) 1848–1998
 
 Référence: 512.210 en
-1985/134, 1991/276
+1985/134, 1991/276, 2000/46
 Jusqu’à l’abrogation de l’arrêté
 du Conseil fédéral du
 16.4.2003
@@ -1679,8 +1678,7 @@ du Conseil fédéral du
 50 ans; ne vaut que pour les
 dossiers de la position 0006
 (Ministère public)
-50 ans; vaut pour les
-versements 1995/41, 1995/44,
+50 ans; vaut pour les versements 1995/41, 1995/44,
 1995/304, 1995/305
 50 ans; ne vaut que pour les
 dossiers de la position 405
@@ -1737,8 +1735,7 @@ E 4321 (A)
 classés sous la référence D 12
 (adoptions).
 120 ans; vaut pour le versement
-1994/184 (registre des
-notifications d’adoption)
+1994/184 (registre des notifications d’adoption)
 
 50 ans
 50 ans
@@ -1827,7 +1824,7 @@ dossiers de la position 226.1
 50 ans
 50 ans
 Référence: 013.3 en 1986/106;
-1992/71
+1992/71; 1992/72; 1993/173
 Jusqu’à l’abrogation de l’arrêté
 du Conseil fédéral du
 16.4.2003
@@ -1844,12 +1841,14 @@ Référence: 793.01 en 1979/56;
 1980/30; 1980/31; 1982/18;
 1982/19; 1982/121; 1985/218;
 1985/219; 1985/220; 1986/105;
-1986/106; 1992/71
+1986/106; 1992/71; 1992/72;
+1993/173
 Jusqu’à l’abrogation de l’arrêté
 du Conseil fédéral du
 16.4.2003
 Référence: 793.02 en 1979/56;
-1986/106; 1992/71
+1986/106; 1992/71; 1992/72;
+1993/173
 Jusqu’à l’abrogation de l’arrêté
 du Conseil fédéral du
 16.4.2003
@@ -1916,7 +1915,7 @@ Direktion der Eidgenössischen
 Militärverwaltung: Zentrale Ablage
 
 Référence: 793.03 en 1972/48;
-1986/105; 1992/71
+1986/105; 1992/71; 1992/72
 Jusqu’à l’abrogation de l’arrêté
 du Conseil fédéral du
 16.4.2003
@@ -2005,6 +2004,11 @@ E 5001 (G)
 Direktion der Eidgenössischen
 Militärverwaltung: Zentrale Ablage
 
+E 5150 (A)
+
+Gruppe für Rüstungsdienste:
+Zentrale Ablage
+
 E 5150 (C)
 
 Gruppe für Rüstungsdienste:
@@ -2021,10 +2025,6 @@ E 5460 (B)
 Bundesamt für Militärflugwesen und
 Fliegerabwehr:
 Zentrale Ablage 1976–1995
-Bundesamt für Militärflugwesen und
-Fliegerabwehr:
-Elektronische Kriegsführung
-1976–1995
 
 Référence: 793.22 en 1982/19
 Jusqu’à l’abrogation de l’arrêté
@@ -2050,6 +2050,9 @@ Référence: 793.47 en 1985/220
 Jusqu’à l’abrogation de l’arrêté
 du Conseil fédéral du
 16.4.2003
+80 ans; ne vaut que pour les
+cartons 16, 17, 18, 19, 24, 26
+du versement 1968/9
 Référence: 000 en 1981/207
 Jusqu’à l’abrogation de l’arrêté
 du Conseil fédéral du
@@ -2065,21 +2068,10 @@ militaires21.
 50 ans; seulement la position
 446.12
 
-E 5460–01
-1998/162
-
 21
 
-50 ans; ne vaut que pour les
-documents classifiés et
-spécialement désignés comme
-tels, conformément à l’art. 15,
-al. 2, de l’ordonnance du
-1er mai 1990 concernant la
-protection des informations
-militaires.
-
-RS 510.411
+[RO 1990 887, 1999 2424 art. 27 ch. 3. RO 2007 3401 art. 22 al. 1 let. b]. Voir actuellement l'O du 4 juillet 2007 concernant la protection des informations de la Confédération
+(RS 510.411).
 
 25
 
@@ -2092,6 +2084,14 @@ Cote du fonds
 Désignation officielle du fonds
 
 Remarques
+
+E 5460–01
+1998/162
+
+Bundesamt für Militärflugwesen und
+Fliegerabwehr:
+Elektronische Kriegsführung
+1976–1995
 
 E 5461 (A)
 1992/292
@@ -2125,15 +2125,14 @@ E 5465 (D)
 Abteilung für Militärflugplätze:
 Zentrale Ablage ab 1969
 
-E 5471-02 (–)
-
-Luftwaffe: Zentrale Ablage 1969–2000
-
-E 5480 (A)
-
-Abteilung und Waffenchef für Genie:
-Zentrale Ablage 1910–1950
-
+50 ans; ne vaut que pour les
+documents classifiés et
+spécialement désignés comme
+tels, conformément à l’art. 15,
+al. 2, de l’ordonnance du
+1er mai 1990 concernant la
+protection des informations
+militaires.
 50 ans; ne vaut que pour les
 documents classifiés et
 spécialement désignés comme
@@ -2159,13 +2158,11 @@ al. 2, de l’ordonnance du
 protection des informations
 militaires.
 50 ans; ne vaut que pour les
-documents classifiés et
-spécialement désignés comme
-tels, conformément à l’art. 15,
-al. 2, de l’ordonnance du
-1er mai 1990 concernant la
-protection des informations
-militaires.
+documents classifiés et spécialement désignés comme tels,
+conformément à l’art. 15, al. 2,
+de l’ordonnance du 1er mai
+1990 concernant la protection
+des informations militaires.
 50 ans; ne vaut que pour les
 documents classifiés et
 spécialement désignés comme
@@ -2182,12 +2179,6 @@ al. 2, de l’ordonnance du
 1er mai 1990 concernant la
 protection des informations
 militaires.
-50 ans; vaut pour le versement
-2004/582
-50 ans; selon la durée
-d’utilisation de l’installation,
-un délai de protection prolongé
-supérieur à 50 ans sera fixé.
 
 26
 
@@ -2200,6 +2191,15 @@ Cote du fonds
 Désignation officielle du fonds
 
 Remarques
+
+E 5471-02 (–)
+
+Luftwaffe: Zentrale Ablage 1969–2000
+
+E 5480 (A)
+
+Abteilung und Waffenchef für Genie:
+Zentrale Ablage 1910–1950
 
 E 5480 (B)
 
@@ -2217,6 +2217,12 @@ Zentrale Ablage 1886–1950
 Festungsbüro Sargans:
 Zentrale Ablage
 
+50 ans; vaut pour le versement
+2004/582
+50 ans; selon la durée
+d’utilisation de l’installation,
+un délai de protection prolongé
+supérieur à 50 ans sera fixé.
 50 ans; selon la durée
 d’utilisation de l’installation,
 un délai de protection prolongé
@@ -2259,20 +2265,12 @@ Projekt 26 1969–1995
 Untergruppe Nachrichtendienst und
 Abwehr:
 Verschiedene Unterlagen
-Eidgenössische Finanzverwaltung:
-Zentrale Ablage
 
 E 5560 (C)
 E 5560 (D)
 
 E 5563 (–)
 E 5564 (–)
-E 6001 (B)
-
-E 6501 (–)
-
-Bundesamt für Organisation: Betrieblich-organisatorische Bauplanung der
-Bundesverwaltung 1954–1999
 
 50 ans; selon la durée
 d’utilisation de l’installation,
@@ -2294,13 +2292,6 @@ du Conseil fédéral du
 50 ans; vaut pour le versement
 2005/258
 
-Référence: 2240.2 en 1986/106
-Jusqu’à l’abrogation de l’arrêté
-du Conseil fédéral du
-16.4.2003
-50 ans, vaut pour le versement
-1988/160
-
 27
 
 152.11
@@ -2313,6 +2304,27 @@ Désignation officielle du fonds
 
 Remarques
 
+E 6001 (B)
+
+Eidgenössische Finanzverwaltung:
+Zentrale Ablage
+
+E 6501 (–)
+
+Bundesamt für Organisation: Betrieblich-organisatorische Bauplanung der
+Bundesverwaltung 1954–1999
+Generalsekretariat des EVD:
+Zentrale Ablage
+
+Référence: 2240.2 en 1972/96
+Jusqu’à l’abrogation de l’arrêté
+du Conseil fédéral du
+16.4.2003
+50 ans, vaut pour le versement
+1988/160
+
+E 7001 (C)
+
 E 7001 (C)
 
 Generalsekretariat des EVD:
@@ -2353,15 +2365,7 @@ E 7001 (C)
 Generalsekretariat des EVD:
 Zentrale Ablage
 
-E 7001 (C)
-
-Generalsekretariat des EVD:
-Zentrale Ablage
-
-E 7001 (C)
-
-Generalsekretariat des EVD:
-Zentrale Ablage
+28
 
 Référence: 151.7 en 1975/52
 Jusqu’à l’abrogation de l’arrêté
@@ -2404,15 +2408,7 @@ du Conseil fédéral du
 Référence: 1611.21 en
 1982/118; 1984/201
 Jusqu’à l’abrogation de l’arrêté
-du Conseil fédéral du
-16.4.2003
-Référence: 1611.24 en
-1985/231
-Jusqu’à l’abrogation de l’arrêté
-du Conseil fédéral du
-16.4.2003
-
-28
+du Conseil fédéral du 16.4.2003
 
 152.11
 
@@ -2474,6 +2470,11 @@ E 7001 (C)
 Generalsekretariat des EVD:
 Zentrale Ablage
 
+Référence: 1611.24 en
+1985/231
+Jusqu’à l’abrogation de l’arrêté
+du Conseil fédéral du
+16.4.2003
 Référence: 1611.25 en
 1982/116
 Jusqu’à l’abrogation de l’arrêté
@@ -2513,11 +2514,6 @@ du Conseil fédéral du
 16.4.2003
 Référence: 1611.47 en
 1985/231
-Jusqu’à l’abrogation de l’arrêté
-du Conseil fédéral du
-16.4.2003
-Référence: 1611.54 en
-1987/101
 Jusqu’à l’abrogation de l’arrêté
 du Conseil fédéral du
 16.4.2003
@@ -2584,6 +2580,11 @@ E 7001 (C)
 Generalsekretariat des EVD:
 Zentrale Ablage
 
+Référence: 1611.54 en
+1987/101
+Jusqu’à l’abrogation de l’arrêté
+du Conseil fédéral du
+16.4.2003
 Référence: 1611.59 en
 1984/201
 Jusqu’à l’abrogation de l’arrêté
@@ -2625,11 +2626,6 @@ Jusqu’à l’abrogation de l’arrêté
 du Conseil fédéral du
 16.4.2003
 Référence: 1611.8 en 1985/232
-Jusqu’à l’abrogation de l’arrêté
-du Conseil fédéral du
-16.4.2003
-Référence: 1611.81 en
-1984/201
 Jusqu’à l’abrogation de l’arrêté
 du Conseil fédéral du
 16.4.2003
@@ -2696,6 +2692,11 @@ E 7001 (C)
 Generalsekretariat des EVD:
 Zentrale Ablage
 
+Référence: 1611.81 en
+1984/201
+Jusqu’à l’abrogation de l’arrêté
+du Conseil fédéral du
+16.4.2003
 Référence: 1611.85 en
 1987/101
 Jusqu’à l’abrogation de l’arrêté
@@ -2737,11 +2738,6 @@ du Conseil fédéral du
 16.4.2003
 Référence: 1611.101 en
 1984/200; 1987/101
-Jusqu’à l’abrogation de l’arrêté
-du Conseil fédéral du
-16.4.2003
-Référence: 1612.02 en
-1984/200
 Jusqu’à l’abrogation de l’arrêté
 du Conseil fédéral du
 16.4.2003
@@ -2808,6 +2804,11 @@ E 7001 (C)
 Generalsekretariat des EVD:
 Zentrale Ablage
 
+Référence: 1612.02 en
+1984/200
+Jusqu’à l’abrogation de l’arrêté
+du Conseil fédéral du
+16.4.2003
 Référence: 1612.05 en 1978/58
 Jusqu’à l’abrogation de l’arrêté
 du Conseil fédéral du
@@ -2850,11 +2851,6 @@ Référence: 1612.48 en
 Jusqu’à l’abrogation de l’arrêté
 du Conseil fédéral du
 16.4.2003
-Référence: 1612.49 en
-1984/200
-Jusqu’à l’abrogation de l’arrêté
-du Conseil fédéral du
-16.4.2003
 
 32
 
@@ -2888,13 +2884,10 @@ E 7001 (C)
 Generalsekretariat des EVD:
 Zentrale Ablage
 
-E 7110 (–)
+E 7001 (C)
 
-Handelsabteilung: Zentrale Ablage
-
-E 7110 (–)
-
-Handelsabteilung: Zentrale Ablage
+Generalsekretariat des EVD:
+Zentrale Ablage
 
 E 7110 (–)
 
@@ -2904,6 +2897,15 @@ E 7110 (–)
 
 Handelsabteilung: Zentrale Ablage
 
+E 7110 (–)
+
+Handelsabteilung: Zentrale Ablage
+
+Référence: 1612.49 en
+1984/200
+Jusqu’à l’abrogation de l’arrêté
+du Conseil fédéral du
+16.4.2003
 Référence: 1612.59 en
 1982/118
 Jusqu’à l’abrogation de l’arrêté
@@ -2918,7 +2920,8 @@ Référence: 1612.63 en
 Jusqu’à l’abrogation de l’arrêté
 du Conseil fédéral du
 16.4.2003
-Référence: 2310.1 en 1982/115
+Référence: 2310.1 en
+1982/115; 1987/102
 Jusqu’à l’abrogation de l’arrêté
 du Conseil fédéral du
 16.4.2003
@@ -2943,13 +2946,6 @@ Référence: 840.7 en 1972/32,
 1979/14, 1980/63, 1981/41,
 1982/108, 1983/13, 1985/97,
 1986/24
-Jusqu’à l’abrogation de l’arrêté
-du Conseil fédéral du
-16.4.2003
-Référence: 841.8 en 1970/304,
-1973/41, 1977/9, 1980/63,
-1981/41, 1982/108, 1983/13,
-1984/70, 1985/97, 1986/24
 Jusqu’à l’abrogation de l’arrêté
 du Conseil fédéral du
 16.4.2003
@@ -2998,6 +2994,13 @@ E 7110 (–)
 
 Handelsabteilung: Zentrale Ablage
 
+Référence: 841.8 en 1970/304,
+1973/41, 1977/9, 1980/63,
+1981/41, 1982/108, 1983/13,
+1984/70, 1985/97, 1986/24
+Jusqu’à l’abrogation de l’arrêté
+du Conseil fédéral du
+16.4.2003
 Référence: 842/842.0 en
 1972/32, 1973/41, 1974/31,
 1975/31, 1976/21, 1977/9,
@@ -3041,12 +3044,6 @@ Référence: 870 en 1974/31,
 Jusqu’à l’abrogation de l’arrêté
 du Conseil fédéral du
 16.4.2003
-Référence: 871.4 en 1973/41,
-1974/31, 1975/31, 1980/63,
-1981/41, 1984/70, 1987/20
-Jusqu’à l’abrogation de l’arrêté
-du Conseil fédéral du
-16.4.2003
 
 34
 
@@ -3059,6 +3056,10 @@ Cote du fonds
 Désignation officielle du fonds
 
 Remarques
+
+E 7110 (–)
+
+Handelsabteilung: Zentrale Ablage
 
 E 7110 (–)
 
@@ -3092,6 +3093,12 @@ Eidgenössisches Amt für Wasserwirtschaft: Flussbau und Talsperren
 Kommission für militärische Landesverteidigung 1955–1995
 Aktenkommission «Kinder der Landstrasse»: Zentrale Ablage
 
+Référence: 871.4 en 1973/41,
+1974/31, 1975/31, 1980/63,
+1981/41, 1984/70, 1987/20
+Jusqu’à l’abrogation de l’arrêté
+du Conseil fédéral du
+16.4.2003
 Référence: 872.1 en 1970/304,
 1972/32, 1973/41, 1974/31,
 1975/31, 1976/21, 1977/9,
