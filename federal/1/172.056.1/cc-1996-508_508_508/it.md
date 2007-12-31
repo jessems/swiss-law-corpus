@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/508_508_508"
 title: "Legge federale del 16 dicembre 1994 sugli acquisti pubblici (LAPub)"
 short: "LAPub"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20070101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sugli acquisti pubblici
 
 172.056.1
 
-del 16 dicembre 1994 (Stato 27 dicembre 2006)
+del 16 dicembre 1994 (Stato 1° gennaio 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 85 numero 1 della Costituzione federale1;
@@ -221,12 +221,10 @@ Posta svizzera appaltano in esecuzione delle loro attività di trasporto passegg
 
 Nuovo testo giusta il n. 3 dell’all. alla L sull’organizzazione delle poste del
 30 apr. 1997, in vigore dal 1° gen. 1998 (RS 783.1).
-Per l’anno 2007 questi valori soglia ammontano rispettivamente a 248 950 franchi per
+Per l’anno 2008 questi valori soglia ammontano rispettivamente a 248 950 franchi per
 forniture, a 248 950 franchi per prestazioni di servizi, a 9,575 milioni di franchi per opere
-edili ed a 766 000 franchi per forniture e servizi su incarico di un committente o per
-commesse che i servizi automobilistici della Posta Svizzera appaltano per esercitare in
-Svizzera la loro attività nel settore del trasporto passeggeri (art. 1 dell’O del DFE del
-30 nov. 2006 – RS 172.056.12).
+edili ed a franchi 766 000 franchi per forniture e servizi su incarico di un committente,
+giusta la lett. d (art. 1 dell’O del DFE del 26 nov. 2007 – RS 172.056.12).
 
 3
 

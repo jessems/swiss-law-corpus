@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/508_508_508"
 title: "Bundesgesetz vom 16. Dezember 1994 über das öffentliche Beschaffungswesen (BöB)"
 short: "BöB"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20070101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Bundesgesetz
 
 172.056.1
 
-vom 16. Dezember 1994 (Stand am 27. Dezember 2006)
+vom 16. Dezember 1994 (Stand am 1. Januar 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 85 Ziffer 1 der Bundesverfassung1,
@@ -111,8 +111,7 @@ Strafanstalten;
 
 b.
 
-Aufträge, die im Rahmen von Agrar- oder Ernährungshilfsprogrammen
-erteilt werden;
+Aufträge, die im Rahmen von Agrar- oder Ernährungshilfsprogrammen erteilt werden;
 
 c.
 
@@ -163,8 +162,7 @@ Ausländische Anbieter und Anbieterinnen
 Dieses Gesetz ist anwendbar auf Angebote von Anbietern und Anbieterinnen aus:
 a.
 
-den Vertragsstaaten des GATT-Übereinkommens über das öffentliche
-Beschaffungswesen, soweit diese Staaten Gegenrecht gewähren;
+den Vertragsstaaten des GATT-Übereinkommens über das öffentliche Beschaffungswesen, soweit diese Staaten Gegenrecht gewähren;
 
 b.
 
@@ -180,15 +178,13 @@ Begriffe
 
 a.
 
-Lieferauftrag: Vertrag zwischen der Auftraggeberin und einem Anbieter
-oder einer Anbieterin über die Beschaffung beweglicher Güter, namentlich
+Lieferauftrag: Vertrag zwischen der Auftraggeberin und einem Anbieter oder einer Anbieterin über die Beschaffung beweglicher Güter, namentlich
 durch Kauf, Leasing, Miete, Pacht oder Mietkauf;
 
 b.
 
-Dienstleistungsauftrag: Vertrag zwischen der Auftraggeberin und einem
-Anbieter oder einer Anbieterin über die Erbringung einer Dienstleistung
-nach Anhang 1 Annex 4 des GATT-Übereinkommens;
+Dienstleistungsauftrag: Vertrag zwischen der Auftraggeberin und einem Anbieter oder einer Anbieterin über die Erbringung einer Dienstleistung nach
+Anhang 1 Annex 4 des GATT-Übereinkommens;
 
 c.
 
@@ -276,8 +272,9 @@ Die Auftraggeberin achtet in allen Phasen des Verfahrens auf die Gleichbehandlun
 
 Fassung gemäss Anhang Ziff. 3 des Postorganisationsgesetzes vom 30. April 1997,
 in Kraft seit 1. Jan. 1998 (SR 783.1).
-Für das Jahr 2007 betragen die Schwellenwerte 248 950 Fr. bei Lieferungen und Dienstleistungen, 9,575 Millionen Fr. bei Bauwerken und 766 000 Fr. bei Organisationen nach
-Art. 2 Abs. 2 (Art. 1 der V des EVD vom 30. Nov. 2006 – SR 172.056.12).
+Für das Jahr 2008 betragen die Schwellenwerte 248 950 Fr. bei Lieferungen und Dienstleistungen, 9,575 Millionen Fr. bei Bauwerken und 766 000 Fr. bei Lieferungen und
+Dienstleistungen nach Art. 2 Abs. 2 (Art. 1 der V des EVD vom 26. Nov. 2007 – SR
+172.056.12).
 
 Öffentliches Beschaffungswesen - BG
 
@@ -293,15 +290,12 @@ gewährleisten. Massgebend sind die Bestimmungen am Ort der Leistung.
 c.
 
 Sie vergibt den Auftrag nur an Anbieter oder Anbieterinnen, welche für jene
-Arbeitnehmer und Arbeitnehmerinnen, die Leistungen in der Schweiz
-erbringen, die Gleichbehandlung von Frau und Mann in Bezug auf die Lohngleichheit gewährleisten.
+Arbeitnehmer und Arbeitnehmerinnen, die Leistungen in der Schweiz erbringen, die Gleichbehandlung von Frau und Mann in Bezug auf die Lohngleichheit gewährleisten.
 
 d.
 
-Sie wahrt den vertraulichen Charakter sämtlicher vom Anbieter oder der
-Anbieterin gemachten Angaben. Vorbehalten bleiben die nach der
-Zuschlagserteilung zu publizierenden Mitteilungen und die im Rahmen von
-Artikel 23 Absätze 2 und 3 zu erteilenden Auskünfte.
+Sie wahrt den vertraulichen Charakter sämtlicher vom Anbieter oder der Anbieterin gemachten Angaben. Vorbehalten bleiben die nach der Zuschlagserteilung zu publizierenden Mitteilungen und die im Rahmen von Artikel 23
+Absätze 2 und 3 zu erteilenden Auskünfte.
 
 2 Der Auftraggeberin steht das Recht zu, die Einhaltung der Arbeitsschutzbestim-
 
@@ -314,8 +308,7 @@ Eignungskriterien
 
 1 Die Auftraggeberin kann die Anbieter und Anbieterinnen auffordern, einen Nach-
 
-weis ihrer finanziellen, wirtschaftlichen und technischen Leistungsfähigkeit zu
-erbringen. Sie stellt dazu Eignungskriterien auf.
+weis ihrer finanziellen, wirtschaftlichen und technischen Leistungsfähigkeit zu erbringen. Sie stellt dazu Eignungskriterien auf.
 2 Sie gibt die Eignungskriterien und die erforderlichen Nachweise in der Ausschrei-
 
 bung oder in den Ausschreibungsunterlagen bekannt.
@@ -450,12 +443,10 @@ Art. 19
 
 Formvorschriften
 
-1 Die
+1 Die Anbieter und Anbieterinnen müssen ihre Anträge auf Teilnahme und ihr An-
 
-Anbieter und Anbieterinnen müssen ihre Anträge auf Teilnahme und ihr
-Angebot schriftlich, vollständig und fristgerecht einreichen. Anträge auf Teilnahme
-am Verfahren können auch per Telegramm, Telex oder Telefax eingereicht werden.
-
+gebot schriftlich, vollständig und fristgerecht einreichen. Anträge auf Teilnahme am
+Verfahren können auch per Telegramm, Telex oder Telefax eingereicht werden.
 2 Der Bundesrat kann Ausnahmen vorsehen.
 3 Die Auftraggeberin schliesst Angebote und Anträge auf Teilnahme mit wesent-
 
@@ -472,8 +463,7 @@ es wird in der Ausschreibung darauf hingewiesen; oder
 
 b.
 
-kein Angebot erscheint als das wirtschaftlich günstigste nach Artikel 21
-Absatz 1.
+kein Angebot erscheint als das wirtschaftlich günstigste nach Artikel 21 Absatz 1.
 
 2 Der Bundesrat regelt das Verfahren nach den Grundsätzen der Vertraulichkeit, der
 
@@ -546,10 +536,9 @@ e.
 
 die ausschlaggebenden Merkmale und Vorteile des berücksichtigten Angebotes.
 
-3 Die
+3 Die Auftraggeberin muss Informationen nach Absatz 2 nicht liefern, wenn da-
 
-Auftraggeberin muss Informationen nach Absatz 2 nicht liefern, wenn
-dadurch:
+durch:
 a.
 
 gegen Bundesrecht verstossen oder öffentliche Interessen verletzt würden;
@@ -736,11 +725,9 @@ SR 170.32
 deren Verfügung ist die Beschwerde an das Bundesverwaltungsgericht
 zulässig.15
 
-3 Das
+3 Das Schadenersatzbegehren muss spätestens ein Jahr nach Feststellung der Rechts-
 
-Schadenersatzbegehren muss spätestens ein Jahr nach Feststellung der
-Rechtswidrigkeit im Verfahren nach Artikel 32 Absatz 2 oder Artikel 33 eingereicht
-werden.
+widrigkeit im Verfahren nach Artikel 32 Absatz 2 oder Artikel 33 eingereicht werden.
 
 6. Abschnitt: Schlussbestimmungen
 Art. 36
@@ -757,8 +744,7 @@ Art. 37
 Dieses Gesetz findet auf sämtliche geplanten Aufträge Anwendung, die nach seinem
 Inkrafttreten ausgeschrieben werden oder, falls die Aufträge ohne Ausschreibung
 vergeben werden, über die vor dem Inkrafttreten noch kein Vertrag geschlossen
-wurde. Die übrigen Verfahren richten sich nach altem Recht und sind für die
-Berechnung des Schwellenwertes nicht massgebend.
+wurde. Die übrigen Verfahren richten sich nach altem Recht und sind für die Berechnung des Schwellenwertes nicht massgebend.
 Art. 38
 
 Referendum und Inkrafttreten
