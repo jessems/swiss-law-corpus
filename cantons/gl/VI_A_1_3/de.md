@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI A/1/3"
 title: "Gesetz über den Finanzhaushalt der Gemeinden"
 lang: "de"
-version: "2003-07-01"
-source: "https://www.lexfind.ch/tolv/33295/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/33298/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6797"
 format: "pdf"
 ---
@@ -26,13 +26,12 @@ Inhalt
 Dieses Gesetz regelt den Finanzhaushalt, insbesondere die
 Führung von Voranschlag, Jahresrechnung und Finanzplan, die
 Gewährung und Verwendung der Kredite sowie die haushaltrechtliche Zusammenarbeit der Gemeinden untereinander.
-Art. 2
+Art. 2 *
 
 Geltungsbereich
 
 Dieses Gesetz gilt für:
-a. die Ortsgemeinden, die Tagwen, die Schulgemeinden und
-die Fürsorgegemeinden;
+a. die Ortsgemeinden, die Tagwen und die Schulgemeinden;
 b. die Zweckverbände;
 c. die Anstalten der Gemeinden und Zweckverbände.
 
@@ -55,16 +54,17 @@ Rechnungsführung von
 Ortsgemeinde
 und Tagwen
 
-1
+1 Ortsgemeinde und Tagwen führen in der Regel eigene Rech-
 
-Ortsgemeinde und Tagwen führen in der Regel eigene Rechnungen.
-2 Sie können eine gemeinsame Rechnung führen, wenn beide
+nungen.
+2
+Sie können eine gemeinsame Rechnung führen, wenn beide
 Gemeindeordnungen dies zulassen.
 1)
 
 GS I A/1/1
 
-1. 7. 2003 – 28
+1. 7. 2007– 32
 
 1
 
@@ -77,10 +77,12 @@ Gemeindehaushaltgesetz
 Tagwensversammlung den Voranschlag festsetzen und die
 Rechnung genehmigen.
 Art. 5 *
-Vorsteherschaften von Orts-, Schul- und FürsorgeGegenseitige
-Information und gemeinde informieren sich gegenseitig über die finanzielle
-Abstimmung
-Situation ihrer Gemeinden.
+1 Die Vorsteherschaften von Orts- und Schulgemeinde informie-
+
+Gegenseitige
+Information und ren sich gegenseitig über die finanzielle Situation ihrer GemeinAbstimmung
+
+den.
 2 Sie verständigen sich mindestens einmal jährlich über die Verteilung der Gemeindesteuerzuschläge, welche sie nach Artikel
 202 des Steuergesetzes1) erheben dürfen.
 3
@@ -89,8 +91,6 @@ sich zudem über die zukünftige Entwicklung ihrer Haushalte ab
 und koordinieren ihre Finanzpläne. Sie stimmen insbesondere
 ihre Investitionsplanungen so aufeinander ab, dass die Investitionen der beiden Gemeinden zusammen einen möglichst
 gleichmässigen Verlauf nehmen.
-1 Die
-
 Art. 6 *
 1 Vermag
 
@@ -98,23 +98,21 @@ ein Tagwen seine öffentlichen Aufgaben nicht aus
 Kraft vollständig zu erfüllen, so muss ihn die Ortsgemeinde, soweit erforderlich, unterstützen. Entsprechende
 Aufwendungen der Ortsgemeinde sind aus allfälligen Ertragsüberschüssen oder aus anderweitig erworbenem Vermögen
 des Tagwens zurückzuzahlen.
-2 Ist die Schul- oder Fürsorgegemeinde eine Defizitgemeinde
-im Sinne des kantonalen Finanzausgleichsrechts oder vermag
-eine Ortsgemeinde ihre öffentlichen Aufgaben nicht aus eigener
-Kraft vollständig zu erfüllen, so haben ihr die zugehörigen
-Gemeinden die nicht benötigten Steuerzuschlagsprozente
-abzutreten. Als nicht benötigt gelten Steuerzuschlagsprozente,
-die zu einem Vorschlag führen oder zusätzliche Abschreibungen im Sinne der kantonalen Finanzhaushaltverordnung ermöglichen, durch welche das Nettovermögen der Gemeinde einen
-nach Einwohnern abgestuften Grenzbetrag übersteigt. Der
-Landrat legt die Grenzbeträge durch Verordnung fest und regelt
-dabei die Anrechnung von Landreserven am Nettovermögen. Er
-bestimmt für Ortsgemeinde und Tagwen einen Gesamtbetrag;
-er trägt der besonderen Lage von zusammengelegten Gemeinden Rechnung.
+2 Ist die Schulgemeinde eine Defizitgemeinde im Sinne des
+kantonalen Finanzausgleichsrechts oder vermag eine Ortsgemeinde ihre öffentlichen Aufgaben nicht aus eigener Kraft
+vollständig zu erfüllen, so haben ihr die zugehörigen Gemeinden die nicht benötigten Steuerzuschlagsprozente abzutreten.
+Als nicht benötigt gelten Steuerzuschlagsprozente, die zu
+einem Vorschlag führen oder zusätzliche Abschreibungen im
+Sinne der kantonalen Finanzhaushaltverordnung ermöglichen,
+durch welche das Nettovermögen der Gemeinde einen nach
+Einwohnern abgestuften Grenzbetrag übersteigt. Der Landrat
+legt die Grenzbeträge durch Verordnung fest und regelt dabei
+die Anrechnung von Landreserven am Nettovermögen. Er bestimmt für Ortsgemeinde und Tagwen einen Gesamtbetrag; er
+trägt der besonderen Lage von zusammengelegten Gemeinden
+Rechnung.
 3
-Verbleibt einer Schul- oder Fürsorgegemeinde trotz Verteilung
-des Steuerertrages gemäss Absatz 2 ein Defizit im Sinne des
-kantonalen Finanzausgleichsrechts oder einer Ortsgemeinde
-ein Finanzbedarf zur Aufgabenerfüllung, so haben sie die zuge-
+Verbleibt einer Schulgemeinde trotz Verteilung des Steuerertrages gemäss Absatz 2 ein Defizit im Sinne des kantonalen
+Finanzausgleichsrechts oder einer Ortsgemeinde ein Finanzbedarf zur Aufgabenerfüllung, so haben sie die zugehörigen
 
 Gegenseitige
 Unterstützungs- eigener
@@ -130,9 +128,9 @@ Gemeindehaushaltgesetz
 
 VI A/1/3
 
-hörigen Gemeinden aus ihrem Vermögen zu unterstützen,
-soweit dieses den vom Landrat festgelegten Grenzbetrag
-gemäss Absatz 2 übersteigt.
+Gemeinden aus ihrem Vermögen zu unterstützen, soweit dieses
+den vom Landrat festgelegten Grenzbetrag gemäss Absatz 2
+übersteigt.
 4 In Linthal sind die Absätze 1 und 3 auf die Tagwen Dorf, Matt
 und Ennetlinth im Verhältnis der Anzahl ihrer Tagwensbürgerinnen und Tagwensbürger anwendbar.
 5 Der Landrat legt durch Verordnung fest, an welche Gemeinde
@@ -172,7 +170,7 @@ sowie
 c. grundsätzlich eines Voranschlagskredits (Art. 11).
 1) GS II E/2
 
-1. 7. 2003 – 28
+1. 7. 2007– 32
 
 3
 
@@ -280,12 +278,10 @@ Zu diesem Zweck werden der Finanzplan, der Voranschlag, die
 Jahresrechnung und die Kontrolle der Verpflichtungskredite
 geführt.
 Art. 16
-1
+1 Spezialfinanzierungen
 
-b. Spezialfinan- Spezialfinanzierungen sind durch Beschluss der Stimmbezierungen
-rechtigten oder der Delegiertenversammlung für einen bestimm-
-
-ten Zweck gebundene Mittel zur Erfüllung einer besonderen
+sind durch Beschluss der Stimmbeb. Spezialfinanzierungen
+rechtigten oder der Delegiertenversammlung für einen bestimmten Zweck gebundene Mittel zur Erfüllung einer besonderen
 öffentlichen Aufgabe.
 2
 Verpflichtungen für Spezialfinanzierungen sind zu verzinsen,
@@ -368,7 +364,8 @@ bestimmten Summe für einen bestimmten Zweck finanzielle
 Verpflichtungen einzugehen.
 2 Der Verpflichtungskredit ist entweder Objekt-, Rahmen- oder
 Zusatzkredit.
-3 Er ist einzuholen, wenn über das laufende Voranschlagsjahr
+3
+Er ist einzuholen, wenn über das laufende Voranschlagsjahr
 hinaus wirkende Verpflichtungen eingegangen werden sollen,
 namentlich für:
 a. eigene Investitionen,
@@ -377,19 +374,16 @@ c. Eventualverpflichtungen wie Bürgschaften und sonstige
 Gewährleistungen.
 4 Die jährlichen Fälligkeiten sind brutto im Voranschlag einzustellen.
 Art. 23
-1 Der
-
 Objektkredit
 
-Objektkredit ist ein Verpflichtungskredit für ein Einzelvorhaben, insbesondere ein Investitionsvorhaben.
+Der Objektkredit ist ein Verpflichtungskredit für ein Einzelvorhaben, insbesondere ein Investitionsvorhaben.
 
 Rahmenkredit
 
 1
 
 Der Rahmenkredit ist ein Verpflichtungskredit für ein Programm.
-2
-Die Vorsteherschaft entscheidet über die Aufteilung des Rahmenkredites auf die einzelnen Vorhaben, soweit sie dazu von
+2 Die Vorsteherschaft entscheidet über die Aufteilung des Rahmenkredites auf die einzelnen Vorhaben, soweit sie dazu von
 den Stimmberechtigten oder der Delegiertenversammlung
 ermächtigt worden ist.
 
@@ -404,10 +398,9 @@ Zeigt sich während der Ausführung des Vorhabens, dass der
 Verpflichtungskredit nicht ausreicht, muss vor dem Eingehen
 neuer Verpflichtungen bei den Stimmberechtigten bzw. der
 Delegiertenversammlung ein Zusatzkredit eingeholt werden.
-2
-Teuerungsbedingte Mehrkosten gelten nur dann als mit dem
+2 Teuerungsbedingte Mehrkosten gelten nur dann als mit dem
 Verpflichtungskredit bewilligt, wenn dieser mit einer Preisstandsklausel versehen ist.
-1. 7. 2003 – 28
+1. 7. 2007– 32
 
 7
 
@@ -428,12 +421,10 @@ Ein Verpflichtungskredit verfällt, wenn sein Zweck erreicht ist
 oder das Vorhaben aufgegeben wird.
 
 7. Kapitel: Finanzplan
-Finanzplan
-
 Art. 27
 Orts- und Schulgemeinden erstellen periodisch einen
 mehrjährigen Finanzplan und berichten der Gemeindeversammlung über dessen Verwirklichung und die erforderlichen
-Aenderungen.
+Änderungen.
 2 Der Finanzplan ist in dem Jahr, in dem er erstellt wird, zusammen mit dem Voranschlag der Gemeindeversammlung zur
 Kenntnis zu bringen.
 3
@@ -441,7 +432,7 @@ Die Verordnung bestimmt das Nähere über das Verfahren und
 den Inhalt.
 1 Die
 
-8. Kapitel: Uebergangs- und Schlussbestimmungen
+8. Kapitel: Übergangs- und Schlussbestimmungen
 Ausführungsbestimmungen
 
 Inkrafttreten
@@ -459,15 +450,28 @@ Dieses Gesetz tritt auf den 1. Juli 1994 in Kraft.
 nach den Vorschriften dieses Gesetzes zu gestalten.
 1
 
-Aenderung des Gesetzes:
+Änderungen des Gesetzes:
 LG 4. Mai 2003
 (SBE 8. Bd. Heft 8 S. 445)
-Art. 4 (neue Marginalie), 5, 6 in Kraft ab 1. Juli 2003
+Art. 4 (neue Marginalie), (5), (6) in Kraft ab 1. Juli 2003
 Bei der gesetzlichen Defizitdeckung werden erstmals die Schul- und Fürsorgerechnungen 2004 nach
 Massgabe des neuen Rechts behandelt. Massgebend für die vermögensrechtlichen Verhältnisse der
 Gemeinden ist der Stand am 31. Dezember 2004.
-1)
+1) GS VI A/1/3/1
 
 8
 
-GS VI A/1/3/1
+Gemeindehaushaltgesetz
+LG 6. Mai 2006
+
+1. 7. 2007– 32
+
+VI A/1/3
+
+(SBE 10. Bd. Heft 5 S. 316)
+Art. 2 Bst. a, 5 Abs. 1, 6 Abs. 2 und 3 in Kraft ab
+1. Januar 2008; Übergangsbestimmungen s. SBE
+10. Bd. Heft 5 S. 321 (Kantonalisierung Sozial- und
+Vormundschaftswesen)
+
+9
