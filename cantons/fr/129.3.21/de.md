@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "129.3.21"
 title: "Beschluss betreffend die Festsetzung des Rangs der untergeordneten Behörden bei den öffentlichen Feierlichkeiten"
 lang: "de"
-version: "1996-07-01"
-source: "https://www.lexfind.ch/tolv/19445/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/19448/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4508"
 format: "pdf"
 ---
@@ -37,7 +37,7 @@ richterlichen und Polizeibehörden folgendermassen festgesetzt:
 – die Mitglieder der Gemeinderäte.
 Art. 2
 In der Stadt Freiburg nimmt der Staatsanwalt den Rang unmittelbar nach
-dem Kantonsgericht und dem Verwaltungsgericht ein.
+dem Kantonsgericht ein.
 
 1
 
