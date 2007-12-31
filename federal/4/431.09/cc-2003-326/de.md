@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/326"
 title: "Verordnung vom 25. Juni 2003 über die Gebühren und Entschädigungen für statistische Dienstleistungen von Verwaltungseinheiten des Bundes"
 short: "GebVO St"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/326/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-326-20070101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/326/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-326-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Gebühren und Entschädigungen für statistische
 Dienstleistungen von Verwaltungseinheiten des Bundes
-vom 25. Juni 2003 (Stand am 5. Dezember 2006)
+vom 25. Juni 2003 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absatz 2 und 21 des Bundesstatistikgesetzes vom
@@ -56,7 +56,24 @@ Forschungs-, Analyse- und Beratungsaufgaben (Art. 19 Abs. 3 BStatG);
 f.
 
 Bewilligungen für die Verwendung von statistischen Ergebnissen zu
-Erwerbszwecken (Art. 20 Abs. 2 BStatG).
+Erwerbszwecken (Art. 20 Abs. 2 BStatG);
+
+g.2 Verwendung der Informations- und Kommunikationsplattform Sedex für
+Dienstleistungen ausserhalb der Registerharmonisierung (Art. 4 Abs. 2
+BStatG).
+
+AS 2003 2197
+1
+SR 431.01
+2
+Eingefügt durch Anhang Ziff. 6 der Registerharmonisierungsverordnung vom 21. Nov.
+2007, in Kraft seit 1. Jan. 2008 (SR 431.021).
+
+1
+
+431.09
+
+Statistik
 
 Art. 2
 
@@ -68,17 +85,7 @@ Artikel 1 beansprucht. Eine Entschädigung muss bezahlen, wer eine solche Dienst
 2 Sind für eine Dienstleistung mehrere Personen gebührenpflichtig, so haften sie
 
 solidarisch.
-
-AS 2003 2197
-1
-SR 431.01
-
-1
-
-431.09
 Art. 3
-
-Statistik
 
 Rechnungsstellung und Voranschlag
 
@@ -94,7 +101,7 @@ Vorauszahlung
 
 Die Verwaltungseinheiten können von den Gebührenpflichtigen in begründeten
 Fällen (z. B. Wohnsitz im Ausland, Zahlungsrückstände) die Vorauszahlung verlangen.
-Art. 52
+Art. 53
 
 Gebührenverfügung
 
@@ -125,7 +132,7 @@ Verjährung
 
 Gebührenforderung bei den Pflichtigen geltend gemacht wird.
 
-2
+3
 
 2
 
@@ -271,10 +278,10 @@ werden.
 
 die nicht gewinnorientiert sind, kann die verfügende Verwaltungseinheit auf die
 Entschädigung verzichten.
-6 Das Verfahren richtet sich nach dem Bundesgesetz vom 20. Dezember 19683 über
+6 Das Verfahren richtet sich nach dem Bundesgesetz vom 20. Dezember 19684 über
 das Verwaltungsverfahren.
 
-3
+4
 
 4
 
@@ -365,7 +372,7 @@ unentgeltlich ab an:
 a.
 
 die Verwaltungseinheiten des Bundes nach Artikel 6 der Regierungs- und
-Verwaltungsorganisationsverordnung vom 25. November 19984;
+Verwaltungsorganisationsverordnung vom 25. November 19985;
 
 b.
 
@@ -422,15 +429,15 @@ gemeinnützige Organisationen, politische Parteien und politische Organisationen
 einem Zeitaufwand von zehn Stunden und mit einer Gebührenermässigung von
 20 Prozent für darüber hinausgehenden Zeitaufwand für:
 
-4
 5
+6
 
 6
 
 a.
 
 die Verwaltungseinheiten des Bundes nach Artikel 6 der Regierungs- und
-Verwaltungsorganisationsverordnung vom 25. November 19985;
+Verwaltungsorganisationsverordnung vom 25. November 19986;
 
 b.
 
@@ -505,14 +512,14 @@ Art. 23
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 30. Juni 19936 über die Gebühren für statistische Dienstleistungen von Verwaltungseinheiten des Bundes wird aufgehoben.
+Die Verordnung vom 30. Juni 19937 über die Gebühren für statistische Dienstleistungen von Verwaltungseinheiten des Bundes wird aufgehoben.
 Art. 24
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. August 2003 in Kraft.
 
-6
+7
 
 [AS 1993 2243, 1995 153 Anhang 1 Ziff. 3, 2000 667 1555 Art. 18]
 

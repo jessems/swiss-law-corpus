@@ -4,8 +4,8 @@ sr: "431.09"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/326"
 title: "Ordonnance du 25 juin 2003 sur les émoluments et indemnités perçus pour les prestations de services statistiques des unités administratives de la Confédération"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/326/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-326-20070101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/326/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-326-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ administratives de la Confédération
 
 431.09
 
-du 25 juin 2003 (Etat le 5 décembre 2006)
+du 25 juin 2003 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 2, et 21 de la loi fédérale du 9 octobre 1992 sur la statistique
@@ -58,9 +58,25 @@ travaux de recherche et d’analyse, conseils (art. 19, al. 3, LSF)
 f.
 
 autorisation d’utiliser des résultats statistiques à des fins lucratives (art. 20,
-al. 2, LSF).
+al. 2, LSF);
 
+g.2 utilisation de la plateforme centrale informatique et de communication sedex
+pour fournir des prestations en dehors de l’harmonisation des registres
+(art. 4, al. 2, LSF).
+
+RO 2003 2197
+1
+RS 431.01
+2
+Introduite par le ch. 6 de l’annexe à l’O du 21 nov. 2007 sur l’harmonisation de registres,
+en vigueur depuis le 1er janv. 2008 (RS 431.021).
+
+1
+
+431.09
 Art. 2
+
+Statistique
 
 Régime des émoluments et des indemnités
 
@@ -71,17 +87,6 @@ prestation à des fins commerciales.
 2 Si l’émolument d’une prestation est dû par plusieurs personnes, celles-ci en répon-
 
 dent solidairement.
-
-RO 2003 2197
-1
-RS 431.01
-
-1
-
-431.09
-
-Statistique
-
 Art. 3
 
 Facturation et devis
@@ -97,7 +102,7 @@ Paiement anticipé
 
 Les unités administratives peuvent, pour de justes motifs (domicile à l’étranger,
 arriérés, etc.), exiger de l’assujetti un paiement anticipé.
-Art. 52
+Art. 53
 
 Décision
 
@@ -128,6 +133,17 @@ Prescription
 
 vrer les émoluments dus.
 
+3
+
+2
+
+Nouvelle teneur selon le ch. II 29 de l’O du 8 nov. 2006 portant adaptation d’ordonnances
+du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
+1er janv. 2007 (RO 2006 4705).
+
+Prestations de services statistiques des unités administratives de la Confédération.
+Emoluments et indemnités
+
 Section 2
 
 Taux des émoluments
@@ -135,6 +151,8 @@ Taux des émoluments
 Art. 8
 
 Emoluments pour prestations de service hors ligne
+
+431.09
 
 1 Des émoluments pour prestations de service hors ligne sont perçus:
 
@@ -153,20 +171,7 @@ pour les débours au sens de l’art. 9.
 2 Les émoluments par unité d’information et les émoluments par unité de temps
 
 peuvent être calculés séparément ou globalement.
-2
-
-2
-
-Nouvelle teneur selon le ch. II 29 de l’O du 8 nov. 2006 portant adaptation d’ordonnances
-du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
-1er janv. 2007 (RO 2006 4705).
-
-Prestations de services statistiques des unités administratives de la Confédération.
-Emoluments et indemnités
-
 Art. 9
-
-431.09
 
 Débours
 
@@ -219,6 +224,13 @@ Adresses
 
 Les émoluments perçus pour des listes d’adresses et pour des adresses sur étiquettes
 sont calculés par adresse (voir annexe).
+
+3
+
+431.09
+
+Statistique
+
 Art. 12
 
 Rappels
@@ -240,12 +252,6 @@ Utilisation à des fins commerciales
 tion et est soumise au paiement d’une indemnité. L’autorisation peut être assortie de
 conditions et de charges. L’unité administrative qui fournit les prestations arrête la
 décision correspondante.
-3
-
-431.09
-
-Statistique
-
 2 La décision indique le montant de l’indemnité et fixe au moins les charges suivan-
 
 tes:
@@ -280,7 +286,7 @@ si les droits d’utilisation sont transmis à des institutions ou à des person
 lucratif.
 6 La procédure est régie par la loi fédérale du 20 décembre 1968 sur la procédure
 
-administrative3.
+administrative4.
 Art. 14
 
 Utilisation à des fins non commerciales
@@ -290,6 +296,15 @@ Utilisation à des fins non commerciales
 d’autorisation et est exempte d’indemnité.
 2 La source doit être indiquée de manière visible.
 
+4
+
+4
+
+RS 172.021
+
+Prestations de services statistiques des unités administratives de la Confédération.
+Emoluments et indemnités
+
 Section 4
 
 Exemption et réduction des émoluments
@@ -298,12 +313,9 @@ Art. 15
 
 Exemption des émoluments
 
+431.09
+
 Sont exempts d’émoluments:
-
-3
-
-4
-
 a.
 
 l’offre de base de publications distribuées en un exemplaire pour l’information du public (service public);
@@ -317,12 +329,6 @@ d’heure;
 c.
 
 une sélection de données diffusées sur Internet à titre de prestation de service rapide et aisément accessible;
-RS 172.021
-
-Prestations de services statistiques des unités administratives de la Confédération.
-Emoluments et indemnités
-
-431.09
 
 d.
 
@@ -366,13 +372,17 @@ Exemption des émoluments pour certains acquéreurs
 
 L’unité administrative compétente remet gratuitement un exemplaire des publications:
 
-4
+5
+
+431.09
+
+Statistique
 
 a.
 
 aux unités administratives de la Confédération au sens de l’art. 6 de
 l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et
-de l’administration4;
+de l’administration5;
 
 b.
 
@@ -402,14 +412,7 @@ h.
 
 aux journalistes.
 
-RS 172.010.1
-
-5
-
-431.09
 Art. 19
-
-Statistique
 
 Réduction des émoluments pour certains acquéreurs
 
@@ -438,7 +441,7 @@ travail supplémentaire:
 a.
 
 aux unités administratives de la Confédération au sens de l’art. 6 de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de
-l’administration5;
+l’administration6;
 
 b.
 
@@ -465,6 +468,19 @@ d’acquisition multiple ou d’utilisation multiple
 
 20 % est accordé à partir du deuxième exemplaire aux acquéreurs qui bénéficient
 d’une exemption ou d’une réduction des émoluments sur le premier exemplaire.
+5
+6
+
+6
+
+RS 172.010.1
+RS 172.010.1
+
+Prestations de services statistiques des unités administratives de la Confédération.
+Emoluments et indemnités
+
+431.09
+
 2 Pour l’utilisation multiple de données numérisées, les acquéreurs qui bénéficient
 
 d’une exemption ou d’une réduction d’émoluments sur le premier exemplaire d’une
@@ -476,26 +492,14 @@ Offices statistiques étrangers et organisations intergouvernementales
 L’unité administrative compétente remet un exemplaire des publications aux offices
 statistiques étrangers et aux organisations intergouvernementales conformément aux
 conventions d’échanges en vigueur.
-
-5
-
-6
-
-RS 172.010.1
-
-Prestations de services statistiques des unités administratives de la Confédération.
-Emoluments et indemnités
-
 Art. 22
-
-431.09
 
 Exemption et réduction des émoluments en cas de collaboration
 
 1 Les services administratifs cantonaux et communaux, les entreprises et les organi-
 
 sations qui fournissent gratuitement des données pour une statistique ou qui concourent à l’élaboration d’une statistique peuvent obtenir gratuitement une sélection des
-résultats de cette statistique.6
+résultats de cette statistique.7
 2 Les émoluments peuvent être supprimés :
 
 a.
@@ -520,15 +524,15 @@ Art. 23
 Abrogation du droit en vigueur
 
 L’ordonnance du 30 juin 1993 sur les émoluments pour les prestations de services
-statistiques des unités administratives fédérales7 est abrogée.
+statistiques des unités administratives fédérales8 est abrogée.
 Art. 24
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er août 2003.
 
-6
 7
+8
 
 RO 2004 2609
 [RO 1993 2243, 1995 153 annexe 1 ch. 3, 2000 667 1555 art. 18]
