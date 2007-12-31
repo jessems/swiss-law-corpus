@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.261"
 title: "Verordnung über die Steuerbefreiung juristischer Personen"
 lang: "fr"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/109683/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/109696/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20579"
 format: "pdf"
 ---
@@ -15,19 +15,19 @@ format: "pdf"
 Ordonnance
 sur l'exonération de l'impôt des personnes morales (OEI)
 Le Conseil-exécutif du canton de Berne,
-vu l'article 111, lettre a de la loi du 21 mai 2000 sur les impôts (LI) [RSB 661.11] ,
+vu l'article 111, lettre a de la loi du 21 mai 2000 sur les impôts (LI) [RSB 661.11],
 sur proposition de la Direction des finances,
 arrête:
 1. Champ d'application
 Art. 1
 La présente ordonnance règle les conditions et la procédure d'exonération fiscale des personnes morales
-selon l'article 83, alinéa 1, lettres d, e, f, g, h, i et m de la loi sur les impôts [RSB 661.11] .
+selon l'article 83, alinéa 1, lettres d, e, f, g, h, i et m de la loi sur les impôts [RSB 661.11].
 2. Personnes morales exonérées de l'impôt
 Art. 2
 Eglises nationales, paroisses et communautés israélites
 1 Les Eglises nationales reconnues, les paroisses et les communautés israélites (art. 121, al. 1, 125 et
 
-126, al. 1 de la Constitution du canton de Berne du 6 juin 1993 [RSB 101.1] ) sont exonérées de l'impôt sur
+126, al. 1 de la Constitution du canton de Berne du 6 juin 1993 [RSB 101.1]) sont exonérées de l'impôt sur
 le bénéfice et la fortune directement affectés à l'accomplissement de leurs tâches légales au sens de la
 législation sur les cultes. L'article 13, alinéa 3 s'applique par analogie.
 2 Le reste du bénéfice est assujetti à l'impôt sur le bénéfice et tous les autres éléments de la fortune ou du
@@ -53,38 +53,23 @@ d'invalidité ou de chômage.
 3 Les prestations d'assistance au sens de l'alinéa 2 sont des prestations servant à couvrir les dépenses
 
 d'entretien courant.
-4 En principe, la somme des prestations de la prévoyance professionnelle (vieillesse, survivants et
+4 ... [Abrogé le 17. 10. 2007]
+5 ... [Abrogé le 17. 10. 2007]
 
-invalidité) et des prestations des assurances sociales régies par le droit fédéral ne doit pas excéder le
-montant du dernier revenu de l'activité lucrative. Les prestations en capital ne doivent pas dépasser la
-valeur actuelle des rentes.
-5 En principe, le revenu soumis à cotisation ne doit pas excéder le revenu de l'activité lucrative. Lorsque le
-
-preneur ou la preneuse de prévoyance est assurée auprès de plusieurs institutions de prévoyance
-professionnelle, il est tenu compte de l'ensemble du revenu soumis à cotisation.
 Art. 5
-3. Ordre des personnes bénéficiaires
-
-L'ordre des personnes bénéficiaires est le suivant:
-a
-b
-
-en cas de survie, le preneur ou la preneuse de prévoyance;
-en cas de décès de celui-ci ou de celle-ci, les héritiers légaux, l'épouse divorcée, ainsi que les
-personnes à la charge du preneur ou de la preneuse de prévoyance ou en recevant une aide
-substantielle.
-
+... [Abrogé le 17. 10. 2007]
 Art. 6
 Activité de prévoyance
+
 1 L'institution de prévoyance déploie ses activités dès sa création.
 2 Elle conclut des assurances ou s'affilie à des assurances existantes à la fois comme preneuse
 
 d'assurance et comme bénéficiaire.
 Art. 7
 5. Statuts et règlements
-1 Les droits et les obligations de tous les preneurs et preneuses de prévoyance et de toutes les personnes
+1 Les droits et les obligations de tous les preneurs et preneuses de prévoyance et de toutes les
 
-bénéficiaires sont fixés dans les statuts ou un règlement.
+personnes bénéficiaires sont fixés dans les statuts ou un règlement.
 2 Les prestations versées selon l'appréciation des organes de l'institution de prévoyance sont admises
 
 dans les limites de la prévoyance professionnelle telle qu'elle est définie à l'article 4.
@@ -102,13 +87,7 @@ comptes des réserves de cotisations et des fonds disponibles de la fondation pa
 
 peuvent être utilisés que pour les personnes bénéficiaires de cette entreprise.
 Art. 9
-7. Institutions ou plans de prévoyance multiples
-1 Une entreprise peut constituer des institutions de prévoyance spéciales ou prévoir, au sein d'une
-
-institution, des plans spéciaux de prévoyance offrant des systèmes de prestations divers pour des groupes
-déterminés de son personnel.
-2 Le personnel doit être réparti dans les divers groupes selon des critères objectifs.
-
+... [Abrogé le 17. 10. 2007]
 Art. 10
 Exonération pour utilité publique ou but de service public
 1. Unité publique
@@ -128,7 +107,6 @@ que leur bénéfice et leur capital soient exclusivement affectés à ces buts.
 3 L'exonération de l'impôt ne peut être accordée que si la tâche publique a été confiée à la personne
 
 morale en vertu d'un acte de droit public.
-
 Art. 12
 3. Dispositions communes
 1 Seules les personnes morales exerçant effectivement leur activité dans un but d'utilité publique ou de
@@ -145,21 +123,27 @@ public.
 
 intérêts lucratifs ou des activités d'entraide mutuelle ou dont le but est la recherche du profit poursuit un
 but entrepreneurial et ne peut pas être exonérée de l'impôt.
+
 Art. 13
 Communes et corporations bourgeoises
 1. Principe
 1 Les communes et corporations bourgeoises sont exonérées de l'impôt sur le bénéfice et la fortune qui,
 
 a
-b
-
-c
-d
 
 en vertu de la loi ou du règlement communal, sont affectés à l'exercice de la tutelle;
+
+b
+
 en vertu de la loi ou du règlement communal, sont affectés à l'assistance des indigents, c'est-àdire à l'apport de secours durables ou momentanés aux personnes nécessiteuses, ainsi qu'à la
 lutte contre les causes de la pauvreté;
+
+c
+
 sous forme de fonds bourgeois, servent à délivrer des bourses aux personnes nécessiteuses;
+
+d
+
 sous une autre forme, contribuent à l'accomplissement des tâches publiques du canton ou des
 communes.
 
@@ -188,7 +172,7 @@ imposables, à la fortune. Ce taux de capitalisation est d'un pour cent au moins
 Il est calculé uniquement jusqu'à la première décimale.
 3 Les prestations allouées sur le fonds bourgeois général, en principe imposable, au canton, à des
 
-communes (art. 247 LI [RSB 661.11] ) ou à des syndicats de communes, ainsi qu'à des institutions
+communes (art. 247 LI [RSB 661.11]) ou à des syndicats de communes, ainsi qu'à des institutions
 subventionnées dans une mesure notable par le canton ou les communes, sont des charges justifiées par
 l'usage commercial. Elles ne donnent toutefois pas droit à la déduction sur la fortune au sens de l'alinéa 2
 si elles ne remplissent pas les conditions qui y sont énoncées.
@@ -213,6 +197,7 @@ communales pendant quatre années consécutives.
 3 L'exonération n'est pas accordée aux associations constituées uniquement pour s'exprimer sur des
 
 questions ou des décisions ponctuelles ou lors de votations populaires.
+
 3. Procédure
 Art. 17
 Demande d'exonération de l'impôt
@@ -230,9 +215,9 @@ surveillance des fondations sont tenus de communiquer à l'Intendance cantonale 
 modification approuvée des statuts et des règlements.
 Art. 19
 Durée de l'exonération d'impôt
-1 La décision d'exonération vaut aussi pour les années fiscales ultérieures à moins d'une nouvelle décision
+1 La décision d'exonération vaut aussi pour les années fiscales ultérieures à moins d'une nouvelle
 
-divergente.
+décision divergente.
 2 L'exonération d'impôt est révoquée lorsque la personne morale ne remplit plus les conditions de
 
 l'exonération ou y contrevient. L'Intendance cantonale des impôts est habilitée à contrôler en tout temps le
@@ -250,11 +235,14 @@ Les actes législatifs suivants sont abrogés:
 (OIP) (RSB 661.262).
 Art. 21
 Entrée en vigueur
-La présente ordonnance entre en vigueur le 1 er janvier 2001.
+La présente ordonnance entre en vigueur le 1er janvier 2001.
 Berne, le 18 octobre 2000
-
 Au nom du Conseil-exécutif,
 la présidente: Andres
 le chancelier: Nuspliger
 Appendice
-18. 10. 2000 O ROB 00–93; en vigueur dès le 1. 1. 2001
+18.10.2000 O
+ROB 00–93; en vigueur dès le 1. 1. 2001
+Modification
+17.10.2007 O
+ROB 07–109; en vigueur dès le 1. 1. 2008
