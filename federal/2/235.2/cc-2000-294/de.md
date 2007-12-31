@@ -4,8 +4,8 @@ sr: "235.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/294"
 title: "Bundesgesetz vom 24. März 2000 über die Bearbeitung von Personendaten im Eidgenössischen Departement für auswärtige Angelegenheiten"
 lang: "de"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/294/20050701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-294-20050701-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/294/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-294-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Angelegenheiten
 
 235.2
 
-vom 24. März 2000 (Stand am 12. Juli 2005)
+vom 24. März 2000 (Stand am 1. Januar 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 164 Absatz 1 Buchstaben e und g der Bundesverfassung1,
@@ -104,6 +104,22 @@ b.
 Personen und deren Angehörige, für welche die Schweiz Schutzfunktionen
 übernimmt oder für welche sie den Schutz fremder Interessen wahrnimmt.
 
+2bis Die Daten über die Personen nach Absatz 2 Buchstabe a enthalten die Versichertennummer nach Artikel 50c des Bundesgesetzes vom 20. Dezember 19464 über die
+Alters- und Hinterlassenenversicherung zum Zweck des elektronischen Datenaustauschs zwischen amtlichen Personenregistern.5
+
+4
+5
+
+2
+
+SR 831.10; AS 2006 5259 (BBl 2006 5777)
+Eingefügt durch Anhang Ziff. 3 des Registerharmonisierungsgesetzes vom 23. Juni 2006,
+in Kraft seit 1. Jan. 2008 (SR 431.02).
+
+Bearbeitung von Personendaten im EDA
+
+235.2
+
 3 Die Datensammlungen können enthalten:
 
 a.
@@ -118,14 +134,7 @@ Hilfe und über administrative und strafrechtliche Verfolgungen und Sanktionen.
 4 Die Vertretungen und die zuständigen Stellen im Departement können einander die
 
 Daten nach Absatz 3 elektronisch übermitteln, sofern dies zur Erfüllung ihrer Aufgaben notwendig ist.
-
-2
-
-Bearbeitung von Personendaten im EDA
-
 Art. 5
-
-235.2
 
 Völkerrechtliche Verpflichtungen der Schweiz
 
@@ -188,6 +197,13 @@ Organisationen oder Institutionen nach Absatz 1 können die zuständigen Stellen
 Departement besonders schützenswerte Personendaten auch manuell bearbeiten,
 insbesondere Daten über Massnahmen der sozialen Hilfe und über administrative
 und strafrechtliche Massnahmen.
+
+3
+
+235.2
+
+Datenschutz
+
 4 Die zur Herstellung der Legitimationskarten benötigten Personendaten und die
 
 Fotografie der betroffenen Person können der Herstellerin oder dem Hersteller der
@@ -197,12 +213,10 @@ die Daten zur Erfüllung ihrer Aufgaben benötigen oder wenn die Daten zur Beile
 
 5
 
-3
+6 Die Versichertennummer nach Artikel 50c des Bundesgesetzes vom 20. Dezember
 
-235.2
+19466 über die Alters- und Hinterlassenenversicherung dient dem Zweck des elektronischen Datenaustauschs zwischen amtlichen Personenregistern.7
 Art. 6
-
-Datenschutz
 
 Ausführungsbestimmungen
 
@@ -236,18 +250,23 @@ Art. 7
 Referendum und Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Es tritt gleichzeitig mit dem Bundesgesetz vom 24. März 20004 über die Schaffung
+2 Es tritt gleichzeitig mit dem Bundesgesetz vom 24. März 20008 über die Schaffung
 
 und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten
 in Kraft.
 
-Datum des Inkrafttretens: 1. September 20005
+Datum des Inkrafttretens: 1. September 20009
+
+6
+7
+8
+9
 
 4
-5
 
-4
-
+SR 831.10; AS 2006 5259 (BBl 2006 5777)
+Eingefügt durch Anhang Ziff. 3 des Registerharmonisierungsgesetzes vom 23. Juni 2006,
+in Kraft seit 1. Jan. 2008 (SR 431.02).
 AS 2000 1891
 BRB vom 13. Juli 2000 (BBl 2000 2160).
 
@@ -257,34 +276,34 @@ Bearbeitung von Personendaten im EDA
 Anhang
 
 Änderung bisherigen Rechts
-1. Bundesgesetz vom 19. März 19766 über die internationale
+1. Bundesgesetz vom 19. März 197610 über die internationale
 Entwicklungszusammenarbeit und humanitäre Hilfe
 Ingress
 ...
 Art. 13a
 ...
 
-2. Bundesgesetz vom 21. März 19737 über Fürsorgeleistungen
+2. Bundesgesetz vom 21. März 197311 über Fürsorgeleistungen
 an Auslandschweizer
 Ingress
 ...
 Art. 17a
 ...
 
-3. Bundesbeschluss vom 24. März 19958 über die Zusammenarbeit
+3. Bundesbeschluss vom 24. März 199512 über die Zusammenarbeit
 mit den Staaten Osteuropas
 Ingress
 ...
 Art. 15a
 ...
 
-6
-7
-8
+10
+11
+12
 
 SR 974.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 SR 852.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 974.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+[AS 1998 868, 2000 1915 Anhang Ziff. 3. AS 2007 2387 Art. 20]
 
 5
 
