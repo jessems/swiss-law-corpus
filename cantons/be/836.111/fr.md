@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "836.111"
 title: "Arbeitsmarktverordnung"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/103837/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/103847/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19979"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Ordonnance
 sur le marché du travail (OMT)
 Le Conseil-exécutif du canton de Berne,
-vu les articles 31 et 35, alinéa 1 de la loi du 23 juin 2003 sur le marché du travail (LMT) [RSB 836.11] ,
+vu les articles 31 et 35, alinéa 1 de la loi du 23 juin 2003 sur le marché du travail (LMT) [RSB 836.11],
 sur proposition de la Direction de l'économie publique,
 arrête:
 1. Surveillance du travail et observation du marché du travail
@@ -25,21 +25,29 @@ Composition
 1 Les organisations d'employeurs habilitées à émettre des propositions sont:
 
 a
-b
-c
 
 l'Union cantonale des associations patronales bernoises,
+
+b
+
 l'Union du commerce et de l'industrie du canton de Berne,
+
+c
+
 l'Union cantonale bernoise des arts et métiers, PME bernoises.
 
 2 Les organisations d'employés habilitées à émettre des propositions sont:
 
 a
-b
-c
 
 l'Union syndicale du canton de Berne,
+
+b
+
 travail.suisse/Berne,
+
+c
+
 angestellte bern.
 
 3 Les directions concernées sont représentées par un collaborateur ou une collaboratrice de la Direction
@@ -57,38 +65,47 @@ Tâches
 1 La CCMT
 
 a
-b
-c
-d
-
-e
-f
 
 observe le marché du travail,
+
+b
+
 examine les cas signalés de sous-enchère abusive en matière de salaires et de conditions
 concernant la durée de travail, usuels dans la localité, la branche ou la profession
+
+c
+
 mène des procédures amiables,
+
+d
+
 propose, à l'attention du Conseil-exécutif ou de la Confédération, l'édiction de contrats-types de
 travail de durée déterminée, l'extension du champ d'application de conventions collectives ainsi
 que l'abrogation ou la modification des textes concernés,
+
+e
+
 conseille les offices régionaux de placement (ORP) et approuve les exceptions au travail
 convenable,
+
+f
+
 se prononce sur les projets-cadre annuels relatifs aux mesures de marché du travail.
 
 2 Parallèlement aux tâches relevant du droit fédéral selon l'alinéa 1, la CCMT prend position sur des
 
 mesures cantonales visant à favoriser et à maintenir un marché du travail équilibré et sur des règles
 fondamentales d'admission de personnes étrangères à l'activité lucrative.
-
 Art. 4
 Délégation de tâches
 La CCMT est habilitée à conclure des conventions-cadre qui réglementent, en particulier, la procédure
-d'exécution des mandats selon l'article 4 LMT [RSB 836.11] , leur étendue et l'indemnisation due.
+d'exécution des mandats selon l'article 4 LMT [RSB 836.11], leur étendue et l'indemnisation due.
 Art. 5
 Collaboration
 1 La CCMT collabore avec les commissions tripartites de la Confédération et d'autres cantons.
-2 Les comités institués par la CCMT peuvent collaborer avec les organes compétents des cantons voisins.
+2 Les comités institués par la CCMT peuvent collaborer avec les organes compétents des cantons
 
+voisins.
 Art. 6
 Secrétariat
 L'office de l'économie bernoise (beco) est chargé du secrétariat.
@@ -96,7 +113,7 @@ Art. 7
 Indemnisation
 1 Les membres de la CCMT sont indemnisés conformément à l'ordonnance du 2 juillet 1980 concernant
 
-les indemnités journalières et de déplacement des membres des commissions cantonales [RSB 152.256] .
+les indemnités journalières et de déplacement des membres des commissions cantonales [RSB 152.256].
 2 Les experts et les expertes, les personnes mandatées ainsi que les représentants ou les représentantes
 
 des employeurs et des employés au sein de la CCMT qui exercent une même fonction perçoivent
@@ -122,47 +139,17 @@ particuliers.
 l'économie privée pour des tâches comparables.
 1.3 Lutte contre le travail au noir
 Art. 10
-Définition
-Est réputé travail au noir,
-a
-b
-c
-
-l'emploi de travailleurs ou de travailleuses étrangers en violation des dispositions du droit des
-étrangers,
-l'emploi de travailleurs ou de travailleuses non déclarés aux assurances sociales obligatoires,
-l'exécution de travaux non déclarés par des travailleurs ou travailleuses qui touchent des
-prestations de l'assurance-chômage, d'une autre assurance sociale ou d'une assurance privée
-ainsi que l'emploi de ces travailleurs ou travailleuses par des employeurs qui connaissent ou
-auraient dû connaître leur situation,
-
-d
-e
-
-f
-g
-h
-
-l'exécution de travaux par des travailleurs ou des travailleuses, notamment durant leur temps
-libre, en violation d'une convention collective,
-l'exécution de travaux dans le cadre d'un rapport de travail auquel on a donné une dénomination
-impropre qui a pour effet d'éluder les dispositions légales effectivement applicables (faux
-indépendants),
-l'emploi de travailleurs ou de travailleuses non déclarés aux autorités fiscales en violation d'une
-disposition légale prévoyant une telle déclaration,
-l'exécution de travaux par des travailleurs ou travailleuses qui ne déclarent pas le salaire reçu
-aux autorités fiscales,
-l'exécution de travaux à titre onéreux, dont la rémunération n'apparaît pas dans la comptabilité.
-
+... [Abrogé le 19. 9. 2007]
 Art. 11
 Examen et contrôle
 1 Le beco clarifie les annonces de cas de travail au noir ou les transmet au service compétent selon les
 
 dispositions légales applicables en l'espèce ou conformément aux clauses particulières prévues par
 convention collective.
-2 Le beco peut confier à des tiers, par exemple commissions paritaires et commissions d'entreprise, le soin
 
-de procéder à des examens et à des contrôles.
+2 Le beco peut confier à des tiers, par exemple commissions paritaires et commissions d'entreprise, le
+
+soin de procéder à des examens et à des contrôles.
 Art. 12
 Imputation des frais
 1 Les frais résultant des contrôles sont à la charge des personnes ou des entreprises contrôlées lorsque
@@ -180,15 +167,21 @@ Art. 14
 1 Le beco procède régulièrement à la saisie et à l'évaluation:
 
 a
-b
-c
-d
 
 de recensements de salaires, de statistiques de l'emploi et de recensements des entreprises
 effectués par l'Office fédéral de la statistique,
+
+b
+
 de données fournies par des organisations d'employeurs et d'employés sur les conditions de
 salaire et de travail,
+
+c
+
 de statistiques de l'assurance-chômage,
+
+d
+
 de données concernant des travailleurs et des travailleuses étrangers.
 
 2 Il documente les conventions collectives ainsi que les accords et les recommandations par branches sur
@@ -212,10 +205,11 @@ b
 
 encouragent la prise en charge personnelle et la responsabilisation des demandeurs et des
 demandeuses d'emploi,
-invitent les demandeurs et les demandeuses d'emploi à entreprendre des recherches en rapport
-avec la réalité.
 
 c
+
+invitent les demandeurs et les demandeuses d'emploi à entreprendre des recherches en rapport
+avec la réalité.
 
 2 Ils enregistrent les annonces de postes vacants, répertorient de manière ciblée les postes vacants et
 
@@ -227,15 +221,21 @@ Tâches des communes
 2 Ce service
 
 a
-b
-c
-d
 
 enregistre les inscriptions des demandeurs et des demandeuses d'emploi domiciliés dans la
 commune en vue de placement et de perception de prestations de l'assurance-chômage,
+
+b
+
 vérifie leur identité d'après les documents officiels présentés,
+
+c
+
 leur remet la documentation d'information mise à disposition par le beco en leur signalant qu'ils
 ont le libre choix de la caisse,
+
+d
+
 transmet sans délai les inscriptions à l'ORP compétent.
 
 3 Les communes qui, en vertu de l'article 14, alinéa 2 LMT [RSB 836.11] , sont déchargées de cette tâche
@@ -243,24 +243,96 @@ transmet sans délai les inscriptions à l'ORP compétent.
 sont mentionnées à l'annexe 1 de la présente ordonnance.
 Art. 17
 2. Devoirs d'information à l'égard des ORP
-1 La commune de domicile communique ses données relatives aux demandeurs et demandeuses d'emploi
+1 La commune de domicile communique ses données relatives aux demandeurs et demandeuses
 
-à l'ORP compétent.
+d'emploi à l'ORP compétent.
 2 Elle annonce les cas éventuels de perception abusive de prestations de l'assurance-chômage.
 
+2.1a Collaboration interinstitutionnelle [Introduit le 19. 9. 2007]
+Art. 17a [Introduit le 19. 9. 2007]
+Tâches et composition du groupe de pilotage
+1 En vue de la collaboration interinstitutionnelle au sens de l’article 13, alinéa 2 LMT [RSB 836.11] , un
+
+groupe de pilotage est créé ayant pour tâches principales de
+a
+
+déterminer la stratégie et l’étendue de la collaboration interinstitutionnelle en tenant compte de
+l’égalité des sexes,
+
+b
+
+piloter les offres de réinsertion et d’intégration,
+
+c
+
+coordonner les mesures en faveur des personnes,
+
+d
+
+donner des informations sur la collaboration interinstitutionnelle et
+
+e
+
+procéder au controlling.
+
+2 Les décisions du groupe de pilotage lient les autorités impliquées.
+3 Le groupe de pilotage se compose des directeurs et directrices des autorités suivantes:
+
+a
+
+beco,
+
+b
+
+Office de l’enseignement secondaire du 2e degré et de la formation professionnelle (OSP),
+
+c
+
+Service cantonal de l’orientation professionnelle de l’Office de l’enseignement préscolaire et
+obligatoire, du conseil et de l’orientation (OECO),
+
+d
+
+Office AI de Berne (OAIB),
+
+e
+
+Office des affaires sociales (OAS) du canton de Berne,
+
+f
+
+Service social de la Ville de Berne.
+
+Art. 17b [Introduit le 19. 9. 2007]
+Organisation du groupe de pilotage
+1 Le groupe de pilotage se constitue lui-même.
+2 Il peut former des groupes de travail permanents ou spécifiques aux projets.
+3 Le beco assure le secrétariat du groupe de pilotage.
+
+Art. 17c [Introduit le 19. 9. 2007]
+Partenaires sociaux
+Le groupe de pilotage associe les partenaires sociaux à la collaboration interinstitutionnelle en informant
+régulièrement la CCMT.
 2.2 Placement privé et location de services
+
 Art. 18
 Examens
 Le beco est notamment habilité à
 a
-b
-c
-d
 
 demander la présentation des livres,
+
+b
+
 procéder à des inspections,
+
+c
+
 requérir un rapport officiel auprès de la commune du siège social de l'entreprise ou du domicile
 du requérant ou de la requérante et auprès de la préfecture,
+
+d
+
 de solliciter la collaboration de la police cantonale et de la police locale à des fins d'enquêtes et
 d'examens.
 
@@ -268,9 +340,11 @@ Art. 19
 Caution
 La caution due conformément aux dispositions fédérales doit être déposée, selon la forme choisie:
 a
-b
 
 auprès du beco pour les cautionnements et les assurances de cautionnement,
+
+b
+
 auprès de la Banque cantonale bernoise, avec attestation correspondante à l'attention du beco,
 pour les obligations de caisse ou les versements en numéraires.
 
@@ -291,13 +365,17 @@ Subventions aux organisations et entreprises
 1 Des subventions peuvent être versées
 
 a
-b
-c
 
 aux organisations pour le maintien ou la création de postes de travail, jusqu'à concurrence d'un
 tiers des frais de création et d'investissements,
+
+b
+
 aux organismes responsables de mesures de marché du travail mandatés par le canton afin de
 leur permettre d'adapter leur offre à l'évolution du marché du travail,
+
+c
+
 aux entreprises pour des mesures internes de reconversion professionnelle en vue d'éviter des
 licenciements.
 
@@ -314,6 +392,7 @@ Art. 23
 Conclusion de contrats de collaboration
 La Direction de l'économie publique est habilitée à conclure des contrats de collaboration au sens de
 l'article 32, alinéa 1 LMT [RSB 836.11] et à prendre les engagements de contributions correspondants.
+
 Art. 24
 Mention du compte
 Le compte spécial selon l'article 28, alinéa 4 LMT [RSB 836.11] n'est pas pris en considération dans le
@@ -321,12 +400,10 @@ calcul de l'avoir du fonds.
 5. Dispositions transitoires et dispositions finales
 Art. 25
 Disposition transitoire
-1 Les procédures pendantes au moment de l'entrée en vigueur de la présente ordonnance tombent sous le
+1 Les procédures pendantes au moment de l'entrée en vigueur de la présente ordonnance tombent sous
 
-coup du nouveau droit.
-2 La définition de travail au noir selon l'article 10 s'applique jusqu'à l'édiction de dispositions fédérales en la
-
-matière.
+le coup du nouveau droit.
+2 ... [Abrogé le 19. 9. 2007]
 3 La délégation de compétences selon l'article 5 de l'ordonnance du 3 mars 1982 sur l'admission de
 
 travailleurs étrangers [RSB 122.27] aux communes de Berne, Bienne et Thoune reste effective au plus tard
@@ -338,17 +415,20 @@ Les actes législatifs suivants sont abrogés:
 l'admission de travailleurs étrangers, [RSB 122.27]),
 2. Ordonnance du 23 mai 1990 relative à la loi sur le service de l'emploi, l'assurance-chômage et
 l'aide aux chômeurs (OSAC, [RSB 836.311]).
-
 Art. 27
 Entrée en vigueur
-La présente ordonnance entre en vigueur le 1 er janvier 2004.
+La présente ordonnance entre en vigueur le 1er janvier 2004.
 Berne, le 29 octobre 2003
 Au nom du Conseil-exécutif,
 le président: Gasche
 le chancelier: Nuspliger
-Approuvée par le Département fédéral de l'économie le 1 er décembre 2003
+Approuvée par le Département fédéral de l'économie le 1er décembre 2003
 Annexe
 La commune municipale de la ville de Berne est déchargée de l'obligation de gérer un service
 d'enregistrement, conformément à l'article 16, alinéa 3.
 Appendice
-29. 10. 2003 O ROB 03–99; en vigueur dès le 1. 1. 2004
+29.10.2003 O
+ROB 03–99; en vigueur dès le 1. 1. 2004
+Modification
+19.9.2007 O
+ROB 07–100; en vigueur dès le 1. 1. 2008
