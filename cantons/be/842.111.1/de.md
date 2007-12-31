@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "842.111.1"
 title: "Kantonale Krankenversicherungsverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/103166/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/103188/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19920"
 format: "pdf"
 ---
@@ -146,12 +146,12 @@ Steuerperiode abgestellt. [Fassung vom 30. 8. 2006]
 2 Für Personen, die an der Quelle besteuert sind, werden die Einkommen und Vermögen des Vorjahres
 
 sinngemäss als Berechnungsgrundlage herangezogen [Fassung vom 29. 10. 2003]
-Art. 8 [Fassung vom 30. 8. 2006]
+Art. 8 [Fassung vom 17. 10. 2007]
 c Sonderfälle
-Geben die Steuerdaten die wirtschaftlichen Verhältnisse nur ungenügend wieder, berücksichtigt das
-ASVS für deren Ermittlung die Vermögensentwicklung und die tatsächlich aufgewendeten Mittel für die
+Geben die Steuerdaten die wirtschaftlichen Verhältnisse nur ungenügend wieder, kann das ASVS für
+deren Ermittlung die Vermögensentwicklung und die tatsächlich aufgewendeten Mittel für die
 
-Lebensführung.
+Lebensführung berücksichtigen.
 Art. 8a [Eingefügt am 29. 10. 2003]
 d Im Ausland wohnhafte Personen
 Bei Personen, die im Ausland wohnen und in der Schweiz versichert sind, sind die
@@ -202,17 +202,16 @@ a Grundsatz
 a
 
 in welcher die anspruchsberechtigte Person am 1. September vor dem Kalenderjahr gewohnt
-hat, für welches die Prämienverbilligung ausgerichtet wird;
+hat, für welches die Prämienverbilligung ausgerichtet wird oder
 
 b
 
 in welche die anspruchsberechtigte Person nach dem 1. September neu in den Kanton
-zugezogen ist beziehungsweise
+zugezogen ist.
 
 c
 
-in welcher die Eltern von Personen, die nach Artikel 5 zur Familie zählen, nach Buchstabe a oder
-b gewohnt haben. [Fassung vom 30. 8. 2006]
+... [Aufgehoben am 17. 10. 2007]
 
 3 In den Amtsbezirken Bern und Biel werden monatlich folgende Verbilligungen ausgerichtet: [ Fassung
 
@@ -426,6 +425,8 @@ CHF
 
 b
 
+c
+
 1.
 
 mit einem massgebenden 140.–
@@ -476,8 +477,6 @@ Einkommen zwischen 16
 mit einem massgebenden 30.–
 Einkommen zwischen 24
 001 und 34 000 Franken
-
-c
 
 Junge Erwachsene erhalten
 50 Prozent der Prämie
@@ -579,25 +578,55 @@ befinden und ihr
 massgebendes Einkommen
 unter 34 000 Franken liegt.
 
-Art. 11
+Art. 11 [Fassung vom 17. 10. 2007]
 b Sozialhilfe
-Bei Personen, die Leistungen der Sozialhilfe beziehen oder im Rahmen der Jugendrechtspflege
-unterstützt werden oder Zuschüsse nach dem Dekret vom 16. Februar 1971 über Zuschüsse für
-minderbemittelte Personen [BSG 866.1] (Zuschussdekret; ZuD) erhalten, wird die Prämie für die
-obligatorische Krankenpflegeversicherung vollumfänglich verbilligt.
-Art. 12
-c Ergänzungsleistungen
-1 Den Empfängerinnen und Empfängern von Ergänzungsleistungen zur AHV und zur IV wird die Prämie
 
-für die obligatorische Krankenpflegeversicherung im Rahmen der vom Eidgenössischen Departement des
-Innern festgelegten durchschnittlichen Prämie vollumfänglich verbilligt.
-2 Der Anspruch auf eine vollumfängliche Verbilligung entsteht mit dem Anspruchsbeginn auf
+1 Personen, die Leistungen der Sozialhilfe beziehen oder im Rahmen der Jugendrechtspflege unterstützt
+
+werden oder Zuschüsse nach dem Dekret vom 16. Februar 1971 über Zuschüsse für minderbemittelte
+Personen (Zuschussdekret, ZuD [BSG 866.1]) erhalten, wird die höchste Stufe der ordentlichen
+Prämienverbilligung der jeweiligen Region und Alterskategorie entsprechend ihrer aktuellen
+Wohnsitzgemeinde ausgerichtet.
+2 Personen, die im Rahmen der Jugendrechtspflege unterstützt werden oder Zuschüsse nach dem
+
+Zuschussdekret erhalten, wird zusätzlich ein Prämienverbilligungsbetrag ausgerichtet, der zusammen mit
+der ordentlichen Prämienverbilligung einer vollumfänglichen Verbilligung der Prämie für die obligatorische
+Krankenpflegeversicherung entspricht.
+3 Personen, die Leistungen der Sozialhilfe beziehen, werden zusätzlich zur ordentlichen
+
+Prämienverbilligung folgende Prämienverbilligungsbeträge ausgerichtet:
+a
+
+Bis zum nächstmöglichen Termin für einen Versicherungswechsel in der obligatorischen
+Krankenversicherung ein Betrag, der zusammen mit der ordentlichen Prämienverbilligung einer
+vollumfänglichen Verbilligung der jeweiligen obligatorischen Krankenkassenprämie entspricht.
+
+b
+
+Nach Ablauf dieses Termins ein Betrag, der zusammen mit der ordentlichen Prämienverbilligung
+einer vollumfänglichen Verbilligung der Prämien für die obligatorische Krankenpflegeversicherung
+innerhalb der 20 günstigsten Krankenkassen bei tiefster Franchise nach Alterskategorie und
+Prämienregion entspricht.
+
+Art. 12 [Fassung vom 17. 10. 2007]
+c Ergänzungsleistungen
+1 Empfängerinnen und Empfängern von Ergänzungsleistungen zur AHV und zur IV erhalten die höchste
+
+Stufe der ordentlichen Prämienverbilligung der jeweiligen Region und Alterskategorie entsprechend ihrer
+aktuellen Wohnsitzgemeinde.
+2 Ihnen wird zusätzlich ein Prämienverbilligungsbetrag ausgerichtet, der zusammen mit der ordentlichen
+
+Prämienverbilligung einer vollumfänglichen Verbilligung der obligatorischen Krankenversicherung im
+Rahmen der vom Eidgenössischen Departement des Innern festgelegten durchschnittlichen Prämie
+entspricht.
+3 Der Anspruch auf eine Verbilligung gemäss Absatz 1 entsteht mit dem Beginn des Anspruchs auf
 
 Ergänzungsleistungen. Erhält eine anspruchsberechtigte Person rückwirkend Ergänzungsleistungen,
-
 werden die für diesen Zeitraum bereits ausgerichteten Prämienverbilligungen mit den
 Ergänzungsleistungen verrechnet.
-3 Die Verbilligung wird in die Ergänzungsleistung eingerechnet und mit dieser ausgerichtet.
+4 Die Verbilligung wird in die Ergänzungsleistung eingerechnet und mit dieser ausgerichtet. [Entspricht
+
+dem bisherigen Absatz 3]
 
 Art. 13
 Feststellen des Anspruchs
@@ -631,7 +660,17 @@ und im Ausland wohnen;
 e
 
 junge Erwachsene, die sich in Ausbildung befinden und nicht nach Artikel 5 zur Familie zählen,
-wenn sie eine Prämienverbilligung von 50 Prozent geltend machen wollen.
+wenn sie eine Prämienverbilligung von 50 Prozent geltend machen wollen,
+
+f
+
+Personen, die während des laufenden Jahres aus dem Ausland in den Kanton Bern zugezogen
+und in der Schweiz versicherungspflichtig sind; [Eingefügt am 17. 10. 2007]
+
+g
+
+Personen, deren zivilrechtlicher Wohnsitz am 1. Januar im Kanton Bern lag, deren
+steuerrechtlicher Wohnsitz aber in einem anderen Kanton liegt. [Eingefügt am 17. 10. 2007]
 
 3 ... [Aufgehoben am 30. 8. 2006]
 4 Für die versicherten Personen kann die Verbilligung beantragt werden [Fassung vom 30. 8. 2006]
@@ -681,7 +720,6 @@ bisherigen abweichen. [Fassung vom 30. 8. 2006]
 
 eine rückwirkende Neubeurteilung von höchstens 6 Monaten seit der Antragsstellung vorgenommen
 werden.
-
 Art. 17
 Einstellen der Prämienverbilligung
 Die Verbilligung der Prämien in der obligatorischen Krankenpflegeversicherung ist einstweilen
@@ -705,9 +743,11 @@ werden. Die Verbilligung wird dann vierteljährlich und rückwirkend ausgerichte
 3 Bei Familien ist die Verbilligung auf ein gemeinsames Bank- oder Postcheckkonto zu überweisen.
 
 Ehegatten können für sich eine getrennte Auszahlung verlangen.
-4 Den Bezügerinnen und den Bezügern von Leistungen der Sozialhilfe kann die Prämienverbilligung über
+4 Bei Bezügerinnen und Bezügern von Leistungen der Sozialhilfe können die Prämienverbilligungsbeträge
 
-die zuständige Stelle der Gemeinde ausgerichtet werden.
+der zuständigen Stelle der Gemeinde überwiesen werden. Diese richtet sie direkt dem Krankenversicherer
+
+aus. [Fassung vom 17. 10. 2007]
 5 Dem ASVS abgetretene Verlustscheine gemäss Artikel 28 EG KUMV werden mit
 
 Prämienverbilligungsguthaben verrechnet. [Eingefügt am 30. 8. 2006]
@@ -719,14 +759,21 @@ Gemeinden
 Versicherungspflicht und der Verbilligung von Prämien in der obligatorischen Krankenpflegeversicherung,
 insbesondere betreffend die Abrechnung von Prämienverbilligung an Empfängerinnen und Empfänger von
 Sozialhilfe, Weisungen erteilen.
-2 Die für die Einwohnerkontrolle zuständigen Stellen der Gemeinden stellen dem ASVS zur Durchführung
+2 Die für die Einwohnerkontrolle zuständigen Stellen der Gemeinden stellen dem ASVS kostenlos alle zur
 
-der Versicherungspflicht und der Prämienverbilligung kostenlos die folgenden Daten aller Einwohnerinnen
-und Einwohner zur Verfügung: Name, Vorname, Adresse, Geburtsdatum, Name und Vorname der Eltern
-und der Pflegeeltern, Name und Vorname der Kinder, AHV-Nummer, Zivilstand, Zeit und Ort des Zu- oder
-Wegzugs.
-3 Die zuständigen Stellen der Gemeinden melden dem ASVS Personen, die Sozialhilfen empfangen.
+Durchführung der Versicherungspflicht und der Prämienverbilligung notwendigen Daten ihrer
+Einwohnerinnen und Einwohner zur Verfügung. [Fassung vom 17. 10. 2007]
+3 Die für die Sozialhilfe zuständigen Stellen der Gemeinden melden dem ASVS zur Durchführung der
 
+Prämienverbilligung von Sozialhilfebezügerinnen und -bezüger kostenlos insbesondere die folgenden
+Daten der Sozialhilfebezügerinnen und -bezügern: Beginn und Ende des Sozialhilfebezugs, Name,
+Vorname, Adresse, Geburtsdatum, ZPV- Nummer, AHV-Nummer, BAG-Nummer des jeweiligen
+Krankenversicherers, Versichertennummer, aktuelle Prämie der obligatorischen
+Krankenpflegeversicherung. [Fassung vom 17. 10. 2007]
+4 Jede wesentliche Änderung in den für die Prämienverbilligung massgebenden Verhältnissen und Daten
+
+ist von den zuständigen Stellen der Gemeinden innerhalb einer Woche, seitdem sie davon Kenntnis
+erhalten haben, dem ASVS zu melden. [Eingefügt am 17. 10. 2007]
 Art. 20
 Kantonale Steuerverwaltung
 1 Die kantonale Steuerverwaltung stellt dem ASVS für den Vollzug der Versicherungspflicht die folgenden
@@ -747,7 +794,6 @@ Prämien in der obligatorischen Krankenpflegeversicherung kostenlos die folgende
 Bezügerinnen und Bezüger von Leistungen der AHV oder der IV zur Verfügung: Name, Vorname,
 Adresse, Zivilstand, AHV-Nummer, Angaben darüber, ab wann eine Person Leistungen der AHV bezieht,
 Beginn und das Ende der Anspruchsberechtigung auf Ergänzungsleistungen zur AHV und zur IV.
-
 2 Die AKB kann ihre Zweigstellen ermächtigen, diese Daten dem ASVS zur Verfügung zu stellen.
 
 Art. 22
@@ -765,6 +811,7 @@ Name, Vorname, Adresse, Versichertennummer, Datum des Versicherungsbeginns und d
 die folgenden Daten aller ihrer im Kanton versicherten Mitglieder zur Verfügung:
 Höhe der Prämie in der obligatorischen Krankenpflegeversicherung und Angaben darüber, ob die
 versicherte Person offene Prämienrechnungen hat.
+
 4 Die Krankenversicherer können nach Artikel 28 EG KUMV beim ASVS Ersatz für uneinbringliche
 
 Prämien und Kostenbeteiligungen verlangen, wenn die Versicherten zur Zeit der Entstehung der Schuld im
@@ -814,7 +861,6 @@ einjährigen Gegenwartsbemessung ergeben, insbesondere ausserordentliche Aufwän
 werden nicht berücksichtigt. [Entspricht dem bisherigen Absatz 3]
 Art. 26
 Änderung eines Erlasses
-
 Die Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung [BSG 154.21]
 (Gebührenverordnung; GebV) wird wie folgt geändert:
 Art. 27
@@ -827,6 +873,7 @@ Im Namen des Regierungsrates
 Die Präsidentin: Andres
 Der Staatsschreiber: Nuspliger
 Anhang
+
 25.10.2000 V
 BAG 00–110, in Kraft am 1. 1. 2001 bzw. am 1. 1. 2002
 Änderungen
@@ -838,3 +885,5 @@ BAG 02–79, in Kraft am 1. 1. 2003
 BAG 03–105, in Kraft am 1. 1. 2004
 30.8.2006 V
 BAG 06–92, in Kraft am 1. 1. 2007
+17.10.2007 V
+BAG 07–106, in Kraft am 1. 1. 2008
