@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.4.1"
 title: "Gesetz über die Staatsanwaltschaft"
 lang: "fr"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/21395/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/21396/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4884"
 format: "pdf"
 ---
@@ -25,24 +25,8 @@ CHAPITRE PREMIER
 Organisation
 Art. 1
 Le Ministère public est composé d’un procureur général et d’un substitut.
-Art. 2
-1 Le procureur général doit être citoyen actif, âgé de 25 ans révolus,
-reconnu capable d’exercer la profession d’avocat. Cette capacité est
-constatée par l’examen ordinaire ou par une expérience acquise dans des
-fonctions publiques supérieures. Le substitut devra être licencié en droit
-lors de sa nomination.
-2 Les deux membres du Ministère public doivent posséder la connaissance
-des langues française et allemande.
-Art. 3
-Les officiers du Ministère public sont nommés par le Conseil d’Etat pour
-le terme de cinq ans. Ils sont rééligibles. Ils peuvent être révoqués.
-
-1
-
-Ministère public – L
-
-122.4.1
-
+Art. 2 et 3
+…
 Art. 4
 1 Le Ministère public est placé sous la surveillance du Conseil de la
 magistrature, conformément à la législation spéciale.
@@ -51,6 +35,13 @@ renseignement utile à l’accomplissement de sa fonction.
 Art. 5
 Le substitut participe aux fonctions du Ministère public sous la direction
 du procureur général.
+
+1
+
+Ministère public – L
+
+122.4.1
+
 Art. 6
 Lorsqu’il le juge à propos, le Conseil d’Etat peut remplacer le procureur
 général et son substitut par des personnes de son choix qui seront
@@ -74,13 +65,6 @@ Art. 9
 prévenu d’avance le président du Tribunal cantonal.
 2 Pour toute absence de plus de huit jours, l’autorisation du Tribunal est
 nécessaire.
-
-2
-
-Ministère public – L
-
-122.4.1
-
 Art. 10
 Le substitut ne peut, pour ses affaires particulières, s’absenter sans
 l’agrément de son chef.
@@ -90,6 +74,13 @@ militaire.
 Art. 12
 Dans les cérémonies publiques, le procureur général et son substitut
 prennent rang après le Tribunal cantonal.
+
+2
+
+Ministère public – L
+
+122.4.1
+
 CHAPITRE II
 Attributions du Ministère public
 Art. 13
@@ -109,13 +100,6 @@ l’organisation du chemin de fer (art. 8, let. n). Toutefois, le Conseil d’Et
 peut faire choix d’un autre défenseur, mais dans ce cas le procureur
 général n’en a pas moins le devoir de donner son opinion sur la cause, s’il
 en est requis par la Direction que cela concerne.
-
-3
-
-Ministère public – L
-
-122.4.1
-
 Art. 17
 En toutes circonstances et si même l’affaire n’est pas litigieuse, le
 Ministère public donne au Conseil d’Etat, ainsi qu’à ses Directions, un
@@ -128,6 +112,13 @@ S’il est informé officiellement que les intérêts d’un mineur, d’une fem
 mariée ou d’un interdit ne sont point défendus, ou qu’ils sont mal
 défendus, il agit en leur faveur et fait en sorte qu’il soit pourvu à leur
 défense.
+
+3
+
+Ministère public – L
+
+122.4.1
+
 Art. 20 et 21
 …
 Art. 22
@@ -146,13 +137,6 @@ fonctionnant devant les autorités judiciaires une indemnité de 10 francs par
 jour d’audience.
 2 S’il doit s’absenter de la capitale, il a droit aux indemnités de route fixées
 par les tarifs en vigueur.
-
-4
-
-Ministère public – L
-
-122.4.1
-
 Art. 25
 En matière civile, lorsque le Ministère public est appelé à défendre les
 causes de l’Etat devant les tribunaux, il perçoit, si l’Etat obtient gain de
@@ -165,6 +149,12 @@ cantonal, le Conseil d’Etat et ses Directions.
 Art. 27
 Sont rapportés et remplacés par la présente loi : 1)
 1. le chapitre III de la loi du 26 mai 1848 sur l’organisation judiciaire ;
+4
+
+Ministère public – L
+
+122.4.1
+
 2. le chapitre III de la loi du 9 mai 1853 concernant l’organisation du
 Ministère public ;
 3. le décret du 4 juin 1844 relatif au procureur général ;
