@@ -1,75 +1,211 @@
 ---
 jurisdiction: "SH"
 number: "211.223"
-title: "Verordnung über die Förderung der Zusammenarbeit in der Jugendhilfe"
+title: "Verordnung über die Zusammenarbeit in der Jugendpolitik und Jugendhilfe"
 lang: "de"
-version: "2003-08-01"
-source: "https://www.lexfind.ch/tolv/71974/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/71978/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14248"
 format: "pdf"
 ---
 
+211.223
+
 Verordnung
-über die Förderung der Zusammenarbeit in der Jugendhilfe
-vom 17. Juni 2003
+über die Zusammenarbeit in der Jugendpolitik
+und Jugendhilfe
+vom 4. Dezember 2007
 
 Der Regierungsrat des Kantons Schaffhausen,
-gestützt auf Art. 43g des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch 27. Juni 1911 (EG zum ZGB),
+gestützt auf Art. 43g des Gesetzes über die Einführung des
+Schweizerischen Zivilgesetzbuches vom 27. Juni 1911,
 verordnet:
-§ 1
-1 Mit der Sicherung und Förderung der zweckmässigen Zusammenarbeit der Behörden und Stellen auf dem Gebiet des zivilrechtlichen
 
-Kindesschutzes, des Jugendstrafrechtes und der übrigen Jugendhilfe wird das Erziehungsdepartement beauftragt.
-2 Es unterstützt unter Berücksichtigung der aktuellen Situation der Jugendlichen im Kanton Schaffhausen eine koordinierte Jugendpolitik in
+I.
 
-Kanton und Gemeinden und fördert dazu die Vernetzung der Zusammenarbeit zwischen privater und öffentlicher Jugendhilfe.
-§ 2
-Das Erziehungsdepartement erfüllt seine Aufgaben vor allem durch:
-a) die Beratung des Regierungsrates in allen Fragen der öffentlichen Jugendhilfe;
-b) die Erarbeitung von Vorschlägen zur Lösung jugendpolitisch relevanter Fragen;
-c) die Koordination der Weiterbildungsveranstaltungen der privaten und öffentlichen Jugendhilfe;
-d) die Vertretung des Kantons in schweizerischen Organisationen und Netzwerken zur Förderung der Jugendhilfe.
-§ 3
-1 Dem Erziehungsdepartement wird zur Erfüllung seiner Aufgaben eine Jugendkommission beigegeben.
-2 Die Jugendkommission besteht aus mindestens sieben und maximal neun Mitgliedern. Sie setzt sich aus Fachpersonen der privaten und
+Allgemeine Bestimmungen
 
-öffentlichen Jugendhilfe zusammen.
-3 Die Kommissionsmitglieder werden durch den Regierungsrat auf Antrag des Erziehungsdepartementes gewählt.
-4 Die Jugendkommission wird von der Leiterin beziehungsweise vom Leiter des kantonalen Sozialdienstes präsidiert. Sie tritt in der Regel
+§1
+Der Kanton unterstützt die Koordination in der Jugendpolitik und Zweck
+Jugendhilfe. Er fördert die Vernetzung und die Zusammenarbeit
+zwischen Behörden, staatlichen Fachstellen und privaten Institutionen auf kantonaler und kommunaler Ebene.
+§2
+1
+Das Erziehungsdepartement ist zuständig für die Sicherstellung Zuständigkeiten
+der Koordination und Zusammenarbeit in der Jugendpolitik und Jugendhilfe.
+2
+Es vollzieht seine Aufgaben in Absprache mit den weiteren dafür
+zuständigen Behörden, staatlichen Fachstellen und privaten Institutionen.
+3
+In der Erfüllung dieser Aufgaben wird es unterstützt durch:
+a) eine politische Steuerungsgruppe und eine kantonale Jugendkommission für den Bereich der Jugendpolitik;
+b) eine Anlauf- und Koordinationsstelle und eine interdisziplinäre
+Fachgruppe Jugendhilfe für den Bereich der Jugendhilfe.
 
-viermal im Jahr zusammen und ist beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist.
-§ 4
-1 Der Jugendkommission obliegt namentlich:
+Amtsblatt 2007, S. 1923
+Schaffhauser Rechtsbuch 1997
 
-a) die Sicherstellung der Koordination der Jugendpolitik und der Jugendhilfe auf privater, kommunaler und kantonaler Ebene im Sinne eines
-kantonalen Netzwerkes;
-b)
+1/2008
 
-der regelmässige Informationsaustausch unter den verschiedenen öffentlichen und privaten Stellen und Diensten, die sich mit der
-Jugendhilfe auseinandersetzen und in diesem Bereich tätig sind;
+1
 
-c) die Ausarbeitung von Stellungnahmen, Vorschlägen und Anträgen zuhanden des Erziehungsdepartementes und des Regierungsrates;
-d) die Aufklärung über die aktuellen Tätigkeiten und Projekte sowie deren Förderung bei regionaler oder kantonaler Bedeutung;
-e) die Beratung des Erziehungsdepartementes und des Regierungsrates in Bezug auf die Schwerpunktaktivitäten der Jugendhilfe;
-f)
+211.223
 
-die Erfassung der relevanten Aspekte der Gesundheitsförderung für Jugendliche;
+Wahl und
+Konstituierung
 
-g)
+Aufgaben
 
-die Situationsabklärung über den Stand und die Bedürfnisse der Jugendhilfe im Kanton mit regelmässiger Berichterstattung an den
-Regierungsrat.
+V über die Zusammenarbeit in der Jugendpolitik
 
-2 Die Jugendkommission ist im Rahmen ihres Aufgabenbereiches berechtigt, von Behörden und privaten Stellen Auskünfte einzuholen.
-3 Ihre Tätigkeit bezieht sich auf Fragen von allgemeiner jugendpolitischer Bedeutung; ausgenommen sind namentlich hängige polizeiliche,
+II.
 
-strafrechtliche oder administrative Verfahren.
-§ 5
-1 Diese Verordnung tritt am 1. August 2003 in Kraft.
-2 Sie ersetzt die gleichnamige Verordnung vom 20. Dezember 1983
-3 Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
+Jugendpolitik
+
+1.
+
+Politische Steuerungsgruppe
+
+§3
+1
+Der Regierungsrat wählt auf Amtsdauer eine aus sechs Mitgliedern bestehende politische Steuerungsgruppe. Sie setzt sich zusammen aus:
+a) den Vorstehenden des Erziehungsdepartementes und des Departementes des Innern;
+b) je einer Vertretung des Stadtrates Schaffhausen und des Gemeinderates Neuhausen am Rheinfall;
+c) zwei Vertretungen aus weiteren Gemeinderäten.
+2
+Die politische Steuerungsgruppe steht unter dem Vorsitz der Vorsteherin bzw. des Vorstehers des Erziehungsdepartementes. Im
+Übrigen konstituiert sie sich selbst.
+§4
+Die politische Steuerungsgruppe stellt im Bereich der Jugendpolitik die Vernetzung zwischen der Jugendkommission und den Exekutivorganen des Kantons und der Gemeinden sicher.
+2
+Sie erteilt der Jugendkommission Aufträge und weist deren Berichte und Anträge mit einer Empfehlung an die zuständigen Exekutivorgane zur Beratung, Beschlussfassung und Umsetzung weiter.
+1
+
+2.
+
+Wahl und
+Konstituierung
+
+2
+
+Kantonale Jugendkommission
+
+§5
+1
+Die politische Steuerungsgruppe wählt auf Amtsdauer eine aus
+höchstens 13 Mitgliedern bestehende kantonale Jugendkommission. Sie setzt sich zusammen aus:
+a) aktiv in der Jugendarbeit tätigen Fachpersonen aus den Bereichen Familie, Schule, Freizeit und Kultur;
+b) zwei Vertretungen aus dem Bereich Gesundheit, wovon eine
+aus dem Departement des Innern;
+c) zwei Vertretungen des Erziehungsdepartementes und einer
+Vertretung der Schaffhauser Polizei.
+2
+Sie steht unter dem Vorsitz des Erziehungsdepartementes. Im
+Übrigen konstituiert sie sich selbst.
+Schaffhauser Rechtsbuch 1997
+
+211.223
+
+V über die Zusammenarbeit in der Jugendpolitik
+
+§6
+1
+Die kantonale Jugendkommission setzt sich mit Grundsatzfragen Aufgaben
+der Jugendpolitik im Kanton Schaffhausen auseinander, befasst
+sich mit den Anliegen der Jugendlichen und setzt sich dafür ein.
+Sie richtet sich primär nach dem Potenzial der Jugend und arbeitet
+bei Bedarf mit weiteren Behörden, staatlichen Fachstellen und privaten Institutionen zusammen.
+2
+Sie wird koordinierend für Fragen und Anliegen der Jugend auf
+kantonaler und kommunaler Ebene tätig, setzt Impulse für eine partizipative Jugendpolitik und stellt ein Netzwerk zwischen den verschiedenen privaten und öffentlichen Fachstellen und Institutionen
+sicher.
+3
+Sie erfüllt die von der politischen Steuerungsgruppe erteilten Aufträge und erstattet dieser periodisch Berichte und Anträge.
+4
+Ein vom Erziehungsdepartement zu genehmigendes Pflichtenheft
+regelt die Einzelheiten.
+§7
+Die Entschädigung der Mitglieder der kantonalen Jugendkommissi- Entschädigung
+on regelt der Regierungsrat in einem Reglement.
+
+III.
+
+Jugendhilfe
+
+1.
+
+Anlauf- und Koordinationsstelle Jugendhilfe
+
+§8
+1
+Der kantonale Sozialdienst des Erziehungsdepartementes (Abtei- Aufgaben
+lung Sonderpädagogik) führt zur Unterstützung und Sicherstellung
+einer einfachen, fallbezogenen Zusammenarbeit und Vernetzung
+der gesamten Jugendhilfe im Kanton Schaffhausen eine Anlaufund Koordinationsstelle Jugendhilfe.
+2
+Sie steht grundsätzlich allen im Kanton wohnhaften Personen beratend zur Verfügung, erteilt Auskünfte und verweist an die zuständige Fachstelle oder Behörde. Es obliegt ihr keine Fallführung.
+3
+Bei Vorliegen komplexer Zuständigkeitsfragen überweist sie die
+Angelegenheit der Interdisziplinären Fachgruppe Jugendhilfe.
+4
+Ein vom Erziehungsdepartement erlassenes Pflichtenheft regelt
+die Einzelheiten.
+
+Schaffhauser Rechtsbuch 1997
+
+1/2008
+
+3
+
+211.223
+
+V über die Zusammenarbeit in der Jugendpolitik
+
+2.
+
+Aufgaben
+
+Entschädigung
+
+§9
+1
+Eine vom Erziehungsdepartement eingesetzte Interdisziplinäre
+Fachgruppe unterstützt in schwierigen Fällen der Jugendhilfe, insbesondere bei komplexen Zuständigkeitsfragen, eine einfache, fallbezogene Zusammenarbeit und Vernetzung der Jugendhilfe.
+2
+Sie steht Behörden, staatlichen Fachstellen und privaten Fachpersonen, die mit Kindern oder Jugendlichen konfrontiert sind, bei
+welchen eine interdisziplinäre Besprechung und Beurteilung nötig
+oder sinnvoll erscheint, beratend zur Verfügung.
+3
+Die Zusammensetzung der Fachgruppe und weitere Einzelheiten
+regelt ein vom Erziehungsdepartement erlassenes Pflichtenheft.
+§ 10
+Die Entschädigung der Mitglieder der Interdisziplinären Fachgruppe
+Jugendhilfe regelt der Regierungsrat in einem Reglement.
+
+IV.
+
+Aufhebung
+bisherigen
+Rechts
+
+Inkrafttreten
+
+Interdisziplinäre Fachgruppe Jugendhilfe
+
+Schlussbestimmungen
+
+§ 11
+Die Verordnung über die Förderung der Zusammenarbeit in der
+Jugendhilfe vom 17. Juni 2003 wird aufgehoben.
+§ 12
+1
+Diese Verordnung tritt am 1. Januar 2008 in Kraft.
+2
+Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
 
 Fussnoten:
-Amtsblatt 2003, S. 923
+1) Amtsblatt 2007, S. 1923.
 
-1) Amtsblatt 2003, S. 923.
+4
+
+Schaffhauser Rechtsbuch 1997
