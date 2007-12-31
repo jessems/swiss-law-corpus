@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "841.3.1"
 title: "Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/28513/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/28514/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6057"
 format: "pdf"
 ---
@@ -22,31 +22,34 @@ zur
 Alters-,
 HinterlassenenInvalidenversicherung und dessen Vollziehungsbestimmungen;
 gestützt auf die Botschaft des Staatsrates vom 5. Oktober 1965;
-auf Antrag dieser Behörde,
 
 über
 und
+
+auf Antrag dieser Behörde,
 
 beschliesst:
 1. KAPITEL
 Allgemeine Bestimmungen
 Art. 1
-Bezügerkreis und Einkommensgrenzen
-1 Schweizerbürger, Ausländer, Flüchtlinge und Staatenlose, die ihren
-zivilrechtlichen Wohnsitz im Kanton Freiburg haben und die
-Voraussetzungen des vorerwähnten Bundesgesetzes erfüllen, haben
-Anspruch auf Ergänzungsleistungen, sofern ihr jährliches anrechenbares
-Einkommen folgende Grenzen nicht erreicht:
-– für alleinstehende und minderjährige
-Bezüger einer Invalidenrente
-12 000 Franken
-– für Ehepaare
-18 000 Franken
-– für Waisen
-6000 Franken
-2 Für die Vergütung von Kosten, die durch Heimaufenthalt, Krankheit,
-Pflege oder Hilfsmittel entstehen, erhöht sich die Einkommensgrenze um
-zwei Drittel.
+Anspruchsberechtigte
+1 Personen, die ihren Wohnsitz im Kanton Freiburg haben und die
+Voraussetzungen des Bundesgesetzes erfüllen, haben Anspruch auf
+Ergänzungsleistungen zur AHV und zur IV.
+2 Der Aufenthalt in einem Heim, einem Spital oder einer andern Anstalt
+und die behördliche oder vormundschaftliche Versorgung einer mündigen
+oder entmündigten Person in Familienpflege begründen keine neue
+Zuständigkeit.
+Art. 2
+
+Zuständigkeiten des Kantons
+aufgrund der Bundesgesetzgebung
+Aufgrund der Zuständigkeiten, die dem
+Bundesgesetzgebung zukommen, regelt der
+Verordnungsweg folgende Einzelheiten:
+
+Kanton durch die
+Staatsrat auf dem
 
 1
 
@@ -54,24 +57,22 @@ Ergänzungsleistungen zur AHV/IV – G
 
 841.3.1
 
-3 Im Rahmen der bundesrechtlichen Bestimmungen kann der Staatsrat die
-
-Einkommensgrenzen und die andern für die Berechnung der
-Ergänzungsleistungen massgebenden Beträge anpassen.
-4 Die festen Beträge, die nach Artikel 4 Abs. 1 Buchstabe a des
-Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenenund Invalidenversicherung vom Erwerbseinkommen abgezogen werden
-können, werden auf den 1. Januar 1987 für Alleinstehende auf 1000
-Franken, für Ehepaare und Personen mit rentenberechtigten oder an der
-Rente beteiligten Kindern auf 1500 Franken erhöht.
-Art. 2
+a) Nach Artikel 10 Abs. 2 Bst. a des Bundesgesetzes kann er die Kosten
+begrenzen, die wegen Aufenthaltes in einem Altersheim, Pflegeheim,
+Spital oder einer andern Anstalt berücksichtigt werden.
+b) Nach Artikel 10 Abs. 2 Bst. b des Bundesgesetzes bestimmt er den
+Betrag für persönliche Auslagen.
+c) Nach Artikel 11 Abs. 2 des Bundesgesetzes legt er den
+Vermögensverzehr für Personen fest, die nicht zu Hause leben.
+d) Nach Artikel 14 Abs. 2 des Bundesgesetzes bezeichnet er die Kosten,
+die vergütet werden, und nach Absatz 3 dieser Bundesbestimmung
+kann er Höchstbeträge für die Vergütung von Krankheits- und
+Behinderungskosten festlegen.
+Art. 2bis
 …
 
-Anrechenbares Einkommen und Pauschalabzug
+Mietzinsabzug
 
-Art. 2bis Mietzinsabzug
-Es wird ein Mietzinsabzug eingeführt, gemäss Bundesgesetz vom 19. März
-1965 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und
-Invalidenversicherung.
 Art. 3
 …
 
@@ -95,14 +96,15 @@ Art. 8
 Auszahlung der Leistungen
 Die Ergänzungsleistungen werden dem Bezugsberechtigten in der Regel
 monatlich durch die Post ausbezahlt. Die Vorschriften der
+Bundesgesetzgebung über die AHV betreffend Auszahlung der Renten
+sind sinngemäss anwendbar.
+
 2
 
 841.3.1
 
 Ergänzungsleistungen zur AHV/IV – G
 
-Bundesgesetzgebung über die AHV betreffend Auszahlung der Renten
-sind sinngemäss anwendbar.
 Art. 9 und 10
 ...
 3. KAPITEL
@@ -129,7 +131,7 @@ eröffnet.
 Gesetzes entstehen.
 Art. 13
 Auskunfts- und Schweigepflicht
-1 Wer für sich oder einen andern eine Ergänzungsleistung beansprucht
+Wer für sich oder einen andern eine Ergänzungsleistung beansprucht
 oder eine solche bezieht, hat den mit der Durchführung dieses Gesetzes
 betrauten Stellen alle Auskünfte zu erteilen und Unterlagen einzureichen,
 die zur Prüfung des Gesuches notwendig sind. Der Bezüger ist verpflichtet,
@@ -143,6 +145,7 @@ betrauten Stellen kostenlos alle notwendigen Auskünfte zu erteilen und die
 erforderlichen Unterlagen zu verschaffen.
 3 Die mit der Durchführung dieses Gesetzes betrauten Stellen haben über
 ihre Wahrnehmungen Dritten gegenüber Verschwiegenheit zu bewahren.
+1
 
 3
 
@@ -180,29 +183,29 @@ Art. 16
 Verfügungen
 
 Art. 17
-Verwaltungsgericht
-1 Das Verwaltungsgericht ist kantonale Rekursbehörde im Sinne von
-Artikel 7 des Bundesgesetzes.
+
+Rechtsmittel
+
+1 Das Kantonsgericht ist die zuständige Behörde für Beschwerden gegen
+
+Einspracheentscheide der kantonalen AHV-Ausgleichskasse.
+
 2 Unter Vorbehalt der Bestimmungen des Bundesrechts richtet sich das
+
 Verfahren nach dem Gesetz über die Verwaltungsrechtspflege.
 
 4
 
-841.3.1
-
 Ergänzungsleistungen zur AHV/IV – G
+
+841.3.1
 
 Art. 18
 …
 Art. 19
 Strafbestimmungen
-Es gelten die Strafbestimmungen des
-Ergänzungsleistungen vom 19. März 1965.
-
-Bundesgesetzes
-
-über
-
+Es gelten die Strafbestimmungen des Bundesgesetzes vom 6. Oktober 2006
+über Ergänzungsleistungen zur AHV und IV.
 6. KAPITEL
 Ergänzungs-, Übergangs- und Schlussbestimmungen
 Art. 20
@@ -218,8 +221,12 @@ und Hinterbliebene, abgeändert und ergänzt durch das Gesetz vom
 13. November 1963 über die zusätzliche Hilfe an Invalide, ist aufgehoben.
 Art. 22
 Übergangsbestimmung
-Für das Jahr 2005 übernimmt der Kanton 70 % des Beitrags nach Artikel
-14 Bst. b.
+Für die ersten drei Jahre nach Inkrafttreten der Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen
+übernimmt der Kanton 100 % des Beitrags nach Artikel 14 Bst. b.
+2 In dieser Zeit wird die Anwendung von Artikel 15 ausgesetzt.
+1
+
 Art. 23
 Inkrafttreten
 Dieses Gesetz tritt am 1. Januar 1966 in Kraft. Der Staatsrat ist mit seiner
@@ -230,12 +237,13 @@ Genehmigung
 Dieses Gesetz ist vom Bundesrat am 27.12.1965 genehmigt worden.
 Folgende Änderungen sind genehmigt worden:
 1. Gesetz vom 11.11.1970, vom Bundesrat genehmigt am 10.12.1970
-2. Gesetz vom 29.11.1974, vom Eidgenössischen Departement des Innern
-genehmigt am 17.1.1975
 5
 
 Ergänzungsleistungen zur AHV/IV – G
 
 841.3.1
+
+2. Gesetz vom 29.11.1974, vom Eidgenössischen Departement des Innern
+genehmigt am 17.1.1975
 
 6
