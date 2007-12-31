@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/467"
 title: "Loi fédérale du 6 octobre 2000 sur la surveillance de la correspondance par poste et télécommunication (LSCPT)"
 short: "LSCPT"
 lang: "fr"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/467/20070401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-467-20070401-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/467/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-467-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et télécommunication
 780.1
 
 (LSCPT)
-du 6 octobre 2000 (Etat le 1er avril 2007)
+du 6 octobre 2000 (Etat le 1er janvier 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 92 et 123 de la Constitution1,
@@ -70,7 +70,7 @@ FF 1998 3689
 3
 RS 351.1
 4
-Introduite par le ch. 3 de l'annexe à la loi du 24 mars 2006, en vigueur depuis le
+Introduite par le ch. 3 de l’annexe à la loi du 24 mars 2006, en vigueur depuis le
 1er avril 2007 (RO 2007 921 940; FF 2003 7245).
 5
 RS 783.0
@@ -170,8 +170,10 @@ de l’environnement12;
 f.
 
 l’art. 179septies CP, lorsque l’identité des personnes appelantes ne peut être
-déterminée au moyen de la seule identification du raccordement.
+déterminée au moyen de la seule identification du raccordement;
 
+g.13 les art. 116, al. 3, et 118, al. 3, de la loi fédérale du 16 décembre 2005 sur les
+étrangers14.
 3 Par ailleurs, une surveillance peut être ordonnée à des fins de poursuite lorsque de
 
 graves soupçons pèsent sur la personne concernée quant à une des infractions qualifiées visées par:
@@ -189,7 +191,7 @@ l’art. 33, al. 2, de la loi du 13 décembre 1996 sur le matériel de guerre;
 
 d.
 
-l’art. 14, al. 2, de la loi du 13 décembre 1996 sur le contrôle des biens13;
+l’art. 14, al. 2, de la loi du 13 décembre 1996 sur le contrôle des biens15;
 
 e.
 
@@ -198,15 +200,14 @@ les art. 34, al. 1, deuxième phrase, et 34a, al. 2, de la loi du 23 décembre
 
 f.
 
-les art. 19, ch. 114, deuxième phrase, et ch. 215, et 20, ch. 116, 2e phrase, de la
-loi du 3 octobre 1951 sur les stupéfiants17.
+les art. 19, ch. 116, deuxième phrase, et ch. 217, et 20, ch. 118, 2e phrase, de la
+loi du 3 octobre 1951 sur les stupéfiants19.
 
 4 L’autorité habilitée à autoriser la surveillance peut autoriser le branchement direct
 
 lorsque, d’une part, il est probable qu’il ne portera pas atteinte à des intérêts privés
 prépondérants et que, d’autre part, la protection des données est garantie. Le branchement direct sur les lignes des personnes soumises au secret professionnel (art. 4,
 al. 3) est interdit.
-
 9
 10
 11
@@ -217,6 +218,8 @@ al. 3) est interdit.
 15
 16
 17
+18
+19
 
 RS 321.0
 RS 514.51
@@ -225,6 +228,9 @@ RS 514.51
 RO 2004 4719 annexe ch. I 1]. Voir actuellement la loi du 21 mars 2003 sur l’énergie
 nucléaire (RS 732.1)
 RS 814.01
+Introduite par le ch. II 7 de l'annexe à la LF du 16 déc. 2005 sur les étrangers,
+en vigueur depuis le 1er janv. 2008 (RS 142.20).
+RS 142.20
 RS 946.202
 Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC – RO 1974 1051].
 Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC – RO 1974 1051].
@@ -237,7 +243,7 @@ RS 812.121
 
 Mesures de surveillance
 
-Art. 3a18
+Art. 3a20
 
 Surveillance en dehors d’une procédure pénale
 
@@ -293,11 +299,11 @@ doit être exécuté sous la surveillance d’une autorité judiciaire qui n’e
 dossier d’enquête. Il y a lieu de veiller à ce que les autorités chargées de l’enquête
 n’aient connaissance d’aucun secret professionnel, sauf dans les cas prévus à l’art. 8,
 al. 4.
-18
+20
 
 4
 
-Introduit par le ch. 3 de l'annexe à la loi du 24 mars 2006, en vigueur depuis le
+Introduit par le ch. 3 de l’annexe à la loi du 24 mars 2006, en vigueur depuis le
 1er avril 2007 (RO 2007 921 940; FF 2003 7245).
 
 Postes et télécommunications – LF
@@ -340,13 +346,13 @@ lorsqu’il s’agit de poursuivre un acte punissable:
 
 b.
 
-dans les cas d’extradition: par le directeur de l’Office fédéral de la justice19;
+dans les cas d’extradition: par le directeur de l’Office fédéral de la justice21;
 
 c.
 
 dans les autres cas d’entraide judiciaire: par les autorités fédérales ou cantonales qui traitent la demande d’entraide;
 
-d.20 dans les cas visés à l’art. 3a: par les autorités compétentes en vertu du droit
+d.22 dans les cas visés à l’art. 3a: par les autorités compétentes en vertu du droit
 cantonal.
 Art. 7
 
@@ -354,12 +360,12 @@ Autorisation de surveillance
 
 1 L’ordre de surveillance doit être transmis pour autorisation à l’autorité suivante:
 
-a.21 au président de la cour des plaintes du Tribunal pénal fédéral, s’il émane
+a.23 au président de la cour des plaintes du Tribunal pénal fédéral, s’il émane
 d’une autorité civile de la Confédération;
 
-19
-20
 21
+22
+23
 
 b.
 
@@ -372,7 +378,7 @@ c.
 
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-Introduite par le ch. 3 de l'annexe à la loi du 24 mars 2006, en vigueur depuis le
+Introduite par le ch. 3 de l’annexe à la loi du 24 mars 2006, en vigueur depuis le
 1er avril 2007 (RO 2007 921 940; FF 2003 7245).
 Nouvelle teneur selon le ch. 18 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
 fédéral, en vigueur depuis le 1er avril 2004 (RS 173.71).
@@ -446,7 +452,7 @@ Postes et télécommunications – LF
 
 tion de l’art. 3a ne peuvent être utilisées que pour sauver la personne disparue et
 doivent être ensuite détruites. Est notamment interdite leur utilisation dans le but de
-poursuivre des actes punissables.22
+poursuivre des actes punissables.24
 Art. 9
 
 Découvertes fortuites
@@ -464,7 +470,7 @@ remplissent les conditions requises pour une surveillance au sens de la présent
 
 1bis Si des actes punissables sont découverts lors d’une surveillance ordonnée en
 vertu de l’art. 3a, les informations recueillies peuvent être utilisées aux conditions
-fixées à l’al. 2.23
+fixées à l’al. 2.25
 2 Si les informations concernent un acte punissable dont l’auteur soupçonné ne
 
 figure pas dans l’autorisation, une autorisation de l’autorité compétente doit être
@@ -489,8 +495,8 @@ refusées.
 procédure, l’autorité qui a ordonné la surveillance communique les motifs, le mode
 et la durée de la surveillance:
 
-22
-23
+24
+25
 
 a.
 
@@ -501,9 +507,9 @@ b.
 aux personnes dont l’adresse postale ou le raccordement ont fait l’objet
 d’une surveillance, à l’exception des postes publics de télécommunication.
 
-Introduit par le ch. 3 de l'annexe à la loi du 24 mars 2006, en vigueur depuis le
+Introduit par le ch. 3 de l’annexe à la loi du 24 mars 2006, en vigueur depuis le
 1er avril 2007 (RO 2007 921 940; FF 2003 7245).
-Introduit par le ch. 3 de l'annexe à la loi du 24 mars 2006, en vigueur depuis le
+Introduit par le ch. 3 de l’annexe à la loi du 24 mars 2006, en vigueur depuis le
 1er avril 2007 (RO 2007 921 940; FF 2003 7245).
 
 7
@@ -537,7 +543,7 @@ ordonné la surveillance dirige la procédure, elle se charge aussi de la commun
 
 surveillance peut interjeter recours, en invoquant le caractère illicite et l’absence de
 proportionnalité de la surveillance:
-a.24 si l’ordre émanait d’une autorité civile de la Confédération: devant la cour
+a.26 si l’ordre émanait d’une autorité civile de la Confédération: devant la cour
 des plaintes du Tribunal pénal fédéral;
 b.
 
@@ -566,7 +572,7 @@ Tâches du service
 
 suivantes:
 
-24
+26
 
 8
 
@@ -634,7 +640,7 @@ sont tenus de conserver durant au moins six mois les données permettant
 l’identification des usagers ainsi que les données relatives au trafic et à la facturation.
 
 3 A l’égard des tiers, la surveillance et toutes les informations qui s’y rapportent sont
-soumises au secret postal et au secret des télécommunications (art. 321ter CP25).
+soumises au secret postal et au secret des télécommunications (art. 321ter CP27).
 
 Section 4
 Surveillance de la correspondance par télécommunication
@@ -646,7 +652,7 @@ Tâches du service
 
 remplit les tâches suivantes:
 
-25
+27
 
 a.
 
@@ -757,7 +763,7 @@ Postes et télécommunications – LF
 b.
 
 les ressources d’adressage définies à l’art. 3, let. f, de la loi du 30 avril 1997
-sur les télécommunications26;
+sur les télécommunications28;
 
 c.
 
@@ -814,7 +820,7 @@ des usagers ainsi que les données relatives au trafic et à la facturation.
 usagers qui leur ont été demandées, les données relatives au trafic et à la facturation
 et, si possible en temps réel, les communications de la personne surveillée. Ils suppriment les chiffrements qu’ils ont opérés.
 
-26
+28
 
 RS 784.10
 
@@ -829,13 +835,13 @@ Mesures de surveillance
 peuvent également rendre ces données accessibles au service par une consultation en
 ligne.
 5bis Les fournisseurs de services doivent être en mesure de fournir durant au moins
-deux ans après l’ouverture d’une relation commerciale dans le domaine de la téléphonie mobile avec leurs clients n’ayant pas souscrit d’abonnement les renseignements relatifs à cette relation prévus à l’art. 14.27
+deux ans après l’ouverture d’une relation commerciale dans le domaine de la téléphonie mobile avec leurs clients n’ayant pas souscrit d’abonnement les renseignements relatifs à cette relation prévus à l’art. 14.29
 6 Le Conseil fédéral fixe les modalités d’application. Si nécessaire, il peut prévoir
 
 que la communication des données soit exécutée gratuitement et à n’importe quel
 moment.
 7 A l’égard des tiers, la surveillance et toutes les informations qui s’y rapportent sont
-soumises au secret postal et au secret des télécommunications (art. 321ter CP28).
+soumises au secret postal et au secret des télécommunications (art. 321ter CP30).
 8 Les propriétaires de réseaux de télécommunication internes et de centraux domes-
 
 tiques sont tenus d’en garantir l’accès aux personnes mandatées par le service et de
@@ -874,8 +880,8 @@ la présente loi peut être achevée conformément au droit de procédure applic
 Une prolongation ne peut être ordonnée que si les conditions prévues par la présente
 loi sont remplies.
 
-27
-28
+29
+30
 
 12
 
@@ -889,9 +895,9 @@ Postes et télécommunications – LF
 
 2 Les cantons désignent les autorités compétentes visées à l’art. 6, let. d, au plus tard
 
-une année après l’entrée en vigueur de la modification du 24 mars 200629. Tant que
+une année après l’entrée en vigueur de la modification du 24 mars 200631. Tant que
 ces autorités n’ont pas été désignées, la surveillance peut être ordonnée par une
-autorité au sens de l’art. 6, let. a, ch. 4.30
+autorité au sens de l’art. 6, let. a, ch. 4.32
 Art. 19
 
 Référendum et entrée en vigueur
@@ -899,14 +905,14 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 200231
+Date de l’entrée en vigueur: 1er janvier 200233
 
-29
-30
 31
+32
+33
 
 RO 2007 942. Cette modification entre en vigueur le 1er avril 2007.
-Introduit par le ch. 3 de l'annexe à la loi du 24 mars 2006, en vigueur depuis le
+Introduit par le ch. 3 de l’annexe à la loi du 24 mars 2006, en vigueur depuis le
 1er avril 2007 (RO 2007 921 940; FF 2003 7245).
 ACF du 31 oct. 2001 (RO 2001 3107)
 
@@ -921,7 +927,7 @@ Annexe
 Modification du droit en vigueur
 Les actes législatifs suivants sont modifiés comme suit:
 
-1. Code pénal32
+1. Code pénal34
 Préambule
 ...
 Art. 179octies
@@ -929,7 +935,7 @@ Art. 179octies
 Art. 400bis
 Abrogé
 
-2. Loi fédérale du 15 juin 1934 sur la procédure pénale33
+2. Loi fédérale du 15 juin 1934 sur la procédure pénale35
 Préambule
 ...
 Art. 66
@@ -939,8 +945,8 @@ Abrogés
 Art. 72
 Abrogé
 
-32
-33
+34
+35
 
 14
 
@@ -951,7 +957,7 @@ Postes et télécommunications – LF
 
 780.1
 
-3. Procédure pénale militaire du 23 mars 197934
+3. Procédure pénale militaire du 23 mars 197936
 Préambule
 ...
 Art. 70
@@ -959,21 +965,21 @@ Art. 70
 Art. 71 à 73
 Abrogés
 
-4. Loi du 20 mars 1981 sur l’entraide pénale internationale35
+4. Loi du 20 mars 1981 sur l’entraide pénale internationale37
 Préambule
 ...
 Art. 18a
 ...
 
-5. Loi du 30 avril 1997 sur les télécommunications36
+5. Loi du 30 avril 1997 sur les télécommunications38
 Préambule
 ...
 Art. 44
 ...
 
-34
-35
 36
+37
+38
 
 RS 322.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 RS 351.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
