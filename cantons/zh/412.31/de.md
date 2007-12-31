@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.31"
 title: "Lehrpersonalgesetz"
 lang: "de"
-version: "2007-08-20"
-source: "https://www.lexfind.ch/tolv/130352/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/130355/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23168"
 format: "pdf"
 ---
@@ -32,28 +32,19 @@ Bestimmungen.
 Gemeindeschulpflegen auf Grund der Schülerzahlen und des Sozialindexes die Anzahl Lehrstellen in Vollzeiteinheiten zu. Die Verordnung5 regelt die Zuteilungsberechnung.
 2 Die Gemeindeschulpflegen legen in einem Stellenplan die Aufteilung der Vollzeiteinheiten auf die Abteilungen und Klassen fest.
 3 Bei geänderten Verhältnissen kann die Anzahl der Vollzeiteinheiten während des Jahres auf Antrag oder nach Anhören der Gemeindeschulpflege angepasst werden.
-4 Der Staatsbeitrag an die Entlöhnung der Lehrpersonen kann
-gekürzt oder verweigert werden, wenn die Gemeindeschulpflege die
-zugewiesenen Vollzeiteinheiten überschreitet.
-§ 4. 1 Der Staat übernimmt insgesamt einen Drittel der Entlöh- Finanzierung
-nung, die Gemeinden übernehmen zwei Drittel. Im gleichen Verhält- der Löhne
-nis beteiligen sich die Gemeinden an den Aufwendungen für berufliche
-Vorsorge, Versicherungen, gesetzliche Zulagen und Abfindungen.
-2 Der Regierungsrat teilt die Gemeinden durch Verordnung6 nach
-ihrer finanziellen Leistungsfähigkeit in Beitragsklassen ein.
+4 . . .16
+§ 4.16
+§ 5. 1 Die Lehrpersonen werden grundsätzlich unbefristet ange- Anstellungsverhältnis
+stellt.15
+2 Für die Stellvertretung von Lehrpersonen können Vikariate eingerichtet werden.
 
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 1
 
 412.31
 
 Lehrpersonalgesetz
-
-Anstellungsverhältnis
-
-§ 5.2 1 Die Lehrpersonen werden auf den Stellen gemäss Stellenplan grundsätzlich unbefristet angestellt.
-2 Für die Stellvertretung von Lehrpersonen können Vikariate eingerichtet werden.
 
 Pensen
 
@@ -90,6 +81,11 @@ Stellenvermittlung
 
 § 9. 1 Die Gemeinden melden der für das Bildungswesen zuständigen Direktion die Besetzung und das Freiwerden von Stellen der
 Volksschule.
+2 Die für das Bildungswesen zuständige Direktion führt ein öffentlich zugängliches Verzeichnis der offenen Stellen.
+
+Rechtsweg
+
+§ 10. 1 Gegen Anordnungen der Schulpflege11, welche das Arbeitsverhältnis der Lehrperson betreffen, kann an die für das Bildungswesen zuständige Direktion rekurriert werden.
 
 2
 
@@ -97,11 +93,8 @@ Lehrpersonalgesetz
 
 412.31
 
-2 Die für das Bildungswesen zuständige Direktion führt ein öffentlich zugängliches Verzeichnis der offenen Stellen.
-
-§ 10. 1 Gegen Anordnungen der Schulpflege11, welche das Arbeits- Rechtsweg
-verhältnis der Lehrperson betreffen, kann an die für das Bildungswesen zuständige Direktion rekurriert werden.
 2 Den Rechtsmitteln gegen die Freistellung kommt keine aufschiebende Wirkung zu.
+
 § 11. 1 Die für das Bildungswesen zuständige Direktion kann Aufsichtsrechtswidrige Anordnungen der Schulpflege11 betreffend eine Lehr- rechtliches
 Einschreiten
 person aufheben. Vorbehalten bleibt § 10 Abs. 1.
@@ -130,17 +123,16 @@ möglichster Gleichbehandlung durch die Gemeinden.
 Pauschale. Die Verordnung5 regelt deren Höhe.9
 § 16. Die Lehrpersonen können nicht verpflichtet werden, in der Niederlassungsfreiheit
 Gemeinde, in der sie unterrichten, Wohnsitz zu nehmen.
-1. 10. 07 - 58
+§ 17. Die Mitspracherechte gemäss § 47 des Personalgesetzes3 Mitsprache
+stehen den Vereinigungen zu, die wesentliche Teile der Volksschullehrerschaft vertreten.
+
+1. 1. 08 - 59
 
 3
 
 412.31
-Mitsprache
 
 Lehrpersonalgesetz
-
-§ 17. Die Mitspracherechte gemäss § 47 des Personalgesetzes3
-stehen den Vereinigungen zu, die wesentliche Teile der Volksschullehrerschaft vertreten.
 
 B. Pflichten
 Berufsauftrag
@@ -180,19 +172,18 @@ Schulpflege
 § 21.11 1 Die Schulpflege und die Schulleitung üben die Aufsicht
 über die Erfüllung der Berufspflichten der Lehrpersonen aus. Die
 Schulpflege bestimmt überdies den Umfang der administrativen Arbeiten und der Zusammenarbeit der Schulen.
-
-4
-
-Lehrpersonalgesetz
-
-412.31
-
 2 Die Schulpflege kann die Teilnahme an Anlässen, Konventen und
 Weiterbildungsveranstaltungen der ganzen Gemeinde, die Schulleitung
 die Teilnahme an schulinternen Anlässen, Konventen und Weiterbildungsveranstaltungen für obligatorisch erklären.
 3 Entschädigungen durch die Gemeinde sind nur gestattet, soweit
 sie ein angemessenes Entgelt für ausserordentliche Aufwendungen
 darstellen. Dasselbe gilt für den Ersatz dienstlicher Auslagen.
+
+4
+
+Lehrpersonalgesetz
+
+412.31
 
 § 22. Die Ausübung einer Nebenbeschäftigung oder eines öffent- 2. Nebenlichen Amtes kann von der Schulpflege11 untersagt werden, wenn die beschäftigungen
 öffentliche
@@ -219,18 +210,17 @@ Mitarbeiterbeurteilung gemäss § 19 Abs. 2 des Personalgesetzes3 treten.
 Gefährdung von Schülerinnen und Schülern zu befürchten ist, kann
 die für das Bildungswesen zuständige Direktion eine Lehrperson vom
 Schuldienst freistellen und ein Vikariat errichten.
+4 Wird während der Freistellung die Besoldung ausgerichtet, kann
+sie nachträglich zurückgefordert werden, wenn die freigestellte Lehrperson wiederholt oder schwer ihre Berufspflichten verletzt oder in
+anderer Weise, insbesondere wegen Verurteilung zu einer Freiheitsstrafe infolge eines Verbrechens oder Vergehens, ihre Vertrauenswürdigkeit schwer beeinträchtigt hat.
 
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 5
 
 412.31
 
 Lehrpersonalgesetz
-
-4 Wird während der Freistellung die Besoldung ausgerichtet, kann
-sie nachträglich zurückgefordert werden, wenn die freigestellte Lehrperson wiederholt oder schwer ihre Berufspflichten verletzt oder in
-anderer Weise, insbesondere wegen Verurteilung zu einer Freiheitsstrafe infolge eines Verbrechens oder Vergehens, ihre Vertrauenswürdigkeit schwer beeinträchtigt hat.
 
 III. Besondere Bestimmungen für Vikariate
 Anstellung
@@ -255,9 +245,9 @@ Lohn
 
 § 27. 1 Die Verordnung5 regelt die Entlöhnung der Vikarinnen
 und Vikare.
-2 Staat und Gemeinde tragen die Kosten für ein Vikariat gemäss
-§ 4, soweit diese von der für das Bildungswesen zuständigen Direktion
-nicht der vertretenen Lehrperson oder Dritten auferlegt werden.
+2 Die Gemeinden tragen die Kosten für ein Vikariat, soweit diese
+von der für das Bildungswesen zuständigen Direktion nicht Dritten
+auferlegt werden.15
 
 IV. Schlussbestimmungen
 Vollzug
@@ -270,16 +260,15 @@ des Gesetzes.
 Angestelltenverhältnis
 
 § 29.2 1 Die bei Inkrafttreten des Gesetzes gewählten Lehrpersonen behalten den Wahlstatus bis zum Ablauf der Amtsperiode.
+2 Ihr Dienstverhältnis wandelt sich in diesem Zeitpunkt in ein Anstellungsverhältnis im Sinne dieses Gesetzes um, sofern das Dienstverhältnis nicht bis zum 15. Februar 2000 gekündigt wird.
+3 Die Bestimmungen des Personalgesetzes3 über die Abfindung
+sind auf diese Kündigungen anwendbar.
 
 6
 
 Lehrpersonalgesetz
 
 412.31
-
-2 Ihr Dienstverhältnis wandelt sich in diesem Zeitpunkt in ein Anstellungsverhältnis im Sinne dieses Gesetzes um, sofern das Dienstverhältnis nicht bis zum 15. Februar 2000 gekündigt wird.
-3 Die Bestimmungen des Personalgesetzes3 über die Abfindung
-sind auf diese Kündigungen anwendbar.
 
 § 30. Die nachstehenden Gesetze werden wie folgt geändert:
 a.
@@ -313,17 +302,21 @@ In Kraft seit 1. Februar 2000 (OS 56, 53).
 9 Fassung gemäss G vom 15. März 2004 (OS 59, 480). In Kraft seit 1. Januar 2005
 (OS 59, 482).
 10 Eingefügt durch Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005,
-412). In Kraft seit 16. August 2006 (OS 61, 219; LS 412.100.1).
+412). In Kraft seit 16. August 2006 (OS 61, 219).
 11 Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005,
-412). In Kraft seit 16. August 2006 (OS 61, 219; LS 412.100.1).
+412). In Kraft seit 16. August 2006 (OS 61, 219).
 12 Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005,
-412). In Kraft seit 16. August 2007 (OS 61, 219; LS 412.100.1).
+412). In Kraft seit 16. August 2007 (OS 61, 219).
 13 Eingefügt durch G vom 15. Januar 2007 (OS 62, 151; ABl 2006, 1117). In Kraft
 seit 20. August 2007.
 14 Fassung gemäss G vom 15. Januar 2007 (OS 62, 151; ABl 2006, 1117). In Kraft
 seit 20. August 2007.
+15 Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005,
+412). In Kraft seit 1. Januar 2008 (OS 61, 219).
+16 Aufgehoben durch Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl
+2005, 412). In Kraft seit 1. Januar 2008 (OS 61, 219).
 2
 
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 7
