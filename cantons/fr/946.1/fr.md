@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "946.1"
 title: "Gesetz über die Spielapparate und Spielsalons"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/25138/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/25141/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5590"
 format: "pdf"
 ---
@@ -64,18 +64,13 @@ publics et la danse.
 CHAPITRE 2
 Organes d’application
 Art. 4
-
 Conseil d’Etat
-
 1 Le Conseil d’Etat exerce la haute surveillance en matière d’appareils de
-
 jeu et de salons de jeu.
-
 2 Il édicte les dispositions d’exécution de la présente loi.
-
 Art. 5
 Direction
-1 La Direction en charge de la police du commerce 1) (ci-après : la
+La Direction en charge de la police du commerce 1) (ci-après : la
 Direction) veille à l’application de la présente loi et de ses dispositions
 d’exécution.
 2 Elle est compétente pour :
@@ -84,6 +79,8 @@ b) autoriser l’interruption de l’exploitation d’un salon de jeu ;
 c) ...
 d) …
 3…
+1
+
 1) Actuellement : Direction de la sécurité et de la justice.
 
 2
@@ -104,8 +101,11 @@ d) contrôler, expertiser et, le cas échéant, séquestrer les appareils de jeu
 3 Il rend, en outre, les décisions que la présente loi ou ses dispositions
 d’exécution ne placent pas dans la compétence d’une autre autorité.
 Art. 7
+
 Police cantonale
+
 1 La Police cantonale est chargée de contrôler :
+
 a) l’autorisation d’exploiter des appareils de jeu ;
 b) le nombre et l’emplacement des appareils à sous servant aux jeux
 d’adresse ;
@@ -125,7 +125,7 @@ administrative.
 2 Toutefois, les décisions fixant la taxe d’exploitation d’un appareil de jeu
 peuvent, dans les trente jours, faire l’objet d’une réclamation auprès du
 Service. Les décisions sur réclamation sont sujettes à recours au Tribunal
-administratif.
+cantonal.
 
 3
 
@@ -150,8 +150,11 @@ fonction de la nature et du genre de l’appareil.
 Art. 11
 …
 Art. 12
+
 Retrait de l’autorisation
+
 1 L’autorisation d’exploiter doit être retirée lorsqu’une des conditions de
+
 son octroi n’est plus remplie ou lorsque l’exploitant d’appareils de jeu
 contrevient aux dispositions des articles 13, 16, 18, 19, 21, 22 et 23 al. 2.
 2 L’autorisation d’exploiter peut être retirée lorsque l’exploitant de
@@ -161,8 +164,11 @@ CHAPITRE 2
 Prescriptions particulières
 1. Appareils de jeu
 Art. 13
+
 Lieu d’exploitation
+
 1 Les appareils de jeu ne peuvent être exploités que dans les établissements
+
 publics visés par la loi sur les établissements publics et la danse ainsi que
 dans des salons de jeu.
 4
@@ -210,7 +216,6 @@ surveillance constante.
 dans un couloir ou une cage d’escalier.
 3 L’exploitant de l’établissement public est responsable de l’observation de
 cette disposition.
-
 Art. 17b Nombre d’appareils dans les établissements publics
 L’exploitant d’un établissement public ne peut mettre à la disposition de sa
 clientèle plus de deux appareils à sous servant aux jeux d’adresse.
@@ -242,11 +247,16 @@ Règles du jeu
 Tout appareil à sous servant aux jeux d’adresse doit indiquer clairement les
 règles du jeu, rédigées en français et en allemand.
 Art. 23
+
 Protection des mineurs
+
 1 L’utilisation d’appareils à sous servant aux jeux d’adresse est interdite
+
 aux personnes âgées de moins de 18 ans révolus.
+
 2 L’interdiction doit être affichée sur l’appareil.
 3 L’exploitant de l’établissement public est responsable de l’observation de
+
 la prescription contenue à l’alinéa 1. Il doit en signaler toute violation à la
 police.
 TITRE III
@@ -303,10 +313,13 @@ jusqu’à l’échéance de celle-ci, dans la mesure où ils remplissent les
 conditions de l’article 26.
 Art. 28
 e) Salon de jeu en construction ou en transformation
-1 Lorsqu’un bâtiment n’est pas encore construit ou se trouve en
+Lorsqu’un bâtiment n’est pas encore construit ou se trouve en
 transformation, une patente peut être octroyée à l’exploitant ou subsister à
 la condition que l’exploitation puisse débuter ou être reprise dans un délai
 n’excédant pas douze mois.
+
+1
+
 7
 
 Appareils et salons de jeu – L
@@ -319,10 +332,13 @@ cette même condition recevoir l’assurance qu’une patente sera octroyée à
 l’exploitant remplissant les conditions légales.
 3 Ces délais peuvent être prolongés pour de justes motifs.
 Art. 29
+
 Obligation d’exploiter
+
 1 Le titulaire de la patente doit exploiter le salon de jeu.
 2 L’exploitation ne peut, sans autorisation, être interrompue pendant plus
 de quatre mois consécutifs.
+
 Art. 30
 
 Retrait de la patente
@@ -345,8 +361,11 @@ aux bonnes mœurs ont été commis ;
 d) qui n’exploite pas le salon de jeu pendant plus de quatre mois
 consécutifs sans autorisation.
 Art. 32
+
 c) Nouvelle demande de patente
+
 1 En cas de retrait de patente, un délai de trois à cinq ans est fixé durant
+
 lequel l’exploitant de salon de jeu ne peut présenter une nouvelle demande
 de patente.
 2 Ce délai court dès le jour où la décision de retrait est devenue exécutoire.
@@ -367,9 +386,13 @@ supplémentaire peut être octroyée par tranche de 5000 habitants en plus.
 2 Toutefois, pour les communes à vocation touristique, la première patente
 peut être octroyée indépendamment du nombre d’habitants.
 Art. 34
+
 Implantation des salons de jeu
+
 1…
-2 L’exploitation d’un salon de jeu est exclue à proximité d’écoles, de
+2
+
+L’exploitation d’un salon de jeu est exclue à proximité d’écoles, de
 centres hospitaliers ou d’établissements analogues.
 3 Un salon de jeu ne peut être ouvert dans les locaux d’un établissement
 public ou d’un commerce ni être en communication directe avec ceux-ci.
@@ -406,23 +429,19 @@ heures.
 2 Le dimanche et les jours fériés, ils peuvent être ouverts de 14 à 23
 heures.
 Art. 39
-
 Protection des mineurs
-
 1 Les personnes âgées de moins de 18 ans révolus n’ont pas accès aux
-
 salons de jeu.
-
 2 Cette interdiction doit être affichée à l’entrée du salon de jeu.
-3
-
-L’exploitant du salon de jeu est responsable de l’observation de ces
+3 L’exploitant du salon de jeu est responsable de l’observation de ces
 prescriptions. Il doit signaler toute violation de la limitation d’âge à la
 police.
-
 Art. 40
+
 Ordre et tranquillité publics
+
 1 L’exploitant du salon de jeu est responsable du maintien de l’ordre dans
+
 ses locaux ; en cas de nécessité, il fait appel à la police.
 2 Il prend toutes les mesures nécessaires pour que l’exploitation du salon
 de jeu n’incommode pas le voisinage.
@@ -459,11 +478,8 @@ Emoluments
 Le Conseil d’Etat fixe le tarif des émoluments perçus pour les décisions
 prises en application de la présente loi.
 Art. 44
-
 Taxes d’exploitation
-
 1 La taxe d’exploitation d’un appareil de jeu est fixée :
-
 a) pour un appareil à sous servant aux jeux d’adresse, à 7 ‰ des mises
 enregistrées par le compteur ;
 b) pour un appareil de distraction, entre un montant minimal de 100
@@ -512,8 +528,11 @@ si l’appareil cesse d’être exploité au cours du premier semestre ou s’il
 installé au cours du second semestre de l’année.
 2…
 Art. 49
+
 Débiteur
+
 1 La taxe d’exploitation et les émoluments concernant les appareils de jeu
+
 sont dus par l’exploitant de l’appareil.
 2 La taxe d’exploitation et les émoluments concernant les salons de jeu
 sont dus par le titulaire de la patente.
@@ -522,8 +541,11 @@ Dispositions pénales, transitoires et finales
 CHAPITRE PREMIER
 Dispositions pénales
 Art. 50
+
 Sanctions
+
 1 Est puni d’une amende jusqu’à 2000 francs, ou jusqu’à 10 000 francs en
+
 cas de récidive dans les cinq ans à compter du moment de l’infraction :
 a) celui qui exploite un appareil de jeu sans être au bénéfice d’une
 autorisation d’exploiter ;
