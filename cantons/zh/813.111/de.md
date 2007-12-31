@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.111"
 title: "Verordnung über Leistungen und Gebühren der kantonalen Spitäler"
 lang: "de"
-version: "2005-01-01"
-source: "https://zh.odat.ch/cc/813.111-047.html"
+version: "2008-01-01"
+source: "https://zh.odat.ch/cc/813.111-059.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22566"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -20,32 +20,38 @@ Der Regierungsrat beschliesst:
 
 ###### § 1 Gebührenerhebung
 
-Die kantonalen Spitäler, einschliesslich ambulanter Einrichtungen, erheben für ihre Leistungen Gebühren nach dieser Verordnung. Vorbehalten bleiben:
+<sup>1</sup> Die kantonalen Spitäler, einschliesslich ambulanter Einrichtungen, erheben für ihre Leistungen Gebühren nach dieser Verordnung. Vorbehalten bleiben:
 
-- a) Regelungen im Bereich der obligatorischen Sozialversicherungsgesetzgebung des Bundes,
-- b) Vereinbarungen zwischen der Gesundheitsdirektion und Versicherern, Amtsstellen oder anderen Taxgaranten. Die Gebührenordnung für die Verwaltungsbehörden[^2] kommt ergänzend zur Anwendung.
+- a. Regelungen im Bereich der obligatorischen Sozialversicherungsgesetzgebung des Bundes,
+- b. Vereinbarungen zwischen der Gesundheitsdirektion und Versicherern, Amtsstellen oder anderen Taxgaranten.
+
+<sup>2</sup> Die Gebührenordnung für die Verwaltungsbehörden[^2] kommt ergänzend zur Anwendung.
 
 ###### § 2 Patientinnen und Patienten
 
-Patientinnen und Patienten im Sinne dieser Verordnung sind Personen, die in einem kantonalen Spital behandelt werden. Ihnen gleichgestellt sind Personen, die sich auf Grund einer fürsorgerischen Freiheitsentziehung in einem kantonalen Spital aufhalten oder dort im Rahmen eines Massnahmenvollzugs gemäss StGB[^3] behandelt werden.
+<sup>1</sup> Patientinnen und Patienten im Sinne dieser Verordnung sind Personen, die in einem kantonalen Spital behandelt werden. Ihnen gleichgestellt sind Personen, die sich auf Grund einer fürsorgerischen Freiheitsentziehung in einem kantonalen Spital aufhalten oder dort im Rahmen eines Massnahmenvollzugs gemäss StGB[^3] behandelt werden.
 
-Als Behandlung gelten alle medizinischen, pflegerischen und betreuerischen Massnahmen zur Untersuchung und Therapie.
+<sup>2</sup> Als Behandlung gelten alle medizinischen, pflegerischen und betreuerischen Massnahmen zur Untersuchung und Therapie.
 
 ###### § 3 Patientengruppen
 
-Die Patientinnen und Patienten werden nach ihrem Wohnsitz wie folgt unterschieden:
+<sup>1</sup> Die Patientinnen und Patienten werden nach ihrem Wohnsitz wie folgt unterschieden:
 
-- a) Zürcherische Patientinnen und Patienten sind Personen, die zivilrechtlichen Wohnsitz im Kanton haben oder die wirtschaftliche Hilfe gemäss dem Sozialhilfegesetz beanspruchen können.
-- b) Schweizerische Patientinnen und Patienten sind Personen mit zivilrechtlichem Wohnsitz in anderen Kantonen. Diesen gleichgestellt sind Personen im Geltungsbereich von Art. 95a KVG[^4]. Die Gleichstellung erfolgt nur für die in der genannten Bestimmung vorgesehenen Leistungen und nur so weit, als sie im Anwendungsbereich dieser Verordnung liegen.
-- c) Ausländische Patientinnen und Patienten sind Personen mit zivilrechtlichem Wohnsitz im Ausland, die nicht unter lit. b Satz 2 fallen. Massgebend ist der Wohnsitz zu Beginn der ambulanten Behandlung oder des Aufenthaltes im Spital.
+- a. Zürcherische Patientinnen und Patienten sind Personen, die zivilrechtlichen Wohnsitz im Kanton haben oder die wirtschaftliche Hilfe gemäss dem Sozialhilfegesetz beanspruchen können.
+- b. Schweizerische Patientinnen und Patienten sind Personen mit zivilrechtlichem Wohnsitz in anderen Kantonen. Diesen gleichgestellt sind Personen im Geltungsbereich von Art. 95a KVG[^4]. Die Gleichstellung erfolgt nur für die in der genannten Bestimmung vorgesehenen Leistungen und nur so weit, als sie im Anwendungsbereich dieser Verordnung liegen.
+- c. Ausländische Patientinnen und Patienten sind Personen mit zivilrechtlichem Wohnsitz im Ausland, die nicht unter lit. b Satz 2 fallen.
+
+<sup>2</sup> Massgebend ist der Wohnsitz zu Beginn der ambulanten Behandlung oder des Aufenthaltes im Spital.
 
 ###### § 4 Vollkosten
 
-Die Vollkosten im Sinne dieser Verordnung entsprechen den durchschnittlichen Fallkosten in der allgemeinen Abteilung. Sie setzen sich zusammen aus:
+<sup>1</sup> Die Vollkosten im Sinne dieser Verordnung entsprechen den durchschnittlichen Fallkosten in der allgemeinen Abteilung. Sie setzen sich zusammen aus:
 
-- a) den Betriebskosten, bestehend aus dem Personalaufwand und dem Sachaufwand ohne Investitionen; die Kosten der Nebenbetriebe werden nicht mit einbezogen,
-- b) den Investitionskosten, bestehend aus Verzinsung und Abschreibungen,
-- c) den Kosten für Lehre und Forschung, soweit sie nicht von Dritten übernommen werden. Sie können innerhalb eines Spitals nach medizinischen Fachgebieten oder Fallgruppen differenziert werden.
+- a. den Betriebskosten, bestehend aus dem Personalaufwand und dem Sachaufwand ohne Investitionen; die Kosten der Nebenbetriebe werden nicht mit einbezogen,
+- b. den Investitionskosten, bestehend aus Verzinsung und Abschreibungen,
+- c. den Kosten für Lehre und Forschung, soweit sie nicht von Dritten übernommen werden.
+
+<sup>2</sup> Sie können innerhalb eines Spitals nach medizinischen Fachgebieten oder Fallgruppen differenziert werden.
 
 # II. Leistungskategorien
 
@@ -55,26 +61,29 @@ Die Behandlung der Patientinnen und Patienten erfolgt ambulant oder stationär. 
 
 ###### § 6 Ambulante Behandlung
 
-Bei ambulanter Behandlung erbringt das Spital Basisleistungen nach den Standards der obligatorischen Krankenpflegeversicherung (ambulant Basis).
+<sup>1</sup> Bei ambulanter Behandlung erbringt das Spital Basisleistungen nach den Standards der obligatorischen Krankenpflegeversicherung (ambulant Basis).
 
-Das Spital kann Zusatzleistungen anbieten, die über die Standards von Abs. 1 hinaus gehen oder für die keine Standards bestehen (ambulant Privat).
+<sup>2</sup> Das Spital kann Zusatzleistungen anbieten, die über die Standards von Abs. 1 hinaus gehen oder für die keine Standards bestehen (ambulant Privat).
 
-###### § 7 Stationäre Behandlung – a) Allgemeine Abteilung
+###### § 7 Stationäre Behandlung – a. Allgemeine Abteilung
 
-In der allgemeinen Abteilung erbringt das Spital Basisleistungen nach den Standards der obligatorischen Krankenpflegeversicherung.
+<sup>1</sup> In der allgemeinen Abteilung erbringt das Spital Basisleistungen nach den Standards der obligatorischen Krankenpflegeversicherung.
 
-Es bestimmt die zur Verfügung gestellte Infrastruktur sowie Zeitpunkt und Ablauf der Behandlung im Rahmen der Vorschriften der Gesundheits- und Patientengesetzgebung. Die Patientinnen und Patienten haben insbesondere keinen Anspruch auf Arzt- und Zimmerwahl.
+<sup>2</sup> Es bestimmt die zur Verfügung gestellte Infrastruktur sowie Zeitpunkt und Ablauf der Behandlung im Rahmen der Vorschriften der Gesundheits- und Patientengesetzgebung. Die Patientinnen und Patienten haben insbesondere keinen Anspruch auf Arzt- und Zimmerwahl.
 
-###### § 8 b) Halbprivate und private Abteilung
+###### § 8 b. Halbprivate und private Abteilung
 
-In den halbprivaten und privaten Abteilungen bietet das Spital den Patientinnen und Patienten Zusatzleistungen an wie bei Unterkunft und Verpflegung, der Behandlung oder im administrativen Bereich.
+<sup>1</sup> In den halbprivaten und privaten Abteilungen bietet das Spital den Patientinnen und Patienten Zusatzleistungen an wie bei Unterkunft und Verpflegung, der Behandlung oder im administrativen Bereich.
 
-Patientinnen und Patienten der halbprivaten Abteilung haben in der Regel Anspruch auf
+<sup>2</sup> Patientinnen und Patienten der halbprivaten Abteilung haben in der Regel Anspruch auf
 
-- a) Unterbringung in einem Zweierzimmer,
-- b) Behandlung durch die Leitende Ärztin oder den Leitenden Arzt oder eine andere Fachärztin oder einen anderen Facharzt mit entsprechender Berechtigung; sie haben keinen Anspruch auf Behandlung durch die Chefärztin oder den Chefarzt. Patientinnen und Patienten der Privatabteilung haben in der Regel Anspruch auf
-- a) Unterbringung in einem Einerzimmer,
-- b) Behandlung durch die Chefärztin oder den Chefarzt oder eine Stellvertretung mit entsprechender Berechtigung.
+- a. Unterbringung in einem Zweierzimmer,
+- b. Behandlung durch die Leitende Ärztin oder den Leitenden Arzt oder eine andere Fachärztin oder einen anderen Facharzt mit entsprechender Berechtigung; sie haben keinen Anspruch auf Behandlung durch die Chefärztin oder den Chefarzt.
+
+<sup>3</sup> Patientinnen und Patienten der Privatabteilung haben in der Regel Anspruch auf
+
+- a. Unterbringung in einem Einerzimmer,
+- b. Behandlung durch die Chefärztin oder den Chefarzt oder eine Stellvertretung mit entsprechender Berechtigung.
 
 ###### § 9 Weitere Leistungen
 
@@ -82,48 +91,54 @@ In den Bereichen der ambulanten und stationären Versorgung können weitere Leis
 
 # III. Festlegung der Taxen
 
-###### § 10 Ambulante Behandlung – a) Ambulant Basis
+###### § 10 Ambulante Behandlung – a. Ambulant Basis
 
-Für Behandlungen der Kategorie ambulant Basis verrechnet das Spital seine Leistungen nach folgenden Regelwerken:
+<sup>1</sup> Für Behandlungen der Kategorie ambulant Basis verrechnet das Spital seine Leistungen nach folgenden Regelwerken:
 
-- a) TARMED für die darin definierten Leistungen,
-- b) weitere vom Bundesrat genehmigte Regelwerke, insbesondere solche für zahnärztliche Behandlung, Physio-, Ergo- und Logotherapie, Ernährungsberatung, Diabetesberatung, Still- und Stomaberatung sowie ambulante Pflege, Analysen und Arzneimittel, Mittel und Gegenstände. Von diesen Regelwerken nicht erfasste Leistungen werden wie jene Leistungen verrechnet, denen sie nach Anforderungen und Aufwand am nächsten kommen. Es kommen die im Bereich der Unfall-, Invaliden- und Militärversicherung geltenden Taxpunkte und Taxpunktwerte zur Anwendung. Für Behandlungen von schweizerischen und ausländischen Patientinnen und Patienten gemäss § 3 Abs. 1 lit. b und c werden auf den Taxen Zuschläge von 20% erhoben.
+- a. TARMED für die darin definierten Leistungen,
+- b. weitere vom Bundesrat genehmigte Regelwerke, insbesondere solche für zahnärztliche Behandlung, Physio-, Ergo- und Logotherapie, Ernährungsberatung, Diabetesberatung, Still- und Stomaberatung sowie ambulante Pflege, Analysen und Arzneimittel, Mittel und Gegenstände.
 
-###### § 11 b) Ambulant Privat
+<sup>2</sup> Von diesen Regelwerken nicht erfasste Leistungen werden wie jene Leistungen verrechnet, denen sie nach Anforderungen und Aufwand am nächsten kommen.
 
-Für Zusatzleistungen nach § 6 Abs. 2 erhebt das Spital Zusatztaxen.
+<sup>3</sup> Es kommen die im Bereich der Unfall-, Invaliden- und Militärversicherung geltenden Taxpunkte und Taxpunktwerte zur Anwendung.
 
-Die Zusatztaxen werden nach marktwirtschaftlichen Grundsätzen festgelegt. Sie können nach Patientengruppen gemäss § 3 abgestuft werden.
+<sup>4</sup> Für Behandlungen von schweizerischen und ausländischen Patientinnen und Patienten gemäss § 3 Abs. 1 lit. b und c werden auf den Taxen Zuschläge von 20% erhoben.
 
-Die Rechnungstellung für die Beanspruchung einer honorarberechtigten Ärztin oder eines honorarberechtigten Arztes richtet sich nach § 16.
+###### § 11 b. Ambulant Privat
 
-###### § 12 Stationäre Behandlung – a) Grundsatz
+<sup>1</sup> Für Zusatzleistungen nach § 6 Abs. 2 erhebt das Spital Zusatztaxen.
 
-Für stationäre Behandlungen werden in der Regel Pauschalen verrechnet.
+<sup>2</sup> Die Zusatztaxen werden nach marktwirtschaftlichen Grundsätzen festgelegt. Sie können nach Patientengruppen gemäss § 3 abgestuft werden.
 
-Die Taxen können nach Spital, Abteilungen innerhalb des Spitals, medizinischen Fachgebieten, Fallgruppen sowie nach Patientengruppen gemäss § 3 abgestuft werden.
+<sup>3</sup> Die Rechnungstellung für die Beanspruchung einer honorarberechtigten Ärztin oder eines honorarberechtigten Arztes richtet sich nach § 16.
 
-Die Kosten für Behandlungen auf einer Intensivpflegestation, für Implantate, für Medikamente sowie für weitere besondere diagnostische, pflegerische oder therapeutische Leistungen können getrennt in Rechnung gestellt werden, soweit sie nicht in den Pauschalen enthalten sind.
+###### § 12 Stationäre Behandlung – a. Grundsatz
 
-Bei besonders aufwendigen Behandlungen, deren Kosten wesentlich von den durchschnittlichen Fallkosten abweichen, können ganz oder teilweise Einzelleistungen nach den Regeln und Grundsätzen von §§ 10 und 11 verrechnet oder Spezialpauschalen festgelegt werden.
+<sup>1</sup> Für stationäre Behandlungen werden in der Regel Pauschalen verrechnet.
 
-###### § 13 b) Grundtaxe
+<sup>2</sup> Die Taxen können nach Spital, Abteilungen innerhalb des Spitals, medizinischen Fachgebieten, Fallgruppen sowie nach Patientengruppen gemäss § 3 abgestuft werden.
 
-Bei der stationären Behandlung erhebt das Spital eine Grundtaxe.
+<sup>3</sup> Die Kosten für Behandlungen auf einer Intensivpflegestation, für Implantate, für Medikamente sowie für weitere besondere diagnostische, pflegerische oder therapeutische Leistungen können getrennt in Rechnung gestellt werden, soweit sie nicht in den Pauschalen enthalten sind.
 
-Bei zürcherischen Patientinnen und Patienten deckt die Grundtaxe die Vollkosten im Sinne von § 4 ohne die Kosten für Lehre und Forschung.
+<sup>4</sup> Bei besonders aufwendigen Behandlungen, deren Kosten wesentlich von den durchschnittlichen Fallkosten abweichen, können ganz oder teilweise Einzelleistungen nach den Regeln und Grundsätzen von §§ 10 und 11 verrechnet oder Spezialpauschalen festgelegt werden.
 
-Bei Pflichtleistungen der obligatorischen Krankenpflegeversicherung wird zürcherischen Patientinnen und Patienten der halbprivaten und privaten Abteilung von der Grundtaxe ein Betrag abgezogen, der dem Anteil entspricht, den die öffentliche Hand gemäss Bundesrecht bei der stationären Spitalbehandlung in Halbprivat- und Privatabteilungen übernehmen muss.
+###### § 13 b. Grundtaxe
 
-Für Behandlungen von schweizerischen und ausländischen Patientinnen und Patienten beträgt die Grundtaxe maximal 200% der Vollkosten im Sinne von § 4.
+<sup>1</sup> Bei der stationären Behandlung erhebt das Spital eine Grundtaxe.
 
-###### § 14 c) Zusatztaxen
+<sup>2</sup> Bei zürcherischen Patientinnen und Patienten deckt die Grundtaxe die Vollkosten im Sinne von § 4 ohne die Kosten für Lehre und Forschung.
 
-Für Zusatzleistungen gemäss § 8 erhebt das Spital Zusatztaxen.
+<sup>3</sup> Bei Pflichtleistungen der obligatorischen Krankenpflegeversicherung wird zürcherischen Patientinnen und Patienten der halbprivaten und privaten Abteilung von der Grundtaxe ein Betrag abgezogen, der dem Anteil entspricht, den die öffentliche Hand gemäss Bundesrecht bei der stationären Spitalbehandlung in Halbprivat- und Privatabteilungen übernehmen muss.
 
-Die Zusatztaxen werden nach marktwirtschaftlichen Grundsätzen festgelegt.
+<sup>4</sup> Für Behandlungen von schweizerischen und ausländischen Patientinnen und Patienten beträgt die Grundtaxe maximal 200% der Vollkosten im Sinne von § 4.
 
-Die Rechnungstellung für die Beanspruchung einer honorarberechtigten Ärztin oder eines honorarberechtigten Arztes richtet sich nach § 16.
+###### § 14 c. Zusatztaxen
+
+<sup>1</sup> Für Zusatzleistungen gemäss § 8 erhebt das Spital Zusatztaxen.
+
+<sup>2</sup> Die Zusatztaxen werden nach marktwirtschaftlichen Grundsätzen festgelegt.
+
+<sup>3</sup> Die Rechnungstellung für die Beanspruchung einer honorarberechtigten Ärztin oder eines honorarberechtigten Arztes richtet sich nach § 16.
 
 ###### § 15 Taxen für weitere Leistungen
 
@@ -131,11 +146,11 @@ Die Taxen für Leistungen gemäss § 9 werden vom Spital nach marktwirtschaftlic
 
 ###### § 16 Ärztliche Zusatzhonorare
 
-Ambulante Privatpatientinnen und Privatpatienten sowie stationäre Patientinnen und Patienten der Halbprivat- und Privatabteilungen schulden für die Beanspruchung einer honorarberechtigten Ärztin oder eines honorarberechtigten Arztes ein Zusatzhonorar.
+<sup>1</sup> Ambulante Privatpatientinnen und Privatpatienten sowie stationäre Patientinnen und Patienten der Halbprivat- und Privatabteilungen schulden für die Beanspruchung einer honorarberechtigten Ärztin oder eines honorarberechtigten Arztes ein Zusatzhonorar.
 
-Das Zusatzhonorar wird nach den Bestimmungen des Privatrechts vereinbart oder festgelegt.
+<sup>2</sup> Das Zusatzhonorar wird nach den Bestimmungen des Privatrechts vereinbart oder festgelegt.
 
-Die Gesundheitsdirektion kann Empfehlungen über die Zusatzhonorare, insbesondere über ihre Obergrenze, erlassen.
+<sup>3</sup> Die Gesundheitsdirektion kann Empfehlungen über die Zusatzhonorare, insbesondere über ihre Obergrenze, erlassen.
 
 ###### § 17 Sonderleistungen
 
@@ -143,16 +158,16 @@ Für Sonderleistungen wie besondere Transporte oder Berichte und Gutachten für 
 
 ###### § 18 Besondere Patientengruppen
 
-Das Spital verrechnet für gesunde Neugeborene auf der Wöchnerinnenabteilung keine Taxen.
+<sup>1</sup> Das Spital verrechnet für gesunde Neugeborene auf der Wöchnerinnenabteilung keine Taxen.
 
-Für Pflegepatientinnen und -patienten werden neben den Taxen für die Behandlung kostendeckende Taxen für Unterkunft, Verpflegung und Betreuung erhoben.
+<sup>2</sup> Für Pflegepatientinnen und -patienten werden neben den Taxen für die Behandlung kostendeckende Taxen für Unterkunft, Verpflegung und Betreuung erhoben.
 
-Das Spital erhebt kostendeckende Taxen für Personen, die
+<sup>3</sup> Das Spital erhebt kostendeckende Taxen für Personen, die
 
-- a) von einer Behörde eingewiesen worden sind,
-- b) sich regelmässig nur tagsüber oder während der Nacht im Spital aufhalten,
-- c) sich während der Ferien der sie sonst betreuenden Personen im Spital aufhalten,
-- d) Patientinnen oder Patienten begleiten.
+- a. von einer Behörde eingewiesen worden sind,
+- b. sich regelmässig nur tagsüber oder während der Nacht im Spital aufhalten,
+- c. sich während der Ferien der sie sonst betreuenden Personen im Spital aufhalten,
+- d. Patientinnen oder Patienten begleiten.
 
 ###### § 19 Ein- und Austrittstag
 
@@ -164,9 +179,9 @@ Beim Übertritt einer Patientin oder eines Patienten in die Halbprivat- oder Pri
 
 ###### § 21 Verzug und Urlaub
 
-Tritt eine Patientin oder ein Patient die vereinbarte Behandlung nicht termingerecht an oder nimmt sie oder er während des Spitalaufenthalts Urlaub, so verrechnet das Spital die Taxen für die versicherte Kategorie für höchstens drei Tage.
+<sup>1</sup> Tritt eine Patientin oder ein Patient die vereinbarte Behandlung nicht termingerecht an oder nimmt sie oder er während des Spitalaufenthalts Urlaub, so verrechnet das Spital die Taxen für die versicherte Kategorie für höchstens drei Tage.
 
-Bei Urlaub werden Aus- und Wiedereintrittstag zu vollen Ansätzen verrechnet.
+<sup>2</sup> Bei Urlaub werden Aus- und Wiedereintrittstag zu vollen Ansätzen verrechnet.
 
 ###### § 22 Taxermässigung
 
@@ -176,21 +191,27 @@ Das Spital kann die Taxen für Leistungen der allgemeinen Abteilungen angemessen
 
 ###### § 23 Grundsatz
 
-Das Spital gewährt zürcherischen Patientinnen oder Patienten sowie Patientinnen und Patienten mit Wohnsitz in einem Kanton, dem gegenüber sich der Kanton Zürich vertraglich zur Versorgung seiner Bevölkerung verpflichtet hat, bei der Aufnahme den Vorrang. Vorbehalten bleibt die Aufnahmepflicht nach dem Gesundheitsgesetz.
+<sup>1</sup> Das Spital gewährt zürcherischen Patientinnen oder Patienten sowie Patientinnen und Patienten mit Wohnsitz in einem Kanton, dem gegenüber sich der Kanton Zürich vertraglich zur Versorgung seiner Bevölkerung verpflichtet hat, bei der Aufnahme den Vorrang. Vorbehalten bleibt die Aufnahmepflicht nach dem Gesundheitsgesetz.
 
-Es nimmt andere Patientinnen oder Patienten auf, soweit es die räumlichen und personellen Verhältnisse gestatten.
+<sup>2</sup> Es nimmt andere Patientinnen oder Patienten auf, soweit es die räumlichen und personellen Verhältnisse gestatten.
 
-Das Spital behandelt ausländische Patientinnen oder Patienten in der Regel in der Privatabteilung oder in der Taxkategorie ambulant Privat.
+<sup>3</sup> Das Spital behandelt ausländische Patientinnen oder Patienten in der Regel in der Privatabteilung oder in der Taxkategorie ambulant Privat.
 
 ###### § 24 Aufnahmeformalitäten
 
-Bei der Aufnahme legt die Patientin oder der Patient folgende Unterlagen vor:
+<sup>1</sup> Bei der Aufnahme legt die Patientin oder der Patient folgende Unterlagen vor:
 
-- a) einen Personalausweis oder einen gleichwertigen Ausweis,
-- b) die unterzeichnete Eintrittserklärung mit der Angabe, in welcher Leistungskategorie die Behandlung erfolgen soll,
-- c) das Zeugnis der einweisenden Ärztin oder des einweisenden Arztes, ausser in Notfällen,
-- d) bei stationärer Behandlung eine vorbehaltlose Kostengutsprache eines Versicherers, einer Amtsstelle oder eines anderen von der Gesundheitsdirektion anerkannten Garanten,
-- e) soweit nach den Umständen möglich, eine schriftliche Bestätigung der Patientin oder des Patienten, dass sie oder er über die von ihr oder ihm persönlich zu übernehmenden voraussichtlichen Kosten der Behandlung in Kenntnis gesetzt wurde. Werden diese Unterlagen bei der Aufnahme nicht vorgelegt oder bei Notfällen nicht innert fünf Arbeitstagen nachgereicht, kann das Spital eine unverzinsliche Sicherstellung im Umfang des mutmasslichen Rechnungsbetrages verlangen. Die Kosten für die Abklärungen des Spitals werden den Patientinnen oder Patienten nach § 1 Abs. 2 in Rechnung gestellt. Das Spital ist berechtigt, bei den Gemeinden Auskünfte zur Feststellung des Wohnsitzes von Patientinnen oder Patienten einzuholen. Zürcherische Gemeinden dürfen für die Erteilung der Auskünfte keine Gebühren erheben.
+- a. einen Personalausweis oder einen gleichwertigen Ausweis,
+- b. die unterzeichnete Eintrittserklärung mit der Angabe, in welcher Leistungskategorie die Behandlung erfolgen soll,
+- c. das Zeugnis der einweisenden Ärztin oder des einweisenden Arztes, ausser in Notfällen,
+- d. bei stationärer Behandlung eine vorbehaltlose Kostengutsprache eines Versicherers, einer Amtsstelle oder eines anderen von der Gesundheitsdirektion anerkannten Garanten,
+- e. soweit nach den Umständen möglich, eine schriftliche Bestätigung der Patientin oder des Patienten, dass sie oder er über die von ihr oder ihm persönlich zu übernehmenden voraussichtlichen Kosten der Behandlung in Kenntnis gesetzt wurde.
+
+<sup>2</sup> Werden diese Unterlagen bei der Aufnahme nicht vorgelegt oder bei Notfällen nicht innert fünf Arbeitstagen nachgereicht, kann das Spital eine unverzinsliche Sicherstellung im Umfang des mutmasslichen Rechnungsbetrages verlangen.
+
+<sup>3</sup> Die Kosten für die Abklärungen des Spitals werden den Patientinnen oder Patienten nach § 1 Abs. 2 in Rechnung gestellt.
+
+<sup>4</sup> Das Spital ist berechtigt, bei den Gemeinden Auskünfte zur Feststellung des Wohnsitzes von Patientinnen oder Patienten einzuholen. Zürcherische Gemeinden dürfen für die Erteilung der Auskünfte keine Gebühren erheben.
 
 # V. Taxbezug
 
@@ -198,35 +219,35 @@ Bei der Aufnahme legt die Patientin oder der Patient folgende Unterlagen vor:
 
 Die Taxen werden geschuldet:
 
-- a) von der Patientin oder vom Patienten,
-- b) von Taxgaranten,
-- c) von Dritten für Leistungen, die in ihrem Auftrag erbracht wurden.
+- a. von der Patientin oder vom Patienten,
+- b. von Taxgaranten,
+- c. von Dritten für Leistungen, die in ihrem Auftrag erbracht wurden.
 
-###### § 26 Solidarhaftung
+###### § 26[^5] Solidarhaftung
 
 Neben der Patientin oder dem Patienten haften dem Spital solidarisch:
 
-- a) der in rechtlich ungetrennter Ehe lebende Ehegatte,
-- b) die Inhaber der elterlichen Sorge,
-- c) die Person, die mit der Patientin oder dem Patienten in registrierter Partnerschaft lebt.
+- a. der in rechtlich und tatsächlich ungetrennter Ehe lebende Ehegatte,
+- b. die Inhaber der elterlichen Sorge,
+- c. die Person, die mit der Patientin oder dem Patienten in tatsächlich ungetrennter eingetragener Partnerschaft lebt.
 
 ###### § 27 Fälligkeit, Verrechnung und Verjährung
 
-Die Fälligkeit der Taxforderung und die Verzugszinse richten sich nach § 29 a des Verwaltungsrechtspflegegesetzes[^5].
+<sup>1</sup> Die Fälligkeit der Taxforderung und die Verzugszinse richten sich nach § 29 a des Verwaltungsrechtspflegegesetzes[^6].
 
-Die Taxschuldnerin oder der Taxschuldner darf eine Forderung nicht mit der Taxforderung des Spitals verrechnen.
+<sup>2</sup> Die Taxschuldnerin oder der Taxschuldner darf eine Forderung nicht mit der Taxforderung des Spitals verrechnen.
 
-Die Taxforderung verjährt mit Ablauf von zehn Jahren ab dem Datum der Rechnungstellung.
+<sup>3</sup> Die Taxforderung verjährt mit Ablauf von zehn Jahren ab dem Datum der Rechnungstellung.
 
-Die Bestimmungen des Obligationenrechts[^6] über Abtretung und Schuldübernahme sind anwendbar.
+<sup>4</sup> Die Bestimmungen des Obligationenrechts[^7] über Abtretung und Schuldübernahme sind anwendbar.
 
 # VI. Verschiedene Bestimmungen
 
 ###### § 28 Taxverträge
 
-Die Gesundheitsdirektion kann mit Versicherern, Amtsstellen und andern Taxgaranten Verträge abschliessen, in denen von dieser Verordnung abgewichen wird.
+<sup>1</sup> Die Gesundheitsdirektion kann mit Versicherern, Amtsstellen und andern Taxgaranten Verträge abschliessen, in denen von dieser Verordnung abgewichen wird.
 
-Die Verträge bedürfen der Genehmigung durch den Regierungsrat, soweit dieser nichts anderes bestimmt.
+<sup>2</sup> Die Verträge bedürfen der Genehmigung durch den Regierungsrat, soweit dieser nichts anderes bestimmt.
 
 ###### § 29 Vollzug
 
@@ -240,19 +261,25 @@ Gegen die Taxfestsetzung durch das Spital kann bei der Gesundheitsdirektion Reku
 
 Mit Inkrafttreten dieser Verordnung werden folgende Erlasse aufgehoben:
 
-- a) Taxordnung der kantonalen Krankenhäuser vom 1. April 1992,
-- b) Taxordnung für das Kantonsspital Winterthur vom 24. September 2003.
+- a. Taxordnung der kantonalen Krankenhäuser vom 1. April 1992,
+- b. Taxordnung für das Kantonsspital Winterthur vom 24. September 2003.
 
 ###### § 32 Inkrafttreten
 
-Diese Verordnung tritt am 1. Januar 2005 in Kraft. Sie bedarf der Genehmigung[^7] durch den Kantonsrat.
+Diese Verordnung tritt am 1. Januar 2005 in Kraft. Sie bedarf der Genehmigung[^8] durch den Kantonsrat.
 
-<sup>682</sup>
+# Übergangsbestimmung zur Änderung vom 29. November 2006
+
+(OS 62, 462)
+
+Bis zur Aufhebung des Gesetzes über die Registrierung gleichgeschlechtlicher Paare[^9] gilt § 26 lit. c sinngemäss für eine Person, die mit der Patientin oder dem Patienten in registrierter Partnerschaft lebt.
 
 [^1]: OS 59, 372.
-[^2]: .
+[^2]: LS 682.
 [^3]: SR 311.0.
 [^4]: SR 832.10.
-[^5]: 175.2.
-[^6]: SR 220.
-[^7]: Vom Kantonsrat genehmigt am 15. November 2004.
+[^5]: Fassung gemäss RRB vom 29. November 2006 (OS 62, 462; ABl 2006, 1696). In Kraft seit 1. Januar 2008.
+[^6]: LS 175.2.
+[^7]: SR 220.
+[^8]: Vom Kantonsrat genehmigt am 15. November 2004.
+[^9]: LS 231.2.
