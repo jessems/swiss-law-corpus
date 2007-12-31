@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "651"
 title: "Loi concernant la péréquation financière"
 lang: "fr"
-version: "2007-03-01"
-source: "https://www.lexfind.ch/tolv/48957/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/48959/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9241"
 format: "pdf"
 ---
@@ -591,6 +591,179 @@ année du nouveau régime de péréquation.
 Les alinéas qui précèdent s'appliquent par analogie aux taux des impôts
 ecclésiastiques.
 
+Régime
+transitoire
+
+Art. 42a26) Sauf disposition légale contraire, les charges relatives aux années
+précédant l'entrée en vigueur d'une modification de la présente loi sont
+réparties entre l'Etat et les communes selon l'ancien droit.
+
+Domaines et clés
+de répartition
+utilisés pour les
+paiements 2008
+
+Art. 42b26) La péréquation financière indirecte régit la répartition des charges
+entre l’Etat et les communes dans les domaines et selon les clés
+suivants pour les paiements 2008 :
+Domaine
+
+Etat
+%
+
+Communes
+%
+
+1.
+1.1
+
+Action sociale
+Service dentaire scolaire25)
+
+62
+50
+
+38
+50
+
+2.
+
+Assurances sociales
+
+66,66 (deux tiers)
+
+33,33 (un tiers)
+
+10
+
+651
+3.
+
+Allocations familiales dans
+l'agriculture après couverture
+par les contributions de
+l'agriculture
+
+100
+
+0
+
+4.
+
+Santé
+
+100
+
+0
+
+5.
+
+Enseignement (dépenses dites
+générales selon les articles
+2)
+152 et 153 de la loi scolaire
+et frais d’exploitation et
+dépenses d’investissement des
+institutions selon l’article 40
+de la loi scolaire)24)
+
+36,5
+
+63,5
+
+Mesures en faveur des
+demandeurs d'emploi
+
+50
+
+50
+
+6.
+
+Domaines et clés
+de répartition
+utilisés pour les
+paiements 2009
+et 2010
+
+Art. 42c26) La péréquation financière indirecte régit la répartition des charges
+entre l’Etat et les communes dans les domaines et selon les clés
+suivants pour les paiements 2009 et 2010 :
+Domaine
+
+Etat
+%
+
+Communes
+%
+
+1.
+1.1
+
+Action sociale
+Service dentaire scolaire25)
+
+72
+50
+
+28
+50
+
+2.
+
+Assurances sociales
+
+67,5
+
+32,5
+
+3.
+
+Allocations familiales dans
+l'agriculture après couverture
+par les contributions de
+l'agriculture
+
+100
+
+0
+
+4.
+
+Santé
+
+100
+
+0
+
+5.
+
+Enseignement (dépenses dites
+générales selon les articles
+2)
+152 et 153 de la loi scolaire
+et frais d’exploitation et
+dépenses d’investissement des
+institutions selon l’article 40
+de la loi scolaire)24)
+
+36,5
+
+63,5
+
+Mesures en faveur des
+demandeurs d'emploi
+
+50
+
+50
+
+6.
+
+11
+
+651
+
 Modification du
 droit en vigueur
 
@@ -600,11 +773,6 @@ Article 153, alinéa 2
 …6)
 Article 154, alinéas 1 et 3
 …6)
-
-10
-
-651
-
 2
 
 Le décret du 14 décembre 1994 fixant la répartition des dépenses scolaires7)
@@ -634,14 +802,14 @@ Article 39, lettre a
 …6)
 Article 64, alinéa 8
 …6)
+
+12
+
+651
 Article 65, alinéa 6
 Abrogé
 Article 68
 …6)
-
-11
-
-651
 6
 
 La loi sur les hôpitaux du 22 juin 199412) est modifiée comme il suit :
@@ -674,18 +842,19 @@ Article 23
 Article 24
 Abrogé.
 
+13
+
+651
+
 10
 
 La loi du 26 octobre 1978 portant introduction de la loi fédérale du 19 juin
 195917) sur l'assurance invalidité est modifiée comme il suit :
 Article 7, alinéa 1
 …6)
-
-12
-
-651
 Article 7, alinéa 2
 Abrogé.
+
 11
 
 La loi du 9 décembre 1998 portant introduction à la loi fédérale sur les
@@ -709,22 +878,24 @@ Article 69, alinéa 2
 …6)
 Article 70, alinéa 2
 …6)
+
 14
 
 Le décret du 21 novembre 2001 sur la répartition des dépenses de l'action
 sociale21) est modifié comme il suit :
 Article 2
 …8)
+
+14
+
+651
+
 15
 
 La loi du 26 octobre 1978 sur les allocations familiales dans l'agriculture22)
 est modifiée comme il suit :
 Article 10, alinéa 1
 …6)
-
-13
-
-651
 Article 10, alinéa 2
 Abrogé.
 Abrogation
@@ -749,6 +920,10 @@ AU NOM DU PARLEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
 Le président : Pierre-André Comte
 Le vice-chancelier : Jean-Claude Montavon
+
+15
+
+651
 
 1)
 
@@ -782,15 +957,9 @@ Texte inséré dans ledit arrêté
 RSJU 814.015.6
 16)
 RSJU 831.10
-2)
-
-14
-
-651
-
 17)
-
 RSJU 831.20
+18)
 RSJU 831.30
 19)
 RSJU 837.0
@@ -808,6 +977,8 @@ Nouvelle teneur selon le ch. l de la loi du 22 novembre 2006, en vigueur depuis 
 25)
 Nouvelle teneur selon le ch. l de la loi du 13 décembre 2006, en vigueur depuis le 1er mars
 2007
-18)
+26)
+Introduit par le ch. l de la loi du 26 septembre 2007, en vigueur depuis le 1er janvier 2008
+2)
 
-15
+16
