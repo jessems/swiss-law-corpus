@@ -3,16 +3,16 @@ jurisdiction: "SG"
 number: "732.15"
 title: "Kantonsratsbeschluss über den Kantonsstrassenplan"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/77921/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/77922/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15655"
 format: "pdf"
 ---
 
 732.15
 
-Grossratsbeschluss
-über den Staatsstrassenplan
+Kantonsratsbeschluss
+über den Kantonsstrassenplan
 vom 28. September 19871
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft des Regierungsrates vom 28. Mai 1986 2 Kenntnis
