@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "854.331"
 title: "Fischereiverordnung für den st.gallischen Rhein"
 lang: "de"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/73047/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/73048/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14450"
 format: "pdf"
 ---
@@ -150,48 +150,48 @@ Art. 9.
 Die Fangzahl ist je Patentinhaber auf sechs Edelfische im Tag beschränkt.
 2 Als Edelfische gelten Forellen, Äschen und Felchen.
 Wirtschaftsplan
-Art. 10. 15
+Art. 10.15
 1
-Das Amt für Jagd und Fischerei erstellt jährlich nach Rücksprache mit den
-anderen Rheinanliegern einen Wirtschaftsplan.
+Das Amt für Natur, Jagd und Fischerei erstellt jährlich nach Rücksprache
+mit den anderen Rheinanliegern einen Wirtschaftsplan.
 2
 Dieser enthält Angaben über die Besatzmassnahmen und die Förderung der
 Bach-, Fluss- und Seeforellen sowie der Äschen.
 Statistik
-Art. 10bis.16, 17
+Art. 10bis-16
 1 Die Patentinhaber führen eine Fangstatistik nach den Weisungen des Amtes
-für Jagd und Fischerei.
+für Natur, Jagd und Fischerei.
 Meldepflicht für markierte Fische
-Art. 11. 18
+Art. 11.17
 1
 Der Fang von markierten Fischen ist unter Angabe von Länge, Gewicht,
-Fangort und Fangzeit dem Amt für Jagd und Fischerei zu melden.
+Fangort und Fangzeit dem Amt für Natur, Jagd und Fischerei zu melden.
 2
 Die Marke ist der Meldung beizulegen.
 Watverbot
 Art. 12.
-1 Das Waten in der st.gallisch-graubündnerischen Grenzstrecke 19 ist zwischen
+1 Das Waten in der st.gallisch-graubündnerischen Grenzstrecke 18 ist zwischen
 dem Grenzstein Nr. 2 bei km 24.3 und dem Ende des rechtsseitigen
 Rheinwuhrs bei km 33.6 verboten.
 
-V. Aufsicht 20
+V. Aufsicht 19
 Aufsichtsorgane
-Art. 13. 21
+Art. 13.20
 1 Aufsichtsorgane sind:
 a) die staatlichen Fischereiaufseher;
 b) die ehrenamtlichen Fischereiaufseher;
 
 c) die staatlichen Wildhüter.
-2 Das Amt für Jagd und Fischerei kann geeignete Personen als ehrenamtliche
+2 Das Amt für Natur, Jagd und Fischerei kann geeignete Personen als
 
-Fischereiaufseher bezeichnen. Diese haben den Pflichteid oder das
-Handgelübde vor dem Bezirksammann zu leisten.
+ehrenamtliche Fischereiaufseher bezeichnen. Diese haben den Pflichteid oder
+das Handgelübde vor dem Bezirksammann zu leisten.
 
 VI. Strafen
 Widerhandlungen
-Art. 14. 22
+Art. 14. 21
 1 Wer den Bestimmungen in Art. 4 bis 9 sowie 10bis bis 12 dieser
-Verordnung zuwiderhandelt, wird, soweit nicht Bundesrecht23 zur
+Verordnung zuwiderhandelt, wird, soweit nicht Bundesrecht22 zur
 Anwendung kommt, mit Busse bestraft.
 
 VII. Schlussbestimmungen
@@ -199,7 +199,7 @@ Aufhebung bisherigen Rechts
 Art. 15.
 1
 Die Verordnung über die Ausübung der Fischerei im st.gallischen Rhein
-vom 13. Dezember 195424 wird aufgehoben.
+vom 13. Dezember 195423 wird aufgehoben.
 Vollzugsbeginn
 Art. 16.
 1
@@ -213,7 +213,8 @@ Ziff. 2 des II. Nachtrags zur FV vom 25. Februar 1986, nGS 21-63 (sGS
 nGS 30-100 (sGS 854.11); Abschnitt II Ziff. 44 des VII. Nachtrags zur
 EDBO-MS vom 15. Januar 1996, nGS 31-31 (sGS 143.4); Abschnitt II,
 Ziff. 5 des V. Nachtrags zur V über die Jägerprüfung vom 14. Dezember
-1999, nGS 35-12 (sGS 853.15).
+1999, nGS 35-12 (sGS 853.15); Abschnitt II Ziff. 59 des VI. Nachtrags zum
+GeschR vom 30. Oktober 2007, nGS 42-101 (sGS 141.3).
 2 sGS 854.1.
 3 SR 923.
 4 sGS 854.11.
@@ -227,17 +228,16 @@ Ziff. 5 des V. Nachtrags zur V über die Jägerprüfung vom 14. Dezember
 12 Geändert durch IV. Nachtrag zur FV.
 13 Geändert durch IV. Nachtrag zur FV.
 14 Eingefügt durch IV. Nachtrag zur FV.
-15 Geändert durch V. Nachtrag zur V über die Jägerprüfung.
-16 Eingefügt durch IV. Nachtrag zur FV.
-17 Geändert durch V. Nachtrag zur V über die Jägerprüfung.
-18 Geändert durch V. Nachtrag zur V über die Jägerprüfung.
-19 Art. 1 Abs. 2 des Übereinkommens zwischen den Kantonen Graubünden
+15 Geändert durch VI. Nachtrag zum GeschR.
+16 Geändert durch VI. Nachtrag zum GeschR.
+17 Geändert durch VI. Nachtrag zum GeschR.
+18 Art. 1 Abs. 2 des Übereinkommens zwischen den Kantonen Graubünden
 und St.Gallen betreffend Ausübung der Fischerei auf der Grenzstrecke im
 Rhein, sGS 854.332.
-20 Art. 29 BGF (aufgehoben), nunmehr BG über die Fischerei vom 21. Juni
+19 Art. 29 BGF (aufgehoben), nunmehr BG über die Fischerei vom 21. Juni
 1991, SR 923.0.
-21 Geändert durch V. Nachtrag zur V über die Jägerprüfung.
-22 Geändert durch IV. Nachtrag zur FV.
-23 Art. 39 ff. BGF (aufgehoben), nunmehr BG über die Fischerei vom 21.
+20 Geändert durch VI. Nachtrag zum GeschR.
+21 Geändert durch IV. Nachtrag zur FV.
+22 Art. 39 ff. BGF (aufgehoben), nunmehr BG über die Fischerei vom 21.
 Juni 1991, SR 923.0.
-24 bGS 4, 392 (sGS 854.331).
+23 bGS 4, 392 (sGS 854.331).
