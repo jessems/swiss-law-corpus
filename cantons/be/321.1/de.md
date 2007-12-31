@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "321.1"
 title: "Gesetz über das Strafverfahren"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/119841/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/119862/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21711"
 format: "pdf"
 ---
@@ -807,11 +807,11 @@ sowie die Verfahrensleitung im Haupt- und Rechtsmittelverfahren ausnahmsweise ü
 Publikationsmittel die Öffentlichkeit auffordern, bei der Fahndung nach dringend verdächtigen Personen
 und an deren Ergreifung mitzuwirken. Die Justiz-, Gemeinde- und Kirchendirektion kann eine Belohnung
 aussetzen.
-4 Das Polizeikommando des Kantons Bern und das Kommando der Stadtpolizei Bern sind befugt, über
+4 Das Polizeikommando des Kantons Bern ist befugt, über das Unfallgeschehen innerhalb des Kantons
 
-das Unfallgeschehen innerhalb des Kantons kurze Orientierungen ohne Namensnennung der Betroffenen
-zu veröffentlichen. Zulässig ist zudem die Publikation statistischer Angaben über das allgemeine
-Deliktsgeschehen sowie von Warnungen an die Bevölkerung.
+kurze Orientierungen ohne Namensverwendung der Betroffenen zu veröffentlichen. Zulässig ist zudem die
+Publikation statistischer Angaben über das allgemeine Deliktsgeschehen sowie von Warnungen an die
+Bevölkerung. [Fassung vom 11. 3. 2007]
 5 Die Anklagekammer erlässt für die Information der Öffentlichkeit die erforderlichen Richtlinien.
 
 Art. 72
@@ -916,9 +916,9 @@ Protokollführung
 1 Verantwortlich für die Protokollführung ist das der Verfahrensleitung oder dem Gericht zugeordnete
 
 Sekretariat. Einzelheiten ordnet ein Reglement des Obergerichts.
-2 Die Untersuchungsbehörde kann bei Vorliegen besonderer Umstände Polizeipersonal zur
+2 Die Untersuchungsbehörde kann bei Vorliegen besonderer Umstände Angehörige der Kantonspolizei
 
-ausserordentlichen Protokollführung beiziehen.
+[Fassung vom 11. 3. 2007] zur ausserordentlichen Protokollführung beiziehen.
 3 Änderungen, Streichungen und Zusätze im Protokolltext müssen vom Sekretariat unterschriftlich
 
 beglaubigt und so ausgeführt werden, dass der ursprüngliche Wortlaut lesbar bleibt.
@@ -1036,9 +1036,9 @@ a Grundsatz
 1 Die Zustellung schriftlicher Mitteilungen geschieht in der Regel durch die Post gemäss den
 
 Bestimmungen der Bundesgesetzgebung.
-2 Erscheint es zweckmässig, kann die Zustellung durch die Polizei erfolgen. Sie geschieht ohne
+2 Erscheint es zweckmässig, kann die Zustellung durch Angehörige der Kantonspolizei [Fassung vom 11.
 
-besondere richterliche Anordnung zwischen 7 und 20 Uhr.
+3. 2007] erfolgen. Sie geschieht ohne besondere richterliche Anordnung zwischen 7 und 20 Uhr.
 3 Ist die Adressatin oder der Adressat nicht anwesend, ist die Mitteilung verschlossen, adressiert und
 
 gegen Quittung Angehörigen oder Familiengenossen zu übergeben. Wird keine solche Person
@@ -1066,10 +1066,10 @@ c Zustelldomizil
 
 verhalten werden, schriftlich ein Zustelldomizil in der Untersuchungsregion, in der das Verfahren geführt
 wird, zu bezeichnen.
-2 Handelt es sich beim Domizil um eine Anwältin oder einen Anwalt beziehungsweise Polizeipersonal, ist
+2 Handelt es sich beim Domizil um eine Anwältin oder einen Anwalt beziehungsweise die Polizeiorgane
 
-eine Bestellung auch ausserhalb der Untersuchungsregion möglich. Das Einverständnis zur
-Domizilbestellung ist schriftlich zu bestätigen.
+des Kantons und der Gemeinden [Fassung vom 11. 3. 2007] , ist eine Bestellung auch ausserhalb der
+Untersuchungsregion möglich. Das Einverständnis zur Domizilbestellung ist schriftlich zu bestätigen.
 
 3 Die das Zustelldomizil bezeichnende Person trägt die Verantwortung dafür, dass die Domizilträgerin
 
@@ -1642,7 +1642,7 @@ Anordnung mit nachträglichem schriftlichem Befehl zulässig. Im Durchsuchungsbe
 Zweck der Durchsuchung sowie die zu durchsuchenden Räume anzugeben.
 2 Die Gerichtsbehörde bestimmt, ob sie die Durchsuchung selber leitet oder deren Durchführung der
 
-Polizei überträgt.
+Kantonspolizei [Fassung vom 11. 3. 2007] überträgt.
 Art. 152
 c Durchführung
 1 Abgesehen von dringenden Fällen darf eine Hausdurchsuchung nicht zwischen 20 Uhr und 6 Uhr und
@@ -1792,8 +1792,8 @@ Art. 168
 Betreten von Räumlichkeiten
 1 Ist für den Vollzug einer Anhaltung, Festnahme oder Verhaftung das Betreten von Häusern oder
 
-geschlossenen Räumlichkeiten nötig, haben die Polizeiorgane, sofern keine Einwilligung vorliegt, einen
-schriftlichen Auftrag der Untersuchungsbehörde einzuholen.
+geschlossenen Räumlichkeiten nötig, hat die Kantonspolizei [Fassung vom 11. 3. 2007] , sofern keine
+Einwilligung vorliegt, einen schriftlichen Auftrag der Untersuchungsbehörde einzuholen.
 2 In dringenden Fällen bei anders nicht abwendbarer, erheblicher Gefahr für Personen, Tiere oder Sachen
 
 von grösserem Wert, ist ein Betreten der Räumlichkeiten ohne Auftrag zulässig. Diesfalls haben die
@@ -1811,27 +1811,27 @@ a durch Privatpersonen
 
 unmittelbar danach geflüchtete Person anzuhalten. Das gleiche gilt, wenn eine Person gemäss Artikel 71
 Absatz 3 zur öffentlichen Fahndung ausgeschrieben ist.
-2 Die angehaltene Person ist unverzüglich der Polizei zu übergeben.
+2 Die angehaltene Person ist unverzüglich der Kantonspolizei [Fassung vom 11. 3. 2007] zu übergeben.
 
 Art. 171
-b durch Polizeiorgane
-1 Bei Verdacht einer strafbaren Handlung kann die Polizei eine Person anhalten, ihre Identität feststellen
+b durch Angehörige der Kantonspolizei [Fassung vom 11. 3. 2007]
+1 Bei Verdacht einer strafbaren Handlung kann die Kantonspolizei [Fassung vom 11. 3. 2007] eine Person
 
-und abklären, ob nach ihr, nach Fahrzeugen oder nach andern Sachen, die sich in ihrem Gewahrsam
-befinden, gefahndet wird.
-2 Die Polizei hat jede Person anzuhalten, die in ihrer Gegenwart eine strafbare Handlung verübt oder
+anhalten, ihre Identität feststellen und abklären, ob nach ihr, nach Fahrzeugen oder nach andern Sachen,
+die sich in ihrem Gewahrsam befinden, gefahndet wird.
+2 Die Kantonspolizei [Fassung vom 11. 3. 2007] hat jede Person anzuhalten, die in ihrer Gegenwart eine
 
-unmittelbar danach angetroffen wird. Bei Fluchtgefahr kann die Polizei ferner Personen anhalten, welche
-aufgrund eigener Wahrnehmung, erlassener Steckbriefe oder glaubwürdiger Mitteilung Dritter einer
-strafbaren Handlung verdächtig sind.
+strafbare Handlung verübt oder unmittelbar danach angetroffen wird. Bei Fluchtgefahr kann die Polizei
+ferner Personen anhalten, welche aufgrund eigener Wahrnehmung, erlassener Steckbriefe oder
+glaubwürdiger Mitteilung Dritter einer strafbaren Handlung verdächtig sind.
 3 Die angehaltene Person muss auf Verlangen ihre Personalien angeben, Ausweispapiere vorlegen,
 
 Sachen in ihrem Gewahrsam vorzeigen und zu diesem Zweck Fahrzeuge und andere Behältnisse öffnen.
-4 Die Polizei kann Privatpersonen zur Mitwirkung bei der Anhaltung einer auf frischer Tat ertappten
+4 Die Kantonspolizei [Fassung vom 11. 3. 2007] kann Privatpersonen zur Mitwirkung bei der Anhaltung
 
-Person auffordern; Angehörige und Familiengenossen der betreffenden Person sind von dieser Pflicht
-befreit. Der Kanton haftet für den anderweitig nicht gedeckten Schaden, der einer Privatperson aus dieser
-Mitwirkung entsteht.
+einer auf frischer Tat ertappten Person auffordern; Angehörige und Familiengenossen der betreffenden
+Person sind von dieser Pflicht befreit. Der Kanton haftet für den anderweitig nicht gedeckten Schaden, der
+einer Privatperson aus dieser Mitwirkung entsteht.
 Art. 172
 Festnahme
 a Zuführung auf den Polizeiposten
@@ -1872,8 +1872,8 @@ Polizeihaft
 a Grundsatz
 1 Ergibt sich auf Grund der Ermittlungen und nach der Befragung, dass die Voraussetzungen einer
 
-Verhaftung (Art. 176) vorliegen, können Polizeiangehörige ab Kaderstufe 3 oder deren Stellvertretung
-Polizeihaft anordnen. [Fassung vom 25. 6. 2003]
+Verhaftung (Art. 176) vorliegen, können Angehörige der Kantonspolizei [Fassung vom 11. 3. 2007] ab
+Kaderstufe 3 oder deren Stellvertretung Polizeihaft anordnen. [Fassung vom 25. 6. 2003]
 2 Hierüber ist ein Rapport zu erstellen, welcher über Ort, Zeit und Umstände der Anhaltung sowie den
 
 Zeitpunkt der Festnahme und die Gründe der Anordnung der Polizeihaft Auskunft gibt.
@@ -1888,10 +1888,11 @@ b Dauer und weiteres Vorgehen
 
 die betroffene Person zu entlassen; andernfalls ist sie vor Ablauf dieser Frist der Untersuchungsbehörde
 zuzuführen, damit diese rechtzeitig die erste Einvernahme gemäss Artikel 182 Absatz 1 durchführen kann.
-3 In Fällen, in welchen es zu keiner Zuführung kommt und die auch von der Polizei nicht weiterverfolgt
+3 In Fällen, in welchen es zu keiner Zuführung kommt und die auch von der Kantonspolizei [Fassung vom
 
-werden, sind die entsprechenden Rapporte und Unterlagen je auf Ende eines Vierteljahres der
-Untersuchungsbehörde zur Einsichtnahme vorzulegen.
+11. 3. 2007] nicht weiterverfolgt werden, sind die entsprechenden Rapporte und Unterlagen je auf Ende
+
+eines Vierteljahres der Untersuchungsbehörde zur Einsichtnahme vorzulegen.
 11.3 Verhaftung, Haftverfahren, Haftvollzug, Haftentlassung
 Art. 176
 Voraussetzungen der Untersuchungshaft
@@ -1955,9 +1956,9 @@ Untersuchungsrichters.
 den Akten festzuhalten.
 Art. 180
 Vollzug der Verhaftung
-1 Die Verhaftung wird durch die Polizei vollzogen. Der zu verhaftenden Person ist der Verhaftungsbefehl
+1 Die Verhaftung wird durch die Kantonspolizei [Fassung vom 11. 3. 2007] vollzogen. Der zu verhaftenden
 
-vorzuweisen und in Kopie zu übergeben.
+Person ist der Verhaftungsbefehl vorzuweisen und in Kopie zu übergeben.
 2 Die Verhaftung ist zwischen 6 Uhr und 20 Uhr zu vollziehen, wenn nicht im Verhaftungsbefehl
 
 ausdrücklich etwas anderes verfügt wird. Artikel 171 Absatz 4 betreffend Hilfeleistung ist anwendbar.
@@ -1968,8 +1969,8 @@ Art. 181
 Steckbrief
 Hat die zu verhaftende Person in der Schweiz keinen bekannten Aufenthalt, wird sie zur Verhaftung
 ausgeschrieben. Die Ausschreibung erfolgt durch die Fernmeldeeinrichtungen und die Fahndungsanzeige
-der Polizei. Die verhaftete Person ist unverzüglich der in der Ausschreibung bezeichneten Stelle
-zuzuführen.
+der Kantonspolizei [Fassung vom 11. 3. 2007] . Die verhaftete Person ist unverzüglich der in der
+Ausschreibung bezeichneten Stelle zuzuführen.
 Art. 182
 Erste Einvernahme
 1 Eine verhaftete oder gemäss Artikel 175 Absatz 2 zugeführte Person ist so bald als möglich, spätestens
@@ -2174,16 +2175,16 @@ Art. 199
 Anzeigerecht
 1 Wer von einer von Amtes wegen zu verfolgenden Straftat Kenntnis erhält oder sich durch eine solche
 
-verletzt glaubt, ist berechtigt, bei der Polizei oder einer andern Strafverfolgungsbehörde Strafanzeige
-einzureichen.
-2 Die Strafanzeige bedarf keiner besonderen Form. Die Polizei ist verpflichtet, die Anzeige
+verletzt glaubt, ist berechtigt, bei den Polizeiorganen des Kantons und der Gemeinden [Fassung vom 11. 3.
+2007] oder einer andern Strafverfolgungsbehörde Strafanzeige einzureichen.
+2 Die Strafanzeige bedarf keiner besonderen Form. Die Polizeiorgane des Kantons und der Gemeinden
 
-entgegenzunehmen. Wird sie mündlich erstattet, ist sie zu Protokoll zu nehmen und von der Anzeigerin
-oder dem Anzeiger mitzuunterzeichnen; wird die Unterzeichnung abgelehnt, ist dies im Protokoll zu
-vermerken.
+[Fassung vom 11. 3. 2007] sind verpflichtet, die Anzeige entgegenzunehmen. Wird sie mündlich erstattet, ist
+sie zu Protokoll zu nehmen und von der Anzeigerin oder dem Anzeiger mitzuunterzeichnen; wird die
+Unterzeichnung abgelehnt, ist dies im Protokoll zu vermerken.
 3 Untersuchungsbehörde und Staatsanwaltschaft können bei ihnen eingehende Strafanzeigen zu näherer
 
-Abklärung an die Polizei weisen.
+Abklärung an die Polizeiorgane des Kantons und der Gemeinden [Fassung vom 11. 3. 2007] weisen.
 Art. 200
 Anzeigepflicht der Strafverfolgungsbehörden
 Die Strafverfolgungsbehörden sind verpflichtet, Anzeige zu erstatten oder das Verfahren von sich aus
@@ -2229,7 +2230,7 @@ Art. 205
 Zuständigkeiten
 1 Die Durchführung des Ermittlungsverfahrens obliegt im Rahmen ihrer gesetzlichen Befugnisse der
 
-Polizei.
+Kantonspolizei [Fassung vom 11. 3. 2007] .
 2 Sind kriminalistische Kenntnisse erforderlich, ist die Kriminalpolizei beizuziehen; deren Befugnisse
 
 richten sich nach der Polizeigesetzgebung.
@@ -2238,12 +2239,13 @@ richten sich nach der Polizeigesetzgebung.
 Vornahme bestimmter Ermittlungshandlungen anordnen.
 Art. 206
 Allgemeines
-1 Die Polizei trifft im Rahmen ihrer Ermittlungen alle ihr geeignet erscheinenden, gesetzlich zulässigen
+1 Die Kantonspolizei [Fassung vom 11. 3. 2007] trifft im Rahmen ihrer Ermittlungen alle ihr geeignet
 
-Massnahmen. Sie hat dabei die allgemeinen Vorschriften über das Verfahren und die Beweismittel
-sinngemäss zu beachten.
-2 Der Polizei stehen insbesondere die in den nachfolgenden Artikeln aufgeführten Befugnisse zu.
+erscheinenden, gesetzlich zulässigen Massnahmen. Sie hat dabei die allgemeinen Vorschriften über das
+Verfahren und die Beweismittel sinngemäss zu beachten.
+2 Der Kantonspolizei [Fassung vom 11. 3. 2007] stehen insbesondere die in den nachfolgenden Artikeln
 
+aufgeführten Befugnisse zu.
 Art. 207
 Erkennungsdienstliche Massnahmen
 1 Alle erkennungsdienstlichen Massnahmen wie Fotografie, Fingerabdrücke, Blut- und Urinproben sind
@@ -2262,9 +2264,9 @@ Abklärung des Sachverhalts nötig ist,
 
 Art. 208
 Polizeiliche Befragung
-1 Die Polizei kann Personen über Sachverhalte befragen, deren Kenntnis zur Abklärung einer strafbaren
+1 Die Kantonspolizei [Fassung vom 11. 3. 2007] kann Personen über Sachverhalte befragen, deren
 
-Handlung von Bedeutung ist.
+Kenntnis zur Abklärung einer strafbaren Handlung von Bedeutung ist.
 2 Artikel 56 ist auch bei polizeilichen Befragungen zu beachten, ebenso das Schweigerecht von
 
 Auskunftspersonen (Art. 125) und von Personen, die ein Zeugnis- oder Auskunftsverweigerungsrecht
@@ -2277,29 +2279,31 @@ sind vor ihrer Befragung über diese Befugnisse zu belehren.
 Artikel 77 bis 79 zu entsprechen hat.
 Art. 209
 Polizeiliche Vorladung und Vorführung
-1 Die Polizei kann eine Person unter Angabe des Zwecks vorladen, wenn dies zur Durchführung
+1 Die Kantonspolizei [Fassung vom 11. 3. 2007] kann eine Person unter Angabe des Zwecks vorladen,
 
-erkennungsdienstlicher Massnahmen oder für eine polizeiliche Befragung nötig ist.
-2 Leistet eine Person einer Vorladung ohne zwingenden Grund keine Folge, können Polizeiangehörige ab
+wenn dies zur Durchführung erkennungsdienstlicher Massnahmen oder für eine polizeiliche Befragung
+nötig ist.
+2 Leistet eine Person einer Vorladung ohne zwingenden Grund keine Folge, können Angehörige der
 
-Kaderstufe 3 die Vorführung anordnen. [Fassung vom 25. 6. 2003]
+Kantonspolizei [Fassung vom 11. 3. 2007] ab Kaderstufe 3 die Vorführung anordnen. [Fassung vom 25. 6.
+2003]
+
 Art. 210
 Polizeiliche Durchsuchung
-
 1 Die polizeiliche Durchsuchung von Personen und beweglichen Sachen unter Einschluss von
 
 Fahrzeugen ist zulässig,
-1. soweit dies zur Feststellung der Identität einer Person oder zum Schutze von Polizeiangehörigen
-oder Dritten erforderlich ist;
+1. soweit dies zur Feststellung der Identität einer Person oder zum Schutz von Angehörigen der
+Kantonspolizei oder Dritten erforderlich ist; [Fassung vom 11. 3. 2007]
 2. wenn angenommen werden muss, dass eine Person Gegenstände verheimlicht, die aus einer
 strafbaren Handlung stammen, zu einer solchen gedient haben oder dazu dienen können.
 2 Die Regeln der Artikel 146 und 147 sind zu beachten.
 
 Art. 211
 Sicherstellung und vorläufige Verwahrung
-1 Die Polizei hat Gegenstände, die als Beweismittel von Bedeutung sein können (Art. 138),
+1 Die Kantonspolizei [Fassung vom 11. 3. 2007] hat Gegenstände, die als Beweismittel von Bedeutung sein
 
-sicherzustellen und vorläufig in Verwahrung zu nehmen.
+können (Art. 138), sicherzustellen und vorläufig in Verwahrung zu nehmen.
 2 Sie kann zudem Gegenstände sicherstellen, um zu verhindern, dass damit eine strafbare Handlung
 
 begangen wird, oder um eine Gefahr abzuwenden.
@@ -2326,19 +2330,19 @@ Art. 213
 Polizeiliche Observation
 1 Bestehen ernsthafte Anzeichen dafür, dass Verbrechen oder Vergehen begangen worden sind oder vor
 
-der Ausführung stehen, kann die Polizei vermutlich daran beteiligte Personen sowie deren Fahrzeuge
-beobachten und die entsprechenden Daten aufzeichnen.
+der Ausführung stehen, kann die Kantonspolizei [Fassung vom 11. 3. 2007] vermutlich daran beteiligte
+Personen sowie deren Fahrzeuge beobachten und die entsprechenden Daten aufzeichnen.
 2 Ist es zur Abklärung des Sachverhalts unerlässlich, können auch unbeteiligte Dritte beobachtet werden.
 
 Art. 214
 Verdeckte Ermittlung
 a Grundsatz
-1 Die Polizei kann den Einsatz von eigenen Beamtinnen oder Beamten und sonstigen vertrauenswürdigen
+1 Die Kantonspolizei [Fassung vom 11. 3. 2007] kann den Einsatz von eigenen Beamtinnen oder Beamten
 
-Personen, deren Zusammenarbeit mit der Polizei Dritten nicht bekannt ist, als verdeckte Ermittlung
-veranlassen (V-Leute), wenn Schwere oder Eigenart des begangenen oder vor der Ausführung stehenden
-Verbrechens oder Vergehens den Eingriff rechtfertigen und weniger einschneidende Massnahmen für die
-Strafverfolgung nicht ausreichen.
+und sonstigen vertrauenswürdigen Personen, deren Zusammenarbeit mit der Polizei Dritten nicht bekannt
+ist, als verdeckte Ermittlung veranlassen (V-Leute), wenn Schwere oder Eigenart des begangenen oder
+vor der Ausführung stehenden Verbrechens oder Vergehens den Eingriff rechtfertigen und weniger
+einschneidende Massnahmen für die Strafverfolgung nicht ausreichen.
 2 Über den Einsatz von V-Leuten entscheidet gestützt auf einen schriftlich begründeten Antrag die
 
 Polizeikommandantin oder der Polizeikommandant. Der Einsatz ist zeitlich zu befristen und darf die Dauer
@@ -2347,9 +2351,9 @@ von zwölf Monaten nicht übersteigen.
 
 die Genehmigung nicht erteilt, fällt der Einsatz dahin; allfällig bereits erzielte Ergebnisse dürfen nicht
 verwertet werden.
+
 Art. 215
 b Verhalten
-
 1 Den V-Leuten ist es untersagt, den Tatentschluss hervorzurufen oder die Entscheidungsfreiheit der
 
 betreffenden Person wesentlich herabzusetzen.
@@ -2358,29 +2362,31 @@ betreffenden Person wesentlich herabzusetzen.
 Art. 216
 Polizeilicher Steckbrief
 In den Fällen von Artikel 171 sowie bei Entweichung von Personen aus einem Gefängnis oder einer
-Vollzugsanstalt ist die Polizei berechtigt, durch ihre Fernmeldeeinrichtungen und Fahndungsanzeiger
-Steckbriefe zu erlassen.
+Vollzugsanstalt ist die Kantonspolizei [Fassung vom 11. 3. 2007] berechtigt, durch ihre
+Fernmeldeeinrichtungen und Fahndungsanzeiger Steckbriefe zu erlassen.
 Art. 217
 Datenschutz
-1 Das Bearbeiten von Daten durch die Polizei richtet sich nach dem Datenschutzgesetz. Abweichende
+1 Das Bearbeiten von Daten durch die Kantonspolizei [Fassung vom 11. 3. 2007] richtet sich nach dem
 
-Bestimmungen des Gesetzes über das Strafverfahren insbesondere betreffend das Beschaffen der Daten
-gehen vor. Für das Verfahren und den Rechtsschutz gilt das Gesetz über das Strafverfahren.
+Datenschutzgesetz. Abweichende Bestimmungen des Gesetzes über das Strafverfahren insbesondere
+betreffend das Beschaffen der Daten gehen vor. Für das Verfahren und den Rechtsschutz gilt das Gesetz
+über das Strafverfahren.
 2 Würde eine Auskunft den Zweck des Ermittlungsverfahrens in Frage stellen, so kann sie im
 
 erforderlichen Ausmass verweigert oder aufgeschoben werden.
 3 Ist ein Gerichtsverfahren hängig, dürfen Auskünfte nur im Einverständnis mit der Untersuchungsbehörde
 
 oder dem zuständigen Gericht erteilt werden.
-4 In Anwendung des Datenschutzgesetzes getroffene Beschlüsse der Polizei können mit Rekurs an die
+4 In Anwendung des Datenschutzgesetzes getroffene Beschlüsse der Kantonspolizei [Fassung vom 11. 3.
 
-Anklagekammer weitergezogen werden.
+2007] können mit Rekurs an die Anklagekammer weitergezogen werden.
+
 Art. 218
 Vernichtung von Daten
-1 Die Daten der Polizei werden von Amtes wegen im erforderlichen Umfang vernichtet, wenn die
+1 Die Daten der Kantonspolizei [Fassung vom 11. 3. 2007] werden von Amtes wegen im erforderlichen
 
-betroffene Person nicht verurteilt worden ist und seit der letzten Ermittlungshandlung 15 Jahre vergangen
-sind.
+Umfang vernichtet, wenn die betroffene Person nicht verurteilt worden ist und seit der letzten
+Ermittlungshandlung 15 Jahre vergangen sind.
 2 Auf Gesuch der betroffenen Person werden die Daten im erforderlichen Umfang vernichtet, wenn sie
 
 rechtskräftig freigesprochen worden ist oder wenn die Vollstreckungsverjährung der ausgesprochenen
@@ -2396,25 +2402,27 @@ von Opfern sowie von vermissten, gemeingefährlichen oder schuldunfähigen Perso
 
 Art. 219 [Fassung vom 14. 12. 2004]
 Orientierung der Untersuchungsbehörde
-Die Polizei hat der Untersuchungsbehörde von Verbrechen, die möglicherweise mit einer Freiheitsstrafe
-von mehr als fünf Jahren bedroht sind, sowie in den Fällen gemäss den Artikeln 165 und 237 sofort
-Kenntnis zu geben.
+Die Kantonspolizei [Fassung vom 11. 3. 2007] hat der Untersuchungsbehörde von Verbrechen, die
+möglicherweise mit einer Freiheitsstrafe von mehr als fünf Jahren bedroht sind, sowie in den Fällen
+gemäss den Artikeln 165 und 237 sofort Kenntnis zu geben.
 Art. 220
 Weiterleitung an die Untersuchungsbehörde
-1 Die von der Polizei erstellten Anzeigen, Berichte, Protokolle und weiteren Ermittlungsergebnisse sowie
+1 Die von den Polizeiorganen des Kantons und der Gemeinden [Fassung vom 11. 3. 2007] erstellten
 
-die sichergestellten und vorläufig in Verwahrung genommenen Beweismittel und zu einer bestimmten
-Strafsache gehörenden Gegenstände sind der Untersuchungsbehörde zuzustellen.
+Anzeigen, Berichte, Protokolle und weiteren Ermittlungsergebnisse sowie die sichergestellten und vorläufig
+in Verwahrung genommenen Beweismittel und zu einer bestimmten Strafsache gehörenden Gegenstände
+sind der Untersuchungsbehörde zuzustellen.
 2 Das gleiche gilt für Strafanzeigen, die bei einer andern Strafverfolgungsbehörde eingegangen oder von
 
 dieser verfasst worden sind.
+
 1.3 Ordnungsbussen
 Art. 221
 Grundsatz
+1 In den durch die Gesetzgebung des Bundes und des Kantons vorgesehenen Fällen sind die
 
-1 In den durch die Gesetzgebung des Bundes und des Kantons vorgesehenen Fällen ist die Polizei
-
-befugt, selber eine Busse zu verhängen und einzuziehen.
+Polizeiorgane des Kantons und der Gemeinden [Fassung vom 11. 3. 2007] befugt, selber eine Busse zu
+verhängen und einzuziehen.
 2 Anerkennt die betroffene Person die strafbare Handlung nicht oder ist sie mit dem
 
 Ordnungsbussenverfahren nicht einverstanden, ist eine Anzeige zu erstatten und das ordentliche
@@ -2440,8 +2448,9 @@ anordnen
 1. zur Abklärung von Gerüchten oder verdächtigen Handlungen, von denen sie in ihrer amtlichen
 Stellung Kenntnis erhalten hat;
 2. in den Fällen von Artikel 165.
-2 Sie ist befugt, der Polizei für die Durchführung des Ermittlungsverfahrens Weisungen zu erteilen.
+2 Sie ist befugt, der Kantonspolizei [Fassung vom 11. 3. 2007] für die Durchführung des
 
+Ermittlungsverfahrens Weisungen zu erteilen.
 Art. 225
 Örtliche Zuständigkeit
 Hält sich die Untersuchungsbehörde für örtlich nicht zuständig, ist im interkantonalen Verhältnis gemäss
@@ -2463,13 +2472,13 @@ ist die Strafantrag stellende Person von der Pflicht zur Leistung der Sicherheit
 
 Rekurs an die Anklagekammer weiterziehen.
 Art. 227 [Fassung vom 20. 11. 2002]
+
 Erledigung ohne Eröffnung
 a Nichteintreten auf Anzeigen
 Kommt die Untersuchungsbehörde, allenfalls nach Abklärungen gemäss Artikel 199 Absatz 3, zum
 Schluss, die zur Anzeige gebrachte Handlung sei nicht mit Strafe bedroht, die gesetzlichen
 Voraussetzungen der Strafverfolgung seien nicht gegeben, die Anzeige sei offensichtlich unbegründet
 oder es handle sich um einen Fall nach Artikel 4, beantragt sie der Staatsanwaltschaft, auf die Anzeige sei
-
 nicht einzutreten. Der Antrag ist kurz zu begründen.
 Art. 228
 b Nichteröffnung
@@ -2512,12 +2521,12 @@ Die Staatsanwaltschaft kann die Untersuchungsbehörde anweisen,
 Art. 233
 Vorgehen nach Eröffnung der Strafverfolgung
 Nach Eröffnung der gerichtlichen Strafverfolgung geht die Untersuchungsbehörde wie folgt vor:
+
 1. In den Fällen, die in die Zuständigkeit des Kreisgerichts oder des Wirtschaftsstrafgerichts
 gehören, und ausnahmsweise auch in einzelrichterlichen Fällen leitet sie eine Voruntersuchung
 ein.
 2. In den Fällen, in welchen die Ausfällung eines Strafmandates möglich ist, leitet sie das
 Strafmandatsverfahren ein.
-
 3. Die übrigen Fälle überweist sie mit Zustimmung der Staatsanwaltschaft an das Einzelgericht; die
 Zustimmung der Staatsanwaltschaft ist nicht erforderlich bei Vergehen, die unabhängig vom
 Verhältnis der Täterschaft zur verletzten Person nur auf Antrag verfolgt werden sowie bei
@@ -2560,20 +2569,21 @@ Erfordert die Voruntersuchung besondere kriminalistische Kenntnisse oder sind Fr
 die in das Gebiet der gerichtlichen Medizin oder Chemie fallen, hat die Untersuchungsbehörde sofort die
 Kriminalpolizei sowie nötigenfalls das IRM oder andere geeignete Sachverständige beizuziehen.
 Art. 238
-Aufträge der Untersuchungsbehörde an die Polizei
-1 Die Untersuchungsbehörde kann der Polizei auch nach Eröffnung der Strafverfolgung Aufträge zur
+Aufträge der Untersuchungsbehörde an die Kantonspolizei [Fassung vom 11. 3. 2007]
+1 Die Untersuchungsbehörde kann der Kantonspolizei [Fassung vom 11. 3. 2007] auch nach Eröffnung der
 
-Abklärung einzelner Sachverhalte erteilen.
+Strafverfolgung Aufträge zur Abklärung einzelner Sachverhalte erteilen.
 2 Die Untersuchungsbehörde kann, insbesondere in Verfahren mit einer grossen Zahl von Einzeldelikten,
 
-die Polizei mit der Befragung von angeschuldigten Personen und andern Beteiligten beauftragen.
+die Kantonspolizei [Fassung vom 11. 3. 2007] mit der Befragung von angeschuldigten Personen und andern
+Beteiligten beauftragen.
+
 3 Für derartige Befragungen gilt Artikel 208 sinngemäss, und es ist eine zweite Person für die
 
 Protokollführung beizuziehen. Für die Parteien und ihre Rechtsbeistände gelten die Teilnahmerechte
 gemäss Artikel 245.
 Art. 239
 Ausdehnung der Strafverfolgung
-
 1 Liegen die Voraussetzungen der Strafverfolgung vor, dehnt die Untersuchungsbehörde das Verfahren
 
 aus
@@ -2625,12 +2635,12 @@ Untersuchungshandlungen beantragen.
 2 Die Rechtsbeistände sind befugt, die Untersuchungsakten einzusehen. Das gleiche Recht steht
 
 grundsätzlich auch den Parteien zu, die nicht durch eine Anwältin oder einen Anwalt verbeiständet sind.
+
 Diesfalls entscheidet die Untersuchungsbehörde, ob die Einsichtnahme unter Aufsicht zu erfolgen hat.
 3 Die Einsichtnahme darf nur verweigert werden, wenn Verdunkelungsgefahr besteht.
 
 Art. 245
 b Teilnahme an Untersuchungshandlungen
-
 1 Den Parteien und ihren Rechtsbeiständen ist auf ihr Gesuch hin Gelegenheit zu geben, den
 
 Untersuchungshandlungen beizuwohnen. Eine Abweisung des Gesuches ist nur zulässig, wenn
@@ -2685,6 +2695,7 @@ Untersuchungshandlungen durchgeführt worden, ist erneut nach Absatz 1 vorzugehe
 
 3. Aufhebung der Strafverfolgung und Überweisung an das urteilende Gericht
 3.1 Gemeinsame Bestimmungen
+
 Art. 250
 Antrag der Untersuchungsbehörde
 1 Nach Schluss der Voruntersuchung legt die Untersuchungsbehörde die Akten mit einem schriftlichen
@@ -2741,12 +2752,12 @@ angeschuldigten Person sprechen.
 Staatsanwaltschaft, die am Aufhebungsbeschluss beteiligt gewesen sind.
 3.3 Überweisung an das urteilende Gericht
 Art. 257
+
 Inhalt des Überweisungsbeschlusses
 1 Der Überweisungsbeschluss bezeichnet
 
 1. die angeschuldigte Person,
 2. die Privatklägerschaft,
-
 3. die der angeschuldigten Person zur Last gelegte Tat unter möglichst genauer Angabe der
 Geschädigten sowie von Ort, Zeit und soweit nötig Art der Ausführung,
 4. die anwendbaren Gesetzesbestimmungen,
@@ -2796,11 +2807,11 @@ Artikel 117 EG ZGB erkannt werden.
 Art. 263
 Ausschluss des Strafmandatsverfahrens
 Das Strafmandatsverfahren ist ausgeschlossen, wenn
+
 1. in der Anzeige zivilrechtliche Ansprüche geltend gemacht oder vorbehalten werden;
 2. der Widerruf einer bedingten Strafe oder des bedingten Teils einer Strafe gemäss Artikel 46
 Absatz 1 StGB in Betracht fällt. [Fassung vom 14. 12. 2004]
 Art. 264
-
 Vorgehen
 1 Die Untersuchungsbehörde erlässt das Strafmandat mit Ausnahme der Fälle gemäss Absatz 2 innerhalb
 
@@ -2845,13 +2856,15 @@ Art. 266
 Einspruch der angeschuldigten Person
 Die angeschuldigte Person kann gegen das Strafmandat innert zehn Tagen bei der
 Untersuchungsbehörde schriftlich oder mündlich Einspruch erheben. Dieser kann schriftlich begründet
-werden. Nimmt die Polizei die Zustellung vor, ist ihr gegenüber mündlicher Einspruch zulässig. In diesem
-Fall ist der mündliche Einspruch im Zustellungszeugnis zu vermerken.
+werden. Nehmen die Polizeiorgane des Kantons und der Gemeinden die Zustellung vor, ist ihnen
+gegenüber mündlicher Einspruch zulässig. In diesem Fall ist der mündliche Einspruch im Zustellzeugnis zu
+vermerken. [Fassung vom 11. 3. 2007]
 Art. 267 [Fassung vom 14. 12. 2004]
 Einspruch der Staatsanwaltschaft
 Die unwidersprochen gebliebenen Strafmandate sind mit Ausnahme derjenigen für blosse Übertretungen
 innert zehn Tagen nach Ablauf der Einspruchsfrist der Staatsanwaltschaft vorzulegen. Diese ist befugt,
 innert zehn Tagen nach Erhalt der Akten Einspruch zu erheben.
+
 Art. 268
 Rechtskraft des Strafmandats
 1 Erfolgt kein Einspruch, ist das Strafmandat einem rechtskräftigen Urteil gleichgestellt.
@@ -2859,7 +2872,6 @@ Rechtskraft des Strafmandats
 
 Beweisverfahrens in der Hauptverhandlung möglich.
 Art. 269
-
 Verfolgung unter anderem rechtlichem Gesichtspunkt
 Ergibt sich später, dass die mit Strafmandat oder mit Ordnungsbusse geahndete Handlung unter eine
 schwerere Strafandrohung fällt, ist eine strafrechtliche Verfolgung unter diesem neuen Gesichtspunkt
@@ -2908,6 +2920,7 @@ c Ansetzen der Hauptverhandlung
 Das Gericht setzt den Zeitpunkt der Hauptverhandlung fest, wenn
 1. ihm ein Fall nach durchgeführter Voruntersuchung zur Beurteilung überwiesen wird;
 2. das Verfahren gemäss den Artikeln 271 und 272 nicht zur Erledigung des Falles geführt hat;
+
 3. ihm dies nach Einspruch gegen ein Strafmandat zweckmässiger erscheint als die Durchführung
 einer ersten Einvernahme.
 Art. 274
@@ -2915,7 +2928,6 @@ Durch das Präsidium des Kreisgerichts und des Wirtschaftsstrafgerichts
 1 In den dem Kreisgericht oder dem Wirtschaftsstrafgericht zur Beurteilung überwiesenen Fällen bestimmt
 
 die Verfahrensleitung den Zeitpunkt der Hauptverhandlung.
-
 2 Nach Anordnung der Massnahmen gemäss Artikel 275 setzt sie die Akten bei den Mitgliedern des
 
 Gerichts in Zirkulation. In umfangreichen Fällen kann die Zirkulation auf die wesentlichen Aktenteile
@@ -2966,6 +2978,7 @@ durch die Anklagekammer erstreckt werden; andernfalls ist die angeschuldigte Per
 entlassen.
 Art. 279
 e Vorsorgliche Beweisaufnahme
+
 1 Ist die Erhebung eines Beweises in der Hauptverhandlung voraussichtlich nicht möglich, kann die
 
 Verfahrensleitung vorgängig eine Beweisaufnahme durchführen oder eine solche durch ein Mitglied des
@@ -2974,7 +2987,6 @@ Gerichts oder auf dem Weg der Rechtshilfe vornehmen lassen.
 
 Art. 280
 f Teilnahme der Staatsanwaltschaft
-
 1 Die Staatsanwaltschaft hat an der Hauptverhandlung teilzunehmen
 
 1. vor dem Kreisgericht, wenn die zu beurteilende strafbare Handlung mit Freiheitsstrafe von mehr
@@ -3086,13 +3098,13 @@ unter Folge des Verzichts auf dieses Parteirecht im Unterlassungsfall. [Fassung 
 ein zweiter Vortrag gestattet werden. Aus Gründen der Zweckmässigkeit ist es zulässig, den Entscheid
 erst zusammen mit dem Endurteil zu treffen.
 Art. 290
+
 Appellation gegen Vor- oder Zwischenentscheid
 a Grundsatz
 Hat der Entscheid über eine Vor- oder Zwischenfrage das Verfahren vor dem betreffenden Gericht zum
 Abschluss gebracht, kann er durch Appellation angefochten werden.
 Art. 291
 b Bei Ausschluss der Privatklägerschaft
-
 1 Wird die Privatklägerschaft durch Vor- oder Zwischenentscheid vom Verfahren ausgeschlossen, ist die
 
 Appellation sofort nach der mündlichen Eröffnung und Rechtsmittelbelehrung zu erklären; für abwesende
@@ -3156,7 +3168,6 @@ haben Anspruch auf Teilnahme.
 Art. 297
 c Augenschein
 Ein Augenschein kann vom gesamten Gericht oder ausnahmsweise von einer Abordnung von mindestens
-
 zwei Mitgliedern vorgenommen werden. Die Parteien haben Anspruch auf Teilnahme.
 Art. 298
 d Beweisgrundlagen [Fassung vom 20. 11. 2002]
@@ -3216,12 +3227,12 @@ nur mit Zustimmung der anwesenden Parteien.
 oder Teilnahme vor, kann das Gericht die Sache zur Ergänzung an die Untersuchungsbehörde
 zurückweisen oder sie aufgrund der vorliegenden Überweisung beurteilen. In diesem Fall ist für die
 neuentdeckten strafbaren Handlungen ein besonderes Verfahren einzuleiten.
+
 Art. 301
 Trennung, Vereinigung, Einstellung
 Bezüglich Trennung, Vereinigung und Einstellung von Strafverfahren gelten die Artikel 240 bis 242
 sinngemäss.
 Art. 302
-
 Abweichende rechtliche Würdigung
 Gelangt das Gericht zur Auffassung, dass eine vom Überweisungsbeschluss oder von der Anzeige
 abweichende rechtliche Würdigung der der angeschuldigten Person vorgeworfenen Handlung in Frage
@@ -3270,6 +3281,7 @@ nicht gebunden.
 3 Ist gegen ein Strafmandat Einspruch erhoben worden, ist das Gericht in der Bemessung der Strafe frei.
 
 Art. 309
+
 Inhalt des Urteils
 1 Das Endurteil in der Hauptsache lautet auf Freispruch oder Schuldigerklärung mit oder ohne
 
@@ -3345,7 +3357,6 @@ Anspruch auf eine Ausfertigung. Eine solche ist ihnen unaufgefordert zuzustellen
 ein Rechtsmittel ergriffen worden ist.
 Art. 315
 Entfallen der schriftlichen Begründung
-
 1 Die schriftliche Begründung entfällt bei Urteilen des Einzelgerichts, wenn keine der Parteien gegen das
 
 Urteil ein Rechtsmittel ergreift oder innert zehn Tagen eine schriftliche Begründung ausdrücklich verlangt.
@@ -3399,13 +3410,13 @@ sinngemäss.
 Art. 320
 b Verteidigung
 Hinsichtlich notwendiger und amtlicher Verteidigung gelten die Artikel 50 und 51 sinngemäss.
+
 Art. 321
 c Begründung
 1 Im schriftlichen Verfahren ergangene Entscheide sind mit einer Begründung zu versehen.
 2 Bei mündlicher Begründung im Anschluss an eine Verhandlung sind die Artikel 314 und 315
 
 sinngemäss anwendbar.
-
 V. Rechtsmittel
 1. Rekurs
 Art. 322
@@ -3467,12 +3478,12 @@ geschehen, wenn der Rekursentscheid sie persönlich betreffen könnte.
 4 Die Akten sind anschliessend ohne Verzug der Anklagekammer einzusenden.
 
 Art. 325
+
 Aufschiebende Wirkung
 Das Einreichen des Rekurses hat nur aufschiebende Wirkung, wenn das Präsidium der Anklagekammer
 sie anordnet.
 Art. 326
 Entscheid
-
 1 Die Anklagekammer stellt die Akten in den Fällen von Artikel 322 Ziffer 1 zur Antragstellung der
 
 Generalprokuratur zu. Im Falle von Artikel 248 kann sie die Stellungnahme der Prokuratur für die Region
@@ -3522,6 +3533,7 @@ Das Einreichen der Beschwerde hat nur aufschiebende Wirkung, wenn das Präsidium
 Anklagekammer sie anordnet. Nötigenfalls kann es vorsorgliche Massnahmen zum Schutz bedrohter
 Rechte treffen.
 Art. 333
+
 Entscheid der Anklagekammer
 1 Hält die Anklagekammer die Beschwerde für begründet, trifft sie die erforderlichen Anordnungen. Artikel
 
@@ -3529,9 +3541,7 @@ Entscheid der Anklagekammer
 2 Wenn nötig, veranlasst die Anklagekammer ein Verfahren gemäss Artikel 45 oder 20 des Gesetzes vom
 
 5. November 1992 über das öffentliche Dienstrecht [Aufgehoben durch Personalgesetz vom 16. 9. 2004; BSG
-
 153.01] (Personalgesetz) oder ein Strafverfahren.
-
 3. Appellation
 3.1 Allgemeines
 Art. 334
@@ -3578,6 +3588,7 @@ Umfang und Beschränkung
 2 Eine Beschränkung ist zulässig auf
 
 1. den Schuldpunkt, bei mehreren strafbaren Handlungen auf einzelne davon,
+
 2. die Bemessung der Strafe, [Fassung vom 14. 12. 2004]
 3. ... [Aufgehoben am 14. 12. 2004]
 4. die Anordnung von Massnahmen gemäss den Artikeln 56 bis 73 StGB, [Fassung vom 14. 12.
@@ -3631,11 +3642,11 @@ Grundsatz
 Soweit nachstehend nichts anderes angeordnet wird, gelten die Bestimmungen über das Hauptverfahren
 für das Rechtsmittelverfahren sinngemäss.
 Art. 344
+
 Anordnungen der Verfahrensleitung
 Die Verfahrensleitung bestimmt zwei Berichterstatterinnen oder Berichterstatter und sorgt für den
 Aktenumlauf. Sie ist befugt,
 1. die Zeitdauer für Parteivorträge in einer mündlichen Verhandlung festzusetzen;
-
 2. das Verfahren von Amtes wegen oder auf Antrag einer Partei auf die Frage der Aufhebung des
 erstinstanzlichen Urteils (Art. 360) zu beschränken.
 Art. 345
@@ -3692,10 +3703,10 @@ insbesondere in umfangreichen Fällen, eine schriftliche Begründung der Appella
 2 Geht innert der Frist keine Antwort ein oder wird die angeforderte Begründung nicht eingereicht, erklärt
 
 die Appellationsinstanz die Appellation als dahingefallen.
+
 Art. 350
 Beweisergänzungen
 Die Appellationsinstanz stützt sich grundsätzlich auf die Beweisaufnahme der Vorinstanz. Sie kann von
-
 Amtes wegen oder auf Antrag der Parteien Beweisergänzungen anordnen.
 Art. 351
 Teilnahme der Generalprokuratur
@@ -3745,9 +3756,9 @@ appelliert haben, die Wahl
 5 Schriftliche Parteivorträge sind den anderen Parteien in geeigneter Weise zur Kenntnis zu bringen; sie
 
 gelten als erster Vortrag.
+
 Art. 355
 b Folgen der Nichtteilnahme
-
 1 Macht die appellierende Person von keiner der in Artikel 354 vorgesehenen Möglichkeiten Gebrauch,
 
 wird die Appellation als dahingefallen erklärt.
@@ -3806,6 +3817,7 @@ und welche Akten allenfalls aus dem Aktenheft zu entfernen sind.
 
 zurückgewiesen wird. Für das neue Urteil gilt Artikel 358 entsprechend.
 Art. 361
+
 d Mitteilung des Urteilsdispositivs und der Begründung
 1 Das Urteilsdispositiv und die Begründung sind den Parteien in jedem Fall in schriftlicher Form
 
@@ -3866,8 +3878,8 @@ Häufung der Rechtsmittel
 Das Wiedereinsetzungsgesuch schliesst die Erklärung der Appellation gegen das Abwesenheitsurteil nicht
 aus, sofern die entsprechende Frist noch läuft. Auf die Appellation wird jedoch nur bei Abweisung des
 Wiedereinsetzungsgesuches eingetreten.
-5. Revision
 
+5. Revision
 Art. 368
 Revisionsgründe
 1 Gegen alle rechtskräftigen Endurteile kann die Revision des Verfahrens beantragt werden, wenn
@@ -3923,8 +3935,8 @@ Erscheint das Gesuch nicht von vornherein aussichtslos, kann die Verfahrensleitu
 Person aus besondern Gründen, namentlich bei schwieriger Sach- oder Rechtslage, einen amtlichen
 Rechtsbeistand beiordnen.
 Art. 373
-Verfahren
 
+Verfahren
 a Allgemeines
 Die Verfahrensleitung bestimmt zwei Berichterstatterinnen oder Berichterstatter und sorgt für den
 Aktenumlauf.
@@ -3977,9 +3989,9 @@ d Endgültigkeit
 Der Entscheid des Kassationshofes über das Revisionsgesuch ist endgültig.
 Art. 381
 Neues Verfahren
+
 a Beweismassnahmen
 Im wiederaufgenommenen Verfahren sind Beweise insoweit zu erheben, als die Akten des früheren
-
 Verfahrens und die im Revisionsverfahren aufgenommenen Beweise für die Beurteilung nicht ausreichen.
 Art. 382
 b Verurteilung
@@ -4037,10 +4049,10 @@ werden.
 271 Abs. 1), sind die entstandenen Mehrkosten der einsprechenden Person aufzuerlegen.
 Art. 387
 Solidarische Haftung von Drittpersonen
+
 Eine juristische Person oder ein Geschäftsherr kann in Anwendung der zivilrechtlichen
 Haftungsgrundsätze (Art. 55 ZGB [SR 210] und Art. 55 OR [SR 220]) solidarisch mit der angeschuldigten
 Person zur Kostentragung verpflichtet werden. Den Betroffenen ist vorgängig Gelegenheit zur
-
 Stellungnahme zu geben.
 Art. 388
 Zivilklage
@@ -4091,6 +4103,7 @@ denn, die Änderung des Entscheides sei unbedeutend oder erfolge nur aufgrund vo
 die sich erst nach dem vorinstanzlichen Entscheid ergeben haben. Bei Rechtsmitteln der
 Staatsanwaltschaft sind die Kosten der Gegenpartei oder dem Kanton aufzuerlegen.
 Art. 393
+
 b Besondere Fälle
 1 Hebt die Appellationsinstanz das erstinstanzliche Urteil auf (Art. 360), trägt der Kanton die Kosten des
 
@@ -4152,7 +4165,6 @@ Ausrichtung einer Entschädigung an die angeschuldigte Person und deren Bemessun
 2 Bei Schuldigerklärung ohne Rechtsfolge (Art. 309 Abs. 1) wird in der Regel keine Entschädigung
 
 ausgesprochen, ausgenommen bei Härtefällen.
-
 Art. 400
 Umfang
 Die Entschädigung umfasst grundsätzlich
@@ -4205,8 +4217,8 @@ Voraussetzungen, die sich erst nach dem vorinstanzlichen Entscheid ergeben haben
 Zahlungsunfähigkeit nicht eintreibbar, kann der zugesprochene Betrag als Entschädigung beim Kanton
 geltend gemacht werden.
 Art. 405
-b Rechtsmittel der Staatsanwaltschaft
 
+b Rechtsmittel der Staatsanwaltschaft
 Wird ein Rechtsmittel der Staatsanwaltschaft zurückgezogen, wird darauf nicht eingetreten oder führt es
 zu keiner wesentlichen Änderung des erstinstanzlichen Urteils, kann der Gegenpartei auf ihr Begehren
 eine angemessene Entschädigung für ihr Mitwirken am Rechtsmittelverfahren ausgerichtet werden.
@@ -4259,6 +4271,7 @@ Art. 410 [Fassung vom 14. 12. 2004]
 
 Stelle der Polizei- und Militärdirektion die Entscheid- und Beschlussformel innert zehn Tagen seit Eintritt
 der Rechtskraft mit.
+
 2 Die urteilende Instanz stellt der zuständigen Einweisungs- und Vollzugsbehörde die Strafakten auf
 
 Aufforderungen hin zur Verfügung. Der Leitung der Vollzugseinrichtung werden auf Verlangen die Akten
@@ -4332,7 +4345,6 @@ Gebühren, Verfahrenskosten und verfallenen Sicherheiten. [Fassung vom 14. 12. 2
 4 Werden die andern zu leistenden Beträge auf Aufforderung hin nicht bezahlt, sind sie auf dem Weg des
 
 Schuldbetreibungsverfahrens durch die zuständige Staatskasse zu vollstrecken. Die Einforderung
-
 unterbleibt bei Zahlungsunfähigkeit der pflichtigen Person unter dem Vorbehalt, dass diese später zu
 genügendem Vermögen kommt.
 Art. 430
@@ -4360,8 +4372,10 @@ Massnahmen an:
 4. ... [Aufgehoben am 14. 12. 2004]
 2 Soweit nötig zieht die Regierungsstatthalterin oder der Regierungsstatthalter zur Durchführung der
 
-Vollstreckung die Polizei bei. Sie oder er ist berechtigt, diese zum Betreten von Häusern, Wohnungen und
-geschlossenen Räumlichkeiten zu ermächtigen.
+Vollstreckung die Polizeiorgane des Kantons und der Gemeinden bei. Sie oder er ist berechtigt, diese zum
+Betreten von Häusern, Wohnungen und geschlossenen Räumlichkeiten zu ermächtigen. [Fassung vom 11.
+3. 2007]
+
 Art. 433
 b bei Urteil auf Leistung
 1 Lautet das Urteil auf eine Leistung der verurteilten Person, wird diese von der Regierungsstatthalterin
@@ -4439,8 +4453,8 @@ ausschlagen.
 IX. Übergangs- und Schlussbestimmungen
 1. Übergangbestimmungen
 Art. 442
-Rechtsmittelverfahren
 
+Rechtsmittelverfahren
 1 Strafprozesse, welche im Zeitpunkt des Inkrafttretens in das Stadium des Rechtsmittelverfahrens
 
 eingetreten und in denen die Vorladungen zur Verhandlung ergangen sind, werden nach altem Recht zu
@@ -4507,8 +4521,8 @@ erst- und oberinstanzlichen Gerichte über die dazu notwendige Infrastruktur ver
 2. Schlussbestimmungen
 Art. 447
 Änderung von Erlassen
-Folgende Erlasse werden geändert:
 
+Folgende Erlasse werden geändert:
 1. Datenschutzgesetz vom 19. Februar 1986 [BSG 152.04]:
 2. Gesetz vom 6. Oktober 1940 betreffend die Einführung des Schweizerischen Strafgesetzbuches
 [BSG 311.1]:
@@ -4554,3 +4568,6 @@ BAG 06–129, in Kraft am 1. 1. 2007
 BAG 06–39, in Kraft am 1. 1. 2007
 28.3.2006 G
 Kantonales Anwaltsgesetz, BAG 06–94 (Art. 47), in Kraft am 1. 1. 2007
+11.3.2007 G
+
+Polizeigesetz, BAG 07–91 (II.), in Kraft am 1. 1. 2008
