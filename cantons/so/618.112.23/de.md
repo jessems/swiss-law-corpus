@@ -1,44 +1,48 @@
 ---
 jurisdiction: "SO"
 number: "618.112.23"
-title: "Anpassung der Gebäudeversicherungswerte an die Baukosten: Index für 2004"
+title: "Anpassung der Gebäudeversicherungswerte an die Baukosten: Index für 2008"
 lang: "de"
-version: "2003-10-23"
-source: "https://www.lexfind.ch/tolv/78210/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/78212/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15691"
 format: "pdf"
 ---
 
 618.112.23
-Anpassung der GebäudeVersicherungswerte an die Baukosten:
-Index für 2004
-Beschluss der Verwaltungskommission SGV vom 23. Oktober 2003
+Anpassung der Gebäude-Versicherungswerte an die Baukosten: Index für 2008
+Beschluss der Verwaltungskommission SGV vom 26. Oktober 2007
 
 Die Verwaltungskommission der Solothurnischen Gebäudeversicherung
 (SGV)
 gestützt auf § 26 Absatz 1 des Gesetzes über die Gebäudeversicherung,
 Brandverhütung, Feuerwehr und Elementarschadenhilfe (Gebäudeversi1
-cherungsgesetz) vom 24. September 1972 )
+cherungsgesetz) vom 24. September 1972 ) in Verbindung mit § 2 Buchstabe e) der Vollzugsverordnung zum Gebäudeversicherungsgesetz vom
+2
+13. Januar 1987 ) sowie auf den Stand des Zürcher Baukostenindexes von
+130,5 Punkten am 1. April 2007 als Basiswert
 beschliesst:
-1. Aufgrund des Zürcher-Baukostenindexes stagnieren die Baupreise,
-weshalb die Gebäudeversicherungssummen aller Gebäude für das Jahr
-2004 weder erhöht noch gesenkt werden müssen.
-2. Demzufolge werden die Gesamtversicherungssummen aller Gebäude
-für das Jahr 2004 wie bisher 120% (Basis 1988 / 100%) betragen.
-3. Die Direktion der SGV wird mit dem Vollzug dieses Beschlusses beauftragt.
-Verwaltungskommission der
-Solothurnischen Gebäudeversicherung
-Präsident:
+- Die Gesamtversicherungssummen aller Gebäude werden für das Jahr
+2008 von 125% auf 130% angehoben. (Basis 1988 / 100%).
+- Die Direktion der SGV wird mit dem Vollzug dieses Beschlusses
+beauftragt.
+VERWALTUNGSKOMMISSION DER
+SOLOTHURNISCHEN GEBÄUDEVERSICHERUNG
+Präsidentin:
 Direktor:
-Roberto Zanetti
+Esther Gassler
 Hanspeter Isch
-Publiziert im Amtsblatt vom 14. November 2003.
+Publiziert im Amtsblatt vom 16. November 2007.
 
 ________________
 1
 
 )
+)
 
-BGS 618.11.
+2
+
+BGS 618.111.
+BGS 618.112.
 
 1
