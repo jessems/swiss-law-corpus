@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "380.311.1"
 title: "Interkantonale Vereinbarung für soziale Einrichtungen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/81633/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/81635/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16562"
 format: "pdf"
 ---
@@ -14,12 +14,10 @@ Interkantonale Vereinbarung für soziale Einrichtungen (IVSE)
 
 1
 
-(Vom 13. Dezember 2002)
+(Vom 13. Dezember 2002/14. September 2007) 2
 
 Präambel
 In Anbetracht dessen,
--
-
 -
 
 dass soziale Einrichtungen Kindern, Jugendlichen und Erwachsenen mit
@@ -36,10 +34,8 @@ kantonalen Gesundheitsdirektorinnen und -direktoren (GDK),
 folgende Vereinbarung:
 I. Grundlagen
 
-Zweck
+I.I Zweck
 Art. 1
-1
-
 Die Vereinbarung bezweckt, die Aufnahme von Personen mit besonderen
 Betreuungs- und Förderungsbedürfnissen in geeigneten Einrichtungen ausserhalb ihres Wohnkantons ohne Erschwernisse zu ermöglichen.
 2
@@ -47,13 +43,12 @@ Die Vereinbarungskantone arbeiten in allen Belangen der IVSE zusammen. Sie
 tauschen insbesondere Informationen über Massnahmen, Erfahrungen sowie
 Ergebnisse aus, stimmen ihre Angebote an Einrichtungen aufeinander ab und
 fördern die Qualität derselben.
+1
 
-Geltungsbereich
+I.II Geltungsbereich
 Art. 2
 
 Bereiche
-
-1
 
 Die IVSE bezieht sich auf Einrichtungen der folgenden Bereiche:
 A Stationäre Einrichtungen, die gestützt auf eidgenössisches oder kantonales
@@ -61,19 +56,31 @@ Recht Personen bis zum vollendeten 20. Altersjahr, längstens jedoch bis
 nach Abschluss der Erstausbildung beherbergen, sofern sie vor Erreichen der
 Volljährigkeit in eine Einrichtung eingetreten oder dort untergebracht worden
 sind.
-SRSZ 1.2.2007
+
+1
+
+SRSZ 1.1.2015
 
 1
 
 380.311.1
 Im Fall von jugendstrafrechtlichen Massnahmen kann der Eintritt auch nach
 Erreichen der Volljährigkeit erfolgen. Hier liegt die Altersgrenze unabhängig
-vom Eintrittsalter beim vollendeten 25. Altersjahr.
-B Einrichtungen für erwachsene Personen mit Behinderungen gemäss Art. 73
-des Bundesgesetzes über die Invalidenversicherung. Bereiche von Einrichtungen, soweit sie Leistungen zur beruflichen Eingliederung im Sinne der
-Art. 16 und 17 des Bundesgesetzes über die Invalidenversicherung erbringen, fallen nicht unter diese Vereinbarung.
+vom Eintrittsalter beim vollendeten 22. Altersjahr.
+B Einrichtungen für erwachsene, invalide Personen oder Einheiten solcher
+Einrichtungen gemäss dem Bundesgesetz über die Institutionen zur Förderung der Eingliederung von invaliden Personen (IFEG):
+a) Werkstätten, die dauernd intern oder an dezentral ausgelagerten Arbeitsplätzen invalide Personen beschäftigen, die unter üblichen Bedingungen
+keine Erwerbstätigkeit ausüben können;
+b) Wohnheime und andere betreute kollektive Wohnformen für invalide Personen;
+c) Tagesstätten, in denen invalide Personen Gemeinschaft pflegen und an
+Freizeit- und Beschäftigungsprogrammen teilnehmen können.
+Einheiten von Einrichtungen, welche die gleichen Leistungen wie die Einrichtungen gemäss Buchstaben a) bis c) erfüllen, sind gleichgestellt.
 C Stationäre Therapie- und Rehabilitationsangebote im Suchtbereich.
-D Sonderschulen.
+D Einrichtungen der externen Sonderschulung:
+a) Sonderschulen für Unterricht, Beratung und Unterstützung inklusive integrativer Sonderschulung sowie für die Tagesbetreuung, sofern diese
+Leistung von der Einrichtung erbracht wird;
+b) Früherziehungsdienste für Kinder mit Behinderungen und von Behinderung bedrohte Kinder;
+c) Pädagogisch-therapeutische Dienste für Logopädie oder Psychomotoriktherapie, sofern diese Leistungen nicht innerhalb des Regelschulangebotes erbracht werden.
 2
 Die Vereinbarungskonferenz (VK) kann die Vereinbarung unter Vorbehalt der
 Art. 6 und 8 der IVSE auf weitere Bereiche sozialer Einrichtungen ausdehnen.
@@ -81,19 +88,28 @@ Art. 6 und 8 der IVSE auf weitere Bereiche sozialer Einrichtungen ausdehnen.
 Die Kantone können einzelnen, mehreren oder allen Bereichen beitreten.
 Art. 3
 
-Abgrenzungen
+Ausnahmen
 
 1
-
-Einrichtungen des Straf- und Massnahmenvollzuges für Erwachsene gemäss
-Schweizerischem Strafgesetzbuch, Einrichtungen für Betagte sowie medizinisch
-geleitete Einrichtungen fallen nicht unter diese Vereinbarung.
+Einrichtungen, die einem Konkordat über den Vollzug von Strafen und Massnahmen (Straf- und Massnahmenvollzugskonkordate) unterstellt sind, fallen
+nicht unter diese Vereinbarung.
 2
-Abteilungen von Einrichtungen gemäss Abs. 1 mit eigener Rechnung und Leitung können der IVSE ebenfalls unterstellt werden, wenn sie deren Voraussetzungen erfüllen.
+Einrichtungen für Betagte, sowie medizinisch geleitete Einrichtungen fallen
+nicht unter diese Vereinbarung.
+3
+Einheiten von Einrichtungen gemäss Absatz 2 mit eigener Rechnung und
+Leitung können der IVSE ebenfalls unterstellt werden, wenn sie deren Voraussetzungen erfüllen.
+4
+Einrichtungen fallen nicht unter diese Vereinbarung für Leistungen, die sie zur
+beruflichen Eingliederung im Sinne der Bestimmungen des Bundesgesetzes über
+die Invalidenversicherung erbringen.
 
-Begriffe
+I.III Begriffe
 Art. 4
-Die folgenden Begriffe werden im Rahmen der IVSE auf Grund der nachstehenden Definitionen verwendet:
+Die folgenden Begriffe werden im Rahmen der IVSE aufgrund der nachstehenden Definitionen verwendet:
+2
+
+380.311.1
 a) Vereinbarungskonferenz (VK)
 Die Versammlung all jener Mitglieder der SODK, deren Kanton der IVSE beigetreten ist, bildet die Vereinbarungskonferenz.
 b) Vorstand der VK
@@ -102,41 +118,36 @@ Kanton der IVSE beigetreten ist.
 c) Vereinbarungskanton
 Der Vereinbarungskanton ist derjenige Kanton, der mindestens einem Bereich der IVSE beigetreten ist.
 d) Wohnkanton
-Der Wohnkanton ist derjenige Kanton, wo die Person, welche die Leistungen
-beansprucht, ihren zivilrechtlichen Wohnsitz hat.
-e) Trägerkanton
-Trägerkanton ist der Kanton, wo die Einrichtung ihren Standort hat. Wird die
-unternehmerische und finanzielle Herrschaft über die Einrichtung in einem
-anderen Kanton ausgeübt, so kann dieser als Trägerkanton vereinbart werden.
+Der Wohnkanton ist derjenige Kanton, in dem die Person, welche die Leistungen beansprucht, ihren zivilrechtlichen Wohnsitz hat.
+e) Standortkanton
+Standortkanton ist der Kanton, in dem die Einrichtung ihren Standort hat.
+Wird die unternehmerische und finanzielle Herrschaft über die Einrichtung
+in einem anderen Kanton ausgeübt, so kann dieser als Standortkanton vereinbart werden.
 f) Einrichtung
 Die Einrichtung ist eine Struktur, die als juristische oder natürliche Person
 Leistungen in einem Bereich nach Art. 2 Abs. 1 erbringt.
-2
-
-380.311.1
 g) Richtlinie
 Die Richtlinie stellt eine verbindliche Sekundärnorm der IVSE dar. Sie wird
 durch den Vorstand VK erlassen.
 
-Nachträgliche Wohnsitznahme und Aufenthalt
+I.IV Nachträgliche Wohnsitznahme und Aufenthalt
 Art. 5
+
+Besondere Zuständigkeit
+
+Der Aufenthalt in einer Einrichtung gemäss Art. 2 Abs. 1 Bereich B lit. b bewirkt keine Änderung der bisherigen Zuständigkeit für das Leisten der Kostenübernahmegarantie.
+2
+Für Vergütungen von Leistungen der externen Sonderschulung hat derjenige
+Kanton die Kostenübernahmegarantie zu leisten, in dem sich der Schüler oder
+die Schülerin aufhält.
 1
 
-Die nachträgliche Wohnsitznahme einer mündigen Person mit Behinderungen
-gemäss Art. 2 Abs. 1 Bereich B am Standort der Einrichtung hebt, sofern die
-Person in der Einrichtung wohnt, die Vergütungspflicht des letzten Wohnkantons
-nicht auf.
-2
-Kostenübernahmegarantien für den Unterricht in Sonderschulexternaten leistet
-derjenige Kanton, in dem sich der Schüler oder die Schülerin aufhält.
 II. Organisation
 
-Konstituierung der IVSE, Vollzug, Organe
+II.I Konstituierung der IVSE, Vollzug, Organe
 Art. 6
 
 Vollzug
-
-1
 
 Die SODK ist solange federführende Konferenz bis die Organe geschaffen sind.
 Die VK gewährleistet den Vollzug der IVSE.
@@ -144,6 +155,14 @@ Die VK gewährleistet den Vollzug der IVSE.
 Sie arbeitet dabei mit den weiteren im Bereich der sozialen Einrichtungen
 zuständigen Fachdirektorenkonferenzen und der Schweizerischen Konferenz der
 kantonalen Finanzdirektoren zusammen. Zu den weiteren zuständigen Fachdirektorenkonferenzen gehören:
+1
+2
+
+SRSZ 1.1.2015
+
+3
+
+380.311.1
 - die Schweizerische Konferenz der kantonalen Erziehungsdirektoren (EDK),
 - die Konferenz der kantonalen Justiz- und Polizeidirektorinnen und -direktoren
 (KKJPD),
@@ -151,13 +170,9 @@ kantonalen Finanzdirektoren zusammen. Zu den weiteren zuständigen Fachdirektore
 4
 Die VK konsultiert die EDK, die KKJPD und die GDK in Bezug auf die von ihr
 gestützt auf die Art. 8 Bst. a und 9 Bst. g und h der IVSE zu fällenden Entscheide.
-2
-
 Art. 7
 
 Organe
-
-1
 
 Organe der IVSE sind:
 a) die VK,
@@ -167,21 +182,16 @@ d) die Regionalkonferenzen,
 e) die Rechnungsprüfungskommission.
 2
 Wahlen und Abstimmungen:
-- Rechtsgültige Beschlüsse und Wahlen bedürfen der Anwesenheit der Hälfte
-der in der IVSE für die Besetzung der Organe vorgesehenen stimmberechtigten
-Mitglieder unter Vorbehalt von Art. 8 Bst. a.
-SRSZ 1.2.2007
-
-3
-
-380.311.1
-- Bei Abstimmungen entscheidet das Mehr der abgegebenen gültigen Stimmen.
-Bei Stimmengleichheit entscheidet die Präsidentin oder der Präsident mit
-Stichentscheid.
-- Bei Wahlen gilt das absolute Mehr der abgegebenen gültigen Stimmen. Bei
+a) Rechtsgültige Beschlüsse und Wahlen bedürfen der Anwesenheit der Hälfte
+der in der IVSE für die Besetzung der Organe vorgesehenen stimmberechtigten Mitglieder unter Vorbehalt von Art. 8 Bst. a.
+b) Bei Abstimmungen entscheidet das Mehr der abgegebenen gültigen Stimmen. Bei Stimmengleichheit entscheidet die Präsidentin oder der Präsident
+mit Stichentscheid.
+c) Bei Wahlen gilt das absolute Mehr der abgegebenen gültigen Stimmen. Bei
 Stimmengleichheit entscheidet das Los.
 3
 Die VK erlässt ein Reglement zur Konstituierung und Tätigkeit der Organe.
+1
+
 Art. 8
 
 VK
@@ -194,8 +204,6 @@ Art. 9
 
 Vorstand VK
 
-1
-
 Der Vorstand VK ist zuständig für:
 a) die Durchführung des Beitrittsverfahrens nach Art. 37,
 b) die Festlegung des Zeitpunktes des Inkrafttretens der IVSE im Anschluss an
@@ -203,7 +211,15 @@ das Erreichen des Quorums sowie die entsprechende Mitteilung an die Vereinbarung
 c) die Mitteilung an die SODK bei Unterschreiten des Quorums gemäss Art. 40,
 d) die Genehmigung des Voranschlages und der Rechnung der IVSE,
 e) die Festlegung der Regionen gemäss Art. 12 Abs. 3,
-f) die Verweigerung der Aufnahme oder Streichung einer Einrichtung von der
+
+1
+
+4
+
+380.311.1
+f)
+
+die Verweigerung der Aufnahme oder Streichung einer Einrichtung von der
 Liste bei Nichterfüllen der Anforderungen der IVSE auf Antrag der Schweizerischen Konferenz der Verbindungsstellen IVSE,
 g) den Erlass folgender Richtlinien:
 - zur Leistungsabgeltung gemäss den Art. 20 und 21,
@@ -218,20 +234,15 @@ An den Sitzungen des Vorstandes VK nimmt der Präsident oder die Präsidentin
 der Schweizerischen Konferenz der Verbindungsstellen IVSE zu den Geschäften
 der IVSE mit beratender Stimme teil.
 
-Verbindungsstellen
+II.II Verbindungsstellen
 Art. 10
 
 Bezeichnung
 
 Jeder Vereinbarungskanton bezeichnet eine Verbindungsstelle.
-4
-
-380.311.1
 Art. 11
 
 Zuständigkeit
-
-1
 
 Die Verbindungsstellen sind zuständig für:
 a) das Einholen der Kostenübernahmegarantie,
@@ -241,13 +252,12 @@ d) den Informationsaustausch und die Geschäftsbearbeitung mit Verbindungsstelle
 e) die Führung eines Registers über die erteilten Kostenübernahmegarantien.
 2
 Die Verbindungsstellen nehmen an den Sitzungen der Regionalkonferenzen teil.
+1
 
-Regionalkonferenzen
+II.III Regionalkonferenzen
 Art. 12
 
 Zusammenschluss
-
-1
 
 Die Verbindungsstellen schliessen sich zu den vier Regionalkonferenzen Westschweiz/Tessin, Nordwestschweiz, Zentralschweiz und Ostschweiz zusammen.
 2
@@ -255,6 +265,13 @@ Jede Verbindungsstelle gehört einer Regionalkonferenz an. Sie kann weiteren
 Regionalkonferenzen mit beratender Stimme angehören.
 3
 Der Vorstand VK legt die Regionen fest.
+1
+
+SRSZ 1.1.2015
+
+5
+
+380.311.1
 Art. 13
 
 Zuständigkeit
@@ -270,7 +287,7 @@ d) Anträge an die Schweizerische Konferenz der Verbindungsstellen IVSE,
 insbesondere in Bezug auf die Aufnahme oder Streichung einer Einrichtung
 von der Liste der Einrichtungen.
 
-Schweizerische Konferenz der Verbindungsstellen IVSE
+II.IV Schweizerische Konferenz der Verbindungsstellen IVSE
 Art. 14
 
 Zusammensetzung
@@ -278,12 +295,6 @@ Zusammensetzung
 Die Schweizerische Konferenz der Verbindungsstellen IVSE besteht aus je zwei
 Vertretern oder Vertreterinnen der Regionalkonferenzen. Der Konferenzsekretär
 oder die Konferenzsekretärin der SODK nimmt an den Verhandlungen mit beratender Stimme teil.
-
-SRSZ 1.2.2007
-
-5
-
-380.311.1
 Art. 15
 
 Zuständigkeit
@@ -294,67 +305,65 @@ VK gemäss Art. 9 Bst. e – h. Anträge gemäss Art. 9 Bst. f dürfen nur auf A
 b) den Austausch von Informationen im Sinne von Art. 1 Abs. 2;
 c) die Instruktion der Verbindungsstellen.
 
-Rechnungsprüfungskommission
+II.V Rechnungsprüfungskommission
 Art. 16
 Die Rechnungsprüfungskommission der SODK revidiert die Jahresrechnung der
 IVSE und erstattet der VK Bericht und Antrag.
 
-Geschäftsführung
+II.VI Geschäftsführung
 Art. 17
 
 Sekretariat
 
+Das Zentralsekretariat der Schweizerischen Konferenz der kantonalen Sozialdirektoren führt die Geschäfte der IVSE, soweit nicht die Kantone dafür zuständig sind.
+
 1
 
-Das Zentralsekretariat der Schweizerischen Konferenz der kantonalen Sozialdirektoren führt die Geschäfte der IVSE, soweit nicht die Kantone dafür zuständig sind.
-2
+6
+
+380.311.1
 Es besorgt auch die Sekretariate der Schweizerischen Konferenz der Verbindungsstellen sowie in der Regel von Ad-hoc-Fachgruppen.
-3
-Das Zentralsekretariat SODK steht als Schlichtungsstelle zur Verfügung.
+
+2
+
 Art. 18
 
 Kosten
 
 1
-
 Die Kosten, welche durch die Anwendung dieser Vereinbarung entstehen, werden von der VK getragen.
 2
 Das Zentralsekretariat der Schweizerischen Konferenz der kantonalen Sozialdirektoren stellt den Vereinbarungskantonen hierfür Rechnung und sorgt für das
 Inkasso.
+
 III. Leistungsabgeltung und Kostenübernahmegarantie
 
-Grundsatz
+III.I Grundsatz
 Art. 19
-1
-
-Der Wohnkanton sichert der Einrichtung des Trägerkantons mittels der Kostenübernahmegarantie die Leistungsabgeltung zu Gunsten der Person für die zu
+Der Wohnkanton sichert der Einrichtung des Standortkantons mittels der Kostenübernahmegarantie die Leistungsabgeltung zu Gunsten der Person für die zu
 garantierende Periode zu.
 2
 Die zahlungspflichtigen Stellen und Personen des Wohnkantons schulden der
 Einrichtung des Trägerkantons die Leistungsabgeltung für die Leistungsdauer.
-6
+1
 
-380.311.1
-
-Leistungsabgeltung
+III.II Leistungsabgeltung
 Art. 20
 
 Definition Leistungsabgeltung
 
 1
-
 Die Leistungsabgeltung berechnet sich aus dem anrechenbaren Nettoaufwand
-abzüglich der Bau- und Betriebsbeiträge von Bund und IV. Der verbleibende
-Betrag wird auf die Person pro Verrechnungseinheit umgerechnet. Davon werden
-die individuellen Leistungen der Sozialversicherungen abgezogen.
+abzüglich der Bau- und Betriebsbeiträge des Bundes. Der verbleibende Betrag
+wird auf die Person pro Verrechnungseinheit umgerechnet. Davon werden die
+individuellen Leistungen der Sozialversicherungen abgezogen.
 2
 Der anrechenbare Nettoaufwand ergibt sich aus dem anrechenbaren Aufwand
 abzüglich des anrechenbaren Ertrages.
+
 Art. 21
 
 Definition anrechenbarer Aufwand und Ertrag
-
-1
 
 Als anrechenbarer Aufwand gelten die für die Leistung erforderlichen Personalund Sach- inkl. Kapitalkosten und Abschreibungen.
 2
@@ -362,105 +371,121 @@ Als anrechenbarer Ertrag gelten Einnahmen aus dem Leistungsbereich inkl.
 Kapitalerträge sowie freiwillige Zuwendungen, soweit diese für den Betrieb bestimmt sind.
 3
 Der Vorstand VK erlässt eine Richtlinie zu den Art. 20 und 21.
+1
+
 Art. 22
 
 Beiträge der Unterhaltspflichtigen
 
-1
-
 Die Höhe der Beiträge der Unterhaltspflichtigen im Rahmen der IVSE entspricht den mittleren Tagesaufwendungen für Kost und Logis für eine Person in
 einfachen Verhältnissen.
-2
+
+1
+
+SRSZ 1.1.2015
+
+7
+
+380.311.1
 Von Unterhaltspflichtigen nicht geleistete Beiträge können der Sozialhilfe
 belastet werden.
+
+2
+
 Art. 23
 
 Methode
 
 1
-
 Die Leistungsabgeltung kann sowohl durch Methode D (Defizitdeckung) als
 auch Methode P (Pauschalen) erfolgen.
 2
-Besteht zwischen dem Trägerkanton und seiner Einrichtung keine Abmachung
-bezüglich der Methode P, so kommt die Methode D zur Anwendung.
+Besteht zwischen dem Standortkanton und seiner Einrichtung keine Abmachung bezüglich der Methode P, so kommt die Methode D zur Anwendung.
 3
-Die Vereinbarungskantone streben den Übergang von der Methode D zur
-Methode P an. Der Vorstand VK fördert diesen Prozess im Rahmen von Art. 1
+Die Vereinbarungskantone streben den Übergang von der Methode D zur Methode P an. Der Vorstand VK fördert diesen Prozess im Rahmen von Art. 1
 Abs. 2.
+
 Art. 24
-1
-2
 
 Verrechnungseinheit
 
 Als Verrechnungseinheit gilt der Kalendertag.
-Bei der Methode P kann von diesem Grundsatz abgewichen werden.
+Für Leistungen von Werkstätten gemäss Art. 2 Abs. 1 Bereich B lit. a gelten
+die vereinbarten Arbeitsstunden als Verrechnungseinheit.
+1ter
+Für Leistungen von Tagesstätten gemäss Art. 2 Abs. 1 Bereich B gilt der
+Aufenthaltstag als Verrechnungseinheit. Der Vorstand VK erlässt eine Richtlinie
+zur Definition des Aufenthaltstages.
+1quater
+Für Leistungen, die von Sonderschulen ausserhalb der Einrichtung erbracht
+werden sowie für Leistungen von Sonderschuleinrichtungen gemäss Art. 2 Abs.
+1 Bereich D lit. b und c gilt die Unterrichts-, Therapie- oder Beratungsstunde als
+Verrechnungseinheit.
+2
+Bei der Methode P kann von den Verrechnungseinheiten gemäss Absätzen 1,
+1bis, 1ter und 1quater abgewichen werden.
+1
+
+1bis
 
 Art. 25
 
 Inkasso
 
-1
-
-Die Einrichtung des Trägerkantons kann den zahlungspflichtigen Stellen und
+Die Einrichtung des Standortkantons kann den zahlungspflichtigen Stellen und
 Personen monatlich Rechnung stellen. Die Rechnungen sind innert 30 Tagen
 nach Eingang zu bezahlen.
-SRSZ 1.2.2007
-
-7
-
-380.311.1
 2
-
 Bleiben nach Ablauf der Zahlungsfrist die Überweisungen der Zahlungspflichtigen aus, mahnt die Einrichtung schriftlich. Zehn Tage nach Eintreffen der
 Mahnung beginnt ein Verzugszins von 5 Prozent zu laufen.
 3
 Bei Inkassoproblemen leistet der Wohnkanton Hilfe.
+1
 
-Kostenübernahmegarantie
+III.III Kostenübernahmegarantie
 Art. 26
 
 Ablauf
 
-1
-
-Die Verbindungsstelle des Trägerkantons holt vor der Unterbringung oder vor
+Die Verbindungsstelle des Standortkantons holt vor der Unterbringung oder vor
 dem Eintritt der Person bei der Verbindungsstelle des Wohnkantons die Kostenübernahmegarantie ein.
 2
 Kann das Gesuch um die Kostenübernahmegarantie wegen zeitlicher Dringlichkeit nicht vor Beginn der Unterbringung oder des Eintritts der Person in die
 Einrichtung gestellt werden, so ist es so rasch als möglich nachzuholen.
+1
+
+8
+
+380.311.1
 Art. 27
 
 Modalitäten
 
-1
-
 Die Kostenübernahmegarantie kann befristet und mit Auflagen versehen sein.
-Bei einem Wechsel des Wohnkantons holt der Trägerkanton eine neue Kostenübernahmegarantie ein.
+Bei einem Wechsel des Wohnkantons holt der Standortkanton eine neue Kostenübernahmegarantie ein.
 2
 Unbefristete Kostenübernahmegarantien können mit einer Frist von sechs
 Monaten gekündigt werden.
 3
-Gesuche um eine Kostenübernahmegarantie zu Gunsten von erwachsenen
-Personen erfordern deren Einwilligung.
+Gesuche um eine Kostenübernahmegarantie zugunsten von erwachsenen Personen erfordern deren Einwilligung.
+1
 
-Regeln für erwachsene Personen mit Behinderungen gemäss Bereich B
+III.IV Regeln für erwachsene Personen mit Behinderungen gemäss Bereich B
 Art. 28
 
 Kostenbeteiligung; Grundsätze
 
-1
-
-Für erwachsene Personen mit Behinderungen bezüglich einer Einrichtung des
-Bereichs B gelten in teilweiser Abweichung von Kapitel III (Leistungsabgeltung
-und Kostenübernahmegarantie) die nachfolgenden Regeln.
+Für erwachsene, invalide Personen gemäss Art. 2 Abs. 1 Bereich B lit. b und c
+gelten in teilweiser Abweichung von Kapitel III (Leistungsabgeltung und Kostenübernahmegarantie) die nachfolgenden Regeln.
 2
-Die erwachsene Person in Wohneinrichtungen und in Beschäftigungseinrichtungen, die keinen Lohn ausrichten, trägt einen angemessenen Teil der Leistungsabgeltung aus ihrem Einkommen und Vermögen als Kostenbeteiligung.
+Die erwachsene, invalide Person in Einrichtungen gemäss Art. 2 Abs. 1 Bereich
+B lit. b und c trägt die Kosten der Leistungsabgeltung teilweise oder vollständig
+aus ihrem Einkommen und aus Anteilen des Vermögens.
 3
 Die Berechnung der Kostenbeteiligung erfolgt nach den im Wohnkanton geltenden Regeln.
-Art. 29
 1
+
+Art. 29
 
 Kostenbeteiligung und Leistungsabgeltung
 
@@ -469,109 +494,112 @@ gesetzlichen Vertretung auf Grund der Kostenübernahmegarantie des Wohnkantons e
 2
 Verbleibt nach Abzug der Kostenbeteiligung von der Leistungsabgeltung ein
 ungedeckter Betrag, so gilt der Wohnkanton diesen der Einrichtung ab.
-8
+1
 
-380.311.1
-
-Regeln für den Bereich C
+III.V Regeln für den Bereich C
 Art. 30
 Für das Verfahren im Bereich C kann der Vorstand VK eine spezielle Richtlinie
 erlassen.
 IV. Einrichtungen
 
-Liste der Einrichtungen
+IV.I Liste der Einrichtungen
 Art. 31
 
 Bezeichnen der Einrichtungen
 
+Der Standortkanton bezeichnet die Einrichtungen in seiner Zuständigkeit,
+welche er der IVSE zu unterstellen beabsichtigt, teilt sie im Sinne des Art. 2
+
 1
 
-Der Trägerkanton bezeichnet die Einrichtungen in seiner Zuständigkeit, welche
-er der IVSE zu unterstellen beabsichtigt, teilt sie im Sinne des Art. 2 Abs. 1 den
-entsprechenden Bereichen zu, bezeichnet die von der Einrichtung angewandte
-Methode der Leistungsabgeltung gemäss Art. 23 und meldet diese Angaben dem
-Zentralsekretariat der SODK.
+SRSZ 1.1.2015
+
+9
+
+380.311.1
+Abs. 1 den entsprechenden Bereichen zu, bezeichnet die von der Einrichtung
+angewandte Methode der Leistungsabgeltung gemäss Art. 23 und meldet diese
+Angaben dem Zentralsekretariat der SODK.
 2
 Fallen nicht alle Abteilungen einer Einrichtung unter die IVSE, so bezeichnet
-der Trägerkanton ausdrücklich jene Abteilungen, auf welche die IVSE Anwendung finden soll.
+der Standortkanton ausdrücklich jene Abteilungen, auf welche die IVSE Anwendung finden soll.
 Art. 32
 
 Liste
 
 1
-
 Das Zentralsekretariat der SODK führt eine Liste der Einrichtungen beziehungsweise derjenigen Abteilungen, welche der IVSE unterstellt sind. Es führt
 die Liste nach Bereichen gemäss Art. 2 Abs. 1 sowie nach Methoden der Leistungsabgeltung gemäss Art. 23 der IVSE.
 2
 Die Verbindungsstellen melden alle Mutationen umgehend dem Zentralsekretariat der SODK, welches diese Liste laufend nachführt.
 
-Qualität und Wirtschaftlichkeit
+IV.II Qualität und Wirtschaftlichkeit
 Art. 33
 1
-
 Die Trägerkantone gewährleisten in den dieser Vereinbarung unterstellten Einrichtungen einen therapeutisch, pädagogisch und wirtschaftlich einwandfreien
 Betrieb.
 2
 Der Vorstand VK erlässt Rahmenrichtlinien zu den Qualitätsanforderungen.
 
-Kostenrechnung
+IV.III Kostenrechnung
 Art. 34
 1
-
-Die Trägerkantone sorgen dafür, dass die ihnen unterstellten Einrichtungen
+Die Standortkantone sorgen dafür, dass die ihnen unterstellten Einrichtungen
 eine Kostenrechnung führen.
 2
 Der Vorstand VK erlässt Richtlinien zur Kostenrechnung.
-SRSZ 1.2.2007
 
-9
+V. Rechtsschutz und Streitbeilegung
+Art. 35
+
+Streitbeilegung
+
+Kantone und Organe bemühen sich, Streitigkeiten aus der IVSE durch Verhandlungen oder Vermittlung beizulegen. Sie befolgen hierbei die Vorschriften der
+Streitbeilegung gemäss Art. 31ff. der Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich (Rahmenvereinbarung, IRV) vom
+24. Juni 2005.
+Art. 35bis
+
+Sitz
+
+Der Sitz der IVSE ist am Standort des Zentralsekretariates der SODK.
+10
 
 380.311.1
-V. Rechtsschutz
-Art. 35
-1
+Art. 35ter
 
-Entscheide der Organe dieser Vereinbarung können gemäss Art. 84 Abs. 1
-Bst. a und b des Bundesgesetzes über die Organisation der Bundesrechtspflege
-(Bundesrechtspflegegesetz, OG) beim Bundesgericht mit staatsrechtlicher Beschwerde angefochten werden.
-2
-Bei Streitigkeiten zwischen den Kantonen, die sich aus der IVSE ergeben,
-können die Kantone mit staatsrechtlicher Klage im Sinne von Art. 83 Bst. b des
-Bundesgesetzes über die Organisation der Bundesrechtspflege an das Bundesgericht gelangen.
+Anwendbares Recht
+
+Es gilt das Recht des Sitzkantons.
 VI. Schluss- und Übergangsbestimmungen
 
-Beitritt zur IVSE
+VI.I Beitritt zur IVSE
 Art. 36
 
 Beitritt
-
-1
 
 Der Vorstand SODK gibt die vorliegende Vereinbarung zum Beitritt frei und
 führt das Beitrittsverfahren durch.
 2
 Beitreten können die Kantone der Schweiz sowie das Fürstentum Liechtenstein.
+1
+
 Art. 37
 
 Verfahren
 
-1
-
-Der Beitritt zu dieser Vereinbarung kann auf Beginn eines jeden Quartals erklärt
-werden.
+Der Beitritt zu dieser Vereinbarung kann auf Beginn eines jeden Quartals erklärt werden.
 2
 Die schriftliche Beitrittserklärung muss dem Zentralsekretariat der SODK zuhanden des Vorstandes VK mindestens 30 Tage vor dem Beitrittstermin zugehen.
 3
-In der Beitrittserklärung wird angegeben, für welche Bereiche gemäss Art. 2 der
-Beitritt erfolgt.
+In der Beitrittserklärung wird angegeben, für welche Bereiche gemäss Art. 2
+der Beitritt erfolgt.
 4
 Die Beitrittserklärung ist nur gültig, wenn gleichzeitig die Mitgliedschaft bei der
 IHV, soweit diese in den Bereichen A und B besteht, gekündigt wird.
-
-Kündigung der IVSE
-Art. 38
 1
 
+VI.II Kündigung der IVSE
+Art. 38
 Die Kündigung der IVSE ist dem Zentralsekretariat SODK zu Handen des Vorstandes VK schriftlich einzureichen.
 2
 Der Austritt wird auf das Ende des dem Kündigungsschreiben folgenden Kalenderjahres rechtswirksam.
@@ -579,27 +607,29 @@ Der Austritt wird auf das Ende des dem Kündigungsschreiben folgenden Kalenderja
 Das Kündigungsschreiben gibt den respektive die betroffenen Bereiche an.
 4
 Vor der Kündigung erteilte Kostenübernahmegarantien behalten ihre Gültigkeit.
-10
-
-380.311.1
-
-Inkrafttreten der IVSE
-Art. 39
 1
 
-Sobald in drei Regionen mindestens je zwei Kantone mindestens zwei Bereichen beigetreten sind, bestellt die SODK die Organe. Der Vorstand VK legt an2
-schliessend den Zeitpunkt für das Inkrafttreten fest und orientiert die Kantone
+VI.III Inkrafttreten der IVSE
+Art. 39
+Sobald in drei Regionen mindestens je zwei Kantone mindestens zwei Bereichen beigetreten sind, bestellt die SODK die Organe. Der Vorstand VK legt anschliessend den Zeitpunkt für das Inkrafttreten3 fest und orientiert die Kantone
 und das Fürstentum Liechtenstein.
-2
+
+1
+
+SRSZ 1.1.2015
+
+11
+
+380.311.1
 Das Inkraftsetzen hat spätestens zwölf Monate nach Erreichen des Quorums zu
 erfolgen.
 
-Aufhebung der IVSE
+2
+
+VI.IV Aufhebung der IVSE
 Art. 40
 
 IVSE
-
-1
 
 Sobald das Quorum gemäss Art. 39 Abs. 1 unterschritten wird, ist die IVSE
 aufzuheben.
@@ -607,6 +637,8 @@ aufzuheben.
 Der Vorstand VK meldet die Unterschreitung des Quorums an die SODK. Die
 SODK legt den Zeitpunkt für die Aufhebung fest und teilt ihn den Kantonen
 sowie dem Fürstentum Liechtenstein mit.
+1
+
 Art. 41
 
 Kostenübernahmegarantien
@@ -614,37 +646,39 @@ Kostenübernahmegarantien
 Vor der Aufhebung der IVSE erteilte Kostenübernahmegarantien behalten ihre
 Gültigkeit.
 
-Übergangsregelung IHV/IVSE
+VI.V Übergangsregelung IHV/IVSE
 Art. 42
 
 Kostengutsprachen/Kostenübernahmegarantien
 
 Bestehende Kostengutsprachen der IHV behalten für Vereinbarungskantone die
 Gültigkeit als Kostenübernahmegarantie. Art. 27 Abs. 2 gilt analog.
+2
+Für bestehende Kostenübernahmegarantien, bei denen sich die Leistungsabgeltung infolge des Wegfalls der Beiträge der IV verändert, müssen dem Wohnkanton bis zum 31. März 2008 neue Gesuche unterbreitet werden. Dies gilt
+auch betreffend Leistungen, für welche bis zum 31. Dezember 2007 noch keine
+Kostenübernahmegarantien geleistet wurden, sofern sich die Berechnung der
+Leistungsabgeltung verändert.
+1
+
 Art. 43
 
 Liste
 
-1
-
-Die Liste der Heime und Einrichtungen gemäss Artikel 8 der IHV wird für die
-Beitrittskantone in die Liste der Einrichtungen gemäss Artikel 31 und 32 IVSE
+Die Liste der Heime und Einrichtungen gemäss Art. 8 der IHV wird für die
+Beitrittskantone in die Liste der Einrichtungen gemäss Art. 31 und 32 IVSE
 überführt.
 2
 Die Vereinbarungskantone reichen innerhalb von sechs Monaten nach dem
 Beitritt ihre gemäss Art. 2 und 23 angepasste und bereinigte Liste der Einrichtungen dem Sekretariat der SODK ein.
+1
 
-Der vorliegende Text wurde von der Plenarversammlung SODK in Basel am
-20. September 2002 genehmigt.
-SRSZ 1.2.2007
-
-11
+12
 
 380.311.1
 Anhang
 Liste der Vereinbarungskantone mit den Bereichen für die der Beitritt gilt
 (in der Reihenfolge der Beschlüsse)
-Stand 01. Januar 2006:
+Stand 1. Januar 2008:
 Kanton:
 
 Beschluss vom:
@@ -663,16 +697,26 @@ BL
 SO
 LU
 OW
-3
-SZ
+SZ 4
 NE
 VD
 TI
+UR
 VS
 SG
 NW
 JU
 FL
+SZ 5
+AI
+ZG
+AG
+SG
+TG
+SH
+AR
+ZH
+GE
 
 20.05.2003
 04.11.2003
@@ -688,11 +732,22 @@ FL
 22.12.2004
 19.01.2005
 05.04.2005
+31.05.2005
 22.06.2005
 16.08.2005
 18.10.2005
 26.10.2005
 02.12.2005
+20.09.2006
+26.09.2006
+24.10.2006
+08.11.2006
+13.02.2007
+20.08.2007
+17.09.2007
+29.10.2007
+14.11.2007
+20.11.2007
 
 01.01.2006
 01.01.2006
@@ -713,36 +768,74 @@ FL
 01.01.2006
 01.01.2006
 01.01.2006
+01.01.2006
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
 
 A, B, D
 A, D
 A, B, C, D
-A, B, D
-A, B, D
-A, B, C, D
+A, B
 A, B, D
 A, B, C, D
-A, B, C, D
-A, B, D
 A, B, D
 A, B, C, D
 A, B, C, D
+A, B, D
+A, B, D
 A, B, C, D
+A, B, C, D
+A, B, C, D
+D
 A, B, C, D
 A, B
 A, B, D
 A, B, C, D
 B
+C
+A, B
+A, B, C, D
+B
+D
+A, B, D
+B, C
+A, B, C, D
+A, B, C, D
+A, B, C, D
 
 1
 
-GS 21-56.
-Der Vorstand der Vereinbarungskonferenz hat an seiner Sitzung vom 22. September 2005 das
-Inkrafttreten der IVSE per 1. Januar 2006 festgelegt (Abl 2006 132).
-3
-Der Regierungsrat des Kantons Schwyz hat mit Beschluss Nr. 1634 vom 30. November 2004
-den Beitritt zu den Bereichen A, B und D, und der Kantonsrat des Kantons Schwyz mit Beschluss
-vom 20. September 2006 den Beitritt zum Bereich C beschlossen.
+GS 21-56 mit Anpassung vom 14. September 2007 (Abl 2008 1890).
+Der vorliegende Text wurde von der Vereinbarungskonferenz am 14. September 2007 in Lausanne genehmigt und dem Bund, der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und –direktoren (GDK), der Konferenz der kantonalen Justiz- und Polizeidirektorinnen
+und –direktoren (KKJPD), der Konferenz der kantonalen Erziehungsdirektorinnen und –direktoren
+(EDK) sowie der Konferenz der Kantonsregierungen (KdK) zur Kenntnis gebracht.
+Der Regierungsrat des Kantons Schwyz hat mit Beschluss Nr. 740 vom 1. Juli 2008 diesen
+Anpassungen zugestimmt.
 2
 
-12
+SRSZ 1.1.2015
+
+13
+
+380.311.1
+3
+Der Vorstand der Vereinbarungskonferenz hat an seiner Sitzung vom 22. September 2005 das
+Inkrafttreten der IVSE per 1. Januar 2006 festgelegt (Abl 2006 132). Mit Zustimmung der
+Vereinbarungskonferenz treten die Anpassung vom 14. September 2007 per 1. Januar 2008 (Abl
+2008 1900) in Kraft.
+4
+Der Regierungsrat des Kantons Schwyz hat mit Beschluss Nr. 1634 vom 30. November 2004
+den Beitritt zu den Bereichen A, B und D beschlossen.
+5
+Der Kantonsrat des Kantons Schwyz hat mit Beschluss vom 20. September 2006 den Beitritt
+zum Bereich C beschlossen.
+
+14
