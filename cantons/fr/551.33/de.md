@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "551.33"
 title: "Reglement betreffend die Pensionierung der Beamten der Kantonspolizei"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/24532/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/24533/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5497"
 format: "pdf"
 ---
@@ -81,16 +81,23 @@ schuldet er keine Beiträge.
 1
 
 Art. 7
+
 d) Rückzahlung der persönlichen Beiträge
+
 1 Der Polizeibeamte, der die Kantonspolizei vor dem Alter von 60 Jahren
+
 verlässt, hat Anrecht auf die zinslose Rückzahlung seiner persönlichen
 Beiträge.
 2 Keine Rückzahlung erfolgt bei Auflösung des Dienstverhältnisses infolge
 Invalidität oder Tod.
+
 Art. 7a
 e) Obligatorischer Einkauf
-1 Neu eintretende Beamte sind verpflichtet, die fehlenden Beitragsjahre
+Neu eintretende Beamte sind verpflichtet, die fehlenden Beitragsjahre
 einzukaufen.
+
+1
+
 2
 
 Kantonspolizei, Pensionierung der Beamten – R
@@ -106,13 +113,13 @@ des Beitritts und wird auf das ganze Jahr berechnet.
 Das Alter im Zeitpunkt des Beitritts entspricht dem genauen Alter, aufgerundet auf den ganzen
 Monat.
 3 Der Einkauf kann in einer oder mehreren Zahlungen im Zeitpunkt des
+
 Eintritts getätigt, oder er kann mittels einer versicherungstechnisch
 ermittelten Monatsrate mit dem Lohn verrechnet werden. Die Monatsrate
 berechnet sich nach Anhang 2 des Beschlusses vom 22. Februar 1994 über
 die Berechnung des Einkaufs und dessen Amortisation bei der
 Pensionskasse des Staatspersonals. Die beiden Einkaufsformen können
 kumuliert werden.
-
 Art. 8
 
 Zusatzrenten-Fonds
@@ -188,17 +195,19 @@ vom
 
 Art. 14
 Beschwerde
-1 Streitigkeiten über Ansprüche, die aus diesem Reglement abgeleitet
-werden, werden vom Verwaltungsgericht entschieden.
+Streitigkeiten über Ansprüche, die aus diesem Reglement abgeleitet
+werden, werden vom Kantonsgericht entschieden.
 2 Der Artikel 133 des Gesetzes über das Staatspersonal ist anwendbar.
+1
+
 Art. 15
 
 Übergangsbestimmungen
 a) Rückerstattung der vor 1975 einbezahlten Beiträge
-1 Ausser der in Artikel 7 vorgesehenen Rückzahlung hat der Polizeibeamte,
-dessen Dienstantritt vor dem 1. Juli 1975 erfolgt ist, Anrecht auf die
-zinslose Rückerstattung der bis zu diesem Datum geleisteten persönlichen
-Beiträge, falls er die Kantonspolizei vor dem Alter von 60 Jahren verlässt.
+1 Ausser der in Artikel 7 vorgesehenen Rückzahlung hat der
+Polizeibeamte, dessen Dienstantritt vor dem 1. Juli 1975 erfolgt ist,
+Anrecht auf die zinslose Rückerstattung der bis zu diesem Datum
+geleisteten persönlichen Beiträge, falls er die Kantonspolizei vor dem Alter
 
 4
 
@@ -206,13 +215,13 @@ Kantonspolizei, Pensionierung der Beamten – R
 
 551.33
 
-Keine Rückerstattung erfolgt bei Auflösung des Dienstverhältnisses
-infolge Invalidität oder Tod.
+von 60 Jahren verlässt. Keine Rückerstattung erfolgt bei Auflösung des
+Dienstverhältnisses infolge Invalidität oder Tod.
 2 Die Rückerstattung erfolgt durch die Finanzverwaltung, zu Lasten der
 allgemeinen Staatsrechnung.
 Art. 16
 b) Unterbrechung des freiwilligen Einkaufs
-1 Die Polizeibeamten, die im Zeitpunkt des Inkrafttretens dieses
+Die Polizeibeamten, die im Zeitpunkt des Inkrafttretens dieses
 Reglements noch Abzahlungen der Einkaufssumme zu leisten haben,
 können diese unterbrechen, sobald sie gemäss Artikel 2 rückwirkend vier
 Mitgliedschaftsjahre zurückgekauft haben.
@@ -220,6 +229,8 @@ Mitgliedschaftsjahre zurückgekauft haben.
 Pensionskasse zur richten.
 3 Die Unterbrechung erfolgt mit Wirkung auf den Zeitpunkt, in dem die
 Pensionskasse dem Betroffenen ihren Entscheid mitteilt.
+1
+
 Art. 16a c) Paritätischer Einkauf
 Der paritätische Einkauf, den die Polizeiaspiranten und Polizeibeamten in
 Anwendung des Artikels 2 dieses Reglements in seiner bisherigen Fassung
@@ -242,7 +253,6 @@ Zusatzrente der Polizeibeamten.
 Art. 18
 Inkrafttreten und Veröffentlichung
 1 Dieses Reglement tritt am 1. Januar 1984 in Kraft.
-
 5
 
 Kantonspolizei, Pensionierung der Beamten – R
@@ -251,6 +261,7 @@ Kantonspolizei, Pensionierung der Beamten – R
 
 2 Die Artikel 2, 3, 6 und 7 treten rückwirkend auf den 1. Juli 1983 in Kraft.
 3
+
 Er ist im Amtsblatt zu veröffentlichen, in die Amtliche
 Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
 
