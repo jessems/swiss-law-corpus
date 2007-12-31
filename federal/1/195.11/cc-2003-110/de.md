@@ -4,8 +4,8 @@ sr: "195.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/110"
 title: "Verordnung vom 26. Februar 2003 über die finanzielle Unterstützung von Auslandschweizer Institutionen"
 lang: "de"
-version: "2003-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/110/20030401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-110-20030401-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/110/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-110-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,11 @@ von Auslandschweizer Institutionen
 
 195.11
 
-vom 26. Februar 2003 (Stand am 25. März 2003)
+vom 26. Februar 2003 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 40 Absatz 1 und 184 Absatz 3 der Bundesverfassung1,
 verordnet:
-
 Art. 1
 
 Gegenstand
@@ -66,7 +65,6 @@ Ausrichtung der Beiträge
 Die Bundesbeiträge werden unter der Bedingung entrichtet, dass die Gelder an die
 Beitragsempfänger gemäss der in den statutarischen oder rechtlichen Regelungen
 festgehaltenen Zwecke verwendet werden.
-
 AS 2003 505
 1
 SR 101
@@ -74,14 +72,22 @@ SR 101
 1
 
 195.11
-
 Art. 5
 
 Beziehung zu den Auslandschweizern
 
 Inkrafttreten
 
-Diese Verordnung tritt am 1. April 2003 in Kraft und gilt bis zum 31. Dezember
+1 Diese Verordnung tritt am 1. April 2003 in Kraft und gilt bis zum 31. Dezember
+
 2007.
+2 Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2011 verlän-
+
+gert.2
 
 2
+
+2
+
+Eingefügt durch Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 4981).
