@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "177.112"
 title: "Verordnung des Regierungsrates über die Rechtsstellung des Staatspersonals"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/90015/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/90016/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18147"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ und abweichenden Rechts
 
 1) SR 220
 
-1/2006
+1/2008
 
 1
 
@@ -114,7 +114,7 @@ zeitlich beschränkte Ausnahmen bewilligt werden.
 
 2
 
-1/2006
+1/2008
 
 Rechtsstellung des Staatspersonals - RRV
 
@@ -160,7 +160,7 @@ des Departementes oder der Staatskanzlei zulässig.
 Diese Kompetenzen gelten unter Beachtung der finanziellen Vorgaben,
 des Leistungsauftrages und des Stellenplanes.
 
-1/2006
+1/2008
 
 Regierungsrat
 
@@ -229,7 +229,7 @@ Finanzen und Soziales Vorschläge dazu unterbreiten.
 
 4
 
-1/2006
+1/2008
 
 Rechtsstellung des Staatspersonals - RRV
 
@@ -275,7 +275,7 @@ befristet angestellt.
 Befristete Dienstverhältnisse sind insbesondere bei zeitlich eingrenzbaren Projekten, zur Überbrückung von ausserordentlichem Arbeitsanfall
 oder längerer Krankheitsabsenzen vorzusehen.
 
-1/2006
+1/2008
 
 Stellenausschreibung
 
@@ -343,7 +343,7 @@ Das Dienstverhältnis endet:
 8. durch Entlassung von auf Amtsdauer gewählten Personen;
 9. mit dem Tod.
 
-1/2006
+1/2008
 
 Rechtsstellung des Staatspersonals - RRV
 
@@ -405,7 +405,7 @@ den Kanton
 1) 170.1
 2) SR 220
 
-1/2006
+1/2008
 
 7
 
@@ -466,7 +466,7 @@ Bestimmungen des Bundes und des Kantons über das berufliche Bildungswesen.
 Mit schriftlicher Vereinbarung kann das Lehrverhältnis im gegenseitigen
 Einvernehmen jederzeit aufgelöst werden.
 
-1/2006
+1/2008
 
 Rechtsstellung des Staatspersonals - RRV
 
@@ -504,8 +504,8 @@ Tagen ab dem sechsten Dienstjahr unterbrochen. Das Dienstverhältnis
 endet formlos auf das Monatsende.
 § 26
 1
-Bei missbräuchlicher oder ohne hinreichenden Grund ausgesprocher
-Kündigung, gelten für die Folgen und die Verwirkung der Ansprüche die
+Bei missbräuchlicher oder ohne hinreichenden Grund ausgesprochener
+Kündigung gelten für die Folgen und die Verwirkung der Ansprüche die
 Bestimmungen des Schweizerischen Obligationenrechts 2) sinngemäss.
 
 Kündigung zur
@@ -521,7 +521,7 @@ Kündigung
 
 2) SR 220
 
-1/2006
+1/2008
 
 9
 
@@ -540,19 +540,16 @@ Mitarbeiterinnen und Mitarbeitern, deren Dienstverhältnis durch den
 Kanton gekündigt oder auf Veranlassung des Kantons im gegenseitigen
 Einvernehmen aufgelöst wird, ohne dass sie dazu durch ihre Leistungen
 oder ihr Verhalten begründeten Anlass gegeben haben, kann unter folgenden Voraussetzungen eine Abgangsentschädigung ausgerichtet werden:
-1. das Dienstverhältnis hat bis zur Auflösung ununterbrochen während
-mindestens zehn Jahren bestanden und
+1. 2) das Dienstverhältnis hat bis zur Auflösung ununterbrochen während
+mindestens fünf Jahren bestanden und
 2. die Mitarbeiterin oder der Mitarbeiter hat im Zeitpunkt der Auflösung
 des Dienstverhältnisses das 50. Altersjahr vollendet und
 3. die Mitarbeiterin oder der Mitarbeiter hat im Zeitpunkt der Auflösung
 des Dienstverhältnisses das 63. Altersjahr noch nicht vollendet.
-2
-Die Abgangsentschädigung beträgt im Regelfall bis sechs, höchstens
-jedoch 12 Monatslöhne. Sie wird nach den Umständen des Einzelfalles
-vom Regierungsrat festgelegt. Dabei sind insbesondere das wirtschaftliche
-Fortkommen, das Alter, die Dienstjahre, die persönlichen Verhältnisse, der
-Kündigungsgrund und eine allfällige Kosteneinsparung durch die
-Kündigung zu berücksichtigen.
+2)2 Die Abgangsentschädigung beträgt im Regelfall bis höchstens sechs, in
+Ausnahmefällen bis höchstens 12 Monatslöhne. Sie wird von der Wahloder Anstellungsinstanz nach den Umständen des Einzelfalles spätestens
+bei Beendigung des Dienstverhältnisses mit Zustimmung des Personalamtes festgelegt. Dabei sind insbesondere das wirtschaftliche Fortkommen, die Dienstjahre und die persönlichen Verhältnisse zu berücksichtigen. Die Ausrichtung einer Abgangsentschädigung von mehr als
+sechs Monatslöhnen bedarf der Zustimmung des Regierungsrates.
 3
 Die Monatsgrundbesoldung dient als Bemessungsgrundlage. Bei Personen mit wechselndem Pensum werden zur Feststellung des massgeblichen Beschäftigungsgrades die vorausgegangenen fünf Kalenderjahre berücksichtigt.
 4
@@ -561,18 +558,24 @@ Einvernehmen in den Ruhestand tritt, kann unter der Voraussetzung dass
 bei Beendigung des Dienstverhältnisses das 60. Altersjahr vollendet
 wurde, an Stelle einer Abgangsentschädigung ein Zuschuss zum Pensionskassen-Sparguthaben und/oder eine Vorzusatzrente gewährt werden. Ausnahmsweise ist eine solche Regelung schon ab vollendetem 58. Altersjahr
 möglich. Der Regierungsrat regelt die Einzelheiten.
-5
-Sofern eine Wiederanstellung beim Kanton innerhalb von 2 Jahren nach
-Auflösung des Anstellungsverhältnisses erfolgt, entscheidet der Regierungsrat über eine vollumfängliche oder teilweise Rückerstattung der
-Abgangsentschädigung.
 
 1) SR 151.1
+2) Fassung gemäss RRV vom 27. November 2007, in Kraft gesetzt auf den 1. Ja-
+
+nuar 2008.
 
 10
 
-1/2006
+1/2008
 
 Rechtsstellung des Staatspersonals - RRV
+
+177.112
+
+Sofern eine Wiederanstellung beim Kanton innerhalb von 2 Jahren nach
+Auflösung des Anstellungsverhältnisses erfolgt, entscheidet der Regierungsrat über eine vollumfängliche oder teilweise Rückerstattung der
+Abgangsentschädigung.
+5
 
 § 28
 1
@@ -589,8 +592,6 @@ aufgrund derselben betrieblichen Veränderungen erfolgen.
 3
 In einem Sozialplan können von der vorliegenden Verordnung abweichende Leistungen vorgesehen werden.
 
-177.112
-
 Sozialplan
 
 5. Beendigung des Dienstverhältnisses im gegenseitigen
@@ -602,26 +603,10 @@ schriftlicher Vereinbarung abweichend von den Bestimmungen dieser Verordnung auf
 2
 Für eine Abgangsentschädigung gelten jedoch die Bestimmungen gemäss § 27.
 
+1/2008
+
 Einvernehmliche
 Auflösung
-
-6. Beendigung bei Arbeitsunfähigkeit zufolge Krankheit und
-Unfall 1)
-§ 30 1)
-1
-Sofern eine Weiterbeschäftigung mit reduziertem Beschäftigungsgrad
-nicht möglich ist, endet das Dienstverhältnis bei voller oder teilweiser Arbeitsunfähigkeit mit dem Erlöschen des maximalen Anspruchs auf Leistungen bei Krankheit und Unfall unter Berücksichtigung einer allfälligen
-Wiederherstellung.
-
-Beendigung zufolge Ausschöpfung des Leistungsanspruches
-bei Krankheit und
-Unfall
-
-1) Fassung gemäss RRV vom 16. Januar 2006, in Kraft gesetzt auf den 1. Januar
-
-2006.
-
-1/2006
 
 11
 
@@ -629,6 +614,17 @@ Unfall
 
 Rechtsstellung des Staatspersonals - RRV
 
+6. Beendigung bei Arbeitsunfähigkeit zufolge Krankheit und
+Unfall 1)
+Beendigung zufolge Ausschöpfung des Leistungsanspruches
+bei Krankheit und
+Unfall
+
+§ 30 1)
+1
+Sofern eine Weiterbeschäftigung mit reduziertem Beschäftigungsgrad
+nicht möglich ist, endet das Dienstverhältnis bei voller oder teilweiser Arbeitsunfähigkeit mit dem Erlöschen des maximalen Anspruchs auf Leistungen bei Krankheit und Unfall unter Berücksichtigung einer allfälligen
+Wiederherstellung.
 2
 Bei voraussichtlich andauernder Arbeitsunfähigkeit kann die Stelle in
 der Regel frühestens nach einem Jahr seit Eintritt der Arbeitsunfähigkeit
@@ -646,8 +642,6 @@ Altersrücktritt
 Beendigung
 altershalber
 
-12
-
 § 31
 1
 Der altersmässige Rücktritt der Mitarbeiterinnen und Mitarbeiter kann
@@ -663,7 +657,19 @@ Formvorschriften für Kündigungen analog.
 1
 Das Dienstverhältnis endet auf Ende des Monats, in welchem die
 Mitarbeiterin oder der Mitarbeiter das 65. Altersjahr vollendet.
-2
+
+1) Fassung gemäss RRV vom 16. Januar 2006, in Kraft gesetzt auf den 1. Januar
+
+2006.
+
+12
+
+1/2008
+
+Rechtsstellung des Staatspersonals - RRV
+
+177.112
+
 Eine Weiterbeschäftigung nach Vollendung des 65. Altersjahrs ist nur in
 Ausnahmefällen möglich, sofern eine solche im besonderen Interesse des
 Kantons liegt. Es ist ein neues, befristetes Dienstverhältnis zu begründen,
@@ -672,12 +678,7 @@ wobei keine Probezeit angesetzt wird.
 Vom Regierungsrat auf Amtsdauer gewählte Mitarbeiterinnen und
 Mitarbeiter werden in der Regel bis auf Ende des Monats wiedergewählt,
 in welchem sie das 65. Altersjahr vollenden.
-
-1/2006
-
-Rechtsstellung des Staatspersonals - RRV
-
-177.112
+2
 
 8. Beendigung des Dienstverhältnisses bei auf Amtsdauer
 gewählten Personen
@@ -708,7 +709,25 @@ Amtsdauer ist möglich, wenn ein Amt oder eine Stelle aus betrieblichen
 Gründen aufgehoben werden muss und eine interne Versetzung nicht
 möglich ist. Eine solche Entlassung ist mindestens drei Monate im Voraus
 anzuzeigen.
-3
+1
+
+1/2008
+
+Beendigung
+zufolge Nichtwiederwahl
+
+Entlassung von
+auf Amtsdauer
+gewählten
+Mitarbeiterinnen
+und Mitarbeiter
+
+13
+
+177.112
+
+Rechtsstellung des Staatspersonals - RRV
+
 Die Dienstverhältnisse der vom Volk gewählten Mitarbeiterinnen und
 Mitarbeiter können, sofern nichts abweichend geregelt ist, seitens des
 Kantons einzig in Anwendung von § 30 Absatz 1 vor Ablauf der
@@ -720,41 +739,17 @@ vor Ablauf der Amtsdauer aus dem Staatsdienst entlassen werden, sofern
 dadurch keine wesentlichen Interessen des Staates beeinträchtigt werden.
 Das Gesuch ist unter Berücksichtigung der Kündigungsfristen gemäss
 § 19 einzureichen.
-1
-
-Beendigung
-zufolge Nichtwiederwahl
-
-Entlassung von
-auf Amtsdauer
-gewählten
-Mitarbeiterinnen
-und Mitarbeiter
-
-1) 170.3
-
-1/2006
-
-13
-
-177.112
-
-Rechtsstellung des Staatspersonals - RRV
+3
 
 V. Rechte der Mitarbeiterinnen und Mitarbeiter
 1. Schutz der Persönlichkeit
 Schutz der
 Persönlichkeit
 
-Rechtliche
-Unterstützung
-
-14
-
 § 35
-1
-Der Kanton achtet und schützt die Persönlichkeit der Mitarbeiterinnen
-und Mitarbeiter. Er nimmt auf deren Gesundheit gebührend Rücksicht.
+2)1 Der Kanton achtet und schützt die Persönlichkeit der Mitarbeiterinnen
+und Mitarbeiter. Er nimmt auf deren Gesundheit gebührend Rücksicht und
+fördert sie mit geeigneten betrieblichen Massnahmen.
 2
 Der Kanton sorgt durch geeignete Massnahmen für ihren Schutz gegen
 psychische und physische Belästigung am Arbeitsplatz, insbesondere
@@ -766,6 +761,18 @@ Betroffenen den Vorwürfen nachzugehen und geeignete Massnahmen in
 die Wege zu leiten. Es besteht ein Anspruch auf Unterstützung sowie
 Beratung durch vom Kanton bezeichnete Beratungspersonen und durch
 das Personalamt gemäss den Weisungen des Regierungsrates.
+
+1) 170.3
+2) Fassung gemäss RRV vom 27. November 2007, in Kraft gesetzt auf den 1. Ja-
+
+nuar 2008.
+
+14
+
+1/2008
+
+Rechtsstellung des Staatspersonals - RRV
+
 § 36
 1
 Wird eine Mitarbeiterin oder ein Mitarbeiter im Zusammenhang mit der
@@ -784,11 +791,10 @@ Der Regierungsrat kann eine Kostenrückerstattung verfügen, wenn das
 Verfahren ergibt, dass die Mitarbeiterin oder der Mitarbeiter schuldhaft
 gehandelt hat.
 
-1/2006
-
-Rechtsstellung des Staatspersonals - RRV
-
 177.112
+
+Rechtliche
+Unterstützung
 
 2. Datenschutz
 § 37
@@ -808,8 +814,23 @@ werden sie vorbehältlich der Bestimmungen über die Archivierung
 vernichtet.
 4
 Im Übrigen sind die Bestimmungen des Gesetzes über den Datenschutz 1) anwendbar.
+
+Personendaten
+
+1) 170.7
+
+1/2008
+
+15
+
+177.112
+
+Rechte bezüglich
+Personendaten
+
+Rechtsstellung des Staatspersonals - RRV
+
 § 38
-1
 Mitarbeiterinnen und Mitarbeiter haben das Recht auf Einsicht in die sie
 betreffenden Personendaten, auf Berichtigung oder Vernichtung unrichtiger Personendaten, auf Anbringung eines Vermerks, wenn weder die
 Richtigkeit noch die Unrichtigkeit von Personendaten bewiesen werden
@@ -819,31 +840,15 @@ Die Einsicht kann verweigert oder eingeschränkt werden, wenn wichtige
 öffentliche Interessen oder offensichtlich schutzwürdige private Interessen
 Dritter es verlangen. Eine Verweigerung oder Einschränkung ist zu
 begründen.
-
-Personendaten
-
-Rechte bezüglich
-Personendaten
+1
 
 3. Besoldung und Sozialzulagen
-§ 39
-Die Besoldung, einschliesslich Zulagen, richtet sich nach der Verordnung
-des Grossen Rates über die Besoldung des Staatspersonals 2) sowie den
-Vollzugsbestimmungen des Regierungsrates 3).
-
 Besoldung
 
-1) 170.7
-2) 177.22
-3) 177.223
-
-1/2006
-
-15
-
-177.112
-
-Rechtsstellung des Staatspersonals - RRV
+§ 39
+Die Besoldung, einschliesslich Zulagen, richtet sich nach der Verordnung
+des Grossen Rates über die Besoldung des Staatspersonals 1) sowie den
+Vollzugsbestimmungen des Regierungsrates 2).
 
 4. Personalvorsorge
 Vorsorge für
@@ -855,29 +860,38 @@ Unfallversicherung
 § 40
 Die Versicherung gegen die wirtschaftlichen Folgen von Alter, Invalidität
 und Tod richtet sich nach dem Reglement des Regierungsrates für die
-Pensionskasse des Thurgauischen Staatspersonals 1).
+Pensionskasse des Thurgauischen Staatspersonals 3).
 § 41
 1
 Mitarbeiterinnen und Mitarbeiter sind gemäss den Bestimmungen des
-Bundesgesetzes über die Unfallversicherung 2) gegen Berufs- und Nichtberufsunfall sowie gegen Berufskrankheit versichert.
+Bundesgesetzes über die Unfallversicherung 4) gegen Berufs- und Nichtberufsunfall sowie gegen Berufskrankheit versichert.
 2
 Für die Versicherung gegen Nichtberufsunfälle haben die Mitarbeiterinnen und Mitarbeiter einen persönlichen Prämienanteil zu leisten.
 
+1) 177.22
+2) 177.223
+3) 177.42
+4) SR 832.20
+
+16
+
+1/2008
+
+Rechtsstellung des Staatspersonals - RRV
+
+177.112
+
 5. Ferien und Urlaub
-Ferienanspruch
-
-Ferienbezug
-
-§ 42
+§ 42 1)
 Den Mitarbeiterinnen und Mitarbeitern steht pro Kalenderjahr folgender
 Ferienanspruch zu:
-1. 25 Arbeitstage während der Ausbildungszeit, wenn die Ausbildung
-vor Vollendung des 20. Altersjahres begonnen wird;
-2. 25 Arbeitstage bis und mit dem Kalenderjahr, in welchem das
-20. Altersjahr vollendet wird;
-3. 20 Arbeitstage bis zum Kalenderjahr, in welchem das 49. Altersjahr
+1. 30 Arbeitstage während der Ausbildungszeit, längstens jedoch bis
+zum vollendeten 25. Altersjahr;
+2. 27 Arbeitstage bis und mit dem Kalenderjahr, in welchem das 20.
+Altersjahr vollendet wird;
+3. 23 Arbeitstage bis zum Kalenderjahr, in welchem das 49. Altersjahr
 vollendet wird;
-4. 25 Arbeitstage bis zum Kalenderjahr, in welchem das 59. Altersjahr
+4. 27 Arbeitstage bis zum Kalenderjahr, in welchem das 59. Altersjahr
 vollendet wird;
 5. 30 Arbeitstage ab dem Kalenderjahr, in welchem das 60. Altersjahr
 vollendet wird.
@@ -886,18 +900,7 @@ vollendet wird.
 Ferien werden von der vorgesetzten Person unter Berücksichtigung der
 betrieblichen Gegebenheiten und in Absprache mit der Mitarbeiterin oder
 dem Mitarbeiter festgelegt.
-
-1) 177.42
-2) SR 832.20
-
-16
-
-1/2006
-
-Rechtsstellung des Staatspersonals - RRV
-
-177.112
-
+2
 Ferien sind in der Regel in grösseren zusammenhängenden Teilen zu
 beziehen. Jugendliche und junge Erwachsene bis zum vollendeten 20.
 Altersjahr sowie Auszubildende müssen wenigstens zwei Ferienwochen
@@ -909,10 +912,39 @@ vorgesetzten Person.
 4
 Für freiwillig nicht bezogene Ferien können keine Ersatzansprüche
 geltend gemacht werden.
-2
+
+Ferienanspruch
+
+Ferienbezug
+
+1) Fassung gemäss RRV vom 27. November 2007, in Kraft gesetzt auf den 1. Ja-
+
+nuar 2008.
+
+1/2008
+
+17
+
+177.112
+
+Finanzielle
+Abgeltung der
+Ferien, der Feierund öffentlichen
+Ruhetage
+
+Nichtantreten,
+Unterbrechung
+und Abbruch der
+Ferien
+
+Kürzung des
+Ferienanspruches
+
+18
+
+Rechtsstellung des Staatspersonals - RRV
 
 § 44
-1
 Ferien, Feier- und öffentliche Ruhetage können während der Dauer des
 Dienstverhältnisses grundsätzlich nicht durch finanzielle Leistungen oder
 andere Vergünstigungen abgegolten werden. Davon ausgenommen sind
@@ -929,7 +961,10 @@ Zuviel bezogene Ferientage werden beim Austritt mit der Besoldung
 verrechnet. Davon ausgenommen sind Fälle, bei welchen das Dienstverhältnis auf Veranlassung des Kantons oder im gegenseitigen Einvernehmen aufgelöst wird, ohne dass die Mitarbeiterin oder der Mitarbeiter
 dazu durch ihre Leistungen oder ihr Verhalten begründeten Anlass
 gegeben hat.
+1
+
 § 45
+1
 Treten kurz vor Antritt oder während der Ferien unvorhergesehene
 persönliche Ereignisse wie eine Erkrankung oder ein Unfall ein, welche
 den Erholungszweck der Ferien vereiteln, können die Ferien verschoben,
@@ -942,37 +977,8 @@ Nachbezug.
 3
 Bei Krankheit oder Unfall ist die Arbeitsunfähigkeit auf Verlangen ab
 dem ersten Tag mit einem Arztzeugnis zu belegen.
-1
-
-1/2006
-
-Finanzielle
-Abgeltung der
-Ferien, der Feierund öffentlichen
-Ruhetage
-
-Nichtantreten,
-Unterbrechung
-und Abbruch der
-Ferien
-
-17
-
-177.112
-
-Kürzung des
-Ferienanspruches
-
-Urlaub allgemein
-
-Bewilligung von
-Urlaub
-
-18
-
-Rechtsstellung des Staatspersonals - RRV
-
 § 46
+1
 Übersteigt der Arbeitsausfall wegen obligatorischen Militär- oder
 Schutzdienstes oder schweizerischen Zivildienstes, Krankheit, Nichtberufsunfalls oder bezahlten Urlaubes im gleichen Kalenderjahr oder bei
 zusammenhängendem Arbeitsausfall über den Jahreswechsel hinaus 90
@@ -980,7 +986,13 @@ Kalendertage beziehungsweise 120 Kalendertage bei Schwangerschaft
 und Mutterschaft, so wird der Ferienanspruch anteilsmässig gekürzt.
 Gekürzt wird die 90 beziehungsweise 120 Kalendertage übersteigende
 Anzahl Tage.
-2
+
+1/2008
+
+Rechtsstellung des Staatspersonals - RRV
+
+177.112
+
 Die Abwesenheiten sind zusammenzuzählen und in ganze Tage umzurechnen. Als Ausnahme gilt, dass Abwesenheiten, die vor der Niederkunft
 einer Mitarbeiterin eingetreten sind, nicht mit dem Schwangerschafts- und
 Mutterschaftsurlaub zusammengezählt werden.
@@ -989,10 +1001,9 @@ Mutterschaftsurlaub zusammengezählt werden.
 der Ferienanspruch anteilsmässig gekürzt.
 4
 Kein Ferienanspruch besteht bei ununterbrochener, 100 %-iger Abwesenheit vom Arbeitsplatz während 365 Kalendertagen.
-1
+2
 
 § 47
-1
 Als Urlaub gilt jede aus anderen Gründen als Ferien, Krankheit, Unfall,
 Schwangerschaft und Niederkunft oder obligatorischem Militär- oder
 Schutzdienst sowie schweizerischem Zivildienst bewilligte Dienstabwesenheit.
@@ -1007,6 +1018,8 @@ persönliche Ereignisse wie Krankheit oder Unfall beeinträchtigt wird.
 4
 Freiwillig nicht bezogener Urlaub begründet keinen Anspruch auf
 Nachgewährung oder finanziellen Ersatz.
+1
+
 § 48
 1
 Urlaub kann bewilligt werden, wenn es die betrieblichen Verhältnisse
@@ -1016,11 +1029,6 @@ Bezahlter Urlaub, welcher drei Arbeitstage übersteigt, ist mit schriftlichem En
 3
 Unbezahlter Urlaub ist in jedem Fall mit schriftlichem Entscheid zu
 gewähren.
-
-1/2006
-
-Rechtsstellung des Staatspersonals - RRV
-
 § 49
 1
 Wo die Art des Urlaubsgrundes es rechtfertigt, kann bezahlter Urlaub
@@ -1028,17 +1036,37 @@ zugesprochen werden.
 2
 Für J+S Aus- und Fortbildungskurse, für die ein Anspruch auf Entschädigung aus der Erwerbsersatzordnung geltend gemacht werden kann,
 wird bezahlter Urlaub bis zu fünf Tagen pro Kalenderjahr gewährt.
-3
-Für die Ausübung öffentlicher Ämter oder im Interesse der Allgemeinheit liegender Tätigkeiten und der entsprechenden Ausbildung kann
-unabhängig vom Urlaub gemäss dem vorstehenden Absatz bezahlter Urlaub bis zu fünf Tagen im Kalenderjahr zugestanden werden.
 
-177.112
+1/2008
+
+Urlaub allgemein
+
+Bewilligung von
+Urlaub
 
 Bezahlter Urlaub
 
+19
+
+177.112
+
+Rechtsstellung des Staatspersonals - RRV
+
+Für die Ausübung öffentlicher Ämter oder im Interesse der Allgemeinheit liegender Tätigkeiten und der entsprechenden Ausbildung kann
+unabhängig vom Urlaub gemäss dem vorstehenden Absatz bezahlter Urlaub bis zu fünf Tagen im Kalenderjahr zugestanden werden.
+3
+
+Urlaub aus persönlichen und familiären Gründen
+
+Unbezahlter
+Urlaub
+
+20
+
 § 50
-Die nachstehend aufgeführten Ereignisse geben Anspruch auf bezahlten Urlaub aus persönlichen und faUrlaub in folgendem Umfang:
-miliären Gründen
+1
+Die nachstehend aufgeführten Ereignisse geben Anspruch auf bezahlten
+Urlaub in folgendem Umfang:
 Eigene Hochzeit
 2 Tage
 Hochzeit eines eigenen oder eines Stiefkindes
@@ -1085,29 +1113,21 @@ auf bis zu zwei Tage bezahlter Urlaub; nach Ablauf dieser zwei Tage
 besteht für die weitere Pflege Anspruch auf unbezahlten Urlaub. Auf
 Verlangen ist ein ärztliches Zeugnis über die Pflegebedürftigkeit des
 Kindes vorzuweisen.
-1
-
-1/2006
-
-19
-
-177.112
-
-Rechtsstellung des Staatspersonals - RRV
-
 3
 Bei ausreichender Begründung kann bezahlter Urlaub über das in
 Absatz 1 vorgesehene Mass hinaus gewährt werden.
-
-Unbezahlter
-Urlaub
-
 § 51
 1
 Liegt der Urlaubsgrund vorwiegend im Interesse der Mitarbeiterin oder
 des Mitarbeiters, kann unbezahlter Urlaub bis zu einer Dauer von zwölf
 Monaten gewährt werden.
-2
+
+1/2008
+
+Rechtsstellung des Staatspersonals - RRV
+
+177.112
+
 Der Anspruch auf unbezahlten Urlaub von Mitarbeiterinnen nach der
 Niederkunft richtet sich nach der Verordnung des Grossen Rates über die
 Besoldung des Staatspersonals 1) sowie den Vollzugsbestimmungen des
@@ -1117,11 +1137,9 @@ Bei unbezahltem Urlaub leistet der Arbeitgeber seinen Beitragsanteil an
 die Sparversicherung bis zu einem Monat weiter. Die Risikobeiträge
 leistet er längstens während 12 Monaten, wenn die Beiträge arbeitnehmerseitig auch bezahlt werden. Die fehlenden Sparbeiträge können
 durch freiwillige Einlagen nach Massgabe der Vorgaben der Pensionskasse des Staatspersonals kompensiert werden.
+2
 
 6. Mitarbeiterbeurteilung und Förderung
-Mitarbeiterbeurteilung und
-Förderung
-
 § 52
 1
 In der Regel wird jährlich eine Mitarbeiterbeurteilung gemäss den
@@ -1139,23 +1157,33 @@ gemäss Stellenbeschreibung und Zielvereinbarungen für die Beurteilungsperiode 
 5
 Die Potenzialbeurteilung dient einer gezielten Förderung der
 Mitarbeiterinnen und Mitarbeiter.
-1) 177.22
-2) 177.223
-
-20
-
-1/2006
-
-Rechtsstellung des Staatspersonals - RRV
-
 § 53
 Es werden die folgenden Beurteilungsprädikate eingesetzt:
 1. «A»: Die Anforderungen wurden übertroffen;
 2. «B»: Die Anforderungen wurden erfüllt;
 3. «C»: Die Anforderungen wurden teilweise erfüllt;
 4. «D»: Die Anforderungen wurden nicht erfüllt.
+
+Mitarbeiterbeurteilung und
+Förderung
+
+Beurteilungsprädikate
+
+1) 177.22
+2) 177.223
+
+1/2008
+
+21
+
+177.112
+
+Vorgehen bei
+Uneinigkeit
+
+Rechtsstellung des Staatspersonals - RRV
+
 § 54
-1
 Die Mitarbeiterin oder der Mitarbeiter kann nach der Beurteilung das
 Gespräch mit der nächsthöheren vorgesetzten Person und der Leiterin
 oder dem Leiter des Amtes, der Anstalt oder des Gerichtes verlangen.
@@ -1168,15 +1196,19 @@ Rekurskommissionen durch die Präsidentin oder den Präsidenten des
 Verwaltungsgerichts.
 3
 Das Personalamt kann beigezogen werden.
-
-177.112
-
-Beurteilungsprädikate
-
-Vorgehen bei
-Uneinigkeit
+1
 
 7. Personalförderung und -entwicklung
+Personalförderung durch
+Weiterbildung
+
+Weiterbildungskosten
+
+Verfahren
+zur Kostenübernahme
+
+22
+
 § 55
 1
 Der Kanton unterstützt und fördert die Weiterbildung der Mitarbeiterinnen und Mitarbeiter.
@@ -1188,6 +1220,7 @@ Sie umfasst zudem Angebote zum Erwerb neuer Kompetenzen im
 Hinblick auf die Übernahme neuer Funktionen oder auf die Erlernung
 eines anderen Berufes.
 § 56
+1
 Der Kanton trägt die Kosten für die interne und obligatorisch erklärte
 externe Weiterbildung.
 2
@@ -1196,38 +1229,23 @@ nach seinem Interesse beteiligen durch:
 1. gänzliche oder teilweise Lohnfortzahlung bei Dienstausfall;
 2. gänzliche oder teilweise Übernahme der übrigen Kosten, namentlich
 der Kurskosten, Prüfungsgebühren und Spesen.
-1
-
-1/2006
-
-Personalförderung durch
-Weiterbildung
-
-Weiterbildungskosten
-
-21
-
-177.112
-
-Verfahren
-zur Kostenübernahme
-
-Pflichtzeit
-
-Rückzahlungspflicht
-
-Rechtsstellung des Staatspersonals - RRV
-
 § 57
+1
 Mitarbeiterinnen und Mitarbeiter, die eine freiwillige Weiterbildung
 absolvieren möchten und um eine Kostenbeteiligung des Kantons
 ersuchen, haben vor Beginn der Weiterbildung ein begründetes Gesuch
 bei der Leiterin oder dem Leiter des Amtes, der Anstalt, des Gerichtes
 oder dem Departement einzureichen.
-2
+
+1/2008
+
+Rechtsstellung des Staatspersonals - RRV
+
+177.112
+
 Bei Gesuchen um Übernahme oder Beteiligung an den Kosten freiwilliger Weiterbildung nimmt das Personalamt vor Erlass eines Entscheides
 Stellung.
-1
+2
 
 § 58
 1
@@ -1251,39 +1269,47 @@ Fr. 15 001.– bis Fr. 30 000.–
 3
 Als Aufwendungen des Kantons gelten die Kosten gemäss § 56 Absatz 2.
 Die Kosten für die Lohnfortzahlung bei Dienstausfall berechnen sich aufgrund der Grundbesoldung und allfälliger Funktionszulagen.
-4
-Die Pflichtzeit wird durch unbezahlte Urlaube von über 30 Tagen sowie
-durch Schwangerschafts- und Mutterschaftsurlaube unterbrochen.
+1)4 Die Pflichtzeit wird durch unbezahlte Urlaube von über 30 Tagen
+unterbrochen.
 § 59
-1)1 Bei selbst verschuldetem Nichtantritt und Abbruch der Weiterbildung
+2)1 Bei selbst verschuldetem Nichtantritt und Abbruch der Weiterbildung
 sowie im Falle der Auflösung des Dienstverhältnisses während der Weiterbildung sind die vom Kanton zugesprochenen Leistungen an die freiwillige Weiterbildung unabhängig von deren Höhe in vollem Umfang zurückzuerstatten.
-
-1) Fassung gemäss RRV vom 16. Januar 2006, in Kraft gesetzt auf den 1. Januar
-
-2006.
-
-22
-
-1/2006
-
-Rechtsstellung des Staatspersonals - RRV
-
-177.112
-
+2
 Bei Austritt aus dem Dienstverhältnis vor Ablauf der Pflichtzeit besteht
 eine anteilsmässige Rückzahlungspflicht für die nicht geleisteten Monate.
 Bei einer Änderung des Beschäftigungsgrades wird die Pflichtzeit
 anteilsmässig bis maximal 48 Monate angepasst.
+
+Pflichtzeit
+
+Rückzahlungspflicht
+
+1) Fassung gemäss RRV vom 27. November 2007, in Kraft gesetzt auf den 1. Ja-
+
+nuar 2008.
+
+2) Fassung gemäss RRV vom 16. Januar 2006, in Kraft gesetzt auf den 1. Januar
+
+2006.
+
+1/2008
+
+23
+
+177.112
+
+Rechtsstellung des Staatspersonals - RRV
+
 1)3 Die zurückzuerstattenden Leistungen für bezahlte Dienstabwesenheiten während der Weiterbildung werden aufgrund des altersabhängigen
 Stundenteilers berechnet.
-4
-Aus wichtigen Gründen, namentlich wenn das Dienstverhältnis aufgrund
-betrieblicher Gründe aufgelöst werden muss, kann der Regierungsrat von
-einer Kostenrückerstattung ganz absehen oder den zurückzuzahlenden
-Betrag reduzieren.
-2
+2)4 Aus wichtigen Gründen, namentlich wenn das Dienstverhältnis
+aufgrund betrieblicher Gründe aufgelöst werden muss, kann das
+Departement von einer Kostenrückerstattung ganz absehen oder den
+zurückzuzahlenden Betrag reduzieren.
 
 8. Arbeitszeugnis
+Arbeitszeugnis
+
 § 60
 1
 Mitarbeiterinnen und Mitarbeiter können jederzeit ein Zeugnis
@@ -1294,12 +1320,12 @@ Auf ihr besonderes Verlangen hat sich das Zeugnis auf Angaben über die
 Art und Dauer des Dienstverhältnisses zu beschränken.
 3
 Der Anspruch auf ein Lehrzeugnis richtet sich nach den Bestimmungen
-des Schweizerischen Obligationenrechts 2).
-
-Arbeitszeugnis
+des Schweizerischen Obligationenrechts 3).
 
 VI. Pflichten der Mitarbeiterinnen und Mitarbeiter
 1. Aufgabenerfüllung
+Treuepflicht
+
 § 61
 1
 Mitarbeiterinnen und Mitarbeiter haben die ihnen übertragenen Aufgaben persönlich zu erfüllen.
@@ -1308,26 +1334,24 @@ Sie sind zu treuer, sorgfältiger und wirtschaftlicher Arbeitsleistung
 verpflichtet. Dabei haben sie die Interessen des Kantons zu wahren sowie
 alles zu unterlassen, was diese beeinträchtigt oder beeinträchtigen könnte.
 
-Treuepflicht
-
 1) Fassung gemäss RRV vom 16. Januar 2006, in Kraft gesetzt auf den 1. Januar
 
 2006.
 
-2) SR 220
+2) Fassung gemäss RRV vom 27. November 2007, in Kraft gesetzt auf den 1. Ja-
 
-1/2006
+nuar 2008.
 
-23
+3) SR 220
 
-177.112
+24
 
-Aufgaben und
-Pflichten
+1/2008
 
 Rechtsstellung des Staatspersonals - RRV
 
 § 62
+1
 Grundlage der Zusammenarbeit bilden die Führungsrichtlinien.
 2
 Aufgaben, Verantwortung und Kompetenzen bestimmen sich nach der
@@ -1338,16 +1362,13 @@ Mitarbeiterinnen und Mitarbeiter haben alle Aufgaben zu erfüllen, die
 wesensmässig zu ihrem Tätigkeitsgebiet gehören und die ihnen aufgrund
 ihrer Kenntnisse und Fähigkeiten von der vorgesetzten Person übertragen
 werden.
-1
+
+177.112
+
+Aufgaben und
+Pflichten
 
 § 63
-Änderungen
-des Dienstverhältnisses
-
-Freistellung
-
-24
-
 Wenn es die betrieblichen Verhältnisse erfordern, kann den Mitarbeiterinnen und Mitarbeitern, mit Ausnahme der auf Amtsdauer gewählten
 Personen sowie der Auszubildenden, eine andere zumutbare Funktion,
 eine andere Stelle oder ein anderer Arbeitsort zugewiesen werden.
@@ -1379,13 +1400,30 @@ Wenn bei einer Freistellung während laufender Kündigungsfrist eine
 neue Stelle angetreten wird, ist die Auflösung des Dienstverhältnisses
 beim Kanton nachträglich so festzusetzen, dass nicht zwei Arbeitsverhältnisse gleichzeitig bestehen.
 
-1/2006
+1/2008
 
-Rechtsstellung des Staatspersonals - RRV
+Änderungen
+des Dienstverhältnisses
+
+Freistellung
+
+25
 
 177.112
 
+Rechtsstellung des Staatspersonals - RRV
+
 2. Arbeitszeit
+Arbeitszeit im
+Allgemeinen
+
+Jahresarbeitszeit
+
+Arbeitszeitsaldo
+bei Jahresarbeitszeit
+
+26
+
 § 65
 1
 Die jährliche Bruttoarbeitszeit auf Basis einer 42-Stunden-Woche beträgt
@@ -1408,6 +1446,7 @@ der Kalenderlage der Feier- und öffentlichen Ruhetage jährlich neu.
 2
 Die Jahresarbeitszeit setzt die Erfassung der Arbeitszeit voraus.
 § 67
+1
 Der Arbeitszeitsaldo während des Kalenderjahres darf bei
 vollzeitbeschäftigten Personen höchstens plus 200 beziehungsweise minus
 100 Stunden betragen. Die Kompensation eines positiven Arbeitszeitsaldos ist mit der vorgesetzten Person abzusprechen; sie kann aus betrieblichen Gründen angeordnet werden.
@@ -1419,42 +1458,19 @@ Monate, in begründeten Ausnahmefällen bis zu einem Jahr aufschieben.
 3
 Zeitguthaben, die am Ende der Aufschubsfrist die Höchstgrenze überschreiten, verfallen. Die Leiterinnen und Leiter der Departemente, der
 Staatskanzlei, der Ämter, Anstalten und Gerichte können aber in begründeten Ausnahmefällen mit Zustimmung des Personalamtes die Entschädigung eines Teils des positiven, 42 Stunden übersteigenden Arbeitszeitsaldos gewähren.
-1
 
-1/2006
-
-Arbeitszeit im
-Allgemeinen
-
-Jahresarbeitszeit
-
-Arbeitszeitsaldo
-bei Jahresarbeitszeit
-
-25
-
-177.112
+1/2008
 
 Rechtsstellung des Staatspersonals - RRV
 
-4
+177.112
+
 Ein positiver oder negativer Arbeitszeitsaldo ist bis zum Dienstaustritt
 auszugleichen. Ein positiver Saldo kann finanziell abgegolten werden,
 wenn ein Abbau aus betrieblichen oder triftigen persönlichen Gründen bis
 zum Austritt nicht erfolgen kann. Ein negativer Arbeitszeitsaldo wird in
 der Regel mit der Besoldung verrechnet.
-
-Arbeitszeit und
-Brückentagregelung bei
-Wochenarbeitszeit
-
-Überstunden
-bei Wochenarbeitszeit
-
-Grundsätze
-der Arbeitszeitgestaltung
-
-26
+4
 
 § 68
 Bei der Wochenarbeitszeit beträgt die tatsächliche Arbeitszeit in der Regel
@@ -1485,11 +1501,23 @@ beachten:
 1. die Arbeitszeit ist auf fünf Arbeitstage zu verteilen, wobei Samstag
 und Sonntag arbeitsfrei sind;
 
-1/2006
+1/2008
 
-Rechtsstellung des Staatspersonals - RRV
+Arbeitszeit und
+Brückentagregelung bei
+Wochenarbeitszeit
+
+Überstunden
+bei Wochenarbeitszeit
+
+Grundsätze
+der Arbeitszeitgestaltung
+
+27
 
 177.112
+
+Rechtsstellung des Staatspersonals - RRV
 
 2.
 
@@ -1507,6 +1535,14 @@ Die Leiterinnen und Leiter der Departemente, der Staatskanzlei, der
 Ämter, Anstalten und Gerichte können in begründeten Fällen für einzelne
 Betriebe oder Mitarbeiterinnen und Mitarbeiter Ausnahmen von den
 Regeln in Absatz 2 vorsehen.
+
+Anrechenbare
+Arbeitszeit
+
+Feier- und
+öffentliche
+Ruhetage
+
 § 71
 1
 Müssen dienstliche Verpflichtungen aus betrieblichen Gründen ausserhalb der in § 70 aufgeführten Arbeitstage und des Tagesrahmens wahrgenommen werden, ist die aufgewendete Zeit als Arbeitszeit anzurechnen.
@@ -1524,55 +1560,42 @@ vorgesetzte Person die anrechenbare Arbeitszeit.
 Arzt- und Zahnarztbesuche sowie Therapien sind nach Möglichkeit auf
 Randzeiten zu legen und gelten in der Regel nicht als Arbeitszeit beziehungsweise krankheits- oder unfallbedingte Ausfallzeit.
 § 72
+1
 Feier- und öffentliche Ruhetage gemäss § 1 Ziffern 2 und 3 des Gesetzes
 über die öffentlichen Ruhetage 1) werden an die Arbeitszeit angerechnet,
 sofern sie nicht auf Samstage oder Sonntage fallen.
 2
 Vor Weihnachten und Neujahr erfolgt der Arbeitsschluss um 12.00 Uhr,
 vor Karfreitag und Auffahrt um 16.00 Uhr. Kein vorzeitiger Arbeitsschluss erfolgt vor 1. Mai und 1. August.
-1
-
-Anrechenbare
-Arbeitszeit
-
-Feier- und
-öffentliche
-Ruhetage
 
 1) 822.9
 
-1/2006
+28
 
-27
-
-177.112
+1/2008
 
 Rechtsstellung des Staatspersonals - RRV
 
-3
+177.112
+
 Fallen Ruhetage in die Ferien oder erlaubt die Art des Betriebes einen
 allgemeinen Arbeitsunterbruch nicht, werden sie nachgewährt oder sie
 können kompensiert werden. Vorausgesetzt ist, dass diese Ruhetage nicht
 auf einen Samstag oder Sonntag zu liegen kommen.
 4
 In Urlaube sowie in Schwangerschafts- und Mutterschaftsurlaube fallende Ruhetage werden nicht nachgewährt.
+3
 
 3. Arbeitsort
-Arbeitsort
-
 § 73
 1
 Als Arbeitsort gilt grundsätzlich der Ort, an welchem sich die Dienststelle der Mitarbeiterinnen und Mitarbeiter befindet.
 2
 Wenn es die betrieblichen Bedürfnisse zulassen, kann Telearbeit bewilligt werden. Das Personalamt erlässt Richtlinien.
 
+Arbeitsort
+
 4. Nebenbeschäftigungen, öffentliche Ämter
-Informationspflicht
-
-Bewilligungspflicht
-
-28
-
 § 74
 1
 Die Ausübung von Nebenbeschäftigungen und die Übernahme
@@ -1593,18 +1616,31 @@ Bei vollzeitbeschäftigten Personen wird von einem wesentlichen
 Nebenerwerb ausgegangen, wenn mit diesem mehr als ein Zehntel der
 beim Kanton bezogenen Jahresbesoldung angestrebt oder erzielt wird.
 
-1/2006
+1/2008
 
-Rechtsstellung des Staatspersonals - RRV
+Informationspflicht
+
+Bewilligungspflicht
+
+29
 
 177.112
 
+Rechtsstellung des Staatspersonals - RRV
+
+3
 Wird ein Teil der Arbeitszeit beansprucht, ist in der Regel eine Kürzung
 des Beschäftigungsgrades vorzunehmen oder es kann Urlaub gewährt
 werden.
-3
 
 5. Diverse Pflichten aus dem Dienstverhältnis
+Amtsgeheimnis
+
+Ausstandspflicht
+
+Verbot zur Annahme von Geschenken und
+anderen Vorteilen
+
 § 76
 1
 Mitarbeiterinnen und Mitarbeiter sind zur Verschwiegenheit über
@@ -1639,29 +1675,11 @@ anzunehmen oder sich versprechen zu lassen.
 Von diesem Verbot ausgenommen ist die Annahme von Höflichkeitsgeschenken von geringem Wert nach erbrachter Dienstleistung.
 1
 
-Amtsgeheimnis
-
-Ausstandspflicht
-
-Verbot zur Annahme von Geschenken und
-anderen Vorteilen
-
 1) 170.1
 
-1/2006
+30
 
-29
-
-177.112
-
-Meldepflicht
-
-Vertrauensärztliche
-Untersuchung
-
-Urheberrecht
-
-Wohnsitzpflicht
+1/2008
 
 Rechtsstellung des Staatspersonals - RRV
 
@@ -1687,9 +1705,18 @@ Mitarbeitern von der Wahl- oder Anstellungsinstanz ein bestimmter
 Wohnsitz, die Erreichbarkeit des Arbeitsortes innert bestimmter Zeit oder
 der Bezug einer Dienstwohnung vorgeschrieben werden.
 
-VII. Verantwortlichkeit
-Verantwortlichkeit
+177.112
 
+Meldepflicht
+
+Vertrauensärztliche
+Untersuchung
+
+Urheberrecht
+
+Wohnsitzpflicht
+
+VII. Verantwortlichkeit
 § 83
 1
 Die vermögens- und strafrechtliche Verantwortlichkeit der Mitarbeiterinnen und Mitarbeiter richtet sich nach dem Gesetz über die Verantwortlichkeit 1), soweit keine anderen Erlasse anwendbar sind.
@@ -1697,17 +1724,24 @@ Die vermögens- und strafrechtliche Verantwortlichkeit der Mitarbeiterinnen und 
 Die disziplinarische Verantwortlichkeit der auf Amtsdauer gewählten
 Personen richtet sich nach dem Gesetz über die Verantwortlichkeit.
 
+Verantwortlichkeit
+
 1) 170.3
 
-30
+1/2008
 
-1/2006
-
-Rechtsstellung des Staatspersonals - RRV
+31
 
 177.112
 
+Rechtsstellung des Staatspersonals - RRV
+
 VIII. Rechtsschutz
+Rechtliches
+Gehör
+
+Rechtsschutz
+
 § 84
 Mitarbeiterinnen und Mitarbeiter haben vor Erlass eines Entscheides das
 Recht, zum in Frage stehenden Sachverhalt Stellung zu nehmen.
@@ -1716,20 +1750,41 @@ Soweit diese Verordnung nichts Abweichendes regelt, richtet sich der
 Rechtsschutz betreffend personalrechtlicher Entscheide nach dem Gesetz
 über die Verwaltungsrechtspflege 1).
 
-Rechtliches
-Gehör
-
-Rechtsschutz
-
 IX. Schlussbestimmungen
-§§ 86-87 2)
+§ 86 2)
+
+Übergangsrecht
+
+Übergangsrecht
+
+§ 87 3)
+Hängige Gesuche um Abgangsentschädigungen werden nach bisherigem
+Recht beurteilt.
 § 88
+1
 Unter Vorbehalt der nachstehenden Bestimmungen gilt nach Inkrafttreten
 dieser Verordnung für alle bisherigen Dienstverhältnisse neues Recht.
 2
 Für Dienstverhältnisse, die beim Inkrafttreten der vorliegenden Verordnung bereits gekündigt, aber noch nicht aufgelöst sind, gilt bisheriges
 Recht.
-3
+
+1) 170.1
+2) Änderung und Aufhebung bisherigen Rechtes, ABl. 2003, Seite 2738 ff.; ABl.
+
+2006, Seite 128 ff.; ABl. 2007, Seite 2636 f.
+
+3) Fassung gemäss RRV vom 27. November 2007, in Kraft gesetzt auf den 1. Ja-
+
+nuar 2008.
+
+32
+
+1/2008
+
+Rechtsstellung des Staatspersonals - RRV
+
+177.112
+
 Alle bei Inkrafttreten dieser Verordnung bestehenden Dienstverhältnisse
 von Beamtinnen und Beamten, ausgenommen die auch nach Inkrafttreten
 des Gesetzes betreffend die Abschaffung des Beamtenstatus weiterhin
@@ -1741,24 +1796,6 @@ sich ab diesem Zeitpunkt nach den für die Angestellten geltenden
 Vorschriften. Für die erwähnten Dienstverhältnisse ist nach der
 Überführung von Seiten des Kantons und der Mitarbeiterinnen und
 Mitarbeiter eine Kündigungsfrist von drei Monaten zu beachten.
-1
-
-Übergangsrecht
-
-1) 170.1
-2) Änderung
-
-und Aufhebung bisherigen Rechtes, ABl. 2003, Seite 2738 ff.,
-ABl. 2006, Seite 128 ff.
-
-1/2006
-
-31
-
-177.112
-
-Rechtsstellung des Staatspersonals - RRV
-
 4
 Alle bei Inkrafttreten dieser Verordnung bestehenden Dienstverhältnisse
 von Aushilfen werden auf den Zeitpunkt des Inkrafttretens in befristete
@@ -1771,10 +1808,7 @@ nach Massgabe von § 19 zu beachten.
 5
 Bestehende privatrechtliche Arbeitsverhältnisse werden auch nach
 Inkrafttreten dieser Verordnung als solche weiter geführt.
-
-Übergangsrecht
-
-Inkraftsetzung
+3
 
 § 88a 1)
 1
@@ -1788,10 +1822,14 @@ aussprechen.
 § 89
 Diese Verordnung tritt auf den 1. Juni 2004 in Kraft.
 
+Übergangsrecht
+
+Inkraftsetzung
+
 1) Fassung gemäss RRV vom 16. Januar 2006, in Kraft gesetzt auf den 1. Januar
 
 2006.
 
-32
+1/2008
 
-1/2006
+33
