@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/147"
 title: "Verordnung vom 13. März 2000 zum Universitätsförderungsgesetz (UFV)"
 short: "UFV"
 lang: "de"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/147/20050701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-147-20050701-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/147/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-147-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Universitätsförderungsgesetz
 414.201
 
 (UFV)
-vom 13. März 2000 (Stand am 5. Juli 2005)
+vom 13. März 2000 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 16 Absatz 1, 19 Absätze 1 und 2, 21 Absatz 3 und 23
@@ -47,8 +47,7 @@ wenn sie:
 
 a.
 
-das schweizerische Universitätswesen sinnvoll ergänzt und unter dem
-Gesichtspunkt der Zusammenarbeit aller Hochschulen einem Bedürfnis entspricht;
+das schweizerische Universitätswesen sinnvoll ergänzt und unter dem Gesichtspunkt der Zusammenarbeit aller Hochschulen einem Bedürfnis entspricht;
 
 b.
 
@@ -131,8 +130,8 @@ Betroffenen und ordnet eine erneute Überprüfung innerhalb von 12 Monaten an.
 2 Wird anlässlich der zweiten Überprüfung festgestellt, dass die Voraussetzungen
 
 nach Artikel 11 UFG immer noch nicht erfüllt werden, so kann das Departement
-nach Anhörung der SUK dem Bundesrat beantragen, die Finanzhilfen (Grundbeiträge) nach Massgabe der betroffenen Studiengänge und der Anzahl Studierenden zu
-kürzen.
+nach Anhörung der SUK dem Bundesrat beantragen, die Finanzhilfen (Grundbeiträge) nach Massgabe der betroffenen Studiengänge und der Anzahl Studierenden
+zu kürzen.
 3 Werden die Subventionsvoraussetzungen für mehr als die Hälfte aller Studien-
 
 gänge nicht erfüllt, beantragt das Departement dem Bundesrat, die beitragsrechtliche
@@ -204,7 +203,7 @@ oder privaten Drittmitteln erhalten.
 
 3
 
-{AS 1999 1503]
+[AS 1999 1503]
 
 3
 
@@ -243,16 +242,16 @@ Institutionen verteilt.
 
 b.
 
-zu 50 Prozent nach der Aktivität: Alle Projekte einer Universität oder Institution werden auf Projektmonate pro Professor/in (Vollzeitäquivalente,
-Kategorie I-II nach SHIS) umgerechnet und der zu verteilende Betrag basierend auf den errechneten Werten auf die Universitäten und Institutionen verteilt. Massgebend ist die vertraglich vereinbarte Laufzeit von Projekten.
+zu 50 Prozent nach der Aktivität: Alle Projekte einer Universität oder Institution werden auf Projektmonate pro Professor/in (Vollzeitäquivalente, Kategorie I-II nach SHIS) umgerechnet und der zu verteilende Betrag basierend
+auf den errechneten Werten auf die Universitäten und Institutionen verteilt.
+Massgebend ist die vertraglich vereinbarte Laufzeit von Projekten.
 
 4 Der Anteil, welcher den Universitäten auf Grund der Akquisition von privaten oder
 
 weiteren öffentlichen Drittmitteln gewährt wird, berechnet sich wie folgt:
 a.
 
-Die Summe der privaten und weiteren öffentlichen Drittmittel einer Universität oder Institution wird durch die Summe der privaten und weiteren
-öffentlichen Drittmittel aller Universitäten und Institutionen dividiert. Der zu
+Die Summe der privaten und weiteren öffentlichen Drittmittel einer Universität oder Institution wird durch die Summe der privaten und weiteren öffentlichen Drittmittel aller Universitäten und Institutionen dividiert. Der zu
 verteilende Betrag wird, basierend auf den errechneten Werten, auf die Universitäten und Institutionen verteilt.
 
 b.
@@ -330,8 +329,7 @@ Daten für die Berechnung
 schung basiert auf einem Durchschnitt der letzten zwei Jahre.
 2 Der Schweizerische Nationalfonds sowie die Kommission für Technologie und
 
-Innovation reichen dem Staatssekretariat für Bildung und Forschung (Staatssekretariat)4 bis spätestens zum 30. Juni jeden Jahres die erforderlichen Daten für die
-Berechnung der Grundbeiträge ein.
+Innovation reichen dem Staatssekretariat für Bildung und Forschung (Staatssekretariat)4 bis spätestens zum 30. Juni jeden Jahres die erforderlichen Daten für die Berechnung der Grundbeiträge ein.
 3 Die Universitätskantone und diejenigen Universitätsinstitutionen, die nach Arti-
 
 kel 15 UFG abrechnen, reichen dem Staatssekretariat bis spätestens zum 30. Juni
@@ -373,13 +371,11 @@ Grundsatz
 
 a.
 
-den Erwerb, die Erstellung und den Umbau von Bauten unter Einschluss
-ihrer Ersteinrichtung oder Neuausstattung;
+den Erwerb, die Erstellung und den Umbau von Bauten unter Einschluss ihrer Ersteinrichtung oder Neuausstattung;
 
 b.
 
-den Erwerb von Apparaten, Maschinen und Geräten einschliesslich ihrer
-Installation sowie von Mobiliarbeständen;
+den Erwerb von Apparaten, Maschinen und Geräten einschliesslich ihrer Installation sowie von Mobiliarbeständen;
 
 c.
 
@@ -424,8 +420,7 @@ Universitätsförderungsgesetz - V
 
 2 Bei nichtbaulichen Investitionen gilt der Anspruch auf Investitionsbeiträge für den
 
-zu erwerbenden Einzelgegenstand. Werden mehrere Gegenstände gleichzeitig
-erworben, besteht eine Beitragsberechtigung nur bei:
+zu erwerbenden Einzelgegenstand. Werden mehrere Gegenstände gleichzeitig erworben, besteht eine Beitragsberechtigung nur bei:
 a.
 
 einer Sacheinheit, die entweder in einem Hauptgegenstand mit Bestandteilen
@@ -450,8 +445,7 @@ unterstützen.
 
 a.
 
-anderweitig vom Bund oder durch eine von ihm finanzierte Institution
-gewährte Unterstützung;
+anderweitig vom Bund oder durch eine von ihm finanzierte Institution gewährte Unterstützung;
 
 b.
 
@@ -467,18 +461,25 @@ Buchstabe b entspricht dem jeweiligen Zinssatz der Kantonalbank des Universität
 fentlichte Stand des Zürcher Indexes für Wohnbaukosten oder der Stand eines vom
 zuständigen Baufachorgan des Bundes anerkannten gesamtschweizerischen Indexes.
 Das Departement entscheidet über die Anwendung des Indexes; sie erfolgt einheitlich.
-Art. 18
+Art. 185
 
 Beitragssätze
 (Art. 18 Abs. 4 UFG)
 
-1 Für Universitäten oder anerkannte Institutionen, welche Grundbeiträge nach Arti-
+1 Für Universitäten und für anerkannte Institutionen, welche Grundbeiträge nach
 
-kel 10 Absatz 1 Buchstabe a erhalten, ist die Finanzkraft des Sitzkantons im Zeitpunkt der Beitragszusicherung massgebend für die Bemessung der Beitragssätze.
-2 Bei anerkannten Institutionen wird der Beitragssatz auf Grund der finanziellen
+Artikel 10 Absatz 1 Buchstabe a erhalten, beträgt der Beitragssatz 30 Prozent.
+2 Bei
 
-Verhältnisse festgelegt. Er darf 45 Prozent der beitragsberechtigten Aufwendungen
-nicht übersteigen.
+den übrigen anerkannten Institutionen wird der Beitragssatz aufgrund der
+finanziellen Verhältnisse festgelegt. Er darf 45 Prozent der beitragsberechtigten
+Aufwendungen nicht übersteigen.
+
+5
+
+Fassung gemäss Ziff. I 2 der V vom 7. Nov. 2007 über die Neugestaltung des
+Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
+1. Jan. 2008 (AS 2007 5823).
 
 7
 
@@ -635,8 +636,7 @@ gebracht;
 
 b.
 
-dieser Indexstand wird um zwei Drittel des arithmetischen Mittels aller
-Indexdifferenzen zwischen Baubeginn und Bauabschluss verändert;
+dieser Indexstand wird um zwei Drittel des arithmetischen Mittels aller Indexdifferenzen zwischen Baubeginn und Bauabschluss verändert;
 
 c.
 
@@ -823,8 +823,7 @@ des Beitragsberechtigten, jedoch in der Regel vor dem Baubeginn oder vor der Tä
 2 Das Staatssekretariat kann die Bewilligung zum Baubeginn oder zu einer Anschaf-
 
 fung vor Erlass der Beitragszusicherung erteilen, wenn es für den Gesuchsteller mit
-schwerwiegenden Nachteilen verbunden wäre, das Ergebnis der Prüfung der
-Gesuchsunterlagen abzuwarten. Die Bewilligung gibt keinen Anspruch auf Beiträge.
+schwerwiegenden Nachteilen verbunden wäre, das Ergebnis der Prüfung der Gesuchsunterlagen abzuwarten. Die Bewilligung gibt keinen Anspruch auf Beiträge.
 3 Beginnt der Gesuchsteller mit dem Bau oder tätigt er Anschaffungen, ohne dass
 
 dafür eine Beitragszusicherung oder eine Bewilligung vorliegt, werden ihm keine
@@ -916,8 +915,7 @@ das Investitionsvorhaben;
 
 b.
 
-die Summe der beitragsberechtigten Aufwendungen unter Angabe der
-Berechnungsmethode und der konkreten Berechnung;
+die Summe der beitragsberechtigten Aufwendungen unter Angabe der Berechnungsmethode und der konkreten Berechnung;
 
 c.
 
@@ -1202,11 +1200,9 @@ Mehrjahresplan
 1 Die SUK unterbreitet dem Bundesrat einen gesamtschweizerischen Mehrjahres-
 
 plan. Dieser basiert auf den strategischen Plänen der Universitäten, der Eidgenössischen Technischen Hochschulen sowie der anerkannten Institutionen.
-2 Der
+2 Der Mehrjahresplan berücksichtigt die Ziele der Forschung des Bundesrates ge-
 
-Mehrjahresplan berücksichtigt die Ziele der Forschung des Bundesrates
-gemäss Artikel 20 des Forschungsgesetzes vom 7. Oktober 19835.
-
+mäss Artikel 20 des Forschungsgesetzes vom 7. Oktober 19836.
 3 Der Mehrjahresplan gibt die wichtigsten Eckwerte der vorgesehenen Entwicklung
 
 aller universitären Hochschulen sowie der anerkannten Institutionen wieder und
@@ -1234,7 +1230,7 @@ Massnahmen.
 3 Das Departement unterrichtet die SUK sowie die Schweizerische Konferenz der
 
 Rektoren und Präsidenten über wichtige Vorhaben und Entscheide, die deren Koordinationsauftrag betreffen.
-5
+6
 
 18
 
@@ -1264,8 +1260,8 @@ b.
 die Schweizerische Zentralstelle für die Weiterbildung der Mittelschullehrer
 (WBZ) in Luzern;
 
-c.6 ...
-d.7 ...
+c.7 ...
+d.8 ...
 e.
 
 die Pädagogische Hochschule St. Gallen (PHS);
@@ -1280,7 +1276,7 @@ das Institut de Hautes Etudes en Administration Publique (IDHEAP) in Lausanne.
 
 2 Die Grundbeiträge für die Pädagogische Hochschule St. Gallen berechnen sich
 
-nach Artikel 15 Absätze 1–5 UFG.8
+nach Artikel 15 Absätze 1–5 UFG.9
 Art. 54
 
 Investitionsbeiträge, nach altem Recht eingereichte,
@@ -1290,18 +1286,18 @@ noch hängige Gesuche
 1 Vor dem 31. Dezember 1999 eingereichte Gesuche, für welche die Beitragszu-
 
 sicherung erst nach Inkrafttreten des neuen UFG erlassen werden kann, werden nach
-den Bestimmungen des Bundesgesetzes vom 22. März 19919 über die Hochschulförderung und der zugehörigen Vollzugsverordnung vom 29. April 199210 beurteilt.
+den Bestimmungen des Bundesgesetzes vom 22. März 199110 über die Hochschulförderung und der zugehörigen Vollzugsverordnung vom 29. April 199211 beurteilt.
 2 Bei baulichen Investitionen, welche nicht auf einem Erlass eines kantonalen Par-
 
 lamentes basieren, gilt diese Bestimmung nur, wenn infolge Baufortschritt mindestens 20 Prozent der veranschlagten Anlagekosten vor Ablauf des Jahres 2000 fällig
 geworden sind. Wird dieser Anteil nicht erreicht, so erfolgt die Beurteilung gemäss
 dieser Verordnung.
 
-6
 7
 8
 9
 10
+11
 
 Aufgehoben durch Ziff. I der V vom 22. Juni 2005 (AS 2005 2599).
 Aufgehoben durch Ziff. I der V vom 1. Nov. 2000 (AS 2000 2730).
@@ -1353,9 +1349,9 @@ Schweizerische Universitätskonferenz
 
 1 Solange die SUK ihre Aufgaben nicht erfüllen kann, besteht die Schweizerische
 
-Hochschulkonferenz nach Artikel 13 des Bundesgesetzes vom 22. März 199111 über
+Hochschulkonferenz nach Artikel 13 des Bundesgesetzes vom 22. März 199112 über
 die Hochschulförderung und der zugehörigen Vollzugsverordnung vom 29. April
-199212 weiter.
+199213 weiter.
 2 Bis
 
 zum Zustandekommen der SUK übernimmt der Rat der Schweizerischen
@@ -1367,12 +1363,12 @@ nimmt mit beratender Stimme an den Sitzungen teil.
 
 3 Die Organisation und Durchführung der Programme gemäss Bundesbeschluss vom
 
-27. September 199913 über die projektgebundenen Beiträge zugunsten der Universitäten und Institutionen in den Jahren 2000–2003 obliegt dem erweiterten Rat der
+27. September 199914 über die projektgebundenen Beiträge zugunsten der Universitäten und Institutionen in den Jahren 2000–2003 obliegt dem erweiterten Rat der
 Schweizerischen Hochschulkonferenz.
 
-11
 12
 13
+14
 
 20
 
@@ -1399,14 +1395,14 @@ Art. 58
 Aufhebung bisherigen Rechts
 (Art. 24 und 29 UFG)
 
-Die Verordnung vom 29. April 199214 zum Hochschulförderungsgesetz wird aufgehoben.
+Die Verordnung vom 29. April 199215 zum Hochschulförderungsgesetz wird aufgehoben.
 Art. 59
 
 Inkrafttreten
 
 Diese Verordnung tritt auf den 1. April 2000 in Kraft.
 
-14
+15
 
 [AS 1992 1035, 1993 2911, 1996 569]
 
