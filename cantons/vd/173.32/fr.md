@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "173.32"
 title: "LOI sur la juridiction constitutionnelle"
 lang: "fr"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/107644/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/107650/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20361"
 format: "pdf"
 ---
@@ -60,6 +60,7 @@ Peuvent faire l'objet d'un tel contrôle, s'ils remplissent ces conditions :
 a. les lois et les décrets du Grand Conseil;
 b. les règlements du Conseil d'Etat;
 c. les directives publiées d'un département ou d'un service.
+
 3
 
 Peuvent également faire l'objet d'un tel contrôle tous les règlements, arrêtés ou tarifs communaux et intercommunaux,
@@ -119,6 +120,7 @@ Ont également qualité pour former une requête :
 a. le Conseil d'Etat;
 b. un dixième des membres du Grand Conseil;
 c. une ou plusieurs communes pour violation de leur autonomie.
+
 Art. 10
 Contre des actes communaux
 1
@@ -128,7 +130,9 @@ protection à ce que l'acte attaqué soit annulé.
 
 Ont également qualité pour former une requête :
 a. la municipalité;
-b. un dixième des membres du conseil communal, un cinquième des membres du conseil général, ou un groupe politique.
+b. un dixième des membres du conseil communal, un cinquième des membres du conseil général, ou un groupe
+politique.
+
 3
 
 Seules la municipalité ou une fraction de l'autorité législative, telle que définie sous lettre b ci-dessus peuvent recourir
@@ -238,10 +242,10 @@ DISPOSITIONS TRANSITOIRES ET FINALES
 Art. 23
 Dispositions transitoires
 1
-Jusqu'à l'entrée en vigueur de la révision de la loi d'organisation judiciaire {A}qu'impose la mise en oeuvre des
-articles 130 et suivants de la Constitution du 14 avril 2003 {B}, la Cour plénière du Tribunal cantonal et celle du Tribunal
-administratif siégeant en commun désignent les cinq juges et les deux juges suppléants de la Cour constitutionnelle, dont
-trois juges cantonaux et trois juges administratifs au moins.
+Jusqu'à l'entrée en vigueur de la révision de la loi d'organisation judiciaire Aqu'impose la mise en oeuvre des articles 130 et
+suivants de la Constitution du 14 avril 2003 B, la Cour plénière du Tribunal cantonal et celle du Tribunal administratif
+siégeant en commun désignent les cinq juges et les deux juges suppléants de la Cour constitutionnelle, dont trois juges
+cantonaux et trois juges administratifs au moins.
 2
 
 La composition de la Cour tient compte d'une représentation équitable des différentes sensibilités politiques.
@@ -261,49 +265,38 @@ Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publier
 lettre a de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 Entrée en vigueur : 01.01.2005
 
-Historique des modifications (LJC)
+Tableau des modifications ( LJC )
 
 173.32
 
 en vigueur
 Etat au 01.07.2005
 
-lien vers arborescence systématique
-actes liés
-
 Loi sur la juridiction constitutionnelle (LJC)
-lien vers acte en vigueur
-
 du 05.10.2004
 
 (RA/FAO 2004 769)
 
-(RA/FAO 2004 769)
-
-Entrée en vigueur le 01.01.2005
-
-lien vers version 0
+ev le 01.01.2005
 
 EMPL :
+15.09.2004 pm 3645
 
 1er débat :
-
-15.09.2004 pm 3645 15.09.2004 pm 3722, 22.09.2004 pm 3906,
-3921
-
-173.32-01
-lien vers version 1
-
-modif. en bloc le 12.04.2005
+15.09.2004 pm 3722,
+22.09.2004 pm 3906, 3921
 
 2ème débat :
+28.09.2004 am 3977, 3987
 
 3ème débat :
-
-28.09.2004 am 3977,
-3987
-
 05.10.2004 am 4100, 4104, 4105
+
+(RA/FAO 2004 769)
+
+173.32-01
+
+modif. en
 
 (RA/FAO 29.04.2005)
 
@@ -311,27 +304,40 @@ ev le 01.07.2005
 
 (RA/FAO 21.06.2005)
 
+bloc le 12.04.2005
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 15.03.2005 pm 8431
 
+1er débat :
 05.04.2005 pm 8569
 
+2ème débat :
 12.04.2005 pm 8724
 
 Art.
 19
 
+En vigueur le
+
+Etat
+Modification
+
 Alinéa(s)
 1
 
 173.32-02
-lien vers version 2
 
+(RA/FAO 29.06.2007)
+
+modif. en
+
+historique article
+
+ev le 01.01.2008
+
+(RA/FAO 21.08.2007)
+
+bloc le 12.06.2007
 Art.
 
 Alinéa(s)
@@ -340,56 +346,64 @@ Alinéa(s)
 
 1,3
 
+173.32-03
+
+En vigueur le
+
+Etat
+historique article
+historique article
+
 Modification
 
-modif. en bloc le 12.06.2007
+(RA/FAO 11.11.2008)
 
-Modification
+modif. en
+bloc le 28.10.2008
 
-lien vers article
+Actes liés
+Art.
 
-(RA/FAO 29.06.2007)
-lien vers texte FAO
+Alinéa(s)
 
-lien vers article
-lien vers article
+En vigueur le
 
-historique article
+Etat
 
-ev le 01.01.2008
-
-(RA/FAO 21.08.2007)
-
-historique article
-historique article
+Tableau des commentaires (LJC)
 
 173.32
 
-Tableau des commentaires (LJC)
+en vigueur
 
 lien vers acte en vigueur
 
 Loi sur la juridiction constitutionnelle (LJC)
 du 05.10.2004
 Préambule
-Comm. A :
+Comm. A : Constitution du Canton de Vaud du 14.04.2003 ( RSV 101.01)
 
 Art. 1
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 12.12.1979 d'organisation judiciaire ( RSV 173.01)
 
 Art. 12
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 18.12.1989 sur la juridiction et la procédure administratives ( RSV 173.36)
 
 Art. 19
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 16.05.1989 sur l'exercice des droits politiques ( RSV 160.01)
 
-en vigueur
+Art. 23
+
+lien vers article
+
+Comm. A : Loi du 12.12.1979 d'organisation judiciaire ( RSV 173.01)
+Comm. B : Constitution du Canton de Vaud du 14.04.2003 ( RSV 101.01)
