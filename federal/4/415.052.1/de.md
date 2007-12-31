@@ -4,8 +4,8 @@ sr: "415.052.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/495"
 title: "Verordnung des VBS vom 31. Oktober 2001 über Dopingmittel und -methoden (Dopingmittelverordnung)"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/495/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-495-20070101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/495/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-495-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des VBS
 415.052.1
 
 (Dopingmittelverordnung)
-vom 31. Oktober 2001 (Stand am 5. Dezember 2006)
+vom 31. Oktober 2001 (Stand am 1. Januar 2008)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport,
 gestützt auf Artikel 11c des Bundesgesetzes vom 17. März 19721 über die
@@ -53,10 +53,7 @@ c.
 
 Beta-2-Agonisten;
 
-d.
-
-antiöstrogen wirkende Substanzen;
-
+d.2 Hormonantagonisten und -modulatoren;
 e.
 
 Diuretika und andere maskierende Substanzen;
@@ -67,7 +64,7 @@ Stimulanzien;
 
 g.
 
-Narkotika.2
+Narkotika.3
 
 2 Die einzelnen verbotenen Mittel sind im Anhang aufgeführt.
 
@@ -75,6 +72,9 @@ AS 2001 3319
 1
 SR 415.0
 2
+Fassung gemäss Ziff. I der V des VBS vom 15. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6711).
+3
 Fassung gemäss Ziff. I der V des VBS vom 11. Jan. 2005 (AS 2005 259).
 
 1
@@ -89,9 +89,9 @@ Verbotene Methoden
 1 Im reglementierten Wettkampfsport ist die Anwendung folgender Methoden ver-
 
 boten:
-a.3 Erhöhung der Transportkapazität für Sauerstoff;
-b.4 chemische und physikalische Manipulation;
-c.5 Gendoping.
+a.4 Erhöhung der Transportkapazität für Sauerstoff;
+b.5 chemische und physikalische Manipulation;
+c.6 Gendoping.
 2 Die einzelnen verbotenen Methoden sind im Anhang aufgeführt.
 
 Art. 5
@@ -100,9 +100,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
-3
 4
 5
+6
 
 2
 
@@ -115,7 +115,7 @@ Eingefügt durch Ziff. I der V des VBS vom 13. Nov. 2002, in Kraft seit 1. Jan. 
 Dopingmittelverordnung
 
 415.052.1
-Anhang6
+Anhang7
 (Art. 3 und 4)
 
 Verbotene Mittel und Methoden
@@ -173,10 +173,10 @@ Furazabol
 Norclostebol
 Gestrinon
 Norethandrolon
-6
+7
 
-Fassung gemäss Ziff. I der V des VBS vom 6. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4781).
+Fassung gemäss Ziff. II der V des VBS vom 15. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6711).
 
 3
 
@@ -240,37 +240,31 @@ Exogene Substanz: Substanz, die normalerweise nicht natürlich im Körper
 produziert werden kann.
 Endogene Substanz: Substanz, die natürlich im Körper produziert werden kann.
 b. Andere anabol wirkende Substanzen
-Clenbuterol
+Clenbuterol; Selektive Modulatoren der Androgen-Rezeptoren (SARM); Tibolon;
+Zeranol; Zilpaterol
 
 4
-
-Tibolon
-
-Zeranol
-
-Zilpaterol
 
 415.052.1
 
 Dopingmittelverordnung
 
 2. Hormone und verwandte Substanzen
-Die folgenden Substanzen, eingeschlossen andere Substanzen mit ähnlicher chemischer Struktur oder ähnlicher biologischer Wirkung sowie ihre Releasingfaktoren
-sind verboten:
+Die folgenden Substanzen sowie ihre Releasingfaktoren sind verboten:
 Erythropoietin (EPO)
 Wachstumshormon (HGH)
 Insulinähnliche Wachstumsfaktoren (z.B. IGF-1)
 Mechano-Wachstumsfaktoren (MFG)
 
-Gonadotropine (LH, HCG),
+Gonadotropine (wie LH, HCG)
 nur für Männer verboten
-Insulin
+Insuline
 Corticotropine
 
 3. Beta-2-Agonisten
 Alle Beta-2-Agonisten, einschliesslich ihrer optischen D- und L-Isomere, sind verboten. Einzig Formoterol, Salbutamol, Salmeterol und Terbutalin sind zur Inhalation
 erlaubt.
-4. Antiöstrogen wirkende Substanzen
+4. Hormonantagonisten und -modulatoren
 Die folgenden Klassen antiöstrogen wirkender Substanzen sind verboten:
 a. Aromatasehemmer
 Aminoglutethimid
@@ -282,7 +276,7 @@ Formestan
 Letrozol
 Testolacton
 
-b. Selektive Modulatoren der Östrogen-Rezeptoren
+b. Selektive Modulatoren der Östrogen-Rezeptoren (SERM)
 Raloxifen
 
 Tamoxifen
@@ -296,6 +290,8 @@ Cyclofenil
 
 Fulvestrant
 
+d. Wirkstoffe, welche die Funktion(en) von Myostatin verändern
+z.B. Myostatin-Inhibitoren
 5. Diuretika und andere maskierende Substanzen
 Maskierende Substanzen sind:
 a.
@@ -343,8 +339,8 @@ Triamteren
 Turnen und Sport
 
 6. Stimulanzien
-Die nachfolgenden Stimulanzien (einschliesslich allfälliger optischer Isomere [Dund L-]) sind verboten, mit Ausnahme von Imidazol-Derivaten zur topischen
-Anwendung.
+Die nachfolgenden Stimulanzien (einschliesslich ihre optischen Isomere D- und L-)
+sind verboten, mit Ausnahme von Imidazol-Derivaten zur topischen Anwendung.
 Adrafinil
 Adrenalin*
 Amfepramon
@@ -435,9 +431,9 @@ Oxymorphon
 Pentazocin
 Pethidin
 
-415.052.1
-
 Dopingmittelverordnung
+
+415.052.1
 
 II. Liste der in allen Sportarten verbotenen Methoden
 1. Erhöhung der Transportkapazität für Sauerstoff
@@ -463,8 +459,7 @@ Veränderung der Urinprobe.
 
 b.
 
-Intravenöse Infusionen, mit Ausnahme von gerechtfertigten medizinischen
-Behandlungen.
+Intravenöse Infusion; wird diese Methode im Falle einer akuten medizinischen Situation eingesetzt, so muss eine nachträgliche Ausnahmebewilligung zu therapeutischen Zwecken (ATZ) beantragt werden.
 
 3. Gendoping
 Nicht medizinisch indizierte Verwendung von Zellen, Genen, Bestandteilen von
@@ -476,9 +471,14 @@ spielen, sind Betablocker im Wettkampf verboten: Aerosport (FAI), Automobilsport
 (FIA), Billard (WCBS), Bob (FIBT), Bogenschiessen (FITA, IPC) [auch ausserhalb
 des Wettkampfes verboten], Boules (CMSB, IPC Boules), Bridge (FMB), Curling
 (WCF), Gymnastik (FIG), Kegeln (FIQ), Moderner Fünfkampf (UIPM) [für
-Schiessdisziplinen], Motorradsport (FIM), Ringen (FILA), Segeln (ISAF) [für
-Steuerleute nur im Match Race], Schiessen (ISSF, IPC) [auch ausserhalb des Wettkampfes verboten], Ski/Snowboard (FIS) [Skisprung, Free Style Sprung/Halfpipe
-und Snowboard Halfpipe/Big Air].
+Schiessdisziplinen], Motorbootsport (UIM), Motorradsport (FIM), Ringen (FILA),
+Segeln (ISAF) [für Steuerleute nur im Match Race], Schiessen (ISSF, IPC) [auch
+ausserhalb des Wettkampfes verboten], Ski/Snowboard (FIS) [Skisprung, Free Style
+Sprung/Halfpipe und Snowboard Halfpipe/Big Air].
+
+7
+
+415.052.1
 Betablocker sind:
 Acebutolol
 Alprenolol
@@ -487,6 +487,10 @@ Betaxolol
 Bisoprolol
 Bunolol
 Carteolol
+
+8
+
+Turnen und Sport
 
 Carvedilol
 Celiprolol
@@ -502,11 +506,3 @@ Pindolol
 Propranolol
 Sotalol
 Timolol
-
-7
-
-415.052.1
-
-8
-
-Turnen und Sport
