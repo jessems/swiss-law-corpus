@@ -3,11 +3,13 @@ jurisdiction: "TI"
 number: "173.110"
 title: "Regolamento dei dipendenti dello Stato"
 lang: "it"
-version: "2007-06-15"
-source: "https://www.lexfind.ch/tolv/106972/it"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/106988/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20292"
 format: "pdf"
 ---
+
+2.5.4.1.1: R dei dipendenti dello Stato - 13 dicembre 1995
 
 2.5.4.1.1
 Regolamento
@@ -47,7 +49,8 @@ a) per gli impiegati secondo l’art. 1 lett. a) LORD: la Sezione del personale 
 e dell’economia;
 b)
 per i docenti cantonali secondo l’art. 1 lett. b) LORD: la Sezione amministrativa del Dipartimento
-dell’istruzione e della cultura1).
+[1]
+dell’istruzione e della cultura .
 2Ai servizi centrali compete la formulazione di proposte relative alla politica generale del personale, la
 consulenza ed il supporto dei funzionari dirigenti nonché il controllo in generale dell’applicazione delle
 norme.
@@ -67,17 +70,21 @@ dell’Amministrazione cantonale.
 La graduatoria per il passaggio dal primo anno d’incarico ai posti di nomina liberi dei docenti cantonali in
 possesso dei requisiti richiesti viene allestita:
 a) per i docenti che hanno appena conseguito l’abilitazione, sulla base dell’esito della stessa;
-b) per gli altri casi sulla base della valutazione dell’attività di docente espressa dal direttore e dall’esperto
 
-di materia.2)
+b)
+
+per gli altri casi sulla base della valutazione dell’attività di docente espressa dal direttore e dall’esperto
+[2]
+di materia.
+6
 Nel caso in cui il passaggio dall’incarico alla nomina interviene dopo il secondo anno d’incarico, la
 graduatoria dei docenti in possesso dei requisiti richiesti viene allestita sulla base della valutazione
-dell’attività di docente espressa dal direttore e dall’esperto di materia.3)
+[3]
+dell’attività di docente espressa dal direttore e dall’esperto di materia.
 7
 A parità di risultato della graduatoria fa stato, di regola, l’anzianità di servizio. Gli organi di preavviso e
-l’autorità di nomina tengono adeguatamente conto delle condizioni personali e di altre fondate ragioni.4)
-6
-
+[4]
+l’autorità di nomina tengono adeguatamente conto delle condizioni personali e di altre fondate ragioni.
 b) Procedura e atto di nomina o di incarico
 1L’atto di nomina o d’incarico indica la funzione, la classe e/o lo stipendio e il grado di
 Art. 5
@@ -130,14 +137,13 @@ possibile il trasferimento temporaneo in altro settore per un periodo massimo di
 soprannumerario, nella forma dell’incarico ai sensi degli articoli 15 e 16 LORD.
 2Trascorso un periodo di veriﬁca di quattro mesi, il funzionario dirigente preavvisa l’integrazione in un posto
 vacante della propria unità o il mancato rinnovo dell’incarico.
-Valutazione periodica
 
+Valutazione periodica
 1La valutazione periodica degli impiegati è applicata al personale nominato ed a quello
 Art. 13
 incaricato, nella misura in cui il posto occupato sia previsto nel Piano dei posti autorizzati (PPA).
 2Ai docenti si applicano le disposizioni per i loro rispettivi ordini di scuola.
 3Il personale ausiliario non è sottoposto alla valutazione periodica.
-
 Obbligo di notifica e d’informazione
 1Tutti i dipendenti sono tenuti a notiﬁcare e a documentare ai servizi centrali i fatti rilevanti per il
 Art. 14
@@ -190,55 +196,57 @@ all’autorizzazione del rispettivo funzionario dirigente almeno a livello di di
 prevedono l’utilizzazione dei voli Crossair devono essere preventivamente sottoposte alla Sezione del
 personale.
 Assenze per malattia e infortunio
-1
-Art. 205)
+[5] 1
+Art. 20
 Il dipendente, in caso di malattia o di infortunio:
-a) deve avvertire immediatamente e mantenere informato il funzionario dirigente;
-b) non può frequentare locali o manifestazioni pubbliche;
 
+a)
+b)
 c)
 d)
 
+deve avvertire immediatamente e mantenere informato il funzionario dirigente;
+non può frequentare locali o manifestazioni pubbliche;
 non può uscire dall’abitazione o dall’istituto di cura tra le 21.00 e le 07.00;
-deve, se l’assenza supera tre giorni continuati (festivi compresi), esibire un certiﬁcato d'inabilità
-lavorativa su modulo uﬃciale redatto da un medico autorizzato ad esercitare in Svizzera. Gli impiegati
-dello Stato devono far pervenire, entro una settimana dall'inizio dell'assenza, il modulo uﬃciale alla
-Sezione delle risorse umane, che lo inoltra al funzionario dirigente, i docenti alle rispettive direzioni
-scolastiche, che lo inoltrano alla Sezione amministrativa del DECS;
-e) il primo certiﬁcato medico d'inabilità lavorativa ha una validità massima di 15 giorni (festivi compresi); i
-seguenti hanno una validità massima di 30 giorni (festivi compresi) e devono pervenire entro la
-scadenza del certificato medico antecedente.
+deve, se l’assenza supera tre giorni continuati (festivi compresi), esibire un certiﬁcato d’inabilità
+lavorativa su modulo uﬃciale redatto da un medico autorizzato ad esercitare in Svizzera. Impiegati e
+docenti dello Stato devono far pervenire, entro una settimana dall’inizio dell’assenza, il modulo uﬃciale
+al Servizio Medico del personale.
 2
+Il primo certiﬁcato medico d’inabilità lavorativa ha una validità massima di 15 giorni (festivi compresi);
+ulteriori certiﬁcati medici inerenti lo stesso evento hanno una validità massima di 30 giorni (festivi compresi)
+e devono pervenire entro la scadenza del certificato medico antecedente.
+3
 Il funzionario dirigente deve mantenere regolarmente i contatti con il collaboratore assente e documentarli.
 I documenti giustificativi vanno conservati presso i rispettivi uffici per il periodo di tre anni.
-3
-Il funzionario dirigente o i servizi centrali richiedono il certiﬁcato medico d'inabilità lavorativa anche in caso
-di assenze inferiori ai tre giorni se si ripetono con frequenza.
 4
-Il Medico cantonale o i medici di fiducia designati dal Consiglio di Stato:
-a) autorizzano eccezioni ai divieti prescritti al cpv. 1 lett. b-c);
-b) autorizzano preventivamente assenze per cure mediche. La domanda va presentata, con la necessaria
+Il funzionario dirigente o i servizi centrali del personale richiedono il certiﬁcato medico d’inabilità lavorativa
+quando le assenze inferiori ai tre giorni si ripetono con frequenza.
+5
+Il Medico del personale:
+a) autorizza eccezioni ai divieti prescritti al cpv. 1 lett. b-c);
+b) autorizza preventivamente assenze per cure mediche. La domanda va presentata, con la necessaria
 documentazione medica, almeno 15 giorni prima dell’inizio delle stesse;
 c)
-decidono il ricupero di vacanze sensibilmente turbate da malattia o da infortunio del dipendente, se
+decide il recupero di vacanze sensibilmente turbate da malattia o da infortunio del dipendente, se
 certificati immediatamente e in modo esaustivo;
 d)
-possono chiedere al dipendente di voler far pervenire al Medico cantonale o al medico di ﬁducia,
-tramite il proprio medico curante, un certiﬁcato medico particolareggiato che indichi il motivo
-dell'inabilità lavorativa;
+può chiedere al dipendente di voler far pervenire al Medico del personale, tramite il proprio medico
+curante, un certificato medico particolareggiato che specifichi l’inabilità lavorativa;
 e)
-eseguono autonomamente visite mediche di controllo, o ne dispongono l’esecuzione d’intesa con i
-servizi centrali.
-5
-I servizi centrali possono, autonomamente o su richiesta dei funzionari dirigenti, procedere a controlli diretti
-delle assenze.
+esegue autonomamente visite mediche di controllo o ne dispone l’esecuzione d’intesa con i servizi
+centrali del personale.
 6
+I servizi centrali del personale possono, autonomamente o su richiesta dei funzionari dirigenti, procedere a
+controlli diretti delle assenze.
+7
 Il dipendente può essere tenuto a sottoporsi a visite mediche che permettano la valutazione della sua
 abilità lavorativa.
-7
-L’assenza per malattia del dipendente che per decisione del Medico cantonale o dei medici di ﬁducia non è
-giustiﬁcata, è considerata arbitraria. Resta riservata la procedura disciplinare ai sensi degli art. 32 e segg.
-LORD.
+8
+L’assenza per malattia del dipendente che per decisione del Medico del personale non è giustiﬁcata è
+considerata arbitraria. Resta riservata la procedura disciplinare ai sensi degli art. 32 e segg. LORD.
+9
+Il Consiglio di Stato può designare, a sostegno del Medico del personale, dei medici di fiducia.
 Servizio militare, di protezione civile e G+S;
 indennità perdita di guadagno (IPG)
 1In caso di servizio militare o di protezione civile obbligatorio, il dipendente deve avvertire il
@@ -409,20 +417,24 @@ infrasettimanali.
 giorni consecutivi di assenza x stipendio mensile
 23.75
 Nei giorni consecutivi di assenza sono computati quelli di assenza effettiva compresi tutti i festivi.
-Trattenuta e supplementi di stipendio6)
+[6]
+Trattenuta e supplementi di stipendio
+[7]
 1
-Art. 397)
-Sullo stipendio annuo riconosciuto alle docenti e ai docenti di scuola dell’infanzia con refezione
-è applicata una trattenuta di fr. 1440.-- per il pranzo, ad esclusione dei docenti per i quali si applica l’art. 7
-cpv. 3 della Legge stipendi.8)
+Art. 39
+Sullo stipendio annuo riconosciuto alle docenti e ai docenti di scuola dell’infanzia con
+refezione è applicata una trattenuta di fr. 1440.-- per il pranzo, ad esclusione dei docenti per i quali si
+[8]
+applica l’art. 7 cpv. 3 della Legge stipendi.
 2
 Alle docenti e ai docenti di scuola elementare, speciale e media per l’assistenza alla refezione degli allievi
 è riconosciuto, oltre al pasto gratuito, un supplemento di stipendio di fr. 16.-- per 1 ora eﬀettiva di
 assistenza.
 Gratifica per anzianità di servizio
-1Per gli impiegati e i docenti il congedo pagato corrisponde ad un mese di gratiﬁca, ed è pari a
-Art. 409)
-20 giorni lavorativi.
+[9]
+1Per gli impiegati e i docenti il congedo pagato corrisponde ad un mese di gratiﬁca, ed è pari
+Art. 40
+a 20 giorni lavorativi.
 2Per i docenti il congedo pagato può essere frazionato, al massimo, in 4 blocchi di 1 settimana.
 3La decisione relativa alla concessione del congedo pagato compete al rispettivo funzionario dirigente.
 Aumenti straordinari dei limiti di stipendio
@@ -452,15 +464,16 @@ dall’art. 40 del presente regolamento.
 essere concesso fino ad un massimo del 25% degli impiegati globalmente.
 Promozione, avanzamento e riclassificazione
 a) In generale
+
 1La promozione consiste nel passaggio da una funzione ad un’altra di grado superiore, ivi
 Art. 42
 compresi i casi di funzioni alternative o, nell’ambito della medesima funzione, il passaggio nelle classi
-
 indicate tra parentesi.
 2L’avanzamento consiste nel passaggio da una classe alternativa all’altra nell’ambito della medesima
 funzione.
 3La riclassiﬁcazione consiste nell’assegnazione di una nuova classe di stipendio ad una determinata
 funzione.
+
 b) Stipendio
 1Nei casi di promozione o di riclassiﬁcazione, il nuovo stipendio corrisponde almeno all’importo
 Art. 43
@@ -514,9 +527,9 @@ dell’indennità di uscita giusta l’art. 18 LStip, viene computato il grado d
 un posto di lavoro adeguato nel settore pubblico o privato.
 4Le prestazioni di cui all’art. 18 LStip sono ridotte nei casi in cui al dipendente o beneﬁciario possa venir
 oﬀerto un posto di lavoro parzialmente adeguato. La riduzione tiene conto della presumibile diﬀerenza
+
 rispetto al posto precedentemente occupato.
 5La rendita di cui all’art. 18 cpv. 3 LStip è ridotta proporzionalmente al guadagno conseguito o presumibile,
-
 ﬁno ad un massimo del 50% di riduzione, quando il posto di lavoro oﬀerto è a tempo parziale oppure
 quando il dipendente o beneficiario intraprende un’attività indipendente.
 6Per posto di lavoro adeguato ai sensi dell’art. 18a LStip si intende quello conforme alle capacità e/o alle
@@ -552,15 +565,16 @@ Art. 53
 Quando il cambiamento di domicilio è imposto da esigenze di servizio, è concessa un’indennità
 per le spese effettive di trasloco fino ad un massimo di fr. 1000.—.
 Fumo
-1
-Art. 5410)
+[10] 1
+Art. 54
 All’interno dell’Amministrazione cantonale e nei veicoli dello Stato è vietato fumare.
 2
 È permesso fumare solo negli appositi spazi fumatori, separati ﬁsicamente dal resto dell’ambiente,
 debitamente contrassegnati e adeguatamente ventilati.
 3
 Il divieto non si applica ai locali e uﬃci non frequentati dall’utenza che hanno carattere esclusivamente o
-prevalentemente individuale.11)
+[11]
+prevalentemente individuale.
 Protezione giuridica
 1Nell’ambito di un procedimento penale aperto contro dipendenti dello Stato e magistrati a
 Art. 55
@@ -578,9 +592,10 @@ a) gli impiegati e i docenti ai sensi dell’art. 1 LORD;
 b) il personale ausiliario ai sensi dell’art. 20 LORD;
 c) i segretari generali dei dipartimenti e i collaboratori personali dei Consiglieri di Stato ai sensi dell’art. 19
 LORD.
-6I cpv. 1 e 3 del presente articolo non si applicano agli agenti di polizia, per i quali fanno stato le norme sulla
-protezione giuridica fissate nel Regolamento sulla polizia del 6 marzo 1990.
 
+6I cpv. 1 e 3 del presente articolo non si applicano agli agenti di polizia, per i quali fanno stato le norme sulla
+
+protezione giuridica fissate nel Regolamento sulla polizia del 6 marzo 1990.
 Abrogazione delle disposizioni precedenti
 Art. 56
 È abrogato il Regolamento dei dipendenti dello Stato del 16 dicembre 1987 e le risoluzioni
@@ -600,7 +615,8 @@ l’aggiornamento.
 Per l’anno scolastico 2002-2003 la graduatoria per il passaggio dall’incarico ai posti di nomina liberi dei
 docenti cantonali in possesso dei requisiti richiesti viene allestita sulla base dei risultati alle prove di
 abllitazione. A parità di risultato fa stato (di regola) l’anzianità di servizio. Gli organi di preavviso e l’autorità
-di nomina tengono adeguatamente conto delle condizioni personali e di altre fondate ragioni.12)
+[12]
+di nomina tengono adeguatamente conto delle condizioni personali e di altre fondate ragioni.
 Entrata in vigore
 Art. 58
 Il presente Regolamento viene pubblicato nel Bollettino uﬃciale delle leggi e degli atti esecutivi
@@ -609,50 +625,29 @@ gennaio 1996 per tutti gli altri dipendenti.
 
 Pubblicato nel BU 1995, 600.
 
-Note:
-1)
-Denominazione modiﬁcata in “Dipartimento dell’educazione, della cultura e dello sport” DE del
-9.7.2002 in vigore dal 12.7.2002 - BU 2002, 195.
-2)
+[1]
 
+Denominazione modiﬁcata in “Dipartimento dell’educazione, della cultura e dello sport” DE del 9.7.2002 in
+vigore dal 12.7.2002 - BU 2002, 195.
+[2]
 Cpv. modificato dal R 7.5.2002; in vigore dal 1.9.2002 - BU 2002, 105.
-
-3)
-
+[3]
 Cpv. introdotto dal R 7.5.2002; in vigore dal 1.9.2002 - BU 2002, 105.
-
-4)
-
+[4]
 Cpv. introdotto dal R 7.5.2002; in vigore dal 1.9.2002 - BU 2002, 105.
-
-5)
-
-Art. modificato dal R 4.4.2006; in vigore dal 1.9.2006 - BU 2006, 141.
-
-6)
-
+[5]
+Art. modificato dal R 13.11.2007; in vigore dal 1.1.2008 - BU 2007, 671; precedente modifica: BU 2006, 141.
+[6]
 Nota marginale modificata dal R 21.6.2005; in vigore dal 1.1.2005 - BU 2005, 200.
-
-7)
-
+[7]
 Art. modificato dal R 15.9.1999; in vigore dal 21.9.1999 - BU 1999, 227.
-
-8)
-
+[8]
 Cpv. modificato dal R 21.6.2005; in vigore dal 1.1.2005 - BU 2005, 200.
-
-9)
-
+[9]
 Art. modificato dal R 23.2.1999; in vigore dal 1.1.1999 - BU 1999, 64.
-
-10)
-
+[10]
 Art. modificato dal R 27.3.2007; in vigore dal 30.3.2007 - BU 2007, 129.
-
-11)
-
+[11]
 Cpv. introdotto dal R 12.6.2007; in vigore dal 15.6.2007 - BU 2007, 484.
-
-12)
-
+[12]
 Cpv. introdotto dal R 7.5.2002; in vigore dal 1.9.2002 - BU 2002, 105.
