@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "214.12.1"
 title: "Ausführungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/25111/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/25113/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5587"
 format: "pdf"
 ---
@@ -60,7 +60,7 @@ Staatsrat bezeichnet.
 Art. 3
 Beschwerdeinstanz
 Kantonale Beschwerdeinstanz (Art. 15 Abs. 1 Bst. c BewG) ist das
-Verwaltungsgericht.
+Kantonsgericht.
 Art. 4
 Zuständige Behörde nach Art. 15 Abs. 1 Bst. b BewG
 Die kantonale Behörde im Sinne von Artikel 15 Abs. 1 Bst. b BewG ist die
@@ -75,12 +75,14 @@ Einführungsgesetz zum Zivilgesetzbuch.
 Zivilprozess anwendbar. Artikel 27 BewG bleibt vorbehalten.
 Art. 6
 Strafgerichte
-1 Die sachliche Zuständigkeit (Art. 35 BewG) zum Entscheid über
+Die sachliche Zuständigkeit (Art. 35 BewG) zum Entscheid über
 Widerhandlungen gegen Bestimmungen des Bundesgesetzes (Art. 28 ff.
 BewG) richtet sich nach dem Gesetz über die Gerichtsorganisation.
 2 Für die Verfolgung dieser Widerhandlungen gelten die Bestimmungen
 der Strafprozessordnung. Artikel 35 Abs. 2 und 3 BewG bleiben
 vorbehalten.
+1
+
 II. Zusätzliche Bewilligungsgründe
 Art. 7
 Im Allgemeinen
@@ -130,8 +132,11 @@ einem Ort, zu dem sie aussergewöhnlich enge, schutzwürdige Beziehungen
 unterhält, solange diese andauern.
 2 Die Bestimmungen der Artikel 6, 10 und 11 BewV bleiben vorbehalten.
 Art. 11
+
 Ferienwohnungen und Apparthotels
+
 1 Einer bewilligungspflichtigen natürlichen Person kann bewilligt werden:
+
 a) ein Grundstück zu erwerben, das ihr als Ferienwohnung dient;
 b) eine Wohneinheit in einem Apparthotel zu erwerben.
 3
@@ -150,6 +155,7 @@ erwähnten Orten (Fremdenverkehrsorte) bewilligt.
 III. Einschränkungen der Gemeinden
 Art. 12
 1 Die Einschränkungen, welche die Gemeinden aufgrund von Artikel 13
+
 BewG einführen können, sind Gegenstand eines allgemeinverbindlichen
 Reglementes im Sinne des Gesetzes über die Gemeinden.
 2 Dieses Reglement muss der Direktion zur Genehmigung vorgelegt
@@ -160,13 +166,17 @@ Bau- und Raumplanungsamtes. Die Genehmigung betrifft nur die
 und dem Bundesamt für Justiz zugestellt werden.
 IV. Aufteilung des kantonalen Bewilligungskontingents
 Art. 13
+
 Fremdenverkehrsorte
+
 1 Der Staatsrat erstellt die Liste der Gemeinden, die als Orte gelten, in
+
 denen der Erwerb von Ferienwohnungen oder von Wohneinheiten in
 Apparthotels durch Personen im Ausland im Sinne von Artikel 9 Abs. 3
 BewG notwendig ist zur Förderung des Fremdenverkehrs.
 2 Diese Liste wird vom Staatsrat mindestens alle drei Jahre auf den
 neuesten Stand gebracht.
+
 Art. 14
 Aufteilung der Einheiten des Kontingents
 1 Der Staatsrat erstellt zuhanden der erstinstanzlichen Behörde eine
@@ -196,10 +206,15 @@ der zuständigen Behörde nach dem in den Artikeln 16 und folgende des
 vorliegenden Gesetzes vorgesehenen Verfahren erwerben.
 V. Bewilligungsverfahren
 Art. 16
+
 Bewilligungsgesuch
+
 1 Der Erwerber oder sein Bevollmächtigter reicht das Bewilligungsgesuch
+
 der erstinstanzlichen Behörde schriftlich ein.
+
 2 Auf das Gesuch wird nur eingetreten, wenn:
+
 a) der Entwurf des Vertrages, der Vorvertrag oder der endgültige Vertrag
 beigelegt wird;
 b) der Gesuchsteller darin die angerufenen Bewilligungsgründe genau
