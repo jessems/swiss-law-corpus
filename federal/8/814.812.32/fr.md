@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/499"
 title: "Ordonnance du DFI du 28 juin 2005 relative au permis pour l'emploi des pesticides en général (OPer-P)"
 short: "OPer-P"
 lang: "fr"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/499/20050801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-499-20050801-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/499/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-499-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance du DFI
 relative au permis pour l’emploi des pesticides en général
 (OPer-P)
-du 28 juin 2005 (Etat le 26 juillet 2005)
+du 28 juin 2005 (Etat le 1er janvier 2008)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 7, al. 3, 8, al. 3 et 4, 12, al. 3 et 4, et 23, al. 1, de l’ordonnance du
@@ -81,8 +81,9 @@ Protection de l'équilibre écologique
 Examen
 
 Art. 3
-1 L’examen doit permettre d’établir si les candidats possèdent les aptitudes et
-connaissances requises à l’annexe 1 pour obtenir un permis.
+1 L’examen doit permettre d’établir si les candidats possèdent les aptitudes et con-
+
+naissances requises à l’annexe 1 pour obtenir un permis.
 2 L’examen est réglementé à l’annexe 2.
 
 Section 3
@@ -97,9 +98,9 @@ formation professionnelle
 1 Est réputé équivalent au permis tout diplôme satisfaisant aux exigences de la pré-
 
 sente ordonnance.
-2 L’Office fédéral de la santé publique (OFSP) statue sur cette équivalence à la de-
+2 L’Office fédéral de la santé publique (OFSP) statue sur cette équivalence à la
 
-mande de l’école ou de l’institution de formation professionnelle concernée.
+demande de l’école ou de l’institution de formation professionnelle concernée.
 3 Le plan d’études et le règlement d’examen doivent être joints à la demande.
 4 Le diplôme attestant une formation reconnue équivalente a valeur de permis.
 
@@ -261,18 +262,16 @@ Emoluments
 
 Art. 13
 1 Les émoluments perçus pour les examens sont régis par l’annexe 2, ch. 6.
-2 Les émoluments perçus pour l’exécution des autres dispositions de la présente or-
+2 Les émoluments perçus pour l’exécution des autres dispositions de la présente
 
-donnance sont régis par l’ordonnance du 18 mai 2005 sur les émoluments relatifs
+ordonnance sont régis par l’ordonnance du 18 mai 2005 sur les émoluments relatifs
 aux produits chimiques3.
 
-Section 6
+Section 64
 
-Recours
+...
 
 Art. 14
-Les décisions rendues en vertu de la présente ordonnance peuvent faire l’objet d’un
-recours devant la commission de recours en matière de produits chimiques.
 
 Section 7
 
@@ -291,10 +290,13 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er août 2005.
 
 3
+4
 
 4
 
 RS 813.153.1
+Abrogée par le ch. V 12 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
 Permis pour l’emploi des pesticides en général
 
@@ -324,8 +326,7 @@ Effets
 Définir les termes suivants et leurs corrélations: local,
 systémique; aigu, chronique; réversible, irréversible;
 résorption, diffusion, métabolisme, élimination;
-mutagène, cancérogène, toxique pour la
-reproduction.
+mutagène, cancérogène, toxique pour la reproduction.
 
 1.3
 
@@ -450,11 +451,12 @@ Mesures de protection de l’environnement et de la santé
 
 3.1
 
-Etiquetage des proprié- Expliquer le système d’étiquetage, les symboles et
-tés dangereuses des
-indications de danger ainsi que la signification des
-produits chimiques
+Etiquetage des
+Expliquer le système d’étiquetage, les symboles et
+propriétés dangereuses indications de danger ainsi que la signification des
+des produits
 phrases R et S.
+chimiques
 
 3.2
 
@@ -544,7 +546,8 @@ produits et des procédés utilisés.
 Connaître les accidents majeurs en rapport avec
 les pesticides et les relations de cause à effet.
 
-3.13 Plan d’urgence et annonce d’urgence
+3.13 Plan d’urgence et
+annonce d’urgence
 
 Comprendre et appliquer les plans d’urgence et
 d’intervention; citer les services d’urgence et les
@@ -574,9 +577,9 @@ Définir la notion d’antidote à l’aide d’un exemple.
 
 814.812.32
 
-Protection de l'équilibre écologique
-
 4
+
+Protection de l'équilibre écologique
 
 Emploi et élimination appropriés
 
@@ -793,10 +796,10 @@ professionnelle en Suisse ou dans un pays membre de l’UE ou de l’AELE doit s
 1974 relative aux modalités des mesures transitoires dans le domaine des activités
 relevant du commerce et de la distribution des produits toxiques et des activités
 comportant l’utilisation professionnelle de ces produits, y compris les activités
-d’intermédiaires4.
+d’intermédiaires5.
 2. Est réputée expérience professionnelle suffisante l’exercice de l’activité considérée:
 
-4
+5
 
 12
 
