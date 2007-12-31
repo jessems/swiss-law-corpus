@@ -1,620 +1,356 @@
 ---
 jurisdiction: "UR"
 number: "10.5101"
-title: "GESETZ über den Natur- und Heimatschutz"
+title: "Gesetz über den Natur- und Heimatschutz"
 lang: "de"
-version: "1995-06-01"
-source: "https://www.lexfind.ch/tolv/87137/de"
+version: "2008-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/10.5101/versions/925/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17690"
-format: "pdf"
+format: "lexwork"
 ---
 
 10.5101
-GESETZ
-über den Natur- und Heimatschutz
-(vom 18. Oktober 1987; Stand am 1. Januar 2007)
+
+Gesetz<br>über den Natur- und Heimatschutz
+
+Vom 18.10.1987 (Stand 01.01.2008)
 
 Das Volk des Kantons Uri,
-gestützt auf Artikel 24 Buchstabe b der Kantonsverfassung 1 sowie auf Artikel 702 und 724 des Schweizerischen Zivilgesetzbuches 2
+
+gestützt auf Artikel 24 Buchstabe b der Kantonsverfassung (RB 1.1101) sowie auf Artikel 702 und 724 des Schweizerischen Zivilgesetzbuches (SR 210),
+
 beschliesst:
-1. Kapitel:
 
-GELTUNGSBEREICH UND ZWECK
+# 1 Geltungsbereich und Zweck
 
-Artikel 1
-1 Dieses Gesetz bezweckt, schützenswerte Landschaften, Erholungsräume
+###### Artikel 1
 
-und Ortsbilder, geschichtliche Stätten sowie Natur- und Kulturdenkmäler
-und deren Umgebung zu schonen, und, wo das Schutzinteresse überwiegt,
-zu erhalten.
-2 Darüber hinaus regelt das Gesetz den Schutz wildwachsender Pflanzen,
-deren Lebensraum und den Lebensraum freilebender Tiere.
-2. Kapitel:
+<sup>1</sup> Dieses Gesetz bezweckt, schützenswerte Landschaften, Erholungsräume und Ortsbilder, geschichtliche Stätten sowie Natur- und Kulturdenkmäler und deren Umgebung zu schonen, und, wo das Schutzinteresse überwiegt, zu erhalten.
 
-ALLGEMEINE VERHALTENSPFLICHTEN
+<sup>2</sup> Darüber hinaus regelt das Gesetz den Schutz wildwachsender Pflanzen, deren Lebensraum und den Lebensraum freilebender Tiere.
 
-Artikel 2
+# 2 Allgemeine Verhaltenspflichten
 
-Grundsatz
+###### Artikel 2 Grundsatz
 
-Jedermann hat Schutzobjekte im Sinne von Artikel 1 zu schonen und zum
-Lebensraum von Mensch, Tier und Pflanze Sorge zu tragen.
-Artikel 3
+<sup>1</sup> Jedermann hat Schutzobjekte im Sinne von Artikel 1 zu schonen und zum Lebensraum von Mensch, Tier und Pflanze Sorge zu tragen.
 
-Allgemeine Pflicht von Kanton und Gemeinden
+###### Artikel 3 Allgemeine Pflicht von Kanton und Gemeinden
 
-1 Der Kanton und die Gemeinden haben bei der Erfüllung ihrer Aufgaben
+<sup>1</sup> Der Kanton und die Gemeinden haben bei der Erfüllung ihrer Aufgaben auf den Naturschutz und den Heimatschutz Rücksicht zu nehmen.
 
-auf den Naturschutz und den Heimatschutz Rücksicht zu nehmen.
-2 Zu diesem Zweck können sie Schutzmassnahmen treffen und Bewilligun-
+<sup>2</sup> Zu diesem Zweck können sie Schutzmassnahmen treffen und Bewilligungen, Genehmigungen, Beiträge, Konzessionen und dergleichen an entsprechende Bedingungen und Auflagen knüpfen oder verweigern.
 
-gen, Genehmigungen, Beiträge, Konzessionen und dergleichen an entsprechende Bedingungen und Auflagen knüpfen oder verweigern.
+# 3 Schutzmassnahmen
 
-___________
-1
-2
+## 3.1 Voraussetzungen und Inhalt
 
-RB 1.1101
-SR 210
+###### Artikel 4 Voraussetzungen
 
-1
+<sup>1</sup> Schutzmassnahmen setzen voraus, dass das Objekt, das geschützt werden soll, schutzwürdig ist.
 
-10.5101
-3. Kapitel:
+<sup>2</sup> Schutzwürdig sind Objekte, die sich durch ihre Einmaligkeit, ihre Seltenheit oder ihr harmonisches Gesamtbild auszeichnen. Dabei sind auch der ökologische Stellenwert sowie die kulturelle, historische und wissenschaftliche Bedeutung der Objekte mitzuberücksichtigen.
 
-SCHUTZMASSNAHMEN
+<sup>3</sup> Bevor die zuständigen Behörden Eigentumsbeschränkungen verfügen, haben sie zu versuchen, das angestrebte Schutzziel auf freiwilligem Weg zu erreichen. Zu diesem Zweck können sie im Rahmen der verfügbaren Kredite Vereinbarungen treffen, Dienstbarkeiten begründen oder Schutzobjekte erwerben.
 
-1. Abschnitt:
+###### Artikel 5 Inhalt
 
-Voraussetzungen und Inhalt
+<sup>1</sup> Alle Schutzmassnahmen müssen:
 
-Artikel 4
+- a) das Schutzobjekt bezeichnen
+- b) die Schutzziele festlegen
+- c) die Schutzbestimmungen enthalten
 
-Voraussetzungen
+###### Artikel 6 Schutzobjekte: Gegenstand
 
-1 Schutzmassnahmen setzen voraus, dass das Objekt, das geschützt wer-
+<sup>1</sup> Schutzobjekte sind:
 
-den soll, schutzwürdig ist.
-2 Schutzwürdig sind Objekte, die sich durch ihre Einmaligkeit, ihre Selten-
+- a) Gebiete, die grössere Landflächen umfassen oder bauliche wie natürliche Gesamterscheinungen darstellen, deren Schutzwürdigkeit sich weniger aus dem Wert ihrer Bestandteile, als vielmehr aus deren Zusammenwirken zu einem charakteristischen Ganzen ergibt
+- b) Einzelobjekte, deren Schutzwürdigkeit sich aus ihrer Bedeutung ergibt
 
-heit oder ihr harmonisches Gesamtbild auszeichnen. Dabei sind auch der
-ökologische Stellenwert sowie die kulturelle, historische und wissenschaftliche Bedeutung der Objekte mitzuberücksichtigen.
-3 Bevor die zuständigen Behörden Eigentumsbeschränkungen verfügen, haben sie zu versuchen, das angestrebte Schutzziel auf freiwilligem Weg zu
-erreichen. Zu diesem Zweck können sie im Rahmen der verfügbaren
-Kredite Vereinbarungen treffen, Dienstbarkeiten begründen oder Schutzobjekte erwerben.
-Artikel 5
+<sup>2</sup> Als schutzwürdige Gebiete gelten namentlich Erholungsräume, wertvolle Ortsbilder, Fluss- und Seeufer, naturnahe Landschaften und wichtige Lebensräume für Tiere und Pflanzen.
 
-Inhalt
+<sup>3</sup> Zu den schutzwürdigen Einzelobjekten gehören neben Fahrnisgegenständen auch Natur- und Kulturdenkmäler, wie Gewässerpartien, einzelne Bäume und Baumbestände, Kleinbiotope und Aussichtspunkte sowie Baudenkmäler, einzelne Gebäudeteile, historische Stätten, archäologische Fundzonen und dergleichen. Wenn die Bedeutung des schutzwürdigen Objektes es rechtfertigt, kann auch dessen Umgebung unter Schutz gestellt werden.
 
-Alle Schutzmassnahmen müssen
-a) das Schutzobjekt bezeichnen,
-b) die Schutzziele festlegen,
-c) die Schutzbestimmungen enthalten.
-Artikel 6
+###### Artikel 7 Schutzobjekte: Gliederung
 
-Schutzobjekte
-a) Gegenstand
+<sup>1</sup> Die Schutzobjekte werden gegliedert in solche von:
 
-1 Schutzobjekte sind
+- a) nationaler Bedeutung
+- b) regionaler Bedeutung
+- c) lokaler Bedeutung
 
-a) Gebiete, die grössere Landflächen umfassen oder bauliche wie natürliche Gesamterscheinungen darstellen, deren Schutzwürdigkeit sich weniger aus dem Wert ihrer Bestandteile, als vielmehr aus deren Zusammenwirken zu einem charakteristischen Ganzen ergibt;
-b) Einzelobjekte, deren Schutzwürdigkeit sich aus ihrer Bedeutung ergibt.
-2 Als schutzwürdige Gebiete gelten namentlich Erholungsräume, wertvolle
-Ortsbilder, Fluss- und Seeufer, naturnahe Landschaften und wichtige Lebensräume für Tiere und Pflanzen.
-3 Zu den schutzwürdigen Einzelobjekten gehören neben Fahrnisgegenständen auch Natur- und Kulturdenkmäler, wie Gewässerpartien, einzelne Bäume und Baumbestände, Kleinbiotope und Aussichtspunkte sowie Baudenkmäler, einzelne Gebäudeteile, historische Stätten, archäologische Fundzonen und dergleichen. Wenn die Bedeutung des schutzwürdigen Objektes es
-rechtfertigt, kann auch dessen Umgebung unter Schutz gestellt werden.
-2
+###### Artikel 8 Schutzziele
 
-10.5101
-Artikel 7
+<sup>1</sup> Die Schutzziele sind nach dem Zweck dieses Gesetzes auszurichten.
 
-b) Gliederung
+###### Artikel 9 Schutzbestimmungen
 
-Die Schutzobjekte werden gegliedert in solche von
-a) nationaler Bedeutung,
-b) regionaler Bedeutung,
-c) lokaler Bedeutung.
-Artikel 8
+<sup>1</sup> Die Schutzbestimmungen enthalten Rechte und Pflichten sowie Eigentumsbeschränkungen, die erforderlich und geeignet sind, um die Schutzziele zu erreichen. Sie müssen verhältnismässig sein.
 
-Schutzziele
+<sup>2</sup> Das Enteignungsrecht bleibt als äusserste Schutzmassnahme vorbehalten.
 
-Die Schutzziele sind nach dem Zweck dieses Gesetzes auszurichten.
-Artikel 9
+## 3.2 Erlass von Schutzmassnahmen
 
-Schutzbestimmungen
+###### Artikel 10 Zuständigkeit
 
-1 Die
+<sup>1</sup> Schutzmassnahmen für Schutzobjekte von nationaler und regionaler Bedeutung erlässt der Regierungsrat, solche für Schutzobjekte von lokaler Bedeutung die betreffende Gemeinde.
 
-Schutzbestimmungen enthalten Rechte und Pflichten sowie Eigentumsbeschränkungen, die erforderlich und geeignet sind, um die Schutzziele zu erreichen. Sie müssen verhältnismässig sein.
-2 Das Enteignungsrecht bleibt als äusserste Schutzmassnahme vorbehalten.
-2. Abschnitt:
+<sup>2</sup> Ist streitig, ob einem Schutzobjekt nationale, regionale oder lokale Bedeutung zukommt, entscheidet der Regierungsrat.
 
-Erlass von Schutzmassnahmen
+<sup>3</sup> Unterlässt es eine Gemeinde, für Schutzobjekte von lokaler Bedeutung rechtzeitig genügende Schutzmassnahmen zu treffen, werden solche vom Regierungsrat angeordnet, nachdem er die Gemeinde angehört hat. Die so getroffenen Schutzmassnahmen gelten als solche der betreffenden Gemeinde.
 
-Artikel 10
+###### Artikel 11 Verfahren
 
-Zuständigkeit
+<sup>1</sup> Schutzmassnahmen für ein Gebiet sind nach den Vorschriften des Baugesetzes (RB 40.1111) über den Erlass von Quartierplänen oder als Bestandteil eines Zonenplanes zu treffen.
 
-1 Schutzmassnahmen für Schutzobjekte von nationaler und regionaler Be-
+<sup>2</sup> Schutzmassnahmen für einzelne Objekte werden durch Verfügung nach der Verordnung über die Verwaltungsrechtspflege (RB 2.2345) getroffen. \*
 
-deutung erlässt der Regierungsrat, solche für Schutzobjekte von lokaler Bedeutung die betreffende Gemeinde.
-2 Ist streitig, ob einem Schutzobjekt nationale, regionale oder lokale Bedeutung zukommt, entscheidet der Regierungsrat.
-3 Unterlässt es eine Gemeinde, für Schutzobjekte von lokaler Bedeutung
-rechtzeitig genügende Schutzmassnahmen zu treffen, werden solche vom
-Regierungsrat angeordnet, nachdem er die Gemeinde angehört hat. Die so
-getroffenen Schutzmassnahmen gelten als solche der betreffenden
-Gemeinde.
-Artikel 11
+<sup>3</sup> Bis das Verfahren rechtskräftig abgeschlossen ist, können Schutzmassnahmen für zwei Jahre vorsorglich wirksam erklärt werden. Die vorsorgliche Wirkung kann längstens um ein Jahr verlängert werden.
 
-Verfahren
+###### Artikel 12 Anmerkung im Grundbuch
 
-1 Schutzmassnahmen für ein Gebiet sind nach den Vorschriften des Bauge-
+<sup>1</sup> Schutzmassnahmen, die nicht Fahrnis betreffen, sind mit den für sie geltenden Schutzzielen und Schutzbestimmungen als öffentlich-rechtliche Eigentumsbeschränkungen im Sinne von Artikel 962 des Schweizerischen Zivilgesetzbuches im Grundbuch anzumerken.
 
-setzes 3 über den Erlass von Quartierplänen oder als Bestandteil eines Zonenplanes zu treffen.
-2 Schutzmassnahmen für einzelne Objekte werden durch Verfügung nach
-der Verordnung über die Verwaltungsrechtspflege 4 getroffen. 5
-___________
-3
-4
-5
+## 3.3 Wirkung der Schutzmassnahmen
 
-RB 40.1111
-RB 2.2345
-Fassung gemäss LRB vom 23. März 1994, in Kraft seit 1. Juni 1995
+###### Artikel 13 Bewilligungspflicht
 
-3
+<sup>1</sup> Massnahmen, die ein Schutzobjekt nachhaltig verändern, sind bewilligungspflichtig.
 
-10.5101
-3 Bis das Verfahren rechtskräftig abgeschlossen ist, können Schutzmass-
+<sup>2</sup> Die Bewilligung ist zu erteilen, wenn die angestrebten Massnahmen den Schutzzielen und den Schutzbestimmungen für das betreffende Schutzobjekt nicht widersprechen und keine anderen Vorschriften des eidgenössischen und kantonalen Rechts verletzen.
 
-nahmen für zwei Jahre vorsorglich wirksam erklärt werden. Die vorsorgliche
-Wirkung kann längstens um ein Jahr verlängert werden.
-Artikel 12
+###### Artikel 14 Bewilligungsverfahren
 
-Anmerkung im Grundbuch
+<sup>1</sup> Betrifft die beabsichtigte Massnahme ein Schutzobjekt von nationaler oder von regionaler Bedeutung, erteilt der Regierungsrat die Bewilligung, andernfalls die Gemeinde.
 
-Schutzmassnahmen, die nicht Fahrnis betreffen, sind mit den für sie geltenden Schutzzielen und Schutzbestimmungen als öffentlich-rechtliche Eigentumsbeschränkungen im Sinne von Artikel 962 des Schweizerischen Zivilgesetzbuches 6 im Grundbuch anzumerken.
-3. Abschnitt:
+<sup>2</sup> Bewilligungen der Gemeinde sind der zuständigen Direktion[^1] mitzuteilen. Dieser steht das Recht zu, den Entscheid beim Regierungsrat mit Verwaltungsbeschwerde anzufechten.
 
-Wirkung der Schutzmassnahmen
+###### Artikel 15 Entschädigungsanspruch
 
-Artikel 13
+<sup>1</sup> Die als Schutzmassnahmen erlassenen Eigentumsbeschränkungen begründen einen Anspruch auf Entschädigung, wenn sie in ihrer Wirkung einer Enteignung gleichkommen.
 
-Bewilligungspflicht
+<sup>2</sup> Entschädigungen, die für Schutzmassnahmen zu leisten sind, gehen zu Lasten des Kantons oder der Gemeinde, je nachdem, wer die Massnahme getroffen hat.
 
-1 Massnahmen,
+###### Artikel 16 Heimschlagsrecht
 
-die ein Schutzobjekt nachhaltig verändern, sind bewilligungspflichtig.
-2 Die Bewilligung ist zu erteilen, wenn die angestrebten Massnahmen den
-Schutzzielen und den Schutzbestimmungen für das betreffende Schutzobjekt nicht widersprechen und keine anderen Vorschriften des eidgenössischen und kantonalen Rechts verletzen.
-Artikel 14
+<sup>1</sup> Der Eigentümer des unter Schutz gestellten Objektes kann verlangen, dass es vom Gemeinwesen, das die Schutzmassnahme getroffen hat, erworben werde, wenn ihn die Schutzverfügung wie eine Enteignung trifft. Der Erwerbspreis entspricht der Enteignungsentschädigung, die nach den Regeln des Enteignungsverfahrens (RB 3.3211) zu ermitteln ist.
 
-Bewilligungsverfahren
+## 3.4 Schutzverzeichnisse
 
-1 Betrifft die beabsichtigte Massnahme ein Schutzobjekt von nationaler oder
+###### Artikel 17 Kantonales Schutzinventar: Inhalt
 
-von regionaler Bedeutung, erteilt der Regierungsrat die Bewilligung, andernfalls die Gemeinde.
-2 Bewilligungen der Gemeinde sind der zuständigen Direktion 7 mitzuteilen.
-Dieser steht das Recht zu, den Entscheid beim Regierungsrat mit Verwaltungsbeschwerde anzufechten.
-Artikel 15
+<sup>1</sup> Der Regierungsrat erlässt ein kantonales Inventar jener Schutzobjekte, die er als schutzwürdig erachtet.
 
-Entschädigungsanspruch
+<sup>2</sup> Schutzobjekte, die in einem vom Bund erlassenen Inventar aufgeführt sind, gelten ohne weiteres als Bestandteil des kantonalen Inventars und sind im kantonalen Verzeichnis aufzunehmen.
 
-1 Die
+<sup>3</sup> Das kantonale Schutzinventar ist nicht abschliessend. Es kann jederzeit ergänzt oder geändert werden.
 
-als Schutzmassnahmen erlassenen Eigentumsbeschränkungen begründen einen Anspruch auf Entschädigung, wenn sie in ihrer Wirkung einer
-Enteignung gleichkommen.
-2 Entschädigungen, die für Schutzmassnahmen zu leisten sind, gehen zu
-Lasten des Kantons oder der Gemeinde, je nachdem, wer die Massnahme
-getroffen hat.
+###### Artikel 18 Kantonales Schutzinventar: Verfahren
 
-___________
-6
-7
+<sup>1</sup> Bevor ein Schutzobjekt in das kantonale Schutzinventar aufgenommen oder daraus gestrichen wird, sind der Eigentümer und die betreffende Gemeinde anzuhören. Schutzobjekte, die in einem Bundesinventar aufgeführt sind, werden jedoch ohne weiteres in das kantonale Schutzinventar aufgenommen.
 
-SR 210
-Volkswirtschaftsdirektion, vgl. Art. 1 und Art. 6 Organisationsreglement (RB 2.3322)
+<sup>2</sup> Das kantonale Schutzinventar und dessen Änderungen sind im Amtsblatt zu veröffentlichen.
 
-4
+###### Artikel 19 Kantonales Schutzinventar: Wirkung
 
-10.5101
-Artikel 16
+<sup>1</sup> Das Schutzinventar hat hinweisenden Charakter.
 
-Heimschlagsrecht
+<sup>2</sup> Es dient den zuständigen Behörden als Grundlage, um allfällige Schutzmassnahmen nach diesem Gesetz zu treffen.
 
-Der Eigentümer des unter Schutz gestellten Objektes kann verlangen, dass
-es vom Gemeinwesen, das die Schutzmassnahme getroffen hat, erworben
-werde, wenn ihn die Schutzverfügung wie eine Enteignung trifft. Der Erwerbspreis entspricht der Enteignungsentschädigung, die nach den Regeln
-des Enteignungsverfahrens 8 zu ermitteln ist.
-4. Abschnitt:
+<sup>3</sup> Soll ein Schutzobjekt, das zwar im Schutzinventar enthalten ist, für das aber keine Schutzmassnahmen getroffen worden sind, nachhaltig verändert werden, hat die Gemeinde das der zuständigen Direktion[^2] vor der Veränderung des Schutzobjektes zu melden.
 
-Schutzverzeichnisse
+###### Artikel 20 Verzeichnis der Schutzmassnahmen
 
-Artikel 17
+<sup>1</sup> Die zuständige Direktion[^3] führt ein Verzeichnis aller rechtskräftigen Schutzmassnahmen. Sie veröffentlicht das Verzeichnis und dessen Änderungen im Amtsblatt.
 
-Kantonales Schutzinventar
-a) Inhalt
+<sup>2</sup> Die Gemeinden melden der zuständigen Direktion[^4] unverzüglich die Schutzmassnahmen, die sie getroffen haben.
 
-1 Der Regierungsrat erlässt ein kantonales Inventar jener Schutzobjekte, die
+## 3.5 Historische Funde
 
-er als schutzwürdig erachtet.
-die in einem vom Bund erlassenen Inventar aufgeführt
-sind, gelten ohne weiteres als Bestandteil des kantonalen Inventars und
-sind im kantonalen Verzeichnis aufzunehmen.
-3 Das kantonale Schutzinventar ist nicht abschliessend. Es kann jederzeit
-ergänzt oder geändert werden.
-2 Schutzobjekte,
+###### Artikel 21 Bewilligungs- und Anzeigepflicht
 
-Artikel 18
+<sup>1</sup> Ausgrabungen von historisch und naturwissenschaftlich bedeutsamen Objekten bedürfen der Bewilligung der zuständigen Direktion[^5], welche die entsprechenden Bedingungen und Auflagen aufstellt.
 
-b) Verfahren
+<sup>2</sup> Wissenschaftliche Funde im Sinne von Artikel 724 ZGB sind der zuständigen Direktion[^6] sofort anzuzeigen. Der Fundort darf nicht verändert werden, bis er sachverständig untersucht worden ist. Der Regierungsrat trifft die erforderlichen Entscheidungen.
 
-1 Bevor
+# 4 Organisation
 
-ein Schutzobjekt in das kantonale Schutzinventar aufgenommen
-oder daraus gestrichen wird, sind der Eigentümer und die betreffende Gemeinde anzuhören. Schutzobjekte, die in einem Bundesinventar aufgeführt
-sind, werden jedoch ohne weiteres in das kantonale Schutzinventar aufgenommen.
-2 Das kantonale Schutzinventar und dessen Änderungen sind im Amtsblatt
-zu veröffentlichen.
-Artikel 19
+###### Artikel 22 Gemeinde
 
-c) Wirkung
+<sup>1</sup> Die Gemeinde trägt die Verantwortung für einen wirksamen Natur- und Heimatschutz, soweit es sich um Schutzobjekte von lokaler Bedeutung handelt.
 
-1 Das Schutzinventar hat hinweisenden Charakter.
-2 Es dient den zuständigen Behörden als Grundlage, um allfällige Schutz-
+<sup>2</sup> Für Schutzobjekte von regionaler und nationaler Bedeutung kann sie dem Regierungsrat Schutzmassnahmen beantragen.
 
-massnahmen nach diesem Gesetz zu treffen.
-3 Soll ein Schutzobjekt, das zwar im Schutzinventar enthalten ist, für das
+<sup>3</sup> Wo dieses Gesetz die Gemeinden zuständig erklärt, ist der Gemeinderat berechtigt und verpflichtet, zu handeln. Die Gemeindesatzung kann hiefür ein anderes Gemeindeorgan bestimmen.
 
-aber keine Schutzmassnahmen getroffen worden sind, nachhaltig verändert
-werden, hat die Gemeinde das der zuständigen Direktion 9 vor der Veränderung des Schutzobjektes zu melden.
+###### Artikel 23 Regierungsrat
 
-___________
-8
-9
+<sup>1</sup> Der Regierungsrat ist oberste Aufsichtsbehörde im Bereich des Natur- und Heimatschutzes.
 
-RB 3.3211
-Volkswirtschaftsdirektion, vgl. Art. 1 und Art. 6 Organisationsreglement (RB 2.3322)
+<sup>2</sup> Er ist verantwortlich für Schutzobjekte von regionaler und nationaler Bedeutung.
 
-5
+<sup>3</sup> Der Regierungsrat ist die zuständige kantonale Behörde im Sinne der Bundesgesetzgebung über den Natur- und Heimatschutz (SR 451.1).
 
-10.5101
-Artikel 20
+###### Artikel 24 Zuständige Direktion
 
-Verzeichnis der Schutzmassnahmen
+<sup>1</sup> Die zuständige Direktion[^7] übt die unmittelbare Aufsicht aus über den Natur- und Heimatschutz in den Gemeinden.
 
-zuständige Direktionf 10 führt ein Verzeichnis aller rechtskräftigen
-Schutzmassnahmen. Sie veröffentlicht das Verzeichnis und dessen Änderungen im Amtsblatt.
-2 Die Gemeinden melden der zuständigen Direktion 11 unverzüglich die
-Schutzmassnahmen, die sie getroffen haben.
-1 Die
+<sup>2</sup> Sie sorgt für die Koordination der Schutzmassnahmen, die mehrere Gemeinden berühren, sowie für die Verbindung und Zusammenarbeit mit den eidgenössischen und kantonalen Amtsstellen und Kommissionen für Natur- und Heimatschutz.
 
-5. Abschnitt:
+<sup>3</sup> Die zuständige Direktion[^8] beantragt dem Regierungsrat jene Schutzmassnahmen, für die er zuständig ist.
 
-Historische Funde
+###### Artikel 25 Kantonale Natur- und Heimatschutzkommission
 
-Artikel 21
+<sup>1</sup> Der Regierungsrat bestellt als beratendes Organ die kantonale Natur- und Heimatschutzkommission, die aus mindestens sieben Mitgliedern besteht.
 
-Bewilligungs- und Anzeigepflicht
+<sup>2</sup> Er bezeichnet den Präsidenten. Im übrigen konstituiert sich die Kommission selbst. Die zuständige Direktion[^9] führt das Sekretariat.
 
-1 Ausgrabungen von historisch und naturwissenschaftlich bedeutsamen Ob-
+<sup>3</sup> Die kantonale Natur- und Heimatschutzkommission wirkt mit bei der Aufklärung, Information und Förderung des Verständnisses für die Belange des Natur- und Heimatschutzes. Sie berät den Regierungsrat, die zuständige Direktion[^10] und die Gemeinden in Fragen des Natur- und Heimatschutzes. Soweit tunlich und möglich kann sie auch Private beraten.
 
-jekten bedürfen der Bewilligung der zuständigen Direktion 12 , welche die entsprechenden Bedingungen und Auflagen aufstellt.
-2 Wissenschaftliche Funde im Sinne von Artikel 724 ZGB 13 sind der zuständigen Direktion 14 sofort anzuzeigen. Der Fundort darf nicht verändert werden, bis er sachverständig untersucht worden ist. Der Regierungsrat trifft die
-erforderlichen Entscheidungen.
-4. Kapitel:
+###### Artikel 26 Gemeinsame Bestimmung
 
-ORGANISATION
+<sup>1</sup> Das Gemeinwesen und die Organe des Natur- und Heimatschutzes unterstützen sich gegenseitig im Bestreben, den Zweck dieses Gesetzes zu erreichen.
 
-Artikel 22
+<sup>2</sup> Sie fördern das Verständnis für den Natur- und Heimatschutz.
 
-Gemeinde
+<sup>3</sup> Besondere Anstrengungen sind darauf zu richten, bei der Jugend den Sinn für die Natur- und Kulturwerte zu wecken.
 
-1 Die
+# 5 Pflanzenschutz
 
-Gemeinde trägt die Verantwortung für einen wirksamen Natur- und
-Heimatschutz, soweit es sich um Schutzobjekte von lokaler Bedeutung handelt.
-2 Für Schutzobjekte von regionaler und nationaler Bedeutung kann sie dem
-Regierungsrat Schutzmassnahmen beantragen.
-3 Wo dieses Gesetz die Gemeinden zuständig erklärt, ist der Gemeinderat
-berechtigt und verpflichtet, zu handeln. Die Gemeindesatzung kann hiefür
-ein anderes Gemeindeorgan bestimmen.
-Artikel 23
+###### Artikel 27 Geschützte Pflanzen
 
-Regierungsrat
+<sup>1</sup> Im Rahmen des Bundesrechts bezeichnet der Regierungsrat die geschützten Pflanzenarten und Pflanzengesellschaften (RB 10.5121).
 
-1 Der Regierungsrat ist oberste Aufsichtsbehörde im Bereich des Natur- und
+<sup>2</sup> Er erlässt Ausführungsbestimmungen[^11], trifft die erforderlichen Schutzanordnungen und sorgt dafür, dass die geschützten Pflanzenarten in geeigneter Weise veröffentlicht werden.
 
-Heimatschutzes.
-2 Er ist verantwortlich für Schutzobjekte von regionaler und nationaler Be-
+###### Artikel 28 Verhaltensregeln
 
-deutung.
-___________
-10
+<sup>1</sup> Es ist verboten, geschützte Pflanzen zu pflücken, auszureissen oder auszugraben, sofern sie nicht künstlich gepflanzt worden sind. Vorschriften des Bundesrechts (SR 451451.1) bleiben vorbehalten.
 
-Volkswirtschaftsdirektion, vgl. Art. 1 und Art. 6 Organisationsreglement (RB 2.3322)
-Volkswirtschaftsdirektion, vgl. Art. 1 und Art. 6 Organisationsreglement (RB 2.3322)
-12
-Volkswirtschaftsdirektion, vgl. Art. 1 und Art. 6 Organisationsreglement (RB 2.3322)
-13
-SR 210
-14
-Volkswirtschaftsdirektion, vgl. Art. 1 und Art. 6 Organisationsreglement (RB 2.3322)
-11
+###### Artikel 29 Überwachung
 
-6
+<sup>1</sup> Polizeibeamte, Wildhüter, Fischereiaufseher, Forstpersonal sowie mit speziellem Ausweis versehene Beauftragte haben darüber zu wachen, dass die Bestimmungen über den Pflanzenschutz eingehalten werden.
 
-10.5101
-3 Der
+<sup>2</sup> Übertretungen haben sie der Polizei anzuzeigen.
 
-Regierungsrat ist die zuständige kantonale Behörde im Sinne der
-Bundesgesetzgebung über den Natur- und Heimatschutz 15 .
+# 6 Finanzielle Bestimmungen
 
-Artikel 24
+###### Artikel 30 \* Kantonsbeiträge
 
-Zuständige Direktion
+<sup>1</sup> Um die Ziele dieses Gesetzes zu erreichen, kann der Kanton den Gemeinden und Privaten finanzielle Beiträge leisten oder mit ihnen Programmvereinbarungen abschliessen.
 
-1 Die zuständige Direktion 16 übt die unmittelbare Aufsicht aus über den Na-
+<sup>2</sup> Die Höhe der Beiträge richtet sich nach der Bedeutung der Schutzobjekte.
 
-tur- und Heimatschutz in den Gemeinden.
-2 Sie sorgt für die Koordination der Schutzmassnahmen, die mehrere Gemeinden berühren, sowie für die Verbindung und Zusammenarbeit mit den
-eidgenössischen und kantonalen Amtsstellen und Kommissionen für Naturund Heimatschutz.
-3 Die
-zuständige Direktion 17 beantragt dem Regierungsrat jene
-Schutzmassnahmen, für die er zuständig ist.
-Artikel 25
+<sup>3</sup> Wenn deren besondere Leistungen es rechtfertigen, kann der Kanton private Natur- und Heimatschutzorganisationen finanziell unterstützen.
 
-Kantonale Natur- und Heimatschutzkommission
+<sup>4</sup> Kredite für solche Beiträge unterstehen den Finanzkompetenzen der Kantonsverfassung und den Bestimmungen der Finanzhaushaltsverordnung (RB 3.2111), sofern sie nicht aus dem Natur- und Heimatschutzfonds oder im Rahmen von Programmvereinbarungen geleistet werden.
 
-1 Der Regierungsrat bestellt als beratendes Organ die kantonale Natur- und
+<sup>5</sup> Entfällt der Schutzzweck oder wird der Zweck der Schutzmassnahme nachträglich vereitelt, sind die Kantonsbeiträge zurückzuerstatten. In Härtefällen kann der Regierungsrat davon ganz oder teilweise absehen.
 
-Heimatschutzkommission, die aus mindestens sieben Mitgliedern besteht.
-2 Er bezeichnet den Präsidenten. Im übrigen konstituiert sich die Kommissi-
+###### Artikel 31 Natur- und Heimatschutzfonds
 
-on selbst. Die zuständige Direktion 18 führt das Sekretariat.
-3 Die kantonale Natur- und Heimatschutzkommission wirkt mit bei der Aufklärung, Information und Förderung des Verständnisses für die Belange des
-Natur- und Heimatschutzes. Sie berät den Regierungsrat, die zuständige Direktion 19 und die Gemeinden in Fragen des Natur- und Heimatschutzes. Soweit tunlich und möglich kann sie auch Private beraten.
-Artikel 26
+<sup>1</sup> Zur Förderung des Natur- und Heimatschutzes äufnet der Kanton einen Natur- und Heimatschutzfonds.
 
-Gemeinsame Bestimmung
+<sup>2</sup> Leistungen Dritter, die zwar für die Belange des Natur- und Heimatschutzes, nicht aber für bestimmte Schutzmassnahmen erbracht werden, sind in den Natur- und Heimatschutzfonds zu legen.
 
-1 Das Gemeinwesen und die Organe des Natur- und Heimatschutzes unter-
+<sup>3</sup> Der Regierungsrat verfügt über die Mittel des Fonds.
 
-stützen sich gegenseitig im Bestreben, den Zweck dieses Gesetzes zu
-erreichen.
-2 Sie fördern das Verständnis für den Natur- und Heimatschutz.
-3 Besondere Anstrengungen sind darauf zu richten, bei der Jugend den
-Sinn für die Natur- und Kulturwerte zu wecken.
+# 7 Rechtsschutz, Verwaltungszwang, Strafen
 
-___________
-15
+###### Artikel 32 Rechtsschutz
 
-SR 451; SR 451.1
-Volkswirtschaftsdirektion, vgl. Art. 1 und Art. 6 Organisationsreglement (RB 2.3322)
-17
-Volkswirtschaftsdirektion, vgl. Art. 1 und Art. 6 Organisationsreglement (RB 2.3322)
-18
-Volkswirtschaftsdirektion, vgl. Art. 1 und Art. 6 Organisationsreglement (RB 2.3322)
-19
-Volkswirtschaftsdirektion, vgl. Art. 1 und Art. 6 Organisationsreglement (RB 2.3322)
-16
+<sup>1</sup> Vorbehältlich besonderer Bestimmungen richtet sich der Rechtsschutz gegen Verfügungen und Anordnungen aufgrund dieses Gesetzes nach der Verordnung über die Verwaltungsrechtspflege (RB 2.2345). \*
 
-7
+<sup>2</sup> Soweit gegen Schutzmassnahmen nach Artikel 11 Absatz 1 Einsprache, Verwaltungsbeschwerde oder Verwaltungsgerichtsbeschwerde zulässig ist, steht das Einsprache- und Beschwerderecht auch kantonalen Natur- und Heimatschutzorganisationen zu, welche als juristische Person mit Sitz im Kanton Uri sich statutengemäss zur Hauptsache dem Natur- und Heimatschutz widmen und mindestens zehn Jahre vor der Einreichung der Einsprache oder der Beschwerde gegründet wurden. \*
 
-10.5101
-5. Kapitel:
+<sup>3</sup> Für das Verfahren bei Enteignungen gelten die Bestimmungen des Gesetzes über die Enteignung (RB 3.3211).
 
-PFLANZENSCHUTZ
+###### Artikel 33 Verwaltungszwang
 
-Artikel 27
+<sup>1</sup> Bei tatsächlichen oder drohenden Widerhandlungen gegen rechtskräftige Schutzmassnahmen sind die notwendigen Zwangsmassnahmen zu treffen.
 
-Geschützte Pflanzen
+<sup>2</sup> Zulässig sind insbesondere Einstellungsverfügungen, bei Fahrnisgegenständen auch Beschlagnahmeverfügungen, und Verfügungen, den rechtmässigen Zustand wieder herzustellen.
 
-1 Im Rahmen des Bundesrechts bezeichnet der Regierungsrat die geschütz-
+<sup>3</sup> Zuständig hiefür ist die Gemeinde oder der Regierungsrat, je nachdem, wer die verletzte oder bedrohte Schutzmassnahme getroffen hat.
 
-ten Pflanzenarten und Pflanzengesellschaften 20 .
-2 Er erlässt Ausführungsbestimmungen 21 , trifft die erforderlichen Schutzanordnungen und sorgt dafür, dass die geschützten Pflanzenarten in geeigneter Weise veröffentlicht werden.
-Artikel 28
+<sup>4</sup> In dringlichen Fällen kann die zuständige Direktion[^12] solche Verfügungen erlassen.
 
-Verhaltensregeln
+<sup>5</sup> Im übrigen richten sich die Massnahmen des Verwaltungszwangs nach der Verordnung über die Verwaltungsrechtspflege (RB 2.2345). \*
 
-Es ist verboten, geschützte Pflanzen zu pflücken, auszureissen oder auszugraben, sofern sie nicht künstlich gepflanzt worden sind. Vorschriften des
-Bundesrechts 22 bleiben vorbehalten.
-Artikel 29
+###### Artikel 34 Strafen
 
-Überwachung
+<sup>1</sup> Mit Busse bis zu 5'000 Franken wird bestraft, wer vorsätzlich oder grobfahrlässig:
 
-1 Polizeibeamte, Wildhüter, Fischereiaufseher, Forstpersonal sowie mit spe-
+- a) Schutzmassnahmen zuwiderhandelt
+- b) die Bestimmungen über den Pflanzenschutz missachtet
+- c) die Bewilligungs- und Anzeigepflicht nach Artikel 21 verletzt
 
-ziellem Ausweis versehene Beauftragte haben darüber zu wachen, dass die
-Bestimmungen über den Pflanzenschutz eingehalten werden.
-2 Übertretungen haben sie der Polizei anzuzeigen.
-6. Kapitel:
+<sup>2</sup> Das Verfahren richtet sich nach den Bestimmungen über die kantonale Strafrechtspflege.
 
-FINANZIELLE BESTIMMUNGEN
+# 8 Schlussbestimmungen
 
-Artikel 30
+###### Artikel 35 Vollzug
 
-Kantonsbeiträge
+<sup>1</sup> Der Vollzug dieses Gesetzes obliegt dem Regierungsrat.
 
-1 Um die Ziele dieses Gesetzes zu erreichen, kann der Kanton den Gemein-
+###### Artikel 36 Aufhebung und Änderung bisherigen Rechts
 
-den und Privaten finanzielle Beiträge leisten.
-2 Die Höhe der Beiträge richtet sich nach der Bedeutung der Schutzobjekte.
+<sup>1</sup> Die Verordnung vom 30. Dezember 1963 betreffend Natur- und Heimatschutz, Erhaltung der Altertümer und Kunstdenkmäler und Förderung zeitgenössischer Kunst wird aufgehoben.
 
-Handelt es sich um Beiträge an Gemeinden, ist die Finanzkraft der Gemeinde angemessen mitzuberücksichtigen.
-3 Wenn deren besondere Leistungen es rechtfertigen, kann der Kanton private Natur- und Heimatschutzorganisationen finanziell unterstützen.
-4 Kredite für solche Beiträge unterstehen den Finanzkompetenzen der Kanund
-den
-Bestimmungen
-der
-tonsverfassung 23
-Finanzhaushaltsverordnung 24 , sofern sie nicht aus dem Natur- und
-Heimatschutzfonds geleistet werden.
-___________
-20
+<sup>2</sup> ...[^13].
 
-RB 10.5121
-Volkswirtschaftsdirektion, vgl. Art. 1 und Art. 6 Organisationsreglement (RB 2.3322)
-22
-SR 451; 451.1
-23
-RB 1.1101
-24
-RB 3.2111
-21
+###### Artikel 37 Übergangsbestimmungen
 
-8
+<sup>1</sup> Das Verzeichnis der Schutzobjekte vom 22. Oktober 1979[^14] gilt als kantonales Schutzinventar nach Artikel 17.
 
-10.5101
-5 Entfällt
+<sup>2</sup> Die zuständige Direktion[^15] hat das Verzeichnis der Schutzmassnahmen nach Artikel 20 spätestens ein Jahr nach Inkrafttreten dieses Gesetzes zu erstellen.
 
-der Schutzzweck oder wird der Zweck der Schutzmassnahme
-nachträglich vereitelt, sind die Kantonsbeiträge zurückzuerstatten. In Härtefällen kann der Regierungsrat davon absehen.
-Artikel 31
+<sup>3</sup> Schutzmassnahmen nach altem Recht bleiben gültig, wenn sie innert drei Jahren seit dem Inkrafttreten dieses Gesetzes dem neuen Recht angepasst werden.
 
-Natur- und Heimatschutzfonds
+###### Artikel 38 Inkrafttreten
 
-1 Zur Förderung des Natur- und Heimatschutzes äufnet der Kanton einen
+<sup>1</sup> Dieses Gesetz tritt am 1. Januar 1988 in Kraft.
 
-Natur- und Heimatschutzfonds.
-2 Leistungen Dritter, die zwar für die Belange des Natur- und Heimatschut-
+<sup>2</sup> Artikel 12 ist vom Bundesrat zu genehmigen[^16].
 
-zes, nicht aber für bestimmte Schutzmassnahmen erbracht werden, sind in
-den Natur- und Heimatschutzfonds zu legen.
-3 Der Regierungsrat verfügt über die Mittel des Fonds.
-7. Kapitel:
+AB 28.08.1987
 
-RECHTSSCHUTZ, VERWALTUNGSZWANG, STRAFEN
+# Änderungstabelle - Nach Beschluss
 
-Artikel 32
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 18.10.1987 | 01.01.1988 | Erlass | Erstfassung | AB 28.08.1987 |
+| 17.05.1992 | 01.06.1995 | Artikel 32 Abs. 2 | geändert | AB 16.04.1992 |
+| 23.03.1994 | 01.06.1995 | Artikel 11 Abs. 2 | geändert | AB 08.04.1994 |
+| 23.03.1994 | 01.06.1995 | Artikel 32 Abs. 1 | geändert | AB 08.04.1994 |
+| 23.03.1994 | 01.06.1995 | Artikel 33 Abs. 5 | geändert | AB 08.04.1994 |
+| 25.11.2007 | 01.01.2008 | Artikel 30 | totalrevidiert | AB 19.10.2007 |
 
-Rechtsschutz
+# Änderungstabelle - Nach Artikel
 
-1 Vorbehältlich besonderer Bestimmungen richtet sich der Rechtsschutz ge-
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 18.10.1987 | 01.01.1988 | Erstfassung | AB 28.08.1987 |
+| Artikel 11 Abs. 2 | 23.03.1994 | 01.06.1995 | geändert | AB 08.04.1994 |
+| Artikel 30 | 25.11.2007 | 01.01.2008 | totalrevidiert | AB 19.10.2007 |
+| Artikel 32 Abs. 1 | 23.03.1994 | 01.06.1995 | geändert | AB 08.04.1994 |
+| Artikel 32 Abs. 2 | 17.05.1992 | 01.06.1995 | geändert | AB 16.04.1992 |
+| Artikel 33 Abs. 5 | 23.03.1994 | 01.06.1995 | geändert | AB 08.04.1994 |
 
-gen Verfügungen und Anordnungen aufgrund dieses Gesetzes nach der
-Verordnung über die Verwaltungsrechtspflege 25 . 26
-2 Soweit gegen Schutzmassnahmen nach Artikel 11 Absatz 1 Einsprache,
-Verwaltungsbeschwerde oder Verwaltungsgerichtsbeschwerde zulässig ist,
-steht das Einsprache- und Beschwerderecht auch kantonalen Natur- und
-Heimatschutzorganisationen zu, welche als juristische Person mit Sitz im
-Kanton Uri sich statutengemäss zur Hauptsache dem Natur- und Heimatschutz widmen und mindestens zehn Jahre vor der Einreichung der
-Einsprache oder der Beschwerde gegründet wurden. 27
-3 Für das Verfahren bei Enteignungen gelten die Bestimmungen des Gesetzes über die Enteignung 28 .
-Artikel 33
-
-Verwaltungszwang
-
-1 Bei tatsächlichen oder drohenden Widerhandlungen gegen rechtskräftige
-
-Schutzmassnahmen sind die notwendigen Zwangsmassnahmen zu treffen.
-sind insbesondere Einstellungsverfügungen, bei Fahrnisgegenständen auch Beschlagnahmeverfügungen, und Verfügungen, den rechtmässigen Zustand wieder herzustellen.
-3 Zuständig hiefür ist die Gemeinde oder der Regierungsrat, je nachdem,
-wer die verletzte oder bedrohte Schutzmassnahme getroffen hat.
-2 Zulässig
-
-___________
-25
-
-RB 2.2345
-Fassung gemäss LRB vom 23. März 1994, in Kraft seit 1. Juni 1995
-27
-Fassung gemäss VA vom 17. Mai 1992, in Kraft seit 1. Juni 1995
-28
-RB 3.3211
-26
-
-9
-
-10.5101
-4 In dringlichen Fällen kann die zuständige Direktion 29 solche Verfügungen
-erlassen.
-
-5 Im
-
-übrigen richten sich die Massnahmen des Verwaltungszwangs nach
-der Verordnung über die Verwaltungsrechtspflege 30 . 31
-
-Artikel 34
-
-Strafen
-
-1 Mit Busse bis zu 5 000 Franken wird bestraft, wer vorsätzlich oder grob-
-
-fahrlässig
-a) Schutzmassnahmen zuwiderhandelt;
-b) die Bestimmungen über den Pflanzenschutz missachtet;
-c) die Bewilligungs- und Anzeigepflicht nach Artikel 21 verletzt.
-2 Das Verfahren richtet sich nach den Bestimmungen über die kantonale
-Strafrechtspflege 32 .
-8. Kapitel:
-
-SCHLUSSBESTIMMUNGEN
-
-Artikel 35
-
-Vollzug
-
-Der Vollzug dieses Gesetzes obliegt dem Regierungsrat.
-Artikel 36
-
-Aufhebung und Änderung bisherigen Rechts
-
-1 Die Verordnung vom 30. Dezember 1963 betreffend Natur- und Heimat-
-
-schutz, Erhaltung der Altertümer und Kunstdenkmäler und Förderung zeitgenössischer Kunst 33 wird aufgehoben.
-2 ... 34
-Artikel 37
-
-Übergangsbestimmungen
-
-1 Das Verzeichnis der Schutzobjekte vom 22. Oktober 1979 35 gilt als kanto-
-
-nales Schutzinventar nach Artikel 17.
-2 Die zuständige Direktion 36 hat das Verzeichnis der Schutzmassnahmen
-nach Artikel 20 spätestens ein Jahr nach Inkrafttreten dieses Gesetzes zu
-erstellen.
-___________
-29
-
-Volkswirtschaftsdirektion, vgl. Art. 1 und Art. 6 Organisationsreglement (RB 2.3322)
-RB 2.2345
-31
-Fassung gemäss LRB vom 23. März 1994, in Kraft seit 1. Juni 1995
-32
-RB 2.3221; 3.9222
-33
-RB 10.5101
-34
-Die Änderung wurde im entsprechenden Erlass eingefügt.
-35
-Beilage zum AB vom 10. Januar 1980
-36
-Volkswirtschaftsdirektion, vgl. Art. 1 und Art. 6 Organisationsreglement (RB 2.3322)
-30
-
-10
-
-10.5101
-3 Schutzmassnahmen nach altem Recht bleiben gültig, wenn sie innert drei
-
-Jahren seit dem Inkrafttreten dieses Gesetzes dem neuen Recht angepasst
-werden.
-Artikel 38
-
-Inkrafttreten
-
-1 Dieses Gesetz tritt am 1. Januar 1988 in Kraft.
-2 Artikel 12 ist vom Bundesrat zu genehmigen 37 .
-
-Im Namen des Volkes
-Der Landammann: Hans Zurfluh
-Der Kanzleidirektor: Dr. Peter Huber
-
-___________
-37
-
-Vom Bundesrat genehmigt am 21. Januar 1988
-
-11
+[^1]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^2]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^3]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^4]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^5]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^6]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^7]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^8]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^9]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^10]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^11]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^12]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^13]: Die Änderung wurde im entsprechenden Erlass eingefügt.
+[^14]: Beilage zum AB vom 10. Januar 1980.
+[^15]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^16]: Vom Bundesrat genehmigt am 21. Januar 1988.
