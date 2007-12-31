@@ -3,133 +3,395 @@ jurisdiction: "GL"
 number: "VI C/1/5"
 title: "Verordnung über die Quellensteuer natürlicher und juristischer Personen"
 lang: "de"
-version: "1995-01-01"
-source: "https://www.lexfind.ch/tolv/36883/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/36887/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7329"
 format: "pdf"
 ---
 
-Kanton Glarus
-1995
-
 VI C/1/5
-
 Verordnung über die Quellensteuer natürlicher und
 juristischer Personen
-(Vom 14. Dezember 1994)
+Vom 14. Dezember 1994 (Stand 1. Januar 2008)
 
 Der Landrat,
 gestützt auf Artikel 194 des Gesetzes vom 10. Mai 1970 über das Steuerwesen (Steuergesetz, StG)1),
 verordnet:
 
-I. Natürliche Personen mit steuerrechtlichem Wohnsitz oder
-Aufenthalt im Kanton (Art. 183 –185 StG)
+1. Natürliche Personen mit steuerrechtlichem Wohnsitz oder
+Aufenthalt im Kanton (Art. 183–185 StG)
 Art. 1
+
 Steuerabzug
+
+1
+
 Für den Steuerabzug massgebend sind die Verhältnisse im Zeitpunkt der
-Auszahlung, Ueberweisung, Gutschrift oder Verrechnung der steuerbaren
+Auszahlung, Überweisung, Gutschrift oder Verrechnung der steuerbaren
 Leistung.
 Art. 2
+
 Ergänzende ordentliche Veranlagung
-Bei der Ermittlung der ergänzenden ordentlichen Veranlagung gemäss Artikel 185 Absatz 1 des Steuergesetzes werden Abzüge und steuerfreie
-Beträge nur abgerechnet, soweit sie nicht im Quellensteuertarif berücksichtigt werden.
+
+1
+
+Bei der Ermittlung der ergänzenden ordentlichen Veranlagung gemäss Artikel 185 Absatz 1 des Steuergesetzes werden Abzüge und steuerfreie Beträge nur abgerechnet, soweit sie nicht im Quellensteuertarif berücksichtigt
+werden.
 Art. 3
+
 Nachträgliche ordentliche Veranlagung
-Die nachträgliche ordentliche Veranlagung gemäss Artikel 185 Absatz 2 des
-Steuergesetzes wird durchgeführt, wenn die Bruttoeinkünfte in einem
-Kalenderjahr 120 000 Franken übersteigen. Die Anpassung an den für die
-direkte Bundessteuer geltenden Betrag erfolgt durch den Regierungsrat.
 
-II. Natürliche und juristische Personen ohne steuerrechtlichen
-Wohnsitz oder Aufenthalt in der Schweiz (Art. 186 –190 StG)
+1
+
+Die nachträgliche ordentliche Veranlagung gemäss Artikel 185 Absatz 2
+des Steuergesetzes wird durchgeführt, wenn die Bruttoeinkünfte in einem
+Kalenderjahr 120 000 Franken übersteigen. Die Anpassung an den für die direkte Bundessteuer geltenden Betrag erfolgt durch den Regierungsrat.
+
+2. Natürliche und juristische Personen ohne steuerrechtlichen
+Wohnsitz oder Aufenthalt in der Schweiz (Art. 186–190 StG)
 Art. 4
-Künstler, Sportler und Referenten
-1 Als Tageseinkünfte gelten die steuerbaren Einkünfte gemäss Artikel 187
 
-Absatz 3 des Steuergesetzes, aufgeteilt auf die Auftritts- und Probetage.
+Künstler, Sportler und Referenten
+
+1
+
+Als Tageseinkünfte gelten die steuerbaren Einkünfte gemäss Artikel 187 Absatz 3 des Steuergesetzes, aufgeteilt auf die Auftritts- und Probetage.
+
 1)
 
 GS VI C/1/1
 
-1. 7.1995 – 20
+SBE V/8 460
 
 1
 
 VI C/1/5
+2
 
-Quellensteuer natürlicher und juristischer Personen – V
-
-2 Ist
-
-bei Gruppen der Anteil des einzelnen Mitglieds nicht bekannt oder
+Ist bei Gruppen der Anteil des einzelnen Mitglieds nicht bekannt oder
 schwer zu ermitteln, wird für die Bestimmung des Steuersatzes das durchschnittliche Tageseinkommen pro Kopf berechnet.
 3
 Anstelle der tatsächlichen Gewinnungskosten kann ein Pauschalabzug von
-20 Prozent der Bruttoeinkünfte geltend gemacht werden. Der Nachweis
-höherer Kosten bleibt vorbehalten.
+20 Prozent der Bruttoeinkünfte geltend gemacht werden. Der Nachweis höherer Kosten bleibt vorbehalten.
 4
 Die Bewertung von Naturalleistungen erfolgt gemäss Artikel 183 Absatz 5
 des Steuergesetzes.
 
-III. Gemeinsame Bestimmungen
+3. Gemeinsame Bestimmungen
 Art. 5
+
 Feststellung des anwendbaren Tarifs
+
+1
+
 Der Schuldner der steuerbaren Leistung ist verpflichtet, die zur richtigen
 Veranlagung notwendigen Massnahmen zu treffen, insbesondere
-1. Zivilstand, Anzahl und Geburtsdatum der Kinder des Steuerpflichtigen
+1.
+Zivilstand, Anzahl und Geburtsdatum der Kinder des Steuerpflichtigen
 und
-2. vor Auszahlung der steuerbaren Leistung die Quellensteuerpflicht und
+2.
+vor Auszahlung der steuerbaren Leistung die Quellensteuerpflicht und
 den anwendbaren Tarif festzustellen;
-3. Steuerpflichtige, die der nachträglichen Veranlagung unterliegen, der
+3.
+Steuerpflichtige, die der nachträglichen Veranlagung unterliegen, der
 kantonalen Steuerverwaltung alljährlich unaufgefordert zu melden.
 Art. 6
+
 Abrechnungsperiode
+
 1
 
 Der Arbeitgeber hat mit der kantonalen Steuerverwaltung über die der
 Quellensteuer unterworfenen Personen periodisch abzurechnen, d. h.
-– quartalsweise bei weniger als zehn Quellensteuerpflichtigen,
-– monatlich bei zehn und mehr Quellensteuerpflichtigen.
+1.
+quartalsweise bei weniger als zehn Quellensteuerpflichtigen,
+2.
+monatlich bei zehn und mehr Quellensteuerpflichtigen.
 2
 Für die übrigen Quellensteuerpflichtigen beträgt die Abrechnungsperiode
-– sechs Kalendermonate für Hypothekarschuldner;
-– ein Kalenderjahr für juristische Personen bezüglich der Leistungen, welche nach Artikel 188 des Steuergesetzes ausgerichtet werden.
+1.
+sechs Kalendermonate für Hypothekarschuldner;
+2.
+ein Kalenderjahr für juristische Personen bezüglich der Leistungen,
+welche nach Artikel 188 des Steuergesetzes ausgerichtet werden.
 In den übrigen Fällen gilt der Kalendermonat als Abrechnungsperiode.
 3
 Die Abrechnungen sind innert 15 Tagen nach Ablauf der Abrechnungsperiode der kantonalen Steuerverwaltung einzureichen.
 Art. 7
+
 Fälligkeit
-Der Steuerbetrag ist innert 30 Tagen nach Rechnungstellung durch die Veranlagungsbehörde vom Schuldner der steuerbaren Leistung der kantonalen
-Steuerverwaltung zu überweisen.
+
+1
+
+Der Steuerbetrag ist innert 30 Tagen nach Rechnungsstellung durch die
+Veranlagungsbehörde vom Schuldner der steuerbaren Leistung der kantonalen Steuerverwaltung zu überweisen.
+Art. 8
+1
+
+Steuersätze
+
+Für die Berechnung der Gemeindesteuern wird auf die Ansätze der Gemeindesteuern des Vorjahres abgestellt (Art. 184 Abs. 5 StG).
 2
 
-Quellensteuer natürlicher und juristischer Personen – V
+VI C/1/5
+4. Vereinfachtes Abrechnungsverfahren *
+Art. 8a *
+
+Anwendbares Recht
+
+1
+
+Sofern sich aus den Artikeln 35a und 86 Absatz 1 StG nichts anderes ergibt, gelten die Bestimmungen des Steuergesetzes über die Quellensteuer.
+Art. 8b *
+
+Besteuerungsgrundlage
+
+1
+
+Die Steuer wird auf der Grundlage des vom Arbeitgeber der AHV-Ausgleichskasse gemeldeten Bruttolohns erhoben.
+Art. 8c *
+
+Ablieferung der Quellensteuer durch den Arbeitgeber
+
+1
+
+Für die Abrechnung und die Ablieferung der Quellensteuer an die zuständige AHV-Ausgleichskasse gelten die Bestimmungen der Verordnung vom
+31. Oktober 1947 über die Alters- und Hinterlassenenversicherung über das
+vereinfachte Abrechnungsverfahren sinngemäss.
+2
+Wird die Steuer auf die Mahnung der AHV-Ausgleichskasse hin nicht bezahlt, erstattet diese der Steuerbehörde desjenigen Kantons Meldung, in
+welchem der Arbeitgeber den Sitz oder Wohnsitz hat. Die Steuerbehörde
+bezieht die Steuer nach den Bestimmungen des Steuergesetzes.
+Art. 8d *
+
+Ablieferung der Quellensteuer durch die AHV-Ausgleichskassen
+
+1
+
+Die AHV-Ausgleichskassen haben die im vereinfachten Abrechnungsverfahren eingegangenen Quellensteuern an die Steuerbehörde des Kantons
+abzuliefern, in welchem die steuerpflichtige Person Ende Jahr der massgebenden Abrechnungsperiode ihren Wohnsitz hatte.
+2
+Hat die steuerpflichtige Person Wohnsitz oder Aufenthalt im Ausland, haben die AHV-Ausgleichskassen die im vereinfachten Abrechnungsverfahren
+eingegangenen Quellensteuern an die Steuerbehörde desjenigen Kantons
+abzuliefern, in welchem die steuerpflichtige Person Ende Jahr der massgebenden Abrechnungsperiode ihren Arbeitsort hatte.
+3
+Sind der AHV-Ausgleichskasse weder Wohnsitz noch Arbeitsort der steuerpflichtigen Person bekannt, sind die Quellensteuern mit der Steuerbehörde
+am Sitz oder Wohnsitz des Arbeitgebers abzurechnen und dieser abzuliefern.
+4
+Die Quellensteuern sind jährlich bis spätestens Ende Januar des Folgejahres abzurechnen und abzuliefern.
+Art. 8e *
+
+Bezugsprovision der AHV-Ausgleichskassen
+
+1
+
+Das Recht auf eine Bezugsprovision nach Artikel 101 Absatz 4 StG wird auf
+die zuständige AHV-Ausgleichskasse übertragen.
+
+3
 
 VI C/1/5
-
-Art. 8
-Steuersätze
-Für die Berechnung der Gemeindesteuern wird auf die Ansätze der
-Gemeindesteuern des Vorjahres abgestellt (Art. 184 Abs. 5 StG).
-
-IV. Uebergangs- und Schlussbestimmungen
+5. Übergangs- und Schlussbestimmungen *
 Art. 9
+
 Einführung des Steuerabzuges
+
+1
+
 Der Besteuerung nach den Vorschriften dieser Verordnung unterliegen alle
 nach dem 31. Dezember 1994 ausgerichteten Leistungen.
 Art. 10
+
 Ausserordentliche Einkünfte
+
+1
+
 Soweit der Steuerabzug an der Quelle die ordentliche Veranlagung ersetzt,
 unterliegen die vor dem 1. Januar 1995 zugeflossenen ausserordentlichen
 Einkünfte einer Jahressteuer gemäss Artikel 30 und 31 des Steuergesetzes.
 Art. 11
+
 Aufhebung bisherigen Rechts
-Die Verordnung vom 5. Januar 1976 über die Quellensteuer für Personen mit
-Wohnsitz im Ausland wird mit dem Inkrafttreten dieser Verordnung aufgehoben.
+
+1
+
+Die Verordnung vom 5. Januar 1976 über die Quellensteuer für Personen
+mit Wohnsitz im Ausland wird mit dem Inkrafttreten dieser Verordnung aufgehoben.
 Art. 12
+1
+
 Inkrafttreten
+
 Die vorliegende Verordnung tritt am 1. Januar 1995 in Kraft.
 
-1. 7.1995 – 20
+4
 
-3
+VI C/1/5
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+19.12.2007
+
+01.01.2008
+
+Titel 4.
+
+geändert
+
+SBE X/6 433
+
+19.12.2007
+
+01.01.2008
+
+Art. 8a
+
+eingefügt
+
+SBE X/6 433
+
+19.12.2007
+
+01.01.2008
+
+Art. 8b
+
+eingefügt
+
+SBE X/6 433
+
+19.12.2007
+
+01.01.2008
+
+Art. 8c
+
+eingefügt
+
+SBE X/6 433
+
+19.12.2007
+
+01.01.2008
+
+Art. 8d
+
+eingefügt
+
+SBE X/6 433
+
+19.12.2007
+
+01.01.2008
+
+Art. 8e
+
+eingefügt
+
+SBE X/6 433
+
+19.12.2007
+
+01.01.2008
+
+Titel 5.
+
+eingefügt
+
+SBE X/6 433
+
+5
+
+VI C/1/5
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Titel 4.
+
+19.12.2007
+
+01.01.2008
+
+geändert
+
+SBE X/6 433
+
+Art. 8a
+
+19.12.2007
+
+01.01.2008
+
+eingefügt
+
+SBE X/6 433
+
+Art. 8b
+
+19.12.2007
+
+01.01.2008
+
+eingefügt
+
+SBE X/6 433
+
+Art. 8c
+
+19.12.2007
+
+01.01.2008
+
+eingefügt
+
+SBE X/6 433
+
+Art. 8d
+
+19.12.2007
+
+01.01.2008
+
+eingefügt
+
+SBE X/6 433
+
+Art. 8e
+
+19.12.2007
+
+01.01.2008
+
+eingefügt
+
+SBE X/6 433
+
+Titel 5.
+
+19.12.2007
+
+01.01.2008
+
+eingefügt
+
+SBE X/6 433
+
+6
