@@ -3,13 +3,13 @@ jurisdiction: "GR"
 number: "506.000"
 title: "Gesetz über die Förderung der Krankenpflege und der Betreuung von betagten und pflegebedürftigen Personen"
 lang: "it"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/45410/it"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/45422/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8466"
 format: "pdf"
 ---
 
-506.000 Legge sulla promozione della cura degli ammalati e dell’assistenza alle persone anziane e bisognose di
+506.000 Legge sulla promozione della cura degli ammalati e dell'assistenza alle persone anziane e bisognose di
 cure (Legge sulla cura degli ammalati) 1
 accettata dal Popolo il 2 dicembre 1979 2
 I.
@@ -24,9 +24,9 @@ Principio
 
 1 Il Cantone promuove, consigliando, coordinando e accordando sussidi, un approvvigionamento medico, una cura e
 
-un’assistenza, che siano conformi al fabbisogno, appropriati ed economici, di ammalati, pazienti lungodegenti e persone
+un'assistenza, che siano conformi al fabbisogno, appropriati ed economici, di ammalati, pazienti lungodegenti e persone
 anziane.
-2 Il diritto del paziente alla libera scelta dell’ospedale e dell’istituto di cura è garantito.
+2 Il diritto del paziente alla libera scelta dell'ospedale e dell'istituto di cura è garantito.
 
 Art.
 
@@ -44,7 +44,7 @@ Istituzioni
 a) Cliniche cantonali
 
 Il Cantone mantiene le cliniche psichiatriche, i pensionati e i laboratori per persone portatrici di handicap psichici, vale a
-dire gli istituti necessari all’approvvigionamento ospedaliero. La direzione aziendale è delegata ai Servizi psichiatrici dei
+dire gli istituti necessari all'approvvigionamento ospedaliero. La direzione aziendale è delegata ai Servizi psichiatrici dei
 Grigioni, che sono strutturati alla stregua di un istituto di diritto pubblico.
 Art.
 
@@ -56,9 +56,9 @@ b) Istituzioni non cantonali
 
 a)
 
-7 la costruzione, le infrastrutture e l’esercizio di ospedali riconosciuti, nonché di offerte di servizi stazionari per la
+7 la costruzione, le infrastrutture e l'esercizio di ospedali riconosciuti, nonché di offerte di servizi stazionari per la
 
-cura e l’assistenza di pazienti lungodegenti e di persone anziane;
+cura e l'assistenza di pazienti lungodegenti e di persone anziane;
 b)
 
 …. 8
@@ -69,11 +69,11 @@ c)
 
 d)
 
-10 le infrastrutture e l’esercizio di servizi riconosciuti della cura e dell’assistenza a domicilio;
+10 le infrastrutture e l'esercizio di servizi riconosciuti della cura e dell'assistenza a domicilio;
 
 e)
 
-11 le istituzioni riconosciute della consulenza delle madri e dei padri e della cura dei lattanti;
+11 i servizi riconosciuti di consulenza alle madri e ai padri;
 
 f)
 
@@ -180,7 +180,7 @@ vengono stabiliti due tipi di ospedali.
 14 Sono ospedali con assistenza di base l'Ospedale Cantonale dei Grigioni di Coira, il Kreisspital Oberengadin di
 
 Samedan, lo Spital der Landschaft Davos di Davos, il Regionalspital Surselva di Ilanz, il Krankenhaus Thusis di Thusis,
-l'Ospidal d’Engiadina bassa di Scuol, il Regionalspital Prättigau di Schiers, il Kreisspital Surses di Savognin, l'Ospedale
+l'Ospidal d'Engiadina bassa di Scuol, il Regionalspital Prättigau di Schiers, il Kreisspital Surses di Savognin, l'Ospedale
 San Sisto di Poschiavo, l'Ospedale Asilo della Bregaglia di Promontogno e l'Ospidal Val Müstair di Sta. Maria V.M.
 Art.
 
@@ -210,7 +210,7 @@ gli ospedali la cui offerta corrisponde al tipo ospedaliero loro assegnato;
 
 b)
 
-18 gli enti responsabili riconosciuti di offerte di servizi stazionari per la cura e l’assistenza di pazienti lungodegenti e
+18 gli enti responsabili riconosciuti di offerte di servizi stazionari per la cura e l'assistenza di pazienti lungodegenti e
 
 persone anziane;
 c)
@@ -223,11 +223,15 @@ d)
 
 e)
 
-i servizi della cura e assistenza a domicilio riconosciuti dal Governo;
+21 i servizi di cura e assistenza a domicilio riconosciuti dal Governo;
 
 f)
 
-le istituzioni riconosciute di psichiatria dei bambini e degli adolescenti.
+22 le istituzioni di psichiatria dei bambini e degli adolescenti riconosciute dal Governo;
+
+g)
+
+23 i servizi di consulenza alle madri e ai padri riconosciuti dal Governo.
 
 2 In caso di necessità comprovata il Governo può:
 
@@ -237,11 +241,11 @@ estendere il diritto a sussidio ad altre istituzioni;
 
 b)
 
-... 21
+... 24
 
 c)
 
-... 22
+... 25
 
 Art.
 
@@ -256,73 +260,78 @@ nel preventivo.
 
 sussidi edilizi e d'esercizio.
 Art.
-1
 
 9
 
 Sussidi comunali
 
-23 Fintanto che gli enti responsabili non rinunciano a prestazioni di sussidio comunali, tutti i comuni erogano sussidi:
+1
+
+26 Fintanto che gli enti responsabili non rinunciano a prestazioni di sussidio comunali, tutti i comuni erogano sussidi:
 
 a)
 
-all’esercizio degli ospedali e dei servizi della cura e dell’assistenza a domicilio sussidiati dal Cantone giusta
-l’articolo 7 lettera a) e lettera e) della presente legge;
+27 all'esercizio degli ospedali, dei servizi di cura e assistenza a domicilio, nonché dei servizi di consulenza alle
+
+madri e ai padri sussidiati dal Cantone giusta l'articolo 7 capoverso 1 lettera a), lettera e) e lettera g) della
+presente legge;
+28 alla costruzione e alle infrastrutture degli ospedali e delle offerte di servizi stazionari per la cura e l'assistenza di
 
 b)
 
-alla costruzione e alle infrastrutture degli ospedali e delle offerte di servizi stazionari per la cura e l’assistenza di
-pazienti lungodegenti e persone anziane sussidiati dal Cantone giusta l’articolo 7 lettera a) e lettera b) della
-presente legge.
-
+pazienti lungodegenti e persone anziane sussidiati dal Cantone giusta l'articolo 7 capoverso 1 lettera a) e lettera
+b) della presente legge.
 2
 
-24 Se in una regione ospedaliera manca un ospedale avente diritto a sussidi, i comuni della regione devono partecipare
+29 Se in una regione ospedaliera manca un ospedale avente diritto a sussidi, i comuni della regione devono partecipare
 
 in misura del 20 percento alle spese risultanti da convenzioni atte a garantire il ricovero in ospedale. Prima di stipulare
 una convenzione occorre consultare i comuni interessati.
-3 I comuni delle singole regioni ospedaliere devono organizzarsi in modo adatto. Va loro concesso un diritto adeguato di
+30 I comuni delle singole regioni ospedaliere e delle regioni di pianificazione per la cura e l'assistenza semistazionarie e
+stazionarie a pazienti lungodegenti e persone anziane, per la cura e l'assistenza a domicilio, nonché per la consulenza
+alle madri e ai padri devono organizzarsi in modo adatto.
+3
 
-pronunciarsi.
 Art.
+1
 
-10 25
+10 31
 
 Rimborso
 
-26 Se un’istituzione sostenuta dal Cantone con sussidi edilizi viene destinata ad altro scopo, per ogni anno che manca
-al raggiungimento dei 25 anni dalla garanzia del sussidio deve essere rimborsato il quattro percento del sussidio
-erogato. Il Governo stabilisce l’importo da rimborsare.
-1
+32 Se un'istituzione sostenuta dal Cantone con sussidi edilizi viene destinata ad altro scopo, per ogni anno che manca
 
+al raggiungimento dei 25 anni dalla garanzia del sussidio deve essere rimborsato il quattro percento del sussidio
+erogato. Il Governo stabilisce l'importo da rimborsare.
 2 Per quanto attiene alle domande di restituzione sussiste un diritto di pegno legale del Cantone successivo agli aggravi
 
-iscritti giusta l’articolo 836 del Codice civile svizzero. Il diritto di pegno dev’essere iscritto nel registro fondiario.
-27 In caso di destinazioni ad altro scopo che rientrano nell’interesse del Cantone, il Governo può prescindere da un
-rimborso.
+iscritti giusta l'articolo 836 del Codice civile svizzero. Il diritto di pegno dev'essere iscritto nel registro fondiario.
 3
 
+33 In caso di destinazioni ad altro scopo che rientrano nell'interesse del Cantone, il Governo può prescindere da un
+
+rimborso.
+34 Se investimenti sostenuti dal Cantone tramite sussidi vengono in seguito rimunerati tramite tariffe, i sussidi cantonali
+vanno rimborsati proporzionalmente in base al valore attuale. Il Governo fissa il valore attuale e l'importo da rimborsare.
 4
 
-28 Se investimenti sostenuti dal Cantone tramite sussidi vengono in seguito rimunerati tramite tariffe, i sussidi cantonali
-
-vanno rimborsati proporzionalmente in base al valore attuale. Il Governo fissa il valore attuale e l’importo da rimborsare.
 II.
 Art.
 
-Sussidi agli investimenti degli ospedali 29
-11 30
+Sussidi agli investimenti degli ospedali 35
+11 36
 
 Sussidi cantonale
 a) Generalità
 
 1 Nel quadro dell'ospedalizzazione graduata il Cantone versa sussidi agli investimenti. Sono considerati investimenti
 
-nuove costruzioni, ampliamenti, modifiche edilizie importanti e riattazioni, attrezzature mediche e d’esercizio e l’acquisto
-di terreni ed edifici necessari per l’esercizio.
+nuove costruzioni, ampliamenti, modifiche edilizie importanti e riattazioni, attrezzature mediche e d'esercizio e l'acquisto
+di terreni ed edifici necessari per l'esercizio.
 2 Il Gran Consiglio fissa annualmente il credito globale per i sussidi agli investimenti, in considerazione del piano degli
 
 investimenti a lungo termine degli ospedali.
+
 3 Il Governo fissa annualmente in anticipo in modo forfettario i sussidi agli investimenti per ospedale, sulla base del
 
 credito globale in particolare in considerazione dei casi stazionari e della gravità media per caso degli ultimi anni. I
@@ -330,27 +339,26 @@ sussidi agli investimenti possono essere utilizzati solo per il finanziamento de
 4 Il Gran Consiglio può fissare un sussidio agli investimenti supplementare a favore di un singolo ospedale per
 
 investimenti di interesse sovraregionale.
-
 5 Il Governo può obbligare gli ospedali ad attuare investimenti di interesse cantonale. Il Cantone può assumersi le spese
 
 supplementari che ne derivano.
 Art.
 
-11a 31
+11a 37
 
 b) Attrezzature mediche
 
-1 L’acquisto, il leasing o il noleggio di attrezzature mediche il cui valore a nuovo è superiore al 10 percento dei sussidi
+1 L'acquisto, il leasing o il noleggio di attrezzature mediche il cui valore a nuovo è superiore al 10 percento dei sussidi
 
-agli investimenti del Cantone per l’anno in questione ed ammonta tuttavia ad almeno 100'000 franchi, devono
+agli investimenti del Cantone per l'anno in questione ed ammonta tuttavia ad almeno 100'000 franchi, devono
 preventivamente essere presentati per approvazione al Dipartimento.
-2 Se la necessaria approvazione non viene richiesta, se l’investimento viene effettuato nonostante il rifiuto
+2 Se la necessaria approvazione non viene richiesta, se l'investimento viene effettuato nonostante il rifiuto
 
-dell’approvazione oppure se non vengono osservati gli oneri o le condizioni, i sussidi agli investimenti del Cantone
-devono essere ridotti negli anni seguenti in misura del valore d’acquisto dell’investimento.
+dell'approvazione oppure se non vengono osservati gli oneri o le condizioni, i sussidi agli investimenti del Cantone
+devono essere ridotti negli anni seguenti in misura del valore d'acquisto dell'investimento.
 Art.
 
-12 32
+12 38
 
 c) Ammontare del sussidio
 
@@ -364,16 +372,16 @@ Ospedale regionale
 
 b)
 
-33 Ospedale cantonale dei Grigioni
+39 Ospedale cantonale dei Grigioni
 
 75 percento
 
-2 Per investimenti di interesse sovraregionale il Gran Consiglio può aumentare l’aliquota di sussidio fino al 90 percento.
-
-34 Ai Servizi psichiatrici dei Grigioni il Cantone versa un sussidio del 100 percento alle spese per l’acquisto, il leasing o
-il noleggio di attrezzature mediche e d’esercizio.
+2 Per investimenti di interesse sovraregionale il Gran Consiglio può aumentare l'aliquota di sussidio fino al 90 percento.
 3
 
+40 Ai Servizi psichiatrici dei Grigioni il Cantone versa un sussidio del 100 percento alle spese per l'acquisto, il leasing o
+
+il noleggio di attrezzature mediche e d'esercizio.
 Art.
 
 13
@@ -385,11 +393,11 @@ la deduzione dei sussidi cantonali. La ripartizione di queste spese si fa second
 responsabili e i comuni debbono combinare fra loro.
 Art.
 
-14 35
+14 41
 
 Art.
 
-15 36
+15 42
 
 III.
 Art.
@@ -414,15 +422,15 @@ dalle prestazioni degli organizzatori responsabili e dei comuni.
 
 Art.
 
-17 37
+17 43
 
 Art.
 
-18 38
+18 44
 
 Sussidi cantonali e comunali
 
-1 I sussidi d’esercizio del Cantone e dei comuni si compongono:
+1 I sussidi d'esercizio del Cantone e dei comuni si compongono:
 
 a)
 
@@ -439,18 +447,16 @@ c)
 dei sussidi all'insegnamento e alla ricerca;
 
 d)
-
-dei sussidi al servizio di picchetto del settore stazionario, nelle misura in cui ha diritto a sussidi.
-
 2
 
-39 Il sussidio cantonale per le prestazioni mediche ammonta per l'ospedale cantonale dei Grigioni al 90 percento e per
+dei sussidi al servizio di picchetto del settore stazionario, nelle misura in cui ha diritto a sussidi.
+45 Il sussidio cantonale per le prestazioni mediche ammonta per l'ospedale cantonale dei Grigioni al 90 percento e per
 
 gli ospedali regionali all'85 percento dei sussidi alla spesa per caso riconosciuta.
-3 Per i pazienti extracantonali, semiprivati, privati e che pagano di tasca propria curati nell’ospedale, per ogni caso si
+3 Per i pazienti extracantonali, semiprivati, privati e che pagano di tasca propria curati nell'ospedale, per ogni caso si
 
 deve effettuare una deduzione, commisurata alla spesa per caso del relativo ospedale, dalla somma dei sussidi
-d’esercizio del Cantone. La deduzione può essere differenziata secondo la categoria di paziente. Essa ammonta
+d'esercizio del Cantone. La deduzione può essere differenziata secondo la categoria di paziente. Essa ammonta
 per l'Ospedale cantonale dei Grigioni al massimo al 40 percento e per gli ospedali regionali al massimo al 30
 percento della spesa per caso riconosciuta.
 4 Il Cantone concede i sussidi per le prestazioni mediche fornite nel quadro dell'accordo di prestazioni soltanto se è
@@ -460,7 +466,7 @@ garantita la qualità della struttura.
 
 Art.
 
-18a 40
+18a 46
 
 Gran Consiglio
 
@@ -482,8 +488,8 @@ il credito globale per i sussidi del Cantone agli ospedali per l'insegnamento e 
 
 d)
 
-in considerazione dell’aliquota cantonale di sussidio agli investimenti le aliquote contributive sulla spesa per caso
-riconosciuta secondo l’articolo 18 capoverso 3.
+in considerazione dell'aliquota cantonale di sussidio agli investimenti le aliquote contributive sulla spesa per caso
+riconosciuta secondo l'articolo 18 capoverso 3.
 
 e)
 
@@ -491,24 +497,24 @@ il credito globale per i sussidi del Cantone al servizio di picchetto degli ospe
 
 2
 
-41 Il credito globale per i sussidi al servizio di picchetto degli ospedali ammonta al 35 percento di tutte le deduzioni
+47 Il credito globale per i sussidi al servizio di picchetto degli ospedali ammonta al 35 percento di tutte le deduzioni
 
-avvenute, secondo l’articolo 18 capoverso 3, nell’anno precedente la presa della decisione.
+avvenute, secondo l'articolo 18 capoverso 3, nell'anno precedente la presa della decisione.
 Art.
 
-18b 42 Sussidi
+18b 48 Sussidi
 1. Prestazioni mediche
 a. Determinazione spesa per caso
 
 1 La spesa per caso standardizzata viene fissata dal Governo. La base è costituita dalla spesa media per caso
 
-standardizzata con la gravità media per caso degli ospedali somatici economici, secondo il conto delle spese dell’anno
+standardizzata con la gravità media per caso degli ospedali somatici economici, secondo il conto delle spese dell'anno
 precedente la presa della decisione. Nella determinazione il Governo tiene conto delle modifiche di spesa rispetto
-all’anno di base causate da fattori esogeni e dal rincaro.
+all'anno di base causate da fattori esogeni e dal rincaro.
 2 Nella determinazione della spesa per caso standardizzata, il Governo può limitare la crescita della spesa per caso
 
-standardizzata media rispetto all’anno precedente al doppio del rincaro secondo l’indice nazionale dei prezzi al consumo.
-Il valore fissato costituisce la base per l’anno seguente.
+standardizzata media rispetto all'anno precedente al doppio del rincaro secondo l'indice nazionale dei prezzi al consumo.
+Il valore fissato costituisce la base per l'anno seguente.
 3 Il Gran Consiglio può ridurre al massimo del cinque percento la spesa per caso standardizzata per la determinazione
 
 della spesa per caso standardizzata riconosciuta.
@@ -517,7 +523,7 @@ della spesa per caso standardizzata riconosciuta.
 della gravità media per caso, la spesa media per caso per ogni ospedale.
 Art.
 
-18c 43
+18c 49
 
 b. Determinazione del sussidio
 
@@ -528,44 +534,43 @@ computabili.
 2 Il Governo stabilisce il sistema per la determinazione della gravità media per caso.
 3 Se il tasso di ospedalizzazione ai sensi dell'articolo 18a lettera a viene superato, i sussidi alle prestazioni a favore
 
-dell’ospedale della regione ospedaliera interessata per i casi in esubero devono essere fissati dal Governo in modo
+dell'ospedale della regione ospedaliera interessata per i casi in esubero devono essere fissati dal Governo in modo
 decrescente. Un sussidio alle prestazioni decade se il tasso di ospedalizzazione stabilito viene superato di oltre il 15
 percento.
-4 In caso gli ospedali inoltrino i dati per il calcolo dei sussidi d’esercizio in modo incompleto, errato o in ritardo, i sussidi
+4 In caso gli ospedali inoltrino i dati per il calcolo dei sussidi d'esercizio in modo incompleto, errato o in ritardo, i sussidi
 
 del Cantone possono essere ridotti dal Governo di al massimo il 20 percento.
 Art.
 
-18d 44
+18d 50
 
 2. Servizio di salvataggio
 
 Il Governo ripartisce il credito globale per il servizio di salvataggio tra gli ospedali e la regione ospedaliera MesolcinaCalanca, in considerazione del concetto di salvataggio, del grado di copertura dei costi in caso di gestione economica e
-
 configurazione ed organizzazione adeguate del servizio di salvataggio.
-18e 45
-
 Art.
+
+18e 51
 
 3. Formazione e ricerca
 
 Il Governo ripartisce tra i singoli ospedali il credito globale per la formazione e la ricerca, in particolare in
 considerazione del mandato di prestazioni individuale, dei costi e delle prestazioni dichiarati
-conformemente all’articolo 7 dell’ordinanza sul calcolo dei costi e la registrazione delle prestazioni
+conformemente all'articolo 7 dell'ordinanza sul calcolo dei costi e la registrazione delle prestazioni
 da parte degli ospedali e delle case di cura nell'assicurazione malattie (OCPre), nonché del numero
-di posti dell’anno precedente.
-18f 46
-
+di posti dell'anno precedente.
 Art.
+
+18f 52
 
 4. Servizio di picchetto
 
 Il Governo ripartisce tra i singoli ospedali il credito globale per il servizio di picchetto degli ospedali, in particolare tenendo
 conto dell'offerta avente diritto a sussidi per il servizio di picchetto del settore stazionario e delle entrate derivanti dal
 trattamento di pazienti semiprivati e privati, nonché dei pazienti che pagano di tasca propria.
-18g 47
-
 Art.
+
+18g 53
 
 Servizi psichiatrici
 
@@ -580,162 +585,181 @@ Prestazioni degli organizzatori responsabili e dei comuni
 Gli organizzatori responsabili assumono d'intesa con i comuni, dopo deduzione dei sussidi cantonali, il resto del
 disavanzo del conto complessivo del loro ospedale regionale. Al riguardo gli organizzatori responsabili e i comuni
 combinano fra loro una schema di ripartizione.
-48 Sussidi ad offerte di servizi per la cura e l’assistenza di pazienti lungodegenti e persone anziane nonché
+54 Sussidi a offerte di servizi per la cura e l'assistenza stazionarie a pazienti lungodegenti e persone
 IV.
-sussidi a servizi della cura e dell’assistenza a domicilio
-
-20 49
+anziane
 
 Art.
+1
+
+20 55
 
 Competenza
 a) Comuni
 
-1 I comuni provvedono a che:
+56 I comuni provvedono a un'offerta sufficiente per la cura e l'assistenza semistazionarie e stazionarie a pazienti
 
-a)
-
-vi sia un’offerta sufficiente di servizi stazionari per pazienti lungodegenti e persone anziane;
-
-b)
-
-vi sia un’offerta sufficiente di servizi della cura e dell’assistenza a domicilio.
-
+lungodegenti e persone anziane.
 2 Essi mettono a punto una pianificazione del fabbisogno che corrisponda alle necessità regionali.
-3 Il Governo può, dopo aver interpellato i comuni, definire regioni di pianificazione e obbligare i comuni ad unirsi fra loro
+3
 
-formando una regione di pianificazione.
-Art. 20a 50
+57 Il Governo può, dopo aver interpellato i comuni, definire regioni di pianificazione.
+
+4
+
+58 Esso può far dipendere l'inserimento di un'istituzione nell'elenco delle case di cura dal consenso dei comuni della
+
+regione di pianificazione.
+Art.
+
+20a 59
 
 b) Cantone
 
-1 Le cliniche psichiatriche cantonali sono competenti per la cura e l’assistenza di pazienti con disturbi psicogeriatrici, per
+1 Le cliniche psichiatriche cantonali sono competenti per la cura e l'assistenza di pazienti con disturbi psicogeriatrici, per
 
 quanto lo richieda il genere e la gravità della loro malattia e del loro handicap.
-2 Nell’ambito dell’assistenza esterna alla clinica esse offrono sostegno a persone affette da disturbi psichici e bisognose
+2 Nell'ambito dell'assistenza esterna alla clinica esse offrono sostegno a persone affette da disturbi psichici e bisognose
 
 di cure.
 Art.
+1
 
-21 51
+21 60
 
 Sussidi agli investimenti
 a) Principio e entità
 
-1 Il Cantone versa un sussidio del 50 percento a copertura dei costi computabili per nuove costruzioni, trasformazioni,
+61 Il Cantone concede alla regione di pianificazione per ogni posto letto di cura supplementare creato conformemente
 
-ampliamenti, ristrutturazioni e infrastrutture di istituti di riposo e di cura per anziani e di gruppi di cura nonché per
-l’acquisto di fondi ed edifici necessari all’esercizio. Nel caso di offerte d’importanza cantonale il Cantone accorda un
-sussidio fino al 100 percento.
-2 In casi motivati, al posto di un sussidio edilizio viene erogato un sussidio annuo ai canoni d’affitto computabili. È
+alla pianificazione quadro cantonale il seguente sussidio agli investimenti:
+a)
 
-determinante l’aliquota di sovvenzionamento per opere di costruzione.
-3 Il Cantone concede un sussidio forfettario a copertura dei costi dell’adeguamento edilizio di abitazioni esistenti per
+case per anziani e di cura
 
-l’esercizio di gruppi di cura e la loro infrastruttura.
-4 Il sussidio ai costi infrastrutturali computabili dei servizi della cura e dell’assistenza a domicilio ammonta al 30 percento.
+160'000 franchi;
+
+b)
+
+unità di cura
+
+120'000 franchi.
+
+2
+
+62 Per le offerte di importanza cantonale il Cantone può al massimo raddoppiare il sussidio agli investimenti.
+
+3
+
+63 Per la trasformazione di camere doppie in camere singole il Cantone concede, per ogni posto letto di cura
+
+supplementare in case per anziani e di cura creato conformemente alla pianificazione quadro cantonale, un sussidio agli
+investimenti di 120'000 franchi fino a una quota massima di camere singole del 90 percento.
+4
+
+64 Il Governo può adeguare al rincaro i sussidi agli investimenti.
+
 5
 
-52 Vengono concessi sussidi solo per progetti conformi alla concezione cantonale di ospedalizzazione.
+65 I sussidi dei comuni agli investimenti secondo i capoversi 1 e 3, nonché alle spese di sistemazione e di rinnovo
 
+devono essere stabiliti negli accordi di prestazioni tra i comuni delle regioni di pianificazione e gli enti responsabili delle
+offerte. I comuni rendono possibile agli enti responsabili una pianificazione finanziaria e degli investimenti a lungo
+termine.
 6
 
-53 L’articolo 13 fa stato per analogia.
+66 L'articolo 13 fa stato per analogia.
 
-21a 54
+21a 67
 
 Art.
 
 b) Presupposti per i sussidi
 
-1 Il presupposto per la concessione di sussidi è il riconoscimento dell’offerta ad opera del Governo.
+1 Il presupposto per la concessione di sussidi è il riconoscimento dell'offerta ad opera del Governo.
 2 Il riconoscimento è accordato se:
 
 a)
 
-l’offerta corrisponde alla pianificazione quadro cantonale;
+l'offerta corrisponde alla pianificazione quadro cantonale;
 
 b)
 
-il progetto garantisce una cura e un’assistenza appropriate ed è ineccepibile dal profilo edilizio;
+il progetto garantisce una cura e un'assistenza appropriate ed è ineccepibile dal profilo edilizio;
 
 c)
 
 nel caso di gruppi di cura è assicurato il sostegno da parte di un istituto di riposo e di cura per anziani oppure di un
-servizio della cura e dell’assistenza a domicilio;
+servizio della cura e dell'assistenza a domicilio;
 
 d)
 
 è garantita una gestione aziendale appropriata ed economica.
-21b 55
+21b 68
 
 Art.
 
 Tariffe
 
-1 Il Governo fissa, secondo l’entità delle prestazioni, le tariffe massime graduate per le offerte, sussidiate dal Cantone, di
+1 Il Governo fissa, secondo l'entità delle prestazioni, le tariffe massime graduate per le offerte, sussidiate dal Cantone, di
 
-servizi per la cura e l’assistenza stazionarie di pazienti lungodegenti e persone anziane.
-2 In linea di principio le tariffe massime vanno calcolate in maniera tale che possano essere finanziate dai beneficiari di
+servizi per la cura e l'assistenza stazionarie di pazienti lungodegenti e persone anziane.
+2
 
-prestazioni complementari attingendo dai loro proventi massimi computabili.
-3 Il Governo stabilisce i proventi computabili.
-4 Per le medesime prestazioni, i fornitori di prestazioni non possono pretendere da pensionanti/pazienti che non
+69 La base per la determinazione delle tariffe massime è costituita dalla spesa media secondo il calcolo dei costi
 
-percepiscono prestazioni complementari tariffe più elevate di quelle richieste a beneficiari di prestazioni complementari.
-5 ... 56
+dell'anno precedente quello della decisione, incluso il 50 percento delle spese di sistemazione e di rinnovo calcolatorie,
+delle case per anziani e di cura e delle unità di cura economiche con un'autorizzazione d'esercizio senza condizioni.
+Nella determinazione il Governo tiene conto delle modifiche di spesa rispetto all'anno di base causate da fattori esogeni
+e dal rincaro.
+3 ... 70
+4 ... 71
+5 ... 72
+
+21c 73
 
 Art.
 
-21c 57
+Sussidi d'esercizio
 
-Sussidi d’esercizio
-
-1 Il Cantone concede agli enti responsabili di offerte di servizi per la cura e l’assistenza stazionarie di pazienti
+1 Il Cantone concede agli enti responsabili di offerte di servizi per la cura e l'assistenza stazionarie di pazienti
 
 lungodegenti e persone anziane sussidi per:
 a)
 
-…. 58
+…. 74
 
 b)
 
 pensionanti/pazienti con costi di cura comprovatamente straordinari.
 
 2 Il Governo fissa i sussidi.
-3
-
-59 I comuni nei quali il beneficiario di prestazioni complementari massime è stato domiciliato negli ultimi dieci anni
-
-prima dell'entrata nella casa di cura si fanno carico proporzionalmente della differenza tra la tariffa ed i suoi proventi
-computabili.
-60 Il comune nel quale il beneficiario di prestazioni complementari massime era domiciliato immediatamente prima
-dell'entrata nella casa di cura è tenuto ad anticipare alla casa di cura la differenza a carico dei comuni di domicilio
-precedenti.
-4
+3 L'articolo 19 fa stato per analogia.
+4 ... 75
 
 Art.
 
-21d 61
+21d 76
 
 Sussidi per innovazioni
 
-Il Cantone può finanziare durante una fase sperimentale limitata nel tempo nuovi modelli per la cura e l’assistenza
+Il Cantone può finanziare durante una fase sperimentale limitata nel tempo nuovi modelli per la cura e l'assistenza
 ambulatoriali, semistazionarie e stazionarie di pazienti lungodegenti e persone anziane, per quanto sia garantita una
-valutazione dell’efficacia.
+valutazione dell'efficacia.
 Art.
 
-21e 62
+21e 77
 
 Sussidi ad organizzazioni
 
-Tenendo conto dell’interesse pubblico, il Cantone può accordare ad organizzazioni private di utilità pubblica attive a
-livello cantonale o regionale sussidi miranti alla promozione dell’aiuto alle persone anziane.
+Tenendo conto dell'interesse pubblico, il Cantone può accordare ad organizzazioni private di utilità pubblica attive a
+livello cantonale o regionale sussidi miranti alla promozione dell'aiuto alle persone anziane.
 V.
-Art.
 
-Posti di formazione per scuole in campo sanitario e sociale 63
-22 64
+Posti di formazione per scuole in campo sanitario e sociale 78
+22 79
+
+Art.
 
 Posti di formazione
 
@@ -743,11 +767,10 @@ Posti di formazione
 
 formazione situati fuori del Cantone un numero di posti di formazione per professioni sociosanitarie adeguato all'effettivo
 degli occupati all'interno del Cantone e nell'interesse del Cantone.
-
 2 Il Governo può fissare il numero di posti di formazione per ciascuna azienda di formazione. Esso stabilisce i requisiti
 
 per i posti di formazione.
-23 65
+23 80
 
 Art.
 
@@ -756,7 +779,7 @@ Riduzione, negazione e restituzione di sussidi
 Agli istituti in campo sanitario aventi diritto a sussidi che non soddisfano i requisiti fissati dal Governo in termini di posti di
 formazione o non mettono a disposizione il numero di posti fissati dal Governo, possono venir ridotti o negati i sussidi
 d'esercizio e i sussidi agli investimenti del Cantone. Può essere chiesta la restituzione di sussidi già versati.
-24 66
+24 81
 
 Art.
 
@@ -767,11 +790,11 @@ Remunerazione della prestazione lavorativa
 
 Art.
 
-25 67
+25 82
 
 Art.
 
-25bis 68
+25bis 83
 
 VI.
 
@@ -786,12 +809,12 @@ Vigilanza, diritto del Cantone di pronunciarsi
 1 Le istituzioni aventi diritto a sussidi sono soggette alla presente legge e, se si trovano in territorio grigione, alla vigilanza
 
 del Governo.
-2 … 69
+2 … 84
+
+85 Gli organizzatori responsabili degli ospedali regionali e dell'Ospedale cantonale dei Grigioni devono su richiesta
+concedere al Cantone una rappresentanza e un diritto di dare consiglio nelle sedute dei loro organi.
 3
 
-70 Gli organizzatori responsabili degli ospedali regionali e dell'Ospedale cantonale dei Grigioni devono su richiesta
-
-concedere al Cantone una rappresentanza e un diritto di dare consiglio nelle sedute dei loro organi.
 Art.
 
 27
@@ -808,7 +831,7 @@ d'igiene, controllare la gestione e fare confronti tra le singole istituzioni in
 tipo ospedaliero e basate sul principio dell'utilità pubblica.
 Art.
 
-28 71
+28 86
 
 VII.
 
@@ -816,51 +839,175 @@ Sussidi per le case dei medici e le condotte mediche
 
 Art.
 
-29 72
+29 87
 
 Art.
 
-30 73
+30 88
 
 VIII.
 
-Sussidi per la cura e assistenza a domicilio, la consulenza materna e l'assistenza ai lattanti
+Sussidi ai servizi di cura e assistenza a domicilio, nonché di consulenza alle madri e ai padri 89
 
 Art.
 
-31 74
+31
 
-Cura e assistenza a domicilio
+Competenza 90
 
-1 Ogni comune provvede ad una sufficiente offerta di servizi per la cura e assistenza a domicilio.
-2 Il Cantone concede sussidi annui pari al 50 percento del disavanzo del conto d'esercizio in senso ristretto alle istituzioni
+91 I comuni provvedono a una sufficiente offerta di servizi di cura e assistenza a domicilio, nonché di consulenza alle
+madri e ai padri.
+1
 
-da esso riconosciute per la cura e assistenza a domicilio. Esso promuove il coordinamento della cura e assistenza a
-domicilio.
-3 I comuni e gli enti responsabili prendono a loro carico il resto del disavanzo del conto totale delle loro istituzioni
+2
 
-comunali e regionali, dopo deduzione dei sussidi cantonali. Fanno stato per analogia le disposizioni sui sussidi
-d'esercizio nonché sulla gestione e la contabilità degli ospedali.
-4 ... 75
+92 I capoversi 2 e 3 dell'articolo 20 fanno stato per analogia.
+
+3 ... 93
+4 ... 94
+
+31a 95 Cura e assistenza a domicilio
+1. Sussidi
 
 Art.
 
-31bis 76
+1 Il Cantone e i comuni concedono ai servizi di cura e assistenza a domicilio riconosciuti sussidi alle prestazioni aventi
 
-Consulenza delle madri e dei padri
+diritto a sussidi, qualora gli utenti rispettivamente chi si assume le spese, in base a una disposizione legale o delle
+autorità, non paga un prezzo a copertura delle spese economicamente necessarie.
+2 Sono prestazioni aventi diritto a sussidi:
 
-1 Per la consulenza delle madri e dei padri e l'assistenza ai lattanti fanno stato per analogia le disposizioni dell'articolo
+a)
 
-31.
+le prestazioni di cura;
 
-2 Il Cantone concede sussidi pari al 30 percento del disavanzo d'esercizio in senso ristretto. I comuni provvedono
+b)
 
-affinché i servizi siano gratuiti.
+le prestazioni di economia domestica e di assistenza;
+
+c)
+
+il servizio pasti.
+
+3 Il sussidio del Cantone ammonta al 55 percento della spesa non coperta per categoria di prestazioni in caso di gestione
+
+economica, in applicazione delle tariffe massime secondo l'articolo 31b.
+4 La base per la determinazione dei sussidi alle prestazioni è costituita dai dati relativi alle spese e alle prestazioni
+
+dell'anno precedente quello della decisione dei servizi economici con un'autorizzazione d'esercizio senza condizioni.
+5 I sussidi dei comuni alle prestazioni fornite secondo il capoverso 2 e alle prestazioni supplementari da essi richieste
+
+devono essere stabiliti negli accordi di prestazioni individuali con i servizi di cura e assistenza a domicilio.
+6 Il Governo può limitare il tempo necessario massimo delle prestazioni aventi diritto a sussidi.
+7 L'articolo 19 fa stato per analogia.
+
+31b 96
+
+Art.
+
+2. Tariffe
+
+Il Governo stabilisce le tariffe massime per le prestazioni aventi diritto a sussidi.
+31c 97
+
+Art.
+
+Consulenza alle madri e ai padri
+
+1 Il Cantone e i comuni concedono ai servizi riconosciuti di consulenza alle madri e ai padri sussidi alle prestazioni da
+
+fornire.
+2 Le prestazioni da fornire sono:
+
+a)
+
+consulenza nella cura e assistenza di lattanti e bambini piccoli;
+
+b)
+
+organizzazione di corsi di formazione per genitori.
+
+3 Il Cantone concede ai servizi un sussidio forfettario di 180 franchi per ogni bambino nel primo anno di vita che il 31
+
+dicembre dell'anno precedente era residente a Coira e nella Valle grigione del Reno e un sussidio forfettario di 250
+franchi per ogni bambino nel primo anno di vita che il 31 dicembre dell'anno precedente era residente nelle altre regioni.
+Il Governo può adeguare al rincaro i sussidi.
+4 I sussidi dei comuni alle prestazioni da fornire secondo il capoverso 2 e alle prestazioni supplementari da essi richieste
+
+devono essere stabiliti negli accordi di prestazioni individuali con i servizi di consulenza alle madri e ai padri.
+5 Le prestazioni secondo il capoverso 2 sono gratuite per i gruppi di persone aventi diritto.
+6 L'articolo 19 fa stato per analogia.
+
+Art.
+
+31d 98 Diritto a prestazioni
+1. Cura e assistenza a domicilio
+
+1 Le persone bisognose di cure e di assistenza domiciliate nel comprensorio di attività dei servizi di cura e assistenza
+
+riconosciuti hanno diritto alle prestazioni di cui all'articolo 31a capoverso 2 secondo la verifica del bisogno.
+2 Il presupposto per il diritto a prestazioni secondo l'articolo 31a capoverso 2 lettera a) è che queste vengano fornite
+
+dietro prescrizione medica o su incarico medico secondo la legislazione in materia di assicurazione malattia e la verifica
+del bisogno richiesta da quest'ultima.
+3 Il presupposto per il diritto a prestazioni secondo l'articolo 31a capoverso 2 lettere b) e c) è una verifica del bisogno
+
+standardizzata che tenga conto delle risorse dell'utente e di quelle del suo ambiente sociale.
+Art.
+
+31e 99
+
+2. Consulenza alle madri e ai padri
+
+Hanno diritto a prestazioni di cui all'articolo 31c capoverso 2 fornite da servizi riconosciuti di consulenza alle madri e ai
+padri:
+a)
+
+futuri genitori;
+
+b)
+
+genitori di lattanti e bambini fino a tre anni compiuti;
+
+c)
+
+persone di riferimento che sostituiscono i genitori di lattanti e bambini fino a tre anni compiuti.
+
+Art.
+
+31f 100
+
+Riduzione del sussidio
+
+I sussidi cantonali possono venire ridotti dal 5 al 30 percento se:
+a)
+
+le prestazioni non vengono fornite secondo i requisiti prescritti dal Governo relativi alla qualità della struttura;
+
+b)
+
+i dati relativi alle spese e alle prestazioni vengono inoltrati in modo incompleto, con errori o in ritardo;
+
+c)
+
+vengono negate prestazioni a persone aventi diritto;
+
+d)
+
+alle persone bisognose di cure o assistenza vengono fatturate tariffe massime superiori a quelle fissate dal
+Governo;
+
+e)
+
+prestazioni di consulenza alle madri e ai padri vengono fatturate ai gruppi di persone aventi diritto.
+
+Art.
 IX.
 Art.
 
+31bis 101
 Servizio di salvataggio
-32 77
+32 102
 
 Salvataggio di persone
 
@@ -869,14 +1016,14 @@ trovano in pericolo mediante coordinamento, vigilanza e concessione di sussidi a
 operano nell'ambito del servizio di salvataggio.
 Art.
 
-33 78
+33 103
 
 Concetto per il salvataggio
 
 Il Governo emana un concetto circa l'organizzazione del servizio di salvataggio.
 Art.
 
-34 79
+34 104
 
 Coordinamento
 
@@ -887,11 +1034,11 @@ l'impiego del personale e dei mezzi di salvataggio opportuni.
 
 Art.
 
-35 80
+35 105
 
 Art.
 
-36 81
+36 106
 
 Servizi di trasporto, autorizzazione
 
@@ -907,7 +1054,7 @@ riconosciute dal Governo.
 Dipartimento della sanità.
 Art.
 
-37 82
+37 107
 
 Conto d'esercizio degli ospedali
 
@@ -915,7 +1062,7 @@ Le spese e i ricavi degli ospedali regionali per il servizio di trasporto di amm
 comprovati separatamente nel conto d'esercizio. Per il resto fa stato l'articolo 18 della legge sulla cura degli ammalati.
 Art.
 
-38 83
+38 108
 
 Casi particolari
 
@@ -929,7 +1076,7 @@ trasporto di ammalati e in caso d'emergenza necessita dell'approvazione del Gove
 appare opportuno al fine di soddisfare gli obiettivi del servizio di salvataggio nel Cantone.
 Art.
 
-39 84
+39 109
 
 Sussidi
 
@@ -945,7 +1092,7 @@ di coordinamento gestito da terzi.
 sussidi alla formazione, al perfezionamento e all'aggiornamento professionale nonché agli acquisti.
 Art.
 
-40 85
+40 110
 
 Indennità d'attesa
 
@@ -956,7 +1103,7 @@ trasporto su strada. Gli incarichi di prestazioni devono essere approvati dal Di
 
 Art.
 
-41 86
+41 111
 
 Assicurazione
 
@@ -964,7 +1111,7 @@ Il Cantone stipula un'assicurazione contro la responsabilità civile e un'assicu
 per le persone che partecipano alle operazioni di salvataggio o ai corsi di formazione.
 Art.
 
-42 87
+42 112
 
 Spese irrecuperabili
 
@@ -976,13 +1123,11 @@ sono irrecuperabili, esse vanno a carico del conto d'esercizio dell'ospedale del
 organizzazioni partecipanti.
 Art.
 X.
-
-43 88
-Istituzioni di psichiatria dei bambini e degli adolescenti
-
 Art.
 
-44 89
+43 113
+Istituzioni di psichiatria dei bambini e degli adolescenti
+44 114
 
 Sussidi edilizi
 
@@ -992,185 +1137,108 @@ edilizie per nuove costruzioni, ampliamenti, importanti trasformazioni e restaur
 quelle per l'acquisto dei fondi e stabili occorrenti all'esercizio.
 2
 
-90 Il sussidio ammonta al 100 percento delle spese computabili.
+115 Il sussidio ammonta al 100 percento delle spese computabili.
 
 3
 
-91 Vengono concessi sussidi solo per progetti conformi alla concezione cantonale di ospedalizzazione.
+116 Vengono concessi sussidi solo per progetti conformi alla concezione cantonale di ospedalizzazione.
 
 Art.
 
-45 92
+45 117
 
 Sussidi d'esercizio
 
-Il Cantone si assume a titolo di sussidio d’esercizio il 100 percento del disavanzo del conto d’esercizio in senso ristretto.
+Il Cantone si assume a titolo di sussidio d'esercizio il 100 percento del disavanzo del conto d'esercizio in senso ristretto.
 Gli articoli 16 e 17 capoverso 1 fanno stato per analogia.
 Art.
 
-46 93
+46 118
 
 Psichiatra scolastico
 
 Le istituzioni di psichiatria dei bambini e degli adolescenti attendono al Servizio di psichiatria scolastica.
 XI.
-
-Disposizioni finali e transitorie
-
 Art.
 
-47 94
+Disposizioni finali e transitorie
+47 119
 
 Modifica del diritto previgente
 
-Le seguenti leggi vengono modificate come segue:
-1.
+La seguente legge è modificata come segue:
 
-Legge sull’igiene pubblica del Cantone dei Grigioni (legge sull’igiene pubblica) del 2 dicembre 1984 95
-Art. 6 cpv. 3 lett. a
-Il Dipartimento è competente in modo particolare per:
-a)
+Legge concernente le prestazioni complementari cantonali all'assicurazione per la vecchiaia, i superstiti e
+l'invalidità (Legge cantonale sulle prestazioni complementari) (CSC 544.300)
+Art. 7 120
+Per beneficiari di rendite di vecchiaia in istituti o ospedali, nel primo anno di beneficio l'importo della sostanza deve
+essere computato quale reddito in ragione di un quinto.
+Art.
 
-la vigilanza sugli ospedali, le cliniche e gli stabilimenti termali, le offerte di servizi stazionari per la cura e
-l’assistenza di pazienti lungodegenti e persone anziane, le istituzioni della cura e dell’assistenza a
-domicilio, gli istituti di medicina, i laboratori, gli istituti di formazione per le professioni infermieristiche e altre
-professioni dell’igiene pubblica nonché sull’esercizio di attività di persone che svolgono professioni nel
-settore sanitario;
-
-Art. 12 cpv. 2
-2 Essi sorvegliano in modo particolare l’igiene dell’ambiente e degli alloggi, adottano misure contro pregiudizi che
-
-minacciano e danneggiano generalmente la salute, attendono ai cimiteri e alle sepolture e provvedono alle offerte
-di servizi stazionari per la cura e l’assistenza di pazienti lungodegenti e persone anziane, alla cura e all’assistenza
-a domicilio, alla consulenza delle madri e dei padri, alla cura dei lattanti, al servizio medico e dentistico nelle
-scuole.
-Art. 17 96
-Sono considerati ospedali pubblici le Cliniche psichiatriche Waldhaus e Beverin, nonché gli ospedali riconosciuti
-aventi diritto a sussidio giusta la legge sulla cura degli ammalati.
-Art. 19bis
-
-Abrogato
-V.
-
-Offerte di servizi stazionari per la cura e l’assistenza di pazienti lungodegenti e persone anziane nonché
-per la cura e l’assistenza a domicilio
-Art. 28a Obbligo di autorizzazione
-Le offerte per la cura e l’assistenza di persone anziane e bisognose di cure necessitano di un’autorizzazione del
-Dipartimento. Il Governo può stabilire deroghe.
-Art. 28b Presupposti per l’autorizzazione, revoca
-
-1 L’autorizzazione viene rilasciata se:
-
-a)
-
-i presupposti per una cura e un’assistenza sufficienti e professionalmente qualificate sono soddisfatti dal
-profilo dello spazio, dell’esercizio e del personale;
-
-b)
-
-nel settore delle offerte di servizi stazionari la cura e l’assistenza sono garantite anche nel caso aumenti il
-bisogno di cure;
-
-c)
-
-l’offerta di prestazioni corrisponde alle direttive sulla qualità emanate dal Cantone;
-
-d)
-
-gli istituti di riposo e di cura per anziani dispongono di un ombudsman;
-
-e)
-
-la situazione finanziaria è comprovata ed esaminata da un organo di revisione indipendente.
-
-2 L’autorizzazione deve avere una scadenza.
-3 L’autorizzazione è revocata, se i presupposti non sono più soddisfatti o se, nel caso di offerte di servizi stazionari,
-
-vengono superate le tariffe massime stabilite dal Cantone.
-4 L’autorità competente per il rilascio dell’autorizzazione può verificare in qualsiasi momento l’adempimento dei
-
-presupposti per l’autorizzazione.
-Art. 28c Rinnovo dell’autorizzazione
-Il rinnovo dell’autorizzazione può essere vincolato a condizioni.
-Art. 28d Annotazioni
-Per ogni persona bisognosa di cure i responsabili della cura e dell’assistenza devono fare delle annotazioni, le quali
-contengano l’essenziale circa la cura e l’assistenza. Le annotazioni devono essere conservate per almeno 10
-anni.
-VI. Personale medico
-VII. Altre professioni dell’igiene pubblica
-VIII. Contenzioso e tasse
-Art. 55 Presupposti per l’autorizzazione
-Le offerte per la cura e l’assistenza di persone anziane e bisognose di cure esistenti al momento dell’entrata in vigore
-della legge devono soddisfare, entro un anno, i presupposti per l’autorizzazione ai sensi dell’articolo 28b.
-2.
-
-Legge sulla promozione degli ospizi per vecchi del 9 ottobre 1960
-Abrogata
+48 121
 
 Art.
 
-48 97
+49 122
 
-98 Disposizioni transitorie
-
-1. Case di cura
-a) Sussidi edilizi
-Nel caso di trasformazioni, ampliamenti e nuove costruzioni nonché ristrutturazioni di istituti regionali e comunali di riposo
-e di cura per anziani, di gruppi di cura nonché di abitazioni per anziani assistite, per i quali la valutazione delle basi (fase
-I) è stata ultimata prima dell’entrata in vigore delle nuove disposizioni, i sussidi edilizi vengono erogati giusta il diritto
-previgente.
 Art.
 
-49 99
-
-b) Sussidi d’esercizio
-
-1 Il Cantone si assume, per un periodo massimo di cinque anni dopo l’entrata in vigore delle nuove disposizioni, il 50 per
-
-cento del disavanzo del conto d’esercizio in senso ristretto degli istituti di cura riconosciuti e dei reparti di cura ospedalieri
-riconosciuti. Il Governo stabilisce il dispendio e l’utile computabili per ogni giorno di cura.
-2 La disposizione dell’articolo 19 fa stato per analogia.
-3 Il sussidio d’esercizio del Cantone è concesso unicamente se ai beneficiari delle prestazioni vengono fatturate le tariffe
-
-massime fissate dal Cantone.
-49a 100 2. Ospedali
+49a 123 2. Ospedali
 a) Sussidi agli investimenti
 
-Art.
+1 Nella determinazione del sussidio agli investimenti, nei primi dieci anni dopo l'entrata in vigore della revisione parziale
 
-1 Nella determinazione del sussidio agli investimenti, nei primi dieci anni dopo l’entrata in vigore della revisione parziale
-
-vengono tenuti in considerazione, in modo graduale secondo l’anno di sussidio, i sussidi versati negli ultimi quindici anni
-prima dell’entrata in vigore della revisione parziale, nonché i sussidi garantiti dal Governo fino all’entrata in vigore della
+vengono tenuti in considerazione, in modo graduale secondo l'anno di sussidio, i sussidi versati negli ultimi quindici anni
+prima dell'entrata in vigore della revisione parziale, nonché i sussidi garantiti dal Governo fino all'entrata in vigore della
 revisione parziale ma non ancora versati.
-2 I sussidi garantiti prima dell’entrata in vigore della revisione parziale e non ancora versati, vengono versati secondo il
+2 I sussidi garantiti prima dell'entrata in vigore della revisione parziale e non ancora versati, vengono versati secondo il
 
-diritto previgente. Nella determinazione dei sussidi conformemente all’articolo 11 capoverso 3 essi vengono computati al
+diritto previgente. Nella determinazione dei sussidi conformemente all'articolo 11 capoverso 3 essi vengono computati al
 100 percento. Non trova applicazione la limitazione temporale secondo il capoverso 1.
-49b 101
-
 Art.
 
-b) Sussidi d’esercizio
+49b 124
 
-I pagamenti a saldo del Cantone per i disavanzi d'esercizio degli ospedali risultati prima dell’entrata in vigore della
+b) Sussidi d'esercizio
+
+I pagamenti a saldo del Cantone per i disavanzi d'esercizio degli ospedali risultati prima dell'entrata in vigore della
 revisione parziale, avvengono in ragione dei mezzi disponibili entro cinque anni dall'entrata in vigore della revisione
 parziale.
-50 102
-
 Art.
+
+49c 125
+
+3. Case per anziani e di cura e unità di cura
+
+1 A progetti di costruzione per i quali prima dell'entrata in vigore della revisione parziale è stata inoltrata una relativa
+
+domanda conforme alle prescrizioni dei servizi competenti vengono versati sussidi agli investimenti secondo il diritto
+previgente, se viene presentato un conteggio entro sei anni dall'entrata in vigore della revisione parziale. Questo
+termine è sospeso nel corso di una procedura di impugnazione.
+Art.
+
+49d 126
+
+4. Cura e assistenza a domicilio, nonché consulenza alle madri e ai padri
+
+I pagamenti a saldo del Cantone per i disavanzi d'esercizio dei servizi di cura e assistenza a domicilio, nonché di
+consulenza alle madri e ai padri risultati prima dell'entrata in vigore della revisione parziale avvengono in ragione dei
+mezzi disponibili, entro tre anni dall'entrata in vigore della revisione parziale.
+Art.
+
+50 127
 
 Entrata in vigore
 
-Il Governo fissa la data d'entrata in vigore della presente legge. 103 A tal data è abrogata la legge sulla promozione della
-cura degli ammalati del 25 ottobre 1964. 104
+Il Governo fissa la data d'entrata in vigore della presente legge. 128 A tal data è abrogata la legge sulla promozione della
+cura degli ammalati del 25 ottobre 1964. 129
 Art.
 
-51 105
+51 130
 
 Art.
 
-51a 106)
+51a 131)
 
 Ospedale cantonale dei Grigioni
 
@@ -1181,31 +1249,32 @@ Planta, e a procedere a tutte le relative azioni legali.
 2 Il Governo garantisce che tra i membri del Consiglio di fondazione della fondazione "Ospedale cantonale dei Grigioni"
 
 da esso nominati siano rappresentati entrambi i sessi.
-107 XII.
+XII.
+
+... 132
 
 Art.
 
-Disposizioni finali relative alla revisione parziale del 3 marzo 1991
-52 108
+52 133
 
 Disposizioni esecutive
-
 Il Governo emana le necessarie disposizioni esecutive in particolare relative agli articoli 11, 11a, da 18 a 18g, da 32 a 42,
 nonché 49a.
-Appendice 109 alla legge sulla cura degli ammalati (Art. 6a)
+
+Appendice 134 alla legge sulla cura degli ammalati (Art. 6a)
 Offerta avente diritto a sussidi
 Specializzazioni
 
 Assistenza di
-base e centrale
+base e
+centrale
 
 Assistenza di base
 
 Savognin
 Sta.Maria
-Promontogno
-
 Poschiavo
+Promontogno
 
 Schiers
 Scuol
@@ -1214,21 +1283,21 @@ Thusis
 Davos
 Ilanz
 
+Samedan
+
+Ospedale
+cantonale
+dei Grigioni
+
 Medicina interna A)
-- medicina generale e
-d’urgenza
-- medicina interna
+– medicina generale
+e d'urgenza
+– medicina interna
 – pneumologia
 
 a)
 
-Samedan
-
-Ospedale
-cantonale dei
-Grigioni
-
-- angiologia
+– angiologia
 – gastroenterologia
 – cardiologia
 – nefrologia
@@ -1241,25 +1310,28 @@ e)
 
 f)
 
-- infeziologia
+– infeziologia
 – neurologia
 – oncologia
 – reumatologia
 Chirurgia B)
-- chirurgia generale
+– chirurgia generale
 – ortopedia
-- chirurgia viscerale
-- chirurgia toracica e
-vascolare
+– chirurgia viscerale
+– chirurgia toracica
+e vascolare
 – neurochirurgia
 – urologia
-- chirurgia della mano
-- chirurgia mascellare
-- chirurgia plastica
+– chirurgia della
+mano
+– chirurgia
+mascellare
+– chirurgia plastica
 Anestesiologia
 Ostetricia
 Ginecologia
 Medicina intensiva
+ORL
 
 c)
 
@@ -1269,7 +1341,6 @@ d)
 
 g)
 
-ORL
 Pediatria
 
 h)
@@ -1280,12 +1351,12 @@ Radiologia
 – diagnostica
 – radiooncologia
 – medicina nucleare
-Offerta avente diritto a sussidi per le prestazioni mediche e per il servizio di picchetto del settore stazionario.
-Per queste specializzazioni deve essere sempre garantito un servizio d'intervento medico adeguato entro un
-termine sostenibile dal profilo medico, da parte di un medico specialista con qualifica corrispondente e di un
-relativo team.
+Offerta avente diritto a sussidi per le prestazioni mediche e per il servizio di picchetto
+del settore stazionario.
+Per queste specializzazioni deve essere sempre garantito un servizio d'intervento
+medico adeguato entro un termine sostenibile dal profilo medico, da parte di un medico
+specialista con qualifica corrispondente e di un relativo team.
 Offerta avente diritto a sussidi esclusivamente per le prestazioni mediche.
-
 A)
 
 La delimitazione tra la medicina interna e le singole sottospecializzazioni verrà definita singolarmente per ogni
@@ -1377,8 +1448,9 @@ Testo giusta decreto popolare del 4 mar. 2001; vedi nota al titolo
 
 11
 
-Testo giusta decreto popolare del 4 mar. 2001; vedi nota al titolo
+Testo giusta DGC del 13 giu. 2007; M del 20 mar. 2007, 2291; PGC 2006/2007, 1232; posto in vigore il 1° gen. 2008 con
 
+DG dell'11 dic. 2007
 12
 
 Testo giusta DGC del 29 ago. 2005; M del 24 mag. 2005, 559; PGC 2005/2006, 251; posto in vigore il 1° gen. 2006 con
@@ -1421,54 +1493,54 @@ Abrogazione giusta art. 25 n. 2 della legge sugli istituti di formazione in ambi
 
 21
 
-Abrogazione giusta art. 25 n. 2 della legge sugli istituti di formazione in ambito sanitario e sociale
+Testo giusta DGC del 13 giu. 2007; M del 20 mar. 2007, 2291; PGC 2006/2007, 1232; posto in vigore il 1° gen. 2008 con
+DG dell'11 dic. 2007
 
 22
 
-Abrogazione giusta art. 25 n. 2 della legge sugli istituti di formazione in ambito sanitario e sociale
+Testo giusta DGC del 13 giu. 2007; M del 20 mar. 2007, 2291; PGC 2006/2007, 1232; posto in vigore il 1° gen. 2008 con
+DG dell'11 dic. 2007
 
 23
 
-Testo giusta decreto popolare del 4 mar. 2001; vedi nota al titolo
+Introduzione giusta DGC del 13 giu. 2007; M del 20 mar. 2007, 2291; PGC 2006/2007, 1232; posta in vigore il 1° gen.
+2008 con DG dell'11 dic. 2007
 
 24
+
+Abrogazione giusta art. 25 n. 2 della legge sugli istituti di formazione in ambito sanitario e sociale
+
+25
+
+Abrogazione giusta art. 25 n. 2 della legge sugli istituti di formazione in ambito sanitario e sociale
+
+26
+
+Testo giusta decreto popolare del 4 mar. 2001; vedi nota al titolo
+
+27
+
+Testo giusta DGC del 13 giu. 2007; M del 20 mar. 2007, 2291; PGC 2006/2007, 1232; posto in vigore il 1° gen. 2008 con
+DG dell'11 dic. 2007
+
+28
+
+Testo giusta DGC del 13 giu. 2007; M del 20 mar. 2007, 2291; PGC 2006/2007, 1232; posto in vigore il 1° gen. 2008 con
+DG dell'11 dic. 2007
+
+29
 
 Testo giusta DGC del 29 ago. 2005; M del 24 mag. 2005, 559; PGC 2005/2006, 251; posto in vigore il 1° gen. 2006 con
 DG del 13 dic. 2005.
 
-25
-
-Testo giusta decreto popolare del 4 mar. 2001; vedi nota al titolo
-
-26
-
-Testo giusta DGC del 26 ago. 2004; M del 25 mag. 2004, 759; PGC 2004/05, 409; posto in vigore il 1° gen. 2005 con DG
-del 6 dic. 2004
-
-27
-
-Introduzione giusta DGC del 26 ago. 2004; M del 25 mag. 2004, 759; PGC 2004/05, 409; posta in vigore il 1° gen. 2005
-con DG del 6 dic. 2004
-
-28
-
-Introduzione giusta DGC del 26 ago. 2004; M del 25 mag. 2004, 759; PGC 2004/05, 409; posta in vigore il 1° gen. 2005
-con DG del 6 dic. 2004
-
-29
-
-Testo giusta DGC del 26 ago. 2004; M del 25 mag. 2004, 759; PGC 2004/05, 409; posto in vigore il 1° gen. 2005 con DG
-
-del 6 dic. 2004
 30
 
-Testo cpv. 1 e 2 e introduzione cpv. 3-5 giusta DGC del 26 ago. 2004; M del 25 mag. 2004, 759; PGC 2004/05, 409; posti
-in vigore il 1° gen. 2005 con DG del 6 dic. 2004
+Testo giusta DGC del 13 giu. 2007; M del 20 mar. 2007, 2291; PGC 2006/2007, 1232; posto in vigore il 1° gen. 2008 con
+DG dell'11 dic. 2007
 
 31
 
-Introduzione giusta DGC del 26 ago. 2004; M del 25 mag. 2004, 759; PGC 2004/05, 409; posta in vigore il 1° gen. 2005
-con DG del 6 dic. 2004
+Testo giusta decreto popolare del 4 mar. 2001; vedi nota al titolo
 
 32
 
@@ -1477,8 +1549,8 @@ del 6 dic. 2004
 
 33
 
-Testo giusta DGC del 30 ago. 2005; M del 24 mag. 2005, 657; PGC 2005/2006, 277; posto in vigore il 1° gen. 2006 con
-DG del 13 dic. 2005
+Introduzione giusta DGC del 26 ago. 2004; M del 25 mag. 2004, 759; PGC 2004/05, 409; posta in vigore il 1° gen. 2005
+con DG del 6 dic. 2004
 
 34
 
@@ -1487,27 +1559,28 @@ con DG del 6 dic. 2004
 
 35
 
-Abrogazione giusta DGC del 26 ago. 2004; M del 25 mag. 2004, 759; PGC 2004/05, 409; posta in vigore il 1° gen. 2005
-con DG del 6 dic. 2004
+Testo giusta DGC del 26 ago. 2004; M del 25 mag. 2004, 759; PGC 2004/05, 409; posto in vigore il 1° gen. 2005 con DG
+del 6 dic. 2004
 
 36
 
-Abrogazione giusta decreto popolare del 4 mar. 2001; vedi nota al titolo
+Testo cpv. 1 e 2 e introduzione cpv. 3-5 giusta DGC del 26 ago. 2004; M del 25 mag. 2004, 759; PGC 2004/05, 409; posti
+in vigore il 1° gen. 2005 con DG del 6 dic. 2004
 
 37
 
-Abrogazione giusta DGC del 26 ago. 2004; M del 25 mag. 2004, 759; PGC 2004/05, 409; posta in vigore il 1° gen. 2005
+Introduzione giusta DGC del 26 ago. 2004; M del 25 mag. 2004, 759; PGC 2004/05, 409; posta in vigore il 1° gen. 2005
 con DG del 6 dic. 2004
 
 38
 
-Testo dei capoversi 1, 3 e 4, nonché introduzione del capoverso 5 giusta DGC del 29 ago. 2005; M del 24 mag. 2005,
-559; PGC 2005/2006, 251; posto in vigore il 1° gen. 2006 con DG del 13 dic. 2005.
+Testo giusta DGC del 26 ago. 2004; M del 25 mag. 2004, 759; PGC 2004/05, 409; posto in vigore il 1° gen. 2005 con DG
+del 6 dic. 2004
 
 39
 
 Testo giusta DGC del 30 ago. 2005; M del 24 mag. 2005, 657; PGC 2005/2006, 277; posto in vigore il 1° gen. 2006 con
-DG del 13 dic. 2005.
+DG del 13 dic. 2005
 
 40
 
@@ -1516,59 +1589,62 @@ con DG del 6 dic. 2004
 
 41
 
-Testo giusta DGC del 29 ago. 2005; M del 24 mag. 2005, 559; PGC 2005/2006, 251; posto in vigore il 1° gen. 2006 con
-DG del 13 dic. 2005.
+Abrogazione giusta DGC del 26 ago. 2004; M del 25 mag. 2004, 759; PGC 2004/05, 409; posta in vigore il 1° gen. 2005
+con DG del 6 dic. 2004
 
 42
 
-Introduzione giusta DGC del 26 ago. 2004; M del 25 mag. 2004, 759; PGC 2004/05, 409; posta in vigore il 1° gen. 2005
-con DG del 6 dic. 2004
+Abrogazione giusta decreto popolare del 4 mar. 2001; vedi nota al titolo
 
 43
 
-Introduzione giusta DGC del 26 ago. 2004; M del 25 mag. 2004, 759; PGC 2004/05, 409; posta in vigore il 1° gen. 2005
+Abrogazione giusta DGC del 26 ago. 2004; M del 25 mag. 2004, 759; PGC 2004/05, 409; posta in vigore il 1° gen. 2005
 con DG del 6 dic. 2004
 
 44
 
-Introduzione giusta DGC del 26 ago. 2004; M del 25 mag. 2004, 759; PGC 2004/05, 409; posta in vigore il 1° gen. 2005
-con DG del 6 dic. 2004
+Testo dei capoversi 1, 3 e 4, nonché introduzione del capoverso 5 giusta DGC del 29 ago. 2005; M del 24 mag. 2005,
+559; PGC 2005/2006, 251; posto in vigore il 1° gen. 2006 con DG del 13 dic. 2005.
 
 45
 
+Testo giusta DGC del 30 ago. 2005; M del 24 mag. 2005, 657; PGC 2005/2006, 277; posto in vigore il 1° gen. 2006 con
+DG del 13 dic. 2005.
+
+46
+
 Introduzione giusta DGC del 26 ago. 2004; M del 25 mag. 2004, 759; PGC 2004/05, 409; posta in vigore il 1° gen. 2005
 con DG del 6 dic. 2004
 
-46
+47
 
 Testo giusta DGC del 29 ago. 2005; M del 24 mag. 2005, 559; PGC 2005/2006, 251; posto in vigore il 1° gen. 2006 con
 DG del 13 dic. 2005.
 
-47
+48
 
 Introduzione giusta DGC del 26 ago. 2004; M del 25 mag. 2004, 759; PGC 2004/05, 409; posta in vigore il 1° gen. 2005
 con DG del 6 dic. 2004
 
-48
-
-Testo giusta decreto popolare del 4 mar. 2001; vedi nota al titolo
-
 49
 
-Testo giusta decreto popolare del 4 mar. 2001; vedi nota al titolo
+Introduzione giusta DGC del 26 ago. 2004; M del 25 mag. 2004, 759; PGC 2004/05, 409; posta in vigore il 1° gen. 2005
+con DG del 6 dic. 2004
 
 50
 
-Introduzione giusta decreto popolare del 4 mar. 2001; vedi nota al titolo
+Introduzione giusta DGC del 26 ago. 2004; M del 25 mag. 2004, 759; PGC 2004/05, 409; posta in vigore il 1° gen. 2005
+con DG del 6 dic. 2004
 
 51
 
-Testo giusta decreto popolare del 4 mar. 2001; vedi nota al titolo
+Introduzione giusta DGC del 26 ago. 2004; M del 25 mag. 2004, 759; PGC 2004/05, 409; posta in vigore il 1° gen. 2005
+con DG del 6 dic. 2004
 
 52
 
-Testo giusta DGC del 26 ago. 2004; M del 25 mag. 2004, 759; PGC 2004/05, 409; posto in vigore il 1° gen. 2005 con DG
-del 6 dic. 2004
+Testo giusta DGC del 29 ago. 2005; M del 24 mag. 2005, 559; PGC 2005/2006, 251; posto in vigore il 1° gen. 2006 con
+DG del 13 dic. 2005.
 
 53
 
@@ -1577,216 +1653,343 @@ con DG del 6 dic. 2004
 
 54
 
-Introduzione giusta decreto popolare del 4 mar. 2001; vedi nota al titolo
+Testo giusta DGC del 13 giu. 2007; M del 20 mar. 2007, 2291; PGC 2006/2007, 1232; posto in vigore il 1° gen. 2008 con
+DG dell'11 dic. 2007
 
 55
 
-Introduzione giusta decreto popolare del 4 mar. 2001; vedi nota al titolo
+Testo giusta decreto popolare del 4 mar. 2001; vedi nota al titolo
 
 56
+
+Testo giusta DGC del 13 giu. 2007; M del 20 mar. 2007, 2291; PGC 2006/2007, 1232; posto in vigore il 1° gen. 2008 con
+DG dell'11 dic. 2007
+
+57
+
+Testo giusta DGC del 13 giu. 2007; M del 20 mar. 2007, 2291; PGC 2006/2007, 1232; posto in vigore il 1° gen. 2008 con
+DG dell'11 dic. 2007
+
+58
+
+Introduzione giusta DGC del 13 giu. 2007; M del 20 mar. 2007, 2291; PGC 2006/2007, 1232; posta in vigore il 1° gen.
+2008 con DG dell'11 dic. 2007
+
+59
+
+Introduzione giusta decreto popolare del 4 mar. 2001; vedi nota al titolo
+
+60
+
+Testo giusta decreto popolare del 4 mar. 2001; vedi nota al titolo
+
+61
+
+Testo giusta DGC del 13 giu. 2007; M del 20 mar. 2007, 2291; PGC 2006/2007, 1232; posto in vigore il 1° gen. 2008 con
+DG dell'11 dic. 2007
+
+62
+
+Testo giusta DGC del 13 giu. 2007; M del 20 mar. 2007, 2291; PGC 2006/2007, 1232; posto in vigore il 1° gen. 2008 con
+DG dell'11 dic. 2007
+
+63
+
+Testo giusta DGC del 13 giu. 2007; M del 20 mar. 2007, 2291; PGC 2006/2007, 1232; posto in vigore il 1° gen. 2008 con
+DG dell'11 dic. 2007
+
+64
+
+Testo giusta DGC del 13 giu. 2007; M del 20 mar. 2007, 2291; PGC 2006/2007, 1232; posto in vigore il 1° gen. 2008 con
+DG dell'11 dic. 2007
+
+65
+
+Testo giusta DGC del 13 giu. 2007; M del 20 mar. 2007, 2291; PGC 2006/2007, 1232; posto in vigore il 1° gen. 2008 con
+DG dell'11 dic. 2007
+
+66
+
+Introduzione giusta DGC del 26 ago. 2004; M del 25 mag. 2004, 759; PGC 2004/05, 409; posta in vigore il 1° gen. 2005
+con DG del 6 dic. 2004
+
+67
+
+Introduzione giusta decreto popolare del 4 mar. 2001; vedi nota al titolo
+
+68
+
+Introduzione giusta decreto popolare del 4 mar. 2001; vedi nota al titolo
+
+69
+
+Testo giusta DGC del 13 giu. 2007; M del 20 mar. 2007, 2291; PGC 2006/2007, 1232; posto in vigore il 1° gen. 2008 con
+DG dell'11 dic. 2007
+
+70
+
+Abrogazione giusta DGC del 13 giu. 2007; M del 20 mar. 2007, 2291; PGC 2006/2007, 1232; posta in vigore il 1° gen.
+2008 con DG dell'11 dic. 2007
+
+71
+
+Abrogazione giusta DGC del 13 giu. 2007; M del 20 mar. 2007, 2291; PGC 2006/2007, 1232; posta in vigore il 1° gen.
+2008 con DG dell'11 dic. 2007
+
+72
 
 Abrogazione giusta DGC del 18 ott. 2005; M del 28 giu. 2005, 769; PGC 2005/2006, 545; posta in vigore retroattivamente
 al 1° gen. 2006 con DG del 31 gen. 2006
 
-57
+73
 
 Introduzione giusta decreto popolare del 4 mar. 2001; vedi nota al titolo
 
-58
+74
 
 Abrogazione giusta decreto popolare del 30 nov. 2003; entra in vigore il 1° gen. 2004
 
-59
+75
 
-Introduzione giusta DGC del 18 ott. 2005; M del 28 giu. 2005, 769; PGC 2005/2006, 545; posta in vigore retroattivamente
-al 1° gen. 2006 con DG del 31 gen. 2006
+Abrogazione giusta DGC del 13 giu. 2007; M del 20 mar. 2007, 2291; PGC 2006/2007, 1232; posta in vigore il 1° gen.
+2008 con DG dell'11 dic. 2007
 
-60
-
-Introduzione giusta DGC del 18 ott. 2005; M del 28 giu. 2005, 769; PGC 2005/2006, 545; posta in vigore retroattivamente
-al 1° gen. 2006 con DG del 31 gen. 2006
-
-61
+76
 
 Introduzione giusta decreto popolare del 4 mar. 2001; vedi nota al titolo
 
-62
+77
 
 Introduzione giusta decreto popolare del 4 mar. 2001; vedi nota al titolo
 
-63
+78
 
 Testo giusta art. 25 n. 2 della legge sugli istituti di formazione in ambito sanitario e sociale
 
-64
+79
 
 Testo giusta art. 25 n. 2 della legge sugli istituti di formazione in ambito sanitario e sociale
 
-65
+80
 
 Testo giusta art. 25 n. 2 della legge sugli istituti di formazione in ambito sanitario e sociale
 
-66
+81
 
 Testo giusta art. 25 n. 2 della legge sugli istituti di formazione in ambito sanitario e sociale
 
-67
+82
 
 Abrogazione giusta art. 25 n. 2 della legge sugli istituti di formazione in ambito sanitario e sociale
 
-68
+83
 
 Abrogazione giusta art. 25 n. 2 della legge sugli istituti di formazione in ambito sanitario e sociale
 
-69
+84
 
 Abrogazione giusta DGC del 29 ago. 2005; M del 24 mag. 2005, 559; PGC 2005/2006, 251; posta in vigore il 1° gen. 2006
 con DG del 13 dic. 2005.
 
-70
+85
 
 Testo giusta DGC del 29 ago. 2005; M del 24 mag. 2005, 559; PGC 2005/2006, 251; posto in vigore il 1° gen. 2006 con
 DG del 13 dic. 2005.
-
-71
-
-Abrogazione giusta decreto popolare del 24 set. 1989; vedi nota all'art. 20.
-
-72
-
-Abrogazione giusta decreto popolare del 30 nov. 2003; entra in vigore il 1° gen. 2004
-
-73
-
-Abrogazione giusta decreto popolare del 30 nov. 2003; entra in vigore il 1° gen. 2004
-
-74
-
-Testo giusta decreto popolare del 28 set. 1997; M del 4 mar. 1997, 69; PGC 1997/98, 102
-
-75
-
-Abrogazione giusta DGC del 26 ago. 2004; M del 25 mag. 2004, 759; PGC 2004/05, 409; posta in vigore il 1° gen. 2005
-con DG del 6 dic. 2004
-
-76
-
-Abrogazione giusta art. 40 cpv. 2 legge sull'aiuto in caso di catastrofe, CSC 630.100
-
-77
-
-Abrogazione giusta art. 40 cpv. 2 legge sull'aiuto in caso di catastrofe, CSC 630.100
-
-78
-
-Abrogazione giusta art. 40 cpv. 2 legge sull'aiuto in caso di catastrofe, CSC 630.100
-
-79
-
-Abrogazione giusta art. 40 cpv. 2 legge sull'aiuto in caso di catastrofe, CSC 630.100
-
-80
-
-Abrogazione giusta art. 40 cpv. 2 legge sull'aiuto in caso di catastrofe, CSC 630.100
-
-81
-
-Testo giusta decreto popolare del 28 set. 1997; vedi nota art. 31
-
-82
-
-Testo giusta decreto popolare del 28 set. 1997; vedi nota art. 31
-
-83
-
-Testo giusta decreto popolare del 28 set. 1997; vedi nota art. 31
-
-84
-
-Testo giusta decreto popolare del 28 set. 1997; vedi nota art. 31
-
-85
-
-Testo giusta decreto popolare del 28 set. 1997; vedi nota art. 31
 
 86
 
-Testo giusta decreto popolare del 28 set. 1997; vedi nota art. 31
+Abrogazione giusta decreto popolare del 24 set. 1989; vedi nota all'art. 20.
 
 87
 
-Testo giusta decreto popolare del 28 set. 1997; vedi nota art. 31
+Abrogazione giusta decreto popolare del 30 nov. 2003; entra in vigore il 1° gen. 2004
 
 88
+
+Abrogazione giusta decreto popolare del 30 nov. 2003; entra in vigore il 1° gen. 2004
+
+89
+
+Testo giusta DGC del 13 giu. 2007; M del 20 mar. 2007, 2291; PGC 2006/2007, 1232; posto in vigore il 1° gen. 2008 con
+DG dell'11 dic. 2007
+
+90
+
+Testo giusta DGC del 13 giu. 2007; M del 20 mar. 2007, 2291; PGC 2006/2007, 1232; posto in vigore il 1° gen. 2008 con
+DG dell'11 dic. 2007
+
+91
+
+Testo giusta DGC del 13 giu. 2007; M del 20 mar. 2007, 2291; PGC 2006/2007, 1232; posto in vigore il 1° gen. 2008 con
+DG dell'11 dic. 2007
+
+92
+
+Testo giusta DGC del 13 giu. 2007; M del 20 mar. 2007, 2291; PGC 2006/2007, 1232; posto in vigore il 1° gen. 2008 con
+DG dell'11 dic. 2007
+
+93
+
+Abrogazione giusta DGC del 13 giu. 2007; M del 20 mar. 2007, 2291; PGC 2006/2007, 1232; posta in vigore il 1° gen.
+2008 con DG dell'11 dic. 2007
+
+94
 
 Abrogazione giusta DGC del 26 ago. 2004; M del 25 mag. 2004, 759; PGC 2004/05, 409; posta in vigore il 1° gen. 2005
 con DG del 6 dic. 2004
 
-89
+95
 
-Introduzione giusta decreto popolare del 3 mar. 1991; vedi nota all'art. 3; numerazione articolo giusta decreto popolare
-del 28 set. 1997; vedi nota art. 31
+Introduzione giusta DGC del 13 giu. 2007; M del 20 mar. 2007, 2291; PGC 2006/2007, 1232; posta in vigore il 1° gen.
+2008 con DG dell'11 dic. 2007
 
-90
+96
+
+Introduzione giusta DGC del 13 giu. 2007; M del 20 mar. 2007, 2291; PGC 2006/2007, 1232; posta in vigore il 1° gen.
+2008 con DG dell'11 dic. 2007
+
+97
+
+Introduzione giusta DGC del 13 giu. 2007; M del 20 mar. 2007, 2291; PGC 2006/2007, 1232; posta in vigore il 1° gen.
+2008 con DG dell'11 dic. 2007
+
+98
+
+Introduzione giusta DGC del 13 giu. 2007; M del 20 mar. 2007, 2291; PGC 2006/2007, 1232; posta in vigore il 1° gen.
+2008 con DG dell'11 dic. 2007
+
+99
+
+Introduzione giusta DGC del 13 giu. 2007; M del 20 mar. 2007, 2291; PGC 2006/2007, 1232; posta in vigore il 1° gen.
+2008 con DG dell'11 dic. 2007
+
+100
+
+Introduzione giusta DGC del 13 giu. 2007; M del 20 mar. 2007, 2291; PGC 2006/2007, 1232; posta in vigore il 1° gen.
+2008 con DG dell'11 dic. 2007
+
+101
+
+Abrogazione giusta DGC del 13 giu. 2007; M del 20 mar. 2007, 2291; PGC 2006/2007, 1232; posta in vigore il 1° gen.
+2008 con DG dell'11 dic. 2007
+
+102
+
+Abrogazione giusta art. 40 cpv. 2 legge sull'aiuto in caso di catastrofe, CSC 630.100
+
+103
+
+Abrogazione giusta art. 40 cpv. 2 legge sull'aiuto in caso di catastrofe, CSC 630.100
+
+104
+
+Abrogazione giusta art. 40 cpv. 2 legge sull'aiuto in caso di catastrofe, CSC 630.100
+
+105
+
+Abrogazione giusta art. 40 cpv. 2 legge sull'aiuto in caso di catastrofe, CSC 630.100
+
+106
+
+Testo giusta decreto popolare del 28 set. 1997; vedi nota art. 31
+
+107
+
+Testo giusta decreto popolare del 28 set. 1997; vedi nota art. 31
+
+108
+
+Testo giusta decreto popolare del 28 set. 1997; vedi nota art. 31
+
+109
+
+Testo giusta decreto popolare del 28 set. 1997; vedi nota art. 31
+
+110
+
+Testo giusta decreto popolare del 28 set. 1997; vedi nota art. 31
+
+111
+
+Testo giusta decreto popolare del 28 set. 1997; vedi nota art. 31
+
+112
+
+Testo giusta decreto popolare del 28 set. 1997; vedi nota art. 31
+
+113
+
+Abrogazione giusta DGC del 26 ago. 2004; M del 25 mag. 2004, 759; PGC 2004/05, 409; posta in vigore il 1° gen. 2005
+con DG del 6 dic. 2004
+
+114
+
+Introduzione giusta decreto popolare del 3 mar. 1991; vedi nota all'art. 3; numerazione articolo giusta decreto
+popolare del 28 set. 1997; vedi nota art. 31
+
+115
 
 Testo giusta DGC del 29 ago. 2005; M del 24 mag. 2005, 559; PGC 2005/2006, 251; posto in vigore il 1° gen. 2006 con
 DG del 13 dic. 2005.
 
-91
+116
 
 Testo giusta DGC del 26 ago. 2004; M del 25 mag. 2004, 759; PGC 2004/05, 409; posto in vigore il 1° gen. 2005 con DG
 del 6 dic. 2004
 
-92
+117
 
 Testo giusta legge sull’organizzazione della psichiatria; CSC 500.900
 
-93
+118
 
-Introduzione giusta decreto popolare del 3 mar. 1991; vedi nota all'art. 3; numerazione articolo giusta decreto popolare
-del 28 set. 1997; vedi nota art. 31
+Introduzione giusta decreto popolare del 3 mar. 1991; vedi nota all'art. 3; numerazione articolo giusta decreto
+popolare del 28 set. 1997; vedi nota art. 31
 
-94
+119
 
-Testo giusta decreto popolare del 4 mar. 2001; vedi nota al titolo
+Testo giusta DGC del 13 giu. 2007; M del 20 mar. 2007, 2291; PGC 2006/2007, 1232; posto in vigore il 1° gen. 2008 con
+DG dell'11 dic. 2007
 
-95
+120
 
-CSC 500.000
+Giusto: Art. 6
 
-96
+121
 
-Introduzione giusta DGC del 30 ago. 2005; M del 24 mag. 2005, 657; PGC 2005/2006, 277; posta in vigore il 1° gen. 2006
-con DG del 13 dic. 2005.
+Abrogazione giusta DGC del 13 giu. 2007; M del 20 mar. 2007, 2291; PGC 2006/2007, 1232; posta in vigore il 1° gen.
+2008 con DG dell'11 dic. 2007
 
-97
+122
 
-Testo giusta decreto popolare del 4 mar. 2001; vedi nota al titolo
+Abrogazione giusta DGC del 13 giu. 2007; M del 20 mar. 2007, 2291; PGC 2006/2007, 1232; posta in vigore il 1° gen.
+2008 con DG dell'11 dic. 2007
 
-98
-
-Testo giusta DGC del 26 ago. 2004; M del 25 mag. 2004, 759; PGC 2004/05, 409; posto in vigore il 1° gen. 2005 con DG
-del 6 dic. 2004
-
-99
-
-Testo giusta decreto popolare del 4 mar. 2001; vedi nota al titolo
-
-100
+123
 
 Introduzione giusta DGC del 26 ago. 2004; M del 25 mag. 2004, 759; PGC 2004/05, 409; posta in vigore il 1° gen. 2005
 con DG del 6 dic. 2004
 
-101
+124
 
 Introduzione giusta DGC del 26 ago. 2004; M del 25 mag. 2004, 759; PGC 2004/05, 409; posta in vigore il 1° gen. 2005
 con DG del 6 dic. 2004
 
-102
+125
+
+Introduzione giusta DGC del 13 giu. 2007; M del 20 mar. 2007, 2291; PGC 2006/2007, 1232; posta in vigore il 1° gen.
+2008 con DG dell'11 dic. 2007
+
+126
+
+Introduzione giusta DGC del 13 giu. 2007; M del 20 mar. 2007, 2291; PGC 2006/2007, 1232; posta in vigore il 1° gen.
+2008 con DG dell'11 dic. 2007
+
+127
 
 Nuova numerazione giusta decreto popolare del 4 mar. 2001; vedi nota al titolo
 
-103
+128
 
 Entrata in vigore il 1o gen. 1980 giusta DG 10 dic. 1979; fa parte della revisione parziale del 24 set. 1989, entrata in
 vigore il 1o gen. 1990, la seguente disposizione transitoria: La revisione parziale viene dichiarata in vigore dal Governo
@@ -1794,30 +1997,31 @@ dopo la sua accettazione da parte del Popolo. Per i progetti che sono stati annu
 ricevono più sussidi federali, vale il riveduto art. 20 cpv. 2, nella misura in cui i progetti non siano ancora conclusi alla
 data della dichiarazione in vigore della presente disposizione
 
-104
+129
 
 AGS 1964, 537
 
-105
+130
 
 Abrogazione giusta DGC del 29 ago. 2005; M del 24 mag. 2005, 559; PGC 2005/2006, 251; posta in vigore il 1° gen.
 2006 con DG del 13 dic. 2005.
 
-106
+131
 
 Introduzione giusta DGC del 30 ago. 2005; M del 24 mag. 2005, 657; PGC 2005/2006, 277; posta in vigore il 1° gen.
 2006 con DG del 13 dic. 2005.
 
-107
+132
 
-Introduzione giusta decreto popolare del 3 mar. 1991; vedi nota all'art. 3
+Abrogazione giusta DGC del 13 giu. 2007; M del 20 mar. 2007, 2291; PGC 2006/2007, 1232; posta in vigore il 1° gen.
+2008 con DG dell'11 dic. 2007
 
-108
+133
 
 Testo giusta DGC del 26 ago. 2004; M del 25 mag. 2004, 759; PGC 2004/05, 409; posto in vigore il 1° gen. 2005 con DG
 del 6 dic. 2004
 
-109
+134
 
 Introduzione giusta DGC del 29 ago. 2005; M del 24 mag. 2005, 559; PGC 2005/2006, 251; posta in vigore il 1° gen.
 2006 con DG del 13 dic. 2005.
