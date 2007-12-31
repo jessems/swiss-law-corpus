@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "3.2136"
 title: "REGLEMENT über das Rechnungswesen der Gemeinden"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/89679/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/89686/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18096"
 format: "pdf"
 ---
@@ -12,11 +12,11 @@ format: "pdf"
 3.2136
 REGLEMENT
 über das Rechnungswesen der Gemeinden
-(vom 4. Juni 1985; Stand am 1. Januar 2007)
+(vom 4. Juni 1985 1 ; Stand am 1. Januar 2008)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf Artikel 9 der Verordnung über den Finanzausgleich vom 3. Juni
-1981 1 ,
+1981,
 beschliesst:
 1. Abschnitt:
 
@@ -32,12 +32,11 @@ dere den Voranschlag und die Rechnung sowie die Finanzaufsicht des Kantons.
 2 Es gilt für die Einwohnergemeinden und deren selbständige öffentlichrechtliche Anstalten. Die Rechnungen der unselbständigen Anstalten und
 Betriebe sind in die Gemeinderechnungen einzugliedern.
 Übergangsbestimmung
-Ab dem Voranschlag 1986 können die Gemeinden das neue Rechnungsmodell einführen. Mit dem Voranschlag 1989 müssen sie es einführen. Die Finanzdirektion kann
-in begründeten Fällen die Frist um ein Jahr erstrecken. Das vorliegende Reglement gilt
-nur für die Gemeinden, welche das neue Rechnungsmodell eingeführt haben.
+2
+...
 3 Die Finanzdirektion Uri kann für die Zweckverbände sowie die Anstalten
 
-und Betriebe der Gemeinden Ausnahmen vom Geltungsbereich bewilligen. 2
+und Betriebe der Gemeinden Ausnahmen vom Geltungsbereich bewilligen. 3
 
 Artikel 2
 
@@ -52,9 +51,12 @@ sowie der qualitativen und quantitativen Bindung der im Voranschlag eingestellte
 ___________
 1
 
-RB 3.2134
-Eingefügt durch RRB vom 27. Januar 1998, in Kraft seit 1. Januar 1998
-(AB vom 6. Februar 1998)
+AB vom 21. Juni 1985
+Aufgehoben durch RRB vom 21. November 2006, in Kraft gesetzt auf den
+1. Januar 2008 (AB vom 15. Dezember 2006).
+3
+Eingefügt durch RRB vom 27. Januar 1998, in Kraft gesetzt auf den 1. Januar 1998
+(AB vom 6. Februar 1998).
 2
 
 1
@@ -90,15 +92,12 @@ Artikel 5
 
 c) Zahlungskredite und Kreditüberschreitung
 
-1 Zahlungskredite ermächtigen die Exekutive, bis zu einer bestimmten Sum-
+1 Zahlungskredite
 
-me für einen bestimmten Zweck Zahlungen zu leisten.
-2 Zahlungskredite werden als Voranschlags- oder als Nachtragskredite be-
-
-willigt.
-3 Nachtragskredite
-
-ergänzen einen Voranschlagskredit, wenn dieser nicht
+ermächtigen die Exekutive, bis zu einer bestimmten
+Summe für einen bestimmten Zweck Zahlungen zu leisten.
+2 Zahlungskredite werden als Voranschlags- oder als Nachtragskredite bewilligt.
+3 Nachtragskredite ergänzen einen Voranschlagskredit, wenn dieser nicht
 ausreicht.
 4 Eine Kreditüberschreitung liegt vor, wenn ein Voranschlagskredit ohne
 Nachtragskredit überzogen wird oder Zahlungen ohne Zahlungskredit erfolgen.
@@ -116,10 +115,12 @@ Verfahrensgrundsätze
 1 Der jährliche Zahlungsbedarf aufgrund der Verpflichtungen ist in den Vor-
 
 anschlag aufzunehmen.
-2 Zeigt sich vor oder während der Ausführung eines Projektes, dass der be-
+sich vor oder während der Ausführung eines Projektes, dass der
+bewilligte Verpflichtungskredit nicht ausreicht, ist in der Regel ein Zusatzkredit vor der Erteilung neuer Aufträge einzuholen. Im gleichen Sinne ist ein
+Nachtragskredit einzufordern, wenn ein Zahlungskredit nicht ausreicht.
 
-willigte Verpflichtungskredit nicht ausreicht, ist in der Regel ein Zusatzkredit
-vor der Erteilung neuer Aufträge einzuholen. Im gleichen Sinne ist ein Nachtragskredit einzufordern, wenn ein Zahlungskredit nicht ausreicht.
+2 Zeigt
+
 2
 
 3.2136
@@ -142,7 +143,7 @@ renz der Kantonalen Finanzdirektoren vom 2. Juli 1981.
 zum Rechnungswesen der Gemeinden erlassen.
 3 Die Finanzdirektion Uri kann für Zweckverbände sowie Anstalten und Be-
 
-triebe der Gemeinden branchenübliche Ausnahmen bewilligen. 3
+triebe der Gemeinden branchenübliche Ausnahmen bewilligen. 4
 
 Artikel 9
 
@@ -165,16 +166,18 @@ können zusätzlich eine institutionelle Gliederung verwenden.
 8 Volkswirtschaft
 9 Finanzen und Steuern
 3 Die Jahresrechnung per 31. Dezember umfasst:
-
 a) die Gemeinderechnung mit Verwaltungsrechnung und Bestandesrechnung;
 b) die Spezialfinanzierungen und Fonds;
-c) die Rechnungen der angeschlossenen Anstalten und Kassen.
-
+c) die Rechnungen der angeschlossenen Anstalten und Kassen;
+d) den Anhang zur Jahresrechnung 5 .
 ___________
-3
+4
 
-Eingefügt durch RRB vom 27. Januar 1998, in Kraft seit 1. Januar 1998
-(AB vom 6. Februar 1998)
+Eingefügt durch RRB vom 27. Januar 1998, in Kraft gesetzt auf den 1. Januar 1998
+(AB vom 6. Februar 1998).
+5
+Eingefügt durch RRB vom 21. November 2006, in Kraft gesetzt auf den 1. Januar 2008
+(AB vom 15. Dezember 2006).
 
 3
 
@@ -206,9 +209,10 @@ Finanzvermögen
 
 a) Flüssige Mittel
 b) Guthaben
-c) Anlagen
+c) Anlagen 6
 — Festverzinsliche Wertpapiere
-— Aktien und Anteilscheine
+— Aktien
+— Anteilscheine
 — Darlehen
 — Grundstücke
 — Vorräte
@@ -216,8 +220,8 @@ c) Anlagen
 Nominalwert
 Nominalwert
 Nominalwert
-Kurswert, höchstens
-Anschaffungswert
+höchstens Kurswert
+höchstens Anschaffungswert
 Nominalwert
 höchstens Verkehrswert
 Einstandswert,
@@ -234,24 +238,35 @@ Verwaltungsvermögen
 a) Sachgüter
 — Grundstücke
 — Tiefbauten
-— Hochbauten
-— Mobilien, Maschinen
+—
+—
+
+Hochbauten
+
+Mobilien, Maschinen
 Fahrzeuge
-b) Darlehen und Beteiligungen
-c) Investitionsbeiträge
-2 Artikel 19 bleibt vorbehalten.
-4
+___________
+6
 
 Anschaffungswert
 Erstellungswert
 Anschaffungs- bzw.
 Erstellungswert
 Anschaffungswert
-Nominalwert
-Aktivierungsbetrag
+
+Fassung gemäss RRB vom 21. November 2006, in Kraft gesetzt auf den 1. Januar 2008
+(AB vom 15. Dezember 2006).
+
+4
 
 3.2136
+b) Darlehen und Beteiligungen
+c) Investitionsbeiträge
+2 Artikel 19 bleibt vorbehalten.
 Artikel 14
+
+Nominalwert
+Aktivierungsbetrag
 
 Spezialfinanzierungen
 
@@ -285,7 +300,7 @@ Artikel 17
 
 Laufende Rechnung
 
-Die Laufende Rechnung enthält den Aufwand und den Ertrag einer Rechnungsperiode. Diese verändern das Eigenkapital oder den Bilanzfehlbetrag.
+Die Laufende Rechnung enthält den Aufwand und den Ertrag einer Rechnungsperiode. 7
 Artikel 18
 
 Vorfinanzierungen (Vorwegdeckung von Investitionen)
@@ -293,7 +308,18 @@ Vorfinanzierungen (Vorwegdeckung von Investitionen)
 1 Vorfinanzierungen können zur Finanzierung bevorstehender Investitionen
 
 gebildet werden. Sie sind für die Abschreibung des Vorhabens zu verwenden.
-2 Vorfinanzierungen bedürfen einer Rechtsgrundlage. Ist ihr Zweck anderswie erfüllt oder wird er nicht mehr verfolgt, sind sie aufzulösen.
+___________
+7
+
+Fassung gemäss RRB vom 21. November 2006, in Kraft gesetzt auf den 1. Januar 2008
+(AB vom 15. Dezember 2006).
+
+5
+
+3.2136
+2 Vorfinanzierungen bedürfen einer Rechtsgrundlage. Ist ihr Zweck anders-
+
+wie erfüllt oder wird er nicht mehr verfolgt, sind sie aufzulösen.
 Artikel 19
 
 Abschreibungen (Nachdeckung von Investitionen)
@@ -301,14 +327,11 @@ Abschreibungen (Nachdeckung von Investitionen)
 1 Abschreibungen auf dem Finanzvermögen sind nur dann vorzunehmen,
 
 wenn die Verkehrswerte unter die Buchwerte fallen.
-5
-
-3.2136
 2 Das Verwaltungsvermögen, mit Ausnahme der Darlehen und Beteiligun-
 
 gen sowie der Bilanzfehlbetrag sind vollständig abzuschreiben.
 jährlichen Abschreibungssätze auf dem Restbuchwert werden wie
-folgt festgesetzt: 4
+folgt festgesetzt: 8
 Verwaltungsvermögen
 Abschreibungssatz
 %
@@ -332,23 +355,43 @@ Bilanzfehlbetrag
 3 Die
 
 Übergangsbestimmung
-5
+9
 ...
-4 ... 6
+4 ... 10
 
 Übergangsbestimmung
-7
+11
 ...
 
 Artikel 20
 
 Zusätzliche Abschreibungen
 
-1 Ein Ertragsüberschuss der Laufenden Rechnung ist vorerst zur Vermin-
+1 Ein Ertragsüberschuss der Laufenden Rechnung ist vorerst zur Verminde-
 
-derung des Bilanzfehlbetrages zu verwenden. Die Regelung der weiteren
+rung des Bilanzfehlbetrages zu verwenden. Die Regelung der weiteren
 Verwendung eines Ertragsüberschusses ist Sache der Gemeinden.
-2 Zusätzliche Abschreibungen sind in der Regel in den Voranschlag aufzunehmen.
+___________
+8
+
+Fassung gemäss RRB vom 16. Juni 1998, in Kraft gesetzt auf den 1. Januar 1999
+(AB vom 24. Juli 1998).
+9
+Aufgehoben durch RRB vom 16. Juni 1998, in Kraft gesetzt auf den 1. Januar 1999
+(AB vom 24. Juli 1998).
+10
+Aufgehoben durch RRB vom 16. Juni 1998, in Kraft gesetzt auf den 1. Januar 1999
+(AB vom 24. Juli 1998).
+11
+Aufgehoben durch RRB vom 16. Juni 1998, in Kraft gesetzt auf den 1. Januar 1999
+(AB vom 24. Juli 1998).
+
+6
+
+3.2136
+2 Zusätzliche Abschreibungen sind in der Regel in den Voranschlag aufzu-
+
+nehmen.
 Artikel 21
 
 Investitionsrechnung
@@ -356,46 +399,58 @@ Investitionsrechnung
 1 Die Investitionsrechnung umfasst sämtliche Ausgaben und Einnahmen zur
 
 Schaffung von Vermögenswerten für öffentliche Zwecke.
-___________
-4
+Anschaffungen (z.B. Büromaschinen und Einzelmobiliar) sollen
+trotz der mehrjährigen Nutzung der Laufenden Rechnung zugeordnet werden. In diesem Sinne: 12
+a) kann eine Ausgabe bis zum Betrag gemäss Buchstabe c hienach je Einzelobjekt entweder über die Investitionsrechnung oder über die Erfolgsrechnung verbucht werden;
+b) muss jede Investitionsausgabe ab einem Betrag gemäss Buchstabe c
+hienach je Einzelobjekt der Investitionsrechnung belastet werden;
+c) sind die Grenzbeträge je nach Gemeindegrösse unterschiedlich. Sie
+betragen:
+- in Gemeinden mit bis zu 1 000 Einwohnern
+CHF 20 000.—
+- in Gemeinden mit 1 001 - 2 000 Einwohnern
+CHF 30 000.—
+- in Gemeinden mit 2 001 - 5 000 Einwohnern
+CHF 40 000.—
+- in Gemeinden mit 5 001 - 7 000 Einwohnern
+CHF 50 000.—
+- in Gemeinden mit mehr als 7 000 Einwohnern
+CHF 60 000.—
+2 Kleinere
 
-Fassung gemäss RRB vom 16. Juni 1998, in Kraft seit 1. Januar 1999
-(AB vom 24. Juli 1998)
-5
-Aufgehoben durch RRB vom 16. Juni 1998, in Kraft seit 1. Januar 1999
-(AB vom 24. Juli 1998)
-6
-Aufgehoben durch RRB vom 16. Juni 1998, in Kraft seit 1. Januar 1999
-(AB vom 24. Juli 1998)
-7
-Aufgehoben durch RRB vom 16. Juni 1998, in Kraft seit 1. Januar 1999
-(AB vom 24. Juli 1998)
-
-6
-
-3.2136
-2 Investitionen im Einzelfall bis zur Höhe von Fr. 40 000.— (Preisstand Ende
-
-1985) sind in der Regel der Laufenden Rechnung, darüber hinausgehende
-der Investitionsrechnung zu belasten.
-Artikel 22
+Artikel 22 13
 
 Finanzplan
 
-1 Die Gemeinden erstellen Finanzpläne.
-2 Das
+1 Die Gemeinden erstellen Finanzpläne. Diese erstrecken sich auf das Bud-
 
-Modell der Finanzplanungen hat demjenigen von Voranschlag und
-Rechnung zu entsprechen. Zumindest die Investitionsrechnungen sollen in
-den Finanzplänen enthalten sein.
-3 Die Finanzplanungen der Gemeinden sind mit denjenigen des Kantons zu
-koordinieren.
-Artikel 23
+getjahr und mindestens drei Planjahre und sind jährlich anzupassen.
+2 Die Finanzpläne zeigen mindestens die Laufende Rechnung und die In-
+
+vestitionsrechnung auf.
+3 Der Finanzplan ist Planungs- und Führungsinstrument der Exekutive und
+
+Informationsmittel für die Stimmberechtigten. Er ist nicht verbindlich und ist
+deshalb auch nicht durch die Legislative zu genehmigen.
+4 Der Finanzplan soll aufzeigen, ob ein mittelfristig ausgeglichener Finanzhaushalt möglich ist.
+
+___________
+12
+
+Fassung gemäss RRB vom 21. November 2006, in Kraft gesetzt auf den 1. Januar 2008
+(AB vom 15. Dezember 2006).
+13
+Fassung gemäss RRB vom 21. November 2006, in Kraft gesetzt auf den 1. Januar 2008
+(AB vom 15. Dezember 2006).
+
+7
+
+3.2136
+Artikel 23 14
 
 Verrechnungen
 
-Die Gemeinden haben harmonisierte Regeln zum Verrechnungswesen zu
-erarbeiten. Die Finanzdirektion Uri erlässt diesbezügliche Weisungen.
+Die Finanzdirektion erlässt diesbezügliche Weisungen. Sie hat die Gemeinden dabei anzuhören.
 4. Abschnitt:
 
 Finanzaufsicht
@@ -412,7 +467,7 @@ Kontrolle des Rechnungsmodells
 1 Das kantonale Amt für Finanzkontrolle ist befugt, die reglementsgerechte
 
 Einführung und Anwendung dieses Rechnungsmodells zu überprüfen.
-Ausnahmefällen kann die Finanzdirektion weitere Kontrollen vornehmen. 8
+Ausnahmefällen kann die Finanzdirektion weitere Kontrollen vornehmen. 15
 
 2 In
 
@@ -426,20 +481,10 @@ Artikel 26
 
 ...
 
-9
+16
 
-___________
-8
-9
-
-Fassung gemäss RRB vom 13. April 1992, in Kraft seit 1. Mai 1992
-Die Änderungen wurden in die entsprechenden Erlasse eingefügt.
-
-7
-
-3.2136
-Artikel 26a 10 Aufhebung bisherigen Rechts
-Die Vorschriften vom 13. März 1967 über das Rechnungswesen der Gemeinden 11 werden aufgehoben.
+Artikel 26a 17 Aufhebung bisherigen Rechts
+Die Vorschriften vom 13. März 1967 über das Rechnungswesen der Gemeinden werden aufgehoben.
 Artikel 27
 
 Inkrafttreten
@@ -449,12 +494,18 @@ Dieses Reglement tritt am 1. Juli 1985 in Kraft.
 Im Namen des Regierungsrates
 Der Landammann: Josef Brücker
 Der Kanzleidirektor: Dr. Peter Huber
-
 ___________
-10
-11
+14
+
+Fassung gemäss RRB vom 21. November 2006, in Kraft gesetzt auf den 1. Januar 2008
+(AB vom 15. Dezember 2006).
+15
+Fassung gemäss RRB vom 13. April 1992, in Kraft gesetzt auf den 1. Mai 1992
+(AB vom 1. Mai 1992).
+16
+Die Änderungen wurden in die entsprechenden Erlasse eingefügt.
+17
+Fassung gemäss RRB vom 13. April 1992, in Kraft gesetzt auf den 1. Mai 1992
+(AB vom 1. Mai 1992).
 
 8
-
-Fassung gemäss RRB vom 13. April 1992, in Kraft seit 1. Mai 1992
-RB 3.2135
