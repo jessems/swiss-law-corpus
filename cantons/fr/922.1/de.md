@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.1"
 title: "Gesetz über die Jagd sowie den Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/26677/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/26679/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5811"
 format: "pdf"
 ---
@@ -102,8 +102,8 @@ g) für die Verwertung der beschlagnahmten und verunfallten Tiere;
 h) für die Bewilligung für die Aneignung eines tot aufgefundenen wild
 lebenden Tieres oder eines Teils davon.
 3 Bei der Ausführung seiner Aufgaben arbeitet das Amt mit den übrigen
-betroffenen Dienststellen und Organen, den Jägern und den
-Naturschutzorganisationen zusammen.
+betroffenen Dienststellen und Organen, dem kantonalen Freiburgischen
+Jägerverband und den Naturschutzorganisationen zusammen.
 Art. 6
 
 Konsultativkommission für die Jagd und das Wild
@@ -125,14 +125,14 @@ Kommission.
 Art. 8
 c) Befugnisse
 Die Kommission hat folgende Befugnisse:
-a) Sie nimmt zuhanden der durch dieses Gesetz bezeichneten Behörden zu
-Problemen der Jagd und des Schutzes wild lebender Säugetiere und
+a) Sie nimmt zuhanden der durch dieses Gesetz bezeichneten Behörden
+zu Problemen der Jagd und des Schutzes wild lebender Säugetiere und
 Vögel Stellung.
 3
 
-922.1
-
 Jagd – G
+
+922.1
 
 b) Sie wirkt bei der Verwaltung des Fonds für das Wild (Art. 39–41) mit.
 3. KAPITEL
@@ -157,11 +157,8 @@ b) durch einen entsprechend den Tierbeständen erstellten Abschussplan,
 der durch eine angemessene Bejagung umgesetzt wird;
 c) durch die Erhaltung eines angemessenen Prozentsatzes von Räubern.
 Art. 11
-
 b) Veranstaltungen und Projekte
-
 1 Die Durchführung von Veranstaltungen, die negative Auswirkungen auf
-
 die wild lebenden Tiere und ihre Lebensräume haben, bedarf der
 Bewilligung der Direktion.
 2 Bei der Planung und Ausführung von Bauten und Anlagen, die den
@@ -173,16 +170,13 @@ nationaler oder internationaler Bedeutung beeinträchtigen können.
 erfordern und für welche Projekte eine Stellungnahme notwendig ist.
 Art. 12
 Schutzgebiete
-Staatsrat scheidet die Schutzgebiete aus, die den Schutz und die
+1 Der Staatsrat scheidet die Schutzgebiete aus, die den Schutz und die
 Erhaltung der wild lebenden Tiere gewährleisten.
-
-1 Der
-
 4
 
-922.1
-
 Jagd – G
+
+922.1
 
 2 Er kann Massnahmen zur Regulierung der Bestände der wild lebenden
 
@@ -213,20 +207,15 @@ fest.
 3 Die eidgenössische und kantonale Tierschutzgesetzgebung bleibt
 vorbehalten.
 Art. 15
-
 b) Tot aufgefundene Tiere
-
 1 Es ist verboten, sich ein tot aufgefundenes wild lebendes Tier oder einen
-
 Teil davon anzueignen.
 2 Der Staatsrat legt die Fälle fest, in denen keine Bewilligung erforderlich
 ist.
 Art. 16
 Präparieren von geschützten Tieren
-Für das Präparieren von geschützten Tieren
+Für das Präparieren von geschützten Tieren im
 Bundesverordnung ist das Amt die zuständige Behörde.
-
-im
 
 Sinne
 
@@ -234,9 +223,9 @@ der
 
 5
 
-922.1
-
 Jagd – G
+
+922.1
 
 4. KAPITEL
 Jagdberechtigung
@@ -252,11 +241,8 @@ eines allgemeinen Patentes für die laufende Jagdsaison zu sein.
 3 Die Erteilung von Sonderbewilligungen zur Verhütung von Schäden nach
 den Artikeln 31 und 32 bleibt vorbehalten.
 Art. 19
-
 Bedingungen für die Erteilung der Jagdberechtigung
-
 1 Wer jagen will:
-
 a) muss das 18. Altersjahr zurückgelegt haben;
 b) muss in guter körperlicher und geistiger Verfassung sein, so dass das
 Leben oder die Güter Dritter nicht gefährdet sind;
@@ -270,7 +256,9 @@ e) darf nicht durch einen Gerichts- oder Verwaltungsentscheid mit einem
 Jagdverbot belegt sein;
 f) darf nicht wegen einer Straftat, die den Entzug oder die Verweigerung
 des Jagdpatentes zur Folge haben kann, Gegenstand eines
-Strafverfahrens sein.
+Strafverfahrens sein;
+g) muss das regelmässig durchgeführte Übungsschiessen absolviert
+haben.
 2 Einem Jäger, dessen Fähigkeiten für die Jagd offensichtlich ungenügend
 sind, kann die Direktion nach Anhören des Büros der Kommission eine
 neue Fähigkeitsprüfung vorschreiben.
@@ -363,16 +351,20 @@ Verwendung festzulegen;
 c) die Verwendung von Methoden und Hilfsmitteln zu untersagen, die
 aufgrund des Bundesrechts nicht verboten sind;
 d) Vorschriften über den Gebrauch von Transportmitteln zu erlassen.
-Art. 25
-Vorbehaltenes Recht
-Die Konkordate über die Ausübung der Jagd bleiben vorbehalten.
+3 Der Staatsrat kann interkantonale Vereinbarungen über die in den
+Absätzen 1 und 2 erwähnten Bereiche genehmigen oder kündigen.
+Ausserdem kann er Vollzugsbestimmungen der vom Grossen Rat bereits
+verabschiedeten Vereinbarungen ändern.
 
 8
 
-922.1
-
 Jagd – G
 
+922.1
+
+Art. 25
+Vorbehaltenes Recht
+Die Konkordate über die Ausübung der Jagd bleiben vorbehalten.
 Art. 26
 Zutrittsrecht
 1 Das Betreten fremden Eigentums zur Ausübung der Jagd ist nach Artikel
@@ -383,13 +375,11 @@ Berechtigten möglichst wenig gestört werden.
 Bewirtschafters gestattet.
 Art. 27
 Hunde
-Der Staatsrat legt fest, welche Hundetypen und -gruppen für die
+1 Der Staatsrat legt fest, welche Hundetypen und -gruppen für die
 verschiedenen Jagdarten verwendet werden dürfen, und erlässt
 Vorschriften für ihren Einsatz.
 2 Der Staat fördert die Ausbildung von Hunden für die Nachsuche von
 verletzten oder toten Tieren.
-1
-
 Art. 28
 Hilfe bei der Jagd
 1 Den Personen, die nicht Inhaber eines allgemeinen Jagdpatentes für die
@@ -398,11 +388,8 @@ laufende Jagdsaison sind, ist jede Hilfe bei der Jagd untersagt.
 3 Der Staatsrat kann für Personen, die sich zur Fähigkeitsprüfung für Jäger
 angemeldet haben, Ausnahmen von der Patentpflicht vorsehen.
 Art. 29
-
 Abschuss der Tiere
-
 1 Die Tiere müssen so abgeschossen werden, dass niemand gefährdet wird
-
 und keine Schäden an den Gütern Dritter verursacht werden. Es sind
 geeignete Geschosse zu verwenden, so dass der Tod unverzüglich eintritt
 und das Tier so wenig wie möglich leidet.
@@ -623,17 +610,11 @@ und Stelle festgestellt werden, so kann die Person zur Identifizierung auf
 einen Polizeiposten geführt werden. Die Identifizierung ist ohne Verzug zu
 Ende zu führen.
 Art. 47
-
 c) Körperlicher Zwang und Waffengebrauch
-
 1 Stehen keine anderen Mittel zur Verfügung, so können die Beamten der
-
 Wildhut körperlichen Zwang anwenden.
-Beamten der Wildhut dürfen von der Schusswaffe nur Gebrauch
+2 Die Beamten der Wildhut dürfen von der Schusswaffe nur Gebrauch
 machen, um ihre eigene Sicherheit zu gewährleisten.
-
-2 Die
-
 Art. 48
 
 Ausweis
@@ -656,8 +637,8 @@ Aufsichtsbeschwerde
 1 Wer Grund hat, sich über eine Massnahme eines WildhütersFischereiaufsehers oder über eine Handlung im Zusammenhang damit zu
 beschweren, kann sich innert zehn Tagen an die Direktion wenden.
 2 Diese entscheidet über die Begründetheit der Aufsichtsbeschwerde.
-3 Ihr Entscheid kann mit Beschwerde beim Verwaltungsgericht
-angefochten werden.
+3 Ihr Entscheid kann mit Beschwerde beim Kantonsgericht angefochten
+werden.
 Art. 50
 ...
 
@@ -677,14 +658,15 @@ Art. 53
 Hilfsaufseher
 
 1 Die Direktion kann Hilfsaufseher ernennen.
-2 Die Hilfsaufseher wirken ehrenamtlich bei der Erfüllung gewisser
+2
+
+Die Hilfsaufseher wirken ehrenamtlich bei der Erfüllung gewisser
 Aufgaben der Wildhüter-Fischereiaufseher mit. Sie dürfen die
 Zwangsmassnahmen nach den Artikeln 45–47 nicht ergreifen. Sie tragen
 keine Waffe zur persönlichen Verteidigung.
 3 Die Hilfsaufseher unterstehen den Artikeln 43, 48, 49 und 50 dieses
 Gesetzes.
 4 Der Staatsrat erlässt für die Hilfsaufseher ein Dienstreglement.
-
 10. KAPITEL
 Strafbestimmungen
 Art. 54
