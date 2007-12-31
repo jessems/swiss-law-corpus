@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "832.501"
 title: "Standeskommissionsbeschluss über die Prämienverbilligung in der Krankenversicherung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/5260/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/5261/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1412"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 1
 
 832.501
@@ -43,9 +43,8 @@ Art. 3 4
 Anspruch auf Prämienverbilligung haben Personen mit steuerrechtlichem Wohnsitz
 und Aufenthalt im Kanton Appenzell I. Rh., wenn sie die Voraussetzungen dieses
 Beschlusses erfüllen.
-
 1 Mit Revisionen vom 18. Februar 1997, 26. August 1997, 18. November 1997, 15. Dezember 1998,
-28. Mai 2002, 3. Dezember 2002, 16. Dezember 2003, 6. Dezember 2004, 30. August 2005, 10. Januar 2006, 7. März 2006, 14. August 2006, 12. September 2006 und 19. Dezember 2006.
+28. Mai 2002, 3. Dezember 2002, 16. Dezember 2003, 6. Dezember 2004, 30. August 2005, 10. Januar 2006, 7. März 2006, 14. August 2006, 12. September 2006, 19. Dezember 2006 und 6. November 2007.
 2 Ingress abgeändert durch StKB vom 30. August 2005.
 3 Abgeändert durch StKB vom 30. August 2005.
 4 Ergänzt (Abs. 4) durch StKB vom 28. Mai 2002 (Inkrafttreten: 1. Juni 2002). Abgeändert (Abs. 2)
@@ -55,7 +54,7 @@ vom 30. August 2005. Aufgehoben (Abs. 3 erster Satz) durch StKB vom 7. März 200
 
 Anspruchsberechtigte Personen
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 832.501
 
@@ -118,7 +117,7 @@ f) Einelternabzug bei Konkubinatspaaren.
 (Inkrafttreten: 1. Januar 2007).
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 3
 
 832.501
@@ -144,7 +143,9 @@ Sonderfälle
 
 2
 
-Bezüger von Ergänzungsleistungen (EL) zur AHV/IV erhalten ohne Berücksichtigung ihres steuerbaren Einkommens und Vermögens die volle Richtprämie zurückerstattet. Die Ausgleichskasse meldet der zuständigen Amtsstelle jährlich die Bezüger von Ergänzungsleistungen.
+Bezüger von Ergänzungsleistungen (EL) zur AHV/IV erhalten ohne Berücksichtigung ihres steuerbaren Einkommens und Vermögens die volle Durchschnittsprämie
+zurückerstattet. Die Ausgleichskasse meldet der zuständigen Amtsstelle jährlich die
+Bezüger von Ergänzungsleistungen.
 3
 
 Neuzuzüger aus dem Ausland, die nicht während des ganzen Kalenderjahres, für
@@ -171,14 +172,15 @@ Die Standeskommission bestimmt die prozentuale Eigenleistung (Belastungsgrenze).
 Anspruchsberechtigte im Sinne dieses Artikels haben einen Antrag auf Prämienverbilligung mittels dem dafür vorgesehenen Formular zu stellen.
 
 1 Ergänzt (Abs. 4) durch StKB vom 18. Februar 1997. Abgeändert (Abs. 4) durch StKB vom 28. Mai
-2002 (Inkrafttreten: 1. Juni 2002). Abgeändert (Abs. 3 und 4) durch StKB vom 30. August 2005. Abgeändert durch StKB vom 14. August 2006 (Inkrafttreten: 1. Januar 2007).
+2002 (Inkrafttreten: 1. Juni 2002). Abgeändert (Abs. 3 und 4) durch StKB vom 30. August 2005. Abgeändert durch StKB vom 14. August 2006 (Inkrafttreten: 1. Januar 2007). Abgeändert (Abs. 2) durch
+StKB vom 6. November 2007 (Inkrafttreten: 1. Januar 2008).
 2 Eingefügt durch StKB vom 28. Mai 2002 (Inkrafttreten: 1. Juni 2002). Ergänzt (Abs. 4) durch StKB
 vom 3. Dezember 2002. Abgeändert (Abs. 1 und 4, Marginalie) durch StKB vom 30. August 2005.
 
 Personen nach
 Art. 65a KVG
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 832.501
 
@@ -239,7 +241,7 @@ verlangen. Entsprechende Anträge sind schriftlich einzureichen und zu begründe
 1 Abgeändert durch StKB vom 30. August 2005.
 2 Abgeändert durch StKB vom 14. August 2006 (Inkrafttreten: 1. Januar 2007).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 5
 
 832.501
@@ -301,7 +303,7 @@ ATSG als ergänzendes Recht sinngemäss Anwendung.
 Ergänzendes
 Recht
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 832.501
 
@@ -319,39 +321,35 @@ Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
 1 Abgeändert durch StKB vom 26. August 1997. Aufgehoben durch StKB vom 30. August 2005.
 2 Abgeändert durch StKB vom 30. August 2005.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 7
 
 832.501
 
 Anhang 1
-Die Ermittlung des Prämienverbilligungsanspruchs im Jahre 2007 erfolgt gemäss
+Die Ermittlung des Prämienverbilligungsanspruchs im Jahre 2008 erfolgt gemäss
 den nachfolgenden Bemessungsgrundlagen:
 1.
 
 Bezüglich der familiären Verhältnisse und des Wohnsitzes gilt als Stichtag der
-1. Januar 2007.
+1. Januar 2008.
 
 2.
 
 Das massgebende Gesamteinkommen ergibt sich aus der Steuerveranlagung
-2005. Sofern am 31. März 2007 diese Veranlagung nicht vorhanden ist, wird auf
-die letzte rechtskräfte Steuerveranlagung abgestellt.
-
-2.
-
-Die Richtprämien betragen für das Jahr 2007:
-– für Kinder (Jahrgang 1989 und jünger) Fr. 648.-– für junge Erwachsene (Jahrgang 1982 bis 1988) Fr. 2'028.-– für Erwachsene (Jahrgang 1981 und älter) Fr. 2'616.--.
+2006. Sofern am 31. März 2008 diese Veranlagung nicht vorhanden ist, wird auf
+die letzte rechtskräftige Steuerveranlagung abgestellt.
 
 3.
 
-Der eigene Prämienanteil der Versicherten (Selbstbehalt) wird auf 7,5 %
-festgelegt.
+Die Richtprämien betragen für das Jahr 2008:
+– für Kinder (Jahrgang 1990 und jünger) Fr. 480.-– für junge Erwachsene (Jahrgang 1983 bis 1989) Fr. 1'748.-– für Erwachsene (Jahrgang 1982 und älter) Fr. 2'182.--.
 
 4.
 
-Bei einem eigenen Prämienanteil von 15 % und mehr wird den Versicherten die
-festgelegte Richtprämie rückerstattet.
+Der eigene Prämienanteil der Versicherten (Selbstbehalt) wird auf 7,0 %
+festgelegt.
 
 1 Abgeändert durch StKB vom 18. Februar 1997, 18. November 1997, 15. Dezember 1998, 3. Dezember 1999, 21. November 2000, 4. Dezember 2001, 3. Dezember 2002, 16. Dezember 2003,
-6. Dezember 2004, 30. August 2005 (Einleitungssatz) und 7. März 2006.
+6. Dezember 2004, 30. August 2005 (Einleitungssatz), 7. März 2006 und 19. Dezember 2006 und 6.
+November 2007.
