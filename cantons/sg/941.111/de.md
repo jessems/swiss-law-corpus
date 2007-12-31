@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "941.111"
 title: "Verordnung über die Arbeitsgerichte"
 lang: "de"
-version: "2003-07-01"
-source: "https://www.lexfind.ch/tolv/70224/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/70225/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13865"
 format: "pdf"
 ---
@@ -24,44 +24,41 @@ Art. 1.
 1 Die Zahl der Arbeitsrichterinnen und Arbeitsrichter beträgt im Gerichtskreis
 St.Gallen 12 und in den übrigen Gerichtskreisen 8.
 Wahlvorschläge und Wahl
-Art. 2.
+Art. 2.3
 1 Berufs- und Wirtschaftsverbände können dem Kreisgericht
 Arbeitgeberinnen und Arbeitgeber sowie Arbeitnehmerinnen und
 Arbeitnehmer zur Wahl als Arbeitsrichterinnen und Arbeitsrichter
 vorschlagen.
-2 Das Justiz- und Polizeidepartement veröffentlicht die Frist zur Einreichung
-der Wahlvorschläge im kantonalen Amtsblatt.
+2 Das Sicherheits- und Justizdepartement veröffentlicht die Frist zur
+Einreichung der Wahlvorschläge im kantonalen Amtsblatt.
 3 Die Arbeitsrichterinnen und Arbeitsrichter werden vor Beginn der
-Amtsdauer vom neugewählten Kreisgericht gewählt.
+Amtsdauer vom neu gewählten Kreisgericht gewählt.
 Stellvertretung des Arbeitsgerichtspräsidiums
 Art. 3.
 1 Die Stellvertretung des Arbeitsgerichtspräsidiums üben die
 Vizepräsidentinnen und Vizepräsidenten des Kreisgerichtes aus, soweit nicht
 das Kreisgericht eine Kreisgerichtspräsidentin oder einen
-Kreisgerichtspräsidenten zur Stellvertretung bestimmt.3
+Kreisgerichtspräsidenten zur Stellvertretung bestimmt.4
 2 Vorbehalten bleibt die Wahl einer besonderen Stellvertretung, wenn die
 Regierung die Trennung des Amtes des Arbeitsgerichtspräsidiums von jenem
-des Kreisgerichtspräsidiums angeordnet hat. 4
+des Kreisgerichtspräsidiums angeordnet hat. 5
 Aufhebung bisherigen Rechts
 Art. 4.
-1 Die Verordnung über die Arbeitsgerichte vom 7. April 1987 5 wird
+1 Die Verordnung über die Arbeitsgerichte vom 7. April 1987 6 wird
 aufgehoben.
 Vollzugsbeginn
 Art. 5.
-1 Diese Verordnung wird ab 1. Juli 2003 angewendet.
+1
+Diese Verordnung wird ab 1. Juli 2003 angewendet.
 Der Präsident der Regierung:
 lic. iur. Peter Schönenberger
 Der Staatssekretär:
 lic. iur. Martin Gehrer
 
-1
-2
-3
-4
-5
-
-In Vollzug ab 1. Juli 2003.
-sGS 941.1.
-Art. 33 Abs. 1 Bst. b GerG, sGS 941.1.
-Art. 8 Abs. 3 GerG, sGS 941.1.
-nGS 34-53 (sGS 941.111).
+1 In Vollzug ab 1. Juli 2003. Geändert durch Abschnitt II Ziff. 69 des VI.
+Nachtrags zum GeschR vom 30. Oktober 2007, nGS 42-101 (sGS 141.3).
+2 sGS 941.1.
+3 Geändert durch VI. Nachtrag zum GeschR.
+4 Art. 33 Abs. 1 Bst. b GerG, sGS 941.1.
+5 Art. 8 Abs. 3 GerG, sGS 941.1.
+6 nGS 34-53 (sGS 941.111).
