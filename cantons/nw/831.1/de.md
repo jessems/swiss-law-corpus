@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "831.1"
 title: "Einführungsgesetz zum Bundesgesetz über den Wald"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/63690/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/63694/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12155"
 format: "pdf"
 ---
@@ -548,9 +548,9 @@ Art. 40
 
 Grundsätze
 
-1 Der Kanton fördert im Rahmen der bewilligten Kredite die durch den Bund unterstützten Massnahmen zur
-Walderhaltung und zum Schutz von Menschen und erheblichen Sachwerten vor Naturereignissen sowie die Verwendung
-des Rohstoffes Holz, die Ausbildung, die Forschung und die Grundlagenbeschaffung.
+1 Der Kanton fördert im Rahmen der bewilligten Kredite Massnahmen zur Walderhaltung und zum Schutz von
+Menschen und erheblichen Sachwerten vor Naturereignissen sowie die Verwendung des Rohstoffes Holz, die
+Ausbildung, die Forschung und die Grundlagenbeschaffung. 23
 2 Der Landrat ist bei der Krediterteilung nicht an seine verfassungsmässigen Finanzkompetenzen gebunden.
 3 Finanzielle Leistungen sind in der Regel davon abhängig zu machen, dass:
 
@@ -603,16 +603,46 @@ die Gewinnung und Lagerung des forstlichen Vermehrungsgutes.
 
 Art. 41
 
-Beiträge
+Beiträge 23
 
-1 Der Kanton leistet Beiträge von bis zu 50 Prozent an die vom Bund unterstützten Massnahmen gemäss den Artikeln
-36-39 WaG 2 .
-2 In Härtefällen oder beim Vorliegen besonders schwieriger Verhältnisse kann ein Zusatzbeitrag von bis zu 10 Prozent
+1 Der Kanton leistet unter den Voraussetzungen des Bundesrechts Beiträge an die vom Bund unterstützten
+Massnahmen gemäss den Artikeln 36–39 WaG, sofern die Massnahmen den Zielen und Prioritäten der
+Programmvereinbarung mit dem Bund entsprechen.
+2 Die Kantonsbeiträge betragen:
+
+1.
+
+für die Bewirtschaftung des Schutzwaldes 50 bis 80 Prozent;
+
+2.
+
+für forstliche Massnahmen zum Schutz vor Naturereignissen 33 bis 70 Prozent;
+
+3.
+
+für Massnahmen zur Erhaltung und Verbesserung der biologischen Vielfalt und zur Verbesserung der
+Wirtschaftlichkeit der Waldwirtschaft 50 bis 70 Prozent;
+
+4.
+
+für die Aus- und Weiterbildung des Forstpersonals 40 bis 60 Prozent.
+
+3 In Härtefällen oder beim Vorliegen besonders schwieriger Verhältnisse kann ein Zusatzbeitrag von bis zu 10 Prozent
 gewährt werden.
-3 Der Regierungsrat legt die Kantonsbeiträge unter Berücksichtigung der zu erwartenden Bundesbeiträge, der
-wirtschaftlichen Leistungsfähigkeit der gesuchstellenden Person, der Bedeutung und der Kosten der Projekte sowie
-deren Schwierigkeitsgrad fest.
-4 Der Regierungsrat kann Beiträge unabhängig von den Leistungen des Bundes sprechen.
+4 Der Regierungsrat legt die Beiträge fest unter Berücksichtigung:
+
+1.
+
+der wirtschaftlichen Leistungsfähigkeit der gesuchstellenden Person;
+
+2.
+
+der Bedeutung, der Kosten und des Schwierigkeitsgrades der Projekte.
+
+3.
+
+der Wirtschaftlichkeit und der Wirksamkeit der Massnahme.
+5 Der Regierungsrat kann Beiträge unabhängig von den Leistungen des Bundes leisten.
 
 Art. 42
 
@@ -705,11 +735,13 @@ Gebietseinteilung
 Der Kanton bildet einen Forstkreis, der vom Regierungsrat in Forstreviere eingeteilt wird.
 Art. 48
 
-Gebühren
+Gebühren 22
 
-1 Die Gebühren werden nach der Gebührengesetzgebung 20 festgesetzt. 19
+1 Die Gebühren werden nach der Gebührengesetzgebung 20 festgesetzt.
 2 Für Arbeiten des Oberforstamtes im ausschliesslichen oder vorwiegenden Interesse der Waldeigentümerinnen oder
 Waldeigentümer beziehungsweise Dritter kann der Kanton nach Aufwand Rechnung stellen.
+
+3 Für die Gewährung von forstlichen Investitionskrediten werden Gebühren erhoben.
 
 Art. 49
 
@@ -731,7 +763,6 @@ Art. 50
 Enteignung
 
 Die forstliche Enteignung im Sinne von Art. 48 WaG 2 richtet sich nach dem kantonalen Enteignungsgesetz 14 .
-
 Art. 51
 
 Polizeiliche Befugnis
@@ -746,7 +777,7 @@ Art. 52
 
 Strafbestimmung
 
-1 Unter Vorbehalt der Strafbestimmungen des Bundesrechts (Art. 42-45 WaG 2 ) wird mit Busse 21 bestraft, wer
+1 Unter Vorbehalt der Strafbestimmungen des Bundesrechts (Art. 42–45 WaG 2 ) wird mit Busse 21 bestraft, wer
 vorsätzlich oder fahrlässig und ohne Berechtigung:
 
 1.
@@ -799,8 +830,8 @@ Hängige Verfahren
 Die Gesuche sind von der nach neuem Recht zuständigen Behörde zu behandeln.
 2 Die beim Inkrafttreten dieses Gesetzes beim Regierungsrat oder beim Verwaltungsgericht hängigen
 Beschwerdeverfahren sind nach dem bisherigen Recht zu entscheiden. Der Rechtsschutz gegen Entscheide des
-Regierungsrates richtet sich nach Art. 49.
 
+Regierungsrates richtet sich nach Art. 49.
 Art. 56
 
 Waldbaufonds
@@ -820,7 +851,6 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum; es ist im Amtsblatt zu veröffentlichen und in die
 Gesetzessammlung aufzunehmen.
 2 Der Regierungsrat legt den Zeitpunkt des Inkrafttretens fest unter Vorbehalt der Genehmigung durch den Bund. 16
-
 3 Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Einführungsgesetz vom
 27. April 1975 zur Bundesgesetzgebung betreffend die eidgenössische Oberaufsicht über die Forstpolizei (Forstgesetz)
 17 und die Vollziehungsverordnung vom 20. September 1975 zum Forstgesetz (Forstverordnung) 18 .
@@ -909,3 +939,11 @@ NG 265.5
 21
 
 Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
+
+22
+
+Fassung gemäss Landratsbeschluss vom 19. September 2007, A 2007, 1541, 1971; in Kraft seit 1. Januar 2008
+
+23
+
+Fassung gemäss Landratsbeschluss vom 24. Oktober 2007, A 2007, 1734, A 2008, 92; in Kraft seit 1. Januar 2008
