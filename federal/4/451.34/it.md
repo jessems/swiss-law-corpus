@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/328"
 title: "Ordinanza del 15 giugno 2001 sulla protezione dei siti di riproduzione di anfibi di importanza nazionale (Ordinanza sui siti di riproduzione degli anfibi; OSRA)"
 short: "OSRA"
 lang: "it"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/328/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-328-20070701-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/328/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-328-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ importanza nazionale
 451.34
 
 (Ordinanza sui siti di riproduzione degli anfibi; OSRA)
-del 15 giugno 2001 (Stato 1° luglio 2007)
+del 15 giugno 2001 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 18a capoversi 1 e 3 della legge federale del 1° luglio 19661 sulla
@@ -254,9 +254,10 @@ Prestazioni della Confederazione
 1 L’Ufficio federale consiglia e sostiene i Cantoni nell’adempimento dei compiti
 
 previsti dalla presente ordinanza.
-2 Le indennità della Confederazione per le misure previste agli articoli 5, 8, 11 e 16
+2 Le indennità della Confederazione per i provvedimenti previsti agli articoli 5, 8, 11
 
-della presente ordinanza sono rette dagli articoli 17 e 19 dell’ordinanza del 16 gennaio 19917 sulla protezione della natura e del paesaggio (OPN).
+e 16 della presente ordinanza sono rette dagli articoli 18 e 19 dell’ordinanza del 16
+gennaio 19917 sulla protezione della natura e del paesaggio.8
 Art. 15
 
 Raccomandazioni dell’UFAFP
@@ -269,20 +270,24 @@ Disposizione transitoria
 
 1 Sino alla decisione su un loro inserimento nell’allegato 1 o 2, la protezione degli
 
-oggetti elencati nell’allegato 4 si basa sull’articolo 29 capoverso 1 lettera a OPN8,
+oggetti elencati nell’allegato 4 si basa sull’articolo 29 capoverso 1 lettera a OPN9,
 nonché sull’articolo 10 della presente ordinanza.
 2 Tali oggetti sono descritti nella documentazione relativa alla procedura di consul-
 
-tazione del 21 giugno 19949. Detta documentazione può essere consultata presso i
+tazione del 21 giugno 199410. Detta documentazione può essere consultata presso i
 servizi indicati all’articolo 4 capoverso 2.
-
 7
 8
+
 9
+10
 
 4
 
 RS 451.1
+Nuovo testo giusta il n. I 8 dell’O del 7 nov. 2007 sulla Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5823).
 RS 451.1
 Non pubblicata nella RU.
 
@@ -302,7 +307,7 @@ La presente ordinanza entra in vigore il 1° agosto 2001.
 
 Protezione della natura e del paesaggio
 
-Allegato 110
+Allegato 111
 (art. 1 cpv. 2)
 
 Elenco dei siti di riproduzione di anfibi di importanza
@@ -311,7 +316,7 @@ N.
 
 Località
 
-Comune(i)11
+Comune(i)12
 
 Iscrizione Revisione
 
@@ -340,8 +345,8 @@ ZH
 ZH
 ZH
 ZH
-10
 11
+12
 
 6
 
@@ -731,7 +736,7 @@ Uster
 Uster
 2001
 Uster, Volketswil
-200112
+200113
 Dübendorf, Schwerzen2007
 bach, Volketswil
 Illnau-Effretikon,
@@ -785,10 +790,10 @@ ZH 1213 Tüfi-Weiher
 Adliswil, Zürich
 ZH 1252 Alte Oelerdeponie/Munimatt Wettswil a.A.
 AG 742 Franzosenweiher und
-Dietikon13
+Dietikon14
 Altes Bad
-12
 13
+14
 
 Iscrizione Revisione
 
@@ -821,9 +826,9 @@ Comune(i)
 
 Iscrizione Revisione
 
-Altikon14
-Turbenthal15
-Kappel a.A., Knonau16
+Altikon15
+Turbenthal16
+Kappel a.A., Knonau17
 
 2001
 2007
@@ -948,9 +953,9 @@ BE
 BE
 BE
 
-14
 15
 16
+17
 
 Büeltigen-Weiher
 Waldgrube Tannholz
@@ -1286,7 +1291,7 @@ Erlach, Twann
 Müntschemier
 Sorvilier
 Court, Sorvilier
-La Ferrière17
+La Ferrière18
 
 2003
 2001
@@ -1320,7 +1325,7 @@ La Ferrière17
 2001
 2001
 
-17
+18
 
 L’oggetto è situato nei Comuni di La Ferrière BE/La Chaux-de-Fonds NE/Les Bois JU.
 
@@ -1800,7 +1805,7 @@ Glarus
 
 Cham, Hünenberg
 Risch
-Baar, Steinhausen18
+Baar, Steinhausen19
 
 2001
 2001
@@ -1875,7 +1880,7 @@ FR
 FR
 FR
 FR
-18
+19
 
 14
 
@@ -2218,13 +2223,13 @@ SH
 
 Cantone di Appenzello Esterno
 AR
-19
+20
 
 16
 
 118 Wissenbachschlucht
 
-Herisau19
+Herisau20
 
 L’oggetto è situato nei Comuni di Herisau AR/Flawil SG.
 
@@ -2491,8 +2496,8 @@ Gossau
 Gossau
 Gossau, St. Gallen
 Waldkirch
-Flawil20
-Muolen21
+Flawil21
+Muolen22
 
 2001
 2001
@@ -2605,8 +2610,8 @@ Ogna da Pardiala
 Plaun da Foppas
 Lag digl Oberst
 
-20
 21
+22
 
 18
 
@@ -2652,7 +2657,7 @@ Rhäzüns
 Fläsch
 Soglio
 Maienfeld
-San Vittore22
+San Vittore23
 
 2003
 2001
@@ -2822,7 +2827,7 @@ Iscrizione Revisione
 
 Cantone di Argovia
 
-22
+23
 
 L’oggetto è situato nei Comuni di San Vittore GR/Lumino TI.
 
@@ -3060,7 +3065,7 @@ Jonen, Rottenschwil
 Rottenschwil
 Sarmenstorf
 Sins
-Spreitenbach23
+Spreitenbach24
 
 AG
 AG
@@ -3165,7 +3170,7 @@ AG
 742
 
 AG
-23
+24
 
 Heftihof
 Stille Reuss
@@ -3513,13 +3518,13 @@ TG
 276
 294
 
-24
 25
 26
+27
 
 Egnach
 Amriswil, Erlen
-Amriswil, ZihlschlachtSitterdorf24
+Amriswil, ZihlschlachtSitterdorf25
 Hauptwiler Weiher
 Hauptwil-Gottshaus
 Kiesgrube Freudenberg
@@ -3555,7 +3560,7 @@ Kiesgrube Bärg
 Stettfurt
 Grüt – Bietenhart – Wolfsbüel Hüttlingen, Thundorf
 Kiesweiher Weidacker
-Uesslingen-Buch25
+Uesslingen-Buch26
 Googlete
 Uesslingen-Buch
 Bommer Weiher
@@ -3570,7 +3575,7 @@ Seerhein Chuehorn – Paradies Tägerwilen
 Kiesgrube Wolfsbüel
 Wäldi
 Bichelsee
-Bichelsee-Balterswil26
+Bichelsee-Balterswil27
 Lommiser Riet
 Lommis
 
@@ -3764,7 +3769,7 @@ TI
 19
 21
 
-27
+28
 
 24
 
@@ -3781,7 +3786,7 @@ Gudo, Locarno
 Gudo
 Gudo
 Gudo
-Lumino27
+Lumino28
 Medeglia
 Gudo, Sant’Antonino
 
@@ -4432,7 +4437,7 @@ La Chaux-de-Fonds
 Les Brenets
 Cortaillod
 Cortaillod, Bevaix
-La Chaux-de-Fonds28
+La Chaux-de-Fonds29
 
 2001
 2003
@@ -4562,7 +4567,7 @@ GE
 
 49 Bistoquette et Paradis
 
-28
+29
 
 28
 
@@ -4797,7 +4802,7 @@ JU 8400 Le Martinet
 JU 8700 Les Coeudres
 BE 1139 Biaufond
 
-29
+30
 
 30
 
@@ -4805,7 +4810,7 @@ Comune(i)
 
 Courgenay
 Damphreux
-Les Bois29
+Les Bois30
 
 Iscrizione Revisione
 
@@ -4819,7 +4824,7 @@ L’oggetto è situato nei Comuni di Les Bois JU/La Ferrière BE/La Chaux-de-Fon
 
 Siti di riproduzione degli anfibi
 
-Allegato 230
+Allegato 231
 (art. 1 cpv. 2)
 
 Elenco dei siti di riproduzione di anfibi di importanza
@@ -4828,7 +4833,7 @@ N.
 
 Località
 
-Comune(i)31
+Comune(i)32
 
 Iscrizione Revisione
 
@@ -4926,8 +4931,8 @@ BE
 BE
 BE
 
-30
 31
+32
 
 19 Kies- und Betonwerk
 Bangerter
@@ -5340,13 +5345,13 @@ JU
 
 Siti di riproduzione degli anfibi
 
-Allegato 332
+Allegato 333
 (art. 4 cpv. 1)
 
 Descrizione dei siti di riproduzione di anfibi di importanza
 nazionale
 
-32
+33
 
 Il testo del presente allegato e le sue modifiche, non è pubblicato nè nella RU, nè nella RS
 (vedi RU 2003 4175, 2007 2619). Conformemente all’art. 4 cpv. 2, può essere consultato
@@ -5358,7 +5363,7 @@ presso l’Ufficio federale dell’ambiente (UFAM), 3003 Berna e presso i Canton
 
 Protezione della natura e del paesaggio
 
-Allegato 433
+Allegato 434
 (art. 16 cpv. 1)
 
 Elenco dei siti di riproduzione di anfibi di importanza nazionale,
@@ -5442,7 +5447,7 @@ Ennetmoos
 
 Cantone di Zugo
 
-33
+34
 
 36
 
