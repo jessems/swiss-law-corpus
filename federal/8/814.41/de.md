@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/338_338_338"
 title: "Lärmschutz-Verordnung vom 15. Dezember 1986 (LSV)"
 short: "LSV"
 lang: "de"
-version: "2006-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/338_338_338/20061101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-338_338_338-20061101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/338_338_338/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-338_338_338-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Lärmschutz-Verordnung
 814.41
 
 (LSV)
-vom 15. Dezember 1986 (Stand am 12. September 2006)
+vom 15. Dezember 1986 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 5, 12 Absatz 2, 13 Absatz 1, 16 Absatz 2, 19, 21
@@ -33,8 +33,7 @@ Zweck und Geltungsbereich
 
 a.
 
-die Begrenzung von Aussenlärmemissionen, die beim Betrieb neuer und
-bestehender Anlagen nach Artikel 7 des Gesetzes erzeugt werden;
+die Begrenzung von Aussenlärmemissionen, die beim Betrieb neuer und bestehender Anlagen nach Artikel 7 des Gesetzes erzeugt werden;
 
 b.
 
@@ -156,8 +155,7 @@ und
 
 b.
 
-dass die betroffene Bevölkerung in ihrem Wohlbefinden nicht erheblich
-gestört wird.
+dass die betroffene Bevölkerung in ihrem Wohlbefinden nicht erheblich gestört wird.
 
 2 Die Vollzugsbehörden ordnen betriebliche oder bauliche Massnahmen oder Mass-
 
@@ -356,15 +354,15 @@ d.
 
 allfällige Gebühren.
 
-3 Muss der Gebäudeeigentümer Schallschutzmassnahmen nach Artikel 10 Absatz 2
-
-treffen, so trägt der Inhaber der Anlage die ausgewiesenen ortsüblichen Kosten,
 5
 
 814.41
 
 Schutz des ökologischen Gleichgewichts
 
+3 Muss der Gebäudeeigentümer Schallschutzmassnahmen nach Artikel 10 Absatz 2
+
+treffen, so trägt der Inhaber der Anlage die ausgewiesenen ortsüblichen Kosten,
 soweit sie die nach Absatz 2 nicht übersteigen. Die übrigen Kosten trägt der Gebäudeeigentümer.
 4 Müssen Emissionsbegrenzungen oder Schallschutzmassnahmen wegen des Lärms
 
@@ -490,9 +488,10 @@ trägt der Gebäudeeigentümer.
 7
 
 814.41
-Art. 17
 
 Schutz des ökologischen Gleichgewichts
+
+Art. 17
 
 Fristen
 
@@ -543,12 +542,14 @@ Kontrollen
 Die Vollzugsbehörde kontrolliert spätestens ein Jahr nach der Durchführung der
 Sanierungen und Schallschutzmassnahmen, ob diese den angeordneten Massnahmen
 entsprechen. In Zweifelsfällen prüft sie die Wirksamkeit der Massnahmen.
+Art. 1912
 
 7
 8
 9
 10
 11
+12
 
 8
 
@@ -560,63 +561,54 @@ Eingefügt durch Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
 (AS 2004 4167).
 Eingefügt durch Ziff. I der V vom 23. Aug. 2006, in Kraft seit 1. Nov. 2006
 (AS 2006 3693).
+Aufgehoben durch Ziff. I der V vom 1. Sept. 2004, mit Wirkung seit 1. Okt. 2004
+(AS 2004 4167).
 
 Lärmschutz-Verordnung
 
-814.41
-
-Art. 1912
 Art. 2013
+
+814.41
 
 Periodische Erhebungen
 
 1 Das Bundesamt für Umwelt führt bei den Vollzugsbehörden periodisch Erhebun-
 
 gen über den Stand der Sanierungen und Schallschutzmassnahmen durch, namentlich bei Strassen, Eisenbahnanlagen, Flugplätzen, Schiessanlagen sowie militärischen Schiess- und Übungsplätzen.
-2 Alle zwei Jahre verlangt es von den Kantonen:
+2 Für
 
+Strassen verlangt es von den Vollzugsbehörden jährlich insbesondere die
+folgenden, bis zum 31. März einzureichenden Unterlagen:
 a.
 
 eine Übersicht über:
-1. die sanierungsbedürftigen Strassen oder Strassenabschnitte des gesamten Kantonsgebiets,
+1. die sanierungsbedürftigen Strassen oder Strassenabschnitte,
 2. die Zeiträume, in denen diese Strassen und Strassenabschnitte saniert
 werden,
 3. die gesamten Kosten dieser Sanierungen und Schallschutzmassnahmen,
 und
-4. die Anzahl Personen, die von über den Immissionsgrenzwerten und
-Alarmwerten liegenden Lärmimmissionen betroffen ist;
+4. die Anzahl Personen, die von über den Immissionsgrenzwerten und Alarmwerten liegenden Lärmimmissionen betroffen ist;
 
 b.
 
 einen Bericht über:
-1. die in den zwei vorangegangenen Jahren durchgeführten Sanierungen
-von Strassen oder Strassenabschnitten und die Schallschutzmassnahmen, und
+1. die im vorangegangenen Jahr durchgeführten Sanierungen von Strassen
+oder Strassenabschnitten und die Schallschutzmassnahmen, und
 2. die Wirksamkeit und die Kosten dieser Sanierungen und Schallschutzmassnahmen.
 
-3 Es
+3 Für Nationalstrassen verlangt es die Angaben nach Absatz 2 vom Bundesamt für
 
-beurteilt die Angaben insbesondere in Bezug auf den Sanierungsfortschritt
-sowie auf Kosten und Wirksamkeit der Massnahmen. Es teilt den Vollzugsbehörden
-die Ergebnisse mit und veröffentlicht sie.
+Strassen. Für die Hauptstrassen und die übrigen Strassen verlangt es diese Angaben
+von den Kantonen. Die Angaben sind nach den Vorgaben des Bundesamts für Umwelt einzureichen.
+4 Das Bundesamt für Umwelt beurteilt die Angaben insbesondere in Bezug auf den
 
-2. Abschnitt:
-Bundesbeiträge für Sanierungen und Schallschutzmassnahmen
-bei bestehenden Strassen
-Art. 21
+Sanierungsfortschritt sowie auf Kosten und Wirksamkeit der Massnahmen. Es teilt
+den Vollzugsbehörden die Ergebnisse mit und veröffentlicht sie.
 
-Beitragsberechtigung
-
-1 Bei bestehenden Strassen gewährt der Bund Beiträge für Sanierungen sowie für
-
-Schallschutzmassnahmen an bestehenden Gebäuden.
-
-12
 13
 
-Aufgehoben durch Ziff. I der V vom 1. Sept. 2004, mit Wirkung seit 1. Okt. 2004
-(AS 2004 4167).
-Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
-(AS 2004 4167).
+Fassung gemäss Ziff. I 14 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
+1. Jan. 2008 (AS 2007 5823).
 
 9
 
@@ -624,169 +616,161 @@ Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
 
 Schutz des ökologischen Gleichgewichts
 
-2 Der Bund gewährt die Beiträge nur für Sanierungs- und Schallschutzmassnahmen:
+2. Abschnitt:14
+Bundesbeiträge für Sanierungen und Schallschutzmassnahmen
+bei bestehenden Hauptstrassen und übrigen Strassen
+Art. 21
 
+Beitragsberechtigung
+
+1 Der Bund gewährt bis zum Ablauf der Sanierungsfristen nach Artikel 17 Beiträge
+
+für Sanierungen und Schallschutzmassnahmen an bestehenden Gebäuden bei:
 a.
 
-die in den geprüften Sanierungsprojekten (Art. 24a) enthalten sind; und
+Hauptstrassen nach Artikel 12 MinVG15;
 
 b.
 
-für die der Strasseneigentümer die Kosten übernehmen muss.14
+übrigen Strassen.
 
-Art. 2215
+2 Die Beiträge nach Absatz 1 Buchstabe a sind Bestandteil der Globalbeiträge ge-
 
-Beitragssätze
+mäss Artikel 13 MinVG. Die Beiträge nach Absatz 1 Buchstabe b werden global für
+die in Programmvereinbarungen mit den Kantonen festgelegten Strecken gewährt.
+Art. 22
 
-1 Die Beitragssätze für Sanierungen und Schallschutzmassnahmen bemessen sich:
+Gesuch
+
+1 Der Kanton reicht das Gesuch um Beiträge für Sanierungen und Schallschutzmass-
+
+nahmen bei Strassen nach Artikel 21 Absatz 1 Buchstabe b beim Bundesamt für
+Umwelt ein.
+2 Das Gesuch muss insbesondere Angaben enthalten über:
 
 a.
 
-bei Nationalstrassen: nach den Artikeln 7 und 10 des MinVG16;
+die während der Programmvereinbarungsdauer zu sanierenden Strassen oder
+Strassenabschnitte;
 
 b.
 
-bei Hauptstrassen: nach Artikel 13 MinVG.
+die vorgesehenen Sanierungs- und Schallschutzmassnahmen und deren Kosten;
 
-2 Die
+c.
 
-Beitragssätze für Sanierungen und Schallschutzmassnahmen bei übrigen
-Strassen betragen je nach Finanzkraft der Kantone 20–30 Prozent der anrechenbaren
-Kosten. Belasten die Massnahmen den Strasseneigentümer besonders stark, so wird
-der ermittelte Beitragssatz je nach der Belastung um höchstens 5 Prozent der anrechenbaren Kosten erhöht.
+die zu erzielende Wirksamkeit dieser Massnahmen.
+
 Art. 23
 
-Anrechenbare Kosten
+Programmvereinbarung
 
-1 Bei Sanierungen sind die Kosten anrechenbar, die damit in direktem Zusammen-
+1 Das Bundesamt für Umwelt schliesst die Programmvereinbarung mit der zuständi-
 
-hang stehen, einschliesslich der Kosten für die Ermittlung der Lärmimmissionen.
-2 Entschädigungen
+gen kantonalen Behörde ab.
+2 Gegenstand der Programmvereinbarung sind insbesondere:
 
-an Behörden und Kommissionen sowie die Kosten für die
-Beschaffung und die Verzinsung von Baukrediten sind bei Sanierungen nicht anrechenbar. Die Kosten für den baulichen und betrieblichen Unterhalt und die Erneuerung von Sanierungen sind nur bei Nationalstrassen anrechenbar.
+a.
 
-3 Bei Schallschutzmassnahmen sind die Kosten anrechenbar, die der Strasseneigen-
+die zu sanierenden Strassen- oder Strassenabschnitte;
 
-tümer nach Artikel 16 Absätze 2 und 3 tragen muss.
-Art. 2417
+b.
 
-Mehrjahrespläne
+die Beitragsleistung des Bundes;
 
-1 Die Kantone erstellen auf Grund der Lärmbelastungskataster (Art. 37) jedes Jahr
+c.
 
-Pläne über die in den folgenden Jahren zur Ausführung vorgesehenen Massnahmen
-bei den Nationalstrassen, den Hauptstrassen nach Artikel 12 MinVG18 und den
-übrigen Strassen (Mehrjahrespläne). Diese Pläne enthalten:
+das Controlling.
 
+3 Die Dauer der Programmvereinbarung beträgt höchstens vier Jahre.
+4 Das Bundesamt für Umwelt erlässt Richtlinien über das Vorgehen bei Programm-
+
+vereinbarungen sowie über die Angaben und Unterlagen zu den Gegenständen der
+Programmvereinbarung.
 14
+
 15
-16
-17
-18
 
 10
 
-a.
-
-die Bezeichnung der sanierungsbedürftigen Strassen oder Strassenabschnitte;
-
-b.
-
-die bei diesen Strassen vorgesehenen Sanierungs- und Schallschutzmassnahmen;
-
-Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
-(AS 2004 4167).
-Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004 und für Abs. 2
-in Kraft seit 1. Jan. 2004 (AS 2004 4167).
-SR 725.116.2
-Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
-(AS 2004 4167).
+Fassung gemäss Ziff. I 14 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
+1. Jan. 2008 (AS 2007 5823).
 SR 725.116.2
 
 Lärmschutz-Verordnung
 
+Art. 24
+
 814.41
 
-c.
+Beitragsbemessung
 
-eine Kostenschätzung für diese Massnahmen und die sich daraus ergebenden
-Bundesbeiträge;
-
-d.
-
-Angaben zum Zeitpunkt der Einreichung der Sanierungsprojekte (Art. 24a);
-sowie
-
-e.
-
-gegebenenfalls Angaben über die mögliche Integration von PhotovoltaikAnlagen in Lärmschutzwände.
-
-2 Die Kantone reichen dem Bundesamt für Strassen die Mehrjahrespläne auf dessen
-
-Aufforderung ein; die Pläne sind in doppelter Ausführung einzureichen.
-Art. 24a19
-
-Sanierungsprojekte
-
-1 Die Kantone erarbeiten auf Grund der Mehrjahrespläne Sanierungsprojekte.
-2 Die Sanierungsprojekte enthalten:
+1 Die Höhe der Beiträge für Sanierungen richtet sich nach:
 
 a.
 
-die Bezeichnung der sanierungsbedürftigen Strassen oder Strassenabschnitte;
+der Anzahl Personen, die durch diese Massnahmen geschützt werden; und
 
 b.
 
-Angaben über die Lärmbelastung gemäss Lärmbelastungskataster (Art. 37
-Abs. 2);
+der Reduktion der Lärmbelastung.
 
-c.
+2 Für Schallschutzmassnahmen an bestehenden Gebäuden werden 400 Franken pro
 
-die raumplanerischen Vorgaben für die Entwicklung der betroffenen Gebiete;
+Schallschutzfenster oder andere bauliche, in ihrer Wirkung gleichwertige Schallschutzmassnahme gewährt.
+3 Die Höhe der Beiträge wird zwischen Bund und Kanton ausgehandelt.
 
-d.
+Art. 24a und 24b16
+Aufgehoben
+Art. 25
 
-Angaben über die Sanierungs- und Schallschutzmassnahmen;
+Auszahlung
 
-e.
+Globale Beiträge werden in Tranchen ausbezahlt.
+Art. 26
 
-Angaben über die Wirksamkeit der Sanierungen;
+Berichterstattung und Kontrolle
 
-f.
+1 Der Kanton erstattet dem Bundesamt für Umwelt jährlich Bericht über die Ver-
 
-die Begründung der beantragten Erleichterungen für Sanierungen;
+wendung der Beiträge.
+2 Das Bundesamt für Umwelt kontrolliert stichprobenweise:
 
-g.
+a.
 
-den Zeitplan für die Durchführung der Massnahmen;
+die Ausführung einzelner Massnahmen gemäss den Programmzielen;
 
-h.
+b.
 
-die Kostenvoranschläge für die anrechenbaren Kosten.
+die Verwendung der ausbezahlten Beiträge.
 
-Art. 24b20
+Art. 27
 
-Prüfung der Sanierungsprojekte
+Mangelhafte Erfüllung und Zweckentfremdung
 
-1 Der
+1 Das Bundesamt für Umwelt hält die Tranchenzahlungen während der Programm-
 
-Kanton reicht die Projekte zur Sanierung von Strassen nach Artikel 17
-Absatz 4 Buchstabe b vor der Einleitung des kantonalen Bewilligungsverfahrens im
-Doppel dem Bundesamt für Umwelt ein. Dieses prüft die Sanierungsprojekte zusammen mit den interessierten Bundesstellen, namentlich dem Bundesamt für Strassen und dem Bundesamt für Kultur.
+dauer ganz oder teilweise zurück, wenn der Kanton:
+a.
 
-2 Das Bundesamt für Umwelt teilt dem Kanton innert drei Monaten mit, welche
+seiner Berichterstattungspflicht (Art. 26 Abs. 1) nicht nachkommt;
 
-Projektbestandteile vom Bund finanziert werden können. Es weist die Projekte zur
-Überarbeitung zurück, wenn sie den Vorschriften dieser Verordnung nicht entsprechen.
+b.
 
-19
-20
+eine erhebliche Störung seiner Leistung schuldhaft verursacht.
 
-Eingefügt durch Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
-(AS 2004 4167).
-Eingefügt durch Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
-(AS 2004 4167).
+2 Stellt sich nach der Programmdauer heraus, dass die Leistung mangelhaft ist, so
+
+verlangt das Bundesamt für Umwelt vom Kanton Nachbesserung; es setzt ihm dafür
+eine angemessene Frist.
+3 Werden Anlagen, an die Beiträge geleistet wurden, ihrem Zweck entfremdet, so
+
+kann das Bundesamt für Umwelt vom Kanton verlangen, dass er innerhalb einer
+angemessenen Frist die Unterlassung oder Rückgängigmachung der Zweckentfremdung erwirkt.
+
+16
+
+Eingefügt durch Ziff. I der V vom 1. Sept. 2004 (AS 2004 4167).
 
 11
 
@@ -794,90 +778,12 @@ Eingefügt durch Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
 
 Schutz des ökologischen Gleichgewichts
 
-3 Bei Nationalstrassen gelangt das Verfahren für Ausführungsprojekte nach Arti-
+4 Werden die Mängel nicht behoben oder wird die Zweckentfremdung nicht unter-
 
-kel 13 der Verordnung vom 18. Dezember 199521 über die Nationalstrassen zur
-Anwendung.
-Art. 2522
-
-Mittelzuteilung
-
-Das Bundesamt für Strassen legt mit Zustimmung des Bundesamtes für Umwelt die
-Bundesmittel fest, welche die einzelnen Kantone für Sanierungs- und Schallschutzmassnahmen einsetzen können. Massgebend sind die Kosten der Massnahmen, die
-in den geprüften Sanierungsprojekten vorgesehen sind, sowie die Mittel, die nach
-Voranschlag und Finanzplan des Bundes zur Verfügung stehen.
-Art. 2623
-
-Beitragszusicherung
-
-1 Das Bundesamt für Strassen sichert die Beiträge bei den übrigen Strassen nur für
-
-Sanierungsprojekte zu:
-a.
-
-die in den Mehrjahresplänen enthalten sind;
-
-b.
-
-für die eine rechtskräftige kantonale Baubewilligung vorliegt; und
-
-c.
-
-für die der Kreditbeschluss der zuständigen Behörde vorliegt.
-
-2 Die Zusicherung des Beitrags erlischt für die innerhalb von vier Jahren nach der
-
-Zusicherung noch nicht ausgeführten Projekte oder Projektteile. Der Kanton kann
-das Projekt oder die noch nicht ausgeführten Teile dem Bundesamt für Strassen
-erneut einreichen.
-3 Die Beitragszusicherung für Hauptstrassen richtet sich nach der Verordnung vom
-
-8. April 198724 über die Hauptstrassen.
-Art. 27
-
-Kostenüberschreitungen
-
-Die Kantone melden erkennbare Überschreitungen des Kostenvoranschlags sofort
-dem Bundesamt für Strassen und begründen sie. Andernfalls werden die zusätzlichen Kosten von der Beitragsleistung ausgeschlossen.
+lassen oder nicht rückgängig gemacht, so richtet sich die Rückforderung nach den
+Artikeln 28 und 29 des Subventionsgesetzes vom 5. Oktober 199017.
 Art. 28
-
-Abrechnung und Auszahlung der Beiträge
-
-1 Die Kantone reichen die Abrechnungen beim Bundesamt für Strassen ein. Dieses
-
-prüft die Unterlagen und zahlt die Beiträge den Kantonen aus. In begründeten Fällen
-können Abschlagszahlungen bis zu 80 Prozent der aufgelaufenen Kosten gewährt
-werden.
-2 Beiträge werden ausbezahlt für innerhalb der Sanierungsfristen ausgeführte Projek-
-
-te oder Projektteile. Beiträge werden auch ausbezahlt, wenn:
-21
-22
-23
-24
-
-12
-
-SR 725.111
-Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
-(AS 2004 4167).
-Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
-(AS 2004 4167).
-SR 725.116.23
-
-Lärmschutz-Verordnung
-
-814.41
-
-a.
-
-bis zum 30. September 2016 ein erstinstanzlicher kantonaler Entscheid über
-das Sanierungsprojekt vorlag; und
-
-b.
-
-auf Grund eines Rechtsmittelverfahrens die Durchführung der Sanierung
-innert der Sanierungsfrist nach Artikel 17 Absatz 4 Buchstabe b nicht möglich war.25
+Aufgehoben
 
 5. Kapitel:
 Anforderungen an Bauzonen und Baubewilligungen
@@ -891,7 +797,7 @@ Lärmschutzbedürfnis
 
 baubare Zonen mit erhöhtem Lärmschutzbedürfnis dürfen nur in Gebieten ausgeschieden werden, in denen die Lärmimmissionen die Planungswerte nicht überschreiten oder in denen diese Werte durch planerische, gestalterische oder bauliche
 Massnahmen eingehalten werden können.
-2 ...26
+2 ...18
 
 Art. 30
 
@@ -907,38 +813,37 @@ Art. 31
 
 Baubewilligungen in lärmbelasteten Gebieten
 
-1 Sind die Immissionsgrenzwerte überschritten, so dürfen Neubauten und wesentli-
+1 Sind die Immissionsgrenzwerte überschritten, so dürfen Neubauten und wesent-
 
-che Änderungen von Gebäuden mit lärmempfindlichen Räumen nur bewilligt werden, wenn diese Werte eingehalten werden können:
+liche Änderungen von Gebäuden mit lärmempfindlichen Räumen nur bewilligt werden, wenn diese Werte eingehalten werden können:
+
+17
+18
+19
+
+12
+
 a.
 
-durch die Anordnung der lärmempfindlichen Räume auf der dem Lärm
-abgewandten Seite des Gebäudes; oder
+durch die Anordnung der lärmempfindlichen Räume auf der dem Lärm abgewandten Seite des Gebäudes; oder
 
 b.
 
 durch bauliche oder gestalterische Massnahmen, die das Gebäude gegen
-Lärm abschirmen.27
+Lärm abschirmen.19
 
-2 Können die Immissionsgrenzwerte durch Massnahmen nach Absatz 1 nicht einge-
-
-halten werden, so darf die Baubewilligung nur erteilt werden, wenn an der Errich25
-26
-27
-
-Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
-(AS 2004 4167).
+SR 616.1
 Aufgehoben durch Ziff. I der V vom 16. Juni 1997 (AS 1997 1588).
 Fassung gemäss Ziff. I der V vom 16. Juni 1997, in Kraft seit 1. Aug. 1997
 (AS 1997 1588).
 
-13
+Lärmschutz-Verordnung
 
 814.41
 
-Schutz des ökologischen Gleichgewichts
+2 Können die Immissionsgrenzwerte durch Massnahmen nach Absatz 1 nicht einge-
 
-tung des Gebäudes ein überwiegendes Interesse besteht und die kantonale Behörde
+halten werden, so darf die Baubewilligung nur erteilt werden, wenn an der Errichtung des Gebäudes ein überwiegendes Interesse besteht und die kantonale Behörde
 zustimmt.
 3 Die Grundeigentümer tragen die Kosten für die Massnahmen.
 
@@ -954,7 +859,7 @@ haustechnischen Anlagen den anerkannten Regeln der Baukunde entspricht. Als
 solche gelten beim Lärm der zivilen Flugplätze mit Verkehr von Grossflugzeugen
 insbesondere die erhöhten Anforderungen und beim Lärm der übrigen ortsfesten
 Anlagen insbesondere die Mindestanforderungen nach der SIA-Norm 181 des
-Schweizerischen Ingenieur- und Architekten-Vereins.28
+Schweizerischen Ingenieur- und Architekten-Vereins.20
 2 Sind zwar die Immissionsgrenzwerte überschritten, jedoch die Voraussetzungen
 
 nach Artikel 31 Absatz 2 für die Erteilung der Baubewilligung erfüllt, so verschärft
@@ -984,9 +889,7 @@ Baugesuch
 
 1 Der Bauherr muss im Baugesuch angeben:
 
-28
-
-14
+20
 
 a.
 
@@ -997,15 +900,16 @@ b.
 
 die Nutzung der Räume;
 
-c.
-
-die Aussenbauteile und Trennbauteile lärmempfindlicher Räume.
-
 Fassung des Satzes gemäss Ziff. I der V vom 12. April 2000 (AS 2000 1388).
 
-Lärmschutz-Verordnung
+13
 
 814.41
+c.
+
+Schutz des ökologischen Gleichgewichts
+
+die Aussenbauteile und Trennbauteile lärmempfindlicher Räume.
 
 2 Bei Bauvorhaben in Gebieten, in denen die Immissionsgrenzwerte überschritten
 
@@ -1020,9 +924,9 @@ die Prüfung vornehmen.
 
 7. Kapitel:
 Ermittlung, Beurteilung und Kontrolle der Aussenlärmimmissionen
-ortsfester Anlagen29
+ortsfester Anlagen21
 1. Abschnitt: Ermittlung
-Art. 3630
+Art. 3622
 
 Ermittlungspflicht
 
@@ -1046,19 +950,20 @@ Projekte im Zeitpunkt der Ermittlung bereits öffentlich aufgelegt sind.
 
 3 Für die Ermittlung der Lärmimmissionen bei bestehenden Eisenbahnanlagen, für
 
-die das Bundesgesetz vom 24. März 200031 über die Lärmsanierung der Eisenbahnen gilt, berücksichtigt die Behörde auch den Emissionsplan nach diesem Gesetz.
-Art. 3732
+die das Bundesgesetz vom 24. März 200023 über die Lärmsanierung der Eisenbahnen gilt, berücksichtigt die Behörde auch den Emissionsplan nach diesem Gesetz.
+Art. 3724
 
 Lärmbelastungskataster
 
 1 Bei Strassen, Eisenbahnanlagen und Flugplätzen hält die Vollzugsbehörde die nach
 
 Artikel 36 ermittelten Lärmimmissionen in je einem Kataster fest (Lärmbelastungskataster).
+21
+22
+23
+24
 
-29
-30
-31
-32
+14
 
 Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
 (AS 2004 4167).
@@ -1068,11 +973,9 @@ SR 742.144
 Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
 (AS 2004 4167).
 
-15
+Lärmschutz-Verordnung
 
 814.41
-
-Schutz des ökologischen Gleichgewichts
 
 2 Die Lärmbelastungskataster geben an:
 
@@ -1115,7 +1018,7 @@ dem Gebiet der Schweiz erzeugt, sorgt das Bundesamt für Zivilluftfahrt.
 
 kations- und Geschäftsgeheimnis und keine anderen überwiegenden Interessen
 entgegenstehen.
-Art. 37a33
+Art. 37a25
 
 Festlegen der Lärmimmissionen und Kontrolle
 
@@ -1135,16 +1038,14 @@ Art der Ermittlung
 
 1 Die Lärmimmissionen werden als Beurteilungspegel Lr oder als Maximalpegel
 
-Lmax anhand von Berechnungen oder Messungen ermittelt.34
+Lmax anhand von Berechnungen oder Messungen ermittelt.26
 2 Fluglärmimmissionen werden grundsätzlich durch Berechnungen ermittelt. Die
 
 Berechnungen sind nach dem anerkannten Stand der Technik durchzuführen. Das
-Bundesamt für Umwelt empfiehlt geeignete Berechnungsverfahren.35
-33
-34
-35
-
-16
+Bundesamt für Umwelt empfiehlt geeignete Berechnungsverfahren.27
+25
+26
+27
 
 Eingefügt durch Ziff. I der V vom 12. April 2000 (AS 2000 1388). Fassung gemäss Ziff. I
 der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004 (AS 2004 4167).
@@ -1152,13 +1053,15 @@ Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
 (AS 2004 4167 4313).
 Eingefügt durch Ziff. I der V vom 12. April 2000 (AS 2000 1388).
 
-Lärmschutz-Verordnung
+15
 
 814.41
 
+Schutz des ökologischen Gleichgewichts
+
 3 Die Anforderungen an die Berechnungsverfahren und Messgeräte richten sich nach
 
-Anhang 2.36
+Anhang 2.28
 Art. 39
 
 Ort der Ermittlung
@@ -1215,17 +1118,16 @@ Besondere Belastungsgrenzwerte bei Betriebsräumen
 
 1 Bei Räumen in Betrieben (Art. 2 Abs. 6 Bst. b) , die in Gebieten der Empfindlich-
 
-keitsstufen I, II oder III liegen, gelten um 5 dB(A) höhere Planungswerte und
-Immissionsgrenzwerte.
-36
+keitsstufen I, II oder III liegen, gelten um 5 dB(A) höhere Planungswerte und Immissionsgrenzwerte.
+28
+
+16
 
 Ursprünglich Abs. 2.
 
-17
+Lärmschutz-Verordnung
 
 814.41
-
-Schutz des ökologischen Gleichgewichts
 
 2 Absatz 1 gilt nicht für Räume in Schulen, Anstalten und Heimen. Für Räume in
 
@@ -1237,15 +1139,15 @@ Empfindlichkeitsstufen
 
 1 In Nutzungszonen nach Artikel 14 ff. des Raumplanungsgesetzes vom 22. Juni
 
-197937 gelten folgende Empfindlichkeitsstufen:
+197929 gelten folgende Empfindlichkeitsstufen:
 a.
 
 die Empfindlichkeitsstufe I in Zonen mit einem erhöhten Lärmschutzbedürfnis, namentlich in Erholungszonen;
 
 b.
 
-die Empfindlichkeitsstufe II in Zonen, in denen keine störenden Betriebe
-zugelassen sind, namentlich in Wohnzonen sowie Zonen für öffentliche Bauten und Anlagen;
+die Empfindlichkeitsstufe II in Zonen, in denen keine störenden Betriebe zugelassen sind, namentlich in Wohnzonen sowie Zonen für öffentliche Bauten
+und Anlagen;
 
 c.
 
@@ -1255,8 +1157,7 @@ sowie Landwirtschaftszonen;
 
 d.
 
-die Empfindlichkeitsstufe IV in Zonen, in denen stark störende Betriebe
-zugelassen sind, namentlich in Industriezonen.
+die Empfindlichkeitsstufe IV in Zonen, in denen stark störende Betriebe zugelassen sind, namentlich in Industriezonen.
 
 2 Teilen von Nutzungszonen der Empfindlichkeitsstufe I oder II kann die nächst
 
@@ -1268,36 +1169,37 @@ Verfahren
 1 Die Kantone sorgen dafür, dass die Empfindlichkeitsstufen den Nutzungszonen in
 
 den Baureglementen oder Nutzungsplänen der Gemeinden zugeordnet werden.
-2 Die Empfindlichkeitsstufen werden bei der Ausscheidung oder Änderung der Nut-
+2 Die
 
-zungszonen oder bei der Änderung der Baureglemente, spätestens jedoch zehn Jahre
-nach Inkrafttreten dieser Verordnung zugeordnet.
+Empfindlichkeitsstufen werden bei der Ausscheidung oder Änderung der
+Nutzungszonen oder bei der Änderung der Baureglemente zugeordnet.30
+
 3 Bis zur Zuordnung bestimmen die Kantone die Empfindlichkeitsstufen im Einzel-
 
 fall nach Artikel 43.
-4 ...38
+4 ...31
 
-8. Kapitel: Schlussbestimmungen
-1. Abschnitt: Vollzug
-Art. 4539
-1 Die Kantone vollziehen diese Verordnung, soweit diese den Vollzug nicht dem
-
-Bund überträgt.
-37
-38
-39
-
-18
+29
+30
+31
 
 SR 700
+Fassung gemäss Ziff. IV 31 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, in Kraft seit 1. Jan. 2008 (AS 2007 4477).
 Aufgehoben durch Ziff. 1 der V vom 27. Juni 1995 (AS 1995 3694).
-Fassung gemäss Ziff. II 14 der V vom 2. Febr. 2000 zum BG über die Koordination und
-Vereinfachung von Entscheidverfahren (AS 2000 703).
 
-Lärmschutz-Verordnung
+17
 
 814.41
 
+Schutz des ökologischen Gleichgewichts
+
+8. Kapitel: Schlussbestimmungen
+1. Abschnitt: Vollzug
+Art. 4532
+1 Die Kantone vollziehen diese Verordnung, soweit diese den Vollzug nicht dem
+
+Bund überträgt.
 2 Wenden
 
 Bundesbehörden andere Bundesgesetze oder völkerrechtliche Vereinbarungen oder Beschlüsse an, die Gegenstände dieser Verordnung betreffen, so vollziehen sie dabei auch diese Verordnung. Für die Mitwirkung des Bundesamtes für
@@ -1320,21 +1222,42 @@ betreffen;
 c.
 
 das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und
-Sport40, soweit die Vorschriften Anlagen der Landesverteidigung betreffen.
+Sport33, soweit die Vorschriften Anlagen der Landesverteidigung betreffen.
 
 4 Sind
 
 für das Anordnen von Emissionsbegrenzungen und Sanierungen Bundesbehörden, für das Anordnen von Schallschutzmassnahmen jedoch kantonale Behörden zuständig, so stimmen beide Behörden die Massnahmen aufeinander ab.
-Art. 4641
+Art. 4634
 
 2. Abschnitt: Übergangsbestimmungen
-Art. 4742
+Art. 4735
 
 Ortsfeste Anlagen und Gebäude
 
 1 Ortsfeste Anlagen gelten als neue ortsfeste Anlagen, wenn der Entscheid, der den
 
 Beginn der Bauarbeiten gestattet, bei Inkrafttreten des Gesetzes noch nicht rechtskräftig ist.
+
+32
+33
+34
+35
+
+18
+
+Fassung gemäss Ziff. II 14 der V vom 2. Febr. 2000 zum BG über die Koordination und
+Vereinfachung von Entscheidverfahren (AS 2000 703).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Aufgehoben durch Ziff. II 14 der V vom 2. Febr. 2000 zum BG über die Koordination
+und Vereinfachung von Entscheidverfahren (AS 2000 703).
+Fassung gemäss Ziff. I der V vom 23. Aug. 2006, in Kraft seit 1. Nov. 2006
+(AS 2006 3693).
+
+Lärmschutz-Verordnung
+
+814.41
+
 2 Für ortsfeste Anlagen, die geändert werden sollen, gelten die Artikel 8–12 nur,
 
 wenn der Entscheid, der die Änderung gestattet, bei Inkrafttreten des Gesetzes noch
@@ -1346,24 +1269,6 @@ Gesetzes noch nicht rechtskräftig ist.
 
 nur, wenn die Baubewilligung bei Inkrafttreten des Gesetzes noch nicht rechtskräftig
 ist.
-
-40
-41
-42
-
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
-Aufgehoben durch Ziff. II 14 der V vom 2. Febr. 2000 zum BG über die Koordination
-und Vereinfachung von Entscheidverfahren (AS 2000 703).
-Fassung gemäss Ziff. I der V vom 23. Aug. 2006, in Kraft seit 1. Nov. 2006
-(AS 2006 3693).
-
-19
-
-814.41
-
-Schutz des ökologischen Gleichgewichts
-
 Art. 48
 
 Fristen
@@ -1377,58 +1282,60 @@ der militärischen Schiess- und Übungsplätze;
 
 b.
 
-Fristen für die Information des Bundesamtes für Umwelt (Art. 20) über den
-Stand der Sanierungen und Schallschutzmassnahmen bei Landesflughäfen,
-Militärflugplätzen sowie bei militärischen Schiess- und Übungsplätzen;
+…36
 
 c.
 
-...43
+…37
 
-Art. 48a44
+Art. 48a38
 
 Sanierungen und Schallschutzmassnahmen bei Strassen
 
-1 Strassensanierungsprogramme und Mehrjahrespläne, die bis zum Inkrafttreten der
+1 Beiträge für Sanierungen und Schallschutzmassnahmen, die nach bisherigem Recht
 
-Änderung vom 1. September 2004 beim Bundesamt für Umwelt und beim Bundesamt für Strassen zur Prüfung eingereicht wurden, werden auf Grund der bisherigen
-Bestimmungen beurteilt.
-2 Für bis zum 31. Dezember 2003 zur Beitragszusicherung eingereichte Projekte
+zugesichert worden sind, werden aufgrund ihrer Zusicherung ausbezahlt.
+2 Die Beitragszusicherung, die nach Inkrafttreten der Änderung vom 1. September
 
-betragen die Beitragssätze für Sanierungen und Schallschutzmassnahmen bei übrigen Strassen je nach Finanzkraft der Kantone 40–60 Prozent der anrechenbaren
-Kosten. Belasten die Massnahmen den Strasseneigentümer besonders stark, so wird
-der ermittelte Beitragssatz je nach der Belastung um höchstens 10 Prozent der anrechenbaren Kosten erhöht.
-Art. 4945
+2004 verfügt worden ist, erlischt für die Projekte oder Projektteile, die innerhalb von
+vier Jahren nach der Zusicherung noch nicht ausgeführt sind.
+3 Das erstmalige Gesuch nach Artikel 22 muss Angaben über die nach bisherigem
 
-Konformitätsbewertung und Kennzeichnung von Geräten
-und Maschinen
+Recht für Strassensanierungsprojekte zugesicherten Beiträge enthalten.
+Art. 4939
 
-Geräte und Maschinen dürfen bis zum Erlass der Vorschriften des Eidgenössischen
-Departements für Umwelt, Verkehr, Energie und Kommunikation (Art. 5) ohne
-Konformitätsbewertung und Kennzeichnung nach dieser Verordnung in Verkehr
-gebracht werden.
+36
+
+37
+38
+
+39
+
+Aufgehoben durch Ziff. I 14 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit
+1. Jan. 2008 (AS 2007 5823).
+Aufgehoben durch Ziff. I der V vom 12. April 2000 (AS 2000 1388).
+Eingefügt durch Ziff. I der V vom 1. Sept. 2004 (AS 2004 4167). Fassung gemäss Ziff. I
+14 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
+Aufgehoben durch Ziff. IV 31 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+
+19
+
+814.41
+
+Schutz des ökologischen Gleichgewichts
 
 3. Abschnitt: Inkrafttreten
 Art. 50
 Diese Verordnung tritt am 1. April 1987 in Kraft.
 
-43
-44
-45
-
 20
-
-Aufgehoben durch Ziff. I der V vom 12. April 2000 (AS 2000 1388).
-Eingefügt durch Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
-(AS 2004 4167).
-Fassung gemäss Ziff. I der V vom 23. Aug. 2006, in Kraft seit 1. Nov. 2006
-(AS 2006 3693).
 
 814.41
 
 Lärmschutz-Verordnung
 
-Anhang 146
+Anhang 140
 (Art. 10 Abs. 1 und 15 Abs. 1)
 
 Anforderungen an die Schalldämmung von Fenstern
@@ -1470,7 +1377,7 @@ von Eisenbahnen.
 
 anordnen.
 
-46
+40
 
 Fassung gemäss Ziff. II Abs. 1 der V vom 23. Aug. 2006, in Kraft seit 1. Nov. 2006
 (AS 2006 3693).
@@ -1481,7 +1388,7 @@ Fassung gemäss Ziff. II Abs. 1 der V vom 23. Aug. 2006, in Kraft seit 1. Nov. 2
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang 247
+Anhang 241
 (Art. 38 Abs. 3)
 
 Anforderungen an Berechnungsverfahren und Messgeräte
@@ -1516,14 +1423,13 @@ chend dem Stand der Technik geeignete Berechnungsverfahren.
 
 Messgeräte
 
-1 Für die Messung der Lärmimmissionen (Art. 36 ff.) müssen Mess- und Kalibriergeräte verwendet werden, die vom Bundesamt für Metrologie (METAS) nach
-Anhang 5 Ziffer 1 der Messmittelverordnung vom 15. Februar 200648 zugelassen
-und durch eine von diesem Amt anerkannte Stelle geeicht sind.
+1 Für die Messung der Lärmimmissionen (Art. 36 ff.) müssen Mess- und Kalibriergeräte verwendet werden, die vom Bundesamt für Metrologie (METAS) nach Anhang 5 Ziffer 1 der Messmittelverordnung vom 15. Februar 200642 zugelassen und
+durch eine von diesem Amt anerkannte Stelle geeicht sind.
 2 Messgeräte werden zugelassen, wenn:
 
-47
-48
-49
+41
+42
+43
 
 22
 
@@ -1539,7 +1445,7 @@ c.
 
 deren Aufbau und messtechnische Eigenschaften dem Stand der Technik
 entsprechen, wie er insbesondere in den Empfehlungen der Internationalen
-Elektrotechnischen Kommission (IEC)49 für Geräte der Klasse 1 zum Ausdruck kommt.
+Elektrotechnischen Kommission (IEC)43 für Geräte der Klasse 1 zum Ausdruck kommt.
 
 Fassung gemäss Ziff. II Abs. 1 der V vom 23. Aug. 2006, in Kraft seit 1. Nov. 2006
 (AS 2006 3693).
@@ -1717,8 +1623,7 @@ bei Strassen, die neu erstellt oder geändert werden, anhand von Prognosen
 über die Entwicklung des Verkehrs.
 
 2 Fehlen ausreichende Daten aus Verkehrszählungen oder liegen keine Detailprognosen vor, so werden die Verkehrsmengen Nt, Nn, Nt1, Nt2, Nn1 und Nn2 anhand des
-durchschnittlichen täglichen Verkehrs (DTV; Fahrzeuge je 24 Std.) wie folgt
-berechnet:
+durchschnittlichen täglichen Verkehrs (DTV; Fahrzeuge je 24 Std.) wie folgt berechnet:
 
 Nt
 Nt1
@@ -2005,7 +1910,7 @@ häufig
 
 Lärmschutz-Verordnung
 
-Anhang 550
+Anhang 544
 (Art. 40 Abs. 1)
 
 Belastungsgrenzwerte für den Lärm von zivilen Flugplätzen
@@ -2046,7 +1951,7 @@ II
 III
 IV
 
-50
+44
 
 Planungswert
 
@@ -2375,8 +2280,7 @@ Landwirtschaft sowie bei Bahnhöfen und Flugplätzen;
 
 c.
 
-des Verkehrs auf dem Betriebsareal von Industrie- und Gewerbeanlagen
-sowie auf dem Hofareal von Landwirtschaftsbetrieben;
+des Verkehrs auf dem Betriebsareal von Industrie- und Gewerbeanlagen sowie auf dem Hofareal von Landwirtschaftsbetrieben;
 
 d.
 
@@ -2608,7 +2512,7 @@ bei stark hörbarem Impulsgehalt
 
 Lärmschutz-Verordnung
 
-Anhang 751
+Anhang 745
 (Art. 40 Abs. 1)
 
 Belastungsgrenzwerte für den Lärm von Schiessanlagen
@@ -2656,7 +2560,7 @@ weitere Feuerwaffen.
 fest eingerichteten militärischen Schiess- und Übungsplätzen.
 4 Die Schiessanlagen gelten als öffentlich, soweit auf diesen Schiessübungen nach
 
-den Artikeln 62 und 63 des Militärgesetzes vom 3. Februar 199552 durchgeführt
+den Artikeln 62 und 63 des Militärgesetzes vom 3. Februar 199546 durchgeführt
 werden.
 
 2
@@ -2671,8 +2575,8 @@ II
 III
 IV
 
-51
-52
+45
+46
 
 Planungswert
 
@@ -2711,10 +2615,8 @@ SR 510.10
 
 Schutz des ökologischen Gleichgewichts
 
-Für Lärm von öffentlichen Anlagen nach Ziffer 1 Absatz 4, bei welchen die
-Waffenkategorien a oder b eine Pegelkorrektur Ki < –15 aufweisen, gelten keine
-Alarmwerte. Für solche Anlagen entfallen Schallschutzmassnahmen nach Artikel 15.
-Die ermittelte Pegelkorrektur Ki berechnet sich nach Ziffer 321.
+Für Lärm von öffentlichen Anlagen nach Ziffer 1 Absatz 4, bei welchen die Waffenkategorien a oder b eine Pegelkorrektur Ki < –15 aufweisen, gelten keine Alarmwerte. Für solche Anlagen entfallen Schallschutzmassnahmen nach Artikel 15. Die
+ermittelte Pegelkorrektur Ki berechnet sich nach Ziffer 321.
 
 3
 31
@@ -2816,7 +2718,7 @@ Schiessanlagen neu erstellt oder geändert, wird die Schusszahl M anhand von Pro
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang 853
+Anhang 847
 (Art. 40 Abs. 1)
 
 Belastungsgrenzwerte für Lärm von Militärflugplätzen
@@ -2881,7 +2783,7 @@ Zusätzlich zu den Belastungsgrenzwerten in Lr gelten für den Lärm des zivilen
 Verkehrs auf Militärflugplätzen die Belastungsgrenzwerte in Lr nach Anhang 5, im
 Folgenden Lrz genannt.
 
-53
+47
 
 40
 
@@ -2938,9 +2840,9 @@ Flugbewegungszahlen nj und np bei Militärflugplätzen
 wie folgt ermittelt:
 a.
 
-es werden die sechs verkehrsreichsten Monate eines Betriebsjahres getrennt
-nach den Flugbewegungen von Flugzeugen mit Strahl- und mit Propellerantrieb ermittelt;
-
+es werden die sechs verkehrsreichsten Monate eines Betriebsjahres
+getrennt nach den Flugbewegungen von Flugzeugen mit Strahl- und
+mit Propellerantrieb ermittelt;
 b.
 
 für diese sechs Monate werden die Zahlen der Flugbewegungen von Flugzeugen mit Strahlantrieb Mj und mit Propellerantrieb Mp ermittelt;
@@ -2950,7 +2852,6 @@ c.
 aus Mj und Mp werden durch Mittelung über 130 Tage und zwölf Tagesstunden die Flugbewegungszahlen nj und np wie folgt berechnet:
 nj = Mj/(12 · 130)
 np = Mp/(12 · 130)
-
 41
 
 814.41
