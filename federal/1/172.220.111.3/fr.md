@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/319"
 title: "Ordonnance du 3 juillet 2001 sur le personnel de la Confédération (OPers)"
 short: "OPers"
 lang: "fr"
-version: "2007-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/319/20070201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-319-20070201-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/319/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-319-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le personnel de la Confédération
 172.220.111.3
 
 (OPers)
-du 3 juillet 2001 (Etat le 1er février 2007)
+du 3 juillet 2001 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 37 de la loi du 24 mars 2000 sur le personnel de la Confédération (LPers)1,
@@ -2689,7 +2689,8 @@ Prestations en cas d’engagement dans des organisations
 internationales
 (art. 17 et 18, al. 2, LPers)
 
-Les prestations ci-après peuvent notamment être accordées au personnel afin de
+1 Les prestations ci-après peuvent notamment être accordées au personnel afin de
+
 promouvoir son engagement dans des organisations internationales:
 
 36
@@ -2705,10 +2706,15 @@ par cette dernière.
 
 O sur le personnel de la Confédération
 
+172.220.111.3
+
+2 On entend par organisations internationales au sens de la présente disposition les
+
+bénéficiaires institutionnels au sens de l’art. 2, al. 1, let a, b, c, h, i, j, k, l et m, de la
+loi du 22 juin 2007 sur l’Etat hôte39 qui ont leur siège en Suisse ou à l’étranger.40
+
 Chapitre 5
 Art. 89
-
-172.220.111.3
 
 Devoirs du personnel
 Lieu de domicile
@@ -2759,7 +2765,19 @@ activités en rapport avec des mandats exécutés pour le compte de la Confédé
 
 employés informent leurs supérieurs des faits susceptibles de justifier
 l’obligation de demander une autorisation.
+
+39
+40
+
+RS 192.12
+Introduit par le ch. 4 de l'annexe à l'O du 7 décembre 2007 sur l'Etat hôte (RS 192.121).
+
+37
+
+172.220.111.3
 Art. 92
+
+Personnel fédéral
 
 Obligation de remettre le revenu à la Confédération
 (art. 21, al. 2, LPers)
@@ -2771,13 +2789,6 @@ cette activité si la somme de ce dernier et du salaire excède au cours de 1 an
 civile 110 % du montant maximal de l’échelon d’évaluation A de la classe de salaire
 fixée dans le contrat de travail. Ils doivent fournir toutes les indications requises à
 l’autorité compétente en vertu de l’art. 2.
-
-37
-
-172.220.111.3
-
-Personnel fédéral
-
 2 Si l’activité exercée au profit de tiers sert des intérêts importants de la Confédéra-
 
 tion, l’employé peut être dispensé entièrement ou partiellement de l’obligation de
@@ -2815,7 +2826,14 @@ la fin des rapports de travail.
 
 expert, sur des constations en rapport avec ses tâches, faites en raison de ces dernières ou dans l’exercice de ses fonctions, qu’avec l’autorisation écrite de l’autorité
 compétente en vertu de l’art. 2.
-4 L’art. 47bis de la loi du 23 mars 1962 sur les rapports entre les conseils39 est réservé.
+
+38
+
+O sur le personnel de la Confédération
+
+172.220.111.3
+
+4 L’art. 47bis de la loi du 23 mars 1962 sur les rapports entre les conseils41 est réservé.
 
 Art. 95
 
@@ -2826,22 +2844,7 @@ Devoirs particuliers du personnel affecté à l’étranger
 
 a.
 
-39
-
-38
-
 appartiennent à une association;
-
-[RO 1962 811, 1966 1375, 1970 1249, 1972 245 1514, 1974 1051 ch. II 1,
-1978 688 art. 88 ch. 2, 1979 114 art. 66 679 1318, 1984 768, 1985 452, 1986 1712,
-1987 600 art. 16 ch. 3, 1989 257 260, 1990 1530 1642, 1991 857 appendice ch. 1,
-1992 641 2344, 1994 360 2147, 1995 4840, 1996 1725 annexe ch. I 2868,
-1997 753 ch. II 760 art. 1 2022 annexe ch. 4, 1998 646 1418 2847 annexe ch. 8,
-1999 468, 2000 273 2093, 2001 114 ch. I 1, 2002 3371 annexe ch. 1, 2003 2119.
-RO 2003 3543 annexe ch. I 3]. Voir actuellement la loi du 13 déc. 2002 sur le Parlement
-(RS 171.10).
-
-O sur le personnel de la Confédération
 
 b.
 
@@ -2850,8 +2853,6 @@ quittent leur pays de résidence;
 c.
 
 publient des textes et font des déclarations publiques.
-
-172.220.111.3
 
 2 Le personnel affecté à l’étranger ne peut exercer aucune charge publique dans le
 
@@ -2881,14 +2882,36 @@ d.
 
 corps des gardes-frontière et personnel civil des douanes;
 
-e.40 les membres de l’escadre de surveillance, du personnel militaire de la sécurité de la navigation aérienne et de la formation professionnelle de la sécurité
+e.42 les membres de l’escadre de surveillance, du personnel militaire de la sécurité de la navigation aérienne et de la formation professionnelle de la sécurité
 militaire.
+
+41
+
+42
+
+[RO 1962 811, 1966 1375, 1970 1249, 1972 245 1514, 1974 1051 ch. II 1,
+1978 688 art. 88 ch. 2, 1979 114 art. 66 679 1318, 1984 768, 1985 452, 1986 1712,
+1987 600 art. 16 ch. 3, 1989 257 260, 1990 1530 1642, 1991 857 appendice ch. 1,
+1992 641 2344, 1994 360 2147, 1995 4840, 1996 1725 annexe ch. I 2868,
+1997 753 ch. II 760 art. 1 2022 annexe ch. 4, 1998 646 1418 2847 annexe ch. 8,
+1999 468, 2000 273 2093, 2001 114 ch. I 1, 2002 3371 annexe ch. 1, 2003 2119.
+RO 2003 3543 annexe ch. I 3]. Voir actuellement la loi du 13 déc. 2002 sur le Parlement
+(RS 171.10).
+Nouvelle teneur selon le ch. II 1 de l’O du 5 déc. 2003 sur l’abrogation et la modification
+d’ordonnances en relation avec la nouvelle réglementation du personnel militaire
+(RO 2003 5011).
+
+39
+
+172.220.111.3
 
 Chapitre 6
 
+Personnel fédéral
+
 Manquements aux obligations professionnelles
 
-Art. 9741
+Art. 9743
 Art. 98
 
 Enquête disciplinaire
@@ -2899,28 +2922,10 @@ Enquête disciplinaire
 personne qui en sera chargée. L’enquête peut être confiée à des personnes extérieures à l’administration fédérale.
 2 La procédure disciplinaire de première instance est régie par la loi fédérale du
 
-20 décembre 1968 sur la procédure administrative42.
+20 décembre 1968 sur la procédure administrative44.
 3 L’enquête disciplinaire cesse automatiquement dès lors que les rapports de travail
 
 prennent fin.
-
-40
-
-41
-42
-
-Nouvelle teneur selon le ch. II 1 de l’O du 5 déc. 2003 sur l’abrogation et la modification
-d’ordonnances en relation avec la nouvelle réglementation du personnel militaire
-(RO 2003 5011).
-Abrogé par le ch. II de l’O du 10 déc. 2004 (RO 2004 5251).
-RS 172.021
-
-39
-
-172.220.111.3
-
-Personnel fédéral
-
 4 Si les mêmes faits donnent lieu à une enquête disciplinaire et à une procédure
 
 pénale, la décision relative aux mesures disciplinaires est ajournée jusqu’à la fin de
@@ -2950,6 +2955,12 @@ changement du domaine d’activité.
 3 Outre les mesures définies à l’al. 2, les mesures disciplinaires ci-après peuvent être
 
 prises contre l’employé qui a manqué à ses obligations professionnelles intentionnellement ou par négligence grave:
+
+43
+44
+
+40
+
 a.
 
 réduction du salaire de 10 % au maximum pendant 1 année au plus;
@@ -2966,7 +2977,14 @@ d.
 
 changement du lieu de travail.
 
+Abrogé par le ch. II de l’O du 10 déc. 2004 (RO 2004 5251).
+RS 172.021
+
+O sur le personnel de la Confédération
+
 Art. 100
+
+172.220.111.3
 
 Prescription
 (art. 25 LPers)
@@ -2986,19 +3004,8 @@ Responsabilité des employés
 
 La responsabilité des employés qui ont causé un dommage à la Confédération ou à
 un tiers et la procédure visant à fixer ce dommage sont régies par la loi du 14 mars
-1958 sur la responsabilité43.
-
-43
-
-40
-
-RS 170.32
-
-O sur le personnel de la Confédération
-
+1958 sur la responsabilité45.
 Art. 102
-
-172.220.111.3
 
 Responsabilité pénale
 (art. 25 LPers)
@@ -3009,7 +3016,7 @@ une infraction aux législations pénales fédérale ou cantonales, les départe
 transmettent le dossier de l’enquête et les procès-verbaux d’interrogatoire au Ministère public de la Confédération.
 2 L’ouverture d’une procédure pénale contre l’employé est régie par l’art. 7 de
 
-l’ordonnance du 30 décembre 1958 de la loi sur la responsabilité44.
+l’ordonnance du 30 décembre 1958 de la loi sur la responsabilité46.
 Art. 103
 
 Suspension
@@ -3036,8 +3043,20 @@ lorsqu’une procédure en cours est entravée.
 
 prestations versées à l’employé.
 
+45
+46
+
+RS 170.32
+RS 170.321
+
+41
+
+172.220.111.3
+
 Chapitre 7
 Art. 104
+
+Personnel fédéral
 
 Restructurations
 Mesures en cas de restructuration
@@ -3070,17 +3089,6 @@ mise à la retraite anticipée.
 
 samment tôt, de façon complète et transparente, de la restructuration et des mesures
 qu’il entend prendre en vertu de l’al. 2.
-
-44
-
-RS 170.321
-
-41
-
-172.220.111.3
-
-Personnel fédéral
-
 4 Les employés soutiennent les efforts de l’employeur. Ils collaborent activement
 
 aux mesures prises et font preuve d’initiative, notamment dans la recherche d’un
@@ -3117,7 +3125,14 @@ d’assurance que l’employé aurait atteinte à l’âge de 65 ans.
 3 Les départements remboursent à la PUBLICA la partie non financée des presta-
 
 tions visées à l’al. 2 au moment de la mise à la retraite anticipée.
+
+42
+
+O sur le personnel de la Confédération
+
 Art. 106
+
+172.220.111.3
 
 Prestations supplémentaires de l’employeur
 (art. 31, al. 5, LPers)
@@ -3141,13 +3156,6 @@ au besoin, des négociations sont menées avec eux.
 3 Le chef du DFF signe à intervalles réguliers avec les partenaires sociaux, dans le
 cadre défini par les directives du Conseil fédéral, une déclaration d’intention relative
 à la collaboration et aux objectifs en matière de politique du personnel; cette déclaration est portée à la connaissance du personnel.
-
-42
-
-O sur le personnel de la Confédération
-
-172.220.111.3
-
 4 Le DFF est le partenaire social des associations de personnel reconnues lorsque
 
 toute l’administration fédérale ou plusieurs parties de celles-ci sont concernées.
@@ -3177,6 +3185,13 @@ la rémunération.
 4 Si, dans des cas particuliers, des indices concrets donnent lieu de penser qu’il y a
 
 application non conforme des instruments de gestion, le comité de suivi peut procéder à l’audition des responsables du domaine concerné et proposer des améliorations.
+
+43
+
+172.220.111.3
+
+Personnel fédéral
+
 5 Le comité de suivi peut instituer un comité paritaire pour le traitement des cas par-
 
 ticuliers. Ce comité peut comprendre des personnes qui ne font pas partie du comité
@@ -3209,14 +3224,8 @@ c.
 
 des propositions relatives aux questions de santé et de formation.
 
-43
-
-172.220.111.3
-
 Chapitre 9
 Art. 110
-
-Personnel fédéral
 
 Recours
 Recours interne
@@ -3233,7 +3242,7 @@ b.
 la Direction générale des douanes ou les groupements, pour les décisions
 rendues en première instance par des organes de rang inférieur.
 
-Art. 11145
+Art. 11147
 Art. 112
 
 Procédure
@@ -3241,32 +3250,8 @@ Procédure
 
 1 La procédure introduite devant l’instance de recours interne est régie par la loi
 
-fédérale du 20 décembre 1968 sur la procédure administrative46.47
-2 ...48
-3 Les notifications de transfert et les autres instructions de service destinées au per-
+fédérale du 20 décembre 1968 sur la procédure administrative48.49
 
-sonnel soumis à la discipline des transferts ne constituent pas des décisions susceptibles de recours.
-Art. 113
-
-Prescription
-(art. 34 LPers)
-
-Les délais de prescription pour des prétentions qui résultent des rapports de travail
-sont réglés conformément aux art. 127 et 128 CO49.
-
-Chapitre 10 Dispositions d’exécution
-Art. 114
-
-Département fédéral des affaires étrangères (DFAE)
-(art. 37 LPers)
-
-1 Le
-
-DFAE édicte, après entente avec le DFF, les dispositions nécessaires à
-l’application des articles 81 à 88.
-
-45
-46
 47
 48
 49
@@ -3278,13 +3263,33 @@ Abrogé par le ch. 1 de l’annexe à l’O du 7 sept. 2005, avec effet au 1er j
 RS 172.021
 Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 7 sept. 2005, en vigueur depuis le
 1er janv. 2007 (RO 2005 4595).
-Abrogé par le ch. 1 de l’annexe à l’O du 7 sept. 2005, avec effet au 1er janv. 2007
-(RO 2005 4595).
-RS 220
 
 O sur le personnel de la Confédération
 
 172.220.111.3
+
+2 ...50
+3 Les notifications de transfert et les autres instructions de service destinées au per-
+
+sonnel soumis à la discipline des transferts ne constituent pas des décisions susceptibles de recours.
+Art. 113
+
+Prescription
+(art. 34 LPers)
+
+Les délais de prescription pour des prétentions qui résultent des rapports de travail
+sont réglés conformément aux art. 127 et 128 CO51.
+
+Chapitre 10 Dispositions d’exécution
+Art. 114
+
+Département fédéral des affaires étrangères (DFAE)
+(art. 37 LPers)
+
+1 Le
+
+DFAE édicte, après entente avec le DFF, les dispositions nécessaires à
+l’application des articles 81 à 88.
 
 2 Le DFAE peut, après entente avec le DFF, édicter des dispositions dérogatoires
 
@@ -3339,6 +3344,10 @@ l.
 art. 65: heures d’appoint et heures supplémentaires;
 
 m. art. 66: jours de congé;
+
+50
+51
+
 n.
 
 art. 67: vacances;
@@ -3346,6 +3355,16 @@ art. 67: vacances;
 o.
 
 art. 68: congés;
+
+Abrogé par le ch. 1 de l’annexe à l’O du 7 sept. 2005, avec effet au 1er janv. 2007
+(RO 2005 4595).
+RS 220
+
+45
+
+172.220.111.3
+
+Personnel fédéral
 
 p.
 
@@ -3356,7 +3375,7 @@ q.
 art. 79, al. 2: indemnités au personnel de la DDC pour cessation des rapports
 de travail intervenue d’un commun accord;
 
-r.50 art. 52a: affectation de la fonction à une classe de salaire inférieure.
+r.52 art. 52a: affectation de la fonction à une classe de salaire inférieure.
 3 La situation personnelle du personnel envoyé à l’étranger est prise en compte dans
 
 la détermination du montant de l’indemnité et dans la définition des mesures visées
@@ -3374,18 +3393,9 @@ Le DDPS peut, après entente avec le DFF, édicter des dispositions dérogatoire
 applicables au personnel militaire dans les domaines suivants:
 a.
 
-50
-
 art. 4: développement des ressources humaines et formation;
 
-Introduite par le ch. I de l’O du 22 déc. 2004 (RO 2005 3).
-
-45
-
-172.220.111.3
 b.
-
-Personnel fédéral
 
 art. 5: formation et relève des cadres, développement des capacités de gestion;
 
@@ -3431,22 +3441,35 @@ Département fédéral des finances (DFF)
 édicte les dispositions nécessaires à l’exécution uniforme de la présente ordonnance.
 2 Il peut, après entente avec le DFI, édicter des dispositions dérogatoires:
 
-46
-
 a.
+
+52
+
+46
 
 pour le personnel des bureaux de douane et du corps de gardes-frontière,
 dans les domaines suivants:
 1. art. 5: formation et relève des cadres, développement des capacités de
 gestion;
 2. art. 24: lieu de travail et mobilité;
-3. art. 64: temps de travail;
-4. art. 65: heures d’appoint et heures supplémentaires;
-5. art. 69: port d’armes;
-6. art. 72: remboursement des frais
-7. art. 102: responsabilité pénale.
+Introduite par le ch. I de l’O du 22 déc. 2004 (RO 2005 3).
 
+O sur le personnel de la Confédération
+
+3.
+4.
+5.
+6.
+7.
 b.
+
+172.220.111.3
+
+art. 64: temps de travail;
+art. 65: heures d’appoint et heures supplémentaires;
+art. 69: port d’armes;
+art. 72: remboursement des frais
+art. 102: responsabilité pénale.
 
 pour les inspecteurs fiscaux de l’Administration fédérale des contributions,
 dans les domaines suivants:
@@ -3455,12 +3478,8 @@ dans les domaines suivants:
 3. art. 65: heures d’appoint et heures supplémentaires;
 4. art. 72: remboursement des frais.
 
-O sur le personnel de la Confédération
-
-172.220.111.3
-
-Chapitre 11 Dispositions finales51
-Art. 116a52
+Chapitre 11 Dispositions finales53
+Art. 116a54
 
 Dispositions transitoires concernant les employés nés avant
 le 1er juin 1948 qui sont rangés dans une classe de salaire supérieure
@@ -3483,7 +3502,7 @@ prend une nouvelle fonction rangée dans l’une des classes de salaire 31 à 38
 de l’échelon d’évaluation A de la classe de salaire pour la fonction actuelle et le
 montant maximal de l’échelon d’évaluation A fixé pour la nouvelle fonction. Le
 montant de cette allocation évolue selon les règles fixées à l’art. 39.
-Art. 116b53
+Art. 116b55
 
 Dispositions transitoires relatives aux prestations versées en cas de
 résiliation des rapports de travail des employés visés à l’art. 26, al. 1
@@ -3494,19 +3513,9 @@ l’une des fonctions citées à l’art. 26, al. 1 le 1er janvier 2005 et dont 
 travail est résilié au sens de l’art. 26, al. 1 avant le 1er janvier 2008 équivaut à
 un salaire annuel au moins et à deux salaires annuels au plus si la personne compte
 moins de dix ans dans une des fonctions citées à l’art. 26, al. 1. L’indemnité équivaut à deux salaires annuels au moins et à trois salaires annuels au plus si la personne est employée dans une de ces fonctions depuis au moins dix ans.
-2 La personne qui a 58 ans révolus le 1er janvier 2005 et qui est employée dans l’une
-
-des fonctions citées à l’art. 26, al. 1 à cette date, a droit à une rente de PUBLICA au
-lieu d’une indemnité si son contrat de travail est résilié pour le motif visé à l’art. 26,
-al. 1 et s’il compte à la date de la résiliation au moins dix ans dans les unités administratives au sens de l’art. 1. Les prestations sont déterminées en fonction de la
-durée d’assurance que l’employé aurait atteinte à l’âge de 65 ans. Les départements
-remboursent à la PUBLICA la partie non financée des prestations au moment de la
-résiliation du contrat de travail. La rente transitoire n’est pas financée par
-l’employeur.
-
-51
-52
 53
+54
+55
 
 Anciennement avant l’art. 117. Nouvelle teneur selon le ch. I de l’O du 22 déc. 2004
 (RO 2005 3).
@@ -3519,6 +3528,15 @@ Introduit par le ch. I de l’O du 22 déc. 2004 (RO 2005 3).
 
 Personnel fédéral
 
+2 La personne qui a 58 ans révolus le 1er janvier 2005 et qui est employée dans l’une
+
+des fonctions citées à l’art. 26, al. 1 à cette date, a droit à une rente de PUBLICA au
+lieu d’une indemnité si son contrat de travail est résilié pour le motif visé à l’art. 26,
+al. 1 et s’il compte à la date de la résiliation au moins dix ans dans les unités administratives au sens de l’art. 1. Les prestations sont déterminées en fonction de la
+durée d’assurance que l’employé aurait atteinte à l’âge de 65 ans. Les départements
+remboursent à la PUBLICA la partie non financée des prestations au moment de la
+résiliation du contrat de travail. La rente transitoire n’est pas financée par
+l’employeur.
 3 Les indemnités versées en application de l’al. 1 doivent être approuvées par la
 Délégation des finances des Chambres fédérales. Cette dernière doit être informée
 des coûts visés à l’al. 2.
