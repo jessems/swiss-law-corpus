@@ -3,191 +3,151 @@ jurisdiction: "AG"
 number: "615.110"
 title: "Dekret über den Finanz- und Lastenausgleich"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/173/de"
+version: "2008-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/615.110/versions/656/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34"
-format: "pdf"
+format: "lexwork"
 ---
 
 615.110
 
-Dekret
-über den Finanz- und Lastenausgleich (FLAD) 1)
-Vom 29. Mai 1984
+Dekret<br>über den Finanz- und Lastenausgleich \*
+
+(FLAD)
+
+Vom 29.05.1984 (Stand 01.01.2008)
 
 Der Grosse Rat des Kantons Aargau,
-gestützt auf § 7 Abs. 2 lit. c, § 10 Abs. 3 und 7, § 11, § 13 Abs. 2 und
-§ 13a Abs. 2 des Gesetzes über den Finanz- und Lastenausgleich vom
-29. Juni 1983 2), 3)
+
+gestützt auf § 7 Abs. 2 lit. c, § 10 Abs. 3 und 7, § 11, § 13 Abs. 2 und § 13a Abs. 2 des Gesetzes über den Finanz- und Lastenausgleich vom 29. Juni 1983[^1], \*
+
 beschliesst:
-§ 1
-Der Anteil des Grundbedarfs beträgt 4 % des Finanzbedarfs aller Grundbedarf
-Gemeinden.
-§ 2 4)
-Zusätzliche
-Zusätzliche Finanzbedarfsgrössen sind:
-Finanzbedarfsa) Gemeindebeteiligung am Personalaufwand der Volksschulen und grössen
-Kindergärten;
-b) Gemeindebeteiligung an den ungedeckten Kosten der Einrichtungen
-für Menschen mit besonderen Betreuungsbedürfnissen;
-c) Gemeindebeiträge an Berufsschulen.
 
-1) Fassung gemäss Ziffer 4 des Dekrets III zur Aufgabenteilung zwischen Kanton
+###### § 1 Grundbedarf
 
-und Gemeinden (DAT III) vom 22. Februar 2005, in Kraft seit 1. Januar 2006
-(AGS 2005 S. 586).
-2) SAR 615.100
-3) Fassung gemäss Ziffer 4 des Dekrets III zur Aufgabenteilung zwischen Kanton
-und Gemeinden (DAT III) vom 22. Februar 2005, in Kraft seit 1. Januar 2006
-(AGS 2005 S. 586).
-4) Fassung gemäss Ziffer 4 des Dekrets III zur Aufgabenteilung zwischen Kanton
-und Gemeinden (DAT III) vom 22. Februar 2005, in Kraft seit 1. Januar 2006
-(AGS 2005 S. 586).
+<sup>1</sup> Der Anteil des Grundbedarfs beträgt 4 % des Finanzbedarfs aller Gemeinden.
 
-1
+###### § 2 \* Zusätzliche Finanzbedarfsgrössen
 
-615.110
+<sup>1</sup> Zusätzliche Finanzbedarfsgrössen sind:
 
-Ausgleichsabgaben
+- a) Gemeindebeteiligung am Personalaufwand der Volksschulen und Kindergärten;
+- b) Gemeindebeteiligung an den ungedeckten Kosten der Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen;
+- c) Gemeindebeiträge an Berufsschulen.
 
-Ertragskraft
+###### § 2a \* Ausgleichsabgaben
 
-Finanzbedarfsgrössen;
-Gewichtung
+<sup>1</sup> Der für die Berechnung der Ausgleichsabgaben in den Finanzausgleichsfonds massgebende Prozentsatz beträgt 8 %.
 
-Zusätzliche
-Beiträge;
-Voraussetzungen
+###### § 2b \* Ertragskraft
 
-D Finanzausgleich
+<sup>1</sup> Der für die Berechnung der Ertragskraft massgebende Sollsteuerbetrag wird auf einen Steuerfuss umgerechnet, der 10 Prozentpunkte über dem Kantonsmittel liegt.
 
-§ 2a 1)
-Der für die Berechnung der Ausgleichsabgaben in den Finanzausgleichsfonds massgebende Prozentsatz beträgt 13 %.
-§ 2b 2)
-Der für die Berechnung der Ertragskraft massgebende Sollsteuerbetrag
-wird auf einen Steuerfuss umgerechnet, der 10 Prozentpunkte über dem
-Kantonsmittel liegt.
-2
-Das Kantonsmittel entspricht dem gewogenen Mittel der Gemeindesteuerfüsse, auf das nächste Prozent aufgerundet.
-3
-Das gewogene Mittel errechnet sich wie folgt: Die Einwohnerzahl jeder
-Gemeinde wird mit ihrem Steuerfuss multipliziert, und die Summe der
-Ergebnisse aller Gemeinden wird durch die Einwohnerzahl des Kantons
-geteilt.
-1
+<sup>2</sup> Das Kantonsmittel entspricht dem gewogenen Mittel der Gemeindesteuerfüsse, auf das nächste Prozent aufgerundet.
 
-§ 3
-Die Finanzbedarfsgrössen werden wie folgt gewichtet:
-a) Bevölkerungsstand
-b) Bestand an Arbeitsplätzen
-c) Zahl der in der Gemeinde wohnhaften
-Volksschülerinnen und Volksschüler
-d) Fläche des Gemeindegebietes
+<sup>3</sup> Das gewogene Mittel errechnet sich wie folgt: Die Einwohnerzahl jeder Gemeinde wird mit ihrem Steuerfuss multipliziert, und die Summe der Ergebnisse aller Gemeinden wird durch die Einwohnerzahl des Kantons geteilt.
 
-41 %
-22 %
-30 %
-7%
+###### § 3 Finanzbedarfsgrössen; Gewichtung
 
-§ 4 3)
-Zusätzliche Beiträge werden Gemeinden gewährt, deren Steuerfuss im
-Zahlungsjahr und im vorausgehenden Jahr mindestens 5 Prozentpunkte
-über dem Kantonsmittel des Basisjahres liegt.
-2
-Für die Gewährung von Beiträgen wird im Weiteren vorausgesetzt, dass
-die zu finanzierenden Aufgaben einen den Verhältnissen angepassten
-Standard nicht überschreiten.
-3
-Für Beiträge der Gemeinden zur Finanzierung von überkommunalen
-Aufgaben gelten die gleichen Voraussetzungen.
-1
+<sup>1</sup> Die Finanzbedarfsgrössen werden wie folgt gewichtet:
 
-1) Eingefügt durch Ziffer 4 des Dekrets III zur Aufgabenteilung zwischen Kanton
+- a) Bevölkerungsstand 41 %
+- b) Bestand an Arbeitsplätzen 22 %
+- c) Zahl der in der Gemeinde wohnhaften Volksschülerinnen und Volksschüler 30 %
+- d) Fläche des Gemeindegebietes 7 %
 
-und Gemeinden (DAT III) vom 22. Februar 2005, in Kraft seit 1. Januar 2006
-(AGS 2005 S. 586).
-2) Eingefügt durch Ziffer 4 des Dekrets III zur Aufgabenteilung zwischen Kanton
-und Gemeinden (DAT III) vom 22. Februar 2005, in Kraft seit 1. Januar 2006
-(AGS 2005 S. 587).
-3) Fassung gemäss Ziffer 4 des Dekrets III zur Aufgabenteilung zwischen Kanton
-und Gemeinden (DAT III) vom 22. Februar 2005, in Kraft seit 1. Januar 2006
-(AGS 2005 S. 587).
+###### § 4 \* Zusätzliche Beiträge; Voraussetzungen
 
-2
+<sup>1</sup> Zusätzliche Beiträge werden Gemeinden gewährt, deren Steuerfuss im Zahlungsjahr und im vorausgehenden Jahr mindestens 5 Prozentpunkte über dem Kantonsmittel des Basisjahres liegt.
 
-D Finanzausgleich
+<sup>2</sup> Für die Gewährung von Beiträgen wird im Weiteren vorausgesetzt, dass die zu finanzierenden Aufgaben einen den Verhältnissen angepassten Standard nicht überschreiten.
 
-615.110
+<sup>3</sup> Für Beiträge der Gemeinden zur Finanzierung von überkommunalen Aufgaben gelten die gleichen Voraussetzungen.
 
-Der Regierungsrat legt die Kriterien zur Ermittlung der massgebenden
-Verschuldung sowie der anrechenbaren Investitionen und Aufgaben fest.
-5
-Der Regierungsrat kann die Ausrichtung von zusätzlichen Beiträgen im
-Einzelfall an Bedingungen und Auflagen knüpfen. Diese betreffen vor allem die Anforderung an die Mindestfinanzierung, die Festlegung des
-Steuerfusses und die Rückzahlungspflicht bei kurzfristigen Finanzierungsproblemen.
-4
+<sup>4</sup> Der Regierungsrat legt die Kriterien zur Ermittlung der massgebenden Verschuldung sowie der anrechenbaren Investitionen und Aufgaben fest.
 
-§ 4a 1)
-1
-Bei einem Zusammenschluss von Gemeinden senkt der Regierungsrat Beiträge zur
-der
-die Nettoschuld je Einwohnerin oder Einwohner der höher verschuldeten Senkung
-Verschuldung bei
-Gemeinden mittels Beiträgen auf das Niveau der am geringsten Gemeindezusammenschlüssen
-verschuldeten Gemeinde.
-2
-In strukturschwachen Regionen kann der Regierungsrat die Nettoverschuldung auf ein Niveau senken, das einen Viertel unter der Nettoverschuldung der am wenigsten verschuldeten Gemeinde liegt.
-3
-Der Regierungsrat darf Beiträge nur gewähren
-a) bis zum Kantonsmittel der Nettoverschuldung je Einwohnerin oder
-Einwohner jeder Gemeinde,
-b) sofern die Gemeinden auf Grund ihrer finanziellen Perspektiven
-darauf angewiesen sind und
-c) soweit der Finanzausgleichsfonds nach Ausschüttung der
-Ausgleichsbeiträge, der Übergangsbeiträge und der zusätzlichen
-Beiträge über die notwendigen Mittel verfügt.
-§§ 5–7 2)
-§ 8
-Der Regierungsrat erlässt die zum Vollzug von Gesetz und Dekret Vollzug
-erforderlichen Ausführungsvorschriften, insbesondere über
-a) 3) die Erfassung der Finanzbedarfsgrössen,
+<sup>5</sup> Der Regierungsrat kann die Ausrichtung von zusätzlichen Beiträgen im Einzelfall an Bedingungen und Auflagen knüpfen. Diese betreffen vor allem die Anforderung an die Mindestfinanzierung, die Festlegung des Steuerfusses und die Rückzahlungspflicht bei kurzfristigen Finanzierungsproblemen.
 
-1) Eingefügt durch Ziffer 4 des Dekrets III zur Aufgabenteilung zwischen Kanton
+###### § 4a \* Beiträge zur Senkung der Verschuldung bei Gemeindezusammenschlüssen
 
-und Gemeinden (DAT III) vom 22. Februar 2005, in Kraft seit 1. Januar 2006
-(AGS 2005 S. 587).
-2) Aufgehoben durch Ziffer 4 des Dekrets III zur Aufgabenteilung zwischen
-Kanton und Gemeinden (DAT III) vom 22. Februar 2005, in Kraft seit 1. Januar
-2006 (AGS 2005 S. 588).
-3) Fassung gemäss Ziffer 4 des Dekrets III zur Aufgabenteilung zwischen Kanton
-und Gemeinden (DAT III) vom 22. Februar 2005, in Kraft seit 1. Januar 2006
-(AGS 2005 S. 588).
+<sup>1</sup> Bei einem Zusammenschluss von Gemeinden senkt der Regierungsrat die Nettoschuld je Einwohnerin oder Einwohner der höher verschuldeten Gemeinden mittels Beiträgen auf das Niveau der am geringsten verschuldeten Gemeinde.
 
-3
+<sup>2</sup> In strukturschwachen Regionen kann der Regierungsrat die Nettoverschuldung auf ein Niveau senken, das einen Viertel unter der Nettoverschuldung der am wenigsten verschuldeten Gemeinde liegt.
 
-615.110
+<sup>3</sup> Der Regierungsrat darf Beiträge nur gewähren
 
-D Finanzausgleich
+- a) bis zum Kantonsmittel der Nettoverschuldung je Einwohnerin oder Einwohner jeder Gemeinde,
+- b) sofern die Gemeinden auf Grund ihrer finanziellen Perspektiven darauf angewiesen sind und
+- c) soweit der Finanzausgleichsfonds nach Ausschüttung der Ausgleichsbeiträge, der Übergangsbeiträge und der zusätzlichen Beiträge über die notwendigen Mittel verfügt.
 
-b) 1) die Berechnung zusätzlicher Beiträge und der Beiträge zur
-Angleichung der Verschuldung,
-c) … 2)
-d) Ausgaben und Einnahmen, die dem laufenden Rechnungsverkehr
-oder dem Investitionsbereich zuzuordnen sind (Investitionsbegriff),
-e) die zusätzlichen Abschreibungen und die Reservebildung.
+###### § 5 \* …
 
-Inkrafttreten
+###### § 6 \* …
 
-§ 9
-Dieses Dekret ist in der Gesetzessammlung zu publizieren. Es tritt am
-1. Januar 1984 in Kraft.
+###### § 7 \* …
 
-1) Fassung gemäss Ziffer 4 des Dekrets III zur Aufgabenteilung zwischen Kanton
+###### § 8 Vollzug
 
-und Gemeinden (DAT III) vom 22. Februar 2005, in Kraft seit 1. Januar 2006
-(AGS 2005 S. 588).
-2) Aufgehoben durch Ziffer 4 des Dekrets III zur Aufgabenteilung zwischen
-Kanton und Gemeinden (DAT III) vom 22. Februar 2005, in Kraft seit 1. Januar
-2006 (AGS 2005 S. 588).
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug von Gesetz und Dekret erforderlichen Ausführungsvorschriften, insbesondere über
 
-4
+- a) \* die Erfassung der Finanzbedarfsgrössen,
+- b) \* die Berechnung zusätzlicher Beiträge und der Beiträge zur Angleichung der Verschuldung,
+- c) \* …
+- d) Ausgaben und Einnahmen, die dem laufenden Rechnungsverkehr oder dem Investitionsbereich zuzuordnen sind (Investitionsbegriff),
+- e) die zusätzlichen Abschreibungen und die Reservebildung.
+
+###### § 9 Inkrafttreten
+
+<sup>1</sup> Dieses Dekret ist in der Gesetzessammlung zu publizieren. Es tritt am 1. Januar 1984 in Kraft.
+
+Aarau, den 29. Mai 1984
+
+Präsident des Grossen Rates
+
+Rickenbach
+
+Staatsschreiber
+
+i.V. Salm
+
+Bd. 11 S. 218
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 29.05.1984 | 01.01.1984 | Erlass | Erstfassung | Bd. 11 S. 218 |
+| 22.02.2005 | 01.01.2006 | Erlasstitel | geändert | 2005 S. 586 |
+| 22.02.2005 | 01.01.2006 | Ingress | geändert | 2005 S. 586 |
+| 22.02.2005 | 01.01.2006 | § 2 | totalrevidiert | 2005 S. 586 |
+| 22.02.2005 | 01.01.2006 | § 2b | eingefügt | 2005 S. 587 |
+| 22.02.2005 | 01.01.2006 | § 4 | totalrevidiert | 2005 S. 587 |
+| 22.02.2005 | 01.01.2006 | § 4a | eingefügt | 2005 S. 587 |
+| 22.02.2005 | 01.01.2006 | § 5 | aufgehoben | 2005 S. 588 |
+| 22.02.2005 | 01.01.2006 | § 6 | aufgehoben | 2005 S. 588 |
+| 22.02.2005 | 01.01.2006 | § 7 | aufgehoben | 2005 S. 588 |
+| 22.02.2005 | 01.01.2006 | § 8 Abs. 1, lit. a) | geändert | 2005 S. 588 |
+| 22.02.2005 | 01.01.2006 | § 8 Abs. 1, lit. b) | geändert | 2005 S. 588 |
+| 22.02.2005 | 01.01.2006 | § 8 Abs. 1, lit. c) | aufgehoben | 2005 S. 588 |
+| 20.11.2007 | 01.01.2008 | § 2a | totalrevidiert | 2007 S. 542 |
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 29.05.1984 | 01.01.1984 | Erstfassung | Bd. 11 S. 218 |
+| Erlasstitel | 22.02.2005 | 01.01.2006 | geändert | 2005 S. 586 |
+| Ingress | 22.02.2005 | 01.01.2006 | geändert | 2005 S. 586 |
+| § 2 | 22.02.2005 | 01.01.2006 | totalrevidiert | 2005 S. 586 |
+| § 2a | 20.11.2007 | 01.01.2008 | totalrevidiert | 2007 S. 542 |
+| § 2b | 22.02.2005 | 01.01.2006 | eingefügt | 2005 S. 587 |
+| § 4 | 22.02.2005 | 01.01.2006 | totalrevidiert | 2005 S. 587 |
+| § 4a | 22.02.2005 | 01.01.2006 | eingefügt | 2005 S. 587 |
+| § 5 | 22.02.2005 | 01.01.2006 | aufgehoben | 2005 S. 588 |
+| § 6 | 22.02.2005 | 01.01.2006 | aufgehoben | 2005 S. 588 |
+| § 7 | 22.02.2005 | 01.01.2006 | aufgehoben | 2005 S. 588 |
+| § 8 Abs. 1, lit. a) | 22.02.2005 | 01.01.2006 | geändert | 2005 S. 588 |
+| § 8 Abs. 1, lit. b) | 22.02.2005 | 01.01.2006 | geändert | 2005 S. 588 |
+| § 8 Abs. 1, lit. c) | 22.02.2005 | 01.01.2006 | aufgehoben | 2005 S. 588 |
+
+[^1]: SAR 615.100
