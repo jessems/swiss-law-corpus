@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/674"
 title: "Loi fédérale du 13 décembre 2002 sur la formation professionnelle (LFPr)"
 short: "LFPr"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20070101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la formation professionnelle
 412.10
 
 (LFPr)
-du 13 décembre 2002 (Etat le 13 juin 2006)
+du 13 décembre 2002 (Etat le 1er janvier 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 63 de la Constitution1,
@@ -1154,12 +1154,16 @@ Forfaits versés aux cantons
 1 Les forfaits versés aux cantons sont calculés principalement sur la base du nombre
 
 de personnes effectuant une formation professionnelle initiale. Ils tiennent compte
-en outre, de manière appropriée, du volume et du genre de l’offre de formation initiale et de formation professionnelle supérieure. Ils sont modulés selon la capacité
-financière des cantons. Le Conseil fédéral peut retenir des critères supplémentaires.
-
+en outre, de manière appropriée, du volume et du genre de l’offre de formation
+initiale et de formation professionnelle supérieure. Le Conseil fédéral peut retenir
+des critères supplémentaires.13
 12
+13
 
 RS 837.0
+Nouvelle teneur selon le ch. II 4 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
+vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
 
 17
 
@@ -1173,7 +1177,7 @@ a.
 
 l’offre:
 1. d’encadrement individuel spécialisé destiné aux personnes engagées
-dans une formation professionnelle initiale13 de deux ans (art. 18, al. 2),
+dans une formation professionnelle initiale14 de deux ans (art. 18, al. 2),
 2. de mesures préparant à la formation professionnelle initiale (art. 12),
 3. d’écoles professionnelles (art. 21),
 4. de cours interentreprises et de cours d’autres lieux de formation comparables (art. 23),
@@ -1204,7 +1208,7 @@ Subventions en faveur de prestations particulières d’intérêt public
 
 1 Par prestations particulières d’intérêt public, on entend notamment:
 
-13
+14
 
 18
 
@@ -1231,14 +1235,15 @@ e.
 
 les mesures en faveur des groupes et des régions défavorisés (art. 7);
 
-f.
-
-les mesures pour intégrer dans la formation professionnelle les jeunes éprouvant des difficultés scolaires, sociales ou linguistiques (art. 7);
 Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58 al. 1 LParl – RS 171.10).
 
 Formation professionnelle – LF
 
 412.10
+
+f.
+
+les mesures pour intégrer dans la formation professionnelle les jeunes éprouvant des difficultés scolaires, sociales ou linguistiques (art. 7);
 
 g.
 
@@ -1308,17 +1313,19 @@ Financement et participation de la Confédération
 1 L’Assemblée fédérale approuve pour chaque période de subventionnement pluri-
 
 annuelle, par un arrêté simple:
+
+19
+
+412.10
+
+Formation spéciale
+
 a.
 
 le plafond des dépenses accordées pour les forfaits versés aux cantons en
 vertu de l’art. 53;
 
-19
-
-412.10
 b.
-
-Formation spéciale
 
 le crédit d’engagement des subventions destinées aux projets visés à
 l’art. 54, aux prestations particulières d’intérêt public visées à l’art. 55, à la
@@ -1346,7 +1353,7 @@ formation continue spécifique à leur domaine.
 3 Sur demande de l’organisation compétente, le Conseil fédéral peut déclarer la par-
 
 ticipation à un fonds en faveur de la formation professionnelle obligatoire pour toutes les entreprises de la branche et contraindre ces dernières à verser des contributions de formation. La loi fédérale du 28 septembre 1956 permettant d’étendre le
-champ d’application de la convention collective de travail14 est applicable par analogie.
+champ d’application de la convention collective de travail15 est applicable par analogie.
 4 Le Conseil fédéral peut prendre la mesure prévue à l’al. 3 à condition:
 
 a.
@@ -1369,10 +1376,8 @@ que les contributions soient investies dans des mesures de formation professionn
 
 5 Le genre et le montant des contributions de formation sont fonction du montant des
 contributions versées par les membres de l’organisation et destinées à la formation
-professionnelle. Le Conseil fédéral en fixe le montant maximal; celui-ci peut varier
-en fonction des branches.
 
-14
+15
 
 20
 
@@ -1382,6 +1387,8 @@ Formation professionnelle – LF
 
 412.10
 
+professionnelle. Le Conseil fédéral en fixe le montant maximal; celui-ci peut varier
+en fonction des branches.
 6 Les entreprises qui versent des contributions destinées à la formation profession-
 
 nelle à une association ou à un fonds ou qui peuvent prouver qu’elles fournissent des
@@ -1406,9 +1413,9 @@ a.
 une autorité cantonale désignée par le canton, pour les décisions prises par
 les autorités cantonales ou par les prestataires de la formation professionnelle ayant un mandat du canton;
 
-b.15 l’office, pour les autres décisions prises par des organisations extérieures à
+b.16 l’office, pour les autres décisions prises par des organisations extérieures à
 l’administration fédérale.
-c. et d. ...16
+c. et d. ...17
 2 Au surplus la procédure est régie par les dispositions générales du droit de la pro-
 
 cédure administrative fédérale.
@@ -1433,8 +1440,8 @@ sans avoir conclu de contrat d’apprentissage (art. 14).
 
 2 En cas de faute légère, l’autorité de jugement peut adresser un avertissement.
 
-15
 16
+17
 
 Nouvelle teneur selon le ch. 35 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
 administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
@@ -1465,7 +1472,7 @@ suivi avec succès une procédure de qualification équivalente.
 
 2 Les dispositions pénales de la loi fédérale du 19 décembre 1986 contre la concur-
 
-rence déloyale17 sont réservées.
+rence déloyale18 sont réservées.
 Art. 64
 
 Poursuite pénale
@@ -1510,10 +1517,10 @@ Art. 67
 Tâches confiées à des tiers
 
 La Confédération et les cantons peuvent confier des tâches d’exécution de la présente loi aux organisations du monde du travail. Celles-ci peuvent prélever des
-émoluments pour les décisions et services rendus.18
+émoluments pour les décisions et services rendus.19
 
-17
 18
+19
 
 22
 
@@ -1617,9 +1624,9 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 200419
+Date de l’entrée en vigueur: 1er janvier 200420
 
-19
+20
 
 24
 
@@ -1636,28 +1643,22 @@ I
 Sont abrogées:
 1.
 
-la loi fédérale du 19 avril 1978 sur la formation professionnelle20
+la loi fédérale du 19 avril 1978 sur la formation professionnelle21
 
 2.
 
-la loi fédérale du 19 juin 1992 sur les aides financières aux écoles supérieures de travail social21
+la loi fédérale du 19 juin 1992 sur les aides financières aux écoles supérieures de travail social22
 
 II
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-1. Loi fédérale d’organisation judiciaire du 16 décembre 194322
+1. Loi fédérale d’organisation judiciaire du 16 décembre 194323
 Art. 99, al. 1, let. f
 ...
 
-2. Loi fédérale du 26 mars 1931 sur le séjour et l’établissement
-des étrangers23
-Art. 17, al. 2bis
-...
-20
-
 21
-22
 
+22
 23
 
 [RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 al. 3, 1991 857 appendice ch. 4,
@@ -1677,7 +1678,6 @@ ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch.
 annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a, 2004 1985 annexe ch. II
 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7, 2006 2003 ch. III.
 RO 2006 1205 art. 131 al. 1].
-RS 142.20. La disposition mentionnée ci-dessous est insérée dans ladite loi.
 
 25
 
@@ -1685,7 +1685,12 @@ RS 142.20. La disposition mentionnée ci-dessous est insérée dans ladite loi.
 
 Formation spéciale
 
-3. Code des obligations24
+2. Loi fédérale du 26 mars 1931 sur le séjour et l’établissement
+des étrangers24
+Art. 17, al. 2bis
+...
+
+3. Code des obligations25
 Art. 344
 ...
 Art. 344a
@@ -1699,30 +1704,33 @@ Art. 346
 Art. 346a
 ...
 
-4. Arrêté fédéral du 13 juin 1951 concernant la Croix-Rouge suisse25
+4. Arrêté fédéral du 13 juin 1951 concernant la Croix-Rouge suisse26
 Art. 2, al. 1
 ...
 Art. 3, al. 2 et 3
 ...
-
-5. Loi du 29 avril 1998 sur l’agriculture26
-Préambule
-...
-
 24
+
 25
 26
 
 26
 
+[RS 1 113; RO 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 al. 2, 1991 362 ch. II 11
+1034 ch. III, 1995 146, 1999 1111 2253 2262 annexe ch. 1, 2000 1891 ch. IV 2, 2002 685
+ch. I 1 701 ch. I 1 3988 annexe ch. 3, 2004 1633 ch. I 1 4655 ch. I 1, 2005 5685 annexe
+ch. 2, 2006 979 art. 2 ch. 1 1931 art. 18 ch. 1 2197 annexe ch. 3 3459 annexe ch. 1 4745
+annexe ch. 1, 2007 359 annexe ch. 1. RO 2007 5437 annexe ch. I].
 RS 220. Les dispositions mentionnées ci-dessous sont insérées dans ladite loi.
 RS 513.51. Les dispositions mentionnées ci-dessous sont insérées dans ledit arrêté.
-RS 910.1. Les dispositions mentionnées ci-dessous sont insérées dans ladite loi.
 
 Formation professionnelle – LF
 
 412.10
 
+5. Loi du 29 avril 1998 sur l’agriculture27
+Préambule
+...
 Titre précédant l’art. 113
 
 ...
@@ -1744,17 +1752,20 @@ Art. 138
 Art. 139
 ...
 
-6. Loi du 4 octobre 1991 sur les forêts27
-Préambule
-...
-
 27
 
-RS 921.0. Les dispositions mentionnées ci-dessous sont insérées dans ladite loi.
+RS 910.1. Les dispositions mentionnées ci-dessous sont insérées dans ladite loi.
 
 27
 
 412.10
+
+Formation spéciale
+
+6. Loi du 4 octobre 1991 sur les forêts28
+Préambule
+...
+
 Art. 29, al. 4
 ...
 Art. 39, al. 1 et 2
@@ -1762,4 +1773,6 @@ Art. 39, al. 1 et 2
 
 28
 
-Formation spéciale
+28
+
+RS 921.0. Les dispositions mentionnées ci-dessous sont insérées dans ladite loi.
