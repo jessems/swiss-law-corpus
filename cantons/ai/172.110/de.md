@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.110"
 title: "Verordnung über die Departemente"
 lang: "de"
-version: "2007-02-26"
-source: "https://www.lexfind.ch/tolv/3867/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/3868/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1131"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ Bau
 Umwelt
 – Gewässerschutz (inkl. Bau, Betrieb und Unterhalt)
 – Umweltschutz (inkl. Bau, Betrieb und Unterhalt)
-1 Mit Revisionen vom 24. Februar 2003, 23. Juni 2003 und 26. Februar 2007.
+1 Mit Revisionen vom 24. Februar 2003, 23. Juni 2003, 26. Februar 2007 und 26. November 2007.
 2 Titel abgeändert durch GrRB vom 23. Juni 2003.
 
 Gesetzessammlung Appenzell I. Rh. – Januar 2008
@@ -110,7 +110,7 @@ Steuerverwaltung
 Grundstückschatzungen
 Informatik
 Personal- und Lohnwesen
-Art. 5
+Art. 5 1
 
 Gesundheit und Soziales
 Gesundheit
@@ -121,20 +121,23 @@ Gesundheit
 – Krankentransporte
 – SPITEX
 – Drogen- und Suchtberatung
-– Lebensmittelkontrolle
-– Vollzugsaufgaben KVG
+1 Abgeändert (Abschnitt Soziales) durch GrRB vom 26. November 2007 (Inkrafttreten: 1. Januar 2008).
 
 Gesetzessammlung Appenzell I. Rh. – Januar 2008
 3
 
+–
+–
+
 172.110
+
+Lebensmittelkontrolle
+Vollzugsaufgaben KVG
 
 Soziales
 – Sozialversicherungen
 – Öffentliche Fürsorge
 – Vormundschaft
-– Jugendgerichte
-– Schutzaufsicht
 – Heimaufsicht
 – Bürgerheime Appenzell und Oberegg
 – Asylbetreuung inkl. baulicher Unterhalt Asylzentrum
@@ -142,9 +145,10 @@ Soziales
 Art. 6 1
 Justiz, Polizei und Militär
 Justiz
-– Administration der Gerichte, Gerichtskanzleien und der Staatsanwaltschaft,
-soweit diese nicht selbst zuständig sind.
+– Administration der Gerichte, Gerichtskanzleien, der Staatsanwaltschaft und der
+Jugendanwaltschaft, soweit diese nicht selbst zuständig sind.
 – Strafvollzug
+– Bewährungshilfe
 – Opferhilfe
 – Eichwesen
 – Zivilstandswesen
@@ -164,9 +168,8 @@ Landwirtschaft
 – Milchwirtschaft
 – Meliorationen
 – Betriebsberatung
-– Boden- und Pachtrecht
-– Veterinärwesen /Tierseuchenbekämpfung
-1 abgeändert durch GrRB vom 24. Februar 2003
+1 Abgeändert durch GrRB vom 24. Februar 2003. Abgeändert (Abschnitt Justiz) durch GrRB vom 26.
+November 2007 (Inkrafttreten: 1. Januar 2008).
 
 Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
@@ -175,9 +178,13 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2008
 –
 –
 –
+–
+–
 
 4
 
+Boden- und Pachtrecht
+Veterinärwesen /Tierseuchenbekämpfung
 Tierschutz
 Landwirtschaftliche Berufsschule und -bildung
 Landwirtschaftliche Liegenschaften
