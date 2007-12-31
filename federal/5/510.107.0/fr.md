@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/170_170_170"
 title: "Règlement de service de l'armée du 22 juin 1994 (RSA)"
 short: "RSA"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/170_170_170/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-170_170_170-20060101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/170_170_170/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-170_170_170-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ de service de l’armée suisse
 510.107.0
 
 (RS 04)1
-du 22 juin 1994 (Etat le 29 novembre 2005)
+du 22 juin 1994 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 150, al. 2, de la loi fédérale du 3 février 1995 sur l’armée et l’administration
@@ -1434,7 +1434,7 @@ les drapeaux et étendards déployés;
 
 b.
 
-lorsque retenir l’hymne national suisse ou un hymne national étranger au
+lorsque retentit l’hymne national suisse ou un hymne national étranger au
 cours d’une manifestation officielle.
 
 6 En certaines occasions, tels les concours internationaux, les cérémonies officielles
@@ -2469,9 +2469,6 @@ militaire ou d’une autorité militaire.
 pouvoir de commandement. Ces affaires sont les directives de supérieurs militaires
 et les directives d’autorités militaires fédérales ou cantonales relatives à l’affectation
 militaire des militaires, à savoir:
-
-65
-
 a.
 
 les décisions prises lors du recrutement;
@@ -2502,10 +2499,10 @@ g.
 
 les décisions relatives à la prolongation du service militaire obligatoire;
 
-h.
+h. ... 66
 
-l’affectation dans la protection de la population, dans les organes civils de
-conduite ou dans d’autres domaines de la coopération nationale de sécurité;
+65
+66
 
 i.
 
@@ -2514,20 +2511,22 @@ la remise et le retrait du permis de conduire militaire;
 j.
 
 la suspension du service de vol ou de saut en parachute;
+Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le
+1er mars 2004 (RO 2004 729).
+Abrogée par le ch. 1 de l’annexe 2 à l’O du 21 nov. 2007, avec effet au 1er janv. 2007
+(RO 2007 6751).
+
+37
+
+510.107.0
+
+Organisation et administration
 
 k.
 
 la remise ou le retrait de distinctions militaires;
 
-Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le
-1er mars 2004 (RO 2004 729).
-
-37
-
-510.107.0
 l.
-
-Organisation et administration
 
 les missions hors du service ayant un rapport direct avec le service à la
 troupe;
@@ -2579,17 +2578,18 @@ délai échoit le jour ouvrable suivant.
 
 nier jour du délai auprès du commandement du destinataire, ou remis à la garde ou à
 un bureau de poste suisse.
-5 Si le plaignant peut prouver qu’il a été empêché sans faute de sa part d’adresser la
-plainte dans les délais, il peut encore l’adresser dans les cinq ou dix jours à compter
-de la levée de l’obstacle.
 
 38
 
 R de service de l'armée suisse
 
-107
-
 510.107.0
+
+5 Si le plaignant peut prouver qu’il a été empêché sans faute de sa part d’adresser la
+plainte dans les délais, il peut encore l’adresser dans les cinq ou dix jours à compter
+de la levée de l’obstacle.
+
+107
 
 Effet de la plainte de service
 
@@ -2641,18 +2641,19 @@ par le défendeur, par écrit auprès de l’instance immédiatement supérieure
 
 ment auprès du DDPS pour autant que le droit du canton ne prévoie pas de recours
 auprès du gouvernement cantonal.
-3 Les décisions des instances qui se sont déjà prononcées doivent être jointes à la
 
-lettre de contestation.
-4 Le délai de contestation d’une décision est de dix jours à compter de celui où la
-
-décision a été communiquée. La nouvelle décision doit autant que possible intervenir dans les dix jours, hors du service dans le mois. Pour le surplus, les prescriptions
 39
 
 510.107.0
 
 Organisation et administration
 
+3 Les décisions des instances qui se sont déjà prononcées doivent être jointes à la
+
+lettre de contestation.
+4 Le délai de contestation d’une décision est de dix jours à compter de celui où la
+
+décision a été communiquée. La nouvelle décision doit autant que possible intervenir dans les dix jours, hors du service dans le mois. Pour le surplus, les prescriptions
 relatives au calcul et à l’écoulement du délai (ch. 106, al. 3 à 5), à l’effet de la
 plainte de service (ch. 107) et à la procédure (ch. 108, al. 1 à 3 et 5 à 7) s’appliquent
 également à la contestation d’une décision sur plainte.
@@ -2675,27 +2676,14 @@ donc pas immédiatement remis à la justice. Il en répond devant son commandant
 qui le connaît et qui prend aussi en considération les circonstances particulières liées
 au service militaire.
 Les sanctions disciplinaires sont: la réprimande, l’interdiction de sortie, l’amende
-disciplinaire et les arrêts.66
+disciplinaire et les arrêts.67
 Une décision disciplinaire peut être contestée auprès du commandant immédiatement supérieur. La décision sur recours rendue par ce commandant peut, dès lors
-qu’il s’agit d’arrêts ou d’une amende d’un montant de 300 francs ou plus, être soumise à la section du tribunal militaire d’appel.67
-...68
+qu’il s’agit d’arrêts ou d’une amende d’un montant de 300 francs ou plus, être soumise à la section du tribunal militaire d’appel.68
+...69
 
-Chapitre 10 Dispositions finales
-11069
-
-Abrogation du droit en vigueur
-
-Le règlement de service du 27 juin 1979 de l’armée suisse (RS 80)70 est abrogé.
-111
-
-Entrée en vigueur
-
-Le présent règlement de service entre en vigueur le 1er janvier 1995.
-66
 67
 68
 69
-70
 
 40
 
@@ -2704,20 +2692,29 @@ Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le
 Nouvelle teneur de la phrase selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le
 1er mars 2004 (RO 2004 729).
 Abrogé par le ch. I de l’O du 19 déc. 2003, avec effet au 1er mars 2004 (RO 2004 729).
-Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le
-1er mars 2004 (RO 2004 729).
-[RO 1980 16, 1995 170 ch. 110 al. 1 let. a, dans la teneur du 22 juin 1994]
-
-510.107.0
 
 R de service de l'armée suisse
 
-Annexe 171
+510.107.0
 
+Chapitre 10 Dispositions finales
+11070
+
+Abrogation du droit en vigueur
+
+Le règlement de service du 27 juin 1979 de l’armée suisse (RS 80)71 est abrogé.
+111
+
+Entrée en vigueur
+
+Le présent règlement de service entre en vigueur le 1er janvier 1995.
+
+70
 71
 
-Abrogée par le ch. IV let. a de l’O du 29 oct. 2003, avec effet au 1er mars 2004
-(RO 2003 4541, 2004 943).
+Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le
+1er mars 2004 (RO 2004 729).
+[RO 1980 16, 1995 170 ch. 110 al. 1 let. a, dans la teneur du 22 juin 1994]
 
 41
 
@@ -2725,7 +2722,20 @@ Abrogée par le ch. IV let. a de l’O du 29 oct. 2003, avec effet au 1er mars 2
 
 Organisation et administration
 
-Annexe 272
+Annexe 172
+
+72
+
+42
+
+Abrogée par le ch. IV let. a de l’O du 29 oct. 2003, avec effet au 1er mars 2004
+(RO 2003 4541, 2004 943).
+
+510.107.0
+
+R de service de l'armée suisse
+
+Annexe 273
 (ch. 2, al. 1, 2e phrase)
 
 Dispositions particulières pour le service de promotion
@@ -2761,19 +2771,18 @@ dant toute la période de service (durée des rapports de service). Font excepti
 vacances et les jours de congé réglementaires en dehors du lieu d’intervention; le
 ch. 8, al. 2, est réservé.
 
-72
-
-42
+73
 
 Introduite par le ch. III de l’O du 9 sept. 1998 (RO 1998 2288). Mise à jour selon le ch. II
 de l’O du 19 déc. 2003 (RO 2004 729) et le ch. IV let. b de l’O du 29 oct. 2003,
 en vigueur depuis le 1er mars 2004 (RO 2003 4541, 2004 943).
 
-R de service de l'armée suisse
-
-2
+43
 
 510.107.0
+2
+
+Organisation et administration
 
 Définitions
 
@@ -2830,12 +2839,13 @@ compte les connaissances et les capacités professionnelles.
 
 lieu d’intervention.
 
-43
+44
 
-510.107.0
+R de service de l'armée suisse
+
 7
 
-Organisation et administration
+510.107.0
 
 Uniforme et comportement
 
@@ -2889,13 +2899,12 @@ Emblèmes
 Le contingent prend son emblème avant le départ pour la zone d’intervention. Il le
 remet à la fin de sa mission.
 
-44
-
-R de service de l'armée suisse
-
-12
+45
 
 510.107.0
+12
+
+Organisation et administration
 
 Biens personnels
 
@@ -2910,10 +2919,4 @@ Les dispositions relatives à l’assistance spirituelle et aux services religie
 
 ...
 
-45
-
-510.107.0
-
 46
-
-Organisation et administration
