@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/141"
 title: "Verordnung vom 10. April 2002 über die Rekrutierung (VREK)"
 short: "VREK"
 lang: "de"
-version: "2007-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/141/20070301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-141-20070301-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/141/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-141-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 511.11
 
 (VREK)
-vom 10. April 2002 (Stand am 20. Februar 2007)
+vom 10. April 2002 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 Absatz 3, 8 Absätze 1 und 2, 16 Absatz 2, 41 Absatz 3,
@@ -1046,7 +1046,7 @@ Graubünden
 
 Einzugsgebiet
 
-Fassung gemäss Ziff. II der V vom 31. Jan. 2007, in Kraft seit 1. März 2007
+Fassung gemäss Ziff. II der V vom 31. Jan. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 389).
 
 15

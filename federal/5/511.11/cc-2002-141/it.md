@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/141"
 title: "Ordinanza del 10 aprile 2002 sul reclutamento (OREC)"
 short: "OREC"
 lang: "it"
-version: "2007-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/141/20070301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-141-20070301-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/141/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-141-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -812,8 +812,8 @@ istruite all’impiego o alla manutenzione di armi.
 
 RS 172.021
 Abrogato dal n. II 35 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze
-del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale,
-con effetto dal 1° gen. 2007 (RU 2006 4705).
+del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
+effetto dal 1° gen. 2007 (RU 2006 4705).
 Nuova espr. giusta il n. I dell’O del 31 gen. 2007, in vigore dal 1° mar. 2007
 (RU 2007 389).
 
@@ -1016,8 +1016,8 @@ La presente ordinanza entra in vigore il 1° maggio 2002.
 
 Reclutamento
 
-Allegato 1
-(Art. 3 cpv. 1)
+Allegato 143
+(art. 3 cpv. 1)
 
 Ubicazioni dei centri di reclutamento e zone di reclutamento
 N.
@@ -1048,17 +1048,11 @@ Ginevra e Giura
 
 3
 
-Steinen SZ / Nottwil LU Tedesco
-
-Germanofoni dei Cantoni di Lucerna,
-Uri, Svitto, Obvaldo, Nidvaldo, Zugo
-e Ticino
-Tutti gli italofoni
-
-e
-Losone TI
+Monte Ceneri TI
 
 Italiano
+
+Tutti gli italofoni
 
 4
 
@@ -1066,9 +1060,9 @@ Windisch AG
 
 Tedesco
 
-Germanofoni dei Cantoni di Soletta,
-Basilea Città, Basilea Campagna
-e Argovia
+Germanofoni dei Cantoni di Lucerna, Uri,
+Obvaldo, Nidvaldo, Soletta, Basilea Città,
+Basilea Campagna e Argovia
 
 5
 
@@ -1076,7 +1070,7 @@ Rüti ZH
 
 Tedesco
 
-Germanofoni dei Cantoni di Zurigo,
+Germanofoni dei Cantoni di Zurigo, Zugo,
 Sciaffusa e Turgovia
 
 6
@@ -1085,10 +1079,14 @@ Mels SG
 
 Tedesco
 
-Germanofoni dei Cantoni di Glarona,
-Appenzello Esterno,
-Appenzello Interno, San Gallo
-e Grigioni
+Germanofoni dei Cantoni di Svitto,
+Glarona, Appenzello Esterno, Appenzello
+Interno, San Gallo e Grigioni
+
+43
+
+Nuovo testo giusta il n. II dell’O del 31 gen. 2007, in vigore dal 1° gen. 2008
+(RU 2007 389).
 
 15
 
@@ -1097,23 +1095,23 @@ e Grigioni
 Obbligo militare
 
 Allegato 2
-(Art. 29 cpv. 2)
+(art. 29 cpv. 2)
 
 Modifica del diritto vigente
 Le seguenti ordinanze sono modificate come segue:
 
-1. Ordinanza del 13 dicembre 1999 43 sull’organizzazione del
+1. Ordinanza del 13 dicembre 199944 sull’organizzazione del
 Dipartimento federale della difesa, della protezione della popolazione
 e dello sport (OOrg-DDPS)
 Art. 7 lett. a n. 1
 ...
 
-2. Ordinanza del 21 ottobre 1987 44 sul promovimento della ginnastica
+2. Ordinanza del 21 ottobre 1987 45 sul promovimento della ginnastica
 e dello sport
 Art. 35 cpv. 2
 ...
 
-3. Ordinanza del 9 settembre 1998 45 concernente l’apprezzamento
+3. Ordinanza del 9 settembre 1998 46 concernente l’apprezzamento
 medico dell’idoneità al servizio e dell’idoneità a prestare servizio
 Art. 9 cpv. 2 e 3
 ...
@@ -1123,9 +1121,9 @@ Art. 16 cpv. 1 lett. a e b frase introduttiva
 Concerne soltanto il testo tedesco.
 Art. 18 cpv. 1
 ...
-43
 44
 45
+46
 
 16
 
@@ -1134,9 +1132,9 @@ RU 2003 1808 art. 17 cpv. 1]
 RS 415.01. La modifica qui appresso é inserita nell’O menzionata.
 [RU 1998 2656, 2002 723 all. 2 n. 3. RU 2004 4955 art. 17 cpv. 1].
 
-Reclutamento
-
 511.11
+
+Reclutamento
 
 Art. 22 lett. a
 ...
@@ -1156,7 +1154,7 @@ Cambiamento di funzione e d’attribuzione
 Appendice 2 lett. A n. 2–3, B n. 2–5, C n. 2–4 e 6
 Abrogati
 
-4. Ordinanza del 20 settembre 1999 46 concernente la durata
+4. Ordinanza del 20 settembre 1999 47 concernente la durata
 dell’obbligo di prestare servizio militare, i servizi d’istruzione nonché le
 promozioni e mutazioni nell’esercito
 Art. 2 cpv. 1 lett. b
@@ -1166,7 +1164,7 @@ Art. 4 cpv. 2
 Art. 45 cpv. 2 lett. d
 ...
 
-46
+47
 
 [RU 1999 2903, 2001 190 2197 all. n. II 7. RU 2003 4609 art. 84 lett. a]
 
@@ -1193,20 +1191,20 @@ e il servizio anticipato
 N. 1 colonne 3, 4, 5 e 7
 ...
 
-5. Ordinanza del 16 novembre 1994 47 sull’organizzazione dell’esercito
+5. Ordinanza del 16 novembre 1994 48 sull’organizzazione dell’esercito
 (OOE)
 Art. 12 cpv. 3
 ...
 Art. 35 cpv. 2 lett. f
 ...
 
-6. Ordinanza del 19 ottobre 1994 48 sulla protezione civile
+6. Ordinanza del 19 ottobre 1994 49 sulla protezione civile
 Art. 19b
 ...
 Art. 19c
 ...
-47
 48
+49
 
 18
 
@@ -1218,12 +1216,12 @@ Reclutamento
 
 511.11
 
-7. Ordinanza del 10 novembre 1993 49 sull’assicurazione militare
+7. Ordinanza del 10 novembre 1993 50 sull’assicurazione militare
 (OAM)
 Art. 28 cpv. 1
 ...
 
-8. Ordinanza del 24 dicembre 1959 50 sulle indennità per perdita di
+8. Ordinanza del 24 dicembre 1959 51 sulle indennità per perdita di
 guadagno (OIPG)
 Titolo prima dell’art. 12b
 
@@ -1231,8 +1229,8 @@ III. Indennità per le giornate di reclutamento e i servizi di avanzamento
 Art. 12b
 ...
 
-49
 50
+51
 
 RS 833.11. La modifica qui appresso é inserita nell’O menzionata.
 [RU 1959 2240, 1964 332, 1969 324, 1973 2153, 1976 63, 1978 420, 1981 1020 art. 5,
