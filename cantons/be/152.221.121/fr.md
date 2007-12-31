@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121"
 title: "Verordnung über die Organisation und die Aufgaben der Gesundheits- und Fürsorgedirektion"
 lang: "fr"
-version: "2007-02-01"
-source: "https://www.lexfind.ch/tolv/127469/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/127477/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22769"
 format: "pdf"
 ---
@@ -98,7 +98,7 @@ Foyer scolaire Schloss Erlach (FSSE), [Teneur du 22. 11. 2006]
 
 f
 
-Foyer scolaire Landorf-Schlössli de Köniz et Kehrsatz (FSLS), [Teneur du 22. 11. 2006]
+Centre de pédagogie spécialisée Landorf Köniz – Schlössli Kehrsatz (CPSKK), [Teneur du 19. 12. 2007]
 
 g
 
@@ -111,7 +111,7 @@ Commissions
 publique et de la prévoyance sociale: [Alinéa 1 selon teneur du 22. 11. 2006]
 a
 
-Commission de surveillance des cliniques psychiatriques,
+... [Abrogée le 19. 12. 2007]
 
 b
 
@@ -139,7 +139,7 @@ Commission cantonale pour le service médical scolaire,
 
 h
 
-Commission cantonale de lutte contre les toxicomanies,
+Commission cantonale de promotion de la santé et de lutte contre les dépendances, [Teneur du 19. 12. 2007]
 
 i
 
@@ -156,7 +156,11 @@ Commission de consultation prévue par la LASoc,
 m Collège de santé,
 n
 
-Commission des soins hospitaliers.
+Commission des soins hospitaliers,
+
+o
+
+Commission cantonale pour l’intégration de la population étrangère. [Introduite le 19. 12. 2007]
 
 2 Le Conseil-exécutif et la Direction de la santé publique et de la prévoyance sociale peuvent constituer d'autres
 
@@ -200,8 +204,8 @@ adjointes, des chefs ou cheffes d'offices et des directeurs ou directrices des u
 du 22. 11. 2006]
 
 Art. 6
-Secrétaire général ou secrétaire générale, chefs ou cheffes d'office
 
+Secrétaire général ou secrétaire générale, chefs ou cheffes d'office
 1 Le secrétaire général ou la secrétaire générale et les chefs ou cheffes d'office veillent à l'accomplissement des tâches
 
 attribuées à leur unité administrative. Ils collaborent dans la mesure requise avec les autres unités administratives de la
@@ -374,8 +378,7 @@ Direction dans les procédures judiciaires (Service des recours);
 
 c
 
-est compétent pour la fixation des tarifs dans le domaine social (Service de la tarification sociale), [Teneur du
-24. 10. 2001]
+... [Abrogée le 19. 12. 2007]
 
 d
 
@@ -457,17 +460,18 @@ la légalité et de l'économicité, [Teneur du 24. 10. 2001]
 
 f
 
-les soins infirmiers, [Anciennes lettres g et h]
+la conclusion de contrats et de mandats de prestations avec des fournisseurs de prestations et l’octroi aux
+communes d’autorisations d’admission à la compensation des charges des dépenses découlant des
+prestations de l’aide sociale institutionnelle, [Teneur du 19. 12. 2007]
 
 g
 
-la surveillance des institutions pour personnes âgées et handicapées et des professions soignantes,
-[Anciennes lettres g et h]
+la surveillance des institutions pour personnes âgées et handicapées et des professions soignantes, [Ancienne
+lettre h]
 
 h
 
-l'exécution, dans son domaine de spécialité, de la loi fédérale sur l'assurance-maladie, pour autant que la
-compétence ne relève pas du Service de la tarification sociale du Secrétariat général, [Teneur du 22. 11. 2006]
+l’exécution, dans son domaine de spécialité, de la LAMal, [Teneur du 19. 12. 2007]
 
 i
 
@@ -516,56 +520,64 @@ la légalité et de l'économicité, [Teneur du 24. 10. 2001]
 
 e
 
-les questions de toxicomanie et de promotion de la santé, à l'exception des aspects médicaux,
+la conclusion de contrats et de mandats de prestations avec des fournisseurs de prestations et l’octroi aux
+communes d’autorisations d’admission à la compensation des charges des dépenses découlant des
+prestations de l’aide sociale institutionnelle, [Teneur du 19. 12. 2007]
 
 f
 
-les mesures et structures favorisant l'insertion sociale et professionnelle (en particulier les institutions de
-prévention et de soutien à la famille, les structures d'accueil de la petite enfance, les maisons pour femmes en
-détresse et les mesures d'occupation),
+les questions de toxicomanie et de promotion de la santé, à l'exception des aspects médicaux, [Anciennes
+lettres e à p]
 
 g
 
-l'élaboration d'une politique d'intégration cantonale ainsi que, dans ce domaine, la coordination entre les
-Directions et la collaboration avec la Confédération, d'autres cantons, des communes et des organisations
-privées, [Teneur du 3. 12. 2003]
+les mesures et structures favorisant l'insertion sociale et professionnelle (en particulier les institutions de
+prévention et de soutien à la famille, les structures d'accueil de la petite enfance, les maisons pour femmes en
+détresse et les mesures d'occupation), [Anciennes lettres e à p]
 
 h
 
-l'exécution de l'aide sociale cantonale, intercantonale et internationale,
+l'élaboration d'une politique d'intégration cantonale ainsi que, dans ce domaine, la coordination entre les
+Directions et la collaboration avec la Confédération, d'autres cantons, des communes et des organisations
+privées, [Anciennes lettres e à p]
 
 i
 
-l’aide aux victimes d’infractions, y compris le traitement des demandes ainsi que la représentation de la
-Direction auprès des autorités de justice administrative et des tribunaux aux niveaux cantonal et fédéral,
-[Teneur du 3. 8. 2005]
+l'exécution de l'aide sociale cantonale, intercantonale et internationale, [Anciennes lettres e à p]
 
 k
 
-le contrôle des dépenses sociales des communes en vue de leur admission à la compensation des charges,
-l'exécution de la compensation des charges et la fixation des contributions des biens de bourgeoisie, [Teneur
-du 24. 10. 2001]
+l’aide aux victimes d’infractions, y compris le traitement des demandes ainsi que la représentation de la
+Direction auprès des autorités de justice administrative et des tribunaux aux niveaux cantonal et fédéral,
+[Anciennes lettres e à p]
 
 l
 
-la surveillance des communes et des organismes privés au niveau des tâches relevant de l'aide sociale et des
-institutions actives dans son domaine de compétence,
+le contrôle des dépenses sociales des communes en vue de leur admission à la compensation des charges,
+l'exécution de la compensation des charges et la fixation des contributions des biens de bourgeoisie,
+[Anciennes lettres e à p]
 
-m l'exécution, dans son domaine de spécialité, de la loi fédérale sur l'assurance-maladie, pour autant que la
-compétence ne relève pas du Service de la tarification sociale du Secrétariat général, [Teneur du 24. 10. 2001]
+m la surveillance des communes et des organismes privés au niveau des tâches relevant de l'aide sociale et des
+institutions actives dans son domaine de compétence, [Anciennes lettres e à p]
 n
 
-la préparation et l'exécution, dans son domaine de spécialité, des accords intercantonaux sur la rétribution des
-prestations réciproques,
+l'exécution, dans son domaine de spécialité, de la loi fédérale sur l'assurance-maladie, pour autant que la
+compétence ne relève pas du Service de la tarification sociale du Secrétariat général, [Anciennes lettres e à p]
 
 o
 
-les autorisations relevant de son domaine,
+la préparation et l'exécution, dans son domaine de spécialité, des accords intercantonaux sur la rétribution des
+prestations réciproques, [Anciennes lettres e à p]
 
 p
 
+les autorisations relevant de son domaine, [Anciennes lettres e à p]
+
+q
+
 les conseils et l'information, dans son domaine, aux organes et au personnel des services sociaux et des
-institutions spécialisées, notamment en matière de formation continue et de perfectionnement.
+institutions spécialisées, notamment en matière de formation continue et de perfectionnement. [Anciennes
+lettres e à p]
 
 Art. 13
 Office des hôpitaux (ODH)
@@ -726,6 +738,7 @@ la reconnaissance de la formation de logopédiste au sens de l'article 50 de l'o
 l'assurance-maladie (OAMal) [RS 832.102], [Teneur du 24. 10. 2001]
 
 m l'octroi et le retrait d'autorisations, [Teneur du 22. 11. 2006]
+
 n
 
 l'exécution des articles 119 et 120 du Code pénal suisse du 21 décembre 1937 (CP) [RS 311.0] (interruption
@@ -861,19 +874,22 @@ les autorisations relevant de son domaine. [Ancienne lettre i]
 
 denrées alimentaires. [Ancien alinéa 3]
 Art. 17 [Teneur du 3. 7. 2002]
-Cliniques psychiatriques cantonales [Teneur du 3. 7. 2002]
-1 Les trois cliniques psychiatriques cantonales désignées à l'article 3, lettres a à c remplissent le mandat de prestations
+Institutions psychiatriques cantonales [Teneur du 19. 12. 2007]
+1 Les trois institutions psychiatriques [Teneur du 19. 12. 2007] cantonales désignées à l'article 3, lettres a à c remplissent
 
-qui leur a été attribué.
-2 Les structures d'organisation, les fonctions de direction et les domaines de compétence des cliniques psychiatriques
+le mandat de prestations qui leur a été attribué.
+2 Les structures d'organisation, les fonctions de direction et les domaines de compétence des institutions psychiatriques
 
-cantonales sont fixés par le directeur ou la directrice de la santé publique et de la prévoyance sociale.
-3 L'organisation et les compétences internes sont définies par les cliniques psychiatriques cantonales dans un
+[Teneur du 19. 12. 2007] cantonales sont fixés par le directeur ou la directrice de la santé publique et de la prévoyance
 
-règlement devant être approuvé par le directeur ou la directrice de la santé publique et de la prévoyance sociale.
-4 Pour toutes les tâches universitaires déléguées aux cliniques psychiatriques cantonales, les dispositions dérogatoires
+sociale.
+3 L'organisation et les compétences internes sont définies par les institutions psychiatriques [Teneur du 19. 12. 2007]
 
-de la législation sur l'Université sont réservées.
+cantonales dans un règlement devant être approuvé par le directeur ou la directrice de la santé publique et de la
+prévoyance sociale.
+4 Pour toutes les tâches universitaires déléguées aux institutions psychiatriques [Teneur du 19. 12. 2007] cantonales, les
+
+dispositions dérogatoires de la législation sur l'Université sont réservées.
 Art. 18
 ... [Abrogé le 26. 10. 2005]
 Art. 19
@@ -933,7 +949,6 @@ Entrée en vigueur
 2 L'article 16, alinéa 2, lettre h entre en vigueur le 1er janvier 2002.
 
 Berne, le 29 novembre 2000
-
 Au nom du Conseil-exécutif,
 la présidente: Andres
 le chancelier: Nuspliger
@@ -944,6 +959,7 @@ Appendice
 29.11.2000 O
 ROB 01–1; en vigueur dès le 1. 2. 2001 et le 1. 1. 2002 (article 16, alinéa 2, lettre h)
 Modifications
+
 24.10.2001 O
 ROB 01–76; en vigueur dès le 1. 1. 2002
 3.7.2002 O
@@ -960,3 +976,5 @@ ROB 05–123; en vigueur dès le 1. 1. 2006
 ROB 06–10 (art. 123); O sur les soins hospitaliers (OSH); en vigueur dès le 1. 1. 2006
 22.11.2006 O
 ROB 07–11; en vigueur dès le 1. 2. 2007
+19.12.2007 O
+ROB 08–6; en vigueur dès le 1. 1. 2008
