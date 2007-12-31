@@ -3,13 +3,14 @@ jurisdiction: "GE"
 number: "M 2 50.01"
 title: "Règlement d'application de la loi sur la viticulture"
 lang: "fr"
-version: "2006-05-30"
-source: "https://www.lexfind.ch/tolv/171802/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/171804/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31072"
 format: "pdf"
 ---
 
 Règlement d'application de la loi sur la viticulture
+(RVit)
 
 M 2 50.01
 
@@ -35,8 +36,8 @@ de la loi.
 2 L'Interprofession est consultée pour donner des avis et peut formuler des propositions sur toutes les questions relatives à la viti-viniculture, ainsi que sur tous les projets de
 modification de la législation et de la réglementation en la matière.
 3 Lorsqu'elle est saisie de tâches spécifiques par le département, un représentant du service assiste à ses travaux et tient un procès-verbal de ses séances. En fonction des objets
-traités, il peut être fait appel à des représentants des milieux de la consommation, de la restauration ou du service de la protection de la consommation, lesquels sont habilités
-également à assister aux séances.
+traités, il peut être fait appel à des représentants des milieux de la consommation, de la restauration ou du service de la consommation et des affaires vétérinaires, lesquels sont
+habilités également à assister aux séances.(3)
 Art. 3 Commission consultative d'experts du cadastre viticole
 1 La commission du cadastre est composée de :
 a) cinq viticulteurs répartis par région, soit deux dont l'exploitation se situe sur la rive droite, un dans la région Arve-Lac et deux dans la région Arve-Rhône;
@@ -72,7 +73,7 @@ c) deux représentants des encaveurs.
 3 Le service tient un procès-verbal de ses séances.
 Art. 6 Commission de dégustation chargée de procéder à la contre-expertise
 1 La commission de contre-expertise est composée :
-a) d'un représentant du service de la protection de la consommation qui la préside;
+a) du chimiste cantonal ou d'un représentant du service de la consommation et des affaires vétérinaires qui la préside; (3)
 b) d'un représentant de l'Union suisse des oenologues;
 c) d'un représentant de l'Ecole d'ingénieurs de Changins ou de la Station fédérale de Changins;
 d) d'un représentant des consommateurs;
@@ -95,9 +96,9 @@ conformément aux critères fédéraux et compte tenu des éléments complément
 a) les conditions pédologiques du sol;
 b) la topographie du terrain.
 2 Une autorisation peut également être délivrée en cas de fermeture de zone, soit, notamment, lorsqu'un terrain est adjacent à une vigne existante et qu'il ne peut être rationnellement
+
 affecté à une autre culture. Le terrain considéré doit néanmoins présenter des aptitudes à produire du raisin de qualité.
 3 Lors de l'examen des demandes, les critères relatifs à la protection de la nature, des sites et de l'environnement doivent également être examinés.
-
 Art. 11 Nouvelles plantations en zone non viticole
 Les nouvelles plantations à destination non vinicole incorporées en dehors de la zone viticole définie à l'article 7, alinéa 3, de la loi, sont autorisées à condition qu'elles ne contreviennent
 pas à des mesures prises dans le cadre de la protection de la nature, des sites et de l'environnement.
@@ -184,8 +185,8 @@ Art. 21 Dégénérescence infectieuse et jaunisses
 4 Les ceps, boutures, porte-greffes et greffons infectés doivent être détruits par le feu.
 Art. 22 Vignes non entretenues ou laissées à l'abandon
 Les vignes non entretenues ou laissées à l'abandon doivent être mises en fermage ou, sinon, arrachées par l'exploitant ou à défaut par le propriétaire, avant qu'elles ne portent préjudice
-aux parcelles voisines.
 
+aux parcelles voisines.
 Art. 23 Mesures
 Le service peut ordonner l'exécution des mesures décrites aux articles 20, 21 et 22 ou faire procéder à ces dernières aux frais du responsable.
 Art. 24 Traçabilité du matériel végétal
@@ -263,9 +264,9 @@ Art. 38(1) Programme complet d'analyses de vin
 1 Le programme complet d'analyses de vin comprend, en principe, la dégustation, l'examen d'un ou de plusieurs paramètres nécessaires à la conduite de la vinification, des essais de
 collage et les conseils œnologiques qui en résultent.
 2 Le choix des paramètres est décidé par la station en fonction de la dégustation et du stade de la vinification. Les paramètres de base sont les suivants :
+
 a) pH et acidité totale;
 b) anhydride sulfureux libre;
-
 c) chromatographie;
 d) glucose et fructose;
 e) microscopie;
@@ -383,10 +384,13 @@ Entrée en vigueur
 
 26.10.2005
 30.05.2006
+10.12.2007
 
 01.11.2005
 30.05.2006
+01.01.2008
 
 Modifications :
 1. n. : 39A, 45A; n.t. : 37-40, 44-45
 2. n.t. : rectification selon 7C/1, B 2 05 (1, 2, 3, 25)
+3. n.t. : 2/3, 6/1a
