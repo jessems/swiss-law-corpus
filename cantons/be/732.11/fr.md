@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "732.11"
 title: "Gesetz über Bau und Unterhalt der Strassen"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/107371/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/107394/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20332"
 format: "pdf"
 ---
@@ -14,7 +14,8 @@ format: "pdf"
 
 Loi
 sur la construction et l'entretien des routes (LCER)
-Chapitre premier Dispositions générales
+Chapitre premier
+Dispositions générales
 Article premier
 I. Champ d'application
 1 Les dispositions de la présente loi s'appliquent:
@@ -69,10 +70,10 @@ les autorités compétentes, des autorisations relevant de la police des constru
 du commerce et de l'industrie. [Teneur du 19. 4. 2004]
 Art. 4
 3. Ouvrages de protection
+
 1 La pose et l'entretien d'ouvrages de protection nécessaires pour préserver la route et assurer la sécurité
 
 du trafic incombent au propriétaire de la route. Les dits ouvrages, qui sont parties intégrantes de la route,
-
 pourront en cas de nécessité être placés en dehors de la zone routière. S'il y a péril en la demeure, le
 service compétent de la Direction des travaux publics, des transports et de l'énergie [Teneur du 29. 10.
 1997] peut en autoriser ou en ordonner la construction immédiate.
@@ -88,12 +89,19 @@ Les routes publiques sont classées selon leur destination et leur importance en
 2. routes cantonales;
 3. routes communales;
 4. routes privées affectées à l'usage général.
-Art. 6
+Art. 6 [Teneur du 28. 11. 2006]
 1. Routes nationales
-Les routes nationales sont les voies de communication déclarées telles par la Confédération.
+1 Les routes nationales sont les voies de communication déclarées telles par la Confédération.
+2 Le Conseil-exécutif est habilité à conclure des accords sur les prestations avec la Confédération en
+
+matière d’entretien et d’exploitation des routes nationales. Il peut déléguer cette compétence à la Direction
+des travaux publics, des transports et de l’énergie.
+3 Il peut constituer, par voie de convention avec d’autres cantons, un organisme chargé de l’exécution en
+
+commun de cette tâche.
 Art. 7 [Teneur du 12. 2. 1985]
 2. Routes cantonales
-a Définition [Titre marginal selon teneur du 12. 2. 1985]
+a Définition [Teneur du 12. 2. 1985]
 Les routes cantonales sont celles destinées à l'usage général; elles sont construites par le canton [Teneur
 du 19. 4. 2004] comme routes cantonales, ou classées comme telles.
 
@@ -117,13 +125,13 @@ Les routes publiques appartenant à des personnes privées sont des routes const
 et affectées à l'usage général.
 Art. 11
 B. Routes privées
+
 1 Les routes non mentionnées aux articles 5 à 10 sont des routes privées.
 2 Les communes peuvent édicter dans leurs règlements des dispositions concernant l'entretien des
 
 chemins agricoles et forestiers situés sur leur territoire.
 Art. 12
 IV. Souveraineté, propriété et abornement
-
 1 Sous réserve des attributions de la Confédération, la souveraineté en matière de routes appartient au
 
 canton [Teneur du 19. 4. 2004] et, dans le cadre de la présente loi, aux communes.
@@ -134,10 +142,9 @@ réservées toutes dispositions légales dérogatoires.
 3 La souveraineté en matière de routes s'étend en outre aux routes privées ouvertes effectivement au
 
 trafic, dans la mesure prévue par la loi.
-4 Les routes cantonales sont propriété du canton [Teneur du 19. 4. 2004] et les routes communales, y
+4 Les routes cantonales sont propriété du canton et les routes communales sont propriété des communes.
 
-compris les routes nationales urbaines, propriété des communes. Des exceptions peuvent être statuées
-pour des cas spéciaux.
+Des exceptions peuvent être statuées pour des cas spéciaux. [Teneur du 28. 11. 2006]
 5 Les routes publiques et leurs parties intégrantes doivent être abornées et inscrites au registre foncier,
 
 aux frais de leurs propriétaires. Demeurent réservées les subventions et les prestations des communes
@@ -165,7 +172,7 @@ s'appliquent à la procédure. [Teneur du 23. 6. 2004]
 3 ... [Abrogé le 12. 2. 1985]
 
 Art. 14
-VI. Régime du permis pour les projets de construction de routes [Titre marginal selon teneur du 12. 2. 1985]
+VI. Régime du permis pour les projets de construction de routes [Teneur du 12. 2. 1985]
 1 Un plan de route ou de quartier accepté est nécessaire pour la construction et l'aménagement d'une
 
 route (art. 18 b, 1er et 2e al.). Le 2e alinéa est réservé. [Teneur du 12. 2. 1985]
@@ -198,7 +205,6 @@ construction des routes, qu'il répond à un intérêt public et qu'il est oppor
 
 Art. 15
 VII. Affectation et désaffectation
-
 1 Les routes construites par le canton [Teneur du 19. 4. 2004] , les communes ou leurs sections et
 
 destinées à l'usage général, sont affectées à cette fin dès leur ouverture à la circulation.
@@ -263,15 +269,15 @@ de l'énergie [Teneur du 24. 3. 1993] tient le registre des routes cantonales et
 autres routes publiques de son territoire.
 3 Les routes cantonales et communales sont enregistrées d'office dès leur ouverture à la circulation.
 
-Chapitre deuxième Construction et aménagement
+Chapitre deuxième
+
+Construction et aménagement
 Art. 18
 A. Planification et élaboration de projets de routes
-I. Compétence [Titre marginal selon teneur du 12. 2. 1985]
-1 La planification et l'élaboration de projets de routes nationales incombent à la Confédération en
+I. Compétence [Teneur du 12. 2. 1985]
+1 La Confédération règle la compétence pour la planification et l’élaboration de projets relatifs aux routes
 
-collaboration avec le canton. Celui-ci fait appel aux communes concernées; l'article 79 est appliqué
-lorsqu'il s'agit de routes nationales urbaines. [Teneur du 12. 2. 1985]
-
+nationales. [Teneur du 28. 11. 2006]
 2 Le canton [Teneur du 19. 4. 2004] répond de la planification et de l'élaboration des projets généraux de
 
 routes cantonales. Il fait appel à temps aux autorités communales, aux organes régionaux et aux cantons
@@ -348,6 +354,7 @@ IV. Mesures préparatoires
 1 Les propriétaires fonciers sont tenus de tolérer sur leurs biens-fonds les mensurations, les études du sol
 
 et autres travaux préliminaires nécessaires à la planification et à l'élaboration des projets de routes.
+
 2 Ils doivent en être avisés à temps. Il sera tenu compte des désirs justifiés exprimés quant au lieu et à la
 
 manière dont devraient être prises les mesures. Les dégâts causés aux cultures et aux biens doivent être
@@ -357,7 +364,6 @@ préjudice important pouvant être prouvé doit être indemnisé.
 
 alinéa est réservé.
 Art. 19
-
 B. Acquisitions de terrain et mesures en faveur de l'utilisation du sol
 1. Dispositions générales
 1 Lorsque le terrain nécessaire à la construction de routes publiques ne peut être obtenu de gré à gré, il
@@ -401,7 +407,7 @@ l'indemnité.
 
 4 S'il y a lieu de commencer les travaux avant la clôture de la procédure de remembrement, la Direction
 
-des travaux publics, des transports et de l'énergie [Teneur du 24. 3. 1992] peut exiger l'envoi en possession
+des travaux publics, des transports et de l'énergie [Teneur du 24. 3. 1993] peut exiger l'envoi en possession
 anticipé. Avant de se prononcer, les services chargés du remembrement entendront les personnes
 concernées et prendront les dispositions nécessaires à l'estimation du terrain. [Teneur du 12. 2. 1985]
 5 Les frais supplémentaires de remembrements occasionnés par la construction de la route dans les
@@ -422,6 +428,7 @@ réseau des chemins à créer et les ouvrages hydrauliques les plus importants �
 
 convenable, ne dépassant généralement pas six mois, pour leur permettre de décider un remaniement
 parcellaire de terrains agricoles ou de forêts selon l'article 703 du Code civil [RS 210]. Par la même
+
 occasion, la décision concernant les contributions et le montant des frais de remembrement qui grèveront
 le compte de construction de la route sera communiquée aux intéressés.
 Art. 22
@@ -430,7 +437,6 @@ a Droit applicable
 1 L'expropriation a lieu sur la base d'un plan de route ou de quartier [Teneur du 12. 2. 1985] passé en force
 
 ou d'un décret du Grand Conseil.
-
 2 La concession pour la construction de routes privées (art. 43, al. 2) implique le droit pour le
 
 concessionnaire d'exproprier les terrains nécessaires à la construction de la route.
@@ -459,7 +465,7 @@ l'obligation de cession ne sera pas appliquée.
 Art. 24
 C. Construction des routes
 I. Dispositions communes
-1. Généralités [Titre marginal selon teneur du 12. 2. 1985]
+1. Généralités [Teneur du 12. 2. 1985]
 1 Les routes publiques doivent être projetées, construites, aménagées ou transformées conformément à
 
 la planification des routes et aux principes énoncés à l'article 18 a. [Teneur du 12. 2. 1985]
@@ -486,6 +492,7 @@ inopportune, on peut procéder à un marquage de bandes cyclables.
 2 Dans le secteur bâti, des chemins de liaison pour piétons et des pistes cyclables de liaison, distincts des
 
 voies de circulation, doivent si possible être tracés notamment à l'intention des écoliers.
+
 3 Les chemins pour piétons et les pistes cyclables doivent être établis, où cela est possible, sur des
 
 chemins agricoles préexistants ou projetés. Les collectivités compétentes participent de manière
@@ -495,7 +502,6 @@ proportionnée aux frais d'établissement ou d'adaptation des chemins agricoles 
 que les usagers n'aient pas un chemin plus long à parcourir ou une pente supplémentaire à gravir.
 Art. 24b [Introduit le 12. 2. 1985]
 1b Protection de l'environnement
-
 1 Les routes doivent être construites de manière à ce que les bordiers soient le moins possible
 
 incommodés par les immissions du trafic et qu'il en résulte un préjudice minimal pour l'environnement.
@@ -555,6 +561,7 @@ phénomènes naturels. Une indemnité convenable est versée pour le dommage qui
 contestation, elle est fixée par le juge compétent en matière d'expropriation [Teneur du 12. 2. 1985] .
 Art. 26
 3. Eclairage
+
 1 Doivent être éclairés en tenant compte des nécessités du trafic
 
 a
@@ -568,12 +575,8 @@ importants, ainsi que, dans la mesure où on peut l'exiger de celui à qui incom
 endroits et tronçons de route présentant des dangers. [Teneur du 12. 2. 1985]
 
 2 L'éclairage doit être limité à ce qui est nécessaire pour la sécurité. [Teneur du 12. 2. 1985]
-
 3 ... [Abrogé le 12. 2. 1985]
-4 Le canton [Teneur du 19. 4. 2004] accorde les subventions prévues aux articles 39, alinéa 5, et 46, alinéa
-
-3, pour les frais d'éclairage des routes nationales urbaines non couverts par d'éventuels subsides
-fédéraux.
+4 ... [Abrogé le 28. 11. 2006]
 5 Les communes peuvent, par voie de règlement, astreindre les propriétaires fonciers à participer aux
 
 frais d'éclairage des routes; les dispositions de la loi sur les constructions [RSB 721.0] relatives aux
@@ -627,19 +630,16 @@ Les routes publiques ne devront être ouvertes à la circulation qu'au moment o�
 mesures de sécurité prises le permettront.
 Art. 30
 II. Construction et aménagement des routes nationales
-1 Les dispositions de la présente loi concernant la construction et l'aménagement des routes principales
+1 La Confédération règle la construction et l’aménagement des routes nationales. [Teneur du 28. 11. 2006]
 
-sont applicables par analogie aux routes nationales.
-2 Celles qui concernent les routes communales sont applicables par analogie aux routes nationales
+2 Dans la mesure où le canton est compétent, les prescriptions de la présente loi s’appliquent par
 
-urbaines.
-3 Demeurent réservées les dispositions de la législation fédérale en matière de construction de routes
+analogie. [Teneur du 28. 11. 2006]
+3 ... [Abrogé le 28. 11. 2006]
 
-nationales.
 Art. 31 [Teneur du 12. 2. 1985]
-
 III. Construction et aménagement des routes cantonales
-1. Planification [Titre marginal selon teneur du 12. 2. 1985]
+1. Planification [Teneur du 12. 2. 1985]
 1 Le Conseil-exécutif arrête la planification du réseau routier cantonal [Teneur du 19. 4. 2004] . Celle-ci lie
 
 les autorités et constitue une base pour le plan directeur au sens de la loi sur l'aménagement du territoire
@@ -725,7 +725,6 @@ bandes cyclables ne sont pas comptés. [Teneur du 2. 5. 1995]
 sont pas mentionnés au 1er alinéa sont autorisés par une décision du Grand Conseil non soumise à la
 votation facultative ou par le Conseil-exécutif, dans le cadre du régime ordinaire des compétences
 financières. [Teneur du 2. 5. 1995]
-
 3 Le Conseil-exécutif peut déléguer à la Direction des travaux publics, des transports et de l'énergie les
 
 compétences qu'il détient en matière de dépenses pour les frais d'élaboration de projets routiers. [Teneur
@@ -788,7 +787,7 @@ les autres mesures prévues aux articles 24 à 24 e; [Introduit le 12. 2. 1985]
 f
 
 les surfaces et les droits nécessaires pour fournir un dédommagement en nature; l'article 23, 2e
-alinéa est applicable par analogie. [Introduit le 12. 2. 1985]
+alinéa est applicable par analogie. [Introduite le 12. 2. 1985]
 
 2 Les plans de route pourront fixer les alignements, conformément à l'article 90 ou 91 de la loi sur les
 
@@ -796,6 +795,7 @@ constructions [RSB 721.0], notamment dans les endroits où la visibilité est re
 jonctions, croisements et passages à niveau. Des alignements accessoires pourront être établis pour des
 garages et d'autres constructions mobilières de peu d'importance. Pour la mesure de la distance à
 l'alignement, on tiendra compte notamment des exigences en matière de sécurité de tous les usagers de
+
 la route, de la forme et de l'intégration futures de la route, de l'hygiène de l'habitat ainsi que de la
 configuration des sites et du paysage. [Teneur du 12. 2. 1985]
 3 Le plan de route indiquera en outre les cotes de hauteur dont il faudra tenir compte pour de nouvelles
@@ -805,7 +805,6 @@ bâtisses et clôtures qui seront construites le long de la route.
 
 bandes libres des deux côtés de la route pourront être mis à l'enquête publique avant l'établissement des
 plans d'exécution (art. 35, al. 5). Les effets des plans de route généraux sont limités à 5 ans.
-
 Art. 33
 b Procédure
 aa Etablissement [Titre marginal selon teneur du 12. 2. 1985]
@@ -889,7 +888,6 @@ modification du plan de route. [Teneur du 12. 2. 1985]
 3 L'approbation du plan de route implique l'octroi du droit d'expropriation au canton [Teneur du 19. 4. 2004]
 
 ou aux communes (art. 36), notamment en ce qui concerne l'acquisition des terrains prévus par le plan
-
 pour la construction, l'entretien et l'exploitation de la route et les travaux d'adaptation sur des fonds
 voisins.
 4 Les dispositions en matière de police de construction déterminent les effets rattachés aux alignements
@@ -952,6 +950,7 @@ IV. Construction et aménagement de routes communales
 pour piétons, des trottoirs et des pistes cyclables, incombent aux communes, pour autant que ces derniers
 ne soient pas principalement destinés à séparer sur les routes cantonales les différentes catégories
 d'usagers (art. 24 a, 1er al.). [Teneur du 12. 2. 1985]
+
 2 Les dispositions concernant les routes cantonales s'appliquent par analogie aussi aux routes
 
 communales, faute d'une réglementation spéciale les concernant. [Teneur du 12. 2. 1985]
@@ -994,6 +993,23 @@ de subventionner ne soit prise. [Teneur du 12. 2. 1985]
 5 La part du canton aux frais d'établissement des routes nationales urbaines à fixer par la législation en la
 
 matière est de 50%, déduction faite de la part fédérale. [Teneur du 29. 9. 1968]
+Art. 39a [Introduit le 28. 11. 2006]
+2a Contributions destinées aux infrastructures de transport dans les agglomérations
+1 Dans le cadre du budget, le canton peut soutenir des infrastructures de transport auxquelles la
+
+Confédération alloue des contributions dans les villes et les agglomérations.
+2 Les subventions du canton s’élèvent au maximum à 50 pour cent des coûts imputables non couverts par
+
+la Confédération.
+Art. 39b [Introduit le 28. 11. 2006]
+2b Contributions aux mesures de protection contre le bruit et d’isolation acoustique
+Si les communes fournissent les prestations prévues dans la convention-programme, le canton les
+indemnise des coûts supportés à concurrence de la part des coûts pris en charge par la Confédération par
+rapport aux coûts totaux.
+Art. 39c [Introduit le 28. 11. 2006]
+2c Contributions aux routes principales
+Le canton alloue des subventions correspondant à la part des contributions fédérales globales que la
+Confédération verse au titre des routes communales qu’elle classe comme routes principales.
 Art. 40
 3. Collaboration entre communes voisines et subventions
 1 Les communes voisines sont tenues de procéder de concert à la construction, à l'aménagement et à la
@@ -1006,7 +1022,7 @@ de construction ou d'aménagement de cette route. Le projet est subordonné à l
 phrase selon teneur du 12. 2. 1985]
 
 Art. 41
-4. Prestations des propriétaires fonciers [Titre marginal selon teneur du 12. 2. 1985]
+4. Prestations des propriétaires fonciers [Teneur du 12. 2. 1985]
 1 Le règlement communal peut prévoir que les propriétaires des parcelles riveraines seront tenus, soit de
 
 procéder aux travaux de nettoyage et de déblaiement de la neige sur les chemins pour piétons et les
@@ -1016,8 +1032,8 @@ remplacement. [Teneur du 12. 2. 1985]
 2 Les dispositions de la loi sur les constructions concernant les participations financières des propriétaires
 
 fonciers sont réservées. [Teneur du 12. 2. 1985]
-3 ... [Abrogés le 12. 2. 1985]
-4 ... [Abrogés le 12. 2. 1985]
+3 ... [Abrogé le 12. 2. 1985]
+4 ... [Abrogé le 12. 2. 1985]
 
 Art. 42
 ... [Abrogé le 12. 2. 1985]
@@ -1031,14 +1047,14 @@ dérogent pas.
 
 général, présentant au moins un intérêt régional, sont subordonnés à l'octroi d'une concession octroyée
 par le Grand Conseil. La concession peut être accordée lorsque des raisons d'intérêt public le justifient.
-
 3 La concession réglera notamment:
 
 1. la construction, l'entretien et l'exploitation de l'ouvrage;
 2. le financement de l'ouvrage, plus spécialement la perception de péages, sous réserve des
 dispositions fédérales;
 3. le droit d'expropriation de l'entreprise.
-Chapitre troisième L'entretien
+Chapitre troisième
+L'entretien
 Art. 44
 1. En général [Teneur du 12. 2. 1985]
 1 Les routes publiques et leurs installations techniques doivent être entretenues et exploitées de façon
@@ -1065,6 +1081,7 @@ hiver, il est fait renvoi à l'article 47.
 3 A l'intérieur du secteur bâti l'entretien des chemins pour piétons, des trottoirs et des pistes cyclables
 
 cantonaux est du ressort de la commune. [Introduit le 12. 2. 1985]
+
 Art. 46
 3. Subventions du canton [Teneur du 19. 4. 2004] pour l'entretien des routes communales
 1 Le canton peut allouer des subventions pour le service d'hiver et l'entretien de toutes les routes
@@ -1074,9 +1091,8 @@ communales en vertu des dispositions de détail du décret sur le financement de
 2 Aucune subvention ne sera allouée pour un entretien non conforme aux prescriptions. [Teneur du 12. 2.
 
 1985]
-3 Le canton assure le subventionnement équitable des frais d'entretien et d'exploitation des routes
+3 ... [Abrogé le 28. 11. 2006]
 
-nationales urbaines. [Teneur du 29. 9. 1968]
 Art. 47
 4. Service d'hiver
 1 Les routes publiques doivent être maintenues praticables également en hiver, selon les nécessités du
@@ -1095,7 +1111,6 @@ possible. [Teneur du 12. 2. 1985]
 4 Les communes peuvent renoncer au déneigement intégral lorsque la sécurité du trafic reste garantie en
 
 cas d'utilisation adaptée à l'état de la route. Elles peuvent convenir avec le service cantonal d'entretien des
-
 routes d'un service d'hiver analogue concernant les routes cantonales. Les usagers doivent, dans la
 mesure où cela est nécessaire, être informés des conditions particulières. [Teneur du 12. 2. 1985]
 5 Les voies d'accès aux routes cantonales sont dans la mesure nécessaire maintenues ouvertes par les
@@ -1128,7 +1143,9 @@ Art. 49
 6. Divers
 En ce qui concerne l'entretien et l'exploitation des installations d'éclairage font règle les dispositions de
 l'article 26. L'article 27 est applicable à l'entretien des croisements et des jonctions de routes.
-Chapitre quatrième Dispositions concernant la route et son utilisation
+Chapitre quatrième
+Dispositions concernant la route et son utilisation
+
 Art. 50
 I. L'usage général
 1 Chacun est en droit d'utiliser une route publique dans les limites des dispositions légales.
@@ -1160,7 +1177,6 @@ pourra faire procéder au nettoyage aux frais de la personne responsable.
 3 Le déversement d'eau, d'eaux usées, de purin et le déblaiement de la neige de places, toits et autres
 
 installations privées sur les routes publiques sont interdits. Les toits à la limite de la route ou en saillie sur
-
 celle-ci seront munis de chénaux prolongés jusqu'à terre par des tuyaux de descente et des pare-neige
 nécessaires.
 4 Après les marchés tenus sur une route ou sur une place, le nettoyage des voies publiques utilisées
@@ -1275,6 +1291,7 @@ soient sans une autorisation du propriétaire de la route.
 installations d'irrigation et d'évacuation seront construits et entretenus selon les prescriptions de l'autorité
 de surveillance de la route. Lorsque des installations doivent être modifiées par suite de travaux routiers,
 les dépenses qui en découlent sont supportées par le propriétaire de ces installations. La réparation du
+
 dommage causé par ces installations incombe à ceux qui en sont propriétaires ou qui les utilisent au
 moment où il se produit.
 4 Les conduites souterraines doivent être établies de façon à ne créer aucun danger pour la circulation et
@@ -1299,7 +1316,8 @@ marchandises.
 déplacement de certains arrêts.
 4 Demeurent réservées les dispositions de la Confédération sur le trafic routier.
 
-Chapitre cinquième Dispositions concernant les fonds jouxtant les routes publiques
+Chapitre cinquième
+Dispositions concernant les fonds jouxtant les routes publiques
 Art. 57
 I. Protection de la route et du trafic
 1. Modification naturelle du terrain
@@ -1336,6 +1354,7 @@ b Autorisation
 routes, en particulier pour [Phrase introductive selon teneur du 12. 2. 1985]
 1. les déblaiements, remblayages et autres modifications semblables du terrain pouvant mettre en
 danger la sécurité des routes publiques;
+
 2. l'ouverture de carrières, de gravières et de dévaloirs à bois à proximité de la route. L'autorisation
 ne peut être accordée que si la sécurité du trafic n'est pas mise en danger;
 3. la création et la modification importante d'un débouché (art. 71); [Teneur du 12. 2. 1985]
@@ -1366,7 +1385,6 @@ d'eau au détriment de la route. [Teneur du 12. 2. 1985]
 2 Le propriétaire de la route doit recueillir l'eau s'écoulant de la route dans des installations propres à cet
 
 usage et l'évacuer (écoulement artificiel) si
-
 a
 
 des conduites d'évacuation artificielles pour recueillir l'eau seraient nécessaires sur les fonds
@@ -1410,6 +1428,7 @@ Les constructions et autres installations le long des routes publiques, telles q
 caves, conduites, etc., doivent être établies de façon à résister à la poussée du terrain ainsi qu'aux effets
 de l'utilisation et de l'entretien de la chaussée, en particulier à ceux du déblaiement de la neige.
 Art. 63
+
 IV. Distance des constructions aux routes publiques
 1. En général
 1 Les distances à observer pour l'établissement de bâtiments et autres constructions semblables par
@@ -1453,7 +1472,6 @@ pas aggravé. [Teneur du 12. 2. 1985]
 7 ... [Abrogé le 12. 2. 1985]
 
 Art. 64
-
 2. En particulier
 1 Les fontaines, les fosses à fumier et d'aisances, les installations d'épuration particulières, etc., doivent
 
@@ -1517,7 +1535,6 @@ la route doit payer les frais de constructions supplémentaires résultant du d�
 reconstruction soit entreprise dans les 2 ans qui suivent la démolition ou la destruction de l'ancien bâtiment
 et qu'elle soit poursuivie sans interruption. Il n'est pas tenu compte du temps nécessité pour l'octroi de
 l'autorisation.
-
 3 Lorsque l'indemnité ne peut être convenue, elle sera fixée par le juge compétent [Teneur du 12. 2. 1985]
 
 en matière d'expropriation.
@@ -1547,11 +1564,12 @@ la route peut fixer l'emplacement, les dimensions et l'aménagement de la place.
 jusqu'à la limite de la chaussée affectée au trafic public une longueur égale à celle des garages, à moins
 que des circonstances spéciales ne justifient une autre solution équivalente.
 Art. 70
-... [Abrogés le 12. 2. 1985]
+... [Abrogé le 12. 2. 1985]
 Art. 70a
-... [Abrogés le 12. 2. 1985]
+
+... [Abrogé le 12. 2. 1985]
 Art. 71 [Teneur du 12. 2. 1985]
-VIII. Débouché [Titre marginal selon teneur du 12. 2. 1985]
+VIII. Débouché [Teneur du 12. 2. 1985]
 1 Le débouché d'un bien-fonds (entrée et sortie) ou d'une route privée sur une route publique doit être
 
 approuvé par l'autorité de surveillance des routes conformément à l'article 59.
@@ -1617,6 +1635,7 @@ l'accord de l'autorité de surveillance de la route, autoriser des distances inf
 7 Demeure réservée l'application par analogie des articles 58 et 68, alinéa 1, de la présente loi. [Anciens
 
 alinéas 6 à 8]
+
 8 Lorsque le propriétaire néglige d'élaguer à temps ses arbres, buissons et cultures, en hauteur et en
 
 largeur, ces travaux seront faits ou ordonnés à ses frais par l'autorité compétente, mais seulement après
@@ -1648,7 +1667,6 @@ ne doivent pas s'élever à plus de 80 cm de la chaussée. Demeurent réservées
 3 En ce qui concerne la distance des clôtures à la limite des routes publiques est applicable l'article 68,
 
 alinéa 1.
-
 4 Les clôtures en fil de fer barbelé dépourvues d'un dispositif de protection suffisante doivent être
 
 aménagées à une distance d'au moins 2 m de la limite de la route.
@@ -1662,20 +1680,23 @@ sont en principe valables dès le moment de la mise à l'enquête publique des p
 
 et de revêtement, le long des routes projetées, doivent notamment être observées les distances prévues
 par la loi. Les cotes de hauteur indiquées par le plan de route doivent être respectées.
-Chapitre sixième Restrictions de la propriété foncière et indemnités
+Chapitre sixième
+Restrictions de la propriété foncière et indemnités
 Art. 77
-Référence à la loi sur les constructions [Titre marginal selon teneur du 12. 2. 1985]
+Référence à la loi sur les constructions [Teneur du 12. 2. 1985]
 1 Les dispositions de la loi sur les constructions [Teneur du 12. 2. 1985] concernant les restrictions de la
 
 propriété foncière et les indemnités à verser sont applicables par analogie lorsqu'il s'agit de plans de route,
 de la construction ou de l'aménagement d'une route cantonale.
 2 Demeurent réservées les dispositions dérogatoires de la présente loi. C'est en particulier la Direction
 
-des travaux publics, des transports et de l'énergie [Teneur du 24. 3. 1993] qui statue souverainement [Titre
-marginal selon teneur du 12. 2. 1985], en matière de routes cantonales, sur les plaintes formulées par les
-propriétaires fonciers contre l'aménagement de dispositifs et de signaux sur terrain privé.
-Chapitre septième Autorités compétentes
+des travaux publics, des transports et de l'énergie [Teneur du 24. 3. 1993] qui statue souverainement
+[Teneur du 12. 2. 1985] , en matière de routes cantonales, sur les plaintes formulées par les propriétaires
+fonciers contre l'aménagement de dispositifs et de signaux sur terrain privé.
+Chapitre septième
+Autorités compétentes
 Art. 78
+
 1. Construction et entretien
 a En général
 1 La Direction cantonale des travaux publics, des transports et de l'énergie [Teneur du 24. 3. 1993] dirige la
@@ -1710,7 +1731,7 @@ l'envoi en possession anticipé lors d'une procédure en matière de remembremen
 
 l'entretien des routes nationales urbaines.
 Art. 80
-2. Police de construction des routes [Titre marginal selon teneur du 12. 2. 1985]
+2. Police de construction des routes [Teneur du 12. 2. 1985]
 1 Le service compétent de la Direction des travaux publics, des transports et de l'énergie [Teneur du 29.
 
 10. 1997] exerce la police de construction des routes pour les routes dont le canton [Teneur du 19. 4. 2004]
@@ -1718,7 +1739,6 @@ est propriétaire. [Teneur du 12. 2. 1985]
 2 Le conseil communal, ou l'autorité désignée par le règlement communal, est l'autorité de surveillance
 
 des routes pour les autres routes situées sur le territoire de la commune. [Teneur du 12. 2. 1985]
-
 3 Les autorités de surveillance des routes sont assistées par les organes de la police cantonale et des
 
 communes. [Teneur du 12. 2. 1985]
@@ -1770,10 +1790,11 @@ marquage de places de parc sur des routes principales.
 4 Le canton et les communes sont autorisés à utiliser au besoin des propriétés privées pour la pose de
 
 panneaux signalétiques.
-Chapitre huitième Police de construction des routes et peine [Titre selon teneur du 12. 2. 1985]
+Chapitre huitième
+Police de construction des routes et peine [Teneur du 12. 2. 1985]
 Art. 83
 1. Police de construction des routes
-a Mesures [Titre marginal selon teneur du 12. 2. 1985]
+a Mesures [Teneur du 12. 2. 1985]
 1 L'autorité compétente au sens de l'article 80 prend toutes les mesures que nécessite l'application de la
 
 loi ainsi que des prescriptions et décisions s'y rapportant. Elle ordonne au besoin le rétablissement en
@@ -1795,16 +1816,15 @@ b Procédure
 1 Les dispositions de la loi sur les constructions [RSB 721.0] concernant le rétablissement de l'état
 
 conforme à la loi, l'exécution par substitution, les décisions des autorités cantonales de surveillance et la
-
 procédure sont applicables par analogie.
 2 Lorsqu'il y a péril en la demeure, l'autorité de surveillance des routes peut déclarer sa décision
 
 immédiatement exécutoire.
-3 ... [Abrogés le 12. 2. 1985]
-4 ... [Abrogés le 12. 2. 1985]
+3 ... [Abrogé le 12. 2. 1985]
+4 ... [Abrogé le 12. 2. 1985]
 
 Art. 85
-2. Peines [Titre marginal selon teneur du 12. 2. 1985]
+2. Peines [Teneur du 12. 2. 1985]
 1 Sont punies d’une amende les infractions aux dispositions des quatrième et cinquième chapitres de la
 
 présente loi, aux ordonnances d’exécution et règlements communaux s’y rapportant, ainsi que les
@@ -1828,7 +1848,8 @@ sur les constructions [RSB 721.0], la poursuite pénale est régie par les dispo
 
 procédure pénale, de même que la prescription sont régies par les dispositions afférentes de la loi sur les
 constructions [RSB 721.0]. [Teneur du 12. 2. 1985]
-Chapitre neuvième Dispositions finales
+Chapitre neuvième
+Dispositions finales
 Art. 86
 1. Application de la loi
 1 Le Grand Conseil édictera, par voie de décret, des dispositions de détail concernant le genre et le calcul
@@ -1861,7 +1882,6 @@ couvertes par les recettes générales, au besoin par voie d'emprunt.
 construction et l'entretien des routes communales, non comprises les routes nationales urbaines, est
 assuré de la façon suivante:
 1. 15% du produit de l'imposition annuelle des véhicules à moteur;
-
 2. 50% au maximum de la subvention fédérale annuelle octroyée à des fins routières, provenant du
 produit net des droits de douane sur les carburants pour véhicules à moteur;
 3. au besoin, un crédit budgétaire supplémentaire.
@@ -1885,6 +1905,7 @@ délai d'un an dès son entrée en vigueur. [Introduit le 6. 11. 1974]
 Art. 89
 4. Abrogation de dispositions
 Sont abrogées dès l'entrée en vigueur de la présente loi toutes les dispositions contraires et notamment:
+
 1. la loi du 14 octobre 1934 sur la construction et l'entretien des routes;
 2. la loi du 3 décembre 1939 portant modification de l'article 38 de la loi du 14 octobre 1934 sur la
 construction et l'entretien des routes;
@@ -1914,7 +1935,6 @@ Modifications
 BL 1968/195; L concernant la compensation financière et portant modification des prescriptions relatives
 aux subventions et aux redevances (art. 14); en vigueur dès le 1. 1. 1969
 7.6.1970 L
-
 BL 1970/168; L sur les constructions (art. 115); en vigueur dès le 1. 1. 1971
 7.6.1970 L
 BL 1970/218; L fixant les principes de la procédure administrative interne et portant délégation
@@ -1970,3 +1990,5 @@ ROB 05–14 (II.); L sur les communes (LCo); en vigueur dès le 1. 5. 2005
 ROB 05–49 (II.); L sur les constructions (LC); en vigueur dès le 1. 8. 2005
 14.12.2004 L
 ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
+28.11.2006 L
+ROB 07–90; en vigueur dès le 1. 1. 2008
