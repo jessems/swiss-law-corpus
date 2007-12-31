@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "341.12"
 title: "Verordnung über den Vollzug von Freiheitsstrafen in der Form des Electronic Monitoring"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/119201/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/119208/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21604"
 format: "pdf"
 ---
@@ -16,41 +16,57 @@ Verordnung
 über den Vollzug von Freiheitsstrafen in der Form des Electronic
 Monitoring (EM-Verordnung)
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 397bis Abs. 4 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 [SR
-311] und Artikel 68 des Gesetzes vom 6. Oktober 1940 betreffend die Einführung des Schweizerischen
-Strafgesetzbuches [BSG 311.1], [Ingress Fassung vom 18. 12. 2002]
+gestützt auf Artikel 387 Absatz 4 Buchstabe a des Schweizerischen Strafgesetzbuches vom 21. Dezember
+1937 (StGB [SR 311.0]) und Artikel 91 des Gesetzes über den Straf- und Massnahmenvollzug vom 25.
+Juni 2003 (SMVG [BSG 341.1]), [Ingress Fassung vom 16. 4. 2008]
 auf Antrag der Polizei- und Militärdirektion,
 beschliesst:
 Art. 1 [Fassung vom 30. 11. 2005]
 Grundlage
 Der Vollzug von Freiheitsstrafen in der besonderen Vollzugsform des Electronic Monitoring ist im Rahmen
-der Bewilligung des Schweizerischen Bundesrates vom 31. August 2005 [BBl 2005, S. 5795 f.] möglich.
-Art. 2 [Fassung vom 18. 12. 2002]
+der Bewilligung des Schweizerischen Bundesrates vom 14. Dezember 2007 [Fassung vom 16. 4. 2008]
+möglich.
+Art. 2
 Anwendungsbereich
-1 Electronic Monitoring kann zur Anwendung gelangen [Einleitungssatz Fassung vom 30. 11. 2005]
+1 Electronic Monitoring kann zur Anwendung gelangen [Absatz 1 Fassung vom 16. 4. 2008]
 
 a
 
-an Stelle des Vollzugs von Freiheitsstrafen von ein bis zwölf Monaten,
+anstelle des Vollzugs von Freiheitsstrafen von einem Monat bis zwölf Monaten,
 
 b
 
-anstelle der Halbfreiheit bei Freiheitsstrafen von mindestens 18 Monaten für in der Regel drei bis
-neun Monate. [Fassung vom 30. 11. 2005]
+anstelle des Arbeits- und Wohnexternats bei Freiheitsstrafen von mindestens 18 Monaten für in
+der Regel drei bis neun Monate.
 
-2 Beim Vollzug von Freiheitsstrafen in der Form des Electronic Monitoring gemäss Artikel 2 Absatz 1
-
-Buchstabe akann ein Teil der Strafverbüssung von maximal 360 Stunden in der Form der gemeinnützigen
-Arbeit erfolgen.
+2 ... [Aufgehoben am 16. 4. 2008]
 3 Während des Vollzuges von Freiheitsstrafen bis zu zwölf Monaten im Normalvollzug oder in
 
 Halbgefangenschaft ist ein Wechsel in die besondere Vollzugsform des Electronic Monitoring nicht
-möglich.
-Art. 3
+möglich. [Fassung vom 18. 12. 2002]
+Art. 3 [Fassung vom 16. 4. 2008]
 Berechnung der Strafdauer
-Für die Berechnung der Strafdauer ist die vom Richter ausgesprochene Strafe ohne Abzug von
-Untersuchungshaft oder bereits erstandenen Teilstrafen massgebend. Beim Vollzug mehrerer Strafen wird
-auf die Gesamtdauer abgestellt.
+1 Für die Zulassung zu Electronic Monitoring ist folgende Berechnung der Strafdauer massgebend:
+
+a
+
+die vom Gericht ausgesprochene Strafe bei unbedingten Freiheitsstrafen,
+
+b
+
+der vom Gericht ausgesprochene unbedingt zu vollziehende Teil der Strafe bei teilbedingten
+Freiheitsstrafen.
+
+2 Die Dauer von Untersuchungshaft oder bereits erstandener Teilstrafen werden unter Vorbehalt von
+
+Absatz 3 nicht in Abzug gebracht.
+3 Hat das Gericht eine Strafe im Sinne von Absatz 1 von mehr als zwölf Monaten ausgesprochen und
+
+beträgt die Strafdauer nach Abzug der Untersuchungshaft weniger als sechs Monate, kann Electronic
+Monitoring zur Anwendung gelangen.
+4 Treffen mehrere Freiheitsstrafen im Vollzug zusammen, werden diese entsprechend ihrer Gesamtdauer
+
+vollzogen.
 Art. 4
 Voraussetzungen
 Die Bewilligung zum Vollzug einer Strafe in der besonderen Vollzugsform des Electronic Monitoring setzt
@@ -61,13 +77,15 @@ die verurteilte Person ihr Einverständnis zu dieser Form des Vollzugs erklärt 
 
 b
 
-die verurteilte Person über eine Wohnung verfügt und bereit ist, den zuständigen
-Mitarbeiterinnen und Mitarbeitern des Amtes für Freiheitsentzug und Betreuung im Rahmen der
-besonderen Vollzugsform auch ohne Anmeldung Zugang dazu zu gewähren;
+die verurteilte Person über eine dauerhafte Unterkunft [Fassung vom 16. 4. 2008] verfügt und
+bereit ist, den zuständigen Mitarbeiterinnen und Mitarbeitern des Amtes für Freiheitsentzug und
+Betreuung im Rahmen der besonderen Vollzugsform auch ohne Anmeldung Zugang dazu zu
+gewähren;
 
 c
 
-die Wohnung der verurteilten Person über einen angeschlossenen Telefonapparat verfügt;
+die dauerhafte Unterkunft der verurteilten Person über einen freigeschalteten Telefonanschluss
+verfügt; [Fassung vom 16. 4. 2008]
 
 d
 
@@ -134,17 +152,13 @@ obligatorische Teilnahme an Einzel- oder Gruppentherapien sowie an besonderen Er
 Schulungsprogrammen.
 3 Die verurteilte Person bestätigt das Vollzugsprogramm mit ihrer Unterschrift.
 
-Art. 7
+Art. 7 [Fassung vom 16. 4. 2008]
 Durchführung des Vollzugs
-1 Die Durchführung des Vollzugs in der besonderen Vollzugsform des Electronic Monitoring [Fassung vom
+Die Durchführung des Vollzugs in der besonderen Vollzugsform des Electronic Monitoring wird durch das
+Amt für Freiheitsentzug und Betreuung begleitet und beaufsichtigt. Das Amt ist insbesondere auch
+verantwortlich für die psychosoziale Beratung und Betreuung der verurteilten Person in ihrem sozialen
 
-18. 12. 2002] wird durch das Amt für Freiheitsentzug und Betreuung begleitet und beaufsichtigt. Das Amt ist
-
-insbesondere auch verantwortlich für die psychosoziale Beratung und Betreuung der verurteilten Person in
-ihrem sozialen Umfeld.
-2 Werden die Vollzugsformen des Electronic Monitoring und der gemeinnützigen Arbeit verbunden, richtet
-
-sich der Vollzug der gemeinnützigen Arbeit nach den Bestimmungen der entsprechenden Verordnung.
+Umfeld.
 Art. 8
 Freie Zeit
 1 Die Dauer der ausserhalb der Wohnung zur freien Verfügung stehenden Zeit richtet sich nach der
@@ -189,11 +203,11 @@ mitzuteilen.
 
 im Verlaufe des Vollzuges in der Form des Electronic Monitoring eintretenden Verlust der Arbeit,
 Ausbildungsmöglichkeit oder Beschäftigung mit.
-Art. 10
+Art. 10 [Fassung vom 16. 4. 2008]
 Bedingte Entlassung
-Sind zwei Drittel, mindestens jedoch 3 Monate der Strafe vollzogen, so kann das Amt für Freiheitsentzug
-und Betreuung die verurteilte Person bedingt entlassen. Das Verfahren richtet sich nach den Vorschriften
-des StGB [SR 311.0].
+Sind zwei Drittel, mindestens jedoch drei Monate der unbedingten Strafe vollzogen, kann die
+Bewilligungsbehörde die verurteilte Person bedingt entlassen. Das Verfahren richtet sich nach den
+Vorschriften des StGB.
 Art. 11
 Verwarnung, Abbruch
 1 Bei einem leichten Verstoss gegen Vollzugsanordnungen wird die verurteilte Person durch die
@@ -218,6 +232,7 @@ Mitteilungen
 1 Das Amt für Freiheitsentzug und Betreuung meldet dem Regierungsstatthalteramt unverzüglich
 
 Vorkommnisse, die den Abbruch der besonderen Vollzugsform nach sich ziehen können.
+
 2 Das Regierungsstatthalteramt meldet dem Amt für Freiheitsentzug und Betreuung den Abbruch der
 
 besonderen Vollzugsform.
@@ -227,7 +242,6 @@ Unterbrechung des Vollzugs
 
 Betreuung darf den Vollzug der besonderen Vollzugsform des Electronic Monitoring nur aus wichtigen
 Gründen unterbrechen. [Fassung vom 18. 12. 2002]
-
 2 Als wichtige Gründe gelten ausserordentliche persönliche, familiäre oder durch die Arbeit, Ausbildung
 
 oder Beschäftigung bedingte Gründe.
@@ -260,7 +274,8 @@ Art. 17
 Inkrafttreten, Geltungsdauer
 1 Diese Verordnung tritt auf den 1. September 1999 in Kraft und gilt bis zum Ablauf des vom
 
-Eidgenössischen Justiz- und Polizeidepartement bewilligten Modellversuchs.
+Eidgenössischen Justiz- und Polizeidepartement bewilligten Modellversuchs beziehungsweise
+anschliessend des vom Bundesrat bewilligten Versuchsbetriebs. [Fassung vom 16. 4. 2008]
 2 Sie ist auch auf Freiheitsstrafen im Sinne von Artikel 1 anwendbar, welche vor dem Inkrafttreten
 
 ausgesprochen wurden und noch nicht oder nicht ganz vollzogen sind.
@@ -273,6 +288,7 @@ Anhang
 BAG 99–55, in Kraft am 1. 9. 1999
 Änderungen
 18.12.2002 V
+
 BAG 03–13, in Kraft am 1. 9. 2002
 II.
 Übergangsbestimmung
@@ -283,9 +299,16 @@ BAG 06–11, in Kraft am 1. 9. 2005
 II.
 Übergangsbestimmung
 Diese Änderung ist auch auf Freiheitsstrafen im Sinne von Artikel 2 Absatz 1 anwendbar, welche vor deren
-
 Inkrafttreten ausgesprochen worden und noch nicht oder nicht ganz vollzogen sind.
 Inkrafttreten
 1. Diese Änderung tritt rückwirkend auf den 1. September 2005 in Kraft.
 2. Sie gilt bis zum Inkrafttreten des revidierten Allgemeinen Teils des Strafgesetzbuches (Änderung
 des Strafgesetzbuches vom 13. Dezember 2002), längstens aber bis zum 31. August 2008.
+16.4.2008 V
+BAG 08–53, in Kraft am 1. 1. 2008
+Übergangsbestimmungen
+1. Diese Änderung ist auch auf Freiheitsstrafen im Sinne von Artikel 2 Absatz 1 anwendbar, die vor
+deren Inkrafttreten ausgesprochen worden und noch nicht oder nicht ganz vollzogen sind.
+2. Beim Vollzug von Freiheitsstrafen in der Form des Electronic Monitoring gemäss Artikel 2 Absatz
+1 Buchstabe a, die vor dem 31. Dezember 2006 ausgesprochen worden sind, kann ein Teil der
+Strafverbüssung von maximal 360 Stunden in der Form der gemeinnützigen Arbeit erfolgen.
