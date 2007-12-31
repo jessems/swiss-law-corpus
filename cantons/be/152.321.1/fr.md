@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.321.1"
 title: "Verordnung über die Obliegenheiten der Regierungsstatthalter"
 lang: "fr"
-version: "2002-10-01"
-source: "https://www.lexfind.ch/tolv/126448/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/126456/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22617"
 format: "pdf"
 ---
@@ -15,8 +15,8 @@ format: "pdf"
 Ordonnance
 concernant les attributions des préfets
 Le Conseil-exécutif du canton de Berne,
-en application de l'article 18, 2 e alinéa, de la loi du 3 septembre 1939 concernant les préfets [Abrogée par
-L du 16. 3. 1995 sur les préfets et les préfètes; RSB 152.321] ,
+en application de l'article 18, 2e alinéa, de la loi du 3 septembre 1939 concernant les préfets [Abrogée par
+L du 16. 3. 1995 sur les préfets et les préfètes; RSB 152.321],
 arrête:
 I. Dispositions générales
 Article premier
@@ -27,27 +27,28 @@ Représentation du pouvoir administratif
 dernier et les communes.
 Art. 2
 Paix publique, ordre et sécurité
-1 Le préfet se renseigne par l'intermédiaire des organes de police cantonaux et communaux sur les faits
+1 Le préfet se renseigne par l'intermédiaire des organes de police du canton et des communes [Teneur du
 
-qui sont de nature à troubler la paix publique, ainsi que l'ordre et la sécurité dans le district. Le secret des
-enquêtes judiciaires est réservé; en pareil cas il s'adresse directement au juge s'il a besoin d'informations
-déterminées.
+17. 10. 2007] sur les faits qui sont de nature à troubler la paix publique, ainsi que l'ordre et la sécurité dans
+
+le district. Le secret des enquêtes judiciaires est réservé; en pareil cas il s'adresse directement au juge s'il
+a besoin d'informations déterminées.
 2 Lorsqu'il y a lieu de prendre des mesures en vue de mettre fin à une situation troublant ou
 
-compromettant la paix publique, l'ordre ou la sécurité, le préfet donne les instructions voulues à la police
-cantonale et communale. Si l'intervention de forces de police plus importantes se révèle nécessaire, il
-prend contact avec le commandement de la police cantonale et renseigne le président du Conseil-exécutif
-(art. 13 de la loi).
+compromettant la paix publique, l'ordre ou la sécurité, le préfet donne les instructions voulues aux organes
+de police du canton et des communes [Teneur du 17. 10. 2007] . Si l'intervention de forces de police plus
+importantes se révèle nécessaire, il prend contact avec le commandement de la police cantonale et
+renseigne le président du Conseil-exécutif (art. 13 de la loi).
 Art. 3
 Conseils aux administrés
-1 Le préfet se tient, par ses conseils, à la disposition de la population (art. 18, 1 er al., de la loi).
+1 Le préfet se tient, par ses conseils, à la disposition de la population (art. 18, 1er al., de la loi).
 2 Il veille toutefois à ne pas empiéter sur les attributions d'autres autorités et à ne rien faire qui soit
 
 contraire aux obligations qui lui incombent en tant qu'organe de la juridiction administrative.
 3 Il s'interdit en particulier, dans les procédures administratives, de recevoir séparément les parties pour
 
 conférer avec elles sur l'objet du litige (art. 6 de la loi sur la justice administrative [Abrogée, actuellement L
-du 23. 5. 1989 sur la procédure et la juridiction administratives; RSB 155.21] ).
+du 23. 5. 1989 sur la procédure et la juridiction administratives; RSB 155.21]).
 Art. 4
 Rapport d'activité
 1 Le préfet adresse en deux exemplaires à la Direction de la justice, des affaires communales et des
@@ -58,31 +59,37 @@ affaires ecclésiastiques [Teneur du 10. 11. 1993] , jusqu'à fin février, son 
 
 générales qu'il a pu faire. Il signale les imperfections constatées, les complications inutiles, de même que
 tout autre fait prêtant à critique; il suggère les mesures propres à y remédier.
-3 Demeure réservée l'obligation d'informer prévue aux articles 10, 2 e alinéa, et 13, 3 e alinéa, de la loi.
+3 Demeure réservée l'obligation d'informer prévue aux articles 10, 2e alinéa, et 13, 3e alinéa, de la loi.
 
 II. Devoirs de surveillance
 Art. 5
-Administration des communes
 
+Administration des communes
 Le préfet exerce la surveillance immédiate sur les administrations communales de son district,
 a
-
-b
-c
-
-d
-e
 
 en procédant à des inspections périodiques (art. 11 de l'ordonnance du 5 avril 1938 concernant
 les règlements communaux et la haute surveillance de l'Etat sur l'administration communale
 [Abrogée, actuellement O du 16. 12. 1998 sur les communes; RSB 170.111] );
+
+b
+
 dans ses rapports officiels avec les communes;
+
+c
+
 en examinant les règlements communaux et en préavisant les décisions communales qui
 nécessitent la sanction du Conseil-exécutif (art. 57 de la loi sur l'organisation communale
 [Abrogée, actuellement L du 16. 3. 1998 sur les communes; RSB 170.11] ; art. 5 ss. de l'ordonnance
 du 5 avril 1938);
+
+d
+
 en apurant les comptes communaux (art. 58 de la loi sur l'organisation communale [Abrogée,
-actuellement L du 16. 3. 1998 sur les communes; RSB 170.11] );
+actuellement L du 16. 3. 1998 sur les communes; RSB 170.11]);
+
+e
+
 en statuant sur les plaintes en matière communale (art. 63 ss. de la loi sur l'organisation
 communale [Abrogée, actuellement L du 16. 3. 1998 sur les communes; RSB 170.11] ).
 
@@ -94,15 +101,15 @@ dispositions légales ou réglementaires ou que des irrégularités se sont prod
 communale, il prend les mesures propres à y remédier. S'il n'en a pas la compétence, il prend les mesures
 provisoires voulues et soumet le cas à la Direction de la justice, des affaires communales et des affaires
 ecclésiastiques [Teneur du 10. 11. 1993] (art. 60 de la loi sur l'organisation communale [Abrogée,
-actuellement L du 16. 3. 1998 sur les communes; RSB 170.11] ; art. 12 de la loi concernant les préfets).
-2 Demeurent réservées les obligations de surveillance incombant au préfet en vertu de dispositions légales
+actuellement L du 16. 3. 1998 sur les communes; RSB 170.11]; art. 12 de la loi concernant les préfets).
+2 Demeurent réservées les obligations de surveillance incombant au préfet en vertu de dispositions
 
-spéciales (état civil, service du feu, prisons de district, archives de district, cours d'eau etc.).
+légales spéciales (état civil, service du feu, prisons de district, archives de district, cours d'eau etc.).
 III. Procédure administrative
 Art. 7
 Décisions administratives
-Le préfet édicte des ordonnances, prend les mesures qui s'imposent et accorde des autorisations dans les
-limites de ses attributions légales.
+Le préfet édicte des ordonnances, prend les mesures qui s'imposent et accorde des autorisations dans
+les limites de ses attributions légales.
 Art. 8
 Procédure
 1 La procédure doit être conduite d'une manière pratique, simple et rapide.
@@ -121,16 +128,16 @@ en est informée, et il lui est imparti un délai pour fournir ses observations;
 dossier à l'autorité compétente.
 2 Si le plaignant a demandé l'effet suspensif ou si pareille mesure s'impose, le préfet transmet le dossier
 
-sans délai au président du Conseil-exécutif (art. 11, 2 e al., de la loi concernant les préfets).
+sans délai au président du Conseil-exécutif (art. 11, 2e al., de la loi concernant les préfets).
 3 Il y joint son propre rapport, si pareil mode de procéder permet de mieux établir les faits.
 
 Art. 10
 Reprise en considération
 La reprise en considération d'une décision est admise lorsque des raisons importantes la justifient;
+
 demeurent réservées les dispositions légales contraires. L'annulation d'une décision donnant naissance à
 des droits subjectifs n'est admise que si le bénéficiaire y consent ou si la décision a été obtenue grâce à
 des indications inexactes.
-
 Art. 11
 Interdiction
 1 Lorsqu'une personne demande sa propre interdiction ou que l'autorité tutélaire en fait la proposition, le
@@ -146,9 +153,10 @@ président du tribunal, à l'intention du tribunal de district.
 
 l'intéressé, son domicile, ainsi que la disposition légale appliquée. Elle mentionnera, si l'interdit le
 demande, qu'il s'agit d'une interdiction volontaire.
-5 Le préfet communique en outre l'interdiction et la levée de l'interdiction d'adultes à l'office de l'état civil du
+5 Le préfet communique en outre l'interdiction et la levée de l'interdiction d'adultes à l'office de l'état civil
 
-lieu d'origine (art. 132, ch. 4, de l'ordonnance du 1 er juin 1953 sur le service de l'état civil [RS 211.112.1] ).
+du lieu d'origine (art. 132, ch. 4, de l'ordonnance du 1er juin 1953 sur le service de l'état civil [RS
+211.112.1]).
 Art. 12
 Rapport et compte de tutelle
 Le compte du tuteur et son rapport sur la situation personnelle du pupille sont soumis à l'apuration du
@@ -158,8 +166,8 @@ Art. 13
 Procédure
 La procédure en matière de litiges de droit administratif est régie par les prescriptions de la loi (art. 16 et
 suivants de la loi sur la justice administrative [Abrogée, actuellement L du 23. 5. 1989 sur la procédure et la
-juridiction administratives; RSB 155.21] , art. 66 de la loi sur l'organisation communale [Abrogée, actuellement
-L du 16. 3. 1998 sur les communes; RSB 170.11] , etc.).
+juridiction administratives; RSB 155.21], art. 66 de la loi sur l'organisation communale [Abrogée, actuellement
+L du 16. 3. 1998 sur les communes; RSB 170.11], etc.).
 V. Dossiers et frais
 Art. 14
 Dossiers
@@ -170,13 +178,13 @@ administratif, avec un compte de frais le concernant.
 2 Le préfet veillera à ce que les pièces soient timbrées conformément aux prescriptions en vigueur (loi du
 
 2 mai 1880 sur le timbre [Abrogée par la modification du 6. 2. 1980 de la loi sur les impôts directs de l'Etat et des
-communes; RSB 661.11] ).
+communes; RSB 661.11]).
 Art. 15
 Emoluments et débours
 1 Dans l'accomplissement des devoirs de sa charge, le préfet perçoit les émoluments conformes au tarif
 
-(tarif du 1 er mars 1927 des émoluments des préfectures [Abrogé, actuellement O du 22. 2. 1995 fixant les
-émoluments de l'administration cantonale; RSB 154.21] , tarifs spéciaux).
+(tarif du 1er mars 1927 des émoluments des préfectures [Abrogé, actuellement O du 22. 2. 1995 fixant les
+émoluments de l'administration cantonale; RSB 154.21], tarifs spéciaux).
 2 Les frais sont mis à la charge de la personne débitrice des émoluments; en cas de franchise
 
 d'émolument, à la charge de celui qui les a provoqués.
@@ -190,7 +198,6 @@ litiges de droit administratif.
 2 Dans les litiges déclarés francs d'émoluments, les frais sont perçus auprès de la partie succombante; si
 
 la procédure est gratuite en vertu de la loi, ils sont supportés par l'Etat.
-
 Art. 17
 Encaissement, élimination
 1 Si les frais ne sont pas payés, le préfet transmet le dossier à la recette de district pour encaissement.
@@ -201,20 +208,20 @@ ensuite transmis à la Direction de la justice, des affaires communales et des a
 [Teneur du 10. 11. 1993] pour approbation et en vue du remboursement des débours.
 Art. 18
 Entraide judiciaire
-1 L'entraide judiciaire est gratuite à l'intention d'autres autorités administratives ou de justice administrative
+1 L'entraide judiciaire est gratuite à l'intention d'autres autorités administratives ou de justice
 
-du canton. Les débours seront indiqués à l'autorité requérante; celle-ci les portera au compte de ses frais
-avec les émoluments éventuels.
+administrative du canton. Les débours seront indiqués à l'autorité requérante; celle-ci les portera au
+compte de ses frais avec les émoluments éventuels.
 2 On n'exigera des autorités d'autres cantons que le remboursement des frais; demeurent réservées les
 
 instructions contraires du Conseil-exécutif pour le cas où le canton en cause n'userait pas de réciprocité.
 VI. Exécution
 Art. 19
 Disposition d'exécution
-1 Le préfet exécute ses propres décisions et jugements dès qu'ils sont exécutoires. Il exécute les décisions
+1 Le préfet exécute ses propres décisions et jugements dès qu'ils sont exécutoires. Il exécute les
 
-et jugements d'autorités administratives ou de justice administrative auxquelles il est subordonné, dès qu'il
-en est requis par ces dernières.
+décisions et jugements d'autorités administratives ou de justice administrative auxquelles il est
+subordonné, dès qu'il en est requis par ces dernières.
 2 Si l'attitude de la personne en cause ne réunit pas déjà les éléments d'un acte punissable, le préfet
 
 recourt à la commination prévue à l'article 292 du Code pénal suisse [RS 311.0] (insoumission à une
@@ -223,7 +230,7 @@ l'ordonnance d'exécution de la décision.
 3 Le préfet prend les mesures d'exécution qu'il juge les plus appropriées. Ordinairement, l'exécution par
 
 des tiers, faisant suite à une sommation infructueuse, s'opère aux frais de l'intéressé. Ceux-ci sont
-encaissés, conformément au 5 e alinéa par la voie de la poursuite.
+encaissés, conformément au 5e alinéa par la voie de la poursuite.
 4 Si l'exécution par des tiers n'est pas possible ou pas réalisable, le préfet recourt à des mesures de
 
 coercition, en évitant toute rigueur ou toute application inutile de la force. Le recours à la contrainte
@@ -238,18 +245,22 @@ Art. 20
 ... [Abrogé le 26. 6. 2002]
 Art. 21
 Entrée en vigueur
-1 La présente ordonnance entrera en vigueur au 1 er janvier 1956.
+1 La présente ordonnance entrera en vigueur au 1er janvier 1956.
 2 Elle abrogera à cette date la circulaire du 13 décembre 1939 concernant l'introduction de la loi
 
 concernant les préfets.
 Berne, 23 décembre 1955
+
 Au nom du Conseil-exécutif,
 le président: Gafner
 le chancelier: Schneider
 Appendice
-23. 12. 1955 O BL 1955/100; en vigueur dès le 1. 1. 1956
-
+23.12.1955 O
+BL 1955/100; en vigueur dès le 1. 1. 1956
 Modifications
-10. 11. 1993 O BL 1993/725; en vigueur dès le 1. 1. 1994
-26. 6. 2002 O ROB 02–47 (art. 18); O sur le Comité directeur des préfets et des préfètes; en vigueur dès
-le 1. 10. 2002
+10.11.1993 O
+BL 1993/725; en vigueur dès le 1. 1. 1994
+26.6.2002 O
+ROB 02–47 (art. 18); O sur le Comité directeur des préfets et des préfètes; en vigueur dès le 1. 10. 2002
+17.10.2007 O
+ROB 07–107 (art. 17); O sur la police (OPol); en vigueur dès le 1. 1. 2008

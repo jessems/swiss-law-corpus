@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.321.1"
 title: "Verordnung über die Obliegenheiten der Regierungsstatthalter"
 lang: "de"
-version: "2002-10-01"
-source: "https://www.lexfind.ch/tolv/126448/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/126456/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22617"
 format: "pdf"
 ---
@@ -28,18 +28,20 @@ Vertretung der administrativen Gewalt
 diesem und den Gemeinden.
 Art. 2
 Öffentliche Ruhe, Ordnung und Sicherheit
-1 Der Regierungsstatthalter lässt sich durch die Polizeiorgane des Staates und der Gemeinden über
+1 Der Regierungsstatthalter lässt sich durch die Polizeiorgane des Kantons und der Gemeinden [Fassung
 
-Vorkommnisse, die geeignet sind, die öffentliche Ruhe, Ordnung und Sicherheit im Amtsbezirk zu stören,
-orientieren. Vorbehalten bleibt die Geheimhaltung gerichtlicher Voruntersuchungen; der
-Regierungsstatthalter wendet sich in diesen Fällen unmittelbar an den Richter, soweit er bestimmter
+vom 17. 10. 2007] über Vorkommnisse, die geeignet sind, die öffentliche Ruhe, Ordnung und Sicherheit im
+
+Amtsbezirk zu stören, orientieren. Vorbehalten bleibt die Geheimhaltung gerichtlicher Voruntersuchungen;
+der Regierungsstatthalter wendet sich in diesen Fällen unmittelbar an den Richter, soweit er bestimmter
 Auskünfte bedarf.
 2 Müssen Massnahmen zur Beseitigung oder Verhinderung von Störungen oder Gefährdungen der
 
-öffentlichen Ruhe, Ordnung und Sicherheit getroffen werden, so erteilt der Regierungsstatthalter der
-Staats- und Ortspolizei seines Amtsbezirkes die nach den Umständen erforderlichen Weisungen.
-Erscheint der Einsatz stärkerer Polizeikräfte nötig, so setzt er sich mit dem kantonalen Polizeikommando
-in Verbindung; gleichzeitig hat er den Regierungspräsidenten zu benachrichtigen (Art. 13 RStG).
+öffentlichen Ruhe, Ordnung und Sicherheit getroffen werden, so erteilt der Regierungsstatthalter den
+Polizeiorganen des Kantons und der Gemeinden [Fassung vom 17. 10. 2007] seines Amtsbezirkes die nach
+den Umständen erforderlichen Weisungen. Erscheint der Einsatz stärkerer Polizeikräfte nötig, so setzt er
+sich mit dem kantonalen Polizeikommando in Verbindung; gleichzeitig hat er den Regierungspräsidenten
+zu benachrichtigen (Art. 13 RStG).
 Art. 3
 Beratung der Bevölkerung
 1 Der Regierungsstatthalter steht der Bevölkerung mit seinem Rat zur Seite (Art. 18 Abs. 1 RStG).
@@ -49,7 +51,7 @@ seinen Obliegenheiten als Organ der Verwaltungsrechtspflege in Konflikt gerät.
 3 In Verwaltungsstreitsachen hat er einseitige Besuche der Parteien zur Besprechung der Streitsache
 
 (sogenanntes Berichten) abzulehnen (Art. 6 VRPG [Aufgehoben, jetzt G vom 23. 5. 1989 über die
-Verwaltungsrechtspflege; BSG 155.21] ).
+Verwaltungsrechtspflege; BSG 155.21]).
 Art. 4
 Tätigkeitsbericht
 1 Der Regierungsstatthalter hat seinen jährlichen Tätigkeitsbericht jeweils bis Ende Februar des folgenden
@@ -63,8 +65,8 @@ hinzuweisen in Verbindung mit allfälligen Vorschlägen zur Abhilfe.
 3 Vorbehalten bleibt die Meldepflicht gemäss Artikel 10 Absatz 2 und 13 Absatz 3 des Gesetzes.
 
 II. Aufsichtspflichten
-Art. 5
 
+Art. 5
 Gemeindeverwaltungen
 1 Der Regierungsstatthalter führt die unmittelbare Aufsicht über die Gemeindeverwaltungen seines
 
@@ -73,24 +75,30 @@ Amtsbezirkes.
 
 a
 
-b
-c
-
-d
-e
-
 durch periodische Inspektionen (Art. 11 V vom 5. April 1938 über die Gemeindereglemente und
 die staatliche Oberaufsicht über die Gemeindeverwaltung [Aufgehoben, jetzt Gemeindeverordnung
-vom 16. 12. 1998; BSG 170.111] );
+vom 16. 12. 1998; BSG 170.111]);
+
+b
+
 im amtlichen Verkehr mit den Gemeinden;
+
+c
+
 bei der Prüfung von Gemeindereglementen und bei der Begutachtung von
 Gemeindebeschlüssen, die der Genehmigung durch den Regierungsrat bedürfen (Art. 57
 Gemeindegesetz [Aufgehoben, jetzt Gemeindegesetz vom 16. 3. 1998; BSG 170.11] ; Art. 5 ff. V vom
 5. April 1938 [Aufgehoben, jetzt Gemeindeverordnung vom 16. 12. 1998; BSG 170.111] );
+
+d
+
 bei der Passation der Gemeinderechnungen (Art. 58 Gemeindegesetz [Aufgehoben, jetzt
-Gemeindegesetz vom 16. 3. 1998; BSG 170.11] );
+Gemeindegesetz vom 16. 3. 1998; BSG 170.11]);
+
+e
+
 bei der Beurteilung von Gemeindebeschwerden (Art. 63 ff. Gemeindegesetz [Aufgehoben, jetzt
-Gemeindegesetz vom 16. 3. 1998; BSG 170.11] ).
+Gemeindegesetz vom 16. 3. 1998; BSG 170.11]).
 
 Art. 6
 Feststellung von Unregelmässigkeiten
@@ -130,10 +138,10 @@ alsdann übermittelt der Regierungsstatthalter die Akten der zuständigen Behör
 
 Regierungsstatthalter die Beschwerde mit den Akten unverzüglich an den Regierungspräsidenten weiter
 (Art. 11 Abs. 2 RStG).
+
 3 Wenn es der Abklärung des Sachverhaltes dient, fügt der Regierungsstatthalter einen eigenen Bericht
 
 bei.
-
 Art. 10
 Wiedererwägung
 Der Regierungsstatthalter kann aus triftigen Gründen seine Verfügung in Wiedererwägung ziehen;
@@ -153,14 +161,14 @@ gesetzliche Gründe vorhanden sind. Ist die entmündigende Person urteilsunfähi
 der Bevormundung, so werden die Akten dem Gerichtspräsidenten zuhanden des Amtsgerichts
 überwiesen.
 3 Die Entmündigungsgründe sind in der Verfügung anzuführen.
-4 Die Veröffentlichung der Entmündigung hat die notwendigen Personalangaben, den Wohnort und die der
+4 Die Veröffentlichung der Entmündigung hat die notwendigen Personalangaben, den Wohnort und die
 
-Verfügung zugrunde liegende Gesetzesvorschrift zu enthalten; auf Wunsch ist beizufügen, dass die
+der Verfügung zugrunde liegende Gesetzesvorschrift zu enthalten; auf Wunsch ist beizufügen, dass die
 Entmündigung auf eigenes Begehren ausgesprochen wurde.
-5 Der Regierungsstatthalter meldet ferner Anordnung auf Aufhebung der Vormundschaft über Erwachsene
+5 Der Regierungsstatthalter meldet ferner Anordnung auf Aufhebung der Vormundschaft über
 
-an das Zivilstandsamt des Heimatortes (Art. 132 Ziff. 4 V vom 1. Juni 1953 über das Zivilstandswesen [SR
-211.112.1] ).
+Erwachsene an das Zivilstandsamt des Heimatortes (Art. 132 Ziff. 4 V vom 1. Juni 1953 über das
+Zivilstandswesen [SR 211.112.1]).
 Art. 12
 Vormundschaftsbericht und Rechnungsablage
 Der Passation durch den Regierungsstatthalter unterliegen der Bericht über die persönlichen Verhältnisse
@@ -168,30 +176,30 @@ des Mündels und die Rechnung des Vormundes.
 IV. Verwaltungsrechtspflege
 Art. 13
 Verfahren
-Das Verfahren in Verwaltungsrechtsstreitigkeiten richtet sich nach den Vorschriften der Gesetze (Art. 16 ff.
-VRPG [Aufgehoben, jetzt G vom 23. 5. 1989 über die Verwaltungsrechtspflege; BSG 155.21] ; Art. 66
+Das Verfahren in Verwaltungsrechtsstreitigkeiten richtet sich nach den Vorschriften der Gesetze (Art. 16
+ff. VRPG [Aufgehoben, jetzt G vom 23. 5. 1989 über die Verwaltungsrechtspflege; BSG 155.21] ; Art. 66
 Gemeindegesetz [Aufgehoben, jetzt Gemeindegesetz vom 16. 3. 1998; BSG 170.11] usw.).
 V. Akten und Kosten
 Art. 14
 Aktenführung
-1 In Verwaltungssachen sind mehrseitige Akten ordnungsgemäss zusammenzufassen und gegebenenfalls
+1 In Verwaltungssachen sind mehrseitige Akten ordnungsgemäss zusammenzufassen und
 
-mit einem Kostenverzeichnis zu versehen. In Verwaltungsrechtsstreitigkeiten ist in allen Fällen ein
-amtliches Aktenheft anzulegen und eine Kostenrechnung zu führen.
+gegebenenfalls mit einem Kostenverzeichnis zu versehen. In Verwaltungsrechtsstreitigkeiten ist in allen
+Fällen ein amtliches Aktenheft anzulegen und eine Kostenrechnung zu führen.
 2 Der Regierungsstatthalter hat dafür zu sorgen, dass die Akten gemäss den geltenden Vorschriften
 
 gestempelt werden (Gesetz vom 2. Mai 1880 über die Stempelabgabe [Aufgehoben durch Änderung vom 6.
-2. 1980 des Steuergesetzes; BSG 661.11] ).
+2. 1980 des Steuergesetzes; BSG 661.11]).
 Art. 15
 Gebühren und Auslagen
-1 Der Regierungsstatthalter bezieht für seine Verrichtungen die tarifmässigen Gebühren (Tarif vom 1. März
+1 Der Regierungsstatthalter bezieht für seine Verrichtungen die tarifmässigen Gebühren (Tarif vom 1.
 
-1927 betreffend die Gebühren der Regierungsstatthalterämter [Aufgehoben jetzt V vom 22. 2. 1995 über die
-Gebühren der Kantonsverwaltung; BSG 154.21] und Spezialtarife).
+März 1927 betreffend die Gebühren der Regierungsstatthalterämter [Aufgehoben jetzt V vom 22. 2. 1995
+über die Gebühren der Kantonsverwaltung; BSG 154.21] und Spezialtarife).
+
 2 Die Auslagen sind dem Gebührenpflichtigen, in gebührenfreien Fällen demjenigen, der sie veranlasst
 
 hat, aufzuerlegen.
-
 Art. 16
 Kostenauflage in Verwaltungsrechtsstreitigkeiten
 1 Für die Kostenauflage in Verwaltungsrechtsstreitigkeiten machen die Artikel 39 und 40 VRPG
@@ -203,9 +211,9 @@ beziehen; ist das Verfahren nach Gesetz kostenlos, so trägt sie der Staat.
 Art. 17
 Kosteninkasso und Abschreibung
 1 Werden die Kosten nicht bezahlt, so werden die Akten der Amtsschaffnerei zum Inkasso überwiesen.
-2 Ist der Kostenpflichtige offenkundig nicht in der Lage, die Kosten zu bezahlen, so dürfen sie durch Verbal
+2 Ist der Kostenpflichtige offenkundig nicht in der Lage, die Kosten zu bezahlen, so dürfen sie durch
 
-mit kurzer Begründung in den Akten abgeschrieben werden; die Akten sind alsdann der Justiz-,
+Verbal mit kurzer Begründung in den Akten abgeschrieben werden; die Akten sind alsdann der Justiz-,
 Gemeinde- und Kirchendirektion zur Genehmigung und zum Ersatz der Auslagen zu übermitteln.
 Art. 18
 Rechtshilfegesuche
@@ -237,27 +245,32 @@ Schuldbetreibung eingetrieben.
 
 Zwangsmassnahmen. Unnötige Gewaltanwendung oder Härte sind zu vermeiden; indirekter Zwang ist
 unstatthaft.
-5 Vorbehalten bleiben die Vollstreckungsvorschriften in Sondergesetzen sowie die Bestimmungen über die
+5 Vorbehalten bleiben die Vollstreckungsvorschriften in Sondergesetzen sowie die Bestimmungen über
 
-Vollstreckung von Ansprüchen auf Geldzahlung oder Sicherheitsleistung (Art. 37 VRPG [Aufgehoben, jetzt
-G vom 23. 5. 1989 über die Verwaltungsrechtspflege; BSG 155.21] ).
+die Vollstreckung von Ansprüchen auf Geldzahlung oder Sicherheitsleistung (Art. 37 VRPG [Aufgehoben,
+jetzt G vom 23. 5. 1989 über die Verwaltungsrechtspflege; BSG 155.21]).
 VII. Schlussbestimmungen
 Art. 20
 ... [Aufgehoben am 26. 6. 2002]
 Art. 21
 Inkrafttreten
 1 Diese Verordnung tritt am 1. Januar 1956 in Kraft.
+
 2 Auf diesen Zeitpunkt wird das Kreisschreiben vom 13. Dezember 1939 betreffend die Einführung des
 
 Gesetzes über die Regierungsstatthalter aufgehoben.
 Bern, 23. Dezember 1955
-
 Im Namen des Regierungsrates
 Der Präsident: Gafner
 Der Staatsschreiber: Schneider
 Anhang
-23. 12. 1955 V GS 1955/106, in Kraft am 1. 1. 1956
+23.12.1955 V
+GS 1955/106, in Kraft am 1. 1. 1956
 Änderungen
-10. 11. 1993 V GS 1993/682, in Kraft am 1. 1. 1994
-26. 6. 2002 V über die Geschäftsleitung der Regierungstatthalterinnen und Regierungsstatthalter, BAG
-02–47 (Art. 18), in Kraft am 1. 10. 2002
+10.11.1993 V
+GS 1993/682, in Kraft am 1. 1. 1994
+26.6.2002 V
+über die Geschäftsleitung der Regierungstatthalterinnen und Regierungsstatthalter, BAG 02–47 (Art. 18),
+in Kraft am 1. 10. 2002
+17.10.2007 V
+Polizeiverordnung, BAG 07–107 (Art. 17), in Kraft am 1. 1. 2008
