@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "731.0.21"
 title: "Verordnung betreffend die Richtlinien für die Gewährung von Beiträgen an die Kosten der Feuerschutz- und Feuerbekämpfungsmassnahmen"
 lang: "fr"
-version: "2007-03-01"
-source: "https://www.lexfind.ch/tolv/21310/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/21312/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4863"
 format: "pdf"
 ---
@@ -14,8 +14,8 @@ Règlement
 du 29 décembre 1967
 
 sur les normes d’octroi de subsides pour dépenses
-concernant les mesures de prévention et de défense
-contre l’incendie
+concernant les mesures de prévention et de défense contre
+l’incendie
 
 Le Conseil d’Etat du canton de Fribourg
 Vu les articles 14 et 84 de la loi sur l’assurance des bâtiments contre
@@ -37,8 +37,11 @@ dépenses à fin de constitution du capital nécessaire pour l’exécution des
 travaux, les jetons de présence, les indemnités des autorités communales,
 les frais d’administration et des fêtes d’inauguration, etc.
 Art. 2
+
 Demande de subside
+
 1 Toute demande de subside doit être présentée par écrit à l’Etablissement
+
 cantonal d’assurance des bâtiments (ci-après : l’Etablissement) avant le
 commencement des travaux ou l’achat d’engins, de matériel et
 d’équipements.
@@ -63,8 +66,11 @@ maître de l’œuvre pourrait obtenir d’autre part.
 4 Les subventions sont calculées sur le surplus des dépenses afférentes au
 service de défense contre l’incendie.
 Art. 4
+
 Paiement du subside
+
 1 Le paiement du subside n’intervient qu’après exécution des travaux ou
+
 achat d’engins, de matériel et d’équipements, sur présentation des factures
 et comptes et après reconnaissance faite par les organes compétents.
 2 Il s’effectuera sur la base de la dépense réelle, pour autant que celle-ci
@@ -78,16 +84,16 @@ l’Etablissement et admis par lui.
 subvention.
 5 Le subside sera refusé si les conditions d’octroi de la subvention ne sont
 pas respectées.
+
 Art. 5
 Reconnaissance par l’Etablissement
-L’Etablissement est compétent pour procéder à la reconnaissance des
+1 L’Etablissement est compétent pour procéder à la reconnaissance des
 travaux, à l’expertise d’installations de défense contre l’incendie, d’engins
 et de matériel.
 2 Il peut aussi faire appel à des experts n’appartenant pas à l’Etablissement.
 3 Il peut exiger la modification d’installations ou de travaux non conformes
 au projet approuvé ainsi que la réparation de toutes malfaçons constatées.
 Ces frais ne seront pas subventionnés.
-1
 
 2
 
@@ -152,9 +158,13 @@ Vanne-incendie du réservoir
 L’Etablissement peut exiger que la réserve-incendie soit libérée au moyen
 d’une vanne spéciale, commandée à distance.
 Art. 13
+
 Conduites d’eau
+
 1 Les matériaux admis pour les conduites d’eau sont la fonte et l’éternit.
-2 Les conduites en acier ou en matières synthétiques ne sont admises
+2
+
+Les conduites en acier ou en matières synthétiques ne sont admises
 qu’exceptionnellement et à des conditions à fixer de cas en cas par
 l’Etablissement.
 3 A l’intérieur des agglomérations, le réseau des conduites doit, en
@@ -198,27 +208,41 @@ l’importance des bâtiments situés dans la zone de protection.
 observée.
 3 Aucun propriétaire ne peut s’opposer à la pose d’hydrantes sur son fonds.
 Art. 16
+
 Modèle des hydrantes
+
 1 Les hydrantes seront du modèle bornes-hydrantes, système Klus, avec
+
 entrée au pied de 100 millimètres et deux orifices de refoulement de 55
 millimètres avec raccords à baïonnettes.
 2 Dans les cas spéciaux, l’Etablissement peut autoriser la pose d’hydrantes
 souterrains.
 Art. 17
+
 Examen des projets
+
 1 L’Etablissement examine les projets par son service technique. Il peut
+
 aussi les faire examiner par des spécialistes étrangers à l’administration de
 l’Etablissement.
 2 L’Etablissement a le droit de prescrire les modifications et les
 compléments jugés nécessaires et de refuser les projets insuffisants.
 Art. 18
+
 Mise en soumission, adjudication
+
 1 Les travaux évalués à 100 000 francs et plus doivent faire l’objet d’une
+
 soumission publique, publiée dans la Feuille officielle du canton.
+
 2 L’ouverture des soumissions doit se faire en présence d’un délégué de
+
 l’Etablissement.
+
 3 Le tableau comparatif des soumissions et les propositions d’adjudication
+
 seront présentés à l’Etablissement.
+
 4 Les travaux ne pourront pas être adjugés sans son accord.
 
 5
@@ -238,8 +262,11 @@ temps que les propositions d’adjudication.
 jour de l’avis d’octroi du subside, faute de quoi la promesse de subvention
 deviendra caduque.
 Art. 20
+
 Adductions d’eau régionales
+
 1 Les projets d’adductions d’eau régionales ont la priorité sur tout autre
+
 projet. Ils doivent être conçus de manière à satisfaire aux besoins futurs de
 toutes les communes associées. De plus, les installations seront
 dimensionnées afin de permettre le raccordement futur d’installations
@@ -249,7 +276,7 @@ joindre à une adduction d’eau régionale si, par la suite, elle décide de cr
 ses propres installations.
 Art. 21
 Obligation de livrer l’eau
-1 Lorsqu’une commune ou un groupement de communes possède une
+Lorsqu’une commune ou un groupement de communes possède une
 installation qui a été surdimensionnée (eau abondante, grande contenance
 des réservoirs, grand calibre des tuyaux, etc.) en vue du raccordement
 ultérieur d’autres communes, elle a l’obligation de céder l’eau en surplus,
@@ -257,6 +284,8 @@ au prix coûtant, à une commune qui en manque.
 2 Elle doit aussi autoriser le raccordement direct, à son réservoir ou à son
 réseau d’eau, d’installations pour une commune voisine à des conditions
 équitables.
+1
+
 Art. 22
 Choix du projet
 1 Lorsque plusieurs solutions sont possibles, l’Etablissement n’admettra de
@@ -325,12 +354,19 @@ dans la dalle-couverture pour la prise d’eau par les pompes.
 4 Les réservoirs ne peuvent pas être alimentés par des eaux usées, des tropplein de fontaine, des drainages, etc.
 5 Les réservoirs-étangs, non couverts, ne sont pas subventionnés.
 Art. 29
+
 Contenance des réservoirs
+
 1 Les réservoirs pour prise directe auront une contenance de 200 m3 au
+
 moins.
+
 2 Dans des cas particuliers, l’Etablissement peut autoriser une contenance
+
 inférieure, lorsqu’une prise d’eau se trouve à proximité.
+
 3 Si plusieurs réservoirs sont construits dans une localité, l’Etablissement
+
 peut aussi accepter, pour chaque réservoir, une contenance réduite, mais
 pas inférieure à 100 m3. Dans ce cas, il peut exiger que les réservoirs
 soient reliés entre eux par une conduite d’au moins 100 millimètres de
@@ -386,13 +422,16 @@ directives édictées par la Fédération suisse des sapeurs-pompiers (FSSP).
 prescriptions du règlement en vigueur sur la police du feu.
 Art. 37
 Demande de subvention
-Tout achat d’engin et de matériel dépassant un montant de 3000 francs
+Tout achat d’engin et de matériel dépassant un montant de 5000 francs
 doit, pour être subventionnable, faire l’objet d’une demande préalable de
 subside. La demande sera accompagnée d’un devis, cas échéant d’un
 prospectus.
 Art. 38
+
 Octroi de la subvention
+
 1 L’octroi d’un subside peut être subordonné à certaines conditions, par
+
 exemple une réorganisation du corps de sapeurs-pompiers, l’organisation
 d’un service spécial, le choix différent d’engin et de matériel.
 2 L’Etablissement n’est pas tenu d’accepter intégralement les devis. Il peut
@@ -411,10 +450,15 @@ d’occasion.
 2 Il en est de même des frais d’entretien, de réparation ou d’achat de pièces
 de rechange.
 Art. 40
+
 Dimension des tuyaux
+
 1 Le diamètre des tuyaux doit être, en règle générale, de 55 millimètres
+
 avec raccords à baïonnette de 55 millimètres.
+
 2 L’Etablissement peut, de cas en cas, autoriser l’achat de tuyaux de 40
+
 millimètres avec raccords à baïonnette de 55 millimètres ou de tuyaux de
 75 millimètres avec raccords à baïonnette de 75 millimètres.
 3 Les tuyaux de tout genre doivent répondre aux prescriptions de la feuille
@@ -426,14 +470,16 @@ d’échelles
 à
 arcs-boutants
 qu’exceptionnellement et de cas en cas.
+Art. 42
 
 n’est
 
 subventionné
 
-Art. 42
 Echelles mécaniques à 2 roues et échelles automobiles
+
 1 Les échelles sont expertisées, avant leur mise en service, par les organes
+
 techniques de l’Etablissement, selon les normes de la FSSP.
 2 Il ne sera pas accordé de subvention pour les échelles qui ne répondent
 pas en tous points aux normes de la FSSP.
@@ -441,8 +487,11 @@ pas en tous points aux normes de la FSSP.
 la FSSP. En cas de doute sur leur stabilité, une expertise doit être
 demandée à l’Etablissement.
 Art. 43
+
 Extincteurs
+
 1 Seuls les extincteurs homologués par l’Association des Etablissements
+
 cantonaux d’assurance contre l’incendie (AEAI) et conformes aux
 «Directives pour les prescriptions sur la police du feu», en l’occurrence
 «Prescriptions d’exécution pour l’examen de la capacité d’extinction des
@@ -533,11 +582,12 @@ contre l’incendie, doit faire l’objet d’une demande préalable de subventi
 La demande sera accompagnée d’un devis détaillé et d’un prospectus.
 Art. 46
 Pompes à moteur
-1 Les pompes à moteur doivent répondre aux normes et aux directives
+Les pompes à moteur doivent répondre aux normes et aux directives
 établies par la FSSP.
 2 L’Etablissement fixera, dans chaque cas, la force du moteur, le débit de
 la pompe et les accessoires nécessaires, en tenant compte des circonstances
 locales. Les raccords des tuyaux d’aspiration seront à pas de vis.
+1
 
 12
 
@@ -557,8 +607,11 @@ avoisinantes sont déjà pourvues d’une pompe à moteur ou si, dans le cadre
 d’une organisation en commun du service de défense contre l’incendie,
 une des communes possède déjà un engin en bon état.
 Art. 48
+
 Révision périodique
+
 1 La révision périodique des pompes à moteur est obligatoire. A cet effet,
+
 un contrat de révision doit être passé avec le fabricant au moment de
 l’achat d’une pompe à moteur ou d’un camion tonne-pompe.
 2 Aucune subvention n’est versée pour les réparations, les pièces de
@@ -606,19 +659,24 @@ règlement en vigueur sur la police du feu relatives aux véhicules à moteur.
 l’Etablissement.
 Art. 54
 Examen du projet
-1 Les projets sont examinés par l’Etablissement qui peut prescrire les
+Les projets sont examinés par l’Etablissement qui peut prescrire les
 aménagements intérieurs et extérieurs et toutes modifications qu’il juge
 nécessaires. Il peut refuser les projets de trop grandes dimensions ou
 insuffisants.
 2 Une installation de séchage, d’entretien et de réparation des courses ne
 peut être prévue qu’avec l’assentiment de l’Etablissement.
+1
+
 Art. 55
 Destination
 Les hangars doivent servir exclusivement au remisage des engins, des
 véhicules et du matériel du service du feu. Tout autre usage est interdit.
 Art. 56
+
 Amélioration d’anciens hangars
+
 1 Les travaux exécutés dans le but de rendre un ancien hangar conforme
+
 aux prescriptions ou en vue de l’agrandir peuvent bénéficier d’une
 subvention.
 2 Les travaux d’entretien et de réparation ne sont pas subventionnés.
@@ -786,13 +844,15 @@ conformément à la loi sur l’aménagement du territoire et les constructions.
 lieux pour examiner la demande de subvention.
 Art. 76
 Construction du mur
-1 Les murs coupe-feu doivent être construits en conformité des
+Les murs coupe-feu doivent être construits en conformité des
 prescriptions du règlement en vigueur sur la police du feu.
 2 La subvention n’est accordée que si le mur coupe-feu s’élève jusqu’au
 faîte du toit.
+1
+
 Art. 77
 Paiement du subside
-1 Le paiement du subside n’intervient qu’après la reconnaissance des
+Le paiement du subside n’intervient qu’après la reconnaissance des
 travaux et sur présentation des factures et comptes. Le détail du métré doit
 être produit.
 2 Le subside est refusé si les travaux ne sont pas exécutés selon les
@@ -803,6 +863,8 @@ construction du mur coupe-feu.
 4 Les parties de construction qui donnent droit à d’autres subventions
 allouées, notamment par le Service de l’agriculture, ne sont pas
 subventionnées par l’Etablissement.
+1
+
 Prescriptions diverses
 Art. 78
 Manœuvres frauduleuses
