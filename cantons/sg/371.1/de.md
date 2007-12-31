@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "371.1"
 title: "Kinderzulagengesetz"
 lang: "de"
-version: "2007-03-01"
-source: "https://www.lexfind.ch/tolv/78811/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/78813/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15835"
 format: "pdf"
 ---
@@ -156,7 +156,7 @@ St.Gallen der ausserkantonalen oder ausländischen Zulagenordnung
 unterstellt werden.
 
 Anspruch
-Art.16.11
+Art. 16. 11
 1
 Wer bei einem Arbeitgeber, welcher der Zulagenordnung untersteht,
 beschäftigt ist, hat Anspruch auf Zulagen.
@@ -187,8 +187,7 @@ Art. 18.
 Anspruch auf Zulagen haben:
 a) im Hauptberuf Selbständigerwerbende, die seit wenigstens einem Jahr
 Wohn- und Geschäftssitz im Kanton St.Gallen haben;
-b) im Nebenberuf Selbständigerwerbende, die:1. seit wenigstens einem Jahr
-Wohn- und Geschäftssitz im Kanton St.Gallen haben;
+b) im Nebenberuf Selbständigerwerbende, die:
 1. seit wenigstens einem Jahr Wohn- und Geschäftssitz im Kanton St.Gallen
 haben;
 2. gleichzeitig als Arbeitnehmer monatlich weniger als 60 Arbeitsstunden
@@ -200,8 +199,7 @@ Fr. 65 000.- im Jahr übersteigt. Bei der Einkommensberechnung werden die
 Zulagen nicht mitgezählt.
 b) Dauer
 Art. 19.
-1
-Der Anspruch auf Zulagen beginnt mit Aufnahme und endet mit Aufgabe
+1 Der Anspruch auf Zulagen beginnt mit Aufnahme und endet mit Aufgabe
 einer selbständigen Tätigkeit nach Art. 18 Abs. 1 dieses Gesetzes.
 Arbeitnehmer ausländischer Arbeitgeber
 Art. 20.
@@ -220,9 +218,10 @@ Anspruch auf Zulagen haben Personen, die Zulagen nach der
 Bundesgesetzgebung über die Familienzulagen in der Landwirtschaft12
 beziehen.
 b) ohne Zulagen nach Bundesrecht
-
 Art. 22.
+
 1
+
 Personen, die keine Zulagen nach der Bundesgesetzgebung über die
 Familienzulagen in der Landwirtschaft13 beziehen, haben Anspruch auf
 Zulagen, wenn sie:
@@ -238,9 +237,11 @@ Zulagenordnung für Arbeitnehmer.
 Der Anspruch entsteht nicht oder erlischt, wenn das steuerbare Einkommen
 Fr. 65 000.- im Jahr übersteigt. Bei der Einkommensberechnung werden die
 Zulagen nicht mitgezählt.
+
 c) Geltendmachung
 Art. 23.
-1 Der Anspruch wird bei der zuständigen AHV-Gemeindezweigstelle geltend
+1
+Der Anspruch wird bei der zuständigen AHV-Gemeindezweigstelle geltend
 gemacht.
 d) Dauer
 Art. 24.
@@ -253,7 +254,8 @@ Für die übrigen Personen beginnt der Anspruch mit Aufnahme und endet
 mit Aufgabe einer selbständigen Tätigkeit nach Art. 22 dieses Gesetzes.
 Massgebende Zulagenordnung
 Art. 25.
-1 Landwirte im Nebenberuf mit Wohnsitz im Kanton St.Gallen, die
+1
+Landwirte im Nebenberuf mit Wohnsitz im Kanton St.Gallen, die
 gleichzeitig Selbständigerwerbende ausserhalb der Landwirtschaft mit
 Geschäftssitz im Kanton St.Gallen sind, bestimmen, welcher Zulagenordnung
 sie sich unterstellen.
@@ -261,7 +263,8 @@ sie sich unterstellen.
 III. Organisation
 Durchführungsstellen
 Art. 26.
-1 Durchführungsstellen sind:
+1
+Durchführungsstellen sind:
 a) für die Zulagenordnung für Arbeitnehmer:
 1. die anerkannten Verbands- und Betriebsfamilienausgleichskassen;
 2. die kantonale Familienausgleichskasse;
@@ -293,10 +296,11 @@ Art. 28.
 1
 Den Verbandsfamilienausgleichskassen gehören die Arbeitgeber an, die
 Mitglieder eines Gründerverbandes sind. Arbeitgeber, die mehreren
-
 Gründerverbänden angehören, bestimmen, welcher
+
 Verbandsfamilienausgleichskasse sie sich anschliessen.
-2 Der kantonalen Familienausgleichskasse treten die Arbeitgeber bei, die
+2
+Der kantonalen Familienausgleichskasse treten die Arbeitgeber bei, die
 keiner anerkannten Verbandsfamilienausgleichskasse angehören und keine
 eigene Betriebsfamilienausgleichskasse führen.
 3
@@ -311,7 +315,8 @@ Art. 29.
 Kantonale Familienausgleichskasse und Familienausgleichskasse für
 Selbständigerwerbende sind öffentlich-rechtliche Anstalten mit eigener
 Rechtspersönlichkeit und Sitz in St.Gallen.
-2 Sie werden von der Sozialversicherungsanstalt des Kantons St.Gallen
+2
+Sie werden von der Sozialversicherungsanstalt des Kantons St.Gallen
 geführt und vergüten dieser die Verwaltungskosten.
 b) Organisation
 Art. 30.
@@ -322,7 +327,8 @@ Familienausgleichskasse für Selbständigerwerbende. Soweit dieses Gesetz
 keine Vorschriften enthält, werden die Bestimmungen des
 Einführungsgesetzes zur Bundesgesetzgebung über die Alters-,
 Hinterlassenen- und Invalidenversicherung17 sachgemäss angewendet.
-2 Der Geschäftsleitung obliegt die unmittelbare Führung der kantonalen
+2
+Der Geschäftsleitung obliegt die unmittelbare Führung der kantonalen
 Familienausgleichskasse und der Familienausgleichskasse für
 Selbständigerwerbende.
 3
@@ -334,7 +340,8 @@ c) genehmigt die Jahresberichte.
 Aufgaben
 a) Verfügungen
 Art. 31.
-1 Die Durchführungsstellen erlassen Verfügungen über:
+1
+Die Durchführungsstellen erlassen Verfügungen über:
 a) Ausrichtung und Höhe der Zulagen;
 b) Erhebung der Beiträge;
 c) Nachforderung und Rückerstattung.
@@ -357,10 +364,10 @@ IV. Finanzierung
 1. Arbeitnehmer
 Beiträge
 Art. 33.
-1 Die Arbeitgeber entrichten Beiträge zur Finanzierung des Mittelbedarfs der
+1
+Die Arbeitgeber entrichten Beiträge zur Finanzierung des Mittelbedarfs der
 Durchführungsstelle. Die Beiträge werden den Arbeitnehmern nicht belastet.
-2
-Der Mittelbedarf ergibt sich aus:
+2 Der Mittelbedarf ergibt sich aus:
 a) Zulagenzahlungen;
 b) Verwaltungskosten der Durchführungsstelle;
 c) Einlagen in die vom zuständigen Organ der Durchführungsstelle
@@ -368,8 +375,8 @@ festzulegende Zulagenreserve;
 d) Abgabe zum Ausgleich der Lasten.
 3
 Das zuständige Organ der Durchführungsstelle setzt den Beitragssatz in
-
 Prozenten der nach den Vorschriften über die eidgenössische Alters- und
+
 Hinterlassenenversicherung19 beitragspflichtigen Lohnsumme fest.
 
 Lastenausgleich
@@ -385,7 +392,8 @@ Alters- und Hinterlassenenversicherung21 beitragspflichtigen Lohnsumme
 nicht.
 b) Ausgleichsbeitrag
 Art. 35.22
-1 Durchführungsstellen der Zulagenordnung für Arbeitnehmer, die eine
+1
+Durchführungsstellen der Zulagenordnung für Arbeitnehmer, die eine
 Mehrbelastung aufweisen, erhalten einen jährlichen Ausgleichsbeitrag.
 2
 Als Mehrbelastung gelten die Aufwendungen der Durchführungsstelle für
@@ -393,14 +401,16 @@ die gesetzlichen Mindestzulagen, soweit sie den Durchschnitt aller
 Durchführungsstellen um 10 Prozent der nach Vorschriften über die
 eidgenössische Alters- und Hinterlassenenversicherung beitragspflichtigen
 Lohnsumme übersteigen.
-3 Ausgleichsbeiträge werden an Durchführungsstellen ausgerichtet, deren
+3
+Ausgleichsbeiträge werden an Durchführungsstellen ausgerichtet, deren
 Vermögen nicht über dem Beitrag der jährlichen Zulagenzahlungen liegt. Der
 Ausgleichsbeitrag ist nicht höher als die Mehrbelastung.
 c) Durchführung
 Art. 36.23
 1 Die Sozialversicherungsanstalt erhebt die Ausgleichsabgaben und richtet die
 Ausgleichsbeiträge gestützt auf die Zahlen des Vorjahres aus.
-2 Deckt der Ertrag aus der Ausgleichsabgabe die Mehrbelastung nicht, wird er
+2
+Deckt der Ertrag aus der Ausgleichsabgabe die Mehrbelastung nicht, wird er
 unter die beitragsberechtigten Durchführungsstellen im Verhältnis ihrer
 Mehrbelastung aufgeteilt.
 Verrechnung
@@ -424,8 +434,7 @@ b) die Durchführungsstellen der Zulagenordnung für Arbeitnehmer Beiträge
 in Prozenten der im Kanton St.Gallen nach den Vorschriften über die
 Alters- und Hinterlassenenversicherung25 beitragspflichtigen
 Lohnsummen. Das zuständige Departement26 legt den Ansatz fest.
-2
-Die Durchführungsstellen der Zulagenordnung für Arbeitnehmer erheben
+2 Die Durchführungsstellen der Zulagenordnung für Arbeitnehmer erheben
 die Beiträge.
 Abrechnung
 Art. 39.
@@ -438,10 +447,11 @@ ausbezahlten Zulagen und die bei ihnen erhobenen Beiträge.
 Beiträge
 a) Landwirte
 Art. 40.
-1 Zur Deckung der Hälfte des Mittelbedarfs der kantonalen
+1
+Zur Deckung der Hälfte des Mittelbedarfs der kantonalen
 Familienausgleichskasse für Zulagenzahlungen an Landwirte und
-
 landwirtschaftliche Arbeitnehmer entrichten:27
+
 a) Landwirte, die nach diesem Gesetz Zulagen beziehen, einen monatlichen
 Beitrag im Ausmass:
 1. einer halben Kinderzulage nach Art. 7 lit. a dieses Gesetzes;
@@ -456,29 +466,28 @@ Jahr übersteigt. Das zuständige Departement29 legt den Ansatz fest.
 
 b) Durchführungsstellen
 Art. 41. 30
-1 Die Durchführungsstellen der Zulagenordnung für Arbeitnehmer decken den
+1
+Die Durchführungsstellen der Zulagenordnung für Arbeitnehmer decken den
 nicht durch Beiträge der Landwirte gedeckten Mittelbedarf durch Beiträge in
 Prozenten der im Kanton St.Gallen nach den Vorschriften über die Alters- und
 Hinterlassenenversicherung31 beitragspflichtigen Lohnsummen.
-2
-Das zuständige Departement32 legt den Ansatz fest.
+2 Das zuständige Departement32 legt den Ansatz fest.
 
 V. Aufsicht und Verfahren
 Aufsicht
 Art. 42.
-1
-Das zuständige Departement33 beaufsichtigt die Verbands- und
+1 Das zuständige Departement33 beaufsichtigt die Verbands- und
 Betriebsfamilienausgleichskassen, die als Durchführungsstellen anerkannt
 sind. Es erlässt die erforderlichen Weisungen.
-2
-Die Verbands- und Betriebsfamilienausgleichskassen:
+2 Die Verbands- und Betriebsfamilienausgleichskassen:
 a) reichen jährlich Jahresrechnung, Jahresbericht sowie Bericht der
 Kontrollstelle ein;
 b) legen auf Verlangen weitere Unterlagen vor;
 c) gewähren Einsicht in Akten.
 Auskunfts- und Meldepflicht
 Art. 43.
-1 Wer Zulagen beansprucht oder bezieht oder als Arbeitgeber der
+1
+Wer Zulagen beansprucht oder bezieht oder als Arbeitgeber der
 Zulagenordnung für Arbeitnehmer unterstellt ist:
 a) erteilt den Durchführungsstellen über die massgebenden Verhältnisse
 wahrheitsgetreu und vollständig Auskunft;
@@ -486,13 +495,11 @@ b) meldet den Durchführungsstellen Tatsachen, die den Anspruch auf
 Zulagen oder deren Berechnung verändern.
 Schweigepflicht
 Art. 44.
-1
-Die für die Durchführung dieses Gesetzes zuständigen Organe sind zur
+1 Die für die Durchführung dieses Gesetzes zuständigen Organe sind zur
 Verschwiegenheit verpflichtet.
 Einsprache
 Art. 45.34
-1
-Gegen Verfügungen der Durchführungsstellen kann innert dreissig Tagen
+1 Gegen Verfügungen der Durchführungsstellen kann innert dreissig Tagen
 bei der verfügenden Stelle Einsprache erhoben werden.
 Zeitliche Anrechnung
 Art. 46.
@@ -500,7 +507,8 @@ Art. 46.
 werden als ganze Monate angerechnet.
 Ergänzendes Recht
 Art. 47.35
-1 Soweit dieses Gesetz keine Regelung enthält, werden die Bestimmungen der
+1
+Soweit dieses Gesetz keine Regelung enthält, werden die Bestimmungen der
 Bundesgesetzgebung über die Alters- und Hinterlassenenversicherung36 und
 über den Allgemeinen Teil des Sozialversicherungsrechts37 sachgemäss
 angewendet, insbesondere für:
@@ -511,14 +519,12 @@ d) Arbeitgeberhaftung und Schadenersatzpflicht;
 e) Kassenrevisionen und Arbeitgeberkontrollen.
 f) Berechnung und Stillstand sowie Wiederherstellung der Fristen;
 g) Kosten und Parteientschädigung;
-
 h) Amts- und Verwaltungshilfe.
 
 VI. Schlussbestimmungen
 Strafbestimmungen
 Art. 48.38
-1
-Mit Busse wird bestraft:
+1 Mit Busse wird bestraft:
 a) wer durch bewusst unwahre oder unvollständige Angaben oder in anderer
 Weise für sich oder für Dritte Zulagen missbräuchlich erwirkt;
 b) wer sich durch bewusst unwahre oder unvollständige Angaben oder in
@@ -542,8 +548,7 @@ Das Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965 39 wird wie
 folgt geändert:
 
 Art. 42 lit. c.
-1
-Beim Versicherungsgericht können mit Rekurs angefochten
+1 Beim Versicherungsgericht können mit Rekurs angefochten
 werden:
 c)Verfügungen der Durchführungsstellen der
 Kinderzulagengesetzgebung;
@@ -558,11 +563,11 @@ Titel. Einführungsgesetz zur Bundesgesetzgebung über die
 Familienzulagen in der Landwirtschaft
 Aufhebung bisherigen Rechts
 Art. 52.
-1
-Das Kinderzulagengesetz vom 20. Juni 1975 41 wird aufgehoben.
+1 Das Kinderzulagengesetz vom 20. Juni 1975 41 wird aufgehoben.
 Vollzugsbeginn
 Art. 53.
-1 Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.
+1
+Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.
 
 Schlussbestimmung des III. Nachtrags vom 24. Januar 200642
 II.
@@ -574,20 +579,21 @@ Mitfinanzierung der Arbeitnehmenden angewendet werden.
 Referendumsfrist rechtsgültig geworden am 11. April 1996; in Vollzug ab 1.
 Januar 1997. Geändert durch NG vom 18. Juni 1998, nGS 33-103; II. NG
 vom 7. November 2002, nGS 37-89; III. Nachtrag vom 24. Januar 2006, nGS
-
 41-75; Abschnitt II Ziff. 5 des III. Nachtrags zum StP vom 21. November
 2006, nGS 42-30 (sGS 962.1); Abschnitt II Ziff. 11 des V. Nachtrags zur
-VRP vom 23. Januar 2007, nGS 42-55 (sGS 951.1).
+
+VRP vom 23. Januar 2007, nGS 42-55 (sGS 951.1); IV. Nachtrag vom
+22. Januar 2008, nGS 43-63.
 2 ABl 1995, 1054.
 3 Geändert durch V. Nachtrag zur VRP.
 4 Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher
 Paare vom 18. Juni 2004, SR 211.231.
 5 Fassung gemäss II. Nachtrag.
-6 Fassung gemäss III. Nachtrag. Die Bestimmung wird erst nach Festlegung
-der Mitfinanzierung der Arbeitnehmenden angewendet.
+6 Fassung gemäss III. Nachtrag. Die Bestimmung wird gemäss IV. Nachtrag
+ab 1. Januar 2008 angewendet.
 7 Departement des Innern.
-8 Fassung gemäss III. Nachtrag. Die Bestimmung wird erst nach Festlegung
-der Mitfinanzierung der Arbeitnehmenden angewendet.
+8 Fassung gemäss III. Nachtrag. Die Bestimmung wird gemäss IV. Nachtrag
+ab 1. Januar 2008 angewendet.
 9 Fassung gemäss II. Nachtrag.
 10 SR 831.1.
 11 Fassung gemäss III. Nachtrag.
