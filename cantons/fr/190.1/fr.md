@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "190.1"
 title: "Gesetz über die Beziehungen zwischen den Kirchen und dem Staat"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/26599/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/26600/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5798"
 format: "pdf"
 ---
@@ -266,9 +266,9 @@ l’alinéa 1bis, contre la fixation des impôts ecclésiastiques.
 communal ou cantonal, les voies de droit sont celles qui s’appliquent aux
 impôts communaux ou cantonaux correspondants.
 2 Les décisions sur réclamation peuvent faire l’objet d’un recours au
-Tribunal administratif.
-3 Le Tribunal administratif connaît aussi des conflits de souveraineté
-fiscale entre paroisses.
+Tribunal cantonal.
+3 Le Tribunal cantonal connaît aussi des conflits de souveraineté fiscale
+entre paroisses.
 4 La procédure est régie par l’application analogique des dispositions de la
 loi sur les impôts cantonaux relatives aux voies de droit et, au surplus, par
 le code de procédure et de juridiction administrative.
