@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/500"
 title: "Ordinanza del DFI del 28 giugno 2005 concernente l'autorizzazione speciale per la lotta antiparassitaria con fumiganti (OLAFum)"
 short: "OLAFum"
 lang: "it"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/500/20050801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-500-20050801-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/500/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-500-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ antiparassitaria con fumiganti
 814.812.33
 
 (OLAFum)
-del 28 giugno 2005 (Stato 26 luglio 2005)
+del 28 giugno 2005 (Stato 1° gennaio 2008)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 7 capoverso 3, 8 capoversi 3 e 4, 12 capoversi 3 e 4 nonché 23
@@ -78,7 +78,7 @@ RS 814.81
 814.812.33
 Art. 2
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Capacità e conoscenze necessarie e loro attestazione
 
@@ -231,7 +231,7 @@ tiene un elenco degli organi d’esame designati dall’ente responsabile;
 
 814.812.33
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 c.
 
@@ -246,7 +246,8 @@ acquisita nell’impiego di anidride carbonica in impianti;
 e.
 
 tiene un elenco, che non è reso pubblico, dei provvedimenti decisi dalle
-autorità esecutive cantonali conformemente all’articolo 11 capoverso 1 oppure all’articolo 8 capoverso 5 ORRPChim;
+autorità esecutive cantonali conformemente all’articolo 11 capoverso 1
+oppure all’articolo 8 capoverso 5 ORRPChim;
 
 f.
 
@@ -277,16 +278,17 @@ Art. 12
 sono calcolati secondo l’ordinanza del 18 maggio 20052 sugli emolumenti in materia
 di prodotti chimici.
 
-Sezione 6: Ricorsi
+Sezione 6:3 ...
 Art. 13
-Contro le decisioni secondo la presente ordinanza può essere interposto ricorso alla
-Commissione di ricorso in materia di prodotti chimici.
 
 2
+3
 
 4
 
 RS 813.153.1
+Abrogata dal n. V 13 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 
 Autorizzazione speciale per la lotta antiparassitaria con fumiganti
 
@@ -315,7 +317,7 @@ La presente ordinanza entra in vigore il 1° agosto 2005.
 
 814.812.33
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Allegato 1
 (art. 2 cpv. 1)
@@ -401,19 +403,19 @@ ambientali rilevanti a questo riguardo.
 
 Autorizzazione speciale per la lotta antiparassitaria con fumiganti
 
-814.812.33
-
 1.9
 
 Compatibilità
 ambientale
 
+2
+
+814.812.33
+
 Essere in grado di valutare i pesticidi nell’ottica della
 degradabilità e del loro comportamento
 nell’ambiente con l’aiuto di strumenti di ausilio
 decisionale.
-
-2
 
 Legislazione in materia di protezione dell’ambiente,
 della salute e dei lavoratori
@@ -471,7 +473,8 @@ smaltimento dei fumiganti impiegati nell’azienda.
 Analisi dei rischi
 
 Sapere descrivere, per campi di impiego selezionati, i
-possibili rischi per gli utilizzatori, le persone interessate indirettamente o l’ambiente.
+possibili rischi per gli utilizzatori, le persone
+interessate indirettamente o l’ambiente.
 
 3.4
 
@@ -494,13 +497,15 @@ Misure di protezione
 individuale
 
 Sapere illustrare le misure di protezione individuale e
-l’impiego dell’equipaggiamento personale di protezione (p. es. protezione delle vie respiratorie, indumenti protettivi).
+l’impiego dell’equipaggiamento personale di
+protezione (p. es. protezione delle vie respiratorie,
+indumenti protettivi).
 
 7
 
 814.812.33
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 3.7
 
@@ -666,7 +671,7 @@ l’uso.
 
 814.812.33
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Allegato 2
 (art. 3 cpv. 2, 12 cpv. 1)
@@ -785,7 +790,7 @@ Dopo il superamento dell’esame, alla persona esaminata è rilasciata un’auto
 
 13
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Diritto di consultazione
 
@@ -810,12 +815,15 @@ carbonica in impianti
 1. Chi chiede un attestato all’UFSP in base all’esperienza professionale per l’impiego
 dell’anidride carbonica in impianti acquisita in Svizzera o in uno Stato membro
 dell’UE o dell’AELS, deve adempiere i requisiti fissati nell’articolo 3 della direttiva
-74/556/CEE del Consiglio, del 4 giugno 19743, relativa alle modalità delle misure
+74/556/CEE del Consiglio, del 4 giugno 19744, relativa alle modalità delle misure
 transitorie nel settore delle attività attinenti al commercio e alla distribuzione dei
 prodotti tossici e alle attività che comportano l’utilizzazione professionale di tali
 prodotti, comprese le attività di intermediari.
 2. Per esperienza professionale sufficiente per l’impiego di anidride carbonica in
 impianti si intende:
+
+4
+
 a.
 
 un’attività svolta per sei anni consecutivi a titolo indipendente o con funzioni
@@ -851,14 +859,6 @@ un’attività svolta per cinque anni consecutivi, a titolo dipendente, qualora 
 beneficiario comprovi di aver seguito, per l’attività in questione, una formazione precedente, sancita da un certificato riconosciuto dallo Stato o ritenuta
 pienamente valida da un organismo professionale competente.
 
-3. Esercita un’attività con funzioni dirigenziali in un’impresa chi ha svolto in
-un’azienda industriale o commerciale del settore professionale corrispondente:
-a.
-
-3
-
-le mansioni di direttore dell’impresa o di direttore di una succursale;
-
 GU L 307 del 18.11.1974, pag. 1. La direttiva può essere ottenuta dietro pagamento o
 consultata gratuitamente presso l’Organo di notifica per i prodotti chimici, 3003 Berna
 oppure può essere consultata all’indirizzo Internet www.cheminfo.ch.
@@ -867,9 +867,16 @@ oppure può essere consultata all’indirizzo Internet www.cheminfo.ch.
 
 814.812.33
 
+Protezione dell’equilibrio ecologico
+
+3. Esercita un’attività con funzioni dirigenziali in un’impresa chi ha svolto in
+un’azienda industriale o commerciale del settore professionale corrispondente:
+
 14
 
-Protezione dell'equilibrio ecologico
+a.
+
+le mansioni di direttore dell’impresa o di direttore di una succursale;
 
 b.
 

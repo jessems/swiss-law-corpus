@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/500"
 title: "Ordonnance du DFI du 28 juin 2005 relative au permis pour l'emploi des fumigants (OPer-Fu)"
 short: "OPer-Fu"
 lang: "fr"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/500/20050801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-500-20050801-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/500/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-500-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative au permis pour l’emploi des fumigants
 814.812.33
 
 (OPer-Fu)
-du 28 juin 2005 (Etat le 26 juillet 2005)
+du 28 juin 2005 (Etat le 1er janvier 2008)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 7, al. 3, 8, al. 3 et 4, 12, al. 3 et 4, et 23, al. 1, de l’ordonnance du
@@ -114,9 +114,9 @@ formation professionnelle
 1 Est réputé équivalent au permis tout diplôme satisfaisant aux exigences de la pré-
 
 sente ordonnance.
-2 L’Office fédéral de la santé publique (OFSP) statue sur cette équivalence à la de-
+2 L’Office fédéral de la santé publique (OFSP) statue sur cette équivalence à la
 
-mande de l’école ou de l’institution de formation professionnelle concernée.
+demande de l’école ou de l’institution de formation professionnelle concernée.
 3 Le plan d’études et le règlement d’examen doivent être joints à la demande.
 4 Le diplôme attestant une formation reconnue équivalente a valeur de permis.
 
@@ -273,24 +273,25 @@ Emoluments
 
 Art. 12
 1 Les émoluments perçus pour les examens sont régis par l’annexe 2, ch. 6.
-2 Les émoluments perçus pour l’exécution des autres dispositions de la présente or-
+2 Les émoluments perçus pour l’exécution des autres dispositions de la présente
 
-donnance sont régis par l’ordonnance du 18 mai 2005 sur les émoluments relatifs
+ordonnance sont régis par l’ordonnance du 18 mai 2005 sur les émoluments relatifs
 aux produits chimiques2.
 
-Section 6
+Section 63
 
-Recours
+...
 
 Art. 13
-Les décisions rendues en vertu de la présente ordonnance peuvent faire l’objet d’un
-recours devant la commission de recours en matière de produits chimiques.
 
 2
+3
 
 4
 
 RS 813.153.1
+Abrogée par le ch. V 13 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
 Permis pour l’emploi des fumigants
 
@@ -312,7 +313,6 @@ jusqu’au 31 décembre 2009.
 
 carbone dans les installations (art. 1, al. 1, let. f) peut encore exercer cette activité
 sans permis jusqu’au 31 juillet 2007.
-
 Art. 15
 
 Entrée en vigueur
@@ -828,12 +828,11 @@ professionnelle dans l’emploi du dioxyde de carbone dans les installations, ac
 en Suisse ou dans un pays membre de l’UE ou de l’AELE, doit satisfaire aux exigences visées à l’art. 3 de la directive 74/556/CEE du Conseil du 4 juin 1974 relative
 aux modalités des mesures transitoires dans le domaine des activités relevant du
 commerce et de la distribution des produits toxiques et des activités comportant
-l’utilisation professionnelle de ces produits, y compris les activités
-d’intermédiaires3.
+l’utilisation professionnelle de ces produits, y compris les activités d’intermédiaires4.
 2. Est réputée expérience professionnelle suffisante dans l’emploi du dioxyde de
 carbone dans les installations l’exercice de l’activité considérée:
 
-3
+4
 
 a.
 
