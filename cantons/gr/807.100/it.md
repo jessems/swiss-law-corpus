@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "807.100"
 title: "Strassengesetz des Kantons Graubünden"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/41864/it"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/41867/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7951"
 format: "pdf"
 ---
@@ -16,9 +16,11 @@ visto l'art. 61 della legge federale sulle strade nazionali 2 e l'art. 82 della 
 visto il messaggio del Governo del 12 aprile 2005 4 ,
 decide:
 I.
-Art.
 
 Disposizioni generali
+
+Art.
+
 1
 
 Campo di applicazione e principi
@@ -41,8 +43,19 @@ Art.
 Competenze
 
 1 Il Governo esercita l'alta vigilanza sulle strade cantonali.
-2 Il Dipartimento vigila sulla progettazione, sulla costruzione, sulla manutenzione e sulla polizia delle costruzioni stradali.
-3 L'Ufficio tecnico cantonale (Ufficio tecnico) è subordinato al Dipartimento quale servizio specializzato per le strade.
+2
+
+5 Il Governo è autorizzato a stipulare accordi di prestazione con la Confederazione per l'esecuzione della
+
+manutenzione d'esercizio ed edilizia, non legata a progetti, delle strade nazionali, nonché per altri compiti in questo
+settore.
+6 Il Dipartimento vigila sulla progettazione, sulla costruzione, sulla manutenzione e sulla polizia delle costruzioni
+stradali.
+3
+
+4
+
+7 L'Ufficio tecnico cantonale (Ufficio tecnico) è subordinato al Dipartimento quale servizio specializzato per le strade.
 
 Art.
 
@@ -95,7 +108,6 @@ bicicletta e con altri mezzi.
 rispettive reti stradali dopo aver sentito i comuni e le regioni.
 3 Il Cantone provvede, insieme ai comuni, alla segnaletica degli impianti di interesse cantonale.
 4 I comuni provvedono alla progettazione, alla costruzione e alla manutenzione degli impianti.
-
 5 I comuni provvedono affinché gli impianti possano essere utilizzati possibilmente senza pericolo e affinché sia garantito
 
 l'accesso al pubblico.
@@ -180,7 +192,6 @@ Utilizzo delle strade
 Uso pubblico
 
 1 Una volta aperte al traffico le strade cantonali sono considerate destinate all'uso pubblico.
-
 2 L'uso pubblico di strade cantonali può venire limitato dal Cantone, in particolare per la sicurezza e per la protezione
 
 degli utenti della strada, della strada stessa, nonché degli abitanti.
@@ -373,12 +384,12 @@ Procedura semplificata
 
 esiguo e chiaramente identificabile di proprietari dei fondi, non toccano interessi di terzi degni di protezione e non hanno
 conseguenze per lo spazio e l'ambiente, si può rinunciare all'esposizione pubblica.
+
 2 In tali casi l'Ufficio tecnico comunica per iscritto il progetto o la modifica del progetto ai proprietari dei fondi, nonché a
 
 terzi interessati che entro 30 giorni possono prendere visione della documentazione relativa al progetto presso l'Ufficio
 tecnico e presentare opposizione.
 3 Il comune deve essere informato del progetto o della modifica del progetto.
-
 4 Per la procedura di opposizione e la procedura di approvazione si applicano per analogia gli articoli 22, 23, 24 e 27.
 5 L'approvazione del progetto viene meno se tutti i proprietari dei fondi rinunciano all'opposizione e dichiarano per iscritto
 
@@ -475,7 +486,6 @@ Chiusura e apertura in inverno
 3 Il Governo può autorizzare terzi a mantenere aperte strade cantonali, purché essi garantiscano una manutenzione e un
 
 esercizio ineccepibili, nonché una sicurezza sufficiente della circolazione.
-
 Art.
 
 35
@@ -569,6 +579,7 @@ manutenzione d'esercizio delle strade cantonali.
 2 Dietro indennizzo i comuni devono mettere a disposizione del Cantone il materiale grezzo necessario per la costruzione
 
 e la manutenzione delle strade cantonali, come sassi, sabbia e ghiaia provenienti da torrenti e fiumi, inclusi i bacini di
+
 ritenzione di ghiaia.
 3 Il Cantone preleva il materiale grezzo da ubicazioni adatte il più vicino possibile al luogo di utilizzo.
 4 In situazioni di necessità il diritto di prelievo del Cantone prevale su diritti di utilizzo speciale di terzi.
@@ -665,6 +676,7 @@ Requisiti edilizi
 1 Le costruzioni e gli impianti lungo le strade cantonali devono essere costruiti e mantenuti in modo da resistere alle
 
 immissioni della strada, nonché al traffico e alla manutenzione della stessa.
+
 2 Nella misura in cui la sicurezza della circolazione lo richieda, può essere pretesa dietro indennizzo dai proprietari dei
 
 fondi confinanti l'adeguamento o la rimozione di costruzioni, impianti e piantagioni costruiti rispettivamente realizzati in
@@ -758,9 +770,11 @@ Finanziamento speciale, competenze, limitazioni
 
 finanziamento speciale ai sensi della legge sulla gestione finanziaria.
 2 Il Gran Consiglio decide di propria competenza le spese annuali nell'ambito del conto stradale.
-3 Esso stabilisce con il preventivo il sussidio ordinario dai fondi pubblici destinato al conto stradale. Questo sussidio
+3
 
-ammonta almeno al 45 e al massimo al 110 percento delle imposte sulla circolazione. In caso di chiusura positiva del
+8 Esso stabilisce con il preventivo il sussidio ordinario dai fondi pubblici destinato al conto stradale. Questo sussidio
+
+ammonta almeno al 75 e al massimo al 125 percento delle imposte sulla circolazione. In caso di chiusura positiva del
 consuntivo il Gran Consiglio può concedere sussidi supplementari per ridurre il debito stradale.
 4 Il debito stradale è limitato a 250 milioni di franchi.
 
@@ -794,9 +808,9 @@ Tassa di circolazione
 2 La tassa viene calcolata in linea di massima secondo i CV fiscali o il peso totale del veicolo, ove in casi particolari non
 
 debbano essere applicate aliquote fisse.
-3 La tassa ammonta al massimo a 3'000 franchi per i veicoli che vengono tassati secondo i CV fiscali e al massimo a
+3 La tassa ammonta al massimo a 3 000 franchi per i veicoli che vengono tassati secondo i CV fiscali e al massimo a
 
-5'000 franchi per i veicoli che vengono tassati secondo il peso totale.
+5 000 franchi per i veicoli che vengono tassati secondo il peso totale.
 4 Il Gran Consiglio fissa le aliquote secondo i capoversi 2 e 3. Esso decide quale criterio di calcolo deve essere applicato
 
 alle diverse categorie di veicolo.
@@ -869,6 +883,7 @@ Art.
 Mezzi dal fondo di bonifica fondiaria
 
 In relazione ad altri miglioramenti strutturali, la costruzione di strade di collegamento può essere cofinanziata con mezzi
+
 dal fondo di bonifica fondiaria.
 Art.
 
@@ -938,11 +953,11 @@ spese di questi ultimi.
 3 Le decisioni emanate in caso di pericolo incombente per la strada e la circolazione diventano subito esecutive.
 4
 
-5 Per il resto l'esecuzione si conforma alla legge sulla giustizia amministrativa.
+9 Per il resto l'esecuzione si conforma alla legge sulla giustizia amministrativa.
 
 Art.
 
-64 6
+64 10
 
 VIII.
 
@@ -954,7 +969,7 @@ Art.
 
 Abrogazione del diritto previgente
 
-Con l'emanazione della presente legge viene abrogata la legge stradale del Cantone dei Grigioni del 10 marzo 1985 7 .
+Con l'emanazione della presente legge viene abrogata la legge stradale del Cantone dei Grigioni del 10 marzo 1985 11 .
 Art.
 
 66
@@ -973,9 +988,10 @@ Art.
 Entrata in vigore
 
 1 La presente legge è soggetta a referendum facoltativo.
-2 Il Governo stabilisce l'entrata in vigore 8 della presente legge.
+2 Il Governo stabilisce l'entrata in vigore 12 della presente legge.
 
 Note finali
+
 1
 
 PGC 2005/2006, 380
@@ -994,18 +1010,36 @@ Pagina 321
 
 5
 
-Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3416; entrato in vigore il 1° gen.
-2007
+Introduzione giusta DGC del 18 apr. 2007; PGC 2006/2007, 981; M relativo all'attuazione della NPC-GR del 9 gen. 2007,
+1937; AGS 2007, FUC 2007, 1655; entrata in vigore il 1° gen. 2008.
 
 6
 
-Abrogazione giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3416; entrata in vigore il
-1° gen. 2007.
+Nuova numerazione in seguito all'introduzione del capoverso 2
 
 7
 
-AGS 1985, 1440, AGS 1998, 4156 e AGS 2005, FUC 850
+Nuova numerazione in seguito all'introduzione del capoverso 2
 
 8
+
+Testo giusta DGC del 18 apr. 2007; PGC 2006/2007, 981; M relativo all'attuazione della NPC-GR del 9 gen. 2007, 1937;
+AGS 2007, FUC 2007, 1655; entrato in vigore il 1° gen. 2008.
+
+9
+
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3416; entrato in vigore il 1° gen.
+2007
+
+10
+
+Abrogazione giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3416; entrata in vigore
+il 1° gen. 2007.
+
+11
+
+AGS 1985, 1440, AGS 1998, 4156 e AGS 2005, FUC 850
+
+12
 
 Il termine di referendum è scaduto inutilizzato il 7 dic. 2005. Posta in vigore per il 1° gen. 2006 con DG del 20 dic. 2005.

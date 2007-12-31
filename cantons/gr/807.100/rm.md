@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "807.100"
 title: "Strassengesetz des Kantons Graubünden"
 lang: "rm"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/41864/rm"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/41867/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7951"
 format: "pdf"
 ---
@@ -17,9 +17,11 @@ Grischun 3 ,
 suenter avair gì invista da la missiva da la regenza dals 12 d'avrigl 2005 4 ,
 concluda:
 I.
-Art.
 
 Disposiziuns generalas
+
+Art.
+
 1
 
 Champ d'applicaziun e princips
@@ -42,8 +44,19 @@ Art.
 Cumpetenzas
 
 1 La regenza ha la surveglianza suprema dals fatgs da vias dal chantun.
-2 Il departament surveglia la projectaziun, la construcziun, il mantegniment e la polizia da construcziun da vias.
-3 Al departament è suttamess l'uffizi chantunal da construcziun bassa (uffizi da construcziun bassa) sco post spezialisà
+2
+
+5 Per exequir il mantegniment dal manaschi da las vias naziunalas ed il mantegniment architectonic da las vias
+
+naziunalas che na fa betg part d'in project sco er per ulteriuras incumbensas en quest sectur è la regenza autorisada da
+far cunvegnas da prestaziun cun la confederaziun.
+3
+
+6 Il departament surveglia la projectaziun, la construcziun, il mantegniment e la polizia da construcziun da vias.
+
+4
+
+7 Al departament è suttamess l'uffizi chantunal da construcziun bassa (uffizi da construcziun bassa) sco post spezialisà
 
 per ils fatgs da vias.
 Art.
@@ -99,7 +112,6 @@ l'avanzament cun urdains sumegliants a vehichels.
 2 Il chantun coordinescha la planisaziun e la construcziun dals stabiliments d'interess chantunal. La regenza fixescha las
 
 raits da vias e sendas correspundentas suenter avair tadlà las vischnancas e las regiuns.
-
 3 Il chantun procura ensemen cun las vischnancas per la signalisaziun dals stabiliments en l'interess chantunal.
 4 Las vischnancas projecteschan, construeschan e mantegnan ils stabiliments.
 5 Las vischnancas procuran ch'ils stabiliments possian vegnir utilisads senza privel e che l'access public saja segirà
@@ -126,7 +138,8 @@ principal da la vischnanca u in abitadi sparpaglià cun in'avertura principala c
 communala fin là, nua ch'ella serva a l'avertura da la maioritad da las abitantas e dals abitants da la fracziun.
 5 Tar la realisaziun d'in sviament sto la vischnanca surpigliar l'anteriura colliaziun. Ella ha vinavant il dretg d'ina suletta
 
-colliaziun chantunala fin al cumenzament dal lieu che vegn fixà da la regenza suenter avair tadlà la vischnanca.
+colliaziun chantunala fin al cumenzament dal vitg. Questa colliaziun vegn fixada da la regenza suenter avair tadlà la
+vischnanca.
 6 La colliaziun consista da princip d'ina via charrabla per vehichels a motor. Excepziunalmain pon vegnir previsas autras
 
 soluziuns, cunzunt pendicularas.
@@ -181,7 +194,6 @@ Utilisaziun da las vias
 Diever general
 
 1 Dal mument che las vias chantunalas vegnan surdadas al traffic èn ellas deditgadas al diever general.
-
 2 Il diever general da las vias chantunalas po vegnir restrenschì dal chantun, cunzunt per la segirezza e per la protecziun
 
 da las utilisadras e dals utilisaders da la via sco er da las vischinas e dals vischins.
@@ -252,10 +264,10 @@ publitgadas en il fegl uffizial dal chantun ed il medem mument da las vischnanca
 2 Projects da construcziun entaifer las zonas da projectaziun dastgan las vischnancas permetter mo suenter la
 
 permissiun dal departament. La permissiun vegn concedida, sch'il project da construcziun na chaschuna betg difficultads
-e custs supplementars per la construcziun da las vias.
+e custs supplementars per la construcziun da vias.
 3 Las zonas da projectaziun scadan il mument ch'il project d'exposiziun vegn publitgà, il pli tard dentant suenter trais
 
-onns dapi la publicaziun. Per motivs impurtants po quest termin vegnir prolungà per maximalmain dus onns. La
+onns dapi lur publicaziun. Per motivs impurtants po quest termin vegnir prolungà per maximalmain dus onns. La
 prolungaziun dal termin sto vegnir publitgada uffizialmain en il senn da l'alinea 1.
 Art.
 
@@ -270,6 +282,7 @@ da la cumplettaziun da la via en il futur.
 2 Sche las vischnancas fixeschan lingias da construcziun u lingias da furmaziun per construir en il sectur da vias
 
 chantunalas, ston ellas l'emprim coordinar quellas cun l'uffizi da construcziun bassa.
+
 Art.
 
 18
@@ -279,7 +292,6 @@ Permissiuns excepziunalas
 1 Excepziuns en connex cun resguardar las lingias da construcziun pon vegnir permessas dal departament, sch'ils
 
 interess publics na vegnan betg violads.
-
 2 Permissiuns excepziunalas pon vegnir colliadas cun ina clausula da plivalur u cun ina clausula d'allontanaziun.
 
 Art.
@@ -332,7 +344,7 @@ Art.
 
 Termin ed object da protesta
 
-1 Las protestas ston vegnir inoltradas entaifer il termin d'exposiziun da 30 dis al departament, e quai en scrit e cun ina
+1 Las protestas ston vegnir inoltradas entaifer il termin d'exposiziun da 30 dis en scrit al departament, e quai cun ina
 
 curta motivaziun.
 2 I pon vegnir fatgas valair:
@@ -343,12 +355,12 @@ resalvas cunter il project d'exposiziun sco er cunter in'eventuala expropriaziun
 
 b)
 
-dumondas d'indemnisaziun, cunzunt pretensiuns per ils dretgs dumandads ed autras pretensiuns che resultan dal
-dretg chantunal d'expropriaziun.
+dumondas d'indemnisaziun, cunzunt pretensiuns per ils dretgs che vegnan fatgs valair ed autras pretensiuns che
+resultan dal dretg chantunal d'expropriaziun.
 
-3 Dretgs che n'èn betg numnads en la tabella davart l'acquist dals dretgs e che vegnan pertutgads dal project pon vegnir
+3 Dretgs che n'èn betg enumerads en la tabella davart l'acquist dals dretgs e che vegnan pertutgads dal project pon
 
-annunziads fin la fin da las tractativas da reconciliaziun en la procedura per l'acquist da terren.
+vegnir annunziads fin la fin da las tractativas da reconciliaziun en la procedura per l'acquist da terren.
 Art.
 
 24
@@ -363,12 +375,12 @@ Art.
 
 25
 
-Midada da project
+Midada dal project
 
 1 Sche la decisiun d'approvaziun da la regenza chaschuna ina cumplettaziun u ina midada fundamentala dal project
 
 d'exposiziun, sto vegnir fatga ina nova exposiziun per quest intent.
-2 Sch'i ston vegnir fatgas midadas essenzialas dal project suenter la decisiun d'approvaziun, sto vegnir procedì en
+2 Sche midadas essenzialas dal project daventan necessarias suenter la decisiun d'approvaziun, sto vegnir procedì en
 
 medema moda.
 Art.
@@ -377,11 +389,12 @@ Art.
 
 Procedura simplifitgada
 
-1 En cas da projects limitads localmain u da midadas da project limitadas localmain che pertutgan paucas proprietarias e
+1 Sche projects limitads localmain u sche midadas dal project limitadas localmain pertutgan paucas proprietarias e paucs
 
-paucs proprietaris da bains immobigliars ch'ins po determinar cleramain, che na tutgan nagins interess da terzas
-persunas degns da vegnir protegids e che n'han naginas consequenzas considerablas per il spazi u per l'ambient, po
-vegnir desistì da l'exposiziun publica.
+proprietaris da bains immobigliars ch'ins po determinar cleramain, sche quels na tutgan nagins interess da terzas
+
+persunas ch'èn degns da vegnir protegids e sche quels n'han naginas consequenzas considerablas per il spazi u per
+l'ambient, poi vegnir desistì da l'exposiziun publica.
 2 En tals cas communitgescha l'uffizi da construcziun bassa il project u la midada da project a las proprietarias ed als
 
 proprietaris da bains immobigliars sco er a terzas persunas pertutgadas. Entaifer 30 dis pon quels prender invista dals
@@ -472,6 +485,7 @@ Art.
 Traject entaifer il vitg
 
 1 Sco traject entaifer il vitg vala la part da la via chantunala entaifer las tavlas dal lieu.
+
 2 Sche las tavlas dal lieu mancan, vala il cumenzament da l'abitadi lartg sco cunfin dal traject entaifer il vitg. Ils puncts da
 
 cumenzament e da finiziun dal traject entaifer il vitg vegnan fixads en quest cas dal departament.
@@ -573,11 +587,11 @@ Retratga d'aua e da materia prima
 1 Uschenavant che quai è pussaivel ston las vischnancas e las corporaziuns metter a disposiziun gratuitamain al
 
 chantun l'aua necessaria per il mantegniment funcziunal da las vias chantunalas.
+
 2 Cunter ina indemnisaziun ston las vischnancas metter a disposiziun al chantun la materia prima – sco crappa, sablun e
 
 gera d'uals e da flums, inclusiv ils collecturs da gera – ch'è necessaria per construir e mantegnair las vias chantunalas.
 3 Il chantun retira la materia prima da lieus adattads che sa chattan uschè damanaivel sco pussaivel dal lieu d'utilisaziun.
-
 4 En situaziuns urgentas ha il dretg d'utilisaziun dal chantun la precedenza vers dretgs d'utilisaziun speziala da terzas
 
 persunas.
@@ -620,7 +634,7 @@ Obligaziun da tolerar
 vegnir utilisads temporarmain ils bains immobigliars da terzas persunas cunter ina indemnisaziun.
 3 Per la projectaziun sco er per la construcziun e per il mantegniment da las vias chantunalas ston vegnir toleradas las
 
-acziuns preparatoricas necessarias sco inspecziuns, registraziuns dal territori, sondaziuns, stajaziuns e mesiraziuns per
+acziuns preparatorias necessarias sco inspecziuns, registraziuns dal territori, sondaziuns, stajaziuns e mesiraziuns per
 regla senza indemnisaziun.
 4 Ils bains immobigliars cunfinants pon vegnir utilisads per ils indrizs necessaris per diriger e per segirar il traffic. Interess
 
@@ -633,7 +647,7 @@ Edifizis e stabiliments per lung da las vias chantunalas
 
 1 Tar la construcziun sco er tar transfurmaziuns u midadas essenzialas da l'intent d'edifizis e stabiliments per lung da las
 
-vias chantunalas ston vegnir resguardadas distanzas adequatas. La regenza regla ils detagls;
+vias chantunalas ston vegnir resguardadas distanzas adequatas. La regenza regla ils detagls.
 2 Sco edifizis e stabiliments valan spezialmain edifizis sur e sut terra, construcziuns moviblas, mirs, access, plazzas da
 
 parcar, tancadis, surpassadis e sutpassadis, indrizs da traffic, indrizs da transport, plazzas da deposit e midadas
@@ -676,7 +690,6 @@ immissiuns da la via sco er a la chargia tras il traffic e tras il mantegniment 
 2 Sch'igl è necessari per motivs da la segirezza dal traffic, po vegnir pretendì da las proprietarias e dals proprietaris dals
 
 bains immobigliars cunfinants che edifizis e stabiliments ch'èn vegnids construids respectivamain emplantaziuns ch'èn
-
 vegnidas plantadas tenor il dretg vegl, vegnian adattads u allontanads cunter ina indemnisaziun.
 Art.
 
@@ -766,11 +779,13 @@ Finanziaziun speziala, cumpetenzas, cunfinaziuns
 
 finanziaziun speziala en il senn da la lescha davart las finanzas dal chantun Grischun.
 2 Il cussegl grond concluda en atgna cumpetenza las expensas annualas en il rom dal quint da las vias.
-3 Cun il preventiv fixescha el la contribuziun ordinaria or da meds publics generals per il quint da las vias. Questa
 
-contribuziun importa minimalmain 45 e maximalmain 110 pertschient da la taglia da traffic. En cas d'in quint final positiv
+3
+
+8 Cun il preventiv fixescha el la contribuziun ordinaria or da meds publics generals per il quint da las vias. Questa
+
+contribuziun importa minimalmain 75 e maximalmain 125 pertschient da la taglia da traffic. En cas d'in quint final positiv
 dal chantun po il cussegl grond concluder contribuziuns supplementaras per reducir il debit da las vias.
-
 4 Il debit da las vias è limità a 250 milliuns francs.
 
 Art.
@@ -799,7 +814,7 @@ Art.
 
 Taglia da traffic
 
-1 Per ils vehichels a motor e per ils chars annexs immatriculads en il chantun paja la possessura u il possessur
+1 Per ils vehichels a motor e per ils chars annexs ch'èn immatriculads en il chantun paja la possessura u il possessur
 
 annualmain ina taglia da traffic.
 2 La taglia vegn da princip calculada tenor la prestaziun fiscala u tenor il pais total dal vehichel, premess ch'i na ston betg
@@ -882,7 +897,6 @@ Meds da meglieraziun
 
 La construcziun da vias da colliaziun po vegnir confinanziada en connex cun autras meglieraziuns fundamentalas cun ils
 meds da la meglieraziun.
-
 Art.
 
 61
@@ -925,16 +939,14 @@ Art.
 
 Disposiziuns penalas
 
-1 Tgi che violescha sapientivamain u per negligientscha questa lescha u relaschs e disposiziuns che sa basan sin quella, vegn chastià cun multa fin
+1 Tgi che violescha sapientivamain u per negligientscha questa lescha u relaschs e disposiziuns che sa basan sin quella,
 
-40 000
-
-francs.
+vegn chastià cun multa fin 40 000 francs.
 2 En cas levs po vegnir desistì d'in chasti.
 3 Empè d'ina persuna giuridica, d'ina societad collectiva u commanditara, d'ina firma singula u d'ina collectivitad da
 
 persunas senza persunalitad giuridica èn chastiablas las persunas natiralas che han agì u che avessan gì d'agir per
-quellas. Per multas e custs è responsabla solidarmain la persuna giuridica, la societad u la collectivitad da persunas.
+quellas. Per multas e per custs stat buna solidarmain la persuna giuridica, la societad u la collectivitad da persunas.
 4 La cumpetenza e la procedura sa drizzan tenor l'ordinaziun davart la procedura penala administrativa.
 
 Art.
@@ -945,18 +957,18 @@ Mesiras administrativas ed executivas
 
 1 En cas da cumportaments u da stadis che cuntrafan a questa lescha u a relaschs ed a disposiziuns che sa basan sin
 
-quella, pon las chaschunadras u ils chaschunaders vegnir obligads da restabilir il stadi legal.
+questa lescha, pon las chaschunadras ed ils chaschunaders vegnir obligads da restabilir il stadi legal.
 2 Sche las persunas responsablas n'adempleschan betg quest cumond, vegn ordinà e fatg valair ch'il stadi legal vegnia
 
 restabilì sin lur custs.
 3 Disposiziuns en cas d'in privel direct per la via e per il traffic pon vegnir exequidas immediatamain.
 4
 
-5 Dal rest sa drizza l'execuziun tenor la lescha davart la giurisdicziun administrativa 6 .
+9 Dal rest sa drizza l'execuziun tenor la lescha davart la giurisdicziun administrativa 10 .
 
 Art.
 
-64 7
+64 11
 
 VIII.
 
@@ -968,7 +980,7 @@ Art.
 
 Aboliziun dal dretg vertent
 
-Cun il relasch da questa lescha vegn abolida la lescha davart las vias dal chantun Grischun dals 10 da mars 1985 8 .
+Cun il relasch da questa lescha vegn abolida la lescha davart las vias dal chantun Grischun dals 10 da mars 1985 12 .
 Art.
 
 66
@@ -987,9 +999,10 @@ Art.
 Entrada en vigur
 
 1 Questa lescha è suttamessa al referendum facultativ.
-2 La regenza fixescha il termin da l'entrada en vigur 9 da questa lescha.
+2 La regenza fixescha il termin da l'entrada en vigur 13 da questa lescha.
 
 annotaziun finala
+
 1
 
 PCG 2005/2006, 380
@@ -1008,23 +1021,41 @@ pagina 321
 
 5
 
-versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3324; entrà en vigur il
-1. da schaner 2007
+integraziun tenor CCG dals 18 d'avrigl 2007; PCG 2006/2007, 981; M pertutgant la realisaziun da la NGF-GR dals 9 da
+schaner 2007, 1937; CUL 2007, FUC 2007, 1628; mess en vigur il 1. da schaner 2008
 
 6
 
-DG 370.100
+nova numeraziun suenter l'integraziun da l'al. 2
 
 7
+
+nova numeraziun suenter l'integraziun da l'al. 2
+
+8
+
+versiun tenor CCG dals 18 d'avrigl 2007; PCG 2006/2007, 981; M pertutgant la realisaziun da la NGF-GR dals 9 da
+schaner 2007, 1937; CUL 2007, FUC 2007, 1628; mess en vigur il 1. da schaner 2008
+
+9
+
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3324; entrà en vigur il
+1. da schaner 2007
+
+10
+
+DG 370,100
+
+11
 
 abolì tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3324; entrà en vigur il
 1. da schaner 2007
 
-8
+12
 
 CUL 1985, 1440, CUL 1998, 4156 e CUL 2005, FUC 850
 
-9
+13
 
-il termin da referendum è scadì ils 7 da december 2005 senza esser vegnì duvrà; messa en vigur cun CR dals 20 da
-december 2005 per il 1. da schaner 2006
+Il termin da referendum è scadì ils 7 da december 2005 senza ch'i saja vegnì fatg in tal. messa en vigur cun CR dals 20
+da december 2005 per il 1. da schaner 2006
