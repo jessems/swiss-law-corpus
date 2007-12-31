@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2173_2173_2173"
 title: "Règlement du 28 avril 1997 sur les taxes de l'Institut Fédéral de la Propriété Intellectuelle (IPI-RT)"
 short: "IPI-RT"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2173_2173_2173/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2173_2173_2173-20070101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2173_2173_2173/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2173_2173_2173-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Intellectuelle
 232.148
 
 (IPI-RT)
-du 28 avril 1997 (Etat le 21 novembre 2006)
+du 28 avril 1997 (Etat le 1er janvier 2008)
 Approuvé par le Conseil fédéral le 17 septembre 1997
 
 L’Institut Fédéral de la Propriété Intellectuelle,
@@ -43,7 +43,7 @@ annexe.
 2 Pour le traitement de demandes particulières et pour les prestations de services,
 
 l’Institut peut percevoir une taxe, qu’il fixe en fonction du temps de travail effectif
-conformément au chiffre V de l’annexe et des débours.7
+conformément au ch. V de l’annexe et des débours.7
 
 RO 1997 2173
 1
@@ -218,11 +218,8 @@ qui s’est produit avant l’entrée en vigueur du présent règlement sont ré
 mois suivant l’entrée en vigueur du présent règlement, le délai de paiement est
 réputé observé si le solde à payer a été versé au plus tard à la date indiquée par
 l’Institut.
-3 Aucune taxe d’examen au sens de l’art. 61a de l’ordonnance du 19 octobre 1977
+3 ...19
 
-sur les brevets (OBI)19 n’est due pour les demandes de brevets déposées avant
-l’entrée en vigueur de la modification du 25 octobre 199520 de ladite ordonnance.
-L’art. 71, al. 3, OBI, n’est pas applicable.
 Art. 10
 
 Entrée en vigueur
@@ -230,18 +227,17 @@ Entrée en vigueur
 Le présent règlement entre en vigueur le 1er janvier 1998.
 
 19
-20
 
 4
 
-RS 232.141
-RO 1995 5164. Cette modification est entrée en vigueur le 1er janv. 1996.
+Abrogé par le ch. VI de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
 232.148
 
 Taxes de l’Institut Fédéral de la Propriété Intellectuelle
 
-Annexe21
+Annexe20
 (art. 2, al. 1)
 
 I. Taxes perçues en matière de marques
@@ -252,8 +248,8 @@ Art. 18, al. 1
 
 Objet
 
-LPM22
-OPM23
+LPM21
+OPM22
 
 Fr.
 
@@ -345,7 +341,7 @@ Art. 45, al. 2
 Art. 8, al. 7
 
 LPM
-PM24
+PM23
 
 Taxe individuelle pour la désignation
 de la Suisse
@@ -362,13 +358,16 @@ pour le renouvellement
 600.–
 50.–
 
+20
+
 21
 22
 23
-24
 
 Nouvelle teneur selon le ch. II de l’O de l’IPI du 30 août 2006, approuvée par le CF le
-18 oct. 2006 et en vigueur depuis le 1er janv. 2007 (RO 2006 4487).
+18 oct. 2006 (RO 2006 4487). Mise à jour selon ch. VI de l’O du 22 août 2007 relative à
+la mise à jour formelle du droit fédéral, en vigueur depuis le 1er janv. 2008
+(RO 2007 4477).
 RS 232.11
 RS 232.111
 RS 0.232.112.4
@@ -386,7 +385,7 @@ Objet
 
 Art. 17, al. 1
 
-ODes25
+ODes24
 
 Taxe d’enregistrement
 
@@ -394,7 +393,7 @@ Art. 19, al. 2
 Art. 17, al. 2,
 let. a
 
-LDes26
+LDes25
 
 – Taxe de base pour la première période de
 protection (1re à 5e années)
@@ -458,8 +457,8 @@ Taxe de poursuite de la procédure
 
 200.–
 
+24
 25
-26
 
 6
 
@@ -491,90 +490,9 @@ let. a
 Art. 47, let. b
 Art. 49
 Art. 51, al. 4
-
-Objet
-
-Fr.
-
-Taxe de dépôt
-
-200.–
-
-Taxe de revendication pour chaque
-revendication à partir de la onzième
-
-50.–
-
-LBI27
-OBI28
-OBI
-OBI
-OBI
-OBI
-OBI
-OBI
-OBI
-OBI
-OBI
-OBI
-
-LBI
-Art. 139, al. 2
-Art. 17a, al. 2,
-OBI
-let. a
-Art. 21, al. 3bis,
-OBI
-let. b
-OBI
-Art. 55, al. 1
-Art. 60, al. 1 et 3 OBI
-OBI
-Art. 121
-Art. 125, al. 3 et 4 OBI
-
-Taxe de recherche
-
-1200.–
-
-Art. 17a, al. 2,
-let. b
-Art. 21, al. 3bis,
-let. b
-Art. 61, al. 1
-
-Taxe d’examen préalable
-
-600.–
-
-Taxe d’examen
-
-500.–
-
 Art. 17a, al. 1,
 let. c
 Art. 61a
-
-27
-28
-
-OBI
-OBI
-OBI
-OBI
-OBI
-
-RS 232.14
-RS 232.141
-
-7
-
-232.148
-
-Propriété industrielle
-
-Article
-
 Art. 17a, al. 1,
 let. e
 Art. 18–18d
@@ -589,15 +507,42 @@ Art. 46a, al. 2
 
 Objet
 
-OBI
-OBI
-OBI
-OBI
-OBI
-OBI
-OBI
-
 Fr.
+
+Taxe de dépôt
+
+200.–
+
+Taxe de revendication pour chaque
+revendication à partir de la onzième
+
+50.–
+
+Taxe d’examen
+
+500.–
+
+LBI26
+OBI27
+OBI
+OBI
+OBI
+OBI
+OBI
+OBI
+OBI
+OBI
+OBI
+OBI
+OBI
+OBI
+OBI
+OBI
+OBI
+OBI
+OBI
+OBI
+OBI
 
 Annuités
 – de la 7e année à compter du dépôt à la
@@ -642,6 +587,24 @@ renonciation partielle
 
 500.–
 
+26
+27
+
+RS 232.14
+RS 232.141
+
+7
+
+232.148
+
+Propriété industrielle
+
+Article
+
+Objet
+
+Fr.
+
 Art. 140h
 
 LBI
@@ -685,25 +648,15 @@ Article
 
 Art. 14, al. 2
 
-29
-
-8
-
-RS 231.2
-
 Objet
 
-LTo29
-
-Taxe de dépôt
+LTo28
 
 Fr.
 
+Taxe de dépôt
+
 450.–
-
-232.148
-
-Taxes de l’Institut Fédéral de la Propriété Intellectuelle
 
 V. Diverses taxes de chancellerie
 Objet
@@ -722,13 +675,11 @@ au sens de l’art. 2, al. 2, en fonction du temps effectif
 
 Surtaxe pour les mandats urgents
 
+28
+
+8
+
+RS 231.2
+
 jusqu’à concurrence de 50 %
 de la taxe due initialement
-
-9
-
-232.148
-
-10
-
-Propriété industrielle

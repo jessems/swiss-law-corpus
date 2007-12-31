@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2173_2173_2173"
 title: "Regolamento del 28 aprile 1997 sulle tasse dell'Istituto federale della proprietà intellettuale (RT-IPI)"
 short: "RT-IPI"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2173_2173_2173/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2173_2173_2173-20070101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2173_2173_2173/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2173_2173_2173-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ della proprietà intellettuale
 232.148
 
 (RT-IPI)
-del 28 aprile 1997 (Stato 21 novembre 2006)
+del 28 aprile 1997 (Stato 1° gennaio 2008)
 Approvato dal Consiglio federale il 17 settembre 1997
 
 L’Istituto federale della proprietà intellettuale,
@@ -220,9 +220,7 @@ Proprietà industriale
 
 all’entrata in vigore del presente regolamento il termine di pagamento è ritenuto
 osservato se il saldo è versato entro il termine stabilito dall’Istituto.
-3 Per le domande di brevetto presentate prima dell’entrata in vigore della modifica
-del 25 ottobre 199519 dell’ordinanza del 19 ottobre 197720 sui brevetti (OBI) non
-sono riscosse tasse di esame ai sensi dell’articolo 61a OBI. L’articolo 71 capoverso 3 OBI non è applicabile.
+3 ...19
 
 Art. 10
 
@@ -231,18 +229,16 @@ Entrata in vigore
 Il presente regolamento entra in vigore il 1° gennaio 1998.
 
 19
-20
 
 4
 
-RU 1995 5164. La modifica è entrata in vigore il 1° gennaio 1996.
-RS 232.141
-
-232.148
+Abrogato dal n. VI dell'O del 22 ago. 2007 concernente l'aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 
 Tasse dell’Istituto federale della proprietà intellettuale
 
-Allegato21
+232.148
+Allegato20
 (art. 2 cpv. 1)
 
 I. Tasse riscosse in materia di marchi
@@ -253,8 +249,8 @@ Art. 18 cpv. 1
 
 Oggetto
 
-LPM22
-OPM23
+LPM21
+OPM22
 
 Fr.
 
@@ -343,7 +339,7 @@ Art. 45 cpv. 2
 Art. 8 cpv. 7
 
 LPM
-PM24
+PM23
 
 Tassa individuale
 per la designazione della Svizzera
@@ -360,16 +356,19 @@ per il rinnovo
 600.–
 50.–
 
+20
+
 21
 22
 23
-24
 
-Nuovo testo giusta il n. II dell’O dell’IPI del 30 ago. 2006, approvata dal CF
-il 18 ott. 2006 ed in vigore dal 1° gen. 2007 (RU 2006 4487).
+Nuovo testo giusta il n. II dell’O dell’IPI del 30 ago. 2006 approvata dal CF
+il 18 ott. 2006 (RU 2006 4487). Aggiornato dal n. VI dell'O del 22 ago. 2007 concernente
+l'aggiornamento formale del diritto federale, in vigore dal 1° gen. 2008 (RU 2007 4477).
 RS 232.11
 RS 232.111
-RS 0.232.112.4
+Prot. del 27 giu. 1989 relativo all’Acc. di Madrid per la registrazione internazionale dei
+marchi (RS 0.232.112.4).
 
 5
 
@@ -384,7 +383,7 @@ Oggetto
 
 Art. 17 cpv. 1
 
-ODes25
+ODes24
 
 Emolumento di registrazione
 
@@ -392,7 +391,7 @@ Art. 19 cpv. 2
 Art. 17 cpv. 2
 lett. a
 
-LDes26
+LDes25
 
 – Emolumento di base per il primo periodo
 di protezione (1°–5° anno)
@@ -434,8 +433,8 @@ Art. 21 cpv. 3
 
 Art. 31 cpv. 2
 
+24
 25
-26
 
 6
 
@@ -478,11 +477,11 @@ Articolo
 Oggetto
 
 Art. 138 cpv. 1
-LBI27
+LBI26
 lett. b
 Art. 17a cpv. 1
 lett. a
-OBI28
+OBI27
 Art. 21 cpv. 3bis
 lett. a
 OBI
@@ -515,39 +514,6 @@ a contare dall’undicesima
 
 50.–
 
-Art. 139 cpv. 2 LBI
-Art. 17a cpv. 2
-OBI
-lett. a
-Art. 21 cpv. 3bis
-OBI
-lett. b
-Art. 55 cpv. 1 OBI
-Art. 60 cpv. 1
-OBI
-e3
-OBI
-Art. 121
-Art. 125 cpv. 3
-OBI
-e4
-
-Tassa di ricerca
-
-1200.–
-
-Art. 17a cpv. 2
-OBI
-lett. b
-Art. 21 cpv. 3bis
-OBI
-lett. b
-Art. 61 cpv. 1 OBI
-
-Tassa per l’esame preventivo
-
-600.–
-
 Art. 17a cpv. 1
 lett. c
 OBI
@@ -557,22 +523,6 @@ OBI
 Tassa d’esame
 
 500.–
-
-27
-28
-
-Fr.
-
-RS 232.14
-RS 232.141
-
-7
-
-232.148
-
-Proprietà industriale
-
-Articolo
 
 Art. 17a cpv. 1
 lett. e
@@ -585,7 +535,14 @@ Art. 118 cpv. 2
 Art. 130 cpv. 2
 e3
 
-Oggetto
+Tassa annuale
+– Per il 7° anno a contare dal deposito fino al
+20° anno a contare dal deposito, annualmente 310.–
+– soprattassa
+100.–
+– per il 5° e 6° anno a contare dal deposito,
+annualmente
+100.–
 
 OBI
 OBI
@@ -596,15 +553,6 @@ OBI
 OBI
 
 Fr.
-
-Tassa annuale
-– Per il 7° anno a contare dal deposito fino al
-20° anno a contare dal deposito, annualmente 310.–
-– soprattassa
-100.–
-– per il 5° e 6° anno a contare dal deposito,
-annualmente
-100.–
 
 OBI
 
@@ -639,14 +587,32 @@ di rinuncia parziale
 
 500.–
 
+26
+27
+
+RS 232.14
+RS 232.141
+
+7
+
+232.148
+
+Proprietà industriale
+
+Articolo
+
+Art. 140h
+
+Oggetto
+
+Fr.
+
+LBI
+
 Tassa di deposito per certificati di protezione
 complementari
 
 2500.–
-
-Art. 140h
-
-LBI
 
 Art. 140h
 LBI
@@ -676,23 +642,13 @@ Articolo
 
 Art. 14 cpv. 2
 
-29
-
-8
-
-RS 231.2
-
 Oggetto
 
-LTo29
+LTo28
 
 Fr.
 
 Tassa per il deposito della domanda d’iscrizione 450.–
-
-232.148
-
-Tasse dell’Istituto federale della proprietà intellettuale
 
 V. Tasse diverse di cancelleria
 Oggetto
@@ -711,13 +667,11 @@ giusta l’articolo 2 capoverso 2, secondo il tempo impiegato
 
 Soprattassa per richieste urgenti
 
+28
+
+8
+
+RS 231.2
+
 fino al 50 %
 della tassa dovuta
-
-9
-
-232.148
-
-10
-
-Proprietà industriale
