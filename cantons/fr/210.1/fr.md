@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "210.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch für den Kanton Freiburg"
 lang: "fr"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/26062/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/26065/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5717"
 format: "pdf"
 ---
@@ -64,11 +64,15 @@ TITRE I
 Dispositions complémentaires du code civil
 Dispositions générales
 Art. 10
+
 CCS 9, Titre final 55
+
 1 Les actes pour lesquels le code civil exige la forme authentique sont
+
 reçus par un notaire ou, dans les cas prévus par la loi, par un fonctionnaire
 ou un officier public.
 2 ...
+
 Art. 11
 CCS 9, Titre final 55
 1 Les notaires dressent les actes authentiques conformément à la loi sur le
@@ -168,10 +172,12 @@ s’il la prononce, il fixe, en même temps, la date à laquelle en remontent le
 effets.
 3 La déclaration est, par les soins du greffe, communiquée sans retard à
 l’officier de l’état civil du dernier domicile et du lieu d’origine de l’absent.
-
 Art. 19
+
 CCS 35 à 38
+
 1 Le président fait publier la déclaration dans la Feuille officielle. En même
+
 temps et par la même voie, il somme les personnes qui seraient
 dépositaires des dernières volontés de l’absent et celles qui se croiraient
 aptes à demander l’envoi en possession de ses biens, de se faire connaître
@@ -180,6 +186,7 @@ dans le délai de six semaines.
 de paix.
 3 Les testaments, si l’on en découvre, sont ouverts en la forme ordinaire.
 4 Les intéressés supportent les frais de l’enquête et du jugement.
+
 Art. 20
 ...
 Le tribunal d’arrondissement statue sur la révocation de la déclaration
@@ -211,15 +218,17 @@ Code civil – Loi d'application
 de la vie civile ; mais elles ne peuvent accomplir ces actes qu’avec
 l’autorisation requise et dans les limites et formes prescrites par les lois,
 ordonnances, règlements, statuts et actes de fondation qui leur sont relatifs.
-
 Art. 28
 CCS 59 al. 3
 Les sociétés d’allmends et autres semblables acquièrent la personnalité
 civile par l’approbation de leurs statuts ou règlements par le Conseil
 d’Etat.
 Art. 29
+
 CCS 59 al. 3
+
 1 Dans les assemblées de sociétés d’allmends et autres semblables, qui sont
+
 composées de membres au bénéfice de parts sociales, le droit de vote est
 attaché aux parts représentées et non aux personnes. Le représentant peut
 être choisi en dehors des membres de la corporation. Toute fraction de part
@@ -240,8 +249,11 @@ recours en appel au Tribunal cantonal :
 faire prononcer la dissolution d’une association ou d’une fondation par
 le motif que le but en serait illicite ou contraire aux mœurs.
 Art. 31
+
 CCS 84
+
 1 Les fondations intéressant plusieurs communes ou l’ensemble du canton
+
 sont placées sous la surveillance du Service de la surveillance des
 fondations et de la prévoyance professionnelle.
 2 Les fondations qui relèvent par leur but d’une commune ou d’une
@@ -279,7 +291,7 @@ Art. 33a CCS 84, 85, 86
 1 Les décisions des autorités de surveillance sont sujettes à recours
 conformément au code de procédure et de juridiction administrative.
 2 Toutefois, les décisions du Service sont sujettes à recours directement
-auprès du Tribunal administratif. Les décisions du conseil communal ou
+auprès du Tribunal cantonal. Les décisions du conseil communal ou
 paroissial sont sujettes à recours auprès du Service.
 3 Les voies de droit prévues par la législation fédérale sur la prévoyance
 professionnelle vieillesse, survivants et invalidité demeurent réservées
@@ -478,11 +490,8 @@ Code civil – Loi d'application
 La modification des conclusions est admise dans les limites de
 l’article 131 du code de procédure civile.
 Art. 50
-
 CCS 140
-
 1 La convention sur les effets du divorce doit figurer dans le dispositif du
-
 jugement ; lorsqu’elle est volumineuse, elle peut être annexée au jugement,
 signée du juge et du greffier, et le dispositif y renvoie expressément.
 2 Le jugement est notifié aux parties ; la partie du jugement qui concerne
@@ -620,7 +629,7 @@ Adoption
 Art. 69
 CCS 268
 La Direction en charge de l’état civil 1) est compétente, sous réserve de
-recours au Tribunal administratif, pour prononcer l’adoption.
+recours au Tribunal cantonal, pour prononcer l’adoption.
 1) Actuellement : Direction des institutions, de l’agriculture et des forêts.
 
 Art. 70
@@ -651,13 +660,15 @@ CCS 268a
 Le Service de l’enfance et de la jeunesse procède à l’enquête prévue à
 l’article 268a.
 Art. 72
-1 Le Service de l’enfance et de la jeunesse est l’organisme officiel de
+Le Service de l’enfance et de la jeunesse est l’organisme officiel de
 placement d’enfants en vue d’adoption.
 2 Tout placement en vue d’adoption est précédé d’une enquête. Si celle-ci
 est effectuée par une autorité tutélaire ou par un intermédiaire, elle fait
 l’objet d’un rapport écrit au Service de l’enfance et de la jeunesse.
 3 Les autorités tutélaires et les intermédiaires qui font de tels placements
 peuvent confier cette enquête au Service de l’enfance et de la jeunesse.
+1
+
 Art. 72bis CCS 269c
 1 La surveillance des placements d’enfants en vue d’adoption effectués par
 
@@ -752,15 +763,24 @@ Les autorités, les fonctionnaires de police ou d’assistance et le personnel
 enseignant ont le devoir et toute personne a le droit de signaler à la justice
 de paix les cas d’enfants dont le développement paraît menacé.
 Art. 84
+
 CCS 313
+
 1 La justice de paix est compétente pour adapter les mesures de protection
+
 de l’enfant à une situation nouvelle.
-2 Toutefois, la chambre des tutelles du tribunal d’arrondissement est
+Toutefois, la chambre des tutelles du tribunal d’arrondissement est
 compétente pour rétablir l’autorité parentale qui a été retirée par une
 autorité tutélaire de surveillance.
+
+2
+
 Art. 85
+
 CCS 314
+
 1 Avant d’ordonner une mesure de protection de l’enfant, la justice de paix
+
 procède à une enquête.
 
 18
@@ -842,12 +862,16 @@ l’autorité parentale.
 3 L’inventaire doit être complété aussi souvent que de nouveaux biens
 échoient à l’enfant.
 Art. 89
+
 CCS 321, 322, 324, 325
+
 1 Les parents et les fonctionnaires ou officiers publics qui ont connaissance
+
 de biens de l’enfant soustraits à l’administration des père et mère sont
 tenus d’informer la justice de paix.
 2 Lorsque le disposant a remis l’administration de la réserve de l’enfant à
 un tiers, ce dernier en informe la justice de paix.
+
 Art. 90
 CCS 324 al. 2
 La justice de paix ordonne, s’il y a lieu, une consignation ou des sûretés
@@ -922,18 +946,22 @@ pupilles paraissent avoir intérêt à vivre dans l’indivision avec des parent
 qui jouissent de la capacité civile. Elle prend, à ce sujet, l’avis de l’autorité
 locale et des plus proches parents.
 Art. 105 CCS 363, 365, 366
-1 La chambre des tutelles du tribunal d’arrondissement statue sur la
+La chambre des tutelles du tribunal d’arrondissement statue sur la
 constitution et la suppression de la tutelle privée, sur la révocation des
 membres du conseil de famille et sur les sûretés qu’ils doivent fournir.
 2 En cas de vacance ou pour tout autre motif légitime, elle complète le
 conseil de famille. Les fonctions des nouveaux membres expirent à la fin
 de la période pour laquelle le conseil de famille a été constitué.
+1
+
 Art. 106 CCS 364, 382 al. 2
-1 Le conseil de famille s’organise lui-même. Le tuteur que nomme le
+Le conseil de famille s’organise lui-même. Le tuteur que nomme le
 conseil de famille a, dès qu’il a accepté sa nomination, les mêmes droits et
 les mêmes devoirs que le tuteur choisi par l’autorité tutélaire.
 2 Un exemplaire de l’inventaire dressé par le tuteur est remis à la chambre
 des tutelles du tribunal d’arrondissement.
+1
+
 Art. 107 CCS 362 al. 2, 422
 Le conseil de famille soumet, avec son préavis, à l’approbation de la
 chambre des tutelles du tribunal d’arrondissement les opérations pour
@@ -993,8 +1021,12 @@ Art. 114 CCS 373
 Le dénoncé, ceux qui ont provoqué l’interdiction, ainsi que le Ministère
 public, peuvent recourir au Tribunal cantonal par la voie du recours en
 appel.
-Art. 115 CCS 373, 375
+Art. 115
+
+CCS 373, 375
+
 1 La publication du jugement définitif portant privation totale ou partielle
+
 de l’exercice des droits civils est faite par l’autorité qui a prononcé.
 2 Elle a lieu dans la Feuille officielle et, si l’interdit est étranger, dans un
 journal officiel de son lieu d’origine.
@@ -1085,13 +1117,15 @@ de comptes.
 sont dressés en deux exemplaires dont l’un est conservé par le tuteur et
 l’autre déposé aux archives de la justice de paix.
 Art. 126 CCS 399 à 401
-1 Les titres, objets de prix, documents importants et autres choses
+Les titres, objets de prix, documents importants et autres choses
 semblables sont conservés dans les archives de la justice de paix.
 2 Les originaux des titres de créance, de propriété et autres ne peuvent être
 confiés au tuteur qu’en cas de poursuites à fins de paiement, de procès ou
 dans d’autres cas pareils, en vertu de décision spéciale de la justice de paix
 et avec les précautions qu’elle juge utiles.
 3 ...
+1
+
 Art. 127 CCS 404
 La vente des immeubles du pupille se fait aux enchères publiques, selon
 les conditions approuvées par la justice de paix. Elle a lieu en présence du
@@ -1190,8 +1224,12 @@ fonds pupillaires, à la comptabilité, à la forme des rapports, à la redditio
 des comptes de tutelle et aux tarifs.
 2 Il édicte également les prescriptions propres à assurer la coopération des
 autorités tutélaires pour la bonne administration des tutelles et curatelles.
-Art. 138 CCS 430, 454, 455
+Art. 138
+
+CCS 430, 454, 455
+
 1 Les actions en responsabilité dirigées contre un tuteur, les membres de
+
 l’autorité tutélaire ou de l’autorité inférieure de surveillance sont portées
 directement devant le Tribunal cantonal (cour d’appel), conformément à
 l’article 149 LOJ, et instruites dans la forme ordinaire.
@@ -1277,10 +1315,16 @@ registre spécial.
 Art. 150 CCS 504
 Le notaire est tenu, à la réquisition du testateur, de lui délivrer une copie
 authentique du testament qu’il a reçu ou dont le dépôt lui a été confié.
-Art. 151 CCS 510
+Art. 151
+
+CCS 510
+
 1 Si le testateur demande que son testament public lui soit rendu, le notaire
+
 le lui remet et dresse un procès-verbal authentique du retrait.
+
 2 Le retrait du testament olographe est constaté par simple récépissé et
+
 mention au registre.
 
 31
@@ -1409,19 +1453,30 @@ En vue de l’ouverture d’une disposition pour cause de mort le juge de paix
 fait convoquer par le notaire, dix jours d’avance, au domicile du défunt ou
 dans tout autre local convenable, les héritiers légaux et institués qui lui
 sont connus, leurs tuteurs ou autres représentants.
-Art. 170 CCS 557
+Art. 170
+
+CCS 557
+
 1 Au jour fixé, le juge de paix préside la séance, produit la disposition pour
+
 cause de mort, l’ouvre et charge le notaire d’en faire la lecture.
-2 Le notaire dresse le procès-verbal de l’ouverture ; il y mentionne les
+Le notaire dresse le procès-verbal de l’ouverture ; il y mentionne les
 noms, prénoms et domicile des personnes convoquées et des personnes
 présentes.
+
+2
+
 Art. 171
 Si le notaire apprend que des héritiers légaux n’ont pas été convoqués à la
 séance d’ouverture, il les informe de ce qu’elle a eu lieu. Cet avis leur est
 donné par lettre, si le notaire connaît leur domicile ; sinon, il est inséré
 dans la Feuille officielle.
-Art. 172 CCS 558
+Art. 172
+
+CCS 558
+
 1 D’office et aux frais de la succession, le notaire délivre aux héritiers une
+
 expédition de la disposition pour cause de mort et du procès-verbal
 d’ouverture et aux légataires et autres bénéficiaires l’extrait des clauses qui
 les concernent. Si leur domicile est inconnu, il procède aux publications
@@ -1460,9 +1515,10 @@ signature du juge de paix.
 De l’acquisition et de la répudiation de la succession
 Du bénéfice d’inventaire
 Art. 178 CCS 570
-1 La répudiation de la succession est déclarée au président du tribunal
+La répudiation de la succession est déclarée au président du tribunal
 d’arrondissement.
 2 Le greffier du tribunal tient le registre des répudiations.
+1
 
 36
 
@@ -1479,11 +1535,18 @@ prononcer les héritiers venant immédiatement après eux.
 Art. 180 CCS 576
 Le président du tribunal d’arrondissement est compétent pour accorder une
 prolongation du délai de répudiation ou pour en fixer un nouveau.
-Art. 181 CCS 580
+Art. 181
+
+CCS 580
+
 1 L’héritier adresse la demande de bénéfice d’inventaire au président du
+
 tribunal d’arrondissement du lieu d’ouverture de la succession.
+
 2 Si sa demande est rejetée, il peut recourir au Tribunal cantonal, par la
+
 voie du recours en appel.
+
 Art. 182
 Les personnes morales régies par le droit cantonal ne peuvent accepter des
 successions qu’après avoir demandé le bénéfice d’inventaire.
@@ -1520,11 +1583,18 @@ ordonner le dépôt au greffe ou à l’étude du notaire désigné, des titres 
 livres de la succession. Les héritiers ont le droit d’assister à l’inventaire.
 2 S’il existe des biens hors de l’arrondissement, il est procédé par voie de
 commission rogatoire.
-Art. 187 CCS 581
+Art. 187
+
+CCS 581
+
 1 Tous les biens sont, en règle générale, estimés par un ou plusieurs experts
+
 nommés et assermentés par le président du tribunal.
+
 2 Les linges de corps et les vêtements des membres de la famille du défunt
+
 sont considérés comme leur propriété et ne sont pas portés à l’inventaire.
+
 Art. 188 CCS 581
 Sont portés à l’inventaire, mais laissés à la famille du défunt, les denrées,
 linges, meubles et ustensiles qui lui sont nécessaires pendant la durée du
@@ -1538,8 +1608,12 @@ Art. 190 CCS 581
 Le président pourvoit à la garde des meubles inventoriés. Il fait vendre, au
 mieux des intérêts des ayants droit, les biens dont la conservation serait
 dispendieuse.
-Art. 191 CCS 581, 585
+Art. 191
+
+CCS 581, 585
+
 1 Si les circonstances l’exigent et, notamment, s’il y a lieu de continuer
+
 l’exploitation commerciale, industrielle ou agricole du défunt, le président
 
 38
@@ -1552,10 +1626,16 @@ nomme un administrateur qui gère tout ou partie de la succession, à charge
 de rendre compte à qui il appartiendra.
 2 Les honoraires de l’administrateur, ainsi que les sûretés qu’il doit fournir
 sur requête s’il est un des héritiers, sont fixés par le président.
-Art. 192 CCS 587
+Art. 192
+
+CCS 587
+
 1 L’inventaire est clos par le président, qui en avise les héritiers par lettre
+
 recommandée. Le délai pour prendre parti court dès cette communication.
+
 2 Le président est compétent pour proroger ce délai.
+
 De la liquidation officielle
 Art. 193 CCS 593 à 596
 Le président du tribunal d’arrondissement statue, sous réserve du recours
@@ -1715,7 +1795,7 @@ par publication faite dans la Feuille officielle et par avis personnel adressé
 de celui-ci. Elle a lieu au Registre foncier et dure trente jours ; toute
 personne concernée peut, durant ce délai, former une réclamation auprès
 de la Direction. La décision de celle-ci est sujette à un recours au Tribunal
-administratif.
+cantonal.
 3 Le Conseil d’Etat désigne les territoires en mouvement permanent en
 approuvant le plan du périmètre ; cette décision est publiée dans la Feuille
 officielle et mentionnée au registre foncier sur les feuillets des immeubles
@@ -1731,8 +1811,10 @@ celle-ci a lieu selon la procédure prévue par la législation sur les
 remaniements parcellaires agricoles ou urbains, appliquée par analogie.
 De la prescription extraordinaire
 Art. 205 CCS 662
-1 Le possesseur d’un immeuble non immatriculé qui veut en requérir
+Le possesseur d’un immeuble non immatriculé qui veut en requérir
 l’inscription à titre de propriétaire s’adresse, par écrit, au président du
+
+1
 
 43
 
@@ -1751,11 +1833,18 @@ faire connaître dans un délai de six mois. Si aucune opposition ne se
 produit ou si l’opposition a été écartée par le juge compétent, il ordonne
 l’inscription de l’immeuble au registre foncier.
 Choses sans maître et biens du domaine public
-Art. 206 CCS 664
+Art. 206
+
+CCS 664
+
 1 Les choses sans maître, à l’exception de la chose perdue et du trésor,
+
 appartiennent à l’Etat ou à ceux à qui le droit a été reconnu de les occuper.
-2 Les immeubles immatriculés comme biens sans maître deviennent
+Les immeubles immatriculés comme biens sans maître deviennent
 propriété de l’Etat.
+
+2
+
 Art. 207 CCS 664
 L’exploitation et le commun usage des biens du domaine public, tels que
 routes, places, cours d’eau, lits de rivières, lacs, font l’objet de lois
@@ -1883,8 +1972,12 @@ Lorsque des vues existent depuis dix ans ou qu’un droit de vue est acquis
 sans fixation de distance, le voisin ne peut construire à moins de 5,40 m du
 bâtiment opposé, si les vues sont droites, et de 1,80 m, si elles sont
 obliques.
-Art. 230 CCS 686
+Art. 230
+
+CCS 686
+
 1 Les jours (ouvertures destinées uniquement à l’aération ou à l’éclairage
+
 d’un local) peuvent être établis du côté du fonds voisin, sans limitation de
 47
 
@@ -1906,8 +1999,12 @@ Art. 231
 Les dispositions relatives aux vues et jours ne sont point applicables
 lorsque les fonds sont séparés par le domaine public.
 Restrictions dans les plantations
-Art. 232 CCS 688 al. 3
+Art. 232
+
+CCS 688
+
 1 Les arbres de haute futaie qui ne sont pas des arbres fruitiers, les noyers
+
 et les châtaigniers ne peuvent être plantés à moins de 6 m ; les autres
 arbres fruitiers, si ce n’est en espalier, ainsi que les arbres forestiers de
 taillis soumis à une coupe périodique de dix ans, à moins de 3 m ; les
@@ -1919,19 +2016,27 @@ des côtes, des ravins et sur la limite de deux pâturages alpestres.
 3 Si le fonds voisin est une vigne, tout arbre et toute plante doivent être en
 principe d’une hauteur inférieure à la distance séparant ledit fonds du lieu
 de leur implantation.
-Art. 233 CCS 688
-Le voisin peut exiger la suppression ou l’écimage des végétaux plantés à
-une moindre distance dans un délai de dix ans dès la fin de l’année où la
-plantation a dépassé la hauteur légale. Si les arbres ont crû spontanément,
-le voisin peut exiger qu’ils soient arrachés tant qu’ils sont encore
-susceptibles d’être transplantés.
+Art. 233
 
+CCS 688
+
+1 Dans le cas de l’article 232 al. 1, le voisin peut exiger la suppression des
+
+arbres plantés à une moindre distance, si le propriétaire ne prouve qu’ils
+sont plantés depuis dix ans. S’ils ont crû spontanément, le voisin peut
+exiger qu’ils soient arrachés tant qu’ils sont encore susceptibles d’être
+transplantés.
+2 Dans le cas de l’article 232 al. 3, le voisin peut exiger la suppression ou
+l’écimage des arbres ou plantes implantés à une moindre distance dans un
 48
 
 Code civil – Loi d'application
 
 210.1
 
+délai de dix ans dès la fin de l’année où ils ont dépassé la hauteur légale. Si
+les arbres ou les plantes ont crû spontanément, le voisin peut exiger qu’ils
+soient arrachés tant qu’ils sont encore susceptibles d’être transplantés.
 Art. 234 CCS 687, 688
 1 Les branches qui avanceraient sur le fonds du voisin doivent, à sa
 demande, être coupées à 4,50 m du sol s’il s’agit d’arbres fruitiers, à 6 m,
@@ -1945,13 +2050,18 @@ fonds et s’approprier tous ceux qui y tombent.
 Art. 235 CCS 687, 688
 Les arbres ou branches coupés, arrachés ou brisés par le vent et projetés
 sur le fonds voisin, doivent être enlevés incessamment par le propriétaire.
-Art. 236 CCS 687, 688
+Art. 236
+
+CCS 687, 688
+
 1 Les arbres sur la ligne séparative appartiennent aux deux propriétaires,
+
 dans la proportion selon laquelle le tronc empiète sur l’un et l’autre des
 fonds.
 2 Chacun des deux propriétaires peut requérir que ces arbres soient abattus.
 3 L’arbre abattu est partagé entre les copropriétaires dans la proportion de
 leur droit.
+
 Art. 236bis
 1 Les propriétaires de forêts avoisinantes sont tenus d’abattre tous les bois
 situés à moins de 50 cm de distance de la ligne séparative de deux fonds
@@ -2106,12 +2216,14 @@ par toute personne pour aller d’une localité à une autre, ou pour rejoindre
 une route cantonale ou communale. Il est interdit d’y passer avec des
 chars, des chevaux et du bétail.
 Art. 259 CCS 695, 740
-1 Le sentier public est entretenu par la commune dont il emprunte le
+Le sentier public est entretenu par la commune dont il emprunte le
 territoire.
 2 Les frais de construction et d’entretien des ponts servant au sentier public
 sont également à sa charge.
 3 Si un pont traverse un cours d’eau formant limite entre deux communes,
 elles se répartissent les frais par moitié.
+1
+
 Art. 260 CCS 695, 740
 Toute personne intéressée à l’entretien d’un sentier public peut recourir à
 la voie administrative pour obliger la commune à le maintenir en bon état.
@@ -2139,7 +2251,7 @@ améliorations foncières est réservée.
 Art. 263 CCS 695, 740
 Le préfet prononce la suppression ou le maintien du sentier public, après
 avoir pris le préavis du conseil communal intéressé. Sa décision est sujette
-à recours au Tribunal administratif.
+à recours au Tribunal cantonal.
 Art. 264 CCS 695, 740
 S’il y a eu opposition fondée sur ce que le passage est dû en faveur d’un
 fonds, le litige est porté devant le juge.
@@ -2151,10 +2263,13 @@ nécessaire, des droits acquis et des restrictions prescrites par la loi.
 bétail ne puisse pénétrer sur le fonds voisin. Est considéré comme pâturage
 tout fonds servant principalement à faire brouter le bétail laissé en liberté.
 Art. 266 CCS 697
-1 A moins d’entente entre les propriétaires voisins, la haie vive n’est
+A moins d’entente entre les propriétaires voisins, la haie vive n’est
 plantée qu’à 60 cm de la ligne séparative des fonds. Si elle doit servir de
 clôture entre deux pâturages, elle peut être plantée dans l’alignement des
 bornes.
+
+1
+
 54
 
 Code civil – Loi d'application
@@ -2167,9 +2282,12 @@ s’effectuer au moins tous les deux ans ou tous les quatre ans, si la haie
 sépare deux pâturages.
 3 Le voisin a toujours le droit d’élaguer les branches de la haie qui
 avancent sur son fonds.
+Art. 267
 
-Art. 267 CCS 697
+CCS 697
+
 1 Toute clôture, hormis la haie vive, peut être établie dans l’alignement des
+
 bornes, à condition de ne pas excéder 120 cm de hauteur. Si elle doit
 dépasser ce maximum, elle sera reculée d’autant de la limite des fonds. Ces
 restrictions ne concernent pas la clôture des cours, jardins et pâturages, qui
@@ -2177,23 +2295,36 @@ peut être surélevée suivant les besoins.
 2 Le voisin acquiert la mitoyenneté de tout ou partie de la clôture, en
 payant la moitié de la valeur de la partie mitoyenne et du sol qu’elle
 occupe.
-Art. 268 CCS 697
+Art. 268
+
+CCS 697
+
 1 Le fossé de clôture doit être creusé de manière que le bord extérieur se
+
 trouve dans l’alignement des bornes et forme, du côté du fonds voisin, un
 talus dont la base est égale à la hauteur, à moins qu’il n’y ait des ouvrages
 de soutènement suffisants pour empêcher l’éboulement de terres.
 2 Les terres doivent être jetées du côté de celui qui creuse le fossé.
-Art. 269 CCS 697
+Art. 269
+
+CCS 697
+
 1 Toute clôture mitoyenne doit être entretenue à frais communs.
-2 Le propriétaire du fossé mitoyen ne peut pas se soustraire à cette
+2
+
+Le propriétaire du fossé mitoyen ne peut pas se soustraire à cette
 obligation en renonçant à la mitoyenneté, quand le fossé sert à
 l’assainissement de son fonds.
 Art. 270 CCS 697
 Le propriétaire d’un fonds attenant à un pâturage, qui convertit son fonds
 en pâturage, doit acheter la mitoyenneté de la clôture autre qu’une haie
 vive, au prix d’une équitable estimation.
-Art. 271 CCS 697
+Art. 271
+
+CCS 697
+
 1 Le propriétaire d’une haie mitoyenne dont le fonds a cessé d’être un
+
 pâturage depuis plus d’une année, le propriétaire d’une haie mitoyenne qui
 n’est pas tenu de clore son fonds, peuvent renoncer à la mitoyenneté de la
 haie, sans cependant pouvoir exiger qu’elle soit supprimée.
@@ -2211,8 +2342,12 @@ astreint à enlever la haie ou à la remplacer par une autre clôture.
 Art. 272 CCS 697
 Si la haie entre deux fonds de même nature est supprimée du consentement
 des deux propriétaires, ils en font le partage, à moins de droits acquis.
-Art. 273 CCS 697
+Art. 273
+
+CCS 697
+
 1 Si l’un des fonds seulement est un pâturage ou si les fonds séparés ne
+
 sont ni l’un ni l’autre des pâturages, le propriétaire du fonds grevé de la
 charge de clore peut s’en affranchir en abandonnant la clôture mise en bon
 état selon l’usage local et en payant au voisin une indemnité équivalente à
@@ -2220,8 +2355,12 @@ douze ans d’entretien.
 2 En cas de difficulté, le montant de cette indemnité est fixé par experts.
 3 Cette prescription n’est pas valable si l’obligation de clore résulte soit
 d’une convention, soit d’une disposition expresse de la loi.
-Art. 274 CCS 697
+Art. 274
+
+CCS 697
+
 1 Le mur de clôture entre deux fonds de niveau, mais de différente nature,
+
 est présumé appartenir exclusivement au propriétaire du fonds le plus
 précieux dans l’ordre qui suit : le jardin, la vigne, le verger, le pré, le
 champ, le bois.
@@ -2234,8 +2373,12 @@ duquel a été fait le rejet de la terre.
 est présumée appartenir au propriétaire du fonds le plus précieux.
 5 La haie entre un pâturage et un fonds d’une autre nature est présumée
 appartenir au propriétaire du pâturage.
-Art. 275 CCS 699
+Art. 275
+
+CCS 699
+
 1 A la demande du propriétaire, le juge de paix intime défense de pénétrer
+
 sur un fonds sous commination d’une amende de 50 fr. au plus. La défense
 est publiée dans la Feuille officielle et par affiche sur le terrain. Elle est
 subordonnée à l’autorisation préalable du Conseil d’Etat, s’il s’agit d’une
@@ -2349,13 +2492,15 @@ confluent actuel.
 2 Il peut être dérogé à cette prescription pour de justes motifs en vertu
 d’une autorisation du Conseil d’Etat.
 Art. 289 CCS 705
-1 Le propriétaire d’une source ne peut en changer le cours lorsqu’elle
+Le propriétaire d’une source ne peut en changer le cours lorsqu’elle
 alimente une installation hydraulique ou fournit l’eau nécessaire à un
 groupe d’habitations.
 2 Si cet usage ne résulte pas d’un droit acquis, le propriétaire de la source
 peut réclamer une indemnité fixée à dire d’experts.
+1
+
 Art. 290 CCS 691, 702
-1 Le propriétaire du fonds supérieur, qui veut construire dans le fonds
+Le propriétaire du fonds supérieur, qui veut construire dans le fonds
 inférieur un canal collecteur, peut être tenu de lui donner une longueur et
 une section telles que le propriétaire du fonds inférieur puisse s’en servir
 pour le dessèchement de son terrain sans nuire au dessèchement du fonds
@@ -2364,6 +2509,7 @@ supérieur.
 l’augmentation de la section ou du parcours du canal.
 3 Les frais d’entretien du canal sont répartis dans la même proportion que
 les frais d’établissement.
+1
 
 59
 
@@ -2484,9 +2630,12 @@ Code civil – Loi d'application
 3 Les opérations relatives à la constitution de ces droits de gages, sous
 
 forme d’hypothèques, sont exemptées des droits sur les gages immobiliers.
+Art. 319
 
-Art. 319 CCS 808, 809, 810, 811, 822
+CCS 808, 809, 810, 811, 822
+
 1 Le président du tribunal d’arrondissement est compétent pour intimer au
+
 propriétaire de l’immeuble grevé l’ordre de cesser tous actes
 dommageables, pour autoriser le créancier à prendre les mesures
 nécessaires et pour fixer au débiteur un délai pour s’exécuter.
@@ -2496,8 +2645,12 @@ petites parcelles, sur les sûretés à fournir par le propriétaire de l’imme
 grevé, sur le rétablissement de l’état antérieur et sur le remboursement
 réclamé par le créancier.
 De l’hypothèque
-Art. 320 CCS 828, 829
+Art. 320
+
+CCS 828, 829
+
 1 Si un immeuble est grevé au-delà de sa valeur, l’acquéreur qui n’est pas
+
 personnellement tenu des dettes, peut offrir aux créanciers, par
 l’intermédiaire du conservateur du registre foncier, le prix d’achat ou, en
 cas d’acquisition à titre gratuit, le montant de son évaluation de
@@ -2510,13 +2663,14 @@ les somme de déclarer dans le mois s’ils exigent la vente aux enchères
 publiques et fixe le montant des frais qu’ils doivent éventuellement
 avancer.
 Art. 321 CCS 828, 829
-1 Si les créanciers n’ont pas, dans le mois, requis la vente, l’état de
+Si les créanciers n’ont pas, dans le mois, requis la vente, l’état de
 répartition devient définitif et le conservateur distribue les fonds dès qu’ils
 lui sont versés.
 2 Si, par contre, la vente a été requise et l’avance des frais effectuée, le
 conservateur avise le juge de paix du lieu où se trouve situé l’immeuble.
 Le juge de paix pourvoit aux publications nécessaires, fait procéder aux
 enchères et transmet au conservateur le procès-verbal avec les sommes
+1
 
 63
 
@@ -2532,8 +2686,12 @@ Art. 322 CCS 832 à 834
 En cas d’aliénation totale ou partielle de l’immeuble grevé, le créancier qui
 ne veut pas libérer le débiteur primitif doit l’en informer, dans l’année, par
 l’entremise du conservateur du registre foncier.
-Art. 323 CCS 832 à 834
+Art. 323
+
+CCS 832 à 834
+
 1 En cas de parcellement de l’immeuble grevé et à défaut d’entente entre
+
 les intéressés, le conservateur du registre foncier procède à la répartition de
 la garantie entre les diverses parcelles. Il en informe tous les intéressés qui
 ont dix jours pour présenter leurs observations. Ce délai expiré, le
@@ -2629,13 +2787,14 @@ d’enregistrement dus à l’Etat et aux communes.
 partie des biens meubles de la succession jusqu’à acquittement des droits
 d’enregistrement.
 Art. 339 CCS 885
-1 Le Conseil d’Etat désigne les établissements de crédit et sociétés
+Le Conseil d’Etat désigne les établissements de crédit et sociétés
 coopératives qui sont autorisés à prêter sur engagement de bétail sans
 transfert de possession.
 2 Le registre des inscriptions est tenu par l’inspecteur du bétail et soumis à
 un contrôle régulier.
 3 Le Conseil d’Etat arrête le tarif des émoluments perçus pour les
 inscriptions et les opérations qui leur sont liées.
+1
 
 66
 
@@ -2659,7 +2818,7 @@ présenter un rapport annuel.
 règles concernant l’organisation, la comptabilité et le contrôle de ces
 établissements, la forme des reçus et le tarif des émoluments.
 Art. 342 CCS 916, 918
-1 Le Conseil d’Etat est compétent pour autoriser des établissements de
+Le Conseil d’Etat est compétent pour autoriser des établissements de
 crédit foncier à émettre des lettres de gage garanties sans contrat
 d’engagement spécial et sans nantissement par leurs titres hypothécaires et
 par les créances résultant de leurs opérations ordinaires.
@@ -2671,6 +2830,8 @@ décuple du capital de fondation de l’établissement, y compris la réserve, n
 le montant de ses titres hypothécaires.
 4 Le Conseil d’Etat fixe toutes autres conditions d’émission des lettres de
 gage.
+1
+
 Art. 343 Titre final 57
 Tous les dépôts, jusqu’à la somme totale de 5000 francs, au maximum,
 effectués sur carnets d’épargne dans les caisses d’épargne et
@@ -2794,7 +2955,6 @@ communes où les immeubles sont situés et par insertion dans la Feuille
 officielle. Lorsqu’il s’agit de meubles ou de récoltes, elle se fait au moins
 par affiche. Il doit y avoir un intervalle de huit jours au moins entre la
 dernière publication et le jour des enchères.
-
 Art. 353 CO 236
 La publication des enchères volontaires a lieu selon la convenance des
 intéressés.
@@ -2832,8 +2992,12 @@ enchérisseurs, les conditions de mise indiquent le délai dans lequel elle
 doit intervenir. Les enchérisseurs sont alors liés par leurs offres jusqu’à ce
 que l’option leur ait été communiquée par lettre recommandée ou jusqu’à
 expiration du délai.
-Art. 359 CO 236
+Art. 359
+
+CO 236
+
 1 L’huissier dresse et signe le procès-verbal de toute enchère publique et
+
 des adjudications, à moins que le secrétaire du préposé aux enchères ou un
 notaire n’en ait été chargé.
 2 Toutefois, lorsqu’il s’agit d’une vente immobilière, le procès-verbal doit
@@ -2875,11 +3039,8 @@ Art. 361
 Titre final 8b
 
 Art. 362 Titre final 9 à 10b
-Les articles 59 à 67, dans leur teneur au 31 décembre 1987, restent
+1 Les articles 59 à 67, dans leur teneur au 31 décembre 1987, restent
 applicables aux causes soumises à l’ancien droit (cf. art. 9, 9a al. 2, 9c, 9d
-
-1
-
 72
 
 Code civil – Loi d'application
@@ -2895,13 +3056,13 @@ prolongée (art. 234 CC 1907).
 2 Les préposés au registre du commerce pourvoient à l’exécution des
 prescriptions relatives au registre des régimes matrimoniaux ; ils
 enregistrent notamment les déclarations prévues aux articles 9e al. 1 et 10b
-alinéa 1 du Titre final.
+al. 1 du Titre final.
 Art. 363 à 366
 ...
 Art. 366bis Titre final 14a
-1 Les dossiers des procédures tendantes à des privations de liberté à des
-fins d’assistance en cours au 1er janvier 1981 sont immédiatement transmis
-aux autorités compétentes selon le nouveau droit.
+1 Les dossiers des procédures tendant à des privations de liberté à des fins
+d’assistance en cours au 1er janvier 1981 sont immédiatement transmis aux
+autorités compétentes selon le nouveau droit.
 2 Les dossiers des personnes privées de liberté à des fins d’assistance au 1er
 janvier 1981 sont transmis jusqu’au 31 janvier 1981 par les autorités qui en
 ont décidé sous l’ancien droit aux autorités compétentes selon le nouveau
