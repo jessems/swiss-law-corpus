@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BL"
 number: "211.54"
-title: "Regierungsratsverordnung über die Nachführung von Parzellarvermessungen durch private Ingenieur-Geometer"
+title: "Verordnung über die Nachführung der amtlichen Vermessung durch eine patentierte Ingenieur-Geometerin oder einen patentierten Ingenieur-Geometer"
 lang: "de"
-version: "1984-01-01"
-source: "https://www.lexfind.ch/tolv/10879/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/10880/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2895"
 format: "pdf"
 ---
@@ -13,90 +13,130 @@ format: "pdf"
 
 1
 
-Regierungsratsverordnung
-über die Nachführung von Parzellarvermessungen
-durch private Ingenieur-Geometer
-Vom 20. Dezember 1983
-GS 28.469
+Verordnung
+über die Nachführung der amtlichen Vermessung durch eine
+patentierte Ingenieur-Geometerin oder einen patentierten
+Ingenieur-Geometer (Nachführungsverordnung)
+Vom 4. Dezember 2007
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 151 des Gesetzes vom 30. Mai 1911 1 betreffend die Einführung des Schweizerischen Zivilgesetzbuches, beschliesst:
+GS 36.0411
+
+Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der
+Verfassung des Kantons Basel-Landschaft vom 17. Mai 19841 und auf § 172
+Absatz 2 des Gesetzes vom 16. November 2006 2 über die Einführung des
+Schweizerischen Zivilgesetzbuches (EG ZGB), beschliesst:
 §1
-Die Direktion des Innern bestimmt mit Zustimmung der betroffenen Gemeinde
-einen zuständigen Nachführungsgeometer. Dieser kann entweder Beamter des
-Kantons oder freierwerbender Ingenieur-Geometer (im folgenden privater Nachführungsgeometer) sein.
-2
-Können sich Gemeinde und Direktion des Innern nicht einigen, so entscheidet
-der Regierungsrat nach Anhören der Gemeinde.
-
+Aufgaben
 1
-
-§2
-Der Wohnsitz des privaten Nachführungsgeometers muss innerhalb des Kantons
-liegen.
-§3
-Die Ausführung der Nachführungsarbeiten durch private Nachführungsgeometer
-geschieht aufgrund eines Vertrages, der zwischen der Gemeinde, der Direktion
-des Innern 2 und dem Nachführungsgeometer abgeschlossen wird.
+Die patentierte Ingenieur-Geometerin oder der patentierte Ingenieur-Geometer,
+nachfolgend Nachführungsgeometerin oder Nachführungsgeometer genannt:
+a. besorgt die laufende Nachführung der Bestandteile der amtlichen Vermessung (Artikel 22 und 23 VAV 3 );
+b. führt in Koordination mit der kantonalen Vermessungsaufsicht die periodische
+Nachführung der Bestandteile der amtlichen Vermessung aus (Artikel 24
+VAV);
+c. ist für den Unterhalt der Bestandteile der amtlichen Vermessung besorgt
+(Artikel 31 Absatz 1 VAV);
+d. gewährt Einsicht in die Daten und Produkte und gibt Auszüge und Auswertungen ab (Artikel 34 - 36 VAV);
+e. beglaubigt die Richtigkeit von aus den Daten abgeleiteten Produkten durch
+Datum und Unterschrift (Artikel 37 VAV);
+f. liefert der GIS-Fachstelle des Vermessungs- und Meliorationsamtes zum
+vereinbarten Zeitpunkt die Daten der amtlichen Vermessung über die amtliche Vermessungsschnittstelle;
+g. archiviert die Auszüge für die Grundbuchführung und die technischen Dokumentationen.
 2
-Der Vertrag ist schriftlich abzufassen und von allen Beteiligten zu unterzeichnen. Der Vertrag regelt Rechte und Pflichten sowie Dauer des Vertragsverhältnisses und enthält zusätzliche Vereinbarungen zu den eidgenössischen und
-kantonalen gesetzlichen Vermessungsvorschriften, zu dieser Verordnung sowie
-zu technischen Weisungen des Vermessungsamtes.
 
+Die Nachführungsgeometerin oder der Nachführungsgeometer erledigt die ihr
+oder ihm übertragenen Aufgaben gemäss den eidgenössischen und kantonalen
+Vorschriften fachgerecht und innert Frist.
 1
+2
+3
+
+GS 29.276, SGS 100
+GS 36.153, SGS 211
+Verordnung vom 18. November 1992 über die amtliche Vermessung (VAV), SR 211.432.2
+
+80 - 1.1.2008
+
+2
 
 211.54
 
-2
-
-führung und Erhaltung der ihm anvertrauten Vermessungswerke zu widmen.
-2
-Er ist zur Verschwiegenheit über die aus seinem Auftrag erwachsenden amtlichen Angelegenheiten verpflichtet, die nach ihrer Natur oder gemäss besonderer
-Vorschrift geheimzuhalten sind.
-§5
-In den Vermessungswerken sind alle in der eidgenössischen Instruktion für die
-Vermarkung und Parzellarvermessung vom 10. Juni 1919 genannten Änderungen nachzutragen. Kantonale Ergänzungen zu dieser Instruktion, welche vom
-Eidgenössischen Justiz- und Polizeidepartement genehmigt sind, gibt das Vermessungsamt bekannt.
-§6
-Kanton und Gemeinde haben jederzeit Anspruch auf das Vermessungswerk.
-2
-Der private Nachführungsgeometer darf ausserhalb der ihm übertragenen
-Nachführungsaufgabe Bestandteile des Vermessungswerkes weder für sich noch
-für Dritte gewinnbringend nutzbar machen.
-
-1
-
-§7
-Die Nachführungsarbeiten dürfen nicht im Untervertrag weitervergeben werden.
-§8
-Massgebend für die Vergütung und Entschädigung von Nachführungsarbeiten ist
-die Regierungsratsverordnung vom 5. Dezember 19781 über die Gebühren für
-Nachführungsarbeiten in der Parzellarvermessung.
-§9
-Der Kanton haftet für die Richtigkeit der Grundbuchpläne.
-2
-Der Kanton kann im Falle von Schäden, die durch unsachgemässe Erfüllung
-des Nachführungsauftrages durch den privaten Nachführungsgeometer entstehen, diesen dafür haftbar machen.
 3
-Die Dauer der Haftung des privaten Nachführungsgeometers erstreckt sich auf
-10 Jahre nach Ausführung der Nachführungsarbeit.
-1
 
-§ 10
-Diese Verordnung tritt am 1. Januar 1984 in Kraft.
-
+Sie oder er sorgt für das notwendige Personal und die Sachmittel, die zur
+Aufgabenerfüllung nötig sind.
+4
+Sie oder er holt für eine umfangreiche Erneuerung von Bestandteilen der
+amtlichen Vermessung das Einverständnis der kantonalen Vermessungsaufsicht
+ein. Das Amt bestimmt, ob die Arbeiten Teil des Leistungsauftrags mit dem Bund
+sind oder zur ordentlichen Nachführung gehören.
+§2
+Berichterstattung
+Die Nachführungsgeometerin oder der Nachführungsgeometer erstattet der
+kantonalen Vermessungsaufsicht bis Ende Februar über ihre bzw. seine Tätigkeit
+im vergangenen Jahr Bericht. Die jeweiligen Themenbereiche der Berichterstattung werden von der kantonalen Vermessungsaufsicht bis Ende November
+bekannt gegeben.
+§3
+Schweigepflicht
+Die Nachführungsgeometerin oder der Nachführungsgeometer ist zur Verschwiegenheit verpflichtet betreffend die aus ihrer oder seiner Tätigkeit gewonnenen
+vertraulichen Informationen.
 §4
-Der private Nachführungsgeometer hat seine Tätigkeit in erster Linie der Nach-
 
+Kenntnisnahme des Nachführungsvertrages durch die
+kantonale Vermessungsaufsicht
+Der zwischen der Gemeinde und der Nachführungsgeometerin bzw. dem Nachführungsgeometer abgeschlossene Vertrag ist der kantonalen Vermessungsaufsicht zur unterschriftlichen Kenntnisnahme zuzustellen.
+§5
+
+Übergabe und Rückgabe der Bestandteile der amtlichen
+Vermessung
 1
+Auf den vertraglich vereinbarten Nachführungsbeginn überträgt die kantonale
+Vermessungsaufsicht der Nachführungsgeometerin oder dem Nachführungsgeometer die Bestandteile der amtlichen Vermessung.
+2
+Nach Beendigung des Vertragsverhältnisses übergibt die Nachführungsgeometerin oder der Nachführungsgeometer der kantonalen Vermessungsaufsicht
+die Bestandteile der amtlichen Vermessung. Diese nimmt eine Überprüfung auf
+Korrektheit und Vollständigkeit vor.
+§6
+Fehler und Mängel im Grunddatensatz
+Die Nachführungsgeometerin oder der Nachführungsgeometer behebt Fehler
+im Grunddatensatz, die sie oder er selbst verursacht hat, ohne Verzug auf eigene
+Kosten.
+2
+Stellt die Nachführungsgeometerin oder der Nachführungsgeometer Fehler im
+1
+
+80 - 1.1.2008
+
+211.54
+
+3
+
+Grunddatensatz fest, die sie oder er nicht selbst verursacht hat, macht sie oder
+er die kantonale Vermessungsaufsicht und die Gemeinde darauf aufmerksam.
+3
+Die Behebung von Fehlern in Daten mit rechtlicher Bedeutung bedarf der
+schriftlichen Zustimmung der betroffenen Grundeigentümerinnen und Grundeigentümer.
+§7
+Versicherung
+Die Nachführungsgeometerin oder der Nachführungsgeometer ist verpflichtet,
+eine Berufshaftpflichtversicherung abzuschliessen.
+§8
+Abgeltung der Nachführungsarbeiten
+Die Nachführungsgeometerin oder der Nachführungsgeometer stellt für die
+laufenden Nachführungsarbeiten Rechnung gemäss der Verordnung vom 25.
+November 1997 1 über die Gebühren für die Nachführungsarbeiten in der amtlichen Vermessung.
+§9
+Aufhebung bisherigen Rechts
+Die Regierungsratsverordnung vom 20. Dezember 1983 2 über die Nachführung
+von Parzellarvermessungen durch private Ingenieur-Geometer wird aufgehoben.
+§ 10
+Inkrafttreten
+Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
 1
 2
 
-GS 16.104/24.814, SGS 211
-Heute: Volkswirtschafts- und Sanitätsdirektion.
+GS 32.947, SGS 211.55
+GS 28.469, SGS 211.54
 
-28 - 1.1.1985
-
-1
-
-SGS 211.55, GS 26.870
+80 - 1.1.2008
