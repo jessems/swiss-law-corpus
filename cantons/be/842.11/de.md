@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "842.11"
 title: "Gesetz betreffend die Einführung der Bundesgesetze über die Kranken-, die Unfall- und die Militärversicherung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/103329/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/103358/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19931"
 format: "pdf"
 ---
@@ -26,13 +26,15 @@ beschliesst:
 I. Krankenversicherung
 1. Versicherungspflicht
 Art. 1
-Vollzug
+Vollzug und Verfahren [Fassung vom 28. 11. 2006]
 1 Für die Einhaltung der Versicherungspflicht in der obligatorischen Krankenpflegeversicherung sorgt die
 
 zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion (JGK).
 2 Sie befreit Personen von der Versicherungspflicht und weist Personen, die ihrer Versicherungspflicht
 
 nicht oder nicht rechtzeitig nachkommen, einem Versicherer zu.
+3 Der Regierungsrat regelt das Verfahren. [Eingefügt am 28. 11. 2006]
+
 Art. 2
 Versicherungsnachweis
 1 Jede Person mit Wohnsitz oder Aufenthalt im Kanton hat nachzuweisen, dass sie versichert ist.
@@ -60,7 +62,6 @@ Mitwirkung der Leistungserbringer
 1 Die Leistungserbringer melden der zuständigen Stelle der JGK alle im Kanton versicherungspflichtigen
 
 Personen, die von ihnen Leistungen beanspruchen und nicht versichert sind.
-
 2 Sie sind dabei von ihrer beruflichen Schweigepflicht entbunden.
 
 2. Leistungserbringer
@@ -161,17 +162,35 @@ Finanzielle Verhältnisse
 1 Die finanziellen Verhältnisse werden grundsätzlich nach dem Gesetz vom 21. Mai 2000 über die
 
 direkten Staats- und Gemeindesteuern [BSG 661.11] (StG) beurteilt.
-2 Massgebend ist dabei das reine Einkommen, zu dem fünf Prozent des reinen Vermögens dazu zu
+2 Es ist vom Reineinkommen auszugehen. Zu diesem sind dazuzurechnen [Absatz 2 Fassung vom 28. 11.
 
-rechnen sind.
-3 Beim Bestimmen des reinen Einkommens sind steuerbefreite Einkünfte dazu zu rechnen. Bei
+2006]
 
-Liegenschaften ist der tatsächliche Unterhalt zu berücksichtigen; der Regierungsrat legt einen Höchstwert
-fest.
-4 Beim Bestimmen des reinen Vermögens sind die Liegenschaften zum Verkehrswert einzusetzen. Dieser
+a
 
-Wert berechnet sich nach den Regeln der Berechnung der Grundstücke bei interkantonalen
-Steuerausscheidungen.
+fünf bis zehn Prozent des Reinvermögens gemäss Verordnung des Regierungsrates,
+
+b
+
+steuerbefreite Einkünfte,
+
+c
+
+der Aufwand für den Liegenschaftsunterhalt, soweit er einen durch Verordnung des
+Regierungsrates festgelegten Höchstwert überschreitet und
+
+d
+
+weitere vom Regierungsrat durch Verordnung zu bezeichnende Einkünfte, Erträge und
+Aufwendungen.
+
+3 Überschreitet das Bruttovermögen einen vom Regierungsrat durch Verordnung zu bestimmenden
+
+Betrag, besteht kein Anspruch auf Prämienverbilligung. [Fassung vom 28. 11. 2006]
+4 Beim Bestimmen des Reinvermögens [Fassung vom 28. 11. 2006] sind die Liegenschaften zum
+
+Verkehrswert einzusetzen. Dieser Wert berechnet sich nach den Regeln der Berechnung der Grundstücke
+bei interkantonalen Steuerausscheidungen.
 5 Das Nutzniessungsvermögen ist der berechtigten Person anzurechnen.
 
 Art. 17
@@ -183,36 +202,58 @@ abweichend von Artikel 16 bestimmt werden.
 2 Der Regierungsrat regelt die Einzelheiten in einer Verordnung.
 
 Art. 18
+
 3. Quellensteuerpflichtige Personen
 Bei Personen, die an der Quelle besteuert werden, bestimmen sich die finanziellen Verhältnisse nach den
 der Quellensteuer zu Grunde liegenden vergleichbaren Bruttoeinkünften. Die Artikel 16 und 17 gelten
 sinngemäss.
 Art. 19
 Persönliche und familiäre Verhältnisse
-
 1 Bei der Beurteilung der persönlichen und der familiären Verhältnisse wird auf die aktuellen Verhältnisse
 
 abgestellt.
-2 Die Familie wird als Einheit betrachtet. Zur Familie zählen die Ehegatten beziehungsweise die
+2 Die Familie wird als Einheit betrachtet. Zur Familien zählen [Absatz 2 Fassung vom 28. 11. 2006]
 
-eingetragenen Partnerinnen oder Partner beziehungsweise der allein stehende Elternteil sowie die Kinder,
-für die eine Unterhaltspflicht besteht oder die ihren Lebensunterhalt noch nicht dauernd aus eigenen
-Mitteln bestreiten. [Fassung vom 8. 9. 2005]
+a
+
+die Ehegatten beziehungsweise die eingetragenen Partnerinnen oder Partner,
+
+b
+
+der allein stehende Elternteil,
+
+c
+
+die Kinder,
+
+d
+
+die jungen Erwachsenen, wenn sie ledig sind und ihren Lebensunterhalt noch nicht dauernd aus
+einem eigenen Einkommen bestreiten, dessen Mindesthöhe vom Regierungsrat durch
+Verordnung festgelegt wird.
+
 3 Der Mehraufwand von Familien ist bei der Bestimmung der finanziellen Verhältnisse entsprechend den
 
 Grundsätzen der Sozialhilfe und des Sozialversicherungsrechts angemessen zu berücksichtigen.
-Art. 20
+Art. 20 [Fassung vom 28. 11. 2006]
 Höhe der Prämienverbilligung
-1 Die Höhe der Prämienverbilligung ist nach wirtschaftlichen Verhältnissen und nach Prämienregionen
+1 Der Regierungsrat stuft die Verbilligung der Prämien nach dem massgebenden Einkommen und nach
 
-abzustufen.
-2 Sie darf grundsätzlich 80 Prozent der vom Bund für den Kanton Bern festgelegten Durchschnittsprämie
+Prämienregionen ab.
+2 Die Höhe der Prämienverbilligung bestimmt sich aufgrund des nach den Artikeln 15 bis 19 ermittelten
 
-nicht übersteigen.
-3 Bei Personen, die Leistungen der Sozialhilfe oder Ergänzungsleistungen zur AHV- oder zur IV-Rente
+massgebenden Einkommens und nach der Prämienregion, in welcher die anspruchsberechtigte Person
+ihren Wohnsitz hat.
+3 Die Prämienverbilligung darf grundsätzlich 80 Prozent der vom Bund für den Kanton Bern festgelegten
+
+Durchschnittsprämie nicht übersteigen.
+4 Bei Personen, die Leistungen der Sozialhilfe oder Ergänzungsleistungen zur AHV- oder zur IV-Rente
 
 beziehen, kann die Verbilligung der ganzen Prämie entsprechen. Dabei kann auf Durchschnittsprämien
 abgestellt werden.
+5 Für anspruchsberechtigte Kinder und anspruchsberechtigte junge Erwachsene in Ausbildung beträgt die
+
+Verbilligung mindestens 50 Prozent der Prämie.
 4.2 Vollzug und Verfahren
 Art. 21
 Vollzug
@@ -227,13 +268,12 @@ Mitwirkung der Anstalten, Behörden und Versicherer
 
 zuständigen Stelle der JGK Personen, welche Ergänzungsleistungen zur AHV- oder zur IV-Rente oder
 Leistungen der Sozialhilfe beziehen.
-2 Die Versicherer melden der zuständigen Stelle der JGK alle Versicherten, gegen die sie für Forderungen
-
-aus der obligatorischen Krankenpflegeversicherung ein Betreibungsverfahren eingeleitet haben.
+2 ... [Aufgehoben am 28. 11. 2006]
 3 Die für den Vollzug der Prämienverbilligung benötigten Daten können der zuständigen Stelle der JGK im
 
 Rahmen eines Abrufverfahrens zugänglich gemacht werden.
 Art. 23
+
 Mitwirkung der kantonalen Steuerverwaltung
 1 Die kantonale Steuerverwaltung hat der zuständigen Stelle der JGK die für den Vollzug der
 
@@ -250,9 +290,10 @@ Feststellen des Anspruchs
 2 Der Regierungsrat bestimmt den Kreis der Personen, deren Anspruch auf eine Prämienverbilligung nur
 
 auf Antrag hin festgestellt wird.
-3 Die Verbilligung von Prämien kann jederzeit beantragt werden. Der Regierungsrat legt fest, wer für die
+3 Die Verbilligung von Prämien kann nur für das laufende Kalenderjahr beantragt werden. Der
 
-versicherte Person einen Antrag stellen kann.
+Regierungsrat legt durch Verordnung fest, wer für die versicherte Person einen Antrag stellen kann.
+[Fassung vom 28. 11. 2006]
 
 Art. 25
 Ausrichten der Prämienverbilligung
@@ -261,35 +302,27 @@ Ausrichten der Prämienverbilligung
 der monatlichen Prämie abzuziehen.
 2 Der Regierungsrat legt die Ausnahmen fest.
 
-Art. 26
+Art. 26 [Fassung vom 28. 11. 2006]
 Verjährung
-Der Anspruch auf eine Prämienverbilligung verjährt innerhalb von fünf Jahren seit seiner Entstehung.
+Der Anspruch auf eine Prämienverbilligung verjährt innerhalb von drei Jahren seit seiner Entstehung.
 Art. 27
 Rückerstattung
 1 Ungerechtfertigt bezogene Verbilligungsbeiträge sind zurückzuerstatten.
-2 Der Rückerstattungsanspruch verjährt nach einem Jahr, seit dem die zuständige Stelle der JGK davon
+2 Der Rückerstattungsanspruch verjährt ein Jahr, nachdem die zuständige Stelle der JGK davon Kenntnis
 
-Kenntnis erhalten hat, spätestens aber fünf Jahre nach dem Ausrichten der Prämienverbilligung.
+erhalten hat, spätestens aber drei Jahre nach dem Ausrichten der Prämienverbilligung. Wird der
+Rückerstattungsanspruch aus einer strafbaren Handlung hergeleitet, für welche das Strafrecht eine
+längere Verjährungsfrist vorsieht, so ist diese Frist massgebend. [Fassung vom 28. 11. 2006]
 3 Auf die Rückforderung kann ganz oder teilweise verzichtet werden, wenn die Rückerstattung für die
 
 betroffene Person wirtschaftlich eine Härte bedeutet.
 Art. 28
 Verluste der Versicherer
-1 Die Versicherer dürfen uneinbringliche Prämien und Kostenbeteiligungen nicht mit Vergütungen nach
-
-Artikel 42 KVG [SR 832.10] verrechnen.
+1 ... [Aufgehoben am 28. 11. 2006]
 2 Für uneinbringliche Prämien und Kostenbeteiligungen können die Versicherer Ersatz bei der
 
-zuständigen Stelle der JGK verlangen, wenn sie
-a
-
-trotz gebührender Sorgfalt bei der Einforderung von Prämien für die obligatorische
-Krankenpflegeversicherung Verluste erleiden,
-
-b
-
-auf das Aufschieben von Kostenübernahmen verzichten.
-
+zuständigen Stelle der JGK verlangen, wenn sie trotz gebührender Sorgfalt bei der Einforderung von
+Prämien für die obligatorische Krankenpflegeversicherung Verluste erleiden. [Fassung vom 28. 11. 2006]
 3 Ersetzt der Kanton den Verlust, so gehen die Ansprüche des Versicherers gegenüber der versicherten
 
 Person auf ihn über. Die Verlustscheine sind der zuständigen Stelle der JGK auszuhändigen.
@@ -304,25 +337,27 @@ Verwendung der Gelder Rechenschaft abzulegen.
 2 Mit der Abrechnung über die ausgerichteten Prämienverbilligungen ist ein Revisionsbericht
 
 einzureichen.
-Art. 30
+Art. 30 [Fassung vom 28. 11. 2006]
 Kantonsbeitrag
-1 Der vom Bund nach Artikel 66 Absatz 4 KVG [SR 832.10] für die Prämienverbilligung bereitgestellte
-
-Beitrag ist voll auszuschöpfen.
-2 Der Regierungsrat kann diesen Beitrag unter Berücksichtigung der finanziellen Lage des Kantons
-
-kürzen.
+Der Kanton hat den Bundesbeitrag nach Artikel 66 KVG voll auszuschöpfen. Er hat diesen durch einen
+eigenen Beitrag zu ergänzen, um die individuelle Prämienverbilligung nach dem vorliegenden Gesetz zu
+gewährleisten.
 Art. 31
 Abrechnung
 1 Die zuständige Stelle der JGK rechnet die Beiträge des Bundes mit dem Bund ab.
 2 Die Gemeinden, die unterstützenden Behörden und die Ausgleichskasse des Kantons Bern rechnen die
 
 den Empfängerinnen und den Empfängern von Sozialhilfen oder Ergänzungsleistungen zur AHV- oder zur
-
 IV-Rente bevorschussten Prämienverbilligungen mit der zuständigen Stelle der JGK ab.
 3 Die zuständige Stelle der JGK richtet den Gemeinden, den unterstützenden Behörden und der
 
 Ausgleichskasse des Kantons Bern Vorschüsse aus.
+4a. Vermeidung von Härtefällen [Eingefügt am 28. 11. 2006]
+Art. 31a [Eingefügt am 28. 11. 2006]
+Zur Vermeidung von Härtefällen kann der Regierungsrat durch Verordnung die vorläufige Zahlung von
+Prämien oder Kostenbeteiligungen durch den Kanton zugunsten von Versicherten vorsehen, die von
+einem Leistungsaufschub gemäss Artikel 64a KVG betroffen sind oder denen ein solcher unmittelbar
+droht.
 5. Datenverarbeitungssystem
 Art. 32
 1 Die zuständige Stelle der JGK betreibt in Erfüllung ihrer gesetzlichen Aufgaben zur Durchführung der
@@ -353,6 +388,7 @@ unter sich, mit Versicherten oder mit Dritten.
 2 Die Mitglieder des Verwaltungsgerichts beurteilen als Einzelrichterinnen oder Einzelrichter (Art. 128
 
 VRPG [BSG 155.21])
+
 a
 
 Streitigkeiten über die Verbilligung von Prämien für die obligatorische Krankenpflegeversicherung
@@ -360,7 +396,7 @@ und
 
 b
 
-Streitigkeiten über die Versicherungspflicht in der obligatorishen Krankenpflegeversicherung
+Streitigkeiten über die Versicherungspflicht in der obligatorischen Krankenpflegeversicherung
 
 Art. 36
 Schiedsgericht in Sozialversicherungsstreitigkeiten
@@ -379,7 +415,6 @@ Partei bei mutwilliger oder leichtfertiger Prozessführung solche Kosten ganz od
 betreffend die Zivilprozessordnung für den Kanton Bern [BSG 271.1] (ZPO).
 II. Unfallversicherung
 Art. 38
-
 Das Schiedsgericht in Sozialversicherungsstreitigkeiten beurteilt Streitigkeiten zwischen Versicherern und
 Medizinalpersonen, Laboratorien oder Heil- und Kuranstalten.
 III. Militärversicherung
@@ -421,6 +456,7 @@ Art. 42
 Berufsgeheimnis
 Die Parteien sind von der Pflicht zur Wahrung des Berufsgeheimnisses entbunden, soweit dies zur
 Feststellung des Sachverhalts in der streitigen Angelegenheit erforderlich ist.
+
 Art. 43
 Organisation
 1 Die Zusammensetzung des Schiedsgerichts sowie der Spruchbehörde, die Wahl der Richterinnen und
@@ -442,7 +478,6 @@ Vermittlungsverfahren
 Vorsitzende oder den neutralen Vorsitzenden des Schiedsgerichts ein Vermittlungsverfahren durchgeführt
 werden.
 2 Das Ladungsgesuch hat neben dem Antrag eine kurze Begründung zu enthalten.
-
 3 Misslingt das Vermittlungsverfahren, so ist der Klägerin oder dem Kläger die Klagebewilligung zu
 
 erteilen. Die Klagefrist beträgt drei Monate.
@@ -495,10 +530,10 @@ Folgende Erlasse werden geändert:
 1. Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege [BSG 155.21] (VRPG):
 2. Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Invalidenversicherung [BSG
 841.21] (EG IVG):
-3. Gesetz vom 5. März 1961 über Kinderzulagen für Arbeitnehmerinnen und Arbeitnehmer [BSG
-832.71] (Kinderzulagengesetz; KZG):
+3. Gesetz vom 5. März 1961 über Kinderzulagen für Arbeitnehmerinnen und Arbeitnehmer
+[Aufgehoben durch G vom 11. 6. 2008 über die Familienzulagen, BSG 832.71] (Kinderzulagengesetz;
+KZG):
 Art. 51
-
 Aufhebung von Erlassen
 Folgenden Erlasse werden aufgehoben:
 1. Gesetz vom 28. Juni 1964 über die Krankenversicherung;
@@ -515,6 +550,8 @@ Der Vizestaatsschreiber: Krähenbühl
 Anhang
 6.6.2000 G
 BAG 00–135, in Kraft am 1. 1. 2001
-Änderung
+Änderungen
 8.9.2005 G
 BAG 06–39, in Kraft am 1. 1. 2007
+28.11.2006 G
+BAG 07–86, in Kraft am 1. 1. 2008
