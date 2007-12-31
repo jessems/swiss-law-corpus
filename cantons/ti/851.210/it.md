@@ -1,116 +1,176 @@
 ---
 jurisdiction: "TI"
 number: "851.210"
-title: "Regolamento della legge di applicazione della legge federale del 19 marzo 1965 concernente le prestazioni complementari all’ assicurazione federale per la vecchiaia, i superstiti e l’ invalidità del 16 dicembre 1997"
+title: "Regolamento della legge di applicazione della legge federale 6 ottobre 2006 concernente le prestazioni complementari all’assicurazione federale per la vecchiaia, i superstiti e l’invalidità"
 lang: "it"
-version: "1998-08-27"
-source: "https://www.lexfind.ch/tolv/100616/it"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/100640/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19624"
 format: "pdf"
 ---
 
 6.4.5.3.1
 Regolamento
-della legge di applicazione della legge federale del 19 marzo 1965
-concernente le prestazioni complementari all’ assicurazione federale per la
-vecchiaia, i superstiti e l’ invalidità del 16 dicembre 1997
-(Reg. LAPC)
-(del 1° luglio 1998)
+della legge di applicazione della legge federale 6 ottobre 2006
+concernente le prestazioni complementari
+all’assicurazione federale per la vecchiaia,
+i superstiti e l’invalidità (Reg. LaLPC)
+(del 19 dicembre 2007)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-vista la legge di applicazione della legge federale del 19 marzo 1965 concernente le prestazioni
-complementari all’ assicurazione federale per la vecchiaia, i superstiti e l’ invalidità (LAPC),
-atteso che i termini usati nel regolamento sono da intendersi sia al maschile che al femminile.
-d e c r e t a :
+vista la legge di applicazione della legge federale del 6 ottobre 2006 concernente le prestazioni
+complementari all’assicurazione federale per la vecchiaia, i superstiti e l’invalidità (LaLPC) del 23
+ottobre 2007,
+atteso che i termini utilizzati sono da intendersi sia al maschile che al femminile,
+decreta:
 TITOLO I
-Agenzia AVS
-Collaborazione (artt. 6 e 7 LAPC)
-1L’ agenzia AVS competente assiste nella compilazione del formulario le persone che, per sé o
+Disposizioni generali
+Competenze cantonali (art. 4 LaLPC)
 Art. 1
-per terzi, intendono presentare richiesta di prestazioni complementari.
-2L’ agenzia collabora con la Cassa cantonale di compensazione AVS/AI/IPG nell’ accertamento di tutti i fatti
-rilevanti ai ﬁni della decisione, in particolare le condizioni personali ed economiche e le comunica le sue
-osservazioni.
-3Avvalendosi della collaborazione degli altri uﬃci comunali, l’ agenzia comunica alla Cassa cantonale di
-compensazione AVS/AI/IPG ogni mutamento della situazione del beneﬁciario e dei membri della sua
-famiglia del quale viene a conoscenza e che potrebbe ripercuotersi sulla prestazione complementare, in
-particolare:
-a) ogni cambiamento delle condizioni personali;
-b) ogni modifica del reddito o della sostanza;
-c) ogni cambiamento di indirizzo.
+Il Consiglio di Stato stabilisce mediante decreto esecutivo:
+a) la tassa giornaliera presa in considerazione a causa di un soggiorno in un istituto o in un
+ospedale;
+b) l’importo per le spese personali riconosciute agli assicurati che soggiornano in istituto o in
+ospedale (spillatico).
 TITOLO II
-Disposizioni penali
-Autorità competenti (art. 16 cpv. 2 LAPC)
+Rimborso delle spese di malattia e d’invalidità
+Documentazione (art. 6 LaLPC)
 Art. 2
-Il perseguimento delle infrazioni previste dall’ art. 16 cpv. 2 LPC spetta all’ Istituto delle
-assicurazioni sociali.
-TITOLO III
-Prestito ipotecario e fideiussione del Cantone
-Prestito ipotecario (art. 18 LAPC)
-a) Richiesta e decisione
-1La domanda di credito ipotecario è presentata alla Cassa cantonale di compensazione
+Le spese sono rimborsate soltanto se comprovate da fatture o da ricevute di
+pagamento.
+Fornitori di prestazioni (art. 6 LaLPC)
 Art. 3
-AVS/AI/IPG sull’ apposito formulario. La Cassa cantonale di compensazione AVS/AI/IPG la trasmette alla
-Banca dello Stato del Cantone Ticino, corredata dalla necessaria documentazione.
-2La Banca dello Stato del Cantone Ticino esamina la richiesta e decide dopo essersi consultata con la
-Cassa cantonale di compensazione AVS/AI/IPG.
-3La Banca dello Stato del Cantone Ticino comunica la sua decisione, per iscritto, al richiedente,
-informandone simultaneamente la Cassa cantonale di compensazione AVS/AI/IPG.
-b) Importo ed utilizzo del prestito
-1La Cassa cantonale di compensazione AVS/AI/IPG comunica alla Banca dello Stato del
+Il Consiglio di Stato definisce mediante decreto esecutivo l’elenco dei fornitori di
+prestazioni ai quali possono essere direttamente rimborsate le spese fatturate e non ancora
+pagate e la modalità per la consegna dei letti elettrici.
+Trattamenti dentari (art. 13 LaLPC)
+1Sono rimborsate solo le spese fatturate da dentisti in possesso di un diploma federale
 Art. 4
-Cantone Ticino l’ importo mensile da corrispondere:
-a) alla concessione del prestito;
-b) all’ inizio di ogni anno civile;
-c) ad ogni cambiamento della situazione economica o personale del beneficiario del prestito.
-2Il beneﬁciario può usufruire del prestito retroattivamente dal primo giorno del mese di deposito della
-
-richiesta di prestazioni complementari o di modifica della prestazione complementare.
-Fideiussione del Cantone (art. 19 LAPC)
-a) Competenza e genere di fideiussione
-1La ﬁdeiussione è prestata dal Cantone per il tramite della Cassa cantonale di compensazione
+o da dentisti che sono in possesso di un’autorizzazione cantonale per esercitare la professione.
+2Le spese fatturate da dentisti in possesso di un diploma conseguito all’estero sono rimborsate
+solo se essi sono in possesso di un’autorizzazione cantonale ad esercitare la professione.
+Soggiorno temporaneo in un ospedale,
+soggiorno di convalescenza e soggiorno
+temporaneo in una stazione
+balneoterapica (art. 15, 16 e 17 LaLPC)
 Art. 5
-AVS/AI/IPG.
-2La fideiussione è prestata sotto forma di una fideiussione semplice ai sensi dell’ art. 495 CO.
-b) Importo della fideiussione
-1L’ importo massimo, calcolato sull’ arco di dieci anni, della somma garantita corrisponde all’
+La quota per le spese di mantenimento corrisponde all’importo previsto per il vitto
+dell’articolo 11 cpv. 2 dell’Ordinanza sull’assicurazione per la vecchiaia e per i superstiti del 31
+ottobre 1947 (OAVS).
+Spese di trasporto (art. 22 cpv. 4 LaLPC)
 Art. 6
-importo equivalente alla diminuzione annua o alla perdita annua della prestazione complementare.
-2La fideiussione garantisce, oltre all’ importo di cui al cpv. 1, anche:
-a) gli interessi ipotecari;
-b) le spese per la costituzione delle garanzie ipotecarie;
-c) le spese bancarie.
-c) Modifiche
-1In caso di modiﬁca della situazione economica o personale del beneﬁciario del prestito, la
+Per l’utilizzo di altri mezzi di trasporto le spese sono rimborsate secondo i parametri
+seguenti:
+a) in caso di utilizzo dell’automobile privata (consegna o ammortizzazione da parte
+dell’assicurazione invalidità), in ragione di 25 centesimi al chilometro;
+b) in caso di utilizzo dell’automobile privata, in ragione di 65 centesimi al chilometro al massimo;
+
+1
+
+c)
+
+in caso di utilizzo di un taxi, in ragione delle spese effettive sostenute.
+
+Mezzi ausiliari riconosciuti (art. 23 LaLPC)
 Art. 7
-Cassa cantonale di compensazione AVS/AI/IPG ne da immediata comunicazione alla Banca dello Stato del
-Cantone Ticino.
-2In caso di utilizzo totale del prestito, decesso di uno dei beneﬁciari del prestito, separazione o divorzio, è
-necessario presentare una nuova richiesta di prestito ipotecario.
-3In caso di decesso del beneﬁciario del prestito, la ﬁdeiussione viene a scadere. In caso di divorzio, la
-fideiussione viene a scadere se il beneficiario del prestito non è più proprietario dell’ abitazione.
-d) Pagamento della Cassa cantonale
-di compensazione AVS/AI/IPG
-1La Banca dello Stato del Cantone Ticino può far valere il suo credito nei confronti della Cassa
+I beneficiari di prestazioni complementari hanno diritto al rimborso delle spese
+d’acquisto o alla consegna in prestito dei seguenti mezzi ausiliari:
+1. ortesi del tronco, se esistono insufficienze funzionali della colonna vertebrale con disturbi
+dorsali notevoli o alterazioni della colonna vertebrale comprovate da esame clinico
+radiologico, non influenzabili o solo influenzabili con provvedimenti sanitari;
+2. scarpe modificate o rifiniture ortopediche costose di scarpe confezionate;
+3. occhiali per afachici o lenti a contatto dopo operazione della cataratta, per gli occhiali per
+afachici provvisori utilizzati subito dopo l’operazione sono rimborsate le spese di noleggio fino
+a un massimo di 60 franchi.
+Mezzi ausiliari per ciechi o
+grandi invalidi della vista (art. 23 LaLPC)
 Art. 8
-cantonale di compensazione AVS/AI/IPG soltanto alle condizioni di cui all’ art. 495 CO e delle disposizioni
-del presente regolamento.
-2Essa è tenuta a preventivamente realizzare il pegno oggetto dell’ ipoteca.
-TITOLO IV
-Disposizione finale e abrogativa
-Disposizone abrogativa
+I beneficiari di prestazioni complementari hanno diritto alla consegna in prestito dei
+seguenti mezzi ausiliari:
+1. bastoni lunghi per ciechi;
+2. cani guida per ciechi, se è provato che l’assicurato sa occuparsi di un cane guida e grazie a
+tale aiuto può spostarsi autonomamente fuori casa. I costi del noleggio del cane guida sono a
+carico dell’assicurazione;
+3. macchine per scrivere in Braille;
+4. magnetofoni destinati ai ciechi ed ai minorati gravi della vista per riprodurre testi letterari
+registrati su nastro magnetico.
+Mezzi ausiliari per stabilire
+contatti con l’ambiente (art. 23 LaLPC)
 Art. 9
-È abrogato il regolamento d’ applicazione della legge del 21 dicembre 1965 concernente le
-prestazioni complementari all’ assicurazione federale per la vecchiaia, i superstiti e l’ invalidità, del 15 marzo
-1966.
-Disposizione finale
+I beneficiari di prestazioni complementari hanno diritto alla consegna in prestito dei
+seguenti mezzi ausiliari:
+1. macchine elettriche per scrivere, se l’assicurato, a causa di paralisi o di altre infermità degli
+arti superiori, non è in grado né di scrivere a mano, né con una macchina per scrivere
+ordinaria;
+2. macchine automatiche per scrivere, se l’assicurato non è in grado né di parlare né di scrivere
+a causa di paralisi e può stabilire contatti con l’ambiente solamente mediante tale
+apparecchio;
+3. magnetofoni, se l’assicurato, affetto da paralisi, non può leggere libri da solo e necessita di
+tale apparecchio per riprodurre testi letterari registrati su nastro magnetico;
+4. volta pagine, se l’assicurato che adempie le condizioni per aver diritto ad un magnetofono
+necessita del volta pagine al posto di un magnetofono;
+5. dispositivi automatici di comando del telefono, se l’assicurato, affetto da grave paralisi, non
+essendo ricoverato né in un ospedale né in un istituto specializzato per malati cronici, può
+stabilire contatti con l’ambiente soltanto mediante tale dispositivo.
+Apparecchi di trattamento
+e di cura (art. 23 LaLPC)
 Art. 10
-Previa approvazione federale 1), il presente regolamento è pubblicato nel Bollettino uﬃciale delle
-leggi e degli atti esecutivi del Cantone Ticino ed entra in vigore con effetto retroattivo dal 1° gennaio 1998.
+I beneficiari di prestazioni complementari hanno diritto alla consegna in prestito dei
+seguenti mezzi ausiliari:
+1. respiratori in caso di insufficienza respiratoria;
+2. inalatori;
+3. installazioni sanitarie complementari automatiche, se l’assicurato non è in grado altrimenti di
+provvedere da solo all’igiene del corpo;
+4. elevatori per malati, se un medico attesta la necessità di un tale mezzo per le cure a
+domicilio;
+5. letti azionati elettricamente, se è confermato dal medico che il letto azionato elettricamente è
+indispensabile per la cura a domicilio;
+6. seggette;
+7. sedie per persone affette da cossartrosi;
+8. potenze collegate al letto d’ospedale.
+TITOLO III
+Agenzia AVS
 
-Pubblicato nel BU 1998, 292.
+2
 
-Note:
-1)
+Collaborazione (art. 27 e 28 LaLPC)
+1L’agenzia AVS competente assiste nella compilazione del formulario le persone che,
+Art. 11
+per sé o per terzi, intendono presentare richiesta di prestazioni complementari.
+2L’agenzia collabora con la Cassa cantonale di compensazione AVS/AI/IPG nell’accertamento di
+tutti i fatti rilevanti ai fini della decisione, in particolare le condizioni personali ed economiche e le
+comunica le sue osservazioni.
+3Avvalendosi della collaborazione degli altri uffici comunali, l’agenzia comunica alla Cassa
+cantonale di compensazione AVS/AI/IPG ogni cambiamento della situazione del beneficiario e dei
+membri della sua famiglia del quale viene a conoscenza e che potrebbe ripercuotersi sulla
+prestazione complementare, in particolare:
+a) cambiamento delle condizioni personali;
+b) modifica del reddito o della sostanza;
+c) cambiamento di indirizzo.
+TITOLO IV
+Disposizioni penali
+Autorità competenti (art. 39 cpv. 2 LaLPC)
+1Il perseguimento delle infrazioni previste dall’art. 39 cpv. 2 LaLPC spetta al
+Art. 12
+Dipartimento della sanità e della socialità.
+2Allo scopo esso si avvale dell’Istituto delle assicurazioni sociali.
+TITOLO V
+Disposizioni finali e abrogative
+Disposizione abrogativa
+Art. 13
+È abrogato il regolamento del 1° luglio 1998 della legge di applicazione della legge
+federale del 19 marzo 1965 concernente le prestazioni complementari all’assicurazione federale
+per la vecchiaia, i superstiti e l’invalidità del 16 dicembre 1997.
+Disposizione finale
+1Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
+Art. 14
+esecutivi del Cantone Ticino.
+2Previa approvazione federale1, il regolamento entra in vigore dal 1° gennaio 2008.
 
-Approvazione federale: 27 agosto 1998 - BU 1998, 294.
+Pubblicato nel BU 2008, 106.
+
+1
+
+Approvazione federale: 4 febbraio 2008 - BU 2008, 108.
+
+3
