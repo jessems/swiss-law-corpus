@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "40.4325"
 title: "VERORDNUNG über die Schadenwehr"
 lang: "de"
-version: "2007-06-01"
-source: "https://www.lexfind.ch/tolv/87430/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/87432/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17738"
 format: "pdf"
 ---
@@ -12,12 +12,12 @@ format: "pdf"
 40.4325
 VERORDNUNG
 über die Schadenwehr (Schadenwehrverordnung)
-(vom 5. April 19951; Stand am 1. Juni 2007)
+(vom 5. April 1995 1 ; Stand am 1. Januar 2008)
 
 Der Landrat des Kantons Uri,
 gestützt auf Artikel 36 des Bundesgesetzes vom 7. Oktober 1983 über den
-Umweltschutz2, auf Artikel 49 des Bundesgesetzes vom 24. Januar 1991
-über den Schutz der Gewässer3 und auf Artikel 9 der kantonalen Verordnung vom 21. September 1983 über den Gewässerschutz4,
+Umweltschutz (USG) 2 , auf Artikel 49 des Bundesgesetzes vom 24. Januar
+1991 über den Schutz der Gewässer (GSchG) 3 und auf Artikel 9 der kantonalen Verordnung vom 21. September 1983 über den Gewässerschutz,
 beschliesst:
 1. Abschnitt:
 
@@ -41,20 +41,19 @@ namentlich die Gewässer, durch Mineralölprodukte, durch chemische
 oder radioaktive Stoffe, Erzeugnisse oder Gegenstände schädigt;
 c) Schadenverursacher: jedermann, der einen Schadenfall verursacht oder
 der für einen Zustand verantwortlich ist, der einen Schadenfall verursacht;
-d) Behelfsmaterial: mobiles Material, um die Folgen eines Schadenfalls abzuwehren, zu beseitigen oder im Sinne einer ersten Massnahme zu
+d) Behelfsmaterial: mobiles Material, um die Folgen eines Schadenfalls
+abzuwehren, zu beseitigen oder im Sinne einer ersten Massnahme zu
 mindern.
 2 Wo diese Verordnung Behörden, Funktionen oder Personen bezeichnet,
 gilt sie für beide Geschlechter.
 ___________
 1
+2
+3
 
 AB vom 13. April 1995
 SR 814.01
-3
 SR 814.20
-4
-RB 40.4315
-2
 
 1
 
@@ -69,7 +68,7 @@ Allgemeine Sorgfaltspflicht
 
 1 ...
 
-5
+4
 
 2 Wer Anlagen betreibt oder Stoffe lagert oder transportiert, die Schadenfäl-
 
@@ -89,9 +88,10 @@ Artikel 5
 
 Subsidiaritätsprinzip
 
-1 Die Schadenwehr greift ein, wenn ein Schadenfall durch private Massnah-
+1 Die
 
-men nicht oder nicht wirksam vermieden, eingedämmt oder behoben werden kann.
+Schadenwehr greift ein, wenn ein Schadenfall durch private Massnahmen nicht oder nicht wirksam vermieden, eingedämmt oder behoben
+werden kann.
 2 In dringlichen Fällen und wenn zu erwarten ist, dass die Massnahmen des
 Schadenverursachers zum vornherein nicht genügen, kann die Schadenwehr unverzüglich eingreifen.
 Artikel 6
@@ -114,8 +114,7 @@ Schadenwehr
 
 dern und soweit nicht private oder öffentliche Betriebe dafür verantwortlich
 ___________
-
-5
+4
 
 Aufgehoben durch LRB vom 15. November 2006, in Kraft gesetzt auf den 1. Juni 2007
 (AB vom 1. Dezember 2006).
@@ -146,11 +145,9 @@ Organisation
 1 Jede Einwohnergemeinde errichtet eine Gemeindeölwehr. Sie kann diese
 
 Aufgabe der gemeindlichen Feuerwehr übertragen.
-
 2 Die Gemeindeölwehren organisieren sich nach den örtlichen Bedürfnissen
 
 selbständig.
-
 3 Die Gemeindeölwehren haben sich, soweit notwendig, gegenseitig zu un-
 
 terstützen.
@@ -161,7 +158,7 @@ Aufgaben
 Die Gemeindeölwehren haben bei Schadenfällen auf ihrem Gemeindegebiet
 Sofortmassnahmen nach dem Behelf des Schweizerischen Feuerwehrverbandes zu ergreifen. Vermögen sie damit den Schadenfall nicht zu beheben, haben sie dessen Auswirkungen möglichst gering zu halten, bis weitere Organe der Schadenwehr eingreifen.
 2. Unterabschnitt:
-Artikel 10
+Artikel 10 5
 
 Regionale Ölwehrstützpunkte
 
@@ -170,21 +167,18 @@ Organisation
 1 Die regionalen Ölwehrstützpunkte sind:
 
 a) die Ölwehr Altdorf;
-b) die Ölwehr Erstfeld;
+___________
+5
+
+Fassung gemäss LRB vom 24. September, in Kraft gesetzt auf den 1. Januar 2008
+(AB vom 5. Oktober 2007).
 
 3
 
 40.4325
-c) die Ölwehr der Werkhöfe Flüelen und Göschenen;
-d) die Ölwehr Andermatt.
-2 Das Einsatzgebiet richtet sich nach der Regelung der Stützpunktfeuerwehren im Kanton Uri und nach den Konzepten über den Einsatz der Rettungsund Löschformationen auf den Nationalstrassen.
-3 Die Standortgemeinde stellt aus ihrem Feuerwehrkorps die Mannschaft für
-den regionalen Ölwehrstützpunkt.
-4 Wenn nötig, kann der Regierungsrat weitere Gemeinden verpflichten, Feuerwehrleute aus ihrem Bestand zur Verfügung zu stellen.
-5 Der Regierungsrat ordnet den Einsatz der regionalen Ölwehrstützpunkte.
-6 Der Regierungsrat kann mit den Standortgemeinden von regionalen Ölwehrstützpunkten Verträge schliessen, damit diese die Aufgaben der
-Ölwehr der Werkhöfe Flüelen und Göschenen übernehmen oder diese
-unterstützen.
+b) die Ölwehr Erstfeld;
+c) die Ölwehr Andermatt.
+2 Das Einsatzgebiet richtet sich nach der Regelung der Stützpunktfeuerwehren im Kanton Uri.
 Artikel 11
 
 Aufgaben
@@ -198,26 +192,15 @@ Regionaler Chemiewehrstützpunkt
 Artikel 12
 1 Der regionale Chemiewehrstützpunkt Gotthard (Göschenen) sorgt für den
 
-Chemiewehrersteinsatz bei Gefährdung und Schadenfällen durch Chemikalien in seiner Einsatzregion im Gebiet Amsteg bis Biasca.
+Chemiewehrersteinsatz bei Gefährdung und Schadenfällen durch Chemikalien in seiner Einsatzregion. 6
 2 Der Regierungsrat sorgt für eine ausreichende Koordination und Mannschaft.
-3 Das zuständige Amt6 sorgt für die Organisation des regionalen Chemiewehrstützpunkts.
-4 Der Regierungsrat kann den regionalen Chemiewehrstützpunkt Gotthard
-mit der Betriebsfeuerwehr der Nationalstrasse des Werkhofes Göschenen
-zu einem umfassenden Schadenwehrstützpunkt Gotthard zusammenlegen.
-
+3 Das zuständige Amt 7 sorgt für die Organisation des regionalen Chemiewehrstützpunkts.
+4 …8
 Übergangsbestimmung
-Der regionale Chemiewehrstützpunkt wird erst eingerichtet, wenn der Bund (SBB,
-Nationalstrasse, EMD) grundsätzlich beschliesst, auch mit diesem Chemiewehrstützpunkt namentlich seine Pflicht zur Risikobewältigung nach Artikel 10 des Bundesgesetzes über den Umweltschutz mitzuerfüllen.
 
-___________
-6
-
-Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
-
-4
-
-40.4325
 4. Unterabschnitt:
+
+9
 
 Chemiewehrhauptstützpunkt
 
@@ -226,8 +209,32 @@ Artikel 13
 
 denfällen durch Mineralölprodukte oder Chemikalien im ganzen Kantonsgebiet, soweit der Einsatz der regionalen Stützpunkte in deren Einsatzgebiet
 nicht ausreicht, um den Schadenfall zu bewältigen.
-2 Der Regierungsrat sorgt für eine ausreichende Koordination und Mannschaft.
-3 Das zuständige Amt7 sorgt für die Organisation des Chemiewehrhauptstützpunkts.
+
+___________
+6
+
+Fassung gemäss LRB vom 24. September, in Kraft gesetzt auf den 1. Januar 2008
+(AB vom 5. Oktober 2007).
+7
+Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
+8
+Aufgehoben durch LRB vom 24. September 2007, in Kraft gesetzt auf den
+1. Januar 2008 (AB vom 5. Oktober 2007).
+9
+Aufgehoben durch LRB vom 24. September 2007, in Kraft gesetzt auf den
+1. Januar 2008 (AB vom 5. Oktober 2007).
+
+4
+
+40.4325
+2 Der Regierungsrat sorgt für eine ausreichende Koordination und Mann-
+
+schaft.
+3 Das zuständige Amt 10
+
+sorgt für die Organisation des Chemiewehrhaupt-
+
+stützpunkts.
 5. Unterabschnitt:
 
 Strahlenwehrstützpunkt
@@ -236,18 +243,17 @@ Artikel 14
 1 Die Strahlenwehr besteht aus dem Strahlenwehrstützpunkt Erstfeld. Sie ist
 
 der Gemeindefeuerwehr Erstfeld angegliedert.
-
 2 Der Strahlenwehrstützpunkt greift ein bei allen Gefährdungen und Scha-
 
 denfällen durch radioaktives Material im ganzen Kantonsgebiet.
-
 3 Der Regierungsrat sorgt für eine ausreichende Koordination und Mann-
 
 schaft.
+4 Das zuständige Amt 11
 
-zuständige Amt8 sorgt für die Organisation des Strahlenwehrstützpunkts.
-4 Das
+sorgt für die Organisation des Strahlenwehrstütz-
 
+punkts.
 6. Unterabschnitt:
 Artikel 15
 
@@ -255,39 +261,39 @@ Artikel 15
 
 Zuständige Fachstelle
 
-Das zuständige Amt9:
+Das zuständige Amt 12 :
 a) berät die Organe der Schadenwehr in fachtechnischen Fragen;
 b) erteilt diesen Organen Weisungen, soweit das notwendig ist für eine
 wirksame Schadenwehr;
 c) führt den Schadenkataster nach Artikel 43 der Verordnung über den
-Schutz der Gewässer vor wassergefährdenden Flüssigkeiten10.
-
-___________
-7
-
-Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
-Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
-9
-Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
-10
-SR 814.226.21
-8
-
-5
-
-40.4325
+Schutz der Gewässer vor wassergefährdenden Flüssigkeiten 13 .
 Artikel 16
 
 Schadenplatzkommando
 
-1 Der Regierungsrat ordnet die Alarmierung und das Schadenplatzkomman-
+1 Der
 
-do bei Einsätzen der Schadenwehr.
-
-2 Die zuständige Fachstelle11 löst den Schadenplatzkommandanten in der
-
+Regierungsrat ordnet die Alarmierung und das Schadenplatzkommando bei Einsätzen der Schadenwehr.
+2 Die zuständige Fachstelle 14 löst den Schadenplatzkommandanten in der
 Leitung der Massnahmen ab, sobald die Mittel der Schadenwehr nicht mehr
 benötigt werden.
+
+___________
+10
+
+Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
+Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
+12
+Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
+13
+SR 814.226.21
+14
+Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
+11
+
+5
+
+40.4325
 4. Abschnitt
 
 Ausbildung
@@ -296,9 +302,11 @@ Artikel 17
 
 Übungspflicht
 
-1 Alle Organe der Schadenwehr haben jährlich mindestens eine Übung, pe-
+1 Alle
 
-riodisch auch koordinierte Übungen mit verschiedenen Organen der Schadenwehr, durchzuführen.
+Organe der Schadenwehr haben jährlich mindestens eine Übung,
+periodisch auch koordinierte Übungen mit verschiedenen Organen der
+Schadenwehr, durchzuführen.
 2 Der Regierungsrat regelt die Ausbildung und das Kurswesen der Schadenwehr.
 5. Abschnitt:
 
@@ -316,25 +324,17 @@ Inhalt der Ausrüstung
 
 Die Ausrüstung der Gemeindeölwehren besteht mindestens aus einem geeigneten Notbesteck, aus den erforderlichen Einsatzplänen sowie aus den
 Kanalisationsübersichtsplänen des Einsatzbereiches mit eingezeichneten
-Kontroll- und Einlaufschächten. Die Gemeinden haben diese Pläne zu erstellen und nachzuführen.
+Kontroll- und Einlaufschächten. Die Gemeinden haben diese Pläne zu
+erstellen und nachzuführen.
 Artikel 20
 
 Unterbringung
 
-1 Die
+1 Die Standortgemeinden sorgen für die Unterbringung der Gemeindeölweh-
 
-Standortgemeinden sorgen für die Unterbringung der Gemeindeölwehren, der regionalen Ölwehrstützpunkte Altdorf, Erstfeld und Andermatt
-und des Strahlenwehrstützpunktes Erstfeld.
+ren, der regionalen Ölwehrstützpunkte Altdorf, Erstfeld und Andermatt und
+des Strahlenwehrstützpunktes Erstfeld.
 2 Der Kanton sorgt für die Unterbringung der übrigen Organe der Schadenwehr.
-
-___________
-11
-
-6
-
-Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
-
-40.4325
 6. Abschnitt:
 
 Kosten
@@ -343,14 +343,20 @@ Artikel 21
 
 Grundsatz
 
-1 Unter Vorbehalt von Absatz 2 und 3 trägt der Kanton die Kosten der Scha-
+1 Unter
 
-denwehr für deren:
+Vorbehalt von Absatz 2 und 3 trägt der Kanton die Kosten der
+Schadenwehr für deren:
 a) Ausrüstung;
 b) Ausbildung;
 c) Unterbringung;
 d) Einsatzbereitschaft.
-2 Die Gemeinden tragen die Kosten für die Einsatzbereitschaft, die Unterbringung, die Pflichtübungen sowie die weitere, nicht vom Kanton angeordnete Ausbildung der Gemeindeölwehren. Das gleiche gilt für die Standortgemeinde der regionalen Ölwehrstützpunkte.
+6
+
+40.4325
+2 Die Gemeinden tragen die Kosten für die Einsatzbereitschaft, die Unter-
+
+bringung, die Pflichtübungen sowie die weitere, nicht vom Kanton angeordnete Ausbildung der Gemeindeölwehren. Das gleiche gilt für die Standortgemeinde der regionalen Ölwehrstützpunkte.
 3 Für die Unterbringung der regionalen Ölwehrstützpunkte vereinbart der
 Regierungsrat angemessene Entschädigungen.
 4 Für Hilfeleistungen durch betriebseigene Organe der Schadenwehr kann
@@ -364,20 +370,15 @@ Artikel 22
 Im Schadenfall
 a) Kostenpflicht des Schadenverursachers
 
-1 Der Schadenverursacher trägt die Kosten zur Feststellung, Abwehr, Behe-
+1 Der Schadenverursacher trägt die Kosten zur Feststellung, Abwehr, Be-
 
-bung oder Schadensminderung eines Schadenfalls. Mehrere Schadenverursacher haften solidarisch. Vorbehalten bleiben abweichende Regelungen
-des übergeordneten Rechts.
+hebung oder Schadensminderung eines Schadenfalls. Mehrere Schadenverursacher haften solidarisch. Vorbehalten bleiben abweichende Regelungen des übergeordneten Rechts.
 2 Der Schadenverursacher wird mit Verfügung belangt:
 a) von der Standortgemeinde, wenn eine Gemeindeölwehr oder ein regionaler Ölwehrstützpunkt im Einsatz stand;
 b) vom Kanton in den übrigen Fällen.
 3 Kann der Schadenverursacher nicht ermittelt werden oder ist er zahlungsunfähig, trägt der Kanton die Kosten. Gemeinden und andere öffentliche
 Körperschaften können nach Massgabe ihres Interesses zur Kostentragung
 beigezogen werden. Der Regierungsrat bestimmt die Anteile. Dessen Entscheid unterliegt der Verwaltungsgerichtsbeschwerde an das Obergericht.
-
-7
-
-40.4325
 Artikel 23
 
 b) massgebliche Kosten
@@ -397,12 +398,15 @@ Strafen
 1 Wer vorsätzlich oder fahrlässig:
 
 a) die allgemeinen Sorgfaltspflichten verletzt (Art. 3 Abs. 1);
+7
+
+40.4325
 b) Anlagen betreibt oder Stoffe lagert oder transportiert, die Schadenfälle
 bewirken können, ohne das erforderliche Behelfsmaterial griffbereit zu
 halten bzw. mitzuführen (Art. 3 Abs. 2);
 c) die Meldepflicht nach Artikel 3 Absatz 3 verletzt;
 d) die Pflichten als Schadenverursacher missachtet (Art. 4);
-wird mit Busse12 bestraft.
+wird mit Busse 15 bestraft.
 2 Das Verfahren richtet sich nach den Bestimmungen der Strafrechtspflege.
 Artikel 25
 
@@ -417,29 +421,15 @@ Vollzug
 1 Der Regierungsrat beaufsichtigt den Vollzug dieser Verordnung. Er kann
 
 nähere Vorschriften in einem Reglement erlassen.
-
 2 Soweit diese Verordnung den Kanton als zuständig erklärt und nicht ein
 
-besonderes Organ bezeichnet, hat das zuständige Amt13 die entsprechenden Verfügungen und Massnahmen zu treffen.
+besonderes Organ bezeichnet, hat das zuständige Amt 16 die entsprechenden Verfügungen und Massnahmen zu treffen.
 Artikel 27
 
 Aufhebung bisherigen Rechts
 
 Die Verordnung vom 26. September 1979 über den Schadendienst zum
-Schutz der Gewässer (Ölwehrverordnung)14 wird aufgehoben.
-___________
-12
-
-Fassung gemäss LRB vom 14. Juni 2006, in Kraft gesetzt auf den 1. Januar 2007
-(AB vom 7. Juli 2006).
-13
-Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
-14
-RB 40.4325
-
-8
-
-40.4325
+Schutz der Gewässer (Ölwehrverordnung) 17 wird aufgehoben.
 Artikel 28
 
 Inkrafttreten
@@ -447,17 +437,24 @@ Inkrafttreten
 1 Diese Verordnung unterliegt dem fakultativen Referendum. Gestützt auf
 
 Artikel 37 des Bundesgesetzes über den Umweltschutz ist sie vom Bund zu
-genehmigen15.
-2 Der Regierungsrat bestimmt, wann die Verordnung in Kraft tritt16.
+genehmigen 18 .
+2 Der Regierungsrat bestimmt, wann die Verordnung in Kraft tritt 19 .
+
 Im Namen des Landrates
 Der Präsident: Stefan Küttel
 Der Kanzleidirektor: Dr. Peter Huber
-
 ___________
 15
-16
 
+Fassung gemäss LRB vom 14. Juni 2006, in Kraft gesetzt auf den 1. Januar 2007
+(AB vom 7. Juli 2006).
+16
+Amt für Umweltschutz; siehe Organisationsreglement (RB 2.3322).
+17
+RB 40.4325
+18
 Vom Bund genehmigt am 29. April 1996.
+19
 Vom Regierungsrat in Kraft gesetzt auf den 1. Juli 1996 (AB vom 28. Juni 1996).
 
-9
+8
