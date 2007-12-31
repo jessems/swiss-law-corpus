@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "910.113"
 title: "Verordnung über Strukturverbesserungen in der Landwirtschaft"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/100990/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/101011/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19697"
 format: "pdf"
 ---
@@ -126,11 +126,12 @@ Transportanlagen
 8.
 
 Sicherung und
-30
 Wiederherstellung von
-kulturtechnischen Anlagen und
-landwirtschaftliche
+kulturtechnischen Anlagen
+und landwirtschaftliche
 Hochbauten
+
+30
 
 35
 
@@ -218,6 +219,17 @@ Wegen
 
 40
 
+17. [Eingefügt
+
+Projekte zur regionalen
+
+40
+
+40
+
+40
+
+am 24. 10. 2007] Entwicklung
 2 Für Strukturverbesserungen nach den Ziffern 8 sowie 10 bis 14 sind die Kantonsbeiträge innerhalb der
 
 Höchstansätze pauschal auszurichten.
@@ -225,6 +237,9 @@ Höchstansätze pauschal auszurichten.
 
 dortigen Höchstansätze Kantonsbeiträge geleistet werden, sofern nicht ausreichende Beiträge oder
 Darlehen aufgrund anderer Erlasse erhältlich sind.
+4 Werden die Beiträge im Rahmen einer Programmvereinbarung mit dem Bund ausgerichtet, erhöht sich
+
+der Höchstansatz nach Absatz 1 um den jeweiligen Bundesanteil. [Eingefügt am 24. 10. 2007]
 Art. 3
 2. Weitere Beitragsgegenstände
 1 Kantonsbeiträge können in sinngemässer Anwendung der Ansätze nach Artikel 2 Absatz 1 auch
@@ -246,11 +261,15 @@ Art. 4
 Ausserordentliche Beiträge
 1 Für dringend notwendige Strukturverbesserungen können im Berggebiet Beiträge über die Ansätze nach
 
-Artikel 2 Absatz 1 hinaus gewährt werden, wenn sich die Massnahmen anderweitig nicht finanzieren
-lassen.
+Artikel 2 Absätze 1 und 4 [Fassung vom 24. 10. 2007] hinaus gewährt werden, wenn sich die Massnahmen
+anderweitig nicht finanzieren lassen.
 2 Die ausserordentlichen Beiträge dürfen zusammen mit den ordentlichen Beiträgen nicht mehr als 50
 
 Prozent der beitragsberechtigen Kosten ausmachen.
+3 Werden die Beiträge im Rahmen einer Programmvereinbarung mit dem Bund gewährt, können die
+
+ausserordentlichen und ordentlichen Beiträge zusammen mit dem Bundesanteil bis zu 100 Prozent der
+beitragsberechtigten Kosten ausmachen. [Eingefügt am 24. 10. 2007]
 Art. 5
 Projektstudien
 Die Abteilung Strukturverbesserungen (ASV) [Fassung vom 27. 1. 1999] kann Vorhaben wie
@@ -261,11 +280,13 @@ Beitragsbemessung
 1 Bei der Festsetzung des Beitrages ist die wirtschaftliche Leistungsfähigkeit der Person,
 
 Personengemeinschaft oder Körperschaft zu berücksichtigen, die den Beitrag erhält.
-2 Bei Gesamt- und Umweltmeliorationen findet Absatz 1 keine Anwendung.
+2 Bei Gesamt- und Umweltmeliorationen sowie bei Projekten zur regionalen Entwicklung findet Absatz 1
 
+keine Anwendung. [Fassung vom 24. 10. 2007]
 Art. 7
 Nicht beitragsberechtigte Kosten
 Für die Berechnung der Beiträge bleiben unberücksichtigt:
+
 a
 
 Verwaltungskosten;
@@ -346,12 +367,12 @@ Art. 12
 
 Ausbildung verfügen, ein zukunftsgerichtetes Betriebskonzept vorlegen und sich in der Regel über eine
 erfolgreiche Betriebsführung ausweisen.
+
 2 Die geplanten baulichen Massnahmen müssen mindestens den Grundsätzen der Integrierten Produktion
 
 Rechnung tragen.
 Art. 13
 3. Verfahren
-
 1 Beitragsgesuche sind bei der ASV [Fassung vom 27. 1. 1999] einzureichen.
 2 Die ASV [Fassung vom 27. 1. 1999] beurteilt die Gesuche in der Reihenfolge ihres Eintreffens.
 3 Sie gewährt die Beiträge bei Vorliegen der Voraussetzungen nach der Prioritätenordnung der
@@ -447,12 +468,12 @@ Schaden.
 3 Zur Festlegung der Rückerstattung von Beiträgen kann der Perimeter in Zonen mit abgestuften
 
 Ansätzen unterteilt werden.
+
 4 Die ASV [Fassung vom 27. 1. 1999] teilt die einschlägigen Verfügungen den das Projekt unterstützenden
 
 Gemeinden mit.
 Art. 16
 2. Anmerkung im Grundbuch
-
 1 Die Rückerstattungspflicht und wichtige, an die Beitragsgewährung geknüpfte Bedingungen und
 
 Auflagen sind im Grundbuch anzumerken.
@@ -504,13 +525,13 @@ Mitwirkung anderer Stellen
 ASV [Fassung vom 27. 1. 1999] die zur Beurteilung der Gesuche erforderlichen Auskünfte kostenlos; von
 den Gesuchstellerinnen und Gesuchstellern einzureichende Betriebsberatungsgutachten gehen zu deren
 Lasten.
+
 2 Für die Bestellung und Änderung von Grundpfandrechten zur Sicherung der Investitionshilfen dürfen
 
 keine Abgaben erhoben werden.
 Art. 23
 Ertragswert
 Der nach der Bundesgesetzgebung massgebende Ertragswert entspricht dem für die kantonale
-
 Steuerveranlagung massgebenden amtlichen Wert.
 4. Datenzugriff und Rechtspflege
 Art. 24
@@ -566,11 +587,14 @@ Die Präsidentin: Zölch
 Der Staatsschreiber: Nuspliger
 Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 21. November 1997
 Anhang
+
 5.11.1997 V
 BAG 97–113, in Kraft am 1. 1. 1998
 Änderungen
-
 27.1.1999 V
 BAG 99–19, in Kraft am 1. 1. 1999
 22.10.2003 V
 BAG 03–97, in Kraft am 1. 1. 2004
+24.10.2007 EV
+zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen im
+Bereich Strukturverbesserungen, BAG 07–128 (Art. 2), in Kraft am 1. 1. 2008
