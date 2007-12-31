@@ -4,8 +4,8 @@ sr: "235.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/381"
 title: "Ordinanza del 7 giugno 2004 sulla gestione in rete dei dati relativi agli Svizzeri all'estero (Ordinanza VERA)"
 lang: "it"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/381/20040701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-381-20040701-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/381/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-381-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 sulla gestione in rete dei dati relativi agli Svizzeri all’estero
 (Ordinanza VERA)
-del 7 giugno 2004 (Stato 29 giugno 2004)
+del 7 giugno 2004 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 6 della legge federale del 24 marzo 20001 sul trattamento di dati
@@ -209,11 +209,13 @@ dati sull’assistenza sociale;
 
 u.
 
-dati sull’adesione al fondo di solidarietà per gli Svizzeri all’estero (Soliswiss) se si dispone dell’autorizzazione scritta della persona immatricolata.
+dati sull’adesione al fondo di solidarietà per gli Svizzeri all’estero (Soliswiss) se si dispone dell’autorizzazione scritta della persona immatricolata;
 
+v.6 numero d’assicurato di cui all’articolo 50c della legge federale del 20 dicembre 19467 sull’assicurazione per la vecchiaia e per i superstiti (numero
+d’assicurato AVS).
 2 Per permettere lo svolgimento dei compiti nel quadro dell’AVS facoltativa sono
-elaborati i seguenti dati personali:
 
+elaborati i seguenti dati personali:
 a.
 
 cognome;
@@ -262,6 +264,32 @@ l.
 
 dati sull’arrivo e sulla partenza.
 
+Art. 3a8
+
+Registrazione corrente del numero d’assicurato AVS
+
+In caso d’iscrizione in VERA di persone di cittadinanza svizzera a cui non è ancora
+stato attribuito un numero d’assicurato, VERA richiede all’Ufficio centrale di compensazione la comunicazione del numero d’assicurato AVS. La procedura è disciplinata dall’articolo 134quater dell’ordinanza del 31 ottobre 19479 sull’assicurazione per
+la vecchiaia e per i superstiti.
+
+6
+7
+8
+9
+
+Introdotta dal n. 4 dell’all. all’O del 21 nov. 2007 sull’armonizzazione dei registri, in
+vigore dal 1° gen. 2008 (RS 431.021).
+RS 831.10
+Introdotto dal n. 4 dell’all. all’O del 21 nov. 2007 sull’armonizzazione dei registri, in
+vigore dal 1° gen. 2008 (RS 431.021).
+RS 831.101
+
+3
+
+235.22
+
+Protezione dei dati
+
 Art. 4
 
 Trattamento di dati personali
@@ -291,12 +319,6 @@ alla Direzione delle risorse e della rete esterna, Mansioni consolari e Amminist
 
 Cassa svizzera di compensazione per consultazione su un server separato da VERA,
 gestito dalla Direzione delle risorse e della rete esterna, Mansioni consolari.
-3
-
-235.22
-
-Protezione dei dati
-
 3 In singoli casi, i dati personali possono essere comunicati alle autorità se queste ne
 hanno bisogno per lo svolgimento dei compiti affidati loro dalla legge.
 
@@ -308,7 +330,6 @@ Accesso ai dati
 
 ed ai relativi collaboratori se ne hanno bisogno per svolgere i compiti affidati loro
 dalla legge.
-
 2 La Direzione delle risorse e della rete esterna del Dipartimento, Mansioni consola-
 
 ri, controlla ogni anno se continuano a sussistere i presupposti per le autorizzazioni
@@ -326,10 +347,20 @@ all’articolo 1 possono chiedere per iscritto e documentando la propria identit
 Mansioni consolari.
 
 2 Le informazioni sono rilasciate per iscritto e sono gratuite.
-3 Ai sensi dell’articolo 9 della legge federale del 19 giugno 19926 sulla protezione
+3 Ai sensi dell’articolo 9 della legge federale del 19 giugno 199210 sulla protezione
 dei dati, le informazioni possono essere rifiutate, limitate o differite.
 
+10
+
+4
+
+RS 235.1
+
+Ordinanza VERA
+
 Art. 8
+
+235.22
 
 Diritto di rettifica
 
@@ -354,17 +385,6 @@ regolamento sul trattamento dei dati che disciplina le misure di organizzazione 
 sicurezza e il controllo del trattamento dei dati. Conformemente alle disposizioni
 relative al diritto sulla protezione dei dati, prende adeguate misure organizzative e
 tecniche.
-
-6
-
-4
-
-RS 235.1
-
-Ordinanza VERA
-
-235.22
-
 2 Ogni trattamento di dati deve essere protetto con profili personali degli utenti e con
 
 parole di identificazione. I dati sono trasmessi sotto forma di crittogramma.
@@ -398,29 +418,46 @@ b.
 
 i dati personali corredati dell’indicazione «defunto».
 
-2 È fatto salvo l’articolo 12 delle Istruzioni del 28 settembre 19997 sull’obbligo
-
-generale di offerta e di versamento dei documenti all’Archivio federale, in merito
-alla gestione di archivi paralleli.
-Art. 14
-
-Archiviazione
-
-Prima di distruggerli, la Direzione delle risorse e della rete esterna, Mansioni
-consolari, propone i dati all’Archivio federale.
-
-Sezione 5: Entrata in vigore
-Art. 15
-La presente ordinanza entra in vigore 1° luglio 2004.
-
-7
-
-Non pubblicate in RU.
-
 5
 
 235.22
 
+Protezione dei dati
+
+2 È fatto salvo l’articolo 12 delle Istruzioni del 28 settembre 199911 sull’obbligo
+generale di offerta e di versamento dei documenti all’Archivio federale, in merito
+alla gestione di archivi paralleli.
+
+Art. 14
+
+Archiviazione
+
+Prima di distruggerli, la Direzione delle risorse e della rete esterna, Mansioni consolari, propone i dati all’Archivio federale.
+
+Sezione 5:12 Disposizioni finali
+Art. 14a
+
+Disposizioni transitorie concernenti la modifica del 21 novembre
+2007
+
+Il numero d’assicurato AVS delle persone già iscritte in VERA al momento della
+prima attribuzione e comunicazione completa del numero d’assicurato AVS viene
+registrato. La procedura è disciplinata dagli articoli 133bis e 134quater dell’ordinanza
+del 31 ottobre 194713 sull’assicurazione per la vecchiaia e per i superstiti.
+
+Sezione 6:14 Entrata in vigore
+Art. 15
+La presente ordinanza entra in vigore 1° luglio 2004.
+
+11
+12
+13
+14
+
 6
 
-Protezione dei dati
+Non pubblicate in RU.
+Introdotta dal n. 4 dell’all. all’O del 21 nov. 2007 sull’armonizzazione dei registri, in
+vigore dal 1° gen. 2008 (RS 431.021).
+RS 831.101
+Originaria Sezione 5.
