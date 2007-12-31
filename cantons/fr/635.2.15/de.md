@@ -1,43 +1,50 @@
 ---
 jurisdiction: "FR"
 number: "635.2.15"
-title: "Beschluss über den Abzug der Beerdigungskosten für die Berechnung der Einregistrierungsgebühren"
+title: "Verordnung über den Abzug der Beerdigungskosten für die Berechnung der Erbschaftssteuer"
 lang: "de"
-version: "1997-01-01"
-source: "https://www.lexfind.ch/tolv/18689/de"
+version: "2008-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/635.2.15/versions/5310/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4360"
-format: "pdf"
+format: "lexwork"
 ---
 
 635.2.15
-Beschluss
-vom 12. Januar 1988
 
-über den Abzug der Beerdigungskosten für die Berechnung
-der Einregistrierungsgebühren
+Verordnung über den Abzug der Beerdigungskosten für die Berechnung der Erbschaftssteuer
+
+vom 14.10.2008 (Fassung in Kraft getreten am 01.01.2008)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf die Artikel 14 Bst. d, 25 und 65 des Gesetzes vom 4. Mai 1934
-über die Einregistrierungsgebühren;
-in Erwägung:
-Der Abzug der Beerdigungskosten beträgt zurzeit maximal 5000 Franken
-für die Berechnung der Einregistrierungsgebühren und der
-Zusatzgebühren.
-Da die Beerdigungskosten erheblich gestiegen sind, ist es angebracht,
-diesen Betrag auf 10 000 Franken zu erhöhen.
-Auf Antrag der Finanzdirektion,
+
+gestützt auf den Artikel 22 Abs. 1 Bst. b des Gesetzes vom 14. September 2007 über die Erbschafts- und Schenkungssteuer (ESchG);
+
+auf Antrag der Finanzdirektion,
 
 beschliesst:
-Art. 1
-Bei der Berechnung der Einregistrierungsgebühren und der entsprechenden
-Zusatzgebühren der Gemeinden werden die Beerdigungskosten im Betrag
-von 10 000 Franken pauschal in Abzug gebracht. Auf Vorweisung von
-Belegen können Beerdigungskosten bis zum Höchstbetrag von 15 000
-Franken abgezogen werden.
-Art. 2
-1 Dieser Beschluss tritt am 1. Januar 1988 in Kraft.
-2
-Er ist im Amtsblatt zu veröffentlichen, in die Amtliche
-Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
 
-1
+###### Art. 1
+
+<sup>1</sup> Bei der Berechnung der Erbschaftssteuer und der entsprechenden Gemeinde-Zusatzabgabe werden die Beerdigungskosten im Betrag von 10'000 Franken pauschal in Abzug gebracht. Gegen Vorweisen von Belegen können Beerdigungskosten bis zum Höchstbetrag von 15'000 Franken abgezogen werden.
+
+###### Art. 2
+
+<sup>1</sup> Der Beschluss vom 12. Januar 1988 über den Abzug der Beerdigungskosten für die Berechnung der Einregistrierungsgebühren (SGF 635.2.15) wird aufgehoben.
+
+###### Art. 3
+
+<sup>1</sup> Diese Verordnung wird rückwirkend auf den 1. Januar 2008 in Kraft gesetzt.
+
+2008_111
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 14.10.2008 | Erlass | Grunderlass | 01.01.2008 | 2008_111 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 14.10.2008 | 01.01.2008 | 2008_111 |
