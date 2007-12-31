@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/225"
 title: "Loi fédérale du 3 octobre 2003 sur la péréquation financière et la compensation des charges (PFCC)"
 short: "PFCC"
 lang: "fr"
-version: "2005-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/225/20050401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-225-20050401-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/225/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-225-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ la compensation des charges
 613.2
 
 (PFCC)
-du 3 octobre 2003 (Etat le 15 août 2006)
+du 3 octobre 2003 (Etat le 1er janvier 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 47, 48, 50 et 135 de la Constitution1,
@@ -573,7 +573,7 @@ répartition des tâches entre la Confédération et les cantons6.
 
 8
 
-RS 613.1
+[RO 1959 961, 1967 1569, 1974 139, 1980 1791, 1985 1945, 1991 857 appendice ch. 12]
 FF 2002 2415
 
 Et compensation des charges
@@ -583,12 +583,13 @@ Et compensation des charges
 3 Le Conseil fédéral fixe la date de l’entrée en vigueur en tenant compte de l’état de
 la collaboration intercantonale assortie d’une compensation des charges.
 
-Date de l’entrée en vigueur:7
-art. 20: 1er avril 2005
-l’entrée en vigueur des autres dispositions sera fixée ultérieurement.
+Date de l’entrée en vigueur: 1er janvier 20087
+art. 20: 1er avril 20058
 
 7
+8
 
+O du 7 nov. 2007 (RO 2007 6821)
 ACF du 3 mars 2005 (RO 2005 1489 1637).
 
 9

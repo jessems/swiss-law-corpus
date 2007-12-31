@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/225"
 title: "Legge federale del 3 ottobre 2003 concernente la perequazione finanziaria e la compensazione degli oneri (LPFC)"
 short: "LPFC"
 lang: "it"
-version: "2005-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/225/20050401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-225-20050401-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/225/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-225-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e la compensazione degli oneri
 613.2
 
 (LPFC)
-del 3 ottobre 2003 (Stato 5 aprile 2005)
+del 3 ottobre 2003 (Stato 1° gennaio 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 47, 48, 50 e 135 della Costituzione federale1;
@@ -538,16 +538,17 @@ Cantoni.
 3 Il Consiglio federale ne determina l’entrata in vigore. A tal fine tiene conto dello
 stato della collaborazione intercantonale con perequazione degli oneri.
 
-Data dell’entrata in vigore:6
-art. 20: 1° aprile 2005
-l’entrata in vigore delle altre disposizioni sarà determinata ulteriormente
+Data dell’entrata in vigore: 1° gennaio 20086
+art. 20: 1° aprile 20057
 
 4
 5
 6
+7
 
 8
 
-RS 613.1
+[RU 1959 953, 1967 1521, 1974 139, 1980 1791, 1985 1945, 1991 857 all. n. 12]
 FF 2002 2321
+O del 7 nov. 2007 (RU 2007 6821).
 DCF del 3 mar. 2005 (RU 2005 1489 1637).

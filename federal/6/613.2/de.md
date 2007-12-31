@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/225"
 title: "Bundesgesetz vom 3. Oktober 2003 über den Finanz- und Lastenausgleich (FiLaG)"
 short: "FiLaG"
 lang: "de"
-version: "2005-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/225/20050401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-225-20050401-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/225/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-225-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 613.2
 
 (FiLaG)
-vom 3. Oktober 2003 (Stand am 5. April 2005)
+vom 3. Oktober 2003 (Stand am 1. Januar 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 47, 48, 50 und 135 der Bundesverfassung1,
@@ -535,16 +535,17 @@ durch Volk und Stände im Bundesblatt veröffentlicht.
 3 Der Bundesrat bestimmt das Inkrafttreten. Er berücksichtigt dabei den Stand der
 
 interkantonalen Zusammenarbeit mit Lastenausgleich.
-Datum des Inkrafttretens:6
-Art. 20 tritt am 1. April 2005 in Kraft;
-Das Inkrafttreten der übrigen Bestimmungen wird später festgelegt.
+Datum des Inkrafttretens: 1. Januar 20086
+Art. 20: 1. April 20057
 
 4
 5
 6
+7
 
 8
 
-SR 613.1
+[AS 1959 961, 1967 1569, 1974 139, 1980 1791, 1985 1945, 1991 857 Anhang Ziff. 12]
 BBl 2002 2560
+V vom 7. Nov. 2007 (AS 2007 6821)
 BRB vom 3. März 2005 (AS 2005 1489 1637)
