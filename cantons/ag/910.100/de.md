@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "910.100"
 title: "Gesetz über die Erhaltung und Förderung der Landwirtschaft"
 lang: "de"
-version: "2001-06-30"
-source: "https://www.lexfind.ch/tolv/885/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/888/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/261"
 format: "pdf"
 ---
@@ -37,12 +37,12 @@ d) die Erhaltung und Förderung einer vielfältigen Landschaft und einer
 ausgewogenen Siedlungsstruktur.
 
 1) SR 910.1
-2) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
+2) Fassung
 
-1996 S. 338).
-3) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
-
-1996 S. 338).
+gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
+3) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
 
 1
 
@@ -66,7 +66,7 @@ I. Berufsbildung
 Trägerschaft;
 Begriff
 
-Landwirtschaftliche Bildungsund Beratungszentren 3)
+Landwirtschaftliche Bildungsund Beratungszentren 5)
 
 § 2 2)
 1
@@ -78,28 +78,26 @@ Die Lehrpläne für Schulen und Kurse sollen neben der gründlichen
 Fachausbildung eine breite Allgemeinbildung sowie ein umfassendes
 Verständnis für Natur, Umwelt, Gesellschaft, unternehmerisches Denken
 und ländliche Kultur vermitteln.
+3
+Die Berufs- und Weiterbildung richtet sich nach dem Gesetz über die
+Berufs- und Weiterbildung (GBW) vom 6. März 2007 3). 4)
 § 3
-Soweit dazu ein Bedürfnis besteht, unterhält der Kanton in Frick, Gränichen und Muri Zentren für Bildung, Beratung und Vollzug. 4)
-2
-Der Grosse Rat legt die Standorte und die Aufgaben so fest, dass die
-Zentren gemeinsam den Bildungs-, Beratungs- und Vollzugsauftrag optimal wahrnehmen. 5)
 1
+Soweit dazu ein Bedürfnis besteht, unterhält der Kanton in Frick, Gränichen und Muri Zentren für Bildung, Beratung und Vollzug. 6)
 
-1) Eingefügt durch Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
+1) Eingefügt
 
-1996 S. 338).
-2) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
-
-1996 S. 338).
-3) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
-
-1996 S. 338).
-4) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
-
-1996 S. 338).
-5) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
-
-1996 S. 338).
+durch Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
+2) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
+3) SAR 422.200
+4) Eingefügt durch Ziff. II./3. des Gesetzes über die Berufs- und Weiterbildung
+(GBW) vom 6. März 2007, in Kraft seit 1. Januar 2008 (AGS 2007 S. 311).
+5) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
+6) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
 
 2
 
@@ -107,12 +105,15 @@ Landwirtschaftsgesetz
 
 910.100
 
+Der Grosse Rat legt die Standorte und die Aufgaben so fest, dass die
+Zentren gemeinsam den Bildungs-, Beratungs- und Vollzugsauftrag optimal wahrnehmen. 1)
 3
 Im Übrigen erlässt der Regierungsrat die Ausführungsbestimmungen. Er
 regelt insbesondere die Zuständigkeit der an der Berufsbildung beteiligten
 Behörden und landwirtschaftlichen Vereinigungen.
+2
 
-§ 4 1)
+§ 4 2)
 1
 Die landwirtschaftliche und die bäuerlich-hauswirtschaftliche Beratung Beratung;
 richten sich nach den Bedürfnissen der Bauernfamilien und unterstützen Zentralstellen
@@ -126,7 +127,7 @@ einzelnen Fachbereichen unterhält der Kanton eigene Zentralstellen.
 1
 Der Kanton trägt zusammen mit dem Bund, den Gemeinden, den Teil- Kosten
 nehmern und Teilnehmerinnen an den Kursen oder der Beratung die
-Kosten der landwirtschaftlichen Berufsbildung. 2)
+Kosten der landwirtschaftlichen Berufsbildung. 3)
 2
 Die Gemeinden übernehmen 50 % der nach Abzug des Bundesbeitrages
 verbleibenden Betriebskosten der Berufsschulen für landwirtschaftliche
@@ -135,24 +136,24 @@ Lehrortsbeitrag der Gemeinden ist auch für die Lehrlinge zu bezahlen, die
 ausserkantonale Berufsschulen besuchen.
 3
 Die Grundausbildung in den landwirtschaftlichen Berufen ist unentgeltlich. Die Lehrbetriebe werden an den Kosten der Lehrabschlussprüfung
-beteiligt. 3)
+beteiligt. 4)
 4
 An die Aufwendungen leisten die Teilnehmer und Teilnehmerinnen an
 den Weiterbildungskursen oder der Beratung einen angemessenen
-Beitrag. 4)
+Beitrag. 5)
 
-1) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
+1) Fassung
 
-1996 S. 338).
-2) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
-
-1996 S. 338).
-3) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
-
-1996 S. 338).
-4) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
-
-1996 S. 338).
+gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
+2) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
+3) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
+4) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
+5) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
 
 3
 
@@ -200,16 +201,14 @@ zum ökologischen Ausgleich;
 2) Aufgehoben durch Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
 
 1996 S. 338).
-3) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
-
-1996 S. 338).
-4) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
-
-1996 S. 338).
+gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
+4) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
 5) SR 210
-6) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
-
-1996 S. 338).
+6) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
+3) Fassung
 
 4
 
@@ -252,15 +251,14 @@ d) die vorhandenen oder noch zu erarbeitenden Inventare in den Bereichen Landwir
 e) die Ziele des Vorhabens;
 f) die Beurteilung von Nutzen und Kosten und die vorgesehene Art der
 Finanzierung.
-1) Eingefügt durch Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
+1) Eingefügt
 
-1996 S. 338).
-2) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
-
-1996 S. 338).
-3) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
-
-1996 S. 338).
+durch Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
+2) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
+3) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
 
 5
 
@@ -312,12 +310,11 @@ Dieses enthält alle für den Zusammenhang des Gesamtwerkes wesent1
 1) Aufgehoben durch Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
 
 1996 S. 338).
-2) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
-
-1996 S. 338).
-3) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
-
-1996 S. 338).
+gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
+3) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
+2) Fassung
 
 6
 
@@ -366,12 +363,12 @@ Es sind zuhanden der Grundeigentümer und -eigentümerinnen einzeln Güterzusamm
 oder zusammengefasst aufzulegen oder in anderer Form bekannt zu
 geben:
 a) die Abgrenzung der inneren Perimeter;
-1) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
+1) Fassung
 
-1996 S. 338).
-2) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
-
-1996 S. 338).
+gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
+2) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
 
 7
 
@@ -421,12 +418,12 @@ werden und dem Eigentümer grundsätzlich die gleiche Nutzung erlauben
 wie der alte Besitzstand.
 1
 
-1) Eingefügt durch Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
+1) Eingefügt
 
-1996 S. 338).
-2) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
-
-1996 S. 338).
+durch Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
+2) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
 
 8
 
@@ -471,12 +468,12 @@ Kosten zu regeln.
 Anstelle der öffentlichen Beurkundung des Vertrages über die Übertragung des Eigentums kann die Genehmigung der Neuzuteilung durch den
 Regierungsrat treten.
 
-1) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
+1) Fassung
 
-1996 S. 338).
-2) Eingefügt durch Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
-
-1996 S. 338).
+gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
+2) Eingefügt durch Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
 
 9
 
@@ -523,17 +520,15 @@ An die Gewährung von Beiträgen sind zweckentsprechende Auflagen
 und Bedingungen zu knüpfen.
 1
 
-1) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
+1) Fassung
 
-1996 S. 338).
-2) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
-
-1996 S. 338).
-3) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
-
-1996 S. 338).
+gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
+2) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
+3) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
 4) Fassung gemäss Ziff. 7 des Gesetzes über die Kürzung von Staatsbeiträgen vom
-
 21. März 1995, in Kraft seit 1. Oktober 1995 (AGS 1995 S. 145).
 
 10
@@ -628,15 +623,14 @@ Voraussetzungen
 Der Kanton kann landwirtschaftlichen Betrieben, die freiwillig besondere ökologische Anforderungen erfüllen oder in anderer Weise besondere Leistungen im öffentlichen Interesse erbringen, eine finanzielle
 Abgeltung leisten.
 
-1) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
+1) Fassung
 
-1996 S. 338).
-2) Eingefügt durch Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
-
-1996 S. 338).
-3) Eingefügt durch Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
-
-1996 S. 338).
+gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
+2) Eingefügt durch Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
+3) Eingefügt durch Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
 
 12
 
@@ -684,12 +678,12 @@ angemessen abgegolten werden und ein wirtschaftlicher Anreiz entsteht.
 Die Beiträge können ergänzend oder unabhängig von Beiträgen des
 Bundes für besondere ökologische Leistungen gewährt werden. Die
 
-1) Eingefügt durch Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
+1) Eingefügt
 
-1996 S. 338).
-2) Eingefügt durch Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
-
-1996 S. 338).
+durch Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
+2) Eingefügt durch Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
 
 13
 
@@ -775,19 +769,16 @@ vollen Auslösung der Bundesbeiträge ausreichen.
 1) Eingefügt durch Gesetz vom 15. Dezember 1987, in Kraft seit 1. Mai 1988
 
 (AGS Bd. 12 S. 551).
-2) Eingefügt durch Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
-
-1996 S. 338).
-3) Eingefügt durch Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
-
-1996 S. 338).
-4) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
-
-1996 S. 338).
-5) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
-
-1996 S. 338).
+durch Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
+3) Eingefügt durch Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
+4) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
+5) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
 6) SR 914.1
+2) Eingefügt
 
 15
 
@@ -841,9 +832,10 @@ Viehversicherung
 § 34
 Der Kanton ordnet und fördert das Viehversicherungswesen. Er kann vorsehen, dass eine Viehversicherungskasse zu errichten ist, wenn die Mehr-
 
-1) Eingefügt durch Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
+1) Eingefügt
 
-1996 S. 338).
+durch Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
 2) SR 455
 
 16
@@ -882,35 +874,38 @@ Er kann einen Teil der bundes- oder kantonalrechtlichen Vollzugsaufgaben an geei
 3
 Er kann sich an einer bestehenden Institution beteiligen oder eine neue
 Institution schaffen.
-1) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
+1) Fassung
 
-1996 S. 338).
-2) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
-
-1996 S. 338).
-3) Eingefügt durch Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
-
-1996 S. 338).
-4) Eingefügt durch Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
-
-1996 S. 338).
+gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
+2) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
+3) Eingefügt durch Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
+4) Eingefügt durch Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
 
 17
 
 910.100
 
-Gemeinden
-
 Landwirtschaftsgesetz
 
-§ 35c 1)
-1
+Der Regierungsrat ist im Rahmen der bewilligten Globalkredite und
+beschlossenen Ziele endgültig zuständig für den Abschluss von Programmvereinbarungen gemäss Art. 97a des Bundesgesetzes über die
+Landwirtschaft (Landwirtschaftsgesetz, LWG) vom 29. April 1998 1). 2)
+4
+
+Gemeinden
+
+§ 35c 3)
 Die Gemeinden vollziehen die Aufgaben, die ihnen nach diesem Gesetz
 zufallen. Sie erheben und kontrollieren insbesondere die für den Vollzug
 des Landwirtschaftsgesetzes erforderlichen Betriebs- und Bodendaten.
 2
 Zu diesem Zweck bezeichnen und unterhalten die Gemeinden einzeln
 oder gemeinsam eine Fachstelle.
+1
 
 C. Bäuerliches Bodenrecht und Flurwesen
 
@@ -920,10 +915,6 @@ Flurpolizei
 
 Pachtdauer
 für Rebland
-
-Duldungspflicht
-der Bewirtschaftung von
-Brachland
 
 § 36
 1
@@ -944,18 +935,14 @@ Die Pachtdauer für Rebland beträgt mindestens 12 Jahre.
 Aus wichtigen Gründen kann die Vereinbarung einer kürzeren Pachtdauer bewilligt werden.
 1
 
-§ 39
-1
-Grundeigentümer, die ihre Grundstücke zwei Jahre oder länger brach
-gelassen haben und sie nach den Umständen vermutlich auch in Zukunft
-nicht selbst bewirtschaften oder verpachten, sind verpflichtet, diese
-Dritten unentgeltlich und während der ersten drei Jahre unentziehbar zur
-landwirtschaftlichen Nutzung zu überlassen, wenn dafür ein öffentliches
-Interesse besteht. Ein solches Interesse liegt namentlich vor, wenn die
+1) SR 910.1
+2) Eingefügt durch Ziff. I./9. des Gesetzes zur Umsetzung der Neugestaltung des
 
-1) Eingefügt durch Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
-
-1996 S. 338).
+Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen im
+Kanton Aargau (NFA-Gesetz Aargau, NFAG) vom 26. Juni 2007, in Kraft seit
+1. Januar 2008 (AGS 2007 S. 336).
+3) Eingefügt durch Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
 
 18
 
@@ -963,6 +950,15 @@ Landwirtschaftsgesetz
 
 910.100
 
+§ 39
+1
+Grundeigentümer, die ihre Grundstücke zwei Jahre oder länger brach Duldungspflicht
+Bewirtgelassen haben und sie nach den Umständen vermutlich auch in Zukunft der
+schaftung von
+nicht selbst bewirtschaften oder verpachten, sind verpflichtet, diese Brachland
+Dritten unentgeltlich und während der ersten drei Jahre unentziehbar zur
+landwirtschaftlichen Nutzung zu überlassen, wenn dafür ein öffentliches
+Interesse besteht. Ein solches Interesse liegt namentlich vor, wenn die
 Bewirtschaftung des Landes zur Erhaltung der Landwirtschaft notwendig
 ist oder wenn die Umwelt durch das Brachliegen beeinträchtigt wird.
 2
@@ -997,17 +993,10 @@ Die Landwirtschaftliche Rekurskommission beurteilt Beschwerden Zuständigkeit
 und Weiterzug
 gegen:
 a) Beschlüsse von Güterregulierungsorganen;
-b) 2) Entscheide und Verfügungen der Organe des milchwirtschaftlichen
-Inspektions- und Beratungsdienstes;
-c) Beschlüsse von Organen der Viehversicherungskassen (Vorstand,
-Schätzungskommission, Generalversammlung);
+1) Fassung
 
-1) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
-
-1996 S. 338).
-2) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
-
-1996 S. 338).
+gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
 
 19
 
@@ -1015,21 +1004,25 @@ Schätzungskommission, Generalversammlung);
 
 Landwirtschaftsgesetz
 
-d) 1) Verfügungen über die Anwendung des bäuerlichen Bodenrechts und
+b) 1) Entscheide und Verfügungen der Organe des milchwirtschaftlichen
+Inspektions- und Beratungsdienstes;
+c) Beschlüsse von Organen der Viehversicherungskassen (Vorstand,
+Schätzungskommission, Generalversammlung);
+d) 2) Verfügungen über die Anwendung des bäuerlichen Bodenrechts und
 des landwirtschaftlichen Pachtgesetzes;
-e) 2) Verfügungen über die Ausrichtung von Direktzahlungen und Beiträgen an Landwirtschaftsbetriebe;
-f) 3) Verfügungen über die Zuteilung von Anbauflächen für bestimmte
+e) 3) Verfügungen über die Ausrichtung von Direktzahlungen und Beiträgen an Landwirtschaftsbetriebe;
+f) 4) Verfügungen über die Zuteilung von Anbauflächen für bestimmte
 Produkte;
-g) 4) Verfügungen über Investitionskredite und Betriebshilfen sowie
+g) 5) Verfügungen über Investitionskredite und Betriebshilfen sowie
 Darlehen aus dem kantonalen Agrarfonds;
-h) 5) Entscheide der Kommission für landwirtschaftliche Berufsbildung
+h) 6) Entscheide der Kommission für landwirtschaftliche Berufsbildung
 und Entscheide der Prüfungsleiter und -leiterinnen sowie der Prüfungsexperten und -expertinnen über Einsprachen betreffend Lehrabschlussprüfung.
 2
 Mit der Beschwerde an die Landwirtschaftliche Rekurskommission können unrichtige oder unvollständige Feststellung des Sachverhalts und
 Rechtsverletzung geltend gemacht sowie die Handhabung des Ermessens
-gerügt werden. 6)
+gerügt werden. 7)
 3
-Die Landwirtschaftliche Rekurskommission entscheidet als letzte kantonale Instanz. 7)
+Die Landwirtschaftliche Rekurskommission entscheidet als letzte kantonale Instanz. 8)
 
 Verwaltungsbeschwerde
 
@@ -1037,27 +1030,24 @@ Verwaltungsbeschwerde
 Der Beschluss der in § 14 Abs. 2 genannten Gemeindeorgane zur Durchführung einer Güterzusammenlegung kann innert 20 Tagen seit dessen
 Veröffentlichung beim Regierungsrat angefochten werden.
 
-1) Eingefügt durch Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
+1) Fassung
 
-1996 S. 338).
-2) Eingefügt durch Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
-
-1996 S. 338).
-3) Eingefügt durch Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
-
-1996 S. 338).
-4) Eingefügt durch Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
-
-1996 S. 338).
-5) Eingefügt durch Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
-
-1996 S. 338).
-6) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
-
-1996 S. 338).
-7) Eingefügt durch Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997 (AGS
-
-1996 S. 338).
+gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
+2) Eingefügt durch Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
+3) Eingefügt durch Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
+4) Eingefügt durch Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
+5) Eingefügt durch Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
+6) Eingefügt durch Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
+7) Fassung gemäss Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
+8) Eingefügt durch Gesetz vom 11. Juni 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 338).
 
 20
 
