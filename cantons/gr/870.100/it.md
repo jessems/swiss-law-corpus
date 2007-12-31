@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "870.100"
 title: "Ausführungsverordnung zum Bundesgesetz über den Strassenverkehr"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/40993/it"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/40999/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7867"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Obbligo di aiuto
 
 1 Una volta ricevute le targhe di controllo, il detentore di un veicolo a motore è obbligato a metterlo contro adeguata
 
-indennità - insieme col personale pratico della guida - a disposizione delle autorità cantonali, di circolo e comunali in
+indennità – insieme col personale pratico della guida – a disposizione delle autorità cantonali, di circolo e comunali in
 caso di disgrazie e di speciale bisogno, nonché della Polizia per interventi urgenti.
 2 L'indennità, se controversa, viene fissata dal Dipartimento di giustizia e polizia.
 
@@ -105,7 +105,7 @@ Disciplinamento della circolazione
 
 1 Il Dipartimento di giustizia e polizia decreta le altre limitazioni necessarie per il disciplinamento della circolazione e le
 
-disposizioni di natura permanente ai sensi degli articoli 3 capoversi 2 - 5 LCS. 7
+disposizioni di natura permanente ai sensi degli articoli 3 capoversi 2–5 LCS. 7
 2 La Polizia cantonale è autorizzata a limitare o a deviare temporaneamente la circolazione ai sensi dell'articolo 3
 
 capoverso 6 LCS 8 effettuando la relativa segnalazione.
@@ -286,9 +286,11 @@ Ricorsi nella procedura amministrativa
 1 Le decisioni dell'Ufficio della circolazione possono essere impugnate dalla persona interessata con ricorso
 
 amministrativo al Dipartimento di giustizia, polizia e sanità.
-2 Contro le decisioni del Dipartimento la persona interessata può interporre appello alla Commissione del Tribunale
+2
 
-cantonale conformemente agli articoli 141 sgg. LGP. 18
+18 Contro le decisioni del Dipartimento la persona interessata può interporre appello al Tribunale cantonale
+
+conformemente agli articoli 141 sgg. LGP. 19
 V.
 Art.
 
@@ -299,7 +301,7 @@ Comminatoria di pena
 
 1 Contravvenzioni a disposizioni della presente ordinanza o a norme emanate in base alla stessa vengono punite con la
 
-multa o con l'arresto fino a un mese.
+multa o con l'arresto fino a un mese. 20
 2 Le contravvenzioni a prescrizioni comunali approvate di circolazione vengono punite con multa fino a 200 franchi e in
 
 caso di recidiva fino a 1 000 franchi.
@@ -317,7 +319,7 @@ Competenza
 a) Autorità giudiziarie
 
 I reati contro la legge federale sulla circolazione stradale e le disposizioni federali derivatene vengono giudicati dal
-giudice ordinario in conformità alle relative norme della legge sulla giustizia penale 19 , salvo quelli riservati all'autorità
+giudice ordinario in conformità alle relative norme della legge sulla giustizia penale 21 , salvo quelli riservati all'autorità
 amministrativa cantonale nell'articolo 22.
 Art.
 
@@ -331,7 +333,7 @@ Dipartimento di giustizia e polizia con facoltà di delega all'Ufficio cantonale
 2 Le contravvenzioni contemplate nella legge federale concernente le multe disciplinari inflitte agli utenti della strada e
 
 nel relativo elenco delle multe e così pure lievi contravvenzioni agli articolo 90 cifra 1, 92 capoverso 1, 93 cifra 2, 95 cifra
-1, 96 cifra 1, 98 e 99 cifra 1-7 LCS 20 e alle relative ordinanze e istruzioni del Consiglio federale rientrano nella
+1, 96 cifra 1, 98 e 99 cifra 1–7 LCS 22 e alle relative ordinanze e istruzioni del Consiglio federale rientrano nella
 competenza penale del Dipartimento di giustizia e polizia, se è in questione solo una multa senza che sia da giudicare
 contemporaneamente un incidente stradale o un altro grave reato.
 3 Il Dipartimento di giustizia e polizia può delegare alla Procura pubblica la cernita di questi casi di contravvenzione
@@ -349,9 +351,9 @@ di multa, se il comune è stato dichiarato competente a trattare reati contro il
 e se non si è verificata contemporaneamente una contravvenzione a ulteriori disposizioni federali e cantonali sulla
 circolazione il cui giudizio rientri nella competenza del giudice penale o dell'autorità amministrativa cantonale.
 2 La decisione deve contenere un'istruzione sui rimedi legali.
-3 Per la procedura di multa fanno stato gli articoli 177-179 della legge sulla giustizia penale 21 , riservate le disposizioni
+3 Per la procedura di multa fanno stato gli articoli 177–179 della legge sulla giustizia penale 23 , riservate le disposizioni
 
-speciali della Confederazione concernenti le multe disciplinari inflitte agli utenti della strada. 22
+speciali della Confederazione concernenti le multe disciplinari inflitte agli utenti della strada. 24
 Art.
 
 24
@@ -364,32 +366,34 @@ comuni.
 2 Il Dipartimento di giustizia e polizia stabilisce quali comuni o quali funzionari di questi comuni possono essere
 
 autorizzati a riscuotere le multe disciplinari a norma dell'articolo 4 della legge federale concernente le multe disciplinari
-inflitte agli utenti della strada. 23
+inflitte agli utenti della strada. 25
 3 Se necessario, il Comando di polizia organizza per gli organi di polizia dei comuni corsi d'istruzione gratuiti
 
-sull'applicazione della procedura delle multe disciplinari. Il Governo regola i particolari. 24
+sull'applicazione della procedura delle multe disciplinari. Il Governo regola i particolari. 26
 Art.
 
 25
 
 Rimedi legali
 
-1 Contro le decisioni del giudice penale vengono applicati i rimedi legali previsti dalla legge sulla giustizia penale. 25
+1 Contro le decisioni del giudice penale vengono applicati i rimedi legali previsti dalla legge sulla giustizia penale. 27
 2
 
-26 L'impugnazione di decisioni di multa dell'autorità amministrativa cantonale competente si conforma alle disposizioni
+28 L'impugnazione di decisioni di multa dell'autorità amministrativa cantonale competente si conforma alle disposizioni
 
 della legge sulla giustizia penale sulla procedura penale dinanzi ad autorità amministrative.
 3 Le decisioni di multa in ultima istanza delle autorità comunali possono essere impugnate con ricorso al Tribunale
 
 amministrativo. Questo esamina liberamente la decisione dal profilo dei fatti e del diritto.
-27 Le decisioni amministrative sui regolamenti di circolazione stradale possono essere fatte proseguire al Dipartimento
-se emanate dalla Polizia cantonale.
 4
+
+29 Le decisioni amministrative sui regolamenti di circolazione stradale possono essere fatte proseguire al Dipartimento
+
+se emanate dalla Polizia cantonale.
 
 5
 
-28 Le decisioni amministrative sui regolamenti di circolazione stradale necessitano, se emanate dai comuni, dopo lo
+30 Le decisioni amministrative sui regolamenti di circolazione stradale necessitano, se emanate dai comuni, dopo lo
 
 svolgimento di una procedura d'opposizione nel comune, dell'approvazione del Dipartimento.
 Art.
@@ -399,7 +403,7 @@ Art.
 Notifica, registrazione delle decisioni penali
 
 L'Ufficio cantonale della circolazione viene disegnato quale autorità cantonale competente a ricevere le notifiche nel
-senso dell'articolo 123 dell'ordinanza del Consiglio federale sull'ammissione alla circolazione di persone e veicoli. 29
+senso dell'articolo 123 dell'ordinanza del Consiglio federale sull'ammissione alla circolazione di persone e veicoli. 31
 Esso tiene un registro speciale secondo le istruzioni della Confederazione.
 Art.
 
@@ -407,7 +411,7 @@ Art.
 
 Regolamento esecutivo
 
-Il Governo fissa le altre norme in un regolamento esecutivo. 30
+Il Governo fissa le altre norme in un regolamento esecutivo. 32
 VI.
 
 Disposizioni finali
@@ -419,7 +423,7 @@ Art.
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1o gennaio 1978. Con ciò viene abrogata l'ordinanza di attuazione della legge
-federale sulla circolazione stradale emanata dal Gran Consiglio il 30 maggio 1963. 31
+federale sulla circolazione stradale emanata dal Gran Consiglio il 30 maggio 1963. 33
 Note finali
 1
 
@@ -431,7 +435,8 @@ RS 741.01
 
 3
 
-CSC 110.100
+La nuova Costituzione non contiene una corrispondente norma di delega (cfr. art. 103 cpv. 1 e 2 Cost. cant.); CSC
+110.100
 
 4
 
@@ -492,7 +497,8 @@ all'emanazione della legge sulla giustizia amministrativa del 31 ago. 2006; entr
 
 18
 
-CSC 350.000
+Testo giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze del Gran Consiglio in relazione
+all'emanazione della LOG, art. 2 n. 7, AGS 2007, FUC 1045; entrato in vigore il 1° gen. 2008
 
 19
 
@@ -500,7 +506,7 @@ CSC 350.000
 
 20
 
-RS 741.01
+La pena ammessa si conforma all'art. 4 cpv. 1 LGP, CSC 350.000 (soltanto multa)
 
 21
 
@@ -508,43 +514,51 @@ CSC 350.000
 
 22
 
-RS 741.03
+RS 741.01
 
 23
 
-RS 741.03
+CSC 350.000
 
 24
 
-Ordinanza governativa concernente la riscossione di multe regolamentari sul posto, CSC 350.100
+RS 741.03
 
 25
 
-CSC 350.000
+RS 741.03
 
 26
 
-Testo giusta revisione tramite art. 1 cif. 25 dell'ordinanza del Gran Consiglio sull'adeguamento di atti legislativi del
-Gran Consiglio all'art. 6 cif. 1 CEDU e art. 98a OG
+Ordinanza governativa concernente la riscossione di multe regolamentari sul posto, CSC 350.100
 
 27
+
+CSC 350.000
+
+28
+
+Testo giusta revisione tramite art. 1 cif. 25 dell'ordinanza del Gran Consiglio sull'adeguamento di atti legislativi del
+
+Gran Consiglio all'art. 6 cif. 1 CEDU e art. 98a OG
+29
 
 Testo giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze del Gran Consiglio in relazione
 all'emanazione della legge sulla giustizia amministrativa; AGS 2006, FUC 2006_5022; entrato in vigore il 1° gen. 2007
 
-28
+30
 
 Introduzione giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze del Gran Consiglio in relazione
-
 all'emanazione della legge sulla giustizia amministrativa; AGS 2006, FUC 2006_5022; entrata in vigore il 1° gen. 2007
-29
+
+31
 
 RS 741.51
 
-30
+32
 
 CSC 870.110
 
-31
+33
 
 RC 1963, 343
