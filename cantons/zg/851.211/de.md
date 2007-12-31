@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "851.211"
 title: "Gesetz über die Förderung von preisgünstigem Wohnraum"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/101745/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/101748/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19796"
 format: "pdf"
 ---
@@ -20,29 +20,31 @@ gestützt auf § 41 Bst. b der Kantonsverfassung2),
 beschliesst:
 1. Abschnitt
 Allgemeine Bestimmungen
-§1
+§ 13)
 Grundsatz
 1
-Der Kanton und die Gemeinden fördern Wohnraum zu tragbaren finanziellen Bedingungen.
+Der Kanton fördert Wohnraum zu tragbaren finanziellen Bedingungen.
 2
-Der Kanton fördert
+Er fördert
 a) den Bau, die Erneuerung, den Erwerb und den Erhalt von preisgünstigem,
-auch altergerechtem Wohnraum, insbesondere für Familien, Haushalte
-mit geringem Einkommen, Menschen mit Behinderungen sowie bedürftige Betagte;
+auch altersgerechtem Wohnraum, insbesondere für Familien, Haushalte
+mit geringem Einkommen, Menschen mit Behinderung sowie bedürftige
+Betagte;
 b) den Bau und den Erwerb von Wohneigentum für Personen, welche über
 ein mittleres Einkommen verfügen.
 §2
 Geltungsbereich
 1
 Das Gesetz gilt für alle Arten von Wohnraum im Kanton Zug, namentlich für Miet- und Eigentumswohnungen sowie Einfamilienhäuser.
+GS 27, 699
+BGS 111.1
+3)
+Fassung gemäss Finanz- und Aufgabenreform vom 30. Aug. 2007 (GS 29, 381); in Kraft am 1. Jan. 2008.
 1)
 2)
 
-GS 27, 699
-BGS 111.1
-
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 851.211
 2
@@ -128,7 +130,7 @@ Höhe der Beiträge
 Der Kanton kann jährlich einen nicht rückzahlbaren Beitrag gewähren für
 Wohnungen, welche:
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 851.211
 a) von Bund und Kanton gefördert werden, von höchstens 0,6 % der Anlagekosten. Bei höheren kantonalen Einkommens- und Vermögensgrenzen
@@ -203,7 +205,7 @@ von höchstens Fr. 35 000.– gewähren.
 2
 Der Regierungsrat kann diese Limite veränderten Verhältnissen anpassen.
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 851.211
 § 17
@@ -232,13 +234,15 @@ Gewährung von:
 a) nicht rückzahlbaren Beiträgen nach § 6 Bst. a und § 13 Bst. a und b;
 b) zinsgünstigen Darlehen nach § 6 Bst. b.
 2
-Die Gemeinden übernehmen nach Massgabe ihrer Einwohnerzahl
-(Stand: 31. Dezember des Vorjahrs) die Hälfte der Beiträge nach § 9 Bst. b
-und c.
+…1)
 § 20
 Gebührenfreiheit
 Anmerkungen sowie deren Änderungen im Grundbuch nach diesem Gesetz sind gebührenfrei.
+1)
+
 6
+
+Aufgehoben durch Finanz- und Aufgabenreform vom 30. Aug. 2007 (GS 29, 381).
 
 851.211
 5. Abschnitt
@@ -277,7 +281,7 @@ eine Verfügung.
 3
 Zur Überprüfung der Nebenkosten ist die Schlichtungsbehörde in Mietsachen nach dem Obligationenrecht zuständig.
 7
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 851.211
 6. Abschnitt
