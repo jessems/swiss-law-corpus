@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "782.110"
 title: "Kantonale Vollzugsverordnung zum Bundesgesetz über den Strassenverkehr"
 lang: "de"
-version: "1990-01-01"
-source: "https://www.lexfind.ch/tolv/82555/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/82556/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16742"
 format: "pdf"
 ---
@@ -24,6 +24,7 @@ gestützt auf § 40 Buchstabe e der Kantonsverfassung, in Anwendung der Art.
 1958 (SVG),
 
 beschliesst:
+
 I. Zuständigkeit der Behörden
 §1
 
@@ -44,6 +45,7 @@ Strassenverkehr, vom 20. November 1959 [VVV]);
 c) die Beurteilung von Beschwerden gegenüber Verfügungen des kantonalen
 Verkehrsamtes und des Militär- und Polizeidepartementes, soweit nicht gemäss § 4a das Verwaltungsgericht zuständig ist;
 d) die Erstattung von kantonalen Vernehmlassungen nach Massgabe bundesrechtlicher Vorschriften.
+
 2
 
 §2
@@ -64,17 +66,17 @@ der Verordnung über die Strassenverkehrsregeln vom 13. November 1962).
 
 5
 
+SRSZ 1.2.2008
+
+1
+
+782.110
 §3
 
 Zuständige Strassenaufsichtsbehörde
 
 Die zuständige Strassenaufsichtsbehörde erteilt die in Art. 20 Abs. 1 und 2 und
 Art. 71 Abs. 2 der Verordnung über die Strassenverkehrsregeln, vom 13. November 1962, vorgesehenen Bewilligungen.
-SRSZ 31.1.2000
-
-1
-
-782.110
 §4
 
 Kantonales Verkehrsamt
@@ -103,8 +105,9 @@ b) die Anordnung von Massnahmen gegenüber Radfahrern und Fuhrleuten
 (Art. 19 Abs. 2-4 und Art. 21 SVG);
 c) den Erlass neuer Verfügungen, wenn die gegen einen Fahrzeugführer gerichtete Massnahme fünf Jahre gedauert hat (Art. 23 Abs. 3 SVG).
 2
-Im übrigen findet die Verordnung über die Verwaltungsrechtspflege Anwendung.
-II. Motorfahrräder und Fahrräder
+Im Übrigen findet die Verordnung über die Verwaltungsrechtspflege Anwendung.
+
+II. Fahrräder
 §5
 
 8
@@ -115,33 +118,18 @@ Bezugsstellen
 
 1
 
-Kontrollschild und Vignette für Motorfahrräder werden von der Kantonspolizei
-abgegeben.
+Die Vignette für Fahrräder kann bei den Postämtern bezogen werden. Das kantonale Verkehrsamt kann, wenn dafür ein Bedürfnis besteht, andere Abgabestellen bezeichnen.
 2
-Vor der Abgabe des Kontrollschildes und der Vignette prüft die Polizei, ob das
-Motorfahrrad den bundesrechtlichen Vorschriften entspricht.
-3
-Die Vignette für Fahrräder kann bei den Postämtern bezogen werden. Das
-kantonale Verkehrsamt kann, wenn dafür ein Bedürfnis besteht, andere Abgabestellen bezeichnen.
-4
-Die Kontrollschilder, Vignetten und Drucksachen werden den kantonalen Polizeistationen und den Postämtern vom kantonalen Verkehrsamt zur Verfügung
-gestellt.
+Die Vignetten werden den Postämtern und anderen Abgabestellen vom kantonalen Verkehrsamt zur Verfügung gestellt.
 §6
-1
 
 9
 
-Gebühren
+Gebühr
 
-Der Halter eines Motorfahrrades hat zu entrichten:
-a) für den Bezug eines Kontrollschildes mit Vignette und das Ausfüllen des
-Fahrzeugausweises Fr. 10.-;
-b) die Prämie der kantonalen Kollektiv-Haftpflichtversicherung, sofern kein
-anderer Versicherungsnachweis vorgelegt wird.
-2
 Der Regierungsrat setzt die Gebühr für die Fahrradvignette fest. Sie richtet sich
 nach den Selbstkosten des Kantons, die auf den nächsten ganzen Franken
-gerundet werden.
+aufgerundet werden.
 2
 
 782.110
@@ -174,12 +162,13 @@ Der Regierungsrat wird mit dem Vollzug beauftragt.
 
 1
 
-GS 15-407 mit Änderungen vom 30. November 1972 (GS 16-206) und vom 25. Oktober 1989
-(GS 17-850).
+GS 15-407 mit Änderungen vom 30. November 1972 (GS 16-206), vom 25. Oktober 1989 (GS
+17-850) und vom 25. Oktober 2006 (GS 21-92).
+2
 SRSZ 100.000.
 3
-Abs. 2 Buchstabe c in der Fassung vom 25. Oktober 1989; in Kraft getreten am 1. Januar
-1990 (Abl 1989 1203).
+Abs. 2 Buchstabe c in der Fassung vom 25. Oktober 1989; in Kraft getreten am 1. Januar 1990
+(Abl 1989 1203).
 4
 Fassung vom 25. Oktober 1989.
 5
@@ -187,11 +176,11 @@ Aufgehoben am 25. Oktober 1989.
 6
 Neu eingefügt am 25. Oktober 1989.
 7
-Fassung vom 25. Oktober 1989.
+Fassung vom 25. Oktober 2006; in Kraft getreten am 1. Januar 2008 (Abl 2007 1883).
 8
-Fassung vom 25. Oktober 1989.
+Abs. 1 und 2 in der Fassung vom und Abs. 3 und 4 aufgehoben am 25. Oktober 2006.
 9
-Fassung vom 25. Oktober 1989.
+Überschrift und Abs. 1 in der Fassung vom und Abs. 2 aufgehoben am 25. Oktober 2006.
 10
 GS 11-135.
 11
@@ -201,8 +190,7 @@ GS 13-472.
 13
 Aufgehoben durch § 19 der Verordnung über die Motorfahrzeugabgaben vom 30. November
 1972 (GS 16-206).
-2
 
-SRSZ 31.1.2000
+SRSZ 1.2.2008
 
 3
