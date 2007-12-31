@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "164.100"
 title: "Gesetz betreffend Einreihung und Entlöhnung der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/180599/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/180600/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32079"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ Richtpositionen.
 §§ 1 Abs. 3, 6 Abs. 2 und 3, 24 Abs. 1 sowie 25 Abs. 2: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998 in «Zentraler Personaldienst».
 
 1
-1. 1. 2007 75
+1. 1. 2008 78
 
 164.100
 
@@ -128,7 +128,7 @@ und Mitarbeiter, kann der Regierungsrat ausserordentliche Einreihungen ad person
 Das Verfahren regelt der Regierungsrat in einer Verordnung.
 
 3
-1. 1. 2007 75
+1. 1. 2008 78
 
 164.100
 
@@ -209,9 +209,6 @@ Der Regierungsrat erlässt die erforderlichen Bestimmungen in einer
 Verordnung. Insbesondere regelt er die Anspruchskonkurrenz, den
 Anspruch bei Teilzeitbeschäftigten, die Nachforderung sowie die
 Rückerstattung von Kinderzulagen.
-Unterhaltszulage
-§ 17. Mitarbeiterinnen und Mitarbeiter, die gemäss § 16 dieses Gesetzes eine Kinderzulage erhalten oder eine Kinderzulage über den Alimentenweg beziehen, haben Anspruch auf eine Unterhaltszulage. Der
-Anspruch auf die Unterhaltszulage erlischt mit dem Verlust des Anspruchs auf Kinderzulage gemäss § 16 dieses Gesetzes.
 
 7)
 
@@ -221,17 +218,19 @@ Anspruch auf die Unterhaltszulage erlischt mit dem Verlust des Anspruchs auf Kin
 § 15a: Siehe Fussnote 7.
 
 5
-1. 1. 2007 75
+1. 1. 2008 78
 
 164.100
 
 Staatspersonal: Lohn und Entschädigungen
 
+Unterhaltszulage
+§ 17. Mitarbeiterinnen und Mitarbeiter, die gemäss § 16 dieses Gesetzes eine Kinderzulage erhalten oder eine Kinderzulage über den Alimentenweg beziehen, haben Anspruch auf eine Unterhaltszulage. Der
+Anspruch auf die Unterhaltszulage erlischt mit dem Verlust des Anspruchs auf Kinderzulage gemäss § 16 dieses Gesetzes.
 2
-
 Ebenfalls Anspruch auf eine Unterhaltszulage haben Mitarbeiterinnen und Mitarbeiter, wenn sie im Sinne von Art. 328 ZGB für den Unterhalt von im gleichen Haushalt lebenden Verwandten aufkommen.
 Davon ausgenommen ist die Unterhaltspflicht des Ehegatten bzw. der
-Ehegattin und des eingetragenen Partners bzw. der eingetragenen Partnerin.8a)
+Ehegattin und des eingetragenen Partners bzw. der eingetragenen Partnerin.9)
 3
 In einer Verordnung erlässt der Regierungsrat die erforderlichen Bestimmungen.
 Dienstwohnung
@@ -243,6 +242,17 @@ Unterkunft und Verpflegung
 und allfällige Familienangehörige sowie Mitbewohnerinnen und Mitbewohner zu entrichten.
 2
 In einer Verordnung erlässt der Regierungsrat die erforderlichen Bestimmungen.
+
+9)
+
+6
+
+§ 17 Abs. 2 in der Fassung von Abschn. II., 6., des GRB vom 18. 10. 2006 (wirksam seit 1. 1. 2007; Ratschlag Nr. 05.1156.01).
+
+Lohngesetz
+
+164.100
+
 Nebeneinkünfte
 § 20. Wirken Mitarbeiterinnen oder Mitarbeiter in Behörden, Kommissionen oder anderen Institutionen, an denen der Kanton BaselStadt beteiligt oder interessiert ist, mit, so haben sie die ihnen zukommenden Vergütungen an den Staat abzuliefern, soweit diese den Betrag
 von Fr. 20 000.– pro Jahr übersteigen. Bei Nebeneinkünften von mehr
@@ -255,17 +265,6 @@ ausgerichtet werden.
 3
 Nach Anhören der Begutachtungskommission der Paritätischen
 Kommission für Personalangelegenheiten kann der Regierungsrat abweichende Regelungen treffen.
-
-8a)
-
-6
-
-§ 17 Abs. 2 in der Fassung von Abschn. II., 6., des GRB vom 18. 10. 2006 (wirksam seit 1. 1. 2007; Ratschlag Nr. 05.1156.01).
-
-Lohngesetz
-
-164.100
-
 Auszahlung des Lohnes
 § 21. Der Jahreslohn wird in dreizehn gleichen Teilbeträgen ausbezahlt. Ein Dreizehntel des Lohnes (ausgenommen Sozialzulagen) wird
 monatlich, ein Dreizehntel Ende November als 13. Monatslohn ausgerichtet.
@@ -284,77 +283,115 @@ Dieses entspricht beim 10. und 15. Dienstjahr einem Viertel des Monatslohnes, be
 entspricht das Dienstaltersgeschenk zwei Monatslöhnen. Das Dienstaltersgeschenk kann, soweit der Betrieb es erlaubt, in bezahlten Urlaub
 umgewandelt werden. Der Urlaub kann auf 5 Jahre verteilt bezogen
 werden.
-Weiterzahlung des Lohnes im Todesfall
-§ 24. Den nächsten Angehörigen, an deren Lebensunterhalt die verstorbene Mitarbeiterin oder der verstorbene Mitarbeiter wesentlich
-beigetragen hat, wird bis Ende des dritten dem Todestag folgenden Monats der Lohn im Umfang der Differenz der Rentenleistung gemäss
-Pensionskassengesetz zum bisherigen Lohn weiter ausgerichtet. In besonderen Fällen kann das Personalamt9) diese Frist um höchstens 3 Monate verlängern.
-2
-Um Härtefälle zu vermeiden, kann es für eine Frist im Rahmen der
-Zeitdauer gemäss Abs. 1 die weitere Auszahlung des Lohnes an Angehörige auch beschliessen, wenn die Verstorbene bzw. der Verstorbene
-an deren Lebensunterhalt nicht beigetragen hat.
-
-9)
-
-§ 24 Abs. 1: Siehe Fussnote 2.
 
 7
-1. 1. 2007 75
+1. 1. 2008 78
 
 164.100
 
 Staatspersonal: Lohn und Entschädigungen
 
+Weiterzahlung des Lohnes im Todesfall
+§ 24. Den nächsten Angehörigen, an deren Lebensunterhalt die verstorbene Mitarbeiterin oder der verstorbene Mitarbeiter wesentlich
+beigetragen hat, wird bis Ende des dritten dem Todestag folgenden Monats der Lohn im Umfang der Differenz der Rentenleistung gemäss
+Pensionskassengesetz zum bisherigen Lohn weiter ausgerichtet. In besonderen Fällen kann das Personalamt10) diese Frist um höchstens 3
+Monate verlängern.
+2
+Um Härtefälle zu vermeiden, kann es für eine Frist im Rahmen der
+Zeitdauer gemäss Abs. 1 die weitere Auszahlung des Lohnes an Angehörige auch beschliessen, wenn die Verstorbene bzw. der Verstorbene
+an deren Lebensunterhalt nicht beigetragen hat.
+Ruhegehalt für Magistratspersonen
+§ 24a.11) Scheidet eine Magistratsperson gemäss § 45 des Gesetzes betreffend die Pensionskasse Basel-Stadt (Pensionskassengesetz) aus
+dem Amt, ohne dass Vorsorgeleistungen der Pensionskasse fällig werden, so besteht Anspruch auf ein Ruhegehalt.
+2
+Der Anspruch auf das Ruhegehalt beginnt ab dem Monat, der dem
+Ausscheiden aus dem Amt folgt, und besteht längstens bis zum Monat,
+in welchem das 63. Altersjahr erreicht wird. Bei vorzeitigem Tod oder
+mit Beginn des Anspruchs auf Vorsorgeleistungen der Pensionskasse
+erlischt das Ruhegehalt.
+3
+Die Höhe des Ruhegehalts ist abhängig vom Alter zum Zeitpunkt
+des Ausscheidens aus dem Amt und den geleisteten Amtsjahren. Es
+entspricht dem Prozentsatz des in der Pensionskasse zu versichernden
+Lohnes (ohne Koordinationsabzug) gemäss den Tabellen 1 und 2 im
+Anhang zum Pensionskassengesetz. Vorbehalten bleibt Abs. 4.
+4
+Für die zum Zeitpunkt des Wirksamwerdens dieses Paragraphen amtierenden Magistratspersonen entspricht das Ruhegehalt mindestens
+der Höhe der gemäss bisheriger Sonderregelung (§ 50 altPKG/UePKG)
+versicherten Rente.
+5
+Erzielt die ehemalige Magistratsperson ein Erwerbs- oder Renteneinkommen, das zusammen mit dem Ruhegehalt den früheren, als Magistratsperson erzielten Lohn übersteigt, so wird das Ruhegehalt um
+den Mehrbetrag gekürzt.
+6
+Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
+
+10)
+11)
+
+8
+
+§ 24 Abs. 1: Siehe Fussnote 2.
+§ 24a eingefügt durch § 61 Abs. 2 Ziff. 2 des Pensionskassengesetzes vom 28. 6.
+2007 (wirksam seit 1. 1. 2008; Ratschlag Nr. 05.1314.01, Kommissionsbericht
+Nr. 05.1314.02).
+
+Lohngesetz
+
+164.100
+
 Ausführungsbestimmungen
 § 25. Nach Anhören der Paritätischen Kommission für Personalangelegenheiten erlässt der Regierungsrat die zur Handhabung dieses Gesetzes erforderlichen Ausführungsbestimmungen.
 2
-Er ist befugt, das Personalamt10) zum Erlass von Richtlinien für die
+Er ist befugt, das Personalamt12) zum Erlass von Richtlinien für die
 Behandlung von Einzelfragen zu ermächtigen.
 
 fünfter abschnitt
 Übergangsordnung, Abänderung anderer Gesetze,
 Schlussbestimmungen
 Beamtenstellung
-§ 26.11)
-Befristete Sanierungsmassnahmen: Änderung der Teuerungsausgleichsregelung12)
-§ 27.12) Der Lohnanspruch der Mitarbeiterinnen und Mitarbeiter
+§ 26.13)
+Befristete Sanierungsmassnahmen: Änderung der Teuerungsausgleichsregelung14)
+§ 27.15) Der Lohnanspruch der Mitarbeiterinnen und Mitarbeiter
 wird wie folgt geändert:
-In Abweichung von § 22 Abs. 1 dieses Gesetzes wird der Teuerungsausgleich auf die Löhne der Mitarbeiterinnen und Mitarbeiter in den
-Jahren 2005, 2006 und 2007 im Umfang von insgesamt maximal 2 Prozentpunkten nicht gewährt. Ein allfällig diese 2 Prozentpunkte überschiessender Teil wird für die Angleichung der Löhne berücksichtigt.
+In Abweichung von § 22 Abs. 1 dieses Gesetzes wird der Teuerungsausgleich auf die Löhne der Mitarbeiterinnen und Mitarbeiter im Umfang
+von einem Prozentpunkt nicht gewährt.
+2
+Die Massnahme gemäss Abs. 1 erfolgt ab 1. Januar nach Wirksamwerden der Totalrevision des Pensionskassengesetzes und entfällt nach
+spätestens 30 Jahren.
 Befristete Sanierungsmassnahmen: Änderung der Teuerungsausgleichsregelung und einmaliger Verzicht auf den Stufenaufstieg
-§ 27a.13)
-§ 27b.14)
+§ 27a.16)
+§ 27b.17)
 Aufhebung der Sistierung der Teuerungsausgleichsregelung
-§ 27c.15)
+§ 27c.18)
 
-10)
+12)
 
 § 25 Abs. 2: Siehe Fussnote 2.
 § 26 aufgehoben durch § 44 lit. f des Personalgesetzes vom 17. 11 1999 (wirksam seit 1. 7. 2000, SG 162.100).
-12)
-§ 27 samt Titel in der Fassung des GRB vom 8. 12. 2004 (wirksam seit 1. 1. 2005;
-Ratschlag Nr. 9374A, Kommissionsbericht Nr. 9405).
-13)
+14)
+§ 27 Titel in der Fassung des GRB vom 8. 12. 2004 (wirksam seit 1. 1. 2005; Ratschlag Nr. 9374A, Kommissionsbericht Nr. 9405).
+15)
+§ 27 in der Fassung von § 61 Abs. 2 Ziff. 2 des Pensionskassengesetzes vom
+28. 6. 2007 (wirksam seit 1. 1. 2008; Ratschlag Nr. 05.1314.01, Kommissionsbericht Nr. 05.1314.02).
+16)
 §§ 27a, 27b und 27c aufgehoben durch GRB vom 8. 12. 2004 (wirksam seit 1. 1.
 2005; Ratschlag Nr. 9374A, Kommissionsbericht Nr. 9405).
-14)
-§ 27b: Siehe Fussnote 13.
-15)
-§ 27c: Siehe Fussnote 13.
-11)
+17)
+§ 27b: Siehe Fussnote 16.
+18)
+§ 27c: Siehe Fussnote 16.
+13)
 
-8
-
-Lohngesetz
+9
+1. 1. 2008 78
 
 164.100
 
+Staatspersonal: Lohn und Entschädigungen
+
 Versicherung der Lohnerhöhung
-§ 28. Erhöht sich bei einem Mitglied der Abteilung I der Pensionskasse der anrechenbare Lohn, so hat es für die Differenz, mit Ausnahme einer allfällig gleichzeitig durch die aufgelaufene Teuerung des
-Vorjahres bedingten Erhöhung, einen auf 12 Monate verteilten Beitrag
-von 50% der Erhöhung zu leisten.
-2
-Die darüber hinausgehende Differenz im erforderlichen Deckungskapital wird der Garantieverpflichtung des Staates belastet.
-§ 29.16)
+§ 28.19)
+§ 29.20)
 Zulagen
 § 30. Auf den 1. Juli 1995 fallen sämtliche bisher gemäss den §§ 15 und
 18 des Lohngesetzes vom 12. November 1970 bewilligten Zulagen weg.
@@ -368,7 +405,7 @@ Dienstaltersgeschenk
 In Härtefällen entscheidet der Departementsvorsteher bzw. die Departementsvorsteherin, ob von der Forderung der Freizeitabgeltung
 für den das neue Recht übersteigenden Anspruch gemäss Abs. 1 Umgang genommen werden kann.
 Änderung anderer Gesetze
-§ 32.17)
+§ 32.21)
 Aufhebung bisherigen Rechts
 § 33. Durch dieses Gesetz werden folgende Gesetze aufgehoben:
 1. Gesetz betreffend die Einreihung und Entlöhnung der Mitarbeiter
@@ -376,24 +413,19 @@ des Kantons Basel-Stadt (Lohngesetz) vom 12. November 1970.
 2. Gesetz betreffend die Gewährung eines 13. Monatslohnes an die
 Mitarbeiter der öffentlichen Verwaltung des Kantons Basel-Stadt
 vom 28. September 1972.
-
-16)
-17)
-
-§ 29 aufgehoben durch GRB vom 10. 12. 1997 (wirksam seit 1. 1. 1998).
-§ 32: Diese Änderungen werden hier nicht abgedruckt.
-
-9
-1. 1. 2007 75
-
-164.100
-
-Staatspersonal: Lohn und Entschädigungen
-
 Rechtskraft und Wirksamkeit
 § 34. Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum
 und wird nach Eintritt der Rechtskraft vom Regierungsrat auf den
 1. Juli 1995 in Wirksamkeit gesetzt.
+
+19)
+
+§ 28 aufgehoben durch § 61 Abs. 2 Ziff. 2 des Pensionskassengesetzes vom
+28. 6. 2007 (wirksam seit 1. 1. 2008; Ratschlag Nr. 05.1314.01, Kommissionsbericht Nr. 05.1314.02).
+20)
+§ 29 aufgehoben durch GRB vom 10. 12. 1997 (wirksam seit 1. 1. 1998).
+21)
+§ 32: Diese Änderungen werden hier nicht abgedruckt.
 
 10
 
@@ -401,10 +433,10 @@ und wird nach Eintritt der Rechtskraft vom Regierungsrat auf den
 
 Lohngesetz
 
-Anhang 118)
-Lohntabelle 2007
+Anhang 122)
+Lohntabelle 2008
 (Jahreslohn, inklusive 13. Monatslohn, Werte gerundet auf CHF –.25;
-Basis: Index der Basler Konsumentenpreise; Stand: 100,5 Punkte)
+Basis: Index der Basler Konsumentenpreise; Stand: 102,3 Punkte)
 Lohnklasse
 
 Jahreslohn
@@ -448,131 +480,103 @@ CHF
 27
 28
 
-36'793.25
-38'122.50
-39'526.50
-41'050.75
-42'721.25
-44'586.75
-46'683.00
-49'049.00
-51'710.75
-54'707.25
-58'061.25
-61'824.75
-66'007.50
-70'651.75
-75'783.50
-81'425.50
-87'607.00
-94'347.50
-101'669.75
-109'593.25
-118'137.50
-127'315.50
-137'137.00
-147'615.00
-158'762.50
-170'582.75
-183'088.75
-196'270.75
+37'085.75
+38'424.75
+39'841.75
+41'379.00
+43'065.75
+44'944.25
+47'056.75
+49'442.25
+52'123.50
+55'142.75
+58'522.75
+62'312.25
+66'524.25
+71'197.75
+76'362.00
+82'039.75
+88'257.00
+95'030.00
+102'394.50
+110'357.00
+118'933.75
+128'154.00
+138'014.50
+148'525.00
+159'705.00
+171'557.75
+184'086.50
+197'291.25
 
-41'808.00
-43'319.25
-44'915.00
-46'647.25
-48'548.50
-50'667.50
-53'049.75
-55'737.50
-58'763.25
-62'166.00
-65'978.25
-70'255.25
-75'010.00
-80'284.75
-86'118.50
-92'530.75
-99'554.00
-107'211.00
-115'534.25
-124'540.00
-134'244.50
-144'677.00
-155'840.75
-167'745.50
-180'410.75
-193'846.25
-208'055.25
-223'034.50
+42'142.75
+43'667.00
+45'275.75
+47'021.00
+48'938.50
+51'073.75
+53'475.50
+56'182.75
+59'234.50
+62'660.00
+66'501.50
+70'807.75
+75'595.00
+80'905.50
+86'775.00
+93'226.25
+100'291.75
+107'991.00
+116'356.50
+125'404.50
+135'154.50
+145'629.25
+156'835.25
+168'779.00
+181'483.25
+194'951.25
+209'189.50
+224'194.75
 
-60'206.25
-62'380.50
-64'678.25
-67'174.25
-69'907.50
-72'962.50
-76'391.25
-80'262.00
-84'620.25
-89'518.00
-95'010.50
-101'166.00
-108'013.75
-115'612.25
-124'010.25
-133'243.50
-143'357.50
-154'384.75
-166'370.75
-179'335.00
-193'313.25
-208'334.75
-224'409.25
-241'553.00
-259'792.00
-279'136.00
-299'601.25
-321'168.25
+60'684.00
+62'877.75
+65'195.00
+67'710.50
+70'469.75
+73'544.25
+77'002.25
+80'905.50
+85'296.25
+90'233.00
+95'761.25
+101'965.50
+108'858.75
+116'502.75
+124'959.25
+134'247.75
+144'420.25
+155'506.00
+167'553.75
+180'583.00
+194'623.00
+209'706.25
+225'842.50
+243'044.75
+261'335.75
+280'731.75
+301'236.00
+322'838.75
 
-18)
+22)
 
 Anhang 1: Lohnansätze um real 0,5% erhöht gemäss GRB vom 12. 12. 2001
-(wirksam seit 1. 1. 2002). Tabelle in der Fassung des RRB vom 19. 12. 2006.
+(wirksam seit 1. 1. 2002). Tabelle in der Fassung des RRB vom 8. 1. 2008.
 
 11
-1. 1. 2007 75
+1. 1. 2008 78
 
 164.100
 
 12
 
 Staatspersonal: Lohn und Entschädigungen
-
-164.100
-
-Lohngesetz
-
-neuer Stufenverlauf
-Stufe
-
-Intervall
-
-A– 1
-1– 3
-3– 5
-5–12
-12–19/20
-19/20–31
-
-4%
-4%
-3%
-2%
-1%
-1,5%*
-
-* alle 2 Jahre
-
-13
-1. 1. 2007 75
