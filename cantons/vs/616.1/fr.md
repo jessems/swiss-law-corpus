@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "616.1"
 title: "Subventionsgesetz"
 lang: "fr"
-version: "1996-05-01"
-source: "https://www.lexfind.ch/tolv/94269/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/94276/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18712"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Loi
 sur les subventions
 du 13 novembre 1995
-
+______________________________________________________________
 Le Grand Conseil du canton du Valais
 sur la proposition du Conseil d'Etat,
 ordonne:
@@ -29,7 +29,7 @@ b) que les ressources publiques soient utilisées de manière économe et effica
 c) que les dépenses de subventionnement répondent aux tâches essentielles du
 canton et soient adaptées aux objectifs de la politique financière du canton
 (conduite de la politique financière);
-d) que règne la transparence dans l'octroi, l'utilisation et le contrôle des subventions (transparence).
+d) que règne la transparence dans l'octroi, l'utilisation et le contrôle des subventions (transp arence).
 Art. 2
 Compétences
 Pour autant que la présente loi ou la législation spéciale n'en dispose autrement, le Département des finances est chargé de l'application et de l'exécution
@@ -48,10 +48,10 @@ a) les sommes versées à titre de rémunération ou de couverture de frais à d
 personnes physiques;
 b) les indemnités destinées à réparer les préjudices causés par l'Etat;
 c) les montants versés au titre de l'assistance judiciaire, les dépens, et les indemnités en cas de non-lieu;
+d) les parts d'impôts, de taxes et d'amendes revenant aux communes;
 
 616.1
--2d) les parts d'impôts, de taxes et d'amendes revenant aux communes;
-e) les remises d'impôts et les facilités de paiement;
+-2e) les remises d'impôts et les facilités de paiement;
 f) les exonérations et autres privilèges fiscaux;
 g) les subventions fixées de manière impérative par le droit fédéral;
 h) les participations au capital de personnes morales;
@@ -94,13 +94,13 @@ Art. 9
 Conditions a) Base légale
 Les subventions nécessitent une base légale. Les dispositions qui déterminent
 le but, la nature et le cadre des subventions cantonales importantes sont édictées sous forme de loi.
-
-616.1
--3Art. 10
+Art. 10
 b) Autres conditions
 1
 Des dispositions prévoyant des subventions peuvent être édictées lorsque;
-a) d'autres formes d'action de l'Etat ont été examinées avant que l'octroi de
+
+616.1
+-3a) d'autres formes d'action de l'Etat ont été examinées avant que l'octroi de
 subventions ne soit envisagé;
 b) les répercussions de la subvention envisagée ont été déterminées.
 2
@@ -167,16 +167,23 @@ de restitution.
 5
 Le destinataire des subventions doit, à la demande de l'autorité compétente,
 collaborer à l'évaluation périodique des subventions.
-Art. 15
+Art. 151
 Forme juridique
 1
-Les subventions sont en règle générale octroyées par décision (art. 5 LPJA et
-42 al. 4 de la Constitution cantonale).
+Les subventions sont octroyées par décision (art. 5 LPJA et 42 al. 4 de la
+Constitution cantonale), par contrat de droit public ou par mandat de prestations.
 2
 Elles peuvent être accordées par contrat écrit de droit public, lorsque la loi le
 permet et que l'accomplissement des tâches est ainsi garanti. Ces contrats doivent contenir une clause de résiliation. Des modifications ultérieures de loi
 priment en tous les cas sur ces contrats.
 3
+Les subventions versées à des institutions chargées de tâches publiques sont
+arrêtées, en principe, dans le cadre de mandats de prestations conclus entre le
+canton et les institutions précitées, et portant sur plusieurs années.
+4
+Les subventions versées aux communes peuvent également être arrêtées sur
+une base pluriannuelle.
+5
 Le rejet des demandes revêt la forme d'une décision.
 Art. 16
 Contenu de la décision ou du contrat de droit public
@@ -191,13 +198,23 @@ compter du terme du paiement, les subventions non versées sont majorées
 d'un intérêt moratoire dont le taux est fixé par ordonnance.
 3
 Lorsque l'autorité porte une décision avant que le destinataire ait accompli sa
-tâche, elle doit préciser clairement dans la décision le détail de la tâche à remplir par le destinataire de la subvention, et le laps de temps dans lequel la tâche doit être accomplie.
+tâche, elle doit préciser clairement dans la décision le détail de la tâche à rem-
+
+616.1
+-5plir par le destinataire de la subvention, et le laps de temps dans lequel la tâche doit être accomplie.
 4
 L'autorité compétente détermine en outre les charges et les conditions permettant de garantir que la prestation soit utilisée conformément au but visé et
 que la tâche soit accomplie de manière économique, et dans les délais fixés.
-
-616.1
--5Art. 17
+Art. 16bis1 Contenu des mandats de prestations
+En sus des éléments contenus à l'article 16, les mandats de prestations doivent,
+en principe, contenir des dispositions traitant des points complémentaires suivants:
+- objectifs à atteindre;
+- modalités de controlling et d’évaluation de la réalisation des objectifs;
+- conséquences de l'inexécution ou de l'exécution non conforme du mandat;
+- modalités d'adaptation;
+- procédure de règlement des différends et de médiation;
+- surveillance financière.
+Art. 17
 Situation économique du requérant
 1
 Lors du traitement de la demande de subvention, il doit être tenu compte,
@@ -235,27 +252,34 @@ celle-ci.
 La réduction de subvention est limitée à une durée de quatre ans au total sur
 un laps de temps de dix ans.
 
-Chapitre 4: Subventions à l'exploitation
-Art. 20
-Subventions forfaitaires axées sur la prestation
-L'Etat verse, en lieu et place de contributions au coût d'une prestation, des
-subventions forfaitaires axées sur la prestation fournie, lorsque cette forme
-présente des avantages d'efficacité et d'efficience.
-Art. 21
-Subventions basées sur les coûts prévisionnels
-Les subventions à l'exploitation peuvent être allouées sur la base des coûts
-prévisionnels reconnus.
-
-Chapitre 5: Subventions aux investissements
-Art. 22
-Subventions sur la base des coûts standard
-1
-L'Etat peut octroyer des subventions aux investissements sur la base des
-coûts standard.
-
 616.1
--62
+-6-
 
+Chapitre 4: Tpyes de subventions
+Art. 201
+Subventions globales ou forfaitaires
+1
+L’Etat peut verser des subventions globales ou forfaitaires axées sur les prestations tant pour les subventions à l’exploitation que pour les subventions aux
+investissements.
+2
+Ces types de subventions sont en principe à retenir dans le cadre des mandats
+de prestations.
+3
+Les subventions versées sur une base globale sont déterminées préalablement
+en fonction des coûts prévisionnels reconnus d’une prestation ou d’une réalisation, respectivement d’un grand nombre de prestations particulières.
+4
+Les subventions versées sur une base forfaitaire sont déterminées préalablement en fonction d’unités de prestations ou de standards définis.
+5
+Les subventions globales ou forfaitaires peuvent inclure les frais
+d’infrastructure.
+Art. 211
+Subventions proportionnelles aux coûts
+Des subventions proportionnelles aux coûts d’une prestation ou d’une réalisation sont octroyées de manière exceptionnelle lorsque des subventions globales ou forfaitaires ne sont pas appropriées.
+Art. 221
+Versement des subventions aux investissements
+1
+Abrogé.
+2
 Le montant des subventions est fixé par l'autorité compétente avant la réalisation du projet.
 3
 Les subventions sont versées sur la base de l'avancement des travaux, et ne
@@ -285,7 +309,10 @@ peuvent être prises en considération dans un délai raisonnable, fixé en prin
 5
 L'ordre de priorité doit être coordonné avec le plan financier quadriennal.
 
-Chapitre 6: Garantie de l'affectation
+616.1
+-7-
+
+Chapitre 5: Garantie de l'affectation
 Art. 24
 Affectation
 Les subventions doivent être utilisées conformément à leur affectation et dans
@@ -311,16 +338,14 @@ laquelle le destinataire a utilisé l'objet conformément à son affectation et 
 durée d'affectation prévue.
 3
 Dans les cas de rigueur, il peut être renoncé en tout ou partie à la restitution.
-
-616.1
--74
-
+4
 En cas d'aliénation, l'autorité compétente peut renoncer en tout ou partie à la
-restitution lorsque l'acquéreur remplit les conditions donnant droit à la subvention et assume toutes les obligations du destinataire.
+restitution lorsque l'acquéreur remplit les conditions donnant droit à la
+subvention et assume toutes les obligations du destinataire.
 5
 Le destinataire de la subvention doit informer sans tarder et par écrit l'autorité compétente de toute désaffectation ou aliénation.
 
-Chapitre 7: Protection juridique et dispositions pénales
+Chapitre 6: Protection juridique et dispositions pénales
 Art. 27
 Protection juridique
 Les décisions prises en application de la présente loi peuvent être attaquées
@@ -339,7 +364,10 @@ de la naissance de ce droit.
 Lorsque le destinataire n'a pas donné l'information prévue à l'article 26 alinéa 5, et que la durée d'affectation d'un objet est supérieure à dix ans, le délai
 de prescription absolue prend fin à l'échéance de cette durée d'affectation,
 mais au plus tôt dix ans après la naissance du droit à la restitution.
-4
+
+616.1
+-84
+
 Si le droit découle d'un acte punissable pour lequel le droit pénal prévoit un
 délai de prescription plus long, ce dernier délai est applicable.
 Art. 29
@@ -363,10 +391,7 @@ La négligence n'est pas punissable.
 5
 L'instigation et la complicité sont punissables.
 
-616.1
--8-
-
-Chapitre 8: Dispositions transitoires et finales
+Chapitre 7: Dispositions transitoires et finales
 Art. 31
 
 Rapports avec les dispositions spéciales et modification des
@@ -397,7 +422,9 @@ permettent.
 Les dispositions de la présente loi valent également pour les contrats de subvention conclus antérieurement pour autant que ceux-ci soient encore valables
 au moment de l'entrée en vigueur de la loi et que cette dernière ne soit pas
 plus défavorable pour le destinataire de la subvention que l'ancien droit.
-Art. 33
+
+616.1
+-9Art. 33
 Dispositions d'exécution et d'application
 1
 Le Conseil d'Etat édicte une ordonnance qui contient les dispositions nécessaires à l'exécution de la présente loi, et celles permettant l'application des
@@ -414,6 +441,23 @@ Ainsi adopté en seconds débats en séance du Grand Conseil, à Sion, le
 13 novembre 1995.
 Le président du Grand Conseil: Jean-René Fournier
 Les secrétaires: Florian Boisset, Herbert Marty
-1
+Intitulé et modifications
 
-Entrée en vigueur le 1er mai 1996.
+Publication
+
+L sur les subventions du 13 novembre 1995
+1
+Modification du 13 septembre 2007: n.: art.
+16bis: n.t.: art. 15, 20 à 22 (valable jusqu’au
+31.12.2010)
+a.: abrogé; n .: nouveau; n.t.: nouvelle teneur
+
+RO/VS 1996, 54
+
+Entrée en
+vigueur
+1.5.1996
+
+BO No 52/2007
+
+1.1.2008
