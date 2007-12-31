@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/169_169_169"
 title: "Ordonnance du 18 décembre 1995 sur les parts cantonales dans les indemnités et les aides financières pour le trafic régional (OPCTR)"
 short: "OPCTR"
 lang: "fr"
-version: "2003-12-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/169_169_169/20031214/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-169_169_169-20031214-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/169_169_169/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-169_169_169-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,56 +17,58 @@ et les aides financières pour le trafic régional
 742.101.2
 
 (OPCTR)
-du 18 décembre 1995 (Etat le 4 novembre 2003)
+du 18 décembre 1995 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 53, 61 et 97 de la loi fédérale du 20 décembre 19571 sur les chemins de
 fer,
 arrête:
-Art. 1
+Art. 12
 
-Champ d’application
+Objet
 
 La présente ordonnance fixe les parts à verser par les cantons pour l’indemnisation
-des coûts non couverts et pour les contributions d’investissement dans le trafic
-régional.
-Art. 2
+de l’offre du trafic régional des voyageurs et des marchandises commandée en
+commun par la Confédération et les cantons, et pour le financement de l’infrastructure du trafic régional.
+Art. 23
 
-Part cantonale
+Calcul de la part cantonale
 
-La part cantonale est la part, prise en charge par le canton, de l’indemnité et de l’aide
-financière concernant le trafic régional. Elle équivaut au produit de la participation
-cantonale et de la part à une ligne selon la clef de répartition intercantonale, exprimé
-en pour-cent et arrondi à un chiffre après la virgule.
-Art. 3
+La part cantonale équivaut au produit de la participation cantonale et de la part à une
+ligne selon la clef de répartition intercantonale, exprimé en pour-cent et arrondi à un
+chiffre après la virgule.
+Art. 34
 
 Calcul du taux de participation du canton
 
-1 Compte tenu de la capacité financière et des conditions structurelles, la participa-
+1 La participation cantonale à l’indemnisation de l’offre du trafic régional des voya-
 
-tion cantonale est calculée selon la formule suivante, le résultat étant arrondi à
-l’unité:
-a.2 taux de participation du canton (id)=
-f × {CIS (id)4 × 0,33 + 0,375 – e(-0,0036×ICF) × 0,3839};
+geurs et des marchandises commandée en commun par la Confédération et les cantons (id) et au financement de l’infrastructure du trafic régional (ci) est calculée
+selon la formule suivante, en tenant compte des conditions structurelles, le résultat
+étant arrondi à l’unité:
+a.
+
+taux de participation du canton (id) = CIS (id)3 × 0,5375 + 0,2;
+
 b.
 
-Taux de participation du canton (ci) =
-CIS(ci)4×0,45+0,675–e(–0.0049×ICF)×0,37.
+taux de participation du canton (ci) = CIS (ci)4 × 0,733 + 0,15.
 
-2 Lorsque le calcul selon l’al. 1 aboutit à un taux supérieur à la valeur maximale
-
-prévue par les art. 53 et 61 de la loi fédérale du 20 décembre 1957 sur les chemins
-de fer, on applique la valeur maximale pour le canton concerné.
-3 Lorsque le calcul selon l’al. 1 aboutit à un taux inférieur à la valeur minimale, on
-
-applique la valeur minimale pour le canton concerné. L’art. 61, al. 2, de la loi sur les
-chemins de fer est réservé.
 RO 1996 169
 1
 RS 742.101
 2
-Nouvelle teneur selon le ch. I 4 de l’O du 11 août 1999 sur le programme de stabilisation
-1998, en vigueur depuis le 1er janv. 2000 (RO 1999 2387).
+Nouvelle teneur selon le ch. I 11 de l’O du 7 nov. 2007 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
+depuis le 1er janv. 2008 (RO 2007 5823).
+3
+Nouvelle teneur selon le ch. I 11 de l’O du 7 nov. 2007 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
+depuis le 1er janv. 2008 (RO 2007 5823).
+4
+Nouvelle teneur selon le ch. I 11 de l’O du 7 nov. 2007 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
+depuis le 1er janv. 2008 (RO 2007 5823).
 
 1
 
@@ -74,23 +76,30 @@ Nouvelle teneur selon le ch. I 4 de l’O du 11 août 1999 sur le programme de s
 
 Chemins de fer
 
-4 En règle générale, les participations cantonales sont calculées tous les quatre ans.
+2 L’art. 61, al. 2, de la loi fédérale du 20 décembre 1957 sur les chemins de fer
 
-Elles figurent dans l’annexe à la présente ordonnance.3
-Art. 4
+(LCdF)5 est réservé.
+3 Les participations cantonales sont calculées au moins tous les quatre ans. Elles
 
-Capacité financière
+figurent dans l’annexe à la présente ordonnance.
+Art. 46
 
-L’indice de capacité financière (ICF) ressort de l’ordonnance du 22 novembre 19954
-fixant la capacité financière des cantons pour les 1996 et 1997 en vigueur à la date
-déterminante.
+Variation annuelle maximale de la part de la Confédération
+
+La part annuelle de la Confédération à l’indemnisation de l’offre du trafic régional
+des voyageurs et des marchandises commandée en commun par la Confédération et
+les cantons et au financement de l’infrastructure du trafic régional peut varier au
+maximum de 5 % par rapport à la part de la Confédération visée à l’art. 53, al. 1,
+LCdF7.
 Art. 5
 
 Conditions structurelles
 
 Les conditions structurelles sont déterminées par la densité démographique et la
 longueur des chemins de fer privés. Elles sont exprimées par un indice structurel
-pour l’indemnité, appelé IS (id), et par un autre indice structurel pour les contributions d’investissement, appelé IS (ci).
+pour l’indemnisation de l’offre du trafic régional des voyageurs et des marchandises
+commandée en commun par la Confédération et les cantons IS (id) et par un indice
+structurel pour le financement de l’infrastructure du trafic régional IS (ci).8
 Art. 6
 
 Calcul des indices structurels
@@ -111,22 +120,43 @@ d’un canton par rapport à la moyenne suisse, la densité démographique
 la surface productive.
 ILC
 
+5
+6
+
+7
+8
+
+2
+
 = Indice de la longueur des chemins de fer privés. La longueur des chemins de fer privés équivaut à la somme des parts cantonales (selon la
 clef de répartition intercantonale) dans les infrastructures financées en
 commun par la Confédération et les cantons (longueur exploitée); cette
 somme est exprimée en pour-cent, 0,3 m par habitant équivalant à
 100 %.
 
+RS 742.101
+Nouvelle teneur selon le ch. I 11 de l’O du 7 nov. 2007 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
+depuis le 1er janv. 2008 (RO 2007 5823).
+RS 742.101
+Nouvelle teneur de la phrase selon le ch. I 11 de l’O du 7 nov. 2007 sur la réforme de la
+péréquation financière et de la répartition des tâches entre la Confédération et les cantons,
+en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+
+Parts cantonales pour le trafic régional
+
+742.101.2
+
 2 Pour le calcul de la participation cantonale, les indices structurels sont convertis
 
 pour donner les coefficients suivants:
 a.
 
-CIS(id) = {600% – IS(id)}/600 %;
+CIS (id) = {600% – IS(id)} / 600 %;
 
 b.
 
-CIS(ci) = {695% – IS(ci)}/695 %.
+CIS (ci) = {665% – IS(ci)} / 665 %.9
 
 Art. 7
 
@@ -135,20 +165,6 @@ Calcul de la clé de répartition intercantonale
 1 Lorsqu’une ligne touche le territoire de plusieurs cantons, ceux-ci fixent une clef
 
 de répartition des coûts.
-
-3
-4
-
-2
-
-Nouvelle teneur selon le ch. I de l’O du 26 juin 1996 (RO 1996 2416).
-[RO 1995 5209]. Voir actuellement l’O du 7 nov. 2001 fixant la capacité financière des
-cantons pour les années 2002 et 2003 (RS 613.11).
-
-Parts cantonales pour le trafic régional
-
-742.101.2
-
 2 Si les cantons ne peuvent pas se mettre d’accord sur une clé de répartition intercan-
 
 tonale, l’Office fédéral des transports la fixe en tenant compte de la longueur de la
@@ -168,7 +184,7 @@ Art. 8
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 3 mars 19755 concernant l’exécution de l’art. 60 de la loi sur les
+L’ordonnance du 3 mars 197510 concernant l’exécution de l’art. 60 de la loi sur les
 chemins de fer est abrogée.
 Art. 9
 
@@ -177,6 +193,12 @@ Dispositions transitoires
 1 Les clés de répartition de la présente ordonnance seront appliquées la première
 
 fois:
+
+9
+
+10
+11
+
 a.
 
 aux conventions relatives à l’offre pour l’année de l’horaire 1998/99;
@@ -184,7 +206,19 @@ aux conventions relatives à l’offre pour l’année de l’horaire 1998/99;
 b.
 
 aux conventions en matière d’investissements pour lesquelles la proposition
-selon l’art. 19, al. 2, de la loi du 5 octobre 19906 sur les subventions est présentée après le 1er janvier 1996.
+selon l’art. 19, al. 2, de la loi du 5 octobre 199011 sur les subventions est présentée après le 1er janvier 1996.
+
+Nouvelle teneur selon le ch. I 11 de l’O du 7 nov. 2007 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
+depuis le 1er janv. 2008 (RO 2007 5823).
+[RO 1975 615, 1985 670 ch. I 8, 1993 331 ch. I 4]
+RS 616.1
+
+3
+
+742.101.2
+
+Chemins de fer
 
 2 Pour les conventions sur l’offre et les indemnités concernant la période comprise
 
@@ -196,38 +230,18 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1996.
 
-5
-6
-
-[RO 1975 615, 1985 670 ch. I 8, 1993 331 ch. I 4]
-RS 616.1
-
-3
+4
 
 742.101.2
 
-Chemins de fer
+Parts cantonales pour le trafic régional
 
-Annexe7
+Annexe12
 (art. 3, al. 4)
 
-Participations des cantons
+Participations des cantons13
 (en %)
 Canton
-
-Participation des cantons (id)
-
-Participation des cantons (ci)
-
-Années de l’horaire
-2004–2007
-
-Années
-2004–2007
-
-f=
-
-1.292
 
 ZH
 BE
@@ -256,63 +270,84 @@ NE
 GE
 JU
 
-56
-24
-35
-13
-32
-11
-32
-21
-60
-21
-38
-63
-46
-41
-20
-11
-35
-11
-43
-34
-30
-33
 12
-27
-58
-8
 
-7
+13
 
-4
+Participation des cantons (id)
 
-91
-57
-75
-51
-69
-54
-66
-69
-95
-56
-74
-95
-79
-84
-28
-22
-73
-18
-80
-68
-72
-66
+Participation des cantons (ci)
+
+Années de l’horaire
+2008 à 2011
+
+Années
+2008 à 2011
+
+67
 46
+56
+29
+47
+33
+45
+37
+65
+43
+57
+73
 61
-92
-42
+58
+40
+26
+55
+20
+61
+53
+48
+50
+35
+50
+71
+27
 
-Nouvelle teneur selon le ch. I de l’O du 3 sept. 2003, en vigueur depuis le
-14 déc. 2003 et le 1er janv. 2004 pour les aides financières (RO 2003 3833).
+80
+43
+70
+34
+51
+42
+43
+56
+82
+43
+66
+87
+67
+77
+27
+17
+65
+15
+73
+56
+62
+50
+31
+50
+86
+22
+
+Nouvelle teneur selon le ch. I 11 de l’O du 7 nov. 2007 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
+depuis le 1er janv. 2008 (RO 2007 5823).
+En vigueur depuis le 9 déc. 2007 pour l’indemnisation de l’offre du trafic régional des
+voyageurs et des marchandises commandée en commun par la Confédération et les cantons et le 1er janv. 2008 pour le financement de l’infrastructure du trafic régional.
+
+5
+
+742.101.2
+
+6
+
+Chemins de fer
