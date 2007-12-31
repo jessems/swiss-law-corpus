@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "813.131"
 title: "Verordnung zum Bundesgesetz über die Betäubungsmittel"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/105126/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/105135/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20110"
 format: "pdf"
 ---
@@ -92,11 +92,10 @@ c
 
 conseille les médecins.
 
-Art. 6 [Teneur du 17. 2. 1993]
-Commission de lutte contre les toxicomanies
-La Commission cantonale de lutte contre les toxicomanies est rattachée à la Direction de la santé
-publique et de la prévoyance sociale. Son activité est régie par les dispositions de l'ordonnance du 30 mai
-1990 sur la Commission cantonale de lutte contre les toxicomanies [RSB 813.133].
+Art. 6 [Teneur du 19. 9. 2007]
+Commission cantonale de promotion de la santé et de lutte contre les dépendances [Teneur du 19. 9. 2007]
+La Commission cantonale de promotion de la santé et de lutte contre les dépendances est rattachée à la
+Direction de la santé publique et de la prévoyance sociale.
 II. Mesures contre l'abus des stupéfiants
 Art. 7
 Mesures; financement
@@ -493,3 +492,6 @@ ROB 04–52; en vigueur dès le 1. 9. 2004
 26.10.2005 O
 ROB 05–124 (II.); O sur les activités professionnelles dans le secteur sanitaire (O sur la santé publique,
 OSP); en vigueur dès le 1. 1. 2006
+19.9.2007 O
+ROB 07–98 (art. 13); O sur la Commission cantonale de promotion de la santé et de lutte contre les
+dépendances (OCPSD); en vigueur dès le 1. 1. 2008
