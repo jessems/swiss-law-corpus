@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/418"
 title: "Legge del 23 marzo 2007 sull'approvvigionamento elettrico (LAEl)"
 short: "LAEl"
 lang: "it"
-version: "2007-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20070715/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-418-20070715-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-418-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’approvvigionamento elettrico
 734.7
 
 (LAEl)
-del 23 marzo 2007 (Stato 15 luglio 2007)
+del 23 marzo 2007 (Stato 1° gennaio 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 89, 91 capoverso 1, 96 e 97 capoverso 1 della Costituzione federale1;
@@ -954,13 +954,13 @@ Referendum ed entrata in vigore
 l’entrata in vigore della presente legge mediante un decreto federale sottostante a
 referendum facoltativo. Nello stesso decreto verranno abrogati gli articoli 6, 13
 capoverso 3 lettera a e 29 capoverso 1 lettera a.
-Data dell'entrata in vigore:7
+Data dell’entrata in vigore: 1° gennaio 20087
 Art. 21 e 22: 15 luglio 2007
-Le altre disposizione: ulteriormente
+Art. 7, 13 cpv. 1, 2, 3 lett. b e n. 2 dell’all.: ulteriormente
 
 7
 
-DCF del 27 giu. 2007 (RU 2007 3439).
+O del 28 nov. 2007 (RU 2007 6827, 2008 45).
 
 15
 
@@ -976,27 +976,7 @@ Le leggi qui appresso sono modificate come segue:
 
 1. Legge del 2 settembre 19998 sull’IVA
 Art. 27
-
-Opzioni per l’assoggettamento
-
-1 Per garantire la neutralità concorrenziale o per semplificare la riscossione dell’im-
-
-posta, le imprese e le unità organizzative che non adempiono le condizioni d’assoggettamento di cui all’articolo 21 capoverso 1 o che non sono assoggettate ai sensi
-dell’articolo 25 capoverso 1 possono assoggettarsi volontariamente alle condizioni
-stabilite dall’Amministrazione federale delle contribuzioni.
-2 Hanno inoltre diritto all’assoggettamento volontario in particolare:
-
-a.
-
-le imprese che hanno iniziato un’attività volta a realizzare regolarmente, al
-più tardi nei successivi cinque anni e in territorio svizzero, una cifra d’affari
-annua imponibile di oltre 250 000 franchi; l’assoggettamento incomincia con
-l’inizio dell’attività;
-
-b.
-
-le unità organizzative che procedono a una compensazione dei costi tra i
-diversi attori di una branca.
+...
 
 2. Legge del 26 giugno 19989 sull’energia
 Art. 1 cpv. 3–5
@@ -1013,20 +993,7 @@ deve essere aumentata entro il 2030 di almeno 2000 GWh rispetto al livello del
 
 lizzato entro il 2030 almeno al suo livello al momento dell’entrata in vigore della
 presente disposizione.
-
-8
-9
-
-16
-
-RS 641.20
-RS 730.0
-
-Approvvigionamento elettrico
-
 Art. 5a
-
-734.7
 
 Caratterizzazione dell’elettricità e attestazione della sua provenienza
 
@@ -1040,6 +1007,18 @@ Sicurezza dell’approvvigionamento
 
 cientemente assicurato a lungo termine, nel quadro delle loro competenze la Confederazione e i Cantoni creano tempestivamente le condizioni necessarie affinché si
 possano approntare capacità di produzione possibilmente in Svizzera. Essi assicurano che:
+8
+9
+
+16
+
+RS 641.20. La modifica qui appresso é inserita nella L menzionata.
+RS 730.0
+
+Approvvigionamento elettrico
+
+734.7
+
 a.
 
 i processi e le procedure necessari siano eseguiti rapidamente;
@@ -1083,13 +1062,6 @@ mediante l’utilizzazione di energia solare, geotermia, energia eolica, forza i
 a 10 MW, nonché biomassa e relative scorie, sempre che tali nuovi impianti abbiano
 un’ubicazione appropriata. Sono considerati nuovi gli impianti messi in esercizio,
 ampliati considerevolmente o rinnovati dopo il 1° gennaio 2006.
-
-17
-
-734.7
-
-Energia
-
 2 La rimunerazione si basa sul prezzo di costo, nell’anno di costruzione, di impianti
 
 di riferimento corrispondenti alla tecnologia più efficiente. L’economicità a lungo
@@ -1112,6 +1084,12 @@ d.
 
 la progressione periodica per la tecnologia fotovoltaica, tenendo conto
 dell’evoluzione dei costi;
+
+17
+
+734.7
+
+Energia
 
 e.
 
@@ -1163,18 +1141,15 @@ sulla negoziazione del plusvalore ecologico di tale elettricità.
 ritirata e rimunerata secondo l’articolo 7a è accreditata a tutte le
 imprese d’approvvigionamento elettrico proporzionalmente alla loro quota di fornitura di elettricità rispetto al consumo finale complessivo.
 
-18
-
-Approvvigionamento elettrico
-
-734.7
-
 3 Le imprese d’approvvigionamento elettrico adottano misure volte a promuovere il
 
 consumo parsimonioso e razionale dell’elettricità e l’utilizzazione di energie indigene e rinnovabili.
 4 Se si prospetta che gli obiettivi di cui all’articolo 1 capoversi 3 e 4 non possono
 
 essere conseguiti, il Consiglio federale può impartire alle imprese d’approvvigionamento elettrico, al più presto per il 2016, direttive vincolanti per la fornitura di elettricità generata a partire da energie rinnovabili. Esso disciplina i dettagli, in particolare:
+
+18
+
 a.
 
 le quantità aggiuntive necessarie di elettricità generata a partire da energie
@@ -1183,6 +1158,10 @@ rinnovabili;
 b.
 
 le esigenze poste all’emissione e alla negoziazione di certificati;
+
+Approvvigionamento elettrico
+
+734.7
 
 c.
 
@@ -1225,12 +1204,6 @@ d.
 il conteggio individuale delle spese di riscaldamento e di acqua calda nelle
 nuove costruzioni e in caso di rinnovamenti essenziali negli edifici esistenti.
 
-19
-
-734.7
-
-Energia
-
 Art. 15a
 
 Garanzie contro i rischi
@@ -1253,6 +1226,12 @@ a.
 
 i costi, non coperti dai prezzi di mercato, dei gestori di rete per il ritiro di
 elettricità secondo gli articoli 7a capoverso 1 e 28a capoverso 1;
+
+19
+
+734.7
+
+Energia
 
 b.
 
@@ -1286,17 +1265,6 @@ Fatto salvo l’articolo 7a capoverso 2 della legge federale del 21 marzo 199710
 sull’organizzazione del Governo e dell’Amministrazione, il Consiglio federale può
 concludere convenzioni internazionali che rientrano nel campo d’applicazione della
 presente legge.
-
-10
-
-20
-
-RS 172.010
-
-Approvvigionamento elettrico
-
-734.7
-
 Art. 19 cpv. 1, primo periodo
 1 I Cantoni eseguono i provvedimenti di cui agli articoli 6 e 9; a tal fine sono soste-
 
@@ -1308,10 +1276,19 @@ sente legge e riferisce all’Assemblea federale sui risultati e sul raggiungime
 obiettivi menzionati nell’articolo 1. Se si prospetta che gli obiettivi non possono
 essere conseguiti, esso propone contemporaneamente i provvedimenti supplementari
 necessari.
-Art. 25 cpv. 1bis
-1bis Le controversie concernenti le condizioni di raccordo per gli impianti di genera-
 
-zione dell’energia e i supplementi sui costi di trasmissione (art. 7, 7a, 15b e 28a)
+10
+
+20
+
+RS 172.010
+
+Approvvigionamento elettrico
+
+734.7
+
+Art. 25 cpv. 1bis
+1bis Le controversie concernenti le condizioni di raccordo per gli impianti di generazione dell’energia e i supplementi sui costi di trasmissione (art. 7, 7a, 15b e 28a)
 sono giudicate dalla Commissione dell’energia elettrica.
 
 Capitolo 8: Disposizioni finali
@@ -1332,83 +1309,36 @@ ripresa e i costi di produzione vi è una sproporzione evidente.
 
 3. Legge del 24 giugno 190212 sugli impianti elettrici
 Art. 15 cpv. 2
-2 Queste misure di sicurezza sono applicate in ogni singolo caso nel modo più
-
-appropriato per la totalità degli impianti che si incrociano. Ove non sia possibile
-mettersi d’accordo circa le misure da prendere, decide il Dipartimento.
+...
+Art. 15a
+...
+Art. 19
+Abrogato
+Art. 44
+...
+Art. 55
+...
 
 11
 12
 
 RU 1999 197
-RS 734.0
+RS 734.0. Le modifiche qui appresso sono inserite nella L menzionata.
 
 21
 
 734.7
 
-Energia
-
-Art. 15a
-Le linee e gli impianti accessori necessari per il trasporto e la distribuzione di energia elettrica sono di proprietà delle imprese del settore energetico che li hanno
-costruiti o acquistati da terzi.
-Art. 19
-Abrogato
-Art. 44
-Il diritto di espropriazione può essere fatto valere, nel singolo caso, per la costruzione e la modifica di installazioni per il trasporto e la distribuzione di energia
-elettrica, nonché degli impianti a corrente debole necessari per il loro esercizio.
-Art. 55
-1 È punito con la multa sino a 100 000 franchi, sempre che il Codice penale13 non
-
-commini una pena più severa, chiunque intenzionalmente:
-a.
-
-comincia a costruire o modificare un impianto elettrico per cui vige l’obbligo di presentazione dei piani, senza aver ottenuto l’approvazione definitiva del progetto;
-
-b.
-
-attiva o fa attivare arbitrariamente impianti elettrici la cui tensione, per ordine della competente istanza di controllo, è stata disinserita a causa di difetti
-pericolosi.
-
-2 In caso di infrazione colposa, la pena è della multa fino a 10 000 franchi.
-3 Il Consiglio federale può comminare le medesime pene per le infrazioni alle prescrizioni d’esecuzione che, per determinate attività, prevedono l’obbligo dell’autorizzazione.
-
-4. Legge del 24 marzo 199514 sulle borse
+4. Legge del 24 marzo 199513 sulle borse
 Art. 2 lett. b
-Ai sensi della presente legge si intendono per:
-b.
+...
+Art. 2a
+...
 
 13
-14
 
 22
 
-borse: le istituzioni del commercio di valori mobiliari che perseguono lo
-scambio simultaneo di offerte tra più commercianti di valori mobiliari, nonché la conclusione di contratti; per borse si intendono anche i sistemi commerciali che perseguono lo scambio di energia elettrica;
-
-RS 311.0
-RS 954.1
-
-Approvvigionamento elettrico
-
-Art. 2a
-
-734.7
-
-Commercio di energia elettrica in borsa
-
-1 Il Consiglio federale emana disposizioni concernenti il commercio di energia elet-
-
-trica in borsa.
-2 Esso può abilitare l’autorità di vigilanza a emanare disposizioni, d’intesa con la
-
-Commissione dell’energia elettrica e in ambiti di portata limitata, segnatamente in
-questioni di natura prevalentemente tecnica.
-
-23
-
-734.7
-
-24
+RS 954.1. Le modifiche qui appresso sono inserite nella L menzionata.
 
 Energia

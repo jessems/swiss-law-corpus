@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/418"
 title: "Loi du 23 mars 2007 sur l'approvisionnement en électricité (LApEl)"
 short: "LApEl"
 lang: "fr"
-version: "2007-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20070715/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-418-20070715-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-418-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’approvisionnement en électricité
 734.7
 
 (LApEl)
-du 23 mars 2007 (Etat le 15 juillet 2007)
+du 23 mars 2007 (Etat le 1er janvier 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 89, 91, al. 1, 96 et 97, al. 1, de la Constitution1,
@@ -983,7 +983,7 @@ Disposition transitoire sur la société nationale du réseau de transport
 
 d’approvisionnement en électricité doivent avoir séparé juridiquement les activités
 touchant le réseau de transport des autres secteurs d’activité.
-2 Les propriétaires d'un réseau de transport assurent la capacité et l’interopérabilité
+2 Les propriétaires d’un réseau de transport assurent la capacité et l’interopérabilité
 
 de leurs réseaux. S’ils n’assument pas leurs tâches, la société nationale peut proposer
 à l’ElCom que les mesures nécessaires soient prises aux frais des propriétaires.
@@ -1027,15 +1027,15 @@ Référendum et entrée en vigueur
 abroge les art. 6, 13, al. 3, let. a, et 29, al. 1, let. a, cinq ans après l’entrée en vigueur
 de la présente loi.
 
-Date de l'entrée en vigueur:7
+Date de l’entrée en vigueur: 1er janvier 20087
 Art. 21 et 22: 15 juillet 2007
-Les autres dispositions: ultérieurement
+Art. 7 et 13 al. 1 2 et 3 let. b et ch. 2 de l’annexe: ultérieurement
 
 6
 7
 
 RS 711
-ACF du 27 juin 2007 (RO 2007 3439).
+O du 28 nov. 2007 (RO 2007 6827, 2008 45)
 
 15
 
@@ -1052,28 +1052,7 @@ Les lois mentionnées ci-après sont modifiées comme suit:
 1. Loi fédérale du 2 septembre 1999 régissant la taxe sur la valeur
 ajoutée8
 Art. 27
-
-Options pour l’assujettissement
-
-1 Pour préserver la neutralité concurrentielle ou simplifier la perception de l’impôt,
-
-les entreprises et les unités organisationnelles qui ne remplissent pas les conditions
-d’assujettissement fixées à l’art. 21, al. 1, ou qui en sont exemptées en vertu de
-l’art. 25, al. 1, peuvent s’y assujettir à titre volontaire, aux conditions fixées par
-l’Administration fédérale des contributions.
-2 Ont en particulier droit à l’assujettissement volontaire:
-
-a.
-
-les entreprises qui se sont lancées dans une activité visant à réaliser dans les
-cinq ans, sur le territoire suisse, un chiffre d’affaires annuel imposable
-dépassant régulièrement 250 000 francs; l’assujettissement commence avec
-le début de l’activité;
-
-b.
-
-les unités organisationnelles qui compensent les prix entre les différents
-acteurs d’une branche.
+...
 
 2. Loi du 26 juin 1998 sur l’énergie9
 Art. 1, al. 3 à 5
@@ -1089,20 +1068,7 @@ l’an 2000.
 5 La consommation finale d’énergie des ménages doit être stabilisée d’ici à 2030 au
 
 niveau qu’elle aura lors de l’entrée en vigueur de la présente disposition.
-
-8
-9
-
-16
-
-RS 641.20
-RS 730.0
-
-Approvisionnement en électricité
-
 Art. 5a
-
-734.7
 
 Marquage et indication de provenance de l’électricité
 
@@ -1118,6 +1084,18 @@ Sécurité de l’approvisionnement
 samment garanti à long terme, la Confédération et les cantons créent en temps voulu
 et dans le cadre de leurs compétences respectives les conditions permettant de mettre
 à disposition des capacités de production si possible en Suisse. Ils veillent à ce que:
+8
+9
+
+16
+
+RS 641.20. La modification mentionnée ci-dessous est insérée dans ladite loi.
+RS 730.0
+
+Approvisionnement en électricité
+
+734.7
+
 a.
 
 les processus et les opérations requises soient menés rapidement;
@@ -1164,13 +1142,6 @@ réseau et de rétribuer toute l’électricité produite dans des installations
 situées dans leur zone de desserte, adaptées au site concerné et utilisant l’énergie
 solaire, l’énergie géothermique, l’énergie éolienne, l’énergie hydraulique jusqu’à
 une puissance de 10 MW, ainsi que la biomasse et les déchets provenant de la biomasse. Sont considérées comme nouvelles les installations mises en service, notablement agrandies ou rénovées après le 1er janvier 2006.
-
-17
-
-734.7
-
-Energie
-
 2 La rétribution est calculée d’après les coûts de production prévalant la même année
 
 pour les installations de référence qui correspondent à la technique la plus efficace.
@@ -1193,6 +1164,12 @@ d.
 
 l’augmentation périodique de capacité pour la photovoltaïque, compte tenu
 de l’évolution des coûts;
+
+17
+
+734.7
+
+Energie
 
 e.
 
@@ -1241,13 +1218,6 @@ renouvelables
 
 l’approvisionnement en électricité concluent entre elles des conventions sur l’augmentation des capacités issues d’énergies renouvelables ainsi que sur le commerce
 de la plus-value écologique de cette électricité.
-
-18
-
-Approvisionnement en électricité
-
-734.7
-
 2 L’électricité reprise et rétribuée au sens de l’art. 7a est créditée à l’ensemble des
 
 entreprises chargées de l’approvisionnement en électricité en fonction de leur part de
@@ -1260,6 +1230,9 @@ de l’utilisation économe et rationnelle de l’électricité ainsi que du rec
 le Conseil fédéral peut, à partir de 2016, imposer aux entreprises chargées de
 l’approvisionnement en électricité des instructions contraignantes pour la fourniture
 d’électricité provenant d’énergies renouvelables. Le Conseil fédéral règle les modalités, en particulier:
+
+18
+
 a.
 
 l’augmentation des capacités issues d’énergies renouvelables;
@@ -1267,6 +1240,10 @@ l’augmentation des capacités issues d’énergies renouvelables;
 b.
 
 les critères régissant la remise et la négociation de certificats;
+
+Approvisionnement en électricité
+
+734.7
 
 c.
 
@@ -1310,11 +1287,6 @@ la définition d’objectifs convenus avec des grands consommateurs;
 d.
 
 le décompte individuel des frais de chauffage et d’eau chaude pour les nouvelles constructions et les rénovations d’envergure.
-19
-
-734.7
-
-Energie
 
 Art. 15a
 
@@ -1334,6 +1306,13 @@ Supplément sur les coûts de transport des réseaux à haute tension
 1 La société nationale du réseau de transport perçoit un supplément sur les coûts de
 
 transport des réseaux à haute tension pour financer:
+
+19
+
+734.7
+
+Energie
+
 a.
 
 les coûts non couverts par les prix du marché qui sont supportés par les gestionnaires de réseau pour la prise en charge d’électricité au sens des art. 7a,
@@ -1368,13 +1347,6 @@ doit pas dépasser 150 millions de francs.
 5 La société nationale peut constituer un fonds alimenté en fonction des besoins par
 
 le supplément sur les coûts de transport des réseaux à haute tension.
-
-20
-
-Approvisionnement en électricité
-
-734.7
-
 Titre précédant l’art. 15c
 
 Chapitre 4a Conventions internationales
@@ -1392,6 +1364,16 @@ présente loi et fait rapport à l’Assemblée fédérale sur les résultats ob
 situation dans l’optique des objectifs mentionnés à l’art. 1. S’il apparaît que ceux-ci
 ne peuvent pas être atteints, il propose simultanément les mesures supplémentaires
 requises.
+10
+
+20
+
+RS 172.010
+
+Approvisionnement en électricité
+
+734.7
+
 Art. 25, al. 1bis
 1bis Les litiges portant sur les conditions de raccordement des installations productrices d’énergie et les suppléments sur les coûts de transport (art. 7, 7a, 15b et 28a)
 relèvent de la Commission de l’électricité.
@@ -1417,95 +1399,38 @@ produite par les centrales hydrauliques, la Commission de l’électricité peut
 dans certains cas la rétribution de manière appropriée lorsqu’il existe un décalage
 manifeste entre le prix de reprise et les coûts de production.
 
-10
-11
+3. Loi du 24 juin 1902 sur les installations électriques12
+Art. 15, al. 2
+...
+Art. 15a
+...
+Art. 19
+Abrogé
+Art. 44
+...
+Art. 55
+...
 
-RS 172.010
+11
+12
+
 RO 1999 197
+RS 734.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 
 21
 
 734.7
 
-Energie
+4. Loi du 24 mars 1995 sur les bourses13
+Art. 2, let. b
+...
+Art. 2a
+...
 
-3. Loi du 24 juin 1902 sur les installations électriques12
-Art. 15, al. 2
-2 Ces mesures de sécurité seront appliquées dans chaque cas de la façon la plus
-
-appropriée, sans distinction entre les diverses installations. Si aucune entente ne peut
-s’établir quant aux mesures à prendre, le département décide.
-Art. 15a
-Les lignes et les équipements annexes nécessaires au transport et à la distribution
-d’électricité sont la propriété des entreprises du secteur de l’énergie qui les ont
-construites ou achetées à des tiers.
-Art. 19
-Abrogé
-Art. 44
-Le droit d’expropriation peut être exercé le cas échéant pour la construction et la
-transformation d’installations de transport et de distribution d’énergie électrique et
-des installations à courant faible nécessaires à leur exploitation.
-Art. 55
-1 Est puni d’une amende de 100 000 francs au plus, à moins que le code pénal13
-
-prévoie une peine plus sévère, celui qui, intentionnellement:
-a.
-
-procède à l’établissement ou à la modification d’une installation électrique
-nécessitant l’approbation de l’autorité compétente avant que celle-ci soit
-devenue exécutoire;
-
-b.
-
-remet ou fait remettre en service de son propre chef une installation électrique qui, sur l’ordre de l’office de contrôle compétent, a été mise hors circuit
-pour cause de défectuosité dangereuse.
-
-2 La négligence est punie d’une amende de 10 000 francs au plus.
-3 Le Conseil fédéral peut prévoir les mêmes peines pour les infractions aux disposi-
-
-tions d’exécution qui soumettent certaines activités à autorisation.
-
-12
 13
 
 22
 
-RS 734.0
-RS 311.0
-
-Approvisionnement en électricité
-
-734.7
-
-4. Loi du 24 mars 1995 sur les bourses14
-Art. 2, let. b
-Au sens de la présente loi, on entend par:
-b.
-
-bourse: toute organisation de commerce de valeurs mobilières qui vise
-l’échange simultané d’offres entre plusieurs négociants ainsi que la conclusion d’opérations; sont également considérés comme bourses les systèmes de
-négoce visant à l’échange d’électricité;
-
-Art. 2a
-
-Négoce d’électricité en bourse
-
-1 Le Conseil fédéral édicte des dispositions particulières relatives au négoce d’élec-
-
-tricité en bourse.
-2 Il peut autoriser l’autorité de surveillance à édicter, d’entente avec la Commission
-
-de l’électricité, des dispositions dans des domaines de portée restreinte, notamment
-dans des domaines techniques.
-
-14
-
-RS 954.1
-
-23
-
-734.7
-
-24
+RS 954.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 
 Energie
