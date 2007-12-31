@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.41"
 title: "Gesetz über die Bernische Pensionskasse"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/125620/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/125632/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22499"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Loi sur la Caisse de pension bernoise (LCPB)
 Le Grand Conseil du canton de Berne,
 vu l'article 50, 2e alinéa de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse,
-survivants et invalidité [RS 831.40] (LPP),
+survivants et invalidité (LPP)[RS 831.40],
 sur proposition du Conseil-exécutif,
 arrête:
 I. Dispositions générales
@@ -39,11 +39,11 @@ Art. 3
 Relation avec la LPP
 1 La CPB participe à l'assurance obligatoire prévue par la loi fédérale sur la prévoyance professionnelle
 
-vieillesse, survivants et invalidité [RS 831.40] (LPP).
+vieillesse, survivants et invalidité (LPP)[RS 831.40].
 2 Elle fournit des prestations conformément à ses règlements, étant entendu qu'elle verse au moins les
 
 prestations prévues par la LPP.
-II. Fortune, financement et garantie de l'Etat
+II. Fortune, équilibre financier et financement [Teneur du 5. 6. 2007]
 Art. 4
 Fortune
 1 La fortune est alimentée par les cotisations des membres, du canton et des organisations affiliées, par
@@ -86,59 +86,46 @@ des rentes AVS/AI.
 3 En cas d'activité à temps partiel, la déduction de coordination fixe est établie en fonction du degré
 
 d'occupation.
-Art. 6
-Cotisations des employeurs
-Le canton et les organisations affiliées versent
-a
+Art. 6 [Teneur du 5. 6. 2007]
+Cotisations périodiques, répartition des cotisations [Teneur du 5. 6. 2007]
+1 Les employeurs ainsi que les employés et employées versent des cotisations périodiques représentant
 
-une cotisation ordinaire de dix pour cent du gain assuré;
+au total de 18 à 24 pour cent du gain assuré.
+2 Les employeurs assument au moins 50 mais au plus 60 pour cent des cotisations périodiques visant à
 
-b
+financer les prestations.
+Art. 7 [Teneur du 5. 6. 2007]
+Cotisations pour augmentation du gain assuré [Teneur du 5. 6. 2007]
+1 Les employeurs versent une cotisation de 180 pour cent pour toute augmentation du gain assuré
 
-une cotisation de deux pour mille [Quatre pour mille selon ACE 3105 du 11. 12. 1996 en vigueur dès
-le 1. 1. 1997] du gain assuré pour le financement des rentes de raccordement;
+intervenant sans modification du degré d’occupation.
+2 Les employés et employées versent, pour chaque augmentation du gain assuré intervenant sans
 
-c
+modification du degré d’occupation, une cotisation comme suit:
+Age au moment de l’augmentation du gain assuré Cotisation en pourcentage de l’augmentation du
+gain assuré
+25 à 44
 
-une cotisation unique de 60 pour cent pour toute augmentation individuelle du gain assuré
-intervenant à degré d'occupation égal. Cette cotisation n'est pas perçue si, au moment de cette
-augmentation, l'affilié(e) n'a pas encore 25 ans. Pour les augmentations individuelles de
-traitement intervenant à partir de l'âge de 55 ans et dépassant nettement la moyenne, la
-commission administrative peut exiger des organisations affiliées le versement de montants plus
-élevés et
+40
 
-d
+45 à 49
 
-une cotisation unique de 180 pour cent pour toute augmentation générale du gain assuré.
+80
 
-Art. 7
-Cotisations des affiliés
-Les affiliés versent
-a
+50 à 59
 
-une cotisation ordinaire de huit pour cent du gain assuré;
+100
 
-b
+3 Après l’âge de 60 ans, les cotisations pour augmentation du gain assuré représentent au total 500 pour
 
-une cotisation de deux pour mille [Quatre pour mille selon ACE 3105 du 11. 12. 1996 en vigueur dès
-le 1. 1. 1997] du gain assuré pour le financement des rentes de raccordement;
-
-c
-
-une cotisation unique de 40 pour cent pour toute augmentation individuelle du gain assuré
-intervenant à degré d'occupation égal. Si au moment de cette augmentation, l'affilié(e) n'a pas
-encore 25 ans, cette cotisation n'est pas perçue et
-
-d
-
-une cotisation unique de 40 pour cent pour toute augmentation générale du gain assuré.
-
+cent de chaque augmentation du gain assuré intervenant sans modification du degré d’occupation. Les
+employeurs assument 50 pour cent des cotisations à verser.
 Art. 8
-Cotisations des employeurs et des affiliés dans les cas particuliers
-1 Les membres de la Police cantonale versent, en raison de leur réglementation spéciale, une cotisation
+Cotisations dans des cas particuliers [Teneur du 5. 6. 2007]
+1 Le canton et les membres de la Police cantonale versent, en raison de la réglementation spéciale de
 
-supplémentaire ordinaire équivalant à 1,5 pour cent du gain assuré. Le canton verse la même cotisation
-supplémentaire.
+celle-ci, des cotisations périodiques supplémentaires représentant au total trois à six pour cent du gain
+assuré. Le canton en assume au moins 50 mais au plus 60 pour cent. [Teneur du 5. 6. 2007]
 2 Pour les membres de l'assurance-risque qui peuvent prétendre uniquement à des prestations de
 
 survivants et d'invalidité en vertu des exigences minimales de la LPP [RS 831.40], la cotisation des
@@ -149,23 +136,24 @@ employeurs et des affiliés s'élève à un pour cent du traitement coordonné c
 Conseil-exécutif, l’organisation affiliée ou le canton indemnise la CPB pour les prestations
 supplémentaires et les pertes de recettes résultant de réglementations spéciales applicables en cas de
 licenciement non fautif, ainsi que les charges administratives supplémentaires qui lui ont été
-
 occasionnées. [Teneur du 16. 9. 2004]
 Art. 9
-Adaptation des cotisations pour financer les rentes de raccordement
-La commission administrative de la CPB vérifie périodiquement les cotisations au sens de l'article 6, lettre
-b et de l'article 7, lettre b. Une éventuelle adaptation de deux pour mille au plus doit être approuvée par le
-Conseil-exécutif. L'adaptation sera la même pour les employeurs que pour les affiliés.
+
+... [Abrogé le 5. 6. 2007]
 Art. 10
-Placement de la fortune
-La fortune de la CPB doit être placée conformément aux dispositions de la LPP de manière à assurer une
-certaine sécurité, un rendement conforme au taux du marché, une répartition appropriée des risques et
-des liquidités suffisantes.
-Art. 11
-... [Abrogé le 13. 6. 2000]
+... [Abrogé le 5. 6. 2007]
+Art. 11 [Teneur du 5. 6. 2007]
+Mesures en cas de découvert important [Teneur du 5. 6. 2007]
+1 Pour résorber un découvert important, il est possible de percevoir pendant une période limitée de la part
+
+des employeurs ainsi que des employés et employées, outre des mesures concernant les prestations
+conformément au règlement, des contributions d’assainissement représentant au total dix pour cent au
+plus du gain assuré.
+2 Les employeurs assument au moins 50 mais au plus 60 pour cent des contributions d’assainissement.
+
 III. Délégation de compétences en matière législative
 Art. 12
-La CPB est habilitée à édicter des dispositions concernant
+La CPB édicte des dispositions concernant [Teneur du 5. 6. 2007]
 a
 
 son organisation;
@@ -176,7 +164,7 @@ l'affiliation et les conditions d'admission à la CPB;
 
 c
 
-ses prestations;
+ses prestations, cotisations et contributions; [Teneur du 5. 6. 2007]
 
 d
 
@@ -188,9 +176,8 @@ l'exécution adéquate de la prévoyance professionnelle.
 
 IV. Compétences du Conseil-exécutif
 Art. 13
-1 Le Conseil-exécutif approuve les conventions de libre passage et les règlements de la CPB concernant
+1 Le Conseil-exécutif approuve les règlements de la CPB concernant [Teneur du 5. 6. 2007]
 
-les principes régissant
 a
 
 l'affiliation (naissance et fin, exceptions, sections des assurances, catégories de personnel
@@ -202,7 +189,11 @@ la fixation du traitement annuel déterminant conformément à l'article 5, 1er 
 
 c
 
-les prestations.
+les principes régissant les prestations, et [Teneur du 5. 6. 2007]
+
+d
+
+la fixation des cotisations et contributions. [Introduite le 5. 6. 2007]
 
 2 Il décide des cas dans lesquels le canton prend à sa charge une part appropriée de la somme de rachat.
 
@@ -224,9 +215,9 @@ n'est pas dû à la faute de la personne concernée ainsi que sur la garantie de
 réglementaires en matière de surassurance. [Ancien alinéa 5]
 V. Organisation, administration
 Art. 14
-
 Organes
 Les organes de la CPB sont
+
 a
 
 la commission administrative composée paritairement conformément à l'article 51 LPP [RS
@@ -321,8 +312,8 @@ une durée de quatre ans. Les organisations affiliées ainsi que les différente
 2 L'assemblée des délégués des assurés fixe dans un règlement, sur proposition de la commission
 
 administrative, la procédure d'élection, le nombre de ses membres et son organisation.
-
 Art. 18
+
 Tâches et attributions
 1 L’assemblée des délégués des assurés prend connaissance du rapport et des comptes annuels ainsi
 
@@ -382,8 +373,8 @@ Droits acquis, prestations d'assurance
 
 Conseil-exécutif et la Police cantonale, doivent être repris dans les règlements de la CPB, sous réserve de
 modifications de la législation fédérale.
-
 Art. 24
+
 Personnel
 1 Les agents de la CAB qui étaient employés jusqu'alors en vertu des dispositions de droit public
 
@@ -432,8 +423,8 @@ Appendice
 30.6.1993 L
 BL 1993/475; en vigueur dès le 1. 1. 1994
 Modifications
-
 19.11.1998 L
+
 ROB 99–35 (II.); L sur le statut général de la fonction publique; en vigueur dès le 1. 7. 1999
 Dispositions transitoires
 1. Les collaboratrices et les collaborateurs qui, avant le 31 décembre 2002, pouvaient prétendre au
@@ -459,3 +450,5 @@ ROB 05–45 (art. 117); L sur le personnel (LPers); en vigueur dès le 1. 7. 200
 14.12.2004 L
 ROB 05–29 (art. 56); L sur la Caisse d'assurance du corps enseignant bernois (LCACEB); en vigueur dès
 le 1. 1. 2007
+5.6.2007 L
+ROB 07–136; en vigueur dès le 1. 1. 2008
