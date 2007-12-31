@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "165.175"
 title: "Verordnung über die Löhne besonderer Personalkategorien"
 lang: "de"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/412/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/415/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/87"
 format: "pdf"
 ---
@@ -426,10 +426,16 @@ berechnen sich nach dem Durchschnittslohn des ordentlichen Lehrberufes.
 
 Anhang II 1)
 
-Ziff. 1
+Ziff. 1 2)
 Lohnansätze für Absolventinnen und Absolventen der Schulen für
 Gesundheitsberufe und soziale Arbeit
 Ausbildung
+
+Sozialpädagogin/
+Sozialpädagoge
+Sozialarbeiter/in
+Dipl. Pflegefachfrau/fachmann HF
+Techn. Operationsfachfrau/fachmann
 
 Monatslohn
 Fr.
@@ -441,8 +447,6 @@ Fr.
 
 4. Jahr
 
-Sozialpädagogin/Sozialpädagoge
-
 3'200.–
 
 3'300.–
@@ -451,8 +455,6 @@ Sozialpädagogin/Sozialpädagoge
 
 3'500.–
 
-Sozialarbeiter/in
-
 3'200.–
 
 3'300.–
@@ -460,8 +462,6 @@ Sozialarbeiter/in
 3'400.–
 
 3'500.–
-
-Dipl. Pflegefachfrau/fachmann HF
 
 775.–
 
@@ -469,29 +469,28 @@ Dipl. Pflegefachfrau/fachmann HF
 
 1'240.–
 
+1'037.20
+
+1'140.95
+
+1'348.30
+
 Ziff. 2
 Die Monatslöhne für Sozialpädagoginnen und Sozialpädagogen in Ausbildung ab vollendetem 25. Altersjahr können maximal um 50 % erhöht
 werden.
 
-Anhang III 2)
+Anhang III 3)
 Lohnansätze für Praktikantinnen und Praktikanten (mit Ausnahme der
 Berufspraktikantinnen und Berufspraktikanten gemäss § 6 Abs. 1)
-Ziff. 1
-Praktikum vor Aufnahme der Ausbildung
-Nutzen Arbeitgeber
-
-Lohnrahmen
-(Monatslohn in Fr.)
-
-Nutzen eher gering. Hilfskraft ohne grosse
-
-550.– bis 1'000.–
 
 1) Fassung gemäss Verordnung vom 16. August 2006, in Kraft seit 1. Januar 2007
 
 (AGS 2006 S. 169).
-2) Fassung gemäss Verordnung vom 16. August 2006, in Kraft seit 1. Januar 2007
+2) Fassung gemäss Ziff. II. der Verordnung über die Berufsfachschule Gesundheit
 
+und Soziales Brugg und die Höhere Fachschule Gesundheit und Soziales Aarau
+vom 7. November 2007, in Kraft seit 1. Januar 2008 (AGS 2007 S. 445).
+3) Fassung gemäss Verordnung vom 16. August 2006, in Kraft seit 1. Januar 2007
 (AGS 2006 S. 169).
 
 7
@@ -500,8 +499,19 @@ Nutzen eher gering. Hilfskraft ohne grosse
 
 V Löhne besonderer Personalkategorien
 
+Ziff. 1
+Praktikum vor Aufnahme der Ausbildung
+Nutzen Arbeitgeber
+
+Lohnrahmen
+(Monatslohn in Fr.)
+
+Nutzen eher gering. Hilfskraft ohne grosse
 Verantwortung. Kurze Einsatzdauer (bis
 12 Wochen).
+
+550.– bis 1'000.–
+
 Erheblicher Nutzen. Übernahme von
 Verantwortung. Längere Einsatzdauer
 (ab 12 Wochen).
