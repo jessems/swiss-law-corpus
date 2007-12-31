@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "271"
 title: "Gesetz über die Zivilrechtspflege"
 lang: "de"
-version: "2007-06-01"
-source: "https://www.lexfind.ch/tolv/88692/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/88695/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17945"
 format: "pdf"
 ---
@@ -52,7 +52,7 @@ gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den
 4) SR 272
 2) Fassung
 
-2/2007
+1/2008
 
 1
 
@@ -111,7 +111,7 @@ gemäss G vom 3. Juli 2002, vom Bund genehmigt am
 
 2
 
-2/2007
+1/2008
 
 ZPO
 
@@ -152,7 +152,7 @@ zulässig.
 Der Erwerber nimmt den Prozess in der Lage auf, in der er ihn vorfindet.
 1
 
-2/2007
+1/2008
 
 271
 
@@ -225,7 +225,7 @@ zur rechtskräftigen Erledigung des Prozesses den Streit verkünden.
 2
 Der Dritte (Litisdenunziat) ist zu weiterer Streitverkündung berechtigt.
 
-2/2007
+1/2008
 
 271
 
@@ -284,7 +284,7 @@ Bevollmächtigung
 
 2) SR 935.61
 
-2/2007
+1/2008
 
 5
 
@@ -345,7 +345,7 @@ G vom 18. Dezember 1996, in Kraft gesetzt auf den
 
 6
 
-2/2007
+1/2008
 
 271
 
@@ -397,7 +397,7 @@ Leistungen
 gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den
 1. September 1997.
 
-2/2007
+1/2008
 
 7
 
@@ -453,7 +453,7 @@ Bei Streitigkeiten, welche die Sicherstellung einer Forderung oder ein
 Pfandrecht zum Gegenstand haben, ist der Betrag der Forderung und,
 wenn das Pfand einen geringeren Wert hat, dieser als Streitwert anzunehmen.
 
-2/2007
+1/2008
 
 ZPO
 
@@ -502,7 +502,7 @@ gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den
 Kraft gesetzt auf den 1. Januar 2000.
 6) SR 151.1
 
-2/2007
+1/2008
 
 9
 
@@ -566,7 +566,7 @@ Kraft gesetzt auf den 1. Januar 2000.
 
 10
 
-2/2007
+1/2008
 
 ZPO
 
@@ -622,7 +622,7 @@ Kraft gesetzt auf den 1. Januar 2000.
 5) 210
 6) SR 151.1
 
-2/2007
+1/2008
 
 11
 
@@ -678,7 +678,7 @@ Für die Schiedsgerichte gilt das Konkordat über die Schiedsgerichtsbarkeit vom
 
 12
 
-2/2007
+1/2008
 
 ZPO
 
@@ -725,7 +725,7 @@ Parteiantrag
 gemäss G betreffend die Abschaffung des Beamtenstatus vom
 20. Dezember 2000, in Kraft gesetzt auf den 1. Juni 2004.
 
-2/2007
+1/2008
 
 13
 
@@ -780,7 +780,7 @@ bezieht, diese selbst;
 
 14
 
-2/2007
+1/2008
 
 271
 
@@ -829,7 +829,7 @@ Die Vorladungen erfolgen schriftlich unter Androhung der Säumnisfolgen. Ist der
 die Vorladung durch das Amtsblatt und, wenn es der Richter für angezeigt
 erachtet, durch die geeigneten öffentlichen Blätter.
 
-2/2007
+1/2008
 
 Form
 
@@ -888,7 +888,7 @@ hieraus der Gerichtskasse erwachsenden Schadens zu verpflichten. Bleibt
 nur eine Partei aus, hat sie auch die erschienene Gegenpartei angemessen
 zu entschädigen.
 
-2/2007
+1/2008
 
 271
 
@@ -938,7 +938,7 @@ mitgezählt.
 Ist der letzte Tag der Frist ein Samstag oder ein öffentlicher Ruhetag,
 endigt sie am folgenden Werktag.
 
-2/2007
+1/2008
 
 Berechnung
 
@@ -995,7 +995,7 @@ gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den
 
 18
 
-2/2007
+1/2008
 
 271
 
@@ -1039,7 +1039,7 @@ Soweit das Verfahren nicht vollständig zugunsten einer Partei ausgeht
 oder eine Partei unnötige Kosten verursacht hat, werden die Kosten in der
 Regel anteilsmässig verlegt.
 
-2/2007
+1/2008
 
 Kostenbezug
 
@@ -1100,7 +1100,7 @@ gemäss G vom 3. Juli 2002, vom Bund genehmigt am
 
 20
 
-2/2007
+1/2008
 
 ZPO
 
@@ -1157,7 +1157,7 @@ Nichtleistung
 gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den
 1. September 1997.
 
-2/2007
+1/2008
 
 21
 
@@ -1220,7 +1220,7 @@ den 1. August 2002.
 
 22
 
-2/2007
+1/2008
 
 ZPO
 
@@ -1274,7 +1274,7 @@ gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den
 2) Fassung gemäss G vom 3. Juli 2002, vom Bund genehmigt am
 4. September 2002, in Kraft gesetzt auf den 1. Januar 2003.
 
-2/2007
+1/2008
 
 23
 
@@ -1334,7 +1334,7 @@ gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den
 
 24
 
-2/2007
+1/2008
 
 ZPO
 
@@ -1393,7 +1393,7 @@ durch die Medien
 1) Fassung gemäss G vom 9. Juni 1999, in Kraft gesetzt auf den 1. Januar 2000.
 2) SR 210
 
-2/2007
+1/2008
 
 25
 
@@ -1454,7 +1454,7 @@ Bleibt das Vorbringen einer Partei unklar, unvollständig oder unbestimmt, kann 
 
 26
 
-2/2007
+1/2008
 
 ZPO
 
@@ -1497,7 +1497,7 @@ Die Gerichte haben die Akten zu registrieren.
 1
 Über die gerichtlichen Verhandlungen führt die Kanzlei in chronologischer Ordnung ein schriftliches Protokoll. Über die zusätzliche Verwendung von technischen Hilfsmitteln entscheidet das Gericht.
 
-2/2007
+1/2008
 
 Pflicht zur
 Einreichung
@@ -1557,7 +1557,7 @@ den 1. August 2002.
 
 28
 
-2/2007
+1/2008
 
 271
 
@@ -1602,7 +1602,7 @@ Schriftlich eröffnete Erkenntnisse sind mit der Unterschrift des Präsidenten u
 dem Amtsstempel zu versehen.
 1
 
-2/2007
+1/2008
 
 Beratung
 
@@ -1663,7 +1663,7 @@ durch G vom 18. Dezember 1996, in Kraft gesetzt auf den
 
 30
 
-2/2007
+1/2008
 
 271
 
@@ -1719,7 +1719,7 @@ Rechtskraft
 durch G vom 18. Dezember 1996, in Kraft gesetzt auf den
 1. September 1997.
 
-2/2007
+1/2008
 
 31
 
@@ -1761,7 +1761,7 @@ gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den
 
 32
 
-2/2007
+1/2008
 
 ZPO
 
@@ -1812,7 +1812,7 @@ der Parteien
 gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den
 1. September 1997.
 
-2/2007
+1/2008
 
 33
 
@@ -1871,7 +1871,7 @@ gemäss G vom 3. Juli 2002, vom Bund genehmigt am
 
 34
 
-2/2007
+1/2008
 
 271
 
@@ -1921,7 +1921,7 @@ der Weisung
 
 1. September 1997.
 
-2/2007
+1/2008
 
 35
 
@@ -1979,7 +1979,7 @@ Kraft gesetzt auf den 1. Januar 2000.
 
 36
 
-2/2007
+1/2008
 
 ZPO
 
@@ -2034,7 +2034,7 @@ Kraft gesetzt auf den 1. Januar 2000.
 
 2007.
 
-2/2007
+1/2008
 
 37
 
@@ -2093,7 +2093,7 @@ Kraft gesetzt auf den 1. Januar 2000.
 
 38
 
-2/2007
+1/2008
 
 271
 
@@ -2140,7 +2140,7 @@ können zwar in der Hauptverhandlung noch geltend gemacht werden,
 doch werden unentschuldbare Unvollständigkeiten mit Ordnungsbusse bestraft; zudem kann das Gericht Verschiebung der Tagfahrt und Zustellung
 eines Protollauszuges auf Kosten der fehlbaren Partei beschliessen.
 
-2/2007
+1/2008
 
 Klageantwort,
 Widerklageschrift
@@ -2202,7 +2202,7 @@ prozessualer Mehraufwand entsteht, sind ihr die verursachten Kosten zu
 an die Gegenpartei zu verpflichten. Das Gericht kann überdies die Ausfällung einer Ordnungsbusse und die peremtorische Vorladung für die
 nächste Tagfahrt beschliessen.
 
-2/2007
+1/2008
 
 271
 
@@ -2249,7 +2249,7 @@ geworden ist, muss zur Abnahme der Beweise, soweit sie vor dem
 urteilenden Gericht selbst stattfindet, sowie zur Würdigung der Beweisergebnisse und zur Urteilsfällung eine Verhandlung angeordnet werden.
 Jeder Partei steht in der Regel nur ein Vortrag zu.
 
-2/2007
+1/2008
 
 Beratung,
 Entscheid
@@ -2308,7 +2308,7 @@ SchKG);
 
 42
 
-2/2007
+1/2008
 
 ZPO
 
@@ -2350,7 +2350,7 @@ G vom 18. Dezember 1996, in Kraft gesetzt auf den
 5) Fassung gemäss G betreffend die Umsetzung des Projektes Brevi vom 21. November 2001, in Kraft gesetzt auf den 1. April 2002.
 6) 700
 
-2/2007
+1/2008
 
 43
 
@@ -2410,7 +2410,7 @@ Kraft gesetzt auf den 1. Januar 2000.
 
 Kraft gesetzt auf den
 
-2/2007
+1/2008
 
 ZPO
 
@@ -2472,7 +2472,7 @@ Begehren
 gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den
 1. September 1997.
 
-2/2007
+1/2008
 
 45
 
@@ -2540,7 +2540,7 @@ gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den
 
 46
 
-2/2007
+1/2008
 
 271
 
@@ -2563,7 +2563,9 @@ Das summarische Verfahren greift Platz:
 2. bei Beweissicherungen (§ 170);
 3. bei Verfügungen gemäss Bundesprivatrecht (§§ 172 bis 174);
 4. bei Verfügungen gemäss SchKG 2) (§ 175);
-5. für vorsorgliche Massnahmen in hängigen Prozessen.
+5. für vorsorgliche Massnahmen in hängigen Prozessen;
+6. 3) für die Überprüfung von polizeilichen Anordnungen bei häuslicher
+Gewalt.
 § 162 1)
 1
 Im summarischen Verfahren wird in der Regel ein Schriftenwechsel
@@ -2585,8 +2587,9 @@ Verfahren
 gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den
 1. September 1997.
 2) SR 281.1
+3) Fassung gemäss G vom 21. März 2007 betreffend die Änderung des Polizeigesetzes, in Kraft gesetzt auf den 1. Januar 2008.
 
-2/2007
+1/2008
 
 47
 
@@ -2635,7 +2638,7 @@ gemäss G vom 3. Juli 2002, vom Bund genehmigt am
 
 48
 
-2/2007
+1/2008
 
 271
 
@@ -2678,7 +2681,7 @@ Könnte der Gegenpartei aus der vorsorglichen Verfügung ein Schaden
 erwachsen, hat der Gerichtspräsident den Erlass derselben davon abhängig zu machen, dass der Gesuchsteller innert bestimmter kurzer Frist für
 die mutmassliche Schädigung Sicherheit leistet.
 
-2/2007
+1/2008
 
 Allgemeine
 Verbote
@@ -2747,7 +2750,7 @@ Kraft gesetzt auf den 1. Januar 2000.
 
 50
 
-2/2007
+1/2008
 
 ZPO
 
@@ -2797,7 +2800,7 @@ Kraft gesetzt auf den 1. Januar 2000.
 4) SR 220
 5) SR 211.412.11
 
-2/2007
+1/2008
 
 51
 
@@ -2850,7 +2853,7 @@ Kraft gesetzt auf den 1. Januar 2000.
 
 52
 
-2/2007
+1/2008
 
 ZPO
 
@@ -2896,7 +2899,7 @@ Partnerschaftsgesetz
 
 2) SR 211.231
 
-2/2007
+1/2008
 
 53
 
@@ -2952,7 +2955,7 @@ durch G vom 18. Dezember 1996, in Kraft gesetzt auf den
 
 54
 
-2/2007
+1/2008
 
 ZPO
 
@@ -2997,7 +3000,7 @@ gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den
 2) Eingefügt durch G vom 18. Dezember 1996, in Kraft gesetzt auf den
 1. September 1997.
 
-2/2007
+1/2008
 
 55
 
@@ -3055,7 +3058,7 @@ durch G vom 18. Dezember 1996, in Kraft gesetzt auf den
 
 56
 
-2/2007
+1/2008
 
 ZPO
 
@@ -3101,7 +3104,7 @@ durch G vom 18. Dezember 1996, in Kraft gesetzt auf den
 1. September 1997.
 3) SR 291
 
-2/2007
+1/2008
 
 57
 
@@ -3152,7 +3155,7 @@ rechtspflege vom 18. August 1993, in Kraft gesetzt auf den 1. Januar 1994.
 
 58
 
-2/2007
+1/2008
 
 ZPO
 
@@ -3191,7 +3194,7 @@ zu geschehen. Er soll enthalten:
 2. die Partei, welcher der Beweis obliegt, und allenfalls die Beweismittel, mit denen er geführt werden soll;
 1
 
-2/2007
+1/2008
 
 Beweisgegenstand
 
@@ -3262,7 +3265,7 @@ dass bestimmte Schutzmassnahmen getroffen werden, oder statt der Akten
 Kopien oder Auszüge vorlegen oder über den prozesserheblichen Inhalt
 eine schriftliche Auskunft nach § 217 erteilen.
 
-2/2007
+1/2008
 
 271
 
@@ -3314,7 +3317,7 @@ Gegners verfügen.
 Der Augenschein wird vorgenommen, auch wenn eine Partei an dem
 dafür angesetzten Tag ohne genügende Entschuldigung ausbleibt.
 
-2/2007
+1/2008
 
 Zweck
 
@@ -3379,7 +3382,7 @@ sie allfällige Einsprachen gegen die Bestellung der Sachverständigen
 anzubringen haben; das Gericht entscheidet darüber im Wege des
 Beschlusses.
 
-2/2007
+1/2008
 
 ZPO
 
@@ -3426,7 +3429,7 @@ Das Gericht bestimmt, ob das Gutachten mündlich oder schriftlich abzugeben sei.
 Sind mehrere Sachverständige bestellt und sind sie sich nicht einig,
 erstattet jeder von ihnen ein Gutachten.
 
-2/2007
+1/2008
 
 Instruktion
 
@@ -3495,7 +3498,7 @@ gemäss G vom 3. Juli 2002, vom Bund genehmigt am
 
 64
 
-2/2007
+1/2008
 
 ZPO
 
@@ -3546,7 +3549,7 @@ Zeugnispflicht
 
 den 1. August 2002.
 
-2/2007
+1/2008
 
 65
 
@@ -3608,7 +3611,7 @@ gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den
 
 66
 
-2/2007
+1/2008
 
 ZPO
 
@@ -3642,7 +3645,7 @@ Zeugnis bedürfen.
 Die Aussagen der Zeugen werden schriftlich festgehalten. Die Aufzeichnungen sind vorzulesen. Der Zeuge hat die Richtigkeit des Protokolls
 unterschriftlich zu bestätigen.
 
-2/2007
+1/2008
 
 271
 
@@ -3710,7 +3713,7 @@ Der Gerichtspräsident leitet die persönliche Befragung. Er hat die zu befragen
 zu machen. Den Mitgliedern des Gerichtes und den Parteien steht das
 Recht zu, Ergänzungs- und Erläuterungsfragen stellen zu lassen.
 
-2/2007
+1/2008
 
 271
 
@@ -3750,7 +3753,7 @@ Diese stellt der Gegenpartei sogleich eine Kopie der Berufungserklärung
 zu.
 1
 
-2/2007
+1/2008
 
 Begriff
 
@@ -3815,7 +3818,7 @@ gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den
 
 70
 
-2/2007
+1/2008
 
 ZPO
 
@@ -3870,7 +3873,7 @@ gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den
 3) Fassung gemäss G vom 20. Dezember 2006, in Kraft gesetzt auf den 1. Juni
 2007.
 
-2/2007
+1/2008
 
 71
 
@@ -3925,7 +3928,7 @@ gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den
 
 72
 
-2/2007
+1/2008
 
 ZPO
 
@@ -3971,7 +3974,7 @@ Rekursantwort
 gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den
 1. September 1997.
 
-2/2007
+1/2008
 
 73
 
@@ -4026,7 +4029,7 @@ gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den
 
 74
 
-2/2007
+1/2008
 
 ZPO
 
@@ -4078,7 +4081,7 @@ durch G vom 18. Dezember 1996, in Kraft gesetzt auf den
 
 2) Aufgehoben
 
-2/2007
+1/2008
 
 75
 
@@ -4133,7 +4136,7 @@ angebracht werden.
 
 76
 
-2/2007
+1/2008
 
 271
 
@@ -4174,7 +4177,7 @@ Begehren einer Partei in den Erledigungsbeschluss aufzunehmen.
 Mangels Vereinbarung der Parteien haben sie die Gerichtskosten in der
 Regel zu gleichen Teilen zu tragen.
 
-2/2007
+1/2008
 
 Abstandserklärung
 
@@ -4238,7 +4241,7 @@ gemäss G vom 3. Juli 2002, vom Bund genehmigt am
 
 78
 
-2/2007
+1/2008
 
 ZPO
 
@@ -4293,7 +4296,7 @@ Schadenersatz
 
 1) SR 311.0
 
-2/2007
+1/2008
 
 79
 
@@ -4344,4 +4347,4 @@ Regierungsrat festzusetzenden Zeitpunkt in Kraft.
 
 80
 
-2/2007
+1/2008
