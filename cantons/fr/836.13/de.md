@@ -1,20 +1,20 @@
 ---
 jurisdiction: "FR"
 number: "836.13"
-title: "Verordnung über den Beitragsansatz der Kantonalen Ausgleichskasse für Familienzulagen für das Jahr 2007"
+title: "Verordnung über den Beitragsansatz der Kantonalen Ausgleichskasse für Familienzulagen für das Jahr 2008"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/19004/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/19005/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4420"
 format: "pdf"
 ---
 
 836.13
 Verordnung
-vom 5. Dezember 2006
+vom 10. Dezember 2007
 
 über den Beitragsansatz der Kantonalen Ausgleichskasse
-für Familienzulagen für das Jahr 2007
+für Familienzulagen für das Jahr 2008
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 26. September 1990 über die Familienzulagen;
@@ -30,56 +30,66 @@ Verwaltungskommission
 der
 Kantonalen
 Sozialversicherungsanstalt festgesetzt.
-Für das Jahr 2006 wurde der Arbeitgeberbeitrag auf 1 % der Löhne in der
+Für das Jahr 2007 wurde der Arbeitgeberbeitrag auf 1 % der Löhne in der
 Landwirtschaft und 2,45 % der Löhne in den übrigen Wirtschaftszweigen
 festgesetzt.
-Aufgrund der bis Ende September 2006 bekannten Zahlen kann man davon
-ausgehen, dass das Geschäftsjahr 2006 der Kantonalen Ausgleichskasse für
-Familienzulagen mit einem Einnahmenüberschuss von rund 2,7 Millionen
+Aufgrund der bis Ende September 2007 bekannten Zahlen kann man davon
+ausgehen, dass das Geschäftsjahr 2007 der Kantonalen Ausgleichskasse für
+Familienzulagen mit einem Einnahmenüberschuss von rund 1,4 Millionen
 Franken abschliessen wird.
-Im Jahr 2007 entsteht der Kasse ein Mehraufwand von rund 2,5 Millionen
-Franken, weil die Kinder- und Ausbildungszulagen am 1. Januar 2007 um
-10 Franken je Monat und Kind angehoben werden. Ausserdem dürfte wie
-in den Vorjahren ein leichter Anstieg der Kinderzahl für die Kasse einen
-jährlichen Mehraufwand von rund 800 000 Franken mit sich bringen.
-Andererseits wird die Kantonale Ausgleichskasse für Familienzulagen im
-Jahr 2007 einen Mehrertrag von mindestens 1,2 Millionen Franken
-erzielen; dieser ist bedingt durch den erwarteten Anstieg der
-steuerpflichtigen Lohnsumme.
-In Berücksichtigung dieser Faktoren hat die Verwaltungskommission der
-Kantonalen Sozialversicherungsanstalt am 3. November 2006 einstimmig
-1
-
-836.13
-beschlossen, dem Staatsrat zu beantragen, dass er für das Jahr 2007 den
-heute für alle angeschlossenen Arbeitgeber der nicht landwirtschaftlichen
+In Berücksichtigung der finanziellen Unsicherheiten in Verbindung mit
+dem
+Inkrafttreten
+der
+neuen
+Bundesgesetzgebung
+hat
+die
+Verwaltungskommission der Kantonalen Sozialversicherungsanstalt in
+ihrer Sitzung vom 15. November 2007 beschlossen, dem Staatsrat
+vorzuschlagen, dass er für das Jahr 2008 den heute für alle
+angeschlossenen
+Arbeitgeber
+der
+nicht
+landwirtschaftlichen
 Wirtschaftszweige geltenden Beitragsansatz von 2,45 % der Löhne
 beibehält. Wie bisher kommt der mit Beschluss vom 21. September 1965
 festgesetzte Beitrag an die Berufsbildung hinzu, der 0,04 % der Löhne
 beträgt.
 Was die Arbeitgeberbeiträge in der Landwirtschaft betrifft, so sei hier
 daran erinnert, dass sie den Gesamtaufwand für die kantonalen Zulagen in
+1
+
+836.13
 diesem Wirtschaftszweig (Zahlung der Differenz zwischen den kantonalen
 und den eidgenössischen Zulagen) sowie einen angemessenen Anteil an
-den Verwaltungskosten decken müssen. Gemäss der Einschätzung der
-Kantonalen Ausgleichskasse für Familienzulagen sollte es möglich sein,
-diese Anforderungen zu erfüllen, wenn der heutige Beitragsansatz von 1 %
-für das Jahr 2007 beibehalten wird. Für diesen Wirtschaftszweig dürfte
-sich die Gesamtsumme der verrechneten Beiträge im Jahr 2007 auf rund
-280 000 Franken, diejenige der ausgerichteten Leistungen auf rund
-265 000 Franken belaufen.
-Deshalb hat die oben genannte Kommission dem Staatsrat beantragt, für
-das Jahr 2007 den heute geltenden Beitragsansatz für die Arbeitgeber in
-der Landwirtschaft von 1 % der Löhne beizubehalten.
+den Verwaltungskosten decken müssen. Gemäss Einschätzung der
+Kantonalen Ausgleichskasse für Familienzulagen dürfte sich die
+Gesamtsumme der kantonalen Leistungen, die im Jahr 2008 an
+landwirtschaftliche Arbeitnehmerinnen und Arbeitnehmer ausgerichtet
+werden, auf rund 200 000 Franken belaufen. Dieser Betrag liegt deutlich
+unter der für 2007 vorgesehenen Summe von rund 260 000 Franken. Der
+bedeutende Unterschied erklärt sich aus der Anhebung der eidgenössischen
+Zulagen um 15 Franken je Monat und Kind ab dem 1. Januar 2008, durch
+die sich die kantonale Ergänzungszahlung entsprechend verringert.
+Die von den landwirtschaftlichen Arbeitgebern deklarierte jährliche
+Lohnsumme beträgt rund 28 Millionen Franken. Somit ist für die Deckung
+des obigen Betrags von 200 000 Franken sowie eines angemessenen
+Anteils an den Verwaltungskosten (10 000 Franken), von insgesamt
+210 000 Franken also, ein Beitragsansatz von 0,75 % der Löhne
+erforderlich. Unter diesen Umständen hat die Kommission beschlossen,
+dem Staatsrat vorzuschlagen, dass er für das Jahr 2008 den Beitragsansatz
+für die Arbeitgeber in der Landwirtschaft auf 0,75 % der Löhne festsetzt.
 Auf Antrag der Direktion für Gesundheit und Soziales,
 
 beschliesst:
 Art. 1
 Der Ansatz für den Beitrag der Arbeitgeber, die an die Kantonale
 Ausgleichskasse für Familienzulagen angeschlossen sind, beträgt für das
-Jahr 2007 1 % der Löhne in der Landwirtschaft und 2,45 % der Löhne in
-den übrigen Wirtschaftszweigen.
+Jahr 2008 0,75 % der Löhne in der Landwirtschaft und 2,45 % der Löhne
+in den übrigen Wirtschaftszweigen.
 Art. 2
-Diese Verordnung tritt am 1. Januar 2007 in Kraft.
+Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
 2
