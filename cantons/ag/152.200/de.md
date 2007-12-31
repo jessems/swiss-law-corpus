@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "152.200"
 title: "Gesetz über die Organisation des Grossen Rates und über den Verkehr zwischen dem Grossen Rat, dem Regierungsrat und dem Obergericht"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/2325/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/2326/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/803"
 format: "pdf"
 ---
@@ -474,8 +474,8 @@ der Bestimmungen in der Geschäftsordnung gestattet. 5)
 § 29
 1
 Mitglieder des Grossen Rates sind bei Geschäften, die sie oder ihre Ausstand;
-Ehegatten bzw. eingetragenen Partner unmittelbar betreffen, im Rat und Grundsatz
-in seinen Kommissionen zum Ausstand verpflichtet. 6)
+Ehegatten beziehungsweise eingetragenen Partner unmittelbar betreffen, Grundsatz
+im Rat und in seinen Kommissionen zum Ausstand verpflichtet. 6)
 
 1) SAR 221.100
 2) Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005
@@ -490,11 +490,10 @@ in seinen Kommissionen zum Ausstand verpflichtet. 6)
 5) Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005
 
 (AGS 2005 S. 203).
-gemäss Ziffer 3 der Verordnung über den Vollzug des
-Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 107).
+6) Fassung gemäss Ziff. I. / 3. des Gesetzes über die Anpassungen der kantonalen
 
-6) Fassung
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 318).
 
 9
 
