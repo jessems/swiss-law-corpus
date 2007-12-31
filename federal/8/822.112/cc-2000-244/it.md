@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/244"
 title: "Ordinanza 2 del 10 maggio 2000 concernente la legge sul lavoro (OLL 2) (Disposizioni speciali per determinate categorie di aziende e di lavoratori)"
 short: "OLL 2"
 lang: "it"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/244/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-244-20060401-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/244/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-244-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ concernente la legge sul lavoro
 (OLL 2)
 (Disposizioni speciali per determinate categorie di aziende
 e di lavoratori)
-del 10 maggio 2000 (Stato 28 marzo 2006)
+del 10 maggio 2000 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 27 della legge del 13 marzo 19641 sul lavoro (legge),
@@ -36,9 +36,9 @@ Art. 2
 
 Piccole aziende artigianali
 
-1 Sono considerate piccole aziende artigianali
+1 Sono considerate piccole aziende artigianali (art. 27 cpv. 1bis della legge) le azien-
 
-(art. 27 cpv. 1bis della legge) le aziende nelle quali, oltre al datore di lavoro, sono occupate non più di quattro persone
+de nelle quali, oltre al datore di lavoro, sono occupate non più di quattro persone
 indipendentemente dal loro grado d’occupazione.
 2 Vi è necessità (art. 27 cpv. 1bis della legge) se:
 
@@ -452,7 +452,7 @@ Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 200
 (RU 2004 3045).
 Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004
 (RU 2004 3045).
-Introdotto dal n. I dell'O del 10 mar. 2006 (RU 2006 963).
+Introdotto dal n. I dell’O del 10 mar. 2006 (RU 2006 963).
 
 7
 
@@ -669,22 +669,18 @@ Circhi
 1 Ai circhi e ai lavoratori in essi occupati si applicano l’articolo 4 per tutta la notte e
 
 tutta la domenica, nonché gli articoli 8 capoverso 1, 9, 10 capoverso 3, 12 capoverso 2, 13 e 14 capoverso 1.23
-2 Gli articoli 4 capoverso 1 e 10 capoverso 3
+2 Gli articoli 4 capoverso 1 e 10 capoverso 3 sono applicabili soltanto qualora il
 
-sono applicabili soltanto qualora il
 lavoro notturno sia necessario per montare e smontare le tende, per curare gli animali e per effettuare gli spostamenti.
-
 3 Sono considerate circhi le aziende che, dietro remunerazione, intrattengono il pubblico con un programma artistico e che in genere si spostano continuamente per presentare i loro spettacoli.
 
 Art. 39
 
 Aziende dello spettacolo viaggiante
 
-1 Alle aziende dello spettacolo viaggiante
+1 Alle aziende dello spettacolo viaggiante e ai lavoratori in esse occupati si appli-
 
-e ai lavoratori in esse occupati si applicano l’articolo 4 capoverso 2, per tutta la domenica, nonché gli articoli 12 capoverso
-2 e 13.
-
+cano l’articolo 4 capoverso 2, per tutta la domenica, nonché gli articoli 12 capoverso 2 e 13.
 2 Sono considerate aziende dello spettacolo viaggiante le aziende che, in occasione
 
 di kermesse, di mercati o di manifestazioni analoghe offrono, dietro remunerazione,
@@ -722,11 +718,9 @@ Impianti di risalita
 1 Agli impianti di risalita e ai lavoratori in essi occupati per l’esercizio e la manuten-
 
 zione si applicano l’articolo 4 per tutta la notte e tutta la domenica, nonché gli articoli 8 capoverso 1, 12 capoverso 2, 13 e 14 capoverso 1.25
-2 L’articolo 4 capoverso 1
+2 L’articolo 4 capoverso 1 è applicabile soltanto qualora il lavoro notturno sia neces-
 
-è applicabile soltanto qualora il lavoro notturno sia
-necessario per la manutenzione degli impianti.
-
+sario per la manutenzione degli impianti.
 3 Sono considerate impianti di risalita le aziende che non sono titolari di una conces-
 
 sione federale e che gestiscono impianti per il trasporto di persone.
@@ -804,9 +798,7 @@ Personale a terra della navigazione aerea
 1 Al personale a terra della navigazione aerea si applicano l’articolo 4, per tutta la
 
 notte, tutta la domenica e per il lavoro continuo, nonché gli articoli 5, 10 capoverso 3, 12 capoverso 1 e 13.
-2 Gli articoli 5 e 10 capoverso 3
-
-si applicano soltanto per evitare o eliminare pertur-
+2 Gli articoli 5 e 10 capoverso 3 si applicano soltanto per evitare o eliminare pertur-
 
 bazioni nei servizi di volo.
 3 Per personale a terra della navigazione aerea si intendono i lavoratori che forni-
@@ -904,25 +896,9 @@ Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 200
 
 Ordinanza 2 concernente la legge sul lavoro
 
-Art. 54
-
 822.112
 
-Disposizione transitoria
-
-1 Le aziende che per introdurre la modifica del 20 marzo 199831 della legge e la
-
-presente ordinanza devono procedere a importanti adeguamenti organizzativi o
-contrattuali, riguardanti i contratti collettivi di lavoro, i manuali o i regolamenti
-aziendali, le certificazioni ISO, gli orari e i piani di lavoro a squadre, hanno tempo
-fino al 31 gennaio 2001 a partire dall’entrata in vigore della modifica del 20 marzo
-1998 della legge e della presente ordinanza per l’attuazione all’interno dell’azienda,
-purché gli adeguamenti non siano realizzabili al momento dell’entrata in vigore.
-2 Al momento dell’attuazione, le modifiche del 20 marzo 1998 della legge e della
-
-presente ordinanza possono essere introdotte nelle aziende soltanto integralmente.
-3 Durante il periodo transitorio continua a essere applicato il diritto anteriore.
-
+Art. 5431
 Art. 55
 
 Entrata in vigore
@@ -931,7 +907,8 @@ La presente ordinanza entra in vigore il 1° agosto 2000.
 
 31
 
-RU 2000 1569
+Abrogato dal n. IV 38 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 
 15
 

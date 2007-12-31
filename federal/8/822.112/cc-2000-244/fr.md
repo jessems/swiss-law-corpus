@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/244"
 title: "Ordonnance 2 du 10 mai 2000 relative à la loi sur le travail (OLT 2) (Dispositions spéciales pour certaines catégories d'entreprises ou de travailleurs)"
 short: "OLT 2"
 lang: "fr"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/244/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-244-20060401-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/244/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-244-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ relative à la loi sur le travail
 (OLT 2)
 (Dispositions spéciales pour certaines catégories d’entreprises
 ou de travailleurs)
-du 10 mai 2000 (Etat le 28 mars 2006)
+du 10 mai 2000 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 27 de la loi du 13 mars 1964 sur le travail1 (loi),
@@ -32,17 +32,18 @@ Art. 1
 
 Objet
 
-La présente ordonnance précise les possibilités de dérogations aux prescriptions légales en matière de durée du travail et du repos en cas de situation particulière selon
-l’art. 27, al. 1, de la loi et désigne les catégories d’entreprises ou groupes de travailleurs auxquels s’appliquent ces dérogations. Elle définit l’étendue des dérogations
-pour chaque catégorie d’entreprises ou groupe de travailleurs.
+La présente ordonnance précise les possibilités de dérogations aux prescriptions
+légales en matière de durée du travail et du repos en cas de situation particulière
+selon l’art. 27, al. 1, de la loi et désigne les catégories d’entreprises ou groupes de
+travailleurs auxquels s’appliquent ces dérogations. Elle définit l’étendue des dérogations pour chaque catégorie d’entreprises ou groupe de travailleurs.
 Art. 2
 
 Petites entreprises artisanales
 
-1 Sont réputées petites entreprises artisanales (art. 27, al. 1bis, de la loi) les entrepri-
+1 Sont réputées petites entreprises artisanales (art. 27, al. 1bis, de la loi) les entre-
 
-ses qui n’occupent, abstraction faite de l’employeur, que quatre personnes au plus,
-indépendamment de leur taux d’occupation.
+prises qui n’occupent, abstraction faite de l’employeur, que quatre personnes au
+plus, indépendamment de leur taux d’occupation.
 2 La nécessité (art. 27, al. 1bis, de la loi) est établie lorsque:
 
 a.
@@ -211,12 +212,12 @@ Art. 14
 
 Demi-journée de congé hebdomadaire
 
-1 Le cumul des demi-journées de congé hebdomadaire peut s’effectuer pour une pé-
+1 Le cumul des demi-journées de congé hebdomadaire peut s’effectuer pour une
 
-riode de huit semaines au maximum.
-2 Le cumul des demi-journées de congé hebdomadaire peut s’effectuer pour une pé-
+période de huit semaines au maximum.
+2 Le cumul des demi-journées de congé hebdomadaire peut s’effectuer pour une
 
-riode de douze semaines au maximum dans les entreprises dont l’activité est soumise à de fortes variations saisonnières.
+période de douze semaines au maximum dans les entreprises dont l’activité est soumise à de fortes variations saisonnières.
 3 La demi-journée de congé hebdomadaire est de 8 heures. Accordée le matin, elle se
 
 termine à 12 heures; accordée l’après-midi, elle débute à 14 heures. Sa durée peut
@@ -256,9 +257,10 @@ Art. 17
 
 Entreprises de soins à domicile
 
-1 Est applicable aux entreprises de soins à domicile et aux travailleurs qu’elles affec-
+1 Est applicable aux entreprises de soins à domicile et aux travailleurs qu’elles
 
-tent aux tâches de soins et de prise en charge l’art. 4 pour toute la nuit et tout le dimanche.
+affectent aux tâches de soins et de prise en charge l’art. 4 pour toute la nuit et tout le
+dimanche.
 4
 5
 
@@ -289,7 +291,8 @@ Art. 19
 Pharmacies
 
 Est applicable aux pharmacies et aux travailleurs qu’elles affectent à la préparation
-et à la vente des médicaments l’art. 4 pour toute la nuit et tout le dimanche, pour autant qu’il s’agisse d’assurer la permanence du service d’urgence.
+et à la vente des médicaments l’art. 4 pour toute la nuit et tout le dimanche, pour
+autant qu’il s’agisse d’assurer la permanence du service d’urgence.
 Art. 19a6
 
 Laboratoires médicaux
@@ -418,11 +421,13 @@ nuit jusqu’à 1 heure et l’al. 2 pour tout le dimanche, ainsi que les art. 8
 al. 2, et 14, al. 1.15
 3 Sont réputés kiosques les petits points de vente et stands de vente dont l’offre se
 
-compose principalement de publications de la presse écrite, sucreries, articles de tabac et souvenirs ainsi que d’en-cas à consommer sur place ou en route.
+compose principalement de publications de la presse écrite, sucreries, articles de
+tabac et souvenirs ainsi que d’en-cas à consommer sur place ou en route.
 4 Sont réputés entreprises de services aux voyageurs les points de vente et entrepri-
 
 ses de prestation de services situés dans le périmètre de gares, aéroports, stations de
-transports publics et dans les localités frontalières, ainsi que les magasins des stations-service situés sur les aires des autoroutes ou le long d’axes de circulation importants à forte fréquentation touristique, dont les marchandises ou les prestations
+transports publics et dans les localités frontalières, ainsi que les magasins des stations-service situés sur les aires des autoroutes ou le long d’axes de circulation
+importants à forte fréquentation touristique, dont les marchandises ou les prestations
 répondent principalement aux besoins particuliers des voyageurs.
 Art. 26a16
 
@@ -432,9 +437,9 @@ Entreprises de services dans les gares et les aéroports
 
 de l’art. 27, al. 1ter, de la loi et aux travailleurs qu’elles affectent au service à la
 clientèle l’art. 4, al. 2, pour tout le dimanche, et les art. 8, al. 1, 12, al. 2, et 14, al. 1.
-2 Le Département fédéral de l’économie (DFE) désigne les gares et les aéroports vi-
+2 Le Département fédéral de l’économie (DFE) désigne les gares et les aéroports
 
-sés à l’al. 1. Il applique les critères suivants:
+visés à l’al. 1. Il applique les critères suivants:
 a.
 
 les gares doivent réaliser un chiffre d’affaires annuel d’au moins 20 millions
@@ -469,7 +474,7 @@ Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er
 (RO 2004 3045).
 Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juillet 2004
 (RO 2004 3045).
-Introduit par le ch. I de l'O du 10 mars 2006 (RO 2006 963).
+Introduit par le ch. I de l’O du 10 mars 2006 (RO 2006 963).
 
 7
 
@@ -510,10 +515,11 @@ Art. 28
 
 Entreprises de l’industrie laitière
 
-1 Est applicable aux entreprises de l’industrie laitière et aux travailleurs qu’elles af-
+1 Est applicable aux entreprises de l’industrie laitière et aux travailleurs qu’elles
 
-fectent à la collecte et au traitement du lait l’art. 4 pour la nuit à partir de 2 heures et
-pour tout le dimanche, pour autant que le travail de nuit ou du dimanche soit nécessaire pour prévenir toute altération des qualités du lait.
+affectent à la collecte et au traitement du lait l’art. 4 pour la nuit à partir de 2 heures
+et pour tout le dimanche, pour autant que le travail de nuit ou du dimanche soit
+nécessaire pour prévenir toute altération des qualités du lait.
 2 Sont réputées entreprises de l’industrie laitière les entreprises dont l’activité con-
 
 siste à recueillir le lait aux fins de stockage et de traitement.
@@ -624,9 +630,10 @@ Art. 34
 Banques, commerce des valeurs mobilières, bourses,
 de même que leurs sociétés communes
 
-S’applique aux travailleurs occupés dans les banques, le commerce des valeurs mobilières, les bourses et leurs sociétés communes l’art. 4 pour toute la nuit et pour les
-jours fériés légaux tombant un jour ouvrable, pour autant que le travail effectué de
-nuit ou un jour férié légal soit nécessaire pour prévenir toute interruption du fonctionnement des systèmes de trafic des paiements, de commerce des valeurs mobilières et de règlement internationaux.
+S’applique aux travailleurs occupés dans les banques, le commerce des valeurs
+mobilières, les bourses et leurs sociétés communes l’art. 4 pour toute la nuit et pour
+les jours fériés légaux tombant un jour ouvrable, pour autant que le travail effectué
+de nuit ou un jour férié légal soit nécessaire pour prévenir toute interruption du fonctionnement des systèmes de trafic des paiements, de commerce des valeurs mobilières et de règlement internationaux.
 Art. 3522
 
 Théâtres professionnels
@@ -648,7 +655,8 @@ que les art. 5, 9, 12, al. 1 ou 2, 13, 14, al. 2, et, pour la préparation de pr
 l’art. 7. La durée du repos quotidien ne peut pas être réduite avant ou après une prolongation de la durée du travail quotidien selon l’art. 5.
 4 Est applicable aux travailleurs visés aux al. 1, 2 et 3, lorsqu’ils sont occupés pen-
 
-dant les tournées ou les représentations à l’extérieur, l’art. 4, al. 1, pour la nuit jusqu’à 3 heures.
+dant les tournées ou les représentations à l’extérieur, l’art. 4, al. 1, pour la nuit
+jusqu’à 3 heures.
 5 Sont réputés théâtres professionnels les entreprises dont l’activité consiste à orga-
 
 niser des spectacles de théâtre, d’opéra, d’opérette, de ballet et des comédies musicales.
@@ -927,23 +935,9 @@ Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er
 
 O 2 relative à la loi sur le travail
 
-Art. 54
-
 822.112
 
-Disposition transitoire
-
-1 Les entreprises contraintes, eu égard à l’introduction de la modification du 20 mars
-
-199831 de la loi et de la présente ordonnance, d’effectuer des adaptations majeures
-d’ordre organisationnel ou contractuel dans les domaines des conventions collectives
-de travail, des manuels ou règlements d’entreprise, des certifications ISO, des plans
-horaires ou de plans d’équipes sont, pour autant que ces adaptations soient irréalisables à la date de la mise en vigueur, autorisées à différer l’application de la modification du 20 mars 1998 de la loi et de la présente ordonnance au 31 janvier 2001.
-2 La modification du 20 mars 1998 de la loi et de la présente ordonnance constitue, à
-
-la date de leur mise en application dans les entreprises, un tout indissociable.
-3 Le droit en vigueur est applicable pendant le délai de transition.
-
+Art. 5431
 Art. 55
 
 Entrée en vigueur
@@ -952,7 +946,8 @@ La présente ordonnance entre en vigueur le 1er août 2000.
 
 31
 
-RO 2000 1569
+Abrogé par le ch. IV 38 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
 15
 
