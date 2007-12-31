@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "610.11"
 title: "LOI sur les finances"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/98717/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/98743/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19329"
 format: "pdf"
 ---
 
-Adopté le 20.09.2005, entrée en vigueur le 01.01.2006 - Etat au 01.01.2007 (en vigueur)
+Adopté le 20.09.2005, entrée en vigueur le 01.01.2006 - Etat au 01.01.2008 (en vigueur)
 
 LOI
 sur les finances
@@ -21,7 +21,7 @@ du 20 septembre 2005
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
-vu la Constitution du Canton de Vaud (Cst-VD) du 14 avril 2003A
+vu la Constitution du Canton de Vaud (Cst-VD) du 14 avril 2003 A
 vu le projet de loi présenté par le Conseil d'Etat
 décrète
 
@@ -47,63 +47,87 @@ Principes généraux
 Les finances de l'Etat sont gérées conformément aux principes de la légalité, de la régularité, de l'économie, de l'efficience
 et de l'efficacité.
 Art. 4
-Principes budgétaires et comptables
+Principes budgétaires et comptables 2
 1
 Les comptes de l'Etat, le budget de fonctionnement et le budget d'investissement doivent donner une situation claire,
 complète et véridique de la gestion financière du patrimoine et des dettes.
 2
 
 Ils sont établis selon les principes suivants :
-a. annualité : les budgets et les comptes sont établis pour l'année civile;
-b. clarté : la comptabilité doit être lisible, claire et précise;
-c. exactitude : les données intégralement saisies doivent être imputées sans falsification et être comptabilisées
-conformément au système comptable choisi. Les montants inscrits au budget doivent être estimés de manière
-rigoureuse;
-d. sincérité : les comptes de l'Etat doivent refléter la situation de l'Etat;
-e. produit brut : les opérations de compensation entre les charges et les revenus, d'une part, et entre les dépenses et les
-recettes, d'autre part, sont interdites;
-f. échéance : les charges et les dépenses, ainsi que les revenus et les recettes, sont comptabilisés dans l'exercice au cours
-duquel s'est produit leur naissance économique. Les recettes fiscales sont comptabilisées dans l'exercice au cours duquel
-les acomptes, les notifications, les décomptes, les bordereaux sont établis, quelle que soit la date de réalisation de
-l'événement imposable;
-g. spécialité qualitative, quantitative et temporelle : un crédit ne peut être utilisé que pour l'objectif visé par la rubrique et
-dans les limites des montants autorisés dans le budget. Les crédits budgétaires non utilisés sont périmés à la fin de
-chaque exercice. L'article 27, alinéas 2 et 3 est réservé;
-h. publicité : le budget et les comptes, y compris les crédits supplémentaires, doivent être publiés et traités en séance
-publique;
-i. intégralité : la comptabilité doit enregistrer toutes les opérations dans la période correspondante. Aucune provision ni
-réserve n'est enregistrée dans le compte d'Etat;
-j. antériorité du vote du budget : le budget doit être voté avant le début de l'exercice qu'il concerne. L'article 19, alinéa 3
-est réservé.
-Art. 5
-Analyse des incidences financières
-1
-Tout projet de loi, de décret, de règlement ou d'arrêté est analysé au préalable sous l'angle de ses incidences financières ¿
-court et à moyen terme sur le compte d'Etat.
-Art. 6
+a.
+b.
+c.
 
-Charges nouvelles
-a) principe
-1
-Avant de présenter au Grand Conseil un projet de loi ou de décret entraînant une charge nouvelle, le Conseil d'Etat
-s'assure du financement de celle-ci.
+d.
+e.
+f.
+
+g.
+
+h.
+i.
+j.
+
+annualité : les budgets et les comptes sont établis pour l'année civile ;
+clarté : la comptabilité doit être lisible, claire et précise ;
+exactitude : les données intégralement saisies doivent être imputées sans falsification et être comptabilisées
+conformément au système comptable choisi. Les montants inscrits au budget doivent être estimés de manière
+rigoureuse ;
+sincérité : les comptes de l'Etat doivent refléter la situation de l'Etat ;
+produit brut : les opérations de compensation entre les charges et les revenus, d'une part, et entre les dépenses et
+les recettes, d'autre part, sont interdites ;
+échéance : les charges et les dépenses, ainsi que les revenus et les recettes, sont comptabilisés dans l'exercice au
+cours duquel s'est produit leur naissance économique. Les recettes fiscales sont comptabilisées dans l'exercice
+au cours duquel les acomptes, les notifications, les décomptes, les bordereaux sont établis, quelle que soit la
+date de réalisation de l'évènement imposable. En dérogation à cette dernière règle, les douze acomptes en
+matière d'impôt sur le revenu et la fortune (art.217, al.1LI A) de l'année fiscale n, facturés aux contribuables
+l'année n-1, sont comptabilisés dans l'exercice comptable de l'année n ;
+spécialité qualitative, quantitative et temporelle : un crédit ne peut être utilisé que pour l'objectif visé par la
+rubrique et dans les limites des montants autorisés dans le budget. Les crédits budgétaires non utilisés sont
+périmés à la fin de chaque exercice. L'article 27, alinéas 2 et 3 est réservé ;
+publicité : le budget et les comptes, y compris les crédits supplémentaires, doivent être publiés et traités en
+séance publique ;
+intégralité : la comptabilité doit enregistrer toutes les opérations dans la période correspondante. Aucune
+provision ni réserve n'est enregistrée dans le compte d'Etat ;
+antériorité du vote du budget : le budget doit être voté avant le début de l'exercice qu'il concerne. L'article 19,
+alinéa 3 est réservé.
 
 610.11
 
 L.finances
 
-b) définition
-Art. 7
+Art. 5
+Analyse des incidences financières
 1
+Tout projet de loi, de décret, de règlement ou d'arrêté est analysé au préalable sous l'angle de ses incidences financières à
+court et à moyen terme sur le compte d'Etat.
+Art. 6
+
+Charges nouvelles
+a) principe
+
+1
+
+Avant de présenter au Grand Conseil un projet de loi ou de décret entraînant une charge nouvelle, le Conseil d'Etat
+s'assure du financement de celle-ci.
+Art. 7
+
+b) définition
+
+1
+
 Est considérée comme nouvelle toute charge grevant le compte de fonctionnement de l'Etat et qui ne répond pas à la
 définition de charge liée contenue à l'alinéa 2 ci-dessous.
 2
 
 Est liée, la charge dont le principe, l'ampleur et le moment où elle peut être engagée sont imposés par une disposition
 légale en vigueur ou par l'exécution d'une tâche publique préexistante au projet de loi ou de décret.
-c) financement
 Art. 8
+
+c) financement
+
 1
+
 Le financement d'une charge nouvelle peut être assuré par l'excédent de revenus du budget de fonctionnement si les
 comptes des deux exercices précédents étaient également excédentaires.
 2
@@ -116,11 +140,9 @@ Si la mesure présentée implique l'adoption ou la modification d'une loi ou d'u
 en ce sens au Grand Conseil simultanément au projet de loi ou de décret entraînant la charge nouvelle.
 
 Chapitre II
-
-Compétences
-
 SECTION I
 
+Compétences
 GRAND CONSEIL
 
 Art. 9
@@ -135,21 +157,22 @@ b. adopte le budget de fonctionnement;
 c. adopte le budget global d'investissement;
 d. fixe le montant limite des nouveaux emprunts;
 e. approuve les comptes de l'Etat;
-f. ratifie, lors de l'approbation des comptes de l'Etat, les crédits supplémentaires octroyés conformément aux articles 23 à
-26.
+f. ratifie, lors de l'approbation des comptes de l'Etat, les crédits supplémentaires octroyés conformément aux
+articles 23 à 26.
+
 Art. 10
 Compétences particulières
 1
 Le Grand Conseil décide :
-a. de l'acquisition et de l'aliénation d'éléments du patrimoine financier et administratif dont la valeur vénale est supérieure
-à un million de francs;
-b. de l'acquisition et de l'aliénation de participations de l'Etat à des personnes morales, sous réserve de celles relevant de la
-compétence du Conseil d'Etat en vertu de la loi sur les participations;
+a. de l'acquisition et de l'aliénation d'éléments du patrimoine financier et administratif dont la valeur vénale est
+supérieure à un million de francs;
+b. de l'acquisition et de l'aliénation de participations de l'Etat à des personnes morales, sous réserve de celles
+relevant de la compétence du Conseil d'Etat en vertu de la loi sur les participations;
 c. de l'octroi des crédits d'investissement;
 d. de l'octroi des prêts;
 e. de la constitution des cautions et des autres garanties;
-f. de l'octroi des crédits d'étude et des crédits additionnels dont le montant à charge de l'Etat est supérieur à 400'000
-francs.
+f. de l'octroi des crédits d'étude et des crédits additionnels dont le montant à charge de l'Etat est supérieur à
+400'000 francs.
 Art. 11
 Commission des finances
 1
@@ -159,7 +182,11 @@ b. de l'octroi des crédits supplémentaires compensés supérieurs à un millio
 c. de l'octroi des crédits d'étude dont le montant à charge de l'Etat est égal ou inférieur à 400'000 francs;
 d. de l'octroi des crédits additionnels dont le montant à charge de l'Etat est égal ou inférieur à 400'000 francs.
 
+Gestion financière en général
+
 SECTION II
+
+610.11
 
 CONSEIL D'ETAT
 
@@ -171,32 +198,28 @@ Le Conseil d'Etat assure la gestion des finances de l'Etat.
 
 Dans ce cadre, il :
 a. adopte la planification financière et le rapport sur l'endettement;
-b. présente le projet de budget de fonctionnement au Grand Conseil, qui inclut celui que lui aura transmis le Tribunal
-cantonal;
+b. présente le projet de budget de fonctionnement au Grand Conseil, qui inclut celui que lui aura transmis le
+Tribunal cantonal;
 c. autorise l'engagement de crédits supplémentaires dans les limites prévues aux articles 23 à 26;
-d. présente le projet de budget d'investissement au Grand Conseil, qui inclut celui que lui aura transmis le Tribunal
-cantonal;
+d. présente le projet de budget d'investissement au Grand Conseil, qui inclut celui que lui aura transmis le
+Tribunal cantonal;
 e. emprunte à concurrence du montant limite des nouveaux emprunts fixé par le Grand Conseil;
 f. adopte le plan de comptes;
 g. arrête le résultat des comptes de l'Etat.
-
-Gestion financière en général
-
-610.11
 
 Art. 13
 Compétences particulières
 1
 Le Conseil d'Etat décide :
-a. de l'acquisition et de l'aliénation d'éléments du patrimoine financier et administratif dont la valeur vénale est égale ou
-inférieure à un million de francs, sous réserve de l'article 10, lettre b; lorsque cette valeur est inférieure ou égale à
-200'000 francs, le Conseil d'Etat peut déléguer sa compétence à un chef de département;
+a. de l'acquisition et de l'aliénation d'éléments du patrimoine financier et administratif dont la valeur vénale est
+égale ou inférieure à un million de francs, sous réserve de l'article 10, lettre b; lorsque cette valeur est inférieure
+ou égale à 200'000 francs, le Conseil d'Etat peut déléguer sa compétence à un chef de département;
 b. des dépassements du montant total du budget d'investissement dans les limites fixées à l'article 36, alinéa 5;
-c. de l'enregistrement dans le compte de pertes et profits des opérations portant sur un montant supérieur à 100'000 francs.
-Il en informe la Commission des finances lors de la présentation des comptes de l'Etat;
+c. de l'enregistrement dans le compte de pertes et profits des opérations portant sur un montant supérieur à
+100'000 francs. Il en informe la Commission des finances lors de la présentation des comptes de l'Etat;
 d. de la création de fonds;
-e. de l'acquisition et de l'aliénation de participations de l'Etat à des personnes morales relevant de ses compétences en
-vertu de la loi sur les participations.
+e. de l'acquisition et de l'aliénation de participations de l'Etat à des personnes morales relevant de ses compétences
+en vertu de la loi sur les participations.
 
 SECTION III
 
@@ -219,10 +242,10 @@ Le département en charge des finances gère les finances de l'Etat.
 
 Il a notamment la compétence :
 a. de préparer le projet de planification financière;
-b. de préparer, en collaboration avec les autres départements et le Tribunal cantonal, l'avant-projet de budget à l'intention
-du Conseil d'Etat;
-c. d'informer périodiquement le Conseil d'Etat, par le suivi du budget, de la consommation du budget de fonctionnement et
-du budget d'investissement;
+b. de préparer, en collaboration avec les autres départements et le Tribunal cantonal, l'avant-projet de budget à
+l'intention du Conseil d'Etat;
+c. d'informer périodiquement le Conseil d'Etat, par le suivi du budget, de la consommation du budget de
+fonctionnement et du budget d'investissement;
 d. d'enregistrer les opérations du compte de pertes et profits;
 e. de consolider les comptes et d'établir les comptes de l'Etat;
 f. de placer les liquidités disponibles, sous réserve de l'article 10, lettre b, et de gérer la trésorerie;
@@ -231,6 +254,7 @@ h. d'informer périodiquement la Commission des finances de l'état des emprunts
 i. d'évaluer les risques financiers;
 j. de préaviser les projets ayant une incidence financière;
 k. d'édicter des directives en matière de gestion financière, qu'il soumet au Conseil d'Etat pour ratification.
+
 3
 
 Il peut déléguer ces compétences au service en charge des finances.
@@ -241,7 +265,10 @@ Il peut prescrire des normes comptables et de présentation des comptes aux enti
 financière, a confié l'exécution de tâches publiques ou en faveur desquelles il a constitué des cautionnements ou d'autres
 garanties. Il soumet ces normes au Conseil d'Etat pour ratification.
 
+610.11
 SECTION IV
+
+L.finances
 
 SERVICES DE L'ADMINISTRATION, TRIBUNAUX ET AUTRES OFFICES JUDICIAIRES DÉPENDANT DU
 TRIBUNAL CANTONAL
@@ -252,13 +279,14 @@ Services de l'administration et offices judiciaires
 Les services de l'administration sont responsables :
 a. d'établir leurs comptes et leurs inventaires;
 b. d'établir leur projet de budget de fonctionnement et d'investissement;
-c. de s'assurer qu'ils disposent d'un crédit d'un montant suffisant avant d'engager une charge de fonctionnement ou une
-dépense d'investissement;
+c. de s'assurer qu'ils disposent d'un crédit d'un montant suffisant avant d'engager une charge de fonctionnement ou
+une dépense d'investissement;
 d. de faire un usage économe et efficace des crédits mis à leur disposition;
 e. de mettre en place un système de contrôle interne;
-f. d'établir un suivi régulier de l'exploitation du budget de fonctionnement et du budget d'investissement et d'en informer
-leur département;
-g. de tenir à la disposition du département en charge des finances tous les documents nécessaires à la gestion financière;
+f. d'établir un suivi régulier de l'exploitation du budget de fonctionnement et du budget d'investissement et d'en
+informer leur département;
+g. de tenir à la disposition du département en charge des finances tous les documents nécessaires à la gestion
+financière;
 h. de gérer les fonds qui leur sont attribués conformément à l'article 48;
 i. d'établir des comparaisons intercantonales.
 2
@@ -278,10 +306,6 @@ au Grand Conseil avec le programme de législature. Le Grand Conseil en prend ac
 
 La planification financière concrétise sur le plan financier le programme de législature.
 
-610.11
-
-L.finances
-
 3
 
 Elle présente une estimation de l'évolution des charges et des revenus de fonctionnement et des dépenses et des recettes
@@ -290,8 +314,8 @@ Art. 18
 Réactualisation
 1
 Chaque année le Conseil d'Etat présente au Grand Conseil une planification financière réactualisée. Le cas échéant,
-celle-ci intègre les mesures d'assainissement fondées sur l'article 165 Cst-VDAainsi que des mesures structurelles. Le Grand
-Conseil en prend acte.
+celle-ci intègre les mesures d'assainissement fondées sur l'article 165 Cst-VD Aainsi que des mesures structurelles. Le
+Grand Conseil en prend acte.
 
 Chapitre IV
 
@@ -332,6 +356,11 @@ Crédit budgétaire
 1
 Un crédit budgétaire est une autorisation annuelle d'engager une charge de fonctionnement à concurrence d'un montant
 déterminé et dans un but précis.
+
+Gestion financière en général
+
+610.11
+
 Art. 22
 Engagement d'une charge non prévue au budget
 1
@@ -344,7 +373,9 @@ Art. 23
 
 Crédits supplémentaires
 a) Généralités
+
 1
+
 Les crédits supplémentaires sont destinés à créer ou à compléter un crédit budgétaire. Leur portée est limitée à l'exercice
 en cours. Ils sont octroyés préalablement à l'engagement de la charge.
 2
@@ -355,44 +386,47 @@ budgétaire concerné.
 
 Ils sont intégrés dans le rapport annuel sur les comptes en vue de leur ratification par le Grand Conseil.
 
-b) Compétences
-ba) compensés
-1
-Les crédits supplémentaires compensés sont octroyés, préalablement à l'engagement de la charge, par le Conseil d'Etat
-jusqu'à un million de francs et par la Commission des finances au-delà.
 Art. 24
 
+b) Compétences
+ba) compensés
+
+1
+
+Les crédits supplémentaires compensés sont octroyés, préalablement à l'engagement de la charge, par le Conseil d'Etat
+jusqu'à un million de francs et par la Commission des finances au-delà.
 2
 
 Dans le cadre du budget d'un même service, respectivement du budget du Tribunal cantonal, la compensation de charges
 d'un montant égal ou inférieur à 20'000 francs est autorisée entre comptes d'un même groupe de comptes à deux positions
 numériques. Elle est de la compétence du chef du département, respectivement du président du Tribunal cantonal.
-bb) non compensés
 Art. 25
+
+bb) non compensés
+
 1
+
 A moins d'être totalement compensés, les crédits supplémentaires doivent découler de l'une ou plusieurs des causes
 suivantes :
 a. exécution d'une décision définitive d'une autorité supracantonale;
 b. application d'un jugement définitif;
-c. survenance d'un événement majeur de nature environnementale ou démographique dont ni le principe ni l'ampleur ne
-pouvaient être prévus lors de l'élaboration du budget;
+c. survenance d'un événement majeur de nature environnementale ou démographique dont ni le principe ni
+l'ampleur ne pouvaient être prévus lors de l'élaboration du budget;
 d. cas de force majeure.
 2
 
 Si leur montant est égal ou inférieur à 100'000 francs, ils sont octroyés par le Conseil d'Etat préalablement à l'engagement
 de la charge.
-
-Gestion financière en général
-
-610.11
-
 3
 
 Si leur montant est supérieur à 100'000 francs, ils sont octroyés par la Commission des finances sur proposition du
 Conseil d'Etat. La charge ne peut être engagée qu'après décision de la Commission des finances.
-bc) soumis au Grand Conseil
 Art. 26
+
+bc) soumis au Grand Conseil
+
 1
+
 Le Conseil d'Etat, respectivement la Commission des finances, peuvent soumettre un crédit supplémentaire à
 l'approbation du Grand Conseil.
 Art. 27
@@ -429,6 +463,10 @@ les mesures correctrices nécessaires.
 Le Conseil d'Etat informe périodiquement, mais au moins une fois par semestre, la Commission des finances du résultat
 du suivi budgétaire.
 
+610.11
+
+L.finances
+
 Chapitre V
 
 Investissement
@@ -444,7 +482,7 @@ départements, respectivement le Tribunal cantonal.
 Si le budget d'investissement n'est pas encore en vigueur au 1er janvier, le Conseil d'Etat est autorisé à engager les
 dépenses indispensables à la poursuite de projets en cours.
 Art. 30
-Dépenses d'investissement
+Dépenses d'investissement 2
 1
 Les dépenses d'investissement sont celles qui ont pour but la constitution d'actifs administratifs durablement affectés à
 l'exécution de tâches publiques (patrimoine administratif).
@@ -454,7 +492,7 @@ Les dépenses d'investissement prennent la forme d'investissements propres, de s
 de participations à une personne morale.
 3
 
-Lorsqu'un investissement est composé de dépenses de différentes natures, chacune d'elles fait l'objet d'un décret.
+…
 
 4
 
@@ -466,9 +504,11 @@ Les tranches annuelles de dépenses d'investissement figurent au budget d'invest
 
 Art. 31
 
-Crédits d'investissement
+Crédits d'investissement 2
 a) généralités
+
 1
+
 Les dépenses et les recettes d'investissement dont le montant à charge de l'Etat est supérieur à un million de francs sont
 enregistrées dans le compte d'investissement sous forme de crédits d'investissement.
 2
@@ -486,29 +526,38 @@ Les crédits d'investissement peuvent être autorisés sous forme de crédits d'
 5
 
 Les décrets d'investissement contiennent au minimum :
-a. le montant global de l'investissement;
-b. les recettes liées à l'investissement;
-c. le montant à la charge de l'Etat;
-d. la durée d'amortissement.
+a.
+b.
+c.
+d.
+
 6
+
+le montant global de l'investissement ;
+les recettes liées à l'investissement ;
+le montant à la charge de l'Etat ;
+la durée d'amortissement. Le décret d’investissement distingue les dépenses à amortir sur une durée différente
+selon l’article54, alinéa2.
 
 L'exposé des motifs renseigne sur les charges et les revenus induits par le projet et sur son mode de conduite.
 
-610.11
-
-L.finances
-
 7
 
-Le Conseil d'Etat rend compte chaque année de l'utilisation des crédits d'investissement lors de la pr¿sentation du budget
+Le Conseil d'Etat rend compte chaque année de l'utilisation des crédits d'investissement lors de la présentation du budget
 et des comptes de l'Etat.
-b) crédits d'objet
 Art. 32
 1
+
+b) crédits d'objet
+
 Un crédit d'objet est un crédit d'investissement relatif à un objet déterminé.
-c) crédits-cadre
+
 Art. 33
+
+c) crédits-cadre
+
 1
+
 Un crédit-cadre est un crédit d'investissement relatif à un groupe d'objets affectés au même but. Pris individuellement, ces
 objets peuvent être d'un montant égal ou inférieur à un million de francs.
 2
@@ -523,6 +572,11 @@ Les crédits d'étude servent à déterminer l'ampleur et le coût de projets d'
 
 Les crédits d'étude dont le montant à charge de l'Etat est supérieur à 400'000 francs sont soumis au Grand Conseil pour
 approbation.
+
+Gestion financière en général
+
+610.11
+
 3
 
 Les crédits d'étude dont le montant à charge de l'Etat est égal ou inférieur à 400'000 francs sont soumis à la Commission
@@ -592,11 +646,7 @@ Réaffectation du solde des crédits
 1
 Le solde des crédits qui ont atteint leur but ou qui sont périmés ne peut être réaffecté à d'autres fins.
 
-Gestion financière en général
-
 Chapitre VI
-
-610.11
 
 Les comptes de l'Etat
 
@@ -605,13 +655,17 @@ Présentation et examen
 1
 Le Conseil d'Etat arrête chaque année le résultat des comptes de l'Etat.
 2
+3
 
 Il présente les comptes de l'Etat au Grand Conseil pour approbation. Ces comptes sont rendus publics.
 
-3
-
 Le Contrôle cantonal des finances vérifie les comptes de l'Etat et formule, à l'attention du Grand Conseil, une
 recommandation d'approbation, avec ou sans réserve, ou de renvoi au Conseil d'Etat.
+
+610.11
+
+L.finances
+
 Art. 40
 Structure
 1
@@ -658,15 +712,20 @@ Le compte d'investissement est constitué du patrimoine administratif.
 Le solde du compte d'investissement est enregistré dans le bilan.
 
 Art. 45
+1
+
+Le bilan renseigne sur la composition et le montant du patrimoine de l'Etat (actif) et ses sources de financement (passif).
+
+Art. 46
+1
 
 Compte de bilan
 a) principe
-1
-Le bilan renseigne sur la composition et le montant du patrimoine de l'Etat (actif) et ses sources de financement (passif).
+
 b) actif
-Art. 46
-1
+
 L'actif comprend le patrimoine administratif, le patrimoine financier et le découvert éventuel.
+
 2
 
 Le patrimoine administratif est constitué de l'ensemble des actifs administratifs durablement affectés à l'exécution de
@@ -675,10 +734,13 @@ tâches publiques.
 
 Le patrimoine financier est constitué de l'ensemble des actifs pouvant être aliénés sans nuire à l'exécution de tâches
 publiques.
-c) passif
 Art. 47
 1
+
+c) passif
+
 Le passif comprend les engagements envers les tiers, les fonds du bilan et la fortune nette éventuelle.
+
 Art. 48
 Fonds
 1
@@ -691,11 +753,6 @@ bilan.
 
 Les fonds hors bilan sont des capitaux cédés à l'Etat par des tiers avec obligation pour l'Etat de les affecter à un but
 spécifique jusqu'à concurrence des ressources disponibles du fonds. Ils figurent dans l'annexe aux comptes de l'Etat.
-
-610.11
-
-L.finances
-
 Art. 49
 Annexe aux comptes
 1
@@ -706,9 +763,14 @@ Elle comprend notamment :
 a. les fonds hors bilan;
 b. les cautions et les autres garanties;
 c. les constitutions de gage en faveur de tiers.
+
+Gestion financière en général
+
 3
 
-Pour le surplus, le contenu de l'annexe est décrit par le règlement d'applicationA.
+610.11
+
+Pour le surplus, le contenu de l'annexe est décrit par le règlement d'application A.
 
 Art. 50
 Principes de tenue des comptes
@@ -739,16 +801,24 @@ Art. 52
 
 Amortissement
 a) mode
+
 1
+
 Les éléments du patrimoine financier et du patrimoine administratif sont amortis, sauf exception, par le compte de
 fonctionnement.
-b) éléments du patrimoine financier
 Art. 53
 1
+
+b) éléments du patrimoine financier
+
 Les éléments du patrimoine financier sont amortis lorsque leur valeur économique est inférieure à leur prix de revient.
-c) éléments du patrimoine administratif
+
 Art. 54
+
+c) éléments du patrimoine administratif
+
 1
+
 L'amortissement des éléments du patrimoine administratif reflète leur dépréciation suite à leur utilisation ou au risque qui
 leur est associé.
 2
@@ -769,7 +839,7 @@ Chapitre VII
 Contrôle des finances
 
 Art. 55
-Mission1
+Mission 1
 1
 Le Contrôle cantonal des finances assure l'audit interne et l'audit des comptes de l'Etat, de même que les contrôles
 comptables et financiers des entités soumises à son champ de contrôle.
@@ -786,27 +856,27 @@ spéciaux. Le Grand Conseil alloue au Contrôle cantonal des finances les moyens
 Le Contrôle cantonal des finances exerce son activité de manière autonome et indépendante, dans le respect des principes
 énoncés dans la présente loi et selon les principes généralement admis en matière d'audit.
 Art. 55a
-Principes de contrôle1
+Principes de contrôle 1
 1
 Le Contrôle cantonal des finances exerce ses attributions en s'assurant du respect des principes de la légalité, de la
 régularité comptable et de l'efficacité.
 Art. 56
-Organisation administrative1
+Organisation administrative 1
 1
 Le Contrôle cantonal des finances est dirigé par un spécialiste de la révision. L'engagement ou la résiliation du contrat de
 celui-ci sont de la compétence du Conseil d'Etat après consultation des bureaux des Commissions des finances et de
 gestion.
-
-Gestion financière en général
 2
 
-Le Contrôle cantonal des finances est administrativement rattaché au Département présidentielA.
+Le Contrôle cantonal des finances est administrativement rattaché au Département présidentiel.
 
 3
 
-Le Conseil d'Etat arrête son règlement d'organisationB.
+Le Conseil d'Etat arrête son règlement d'organisation.
 
 610.11
+
+L.finances
 
 4
 
@@ -817,7 +887,7 @@ désigné par le Conseil d'Etat.
 L'auditeur agréé est mandaté pour une durée de deux ans. Son mandat est renouvelable deux fois.
 
 Art. 57
-Organisation du travail1
+Organisation du travail 1
 1
 Le Contrôle cantonal des finances élabore pour chaque exercice son programme de travail qu'il transmet au Conseil d'Etat,
 à la Commission des finances, à la Commission de gestion et à la Cour des comptes.
@@ -830,12 +900,12 @@ comptes, afin de coordonner leurs travaux respectifs.
 Le Contrôle cantonal des finances peut s'adjoindre, dans le cadre de son budget, des spécialistes lorsqu'un mandat de
 contrôle nécessite des connaissances particulières ou que ses effectifs en personnel sont temporairement insuffisants.
 Art. 58
-Champ de contrôle1
+Champ de contrôle 1
 1
 Sont soumises à la surveillance du Contrôle cantonal des finances :
 a. la comptabilité générale de l'Etat ;
-b. la comptabilité des départements et du Tribunal cantonal, ainsi que des services, établissements, offices et greffes qui en
-dépendent;
+b. la comptabilité des départements et du Tribunal cantonal, ainsi que des services, établissements, offices et
+greffes qui en dépendent;
 c. les institutions, associations, fondations, sociétés et autres entités dépendant de l'Etat.
 2
 
@@ -843,7 +913,7 @@ Le Contrôle cantonal des finances peut contrôler les corporations, établissem
 autres entités auxquels le canton confie l'exécution d'une tâche publique, fournit des subventions, des aides financières ou
 des indemnités ou pour lesquels il constitue des cautionnements ou des garanties.
 Art. 59
-Attributions1
+Attributions 1
 1
 Le Contrôle cantonal des finances est notamment compétent pour :
 a. la vérification annuelle des comptes et du bilan de l'Etat;
@@ -853,8 +923,8 @@ d. le contrôle des livres tenus par les services, établissements, offices et g
 e. le contrôle des valeurs du patrimoine et des inventaires;
 f. la certification du système de contrôle interne de l'Etat;
 g. l'examen des applications informatiques du système comptable dans l'optique des besoins de la révision;
-h. la participation à l'élaboration de prescriptions sur les services de caisse, la tenue des inventaires, le contrôle, la révision
-et la comptabilité.
+h. la participation à l'élaboration de prescriptions sur les services de caisse, la tenue des inventaires, le contrôle, la
+révision et la comptabilité.
 2
 
 Le Contrôle cantonal des finances ne doit pas être chargé de tâches d'exécution.
@@ -872,7 +942,7 @@ La Chancellerie d'Etat remet au Contrôle cantonal des finances toutes les déci
 qui ont trait à la gestion financière de l'Etat. Les départements et le Tribunal cantonal lui communiquent les instructions
 édictées en vertu de ces décisions.
 Art. 61
-Rapports de contrôle1
+Rapports de contrôle 1
 1
 Le Contrôle cantonal des finances établit un rapport sur chaque contrôle qu'il effectue.
 2
@@ -887,6 +957,11 @@ Le Contrôle cantonal des finances consigne le résultat de ses examens par écr
 au président du Conseil d'Etat, au chef du département en charge des finances, au chef du département concerné, aux
 présidents de la Commission des finances, de la Commission de gestion et de la Commission du système d'information du
 Grand Conseil et à la Cour des comptes.
+
+Gestion financière en général
+
+610.11
+
 4
 
 Le Contrôle cantonal des finances fixe un délai pour répondre aux observations formulées ainsi qu'aux propositions
@@ -896,11 +971,6 @@ Le Contrôle cantonal des finances fixe un délai pour répondre aux observation
 Lorsque le cas n'est pas réglé dans le délai fixé par le Contrôle cantonal des finances conformément à l'alinéa 4 ci-dessus,
 celui-ci le soumet, accompagné d'une proposition de mesure, au Conseil d'Etat qui décide définitivement et prend les
 dispositions nécessaires.
-
-610.11
-
-L.finances
-
 6
 
 Si le Contrôle cantonal des finances découvre ou soupçonne une irrégularité à caractère pénal, il avise immédiatement le
@@ -918,7 +988,7 @@ Dispositions transitoire, abrogatoire et finale
 Art. 63
 Disposition transitoire - Tribunal administratif
 1
-Jusqu'à la réunion du Tribunal cantonal et du Tribunal administratif prévue par l'article 130 Cst-VDA, la dénomination du
+Jusqu'à la réunion du Tribunal cantonal et du Tribunal administratif prévue par l'article 130 Cst-VD A, la dénomination du
 Tribunal cantonal dans la présente loi désigne le Tribunal cantonal et le Tribunal administratif.
 Art. 64
 Abrogation
@@ -927,173 +997,269 @@ La loi du 27 novembre 1972 sur les finances est abrogée.
 Art. 65
 Entrée en vigueur
 1
-Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conform¿ment à l'article 84, alinéa 1,
+Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1,
 lettre a de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 Entrée en vigueur : 01.01.2006
 
-Historique des modifications (LFin)
+en vigueur
+Etat au 01.01.2008
+
+Tableau des modifications ( LFin )
 
 610.11
-
-en vigueur
-Etat au 01.01.2007
-
-lien vers arborescence systématique
-actes liés
-
 Loi sur les finances (LFin)
-lien vers acte en vigueur
+EMPL :
+30.08.2005 am 2601
 
 du 20.09.2005
 
 (RA/FAO 11.10.2005)
 
-(RA/FAO 02.12.2005)
-
-Entrée en vigueur le 01.01.2006
-
-lien vers version 0
-
-EMPL :
+ev le 01.01.2006
 
 1er débat :
+30.08.2005 am 2710,
+06.09.2005 am 2983, pm
+2995
 
 2ème débat :
-
-3ème débat :
-
-30.08.2005 am 2601
-
-30.08.2005 am 2710, 06.09.2005 am 2983, pm 2995
-
 13.09.2005 pm 3232
 
+3ème débat :
 20.09.2005 pm 3773
 
-L'art. 54 de cette loi a fait l'objet d'un erratum publié dans la FAO du 25.10.2005. Par ailleurs, cette loi a fait l'objet d'une
-modiﬁcation avant son adoption ( BGC 26.04.2005 am 9335, 9393 , 03.05.3005 pm 60, 10.05.2005 am 158, 17.05.2005 am 204)
-dans le cadre de la loi du 17 mai 2005 sur les participations de l'Etat et des communes à des personnes morales (RSV 610.20),
-modification qui a été intégrée dans la loi (RSV 610.20)
+(RA/FAO 02.12.2005)
+
+L'art. 54 de cette loi a fait l'objet d'un erratum publié dans la FAO du 25.10.2005. Par ailleurs, cette loi a fait l'objet d'une modiﬁcation avant son
+adoption ( BGC 26.04.2005 am 9335, 9393 , 03.05.3005 pm 60, 10.05.2005 am 158, 17.05.2005 am 204) dans le cadre de la loi du 17 mai 2005 sur
+les participations de l'Etat et des communes à des personnes morales (RSV 610.20), modification qui a été intégrée dans la loi (RSV 610.20)
 
 610.11-01
-lien vers version 1
 
-modif. en bloc le 14.11.2006
+modif. en
+
+EMPL :
+20.09.2006 pm 3849
+
+1er débat :
+20.09.2006 pm 3938, 27.09.2006 pm 4378,
+24.10.2006 pm 4602, 31.10.2006 pm 4776
 
 (RA/FAO 05.12.2006)
 
 ev le 01.01.2007
 
 (RA/FAO 30.01.2007)
-lien vers texte FAO
 
-En vertu de l'art. 2 de cette loi, jusqu'à l'entrée en vigueur de la loi sur l'organisation du Conseil d'Etat, le Contrôle cantonal des
-finances reste rattaché au Département des finances.
+bloc le 14.11.2006
 
+En vertu de l'art. 2 de cette loi, jusqu'à l'entrée en vigueur de la loi sur l'organisation du Conseil d'Etat, le Contrôle cantonal des ﬁnances reste rattaché
+au Département des finances.
 Art.
 55
+
+Etat
+Modification
+
+historique
+
 55a
+
+Introduction
+
+historique
+
 56
+
+Modification
+
+historique
+
 57
+
+Modification
+
+historique
+
 58
+
+Modification
+
+historique
+
 59
+
+Modification
+
+historique
+
+Modification
+
+historique
+
 61
 
 Alinéa(s)
 
+En vigueur le
+
 3,6
 
 610.11-02
-lien vers version 2
 
-Modification
-Introduction
-Modification
-Modification
-Modification
-Modification
-Modification
+modif. en
 
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
+(RA/FAO 25.12.2007)
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+ev le 01.01.2008
 
-(RA/FAO )
+(RA/FAO 22.02.2008)
 
-le 12.12.2007
-
-(RA/FAO )
-
-Tant que la date d'entrée en vigueur n'est pas fixée, la version future est la version actuelle.
-
+bloc le 12.12.2007
+Actes liés
 Art.
 4
-30
-31
 
 Alinéa(s)
 2f
+
+30
+31
+
+Etat
+Modification
+
+historique
+
 3
+
+Abrogation
+
+historique
+
 5d
 
 Modification
+
+historique
+
+610.11-03
+
+En vigueur le
+
+modif. en
+
+(RA/FAO 26.03.2013)
+
+ev le 01.07.2013
+
+(RA/FAO 25.06.2013)
+
+bloc le 12.03.2013
+Actes liés
+Art.
+39
+
+Alinéa(s)
+3
+
+En vigueur le
+
+Etat
 Abrogation
-Modification
 
-lien vers article
-lien vers article
-lien vers article
+historique
 
-historique article
-historique article
-historique article
+55
+
+Abrogation
+
+historique
+
+55a
+
+Abrogation
+
+historique
+
+56
+
+Abrogation
+
+historique
+
+57
+
+Abrogation
+
+historique
+
+58
+
+Abrogation
+
+historique
+
+59
+
+Abrogation
+
+historique
+
+60
+
+Abrogation
+
+historique
+
+61
+
+Abrogation
+
+historique
+
+62
+
+Abrogation
+
+historique
+
+Tableau des commentaires (LFin)
 
 610.11
 
-Tableau des commentaires (LFin)
+en vigueur
 
 lien vers acte en vigueur
 
 Loi sur les finances (LFin)
 du 20.09.2005
+
 Préambule
-Comm. A :
+Comm. A : Constitution du Canton de Vaud du 14.04.2003 (RSV 101.01)
+
+Art. 4
+
+lien vers article
+
+Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux (RSV 642.11)
 
 Art. 18
 
 lien vers article
 
-Comm. A :
+Comm. A : Constitution du Canton de Vaud du 14.04.2003 (RSV 101.01)
 
 Art. 49
 
 lien vers article
 
-Comm. A :
-
-Art. 56
-
-lien vers article
-
-Comm. A :
-Comm. B :
+Comm. A : Règlement du 16 janvier 2008 sur le statut des détenus avant jugement et des condamnés
+placés dans un établissement de détention avant jugement et les régimes de détention
+applicables ( RSV 340.02.5)
 
 Art. 63
 
 lien vers article
 
-Comm. A :
-
-en vigueur
+Comm. A : Constitution du Canton de Vaud du 14.04.2003 (RSV 101.01)
