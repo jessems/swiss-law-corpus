@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2772_2772_2772"
 title: "Verordnung vom 30. September 1996 über das Statut des Personals des Eidgenössischen Instituts für Geistiges Eigentum (IGE-PersV)"
 short: "IGE-PersV"
 lang: "de"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2772_2772_2772/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2772_2772_2772-20070501-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2772_2772_2772/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2772_2772_2772-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über das Statut des Personals des
 Eidgenössischen Instituts für Geistiges Eigentum
 (IGE-PersV)
-vom 30. September 1996 (Stand am 1. Mai 2007)
+vom 30. September 1996 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 8 Absatz 1 des Bundesgesetzes vom 24. März 19951 über Statut
@@ -90,12 +90,10 @@ i.
 
 Kündigungsmodalitäten.
 
-2 Das Institut arbeitet einen oder mehrere Formularverträge aus; von diesen kann
-
-ausnahmsweise abgewichen werden.
+2 ...2
 3 Soweit der Anstellungsvertrag und diese Verordnung keine Regelung enthalten,
 
-gilt das Obligationenrecht2 als öffentliches Recht des Bundes.
+gilt das Obligationenrecht3 als öffentliches Recht des Bundes.
 
 2. Abschnitt: Lohngestaltung
 Art. 4
@@ -120,7 +118,7 @@ Funktionszulage.
 2 Die Summe der Komponenten nach Absatz 1 beträgt höchstens 280 000 Franken
 
 (Stand Januar 2002). Der Betrag passt sich der vom Institut nach Artikel 9 Absatz 2
-generell ausgeglichenen Teuerung an.3
+generell ausgeglichenen Teuerung an.4
 3 Der Lohn der Lehrlinge richtet sich nach den Empfehlungen der entsprechenden
 
 Berufsverbände und nach der regionalen Praxis. Das Institut kann zugunsten der
@@ -141,9 +139,12 @@ gesetzten. Sie sorgt für die Gleichbewertung von gleichwertigen Funktionen.
 
 2
 3
+4
 
 2
 
+Aufgehoben durch Ziff. IV 6 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 SR 220
 Fassung gemäss Ziff. I der V vom 29. Mai 2002, in Kraft seit 1. Okt. 2002
 (AS 2002 1889).
@@ -170,7 +171,7 @@ Leistungskomponente
 1 Die Leistungskomponente bestimmt sich nach der Leistung der einzelnen Ange-
 
 stellten oder der betreffenden Organisationseinheit oder nach beidem. Sie wird im
-ersten Quartal nach Abschluss des Geschäftsjahres ausbezahlt.4
+ersten Quartal nach Abschluss des Geschäftsjahres ausbezahlt.5
 2 Die Direktion bestimmt, wer im Einzelfall die Leistungskomponente festlegt. Sie
 
 sorgt für die Gleichbehandlung von gleichwertigen Leistungen und für eine angemessene Berücksichtigung aller Stufen.
@@ -200,7 +201,7 @@ Funktionszulage
 
 1 Für die vorübergehende Übernahme zusätzlicher Aufgaben kann eine Funktions-
 
-zulage vereinbart und ausbezahlt werden.5
+zulage vereinbart und ausbezahlt werden.6
 2 Ihre Höhe bestimmt sich nach Massgabe des objektiven Anforderungsprofils und
 
 der persönlichen Qualifikation der Angestellten für die jeweilige Zusatzfunktion.
@@ -208,8 +209,8 @@ der persönlichen Qualifikation der Angestellten für die jeweilige Zusatzfunkti
 
 für die Gleichbewertung von gleichwertigen Funktionen und Qualifikationen.
 
-4
 5
+6
 
 Fassung gemäss Ziff. I der V vom 29. Mai 2002, in Kraft seit 1. Okt. 2002
 (AS 2002 1889).
@@ -245,7 +246,7 @@ passt.
 3. Abschnitt: Sozialversicherung
 Art. 10
 
-Berufliche Vorsorge6
+Berufliche Vorsorge7
 
 1 Die Angestellten des Instituts sind bei der Pensionskasse des Bundes versichert.
 2 Sofern es die unternehmerischen Rahmenbedingungen des Instituts erfordern, kann
@@ -253,7 +254,7 @@ Berufliche Vorsorge6
 die Direktion mit Zustimmung des Bundesrates und der Mehrheit von zwei Dritteln
 der im schriftlichen Verfahren abgegebenen Stimmen des Personals beschliessen,
 das Institut einer anderen Pensionskasse anzuschliessen.
-Art. 10a7
+Art. 10a8
 
 Paritätisches Organ des Vorsorgewerks
 
@@ -268,8 +269,8 @@ nehmung ihrer Führungsaufgabe geeignete Personen gewählt werden. Soweit mögli
 
 Kassenkommission von PUBLICA festgelegt.
 
-6
 7
+8
 
 4
 
@@ -408,19 +409,20 @@ Ausnahme
 Obligatorische gesetzliche Versicherungsleistungen sind an die Lohnfortzahlung
 anzurechnen.
 
-6
-
-Statut des Personals des Eidgenössischen Instituts für Geistiges Eigentum
-
-172.010.321
-
 2. Abschnitt: Arbeits- und Ruhezeit; Ferien; Mutterschaftsurlaub
 Art. 17
 
 Normalarbeitszeit
 
 Die wöchentliche Normalarbeitszeit beträgt 41 Stunden.
+
+6
+
+Statut des Personals des Eidgenössischen Instituts für Geistiges Eigentum
+
 Art. 18
+
+172.010.321
 
 Überstunden
 
@@ -448,12 +450,13 @@ Ferien
 
 dem Kalenderjahr, in dem das 50. Altersjahr vollendet wird, beträgt der Ferienanspruch fünf Wochen; ab dem Kalenderjahr, in dem das 60. Altersjahr vollendet
 wird, beträgt er sechs Wochen pro Kalenderjahr.
-Art. 21
+Art. 219
 
 Mutterschaftsurlaub
 
-Weibliche Angestellte haben Anspruch auf zwei, ab dem 3. Anstellungsjahr auf vier
-Monate bezahlten Mutterschaftsurlaub; massgebend ist der Zeitpunkt der Niederkunft. Die Angestellte kann davon höchstens einen Monat unmittelbar vor der Niederkunft beziehen.
+Weibliche Angestellte haben Anspruch auf 98 Tage, ab dem 3. Anstellungsjahr auf
+vier Monate bezahlten Mutterschaftsurlaub; massgebend ist der Zeitpunkt der Niederkunft. Die Angestellte kann davon höchstens einen Monat unmittelbar vor der
+Niederkunft beziehen.
 
 3. Abschnitt: Kündigungsschutz
 Art. 22
@@ -465,22 +468,27 @@ Missbräuchliche Kündigung
 Ablauf der Kündigungsfrist bei der kündigenden Partei schriftlich Einsprache erheben.
 2 Die Kündigung ist namentlich missbräuchlich, wenn sei ausgesprochen wird:
 
+9
+
 a.
 
 aus Gründen, die in der Persönlichkeit der angestellten Person liegen, soweit
 diese Gründe ohne Bezug zum Anstellungsverhältnis bestehen und das
 Anstellungsverhältnis nicht wesentlich beeinträchtigen;
 
+b.
+
+weil die angestellte Person verfassungsmässige Rechte ausübt, soweit sie
+dadurch ihre Pflichten nicht verletzt und die Zusammenarbeit nicht wesentlich beeinträchtigt;
+
+Fassung gemäss Ziff. IV 6 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, in Kraft seit 1. Jan. 2008 (AS 2007 4477).
+
 7
 
 172.010.321
 
 Organisation der Bundesverwaltung
-
-b.
-
-weil die angestellte Person verfassungsmässige Rechte ausübt, soweit sie
-dadurch ihre Pflichten nicht verletzt und die Zusammenarbeit nicht wesentlich beeinträchtigt;
 
 c.
 
@@ -596,28 +604,31 @@ festgehalten.
 Verhältnis zum Bund und zu Dritten; Personalvertretung
 1. Abschnitt:
 Verhältnis der Angestellten zum Bund und zu Dritten
-Art. 26
+Art. 2610
 
 Geheimhaltungs- und Treuepflicht
 
 Die Anstellungsverträge verpflichten die Angestellten, im Verhältnis zum Bund die
-Geheimhaltungs- und Treuepflichten nach den Artikeln 22 und 25–28 des Beamtengesetzes8 einzuhalten.
+Geheimhaltungs- und Treuepflichten nach den Artikeln 20, 21 Absatz 3 und 22 des
+Bundespersonalgesetzes vom 24. März 200011 einzuhalten.
 Art. 27
 
 Haftung und strafrechtliche Verfolgung
 
 1 Die Haftung und die strafrechtliche Verfolgung richten sich nach dem Verant-
 
-wortlichkeitsgesetz vom 14. März 19589.
-2 Soweit das Institut zum Strafantrag verpflichtet ist, holt es vom Eidgenössischen
+wortlichkeitsgesetz vom 14. März 195812.
+2 Soweit das Institut zum Strafantrag verpflichtet ist, holt es vom zuständigen Depar-
 
-Justiz- und Polizeidepartement die erforderliche Ermächtigung ein.
+tement die erforderliche Ermächtigung ein.13
 
-8
-9
+10
+11
+12
 
-SR 172.221.10. Diese Art. sind heute aufgehoben. Siehe das Bundespersonalgesetz vom
-24. März 2000 (SR 172.220.1).
+Fassung gemäss Ziff. IV 6 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, in Kraft seit 1. Jan. 2008 (AS 2007 4477).
+SR 172.220.1
 SR 170.32
 
 9
@@ -643,10 +654,9 @@ zung und seine Aufgaben werden in einem Reglement geregelt.
 
 Stimmberechtigten erlassen. Der Rat setzt sich zusammen aus drei von der Belegschaft und drei von der Direktion gewählten Angestellten; der Rat bestimmt, wer aus
 seiner Mitte den Vorsitz übernimmt.
-3 Bis zum Inkrafttreten des Reglements gilt für den Personalausschuss die Verord-
+3 Bis zum Inkrafttreten eines revidierten Reglements gilt das jeweils vorhergehende
 
-nung vom 3. September 197510 über die Personalausschüsse in der allgemeinen Bundesverwaltung; bis zum Inkrafttreten eines revidierten Reglements gilt das jeweils
-vorhergehende Reglement.
+Reglement.14
 Art. 30
 
 Personalverbände
@@ -657,18 +667,23 @@ Personalverbände
 2 In individuellen Personalangelegenheiten sind die Personalverbände zur Vertretung
 
 ihrer Mitglieder berechtigt.
-3 Die Formularverträge nach Artikel 3 Absatz 2 werden den Personalverbänden zur
-
-Stellungnahme unterbreitet.
+3 ...15
 4 Kann die Basiskomponente aufgrund des Geschäftsgangs oder anderer Gründe der
 
 jährlichen Teuerung nicht angepasst werden, so sind die Personalverbände zu konsultieren.
 
-10
+13
+14
+15
 
 10
 
-[AS 1975 1695, 1984 334, 1993 2772. AS 2001 2197 Anhang Ziff. I 25]
+Fassung gemäss Ziff. IV 6 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, in Kraft seit 1. Jan. 2008 (AS 2007 4477).
+Fassung gemäss Ziff. IV 6 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, in Kraft seit 1. Jan. 2008 (AS 2007 4477).
+Aufgehoben durch Ziff. IV 6 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
 Statut des Personals des Eidgenössischen Instituts für Geistiges Eigentum
 
@@ -681,36 +696,24 @@ Art. 31
 Zuständig ist die Direktion, für die Direktionsmitglieder der Institutsrat.
 2 Die Verfügung unterliegt der Beschwerde nach den allgemeinen Bestimmungen
 
-über die Bundesrechtspflege.11
+über die Bundesrechtspflege.16
 
 6. Kapitel: Schlussbestimmungen
-Art. 32
-
-Übergangsbestimmungen
-
-1 Die Unterstellung der bestehenden Anstellungsverhältnisse unter diese Verordnung
-
-im Sinne von Artikel 18 Absatz 3 IGEG berührt die unter altem Recht erworbenen
-Ansprüche nicht.
-2 Liegt bei Angestellten, welche bereits vor dem Inkrafttreten dieser Verordnung
-
-beim Institut beschäftigt waren, die Summe der Lohnkomponenten nach den Artikeln 5–7 unter dem Nominallohn des Jahres 1996, so wird die Differenz bis zum
-Abschluss des vierten vollen Geschäftsjahres seit Inkrafttreten dieser Verordnung
-ausgeglichen. Der Vergleichszeitraum beträgt nach Möglichkeit jeweils zwölf
-Monate; Änderungen im Beschäftigungsgrad werden berücksichtigt.
-3 Die Lohngarantie nach Absatz 2 entfällt bei einem Funktionswechsel nach Inkraft-
-
-treten dieser Verordnung.
+Art. 3217
 Art. 33
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1997 in Kraft.
 
-11
+16
+
+17
 
 Fassung gemäss Ziff. II 9 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
 (AS 2006 4705).
+Aufgehoben durch Ziff. IV 6 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
 11
 
