@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "645"
 title: "Gesetz über die Handänderungssteuer"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/51524/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/51527/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9766"
 format: "pdf"
 ---
@@ -103,7 +103,7 @@ II. Steuerberechnung
 
 Steuermass
 
-Die Handänderungssteuer beträgt 1 1/2 Prozent des Handänderungswerts.
+Die Handänderungssteuer beträgt 1½ Prozent des Handänderungswerts.
 §7
 
 Handänderungswert
@@ -150,7 +150,7 @@ III. Steuerveranlagung
 
 Veranlagung und Delegation
 
-1 Die Handänderungssteuer veranlagt der Gemeinderat jener Gemeinde, in der das Grundstück liegt.
+1 Die Handänderungssteuer veranlagt jene Gemeinde, in der das Grundstück liegt. 13a
 
 2 Bilden Grundstücke, die in verschiedenen Gemeinden liegen, Gegenstand einer Handänderung, sind
 
@@ -159,11 +159,13 @@ der wertmässig grössere Teil liegt. Der Steuerertrag wird im Verhältnis der a
 entfallenden Steuern verteilt. Die Verteilung des Steuerertrags kann von den übrigen Gemeinden innert 30
 Tagen mittels Einsprache angefochten werden.
 
-3 Der Gemeinderat kann zur Erfüllung von Aufgaben, die den Gemeinden übertragen werden, eine
+3 Die Gemeinde kann zur Erfüllung von Aufgaben, die ihr übertragen werden, eine Verwaltungsstelle
 
-Verwaltungsstelle bezeichnen.
+bezeichnen. Mehrere Gemeinden können eine gemeinsame Verwaltungsstelle bezeichnen. 13a
 
-4 Mehrere Gemeinden können eine gemeinsame Verwaltungsstelle bezeichnen.
+4 Sofern dieses Gesetz und die rechtsetzenden Erlasse der Gemeinde nichts anderes regeln, ist die für die
+
+Handänderungssteuer zuständige Stelle der Gemeinde der Gemeinderat. 13a
 
 5 Für die Geheimhaltungspflicht, die Amtshilfe und die Mitwirkungspflichten der steuerpflichtigen Person
 
@@ -312,28 +314,24 @@ Zahlungserleichterungen und Erlass
 
 anzuwenden.
 
-2 Gesuche um Zahlungserleichterungen oder Erlass sind beim Gemeinderat einzureichen. Er entscheidet
+2 Gesuche um Zahlungserleichterungen oder Erlass sind bei der Gemeinde einzureichen. Sie entscheidet
 
-endgültig über die Gewährung von Zahlungserleichterungen.
+endgültig über die Gewährung von Zahlungserleichterungen. 27a
 
-3 Der Gemeinderat kann für den Gemeinde- und den Staatsanteil bis zu einem vom Regierungsrat
+3 Die Gemeinde kann für den Gemeinde- und den Staatsanteil bis zu einem vom Regierungsrat festgesetzten
 
-festgesetzten Betrag teilweisen oder vollen Erlass gewähren. Der Regierungsrat regelt auch die Zuständigkeit
-in den übrigen Fällen.
+Betrag teilweisen oder vollen Erlass gewähren. Der Regierungsrat regelt auch die Zuständigkeit in den
+übrigen Fällen. 27a
 
 VII. Aufteilung des Steuerertrags
 § 22
 
 Anteile am Steuerertrag
 
-Der Steuerertrag einschliesslich der Bussen wird wie folgt aufgeteilt:
-1
-
-/3 an die Einwohnergemeinde, in welcher das Grundstück liegt;
-
-2
-
-/3 an den Kanton, nach Abzug einer vom Regierungsrat festzulegenden Veranlagungs- und Inkassoprovision.
+Der Steuerertrag, einschliesslich der Bussen, wird wie folgt aufgeteilt:
+½ an die Einwohnergemeinde, in welcher das Grundstück liegt;
+½ an den Kanton, nach Abzug einer vom Regierungsrat festzulegenden Veranlagungs- und Inkassoprovision.
+27b
 
 § 23 28
 § 24
@@ -367,7 +365,6 @@ Aufsicht über den Vollzug
 2 Sie erlässt die für dessen richtige und einheitliche Anwendung erforderlichen Weisungen und
 
 Anordnungen. Sie regelt insbesondere die elektronische Erfassung und Verarbeitung von Daten sowie deren
-
 Austausch mit den Gemeinden und den Steuerpflichtigen und bestimmt die Steuerformulare.
 
 3 Sie kann für die Veranlagungsbehörde verbindliche Vorbescheide erlassen. Die Veranlagungsbehörde ist in
@@ -462,6 +459,7 @@ Der Staatsschreiber: Franz Schwegler
 11 Fassung gemäss Änderung des Schatzungsgesetzes vom 21. Juni 1988, in Kraft seit dem 1. Januar 1989 (G 1988 125).
 12 SR 210
 13 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+13a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 14 SRL Nr. 620. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 15 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
 16 Eingefügt durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
@@ -475,11 +473,13 @@ Der Staatsschreiber: Franz Schwegler
 Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 18 und 26 die Bezeichnung
 «kantonale Steuerverwaltung» durch «Dienststelle Steuern des Kantons» ersetzt.
 23 Aufgehoben durch Änderung des Grundbuch-Gesetzes vom 14. Juni 1999, in Kraft seit dem 1. September 1999 (G 1999 245).
-24 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
 
+24 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
 25 Eingefügt durch Änderung des Grundbuch-Gesetzes vom 14. Juni 1999, in Kraft seit dem 1. September 1999 (G 1999 245).
 26 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
 27 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+27a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+27b Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 28 Aufgehoben durch Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar 2003 (G 2002 257).
 29 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
 30 Gemäss Änderung des Schatzungsgesetzes vom 21. Juni 1988, in Kraft seit dem 1. Januar 1989 (G 1988 125), wurde Absatz 2 eingefügt.
@@ -594,6 +594,8 @@ geändert
 7.
 8.
 9.
+10.
+11.
 
 GrundbuchGesetz,
 Änderung
@@ -604,6 +606,8 @@ Finanzausgleich
 Steuergesetz,
 Änderung
 Steuergesetz,
+Änderung
+Änderung
 Änderung
 
 5. 3. 02
@@ -636,6 +640,21 @@ G 2007 9
 
 §3
 
+geändert
+
+19. 3. 07
+10. 9. 07
+
+K 2007 740
+K 2007 2468
+
+G 2007 108
+G 2007 342
+
+§§ 10, 21
+§ 22
+
+geändert
 geändert
 
 1
