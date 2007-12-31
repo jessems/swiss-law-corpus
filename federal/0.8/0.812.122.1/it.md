@@ -4,8 +4,8 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Convenzione del 16 novembre 1989 contro il doping (con all.)"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20070101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 22 settembre 19922
 Ratificata con strumento depositato dalla Svizzera il 5 novembre 1992
 Entrata in vigore per la Svizzera il 1° gennaio 1993
 
-(Stato 24 aprile 2007)
+(Stato 1° gennaio 2008)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa, gli altri Stati Parte della Convenzione
@@ -558,14 +558,14 @@ Convenzione contro il doping
 0.812.122.1
 Allegato5
 
-Elenco dei divieti 2007: agenti dopanti e metodi di doping vietati
+Elenco dei divieti 2008: agenti dopanti e metodi di doping vietati
 in permanenza (in e fuori competizione)
 
 5
 
-Non pubblicato nella RU, questo allegato non figura nella presente Raccolta.
-L’elenco dei divieti 2007 é ottenibile presso l’Ufficio federale dello sport, 2532 Macolin
-(vedi RU 2007 4465).
+L'all. non è pubblicato nella RU e non figura nella presente Raccolta.
+L’elenco dei divieti 2008 é ottenibile presso Ufficio federale dello sport,
+2532 Macolin (vedi RU 2008 3705).
 
 11
 
@@ -573,7 +573,7 @@ L’elenco dei divieti 2007 é ottenibile presso l’Ufficio federale dello spor
 
 Sostanze terapeutiche. Materiale medico e di laboratorio
 
-Campo d'applicazione il 24 aprile 20076
+Campo d’applicazione il 24 aprile 20076
 Stati partecipanti
 
 Ratifica
@@ -602,8 +602,8 @@ Estonia
 Finlandia
 Francia*
 Dipartimenti europei e
-d'oltremare e territori
-d'oltremare
+d’oltremare e territori
+d’oltremare
 Georgia
 Germania
 Grecia
@@ -870,8 +870,8 @@ Entrata in vigore
 Le riserve e dichiarazioni, non sono pubblicate nella RU. I testi francesi e inglesi possono
 essere consultati sul sito Internet delle Nazioni Unite: http://untreaty.un.org/ oppure ottenuti
 presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-a La convenzione non si applica alla Groenlandia e alle Isole Färöer.
-b La convenzione è applicabile al Regno in Europa.
+a La Conv. non si applica alla Groenlandia e alle Isole Färöer.
+b La Conv. è applicabile al Regno in Europa.
 
 13
 
