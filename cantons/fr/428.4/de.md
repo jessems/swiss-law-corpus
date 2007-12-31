@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "428.4"
 title: "Gesetz über die Fachhochschule Freiburg für Technik und Wirtschaft"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/26537/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/26539/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5789"
 format: "pdf"
 ---
@@ -54,10 +54,12 @@ Gesetz regelt die Stellung und den Auftrag der FHF-TW, deren
 Organisation, die Aufgaben der zuständigen Behörden, die Stellung der
 Mitarbeiterinnen und Mitarbeiter und Studierenden sowie die
 verschiedenen Verfahren.
-
 Art. 2
+
 Stellung
+
 1 Die FHF-TW besteht aus:
+
 a) der Hochschule für Technik und Architektur Freiburg;
 b) der Hochschule für Wirtschaft Freiburg.
 2 Die FHF-TW ist Mitglied der Fachhochschule Westschweiz (FH
@@ -147,8 +149,9 @@ Weiterleitung an den Führungsausschuss der FH Westschweiz;
 f) der Jahresbericht an den Grossen Rat über die FHF-TW und über die
 Ergebnisse der Beteiligung an der FH Westschweiz.
 Art. 8
+
 Direktion
-1 Die Direktion, der die FHF-TW administrativ zugewiesen ist, fördert
+Direktion, der die FHF-TW administrativ zugewiesen ist, fördert
 deren Entwicklung.
 2 Sie sorgt dafür, dass die FHF-TW die Aufgaben erfüllt, die ihr,
 insbesondere im Rahmen der Wirtschaftsförderung des Kantons und der
@@ -160,6 +163,8 @@ Einstellung der Mitarbeiterinnen und Mitarbeiter der FHF-TW zuständig.
 4 Sie genehmigt die internen Schulreglemente.
 5 Sie übt im Weiteren alle Befugnisse aus, die das Gesetz oder die
 Reglemente nicht ausdrücklich einer anderen Behörde zuweisen.
+1 Die
+
 3. KAPITEL
 Organisation der FHF-TW
 Art. 9
@@ -187,8 +192,10 @@ Fachhochschule Freiburg für Technik und Wirtschaft – G
 3 Die Vorsteherin oder der Vorsteher der Direktion hat den Vorsitz. Die
 
 Verwaltung der FHF-TW führt das Sekretariat des Schulrats.
+
 4 Der Schulrat tritt mindestens zweimal jährlich zusammen.
 5 Die Mitglieder des Direktionsrats nehmen mit beratender Stimme an den
+
 Sitzungen teil. Das Gleiche gilt für die Vertreterin oder den Vertreter der
 Studierenden.
 Art. 11
@@ -355,10 +362,12 @@ ihnen diese Aufgaben.
 Westschweiz oder andere Erlasse eingesetzten Direktorenkonferenzen teil.
 Art. 19
 Gliederung der Schulen
-1 Die Schulen sind in Abteilungen, Institute und Forschungszentren
+Die Schulen sind in Abteilungen, Institute und Forschungszentren
 unterteilt.
 2 Die Gliederung der Schulen wird dem Staatsrat zur Genehmigung
 vorgelegt.
+1
+
 8
 
 Fachhochschule Freiburg für Technik und Wirtschaft – G
@@ -434,8 +443,11 @@ g) Mitarbeiterinnen und Mitarbeitern des Hausdiensts.
 Dozentenschaft; die wissenschaftlichen Mitarbeiterinnen und Mitarbeiter
 sowie die Assistentinnen und Assistenten bilden den Mittelbau.
 Art. 24
+
 Stellung
+
 1 Das Personal untersteht der Gesetzgebung über das Dienstverhältnis des
+
 Staatspersonals, es sei denn, das vorliegende Gesetz oder seine
 Ausführungsbestimmungen legten besondere Vorschriften fest.
 2 Das Lehr- und Forschungspersonal kann ausserdem den von der FH
@@ -500,8 +512,8 @@ Gründen oder nach Absprache zwischen den Parteien angenommen.
 Art. 28
 Versammlung der Dozentenschaft
 Die Dozentenschaft versammelt sich regelmässig unter dem Vorsitz der
-Schuldirektorin oder des Schuldirektors, um Fragen im Zusammenhang mit
-den Aktivitäten und dem Betrieb ihrer Schule zu besprechen.
+Schuldirektorin oder des Schuldirektors, um Fragen im Zusammenhang
+mit den Aktivitäten und dem Betrieb ihrer Schule zu besprechen.
 Art. 29
 
 Mittelbau
@@ -640,8 +652,11 @@ und zu handeln;
 e) verantwortungsbewusst mit der Umwelt und den natürlichen
 Lebensgrundlagen umzugehen.
 Art. 46
+
 Form und Dauer
+
 1 Die FHF-TW kann die Ausbildung anbieten als:
+
 14
 
 Fachhochschule Freiburg für Technik und Wirtschaft – G
@@ -668,8 +683,11 @@ anderen Gebieten erwerben können.
 2 Die Absolventinnen und Absolventen von Nachdiplomausbildungen
 beteiligen sich in angemessener Weise an den Kosten.
 Art. 48
+
 Arten von Nachdiplomausbildungen
+
 1 Als Nachdiplomausbildungen gelten insbesondere:
+
 a) Nachdiplomstudien;
 b) Nachdiplomkurse;
 c) Weiterbildungskurse.
@@ -750,13 +768,15 @@ Projekten im Bereich der anwendungsorientierten Forschung und
 Entwicklung.
 Art. 52
 b) Verwaltung und Kontrolle
-1 Der Fonds wird von einem Verwaltungsausschuss verwaltet; dieser
+Der Fonds wird von einem Verwaltungsausschuss verwaltet; dieser
 besteht aus der Generaldirektorin oder dem Generaldirektor der FHF-TW,
 die oder der den Fonds präsidiert, und vier Vertreterinnen und Vertretern,
 die vom Schulrat aus seinen Mitgliedern bestimmt werden.
 2 Die Schuldirektorinnen und -direktoren nehmen mit beratender Stimme
 an den Sitzungen teil.
 3 Die Verwaltung des Fonds wird vom Finanzinspektorat überwacht.
+1
+
 Art. 53
 Modalitäten
 1
@@ -852,7 +872,7 @@ b) Beschwerde
 1 Gegen Einspracheentscheide kann innerhalb von zehn Tagen bei der
 Direktion Beschwerde erhoben werden.
 2 Gegen Entscheide der Direktion kann innerhalb von dreissig Tagen beim
-Verwaltungsgericht Beschwerde erhoben werden.
+Kantonsgericht Beschwerde erhoben werden.
 
 19
 
@@ -901,9 +921,11 @@ Dienstverhältnis des Staatspersonals geregelt.
 Übergangs- und Schlussbestimmungen
 Art. 64
 Übergangsrecht
-1 Für Studierende, die ihr Studium vor dem ersten FachhochschulStudienzyklus begonnen haben, gelten weiterhin die alten Bestimmungen.
+Für Studierende, die ihr Studium vor dem ersten FachhochschulStudienzyklus begonnen haben, gelten weiterhin die alten Bestimmungen.
 2 Die bei Inkrafttreten dieses Gesetzes laufenden Verfahren werden nach
 dem alten Recht weitergeführt.
+1
+
 20
 
 Fachhochschule Freiburg für Technik und Wirtschaft – G
@@ -925,8 +947,8 @@ Die Organe der FHF-TW erlassen innerhalb von 12 Monaten nach
 Inkrafttreten die notwendigen Reglemente zur Umsetzung dieses Gesetzes.
 Art. 68
 Vollzug und Inkrafttreten
-Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er setzt das
-Datum des Inkrafttretens fest. 1)
+Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er setzt
+das Datum des Inkrafttretens fest. 1)
 1) Datum des Inkrafttretens: 1. Januar 2002 (StRB 27.11.2001).
 
 21
