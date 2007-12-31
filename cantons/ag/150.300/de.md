@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "150.300"
 title: "Unvereinbarkeitsgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/3892/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/3894/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1139"
 format: "pdf"
 ---
@@ -38,16 +38,15 @@ g) Gemeindeammann und Gemeindeschreiber sowie dessen Stellvertreter.
 3
 Die Auflösung der Ehe oder der eingetragenen Partnerschaft hebt den
 Ausschlussgrund der Schwägerschaft nicht auf. 3)
-1) Fassung
+1) Fassung gemäss Ziff. I. / 2. des Gesetzes über die Anpassungen der kantonalen
 
-gemäss Ziffer 2 der Verordnung über den Vollzug des
-Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 106).
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 317).
 2) Fassung gemäss Gesetz vom 11. Januar 2005, in Kraft seit 1. August 2005
 (AGS 2005 S. 199).
-3) Fassung gemäss Ziffer 2 der Verordnung über den Vollzug des
-Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 106).
+3) Fassung gemäss Ziff. I. / 2. des Gesetzes über die Anpassungen der kantonalen
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 317).
 
 1
 
