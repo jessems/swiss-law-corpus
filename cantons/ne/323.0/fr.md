@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "323.0"
 title: "Loi sur la procédure pénale applicable aux mineurs"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/58717/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/58718/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11101"
 format: "pdf"
 ---
@@ -17,6 +17,9 @@ octobre
 Loi
 sur la procédure pénale applicable aux mineurs
 (LPMin)
+
+Etat au
+1er janvier 2008
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale régissant la condition pénale des mineurs (DPMin), du 20 juin
@@ -35,14 +38,14 @@ matière de procédure pénale applicable aux mineurs.
 Elle règle la procédure dans la mesure où elle n'est pas fixée par la loi
 fédérale régissant la condition pénale des mineurs (ci-après: la loi fédérale, ou
 DPMin).
-Relation avec le
-Art. 2 Les dispositions du code de procédure pénale neuchâtelois (CPPN),
-code de procédure du 19 avril 19452)
-, sont applicables par analogie, à titre supplétif et dans la
-pénale
+Relation avec
+CPPN et LPMA
 
-mesure conciliable avec les principes qui régissent l'application de la loi
-fédérale.
+Art. 22) Le code de procédure pénale neuchâtelois (CPPN), du 19 avril
+19453), et la loi sur l’exécution des peines privatives de liberté et des mesures
+pour les personnes adultes (LPMA), du 3 octobre 20074), sont applicables par
+analogie, à titre supplétif et dans la mesure conciliable avec les principes qui
+régissent l’application de la loi fédérale.
 
 CHAPITRE 2
 Compétence
@@ -71,19 +74,23 @@ Le président est compétent en matière d'instruction.
 
 Il peut ordonner à titre provisoire les mesures de protection des articles 12 à
 15 DPMin.
-3
-
-Il est compétent pour ordonner la détention avant jugement.
-
 FO 2006 No 85
 1)
 RS 311.1
 2)
+Teneur selon L du 3 octobre 2007 (RSN 351.0)
+3)
 RSN 322.0
+4)
+RSN 351.0
 
 1
 
 323.0
+3
+
+Il est compétent pour ordonner la détention avant jugement.
+
 Autorité de
 jugement
 
@@ -97,17 +104,12 @@ d'une durée supérieure à six mois.
 
 Le président est compétent pour ordonner toutes les mesures et prononcer
 toutes les peines qui ne sont pas du ressort exclusif de l'autorité tutélaire.
-1
-
 Autorité
 d'application
 
 Art. 6
 
-Entraide judiciaire
-
-Art. 7 1En matière d'entraide judiciaire, le président exerce les compétences
-que le code de procédure pénale attribue aux autorités judiciaires.
+1
 
 Le président est compétent en matière d'application.
 
@@ -115,7 +117,10 @@ Le président est compétent en matière d'application.
 
 Il a notamment les compétences dévolues à l'autorité d'application par la loi
 fédérale.
+Entraide judiciaire
 
+Art. 7 1En matière d'entraide judiciaire, le président exerce les compétences
+que le code de procédure pénale attribue aux autorités judiciaires.
 2
 
 Il a qualité pour recourir dans les cas prévus par la loi fédérale sur l'entraide
@@ -168,7 +173,6 @@ ces faits à quelque titre que ce soit.
 
 Le Conseil d’Etat est compétent pour édicter les dispositions complémentaires
 relatives à la procédure de médiation.
-
 2
 
 323.0
@@ -257,11 +261,11 @@ En règle générale, le jugement est rendu séance tenante.
 
 3
 
-Une relation sommaire du jugement peut être notifiée aux parties comme
-dans les causes de police, sauf si le jugement ordonne un placement ou une
+323.0
 3
 
-323.0
+Une relation sommaire du jugement peut être notifiée aux parties comme
+dans les causes de police, sauf si le jugement ordonne un placement ou une
 peine privative de liberté d'une durée supérieure à six mois. En principe, seul
 le dispositif du jugement est notifié au plaignant.
 4
@@ -308,11 +312,11 @@ la prise en charge des risques d'accidents pouvant survenir à cette occasion.
 
 CHAPITRE 5
 Dispositions finales
-Abrogation du droit Art. 21
+Abrogation du droit Art. 21 La loi sur la procédure pénale applicable aux enfants et adolescents
 antérieur
+(LPEA), du 17 décembre 19745)
 
-La loi sur la procédure pénale applicable aux enfants et adolescents
-(LPEA), du 17 décembre 19743), est abrogée.
+, est abrogée.
 
 Disposition
 transitoire
@@ -340,7 +344,7 @@ Il pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
 
 Loi promulguée par le Conseil d’Etat le 10 janvier 2007.
 L’entrée en vigueur est fixée avec effet au 1er janvier 2007.
-3)
+5)
 
 4
 
