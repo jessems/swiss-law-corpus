@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "641.8"
 title: "Gesetz über die Erbschafts- und Schenkungssteuer"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/92113/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/92114/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18443"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ Schenkungssteuer
 
 1) In Kraft gesetzt auf den 1. Januar 1990.
 
-1/2006
+1/2008
 
 1
 
@@ -78,8 +78,6 @@ Steuerbefreiung
 bei natürlichen
 Personen
 
-Steuersubjekt
-
 § 5
 1
 Versicherungsansprüche, die zufolge Todes übergehen oder zu Lebzeiten
@@ -99,38 +97,39 @@ Vermögensübergänge an steuerbefreite ausserkantonale juristische Personen sin
 Der Regierungsrat ist zum Abschluss von Gegenrechtsvereinbarungen
 ermächtigt.
 § 7
-2)1 Der Ehegatte und die Nachkommen des Erblassers oder Schenkers sind
-nicht steuerpflichtig.
+2)1 Der überlebende Ehegatte, bei eingetragener Partnerschaft die überlebende Partnerin oder der überlebende Partner sowie die Nachkommen
+des Erblassers oder Schenkers sind nicht steuerpflichtig.
 2
 Steuerbefreit sind ferner:
-a. 2) ...;
-b. 2) ...;
+a. 3) ...;
+b. 3) ...;
 c. der Übergang von Hausrat, der nicht der Vermögenssteuer unterliegt;
-d. 3) übliche Gelegenheitsgeschenke, Vermögensübergänge aufgrund gesetzlichen Erbrechtes oder einer Verfügung von Todes wegen bis zum
+d. 4) übliche Gelegenheitsgeschenke, Vermögensübergänge aufgrund gesetzlichen Erbrechtes oder einer Verfügung von Todes wegen bis zum
 Betrag von Fr. 5 000.–.
-§ 8
-Steuerpflichtig ist der Empfänger des übergehenden Vermögens (Erbe,
-Vermächtnisnehmer, Beschenkter, Begünstigter oder sonstiger Berechtigter).
-1
 
 1) 640.1
-2) Fassung gemäss G vom 24. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
-3) Fassung gemäss G vom 6. Juli 2005, in Kraft gesetzt auf den 1. Januar 2006.
+2) Fassung gemäss G vom 15. August 2007, in Kraft gesetzt auf den 1. Januar
+
+2008.
+
+3) Fassung gemäss G vom 24. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
+4) Fassung gemäss G vom 6. Juli 2005, in Kraft gesetzt auf den 1. Januar 2006.
 
 2
 
-1/2006
+1/2008
 
 Erbschafts- und Schenkungssteuer - G
 
-641.8
-
+§ 8
+1
+Steuerpflichtig ist der Empfänger des übergehenden Vermögens (Erbe,
+Vermächtnisnehmer, Beschenkter, Begünstigter oder sonstiger Berechtigter).
+2
 Beim Übergang von Nutzniessungen oder wiederkehrenden Leistungen
 ist der Nutzniesser oder Leistungsempfänger steuerpflichtig.
 3
 Bei einer Nacherbeneinsetzung sind sowohl der Vor- als auch der Nacherbe steuerpflichtig.
-2
-
 § 9
 Der Steueranspruch entsteht
 a. bei Vermögensübergängen auf den Todesfall im Zeitpunkt, in dem
@@ -139,6 +138,10 @@ b. bei Vermögensübergängen aus Nacherbschaft im Zeitpunkt, in dem
 die Vorerbschaft endigt,
 c. bei Schenkung im Zeitpunkt des Vollzugs,
 d. bei Vermögensübergängen mit aufschiebender Bedingung im Zeitpunkt, in dem die Bedingung eintritt.
+
+641.8
+
+Steuersubjekt
 
 Entstehung des
 Steueranspruches
@@ -158,27 +161,27 @@ Ist das übergehende Vermögen mit einer Nutzniessung oder einer Verpflichtung z
 Nutzniesser oder Leistungsempfänger steuerfrei ist.
 1
 
-§ 12
-Bei einer Nacherbeneinsetzung, die sich nicht auf den Überrest beschränkt, ist beim Vermögensübergang auf den Vorerben der Kapitalwert
-der Vorerbschaft massgebend.
-
 Bewertung
 
 Nutzniessung,
 wiederkehrende
 Leistungen
 
-Nacherbeneinsetzung
-
 1) 640.1
 
-1/2006
+1/2008
 
 3
 
 641.8
 
 Erbschafts- und Schenkungssteuer - G
+
+Nacherbeneinsetzung
+
+§ 12
+Bei einer Nacherbeneinsetzung, die sich nicht auf den Überrest beschränkt, ist beim Vermögensübergang auf den Vorerben der Kapitalwert
+der Vorerbschaft massgebend.
 
 Versicherungsleistungen
 
@@ -220,30 +223,32 @@ Fr. 100 000.–.
 Die einfache Steuer beträgt
 a. 2) ...,
 b. für Eltern
-c. für Grosseltern, Geschwister, Stiefkinder, Schwiegerkinder
-sowie Pflegekinder, die mindestens zwei Jahre in einem
-Pflegeverhältnis zum Erblasser oder Schenker gestanden
-haben,
-d. für Onkel, Tanten und Nachkommen von Geschwistern
-e. für übrige erbberechtigte Personen und Nichtverwandte
 
 2 %,
-
-4 %,
-6 %,
-8 %.
 
 1) SR 210
 2) Fassung gemäss G vom 24. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
 
 4
 
-1/2006
+1/2008
 
 Erbschafts- und Schenkungssteuer - G
 
 641.8
 
+c.
+
+für Grosseltern, Geschwister, Stiefkinder, Schwiegerkinder
+sowie Pflegekinder, die mindestens zwei Jahre in einem
+Pflegeverhältnis zum Erblasser oder Schenker gestanden
+haben,
+4 %,
+d. für Onkel, Tanten und Nachkommen von Geschwistern
+6 %,
+e. für übrige erbberechtigte Personen und Nichtverwandte
+8 %.
+2
 Für Nacherben ist das Verwandtschaftsverhältnis zum ersten Erblasser
 massgebend.
 1)3 Der Steuersatz reduziert sich auf die Hälfte für Steuerpflichtige, die
@@ -253,8 +258,6 @@ Erbteilung übernehmen. Die Reduktion gilt nur mit Bezug auf die unternehmerisch
 Differenz wird nachbesteuert, wenn die Vermögenswerte innert zehn
 Jahren seit der Übernahme veräussert werden. Der Regierungsrat kann
 Anteile an Finanzgesellschaften ausnehmen.
-2
-
 § 17
 Auf der einfachen Steuer wird ein Zuschlag erhoben. Dieser beträgt
 a. 0,5 % je Fr. 1000.– bis zu einem steuerbaren Vermögensanfall von
@@ -274,28 +277,29 @@ gesamten Vermögensanfall.
 Wird ein Steuerpflichtiger durch den Erblasser oder Schenker von der
 Bezahlung der Steuer entlastet, erhöht sich der steuerpflichtige Betrag um
 das Steuerbetreffnis.
-§ 19
-Die durch Adoption begründete Verwandtschaft ist der auf Abstammung
-beruhenden gleichgestellt.
 
 Zuschlag
 
 Berechnungsregeln
-
-Adoptivverwandtschaft
 
 1) Eingefügt
 
 durch G betreffend die Änderung des G über die Staats- und
 Gemeindesteuern vom 6. Mai 1998, in Kraft gesetzt auf den 1. Januar 1999.
 
-1/2006
+1/2008
 
 5
 
 641.8
 
+Adoptivverwandtschaft
+
 Erbschafts- und Schenkungssteuer - G
+
+§ 19
+Die durch Adoption begründete Verwandtschaft ist der auf Abstammung
+beruhenden gleichgestellt.
 
 III. Verfahren
 Allgemeines
@@ -334,18 +338,19 @@ Die Bestimmungen des Gesetzes über die Staats- und Gemeindesteuern 1)
 4
 Wird bereits aufgrund anderer gesetzlicher Bestimmungen ein Inventar
 aufgenommen, bildet dieses die Grundlage für das Erbschaftssteuerinventar.
-5
-Die Steuerverwaltung überprüft das Inventar.
-
 1) 640.1
 
 6
 
-1/2006
+1/2008
 
 641.8
 
 Erbschafts- und Schenkungssteuer - G
+
+5
+
+Die Steuerverwaltung überprüft das Inventar.
 
 § 24
 Das Erbschaftssteuerinventar ist Grundlage für die Berechnung der Erbschaftssteuer.
@@ -393,7 +398,7 @@ Beschwerde
 1) 640.1
 2) Fassung gemäss G vom 24. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
 
-1/2006
+1/2008
 
 7
 
@@ -457,20 +462,16 @@ Staats- und Gemeindesteuern 2) sinngemäss.
 
 8
 
-1/2006
+1/2008
 
 Erbschafts- und Schenkungssteuer - G
 
-§ 37
+§ 37 1)
 1
-Über Erlass und Stundung entscheidet das Departement für Finanzen
-und Soziales 1).
+Über Gesuche um Stundung und Erlass entscheidet die Kantonale
+Steuerverwaltung.
 2
-Gesuche um Erlass oder Stundung sind mit Antrag und Begründung bei
-der Steuerverwaltung einzureichen. Diese überweist sie mit ihrem Antrag
-an das Departement.
-3
-Im übrigen gelten die Bestimmungen des Gesetzes über die Staats- und
+Im Übrigen gelten die Bestimmungen des Gesetzes über die Staats- und
 Gemeindesteuern 2).
 
 641.8
@@ -489,10 +490,13 @@ Dieses Gesetz tritt nach Annahme durch das Volk auf einen vom Regierungsrat zu b
 
 Inkrafttreten
 
-1) Fassung gemäss RRB vom 18. November 1997.
+1) Fassung gemäss G vom 15. August 2007, in Kraft gesetzt auf den 1. Januar
+
+2008.
+
 2) 640.1
 3) Aufhebung bisherigen Rechtes, ABl. 1989, Seite 944.
 
-1/2006
+1/2008
 
 9
