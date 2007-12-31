@@ -1,118 +1,213 @@
 ---
 jurisdiction: "SG"
 number: "671.1"
-title: "Verordnung über den Schutz wildwachsender Pflanzen und freilebender Tiere"
+title: "Verordnung über den Schutz wildwachsender Pflanzen und freilebender Tiere (Naturschutzverordnung)"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/81277/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/81290/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16462"
 format: "pdf"
 ---
+
+Gesetzessammlung des Kantons St.Gallen
 
 671.1
 
 Verordnung
 über den Schutz wildwachsender Pflanzen und freilebender Tiere
 (Naturschutzverordnung)
-vom 17. Juni 1975 1
+vom 17. Juni 1975 (Stand 30. Oktober 2007)
+
 Landammann und Regierungsrat des Kantons St.Gallen
 erlassen
-in Ausführung des Bundesgesetzes über den Natur- und Heimatschutz vom 1.
-Juli 19662 und der eidgenössischen Vollziehungsverordnung dazu vom 27.
-Dezember 19663 sowie von Art. 124bis und Art. 124ter des
-Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 3. Juli 1911 /
-22. Juni 19424
-als Verordnung:
+in Ausführung des Bundesgesetzes über den Natur- und Heimatschutz vom 1. Juli
+19661 und der eidgenössischen Vollziehungsverordnung dazu vom 27. Dezember
+19662 sowie von Art. 124bis und Art. 124ter des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 3. Juli 1911 / 22. Juni 19423
+als Verordnung:4
 
 I. Allgemeine Bestimmungen
+Art. 1
+
+(1.)
+
 Geltungsbereich
-Art. 1.
-1 Diese Verordnung regelt den Schutz wildwachsender Pflanzen und
-freilebender Tiere.
-2 Die eidgenössischen und die kantonalen Vorschriften über den Schutz des
-Waldes5, die Jagd6, den Vogelschutz 7 und die Fischerei 8 sowie über die
-Bekämpfung pflanzlicher oder tierischer Schädlinge9 bleiben vorbehalten.
-Insbesondere findet diese Verordnung keine Anwendung auf die in der
-Gesetzgebung über Jagd, Vogelschutz und Fischerei genannten Tiere.
+
+Diese Verordnung regelt den Schutz wildwachsender Pflanzen und freilebender
+Tiere.
+1
+
+1
+2
+3
+4
+
+SR 451.
+Aufgehoben, siehe nunmehr eidgV über den Natur- und Heimatschutz vom 16. Januar 1991,
+SR 451.1.
+sGS 911.1.
+Abgekürzt NSV. nGS 10–63. In Vollzug ab 1. Oktober 1975.
+
+nGS 10-63
+
+671.1
+Die eidgenössischen und die kantonalen Vorschriften über den Schutz des
+Waldes5, die Jagd6, den Vogelschutz7 und die Fischerei8 sowie über die Bekämpfung
+pflanzlicher oder tierischer Schädlinge 9 bleiben vorbehalten. Insbesondere findet
+diese Verordnung keine Anwendung auf die in der Gesetzgebung über Jagd, Vogelschutz und Fischerei genannten Tiere.
+2
+
+Art. 2
+
 Schutz der Biotope
 a) Grundsatz
-Art. 2.
-1 Die Standorte geschützter Pflanzen und die Nahrungsquellen, Brut- und
-Nistgelegenheiten geschützter Tiere, wie Tümpel, Sumpfgebiete, Riede,
-Hecken, Feldgehölze und Trockengebiete, die als Lebensräume von Pflanzen
-und Tieren dienen, sind in angemessenem Umkreis zu erhalten, soweit ohne
-solchen Schutz des Lebensraumes Gefahr des Aussterbens bestände und nicht
-andere schutzwürdige Interessen überwiegen.
+
+Die Standorte geschützter Pflanzen und die Nahrungsquellen, Brut- und Nistgelegenheiten geschützter Tiere, wie Tümpel, Sumpfgebiete, Riede, Hecken, Feldgehölze und Trockengebiete, die als Lebensräume von Pflanzen und Tieren dienen,
+sind in angemessenem Umkreis zu erhalten, soweit ohne solchen Schutz des
+Lebensraumes Gefahr des Aussterbens bestände und nicht andere schutzwürdige
+Interessen überwiegen.
+1
+
+Art. 3*
+
 b) Ausnahmebewilligungen
-Art. 3.
+
+Massnahmen, welche diese Lebensräume vermindern, beseitigen oder verschlechtern, sind nur mit Bewilligung des Amtes für Natur, Jagd und Fischerei zulässig.
 1
-Massnahmen, welche diese Lebensräume vermindern, beseitigen oder
-verschlechtern, sind nur mit Bewilligung des Planungsamtes10 zulässig.
+
+Das Amt für Natur, Jagd und Fischerei kann die Bewilligung mit der Verpflichtung verbinden, entweder Realersatz zu schaffen oder Institutionen, welche die
+Ersatzbeschaffung übernehmen und Gewähr für sachgemässe Ausführung bieten,
+mit einem angemessenen Beitrag zu unterstützen.
 2
-Das Planungsamt11 kann die Bewilligung mit der Verpflichtung verbinden,
-entweder Realersatz zu schaffen oder Institutionen, welche die
-Ersatzbeschaffung übernehmen und Gewähr für sachgemässe Ausführung
-bieten, mit einem angemessenen Beitrag zu unterstützen.
+
+5
+
+6
+
+7
+
+8
+9
+
+2
+
+BG betreffend die eidgenössische Oberaufsicht über die Forstpolizei vom 11. Oktober 1902,
+SR 921.0 (aufgehoben), nunmehr BG über den Wald (Waldgesetz) vom 4. Oktober 1991, SR
+921.0; eidgV betreffend die eidgenössische Oberaufsicht über die Forstpolizei vom 1. Oktober 1965, SR 921.01 (aufgehoben), nunmehr eidgV über den Wald (Waldverordnung) vom
+30. November 1992, SR 921.01; FoG, sGS 651.1; VV zum FoG, sGS 651.11.
+BG über Jagd und Vogelschutz vom 10. Juni 1925, SR 922.0 (aufgehoben), nunmehr BG über
+die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz) vom 20. Juni 1986,
+SR 922.0; eidgVV zum BG über Jagd und Vogelschutz vom 7. Juni 1971, SR 922.01 (aufgehoben), nunmehr eidgV über die Jagd und den Schutz wildlebender Säugetiere und Vögel
+(Jagdverordnung) vom 29. Februar 1988, SR 922.01; eidgV über die eidg Jagdbanngebiete,
+vom 30. September 1991, SR 922.31; JG, sGS 853.1; JV, sGS 853.11.
+BG über Jagd und Vogelschutz vom 10. Juni 1925, SR 922.0 (aufgehoben), nunmehr BG über
+die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz) vom 20. Juni 1986,
+SR 922.0; eidgVV zum BG über Jagd und Vogelschutz vom 7. Juni 1971, SR 922.01 (aufgehoben), nunmehr eidgV über die Jagd und den Schutz wildlebender Säugetiere und Vögel
+(Jagdverordnung) vom 29. Februar 1988, SR 922.01; eidgV über die eidg Jagdbanngebiete
+vom 30. September 1991, SR 922.31; JG, sGS 853.1; JV, sGS 853.11.
+Vgl. namentlich BG über die Fischerei vom 21. Juni 1991, SR 923.0; eidgV zum BG über die
+Fischerei vom 24. November 1993, SR 923.01; G über das Fischereiregal, sGS 854.1; FV, sGS
+854.11.
+Vgl. namentlich eidgV über Pflanzenschutz vom 5. März 1962, SR 916.20.
+
+671.1
+Art. 4*
+
 Verbot des Abbrennens
-Art. 4.12
+
+Das Abbrennen der Pflanzendecke ist verboten. Ausgenommen ist die Unkrautbekämpfung an Strassenrändern mit Abflammgeräten.
 1
-Das Abbrennen der Pflanzendecke ist verboten. Ausgenommen ist die
-Unkrautbekämpfung an Strassenrändern mit Abflammgeräten.13
+
+Das Amt für Natur, Jagd und Fischerei kann das Abbrennen der Pflanzendecke
+als Pflegemassnahme für schutzwürdige Biotope bewilligen.
 2
-Das Planungsamt14 kann das Abbrennen der Pflanzendecke als
-Pflegemassnahme für schutzwürdige Biotope bewilligen.15
+
+Art. 5*
+
 Sammeln von Pflanzen und Fangen von Tieren
-Art. 5.
-1 Das Sammeln wildwachsender Pflanzen und das Fangen freilebender Tiere
-zu Erwerbszwecken bedürfen der Bewilligung des Planungsamtes16.
-2 Das organisierte Sammeln oder Fangen sowie die Werbung dafür sind
-verboten.
+
+Das Sammeln wildwachsender Pflanzen und das Fangen freilebender Tiere zu Erwerbszwecken bedürfen der Bewilligung des Amtes für Natur, Jagd und Fischerei.
+1
+
+2
+
+Das organisierte Sammeln oder Fangen sowie die Werbung dafür sind verboten.
 
 II. Geschützte Pflanzen und Tiere
 1. Pflanzenschutz
+Art. 6
+
+(2.)
+(2.1.)
+
 Vollständiger Schutz
 
-Art. 6.
-1 Neben den durch die Bundesgesetzgebung über den Natur- und
-Heimatschutz unter Schutz gestellten Pflanzen17 dürfen in gleicher Weise
-wildwachsende Pflanzen folgender Arten weder gepflückt, ausgegraben,
-ausgerissen, weggeführt, feilgeboten, verkauft, gekauft noch vernichtet
-werden: Edelweiss (Leontopodium alpinum)
-2 Enziane:
+Neben den durch die Bundesgesetzgebung über den Natur- und Heimatschutz
+unter Schutz gestellten Pflanzen10 dürfen in gleicher Weise wildwachsende Pflanzen folgender Arten weder gepflückt, ausgegraben, ausgerissen, weggeführt, feilgeboten, verkauft, gekauft noch vernichtet werden: Edelweiss (Leontopodium alpinum)
+1
+
+2
+
+Enziane:
+
 Purpurenzian (Gentiana purpurea)
 Ungarischer Enzian (Gentiana pannonica)
-3 Lilien:
+3
+
+Lilien:
+
 Trichterlilie, Weisse Alpenlilie (Paradisia liliastrum)
 Gelbe Schwertlilie (Iris pseudacorus)
 Männertreu, rotes (Nigritella rubra)
 Rohrkolben, alle Arten (Typha-Arten)
 Seidelbast, alle Arten (Daphne-Arten)
-Beschränkter Schutz
-Art. 7.
-1 Von den wildwachsenden Pflanzen folgender Arten dürfen höchstens fünf
-Blütenstände gepflückt werden:
-2
-Akelei, beide gewöhnlichen Arten (Aquilegia vulgaris und atrata)
+
+10
+
+Siehe Anhang.
+
 3
+
+671.1
+Art. 7
+
+Beschränkter Schutz
+
+Von den wildwachsenden Pflanzen folgender Arten dürfen höchstens fünf Blütenstände gepflückt werden:
+1
+
+2
+
+Akelei, beide gewöhnlichen Arten (Aquilegia vulgaris und atrata)
+
+3
+
 Alpenrosen:
+
 Bewimperte Alpenrose (Rhododendron hirsutum)
 Rostblättrige Alpenrose (Rhododendron ferrugineum)
 Anemonen, «alte Mannen», «Speerchuz»:
 Alpenanemone (Pulsatilla alpina)
 Schwefelanemone (Pulsatilla sulfurea)
-Arnika (Arnica montana)
+Arnika (Arnica montana) Astern:
 4
+
 Astern:
+
 Alpenaster (Aster alpinus)
 Bergaster (Aster Amellus)
 Bergflockenblume (Centaurea montana)
 Cyclamen, Hasenöhrli, Alpenveilchen (Cyclamen europaeum)
-5 Enziane:
+5
+
+Enziane:
+
 beide stengellosen Arten (Gentiana Clusii, Gentiana Kochiana)
 Moorenzian (Swertia perennis)
-Federgras (Stipa pennata)
+Federgras (Stipa pennata) Glockenblumen:
 6
+
 Glockenblumen:
+
 Breitblättrige Glockenblume (Campanula latifolia)
 Mont-Cenis-Glockenblume (Campanula cenisia)
 Straussblütige Glockenblume (Campanula thyrsoides)
@@ -120,413 +215,662 @@ Leimkraut, stengelloses (Silene acaulis)
 Männertreu, schwarzes (Nigritella nigra)
 Maiglöcklein (Convallaria majalis)
 Märzenstern, gelbe Narzisse, Osterglocke (Narcissus Pseudonarcissus)
-7 Nelken:
+
+4
+
+671.1
+7
+
+Nelken:
+
 Steinnelke (Dianthus silvester)
 Prachtsnelke (Dianthus superbus)
 8
+
 Primeln, Schlüsselblumen:
+
 Felsaurikel, Flüeblüemli (Primula auricula)
-Gebirgsschlüsselblumen, alle violetten (Primula integrifolia, Primula hirsuta,
-Primula viscosa)
+Gebirgsschlüsselblumen, alle violetten (Primula integrifolia, Primula hirsuta, Primula viscosa)
 Stengellose Schlüsselblume (Primula Acaulis)
 Schneeglöcklein, beide Arten (Galanthus nivalis und Leucojum vernum)
 Sterndolde, beide Arten (Astrantia major, Astrantia minor)
-9 Das gleiche beschränkte Pflückverbot gilt für Kätzchenblütler (Weiden,
-Erlen, Haseln, Espen, Birken) während der Blütezeit und für die mit Früchten
-behangenen Zweige der Stechpalmen, Pfaffenhütchen und Eiben.
+Das gleiche beschränkte Pflückverbot gilt für Kätzchenblütler (Weiden, Erlen,
+Haseln, Espen, Birken) während der Blütezeit und für die mit Früchten behangenen Zweige der Stechpalmen, Pfaffenhütchen und Eiben.
+9
+
+Im übrigen gelten die Verbote gemäss Art. 6 auch für diese Pflanzenarten ohne
+Einschränkung.
 10
-Im übrigen gelten die Verbote gemäss Art. 6 auch für diese Pflanzenarten
-ohne Einschränkung.
+
+Art. 8*
+
 Sammeln von Pilzen
-Art. 8.18
+
+Die politische Gemeinde kann durch Schutzverordnung das Sammeln bestimmter oder aller Pilzarten auf dem Gemeindegebiet oder Teilen davon vorübergehend
+einschränken oder verbieten, wenn der Bestand dieser Arten gefährdet ist oder
+wenn dadurch natürliche Pflanzengesellschaften erheblich bedroht würden.
 1
-Die politische Gemeinde kann durch Schutzverordnung das Sammeln
-bestimmter oder aller Pilzarten auf dem Gemeindegebiet oder Teilen davon
-vorübergehend einschränken oder verbieten, wenn der Bestand dieser Arten
-gefährdet ist oder wenn dadurch natürliche Pflanzengesellschaften erheblich
-bedroht würden.
+
+Art. 9*
+
 Ausnahmen
 
-Art. 9.
-1 Das Planungsamt19 kann ausnahmsweise für bestimmte Gebiete den
-Pflanzenschutz erweitern oder einschränken.20
-2
-Es kann das Sammeln und Ausgraben geschützter Pflanzen zu
-wissenschaftlichen, zu Schul- oder zu Heilzwecken für bestimmte Gebiete
-gestatten, sofern der Fortbestand dieser Pflanzen in der betreffenden Gegend
-nicht gefährdet wird, sowie die Beseitigung von Schilf- oder Binsenbeständen
-bewilligen, wenn es das öffentliche Interesse erfordert.
+Das Amt für Natur, Jagd und Fischerei kann ausnahmsweise für bestimmte Gebiete den Pflanzenschutz erweitern oder einschränken. 11
+1
 
+Es kann das Sammeln und Ausgraben geschützter Pflanzen zu wissenschaftlichen,
+zu Schul- oder zu Heilzwecken für bestimmte Gebiete gestatten, sofern der Fortbestand dieser Pflanzen in der betreffenden Gegend nicht gefährdet wird, sowie die
+Beseitigung von Schilf- oder Binsenbeständen bewilligen, wenn es das öffentliche
+Interesse erfordert.
+2
+
+11
+
+Vgl. Art. 22 des BG über den Natur- und Heimatschutz vom 1. Juli 1966, SR 451.
+
+5
+
+671.1
 2. Tierschutz
+Art. 10
+
+(2.2.)
+
 Geschützte Tiere
-Art. 10.
+
+Neben den durch die Bundesgesetzgebung über den Natur- und Heimatschutz
+unter Schutz gestellten Tierarten 12 ist in gleicher Weise auch die Weinbergschnecke
+(Helix pomatia) geschützt.
 1
-Neben den durch die Bundesgesetzgebung über den Natur- und
-Heimatschutz unter Schutz gestellten Tierarten21 ist in gleicher Weise auch
-die Weinbergschnecke (Helix pomatia) geschützt.
+
+Art. 11*
+
 Ausnahmen
-Art. 11.
-1 Das Planungsamt22 kann das Fangen geschützter Tiere zu
-wissenschaftlichen und zu Lehrzwecken in einer bestimmten Gegend
-bewilligen, wenn dadurch der Bestand am Fangort nicht gefährdet wird.23
+
+Das Amt für Natur, Jagd und Fischerei kann das Fangen geschützter Tiere zu wissenschaftlichen und zu Lehrzwecken in einer bestimmten Gegend bewilligen,
+wenn dadurch der Bestand am Fangort nicht gefährdet wird.
+1
+
+Lehrkräften an öffentlichen und privaten Schulen ist für Forschungs- und Lehrzwecke das Fangen und Halten einer kleinen Zahl von geschützten, am Fangort
+nicht seltenen Tieren, die Entnahme einer geringen Menge von Frosch- und Krötenlaich sowie einzelner Kaulquappen ohne besondere Bewilligung gestattet. Das
+gleiche Recht steht Personen zu, die sonstwie naturkundliche Interessen geltend
+machen können.
 2
-Lehrkräften an öffentlichen und privaten Schulen ist für Forschungs- und
-Lehrzwecke das Fangen und Halten einer kleinen Zahl von geschützten, am
-Fangort nicht seltenen Tieren, die Entnahme einer geringen Menge von
-Frosch- und Krötenlaich sowie einzelner Kaulquappen ohne besondere
-Bewilligung gestattet. Das gleiche Recht steht Personen zu, die sonstwie
-naturkundliche Interessen geltend machen können.
+
+Die Erlaubnis gemäss Abs. 2 ist vom Amt für Natur, Jagd und Fischerei zu entziehen, wenn die Voraussetzungen nicht mehr erfüllt sind oder wenn die gefangenen
+Tiere trotz Mahnung unsachgemäss gehalten werden.
 3
-Die Erlaubnis gemäss Abs. 2 ist vom Planungsamt 24 zu entziehen, wenn die
-Voraussetzungen nicht mehr erfüllt sind oder wenn die gefangenen Tiere trotz
-Mahnung unsachgemäss gehalten werden.
 
 III. Schutzgebiete
-Arten
-Art. 12.
-1
-Genau umgrenzte Gebiete können als Pflanzen- oder Tierschutzgebiete
-erklärt werden.
-2
-Pflanzenschutzgebiete und Tierschutzgebiete können zu
-Naturschutzgebieten zusammengefasst werden.
-3 Schutzgebiete sind zu errichten, wo die Schutzbestimmungen des ersten und
-des zweiten Abschnittes dieser Verordnung nicht genügen, um der
-Gefährdung von geschützten Pflanzen oder Tieren wirksam entgegenzutreten.
-Pflanzenschutzgebiete
-Art. 13.
-1
-In Pflanzenschutzgebieten kann das Ausreissen, Ausgraben und Pflücken
-der wildwachsenden Pflanzen aller Arten verboten werden. Ferner können
-alle Massnahmen, welche die Pflanzenbestände in ihrer Art und
-Zusammensetzung gefährden, wie z. B. das Entwässern oder Düngen, die
-Änderung der Bewirtschaftungsart, das Verwenden von Bioziden, das
-Aufschütten und das Ausgraben, verboten werden.
-Tierschutzgebiete
-Art. 14.
-1
-In Tierschutzgebieten kann das Stören, Fangen und Töten der freilebenden
-Tiere aller oder bestimmter Arten sowie das Beschädigen, Zerstören und
-Wegnehmen ihrer Eier, Larven, Puppen, Nester und Brutstätten verboten
-werden.
-Zuständigkeit
-Art. 15.25
-1
-Die Errichtung von Schutzgebieten ist Sache der politischen Gemeinde.
-2
-Wenn das Schutzgebiet auf dem Gebiet mehrerer Gemeinden liegt und diese
-sich nicht innert angemessener Frist auf ein gemeinsames Vorgehen einigen
-können, oder wenn die politische Gemeinde bei botanisch besonders
-wertvoller gefährdeter Vegetation beziehungsweise bei vom Aussterben
-bedrohten geschützten Tierarten von ihrer Befugnis nicht Gebrauch macht,
-ordnet der Regierungsrat die Schutzmassnahmen an.
-Schutzverordnung
+Art. 12
 
-a) Inhalt
-Art. 16.
+(3.)
+
+Arten
+
+Genau umgrenzte Gebiete können als Pflanzen- oder Tierschutzgebiete erklärt
+werden.
 1
-Die Behörde, die ein Schutzgebiet errichtet, erlässt darüber eine
-Schutzverordnung im Sinn von Art. 99 des Baugesetzes26.
+
+Pflanzenschutzgebiete und Tierschutzgebiete können zu Naturschutzgebieten zusammengefasst werden.
 2
-Die Schutzverordnung regelt die Umgrenzung des Schutzgebietes, Art und
-Gegenstand des Schutzes sowie die Folgen von Widerhandlungen.
-b) Verfahren
-Art. 17.
-1
-Das Verfahren beim Erlass von Schutzverordnungen richtet sich
-sachgemäss nach Art. 29 bis 33 beziehungsweise Art. 101 Abs. 3 des
-Baugesetzes27.
-2 Beeinträchtigt die Errichtung des Schutzgebietes die fischereiliche Nutzung,
-so bedarf die Schutzverordnung überdies der Genehmigung des
-Finanzdepartementes.28
-Bekanntmachung
-Art. 18.
-1
-Die Schutzverordnung ist mit einer orientierenden Kartenskizze an den
-wichtigsten Zugängen zum Schutzgebiet auszugsweise anzuschlagen.
-2
-Über die Notwendigkeit allfälliger weiterer Vorkehren wie Markierungen
-des Schutzgebietes an zusätzlichen Stellen entscheidet die Behörde, die das
-Schutzgebiet errichtet.
-Vollzug, Kosten und Kostenverteilung
-Art. 19.
-1
-Das Anschlagen der Schutzverordnung sowie das Anbringen, der Unterhalt
-und die Kontrolle der Markierungen obliegen in der Regel dem Gemeinderat.
-2
-Wird ein Schutzgebiet im Bereich von Grundeigentum einer Ortsgemeinde
-oder ortsbürgerlichen Korporation errichtet, kann diese angemessen zur
-Kostenbeteiligung herangezogen werden.
+
+Schutzgebiete sind zu errichten, wo die Schutzbestimmungen des ersten und des
+zweiten Abschnittes dieser Verordnung nicht genügen, um der Gefährdung von
+geschützten Pflanzen oder Tieren wirksam entgegenzutreten.
 3
-Für Schutzgebiete im Bereich von Seil- und Sesselbahnen oder von
-Güterstrassen können die Kosten durch Konzessionsbestimmungen oder
-Subventionsauflagen den Unternehmungen überbunden werden.
+
+12
+
+6
+
+Siehe Anhang.
+
+671.1
+Art. 13
+
+Pflanzenschutzgebiete
+
+In Pflanzenschutzgebieten kann das Ausreissen, Ausgraben und Pflücken der
+wildwachsenden Pflanzen aller Arten verboten werden. Ferner können alle Massnahmen, welche die Pflanzenbestände in ihrer Art und Zusammensetzung gefährden, wie z. B. das Entwässern oder Düngen, die Änderung der Bewirtschaftungsart, das Verwenden von Bioziden, das Aufschütten und das Ausgraben, verboten
+werden.
+1
+
+Art. 14
+
+Tierschutzgebiete
+
+In Tierschutzgebieten kann das Stören, Fangen und Töten der freilebenden Tiere
+aller oder bestimmter Arten sowie das Beschädigen, Zerstören und Wegnehmen
+ihrer Eier, Larven, Puppen, Nester und Brutstätten verboten werden.
+1
+
+Art. 15*
+1
+
+Zuständigkeit
+
+Die Errichtung von Schutzgebieten ist Sache der politischen Gemeinde.
+
+Wenn das Schutzgebiet auf dem Gebiet mehrerer Gemeinden liegt und diese sich
+nicht innert angemessener Frist auf ein gemeinsames Vorgehen einigen können,
+oder wenn die politische Gemeinde bei botanisch besonders wertvoller gefährdeter
+Vegetation beziehungsweise bei vom Aussterben bedrohten geschützten Tierarten
+von ihrer Befugnis nicht Gebrauch macht, ordnet der Regierungsrat die Schutzmassnahmen an.
+2
+
+Art. 16
+
+Schutzverordnung
+a) Inhalt
+
+Die Behörde, die ein Schutzgebiet errichtet, erlässt darüber eine Schutzverordnung im Sinn von Art. 99 des Baugesetzes.13
+1
+
+Die Schutzverordnung regelt die Umgrenzung des Schutzgebietes, Art und Gegenstand des Schutzes sowie die Folgen von Widerhandlungen.
+2
+
+Art. 17*
+
+b) Verfahren
+
+Das Verfahren beim Erlass von Schutzverordnungen richtet sich sachgemäss nach
+Art. 29 bis 33 beziehungsweise Art. 101 Abs. 3 des Baugesetzes.14
+1
+
+Beeinträchtigt die Errichtung des Schutzgebietes die fischereiliche Nutzung, so
+bedarf die Schutzverordnung überdies der Genehmigung des Volkswirtschaftsdepartementes.
+2
+
+13
+14
+
+sGS 731.1.
+sGS 731.1.
+
+7
+
+671.1
+Art. 18
+
+Bekanntmachung
+
+Die Schutzverordnung ist mit einer orientierenden Kartenskizze an den wichtigsten Zugängen zum Schutzgebiet auszugsweise anzuschlagen.
+1
+
+Über die Notwendigkeit allfälliger weiterer Vorkehren wie Markierungen des
+Schutzgebietes an zusätzlichen Stellen entscheidet die Behörde, die das Schutzgebiet errichtet.
+2
+
+Art. 19
+
+Vollzug, Kosten und Kostenverteilung
+
+Das Anschlagen der Schutzverordnung sowie das Anbringen, der Unterhalt und
+die Kontrolle der Markierungen obliegen in der Regel dem Gemeinderat.
+1
+
+Wird ein Schutzgebiet im Bereich von Grundeigentum einer Ortsgemeinde oder
+ortsbürgerlichen Korporation errichtet, kann diese angemessen zur Kostenbeteiligung herangezogen werden.
+2
+
+Für Schutzgebiete im Bereich von Seil- und Sesselbahnen oder von Güterstrassen
+können die Kosten durch Konzessionsbestimmungen oder Subventionsauflagen
+den Unternehmungen überbunden werden.
+3
+
+Streitigkeiten unter Gemeinden über die Höhe ihrer Kostenanteile für Schutzgebiete entscheidet der Regierungsrat.
 4
-Streitigkeiten unter Gemeinden über die Höhe ihrer Kostenanteile für
-Schutzgebiete entscheidet der Regierungsrat.
 
 IV. Vollzug
-Planungsamt29
-Art. 20.
-1 Der Vollzug obliegt, soweit diese Verordnung keine andere Behörde als
-zuständig erklärt, dem Planungsamt30.
+Art. 20*
+
+(4.)
+
+Amt für Natur, Jagd und Fischerei
+
+Der Vollzug obliegt, soweit diese Verordnung keine andere Behörde als zuständig
+erklärt, dem Amt für Natur, Jagd und Fischerei.
+1
+
+Das Amt für Natur, Jagd und Fischerei ist zuständige kantonale Behörde im Sinn
+der Vorschriften des Bundes über den Schutz wildwachsender Pflanzen und freilebender Tiere.
 2
-Das Planungsamt31 ist zuständige kantonale Behörde im Sinn der
-Vorschriften des Bundes über den Schutz wildwachsender Pflanzen und
-freilebender Tiere.
+
+Art. 21
+
 Naturschutzvereinigungen
-Art. 21.
-1
+
 In wichtigen Fragen des Schutzes wildwachsender Pflanzen und freilebender
-Tiere werden auch Vereinigungen angehört, die sich in ideeller Weise dem
-Naturschutz widmen.
+Tiere werden auch Vereinigungen angehört, die sich in ideeller Weise dem Naturschutz widmen.
+1
+
+8
+
+671.1
+Art. 22*
+
 Orientierung der Öffentlichkeit
-Art. 22.32
+
+Das Amt für Natur, Jagd und Fischerei sorgt im Zusammenwirken mit der politischen Gemeinde und den interessierten Kreisen dafür, dass die Vorschriften über
+den Schutz wild wachsender Pflanzen und frei lebender Tiere der Öffentlichkeit
+bekannt werden.
 1
-Das Planungsamt sorgt im Zusammenwirken mit der politischen Gemeinde
-und den interessierten Kreisen dafür, dass die Vorschriften über den Schutz
-wild wachsender Pflanzen und frei lebender Tiere der Öffentlichkeit bekannt
-werden.
+
+Art. 23*
+1
+
 Aufsichtsorgane
-Art. 23.33
-1
-Die politische Gemeinde wacht darüber, dass diese Verordnung eingehalten
-wird.
-2 Das Planungsamt bezeichnet freiwillige Pflanzen- oder Tierschutzaufseher
-und versieht sie mit den nötigen Ausweisen.
+
+Die politische Gemeinde wacht darüber, dass diese Verordnung eingehalten wird.
+
+Das Amt für Natur, Jagd und Fischerei bezeichnet freiwillige Pflanzen- oder Tierschutzaufseher und versieht sie mit den nötigen Ausweisen.
+2
+
+Die politische Gemeinde bezeichnet die für Überwachung der Schutzgebiete zuständigen Aufseher und gibt ihnen die erforderlichen Ausweise ab.
 3
-Die politische Gemeinde bezeichnet die für Überwachung der Schutzgebiete
-zuständigen Aufseher und gibt ihnen die erforderlichen Ausweise ab.
 
 V. Übertretungen
+Art. 24
+
+(5.)
+
 Anzeigen
-Art. 24.
+
+Die Polizeiorgane, das Forstpersonal, die Wildhüter, die Jagd- und die Fischereiaufseher sowie die freiwilligen Pflanzen- oder Tierschutzaufseher haben Übertretungen der Vorschriften über den Schutz wildwachsender Pflanzen und freilebender Tiere anzuzeigen.
 1
-Die Polizeiorgane, das Forstpersonal, die Wildhüter, die Jagd- und die
-Fischereiaufseher sowie die freiwilligen Pflanzen- oder Tierschutzaufseher
-haben Übertretungen der Vorschriften über den Schutz wildwachsender
-Pflanzen und freilebender Tiere anzuzeigen.
+
+Art. 25*
+
 Strafen
-Art. 25.34
-1
+
 Mit Busse wird bestraft, wer:
-a) ohne Bewilligung der zuständigen Behörde geschützte Pflanzen oder
-geschützte Pilze pflückt, ausgräbt, ausreisst, wegführt, feilbietet, verkauft,
-kauft oder vernichtet;
-b) Weinbergschnecken mutwillig tötet oder zum Zweck des Genusses oder
-des Erwerbs fängt;
-c) an Orten mit Vorkommen geschützter Pflanzen oder Tiere ohne
-Bewilligung ihren Lebensraum zerstört oder beeinträchtigt;
-d) den in Pflanzenschutzgebieten, Tierschutzgebieten oder in
-zusammengefassten Naturschutzgebieten geltenden besonderen
-Schutzvorschriften zuwiderhandelt;
-e) eine Pflanzendecke ohne Bewilligung abbrennt. Vorbehalten bleibt die
-Unkrautbekämpfung an Strassenrändern mit Abflammgeräten.
-2
-In leichten Fällen kann eine Verwarnung ausgesprochen werden.
-3
-Die Bestrafung nach Bundesrecht bei Verletzung von eidgenössischen
-Vorschriften und darauf gestützten Verfügungen bleibt vorbehalten.
-Wiederherstellung des früheren Zustandes
-Art. 26.
-1 Unabhängig von der Bestrafung kann das Planungsamt 35 die
-Wiederherstellung des früheren Zustandes verlangen und im
-Widersetzungsfalle die notwendigen Massnahmen auf Kosten des
-Zuwiderhandelnden durchführen lassen.
-Kontrolle, Beschlagnahme
-Art. 27.
+a) ohne Bewilligung der zuständigen Behörde geschützte Pflanzen oder geschützte Pilze pflückt, ausgräbt, ausreisst, wegführt, feilbietet, verkauft, kauft
+oder vernichtet;
+b) Weinbergschnecken mutwillig tötet oder zum Zweck des Genusses oder des
+Erwerbs fängt;
+c) an Orten mit Vorkommen geschützter Pflanzen oder Tiere ohne Bewilligung
+ihren Lebensraum zerstört oder beeinträchtigt;
+d) den in Pflanzenschutzgebieten, Tierschutzgebieten oder in zusammengefassten Naturschutzgebieten geltenden besonderen Schutzvorschriften zuwiderhandelt;
+e) eine Pflanzendecke ohne Bewilligung abbrennt. Vorbehalten bleibt die Unkrautbekämpfung an Strassenrändern mit Abflammgeräten.
 1
-Die gemäss Art. 24 dieser Verordnung zur Anzeige verpflichteten Organe
-sind berechtigt, sich von verdächtigen Personen den Inhalt ihrer Fahrzeuge,
-Rucksäcke und Taschen vorzeigen zu lassen.
+
 2
-Sie haben widerrechtlich angeeignete oder feilgebotene Pflanzen und Pilze
-beziehungsweise widerrechtlich angeeignete oder gehaltene Tiere zu
-beschlagnahmen.
-3 Der Untersuchungsbeamte bestimmt, was mit den beschlagnahmten
-Pflanzen, Pilzen und Tieren zu geschehen hat. Vorbehalten bleibt die
-Einziehung.36
+
+In leichten Fällen kann eine Verwarnung ausgesprochen werden.
+
+Die Bestrafung nach Bundesrecht bei Verletzung von eidgenössischen Vorschriften und darauf gestützten Verfügungen bleibt vorbehalten.
+3
+
+9
+
+671.1
+Art. 26*
+
+Wiederherstellung des früheren Zustandes
+
+Unabhängig von der Bestrafung kann das Amt für Natur, Jagd und Fischerei die
+Wiederherstellung des früheren Zustandes verlangen und im Widersetzungsfalle
+die notwendigen Massnahmen auf Kosten des Zuwiderhandelnden durchführen
+lassen.
+1
+
+Art. 27
+
+Kontrolle, Beschlagnahme
+
+Die gemäss Art. 24 dieser Verordnung zur Anzeige verpflichteten Organe sind
+berechtigt, sich von verdächtigen Personen den Inhalt ihrer Fahrzeuge, Rucksäcke
+und Taschen vorzeigen zu lassen.
+1
+
+Sie haben widerrechtlich angeeignete oder feilgebotene Pflanzen und Pilze beziehungsweise widerrechtlich angeeignete oder gehaltene Tiere zu beschlagnahmen.
+2
+
+Der Untersuchungsbeamte bestimmt, was mit den beschlagnahmten Pflanzen,
+Pilzen und Tieren zu geschehen hat. Vorbehalten bleibt die Einziehung. 15
+3
 
 VI. Schluss- und Übergangsbestimmungen
+Art. 28
+
+(6.)
+
 Schutzgebiete alten Rechts
-Art. 28.
+
+Die gestützt auf das bisherige Recht vom Regierungsrat errichteten Schutzgebiete
+bleiben bestehen.
 1
-Die gestützt auf das bisherige Recht vom Regierungsrat errichteten
-Schutzgebiete bleiben bestehen.
+
+Bei Änderung der Verhältnisse erlässt die nach neuem Recht zuständige Behörde
+die erforderliche Schutzverordnung und gibt dem Regierungsrat davon Kenntnis.
 2
-Bei Änderung der Verhältnisse erlässt die nach neuem Recht zuständige
-Behörde die erforderliche Schutzverordnung und gibt dem Regierungsrat
-davon Kenntnis.
+
+Art. 29
+
 Aufhebung bisherigen Rechts
-Art. 29.
+
+Die Verordnung über den Schutz wildwachsender Pflanzen vom 25. April 196116
+und die Verordnung über den Schutz der freilebenden Tiere vom 9. Juni 197017
+werden aufgehoben.
 1
-Die Verordnung über den Schutz wildwachsender Pflanzen vom 25. April
-196137 und die Verordnung über den Schutz der freilebenden Tiere vom 9.
-Juni 197038 werden aufgehoben.
+
+Art. 30
+1
+
 Vollzugsbeginn
-Art. 30.
-1
+
 Diese Verordnung wird ab 1. Oktober 1975 angewendet.
+
+Vor dem Vollzugsbeginn dieser Verordnung beim Regierungsrat anhängige Gesuche um Erklärung zum Schutzgebiet werden nach altem Recht behandelt.
 2
-Vor dem Vollzugsbeginn dieser Verordnung beim Regierungsrat anhängige
-Gesuche um Erklärung zum Schutzgebiet werden nach altem Recht
-behandelt.
 
-Schlussbestimmungen des Nachtrags vom 29. Mai 198439
-II.
-1. Das Geschäftsreglement des Regierungsrates und der Staatskanzlei vom 7.
-Dezember 195140 wird wie folgt geändert:
+15
+16
+17
 
-Art. 21 lit. c bis.
-1
-In den Geschäftskreis des Volkswirtschaftsdepartementes
-fallen:
-cbis)Tierschutz
-Art. 25 lit. a ter.
-1 In den Geschäftskreis des Baudepartementes fallen:
-ater)Natur- und Landschaftsschutz;
-2. Die Regierungsratsbeschlüsse über das Naturschutzgebiet Thurau bei Wil
-vom 25. Mai 197041, über das Pflanzenschutzgebiet Hoher KastenKamor-Schwämme-Chienberg vom 2. Juli 1974 42 und über das
-Naturschutzgebiet Dürrenmoos in Hemberg und St.Peterzell vom 5.
-November 197443 werden wie folgt geändert:
+10
 
-In Art. 1, 3 und 5 wird die Bezeichnung «Volkswirtschaftsdepartement»
-ersetzt durch «Baudepartement».
-3. Der Regierungsratsbeschluss über das Naturschutzgebiet Fleuben in
-Altstätten vom 13. Juli 197144 wird wie folgt geändert:
+Vgl. Art. 58 des Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937, SR 311.0.
+nGS 2, 62.
+nGS 7, 111.
 
-In Art. 1 und 3 wird die Bezeichnung «Volkswirtschaftsdepartement» ersetzt
-durch «Baudepartement».
+671.1
 
+* Änderungstabelle - Nach Bestimmung
+Bestimmung
+Erlass
+Art. 3
+Art. 4
+Art. 5
+Art. 8
+Art. 9
+Art. 11
+Art. 15
+Art. 17
+Art. 20
+Art. 22
+Art. 23
+Art. 25
+Art. 26
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+10-63
+42–101
+42–101
+42–101
+36–30
+42–101
+42–101
+36–30
+42–101
+42–101
+42–101
+42–101
+42–32
+42–101
+
+Erlassdatum
+17.06.1975
+30.10.2007
+30.10.2007
+30.10.2007
+05.12.2000
+30.10.2007
+30.10.2007
+05.12.2000
+30.10.2007
+30.10.2007
+30.10.2007
+30.10.2007
+12.12.2006
+30.10.2007
+
+Vollzugsbeginn
+01.10.1975
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+10-63
+36–30
+36–30
+42–32
+42–101
+42–101
+42–101
+42–101
+42–101
+42–101
+42–101
+42–101
+42–101
+42–101
+
+* Änderungstabelle - Nach Erlassdatum
+Erlassdatum
+17.06.1975
+05.12.2000
+05.12.2000
+12.12.2006
+30.10.2007
+30.10.2007
+30.10.2007
+30.10.2007
+30.10.2007
+30.10.2007
+30.10.2007
+30.10.2007
+30.10.2007
+30.10.2007
+
+Vollzugsbeginn
+01.10.1975
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+
+Bestimmung
+Erlass
+Art. 8
+Art. 15
+Art. 25
+Art. 3
+Art. 4
+Art. 5
+Art. 9
+Art. 11
+Art. 17
+Art. 20
+Art. 22
+Art. 23
+Art. 26
+
+11
+
+671.1
 Anhang
+
 Geschützte Pflanzen und Tiere
 gemäss den Vorschriften über den Naturschutz
 
 I. Geschützte Pflanzen
 A. Nach Bundesrecht
-1. Gemäss Art. 21 des Bundesgesetzes über den Natur- und Heimatschutz vom 1. Juli
-196645:
-Die Ufervegetation (wie Schilf- und Binsenbestände usw.) der öffentlichen
-Gewässer.
-2. Gemäss Art. 23 der eidgenössischen Vollziehungsverordnung zum Bundesgesetz
-über den Natur- und Heimatschutz vom 27. Dezember 196646:
+1.	Gemäss Art. 21 des Bundesgesetzes über den Natur- und Heimatschutz vom
+1. Juli 19661:
+	Die Ufervegetation (wie Schilf- und Binsenbestände usw.) der öffentlichen Gewässer.
+2.	Gemäss Art. 23 der eidgenössischen Vollziehungsverordnung zum Bundesgesetz
+über den Natur- und Heimatschutz vom 27. Dezember 19662:
 Hirschzunge
-Borstiger Streifenfarn
-Braunscher Streifenfarn
-Frauenhaar
-Straussfarn
-Meerträubchen
-Monte-Baldo-Segge
-Drachenwurz
-Affodill
-Türkenbund
-Feuerlilie, beide Unterarten
-Schachblume
-Tulpe, alle Arten
-Hundszahn
-Sommer-Knotenblume
-Sibirische Schwertlilie
-Gladiole, alle Arten
-
 (Phyllitis Scolopendrium)
+Borstiger Streifenfarn
 (Polystichum setiforum)
+Braunscher Streifenfarn
 (Polystichum Braunii)
+Frauenhaar
 (Adiantum Capillus-Veneris)
+Straussfarn
 (Matteuccia Struthiopteris)
+Meerträubchen
 (Ephedra helvetica)
+Monte-Baldo-Segge
 (Carex baldensis)
+Drachenwurz
 (Calla palustris)
+Affodill
 (Asphodelus albus)
+Türkenbund
 (Lilium Martagon)
+Feuerlilie, beide Unterarten
 (Lilium bulbiferum)
+Schachblume
 (Fritillaria Melegris)
+Tulpe, alle Arten
 (Tulipa, alle Arten)
+Hundszahn
 (Erythronium Dens-canis)
+Sommer-Knotenblume
 (Leucoium aestivum)
+Sibirische Schwertlilie
 (Iris sibirica)
+Gladiole, alle Arten
 (Gladiolus, alle Arten)
-
 Knabenkräuter einschliesslich
-Frauenschuh
-ausgenommen:
-männliches Knabenkraut
-geflecktes Knabenkraut
-breitblättriges Knabenkraut
-Männertreu, schwarzes
-Mücken-Nacktdrüse
-
+		 Frauenschuh
 (Orchidaceae, Cypripedium calceolus)
-
-Kranzrade
-Gletschernelke
-Grenobler Nelke
-Seerose
-Teichrose, alle Arten
-Pfingstrose
-Alpenakelei
-Hoher Rittersporn
-Hügelanemone
-Küchenschelle
-Adonis
-Alpenmohn
-Rhätischer Alpenmohn
-Gelbe Hauswurz
-
-(Lychnis Coronaria)
-(Dianthus glacialis)
-(Dianthus gratianopolitanus)
-(Nymphaea alba)
-(Nuphar, alle Arten)
-(Paeonia officinalis)
-(Aquilegia alpina)
-(Delphinium elatum)
-(Anemone silvestris)
-(Pulsatilla vulgaris)
-(Adonis vernalis)
-(Papaver alpinum)
-(Papaver aurantiacum)
-(Sempervivum Wulfeni und
-Sempervivum grandiflorum)
-(Dictamnus albus)
-(Daphne Cneorum)
-(Daphne alpina)
-(Eryngium alpinum)
-(Androsace, alle Arten)
-(Armeria, alle Arten)
-(Eritrychium nanum)
-(Dracocephalum, beide Arten)
-(Artemisia, alle kleinen alpinen Arten)
-
-Diptam
-Flühröschen
-Alpen-Seidelbast
-Alpenmannstreu
-Mannsschild, alle Arten
-Grasnelke, alle Arten
-Himmelsherold
-Drachenkopf, beide Arten
-Edelrauten, alle kleinen alpinen Arten
-
+		ausgenommen:
+		 männliches Knabenkraut
 (Orchis mascula)
+		 geflecktes Knabenkraut
 (Orchis masculata)
+		 breitblättriges Knabenkraut
 (Orchis latifolia)
+		 Männertreu, schwarzes
 (Nigritella nigra)
+		Mücken-Nacktdrüse
 (Gymnadenia conopea)
+Kranzrade
+(Lychnis Coronaria)
+1
+2
 
+SR 451.
+SR 451.1.
+
+671.1
+Gletschernelke
+(Dianthus glacialis)
+Grenobler Nelke
+(Dianthus gratianopolitanus)
+Seerose
+(Nymphaea alba)
+Teichrose, alle Arten
+(Nuphar, alle Arten)
+Pfingstrose
+(Paeonia officinalis)
+Alpenakelei
+(Aquilegia alpina)
+Hoher Rittersporn
+(Delphinium elatum)
+Hügelanemone
+(Anemone silvestris)
+Küchenschelle
+(Pulsatilla vulgaris)
+Adonis
+(Adonis vernalis)
+Alpenmohn
+(Papaver alpinum)
+Rhätischer Alpenmohn
+(Papaver aurantiacum)
+Gelbe Hauswurz
+(Sempervivum Wulfeni und Semper
+				vivum grandiflorum)
+Diptam
+(Dictamnus albus)
+Flühröschen
+(Daphne Cneorum)
+Alpen-Seidelbast
+(Daphne alpina)
+Alpenmannstreu
+(Eryngium alpinum)
+Mannsschild, alle Arten
+(Androsace, alle Arten)
+Grasnelke, alle Arten
+(Armeria, alle Arten)
+Himmelsherold
+(Eritrychium nanum)
+Drachenkopf, beide Arten
+(Dracocephalum, beide Arten)
+Edelrauten, alle kleinen alpinen
+(Artemisia, alle kleinen alpinen
+		Arten 		Arten)
 B. Nach st.gallischem Recht
-Gemäss Art. 6 und 7 der Naturschutzverordnung vom 17. Juni 197547:
+Gemäss Art. 6 und 7 der Naturschutzverordnung vom 17. Juni 19751:
 a) vollständiger Schutz wie gemäss Bundesgesetzgebung:
 Edelweiss
 (Leontopodium alpinum)
 Enziane:
-Purpurenzian
+		Purpurenzian
 (Gentiana purpurea)
-Ungarischer Enzian
+		 Ungarischer Enzian
 (Gentiana pannonica)
 Lilien:
-Trichterlilie, Weisse Alpenlilie
+		 Trichterlilie, Weisse Alpenlilie
 (Paradisia liliastrum)
-Gelbe Schwertlilie
+		 Gelbe Schwertlilie
 (Iris pseudacorus)
 Männertreu, rotes
 (Nigritella rubra)
@@ -534,43 +878,49 @@ Rohrkolben, alle Arten
 (Typha-Arten)
 Seidelbast, alle Arten
 (Daphne-Arten)
+
+1
+
+sGS 671.1.
+
+671.1
 b) beschränkter Schutz (Pflücken bis zu fünf Blütenständen gestattet):
-Akelei, beide gewöhnlichen Arten
-(Aquilegia vulgaris und atrata)
+Akelei, beide gewöhnlichen Arten (Aquilegia vulgaris und atrata)
 Alpenrosen:
-Bewimperte Alpenrose
+		Bewimperte Alpenrose
 (Rhododendron hirsutum)
-Rostblättrige Alpenrose
+		Rostblättrige Alpenrose
 (Rhododendron ferrugineum)
 Anemonen, «alte Mannen», «Speerchuz»:
-Alpenanemone
+		Alpenanemone
 (Pulsatilla alpina)
-Schwefelanemone
+		Schwefelanemone
 (Pulsatilla sulfurea)
 Arnika
 (Arnica montana)
 Astern:
-Alpenaster
+		Alpenaster
 (Aster alpinus)
-Bergaster
+		Bergaster
 (Aster Amellus)
 Bergflockenblume
 (Centaurea montana)
-Cyclamen, Hasenöhrli, Alpenveilchen
+Cyclamen, Hasenöhrli,
+		Alpenveilchen
 (Cyclamen europaeum)
 Enziane:
-beide stengellosen Arten
+		 beide stengellosen Arten
 (Gentiana Clusii, Gentiana Kochiana)
 Moorenzian
 (Swertia perennis)
 Federgras
 (Stipa pennata)
 Glockenblumen:
-Breitblättrige Glockenblume
+		 Breitblättrige Glockenblume
 (Campanula latifolia)
-Mont-Cenis-Glockenblume
+		Mont-Cenis-Glockenblume
 (Campanula cenisia)
-Straussblütige Glockenblume
+		 Straussblütige Glockenblume
 (Campanula thyrsoides)
 Leimkraut, stengelloses
 (Silene acaulis)
@@ -578,153 +928,57 @@ Männertreu, schwarzes
 (Nigritella nigra)
 Maiglöcklein
 (Convallaria majalis)
-
-Märzenstern, Gelbe Narzisse, Osterglocke (Narcissus Pseudonarcissus)
+Märzenstern, Gelbe Narzisse,
+		Osterglocke
+(Narcissus Pseudonarcissus)
 Prachtsnelke
 (Dianthus superbus)
 Primeln, Schlüsselblumen:
-Felsaurikel, Flüeblüemli
+		 Felsaurikel, Flüeblüemli
 (Primula auricula)
-Gebirgsschlüsselblumen, alle violetten
+		 Gebirgsschlüsselblumen,
 (Primula integrifolia, Primula hirsuta,
-Stengellose Schlüsselblume
+			alle violetten
 Primula viscosa)
+		Stengellose Schlüsselblume
 (Primula Acaulis)
 Schneeglöcklein, beide Arten
-
-(Galanthus nivalis und Leucojum
-vernum)
+(Galanthus nivalis und Leucojum vernum)
 Sterndolde, beide Arten
 (Astrantia major, Astrantia minor)
 Steinnelke
 (Dianthus silvester)
 Kätzchenblütler (Weiden, Erlen, Haseln, Espen, Birken) während der Blütezeit;
-mit Früchten behangene Zweige der Stechpalme, Pfaffenhütchen und Eiben.
+		 mit Früchten behangene Zweige der Stechpalme, Pfaffenhütchen und Eiben.
+
+671.1
 
 II. Geschützte Tiere
 A. Nach Bundesrecht
 Gemäss Art. 24 Abs. 1 der eidgenössischen Vollziehungsverordnung zum Bundesgesetz
-über den Natur- und Heimatschutz vom 27. Dezember 196648;
+über den Natur- und Heimatschutz vom 27. Dezember 19661;
 a) Fledermäuse
-b) Kriechtiere (Schlangen, Eidechsen,
-Blindschleichen)
-c) Lurche (Frösche, Unken, Kröten,
-Salamander und Molche)
-d) Rote Waldameise (Gruppe)
-
 (Chiroptera)
+b) Kriechtiere (Schlangen,
+		Eidechsen, Blindschleichen)
 (Reptilia)
+c) Lurche (Frösche, Unken, Kröten,
+		 Salamander und Molche)
 (Amphibia)
+d) Rote Waldameise (Gruppe)
 (Formica rufa)
-
 B. Nach st.gallischem Recht
-Gemäss Art. 10 der Naturschutzverordnung vom 17. Juni 197549:
+Gemäss Art. 10 der Naturschutzverordnung vom 17. Juni 19752:
 Weinbergschnecken
 (Helix pomatia)
-Der Schutz freilebender Tiere nach andern Vorschriften, namentlich nach der
-Gesetzgebung über Jagd50, Vogelschutz51 und Fischerei 52 bleibt vorbehalten.
+Der Schutz frei lebender Tiere nach andern Vorschriften, namentlich nach der Gesetzgebung über Jagd3, Vogelschutz3 und Fischerei4 bleibt vorbehalten.
 
-1 nGS 10-63. In Vollzug ab 1. Oktober 1975. Geändert durch Art. 60 FV
-vom 11. November 1980, nGS 15-78 (sGS 854.11); Nachtrag vom 29. Mai
-1984, nGS 19-42; II. Nachtrag vom 16. Dezember 1986, nGS 22-16; III.
-Nachtrag vom 9. Februar 1988, nGS 23-25; Abschnitt II Ziff. 33 des VII.
-Nachtrags zur EDBO-MS vom 15. Januar 1996, 31-31 (sGS 143.4);
-Abschnitt II Ziff. 13 des III. Nachtrags zur Haushaltverordnung vom
-5. Dezember 2000, nGS 36-30 (sGS 151.53); Abschnittt II Ziff. 2 des III.
-Nachtrags zur StPV vom 12. Dezember 2006, nGS 42-32 (sGS 962.11).
-2 SR 451.
-3 Aufgehoben, siehe nunmehr eidgV über den Natur- und Heimatschutz vom
-16. Januar 1991, SR 451.1.
-4 sGS 911.1.
-5 BG betreffend die eidgenössische Oberaufsicht über die Forstpolizei vom
-11. Oktober 1902, SR 921.0 (aufgehoben), nunmehr BG über den Wald
-(Waldgesetz) vom 4. Oktober 1991, SR 921.0; eidgV betreffend die
-eidgenössische Oberaufsicht über die Forstpolizei vom 1. Oktober 1965, SR
-921.01 (aufgehoben), nunmehr eidgV über den Wald (Waldverordnung) vom
-30. November 1992, SR 921.01; FoG, sGS 651.1; VV zum FoG, sGS 651.11.
-6 BG über Jagd und Vogelschutz vom 10. Juni 1925, SR 922.0
-(aufgehoben), nunmehr BG über die Jagd und den Schutz wildlebender
-Säugetiere und Vögel (Jagdgesetz) vom 20. Juni 1986, SR 922.0; eidgVV
-zum BG über Jagd und Vogelschutz vom 7. Juni 1971, SR 922.01
-(aufgehoben), nunmehr eidgV über die Jagd und den Schutz wildlebender
-Säugetiere und Vögel (Jagdverordnung) vom 29. Februar 1988, SR 922.01;
-eidgV über die eidg Jagdbanngebiete, vom 30. September 1991, SR 922.31;
-JG, sGS 853.1; JV, sGS 853.11.
-7 BG über Jagd und Vogelschutz vom 10. Juni 1925, SR 922.0
-(aufgehoben), nunmehr BG über die Jagd und den Schutz wildlebender
-Säugetiere und Vögel (Jagdgesetz) vom 20. Juni 1986, SR 922.0; eidgVV
-zum BG über Jagd und Vogelschutz vom 7. Juni 1971, SR 922.01
-(aufgehoben), nunmehr eidgV über die Jagd und den Schutz wildlebender
-Säugetiere und Vögel (Jagdverordnung) vom 29. Februar 1988, SR 922.01;
-eidgV über die eidg Jagdbanngebiete vom 30. September 1991, SR 922.31;
-JG, sGS 853.1; JV, sGS 853.11.
+1
+2
+3
+4
 
-8 Vgl. namentlich BG über die Fischerei vom 21. Juni 1991, SR 923.0;
-eidgV zum BG über die Fischerei vom 24. November 1993, SR 923.01; G
-über das Fischereiregal, sGS 854.1; FV, sGS 854.11.
-9 Vgl. namentlich eidgV über Pflanzenschutz vom 5. März 1962, SR 916.20.
-10 Geändert durch VII. Nachtrag zur EDBO-MS.
-11 Geändert durch VII. Nachtrag zur EDBO-MS.
-12 Fassung gemäss II. Nachtrag.
-13 Zweiter Satz eingefügt durch III. Nachtrag.
-14 Geändert durch VII. Nachtrag zur EDBO-MS.
-15 Fassung gemäss III. Nachtrag.
-16 Geändert durch VII. Nachtrag zur EDBO-MS.
-17 Siehe Anhang.
-18 Geändert durch III. Nachtrag zur Haushaltverordnung.
-19 Geändert durch VII. Nachtrag zur EDBO-MS.
-20 Vgl. Art. 22 des BG über den Natur- und Heimatschutz vom 1. Juli 1966,
-SR 451.
-21 Siehe Anhang.
-22 Geändert durch VII. Nachtrag zur EDBO-MS.
-23 Vgl. Art. 22 des BG über den Natur- und Heimatschutz vom 1. Juli 1966,
-SR 451.
-24 Geändert durch VII. Nachtrag zur EDBO-MS.
-25 Geändert durch III. Nachtrag zur Haushaltverordnung.
-26 sGS 731.1.
-27 sGS 731.1.
-28 Eingefügt durch Art. 60 FV.
-29 Geändert durch VII. Nachtrag zur EDBO-MS.
-30 Geändert durch VII. Nachtrag zur EDBO-MS.
-31 Geändert durch VII. Nachtrag zur EDBO-MS.
-32 Geändert durch III. Nachtrag zur Haushaltverordnung.
-33 Geändert durch III. Nachtrag zur Haushaltverordnung.
-34 Geändert durch III. Nachtrag zur StPV.
-35 Geändert durch VII. Nachtrag zur EDBO-MS.
-36 Vgl. Art. 58 des Schweizerischen Strafgesetzbuchs vom 21. Dezember
-1937, SR 311.0.
-37 nGS 2, 62.
-38 nGS 7, 111.
-39 nGS 19-42.
-40 sGS 141.3.
-41 sGS 671.511.
-42 sGS 671.513.
-43 sGS 671.514.
-44 sGS 671.512.
-45 BG über den Natur- und Heimatschutz vom 1. Juli 1966, SR 451.
-46 Aufgehoben, nunmehr eidgV über den Natur- und Heimatschutz vom 16.
-Januar 1991, SR 451.1.
-47 sGS 671.1.
-48 Aufgehoben, nunmehr eidgV über den Natur- und Heimatschutz vom 16.
-Januar 1991, SR 451.1.
-49 sGS 671.1.
-50 BG über Jagd und Vogelschutz vom 10. Juni 1925, SR 922.0
-(aufgehoben), nunmehr BG über die Jagd und den Schutz wildlebender
-Säugetiere und Vögel (Jagdgesetz) vom 20. Juni 1986, SR 922.0; eidgVV
-zum BG über Jagd und Vogelschutz vom 7. Juni 1971, SR 922.01
-(aufgehoben), nunmehr eidgV über die Jagd und den Schutz wildlebender
-Säugetiere und Vögel (Jagdverordnung) vom 29. Februar 1988, SR 922.01;
-eidgV über die eidgenössischen Jagdbanngebiete, SR 922.31; JG, sGS 853.1;
-JV, sGS 853.11.
-51 BG über Jagd und Vogelschutz vom 10. Juni 1925, SR 922.0
-(aufgehoben), nunmehr BG über die Jagd und den Schutz wildlebender
-Säugetiere und Vögel (Jagdgesetz) vom 20. Juni 1986, SR 922.0; eidgVV
-zum BG über Jagd und Vogelschutz vom 7. Juni 1971, SR 922.01
-(aufgehoben), nunmehr eidgV über die Jagd und den Schutz wildlebender
-Säugetiere und Vögel (Jagdverordnung) vom 29. Februar 1988, SR 922.01;
-eidgV über die eidgenössischen Jagdbanngebiete, SR 922.31; JG, sGS 853.1;
-JV, sGS 853.11.
-52 Vgl. namentlich BG über die Fischerei vom 14. Dezember 1973
-(aufgehoben), nunmehr BG über die Fischerei vom 21. Juni 1991, SR 923.0;
-eidgV zum BG über die Fischerei vom 24. November 1993, SR 923.01; G
-über das Fischereiregal, sGS 854.1; FV, sGS 854.11.
+SR 451.1.
+sGS 671.1.
+Vgl. Fussnote 2 in Art. 1 Abs. 2 dieser V.
+Vgl. Fussnote 3 in Art. 1 Abs. 2 dieser V.
