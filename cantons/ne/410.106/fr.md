@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.106"
 title: "Arrêté fixant les modalités de subventionnement des dépenses scolaires (scolarité obligatoire)"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/54436/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/54438/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10234"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ fixant les modalités de subventionnement
 des dépenses scolaires (scolarité obligatoire)
 
 Etat au
-24 mai 2006
+er
+1 janvier 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation scolaire, du 28 mars 19841);
@@ -93,16 +94,8 @@ cantonale.
 Soutien
 pédagogique
 
-Art. 6 1Les frais relatifs au soutien pédagogique dispensé aux élèves
-malentendants et malvoyants sont répartis annuellement entre les communes.
-Ils sont facturés en fin d'année civile après déduction des subventions fédérale
-et cantonale au prorata du nombre d'élèves primaires de chaque commune, à
-la rentrée de l'année scolaire en cours.
-2
+Art. 65)
 
-Les frais concernant les déplacements du personnel itinérant, de sa
-formation, du matériel utilisé pour les élèves, les repas et les dépenses
-diverses sont aussi répartis selon les dispositions prévues à l'alinéa précédent.
 Allocations de
 renchérissement
 servies aux
@@ -133,7 +126,7 @@ d) en trois annuités, à compter de la reconnaissance et l'approbation des
 comptes, si le montant de la subvention cantonale est supérieur à 300.000
 francs.
 
-Location de locaux Art. 95)
+Location de locaux Art. 96)
 
 1
 
@@ -146,14 +139,6 @@ d'une subvention annuelle dont le montant est arrêté par le Conseil d'Etat.
 Le montant de la subvention annuelle accordée pour la location temporaire de
 locaux à des fins scolaires est calculé en tenant compte du loyer (sans les
 charges) payé par la commune.
-
-5)
-
-2
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-
-410.106
 Transports
 d'élèves de
 l'enseignement
@@ -166,6 +151,16 @@ a) fermeture d'un collège d'environs;
 b) regroupement intercommunal faisant l'objet d'une convention ou
 fréquentation d'une classe intercommunale du degré primaire (classe
 spéciale);
+
+5)
+6)
+
+2
+
+Abrogé par R du 19 décembre 2007 (RSN 410.131.6; FO 2007 N° 97)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+
+410.106
 c) déplacements réguliers justifiés par l'accès aux installations sportives d'une
 autre commune.
 2
@@ -176,31 +171,31 @@ enfantine publique.
 Matériel général
 d'enseignement
 
-Art. 116)
+Art. 117)
 
 Entrée en vigueur
 
-Art. 127) 1Le département est chargé de l'exécution du présent arrêté qui
+Art. 128) 1Le département est chargé de l'exécution du présent arrêté qui
 entre en vigueur avec effet au 1er janvier 2001.
 2
 
 Il abroge l'arrêté fixant les modalités de subventionnement des dépenses
-scolaires (scolarité obligatoire), du 3 février 19868), et l'arrêté modifiant l'arrêté
+scolaires (scolarité obligatoire), du 3 février 19869), et l'arrêté modifiant l'arrêté
 fixant les modalités de subventionnement des dépenses scolaires (scolarité
-obligatoire), du 22 août 20009)
+obligatoire), du 22 août 200010)
 3
 
 Le présent arrêté sera publié dans la Feuille officielle et inséré au Recueil de
 la législation neuchâteloise.
 
-6)
 7)
-8)
-9)
 
 Abrogé par A du 27 avril 2005 (FO 2005 N° 33) avec effet rétroactif au 1er janvier 2005
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+9)
 RLN XI 324
+10)
 FO 2000 N° 64
+8)
 
 3
