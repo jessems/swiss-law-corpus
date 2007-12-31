@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "651.11"
 title: "Verordnung zum Einführungsgesetz zur eidgenössischen Waldgesetzgebung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/70824/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/70827/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14024"
 format: "pdf"
 ---
@@ -372,74 +372,104 @@ Bei der Planung eigener oder von ihm subventionierter Bauten prüft er
 Möglichkeiten zur Verwendung einheimischen Holzes. Er berücksichtigt
 dabei die Richtlinie des Baudepartementes zur ökologischen Vorbildfunktion
 der öffentlichen Hand bei Bauten.
-Kantonsbeiträge an Verbesserungen der Bewirtschaftungsbedingungen 49
-Art. 36.50
+Kantonsbeiträge49
+3a) Voraussetzungen
+Art. 35bis.50
 1
-Ein Betrieb der Waldwirtschaft weist eine hinreichende Betriebsgrösse nach
+Beiträge an Massnahmen nach Art. 30 des Einführungsgesetzes zur
+eidgenössischen Waldgesetzgebung vom 29. November 199851 werden
+geleistet, wenn sie:
+a) der forstlichen Planung 52 entsprechen;
+b) für die Erreichung der mit dem Bund vereinbarten Ziele und der von der
+Regierung festgelegten Waldziele53 zweckmässig sind;
+c) den technischen, wirtschaftlichen und ökologischen Anforderungen
+genügen;
+d) die weiteren Voraussetzungen des Bundesrechts 54 und des kantonalen
+Rechts55 erfüllen.
+b) Bemessung
+Art. 35ter.56
+1 Die Bemessung der Beiträge richtet sich nach der Bedeutung und
+Wirksamkeit der Massnahmen in Bezug auf die festgelegten Ziele. Die
+Beiträge einschliesslich Bundesanteil betragen höchstens:
+a) 80 Prozent der anrechenbaren Kosten bei Massnahmen nach Art. 30
+Abs. 1 Bst. a und c des Einführungsgesetzes zur eidgenössischen
+Waldgesetzgebung vom 29. November 199857;
+b) 100 Prozent der anrechenbaren Kosten bei Massnahmen nach Art. 30
+Abs. 1 Bst. b des Einführungsgesetzes zur eidgenössischen
+Waldgesetzgebung vom 29. November 199858;
+c) 70 Prozent der anrechenbaren Kosten bei Massnahmen nach Art. 30
+Abs. 1 Bst. d des Einführungsgesetzes zur eidgenössischen
+Waldgesetzgebung vom 29. November 199859.
+c) Anrechenbare Kosten
+Art. 35quater.60
+1 Anrechenbar sind die für die Massnahme notwendigen Kosten, abzüglich
+allfälliger Erlöse.
+Kantonsbeiträge an Verbesserungen der Bewirtschaftungsbedingungen 61
+Art. 36.62
+1 Ein Betrieb der Waldwirtschaft weist eine hinreichende Betriebsgrösse nach
 Art. 30bis des Einführungsgesetzes zur eidgenössischen Waldgesetzgebung
-vom 29. November 199851 auf, wenn er:
+vom 29. November 199863 auf, wenn er:
 a) wenigstens 800 Hektaren eigene oder fremde Waldfläche zur
 Bewirtschaftung hat;
 b) eine durchschnittliche jährliche Nutzung von wenigstens 6000
 Kubikmetern aufweist.
-Kosten der Waldregion aufgrund des Leistungsauftrags 52
-a) Kostenschlüssel 53
-Art. 36bis.54, 55
+Kosten der Waldregion aufgrund des Leistungsauftrags 64
+a) Kostenschlüssel 65
+Art. 36bis.66, 67
 1 Die Waldfläche bemisst sich nach der Gesamtwaldfläche gemäss kantonaler
-Forststatistik, die Einwohnerzahl nach der ständigen Einwohnerzahl56.
-b) Veranlagung und Bezug der Waldeigentümeranteile 57
-Art. 36ter.58 , 59
+Forststatistik, die Einwohnerzahl nach der ständigen Einwohnerzahl68.
+b) Veranlagung und Bezug der Waldeigentümeranteile 69
+Art. 36ter.70 , 71
 1 Das Kantonsforstamt teilt der politischen Gemeinde den für Veranlagung
 und Bezug der Kostenanteile der Waldeigentümer nötigen Beitragssatz mit.
 Weitere Kosten der Waldregion
 a) Kostenteiler
-Art. 36quater.60 , 61
+Art. 36quater.72 , 73
 1 Die politischen Gemeinden und die Waldeigentümer der Waldregion regeln
 die Deckung des Fehlbetrags nach Art. 34quinquies Abs. 3 des
+
 Einführungsgesetzes zur eidgenössischen Waldgesetzgebung vom
-29. November 1998 62 durch Vereinbarung.
-2
-Kommt keine Vereinbarung zustande, verfügt der Waldrat.
+29. November 1998 74 durch Vereinbarung.
+2 Kommt keine Vereinbarung zustande, verfügt der Waldrat.
+
 b) Verfahren
-Art. 36quinquies.63 , 64
+Art. 36quinquies.75 , 76
 1 Der Waldrat bezieht bei der politischen Gemeinde den ganzen auf ihr
 Gemeindegebiet entfallenden Anteil am Fehlbetrag. Die Verfügung ist bei der
-Verwaltungsrekurskommission anfechtbar.65
-2
-Die politische Gemeinde kann den auf die Waldeigentümer entfallenden
+Verwaltungsrekurskommission anfechtbar.77
+2 Die politische Gemeinde kann den auf die Waldeigentümer entfallenden
 Anteil am Fehlbetrag mit der Grundsteuer beziehen.
-Kostentragung durch Dritte66
+Kostentragung durch Dritte78
 Art. 37.
 1 Das Kantonsforstamt führt das Kostenverlegungsverfahren durch.
-2
-Das Verfahren richtet sich nach den Vorschriften des Strassengesetzes vom
-12. Juni 198867.
-3
-Der Kostenverlegungsentscheid kann bei der Verwaltungsrekurskommission
-angefochten werden68.
-Forstreserve69
+2 Das Verfahren richtet sich nach den Vorschriften des Strassengesetzes vom
+12. Juni 198879.
+3 Der Kostenverlegungsentscheid kann bei der Verwaltungsrekurskommission
+angefochten werden80.
+Forstreserve81
 a) Verminderung und Erhöhung des Waldvermögens
 Art. 38.
-1 Als Verminderungen des Waldvermögens gelten insbesondere:
+1
+Als Verminderungen des Waldvermögens gelten insbesondere:
 a) Übernutzung;
 b) Waldverkauf;
 c) Einräumung von Dienstbarkeiten.
-2 Als Erhöhungen des Waldvermögens gelten insbesondere:
+2
+Als Erhöhungen des Waldvermögens gelten insbesondere:
 1. Unternutzung;
 2. Waldankauf;
 3. Ablösung von Dienstbarkeiten;
 4. forstliche Verbesserung.
 b) Anlage des Vermögens
-
 Art. 39.
-1
-Zulässige Vermögensanlagen sind:
+1 Zulässige Vermögensanlagen sind:
 a) Postcheck- und Bankguthaben in Schweizer Franken;
 b) erstklassige Obligationen schweizerischer Emittenten;
 c) erstklassige Aktien schweizerischer Unternehmen;
 d) Anteile an schweizerischen Anlagefonds, soweit sie Vermögen nach lit. a,
 b und c dieses Absatzes verwalten.
-2 Der Anteil an Aktien nach Abs. 1 lit. c und d dieser Bestimmung darf
+2
+Der Anteil an Aktien nach Abs. 1 lit. c und d dieser Bestimmung darf
 insgesamt 10 Prozent des Gesamtwertes der Forstreserve nicht übersteigen.
 c) Aufsicht über Forstreserve
 Art. 40.
@@ -450,7 +480,7 @@ V. Schlussbestimmungen
 a) Gebührentarif
 Art. 41.
 Der Gebührentarif für die Staats- und Gemeindeverwaltung vom 4. Juli
-199570 wird wie folgt geändert:
+199582 wird wie folgt geändert:
 
 Der Titel vor Ziff. 21.15 «Forstgesetz vom 21. Oktober 1970»
 wird ersetzt durch «Einführungsgesetz zur eidgenössischen
@@ -464,24 +494,23 @@ und Art. 24 Abs. 2)
 
 b) Jagdverordnung
 Art. 42.
-Die Jagdverordnung vom 31. Oktober 1995 71 wie folgt geändert:
+Die Jagdverordnung vom 31. Oktober 1995 83 wie folgt geändert:
 
 Art. 26 wird aufgehoben.
 Aufhebung bisherigen Rechts
 Art. 43.
-1 Die Vollzugsverordnung zum Forstgesetz vom 17. August 1971 72 wird
+1 Die Vollzugsverordnung zum Forstgesetz vom 17. August 1971 84 wird
 aufgehoben.
 Übergangsbestimmungen
 Art. 44.
-1
-Auf die bei Vollzugsbeginn hängigen Verfahren wird das neue Recht
+1 Auf die bei Vollzugsbeginn hängigen Verfahren wird das neue Recht
 angewendet.
 Vollzugsbeginn
 Art. 45.
 1
 Diese Verordnung wird ab 1. Januar 2000 angewendet.
 
-Schlussbestimmung des Nachtrag vom 7. November 200673
+Schlussbestimmung des Nachtrag vom 7. November 200685
 III.
 Angewendet werden:
 a) Art. 36bis bis 36quinquies dieses Erlasses ab 1. Januar 2009;
@@ -489,23 +518,21 @@ b) die übrigen Bestimmungen ab 1. Januar 2007.
 
 Anhang
 Bezeichnung der hoheitlichen Aufgaben und der Unterstützungsaufgaben der
-Waldregion74
+Waldregion86
 
 A. Hoheitliche Aufgaben
 Ziff.
 
 1
 1.1
-
-Schutz des Waldes vor Eingriffen
-Rodung (Beurteilung, Kontrolle)
-
 1.2
 1.3
 1.4
 1.5
 1.6
 
+Schutz des Waldes vor Eingriffen
+Rodung (Beurteilung, Kontrolle)
 Rodungsersatz (Beurteilung, Kontrolle)
 Waldfeststellung (Erarbeitung von Plangrundlagen, Beurteilung, Kontrolle)
 bauliche Vorhaben bzw. Bauten und Anlagen im Wald (Beurteilung, Kontrolle)
@@ -543,6 +570,7 @@ für Wälder mit vorrangiger Erholungsfunktion
 2.7 Veräusserung und Teilung von Wald (Beurteilung)
 2.8 Waldschäden
 2.8.1 Erhebung und Beurteilung von Waldschäden
+
 2.8.2 Planung, Anordnung und Kontrolle der erforderlichen Massnahmen
 2.9 Wald und Wild
 2.9.1 jagdliche Planung: Grundlagenbeschaffung und Mitwirkung (z.B. Begehungen
@@ -583,12 +611,6 @@ Ziff.
 1.1
 1.2
 1.3
-
-Beratung der Waldeigentümer
-Forstprojekte
-Umsetzung spezieller Vorgaben und Projekte
-Holzernte und überbetriebliche Maschineneinsätze
-
 1.4
 1.5
 1.6
@@ -600,6 +622,10 @@ Holzernte und überbetriebliche Maschineneinsätze
 2.2
 3
 
+Beratung der Waldeigentümer
+Forstprojekte
+Umsetzung spezieller Vorgaben und Projekte
+Holzernte und überbetriebliche Maschineneinsätze
 Holzeinmessung
 (regionale) Holzvermarktung
 überbetriebliche Zusammenarbeit und Konzepte für Betriebsgemeinschaften
@@ -613,7 +639,7 @@ Berater-, Experten- und Gutachtertätigkeit, Mitarbeit in Kommissionen
 
 1 Im Amtsblatt veröffentlicht am 20. Dezember 1999, ABl 1999, 2727; in
 Vollzug ab 1.Januar 2000. Geändert durch Nachtrag vom 7. November 2006,
-nGS 41-81.
+nGS 41-81; II. Nachtrag vom 11. Dezember 2007, nGS 43-24.
 2 sGS 651.1.
 3 SR 921 und sGS 65.
 4 Art. 1 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
@@ -633,6 +659,7 @@ nGS 41-81.
 18 Art. 6 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
 19 sGS 731.2.
 20 Art. 7 Abs. 2 lit. b des EG zur eidgenössischen Waldgesetzgebung, sGS
+
 651.1.
 21 Art. 13 Abs. 2 des EG zur eidgenössischen Waldgesetzgebung, sGS
 651.1.
@@ -669,35 +696,51 @@ sGS 651.1.
 46 Art. 49 ff. JG, sGS 853.1; Art. 48 JV, sGS 853.11.
 47 Art. 29 EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
 48 Fassung gemäss Nachtrag.
-
-49 Art. 30bis EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
-50 Fassung gemäss Nachtrag.
+49 Art. 30ter EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+50 Eingefügt durch II. Nachtrag.
 51 sGS 651.1.
-52 Art. 32 ff. EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
-53 Art. 34 Abs. 1 EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
-54 Eingefügt durch Nachtrag.
-55 In Vollzug ab 1. Januar 2009.
-56 Grundlage ist die eidgenössische Statistik des jährlichen
+52 Art. 20 ff. EG zur eidgenössischen Waldgesetzgebung, sGS 651.1, und
+Art. 25 ff. der V zum EG zur eidgenössischen Waldgesetzgebung, sGS
+651.11.
+53 Art. 2 EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+54 SR 921.
+55 Vgl. auch Art. 30bis EG zur eidgenössischen Waldgesetzgebung, sGS
+651.1, und Art. 36 der V zum EG zur eidgenössischen Waldgesetzgebung,
+sGS 651.11.
+56 Eingefügt durch II. Nachtrag.
+57 sGS 651.1.
+58 sGS 651.1.
+59 sGS 651.1.
+60 Eingefügt durch II. Nachtrag.
+61 Art. 30bis EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+62 Fassung gemäss Nachtrag.
+63 sGS 651.1.
+64 Art. 32 ff. EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+65 Art. 34 Abs. 1 EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+66 Eingefügt durch Nachtrag.
+67 In Vollzug ab 1. Januar 2009.
+68 Grundlage ist die eidgenössische Statistik des jährlichen
 Bevölkerungsstandes: Bundesstatistikgesetz, SR 431.01, sowie eidgV über
 die Durchführung von statistischen Erhebungen des Bundes, SR 431.012.1,
 Anhang 1.
-57 Art. 34bis EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
-58 Eingefügt durch Nachtrag.
-59 In Vollzug ab 1. Januar 2009.
-60 Eingefügt durch Nachtrag.
-61 In Vollzug ab 1. Januar 2009.
-62 sGS 651.1.
-63 Eingefügt durch Nachtrag.
-64 In Vollzug ab 1. Januar 2009.
-65 Art. 41 Bst. g des Gesetzes über die Verwaltungsrechtspflege, sGS
+69 Art. 34bis EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+70 Eingefügt durch Nachtrag.
+71 In Vollzug ab 1. Januar 2009.
+72 Eingefügt durch Nachtrag.
+73 In Vollzug ab 1. Januar 2009.
+74 sGS 651.1.
+75 Eingefügt durch Nachtrag.
+76 In Vollzug ab 1. Januar 2009.
+77 Art. 41 Bst. g des Gesetzes über die Verwaltungsrechtspflege, sGS
+
 951.1.
-66 Art. 35 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
-67 Art. 77 ff. StrG, sGS 732.1.
-68 Art. 41 lit. g VRP, sGS 951.1.
-69 Art. 38 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
-70 sGS 821.5.
-71 sGS 853.11.
-72 nGS 30-30 (sGS 651.11).
-73 nGS 41-81.
-74 Art. 4 Abs. 1 EG zur eidgenössischen Waldgesetzgebung, sGS 651.1,
+78 Art. 35 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+79 Art. 77 ff. StrG, sGS 732.1.
+80 Art. 41 lit. g VRP, sGS 951.1.
+81 Art. 38 des EG zur eidgenössischen Waldgesetzgebung, sGS 651.1.
+82 sGS 821.5.
+83 sGS 853.11.
+84 nGS 30-30 (sGS 651.11).
+85 nGS 41-81.
+86 Art. 4 Abs. 1 EG zur eidgenössischen Waldgesetzgebung, sGS 651.1,
 und Art. 6 dieses Erlasses.
