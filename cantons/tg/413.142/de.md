@@ -1,139 +1,150 @@
 ---
 jurisdiction: "TG"
 number: "413.142"
-title: "Verordnung des Regierungsrates über die Führung und Organisation der thurgauischen Kantons-schulen und der Pädagogischen Maturitätsschule"
+title: "Verordnung des Regierungsrates über die Organisation der Mittelschulen"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/86375/de"
+version: "2008-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/413.142/versions/773/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17570"
-format: "pdf"
+format: "lexwork"
 ---
 
 413.142
 
-Verordnung des Regierungsrates über die Führung
-und Organisation der thurgauischen Kantonsschulen und der Pädagogischen Maturitätsschule
-vom 27. Mai 2003
+Verordnung des Regierungsrates über die Organisation der Mittelschulen
 
-§ 1 1)
-1
-Der Rektor oder die Rektorin leitet die Schule, vertritt sie gegen aussen
-und erlässt ein durch das Departement zu genehmigendes Führungskonzept.
-2
-Der Rektor oder die Rektorin führt die Schule in Zusammenarbeit mit
-den Prorektoren oder Prorektorinnen und dem Leiter oder der Leiterin der
-Schulverwaltung. Gemeinsam bilden sie die Schulleitung.
-3
-Mittels Führungskonzept können weitere Personen in die Führung einbezogen werden.
-4
-Das Departement legt die Anzahl und die Maximalanstellungsumfänge
-der Schulleitungsmitglieder fest.
-5
-Eine allfällige Unterrichtstätigkeit eines Schulleitungsmitgliedes darf
-gesamthaft 50 % seines Pensums nicht übersteigen. Für den Unterrichtsteil gelten die Pflichten für Mittelschullehrkräfte sinngemäss.
+vom 11.12.2007 (Stand 01.01.2008)
 
-Schulleitung
+# 1. Allgemeines
 
-§ 2
-Der Rektor oder die Rektorin legt im Rahmen der definitiven Leistungsaufträge und der Budgetvorgaben der übergeordneten kantonalen
-Instanzen das Angebot von Kursen und Sonderveranstaltungen fest.
+###### § 1 Aufsicht
 
-Unterrichtsorganisation
+<sup>1</sup> Das Departement für Erziehung und Kultur führt die Aufsicht über die thurgauischen Mittelschulen.
 
-§ 3
-Die Schulen sind zur Zusammenarbeit verpflichtet, namentlich bezüglich
-der Kursorganisation, der Zuweisung von Schülern und Schülerinnen
-sowie der Pensenzuteilung an die Lehrkräfte.
+###### § 2 Schulen
 
-Zusammenarbeit
-unter den Schulen
+<sup>1</sup> Der Kanton führt Mittelschulen in Frauenfeld, Kreuzlingen und Romanshorn.
 
-1) Fassung gemäss RRV vom 16. Mai 2006 betreffend Änderung der Verordnung
+<sup>2</sup> In Frauenfeld werden eine allgemeine gymnasiale Maturitätsschule, eine Fach-, eine Handels- und eine Informatikmittelschule geführt.
 
-des Regierungsrates über die Rechtsstellung der Lehrkräfte an den Berufs- und
-Mittelschulen, in Kraft gesetzt auf den 1. August 2006.
+<sup>3</sup> In Kreuzlingen werden eine allgemeine gymnasiale Maturitätsschule sowie die Pädagogische Maturitätsschule geführt. Der Pädagogischen Maturitätsschule ist ein Konvikt angegliedert.
 
-2/2006
+<sup>4</sup> In Romanshorn werden eine allgemeine gymnasiale Maturitätsschule und eine Fachmittelschule geführt.
 
-1
+###### § 3 Zusammenarbeit
 
-413.142
+<sup>1</sup> Die Schulen arbeiten zusammen, namentlich bezüglich der Kursorganisation, der Zuweisung von Schülern und Schülerinnen sowie der Pensenzuteilung an die Lehrpersonen.
 
-Aufsichtskommission
+###### § 4 Schulanlagen
 
-Konvent
+<sup>1</sup> Anlagen, Räumlichkeiten und Einrichtungen der Schule sind nach Möglichkeit der Bevölkerung für eine sinnvolle Nutzung zur Verfügung zu stellen.
 
-Schülerschaft
+<sup>2</sup> Der Rektor oder die Rektorin erlässt unter Berücksichtigung des Verwendungszweckes und des Kostendeckungsgrundsatzes eine Gebührenordnung.
 
-Führung/Organisation der Kantonsschulen/Päd. Maturitätsschule - RRV
+###### § 5 Kurse und Sonderveranstaltungen
 
-§ 4
-Die Aufsichtskommission besteht aus 16 bis 19 Mitgliedern. Sie bildet
-Subkommissionen für die einzelnen Schulen.
-2
-Die Aufsichtskommission ist ein beratendes Gremium des Departementes für Erziehung und Kultur. Sie erfüllt auf der Ebene der Schule als
-Ganzes Aufgaben im Rahmen des Controllings.
-3
-Der Präsident oder die Präsidentin wird vom Regierungsrat ernannt; im
-Übrigen konstituiert sich die Kommission selbst.
-4
-Die Aufsichtskommission gibt sich eine Geschäftsordnung. Diese ist
-vom Regierungsrat zu genehmigen.
-1
+<sup>1</sup> Der Rektor oder die Rektorin legt im Rahmen der Leistungsaufträge und Budgetvorgaben der übergeordneten kantonalen Instanzen das Angebot von Kursen und Sonderveranstaltungen fest.
 
-§ 5
-1
-Der Konvent besteht aus den Hauptlehrern und Hauptlehrerinnen sowie
-den Lehrbeauftragten. Er versammelt sich auf Einladung des Rektors oder
-der Rektorin oder auf Begehren eines Fünftels der zur Teilnahme Verpflichteten.
-1)2 Zur Teilnahme mit Stimmrecht verpflichtet sind die Hauptlehrkräfte
-sowie jene Lehrkräfte, über deren Schüler und Schülerinnen Entscheide
-gefällt werden.
-3
-Der Konvent gibt sich eine Geschäftsordnung. Darin regelt er insbesondere eine allfällige Teilnahmepflicht und das Stimmrecht für Lehrbeauftragte 1 und 2.
-4
-Neben der Ausübung seiner gesetzlichen Kompetenzen berät der Konvent über allgemeine pädagogische Fragen und ist zuständig für das Profil
-und das Leitbild der Schule.
-§ 6
-1
-Die Schülerschaft hat das Recht, mit einer Delegation an den Beratungen
-des Konventes teilzunehmen.
-2
-Der Konvent erlässt Rahmenbedingungen über die Teilnahme der
-Schülerdelegation an seinen Sitzungen.
-3
-Der Rektor oder die Rektorin entscheidet, bei welchen Traktanden die
-Schülerdelegation nicht teilnimmt.
+###### § 6 Abweichungen von der Stundentafel
 
-1) Fassung gemäss RRV über die Rechtsstellung der Lehrkräfte an den Berufs- und
+<sup>1</sup> Das Departement kann befristete Abweichungen von der Stundentafel bewilligen, wenn:
 
-Mittelschulen vom 2. März 2004 (413.141), in Kraft gesetzt auf den 1. Juni
-2004.
+- 1. die Erlangung eines anerkannten Abschlusses gewährleistet bleibt;
+- 2. sie eine organisatorische Vereinfachung bringen oder einem Unterrichtsversuch dienen;
+- 3. sie keine zusätzlichen Kosten verursachen;
+- 4. sie höchstens die Klassen zweier Jahrgänge umfassen.
 
-2
+<sup>2</sup> Die Abweichung ist den Erziehungsberechtigten anzuzeigen.
 
-2/2006
+###### § 7 Schulärztlicher Dienst
 
-Führung/Organisation der Kantonsschulen/Päd. Maturitätsschule - RRV
+<sup>1</sup> Die Mittelschulen bezeichnen einen Schularzt oder eine Schulärztin.
 
-§ 7
-Die Höhe des Schulgeldes für ausserkantonale Schüler und Schülerinnen
-richtet sich nach den Ansätzen anderer Kantone für Thurgauer Schüler
-und Schülerinnen.
+###### § 8 Akademische Berufsberatung
 
-413.142
+<sup>1</sup> Die akademische Berufsberatung wird durch die Berufs-, Studien- und Laufbahnberatung des Amtes für Berufsbildung und Berufsberatung sichergestellt.
 
-Schulgeld für
-Ausserkantonale
+###### § 9 Schuljahr
 
-§ 8 1)
-§ 9
-Diese Verordnung tritt am 1. August 2003 in Kraft.
+<sup>1</sup> Das Schuljahr beginnt am 1. August, das zweite Semester am 1. Februar.
 
-Inkrafttreten
+###### § 10 Schulgeld für Ausserkantonale
 
-1) Aufhebung bisherigen Rechtes, ABl. 2003, Seite 1189.
+<sup>1</sup> Die Höhe des Schulgeldes für ausserkantonale Schüler und Schülerinnen richtet sich nach den Ansätzen anderer Kantone für Thurgauer Schüler und Schülerinnen.
 
-2/2006
+# 2. Organe
 
-3
+###### § 11 Rektorenkonferenz
+
+<sup>1</sup> Die Rektoren und Rektorinnen der kantonalen Mittelschulen bilden unter der Leitung des Chefs oder der Chefin des Amtes für Mittel- und Hochschulen die Rektorenkonferenz.
+
+<sup>2</sup> Die Rektorenkonferenz ist Beratungsorgan des Departementes und unterstützt das Amt für Mittel- und Hochschulen in der Koordination schulübergreifender Geschäfte und Fragen.
+
+<sup>3</sup> Die Rektorenkonferenz gibt sich eine Geschäftsordnung.
+
+###### § 12 Schulleitung und weitere Führungspersonen
+
+<sup>1</sup> Der Rektor oder die Rektorin leitet die Schule, vertritt sie gegen aussen und erlässt ein durch das Departement zu genehmigendes Führungskonzept.
+
+<sup>2</sup> Die Schulleitung besteht aus dem Rektor oder der Rektorin, den Prorektoren oder Prorektorinnen und dem Leiter oder der Leiterin der Schulverwaltung.
+
+<sup>3</sup> Der Anstellungsumfang für die Leitungsfunktion muss in der Regel mindestens 50 % einer vollen Beschäftigung betragen. Für einen ergänzenden Unterrichtsteil gelten die Pflichten für Mittelschullehrpersonen sinngemäss.
+
+<sup>4</sup> Es können weitere Personen in die Führung einbezogen werden.
+
+###### § 13 Beiräte
+
+<sup>1</sup> Der Regierungsrat setzt zur Beratung oder Begleitung der Mittelschulen Beiräte ein.
+
+<sup>2</sup> Die Beiräte geben sich eine Geschäftsordnung, die vom Departement zu genehmigen ist.
+
+###### § 14 Konvent
+
+<sup>1</sup> Der Konvent besteht aus der Schulleitung sowie den Hauptlehrern und Hauptlehrerinnen. Diese Mitglieder sowie Lehrpersonen, über deren Schüler und Schülerinnen Entscheide gefällt werden, sind zur Teilnahme am Konvent verpflichtet und stimmberechtigt.
+
+<sup>2</sup> Der Konvent gibt sich eine Geschäftsordnung. Darin regelt er insbesondere eine allfällige Teilnahme und das Stimmrecht für Lehrbeauftragte.
+
+<sup>3</sup> Der Konvent versammelt sich auf Einladung des Rektors oder der Rektorin oder auf Begehren eines Fünftels der Mitglieder. Er nimmt die gesetzlichen Aufgaben wahr, berät über allgemeine pädagogische Fragen und ist zuständig für das Leitbild der Schule.
+
+<sup>4</sup> Der Rektor oder die Rektorin führt den Konvent und kann von der Teilnahmepflicht befreien.
+
+###### § 15 Schülerschaft
+
+<sup>1</sup> Die Schülerschaft hat das Recht, mit einer Delegation an den Beratungen des Konventes teilzunehmen.
+
+<sup>2</sup> Der Konvent erlässt Rahmenbedingungen über die Teilnahme der Schülerdelegation an seinen Sitzungen.
+
+<sup>3</sup> Der Rektor oder die Rektorin entscheidet, bei welchen Traktanden die Schülerdelegation nicht teilnimmt.
+
+# 3. Disziplinarmassnahmen
+
+###### § 16 Disziplinarmassnahmen
+
+<sup>1</sup> Die Lehrpersonen, der Rektor oder die Rektorin oder der Konvent können gegen Schülerinnen und Schüler, die durch ihr Verhalten den Schulbetrieb stören, ihre Pflichten vernachlässigen oder in einer Weise gegen die Rechtsordnung verstossen, die mit der Zugehörigkeit zu einer Mittelschule nicht vereinbar ist, Disziplinarmassnahmen verhängen.
+
+<sup>2</sup> Für folgende Disziplinarmassnahmen ist der Konvent zuständig:
+
+- 1. Geldbussen;
+- 2. schriftlicher Verweis;
+- 3. letzte Warnung (Ultimatum);
+- 4. Ausschluss von der Schule.
+
+<sup>3</sup> Der Ausschluss von der Schule setzt ein Ultimatum voraus, ausser wenn der Verbleib in der Schule nicht mehr zumutbar oder möglich ist oder ein Ultimatum zwecklos ist.
+
+# 4. Schlussbestimmungen
+
+###### § 17 ...[^1]
+
+###### § 18 Inkrafttreten
+
+<sup>1</sup> Das Gesetz über die Berufsbildung und die Mittelschulen (Sekundarstufe II) vom 29. August 2007 sowie diese Verordnung treten am 1. Januar 2008 in Kraft.
+
+ABl. 50/2007
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 11.12.2007 | 01.01.2008 | Erstfassung | ABl. 50/2007 |
+
+[^1]: Aufhebung bisherigen Rechtes, ABl. 2007, Seite 2796.
