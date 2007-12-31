@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "932.1"
 title: "Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/110980/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/110983/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20684"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ BGS 111.1
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 932.1
 §3
@@ -124,7 +124,7 @@ der Jagd und zur Hege des Wildes, insbesondere zur Mitarbeit bei Wildbestandesau
 Fassung gemäss § 12 Abs. 1 Bst. c DelV vom 23. Nov. 1999 (GS 26, 471); in Kraft am 1. Jan. 2000.
 
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 932.1
 2
@@ -172,8 +172,8 @@ c) Jagd auf Wildschweine
 1. September bis 31. Januar
 d) Jagd auf Fuchs und Marder
 1. September bis 15. Februar
-e) Jagd auf Dachs
 1. September bis 15. Januar
+e) Jagd auf Dachs
 f) Jagd auf Wasserwild
 1. Oktober bis 31. Januar
 1)
@@ -223,7 +223,7 @@ Fassung gemäss Änderung durch § 26 des G über den Natur- und Landschaftsschu
 2)
 
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 932.1
 2
@@ -320,7 +320,7 @@ BGS 751.21
 2)
 
 7
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 932.1
 3
@@ -389,36 +389,42 @@ unterstützen.
 2
 Zu Forschungszwecken kann die Direktion des Innern1) Ausnahmen von
 den Schutzbestimmungen für jagdbares Wild bewilligen.
-
 7. Abschnitt
 Vollzug und Aufsicht
 § 34
-Jagdbehörden
+Zuständigkeiten
 1
+Der Regierungsrat ist zuständig für den Abschluss von Programmvereinbarungen im Sinne des Bundesgesetzes über die Jagd und den Schutz
+wildlebender Säugetiere und Vögel vom 20. Juni 19862).3)
+2
 Die Direktion des Innern1) wacht über den Vollzug dieses Gesetzes sowie
 der gestützt darauf erlassenen Ausführungsbestimmungen.
-2
+3
 Dem Amt für Fischerei und Jagd1) obliegt der Vollzug dieses Gesetzes
 und seiner Ausführungserlasse. Vorbehalten bleibt die Zuständigkeit einer anderen Behörde.
-3
+4
 Dem Amt für Fischerei und Jagd1) sind die Wildhüter und die Jagdaufseher unterstellt.
 § 35
 Jagdkommission
 1
-Die Direktion des Innern2) wählt eine Jagdkommission, die den Jagdbehörden beratend zur Seite steht.
-2
-Diese besteht aus fünf Mitgliedern. Den interessierten Kreisen steht ein
-Vorschlagsrecht zu. Der Vorsteher oder die Vorsteherin der Direktion des Innern1) führt von Amtes wegen den Vorsitz.
+Die Direktion des Innern4) wählt eine Jagdkommission, die den Jagdbehörden beratend zur Seite steht.
+Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191)
+SR 922.0
+3)
+Fassung gemäss Änderung vom 5. Juli 2007 (GS 29, 337); in Kraft am 1. Jan. 2008.
+4)
+Fassung gemäss § 12 Abs. 1 Bst. b DelV vom 23. Nov. 1999 (GS 26, 471); in Kraft am 1. Jan. 2000.
 1)
 2)
 
-Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191)
-Fassung gemäss § 12 Abs. 1 Bst. b DelV vom 23. Nov. 1999 (GS 26, 471); in Kraft am 1. Jan. 2000.
-
 9
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 932.1
+2
+Diese besteht aus fünf Mitgliedern. Den interessierten Kreisen steht ein
+Vorschlagsrecht zu. Der Vorsteher oder die Vorsteherin der Direktion des Innern1) führt von Amtes wegen den Vorsitz.
+
 § 36
 Organe der Jagdpolizei
 1
@@ -451,9 +457,6 @@ Widerrechtlich getötetes Wild
 Widerrechtlich erlegtes, getötetes oder behändigtes Wild verfällt dem
 Staat. Überdies ist dem Kanton Schadenersatz zu leisten. Kann das Wild verwertet werden, ist der Verwertungserlös vom Schadenersatzbetrag abzuziehen. Der Regierungsrat erlässt Vorschriften darüber, wie der Wertersatz für
 die einzelnen Wildarten zu bemessen ist.
-2
-Wird ein Wildtier durch einen Patentinhaber widerrechtlich erlegt, wird
-es einem allfällig bestehenden Abschusskontingent angerechnet.
 1)
 
 Fassung gemäss Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. Jan. 2007.
@@ -461,6 +464,10 @@ Fassung gemäss Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. Jan. 20
 10
 
 932.1
+2
+Wird ein Wildtier durch einen Patentinhaber widerrechtlich erlegt, wird
+es einem allfällig bestehenden Abschusskontingent angerechnet.
+
 9. Abschnitt
 Schlussbestimmungen
 § 40
@@ -487,7 +494,6 @@ Dieses Gesetz tritt unter dem Vorbehalt des Referendums gemäss § 34 der
 Kantonsverfassung auf den 1. Januar 1991 in Kraft.
 
 Vom Eidg. Departement des Innern genehmigt am 28. Oktober 1991.
-
 GS 15, 333
 GS 17, 429
 3)
@@ -497,4 +503,4 @@ Natur- und Landschaftsschutz vom 1. Juli 1993.
 2)
 
 11
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
