@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "170.1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/91307/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/91309/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18365"
 format: "pdf"
 ---
@@ -39,28 +39,25 @@ Ausnahmen
 II. Begriffe
 § 3
 Als Behörde gilt, wer berechtigt ist, einen Entscheid zu erlassen.
-§ 4
-1
-Entscheide sind Anordnungen von Behörden im Einzelfall, die sich auf
-öffentliches Recht stützen und zum Gegenstand haben:
 
 Behörde
 
-Entscheid
-
 1) In Kraft gesetzt auf den 1. Juni 1984.
 
-1/2007
+1/2008
 
 1
 
 170.1
 
+Entscheid
+
 Verwaltungsrechtspflegegesetz
 
-1.
-
-die Begründung, Änderung oder Aufhebung von Rechten oder
+§ 4
+Entscheide sind Anordnungen von Behörden im Einzelfall, die sich auf
+öffentliches Recht stützen und zum Gegenstand haben:
+1. die Begründung, Änderung oder Aufhebung von Rechten oder
 Pflichten;
 2. die Feststellung des Bestehens, Nichtbestehens oder des Umfanges
 von Rechten oder Pflichten;
@@ -68,6 +65,7 @@ von Rechten oder Pflichten;
 oder Feststellung von Rechten oder Pflichten sowie das Nichteintreten auf solche Begehren.
 2
 Als Entscheide gelten auch Vollstreckungs- und Zwischenverfügungen.
+1
 
 2. Abschnitt: Allgemeine Verfahrensvorschriften
 Grundsätze
@@ -95,9 +93,6 @@ Kann keine Einigung erzielt werden, entscheidet:
 oder, wo eine solche fehlt sowie zwischen Departementen, der
 Regierungsrat;
 2. zwischen Organen der Verwaltungsrechtspflege und Verwaltungsbehörden das Verwaltungsgericht;
-3. zwischen Organen der Verwaltungsrechtspflege untereinander das
-Verwaltungsgericht;
-4. in den übrigen Fällen der Grosse Rat.
 
 1) Fassung gemäss G vom 18. August 1993, in Kraft gesetzt auf den 1. Januar
 
@@ -105,16 +100,26 @@ Verwaltungsgericht;
 
 2
 
-1/2007
+1/2008
 
 Verwaltungsrechtspflegegesetz
+
+3.
+4.
+
+170.1
+
+zwischen Organen der Verwaltungsrechtspflege untereinander das
+Verwaltungsgericht;
+in den übrigen Fällen der Grosse Rat.
 
 § 7
 1
 Behördemitglieder und Personen, die von Kanton oder Gemeinde gewählt, angestellt oder beauftragt sind, haben von Amtes wegen in Ausstand zu treten: 1)
-1. in eigenen Angelegenheiten, in denjenigen ihrer Ehegatten, Verlobten, Verwandten und Verschwägerten bis und mit dem vierten Grad,
-ihrer Adoptiv-, Pflege- oder Stiefeltern sowie ihrer Adoptiv-, Pflegeoder Stiefkinder; der Ausstandsgrund der Verschwägerung besteht
-nach Auflösung der Ehe fort;
+1. 2) in eigenen Angelegenheiten, in denjenigen ihrer Ehegatten, Partner in
+eingetragener Partnerschaft, Verlobten, Verwandten und Verschwägerten bis und mit dem vierten Grad, ihrer Adoptiv-, Pflege- oder
+Stiefeltern sowie ihrer Adoptiv-, Pflege- oder Stiefkinder; der Ausstandsgrund der Verschwägerung besteht nach Auflösung der Ehe
+oder der eingetragenen Partnerschaft fort;
 2. als gesetzlicher Vertreter, Beistand, Beirat, Beauftragter, Angestellter
 oder als Organ eines am Verfahren Beteiligten;
 3. sofern sie in gleicher Sache in anderer amtlicher Stellung oder als
@@ -138,12 +143,8 @@ am Verfahren zu beteiligen.
 § 9
 Die Beteiligten können sich verbeiständen und, soweit persönliches
 Handeln oder Erscheinen nicht erforderlich ist, vertreten lassen.
-2
-Ist ein Beteiligter unfähig, seine Interessen zu wahren, kann die Behörde
-die Bestellung eines Rechtsbeistandes oder eines Rechtsvertreters verlangen.
-1
 
-170.1
+1
 
 Ausstand
 
@@ -156,8 +157,9 @@ Vertretung
 
 gemäss G betreffend die Abschaffung des Beamtenstatus vom
 20. Dezember 2000, in Kraft gesetzt auf den 1. Juni 2004.
+2) Fassung gemäss G vom 21. März 2007, in Kraft gesetzt auf den 1. Januar 2008.
 
-1/2007
+1/2008
 
 3
 
@@ -165,13 +167,18 @@ gemäss G betreffend die Abschaffung des Beamtenstatus vom
 
 Verwaltungsrechtspflegegesetz
 
+2
+Ist ein Beteiligter unfähig, seine Interessen zu wahren, kann die Behörde
+die Bestellung eines Rechtsbeistandes oder eines Rechtsvertreters verlangen.
 1)3 Berufsmässige Verbeiständung und Vertretung vor dem Verwaltungsgericht ist den nach dem Anwaltsgesetz des Bundes (BGFA) 2) zugelassenen Anwälten vorbehalten.
 1)4 Auf Verlangen der Behörde hat sich der Vertreter durch schriftliche
 Vollmacht auszuweisen. Ein nach dem BGFA 2) zugelassener Anwalt gilt
 als allgemein Bevollmächtigter des Beteiligten, für den er handelt.
 3)5 Bei einer Vielzahl von Beteiligten mit gleicher Interessenlage können
 diese angehalten werden, einen oder mehrere gemeinsame Vertreter zu
-bestimmen.
+bestimmen. Kommen diese der Aufforderung innert angesetzter Frist nicht
+nach, so kann die Behörde entweder ein Zustellungsdomizil bezeichnen
+oder einen Vertreter bestimmen.
 
 Begehren
 
@@ -200,38 +207,35 @@ die Beweise von Amtes wegen durch Befragung von Beteiligten und
 Auskunftspersonen, durch Beizug von Urkunden, Amtsberichten oder
 Gutachten von Sachverständigen, durch Augenschein oder auf andere
 geeignete Weise.
-4)2 Lässt sich der Sachverhalt auf diese Weise nicht hinreichend abklären,
-können der Regierungsrat, seine Departemente, das Verwaltungsgericht,
-die Rekurskommissionen oder die Enteignungskommission förmliche
-Zeugeneinvernahmen durch geeignete Mitarbeitende durchführen lassen.
-Andere Verwaltungsbehörden haben die Bezirksämter mit den Zeugeneinvernahmen zu beauftragen.
+
 1) Fassung gemäss Anwaltsgesetz vom 19. Dezember 2001, in Kraft gesetzt auf
 
 den 1. August 2002.
 
 2) SR 935.61
-3) Eingefügt durch G vom 18. August 1993, in Kraft gesetzt auf den 1. Januar
-
-1994.
-
-4) Fassung gemäss G vom 3. Juli 2002, in Kraft gesetzt auf den 1. Januar 2003.
+3) Fassung gemäss G vom 21. März 2007, in Kraft gesetzt auf den 1. Januar 2008.
 
 4
 
-1/2007
+1/2008
 
 Verwaltungsrechtspflegegesetz
 
 170.1
 
+1)2 Lässt sich der Sachverhalt auf diese Weise nicht hinreichend abklären,
+können der Regierungsrat, seine Departemente, das Verwaltungsgericht,
+die Rekurskommissionen oder die Enteignungskommission förmliche
+Zeugeneinvernahmen durch geeignete Mitarbeitende durchführen lassen.
+Andere Verwaltungsbehörden haben die Bezirksämter mit den Zeugeneinvernahmen zu beauftragen.
+3
 Liegt ein Verfahren nicht im öffentlichen Interesse, braucht die Behörde
 auf Begehren von Beteiligten nicht einzutreten, wenn diese die notwendige und zumutbare Mitwirkung verweigern.
 4
 Für den Beweis durch Augenschein, Sachverständige, Urkunden und
-Zeugen gelten sinngemäss die Vorschriften der Zivilprozessordnung 1),
+Zeugen gelten sinngemäss die Vorschriften der Zivilprozessordnung 2),
 ausgenommen die §§ 235, 238, 239 Absatz 1, 248 Absatz 3 sowie 264
-zweiter Satz 2).
-3
+zweiter Satz 3).
 
 § 13
 Jeder Betroffene ist vor Erlass eines Entscheides anzuhören, ausgenommen im Vollstreckungsverfahren.
@@ -241,8 +245,8 @@ möglichst bald nachzuholen.
 1
 
 § 14
-3)1 Die Beteiligten haben Anspruch auf Akteneinsicht. Behörden sowie
-den nach dem BGFA 4) zugelassenen Anwälten können die Akten zugestellt werden.
+4)1 Die Beteiligten haben Anspruch auf Akteneinsicht. Behörden sowie
+den nach dem BGFA 5) zugelassenen Anwälten können die Akten zugestellt werden.
 2
 Die Einsichtnahme in ein Aktenstück kann verweigert werden, soweit es
 ausschliesslich verwaltungsinternem Gebrauch dient oder wichtige öffentliche oder schutzwürdige private Interessen entgegenstehen. Solche Akten
@@ -251,31 +255,28 @@ sind als vertraulich zu bezeichnen.
 Wird die Akteneinsicht wegen schutzwürdiger Interessen verweigert, ist
 der wesentliche Inhalt des Aktenstückes mündlich oder schriftlich soweit
 bekanntzugeben, als die zu schützenden Interessen es erlauben.
-§ 15
-Die Beteiligten können in jeder Instanz bis zum Abschluss des Schriftenwechsels oder bis zum Ende der mündlichen Verhandlung neue Begehren
-stellen und sich auf neue Tatsachen oder Beweismittel berufen, soweit
-nicht besondere Vorschriften entgegenstehen.
 
 Rechtliches
 Gehör
 
 Akteneinsicht
 
-Neue Vorbringen
-
-1) 271
-2) Fassung gemäss ZPO vom 19. Oktober 1926; aufgehoben.
-3) Fassung gemäss Anwaltsgesetz vom 19. Dezember 2001, in Kraft gesetzt auf
+1) Fassung gemäss G vom 3. Juli 2002, in Kraft gesetzt auf den 1. Januar 2003.
+2) 271
+3) Fassung gemäss ZPO vom 19. Oktober 1926; aufgehoben.
+4) Fassung gemäss Anwaltsgesetz vom 19. Dezember 2001, in Kraft gesetzt auf
 
 den 1. August 2002.
 
-4) SR 935.61
+5) SR 935.61
 
-1/2007
+1/2008
 
 5
 
 170.1
+
+Neue Vorbringen
 
 Vorentscheide,
 Teilentscheide
@@ -290,7 +291,12 @@ Entscheides
 
 Verwaltungsrechtspflegegesetz
 
+§ 15
+Die Beteiligten können in jeder Instanz bis zum Abschluss des Schriftenwechsels oder bis zum Ende der mündlichen Verhandlung neue Begehren
+stellen und sich auf neue Tatsachen oder Beweismittel berufen, soweit
+nicht besondere Vorschriften entgegenstehen.
 § 15a 1)
+1
 Sofern durch vorgängige Erledigung einer Vorfrage wahrscheinlich
 erheblicher Aufwand an Zeit und Kosten vermieden wird, kann sie auf
 Antrag eines Beteiligten oder von Amtes wegen zum Gegenstand eines
@@ -298,8 +304,6 @@ Vorentscheides gemacht werden.
 2
 Unter den gleichen Voraussetzungen kann das Verfahren auf einen Teil
 der Streitsache beschränkt und ein Teilentscheid gefällt werden.
-1
-
 § 16
 Die Behörde entscheidet aufgrund des Sachverhaltes in freier Würdigung
 der Beweise, ohne an die Begehren der Beteiligten gebunden zu sein. Sie
@@ -321,12 +325,6 @@ Verwaltungsrechtspflege deren Zusammensetzung;
 2. die Tatsachen, Rechtssätze und Gründe, auf die er sich stützt;
 3. das Erkenntnis;
 4. die Kostenregelung;
-5. den Hinweis auf das zulässige ordentliche Rechtsmittel mit Angabe
-von Frist und Instanz;
-6. die Bezeichnung der Adressaten;
-7. die Daten des Entscheides und des Versandes;
-8. die erforderlichen Unterschriften.
-
 1) Eingefügt durch G vom 18. August 1993, in Kraft gesetzt auf den 1. Januar
 
 1994.
@@ -337,20 +335,26 @@ von Frist und Instanz;
 
 6
 
-1/2007
+1/2008
 
 Verwaltungsrechtspflegegesetz
 
 170.1
 
+5.
+
+den Hinweis auf das zulässige ordentliche Rechtsmittel mit Angabe
+von Frist und Instanz;
+6. die Bezeichnung der Adressaten;
+7. die Daten des Entscheides und des Versandes;
+8. die erforderlichen Unterschriften.
+2
 Betrifft ein Entscheid eine Vielzahl von Beteiligten, ist lediglich das
 Original eigenhändig zu unterschreiben.
 3
 Handelt es sich nicht um eine Verwaltungsstreitsache, kann bei einer
 Vielzahl gleichartiger Entscheide in Form von Computerausdrucken auf
 die Unterschrift verzichtet werden.
-2
-
 § 19
 Die Verwaltungsbehörden können unter Vorbehalt abweichender Vorschriften des eidgenössischen oder kantonalen Rechtes ihre Entscheide
 ohne Begründung eröffnen:
@@ -374,48 +378,56 @@ Verzug schriftlich zu bestätigen.
 3
 Die Rechtsmittelfrist läuft in jedem Fall von der schriftlichen Zustellung
 an.
-§ 21
-Kann ein Entscheid nicht zugestellt werden oder richtet er sich an einen
-unbestimmten Personenkreis, wird er durch amtliche Publikation eröffnet.
-§ 22
-Wiedererwägungsgesuche sind zulässig. Sie begründen jedoch keinen
-Anspruch auf Eintreten und hemmen den Fristenlauf nicht.
+§ 20a 2)
+Beteiligte mit Sitz oder Wohnsitz im Ausland haben in der Schweiz ein
+Zustellungsdomizil zu bezeichnen.
+1
 
 Verzicht auf
 Begründung
 
 Eröffnung
 
-Amtliche
-Publikation
-
-Wiedererwägungsgesuch
+Zustellungsdomizil
 
 1) Eingefügt durch G vom 18. August 1993, in Kraft gesetzt auf den 1. Januar
 
 1994.
 
-1/2007
+2) Fassung gemäss G vom 21. März 2007, in Kraft gesetzt auf den 1. Januar 2008.
+
+1/2008
 
 7
 
 170.1
+
+Verwaltungsrechtspflegegesetz
+
+2
+Kommen die Beteiligten dieser Aufforderung innert angesetzter Frist
+nicht nach, kann die Behörde entweder Zustellungen durch amtliche Veröffentlichungen ersetzen oder auf die Eingabe nicht eintreten.
+
+Amtliche
+Publikation
+
+Wiedererwägungsgesuch
 
 Änderung
 und Widerruf
 
 Fristen
 
-Fristerstreckung
-und Säumnisfolgen
-
-Wiederherstellung einer Frist
-
 8
 
-Verwaltungsrechtspflegegesetz
-
+§ 21
+Kann ein Entscheid nicht zugestellt werden oder richtet er sich an einen
+unbestimmten Personenkreis, wird er durch amtliche Publikation eröffnet.
+§ 22
+Wiedererwägungsgesuche sind zulässig. Sie begründen jedoch keinen
+Anspruch auf Eintreten und hemmen den Fristenlauf nicht.
 § 23
+1
 Ein Entscheid kann durch die Behörde, die ihn gefällt hat, oder durch die
 Aufsichtsbehörde geändert oder widerrufen werden, sofern wichtige
 öffentliche Interessen dies erfordern oder sich die Verhältnisse wesentlich
@@ -431,8 +443,6 @@ entweder aufgrund des Entscheides gutgläubig Aufwendungen gemacht
 und den Widerruf nicht verschuldet hat oder in seinen wohlerworbenen
 Rechten verletzt wird. Der Anspruch richtet sich gegen das Gemeinwesen,
 von dem die Änderung oder der Widerruf ausgegangen ist.
-1
-
 § 24
 1
 Der Tag, an dem ein Entscheid eröffnet wird, zählt bei der Fristberechnung nicht.
@@ -443,6 +453,13 @@ ein Samstag oder ein öffentlicher Ruhetag, endet sie am folgenden Werktag.
 Zur Wahrung einer Frist muss die betreffende Handlung vor Ablauf der
 Frist vorgenommen werden. Schriftliche Eingaben müssen vor Ablauf der
 Frist dem Adressaten, der schweizerischen Post oder einer schweizerischen diplomatischen oder konsularischen Vertretung übergeben werden.
+
+1/2008
+
+170.1
+
+Verwaltungsrechtspflegegesetz
+
 § 25
 1
 Gesetzlich festgelegte Fristen können nicht erstreckt werden.
@@ -454,17 +471,15 @@ Im Säumnisfall treten die angedrohten Folgen ein.
 Eine versäumte Frist kann auf begründetes Gesuch hin wiederhergestellt
 werden, wenn den Säumigen oder seinen Vertreter kein Verschulden trifft.
 Solche Gesuche sind innert 14 Tagen seit Wegfall des Grundes einzureichen, der die Einhaltung der Frist verhindert hat.
-
-1/2007
-
-170.1
-
-Verwaltungsrechtspflegegesetz
-
 § 27
 Wer ein Verfahren mutwillig einleitet oder im Verfahren Sitte und Anstand
 verletzt, kann mit einer Ordnungsbusse bis zu 1000 Franken bestraft
 werden.
+
+Fristerstreckung
+und Säumnisfolgen
+
+Wiederherstellung einer Frist
 
 Ordnungsbussen
 
@@ -479,31 +494,14 @@ Die Verwaltungsrechtspflege wird namentlich ausgeübt durch:
 4. die Rekurskommissionen und das Versicherungsgericht;
 5. die Departemente des Regierungsrates;
 6. den Regierungsrat;
-7. das Verwaltungsgericht.
 
 Organe
-
-2. Die Rekurskommissionen
-§ 29
-2)1 Die Rekurskommissionen bestehen aus einem Präsidenten, zwei bis
-vier weiteren Mitgliedern und einem bis drei Ersatzmitgliedern. Sie werden vom Regierungsrat auf Amtsdauer gewählt.
-2
-Die Mitglieder sind zur Stimmabgabe verpflichtet.
-2)3 Die Rekurskommissionen stellen ihre Sekretäre an.
-
-Wahl, Zusammensetzung,
-Geschäftsgang
 
 1) Aufgehoben durch G vom 18. August 1993, in Kraft gesetzt auf den 1. Januar
 
 1994.
 
-2) Fassung
-
-gemäss G betreffend die Abschaffung des Beamtenstatus vom
-20. Dezember 2000, in Kraft gesetzt auf den 1. Juni 2004.
-
-1/2007
+1/2008
 
 9
 
@@ -511,12 +509,25 @@ gemäss G betreffend die Abschaffung des Beamtenstatus vom
 
 Verwaltungsrechtspflegegesetz
 
-1)4 Das Verwaltungsgericht beaufsichtigt die Geschäftsführung der
-Rekurskommissionen sowie der Enteignungskommission. Es regelt deren
-Organisation und Geschäftsgang durch Verordnung 2).
+7.
+
+das Verwaltungsgericht.
+
+2. Die Rekurskommissionen
+Wahl, Zusammensetzung,
+Geschäftsgang
 
 Berichterstattung
 
+§ 29
+1)1 Die Rekurskommissionen bestehen aus einem Präsidenten, zwei bis
+vier weiteren Mitgliedern und einem bis drei Ersatzmitgliedern. Sie werden vom Regierungsrat auf Amtsdauer gewählt.
+2
+Die Mitglieder sind zur Stimmabgabe verpflichtet.
+1)3 Die Rekurskommissionen stellen ihre Sekretäre an.
+2)4 Das Verwaltungsgericht beaufsichtigt die Geschäftsführung der
+Rekurskommissionen sowie der Enteignungskommission. Es regelt deren
+Organisation und Geschäftsgang durch Verordnung 3).
 § 30
 Die Rekurskommissionen erstatten jährlich Bericht über ihre Tätigkeit.
 
@@ -525,66 +536,58 @@ Zusammensetzung und Sitz
 
 Rechtsstellung
 
-Besetzung,
-Geschäftsgang
-
 § 31
-3)1 Das Verwaltungsgericht besteht aus fünf bis neun Mitgliedern und drei
+4)1
+Das Verwaltungsgericht besteht aus fünf bis neun Mitgliedern und drei
 Ersatzmitgliedern.
 2
 Die Präsidenten der Rekurskommissionen sind ausserordentliche Ersatzmitglieder.
-4)3 Das Verwaltungsgericht hat seinen Sitz in Weinfelden.
+5)3 Das Verwaltungsgericht hat seinen Sitz in Weinfelden.
 § 32
-1
-Der Grosse Rat wählt die Mitglieder des Verwaltungsgerichtes und aus
-deren Mitte den Präsidenten sowie die ordentlichen Ersatzmitglieder.
-5)2 Das Verwaltungsgericht stellt den Gerichtsschreiber und das Kanzleipersonal an. Die Verordnung des Regierungsrates über die Rechtsstellung
-des Staatspersonals 6) findet sinngemäss Anwendung.
-5)3 Personalrechtliche Streitigkeiten beurteilt das Obergericht als einzige
-Instanz im Beschwerdeverfahren.
-§ 33 7)
-1
-In der Regel tagt das Verwaltungsgericht in Fünferbesetzung, in jedem
-Fall bei Klagen und bei Beschwerden gegen den Regierungsrat.
-1) Fassung gemäss G vom 20. November 1996, in Kraft gesetzt auf den 1. April
+1)1 Der Grosse Rat wählt die Mitglieder des Verwaltungsgerichtes und aus
+deren Mitte den Präsidenten und den Vizepräsidenten sowie die ordentlichen Ersatzmitglieder.
+1) Fassung
 
-1997.
-
-2) 173.31
-3) Fassung gemäss G vom 18. August 1993, in Kraft gesetzt auf den 1. Januar
-
-1994.
-
-4) Fassung gemäss G vom 3. Oktober 1994, in Kraft gesetzt auf den 1. April 1997.
-5) Fassung gemäss G betreffend die Abschaffung des Beamtenstatus vom
-
+gemäss G betreffend die Abschaffung des Beamtenstatus vom
 20. Dezember 2000, in Kraft gesetzt auf den 1. Juni 2004.
-
-6) 177.112
-7) Fassung gemäss G vom 12. Mai 1997, in Kraft gesetzt auf den 15. September
-
+2) Fassung gemäss G vom 20. November 1996, in Kraft gesetzt auf den 1. April
 1997.
+3) 173.31
+4) Fassung gemäss G vom 18. August 1993, in Kraft gesetzt auf den 1. Januar
+1994.
+5) Fassung gemäss G vom 3. Oktober 1994, in Kraft gesetzt auf den 1. April 1997.
 
 10
 
-1/2007
+1/2008
 
 Verwaltungsrechtspflegegesetz
 
 170.1
 
+2)2 Das Verwaltungsgericht stellt den Gerichtsschreiber und das Kanzleipersonal an. Die Verordnung des Regierungsrates über die Rechtsstellung
+des Staatspersonals 3) findet sinngemäss Anwendung.
+2)3 Personalrechtliche Streitigkeiten beurteilt das Obergericht als einzige
+Instanz im Beschwerdeverfahren.
+
+§ 33 4)
+1
+In der Regel tagt das Verwaltungsgericht in Fünferbesetzung, in jedem
+Fall bei Klagen und bei Beschwerden gegen den Regierungsrat.
+2
 In Fällen ohne grundsätzliche Bedeutung oder bei klarer Rechtslage
 sowie in der Funktion als Versicherungsgericht entscheidet das Gericht in
 Dreierbesetzung.
 3
 Jeder Richter ist zur Stimmabgabe verpflichtet.
 4
-Im übrigen regelt das Verwaltungsgericht Organisation und Geschäftsgang durch Verordnung 1).
-2
-
+Im übrigen regelt das Verwaltungsgericht Organisation und Geschäftsgang durch Verordnung 5).
 § 34
 Das Verwaltungsgericht erstattet dem Grossen Rat jährlich Bericht über
 seine Tätigkeit.
+
+Besetzung,
+Geschäftsgang
 
 Berichterstattung
 
@@ -594,30 +597,39 @@ II. Der Rekurs
 1
 Mit Rekurs anfechtbar sind Entscheide einer unteren Verwaltungsbehörde einschliesslich vorsorglicher Massnahmen und Vollstreckungsmassnahmen, sofern die Weiterzugsmöglichkeit nicht ausdrücklich durch
 Gesetz ausgeschlossen ist.
-2
-Verfahrensleitende und andere Zwischenentscheide sind selbständig weiterziehbar, sofern sie für den Betroffenen einen Nachteil zur Folge hätten,
-der sich später voraussichtlich nicht mehr beheben lässt.
 
 Anfechtbare
 Entscheide
 
-2. Rekursinstanzen
-§ 36
-Entscheide unterer Instanzen können mit Rekurs an die oberste Verwaltungsbehörde der Gemeinden, öffentlich-rechtlichen Korporationen oder
-selbständigen öffentlich-rechtlichen Anstalten weitergezogen werden.
+1) Fassung gemäss G vom 21. März 2007, in Kraft gesetzt auf den 1. Januar 2008.
+2) Fassung gemäss G betreffend die Abschaffung des Beamtenstatus vom
 
-Oberste Verwaltungsbehörden
-von Gemeinden,
-Korporationen
-und Anstalten
+20. Dezember 2000, in Kraft gesetzt auf den 1. Juni 2004.
 
-1) 173.21
+3) 177.112
+4) Fassung gemäss G vom 12. Mai 1997, in Kraft gesetzt auf den 15. September
 
-1/2007
+1997.
+
+5) 173.21
+
+1/2008
 
 11
 
 170.1
+
+Verwaltungsrechtspflegegesetz
+
+2
+Verfahrensleitende und andere Zwischenentscheide sind selbständig weiterziehbar, sofern sie für den Betroffenen einen Nachteil zur Folge hätten,
+der sich später voraussichtlich nicht mehr beheben lässt.
+
+2. Rekursinstanzen
+Oberste Verwaltungsbehörden
+von Gemeinden,
+Korporationen
+und Anstalten
 
 Kantonale
 Rekursinstanzen
@@ -627,12 +639,9 @@ Steuerrekurskommission
 Rekurskommission für die
 Gebäudeversicherung
 
-Rekurskommission für Strassenverkehrssachen
-
-Rekurskommission für Landwirtschaftssachen
-
-Verwaltungsrechtspflegegesetz
-
+§ 36
+Entscheide unterer Instanzen können mit Rekurs an die oberste Verwaltungsbehörde der Gemeinden, öffentlich-rechtlichen Korporationen oder
+selbständigen öffentlich-rechtlichen Anstalten weitergezogen werden.
 § 37 1)
 Die Zuständigkeit der kantonalen Rekursinstanzen richtet sich unter Vorbehalt der nachfolgenden Bestimmungen nach der übrigen Gesetzgebung.
 § 38
@@ -646,16 +655,6 @@ von Steuern einschliesslich Nach- und Strafsteuern sowie Steuerteilung;
 Die Rekurskommission für die Gebäudeversicherung beurteilt Rekurse
 gegen Entscheide von Organen der Gebäudeversicherung.
 
-§ 40 1)
-Die Rekurskommission für Strassenverkehrssachen beurteilt Rekurse
-gegen Entscheide des Strassenverkehrsamtes; ausgenommen sind Entscheide über die Strassensignalisation, die Strassenverkehrsabgaben sowie
-in personalrechtlichen Angelegenheiten.
-§ 41 4)
-Die Rekurskommission für Landwirtschaftssachen beurteilt Rekurse
-gegen:
-1. Entscheide der Bewilligungsbehörde gemäss Bundesgesetz über das
-bäuerliche Bodenrecht 5);
-2. Entscheide über die Bewilligung landwirtschaftlicher Pachtzinse;
 1) Fassung gemäss G vom 18. August 1993, in Kraft gesetzt auf den 1. Januar
 
 1994.
@@ -665,28 +664,28 @@ bäuerliche Bodenrecht 5);
 1994.
 
 3) Fassung gemäss G vom 3. Juli 2002, in Kraft gesetzt auf den 1. Januar 2003.
-4) Fassung gemäss G vom 20. April 1994, vom Bund genehmigt am 21. Oktober
-
-1994, in Kraft gesetzt auf den 1. Januar 1995.
-
-5) SR 211.412.11
 
 12
 
-1/2007
+1/2008
 
 Verwaltungsrechtspflegegesetz
 
-170.1
-
-3.
-4.
-
-Einspracheentscheide betreffend Bodenverbesserungen;
-Entscheide betreffend den Vollzug der Vorschriften über Investitionskredite und Betriebshilfe in der Landwirtschaft;
-5. 1) Einspracheentscheide betreffend den Vollzug der Vorschriften über
-Qualitätssicherung in der Milchwirtschaft 2).
-§ 42 3)
+§ 40 1)
+Die Rekurskommission für Strassenverkehrssachen beurteilt Rekurse
+gegen Entscheide des Strassenverkehrsamtes; ausgenommen sind Entscheide über die Strassensignalisation, die Strassenverkehrsabgaben sowie
+in personalrechtlichen Angelegenheiten.
+§ 41 2)
+Die Rekurskommission für Landwirtschaftssachen beurteilt Rekurse
+gegen:
+1. Entscheide der Bewilligungsbehörde gemäss Bundesgesetz über das
+bäuerliche Bodenrecht 3);
+2. Entscheide über die Bewilligung landwirtschaftlicher Pachtzinse;
+3. Einspracheentscheide betreffend Bodenverbesserungen;
+4. Entscheide betreffend den Vollzug der Vorschriften über Investitionskredite und Betriebshilfe in der Landwirtschaft;
+5. 4) Einspracheentscheide betreffend den Vollzug der Vorschriften über
+Qualitätssicherung in der Milchwirtschaft 5).
+§ 42 6)
 1
 Die Personalrekurskommission beurteilt Rekurse gegen personalrechtliche Entscheide der kantonalen Amtsstellen, der Staatskanzlei, der Departemente, der Bezirksgerichte sowie der obersten Gemeindeorgane in
 folgenden Fällen:
@@ -696,12 +695,52 @@ folgenden Fällen:
 4. Entscheide betreffend die Einschränkung von Grundrechten;
 5. Disziplinarische Entscheide betreffend die vom Volk oder vom
 Grossen Rat gewählten Personen.
+
+170.1
+
+Rekurskommission für Strassenverkehrssachen
+
+Rekurskommission für Landwirtschaftssachen
+
+Personalrekurskommission
+
+1) Fassung gemäss G vom 18. August 1993, in Kraft gesetzt auf den 1. Januar
+
+1994.
+
+2) Fassung gemäss G vom 20. April 1994, vom Bund genehmigt am 21. Oktober
+
+1994, in Kraft gesetzt auf den 1. Januar 1995.
+
+3) SR 211.412.11
+4) Eingefügt durch G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. Septem-
+
+ber 1997.
+
+5) SR 916.351.0
+6) Aufgehoben durch G vom 20. April 1994, wieder eingefügt durch G betreffend
+
+die Abschaffung des Beamtenstatus vom 20. Dezember 2000, in Kraft gesetzt
+auf den 1. Juni 2004.
+
+1/2008
+
+13
+
+170.1
+
+Verwaltungsrechtspflegegesetz
+
 2
 Im Rekursverfahren sind gleichzeitig vermögensrechtliche Ansprüche
 geltend zu machen, die sich auf den umstrittenen Entscheid beziehen. Die
 verwaltungsgerichtliche Klage wird ausgeschlossen.
 3
 Die Personalrekurskommission soll ausgewogen und unabhängig zusammengesetzt sein.
+
+Departement des
+Regierungsrates
+
 § 43
 Sofern nicht der Weiterzug an eine Rekurskommission offen steht, beurteilt das zuständige Departement Rekurse gegen Entscheide:
 1. der kantonalen Amtsstellen;
@@ -712,38 +751,10 @@ Sofern nicht der Weiterzug an eine Rekurskommission offen steht, beurteilt das z
 5. von Privaten oder privaten Organisationen, soweit sie öffentliche
 Verwaltungsaufgaben erfüllen.
 
-Personalrekurskommission
-
-Departement des
-Regierungsrates
-
-1) Eingefügt durch G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. Septem-
-
-ber 1997.
-
-2) SR 916.351.0
-3) Aufgehoben durch G vom 20. April 1994, wieder eingefügt durch G betreffend
-
-die Abschaffung des Beamtenstatus vom 20. Dezember 2000, in Kraft gesetzt
-auf den 1. Juni 2004.
-
-1/2007
-
-13
-
-170.1
-
-Verwaltungsrechtspflegegesetz
-
 3. Das Verfahren
 Rekursberechtigung
 
 Frist und Form
-
-Mangelhafte
-Rekursschrift
-
-Rekursgründe
 
 14
 
@@ -762,6 +773,11 @@ Beweismittel aufführen.
 2
 Für Rekurse gegen vorsorgliche Massnahmen und Vollstreckungsmassnahmen sowie in dringlichen Fällen kann die Frist bis auf fünf Tage
 herabgesetzt werden.
+
+1/2008
+
+Verwaltungsrechtspflegegesetz
+
 § 46
 1
 Genügt die Rekursschrift den gesetzlichen Anforderungen nicht und
@@ -781,19 +797,15 @@ In Angelegenheiten des eigenen Wirkungskreises der Gemeinden, der
 öffentlich-rechtlichen Korporationen oder der selbständigen öffentlichrechtlichen Anstalten kann sich der Rekurrent nicht auf Unangemessenheit des Entscheides berufen.
 3
 Neue Begehren verfahrensrechtlicher Art und neue tatsächliche Behauptungen sowie die Bezeichnung neuer Beweismittel sind zulässig.
-
-1/2007
-
-Verwaltungsrechtspflegegesetz
-
 § 48
-1
 Der Rekurs hat aufschiebende Wirkung, sofern nicht die Vorinstanz aus
 besonderen Gründen die Vollstreckbarkeit anordnet.
 1)2 Bei fristlosen Entlassungen kommt dem Rekurs keine aufschiebende
 Wirkung zu.
 1)3 Die Rekursinstanz oder ihr Vorsitzender kann einen gegenteiligen
 Entscheid treffen. Dieser ist endgültig.
+1
+
 § 49
 1
 Erweist sich der Rekurs nicht zum vornherein als unzulässig oder
@@ -805,6 +817,45 @@ Mit der Vernehmlassung überweist die Vorinstanz die Akten.
 3
 Die Rekursbehörde kann einen weiteren Schriftenwechsel oder eine
 mündliche Verhandlung anordnen.
+
+170.1
+
+Mangelhafte
+Rekursschrift
+
+Rekursgründe
+
+Aufschiebende
+Wirkung
+
+Vernehmlassung,
+mündliche
+Verhandlung
+
+1) Fassung
+
+gemäss G betreffend die Abschaffung des Beamtenstatus vom
+20. Dezember 2000, in Kraft gesetzt auf den 1. Juni 2004.
+
+1/2008
+
+15
+
+170.1
+
+Verständigungsversuch
+
+Erledigung
+durch Entscheid
+
+Erledigung durch
+Abschreibung
+
+Ergänzende
+Vorschriften
+
+Verwaltungsrechtspflegegesetz
+
 § 50
 Die Rekursinstanz strebt in geeigneten Fällen eine gütliche Verständigung
 an.
@@ -822,40 +873,6 @@ anzuhören.
 § 52
 Wird der Rekurs durch Vergleich, Rückzug oder Anerkennung erledigt
 oder gegenstandslos, wird er am Protokoll abgeschrieben.
-
-170.1
-
-Aufschiebende
-Wirkung
-
-Vernehmlassung,
-mündliche
-Verhandlung
-
-Verständigungsversuch
-
-Erledigung
-durch Entscheid
-
-Erledigung durch
-Abschreibung
-
-1) Fassung
-
-gemäss G betreffend die Abschaffung des Beamtenstatus vom
-20. Dezember 2000, in Kraft gesetzt auf den 1. Juni 2004.
-
-1/2007
-
-15
-
-170.1
-
-Ergänzende
-Vorschriften
-
-Verwaltungsrechtspflegegesetz
-
 § 53
 Im übrigen gelten die allgemeinen Verfahrensvorschriften sinngemäss.
 
@@ -863,90 +880,76 @@ III. Die Beschwerde
 1. Die Beschwerdeinstanzen
 Verwaltungsgericht
 
-Regierungsrat
-
 § 54 1)
-2)1 Unter Vorbehalt der Zuständigkeiten des Regierungsrates gemäss § 55,
-der Rekurskommission für Strassenverkehrssachen, der Rekurskommission für die Alters-, Hinterlassenen- und Invalidenversicherung in Angelegenheiten des Alters-, Hinterlassenen- und Invalidenversicherungsrechts
-des Bundes und der Rekurskommission für die Arbeitslosenversicherung
-können alle Entscheide der Rekursinstanzen, der Enteignungskommission
-und der Departemente mit Beschwerde beim Verwaltungsgericht angefochten werden.
-2
-Personalrechtliche Entscheide des Regierungsrates und des Obergerichtes im Sinn von § 42 Absatz 1 können mit Beschwerde beim Verwaltungsgericht angefochten werden.
-§ 55 3)
-1
-Soweit nicht die Verwaltungsgerichtsbeschwerde an das Bundesgericht
-offen steht, können beim Regierungsrat mit Beschwerde angefochten
-werden:
-01. 4)Entscheide gemäss § 34 Absatz 2 Ziffern 2 und 3 des Gesetzes über
-das Stimm- und Wahlrecht 5);
-1)
-02. ...;
-03. 1)...;
+2)1 Unter Vorbehalt der Zuständigkeiten des Regierungsrates gemäss § 55
+und der Rekurskommission für Strassenverkehrssachen können alle Entscheide der Rekursinstanzen, der Enteignungskommission und der Departemente mit Beschwerde beim Verwaltungsgericht angefochten werden, sofern die Entscheide nicht aufgrund eines Gesetzes endgültig sind
+oder die Weiterzugsmöglichkeit ausdrücklich ausgeschlossen ist.
 
 1) Fassung
 
 gemäss G betreffend die Abschaffung des Beamtenstatus vom
 20. Dezember 2000, in Kraft gesetzt auf den 1. Juni 2004.
-2) Fassung gemäss G vom 30. Juni 2004 betreffend die Änderung des Steuergesetzes, in Kraft gesetzt auf den 1. Januar 2005.
-3) Fassung gemäss G vom 18. August 1993, in Kraft gesetzt auf den 1. Januar
-1994.
-4) Fassung gemäss G über das Stimm- und Wahlrecht vom 15. März 1995, in Kraft
-gesetzt auf den 1. Juli 1995.
-5) 161.1
+2) Fassung gemäss G vom 21. März 2007, in Kraft gesetzt auf den 1. Januar 2008.
 
 16
 
-1/2007
+1/2008
 
 Verwaltungsrechtspflegegesetz
 
 170.1
 
-04. Entscheide des Departementes gemäss dem Gesetz über die Kulturförderung und die Kulturpflege 1);
+Personalrechtliche Entscheide des Regierungsrates und des Obergerichtes im Sinn von § 42 Absatz 1 können mit Beschwerde beim Verwaltungsgericht angefochten werden.
+2
+
+§ 55 1)
+1
+Soweit nicht die Verwaltungsgerichtsbeschwerde an das Bundesgericht
+offen steht, können beim Regierungsrat mit Beschwerde angefochten
+werden:
+01. 2)Entscheide gemäss § 34 Absatz 2 Ziffern 2 und 3 des Gesetzes über
+das Stimm- und Wahlrecht 3);
+4)
+02. ...;
+03. 4)...;
+04. Entscheide des Departementes gemäss dem Gesetz über die Kulturförderung und die Kulturpflege 5);
 05. Entscheide der Departemente über den Finanzausgleich und über
 Beiträge des Staates an Gemeinden, andere öffentlich-rechtliche
 Körperschaften sowie an Private;
 06. Entscheide der Departemente gemäss der Bundesgesetzgebung über
-den Strassenverkehr 2), soweit nicht die Rekurskommission gemäss
+den Strassenverkehr 6), soweit nicht die Rekurskommission gemäss
 § 40 zuständig ist sowie Entscheide betreffend gesteigerten Gemeingebrauch von öffentlichen Strassen und Wegen;
-07. Entscheide des Departementes gemäss der Verordnung der internationalen Schiffahrtskommission über die Schiffahrt auf dem Bodensee 3);
+07. Entscheide des Departementes gemäss der Verordnung der internationalen Schiffahrtskommission über die Schiffahrt auf dem Bodensee 7);
 08. Entscheide des Departementes gemäss § 19 des Gesetzes über den
-öffentlichen Verkehr 4);
+öffentlichen Verkehr 8);
 09. Entscheide des Departementes gemäss dem Gesetz über Massnahmen
-gegen die Arbeitslosigkeit mit Ausnahme der Arbeitslosenfürsorge 5);
+gegen die Arbeitslosigkeit mit Ausnahme der Arbeitslosenfürsorge 9);
 10. Entscheide des Departementes gemäss dem Gesetz über Massnahmen
-zur Förderung des Wohnungsbaues 6);
-7)
-11. ...;
-12. 8)Entscheide der Departemente in organisatorischen Angelegenheiten
-der Verwaltung.
-2
-Für das Verfahren gelten die Bestimmungen über den Rekurs.
+zur Förderung des Wohnungsbaues 10);
 
-2. Das Verfahren
-§ 56
-1
-Mit der Beschwerde können Rechtsverletzungen, welche für die Beurteilung einer Streitsache von Bedeutung sind, sowie unrichtige und unvollständige Feststellung des Sachverhaltes geltend gemacht werden.
-2
-Als Rechtsverletzungen gelten insbesondere:
-1. die unrichtige Anwendung oder die Nichtanwendung eines Rechtssatzes oder eines allgemein anerkannten Rechtsgrundsatzes;
+Regierungsrat
 
-Beschwerdegründe
+1) Fassung gemäss G vom 18. August 1993, in Kraft gesetzt auf den 1. Januar
 
-1) 442.1
-2) SR 741
-3) SR 747.223.1
-4) 742.1
-5) 837.1
-6) 842.1
-7) Fassung gemäss
+1994.
 
-G über kirchliche Paritätsverhältnisse und Verträge vom
-23. Februar 2000, in Kraft gesetzt auf den 1. Juli 2000.
-8) Fassung gemäss G vom 9. Juni 1999, in Kraft gesetzt auf den 1. Januar 2000.
+2) Fassung gemäss G über das Stimm- und Wahlrecht vom 15. März 1995, in Kraft
 
-1/2007
+gesetzt auf den 1. Juli 1995.
+
+3) 161.1
+4) Fassung
+
+gemäss G betreffend die Abschaffung des Beamtenstatus vom
+20. Dezember 2000, in Kraft gesetzt auf den 1. Juni 2004.
+5) 442.1
+6) SR 741
+7) SR 747.223.1
+8) 742.1
+9) 837.1
+10) 842.1
+
+1/2008
 
 17
 
@@ -954,25 +957,30 @@ G über kirchliche Paritätsverhältnisse und Verträge vom
 
 Verwaltungsrechtspflegegesetz
 
-2.
-3.
-4.
+11. 1)...;
+12. 2)Entscheide der Departemente in organisatorischen Angelegenheiten
+der Verwaltung.
+2
+Für das Verfahren gelten die Bestimmungen über den Rekurs.
 
-unrichtige rechtliche Beurteilung einer Tatsache;
-die Ermessensüberschreitung und der Ermessensmissbrauch;
-die Missachtung wesentlicher Verfahrensvorschriften.
-1)3 Das Verwaltungsgericht hat volle Überprüfungsbefugnis, wenn es als
-erste Rechtsmittelinstanz zu entscheiden hat, wenn seine Entscheide an
-eine Bundesinstanz mit unbeschränkter Überprüfungsbefugnis weitergezogen werden können oder wenn ein Gesetz oder Staatsvertrag dies
-vorschreibt.
+2. Das Verfahren
+Beschwerdegründe
 
 Frist und Form
 
-Neue Vorbringen
-
-Verfahrensleitung
-und Instruktion
-
+§ 56
+1
+Mit der Beschwerde können Rechtsverletzungen, welche für die Beurteilung einer Streitsache von Bedeutung sind, sowie unrichtige und unvollständige Feststellung des Sachverhaltes geltend gemacht werden.
+2
+Als Rechtsverletzungen gelten insbesondere:
+1. die unrichtige Anwendung oder die Nichtanwendung eines Rechtssatzes oder eines allgemein anerkannten Rechtsgrundsatzes;
+2. unrichtige rechtliche Beurteilung einer Tatsache;
+3. die Ermessensüberschreitung und der Ermessensmissbrauch;
+4. die Missachtung wesentlicher Verfahrensvorschriften.
+3)3 Das Verwaltungsgericht hat volle Überprüfungsbefugnis, wenn es als
+erste Rechtsmittelinstanz zu entscheiden hat, wenn seine Entscheide an
+eine Bundesinstanz mit unbeschränkter Überprüfungsbefugnis weitergezogen werden können oder wenn ein Gesetz oder Staatsvertrag dies
+vorschreibt.
 § 57
 1
 Die Beschwerdeschrift ist innert 20 Tagen seit der Eröffnung des angefochtenen Entscheides unter Beilage oder genauer Bezeichnung desselben
@@ -982,6 +990,21 @@ die Beweismittel aufführen.
 2
 Für Beschwerden gegen vorsorgliche Massnahmen und Vollstreckungsmassnahmen sowie in dringlichen Fällen kann die Frist bis auf fünf Tage
 herabgesetzt werden.
+
+1) Fassung
+
+gemäss G über kirchliche Paritätsverhältnisse und Verträge vom
+23. Februar 2000, in Kraft gesetzt auf den 1. Juli 2000.
+2) Fassung gemäss G vom 9. Juni 1999, in Kraft gesetzt auf den 1. Januar 2000.
+3) Fassung gemäss G vom 18. August 1993, in Kraft gesetzt auf den 1. Januar
+1994.
+
+18
+
+1/2008
+
+Verwaltungsrechtspflegegesetz
+
 § 58
 1
 Neue Begehren sind vor Verwaltungsgericht nicht zulässig.
@@ -989,7 +1012,6 @@ Neue Begehren sind vor Verwaltungsgericht nicht zulässig.
 Neue Tatsachen können die Parteien geltend machen, soweit dies durch
 den angefochtenen Entscheid nötig wird.
 § 59
-1
 Der Präsident oder ein von ihm als Instruktionsrichter bestimmtes
 Mitglied des Verwaltungsgerichtes leitet das Vorverfahren und trifft die
 vorsorglichen Massnahmen.
@@ -1000,20 +1022,7 @@ Beweisabnahme durch das Gericht angezeigt ist.
 dem Gericht zu erfolgen.
 2)4 Mehrere Beschwerden in der gleichen Sache können vereinigt werden,
 wenn sich daraus für das Verfahren Vorteile ergeben.
-
-1) Fassung gemäss G vom 18. August 1993, in Kraft gesetzt auf den 1. Januar
-
-1994.
-
-2) Eingefügt durch G vom 18. August 1993, in Kraft gesetzt auf den 1. Januar
-
-1994.
-
-18
-
-1/2007
-
-Verwaltungsrechtspflegegesetz
+1
 
 § 60
 Den Beteiligten ist Gelegenheit zu geben, sich zum Ergebnis des Beweisverfahrens zu äussern.
@@ -1024,18 +1033,15 @@ Nachteil ändern.
 § 62
 Im übrigen gelten die Bestimmungen über den Rekurs und die allgemeinen Verfahrensvorschriften sinngemäss.
 § 63
-1)1 Die Gerichtsferien dauern vom Montag vor Ostern bis Ostermontag,
+3)1 Die Gerichtsferien dauern vom Montag vor Ostern bis Ostermontag,
 vom 15. Juli bis 31. August und vom 21. Dezember bis 2. Januar.
-2
-Fällt der Ablauf einer gesetzlichen oder durch den Richter angesetzten
-Frist in die Gerichtsferien, gilt sie bis zum siebten Tag nach deren Ende
-als verlängert.
-2)3 Gerichtssitzungen und Augenscheine können auch während der Gerichtsferien durchgeführt werden, sofern die zur Teilnahme Berechtigten
-zustimmen.
-3)4 Die Gerichtsferien gelten nicht in Verfahren betreffend Erteilung oder
-Verweigerung einer Bewilligung für Bauten oder Anlagen.
 
 170.1
+
+Neue Vorbringen
+
+Verfahrensleitung
+und Instruktion
 
 Beweiswürdigung
 
@@ -1046,27 +1052,19 @@ Vorschriften
 
 Gerichtsferien
 
-IV. Die Klage beim Verwaltungsgericht
-1. Grundsatz
-§ 64
-Das Verwaltungsgericht beurteilt als einzige Instanz:
+1) Fassung gemäss G vom 18. August 1993, in Kraft gesetzt auf den 1. Januar
 
-Klagefälle
-
-1) Fassung gemäss G über die Zivilrechtspflege (Zivilprozessordnung) vom 6. Juli
-
-1988; 271.
+1994.
 
 2) Eingefügt durch G vom 18. August 1993, in Kraft gesetzt auf den 1. Januar
 
 1994.
 
-3) Fassung
+3) Fassung gemäss G über die Zivilrechtspflege (Zivilprozessordnung) vom 6. Juli
 
-gemäss G betreffend die Umsetzung des Projektes Brevi vom
-21. November 2001, in Kraft gesetzt auf den 1. April 2002.
+1988; 271.
 
-1/2007
+1/2008
 
 19
 
@@ -1074,9 +1072,24 @@ gemäss G betreffend die Umsetzung des Projektes Brevi vom
 
 Verwaltungsrechtspflegegesetz
 
-1.
+Fällt der Ablauf einer gesetzlichen oder durch den Richter angesetzten
+Frist in die Gerichtsferien, gilt sie bis zum siebten Tag nach deren Ende
+als verlängert.
+1)3 Gerichtssitzungen und Augenscheine können auch während der Gerichtsferien durchgeführt werden, sofern die zur Teilnahme Berechtigten
+zustimmen.
+2)4 Die Gerichtsferien gelten nicht in Verfahren betreffend Erteilung oder
+Verweigerung einer Bewilligung für Bauten oder Anlagen.
+3)5 In den Fällen vor Versicherungsgericht gilt Artikel 38 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts
+(ATSG) 4).
+2
 
-Streitigkeiten aus öffentlichem Recht mit Ausnahme von solchen
+IV. Die Klage beim Verwaltungsgericht
+1. Grundsatz
+Klagefälle
+
+§ 64
+Das Verwaltungsgericht beurteilt als einzige Instanz:
+1. Streitigkeiten aus öffentlichem Recht mit Ausnahme von solchen
 über Staatsbeiträge zwischen dem Staat Thurgau und Gemeinden,
 Gemeindezweckverbänden, öffentlich-rechtlichen Korporationen und
 selbständigen öffentlich-rechtlichen Anstalten sowie zwischen diesen
@@ -1085,17 +1098,32 @@ untereinander;
 zwischen Konzessionären untereinander sowie zwischen Konzessionären und anderen Nutzungsberechtigten;
 3. Entschädigungsansprüche aus der Änderung oder dem Widerruf einer
 Verwaltungsverfügung;
-4. 1) Klagen gemäss § 12 Absatz 1 des Gesetzes über die Verantwortlichkeit 2) sowie vermögensrechtliche Ansprüche gegen öffentliche Versicherungskassen;
-5. 3) Streitigkeiten aus öffentlichem Recht zwischen Familienausgleichskassen.
+4. 5) Klagen gemäss § 12 Absatz 1 des Gesetzes über die Verantwortlichkeit sowie vermögensrechtliche Ansprüche gegen öffentliche Versicherungskassen;
+
+1) Eingefügt durch G vom 18. August 1993, in Kraft gesetzt auf den 1. Januar
+
+1994.
+
+2) Fassung
+
+gemäss G betreffend die Umsetzung des Projektes Brevi vom
+21. November 2001, in Kraft gesetzt auf den 1. April 2002.
+3) Fassung gemäss G vom 21. März 2007, in Kraft gesetzt auf den 1. Januar 2008.
+4) SR 830.1
+5) Fassung gemäss G vom 18. August 1993, in Kraft gesetzt auf den 1. Januar
+1994.
+
+20
+
+1/2008
+
+Verwaltungsrechtspflegegesetz
+
+170.1
+
+5. 1) Streitigkeiten aus öffentlichem Recht zwischen Familienausgleichskassen.
 
 2. Das Verfahren
-Schriftenwechsel
-
-Vergleich
-
-Grundsatz der
-Öffentlichkeit
-
 § 65
 1
 Klage und Antwort sind schriftlich, unterzeichnet und im Doppel einzureichen.
@@ -1108,31 +1136,9 @@ Der Instruktionsrichter kann den Parteien einen schriftlichen Vergleichsvorschla
 Mündliche Verhandlungen vor Verwaltungsgericht sind allgemein
 zugänglich, sofern nicht wichtige öffentliche oder schutzwürdige private
 Interessen entgegenstehen.
-
-1) Fassung gemäss G vom 18. August 1993, in Kraft gesetzt auf den 1. Januar
-
-1994.
-
-2) 170.3; Fassung gemäss G betreffend die Abschaffung des Beamtenstatus vom
-
-20. Dezember 2000, in Kraft gesetzt auf den 1. Juni 2004.
-
-3) Eingefügt durch G über die Kinder- und Ausbildungszulagen vom 29. Septem-
-
-ber 1986; 836.1.
-
-20
-
-1/2007
-
-Verwaltungsrechtspflegegesetz
-
-170.1
-
+2
 Die Beratung des Gerichtes erfolgt unter Ausschluss der Parteien und der
 Öffentlichkeit.
-2
-
 § 68
 1
 Dritte, die durch einen Entscheid in ihren eigenen schutzwürdigen
@@ -1145,48 +1151,24 @@ Dritte, die am Verfahren teilnehmen, gelten als Beteiligte.
 Im übrigen richtet sich das Verfahren sinngemäss nach den Bestimmungen
 über die Beschwerde.
 
+Schriftenwechsel
+
+Vergleich
+
+Grundsatz der
+Öffentlichkeit
+
 Beteiligung
 Dritter
 
 Ergänzende
 Vorschriften
 
-V. Das Verwaltungsgericht als Versicherungsgericht 1)
-§ 69a 1)
-1
-Das Verwaltungsgericht beurteilt als einzige kantonale Instanz:
-1. 2) Beschwerden gemäss Artikel 86 sowie Streitigkeiten gemäss Artikel
-89 des Bundesgesetzes über die Krankenversicherung 3);
-2. 4) Streitigkeiten aus Zusatzversicherungen zur sozialen Krankenversicherung nach dem Bundesgesetz über die Krankenversicherung 3);
-4)
-3. Beschwerden gemäss Artikel 108 des Bundesgesetzes über die
-Unfallversicherung 5);
-4. 4) Beschwerden gemäss Artikel 100 und 104 des Bundesgesetzes über
-die Militärversicherung 6);
-5. 4) Klagen gemäss Artikel 73 des Bundesgesetzes über die berufliche
-Alters-, Hinterlassenen- und Invalidenvorsorge 7).
-2
-Der Präsident des Verwaltungsgerichtes beurteilt als Einzelrichter
-Streitigkeiten bis zu 2000 Franken.
+1) Eingefügt durch G über die Kinder- und Ausbildungszulagen vom 29. Sep-
 
-Zuständigkeit
+tember 1986; 836.1.
 
-1) Eingefügt durch G vom 18. August 1993, in Kraft gesetzt auf den 1. Januar
-
-1994.
-
-2) Fassung
-
-gemäss G über die Krankenversicherung vom 25. Oktober 1995
-(832.1), in Kraft gesetzt auf den 1. Januar 1996.
-3) SR 832.10
-4) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den
-1. September 1997.
-5) SR 832.20
-6) SR 833.1
-7) SR 831.40
-
-1/2007
+1/2008
 
 21
 
@@ -1194,29 +1176,71 @@ gemäss G über die Krankenversicherung vom 25. Oktober 1995
 
 Verwaltungsrechtspflegegesetz
 
+V. Das Verwaltungsgericht als Versicherungsgericht 1)
+Zuständigkeit
+
 Verfahren
 
+§ 69a 2)
 1
-
+Das Verwaltungsgericht beurteilt als einzige kantonale Instanz:
+1. sämtliche Streitigkeiten gemäss Artikel 57 ATSG 3);
+2. Klagen gemäss Artikel 73 des Bundesgesetzes über die berufliche
+Alters-, Hinterlassenen- und Invalidenvorsorge 4);
+3. Streitigkeiten aus Zusatzversicherungen zur sozialen Krankenversicherung
+nach
+dem
+Bundesgesetz
+über
+die
+Krankenversicherung 5);
+4. Streitigkeiten gemäss der Sozialversicherungsgesetzgebung des
+Kantons.
+2
+Das Verwaltungsgericht ist kantonales Schiedsgericht gemäss Artikel
+27bis des Bundesgesetzes über die Invalidenversicherung 6), Artikel 89 des
+Bundesgesetzes über die Krankenversicherung 5) und Artikel 57 des Bundesgesetzes über die Unfallversicherung 7). Es führt eine Liste mit geeigneten Schiedsrichtern zur Vertretung der beteiligten Versicherer und
+Leistungserbringer.
+3
+In Fällen ohne grundsätzliche Bedeutung oder bei klarer Rechtslage
+beurteilt der Präsident des Verwaltungsgerichtes als Einzelrichter Streitigkeiten bis zu 8 000 Franken.
 § 69b 1)
+1
 Unter Vorbehalt der besonderen Verfahrensvorschriften des Bundes
 gelten sinngemäss die Bestimmungen über das Beschwerde- und Klageverfahren vor dem Verwaltungsgericht.
-2)2 ...
+2)2 Die Artikel 34 bis 54 und 61 Buchstaben a bis c und e bis i ATSG 3)
+finden mit Ausnahme der Kostenlosigkeit auf alle Verfahren vor
+Versicherungsgericht sinngemäss Anwendung.
+
+1) Eingefügt durch G vom 18. August 1993, in Kraft gesetzt auf den 1. Januar
+
+1994.
+
+2) Fassung gemäss G vom 21. März 2007, in Kraft gesetzt auf den 1. Januar 2008.
+3) SR 830.1
+4) SR 831.40
+5) SR 832.10
+6) SR 831.20
+7) SR 832.20
+
+22
+
+1/2008
+
+Verwaltungsrechtspflegegesetz
+
+170.1
 
 4. Abschnitt: Ausserordentliche Rechtsmittel, Rechtsbehelfe
 I. Die Revision und die Erläuterung
+§ 70
+Die Revision und die Erläuterung von Entscheiden sind zulässig. Die
+Bestimmungen der Zivilprozessordnung 1) gelten sinngemäss.
+
 Anwendung der
 Zivilprozessordnung
 
-§ 70
-Die Revision und die Erläuterung von Entscheiden sind zulässig. Die
-Bestimmungen der Zivilprozessordnung 3) gelten sinngemäss.
-
 II. Die Aufsichtsbeschwerde
-Beschwerdefälle
-
-Zuständigkeit
-
 § 71
 1
 Aufsichtsbeschwerde kann in folgenden Fällen erhoben werden:
@@ -1233,29 +1257,31 @@ Die Aufsichtsbeschwerde ist an keine Frist gebunden.
 3
 Richtet sich die Aufsichtsbeschwerde gegen den Präsidenten oder das
 verfahrensleitende Mitglied einer Kollegialbehörde, ist diese zur Behandlung zuständig.
+§ 73
+Die Aufsichtsinstanz kann aufschiebende Wirkung erteilen.
 
-1) Eingefügt durch G vom 18. August 1993, in Kraft gesetzt auf den 1. Januar
+Beschwerdefälle
 
-1994.
+Zuständigkeit
 
-2) Fassung gemäss G vom 3. Juli 2002, in Kraft gesetzt auf den 1. Januar 2003.
-3) 271
+Aufschiebende
+Wirkung
 
-22
+1) 271
 
-1/2007
+1/2008
+
+23
 
 170.1
 
 Verwaltungsrechtspflegegesetz
 
-§ 73
-Die Aufsichtsinstanz kann aufschiebende Wirkung erteilen.
-
-Aufschiebende
-Wirkung
-
 III. Die Anzeige
+Begriff
+
+Anzeigerecht
+
 § 74
 Tatsachen, die im öffentlichen Interesse ein Einschreiten gegen eine
 Behörde von Amtes wegen erfordern, können Gegenstand einer Anzeige
@@ -1267,11 +1293,16 @@ erhoben werden.
 2
 Wer eine Anzeige erstattet, ist damit nicht am Verfahren beteiligt.
 
-Begriff
-
-Anzeigerecht
-
 5. Abschnitt: Kosten
+Grundsatz,
+amtliche Kosten
+
+Streitigkeiten
+
+Sonderfälle
+
+24
+
 § 76
 1
 Für Amtshandlungen der Behörden sind die vorgeschriebenen Gebühren
@@ -1290,22 +1321,6 @@ Kosten gehen zulasten eines Beteiligten, soweit er sie durch Verletzung
 wesentlicher Verfahrensvorschriften, durch nachträgliche Begehren oder
 Geltendmachung wichtiger Tatsachen oder Beweismittel, die er schon
 früher hätte vorbringen können, oder durch ungehöriges Verhalten verursacht hat.
-
-1/2007
-
-Grundsatz,
-amtliche Kosten
-
-Streitigkeiten
-
-Sonderfälle
-
-23
-
-170.1
-
-Verwaltungsrechtspflegegesetz
-
 2
 Sofern es die Umstände rechtfertigen, kann auf die Erhebung amtlicher
 Kosten verzichtet werden.
@@ -1314,13 +1329,9 @@ Von Kanton, Gemeinden, öffentlich-rechtlichen Korporationen und
 Anstalten mit Ausnahme der Kantonalbank werden in der Regel keine
 Gebühren erhoben.
 
-Kostenvorschuss
+1/2008
 
-Ausseramtliche
-Kosten
-
-Unentgeltliche
-Rechtspflege
+Verwaltungsrechtspflegegesetz
 
 § 79
 1
@@ -1344,10 +1355,23 @@ In der Regel wird Gemeinwesen keine Parteientschädigung zugesprochen.
 5
 In den übrigen Verwaltungsverfahren werden keine Parteientschädigungen zugesprochen.
 § 81
-1
 Einem bedürftigen Beteiligten kann auf Antrag die unentgeltliche
 Rechtspflege bewilligt werden, sofern das Verfahren nicht als aussichtslos
 oder mutwillig erscheint.
+4)2 Sofern es die Umstände erfordern, namentlich im Verfahren vor
+Verwaltungsgericht, kann einem Beteiligten ein für ihn unentgeltlicher, im
+kantonalen Anwaltsregister eingetragener Anwalt bewilligt werden.
+1
+
+170.1
+
+Kostenvorschuss
+
+Ausseramtliche
+Kosten
+
+Unentgeltliche
+Rechtspflege
 
 1) Fassung gemäss G vom 29. September 1997, in Kraft gesetzt auf den 1. Januar
 
@@ -1358,26 +1382,36 @@ oder mutwillig erscheint.
 und Baugesetzes, in Kraft gesetzt auf den 1. Januar 2007.
 
 3) 271
+4) Fassung gemäss Anwaltsgesetz vom 19. Dezember 2001, in Kraft gesetzt auf
 
-24
+den 1. August 2002.
 
-1/2007
+1/2008
 
-Verwaltungsrechtspflegegesetz
+25
 
 170.1
-
-1)2 Sofern es die Umstände erfordern, namentlich im Verfahren vor
-Verwaltungsgericht, kann einem Beteiligten ein für ihn unentgeltlicher, im
-kantonalen Anwaltsregister eingetragener Anwalt bewilligt werden.
-
-§ 82
-Das Nähere regelt der Grosse Rat durch Verordnung 2).
 
 Ergänzende
 Vorschriften
 
+Verwaltungsrechtspflegegesetz
+
+§ 82
+Das Nähere regelt der Grosse Rat durch Verordnung 1).
+
 6. Abschnitt: Vollzug
+Voraussetzungen
+
+Zuständigkeit
+
+Geldzahlung,
+Sicherheitsleistung
+
+Handlung,
+Dulden,
+Unterlassen
+
 § 83
 1
 Entscheide sind vollziehbar, sobald kein ordentliches Rechtsmittel mehr
@@ -1393,38 +1427,10 @@ Die amtlichen Kosten eines Rechtsmittelverfahrens werden durch die
 betreffende Rechtsmittelinstanz erhoben.
 § 85
 Auf Geldzahlung oder Sicherheitsleistung lautende Entscheide sind vollstreckbaren gerichtlichen Urteilen im Sinne des Bundesgesetzes über
-Schuldbetreibung und Konkurs 3) gleichgestellt.
+Schuldbetreibung und Konkurs 2) gleichgestellt.
 § 86
 Ist der Entscheid auf Vornahme einer Handlung, auf Dulden oder Unterlassen gerichtet und ist nicht Gefahr im Verzug, muss die Zwangsvollstreckung unter Ansetzung einer angemessenen Frist zunächst angedroht
 werden. Die Androhung ist nicht anfechtbar.
-1
-
-Voraussetzungen
-
-Zuständigkeit
-
-Geldzahlung,
-Sicherheitsleistung
-
-Handlung,
-Dulden,
-Unterlassen
-
-1) Fassung gemäss Anwaltsgesetz vom 19. Dezember 2001, in Kraft gesetzt auf
-
-den 1. August 2002.
-
-2) 631.1; 638.1
-3) SR 281.1
-
-1/2007
-
-25
-
-170.1
-
-Verwaltungsrechtspflegegesetz
-
 2
 Bleibt die Frist unbenützt, erfolgt die Zwangsvollstreckung, wenn nötig
 mit polizeilicher Hilfe, auf dem Weg der Ersatzvornahme oder durch
@@ -1432,10 +1438,16 @@ unmittelbaren Zwang. Die Behörde kann einen Dritten mit der Ersatzvornahme beau
 3
 Der Entscheid über die Zwangsvollstreckung ist innert fünf Tagen beim
 Regierungsrat anfechtbar.
+1
 
-Strafandrohung
+1) 631.1; 638.1
+2) SR 281.1
 
-Verwaltungsgerichtliche Klagen
+26
+
+1/2008
+
+Verwaltungsrechtspflegegesetz
 
 § 87
 1
@@ -1447,31 +1459,23 @@ Strafgesetzbuches 1) angedroht werden.
 § 88
 Urteile des Verwaltungsgerichtes gemäss § 64 werden nach den Vorschriften der Zivilprozessordnung 2) vollzogen.
 
-7. Abschnitt: Aufhebung, Änderung und Ergänzung bisherigen Rechtes
-Grundsatz
+170.1
 
+Strafandrohung
+
+Verwaltungsgerichtliche Klagen
+
+7. Abschnitt: Aufhebung, Änderung und Ergänzung bisherigen Rechtes
 § 89 3)
 Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden
 Bestimmungen aufgehoben.
 
-1) SR 311.0
-2) 271
-3) Aufhebung, Änderung und Ergänzung bisherigen Rechtes, ABl. 1981, Seiten
+Grundsatz
 
-874-889; § 89 wieder eingefügt durch G vom 18. August 1993.
-
-26
-
-1/2007
-
-Verwaltungsrechtspflegegesetz
-
-170.1
-
-§§ 90 – 128 1)
+§§ 90 – 128 3)
 
 8. Abschnitt: Übergangs- und Schlussbestimmungen
-§ 129 2)
+§ 129 4)
 Verfahren, welche vor dem Inkrafttreten dieses Gesetzes anhängig
 gemacht worden sind, werden nach bisherigem Recht zu Ende geführt.
 § 130
@@ -1482,14 +1486,16 @@ Verfahren
 
 Inkrafttreten
 
-1) Aufhebung, Änderung und Ergänzung bisherigen Rechtes, ABl. 1981, Seiten
+1) SR 311.0
+2) 271
+3) Aufhebung, Änderung und Ergänzung bisherigen Rechtes, ABl. 1981, Seiten
 
 874-889; § 89 wieder eingefügt durch G vom 18. August 1993.
 
-2) Fassung gemäss G vom 18. August 1993, in Kraft gesetzt auf den 1. Januar
+4) Fassung gemäss G vom 18. August 1993, in Kraft gesetzt auf den 1. Januar
 
 1994.
 
-1/2007
+1/2008
 
 27
