@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.1"
 title: "Gesetz über den Wald und den Schutz vor Naturereignissen"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/26732/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/26735/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5816"
 format: "pdf"
 ---
@@ -74,8 +74,11 @@ SECTION 2
 Autorités d’exécution et organisation forestière
 A. Autorités
 Art. 5
+
 Conseil d’Etat
+
 1 Le Conseil d’Etat exerce la haute surveillance dans les domaines régis par
+
 la présente loi.
 2 Il édicte les dispositions d’exécution.
 
@@ -144,9 +147,12 @@ Au besoin, la Direction tranche.
 4 Chaque triage est placé sous la responsabilité d’un forestier ou d’une
 forestière de triage.
 Art. 11
+
 b) Corporation de triage
+
 1 Chaque triage forme également une corporation de triage.
 2 Les propriétaires des forêts publiques qui forment l’unité de gestion se
+
 donnent une organisation juridique appropriée. Le Conseil d’Etat édicte les
 prescriptions minimales et règle la participation de l’Etat au coût des
 tâches exécutées par la corporation et qui incombent au canton de par la
@@ -240,8 +246,11 @@ Le règlement d’exécution détermine les modalités de perception de la taxe
 de compensation prévue à l’article 8 de la loi fédérale sur les forêts ainsi
 que son utilisation.
 Art. 20
+
 d) Contribution de plus-value
+
 1 Lorsque des avantages considérables résultent d’octrois d’autorisations de
+
 défrichement, ils font l’objet d’une compensation équitable sous la forme
 d’une contribution de plus-value prélevée par le Service.
 2 Cette contribution correspond à 50 % de la plus-value consécutive au
@@ -297,7 +306,7 @@ accord avec le Service.
 constructions et l’article 31 de la présente loi sont réservés.
 Art. 26
 Distance par rapport à la forêt
-Aucune construction ou installation non forestière, aucun dépôt
+1 Aucune construction ou installation non forestière, aucun dépôt
 permanent ou temporaire ne peut être érigé à moins de 20 mètres de la
 forêt.
 2 Des dérogations peuvent être accordées par l’autorité compétente pour
@@ -310,7 +319,6 @@ fédéral, être subordonnée à la signature, par le ou la bénéficiaire, d’
 décharge de responsabilité pour le préjudice qu’il ou elle pourrait subir du
 fait de chutes d’arbres ou de parties d’arbres. Cette décharge fait l’objet
 d’une mention au registre foncier.
-1
 
 7
 
@@ -388,6 +396,7 @@ Le Service est compétent pour délivrer les autorisations d’utilisation en
 forêt de substances dangereuses pour l’environnement.
 CHAPITRE 3
 Protection contre les catastrophes naturelles
+
 Art. 36
 Principe
 1 L’Etat veille à l’amélioration et au maintien du rôle protecteur des forêts
@@ -395,8 +404,11 @@ dans les bassins versants et à l’endiguement forestier des torrents.
 2 En cas de catastrophe naturelle, l’Etat avance les moyens financiers
 nécessaires aux secours de première urgence.
 Art. 37
+
 Mesures de prévention
+
 1 L’Etat définit la politique de lutte contre les dangers naturels. Il assure la
+
 coordination des mesures destinées à cette fin. Il dispose à cet effet de la
 Commission des dangers naturels.
 
@@ -414,11 +426,8 @@ des dangers par unité géographique, notamment par bassin versant.
 les principes et les mesures passives de prévention et de protection contre
 les dangers naturels à mettre en œuvre au niveau de l’aménagement local.
 Art. 38
-
 Tâches des communes
-
 1 Dans l’aménagement de leur territoire et lors de l’exécution des activités
-
 liées au terrain, les communes tiennent compte des bases existant en
 matière de dangers naturels, en particulier des cartes des dangers. Elles
 associent à leurs travaux les organes et services cantonaux compétents. Le
@@ -432,14 +441,19 @@ Entretien et exploitation des forêts
 SECTION 1
 Gestion des forêts
 Art. 39
+
 Forêts privées
+
 1 La gestion des forêts privées incombe aux propriétaires.
-2 L’Etat surveille la gestion des forêts privées. Il veille notamment au
+2 L’Etat
+
+surveille la gestion des forêts privées. Il veille notamment au
 respect des fonctions de la forêt et dispense son aide aux propriétaires
 conformément à la présente loi.
 Art. 40
 Forêts publiques
 Le Service est chargé de la gestion technique des forêts publiques.
+
 Art. 41
 Prescriptions particulières
 la fonction protectrice l’exige, le Conseil d’Etat peut édicter des
@@ -461,11 +475,8 @@ d’exploitation des forêts sont interdits.
 3 Il peut également prévoir des exceptions à l’interdiction des coupes rases
 pour permettre l’exécution de travaux sylvicoles particuliers.
 Art. 42
-
 Réserves forestières
-
 1 L’Etat peut constituer des réserves forestières. A cet effet, il collabore
-
 avec les propriétaires forestiers concernés.
 2 Les réserves forestières ont pour buts d’assurer la conservation de la
 diversité des espèces, notamment les associations végétales rares ainsi que
@@ -528,13 +539,11 @@ au besoin, de répondre à des enquêtes et de tolérer des relevés sur le
 terrain.
 Art. 47
 Documents de base
-Les documents de base comprennent les informations et les études
+1 Les documents de base comprennent les informations et les études
 nécessaires à la planification forestière. Ils portent notamment sur les
 conditions de station, les fonctions de la forêt ainsi que sur les dangers
 naturels et les données relatives à la protection de la nature.
 2 Ils sont élaborés et tenus à jour par le Service.
-1
-
 Art. 48
 
 Plan forestier régional
@@ -559,8 +568,11 @@ b) Elaboration
 2 Les propriétaires, les représentants et représentantes d’autres milieux
 intéressés et la population y sont associés.
 Art. 50
+
 c) Procédure d’approbation
+
 1 Le projet de plan fait l’objet d’un examen préalable auprès des services
+
 concernés de l’Etat.
 2 Le projet de plan est déposé au Service, à la préfecture et auprès des
 communes pendant un délai de consultation de deux mois, annoncé dans la
@@ -574,9 +586,12 @@ définitif de plan forestier régional et, dans la mesure où il a subi des
 modifications importantes, le soumet aux conseils communaux qui
 prennent position à l’intention du Conseil d’Etat.
 Art. 51
+
 d) Approbation et effet
+
 1 Le Conseil d’Etat adopte le plan forestier régional.
 2 Le plan forestier régional lie les autorités cantonales et communales.
+
 Art. 52
 e) Modification
 Le plan forestier régional est adapté chaque fois que les circonstances
@@ -697,47 +712,120 @@ financièrement.
 de l’économie forestière et de l’utilisation du bois de provenance indigène.
 SECTION 2
 Mesures d’encouragement et financement
+A. Subventions
 Art. 64
-
-Subventions
-a) Principe
-1 L’Etat subventionne en principe les mesures soutenues financièrement
-par la Confédération.
-2 L’Etat peut en outre subventionner :
-a) les frais de gestion des forêts publiques par le biais d’un système
-d’indemnisation selon les prestations fournies ;
-b) la promotion de l’utilisation du bois de provenance indigène comme
-matière première et source d’énergie ;
-c) la vulgarisation auprès des propriétaires forestiers ;
-d) la réalisation et la remise en état d’infrastructures forestières ;
+Produits cantonaux
+L’Etat peut octroyer des subventions pour les produits suivants, qui ne sont
+pas subventionnés par la Confédération :
+a) la régénération et les soins aux jeunes forêts ;
+b) les mesures liées à la fonction d’accueil du public dans les forêts ;
+c) les mesures destinées à assurer, en forêt, la qualité des nappes
+phréatiques et des sources d’eau potable ;
+d) la réalisation et la remise en état périodique d’infrastructures
+forestières en dehors des forêts protectrices ;
 16
 
 Forêts et protection contre les catastrophes naturelles – L
 
 921.1
 
-e) le regroupement de parcelles forestières ;
-f) la signalisation des routes forestières.
+e) les mesures d’amélioration des conditions de gestion de la propriété
+forestière ;
+f) la prévention et la réparation des dégâts aux forêts non protectrices
+ainsi que la planification et la réalisation des mesures répondant à
+l’article 38 ;
+g) la promotion de l’utilisation du bois de provenance indigène comme
+matière première et source d’énergie ;
+h) la vulgarisation auprès des propriétaires forestiers ;
+i) la signalisation des routes forestières.
+Art. 64a
+
+Produits fédéraux
+a) Principe
+L’Etat octroie des subventions pour des produits soutenus par la
+Confédération aux conditions posées par les articles 64b à 64e.
+Art. 64b b) Protection contre les catastrophes naturelles
+L’Etat octroie des subventions pour des mesures de protection de la
+population et des biens de valeur notable contre les catastrophes
+naturelles :
+a) s’il s’agit de mesures au sens de l’article 36 de la loi fédérale sur les
+forêts, et si
+b) les mesures correspondent aux objectifs et aux priorités de la
+convention-programme conclue entre la Confédération et le canton
+pour la durée de réalisation convenue, ou si
+c) les mesures correspondent aux conditions de la décision prise par
+l’autorité fédérale en application de l’article 36 al. 2 de la loi fédérale
+sur les forêts.
+Art. 64c c) Forêts protectrices
+L’Etat octroie des subventions pour des mesures nécessaires afin que les
+forêts protectrices puissent remplir leur rôle :
+a) s’il s’agit de mesures au sens de l’article 37 de la loi fédérale sur les
+forêts, et si
+b) les mesures correspondent aux objectifs et aux priorités de la
+convention-programme conclue entre la Confédération et le canton
+pour la durée de réalisation convenue.
+
+17
+
+Forêts et protection contre les catastrophes naturelles – L
+
+921.1
+
+Art. 64d d) Diversité biologique de la forêt
+L’Etat octroie des subventions pour des mesures destinées au maintien et à
+l’amélioration de la diversité biologique de la forêt :
+a) s’il s’agit de mesures au sens de l’article 38 de la loi fédérale sur les
+forêts, et si
+b) les mesures prévues à l’article 38 al. 1 let. a à d de la loi fédérale sur
+les forêts correspondent aux objectifs et aux priorités de la conventionprogramme conclue entre la Confédération et le canton pour la durée
+de réalisation convenue, ou si
+c) les mesures prévues à l’article 38 al. 1 let. e de la loi fédérale sur les
+forêts sont conformes aux conditions posées par la décision de
+l’autorité fédérale.
+Art. 64e e) Gestion des forêts
+L’Etat octroie des subventions pour des mesures améliorant la rentabilité
+de la gestion forestière :
+a) s’il s’agit de mesures au sens de l’article 38a de la loi fédérale sur les
+forêts, et si
+b) les mesures prévues à l’article 38a al. 1 let. a, b et d de la loi fédérale
+sur les forêts correspondent aux objectifs et aux priorités de la
+convention-programme conclue entre la Confédération et le canton
+pour la durée de réalisation convenue, ou si
+c) les mesures prévues à l’article 38a al. 1 let. c de la loi fédérale sur les
+forêts sont conformes aux conditions posées par la décision de
+l’autorité fédérale.
 Art. 65
-b) Conditions
+
+Conditions
+
 1 L’Etat peut lier ses prestations financières aux conditions suivantes :
+
 a) la Confédération participe aux frais ;
-b) le ou la bénéficiaire fournit une prestation adaptée à ses moyens ;
+b) le ou la bénéficiaire fournit une prestation propre adaptée à ses
+moyens, aux efforts personnels qu’on est en droit d’attendre de lui ou
+d’elle ainsi qu’aux autres sources de financement dont il ou elle
+pourrait disposer ;
 c) les mesures répondent aux exigences techniques économiques et
 écologiques ;
 d) les mesures sont conformes à la planification ;
 e) les bénéficiaires travaillent selon les principes de l’entreprise à buts
 multiples au sens de la législation sur les améliorations foncières ;
+18
+
+Forêts et protection contre les catastrophes naturelles – L
+
+921.1
+
 f) les tiers, en particulier les usufruitiers et usufruitières et les
 responsables des dégâts, participent au financement ;
-g) le ou la bénéficiaire adhère à l’unité de gestion.
+g) le ou la bénéficiaire adhère à l’unité de gestion ou collabore avec elle.
 2 Le Conseil d’Etat peut prévoir que des prestations financières ne soient
 accordées qu’à des bénéficiaires qui participent à des mesures d’entraide
 de l’économie forestière et de l’industrie du bois ou qui tiennent une
 comptabilité analytique.
 Art. 66
 
-c) Modes et critères
+Modes et critères
 
 1 La subvention est versée en principe selon un régime forfaitaire ou de
 
@@ -748,19 +836,39 @@ a) des particularités régionales ;
 b) des difficultés spéciales d’exécution des mesures ;
 c) de la capacité financière des bénéficiaires de la subvention ;
 d) de l’intérêt public inhérent à une mesure.
+3 Sous réserve de la procédure budgétaire, le Service met en œuvre et gère
+les engagements contractuels relatifs aux mesures d’encouragement
+prévues par la loi (contrats, conventions-programmes, projets).
+Art. 66a
+
+Consultation des collectivités intéressées
+
+1 Les conventions-programmes qui touchent les intérêts des communes leur
+
+sont soumises pour avis ; les intérêts des communes sont touchés lorsque
+celles-ci fournissent des prestations dans le domaine considéré.
+2 Lorsque la convention-programme concerne un grand nombre de
+communes, le dossier de consultation peut être adressé à l’Association des
+communes fribourgeoises en lieu et place des communes touchées.
+3 Le Service peut en outre consulter les corporations de triage intéressées.
+4 Le délai de consultation est de deux mois au moins.
 Art. 67
-d) Contrôle de l’exécution
+
+Contrôle de l’exécution
+
 1 L’autorité compétente veille à ce que les mesures qu’elle subventionne
+
 soient exécutées de manière économique, selon les règles de l’art, dans le
 respect de l’environnement et des conditions de subventionnement.
 2 En cas d’inexécution ou d’exécution imparfaite, elle peut révoquer la
 subvention et exiger le remboursement des montants versés.
-17
+19
 
 Forêts et protection contre les catastrophes naturelles – L
 
 921.1
 
+B. Autres mesures d’encouragement
 Art. 68
 Projets d’entreprises à buts multiples
 L’Etat prend en charge, sous déduction des subventions fédérales,
@@ -790,15 +898,14 @@ pour ce qui tient à la gestion des forêts domaniales.
 cours de période si des circonstances extraordinaires l’exigent.
 Art. 72
 b) Rapports et contrôle
-Direction présente au Conseil d’Etat, pour être soumis au Grand
+1 La Direction présente au Conseil d’Etat, pour être soumis au Grand
 Conseil, un rapport sur l’exécution du mandat de prestations :
 a) annuellement, dans le Compte rendu du Conseil d’Etat
 b) au terme du mandat, dans un rapport portant sur la période y relative.
 2 La Direction contrôle l’exécution du mandat et en informe régulièrement
 le Conseil d’Etat.
-1 La
 
-18
+20
 
 Forêts et protection contre les catastrophes naturelles – L
 
@@ -834,12 +941,13 @@ CHAPITRE 8
 Voies de droit
 Art. 76
 1 Les décisions prises en vertu de la présente loi sont sujettes à recours
+
 conformément au code de procédure et de juridiction administrative.
 2 Toutefois, les décisions du Service prises en application des articles 28 al.
 1, 31, 32 al. 1 et 45 de la présente loi sont sujettes à recours au Tribunal
-administratif.
+cantonal.
 
-19
+21
 
 Forêts et protection contre les catastrophes naturelles – L
 
@@ -863,8 +971,11 @@ comme une circonstance aggravante.
 4 La tentative et la complicité sont punissables.
 5…
 Art. 78
+
 Procédure
+
 1 La poursuite et le jugement des infractions prévues par les droits fédéral
+
 et cantonal ont lieu conformément au code de procédure pénale.
 2 Sur demande du ou de la juge, le Service donne son préavis.
 3 Toute décision prise par une autorité pénale en application de la présente
@@ -882,7 +993,7 @@ Art. 80
 Contraventions commises dans la gestion d’une entreprise
 1 Lorsqu’une contravention cantonale est commise dans la gestion d’une
 personne morale, d’une société de personnes, d’une entreprise individuelle
-20
+22
 
 Forêts et protection contre les catastrophes naturelles – L
 
@@ -921,16 +1032,26 @@ c) suppression et assainissement des décharges illégales en forêt (art. 33
 et 34) : cinq ans ;
 d) mise en œuvre de la formation des travailleurs et travailleuses
 forestiers (art. 61 al. 2) : trois ans.
-Art. 84
-Abrogation
-Le code forestier du 5 mai 1954 du canton de Fribourg (RSF 921.1) est
-abrogé.
-21
+Art. 83a d) Répartition des tâches entre la Confédération et les cantons
+1 Les prestations financières formellement garanties par l’Etat avant
+l’entrée en vigueur de la nouvelle répartition des tâches entre la
+23
 
 Forêts et protection contre les catastrophes naturelles – L
 
 921.1
 
+Confédération et les cantons ne sont fournies que si le décompte final
+relatif au projet réalisé est présenté jusqu’au 31 décembre 2010.
+2 Les prestations financières garanties par l’Etat dans le cadre de la
+création de réserves forestières sont, en fonction des disponibilités
+financières, capitalisées et versées dans l’année qui suit l’entrée en vigueur
+de la loi du 1er juillet 2008 modifiant la loi sur les forêts et la protection
+contre les catastrophes naturelles.
+Art. 84
+Abrogation
+Le code forestier du 5 mai 1954 du canton de Fribourg (RSF 921.1) est
+abrogé.
 Art. 85
 
 Modifications
@@ -960,6 +1081,12 @@ e) Loi sur l’aménagement du territoire et les constructions
 La loi du 9 mai 1983 sur l’aménagement du territoire et les constructions
 (RSF 710.1) est modifiée comme il suit :
 ...
+24
+
+Forêts et protection contre les catastrophes naturelles – L
+
+921.1
+
 Art. 90
 f) Loi sur les routes
 La loi du 15 décembre 1967 sur les routes (RSF 741.1) est modifiée
@@ -970,13 +1097,6 @@ g) Loi sur le domaine public
 La loi du 4 février 1972 sur le domaine public (RSF 750.1) est modifiée
 comme il suit :
 ...
-
-22
-
-Forêts et protection contre les catastrophes naturelles – L
-
-921.1
-
 Art. 92
 h) Loi sur l’Institut agricole de Grangeneuve
 La loi du 19 février 1992 sur l’Institut agricole de Grangeneuve (RSF
@@ -998,4 +1118,4 @@ Les articles 26, 31, 39, 40, 41 al. 1 et 2 et 46 à 57 ont été approuvés par 
 Département fédéral de l’environnement, des transports, de l’énergie et de
 la communication le 13.7.1999.
 
-23
+25
