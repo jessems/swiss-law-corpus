@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "222.5.91"
 title: "Beschluss über die Festsetzung eines Normalarbeitsvertrages für die Mitarbeiter im Hausdienst"
 lang: "de"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/22824/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/22827/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5194"
 format: "pdf"
 ---
@@ -48,7 +48,6 @@ Zimmermädchen,
 Wäscherin,
 Officemädchen,
 Haushälterin,
-
 1
 
 Normalarbeitsvertrag für die Mitarbeiter im Hausdienst – B
@@ -66,10 +65,15 @@ d) Arbeitnehmer, welche einem vorteilhafteren Normalarbeitsvertrag,
 Gesamtarbeitsvertrag oder öffentlich-rechtlichen Vertrag des Bundes,
 des Kantons oder der Gemeinde unterstellt sind.
 Art. 2
+
 Wirkungen (Art. 360 OR)
+
 1 Die Bestimmungen des vorliegenden NAV gelten unmittelbar für die ihm
+
 unterstellten Arbeitsverhältnisse, soweit nichts anderes verabredet wurde.
+
 2 Abweichungen von nachfolgenden Bestimmungen des NAV bedürfen zu
+
 ihrer Gültigkeit der schriftlichen Form:
 a) Artikel 4 Absatz 3;
 b) Artikel 5 Absatz 3;
@@ -126,14 +130,21 @@ Leistung sei vorgängig ausgeschlossen worden.
 ABSCHNITT II
 Allgemeine Pflichten
 Art. 5
+
 Sorgfalts- und Treuepflicht (Art. 321 a OR)
+
 1 Der Mitarbeiter hat die ihm übertragene Arbeit persönlich und sorgfältig
+
 auszuführen und die Anordnungen des Arbeitgebers zu befolgen.
+
 2 Er beachtet die Hausordnung, zeigt ein gebührendes Verhalten und ist zur
+
 Diskretion verpflichtet.
-3 Während der Dauer des Arbeitsverhältnisses ist es dem Arbeiter
+Während der Dauer des Arbeitsverhältnisses ist es dem Arbeiter
 untersagt, für Dritte zu arbeiten, soweit er dadurch die Interessen des
 Arbeitgebers verletzt.
+
+3
 
 3
 
@@ -155,11 +166,14 @@ ABSCHNITT III
 Arbeitszeit und Ferien
 A. Arbeits- und Ruhezeit
 Art. 7
+
 Arbeitszeit
+
 1 Die tägliche Arbeitszeit beträgt neun Stunden.
 2 In der Regel versteht sich ein Arbeitstag zwischen 6 Uhr morgens und 20
+
 Uhr abends.
-3 Der Mitarbeiter hat Anrecht auf eine oder mehrere entschädigte
+Der Mitarbeiter hat Anrecht auf eine oder mehrere entschädigte
 halbstündige Pausen. Im Falle häuslicher Gemeinschaft gewährt der
 Arbeitgeber unter anderem eine ausreichende Pause anlässlich der
 Mahlzeiten.
@@ -169,15 +183,19 @@ Arbeitsplatz zu verlassen.
 5 Beim Festsetzen der Arbeitszeit nimmt der Arbeitgeber so weit Rücksicht
 auf die Wünsche des Mitarbeiters, als diese mit den Bedürfnissen des
 Haushaltes vereinbar sind.
+3
+
 Art. 8
 Überstunden (Art. 321 c OR)
-1 Wenn Überstunden zwischen 20 Uhr abends und 6 Uhr morgens
+Wenn Überstunden zwischen 20 Uhr abends und 6 Uhr morgens
 auszuführen sind, wird der Ausgleich der Überstunden zu 125 % der
 Arbeitsstunden und die Vergütung zu 150 % des Lohnes festgesetzt.
 2 Im Allgemeinen beträgt die Ruhezeit zwischen zwei Arbeitstagen
 mindestens elf aufeinander folgende Stunden. Für Mitarbeiter, die ihr
 20. Lebensjahr noch nicht vollendet haben, und für schwangere Frauen
 darf die Ruhezeit nicht weniger als zwölf Stunden betragen.
+1
+
 4
 
 Normalarbeitsvertrag für die Mitarbeiter im Hausdienst – B
@@ -245,17 +263,21 @@ Arbeitgeber dem Mitarbeiter, unter Erwähnung der Lohnperiode, des
 Bruttolohnes und der verschiedenen gemachten Abzüge, eine Abrechnung
 aus.
 Art. 12
+
 Mindestlöhne
+
 1 Auf dem gesamten Kantonsgebiet betragen die minimalen monatlichen
+
 Bruttolöhne für:
+
 Fr.
 
 a) Arbeiter bis zum vollendeten 20. Lebensjahr
-2040.–
+2070.–
 b) Arbeiter ohne Ausbildung, älter als 20 Jahre
-2580.–
+2620.–
 c) qualifizierte Arbeiter
-3120.–
+3170.–
 2 Die Mindestlöhne sind am Anfang jedes Jahres dem Landesindex der
 Konsumentenpreise anzupassen (Basis: November des vorhergehenden
 Jahres; Indexstand 100: Dezember 1982).
@@ -342,10 +364,12 @@ Beendigung des Vertrages
 A. Bedingungen
 Art. 18
 Probezeit (Art. 335 b OR)
-1 Wenn eine Probezeit vorgesehen ist, so wird deren Dauer auf zwei
+Wenn eine Probezeit vorgesehen ist, so wird deren Dauer auf zwei
 Monate festgesetzt.
 2 Während der Probezeit beträgt die gegenseitige Kündigungsfrist sieben
 Tage, jeweils auf das Ende der Arbeitswoche.
+1
+
 Art. 19
 Unbefristetes Arbeitsverhältnis (Art. 335 c OR)
 Nach Ablauf der Probezeit kann das unbefristete Arbeitsverhältnis
@@ -390,11 +414,13 @@ Besondere Arbeitsverhältnisse
 A. Teilzeitmitarbeiter
 Art. 22
 Begriff
-1 Den nachfolgenden abweichenden Bestimmungen sind Mitarbeiter im
+Den nachfolgenden abweichenden Bestimmungen sind Mitarbeiter im
 Stundenlohn, welche mindestens zwei Stunden pro Woche bei einem oder
 mehreren Arbeitgebern arbeiten, unterstellt.
 2 Der Mitarbeiter, der jedoch mindestens zehn Stunden pro Woche für den
 gleichen Arbeitgeber arbeitet, ist den allgemeinen Bestimmungen des NAV
+1
+
 9
 
 Normalarbeitsvertrag für die Mitarbeiter im Hausdienst – B
@@ -450,7 +476,6 @@ Normalarbeitsvertrag für die Mitarbeiter im Hausdienst – B
 
 sind diese durch einen monatlichen Pauschalbeitrag zu ersetzen, der sich
 gemäss Vorschriften der AHV bestimmt.
-
 Art. 29
 
 Ausbildung
@@ -463,10 +488,10 @@ Unterricht besuchen.
 
 nötige Freizeit zum Besuch des Lehrgangs und dessen Vorbereitung
 einzuräumen.
-
 C. Junge Freiwillige
+
 Art. 30
-1 Den nachfolgenden, von den Artikeln 26-28 NAV abweichenden
+Den nachfolgenden, von den Artikeln 26-28 NAV abweichenden
 Bestimmungen sind die Freiwilligen vom 15. bis zum vollendeten 17.
 Lebensjahr unterstellt, welche von der obligatorischen Schulpflicht befreit
 sind und sich im Sinne einer allgemeinen Ausbildung in einem privaten
@@ -482,11 +507,16 @@ c) Die Bewilligung für die abendlichen Ausgänge ist im voraus zwischen
 dem Arbeitgeber und den Eltern der Freiwilligen zu vereinbaren.
 d) Jugendliche dürfen bis zum vollendeten 16. Altersjahr nicht zu
 Überzeitarbeit eingesetzt werden.
+1
+
 ABSCHNITT VIII
 Schlussbestimmungen
 Art. 31
+
 Übergangsrecht
+
 1 Ab dem Inkrafttreten ist der vorliegende NAV auf die laufenden Verträge
+
 anwendbar.
 
 11
@@ -503,10 +533,12 @@ Monaten nach Inkrafttreten des NAV anzupassen.
 
 Art. 32
 Überwachung
-1 Das Amt für den Arbeitsmarkt überwacht die Entwicklung der
+Das Amt für den Arbeitsmarkt überwacht die Entwicklung der
 Beschäftigung und der Löhne und unterrichtet die betreffenden Verbände.
 2 Es überwacht die Veröffentlichung der Vorschriften bezüglich
 Mindestlohn sowie der pauschalen Entschädigungsansätze für Naturallohn.
+1
+
 Art. 33
 Inkrafttreten
 1 Dieser Normalarbeitsvertrag tritt am 1. Juli 1989 in Kraft.
