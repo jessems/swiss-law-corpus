@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664"
 title: "Verordnung des EDI vom 29. November 1976 über die Abgabe von Hilfsmitteln durch die Invalidenversicherung (HVI)"
 short: "HVI"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2664_2664_2664-20040101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2664_2664_2664-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ durch die Invalidenversicherung
 831.232.51
 
 (HVI)1
-vom 29. November 1976 (Stand am 25. November 2003)
+vom 29. November 1976 (Stand am 1. Januar 2008)
 
 Das Eidgenössische Departement des Innern,
 gestützt auf Artikel 14 der Verordnung vom 17. Januar 19612
@@ -44,9 +44,9 @@ Anspruch auf Hilfsmittel
 
 soweit diese für die Fortbewegung, die Herstellung des Kontaktes mit der Umwelt
 oder für die Selbstsorge notwendig sind.
-2 Anspruch auf die in dieser Liste mit (*) bezeichneten Hilfsmittel besteht nur, so-
+2 Anspruch auf die in dieser Liste mit (*) bezeichneten Hilfsmittel besteht nur,
 
-weit diese für die Ausübung einer Erwerbstätigkeit oder die Tätigkeit im Aufgabenbereich, für die Schulung, die Ausbildung, die funktionelle Angewöhnung oder
+soweit diese für die Ausübung einer Erwerbstätigkeit oder die Tätigkeit im Aufgabenbereich, für die Schulung, die Ausbildung, die funktionelle Angewöhnung
 
 AS 1976 2664
 1
@@ -62,7 +62,7 @@ SR 831.20
 
 Invalidenversicherung
 
-für die in der zutreffenden Ziffer des Anhangs ausdrücklich genannte Tätigkeit
+oder für die in der zutreffenden Ziffer des Anhangs ausdrücklich genannte Tätigkeit
 notwendig sind.4
 3 Der Anspruch erstreckt sich auch auf das invaliditätsbedingt notwendige Zubehör
 
@@ -70,40 +70,42 @@ und die invaliditätsbedingten Anpassungen.
 4 Es besteht nur Anspruch auf Hilfsmittel in einfacher und zweckmässiger Ausfüh-
 
 rung. Durch eine andere Ausführung bedingte zusätzliche Kosten hat der Versicherte
-selbst zu tragen. Beim Fehlen von vertraglich vereinbarten Tarifen können vom
-Bundesamt für Sozialversicherung angemessene Höchstbeiträge im Sinne von Artikel 27 IVG5 festgelegt werden.
+selbst zu tragen. Fehlen vertraglich vereinbarte Tarife im Sinne von Artikel 27
+Absatz 1 IVG5, so gelten die im Anhang festgelegten Höchstbeiträge. Fehlen auch
+solche Höchstbeiträge, so werden die effektiven Kosten vergütet.6
 5 Begnügt sich ein Versicherter, der Anspruch auf ein in der Liste des Anhangs auf-
 
 geführtes Hilfsmittel hat, mit einem andern, kostengünstigeren Hilfsmittel, das dem
-gleichen Zwecke wie das ihm zustehende dient, so ist ihm dieses selbst dann abzugeben, wenn es in der Liste nicht aufgeführt ist.6
-Art. 37
+gleichen Zwecke wie das ihm zustehende dient, so ist ihm dieses selbst dann abzugeben, wenn es in der Liste nicht aufgeführt ist.7
+Art. 38
 
 Abgabeform
 
-Kostspielige Hilfsmittel, die ihrer Art nach auch für andere Versicherte Verwendung
-finden können, werden leihweise abgegeben. In besonderen Fällen, die in der Liste
-im Anhang umschrieben sind, erhält der Versicherte einmalige oder periodische
-Beiträge an ein angeschafftes bzw. die Mietkosten für ein gemietetes Hilfsmittel.
-Alle übrigen Hilfsmittel erhält der Versicherte zu Eigentum.
-Art. 4
+1 Die Hilfsmittel werden zu Eigentum abgegeben, sofern in dieser Verordnung nicht
 
-Überlassung zu weiterem Gebrauch
+etwas anderes bestimmt wird.
+2 Kostspielige Hilfsmittel, die ihrer Art nach auch für andere Versicherte Verwen-
 
-1 Fallen die Anspruchsvoraussetzungen von Artikel 21 Absatz 1 IVG8 dahin, so kön-
+dung finden können, werden leihweise abgegeben.
+Art. 3bis 9
 
-nen leihweise abgegebene Hilfsmittel dem Versicherten zu weiterem Gebrauch überlassen werden, solange er sie zur Fortbewegung, zur Herstellung des Kontaktes mit
-der Umwelt oder zur Selbstsorge benötigt. ...9
-2 Dem Versicherten steht jederzeit das Recht zu, leihweise abgegebene Hilfsmittel
-zu einem angemessenen Kaufpreis als Eigentum zu erwerben.
+Vergütung von Hilfsmitteln
 
-Art. 5
+1 In den im Anhang umschriebenen Fällen kann die Versicherung:
 
-Rücknahme zur Weiterverwendung
+a.
 
-Leihweise abgegebene Hilfsmittel, auf die kein Anspruch mehr besteht und die dem
-Versicherten nicht zu weiterem Gebrauch überlassen werden, sind zurückzuerstatten
-und von der Versicherung bis zur Weiterverwendung in geeigneten Depots zu
-lagern.
+dem Versicherten einmalige oder periodische Beiträge an ein von ihm angeschafftes Hilfsmittel zahlen;
+
+b.
+
+dem Versicherten eine Pauschale für die Anschaffung eines Hilfsmittels zahlen;
+
+c.
+
+die Mietkosten für ein gemietetes Hilfsmittel übernehmen.
+
+2 Die Höhe der Vergütungen sind im Anhang festgelegt.
 
 4
 5
@@ -117,79 +119,84 @@ lagern.
 Fassung gemäss Ziff. I der V des EDI vom 21. Sept. 1982, in Kraft seit 1. Jan. 1983
 (AS 1982 1931).
 SR 831.20
+Fassung gemäss Ziff. I der V des EDI vom 22. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6039).
 Eingefügt durch Ziff. I der V des EDI vom 24. Nov. 1988, in Kraft seit 1. Jan. 1989
 (AS 1988 2236).
-Fassung gemäss Ziff. I der V des EDI vom 13. Nov. 1985, in Kraft seit 1. Jan. 1986
-(AS 1985 2010).
-SR 831.20
-Letzter Satz aufgehoben durch Ziff. I der V des EDI vom 13. Nov. 1985 (AS 1985 2010).
+Fassung gemäss Ziff. I der V des EDI vom 22. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6039).
+Eingefügt durch Ziff. I der V des EDI vom 22. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6039).
 
 Abgabe von Hilfsmitteln
 
-Art. 6
+Art. 4
 
 831.232.51
 
+Überlassung zu weiterem Gebrauch
+
+1 Fallen die Anspruchsvoraussetzungen von Artikel 21 Absatz 1 IVG10 dahin, so
+
+können leihweise abgegebene Hilfsmittel dem Versicherten zu weiterem Gebrauch
+überlassen werden, solange er sie zur Fortbewegung, zur Herstellung des Kontaktes
+mit der Umwelt oder zur Selbstsorge benötigt. ...11
+2 Dem Versicherten steht jederzeit das Recht zu, leihweise abgegebene Hilfsmittel
+
+zu einem angemessenen Kaufpreis als Eigentum zu erwerben.
+Art. 5
+
+Rücknahme zur Weiterverwendung
+
+Leihweise abgegebene Hilfsmittel, auf die kein Anspruch mehr besteht und die dem
+Versicherten nicht zu weiterem Gebrauch überlassen werden, sind zurückzuerstatten
+und von der Versicherung bis zur Weiterverwendung in geeigneten Depots zu
+lagern.
+Art. 612
+
 Sorgfaltspflicht
 
-1 Von der Versicherung abgegebene Hilfsmittel sind sorgfältig zu verwenden. Die
+1 Von der Versicherung abgegebene Hilfsmittel sind sorgfältig zu gebrauchen.
+2 Wird ein Hilfsmittel wegen Verletzung der Sorgfaltspflicht vorzeitig gebrauchs-
 
-Abgabe kann unter Auflagen erfolgen, welche eine Zweckentfremdung verhindern.
-Motorfahrzeuge dürfen nur im Rahmen einer von der Versicherung festgelegten
-Kilometerquote für nicht berufsbedingte Fahrten verwendet werden.
-2 Wird ein Hilfsmittel wegen schwerer Verletzung der Sorgfaltspflicht oder Nichtbe-
+untauglich, so hat der Versicherte eine angemessene Entschädigung zu leisten.
+Art. 6bis 13
 
-achtung besonderer Auflagen vorzeitig gebrauchsuntauglich, so hat der Versicherte
-eine angemessene Entschädigung zu leisten.10
-Art. 7
+Zweckmässige Verwendung
+
+1 Der Versicherte hat die Vergütungen nach Artikel 3bis Absatz 1 Buchstaben a und
+
+b entsprechend ihrem vorgesehenen Zweck zu verwenden.
+2 Um eine Zweckentfremdung von Hilfsmitteln zu verhindern, kann die Abgabe mit
+Auflagen verbunden werden. Wird ein Hilfsmittel wegen Nichtbeachtung der Auflagen vorzeitig gebrauchsuntauglich, so hat der Versicherte eine angemessene Entschädigung zu leisten.
+
+Art. 714
 
 Gebrauchstraining, Reparatur und Betrieb
 
 1 Setzt der Gebrauch eines Hilfsmittels ein besonderes Training des Versicherten
 
 voraus, so übernimmt die Versicherung die dadurch entstehenden Kosten.
-2 Bedarf ein von der Versicherung abgegebenes Hilfsmittel trotz sorgfältigem Ge-
+2 Muss
 
-brauch der Reparatur, Anpassung oder teilweisen Erneuerung, so übernimmt die
-Versicherung die Kosten, sofern nicht ein Dritter ersatzpflichtig ist. Bei Motorfahrzeugen werden diese Kosten nur übernommen, wenn die Kilometerquote gemäss
-Artikel 6 Absatz 1 nicht überschritten wurde. ...11.12
-3 An die Kosten für den Betrieb und den Unterhalt von Hilfsmitteln gewährt die
+ein von der Versicherung abgegebenes Hilfsmittel trotz sorgfältigem
+Gebrauch repariert, angepasst oder teilweise erneuert werden, so übernimmt die
+Versicherung die Kosten, sofern nicht ein Dritter ersatzpflichtig ist. Von den Versicherten kann eine Kostenbeteiligung verlangt werden. Die Höhe der Kostenbeteiligung ist im Anhang festgelegt.
 
-Versicherung einen jährlichen Beitrag. Dieser wird vom Bundesamt für Sozialversicherung festgelegt. Betriebs- und Unterhaltskosten für Motorfahrzeuge werden von
-der Versicherung nicht übernommen.13 14
-4 An die Kosten für die Haltung eines Blindenführhundes gewährt die Versicherung
-
-einen monatlichen Beitrag. Dieser wird vom Bundesamt für Sozialversicherung
-festgelegt.15
-
-3. Abschnitt: Ersatzleistungen
-Art. 8
-
-Anspruch auf Kostenvergütung für Hilfsmittel
-
-1 Schafft ein Versicherter ein Hilfsmittel nach der im Anhang aufgeführten Liste sel-
-
-ber an oder kommt er für die Kosten einer invaliditätsbedingten Anpassung selber
-auf, so hat er Anspruch auf Ersatz der Kosten, die der Versicherung bei eigener Anschaffung oder Kostenübernahme entstanden wären.16
 10
 11
 12
 13
 14
-15
-16
 
-Fassung gemäss Ziff. I der V des EDI vom 21. Sept. 1982, in Kraft seit 1. Jan. 1983
-(AS 1982 1931).
-Letzter Satz aufgehoben durch Ziff. I der V des EDI vom 24. Nov. 1988 (AS 1988 2236).
-Fassung gemäss Ziff. I der V des EDI vom 21. Sept. 1982, in Kraft seit 1. Jan. 1983
-(AS 1982 1931).
-Fassung des Satzes gemäss Ziff. I der V des EDI vom 6. Nov. 1998, in Kraft seit 1. Jan.
-1999 (AS 1998 3024).
-Fassung gemäss Ziff. I der V des EDI vom 19. Dez. 1996 (AS 1997 563).
-Fassung gemäss Ziff. I der V des EDI vom 19. Dez. 1996 (AS 1997 563).
-Fassung gemäss Ziff. I der V des EDI vom 24. Nov. 1988, in Kraft seit 1. Jan. 1989
-(AS 1988 2236).
+SR 831.20
+Letzter Satz aufgehoben durch Ziff. I der V des EDI vom 13. Nov. 1985 (AS 1985 2010).
+Fassung gemäss Ziff. I der V des EDI vom 22. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6039).
+Eingefügt durch Ziff. I der V des EDI vom 22. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6039).
+Fassung gemäss Ziff. I der V des EDI vom 22. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6039).
 
 3
 
@@ -197,13 +204,34 @@ Fassung gemäss Ziff. I der V des EDI vom 24. Nov. 1988, in Kraft seit 1. Jan. 1
 
 Invalidenversicherung
 
-2 Bei den durch das Bundesamt für Sozialversicherung zu bezeichnenden kostspieli-
+3 An die Kosten für den Betrieb und den Unterhalt von Hilfsmitteln gewährt die
 
-gen Hilfsmitteln, die ihrer Art nach auch für andere Versicherte Verwendung finden
-können, wird die Kostenvergütung in Form jährlicher Amortisationsbeiträge geleistet, welche entsprechend den Kosten und der möglichen voraussichtlichen Benützungsdauer festgesetzt werden.17
+Versicherung einen jährlichen Beitrag in der Höhe der effektiven Kosten, höchstens
+jedoch 485 Franken, sofern im Anhang nicht ein anderer Beitrag festgelegt wird.
+Betriebs- und Unterhaltskosten für Motorfahrzeuge werden von der Versicherung
+nicht übernommen.
+4 An die Kosten für die Haltung eines Blindenführhundes gewährt die Versicherung
+
+einen monatlichen Beitrag. Dieser ist im Anhang festgelegt.
+
+3. Abschnitt: Ersatzleistungen
+Art. 815
+
+Anspruch auf Kostenvergütung für Hilfsmittel
+
+1 Schafft ein Versicherter ein Hilfsmittel nach der im Anhang aufgeführten Liste
+
+selber an oder kommt er für die Kosten einer invaliditätsbedingten Anpassung selber
+auf, so hat er Anspruch auf Ersatz der Kosten, die der Versicherung bei eigener
+Anschaffung oder Kostenübernahme entstanden wären.
+2 Bei den durch das Bundesamt für Sozialversicherungen zu bezeichnenden kost-
+
+spieligen Hilfsmitteln, die ihrer Art nach auch für andere Versicherte Verwendung
+finden können, wird die Kostenvergütung in Form jährlicher Amortisationsbeiträge
+geleistet; die Beiträge werden entsprechend den Kosten und der möglichen voraussichtlichen Benützungsdauer festgesetzt.
 3 Die Kostenvergütung kann unter Auflagen erfolgen, welche eine Zweckentfrem-
 
-dung des Hilfsmittels verhindern und bei Nichtgebrauch eine Übereignung des
+dung des Hilfsmittels verhindern und bei Nichtgebrauch eine Übereinigung des
 Hilfsmittels an die Versicherung vorsehen.
 Art. 9
 
@@ -223,45 +251,61 @@ den Beruf auszuüben oder
 
 c.
 
-besondere Fähigkeiten zu erwerben, welche die Aufrechterhaltung des Kontakts mit der Umwelt ermöglichen.18
+besondere Fähigkeiten zu erwerben, welche die Aufrechterhaltung des Kontakts mit der Umwelt ermöglichen.16
 
 2 Die monatliche Vergütung darf weder den Betrag des monatlichen Erwerbsein-
 
 kommens der versicherten Person noch den anderthalbfachen Mindestbetrag der
-ordentlichen Altersrente übersteigen.19
+ordentlichen Altersrente übersteigen.17
 
-4. Abschnitt: Schlussbestimmung
-Art. 10
-1 Die Verordnung vom 4. August 197220 über die Abgabe von Hilfsmitteln durch die
-
-Invalidenversicherung in Sonderfällen (HV) wird aufgehoben.
-2 Diese Verordnung tritt am 1. Januar 1977 in Kraft.
-
+15
+16
 17
-18
-19
-20
 
 4
 
-Fassung gemäss Ziff. I der V des EDI vom 24. Nov. 1988, in Kraft seit 1. Jan. 1989
-(AS 1988 2236).
+Fassung gemäss Ziff. I der V des EDI vom 22. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6039).
 Fassung gemäss Ziff. I der V des EDI vom 13. Nov. 1985, in Kraft seit 1. Jan. 1986
 (AS 1985 2010).
 Fassung gemäss Ziff. I der V des EDI vom 6. Nov. 1998, in Kraft seit 1. Jan. 1999
 (AS 1998 3024).
-[AS 1972 1752]
 
 Abgabe von Hilfsmitteln
 
 831.232.51
-Anhang21
+
+4. Abschnitt: Schlussbestimmung
+Art. 10
+1 Die Verordnung vom 4. August 197218 über die Abgabe von Hilfsmitteln durch die
+Invalidenversicherung in Sonderfällen (HV) wird aufgehoben.
+2 Diese Verordnung tritt am 1. Januar 1977 in Kraft.
+
+Schlussbestimmung zur Änderung vom 22. November 200719
+Für Elektrobetten, die vor dem 1. Januar 2008 in Miete genommen werden,
+übernimmt die Versicherung die Kosten im bisherigen Umfang längstens bis zum
+31. Dezember 2008 weiter.
+
+18
+19
+
+[AS 1972 1752]
+AS 2007 6039
+
+5
+
+831.232.51
+
+Invalidenversicherung
+
+Anhang20
 
 Liste der Hilfsmittel
 1
 
 Prothesen
 
+Vergütung gemäss Tarifvertrag mit dem Schweizerischen Verband der OrthopädieTechniker (SVOT)
 1.01
 
 Definitive funktionelle Fuss- und Beinprothesen
@@ -273,13 +317,15 @@ Definitive Hand- und Armprothesen
 1.03
 
 Definitive Brust-Exoprothesen
-nach Mamma-Amputation oder bei Vorliegen eines Poland-Syndroms oder
-Agenesie der Mamma.
+Nach Mamma-Amputation oder bei Vorliegen eines Poland-Syndroms oder
+Agenesie der Mamma. Höchstbeitrag pro Kalenderjahr 500 Franken für
+einseitige und 900 Franken für beidseitige Versorgung..
 
 2
 
 Orthesen
 
+Vergütung gemäss Tarifvertrag mit SVOT
 2.01
 
 Beinorthesen
@@ -297,36 +343,42 @@ nicht oder nur ungenügend zu beeinflussen ist.
 
 2.04
 
-Halsorthesen
-
 3
+
+20
+
+6
+
+Halsorthesen
 
 ...
 
+Bereinigt gemäss Ziff. I der V des EDI vom 21. Sept. 1982 (AS 1982 1931), vom
+2. Aug. 1983 (AS 1983 1165), vom 13. Nov. 1985 (AS 1985 2010), vom 24. Nov. 1988
+(AS 1988 2236), vom 9. Okt. 1992 (AS 1992 2406), vom 8. Jan. 1996 (AS 1996 768),
+Ziff. II der V des EDI vom 19. Dez. 1996 (AS 1997 563), Ziff. I der V des EDI vom
+16. Dez. 1999 (AS 2000 616), vom 18. Dez. 2000 (AS 2000 3085), vom 17. Nov. 2003
+(AS 2003 4069) und Ziff. II der V des EDI vom 22. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6039).
+
+Abgabe von Hilfsmitteln
+
 4
-
-Schuhwerk und orthopädische Fusseinlagen
-
-4.01
-
-21
-
-Orthopädische Massschuhe und orthopädische Serienschuhe einschliesslich
-Fertigungskosten,
-sofern eine Versorgung gemäss den nachfolgenden Ziffern 4.02–4.04 nicht
-möglich ist. Der versicherten Person ist eine Kostenbeteiligung aufzuerlegen.
-Bereinigt gemäss Ziff. I der V des EDI vom 21. Sept. 1982 (AS 1982 1931), vom 2. Aug.
-1983 (AS 1983 1165), vom 13. Nov. 1985 (AS 1985 2010), vom 24. Nov. 1988 (AS 1988
-2236), vom 9. Okt. 1992 (AS 1992 2406), vom 8. Jan. 1996 (AS 1996 768), Ziff. II der V
-des EDI vom 19. Dez. 1996 (AS 1997 563), Ziff. I der V des EDI vom 16. Dez. 1999
-(AS 2000 616), vom 18. Dez. 2000 (AS 2000 3085) und vom 17. Nov. 2003, in Kraft seit
-1. Jan. 2004 (AS 2003 4069).
-
-5
 
 831.232.51
 
-Invalidenversicherung
+Schuhwerk und orthopädische Fusseinlagen
+
+Vergütung gemäss Tarifvertrag mit dem Schweizerischen Verband Fuss & Schuh
+(SSOMV)
+4.01
+
+Orthopädische Massschuhe und orthopädische Serienschuhe einschliesslich
+Fertigungskosten,
+sofern eine Versorgung gemäss der Ziffern 4.02–4.04 nicht möglich ist. Die
+Kostenbeteiligung der versicherten Person beträgt bis zum vollendeten
+12. Altersjahr 70 Franken, ab dem vollendeten 12. Altersjahr 120 Franken.
+Bei Reparaturkosten beträgt die Kostenbeteiligung 70 Franken pro Kalenderjahr.
 
 4.02
 
@@ -336,7 +388,9 @@ Konfektionsschuhen oder orthopädischen Spezialschuhen
 4.03
 
 Orthopädische Spezialschuhe
-Der versicherten Person ist eine Kostenbeteiligung aufzuerlegen.
+Die Kostenbeteiligung der versicherten Person beträgt bis zum vollendeten
+12. Altersjahr 70 Franken, ab dem vollendeten 12. Altersjahr 120 Franken.
+Bei Reparaturkosten beträgt die Kostenbeteiligung 70 Franken pro Kalenderjahr.
 
 4.04
 
@@ -346,12 +400,14 @@ Invaliditätsbedingter Mehrverbrauch von Konfektionsschuhen
 sofern sie eine notwendige Ergänzung einer medizinischen Eingliederungsmassnahme darstellen.
 
 5
-
-Hilfsmittel für den Kopfbereich
-
 5.01
 
-Augenprothesen
+Hilfsmittel für den Kopfbereich
+Augenprothesen:
+Vergütung gemäss der Vereinbarung zwischen dem Bundesamt für Sozialversicherungen und den Lieferantinnen und Lieferanten von Augenprothesen
+(Höchstbeiträge: 645 Franken inkl. MwSt für Glasaugenprothesen und
+2000 Franken inkl. MwSt für Kunstaugenprothesen). Artikel 24 Absatz 3
+IVV bleibt vorbehalten.
 
 5.02
 
@@ -369,14 +425,25 @@ Gesichtsepithesen
 sofern sie eine wesentliche Ergänzung medizinischer Eingliederungsmassnahmen darstellen.
 5.06
 
-Perücken
+Perücken:
+Jährlicher Höchstbeitrag: 1500 Franken.
 
 5.07
 
 Hörgeräte bei Schwerhörigkeit,
-sofern das Hörvermögen durch ein solches Gerät namhaft verbessert wird
-und Versicherte sich wesentlich besser mit der Umwelt verständigen können.
+7
 
+831.232.51
+
+Invalidenversicherung
+
+sofern das Hörvermögen durch ein solches Gerät namhaft verbessert wird
+und die versicherte Person sich wesentlich besser mit der Umwelt verständigen kann. Die Abgabe erfolgt leihweise. Vergütung gemäss Tarifvertrag mit dem Schweizerischen Fachverband der Hörgeräteakustik und
+dem Hörzentralen-Verband der Schweiz (AKUSTIKA/HZV). Beitrag für
+Batteriekosten: pro Kalenderjahr 90 Franken bei monauraler Versorgung
+und 180 Franken bei binauraler Versorgung. Beitrag für Batteriekosten bei
+Cochlea-Implantaten und FM-Anlagen: pro Kalenderjahr 485 Franken oder
+unter Beilage der Belege die effektiven Kosten bis höchstens 970 Franken.
 5.08
 
 Sprechhilfegeräte nach Kehlkopfoperationen
@@ -390,13 +457,11 @@ Sprechhilfegeräte nach Kehlkopfoperationen
 Brillen und Kontaktlinsen
 
 7.01* Brillen,
-sofern sie eine wesentliche Ergänzung medizinischer Eingliederungsmassnahmen darstellen.
+sofern sie eine wesentliche Ergänzung medizinischer Eingliederungsmassnahmen darstellen. Der Höchstbeitrag für das Brillengestell beträgt
+150 Franken.
 7.02* Kontaktlinsen,
 sofern sie notwendigerweise anstelle von Brillen treten und eine wesentliche
 Ergänzung medizinischer Eingliederungsmassnahmen darstellen.
-6
-
-Abgabe von Hilfsmitteln
 
 8
 
@@ -406,29 +471,43 @@ Abgabe von Hilfsmitteln
 
 Rollstühle
 
+Vergütung gemäss Tarifvertrag mit dem Dachverband der Schweizerischen Handelsund Industrievereinigungen der Medizinaltechnik (FASMED) und dem SVOT.
 9.01
 
-Rollstühle ohne motorischen Antrieb
+Rollstühle ohne motorischen Antrieb:
+Sofern anstelle eines Rollstuhls ein Kinder-Buggy abgegeben wird, beträgt
+die Kostenbeteiligung für Kinder unter 30 Monaten 300 Franken. Die
+Abgabe erfolgt leihweise.
 
 9.02
 
-Elektrorollstühle
+Elektrorollstühle:
+Für Versicherte, die einen gewöhnlichen Rollstuhl nicht bedienen und sich
+nur dank elektromotorischem Antrieb selbstständig fortbewegen können.
+Die Abgabe erfolgt leihweise.
 
-831.232.51
+8
 
-für Versicherte, die einen gewöhnlichen Rollstuhl nicht bedienen und sich
-nur dank elektromotorischem Antrieb selbständig fortbewegen können.
+Abgabe von Hilfsmitteln
 
 10
 
+831.232.51
+
 Motorfahrzeuge und Invalidenfahrzeuge
-für Versicherte, die voraussichtlich dauernd eine existenzsichernde Erwerbstätigkeit ausüben und zur Überwindung des Arbeitsweges auf ein
+für Versicherte, die voraussichtlich dauernd eine existenzsichernde
+Erwerbstätigkeit ausüben und zur Überwindung des Arbeitsweges auf ein
 persönliches Motorfahrzeug angewiesen sind.
 
-10.01* Motorfahrräder, zwei- bis vierrädrig
-10.02* Kleinmotorräder und Motorräder
+10.01* Motorfahrräder, zwei- bis vierrädrig:
+Der jährliche Amortisationsbeitrag beträgt 480 Franken für zweirädrige und
+2500 Franken für drei- und vierrädrige Motorfahrräder.
+10.02* Kleinmotorräder und Motorräder:
+Der jährliche Amortisationsbeitrag beträgt 750 Franken.
 10.03* ...
-10.04* Automobile
+10.04* Automobile:
+Der jährliche Amortisationsbeitrag beträgt 3000 Franken. Der Beitrag an
+einen automatischen Garagentoröffner beträgt 1500 Franken.
 10.05 Invaliditätsbedingte Abänderungen von Motorfahrzeugen
 
 11
@@ -438,28 +517,37 @@ Hilfsmittel für Blinde und hochgradig Sehschwache
 11.01 Blindenlangstöcke
 11.02 Blindenführhunde,
 sofern die Eignung der versicherten Person als Führhundehalterin erwiesen
-ist und sie sich dank dieser Hilfe ausserhalb des Hauses selbstständig fortbewegen kann. Die Versicherung übernimmt die Mietkosten.
+ist und sie sich dank dieser Hilfe ausserhalb des Hauses selbstständig fortbewegen kann. Die Versicherung übernimmt die Kosten gemäss Tarifvertrag
+mit den Führhundeschulen.
+Der Beitrag an die Futterkosten beträgt pro Monat 150 Franken, der Beitrag
+an die Tierarztkosten 40 Franken. Übersteigen die Tierarztkosten
+480 Franken pro Jahr, so werden die Mehrkosten nur gegen Vorlage der
+entsprechenden Belege zurückerstattet.
 11.03 ...
-11.04 Abspielgeräte für Tonträger
-für Blinde und hochgradig Sehbehinderte zum Abspielen von auf Tonträger
-gesprochener Literatur.
+11.04 Abspielgeräte für Tonträger:
+Für Blinde und hochgradig Sehbehinderte zum Abspielen von auf Tonträger
+gesprochener Literatur. Der Höchstbeitrag beträgt 200 Franken. Die Abgabe
+erfolgt leihweise.
 11.05* Abspielgeräte für Tonträger,
-sofern diese für Blinde und hochgradig Sehbehinderte bei der Ausübung
-einer Erwerbstätigkeit oder einer Tätigkeit in ihrem Aufgabenbereich invaliditätsbedingt notwendig sind.
+sofern sie für Blinde und hochgradig Sehbehinderte bei der Ausübung einer
+Erwerbstätigkeit oder einer Tätigkeit im Aufgabenbereich invaliditätsbedingt notwendig sind. Die Abgabe erfolgt leihweise.
 
-7
+9
 
 831.232.51
 
 Invalidenversicherung
 
-11.06 Lese- und Schreibsysteme
-für Blinde und hochgradig Sehbehinderte, die nur mit einem solchen System
+11.06 Lese- und Schreibsysteme:
+Für Blinde und hochgradig Sehbehinderte, die nur mit einem solchen System
 lesen oder dadurch mit der Umwelt erheblich leichter Kontakt aufnehmen
-können und über die notwendigen intellektuellen Fähigkeiten zu seiner
-Verwendung verfügen. Die Kosten für das Erlernen des Maschinenschreibens gehen zu Lasten der versicherten Person.
+können und die über die notwendigen intellektuellen Fähigkeiten zur
+Bedienung des Systems verfügen. Die Kosten für das Erlernen des
+Maschinenschreibens gehen zulasten der versicherten Person. Die Abgabe
+erfolgt leihweise.
 11.07 Lupenbrillen, Ferngläser und Filtergläser,
-für hochgradig Sehbehinderte, sofern sie nur mit diesen Behelfen lesen können oder dadurch ihre visuelle Situation erheblich verbessert wird.
+für hochgradig Sehbehinderte, sofern sie nur mit diesen Behelfen lesen
+können oder dadurch ihre visuelle Situation erheblich verbessert wird.
 11.08 ...
 11.09 ...
 
@@ -467,8 +555,10 @@ für hochgradig Sehbehinderte, sofern sie nur mit diesen Behelfen lesen können 
 
 Gehhilfen
 
-12.01 Krückstöcke
-12.02 Gehwagen und Gehböcke
+12.01 Krückstöcke:
+Die Abgabe erfolgt leihweise.
+12.02 Gehwagen und Gehböcke:
+Die Abgabe erfolgt leihweise.
 
 13
 
@@ -476,98 +566,131 @@ Hilfsmittel am Arbeitsplatz, im Aufgabenbereich,
 zur Schulung und Ausbildung sowie bauliche Vorkehren
 zur Überwindung des Arbeitsweges
 
-13.01* Invaliditätsbedingte Arbeits- und Haushaltgeräte sowie Zusatzeinrichtungen, Zusatzgeräte und Anpassungen für die Bedienung von Apparaten und
-Maschinen
-Bei der Abgabe von Geräten, die auch ein Gesunder in gewöhnlicher Ausführung benötigt, ist dem Versicherten eine Kostenbeteiligung aufzuerlegen.
-Hilfsmittel, deren Anschaffungskosten geringfügig sind, gehen zu Lasten
-des Versicherten.
-13.02* Der Behinderung individuell angepasste Sitz-, Liege- und Stehvorrichtungen
-Bei der Abgabe von Geräten, die auch ein Gesunder in gewöhnlicher Ausführung benötigt, ist dem Versicherten eine Kostenbeteiligung aufzuerlegen.
-Hilfsmittel, deren Anschaffungskosten geringfügig sind, gehen zu Lasten
-des Versicherten.
-13.03* Der Behinderung individuell angepasste Arbeitsflächen
-Bei der Abgabe von Geräten, die auch ein Gesunder in gewöhnlicher Ausführung benötigt, ist dem Versicherten eine Kostenbeteiligung aufzuerlegen.
-Hilfsmittel, deren Anschaffungskosten geringfügig sind, gehen zu Lasten
-des Versicherten.
+13.01* Invaliditätsbedingte Arbeits- und Haushaltgeräte sowie Zusatzeinrichtungen, Zusatzgeräte und Anpassungen für die Bedienung von
+Apparaten und Maschinen:
+Bei der Abgabe von Geräten, die auch eine gesunde Person in gewöhnlicher
+Ausführung benötigt, hat sich die versicherte Person an den Kosten zu
+beteiligen. Hilfsmittel, deren Anschaffungskosten den Betrag von
+400 Franken nicht übersteigen, gehen zulasten der versicherten Person.
+13.02* Der Behinderung individuell angepasste Sitz-, Liege- und Stehvorrichtungen:
+Bei der Abgabe von Geräten, die auch eine gesunde Person in gewöhnlicher
+Ausführung benötigt, hat sich die versicherte Person an den Kosten zu
+beteiligen. Hilfsmittel, deren Anschaffungskosten den Betrag von
+400 Franken nicht übersteigen, gehen zulasten der versicherten Person.
 
-8
+10
 
 Abgabe von Hilfsmitteln
 
 831.232.51
 
-13.04* Invaliditätsbedingte bauliche Änderungen am Arbeitsplatz und im Aufgabenbereich
-13.05* Hebebühnen und Treppenlifte sowie Beseitigung oder Abänderung von
+13.03* Der Behinderung individuell angepasste Arbeitsflächen:
+Bei der Abgabe von Geräten, die auch eine gesunde Person in gewöhnlicher
+Ausführung benötigt, hat sich die versicherte Person an den Kosten zu
+beteiligen. Hilfsmittel, deren Anschaffungskosten den Betrag von
+400 Franken nicht übersteigen, gehen zulasten der versicherten Person.
+13.04* Invaliditätsbedingte bauliche Änderungen am Arbeitsplatz und im
+Aufgabenbereich
+13.05* Hebebühnen und Treppenlifte sowie Beseitigung oder Änderung von
 baulichen Hindernissen im und um den Wohn-, Arbeits-, Ausbildungs- und
 Schulungsbereich,
 sofern damit die Überwindung des Weges zur Arbeits-, Ausbildungs- oder
-Schulungsstätte oder die Tätigkeit im Aufgabenbereich ermöglicht wird.
-13.06* . . .
-13.07* . . .
+Schulungsstätte oder die Tätigkeit im Aufgabenbereich ermöglicht wird. Die
+Abgabe erfolgt leihweise.
+13.06* …
+13.07* …
 
 14
 
 Hilfsmittel für die Selbstsorge
 
-14.01 WC-Dusch- und -Trockenanlagen sowie Zusätze zu bestehenden Sanitäreinrichtungen,
-sofern Versicherte ohne einen solchen Behelf nicht zur Durchführung der
-betreffenden Körperhygiene fähig sind.
-14.02 Krankenheber,
-zur Verwendung im privaten Wohnbereich.
-14.03 Elektrobetten (mit Aufzugbügel, jedoch ohne Matratze und sonstiges Zubehör)
-zur Verwendung im privaten Wohnbereich für Versicherte, die darauf angewiesen sind, um zu Bett zu gehen und aufzustehen. Dauernd Bettlägerige
-sind vom Anspruch ausgeschlossen. Die Versicherung übernimmt die Mietkosten.
+14.01 WC-Dusch- und WC-Trockenanlagen sowie Zusätze zu bestehenden Sanitäreinrichtungen,
+sofern die versicherte Person ohne einen solchen Behelf nicht zur Durchführung der betreffenden Körperhygiene fähig ist. Die Abgabe erfolgt leihweise.
+14.02 Krankenheber:
+Zur Verwendung im privaten Wohnbereich. Die Abgabe erfolgt leihweise.
+14.03 Elektrobetten (mit Aufzugbügel, jedoch ohne Matratze und sonstiges Zubehör):
+Zur Verwendung im privaten Wohnbereich für Versicherte, die darauf
+angewiesen sind, um zu Bett zu gehen und aufzustehen. Die Abgabe erfolgt
+leihweise. Dauernd Bettlägerige sind vom Anspruch ausgeschlossen.
+Vergütet wird der Kaufpreis eines Bettes bis zum Höchstbeitrag von
+2500 Franken. Der Beitrag an die Auslieferungskosten des Elektrobettes
+beträgt 250 Franken.
 14.04 Invaliditätsbedingte bauliche Änderungen in der Wohnung:
-Anpassen von Bade-, Dusch- und WC-Räumen an die Invalidität,
-Versetzen oder Entfernen von Trennwänden,
-Verbreitern oder Auswechseln von Türen,
-Anbringen von Haltestangen, Handläufen und Zusatzgriffen,
-Entfernen von Türschwellen oder Erstellen von Schwellenrampen,
-Installation von Signalanlagen für hochgradig Schwerhörige, Gehörlose und
-Taubblinde.
-14.05 Treppenfahrstühle und Rampen
-für Versicherte, die ohne einen solchen Behelf ihre Wohnstätte nicht verlassen können.
+Anpassen von Bade-, Dusch- und WC-Räumen an die Invalidität, Versetzen
+oder Entfernen von Trennwänden, Verbreitern oder Auswechseln von Türen,
+Anbringen von Haltestangen, Handläufen und Zusatzgriffen, Entfernen von
+Türschwellen oder Erstellen von Schwellenrampen, Installation von Signalanlagen für hochgradig Schwerhörige, Gehörlose und Taubblinde.
+Der Höchstbeitrag für Signalanlagen beträgt 1300 Franken.
 
-9
+11
 
 831.232.51
 
-15
-
 Invalidenversicherung
+
+14.05 Treppenfahrstühle und Rampen:
+Für Versicherte, die ohne einen solchen Behelf ihre Wohnstätte nicht
+verlassen können.
+Wird anstelle eines Treppenfahrstuhls ein Treppenlift eingebaut, so beträgt
+der Höchstbeitrag 8000 Franken. In diesem Fall besteht kein Anspruch auf
+Vergütung von Reparaturkosten. Die Abgabe erfolgt leihweise.
+
+15
 
 Hilfsmittel für den Kontakt mit der Umwelt
 
 15.01 Schreibmaschinen,
-sofern ein Versicherter nicht von Hand schreiben kann und über die notwendigen intellektuellen und motorischen Fähigkeiten zu ihrer Verwendung
-verfügt.
-15.02 Elektrische und elektronische Kommunikationsgeräte
-für sprech- und schreibunfähige Versicherte, die zur Pflege des täglichen
-Kontakts mit der Umwelt auf ein solches Gerät angewiesen sind und über
-die notwendigen intellektuellen und motorischen Fähigkeiten zu seiner
-Verwendung verfügen.
+sofern eine versicherte Person nicht von Hand schreiben kann und über die
+notwendigen intellektuellen und motorischen Fähigkeiten zur Bedienung
+einer Schreibmaschine verfügt. Die Abgabe erfolgt leihweise.
+15.02 Elektrische und elektronische Kommunikationsgeräte:
+Für schwer sprech- und schreibbehinderte Versicherte, die zur Pflege des
+täglichen Kontakts mit der Umwelt auf ein solches Gerät angewiesen sind
+und über die notwendigen intellektuellen und motorischen Fähigkeiten zur
+Bedienung eines solchen Geräts verfügen. Die Abgabe erfolgt leihweise.
 15.03 Abspielgeräte für Tonträger,
-sofern eine gelähmte versicherte Person, welche nicht in der Lage ist, selbstständig Bücher zu lesen, zum Abspielen von auf Tonträger gesprochener
-Literatur auf einen solchen Behelf angewiesen ist.
+sofern eine gelähmte versicherte Person, die nicht in der Lage ist, selbstständig Bücher zu lesen, zum Abspielen von auf Tonträger gesprochener
+Literatur auf einen solchen Behelf angewiesen ist. Der Höchstbeitrag beträgt
+200 Franken. Die Abgabe erfolgt leihweise.
 15.04 Seitenwendegeräte,
-sofern ein Versicherter, welcher die Voraussetzungen von Ziffer 15.03
-erfüllt, dieses Gerät anstelle eines Tonbandgerätes benötigt.
+sofern eine versicherte Person, welche die Voraussetzungen von Ziffer 15.03
+erfüllt, ein solches Gerät anstelle eines Tonbandgerätes benötigt.
+Die Abgabe erfolgt leihweise.
 15.05 Umweltkontrollgeräte,
-sofern ein schwerstgelähmter Versicherter, welcher nicht in einem Spital
+sofern eine schwerstgelähmte versicherte Person, die nicht in einem Spital
 oder einer spezialisierten Institution für Chronischkranke untergebracht ist,
 nur durch diese Vorrichtung mit der Umwelt in Kontakt treten kann oder
-sofern ihm dadurch die selbständige Fortbewegung mit dem Elektrofahrstuhl
-innerhalb seines Wohnbereichs ermöglicht wird.
-15.06 Schreibtelefon-Apparate
-sofern es einem hochgradig schwerhörigen, gehörlosen oder schwer sprechbehinderten Versicherten nicht möglich oder nicht zumutbar ist, die notwendigen Kontakte zur Umwelt auf anderem Wege herzustellen und er über die
-notwendigen intellektuellen und motorischen Fähigkeiten zur Bedienung
-eines solchen Behelfs verfügt. ...
+sofern ihr dadurch die selbstständige Fortbewegung mit dem Elektrofahrstuhl innerhalb ihres Wohnbereichs ermöglicht wird. Die Abgabe erfolgt
+leihweise.
+
+12
+
+Abgabe von Hilfsmitteln
+
+831.232.51
+
+15.06 Schreibtelefone und Videophone,
+sofern es einer hochgradig schwerhörigen, gehörlosen oder schwer sprechbehinderten versicherten Person nicht möglich oder nicht zumutbar ist, die
+notwendigen Kontakte zur Umwelt auf anderem Wege herzustellen und sie
+über die notwendigen intellektuellen und motorischen Fähigkeiten zur
+Bedienung eines solchen Geräts verfügt. Die Abgabe erfolgt leihweise.
+Der Höchstbeitrag beträgt 2200 Franken für den Erstapparat, 1700 Franken
+für den Zweitapparat, 700 Franken für ein Faxgerät und 1700 Franken für
+Mobiltelefone mit spezieller Software.
 15.07 Beiträge an massgefertigte Kleider,
 sofern ein Versicherter wegen Zwerg- oder Riesenwuchses oder wegen
 skelettaler Deformationen keine Serienkonfektion tragen kann.
 15.08 Sturzhelme für Epileptiker und Hämophile
 15.09 Ellbogen- und Knieschoner für Hämophile
-15.10 Spezielle Rehab-Kinder-Autositze für Versicherte ohne Kopf- und
-Rumpfkontrolle
+15.10 Spezielle Rehab-Kinder-Autositze für Kinder
+ohne Kopf- und Rumpfkontrolle:
+Die Kostenbeteiligung beträgt für Kinder bis zum vollendeten
+siebten Altersjahr 200 Franken.
 
-10
+13
+
+831.232.51
+
+14
+
+Invalidenversicherung
