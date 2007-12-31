@@ -4,8 +4,8 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Übereinkommen vom 16. November 1989 gegen Doping (mit Anhang)"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20070101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 22. September 19922
 Schweizerische Ratifikationsurkunde hinterlegt am 5. November 1992
 In Kraft getreten für die Schweiz am 1. Januar 1993
 
-(Stand am 24. April 2007)
+(Stand am 1. Januar 2008)
 
 Präambel
 Die Mitgliedstaaten des Europarats, die anderen Vertragsstaaten
@@ -47,8 +47,8 @@ Gesundheit derjenigen, die an diesen Sportveranstaltungen teilnehmen;
 
 AS 1993 1238; BBl 1992 II 1345
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung.
+Der Originaltext findet sich unter der gleichen Nummer in der französischen
+Ausgabe dieser Sammlung.
 2
 AS 1993 1237
 3
@@ -559,15 +559,17 @@ Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
 Anhang6
 
-Liste der Verbote 2007: ständig verbotene Wirkstoffe und Methoden (im Wettkampf und ausserhalb davon)
+Liste der verbotenen Wirkstoffe und Methoden 2008: jederzeit
+verbotene Wirkstoffe und Methoden (in und ausserhalb von
+Wettkämpfen)
 
 6
 
 12
 
 Dieser Anhang wird in der AS nicht veröffentlicht und ist daher in der vorliegenden
-Sammlung nicht enthalten. Separatdrucke sind beim Bundesamt für Sport,
-2532 Magglingen erhältlich (siehe AS 2007 4465).
+Sammlung nicht enthalten. Er ist beim Bundesamt für Sport BASPO, 2532 Magglingen
+erhältlich (siehe AS 2008 3705).
 
 0.812.122.1
 
@@ -621,7 +623,6 @@ Norwegen
 Österreich
 Polen
 Portugal
-Rumänien
 
 15. November 2004
 19. September 2006
@@ -709,7 +710,6 @@ Rumänien
 7. September 1990
 17. März
 1994
-7. Dezember 1998
 
 1. März
 1991
@@ -749,13 +749,11 @@ Rumänien
 1. November 1990
 1. Mai
 1994
-1. Februar
-1999
 
 7
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+EDA (http://www.eda.admin.ch/vertraege).
 
 13
 
@@ -774,6 +772,7 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Rumänien
 Russland
 San Marino
 Schweden
@@ -791,6 +790,7 @@ Vereinigtes Königreich
 Insel Man
 Zypern
 
+7. Dezember 1998
 12. Februar
 1991 B
 31. Januar
@@ -820,6 +820,8 @@ Zypern
 2. Februar
 1994
 
+1. Februar
+1999
 1. April
 1991
 1. März
