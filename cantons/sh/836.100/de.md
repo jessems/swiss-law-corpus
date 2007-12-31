@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "836.100"
 title: "Gesetz über Familien- und Sozialzulagen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/72029/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/72031/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14259"
 format: "pdf"
 ---
@@ -70,8 +70,9 @@ Leistungen, kann der Regierungsrat bestimmen, dass nur die Differenz zwischen de
 ausländischen Leistungen ausgerichtet wird.
 Art. 6
 Höhe der Familienzulagen
-1 Die Kinderzulagen betragen mindestens 180 Franken. 3)
-2 Die Ausbildungszulagen betragen mindestens 210 Franken. 3)
+1 Die Kinderzulagen betragen mindestens 200 Franken. 6)
+2 Die Ausbildungszulagen betragen mindestens 250 Franken. 6)
+
 3 Der Grosse Rat kann die Ansätze veränderten Verhältnissen anpassen.
 
 Art. 7
@@ -169,7 +170,6 @@ Arbeitnehmer bei mehreren Arbeitgebern beschäftigt sind.
 4 Bestehen Ansprüche auf Teilzulagen aufgrund einer anderen schweizerischen Familienzulagenordnung oder aufgrund des Bundesgesetzes über
 
 die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (AVIG), kann der Regierungsrat bestimmen, dass die Differenz
-
 zwischen diesen Teilzulagen und den Zulagen nach diesem Gesetz ausgerichtet werden.
 
 III.
@@ -539,9 +539,9 @@ Fussnoten:
 Amtsblatt 1999, S. 1413
 1) In Kraft getreten am 1. Januar 2000 (Amtsblatt 1999, S. 1427).
 2) Amtsblatt 1999, S. 1413.
-3) Fassung gemäss GRB vom 25. November 2002, in Kraft getreten am 1.
-Januar 2003 (Amtsblatt 2002, S. 1820).
 4) Fassung gemäss G vom 20. März 2006, in Kraft getreten am 1. Juli 2006
 (Amtsblatt 2006, S. 395, S. 848).
 5) Fassung gemäss G vom 3. Juli 2006, in Kraft getreten am 1. Januar 2007
 (Amtsblatt 2006, S. 929, S. 1547).
+6) Fassung gemäss G vom 3. September 2007, in Kraft getreten am 1. Januar
+2008 (Amtsblatt 2007, S. 1319).
