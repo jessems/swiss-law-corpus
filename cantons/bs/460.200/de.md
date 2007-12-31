@@ -1,118 +1,196 @@
 ---
 jurisdiction: "BS"
 number: "460.200"
-title: "Ordnung für die Maturitätskurse für Berufstätige"
+title: "Verordnung über die Maturitätskurse für Berufstätige"
 lang: "de"
-version: "2007-07-31"
-source: "https://www.lexfind.ch/tolv/16260/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/16261/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3780"
 format: "pdf"
 ---
 
-Maturitätskurse für Berufstätige: O
+Maturitätskurse für Berufstätige: V
 
 460.200
 
-Ordnung für die Maturitätskurse für Berufstätige
-Vom 17. März 1971
-Vom Regierungsrat genehmigt am 6. April 1971
-Der Erziehungsrat erlässt in Ausführung von § 54 des Schulgesetzes
-vom 4. April 19291) folgende Ordnung:
-§ 1. Die Maturitätskurse für Berufstätige unterstehen direkt dem Erziehungsdepartement des Kantons Basel-Stadt. Der Vorsteher des Erziehungsdepartementes ernennt eine Kommission, deren Aufgabe es
-ist, dem Leiter in allen Fragen beizustehen und die Verbindung zur
-Universität herzustellen. Dieser Kommission müssen angehören: je ein
-Vertreter der Philosophisch-Historischen und der Philosopisch-Naturwissenschaftlichen Fakultät der Universität Basel, ein Vertreter der
-Lehrerschaft und der Leiter der Kurse. Der Vorsteher des Erziehungsdepartements ernennt den Kursleiter auf Vorschlag der Kommission.
-Der Kursleiter ist Präsident der Kommission.
-§ 2. Die Maturitätskurse für Berufstätige haben den Zweck, Berufstätigen, die aus sozialen oder gesundheitlichen Gründen seinerzeit kein
-Gymnasium besuchen konnten und doch die notwendige Begabung
-haben, den Zugang zur Universität zu öffnen. Die Kurse haben aber
-nicht nur die für ein bestimmtes Fachstudium notwendigen Grundkenntnisse zu vermitteln, sondern ganz allgemein das Interesse an den
-geistigen und kulturellen Werten zu wecken.
-§ 3. Die Kurse suchen dieses Ziel in dreieinhalbjähriger Arbeit zu erreichen. Der Kursleiter ist für die geordnete Durchführung der Kurse
-verantwortlich.
-§ 4. Ein neuer Kurs wird jeweilen im Herbst, nach Bedarf alle zwei,
-mindestens aber alle vier Jahre eröffnet. Jeder Kurs dauert mindestens
-dreieinhalb Jahre; er besteht aus einem Vorkurs von sechs Monaten
-Dauer und einem dreijährigen Hauptkurs.
+Verordnung über die Maturitätskurse für Berufstätige
+Vom 11. Dezember 2007
+Der Regierungsrat des Kantons Basel-Stadt beschliesst, gestützt auf
+§ 54 Abs. 2 des Schulgesetzes vom 4. April 19291), auf Antrag des Erziehungsrates, folgende Verordnung:
+Ziel
+§ 1. Ziel der Maturitätskurse für Berufstätige (MfB) ist es, befähigten
+Erwachsenen ohne gymnasialen Maturitätsabschluss den Zugang zur
+Universität Basel zu öffnen.
+Lehrplan
+§ 2. Der Unterricht richtet sich nach dem Bildungsplan für die Gymnasien Basel-Stadt.
+Aufnahmebedingungen
+§ 3. Bedingungen für die Aufnahme in die Maturitätskurse für Berufstätige sind:
+– eine in Form eines Aufnahmegesprächs erfolgreich absolvierte Eignungsabklärung;
+– die Ausübung einer Berufstätigkeit während des Kurses mit einem
+Beschäftigungsgrad von mindestens 50%. Begründete Ausnahmen
+bleiben vorbehalten;
+– die Überschreitung des 18. Altersjahres zu Beginn des Vorkurses.
 2
-Die Kursstunden finden jeweilen von Montag bis Freitag von 19 bis
-22 Uhr statt. Fakultative Kurse können auch auf den Samstagvormittag
-angesetzt werden.
-§ 5. Der Vorkurs erfüllt eine doppelte Aufgabe. Er dient dazu, einerseits Vergessenes aus der früheren Schulzeit wieder im Gedächtnis der
-Teilnehmer zu beleben und anderseits von den sich meldenden Teilnehmern die sicher ungeeigneten auszuscheiden.
+Über die Aufnahme entscheidet die Schulleitung.
+Beginn und Dauer
+§ 4. Die Kurse beginnen alle zwei Jahre im Januar, erstmals im Januar
+2008.
+2
+Ein Kurs dauert sieben Semester und ist gegliedert in einen Vorkurs
+(1 Semester) und einen Hauptkurs (6 Semester).
+3
+Die Kurse finden jeweils abends statt.
+4
+Die Schulleitung kann Kandidatinnen und Kandidaten mit besonders guten Vorkenntnissen, insbesondere Inhaberinnen und Inhabern
+eines Fachmaturitäts- oder Berufsmaturitätsabschlusses, einen Quereinstieg während der ersten drei Semester ermöglichen.
+Vorkurs
+§ 5. Der Vorkurs dient der Auffrischung des Schulstoffs der Sekundarstufe I, Niveau P (Progymnasium). Der Unterricht im Fach Englisch
+setzt auf der Stufe «Pre-Intermediate» ein.
 
 1)
 
 SG 410.100.
 
 1
-1. 10. 2007 77
+1. 1. 2008 78
 
 460.200
 
 Erwachsenenbildung
 
-§ 6. Der Hauptkurs wird in drei parallelen, dem Stoffgebiet nach verschiedenen Abteilungen geführt. Die Fächer der sprachlich-historischen Abteilung sind Deutsch, Englisch, Französisch, Geschichte und
-Latein. Die Fächer der mathematisch-naturwissenschaftlichen Abteilung sind Deutsch, Französisch, Mathematik, Botanik-Zoologie und
-Physik-Chemie.
-§ 7.2) Ausnahmsweise können auch nur einzelne Fächer belegt und
-mit einer Prüfung samt Ausweis abgeschlossen werden.
-§ 8. Die Teilnehmer haben am Schluss des Hauptkurses eine Maturitätsprüfung in fünf Fächern abzulegen. Die Prüfungen werden gemäss
-der Ordnung für die Reifeprüfungen an den Maturitätskursen für Berufstätige durchgeführt. Den Geltungsbereich der Reifezeugnisse bestimmt die Ordnung für die Maturitätsprüfungen im Kanton BaselStadt.3)
-§ 9. Die Teilnehmer müssen während des Kurses im Sinne eines normalen Arbeitsvertrages berufstätig sein. Ab 5. bzw. 6. Semester können
-folgende Erleichterungen gewährt werden: den Teilnehmern ist es je
-nach Wunsch gestattet, entweder im 5. und 6. Semester ihre Berufstätigkeit nur halbtägig auszuüben und im 7. Semester ganz aufzugeben
-oder bis zum Abschluss des 5. Semesters ihre Berufstätigkeit ganztägig
-auszuüben und in den beiden letzten Semestern ganz auf die Berufstätigkeit zu verzichten.4)
+Hauptkurs
+§ 6. Der Hauptkurs wird in drei parallelen, nach Fachdisziplinen gegliederten Abteilungen geführt.
 2
-In den Kurs werden nur Schüler aufgenommen, die ihre Berufslehre
-abgeschlossen und sich im Berufsleben bewährt haben. Sie müssen
-einen guten Leumund besitzen und gesund sein. Bei Beginn des Vorkurses müssen sie das 18. Altersjahr überschritten haben. Militärdienstpflichtige müssen die Rekrutenschule absolviert haben.
-§ 10. Die Teilnehmer erhalten während des Hauptkurses halbjährlich
+Die Fächer der sprachlich-historischen Abteilung mit Latein sind:
+– Deutsch;
+– Französisch;
+– Englisch;
+– Geschichte;
+– Latein.
+3
+Die Fächer der sprachlich-historischen Abteilung mit Mathematik
+sind:
+– Deutsch;
+– Französisch;
+– Englisch;
+– Geschichte;
+– Mathematik.
+4
+Die Fächer der mathematisch-naturwissenschaftlichen Abteilung
+sind:
+– Deutsch;
+– Französisch-Englisch;
+– Mathematik;
+– Biologie;
+– Physik-Chemie.
+Fraktionierung
+§ 7. Es ist den Kursteilnehmenden erlaubt, die Maturitätskurse in
+zwei Teile fraktioniert abzuschliessen.
+Zeugnisse
+§ 8. Die Kursteilnehmenden erhalten am Ende jedes Semesters
 Zeugnisse, die Auskunft über ihre Leistungen erteilen. Die Leistungen
-werden durch die Zahlen 6 bis 1 beurteilt, wobei 6 die besten, 1 die geringsten Leistungen ausdrückt. Zwischennoten sind in den beiden ersten Jahren erlaubt. Sind die Leistungen eines Schülers ungenügend
-und ist keine Aussicht vorhanden, dass seine Leistungen besser werden, so steht der Lehrerkonferenz das Recht zu, ihn zu entlassen. Die
-Entlassung ist dem Betroffenen schriftlich zu eröffnen und zu begründen.
-
-2)
-
-§ 7 Abs. 2 und 3 (beigefügt durch ERB vom 7. 4. 2004, wirksam seit 11. 8. 2003;
-publiziert am 15. 5. 2004) aufgehoben infolge Ablauf der Befristung am 31. 7.
-2007.
-3)
-§ 8: Die hier genannte O ist aufgehoben. Massgebend ist jetzt die Maturitätsprüfungsverordnung vom 28. 3. 2000 (SG 413.820).
-4)
-§ 9 Abs. 1 in der Fassung des ERB vom 16. 2. 1983 (wirksam seit 18. 4. 1983).
+werden in ganzen und halben Noten ausgedrückt, wobei 6 die besten,
+1 die geringsten Leistungen bezeichnet.
+Promotion
+§ 9. Die Kursteilnehmenden werden am Ende eines Semesters definitiv befördert, wenn der Durchschnitt der Zeugnisnoten aller Fächer
+mindestens 4,0 beträgt.
+2
+Über die Beförderung entscheidet die Konferenz der im entsprechenden Kurs unterrichtenden Lehrpersonen aufgrund der von den
+Fachlehrpersonen eingereichten Fachnoten.
 
 2
 
-Maturitätskurse für Berufstätige: O
+Maturitätskurse für Berufstätige: V
 
 460.200
 
-§ 11. Jeder Teilnehmer ist verpflichtet, seine Ferien in der Zeit der ordentlichen Schulferien zu nehmen; Ausnahmen kann der Kursleiter auf
-ein begründetes Gesuch hin bewilligen. Teilnehmer, welche den Kurs
-nicht regelmässig besuchen, sind vom Kursleiter zu mahnen und im
-Falle von Uneinsichtigkeit zu entlassen.
-§ 12. Die Kurse sind unentgeltlich und stehen Personen beiderlei Geschlechts offen. Die Teilnehmer haben für die Lehrmittel selbst aufzukommen.
-§ 13. Ein Kursteilnehmer, der schon einmal wegen ungenügender
-Leistungen entlassen worden ist, kann sich zum Besuche eines neuen
-Kurses melden; er kann aber nur auf Beschluss der Lehrerkonferenz
-hin wieder aufgenommen werden.
-§ 14. Schadet ein Schüler durch sein Verhalten dem Ansehen und
-dem guten Ruf der Kurse oder wird er im Sinne des Gesetzes straffällig,
-so entscheidet die Kommission unter Berücksichtigung des Vergehens
-über sein weiteres Verbleiben im Kurse.
-§ 15.5) Nach den allgemeinen Bestimmungen kann gegen die in den
-§§ 10 und 11 genannten Entscheide an die Kommission und gegen die
-Entscheide der Kommission an den zuständigen Departementsvorsteher rekurriert werden; dieser entscheidet endgültig.
-§ 16. Durch die vorliegende Ordnung wird die Ordnung für die Maturitätskurse für Berufstätige vom 11. September 1961 aufgehoben.
-Diese Ordnung tritt auf den 1. April 1971 in Kraft und Wirksamkeit.
-
-5)
-
-§ 15 in der Fassung des ERB vom 22. 6. 1977.
+Remotion
+§ 10. Kursteilnehmende, welche nicht definitiv in das nächste Semester befördert werden, müssen entweder
+– ein Jahr aussetzen und die letzten beiden Semester bzw. bei Nichtbeförderung im 1. Semester das letzte Semester vor der Nichtbeförderung im Folgekurs wiederholen, oder
+– sie können schriftlich die provisorische Beförderung in das nächste
+Semester beantragen.
+2
+Kursteilnehmende, die die provisorische Beförderung beantragen,
+müssen für die definitive Beförderung in den Fächern mit einer Zeugnisnote unter 4,0 innerhalb der ersten sechs Wochen des neuen Semesters eine Nachprüfung absolvieren und in jeder Nachprüfung mindestens die Note 4,0 erreichen. Sind eine oder mehrere Nachprüfungen
+ungenügend, gilt Abs. 1 lemma 1.
+3
+Ein Kursjahr kann nur einmal wiederholt werden. Die provisorische
+Beförderung kann innerhalb von zwei aufeinander folgenden Kursjahren nur einmal beantragt werden.
+Ausnahmen
+§ 11. Auch wenn die Voraussetzungen für eine Remotion gemäss § 10
+erfüllt sind, kann die Konferenz der im entsprechenden Kurs unterrichtenden Lehrpersonen von einer solchen absehen, wenn die Leistungen
+der Kursteilnehmenden durch unregelmässige Vorbildung, längere
+Krankheit oder ungünstige häusliche Verhältnisse so beeinträchtigt
+worden sind, dass ihnen in einzelnen Fächern keine oder keine genügenden Noten erteilt werden können.
+2
+In diesen Fällen lautet die Eintragung im Zeugnis: Befördert gemäss
+§ 11 der Verordnung über die Maturitätskurse für Berufstätige.
+Abschlussprüfungen
+§ 12. Die Kursteilnehmenden haben am Ende des Hauptkurses eine
+Maturitätsprüfung in fünf Fächern abzulegen. Die Prüfungen werden
+gemäss der Verordnung über die Abschlussprüfungen der Maturitätskurse für Berufstätige durchgeführt.
+Kursgeld
+§ 13. Die Kursgebühren richten sich nach der Kursgeldverordnung
+für die Maturitätskurse für Berufstätige des Kantons Basel-Stadt. Die
+Kursteilnehmenden haben daneben für Lehrmittel und Schulmaterial
+aufzukommen.
 
 3
-1. 10. 2007 77
+1. 1. 2008 78
+
+460.200
+
+Erwachsenenbildung
+
+Ausschluss
+§ 14. Kursteilnehmende, die durch ihr Betragen, durch andauernde
+Widersetzlichkeit oder durch sonstiges ungebührliches Verhalten den
+Unterricht oder andere Kursteilnehmende gefährden, können von der
+Aufsichtskommission ausgeschlossen werden. Insbesondere können
+Kursteilnehmende auch bei andauerndem Verstoss gegen das von der
+Schulleitung zu erlassende Absenzenreglement ausgeschlossen werden.
+Aufsichtskommission
+§ 15. Die Vorsteherin oder der Vorsteher des Erziehungsdepartementes ernennt eine Kommission, die mit der Aufsicht über die MfB
+betraut ist und deren Aufgabe es ist, der Schulleiterin oder dem Schulleiter in allen Fragen beizustehen und die Verbindung zur Universität
+herzustellen.
+2
+Dieser Kommission müssen angehören:
+– eine Vertretung des Erziehungsdepartementes Basel-Stadt,
+– eine Vertretung der Bildungs-, Kultur- und Sportdirektion BaselLandschaft,
+– zwei Vertretungen der Universität Basel, welche verschiedenen Fakultäten angehören, und
+– eine Vertretung der Berufsmaturitätsschulen.
+3
+Die Vertreterin oder der Vertreter des Erziehungsdepartementes
+Basel-Stadt präsidiert die Aufsichtskommission. Die Schulleiterin bzw.
+der Schulleiter und eine Vertretung der Lehrerschaft der MfB nehmen
+an der Sitzung der Aufsichtskommission mit beratender Stimme teil.
+Schulleitung
+§ 16. Den MfB steht eine Schulleiterin oder ein Schulleiter vor. Sie
+oder er ist für die Leitung der MfB verantwortlich.
+2
+Anstellungsbehörde für die Schulleiterin oder den Schulleiter ist die
+vorgesetzte Stelle. Die Aufsichtskommission der MfB ist vor der Anstellung zu konsultieren.
+Rechtsmittel
+§ 17. Gegen Verfügungen der Aufsichtskommisson kann nach den
+allgemeinen Bestimmungen an den Erziehungsrat und an das Verwaltungsgericht rekurriert werden.
+2
+Gegen Verfügungen der Schulleitung und der Konferenz der Lehrpersonen kann nach den allgemeinen Bestimmungen an die zuständige
+Departementsvorsteherin oder den zuständigen Departementsvorsteher rekurriert werden.
+
+4
+
+Maturitätskurse für Berufstätige: V
+
+460.200
+
+Übergangsbestimmung
+§ 18. Für alle Kursteilnehmenden, welche den Kurs vor Wirksamwerden der neuen Verordnung über die Maturitätskurse für Berufstätige
+begonnen haben, gilt die Ordnung für die Maturitätskurse für Berufstätige vom 17. März 1971 weiterhin.
+Schlussbestimmung
+§ 19. Durch die vorliegende Verordnung wird die Ordnung für die
+Maturitätskurse für Berufstätige vom 17. März 1971 aufgehoben.
+2
+Diese Verordnung ist zu publizieren. Sie wird am 1. Januar 2008 wirksam.
+
+5
+1. 1. 2008 78
