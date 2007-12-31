@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II F/2"
 title: "Gesetz über die Haftung der Gemeinwesen und ihrer Amtsträger"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/34263/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/34264/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6933"
 format: "pdf"
 ---
@@ -62,7 +62,7 @@ Personen, die in dessen Auftrag eine öffentliche Aufgabe wahrnehmen.
 
 GS I A/1/1
 
-7. 5. 2006 – 30/31
+1. 7. 2007– 32
 
 1
 
@@ -74,6 +74,10 @@ Staatshaftungsgesetz
 
 amtlich, ständig oder nur vorübergehend, aufgrund einer öffentlich-rechtlichen oder einer privatrechtlichen Verpflichtung tätig
 sind.
+3 Die freiberuflich tätigen Urkundspersonen sind in Bezug auf
+ihre freiberufliche Beurkundungs- und Beglaubigungstätigkeit
+keine Amtsträger im Sinne von Artikel 3 Absatz 1. Sie haften
+nach Bundeszivilrecht.
 Art. 4
 Ausnahmen
 
@@ -93,8 +97,7 @@ oder seiner Amtsträger durch das Bundesrecht geregelt ist und
 dieses die Haftung nach diesem Gesetz ausschliesst.
 2 Die Bestimmungen anderer kantonaler Gesetze bleiben vorbehalten, wenn sie die Anwendung dieses Gesetzes teilweise oder
 vollständig ausschliessen.
-3
-Der Landrat kann in interkantonalen Vereinbarungen die Haftung der Gemeinwesen und ihrer Amtsträger für Schäden aus
+3 Der Landrat kann in interkantonalen Vereinbarungen die Haftung der Gemeinwesen und ihrer Amtsträger für Schäden aus
 amtlichen Tätigkeiten im Rahmen der Grundsätze von Artikel 18
 Kantonsverfassung abweichend regeln.
 
@@ -102,44 +105,42 @@ Zweites Kapitel: Haftung des Gemeinwesens gegenüber
 einem geschädigten Dritten
 Erster Abschnitt: Voraussetzungen
 Art. 6
-1
-
 Haftung aus
 widerrechtlichem Verhalten
 
+1
+
 Das Gemeinwesen haftet für den Schaden, den seine Amtsträger in amtlicher Tätigkeit einem Dritten rechtswidrig zufügen,
 und dies ohne Rücksicht auf ein Verschulden der Amtsträger.
-2
-Ist eine Verfügung, ein Urteil oder ein anderer Entscheid des
+2 Ist eine Verfügung, ein Urteil oder ein anderer Entscheid des
 Gemeinwesens in einem Rechtsmittelverfahren nachträglich
 geändert worden, so haftet es nur, wenn der ursprüngliche Entscheid grob fehlerhaft war.
 3 Gegenüber den fehlbaren Amtsträgern steht dem geschädigten Dritten kein Anspruch zu.
-
-Haftung aus
-rechtmässigem
-Verhalten
-
-1 Wird einem Dritten durch ein rechtmässiges amtliches Verhal-
-
-Art. 7
-ten Schaden zugefügt, so haftet das Gemeinwesen nur, soweit
-dies ein Gesetz vorsieht.
-2 Erleidet jedoch eine einzelne Person oder ein bestimmter,
 2
 
 Staatshaftungsgesetz
 
 II F/2
 
+Art. 7
+1
+
+Haftung aus
+rechtmässigem
+Verhalten
+
+Wird einem Dritten durch ein rechtmässiges amtliches Verhalten Schaden zugefügt, so haftet das Gemeinwesen nur, soweit
+dies ein Gesetz vorsieht.
+2 Erleidet jedoch eine einzelne Person oder ein bestimmter,
 abgrenzbarer Kreis von Personen durch eine rechtmässige amtliche Massnahme einen unzumutbaren, schweren Schaden, so
 leistet das Gemeinwesen nach Billigkeit Ersatz.
-Art. 8
-1 Bei
 
 Verletzung in
 den persönlichen Verhältnissen
 
-Körperverletzung oder Tötung eines Menschen steht,
+1
+
+Bei Körperverletzung oder Tötung eines Menschen steht,
 wenn die Umstände es rechtfertigen, dem Verletzten oder den
 Angehörigen des Getöteten ein Anspruch auf eine angemessene Geldsumme als Genugtuung zu.
 2 Wird jemand auf eine andere Weise rechtswidrig in seiner
@@ -151,9 +152,9 @@ eine andere Art der Genugtuung gewährt werden.
 
 Haftung mehrerer Gemeinwesen
 
-1 Haben
+1
 
-Amtsträger, die im Dienste mehrerer Gemeinwesen
+Haben Amtsträger, die im Dienste mehrerer Gemeinwesen
 stehen, einem Dritten Schaden zugefügt, so haften die Gemeinwesen solidarisch, wenn die amtliche Tätigkeit nicht ausschliesslich einem von ihnen zugerechnet werden kann.
 2 Die beteiligten Gemeinwesen tragen den Schaden entsprechend ihren Interessen an der amtlichen Tätigkeit.
 
@@ -162,29 +163,22 @@ Haftung oder
 Herabsetzung
 der Entschädigung
 
-1
+1 Das
+
+Art. 8
 
 Art. 9
 
 Art. 10
-Das Gemeinwesen haftet nicht, wenn ein Geschädigter die
+Gemeinwesen haftet nicht, wenn ein Geschädigter die
 ordentlichen Rechtsmittel, die ihm zur Verfügung standen, um
 sich der schädigenden Handlung oder Unterlassung zu widersetzen, nicht ergriffen hat, obwohl ihm dies zumutbar war.
-2 Hat der Geschädigte in die schädigende amtliche Tätigkeit
+2
+Hat der Geschädigte in die schädigende amtliche Tätigkeit
 eingewilligt oder haben Umstände, für die er einstehen muss,
 den Schaden bewirkt oder verschlimmert, so kann die Ersatzpflicht ausgeschlossen oder herabgesetzt werden.
-Zweiter Abschnitt: Verfahren
-Art. 11
-Geltendmachung des
-Anspruchs
 
-1 Der
-
-geschädigte Dritte muss seine Ansprüche gegen das
-Gemeinwesen schriftlich innert der Fristen von Artikel 15 bei
-den folgenden Behörden geltend machen:
-a. beim Regierungsrat, wenn es um Ansprüche gegen den Kanton geht, mit Vorbehalt der Ansprüche nach Buchstabe b;
-1. 7. 2002 – 27
+1. 7. 2007– 32
 
 3
 
@@ -192,6 +186,24 @@ II F/2
 
 Staatshaftungsgesetz
 
+Zweiter Abschnitt: Verfahren
+Art. 11
+Geltendmachung des
+Anspruchs
+
+1 Der
+
+Beschwerde
+an das Verwaltungsgericht
+und an das
+Bundesgericht
+
+1 Der
+
+geschädigte Dritte muss seine Ansprüche gegen das
+Gemeinwesen schriftlich innert der Fristen von Artikel 15 bei
+den folgenden Behörden geltend machen:
+a. beim Regierungsrat, wenn es um Ansprüche gegen den Kanton geht, mit Vorbehalt der Ansprüche nach Buchstabe b;
 b. bei der Verwaltungskommission der Gerichte, wenn es um
 Ansprüche gegen den Kanton wegen des Verhaltens eines
 Mitgliedes einer richterlichen Behörde oder eines Mitarbeiters der Gerichtsverwaltung geht;
@@ -205,13 +217,6 @@ Diese Frist kann durch eine schriftliche Vereinbarung zwischen
 der Behörde und dem Geschädigten verlängert oder verkürzt
 werden.
 Art. 12
-Beschwerde
-an das Verwaltungsgericht
-und an das
-Bundesgericht
-
-1 Der
-
 Geschädigte kann innert 30 Tagen beim Verwaltungsgericht Beschwerde führen, namentlich wenn die Behörde seinen Anspruch ganz oder teilweise bestritten oder nicht innert
 Frist (Art. 11 Abs. 2) entschieden hat.
 2
@@ -224,48 +229,45 @@ Organe und Aufsichtsbehörden gilt, kann der Geschädigte das
 Urteil des Verwaltungsgerichts noch innert 30 Tagen nach den
 Artikeln 97ff. des Bundesgesetzes über die Organisation der
 Bundesrechtspflege an das Bundesgericht weiterziehen.
-3
-Verfügungen über Ansprüche, die sich gegen den Kanton
+3 Verfügungen über Ansprüche, die sich gegen den Kanton
 wegen des Verhaltens von Mitgliedern des Landrates, des
 Regierungsrates, des Obergerichts und des Verwaltungsgerichts richten, sind vom Geschädigten nach Artikel 121 des
 Bundesgesetzes über die Organisation der Bundesrechtspflege
 direkt mit Verwaltungsgerichtsbeschwerde beim Bundesgericht
 anzufechten.
-Art. 13
-
-1
-Sobald ein geschädigter Dritter einen Anspruch gegen das
-Benachrichtigung und Beila- Gemeinwesen geltend gemacht hat, benachrichtigt die zuständung von Amtsträgern
-dige Behörde die Amtsträger, gegen die ein Rückgriff in Frage
-
-kommen kann (Art. 17). Dasselbe gilt, wenn der Geschädigte
-Verwaltungsgerichtsbeschwerde erhoben hat.
 4
 
 Staatshaftungsgesetz
 
 II F/2
 
-2 Die Amtsträger sind zum Verfahren des geschädigten Dritten
+Art. 13
+1
 
+Sobald ein geschädigter Dritter einen Anspruch gegen das
+Benachrichtigung und Beila- Gemeinwesen geltend gemacht hat, benachrichtigt die zuständung von Amtsträgern
+dige Behörde die Amtsträger, gegen die ein Rückgriff in Frage
+kommen kann (Art. 17). Dasselbe gilt, wenn der Geschädigte
+Verwaltungsgerichtsbeschwerde erhoben hat.
+2
+Die Amtsträger sind zum Verfahren des geschädigten Dritten
 gegen das Gemeinwesen beizuladen.
 Art. 14
-1 Die Rechtmässigkeit einer rechtskräftigen Verfügung, eines
 Begrenzte
-Ueberprüfung Urteils oder eines anderen Entscheides kann in einem Verfahder Rechtmässigkeit von
-ren über die vermögensrechtliche Haftung des Gemeinwesens
+Überprüfung
+der Rechtmässigkeit von
 Entscheiden
 
+Die Rechtmässigkeit einer rechtskräftigen Verfügung, eines
+Urteils oder eines anderen Entscheides kann in einem Verfahren über die vermögensrechtliche Haftung des Gemeinwesens
 nicht mehr überprüft werden.
 Art. 15 *
 
-Verwirkung des
+Verwirkung des 1 Der geschädigte Dritte verwirkt seinen Anspruch gegen das
 Anspruchs
+Gemeinwesen, wenn er ihn nicht nach Artikel 11 innert der fol-
 
-1
-
-Der geschädigte Dritte verwirkt seinen Anspruch gegen das
-Gemeinwesen, wenn er ihn nicht nach Artikel 11 innert der folgenden Fristen geltend macht:
+genden Fristen geltend macht:
 a. innert einem Jahr seit dem Tag, an dem er Kenntnis vom
 Schaden und vom entschädigungspflichtigen Gemeinwesen
 erlangt hat;
@@ -284,8 +286,16 @@ Schaden
 Die Amtsträger haften dem Gemeinwesen für den Schaden, der
 diesem durch eine vorsätzliche oder grobfahrlässige Verletzung
 von Amtspflichten zugefügt wurde.
-Art. 17
 
+1. 7. 2007– 32
+
+5
+
+II F/2
+
+Staatshaftungsgesetz
+
+Art. 17
 Rückgriff des
 Gemeinwesens
 nach Schädigung eines
@@ -296,15 +306,8 @@ Verletzung von Amtspflichten einen Dritten geschädigt und hat
 das Gemeinwesen dem Dritten aufgrund dieses oder eines
 anderen Gesetzes eine Entschädigung und allenfalls eine Genugtuung geleistet, so steht dem Gemeinwesen der Rückgriff
 auf die Amtsträger zu.
-1. 7. 2002 – 27
-
-5
-
-II F/2
-
-Staatshaftungsgesetz
-
 Art. 18
+
 Haftung mehre- Haben mehrere Amtsträger einen Schaden gemeinsam verrer Amtsträger ursacht, so haften sie dem Gemeinwesen bei Vorsatz solida-
 
 risch und bei grober Fahrlässigkeit anteilsmässig nach der
@@ -341,46 +344,39 @@ Leitung oder Aufsicht stehenden Amtsträger geht;
 e. dem leitenden Organ einer selbständigen öffentlich-rechtlichen Anstalt bei Forderungen gegen Amtsträger dieser
 Anstalt.
 2 Obliegt der Entscheid dem Landrat, so klärt eine Kommission
-vorgängig die Angelegenheit ab und erstattet über das Ergebnis Bericht. Der Landrat entscheidet über die Forderung in
-geheimer Abstimmung.
-Art. 21
-
-Beschwerde an 1 Den Entscheid über eine Schadenersatz- oder Rückgrifffordedas Verwalrung können die betroffenen Amtsträger innert 30 Tagen nach
-tungs- oder an
-den Artikeln 105ff. des Verwaltungsrechtspflegegesetzes1) beim
-das Bundesgericht
-Verwaltungsgericht anfechten.
-1)
-
-6
-
-GS III G/1
+vorgängig die Angelegenheit ab und erstattet über das Ergeb6
 
 Staatshaftungsgesetz
 
 II F/2
 
+nis Bericht. Der Landrat entscheidet über die Forderung in
+geheimer Abstimmung.
+Art. 21
+Beschwerde an 1 Den Entscheid über eine Schadenersatz- oder Rückgrifffordedas Verwalrung können die betroffenen Amtsträger innert 30 Tagen nach
+tungs- oder an
+den Artikeln 105ff. des Verwaltungsrechtspflegegesetzes1) beim
+das Bundesgericht
+Verwaltungsgericht anfechten.
 2 Hat der Landrat über die Forderung gegen ein Mitglied des
-
 Landrates, des Regierungsrates, des Kantons-, Ober- oder Verwaltungsgerichts entschieden, so kann es den Entscheid innert
 30 Tagen direkt beim Bundesgericht nach Artikel 121 des Bundesgesetzes über die Organisation der Bundesrechtspflege mit
 Verwaltungsgerichtsbeschwerde anfechten.
-3
-Mit der Verwaltungsgerichtsbeschwerde können alle Mängel
+3 Mit der Verwaltungsgerichtsbeschwerde können alle Mängel
 des Verfahrens und des strittigen Entscheides einschliesslich
 der Unangemessenheit gerügt werden. Die Beschwerdeinstanz
 darf weder zugunsten noch zuungunsten einer Partei über
 deren Begehren hinausgehen.
-Art. 22
-1
 
-Der Anspruch des Gemeinwesens auf Ersatz des direkten
+Art. 22
+1 Der
+
+Anspruch des Gemeinwesens auf Ersatz des direkten
 Verwirkung der
 Schadenersatz- Schadens (Art. 16) erlischt mit Ablauf eines Jahres seit dem
 und Rückgriffforderung
 Tag, an dem das zuständige Organ vom Schaden und von dessen Verursacher Kenntnis erlangt hat, spätestens aber mit Ablauf von zehn Jahren seit dem Tag des schädigenden Verhaltens der Amtsträger.
-2
-Der Anspruch des Gemeinwesens auf Ersatz des Drittschadens (Art. 17) erlischt mit Ablauf eines Jahres seit dem Tag, an
+2 Der Anspruch des Gemeinwesens auf Ersatz des Drittschadens (Art. 17) erlischt mit Ablauf eines Jahres seit dem Tag, an
 dem das Gemeinwesen seine Entschädigungspflicht dem Dritten gegenüber anerkannt oder an dem es rechtskräftig zur Entschädigung verurteilt worden ist, spätestens aber mit Ablauf
 von zehn Jahren seit dem Tag des schädigenden Verhaltens
 der Amtsträger.
@@ -388,21 +384,9 @@ der Amtsträger.
 Disziplinarverfahrens, das aufgrund desselben Sachverhalts
 durchgeführt wird, still.
 
-Viertes Kapitel: Schadloshaltung von Amtsträgern
-Art. 22 a
-Voraussetzungen
+1) GS III G/1
 
-1 Haftet ein Amtsträger für die Vertretung eines Gemeinwesens
-in einer Organisation persönlich, hält ihn das Gemeinwesen
-schadlos, sofern der Amtsträger den Schaden nicht vorsätzlich
-oder grobfahrlässig verursacht hat.
-2
-
-Der Amtsträger hat das Gemeinwesen sofort über einen
-gegen ihn geltend gemachten Schadenersatzanspruch zu benachrichtigen und ihm die nötigen Informationen zukommen zu
-lassen. Kommt er dieser Pflicht nicht oder mangelhaft nach,
-kann das Gemeinwesen die Schadloshaltung ganz oder teilweise verweigern.
-7. 5. 2006 – 30/31
+1. 7. 2007– 32
 
 7
 
@@ -410,16 +394,35 @@ II F/2
 
 Staatshaftungsgesetz
 
+Viertes Kapitel: Schadloshaltung von Amtsträgern
+Art. 22 a
+Voraussetzungen
+
+1
+
+Haftet ein Amtsträger für die Vertretung eines Gemeinwesens
+in einer Organisation persönlich, hält ihn das Gemeinwesen
+schadlos, sofern der Amtsträger den Schaden nicht vorsätzlich
+oder grobfahrlässig verursacht hat.
+
+2
+
+Der Amtsträger hat das Gemeinwesen sofort über einen
+gegen ihn geltend gemachten Schadenersatzanspruch zu benachrichtigen und ihm die nötigen Informationen zukommen zu
+lassen. Kommt er dieser Pflicht nicht oder mangelhaft nach,
+kann das Gemeinwesen die Schadloshaltung ganz oder teilweise verweigern.
 Art. 22 b
+
 Verfahren,
 Verwirkung,
 Beschwerderecht
 
-1 Für die Geltendmachung der Schadloshaltung und den Ent-
+1
 
-scheid darüber gilt Artikel 11 sinngemäss. Der Anspruch auf
+Für die Geltendmachung der Schadloshaltung und den Entscheid darüber gilt Artikel 11 sinngemäss. Der Anspruch auf
 Schadloshaltung verwirkt, wenn er nicht innert einem Jahr seit
 der Anerkennung oder gerichtlichen Feststellung der Schadenersatzpflicht bei der nach Artikel 11 zuständigen Behörde geltend gemacht wird.
+
 2 Gegen den Entscheid der zuständigen Behörde kann der Amts-
 
 träger innert 30 Tagen beim Verwaltungsgericht Beschwerde
@@ -436,6 +439,12 @@ der Entschädigung.
 2 Soweit dieses Gesetz keine besonderen Verfahrensregelungen enthält, gelten die Bestimmungen des Verwaltungsrechtspflegegesetzes, namentlich bezüglich der Verfahrenskosten
 und des Anspruchs auf unentgeltliche Rechtspflege.
 
+8
+
+Staatshaftungsgesetz
+
+II F/2
+
 Sechstes Kapitel: Schluss- und Übergangsbestimmungen
 Art. 24
 Aufhebung und
@@ -450,24 +459,13 @@ Arbeiter des Kantons diesem oder Dritten zufügen, richtet
 sich nach dem Staatshaftungsgesetz vom 5. Mai 1991.
 Art. 32, Amtskaution
 aufgehoben.
-
-1)
-
-8
-
-GS II A/1/2; aufgehoben per LG 2006
-
-Staatshaftungsgesetz
-
-II F/2
-
-b. Das Gesetz vom 6. Mai 1956 über das Gemeindewesen1):
+b. Das Gesetz vom 6. Mai 1956 über das Gemeindewesen2):
 Art. 17a (neu), Haftung für Schaden
 Die Haftung der Gemeinden und ihrer Amtsträger richtet sich
 nach dem Staatshaftungsgesetz vom 5. Mai 1991.
 Art. 24, Amtsbürgschaft
 aufgehoben.
-c. Das Gesetz vom 7. Mai 1911 über die Einführung des Schweizerischen Zivilgesetzbuches im Kanton Glarus2):
+c. Das Gesetz vom 7. Mai 1911 über die Einführung des Schweizerischen Zivilgesetzbuches im Kanton Glarus3):
 Art. 32 Absatz 2a (neu)
 2a Die vermögensrechtliche Verantwortlichkeit der Organe
 des Zivilstandswesens richtet sich nach dem Staatshaftungsgesetz vom 5. Mai 1991.
@@ -477,32 +475,15 @@ Staatshaftungsgesetz vom 5. Mai 1991.
 Art. 237
 Die vermögensrechtliche Verantwortlichkeit des Grundbuchverwalters, seines Stellvertreters und der übrigen Organe
 des Grundbuchamtes in den Gemeinden und im Kanton richtet sich nach dem Staatshaftungsgesetz vom 5. Mai 1991.
-d. Das Gesetz vom 6. Mai 1923 über die Einführung des
-Schweizerischen Obligationenrechts (Zivilgesetzbuch V. Teil)
-im Kanton Glarus3):
-Art. 42 Abs. 2 (neu)
-2 Die vermögensrechtliche Verantwortlichkeit der Organe
-des Handelsregisters richtet sich nach dem Staatshaftungsgesetz vom 5. Mai 1991.
-e. Das kantonale Einführungsgesetz vom 6. Mai 1906 zum
-Bundesgesetz über Schuldbetreibung und Konkurs vom
-11. April 1899 (EG SchKG)4):
-II.a Vermögensrechtliche Verantwortlichkeit; Art. 41a (neu)
-Die vermögensrechtliche Verantwortlichkeit der Organe für
-Schuldbetreibung und Konkurs richtet sich nach dem
-Staatshaftungsgesetz vom 5. Mai 1991.
 
-1)
+1) GS II A/1/2; aufgehoben per LG 2006
+2)
 
-GS II E/2
+GS II E/2; ab 1. Juli 1994 gilt das Gemeindegesetz
 
-2) GS III B/1/1
-3)
+3) GS III B/1/1
 
-GS III B/2/1
-
-4) GS III D/1
-
-7. 5. 2006 – 30/31
+1. 7. 2007– 32
 
 9
 
@@ -510,31 +491,58 @@ II F/2
 
 Staatshaftungsgesetz
 
-f. Das Gesetz vom 4. Mai 1986 über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz)1):
+d. Das Gesetz vom 6. Mai 1923 über die Einführung des
+Schweizerischen Obligationenrechts (Zivilgesetzbuch V. Teil)
+im Kanton Glarus1):
+Art. 42 Abs. 2 (neu)
+2
+Die vermögensrechtliche Verantwortlichkeit der Organe
+des Handelsregisters richtet sich nach dem Staatshaftungsgesetz vom 5. Mai 1991.
+e. Das kantonale Einführungsgesetz vom 6. Mai 1906 zum
+Bundesgesetz über Schuldbetreibung und Konkurs vom
+11. April 1899 (EG SchKG)2):
+II.a Vermögensrechtliche Verantwortlichkeit; Art. 41a (neu)
+Die vermögensrechtliche Verantwortlichkeit der Organe für
+Schuldbetreibung und Konkurs richtet sich nach dem
+Staatshaftungsgesetz vom 5. Mai 1991.
+f. Das Gesetz vom 4. Mai 1986 über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz)3):
 Art. 109 Bst. c
 aufgehoben.
-g. Das Gesetz vom 1. Mai 1983 über das Schulwesen2):
+g. Das Gesetz vom 1. Mai 1983 über das Schulwesen4):
 Art. 150; Amtspflichtverletzung; Haftung (neuer Abs. 2)
 2 Die vermögensrechtliche Verantwortlichkeit der Organe
 und Amtsträger des Schul- und Erziehungswesens richtet
 sich nach dem Staatshaftungsgesetz vom 5. Mai 1991.
 h. Das Gesetz vom 5. Mai 1963 über das Gesundheitswesen
-(Gesundheitsgesetz)3):
+(Gesundheitsgesetz)5):
 Art. 31a (neu), Haftung
-1 Die vermögensrechtliche Verantwortlichkeit der öffentlichrechtlichen Kranken- und Pflegeinstitutionen und ihrer Amtsträger richtet sich nach dem Staatshaftungsgesetz vom
+1
+Die vermögensrechtliche Verantwortlichkeit der öffentlichrechtlichen Kranken- und Pflegeinstitutionen und ihrer Amtsträger richtet sich nach dem Staatshaftungsgesetz vom
 5. Mai 1991. Eine Haftung aus rechtmässigem Verhalten (Art. 7
 Staatshaftungsgesetz) ist für die medizinische Untersuchung, Behandlung und Betreuung ausgeschlossen.
 2
-Die Staatshaftung besteht auch, wenn Aerzte am Kantonsspital oder an anderen öffentlich-rechtlichen Institutionen
+Die Staatshaftung besteht auch, wenn Ärzte am Kantonsspital oder an anderen öffentlich-rechtlichen Institutionen
 eine zugelassene privatärztliche Tätigkeit ausüben. Diese
-wird in die Haftpflichtversicherung der betreffenden Institution eingeschlossen; die daraus erwachsende Mehrprämie
-wird auf die berechtigten Ärzte pauschal umgelegt.
+wird in die Haftpflichtversicherung der betreffenden Institu1)
+
+GS III B/2/1
+
+2) GS III D/1
+3) GS III G/1
+4) GS IV B/1/3; ab 1. August 2002 gilt das Gesetz über Schule und Bildung
+5) GS VIII A/1/1; am 6. Mai 2007 neues Gesetz erlassen
+
+10
+
+Staatshaftungsgesetz
+
+II F/2
+
+tion eingeschlossen; die daraus erwachsende Mehrprämie wird
+auf die berechtigten Ärzte pauschal umgelegt.
 Art. 25
-Übergangsrecht
+Übergangsrecht 1 Dieses Gesetz ist auch auf die Haftung für Schaden, der vor
 
-1
-
-Dieses Gesetz ist auch auf die Haftung für Schaden, der vor
 seinem Inkrafttreten (Art. 27) verursacht worden ist, anwendbar,
 es sei denn, der Anspruch des geschädigten Dritten oder des
 Gemeinwesens bilde bereits Gegenstand eines gerichtlichen
@@ -545,22 +553,9 @@ Absatz 1 beziehungsweise von Artikel 22 Absätze 1 und 2 vor
 dem Tag des Inkrafttretens dieses Gesetzes, so wird er auf
 diesen Tag verlegt.
 3 Die hängigen Begehren geschädigter Dritter werden den nach
+
 Artikel 11 zuständigen Behörden zur Erledigung überwiesen.
 Diese setzen gegebenenfalls den Gesuchstellern eine Frist zur
-1)
-2)
-3)
-
-GS III G/1
-GS IV B/1/3
-GS VIII A/1/1
-
-10
-
-Staatshaftungsgesetz
-
-II F/2
-
 Begründung ihres Anspruchs und laden die interessierten
 Amtsträger bei.
 Art. 25 a
@@ -577,22 +572,38 @@ Artikel 25 Absatz 2 sinngemäss zur Anwendung.
 
 Vollzug
 
-1 Der Vollzug dieses Gesetzes obliegt dem Regierungsrat.
+1
 
 Art. 26
+Der Vollzug dieses Gesetzes obliegt dem Regierungsrat.
+
 2 Er kann vorsehen, dass die Vorabklärung von Schadenfällen
+
 des Kantons der Kantonalen Sachversicherung, privaten Versicherern oder andern Fachleuten übertragen wird.
 3
 Er regelt die Fragen, die sich mit der Auflösung der Glarner
 Amtsbürgschaftsgenossenschaft stellen.
-
 Art. 27
 Inkrafttreten
 
-1 Das Gesetz tritt auf den 1. Januar 1992 in Kraft.
-2 Artikel 12 Absatz 3 und Artikel 21 Absätze 2 und 3 treten je-
+1
 
-doch erst nach ihrer Genehmigung durch die Bundesversammlung in Kraft.1)
+Das Gesetz tritt auf den 1. Januar 1992 in Kraft.
+Artikel 12 Absatz 3 und Artikel 21 Absätze 2 und 3 treten jedoch erst nach ihrer Genehmigung durch die Bundesversammlung in Kraft.1)
+2
+
+1)
+
+Bundesbeschluss über die Genehmigung: 17. Dezember 1992
+
+1. 7. 2007– 32
+
+11
+
+II F/2
+
+Staatshaftungsgesetz
+
 Änderungen des Gesetzes:
 LG 5. Mai 2002
 (SBE 8. Bd. Heft 4 S. 253)
@@ -603,11 +614,8 @@ Art. 1 Abs. 1 Bst. c (n), 4. Kapitel (n), weitere zu 5./6.,
 22a (n), 22b (n), 25a (n) in Kraft ab LG 7. Mai 2006
 (Regierungs- und Verwaltungsorganisationsgesetz,
 GS II A/3/2, Art. 33 Bst. b)
+LG 6. Mai 2007
+(SBE 10 Bd. Heft 5 S. 275)
+Art. 3 Abs. 3 (n) in Kraft ab 1. Januar 2008
 
-1)
-
-Bundesbeschluss über die Genehmigung: 17. Dezember 1992
-
-7. 5. 2006 – 30/31
-
-11
+12
