@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "132.6"
 title: "Gesetz über die Jugendstrafrechtspflege"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/23391/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/23392/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5322"
 format: "pdf"
 ---
@@ -52,13 +52,12 @@ Art. 3
 1 La Chambre siège à trois membres, soit le président et deux assesseurs.
 2 Le président fixe la composition de la Chambre pour chaque affaire.
 CHAPITRE II
-Eligibilité, nomination, durée des fonctions, serment
+Eligibilité et durée de fonction
 Art. 4
 
 I. Eligibilité
 1. Conditions générales
-1 L’article 11 de la loi d’organisation judiciaire est applicable aux membres
-et au greffier de la Chambre.
+1 L’élection des membres de la Chambre est régie par une loi spéciale.
 2 Ne peuvent être simultanément membres de la Chambre :
 a) les parents en ligne directe et les parents d’adoption ;
 b) les conjoints et les partenaires enregistrés ;
@@ -96,20 +95,19 @@ Juridiction pénale des mineurs – L
 
 Art. 6
 3. Greffier
-Le greffier doit être en règle générale licencié en droit.
+1 Le greffier doit être en règle générale licencié en droit.
+2 Il prête serment devant le président.
 Art. 7
+…
+
 II. Nomination, durée des fonctions
-1 Le président, les vice-présidents, les assesseurs et les suppléants sont
-nommés individuellement pour cinq ans par le Collège électoral.
-2 ...
+
 Art. 7bis IIbis. Limite d’âge
 L’article 20bis de la loi d’organisation judiciaire est applicable.
 Art. 8
+…
+
 III. Serment
-Le président, les vice-présidents, les assesseurs et les suppléants prêtent
-serment devant le conseiller d’Etat-Directeur en charge des relations avec
-le Pouvoir judiciaire 1), et le greffier devant le président.
-1) Actuellement : conseiller d’Etat-Directeur de la sécurité et de la justice.
 
 CHAPITRE III
 Incompatibilités et récusations
@@ -118,7 +116,8 @@ I. Incompatibilités
 1 Les fonctions de président, de vice-président, d’assesseur, de suppléant et
 de greffier sont incompatibles avec celles de juge ou de collaborateur du
 greffe du Tribunal cantonal.
-2 Il n’y a pas d’autres incompatibilités.
+2 Il n’y a pas d’autres incompatibilités. L'article 51a de la loi d'organisation
+judiciaire est réservé.
 Art. 10
 
 II. Récusation
@@ -131,17 +130,16 @@ degré, y compris la fiancée ou le fiancé, le conjoint ou le partenaire
 enregistré d’une belle-sœur ou d’un beau-frère, même dans les cas où
 le mariage ou le partenariat a été dissous ;
 b) un parent adoptif, un enfant adoptif ou un descendant de celui-ci ;
-
+c) une personne dont il est le tuteur, le curateur ou le conseil légal ou
+encore le conjoint ou le partenaire enregistré de ladite personne ;
+d) une hoirie, une indivision, une société simple ou une société en nom
+collectif dont il est le membre ;
 3
 
 Juridiction pénale des mineurs – L
 
 132.6
 
-c) une personne dont il est le tuteur, le curateur ou le conseil légal ou
-encore le conjoint ou le partenaire enregistré de ladite personne ;
-d) une hoirie, une indivision, une société simple ou une société en nom
-collectif dont il est le membre ;
 e) une personne morale dont il est le membre en qualité de directeur,
 administrateur ou contrôleur, ou dont il est le liquidateur ;
 f) une personne dont il est le mandataire actuel ou habituel.
@@ -178,6 +176,13 @@ Art. 13
 II. Vice-présidents
 Les vice-présidents suppléent le président. En cas d’empêchement des
 assesseurs et des suppléants, ils peuvent fonctionner comme assesseurs.
+Art. 14
+III. Empêchements
+En cas d’empêchement, le président désigne le vice-président ou au
+besoin l’assesseur qui doit le remplacer.
+2 Si un empêchement survient au vice-président désigné, celui-ci désigne le
+remplaçant, au besoin parmi les assesseurs.
+1
 
 4
 
@@ -185,13 +190,9 @@ Juridiction pénale des mineurs – L
 
 132.6
 
-Art. 14
-III. Empêchements
-1 En cas d’empêchement, le président désigne le vice-président ou au
-besoin l’assesseur qui doit le remplacer.
-2 Si un empêchement survient au vice-président désigné, celui-ci désigne le
-remplaçant, au besoin parmi les assesseurs.
-3 Pour les autres cas d’empêchement, le Tribunal cantonal désigne le
+3
+
+Pour les autres cas d’empêchement, le Tribunal cantonal désigne le
 remplaçant.
 4 En cas d’empêchement du greffier, le président ou son remplaçant
 désigne un greffier ad hoc et l’assermente au besoin.
@@ -204,29 +205,13 @@ V. Règles diverses
 Les articles 82, 84, 85, 90 et 91 al. 3 de la loi d’organisation judiciaire sont
 applicables.
 CHAPITRE V
-Surveillance, discipline, responsabilité
+Surveillance et responsabilité
 Art. 17
-I. Rapport au Tribunal cantonal et contrôle du greffe
-Le président adresse chaque année au Tribunal cantonal un rapport
-d’activité.
-2 Le Tribunal cantonal inspecte périodiquement le greffe.
-3 Le contrôle financier du greffe est exercé par l’Administration des
-finances.
-1
-
+Les dispositions de la loi d’organisation judiciaire concernant le
+fonctionnement et la surveillance des tribunaux sont applicables. La
+surveillance des juges est régie par une loi spéciale.
 Art. 18
-II. Règles diverses
-Les articles 93, 95 al. 1 à 4, 96, 97 al. 1 et 4, 98 à 115 de la loi
-d’organisation judiciaire sont applicables.
-2…
-1
-
-5
-
-Juridiction pénale des mineurs – L
-
-132.6
-
+…
 CHAPITRE VI
 Rapports avec d’autres autorités
 Salles d’audience, archives, fournitures
@@ -241,7 +226,15 @@ II. Salles, locaux, fournitures
 1. Salle d’audience
 1 Le président choisit la salle dans laquelle a lieu l’audience.
 2 ...
+
+5
+
+Juridiction pénale des mineurs – L
+
+132.6
+
 3 La commune sur le territoire de laquelle a lieu l’audience est tenue de
+
 mettre à disposition gratuitement une salle convenable.
 Art. 21
 
@@ -272,14 +265,7 @@ pour exercer cette fonction.
 3 Le juge informateur exerce les compétences que le code de procédure
 pénale attribue au juge d’instruction ainsi que les autres fonctions que la
 présente loi lui attribue.
-6
-
-Juridiction pénale des mineurs – L
-
-132.6
-
 4 En matière de jugement, il a les compétences suivantes :
-
 a) il peut prononcer par voie d’ordonnance pénale une réprimande, une
 prestation personnelle sous la forme d’une astreinte au travail jusqu’à
 trois jours ou d’une participation à des cours, une amende jusqu’à 300
@@ -289,6 +275,13 @@ peines et mesures mentionnées à l’article 25.
 5 La Chambre pénale du Tribunal cantonal peut charger un juge
 informateur spécial de l’enquête relative à une ou plusieurs causes pénales,
 dans tous les cas où elle l’estime nécessaire.
+
+6
+
+Juridiction pénale des mineurs – L
+
+132.6
+
 Art. 24
 
 II. Chambre et président
@@ -299,11 +292,8 @@ pour ordonner les mesures, prescrire les traitements et infliger les peines
 prévus à leur égard par le droit pénal des mineurs et par les autres lois
 fédérales et cantonales.
 Art. 25
-
 2. Président
-
 1 Le président siégeant comme juge unique est compétent pour prendre les
-
 mesures et infliger les peines suivantes :
 a) la surveillance (art. 12 DPMin) ;
 b) l’assistance personnelle (art. 13 DPMin) ;
@@ -319,12 +309,6 @@ conformément au droit pénal des mineurs.
 exerçant l’autorité domestique une mise en garde qui est inscrite au procèsverbal.
 3 Dans les cas qu’il a lui-même jugés, il est compétent, conformément au
 droit pénal des mineurs, pour convertir les amendes (art. 24 al. 5 DPMin),
-7
-
-Juridiction pénale des mineurs – L
-
-132.6
-
 les prestations personnelles (art. 23 al. 6 DPMin) et les privations de
 liberté (art. 26 DPMin).
 Art. 26
@@ -333,9 +317,20 @@ La Chambre est compétente pour ordonner les mesures et les peines autres
 que celles prévues à l’article 25. Cependant, lorsqu’elle est saisie de cas
 qui lui paraissent relever du président, elle statue elle-même.
 Art. 27
+
 III. Tribunal cantonal
+
 1 La Chambre pénale exerce la surveillance sur les enquêtes.
-2 Elle donne les directives nécessaires aux magistrats et collaborateurs
+
+7
+
+Juridiction pénale des mineurs – L
+
+132.6
+
+2
+
+Elle donne les directives nécessaires aux magistrats et collaborateurs
 chargés de la poursuite des infractions commises par les mineurs.
 3 La Chambre pénale et la Cour d’appel pénal connaissent des recours qui
 sont placés par la loi dans leur compétence.
@@ -360,13 +355,6 @@ Parties
 a) Représentants légaux
 Les représentants légaux du mineur peuvent exercer les droits qui
 appartiennent à celui-ci.
-
-8
-
-Juridiction pénale des mineurs – L
-
-132.6
-
 Art. 30a b) Défense
 Le mineur ou ses représentants légaux ont droit de se pourvoir d’un
 défenseur, conformément à l’article 40 du droit pénal des mineurs.
@@ -374,6 +362,13 @@ Art. 31
 c) Ministère public
 Le Ministère public peut soutenir l’accusation devant la Chambre pénale
 des mineurs.
+
+8
+
+Juridiction pénale des mineurs – L
+
+132.6
+
 Art. 32
 Restrictions du droit d’être entendu
 Outre les cas mentionnés à l’article 43 du code de procédure pénale, le
@@ -411,6 +406,11 @@ b) Garde à vue
 six heures, celle d’un mineur de plus de 15 ans, douze heures.
 2 La police avise immédiatement le juge de toute garde à vue. Elle informe
 également les parents, le tuteur ou la personne exerçant l’autorité
+domestique du fait que le mineur est momentanément retenu au poste.
+Cette information peut être différée en accord avec le juge s’il existe un
+risque de collusion et si l’enfant est âgé de 12 ans et plus.
+3 La personne qui est retenue en garde à vue peut solliciter son audition par
+le juge informateur. Elle est informée de ce droit.
 
 9
 
@@ -418,14 +418,9 @@ Juridiction pénale des mineurs – L
 
 132.6
 
-domestique du fait que le mineur est momentanément retenu au poste.
-Cette information peut être différée en accord avec le juge s’il existe un
-risque de collusion et si l’enfant est âgé de 12 ans et plus.
-3 La personne qui est retenue en garde à vue peut solliciter son audition par
-le juge informateur. Elle est informée de ce droit.
 Art. 38
 c) Détention préventive
-La décision de mise en détention préventive est communiquée au
+1 La décision de mise en détention préventive est communiquée au
 prévenu, à ses parents ou son tuteur, au Ministère public, à la police, à
 l’établissement de détention et à la Chambre pénale. En cas de nécessité,
 les services sociaux compétents ou l’employeur sont avisés.
@@ -438,8 +433,6 @@ d) Observation institutionnelle
 Le juge informateur peut ordonner une observation, au sens de l’article 9
 du droit pénal des mineurs, dans une institution spécialisée. Toutefois, la
 durée de cette mise en observation ne doit pas excéder six mois.
-1
-
 Art. 38b e) Placement à titre provisionnel
 Si les besoins de l’instruction n’exigent pas ou plus la détention
 préventive, le juge informateur peut, dans l’intérêt du mineur, en confier la
@@ -457,6 +450,10 @@ besoin, le mineur et tente la conciliation.
 2 Toutefois, si l’affaire implique également un prévenu âgé de plus de 18
 ans, la tentative de conciliation peut avoir lieu simultanément pour tous les
 prévenus soit devant le juge informateur, soit devant le préfet.
+Art. 39a Médiation
+Le juge peut recourir, dans les limites des articles 8 et 21 al. 3 du droit
+pénal des mineurs, à un médiateur pénal au stade de l’instruction ou du
+jugement.
 
 10
 
@@ -464,10 +461,6 @@ Juridiction pénale des mineurs – L
 
 132.6
 
-Art. 39a Médiation
-Le juge peut recourir, dans les limites des articles 8 et 21 al. 3 du droit
-pénal des mineurs, à un médiateur pénal au stade de l’instruction ou du
-jugement.
 Art. 40
 
 Instruction
@@ -510,22 +503,25 @@ représentants légaux du mineur ni à son défenseur.
 3 Le juge peut également décider d’entendre le prévenu hors la présence de
 ses représentants légaux et d’autres personnes. Cette règle ne s’applique
 pas au défenseur ni, le cas échéant, au Ministère public.
+Art. 44
 
+Communication de la décision sur la suite de la procédure
+
+1 La décision de renonciation à la poursuite ou celle de renvoi en jugement
+
+est communiquée aux représentants légaux et, si le juge informateur
+l’estime opportun, au mineur, à la personne qui exerce sur lui l’autorité
+domestique ou au Service.
+2 La décision de renvoi en jugement devant la Chambre pénale des mineurs
+est également communiquée au Ministère public.
 11
 
 Juridiction pénale des mineurs – L
 
 132.6
 
-Art. 44
-Communication de la décision sur la suite de la procédure
-1 La décision de renonciation à la poursuite ou celle de renvoi en jugement
-est communiquée aux représentants légaux et, si le juge informateur
-l’estime opportun, au mineur, à la personne qui exerce sur lui l’autorité
-domestique ou au Service.
-2 La décision de renvoi en jugement devant la Chambre pénale des mineurs
-est également communiquée au Ministère public.
 3 La citation à comparaître devant le juge unique a valeur de décision de
+
 renvoi en jugement. Elle doit contenir tous les éléments prévus à l’article
 165 du code de procédure pénale.
 Art. 45
@@ -562,12 +558,6 @@ Ordonnance pénale
 Le Ministère public ne peut pas faire opposition aux ordonnances pénales
 rendues par le juge informateur. En outre, il n’est pas informé d’une
 éventuelle opposition du condamné.
-12
-
-Juridiction pénale des mineurs – L
-
-132.6
-
 Art. 50
 
 Frais de procédure
@@ -575,6 +565,13 @@ a) Notion
 Les frais de procédure comprennent, outre ceux qui sont prévus à l’article
 228 du code de procédure pénale, les frais de défense d’office,
 conformément à l’article 40 du droit pénal des mineurs.
+
+12
+
+Juridiction pénale des mineurs – L
+
+132.6
+
 Art. 51
 b) Débiteurs
 1 La charge des frais ne doit pas risquer de compromettre l’entretien ou
@@ -610,24 +607,24 @@ sans délai l’autorité d’exécution des changements intervenus.
 4…
 2
 
+Art. 77
+
+IV. Modification des mesures
+
+1 Le juge ordonne, d’office ou sur requête, sous forme de jugement, la
+
+modification d’une mesure, après avoir entendu le mineur, reçu les
+renseignements nécessaires et le préavis du Service.
+2 Il demande aussi le préavis du Service pour mettre fin à une mesure.
 13
 
 Juridiction pénale des mineurs – L
 
 132.6
 
-Art. 77
-IV. Modification des mesures
-1 Le juge ordonne, d’office ou sur requête, sous forme de jugement, la
-modification d’une mesure, après avoir entendu le mineur, reçu les
-renseignements nécessaires et le préavis du Service.
-2 Il demande aussi le préavis du Service pour mettre fin à une mesure.
 Art. 78
-
 V. Accompagnement
-
 1 L’accompagnement des mineurs, au sens de l’article 29 al. 3 du droit
-
 pénal des mineurs, est exercé en principe par le Service, auquel le
 président donne les instructions utiles.
 2 Le mineur, ainsi que toutes les personnes qui en ont la charge, sont tenus
@@ -655,7 +652,7 @@ Art. 80a VII. Voies de droit
 1 Les décisions du Service relatives à l’exécution des jugements sont
 sujettes à réclamation auprès du président de la Chambre.
 2 Les décisions du président de la Chambre relatives à l’exécution des
-jugements sont sujettes à recours au Tribunal administratif.
+jugements sont sujettes à recours au Tribunal cantonal.
 TITRE TROISIÈME
 Dispositions finales et transitoires
 Art. 81
@@ -663,6 +660,11 @@ Art. 81
 I. Modification
 
 1 ...
+2 L’article 14 al. 2 de la loi d’application du 25 février 1960 de la loi
+
+fédérale du 19 décembre 1958 sur la circulation routière est modifiée et
+prend la teneur suivante :
+...
 
 14
 
@@ -670,16 +672,12 @@ Juridiction pénale des mineurs – L
 
 132.6
 
-2 L’article 14 al. 2 de la loi d’application du 25 février 1960 de la loi
+3
 
-fédérale du 19 décembre 1958 sur la circulation routière est modifiée et
-prend la teneur suivante :
-...
-3 L’article 32 al. 1 de la loi d’application du 4 février 1969 de la loi
+L’article 32 al. 1 de la loi d’application du 4 février 1969 de la loi
 fédérale du 20 septembre 1963 sur la formation professionnelle est modifié
 et prend la teneur suivante :
 ...
-
 Art. 82
 II. Clause abrogatoire
 Les dispositions contraires à la présente loi ou qui font double emploi avec
