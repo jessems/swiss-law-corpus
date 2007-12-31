@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/170_170_170"
 title: "Regolamento di servizio dell'esercito del 22 giugno 1994 (RSE)"
 short: "RSE"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/170_170_170/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-170_170_170-20060101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/170_170_170/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-170_170_170-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di servizio dell’esercito svizzero
 510.107.0
 
 (RS 04)1
-del 22 giugno 1994 (Stato 29 novembre 2005)
+del 22 giugno 1994 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 150 capoverso 2 della legge militare del 3 febbraio 19952,3
@@ -822,7 +822,7 @@ devono giungere ai limiti del sopportabile. Un elevato livello d’istruzione e 
 che può essere atteso da camerati e superiori.
 L’istruzione e l’educazione militari si rivolgono ad adulti. Esse si fondano sul rispetto reciproco tra insegnanti e allievi. I superiori e gli insegnanti incoraggiano
 l’iniziativa e provvedono a creare buone condizioni. La responsabilità individuale e
-la collaborazione attiva degli allievi contribuiscono al successo. 30
+la collaborazione attiva degli allievi contribuiscono al successo.30
 
 26
 27
@@ -2405,8 +2405,7 @@ decisioni concernenti la proroga dell’obbligo di prestare servizio militare;
 
 h.
 
-impiego nella protezione della popolazione, negli organi di condotta civili o
-in altri settori della cooperazione nazionale per la sicurezza;
+...66
 
 i.
 
@@ -2436,9 +2435,12 @@ materia di differimento del servizio, di anticipazione del servizio, di servizio
 le hanno emanate, una domanda di riesame.
 
 65
+66
 
 Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
 (RU 2004 729).
+Abrogata dal n. 1 dell'appendice 2 all'O del 21 nov. 2007, con effetto dal 1° gen. 2008
+(RU 2007 6751).
 
 37
 
@@ -2544,7 +2546,7 @@ quest’ultima può essere impugnata presso il DDPS la cui decisione è definiti
 2 Le decisioni delle autorità militari cantonali possono essere impugnate diretta-
 
 mente dinanzi al DDPS, sempreché il diritto cantonale non preveda un ricorso
-dinanzi al Governo cantonale.66
+dinanzi al Governo cantonale.67
 3 Al ricorso vanno allegate le decisioni delle istanze che si sono pronunciate in pre-
 
 cedenza.
@@ -2555,7 +2557,7 @@ dieci giorni; fuori del servizio, entro un mese. Le disposizioni relative al com
 al decorso dei termini (n. 106, cpv. 3 a 5), all’effetto del reclamo (n. 107) e alla procedura (n. 108, cpv. 1 a 3 e 5 a 7) valgono anche per il ricorso contro la decisione sul
 reclamo.
 
-66
+67
 
 Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004
 (RU 2004 729).
@@ -2578,19 +2580,19 @@ prescrizioni d’ordine e i casi lievi d’infrazione contro disposizioni penali
 essere puniti disciplinarmente. Chi, durante il servizio militare, commette una mancanza di poca importanza non è quindi rinviato senz’altro dinanzi al giudice. Egli
 deve risponderne al proprio comandante, che lo conosce e che prende in considerazione anche le circostanze particolari inerenti al servizio militare.
 Le pene disciplinari sono: la riprensione, il divieto d’uscita, la multa disciplinare e
-gli arresti.67
+gli arresti.68
 Una decisione penale disciplinare può essere impugnata presso il comandante
 immediatamente superiore. La decisione di tale comandante può essere impugnata,
 se infligge arresti o una multa per un importo pari o superiore a 300 franchi, presso
-la sezione del tribunale militare di appello.68
-...69
+la sezione del tribunale militare di appello.69
+...70
 
 Capitolo 10: Disposizioni finali
-11070
+11071
 
 Diritto previgente: abrogazione
 
-Il regolamento di servizio dell’esercito svizzero (RS 80) del 27 giugno 197971 è
+Il regolamento di servizio dell’esercito svizzero (RS 80) del 27 giugno 197972 è
 abrogato.
 111
 
@@ -2598,11 +2600,11 @@ Entrata in vigore
 
 Il presente regolamento di servizio entra in vigore il 1° gennaio 1995.
 
-67
 68
 69
 70
 71
+72
 
 40
 
@@ -2619,9 +2621,9 @@ Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 200
 
 Regolamento di servizio dell'esercito svizzero
 
-Allegato 172
+Allegato 173
 
-72
+73
 
 Abrogato dal n. IV lett. a dell’O del 29 ott. 2003, con effetto dal 1° mar. 2004
 (RU 2003 4541, 2004 943).
@@ -2632,7 +2634,7 @@ Abrogato dal n. IV lett. a dell’O del 29 ott. 2003, con effetto dal 1° mar. 2
 
 Organizzazione e amministrazione
 
-Allegato 273
+Allegato 274
 (n. 2 cpv. 1 secondo per.)
 
 Disposizioni particolari relative al servizio di promovimento
@@ -2665,7 +2667,7 @@ cabile durante tutto il periodo di servizio (durata del rapporto di servizio). S
 eccettuate le vacanze e i giorni stabiliti di libero fuori del luogo d’intervento, fatto
 salvo il numero 8 capoverso 2.
 
-73
+74
 
 42
 
