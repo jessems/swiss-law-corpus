@@ -1,21 +1,19 @@
 ---
 jurisdiction: "ZH"
 number: "321"
-title: "Gesetz betreffend den Strafprozess"
+title: "Strafprozessordnung"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/129858/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/129861/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23098"
 format: "pdf"
 ---
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 321
 
-Gesetz
-betreffend den Strafprozess
-(Strafprozessordnung)
+Strafprozessordnung (StPO)50
 (vom 4. Mai 1919)1, 2
 I. Abschnitt: Allgemeine Bestimmungen
 A. Gerichtsstand
@@ -37,13 +35,13 @@ Anwesenheit gefordert wird, sich durch einen Bevollmächtigten vertreten zu lass
 § 10.29 1 Dem Geschädigten ist Gelegenheit zu geben, den Einvernahmen der Zeugen und Sachverständigen beizuwohnen und an sie
 Fragen zu stellen, welche zur Aufklärung der Sache dienen können.
 
-1. 7. 07 - 57
+1. 1. 08 - 59
 
 1
 
 321
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 2 Der Geschädigte ist berechtigt, dem Untersuchungsbeamten die
 zur Feststellung des Schadens geeigneten Anträge zu stellen. Er wird
@@ -69,20 +67,19 @@ wird. Betrifft das Verfahren eine Straftat gegen die sexuelle Integrität,
 so ist das Opfer auf sein Begehren hin durch eine Person gleichen
 Geschlechts einzuvernehmen.
 
-§ 10 a.26 Der Ehegatte des Opfers im Sinne von Art. 2 des
-Opferhilfegesetzes10, dessen Kinder und Eltern sowie andere ihm in
-ähnlicher Weise nahestehende Personen haben die gleichen Verfahrensrechte wie das Opfer, soweit sie Zivilansprüche gegenüber dem
-Angeschuldigten geltend machen.
+§ 10 a.50 Der Ehegatte, die eingetragene Partnerin oder der eingetragene Partner des Opfers im Sinne von Art. 2 des Opferhilfegesetzes10, dessen Kinder und Eltern sowie andere ihm in ähnlicher
+Weise nahestehenden Personen haben die gleichen Verfahrensrechte
+wie das Opfer, soweit sie Zivilansprüche gegenüber dem Angeschuldigten geltend machen.
 § 11. 1 Der Angeschuldigte ist zu Beginn seiner ersten Einvernahme darauf hinzuweisen, dass er jederzeit einen Verteidiger bestellen kann, dass er die Aussage verweigern kann und dass seine Aussagen als Beweismittel verwendet werden können.41
-2 Der Angeschuldigte muss durch einen Verteidiger verbeiständet
-sein, wenn
 
 2
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 321
 
+2 Der Angeschuldigte muss durch einen Verteidiger verbeiständet
+sein, wenn
 1.41 er seine Rechte infolge geistiger oder körperlicher Behinderung
 nicht selber zu wahren vermag und durch einen gesetzlichen Vertreter nicht ausreichend verteidigt werden kann;
 2. er sich ununterbrochen mehr als fünf Tage in Untersuchungshaft
@@ -95,6 +92,7 @@ dem Geschworenengericht oder erstinstanzlich dem Obergericht
 zusteht, sowie in den Fällen von § 33 GVG3;
 5. besondere Umstände es erheischen, namentlich wenn die Abklärung oder Beurteilung des Sachverhaltes aussergewöhnliche
 Schwierigkeiten bereitet.
+
 § 12.24 1 In den Fällen der notwendigen Verteidigung (§ 11 Abs. 2)
 kann der Angeschuldigte nur durch einen im Kanton zugelassenen
 Rechtsanwalt verbeiständet werden.
@@ -114,14 +112,13 @@ Ein Vorschlag des Gesuchstellers ist nach Möglichkeit zu berücksichtigen.47
 § 14. 1 Dem Angeschuldigten und seinem Verteidiger wird Gelegenheit gegeben, den Einvernahmen von Zeugen, Auskunftspersonen und Sachverständigen vor dem Untersuchungsbeamten beizuwohnen und an sie Fragen zu richten, welche zur Aufklärung der Sache
 dienen können. Bei Einvernahmen im Ausland genügt die Mitwirkung
 des Verteidigers.41
-
-1. 7. 07 - 57
+1. 1. 08 - 59
 
 3
 
 321
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 2 Opfer im Sinne von Art. 2 des Opferhilfegesetzes10 können auf ihr
 Verlangen in Abwesenheit des Angeschuldigten einvernommen werden. Bei Straftaten gegen die sexuelle Integrität darf eine Konfrontation nicht gegen den Willen des Opfers angeordnet werden.
@@ -152,7 +149,7 @@ ist, darf nicht verweigert werden.24
 
 4
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 321
 
@@ -189,13 +186,13 @@ ihre Rechte.
 Opfers dem Angeschuldigten nicht bekannt gegeben, sofern dies den
 überwiegenden Interessen der Strafverfolgung nicht widerspricht.
 
-1. 7. 07 - 57
+1. 1. 08 - 59
 
 5
 
 321
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 § 19 a.31 Auf Minderjährige und junge Erwachsene bis zum
 20. Altersjahr, die am Verfahren als Parteien oder in anderer Weise
@@ -228,7 +225,7 @@ erstattet die Polizei der Untersuchungsbehörde Bericht, wenn
 beauftragen, ihre Ermittlungen zu ergänzen.
 6
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 321
 
@@ -267,13 +264,13 @@ Strafantrag vorliegt.
 2 In dringenden Fällen können indes schon vor der Stellung des
 Antrages sichernde Massnahmen getroffen werden.
 
-1. 7. 07 - 57
+1. 1. 08 - 59
 
 7
 
 321
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 § 24 a. Als Behörden, denen bei Vernachlässigung von Unterhalts- oder Unterstützungspflichten das Strafantragsrecht zusteht
 (Art. 217 Ziff. 2 StGB7), werden bezeichnet:
@@ -306,7 +303,7 @@ Durchführung der Hauptverhandlung notwendig erscheint.
 
 8
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 321
 
@@ -338,13 +335,13 @@ Zivilstand, Beruf, Adresse, Name und Adresse der gesetzlichen Vertreter, Datum u
 2 Der Regierungsrat kann durch Verordnung die Einrichtung und
 die Modalitäten des elektronischen Zugriffes näher regeln.
 
-1. 7. 07 - 57
+1. 1. 08 - 59
 
 9
 
 321
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 § 34 c.49 1 Die Untersuchungsbehörde kann eine Stelle der für das
 Justizwesen zuständigen Direktion mit einer Strafmediation betrauen,
@@ -382,7 +379,7 @@ Akten dem Leitenden Staatsanwalt zur Genehmigung.
 
 10
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 321
 
@@ -413,13 +410,13 @@ ganz oder teilweise überbunden, wenn er seine Anzeige in verwerflicher oder lei
 Verhalten unnötige Kosten verursacht, werden sie ihm auferlegt.35
 2 Bei Bemessung, Auflage und Bezug der Kosten ist den Verhältnissen des Betroffenen Rechnung zu tragen.
 
-1. 7. 07 - 57
+1. 1. 08 - 59
 
 11
 
 321
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 § 43. 1 Werden dem Angeklagten die Kosten nicht auferlegt, ist
 darüber zu entscheiden, ob ihm eine Entschädigung für die durch die
@@ -452,7 +449,7 @@ a. Polizeiliche Vorführung24
 geleistet hat oder
 12
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 321
 
@@ -482,13 +479,13 @@ Antrag auf Anordnung von Untersuchungshaft gestellt wird. In
 diesem Fall gilt der Angeschuldigte bis zum Entscheid des Haftrichters
 als vorläufig festgenommen.
 
-1. 7. 07 - 57
+1. 1. 08 - 59
 
 13
 
 321
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 b. Vorläufige Festnahme24
 § 54.24 1 Die Polizeiorgane sind verpflichtet, eine Person festzunehmen, welche
@@ -517,7 +514,7 @@ seiner Festnahme dem Untersuchungsbeamten zugeführt werden.
 
 14
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 321
 
@@ -554,13 +551,13 @@ gegeben, den gegen ihn vorliegenden Verdacht zu entkräften und das
 Bestehen eines Haftgrundes zu widerlegen. Hiefür geeignete und
 sofort verfügbare Beweismittel sind unverzüglich abzunehmen.
 
-1. 7. 07 - 57
+1. 1. 08 - 59
 
 15
 
 321
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 § 60.24 1 Der Untersuchungsbeamte stellt so bald als möglich, spätestens jedoch innert 24 Stunden nach der Vorführung oder Zuführung
 des Angeschuldigten, den Antrag auf Anordnung der Untersuchungshaft, wenn er nicht die Freilassung verfügt.
@@ -591,7 +588,7 @@ beantragt wird.
 
 16
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 321
 
@@ -624,13 +621,13 @@ Akten und seinem begründeten Antrag dem gemäss § 67 Abs. 1 zuständigen Richt
 über die Sicherheitshaft oder Ersatzanordnungen.
 2 Über Sicherheitshaft und Ersatzanordnungen im Rechtsmittelverfahren wird gemäss §§ 417 Abs. 2, 418 und 429 entschieden.
 
-1. 7. 07 - 57
+1. 1. 08 - 59
 
 17
 
 321
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 e. Durchführung von Untersuchungs- und Sicherheitshaft24
 § 70.44 Untersuchungs- und Sicherheitshaft werden in den dafür
@@ -665,7 +662,7 @@ kann dazu verpflichtet werden, sich einer ärztlichen Behandlung zu
 unterziehen oder sich regelmässig bei einer Behörde zu melden.
 18
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 321
 
@@ -695,13 +692,13 @@ Vermögen des Angeschuldigten so viel mit Beschlag belegt werden, als
 zur Deckung der Prozesskosten, einer allfälligen Geldstrafe oder
 Busse, des verursachten Schadens und der Strafvollzugskosten voraussichtlich erforderlich ist.
 
-1. 7. 07 - 57
+1. 1. 08 - 59
 
 19
 
 321
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 § 84.47 Der Angeschuldigte kann die Beschlagnahme auf dem
 Wege des Rekurses anfechten. Liegt eine zivilrechtliche Streitigkeit im
@@ -733,7 +730,7 @@ Polizeiangestellten das Recht zu, eine Wohnung zu durchsuchen.
 
 20
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 321
 
@@ -764,13 +761,13 @@ durchsucht wird, oder, wenn sie sich nicht zur Stelle befindet, ein Verwandter, 
 § 96. 1 Der Untersuchungsbeamte kann Gegenstände und Vermögenswerte, die als Beweismittel oder zur Einziehung in Frage kommen, in Beschlag nehmen oder auf andere Weise der Verfügung ihres
 Inhabers entziehen.41
 
-1. 7. 07 - 57
+1. 1. 08 - 59
 
 21
 
 321
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 2 Polizeiorgane sind verpflichtet und Privatpersonen sind berechtigt, voraussichtlich der Beschlagnahmung unterliegende Gegenstände
 zuhanden der Untersuchungsbehörde einstweilen sicherzustellen. Diese
@@ -804,7 +801,7 @@ Bedeutung sind.
 
 22
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 321
 
@@ -839,13 +836,13 @@ BÜPF13 sinngemäss.
 § 104 a.41 Genehmigungsbehörde im Sinne des BÜPF13 ist der
 Präsident der Anklagekammer.
 
-1. 7. 07 - 57
+1. 1. 08 - 59
 
 23
 
 321
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 § 104 b.41 1 Die Oberstaatsanwaltschaft bezeichnet eine Organisationseinheit einer Staatsanwaltschaft, die mit der Durchführung der
 Triage der durch die Überwachung erlangten Informationen gemäss
@@ -877,7 +874,7 @@ bereits erfolgten Beschlagnahme befunden haben, oder eine Besondere Staatsanwalt
 
 24
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 321
 
@@ -915,13 +912,13 @@ Anklagekammer.
 § 107. 1 Ein Augenschein ist vorzunehmen, wenn ein für die
 Untersuchung erheblicher Umstand dadurch aufgeklärt werden kann.
 
-1. 7. 07 - 57
+1. 1. 08 - 59
 
 25
 
 321
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 2 Insbesondere soll sich die Untersuchungsbehörde oder in weniger
 wichtigen Fällen ein von ihr zu bezeichnender Polizeiangestellter
@@ -953,7 +950,7 @@ unrichtigen Gutachtens.
 
 26
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 321
 
@@ -989,13 +986,13 @@ Angabe der Gründe.
 § 119. Im Falle der Kindestötung ist ausserdem zu untersuchen,
 ob das Kind lebend geboren wurde, wobei alle wichtigen Tatsachen
 und die zu ihrer Feststellung angewendeten Methoden genau anzugeben sind.
-1. 7. 07 - 57
+1. 1. 08 - 59
 
 27
 
 321
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 § 120. Der Leichnam ist nötigenfalls Personen, welche den Verstorbenen im Leben gekannt haben, zur Anerkennung vorzuzeigen. Ist
 der Tote niemandem bekannt, so soll eine genaue Beschreibung oder
@@ -1028,7 +1025,7 @@ schriftlich.
 
 28
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 321
 
@@ -1040,16 +1037,18 @@ ernennen.
 6. Einvernahme der Zeugen
 § 128. Zum Zeugnis vor der Untersuchungsbehörde ist mit Vorbehalt der gesetzlichen Ausnahmen jedermann, auch der Geschädigte,
 verpflichtet.
-§ 129. Das Zeugnis können verweigern:
-die Bluts-, Adoptiv- und Stiefverwandten und die Verschwägerten des Angeschuldigten in auf- und absteigender Linie, seine
-Brüder und Schwestern, seine Schwäger und Schwägerinnen;
-2. der Ehegatte des Angeschuldigten; der geschiedene Ehegatte, sofern sich das Zeugnis auf die Zeit vor der Scheidung bezieht;
-3.40 die Lebenspartnerin oder der Lebenspartner des Angeschuldigten, sofern die beiden seit mindestens einem Jahr in einem
-gemeinsamen Haushalt leben; im Falle der Beendigung des
-gemeinsamen Haushaltes, sofern sich das Zeugnis auf die Zeit vor
-der Beendigung bezieht.
-1.
-
+§ 129.50 Das Zeugnis können verweigern:
+1. die Bluts-, Adoptiv-, Partnerschafts- und Stiefverwandten und die
+Verschwägerten des Angeschuldigten in auf- und absteigender
+Linie, seine Brüder und Schwestern, seine Schwäger und Schwägerinnen;
+2. der Ehegatte, der eingetragene Partner des Angeschuldigten; im
+Falle der Scheidung der Ehe oder der gerichtlichen Auflösung der
+eingetragenen Partnerschaft, sofern sich das Zeugnis auf die Zeit
+vor der Scheidung oder der Auflösung bezieht;
+3. die Person, die mit dem Angeschuldigten seit mindestens einem
+Jahr in faktischer Lebensgemeinschaft mit gemeinsamem Haushalt
+lebt; im Falle der Beendigung der faktischen Lebensgemeinschaft,
+sofern sich das Zeugnis auf die Zeit vor der Beendigung bezieht.
 § 130. Geistliche, Ärzte und Anwälte dürfen die Mitteilung von
 Geheimnissen ablehnen, die ihnen um ihrer Amts- oder Berufsstellung
 willen anvertraut worden sind.
@@ -1060,14 +1059,13 @@ eines periodisch erscheinenden Mediums befassen, und ihrer Hilfspersonen richtet
 § 131. 1 Der Zeuge kann die Beantwortung von Fragen verweigern, die ihn oder einen der in § 129 genannten Angehörigen der Gefahr strafrechtlicher Verfolgung aussetzen würde.
 2 Opfer im Sinne von Art. 2 des Opferhilfegesetzes10 können die
 Aussage zu Fragen verweigern, die ihre Intimsphäre betreffen.26
-
-1. 7. 07 - 57
+1. 1. 08 - 59
 
 29
 
 321
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 § 131 a.36 1 Zum Schutze der einzuvernehmenden Person oder
 Dritter sind geeignete Massnahmen zu treffen, wenn eine erhebliche
@@ -1103,7 +1101,7 @@ ihrer Wohnung einvernommen.
 
 30
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 321
 
@@ -1133,13 +1131,13 @@ sind möglichst zu vermeiden. Verfängliche Fragen sind untersagt.
 § 146. Zur Hebung von Widersprüchen kann jeder Zeuge dem
 andern oder dem Angeschuldigten gegenübergestellt werden.
 
-1. 7. 07 - 57
+1. 1. 08 - 59
 
 31
 
 321
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 § 147. Muss der Geisteszustand eines Zeugen festgestellt werden,
 so zieht der Untersuchungsbeamte einen Sachverständigen bei; er gibt
@@ -1173,7 +1171,7 @@ Anwendung.47
 
 32
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 321
 
@@ -1206,13 +1204,13 @@ festgehalten. Die Niederschrift und der Datenträger bilden Bestandteil des Prot
 § 149 e.46 Der Minderjährige, der nicht Opfer ist, kann in Abwesenheit des Angeschuldigten als Zeuge oder Auskunftsperson einvernommen werden, wenn ihm eine Konfrontation nicht zugemutet
 werden kann. § 149 d Abs. 2 Sätze 2 und 3 und Abs. 3 gelten sinngemäss.
 
-1. 7. 07 - 57
+1. 1. 08 - 59
 
 33
 
 321
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 9. Verhör mit dem Angeschuldigten
 § 150. 1 Der Angeschuldigte wird vorerst über Name, Alter,
@@ -1247,7 +1245,7 @@ Bezeichnung bestimmter Personen so viel als tunlich vermeiden.
 
 34
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 321
 
@@ -1274,13 +1272,13 @@ Handfesseln gestattet.
 § 160. Bei weitläufigen Untersuchungen sind die wesentlichen
 Ergebnisse der Untersuchung dem Angeschuldigten in einem Schlussverhör nochmals vorzuhalten.
 
-1. 7. 07 - 57
+1. 1. 08 - 59
 
 35
 
 321
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 III. Abschnitt: Hauptverfahren
 A. Im Allgemeinen
@@ -1310,7 +1308,7 @@ werden.
 
 36
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 321
 
@@ -1340,13 +1338,13 @@ für die Abhaltung und den ungehinderten Fortgang der Hauptverhandlung notwendig
 § 172. Der Angeklagte ist ungeachtet der Beiziehung eines Verteidigers zu persönlichem Erscheinen bei Ordnungsbusse verpflichtet.
 Auf begründetes Begehren kann ihm das Erscheinen vom Gerichtspräsidenten erlassen werden.
 
-1. 7. 07 - 57
+1. 1. 08 - 59
 
 37
 
 321
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 § 173. 1 Ist der Aufenthaltsort des Angeklagten unbekannt, so darf
 gegen ihn nur verhandelt werden, wenn ihm in der Untersuchung Gelegenheit geboten war, sich gegen die Anschuldigung zu verteidigen.
@@ -1375,7 +1373,7 @@ den Schutz der Persönlichkeit von Opfern gemäss Opferhilfegesetzes10,
 die Einvernahme der Zeugen und Auskunftspersonen sowie das Verhör mit dem Angeschuldigten gelten auch für die Hauptverhandlung.
 38
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 321
 
@@ -1409,13 +1407,13 @@ der Verteidigung sowie zur Äusserung einzuräumen.41
 § 186. Das Gericht hat die Strafe innerhalb des gesetzlichen
 Strafrahmens nach sorgfältiger Würdigung des Falles und unter Berücksichtigung der Milderungs- und Schärfungsgründe zu bestimmen.
 
-1. 7. 07 - 57
+1. 1. 08 - 59
 
 39
 
 321
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 § 187.44 Spricht das Gericht den Angeklagten wegen Schuldunfähigkeit frei, ordnet es die erforderlichen Massnahmen nach
 Art. 59, 60, 63 und 64 StGB7 in Form eines Beschlusses an.
@@ -1448,16 +1446,17 @@ dem Verfahren erwachsenen Kosten und Umtriebe sowie eine Genugtuung aus der Staa
 
 40
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 321
 
 § 192.26 1 Geschädigte können Zivilansprüche gegen den Angeklagten entweder selbstständig auf dem Weg des Zivilprozesses oder
 durch schriftliches oder mündliches Begehren an das für den Entscheid über die Anklage zuständige Strafgericht geltend machen.
 2 Bei Straftaten im Sinne von Art. 2 des Opferhilfegesetzes10
-kommt dieses Recht auch dem Ehegatten des Opfers, dessen Kindern
-und Eltern sowie anderen Personen zu, die ihm in ähnlicher Weise
-nahestehen, soweit sie gegenüber dem Angeklagten eigene Zivilansprüche geltend machen.
+kommt dieses Recht auch dem Ehegatten, der eingetragenen Partnerin oder dem eingetragenen Partner des Opfers, den Kindern und
+Eltern des Opfers sowie anderen Personen zu, die ihm in ähnlicher
+Weise nahe stehen, soweit sie gegenüber dem Angeklagten eigene
+Zivilansprüche geltend machen.50
 3 Das Begehren gilt auch dann als beim Strafgericht eingereicht,
 wenn es spätestens fünf Tage vor der Hauptverhandlung beim Untersuchungsbeamten gestellt worden ist.
 4 Der Geschädigte wird fakultativ zur Hauptverhandlung vorgeladen, wenn er es verlangt hat (§§ 10 Abs. 2 und 162 Abs. 3).
@@ -1483,13 +1482,13 @@ oder erlassen wurde, nicht vertreten, so wird das Urteil auf Grund der
 Akten gefällt.
 2 Im Verfahren vor Geschworenengericht entscheidet der Gerichtshof. Er ist dafür vollständig zu besetzen.
 
-1. 7. 07 - 57
+1. 1. 08 - 59
 
 41
 
 321
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 § 196. Das Gericht kann in diesem Fall den Angeklagten verurteilen oder freisprechen oder auch die Beurteilung der Sache so lange
 verschieben, bis der Angeklagte sich stellt oder ergriffen wird. Gegen
@@ -1524,7 +1523,7 @@ eingeklagten Sachverhaltes bestreitet oder
 
 42
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 321
 
@@ -1554,13 +1553,13 @@ des Angeklagten nicht vor Ablauf von zehn Tagen seit der Zulassung
 der Anklage stattfinden.
 2 Ausnahmsweise kann die Anklagekammer aus besonderen Gründen auf Antrag der Staatsanwaltschaft oder des Verteidigers eine längere Verschiebung bewilligen. In diesem Fall beschliesst die Anklagekammer über die Fortdauer des Verhaftes.
 
-1. 7. 07 - 57
+1. 1. 08 - 59
 
 43
 
 321
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 § 205. 1 Der Ankläger hat die Liste der Zeugen, deren Abhörung
 er verlangt, dem Präsidenten des Geschworenengerichts so frühzeitig
@@ -1592,7 +1591,7 @@ Geschworenengerichts beigewohnt haben.
 
 44
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 321
 
@@ -1624,13 +1623,13 @@ hat er hiervon unverzüglich dem Präsidenten des Geschworenengerichts Anzeige z
 bescheinigen. Von dieser Bestimmung ist den Geschworenen mit der
 Vorladung Kenntnis zu geben.
 
-1. 7. 07 - 57
+1. 1. 08 - 59
 
 45
 
 321
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 2. Hauptverhandlung
 a. Besetzung der Geschworenenbank
@@ -1669,7 +1668,7 @@ endlich die Art, wie gestimmt wurde, geheim zu halten.»
 
 46
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 4
 5
 
@@ -1704,13 +1703,13 @@ b. Verhandlung
 § 225. Bei der Eröffnung der Verhandlung muss das Gericht vollständig besetzt sein.
 § 226. Sind ein Mitglied des Gerichtshofes oder ein oder zwei Geschworene verhindert, der Hauptverhandlung bis zu Ende beizuwohnen, so wird sie gleichwohl zu Ende geführt.
 
-1. 7. 07 - 57
+1. 1. 08 - 59
 
 47
 
 321
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 § 227. Über Vor- und Zwischenfragen entscheidet der Gerichtshof, über die Erhebung weiterer Beweise das Gericht.
 § 228. Will sich der Ankläger oder der Verteidiger über eine Entscheidung des Gerichtshofs oder über eine Handlung des Präsidenten
@@ -1744,7 +1743,7 @@ Zeugen; auch der Angeklagte darf Fragen an sie richten.
 
 48
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 321
 
@@ -1779,13 +1778,13 @@ stellen zu lassen.
 Gericht zu erscheinen oder konnte er nicht aufgefunden werden, so
 wird das in der Untersuchung von ihm abgegebene Zeugnis oder Gutachten verlesen.41
 
-1. 7. 07 - 57
+1. 1. 08 - 59
 
 49
 
 321
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 2 Auch ist es erlaubt, Angaben, welche der Angeklagte, ein Zeuge
 oder ein Sachverständiger in der Untersuchung gemacht hat, dem
@@ -1821,7 +1820,7 @@ die Anklage und stellt seine Anträge zur Straffrage und zu den Nebenpunkten.
 
 50
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 321
 
@@ -1853,13 +1852,13 @@ Unterlassungen?
 3. Bestehen Straf- und Schuldausschliessungsgründe?
 4. Sind Gründe für eine Strafmilderung oder Strafschärfung gegeben?
 
-1. 7. 07 - 57
+1. 1. 08 - 59
 
 51
 
 321
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 5.44 Welche Strafe ist angemessen? Sind Massnahmen anzuordnen?
 6. Wie ist die Schadenersatzklage zu beurteilen?
@@ -1891,7 +1890,7 @@ Anwendung.
 
 52
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 321
 
@@ -1924,13 +1923,13 @@ ein.
 einvernommen. Die Parteien sind berechtigt, durch den Präsidenten
 Ergänzungsfragen zu stellen.
 
-1. 7. 07 - 57
+1. 1. 08 - 59
 
 53
 
 321
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 § 283.41 1 Hierauf begründet der Ankläger die Anklage.
 2 Dem Geschädigten wird zur Frage des Schuldpunkts und des
@@ -1965,7 +1964,7 @@ und Ordnung unangebracht ist.
 
 54
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 321
 
@@ -2001,13 +2000,13 @@ werden.
 und in der Hauptverhandlung sind von der beweisführenden Partei zu
 vertrösten.
 
-1. 7. 07 - 57
+1. 1. 08 - 59
 
 55
 
 321
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 2 Bestehen erhebliche Zweifel an der Schuldfähigkeit eines Angeklagten, so kann die psychiatrische Begutachtung von Amtes wegen
 auch ohne Kostenvertröstung angeordnet werden.44
@@ -2039,7 +2038,7 @@ der nach Art. 28 Abs. 3 StGB7 verantwortlichen Person durchzuführen.
 
 56
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 321
 
@@ -2072,13 +2071,13 @@ mündlich oder schriftlich die Weisung verlangen.
 1. die Bezeichnung der Gerichtsstelle, an welche die Weisung gerichtet wird;
 2. die genaue Bezeichnung der Parteien und ihrer Vertreter;
 
-1. 7. 07 - 57
+1. 1. 08 - 59
 
 57
 
 321
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 3. die kurze Bezeichnung des eingeklagten Sachverhaltes und die Angabe, ob wegen Verleumdung, übler Nachrede oder Beschimpfung
 geklagt wird;
@@ -2112,7 +2111,7 @@ a. eine Freiheitsstrafe von höchstens drei Monaten,
 b. eine Geldstrafe von höchstens 90 Tagessätzen,
 58
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 321
 
@@ -2149,13 +2148,13 @@ Gegenstände und Vermögenswerte.
 § 320.41 Der Strafbefehl wird dem Bestraften, dem Leitenden
 Staatsanwalt und dem Geschädigten schriftlich mitgeteilt.
 
-1. 7. 07 - 57
+1. 1. 08 - 59
 
 59
 
 321
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 § 321.41 1 Binnen zehn Tagen nach der schriftlichen Mitteilung
 können der Bestrafte, der Leitende Staatsanwalt und der Geschädigte
@@ -2186,7 +2185,7 @@ Parteien für die gerichtliche Verhandlung abgelehnt werden. Die Einsprache steh
 
 60
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 321
 
@@ -2216,13 +2215,13 @@ mit Ausnahme der Einziehung im Sinne von Art. 69 ff. StGB7 für erforderlich, so
 übertragen ist, und die Befugnisse des Regierungsrates gemäss § 74
 GVG3 bleiben vorbehalten.
 
-1. 7. 07 - 57
+1. 1. 08 - 59
 
 61
 
 321
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 C. Verfahren der Polizeiorgane24
 § 336.24 Die Polizei führt die erforderlichen Ermittlungen durch
@@ -2254,7 +2253,7 @@ D. Verfahren der Verwaltungsbehörden
 Tatbestand einer Übertretung als erfüllt, erlässt die Verwaltungsbehörde eine Strafverfügung.44
 62
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 321
 
@@ -2300,13 +2299,13 @@ Begehrens notwendigen Beweise ab und weist den Bestraften auf die
 Möglichkeit gemeinnütziger Arbeit hin. Sie kann Zwangsmassnahmen
 im Sinne von § 338 und zusätzlich bei der Untersuchung eines Verstosses gegen Art. 179septies StGB7 die Überwachung des Fernmeldeverkehrs nach § 104 anordnen.
 
-1. 7. 07 - 57
+1. 1. 08 - 59
 
 63
 
 321
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 2 Bleibt der Bestrafte einer Einvernahme trotz zweimaliger Vorladung unentschuldigt fern, so gilt seine Einsprache als zurückgezogen.
 3 Auf Grund des Untersuchungsergebnisses kann die Verwaltungsbehörde an der Strafverfügung festhalten, sie durch eine andere ersetzen oder das Verfahren einstellen.
@@ -2339,7 +2338,7 @@ endgültig.
 
 64
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 321
 
@@ -2369,13 +2368,13 @@ diese Voraussetzungen erfüllen.
 Organe der Kantonspolizei, welche zur Erhebung von Ordnungsbussen befugt sind. Die Gemeinderäte der dazu berechtigten Gemeinden bezeichnen die Organe ihrer Polizeikorps, welche daneben zur
 Erhebung von Ordnungsbussen ermächtigt sind.
 
-1. 7. 07 - 57
+1. 1. 08 - 59
 
 65
 
 321
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 2. Kantonalrechtliche Ordnungsbussen24
 § 354.29 Übertretungen des kantonalen Rechts können in einem
@@ -2413,7 +2412,7 @@ genehmigt.
 
 66
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 321
 
@@ -2446,13 +2445,13 @@ als Verteidiger erbetenen Rechtsanwälte auf Akteneinsicht und Teilnahme an Verh
 § 370.44 Bedarf ein Jugendlicher aus erzieherischen oder fürsorgerischen Gründen der Hilfe, welche ihm im Verfahren nicht
 gewährt werden kann, so werden die Organe der Jugendhilfe benachrichtigt; allenfalls unter Übermittlung der Akten.
 
-1. 7. 07 - 57
+1. 1. 08 - 59
 
 67
 
 321
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 § 371.44 1 Zuständige Behörde im Sinne von Art. 40 JStG8 ist der
 Präsident des Bezirks- oder Jugendgerichts.
@@ -2492,7 +2491,7 @@ Beteiligten wird sobald als möglich abgetrennt.
 
 68
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 321
 
@@ -2524,13 +2523,13 @@ soweit der Zweck der Untersuchung dadurch nicht vereitelt wird.
 4 Jugendliche Häftlinge werden von erwachsenen Gefangenen
 getrennt und in geeigneter Weise betreut.
 
-1. 7. 07 - 57
+1. 1. 08 - 59
 
 69
 
 321
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 § 381.44 1 Für Anordnung und Vollzug vorsorglicher Massnahmen
 nach § 380 Abs. 1 und 2 ist bis zur Vollstreckbarkeit des Urteils der
@@ -2566,7 +2565,7 @@ Genehmigung der Jugendstaatsanwaltschaft erforderlich ist.
 
 70
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 321
 
@@ -2579,7 +2578,7 @@ eine Geldstrafe von höchstens 90 Tagessätzen, die Leistung gemeinnütziger Arb
 anordnen will;
 2. eine Schutzmassnahme nach Art. 12–14 JStG30 anordnen will.
 3 Für die Beurteilung von Zivilansprüchen des Geschädigten findet
-§ 317 Abs. 3* Anwendung.
+§ 317 Abs. 5 Anwendung.52
 4 Die Erziehungsverfügung wird dem Angeschuldigten, der Jugendstaatsanwaltschaft, den gesetzlichen Vertretern und dem Opfer gemäss
 Art. 2 Abs. 1 des Opferhilfegesetzes10 schriftlich mitgeteilt. Die weiteren Geschädigten erhalten das Dispositiv und auf Verlangen die
 Begründung bezüglich ihrer zivilrechtlichen Ansprüche. Für Strafverfügungen des Jugendanwalts gilt diese Bestimmung sinngemäss.
@@ -2599,15 +2598,15 @@ Sachverhaltes und der persönlichen Verhältnisse nötig ist.
 Verhandlungen teil; sie können jedoch ganz oder teilweise davon ausgeschlossen werden.
 3 Jugendliche sind von der Urteilsberatung ausgeschlossen.
 4 Der Jugendanwalt ist zum Erscheinen verpflichtet.
-§ 386 a.41 Für die Beurteilung von Zivilansprüchen des Geschädigten findet § 317 Abs. 3* Anwendung.
-* Heute § 317 Abs. 5.
-1. 7. 07 - 57
+§ 386 a.52 Für die Beurteilung von Zivilansprüchen des Geschädigten findet § 317 Abs. 5 Anwendung.
+
+1. 1. 08 - 59
 
 71
 
 321
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 § 387. 1 Die Entscheide werden dem Angeschuldigten, den gesetzlichen Vertretern und dem Geschädigten im Dispositiv mitgeteilt.
 Auf Verlangen erhalten diese Beteiligten die Begründung, der Geschädigte, der nicht Opfer im Sinne von Art. 2 Abs. 1 des Opferhilfegesetzes10 ist, jedoch nur bezüglich seiner zivilrechtlichen Ansprüche.44
@@ -2636,7 +2635,7 @@ den Angeschuldigten eigene Zivilansprüche geltend gemacht haben;
 3. der Angeschuldigte, Angeklagte oder Verurteilte.
 72
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 321
 
@@ -2669,13 +2668,13 @@ zu Gunsten des Angeklagten ein Rechtsmittel eingelegt, so darf das
 Urteil nicht zu Ungunsten des Angeklagten geändert werden, sofern
 nicht auch die Gegenpartei das Rechtsmittel ergriffen hat.
 
-1. 7. 07 - 57
+1. 1. 08 - 59
 
 73
 
 321
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 § 400. Haben von mehreren Verurteilten nur einzelne ein Rechtsmittel ergriffen, so kann das Gericht das Urteil auch zu Gunsten der
 übrigen abändern.
@@ -2708,7 +2707,7 @@ einer Strafuntersuchung durch den Gemeinderat oder das Statthalteramt beim Einze
 
 74
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 321
 
@@ -2739,13 +2738,13 @@ die Rekursinstanz etwas anderes verfügt.
 2 Für den urteilenden Richter sind jedoch Entscheidungen über
 Rekurse gegen Verfügungen des Untersuchungsbeamten nicht bindend.
 
-1. 7. 07 - 57
+1. 1. 08 - 59
 
 75
 
 321
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 C. Berufung (Appellation)
 § 410.41 Die Berufung an das Obergericht ist zulässig gegen Urteile der Bezirksgerichte, ihrer Einzelrichter und der Jugendgerichte,
@@ -2777,7 +2776,7 @@ zu Protokoll erklärt werden.
 
 76
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 321
 
@@ -2810,13 +2809,13 @@ streitig, so gibt der Präsident des Berufungsgerichts den Verfahrensbeteiligten
 hervor, welche Beanstandungen vorgebracht werden, so setzt der
 Präsident des Berufungsgerichts eine Frist zur Ergänzung an.
 
-1. 7. 07 - 57
+1. 1. 08 - 59
 
 77
 
 321
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 § 420.41 1 Erscheint die Berufung zulässig, setzt der Präsident des
 Berufungsgerichts den Verfahrensbeteiligten eine Frist zur Einreichung
@@ -2829,10 +2828,14 @@ durchführen, wenn in erster Instanz ein mündliches Verfahren durchgeführt wur
 2. nur zu beurteilen ist, ob grundlegende Verfahrensfehler gemäss
 § 424 Abs. 1 vorliegen; oder
 3. die Verfahrensbeteiligten auf ein mündliches Verfahren verzichten.
-§ 422.44 Lautet das angefochtene Urteil auf eine Freiheitsstrafe
-von mehr als zwölf Monaten, eine stationäre therapeutische Massnahme (Art. 59–61 StGB7), oder eine Verwahrung (Art. 64 StGB7)
-oder will die Staatsanwaltschaft eine solche Anordnung beantragen, so
-hat ihre Vertretung vor dem Gericht zu erscheinen.
+§ 422. Lautet das angefochtene Urteil auf eine Freiheitsstrafe von
+mehr als zwölf Monaten, eine stationäre therapeutische Massnahme
+(Art. 59–61 StGB7), oder eine Verwahrung (Art. 64 StGB7) oder will
+die Staatsanwaltschaft eine solche Anordnung beantragen, so hat ihre
+Vertretung vor dem Gericht zu erscheinen.44
+2 Beantragt die Staatsanwaltschaft lediglich die Bestätigung des vorinstanzlichen Urteils, ist ihre Vertretung zum Erscheinen an der Berufungsverhandlung nur verpflichtet, wenn das Gericht dies anordnet.51
+3 Nimmt die Staatsanwaltschaft an der Berufungsverhandlung
+nicht teil, stellt sie ihre Anträge schriftlich.51
 § 423.41 Erscheint der Berufungskläger unentschuldigt nicht zur
 Verhandlung und ist sein Rechtsbeistand nicht anwesend, gilt die
 Berufung als zurückgezogen.
@@ -2843,13 +2846,14 @@ war;
 2. der Angeklagte nicht gehörig verteidigt war; oder
 3. seine Verteidigungsrechte so beeinträchtigt wurden, dass der Mangel nicht geheilt werden kann.
 2 In den übrigen Fällen ergeht ein neuer Entscheid.
-§§ 425–427.42
 
 78
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 321
+
+§§ 425–427.42
 
 D. Nichtigkeitsbeschwerde (Kassation)
 § 428.41 Die Nichtigkeitsbeschwerde an das Kassationsgericht ist
@@ -2864,7 +2868,7 @@ geurteilt hat, auf Antrag des Anklägers.
 4 Nach Eintreffen der Akten ist der Präsident des Kassationsgerichts für die Anordnung der notwendigen Vorkehrungen zuständig.
 Befindet sich der Angeklagte in Sicherheitshaft, entscheidet der Präsident binnen drei Tagen, ob sie aufrecht erhalten bleibt.
 § 430. 1 Die Nichtigkeitsbeschwerde ist zulässig:
-1. wenn das erkennende Gericht zur Beurteilung der Sache nicht
+wenn das erkennende Gericht zur Beurteilung der Sache nicht
 zuständig war;
 2. wegen ungehöriger Besetzung des Gerichts;
 3.41 wegen Mitwirkung einer unfähigen oder abgelehnten Gerichtsperson oder eines solchen Geschworenen;
@@ -2879,19 +2883,21 @@ Annahmen gestützt hat;
 6. wegen Verletzung materieller Gesetzesvorschriften.
 2 In der Beschwerdeschrift ist jeder Nichtigkeitsgrund genau zu
 bezeichnen.
-§ 430 a.
+1.
 
-1. 7. 07 - 57
+1. 1. 08 - 59
 
 79
 
 321
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
+§ 430 a.
 § 430 b. 1 Die kantonale Nichtigkeitsbeschwerde ist nur zulässig,
-soweit gegen eine Entscheidung nicht die Nichtigkeitsbeschwerde an
-den Kassationshof des Bundesgerichtes wegen Verletzung eidgenössischen Rechts gegeben ist (Bundesgesetz über die Bundesstrafrechtspflege9, Art. 268, 269 und 275 Abs. 1).*
+soweit gegen eine Entscheidung nicht die Beschwerde in Strafsachen
+an das Bundesgericht wegen Verletzung materiellen Gesetzes- oder
+Verordnungsrechts des Bundes gegeben ist.52
 2 Wird Verletzung eidgenössischen und kantonalen Rechts geltend
 gemacht, so entscheidet die kantonale Kassationsinstanz nur soweit,
 als Verletzung kantonalen Rechts behauptet wird. Hängt jedoch die
@@ -2912,22 +2918,17 @@ Beschwerde nicht schon in der Anmeldung begründet hat.
 der Beschwerde an unter der Androhung, dass sonst auf Grund der
 Akten entschieden würde. Es gibt in diesen Fällen ferner der unteren
 Instanz Gelegenheit, sich zur Beschwerde zu äussern.
-
-* Die kantonale Nichtigkeitsbeschwerde ist nur zulässig, soweit gegen eine
-Entscheidung nicht die Beschwerde in Strafsachen an das Bundesgericht
-wegen Verletzung materiellen Gesetzes- oder Verordnungsrechts des Bundes
-gegeben ist (OS 61, 480).
-
-80
-
-Strafprozessordnung
-
-321
-
 2 Wird die Beschwerde abgewiesen oder die Sache zu neuer Entscheidung an die untere Instanz zurückgewiesen oder ist ein Urteil
 oder ein Beschluss nur hinsichtlich der Kosten oder der Entschädigung
 angefochten, so entscheidet das Kassationsgericht ohne mündliche
 Verhandlung.
+
+80
+
+Strafprozessordnung (StPO)
+
+321
+
 3 Fällt das Kassationsgericht nach Gutheissung der Beschwerde ein
 neues Urteil in der Sache selbst, so werden die Parteien zu mündlicher
 Verhandlung vorgeladen, sofern sie auf eine solche nicht verzichten.
@@ -2955,18 +2956,18 @@ Strafbefehle und Urteile ist beim Obergericht, gegen Urteile des
 Kassationsgerichts im Sinne des § 437 bei diesem Gericht anzubringen.
 2 Im Gesuch sind die Gründe, auf welche es sich stützt, genau zu
 bezeichnen und soweit möglich zu belegen.
+§ 440. Das Gesuch wird dem Gericht zur Vernehmlassung mitgeteilt, welches das Urteil gefällt hat.
+§ 441. Das Gericht kann die Akten von sich aus vervollständigen
+und über das Ergebnis eine mündliche Verhandlung veranstalten.
 
-1. 7. 07 - 57
+1. 1. 08 - 59
 
 81
 
 321
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
-§ 440. Das Gesuch wird dem Gericht zur Vernehmlassung mitgeteilt, welches das Urteil gefällt hat.
-§ 441. Das Gericht kann die Akten von sich aus vervollständigen
-und über das Ergebnis eine mündliche Verhandlung veranstalten.
 § 442. 1 Wurde dem Verurteilten im Urteil irrtümlicherweise ein
 unrichtiger Name oder Zivilstand beigelegt, so kann ein Gesuch um
 Richtigstellung bei dem Gericht angebracht werden, das letztinstanzlich die Strafe ausgesprochen hat.
@@ -2990,15 +2991,14 @@ der Geschädigte sowie im Ehrverletzungsprozess der Ankläger befugt.
 § 446. Das Gesuch wird dem Angeklagten zu schriftlicher Beantwortung mitgeteilt, sofern es sich nicht sofort als unbegründet herausstellt oder das Gericht nicht eine mündliche Verhandlung anordnet.
 § 447. Das Gericht kann auf Antrag der Anklagebehörde den
 Angeklagten vorläufig verhaften.
+§ 448. Wird das Urteil aufgehoben, so weist das Gericht die
+Sachen an die Untersuchungsbehörde zurück.
 
 82
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 321
-
-§ 448. Wird das Urteil aufgehoben, so weist das Gericht die
-Sachen an die Untersuchungsbehörde zurück.
 
 3. Wiederaufnahme zu Gunsten eines Verurteilten
 § 449. Gegen ein rechtskräftiges Urteil, durch welches eine Strafe
@@ -3014,7 +3014,9 @@ Freisprechung des Angeklagten oder eine mildere Bestrafung
 rechtfertigen.
 § 450. Das Wiederaufnahmegesuch ist an keine Frist gebunden.
 Es kann auch nach Vollzug der Strafe oder Massnahme gestellt werden.
-§ 451. Ist der Verurteilte gestorben, so sind der überlebende Ehegatte und die in § 129 genannten Verwandten berechtigt, die Wiederaufnahme zu beantragen.
+§ 451.50 Ist der Verurteilte gestorben, so sind der überlebende
+Ehegatte, die überlebende eingetragene Partnerin oder der überlebende eingetragene Partner und die in § 129 genannten Verwandten
+berechtigt, die Wiederaufnahme zu beantragen.
 § 452.26 1 Das Wiederaufnahmegesuch wird der Staatsanwaltschaft zur Begutachtung mitgeteilt. Sie kann von sich aus oder auf
 Begehren des Gesuchstellers die nötigen Erhebungen veranstalten.
 2 Das Wiederaufnahmegesuch wird dem Opfer, im Ehrverletzungsprozess dem Ankläger zur Beantwortung zugestellt.
@@ -3025,17 +3027,16 @@ Begehren des Gesuchstellers die nötigen Erhebungen veranstalten.
 welches erstinstanzlich erkannt hatte, mit dem Auftrag zurück, die
 Verhandlung soweit erforderlich zu wiederholen und ein neues Urteil
 auszufällen.
-1. 7. 07 - 57
+2 In Sachen des Geschworenengerichts, in welchen der Staatsanwalt auf weitere strafrechtliche Verfolgung verzichtet, fällt das
+Obergericht das Urteil. Es spricht den Angeklagten frei, soweit der
+Verzicht der Staatsanwaltschaft reicht.
+1. 1. 08 - 59
 
 83
 
 321
 
-Strafprozessordnung
-
-2 In Sachen des Geschworenengerichts, in welchen der Staatsanwalt auf weitere strafrechtliche Verfolgung verzichtet, fällt das
-Obergericht das Urteil. Es spricht den Angeklagten frei, soweit der
-Verzicht der Staatsanwaltschaft reicht.
+Strafprozessordnung (StPO)
 
 § 455.24 Dem Freigesprochenen werden die bezahlten Bussen
 und, wenn sich dies nach § 189 rechtfertigt, die bezahlten Kosten
@@ -3062,14 +3063,16 @@ Abweisung.44
 § 492.42
 §§ 492 a–492 c.
 § 493. Die Begnadigung hat keinen Einfluss auf die zivilrechtlichen Folgen der Straftat.
+§ 494.
+gründet.
 
 84
 
-Strafprozessordnung
+Beschlüsse über Begnadigungsgesuche werden nicht be-
+
+Strafprozessordnung (StPO)
 
 321
-
-§ 494. Beschlüsse über Begnadigungsgesuche werden nicht begründet.
 
 XI. Abschnitt: Ergänzende Bestimmung
 § 495. 1 Die Direktion des Gesundheitswesens bezeichnet die für
@@ -3103,23 +3106,23 @@ In Kraft seit 1. Juli 1919.
 12 SR 351.1.
 13 SR 780.1.
 14 SR 0.101.
+15 Heute Abs. 3.
+16 Heute Verbrechen oder Vergehen.
+17 Vgl. OS 51, 874 f.
 2
 
-1. 7. 07 - 57
+1. 1. 08 - 59
 
 85
 
 321
-15
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
-Heute Abs. 3.
-Heute Verbrechen oder Vergehen.
-17 Vgl. OS 51, 874 f.
 18 Fassung gemäss Sozialhilfegesetz vom 14. Juni 1981 (OS 48, 197). In Kraft seit
+
 1. Januar 1982 (OS 48, 264).
-19 Eingefügt durch Jugendhilfegesetz vom 14. Juni 1981 (OS 48, 210). In Kraft
+Eingefügt durch Jugendhilfegesetz vom 14. Juni 1981 (OS 48, 210). In Kraft
 seit 1. Januar 1982 (OS 48, 384).
 20 Eingefügt durch G vom 19. Juni 1983 (OS 48, 762). In Kraft seit 1. Oktober
 1983 (OS 48, 766).
@@ -3157,19 +3160,19 @@ Kraft seit 1. Januar 1996 (OS 53, 251).
 2004 (OS 59, 108).
 38 Fassung gemäss G vom 8. September 2003 (OS 58, 280). In Kraft seit 1. Juli
 2004 (OS 59, 108).
-16
+39 Aufgehoben durch G vom 8. September 2003 (OS 58, 280). In Kraft seit 1. Juli
+2004 (OS 59, 108).
+19
 
 86
 
-Strafprozessordnung
+Strafprozessordnung (StPO)
 
 321
 
-39
+40
 
-Aufgehoben durch G vom 8. September 2003 (OS 58, 280). In Kraft seit 1. Juli
-2004 (OS 59, 108).
-40 Eingefügt durch G über die Teilrevision der Strafprozessgesetzgebung vom
+Eingefügt durch G über die Teilrevision der Strafprozessgesetzgebung vom
 27. Januar 2003 (OS 59, 22). In Kraft seit 1. Januar 2005 (OS 59, 302).
 41 Fassung gemäss G über die Teilrevision der Strafprozessgesetzgebung vom
 27. Januar 2003 (OS 59, 22). In Kraft seit 1. Januar 2005 (OS 59, 302).
@@ -3192,7 +3195,15 @@ des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006
 (OS 61, 421; ABl 2005, 1036). In Kraft seit 1. Januar 2007.
 49 Eingefügt durch G vom 12. Februar 2007 (OS 62, 144; ABl 2005, 1036). In
 Kraft seit 1. Juli 2007.
+50 Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In
+Kraft seit 1. Januar 2008.
+51 Eingefügt durch G über die Anpassung der Zivil- und Strafrechtspflege an das
+Bundesgerichtsgesetz vom 24. September 2007 (OS 62, 591; ABl 2007, 206). In
+Kraft seit 1. Januar 2008.
+52 Fassung gemäss G über die Anpassung der Zivil- und Strafrechtspflege an das
+Bundesgerichtsgesetz vom 24. September 2007 (OS 62, 591; ABl 2007, 206). In
+Kraft seit 1. Januar 2008.
 
-1. 7. 07 - 57
+1. 1. 08 - 59
 
 87
