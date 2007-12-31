@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "921.101"
 title: "Kantonale Waldverordnung"
 lang: "de"
-version: "2005-02-01"
-source: "https://www.lexfind.ch/tolv/74126/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/74128/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14675"
 format: "pdf"
 ---
@@ -28,6 +28,8 @@ Zuständiges Departement
 2 Das Kantonsforstamt ist die zuständige Behörde für Ausnahmebewilligungen für Rodungen sowie für Waldfeststellungen, soweit nicht der
 
 Bund zuständig ist.
+3 Das Kantonsforstamt ist unter Vorbehalt der Genehmigung des Vorstehers des Baudepartementes und des Regierungsrates zuständig,
+Programm- beziehungsweise Leistungsvereinbarungen mit dem Bund im Bereich der Waldgesetzgebung auszuarbeiten. 4)
 
 II.
 
@@ -162,7 +164,6 @@ eine boden- und waldschonende Nutzung des Holzes.
 
 § 14
 Bewirtschaftungsvorschriften
-
 1 Die Bewirtschaftung des Waldes hat nach den Grundsätzen des naturnahen Waldbaues und unter Berücksichtigung der Waldfunktionen zu
 
 erfolgen.
@@ -241,10 +242,12 @@ Waldteilung
 Waldteilungen können bewilligt werden, wenn:
 a)
 b)
-c)
 
 die neue und die verbleibende Parzelle in der Regel mehr als 2 ha Fläche aufweisen;
 der Zugang für die Pflege und Nutzung des Waldes sichergestellt bleibt;
+
+c)
+
 die Ziele der forstlichen Planung der Waldteilung nicht entgegenstehen.
 
 VI.
@@ -258,17 +261,14 @@ Abgeltungen
 a)
 b)
 
-40 % der anrechenbaren Kosten für Massnahmen, die kantonal angeordnet werden;
+… 5)
 30 % der Kosten der vom Kanton anerkannten Kurse im Rahmen der Aus- und Fortbildung des Forstpersonals.
 
-2 Abgeltungen gemäss Art. 38 Abs. 2 KWaG betragen:
+2 Abgeltungen gemäss Art. 38 KWaG in Verbindung mit Art. 39 b KWaG betragen: 6)
 
-a)
-b)
-
-25 % bis 40 % der anrechenbaren Kosten für die Jungwaldpflege;
-25 % bis 40 % der anrechenbaren Kosten für Massnahmen, die zur Erhaltung des Waldes als naturnaher Lebensraum erforderlich sind.
-
+a) 70 % - 80 % der anrechenbaren Kosten für die Jungwaldpflege;
+b) 80 % - 100 % der anrechenbaren Kosten für Massnahmen, die zur Erhaltung des Waldes als naturnaher Lebensraum erforderlich sind.
+c) 100 % der anrechenbaren Kosten für Massnahmen, die kantonal angeordnet werden.
 § 22
 Finanzhilfen
 1 Finanzhilfen gemäss Art. 39 KWaG werden nur im Rahmen der bewilligten Kredite gewährt. Sie betragen:
@@ -277,19 +277,21 @@ a)
 b)
 c)
 
-25 % der anrechenbaren Kosten für die Erarbeitung von forstlichen Planungsgrundlagen gemäss Art. 24 und 26 KWaG;
-40 % der Kosten von Schutz- und Unterhaltsmassnahmen für Waldreservate;
+… 5)
+… 5)
 20 % der Kosten der vom Kanton anerkannten Weiterbildungskurse für Waldeigentümerinnen und Waldeigentümer;
 
-2 Die Beiträge an den Bau von Holzenergienutzungsanlagen richten sich nach der mit Holz erzeugten Energiemenge pro Jahr. Der maximale
+2 Finanzhilfen gemäss Art. 39 KwaG in Verbindung mit Art. 39 b KWaG betragen 60 % der anrechenbaren Kosten. 6)
+3 Die Beiträge an den Bau von Holzenergienutzungsanlagen richten sich nach der mit Holz erzeugten Energiemenge pro Jahr. Der maximale
+Ansatz beträgt Fr. 50.-- pro MWh. An dazugehörende Fernwärmenetze wird zusätzlich ein Beitrag von Fr. 10.-- pro MWh entrichtet. 4)
 
-Ansatz beträgt Fr. 50.-- pro MWh. An dazugehörende Fernwärmenetze wird zusätzlich ein Beitrag von Fr. 10.-- pro MWh entrichtet.
 § 23
 Bemessung der Beiträge
 1 Die Beiträge gemäss § 21 Abs. 2 an den öffentlichen Wald werden abgestuft nach der wirtschaftlichen Leistungsfähigkeit des Empfängers. Sie
 
 wird aufgrund der Waldfläche, der Einnahmen aus dem Holzverkauf und der Erträge aus waldfremden Nutzungen ermittelt.
-2 Die Beiträge gemäss § 21 Abs. 2 an den Privatwald betragen 35 % der anrechenbaren Kosten. Die Mindestfläche für Beiträge beträgt 20 Aren.
+2 Die Beiträge gemäss § 21 Abs. 2 Bst. a an den Privatwald betragen 80 % der anrechenbaren Kosten. Die Mindestfläche für Beiträge beträgt 20
+Aren. 6)
 
 § 24
 Verfahren für Beiträge an Holzenergie-nutzungsanlagen
@@ -385,7 +387,6 @@ Inkrafttreten
 2 Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
 
 Vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation genehmigt am 12. Februar 1998.
-
 Fussnoten:
 Amtsblatt 1997, S. 1611
 1) Amtsblatt 1997, S. 1611.
@@ -393,3 +394,9 @@ Amtsblatt 1997, S. 1611
 Februar 2005 (Amtsblatt 2004, S. 1689).
 3) Fassung gemäss G vom 17. Mai 2004, in Kraft getreten am 1. September 2004
 (Amtsblatt 2004, S. 707, S. 1263).
+4) Eingefügt durch RRB vom 27. November 2007, in Kraft getreten am 1. Januar
+2008 (Amtsblatt 2007, S. 1807).
+5) Aufgehoben durch RRB vom 27. November 2007, in Kraft getreten am 1.
+Januar 2008 (Amtsblatt 2007, S. 1807).
+6) Fassung gemäss RRB vom 27. November 2007, in Kraft getreten am 1. Januar
+2008 (Amtsblatt 2007, S. 1807).
