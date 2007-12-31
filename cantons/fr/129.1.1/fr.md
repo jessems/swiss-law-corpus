@@ -3,47 +3,70 @@ jurisdiction: "FR"
 number: "129.1.1"
 title: "Dekret in Bezug auf den Eid der Staatsbeamten"
 lang: "fr"
-version: "2005-06-01"
-source: "https://www.lexfind.ch/tolv/25435/fr"
+version: "2008-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/129.1.1/versions/6386/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5630"
-format: "pdf"
+format: "lexwork"
 ---
 
 129.1.1
-Décret
-du 7 mars 1848
 
-relatif au serment des fonctionnaires de l’Etat
+Décret relatif au serment des fonctionnaires de l'Etat
+
+du 07.03.1848 (version entrée en vigueur le 01.01.2008)
 
 Le Grand Conseil du canton de Fribourg
+
 Sur la proposition du pouvoir exécutif,
 
-Décrète :
-Art. 1
-Les fonctionnaires des trois ordres législatif, administratif et judiciaire, les
-divers employés de l’Etat prêtent serment, avant d’entrer en fonctions,
-selon la formule suivante :
-«Je jure d’être fidèle à la Constitution du canton de Fribourg, de respecter
-les droits et les libertés du peuple et des citoyens, d’observer avec
-exactitude les lois de l’Etat et de remplir fidèlement et consciencieusement
-les devoirs de ma charge, aussi vrai que Dieu m’assiste.»
-Art. 2
-Les membres du Grand Conseil et du Conseil d’Etat, le secrétaire général
-et le secrétaire général adjoint du Grand Conseil, les membres du Tribunal
-cantonal et du Tribunal administratif prêtent serment devant le Grand
-Conseil.
-Art. 3
-Le chancelier et le vice-chancelier prêtent serment devant le Conseil
-d’Etat.
-Art. 4
-Les greffiers du Tribunal cantonal et du Tribunal administratif prêtent
-serment devant le Tribunal.
+Décrète:
 
-1
+###### Art. 1
 
-129.1.1
-Art. 5
-La loi désigne les magistrats qui reçoivent le serment des autres
-fonctionnaires et employés publics.
+<sup>1</sup> Les fonctionnaires des trois ordres législatif, administratif et judiciaire, les divers employés de l'Etat prêtent serment, avant d'entrer en fonctions, selon la formule suivante:
 
-2
+«Je jure d'être fidèle à la Constitution du canton de Fribourg, de respecter les droits et les libertés du peuple et des citoyens, d'observer avec exactitude les lois de l'Etat et de remplir fidèlement et consciencieusement les devoirs de ma charge, aussi vrai que Dieu m'assiste.»
+
+###### Art. 2
+
+<sup>1</sup> Les membres du Grand Conseil et du Conseil d'Etat, le secrétaire général et le secrétaire général adjoint du Grand Conseil et les membres du Tribunal cantonal prêtent serment devant le Grand Conseil.
+
+###### Art. 3
+
+<sup>1</sup> Le chancelier et le vice-chancelier prêtent serment devant le Conseil d'Etat.
+
+###### Art. 4
+
+<sup>1</sup> Les greffiers du Tribunal cantonal prêtent serment devant le Tribunal.
+
+###### Art. 5
+
+<sup>1</sup> La loi désigne les magistrats qui reçoivent le serment des autres fonctionnaires et employés publics.
+
+BL/AGS 1848 f 20 / d 20
+
+# Tableau des modifications – Par date d'adoption
+
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 07.03.1848 | Acte | acte de base | 07.03.1848 | BL/AGS 1848 f 20 / d 20 |
+| 25.09.1991 | Art. 2 | modifié | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
+| 25.09.1991 | Art. 4 | modifié | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
+| 19.11.2004 | Art. 2 | modifié | 01.06.2005 | 2004_141 |
+| 19.11.2004 | Art. 3 | modifié | 01.06.2005 | 2004_141 |
+| 08.01.2008 | Art. 2 | modifié | 01.01.2008 | 2008_001 |
+| 08.01.2008 | Art. 4 | modifié | 01.01.2008 | 2008_001 |
+| 23.02.2018 | Art. 1 | modifié | 07.03.1848 | 2018/8 |
+
+# Tableau des modifications – Par article
+
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 07.03.1848 | 07.03.1848 | BL/AGS 1848 f 20 / d 20 |
+| Art. 1 | modifié | 23.02.2018 | 07.03.1848 | 2018/8 |
+| Art. 2 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
+| Art. 2 | modifié | 19.11.2004 | 01.06.2005 | 2004_141 |
+| Art. 2 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
+| Art. 3 | modifié | 19.11.2004 | 01.06.2005 | 2004_141 |
+| Art. 4 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
+| Art. 4 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
