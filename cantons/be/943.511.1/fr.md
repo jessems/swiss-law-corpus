@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "943.511.1"
 title: "Verordnung über den Vollzug des eidgenössischen Waffenrechts"
 lang: "fr"
-version: "2005-03-01"
-source: "https://www.lexfind.ch/tolv/99412/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/99418/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19452"
 format: "pdf"
 ---
@@ -23,7 +23,11 @@ arrête:
 1. Compétences
 Art. 1
 Police cantonale
-L’exécution de la loi sur les armes et de ses ordonnances incombe à la Police cantonale.
+1 L’exécution de la loi sur les armes et de ses ordonnances incombe à la Police cantonale.
+2 La Police cantonale est le service d'enregistrement au sens de l'article 31b LArm [RS 514.54]. [Introduit
+
+le 22. 8. 2007]
+
 Art. 2
 Communes
 1 Les demandes d’octroi de permis d’acquisition d’armes (art. 10, al. 1 de l’ordonnance du 21 septembre
@@ -56,11 +60,11 @@ Direction de la police et des affaires militaires.
 Art. 5
 Emoluments
 1 Les émoluments sont fixés en application de l’article 35 OArm [RS 514.541].
+
 2 Pour couvrir les frais occasionnés par le traitement des demandes de permis d’acquisition d’armes, les
 
 communes reçoivent une part de l’émolument cantonal. Cette part se monte à 10 francs par demande
 pour les sprays d’autodéfense et les pistolets à lapin ainsi que pour les éléments essentiels d’armes, et à
-
 15 francs par demande pour les armes à feu à épauler, les armes à feu de poing et les autres armes.
 4. Dispositions transitoires et dispositions finales
 Art. 6
@@ -74,8 +78,8 @@ de la présente ordonnance. Les dossiers des procédures closes ainsi que le arm
 en faisant partie seront ensuite transmis à la Police cantonale.
 Art. 7
 Abrogation d'un acte législatif
-L’ordonnance du 28 avril 1999 sur l’exécution du droit fédéral sur les armes (ordonnance cantonale sur les
-armes, OCArm; RSB 943.511.1) est abrogée.
+L’ordonnance du 28 avril 1999 sur l’exécution du droit fédéral sur les armes (ordonnance cantonale sur
+les armes, OCArm; RSB 943.511.1) est abrogée.
 Art. 8
 Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er janvier 2005.
@@ -86,3 +90,6 @@ le chancelier: Nuspliger
 Appendice
 15.12.2004 O
 ROB 05–7; en vigueur dès le 1. 3. 2005
+Modification
+22.8.2007 O
+ROB 07–82; en vigueur dès le 1. 1. 2008
