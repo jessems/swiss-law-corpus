@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "341.1"
 title: "Gesetz über den Straf- und Massnahmenvollzug"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/119277/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/119302/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21616"
 format: "pdf"
 ---
@@ -45,8 +45,10 @@ Art. 2
 Übergeordnetes Recht
 Die Bestimmungen des Bundesrechts über den Straf- und Massnahmenvollzug sowie die Vorschriften des
 Konkordats vom 4. März 1959 über den Vollzug von Strafen und Massnahmen nach dem Schweizerischen
-Strafgesetzbuch und dem Recht der Kantone der Nordwest- und Innerschweiz [BSG 349.1]) bleiben
-vorbehalten.
+Strafgesetzbuch und dem Recht der Kantone der Nordwest- und Innerschweiz [Aufgehoben durch GRB vom
+10. 9. 2007 betreffend den Beitritt zum Konkordat der Kantone der Nordwest- und Innerschweiz über den Vollzug
+von Strafen und Massnahmen; BSG 349.1]) bleiben vorbehalten.
+
 2. Behörden des Straf- und Massnahmenvollzugs
 Art. 3
 Regierungsrat
@@ -258,7 +260,7 @@ anordnen.
 öffentlichen Interesse, von öffentlichen Verwaltungen oder von hilfsbedürftigen Personen zu leisten.
 Art. 15b [Eingefügt am 14. 12. 2004]
 Halbgefangenschaft
-1 Freiheitsstrafen von sechs Monaten bis zueinem Jahr werden in der Form der Halbgefangenschaft
+1 Freiheitsstrafen von sechs Monaten bis zu einem Jahr werden in der Form der Halbgefangenschaft
 
 vollzogen, wenn nicht zu erwarten ist, dass die eingewiesene Person flieht oder weitere Straftaten begeht.
 2 Bei der Halbgefangenschaft setzen Verurteilte ihre Arbeit oder Ausbildung ausserhalb der
@@ -701,7 +703,8 @@ Allgemeine Sicherheitsvorkehren
 1 Die Leitung der Vollzugseinrichtung erlässt die für die Wahrung der Sicherheit notwendigen Weisungen.
 2 Zur Gewährleistung der Sicherheit der Vollzugseinrichtung stehen ihr die eigenen Sicherheitskräfte zur
 
-Verfügung. In ausserordentlichen Situationen können Polizeieinheiten beigezogen werden.
+Verfügung. In ausserordentlichen Situationen können Einheiten der Kantonspolizei [Fassung vom 11. 3.
+2007] beigezogen werden.
 Art. 56
 Erkennungsdienstliche Massnahmen
 1 Zur Sicherung des Vollzugs sind als erkennungsdienstliche Massnahmen zulässig
@@ -767,7 +770,6 @@ e
 Unterbringung in einem dafür eingerichteten Sicherheitsraum.
 
 3 Vorbehalten bleibt die Verlegung in eine andere Vollzugseinrichtung gemäss Artikel 30 bzw. Artikel 10.
-
 4 Gefesselte oder im Sicherheitsraum untergebrachte Eingewiesene sind angemessen, gegebenenfalls
 
 unter Beizug einer Ärztin oder eines Arztes, zu beobachten und zu betreuen.
@@ -838,7 +840,6 @@ wenn eine schwerwiegende Störung des Zusammenlebens im Falle massiver sozialer
 Auffälligkeit oder bei erheblich destruktivem Potenzial der betroffenen Person zu beseitigen ist.
 
 Art. 64
-
 3. Allgemeine Bestimmungen
 1 Über die Anordnung, Durchführung und Beendigung einer Zwangsmedikation entscheidet
 
@@ -898,10 +899,10 @@ für den Vollzug geltenden Regeln abgewichen werden.
 Bewachungsstation am Inselspital oder in einem anderen Spital betreut und medizinisch versorgt werden.
 Der Aufenthalt in solchen Einrichtungen wird auf die Strafe oder Massnahme angerechnet. Vorbehalten
 bleibt die Unterbrechung des Vollzugs.
+
 4 Wird die Strafe oder Massnahme in einer anderen geeigneten Einrichtung vollzogen, so untersteht die
 
 betroffene Person den Reglementen dieser Einrichtung, soweit die zuständige Einweisungs- und
-
 Vollzugsbehörde nichts anderes verfügt. Der Aufenthalt in solchen Einrichtungen wird auf die Strafe oder
 Massnahme angerechnet.
 Art. 70
@@ -959,10 +960,10 @@ Verhältnisse der Betreuten Dritten zu erteilen.
 11. Disziplinarwesen
 Art. 75
 Disziplinarvergehen
+
 1 Verstösse gegen dieses Gesetz, dessen Ausführungsvorschriften, die Hausordnung, zusätzliche
 
 Weisungen oder Anordnungen der Leitung der Vollzugseinrichtung können als Disziplinarvergehen
-
 bestraft werden, wenn sie das geordnete Zusammenleben in der Vollzugseinrichtung gefährden.
 2 Als Disziplinarvergehen gelten insbesondere
 
@@ -1053,6 +1054,7 @@ Widerhandlungen, die sich gegen die Direktorin oder den Direktor einer Vollzugse
 allen anderen Fällen entscheidet die Leitung der Vollzugseinrichtung.
 Art. 79
 Verjährung
+
 1 Die Verfolgung eines Disziplinarvergehens verjährt drei Monate nach seiner Begehung. Die Verjährung
 
 ruht, solange die eingewiesene Person anstaltsabwesend ist. Nach Ablauf eines Jahres kann ein
@@ -1204,9 +1206,9 @@ Behandlungskosten vollumfänglich bevorschusst werden.
 bevorschussten Behandlungskosten direkt ausbezahlt werden.
 13.4 Kosten während der Dauer der Untersuchungshaft
 Art. 88
+
 Ordentliche Vollzugskosten während der Dauer der Untersuchungshaft
 Der Kanton trägt die ordentlichen Vollzugskosten während der Dauer der durch die bernischen
-
 Justizorgane angeordneten Untersuchungshaft.
 Art. 89 [Fassung vom 14. 12. 2004]
 Ausserordentliche Vollzugskosten während der Dauer der Untersuchungshaft
@@ -1248,5 +1250,8 @@ BAG 04–25, in Kraft am 1. 7. 2004
 RRB Nr. 2062 vom 22. November 2006:
 Artikel 14 und Artikel 23 treten am 1. Januar 2007 in Kraft
 Änderungen
+
 14.12.2004 G
 über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
+11.3.2007 G
+Polizeigesetz, BAG 07–91 (II.), in Kraft am 1. 1. 2008
