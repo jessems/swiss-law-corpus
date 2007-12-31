@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/692"
 title: "Ordinanza sulle poste del 26 novembre 2003 (OPO)"
 short: "OPO"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/692/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-692-20070101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/692/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-692-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle poste
 783.01
 
 (OPO)
-del 26 novembre 2003 (Stato 5 dicembre 2006)
+del 26 novembre 2003 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 capoverso 3, 4 capoverso 2, 5 capoverso 1, 6 capoversi 1 e 5,
@@ -621,10 +621,9 @@ controllare la correttezza dei dati forniti dai concessionari.
 9
 
 783.01
+Art. 366
 
 Posta
-
-Art. 366
 
 Rimedi giuridici
 
@@ -638,30 +637,8 @@ Art. 37
 
 zo.
 
-Sezione 9: Prezzi preferenziali per il trasporto di giornali e periodici
+Sezione 9:7 ...
 Art. 38
-Il prezzo preferenziale giusta l’articolo 15 LPO si applica al trasporto dei giornali e
-periodici che:
-a.
-
-escono almeno una volta al trimestre;
-
-b.
-
-non pesano più di 1 kg, compresi i supplementi;
-
-c.
-
-vengono recapitati ad almeno 1000 abbonati;
-
-d.
-
-non servono prevalentemente a scopi commerciali o pubblicitari;
-
-e.
-
-comprendono in ogni edizione una parte redazionale corrispondente ad
-almeno il 15 per cento della pubblicazione.
 
 Sezione 10:
 Trattamento e fornitura a terzi di elementi di indirizzi postali
@@ -669,18 +646,6 @@ Art. 39
 Per consentire a terzi di aggiornare le rispettive banche dati, la Posta può mettere a
 loro disposizione gli indirizzi dei clienti, a meno che questi ultimi non ne abbiano
 espressamente proibito il trattamento.
-
-6
-
-10
-
-Nuovo testo giusta il n. II 78 dell’O dell’8 nov. 2006 concernente l’adeguamento di
-ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
-federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-
-783.01
-
-Ordinanza
 
 Sezione 11: Regolazione
 Art. 40
@@ -694,6 +659,22 @@ del Dipartimento.
 
 vigilare sul mercato nonché a rendere possibile una concorrenza efficace nell’ambito
 della liberalizzazione graduale del mercato.
+
+6
+
+7
+
+10
+
+Nuovo testo giusta il n. II 78 dell’O dell’8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
+federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+Abrogata dal n. I dell'O del 31 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5649).
+
+783.01
+
+Ordinanza
+
 Art. 41
 
 Compiti dell’autorità di regolazione
@@ -762,12 +743,6 @@ e.
 
 la prova del rispetto del divieto di sovvenzionamento trasversale;
 
-11
-
-783.01
-
-Posta
-
 f.
 
 i costi del servizio universale e della rete capillare di uffici postali;
@@ -796,6 +771,11 @@ k.
 
 l’evoluzione dei posti di lavoro della Posta secondo una suddivisione per
 Cantoni.
+11
+
+783.01
+
+Posta
 
 2 Informa ogni anno l’autorità di regolazione sui provvedimenti di base pianificati
 
@@ -830,23 +810,12 @@ Art. 45
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 29 ottobre 19977 sulle poste è abrogata.
-
-7
-
-12
-
-[RU 1997 2461, 2000 1662]
-
-783.01
-
-Ordinanza
-
+L’ordinanza del 29 ottobre 19978 sulle poste è abrogata.
 Art. 46
 
 Modifica del diritto vigente
 
-L’ordinanza del 6 dicembre 19998 sull’organizzazione del Dipartimento federale
+L’ordinanza del 6 dicembre 19999 sull’organizzazione del Dipartimento federale
 dell’ambiente, dei trasporti, dell’energia e delle comunicazioni è modificata come
 segue:
 Art. 13a
@@ -858,15 +827,24 @@ Primo rilascio della concessione
 Chi, all’entrata in vigore della presente ordinanza, fornisce prestazioni soggette
 all’obbligo di concessione, inoltra entro 9 mesi dall’entrata in vigore una domanda
 di concessione.
+8
+9
+
+12
+
+[RU 1997 2461, 2000 1662]
+
+RS 172.217.1. La modifica qui appresso é inserita nell’O menzionata.
+
+783.01
+
+Ordinanza
+
 Art. 48
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2004.
-
-8
-
-RS 172.217.1. La modifica qui appresso é inserita nell’O menzionata.
 
 13
 
