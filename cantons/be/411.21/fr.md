@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "411.21"
 title: "Grossratsbeschluss betreffend die Umschreibung der evangelisch-reformierten Kirchgemeinden des Kantons Bern"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/118511/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/118528/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21511"
 format: "pdf"
 ---
@@ -25,7 +25,7 @@ haut Etat de Fribourg pour le règlement des affaires du culte dans les communes
 Chiètres et Morat [RSB 411.231.91],
 sur proposition du Conseil-exécutif,
 arrête:
-Article premier
+Art. 1
 Paroisses
 Le territoire de l'Eglise nationale réformée évangélique du canton de Berne comprend actuellement les
 paroisses dont la liste et la délimitation sont indiquées ci-dessous:
@@ -592,19 +592,11 @@ Wynigen
 Rumendingen
 Wynigen
 
-7. District de Courtelary
+7. District de Courtelary [Teneur du 16. 10. 2007]
 Corgémont-Cortébert
 
 Corgémont
 Cortébert
-
-Corgémont Unteres St. Immertal (Bas-Vallon de
-Saint-Imier), paroisse de langue allemande
-
-Cette paroisse comprend les fidèles de langue
-allemande des paroisses (de langue française) de
-Corgémont-Cortébert, Courtelary-Cormoret,
-Sonceboz-Sombeval et Péry
 
 Courtelary-Cormoret
 
@@ -631,13 +623,6 @@ Renan (BE)
 Saint-Imier
 
 Saint-Imier
-
-Saint-Imier, paroisse de langue allemande
-
-Cette paroisse comprend les fidèles de langue
-allemande des paroisses (de langue française) de
-La Ferrière, Renan (BE), Sonvilier, Saint-Imier et
-Villeret
 
 Sonceboz-Sombeval
 
@@ -882,6 +867,7 @@ Worb
 Worb
 
 13. District de Laupen
+
 Bernisch und freiburgisch Ferenbalm
 
 Ferenbalm (en outre les communes
@@ -921,7 +907,7 @@ Neuenegg
 
 Neuenegg
 
-14. District de Moutier
+14. District de Moutier [Teneur du 16. 10. 2007]
 Bévilard
 
 Bévilard
@@ -947,16 +933,8 @@ Belprahon
 Moutier
 Perrefitte
 Roches (BE)
-
-Moutier, paroisse de langue allemande
-
-Cette paroisse comprend les fidèles de langue
-allemande des paroisses (de langue française) de
-Moutier, Court, Bévilard et Grandval ainsi que les
-communes municipales de Seehof et Schelten.
-(Schelten est constituée en section à l'intérieur de
-la paroisse et liée à la paroisse de Delémont par
-un contrat de desserte.)
+Schelten [Introduit le 16. 10. 2007]
+Seehof [Introduit le 16. 10. 2007]
 
 Reconvilier
 
@@ -978,12 +956,6 @@ Tavannes
 Bellelay (commune de Saicourt)
 Le Fuet (commune de Saicourt)
 Tavannes
-
-Tavannes, paroisse de langue allemande
-
-Cette paroisse comprend les fidèles de langue
-allemande des paroisses (de langue française) de
-Tavannes, Reconvilier, Sornetan et Tramelan.
 
 15. District de La Neuveville
 Diesse
@@ -1323,6 +1295,7 @@ Uetendorf
 
 Ville de Thoune et commune de Schwendibach: paroisse générale de Thoune, englobant les paroisses
 suivantes:
+
 a
 
 Kirchgemeinde Thun-Stadt
@@ -1394,7 +1367,6 @@ Rüegsau
 Sumiswald
 Cette paroisse comprend la commune municipale de Sumiswald, à l'exception des territoires rattachés à la
 paroisse de Wasen. La limite par rapport à la paroisse de Wasen part de la limite communale SumiswaldDürrenroth, à l'angle nord de l'immeuble feuillet Sumiswald 766; elle suit exclusivement les limites des
-
 immeubles jusqu'à la limite communale Sumiswald-Trachselwald. Les immeubles feuillets Sumiswald 766,
 63, 522, 466, 485, 531, 137, 727, 232, 62, 218, 135, 772, 610, 676, 316, 669, 670, 597, 330, 394, 230,
 537, 284, 1041, 664, 286, 890 et 231 sont rattachés à la paroisse de Wasen.
@@ -1419,7 +1391,8 @@ Wyssachen
 
 Wyssachen
 
-26. District de Wangen
+26. District de Wangen [Teneur du 16. 10. 2007]
+
 Herzogenbuchsee
 
 Berken
@@ -1431,7 +1404,6 @@ Hermiswil
 Herzogenbuchsee
 Inkwil
 Niederönz
-Oberönz
 Ochlenberg
 Röthenbach bei Herzogenbuchsee
 Thörigen
@@ -1479,7 +1451,6 @@ et d'administration.
 allemande dans la partie francophone du canton portent un nom dans leur propre langue. Les cures d'une
 minorité linguistique qui font partie d'une paroisse de la majorité peuvent utiliser dans leur correspondance
 officielle une traduction du nom de la paroisse.
-
 Art. 4
 Coïncidence des limites paroissiales avec les limites communales
 1 Les limites des paroisses correspondent à celles des communes, pour autant que le présent arrêté et
@@ -1514,7 +1485,7 @@ la vice-présidente: Keller-Beutler
 le chancelier: Nuspliger
 Appendice
 2.12.1999 AGC
-ROB 00–3; en viguur dès le 1. 1. 2000
+ROB 00–3; en vigueur dès le 1. 1. 2000
 Modifications
 16.4.2003 AGC
 ROB 03–91; en vigueur dès le 1. 1. 2004
@@ -1526,3 +1497,11 @@ d'alpage d'Erlenbach et de Hintereggen (Oberwil i.S.); en vigueur dès le 1. 1. 
 8.8.2006 AGC
 ROB 06–98 (ch. 3); AGC concernant la fusion des communes municipales de Gutenberg et de Madiswil
 en une commune municipale du nom de Madiswil; en vigueur dès le 1. 1. 2007
+16.10.2007 AGC
+ROB 07–138 (ch. 2); AGC concernant la suppression des paroisses réformées évangéliques de langue
+allemande de Corgémont Unteres St. Immertal, Saint-Imier, Moutier et Tavannes; en vigueur dès le 1. 1.
+2008
+16.10.2007 AGC
+ROB 07–139 (ch. 3); AGC concernant la fusion des communes municipales d'Oberönz et de
+Herzogenbuchsee en une commune municipale du nom de Herzogenbuchsee; en vigueur dès le 1. 1.
+2008
