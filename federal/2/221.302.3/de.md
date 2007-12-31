@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/534"
 title: "Verordnung vom 22. August 2007 über die Zulassung und Beaufsichtigung der Revisorinnen und Revisoren (Revisionsaufsichtsverordnung, RAV)"
 short: "RAV"
 lang: "de"
-version: "2007-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20070901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-534-20070901-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-534-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ der Revisorinnen und Revisoren
 221.302.3
 
 (Revisionsaufsichtsverordnung, RAV)
-vom 22. August 2007 (Stand am 1. September 2007)
+vom 22. August 2007 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 10 Absatz 2, 15 Absatz 2, 21 Absatz 3, 33 Absatz 2,
@@ -55,6 +55,13 @@ Form des Gesuchs
 1 Das Gesuch um Zulassung ist in elektronischer Form und auf Papier einzureichen.
 2 Das Gesuch auf Papier muss unterzeichnet sein.
 
+Art. 3
+
+Inhalt des Gesuchs und Unterlagen
+
+1 Die Gesuchstellerin oder der Gesuchsteller muss im Gesuch alle Angaben machen
+
+und sämtliche Unterlagen bezeichnen, aus denen hervorgeht, dass die Voraussetzungen für die Zulassung erfüllt sind.
 AS 2007 3989
 1
 SR 221.302
@@ -66,15 +73,9 @@ SR 172.010
 1
 
 221.302.3
-Art. 3
 
 Ergänzungs- und Ausführungserlasse zum OR
 
-Inhalt des Gesuchs und Unterlagen
-
-1 Die Gesuchstellerin oder der Gesuchsteller muss im Gesuch alle Angaben machen
-
-und sämtliche Unterlagen bezeichnen, aus denen hervorgeht, dass die Voraussetzungen für die Zulassung erfüllt sind.
 2 Die Unterlagen sind erst auf Verlangen der Aufsichtsbehörde hin einzureichen.
 3 Die Unterlagen sind als Kopien des Originals einzureichen. Die Aufsichtsbehörde
 kann die Einreichung des Originals oder einer beglaubigten Kopie auf Papier oder in
@@ -122,22 +123,23 @@ Die Fachpraxis gilt als unter Beaufsichtigung erworben, wenn die Gesuchstellerin
 oder der Gesuchsteller einer Fachperson, welche die gesetzlichen Anforderungen
 erfüllt, formell unterstellt war und die Tätigkeit weisungsgebunden ausgeübt hat.
 Art. 8
-1 Natürliche
 
 Eintragung ins Handelsregister
 
+1 Natürliche
+
 Personen dürfen nur dann selbstständig Revisionsdienstleistungen
 erbringen, wenn sie als Einzelunternehmen im Handelsregister eingetragen sind.
+
+2 Revisionsunternehmen mit Sitz im Ausland dürfen nur dann Revisionsdienstleistungen nach schweizerischem Recht erbringen, wenn sie eine eingetragene Zweigniederlassung in der Schweiz haben.
 
 2
 
 Revisionsaufsichtsverordnung
 
-221.302.3
-
-2 Revisionsunternehmen mit Sitz im Ausland dürfen nur dann Revisionsdienstleistungen nach schweizerischem Recht erbringen, wenn sie eine eingetragene Zweigniederlassung in der Schweiz haben.
-
 Art. 9
+
+221.302.3
 
 Führungsstruktur
 
@@ -196,19 +198,12 @@ c.
 
 1 Million Franken in allen übrigen Fällen.
 
-3 Massgebend sind alle Prüfhonorare, die das staatlich beaufsichtigte Revisionsun-
+3 Massgebend sind alle Prüfhonorare, die das staatlich beaufsichtigte Revisions-
 
-ternehmen in seiner letzten genehmigten Jahresrechnung für Revisionsdienstleistungen an Publikumsgesellschaften verbucht hat.
+unternehmen in seiner letzten genehmigten Jahresrechnung für Revisionsdienstleistungen an Publikumsgesellschaften verbucht hat.
 4 Für staatlich beaufsichtigte Revisionsunternehmen, die keine Prüfhonorare von
 
 Publikumsgesellschaften verbuchen, gilt Absatz 2 Buchstabe c.
-
-3
-
-221.302.3
-
-Ergänzungs- und Ausführungserlasse zum OR
-
 5 Die
 
 Aufsichtsbehörde kann die Deckungssumme im Einzelfall erhöhen, wenn
@@ -217,6 +212,13 @@ diese der Geschäftstätigkeit und den damit verbundenen Risiken sowie dem Risik
 6 Sie entscheidet im Einzelfall, welche finanziellen Sicherheiten als gleichwertig im
 
 Sinne von Absatz 1 gelten.
+
+3
+
+221.302.3
+
+Ergänzungs- und Ausführungserlasse zum OR
+
 7 Das
 
 staatlich beaufsichtigte Revisionsunternehmen muss der Aufsichtsbehörde
@@ -1037,162 +1039,51 @@ Revisionsaufsichtsverordnung
 7. Verordnung vom 18. April 198414 über die berufliche Alters-,
 Hinterlassenen- und Invalidenvorsorge
 Art. 33
-
-Voraussetzungen
-
-1 Als Kontrollstelle für Einrichtungen der beruflichen Vorsorge können unter Vor-
-
-behalt von Absatz 3 natürliche Personen und Revisionsunternehmen tätig sein, die
-von der Eidgenössischen Revisionsaufsichtsbehörde als Revisionsexpertinnen oder
-Revisionsexperten nach dem Revisionsaufsichtsgesetz vom 16. Dezember 200515
-zugelassen sind.
-2 Die Eidgenössische Finanzkontrolle und kantonale Finanzkontrollen können unter
-
-der Voraussetzung von Absatz 1 ebenfalls als Kontrollstellen tätig sein.
-3 Als Kontrollstelle für Anlagestiftungen können nur Revisionsunternehmen tätig
-
-sein, die von der Eidgenössischen Revisionsaufsichtsbehörde als staatlich beaufsichtigte Revisionsunternehmen nach dem Revisionsaufsichtsgesetz vom 16. Dezember
-2005 zugelassen sind.
+...
 Art. 36 Abs. 3
-3 Die Kontrollstelle muss die Aufsichtsbehörde unverzüglich benachrichtigen, wenn
+...
 
-die Lage der Vorsorgeeinrichtung ein rasches Einschreiten erfordert, wenn ihr Mandat abläuft oder wenn ihr von der Eidgenössischen Revisionsaufsichtsbehörde die
-Zulassung nach dem Revisionsaufsichtsgesetz vom 16. Dezember 200516 entzogen
-wurde.
-
-8. Verordnung vom 27. Juni 199517 über die Krankenversicherung
+8. Verordnung vom 27. Juni 199515 über die Krankenversicherung
 Art. 86
+...
+Art. 87 Abs. 1
+...
+Art. 88 Abs. 1 und 2
+...
+Übergangsbestimmung zur Änderung vom 22. August 2007
+...
 
-Revisionsstelle
+9. Spielbankenverordnung vom 24. September 200416
+Art. 75 Abs. 1, 1bis und 1ter
+...
 
-1 Jeder Versicherer bezeichnet eine externe Revisionsstelle.
-2 Soweit für Versicherer keine besonderen Vorschriften bestehen, sind die Vor-
-
-schriften des OR18 über die Revisionsstelle bei Aktiengesellschaften entsprechend
-anwendbar.
-3 Als Revisionsstelle können tätig sein:
-
-a.
+10. Kollektivanlagenverordnung vom 22. November 200617
+Art. 136
+...
 
 14
 15
 16
 17
-18
-19
 
-natürliche Personen und Revisionsunternehmen, die als Revisionsexpertinnen oder Revisionsexperten im Sinne des Revisionsaufsichtsgesetzes vom
-16. Dezember 200519 zugelassen sind;
-
-SR 831.441.1
-SR 221.302
-SR 221.302
-SR 832.102
-SR 220
-SR 221.302
+SR 831.441.1. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+SR 832.102. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+SR 935.521. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+SR 951.311. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 
 17
 
 221.302.3
-b.
 
 Ergänzungs- und Ausführungserlasse zum OR
 
-bei Krankenkassen des öffentlichen Rechts: Finanzkontrollen der öffentlichen Hand, die über eine Zulassung nach Buchstabe a verfügen.
-
-4 Die Verantwortlichkeit der Revisionsstelle richtet sich nach den Vorschriften des
-
-Aktienrechts (Art. 755 ff. OR).
-5 Hat ein Versicherer trotz Mahnung keine Revisionsstelle bezeichnet, so weist ihm
-
-das BAG eine solche zu.
-6 Genügt eine Revisionsstelle den Anforderungen nach den Absätzen 1–3 nicht mehr
-
-oder erfüllt sie ihre Aufgaben unvollständig oder gar nicht, so muss der Versicherer
-eine andere bezeichnen.
-7 Das BAG kann den Versicherern für den der Revisionsstelle zu erteilenden Revisionsauftrag Weisungen erteilen.
-
-Art. 87 Abs. 1
-1 Die Revisionsstelle führt jährlich eine ordentliche Revision nach den Bestimmun-
-
-gen des OR20 und dieser Verordnung durch. Sie prüft überdies, ob die Geschäftsführung für die korrekte und ordnungsgemässe Geschäftsabwicklung Gewähr bietet,
-namentlich ob sie zweckmässig organisiert ist und die gesetzlichen und internen
-Bestimmungen einhält. Das BAG kann im Einzelfall weitere Prüfpunkte festlegen.
-Art. 88 Abs. 1 und 2
-1 Die
-
-Revisionsstelle erstellt über die jährliche Revision die Berichte nach den
-Bestimmungen des OR21.
-
-2 Zwei vollständige und übereinstimmende Exemplare jedes Berichtes sind dem
-
-zuständigen Organ des Versicherers sowie dem BAG im Original einzureichen. Die
-Berichte über die jährliche Revision sind bis zum 31. Mai des folgenden Jahres und
-die Berichte über die Zwischenrevisionen innert drei Monaten seit der Durchführung
-der Kontrollen einzureichen.
-Übergangsbestimmung zur Änderung vom 22. August 2007
-Die Bestimmungen dieser Verordnung zur Revisionsstelle gelten vom ersten
-Geschäftsjahr an, das mit Inkrafttreten dieser Änderung oder danach beginnt.
-
-20
-21
-
-18
-
-SR 220
-SR 220
-
-Revisionsaufsichtsverordnung
-
-221.302.3
-
-9. Spielbankenverordnung vom 24. September 200422
-Art. 75 Abs. 1, 1bis und 1ter
-1 Die Spielbanken haben ihre Jahresrechnung jedes Jahr von einer wirtschaftlich und
-
-rechtlich unabhängigen Revisionsstelle im Rahmen einer ordentlichen Revision
-prüfen zu lassen. Als Revisionsstelle können Revisionsunternehmen tätig sein, die
-über eine Zulassung als Revisionsexperten im Sinne des Revisionsaufsichtsgesetzes
-vom 16. Dezember 200523 verfügen.
-1bis Die jährlichen Honorare aus Revisionsdienstleistungen und anderen Dienstleistungen für die einzelnen Spielbanken und die mit ihnen durch einheitliche Leitung
-verbundenen Gesellschaften (Konzern) dürfen 10 Prozent der gesamten Honorarsumme des Revisionsunternehmens nicht übersteigen.
-1ter Als leitende Revisorinnen und Revisoren werden natürliche Personen zugelassen,
-
-die:
-a.
-
-als Revisionsexpertinnen oder Revisionsexperten nach dem Revisionsaufsichtsgesetz vom 16. Dezember 2005 zugelassen sind;
-
-b.
-
-über gründliche Kenntnisse des Spielbankengeschäfts und über Erfahrung in
-der Revision von Spielbankenunternehmen oder Unternehmen in einem
-anderen reglementierten Bereich verfügen.
-
-10. Kollektivanlagenverordnung vom 22. November 200624
-Art. 136
-...
-
-11. Aufsichtsverordnung vom 9. November 200525
+11. Aufsichtsverordnung vom 9. November 200518
 Art. 14 Abs. 2
 ...
 Art. 113
 ...
 Art. 114 Abs. 1 Bst. b
 ...
-22
-23
-24
-25
-
-SR 935.521
-SR 221.302
-SR 951.311. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 961.011. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-19
-
-221.302.3
 Art. 115
 ...
 Art. 116
@@ -1200,6 +1091,8 @@ Art. 116
 Art. 216a
 ...
 
-20
+18
 
-Ergänzungs- und Ausführungserlasse zum OR
+18
+
+SR 961.011. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
