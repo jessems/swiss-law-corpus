@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/151"
 title: "Radio- und Fernsehverordnung vom 9. März 2007 (RTVV)"
 short: "RTVV"
 lang: "de"
-version: "2007-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/151/20070801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-151-20070801-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/151/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-151-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Radio- und Fernsehverordnung
 784.401
 
 (RTVV)
-vom 9. März 2007 (Stand am 1. August 2007)
+vom 9. März 2007 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 24. März 20061 über Radio und Fernsehen
@@ -1807,16 +1807,16 @@ c.
 Bundesbehörden für den Empfang von Radio- und Fernsehprogrammen in
 Dienst- und Aufenthaltsräumen;
 
-d.
-
-diplomatische Vertretungen, ständige Missionen und konsularische Posten
-sowie internationale Organisationen, welche mit dem Bund ein Sitzabkommen abgeschlossen haben;
-
-e.
-
-das diplomatische, administrative, technische und Dienstpersonal der diplomatischen Vertretungen, ständigen Missionen und konsularischen Posten, das
-die schweizerische Staatsangehörigkeit nicht besitzt.
-
+d.9 diplomatische Missionen, ständige Missionen oder andere Vertretungen bei
+zwischenstaatlichen Organisationen, konsularische Posten sowie institutionelle Begünstigte nach Artikel 2 Absatz 1 Buchstaben a, b, i, j, k, l und m des
+Gaststaatgesetzes vom 22. Juni 200710, die ein Sitzabkommen mit dem Bundesrat geschlossen haben;
+e.11 das diplomatische Personal, das Verwaltungs- und technische Personal sowie
+das Dienstpersonal der diplomatischen Missionen, der ständigen Missionen
+oder anderen Vertretungen bei zwischenstaatlichen Organisationen und der
+durch Berufs-Konsularbeamte geführten konsularischen Posten, das im Besitz
+einer Legitimationskarte des Typs B, C, D, E, K rot, K blau, K violett oder O
+des Eidgenössischen Departements für auswärtige Angelegenheiten ist und
+das die schweizerische Staatsangehörigkeit nicht besitzt.
 Art. 64
 
 Befreiung von der Gebührenpflicht auf Gesuch hin
@@ -1826,11 +1826,33 @@ Befreiung von der Gebührenpflicht auf Gesuch hin
 
 schriftliches Gesuch hin befreit die Gebührenerhebungsstelle AHV- oder
 IV-Berechtigte von der Gebührenpflicht, die jährliche Leistungen nach Artikel 3
-Absatz 1 Buchstabe a des Bundesgesetzes vom 19. März 19659 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung erhalten und einen
+Absatz 1 Buchstabe a des Bundesgesetzes vom 19. März 196512 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung erhalten und einen
 rechtskräftigen Entscheid über den Anspruch auf Ergänzungsleistung einreichen.
+
 2 Wird das Gesuch gutgeheissen, so endet die Gebührenpflicht am letzten Tag des
 
 Monats, in dem das Gesuch um Gebührenbefreiung eingereicht worden ist.
+8
+9
+10
+11
+12
+
+26
+
+SR 832.112.31
+Fassung gemäss Anhang Ziff. 13 der Gaststaatverordnung vom 7. Dez. 2007 (SR 192.121).
+SR 192.12
+Fassung gemäss Anhang Ziff. 13 der Gaststaatverordnung vom 7. Dez. 2007 (SR 192.121).
+[AS 1965 537, 1971 32, 1972 2483 Ziff. III, 1974 1589 Ziff. II, 1978 391 Ziff. II 2, 1985
+2017, 1986 699, 1996 2466 Anhang Ziff. 4, 1997 2952, 2000 2687, 2002 701 Ziff. I 6 3371
+Anhang Ziff. 9 3453, 2003 3837 Anhang Ziff. 4, 2006 979 Art. 2 Ziff. 8. AS 2007 6055 Art.
+35]. Siehe heute das ELG vom 6. Okt. 2006 (SR 831.30).
+
+Radio- und Fernsehverordnung
+
+784.401
+
 3 Wer das Gesuch um Ergänzungsleistung bei der zuständigen Behörde einreicht,
 
 kann gleichzeitig bei der Gebührenerhebungsstelle ein Gesuch um Gebührenbefreiung stellen. Die Gebührenerhebungsstelle sistiert das Verfahren, bis der rechtskräftige
@@ -1839,20 +1861,7 @@ Entscheid über das Gesuch um Ergänzungsleistung vorliegt.
 
 Gebührenerhebungsstelle kontrolliert in regelmässigen Abständen, ob die
 Voraussetzungen für eine Gebührenbefreiung noch gegeben sind.
-
-8
-9
-
-26
-
-SR 832.112.31
-SR 831.30
-
-Radio- und Fernsehverordnung
-
 Art. 65
-
-784.401
 
 Gebührenerhebungsstelle
 (Art. 69 Abs. 1 RTVG)
@@ -1903,17 +1912,26 @@ Zugriff auf Daten
 
 Datenbearbeitung der Gebührenerhebungsstelle und die Aufsicht darüber
 richten sich nach den für Bundesorgane geltenden Bestimmungen des Bundesgesetzes
-vom 19. Juni 199210 über den Datenschutz.
+vom 19. Juni 199213 über den Datenschutz.
 
 2 Die Gebührenerhebungsstelle kann die im Rahmen von Artikel 65 Absatz 2 bear-
 
 beiteten Daten:
 a.
 
+13
+
 zum Zwecke des Einzugs von Urheberrechtsentschädigungen für den Empfang von Radio- und Fernsehprogrammen verwenden und den zugelassenen
 Verwertungsgesellschaften bekannt geben;
 
+SR 235.1
+
+27
+
+784.401
 b.
+
+Fernmeldeverkehr
 
 zum Zwecke der Erhebung von Benutzungsgebühren für den drahtlos-terrestrischen Empfang (Art. 71 RTVG) an die zuständige Stelle weitergeben.
 
@@ -1923,17 +1941,6 @@ Gebührenerhebungsstelle muss einer allfälligen Nachfolgerin die für die
 Gebührenerhebung notwendigen Daten unentgeltlich übergeben und rechtzeitig in
 elektronischer Form zugänglich machen. Sie ist insbesondere verpflichtet, der Nachfolgerin gegen angemessenes Entgelt die für die Weiterführung der übertragenen
 Aufgabe unerlässliche personelle und organisatorische Unterstützung zu leisten und
-
-10
-
-SR 235.1
-
-27
-
-784.401
-
-Fernmeldeverkehr
-
 die dafür benötigte technische Infrastruktur bereitzustellen. Die Höhe des Entgelts
 wird auf Verlangen vom Bundesamt festgesetzt.
 Art. 67
@@ -1973,7 +1980,14 @@ Kurzberichterstattung.
 3 Der Kurzbericht darf erst nach Beendigung des öffentlichen Ereignisses oder des in
 
 sich abgeschlossenen Teils des Ereignisses ausgestrahlt werden.
+
+28
+
+Radio- und Fernsehverordnung
+
 Art. 69
+
+784.401
 
 Direkter Zugang zum öffentlichen Ereignis
 (Art. 72 Abs. 3 Bst. a RTVG)
@@ -1984,12 +1998,6 @@ lichen Ereignis, so haben sie sich mindestens 48 Stunden vor Ereignisbeginn anzu
 24 Stunden vor Ereignisbeginn, ob die technischen und räumlichen Gegebenheiten
 den direkten Zugang erlauben. Falls nicht bereits vertragliche Abmachungen bestehen, räumen sie jenen Drittveranstaltern Vorrang ein, die eine möglichst umfassende
 Versorgung in der Schweiz gewährleisten.
-28
-
-Radio- und Fernsehverordnung
-
-784.401
-
 2 Der direkte Zugang von Drittveranstaltern darf die Durchführung des Ereignisses
 
 und die Ausübung der Exklusiv- und Erstverwertungsrechte nicht beeinträchtigen.
@@ -2025,6 +2033,12 @@ zeitversetzte Teil- oder Gesamtberichterstattung ist ausreichend, falls dies im 
 abgeschlossen hat, den freien Zugang nicht garantieren, so hat er das Übertragungssignal einem oder mehreren andern Programmveranstaltern zu angemessenen
 Bedingungen zu überlassen.
 
+29
+
+784.401
+
+Fernmeldeverkehr
+
 2. Kapitel:
 Förderung von Aus- und Weiterbildung sowie Medienforschung
 Art. 72
@@ -2036,13 +2050,7 @@ Das Bundesamt fördert die Aus- und Weiterbildung von Programmschaffenden in
 erster Linie durch mehrjährige Leistungsvereinbarungen mit Institutionen, welche
 kontinuierlich ein bedeutendes Aus- und Weiterbildungsangebot im Bereich des
 Informationsjournalismus für Radio und Fernsehen führen.
-
-29
-
-784.401
 Art. 73
-
-Fernmeldeverkehr
 
 Medienforschung
 (Art. 77 RTVG)
@@ -2077,11 +2085,17 @@ Unternehmen unterliegen der Auskunftspflicht nach Artikel 17 Absatz 1 RTVG.
 wichtigsten Ergebnisse umfassen mindestens:
 a.
 
+30
+
 die Möglichkeiten zum Empfang von Radio- und Fernsehprogrammen und
 den Gebrauch dieser Möglichkeiten durch die in der Schweiz wohnhafte
 Bevölkerung;
 
+Radio- und Fernsehverordnung
+
 b.
+
+784.401
 
 die Nutzung der konzessionierten und anderer Radio- und Fernsehprogramme, die in der Schweiz zu empfangen sind. Die Nutzungsdaten sind
 auszudrücken in Reichweite, Nutzungsdauer und Marktanteil. Die Aufschlüsselung der Nutzungsdaten nach Wochentagen, Programmgruppen
@@ -2092,8 +2106,6 @@ Versorgungsräume auszuweisen.
 3 Das Departement regelt die Einzelheiten.
 4 Das Reglement der Stiftung muss festlegen, welche Daten:
 
-30
-
 a.
 
 nach Artikel 78 Absatz 2 RTVG als hinreichend für Programmveranstalter
@@ -2103,10 +2115,6 @@ b.
 
 nach Artikel 79 Absatz 2 RTVG als grundlegende Nutzungsdaten gelten und
 zu kostendeckenden Preisen abgegeben werden müssen.
-
-Radio- und Fernsehverordnung
-
-784.401
 
 6. Titel: Unabhängige Beschwerdeinstanz für Radio und Fernsehen
 Art. 75
@@ -2138,6 +2146,12 @@ Zeitaufwand in Rechnung.
 
 3 Es gilt ein Stundenansatz von 200 Franken.
 
+31
+
+784.401
+
+Fernmeldeverkehr
+
 7. Titel: Verwaltungsgebühren
 Art. 78
 
@@ -2165,13 +2179,7 @@ verursacht, der die blosse Erfassung übersteigt.
 
 Anfrage einen ausserordentlichen Aufwand verursacht. Das Bundesamt unterrichtet
 die gebührenpflichtige Person vorgängig über die voraussichtliche Gebühr.
-
-31
-
-784.401
 Art. 79
-
-Fernmeldeverkehr
 
 Reduktion der Verwaltungsgebühr
 (Art. 100 RTVG)
@@ -2199,14 +2207,24 @@ Anwendbarkeit der Allgemeinen Gebührenverordnung
 (Art. 100 RTVG)
 
 Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom
-8. September 200411.
+8. September 200414.
+
+14
+
+32
+
+SR 172.041.1
+
+Radio- und Fernsehverordnung
+
+784.401
 
 8. Titel: Schlussbestimmungen
 Art. 81
 
 Aufhebung bisherigen Rechts
 
-Die Radio- und Fernsehverordnung vom 6. Oktober 199712 wird aufgehoben.
+Die Radio- und Fernsehverordnung vom 6. Oktober 199715 wird aufgehoben.
 Art. 82
 
 Übergangsbestimmungen
@@ -2221,19 +2239,18 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. April 2007 in Kraft.
 
-11
-12
+15
 
-32
-
-SR 172.041.1
 [AS 1997 2903, 1999 1845, 2001 1680, 2002 1915 Art. 20 3482, 2003 4789, 2004 4531,
 2006 959 4395]
 
-Radio- und Fernsehverordnung
+33
 
 784.401
-Anhang 113
+
+Fernmeldeverkehr
+
+Anhang 116
 (Art. 38 Bst. a)
 
 Radioveranstalter mit Leistungsauftrag; Versorgungsgebiete
@@ -2293,18 +2310,18 @@ der objektiven Beurteilung) gemessen. Die OBB-Messungen erfolgen für den mobile
 der Messungen fest. Es unterteilt die Empfangsqualität in fünf Stufen: sehr gut, gut,
 genügend, schlecht und sehr schlecht.
 
-13
+16
+
+34
 
 Eingefügt durch Ziff. II Abs. 1 der V vom 4. Juli 2007 (AS 2007 3555).
 
-33
-
-784.401
+Radio- und Fernsehverordnung
 
 3
 3.1
 
-Fernmeldeverkehr
+784.401
 
 Allgemeine Planungsgrundsätze
 Allgemeines
@@ -2317,7 +2334,7 @@ UKW-Spektrums erschweren.
 2 Das BAKOM legt die Versorgungsplanung auf einen befriedigenden Empfang der
 
 konzessionierten Radioprogramme mittels Empfangsgeräten der mittleren bis günstigen Preiskategorie aus. Ein befriedigender Empfang mit portablen Geräten der
-untersten Preiskategorie ist nichtzu gewährleisten.
+untersten Preiskategorie ist nicht zu gewährleisten.
 3 Als Grundlage für seine Frequenzplanung geht das BAKOM aus von einem maximalen Frequenzhub von +/– 75 kHz bei einem maximalen Hubanteil von 10 Prozent
 im Bereich zwischen +/– 75 kHz und +/– 85 kHz sowie einer Modulationsleistung
 (Multiplexleistung) von maximal + 3 dBr. Es legt die Einzelheiten des Messverfahrens in einer Richtlinie fest.
@@ -2340,9 +2357,10 @@ grammes der SRG in rätoromanischer Sprache wird nach Massgabe der frequenztechn
 mobilen Empfang der sprachregionalen Programme in der Regel in guter oder genügender Qualität.
 
 3.3
-1 In
 
 Radioprogramme lokaler oder regionaler Veranstalter
+
+1 In
 
 der Kernzone eines lokalen oder regionalen Versorgungsgebietes wird der
 stationäre, portable und mobile Empfang in der Regel in guter oder genügender
@@ -2350,11 +2368,11 @@ Qualität gewährleistet. Im gesamten lokalen oder regionalen Versorgungsgebiet 
 möglichst flächendeckend eine genügende Versorgungs- und Empfangsqualität zu
 gewährleisten.
 
-34
-
-Radio- und Fernsehverordnung
+35
 
 784.401
+
+Fernmeldeverkehr
 
 2 Das
 
@@ -2406,13 +2424,13 @@ Veranstaltungen von kurzer Dauer
 Für die Verbreitung von Veranstaltungen von kurzer Dauer werden keine
 UKW-Frequenzen ausgeschieden.
 
-35
+36
 
-784.401
+Radio- und Fernsehverordnung
 
 4
 
-Fernmeldeverkehr
+784.401
 
 Versorgungsgebiete für die Verbreitung im UKW-Band
 
@@ -2483,11 +2501,11 @@ Kernzone:
 Rhonetal von Fiesch bis Salgesch; Gemeinden Stalden,
 Zermatt, Saas-Fee und Leukerbad
 
-36
-
-Radio- und Fernsehverordnung
+37
 
 784.401
+
+Fernmeldeverkehr
 
 6.
 
@@ -2551,13 +2569,13 @@ Kernzone:
 Agglomeration Freiburg; Gemeinden Murten und
 Kerzers; Autobahn A1 Murten – Bern-Brünnen, Autobahn A12 Freiburg – Thörishaus
 
-37
+38
 
-784.401
+Radio- und Fernsehverordnung
 
 9.
 
-Fernmeldeverkehr
+784.401
 
 Region Biel
 Veranstalter:
@@ -2616,11 +2634,11 @@ Gstaad, Schönried, Zweisimmen, Lenk, Adelboden,
 Frutigen, Kandersteg, Lauterbrunnen, Wengen, Mürren,
 Grindelwald und Meiringen
 
-38
-
-Radio- und Fernsehverordnung
+39
 
 784.401
+
+Fernmeldeverkehr
 
 13.
 
@@ -2677,11 +2695,11 @@ der Linie Trimbach – Rothrist); Gemeinden im Limmattal
 von Neuenhof bis Spreitenbach; Autobahn A3 von der
 Verzweigung Birrfeld bis Stein AG
 
-39
+40
+
+Radio- und Fernsehverordnung
 
 784.401
-
-Fernmeldeverkehr
 
 16.
 
@@ -2747,11 +2765,11 @@ Autobahn A2 Dagmersellen – Altdorf; Strecken Brunnen
 – Altdorf, Hergiswil – Brünigpass, Stans – Sarnen, Stans
 – Engelberg
 
-40
-
-Radio- und Fernsehverordnung
+41
 
 784.401
+
+Fernmeldeverkehr
 
 20.
 
@@ -2819,13 +2837,13 @@ Winterthur, Rapperswil-Jona und Glarus, Autobahn
 A3/A53 Wollerau – Tuggen – Ziegelbrücke, Strecke
 Ziegelbrücke – Linthal
 
-41
+42
 
-784.401
+Radio- und Fernsehverordnung
 
 24.
 
-Fernmeldeverkehr
+784.401
 
 Region Zürich
 Veranstalter:
@@ -2888,11 +2906,11 @@ Kernzone:
 Agglomeration Schaffhausen; Bezirk Diessenhofen;
 Strecke Rheinklingen – Eschenz; Autobahn A4 Schaffhausen – Winterthur-Wülflingen
 
-42
-
-Radio- und Fernsehverordnung
+43
 
 784.401
+
+Fernmeldeverkehr
 
 28.
 
@@ -2953,11 +2971,11 @@ Wahlkreise Sarganserland, Werdenberg und Rheintal;
 Strecke St. Gallen – Appenzell; Gemeinden am linken
 Ufer des Walensees
 
-43
+44
+
+Radio- und Fernsehverordnung
 
 784.401
-
-Fernmeldeverkehr
 
 31.
 
@@ -3023,14 +3041,13 @@ Versorgungsgebiet: Sottoceneri; Agglomerationen Locarno und Bellinzona;
 Autobahn A2 Airolo – Bellinzona
 Kernzone:
 Agglomerationen Lugano und Chiasso-Mendrisio; Autobahn A2 Monte Ceneri – Chiasso
-
-44
+45
 
 784.401
 
-Radio- und Fernsehverordnung
+Fernmeldeverkehr
 
-Anhang 214
+Anhang 217
 (Art. 38 Bst. b)
 
 Regionale Fernsehveranstalter mit Gebührenanteil;
@@ -3081,15 +3098,15 @@ und kulturellen Besonderheiten dieses Gebietes bezieht.
 Dieses Programm ist im entsprechenden Kanton zu
 produzieren.
 
-14
+17
+
+46
 
 Eingefügt durch Ziff. II Abs. 1 der V vom 4. Juli 2007 (AS 2007 3555).
 
-45
+Radio- und Fernsehverordnung
 
 784.401
-
-Fernmeldeverkehr
 
 3.
 
@@ -3152,11 +3169,11 @@ Versorgungsgebiet: Kantone Luzern, Zug, Ob- und Nidwalden, Schwyz und
 Uri; Bezirke Zofingen, Kulm, Muri (AG) und Affoltern
 (ZH)
 
-46
-
-Radio- und Fernsehverordnung
+47
 
 784.401
+
+Fernmeldeverkehr
 
 10.
 
@@ -3198,13 +3215,12 @@ Versorgungsgebiet: Kanton Tessin; Bezirk Moesa (GR)
 Verbreitung:
 über Leitungen und drahtlos-terrestrisch
 
-47
+48
+
+Radio- und Fernsehverordnung
 
 784.401
-
-Fernmeldeverkehr
-
-Anhang 315
+Anhang 318
 (Art. 52 Abs. 2)
 
 Liste der über Leitungen zu verbreitenden
@@ -3241,10 +3257,16 @@ Rai Uno
 In der Sprache der jeweiligen Sprachregion:
 –
 
-15
-
-48
+18
 
 Euronews
 
 Ursprünglich Anhang.
+
+49
+
+784.401
+
+50
+
+Fernmeldeverkehr
