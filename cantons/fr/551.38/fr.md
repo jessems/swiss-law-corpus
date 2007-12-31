@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "551.38"
 title: "Verordnung über die Arbeitsmarktzulage für die Polizeibeamtinnen und -beamten"
 lang: "fr"
-version: "2003-02-01"
-source: "https://www.lexfind.ch/tolv/25254/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/25257/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5607"
 format: "pdf"
 ---
@@ -47,15 +47,20 @@ Arrête :
 551.38
 Art. 1
 1 Une prestation liée au marché du travail d’un montant de 200 francs par
+
 mois (2600 francs par année, compte tenu du treizième salaire) est versée
 aux agents et agentes de police.
-2 Le versement de cette prestation est limité à une durée maximale de cinq
-ans à compter du 1er janvier 2003.
+2 Le versement de cette prestation est limité à une durée de deux ans à
+compter du 1er janvier 2008. Toutefois, cette durée peut être prolongée tant
+que les mesures visant à améliorer l’attrait de la fonction de policier n’ont
+pas produit leurs effets.
 3 La prestation peut être augmentée, réduite ou supprimée avant cette date
 si les conditions d’octroi initiales se sont notablement modifiées ou ne sont
 plus réunies.
 Art. 2
-1 La prestation est soumise au renchérissement ainsi qu’aux cotisations
+1
+
+La prestation est soumise au renchérissement ainsi qu’aux cotisations
 légales aux assurances sociales, notamment à la Caisse de prévoyance du
 personnel de l’Etat et au fonds pré-AVS.
 2 La prestation n’est pas prise en compte pour le paiement des heures
