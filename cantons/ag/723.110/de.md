@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "723.110"
 title: "Dekret über die Grundbuchvermessung"
 lang: "de"
-version: "2007-06-25"
-source: "https://www.lexfind.ch/tolv/1392/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/1393/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/509"
 format: "pdf"
 ---
@@ -453,9 +453,8 @@ Naturereignisses notwendig werden, sind nach Abzug des Bundesbeitrages zu übern
 a) für die Triangulation vom Kanton;
 b) 6) für die Übersichtspläne zu zwei Dritteln vom Kanton und zu einem
 Drittel gemäss § 32 Abs. 1 von den Grundeigentümern;
-c) 7) für die Parzellarvermessung zu 64 % vom Kanton sowie zu 36 % von
-den Grundeigentümern, wobei der auf die Grundeigentümer entfallende Anteil je zur Hälfte nach der Fläche und der Steuerschatzung
-1) Fassung gemäss Verordnung vom 17. Juni 1980, in Kraft seit 1. Januar 1981
+c) 7) für die Parzellarvermessung zu 70 % vom Kanton sowie zu 30 % von
+den Grundeigentümern, wobei der auf die Grundeigentümer entfal1) Fassung gemäss Verordnung vom 17. Juni 1980, in Kraft seit 1. Januar 1981
 
 (AGS Bd. 10 S. 283).
 2) Fassung gemäss Verordnung vom 17. Juni 1980, in Kraft seit 1. Januar 1981
@@ -474,9 +473,10 @@ den Grundeigentümern, wobei der auf die Grundeigentümer entfallende Anteil je 
 
 und Gemeinden (DAT II) vom 20. Mai 2003, in Kraft seit 1. Januar 2004 (AGS
 2003 S. 297).
-7) Fassung gemäss Ziff. 1 des Dekrets II zur Aufgabenteilung zwischen Kanton
-und Gemeinden (DAT II) vom 20. Mai 2003, in Kraft seit 1. Januar 2004 (AGS
-2003 S. 297).
+7) Fassung gemäss Ziff. 3. des Dekrets zur Umsetzung der Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen im
+Kanton Aargau (NFA-Dekret Aargau, NFAD) vom 26. Juni 2007, in Kraft seit
+1. Januar 2008 (AGS 2007 S. 343).
 
 10
 
@@ -486,6 +486,7 @@ d)
 
 723.110
 
+lende Anteil je zur Hälfte nach der Fläche und der Steuerschatzung
 der Liegenschaften auf die einzelnen Grundeigentümer zu verteilen
 ist;
 für die Vermarkung von den Grundeigentümern.
@@ -511,7 +512,8 @@ d) für die Vermarkung von den Grundeigentümern.
 Die Kosten der Erneuerung werden nach Abzug des Bundesbeitrages
 übernommen:
 a) für die Triangulation vom Kanton;
-b) 5) für die Übersichtspläne vom Kanton;
+b) 1) für die Übersichtspläne vom Kanton;
+
 1) Fassung gemäss Verordnung vom 17. Juni 1980, in Kraft seit 1. Januar 1981
 
 (AGS Bd. 10 S. 283).
@@ -524,9 +526,6 @@ und Gemeinden (DAT II) vom 20. Mai 2003, in Kraft seit 1. Januar 2004 (AGS
 2003 S. 297).
 4) Fassung gemäss Verordnung vom 17. Juni 1980, in Kraft seit 1. Januar 1981
 (AGS Bd. 10 S. 283).
-5) Fassung gemäss Ziff. 1 des Dekrets II zur Aufgabenteilung zwischen Kanton
-und Gemeinden (DAT II) vom 20. Mai 2003, in Kraft seit 1. Januar 2004 (AGS
-2003 S. 297).
 
 11
 
@@ -534,10 +533,10 @@ und Gemeinden (DAT II) vom 20. Mai 2003, in Kraft seit 1. Januar 2004 (AGS
 
 D Grundbuchvermessung
 
-c) 1) für die Parzellarvermessung zu 64 % vom Kanton und zu 36 %
+c) 2) für die Parzellarvermessung zu 70 % vom Kanton und zu 30 %
 gemäss § 32 Abs. 1 von den Grundeigentümern;
 d) für die Vermarkung von den Grundeigentümern.
-§ 32 2)
+§ 32 3)
 1
 Die von den Grundeigentümern bzw. Unternehmen zu tragenden Kosten
 gemäss § 29 lit. b, § 30 lit. b und § 31 lit. c werden durch einen Zuschlag
@@ -546,7 +545,7 @@ Parzellarvermessung gemäss § 30 lit. c Ziff. 2 und 4 und § 30 lit. d
 gedeckt.
 2
 Der Grosse Rat legt die Höhe des Zuschlages mit dem Voranschlag fest.
-§ 33 3)
+§ 33 4)
 Das Vermessungsamt entscheidet über die Kostenverteilung gemäss § 29
 lit. c und d, der Nachführungsgeometer über jene gemäss § 30 lit. c und d.
 2
@@ -554,8 +553,8 @@ Gegen die Kostenverfügung des Vermessungsamts und des Nachführungsgeometers ka
 zuständigen Departement Beschwerde geführt werden.
 1
 
-§ 34 4)
-§ 35 5)
+§ 34 5)
+§ 35 6)
 Die Aufwendungen des Staates zur Unterbringung der Nachführungsgeometer werden durch einen Abzug bei den Guthaben der Nachführungsgeometer abgegolten, der alle zwei Jahre auf Grund der Kosten
 durch das zuständige Departement festgelegt wird.
 
@@ -563,14 +562,18 @@ durch das zuständige Departement festgelegt wird.
 
 und Gemeinden (DAT II) vom 20. Mai 2003, in Kraft seit 1. Januar 2004 (AGS
 2003 S. 297).
-2) Fassung gemäss Verordnung vom 17. Juni 1980, in Kraft seit 1. Januar 1981
+2) Fassung gemäss Ziff. 3. des Dekrets zur Umsetzung der Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen im
+Kanton Aargau (NFA-Dekret Aargau, NFAD) vom 26. Juni 2007, in Kraft seit
+1. Januar 2008 (AGS 2007 S. 343).
+3) Fassung gemäss Verordnung vom 17. Juni 1980, in Kraft seit 1. Januar 1981
 (AGS Bd. 10 S. 283).
-3) Fassung gemäss Ziff. 1 des Dekrets II zur Aufgabenteilung zwischen Kanton
+4) Fassung gemäss Ziff. 1 des Dekrets II zur Aufgabenteilung zwischen Kanton
 und Gemeinden (DAT II) vom 20. Mai 2003, in Kraft seit 1. Januar 2004 (AGS
 2003 S. 297).
-4) Aufgehoben durch Verordnung vom 17. Juni 1980, in Kraft seit 1. Januar 1981
+5) Aufgehoben durch Verordnung vom 17. Juni 1980, in Kraft seit 1. Januar 1981
 (AGS Bd. 10 S. 283).
-5) Eingefügt durch Verordnung vom 17. Juni 1980, in Kraft seit 1. Januar 1981
+6) Eingefügt durch Verordnung vom 17. Juni 1980, in Kraft seit 1. Januar 1981
 (AGS Bd. 10 S. 283).
 
 12
