@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "943.521"
 title: "Verordnung zum Bundesgesetz über explosionsgefährliche Stoffe"
 lang: "de"
-version: "2005-03-01"
-source: "https://www.lexfind.ch/tolv/99395/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/99400/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19448"
 format: "pdf"
 ---
@@ -38,11 +38,12 @@ Gesuch
 
 für Sprengmittel, eines Erwerbsscheins für pyrotechnische Gegenstände (Art. 12 SprstG und Art. 45 und
 47 SprstV) oder einer Ausnahmebewilligung (Art. 15 Abs. 5 SprstG [SR 941.41]) sind auf dem dafür
-vorgesehenen Formular bei der zuständigen Gemeindepolizeibehörde am Ort der geschäftlichen
-Niederlassung (juristische Personen) oder der Wohnsitzgemeinde (natürliche Personen) einzureichen.
-2 Die Gemeindepolizeibehörde nimmt eine erste Prüfung der Gesuche vor und leitet diese zum Entscheid
+vorgesehenen Formular bei der zuständigen Gemeindebehörde [Fassung vom 17. 10. 2007] am Ort der
+geschäftlichen Niederlassung (juristische Personen) oder der Wohnsitzgemeinde (natürliche Personen)
+einzureichen.
+2 Die zuständige Gemeindebehörde [Fassung vom 17. 10. 2007] nimmt eine erste Prüfung der Gesuche
 
-an die Kantonspolizei weiter.
+vor und leitet diese zum Entscheid an die Kantonspolizei weiter.
 3 Gesuche um Erlangung eines Erwebsscheins für Sprengmittel können bei der Kantonspolizei auch
 
 direkt eingereicht werden.
@@ -54,8 +55,8 @@ verbieten.
 3. Sprengausweise
 Art. 5
 Die Zuverlässigkeitsbescheinigung über Bewerberinnen und Bewerber von Sprengausweisen gemäss
-Artikel 55 SprstV [SR 941.411] stellt die zuständige Gemeindepolizeibehörde des Wohnorts aus und leitet
-diese zur weiteren Bearbeitung der Kantonspolizei weiter.
+Artikel 55 SprstV [SR 941.411] stellt die zuständige Gemeindebehörde [Fassung vom 17. 10. 2007] des
+Wohnorts aus und leitet diese zur weiteren Bearbeitung der Kantonspolizei weiter.
 4. Verfahren
 
 Art. 6
@@ -97,3 +98,6 @@ Der Staatsschreiber: Nuspliger
 Anhang
 15.12.2004 V
 BAG 05–8, in Kraft am 1. 3. 2005
+Änderungen
+17.10.2007 V
+Polizeiverordnung, BAG 07–107 (Art. 17), in Kraft am 1. 1. 2008
