@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4324_4324_4324"
 title: "Ordonnance du 30 août 1995 sur la taxe d'exemption de l'obligation de servir (OTEO)"
 short: "OTEO"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4324_4324_4324/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4324_4324_4324-20070101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4324_4324_4324/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4324_4324_4324-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la taxe d’exemption de l’obligation de servir
 661.1
 
 (OTEO)1
-du 30 août 1995 (Etat le 5 décembre 2006)
+du 30 août 1995 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 23, al. 2, 24, al. 3, 35, al. 2, et 47, al. 1 et 3, de la loi fédérale
@@ -49,7 +49,8 @@ le service militaire ou le service civil5
 1 Une atteinte est portée à la santé par le service militaire ou le service civil (art. 4,
 
 al. 1, let. b, de la loi) lorsque l’homme astreint à l’obligation de servir n’est plus apte
-au service par suite d’une affection ou d’un danger de rechute, causé ou aggravé entièrement ou en partie par le service militaire ou le service civil.
+au service par suite d’une affection ou d’un danger de rechute, causé ou aggravé
+entièrement ou en partie par le service militaire ou le service civil.
 2 Celui qui est dispensé en raison d’une atteinte portée à la santé par le service mili-
 
 taire ou le service civil n’est exonéré de la taxe que pour la durée de sa dispense.
@@ -73,7 +74,7 @@ modification dans tout le présent texte.
 
 661.1
 
-Taxe d'exemption de l'obligation de servir
+Taxe d’exemption de l’obligation de servir
 
 Personnel militaire
 
@@ -100,9 +101,11 @@ Art. 59
 
 Militaires non incorporés
 
-Les militaires qui, selon l’art. 60, al. 1, LAAM10 et l’art. 3 de l’ordonnance sur
-l’organisation de l’armée11, ne sont pas incorporés dans une formation, sont assujettis à la taxe pour les années durant lesquelles ils n’effectuent pas le service militaire
-que les hommes astreints aux obligations militaires de même grade, de même fonction et de même âge doivent accomplir.
+Les militaires qui, selon l’art. 60, al. 1, LAAM10 et l’art. 3 de l’ordonnance du
+26 novembre 2003 sur l’organisation de l’armée11, ne sont pas incorporés dans une
+formation, sont assujettis à la taxe pour les années durant lesquelles ils n’effectuent
+pas le service militaire que les hommes astreints aux obligations militaires de même
+grade, de même fonction et de même âge doivent accomplir.
 Art. 5a12
 
 Prise en compte des services accomplis dans la protection civile
@@ -215,7 +218,7 @@ RS 642.11
 661.1
 Art. 12
 
-Taxe d'exemption de l'obligation de servir
+Taxe d’exemption de l’obligation de servir
 
 Tâches et attributions de l’autorité de surveillance
 
@@ -269,7 +272,7 @@ avant de partir à l’étranger. L’al. 3 est réservé.
 
 4
 
-Nouvelle teneur selon le ch. II 48 de l'O du 8 nov. 2006 portant adaptation d'ordonnances
+Nouvelle teneur selon le ch. II 48 de l’O du 8 nov. 2006 portant adaptation d’ordonnances
 du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
 1er janv. 2007 (RO 2006 4705).
 
@@ -337,7 +340,7 @@ d’assujettissement 2004 (ch. II de ladite modification).
 
 661.1
 
-Taxe d'exemption de l'obligation de servir
+Taxe d’exemption de l’obligation de servir
 
 5 Les fiches qui sont retirées du registre sont conservées à part pendant au moins dix
 
@@ -419,9 +422,9 @@ Requêtes
 
 1 Toute requête doit être signée de la main de son auteur, contenir des conclusions
 
-précises, et indiquer les faits servant à les motiver. Les moyens de preuve seront désignés dans le mémoire et, si possible, joints à l’envoi. Les requêtes qui ne satisfont
-pas à ces exigences seront retournées à l’expéditeur auquel il sera imparti un bref
-délai pour les amender.
+précises, et indiquer les faits servant à les motiver. Les moyens de preuve seront
+désignés dans le mémoire et, si possible, joints à l’envoi. Les requêtes qui ne satisfont pas à ces exigences seront retournées à l’expéditeur auquel il sera imparti un
+bref délai pour les amender.
 2 En même temps, le requérant sera avisé que, après expiration du délai imparti,
 
 l’autorité statuera en se fondant sur les pièces du dossier ou que, si les conclusions,
@@ -467,7 +470,7 @@ partie en fait la demande avant qu’il n’expire.
 661.1
 Art. 25
 
-Taxe d'exemption de l'obligation de servir
+Taxe d’exemption de l’obligation de servir
 
 Conséquences de l’inobservation d’un délai
 
@@ -591,7 +594,7 @@ RS 172.021
 
 661.1
 
-Taxe d'exemption de l'obligation de servir
+Taxe d’exemption de l’obligation de servir
 
 Section 5
 
@@ -709,15 +712,15 @@ pouvant raisonnablement être exigée de lui.
 
 25
 
-Abrogé par le ch. II 48 de l'O du 8 nov. 2006 portant adaptation d'ordonnances du Conseil
-fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
+Abrogé par le ch. II 48 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du
+Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
 (RO 2006 4705).
 
 11
 
 661.1
 
-Taxe d'exemption de l'obligation de servir
+Taxe d’exemption de l’obligation de servir
 
 3 La révision des arrêts du Tribunal fédéral est régie exclusivement par les art. 136 et
 
@@ -775,7 +778,8 @@ ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch.
 894 art. 40 ch. 3 1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988
 annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1,
 2004 1985 annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7, 2006 2003
-ch. III. RO 2006 1205 art. 131 al. 1]. Voir actuellement la loi du 17 juin 2005 sur le Tribunal fédéral (RS 173.110).
+ch. III. RO 2006 1205 art. 131 al. 1]. Voir actuellement la loi du 17 juin 2005 sur le
+Tribunal fédéral (RS 173.110).
 
 661.1
 
@@ -852,7 +856,7 @@ RS 281.1
 
 661.1
 
-Taxe d'exemption de l'obligation de servir
+Taxe d’exemption de l’obligation de servir
 
 c.
 
@@ -894,9 +898,7 @@ autorité désignée par le canton.
 
 ties ou des assurances de cautionnement. L’autorité qui a demandé des sûretés juge
 si la garantie offerte ou fournie est suffisante et quand les sûretés doivent être libérées.
-3 La décision rendue à cet effet peut être déférée au Tribunal fédéral par la voie du
-
-recours de droit administratif.
+3 ...29
 4 Si le séquestre a été opéré pour une taxe non encore fixée par une décision passée
 
 en force, l’autorité doit requérir la poursuite dans les dix jours après que la taxation
@@ -909,27 +911,32 @@ Sursis et remise
 
 pour autoriser l’assujetti à s’acquitter de la taxe par acomptes.
 2 L’autorité cantonale compétente statue sur les demandes en remise.
-3 Les dispositions relatives aux droits et aux devoirs dans la procédure de taxation
 
-sont applicables par analogie.
+29
 
 14
+
+Abrogé par le ch. IV 15 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
 661.1
 
 Ordonnance
 
+3 Les dispositions relatives aux droits et aux devoirs dans la procédure de taxation
+
+sont applicables par analogie.
 4 Le sursis doit être révoqué lorsque les conditions auxquelles il a été accordé ne
 
 sont plus remplies.
 Art. 53
 
-Attestation et transmission des taxes29
+Attestation et transmission des taxes30
 
 1 L’administration cantonale de la taxe d’exemption de l’obligation de servir a pour
 
 responsabilité d’attester le paiement de la taxe, des amendes, des émoluments et des
-frais.30
+frais.31
 2 L’autorité qui a encaissé des taxes pour le compte de l’autorité de recouvrement les
 
 lui transmet sans délai.
@@ -946,19 +953,19 @@ imputé.
 
 accorder le remboursement, même s’il n’a pas été demandé, dès que l’existence du
 droit au remboursement est parvenue à sa connaissance. Le remboursement automatique a lieu sur la base des avis du système de gestion du personnel de l’armée
-(PISA) et du système d’information du service civil (ZIVI).31
-3 ...32
+(PISA) et du système d’information du service civil (ZIVI).32
+3 ...33
 4 Si des taxes payées en monnaie étrangère doivent être remboursées aux hommes
 
 qui sont de nouveau annoncés en Suisse selon les prescriptions militaires ou du service civil, c’est le montant en monnaie suisse crédité au canton compétent à l’époque
 du paiement qui est remboursé.
 
-29
 30
-
 31
 
 32
+
+33
 
 Nouvelle teneur selon le ch. I de l’O du 3 sept. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 3715).
@@ -974,7 +981,7 @@ Abrogé par le ch. I de l’O du 3 sept. 2003, avec effet au 1er janv. 2004 (RO 
 
 661.1
 
-Taxe d'exemption de l'obligation de servir
+Taxe d’exemption de l’obligation de servir
 
 Section 8
 
@@ -995,7 +1002,7 @@ renvoi devant l’autorité chargée de la poursuite pénale ne peut avoir lieu.
 
 pays auxquels un mandat de comparution ne peut être notifié ou qui n’y donnent pas
 suite puissent être aussi poursuivis et jugés. A défaut de prescriptions à cet effet, les
-art. 32 et 148 de la loi fédérale du 15 juin 1934 sur la procédure pénale33 sont applicables par analogie.
+art. 32 et 148 de la loi fédérale du 15 juin 1934 sur la procédure pénale34 sont applicables par analogie.
 Art. 56
 
 Recouvrement des amendes
@@ -1007,7 +1014,7 @@ Section 9
 
 Décompte avec la Confédération
 
-Art. 5734
+Art. 5735
 1 Chaque canton remet à l’Administration fédérale des contributions un relevé des
 
 comptes de l’année civile écoulée, jusqu’au 10 janvier inclus de l’année en cours, à
@@ -1019,8 +1026,8 @@ l’adresse des destinataires ainsi que le motif et le montant du remboursement.
 ments pour les frais qu’il a supportés ainsi que de toutes les recettes provenant
 d’amendes.
 
-33
 34
+35
 
 16
 
@@ -1041,7 +1048,7 @@ Art. 58
 
 Abrogation du droit en vigueur
 
-Le règlement du 20 décembre 197135 sur la taxe d’exemption du service militaire est
+Le règlement du 20 décembre 197136 sur la taxe d’exemption du service militaire est
 abrogé.
 Art. 59
 
@@ -1050,7 +1057,7 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er janvier 1996; elle est applicable, pour
 la première fois, à l’année d’assujettissement 1995.
 
-35
+36
 
 [RO 1972 6, 1979 1740, 1983 1649, 1992 1337]
 
@@ -1060,4 +1067,4 @@ la première fois, à l’année d’assujettissement 1995.
 
 18
 
-Taxe d'exemption de l'obligation de servir
+Taxe d’exemption de l’obligation de servir
