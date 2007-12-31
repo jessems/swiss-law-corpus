@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457"
 title: "Bundesgesetz vom 21. Juni 1932 über die gebrannten Wasser (Alkoholgesetz, AlkG)"
 short: "AlkG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/48/425_437_457/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-48-425_437_457-20070101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/48/425_437_457/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-48-425_437_457-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 680
 
 (Alkoholgesetz)
-vom 21. Juni 1932 (Stand am 13. Juni 2006)
+vom 21. Juni 1932 (Stand am 1. Januar 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 32bis der Bundesverfassung1,2
@@ -1939,15 +1939,6 @@ Verantwortlichkeit dieser Organe sowie die Entschädigung für ihren
 Mühewalt festsetzen. Die Kosten trägt die Eidgenössische Alkoholverwaltung.
 7 ...127
 
-Art. 72128
-
-3. ...
-
-Art. 73
-4. Mitwirkung
-anderer
-Behörden
-
 122
 123
 124
@@ -1955,14 +1946,8 @@ Behörden
 126
 
 127
-128
 
 30
-
-1 Der Bundesrat kann mit der Durchführung bestimmter Aufgaben
-
-auch andere Verwaltungsabteilungen des Bundes sowie die Behörden
-der Kantone und Gemeinden beauftragen. Er setzt die Kostenbeiträge
 
 Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
 (AS 1997 379 389; BBl 1996 I 369).
@@ -1976,22 +1961,32 @@ Aufgehoben durch Ziff. III Abs. 2 Bst. a des BG vom 21. Dez. 1966 über die Änd
 des Postverkehrsgesetzes vom 2. Okt. 1924 (AS 1967 1485 am Schluss, SchlB Änd. vom
 21. Dez. 1966).
 Aufgehoben durch Ziff. I des BG vom 4. Okt. 1996 (AS 1997 379; BBl 1996 I 369).
-Aufgehoben durch Ziff. I des BG vom 4. Okt. 1996 (AS 1997 379; BBl 1996 I 369).
 
 680
 
 Alkoholgesetz
 
+Art. 72128
+3. ...
+
+Art. 73
+4. Mitwirkung
+anderer
+Behörden
+
+1 Der Bundesrat kann mit der Durchführung bestimmter Aufgaben
+
+auch andere Verwaltungsabteilungen des Bundes sowie die Behörden
+der Kantone und Gemeinden beauftragen. Er setzt die Kostenbeiträge
 fest, welche die Eidgenössische Alkoholverwaltung dafür zu leisten
-hat. Sind Behörden der Kantone und Gemeinden beauftragt, so können
-die Beiträge nach der Finanzkraft der Kantone abgestuft werden.129
+hat. ...129.130
 2 Überdies haben die Amtsstellen des Bundes, der Kantone, Bezirke,
 
 Kreise und Gemeinden im Rahmen ihres Wirkungskreises die Eidgenössische Alkoholverwaltung bei der Durchführung ihrer Aufgaben
 zu unterstützen. Insbesondere haben sie Widerhandlungen, die ihnen
 amtlich zur Kenntnis gelangen, der Eidgenössischen Alkoholverwaltung anzuzeigen und dieser bei der Feststellung des Tatbestandes und
 der Verfolgung des Täters beizustehen.
-Art. 74130
+Art. 74131
 
 II. ...
 
@@ -2007,36 +2002,29 @@ I. Übergangsbestimmungen
 
 1 Alle aus der Alkoholgesetzgebung des Bundes herrührenden Rechte
 
-und Verpflichtungen richten sich nach den Vorschriften dieses Gesetzes. ...131
+und Verpflichtungen richten sich nach den Vorschriften dieses Gesetzes. ...132
 2 Die aus der Anwendung von Artikel 18 des Bundesgesetzes vom
 
-23. Dezember 1886132 betreffend gebrannte Wasser und die seither
-durch Abfindung von Losbrennereien entstandenen Rechtsverhältnisse
-bleiben bestehen.
-3 Für
+23. Dezember 1886133 betreffend gebrannte Wasser und die seither
 
-die Durchführung der behördlichen Obliegenheiten gilt vom
-Zeitpunkt des Inkrafttretens dieses Gesetzes das darin vorgeschriebene
-Verfahren. ...133
-
-4 Beim Inkrafttreten dieses Gesetzes werden die verfügbaren Reserven
-
-der Eidgenössischen Alkoholverwaltung gemäss Artikel 22 des Bundesgesetzes vom 29. Juni 1900134 über gebrannte Wasser unter die
+128
 129
+
 130
 131
 132
 133
-134
 
+Aufgehoben durch Ziff. I des BG vom 4. Okt. 1996 (AS 1997 379; BBl 1996 I 369).
+Dritter Satz aufgehoben durch Ziff. II 13 des BG vom 6. Okt. 2006 zur Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), mit
+Wirkung seit 1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
 Fassung gemäss Ziff. I des BG vom 19. Dez. 1969, in Kraft seit 1. April 1970
 (AS 1970 529 530; BBl 1969 I 995).
 Aufgehoben durch Ziff. II 4 des BG vom 24. Juni 1977 (9. AHV-Revision) (AS 1978 391;
 BBl 1976 III 1).
 Gegenstandslose UeB.
 [AS 10 60. AS 18 297 Art. 31]
-Gegenstandslose UeB.
-[AS 18 297, 23 663]
 
 31
 
@@ -2044,10 +2032,21 @@ Gegenstandslose UeB.
 
 Alkoholmonopol
 
+durch Abfindung von Losbrennereien entstandenen Rechtsverhältnisse
+bleiben bestehen.
+3 Für
+
+die Durchführung der behördlichen Obliegenheiten gilt vom
+Zeitpunkt des Inkrafttretens dieses Gesetzes das darin vorgeschriebene
+Verfahren. ...134
+
+4 Beim Inkrafttreten dieses Gesetzes werden die verfügbaren Reserven
+
+der Eidgenössischen Alkoholverwaltung gemäss Artikel 22 des Bundesgesetzes vom 29. Juni 1900135 über gebrannte Wasser unter die
 Kantone verteilt. Der Betrag wird durch Bundesbeschluss festgesetzt.
 Das übrige Vermögen gilt als Betriebsfonds der Eidgenössischen
 Alkoholverwaltung.
-Art. 76a135
+Art. 76a136
 Ia. Übergangsbestimmungen
 zur Änderung
 vom 4. Oktober
@@ -2067,7 +2066,7 @@ bestehender
 Erlasse
 
 Mit dem Inkrafttreten dieses Gesetzes sind das Bundesgesetz vom
-29. Juni 1900136 über gebrannte Wasser sowie sämtliche übrigen mit
+29. Juni 1900137 über gebrannte Wasser sowie sämtliche übrigen mit
 dem vorliegenden Gesetz im Widerspruch stehenden früheren Erlasse
 aufgehoben.
 Art. 78
@@ -2076,13 +2075,17 @@ III. Inkrafttreten
 und Vollzug
 
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes. Er erlässt die zum Vollzug erforderlichen Vorschriften.
-Datum des Inkrafttretens: 1. Januar 1933137
+Datum des Inkrafttretens: 1. Januar 1933138
 
+134
 135
+136
 
+Gegenstandslose UeB.
+[AS 18 297, 23 663]
 Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997
 (AS 1997 379 389; BBl 1996 I 369).
-136 [AS 18 297, 23 663]
-137 Art. 160 der VV vom 19. Dez. 1932 [BS 6 887].
+137 [AS 18 297, 23 663]
+138 Art. 160 der VV vom 19. Dez. 1932 [BS 6 887].
 
 32
