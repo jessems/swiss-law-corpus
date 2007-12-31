@@ -4,8 +4,8 @@ sr: "813.131.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/496"
 title: "Ordinanza del DFI del 28 giugno 2005 sulle conoscenze specifiche richieste per la fornitura di determinate sostanze e preparati pericolosi"
 lang: "it"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/496/20050801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-496-20050801-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/496/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-496-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza del DFI
 sulla competenza specifica richiesta per la fornitura
 di sostanze e preparati particolarmente pericolosi
-del 28 giugno 2005 (Stato 26 luglio 2005)
+del 28 giugno 2005 (Stato 1° gennaio 2008)
 
 Il Dipartimento federale dell’interno (DFI),
 visto l’articolo 81 dell’ordinanza del 18 maggio 20051 sui prodotti chimici
@@ -158,15 +158,17 @@ Acquisizione delle nozioni fondamentali ed esame
 1 Per le persone che non possono dimostrare di possedere le nozioni fondamentali
 
 necessarie di cui agli articoli 4 o 5, l’UFSP assicura che:
-a.
-2
 
-si tengano corsi per l’acquisizione delle nozioni fondamentali;
+2
 
 Competenza specifica richiesta per la fornitura
 di sostanze e preparati particolarmente pericolosi
 
 813.131.21
+
+a.
+
+si tengano corsi per l’acquisizione delle nozioni fondamentali;
 
 b.
 
@@ -244,14 +246,10 @@ RS 813.153.1
 3
 
 813.131.21
-Art. 9
 
 Prodotti chimici
 
-Ricorsi
-
-Contro le decisioni secondo la presente ordinanza può essere interposto ricorso alla
-Commissione di ricorso in materia di prodotti chimici.
+Art. 93
 Art. 10
 
 Disposizioni transitorie
@@ -277,7 +275,12 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 2005.
 
+3
+
 4
+
+Abrogato dal n. V 8 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 
 813.131.21
 
@@ -314,9 +317,9 @@ nell’utilizzazione di prodotti chimici.
 1.4
 
 Elencazione degli obblighi particolari per la fornitura secondo l’OPChim,
-l’ordinanza del 18 maggio 20053 sulla riduzione dei rischi inerenti ai prodotti
-chimici, l’ordinanza del 18 maggio 2005 4 sui biocidi e l’ordinanza del
-18 maggio 20055 sui prodotti fitosanitari.
+l’ordinanza del 18 maggio 20054 sulla riduzione dei rischi inerenti ai prodotti
+chimici, l’ordinanza del 18 maggio 2005 5 sui biocidi e l’ordinanza del
+18 maggio 20056 sui prodotti fitosanitari.
 
 1.5
 
@@ -344,9 +347,9 @@ delle sostanze e dei preparati pericolosi (caratteristiche di pericolosità e si
 Elencazione dei requisiti supplementari posti alla caratterizzazione di prodotti
 fitosanitari e biocidi e capacità di spiegarli.
 
-3
 4
 5
+6
 
 RS 814.81
 RS 813.12
@@ -356,9 +359,9 @@ RS 916.161
 
 813.131.21
 
-Prodotti chimici
-
 3
+
+Prodotti chimici
 
 Schede di dati di sicurezza
 
@@ -399,11 +402,10 @@ Allegato 2
 Esperienza professionale sufficiente
 1. Chi, in base all’esperienza professionale maturata in Svizzera o in uno Stato
 membro dell’UE o dell’AELS, fa valere nozioni fondamentali, deve adempiere i
-requisiti definiti nell’articolo 2 della direttiva 74/556/CEE del Consiglio, del
-4 giugno 19746, relativa alle modalità delle misure transitorie nel settore delle attività
-attinenti al commercio e alla distribuzione dei prodotti tossici e alle attività che
-comportano l’utilizzazione professionale di tali prodotti, comprese le attività di
-intermediari.
+requisiti definiti nell’articolo 2 della direttiva 74/556/CEE del Consiglio, del 4 giugno
+19747, relativa alle modalità delle misure transitorie nel settore delle attività attinenti
+al commercio e alla distribuzione dei prodotti tossici e alle attività che comportano
+l’utilizzazione professionale di tali prodotti, comprese le attività di intermediari.
 2. Per esperienza professionale sufficiente si intende:
 a.
 
@@ -420,7 +422,8 @@ abiliti a esercitare il commercio e la distribuzione di prodotti tossici;
 c.
 
 un’attività svolta per tre anni consecutivi, a titolo indipendente o con funzione
-dirigenziale presso un’impresa, qualora il beneficiario comprovi di aver seguito, per l’attività in questione, una formazione precedente, sancita da un
+dirigenziale presso un’impresa, qualora il beneficiario comprovi di aver
+seguito, per l’attività in questione, una formazione precedente, sancita da un
 certificato riconosciuto dallo Stato o ritenuta pienamente valida da un organismo professionale competente;
 
 d.
@@ -439,7 +442,7 @@ pienamente valida da un organismo professionale competente.
 3. Esercita un’attività con funzione dirigenziale in un’impresa chi ha svolto in
 un’azienda industriale o commerciale del settore professionale corrispondente:
 
-6
+7
 
 a.
 
@@ -464,7 +467,8 @@ c.
 
 Prodotti chimici
 
-le mansioni di dirigente con incarichi nel settore del commercio e della distribuzione di prodotti tossici ed è stato responsabile di almeno un settore
+le mansioni di dirigente con incarichi nel settore del commercio e della
+distribuzione di prodotti tossici ed è stato responsabile di almeno un settore
 dell’impresa, o ha svolto le mansioni di dirigente responsabile dell’impiego di
 detti prodotti.
 

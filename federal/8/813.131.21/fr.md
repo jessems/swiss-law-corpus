@@ -4,8 +4,8 @@ sr: "813.131.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/496"
 title: "Ordonnance du DFI du 28 juin 2005 sur les connaissances techniques requises pour la remise de certaines substances et préparations dangereuses"
 lang: "fr"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/496/20050801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-496-20050801-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/496/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-496-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance du DFI
 sur les connaissances techniques requises
 pour la remise des substances et des préparations
 particulièrement dangereuses
-du 28 juin 2005 (Etat le 26 juillet 2005)
+du 28 juin 2005 (Etat le 1er janvier 2008)
 
 Le Département fédéral de l’intérieur (DFI),
 vu l’art. 81 de l’ordonnance du 18 mai 2005 sur les produits chimiques (OChim)1,
@@ -106,8 +106,7 @@ nies à l’annexe 1.
 
 a.
 
-qui a achevé avec succès une formation professionnelle de base ou une
-formation continue reconnues comme telles;
+qui a achevé avec succès une formation professionnelle de base ou une formation continue reconnues comme telles;
 
 b.
 
@@ -210,9 +209,9 @@ le tarif des émoluments et sa base de calcul.
 3 Les organes d’examen étrangers doivent soumettre leur règlement d’examen en sus
 
 des documents visés à l’al. 2.
-4 Pour pouvoir être reconnu, un organe d’examen doit satisfaire aux conditions vi-
+4 Pour pouvoir être reconnu, un organe d’examen doit satisfaire aux conditions
 
-sées à l’art. 6, al. 2 et 3.
+visées à l’art. 6, al. 2 et 3.
 5 L’OFSP tient une liste:
 
 a.
@@ -226,29 +225,25 @@ des examens et des programmes de formation publiés.
 6 Il vérifie régulièrement si les organes d’examen reconnus remplissent toujours les
 
 conditions de reconnaissance.
-
-3
-
-813.131.21
 Art. 8
-
-Produits chimiques
 
 Emoluments
 
 1 Les émoluments perçus par les organes d’examen sanctionnant les connaissances
 
 de base sont régis par l’annexe 3, ch. 5.
-2 Les émoluments perçus pour l’exécution des autres dispositions de la présente or-
 
-donnance sont régis par l’ordonnance du 18 mai 2005 sur les émoluments relatifs
+3
+
+813.131.21
+
+Produits chimiques
+
+2 Les émoluments perçus pour l’exécution des autres dispositions de la présente
+
+ordonnance sont régis par l’ordonnance du 18 mai 2005 sur les émoluments relatifs
 aux produits chimiques2.
-Art. 9
-
-Recours
-
-Les décisions prises en vertu de la présente ordonnance peuvent faire l’objet d’un
-recours devant la commission de recours en matière de produits chimiques.
+Art. 93
 Art. 10
 
 Dispositions transitoires
@@ -262,12 +257,17 @@ préparations particulièrement dangereuses selon l’art. 1, al. 1, jusqu’au 
 2 Toute personne ayant commencé une formation professionnelle de base ou une
 
 formation continue avant l’entrée en vigueur de la présente ordonnance et dont
-l’achèvement remplit les conditions requises pour l’obtention d’une autorisation générale de faire le commerce des toxiques en vertu de l’ancien droit sera examinée
+l’achèvement remplit les conditions requises pour l’obtention d’une autorisation
+générale de faire le commerce des toxiques en vertu de l’ancien droit sera examinée
 selon l’ancien droit et recevra en cas de réussite à l’examen une attestation prouvant
 qu’elle dispose des connaissances de base.
 3 Toute personne qui possède les connaissances techniques, mais qui ne peut justifier
-des connaissances de base requises par défaut d’examens correspondants, peut demander exceptionnellement une autorisation limitée pour la remise des substances et
-des préparations particulièrement dangereuses selon l’art. 1, al. 1, à l’autorité cantonale d’exécution compétente jusqu’au 31 juillet 2006. Ladite autorité répond favorablement à cette demande dans la mesure où il peut être admis que la personne possède les connaissances spécifiques et les connaissances de base requises.
+des connaissances de base requises par défaut d’examens correspondants, peut
+demander exceptionnellement une autorisation limitée pour la remise des substances
+et des préparations particulièrement dangereuses selon l’art. 1, al. 1, à l’autorité
+cantonale d’exécution compétente jusqu’au 31 juillet 2006. Ladite autorité répond
+favorablement à cette demande dans la mesure où il peut être admis que la personne
+possède les connaissances spécifiques et les connaissances de base requises.
 
 Art. 11
 
@@ -276,10 +276,13 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er août 2005.
 
 2
+3
 
 4
 
 RS 813.153.1
+Abrogé par le ch. V 8 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
 Remise des substances et des préparations particulièrement dangereuses.
 Connaissances techniques requises
@@ -291,8 +294,7 @@ Annexe 1
 
 Connaissances de base
 Les connaissances de base requises selon l’art. 1, al. 1, pour la remise des substances
-et des préparations particulièrement dangereuses englobent les aptitudes et les
-connaissances suivantes:
+et des préparations particulièrement dangereuses englobent les aptitudes et les connaissances suivantes:
 
 1
 
@@ -317,8 +319,8 @@ rapport avec l’utilisation des produits chimiques.
 
 Mentionner les devoirs particuliers liés à la remise en vertu de l’OChim, de
 l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits
-chimiques3, de l’ordonnance du 18 mai 2005 sur les produits biocides4 et de
-l’ordonnance du 18 mai 2005 sur les produits phytosanitaires5.
+chimiques4, de l’ordonnance du 18 mai 2005 sur les produits biocides5 et de
+l’ordonnance du 18 mai 2005 sur les produits phytosanitaires6.
 
 1.5
 
@@ -347,9 +349,9 @@ des phrases R et S).
 Citer et expliquer les exigences supplémentaires relatives à l’étiquetage des
 produits phytosanitaires et des produits biocides.
 
-3
 4
 5
+6
 
 RS 814.81
 RS 813.12
@@ -359,9 +361,9 @@ RS 916.161
 
 813.131.21
 
-Produits chimiques
-
 3
+
+Produits chimiques
 
 Fiches de données de sécurité
 
@@ -384,7 +386,8 @@ auxquelles le remettant doit satisfaire.
 
 4.2
 
-Citer les sources auxquelles il faut se référer pour les connaissances spécifiques (p.ex. fiche de données de sécurité, mode d’emploi, informations ou indications complémentaires du fabricant).
+Citer les sources auxquelles il faut se référer pour les connaissances spécifiques (p.ex. fiche de données de sécurité, mode d’emploi, informations ou
+indications complémentaires du fabricant).
 
 6
 
@@ -400,13 +403,13 @@ Expérience professionnelle suffisante
 1. Toute personne faisant valoir qu’elle dispose des connaissances de base du fait de
 son expérience professionnelle en Suisse ou dans un pays membre de l’UE ou de
 l’AELE doit satisfaire aux exigences visées à l’art. 2 de la directive 74/556/CEE du
-Conseil du 4 juin 1974 relative aux modalités des mesures transitoires dans le domaine des activités relevant du commerce et de la distribution des produits toxiques
-et des activités comportant l’utilisation professionnelle de ces produits, y compris les
-activités d’intermédiaires6.
+Conseil du 4 juin 1974 relative aux modalités des mesures transitoires dans le
+domaine des activités relevant du commerce et de la distribution des produits toxiques et des activités comportant l’utilisation professionnelle de ces produits, y
+compris les activités d’intermédiaires7.
 2. Est réputée suffisante l’expérience professionnelle correspondant à l’exercice de
 l’activité considérée:
 
-6
+7
 
 a.
 
@@ -415,9 +418,7 @@ deux années à la date du dépôt de la demande;
 
 b.
 
-pendant deux années consécutives à titre indépendant ou en qualité de dirigeant d’entreprise lorsque le bénéficiaire est titulaire, pour l’activité en
-question, d’un certificat d’aptitude et de capacité qui l’habilite à exercer les
-activités relevant du commerce et de la distribution des produits toxiques;
+pendant deux années consécutives à titre indépendant ou en qualité de dirigeant d’entreprise lorsque le bénéficiaire est titulaire, pour l’activité en question, d’un certificat d’aptitude et de capacité qui l’habilite à exercer les activités relevant du commerce et de la distribution des produits toxiques;
 
 c.
 
@@ -531,9 +532,8 @@ L’examen doit être pris en charge par au moins un examinateur.
 
 6 étant la meilleure note. Les demi-notes sont également possibles.
 2 L’examen est réputé réussi lorsque la note est au moins égale à 4,0.
-3 Les examens jugés juste suffisants ou insuffisants doivent être évalués par un se-
-
-cond examinateur.
+3 Les examens jugés juste suffisants ou insuffisants doivent être évalués par un
+second examinateur.
 
 10. Exclusion
 1 L’organe d’examen exclut de l’examen les candidats qui ont recours à des moyens
