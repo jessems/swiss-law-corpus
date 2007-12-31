@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.12"
 title: "Reglement über die Pflegeleistungserbringer und die Aufsichtskommission"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/21769/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/21772/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4967"
 format: "pdf"
 ---
@@ -119,22 +119,19 @@ actuelle de cette autorisation.
 2 Le requérant ou la requérante doit en outre justifier d’une assuranceresponsabilité civile professionnelle.
 Art. 6
 c) Instruction
-1 Le Service peut exiger du requérant ou de la requérante tout autre
+Service peut exiger du requérant ou de la requérante tout autre
 renseignement ou document justificatif utile pour l’octroi de l’autorisation.
 Dans le même but, il peut se renseigner auprès de ses employeurs et des
 autorités sanitaires.
 2 Le Service peut en outre exiger du requérant ou de la requérante qu’il ou
 elle se soumette à une expertise médicale.
+1 Le
+
 Art. 7
-
 d) Octroi
-
 1 Lorsque les conditions sont réalisées, la Direction octroie l’autorisation,
-
 sur le préavis du Service.
-
 2 Dans le cadre de la procédure ordinaire, il est perçu des émoluments.
-
 Art. 8
 
 Conditions spécifiques
@@ -159,6 +156,7 @@ appartient à la Confédération, à la Conférence des Directeurs cantonaux
 des affaires sanitaires, à la Croix-Rouge ou à une autre organisation
 reconnue par la Direction, les diplômes et les titres reconnus par elles sont
 admis dans le canton.
+
 Art. 9
 b) Formation continue
 1 La formation continue doit permettre la mise à jour des connaissances et
@@ -212,11 +210,8 @@ de la santé doivent répondre aux besoins de la pratique et aux exigences
 d’hygiène, de qualité et de sécurité. Ils doivent être régulièrement
 entretenus et, au besoin, requalifiés.
 Art. 14
-
 b) Contrôles nécessaires
-
 1 Le Service procède, selon les besoins, à tous les contrôles nécessaires
-
 pour répondre aux exigences de la santé publique et de la sécurité des
 patients et patientes.
 2 Il veille notamment à ce que les locaux, les installations et les appareils
@@ -231,14 +226,12 @@ cantonal-e, le Laboratoire cantonal, le Service vétérinaire et le Service de
 l’environnement, ainsi que d’organismes privés.
 Art. 16
 Publicité
-publicité, on entend les annonces ou réclames dans les médias
+1 Par publicité, on entend les annonces ou réclames dans les médias
 (presse, radio, télévision, cinéma et autres moyens électroniques) ainsi que
 par voie d’enseignes, d’affiches, de prospectus, de circulaires, de
 communiqués, d’articles, de conférences ou d’autres moyens analogues.
 2 La publicité à caractère purement commercial, allant au-delà de messages
 contenant des informations objectives et utiles au public, est interdite.
-1 Par
-
 5
 
 Fournisseurs de soins et Commission de surveillance – R
@@ -250,9 +243,9 @@ titre dépendant une profession de la santé.
 3 Les personnes autorisées à exercer dans le canton une profession de la
 santé et les institutions de santé doivent s’abstenir de diffuser toute
 information trompeuse, tapageuse ou excessive. Les informations doivent
-se limiter aux faits objectifs et ne doivent pas comprendre d’affirmation sur
-les résultats thérapeutiques ni de comparaison avec les soins fournis par
-d’autres professionnels de la santé ou institutions de santé.
+se limiter aux faits objectifs et ne doivent pas comprendre d’affirmation
+sur les résultats thérapeutiques ni de comparaison avec les soins fournis
+par d’autres professionnels de la santé ou institutions de santé.
 Art. 17
 
 Service de garde et service de permanence
@@ -374,8 +367,11 @@ avertissements répétés.
 alternatives ou l’interdiction de poursuivre cette activité est rendue
 publique, les sanctions pénales étant réservées.
 Art. 25
+
 Activités de bien-être ou de détente
+
 1 La Direction établit des prescriptions concernant les activités de bien-être
+
 et de détente au sens de la loi. Elle peut notamment fixer des prescriptions
 en matière d’hygiène, de moyens utilisés et de protection des mineurs.
 2 Le Service peut procéder à tous les contrôles nécessaires pour répondre
@@ -416,8 +412,11 @@ accordée aux personnes en possession du titre d’ambulancier reconnu par
 la Croix-Rouge ou d’un titre jugé équivalent.
 2. Audioprothésiste
 Art. 28
+
 Activité autorisée
+
 1 L’autorisation de pratiquer dans le canton en qualité d’audioprothésiste
+
 confère à son ou sa titulaire le droit de procéder à l’appareillage acoustique
 des personnes déficientes de l’ouïe.
 2 L’audioprothésiste conseille et choisit le type d’appareillage adéquat. Il
@@ -534,7 +533,8 @@ b) de fabriquer des médicaments correspondant, quant à leur composition,
 à des spécialités des listes D et E de Swissmedic, Institut suisse des
 produits thérapeutiques (ci-après : Swissmedic) ;
 c) de donner des conseils en matière de santé et de participer à des actions
-de promotion de la santé et de prévention des maladies et des accidents.
+de promotion de la santé et de prévention des maladies et des
+accidents.
 2 Les dispositions concernant l’exploitation des drogueries font l’objet d’un
 règlement spécial.
 Art. 39
@@ -548,14 +548,14 @@ Activité autorisée
 L’autorisation de pratiquer dans le canton en qualité d’ergothérapeute
 confère à son ou sa titulaire le droit de participer à l’ensemble des mesures
 médico-thérapeutiques visant à permettre au patient ou à la patiente de
-retrouver ou de conserver une autonomie personnelle optimale dans les
-actes de la vie quotidienne, en stimulant sa capacité de les accomplir.
 12
 
 Fournisseurs de soins et Commission de surveillance – R
 
 821.0.12
 
+retrouver ou de conserver une autonomie personnelle optimale dans les
+actes de la vie quotidienne, en stimulant sa capacité de les accomplir.
 Art. 41
 Titre requis
 L’autorisation de pratiquer en qualité d’ergothérapeute est accordée aux
@@ -590,7 +590,6 @@ b) d’organiser et de dispenser, de manière autonome et dans les limites de
 ses compétences, des soins d’entretien, d’hygiène et de confort ;
 c) d’organiser des actions de promotion de la santé et de prévention des
 maladies et des accidents et d’y participer.
-
 13
 
 Fournisseurs de soins et Commission de surveillance – R
@@ -599,9 +598,9 @@ Fournisseurs de soins et Commission de surveillance – R
 
 Art. 45
 Titre requis
-L’autorisation de pratiquer en qualité d’infirmier ou infirmière est accordée
-aux personnes titulaires du diplôme reconnu par la Croix-Rouge ou d’un
-autre titre jugé équivalent.
+L’autorisation de pratiquer en qualité d’infirmier ou infirmière est
+accordée aux personnes titulaires du diplôme reconnu par la Croix-Rouge
+ou d’un autre titre jugé équivalent.
 10. Logopédiste orthophoniste
 Art. 46
 Activité autorisée
@@ -623,16 +622,18 @@ Direction peut fixer des conditions supplémentaires en fonction des
 activités du ou de la professionnel-le concerné-e.
 11. Masseur et masseuse médical-e
 Art. 48
+
 Activité autorisée
-1 L’autorisation de pratiquer dans le canton en qualité de masseur ou
+de pratiquer dans le canton en qualité de masseur ou
 masseuse médical-e confère à son ou sa titulaire le droit d’administrer, sur
 prescription d’un ou d’une médecin ou d’un chiropraticien ou d’une
 chiropraticienne ou en collaboration avec un ou une physiothérapeute ou
-un ou une ostéopathe, les traitements de massothérapie (massages manuels)
-et de médecine physique pour lesquels il ou elle a été formé-e.
+un ou une ostéopathe, les traitements de massothérapie (massages
+manuels) et de médecine physique pour lesquels il ou elle a été formé-e.
 2 Le massage sportif, de bien-être, de confort ou à but esthétique pratiqué
 sur une personne présumée en bonne santé ne constitue pas une profession
 de la santé au sens du présent règlement.
+1 L’autorisation
 
 14
 
@@ -664,7 +665,7 @@ thérapeutiques nécessaires.
 14. Médecin vétérinaire
 Art. 52
 Activité autorisée
-1 L’autorisation de pratiquer dans le canton en qualité de médecin
+L’autorisation de pratiquer dans le canton en qualité de médecin
 vétérinaire confère à son ou sa titulaire le droit de prévenir, dépister,
 diagnostiquer et soigner les maladies des animaux et de prescrire les
 produits thérapeutiques nécessaires.
@@ -672,6 +673,7 @@ produits thérapeutiques nécessaires.
 l’hygiène des animaux et des denrées alimentaires d’origine animale, à la
 prévention et à la lutte contre les épidémies et les zoonoses ainsi qu’à la
 protection des animaux.
+1
 
 15
 
@@ -802,10 +804,12 @@ accidents.
 2 Les dispositions concernant l’exploitation de pharmacies font l’objet d’un
 règlement spécial.
 18. Physiothérapeute
-
 Art. 61
+
 Activité autorisée
+
 1 L’autorisation de pratiquer dans le canton en qualité de physiothérapeute
+
 confère à son ou sa titulaire le droit d’administrer des traitements mettant
 en œuvre des agents physiques, tels le mouvement, la chaleur, l’eau,
 l’électricité ou les ondes électromagnétiques, destinés à améliorer,
@@ -896,11 +900,11 @@ e) une activité thérapeutique sous contrôle d’un ou d’une superviseur-e
 reconnu-e.
 Art. 67
 b) Autorisation provisoire
-1 Une autorisation de pratiquer en qualité de psychologue-psychothérapeute
-en formation peut être accordée à titre provisoire, pour une durée de cinq
-ans au maximum, aux personnes titulaires de la licence en psychologie
-d’une université suisse ou d’un autre titre jugé équivalent et qui satisfont
-aux exigences minimales fixées par la Direction.
+1
+Une autorisation de pratiquer en qualité de psychologuepsychothérapeute en formation peut être accordée à titre provisoire, pour
+une durée de cinq ans au maximum, aux personnes titulaires de la licence
+en psychologie d’une université suisse ou d’un autre titre jugé équivalent
+et qui satisfont aux exigences minimales fixées par la Direction.
 2 Ces exigences comprennent au moins l’expérience clinique prévue à
 l’article 66 al. 2 let. a.
 20
@@ -931,8 +935,11 @@ Titre requis
 L’autorisation de pratiquer en qualité de sage-femme ou homme sagefemme est accordée aux personnes titulaires du diplôme reconnu par la
 Croix-Rouge ou d’un autre titre jugé équivalent.
 Art. 70
+
 Avis obligatoires
+
 1 Les sages-femmes ou hommes sages-femmes sont tenus de déclarer, dans
+
 les trois jours, à l’officier ou l’officière de l’état civil de l’arrondissement
 où elle a eu lieu, toute naissance, à terme ou prématurée, d’un enfant
 vivant, lorsque cette déclaration n’a pas été faite par les personnes qui y
@@ -984,8 +991,11 @@ CHAPITRE 3
 Dispositions concernant les institutions de santé
 1. Dispositions générales
 Art. 75
+
 But et champ d’application
+
 1 Le présent chapitre a pour but de préciser les dispositions légales qui
+
 fixent les conditions auxquelles l’exploitation d’une institution de santé
 peut être autorisée.
 22
@@ -1010,8 +1020,8 @@ d) laboratoires d’analyses médicales, y compris les laboratoires
 d’hôpitaux, et instituts médico-techniques ;
 e) services d’ambulance ;
 f) centres de recherche avec des personnes ;
-g) institutions de lutte contre les toxicomanies, de promotion de la santé et
-de prévention ;
+g) institutions de lutte contre les toxicomanies, de promotion de la santé
+et de prévention ;
 h) institutions spécialisées pour personnes handicapées et inadaptées ;
 i) services sociaux spécialisés offrant des prestations à caractère
 résidentiel ;
@@ -1097,15 +1107,10 @@ Durée
 2 Elle est renouvelée sur demande, pour autant que les conditions de son
 octroi soient toujours remplies.
 Art. 82
-
 Limitation ou retrait
-
 1 L’autorisation peut être limitée ou retirée aux conditions prévues par la
-
 loi.
-
 2 Le retrait de l’autorisation est rendu public.
-
 Art. 83
 Surveillance, inspection
 1 La Direction et ses services sont habilités à procéder sans préavis à
@@ -1206,8 +1211,8 @@ indemnités dues aux membres des commissions de l’Etat.
 2. Procédure
 Art. 91
 Saisine
-La Commission peut agir à la demande de la Direction, d’office, sur plainte
-ou sur dénonciation écrites.
+La Commission peut agir à la demande de la Direction, d’office, sur
+plainte ou sur dénonciation écrites.
 27
 
 Fournisseurs de soins et Commission de surveillance – R
@@ -1223,10 +1228,15 @@ d’une procédure civile ou pénale et ne soient soumis par les lois civiles ou
 pénales à une prescription de plus longue durée. Dans ce cas, la
 prescription civile ou pénale s’applique à l’action administrative.
 Art. 93
+
 Plainte manifestement abusive
+
 1 En cas de plainte manifestement abusive, la Commission en informe la
+
 Direction et la ou les parties concernées.
+
 2 Elle peut exiger le versement d’un émolument.
+
 Art. 94
 Relations avec le/la médiateur/trice
 Lorsqu’une affaire concernant la violation d’un droit reconnu aux patients
@@ -1299,7 +1309,7 @@ devenue sans objet, la décision d’interdire ou de lever une mesure de
 contrainte doit être rendue dans les cinq jours suivant le dépôt de la
 demande.
 2 La décision de la Commission est sujette à recours auprès du Tribunal
-administratif.
+cantonal.
 
 29
 
@@ -1314,8 +1324,8 @@ code de procédure et de juridiction administrative.
 3. Médiateur ou médiatrice
 Art. 100 Principe
 Le patient ou la patiente estimant que les droits qui lui sont reconnus par la
-loi n’ont pas été respectés peut exprimer ses doléances au médiateur ou à la
-médiatrice, qui l’écoute et tente de concilier les parties.
+loi n’ont pas été respectés peut exprimer ses doléances au médiateur ou à
+la médiatrice, qui l’écoute et tente de concilier les parties.
 Art. 101 Désignation et compétences
 1 Le médiateur ou la médiatrice est désigné-e parmi les membres de la
 Commission. De la même manière, il lui est désigné un suppléant ou une
@@ -1331,13 +1341,9 @@ Art. 102 Récusation
 Le médiateur ou la médiatrice doit se récuser s’il existe des raisons de
 douter de son impartialité. Il ou elle est remplacé-e par le suppléant ou la
 suppléante.
-Art. 103
-
-Saisine
-
+Art. 103 Saisine
 1 La demande doit être adressée par écrit au médiateur ou à la médiatrice.
 2 La demande peut être rédigée en son nom par ses proches ; les personnes
-
 en institution peuvent demander l’aide du personnel de l’institution dans
 cette démarche.
 3 En cas de décès du patient ou de la patiente, le droit de saisir le médiateur
@@ -1357,13 +1363,17 @@ contient une brève description du motif de la demande.
 raisonnablement utile à résoudre le différend qui sépare les parties.
 3 Les parties doivent comparaître personnellement ; elles peuvent être
 assistées par un ou une mandataire.
-Art. 105 Conclusion
+Art. 105
+
+Conclusion
+
 1 En cas de conciliation, les parties signent un protocole qui en atteste.
 2 En cas d’absence de conciliation, le médiateur ou la médiatrice remet aux
 parties un document constatant l’échec de la médiation et attire l’attention
 du plaignant ou de la plaignante sur la possibilité de saisir la Commission
 de surveillance des professions de la santé et des droits des patients et
 patientes ou d’autres instances.
+
 CHAPITRE 5
 Dispositions diverses et finales
 Art. 106 Emoluments
@@ -1408,7 +1418,8 @@ Art. 107ter c) Fabrication de médicaments par les droguistes
 Pour les spécialités mentionnées à l’article 38 al. 1 let. b, l’article 95 de la
 loi fédérale du 15 décembre 2000 sur les médicaments et les dispositifs
 médicaux (Loi sur les produits thérapeutiques, LPTh) règle la validité des
-enregistrements de médicaments effectués avant la création de Swissmedic.
+enregistrements de médicaments effectués avant la création de
+Swissmedic.
 Art. 108 Abrogations
 Sont abrogés dès l’entrée en vigueur du présent règlement :
 a) le règlement du 16 mars 1948 d’exécution de la loi du 6 mai 1943 sur
@@ -1421,17 +1432,14 @@ Art. 109 Modifications
 Le tarif du 9 janvier 1968 des émoluments administratifs (RSF 126.21) est
 modifié comme il suit :
 ...
-Art. 110
-
-Entrée en vigueur et publication
-
+Art. 110 Entrée en vigueur et publication
 1 Le présent règlement entre en vigueur le 1er janvier 2001.
-2 Il est publié dans la Feuille officielle et inséré dans le Bulletin des lois.
-
 32
 
 Fournisseurs de soins et Commission de surveillance – R
 
 821.0.12
+
+2 Il est publié dans la Feuille officielle et inséré dans le Bulletin des lois.
 
 33
