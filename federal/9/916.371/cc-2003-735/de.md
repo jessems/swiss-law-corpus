@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/735"
 title: "Verordnung vom 26. November 2003 über den Eiermarkt (Eierverordnung, EiV)"
 short: "EiV"
 lang: "de"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/735/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-735-20070501-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/735/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-735-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 916.371
 
 (Eierverordnung, EiV)
-vom 26. November 2003 (Stand am 1. Mai 2007)
+vom 26. November 2003 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 177 Absatz 1 des Landwirtschaftsgesetzes vom 29. April 19981
@@ -207,25 +207,12 @@ Vollzug
 
 Das Bundesamt vollzieht diese Verordnung, soweit damit nicht andere Behörden
 betraut sind.
-Art. 10
-
-Übergangsbestimmungen
-
-1 Praxisnahe
-
-Versuche beim Geflügel und die Verbreitung der entsprechenden
-Ergebnisse bei der Bildung und Beratung sowie durch Information können bis zum
-31. Dezember 2004 mitfinanziert werden, sofern die entsprechenden Verträge mit
-dem Bundesamt vor dem 1. Januar 2004 abgeschlossen wurden.
-
-2 Eier von Hühnern «Gallus domesticus» können bis zum 30. Juni 2004 nach bishe-
-
-rigem Recht gestempelt werden.
+Art. 1017
 Art. 11
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 7. Dezember 199817 über den Eiermarkt wird aufgehoben.
+Die Verordnung vom 7. Dezember 199818 über den Eiermarkt wird aufgehoben.
 Art. 12
 
 Inkrafttreten
@@ -233,9 +220,12 @@ Inkrafttreten
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
 17
+18
 
 4
 
+Aufgehoben durch Ziff. IV 73 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 [AS 1999 126, 2001 2513, 2002 2841]
 
 916.371

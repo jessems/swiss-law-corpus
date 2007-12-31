@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/735"
 title: "Ordinanza del 26 novembre 2003 concernente il mercato delle uova (Ordinanza sulle uova, OU)"
 short: "OU"
 lang: "it"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/735/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-735-20070501-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/735/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-735-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente il mercato delle uova
 916.371
 
 (Ordinanza sulle uova, OU)
-del 26 novembre 2003 (Stato 1° maggio 2007)
+del 26 novembre 2003 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 177 capoverso 1 della legge federale del 29 aprile 19981
@@ -54,9 +54,9 @@ RS 817.0
 Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4923).
 4
-RS 632.10, Allegato
+RS 632.10, All.
 5
-Nuovo testo giusta il n. 58 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+Nuovo testo giusta il n. 58 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
 1° mag. 2007 (RS 631.01).
 
 1
@@ -112,11 +112,11 @@ Come abbreviazione è ammesso esclusivamente il codice ISO-2 ai sensi dell’ele
 
 2
 
-Nuovo testo giusta il n. 58 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+Nuovo testo giusta il n. 58 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
 1° mag. 2007 (RS 631.01).
-Nuovo testo giusta il n. 58 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+Nuovo testo giusta il n. 58 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
 1° mag. 2007 (RS 631.01).
-Nuovo testo giusta il n. 58 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+Nuovo testo giusta il n. 58 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
 1° mag. 2007 (RS 631.01).
 RS 631.0
 RS 631.01
@@ -175,7 +175,7 @@ alla metà dei costi di costruzione.
 
 La tariffa d’uso può essere consultata e ordinata presso la Direzione generale delle
 dogane, Monbijoustrasse 40, 3003 Berna.
-Nuovo testo giusta il n. 58 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+Nuovo testo giusta il n. 58 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
 1° mag. 2007 (RS 631.01).
 RS 910.13
 Nuovo testo giusta il n. I dell’O del 23 giu. 2004 (RU 2004 3061).
@@ -202,24 +202,12 @@ Art. 9
 Esecuzione
 
 L’Ufficio federale esegue la presente ordinanza, in quanto essa non preveda altrimenti.
-Art. 10
-
-Disposizioni transitorie
-
-1 Gli esperimenti su pollame conformi alla pratica e la divulgazione dei relativi
-
-risultati nell’ambito della formazione, della consulenza e dell’informazione possono
-essere cofinanziati fino al 31 dicembre 2004, sempreché i relativi contratti siano stati
-conclusi con l’Ufficio federale prima del 1° gennaio 2004.
-2 Le
-
-uova di galline «Gallus domesticus» possono essere stampigliate fino al
-30 giugno 2004 secondo il diritto previgente.
+Art. 1017
 Art. 11
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 7 dicembre 199817 concernente il mercato delle uova è abrogata.
+L’ordinanza del 7 dicembre 199818 concernente il mercato delle uova è abrogata.
 Art. 12
 
 Entrata in vigore
@@ -227,9 +215,12 @@ Entrata in vigore
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
 17
+18
 
 4
 
+Abrogato dal n. IV 73 dell'O del 22 ago. 2007 concernente l'aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 [RU 1999 126, 2001 2513, 2002 2841]
 
 916.371
