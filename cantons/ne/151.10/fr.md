@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "151.10"
 title: "Loi d'organisation du Grand Conseil"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/61208/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/61210/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11572"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d'organisation du Grand Conseil (OGC)
 
 Etat au
 er
-1 janvier 2007
+1 janvier 2008
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition de la commission législative, du 16 février 1993,
@@ -41,7 +41,6 @@ Le Grand Conseil exerce le pouvoir législatif dans le canton.
 
 Il est composé de cent quinze députés élus directement par le peuple, pour
 quatre ans, d'après le principe de la représentation proportionnelle.
-
 Compétences
 a) législation
 
@@ -493,7 +492,11 @@ séance est alors suspendue jusqu'à ce que l'ordre soit rétabli.
 
 Le président peut également suspendre la séance en cas de désordre ou de
 tumultes graves dans la salle.
+Empêchement
 
+Art. 11 En cas d'empêchement du président, ses fonctions sont exercées par
+un des vice-présidents ou, à défaut, par celui des anciens présidents présents
+le plus récemment sorti de charge.
 28)
 29)
 
@@ -504,12 +507,6 @@ Teneur selon L du 8 mars 2000 (FO 2000 N° 21) avec effet au 21 mai 2001
 et L du 5 novembre 2002 (FO 2002 N° 86)
 
 151.10
-Empêchement
-
-Art. 11 En cas d'empêchement du président, ses fonctions sont exercées par
-un des vice-présidents ou, à défaut, par celui des anciens présidents présents
-le plus récemment sorti de charge.
-
 Signature des
 actes
 
@@ -568,14 +565,6 @@ Art. 1930) Les commissions permanentes du Grand Conseil sont:
 4. la commission des affaires extérieures (quinze membres);
 5. la commission judiciaire (six membres).
 
-30)
-
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 27
-janvier 2004 (FO 2004 N° 10)
-
-7
-
-151.10
 Commission des
 pétitions et des
 grâces
@@ -585,6 +574,16 @@ a) d'examiner les rapports que le Conseil d'Etat lui transmet concernant les
 demandes de grâce;
 b) d'examiner et d'instruire les lettres ou les pétitions que le bureau du Grand
 Conseil décide de lui renvoyer.
+30)
+
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 27
+janvier 2004 (FO 2004 N° 10)
+31)
+Introduit par L du 15 mars 2005 (FO 2005 N° 22)
+
+7
+
+151.10
 2
 
 Elle rend compte de ses travaux au Grand Conseil.
@@ -645,17 +644,6 @@ Elle rend compte au Grand Conseil de l'ensemble de ses travaux par écrit.
 
 Elle doit déposer son rapport avant les débats du Grand Conseil.
 
-31)
-
-Introduit par L du 15 mars 2005 (FO 2005 N° 22)
-Teneur selon L du 24 mars 1998 (FO 1998 No 26) et L du 17 mai 2000 (FO 2000 No 40)
-33)
-RSN 601
-32)
-
-8
-
-151.10
 Commission des
 affaires
 extérieures
@@ -668,6 +656,17 @@ législatives qui en découlent.
 
 Elle est régulièrement informée par le Conseil d'Etat de la politique menée par
 les organisations internationales et intercantonales auxquelles le canton
+32)
+
+Teneur selon L du 24 mars 1998 (FO 1998 No 26) et L du 17 mai 2000 (FO 2000 No 40)
+RSN 601
+34)
+Introduit par L du 17 mai 2000 (FO 2000 N° 40)
+33)
+
+8
+
+151.10
 participe, ainsi que des négociations entreprises en vue de la conclusion de
 traités ou de concordats.
 3
@@ -736,21 +735,6 @@ limites définies par la commission.
 
 La commission décide de l'information qu'elle entend donner aux médias sur
 ses travaux.
-
-34)
-
-Introduit par L du 17 mai 2000 (FO 2000 N° 40)
-Introduit par L du 27 janvier 2004 (FO 2004 N° 10)
-36)
-RSN 141
-37)
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 5
-novembre 2002 (FO 2002 N° 86)
-35)
-
-9
-
-151.10
 Participation du
 Conseil d'Etat
 
@@ -758,6 +742,20 @@ Art. 24a38) Les membres du Conseil d'Etat peuvent participer aux séances
 des commissions, accompagnés au besoin des chefs des services concernés
 ou d'autres collaborateurs, y prendre la parole et y faire des propositions.
 
+35)
+
+Introduit par L du 27 janvier 2004 (FO 2004 N° 10)
+RSN 141
+37)
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 5
+novembre 2002 (FO 2002 N° 86)
+38)
+Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+36)
+
+9
+
+151.10
 Travaux
 administratifs
 
@@ -820,24 +818,6 @@ commissions.
 
 Après audition du Conseil d'Etat, la commission d'enquête est instituée par un
 décret.
-
-38)
-
-Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-Introduit par L du 5 novembre 2002 (FO 2002 N° 86)
-40)
-Introduit par L du 5 novembre 2002 (FO 2002 N° 86)
-41)
-Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
-42)
-Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
-43)
-Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
-39)
-
-10
-
-151.10
 Composition
 
 Art. 28d44) 1La commission d'enquête est constituée par des membres du
@@ -850,6 +830,23 @@ Le décret en fixe le nombre.
 
 Le ou la présidente de la commission d'enquête est nommé-e par le Grand
 Conseil.
+39)
+
+Introduit par L du 5 novembre 2002 (FO 2002 N° 86)
+Introduit par L du 5 novembre 2002 (FO 2002 N° 86)
+41)
+Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
+42)
+Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
+43)
+Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
+44)
+Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
+40)
+
+10
+
+151.10
 Missions et
 moyens financiers
 
@@ -861,8 +858,6 @@ organisation
 
 Art. 28f46)
 
-Procédure
-
 1
 
 La commission d'enquête se constitue et s'organise elle-même.
@@ -870,6 +865,8 @@ La commission d'enquête se constitue et s'organise elle-même.
 2
 
 Elle peut faire appel à du personnel temporaire sous contrat de droit privé.
+
+Procédure
 
 Art. 28g47) 1La commission d'enquête détermine les mesures de procédure
 nécessaires à l'accomplissement de ses missions.
@@ -923,11 +920,18 @@ Art. 28j50) 1Les magistrat-e-s judiciaires et les titulaires de fonctions publiq
 de l'Etat sont tenu-e-s de donner avec véracité des renseignements sur les
 constatations se rapportant à leurs obligations qu'ils ou elles ont faites en
 raison de leurs fonctions ou dans l'accomplissement de leur service.
-44)
+2
+
+Ils ou elles sont également tenu-e-s de signaler les documents susceptibles
+de faire l'objet de l'enquête.
+3
+
+Ils ou elles sont délié-e-s du secret de fonction à mesure qu'ils ou elles
+répondent aux injonctions de la commission d'enquête.
+
+45)
 
 Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
-Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
-46)
 Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
 47)
 Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
@@ -937,19 +941,11 @@ Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
 Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
 50)
 Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
-45)
+46)
 
 11
 
 151.10
-2
-
-Ils ou elles sont également tenu-e-s de signaler les documents susceptibles
-de faire l'objet de l'enquête.
-3
-
-Ils ou elles sont délié-e-s du secret de fonction à mesure qu'ils ou elles
-répondent aux injonctions de la commission d'enquête.
 Droit des
 personnes
 concernées
@@ -1015,6 +1011,13 @@ pénale préliminaire ou d'une procédure pénale.
 Une enquête disciplinaire ou administrative de l'Etat ne peut être engagée
 qu'avec l'autorisation de la commission d'enquête si elle concerne des affaires
 ou des personnes qui sont ou ont été visées par l'enquête de la commission.
+Les procédures en cours doivent être interrompues jusqu'à ce que la
+commission d'enquête autorise leur reprise.
+Détermination du
+Grand Conseil
+
+Art. 28p56) 1Le Grand Conseil délibère sur le rapport de la commission
+d'enquête et prend position sur les propositions qu'il contient.
 51)
 
 Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
@@ -1025,18 +1028,13 @@ Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
 Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
 55)
 Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
+56)
+Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
 52)
 
 12
 
 151.10
-Les procédures en cours doivent être interrompues jusqu'à ce que la
-commission d'enquête autorise leur reprise.
-Détermination du
-Grand Conseil
-
-Art. 28p56) 1Le Grand Conseil délibère sur le rapport de la commission
-d'enquête et prend position sur les propositions qu'il contient.
 2
 
 Il peut charger la commission d'enquête de compléter son instruction et son
@@ -1098,24 +1096,6 @@ Sont soumis au référendum populaire facultatif:
 
 a) les lois;
 b) les décrets qui entraînent des dépenses;
-
-56)
-
-Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
-Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
-58)
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-59)
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-60)
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-61)
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-57)
-
-13
-
-151.10
 c) les décrets par lesquels le Grand Conseil adresse une initiative à
 l'Assemblée fédérale;
 d) les avis que le Grand Conseil donne à l'autorité fédérale au sujet de
@@ -1123,6 +1103,22 @@ l'implantation d'une installation atomique;
 e) les décrets d'approbation des traités internationaux ou intercantonaux dont
 le contenu équivaut à l'un des actes mentionnés aux lettres a et b du
 présent alinéa;
+
+57)
+
+Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+59)
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+60)
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+61)
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+58)
+
+13
+
+151.10
 f) les décrets d'approbation des concordats conclus avec les Eglises et les
 autres communautés religieuses reconnues;
 g) d'autres actes du Grand Conseil si trente-cinq de ses membres en décident
@@ -1180,13 +1176,6 @@ Enregistrement
 Art. 35 La chancellerie d'Etat est chargée de l'enregistrement ainsi que de la
 tenue des archives.
 
-62)
-
-14
-
-Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-
-151.10
 Bulletin officiel
 
 Art. 36 1Les procès-verbaux sont imprimés et forment le Bulletin officiel des
@@ -1206,6 +1195,13 @@ Les actes du Grand Conseil sont enregistrés dans l'ordre chronologique.
 
 Un inventaire des archives du Grand Conseil est tenu constamment à jour.
 
+62)
+
+14
+
+Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+
+151.10
 Archivage
 
 Art. 37 Le dépôt des archives du Grand Conseil demeure séparé des
@@ -1261,15 +1257,6 @@ reconnues régulières.
 
 S'il y a des élections contestées, il est délibéré sur chacune d'elles.
 
-63)
-64)
-
-Abrogé par L du 5 novembre 2002 (FO 2002 N° 86)
-Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
-
-15
-
-151.10
 Assermentation
 
 Art. 4365) 1La présidente ou le président invite ensuite l'assemblée et le public
@@ -1282,6 +1269,17 @@ de ma charge."
 
 A l'appel de son nom, chaque députée ou chaque député lève la main et dit:
 
+63)
+
+Abrogé par L du 5 novembre 2002 (FO 2002 N° 86)
+Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
+65)
+Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
+64)
+
+15
+
+151.10
 "Je le promets" ou "Je le jure" ou "Je le jure devant Dieu".
 3
 
@@ -1344,28 +1342,29 @@ relevée
 
 Art. 47b68) Après avoir recueilli le préavis du Conseil d'Etat, le bureau du
 Grand Conseil peut fixer des séances de relevée dont il fixe les dates afin de
-65)
-
-Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
-Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
-67)
-Introduit par L du 5 novembre 2002 (FO 2002 N° 86)
-68)
-Introduit par L du 5 novembre 2002 (FO 2002 N° 86)
-66)
-
-16
-
-151.10
 poursuivre l'examen de l'ordre du jour d'une session ou traiter des
 recommandations, motions, motions populaires et propositions de communes
 dans les délais légaux.
+
 4. Circonstances
 graves
 
 Art. 47c69) Dans les circonstances graves, tous les membres du Grand
 Conseil sont convoqués par devoir.
 
+66)
+
+Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
+Introduit par L du 5 novembre 2002 (FO 2002 N° 86)
+68)
+Introduit par L du 5 novembre 2002 (FO 2002 N° 86)
+69)
+Introduit par L du 5 novembre 2002 (FO 2002 N° 86)
+67)
+
+16
+
+151.10
 Convocation
 
 Art. 4870) 1Les député-e-s sont convoqué-e-s au moins quinze jours à
@@ -1417,19 +1416,6 @@ délibérations
 
 Art. 50 1Avant chaque session, le bureau du Grand Conseil prépare le
 programme des délibérations conformément à l'article 9, lettre a.
-69)
-
-Introduit par L du 5 novembre 2002 (FO 2002 N° 86)
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 5
-novembre 2002 (FO 2002 N° 86)
-71)
-Introduit par L du 5 novembre 2002 (FO 2002 N° 86) et modifié par L du 29 mars 2006 (FO
-2006 N° 26)
-70)
-
-17
-
-151.10
 2
 
 Le programme adopté fait règle, à moins que le Grand Conseil n'en décide
@@ -1440,6 +1426,17 @@ bureau
 Art. 51 Si les circonstances l'exigent, le président du Grand Conseil peut
 convoquer le bureau au cours de la session.
 
+70)
+
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 5
+novembre 2002 (FO 2002 N° 86)
+71)
+Introduit par L du 5 novembre 2002 (FO 2002 N° 86) et modifié par L du 29 mars 2006 (FO
+2006 N° 26)
+
+17
+
+151.10
 Quorum
 
 Art. 52 Le Grand Conseil ne peut délibérer valablement que si les membres
@@ -1515,6 +1512,11 @@ Les objets à teneur de la loi sont inscrits à l'ordre du jour de façon
 
 Ils sont présentés dans l'ordre suivant, selon les échéances légales ou
 réglementaires et les besoins:
+a) assermentations;
+b) élections:
+– de la présidente ou du président, des vice-présidentes ou des viceprésidents, des secrétaires et des scrutatrices ou des scrutateurs;
+– des autorités et de la magistrature judiciaires;
+
 72)
 73)
 
@@ -1524,10 +1526,6 @@ Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
 Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
 
 151.10
-a) assermentations;
-b) élections:
-– de la présidente ou du président, des vice-présidentes ou des viceprésidents, des secrétaires et des scrutatrices ou des scrutateurs;
-– des autorités et de la magistrature judiciaires;
 – des commissions permanentes;
 c) programme de législature;
 d) budget ou comptes de l'Etat;
@@ -1587,6 +1585,15 @@ Art. 6076) 1En présentant un rapport ou une proposition, le Conseil d'Etat peut
 prévoir qu'une proposition de député-e, une motion populaire ou une
 proposition de communes ayant quelque connexité avec son projet soit
 discutée par la même occasion.
+2
+
+La proposition de député-e est alors traitée comme un postulat, à moins que
+son premier signataire n'y renonce parce qu'elle serait devenue sans objet.
+3
+
+La motion populaire ou la proposition de communes est traitée selon les
+articles 83 à 84b et 90.
+
 74)
 
 Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
@@ -1598,14 +1605,6 @@ Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
 19
 
 151.10
-2
-
-La proposition de député-e est alors traitée comme un postulat, à moins que
-son premier signataire n'y renonce parce qu'elle serait devenue sans objet.
-3
-
-La motion populaire ou la proposition de communes est traitée selon les
-articles 83 à 84b et 90.
 Débat
 
 Art. 6177) 1Les rapports et les propositions du Conseil d'Etat, selon leur nature
@@ -1666,6 +1665,11 @@ Débat
 Art. 6579) Pour les rapports des commissions, les dispositions de l'article 61,
 alinéas 1 et 2, sont applicables par analogie.
 
+Section 4: Propositions des députés
+Forme
+
+Art. 6680) 1Tout membre du Grand Conseil, seul ou avec des cosignataires, a
+le droit de déposer par écrit une proposition sous une des formes suivantes:
 77)
 
 Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
@@ -1673,16 +1677,13 @@ Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 e
 novembre 2002 (FO 2002 N° 86)
 79)
 Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
+80)
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
 78)
 
 20
 
 151.10
-Section 4: Propositions des députés
-Forme
-
-Art. 6680) 1Tout membre du Grand Conseil, seul ou avec des cosignataires, a
-le droit de déposer par écrit une proposition sous une des formes suivantes:
 a) interpellation;
 b) projet de résolution;
 c) projet de loi ou de décret;
@@ -1746,18 +1747,6 @@ sous-amendements.
 
 Est toutefois réservé le droit du premier signataire de la proposition de la
 retirer de l'ordre du jour conformément à l'article 66, alinéa 3.
-80)
-
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 5
-novembre 2002 (FO 2002 N° 86)
-82)
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-81)
-
-21
-
-151.10
 Propositions
 acceptées
 
@@ -1765,6 +1754,17 @@ Art. 70 1Le Conseil d'Etat donne suite, dans un délai de deux ans, aux
 propositions acceptées. Lorsque l'étude ou les mesures décidées ne sont pas
 menées à chef dans ce délai, le Conseil d'Etat adresse un rapport
 intermédiaire au Grand Conseil.
+
+81)
+
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 5
+novembre 2002 (FO 2002 N° 86)
+82)
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+
+21
+
+151.10
 2
 
 Le Conseil d'Etat fait mention chaque année, dans son rapport de gestion, de
@@ -1827,6 +1827,15 @@ consister notamment dans un voeu, une protestation ou un message. Une
 proposition susceptible d'être l'objet d'une loi, d'un décret, d'une motion ou d'un
 postulat, ne peut tendre au vote d'une résolution.
 
+Traitement
+
+Art. 74 1Le projet de résolution est développé par un des signataires et
+discuté immédiatement. Il est accepté s'il réunit les deux tiers au moins des
+voix des membres présents dans la salle.
+2
+
+Avant le vote, le président rappelle l'exigence de cette majorité qualifiée et fait
+établir le nombre des membres présents dans la salle.
 83)
 
 Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
@@ -1838,16 +1847,6 @@ Introduit par L du 5 novembre 2002 (FO 2002 N° 86)
 22
 
 151.10
-Traitement
-
-Art. 74 1Le projet de résolution est développé par un des signataires et
-discuté immédiatement. Il est accepté s'il réunit les deux tiers au moins des
-voix des membres présents dans la salle.
-2
-
-Avant le vote, le président rappelle l'exigence de cette majorité qualifiée et fait
-établir le nombre des membres présents dans la salle.
-
 c) Projet de loi ou de décret
 Traitement
 
@@ -1904,25 +1903,30 @@ Retrait
 Art. 75c89) Tous les signataires d'une proposition de recommandation
 peuvent, en tout temps mais au plus tard avant la votation finale, la retirer de
 l'ordre du jour par une déclaration écrite adressée au président.
+
+Traitement
+a) délai
+
+Art. 75d90) D'entente avec le bureau, la présidente ou le président du Grand
+Conseil prend les dispositions nécessaires pour que toutes les propositions de
+
 86)
 
 Teneur selon L du 4 décembre 2001 (FO 2001 N° 94)
 Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
 88)
 Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+89)
+Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+90)
+Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
 87)
 
 23
 
 151.10
-Traitement
-a) délai
-
-Art. 75d90) D'entente avec le bureau, la présidente ou le président du Grand
-Conseil prend les dispositions nécessaires pour que toutes les propositions de
 recommandation soient mises en discussion la session qui suit celle de son
 dépôt, sauf urgence décidée conformément à l'article 67, alinéa 2.
-
 b) mode
 
 Art. 75e91) 1La proposition de recommandation est développée oralement par
@@ -1977,26 +1981,6 @@ Le développement écrit peut être déposé en tout temps. Il est immédiatemen
 communiqué aux député-e-s et aux membres du Conseil d'Etat. La présidente
 ou le président demande lors de la prochaine session ordinaire si la motion est
 combattue. Si elle ne l'est pas, elle est réputée prise en considération.
-
-89)
-
-Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
-91)
-Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-92)
-Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-93)
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-94)
-Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
-95)
-Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
-90)
-
-24
-
-151.10
 3
 
 Le Conseil d'Etat exprime sa position immédiatement après le développement
@@ -2004,6 +1988,22 @@ oral de la motion. Si cette dernière est combattue ou amendée par le Conseil
 d'Etat ou par un-e député-e, une discussion générale est ouverte ensuite et, à
 la clôture du débat, le Grand Conseil se prononce, par un vote, sur la prise en
 considération.
+
+91)
+
+Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+93)
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+94)
+Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
+95)
+Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
+92)
+
+24
+
+151.10
 4
 
 Après le développement de la motion, le Grand Conseil ou le Conseil d'Etat
@@ -2062,22 +2062,26 @@ Définition
 Art. 81a98) La question est une demande d'explication simple adressée par
 écrit au Conseil d'Etat sur n'importe quel objet ressortissant à la politique ou à
 l'administration cantonale.
+
+Dépôt
+
+Art. 81b99) 1La question doit être déposée auprès de la présidente ou du
+président du Grand Conseil au plus tard dans la demi-heure qui suit l'ouverture
+de la session pour pouvoir y être traitée.
 96)
 
 Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
 Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
 98)
 Introduit par L du 5 novembre 2002 (FO 2002 N° 86)
+99)
+Introduit par L du 5 novembre 2002 (FO 2002 N° 86) et modifié par L du 30 avril 2003 (FO
+2003 No 35)
 97)
 
 25
 
 151.10
-Dépôt
-
-Art. 81b99) 1La question doit être déposée auprès de la présidente ou du
-président du Grand Conseil au plus tard dans la demi-heure qui suit l'ouverture
-de la session pour pouvoir y être traitée.
 2
 
 Dans les autres cas, la question est traitée à la session ordinaire suivante.
@@ -2137,18 +2141,17 @@ Art. 82e106)
 
 1
 
-Traitement de la
-proposition d'avis
-
-Art. 82f107) 1La proposition d'avis est portée à l'ordre du jour de la séance qui
-suit son dépôt, sous réserve de l'article 67, alinéa 1.
-
 La proposition d'avis doit être entièrement rédigée.
 
 2
 
 Elle doit contenir au moins une conclusion.
 
+Traitement de la
+proposition d'avis
+
+Art. 82f107) 1La proposition d'avis est portée à l'ordre du jour de la séance qui
+suit son dépôt, sous réserve de l'article 67, alinéa 1.
 2
 
 Elle est développée par l'un-e des signataires et discutée immédiatement.
@@ -2157,13 +2160,16 @@ Elle est développée par l'un-e des signataires et discutée immédiatement.
 
 Les articles 102, alinéas 1 et 2, 104, 105 et 106 sont applicables par analogie.
 
-99)
+Envoi de la
+proposition d'avis
+au Conseil d'Etat
 
-Introduit par L du 5 novembre 2002 (FO 2002 N° 86) et modifié par L du 30 avril 2003 (FO
-2003 No 35)
+Art. 82g108) L'avis du Grand Conseil est adressé sans délai au Conseil d'Etat
+par la chancellerie d'Etat.
+
 100)
+
 Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
-101)
 Introduit par L du 5 novembre 2002 (FO 2002 N° 86)
 102)
 Introduit par L du 29 mars 2006 (FO 2006 N° 26)
@@ -2177,17 +2183,13 @@ Introduit par L du 29 mars 2006 (FO 2006 N° 26)
 Introduit par L du 29 mars 2006 (FO 2006 N° 26)
 107)
 Introduit par L du 29 mars 2006 (FO 2006 N° 26)
+108)
+Introduit par L du 29 mars 2006 (FO 2006 N° 26)
+101)
 
 26
 
 151.10
-Envoi de la
-proposition d'avis
-au Conseil d'Etat
-
-Art. 82g108) L'avis du Grand Conseil est adressé sans délai au Conseil d'Etat
-par la chancellerie d'Etat.
-
 Information du
 Grand Conseil
 
@@ -2244,11 +2246,16 @@ Le Conseil d'Etat exprime oralement sa position lors de la mise en discussion
 de la motion populaire. Si cette dernière n'est pas combattue, elle est réputée
 prise en considération. Si, au contraire, elle est combattue par le Conseil d'Etat
 ou par un-e député-e, une discussion générale est ouverte et, à la clôture du
-108)
+débat, le Grand Conseil se prononce, par un vote, sur sa prise en
+considération.
+3
+
+Après la prise de position du Conseil d'Etat, le Grand Conseil peut toutefois
+décider le renvoi de la discussion à une prochaine séance ou à la session
+suivante.
+109)
 
 Introduit par L du 29 mars 2006 (FO 2006 N° 26)
-Introduit par L du 29 mars 2006 (FO 2006 N° 26)
-110)
 Teneur selon L du 5 novembre 2002 (FO 2002 N° 86) et L du 28 mars 2006 (FO 2006 N° 26)
 111)
 Introduit par L du 28 mars 2006 (FO 2006 N° 26)
@@ -2260,18 +2267,11 @@ Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
 114)
 Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et modifié par L
 du 28 mars 2006 (FO 2006 N° 26)
-109)
+110)
 
 27
 
 151.10
-débat, le Grand Conseil se prononce, par un vote, sur sa prise en
-considération.
-3
-
-Après la prise de position du Conseil d'Etat, le Grand Conseil peut toutefois
-décider le renvoi de la discussion à une prochaine séance ou à la session
-suivante.
 4
 
 Si la motion populaire est acceptée, le Conseil d'Etat y donne suite en
@@ -2335,13 +2335,6 @@ sont détruits ou renvoyés à leurs auteurs.
 
 Il n'est pas tenu compte des envois anonymes.
 
-115)
-
-28
-
-Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
-
-151.10
 Traitement
 
 Art. 89116) 1Une lettre ou une pétition en rapport avec un objet inscrit à l'ordre
@@ -2352,6 +2345,16 @@ de cet objet.
 Une pétition sans rapport avec un objet inscrit à l'ordre du jour du Grand
 Conseil est, en principe, renvoyée pour étude et rapport à la commission des
 pétitions et des grâces.
+115)
+116)
+
+28
+
+Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
+Teneur selon L du 5 novembre 2002 (FO 2002 N° 86) et L du 15 mars 2005
+(FO 2005 N° 22)
+
+151.10
 3
 
 Dans les deux cas, le Grand Conseil est informé de la réception de cette
@@ -2407,20 +2410,6 @@ tribune. Les autres oratrices ou orateurs parlent debout de leur place.
 
 Les rapporteuses ou les rapporteurs des commissions prennent place au
 siège de la rapporteuse ou du rapporteur. Ils parlent debout de cette place.
-116)
-
-Teneur selon L du 5 novembre 2002 (FO 2002 N° 86) et L du 15 mars 2005
-(FO 2005 N° 22)
-117)
-RSN 151.115
-118)
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-119)
-Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
-
-29
-
-151.10
 4
 
 Pour les développements oraux des interpellations, des projets de résolution,
@@ -2430,6 +2419,20 @@ Débats restreints
 
 Art. 94120) 1Dans les débats d'entrée en matière, le temps de parole est, sauf
 exception, limité à:
+
+117)
+
+RSN 151.115
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+119)
+Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
+120)
+Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
+118)
+
+29
+
+151.10
 – 5 minutes pour les présidentes ou les présidents des commissions, les
 rapporteuses ou les rapporteurs de commissions et pour la ou le porteparole de chaque groupe ou parti;
 – 3 minutes pour les député-e-s intervenant à titre personnel;
@@ -2488,14 +2491,6 @@ Récusation
 Art. 100121) 1Si l'objet en discussion concerne en particulier un député ou l'un
 de ses parents et alliés, jusqu'au troisième degré inclusivement, ce député doit
 se retirer pendant la discussion et la votation.
-
-120)
-
-30
-
-Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
-
-151.10
 2
 
 Cette disposition n'est pas applicable lors d'une élection.
@@ -2509,6 +2504,13 @@ discussion close.
 
 Cinq députés au moins peuvent demander en tout temps la clôture de la
 discussion. Cette demande doit être immédiatement mise aux voix. Si la
+121)
+
+30
+
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+
+151.10
 clôture est prononcée, la parole n'est plus donnée qu'aux orateurs qui étaient
 inscrits avant le vote, aux rapporteurs d'une commission et au Conseil d'Etat.
 
@@ -2567,17 +2569,6 @@ b) forme
 Art. 106 Tout amendement ou sous-amendement doit être remis par écrit au
 président avant d'être mis en discussion.
 
-121)
-
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
-123)
-Teneur selon L du 4 décembre 2001 (FO 2001 N° 94)
-122)
-
-31
-
-151.10
 c) renvoi
 
 Art. 107 1Le Conseil d'Etat peut demander qu'un amendement adopté soit
@@ -2592,6 +2583,15 @@ législature
 Art. 108 Les travaux commencés dans une législature sont reportés à l'ordre
 du jour de la législature suivante.
 
+122)
+123)
+
+Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
+Teneur selon L du 4 décembre 2001 (FO 2001 N° 94)
+
+31
+
+151.10
 CHAPITRE 6
 Votations
 Objet de la
@@ -2661,15 +2661,6 @@ Rôle du président
 Art. 115 Le président ne vote pas, sauf au scrutin secret. En cas d'égalité, il
 départage; dans ce cas, il peut motiver son vote.
 
-124)
-125)
-
-32
-
-Teneur selon L du 22 février 2005 (FO 2005 N° 19) avec effet au 1er juillet 2005
-Abrogé par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-
-151.10
 Clause d'urgence
 
 Art. 116126) Lorsqu'un projet de loi est muni de la clause d'urgence, l'examen
@@ -2683,7 +2674,19 @@ Art. 116a127) Pour qu'un acte du Grand Conseil soit soumis au référendum
 facultatif, au sens de l'article 32, alinéa 1, lettre g, il faut qu'une demande écrite
 signée par trente-cinq députés au moins soit remise au président avant la
 votation finale.
+124)
 
+Teneur selon L du 22 février 2005 (FO 2005 N° 19) avec effet au 1er juillet 2005
+Abrogé par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+126)
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+127)
+Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+125)
+
+32
+
+151.10
 CHAPITRE 7
 Elections
 Section 1: Dispositions générales
@@ -2720,13 +2723,19 @@ Section 2: Elections judiciaires
 Dispositions
 applicables
 
-Art. 121128) 1Les articles 117 à 119 s'appliquent à l'élection des magistrats de
-l'ordre judiciaire, des assesseurs de l'autorité tutélaire et de leurs suppléants
-sous réserve des dispositions des articles 122 à 124.
+Art. 121128)
+
+1
+
+Les articles 117 à 119 s'appliquent à l'élection:
+
+a) des magistrats de l'ordre judiciaire;
+b) des assesseurs de l'autorité tutélaire;
+c) à l'élection des juré-e-s cantonaux.
 2
 
-Ils s'appliquent à l'élection des juré-e-s cantonaux, sous réserve de l'article
-125.
+Les dispositions des articles 122 à 125 sont au surplus réservées.
+
 Magistrats et
 assesseurs de
 l'autorité tutélaire
@@ -2739,18 +2748,6 @@ session.
 
 Les candidatures ainsi annoncées peuvent l'être à nouveau avant le premier
 tour, pour chaque poste faisant l'objet d'un scrutin séparé.
-
-126)
-
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-128)
-Teneur selon L du 27 janvier 2004 (FO 2004 N° 10)
-127)
-
-33
-
-151.10
 3
 
 Sauf déclaration contraire, le titulaire d'une fonction est considéré comme
@@ -2769,6 +2766,14 @@ présentés ensemble, sur une seule liste.
 Sont ensuite présentés, poste par poste, les candidats en compétition et, pour
 le second tour de scrutin, les candidats sans concurrent qui n'ont pas obtenu la
 majorité absolue au premier.
+128)
+
+Teneur selon L du 27 janvier 2004 (FO 2004 N° 10) et L du 30 janvier 2007 (FO 2007 N° 11)
+avec effet au 1er janvier 2008
+
+33
+
+151.10
 c) renvoi de
 l'élection
 
@@ -2782,15 +2787,14 @@ De nouvelles candidatures peuvent alors être présentées.
 d) assermentation
 des magistrats
 
-Art. 124a129) Lors de leur entrée en fonction, les magistrates et les magistrats,
-leurs suppléantes et leurs suppléants ordinaires prêtent serment devant le
-Grand Conseil selon les termes prévus par la loi d'organisation judiciaire
-neuchâteloise.
+Art. 124a129) Lors de leur entrée en fonction, les magistrates et les magistrats
+prêtent serment devant le Grand Conseil selon les termes prévus par la loi
+d'organisation judiciaire neuchâteloise (OJN), du 27 juin 1979130).
 
 Jurés cantonaux
 
-Art. 125 1L'élection des jurés cantonaux a lieu à la majorité relative. En cas
-d'égalité de suffrages au second tour, s'il y a compétition, le sort décide.
+Art. 125131) 1L'élection des jurés cantonaux a lieu à la majorité relative. En
+cas d'égalité de suffrages au second tour, s'il y a compétition, le sort décide.
 2
 
 Lorsque dans un district le nombre des candidats présentés ne dépasse pas
@@ -2798,10 +2802,10 @@ celui des jurés à élire, les candidats sont élus sans vote.
 3
 
 Les candidats sont présentés conformément aux règles édictées aux articles
-44a à 44e de la loi d'organisation judiciaire neuchâteloise, du 27 juin 1979130).
+44a à 44e OJN.
 Jurés fédéraux
 
-Art. 126131)
+Art. 126132)
 
 CHAPITRE 8
 Dispositions financières
@@ -2824,18 +2828,6 @@ b) droit
 Art. 128 1L'indemnité de présence n'est due qu'aux députés qui ont signé la
 liste de présence à l'ouverture de la séance ou qui se sont annoncés aux
 scrutateurs pendant la première heure de la séance.
-
-129)
-
-Introduit par L du 27 janvier 2004 (FO 2004 N° 10)
-RSN 161.1
-131)
-Abrogé par L du 27 janvier 2004 (FO 2004 N° 10)
-130)
-
-34
-
-151.10
 2
 
 Le président peut décider un appel nominal pendant la séance. Les députés
@@ -2845,9 +2837,26 @@ Membres du
 bureau et des
 commissions
 
-Art. 129132) 1Les membres du bureau, des commissions et des souscommissions, réunis en dehors des séances du Grand Conseil, reçoivent les
+Art. 129133) 1Les membres du bureau, des commissions et des souscommissions, réunis en dehors des séances du Grand Conseil, reçoivent les
 indemnités prévues par l'article 127 pour autant que les séances auxquelles ils
 prennent part durent au moins deux heures.
+
+129)
+
+Introduit par L du 27 janvier 2004 (FO 2004 N° 10) et modifié par L du 30 janvier 2007 (FO
+2007 N° 11) avec effet au 1er janvier 2008
+130)
+RSN 161.1
+131)
+Teneur selon L du 30 janvier 2007 (Fo 2007 N° 11) avec effet au 1er janvier 2008
+132)
+Abrogé par L du 27 janvier 2004 (FO 2004 N° 10)
+133)
+Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
+
+34
+
+151.10
 2
 
 Lorsque les séances durent moins de deux heures, l'indemnité de présence
@@ -2862,20 +2871,20 @@ indemnités versées aux titulaires de fonctions publiques.
 Commissairesrapporteuses ou
 commissairesrapporteurs
 
-Art. 130133) Chaque commissaire chargé d'établir un rapport écrit reçoit une
+Art. 130134) Chaque commissaire chargé d'établir un rapport écrit reçoit une
 double indemnité de présence.
 
 Présidentes ou
 présidents de
 groupe
 
-Art. 130a134) Chaque présidente ou président de groupe reçoit une indemnité
+Art. 130a135) Chaque présidente ou président de groupe reçoit une indemnité
 forfaitaire de 1000 francs par année de législature.
 
 Séances de
 groupes
 
-Art. 131135) Pour les séances de groupes auxquelles ils participent, les
+Art. 131136) Pour les séances de groupes auxquelles ils participent, les
 membres du Grand Conseil reçoivent une indemnité de présence
 conformément aux dispositions de l'article 129 à raison de deux séances au
 maximum par session.
@@ -2884,7 +2893,7 @@ Financement des
 partis et des
 groupes
 
-Art. 131a136) 1Chaque parti représenté au Grand Conseil reçoit une indemnité
+Art. 131a137) 1Chaque parti représenté au Grand Conseil reçoit une indemnité
 annuelle de 700 francs par membre élu.
 2
 
@@ -2906,23 +2915,8 @@ CHAPITRE 9
 Dispositions finales
 Abrogation
 
-Art. 132 Le règlement du Grand Conseil, du 6 novembre 1967137), est abrogé.
+Art. 132 Le règlement du Grand Conseil, du 6 novembre 1967138), est abrogé.
 
-132)
-
-Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
-Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
-134)
-Introduit par L du 5 novembre 2002 (FO 2002 N° 86)
-135)
-Teneur selon L du 17 mai 2000 (FO 2000 N° 40) avec effet au 1er janvier 2000
-136)
-Teneur selon L du 17 mai 2000 (FO 2000 N° 40) avec effet au 1er janvier 2000
-133)
-
-35
-
-151.10
 Référendum
 
 Art. 133 La présente loi est soumise au référendum facultatif.
@@ -2934,18 +2928,31 @@ présente loi. Elle entrera en vigueur dès sa promulgation.
 
 Loi promulguée par le Conseil d'Etat le 13 mai 1993.
 L'entrée en vigueur est immédiate.
+134)
 
-Modification temporaire selon la loi du 6 décembre 2006138)
+Teneur selon L du 5 novembre 2002 (FO 2002 N° 86)
+Introduit par L du 5 novembre 2002 (FO 2002 N° 86)
+136)
+Teneur selon L du 17 mai 2000 (FO 2000 N° 40) avec effet au 1er janvier 2000
+137)
+Teneur selon L du 17 mai 2000 (FO 2000 N° 40) avec effet au 1er janvier 2000
+138)
+RLN III 842
+135)
+
+35
+
+151.10
+
+Modification temporaire selon la loi du 6 décembre 2006139)
 Art. 127, al. 1
 Pour les années 2007 et 2008, tout député reçoit une indemnité de présence
 de 90 francs pour chaque séance du Grand Conseil.
 
-137)
-138)
+139)
 
 36
 
-RLN III 842
 FO 2006 N° 95
 
 151.10
@@ -3052,6 +3059,7 @@ b) Présidence
 Rôle
 
 10
+
 37
 
 151.10
