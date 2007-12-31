@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.450"
 title: "Gesetz über die Kantonale Pensionskasse Graubünden"
 lang: "it"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/49720/it"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/49729/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9395"
 format: "pdf"
 ---
@@ -13,33 +13,35 @@ format: "pdf"
 del 16 giugno 2005
 Il Gran Consiglio del Cantone dei Grigioni 1 ,
 visto l'art. 31 della Costituzione cantonale 2 ;
-visto il messaggio del Governo del 1 marzo 2005 3 ,
+visto il messaggio del Governo del 1° marzo 2005 3 ,
 decide:
 I.
 
 In generale
 
 Art.
+1
 
 1
 
 Nome, forma
 giuridica, scopo
 
-1 La Cassa cantonale pensioni dei Grigioni è un istituto non autonomo di diritto pubblico del Cantone dei Grigioni.
+4 La Cassa cantonale pensioni dei Grigioni è un istituto autonomo di diritto pubblico del Cantone dei Grigioni con sede
+
+a Coira. Essa viene iscritta nel registro di commercio del Cantone dei Grigioni.
 2 Essa offre ai suoi assicurati e ai loro superstiti protezione contro le conseguenze economiche di vecchiaia, invalidità e
 
 morte.
 Art.
 
-2
+2 5
 
 Garanzia dello Stato
 
-Il Cantone garantisce le prestazioni assicurate fino al completo finanziamento residuo. A partire da questo momento,
-esso concede alla Cassa per un periodo massimo di dieci anni una garanzia di al massimo il 15 percento del capitale di
-copertura per la costituzione di riserve di fluttuazione. Quando le riserve della Cassa raggiungono il 15 percento del
-capitale di copertura, la garanzia dello Stato scade definitivamente.
+Il Cantone concede alla Cassa al massimo fino al 31 dicembre 2015 una garanzia di al massimo il 15 percento del
+capitale di copertura per la costituzione di riserve di fluttuazione. Quando le riserve della Cassa raggiungono il 15
+percento del capitale di copertura, la garanzia dello Stato scade definitivamente.
 II.
 
 Membri
@@ -50,31 +52,15 @@ Art.
 
 Cerchia degli assicurati
 
-1 Sono obbligati ad assicurarsi presso la Cassa:
+1
 
-a)
+6 I collaboratori del Cantone dei Grigioni e dei suoi istituti autonomi sono obbligatoriamente assicurati presso la Cassa.
 
-i collaboratori del Cantone dei Grigioni e dei suoi istituti non autonomi;
+2
 
-b)
+7 I collaboratori della Banca Cantonale Grigione, dei comuni, delle corporazioni comunali, dei circoli e dei tribunali
 
-i collaboratori degli istituti autonomi di diritto pubblico cantonale;
-
-c)
-
-i collaboratori della Banca cantonale grigione, fino al finanziamento residuo;
-
-d)
-
-i docenti che insegnano presso scuole popolari pubbliche nel Cantone dei Grigioni, fino al finanziamento residuo;
-
-e)
-
-i forestali che lavorano per comuni grigionesi o per altri enti di diritto pubblico, fino al finanziamento residuo.
-
-2 I tribunali distrettuali e gli enti responsabili delle scuole dell'infanzia riconosciuti a livello cantonale possono assicurare a
-
-titolo facoltativo presso la Cassa i propri collaboratori.
+distrettuali sono considerati assicurati facoltativi.
 3 La Commissione amministrativa può accettare come assicurati a titolo facoltativo altri collaboratori di enti di diritto
 
 pubblico e di istituzioni di diritto privato che assolvono prevalentemente compiti di carattere pubblico.
@@ -113,7 +99,6 @@ Stipendio assicurato
 1 Viene assicurato lo stipendio annuo decurtato di una quota di coordinamento pari al 25 percento di questo stipendio
 
 annuo. La quota di coordinamento ammonta tuttavia almeno al 125 percento della rendita minima semplice di vecchiaia
-
 AVS.
 2 Lo stipendio annuo corrisponde allo stipendio base annuo presumibile compresa la 13a mensilità. Le indennità sociali e
 
@@ -162,7 +147,7 @@ Contributi di risparmio
 
 17,0
 
-50-54
+50–54
 
 19,0
 
@@ -219,7 +204,6 @@ portato all'invalidità.
 
 stipendio assicurato. In seguito essa viene sostituita dalla rendita di vecchiaia. Durante il persistere dell'invalidità l'avere
 a risparmio, interessi compresi, continua ad essere alimentato, senza pagamento di contributi, fino al compimento del
-
 65° anno di età.
 3 La persona parzialmente invalida ha diritto ad una rendita corrispondente al suo grado d'invalidità, qualora il grado
 
@@ -264,7 +248,7 @@ c)
 dell'importo annuo della pensione vedovile.
 3
 
-4 Le disposizioni sulla pensione vedovile valgono anche per le unioni domestiche registrate.
+8 Le disposizioni sulla pensione vedovile valgono anche per le unioni domestiche registrate.
 
 Art.
 
@@ -298,7 +282,7 @@ della persona assicurata. Le prestazioni assicurative di altri assicuratori ai s
 tenute in considerazione.
 3
 
-5 Queste disposizioni valgono anche per le unione domestiche registrate sciolte con sentenza giudiziaria.
+9 Queste disposizioni valgono anche per le unione domestiche registrate sciolte con sentenza giudiziaria.
 
 Art.
 
@@ -326,14 +310,17 @@ d)
 la dichiarazione riguardo al reciproco sostegno è stata inoltrata per iscritto e comprovatamente quando entrambi i
 partner erano ancora in vita.
 
-2 ... 6
+2 ... 10
 3 La rendita per il convivente ammonta al 75 percento della pensione vedovile. Vengono computate prestazioni per
 
 superstiti di altre assicurazioni sociali e gli alimenti da procedure di divorzio.
 4 Il diritto ad una rendita per il convivente deve essere fatto valere per iscritto entro tre mesi dalla morte della persona
 
 assicurata deceduta.
-Art. 15
+
+Art.
+
+15
 
 Inizio e fine del diritto alla pensione vedovile e alla rendita per il convivente
 
@@ -344,7 +331,9 @@ con il decesso o con il matrimonio.
 2 Se il diritto si estingue in seguito a matrimonio, sussiste il diritto ad un'indennità unica per un ammontare pari all'importo
 
 annuo della pensione vedovile rispettivamente della rendita per il convivente.
-Art. 16
+Art.
+
+16
 
 Rendita per orfani/rendita per figli
 1. In generale
@@ -414,7 +403,6 @@ Perdita dei diritti alle prestazioni assicurative
 
 una prestazione, poiché l'avente diritto ha provocato la morte o l'invalidità per grave colpa oppure si oppone a un
 provvedimento d'integrazione.
-
 2 Essa non compensa rifiuti delle prestazioni o riduzioni delle prestazioni dell'AINF o dell'AM, se l'invalidità o la morte
 
 sono state provocate in modo colpevole.
@@ -426,6 +414,7 @@ Prestazione d'uscita
 
 1 Chi lascia la Cassa prima che subentri un caso di previdenza ha diritto ad una prestazione d'uscita.
 2 La prestazione d'uscita corrisponde all'avere a risparmio.
+
 3 Le persone assicurate che hanno più di 50 anni e che da almeno dieci anni sono membri della Cassa, dopo la
 
 rescissione del contratto di lavoro possono restare membri a titolo facoltativo.
@@ -461,7 +450,10 @@ Organizzazione
 
 Governo e Gran Consiglio
 
-1 Il Governo esercita la vigilanza sulla Cassa. Esso approva il conto annuale e nomina la Commissione amministrativa.
+11 Il Governo esercita la vigilanza sulla Cassa. Esso approva il conto annuale e nomina la Commissione amministrativa
+e la direzione.
+1
+
 2 Annualmente deve essere allestito un resoconto all'indirizzo del Gran Consiglio in merito alla gestione e alla contabilità
 
 della Cassa.
@@ -489,34 +481,35 @@ Comuni
 
 c)
 
-Banca cantonale grigione
+Banca Cantonale Grigione
 
 1 membro
 
-3 I comuni e la Banca cantonale grigione hanno diritto di presentare candidature.
+3 I comuni e la Banca Cantonale Grigione hanno diritto di presentare candidature.
 4 Per la nomina dei cinque rappresentanti del personale esiste il seguente diritto vincolante di presentare candidature:
 
 a)
 
 le associazioni del personale dei collaboratori cantonali
 
+3 membri
+
 b)
 
 la Federazione degli insegnanti grigioni
 
+1 membro
+
 c)
 
-la Commissione del personale della Banca cantonale
-grigione 1 membro
-
-3 membri
+la Commissione del personale della Banca Cantonale Grigione
 
 1 membro
 
 5 La Commissione amministrativa nomina la presidenza. Essa delibera validamente se sono presenti almeno cinque
 
 membri. Essa prende le sue decisioni a maggioranza semplice.
-6 Qualora i collaboratori della Banca cantonale grigione escano dalla Cassa, la Banca perde il diritto di far parte della
+6 Qualora i collaboratori della Banca Cantonale Grigione escano dalla Cassa, la Banca perde il diritto di far parte della
 
 Commissione.
 Art.
@@ -526,10 +519,9 @@ Art.
 2. Compiti
 
 Oltre ai compiti indicati nella presente legge la Commissione amministrativa è competente per
-
 a)
 
-la gestione strategica della Cassa;
+12 la gestione strategica e l'organizzazione della Cassa;
 
 b)
 
@@ -561,7 +553,11 @@ l'approvazione del conto annuale all'indirizzo del Governo;
 
 i)
 
-proposte di revisione della legge all'indirizzo del Governo.
+proposte di revisione della legge all'indirizzo del Governo;
+
+k)
+
+13 la regolamentazione del diritto di firma dell'Amministrazione.
 
 Art.
 
@@ -579,9 +575,11 @@ Art.
 Rimedi giuridici
 
 1 Contro le decisioni dell'Amministrazione può essere presentata opposizione alla Commissione amministrativa.
-2 Contro le decisioni della Commissione amministrativa può essere promossa un'azione contro il Cantone dei Grigioni
+2
 
-dinanzi al Tribunale amministrativo.
+14 Contro le decisioni della Commissione amministrativa può essere promossa un'azione dinanzi al Tribunale
+
+amministrativo.
 VI.
 Art.
 
@@ -592,7 +590,7 @@ Misure di risanamento
 
 1 La Commissione amministrativa decide in merito a misure di risanamento. Possono essere sfruttate tutte le misure
 
-previste dalla LPP 7 . In particolare possono essere decise le misure seguenti:
+previste dalla LPP 15 . In particolare possono essere decise le misure seguenti:
 a)
 
 un tasso inferiore al tasso minimo LPP per gli interessi sull'avere a risparmio;
@@ -618,22 +616,60 @@ Art.
 Garanzia della rendita precedente
 
 1 Le rendite di base costituitesi in base al vecchio diritto rimangono invariate.
-2 Gli accrediti supplementari a garanzia della rendita precedente, introdotti per l'1.1.2001 8 con la revisione totale
+2 Gli accrediti supplementari a garanzia della rendita precedente, introdotti per l'1.1.2001 con la revisione totale
 
 dell'ordinanza sulla Cassa cantonale pensioni, vengono mantenuti.
 Art.
 
 29
 
-Adeguamento
-dei tassi di conversione
+Adeguamento dei tassi di conversione
 
-Negli anni 2006-2009 la Commissione amministrativa adegua gradualmente all'inizio di ogni anno i tassi di conversione
+Negli anni 2006–2009 la Commissione amministrativa adegua gradualmente all'inizio di ogni anno i tassi di conversione
 indicati nell'articolo 8 capoverso 2 alle basi tecniche.
 Art.
 
-30 9
+30 16
 
+Art.
+
+30a 17)
+
+Trasferimento degli attivi e dei passivi
+
+1 Con l'entrata in vigore della presente legge, l'istituto autonomo di diritto pubblico assume gli attivi e i passivi del
+
+precedente istituto non autonomo.
+2 Il passaggio dei fondi interessati e dei diritti reali limitati alla Cassa cantonale pensioni dei Grigioni viene iscritto nel
+
+registro fondiario. L'iscrizione viene effettuata a titolo gratuito dopo la relativa notificazione.
+3 Il Governo designa i fondi e i diritti che passano alla Cassa cantonale pensioni dei Grigioni.
+
+Art.
+
+30b 18
+
+Imposta sul trapasso di proprietà
+
+La costituzione dell'istituto autonomo non rappresenta una fattispecie di trapasso di proprietà.
+Art.
+
+30c 19
+
+Diritto pubblico sugli appalti pubblici
+
+La Cassa non è soggetta al diritto pubblico sugli appalti pubblici.
+Art.
+
+30d 20
+
+Modifica del diritto previgente
+
+Con l'entrata in vigore della presente legge, la legge sulla gestione finanziaria del Cantone dei Grigioni del 18 giugno
+2004 (CSC 710.100) è modificata come segue:
+Titolo prima dell'articolo 36 abrogato
+Art. 36–41
+Abrogato
 Art.
 
 31
@@ -641,10 +677,9 @@ Art.
 Referendum ed entrata in vigore
 
 1 La presente legge è soggetta a referendum facoltativo.
-2 Il Governo stabilisce l'entrata in vigore della presente legge e della revisione parziale dell'ordinanza sul personale.
+2 Il Governo stabilisce l'entrata in vigore 21 della presente legge e della revisione parziale dell'ordinanza sul personale.
 
 Note finali
-
 1
 
 PGC 2005/2006, 128
@@ -659,28 +694,87 @@ Pagina 197
 
 4
 
-Introduzione giusta legge sull'adeguamento di leggi alla legge federale sull'unione domestica registrata di coppie
-omosessuali, art. 1, n. 3, AGS 2006, FUC 4895; entrata in vigore il 1° apr. 2007.
+Testo giusta DGC del 12 giu. 2007; M del 12 feb. 2007, 2239; PGC 2006/2007, 1211; posto in vigore il 1° gen. 2008 con
+DG del 2 ott. 2007.
 
 5
 
-Introduzione giusta legge sull'adeguamento di leggi alla legge federale sull'unione domestica registrata di coppie
-omosessuali, art. 1, n. 3, AGS 2006, FUC 4895; entrata in vigore il 1° apr. 2007.
+Testo giusta DGC del 12 giu. 2007; M del 12 feb. 2007, 2239; PGC 2006/2007, 1211; posto in vigore il 1° gen. 2008 con
+DG del 2 ott. 2007.
 
 6
+
+Testo giusta DGC del 12 giu. 2007; M del 12 feb. 2007, 2239; PGC 2006/2007, 1211; posto in vigore il 1° gen. 2008 con
+DG del 2 ott. 2007.
+
+7
+
+Testo giusta DGC del 12 giu. 2007; M del 12 feb. 2007, 2239; PGC 2006/2007, 1211; posto in vigore il 1° gen. 2008 con
+DG del 2 ott. 2007.
+
+8
+
+Introduzione giusta legge sull'adeguamento di leggi alla legge federale sull'unione domestica registrata di coppie
+omosessuali, art. 1, n. 3, AGS 2006, FUC 4883; entrata in vigore il 1° apr. 2007.
+
+9
+
+Introduzione giusta legge sull'adeguamento di leggi alla legge federale sull'unione domestica registrata di coppie
+omosessuali, art. 1, n. 3, AGS 2006, FUC 4883; entrata in vigore il 1° apr. 2007.
+
+10
 
 Abrogazione giusta legge sull'adeguamento di leggi alla legge federale sull'unione domestica registrata di coppie
 omosessuali, art. 1, n. 3, AGS 2006, FUC 4895; entrata in vigore il 1° apr. 2007.
 
-7
+11
+
+Testo giusta DGC del 12 giu. 2007; M del 12 feb. 2007, 2239; PGC 2006/2007, 1211; posto in vigore il 1° gen. 2008 con
+DG del 2 ott. 2007.
+
+12
+
+Testo giusta DGC del 12 giu. 2007; M del 12 feb. 2007, 2239; PGC 2006/2007, 1211; posto in vigore il 1° gen. 2008 con
+DG del 2 ott. 2007.
+
+13
+
+Introduzione giusta DGC del 12 giu. 2007; M del 12 feb. 2007, 2239; PGC 2006/2007, 1211; posta in vigore il 1° gen.
+2008 con DG del 2 ott. 2007.
+
+14
+
+Testo giusta DGC del 12 giu. 2007; M del 12 feb. 2007, 2239; PGC 2006/2007, 1211; posto in vigore il 1° gen. 2008 con
+DG del 2 ott. 2007.
+
+15
 
 RS 831.40
 
-8
+16
 
-Cfr. la modifica dell'ordinanza d'esecuzione sulla previdenza professionale del 1° dicembre 1993, art. 45 nella
-Collezione ufficiale delle leggi cantonali, FUC 2001, 413
+Abrogazione giusta art. 71 n. 4 della legge sul personale, CSC 170.400; entrata in vigore il 1° gen. 2007.
 
-9
+17
 
-Abrogazione giusta art. 71 n. 4 della legge sul personale, CSC 170.400; entrata in vigore il 1° gen. 2007
+Introduzione giusta DGC del 12 giu. 2007; M del 12 feb. 2007, 2239; PGC 2006/2007, 1211; posta in vigore il 1° gen.
+2008 con DG del 2 ott. 2007.
+
+18
+
+Introduzione giusta DGC del 12 giu. 2007; M del 12 feb. 2007, 2239; PGC 2006/2007, 1211; posta in vigore il 1° gen.
+2008 con DG del 2 ott. 2007.
+
+19
+
+Introduzione giusta DGC del 12 giu. 2007; M del 12 feb. 2007, 2239; PGC 2006/2007, 1211; posta in vigore il 1° gen.
+2008 con DG del 2 ott. 2007.
+
+20
+
+Introduzione giusta DGC del 12 giu. 2007; M del 12 feb. 2007, 2239; PGC 2006/2007, 1211; posta in vigore il 1° gen.
+2008 con DG del 2 ott. 2007.
+
+21
+
+Poste in vigore il 1° gen. 2006 con DG del 27 sett. 2005
