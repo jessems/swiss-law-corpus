@@ -1,21 +1,21 @@
 ---
 jurisdiction: "FR"
 number: "836.13"
-title: "Verordnung über den Beitragsansatz der Kantonalen Ausgleichskasse für Familienzulagen für das Jahr 2007"
+title: "Verordnung über den Beitragsansatz der Kantonalen Ausgleichskasse für Familienzulagen für das Jahr 2008"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/19004/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/19005/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4420"
 format: "pdf"
 ---
 
 836.13
 Ordonnance
-du 5 décembre 2006
+du 10 décembre 2007
 
 fixant le taux des contributions dues à la Caisse cantonale
 de compensation pour allocations familiales pour l’année
-2007
+2008
 
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi du 26 septembre 1990 sur les allocations familiales ;
@@ -26,58 +26,54 @@ familiales prévoit, à son article 14a, que les contributions des employeurs
 affiliés à la Caisse cantonale sont fixées annuellement par le Conseil
 d’Etat, sur la proposition de la commission administrative de
 l’Etablissement cantonal des assurances sociales.
-Pour l’année 2006, ces contributions ont été fixées à 1 % des salaires pour
+Pour l’année 2007, ces contributions ont été fixées à 1 % des salaires pour
 les employeurs de l’agriculture et à 2,45 % des salaires pour les
 employeurs de toutes les autres branches économiques.
 Sur la base des données chiffrées connues à la fin de septembre de l’année
-en cours, on peut estimer que la Caisse cantonale d’allocations familiales
-bouclera ses comptes 2006 avec un excédent de recettes de l’ordre de
-2,7 millions de francs.
-En 2007, la Caisse précitée devra supporter une dépense supplémentaire de
-quelque 2,5 millions de francs, en raison de l’augmentation de 10 francs
-par mois et par enfant, dès le 1er janvier 2007, des montants des allocations
-pour enfants et de formation professionnelle. En outre, comme ce fut le cas
-ces dernières années, une probable légère augmentation du nombre des
-enfants donnant droit aux allocations devrait occasionner à ladite Caisse un
-supplément annuel de dépenses d’environ 800 000 francs.
-D’un autre côté, la Caisse cantonale d’allocations familiales réalisera en
-2007 une recette supplémentaire d’au moins 1,2 million de francs par
-l’effet de l’accroissement attendu de la masse salariale soumise aux
-contributions.
+en cours, on peut estimer que la Caisse cantonale de compensation pour
+allocations familiales bouclera ses comptes 2007 avec un excédent de
+recettes de quelque 1,4 million de francs.
+Compte tenu des incertitudes financières liées à l’entrée en vigueur de la
+nouvelle législation fédérale, la commission administrative de
+l’Etablissement cantonal des assurances sociales a décidé, dans sa séance
+du 15 novembre 2007, de proposer au Conseil d’Etat de reconduire pour
+l’année 2008 le taux de contribution valable actuellement pour tous les
+affiliés des branches non agricoles, à savoir 2,45 % des salaires. Comme
+jusqu’ici, la contribution à l’enseignement professionnel de 0,04 % des
+salaires, fixée par l’arrêté du 21 septembre 1965, s’y ajoutera.
+Quant aux contributions dues par les employeurs de l’agriculture, elles
+doivent couvrir la totalité des dépenses d’allocations cantonales relatives à
+cette branche économique (paiement de la différence entre les montants
 1
 
 836.13
-Compte tenu de ce qui précède, la commission administrative de
-l’Etablissement cantonal des assurances sociales a décidé à l’unanimité,
-dans sa séance du 3 novembre 2006, de proposer au Conseil d’Etat de
-reconduire pour l’année 2007 le taux de contribution valable actuellement
-pour tous les affiliés des branches non agricoles, à savoir 2,45 % des
-salaires. Comme jusqu’ici, la contribution à l’enseignement professionnel
-de 0,04 % des salaires, fixée par l’arrêté du 21 septembre 1965, s’y
-ajoutera évidemment.
-En ce qui concerne les contributions dues par les employeurs de
-l’agriculture, il faut rappeler ici qu’elles doivent couvrir la totalité des
-dépenses d’allocations cantonales relatives à cette branche économique
-(paiement de la différence entre les montants des allocations cantonales et
-ceux des allocations fédérales) ainsi qu’une quote-part équitable aux frais
-de gestion. Selon l’estimation faite par la Caisse cantonale de
-compensation pour allocations familiales, le maintien en 2007 du taux
-actuel de 1 % permettra de satisfaire à ces exigences. En effet, pour cette
-branche économique, le total des contributions facturées devrait se monter
-en 2007 à environ 280 000 francs et celui des prestations versées, à
-quelque 265 000 francs.
-Aussi la commission susnommée a-t-elle proposé au Conseil d’Etat de
-reconduire pour l’année 2007 le taux de contribution actuellement
-applicable aux employeurs de l’agriculture, soit 1 % des salaires.
+des allocations cantonales et ceux des allocations fédérales) ainsi qu’une
+quote-part équitable aux frais de gestion. Selon l’estimation faite par la
+Caisse cantonale de compensation pour allocations familiales, la somme
+des prestations cantonales versées aux salariés agricoles en 2008 devrait
+atteindre quelque 200 000 francs. Ce montant est sensiblement moins élevé
+que celui qui a été prévu pour l’année en cours, soit environ 260 000
+francs. Cette importante différence s’explique par le fait que les montants
+des allocations fédérales seront augmentés de 15 francs par mois et par
+enfant dès le 1er janvier 2008, ce qui réduira d’autant le complément
+cantonal.
+Pour la couverture du montant susmentionné de 200 000 francs ainsi que
+d'une quote-part équitable aux frais de gestion (10 000 francs), c’est-à-dire
+210 000 francs au total, il faut, si l’on sait que la masse salariale annuelle
+déclarée par les employeurs de l’agriculture s’élève à quelque 28 millions
+de francs, un taux de contribution de 0,75 % des salaires. Dans ces
+conditions, la commission susnommée a décidé de proposer au Conseil
+d’Etat de fixer le taux de la contribution due, pour l’année 2008, par les
+employeurs de l’agriculture à 0,75 % des salaires.
 Sur la proposition de la Direction de la santé et des affaires sociales,
 
 Arrête :
 Art. 1
-Le taux de la contribution due par les employeurs affiliés à la Caisse
+Le taux des contributions dues par les employeurs affiliés à la Caisse
 cantonale de compensation pour allocations familiales est fixé, pour
-l’année 2007, à 1 % des salaires pour l’agriculture et à 2,45 % des salaires
-pour toutes les autres branches économiques.
+l’année 2008, à 0,75 % des salaires pour l’agriculture et à 2,45 % des
+salaires pour toutes les autres branches économiques.
 Art. 2
-Cette ordonnance entre en vigueur le 1er janvier 2007.
+Cette ordonnance entre en vigueur le 1er janvier 2008.
 
 2
