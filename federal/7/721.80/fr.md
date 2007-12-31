@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/33/189_191_191"
 title: "Loi fédérale du 22 décembre 1916 sur l'utilisation des forces hydrauliques (Loi sur les forces hydrauliques, LFH)"
 short: "LFH"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/33/189_191_191/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-33-189_191_191-20070101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/33/189_191_191/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-33-189_191_191-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’utilisation des forces hydrauliques
 721.80
 
 (LFH1)
-du 22 décembre 1916 (Etat le 13 juin 2006)
+du 22 décembre 1916 (Etat le 1er janvier 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 23 et 24bis de la constitution fédérale2;
@@ -505,9 +505,7 @@ depuis le 1er nov. 1992 (RS 814.20).
 
 Travaux publics
 
-4 Lors de la fixation de l’indemnité, on tiendra compte de la capacité
-
-financière des collectivités en question.29
+4 ...29
 5 Le Conseil fédéral fixe les modalités de l’indemnisation.30
 
 Art. 23
@@ -547,6 +545,7 @@ tracé des voies
 navigables
 
 29
+
 30
 31
 32
@@ -560,8 +559,10 @@ loi fédérale du 22 juin 1979 sur l’aménagement du territoire33. Les
 plans directeurs cantonaux en tiennent compte conformément à la loi
 susmentionnée.
 
-Introduit par l’art. 75 ch. 6 de la LF du 24 janv. 1991 sur la protection des eaux, en vigueur
-depuis le 1er nov. 1992 (RS 814.20).
+Introduit par l’art. 75 ch. 6 de la LF du 24 janv. 1991 sur la protection des eaux
+(RS 814.20). Abrogé par le ch. II 15 de la LF du 6 oct. 2006 sur la réforme de la
+péréquation financière et de la répartition des tâches entre la Confédération et les cantons
+(RPT), avec effet au 1er janv. 2008 ( RO 2007 5779 5818; FF 2005 5641).
 Introduit par l’art. 75 ch. 6 de la LF du 24 janv. 1991 sur la protection des eaux, en vigueur
 depuis le 1er nov. 1992 (RS 814.20).
 Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er mai 1997

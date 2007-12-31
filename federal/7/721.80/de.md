@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/33/189_191_191"
 title: "Bundesgesetz vom 22. Dezember 1916 über die Nutzbarmachung der Wasserkräfte (Wasserrechtsgesetz, WRG)"
 short: "WRG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/33/189_191_191/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-33-189_191_191-20070101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/33/189_191_191/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-33-189_191_191-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 721.80
 
 (Wasserrechtsgesetz, WRG)1
-vom 22. Dezember 1916 (Stand am 13. Juni 2006)
+vom 22. Dezember 1916 (Stand am 1. Januar 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 in Anwendung der Artikel 23 und 24bis der Bundesverfassung2,
@@ -303,8 +303,7 @@ Gemeinwesens
 
 1 Nimmt
 
-der Bund eine noch unbenutzte Gewässerstrecke in
-Anspruch, so hat er das verfügungsberechtigte Gemeinwesen für den
+der Bund eine noch unbenutzte Gewässerstrecke in Anspruch, so hat er das verfügungsberechtigte Gemeinwesen für den
 Ausfall der Konzessionsgebühr und des Wasserzinses schadlos zu
 halten.
 
@@ -398,10 +397,9 @@ Der Bund ist berechtigt, den Abfluss der Seen und der unter seiner
 Mitwirkung geschaffenen Sammelbecken zu regulieren.
 Art. 17
 
-1 Zur Nutzbarmachung der Privatgewässer oder der öffentlichen
-C. Verfügung
+1 Zur Nutzbarmachung der Privatgewässer oder der öffentlichen GeC. Verfügung
 kraft Privatrechts
-Gewässer kraft Privatrechts der Uferanstösser (Art. 2 Abs. 2) bedarf es
+wässer kraft Privatrechts der Uferanstösser (Art. 2 Abs. 2) bedarf es
 I. Aufsicht über
 die Benutzung
 der Erlaubnis der zuständigen kantonalen Behörde.
@@ -519,9 +517,7 @@ Bild nicht oder möglichst wenig stören.
 
 zur Abgeltung erheblicher Einbussen der Wasserkraftnutzung aus,
 sofern diese Einbussen eine Folge der Erhaltung und Unterschutzstellung schützenswerter Landschaften von nationaler Bedeutung sind.28
-4 Bei der Festsetzung der Abgeltung wird die Finanzkraft der betroffe-
-
-nen Gemeinwesen berücksichtigt.29
+4 …29
 5 Der Bundesrat regelt die Ausgestaltung der Ausgleichsbeiträge.30
 
 Art. 23
@@ -531,6 +527,7 @@ der Fischerei
 27
 28
 29
+
 30
 
 8
@@ -543,8 +540,10 @@ Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
 (AS 1997 991 1005; BBl 1995 IV 991).
 Eingefügt durch Art. 75 Ziff. 6 des Gewässerschutzgesetzes vom 24. Jan. 1991, in Kraft
 seit 1. Nov. 1992 (SR 814.20).
-Eingefügt durch Art. 75 Ziff. 6 des Gewässerschutzgesetzes vom 24. Jan. 1991, in Kraft
-seit 1. Nov. 1992 (SR 814.20).
+Eingefügt durch Art. 75 Ziff. 6 des Gewässerschutzgesetzes vom 24. Jan. 1991 (SR
+814.20). Aufgehoben durch Ziff. II 15 des BG vom 6. Okt. 2006 zur Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), mit
+Wirkung seit 1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
 Eingefügt durch Art. 75 Ziff. 6 des Gewässerschutzgesetzes vom 24. Jan. 1991, in Kraft
 seit 1. Nov. 1992 (SR 814.20).
 
@@ -848,13 +847,11 @@ liegen und diese sich nicht einigen, das Departement die Genossenschaft zwangswe
 ligten, die zugleich die grössere Menge der Wasserkräfte besitzen,
 darum nachsucht und die Kosten der genossenschaftlichen Anlagen die
 Leistungsfähigkeit der einzelnen nicht übersteigen.
-3 Wird
+3 Wird nach der Errichtung der Genossenschaft ein Wasserrecht be-
 
-nach der Errichtung der Genossenschaft ein Wasserrecht
-begründet, so kann der neue Nutzungsberechtigte von der zuständigen
+gründet, so kann der neue Nutzungsberechtigte von der zuständigen
 Behörde zum Beitritt und zur Zahlung einer angemessenen Einkaufssumme verhalten werden.
 Art. 37
-
 b. Statuten
 
 1 Die von einer Zwangsgenossenschaft festgesetzten Statuten bedürfen
@@ -940,9 +937,7 @@ mehrerer
 
 Unter mehreren Bewerbern gebührt demjenigen der Vorzug, dessen
 Unternehmen dem öffentlichen Wohl in grösserem Masse dient und,
-wenn sie darin einander gleichstehen, demjenigen, durch dessen
-Unternehmen für die wirtschaftliche Ausnutzung des Gewässers am
-besten gesorgt ist.
+wenn sie darin einander gleichstehen, demjenigen, durch dessen Unternehmen für die wirtschaftliche Ausnutzung des Gewässers am besten gesorgt ist.
 
 Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
 (AS 1997 991 1005; BBl 1995 IV 991).
@@ -1023,8 +1018,7 @@ Fassung gemäss Anhang Ziff. 29 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1
 2 Wird der Bau oder Betrieb eines Wasserkraftwerkes durch Korrekti-
 
 onsbauten oder andere wasserpolizeiliche Arbeiten vorübergehend
-erschwert oder unterbrochen, so hat der Konzessionär keinen
-Anspruch auf Schadenersatz, es sei denn, dass die Arbeiten unnötig
+erschwert oder unterbrochen, so hat der Konzessionär keinen Anspruch auf Schadenersatz, es sei denn, dass die Arbeiten unnötig
 verzögert werden.56
 3 ...57
 
@@ -1221,8 +1215,7 @@ Art. 5271
 
 18
 
-In den Fällen, in denen das Departement die Konzession erteilt,
-bestimmt es nach Anhörung der beteiligten Kantone und in billiger
+In den Fällen, in denen das Departement die Konzession erteilt, bestimmt es nach Anhörung der beteiligten Kantone und in billiger
 Rücksichtnahme auf ihre Gesetzgebung die ihnen zu entrichtenden
 Leistungen.
 
@@ -1272,8 +1265,7 @@ die Person des Konzessionärs;
 b.
 
 den Umfang des verliehenen Nutzungsrechtes mit Angabe der
-nutzbaren Wassermenge und der Dotierwassermenge pro
-Sekunde sowie die Art der Nutzung;
+nutzbaren Wassermenge und der Dotierwassermenge pro Sekunde sowie die Art der Nutzung;
 
 c.
 
@@ -1348,8 +1340,7 @@ c.
 über die Beteiligung des verleihenden Gemeinwesens an der
 Verwaltung und am Gewinn des Unternehmens;
 
-d.76 über die Tarife für die Abgabe der erzeugten elektrischen
-Energie, über die unentgeltlich oder zu Vorzugspreisen abzugebende elektrische Energie, über die Herabsetzung der
+d.76 über die Tarife für die Abgabe der erzeugten elektrischen Energie, über die unentgeltlich oder zu Vorzugspreisen abzugebende elektrische Energie, über die Herabsetzung der
 Strompreise bei erhöhtem Gewinn, über die Versorgung einer
 Gegend mit elektrischer Energie.
 e.
@@ -1597,12 +1588,11 @@ e. Einsprache
 196892 über das Verwaltungsverfahren oder des EntG93 Partei ist, kann
 während der Auflagefrist beim Bundesamt Einsprache erheben. Wer
 keine Einsprache erhebt, ist vom weiteren Verfahren ausgeschlossen.
-2 Innerhalb
+2 Innerhalb der Auflagefrist sind auch sämtliche enteignungsrechtli-
 
-der Auflagefrist sind auch sämtliche enteignungsrechtlichen Einwände sowie Begehren um Entschädigung oder Sachleistung
+chen Einwände sowie Begehren um Entschädigung oder Sachleistung
 geltend zu machen. Nachträgliche Einsprachen und Begehren nach den
 Artikeln 39–41 EntG sind beim Bundesamt einzureichen.
-
 3 Die betroffenen Gemeinden wahren ihre Interessen mit Einsprache.
 
 Art. 62f94
@@ -1742,8 +1732,7 @@ der Konzession das Recht zum Rückkauf vorbehalten.
 sionsdauer erfolgen; er ist mindestens fünf Jahre zum voraus anzukündigen.
 3 Sofern die Konzession und das darin vorbehaltene kantonale Recht
 
-nichts anderes bestimmen, gehen die Anlagen nach Artikel 67
-Absatz 1 beim Rückkauf gegen volle Entschädigung auf das verfügungsberechtigte Gemeinwesen über.
+nichts anderes bestimmen, gehen die Anlagen nach Artikel 67 Absatz 1 beim Rückkauf gegen volle Entschädigung auf das verfügungsberechtigte Gemeinwesen über.
 4 Artikel 67 Absatz 4 ist sinngemäss anwendbar.
 
 Art. 64
@@ -1823,8 +1812,7 @@ und den zum Betriebe des Wasserwerks dienenden Boden unentgeltlich an sich zu zi
 
 b.
 
-Anlagen zum Erzeugen und Fortleiten elektrischer Energie
-gegen eine billige Entschädigung zu übernehmen.
+Anlagen zum Erzeugen und Fortleiten elektrischer Energie gegen eine billige Entschädigung zu übernehmen.
 
 2 Der Konzessionär ist berechtigt zu verlangen, dass das Gemeinwesen
 
@@ -2000,8 +1988,7 @@ Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. Mai 1997
 2 Vom dritten Abschnitte gelten für die vor dem 25. Oktober 1908
 
 begründeten Wasserrechte nur die Bestimmungen über die Störung
-eines Wasserwerkes durch öffentliche Bauten (Art. 44), über das Enteignungsrecht (Art. 46 und 47), über die Abgabe von Wasser zu
-öffentlichen Zwecken (Art. 53) und über die Entscheidung von Streitigkeiten (Art. 70 und 71). Wenn jedoch dem Inhaber eines ältern
+eines Wasserwerkes durch öffentliche Bauten (Art. 44), über das Enteignungsrecht (Art. 46 und 47), über die Abgabe von Wasser zu öffentlichen Zwecken (Art. 53) und über die Entscheidung von Streitigkeiten (Art. 70 und 71). Wenn jedoch dem Inhaber eines ältern
 Wasserwerkes nach diesem Zeitpunkt neue Wasserkräfte verliehen
 worden sind oder noch verliehen werden, so gilt bezüglich der für
 diese neuen Wasserkräfte zu entrichtenden wiederkehrenden Leistungen ebenfalls das gegenwärtige Gesetz.
