@@ -1,65 +1,90 @@
 ---
 jurisdiction: "BE"
 number: "436.530"
-title: "Direktionsverordnung über die Tarife der Zahnmedizinischen Kliniken (ZMK) der Medizinischen Fakultät der Universität Bern"
+title: "Direktionsverordnung über die Gebühren der Zahnmedizinischen Kliniken der Medizinischen Fakultät der Universität Bern"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/113940/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/113947/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20998"
 format: "pdf"
 ---
 
 436.530
-11. November 2004
+29. Oktober 2007
 
 Direktionsverordnung
-über die Tarife der Zahnmedizinischen Kliniken (ZMK) der
-Medizinischen Fakultät der Universität Bern
+über die Gebühren der Zahnmedizinischen Kliniken der Medizinischen
+Fakultät der Universität Bern (GebDV ZMK)
 Die Erziehungsdirektion des Kantons Bern,
-gestützt auf Artikel 68 Absatz 2 des Gesetzes vom 5. September 1996 über die Universität (UniG [BSG
-436.11]) und Artikel 122a der Verordnung vom 27. Mai 1998 über die Universität (UniV [BSG 436.111.1]),
+gestützt auf Artikel 68 Absatz 2 des Gesetzes vom 5. September 1996 über die Universität (UniG) [BSG
+436.11] und Artikel 122a der Verordnung vom 27. Mai 1998 über die Universität (Universitätsverordnung,
+UniV) [BSG 436.111.1],
 beschliesst:
 
 Art. 1
 Geltungsbereich
-Die Direktionsverordnung gilt für sämtliche zahnmedizinischen Dienstleistungen, die an den
-Zahnmedizinischen Kliniken (ZMK) der Medizinischen Fakultät der Universität Bern erbracht werden.
+Die Direktionsverordnung gilt für sämtliche zahnärztlichen und ärztlichen Untersuchungen und
+Dienstleistungen, die an den Zahnmedizinischen Kliniken (ZMK) der Medizinischen Fakultät der Universität
+Bern erbracht werden.
 Art. 2
-Tarifgrundsätze
-1 Die ZMK berechnen ihre Leistungen nach dem Zahnarzt-Tarif der Schweizerischen Zahnärzte-
+Tarife
+Der Tarif in Franken berechnet sich durch Multiplikation der Anzahl Taxpunkte mit dem Wert des
+Taxpunktes.
+Art. 3
+Taxpunktsysteme
+1 Die ZMK berechnen ihre zahnärztlichen Untersuchungen und Dienstleistungen nach den Taxpunkten
 
-Gesellschaft (SSO-Tarif), dem Tarif für zahntechnische Arbeiten des Verbandes für Zahntechnische
-Laboratorien der Schweiz (VZLS) und gemäss Vertrag zwischen santésuisse und der Universität Bern
-(TARMED).
-2 Durch Studierende erbrachte Leistungen werden mit einem zu 75 Prozent reduzierten SUVA-
+des Tarifs vom 1. April 1994 der Schweizerischen Zahnärzte-Gesellschaft (SSO-Tarif) und des Tarifs vom
+1. April 1994 für zahntechnische Arbeiten des Verbandes für Zahntechnische Laboratorien der Schweiz
+(VZLS-Tarif).
+2 Für die an den ZMK vorgenommenen ärztlichen Untersuchungen und Dienstleistungen werden die
 
-Taxpunktwert verrechnet. Die Rundungsdifferenzen der Taxpunktwertberechnung werden nach
-mathematischen Grundsätzen auf die nächsten 5 bzw. 10 Rappen auf- oder abgerundet.
-3 Durch Assistentinnen und Assistenten erbrachte Leistungen werden nach dem SUVA-Taxpunktwert
+Gebühren nach dem TARMED-Taxpunktsystem erhoben.
+Art. 4
+Taxpunktwerte
+1 Durch Assistentinnen und Assistenten, Oberassistentinnen und Oberassistenten, Privatdozentinnen und
 
-verrechnet.
-4 Durch Oberassistentinnen und Oberassistenten, Privatdozentinnen und Privatdozenten, Professorinnen
+Privatdozenten, Professorinnen und Professoren sowie Dentalhygienikerinnen und Dentalhygieniker
+erbrachte Leistungen werden nach den Taxpunktwerten des SSO-Tarifs und des VZLS-Tarifs verrechnet.
+Versicherungsfälle (UVG, KVG) werden mit dem SUVA-Taxpunktwert vom 1. April 1994 abgerechnet.
+2 Für Leistungen, die durch Studierende erbracht werden, beträgt der Wert des Taxpunkts einen Franken.
+3 Der Wert des TARMED-Taxpunkts wird durch Vereinbarung zwischen der Universität und der
 
-und Professoren sowie Dentalhygienikerinnen und Dentalhygieniker erbrachte Leistungen werden nach
-Positionen des SSO-Tarifes verrechnet. Versicherungsfälle werden mit dem SUVA-Taxpunktwert
-abgerechnet.
-5 Zahntechnikerleistungen sowie verwendete Materialien und Medikamente werden separat in der
+santésuisse festgelegt.
+Art. 5
+Sonderregelungen
+1 Bei der Klinik für Kieferorthopädie kann im Interesse der Lehre für eine Behandlung, die in einem
+
+Studierendenkurs erbracht wurde, eine Begrenzung des Rechnungsbetrags nach oben erfolgen.
+2 Zahntechnikerleistungen sowie verwendete Materialien und Medikamente werden separat in der
 
 Rechnung ausgewiesen.
-Art. 3
-Sonderregelung
-Bei der Klinik für Kieferorthopädie gilt für eine Behandlung, die in einem Studierendenkurs erbracht wurde,
-eine Pauschale von 1500 Franken (ohne Diagnostik).
-Art. 4
-Aufhebung eines bestehenden Erlasses
-Die Direktionsverordnung vom 19. April 2000 über die Tarife der Zahnmedizinischen Kliniken (ZMK) der
-Medizinischen Fakultät der Universität Bern wird aufgehoben.
-Art. 5
-Inkrafttreten
-Die Direktionsverordnung tritt auf den 1. Januar 2005 in Kraft.
-Bern, 11. November 2004
-Der Erziehungsdirektor:M. Annoni
+Art. 6
 
+Externe Untersuchungen und Dienstleistungen
+Bei externen Untersuchungen und Dienstleistungen wird die Reisezeit ab Arbeitsort bzw. Wohnort und
+zurück angerechnet.
+Art. 7
+Vertragliche Preisabsprachen
+In Abweichung von Artikel 4 können die ZMK mit Auftraggeberinnen und Auftraggebern spezielle
+vertragliche Leistungsvereinbarungen und Preisabsprachen treffen, sofern diese im Interesse von Lehre,
+Forschung und Dienstleistung liegen. Diese Vereinbarungen müssen von der Universitätsleitung
+genehmigt werden.
+Art. 8
+Übergangsbestimmung TARMED
+Solange keine Vereinbarung zwischen der Universität und der santésuisse gemäss Artikel 4 Absatz 4
+besteht, wird der Wert des TARMED-Taxpunktes vom 16. Mai 2006 der Ärztegesellschaft des Kantons
+Bern angewendet.
+Art. 9
+Aufhebung eines Erlasses
+Die Direktionsverordnung vom 11. November 2004 über die Tarife der Zahnmedizinischen Kliniken der
+Medizinischen Fakultät der Universität Bern (BSG 436.530) wird aufgehoben.
+Art. 10
+Inkrafttreten
+Diese Verordnung tritt am 1. Januar 2008 in Kraft.
+Bern, 29. Oktober 2007
+Der Erziehungsdirektor
+Pulver
 Anhang
-11.11.2004 DV
-BAG 05–2, in Kraft am 1. 1. 2005
+29.10.2007 DV
+BAG 07–133, in Kraft am 1. 1. 2008
