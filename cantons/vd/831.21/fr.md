@@ -3,786 +3,112 @@ jurisdiction: "VD"
 number: "831.21"
 title: "LOI sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité"
 lang: "fr"
-version: "2006-05-01"
-source: "https://www.lexfind.ch/tolv/93036/fr"
+version: "2008-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/7b0a2e2b-9c40-4848-9b45-656e69fd8211/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18532"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 29.11.1965, entrée en vigueur le 05.02.1966 - Etat au 01.05.2006 (en vigueur)
-
 LOI
-831.21
+
 sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité
+
 (LVPC)
-du 29 novembre 1965
+
+du 13 novembre 2007
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
-vu la loi fédérale du 19 mars 1965 sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité A
+vu la loi fédérale du 6 octobre 2006 sur les prestations complémentaires à l'AVS et à l'AI (Loi sur les prestations complémentaires ; LPC)[^1]
+
+vu l'ordonnance du 15 janvier 1971 sur les prestations complémentaires à l'AVS et à l'AI (OPC – AVS/AI)[^2]
+
+vu la loi fédérale du 20 décembre 1946 sur l'assurance-vieillesse et survivants (LAVS)[^3]
+
+vu la loi fédérale du 6 octobre 2000 sur la partie générale du droit des assurances sociales (LPGA)[^4]
+
 vu le projet de loi présenté par le Conseil d'Etat
+
 décrète
 
-Art. 1 2, 3, 5, 7, 8
-1
+###### Art. 1 Champ d'application
 
-Les ayants droit de l'assurance-vieillesse et survivants (AVS) et de l'assurance-invalidité (AI) qui remplissent les
-conditions de la loi fédérale du 19 mars 1965 sur les prestations complémentaires à l'assurance-vieillesse, survivants et
-invalidité A (ci-après prestations complémentaires AVS ou AI) et qui ont leur domicile dans le Canton de Vaud ont droit à
-une prestation complémentaire dans la mesure où leur revenu net déterminant est inférieur aux limites fixées par arrêté du
-Conseil d'Etat B.
-Art. 2
-1
+<sup>1</sup> Les personnes qui ont leur domicile dans le canton et qui remplissent les conditions de la LPC[^1] ont droit aux prestations complémentaires à l'AVS et à l'AI (ci-après : les prestations complémentaires).
 
-Le Conseil d'Etat arrête les conditions d'exercice du droit aux prestations complétant l'AVS et l'AI et leur paiement dans
-les limites du droit fédéral.
-Art. 2a 8, 9, 12
-1
+###### Art. 2 Définition du home[^5]
 
-Par home et hôpital au sens de la loi fédérale A, il faut entendre les établissements suivants :
-1. Les établissements médico-sociaux ainsi que les divisions et lits pour malades chroniques des hôpitaux et des centres de
-traitement et de réadaptation, tels que définis par les lois sur la santé publique (LSP) B et sur la planification et le
-financement des établissements sanitaires d'intérêt public et des réseaux de soins (LPFES) C.
-2. Les institutions d'hébergement reconnues par la loi sur les mesures d'aide et d'intégration pour les personnes
-handicapées (LAIH) D.
-3. Les homes non médicalisés, tels que définis par la loi d'aide aux personnes recourant à l'action médico-sociale
-(LAPRAMS) E.
-4. Abrogé.
-5. Les institutions relevant de la loi sur la protection des mineurs (LproMin) F.
-Art. 2b 8, 9, 12
-1
+<sup>1</sup> Sont considérés comme home au sens de la présente loi, les établissements suivants :
 
-Le Conseil d'Etat fixe, par arrêté A, les règles relatives aux montants qui peuvent être facturés aux ayants droit aux
-prestations complémentaires qui séjournent dans l'un des établissements définis à l'article 2a, ainsi que le montant mensuel
-affecté à leurs dépenses personnelles.
-2
+- 1. les établissements médico-sociaux ainsi que les lits pour malades chroniques des hôpitaux et des centres de traitement et de réadaptation, tels que définis par les lois sur la santé publique (LSP)[^6] et sur la planification et le financement des établissements sanitaires d'intérêt public et des réseaux de soins (LPFES)[^7] ;
+- 2. les institutions d'hébergement reconnues par la loi sur les mesures d'aide et d'intégration pour les personnes handicapées (LAIH)[^8] ;
+- 3. les homes non médicalisés, tels que définis par la loi d'aide aux personnes recourant à l'action médico-sociale (LAPRAMS)[^9] ;
+- 4. les institutions relevant de la loi sur la protection des mineurs (LproMin)[^10] .
 
-Pour les établissements médico-sociaux non reconnus d'intérêt public, le Conseil d'Etat fixe les montants pris en compte
-par les prestations complémentaires. En particulier, il déduit du prix journalier les parts de subventionnement de l'Etat dont
-ces établissements bénéficieraient s'ils étaient reconnus d'intérêt public.
-3
+<sup>2</sup> L'article 25a alinéa 2 de l'OPC-AVS/AI est réservé.
 
-En cas de nécessité, le Conseil d'Etat B peut fixer des montants facturables maximum, par catégorie d'établissements ou
-par établissement.
-Art. 2c 8, 12
-1
+###### Art. 3 Compétences du Conseil d'Etat[^11]
 
-Le Conseil d'Etat veille à l'affectation conforme des prestations complémentaires allouées à titre de frais de séjour et de
-dépenses personnelles.
-2
+<sup>1</sup> Dans le cadre des compétences dévolues au canton par la législation fédérale, le Conseil d'Etat, dans le règlement :
 
-Les établissements sont tenus de fournir toutes les informations utiles à l'application de la présente loi; en particulier les
-renseignements d'ordre financier et statistique.
-3
+- a. fixe les règles relatives à l'organisation et à la procédure d'octroi des prestations complémentaires, conformément à l'article 21, alinéa 2, LPC[^1] ;
+- b. pourvoit à l'information de la population sur l'existence des prestations complémentaires, conformément à l'article 21, alinéa 3, LPC ;
+- c. fixe les règles relatives à l'obligation de renseigner, conformément à l'article 24 OPC-AVS/AI[^2] , et au devoir de collaboration des tiers concernés, conformément à l'article 28 LPGA[^4] ;
+- d. fixe le montant de la taxe journalière en home et le montant reconnu pour les dépenses personnelles selon l'article 10, alinéa 2, lettres a) et b), LPC ;
+- e. peut fixer le montant de la fortune prise en compte comme revenu selon l'article 11, alinéa 2, LPC ;
+- f. peut, conformément à l'article 14, alinéas 2 , 3 et 7 LPC, fixer les limites au remboursement des frais de maladie et d'invalidité et désigner les frais directement remboursés au fournisseur. Les prestations prises en considération doivent être économiques et adéquates.
 
-L'arrêté A précise les modalités de contrôle et de surveillance.
+###### Art. 4 Contrôle et surveillance
 
-Art. 2d 12
-1
+<sup>1</sup> Le Conseil d'Etat veille à l'affectation conforme des prestations complémentaires, en particulier celles qui sont allouées au titre de la taxe journalière des homes et du montant pour les dépenses personnelles.
 
-Le remboursement des frais de maladie et d'invalidité, au sens de la loi fédérale sur les prestations complémentaires AVS
-ou AI A, est notamment déterminé dans le cadre des conventions tarifaires prévues par la loi sur l'aide aux personnes
-recourant à l'action médico-sociale B, lorsqu'il s'agit d'aides financières individuelles instituées par cette loi.
+<sup>2</sup> Les homes sont tenus de fournir toutes les informations utiles à l'application de la présente loi ; en particulier les renseignements d'ordre financier et statistique.
 
-831.21
+<sup>3</sup> Le règlement[^12] précise les modalités de contrôle et de surveillance.
 
-L. prestations complémentaires AVS/AI
+###### Art. 5 Allocation de Noël
 
-Art. 3 2, 7
-1
+<sup>1</sup> Tout bénéficiaire d'une prestation complémentaire reçoit une allocation dite de "Noël" de Fr 100.- pour une personne seule et de Fr 200.- pour un couple. Cette allocation est versée en une seule fois, à la fin de l'année.
 
-Le Conseil d'Etat fixe, par arrêté A, les déductions autorisées sur le revenu brut en rapport avec une activité lucrative ou
-pour tenir compte du loyer.
-Art. 4 2, 3, 5, 7 …
-Art. 5 7
-1
+###### Art. 6 Autres autorités compétentes[^13]
 
-Tout bénéficiaire d'une prestation complémentaire AVS ou AI reçoit une allocation dite de «Noël» de 100 francs pour une
-personne seule et de 200 francs pour un couple. Cette allocation est versée en une seule fois, à la fin de l'année.
-Art. 6 2
+<sup>1</sup> La Caisse cantonale de compensation (ci-après : la Caisse) exécute, avec la collaboration des agences d'assurances sociales, les tâches relatives aux prestations complémentaires ; elle reçoit les demandes, prend les décisions et paie les prestations.
 
-…
+<sup>2</sup> Les autorités cantonales et communales, ainsi que les offices à caractère public concernés, sont tenus de fournir gratuitement tous les renseignements nécessaires à l'application de la présente loi.
 
-Art. 7
-1
+###### Art. 7 Répartition des frais[^14]
 
-La Caisse cantonale de compensation exécute, avec la collaboration de ses agences, les tâches relatives aux prestations
-complémentaires AVS ou AI; elle reçoit les demandes, prend les décisions et paie les prestations.
-2
+<sup>1</sup> Les frais d'administration de la Caisse pour l'exécution de la présente loi sont à la charge de l'Etat. Les frais des agences d'assurances sociales sont supportés par les communes.
 
-Les autorités cantonales et communales sont tenues de fournir gratuitement tous les renseignements nécessaires à
-l'application de la présente loi.
-3
+###### Art. 8 Procédure et voie de droit[^15]
 
-Les frais d'administration de la Caisse cantonale de compensation pour l'exécution de la présente loi sont à la charge de
-l'Etat. Les frais des agences communales AVS sont supportés par les communes. Ces dernières peuvent être appelées par le
-Conseil d'Etat à participer aux frais des agences r¿gionales AVS ou AI, dans la mesure où des frais sont causés par
-l'administration relative aux prestations complémentaires AVS ou AI.
-Art. 8
-1
+<sup>1</sup> Les décisions sur opposition de la Caisse peuvent faire l'objet d'un recours au Tribunal des assurances dans les 30 jours dès leur notification. La procédure est fixée dans la législation fédérale, en particulier dans la LPGA et la LAVS. La loi sur le Tribunal des assurances s'applique au surplus.
 
-Les décisions de la Caisse cantonale de compensation peuvent faire l'objet d'un recours au Tribunal des assurances dans
-les 30 jours dès leur notification. Le droit de recours appartient aux intéressés, à leurs parents en ligne ascendante et
-descendante ainsi qu'à leurs frères et soeurs.
-2
+###### Art. 9 Répartition des dépenses et des revenus
 
-La procédure est fixée par la loi sur le Tribunal des assurances A et par les dispositions de droit fédéral en matière
-d'assurance-vieillesse et survivants B.
-Art. 9 4, 6, 10, 11
-1
+<sup>1</sup> La répartition entre l'Etat et les communes des dépenses et des revenus engagés en vertu de la loi s'effectue selon les principes établis dans la loi sur l'organisation et le financement de la politique sociale[^16] .
 
-La répartition des dépenses et revenus entre Etat et communes, engagés en vertu des articles premier à 5 et 12 de la
-présente loi, s'effectue selon les principes établis dans la loi sur l'organisation et le financement de la politique sociale A.
-Art. 9a 4, 11
+###### Art. 10 Abrogation
 
-…
+<sup>1</sup> La loi du 29 novembre 1965 sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité est abrogée.
 
-Art. 10
-1
+###### Art. 11 Entrée en vigueur
 
-Le Conseil d'Etat est autorisé à prendre par voie d'arrêté toutes les dispositions non prévues dans la présente loi et
-découlant de la législation fédérale et à assurer, durant la période d'introduction, le passage de l'aide cantonale complétant
-l'AVS et l'AI au régime de la loi fédérale et à fixer les rapports de ce régime avec l'Assistance publique, ainsi qu'avec les
-institutions d'utilité publique subventionnées par la Confédération.
-Art. 11
-1
+<sup>1</sup> Le Conseil d'Etat est chargé de l'entrée en vigueur de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date de son entrée en vigueur.
 
-La législation fédérale sur l'AVS A et l'AI B est applicable à titre supplétif dans les cas non réglés par la présente loi ou une
-disposition d'exécution y relative.
-
-TITRE I
-
-DISPOSITIONS TRANSITOIRES ET FINALES
-
-Art. 12
-1
-
-Les personnes nées en 1883 et 1892 qui avaient droit aux prestations complémentaires avant le 1er janvier 1966 restent au
-bénéfice des droits acquis bien que leur revenu net déterminant dépasse les limites fixées à l'article premier.
-
-AVS/AI : prestations complémentaires
-
-Art. 13 1
-
-831.21
-
-…
-
-Art. 14
-1
-
-Les textes législatifs ci-après sont abrogés:
-1. Décret du 27 février 1963 relatif à l'aide cantonale complétant l'assurance-vieillesse et survivants et
-l'assurance-invalidité, modifié le 26 février 1964.
-2. Loi du 16 novembre 1964 concernant le financement de l'assurance-vieillesse et survivants.
-3. Loi du 16 novembre 1964 concernant le financement de l'assurance-invalidité.
-Art. 15
-1
-
-Le Conseil d'Etat est chargé de la publication et de l'exécution de la présente loi, qui entrera en vigueur le 1er janvier
-1966, à l'exception de l'article 8, dont la date d'entrée en vigueur sera fixée par le Conseil d'Etat. Jusqu'à ce moment, une
-commission de recours désignée par le Conseil d'Etat fonctionnera.
-Approbation du Conseil fédéral: 05.02.1966.
-
-Historique des modifications (LVPC)
-
-831.21
-
-en vigueur
-Etat au 01.05.2006
-
-lien vers arborescence systématique
-actes liés
-
-Loi sur les prestations complémentaires à l'assurance-vieillesse, survivants et
-invalidité (LVPC)
-lien vers acte en vigueur
-(RA/FAO 1965 325)
-
-du 29.11.1965
-
-(RA/FAO 1965 325)
-
-Entrée en vigueur le 01.01.1966
-
-EMPL :
-
-1er débat :
-
-2ème débat :
-
-3ème débat :
-
-16.11.1965 am 281
-
-16.11.1965 am 302, pm 324
-
-23.11.1965 am 721, 747
-
-29.11.1965 pm 963, 973
-
-831.21-00
-Art.
-8
-
-831.21-01
-
-(RA/FAO )
-
-intr. diff. le 29.11.1965
-
-(RA/FAO )
-
-ev le 01.01.1966
-
-Alinéa(s)
-historique article
-
-Introduction
-
-(RA/FAO 1967 306)
-
-modif. en bloc le 21.11.1967
-
-ev le 01.01.1968
-
-(RA/FAO 1967 306)
-
-EMPL :
-
-1er débat :
-
-2ème débat :
-
-13.11.1967 pm 24, 26
-
-13.11.1967 pm 28
-
-21.11.1967 am 234
-
-Abrogé par le décret du 21.11.1967 modiﬁant à titre provisoire la loi du 12.05.1947 sur la prévoyance sociale et l'assistance
-publique
-
-Art.
-13
-
-831.21-02
-
-Alinéa(s)
-historique article
-
-Abrogation
-
-modif. en bloc le 15.12.1970
-
-(RA/FAO 1970 497)
-
-ev le 01.01.1971
-
-(RA/FAO 1970 497)
-
-EMPL :
-
-1er débat :
-
-2ème débat :
-
-3ème débat :
-
-07.12.1970 pm 367
-
-08.12.1970 pm 593, 601
-
-14.12.1970 pm 709, 731
-
-15.12.1970 pm 752, 753
-
-Art.
-1
-3
-4
-6
-
-831.21-03
-
-Alinéa(s)
-1
-
-Modification
-Modification
-Modification
-Abrogation
-
-modif. en bloc le 04.09.1974
-
-(RA/FAO 1974 157)
-
-historique article
-historique article
-historique article
-historique article
-
-ev le 06.09.1974
-
-(RA/FAO 1974 157)
-
-EMPL :
-
-1er débat :
-
-2ème débat :
-
-02.09.1974 pm 503
-
-02.09.1974 pm 527, 529
-
-04.09.1974 am 801
-
-Art.
-1
-4
-
-831.21-04
-
-Alinéa(s)
-1
-
-Modification
-Modification
-
-modif. en bloc le 19.05.1976
-
-(RA/FAO 1976 106)
-
-historique article
-historique article
-
-ev le 01.01.1976
-
-(RA/FAO 1976 106)
-
-EMPL :
-
-1er débat :
-
-2ème débat :
-
-17.05.1976 pm 401
-
-17.05.1976 pm 430
-
-19.05.1976 am 542
-
-Art.
-9
-9a
-
-Modification
-Modification
-
-Alinéa(s)
-
-831.21-05
-
-(RA/FAO 1976 268)
-
-modif. en bloc le 17.11.1976
-
-historique article
-historique article
-
-ev le 01.01.1977
-
-EMPL :
-
-1er débat :
-
-2ème débat :
-
-10.11.1976 pm 256
-
-10.11.1976 pm 281
-
-17.11.1976 am 457, 462
-
-Modification
-Modification
-
-historique article
-historique article
-
-Art.
-1
-4
-
-Alinéa(s)
-1
-
-831.21-06
-
-(RA/FAO 1977 501)
-
-modif. en bloc le 12.12.1977
-
-ev le 21.02.1978
-
-(RA/FAO 1976 268)
-
-(RA/FAO 1977 501)
-
-EMPL :
-
-1er débat :
-
-2ème débat :
-
-05.12.1977 pm 945
-
-05.12.1977 pm 1043, 1044
-
-12.12.1977 am 1267, 1271
-
-Art.
-9
-
-Alinéa(s)
-3
-
-831.21-07
-
-Introduction
-
-(RA/FAO 1979 452)
-
-modif. en bloc le 14.11.1979
-
-historique article
-
-ev le 01.01.1980
-
-(RA/FAO 1979 452)
-
-EMPL :
-
-1er débat :
-
-2ème débat :
-
-12.11.1979 pm 37
-
-12.11.1979 pm 59, 61
-
-14.11.1979 am 72, 73
-
-Art.
-1
-3
-4
-5
-
-Alinéa(s)
-Modification
-Modification
-Abrogation
-Modification
-
-831.21-08
-
-modif. en bloc le 09.09.1986
-
-(RA/FAO 1986 318)
-
-historique article
-historique article
-historique article
-historique article
-
-ev le 01.01.1987
-
-(RA/FAO 1986 318)
-
-EMPL :
-
-1er débat :
-
-2ème débat :
-
-03.09.1986 pm 1593
-
-03.09.1986 pm 1631
-
-09.09.1986 am 1729
-
-Art.
-1
-2a
-2b
-2c
-
-Modification
-Introduction
-Introduction
-Introduction
-
-Alinéa(s)
-
-831.21-09
-
-modif. en bloc le 11.12.1991
-
-(RA/FAO 1991 703)
-
-historique article
-historique article
-historique article
-historique article
-
-ev le 01.01.1992
-
-(RA/FAO 1991 703)
-
-EMPL :
-
-1er débat :
-
-2ème débat :
-
-18.11.1991 pm 352, 386
-
-18.11.1991 pm 482
-
-11.12.1991 am 1726
-
-Art.
-2a
-2b
-2b
-
-Alinéa(s)
-2
-3
-
-Modification
-Modification
-Introduction
-
-historique article
-historique article
-historique article
-
-831.21-10
-
-modif. en bloc le 05.12.2001
-
-(RA/FAO 2001 791)
-
-ev le 01.01.2002
-
-(RA/FAO 2001 791)
-
-EMPL :
-
-1er débat :
-
-2ème débat :
-
-3ème débat :
-
-27.11.2001 pm 5562
-
-27.11.2001 pm 5690, 5691
-
-04.12.2001 pm 5835
-
-05.12.2001 pm 6352, 6370, 6381
-
-L'art.2 stipule "En dérogation a l'art.9 al.1, les dépenses de prestations complémentaires AVS/AI, au sens des articles premier à 5
-et 12, déduction faite de la subvention fédérale, sont à la charge des communes à raison de 40% en 2002 et 45% en 2003. Par
-ailleurs, l'art.9 nouveau n'entrera en vigueur qu'après l'adoption par le Grand Conseil du troisième train de mesures EtaCom
-(transfert de compétences aux communes), d'ici la ﬁn de l'année 2003, faute de quoi le solde des dépenses précité restera ﬁxé à
-la quotité prévue pour 2003."
-
-Art.
-9
-9
-
-Alinéa(s)
-1-2ter
-3
-
-831.21-11
-lien vers version 11
-
-historique article
-historique article
-
-Modification
-Abrogation
-
-modif. en bloc le 24.11.2003
-
-(RA/FAO 2003 778)
-
-ev le 01.01.2005
-
-(RA/FAO 2004 852)
-
-EMPL :
-
-1er débat :
-
-2ème débat :
-
-03.11.2003 am 3938
-
-11.11.2003 am 4433
-
-24.11.2003 am 4987
-
-Art.
-9
-9
-9a
-
-Alinéa(s)
-1
-2-4
-
-831.21-12
-lien vers version 12
-
-Modification
-Abrogation
-Abrogation
-
-lien vers article
-lien vers article
-lien vers article
-
-modif. en bloc le 24.01.2006
-
-(RA/FAO 07.02.2006)
-
-historique article
-historique article
-historique article
-
-ev le 01.05.2006
-
-(RA/FAO 09.05.2006)
-
-EMPL :
-
-1er débat :
-
-2ème débat :
-
-10.01.2006 pm 6952
-
-10.01.2006 pm 7066
-
-24.01.2006 pm 7535
-
-Art.
-2a
-2b
-2c
-2d
-
-Alinéa(s)
-2
-3
-
-Modification
-Modification
-Introduction
-Introduction
-
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-
-historique article
-historique article
-historique article
-historique article
-
-831.21
-
-Tableau des commentaires (LVPC)
-
-en vigueur
-
-lien vers acte en vigueur
-
-Loi sur les prestations complémentaires à l'assurance-vieillesse, survivants et
-invalidité (LVPC)
-du 29.11.1965
-Préambule
-Comm. A :
-
-Art. 1
-
-lien vers article
-
-Comm. A :
-Comm. B :
-
-Art. 2a
-
-lien vers article
-
-Comm. A :
-Comm. B :
-Comm. C :
-Comm. D :
-Comm. E :
-Comm. F :
-
-Art. 2b
-
-lien vers article
-
-Comm. A :
-Comm. B :
-
-Art. 2c
-
-lien vers article
-
-Comm. A :
-
-Art. 2d
-
-lien vers article
-
-Comm. A :
-Comm. B :
-
-Art. 3
-
-lien vers article
-
-Comm. A :
-
-Art. 8
-
-lien vers article
-
-Comm. A :
-Comm. B :
-
-Art. 9
-
-lien vers article
-
-Comm. A :
-
-Art. 11
-
-lien vers article
-
-Comm. A :
-
-Comm. B :
+[^1]: Loi fédérale du 06.10.2006 sur les prestations complémentaires à l'AVS et à l'AI (RS 831.30)
+[^2]: Ordonnance du 15.01.1971 sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité (RS 831.301)
+[^3]: Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
+[^4]: Loi fédérale du 06.10.2000 sur la partie générale du droit des assurances sociales (RS 830.1)
+[^5]: Historique: Modif. 2 du 23.09.2014 (Modification Al. 1 b; entrée en vigueur au 01.01.2015; Introduction Art. 3a, Al. 1 c; entrée en vigueur au 01.01.2015; Introduction Art. 3a, Al. 1 a-b; entrée en vigueur au 01.01.2016) / Modif. 3 du 11.12.2018 (Modification Al. 1, c; entrée en vigueur au 01.01.2019; Introduction Art. 3, Al. 2; entrée en vigueur au 01.01.2019)
+[^6]: Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+[^7]: Loi du 05.12.1978 sur la planification et le financement des établissement sanitaires d'intérêt public (BLV 810.01)
+[^8]: Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour personnes handicapées ( BLV 850.61)
+[^9]: Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (BLV 850.11)
+[^10]: Loi du 04.05.2004 sur la protection des mineurs (BLV 850.41)
+[^11]: Historique: Modif. 2 du 23.09.2014 (Modification Al. 1 d; entrée en vigueur au 01.01.2015; Introduction Art. 3a, Al. 1 c; entrée en vigueur au 01.01.2015; Introduction Art. 3a, Al. 1 a-b; entrée en vigueur au 01.01.2016) / Modif. 3 du 11.12.2018 (Introduction Al. 2; entrée en vigueur au 01.01.2019) / Modif. 4 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.03.2021; Modification Al. 1, d; entrée en vigueur au 01.03.2021; Introduction Al. 1, g; entrée en vigueur au 01.03.2021; Modification Al. 2; entrée en vigueur au 01.03.2021; Introduction Art. 6, Al. 3; entrée en vigueur au 01.03.2021)
+[^12]: Règlement du 09.01.2008 d'application de la loi du 13.11.2007 sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité ( BLV 831.21.1)
+[^13]: Historique: Modif. 4 du 08.12.2020 (Introduction Art. 3, Al. 1, g; entrée en vigueur au 01.03.2021; Modification tArt; entrée en vigueur au 01.03.2021; Introduction Al. 3; entrée en vigueur au 01.03.2021)
+[^14]: Historique: Modif. 5 du 04.11.2025 (Introduction Art. 3a, Al. 1, d; entrée en vigueur au 01.01.2025; Modification tArt; entrée en vigueur au 01.01.2025; Modification Al. 1; entrée en vigueur au 01.01.2025; Introduction Art. 9b; entrée en vigueur au 01.01.2025)
+[^15]: Historique: Modif. 1 du 06.05.2008 (Modification Art. 8; entrée en vigueur au 01.01.2009) / Modif. 4 du 08.12.2020 (Introduction Art. 3, Al. 1, g; entrée en vigueur au 01.03.2021; Introduction Art. 6, Al. 3; entrée en vigueur au 01.03.2021; Modification tArt; entrée en vigueur au 01.03.2021; Modification Al. 1; entrée en vigueur au 01.03.2021)
+[^16]: Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
+[^17]: Correspond à l'article 2 de la loi modifiante du 23.09.2014
