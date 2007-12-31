@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "212.1"
 title: "Vollziehungsverordnung über das Zivilstandswesen"
 lang: "de"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/109445/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/109452/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20551"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ Fassung gemäss Änderung vom 18. Mai 2004 (GS 28, 119); in Kraft am 1. Juli 200
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2008 – 5
 
 212.1
 4
@@ -62,26 +62,29 @@ Gemeindegesetzes1). Diese sind der Direktion des Innern zur Vorprüfung einzurei
 Sonderzivilstandsamt
 Bei der Direktion des Innern kann ein Sonderzivilstandsamt eingerichtet
 werden, dem die Aufgaben gemäss Art. 2 Abs. 2 ZStV zukommen.
-§ 22)
+§ 23)
 Amtsräume
-Die Gemeinderäte der Standortgemeinden Zug, Baar, Cham und Oberägeri sorgen dafür, dass Trauungen in einem würdigen Lokal stattfinden können und zweckdienliche Räumlichkeiten zur Vornahme der übrigen zivilstandsamtlichen Verrichtungen zur Verfügung stehen.
+Die Gemeinderäte der Standortgemeinden Zug, Baar, Cham und Oberägeri sorgen dafür, dass Trauungen und Eintragungen der Partnerschaften in
+einem würdigen Lokal stattfinden können und zweckdienliche Räumlichkeiten zur Vornahme der übrigen zivilstandsamtlichen Verrichtungen zur Verfügung stehen.
 § 32)
 Kosten
 Die Kosten der Ausführung und die anteilmässigen Kosten der elektronischen Führung der Personenstandsregister (Infostar) gehen zulasten der
 Zivilstandskreise.
-§§ 4 und 53)
+§§ 4 und 54)
 § 62)
 Sicherheitspapier
 Soweit für bestimmte Formulare Sicherheitspapier benötigt wird, wird
 dieses den Zivilstandsämtern von der Direktion des Innern kostenlos abgegeben.
-§ 73)
-§ 84)
+§ 74)
+§ 85)
 
 BGS 171.1
 Fassung gemäss Änderung vom 18. Mai 2004 (GS 28, 121); in Kraft am 1. Juli 2004.
 3)
-Aufgehoben durch Änderung vom 18. Mai 2004.
+Fassung gemäss Änderung vom 2. Okt. 2007 (GS 29, 349); in Kraft am 1. Jan. 2008.
 4)
+Aufgehoben durch Änderung vom 18. Mai 2004.
+5)
 Aufgehoben durch Änderung vom 11. Juli 2000 (GS 26, 699).
 1)
 2)
@@ -108,8 +111,9 @@ oder ausserordentlichen Stellvertreter.
 § 111)
 Fachliche Voraussetzungen
 1
-Vor Amtsantritt einer neuen Zivilstandsbeamtin oder eines neuen Zivilstandsbeamten, einer Stellvertreterin oder eines Stellvertreters prüft…, ob die
-fachlichen Anforderungen für die Ausübung des Amtes erfüllt sind.
+Vor Amtsantritt einer neuen Zivilstandsbeamtin oder eines neuen Zivilstandsbeamten, einer Stellvertreterin oder eines Stellvertreters prüft die
+Direktion des Innern, ob die fachlichen Anforderungen für die Ausübung des
+Amtes erfüllt sind.
 2
 Voraussetzung ist eine geeignete abgeschlossene berufliche Ausbildung;
 im Übrigen gelten die bundesrechtlichen Bedingungen (Art. 4 ZStV).
@@ -125,7 +129,7 @@ Standortgemeinde im Beisein eines Vertreters der Direktion des Innern.
 Fassung gemäss Änderung vom 18. Mai 2004 (GS 28, 121); in Kraft am 1. Juli 2004.
 
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2008 – 5
 
 212.1
 § 141)
@@ -179,13 +183,14 @@ Zivilstandsamt und dem Untersuchungsrichteramt.2)
 2
 Das Untersuchungsrichteramt leitet die polizeilichen Erhebungen und
 teilt das Ergebnis dem Zivilstandsamt mit.1)
-§ 232)
+§ 233)
 Zivilstandsereignisse mit Auslandbezug
 1
 Die Zivilstandsämter haben dem Zivilstandsinspektorat die vorgelegten
-Akten (Eheschliessung, Anerkennung und Namensführung) zur Prüfung zu
-unterbreiten, wenn bei der Beurkundung des Personenstandes oder in einem
-Eheschliessungsverfahren ein Bezug zum Ausland besteht.
+Akten (Eheschliessung, Eintragung der Partnerschaft, Anerkennung und
+Namensführung) zur Prüfung zu unterbreiten, wenn bei der Beurkundung des
+Personenstandes, in einem Eheschliessungsverfahren oder in einem Verfahren betreffend Eintragung einer Partnerschaft ein Bezug zum Ausland
+besteht.
 2
 Das Zivilstandsinspektorat kann von der Vorlegungspflicht ganz oder
 teilweise befreien.
@@ -200,16 +205,18 @@ Inländische Gerichtsurteile
 Verwaltungsverfügungen und Einbürgerungen
 Im Kanton erlassene, für das Zivilstandswesen relevante Gerichtsurteile,
 Verwaltungsverfügungen und Einbürgerungen oder entsprechende Mitteilungen sind der Direktion des Innern im Dispositiv zuzustellen.
-§ 253)
+§ 254)
 Fassung gemäss Änderung vom 11. Juli 2000 (GS 26, 699); in Kraft am 26. Aug. 2000.
 Fassung gemäss Änderung vom 18. Mai 2004 (GS 28, 121); in Kraft am 1. Juli 2004.
 3)
+Fassung gemäss Änderung vom 2. Okt. 2007 (GS 29, 349); in Kraft am 1. Jan. 2008.
+4)
 Aufgehoben durch Änderung vom 11. Juli 2000 (GS 26, 699).
 1)
 2)
 
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2008 – 5
 
 212.1
 3. Abschnitt
