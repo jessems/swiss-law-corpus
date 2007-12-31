@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863"
 title: "Ordonnance du 28 octobre 1998 sur la protection des eaux (OEaux)"
 short: "OEaux"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20070101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection des eaux
 814.201
 
 (OEaux)
-du 28 octobre 1998 (Etat le 7 novembre 2006)
+du 28 octobre 1998 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 9, 14, al. 7, 16, 19, al. 1, 27, al. 2, 46, al. 2, 47, al. 1, 57, al. 4, et 62, al. 4,
@@ -746,7 +746,7 @@ Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 26 mars 2003, en vigueu
 1er oct. 2006 (RO 2003 940).
 Abrogé par le ch. 1 de l’annexe à l’O du 26 mars 2003, avec effet au 1er oct. 2006
 (RO 2003 940).
-Abrogé par le ch. I de l'O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4291).
+Abrogé par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4291).
 RS 814.81
 Nouvelle teneur selon le ch. II 9 de l’O du 18 mai 2005 sur l’abrogation et la modification
 du droit en vigueur du fait de la loi sur les produits chimiques, en vigueur depuis le
@@ -997,7 +997,7 @@ importants pour l’approvisionnement en eau.
 
 2 Les cartes de protection des eaux sont accessibles au public. Les cantons remettent
 
-à l’Office fédéral de l'environnement (office)18 et à chaque canton limitrophe
+à l’Office fédéral de l’environnement (OFEV)18 et à chaque canton limitrophe
 concerné un exemplaire des cartes des zones de protection des eaux (y compris les
 modifications).
 Art. 31
@@ -1018,30 +1018,34 @@ b.
 à installer des dispositifs de surveillance, d’alarme et de piquet.
 
 2 L’autorité veille:
-
-a.
-
 18
 
 14
 
-à ce que pour les installations existantes qui sont situées dans les zones définies à l’al. 1 et présentent un danger concret de pollution des eaux, les mesuLa désignation de l'unité administrative a été adaptée en application de l'art. 16 al. 3 de l'O
-du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de
-cette modification dans tout le présent texte.
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
+de cette modification dans tout le présent texte. Nouveau terme selon le ch. I 13 de l’O du
+7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre
+la Confédération et les cantons, en vigueur depuis le 1er janv. 2008 (RO 2007 5823). Il a
+été tenu compte de cette modification dans tout le présent texte.
 
 Ordonnance sur la protection des eaux
 
 814.201
 
-res nécessaires à la protection des eaux, en particulier celles qui sont mentionnées dans l’annexe 4, ch. 2, soient prises;
-b.
+a.
 
-Art. 32
+à ce que pour les installations existantes qui sont situées dans les zones définies à l’al. 1 et présentent un danger concret de pollution des eaux, les mesures nécessaires à la protection des eaux, en particulier celles qui sont mentionnées dans l’annexe 4, ch. 2, soient prises;
+
+b.
 
 à ce que les installations existantes qui sont situées dans les zones S1 et S2
 de protection des eaux souterraines et menacent un captage ou une installation d’alimentation artificielle soient démantelées dans un délai raisonnable,
 et à ce que d’autres mesures propres à protéger l’eau potable, en particulier
 l’élimination des germes ou la filtration, soient prises dans l’intervalle.
+
+Art. 32
+
 Autorisations pour les installations et les activités dans les secteurs
 particulièrement menacés
 
@@ -1083,24 +1087,20 @@ volume utile de plus de 450 l dans les zones et les périmètres de protection
 des eaux souterraines;
 j.24 les places de transvasement destinées à des liquides de nature à polluer les
 eaux.
-
 19
 20
 21
 22
 23
-24
 
-Abrogé par le ch. I de l'O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4291).
-Nouvelle teneur selon le ch. I de l'O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
+Abrogé par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4291).
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4291).
-Introduite par le ch. I de l'O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
+Introduite par le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4291).
-Introduite par le ch. I de l'O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
+Introduite par le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4291).
-Introduite par le ch. I de l'O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4291).
-Introduite par le ch. I de l'O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
+Introduite par le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4291).
 
 15
@@ -1162,28 +1162,32 @@ pour les tronçons à débit permanent.
 ment, l’autorité veille à ce que soient prises les mesures requises en vertu de la loi
 fédérale du 1er juillet 1966 sur la protection de la nature et du paysage26 et de la loi
 fédérale du 21 juin 1991 sur la pêche27.
-Art. 34
 
-Plans de protection et d’utilisation des eaux
-
-1 L’autorité remet la demande d’approbation des plans de protection et d’utilisation
-
-des eaux (art. 32, let. c, LEaux) à l’office.
+24
 25
 26
 27
 
 16
 
-Introduit par le ch. I de l'O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
+Introduite par le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4291).
+Introduit par le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4291).
 RS 451
 RS 923.0
 
 Ordonnance sur la protection des eaux
 
+Art. 34
+
 814.201
 
+Plans de protection et d’utilisation des eaux
+
+1 L’autorité remet la demande d’approbation des plans de protection et d’utilisation
+
+des eaux (art. 32, let. c, LEaux) à l’OFEV.
 2 La demande comporte:
 
 a.
@@ -1217,7 +1221,7 @@ LEaux) constitue une partie du rapport d’impact sur l’environnement.
 
 2 En cas de prélèvements d’eau pour lesquels la Confédération doit être consultée et
 
-qui ne sont pas soumis à l’EIE, l’autorité veille à ce que l’office dispose de l’avis du
+qui ne sont pas soumis à l’EIE, l’autorité veille à ce que l’OFEV dispose de l’avis du
 service cantonal spécialisé concernant le rapport sur les débits résiduels ou d’un
 projet définitif de cet avis.
 Art. 36
@@ -1263,15 +1267,15 @@ h.
 
 le débit Q347, le régime du cours d’eau en amont du prélèvement et les débits
 mensuels prélevés en m3/s, exprimés comme moyennes de plusieurs années,
-dans la mesure où ces données sont déjà disponibles au moment de
-l’inventaire;
-
 17
 
 814.201
-i.
 
 Protection de l'équilibre écologique
+
+dans la mesure où ces données sont déjà disponibles au moment de
+l’inventaire;
+i.
 
 si le cours d’eau dans lequel l’eau est prélevée traverse ou non un paysage
 ou un biotope répertorié dans un inventaire national ou cantonal.
@@ -1367,7 +1371,7 @@ des listes et des rapports sur les assainissements
 
 1 Les cantons remettent les inventaires, les listes et les rapports sur les assainisse-
 
-ments à l’office.
+ments à l’OFEV.
 2 Ils mettent à jour les inventaires et les listes.
 3 Ils veillent à ce que les inventaires, les listes et les rapports sur les assainissements
 soient accessibles au public après avoir consulté les personnes concernées. Le secret
@@ -1506,7 +1510,7 @@ Exécution par les cantons et la Confédération
 l’exécution à la Confédération.
 2 Lorsque les autorités fédérales appliquent d’autres lois fédérales, des accords inter-
 
-nationaux ou des décisions internationales qui touchent des objets relevant de la présente ordonnance, elles exécutent également la présente ordonnance. La collaboration de l’office et des cantons est régie par l’art. 48, al. 1, LEaux; les dispositions
+nationaux ou des décisions internationales qui touchent des objets relevant de la présente ordonnance, elles exécutent également la présente ordonnance. La collaboration de l’OFEV et des cantons est régie par l’art. 48, al. 1, LEaux; les dispositions
 légales sur l’obligation de garder le secret sont réservées.
 3 Les autorités fédérales prennent en compte, à la demande des cantons, les prescrip-
 
@@ -1514,7 +1518,7 @@ tions et mesures arrêtées par ceux-ci, pour autant qu’elles ne les empêchen
 d’accomplir les devoirs de la Confédération ou ne les compliquent pas de manière
 disproportionnée.
 4 Lorsqu’elles édictent des ordonnances administratives telles que des directives ou
-des instructions qui touchent la protection des eaux, elles consultent l’office.
+des instructions qui touchent la protection des eaux, elles consultent l’OFEV.
 
 Art. 46
 
@@ -1597,7 +1601,7 @@ Art. 49
 
 Information
 
-1 L’office informe la population de l’état des eaux et de leur protection, pour autant
+1 L’OFEV informe la population de l’état des eaux et de leur protection, pour autant
 
 que cela présente un intérêt national; en particulier, il rédige et publie des rapports
 sur l’état de la protection des eaux en Suisse. Les cantons lui fournissent les indications nécessaires.
@@ -1685,7 +1689,7 @@ c.
 Convention du 3 décembre 1976 relative à la protection du Rhin contre la
 pollution chimique36.
 
-2 Si des tiers le demandent, l’office leur présente les décisions et les recommanda-
+2 Si des tiers le demandent, l’OFEV leur présente les décisions et les recommanda-
 
 tions qui ont été approuvées.
 3 Le département nomme les membres des délégations suisses auprès des commis-
@@ -1714,75 +1718,93 @@ et la simplification des procédures de décision (RO 2000 703).
 Protection de l'équilibre écologique
 
 Chapitre 9
-Section 1
+Section 138
 
 Octroi de subventions fédérales
-Droit aux aides et aux indemnités fédérales
+Mesures
 
 Art. 52
 
-Installations et équipements servant à l’élimination de l’azote
+Installations d’évacuation et d’épuration des eaux
 
-1 Les installations et les équipements servant à l’élimination de l’azote dans les sta-
+1 Le montant des indemnités globales pour les installations et les équipements ser-
 
-tions centrales d’épuration (art. 61, al. 1, LEaux) sont subventionnés s’ils sont prévus dans la planification établie par les cantons pour éliminer l’azote (annexe 3.1,
-ch. 3, no 2).
-2 Les coûts imputables à la mise en place de ces installations et de ces équipements
+vant à l’élimination de l’azote (art. 61, al. 1, LEaux) est fonction du nombre de
+tonnes d’azote éliminées chaque année.
+2 Si l’application d’accords internationaux ou de décisions d’organisations interna-
 
-s’élèvent à 120 000 francs au maximum par tonne d’azote éliminée chaque année.
+tionales l’exige, il peut en outre être tenu compte de l’ampleur et de la complexité
+des mesures.
+3 Le montant des indemnités globales est négocié entre l’OFEV et le canton concer-
+
+né.
 Art. 53
 
 Installations d’élimination des déchets
 
 S’agissant des installations d’élimination des déchets qui sont subventionnées
-(art. 62, al. 1 et 2, LEaux), des indemnités sont allouées pour leur planification, leur
-première construction et leur agrandissement.
+(art. 62, al. 1 et 2, LEaux), des indemnités sont allouées au cas par cas à certains
+projets, pour leur planification, leur première construction et leur agrandissement.
 Art. 54
 
-Planification communale et régionale de l’évacuation des eaux
+Mesures prises par l’agriculture
 
-1 Pour la planification régionale de l’évacuation des eaux (art. 61, al. 2, LEaux), les
+1 Le
 
-coûts imputables comprennent les coûts des travaux de planification sans les études
-de base.
-2 Pour la planification communale de l’évacuation des eaux (art. 61, al. 2, LEaux),
+montant des indemnités globales octroyées pour les mesures prises par
+l’agriculture (art. 62a LEaux) est fonction des propriétés et du volume (en kg) des
+substances dont le ruissellement et le lessivage sont empêchés chaque année.
 
-les coûts imputables sont calculés sur une base forfaitaire en fonction du nombre
-d’habitants de la commune.
+2 Pour les mesures qui entraînent des modifications des structures d’exploitation, le
+
+montant des indemnités est en outre fonction des coûts imputables.
+3 Le montant des indemnités globales est négocié entre l’OFAG et le canton con-
+
+cerné.
 Art. 55
 
 Etudes de base
 
-1 Des indemnités pour des recherches portant sur les causes de l’insuffisance quali-
+1 Des indemnités pour des recherches portant sur les causes de l’insuffisance qualita-
 
-tative d’une eau importante, effectuées en vue de déterminer les mesures
-d’assainissement à prendre (art. 64, al. 1, let. a, LEaux), sont accordées pour autant
-que ces dernières ne portent que sur l’état de l’eau concernée et de ses affluents.
-2 Des indemnités pour des recherches portant sur les nappes souterraines importantes
+tive d’une eau importante, effectuées en vue de déterminer les mesures d’assainissement à prendre (art. 64, al. 1, LEaux), sont accordées au cas par cas à des projets,
+pour autant qu’ils ne portent que sur l’état de l’eau concernée et de ses affluents.
+2 Les indemnités pour les études de base se montent à 30 % des coûts imputables, et
 
-qui sont exploitables (art. 64, al. 1, let. b, LEaux), sont allouées:
-a.
+celles concernant l’établissement des inventaires des installations pour l’approvisionnement en eau ainsi que des nappes souterraines (art. 64, al. 3, LEaux) à 40 %
+des coûts imputables.
 
-si l’état qualitatif et quantitatif de la nappe souterraine et du régime des eaux
-de son bassin hydrologique est déterminé pendant une longue période, et
-
-b.
-
-si ces recherches permettent de protéger la nappe souterraine exploitée ou
-destinée à l’être.
-
-Art. 56
-
-Information de la population
-
-Des aides financières pour l’information de la population (art. 64, al. 2, LEaux) peuvent être allouées:
+38
 
 24
 
+Nouvelle teneur selon le ch. I 13 de l’O du 7 nov. 2007 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
+depuis le 1er janv. 2008 (RO 2007 5823).
+
 Ordonnance sur la protection des eaux
+
+Art. 56
 
 814.201
 
+Formation de personnel spécialisé et information de la population
+
+1 Les aides financières allouées pour la formation de personnel spécialisé (art. 64,
+
+al. 2, LEaux) se montent au maximum à:
+a.
+
+25 % des coûts;
+
+b.
+
+40 % des coûts des cours de formation particulièrement onéreux par rapport
+au nombre probable de participants.
+
+2 Des aides financières pour l’information de la population (art. 64, al. 2, LEaux)
+
+peuvent être allouées:
 a.
 
 si les projets sont d’intérêt national, et
@@ -1792,7 +1814,39 @@ b.
 à condition que la documentation soit fournie pour être diffusée dans toute la
 Suisse.
 
+3 Les aides financières allouées pour l’information de la population se montent au
+maximum à:
+
+a.
+
+40 % des coûts de production des documents;
+
+b.
+
+20 % des coûts de réalisation des campagnes d’information.
+
+4 L’OFEV octroie des aides financières au cas par cas pour la formation de person-
+
+nel spécialisé et pour l’information de la population.
 Art. 57
+
+Garantie contre les risques
+
+1 Une garantie contre les risques peut être accordée pour les installations et les
+
+équipements remplissant une tâche d’intérêt public et qui recourent à des techniques
+nouvelles propres à donner de bons résultats (art. 64a LEaux), dans la mesure où la
+garantie du fournisseur ne peut être obtenue.
+2 La garantie contre les risques s’applique aux coûts qui doivent être engagés pour
+
+corriger des défauts ou, le cas échéant, pour remplacer des installations et des équipements dans les cinq ans qui suivent leur mise en service, pour autant que ces coûts
+ne soient pas imputables au détenteur lui-même.
+3 La garantie contre les risques se monte à 20 % au moins, mais à 60 % au plus des
+
+coûts mentionnés à l’al. 2.
+4 Les art. 61c et 61d s’appliquent par analogie à la procédure.
+
+Art. 58
 
 Coûts imputables
 
@@ -1809,119 +1863,216 @@ b.
 
 les taxes et les impôts.
 
-Section 2
-Montant des aides et des indemnités fédérales et procédure
-Art. 58
-
-Montant des indemnités
-
-1 Les indemnités allouées pour des mesures prises dans le domaine agricole (art. 62a
-
-LEaux) se montent à:
-a.
-
-50 % des coûts imputables pour les mesures portant sur les techniques de
-production;
-
-b.
-
-80 % des coûts imputables pour les modifications du mode d’exploitation et
-les adaptations structurelles de l’exploitation.
-
-2 Les indemnités allouées pour les études de base (art. 64, al. 1, LEaux) s’élèvent à
-
-30 %, et celles allouées pour les inventaires des installations d’approvisionnement en
-eau et les inventaires des nappes souterraines (art. 64, al. 3, LEaux), à 40 % des
-coûts imputables.
-Art. 59
-
-Montant des aides financières
-
-1 Les aides financières allouées pour la formation du personnel spécialisé (art. 64,
-
-al. 2, LEaux), se montent au maximum à:
-a.
-
-25 % des coûts;
-
-b.
-
-40 % des coûts des cours de formation dont la préparation est particulièrement coûteuse par rapport au nombre probable de participants.
-
-2 Les aides financières allouées pour l’information de la population (art. 64, al. 2,
-
-LEaux), se montent au maximum à:
-a.
-
-40 % des coûts pour l’établissement de la documentation;
-
-b.
-
-20 % des coûts pour les campagnes d’information.
-
-3 Les aides financières allouées pour la formation du personnel spécialisé et celles
-
-allouées pour l’information de la population sont en général fixées sur une base forfaitaire.
 25
 
 814.201
-Art. 60
 
 Protection de l'équilibre écologique
 
-Garantie contre les risques
+Section 239
 
-1 Une garantie contre les risques peut être accordée pour les installations et les équi-
+Procédure pour l’octroi d’indemnités globales
 
-pements remplissant une tâche d’intérêt public et qui recourent à des techniques
-nouvelles propres à donner de bons résultats (art. 64a LEaux), dans la mesure où la
-garantie du fournisseur ne peut être obtenue.
-2 La garantie contre les risques s’applique aux coûts qui doivent être engagés pour
+Art. 59
 
-corriger des défauts ou, le cas échéant, pour remplacer des installations et des équipements dans les cinq ans qui suivent leur mise en service, pour autant que ces coûts
-ne soient pas imputables au détenteur lui-même.
-3 La garantie contre les risques se monte à 20 % au moins, mais à 60 % au plus, des
+Demande
 
-coûts mentionnés à l’al. 2.
-Art. 61
+1 Le canton présente la demande d’indemnités globales à l’office fédéral compétent
 
-Procédure
-
-1 Les demandes d’aides et d’indemnités fédérales doivent être adressées à l’office.
-2 Les aides et indemnités fédérales sont allouées:
+(art. 60, al. 1).
+2 La demande contient les indications relatives:
 
 a.
 
-jusqu’à 3 millions de francs par l’office;
+aux objectifs à atteindre ainsi que, dans le cadre d’indemnités en faveur de
+mesures prises par l’agriculture, des indications sur les objectifs à atteindre à
+l’échelle cantonale;
 
 b.
 
-pour un montant supérieur à 3 millions de francs par l’office, avec l’accord
-de l’Administration fédérale des finances.
+aux mesures probablement nécessaires pour atteindre les objectifs et à leur
+réalisation;
 
-3 L’office édicte des directives relatives à la présentation des demandes, au calcul
+c.
 
-des coûts subventionnés, à l’octroi des indemnités, aux décomptes et aux modalités
-de versement.
-4 L’OFAG est compétent pour les indemnités versées pour des mesures prises dans
+à l’efficacité des mesures.
 
-le domaine agricole (art. 62a LEaux).
+Art. 60
+
+Convention-programme
+
+1 Est compétent pour conclure la convention-programme:
+
+a.
+
+l’OFEV pour les indemnités concernant les installations d’évacuation et
+d’épuration des eaux;
+
+b.
+
+l’OFAG pour les indemnités concernant les mesures prises par l’agriculture.
+
+2 La convention–programme est conclue par région. Elle a notamment pour objets:
+
+a.
+
+les objectifs stratégiques à atteindre en commun;
+
+b.
+
+la prestation du canton;
+
+c.
+
+la contribution fournie par la Confédération;
+
+d.
+
+le controlling.
+
+3 La durée de la convention-programme est généralement de six ans.
+4 L’office fédéral compétent édicte des directives sur la procédure à suivre dans le
+
+cadre des conventions-programmes et sur les informations et documents relatifs aux
+objets de celles-ci.
+Art. 61
+
+Versement
+
+Les indemnités globales sont versées par paiements échelonnés.
+Art. 61a
+
+Compte rendu et contrôle
+
+1 Le canton rend compte chaque année à l’office fédéral compétent de l’utilisation
+
+des indemnités globales.
+2 L’office fédéral compétent contrôle par sondages:
+39
+
+26
+
+Nouvelle teneur selon le ch. I 13 de l’O du 7 nov. 2007 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
+depuis le 1er janv. 2008 (RO 2007 5823).
+
+Ordonnance sur la protection des eaux
+
+a.
+
+l’exécution de certaines mesures en fonction des objectifs;
+
+b.
+
+l’utilisation des subventions versées.
+
+Art. 61b
+
+814.201
+
+Exécution imparfaite et désaffectation
+
+1 L’office fédéral compétent retient tout ou partie des paiements échelonnés, pendant
+
+la durée du programme, si le canton:
+a.
+
+ne s’acquitte pas de son devoir de compte rendu (art. 61a, al. 1);
+
+b.
+
+entrave considérablement et par sa propre faute l’exécution de sa prestation.
+
+2 Si, après la durée du programme, il s’avère que la prestation a été fournie de
+
+manière imparfaite, l’office fédéral compétent en exige l’exécution correcte par le
+canton; il lui fixe un délai raisonnable à cet effet.
+3 Si des installations ou des constructions qui ont bénéficié d’indemnités sont affec-
+
+tées à un autre but, l’office fédéral compétent peut exiger du canton qu’il renonce à
+cette désaffectation ou l’annule, dans un délai raisonnable.
+4 Si le canton n’exécute pas correctement la prestation malgré l’injonction de l’office
+
+fédéral ou s’il ne renonce pas à la désaffectation ou ne l’annule pas, la restitution est
+régie par les art. 28 et 29 de la loi du 5 octobre 1990 sur les subventions (LSu)40.
+
+Section 341
+Procédure pour l’octroi d’indemnités ou d’aides financières
+au cas par cas
+Art. 61c
+
+Demande
+
+1 La demande d’aides financières ou d’indemnités au cas par cas est adressée à
+
+l’OFEV.
+2 Il édicte des directives sur les informations et les documents relatifs à la demande.
+
+Art. 61d
+
+Octroi et versement des subventions
+
+1 L’OFEV fixe le montant des subventions par voie de décision ou conclut à cet effet
+
+un contrat avec le bénéficiaire des subventions.
+2 Il verse les subventions en fonction de l’avancement du projet.
+
+40
+41
+
+RS 616.1
+Introduite par le ch. I 2 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière
+et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le
+1er janv. 2008 (RO 2007 5823).
+
+27
+
+814.201
+Art. 61e
+
+Protection de l'équilibre écologique
+
+Exécution imparfaite et désaffectation
+
+1 Si en dépit d’une mise en demeure, le bénéficiaire d’une indemnité ou d’une aide
+
+financière n’exécute pas la mesure ou l’exécute de manière imparfaite, l’indemnité
+ou l’aide financière n’est pas versée ou est réduite.
+2 Si les indemnités ou aides financières ont été versées et que le bénéficiaire, en
+
+dépit d’une mise en demeure, n’exécute pas la mesure ou l’exécute de manière
+imparfaite, la restitution est régie par l’art. 28 LSu42.
+3 Si des installations ou des constructions qui ont bénéficié d’indemnités ou d’aides
+
+financières sont affectées à un autre but, l’OFEV peut exiger du canton qu’il renonce
+à cette désaffectation ou l’annule, dans un délai raisonnable.
+4 Si le canton ne renonce pas à la désaffectation ou ne n’annule pas, la restitution est
+
+régie par l’art. 29 LSu.
+Art. 61f
+
+Compte rendu et contrôle
+
+En matière de compte rendu et de contrôle, lors d’indemnités et d’aides financières
+au cas par cas, les dispositions de l’art. 61a s’appliquent par analogie.
 
 Chapitre 10 Entrée en vigueur
 Art. 62
 La présente modification entre en vigueur le 1er janvier 1999.
 
-Disposition transitoire de la modification du 18 octobre 200638
+Disposition transitoire de la modification du 18 octobre 200643
 Les installations et les éléments d’installation qui ont été construits conformément
 aux prescriptions avant l’entrée en vigueur de la présente modification peuvent
 continuer à être exploités s’ils sont en état de fonctionner et s’ils ne présentent pas
 un danger concret de pollution des eaux; les réservoirs enterrés à simple paroi contenant des liquides de nature à polluer les eaux peuvent être exploités au plus tard
 jusqu’au 31 décembre 2014.
 
-38
+42
+43
 
-26
+28
 
+RS 616.1
 RO 2006 4291
 
 Ordonnance sur la protection des eaux
@@ -1982,7 +2133,7 @@ naturel;
 – n’aient que des concentrations pratiquement nulles lorsqu’elles ne sont
 pas présentes dans les eaux à l’état naturel.
 
-27
+29
 
 814.201
 
@@ -2007,7 +2158,7 @@ couches de couverture ainsi que le régime des eaux du sous-sol (niveaux, régim
 hydraulique) doivent présenter des caractéristiques proches de l’état naturel. Ils doivent en particulier garantir sans restriction l’auto-épuration par des processus naturels et les interactions de l’eau et de l’environnement.
 3 La qualité des eaux du sous-sol doit être telle que:
 
-28
+30
 
 a.
 
@@ -2032,7 +2183,7 @@ présentes à l’état naturel;
 
 Ordonnance sur la protection des eaux
 
-Annexe 239
+Annexe 244
 (art. 6, 8, 13 et 47)
 
 Exigences relatives à la qualité des eaux
@@ -2096,7 +2247,7 @@ Exigences supplémentaires pour les cours d’eau
 
 1 La qualité des eaux doit être telle:
 
-39
+44
 
 a.
 
@@ -2110,10 +2261,10 @@ que les concentrations de nitrite et d’ammoniac n’entravent pas la reproduct
 Mise à jour selon le ch. 4 de l’annexe 2 à l’O du 23 juin 1999 sur les produits
 phytosanitaires, en vigueur depuis le 1er août 1999 [RO 1999 2045], le ch. II 9 de l’O du
 18 mai 2005 sur l’abrogation et la modification du droit en vigueur du fait de la loi sur les
-produits chimiques, en vigueur depuis le 1er août 2005 (RO 2005 2695) et le ch. II de l'O
+produits chimiques, en vigueur depuis le 1er août 2005 (RO 2005 2695) et le ch. II de l’O
 du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4291).
 
-29
+31
 
 814.201
 
@@ -2219,7 +2370,7 @@ l’approvisionnement en eau potable:
 0,03 μg/l Hg (total)a
 0,01 μg/l Hg (dissous)
 
-30
+32
 
 814.201
 
@@ -2292,7 +2443,7 @@ au ch. 22 ne doit pas continuellement augmenter dans les eaux du sous-sol.
 
 eaux de surface lors de l’exfiltration.
 
-31
+33
 
 814.201
 
@@ -2380,7 +2531,7 @@ Dans des conditions anoxiques: 0,4 mg/l N
 9
 10
 
-32
+34
 
 0,1 μg/l pour chaque substance
 0,001 mg/l pour chaque substance
@@ -2407,7 +2558,7 @@ les autres exigences fixées sur la base de
 l’appréciation des différentes substances dans le
 cadre de la procédure d’autorisation.
 
-33
+35
 
 814.201
 
@@ -2416,7 +2567,7 @@ Protection de l'équilibre écologique
 Annexe 3
 
 Exigences relatives au déversement d’eaux polluées
-Annexe 3.140
+Annexe 3.145
 (art. 6, al. 1)
 
 Déversement d’eaux polluées communales dans les eaux
@@ -2438,7 +2589,7 @@ et évacuées avec les eaux des ménages.
 
 2 Les exigences qui suivent sont applicables aux eaux polluées communales prove-
 
-nant des stations d’épuration de plus de 200 équivalent-habitants (EH41). Elles sont
+nant des stations d’épuration de plus de 200 équivalent-habitants (EH46). Elles sont
 applicables au point de déversement pour l’exploitation normale; les situations
 exceptionnelles, telles que de très fortes précipitations, sont réservées.
 3 L’autorité fixe cas par cas, en fonction des conditions locales, les exigences aux-
@@ -2455,10 +2606,10 @@ soit pas déversé plus de substances pouvant polluer les eaux que cela ne serai
 si les différentes eaux étaient traitées séparément et dans le respect des exigences
 formulées aux annexes correspondantes.
 
-40
-41
+45
+46
 
-34
+36
 
 Mise à jour selon le ch. I de l’O du 31 oct. 2001, en vigueur depuis le 1er janv. 2002
 (RO 2001 3168).
@@ -2567,7 +2718,7 @@ substances impliquées, évaluera leur provenance et fixera le
 cas échéant les exigences à poser conformément aux annexes
 3.2 et 3.3.
 
-35
+37
 
 814.201
 
@@ -2632,7 +2783,7 @@ réguliers mais sur différents jours de la semaine.
 
 lation:
 
-36
+38
 
 a.
 
@@ -2778,13 +2929,13 @@ admissibles
 24
 25
 
-37
+39
 
 814.201
 
 Protection de l'équilibre écologique
 
-Annexe 3.242
+Annexe 3.247
 (art. 6, al. 1, et 7, al. 1)
 
 Déversement des eaux industrielles dans les eaux ou
@@ -2848,9 +2999,9 @@ tionnées à l’al. 2 permettent de respecter des exigences plus sévères que 
 sont définies aux ch. 2 et 3, l’autorité peut, sur la base des indications du détenteur et
 après l’avoir consulté, fixer des valeurs plus sévères.
 
-42
+47
 
-38
+40
 
 Mise à jour selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4043).
@@ -2978,7 +3129,7 @@ facilement libérable)
 facilement libérable)
 20 mg/l
 
-39
+41
 
 814.201
 
@@ -3020,14 +3171,14 @@ Exigences particulières pour des substances déterminées
 provenant de branches industrielles données
 
 En plus des exigences suivantes, les décisions et les recommandations internationales qui ont été approuvées par le Conseil fédéral ou le département en vertu de
-l’art. 51 sont applicables sur l’ensemble du territoire suisse.43
+l’art. 51 sont applicables sur l’ensemble du territoire suisse.48
 
 31
 No
 
-43
+48
 
-40
+42
 
 Préparation des denrées alimentaires
 Branches industrielles/Procédés
@@ -3145,7 +3296,7 @@ autres mesures équivalentes
 Pour les usines mises en service avant le 1.1.1993, l’autorité fixe les exigences cas
 par cas.
 
-41
+43
 
 814.201
 
@@ -3231,7 +3382,7 @@ fractions métalliques (moins de 200 g de la somme du chrome total, du plomb, du
 du nickel et du zinc par jour), l’autorité peut autoriser au plus 2 mg/l
 (moyenne mensuelle).
 
-42
+44
 
 814.201
 
@@ -3318,7 +3469,7 @@ autoriser une valeur de 25 mg/l
 DBO5 (moyenne journalière) au
 lieu de l’exigence indiquée.
 
-43
+45
 
 814.201
 
@@ -3417,7 +3568,7 @@ Cuivre (Cu):
 Nickel (Ni):
 – 0,1 mg/l Nia
 
-44
+46
 
 814.201
 
@@ -3497,7 +3648,7 @@ a
 Valeurs indicatives, utilisées par l’autorité pour fixer les exigences applicables
 au déversement en fonction des conditions régnant dans chaque cas.
 
-45
+47
 
 814.201
 
@@ -3575,7 +3726,7 @@ présentant un degré
 d’efficacité de 95 % au
 moins.
 
-46
+48
 
 Colonne 2: exigences applicables
 au déversement dans les égouts
@@ -3645,7 +3796,7 @@ le réchauffement des eaux ne doit pas être supérieur à 3° C par rapport à 
 température aussi peu influencée que possible et dans les tronçons appartenant à la zone à truites du cours d’eau, il ne doit pas être supérieur à 1,5° C;
 la température de l’eau ne doit pas dépasser 25° C;
 
-47
+49
 
 814.201
 
@@ -3726,7 +3877,7 @@ déversées dans les eaux que si elles ne contiennent pas de détergent et qu’
 valorisation des boues et que l’installation présente un taux d’efficacité suffisant
 pour éliminer les substances pouvant polluer les eaux.
 
-48
+50
 
 Ordonnance sur la protection des eaux
 
@@ -3802,13 +3953,13 @@ L’eau provenant des piscines ne peut être déversée dans les eaux que si ell
 au maximum 0,05 mg/l (valeur indicative) de substances désinfectantes (chlore actif
 p. ex.).
 
-49
+51
 
 814.201
 
 Protection de l'équilibre écologique
 
-Annexe 444
+Annexe 449
 (art. 29 et 31)
 
 Mesures d’organisation du territoire relatives aux eaux
@@ -3854,14 +4005,14 @@ eaux du sous-sol pouvant être prélevées au maximum par un captage. Lorsque la
 détermination de la zone exige un travail disproportionné, l’aire d’alimentation Zu
 couvre tout le bassin d’alimentation du captage.
 
-44
+49
 
-50
+52
 
 Mise à jour selon le ch. 4 de l’annexe 2 à l’O du 23 juin 1999 sur les produits
 phytosanitaires, en vigueur depuis le 1er août 1999 [RO 1999 2045], le ch. II 9 de l’O du
 18 mai 2005 sur l’abrogation et la modification du droit en vigueur du fait de la loi sur les
-produits chimiques, en vigueur depuis le 1er août 2005 (RO 2005 2695) et le ch. II de l'O
+produits chimiques, en vigueur depuis le 1er août 2005 (RO 2005 2695) et le ch. II de l’O
 du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4291).
 
 Ordonnance sur la protection des eaux
@@ -3936,7 +4087,7 @@ b.
 si l’existence d’une liaison directe entre ces zones et le captage ou
 l’installation d’alimentation artificielle est prouvée ou doit être présumée.
 
-51
+53
 
 814.201
 
@@ -4005,7 +4156,7 @@ Périmètres de protection des eaux souterraines
 
 Les périmètres de protection des eaux souterraines sont délimités de manière à permettre de déterminer des endroits opportuns pour les captages et les installations
 d’alimentation artificielle et de délimiter les zones de protection des eaux souterraines en conséquence.
-52
+54
 
 Ordonnance sur la protection des eaux
 
@@ -4055,13 +4206,13 @@ Lorsque les eaux sont polluées par l’exploitation des sols dans les aires d�
 substances telles que des produits phytosanitaires ou des engrais, les cantons définissent les mesures nécessaires pour assurer la protection des eaux. Sont par exemple
 considérées comme telles les mesures consistant à:
 
-45
+50
 
 a.
 
 restreindre l’utilisation des produits phytosanitaires et des engrais que les
 cantons déterminent en vertu des annexes 2.5, ch. 1.1, al. 4, et 2.6, ch. 3.3.1,
-al. 3, ORRChim45;
+al. 3, ORRChim50;
 
 b.
 
@@ -4081,7 +4232,7 @@ renoncer à transformer les herbages permanents en terres assolées;
 
 RS 814.81
 
-53
+55
 
 814.201
 
@@ -4127,7 +4278,7 @@ la réduction importante des couches de couverture protectrices;
 e.
 
 les canalisations soumises à la loi du 4 octobre 1963 sur les installations de
-transport par conduites46, à l’exception des conduites de gaz;
+transport par conduites51, à l’exception des conduites de gaz;
 
 f.
 
@@ -4154,9 +4305,9 @@ eaux, dont le volume utile dépasse 2000 l.
 
 et d’engrais est régie par les annexes 2.4, ch. 1, 2.5 et 2.6 de l’ORRChim.
 
-46
+51
 
-54
+56
 
 RS 746.1
 
@@ -4214,7 +4365,7 @@ al. 1.
 connues, les surfaces correspondantes doivent satisfaire aux exigences fixées au
 ch. 221, al. 1.
 
-55
+57
 
 814.201
 
@@ -4227,41 +4378,41 @@ Abrogation et modification du droit en vigueur
 1. Sont abrogés:
 a.
 
-l’ordonnance générale du 19 juin 197247 sur la protection des eaux;
+l’ordonnance générale du 19 juin 197252 sur la protection des eaux;
 
 b.
 
-l’ordonnance du 8 décembre 197548 sur le déversement des eaux usées;
+l’ordonnance du 8 décembre 197553 sur le déversement des eaux usées;
 
 c.
 
-l’ordonnance du 22 octobre 198149 sur la représentation cartographique;
+l’ordonnance du 22 octobre 198154 sur la représentation cartographique;
 
 d.
 
-le règlement du 9 août 197250 de la Commission fédérale de la protection
+le règlement du 9 août 197255 de la Commission fédérale de la protection
 des eaux.
 
-2. L’ordonnance du 2 novembre 199451 sur l’aménagement
+2. L’ordonnance du 2 novembre 199456 sur l’aménagement
 des cours d’eau est modifiée comme suit:
 Art. 21
 ...
 
-3. L’ordonnance du 9 juin 198652 sur les substances
+3. L’ordonnance du 9 juin 198657 sur les substances
 est modifiée comme suit:
 Préambule, deuxième partie
 ...
 Art. 2, al. 3, dernière partie de la phrase
 ...
 
-47
-48
-49
-50
-51
 52
-
+53
+54
+55
 56
+57
+
+58
 
 [RO 1972 967, 1980 48, 1986 1254 ch. II 2, 1993 3022 ch. I, II, 1991 370 annexe ch. 6]
 [RO 1975 2403, 1989 2048, 1993 3022 ch. IV 5]
@@ -4305,28 +4456,28 @@ Annexe 4.5, ch. 31, al. 1, let. a
 Annexe 4.5, ch. 33, al. 1, let. c et d, al. 2 à 4
 ...
 
-57
+59
 
 814.201
 
 Protection de l'équilibre écologique
 
-4. L’ordonnance du 1er juillet 199853 sur la protection des eaux
+4. L’ordonnance du 1er juillet 199858 sur la protection des eaux
 contre les liquides pouvant les polluer est modifiée comme suit:
 Art. 9, al. 1, première phrase, et al. 2
 ...
 
-5. L’ordonnance du 26 août 199854 sur les sites contaminés
+5. L’ordonnance du 26 août 199859 sur les sites contaminés
 est modifiée comme suit:
 Art. 9, al. 2, let. b et c
 ...
 Art. 15, al. 2, let. c
 ...
 
-53
-54
-
 58
+59
+
+60
 
 [RO 1998 2019. RO 2006 4291 ch. III]
 RS 814.680. Les modifications mentionnées ci-dessous sont insérées dans ladite

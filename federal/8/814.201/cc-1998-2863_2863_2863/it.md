@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863"
 title: "Ordinanza del 28 ottobre 1998 sulla protezione delle acque (OPAc)"
 short: "OPAc"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20070101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione delle acque
 814.201
 
 (OPAc)
-del 28 ottobre 1998 (Stato 7 novembre 2006)
+del 28 ottobre 1998 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 9, 14 capoverso 7, 16, 19 capoverso 1, 27 capoverso 2, 46
@@ -381,7 +381,7 @@ sempre rispettate le esigenze relative alla qualità delle acque di cui all’al
 c.
 
 l’infiltrazione avviene in un impianto apposito, i valori indicativi fissati
-nell’Osuolo6 non vengono superati nemmeno a lungo termine o, in mancanza di valori indicativi, la fertilità del suolo è assicurata anche a lungo termine; e
+nell’O suolo6 non vengono superati nemmeno a lungo termine o, in mancanza di valori indicativi, la fertilità del suolo è assicurata anche a lungo termine; e
 
 Nuovo testo giusta il n. II 9 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
 ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore
@@ -740,7 +740,7 @@ Nuovo testo giusta il n. 1 dell’all. n. III all’O del 9 giu. 1986, in vigore
 (RU 2003 940).
 Abrogato dal n. 1 dell’all. n. III all’O del 9 giu. 1986, con effetto dal 1° mag. 2003
 (RU 2003 940).
-Abrogato dal n. I dell'O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4291).
+Abrogato dal n. I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4291).
 RS 814.81
 Abrogato dal n. 1 dell’all. n. III all’O del 9 giu. 1986 (RU 2003 940). Nuovo testo giusta
 il n. II 9 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di ordinanze in relazione
@@ -989,8 +989,8 @@ freatica importanti per l’approvvigionamento idrico.
 
 2 Le carte di protezione delle acque sono accessibili al pubblico. I Cantoni inviano
 
-all’Ufficio federale18 e ai Cantoni limitrofi interessati un esemplare di ciascuna carta
-di protezione delle acque (modifiche comprese).
+all’Ufficio federale dell'ambiente (UFAM)18 e ai Cantoni limitrofi interessati un
+esemplare di ciascuna carta di protezione delle acque (modifiche comprese).
 Art. 31
 
 Misure di protezione
@@ -1028,9 +1028,10 @@ falda freatica vengano eliminati entro un termine di tempo adeguato e, fino
 alla loro eliminazione, vengano adottate misure per la protezione dell’acqua
 potabile, in particolare la sterilizzazione o il filtraggio.
 
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modifica
-è stato tenuto conto in tutto il presente testo.
+Nuova denominazione giusta il n. I 13 dell’O del 7 nov. 2007 sulla Nuova impostazione
+della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e
+Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823). Di detta modifica é stato tenuto
+conto in tutto il presente testo.
 
 Protezione delle acque – O
 
@@ -1091,16 +1092,16 @@ esigenze relative alla chiusura dell’impianto.
 23
 24
 
-Abrogato dal n. I dell'O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4291).
-Nuovo testo giusta il n. I dell'O del 18 ott. 2006, in vigore dal 1° gen. 2007
+Abrogato dal n. I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4291).
+Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4291).
-Introdotta dal n. I dell'O del 18 ott. 2006, in vigore dal 1° gen. 2007
+Introdotta dal n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4291).
-Introdotta dal n. I dell'O del 18 ott. 2006, in vigore dal 1° gen. 2007
+Introdotta dal n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4291).
-Introdotta dal n. I dell'O del 18 ott. 2006, in vigore dal 1° gen. 2007
+Introdotta dal n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4291).
-Introdotta dal n. I dell'O del 18 ott. 2006, in vigore dal 1° gen. 2007
+Introdotta dal n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4291).
 
 15
@@ -1155,7 +1156,7 @@ Piani di protezione e di utilizzazione delle acque
 
 1 L’autorità presenta la domanda di approvazione di un piano di protezione e di uti-
 
-lizzazione delle acque (art. 32 lett. c LPAc) all’Ufficio federale.
+lizzazione delle acque (art. 32 lett. c LPAc) all’UFAM.
 2 La domanda contiene:
 
 25
@@ -1177,7 +1178,7 @@ c.
 le indicazioni sulle modalità che permetteranno di fissare in modo vincolante
 per tutti, per la durata della concessione, le misure previste.
 
-Introdotto dal n. I dell'O del 18 ott. 2006, in vigore dal 1° gen. 2007
+Introdotto dal n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4291).
 RS 451
 RS 923.0
@@ -1200,9 +1201,9 @@ Rapporto sui deflussi residuali
 biente (EIA), il rapporto sui deflussi residuali (art. 33 cpv. 4 LPAc) è parte integrante del rapporto concernente l’impatto sull’ambiente.
 2 Per i prelievi d’acqua per i quali occorre consultare la Confederazione e che non
 
-sottostanno all’EIA, l’autorità provvede affinché l’Ufficio federale disponga del
-parere del competente servizio cantonale in merito al rapporto sui deflussi residuali o
-di un progetto definitivo di tale parere.
+sottostanno all’EIA, l’autorità provvede affinché l’UFAM disponga del parere del
+competente servizio cantonale in merito al rapporto sui deflussi residuali o di un
+progetto definitivo di tale parere.
 Art. 36
 
 Inventario dei prelievi d’acqua esistenti
@@ -1352,7 +1353,8 @@ Art. 40
 Presentazione, aggiornamento e accessibilità degli inventari, degli
 elenchi e dei rapporti sul risanamento
 
-1 I Cantoni presentano gli inventari, gli elenchi e i rapporti sul risanamento all’Ufficio federale.
+1 I Cantoni presentano gli inventari, gli elenchi e i rapporti sul risanamento
+all’UFAM.
 2 Tengono aggiornati gli inventari e gli elenchi.
 3 Provvedono affinché gli inventari, gli elenchi e i rapporti sul risanamento, sentiti
 gli interessati, siano accessibili al pubblico. Il segreto d’affari resta garantito.
@@ -1478,9 +1480,8 @@ buiti alla Confederazione.
 2 Nell’applicare altre leggi federali, accordi internazionali o decisioni internazionali
 
 concernenti punti disciplinati dalla presente ordinanza, le autorità federali eseguono
-in tal ambito anche la presente ordinanza. La collaborazione dell’Ufficio federale e
-dei Cantoni è retta dall’articolo 48 capoverso 1 LPAc; sono salve le disposizioni
-legali sull’obbligo di tutela del segreto.
+in tal ambito anche la presente ordinanza. La collaborazione dell’UFAM e dei Cantoni è retta dall’articolo 48 capoverso 1 LPAc; sono salve le disposizioni legali
+sull’obbligo di tutela del segreto.
 
 28
 
@@ -1501,7 +1502,7 @@ adempiere i propri compiti o non li complichino in maniera sproporzionata.
 
 4 Se emanano ordinanze amministrative, come direttive o istruzioni, riguardanti la
 
-protezione delle acque, le autorità federali consultano l’Ufficio federale.
+protezione delle acque, le autorità federali consultano l’UFAM.
 Art. 46
 
 Coordinamento con la pianificazione del territorio e
@@ -1581,11 +1582,10 @@ Art. 49
 
 Informazione
 
-1 L’Ufficio federale informa sullo stato delle acque e sulla loro protezione, nella
+1 L’UFAM informa sullo stato delle acque e sulla loro protezione, nella misura in cui
 
-misura in cui ciò interessi l’intera Svizzera; in particolare, pubblica rapporti sullo
-stato della protezione delle acque in Svizzera. I Cantoni gli mettono a disposizione i
-dati necessari.
+ciò interessi l’intera Svizzera; in particolare, pubblica rapporti sullo stato della
+protezione delle acque in Svizzera. I Cantoni gli mettono a disposizione i dati necessari.
 2 I Cantoni informano sullo stato e sulla protezione delle acque nel loro territorio,
 
 nonché sulle misure adottate e sui luoghi di balneazione che non adempiono le condizioni richieste per la balneazione (all. 2 cifra 11 cpv. 1 lett. e).
@@ -1673,7 +1673,7 @@ c.
 
 Convenzione del 3 dicembre 197636 sulla protezione del Reno contro l’inquinamento chimico.
 
-2 Su richiesta, l’Ufficio federale mette a disposizione di terzi le risoluzioni e racco-
+2 Su richiesta, l’UFAM federale mette a disposizione di terzi le risoluzioni e racco-
 
 mandazioni approvate.
 3 Il Dipartimento nomina i membri delle delegazioni svizzere presso le commissioni
@@ -1681,26 +1681,28 @@ mandazioni approvate.
 internazionali per la protezione delle acque.37
 
 Capitolo 9: Concessione di sussidi federali
-Sezione 1: Diritto ai sussidi
+Sezione 1:38 Misure
 Art. 52
 
-Impianti e installazioni per l’eliminazione dell’azoto
+Impianti per le acque di scarico
 
-1 Gli impianti e le installazioni per l’eliminazione dell’azoto nelle stazioni centrali di
+1 L’ammontare
 
-depurazione delle acque (art. 61 cpv. 1 LPAc) sono sussidiabili se sono previsti nella
-pianificazione elaborata dai Cantoni per l’eliminazione dell’azoto (all. 3.1 cifra 3
-n. 2).
-2I
+delle indennità globali per gli impianti e le installazioni per
+l’eliminazione dell’azoto (art. 61 cpv. 1 LPAc) è fissato in base alla quantità di
+tonnellate di azoto eliminata ogni anno.
 
-costi computabili per la costruzione e l’acquisto di impianti e installazioni
-ammontano a 120 000 franchi al massimo per tonnellata di azoto eliminata annualmente.
+2 Se necessario ai fini dell’adempimento di accordi internazionali o decisioni prese
+
+da organizzazioni internazionali, si può tenere conto dell’entità e della complessità
+delle misure.
 
 33
 34
 35
 36
 37
+38
 
 Nuovo testo giusta il n. II 12 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e
 la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
@@ -1710,77 +1712,129 @@ FF 1993 III 722
 [RU 1979 96, 1983 323, 1989 161. RU 2003 1934 art. 19 n. 1 lett. c]
 Introdotto dal n. II 12 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e
 la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
+Nuovo testo giusta il n. I 13 dell’O del 7 nov. 2007 sulla Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5823).
 
 23
 
 814.201
-Art. 53
 
 Protezione dell'equilibrio ecologico
 
+3 L’ammontare delle indennità globali è negoziato tra l’UFAM e il Cantone interes-
+
+sato.
+Art. 53
+
 Impianti per i rifiuti
 
-Le indennità in relazione a impianti sussidiabili per i rifiuti (art. 62 cpv. 1 e 2 LPAc)
-vengono assegnate per i lavori di progettazione, prima costruzione e ampliamento.
+Sono accordate indennità nel singolo caso per la pianificazione, la costruzione e
+l’ampliamento nell’ambito di progetti concernenti impianti sussidiabili per i rifiuti
+(art. 62 cpv. 1 e 2 LPAc).
 Art. 54
 
-Pianificazione comunale e regionale dello smaltimento delle acque
+Provvedimenti presi dall’agricoltura
 
-1 Per la pianificazione regionale dello smaltimento delle acque (art. 61 cpv. 2 LPAc),
+1 L’ammontare delle indennità globali per provvedimenti presi dall’agricoltura (art.
 
-i costi computabili comprendono i costi per i lavori di pianificazione senza gli studi
-di base.
-2 Per
+62a LPAc) è stabilito in base alle caratteristiche e al numero di chilogrammi delle
+sostanze di cui si impediscono ogni anno il convogliamento e il dilavamento.
+2 In caso di provvedimenti che comportano la modifica di strutture aziendali, l’am-
 
-la pianificazione comunale dello smaltimento delle acque (art. 61 cpv. 2
-LPAc), i costi computabili vengono calcolati su base forfettaria secondo il numero di
-abitanti del Comune.
+montare è inoltre stabilito in base ai costi computabili.
+3 L’ammontare delle indennità globali è negoziato tra l’UFAG e il Cantone interes-
+
+sato.
 Art. 55
 
 Studi di base
 
-1 Le indennità per la ricerca delle cause dell’insufficiente qualità di un’acqua impor-
+1 Indennità nel singolo caso per la ricerca delle cause dell’insufficiente qualità di
 
-tante al fine di stabilire le misure di risanamento (art. 64 cpv. 1 lett. a LPAc) vengono assegnate soltanto nella misura in cui tali ricerche interessano lo stato dell’acqua
-in questione e dei suoi affluenti.
-2 Le indennità per la ricerca di falde freatiche importanti che possono essere sfruttate
+un’acqua importante al fine di stabilire le misure di risanamento (art. 64 cpv. 1
+LPAc) sono accordate qualora tali progetti interessino lo stato dell’acqua in questione e dei suoi affluenti.
+2 Le indennità per gli studi di base ammontano al 30 per cento dei costi computabili
 
-(art. 64 cpv. 1 lett. b LPAc) vengono assegnate:
-a.
-
-se lo stato qualitativo e quantitativo delle falde freatiche e il bilancio idrico
-del loro bacino imbrifero vengono determinati sul lungo periodo; e
-
-b.
-
-nella misura in cui le ricerche servono alla protezione delle acque sotterranee
-utilizzate o di cui si prevede l’utilizzazione.
-
+e quelle per la compilazione di inventari cantonali degli impianti per l’approvvigionamento in acqua nonché delle falde freatiche (art. 64 cpv. 3 LPAc) al 40 per cento
+di tali costi.
 Art. 56
 
-Informazione della popolazione
+Formazione di personale qualificato e informazione
+della popolazione
 
-Possono essere assegnati aiuti finanziari per l’informazione della popolazione
-(art. 64 cpv. 2 LPAc) se:
+1 Gli aiuti finanziari per la formazione di personale qualificato (art. 64 cpv. 2 LPAc)
+
+ammontano:
 a.
 
-i progetti sono d’interesse nazionale, e
+al massimo al 25 per cento dei costi;
 
 b.
 
-la documentazione informativa viene fornita per essere diffusa in tutta la
-Svizzera.
+al massimo al 40 per cento dei costi se i progetti risultano particolarmente
+onerosi in rapporto al presumibile numero di partecipanti.
 
+2 Possono essere accordati aiuti finanziari a progetti per l’informazione della popola-
+
+zione (art. 64 cpv. 2 LPAc) se:
+a.
+
+i progetti sono d’interesse nazionale; e
+
+b.
+
+la documentazione informativa viene messa a disposizione per essere diffusa
+in tutta la Svizzera.
+
+3 Gli aiuti finanziari destinati all’informazione della popolazione ammontano:
+
+24
+
+Protezione delle acque – O
+
+814.201
+
+a.
+
+al massimo al 40 per cento dei costi per l’allestimento della documentazione;
+
+b.
+
+al massimo al 20 per cento dei costi per l’esecuzione di campagne d’informazione.
+
+4 L’UFAM accorda aiuti finanziari nel singolo caso per la formazione di personale
+
+qualificato e per l’informazione della popolazione.
 Art. 57
+
+Garanzia contro i rischi
+
+1 Può essere accordata una garanzia singola contro i rischi per impianti e installazio-
+
+ni innovativi e con buone garanzie di successo (art. 64a LPAc) che servano ad
+adempiere a un compito di interesse pubblico, nella misura in cui non possano essere
+ottenute garanzie dal fabbricante.
+2 La garanzia contro i rischi si applica ai costi che devono essere sostenuti per elimi-
+
+nare i difetti o, all’occorrenza, per sostituire gli impianti e le installazioni nei primi
+cinque anni dalla loro messa in esercizio, a condizione che detti costi non siano
+causati dal detentore.
+3 La garanzia contro i rischi corrisponde almeno al 20 per cento, ma al massimo al
+
+60 per cento dei costi di cui al capoverso 2.
+4 Ai fini della procedura si applicano per analogia gli articoli 61c e 61d.
+
+Art. 58
 
 Costi computabili
 
-1 Sono computabili i costi direttamente connessi con l’esecuzione del progetto sus-
+1 Sono
 
-sidiabile. Tra questi vi sono anche i costi per gli impianti pilota.
+computabili i costi direttamente connessi con l’esecuzione del progetto
+sussidiabile. Tra questi vi sono anche i costi per impianti pilota.
+
 2 Non sono computabili in particolare:
-
-24
 
 a.
 
@@ -1790,114 +1844,204 @@ b.
 
 le tasse e le imposte.
 
-Protezione delle acque – O
-
-Sezione 2:
-
-Ammontare dei sussidi e procedura
-
-Art. 58
-
-Ammontare delle indennità
-
-814.201
-
-1 Le indennità per misure attuate nell’agricoltura (art. 62a LPAc) ammontano:
-
-a.
-
-al 50 per cento dei costi computabili per misure tecniche di produzione;
-
-b.
-
-all’80 per cento dei costi computabili per cambiamenti nella gestione agricola ed adattamenti delle strutture aziendali.
-
-2 Le indennità per gli studi di base (art. 64 cpv. 1 LPAc) ammontano al 30 per cento
-
-dei costi computabili; quelle per gli inventari degli impianti di approvvigionamento
-in acqua nonché delle falde freatiche (art. 64 cpv. 3 LPAc) ammontano al 40 per
-cento dei costi computabili.
+Sezione 2:39 Procedura per la concessione di indennità globali
 Art. 59
 
-Ammontare degli aiuti finanziari
+Domanda
 
-1 Gli aiuti finanziari per la formazione del personale specializzato (art. 64 cpv. 2
+1 Il Cantone presenta la domanda di indennità globali all’Ufficio federale competen-
 
-LPAc) ammontano:
+te (art. 60 cpv. 1).
+2 La domanda deve contenere informazioni concernenti:
+
 a.
 
-fino al 25 per cento dei costi;
+39
 
-b.
+gli obiettivi programmatici da raggiungere, nonché, nel caso di indennità per
+provvedimenti presi dall’agricoltura, informazioni concernenti gli obiettivi
+da raggiungere in tutto il territorio cantonale;
 
-fino al 40 per cento dei costi se il progetto risulta particolarmente oneroso in
-rapporto al presumibile numero dei partecipanti.
-
-2 Gli aiuti finanziari per l’informazione della popolazione (art. 64 cpv. 2 LPAc)
-
-ammontano:
-a.
-
-fino al 40 per cento dei costi per l’allestimento della documentazione;
-
-b.
-
-fino al 20 per cento dei costi per l’esecuzione di campagne d’informazione.
-
-3 Di regola l’autorità competente in materia di sussidi fissa su base forfettaria gli
-
-aiuti finanziari per la formazione del personale specializzato e per l’informazione
-della popolazione.
-Art. 60
-
-Garanzia contro i rischi
-
-1 Può essere accordata una garanzia contro i rischi per impianti e installazioni inno-
-
-vativi e con buone garanzie di successo (art. 64a LPAc) che servano ad adempire un
-compito di interesse pubblico, nella misura in cui non possano essere ottenute garanzie dal fabbricante.
-2 La garanzia contro i rischi si applica ai costi che devono essere sostenuti per elimi-
-
-nare i difetti o, all’occorrenza, per sostituire gli impianti e le installazioni nei primi
-cinque anni dalla loro messa in esercizio, a condizione che detti costi non siano causati dal detentore.
-3 La garanzia contro i rischi corrisponde almeno al 20 per cento, ma al massimo al
-
-60 per cento dei costi di cui al capoverso 2.
+Nuovo testo giusta il n. I 13 dell’O del 7 nov. 2007 sulla Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5823).
 
 25
 
 814.201
-Art. 61
 
 Protezione dell'equilibrio ecologico
 
-Procedura
+b.
 
-1 Le domande per l’ottenimento di sussidi federali vanno presentate all’Ufficio fede-
+le misure probabilmente necessarie per raggiungere gli obiettivi programmatici e la relativa esecuzione;
 
-rale.
-2 I sussidi federali vengono assegnati:
+c.
+
+l’efficacia delle misure.
+
+Art. 60
+
+Accordo programmatico
+
+1 La stipula dell’accordo programmatico compete:
 
 a.
+b.
 
-fino a 3 milioni di franchi, dall’Ufficio federale;
+all’UFAM per le indennità destinate agli impianti per le acque di scarico;
+all’UFAG per le indennità destinate ai provvedimenti presi dall’agricoltura.
+
+2 L’accordo programmatico è stipulato per le singole zone. Oggetto dell’accordo
+
+programmatico sono in particolare:
+a.
+
+gli obiettivi programmatici strategici da raggiungere congiuntamente;
 
 b.
 
-oltre i 3 milioni di franchi, dall’Ufficio federale d’intesa con l’Ammini1strazione federale delle finanze.
+la prestazione del Cantone;
 
-3 L’Ufficio federale emana direttive sulla presentazione delle domande, sull’accer-
+c.
 
-tamento dei costi sussidiabili, sul conferimento di garanzie d’assegnazione, sull’allestimento dei conteggi e sulle modalità di versamento.
-4 Per indennità concernenti misure attuate nell’agricoltura (art. 62a LPAc), è com-
+i sussidi della Confederazione;
 
-petente l’UFAG.
+d.
+
+il controlling.
+
+3 L’accordo programmatico è stipulato in genere per una durata di sei anni.
+4 L’Ufficio federale competente emana direttive relative alla procedura in materia di
+
+accordi programmatici, nonché alle informazioni e ai documenti riguardanti l’oggetto dell’accordo programmatico.
+Art. 61
+
+Pagamento
+
+Le indennità globali sono pagate a rate.
+Art. 61a
+
+Rendicontazione e controllo
+
+1 Il
+
+Cantone presenta ogni anno all’Ufficio federale competente un rapporto
+sull’impiego delle indennità globali.
+
+2 L’Ufficio federale competente controlla a campione:
+
+a.
+
+l’esecuzione di singole misure conformemente agli obiettivi programmatici;
+
+b.
+
+l’impiego dei sussidi pagati.
+
+Art. 61b
+
+Adempimento parziale e sottrazione allo scopo
+
+1 L’Ufficio federale competente sospende totalmente o in parte i pagamenti rateali
+
+nel corso del programma se il Cantone:
+a.
+
+non adempie all’obbligo di rendicontazione (art. 61a cpv. 1);
+
+b.
+
+cagiona per colpa propria una grave inadempienza nella sua prestazione.
+
+2 Se, dopo la conclusione del programma, risulta che la prestazione è stata eseguita
+
+solo parzialmente, l’Ufficio federale competente ne esige la corretta esecuzione da
+parte del Cantone, stabilendo un termine adeguato.
+
+26
+
+Protezione delle acque – O
+
+814.201
+
+3 Se impianti o installazioni per i quali sono state accordate indennità sono sottratti
+
+al loro scopo, l’Ufficio federale competente può esigere che il Cantone ordini, entro
+un termine adeguato, la cessazione della sottrazione allo scopo o il suo annullamento.
+4 Se le lacune non sono colmate o la sottrazione allo scopo non cessa o non è annul-
+
+lata, la restituzione è retta dagli articoli 28 e 29 della legge del 5 ottobre 199040 sui
+sussidi (LSu).
+
+Sezione 3:41
+Procedura per la concessione di indennità o aiuti finanziari nel singolo
+caso
+Art. 61c
+
+Domanda
+
+1 La domanda di aiuti finanziari o indennità nel singolo caso è presentata all’UFAM.
+2 L’UFAM emana direttive relative alle informazioni e ai documenti riguardanti la
+
+domanda.
+Art. 61d
+
+Concessione e pagamento dei sussidi
+
+1 L’UFAM fissa i sussidi mediante decisione o stipula un contratto a tal fine con il
+
+beneficiario dei sussidi.
+2 L’UFAM paga i sussidi a seconda dello stato di avanzamento del progetto.
+
+Art. 61e
+
+Adempimento parziale e sottrazione allo scopo
+
+1 Se, malgrado un’intimazione, il beneficiario di un’indennità o di un aiuto finanzia-
+
+rio assegnati non esegue la misura prevista o lo fa solo in modo parziale, l’indennità
+o l’aiuto finanziario non saranno versati o saranno ridotti.
+2 Se
+
+sono stati pagati indennità o aiuti finanziari e il beneficiario, nonostante
+un’intimazione, non esegue la misura prevista o lo fa solo in modo parziale, la
+restituzione è retta dall’articolo 28 LSu42.
+
+3 Se impianti o installazioni per i quali sono stati accordati indennità o aiuti finanziari sono sottratti al loro scopo, l’UFAM può esigere che il Cantone ordini, entro un
+termine adeguato, la cessazione della sottrazione allo scopo o il suo annullamento.
+4 Se la sottrazione allo scopo non cessa o non è annullata, la restituzione è retta
+
+dall’articolo 29 LSu.
+
+40
+41
+
+42
+
+RS 616.1
+Introdotta dal n. I 13 dell’O del 7 nov. 2007 sulla Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5823).
+RS 616.1
+
+27
+
+814.201
+Art. 61f
+
+Protezione dell'equilibrio ecologico
+
+Rendicontazione e controllo
+
+Per la rendicontazione e il controllo nel quadro delle indennità e degli aiuti finanziari
+nel singolo caso si applica per analogia l’articolo 61a.
 
 Capitolo 10: Entrata in vigore
 Art. 62
 La presente ordinanza entra in vigore il 1° gennaio 1999.
 
-Disposizione transitoria concernente la modifica del 18 ottobre 200638
+Disposizione transitoria concernente la modifica del 18 ottobre 200643
 Gli impianti e gli elementi d’impianto costruiti conformemente alle prescrizioni
 prima dell’entrata in vigore della presente modifica possono essere mantenuti in
 esercizio se sono funzionanti e non rappresentano alcun pericolo concreto per le
@@ -1905,9 +2049,9 @@ acque; i contenitori interrati a parete semplice adibiti al deposito di liquidi 
 alle acque possono essere mantenuti in esercizio al più tardi fino al 31 dicembre
 2014.
 
-38
+43
 
-26
+28
 
 RU 2006 4291
 
@@ -1964,7 +2108,7 @@ naturale locale, e
 – siano presenti nelle acque soltanto in concentrazioni prossime allo zero
 qualora tali sostanze non facciano parte del patrimonio naturale locale.
 
-27
+29
 
 814.201
 
@@ -1991,7 +2135,7 @@ falda freatica (livelli e condizioni di deflusso) devono presentare condizioni p
 processi di autodepurazione e le interazioni tra acqua e ambiente.
 3 La qualità delle acque sotterranee deve essere tale che:
 
-28
+30
 
 a.
 
@@ -2018,7 +2162,7 @@ parte del patrimonio naturale locale, e
 
 Protezione delle acque – O
 
-Allegato 239
+Allegato 244
 (art. 6, 8, 13 e 47)
 
 Esigenze relative alla qualità delle acque
@@ -2081,7 +2225,7 @@ Esigenze particolari relative ai corsi d’acqua
 
 1 La qualità delle acque deve essere tale che:
 
-39
+44
 
 a.
 
@@ -2097,7 +2241,7 @@ Aggiornato dal n. 4 dell’all. 2 all’O del 23 giu. 1999 sui prodotti fitosani
 ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore
 dal 1° ago. 2005 (RU 2005 2695).
 
-29
+31
 
 814.201
 
@@ -2202,7 +2346,7 @@ nitrato)
 0.03 μg/l Hg (totale)a
 0.01 μg/l Hg (disciolto)
 
-30
+32
 
 814.201
 
@@ -2278,7 +2422,7 @@ nelle acque sotterranee.
 
 mento, le acque superficiali non ne siano contaminate.
 
-31
+33
 
 814.201
 
@@ -2373,7 +2517,7 @@ nitrato)
 
 9
 
-32
+34
 
 0.001 mg/l per ogni singola sostanza
 
@@ -2404,7 +2548,7 @@ valutazione di singole sostanze
 nell’ambito della procedura
 d’autorizzazione.
 
-33
+35
 
 814.201
 
@@ -2413,7 +2557,7 @@ Protezione dell'equilibrio ecologico
 Allegato 3
 
 Esigenze relative all’evacuazione delle acque di scarico inquinate
-Allegato 3.140
+Allegato 3.145
 (art. 6 cpv. 1)
 
 Immissione delle acque di scarico comunali in un ricettore
@@ -2434,7 +2578,7 @@ l’acqua piovana che scorre da superfici edificate o rinforzate che viene evacu
 
 2 Le seguenti esigenze valgono per le acque di scarico comunali provenienti da
 
-impianti di depurazione a partire da 200 abitanti-equivalenti (AE41). Queste esigenze
+impianti di depurazione a partire da 200 abitanti-equivalenti (AE46). Queste esigenze
 valgono nel punto di immissione e in condizioni d’esercizio normali; restano riservate situazioni eccezionali come precipitazioni estremamente intense.
 3 Per le acque di scarico comunali provenienti da impianti di depurazione di 200 AE
 
@@ -2447,10 +2591,10 @@ di scarico non vengano immesse più sostanze suscettibili di inquinare le acque 
 quanto non sarebbe il caso se i diversi tipi di acque venissero trattati separatamente e
 nel rispetto delle esigenze definite nei rispettivi allegati.
 
-40
-41
+45
+46
 
-34
+36
 
 Aggiornato giusta il n. I dell’O del 31 ott. 2001, in vigore dal 1° gen. 2002
 (RU 2001 3168).
@@ -2544,7 +2688,7 @@ nei sali di ammonio, nell’ammoniaca e nei composti
 organici azotati.
 0.3 mg/l N (valore indicativo)
 
-35
+37
 
 814.201
 
@@ -2618,7 +2762,7 @@ sono previsti per l’eliminazione dell’azoto
 dovranno entrare in funzione al più tardi nel
 2005.
 
-36
+38
 
 814.201
 
@@ -2739,7 +2883,7 @@ ammessi
 17
 18
 
-37
+39
 
 814.201
 54– 67
@@ -2751,7 +2895,7 @@ ammessi
 141–155
 156–171
 
-38
+40
 
 Protezione dell'equilibrio ecologico
 
@@ -2784,7 +2928,7 @@ Protezione dell'equilibrio ecologico
 
 Protezione delle acque – O
 
-Allegato 3.242
+Allegato 3.247
 (art. 6 cpv. 1 e art. 7 cpv. 1)
 
 Immissione delle acque di scarico industriali in un ricettore
@@ -2842,12 +2986,12 @@ sarie e conformi allo stato della tecnica di cui al capoverso 2 e che il rispett
 esigenze generali secondo la cifra 2 sarebbe sproporzionato, l’autorità fissa valori
 meno restrittivi.
 
-42
+47
 
 Aggiornato giusta il n. I dell’O del 22 ott. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4043).
 
-39
+41
 
 814.201
 
@@ -2925,7 +3069,7 @@ Cianuri (CN )
 
 4
 
-40
+42
 
 Colonna 2 : esigenze relative
 all’immissione nella canalizzazione
@@ -3014,7 +3158,7 @@ provenienti da determinati settori industriali
 
 Oltre alle seguenti esigenze, in Svizzera vigono le risoluzioni e le raccomandazioni
 stabilite sulla base di accordi internazionali ed approvate dal Consiglio federale o dal
-Dipartimento in virtù dell’articolo 5143.
+Dipartimento in virtù dell’articolo 5148.
 
 31
 N.
@@ -3063,12 +3207,12 @@ partire da prodotti animali
 – Fabbriche di malto
 – Lavorazione del pesce
 
-43
+48
 
 Tali documenti possono essere richiesti all’Ufficio federale dell’ambiente, delle foreste e
 del paesaggio, 3003 Berna.
 
-41
+43
 
 814.201
 
@@ -3138,7 +3282,7 @@ d’acido nitrico per azienda, o altre misure equivalenti.
 
 Per gli impianti messi in funzione prima dell’1.1.1993, l’autorità stabilisce le esigenze di caso in caso.
 
-42
+44
 
 814.201
 
@@ -3213,7 +3357,7 @@ Per le aziende di trattamento di superficie che immettono piccole quantità di m
 (meno di 200 g al giorno sommando il cromo totale, il piombo, il rame, il nichel e lo
 zinco), l’autorità può ammettere al massimo 2 mg/l in media mensilmente.
 
-43
+45
 
 814.201
 
@@ -3307,7 +3451,7 @@ Richiesta chimica di ossigeno(COD):
 – 35 kg COD/t di cellulosa seccata all’aria prodotta in
 media mensilmente
 
-44
+46
 
 814.201
 
@@ -3405,7 +3549,7 @@ Zinco (Zn):
 Mercurio (Hg):
 – 0.001 mg/l Hgaa
 
-45
+47
 
 814.201
 
@@ -3490,7 +3634,7 @@ a
 Valore indicativo che consente all’autorità di determinare di caso in caso tenendo conto
 delle condizioni locali le esigenze poste all’immissione.
 
-46
+48
 
 814.201
 
@@ -3578,7 +3722,7 @@ almeno il 95 %.
 Microrganismi patogeni:
 Inattivazione
 
-47
+49
 
 814.201
 
@@ -3627,7 +3771,7 @@ le acque, p. es. biocidi, per tali sostanze occorre fissare le esigenze nel punt
 
 ferma dei fiumi, valgono le seguenti esigenze:
 
-48
+50
 
 a.
 
@@ -3717,7 +3861,7 @@ Pulizia di facciate e gallerie
 immesse in un ricettore naturale solo se non contengono detergenti e se vengono
 sufficientemente depurate in un impianto.
 
-49
+51
 
 814.201
 
@@ -3790,7 +3934,7 @@ indicativo) di sostanze totali non disciolte.
 
 l’autorità fissa le esigenze di caso in caso.
 
-50
+52
 
 Protezione delle acque – O
 
@@ -3803,13 +3947,13 @@ Piscine
 L’acqua delle piscine può essere immessa in un ricettore naturale soltanto se contiene al massimo 0.05 mg/l (valore indicativo) di sostanze disinfettanti (p. es. cloro
 attivo).
 
-51
+53
 
 814.201
 
 Protezione dell'equilibrio ecologico
 
-Allegato 444
+Allegato 449
 (art. 29 e 31)
 
 Pianificazione della protezione delle acque
@@ -3858,14 +4002,14 @@ dell’acqua, proviene all’incirca il 90% dell’acqua sotterranea che può es
 risulta sproporzionato, il settore d’alimentazione Zu comprende l’intero bacino
 imbrifero.
 
-44
+49
 
-52
+54
 
 Aggiornato dal n. 4 dell’all. 2 all’O del 23 giu. 1999 sui prodotti fitosanitari
 [RU 1999 2045], dal n. II 9 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
 ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici (RU 2005
-2695) e dal n. II dell'O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4291).
+2695) e dal n. II dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4291).
 
 Protezione delle acque – O
 
@@ -3939,7 +4083,7 @@ b.
 è dimostrato o si deve supporre una comunicazione diretta fra tali settori e la
 captazione o l’impianto di ravvenamento.
 
-53
+55
 
 814.201
 
@@ -4008,7 +4152,7 @@ permettere la determinazione ottimale dei luoghi per la captazione e gli impiant
 ravvenamento nonché la delimitazione delle corrispondenti zone di protezione delle
 acque sotterranee.
 
-54
+56
 
 Protezione delle acque – O
 
@@ -4062,12 +4206,12 @@ acque a causa del ruscellamento o del dilavamento di sostanze come i prodotti
 fitosanitari o i concimi, i Cantoni stabiliscono le misure necessarie alla protezione
 delle acque. Sono per esempio considerate tali:
 
-45
+50
 
 a.
 
 l’introduzione di limitazioni d’impiego per prodotti fitosanitari e concimi
-secondo gli allegati 2.5 numero 1.1 capoverso 4 e 2.6 numero 3.3.1 capoverso 3 dell’ORRPChim45;
+secondo gli allegati 2.5 numero 1.1 capoverso 4 e 2.6 numero 3.3.1 capoverso 3 dell’ORRPChim50;
 
 b.
 
@@ -4087,7 +4231,7 @@ e.
 la rinuncia alla trasformazione dei prati permanenti in campi coltivati;
 RS 814.81
 
-55
+57
 
 814.201
 
@@ -4132,7 +4276,7 @@ una riduzione significativa della funzione protettiva dello strato di copertura;
 
 e.
 
-le condotte che sottostanno alla legge del 4 ottobre 196346 sugli impianti di
+le condotte che sottostanno alla legge del 4 ottobre 196351 sugli impianti di
 trasporto in condotta; fanno eccezione le condotte per il gas;
 
 f.
@@ -4166,9 +4310,9 @@ Zona di protezione adiacente (zona S2)
 capoverso 2, non sono ammessi:
 a.
 
-46
+51
 
-56
+58
 
 la costruzione di edifici e impianti; per motivi importanti l’autorità può concedere deroghe se può essere esclusa una minaccia allo sfruttamento
 dell’acqua potabile;
@@ -4214,7 +4358,7 @@ sotterranee valgono le esigenze di cui alla cifra 222 capoverso 1.
 sono note, per le superfici corrispondenti valgono le esigenze di cui alla cifra 221
 capoverso 1.
 
-57
+59
 
 814.201
 
@@ -4227,27 +4371,27 @@ Abrogazione e modifica del diritto vigente
 1. Sono abrogati:
 a.
 
-l’ordinanza generale del 19 giugno 197247 sulla protezione delle acque;
+l’ordinanza generale del 19 giugno 197252 sulla protezione delle acque;
 
 b.
 
-l’ordinanza dell’8 dicembre 197548 sull’immissione delle acque di rifiuto;
+l’ordinanza dell’8 dicembre 197553 sull’immissione delle acque di rifiuto;
 
 c.
 
-l’ordinanza del 22 ottobre 198149 concernente le carte d’azzonamento per la
+l’ordinanza del 22 ottobre 198154 concernente le carte d’azzonamento per la
 protezione delle acque;
 
 d.
 
-il regolamento del 9 agosto 197250 per la Commissione federale della protezione delle acque.
+il regolamento del 9 agosto 197255 per la Commissione federale della protezione delle acque.
 
-2. L’ordinanza del 2 novembre 199451 sulla regolazione dei corsi
+2. L’ordinanza del 2 novembre 199456 sulla regolazione dei corsi
 d’acqua è modificata come segue:
 Art. 21
 ...
 
-3. L’ordinanza del 9 giugno 198652 sulle sostanze pericolose per
+3. L’ordinanza del 9 giugno 198657 sulle sostanze pericolose per
 l’ambiente è modificata come segue:
 Ingresso, seconda parte
 ...
@@ -4255,14 +4399,14 @@ Art. 2 cpv. 3 ultima parte della frase
 ...
 Art. 21 cpv. 1 lett. c
 ...
-47
-48
-49
-50
-51
 52
+53
+54
+55
+56
+57
 
-58
+60
 
 [RU 1972 967, 1980 48, 1986 1254 n. II 2, 1991 370 all. n. 6, 1993 3022 n. I, II]
 [RU 1975 2403, 1989 2048, 1993 3022 n. IV 5]
@@ -4302,28 +4446,28 @@ Allegato 4.5 cifra 31 cpv. 1 lett. a
 Allegato 4.5 cifra 33 cpv. 1 lett. c e d, 2–4
 ...
 
-59
+61
 
 814.201
 
 Protezione dell'equilibrio ecologico
 
-4. L’ordinanza del 1° luglio 199853 contro l’inquinamento delle acque
+4. L’ordinanza del 1° luglio 199858 contro l’inquinamento delle acque
 con liquidi nocivi è modificata come segue:
 Art. 9 cpv. 1 primo periodo cpv. 2
 ...
 
-5. L’ordinanza del 26 agosto 199854 sui siti contaminati è modificata
+5. L’ordinanza del 26 agosto 199859 sui siti contaminati è modificata
 come segue:
 Art. 9 cpv. 2 lett. b e c
 ...
 Art. 15 cpv. 2 lett. c
 ...
 
-53
-54
+58
+59
 
-60
+62
 
 [RU 1998 2019. RU 2006 4291 n. III].
 RS 814.680. Le modifiche qui appresso sono inserite nell’O menzionata.
