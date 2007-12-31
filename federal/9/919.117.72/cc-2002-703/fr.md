@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/703"
 title: "Ordonnance du 30 octobre 2002 sur l'extension des mesures d'entraide des interprofessions et des organisations de producteurs (Ordonnance sur les interprofessions et les organisations de producteurs, OIOP)"
 short: "OIOP"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20060101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’extension des mesures d’entraide
 des interprofessions et des organisations de producteurs
 (Ordonnance sur les interprofessions
 et les organisations de producteurs, OIOP)
-du 30 octobre 2002 (Etat le 13 décembre 2005)
+du 30 octobre 2002 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 9 et 177, al. 1, de la loi du 29 avril 1998 sur l’agriculture (LAgr)1,
@@ -58,7 +58,8 @@ le financement de mesures relevant des domaines visés à l’al. 1, let. a à c
 
 2 Les mesures relatives à l’adaptation de la production et de l’offre aux exigences du
 
-marché se limitent:
+marché se limitent à des situations extraordinaires non liées à des problèmes d’ordre
+structurel, notamment:
 a.
 
 à la prévision et à la coordination de la production en fonction des débouchés;
@@ -70,11 +71,14 @@ une limitation des volumes ou des capacités de production;
 
 c.
 
-aux mesures d’allégement du marché dans le cas d’une évolution extraordinaire non liée à des problèmes d’ordre structurel.
+aux mesures d’allégement du marché.2
 
 RO 2002 4327
 1
 RS 910.1
+2
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6465).
 
 1
 
@@ -247,11 +251,10 @@ a.
 
 une description de la mesure d’entraide pour laquelle l’extension est demandée et de ses objectifs;
 
-b.
-
-un argumentaire détaillé concernant la nécessité de l’extension et l’intérêt
-public de la mesure;
-
+b.3 un argumentaire détaillé concernant la nécessité de l’extension et l’intérêt
+public de la mesure. Lorsque les demandes concernent l’adaptation de la
+production et de l’offre aux exigences du marché, elles doivent montrer que
+l’évolution du marché présente un caractère extraordinaire non lié à des problèmes d’ordre structurel, ou indiquer les éléments sur lesquels l’organisation entend s’appuyer pour déterminer si une telle situation existe;
 c.
 
 les preuves que les critères des art. 4 à 6 sont remplis; sont notamment fournis les statuts de l’organisation et les données statistiques nécessaires, ainsi
@@ -276,6 +279,11 @@ f.
 le budget et la description précise de l’affectation des fonds, si l’extension
 porte sur le financement d’une mesure d’entraide selon l’art. 1, al. 1, let. f.
 
+3 Les demandes d’extension concernant des mesures visant à promouvoir la qualité
+
+ou les ventes peuvent porter sur une durée maximale de quatre ans. Celles concernant des mesures visant à adapter la production et l’offre aux exigences du marché
+peuvent porter sur une durée maximale de deux ans. Les organisations de producteurs et les interprofessions peuvent demander au Conseil fédéral de reconduire une
+extension au terme d’une nouvelle évaluation.4
 Art. 9
 
 Publication des demandes
@@ -284,6 +292,20 @@ Publication des demandes
 
 publie dans la Feuille officielle suisse du commerce les demandes
 d’extension des mesures d’entraide présentées par les interprofessions et les organisations de producteurs.
+
+3
+4
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6465).
+Introduit par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6465).
+
+Interprofessions et organisations de producteurs
+
+919.117.72
 
 2 Toute personne peut adresser ses commentaires à l’office dans les 30 jours suivant
 
@@ -299,9 +321,6 @@ Mesures applicables aux domaines qualité, promotion des ventes et
 adaptation de la production et de l’offre
 
 Sont fixées dans l’annexe 1:
-
-4
-
 a.
 
 les mesures destinées à la promotion de la qualité et des ventes ainsi qu’à
@@ -311,18 +330,14 @@ b.
 
 la durée des mesures.
 
-Interprofessions et organisations de producteurs
-
 Art. 11
-
-919.117.72
 
 Contributions versées aux interprofessions et aux organisations
 de producteurs par des non-membres
 
 1 Sont fixées dans l’annexe 2:
 
-a.2 les contributions que les non-membres concernés par les mesures sont tenus
+a.5 les contributions que les non-membres concernés par les mesures sont tenus
 de verser aux diverses interprofessions et organisations de producteurs;
 b.
 
@@ -337,7 +352,7 @@ l’utilisation des moyens financiers.
 contributions de ses membres durant la durée de validité de l’obligation de cotisation
 des non-membres, les cotisations des non-membres sont réduites en conséquence.
 L’organisation informe le Département fédéral de l’économie des modifications de
-contribution. Le Département fédéral de l’économie adapte l’annexe en conséquence.3
+contribution. Le Département fédéral de l’économie adapte l’annexe en conséquence.6
 3 Elles ne doivent en aucun cas être affectées au financement de mesures dont les
 
 bénéfices sont réservés aux membres des interprofessions et des organisations de
@@ -353,6 +368,21 @@ Exécution des mesures
 
 mesures.
 2 Elles facturent les contributions aux non-membres.
+
+5
+6
+
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5581).
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5581).
+
+5
+
+919.117.72
+
+Agriculture
+
 3 Des entreprises ou des organisations peuvent collaborer à l’exécution.
 4 Les interprofessions et les organisations de producteurs ordonnent par voie de
 décision l’exécution des mesures lorsque les intéressés ne les exécutent pas ou qu’ils
@@ -367,21 +397,7 @@ Obligation de rendre compte
 Les interprofessions et les organisations de producteurs dont les mesures d’entraide
 bénéficient d’une extension doivent présenter chaque année au Département fédéral
 de l’économie un rapport concernant la réalisation et l’effet des mesures.
-
-2
-3
-
-Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 5581).
-Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 5581).
-
-5
-
-919.117.72
 Art. 14
-
-Agriculture
 
 Transmission des données
 
@@ -403,7 +419,7 @@ Art. 15
 Abrogation du droit en vigueur
 
 L’ordonnance du 7 décembre 1998 sur les interprofessions et les organisations de
-producteurs4 est abrogée.
+producteurs7 est abrogée.
 Art. 16
 
 Dispositions transitoires
@@ -416,7 +432,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2003.
 
-4
+7
 
 6
 
@@ -425,13 +441,14 @@ La présente ordonnance entre en vigueur le 1er janvier 2003.
 Interprofessions et organisations de producteurs
 
 919.117.72
-Annexe 15
+Annexe 18
 (art. 10)
 
 Interprofession du Gruyère
 1. Marquage
-Lors du stockage chez l’affineur, chaque meule de fromage doit être munie d’une
-marque au feu indiquant le numéro d’agrément de l’entreprise et le mois de fabrication.
+Lors de la fabrication, chaque meule de fromage doit être munie d’un marquage sur
+son pourtour (talon) comprenant au minimum le numéro d’agrément du site de
+fabrication ainsi que les termes Gruyère ou Gruyère d’alpage.
 2. Système de sanctions
 2.1. Les fabricants de Gruyère qui ne sont pas affiliés à l’Interprofession du Gruyère
 et ne remplissent pas les exigences du cahier des charges de l’AOC-Gruyère en ce
@@ -471,11 +488,11 @@ dans les fromageries produisant du Gruyère
 En cas de procédure juridique, les fabricants de Gruyère communiquent sur
 demande à l’Interprofession du Gruyère les quantités d’autres fromages fabriqués, le
 nom de l’acheteur et la dénomination sous laquelle le produit est vendu.
+8
 
-5
-
-Mise à jour selon le ch. I de l’O du 26 nov. 2003 (RO 2003 4983) et le ch. II al. 1 de l’O
-du 23 nov. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5581).
+Mise à jour selon le ch. I de l’O du 26 nov. 2003 (RO 2003 4983), le ch. II al. 1 de l’O du
+23 nov. 2005 (RO 2005 5581) et le ch. I de l’O du 14 nov. 2007, en vigueur depuis le
+1er janv. 2008 (RO 2007 6465).
 
 7
 
@@ -484,9 +501,9 @@ du 23 nov. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5581).
 Agriculture
 
 4. Transmission de données
-4.1. La Fiduciaire de l’économie laitière (TSM) transmet sur demande à l’Interprofession du Gruyère les données suivantes par fabricant produisant du Gruyère ou
-«d’autres fromages à pâte dure, gras» (let. d), selon la liste des produits du Service
-administratif chargé des aides dans le secteur laitier (SAAL):
+4.1. La TSM Fiduciaire Sàrl (TSM) transmet sur demande à l’Interprofession du
+Gruyère les données suivantes par fabricant produisant du Gruyère ou «d’autres
+fromages à pâte dure, gras» (let. d), selon la liste des produits du Service administratif chargé des aides dans le secteur laitier (SAAL):
 a.
 
 les adresses des fabricants et, le cas échéant, celles des affineurs;
@@ -508,31 +525,32 @@ e.
 la quantité de lait transformée en «autres fromages à pâte dure, gras», d’un
 poids de meule compris entre 15 et 62 kilos.
 
-4.2. L’Interprofession du Gruyère peut transmettre aux services régionaux d’inspection et de consultation en matière d’économie laitière ainsi qu’à la Station fédérale
-de recherches laitières les données nécessaires ainsi que les résultats d’analyses.
+4.2. L’Interprofession du Gruyère peut transmettre aux services régionaux de
+conseil en matière d’économie laitière ainsi qu’à Agroscope Liebefeld Posieux
+(ALP) les données nécessaires et les résultats d’analyses.
 5. Durée de validité
-Les mesures sont applicables jusqu’au 31 décembre 2007.
+Les mesures sont applicables jusqu’au 31 décembre 2011.
 
 8
 
 Interprofessions et organisations de producteurs
 
 919.117.72
-Annexe 26
+Annexe 29
 (art. 11)
 
-A. Organisation de producteurs, Producteurs Suisses de Lait
+A. Organisation de producteurs Producteurs Suisses de Lait
 1. Montant des contributions
 Les non-membres doivent verser les contributions suivantes à la Fédération des
 Producteurs Suisses de Lait (PSL), en tant qu’organisation de producteurs au sens de
 l’art. 2, al. 2:
 a.
 
-1 centime/kg de lait commercialisé pour les mesures visées au ch. 2.1;
+0,5 centime/kg de lait commercialisé pour les mesures visées au ch. 2.1;
 
 b.
 
-0,725 centime/kg de lait commercialisé pour les mesures prévues au ch. 2.5.
+0,725 centime/kg de lait commercialisé pour les mesures visées au ch. 2.5.
 
 2. Utilisation des contributions
 2.1. La contribution versée conformément au ch. 1, let. a, doit être utilisée pour les
@@ -561,7 +579,7 @@ l’administration, dans le rapport annuel visé à l’art. 13.
 2.5. La contribution versée conformément au ch. 1, let. b, doit être utilisée pour les
 mesures d’entraide internationales, nationales ou régionales ci-après servant à promouvoir les ventes en Suisse et à l’étranger indépendamment de la marque:
 
-6
+9
 
 a.
 
@@ -584,9 +602,9 @@ e.
 
 les mesures portant sur plusieurs branches prises en collaboration avec
 Agro-Marketing Suisse AMS;
-
-Nouvelle teneur selon le ch. II al. 2 de l’O du 23 nov. 2005, en vigueur depuis le
-1er janv. 2006 (RO 2005 5581).
+Nouvelle teneur selon le ch. II al. 2 de l’O du 23 nov. 2005 (RO 2005 5581). Mise à jour
+selon le ch. I de l’O du 12 sept. 2007 (RO 2007 4665) et le ch. I de l’O du 14 nov. 2007,
+en vigueur depuis le 1er janv. 2008 (RO 2007 6465).
 
 9
 
@@ -609,8 +627,14 @@ b.
 la quantité de lait vendue aux utilisateurs par les producteurs.
 
 4. Durée de validité
-L’obligation des non-membres de payer des contributions s’applique jusqu’au
-31 décembre 2007.
+L’obligation des non-membres de payer des contributions s’applique:
+a.
+
+pour la contribution au sens du ch. 1, let. a, jusqu’au 31 décembre 2008.
+
+b.
+
+pour la contribution au sens du ch. 1, let. b, jusqu’au 31 décembre 2011.
 
 B. Organisation de producteurs Union suisse des paysans
 1. Montant des contributions
@@ -636,19 +660,21 @@ d.
 Les contributions versées conformément au ch. 1 doivent être utilisées pour des
 mesures de communication liées au marketing de l’agriculture suisse conformément
 à l’art. 1 de l’ordonnance du 7 décembre 1998 sur l’aide à la promotion des ventes
-de produits agricoles7.
+de produits agricoles10.
 3. Transmission de données
 L’office transmet sur demande à l’USP les adresses des détenteurs de bétail et les
 données concernant leurs cheptels.
 4. Durée de validité
 L’obligation des non-membres de payer des contributions s’applique jusqu’au
-31 décembre 2007.
-
-7
+31 décembre 2011.
 
 10
 
-RS 916.010
+10
+
+[RO 1998 3205, 2000 187 art. 22 al. 1 ch. 23, 2002 4311, 2003 5415. RO 2006 2695
+art. 19]. Voir actuellement l’O du 9 juin 2006 sur la promotion des ventes de produits
+agricoles (RS 916.010).
 
 Interprofessions et organisations de producteurs
 
@@ -687,7 +713,7 @@ ainsi que les quantités importées.
 
 4. Durée de validité
 L’obligation des non-membres de payer des contributions s’applique jusqu’au
-31 décembre 2007.
+31 décembre 2011.
 
 D. Interprofession Emmentaler Switzerland
 1. Montant des contributions
@@ -756,7 +782,7 @@ d’un poids de meule supérieur à 70 kilos.
 
 4. Durée de validité
 L’obligation des non-membres de payer des contributions s’applique jusqu’au
-31 décembre 2007.
+31 décembre 2011.
 
 E. Interprofession du Vacherin Fribourgeois
 1. Contributions financières visant à soutenir les mesures d’entraide
@@ -816,15 +842,19 @@ d’un poids de meule compris entre 5 et 12 kilos.
 
 4. Durée de validité
 L’obligation des non-membres de payer des contributions s’applique jusqu’au
-31 décembre 2007.
+31 décembre 2011.
 
-F. Interprofession Sbrinz Käse GmbH
+F. ...
+G. Organisation de producteurs Producteurs suisses de bétail bovin
+PSBB
 1. Montant des contributions
-1.1. Les fabricants non-membres (fromagers) doivent verser à la Sbrinz Käse
-GmbH, en tant qu’interprofession au sens de l’art. 2, al. 1, une contribution de
-1,15 fr./kg de Sbrinz fabriqué.
-1.2. Lorsque la contribution est calculée sur la base de la quantité de lait transformée en Sbrinz, le facteur de conversion entre le poids mûr et le lait utilisé doit être
-de 7,8.
+Les non-membres doivent verser, pour chaque animal de l’espèce bovine détenu,
+une contribution annuelle de quatre francs à la Fédération des producteurs suisses de
+bétail bovin (PSBB), en tant qu’organisation de producteurs au sens de l’art. 2, al. 2.
+Est déterminant le nombre moyen d’animaux. Les non-membres sont libérés de
+l’obligation de payer des contributions lorsque la caisse cantonale des épizooties
+prélève une cotisation annuelle ordinaire supérieure à quatre francs par animal de
+l’espèce bovine et qu’elle prend à sa charge la contribution pour les non-membres.
 
 13
 
@@ -832,51 +862,23 @@ de 7,8.
 
 Agriculture
 
-2. Utilisation des contributions
-La contribution versée conformément au ch. 1 doit être utilisée pour les mesures
-suivantes:
-a.
-
-la publicité;
-
-b.
-
-les relations publiques;
-
-c.
-
-les foires et expositions.
-
+2. Utilisations des contributions
+Les contributions versées conformément au ch. 1 doivent être utilisées pour l’éradication de la diarrhée virale bovine (DVB). Au terme d’une année les moyens non
+utilisés peuvent être reportés sur l’année suivante pour les mêmes mesures.
 3. Transmission de données
-La TSM transmet sur demande à la Sbrinz Käse GmbH les données suivantes par
-fabricant, produisant du Sbrinz ou «d’autres fromages à pâte dure, gras» (let. d),
-selon la liste des produits SAAL:
+L’exploitant de la banque de données sur le trafic des animaux transmet sur
+demande aux PSBB les données suivantes:
 a.
 
-les adresses des fabricants et, le cas échéant, celles des affineurs;
+l’adresse des détenteurs de bétail bovin;
 
 b.
 
-les quantités de Sbrinz fabriquées (poids du fromage en blanc) et le nombre
-de meules;
-
-c.
-
-la quantité de lait transformée en Sbrinz;
-
-d.
-
-les quantités fabriquées «d’autres fromages à pâte dure, gras», d’un poids de
-meule compris entre 20 kg et 50 kg (poids du fromage blanc) et le nombre
-de meules;
-
-e.
-
-la quantité de lait transformée en «autres fromages à pâte dure, gras», d’un
-poids de meule compris entre 20 et 50 kilos.
+le nombre moyen d’animaux de l’espèce bovine détenu par détenteur de
+bétail bovin.
 
 4. Durée de validité
 L’obligation des non-membres de payer des contributions s’applique jusqu’au
-31 décembre 2007.
+31 décembre 2010.
 
 14
