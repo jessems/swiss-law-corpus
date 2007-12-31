@@ -3,217 +3,224 @@ jurisdiction: "TG"
 number: "641.21"
 title: "Verordnung des Regierungsrates über das Halten von Hunden"
 lang: "de"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/86901/de"
+version: "2008-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/641.21/versions/950/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17648"
-format: "pdf"
+format: "lexwork"
 ---
 
 641.21
 
-Verordnung des Regierungsrates über das Halten
-von Hunden
-vom 16. Oktober 1984
+Verordnung des Regierungsrates über das Halten von Hunden
 
-I. Hundekontrolle und Hundehaltung
-§ 1
-1
-Der Vollzug des Gesetzes über das Halten von Hunden 1) obliegt den
-Munizipalgemeinden.
-2
-Die Munizipalgemeinden arbeiten mit Tierschutzorganisationen und
-kynologischen Gesellschaften zusammen.
-§ 1a 2)
-3)Das Departement für Inneres und Volkswirtschaft ist im Sinne des
-Gesetzes 1) das zuständige Departement.
-§ 2 4)
-1
-Melde- und Registrierungsstelle im Sinne von § 9 Absatz 1 des Gesetzes
-ist die Animal Identity Service AG (ANIS).
-2
-Die Rahmenbedingungen werden in einem Vertrag mit dem Departement
-geregelt.
+vom 16.10.1984 (Stand 01.01.2008)
 
-Grundsatz
+# 1. Hundekontrolle und Hundehaltung
 
-Zuständigkeit
+###### § 1 \* Vollzug
 
-Kennzeichnung
-und Registrierung
+<sup>1</sup> Den Politischen Gemeinden obliegt der Vollzug der Gesetzgebung über das Halten von Hunden, soweit nichts anderes bestimmt ist.
 
-§ 3 4)
-5)1 Für die Registrierung eines Hundes hat die ANIS Anspruch auf eine
-Gebühr von maximal Fr. 25.– zuzüglich Mehrwertsteuer.
-2
-Der Tierarzt stellt dem Hundehalter die Registrierungsgebühr zusammen
-mit den Kosten für die Kennzeichnung des Hundes in Rechnung. Die
-Registrierungsgebühr ist an die ANIS zu überweisen.
+<sup>2</sup> Sie arbeiten mit Tierschutzorganisationen und kynologischen Gesellschaften zusammen.
 
-Registrierungsgebühr
+###### § 1a \* Zuständigkeit
 
-1) 641.2
-2) Eingefügt durch RRV vom 29. März 1994.
-3) Fassung gemäss RRV vom 29. Juni 1999.
-4) Fassung gemäss RRV vom 20. Dezember 2005.
-5) Fassung gemäss RRV vom 4. Juli 2006, in Kraft gesetzt auf den 15. August
+<sup>1</sup> Das Departement für Inneres und Volkswirtschaft ist im Sinne des Gesetzes[^1] das zuständige Departement. \*
 
-2006.
+###### § 2 \* Kennzeichnung und Registrierung
 
-1/2007
+<sup>1</sup> Melde- und Registrierungsstelle im Sinne von § 9 Absatz 1 des Gesetzes ist die Animal Identity Service AG (ANIS).
 
-1
+<sup>2</sup> Die Rahmenbedingungen werden in einem Vertrag mit dem Departement geregelt.
 
-641.21
+###### § 3 \* Registrierungsgebühr
 
-Weitergehende
-Nutzung der
-Datenbank
+<sup>1</sup> Für die Registrierung eines Hundes hat die ANIS Anspruch auf eine Gebühr von maximal Fr. 25.– zuzüglich Mehrwertsteuer. \*
 
-Meldungen bei
-Hundebissvorfällen
+<sup>2</sup> Der Tierarzt stellt dem Hundehalter die Registrierungsgebühr zusammen mit den Kosten für die Kennzeichnung des Hundes in Rechnung. Die Registrierungsgebühr ist an die ANIS zu überweisen.
 
-Kranke und
-gefährliche
-Hunde
+###### § 4 \* Weitergehende Nutzung der Datenbank
 
-Herrenlose und
-entlaufene Hunde
+<sup>1</sup> Die ANIS kann mit den Politischen Gemeinden weitergehende Vereinbarungen über die Nutzung der Datenbank abschliessen und dabei insbesondere den Einzug der Hundesteuer regeln.
 
-Halten von Hunden - RRV
+###### § 5 \* Meldungen bei Hundebissvorfällen
 
-§ 4 1)
-Die ANIS kann mit den Politischen Gemeinden weitergehende Vereinbarungen über die Nutzung der Datenbank abschliessen und dabei insbesondere den Einzug der Hundesteuer regeln.
-§ 5 2)
-1
-Die Meldepflicht bei Hundebissvorfällen gemäss Artikel 34a der Tierschutzverordnung des Bundes 3) gilt auch für Polizeiorgane und Tierheime.
-2
-Meldestelle ist das Veterinäramt, welches die Meldungen zu statistischen
-Zwecken erfasst und an die zuständige Gemeinde oder das Veterinäramt
-des zuständigen Kantons zur Bearbeitung weiterleitet.
-§ 6
-Der Gemeinderat ordnet die Beseitigung von Hunden, welche wegen
-ansteckender Krankheiten gefährlich sind, nach einer Untersuchung durch
-den Bezirkstierarzt auf dessen Antrag hin an. Die Vorschriften der
-Tierseuchengesetzgebung bleiben vorbehalten.
-2
-Die Beseitigung von Hunden wegen bösartiger Eigenschaften darf nicht
-ohne vorhergehende Mahnung erfolgen.
-1
+<sup>1</sup> Meldestelle im Sinne von § 7b des Gesetzes ist das Veterinäramt, welches die Meldungen zu statistischen Zwecken erfasst und an die zuständige Gemeinde oder das Veterinäramt des zuständigen Kantons zur Bearbeitung weiterleitet.
 
-§ 7
-1
-Entlaufene Hunde sind von ihrem Halter unverzüglich öffentlich auszuschreiben.
-2
-Entlaufene Hunde sind von den Gemeindeorganen in Gewahrsam zu
-nehmen und dem Halter zuzuführen. Die Auslagen für die Fütterung und
-Unterbringung des Hundes, für Nachforschungen und sämtliche weiteren
-Spesen sind vom Hundehalter zu tragen.
-3
-Kann der Halter des Hundes nicht innert angemessener Frist ermittelt
-werden, wird der Hund auf Anordnung des Gemeinderates an einem
-geeigneten Platz versorgt. Der Finder kann verlangen, dass der Hund ihm
-übertragen wird.
-4
-Lässt sich der Hund nirgends unterbringen, wird er beseitigt. In diesem
-Falle trägt die Gemeinde die Kosten.
+<sup>2</sup> Als erhebliche Verletzung eines Menschen oder eines Tieres gilt insbesondere jede Hundebissverletzung, die ärztlich beziehungsweise tierärztlich versorgt werden muss.
 
-1) Fassung gemäss RRV vom 20. Dezember 2005.
-2) Fassung gemäss RRV vom 20. Dezember 2005; § wieder eingefügt durch RRV
+###### § 6 \* …
 
-vom 29. August 2006.
+###### § 7 Herrenlose und entlaufene Hunde
 
-3) SR 455.1
+<sup>1</sup> Entlaufene Hunde sind von ihrem Halter unverzüglich öffentlich auszuschreiben.
 
-2
+<sup>2</sup> Entlaufene Hunde sind von der Gemeinde in Gewahrsam zu nehmen und dem Halter zuzuführen. Die Auslagen für die Fütterung und Unterbringung des Hundes, für Nachforschungen und sämtliche weiteren Spesen sind vom Hundehalter zu tragen. \*
 
-1/2007
+<sup>3</sup> Kann der Halter des Hundes nicht innert angemessener Frist ermittelt werden, wird der Hund auf Anordnung der Gemeinde an einem geeigneten Platz versorgt. \*
 
-Halten von Hunden - RRV
+<sup>4</sup> Lässt sich der Hund nirgends unterbringen, wird er beseitigt. In diesem Falle trägt die Gemeinde die Kosten.
 
-641.21
+###### § 7a \* Hundeerziehungskurs
 
-II. Hundesteuer
-§ 8
-1
-Als Hundezüchter oder Hundehändler im Sinne des § 10 Absatz 2 des
-Gesetzes 1) ist anerkannt,
-a. wer die gewerbsmässige Zucht von Hunden betreibt,
-b. wer gewerbsmässig mit Hunden Handel betreibt und im Besitze der
-kantonalen tierschutzrechtlichen Bewilligung ist und
-c. wer die dafür erforderlichen Einrichtungen besitzt.
-2
-Die Voraussetzungen sind durch die Hundesteuerbezugsstelle zu prüfen.
-§ 9
-1
-Für die Befreiung von der Hundesteuer ist erforderlich:
-a. für Diensthunde der Armee ein Verbal für Militärhunde sowie eine
-Militärhundemarke;
-b. für Diensthunde der Polizei eine Bescheinigung des Polizeikommandos;
-c. für Diensthunde des Grenzwachtkorps eine Bescheinigung des
-Grenzwachtkommandos;
-d. für Sanitätshunde der Nachweis über eine in der Stufe III mit
-Ausbildungskennzeichen (AKZ) absolvierte Prüfung in der Klasse
-Sanitätshund gemäss Leistungsheft der Schweizerischen Kynologischen Gesellschaft;
-e. für Katastrophen- und Flächensuchhunde ein Ausweis über die
-Einsatzfähigkeit vom Schweizerischen Verein für Katastrophenhunde
-(SVKA);
-f. für Lawinenhunde eine Bescheinigung des Schweizerischen AlpenClubs oder der Nachweis über eine in der Stufe III mit Ausbildungskennzeichen (AKZ) absolvierte Prüfung in der Klasse Lawinenhunde gemäss Leistungsheft der Schweizerischen Kynologischen
-Gesellschaft;
-g. für Blindenhunde die Funktion als Blindenführhund.
-2
-Für den Entscheid über die Steuerbefreiung ist die Hundesteuerbezugsstelle zuständig.
+<sup>1</sup> Die anerkannte praktische Hundeerziehung umfasst einen Kurs mit Lerninhalten wie Leinenführigkeit, allgemeinem Gehorsam und Verhalten in der Umwelt und, sofern es das Alter zulässt, einen Welpenkurs.
 
-Hundezüchter
-und
-Hundehändler
+<sup>2</sup> Das Veterinäramt regelt die Anforderungen an die Kursleiterinnen und Kursleiter sowie den Inhalt und den Umfang des Hundeerziehungskurses. Es kann eine Liste der als anerkannt geltenden Kurse erstellen.
 
-Steuerbefreiung
+###### § 7b \* Bewilligungspflicht für potentiell gefährliche Hunde
 
-1) 641.2
+<sup>1</sup> Die Bewilligung ist mit einem schriftlichen und unterzeichneten Gesuch beim Veterinäramt einzuholen, bevor der potentiell gefährliche Hund angeschafft beziehungsweise ausgeführt wird.
 
-1/2007
+<sup>2</sup> Eine Person darf einen potentiell gefährlichen Hund ohne eine für diesen Hund geltende Bewilligung nicht anschaffen, halten oder ausführen.
 
-3
+<sup>3</sup> Es werden folgende Hunderassen und Hundegruppen inklusive Kreuzungen mit diesen als potentiell gefährlich eingestuft:
 
-641.21
+- 1. American Staffordshire Terrier
+- 2. Bullterrier
+- 3. Cane corso
+- 4. Dobermann
+- 5. Dogo Argentino
+- 6. Fila Brasileiro
+- 7. Mastiff
+- 8. Mastín Español
+- 9. Mastino Napoletano
+- 10. Presa Canario (Dogo Canario)
+- 11. Rottweiler
+- 12. Staffordshire Bullterrier
+- 13. Tosa
+- 14. Hunde des Typs Pitbull
 
-Keine
-Hundesteuer
+###### § 7c \* Bewilligungsverfahren
 
-Keine Steuerrückerstattung
+<sup>1</sup> Mit dem Bewilligungsgesuch hat die gesuchstellende Person insbesondere folgende aktuelle Unterlagen einzureichen:
 
-Steuerbezug
+- 1. Handlungsfähigkeitszeugnis;
+- 2. Wohnsitzbestätigung;
+- 3. Auszug aus dem Schweizerischen Zentralstrafregister;
+- 4. Nachweispapiere über die Herkunft des Hundes;
+- 5. Nachweispapiere über Kenntnisse im Hundewesen;
+- 6. Police der Haftpflichtversicherung gemäss § 1a des Gesetzes;
+- 7. Passfoto.
 
-Halten von Hunden - RRV
+<sup>2</sup> Das Veterinäramt kann weitere Unterlagen zur Überprüfung der Bewilligungsvoraussetzungen gemäss § 3b des Gesetzes anfordern.
 
-§ 10
-Keine Hundesteuer ist zu entrichten:
-a. bei Wohnsitzwechsel des Hundehalters, sofern die Steuer des laufenden Jahres bereits in einer anderen Gemeinde des Kantons oder in
-einem anderen Kanton entrichtet wurde;
-b. für Hunde, die sich weniger als drei Monate im Kanton aufhalten;
-c. für Hunde, welche als Ersatz für einen bereits versteuerten Hund
-angeschafft werden.
-§ 11
-Die Hundesteuer wird weder ganz noch teilweise zurückerstattet, wenn
-ein Hund nicht während des ganzen Jahres gehalten wird, oder wenn ein
-Hundehalter seinen Wohnsitz in der Gemeinde während des Jahres aufgibt.
-§ 12
-1
-Die Hundesteuer ist spätestens bis zum 30. April beziehungsweise bis
-einen Monat nach der Anmeldung des Hundes zu entrichten.
-2
-Rekurs und Beschwerde hemmen den Bezug der Hundesteuer bis zum
-rechtskräftigen Entscheid.
-§ 13 1)
+<sup>3</sup> Es ist berechtigt, amtliche Erkundigungen bei der Polizei und anderen Behörden einzuholen.
 
-III. Schlussbestimmung
-Inkrafttreten
+<sup>4</sup> Vor der Behandlung des Gesuchs wird die Leistung eines Kostenvorschusses verlangt mit der Androhung, dass im Unterlassungsfall die Bewilligung nicht erteilt wird.
 
-§ 14
-Diese Verordnung tritt am 1. Januar 1985 in Kraft.
+<sup>5</sup> Der Entscheid wird der gesuchstellenden Person und deren Wohnsitzgemeinde eröffnet.
 
-1) Fassung gemäss RRV vom 29. Juni 1999.
+###### § 7d \* Bewilligungsausweis
 
-4
+<sup>1</sup> Im Falle der Bewilligungserteilung erhält die gesuchstellende Person einen Ausweis mit folgenden Angaben:
 
-1/2007
+- 1. Name, Vorname, Geburtsdatum, Wohnort und Passfoto der gesuchstellenden Person;
+- 2. Name, Geschlecht, Geburtsdatum, Rasse oder Rassetyp, Fellfarbe und Mikrochip-Nummer des bewilligten Hundes;
+- 3. Ausstellungsort, -datum und -behörde;
+- 4. Gültigkeitsdauer (befristet oder unbefristet bis auf Widerruf).
+
+<sup>2</sup> Wird der bewilligungspflichtige Hund ausgeführt, ist der Bewilligungsausweis mitzuführen und bei einer Kontrolle vorzuweisen.
+
+###### § 7e \* Zuzug in den Kanton Thurgau
+
+<sup>1</sup> Personen, die einen potentiell gefährlichen Hund halten und im Kanton Thurgau ihren neuen Wohnsitz nehmen wollen, müssen bis spätestens zehn Tage nach ihrem Zuzug ein Bewilligungsgesuch einreichen.
+
+<sup>2</sup> Verfügt die Person über eine Haltebewilligung des Herkunftskantons, kann im Bewilligungsverfahren darauf abgestellt werden.
+
+###### § 7f \* Verweigerung der Bewilligung
+
+<sup>1</sup> Wird das Bewilligungsgesuch nicht innert der verlangten Frist eingereicht oder rechtskräftig abgewiesen, ordnet das Veterinäramt die vorsorgliche Beschlagnahme oder die Einziehung des Hundes an.
+
+# 2. Hundesteuer
+
+###### § 8 Hundezüchter und Hundehändler
+
+<sup>1</sup> Als Hundezüchter oder Hundehändler im Sinne des § 10 Absatz 2 des Gesetzes[^2] ist anerkannt,
+
+- 1. wer die gewerbsmässige Zucht von Hunden betreibt,
+- 2. wer gewerbsmässig mit Hunden Handel betreibt und im Besitze der kantonalen tierschutzrechtlichen Bewilligung ist und
+- 3. wer die dafür erforderlichen Einrichtungen besitzt.
+
+<sup>2</sup> Die Voraussetzungen sind durch die Hundesteuerbezugsstelle zu prüfen.
+
+###### § 9 Steuerbefreiung
+
+<sup>1</sup> Für die Befreiung von der Hundesteuer ist erforderlich:
+
+- 1. \* für Diensthunde der Armee eine Bestätigung der militärischen Stelle;
+- 2. für Diensthunde der Polizei eine Bescheinigung des Polizeikommandos;
+- 3. für Diensthunde des Grenzwachtkorps eine Bescheinigung des Grenzwachtkommandos;
+- 4. für Sanitätshunde der Nachweis über eine in der Stufe III mit Ausbildungskennzeichen (AKZ) absolvierte Prüfung in der Klasse Sanitätshund gemäss Leistungsheft der Schweizerischen Kynologischen Gesellschaft;
+- 5. für Katastrophen- und Flächensuchhunde ein Ausweis über die Einsatzfähigkeit vom Schweizerischen Verein für Katastrophenhunde (SVKA);
+- 6. für Lawinenhunde eine Bescheinigung des Schweizerischen Alpen-Clubs oder der Nachweis über eine in der Stufe III mit Ausbildungskennzeichen (AKZ) absolvierte Prüfung in der Klasse Lawinenhunde gemäss Leistungsheft der Schweizerischen Kynologischen Gesellschaft;
+- 7. für Blindenhunde die Funktion als Blindenführhund.
+
+<sup>2</sup> Für den Entscheid über die Steuerbefreiung ist die Hundesteuerbezugsstelle zuständig.
+
+###### § 10 Keine Hundesteuer
+
+<sup>1</sup> Keine Hundesteuer ist zu entrichten:
+
+- 1. bei Wohnsitzwechsel des Hundehalters, sofern die Steuer des laufenden Jahres bereits in einer anderen Gemeinde des Kantons oder in einem anderen Kanton entrichtet wurde;
+- 2. für Hunde, die sich weniger als drei Monate im Kanton aufhalten;
+- 3. für Hunde, welche als Ersatz für einen bereits versteuerten Hund angeschafft werden.
+
+###### § 11 Keine Steuerrückerstattung
+
+<sup>1</sup> Die Hundesteuer wird weder ganz noch teilweise zurückerstattet, wenn ein Hund nicht während des ganzen Jahres gehalten wird, oder wenn ein Hundehalter seinen Wohnsitz in der Gemeinde während des Jahres aufgibt.
+
+###### § 12 Steuerbezug
+
+<sup>1</sup> Die Hundesteuer ist spätestens bis zum 30. April beziehungsweise bis einen Monat nach der Anmeldung des Hundes zu entrichten.
+
+<sup>2</sup> Rekurs und Beschwerde hemmen den Bezug der Hundesteuer bis zum rechtskräftigen Entscheid.
+
+###### § 13 \* Ordnungsbussen
+
+<sup>1</sup> Übertretungen folgender Vorschriften der Gesetzgebung über das Halten von Hunden werden mit Ordnungsbussen bestraft:
+
+- 1. unbeaufsichtigtes Herumstreunenlassen des Hundes in Wäldern und an Waldrändern sowie zur Nachtzeit im Freien (§ 2 Absatz 2 Ziffer 2 des Gesetzes) mit 200 Franken;
+- 2. nicht korrekte Beseitigung von Hundekot auf Trottoirs und Fusswegen sowie in Park-, Schul-, Spiel- oder Sportanlagen, Gärten, Futterwiesen und Gemüsefeldern (§ 2 Absatz 2 Ziffer 3 des Gesetzes) mit 150 Franken;
+- 3. unangeleintes Mitführen des Hundes in Park-, Schul-, Spiel- oder Sportanlagen sowie an verkehrsreichen Strassen (§ 3 Absatz 1 des Gesetzes) mit 50 Franken;
+- 4. Mitführen des Hundes in Kirchen, Friedhöfen, Spital- oder Badeanlagen (§ 3 Absatz 2 des Gesetzes) mit 100 Franken;
+- 5. Verstoss gegen Anleingebote oder Betretverbote der Gemeinde (§ 3 Absatz 3 des Gesetzes) mit 100 Franken;
+- 6. Nichtmitführen oder Nichtvorweisen des Bewilligungsausweises (§ 7d) mit 50 Franken.
+
+# 3. Schlussbestimmung
+
+###### § 14 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 1985 in Kraft.
+
+keine Angabe
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 16.10.1984 | 01.01.1985 | Erstfassung | keine Angabe |
+| § 1 | 11.12.2007 | 01.01.2008 | geändert | 50/2007 |
+| § 1a | 29.03.1994 | 01.04.1994 | eingefügt | 13/1994 |
+| § 1a Abs. 1 | 29.06.1999 | 03.07.1999 | geändert | 26/1999 |
+| § 2 | 20.12.2005 | 01.01.2006 | geändert | 51/2005 |
+| § 3 | 20.12.2005 | 01.01.2006 | geändert | 51/2005 |
+| § 3 Abs. 1 | 04.07.2006 | 15.08.2006 | geändert | 27/2006 |
+| § 4 | 20.12.2005 | 01.01.2006 | geändert | 51/2005 |
+| § 5 | 20.12.2005 | 01.01.2006 | aufgehoben | 51/2005 |
+| § 5 | 29.08.2006 | 01.09.2006 | eingefügt | 35/2006 |
+| § 5 | 11.12.2007 | 01.01.2008 | geändert | 50/2007 |
+| § 6 | 11.12.2007 | 01.01.2008 | aufgehoben | 50/2007 |
+| § 7 Abs. 2 | 11.12.2007 | 01.01.2008 | geändert | 50/2007 |
+| § 7 Abs. 3 | 11.12.2007 | 01.01.2008 | geändert | 50/2007 |
+| § 7a | 11.12.2007 | 01.01.2008 | eingefügt | 50/2007 |
+| § 7b | 11.12.2007 | 01.01.2008 | eingefügt | 50/2007 |
+| § 7c | 11.12.2007 | 01.01.2008 | eingefügt | 50/2007 |
+| § 7d | 11.12.2007 | 01.01.2008 | eingefügt | 50/2007 |
+| § 7e | 11.12.2007 | 01.01.2008 | eingefügt | 50/2007 |
+| § 7f | 11.12.2007 | 01.01.2008 | eingefügt | 50/2007 |
+| § 9 Abs. 1, 1. | 11.12.2007 | 01.01.2008 | geändert | 50/2007 |
+| § 13 | 29.06.1999 | 03.07.1999 | aufgehoben | 26/1999 |
+| § 13 | 11.12.2007 | 01.01.2008 | eingefügt | 50/2007 |
+
+[^1]: 641.2
+[^2]: 641.2
