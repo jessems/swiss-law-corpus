@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "160.310.1"
 title: "Verfassung der Evangelisch-reformierten Kantonalkirche Schwyz"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/85583/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/85584/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17402"
 format: "pdf"
 ---
@@ -17,9 +17,7 @@ Verfassung der Evangelisch-reformierten Kantonalkirche Schwyz
 (Vom 13. Juni 1996)
 
 Der Evangelisch-reformierte Verfassungsrat des Kantons Schwyz,
-2
-
-aufgrund von §§ 91 ff. der Kantonsverfassung,
+aufgrund von §§ 91 ff. der Kantonsverfassung,2
 
 beschliesst:
 I. Vorbemerkungen
@@ -44,39 +42,35 @@ auf das Kommen des Reiches Gottes bezeugen.
 Evangelisch-reformierte Kantonalkirche
 
 1
-
-Die Evangelisch-reformierte Kantonalkirche Schwyz hat ihren Grund im Evangelium Jesu Christi und ist darauf verpflichtet. Das Evangelium ist Richtpunkt
-des Glaubens, Lebens und Handelns in unserer Welt. Die Evangelischreformierte Kantonalkirche bekennt dieses Evangelium in der Gemeinschaft mit
-der gesamten christlichen Kirche aller Zeiten.
+Die Evangelisch-reformierte Kantonalkirche Schwyz hat ihren Grund im Evangelium Jesu Christi und ist darauf verpflichtet. Das Evangelium ist Richtpunkt des
+Glaubens, Lebens und Handelns in unserer Welt. Die Evangelisch-reformierte
+Kantonalkirche bekennt dieses Evangelium in der Gemeinschaft mit der gesamten christlichen Kirche aller Zeiten.
 2
 Im Sinne der Reformation ist sie bereit, ihren Auftrag und ihre Gestalt in unserer Welt immer wieder am Evangelium zu überprüfen. Sie ist sich ihrer Vorläufigkeit als Gemeinschaft unvollkommener, aber von Gott geliebter Menschen
 bewusst.
 3
 Als Kantonalkirche weiss sie sich zusammen mit der Römisch-katholischen
 Kantonalkirche zu allen Menschen gesandt.
+
 §4
 
 Recht und Sitz
 
 1
-
 Die Evangelisch-reformierte Kantonalkirche ist gemäss Verfassung des Kantons
 Schwyz eine öffentlich-rechtliche Körperschaft mit eigener Rechtspersönlichkeit.
 Sie ordnet ihre Angelegenheiten im Rahmen des staatlichen Rechts selbständig.
 2
 Ihr Sitz ist am Wohnort des Präsidenten des Kirchenrates der Kantonalkirche.
-SRSZ 31.1.2003
+
+SRSZ 1.2.2008
 
 1
 
 160.310.1
-§5
-
-3
+§53
 
 Mitgliedschaft
-
-1
 
 Die Evangelisch-reformierte Kantonalkirche umfasst alle Personen, die einer
 Evangelisch-reformierten Kirchgemeinde des Kantons Schwyz angehören.
@@ -85,12 +79,13 @@ Sie ist Mitglied des Schweizerischen Evangelischen Kirchenbundes.
 3
 Sie pflegt partnerschaftliche Beziehungen zum Protestantisch-kirchlichen
 Hilfsverein des Kantons Zürich.
+1
+
 §6
 
 Auftrag
 
 1
-
 Die Evangelisch-reformierte Kantonalkirche dient mit ihren Kirchgemeinden
 und gesamtkirchlichen Institutionen den Menschen durch die Verkündigung des
 Evangeliums in Wort, Taufe und Abendmahl, in kirchlichen Handlungen, in der
@@ -109,7 +104,6 @@ A. Allgemeine Bestimmungen
 Rechtsform
 
 1
-
 Die Kirchgemeinden sind selbständige Körperschaften des öffentlichen Rechts
 mit eigener Rechtspersönlichkeit.
 2
@@ -117,8 +111,8 @@ Sie sind vermögensfähig und berechtigt, Steuern zu erheben.
 3
 Im Rahmen der staatlichen und kirchlichen Rechtsordnung regeln sie ihre
 Angelegenheiten selbständig.
+
 §8
-1
 
 Bestand
 
@@ -133,6 +127,7 @@ f) March.
 2
 Veränderungen im Bestand und Umfang der Kirchgemeinden bedürfen der
 Zustimmung der betreffenden Kirchgemeinden und der Synode.
+1
 
 2
 
@@ -141,14 +136,14 @@ Zustimmung der betreffenden Kirchgemeinden und der Synode.
 
 Mitgliedschaft
 
-1
-
 Mitglied einer Kirchgemeinde ist jede im Kirchgemeindegebiet wohnhafte
 evangelisch-reformierte Person, die nicht schriftlich ihren Austritt aus der evangelisch-reformierten Kantonalkirche erklärt hat.
 2
 Zeichen und Ausdruck findet diese Mitgliedschaft in Taufe und Abendmahl, in
 Unterweisung und Konfirmation, in der Teilnahme am Gottesdienst, im Interesse
 am Leben der Gemeinde und im Erfüllen der Steuerpflicht.
+1
+
 § 10
 
 Organe
@@ -161,8 +156,6 @@ c) Geschäftsprüfungskommission.
 
 Aufgaben
 
-1
-
 Zu den Aufgaben der Kirchgemeinden gehören die Verkündigung des Evangeliums in Wort, Taufe und Abendmahl, die Seelsorge, der Religionsunterricht, die
 Pflege der Gemeinschaft, die kirchliche Liebestätigkeit sowie die innere und
 äussere Mission. Die Kirchgemeinden stellen hiefür die finanziellen, materiellen
@@ -172,12 +165,13 @@ Die Kirchgemeinden wirken im Rahmen ihrer Möglichkeiten an der Lösung
 kantonal- und gesamtkirchlicher Aufgaben mit.
 3
 In Angelegenheiten, die nicht kantonalkirchlich geordnet sind, steht der Entscheid den Kirchgemeinden zu.
+1
+
 § 12
 
 Zusammenarbeit
 
 1
-
 Die Kirchgemeinden können zur Erfüllung von Aufgaben zusammenarbeiten
 und hiezu Zweckverbände bilden.
 2
@@ -196,30 +190,30 @@ besteht aus den evangelisch-reformierten Stimmberechtigten.
 
 Stimm- und Wahlrecht
 
+Das Stimm- und Wahlrecht in kirchlichen Angelegenheiten steht allen Mitgliedern der Kirchgemeinde zu, die das 16. Altersjahr zurückgelegt haben.
 1
 
-Das Stimm- und Wahlrecht in kirchlichen Angelegenheiten steht allen Mitgliedern der Kirchgemeinde zu, die das 16. Altersjahr zurückgelegt haben.
-
-SRSZ 31.1.2003
+SRSZ 1.2.2008
 
 3
 
 160.310.1
-2
-
 Als Mitglied einer Kirchenbehörde sind alle Mitglieder der Kirchgemeinde
 wählbar, die das 18. Altersjahr zurückgelegt haben.
+
+2
+
 § 15
 
 Einberufung
 
 1
-
 Die Kirchgemeindeversammlung wird vom Kirchgemeinderat einberufen, so oft
 es die Geschäfte erfordern, jedoch mindestens einmal im Jahr.
 2
 Sie muss innerhalb von drei Monaten zusammentreten, wenn dies von einem
 Zehntel oder mindestens 100 Stimmberechtigten unter Angabe des Verhandlungsgegenstandes schriftlich verlangt wird.
+
 § 16
 
 Aufgaben
@@ -241,7 +235,6 @@ durch den Voranschlag eines Jahres nicht finanziert werden können,
 l) Abnahme der Jahresberichte,
 m) Beschlussfassung über die Zugehörigkeit zu einem Zweckverband.
 § 17
-1
 
 Initiative
 
@@ -260,6 +253,8 @@ Stimmt die Kirchgemeindeversammlung dem Initiativbegehren in Form einer
 einfachen Anregung auf Erlass oder Änderung einer Verordnung zu, so hat der
 Kirchgemeinderat innert Jahresfrist eine entsprechende Vorlage auszuarbeiten
 und der Kirchgemeindeversammlung zu unterbreiten.
+1
+
 4
 
 160.310.1
@@ -270,7 +265,6 @@ C. Kirchgemeinderat
 Zusammensetzung
 
 1
-
 Der Kirchgemeinderat besteht aus dem Kirchgemeindepräsidenten und vier bis
 acht weiteren Mitgliedern. Er konstituiert sich selbst, sofern die Gemeindeordnung nichts anderes vorsieht.
 2
@@ -285,11 +279,10 @@ Pfarrer sind verpflichtet, an den Sitzungen des Kirchgemeinderates teilzunehmen.
 Weitere Mitarbeiter der Kirchgemeinde können bei Bedarf beigezogen werden.
 6
 Die Kirchgemeinderatssitzungen sind nicht öffentlich. Die Teilnehmer unterstehen der Schweigepflicht.
+
 § 19
 
 Aufgaben
-
-1
 
 Der Kirchgemeinderat ist die leitende und vollziehende Behörde der Kirchgemeinde. Er fördert das kirchliche Leben in der Gemeinde und erledigt alle Geschäfte, die nicht einem anderen Organ übertragen sind.
 2
@@ -297,6 +290,7 @@ Er vertritt die Kirchgemeinde nach aussen.
 3
 Er hat die Aufsicht über die Amtsführung der Pfarrer und der Angestellten der
 Kirchgemeinde und unterstützt deren Dienste.
+1
 
 D. Geschäftsprüfungskommission
 § 20
@@ -318,7 +312,7 @@ Grundsätzliches
 
 Die Evangelisch-reformierte Kantonalkirche und die Kirchgemeinden sind auf
 die Mitarbeit und Mitverantwortung ihrer Mitglieder angewiesen.
-SRSZ 31.1.2003
+SRSZ 1.2.2008
 
 5
 
@@ -328,32 +322,28 @@ SRSZ 31.1.2003
 Aufgaben
 
 1
-
 Die Evangelisch-reformierte Kantonalkirche, die Kirchgemeinden und die
 Zweckverbände können geeignete Personen mit der Ausübung bestimmter Dienste beauftragen.
 2
 Sie können Diakone, Katecheten und Gemeindehelfer für die Erfüllung kirchlicher Aufgaben in Dienst nehmen. Sie fördern deren Weiterbildung.
 3
-Die Synode kann für solche Mitarbeiter die Ordination zum Kirchendienst vorsehen.
+Die Synode kann für solche Mitarbeiter die Ordination zum Kirchendienst
+vorsehen.
 
 F. Pfarramt
 § 24
 
 Aufgaben
 
-1
-
 Den Pfarrern ist insbesondere die Verkündigung des Evangeliums anvertraut.
 Über die weiteren Aufgaben erlässt die Synode Richtlinien.
 2
 Pfarrer versehen ihre Aufgaben nach den Grundsätzen dieser Verfassung.
-§ 25
+1
 
-4
+§ 25 4
 
 Wählbarkeit
-
-1
 
 Ins Pfarramt ist wählbar, wer die folgenden Voraussetzungen erfüllt:
 a) Wahlfähigkeitszeugnis der theologischen Konkordatsprüfungsbehörde oder
@@ -362,6 +352,8 @@ b) Ordination zum Kirchendienst.
 2
 Sofern die Verhältnisse es erfordern, kann die Synode abweichende Regelungen
 für die Wählbarkeit erlassen.
+1
+
 IV. Pfarrkapitel
 § 26
 
@@ -372,14 +364,13 @@ Das Pfarrkapitel besteht aus den ins Pfarramt gewählten Personen.
 
 Aufgaben
 
-1
-
 Das Pfarrkapitel berät über Fragen der Amtsführung und weitere das Pfarramt
 berührende Probleme.
 2
 Es kann der Synode und dem Kirchenrat der Kantonalkirche Anträge stellen.
-§ 28
 1
+
+§ 28
 
 Dekan
 
@@ -390,6 +381,7 @@ b) Beratung der Pfarrer in kirchlichen und persönlichen Belangen,
 c) Pfarrinstallation und Amtseinführung,
 d) Teilnahme an Sitzungen des Kirchenrates der Kantonalkirche mit beratender Stimme.
 
+1
 2
 
 6
@@ -408,8 +400,6 @@ Aufgaben, welche die Kirchgemeinden nicht alleine besorgen können.
 
 Mittel
 
-1
-
 Die finanziellen Aufwendungen der Evangelisch-reformierten Kantonalkirche
 werden insbesondere gedeckt durch:
 a) Beiträge der Kirchgemeinden gemäss Anzahl aller Gemeindemitglieder,
@@ -418,6 +408,8 @@ c) andere Zuwendungen und Beiträge.
 2
 Der Beitragsschlüssel für die Kirchgemeinden bleibt jeweils auf vier Jahre fest,
 entsprechend der Wahlperiode der Synode.
+1
+
 § 31
 
 Organe
@@ -442,7 +434,7 @@ Obligatorisches Referendum
 
 Verfassungsänderungen müssen der geheimen Abstimmung durch die stimmberechtigten Mitglieder der Kirchgemeinden unterstellt werden, sofern sie nicht
 nach zwei Lesungen jeweils mit einer Zweidrittelsmehrheit der Synode beschlossen wurden.
-SRSZ 31.1.2003
+SRSZ 1.2.2008
 
 7
 
@@ -462,7 +454,6 @@ wird.
 Initiative
 
 1
-
 400 stimmberechtigte Mitglieder der Kirchgemeinden oder zwei Kirchgemeinden können beim Kirchenrat der Kantonalkirche schriftlich den Erlass, die Änderung oder Aufhebung von Verfassungsbestimmungen oder Rechtssätzen, welche
 in die Zuständigkeit der Synode fallen, mit einer einfachen Anregung oder einem
 ausgearbeiteten Entwurf verlangen.
@@ -486,8 +477,6 @@ C. Synode
 
 Zusammensetzung und Wahl
 
-1
-
 Die Synode besteht aus 30 von den Kirchgemeinden gewählten Synodalen. Sie
 werden vom Präsidenten der Synode vereidigt.
 2
@@ -496,9 +485,9 @@ Jeder Kirchgemeinde steht vorab mindestens ein Sitz in der Synode zu. Die
 3
 Die Mitglieder des Kirchenrates der Kantonalkirche nehmen an der Synode mit
 beratender Stimme teil.
-§ 37
+1
 
-5
+§ 37 5
 
 Aufgaben
 
@@ -534,8 +523,6 @@ r) Genehmigung von Beitritten zu interkantonalen Organisationen.
 
 Antrags- und Petitionsrecht
 
-1
-
 Das Recht, Anträge an die Synode zu stellen, haben:
 a) die Synodalen,
 b) die Kirchenräte der Kantonalkirche,
@@ -545,11 +532,11 @@ e) die Kirchgemeindeversammlungen,
 f) der Kirchgemeinderat.
 2
 Jedermann hat das Recht, der Synode Petitionen einzureichen.
+1
+
 § 39
 
 Geschäftsordnung
-
-1
 
 Die Synode gibt sich ein Geschäftsreglement.
 Sie ist beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist.
@@ -557,20 +544,20 @@ Sie ist beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist.
 Die Verhandlungen der Synode sind in der Regel öffentlich. Aus wichtigen
 Gründen kann geheim verhandelt werden; Beratung und Beschlüsse darüber
 erfolgen unter Ausschluss der Öffentlichkeit.
+1
 2
 
 § 40
 
 Sitzungen
 
-1
-
 Die Synode versammelt sich ordentlicherweise einmal pro Jahr.
 Ausserordentliche Sitzungen können unter Angabe der zu behandelnden Geschäfte einberufen werden durch:
 
+1
 2
 
-SRSZ 31.1.2003
+SRSZ 1.2.2008
 
 9
 
@@ -583,25 +570,22 @@ d) einen Fünftel der Synodenmitglieder oder die Kirchgemeinderäte von zwei
 Kirchgemeinden auf schriftliches Begehren.
 
 D. Kirchenrat
-§ 41
-
-6
+§ 41 6
 
 Zusammensetzung
 
 1
-
 Der Kirchenrat der Kantonalkirche besteht aus dem Präsidenten, dem Finanzverwalter und drei bis fünf weiteren Mitgliedern. Er konstituiert sich selbst.
 2
 Pfarrer dürfen nicht die Mehrheit im Rat bilden.
 3
 Der Kirchenratspräsident führt zusammen mit einem anderen Kirchenratsmitglied die rechtsverbindliche Unterschrift.
-§ 42
+
+§ 42 7
 
 Aufgaben
 
 1
-
 Der Kirchenrat leitet die Evangelisch-reformierte Kantonalkirche, vollzieht die
 Beschlüsse der Synode und vertritt die Kantonalkirche nach aussen.
 2
@@ -613,8 +597,11 @@ ausdrücklich der Synode vorbehalten ist,
 c) Vorbereitung und Antragstellung zu den Geschäften der Synode,
 d) Jahresbericht zu Handen der Synode,
 e) Entscheide bei Streitigkeiten zwischen Kirchgemeinden und die Verwaltungsrechtspflege,
-f) Vernehmlassungen,
-g) Vereidigung der Kirchgemeinderatspräsidenten.
+f) Entscheide bei Konflikten zwischen Pfarrern, Pfarrern und Kirchgemeinden
+sowie innerhalb von Kirchgemeinden einschliesslich dem Erlass von Disziplinarmassnahmen,
+g) Vernehmlassungen,
+h) Vereidigung der Kirchgemeinderatspräsidenten.
+
 § 43
 
 Finanzkompetenzen
@@ -622,34 +609,35 @@ Finanzkompetenzen
 Die Finanzkompetenzen des Kirchenrates der Kantonalkirche werden durch das
 Budget der Kantonalkirche geregelt.
 § 44
-1
 
 Sitzungen
 
 Die Sitzungen des Kirchenrates der Kantonalkirche sind nicht öffentlich. Sie
 werden vom Präsidenten einberufen, so oft es die Geschäfte erfordern oder wenn
 zwei Mitglieder unter Angabe der zu behandelnden Gegenstände die Einberufung verlangen.
-2
+1
+
+10
+
+160.310.1
 Der Kirchenrat der Kantonalkirche ist beschlussfähig, wenn die Mehrheit der
 Mitglieder anwesend ist.
 3
 Über die Sitzungen wird unter Wahrung des Persönlichkeitsschutzes Bericht
 erstattet.
-10
-
-160.310.1
+2
 
 E. Rekurskommission
 § 45
 
 Zusammensetzung
 
-1
-
 Die Rekurskommission der Kantonalkirche besteht aus dem Präsidenten, zwei
 Mitgliedern und zwei Ersatzmitgliedern.
 2
 Sie wählt den Vizepräsidenten aus ihrer Mitte sowie einen Kommissionsschreiber.
+1
+
 § 46
 
 Aufgaben
@@ -666,46 +654,49 @@ Die Geschäftsprüfungskommission der Kantonalkirche besteht aus dem Präsidente
 
 Aufgaben
 
-1
-
 Die Geschäftsprüfungskommission prüft die Amtsführung des Kirchenrates der
 Kantonalkirche aufgrund des Jahresberichtes und der Protokolle.
 2
 Sie prüft das Rechnungswesen der Kantonalkirche.
 3
 Sie erstattet der Synode einmal pro Jahr Bericht und Antrag.
-VI. Gemeinsame Bestimmungen
-§ 49
-
-Amtsdauer und Amtsantritt
-
 1
 
-Die Amtsdauer der Synodalen, aller Kirchenbehörden und Amtsträger beträgt
-vier Jahre.
+VI. Gemeinsame Bestimmungen
+§ 49 8
+
+Amtsdauer – Beginn und Beendigung
+
+1
+Die Amtsdauer der Synodalen und aller Kirchenbehörden beträgt vier Jahre,
+eine Wiederwahl ist möglich.
 2
 Die Amtsdauer beginnt jeweils am 1. Januar nach den Erneuerungswahlen.
 3
-Für Pfarrer kann eine stille Wiederwahl erfolgen.
+Pfarrer werden auf unbefristete Zeit gewählt.
+4
+Über Begründung und Beendigung des Dienstverhältnisses der Pfarrer erlässt
+die Synode eine besondere Regelung.
+
+SRSZ 1.2.2008
+
+11
+
+160.310.1
 § 50
 
 Unvereinbarkeit
 
-1
-
 Es kann nicht jemand als Mitglied einer Behörde angehören, welche gleichzeitig über ihn die direkte Aufsicht hat.
 2
 Die Mitglieder der Rekurskommission der Kantonalkirche können nicht gleichzeitig einer anderen Kirchenbehörde angehören.
+1
+
 § 51
 
 Rechnungsjahr
 
 Das Rechnungsjahr deckt sich mit dem Kalenderjahr.
-SRSZ 31.1.2003
-
-11
-
-160.310.1
 § 52
 
 Veröffentlichungen
@@ -718,8 +709,6 @@ geregelt werden.
 
 Rechtsschutz
 
-1
-
 Gegen Beschlüsse des Kirchgemeinderates und der Zweckverbände kann jedermann, der ein eigenes, unmittelbares oder schützenswertes Interesse hat,
 beim Kirchenrat der Kantonalkirche Beschwerde erheben.
 2
@@ -729,56 +718,55 @@ Jedermann, der ein Interesse hat, kann gegen Unregelmässigkeiten bei Wahlen
 und Abstimmungen der Kirchgemeinden, gegen die Wahl- und Abstimmungsergebnisse und die Verletzung des Stimmrechts beim Kirchenrat der Kantonalkirche und auf Stufe Kantonalkirche bei der Rekurskommission Beschwerde erheben. Die gleiche Befugnis steht dem Kirchgemeinderat zu.
 4
 Gegen Entscheide der Rekurskommission kann beim Verwaltungsgericht Beschwerde erhoben werden.
+1
+
 § 54
 
 Ergänzendes Recht
 
 Sofern das kirchliche Recht keine entsprechende Vorschrift enthält, kommt
 sinngemäss das kantonale Recht zur Anwendung.
+
 VII. Schluss- und Übergangsbestimmungen
 § 55
 
 Inkrafttreten
 
-1
-
 Diese Verfassung bedarf der Zustimmung der stimmberechtigten Mitglieder der
-7
-Kirchgemeinden und der Genehmigung durch den Kantonsrat.
+Kirchgemeinden9 und der Genehmigung durch den Kantonsrat.
 2
 Die Verfassung tritt auf den 1. Januar des nach der Genehmigung durch den
 Kantonsrat folgenden Jahres in Kraft.
-§ 56
-
-Aufhebung und Änderung von Erlassen
-
 1
-
-8
-
-Mit dem Inkrafttreten dieser Verfassung werden alle bisher geltenden kirchlichen Erlasse aufgehoben, soweit sie der Verfassung widersprechen.
-2
-Davon ausgenommen sind die Statuten und Reglemente der Kirchgemeinden,
-welche innert 5 Jahren der Verfassung anzupassen sind.
-§ 57
-1
-
-Übergangsbestimmungen
-
-Der Präsident des Verfassungsrates organisiert mit den Präsidenten der Kirchgemeinden die Neuwahlen und die erste Synode. Er vereidigt den ersten Präsidenten der Synode.
 
 12
 
 160.310.1
-2
+§ 56
 
+Aufhebung und Änderung von Erlassen
+
+Mit dem Inkrafttreten dieser Verfassung10 werden alle bisher geltenden kirchlichen Erlasse aufgehoben, soweit sie der Verfassung widersprechen.
+2
+Davon ausgenommen sind die Statuten und Reglemente der Kirchgemeinden,
+welche innert 5 Jahren der Verfassung anzupassen sind.
+1
+
+§ 57
+
+Übergangsbestimmungen
+
+Der Präsident des Verfassungsrates organisiert mit den Präsidenten der Kirchgemeinden die Neuwahlen und die erste Synode. Er vereidigt den ersten Präsidenten der Synode.
+2
 Die Neuwahlen haben spätestens an der ersten Kirchgemeindeversammlung
 nach Inkrafttreten dieser Verfassung bzw. an der ersten Synode stattzufinden.
 Bis dahin bleiben die bisherigen Amtsträger im Amt.
-
 1
 
-Nicht im Abl veröffentlicht; mit Änderung vom 10. November 2001 (Abl 2001 1966).
+1
+Nicht im Abl veröffentlicht. Mit Änderungen vom 10. November 2001 (GS 20-330) und vom
+21. April 2007 (GS 21-165).
+2
 SRSZ 100.000.
 3
 Abs. 2 in der Fassung vom 10. November 2001.
@@ -789,13 +777,16 @@ Bst. c und k in der Fassung vom 10. November 2001.
 6
 Abs. 1 und 2 in der Fassung vom 10. November 2001.
 7
+Abs. 2 Bst. f, g und h (neu) in der Fassung vom 21. April 2007.
+8
+Überschrift, Abs. 1, 3 und 4 (neu) in der Fassung vom 21. April 2007.
+9
 Angenommen in der Volksabstimmung vom 1. Dezember 1996 mit 1116 Ja gegen 169 Nein
 (Abl 1996 1672).
-8
-1. Januar 1998 (Abl 1997 1862); Änderung vom 10. November 2001 gemäss § 55 Abs. 2 auf
-den 1. Januar 2003 in Kraft getreten.
-2
+10
+1. Januar 1998 (Abl 1997 1862); Inkrafttreten der Änderungen: vom 10. November 2001 am
+1. Januar 2003 und vom 21. April 2007 am 1. Januar 2008 (Abl 2007 2424).
 
-SRSZ 31.1.2003
+SRSZ 1.2.2008
 
 13
