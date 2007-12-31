@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.10"
 title: "Loi d'introduction de la loi fédérale sur l'assurance-maladie"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/56622/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/56623/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10693"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de la loi fédérale sur l'assurance-maladie (LILAMal)
 
 Etat au
 er
-1 janvier 2007
+1 janvier 2008
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19941), et ses
@@ -462,19 +462,12 @@ contrôle de l'obligation d'assurance et de réduction des primes des personnes
 concernées, soumises à la loi fédérale sur l'asile, du 26 juin 1998.
 
 Section 3: Contrôle
-1
-
 Contrôle de la
 classification
 
 Art. 27
 
-Obligation
-d'informer
-
-Art. 28 1Les assurés bénéficiaires sont tenus de porter immédiatement à la
-connaissance du service les modifications de revenus et de fortune
-susceptibles d'influencer leur classification.
+1
 
 Le service s'assure de la justification de la classification.
 
@@ -482,6 +475,12 @@ Le service s'assure de la justification de la classification.
 
 Il peut procéder à toutes investigations utiles.
 
+Obligation
+d'informer
+
+Art. 28 1Les assurés bénéficiaires sont tenus de porter immédiatement à la
+connaissance du service les modifications de revenus et de fortune
+susceptibles d'influencer leur classification.
 2
 
 Le service informe les bénéficiaires de cette obligation et des conséquences
@@ -582,8 +581,8 @@ Décisions du
 service
 a) opposition
 
-Art. 3418) 1Toutes les décisions rendues par le service peuvent être attaquées
-par la voie de l'opposition écrite dans les 30 jours à compter de la notification.
+Art. 3418) 1Les décisions rendues par le service peuvent faire l’objet d’une
+opposition écrite dans les 30 jours à compter de la notification.
 2
 
 Les décisions rendues sur opposition doivent être motivées et indiquer les
@@ -596,40 +595,47 @@ b) procédure de
 recours
 
 Art. 3519) 1Les décisions sur opposition rendues par le service peuvent faire
-l'objet d'un recours dans les 30 jours auprès du département, puis au Tribunal
-administratif.
-2
+l'objet d'un recours auprès du département, puis au Tribunal administratif, à
+l’exception:
+a) des décisions sur opposition au sens de l’article 7;
+b) des décisions contre lesquelles la voie de l’opposition n’est pas ouverte
+qui font directement l’objet d’un recours auprès du Tribunal administratif.
 
-La procédure de recours est régie par la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 1979.
-Décisions des
-assureurs
-Tribunal cantonal
-des assurances
-
-Art. 3620) 1Les décisions sur opposition rendues par les assureurs, au sens
-de l'article 52 de la loi sur la partie générale du droit des assurances sociales
-(LPGA), du 6 octobre 2000, et celles contre lesquelles la voie de l'opposition
 17)
 
 Teneur selon L du 2 septembre 2003 (FO 2003 N° 69)
-Teneur selon L du 2 septembre 2003 (FO 2003 N° 69)
+Teneur selon L du 2 septembre 2003 (FO 2003 N° 69) et L du 7 novembre 2007 (FO 2007 N°
+86)
 19)
-Teneur selon L du 2 septembre 2003 (FO 2003 N° 69)
-20)
-Teneur selon L du 2 septembre 2003 (FO 2003 N° 69)
+Teneur selon L du 2 septembre 2003 (FO 2003 N° 69) et L du 7 novembre 2007 (FO 2007 N°
+86)
 18)
 
 7
 
 821.10
-n'est pas ouverte, peuvent faire l'objet d'un recours au Tribunal administratif
-(art. 56 et 57 LPGA).
+2
+
+La procédure de recours est régie par la loi sur la partie générale du droit des
+assurances sociales (LPGA), du 6 octobre 200020), et la loi sur la procédure et
+la juridiction administratives (LPJA), du 27 juin 197921).
+Décisions sur
+opposition des
+assureurs et
+décisions
+Tribunal cantonal
+des assurances
+
+Art. 3622) 1Les décisions sur opposition rendues par les assureurs, au sens
+de l'article 52 LPGA, et celles contre lesquelles la voie de l'opposition n'est pas
+ouverte, peuvent faire l'objet d'un recours au Tribunal administratif (art. 56 et
+57 LPGA).
 2
 
 Le recours peut aussi être formé lorsque l'assureur n'a pas rendu de décision
 ni de décision sur opposition, en dépit de la demande de l'assuré.
-Art. 3721)
+Art. 3723)
+
 Tribunal arbitral
 cantonal
 a) composition
@@ -687,21 +693,26 @@ complémentaires
 Art. 43 1Les contestations relatives aux assurances complémentaires à
 l'assurance-maladie sociale, au sens de l'article 12, alinéa 2, LAMal, sont
 tranchées par le tribunal de district, quelle que soit la valeur litigieuse.
+20)
+
+RS 830.1
+RSN 152.130
+22)
+Teneur selon L du 2 septembre 2003 (FO 2003 N° 69) et L du 7 novembre 2007 (FO 2007 N°
+86)
+23)
+Abrogé par L du 2 septembre 2003 (FO 2003 N° 69)
+21)
+
+8
+
+821.10
 2
 
 La procédure est arrêtée par le Conseil d'Etat, conformément à l'article 47,
 alinéas 2 et 3, de la loi fédérale sur la surveillance des institutions
-d'assurances privées (LSA), du 23 juin 197822).
+d'assurances privées (LSA), du 23 juin 197824).
 
-21)
-22)
-
-8
-
-Abrogé par L du 2 septembre 2003 (FO 2003 N° 69)
-RS 961.01
-
-821.10
 CHAPITRE 5
 Dispositions transitoires et finales
 En général
@@ -719,11 +730,11 @@ abrogées
 
 Art. 45 Sont abrogées dès l'entrée en vigueur de la présente loi:
 a) la loi sur l'assurance-maladie obligatoire pour la couverture des frais
-médicaux et pharmaceutiques, du 26 juin 197923);
-b) la loi sur l'assurance-maladie des personnes âgées, du 25 mars 198624);
+médicaux et pharmaceutiques, du 26 juin 197925);
+b) la loi sur l'assurance-maladie des personnes âgées, du 25 mars 198626);
 c) la loi concernant l'organisation du Tribunal arbitral prévu à l'article 25 de la
 loi fédérale sur l'assurance en cas de maladie et d'accidents, du 20 octobre
-198025).
+198027).
 
 Référendum
 
@@ -737,12 +748,14 @@ l'exécution de la présente loi, laquelle entre en vigueur le 1er janvier 1996.
 Loi promulguée par le Conseil d'Etat le 29 novembre 1995.
 L'entrée en vigueur est fixée avec effet au 1er janvier 1996.
 
-23)
-
-RLN VII 318
-RLN XI 386
-25)
-RLN VII 835
 24)
+
+RS 961.01
+RLN VII 318
+26)
+RLN XI 386
+27)
+RLN VII 835
+25)
 
 9
