@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/896_916_912"
 title: "Verordnung vom 11. November 1952 über die Familienzulagen in der Landwirtschaft (FLV)"
 short: "FLV"
 lang: "de"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/896_916_912/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1952-896_916_912-20030101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/896_916_912/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1952-896_916_912-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in der Landwirtschaft
 836.11
 
 (FLV)1
-vom 11. November 1952 (Stand am 10. Dezember 2002)
+vom 11. November 1952 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20002 über
@@ -41,6 +41,7 @@ Ehegatte des Eigentümers, Miteigentümers oder Gesamteigentümers eines
 landwirtschaftlichen Betriebes gilt nicht als landwirtschaftlicher Arbeitnehmer.5
 
 3 Ausländische landwirtschaftliche Arbeitnehmer haben auch für ihre im Ausland
+
 wohnenden Kinder Anspruch auf Zulagen. Hat jedoch der Ehegatte aufgrund der
 ausländischen Gesetzgebung Anspruch auf Kinderzulagen, so steht dem landwirtschaftlichen Arbeitnehmer kein Anspruch nach dem Bundesgesetz zu.6
 
@@ -65,10 +66,9 @@ Ziff. I der V vom 4. März 1985, in Kraft seit 1. April 1986 (AS 1985 318).
 1
 
 836.11
+Art. 2
 
 Familienzulagen
-
-Art. 2
 
 Vorübergehende Tätigkeit in der Landwirtschaft
 
@@ -76,35 +76,29 @@ Landwirtschaftliche Arbeitnehmer, die nur vorübergehend bei einem Arbeitgeber
 tätig sind, haben für jeden vollen Arbeitstag Anspruch auf Familienzulagen; einzelne
 Arbeitsstunden dürfen in der Regel nicht in Tage umgerechnet werden.
 
-2. Familienzulagen für Kleinbauern7
+2. Familienzulagen für selbstständigerwerbende Landwirte7
 Art. 38
 
-Unterstellte Kleinbauern
+Unterstellte selbstständigerwerbende Landwirte
 
-1 Als selbständigerwerbende Kleinbauern gelten die Betriebsleiter und ihre mitarbei-
+1 Als selbständigerwerbende Landwirte gelten die Betriebsleiter und ihre mitarbei-
 
 tenden Familienglieder, die nicht als Arbeitnehmer anerkannt sind.
-2 Als hauptberuflich tätig gilt ein Kleinbauer, der im Verlaufe des Jahres vorwiegend
-in seinem landwirtschaftlichen Betrieb tätig ist und aus dem Ertrag dieser Tätigkeit
-in überwiegendem Masse den Unterhalt seiner Familie bestreitet.9
-3 Als nebenberuflich tätig gilt ein Kleinbauer, der nicht hauptberuflich in der Land-
+2 Als hauptberuflich tätig gilt ein selbstständigerwerbender Landwirt, der im Verlau-
 
-wirtschaft arbeitet, jedoch ein jährliches Betriebseinkommen von mindestens 2000
-Franken erzielt oder eine landwirtschaftliche Tätigkeit ausübt, die dem Halten einer
-Grossvieheinheit entspricht.10
+fe des Jahres vorwiegend in seinem landwirtschaftlichen Betrieb tätig ist und aus
+dem Ertrag dieser Tätigkeit in überwiegendem Masse den Unterhalt seiner Familie
+bestreitet.9
+3 Als
+
+nebenberuflich tätig gilt ein selbstständigerwerbender Landwirt, der nicht
+hauptberuflich in der Landwirtschaft arbeitet, jedoch ein jährliches Betriebseinkommen von mindestens 2000 Franken erzielt oder eine landwirtschaftliche Tätigkeit ausübt, die dem Halten einer Grossvieheinheit entspricht.10
+
 4 Als Älpler gilt, wer während mindestens zweier Monate ununterbrochen eine Alp
+
 selbständig bewirtschaftet.11
-
 Art. 3a12
-
-Abstufung der Kinderzulagen
-
-1 Haupt- und nebenberufliche Landwirte, deren Einkommen die Grenze nach Artikel
-
-5 Absatz 2 des Bundesgesetzes übersteigt, erhalten gekürzte Kinderzulagen.
-2 Die gekürzten Kinderzulagen betragen:
-
-a.
+Art. 4–613
 
 7
 8
@@ -112,108 +106,26 @@ a.
 10
 11
 12
+13
 
 2
 
-zwei Drittel der Zulagen nach Artikel 7 Absatz 1 des Bundesgesetzes, wenn
-das massgebende Einkommen die Grenze um höchstens 3500 Franken übersteigt;
-
-Ausdruck gemäss Ziff. II des BRB vom 21. Sept. 1962 (AS 1962 1067). Diese Änderung
-ist im ganzen Erlass berücksichtigt.
+Ausdruck gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2008 325). Diese Änderung ist im ganzen Erlass berücksichtigt.
 Fassung gemäss Ziff. I des BRB vom 21. Sept. 1962, in Kraft seit 1. Juli 1962
 (AS 1962 1067).
 Eingefügt durch Ziff. I der V vom 27. März 1974 (AS 1974 692). Fassung gemäss Ziff. I
 der V vom 17. März 1980 (AS 1980 280).
 Eingefügt durch Ziff. I der V vom 17. März 1980 (AS 1980 280).
 Eingefügt durch Ziff. I der V vom 17. März 1980 (AS 1980 280).
-Eingefügt durch Ziff. I der V vom 4. März 1985, in Kraft seit 1. April 1986
-(AS 1985 318).
+Eingefügt durch Ziff. I der V vom 4. März 1985 (AS 1985 318). Aufgehoben durch Ziff. I
+der V vom 14. Nov. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2008 325).
+Aufgehoben durch Ziff. I der V vom 14. Nov. 2007, mit Wirkung seit 1. Jan. 2008
+(AS 2008 325).
 
 In der Landwirtschaft – V
 
-b.
-
 836.11
-
-einen Drittel der Zulagen nach Artikel 7 Absatz 1 des Bundesgesetzes, wenn
-das massgebende Einkommen die Grenze um mehr als 3500, höchstens aber
-um 7000 Franken übersteigt.13
-
-Art. 414
-
-Massgebendes Einkommen
-
-Für die Bemessung des Einkommens sind die Vorschriften der Gesetzgebung über
-die direkte Bundessteuer massgebend. Nicht abgezogen werden können jedoch
-Einlagen, Prämien und Beiträge zum Erwerb von Ansprüchen aus der beruflichen
-Vorsorge und der gebundenen Selbstvorsorge (Art. 33 Abs. 1 Bst. d und e des BG
-vom 14. Dez. 199015 über die direkte Bundessteuer).
-Art. 5
-
-Ermittlung des Einkommens
-
-1 Das reine Einkommen der Kleinbauern ist unter Vorbehalt von Artikel 6 durch die
-
-Ausgleichskasse auf Grund eines vom Bundesamt für Sozialversicherung aufgestellten Fragebogens zu veranlagen, der vom Kleinbauern auszufüllen ist. Die Ausgleichskassen können eigene Fragebogen verwenden, die der Genehmigung des
-Bundesamtes bedürfen.
-2 Das Einkommen wird jeweils für zwei Jahre veranlagt. Die Veranlagungsperiode
-
-beginnt mit dem geraden Kalenderjahr.16
-3 Das
-
-zweit- und das drittletzte Jahr vor der Veranlagungsperiode bilden die
-Berechnungsperiode. Massgebend ist der Durchschnitt beider Jahre.17
-3bis Die Ausgleichskassen können bei der Einkommensberechnung der nebenberufli-
-
-chen Kleinbauern auf das Gegenwartseinkommen abstellen.18
-4 Bei jeder wesentlichen Änderung des Einkommens hat die Ausgleichskasse ent-
-
-sprechend den neuen Verhältnissen eine Neuveranlagung vorzunehmen.
-Art. 619
-
-Mitwirkung der Steuerbehörden
-
-1 Die
-
-Ausgleichskassen können für die Ermittlung des reinen Einkommens der
-Kleinbauern auf die beiden letzten rechtskräftigen Veranlagungen der direkten
-Bundessteuer oder der kantonalen Steuer abstellen.
-13
-
-14
-15
-16
-17
-18
-19
-
-Fassung gemäss Art. 3 der V vom 16. März 1992 über die Anpassung der
-Einkommensgrenze und der Ansätze der Kinderzulagen nach dem FLG [AS 1996 1109].
-Gemäss Art. 3 Abs. 2 der V vom 25. Febr. 1998 über die Einkommensgrenze und die
-Anpassung der Ansätze der Kinderzulagen nach dem FLG gilt dieser Absatz unverändert
-weiter (SR 836.13).
-Fassung gemäss Ziff. I der V vom 30. Nov. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
-3536).
-SR 642.11
-Fassung gemäss Ziff. I der V vom 30. Nov. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
-3536).
-Fassung gemäss Ziff. I der V vom 30. Nov. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
-3536).
-Eingefügt durch Ziff. I der V vom 17. März 1980 (AS 1980 280).
-Fassung gemäss Ziff. I der V vom 30. Nov. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
-3536).
-
-3
-
-836.11
-
-Familienzulagen
-
-2 Die
-
-zuständigen kantonalen Steuerbehörden liefern den Ausgleichskassen auf
-deren Verlangen unentgeltlich die für die Ermittlung des reinen Einkommens
-notwendigen Angaben
 
 3. Gemeinsame Bestimmungen
 Art. 7
@@ -224,6 +136,7 @@ Unterstellte Betriebe
 
 Bundesgesetz findet auf sämtliche Betriebe Anwendung, die dem Anbau
 landwirtschaftlicher Nutzpflanzen, dem Obst-, Wein- und Gemüsebau, der Viehhaltung und Viehzucht, der Geflügel- und Bienenzucht dienen.
+
 2 Das Bundesgesetz findet keine Anwendung auf:
 
 a.
@@ -250,8 +163,8 @@ Geltendmachung des Anspruchs; Fragebogen
 1 Der Anspruch auf Familienzulagen ist durch den Fragebogen geltend zu machen,
 
 der von den landwirtschaftlichen Arbeitnehmern der kantonalen Ausgleichskasse
-ihres Arbeitgebers und von den Kleinbauern der Ausgleichskasse ihres Wohnsitzkantons einzureichen ist.
-2 ... 20
+ihres Arbeitgebers und von den selbstständigerwerbenden Landwirte der Ausgleichskasse ihres Wohnsitzkantons einzureichen ist.
+2 ... 14
 
 Art. 10
 
@@ -261,21 +174,20 @@ Zuständige Ausgleichskasse
 
 nale Ausgleichskasse ihres Arbeitgebers auszurichten. Die Ausgleichskassen können
 die Ausrichtung der Familienzulagen den Arbeitgebern übertragen.
-2 Die Familienzulagen für Kleinbauern sind durch die Ausgleichskasse ihres Wohn-
+2 Die Familienzulagen für selbstständigerwerbende Landwirte sind durch die Aus-
 
-sitzkantons auszurichten.
+gleichskasse ihres Wohnsitzkantons auszurichten.
 
-20
-
-4
+14
 
 Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3944).
 
-In der Landwirtschaft – V
-
-Art. 11
+3
 
 836.11
+Art. 11
+
+Familienzulagen
 
 Feststellung der Bezugsberechtigung
 
@@ -286,25 +198,29 @@ er die Familienzulagen beansprucht, der Ausgleichskasse eine Bescheinigung seine
 Arbeitgebers über die Dauer seiner Tätigkeit als landwirtschaftlicher Arbeitnehmer
 einzureichen. Diese Bescheinigung ist in der Regel jeweils für den abgelaufenen
 Kalendermonat bis zum 10. des folgenden Monats einzureichen.
-2 Zahlt der Arbeitgeber die Familienzulagen, so hat er der Ausgleichskasse auf Ver-
+2 Zahlt
 
-langen eine Quittung des Arbeitnehmers einzureichen, die auch die Dauer der Tätigkeit in der Landwirtschaft bescheinigt.21
-3 Die Kleinbauern müssen der Ausgleichskasse angeben, für welche Zeit sie auf-
+der Arbeitgeber die Familienzulagen, so hat er der Ausgleichskasse auf
+Verlangen eine Quittung des Arbeitnehmers einzureichen, die auch die Dauer der
+Tätigkeit in der Landwirtschaft bescheinigt.15
 
-grund anderer Bestimmungen bereits Zulagen bezogen haben. Die Ausgleichskassen
-sind berechtigt, die Dauer der Tätigkeit im landwirtschaftlichen Betrieb anhand von
-Arbeitsbescheinigungen zu überprüfen.22
-Art. 1223
+3 Die selbstständigerwerbenden Landwirte müssen der Ausgleichskasse angeben, für
+
+welche Zeit sie aufgrund anderer Bestimmungen bereits Zulagen bezogen haben.
+Die Ausgleichskassen sind berechtigt, die Dauer der Tätigkeit im landwirtschaftlichen Betrieb anhand von Arbeitsbescheinigungen zu überprüfen.16
+Art. 1217
 
 III. Schlussbestimmung
 Art. 13
 1 Diese Verordnung tritt am 1. Januar 1953 in Kraft.
-2 Das Eidgenössische Volkswirtschaftsdepartement24 ist mit dem Vollzug beauftragt.
+2 Das Eidgenössische Volkswirtschaftsdepartement18 ist mit dem Vollzug beauftragt.
 
-21
-22
-23
-24
+15
+16
+17
+18
+
+4
 
 Fassung gemäss Ziff. I der V vom 17. März 1980 (AS 1980 280).
 Eingefügt durch Ziff. I der V vom 17. März 1980 (AS 1980 280).
@@ -312,11 +228,3 @@ Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3944).
 Heute: das Eidgenössische Departement des Innern [Art. 1 Ziff. 2 Bst. m der V
 vom 9. Mai 1979 über die Zuweisung der Ämter an die Departemente und der Dienste an
 die Bundeskanzlei – AS 1979 680].
-
-5
-
-836.11
-
-6
-
-Familienzulagen
