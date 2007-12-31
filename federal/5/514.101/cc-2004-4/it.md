@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/4"
 title: "Ordinanza del DDPS del 9 dicembre 2003 sull'equipaggiamento personale dei militari(OEPM-DDPS)"
 short: "OEPer-DDPS"
 lang: "it"
-version: "2007-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/4/20071215/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-4-20071215-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/4/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-4-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’equipaggiamento personale dei militari
 514.101
 
 (OEPM-DDPS)
-del 9 dicembre 2003 (Stato 15 dicembre 2007)
+del 9 dicembre 2003 (Stato 1° gennaio 2008)
 
 Il Dipartimento federale della difesa, della protezione della popolazione
 e dello sport,
@@ -144,33 +144,24 @@ Nuovo testo giusta il n. I dell’O del DDPS del 17 nov. 2006, in vigore dal 1°
 
 Equipaggiamento personale dei militari – O del DDPS
 
-Art. 7
+Art. 79
 
 514.101
 
 Munizione da tasca
 
-1 La munizione da tasca è consegnata unicamente ai militari attivi.
-2 Essa dev’essere restituita:
+1 La munizione da tasca è consegnata, come parte dell’equipaggiamento personale,
 
-a.
+ai militari di corpi di truppa e di formazioni previsti per impieghi di pronto intervento.
+2 Il capo del DDPS emana un’istruzione sulla designazione di tali corpi di truppa e
 
-al momento del passaggio nella riserva;
-
-b.
-
-al momento della riconsegna dell’equipaggiamento;
-
-c.
-
-al momento del ritiro dell’arma personale.
-
+formazioni considerando la situazione in materia di politica di sicurezza.
 Art. 8
 
 Consegna di calzature d’ordinanza prima del servizio
 
 In occasione del reclutamento, ogni recluta riceve un paio di stivali da combattimento affinché possa abituarsi a portarli; tale consegna è iscritta nel libretto di servizio.
-Art. 99
+Art. 910
 
 Idoneità all’impiego delle calzature civili
 
@@ -210,7 +201,9 @@ pacchettaggio.
 speciali.
 
 9
+10
 
+Nuovo testo giusta il n. I dell’O del DDPS del 21 dic. 2007 (RU 2008 69).
 Nuovo testo giusta il n. I dell’O del DDPS del 17 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4795).
 
@@ -229,7 +222,7 @@ a.
 
 dal comandante, con mezzi propri della truppa;
 
-b.10
+b.11
 
 da specialisti della BLEs nell’ambito di una verifica della prontezza
 d’impiego della truppa e dei sistemi.
@@ -240,7 +233,7 @@ o dei responsabili dei sistemi oppure su richiesta del comandante della Grande U
 o della formazione d’addestramento alla BLEs.
 
 Sezione 2: Ispezione delle armi
-Art. 1311
+Art. 1312
 
 Servizio d’istruzione
 
@@ -259,7 +252,7 @@ nel servizio di perfezionamento della truppa.
 
 contemporaneamente come attestazione dell’avvenuto compimento dell’ispezione
 delle armi.
-Art. 14 e 1512
+Art. 14 e 1513
 Art. 16
 
 Armi personali in prestito
@@ -268,9 +261,9 @@ I controlli delle armi personali in prestito possono essere eseguiti unicamente 
 specialisti riconosciuti dalla BLEs e devono imperativamente essere iscritti nel
 registro di controllo delle armi in prestito della BLEs.
 
-10
 11
 12
+13
 
 4
 
@@ -339,9 +332,9 @@ Controllo e competenze
 
 1 I titolari dell’autorizzazione secondo l’articolo 19 sono sottoposti al controllo della
 
-BLEs.13
+BLEs.14
 
-13
+14
 
 Nuovo testo giusta il n. I dell’O del DDPS del 17 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4795).
@@ -362,7 +355,7 @@ tenuto un controllo delle riparazioni eseguite alle armi da fuoco
 d’ordinanza nonché delle armi in deposito. Le armi da riparare o in deposito devono essere assicurate dal titolare dell’autorizzazione contro i danni derivanti dagli
 incendi.
 
-4 ...14
+4 ...15
 
 Sezione 3: Riparazione di calzature militari
 Art. 22
@@ -405,7 +398,7 @@ Revoca dell’autorizzazione
 
 La BLEs può revocare l’autorizzazione in caso di esecuzione lacunosa delle riparazioni o in caso di mancata osservanza degli accordi contrattuali.
 
-14
+15
 
 6
 
@@ -443,7 +436,7 @@ Deposito e controllo
 
 dev’essere depositato presso un punto di ristabilimento
 
-stabilito dalla BLEs.15
+stabilito dalla BLEs.16
 2 Dev’essere tenuto un controllo degli oggetti d’equipaggiamento depositati.
 
 Art. 28
@@ -452,8 +445,8 @@ Annunci
 
 1 Il comando di circondario competente comunica alla BLEs i depositi che autorizza
 
-o revoca.16
-2 La BLEs comunica al comando di circondario competente:17
+o revoca.17
+2 La BLEs comunica al comando di circondario competente:18
 
 a.
 
@@ -470,9 +463,9 @@ Continuazione di un deposito
 Se i depositanti cambiano domicilio, il comando di circondario competente per il
 loro luogo di domicilio fa verificare se sussistono ancora le condizioni per il deposito.
 
-15
 16
 17
+18
 
 Nuovo testo giusta il n. I dell’O del DDPS del 17 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4795).
@@ -499,7 +492,7 @@ Domicilio all’estero
 1 I militari che abitano all’estero in prossimità del confine svizzero e non fruiscono
 
 di un congedo per l’estero, depositano il loro equipaggiamento presso un punto di
-ristabilimento stabilito dalla BLEs.18
+ristabilimento stabilito dalla BLEs.19
 2 I militari abitanti in una località estera vicina al confine svizzero che lavorano in
 un’azienda federale e restano assoggettati agli obblighi militari, possono depositare
 gratuitamente il loro armamento personale al posto di dogana o di frontiera svizzero
@@ -512,7 +505,7 @@ Cambio e sostituzione
 Gli oggetti d’equipaggiamento mancanti o in cattivo stato sono cambiati o sostituiti
 al momento del deposito.
 
-Sezione 2:19 Ritiro dell’equipaggiamento depositato
+Sezione 2:20 Ritiro dell’equipaggiamento depositato
 Art. 33
 
 Soppressione del deposito
@@ -527,8 +520,8 @@ Al più tardi otto giorni prima dell’inizio del servizio militare, i depositan
 ritirare il proprio equipaggiamento dal punto di ristabilimento o farselo spedire a
 proprie spese.
 
-18
 19
+20
 
 8
 
@@ -550,7 +543,7 @@ Ritiro cautelativo dell’arma personale
 
 dell’ordinanza del 5 dicembre 2003 sull’equipaggiamento personale dei militari), la
 BLEs rileva l’identità della persona che consegna l’arma e si fa confermare per
-scritto i motivi del ritiro dell’arma.20
+scritto i motivi del ritiro dell’arma.21
 2 Il comando di circondario informa sul ritiro:
 
 a.
@@ -575,7 +568,7 @@ Ritiro dell’equipaggiamento in caso di trascuratezza o abuso
 2 La
 
 BLEs fa verificare, almeno ogni tre anni, dal comando di circondario
-competente se le condizioni per il ritiro sono ancora valide.21
+competente se le condizioni per il ritiro sono ancora valide.22
 
 3 Le disposizioni concernenti gli annunci (art. 28) sono applicabili per analogia.
 
@@ -591,15 +584,15 @@ necessari.
 2 Le
 
 pertinenti domande devono essere indirizzate alla BLEs unitamente
-all’attestazione di membro attivo.22
+all’attestazione di membro attivo.23
 
 3 Per l’ottenimento di armi in prestito sono applicabili le disposizioni dell’ordinanza
-del DDPS del 11 dicembre 200323 sul tiro fuori del servizio.
+del DDPS del 11 dicembre 200324 sul tiro fuori del servizio.
 
-20
 21
 22
 23
+24
 
 Nuovo testo giusta il n. I dell’O del DDPS del 17 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4795).
@@ -687,7 +680,7 @@ Art. 43
 
 Principio
 
-1 Sono tenuti a riconsegnare l’equipaggiamento i militari:24
+1 Sono tenuti a riconsegnare l’equipaggiamento i militari:25
 
 a.
 
@@ -705,12 +698,12 @@ dichiarati inabili al servizio;
 d.
 
 esclusi dal servizio militare in virtù degli articoli 21–24 della legge militare
-del 3 febbraio 1995 o dell’articolo 3725 del Codice penale militare del
-13 giugno 192726;
+del 3 febbraio 1995 o dell’articolo 3726 del Codice penale militare del
+13 giugno 192727;
 
 e.
 
-esclusi dall’esercito in virtù degli articoli 12, 3627 o 81 numero 2 del Codice
+esclusi dall’esercito in virtù degli articoli 12, 3628 o 81 numero 2 del Codice
 penale militare del 13 giugno 1927;
 
 f.
@@ -725,7 +718,7 @@ che, al momento del proscioglimento dall’obbligo di prestare servizio militare
 3 Il
 
 comando di circondario competente provvede al disbrigo delle formalità
-amministrative per la riconsegna dell’equipaggiamento personale. L’equipaggiamento è ritirato dalla BLEs.28
+amministrative per la riconsegna dell’equipaggiamento personale. L’equipaggiamento è ritirato dalla BLEs.29
 
 Art. 44
 
@@ -748,14 +741,14 @@ possono essere comperati gli oggetti d’equipaggiamento acquistabili.
 
 2 L’invito a riconsegnare l’equipaggiamento è emanato dal comando di circondario
 
-competente.29
+competente.30
 
-24
 25
 26
 27
 28
 29
+30
 
 Nuovo testo giusta il n. I dell’O del DDPS del 17 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4795).
@@ -770,14 +763,14 @@ Nuovo testo giusta il n. I dell’O del DDPS del 17 nov. 2006, in vigore dal 1°
 11
 
 514.101
-Art. 4530
+Art. 4531
 
 Equipaggiamento
 
 Impedimento
 
 Il comando di circondario competente decide in merito alle domande di dispensa.
-Art. 4631
+Art. 4632
 Art. 47
 
 Cessione in proprietà
@@ -794,13 +787,13 @@ la tuta mimetica e la tenuta termica;
 
 c.
 
-...32
+...33
 
 d.
 
 la munizione da tasca;
 
-e.33 il fucile d’assalto e la pistola, se non sono soddisfatte le condizioni di cui
+e.34 il fucile d’assalto e la pistola, se non sono soddisfatte le condizioni di cui
 agli articoli 11 e 12 dell’ordinanza del 5 dicembre 2003 sull’equipaggiamento personale dei militari.
 2 Riceve soltanto una parte degli oggetti d’equipaggiamento chi, al momento deter-
 
@@ -827,18 +820,18 @@ militari non ricevono in proprietà, né possono acquistare alcun oggetto
 d’equipaggiamento se:
 a.
 
-30
 31
 32
 33
 34
 35
+36
 
 12
 
 sono stati esclusi dal servizio militare in virtù degli articoli 21–24 della
-legge militare del 3 febbraio 1995 o dell’articolo 3734 del Codice penale
-militare del 13 giugno 192735;
+legge militare del 3 febbraio 1995 o dell’articolo 3735 del Codice penale
+militare del 13 giugno 192736;
 
 Nuovo testo giusta il n. I dell’O del DDPS del 17 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4795).
@@ -855,7 +848,7 @@ b.
 
 514.101
 
-sono stati esclusi dall’esercito in virtù degli articoli 12, 3636 o 81 numero 2
+sono stati esclusi dall’esercito in virtù degli articoli 12, 3637 o 81 numero 2
 del Codice penale militare del 13 giugno 1927.
 
 2 Chi è stato dichiarato inabile al servizio giusta i numeri NM IV (R) o NM 2460–
@@ -875,7 +868,7 @@ Art. 51
 
 Diritto previgente: abrogazione
 
-L’ordinanza del DDPS del 31 ottobre 199537 sull’equipaggiamento personale
+L’ordinanza del DDPS del 31 ottobre 199538 sull’equipaggiamento personale
 (OEper-DDPS) è abrogata.
 Art. 52
 
@@ -883,8 +876,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-36
 37
+38
 
 Vedi ora gli art. 48 e 49.
 [RU 1996 414, 2001 3335]
