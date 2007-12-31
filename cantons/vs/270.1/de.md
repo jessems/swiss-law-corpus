@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "270.1"
 title: "Einführungsgesetz zur Schweizerischen Zivilprozessordnung"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/93736/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/93738/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18627"
 format: "pdf"
 ---
@@ -2494,7 +2494,7 @@ durch das Gesetz über die Gerichtsbehörden geregelt.
 
 6. Kapitel: Kosten, Entschädigung, Sicherheitsleistungen
 1. Kosten und Entschädigung
-Art. 252 Grundsatz der Kostenverteilung
+Art. 2525 Grundsatz der Kostenverteilung
 1
 Die Kosten werden in der Regel der unterliegenden Partei auferlegt. Obsiegt
 keine Partei vollständig, werden sie verhältnismässig verteilt.
@@ -2502,6 +2502,9 @@ keine Partei vollständig, werden sie verhältnismässig verteilt.
 Von dieser Regel kann insbesondere dann abgewichen werden, wenn die
 unterliegende Partei sich in guten Treuen zur Prozessführung veranlasst sah
 oder wenn dem Kläger die genaue Bezifferung seines Anspruches nicht zumutbar war und seine Klage grundsätzlich gutgeheissen wurde.
+3
+Den Behörden des Bundes, des Kantons oder der Gemeinden, die in ihrem
+amtlichen Wirkungskreis handeln, ohne dass es ihr Vermögensinteresse betrifft, werden keine Kosten auferlegt.
 Art. 253 Streitgenossen
 1
 Bei Streitgenossenschaft bestimmt der Richter den jedem Streitgenossen
@@ -2529,12 +2532,12 @@ Vereinbarungen der Parteien über die Tragung der Kosten sind im Falle der
 unentgeltlichen Rechtspflege für den Richter nicht verbindlich.
 Art. 257 Kosten bei Eintritt in den Prozess
 Der Erwerber des Streitgegenstandes, welcher in den Prozess eintritt, der Intervenient, der Beklagte oder Litisdenunziat, welcher die Fortsetzung des Prozesses übernimmt, und die ursprünglich betroffene Partei haften der Gegenpartei solidarisch für alle Kosten bis zum Endentscheid.
-Art. 258 Kostenvorschuss
-1
-Zum Prozessbeginn bestimmt der Richter für jede Prozesshandlung die Höhe
 
 270.1
-- 54 des Kostenvorschusses aufgrund des Streitwertes und nach der Bedeutung der
+- 54 Art. 2585 Kostenvorschuss
+1
+Zum Prozessbeginn bestimmt der Richter für jede Prozesshandlung die Höhe
+des Kostenvorschusses aufgrund des Streitwertes und nach der Bedeutung der
 Sache.
 2
 Der Richter kann die ratenweise Bezahlung bewilligen. Diese muss in der
@@ -2543,6 +2546,9 @@ Die letzte Zahlung hat spätestens vor der letzten Untersuchungshandlung zu
 erfolgen.
 3
 In der Folge können die Vorschüsse erhöht oder verringert werden.
+4
+Den Behörden des Bundes, des Kantons oder der Gemeinden, die in ihrem
+amtlichen Wirkungskreis handeln, ohne dass es ihr Vermögensinteresse betrifft, wird kein Kostenvorschuss auferlegt.
 Art. 259 Folgen bei Nichtleistung des Vorschusses
 1
 Leistet der Kläger oder Beklagte den verlangten Kostenvorschuss bei der
@@ -2574,15 +2580,20 @@ Tarif der Kosten und Entschädigungen vorgesehenen Bedingungen, mit Nichtigkeits
 Art. 262 Pflicht zur Sicherheitsleistung
 1
 Jeder Kläger hat, sofern dies verlangt wird, für die Kosten und Entschädigungen des Prozesses genügende Sicherheiten zu leisten.
-2
+
+270.1
+- 55 2
+
 Wenn der Beklagte Widerkläger ist, muss er auf Verlangen ebenfalls genügende Sicherheiten leisten.
-Art. 263 Ausnahmen
+Art. 2635 Ausnahmen
+1
 Die Kostensicherung kann nicht verlangt werden:
 a) bei Klagen betreffend den Personenstand;
 b) bei Unterhaltsklagen;
-
-270.1
-- 55 c) bei Gewährung des unentgeltlichen Rechtsbeistandes.
+c) bei Gewährung des unentgeltlichen Rechtsbeistandes.
+2
+Im Weiteren darf von den Behörden des Bundes, der Kantone oder der Gemeinden, die in ihrem amtlichen Wirkungskreis handeln, ohne dass es ihr
+Vermögensinteresse betrifft, keine Kostensicherheit verlangt werden.
 Art. 264 Verfahren
 1
 Die Sicherheitsleistung kann auf Antrag in jedem Stadium des Verfahrens
@@ -2624,6 +2635,9 @@ entschieden.
 2
 Der Zwischenentscheid kann mit Nichtigkeitsklage angefochten werden.
 
+270.1
+- 56 -
+
 7. Kapitel: Klageanerkennung, Klageabstand, Vergleich,
 Klagerückzug
 Art. 268 Wirkungen
@@ -2634,9 +2648,7 @@ Abschreibungsentscheid und befindet, wenn nötig, über die Kosten.
 Bei aussergerichtlichem Vergleich, Klagerückzug und bei Gegenstandslosigkeit erfolgt die Erledigung des Prozesses durch den Abschreibungsbeschluss.
 3
 Der Klagerückzug bewirkt nur dann nicht die Rechtskraft des Urteils:
-
-270.1
-- 56 a) wenn die Gegenpartei damit einverstanden ist;
+a) wenn die Gegenpartei damit einverstanden ist;
 b) wenn er erfolgt, um die Einleitung bei einer aufgrund einer zwingenden
 Gesetzesvorschrift unzuständigen Behörde zu korrigieren.
 Art. 269 Kosten
@@ -2665,6 +2677,9 @@ Vollstreckbar sind rechtskräftige Urteile und Entscheide sowie Schiedssprüche.
 Vorbehalten bleiben besondere Anordnungen über die vorläufige Einstellung
 der Vollstreckung.
 
+270.1
+- 57 -
+
 2. Zuständigkeiten
 Art. 272 Urteile schweizerischer Gerichte
 1
@@ -2678,10 +2693,7 @@ Art. 273 Entscheide interner Schiedsgerichte
 1
 Die durch ein internes Schiedsgericht angeordneten vorsorglichen Massnahmen werden durch den Bezirksrichter vollstreckt.
 2
-Der Artikel 272 ist analog anwendbar auf die Anerkennung und die Vollstre-
-
-270.1
-- 57 ckung von Entscheiden der internen Schiedsgerichte.
+Der Artikel 272 ist analog anwendbar auf die Anerkennung und die Vollstreckung von Entscheiden der internen Schiedsgerichte.
 Art. 274 Ausländische Urteile oder schiedsgerichtliche Entscheide
 Die für die Anerkennung und Vollstreckung eines ausländischen Urteils oder
 schiedsgerichtlichen Entscheids zuständige Behörde ist der Bezirksrichter des
@@ -2703,9 +2715,8 @@ die
 Bestimmungen
 der
 kantonalen
-c) die
-Ausführungsgesetze;
-speziellen Fälle der Artikel 276 bis 281.
+c) Ausführungsgesetze;
+die speziellen Fälle der Artikel 276 bis 281.
 Art. 276 Mit einer Bedingung verknüpfter Entscheid
 1
 Macht der Entscheid die Pflichten der Parteien von einer Bedingung abhängig, wird gleichzeitig entschieden, ob auch diese Voraussetzung der Vollstreckung erfüllt ist.
@@ -2713,8 +2724,14 @@ Macht der Entscheid die Pflichten der Parteien von einer Bedingung abhängig, wi
 Über die Einsprache eines Dritten, der behauptet, die Vollstreckung verletze
 seine Rechte, wird im summarischen Verfahren entschieden. Der Richter kann
 die vorläufige Einstellung der Vollstreckung anordnen.
-Art. 277 Vollstreckungsmittel - Ordnungsbusse
+
+270.1
+- 58 Art. 277
+
+Vollstreckungsmittel - Ordnungsbusse
+
 1
+
 Eine Partei kann unter Androhung einer Ordnungsbusse bis höchstens
 100 000 Franken oder einer Bestrafung wegen Ungehorsams gemäss Artikel
 292 StGB zur Erfüllung ihrer Pflichten angehalten werden.
@@ -2730,9 +2747,7 @@ des Pflichtigen ermächtigen;
 b) die Anwendung von Zwang gegen den Pflichtigen oder gegen Sachen anordnen, die sich in seinem Besitz befinden.
 2
 Der Richter kann für Ersatzvornahmen oder für die Anwendung von Gewalt
-
-270.1
-- 58 die Polizei beanspruchen.
+die Polizei beanspruchen.
 Art. 279 Zwangsvollzug: besondere Fälle
 1
 Ist der Beklagte zur Abgabe einer Willenserklärung verpflichtet, wird im
@@ -2746,7 +2761,10 @@ bezeichnet der Richter von Amtes wegen oder auf Antrag einer Partei einen
 oder mehrere Sachverständige, unter deren Leitung im Beisein der Parteien
 und des Richters die Vollstreckung gemäss Inhalt des Urteils vorgenommen
 wird.
-Art. 280 Umwandlung in Schadensersatz
+Art. 280
+
+Umwandlung in Schadensersatz
+
 Führen weder Strafandrohung noch Ersatzvornahme oder Zwang zur Erfüllung der Pflicht, kann der Kläger einen Schadenersatz wegen Nichterfüllung
 verlangen.
 Art. 281 Kosten
@@ -2759,6 +2777,9 @@ des Richters, beauftragten Dritten herrühren, gehen zu Lasten des widerspenstig
 3
 Der Richter kann ebenfalls den Beklagten zur Leistung von Sicherheiten
 verurteilen.
+
+270.1
+- 59 -
 
 2. Kapitel: Summarisches Verfahren
 Art. 282 Anwendungsbereich und anwendbares Recht
@@ -2778,9 +2799,7 @@ Gesetze nicht etwas anderes vorsehen.
 Art. 283 Einleitung des Verfahrens
 1
 Die Klage wird beim Richter schriftlich oder in dringenden Fällen ausnahmsweise mündlich rechtshängig gemacht. Das mündliche Begehren hat
-
-270.1
-- 59 der Richter unverzüglich zu Protokoll zu nehmen und unterzeichnen zu lassen.
+der Richter unverzüglich zu Protokoll zu nehmen und unterzeichnen zu lassen.
 2
 Die Klage ist summarisch in tatsächlicher und rechtlicher Hinsicht zu begründen und muss klare Begehren enthalten. Sie nennt die vorgeschlagenen
 Beweismittel. Der Klage sind die Zeugenfragen beizulegen sowie alle anderen
@@ -2807,7 +2826,10 @@ Der Richter, welcher eine Frist ansetzt, droht gleichzeitig die Folgen bei
 Nichtbeachtung an.
 Art. 286 Folgen des Nichterscheinens
 1
-Bleibt der Kläger der Verhandlung fern, wird auf Grund der Akten entschieden. Die Sachdarstellung des Beklagten wird als richtig vermutet, soweit deren Unrichtigkeit nicht aus den Akten ersichtlich ist.
+Bleibt der Kläger der Verhandlung fern, wird auf Grund der Akten entschieden. Die Sachdarstellung des Beklagten wird als richtig vermutet, soweit de-
+
+270.1
+- 60 ren Unrichtigkeit nicht aus den Akten ersichtlich ist.
 2
 Bleibt der Beklagte ohne genügende Entschuldigung fern oder beantwortet er
 das Begehren nicht, wird die Sachdarstellung des Klägers als richtig vermutet,
@@ -2827,10 +2849,7 @@ Urkunden, schriftlichen Auskünften, Augenscheinen und Beweisaussagen der
 Parteien. Soweit als möglich erfolgt die Beweiserhebung während der laufenden Sitzung. Soweit es die Natur und die Bedeutung des Entscheids zwingend
 verlangen und daraus keine erhebliche Verzögerung eintritt, kann der Richter
 andere Beweismittel anordnen oder berücksichtigen.
-
-270.1
-- 60 2
-
+2
 Wenn der Richter endgültig über einen Anspruch entscheidet, muss der Entscheid nach Abschluss eines vollständigen Beweisverfahrens getroffen werden.
 Art. 288 Entscheid oder Urteil
 Der Entscheid oder das Urteil muss die in Artikel 213 aufgezählten Elemente
@@ -2850,7 +2869,10 @@ notwendigen Ausmass abändern.
 Art. 291 Sicherstellung
 1
 Vorsorgliche Massnahmen, die dem Beklagten einen Schaden zufügen können, werden auf dessen Begehren von der Leistung einer angemessenen Sicherheit abhängig gemacht.
-2
+
+270.1
+- 61 2
+
 Der Richter kann von einer vorsorglichen Massnahme absehen oder die bereits getroffene Verfügung aufheben, wenn der Beklagte genügende Sicherheit
 leistet.
 Art. 2924 Zuständigkeit
@@ -2869,9 +2891,7 @@ Vorsorgliche Massnahmen können aufgehoben oder geändert werden, wenn
 sie sich nachträglich als ungerechtfertigt erweisen oder wenn sich die Umstände geändert haben.
 2
 Ist nach dem Erlass der vorsorglichen Massnahme eine gerichtliche Klage
-
-270.1
-- 61 nötig, wird dem Gesuchsteller eine Frist zur Einleitung des Verfahrens angesetzt mit der Androhung, dass sonst die Massnahme dahinfällt.
+nötig, wird dem Gesuchsteller eine Frist zur Einleitung des Verfahrens angesetzt mit der Androhung, dass sonst die Massnahme dahinfällt.
 Art. 294 Rechtsmittel
 Entscheide über vorsorgliche Massnahmen sind mit Nichtigkeitsklage anfechtbar.
 Art. 295 Vollstreckung
@@ -2891,6 +2911,9 @@ Der Schadenersatz verjährt in einem Jahr ab Rechtskraft des Entscheids über
 den der Massnahme zugrundeliegenden Anspruch bzw. ab unbenutztem Ablauf der dafür angesetzten Klagefrist.
 3
 Wurde Sicherheit geleistet, setzt der Richter für die Einleitung der Schadenersatzklage eine Frist an, mit der Androhung, dass sonst die Sicherheit freigegeben werde.
+
+270.1
+- 62 -
 
 4. Kapitel: Verfahren bei Zwischenstreitigkeiten
 Art. 297 Vorgehen
@@ -2913,9 +2936,7 @@ Ungereimtheiten, die ohne jeglichen Einfluss auf das Urteil sind, oder welche ei
 Gegenstand eines Zwischenstreites bilden.
 2
 Alle Zwischenfragen sind ab Kenntnis der Tatsachen, welche hierzu Anlass
-
-270.1
-- 62 geben, unter Verfallstrafe innert 10 Tagen vorzubringen.
+geben, unter Verfallstrafe innert 10 Tagen vorzubringen.
 
 5. Kapitel: Beschleunigtes Verfahren
 Art. 3003 Anwendungsbereich
@@ -2941,7 +2962,10 @@ Das Verfahren wird durch eine Denkschrift eingeleitet, die den Sachverhalt
 enthält, die genaue Angabe der Rechtsgrundsätze, auf die sich die Klage
 stützt, sowie die Aufzählung aller Beweismittel und die Rechtsbegehren.
 2
-Die Denkschrift wird in so vielen Exemplaren hinterlegt als Parteien vorhanden sind, soweit sie nicht ge meinsam vertreten sind. Dasselbe gilt für die Fragen an die Zeugen und Sachverständigen.
+Die Denkschrift wird in so vielen Exemplaren hinterlegt als Parteien vorhanden sind, soweit sie nicht ge meinsam vertreten sind. Dasselbe gilt für die Fra-
+
+270.1
+- 63 gen an die Zeugen und Sachverständigen.
 3
 Der Denkschrift sind mit numeriertem Bordereau die sich im Besitz des Klägers befindlichen Akten oder jene, die er beschaffen kann, beizulegen.
 Art. 302 Verfahrensfristen
@@ -2958,9 +2982,7 @@ Nach Abschluss der Beweiserhebung schliesst der Richter die Untersuchung
 ab und gewährt eine Frist von 30 Tagen zur Hinterlegung der Schlussdenkschriften oder lädt die Parteien zur in derselben Frist angesetzten Schlussverhandlung vor. Nach vorheriger Bekanntgabe kann der Richter die Parteien
 unmittelbar nach der letzten Beweisabnahmesitzung zur Schlussverhandlung
 vorladen.
-
-270.1
-- 63 Art. 303 Klageantwort und Widerklage
+Art. 303 Klageantwort und Widerklage
 1
 Mit der Zustellung der Klagedenkschrift macht der Richter den Beklagten
 darauf aufmerksam, dass alle Verfahrenseinreden, inbegriffen jene betreffend
@@ -2986,7 +3008,10 @@ Sitzung hinterlegt werden;
 b) Die Herausgabe von Gerichts- oder Verwaltungsakten oder anderer Akten,
 welche sich im Besitze Dritter befinden, muss während der Sitzung verlangt werden;
 c) Zeugen- oder Sachverständigenvorschläge müssen während laufender Sitzung gemacht und die Fragen bei dieser Gelegenheit durch den Gesuchsteller und innert 10 Tagen durch die Gegenpartei abgegeben werden.
-4
+
+270.1
+- 64 4
+
 Das Recht der Parteien, Beweismittel vorzuschlagen, ist nach der Vorverhandlung verwirkt. Vorbehalten bleibt die Intervention des Richters von Amtes wegen.
 Art. 305 Säumnis
 1
@@ -3005,9 +3030,7 @@ die Gerichtsgebühren oder die Sicherheitsleistung für die Parteientschädigung
 Kostenfolge.
 Art. 307 Vorbereitung des Urteils
 Nach Abschluss der Untersuchung und ohne Einsprache gewährt der Richter
-
-270.1
-- 64 den Parteien unter Verfallstrafe eine Frist von höchstens 30 Tagen zur Hinterlegung einer Schlussdenkschrift. Diese Denkschriften werden gleichzeitig
+den Parteien unter Verfallstrafe eine Frist von höchstens 30 Tagen zur Hinterlegung einer Schlussdenkschrift. Diese Denkschriften werden gleichzeitig
 nach Ablauf der Frist zugestellt.
 Art. 308 Rekursfrist
 Im beschleunigten Verfahren beträgt die Rekursfrist zur Einreichung der Berufung oder der Nichtigkeitsklage 30 Tage.
@@ -3022,9 +3045,14 @@ nach Zustellung der Berufungsschrift einzureichen ist.
 
 6. Kapitel: Vereinfachtes Verfahren bei Ehescheidung
 und Trennung
-Art. 3101 Grundsatz
+Art. 3101
+
+Grundsatz
+
 Aufgehoben.
-Art. 3111 Verfahren
+
+270.1
+- 65 Art. 3111 Verfahren
 Aufgehoben.
 Art. 3121 Urteil
 Aufgehoben.
@@ -3042,9 +3070,7 @@ Absatz 2, 180 Absatz 3, 191 Absatz 2, 193 Absatz 1 und 2 des Bundesgesetzes übe
 Der Bezirksrichter ist die zuständige Behörde im Sinne der Artikel 184 Absatz 2 und 185 des Bundesgesetzes über das Internationale Privatrecht.
 3
 Die Schiedsgerichtskammer des Kantonsgerichts (Schiedsgerichtskammer)
-
-270.1
-- 65 befindet in allen Fällen, die nicht in der Kompetenz des Präsidenten liegen;
+befindet in allen Fällen, die nicht in der Kompetenz des Präsidenten liegen;
 dieser fällt allein die Entscheide, welche in Artikel 3 lit. a, c, e und g des Konkordates vorgesehen sind.
 Art. 315 Vorsorgliche Massnahmen
 Die vorsorglichen Massnahmen gemäss Artikel 26 Absatz 1 des Konkordates
@@ -3061,6 +3087,9 @@ Zivilsachen der Bezirksrichter zuständig, welcher die vorliegende Prozessordnun
 Vorbehalten bleiben:
 a) auf interkantonaler Ebene das Konkordat über die Rechtshilfe in Zivilsachen;
 b) auf internationaler Ebene Artikel 11 des Bundesgesetzes über das Internationale Privatrecht und die Bestimmungen internationaler Vereinbarungen.
+
+270.1
+- 66 -
 
 4. Titel: Schluss- und Übergangsbestimmungen
 Art. 317 Übergangsbestimmungen
@@ -3084,9 +3113,7 @@ Die Bestimmungen der Zivilprozessordnung betreffend den Beweis (Art.
 Art. 79a
 (neuer Wortlaut)
 Gesetzlich oder richterlich bestimmte Fristen stehen still:
-
-270.1
-- 66 a) vom siebten Tage vor Ostern bis und mit dem siebten Tage nach Ostern;
+a) vom siebten Tage vor Ostern bis und mit dem siebten Tage nach Ostern;
 b) vom 15. Juli bis und mit dem 15. August;
 c) vom 18. Dezember bis und mit dem 5. Januar.
 3. Das Einführungsgesetz vom 20. Juni 1996 zum Bundesgesetz über Schuldbetreibung und Konkurs vom 11. April 1889, abgeändert am 16. Dezember
@@ -3106,7 +3133,9 @@ c) Der Artikel 33 neu hat folgenden Wortlaut:
 Unter Vorbehalt gegenteiliger Bestimmungen des SchKG wird das summarische Verfahren durch die Zivilprozessordnung geregelt.
 4. Das Gesetz vom 29. Januar 1988 über den Anwaltsberuf und den gerichtlichen und administrativen Rechtsbeistand wird durch einen neuen Artikel
 18bis wie folgt ergänzt:
-Art. 18bis
+
+270.1
+- 67 Art. 18bis
 (neu)
 f) zwingender Verzicht auf das Mandat
 1
@@ -3128,9 +3157,7 @@ Art. 32c Abs. 2 (neuer Wortlaut)
 Die Berufungsfrist beträgt 30 Tage. Das Kantonsgericht entscheidet ohne
 Verhandlung nachdem es der beklagten Partei eine Frist zur Stellungnahme gewährt hat. Es stellt sein begründetes Urteil innert 3 Monaten seit
 Hinterlegung der Beschwerdeschrift zu.
-
-270.1
-- 67 Art. 319 Widerruf früherer Gesetze und Bestimmungen
+Art. 319 Widerruf früherer Gesetze und Bestimmungen
 Alle diesem Gesetz widersprechenden Bestimmungen sind aufgehoben, insbesondere:
 1. Die Zivilprozessordnung vom 22. November 1919;
 2. Das Gesetz vom 13. November 1923 betreffend die Zuständigkeit des
@@ -3150,7 +3177,9 @@ Pacht;
 8. Das Dekret vom 18. Mai 1992 betreffend das Verfahren für Streitigkeiten
 wegen unlauterem Wettbewerb;
 9. Das Dekret vom 9. November 1987 über das Konsumentenschutzverfahren;
-10. Die Artikel 24 und 34 der Verordnung betreffend die allgemeinen Bestimmungen zum Landwirtschaftsgesetz vom 2. Oktober 1996.
+
+270.1
+- 68 10.Die Artikel 24 und 34 der Verordnung betreffend die allgemeinen Bestimmungen zum Landwirtschaftsgesetz vom 2. Oktober 1996.
 Art. 320 Inkrafttreten
 1
 Das vorliegende Gesetz unterliegt dem fakultativen Referendum.
@@ -3161,9 +3190,7 @@ So angenommen in zweiter Lesung im Grossen Rat zu Sitten, am 24. März
 1998.
 Der Präsident des Grossen Rates: Daniel Perruchoud
 Die Sekretäre: Hans-Peter Constantin, Grégoire Dayer
-
-270.1
-- 68 Titel und Änderungen
+Titel und Änderungen
 
 Publikation
 
@@ -3180,12 +3207,16 @@ GS/VS 1999, 47
 GS/VS 2002, 2
 3
 Änderung vom 11. Oktober 2006: n.: Art. 21bis;
-n.W.: Art . 15, 21, 22, 23, 228, 231, 289, 300
+n.W.: Art. 15, 21, 22, 23, 228, 231, 289, 300
 Abl. Nr. 43/2006
 4
 Änderung vom 9. November 2006: n.: Art. 227bis;
 n.W.: Art. 23, 30, 140, 171, 206, 241, 292
 Abl. Nr. 48/2006
+5
+Änderung vom 14. September 2006: n.W.: Art. 252,
+258, 263
+Abl. Nr.38/2006
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
 In Kraft
@@ -3195,3 +3226,4 @@ In Kraft
 1.6.2002
 1.1.2007
 1.7.2007
+1.1.2008
