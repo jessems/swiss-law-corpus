@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.159.11"
 title: "Steuerverordnung Nr. 11 - Zahlungserleichterungen, Erlass und Abschreibungen"
 lang: "de"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/79520/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/79521/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16031"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Steuerverordnung Nr. 11
 
 Zahlungserleichterungen, Erlass und
 Abschreibungen
-RRB vom 13. Mai 1986
+RRB vom 13. Mai 1986 (Stand 1. Januar 2008)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf §§ 118 Absatz 2, 181, 182, 216 Absatz 2, 245 und 264 Absatz 2
@@ -70,11 +70,8 @@ Erlass von rechtskräftigen direkten Staatssteuern, sowie Nebensteuern,
 1
 Zinsen und Bussen gewährt das Finanz-Departement. )
 2
-Die Veranlagungs- und die Einsprachebehörden sowie das kantonale
-Steuergericht können direkte Staatssteuern mit Verbindlichkeit für die
-Gemeindesteuern sowie Nebensteuern und Bussen im Veranlagungs-,
 2
-Einsprache- und Rekursverfahren erlassen. )
+... )
 § 6.
 2. Gesuch
 Das Erlassgesuch ist schriftlich mit einem begründeten Antrag einzureichen. Beweismittel sind beizulegen oder zu bezeichnen.
@@ -114,6 +111,10 @@ Gesuchsteller, sondern seinen Gläubigern zugute käme.
 3
 Rechtskräftige Veranlagungen können im Erlassverfahren nicht geändert
 werden.
+4
+Haften Dritte für Steuerschulden, kann Erlass nur ausgesprochen werden,
+wenn Erlassgründe sowohl für den Steuerpflichtigen als auch für den
+Haftenden vorliegen.
 
 ________________
 1
@@ -129,17 +130,13 @@ ________________
 2
 
 § 5 Abs. 1 Fassung vom 26. Oktober 1999.
-§ 5 Abs. 2 Fassung vom 26. Oktober 1999.
+§ 5 Absatz 2 aufgehoben am 29. Oktober 2007.
 § 8 Abs. 1 Satz 2 eingefügt am 26. Oktober 1999.
 § 9 Abs. 1 Fassung vom 26. Oktober 1999.
 
 614.159.11
-4
-
-Haften Dritte für Steuerschulden, kann Erlass nur ausgesprochen werden,
-wenn Erlassgründe sowohl für den Steuerpflichtigen als auch für den
-Haftenden vorliegen.
 5
+
 Beim Erlass von Nachsteuern und Bussen ist besondere Zurückhaltung
 1
 geboten .
@@ -240,4 +237,5 @@ ________________
 SR 281.1.
 § 13 Abs. 4 Fassung vom 26. Oktober 1999.
 Inkrafttreten der Änderungen vom
-- 26. Oktober 1999 am 1. Januar 2000.
+- 26. Oktober 1999 am 1. Januar 2000;
+- 29. Oktober 2007 am 1. Januar 2008.
