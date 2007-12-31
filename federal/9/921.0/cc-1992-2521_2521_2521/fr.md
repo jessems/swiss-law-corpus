@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/2521_2521_2521"
 title: "Loi fédérale du 4 octobre 1991 sur les forêts (Loi sur les forêts, LFo)"
 short: "LFo"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2521_2521_2521/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2521_2521_2521-20070101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2521_2521_2521/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2521_2521_2521-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 

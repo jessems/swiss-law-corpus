@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/2521_2521_2521"
 title: "Bundesgesetz vom 4. Oktober 1991 über den Wald (Waldgesetz, WaG)"
 short: "WaG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2521_2521_2521/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2521_2521_2521-20070101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2521_2521_2521/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2521_2521_2521-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -40,7 +40,7 @@ den Wald als naturnahe Lebensgemeinschaft schützen;
 
 c.
 
-dafür sorgen, dass der Wald seine Funktionen, namentlich seine Schutz,
+dafür sorgen, dass der Wald seine Funktionen, namentlich seine Schutz-,
 Wohlfahrts- und Nutzfunktion (Waldfunktionen) erfüllen kann;
 
 d.
