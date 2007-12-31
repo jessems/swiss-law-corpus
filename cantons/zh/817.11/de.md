@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "817.11"
 title: "Verfügung über die Gebühren des Kantonalen Laboratoriums"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/123913/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/123916/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22281"
 format: "pdf"
 ---
@@ -22,10 +22,10 @@ I. Für die Untersuchungen und Kontrollen von Lebensmitteln
 und Gebrauchsgegenständen im Kantonalen Laboratorium und die
 von dieser Behörde getroffenen Massnahmen und sonstigen Anordnungen werden Gebühren im bundesrechtlich zulässigen Rahmen
 erhoben.
-II. Für Tätigkeiten wie insbesondere Laboruntersuchungen und
+II. 1 Für Tätigkeiten wie insbesondere Laboruntersuchungen und
 Inspektionen findet der Gebührentarif für die amtliche Lebensmittelkontrolle des Verbandes der Kantonschemiker der Schweiz, Version
 340-94, Anwendung.
-Der Aufwandpunktwert beträgt Fr. 2.10.4
+2 Der Aufwandpunktwert beträgt Fr. 2.20.4
 III. Der Tarif kann beim Kantonalen Laboratorium eingesehen
 oder gegen Gebühr bezogen werden.
 IV. Diese Verfügung tritt am 1. Juli 1995 in Kraft. Sie tritt an die
@@ -36,10 +36,10 @@ V. Veröffentlichung in der Gesetzessammlung.
 
 OS 53, 218.
 SR 817.0.
-3 SR 817.51.
-4 Fassung gemäss Vfg. vom 25. Oktober 2004 (OS 59, 311). In Kraft seit 1. Januar 2005.
+3 SR 817.51; aufgehoben. Heute: Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. November 2005 (SR 817.02).
+4 Fassung gemäss Vfg. vom 15. Oktober 2007 (OS 62, 458). In Kraft seit 1. Januar 2008.
 2
 
-1. 1. 05 - 47
+1. 1. 08 - 59
 
 1
