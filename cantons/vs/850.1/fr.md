@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.1"
 title: "Gesetz über die Eingliederung und die Sozialhilfe"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/96477/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/96480/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19026"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Loi
 sur l'intégration et l'aide sociale
 du 29 mars 1996
-
+______________________________________________________________
 Le Grand Conseil du canton du Valais
 Vu les articles 45 et 48 de la Constitution fédérale;
 Vu les articles 31 et 42 de la Constitution cantonale;
@@ -200,7 +200,7 @@ Il en est de même pour les frais de transports commandés par les médecins,
 les hôpitaux ou la police.
 4
 Le centre médico-social mandaté examine le cas et établit un rapport avec
-proposition à la commune.
+prop osition à la commune.
 Art. 13
 Décision
 La commune communique par écrit sa décision à la personne intéressée, et le
@@ -431,16 +431,18 @@ Les conditions et modalités d'octroi de ces subventions sont arrêtées par le
 Conseil d'Etat.
 
 C. Répartition des frais
-Art. 35
+Art. 352
 Répartition des frais
 1
-La dépense globale des frais d'exploitation reconnus et des aides octroyées
-aux institutions et associations est répartie entre l'Etat et les communes, à raison d'un tiers pour les communes et de deux tiers pour l'Etat.
-2
-La contribution des communes est fixée au pro rata de leur population.
+La dépense globale des frais d’exploitation reconnus et des aides octroyées
+aux institutions et associations est répartie entre l’Etat et les communes à raison de 37 pour cent pour les communes et 63 pour cent pour l’Etat.
 
 850.1
--9-
+-92
+
+La contribution des communes est fixée conformément aux dispositions de la
+loi sur l’harmonisation du financement des régimes sociaux et d’insertion
+socio-professionnelle.
 
 Chapitre 8: Dispositions finales
 Art. 36
@@ -461,6 +463,9 @@ L sur l’intégration et l’aide sociale du 29 mars 1996
 1
 modification du 8 avril 2004: a.: art. 18; n.t.: art. 17,
 19
+2
+modification du 13 septembre 2007: n.t.: art. 35
+(valable jusqu’au 31.12.2010)
 a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
 
 Publication
@@ -469,6 +474,10 @@ Entrée en
 vigueur
 RO/VS 1996, 164
 1.1.1997
-BO No 19/2004
+RO/VS 2004, 66
 
 1.1.2005
+
+BO No 52/2007
+
+1.1.2008
