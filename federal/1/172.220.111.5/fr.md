@@ -4,8 +4,8 @@ sr: "172.220.111.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/408"
 title: "Ordonnance du 10 juin 2004 sur la gestion des postes de travail et du personnel dans le cadre de programmes d'allégement budgétaire et de réorganisations"
 lang: "fr"
-version: "2005-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/408/20051001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-408-20051001-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/408/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-408-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’allégement budgétaire et de réorganisations
 
 172.220.111.5
 
-du 10 juin 2004 (Etat le 27 septembre 2005)
+du 10 juin 2004 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 19, al. 5 à 8, 31, al. 3 à 5, et 37 de la loi du 24 mars 2000 sur le personnel
@@ -44,14 +44,13 @@ sports (DDPS) est réputé unité administrative au sens de l’art. 1, al. 1, O
 4 L’OPers, et le plan social de février 2002 pour l’administration fédérale sont appli-
 
 cables pour autant que la présente ordonnance n’en dispose autrement.
-Art. 2
+Art. 25
 
-Planification des postes de travail et du personnel
+Principe
 
-1 Les unités administratives élaborent une planification des postes de travail et du
-
-personnel pour les années 2005 à 2008, faisant ressortir les effets des mesures d’économies et prévoyant une affectation du personnel permettant au plus grand nombre
-possible d’employés de trouver un emploi dans les unités administratives. Le Département fédéral des finances (DFF) règle le calendrier de cette planification.
+Lors de la réduction de postes, l’affectation future du personnel doit être aménagée
+de telle façon que le plus grand nombre possible d’employés touchés puisse trouver
+un emploi dans l’unité administrative.
 
 RO 2004 3193
 1
@@ -62,35 +61,20 @@ RS 172.220.111.3
 RS 172.220.111.6
 4
 Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 7 sept. 2005 (RO 2005 4595).
+5
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis
+le 1er janv. 2008 (RO 2007 6635).
 
 1
 
 172.220.111.5
+Art. 3
 
 Personnel fédéral
 
-2 La planification des postes de travail et du personnel contient notamment les données suivantes:
-
-a.
-
-quand vraisemblablement quelles personnes ne pourront plus être employées
-dans l’unité administrative;
-
-b.
-
-quand vraisemblablement quels postes de travail devront être occupés par
-des personnes ne faisant pas partie de l’unité administrative.
-
-3 Les données selon l’al. 2 servent à la gestion du recrutement du personnel (art. 3)
-
-et à l’établissement de rapports (art. 8). Si d’importants changements surviennent
-dans ces données, les unités administratives sont tenues d’actualiser leur planification et de la transmettre à l’Office fédéral du personnel (OFPER) via les départements.
-Art. 3
-
 Gestion du recrutement du personnel
 
-Après consultation de l’OFPER, les départements décident dans quels groupes de
-fonctions ou dans quelles catégories de professions, les postes de travail vacants:
+Les départements et la Chancellerie fédérale décident dans quels groupes de fonctions ou dans quelles catégories de professions les postes de travail vacants:6
 a.
 
 peuvent être mis au concours sur le marché du travail externe et occupés par
@@ -124,13 +108,6 @@ par une suppression de poste sont enregistrées dans une banque de données inte
 l’administration fédérale. Commence alors une recherche d’emploi intensive au sein
 ou à l’extérieur de l’administration fédérale, menée d’une part par l’employeur, aidé
 par le centre de placement (art. 6), et d’autre part par l’employé.
-
-2
-
-Gestion des postes de travail et du personnel
-
-172.220.111.5
-
 5 Les personnes touchées par une suppression de poste, pour lesquelles un emploi au
 
 sein de l’administration fédérale a pu être trouvé, restent employées pendant trois
@@ -144,7 +121,19 @@ travail résilié en vertu de l’art. 12, al. 6, let. d, LPers.
 
 six mois ayant suivi la signature de l’accord, le contrat de travail est résilié en vertu
 de l’art. 12, al. 6, let. e, LPers.
+
+6
+
+2
+
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis
+le 1er janv. 2008 (RO 2007 6635).
+
+Gestion des postes de travail et du personnel
+
 Art. 5
+
+172.220.111.5
 
 Autre travail réputé raisonnablement exigible
 
@@ -174,9 +163,9 @@ Art. 6
 
 Centre de placement
 
-1 L’OFPER, les services du personnel des départements, des groupements et des
+1 Chaque département et la Chancellerie fédérale peuvent, au besoin, constituer un
 
-offices constituent le centre de placement.
+centre de placement.7
 2 Le centre de placement:
 
 a.
@@ -189,26 +178,14 @@ b.
 conseille, joue le rôle d’intermédiaire et coordonne les activités dans le cadre
 de la recherche d’emploi;
 
-c.
-
-veille à ce que les employés touchés par une suppression de poste puissent
-bénéficier de mesures ciblées nécessaires à leur développement et à leur
-recyclage professionnels;
-
+c.8 veille avec les services du personnel compétents à ce que les employés touchés par une suppression de poste puissent bénéficier du recyclage nécessaire et de mesures ciblées de perfectionnement professionnel;
 d.
 
 coordonne et pilote les mesures à prendre par l’employeur.
 
-3 Il est mis sur pied en fonction des besoins. L’OFPER définit l’organisation du
+3 ...9
 
-centre de placement en accord avec la Conférence des ressources humaines (CRH).
-
-3
-
-172.220.111.5
 Art. 7
-
-Personnel fédéral
 
 Retraites anticipées selon le plan social
 
@@ -222,7 +199,22 @@ l’OFPER.
 second supplément au budget.
 3 Les al. 1 et 2 ne s’appliquent pas au DDPS.
 
+7
+8
+9
+
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis
+le 1er janv. 2008 (RO 2007 6635).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis
+le 1er janv. 2008 (RO 2007 6635).
+Abrogé par le ch. I de l’O du 14 nov. 2007, avec effet au 1er janv. 2008 (RO 2007 6635).
+
+3
+
+172.220.111.5
 Art. 8
+
+Personnel fédéral
 
 Suivi et rapports
 
@@ -238,9 +230,9 @@ Art. 9
 
 Financement
 
-1 Les mesures découlant de la présente ordonnance sont financées à hauteur de 1,8
+1 Les mesures découlant de la présente ordonnance sont financées par les départe-
 
-million de francs par année au maximum, par le biais de la réserve du Conseil fédéral (crédit consacré à la NPP) s’il n’existe pas d’autres ressources.
+ments et la Chancellerie fédérale.10
 2 Les unités administratives réservent les montants nécessaires dans leur crédit de
 
 formation pour financer des recyclages professionnels et des mesures de perfectionnement ciblées. L’OFPER et la CRH veillent à une répartition de ces ressources en
@@ -251,74 +243,25 @@ Dispositions d’exécution
 
 Après avoir consulté les autres départements et la Chancellerie fédérale, le DFF peut
 édicter les dispositions nécessaires à l’exécution de la présente ordonnance.
-Art. 10a5
+Art. 10a11
+Art. 1112
 
-Disposition transitoire ad art. 4
+Entrée en vigueur et durée de validité
 
-Les principes suivants valent pour les employés qui ne peuvent plus continuer à être
-employés dans leur unité administrative en raison de la création du Tribunal administratif fédéral:
-a.
+1 La présente ordonnance entre en vigueur le 1er juillet 2004 et a effet jusqu’au
 
-5
+31 décembre 2008.
+2 Elle est prolongée jusqu’au 31 décembre 2010.
+
+10
+11
+12
 
 4
 
-le contrat de travail des employés qui n’obtiennent pas un poste au Tribunal
-administratif fédéral est résilié comme suit dans le respect du délai légal de
-congé:
-1. si le délai de congé est de trois mois: pour la date à laquelle le poste est
-supprimé,
-
-Introduit par le ch. 2 de l’annexe à l’O du 7 sept. 2005 (RO 2005 4595).
-
-Gestion des postes de travail et du personnel
-
-2.
-3.
-
-172.220.111.5
-
-si le délai de congé est de quatre mois: pour la fin du mois qui suit celui
-où le poste est supprimé,
-si le délai de congé est de six mois: pour la fin du troisième mois qui
-suit celui où le poste est supprimé;
-
-b.
-
-si l’employé ne postule pas pour un poste raisonnablement exigible au Tribunal administratif fédéral ou refuse l’offre d’un tel poste, son contrat de
-travail est résilié sur la base de l’art. 12, al. 6, let. d, LPers;
-
-c.
-
-si la direction provisoire du Tribunal administratif fédéral rend une décision
-négative à propos de la dernière candidature pendante de l’employé au
-moins un mois avant la date à laquelle le contrat de travail doit être résilié
-par l’employeur, l’unité administrative conclut avec cette personne un
-accord conformément à l’art. 4, al. 2; dans ce cas, l’art. 4, al. 6 et 7,
-s’applique par analogie;
-
-d.
-
-si aucun accord ne peut être conclu selon la let. c parce que la direction provisoire du Tribunal administratif fédéral n’a pas rendu de décision à temps,
-le contrat de travail est résilié sur la base de l’art. 12, al. 6, let. e, LPers;
-
-e.
-
-l’employeur assume les obligations prévues à l’art. 4, al. 2 et 4, pendant six
-mois indépendamment de la conclusion d’un accord; le délai commence à
-courir au plus tard six mois avant la fin du rapport de travail.
-
-Art. 11
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er juillet 2004 et a effet jusqu’au
-31 décembre 2008.
-
-5
-
-172.220.111.5
-
-6
-
-Personnel fédéral
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis
+le 1er janv. 2008 (RO 2007 6635).
+Introduit par le ch. 2 de l’annexe à l’O du 7 sept. 2005 (RO 2005 4595). Abrogé par le
+ch. I de l’O du 14 nov. 2007, avec effet au 1er janv. 2008 (RO 2007 6635).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis
+le 1er janv. 2008 (RO 2007 6635).

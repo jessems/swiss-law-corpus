@@ -4,8 +4,8 @@ sr: "172.220.111.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/408"
 title: "Verordnung vom 10. Juni 2004 über die Stellen- und Personalbewirtschaftung im Rahmen von Entlastungsprogrammen und Reorganisationen"
 lang: "de"
-version: "2005-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/408/20051001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-408-20051001-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/408/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-408-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 über die Stellen- und Personalbewirtschaftung im Rahmen
 von Entlastungsprogrammen und Reorganisationen
-vom 10. Juni 2004 (Stand am 27. September 2005)
+vom 10. Juni 2004 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 19 Absätze 5–8, 31 Absätze 3–5 und 37 des
@@ -38,22 +38,13 @@ Finanzkontrolle.4 Sie gilt nicht für das Personal nach Art. 1 Abs. 2 BPV.
 4 Die BPV und der Sozialplan für die Bundesverwaltung vom Februar 2002 sind
 
 anwendbar, soweit diese Verordnung nichts anderes bestimmt.
-Art. 2
+Art. 25
 
-Stellen- und Personalplanung
+Grundsatz
 
-1 Jede
-
-Verwaltungseinheit erarbeitet für die Jahre 2005–2008 eine Stellen- und
-Personalplanung, die die Auswirkungen der Entlastungsprogramme und Reorganisationen aufzeigt und den Personaleinsatz so gestaltet, dass möglichst viele Angestellte
-in der Verwaltungseinheit weiterbeschäftigt werden können. Das Eidgenössische
-Finanzdepartement (EFD) regelt das zeitliche Vorgehen.
-
-2 Die Stellen- und Personalplanung zeigt insbesondere auf:
-
-a.
-
-ab wann voraussichtlich welche Angestellten nicht mehr innerhalb der Verwaltungseinheit beschäftigt werden können;
+Beim Stellenabbau ist der zukünftige Personaleinsatz so zu gestalten, dass möglichst
+viele betroffene Angestellte in der Verwaltungseinheit weiterbeschäftigt werden
+können.
 
 AS 2004 3193
 1
@@ -64,27 +55,21 @@ SR 172.220.111.3
 SR 172.220.111.6
 4
 Fassung gemäss Anhang Ziff. 2 der V vom 7. Sept. 2005 (AS 2005 4595).
+5
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6635).
 
 1
 
 172.220.111.5
-b.
+Art. 3
 
 Bundespersonal
 
-ab wann voraussichtlich welche Stellen mit Personen von ausserhalb der
-Verwaltungseinheit besetzt werden müssen.
-
-3 Die Daten nach Absatz 2 dienen der Steuerung der Personalgewinnung (Art. 3) und
-
-der Berichterstattung (Art. 8). Bei grösseren Änderungen der Daten aktualisieren die
-Verwaltungseinheiten die Planung und übermitteln diese über die Departemente dem
-Eidgenössischen Personalamt (EPA).
-Art. 3
-
 Steuerung der Personalgewinnung
 
-Die Departemente entscheiden nach Konsultation des EPA, in welchen Funktionsgruppen oder Berufskategorien offene Stellen:
+Die Departemente und die Bundeskanzlei entscheiden in welchen Funktionsgruppen
+oder Berufskategorien offene Stellen:6
 a.
 
 erst extern ausgeschrieben und besetzt werden dürfen, wenn die Suche in der
@@ -126,19 +111,15 @@ wird nach Artikel 12 Absatz 6 Buchstabe d BPG gekündigt.
 7 Konnte innerhalb von sechs Monaten nach Unterzeichnung der Vereinbarung keine
 
 andere zumutbare Arbeit gefunden werden, so wird das Arbeitsverhältnis aus Gründen nach Artikel 12 Absatz 6 Buchstabe e BPG aufgelöst.
-
-2
-
-Stellen- und Personalbewirtschaftung im Rahmen von
-Entlastungsprogrammen und Reorganisationen
-
 Art. 5
-
-172.220.111.5
 
 Zumutbare andere Arbeit
 
 1 Stellen innerhalb der Bundesverwaltung sind zumutbar, wenn:
+
+6
+
+2
 
 a.
 
@@ -149,7 +130,15 @@ b.
 der Arbeitsweg zwischen Wohn- und Arbeitsort mit den öffentlichen Verkehrsmitteln von Tür zu Tür höchstens zwei Stunden für den Hinweg und
 zwei Stunden für den Rückweg pro Tag beträgt;
 
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6635).
+
+Stellen- und Personalbewirtschaftung im Rahmen von
+Entlastungsprogrammen und Reorganisationen
+
 c.
+
+172.220.111.5
 
 die neue Arbeit nach gebührender Einführung mit einer Beurteilung A verrichtet werden kann; Vorbildung, Sprache und Alter sind zu berücksichtigen.
 
@@ -158,12 +147,12 @@ die neue Arbeit nach gebührender Einführung mit einer Beurteilung A verrichtet
 Anstellungsbedingungen und die Bedingungen für den Stellenwechsel vergleichbar
 sind.
 Art. 6
+1 Jedes
 
 Job-Center
+Departement und die Bundeskanzlei können bei Bedarf ein Job-Center
 
-1 Das EPA und die Personaldienste der Departemente, Gruppen und Ämter bilden
-
-zusammen ein Job-Center.
+bilden.7
 2 Das Job-Center:
 
 a.
@@ -175,18 +164,14 @@ b.
 
 berät, vermittelt und koordiniert bei der Stellensuche;
 
-c.
-
-sorgt für die notwendige Umschulung und die gezielte Weiterbildung der
-betroffenen Angestellten;
-
+c.8 sorgt zusammen mit den zuständigen Personaldiensten für die notwendige
+Umschulung und die gezielte Weiterbildung der betroffenen Angestellten;
 d.
 
 koordiniert und steuert die arbeitgeberseitigen Massnahmen.
 
-3 Es
+3 …9
 
-wird bedarfsorientiert aufgebaut. Das EPA legt die Organisation des JobCenters im Einvernehmen mit der Human-Resources-Konferenz (HRK) fest.
 Art. 7
 
 Vorzeitige Pensionierungen nach Sozialplan
@@ -207,23 +192,35 @@ Monitoring und Berichterstattung
 
 Kosten und Wirkung der Stellen- und Personalbewirtschaftung überprüft und Stellenbestände gesteuert werden können. Es berichtet mindestens einmal jährlich auf
 dem Dienstweg dem Bundesrat und den Aufsichtskommissionen der eidgenössischen Räte.
+2 Die Verwaltungseinheiten sind gehalten, alle für das Monitoring und die Berichter-
+
+stattung massgeblichen Daten dem EPA zugänglich zu machen.
+
+7
+8
+9
+
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6635).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6635).
+Aufgehoben durch Ziff. I der V vom 14. Nov. 2007, mit Wirkung seit 1. Jan. 2008
+(AS 2007 6635).
 
 3
 
 172.220.111.5
+Art. 9
 
 Bundespersonal
 
-2 Die Verwaltungseinheiten sind gehalten, alle für das Monitoring und die Berichter-
-
-stattung massgeblichen Daten dem EPA zugänglich zu machen.
-Art. 9
-
 Finanzierung
 
-1 Die Massnahmen nach dieser Verordnung werden, sofern dafür nicht andere Mittel
+1 Die
 
-zur Verfügung stehen, mit maximal 1,8 Millionen Franken pro Jahr aus der Bundesratsreserve (NPP-Kredit) finanziert.
+Departemente und die Bundeskanzlei finanzieren ihre Massnahmen nach
+dieser Verordnung.10
+
 2 Die Verwaltungseinheiten reservieren für Umschulungen und gezielte Weiterbil-
 
 dungen in ihrem Bereich den notwendigen Ausbildungskredit. Das EPA und die
@@ -234,71 +231,25 @@ Ausführungsbestimmungen
 
 Das EFD kann nach Anhörung der übrigen Departemente und der Bundeskanzlei die
 zum Vollzug dieser Verordnung erforderlichen Bestimmungen erlassen.
-Art. 10a5
+Art. 10a11
+Art. 1112
 
-Übergangsbestimmung zu Artikel 4
+Inkrafttreten und Geltungsdauer
 
-Für Angestellte, die wegen der Schaffung des Bundesverwaltungsgerichts nicht
-mehr in der bisherigen Verwaltungseinheit beschäftigt werden können, gelten die
-folgenden Grundsätze:
+1 Diese Verordnung tritt am 1. Juli 2004 in Kraft und gilt bis zum 31. Dezember
 
-5
+2008.
+2 Die Geltungsdauer wird bis zum 31. Dezember 2010 verlängert.
+
+10
+11
+12
 
 4
 
-a.
-
-Angestellten, die keine Stelle beim Bundesverwaltungsgericht erhalten, wird
-unter Beachtung der gesetzlichen Kündigungsfrist wie folgt gekündigt:
-1. bei einer Kündigungsfrist von drei Monaten: auf den Zeitpunkt der
-Aufhebung der Stelle,
-2. bei einer Kündigungsfrist von vier Monaten: auf das Ende des auf die
-Aufhebung der Stelle folgenden Monats,
-3. bei einer Kündigungsfrist von sechs Monaten: auf das Ende des dritten
-auf die Aufhebung der Stelle folgenden Monats.
-
-b.
-
-Angestellten, die sich nicht für eine zumutbare Stelle am Bundesverwaltungsgericht bewerben oder ein Angebot für eine solche Stelle ablehnen,
-wird nach Artikel 12 Absatz 6 Buchstabe d BPG gekündigt.
-
-c.
-
-Ergeht der negative Entscheid der provisorischen Gerichtsleitung des
-Bundesverwaltungsgerichts zur letzten noch offenen Bewerbung der angestellten Person mindestens einen Monat vor der Kündigung, so schliesst die
-Verwaltungseinheit mit dieser Person eine Vereinbarung nach Artikel 4
-Absatz 2 ab; in diesem Fall gilt Artikel 4 Absätze 6 und 7 sinngemäss.
-
-d.
-
-Konnte auf Grund einer Verzögerung des Entscheids der provisorischen
-Gerichtsleitung des Bundesverwaltungsgerichts zur letzten noch offenen
-Bewerbung der angestellten Person keine Vereinbarung im Sinne von Buchstabe c abgeschlossen werden, so wird das Arbeitsverhältnis aus Gründen
-nach Artikel 12 Absatz 6 Buchstabe e BPG gekündigt.
-
-Eingefügt durch Anhang Ziff. 2 der V vom 7. Sept. 2005 (AS 2005 4595).
-
-Stellen- und Personalbewirtschaftung im Rahmen von
-Entlastungsprogrammen und Reorganisationen
-
-e.
-
-Art. 11
-
-172.220.111.5
-
-Die Pflichten des Arbeitgebers gemäss Artikel 4 Absätze 2 und 4 gelten
-unabhängig davon, ob eine Vereinbarung abgeschlossen werden konnte,
-während einer Frist von sechs Monaten; die Frist beginnt spätestens sechs
-Monate vor dem Ende des Arbeitsverhältnisses zu laufen.
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Juli 2004 in Kraft und gilt bis zum 31. Dezember 2008.
-
-5
-
-172.220.111.5
-
-6
-
-Bundespersonal
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6635).
+Eingefügt durch Anhang Ziff. 2 der V vom 7. Sept. 2005 (AS 2005 4595). Aufgehoben
+durch Ziff. I der V vom 14. Nov. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 6635).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6635).
