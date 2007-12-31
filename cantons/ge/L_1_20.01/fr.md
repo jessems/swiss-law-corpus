@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "L 1 20.01"
 title: "Règlement d’application de la loi sur la gestion des déchets"
 lang: "fr"
-version: "2007-05-31"
-source: "https://www.lexfind.ch/tolv/173837/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/173840/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31278"
 format: "pdf"
 ---
 
 Règlement d’application de la loi sur la gestion
 des déchets
+(RGD)
 
 L 1 20.01
 
@@ -30,6 +31,7 @@ Art. 2 Autorité compétente
 1 Le département du territoire (14) (ci-après le département) est l’autorité compétente chargée de l’application de la loi et du présent règlement. (6)
 2 Il peut, si nécessaire, émettre des directives, notamment sur la définition de certains types de déchets ou sur la gestion de déchets particuliers. Il peut également prescrire
 l’application de certaines normes professionnelles.
+3 Il peut confier certaines tâches d'exécution à des tiers, notamment à des organisations professionnelles reconnues. (18)
 Art. 3 Collaboration avec les communes
 1 Le département et les communes collaborent quant à la gestion des déchets, en particulier en ce qui concerne la diminution à la source et la valorisation des déchets.
 2 Le département collabore également avec les communes pour la formation des personnes employées dans le domaine de la gestion des déchets et pour établir et mettre en œuvre
@@ -87,10 +89,10 @@ impacts sur l’environnement.
 d’importance. Ces plans sectoriels sont alors coordonnés avec le plan cantonal de gestion des déchets.
 Art. 14 Mise à jour et consultation
 1 Le plan cantonal de gestion des déchets est réexaminé et mis à jour au minimum tous les quatre ans ou lorsque :
+
 a) les données de base se sont sensiblement modifiées;
 b) des besoins nouveaux apparaissent;
 c) les dispositions légales sont modifiées.
-
 2 Les modifications du plan sont mises en consultation auprès des services de l’Etat, des communes et des milieux concernés. Le département effectue la synthèse des observations
 et propose un projet de plan à la commission de gestion globale des déchets, laquelle le soumet au Conseil d’Etat pour adoption.
 
@@ -168,10 +170,10 @@ Art. 21 Points de récupération
 Art. 22 Compost individuel
 1 Les particuliers peuvent valoriser leurs déchets organiques sous forme de compost individuel.
 2 Le compost individuel doit être organisé de telle façon qu’il ne soit pas à l’origine d’immissions excessives pour le voisinage. (3)
+
 3 Les andains supérieurs à 2 m 3 doivent être placés à plus de 50 mètres des habitations. (3)
 4 Les andains ne peuvent être placés aux abords des rivières ou dans le cordon boisé bordant les rivières. (3)
 5 Tout déversement dans les rivières de gazon, de branchages et d’autres produits provenant de l’entretien des jardins est interdit. (3)
-
 6 Le département encourage le compost individuel en élaborant un guide pratique et en prodiguant des conseils. (3)
 [Art. 23, 23A] (17)
 Art. 24 Filières d’élimination
@@ -246,10 +248,10 @@ propriétés physico-chimiques ou biologiques, un ensemble de mesures techniques
 concernant les listes pour les mouvements de déchets, du 18 octobre 2005.(17)
 2 Sont considérés comme autres déchets soumis à contrôle les déchets qui, pour être éliminés de manière respectueuse de l'environnement, requièrent, en raison de leur composition
 ou de leurs propriétés physico-chimiques ou biologiques, un nombre restreint de mesures techniques et organisationnelles particulières. Ils sont désignés dans l'ordonnance fédérale du
+
 DETEC concernant les listes pour les mouvements de déchets, du 18 octobre 2005.(17)
 3 Quiconque détient des déchets est tenu de vérifier s'il s'agit de déchets spéciaux ou d'autres déchets soumis à contrôle. (17)
 4 Le département peut demander aux détenteurs de déchets spéciaux et autres déchets soumis à contrôle la récupération sélective de ceux-ci en vue de valorisation. (17)
-
 5 Les explosifs civils ou militaires, tels que cartouches et autres munitions, doivent être remis à la police pour élimination. (6)
 Art. 36 Autorisation
 1 Seul le titulaire d’une autorisation de preneur ou d’exploiter est en droit de recevoir des déchets spéciaux.
@@ -330,6 +332,7 @@ adresser, par écrit, ses observations.
 Art. 46(17) Projets pilotes
 1 Les projets pilotes dans le domaine de la valorisation des déchets sont soumis à autorisation.
 2 La requête doit notamment contenir une description du projet et des résultats escomptés, la nature et la quantité des déchets concernés ainsi que sa durée.
+
 3 L'autorisation est délivrée pour une durée déterminée. Elle peut être assortie de charges et conditions.
 4 A l'issue du projet, un rapport détaillé doit être remis au département.
 
@@ -346,9 +349,8 @@ contrôle des mouvements transfrontières de déchets destinés à des opératio
 
 Titre VI Taxes d’élimination des déchets(17)
 Art. 50(8) Tarif
-1 Le tarif des taxes d'élimination des déchets acheminés à l'usine des Cheneviers, au site de Châtillon et à la station d'épuration d'Aïre est mentionné en annexe. Il inclut la TVA, la
-redevance sur l'incinération ou la mise en décharge au sens de l'article 35 de la loi et la taxe prévue par l'ordonnance relative à la taxe pour l'assainissement des sites contaminés, du
-5 avril 2000.(17)
+1 Le tarif des taxes d'élimination des déchets acheminés à l'usine des Cheneviers et au site de Châtillon est mentionné en annexe. Il inclut la TVA, la redevance sur l'incinération ou la
+mise en décharge au sens de l'article 35 de la loi et la taxe prévue par l'ordonnance relative à la taxe pour l'assainissement des sites contaminés, du 5 avril 2000.(18)
 2 Le tarif des taxes d’élimination peut être adapté chaque année, totalement ou partiellement, par le Conseil d’Etat.
 3 Le montant de la TVA, tel que fixé dans la loi régissant la taxe sur la valeur ajoutée, du 2 septembre 1999, est calculé sur le tarif net des taxes d’élimination. Une modification du taux
 de TVA intervenant durant l’année en cours peut être répercutée avec effet immédiat à la date d’entrée en vigueur moyennant une publication dans la Feuille d’avis officielle.
@@ -369,13 +371,13 @@ les usagers externes au canton, lorsque les déchets doivent être transbordés 
 l'exploitant peut déroger au tarif mentionné en annexe, sur préavis du comité de l'Association des communes genevoises et avec l'accord du département.(17)
 5 La taxe d’élimination des déchets organiques à l’installation de compostage et de méthanisation du site de Châtillon tient compte en outre des recettes résultant de la vente du
 compost et de l’électricité.(17)
-Art. 52 Perception
+Art. 52(18) Perception
 Les usagers qui acheminent des déchets agricoles ou industriels de manière irrégulière ou occasionnelle doivent acquitter, directement au lieu de déversement, la taxe de traitement
-contre remise d’une quittance. Les autres usagers reçoivent une facture établie périodiquement par le département sur la base des tonnages enregistrés à chaque passage.(3)
+contre remise d'une quittance. Les autres usagers reçoivent une facture établie périodiquement par l'exploitant sur la base des tonnages enregistrés à chaque passage.
 Art. 53(8) Redevance sur l’incinération ou la mise en décharge
 1 La redevance sur l'incinération ou la mise en décharge de déchets au sens de l'article 35 de la loi est perçue sur les déchets ménagers, les déchets agricoles, les déchets industriels
 ordinaires et les déchets spéciaux et autres déchets soumis à contrôle incinérés en four à grille.(17)
-2 Elle est fixée à 10 F par tonne.
+2 Elle est fixée à 5 F par tonne pour les déchets de bois usagé bénéficiant du code 30 figurant en annexe et à 13 F par tonne pour tous les autres déchets. (18)
 3 Les détenteurs d’installations d’incinération de déchets sont tenus de restituer trimestriellement au département les redevances qu’ils ont perçues au nom et pour le compte de l’Etat
 auprès des clients.
 4 Ils remettent tous les trois mois les relevés des tonnages de déchets incinérés et sont responsables à l’égard du département de l’exactitude des relevés.
@@ -467,11 +469,11 @@ Art. 63(17) Dispositions transitoires
 Le premier mandat des membres de la commission de gestion globale des déchets prend fin en juin 2002.
 Art. 64(17) Clause abrogatoire
 Le règlement d’application de la loi sur l’élimination des résidus, du 5 mars 1979, est abrogé.
-ANNEXE(10)
 
+ANNEXE(18)
 Classification, codification, tarif de traitement et limites de gratuité des installations publiques cantonales
 d’élimination des déchets
-La classification, la codification, les taxes perçues et limites de gratuité sont les suivantes :
+La classification, la codification, les taxes perçues et les limites de gratuité sont les suivantes :
 Code
 
 Catégorie
@@ -491,35 +493,35 @@ Déchets urbains communaux
 Déchets urbains issus de collectes communales : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés
 directement dans les fosses de stockage »
 
-250
+253
 
 0
 
 2
 
-Déchets urbains encombrants, issus de collectes communales : « déchets dont l'une des dimensions est supérieure à 60 cm, ou l'une des particularités
-nécessite un broyage préalable avant leur déversement dans les fosses de stockage »
+Déchets urbains encombrants, issus de collectes communales : « déchets dont l'une des dimensions est supérieure à 60 cm, ou l'une des
+particularités nécessite un broyage préalable avant leur déversement dans les fosses de stockage »
 
-300
+303
 
 0
 
 3
 
 Déchets de voirie, soit les balayures, les déchets de marchés et du nettoyage des rues, les bennes des centres funéraires : « déchets dont la plus
-grande dimension est inférieure à 60 cm, leur permettant d’être déversés directement dans les fosses de stockage »
+grande dimension est inférieure à 60 cm, leur permettant d'être déversés directement dans les fosses de stockage »
 
-250
+253
 
 0
 
 4
 
 Déchets de voirie encombrants, soit les balayures, les déchets de marchés et du nettoyage des rues, les bennes des centres funéraires : « déchets
-dont l’une des dimensions est supérieure à 60 cm, ou l’une des particularités nécessite un broyage préalable avant leur déversement dans les fosses
+dont l'une des dimensions est supérieure à 60 cm, ou l'une des particularités nécessite un broyage préalable avant leur déversement dans les fosses
 de stockage »
 
-300
+303
 
 0
 
@@ -529,7 +531,7 @@ Déchets agricoles
 Déchets non compostables des entreprises agricoles : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés
 directement dans les fosses de stockage »
 
-250
+253
 
 0
 
@@ -538,7 +540,7 @@ directement dans les fosses de stockage »
 Déchets non compostables encombrants des entreprises agricoles : « déchets dont l'une des dimensions est supérieure à 60 cm, ou l'une des
 particularités nécessite un broyage préalable avant leur déversement dans les fosses de stockage »
 
-395
+398
 
 0
 
@@ -548,7 +550,7 @@ Déchets urbains industriels
 Déchets industriels ordinaires : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés directement dans les
 fosses de stockage »
 
-250
+253
 
 0
 
@@ -557,7 +559,7 @@ fosses de stockage »
 Déchets industriels encombrants : « déchets dont l'une des dimensions est supérieure à 60 cm, ou l'une des particularités nécessite un broyage
 préalable avant leur déversement dans les fosses de stockage »
 
-395
+398
 
 0
 
@@ -567,7 +569,7 @@ Déchets industriels confidentiels, c'est-à-dire les déchets devant être, soi
 introduits directement dans les fours : « déchets qui, du fait de leur caractère spécial ne peuvent pas être déchargés dans les fosses de stockage ou
 dans les barges »
 
-405
+408
 
 0
 
@@ -576,7 +578,7 @@ Autres déchets industriels
 
 Garnitures de voitures, soit notamment les sièges, les tapis et les garnitures intérieures
 
-417
+420
 
 0
 
@@ -584,7 +586,30 @@ Garnitures de voitures, soit notamment les sièges, les tapis et les garnitures 
 
 Pneumatiques sans jante provenant de machines de chantier, camions, tracteurs, chargeurs, etc., nécessitant une réduction préalable de volume
 
-395
+398
+
+0
+
+16
+
+Rebuts de fabrication et produits non utilisés tels que les denrées alimentaires préemballées; les produits cosmétiques aqueux (émulsions, crèmes,
+etc.) et les solutions huileuses à l'exception des cosmétiques contenant des solutions alcoolées; les produits à éliminer sous contrôle de police, des
+douanes ou des assurances à l'exception des déchets nécessitant des traitements particuliers, conditionnés selon les prescriptions de l'usine des
+Cheneviers et dont la qualité est jugée suffisante pour être déversés directement dans les fosses de stockage
+
+253
+
+0
+
+17
+
+Rebuts de fabrication et produits non utilisés tels que les denrées alimentaires préemballées; les produits cosmétiques aqueux (émulsions, crèmes,
+etc.) et les solutions huileuses à l'exception des cosmétiques contenant des solutions alcoolées; les produits à éliminer sous contrôle de police, des
+douanes ou des assurances à l'exception des déchets nécessitant des traitements particuliers, livrés dans des conditionnements nécessitant des
+opérations préalables de stockage, de tri et de reconditionnement et dont la qualité est jugée suffisante par l'usine des Cheneviers pour être déversés
+dans les fosses de stockage
+
+398
 
 0
 
@@ -593,20 +618,24 @@ Pneumatiques sans jante provenant de machines de chantier, camions, tracteurs, c
 Déchets et sous-produits d'installation de traitement des déchets, notamment les déchets de stations d'épuration (à l'exception des boues) et des
 centres de traitement des déchets organiques
 
-250
+253
 
 0
 
 19
 
 Déchets issus du refus de traitement final des installations cantonales de traitement des déchets organiques (à l'exception des déchets issus des
-traitements grossiers à l’entrée d’installations)
+traitements grossiers à l'entrée d'installations)
 
-175
+178
 
 0
 
-250
+253
+
+0
+
+120
 
 0
 
@@ -614,1252 +643,74 @@ Boues d'épuration
 20
 
 Boues déshydratées des stations d'épuration
-Déchets issus de centres de tri de déchets mélangés au bénéfice d’une autorisation d’exploiter délivrée par le département ou au bénéfice
-d’une autorisation d’exploiter délivrée par le canton de Vaud et soumis à la zone d’apport de l’usine des Cheneviers(13)
+Déchets issus de centres de tri de déchets mélangés au bénéfice d'une autorisation d'exploiter délivrée par le département ou au bénéfice
+d'une autorisation d'exploiter délivrée par le canton de Vaud et soumis à la zone d'apport de l'usine des Cheneviers
+
+30
+
+Déchets de bois usagé mélangés issus du traitement mécanique des déchets (par exemple tri, broyage, compactage, granulation), dont la qualité est
+jugée suffisante par l'usine des Cheneviers, à l'exception des déchets de bois à problème
 
 40
 
 Déchets industriels banals (DIB), soit les déchets combustibles et non recyclables tels que les déchets de matière plastique, de bois et de cartons et
-papiers souillés mélangés : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d’être déversés directement dans les
+papiers souillés mélangés : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés directement dans les
 fosses de stockage et dont la qualité est jugée suffisante par l'usine des Cheneviers »
 
-41
+178
+
+0
 
 Déchets industriels banals encombrants (DIB), soit les déchets combustibles et non recyclables tels que les déchets de matière plastique, de bois et de
-cartons et papiers souillés mélangés : « déchets dont l’une des dimensions est supérieure à 60 cm ou l’une des particularités nécessite un broyage
+cartons et papiers souillés mélangés : « déchets dont l'une des dimensions est supérieure à 60 cm ou l'une des particularités nécessite un broyage
 préalable avant leur déversement dans les fosses de stockage et dont la qualité est jugée suffisante par l'usine des Cheneviers »
 
-175
+333
 
 0
-
-330
-
-0
-
-Déchets de chantier
-42
 
 Déchets de chantier, soit les déchets combustibles et non recyclables, tels que les déchets de matière plastique, de bois et de cartons et papiers
 souillés mélangés : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés directement dans les fosses de
 stockage »
 
-250
+253
 
 0
-
-43
 
 Déchets de chantier encombrants, soit les déchets combustibles et non recyclables tels que les déchets de matière plastique, de bois et de cartons et
 papiers souillés mélangés : « déchets dont l'une des dimensions est supérieure à 60 cm ou l'une des particularités nécessite un broyage préalable
 avant leur déversement dans les fosses de stockage »
 
-395
+398
 
 0
 
-280 (13)
+41
+
+Déchets de chantier
+42
+
+43
+
+Plantes-hôtes d'organismes particulièrement nuisibles, dits de quarantaine, ou terres ou substrats contenant de tels plantes ou organismes
+50
+
+Déchets issus de travaux sur des platanes (taille, élagage, abattage, dessouchage)
+
+283
 
 0
+
+nc
+
+Taxe additive pour livraison non conforme
 
 200
 
 0
 
-1010 Eaux résiduaires, bains et boues, acides non chromiques
-
-224
-
-0
-
-1011 Acides exempts de métaux ou ne contenant que du fer
-
-224
-
-0
-
-1012 Acides dus à l'anodisation des alliages de métaux légers
-
-224
-
-0
-
-1013 Acides avec du magnésium
-
-224
-
-0
-
-1014 Acides avec des métaux non ferreux, à l'exception du chrome VI
-
-224
-
-0
-
-1015 Acides d'accumulateurs
-
-224
-
-0
-
-1016 Bains de décapage acides, contenant du cuivre
-
-224
-
-0
-
-1020 Eaux résiduaires, bains et boues, alcalins non chromiques et non cyanurés
-
-224
-
-0
-
-1021 Bains d'anodisation alcalins
-
-224
-
-0
-
-1022 Bains alcalins avec métaux non ferreux, non cyanurés
-
-224
-
-0
-
-1023 Bains ammoniacaux de cuivre
-
-405
-
-0
-
-1030 Eaux résiduaires, bains et boues, cadmiés cyanurés
-
-405
-
-0
-
-1040 Eaux résiduaires, bains et boues, cadmiés non cyanurés
-
-405
-
-0
-
-1050 Eaux résiduaires, bains et boues, chromiques acides
-
-405
-
-0
-
-1051 Bains du nettoyage des appareils de développement, avec dichromate
-
-405
-
-0
-
-1052 Acides avec chrome VI
-
-405
-
-0
-
-1060 Eaux résiduaires, bains et boues, chromiques non acides
-
-405
-
-0
-
-1061 Boues d'hydroxydes métalliques avec chrome VI
-
-1111
-
-0
-
-1062 Boues chromiques de tannage
-
-1111
-
-0
-
-1070 Eaux résiduaires, bains et boues, cyanurés
-
-1111
-
-0
-
-1071 Boues d'hydroxydes métalliques cyanurées
-
-1111
-
-0
-
-1080 Autres eaux résiduaires, bains et boues avec métaux dissous (voir également catégorie 11)
-
-405
-
-0
-
-1081 Eaux résiduaires, bains et boues, mercuriels
-
-1532
-
-0
-
-1082 Eaux résiduaires, bains et boues, arséniés
-
-1532
-
-0
-
-1083 Eaux résiduaires, bains et boues, séléniés
-
-1532
-
-0
-
-1084 Bains de développement de la photographie et de la reprographie, bains de blanchiment, d'arrêt et de sensibilisation
-
-446
-
-0
-
-1085 Bains de développement provenant de la fabrication des plaques offset
-
-446
-
-0
-
-1086 Bains de fixation avec des déchets d'argent
-
-446
-
-0
-
-1087 Mélanges d'eaux résiduaires de la photographie
-
-300
-
-0
-
-1088 Eau de lavage des fours et des cheminées
-
-446
-
-0
-
-1210 Solvants halogénés
-
-1482
-
-0
-
-1211 Mélanges de solvants chlorés facilement inflammables, y compris les solvants très souillés
-
-1482
-
-0
-
-1212 Mélanges de solvants chlorés difficilement inflammables, y compris les solvants très souillés
-
-1748
-
-0
-
-1213 Chlorofluorocarbones (par exemple fréons)
-
-4545
-
-0
-
-1214 Hydrocarbures halogénés au brome (par exemple halons)
-
-18000
-
-0
-
-1215 Hydrocarbures fluorés
-
-4545
-
-0
-
-1220 Solvants faiblement halogénés (teneur en chlore < ou égal 2%). Pouvoir calorifique < 30000 joules/gramme
-
-167
-
-0
-
-1220b Solvants faiblement halogénés (teneur en chlore < ou égal 2%). Pouvoir calorifique > 30000 joules/gramme
-
-101
-
-0
-
-1221 Solvants non ou faiblement halogénés (teneur en chlore < ou égal 1%). Pouvoir calorifique < 30000 joules/gramme
-
-101
-
-0
-
-1221b Solvants non ou faiblement halogénés (teneur en chlore < ou égal 1%). Pouvoir calorifique > 30000 joules/gramme
-
-56
-
-0
-
-1222 Mélanges de solvants non chlorés, y compris les solvants très souillés
-
-319
-
-0
-
-1223 Déchets sans plomb de réservoirs à essence
-
-319
-
-0
-
-1224 Déchets avec plomb de réservoirs à essence
-
-319
-
-0
-
-1230 Déchets aqueux souillés de solvants halogénés
-
-546
-
-0
-
-1240 Déchets aqueux souillés de solvants non halogénés
-
-546
-
-0
-
-1250 Déchets de distillation non aqueux, halogénés, provenant de la régénération des solvants (voir également catégorie 8)
-
-637
-
-0
-
-1260 Déchets de distillation non aqueux et non halogénés, provenant de la régénération des solvants (voir également catégorie 8)
-
-546
-
-0
-
-1270 Solvants et mélanges de solvants avec une teneur de plus de 50% de dichlorométhane
-
-1748
-
-0
-
-1271 Solvants et mélanges de solvants avec une teneur de plus de 50% de dichloroéthane
-
-1748
-
-0
-
-1272 Solvants et mélanges de solvants avec une teneur de plus de 50% de chloroforme
-
-1748
-
-0
-
-1273 Solvants et mélanges de solvants avec une teneur de plus de 50% de trichloroéthylène
-
-1748
-
-0
-
-1274 Solvants et mélanges de solvants avec une teneur de plus de 50% de perchloroéthylène
-
-1748
-
-0
-
-1410 Emulsions huileuses provenant d'huiles minérales
-
-446
-
-0
-
-1411 Emulsions huileuses provenant d'usinage
-
-446
-
-0
-
-1412 Emulsions huileuses nitreuses
-
-481
-
-0
-
-1420 Solutions huileuses
-
-446
-
-0
-
-1430 Huiles d'usinage non miscibles à l'eau
-
-446
-
-0
-
-1431 Huiles de coupe
-
-238
-
-0
-
-1432 Huiles de coupe et huiles d'usinage, chlorées
-
-238
-
-0
-
-1433 Huiles de trempe, d'adoucissement notamment
-
-481
-
-0
-
-1440 Huiles hydrauliques (sauf les huiles appartenant aux codes 1510 et 1511)
-
-76
-
-0
-
-1450 Huiles isolantes chlorées (sauf les huiles appartenant aux codes 1510 et 1511)
-
-76
-
-0
-
-Plantes-hôtes d'organismes particulièrement nuisibles, dits de quarantaine, ou terres ou substrats contenant de tels plantes ou
-organismes(13)
-50
-
-Déchets issus de travaux sur des platanes (taille, élagage, abattage, dessouchage) (13)
-
-nc
-
-Taxe additive pour livraison non conforme
-Déchets spéciaux
-Catégorie 1 : Déchets inorganiques avec métaux dissous
-
-Catégorie 2 : Solvants et déchets contenant des solvants
-
-Catégorie 3 : Déchets liquides huileux
-
-1460 Huiles isolantes non chlorées
-
-76
-
-0
-
-1470 Huiles de moteur et d'engrenage, contenant moins de 50 ppm PCB PCB : biphényles polychlorés (pyralène, arochlor et ascarel)
-
-76
-
-0
-
-1471 Huiles de graissage appropriées pour le reraffinage ou la régénération et contenant au maximum 10 ppm PCB 0,5% Cl et 1,0% H2O
-
-76
-
-0
-
-1472 Déchets de séparateurs d'huile et déchets de séparateurs d'essence
-
-223
-
-0
-
-1473 Boues du nettoyage des réservoirs et boues huileuses
-
-244
-
-0
-
-1480 Mélanges d'huiles minérales
-
-76
-
-0
-
-1481 Autres huiles de graissage
-
-76
-
-0
-
-1490 Eau huileuse du nettoyage des pièces usinées
-
-446
-
-0
-
-1491 Bains de dégraissage alcalins
-
-446
-
-0
-
-1500 Mélanges d'eau et d'hydrocarbures
-
-446
-
-0
-
-1510 Huiles avec du PCB 1 ou du PCT PCT : terphényles polychlorés contenant plus de 50 ppm PCB (voir également les codes 3060 à 3063)
-
-Tarif selon
-prix du
-marché
-
-0
-
-1511 Huiles isolantes avec du PCB 1 ou du PCT 2 contenant plus de 50 ppm PCB (voir également les codes 3060 à 3063)
-
-Tarif selon
-prix du
-marché
-
-0
-
-1610 Déchets de peinture, vernis et colle avec phase aqueuse (émulsions), livrés en conteneurs > 25 litres (containers, fûts, bidons, etc.)
-
-849
-
-0
-
-1610b Déchets de peinture, vernis et colle avec phase aqueuse (émulsions), livrés en conteneurs < 25 litres (bidons, seaux, estagnons, bouteilles, boîtes,
-etc.)
-
-1250
-
-0
-
-1611 Bains de lessivage, livrés en conteneurs > 25 litres (containers, fûts, bidons, etc.)
-
-849
-
-0
-
-1611b Bains de lessivage, livrés en conteneurs < 25 litres (bidons, seaux, estagnons, bouteilles, boîtes, etc.)
-
-1250
-
-0
-
-1620 Déchets de peinture, vernis et colle avec phase organique (solvants), livrés en conteneurs > 25 litres (containers, fûts, bidons, etc.)
-
-849
-
-0
-
-1620b Déchets de peinture, vernis et colle avec phase organique (solvants), livrés en conteneurs < 25 litres (bidons, seaux, estagnons, bouteilles, boîtes, etc.)
-
-1250
-
-0
-
-1630 Déchets de peinture, vernis et colle sans phase liquide, livrés en conteneurs > 25 litres (containers, fûts, bidons, etc.)
-
-849
-
-0
-
-1630b Déchets de peinture, vernis et colle sans phase liquide, livrés en conteneurs < 25 litres (bidons, seaux, estagnons, bouteilles, boîtes, etc.)
-
-1250
-
-0
-
-1631 Peintures sous forme de poudre
-
-1250
-
-0
-
-1632 Peintures et pâtes durcies
-
-1250
-
-0
-
-1640 Déchets d'encre d'impression ou de colorants avec phase organique (solvants), livrés en conteneurs > 25 litres (containers, fûts, bidons, etc.)
-
-849
-
-0
-
-1640b Déchets d'encre d'impression ou de colorants avec phase organique (solvants), livrés en conteneurs < 25 litres (bidons, seaux, estagnons, bouteilles,
-boîtes, etc.)
-
-1250
-
-0
-
-1641 Vieilles peintures et pâtes
-
-1250
-
-0
-
-1650 Déchets d'encre d'impression ou de colorants sans phase organique (sans solvant), livrés en conteneurs > 25 litres (containers, fûts, bidons, etc.)
-
-849
-
-0
-
-1650b Déchets d'encre d'impression ou de colorants sans phase organique (sans solvant), livrés en conteneurs < 25 litres (bidons, seaux, estagnons,
-bouteilles, boîtes, etc.)
-
-1250
-
-0
-
-Catégorie 4 : Déchets de peinture, vernis, colle, mastic et déchets d'imprimerie
-
-Catégorie 5 : Déchets et boues de fabrication, de préparation et du traitement des matériaux (métaux, verre, notamment)
-1710 Boues d'usinage avec hydrocarbures
-
-849
-
-0
-
-1711 Boues avec du chrome, cobalt, cuivre, molybdène, nickel et autres métaux lourds ou béryllium
-
-1637
-
-0
-
-1720 Boues d'usinage sans hydrocarbures
-
-1111
-
-0
-
-1730 Graisses, corps gras, huiles de graissage ou filmants, d'origine inorganique (sauf les huiles et déchets appartenant aux codes 1470 et 1481)
-
-682
-
-0
-
-1740 Savons, corps gras, huiles de graissage ou filmant d'origine végétale ou animale
-
-682
-
-0
-
-1741 Déchets contenant de l'huile ou de la graisse comestible et boues de déshuileurs
-
-682
-
-0
-
-1810 Copeaux et particules contenant du magnésium
-
-698
-
-0
-
-1820 Déchets de déchiqueteurs, non métalliques
-
-719
-
-0
-
-1821 Déchets (fils isolants) du recyclage des restes de câbles
-
-250
-
-0
-
-1830 Sels de trempe et autres déchets solides de trempage, cyanurés
-
-698
-
-0
-
-1831 Sels de trempe cyanurés
-
-698
-
-0
-
-1832 Boues de trempe cyanurées
-
-698
-
-0
-
-1840 Sels de trempe et autres déchets solides de trempage, non cyanurés
-
-698
-
-0
-
-1841 Sels de trempe de traitement thermique, nitreux non cyanurés
-
-698
-
-0
-
-1842 Boues de trempe nitreuses non cyanurées
-
-698
-
-0
-
-1843 Bains nitreux
-
-698
-
-0
-
-1844 Déchets de sels de brunissage
-
-698
-
-0
-
-1850 Déchets contenant des fibres d'amiante, libres ou libérables
-
-698
-
-0
-
-2010 Mâchefers de hauts-fourneaux, sans cendres volantes
-
-1111
-
-0
-
-2020 Poussières, particules et cendres volantes
-
-1111
-
-0
-
-2021 Poussières de filtres avec métaux non ferreux provenant de l'épuration des effluents gazeux
-
-1111
-
-0
-
-2022 Boues du lavage des effluents gazeux avec métaux non ferreux
-
-1111
-
-0
-
-2023 Poussières d'électrofiltres des usines d'incinération des déchets
-
-1111
-
-0
-
-2024 Boues de l'épuration des fumées des usines d'incinération
-
-1111
-
-0
-
-2030 Mousse de fibre de verre, mâchefers, réfractaires usés
-
-1111
-
-0
-
-2031 Réfractaires de creusets, cyanurés ou nitreux
-
-1111
-
-0
-
-2032 Mâchefers contenant du sel et de l'aluminium
-
-1111
-
-0
-
-2033 Crasses de métaux légers contenant de l'aluminium ou du magnésium
-
-1111
-
-0
-
-2040 Sable de moulage et à noyaux à liants organiques avant coulée
-
-1111
-
-0
-
-2230 Déchets de distillation liquides provenant de la synthèse de produits organiques (voir également les codes 1250 à 1260)
-
-546
-
-0
-
-2231 Déchets de distillation solides
-
-1061
-
-0
-
-2240 Déchets de carbonisation, déchets goudronneux (sauf les déchets appartenant aux codes 2870 et 2871)
-
-1061
-
-0
-
-2241 Goudron brut provenant des usines à gaz
-
-1061
-
-0
-
-2250 Refus de fabrication, rebuts d'utilisation et sous-produits de fabrication, issus de synthèses organiques (sauf les déchets appartenant aux codes 2230
-et 2241)
-
-1273
-
-0
-
-2430 Boues de chaux souillées (sauf les déchets appartenant au code 2890)
-
-1111
-
-0
-
-2440 Déchets de sulfate de calcium souillés (par exemple phosphogypses, gypses de la désulfuration des fumées)
-
-1111
-
-0
-
-2450 Autres boues de neutralisation (sauf les déchets appartenant aux codes 2440 et 2810 à 2821)
-
-1111
-
-0
-
-2460 Autres solutions salines (sauf les déchets appartenant aux codes 2430 à 2450)
-
-1111
-
-0
-
-2610 Déchets solides d'oxydes métalliques
-
-1111
-
-0
-
-2620 Déchets solides de sels métalliques, sauf les sels alcalins
-
-1111
-
-0
-
-2630 Déchets solides de sels inorganiques cyanurés (sauf les déchets appartenant aux codes 1830 à 1832)
-
-1111
-
-0
-
-Catégorie 6 : Déchets d’usinage ou de traitements mécaniques ou thermiques
-
-Catégorie 7 : Déchets de cuisson, fusion, incinération
-
-Catégorie 8 : Déchets de synthèses et autres procédés de la chimie organique
-
-Catégorie 9 : Déchets inorganiques de traitements chimiques, liquides ou boueux – Voir également la catégorie 1
-
-Catégorie 10 : Déchets inorganiques solides de traitements chimiques
-
-2640 Déchets solides de sels inorganiques non cyanurés (sauf les déchets appartenant aux codes 1840 à 1844)
-
-1111
-
-0
-
-2650 Catalyseurs usés provenant de procédés chimiques
-
-1111
-
-0
-
-2660 Déchets de soufre
-
-1111
-
-0
-
-2810 Boues d'hydroxydes métalliques déshydratées
-
-1111
-
-0
-
-2811 Boues d'hydroxydes métalliques, solides, sans cyanure, ni chrome VI
-
-1111
-
-0
-
-2820 Boues d'hydroxydes métalliques, non déshydratées
-
-1111
-
-0
-
-2821 Boues d'hydroxydes métalliques, non solides, sans cyanure, ni chrome VI
-
-1111
-
-0
-
-2830 Boues d'épuration dont un des polluants suivants dépasse les quantités indiquées par rapport à la matière sèche : Cd, Hg 20 grammes par tonne Mo 50
-grammes par tonneCo, Ni 300 grammes par tonne Cr, Cu, Pb 2000 grammes par tonne Zn 5000 grammes par tonne
-
-1111
-
-0
-
-2840 Déchets de décantation, filtration et centrifugation (sauf les déchets appartenant aux codes 1500, 2450, 2810 à 2821, 3020, 3030)
-
-1111
-
-0
-
-2850 Résines échangeuses d'ions saturées, usées, pour autant qu'elles ne proviennent pas de la préparation de l'eau potable
-
-829
-
-0
-
-2860 Eluats et boues de régénération de résines échangeuses d'ions, non classables sous 1010 à 1083 (voir également les codes 2810 à 2821)
-
-829
-
-0
-
-2870 Goudrons sulfuriques
-
-1274
-
-0
-
-2871 Autres goudrons acides
-
-1274
-
-0
-
-2880 Boues du lavage des gaz (voir également les codes 2022 et 2024)
-
-1111
-
-0
-
-2890 Boues de décarbonatation (voir également la catégorie 9)
-
-1111
-
-0
-
-3010 Boues de forage
-
-447
-
-0
-
-3020 Absorbants et adsorbants souillés, surtout de produits organiques, par exemple filtres et matériaux de filtration (sauf les matériaux appartenant aux
-codes 2840, 2850 et 3060 à 3063) pour autant qu'ils ne proviennent pas de la préparation de denrées alimentaires
-
-607
-
-0
-
-3030 Absorbants et adsorbants souillés, uniquement de produits inorganiques, par exemple filtres et matériaux de filtration (sauf les matériaux appartenant
-aux codes 2840 et 2850)
-
-607
-
-0
-
-3040 Matériaux et appareils souillés (sauf les matériaux appartenant aux codes 3060 à 3063)
-
-607
-
-0
-
-3041 Terre souillée par des produits pétroliers
-
-447
-
-0
-
-3042 Terre souillée par d'autres substances (indiquer si possible la substance)
-
-700
-
-0
-
-3050 Emballages et récipients souillés ayant contenu des déchets spéciaux, à moins qu'ils ne servent une nouvelle fois au transport de déchets de même
-nature
-
-807
-
-0
-
-Catégorie 11 : Déchets de l'épuration des eaux usées et du traitement de l'eau
-
-Catégorie 12 : Matériaux et appareils souillés
-
-3051 Emballages et récipients souillés, mais vides, ayant contenu des toxiques appartenant à la classe de toxicité 1 ou 2 (selon la loi et les ordonnances
-fédérales sur les toxiques)
-
-807
-
-0
-
-3060 Matériel et appareils souillés par des PCB 1 ou des PCT 2
-
-Tarif selon
-prix du
-marché
-
-0
-
-3061 Appareils contenant des PCB
-
-Tarif selon
-prix du
-marché
-
-0
-
-3062 Terre souillée de PCB
-
-Tarif selon
-prix du
-marché
-
-0
-
-3063 Boues contenant des PCB
-
-Tarif selon
-prix du
-marché
-
-0
-
-Catégorie 13 : Refus de fabrication et déchets ainsi qu'objets, appareils et substances, usés
-3210 Refus de fabrication et déchets qui, du fait de leur composition, peuvent en cas de traitement inapproprié être à l'origine d'atteintes nuisibles ou
-incommodantes et qui ne sont pris en compte dans aucune des rubriques précédentes
-
-607
-
-0
-
-3211 Tubes fluorescents (à partir de 12 pièces)
-
-0 (13)
-
-0
-
-3211b Lampes à vapeur métalliques et autres qualités
-
-0 (13)
-
-0
-
-3212 Déchets mercuriels et déchets contenant du mercure métallique
-
-12000
-
-0
-
-0
-
-0
-
-3221 Accumulateurs au plomb
-
-587
-
-0
-
-3222 Accumulateurs au nickel-cadmium
-
-1400
-
-0
-
-3223 Piles à l'oxyde de mercure-zinc
-
-0
-
-0
-
-3224 Piles alcalines au bioxyde de manganèse-zinc (piles alcalines au manganèse)
-
-0
-
-0
-
-3225 Piles au bioxyde de manganèse-zinc (piles charbon-zinc)
-
-0
-
-0
-
-3230 Déchets d'explosifs et déchets à caractère explosif
-
-2434
-
-0
-
-3240 Déchets de pesticides
-
-2222
-
-0
-
-3241 Produits pour le traitement des plantes, y compris herbicides et régulateurs de croissance
-
-2222
-
-0
-
-3250 Déchets qui, du fait de leur composition, peuvent en cas de traitement inapproprié, être à l'origine d'atteintes nuisibles ou incommodantes et qui ne sont
-pris en compte dans aucune des rubriques précédentes
-
-2222
-
-0
-
-3251 Déchets de produits pour la conservation du bois, pour autant qu'ils contiennent des crésols ou du pentachlorophénol
-
-2222
-
-0
-
-3252 Boues contenant des produits organiques pour la conservation du bois, pour autant qu'ils contiennent du crésol ou du pentachlorophénol
-
-2222
-
-0
-
-3253 Boues contenant des produits inorganiques pour la conservation du bois
-
-2222
-
-0
-
-3260 Déchets (par exemple produits chimiques de laboratoire) non classables ailleurs, du fait de leur nature
-
-2752
-
-0
-
-3261 Déchets de produits chimiques avec indication des substances
-
-1482
-
-0
-
-3262 Déchets de produits chimiques dont la composition n'est pas connue
-
-4757
-
-0
-
-3263 Médicaments périmés
-
-607
-
-0
-
-3270b Déchets médicaux d'entreprises, d'établissements et des professionnels du domaine médical, non assimilés aux ordures ménagères
-
-417
-
-0
-
-3270c Déchets pointus et tranchants
-
-607
-
-0
-
-3270d Déchets oncologiques
-
-1482
-
-0
-
-3270e Déchets anatomiques et pathologiques
-
-1482
-
-0
-
-3220 Piles, batteries et accumulateurs usagés
-
-3270 Déchets d'hôpitaux et de laboratoires médicaux (notamment les déchets infectieux) :
-
 b) Site de Châtillon
 Déchets urbains industriels
-20d
-
-Boues déshydratées des stations cantonales pour décharge
-
-250
-
-0
-
-22d
-
-Sables des stations d'épuration
-
-250
-
-0
-
-24d
-
-Boues déshydratées des stations d'épuration privées
-
-257
-
-0
-
-33
-
-Boues minérales : Appartiennent à cette catégorie notamment les résidus résultant de l’usinage de la pierre, les laits de ciment et les boues de
-dépotoirs de gravières
-
-147
-
-0
-
-79
-
-Résidus imputrescibles
-
-142
-
-0
-
 81
 
 Mâchefers pour stabilisation de la décharge
@@ -1875,83 +726,8 @@ Refus de mâchefers
 103
 
 0
-
-84
-
-Verres et débris de verres (verre plat et sable de fonderie)
-
-142
-
 0
 
-85
-
-Matériel non combustibles et inorganique provenant des buttes pare-balles
-
-142
-
-0
-
-86
-
-Réfractaire de four
-
-142
-
-0
-
-Déchets inorganiques de traitement chimiques, liquides ou boueux (catégorie 9 – ODS)
-2460d Autres solutions salines (sauf les déchets appartenant aux codes 2440 à 2450)
-
-142
-
-0
-
-142
-
-0
-
-3010d Boues de forage
-
-142
-
-0
-
-3040d Résidus de sablage
-
-142
-
-0
-
-3041d Terre souillée par des produits pétroliers
-
-142
-
-0
-
-3042d Terre souillée par d'autres substances (indiquer si possible la substance)
-
-142
-
-0
-
-3043 Terre souillée admissible en décharge bioactive
-
-142
-
-0
-
-144
-
-0
-0
-
-Déchets de l'épuration des eaux usées et du traitement de l'eau (catégorie 11 – ODS)
-2840d Déchets de décantation, filtration et centrifugation (sauf les déchets appartenant aux codes 1500, 2450, 2810 à 2821, 3020, 3030)
-Matériaux et appareils souillés (catégorie 12 – ODS)
-
-Déchets de l’entretien des voies publiques (catégorie 14 – ODS)
-9100 Boues de curage des dépotoirs de routes
 Déchets organiques
 100
 
@@ -2009,7 +785,7 @@ Déchets de faucardage
 
 108
 
-Troncs et souches d’arbres
+Troncs et souches d'arbres
 
 217
 
@@ -2025,13 +801,9 @@ Feuilles mortes
 
 21,50
 
-0(17)
-
-200
-
 0
 
-130
+200
 
 0
 
@@ -2040,29 +812,25 @@ nc
 
 Taxe additive pour livraison non conforme
 
-c) Station d’épuration d’Aïre
-0036 Déchets de séparateurs et dépotoirs divers: Appartiennent à cette catégorie les résidus qui doivent être traités dans une station d’épuration, notamment
-ceux provenant de séparateurs de restaurants, de dépotoirs, de buanderies, de la vidange de pompage d’eaux usées privées, de la vidange de fosses
-digestives ou septiques, ainsi que les résidus liquides d’abattoirs
-
 Taxes de traitement
-Les gratuités mentionnées en regard des codes sont limitées à une seule livraison par jour et par client.
-Une taxe d’un minimum de 20 F est perçue pour les déchets agricoles encombrants non compostables, les déchets industriels encombrants et les déchets industriels confidentiels.
-La taxe de traitement des déchets liquides de bonne qualité, à haut pouvoir calorifique, peut être diminuée, voire exemptée, s’ils sont utiles au traitement d’autres déchets, réduisant
-ainsi l’achat de combustible d’appoint. Toutefois, ces dispositions ne sont applicables que lorsque les livraisons correspondent aux besoins de l’exploitation. Dès lors, le département
+1 Les gratuités mentionnées en regard des codes sont limitées à une seule livraison par jour et par client.
+2 Une taxe d'un minimum de 20 F est perçue pour les déchets agricoles encombrants non compostables, les déchets industriels encombrants et les déchets industriels confidentiels.
+3 La taxe de traitement des déchets liquides de bonne qualité, à haut pouvoir calorifique, peut être diminuée, voire exemptée, s'ils sont utiles au traitement d'autres déchets, réduisant
+ainsi l'achat de combustible d'appoint. Toutefois, ces dispositions ne sont applicables que lorsque les livraisons correspondent aux besoins de l'exploitation. Dès lors, le département
 fixe les conditions de livraison.
-La taxe de traitement des déchets industriels spéciaux est fixée dans chaque cas par le département, compte tenu des moyens mis en œuvre. Elle peut être modifiée par l’usine des
-Cheneviers en fonction de critères de qualité et/ou de quantité de déchets spéciaux livrés. L’usine des Cheneviers informe préalablement le département des modifications apportées.
-Les déchets spéciaux particuliers, dont le préconditionnement est réalisé à la demande et selon les directives expresses de l’usine des Cheneviers, peuvent bénéficier d’une diminution
-de 20% au maximum de la taxe de traitement. L’usine des Cheneviers informe préalablement le département des rabais accordés.
-Les taxes de traitement facturées pour les déchets industriels spéciaux en provenance d’autres cantons doivent en général couvrir les frais effectifs de traitement, y compris les frais
-financiers. Toutefois, en cas de besoin en déchets pour le bon fonctionnement des installations, ceux-ci peuvent bénéficier des mêmes taxes de traitement qu’appliquées aux
+4 La taxe de traitement des déchets industriels spéciaux est fixée dans chaque cas par le département, compte tenu des moyens mis en œuvre. Elle peut être modifiée par l'usine des
+Cheneviers en fonction de critères de qualité et/ou de quantité de déchets spéciaux livrés. L'usine des Cheneviers informe préalablement le département des modifications apportées.
+5 Les déchets spéciaux particuliers, dont le préconditionnement est réalisé à la demande et selon les directives expresses de l'usine des Cheneviers, peuvent bénéficier d'une
+diminution de 20% au maximum de la taxe de traitement. L'usine des Cheneviers informe préalablement le département des rabais accordés.
+6 Les taxes de traitement facturées pour les déchets industriels spéciaux en provenance d'autres cantons doivent en général couvrir les frais effectifs de traitement, y compris les frais
+financiers. Toutefois, en cas de besoin en déchets pour le bon fonctionnement des installations, ceux-ci peuvent bénéficier des mêmes taxes de traitement qu'appliquées aux
 entreprises du canton.
-La taxe de traitement des déchets issus de centres de tri de déchets mélangés au bénéfice d’une autorisation d’exploiter délivrée par le département (codes 40 et 41) peut être
-diminuée par l’usine des Cheneviers de 20% au maximum, en fonction de critères de qualité et/ou de quantité de déchets livrés. L’usine des Cheneviers informe préalablement le
-département des rabais accordés. La taxe de traitement des déchets issus du refus de traitement final des installations cantonales de traitement des déchets organiques (code 19) peut
-être diminuée par l’usine des Cheneviers de 20% au maximum, en fonction de critères de qualité et/ou de quantité de déchets livrés. L’usine des Cheneviers informe préalablement le
-département des rabais accordés.
+7 La taxe de traitement des déchets issus de centres de tri de déchets mélangés au bénéfice d'une autorisation d'exploiter délivrée par le département (codes 30, 40 et 41) peut être
+diminuée par l'usine des Cheneviers de 80% au maximum pour le code 30 et de 20% au maximum pour les codes 40 et 41, en fonction de critères de qualité et/ou de quantité de
+déchets livrés. L'usine des Cheneviers informe préalablement le département des rabais accordés.
+8 La taxe de traitement des déchets issus du refus de traitement final des installations cantonales de traitement des déchets organiques (code 19) peut être diminuée par l'usine des
+Cheneviers de 20% au maximum, en fonction de critères de qualité et/ou de quantité de déchets livrés. L'usine des Cheneviers informe préalablement le département des rabais
+accordés.
 
 RSG
 
@@ -2132,6 +900,10 @@ R d’application de la loi sur la gestion des déchets
 
 31.05.2007
 
+17.12.2007
+
+01.01.2008
+
 Modifications et commentaires :
 a. PCB: biphényles polychlorés (pyralène, arochlor et ascarel)
 b. PCT: terphényles polychlorés
@@ -2186,5 +958,6 @@ a. : 6/3 (d. : 6/4
 (d. : 24/4
 24/3), 27/3, 29, 37/4, chap. I du titre VI, 51/7 ( d. : 51/5-6
 avant code 1850d et code 1850d, annexe lettre d
+18. n. : 2/3; n.t. : 50/1, 52, 53/2, annexe
 
 51/4-5), chap. II du titre VI, titre VII, annexe lettre b légende
