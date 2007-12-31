@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/757"
 title: "Ordinanza del 23 novembre 2005 concernente la qualità del latte (OQL)"
 short: "OQL"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/757/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-757-20070101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/757/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-757-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente la qualità del latte
 916.351.0
 
 (OQL)
-del 23 novembre 2005 (Stato 5 dicembre 2006)
+del 23 novembre 2005 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 37 della legge del 9 ottobre 19921 sulle derrate alimentari;
@@ -255,6 +255,39 @@ le prescrizioni riguardanti i medicamenti sono rispettate.
 3 Se vi è il sospetto che un animale non soddisfi le condizioni sanitarie o le esigenze
 
 riguardanti i medicamenti, esso deve essere sottoposto a una visita veterinaria.
+4 La frequenza dei controlli è stabilita in base all’ordinanza del 14 novembre 200710
+
+sul coordinamento dei controlli.11
+5 Per i controlli i Cantoni possono avvalersi di organi di controllo accreditati secon-
+
+do la norma europea ISO/IEC 1702012 «Criteri generali per il funzionamento dei
+vari tipi di organismi che effettuano attività di ispezione» e secondo l’ordinanza del
+17 giugno 199613 sull’accreditamento e sulla designazione. 14
+
+9
+10
+11
+12
+
+13
+14
+
+4
+
+RS 946.512
+RS 910.15
+Introdotto dal n. 2 dell'all. all'O del 14 nov. 2007 sul coordinamento dei controlli, in
+vigore dal 1° gen. 2008 (RS 910.15).
+Il testo di questa norma può essere chiesto all’Associazione svizzera di normazione
+(SNV), Bürglistrasse 29, 8400 Winterthur (www.snv.ch), telefono: 052 224 54 82,
+fax: 052 224 54 74, indirizzo di posta elettronica: verkauf@snv.ch.
+RS 946.512
+Introdotto dal n. 2 dell'all. all'O del 14 nov. 2007 sul coordinamento dei controlli, in
+vigore dal 1° gen. 2008 (RS 910.15).
+
+916.351.0
+
+Qualità del latte
 
 Sezione 5: Consulenza e formazione continua
 Art. 13
@@ -265,16 +298,6 @@ produzione e della trasformazione del latte.
 2 L’attività di consulenza è prestata nel quadro di un mandato di prestazioni definito
 
 dall’Ufficio federale e pattuito con il settore professionale interessato.
-
-9
-
-4
-
-RS 946.512
-
-916.351.0
-
-Qualità del latte
 
 Sezione 6: Provvedimenti amministrativi e protezione giuridica
 Art. 14
@@ -317,25 +340,25 @@ Esecuzione
 
 Salvo disposizioni contrarie, l’esecuzione della presente ordinanza spetta all’Ufficio
 federale.
+
+5
+
+916.351.0
 Art. 17
+
+Agricoltura
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 7 dicembre 199810 sulla qualità del latte è abrogata.
+L’ordinanza del 7 dicembre 199815 sulla qualità del latte è abrogata.
 Art. 18
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2007.
 
-10
-
-[RU 1999 1157, 2001 1337 all. n. 3, 2002 1409]
-
-5
-
-916.351.0
+15
 
 6
 
-Agricoltura
+[RU 1999 1157, 2001 1337 all. n. 3, 2002 1409]
