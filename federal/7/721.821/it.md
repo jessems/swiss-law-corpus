@@ -5,689 +5,271 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4856_4856_4856"
 title: "Ordinanza del 25 ottobre 1995 sull'indennizzo delle perdite subite nell'utilizzazione delle forze idriche (OIFI)"
 short: "OIFI"
 lang: "it"
-version: "2000-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4856_4856_4856/20000715/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4856_4856_4856-20000715-it-pdf-a.pdf"
-format: "pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4856_4856_4856/20080101/it/xml/fedlex-data-admin-ch-eli-cc-1995-4856_4856_4856-20080101-it-xml-7.xml"
+format: "akn"
 ---
 
-Ordinanza
-sull’indennizzo delle perdite subite
-nell’utilizzazione delle forze idriche
-
 721.821
+
+Ordinanza <br>sull’indennizzo delle perdite subite nell’utilizzazione delle forze idriche
 
 (OIFI)
-del 25 ottobre 1995 (Stato 11 luglio 2000)
+
+del 25 ottobre 1995 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
-visto l’articolo 22 capoversi 3 a 5 della legge federale del 22 dicembre 19161 sull’utilizzazione delle forze idriche (LUFI),
+
+visto l’articolo 22 capoversi 3 a 5 della legge federale del 22 dicembre 1916[^1] sull’utilizzazione delle forze idriche (LUFI),
+
 ordina:
 
-Sezione 1: Scopo
-Art. 1
-La presente ordinanza disciplina il versamento di indennità per compensare perdite
-sostanziali subite da una comunità nell'utilizzazione delle forze idriche come conseguenza della conservazione e della messa sotto tutela di un paesaggio d'importanza
-nazionale meritevole di protezione.
+# Sezione 1: Scopo
 
-Sezione 2: Condizioni per ottenere le indennità di compensazione
-Art. 2
+###### Art. 1
 
-Comunità avente diritto
+La presente ordinanza disciplina il versamento di indennità per compensare perdite sostanziali subite da una comunità nell’utilizzazione delle forze idriche come conseguenza della conservazione e della messa sotto tutela di un paesaggio d’importanza nazionale meritevole di protezione.
 
-Ha diritto a indennità di compensazione la comunità che subisce perdite sotto forma
-di canoni annui per i diritti d'acqua.
-Art. 3
+# Sezione 2: Condizioni per ottenere le indennità di compensazione
 
-Paesaggio meritevole di protezione
+###### Art. 2 Comunità avente diritto
 
-1È
+Ha diritto a indennità di compensazione la comunità che subisce perdite sotto forma di canoni annui per i diritti d’acqua.
 
-considerato meritevole di protezione un paesaggio che riveste un'importanza
-nazionale ai sensi della legge federale del 1° luglio 19662 sulla protezione della
-natura e del paesaggio (LPN).
-2 Non
+###### Art. 3 Paesaggio meritevole di protezione
 
-è necessario che il paesaggio sia già stato classificato in un inventario
-federale.
-Art. 4
+<sup>1</sup> È considerato meritevole di protezione un paesaggio che riveste un’importanza nazionale ai sensi della legge federale del 1° luglio 1966[^2] sulla protezione della natura e del paesaggio (LPN).
 
-Possibilità d'utilizzazione delle forze idriche
+<sup>2</sup> Non è necessario che il paesaggio sia già stato classificato in un inventario federale.
 
-1 La comunità avente diritto deve dimostrare in modo attendibile che l'utilizzazione
+###### Art. 4 Possibilità d’utilizzazione delle forze idriche
 
-delle forze idriche sarebbe possibile sotto il profilo tecnico, economico e giuridico.
+<sup>1</sup> La comunità avente diritto deve dimostrare in modo attendibile che l’utilizzazione delle forze idriche sarebbe possibile sotto il profilo tecnico, economico e giuridico.
 
-RU 1995 4856
-RS 721.80
-RS 451
+<sup>2</sup> I deflussi residuali sono determinati conformemente all’articolo 31 capoverso 1 della legge federale del 24 gennaio 1991[^3] sulla protezione delle acque.
 
-1
-2
+<sup>3</sup> La possibilità d’utilizzazione è valutata sulla base della situazione al momento della presentazione della domanda.
 
-721.821
+<sup>4</sup> La protezione di biotopi e paesaggi d’importanza nazionale conformemente alla LPN[^4] non esclude indennità di compensazione, qualora non abbia avuto efficacia giuridica più di cinque anni prima della presentazione della domanda.
 
-Forze idriche
+###### Art. 5 Messa sotto tutela
 
-2 I deflussi residuali sono determinati conformemente all’articolo 31 capoverso 1
+<sup>1</sup> La comunità avente diritto provvede a mettere sotto tutela il paesaggio meritevole di protezione.
 
-della legge federale del 24 gennaio 19913 sulla protezione delle acque.
-3 La possibilità d'utilizzazione è valutata sulla base della situazione al momento della
+<sup>2</sup> La messa sotto tutela deve essere illimitata nel tempo in una forma vincolante per i proprietari fondiari, prevista dalle leggi sulla protezione della natura e del paesaggio o sulla pianificazione del territorio, e deve impedire tutti gli interventi che potrebbero pregiudicare il valore del paesaggio.
 
-presentazione della domanda.
-4 La protezione di biotopi e paesaggi d'importanza nazionale conformemente alla
+# Sezione 3: Calcolo e determinazione delle indennità di compensazione
 
-LPN4 non esclude indennità di compensazione, qualora non abbia avuto efficacia
-giuridica più di cinque anni prima della presentazione della domanda.
-Art. 5
+###### Art. 6 Calcolo delle perdite
 
-Messa sotto tutela
+<sup>1</sup>
 
-1 La comunità avente diritto provvede a mettere sotto tutela il paesaggio meritevole
+Per il calcolo delle perdite si considerano:
 
-di protezione.
-2 La messa sotto tutela deve essere illimitata nel tempo in una forma vincolante per i
+- a. il canone annuo mancante;
+- b.[^5] una somma forfettaria per ulteriori perdite pari al 25 per cento del canone annuo mancante;
+- c. la probabilità economica di realizzazione dell’impianto.
 
-proprietari fondiari, prevista dalle leggi sulla protezione della natura e del paesaggio
-o sulla pianificazione del territorio, e deve impedire tutti gli interventi che potrebbero pregiudicare il valore del paesaggio.
+<sup>2</sup> Per il calcolo è determinante l’allegato.
 
-Sezione 3:
-Calcolo e determinazione delle indennità di compensazione
-Art. 6
+###### Art. 7 Calcolo delle indennità di compensazione
 
-Calcolo delle perdite
+<sup>1</sup> L’ammontare delle indennità di compensazione è pari al 50 per cento delle perdite calcolate.[^6]
 
-1 Per il calcolo delle perdite si considerano:
+<sup>2 e <sup>3</sup></sup> ...[^7]
 
-a.
+<sup>4</sup> Le indennità per il paesaggio meritevole di protezione conformemente alla LPN[^8] sono considerate in modo adeguato.
 
-il canone annuo mancante;
+<sup>5</sup> Se più comunità subiscono perdite, le indennità di compensazione sono calcolate secondo la loro aliquota rispetto al canone annuo.[^9]
 
-b.5 una somma forfettaria per ulteriori perdite pari al 25 per cento del canone
-annuo mancante;
-c.
+###### Art. 8 Importanza delle perdite
 
-la probabilità economica di realizzazione dell'impianto.
+<sup>1</sup> Se le indennità di compensazione calcolate secondo gli articoli 6 e 7 non raggiungono almeno il 20 per cento del canone annuo mancante, nonché 30 000 franchi l’anno e lo 0,1 per mille delle entrate totali del bilancio della comunità avente diritto, le perdite non sono compensate. In caso d’applicazione del modello contabile stabilito per i Cantoni e i Comuni, fanno fede le entrate totali del conto in corso.
 
-2 Per il calcolo è determinante l'allegato.
+<sup>2</sup> Se più Comuni o Distretti subiscono perdite, la loro importanza secondo il capoverso 1 viene determinata per tutti assieme e non singolarmente per ogni Comune o Distretto.[^10]
 
-Art. 7
+###### Art. 9 Determinazione delle indennità di compensazione
 
-Calcolo delle indennità di compensazione
+<sup>1</sup> L’ammontare delle indennità di compensazione è fissato definitivamente sulla base della situazione al momento della presentazione della domanda.
 
-1 L'ammontare delle indennità di compensazione dipende dalla capacità finanziaria
+<sup>2</sup> Le indennità di compensazione sono adeguate solo in caso di modificazione dell’aliquota massima prevista dal diritto federale per il canone annuo. È fatto salvo l’articolo 18.
 
-della comunità avente diritto.
-2 Per i Cantoni, si situa tra il 20 e il 60 per cento delle perdite calcolate. Il calcolo
+# Sezione 4: Competenza e procedura
 
-delle indennità di compensazione tra queste aliquote si basa sull'ordinanza del 21
-dicembre 19736 che disciplina la graduazione dei contributi federali secondo la
-capacità finanziaria dei Cantoni.
+###### Art. 10 Domanda
 
-3
-4
-5
-6
+<sup>1</sup> La comunità avente diritto deve presentare la domanda per il versamento delle indennità di compensazione all’Ufficio federale dell’energia[^11] (Ufficio).[^12]
 
-2
+<sup>2</sup> Se il richiedente non è un Cantone, la domanda deve essere presentata al Cantone, il quale la trasmette all’Ufficio con un parere.
 
-RS 814.20
-RS 451
-Nuovo testo giusta il n. I dell’O del 19 giu. 2000 (RU 2000 1753).
-RS 613.12
+<sup>3</sup>
 
-Indennizzo delle perdite subite nell’utilizzazione delle forze idriche
+La domanda deve contenere in particolare:
 
-721.821
+- a. uno studio progettuale con i principali dati tecnici, compresi un piano generale e un profilo longitudinale;
+- b. la documentazione sulla situazione idrologica (bacino idrografico, portata mensile, deflusso residuale, possibilità d’accumulazione);
+- c. indicazioni sulla produzione di energia e, per gli impianti di pompaggio, sul fabbisogno energetico;
+- d. i costi d’investimento e gli oneri annui;
+- e. indicazioni sulla possibilità giuridica di utilizzazione, tenendo conto, nel caso di un impianto con una potenza superiore a 3 MW, della compatibilità con le disposizioni sulla protezione dell’ambiente sulla base di un’indagine preliminare ai sensi degli articoli 3 e 8 dell’ordinanza del 19 ottobre 1988[^13] concernente l’esame dell’impatto sull’ambiente;
+- f. indicazioni sui piani esistenti per il territorio in questione;
+- g. una documentazione sulla situazione e sull’utilizzazione del paesaggio al momento della presentazione della domanda e la giustificazione della sua importanza nazionale;
+- h. informazioni sulla messa sotto tutela già effettuata o prevista;
+- i. la documentazione sulla situazione e sulla capacità finanziarie della comunità richiedente.
 
-3 Le indennità di
+<sup>4</sup> L’Ufficio può richiedere che queste informazioni e documentazioni siano completate, se ciò dovesse risultare necessario per l’esame delle condizioni di diritto all’indennità.
 
-compensazione per Distretti e Comuni sono calcolate secondo
-l'aliquota dei Cantoni. Per tener conto delle differenze di capacità finanziaria interne
-ai Cantoni, esse sono aumentate o diminuite del 10 per cento al massimo.
+###### Art. 11 Decisione
 
-4 Le indennità per il paesaggio meritevole di protezione conformemente alla LPN7
+<sup>1</sup> L’Ufficio decide in merito alla domanda.
 
-sono considerate in modo adeguato.
-5 Se più comunità subiscono perdite, le indennità di compensazione sono calcolate
+<sup>2</sup> Esso sente i servizi federali interessati.
 
-secondo la loro aliquota rispetto al canone annuo.8
-Art. 8
+<sup>3</sup> Qualora non sia chiaro se un paesaggio è d’importanza nazionale, la Commissione federale per la protezione della natura e del paesaggio effettua una perizia.
 
-Importanza delle perdite
+###### Art. 12 Concessione di indennità di compensazione
 
-1 Se le indennità di compensazione calcolate secondo gli articoli 6 e 7 non raggiun-
+<sup>1</sup> Le indennità di compensazione sono concesse in virtù di un contratto di diritto pubblico, conformemente alle disposizioni della legge federale del 5 ottobre 1990[^14] sugli aiuti finanziari e le indennità.
 
-gono almeno il 20 per cento del canone annuo mancante, nonché 30 000 franchi
-l'anno e lo 0,1 per mille delle entrate totali del bilancio della comunità avente diritto,
-le perdite non sono compensate. In caso d'applicazione del modello contabile stabilito per i Cantoni e i Comuni, fanno fede le entrate totali del conto in corso.
-2 Se
+<sup>2</sup> La comunità avente diritto si impegna nel contratto a garantire la protezione per 40 anni secondo l’articolo 5 e ad assicurare l’esecuzione delle disposizioni di protezione.
 
-più Comuni o Distretti subiscono perdite, la loro importanza secondo il
-capoverso 1 viene determinata per tutti assieme e non singolarmente per ogni
-Comune o Distretto.9
-Art. 9
+<sup>3</sup> Il contratto stabilisce che per quanto concerne gli obblighi delle parti è fatto salvo l’articolo 18.
 
-Determinazione delle indennità di compensazione
+###### Art. 13 Esecuzione
 
-1 L'ammontare delle indennità di compensazione è fissato definitivamente sulla base
+<sup>1</sup> L’Ufficio esegue la presente ordinanza.
 
-della situazione al momento della presentazione della domanda.
-2 Le indennità di compensazione sono adeguate solo in caso di modificazione dell'a-
+<sup>2</sup> I Cantoni comunicano all’Ufficio gli atti legislativi, i piani e le decisioni comunali e cantonali che si riferiscono al paesaggio meritevole di protezione. Devono inoltre essere comunicati gli interventi effettivi che potrebbero pregiudicare il valore del paesaggio. L’Ufficio informa al riguardo l’Ufficio federale dell’ambiente (UFAM)[^15].
 
-liquota massima prevista dal diritto federale per il canone annuo. È fatto salvo l'articolo 18.
+<sup>3</sup> Per imporre l’osservanza degli obblighi di protezione contrattuali, l’Ufficio o l’UFAM possono se necessario agire in giudizio.
 
-Sezione 4: Competenza e procedura
-Art. 10
+###### Art. 14 Protezione giuridica
 
-Domanda
+<sup>1</sup> In merito a controversie derivanti dai contratti di cui all’articolo 12 decide il Tribunale amministrativo federale.[^16]
 
-1 La comunità avente diritto deve presentare la domanda per il versamento delle
+<sup>2</sup> Per il rimanente, si applicano le disposizioni generali sull’organizzazione giudiziaria federale.
 
-indennità di compensazione all’Ufficio federale delle acque e della geologia
-(Ufficio).10
-2 Se il richiedente non è un Cantone, la domanda deve essere presentata al Cantone,
+# Sezione 5: Versamento delle indennità di compensazione
 
-il quale la trasmette all'Ufficio con un parere.
-3 La domanda deve contenere in particolare:
+###### Art. 15 Versamento delle indennità di compensazione
 
-a.
+<sup>1</sup> Il diritto alle indennità di compensazione dura 40 anni e inizia con la messa sotto tutela secondo l’articolo 5, al più presto al momento della presentazione della domanda.
 
-7
-8
-9
-10
+<sup>2</sup> Le indennità di compensazione sono versate annualmente, la prima volta dopo la stipulazione del contratto conformemente all’articolo 12.
 
-uno studio progettuale con i principali dati tecnici, compresi un piano
-generale e un profilo longitudinale;
+###### Art. 16 Rimborso
 
-RS 451
-Nuovo testo giusta il n. I dell’O del 19 giu. 2000 (RU 2000 1753).
-Introdotto dal n. I dell’O del 19 giu. 2000 (RU 2000 1753).
-Nuovo testo giusta il n. I dell’O del 19 giu. 2000 (RU 2000 1753).
+Se la protezione conformemente all’articolo 5 non è adempiuta adeguatamente, può essere sospeso il versamento delle indennità di compensazione e ordinato un rimborso parziale o totale dei pagamenti già effettuati. È salva l’attuazione giuridica dell’obbligo di protezione.
 
-3
+###### Art. 17 Termine dell’obbligo di protezione
 
-721.821
+<sup>1</sup> Il contratto conformemente all’articolo 12 può essere abrogato con il consenso reciproco delle parti. In questo caso il diritto alle indennità di compensazione decade al momento dell’abrogazione.
 
-Forze idriche
+<sup>2</sup> L’Ufficio sente in precedenza l’UFAM.
 
-b.
+###### Art. 18[^17] Revisione
 
-la documentazione sulla situazione idrologica (bacino idrografico, portata
-mensile, deflusso residuale, possibilità d'accumulazione);
+Se le disposizioni della presente ordinanza concernenti le condizioni o il calcolo delle indennità di compensazione devono essere modificate a seguito di una revisione delle basi legali, le indennità di compensazione precedentemente fissate vanno adeguate. Se, entro un anno da una riduzione, la comunità avente diritto non dichiara di rinunciare alle indennità, l’obbligo di protezione conformemente all’articolo 12 resta applicabile immutato.
 
-c.
+# Sezione 6: Disposizioni finali
 
-indicazioni sulla produzione di energia e, per gli impianti di pompaggio, sul
-fabbisogno energetico;
+###### Art. 19 Disposizioni transitorie
 
-d.
+La protezione di biotopi e paesaggi d’importanza nazionale conformemente alla LPN[^18], che hanno assunto efficacia giuridica tra il 1° gennaio 1987 e la data di entrata in vigore della presente ordinanza, non esclude indennità di compensazione se la domanda è presentata entro due anni dall’entrata in vigore dell’ordinanza.
 
-i costi d'investimento e gli oneri annui;
-
-e.
-
-indicazioni sulla possibilità giuridica di utilizzazione, tenendo conto, nel
-caso di un impianto con una potenza superiore a 3 MW, della compatibilità
-con le disposizioni sulla protezione dell'ambiente sulla base di un'indagine
-preliminare ai sensi degli articoli 3 e 8 dell'ordinanza del 19 ottobre 198811
-concernente l'esame dell'impatto sull'ambiente;
-
-f.
-
-indicazioni sui piani esistenti per il territorio in questione;
-
-g.
-
-una documentazione sulla situazione e sull'utilizzazione del paesaggio al
-momento della presentazione della domanda e la giustificazione della sua
-importanza nazionale;
-
-h.
-
-informazioni sulla messa sotto tutela già effettuata o prevista;
-
-i.
-
-la documentazione sulla situazione e sulla capacità finanziarie della comunità richiedente.
-
-4 L'Ufficio può richiedere che queste informazioni e documentazioni siano comple-
-
-tate, se ciò dovesse risultare necessario per l'esame delle condizioni di diritto all'indennità.
-Art. 11
-
-Decisione
-
-1 L'Ufficio decide in merito alla domanda.
-2 Esso sente i servizi federali interessati.
-3 Qualora non sia chiaro se un paesaggio è d'importanza nazionale, la Commissione
-
-federale per la protezione della natura e del paesaggio effettua una perizia.
-Art. 12
-
-Concessione di indennità di compensazione
-
-1 Le indennità di compensazione sono concesse in virtù di un contratto di diritto
-
-pubblico, conformemente alle disposizioni della legge federale del 5 ottobre 199012
-sugli aiuti finanziari e le indennità.
-2 La comunità avente diritto si impegna nel contratto a garantire la protezione per
-
-40 anni secondo l'articolo 5 e ad assicurare l'esecuzione delle disposizioni di protezione.
-3 Il contratto stabilisce che per quanto concerne gli obblighi delle parti è fatto salvo
-l'articolo 18.
-
-11
-12
-
-4
-
-RS 814.011
-RS 616.1
-
-Indennizzo delle perdite subite nell’utilizzazione delle forze idriche
-
-Art. 13
-
-721.821
-
-Esecuzione
-
-1 L’Ufficio esegue la presente ordinanza.
-2 I Cantoni comunicano all’Ufficio gli atti legislativi, i piani e le decisioni comunali
-
-e cantonali che si riferiscono al paesaggio meritevole di protezione. Devono inoltre
-essere comunicati gli interventi effettivi che potrebbero pregiudicare il valore del
-paesaggio. L’Ufficio informa al riguardo l’Ufficio federale dell’ambiente, delle foreste e del paesaggio (UFAFP).
-3 Per imporre l’osservanza degli obblighi di protezione contrattuali, l’Ufficio o
-l’UFAFP possono se necessario agire in giudizio.
-
-Art. 14
-
-Protezione giuridica
-
-1 In merito a controversie derivanti dai contratti di cui all’articolo 12 decide in via
-
-d’arbitrato la Commissione di ricorso DATEC.13
-2 Per il rimanente, si applicano le disposizioni generali sull'organizzazione giudizia-
-
-ria federale.
-
-Sezione 5: Versamento delle indennità di compensazione
-Art. 15
-
-Versamento delle indennità di compensazione
-
-1 Il diritto alle indennità di compensazione dura 40 anni e inizia con la messa sotto
-
-tutela secondo l'articolo 5, al più presto al momento della presentazione della domanda.
-2 Le indennità di compensazione sono versate annualmente, la prima volta dopo la
-
-stipulazione del contratto conformemente all'articolo 12.
-Art. 16
-
-Rimborso
-
-Se la protezione conformemente all'articolo 5 non è adempiuta adeguatamente, può
-essere sospeso il versamento delle indennità di compensazione e ordinato un rimborso parziale o totale dei pagamenti già effettuati. È salva l'attuazione giuridica
-dell'obbligo di protezione.
-Art. 17
-
-Termine dell'obbligo di protezione
-
-1 Il contratto conformemente all'articolo
-
-12 può essere abrogato con il consenso
-reciproco delle parti. In questo caso il diritto alle indennità di compensazione decade
-al momento dell'abrogazione.
-
-2 L'Ufficio sente in precedenza l'UFAFP.
-
-13
-
-Nuovo testo giusta il n. I dell’O del 19 giu. 2000 (RU 2000 1753).
-
-5
-
-721.821
-Art. 18
-
-Forze idriche
-
-Revisione
-
-Se le disposizioni della presente ordinanza concernenti le condizioni o il calcolo
-delle indennità di compensazione devono essere modificate a seguito di una revisione delle basi legali, le indennità di compensazione precedentemente fissate vanno
-adeguate. Se, entro un anno da una riduzione, la comunità avente diritto non dichiara di rinunciare alle indennità, l'obbligo di protezione conformemente all'articolo 12
-resta applicabile immutato.
-
-Sezione 6: Disposizioni finali
-Art. 19
-
-Disposizioni transitorie
-
-La protezione di biotopi e paesaggi d'importanza nazionale conformemente alla
-LPN14, che hanno assunto efficacia giuridica tra il 1° gennaio 1987 e la data di
-entrata in vigore della presente ordinanza, non esclude indennità di compensazione
-se la domanda è presentata entro due anni dall'entrata in vigore dell'ordinanza.
-Art. 20
-
-Entrata in vigore
+###### Art. 20 Entrata in vigore
 
 La presente ordinanza entra in vigore il 15 novembre 1995.
 
-Disposizioni finali della modificazione del 19 giugno 200015
-1 Le domande che non sono ancora state oggetto di una decisione al momento del-
+# Disposizioni transitorie della modifica del 19 giugno 2000[^19]
 
-l’entrata in vigore della presente modifica, sono trattate in base al nuovo diritto. In
-questo caso, il prezzo dell’energia «non qualificata» è fissato a 8 ct./kWh e la
-probabilità economica di realizzazione dell’impianto è calcolata in base alla formula
-previgente:
-PER =
+<sup>1</sup> Le domande che non sono ancora state oggetto di una decisione al momento dell’entrata in vigore della presente modifica, sono trattate in base al nuovo diritto. In questo caso, il prezzo dell’energia «non qualificata» è fissato a 8 ct./kWh e la probabilità economica di realizzazione dell’impianto è calcolata in base alla formula previgente:
 
-1 − 9 * (1− w)2
+[Bild]
 
-2 Le procedure nelle quali l’indennizzo delle perdite è stato formalmente garantito in
+<sup>2</sup> Le procedure nelle quali l’indennizzo delle perdite è stato formalmente garantito in base a una pubblicazione dei progetti di contratto, sono trattate conformemente al diritto previgente.
 
-base a una pubblicazione dei progetti di contratto, sono trattate conformemente al
-diritto previgente.
-3 Se le domande sono respinte in virtù della presente modifica, le comunità
-interessate devono essere adeguatamente indennizzate per le spese sopportate a
-causa della presentazione e del trattamento della loro domanda. L’Ufficio federale
-stabilisce le indennità.
+<sup>3</sup> Se le domande sono respinte in virtù della presente modifica, le comunità interessate devono essere adeguatamente indennizzate per le spese sopportate a causa della presentazione e del trattamento della loro domanda. L’Ufficio federale stabilisce le indennità.
 
-14
-15
+# Disposizione transitoria della modifica del 7 novembre 2007[^20]
 
-6
+Le indennità di compensazione garantite al momento dell’entrata in vigore della modifica del 7 novembre 2007 della presente ordinanza sono versate in base al diritto anteriore. L’articolo 18 non è applicabile.
 
-RS 451
-RU 2000 1753
+Allegato
 
-Indennizzo delle perdite subite nell’utilizzazione delle forze idriche
+# Calcolo delle perdite nell’utilizzazione della forza idrica
 
-721.821
-Allegato16
-
-Calcolo delle perdite nell’utilizzazione della forza idrica
 (art. 6 cpv. 1)
+
 Il calcolo dell’ammontare delle perdite si basa sulla seguente formula:
+
 P = 1,25 * CM * PER
-Legenda:
-P
-= perdite (in franchi)
-1,25 = costante per compensare tutte le agevolazioni, al di là del canone annuo, che spettano a una comunità che concede l’utilizzazione della forza idrica
-CM = canone annuo mancante (in franchi)
-PER = probabilità economica di realizzazione dell’impianto, basata sull’economicità dello
-stesso. Quest’ultima risulta dal rapporto tra il valore dell’energia prodotta e i suoi
-costi di produzione.
 
-Calcolo del canone annuo mancante
+| Legenda: |  |  |
+|---|---|---|
+| P | = | perdite (in franchi) |
+| 1,25 | = | costante per compensare tutte le agevolazioni, al di là del canone annuo, che spettano a una comunità che concede l’utilizzazione della forza idrica |
+| CM | = | canone annuo mancante (in franchi) |
+| PER | = | probabilità economica di realizzazione dell’impianto, basata sull’economicità dello stesso. Quest’ultima risulta dal rapporto tra il valore dell’energia prodotta e i suoi costi di produzione. |
+
+# Calcolo del canone annuo mancante
+
 (art. 6 cpv. 1 lett. a)
+
 Il calcolo del canone annuo si basa sulla seguente formula:
+
 CA = PLM * AMC
-Legenda:
-CA = canone annuo (in franchi)
-PLM = potenza lorda media (in kilowatt) secondo le indicazioni del richiedente
-AMC = aliquota massima del canone annuo per kilowatt di potenza lorda (in franchi)
 
-16
+| Legenda: |  |  |
+|---|---|---|
+| CA | = | canone annuo (in franchi) |
+| PLM | = | potenza lorda media (in kilowatt) secondo le indicazioni del richiedente |
+| AMC | = | aliquota massima del canone annuo per kilowatt di potenza lorda (in franchi) |
 
-Nuovo testo giusta il n. II dell'O del 19 giu. 2000 (RU 2000 1753).
+# Calcolo della probabilità economica di realizzazione
 
-7
-
-721.821
-
-Forze idriche
-
-Calcolo della probabilità economica di realizzazione
 (art. 6 cpv. 1 lett. c)
+
 Per il calcolo si applicano le seguenti formule:
-PER = 1 – (1 – w) * 3
 
-w =
-J=
-
-H*f *J
-e
-
-Indice gennaio anno di riferimento
-101,6
-
-f = 1 + Q1 + Q2 + Q3 + Q4
-
-e =
-
-G * 100
-C
-
-Limitazioni:
-Se w è inferiore o uguale a 2/3, ne consegue che
-Se w è uguale o superiore a 1, ne consegue che
-
-PER = 0
-PER = 1,0
-
-Legenda:
-Indicazioni del richiedente:
-C
-= produzione media prevista per un anno (in mio kWh)
-G
-= costi annuali per esercizio, manutenzione, ammortamento, interessi, imposte, tasse
-sui diritti d’acqua, amministrazione ed eventuale approvvigionamento d’energia mediante pompaggio (in mio fr.)
-Valori ausiliari:
-H
-= prezzo dell’energia non qualificata; per l’anno di base 2000 (gennaio) sono stati
-fissati 6 ct./kWh.
-J
-= fattore di rincaro (base dell’indice dei prezzi alla produzione dell’energia elettrica
-per l’artigianato, l’industria e i servizi del gennaio 2000 con un indice di 101,6).
-Valori di calcolo:
-e
-= costi di produzione dell’energia per kWh (in ct. per kWh)
-f
-= fattore per la qualità dell’energia
-Q1 = supplemento di qualità per l’aliquota della produzione invernale
-Q2 = supplemento di qualità per il miglioramento dell’offerta nei periodi a forte consumo
-Q3 = supplemento di qualità per la copertura della potenza di punta d’inverno
-Q4 = supplemento di qualità per la copertura della potenza di punta d’estate
-w
-= quoziente economico
-PER = probabilità economica di realizzazione
-
-8
-
-Q3 si applica se Q2 è superiore a 0, vale a dire se
-l’impianto dispone di un
-bacino a breve durata
-
-1
-(c − 200) ∗ 3
-∗ sin
-2
-20
-
----------------------------------------se c è superiore a 800 ore:
-1
-(1500 − c) ∗ 9
-Q3 = ∗ sin
-2
-70
-
-Q3 =
-
-se c è inferiore o uguale
-a 800 ore:
-
-c: ore d’esercizio
-virtuali d’inverno
-B ∗ 1000
-c =
-A
-
-A: potenza massima
-disponibile ai morsetti
-dei generatori
-(in MW)
-
-F
-b =
-A
-
-Q3: supplemento di qualità
-per la copertura della
-potenza di punta
-d’inverno
-
-F: volume utile del (dei)
-bacino(i) d’accumulazione (in MWh)
-
-b: capacità
-d’accumulazione riferita
-alla potenza massima
-d’esercizio
-
-Q2 =
-
-Q2: supplemento di qualità
-per il miglioramento
-dell’offerta nei periodi a
-forte consumo
-
-B: produzione media
-prevista nel semestre
-invernale
-(in mio kWh)
-A: potenza massima
-disponibile ai morsetti
-dei generatori
-(in MW)
-
-C: produzione media
-prevista per un anno
-(in mio kWh)
-
-b−3
-160
-
-Q1 =
-
-B: produzione media
-prevista nel semestre
-invernale
-(in mio kWh)
-
-Indicazioni del richiedente
-
-d: aliquota della
-produzione invernale
-(in %)
-B ∗ 100
-d =
-C
-
-Valore ausiliario
-
-1,454 ∗ d
-− 0,364
-100
-
-Formula di calcolo
-
-Q1: supplemento di qualità
-per l’aliquota della
-produzione invernale
-
-Supplemento di qualità
-
-Calcolo dei supplementi di qualità
-
-Indennizzo delle perdite subite nell’utilizzazione delle forze idriche
-
-se d è inferiore o
-uguale al 25%
-
-se b è inferiore o
-uguale a 3 ore
-
-se c è inferiore o
-uguale a 200 ore
-
-Q3 = 0
-
-se c è uguale o
-superiore a 1500 ore
-
-9
-
-----------------------------------------
-
-Q3 = 0
-
-Q2 = 0,3 se b è uguale o
-superiore a 51 ore
-
-Q2 = 0
-
-Q1 = 0,8 se d è uguale o
-superiore all’80%
-
-Q1 = 0
-
-Limitazioni
-
-721.821
-
-10
-
-Q4 si applica se Q2 è superiore a 0, vale a dire se
-l’impianto dispone di un
-bacino a breve durata
-
-Q4: supplemento di qualità
-per la copertura della
-potenza di punta
-d’estate
-
-Supplemento di qualità
-
-721.821
-
-Q4 =
-
-2400 − a
-4500
-
-Formula di calcolo
-
-a =
-
-E ∗ 1000
-A
-
-a: ore d’esercizio
-virtuali d’estate
-
-Valore ausiliario
-
-E: produzione media
-prevista nel semestre
-estivo (in mio kWh)
-A: potenza massima disponibile ai morsetti
-dei generatori
-(in MW)
-
-Indicazioni del richiedente
-
-Q4 = 0
-
-se a è uguale o
-superiore a 2400 ore
-
-Q4 = 0,4 se a è inferiore o
-uguale a 600 ore
-
-Limitazioni
-
-Forze idriche
+PER = 1 – (1 – w) <sub>*</sub> 3
+
+[Bild]
+
+| J*=* | Indice gennaio anno di riferimento 101,6 |
+|---|---|
+
+F = 1 + Q<sub>1</sub> + Q<sub>2</sub> + Q<sub>3</sub> + Q<sub>4</sub>
+
+[Bild]
+
+Limitazioni: Se w è inferiore o uguale a 2/3, ne consegue che PER = 0 Se w è uguale o superiore a 1, ne consegue che PER = 1,0 Legenda: Indicazioni del richiedente: C = produzione media prevista per un anno (in mio kWh) G = costi annuali per esercizio, manutenzione, ammortamento, interessi, imposte, tasse sui diritti d’acqua, amministrazione ed eventuale approvvigionamento d’energia mediante pompaggio (in mio fr.) Valori ausiliari: H = prezzo dell’energia non qualificata; per l’anno di base 2000 (gennaio) sono stati fissati 6 ct./kWh. J = fattore di rincaro (base dell’indice dei prezzi alla produzione dell’energia elettrica per l’artigianato, l’industria e i servizi del gennaio 2000 con un indice di 101,6). Valori di calcolo: e = costi di produzione dell’energia per kWh (in ct. per kWh) f = fattore per la qualità dell’energia Q<sub>1</sub> = supplemento di qualità per l’aliquota della produzione invernale Q<sub>2</sub> = supplemento di qualità per il miglioramento dell’offerta nei periodi a forte consumo Q<sub>3</sub> = supplemento di qualità per la copertura della potenza di punta d’inverno Q<sub>4</sub> = supplemento di qualità per la copertura della potenza di punta d’estate w = quoziente economico PER = probabilità economica di realizzazione
+
+# Calcolo dei supplementi di qualità
+
+| Supplemento di qualità | Formula di calcolo | Valore ausiliario | Indicazioni del richiedente | Limitazioni |  |  |
+|---|---|---|---|---|---|---|
+| Q<sub>1</sub>: | [Bild]supplemento di qualità per l’aliquota della produzione invernale |  | d: aliquota della produzione invernale(in %) [Bild] | B: produzione media prevista nel semestre invernale (in mio kWh)C: produzione media prevista per un anno (in mio kWh) | Q<sub>1</sub> = 0 Q<sub>1</sub> = 0,8 | se d è inferiore o uguale al 25 % se d è uguale o superiore all’80 % |
+| Q<sub>2</sub>: | [Bild]supplemento di qualità per il miglioramento dell’offerta nei periodi a forte consumo |  | b: capacità d’accumulazione riferita alla potenza massima d’esercizio [Bild] | F: volume utile del (dei) bacino(i) d’accumulazione (in MWh)A: potenza massima disponibile ai morsetti dei generatori (in MW) | Q<sub>2</sub> = 0 Q<sub>2</sub> = 0,3 | se b è inferiore o uguale a 3 ore se b è uguale o superiore a 51 ore |
+| Q<sub>3</sub>: | supplemento di qualità per la copertura della potenza di punta d’inverno Q3 si applica se Q2 è superiore a 0, vale a dire se l’impianto dispone di un bacino a breve durata | se c è inferiore o uguale a 800 ore: [Bild] se c è superiore a 800 ore: [Bild] | c: ore d’esercizio virtuali d’inverno [Bild] | B: produzione media prevista nel semestre invernale (in mio kWh)A: potenza massima disponibile ai morsetti dei generatori (in MW) | Q<sub>3</sub> = 0 Q<sub>3</sub> = 0 | se c è inferiore o uguale a 200 ore se c è uguale o superiore a 1500 ore |
+| Q<sub>4</sub>: | supplemento di qualità per la copertura della potenza di punta d’estate Q<sub>4</sub>si applica se Q<sub>2</sub> è superiore a 0, vale a dire se l’impianto dispone di un bacino a breve durata | [Bild] | a: ore d’esercizio virtuali d’estate [Bild] | E: produzione media prevista nel semestre estivo (in mio kWh)A: potenza massima disponibile ai morsetti dei generatori (in MW) | Q<sub>4</sub> = 0,4 Q<sub>4</sub> = 0 | se a è inferiore o uguale a 600 ore se a è uguale o superiore a 2400 ore |
+
+[^1]: RS 721.80
+[^2]: RS 451
+[^3]: RS 814.20
+[^4]: RS 451
+[^5]: Nuovo testo giusta il n. I dell’O del 19 giu. 2000 (RU 2000 1753).
+[^6]: Nuovo testo giusta il n. I 10 dell’O del 7 nov. 2007 sulla Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^7]: Abrogati dal n. I 10 dell’O del 7 nov. 2007 sulla Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, con effetto dal 1° gen. 2008 (RU 2007 5823).
+[^8]: RS 451
+[^9]: Nuovo testo giusta il n. I dell’O del 19 giu. 2000 (RU 2000 1753).
+[^10]: Introdotto dal n. I dell’O del 19 giu. 2000 (RU 2000 1753).
+[^11]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
+[^12]: Nuovo testo giusta il n. I dell’O del 19 giu. 2000 (RU 2000 1753).
+[^13]: RS 814.011
+[^14]: RS 616.1
+[^15]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta modificazione è stato tenuto conto in tutto il presente testo.
+[^16]: Nuovo testo giusta il n. IV 18 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° gen. 2008 (RU 2007 4477).
+[^17]: Vedi tuttavia la disp. trans. della modifica del 7 nov. 2007 alla fine del presente testo.
+[^18]: RS 451
+[^19]: RU 2000 1753
+[^20]: RU 2007 5823
