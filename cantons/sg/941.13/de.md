@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "941.13"
 title: "Verordnung über die Entschädigung nebenamtlicher Richter"
 lang: "de"
-version: "2003-07-01"
-source: "https://www.lexfind.ch/tolv/70058/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/70060/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13823"
 format: "pdf"
 ---
@@ -45,19 +45,20 @@ sich nach den Vorschriften für das Staatspersonal.
 werden sachgemäss nach den für Verwaltungsverrichtungen geltenden
 Vorschriften6 entschädigt.
 Zuständigkeit
-Art. 4.
-1 Der Gerichtspräsident bestimmt die Entschädigungen im Rahmen dieser
+Art. 4.7
+1
+Der Gerichtspräsident bestimmt die Entschädigungen im Rahmen dieser
 Verordnung.
-2 ...7
-3 Das Justiz- und Polizeidepartement kann allgemeine Weisungen über die
-Anwendung dieser Verordnung erlassen.
+2 ...
+3
+Das Sicherheits- und Justizdepartement kann allgemeine Weisungen über
+die Anwendung dieser Verordnung erlassen.
 
 II. Taggeld, Zuschläge und feste Entschädigung
 Taggeld
 a) Ansätze
 Art. 5.8
-1
-Das Taggeld beträgt:
+1 Das Taggeld beträgt:
 Fr.
 
 a)
@@ -185,13 +186,15 @@ Diese Verordnung wird ab 1. Juli 1991 angewendet.
 1 nGS 26-70. In Vollzug ab 1. Juli 1991. Geändert durch Nachtrag vom
 23. November 1993, nGS 28-115; II. Nachtrag vom 12. Januar 1998, nGS 3317; Abschnitt II des III. Nachtrags zur V über die Organisation der
 Verwaltungsrekurskommission vom 16. Januar 2001, nGS 36-27 (sGS
-941.113); III. Nachtrag vom 25. März 2003, nGS 38-60.
+941.113); III. Nachtrag vom 25. März 2003, nGS 38-60; Abschnitt II Ziff. 73
+des VI. Nachtrags zum GeschR vom 30. Oktober 2007, nGS 42-101 (sGS
+141.3).
 2 Fassung gemäss II. Nachtrag.
 3 sGS 941.1.
 4 Aufgehoben durch II. Nachtrag.
 5 Fassung gemäss III. Nachtrag.
 6 VEnAe, sGS 311.5.
-7 Aufgehoben durch II. Nachtrag.
+7 Geändert durch VI. Nachtrag zum GeschR.
 8 Fassung gemäss III. Nachtrag.
 9 Fassung gemäss III. Nachtrag.
 10 Fassung gemäss III. Nachtrag.
