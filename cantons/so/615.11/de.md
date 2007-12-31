@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "615.11"
 title: "Gebührentarif"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/77018/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/77021/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15444"
 format: "pdf"
 ---
 
 615.11
 Gebührentarif
-KRB vom 24. Oktober 1979 (Stand 1. August 2007)
+KRB vom 24. Oktober 1979 (Stand 1. Januar 2008)
 
 Der Kantonsrat von Solothurn
 gestützt auf § 371 des Gesetzes über die Einführung des Schweizerischen
@@ -47,9 +47,7 @@ Innerhalb eines Gebührenrahmens sind die Gebühren nach dem Zeit- und
 Arbeitsaufwand, nach der Bedeutung des Geschäftes, nach dem Interesse
 an der Verrichtung sowie nach der wirtschaftlichen Leistungsfähigkeit des
 Gebührenpflichtigen zu bemessen.
-2
-Der Regierungsrat kann anordnen, dass für bestimmte Geschäfte in der
-Verwaltung
+
 ________________
 1
 
@@ -65,6 +63,10 @@ BGS 211.1.
 1
 
 615.11
+2
+
+Der Regierungsrat kann anordnen, dass für bestimmte Geschäfte in der
+Verwaltung
 a) die Gebühr nur nach dem Zeit- und Arbeitsaufwand bemessen wird,
 oder
 b) eine nach dem Zeit- und Arbeitsaufwand bemessene Grundgebühr
@@ -109,10 +111,6 @@ ist.
 2
 Der Verzugszins wird vom Tage nach Ablauf der Zahlungsfrist bis zum
 Tage des Zahlungseinganges berechnet.
-3
-Geht die Zahlung innert 10 Tagen nach Ablauf der Zahlungsfrist ein oder
-übersteigt der Verzugszins den Betrag von 10 Franken nicht, wird kein
-Verzugszins erhoben.
 1
 
 ________________
@@ -134,7 +132,13 @@ BGS 221.1.
 neue Departementsbezeichnung ab 1. August 2000.
 
 615.11
+3
+
+Geht die Zahlung innert 10 Tagen nach Ablauf der Zahlungsfrist ein oder
+übersteigt der Verzugszins den Betrag von 10 Franken nicht, wird kein
+Verzugszins erhoben.
 § 10. Vergütungszins
+1
 In Rechnung gestellte, zuviel bezahlte Beträge werden zum Vergütungszinssatz für kantonale Steuern verzinst. Kostenvorschüsse werden nicht
 verzinst.
 2
@@ -142,8 +146,6 @@ Der Vergütungszins wird vom Tage des Zahlungseinganges bis zum Tage
 der Auszahlung berechnet.
 3
 Eine Zinsvergütung wird nur ausgerichtet, wenn sie 10 Franken übersteigt.
-1
-
 § 11. Vollstreckung
 Rechtskräftige Verfügungen und Entscheide über die im vorliegenden
 Tarif oder in andern Erlassen begründeten Gebühren und Forderungen auf
@@ -172,8 +174,6 @@ sind, nicht erfüllt werden.
 Ist der Gebührenpflichtige durch besondere Verhältnisse wie Naturereignisse, Todesfall, Unglück, Krankheit, Arbeitslosigkeit, geschäftliche Rückschläge und dergleichen in seiner Zahlungsfähigkeit stark beeinträchtigt
 oder befindet er sich sonst in einer Lage, in der die Bezahlung einer Gebühr, eines Zinses oder des Auslagenersatzes zur grossen Härte würde,
 kann die Behörde oder Amtsstelle, welche die Forderung festgesetzt hat,
-die geschuldeten Beträge ganz oder teilweise erlassen, wenn der Rechnungsbetrag 500 Franken nicht übersteigt.
-
 ________________
 1
 
@@ -184,8 +184,8 @@ SR 281.1.
 3
 
 615.11
+die geschuldeten Beträge ganz oder teilweise erlassen, wenn der Rechnungsbetrag 500 Franken nicht übersteigt.
 2
-
 Der Erlass von Gebühren, Zinsen und Auslagenersatz nach Absatz 1 bedarf, wenn es sich nicht um Gerichtskosten handelt, der Zustimmung durch
 die Finanzkontrolle.
 3
@@ -1147,10 +1147,10 @@ bis 8
 § 52 . ) Hundehaltung nach dem Gesetz über das Halten von
 9
 Hunden )
-b) Haltebewilligung für Hunde bestimmter Rassen (§ 4)
-d) Anordnung von Massnahmen (§ 5)
-e) Abgabe von Kontroll- oder Ersatzzeichen (§ 11)
-f) Mahngebühr pro Mahnung
+a) Haltebewilligung für Hunde bestimmter Rassen (§ 4)
+b) Anordnung von Massnahmen (§ 5)
+c) Abgabe von Kontroll- oder Ersatzzeichen (§ 11)
+d) Mahngebühr pro Mahnung
 
 100-1'500
 100-1'500
@@ -1231,7 +1231,7 @@ a) durch den Regierungsrat
 100–100'000
 b) durch den Kantonsrat bzw. das Volk
 bis 500'000
-zusätzlich pro kW
+c) zusätzlich pro kW
 20
 5
 
@@ -1818,8 +1818,8 @@ Tonnen Zugkraft )
 
 4
 
-§ 58. ) Tätigkeiten
 der Kreisbauämter nach der kantonalen
+§ 58. ) Tätigkeiten
 5
 Bauverordnung )
 Auskünfte, Beratungen, Abklärungen, soweit sie das übliche
@@ -1836,34 +1836,42 @@ subventionierten Wohnungsbau
 
 Bewilligung zum Bau von Skiliften
 
+bis 7
+
+15
+50–700
+
+§ 61 . ) Bewilligungen zur Beförderung von Personen
+
+100-1'000
+
 § 62. Bewilligung zum Bau oder zur Änderung von Rohrleitungsanlagen
+
+500–3'000
+
 § 63.
 
 Bewilligung zum Bauen ausserhalb der Bauzone
 
-§ 64. Genehmigung von Nutzungsplänen und Baulandum7
+§ 64. Genehmigung von Nutzungsplänen und Baulandum8
 legungen )
 
-15
-50–700
-500–3'000
 50–700
 
 200–15'000
 
-bis 8
+bis 9
 
 § 64 . ) Ausnahmebewilligung nach der Verordnung über
-9
+10
 den Natur- und Heimatschutz vom 14. November 1980 )
 
 100–1'000
 
-ter 10
+ter 11
 
 § 64 . ) Bewilligung zur Unterschreitung des gesetzlichen
 Waldabstandes
-
 ________________
 1
 
@@ -1884,6 +1892,8 @@ ________________
 )
 10
 )
+11
+)
 2
 3
 
@@ -1895,6 +1905,8 @@ ________________
 § 58 Fassung vom 4. September 2001.
 BGS 711.61.
 § 59 aufgehoben am 4. September 2001.
+bis
+§ 61 eingefügt am 28. August 2007.
 § 64 Fassung vom 30. Juni 1998.
 bis
 § 64 eingefügt am 4. Dezember 1991.
@@ -2553,34 +2565,34 @@ Franken
 1. Betriebsbewilligungen
 a) Öffentliche Apotheken und Drogerien (§§ 16 und 23
 EGHMG)
-
-100-1’000
 b) Private Apotheken (§ 19 EGHMG)
 - neue Bewilligungen
-100-500
 - bisherige Bewilligungsinhaber/innen
-50
 c) Spitalapotheken (§ 22 EGHMG)
-100-2'000
 d) Versandhandel (§ 24 EGHMG)
-100-2'000
 e) Übrige Abgabestellen (§§ 13 und 15 EGHMG)
-100-500
 f) Lagerung von Blut und Blutprodukten (§ 26 EGHMG)
-100-1'000
 g) Private Spitäler (§ 48 GHG)
-2'000-10'000
 h) Private Laboratorien, medizinische Institute und Ausbildungsstätten für Gesundheitsberufe (§ 57 GHG)
-500-5'000
 i) Andere Einrichtungen des Gesundheitspflege (Geburtshäuser, Krankentransportdienste, ErgotherapieInstitutionen etc.; § 57 GHG)
-500-5'000
 2. Andere Bewilligungen
 a) Herstellung von Arzneimitteln (§ 25 EGHMG)
-400-2'000
 b) Zulassung von Leistungserbringern zur Tätigkeit zu
 Lasten der obligatorischen Krankenversicherung
-100-1'000
 4
+
+100-1'000
+100-500
+50
+100-2'000
+100-2'000
+100-500
+100-1'000
+2'000-10'000
+500-5'000
+500-5'000
+400-2'000
+100-1'000
 
 1
 
@@ -3875,8 +3887,8 @@ Streitwert von )
 4'500–21'000
 100'001–500'000 Franken
 6'000–35'000
-über 500'000 Franken
 12’000–3% des Streitwertes
+über 500'000 Franken
 2
 
 Bei Prozessen mit unbestimmtem Streitwert setzt der Richter die Prozesseinleitungsentschädigung nach dem Umfang der Bemühungen, der
@@ -4170,4 +4182,5 @@ Inkrafttreten der Änderungen vom:
 - 25. Januar 2006 am 1. Januar 2007;
 - 27. Juni 2006 am 1. August 2007;
 - 31. Oktober 2006 am 1. April 2007;
-- 7. November 2006 am 1. August 2007.
+- 7. November 2006 am 1. August 2007;
+- 28. August 2007 am 1. Januar 2008.
