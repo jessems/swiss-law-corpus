@@ -1,10 +1,10 @@
 ---
 jurisdiction: "GE"
 number: "B 4 05.10"
-title: "Règlement sur l’organisation de l’administration cantonale"
+title: "Règlement sur l'organisation de l'administration cantonale"
 lang: "fr"
-version: "2007-05-01"
-source: "https://www.lexfind.ch/tolv/169757/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/169759/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ du 5 décembre 2005
 (Entrée en vigueur : 5 décembre 2005 à 20 heures)
 
 Le CONSEIL D’ETAT de la République et canton de Genève,
-vu les articles 118 et 119 de la Constitution de la République et canton de Genève, du 24 mai 1847;
+vu les articles 118 et 119 de la constitution de la République et canton de Genève, du 24 mai 1847;
 vu la loi sur l’exercice des compétences du Conseil d’Etat et l’organisation de l’administration, du 16 septembre 1993;
 vu la loi sur la gestion administrative et financière de l’Etat, du 7 octobre 1993;
 vu l’article 7C de la loi sur la forme, la publication et la promulgation des actes officiels, du 8 décembre 1956,
@@ -233,20 +233,20 @@ b) la direction des ressources financières, dont dépendent :
 3° le service des opérations foncières;
 c) la direction de la police des constructions, dont dépendent :
 1° la division juridique comprenant :
-- le service juridique,
+– le service juridique,
 2° la division autorisations comprenant :
-- le service production,
-- le service inspection de la construction,
+– le service production,
+– le service inspection de la construction,
 3° le service de l'inspection des chantiers; (6)
 d) la direction des bâtiments, dont dépendent :
 1° la division des études et constructions comprenant :
-- le service des constructions universitaires et hospitalières,
+– le service des constructions universitaires et hospitalières,
 2° la division de la maintenance comprenant :
-- le service entretien et transformations,
-- le service chauffage et ventilation,
+– le service entretien et transformations,
+– le service chauffage et ventilation,
 3° la division de la gérance et de la conciergerie comprenant :
-- le service de la gérance,
-- le service de la conciergerie; (6)
+– le service de la gérance,
+– le service de la conciergerie; (6)
 e) la direction du génie civil, dont dépendent :
 1° la division des routes comprenant :
 – le service des routes cantonales,
@@ -298,7 +298,7 @@ b) l'intérieur, comprenant :
 5° la direction cantonale de la mensuration officielle; (5)
 c) l’agriculture, comprenant :
 1° le service de l'agriculture,
-2° l'office vétérinaire cantonal;
+2° (15)
 d) l'aménagement du territoire, comprenant :
 1° les services généraux,
 2° la gestion juridique,
@@ -317,13 +317,12 @@ g) la protection de l'environnement, comprenant :
 2° le service cantonal d'intervention environnementale,
 3° le service cantonal de protection contre le bruit et les rayonnements non ionisants,
 4° le service cantonal de toxicologie industrielle et de protection contre les pollutions intérieures,
-5° le service cantonal de géologie,
-6° le service cantonal de gestion des déchets,
-7° le service cantonal de l'énergie,
-8° le service cantonal d'étude de l'impact sur l'environnement,
+5° le service de géologie, sols et déchets, (14)
+6° le service cantonal de l'énergie, (14)
+7° le service cantonal d'étude de l'impact sur l'environnement, (14)
 
-9° le service administratif,
-10° le service juridique; (5)
+8° le service administratif, (14)
+9° le service juridique;(14)
 h) le domaine de l'eau, comprenant :
 1° le service de la planification de l'eau,
 2° le service de renaturation des cours d'eau,
@@ -333,7 +332,7 @@ h) le domaine de l'eau, comprenant :
 6° le site de Châtillon.
 2 Les organismes suivants sont placés sous la surveillance du département :
 a) les Services industriels de Genève (SIG);
-b) la Fondation des terrains industriels de Genève (FTI);
+b) (13)
 c) la Fondation des parkings (FP);
 d) les Transports publics genevois (TPG);
 e) les corps de musique d’Elite et de Landwehr;
@@ -380,26 +379,27 @@ a) le secrétariat général, auquel sont rattachés :
 5° le service du développement durable;
 b) la direction générale des affaires économiques, dont dépendent :
 1° l'office de la promotion économique,
-2° l'office cantonal de l'inspection du commerce, comprenant :
-– le service de l'inspection du commerce, du contrôle des prix et des prêteurs professionnels,
-– le service de métrologie; (3)
-3° le service des autorisations et patentes,
-4° le registre du commerce et des régimes matrimoniaux,
-5° l’office cantonal de l’approvisionnement économique du pays;
+2° le service du commerce, comprenant :
+le secteur de l'inspectorat du commerce,
+le secteur des autorisations,
+– le secteur de la métrologie; (12)
+3° le registre du commerce et des régimes matrimoniaux, (12)
+4° l’office cantonal de l’approvisionnement économique du pays; (12)
 c) la direction générale des centres d’action sociale et de santé, comprenant :
 1° les centres d’action sociale et de santé et leurs services d’accueil,
 2° le service d’informatique sociale;
 d) la direction générale de la santé, comprenant :
 1° le service du pharmacien cantonal,
-2° le service de protection de la consommation,
+2° le service de la consommation et des affaires vétérinaires, (15)
 3° le greffe de la commission de surveillance des professions de la santé,
 4° le greffe de la commission de surveillance des activités médicales;
 e) la direction générale des hôpitaux.
 2 Les organismes suivants sont placés sous la surveillance du département :
 a) soit pour lui de la direction générale des affaires économiques :
 1° la Fondation pour le tourisme;
-2° Genève Tourisme;
-3° l’Office pour la promotion de l’industrie et des technologies (OPI);
+2° Genève Tourisme,
+3° l’Office pour la promotion de l’industrie et des technologies (OPI),
+4° la Fondation pour les terrains industriels de Genève (FTI); (13)
 b) soit pour lui de la direction générale des centres d'action sociale et de santé :
 1° la Fondation des services d’aide et de soins à domicile;
 c) soit pour lui de la direction générale de la santé :
@@ -453,15 +453,27 @@ Entrée en vigueur
 21.03.2007
 28.03.2007
 23.05.2007
+17.10.2007
 
 18.01.2007
 22.03.2007
 29.03.2007
 01.04.2007
 01.05.2007
+01.12.2007
+
+14.11.2007
+16.01.2008
+
+22.11.2007
+01.01.2008
+
+17.03.2008
+
+01.01.2008
 
 Modifications :
-1. n. : 5/3 lettre l; n.t. : 3/1, 7, 8/1 e 1°, 9
+1. n. : 5/3 lettre l; n.t. : 3/1, 7, 8/1e 1°, 9
 2. n.t. : 6/1g
 3. n.t. : 3/2c, 3/3a, 9/1b 2°
 4. n.t. : 4/1b, 4/1f, 4/1i, 8/1d
@@ -473,3 +485,13 @@ n.t. : 6/1c, 6/1i
 9. n.t. : 6/1i; a. : 5/1j
 10. n.t. : 7/1d
 11. n. : 8/2g, 8/2h; n.t. : 8/1a 5°
+12. n.t. : 9/1b 2°;
+a. : 9/1b 3° (d. : 9/1b 4°-5°
+13. n. : 9/2a 4°; a. : 7/2b
+14. n.t. : 7/1g 5°;
+a. : 7/1g 6° (d. : 7/1g 7°-10°
+15. n.t. : 9/1d 2°; a. : 7/1c 2°
+
+9/1b 3°-4°)
+
+7/1g 6°-9°)
