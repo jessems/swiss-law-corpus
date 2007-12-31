@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "141.111"
 title: "Ausführungsbestimmungen über die Stellenbewertung und Entlöhnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/66776/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/66779/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12989"
 format: "pdf"
 ---
@@ -326,8 +326,8 @@ B Praktische Erfahrung
 Stelle)
 
 1: Tage bis Wochen
-2: 1–2 Jahre Berufspraxis
-3: 3–5 Jahre Berufspraxis bzw. eingehende
+2: 1 – 2 Jahre Berufspraxis
+3: 3 – 5 Jahre Berufspraxis bzw. eingehende
 Erfahrung auf Spezialgebiet
 4: Eingehende Erfahrung auf einigen Gebieten
 
@@ -360,10 +360,12 @@ Aufgabenkomplex
 
 F Bestimmtheit der Aufga- 1: Arbeitsausführung nach klaren Vorgaben,
 eindeutige Handlungsabläufe
-benerledigung/ Problemlösung
+benerledigung / Problemlösung
 2: Arbeitsausführung nach bekannten (Berufs-)Regeln
 3: Arbeitsausführung nach umfangreichen,
 vielfältigen Grundlagen bzw. Regeln
+4: Einzelfälle werden im Rahmen von groben
+Richtlinien und Usanzen selbständig bearbeitet
 
 AB über die Stellenbewertung und Entlöhnung
 
@@ -372,7 +374,7 @@ AB über die Stellenbewertung und Entlöhnung
 5: Ziele sind bekannt, Zeitpunkt und Art der
 Massnahmen müssen selbständig bestimmt werden
 6: Es liegen nur allgemeine Ziele vor. Teilziele
-und Massnahmen müssen selbständig abgeleitet werden.
+und Massnahmen müssen selbständig abgeleitet werden
 G Schwierigkeitsgrad der
 Entscheidungen
 
@@ -462,7 +464,7 @@ Jahr
 
 19
 
-3 310
+3 340
 
 2,5%
 
@@ -472,7 +474,7 @@ Jahr
 
 1,5%
 
-5 296
+5 344
 
 2
 
@@ -480,7 +482,7 @@ Jahr
 
 19
 
-3 640
+3 670
 
 2,5%
 
@@ -490,7 +492,7 @@ Jahr
 
 1,5%
 
-5 824
+5 872
 
 3
 
@@ -498,7 +500,7 @@ Jahr
 
 20
 
-4 000
+4 040
 
 3,0%
 
@@ -508,7 +510,7 @@ Jahr
 
 1,0%
 
-6 400
+6 464
 
 4
 
@@ -642,7 +644,7 @@ Jahr
 
 28
 
-8 570
+8 650
 
 4,0%
 
@@ -652,7 +654,7 @@ Jahr
 
 0,0%
 
-13 712
+13 840
 
 12
 
@@ -660,7 +662,7 @@ Jahr
 
 28
 
-9 430
+9 520
 
 4,0%
 
@@ -670,7 +672,7 @@ Jahr
 
 0,0%
 
-15 088
+15 232
 
 Funktionsstufen für Lehrkräfte der kantonalen Schulen
 Funktionsstufe
@@ -692,7 +694,7 @@ Jahr
 
 25
 
-6 840
+6 870
 
 3,5%
 
@@ -702,7 +704,7 @@ Jahr
 
 0,5%
 
-10 328
+10 374
 
 14
 
@@ -710,7 +712,7 @@ Jahr
 
 28
 
-7 180
+7 210
 
 3,5%
 
@@ -720,7 +722,7 @@ Jahr
 
 0,5%
 
-10 842
+10 887
 
 Anhang C:12
 Beispiel Lohnentwicklungsmatrix
@@ -875,8 +877,9 @@ LB XXV, 94; geändert durch Nachtrag vom 2. November 1999, in Kraft seit 1. Janu
 (ABl 2002, 1534/1562), Nachtrag vom 18. März 2003, in Kraft rückwirkend seit
 1. Januar 2003 (ABl 2003, 334), Nachtrag vom 7. September 2004, in Kraft seit
 1. Januar 2005 (ABl 2004, 1125), Nachtrag vom 31. August 2005, in Kraft seit
-1. Januar 2006 (ABl 2005, 1091), und Nachtrag vom 5. September 2006, in Kraft seit
-1. Januar 2007 (ABl 2006, 1319)
+1. Januar 2006 (ABl 2005, 1091), Nachtrag vom 5. September 2006, in Kraft seit
+1. Januar 2007 (ABl 2006, 1319), und Nachtrag vom 11. September 2007, in Kraft seit
+1. Januar 2008 (ABl 2007, 1540)
 GDB 141.11
 Fassung gemäss Nachtrag vom 18. März 2003
 Geändert durch Nachtrag vom 10. Dezember 2002
@@ -886,6 +889,6 @@ Geändert durch Nachtrag vom 12. Dezember 2000
 Geändert durch Nachtrag vom 12. Dezember 2000
 Geändert durch Nachtrag vom 2. November 1999
 GDB 130.1
-Fassung von Anhang B gemäss Nachtrag vom 5. September 2006
+Fassung von Anhang B gemäss Nachtrag vom 11. September 2007
 Fassung von Anhang C gemäss Nachtrag vom 10. Dezember 2002
 Fassung von Anhang D gemäss Nachtrag vom 7. September 2004
