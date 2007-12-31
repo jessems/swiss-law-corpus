@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "725.3"
 title: "Gesetz über die Hundehaltung"
 lang: "fr"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/30093/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/30095/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6275"
 format: "pdf"
 ---
@@ -155,8 +155,11 @@ CHAPITRE IV
 Police des chiens
 1. Identification et enregistrement
 Art. 16
+
 Identification
+
 1 Tout chien doit être identifié au moyen d’une puce électronique au plus
+
 tard trois mois après sa naissance et dans tous les cas avant d’être cédé par
 le détenteur ou la détentrice chez qui il est né.
 2 Le Conseil d’Etat détermine les données qui doivent être relevées ainsi
@@ -194,8 +197,11 @@ chien à l’institution responsable de l’enregistrement des données sur les
 chiens.
 2. Autorisation et interdiction de détention
 Art. 19
+
 Autorisation de détention
+
 1 Quiconque souhaite élever, détenir, utiliser ou importer un chien d’une
+
 des races déterminées par le Conseil d’Etat doit en demander
 l’autorisation. Une autorisation n’est pas requise lorsqu’un tel chien est
 introduit sur le territoire du canton pour un séjour temporaire de trente
@@ -227,10 +233,12 @@ Détention des chiens – L
 6 Le Service peut accorder des dérogations à l’alinéa 4 let. b si un chien est
 
 importé à l’occasion d’un déménagement.
-
 Art. 20
+
 Interdiction de détention
+
 1 Il est interdit d’élever, de détenir, d’utiliser, de céder, de transmettre,
+
 d’introduire sur le territoire du canton et de commercialiser les chiens des
 groupes suivants :
 a) les chiens de type pitbull ;
@@ -242,8 +250,11 @@ l’alinéa 1 let. c pour un séjour temporaire de trente jours au maximum, à l
 condition que l’animal soit tenu en laisse et muni d’une muselière.
 3. Signalement et mesures de protection
 Art. 21
+
 Chien trouvé
+
 1 La personne qui trouve un chien perdu doit en informer le détenteur ou la
+
 détentrice ou, à défaut, le Service. Si la police recueille des informations
 relatives à un chien perdu, elle en informe sans délai le Service.
 2 Le Service en recherche le détenteur ou la détentrice. Au besoin, il
@@ -300,8 +311,11 @@ d) si le comportement du chien laisse craindre la mise en danger de
 personnes, le signaler immédiatement au Service, qui procède
 conformément aux articles 26 et suivants.
 Art. 25
+
 b) Signalement
+
 1 La commune concernée, les médecins, les vétérinaires et les agents et
+
 agentes de la force publique, les éducateurs et éducatrices canins sont tenus
 de signaler au Service tout chien :
 a) ayant blessé une personne ;
@@ -318,7 +332,6 @@ Détention des chiens – L
 2 Le Service recueille également les plaintes de la population ainsi que des
 
 victimes d’agressions canines.
-
 Art. 26
 
 c) Enquête et expertise
@@ -336,7 +349,7 @@ ou d’une expertise.
 
 Art. 27
 d) Mesures du Service
-1 Le Service prend les mesures appropriées aux circonstances. Il peut
+Le Service prend les mesures appropriées aux circonstances. Il peut
 notamment :
 a) ordonner, également pendant l’enquête, le séquestre et le placement en
 fourrière d’un chien dangereux ;
@@ -356,6 +369,7 @@ j) ordonner l’euthanasie du chien.
 2 Le Service peut requérir l’aide de la police.
 3 Les frais d’exécution des mesures prises par le Service sont mis à la
 charge du détenteur ou de la détentrice du chien.
+1
 
 8
 
@@ -374,7 +388,7 @@ que leur utilisation.
 4. Mesures de prévention
 Art. 29
 Sensibilisation et information
-1 Le Service organise, à la demande de la Direction en charge de
+Le Service organise, à la demande de la Direction en charge de
 l’instruction publique 1), des cours de sensibilisation dans les écoles
 primaires sur les thèmes suivants :
 a) comportement à adopter en présence d’un chien ;
@@ -385,6 +399,8 @@ d’agression.
 3 Le Service encourage en outre l’information des détenteurs et détentrices
 de chiens ainsi que de la population, et plus particulièrement des personnes
 âgées et des enfants, sur les mêmes thèmes.
+1
+
 1) Actuellement : Direction de l’instruction publique, de la culture et du sport.
 
 Art. 30
@@ -420,8 +436,11 @@ celui-ci et des conditions dans lesquelles il doit être détenu ; ils vérifien
 cette personne a la capacité de détenir un chien. A défaut, ils doivent
 refuser d’aliéner l’animal.
 Art. 32
+
 b) Elevage et socialisation
+
 1 La sélection, l’élevage des chiots et l’éducation des chiens doivent viser à
+
 obtenir des animaux au caractère équilibré, pouvant être bien socialisés et
 dont les dispositions agressives envers les êtres humains et les animaux
 sont faibles. Les dispositions agressives ne doivent pas être accentuées
@@ -439,10 +458,11 @@ c) Patente de commerce de chiens
 Les commerçants et commerçantes doivent demander à la Direction la
 délivrance d’une patente contre émoluments.
 Art. 34 Formation des éducateurs et éducatrices
-1 Tout éducateur ou éducatrice doit justifier auprès du Service d’une
+Tout éducateur ou éducatrice doit justifier auprès du Service d’une
 formation reconnue par le canton ; le Conseil d’Etat définit les critères de
 reconnaissance.
 2 Le Service tient à jour une liste des éducateurs et éducatrices.
+1
 
 10
 
@@ -460,8 +480,11 @@ l’article 32.
 2 Elle éduque son animal de façon à assurer la protection des personnes,
 des animaux et des choses et doit en tout temps l’avoir sous contrôle.
 Art. 36
+
 Interdiction de certaines pratiques
+
 1 Il est interdit :
+
 a) de provoquer un comportement agressif du chien ;
 b) d’entraîner un chien à se suspendre par la gueule à un arbre ou à un
 autre support ;
@@ -475,7 +498,7 @@ entreprises de sécurité.
 détenteurs et détentrices sans autorisation du Service.
 Art. 37
 Salubrité publique
-1 Le détenteur ou la détentrice empêche son chien de salir le domaine
+Le détenteur ou la détentrice empêche son chien de salir le domaine
 public et de souiller les cultures et les pâturages. Il lui incombe de
 ramasser les déjections de son animal.
 2 Les communes peuvent adopter un règlement destiné à assurer la
@@ -483,6 +506,7 @@ salubrité publique autorisant notamment le conseil communal à prendre, à
 l’encontre du détenteur ou de la détentrice, des sanctions pénales,
 conformément aux articles 84 et 86 de la loi du 25 septembre 1980 sur les
 communes.
+1
 
 11
 
@@ -525,8 +549,11 @@ attestation d’assurance indiquant que le détenteur ou la détentrice est
 assuré-e pour la durée de validité de la marque et que la prime d’assurance
 a été acquittée.
 Art. 42
+
 Chiens errants et chiens non assurés
+
 1 Dans les limites des montants d’assurance arrêtés par le Conseil d’Etat,
+
 l’Etat couvre les dommages résultant de lésions corporelles provoquées
 dans le canton par des chiens errants dont le détenteur ou la détentrice n’a
 
@@ -567,8 +594,11 @@ Redevances
 1. Impôt cantonal
 Art. 45
 Principe
-1 Le détenteur ou la détentrice habituel-le de chien domicilié-e sur le
+Le détenteur ou la détentrice habituel-le de chien domicilié-e sur le
 territoire du canton doit s’acquitter d’un impôt cantonal annuel par animal,
+
+1
+
 13
 
 Détention des chiens – L
@@ -581,11 +611,13 @@ excéder 200 francs.
 responsabilité civile conclue en application des articles 40 et 42.
 Art. 46
 Commerçants et commerçantes
-1 Les personnes au bénéfice d’une patente pour commerce de chiens
+Les personnes au bénéfice d’une patente pour commerce de chiens
 s’acquittent d’un impôt cantonal unique, quel que soit le nombre de chiens
 détenus.
 2 L’impôt est calculé selon les modalités fixées dans la convention
 intercantonale du 13 septembre 1943 sur le commerce du bétail.
+1
+
 Art. 47
 Exonération
 1 Les chiens d’aide, de l’armée, de la police, des gardes-faune, les chiens
@@ -604,10 +636,15 @@ l’impôt éludé, d’une amende d’un montant maximal de 400 francs par
 chien.
 2. Impôt communal
 Art. 50
+
 Principe
+
 1 Les communes sont autorisées à prélever un impôt sur les chiens dont le
+
 détenteur ou la détentrice habituel-le est domicilié-e sur leur territoire.
+
 2 L’impôt ne peut dépasser 200 francs par an et par animal. Il ne peut être
+
 ni progressif, ni dégressif.
 
 14
@@ -642,12 +679,15 @@ administrative.
 2 Le recours contre une mesure prise en application des articles 21 al. 3, 23
 al. 1, 24, 26 al. 1 et 27 al. 1 let. a à h n’a pas d’effet suspensif.
 Art. 55
+
 En matière fiscale
+
 1 Les décisions fixant l’impôt cantonal peuvent, dans les trente jours, faire
+
 l’objet d’une réclamation auprès de l’autorité qui a pris la décision
 attaquée.
 2 Les décisions sur réclamation sont sujettes à recours au Tribunal
-administratif.
+cantonal.
 3 La contestation des décisions fixant l’impôt communal est régie par la loi
 sur les impôts communaux.
 
