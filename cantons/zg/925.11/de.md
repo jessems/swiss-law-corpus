@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "925.11"
 title: "Vollziehungsverordnung zum eidgenössischen Tierseuchengesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/104013/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/104017/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19997"
 format: "pdf"
 ---
@@ -26,8 +26,8 @@ Organisation
 Organe
 Das Tierseuchengesetz vom 1. Juli 1966 und die eidgenössische Tierseuchenverordnung vom 15. Dezember 1967 werden durch folgende Organe
 vollzogen:
-g) den Bieneninspektor
 a) die Gesundheitsdirektion5)
+g) den Bieneninspektor
 b) den Kantonstierarzt
 h) …6)
 c) die Kontrolltierärzte
@@ -52,7 +52,7 @@ Obsolet; die Funktion eines kantonalen Desinfektors gibt es nicht mehr.
 5)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 925.11
 §2
@@ -113,10 +113,10 @@ Der Gemeinderat regelt die Entschädigung.
 Gemeinderat
 Der Gemeinderat stellt das für die Durchführung der seuchenpolizeilichen
 Massnahmen erforderliche Personal und Material zur Verfügung. Er sorgt dafür, dass die Anordnungen der seuchenpolizeilichen Organe beachtet werden.
-§ 12
+§ 123)
 Polizei
-Die Kantons- und Gemeindepolizei unterstützen die seuchenpolizeilichen
-Organe in ihrer amtlichen Tätigkeit.
+Die Polizei unterstützt die seuchenpolizeilichen Organe in ihrer amtlichen
+Tätigkeit.
 
 2. Abschnitt
 Verkehr mit Tieren, tierischen Stoffen und anderen Gegenständen
@@ -125,14 +125,15 @@ Verkehrsscheine
 1
 Die Viehinspektoren und der Bieneninspektor stellen die in Art. 11.3 und
 11.18 TSV genannten Verkehrsscheine aus.
+Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
+Obsolet; die Funktion eines kantonalen Desinfektors gibt es nicht mehr.
+3)
+Fassung gemäss Änderung vom 11. Dez. 2007 (GS 29, 557); in Kraft am 1. Jan. 2008.
 1)
 2)
 
-Obsolet; die Funktion eines kantonalen Desinfektors gibt es nicht mehr.
-Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
-
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 925.11
 2
@@ -223,7 +224,7 @@ Hundehalter sowie andere Private ausserhalb der Bürozeiten eine gebührenpflich
 Fassung gemäss Änderung vom 28. Nov. 2006 (GS 28, 873); in Kraft am 1. Jan. 2007.
 
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 925.11
 § 19
@@ -305,7 +306,7 @@ Für die Impfungen im Zusammenhang mit der Alpung wird der Impfstoff (Einstandsp
 Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 
 7
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 925.11
 § 26
@@ -372,7 +373,7 @@ GS 18, 157
 2)
 
 9
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 925.11
 Anhang 1
@@ -500,7 +501,7 @@ Die Gebühr für die Registrierung eines Hundes beträgt Fr. 25.– zuzüglich M
 Fassung gemäss Änderung vom 28. Nov. 2006 (GS 28, 873); in Kraft am 1. Jan. 2007.
 
 11
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 925.11
 Keine Gebühren werden erhoben für:
@@ -571,4 +572,8 @@ BGS 925.21
 Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 
 13
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
+
+925.11
+
+14
