@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "917.16"
 title: "Beschluss über die Kantonsbeiträge an die Bodenverbesserungen"
 lang: "fr"
-version: "2007-03-01"
-source: "https://www.lexfind.ch/tolv/19763/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/19767/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4570"
 format: "pdf"
 ---
@@ -34,35 +34,35 @@ Dispositions générales
 Art. 1
 Le présent arrêté a pour but de fixer les entreprises d’améliorations
 foncières agricoles et viticoles (ci-après : les entreprises d’améliorations
-foncières) qui peuvent être subventionnées ainsi que les conditions
-d’octroi, les taux et les montants forfaitaires maximaux des subventions.
+foncières) qui peuvent être subventionnées ainsi que les conditions d’octroi,
+les taux et les montants forfaitaires maximaux des subventions.
 Art. 2
 1 Les entreprises d’améliorations foncières peuvent être subventionnées si
-les conditions suivantes sont réunies :
 
+les conditions suivantes sont réunies :
+a) les mesures et les ouvrages envisagés sont rationnels du point de vue de
+la politique agricole et répondent aux exigences techniques et
+économiques ;
 1
 
 Améliorations foncières, subventions cantonales – A
 
 917.16
 
-a) les mesures et les ouvrages envisagés sont rationnels du point de vue
-de la politique agricole et répondent aux exigences techniques et
-économiques ;
 b) les frais restant à la charge du requérant sont supportables
 économiquement.
 2 Lors de l’octroi de subventions, il est tenu compte notamment des
 exigences relatives à la protection de la nature et du paysage, de
 l’environnement et des animaux ainsi qu’à l’aménagement du territoire.
 2bis Les décisions d’octroi de subventions ne peuvent en principe être prises
-que dans les limites des crédits budgétaires approuvés par le Grand
-Conseil.
+que dans les limites des crédits budgétaires approuvés par le Grand Conseil.
 3 Lorsque les crédits disponibles ne suffisent pas à couvrir toutes les
 demandes de subventions, le Service de l’agriculture établit un ordre de
 priorités, qui s’applique aux demandes pendantes et à celles qui seront
 déposées ultérieurement.
 Art. 3
 1 Les taux et les montants forfaitaires fixés dans le présent arrêté peuvent
+
 être modifiés pour être adaptés aux subventions fédérales et pour tenir
 compte de l’intérêt qu’une entreprise présente pour l’agriculture.
 2 Ils peuvent être réduits selon la charge que l’entreprise impose au maître
@@ -75,17 +75,11 @@ b) lorsque la charge incombant aux propriétaires d’immeubles est faible
 par rapport à leur situation financière.
 Art. 4
 1 Dans les cas s’y prêtant, la subvention peut être fixée à forfait. Elle ne
+
 dépassera cependant pas les taux maximaux prévus dans le présent arrêté.
 2 Le montant forfaitaire est réduit lorsque l’exécution diffère sensiblement
 du projet et de la description des travaux et qu’il en résulte une diminution
 du coût.
-
-2
-
-917.16
-
-Améliorations foncières, subventions cantonales – A
-
 Art. 4a
 1 La Direction des institutions, de l’agriculture et des forêts peut déléguer
 au Service de l’agriculture la compétence de statuer sur les subventions
@@ -93,6 +87,13 @@ lorsque leur montant n’excède pas 50 000 francs.
 2 Les demandes de subventions sont soumises pour préavis à la
 Commission pour l’amélioration des structures en agriculture si le montant
 de la subvention est supérieur à 150 000 francs ou, lorsque plusieurs aides
+
+2
+
+917.16
+
+Améliorations foncières, subventions cantonales – A
+
 peuvent être octroyées pour le même objet (aide combinée), si le montant
 global excède 250 000 francs.
 Art. 5
@@ -123,96 +124,51 @@ M2 à 4
 Un supplément maximal de 3 points de pourcentage peut être attribué
 exceptionnellement, notamment si le financement de l’entreprise
 représente une charge extraordinaire par rapport à la région considérée.
-Avant de se prononcer, le Conseil d’Etat prend l’avis de la
-Commission pour l’amélioration des structures en agriculture.
+Avant de se prononcer, le Conseil d’Etat prend l’avis de la Commission
+pour l’amélioration des structures en agriculture.
 
-* Abréviations : Pl signifie « plaine », Pc signifie « préalpine des collines » et
-M signifie « montagne ».
+* Abréviations : Pl signifie « plaine », Pc signifie « préalpine des collines » et M
+signifie « montagne ».
 
-b) Constructions rurales
-– en région Pc et M1 à M4 : forfait de 90 % du forfait fédéral ;
+b) Constructions rurales, excepté les bâtiments et les équipements destinés
+à la transformation, au stockage et à la commercialisation de produits
+agricoles régionaux
+– en région Pc et M1 à M4 : forfait de 115 % du forfait fédéral ;
+– en région Pl : forfait de 65 % du forfait fédéral prévu en région Pc.
+c) Chemins :
+Pl
+
+1.
+
+Chemins d’alpage
+
+–
+
+Régions
+Pc + M1
+
+M2 à 4
+
+27 %
+
+32 %
+
 3
 
 917.16
 
 Améliorations foncières, subventions cantonales – A
 
-– en région Pl : forfait de 60 % du forfait fédéral prévu en région Pc.
-c) Chemins :
-Régions
-Pc + M1
+2.
 
-M2 à 4
-
-–
-
-27 %
-
-32 %
-
-4%
-5%
-6%
-7%
-8%
-9%
-
-10 %
-12 %
-14 %
-15 %
-17 %
-19 %
-
-13 %
-14 %
-16 %
-18 %
+Chemins d’accès à des fermes et chemins
+d’exploitation avec groupement
+volontaire de parcelles ou sans
+groupement lorsque celui-ci n’est pas
+nécessaire
+– mesures individuelles
 20 %
-22 %
-
-12 %
-
-21 %
-
-23 %
-
-25 %
-
-35 %
-
-40 %
-
-18 %
-
-21 %
-
-23 %
-
-Pl
-
-1. Chemins d’alpage
-2. Chemins d’accès à des fermes
-– lorsque le maître de
-l’ouvrage est une commune,
-soit lorsque le chemin lui
-appartient ou est entretenu
-par elle, le taux de la
-subvention est fixé en
-fonction de la classe de la
-commune, selon le tableau
-suivant :
-Classe 1
-Classe 2
-Classe 3
-Classe 4
-Classe 5
-Classe 6
-– lorsque le maître de
-l’ouvrage est un seul ou
-plusieurs propriétaires
-constitués ou non en
-syndicat
+– mesures collectives
 3. Chemins d’alpage et chemins
 d’accès à des fermes réalisés
 dans des circonstances
@@ -220,17 +176,20 @@ exceptionnelles (coûts très
 élevés et moyens financiers
 très faibles du maître de
 l’ouvrage)
-4. Chemins d’exploitation avec
-groupement volontaire de
-parcelles ou sans groupement
-lorsque celui-ci n’est pas
-nécessaire
+30 %
+4. …
 
-4
+23 %
+25 %
 
-Améliorations foncières, subventions cantonales – A
+26 %
+27 %
 
-917.16
+40 %
+
+45 %
+
+30 %
 
 d) Projet d’entreprise à buts multiples
 • Taux de 75 %
@@ -239,22 +198,32 @@ accordée sur la base d’autres dispositions légales fédérales ou
 cantonales.
 e) Autres entreprises d’améliorations structurelles reconnues par la
 Confédération et ne figurant pas sous les lettres a à d
-• Taux de 70 % du taux fédéral, arrondi au pour-cent supérieur
-Toutefois, pour les adductions d’eau bénéficiant d’une autre
-subvention cantonale (p. ex. Etablissement cantonal d’assurance des
-bâtiment), le taux ne peut pas dépasser 50 % du taux fédéral, arrondi au
-pour-cent supérieur.
+– mesures collectives d’envergure et projets de développement
+régional : taux de 80 % du taux fédéral ;
+– autres mesures collectives : taux de 90 % du taux fédéral ;
+– mesures individuelles : taux de 100 % du taux fédéral.
+Toutefois, pour les adductions d’eau bénéficiant d’une autre subvention
+cantonale (p. ex. Etablissement cantonal d’assurance des bâtiments), le
+taux ne peut pas dépasser 50 % du taux fédéral, arrondi au pour-cent
+supérieur.
 Un supplément maximal de 5 points de pourcentage peut être attribué
 lorsque le financement de l’entreprise représente une charge
 extraordinaire.
 Art. 7
-1 Les entreprises d’améliorations foncières réalisées par un seul
-propriétaire et dont le devis des coûts subventionnables ou le montant de la
-subvention est inférieur respectivement à 15 000 francs ou à 4000 francs
-ainsi que celles qui sont réalisées par plusieurs propriétaires, par un
-syndicat d’améliorations foncières ou par une ou plusieurs communes et
-dont le devis des coûts subventionnables ou le montant de la subvention
-n’atteint pas respectivement 30 000 francs ou 8000 francs ne sont pas
+1 Les entreprises d’améliorations foncières réalisées par un seul propriétaire
+
+et dont le devis des coûts subventionnables ou le montant de la subvention
+4
+
+Améliorations foncières, subventions cantonales – A
+
+917.16
+
+est inférieur respectivement à 15 000 francs ou à 4000 francs ainsi que
+celles qui sont réalisées par plusieurs propriétaires, par un syndicat
+d’améliorations foncières ou par une ou plusieurs communes et dont le
+devis des coûts subventionnables ou le montant de la subvention n’atteint
+pas respectivement 30 000 francs ou 8000 francs ne sont pas
 subventionnées.
 2 Toutefois, pour les constructions rurales il n’est pas versé de subvention
 lorsque le montant de celle-ci est inférieur à 8000 francs.
@@ -264,13 +233,6 @@ Art. 8
 Les entreprises d’améliorations foncières énumérées ci-après peuvent être
 subventionnées avec le Fonds des améliorations foncières, jusqu’à
 concurrence des taux et des montants forfaitaires suivants :
-
-5
-
-Améliorations foncières, subventions cantonales – A
-
-917.16
-
 a) les études dans le domaine du génie rural et des bâtiments ruraux ainsi
 que l’application de techniques nouvelles dans ce domaine : jusqu’à un
 taux de 30 % ;
@@ -287,11 +249,18 @@ construction : jusqu’à un taux de 30 % ;
 f) ...
 Art. 9
 1 Les entreprises d’améliorations foncières figurant à l’article 8 let. a et c et
-celles qui sont réalisées par un seul propriétaire figurant aux lettres b, d et
-e et dont le devis des coûts subventionnables est inférieur à 15 000 francs
+celles qui sont réalisées par un seul propriétaire figurant aux lettres b, d et e
+et dont le devis des coûts subventionnables est inférieur à 15 000 francs
 ainsi que celles qui figurent aux lettres b, d et e, réalisées par plusieurs
 propriétaires, par un syndicat d’améliorations foncières ou par une ou
 plusieurs communes et dont le devis des coûts subventionnables n’atteint
+
+5
+
+Améliorations foncières, subventions cantonales – A
+
+917.16
+
 pas 30 000 francs, ne peuvent pas bénéficier des subventions du Fonds des
 améliorations foncières.
 2 Toutefois, pour les entreprises figurant à l’article 8 let. b, qui concernent
@@ -305,17 +274,12 @@ Art. 11
 Sont abrogés :
 a) l’arrêté du 4 février 1986 fixant le barème des subventions cantonales
 en faveur d’améliorations foncières (RSF 917.14) ;
-6
-
-Améliorations foncières, subventions cantonales – A
-
-917.16
-
 b) l’arrêté du 27 février 1979 concernant l’utilisation du Fonds des
 améliorations foncières (RSF 917.21).
 Art. 12
 1 Le présent arrêté entre en vigueur le 1er janvier 1996.
 2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
+
 imprimé en livrets.
 
-7
+6
