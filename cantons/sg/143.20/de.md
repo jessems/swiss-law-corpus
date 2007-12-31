@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "143.20"
 title: "Verordnung über den Staatsdienst"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/80369/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/80372/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16245"
 format: "pdf"
 ---
@@ -608,43 +608,43 @@ Abteilungen delegieren.
 Kompetenzen in Personalangelegenheiten an den Generalsekretär delegieren.
 3 Ist das Volk oder der Grosse Rat Wahlbehörde, liegen die Kompetenzen in
 Personalangelegenheiten bei der Regierung.
-Staatskanzlei
-Art. 69.
+Staatskanzlei und Finanzkontrolle
+Art. 69.21
 1
-Kompetenzen der Departemente gelten sachgemäss für die Staatskanzlei.
+Kompetenzen der Departemente gelten sachgemäss für die Staatskanzlei
+und die Finanzkontrolle.
 Zustimmung des Finanzdepartementes
 Art. 70.
-1 Der Zustimmung des Finanzdepartementes bedürfen dienstrechtliche
+1
+Der Zustimmung des Finanzdepartementes bedürfen dienstrechtliche
 Verfügungen der Wahlbehörde oder Regelungen der Departemente nach:
-a) Art. 12 der Besoldungsverordnung 21;
+a) Art. 12 der Besoldungsverordnung 22;
 b) Art. 24 Abs. 2 zweiter Satz und Art. 60 Abs. 2 dieser Verordnung.
 
 X. Personalamt
 Aufgaben
 a) im allgemeinen
 Art. 71.
-1
-Das Personalamt unterstützt Regierung und Departemente in der Umsetzung
+1 Das Personalamt unterstützt Regierung und Departemente in der Umsetzung
 der Personalpolitik und in der einheitlichen Anwendung des Personalrechts.
-2 Es informiert über wichtige Personalangelegenheiten und Fragen der
+2
+Es informiert über wichtige Personalangelegenheiten und Fragen der
 Personalpolitik.
-3
-Es beschafft sich die für seine Aufgabenerfüllung notwendigen
+3 Es beschafft sich die für seine Aufgabenerfüllung notwendigen
 Informationen direkt bei den Dienststellen.
 b) Stellungnahmen
 Art. 72.
-1
-Das Personalamt nimmt Stellung zu dienstrechtlichen Verfügungen der
+1 Das Personalamt nimmt Stellung zu dienstrechtlichen Verfügungen der
 Wahlbehörde und Regelungen der Departemente nach:
-a) Art. 5, Art. 7, Art. 14 Abs. 2 und Art. 15 der Besoldungsverordnung 22;
+a) Art. 5, Art. 7, Art. 14 Abs. 2 und Art. 15 der Besoldungsverordnung 23;
 b) Art. 7, Art. 27, Art. 31, Art. 32, Art. 50 Abs. 2 und Art. 51 Abs. 2, Art. 52
 sowie Anhang 5 Ziff. 2.2 dieser Verordnung.
 Antragsrecht
 Art. 73.
-1 Das Personalamt kann in Personalangelegenheiten der Regierung und den
+1
+Das Personalamt kann in Personalangelegenheiten der Regierung und den
 Departementen Anträge stellen.
-2
-Anträge der Departemente an die Regierung in allgemeinen
+2 Anträge der Departemente an die Regierung in allgemeinen
 Personalangelegenheiten werden dem Personalamt zur Stellungnahme
 unterbreitet.
 
@@ -667,12 +667,12 @@ Aufhebung bisherigen Rechts
 Art. 75.
 1 Aufgehoben werden:
 a) die Vollzugsverordnung zur Dienst- und Besoldungsordnung für das
-Staatspersonal vom 5. Dezember 197223;
-b) die Verordnung über das Personalamt vom 21. Dezember 197124;
+Staatspersonal vom 5. Dezember 197224;
+b) die Verordnung über das Personalamt vom 21. Dezember 197125;
 c) der Regierungsbeschluss über Beamtung und öffentlich-rechtliche
-Anstellung vom 15. Januar 199625.
+Anstellung vom 15. Januar 199626.
 Übergangsbestimmung
-Art. 76. 26
+Art. 76. 27
 Vollzugsbeginn
 Art. 77.
 1
@@ -681,16 +681,16 @@ Bestimmung ab 1. Juli 1996 angewendet.
 2
 Angewendet werden:
 a) Art. 25 Abs. 2, Art. 33, 42, 43, 45, 47, 59, Art. 70 lit. a und Art. 72 lit. a
-mit Vollzugsbeginn der Besoldungsverordnung27;
-b) Art. 10 und 11 nach besonderem Regierungsbeschluss 28.
+mit Vollzugsbeginn der Besoldungsverordnung28;
+b) Art. 10 und 11 nach besonderem Regierungsbeschluss 29.
 3 Die Vollzugsverordnung zur Dienst- und Besoldungsordnung für das
-Staatspersonal vom 5. Dezember 197229 wird wie folgt aufgehoben:
+Staatspersonal vom 5. Dezember 197230 wird wie folgt aufgehoben:
 1. Art. 2, 25 bis 27, 28 Abs. 2, Art. 33 Abs. 1, Art. 35, 45 bis 50 und 53 auf
-Vollzugsbeginn der Besoldungsverordnung30;
+Vollzugsbeginn der Besoldungsverordnung31;
 2. Art. 17 Abs. 3 bis 5, Art. 18 bis 21, Art. 69, 69bis und 69ter nach
-besonderem Regierungsbeschluss31.
+besonderem Regierungsbeschluss32.
 
-Schlussbestimmungen des IV. Nachtrags vom 29. Juni 200432
+Schlussbestimmungen des IV. Nachtrags vom 29. Juni 200433
 II.
 Die Höhe des erworbenen Anteils der nächsten Treueprämie nach dem
 bisherigen Recht bemisst sich nach den bisherigen Besoldungsansätzen:
@@ -716,7 +716,7 @@ Die Höhe des erworbenen Anteils nach dem bisherigen Recht bemisst sich
 sinngemäss nach Abs. 1 dieser Übergangsbestimmungen. Der Anteil wird
 nicht verzinst.
 
-Schlussbestimmung des V. Nachtrags vom 28. Juni 200533
+Schlussbestimmung des V. Nachtrags vom 28. Juni 200534
 II.
 Der Maximalanspruch auf Lohnfortzahlung nach der Geburt beträgt
 insgesamt 16 Wochen, wenn einerseits die Besoldung infolge
@@ -724,7 +724,7 @@ Schwangerschaft nach bisherigem Art. 48 dieses Erlasses ausgerichtet wird
 und anderseits die Besoldung nach Art. 16 der Besoldungsverordnung vom
 27. Februar 1996 ab 1. Juli 2005 zu erfolgen hat.
 
-Anhang 1
+Anhang 135
 Beamte
 Wahl durch die Regierung
 
@@ -732,59 +732,61 @@ Staatskanzlei
 -
 
 Volkswirtschaftsdepartement
-Kantonstierarzt
 Kantonsoberförster
 
-Departement für Inneres und Militär 34
+Departement des Innern
+Leiter Konkursamt
+
+Bildungsdepartement
 -
 
-Erziehungsdepartement
--35
-
 Finanzdepartement
-Leiter kantonales Steueramt 36
+Leiter kantonales Steueramt
 
 Baudepartement
-Leiter Amt für Umweltschutz
-Leiter Planungsamt
+Leiter Amt für Umwelt und Energie
+Leiter Amt für Raumentwicklung und Geoinformation
 
-Justiz- und Polizeidepartement 37
-Leiter Konkursamt
+Sicherheits- und Justizdepartement
 Polizeikommandant
 Leiter Ausländeramt
 Leiter Strassenverkehrs- und Schifffahrtsamt
-Leiter Strafanstalt Saxerriet
-Leiter Anstalt Bitzi
+Leiter Amt für Justizvollzug
 Staatsanwälte
-Polizeioffiziere38
+Polizeioffiziere36
 
 Gesundheitsdepartement
 Kantonsarzt
+Kantonstierarzt
 Kantonschemiker
 Kantonsapotheker
 
-Anhang 2
+Anhang 237
 Beamte
-Wahl durch Departemente, Staatskanzlei, Staatsanwaltschaft und Gerichte39
+Wahl durch Departemente, Staatskanzlei,
+Staatsanwaltschaft und Gerichte
 
 Staatskanzlei
 Leiter Rechtsdienst
 
 Volkswirtschaftsdepartement
 Leiter Rechtsdienst
-Tierschutzbeamter
-Tierarzt
 Kreisoberförster
-Fleischinspektoren
-Fleischkontrolleure
 
-Departement für Inneres und Militär 40
+Amt für Natur, Jagd und Fischerei
+Leiter Abteilung Natur- und Landschaftsschutz
+Wildhüter
+Fischereiaufseher
+
+Departement des Innern
 Leiter Rechtsdienst
+Zweigstellenleiter Konkursamt
+Konkursbeamte
 
-Erziehungsdepartement 41
+Bildungsdepartement
 Leiter Dienst für Recht und Personal
 
-Finanzdepartement42
+Finanzdepartement
 Leiter Rechtsdienst
 
 Kantonales Steueramt
@@ -795,39 +797,35 @@ Steuerkommissäre
 Veranlagungsbeamte
 Inventarisationsbeamte
 
-Amt für Jagd- und Fischerei
-Wildhüter
-Fischereiaufseher
-
-Baudepartement43
+Baudepartement
 Leiter Rechtsdienste
 
-Planungsamt
-Kreisleiter
-Leiter Natur- und Landschaftsschutz
+Amt für Raumentwicklung und Geoinformation
+Leiter Abteilung Bauen ausserhalb Bauzonen
+Kantonsgeometer
 
-Amt für Umweltschutz
+Amt für Umwelt und Energie
 Abteilungsleiter
-Leiter UVP-Fachstelle
+Leiter Sektion UVP und Planbeurteilung
 Leiter Schadendienst
 
-Justiz- und Polizeidepartement 44
+Sicherheits- und Justizdepartement
 Leiter Rechtsdienst
 Leiter Straf- und Massnahmenvollzug
-Zweigstellenleiter Konkursamt
-Konkursbeamte
+Leiter Strafanstalt Saxerriet
+Leiter Massnahmenzentrum Bitzi
 Stellvertretender Leiter Ausländeramt
 Leiter Abteilung Asyl Ausländeramt
-
 Polizeiunteroffiziere und Polizeibeamte
 
 Strassenverkehrs- und Schifffahrtsamt
-Leiter Abteilung Massnahmen
+Leiter Abteilung Personenzulassung
+
 Leiter Abteilung Prüfungen
 Leiter Abteilung Schifffahrt
 Unfallexperte
 
-Staatsanwaltschaft 45
+Staatsanwaltschaft 38
 Untersuchungsrichter
 Jugendanwälte
 Sachbearbeiter mit untersuchungsrichterlichen Befugnissen
@@ -836,57 +834,59 @@ Gesundheitsdepartement
 Leiter Rechtsdienst
 Lebensmittelinspektoren
 Lebensmittelkontrolleure
+Tierschutzbeamter
+Tierarzt
+Fleischinspektoren
+Fleischkontrolleure
 
-Gerichte46
-Gerichtsschreiber, wenn Stellvertreter des Einzelrichters47
+Gerichte
+Gerichtsschreiber, wenn Stellvertreter des Einzelrichters39
 
-Anhang 3
-Öffentlich-rechtliche Angestellte
+Anhang 340
+Öffentlich-rechtlich Angestellte
 Wahl durch die Regierung
 
-Staatskanzlei48
-Vizestaatssekretär49
+Staatskanzlei
+Vizestaatssekretär
 Mitarbeiter des Regierungspräsidenten
 Leiter Kommunikation
 Leiter Koordinationsstelle für Aussenbeziehungen
 
-Volkswirtschaftsdepartement50
+Volkswirtschaftsdepartement
 Generalsekretär
 Leiter Landwirtschaftsamt
 Leiter Amt für öffentlichen Verkehr
-Leiter Vermessungsamt
 Leiter Amt für Arbeit
 Leiter Amt für Wirtschaft
+Leiter Amt für Natur, Jagd und Fischerei
 
-Departement für Inneres und Militär 51
+Departement des Innern
 Generalsekretär
-Leiter Amt für berufliche Vorsorge und Stiftungen
+Leiter Amtsnotariate
 Leiter Amt für Bürgerrecht und Zivilstand
 Leiter Amt für Gemeinden
 Leiter Amt für Soziales
 Leiter Amt für Kultur
 Stiftsarchivar
-Leiter Amt für Militär und Zivilschutz
+Leiter Handelsregisteramt
 
-Erziehungsdepartement 52
+Bildungsdepartement
 Generalsekretär
 Leiter Amt für Volksschule
-Leiter Amt für Mittelschulen und Lehrerbildung
-Leiter Amt für Schulgemeinden
+Leiter Amt für Mittelschulen
+Leiter Amt für Hochschulen
 Leiter Amt für Sport
 Leiter Amt für Berufsbildung
 
-Finanzdepartement53
+Finanzdepartement
 Generalsekretär
 Leiter Personalamt
-Leiter Finanzverwaltung
-Leiter Dienst für Verwaltungscontrolling
-Leiter Dienst für Informatikplanung
-Leiter und Revisoren Finanzkontrolle
-Leiter Amt für Jagd und Fischerei
-Leiter Amt für Feuerschutz
 Leiter Personal- und Organisationsentwicklung
-Staatsbuchhalter
+Leiter Amt für Finanzdienstleistungen
+Leiter Dienst für Informatikplanung
+Leiter Finanzkontrolle
+Leiter Amt für Vermögensverwaltung
+Leiter Amt für Feuerschutz
 
 Baudepartement
 Generalsekretär
@@ -894,37 +894,30 @@ Kantonsbaumeister
 Kantonsingenieur
 Kantonaler Strasseninspektor
 
-Justiz- und Polizeidepartement 54
+Sicherheits- und Justizdepartement
 Generalsekretär
-Grundbuchinspektor
-Leiter Amtsnotariate
-Leiter Handelsregisteramt
-Stellvertreter des Leiters Handelsregisteramt
-Leiter Bewährungshilfe
-Leiter Jugendheim Platanenhof
+Leiter Amt für Militär und Zivilschutz
 
-Gesundheitsdepartement55
+Gesundheitsdepartement
 Generalsekretär
-Leiter Spitalamt
+Leiter Amt für Gesundheitsversorgung
 Verwaltungsleiter der Spitäler, Kliniken und Laboratorien
 Chefärzte
 Leitende Ärzte
 Pflegedienstleiter
 Schulleiter
 Leiter Amt für Gesundheitsvorsorge
+Leiter Amt für Gesundheits- und Verbraucherschutz
 
-Anhang 456
+Anhang 441
 Inkonvenienzzulagen
 
 1.Ansätze je Stunde
+Arbeit
 
 Werktag
 Samstag bis 12.00 Uhr
-Samstag ab 12.00 Uhr
-Ruhetag
-Nacht
 
-Arbeit
 Fr.
 
 Präsenzdienst
@@ -933,22 +926,36 @@ Fr.
 Bereitschaftsdienst
 Fr.
 
-2.50
-6.-6.-6.--
+2.90
 
-2.70
-2.70
-3.30
-2.70
+3.20
 
-1.90
-1.90
 2.40
-1.90
+
+Samstag ab 12.00 Uhr
+
+6.80
+
+3.20
+
+2.40
+
+Ruhetag
+Nacht
+
+6.80
+6.80
+
+3.80
+3.20
+
+2.90
+2.40
 
 2.Personal in Spitälern, in den psychiatrischen Kliniken, in den kantonalen
 Laboratorien, in den Anstalten des Straf- und Massnahmenvollzugs, in den
 Gefängnissen sowie bei der Kantonspolizei
+Arbeit
 
 Werktag
 Samstag bis 12.00 Uhr
@@ -956,7 +963,6 @@ Samstag ab 12.00 Uhr
 Ruhetag
 Nacht
 
-Arbeit
 Fr.
 
 Präsenzdienst
@@ -965,18 +971,21 @@ Fr.
 Bereitschaftsdienst
 Fr.
 
-6.-6.-6.-6.--
+6.80
+6.80
+6.80
+6.80
 
-2.70
-2.70
-3.30
-2.70
+3.20
+3.20
+3.80
+3.20
 
-1.90
-1.90
-1.90
 2.40
-1.90
+2.40
+2.40
+2.90
+2.40
 
 3.Ausschliesslich im Nachtdienst tätiges Personal
 Dem vollzeitbeschäftigten Personal, das in der Regel ausschliesslich im
@@ -1031,8 +1040,6 @@ Für Einzelmahlzeiten (Couponsystem) gelten folgende Ansätze:
 Verpflegung A
 Verpflegung B
 
-1.2Logis
-
 Frühstück
 Fr.
 
@@ -1051,6 +1058,8 @@ Fr.
 9.15
 6.10
 
+1.2Logis
+
 Die Bereitstellung von Logis durch die Anstalt wird nach den auf dem
 Wohnungsmarkt geltenden Mietzinsen an die Besoldung angerechnet.
 Das Personalamt legt Richtsätze fest.
@@ -1058,6 +1067,7 @@ Die Anstaltsverwaltung setzt den Betrag im Einzelfall fest.
 1.3Kostgeldrückvergütung
 
 Bei Dienstaussetzung infolge Ferien, Krankheit, Schwangerschaft und Geburt,
+
 Unfall und Militär-, Zivilschutz- oder zivilem Ersatzdienst wird eine
 Kostgeldrückvergütung ausgerichtet.
 Die Höhe je Tag richtet sich nach den Ansätzen unter Ziff. 1.1.
@@ -1108,24 +1118,25 @@ Die Höhe je Tag richtet sich nach den Ansätzen unter Ziff. 2.1.
 3.Anpassung an die Teuerung
 Die Ansätze nach Ziff. 1.1, 1.3, 2.1 und 2.3 dieses Anhangs erhöhen sich
 jährlich um den Prozentsatz der allgemeinen Besoldungsanpassungen nach
-Art. 21 und 22 der Besoldungsverordnung57.
+Art. 21 und 22 der Besoldungsverordnung42.
 Die Ansätze für Logis und Dienstwohnungen werden alle zwei Jahre neu
 festgesetzt.
 
-1 nGS 31-29; nGS 34-3; nGS 36-72. In Vollzug unter Vorbehalt von Art. 77
-Abs. 2 und 3 dieser Verordnung ab 1. Juli 1996. Geändert durch Nachtrag
-vom 17. November 1998, nGS 33-85; Art. 18 VGS vom 5. Dezember 2000,
-nGS 36-23 (sGS 814.11); II. Nachtrag vom 26. Juni 2001, nGS 36-61;
-V. Nachtrag vom 8. Oktober 2002, nGS 37-79; Abschnitt III des
+1 nGS 31-29; nGS 34-3; nGS 36-72; nGS 40-51. In Vollzug unter Vorbehalt
+von Art. 77 Abs. 2 und 3 dieser Verordnung ab 1. Juli 1996. Geändert durch
+Nachtrag vom 17. November 1998, nGS 33-85; Art. 18 VGS vom
+5. Dezember 2000, nGS 36-23 (sGS 814.11); II. Nachtrag vom 26. Juni 2001,
+nGS 36-61; V. Nachtrag vom 8. Oktober 2002, nGS 37-79; Abschnitt III des
 III. Nachtrags zum GeschR vom 11. November 2003, nGS 38-91 (sGS
 141.3); III. Nachtrag vom 9. Dezember 2003, nGS 39-3; IV. Nachtrag vom
-29. Juni 2004, nGS 39-102; V. Nachtrag vom 28. Juni 2005, nGS 40-50.
+29. Juni 2004, nGS 39-102; V. Nachtrag vom 28. Juni 2005, nGS 40-50;
+Abschnitt II Ziff. 2 des VI. Anhangs zum GeschR vom 30. Oktober 2007,
+nGS 42-101 (sGS 141.3); VI. Nachtrag vom 4. Dezember 2007, nGS 43-2.
 2 sGS 140.1.
 3 Fassung gemäss III. Nachtrag.
 4 Fassung gemäss V. Nachtrag.
 5 Fassung gemäss II. Nachtrag.
 6 sGS 143.2.
-
 7 Fassung gemäss II. Nachtrag.
 8 Fassung gemäss Nachtrag.
 9 Fassung gemäss II. Nachtrag.
@@ -1133,6 +1144,7 @@ III. Nachtrags zum GeschR vom 11. November 2003, nGS 38-91 (sGS
 11 Aufgehoben durch II. Nachtrag.
 12 Fassung gemäss IV. Nachtrag.
 13 Aufgehoben durch V. Nachtrag.
+
 14 Aufgehoben durch V. Nachtrag.
 15 Fassung gemäss V. Nachtrag.
 16 SR 834.1.
@@ -1141,42 +1153,25 @@ III. Nachtrags zum GeschR vom 11. November 2003, nGS 38-91 (sGS
 19 sGS 140.1.
 20 BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs
 (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
-21 sGS 143.2.
+21 Geändert durch VI. Nachtrag zum GeschR.
 22 sGS 143.2.
-23 nGS 27-42 (sGS 143.21).
-24 nGS 13-83 (sGS 143.8).
-25 nGS 31-30 (sGS 143.22).
-26 Überholt durch Vollzug.
-27 sGS 143.2.
-28 Vgl. Art. 28 AZV, sGS 143.22.
-29 nGS 27-42(sGS 143.21).
-30 sGS 143.2.
-31 Vgl. Art. 28 AZV, sGS 143.22.
-32 nGS 39-102
-33 nGS 40-50
-34 Fassung gemäss Nachtrag.
-35 Aufgehoben durch Nachtrag.
-36 Fassung gemäss Nachtrag.
-37 Fassung gemäss II. Nachtrag.
-38 Art. 18 PG, sGS 451.1.
-39 Fassung gemäss II. Nachtrag.
-40 Fassung gemäss Nachtrag.
-41 Fassung gemäss II. Nachtrag.
-42 Fassung gemäss II. Nachtrag.
-43 Fassung gemäss II. Nachtrag.
-44 Fassung gemäss II. Nachtrag.
-45 Art. 14 StP, sGS 962.1; eingefügt durch II. Nachtrag.
-46 Eingefügt durch II. Nachtrag.
-47 Art. 33 Abs. 1 lit. b GerG, sGS 941.1.
-48 Geändert durch Abschnitt III des III. Nachtrags zum GeschR; Fassung
-gemäss IV. Nachtrag.
-49 Sofern er gleichzeitig Leiter des Rechtsdienstes ist: Wahl durch
-Regierung als Beamter.
-50 Fassung gemäss II. Nachtrag.
-51 Fassung gemäss II. Nachtrag.
-52 Fassung gemäss II. Nachtrag.
-53 Fassung gemäss II. Nachtrag.
-54 Fassung gemäss II. Nachtrag.
-55 Fassung gemäss Nachtrag.
-56 Fassung gemäss II. Nachtrag.
-57 sGS 143.2.
+23 sGS 143.2.
+24 nGS 27-42 (sGS 143.21).
+25 nGS 13-83 (sGS 143.8).
+26 nGS 31-30 (sGS 143.22).
+27 Überholt durch Vollzug.
+28 sGS 143.2.
+29 Vgl. Art. 28 AZV, sGS 143.22.
+30 nGS 27-42(sGS 143.21).
+31 sGS 143.2.
+32 Vgl. Art. 28 AZV, sGS 143.22.
+33 nGS 39-102
+34 nGS 40-50
+35 Geändert durch VI. Nachtrag zum GeschR.
+36 Art. 18 PG, sGS 451.1.
+37 Geändert durch VI. Nachtrag zum GeschR.
+38 Art. 14 StP, sGS 962.1.
+39 Art. 33 Abs. 1 lit. b GerG, sGS 941.1.
+40 Geändert durch VI. Nachtrag zum GeschR.
+41 Fassung gemäss VI. Nachtrag.
+42 sGS 143.2.
