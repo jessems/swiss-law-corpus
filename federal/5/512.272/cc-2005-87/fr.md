@@ -4,8 +4,8 @@ sr: "512.272"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/87"
 title: "Ordonnance du 26 janvier 2005 sur la commission de surveillance de la formation aéronautique des candidats pilotes militaires, pilotes professionnels, moniteurs de vol et éclaireurs parachutistes"
 lang: "fr"
-version: "2006-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/87/20060301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-87-20060301-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/87/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-87-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance
 sur la commission de surveillance de la formation aéronautique
 des candidats pilotes militaires, pilotes professionnels,
 moniteurs de vol et éclaireurs parachutistes
-du 26 janvier 2005 (Etat le 14 février 2006)
+du 26 janvier 2005 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 103a, al. 4, de la loi fédérale du 21 décembre 1948 sur l’aviation (LA)1,
@@ -85,11 +85,10 @@ des cours et des mesures particulières en faveur de la formation aéronautique.
 3 Elle traite, en première instance, les demandes litigieuses d’ordre pécuniaire et
 
 administratif, formées par la Confédération ou contre elle en relation avec la sélection des candidats.
-4 Ces décisions de la commission de surveillance peuvent faire l’objet d’un recours
-devant la Commission de recours DDPS.
+4 ...5
 5 La procédure est régie par la loi fédérale du 20 décembre 1968 sur la procédure
 
-administrative5.
+administrative6.
 Art. 4
 
 Délibération
@@ -120,7 +119,7 @@ Indemnités
 Les indemnités journalières pour les séances de la commission, le remboursement
 des frais de déplacement et les autres indemnités ainsi que le remboursement des
 frais d’expertise sont fixés dans l’ordonnance du 3 juin 1996 sur les commissions
-extraparlementaires, les organes de direction et les représentants de la Confédération6.
+extraparlementaires, les organes de direction et les représentants de la Confédération7.
 Art. 7
 
 Rapport
@@ -129,9 +128,12 @@ A la fin de chaque année, la commission rédige un rapport d’activité succin
 l’intention du département.
 5
 6
+7
 
 2
 
+Abrogé par le ch. IV 12 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 RS 172.021
 RS 172.31
 
@@ -154,21 +156,21 @@ fonction sur les faits confidentiels portés à leur connaissance au cours de le
 activités au service de la commission.
 2 La commission fait office d’autorité supérieure compétente pour libérer du secret
 
-de fonction en vertu de l’art. 320, ch. 2, du code pénal7.
+de fonction en vertu de l’art. 320, ch. 2, du code pénal8.
 Art. 10
 
 Abrogation du droit en vigueur
 
 Le règlement du 8 décembre 1980 sur la commission de surveillance de l’instruction
-aéronautique préparatoire8 est abrogé.
+aéronautique préparatoire9 est abrogé.
 Art. 11
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 15 février 2005.
 
-7
 8
+9
 
 RS 311.0
 Non publié au RO.
