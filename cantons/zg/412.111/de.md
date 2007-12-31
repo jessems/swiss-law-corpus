@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.111"
 title: "Verordnung zum Schulgesetz"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/112085/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/112089/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20798"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ GS 412.11
 2)
 
 1
-2. A. – 1. 1. 2008 – 3
+2. A. – 10. 4. 2008 – 4
 
 412.111
 2
@@ -150,7 +150,7 @@ Fassung gemäss Änderung vom 23. Nov. 1999 (GS 26, 483); in Kraft am 1. Aug. 20
 2)
 
 3
-2. A. – 1. 1. 2008 – 3
+2. A. – 10. 4. 2008 – 4
 
 412.111
 2
@@ -163,20 +163,7 @@ Kirchen gemäss § 14bis Abs. 1 des Schulgesetzes erteilte Religionsunterricht
 im Umfang von maximal 3/4 – 11/2 Stunden vom 2. bis 6. Schuljahr bzw.
 3/4 Stunden vom 7. bis 9. Schuljahr.1)
 
-§7
-Klassengrössen
-1
-Zeitlich verschobener Unterricht in zwei getrennten Gruppen (alternierender Unterricht) setzt voraus, dass eine Regelklasse mindestens 16 Schüler
-zählt.
-2
-Für Wahlfächer gilt eine Minimalklassengrösse von sechs Schülern.
-3
-Die Direktion für Bildung und Kultur kann auf Gesuch des Rektors und
-auf Antrag des Amts für gemeindliche Schulen Ausnahmen bewilligen. Ausnahmebewilligung für alternierenden Unterricht können insbesondere dann
-erteilt werden, wenn die vorausgesetzte Klassengrösse knapp unterschritten
-wird und wenn in der betreffenden Klasse mindestens 1⁄3 fremdsprachige Kinder und/oder Kinder mit Lern- und Verhaltensschwierigkeiten unterrichtet
-werden.1)
-§ 7bis 2)
+§ 72)
 Kooperative Oberstufe
 1
 Niveaukurse mit zwei unterschiedlichen Leistungsanforderungen werden in Mathematik und spätestens ab 2. Semester der 1. Klasse in Französisch
@@ -191,15 +178,6 @@ des Schulgesetzes.
 Schulversuche
 1
 Sofern aus einem Schulversuch, der vom Kanton veranlasst wird, Mehrkosten für eine Gemeinde entstehen, hat der Kanton diese zu tragen.
-1)
-2)
-
-4
-
-Fassung gemäss Änderung vom 21. Aug. 2007 (GS 29, 309); in Kraft am 1. Aug. 2007.
-Fassung gemäss Änderung vom 31. Aug. 1999 (GS 26, 391); in Kraft am 1. Aug. 2000.
-
-412.111
 2
 Wenn eine Gemeinde mit Bewilligung des Regierungsrates einen Schulversuch durchführt, kann sich der Kanton an den Kosten beteiligen, sofern der
 Versuch im kantonalen Interesse liegt.
@@ -211,7 +189,15 @@ c) die Begleitung und die Auswertung des Versuchs;
 d) die Information der Eltern und die Zusammenarbeit mit ihnen;
 e) Kostenvoranschlag;
 f) die Bedeutung für den Kanton.
+1)
+2)
 
+4
+
+Fassung gemäss Änderung vom 21. Aug. 2007 (GS 29, 309); in Kraft am 1. Aug. 2007.
+Fassung gemäss Änderung vom 31. Aug. 1999 (GS 26, 391); in Kraft am 1. Aug. 2000.
+
+412.111
 § 8 bis 1)
 Schulaufsicht
 1
@@ -228,33 +214,39 @@ Schulgesetzgebung. Diese melden der Schulaufsicht jährlich die von der
 Schulkommission beschlossenen schul- und unterrichtsfreien Halbtage.
 4
 Die Schulaufsicht instruiert Gesuche für die Zulassung von Privatschulen.
-§9
+§ 92)
 Lehrmittel
 1
 Der Einkauf, die Lagerung und Verteilung der von der Direktion für
-Bildung und Kultur beschlossenen Lehrmittel erfolgt durch das kantonale
-Lehrmitteldepot.1)
+Bildung und Kultur beschlossenen Lehrmittel erfolgt durch die kantonale
+Lehrmittelzentrale.
 2
+Sie stellt den gemeindlichen Schulen, den öffentlich-rechtlich anerkannten Kirchen sowie den Privatschulen 50 % des Kaufpreises der von ihnen
+bezogenen Lehrmittel in Rechnung.
+3
 Die Gemeinden haben eine Lehrmittelverwaltung einzurichten, welche
-die Lehrmittel beim kantonalen Lehrmitteldepot für die gemeindlichen Schulen bestellt, abholt und verteilt.
+die Lehrmittel bei der kantonalen Lehrmittelzentrale für die gemeindlichen
+Schulen bestellt, abholt und verteilt.
 § 10
 Elternbeiträge
 1
 Die Gemeinden sind berechtigt, für folgende Aufwendungen von den
 Eltern Beiträge zu verlangen:
-1)
-
-Fassung gemäss Änderung vom 21. Aug. 2007 (GS 29, 309); in Kraft am 1. Aug. 2007.
-
-5
-2. A. – 1. 1. 2008 – 3
-
-412.111
 a) Verpflegungskosten bei Klassenlagern, Arbeits- und Projektwochen und
 Lehrausgängen;
 b) Reise-, Verpflegungs- und Unterkunftskosten bei Schulreisen und freiwilligen Schul- und Klassenlagern, insbesondere auch bei Lagern im Rahmen der Sportwoche;
 c) Kosten für die Mittagsverpflegung und Betreuungsangebote;
 d) Schulbus;
+1)
+2)
+
+Fassung gemäss Änderung vom 21. Aug. 2007 (GS 29, 309); in Kraft am 1. Aug. 2007.
+Fassung gemäss Änderung vom 15. Jan. 2008 (GS 29, 623); in Kraft am 1. Jan. 2008.
+
+5
+2. A. – 10. 4. 2008 – 4
+
+412.111
 e) zusätzliche Schulangebote gemäss § 19 des Schulgesetzes;
 f) Schulzahnarzt-Dienst gemäss § 43 Abs. 1 des Schulgesetzes.
 2
@@ -262,10 +254,69 @@ Die Anschaffung des persönlichen Schul- und Gebrauchsmaterials ist
 Sache der Eltern.
 3
 Nach Absprache mit den Eltern können für die Herstellung von Gegenständen mit bleibendem Wert Beiträge erhoben werden.
-§ 11
-Sonderschulkonzept
-Das Sonderschulkonzept wird in einem separaten Regierungsratsbeschluss geregelt.
+
 3. Abschnitt
+Sonderschulung 1)
+§ 111)
+Verfahren
+1
+Die Zuweisung zu einer Sonderschulung richtet sich nach Anhang I, die
+Zuweisung von Kindern zu Massnahmen der Frühförderung nach Anhang II.
+2
+Bei einer Sonderschulung im Zusammenhang mit medizinischen, sozialfürsorgerischen oder jugendstrafrechtlichen Massnahmen beantragt die abklärende Stelle bei der Direktion für Bildung und Kultur den Kantonsbeitrag
+an das Schulgeld.
+3
+Für Massnahmen der Frühförderung melden die Erziehungsberechtigten
+ihr Kind direkt beim Heilpädagogischen Dienst Zug an.
+§ 11bis 1)
+Beiträge
+1
+Die Kantons- und Gemeindebeiträge werden in Form von Pauschalen
+gewährt. Die Höhe der Pauschalen und der Zahlungsmodus werden in den
+Leistungsvereinbarungen geregelt. Die Pauschale wird erstmalig vom Regierungsrat festgelegt. Die Direktion für Bildung und Kultur stellt den Gemeinden deren Anteil in Rechnung.
+2
+Die Eltern haben pro Kalenderjahr an das Kostgeld einen Beitrag von
+Fr. 2700. – bei internem bzw. Fr. 1000. – bei externem Schulbesuch sowie
+anfällige Nebenkosten zu zahlen. Dieser wird von den Schulen in der Regel
+quartalsweise direkt den Eltern in Rechnung gestellt. Bei Ein- oder Austritten
+während des Schuljahres reduziert sich der Kostgeldbeitrag anteilsmässig.
+3
+Erfolgt die Zuweisung in eine Sonderschule direkt durch die Erziehungsberechtigten, jedoch ohne Entscheid durch die Gemeinde und ohne
+kantonalen Finanzierungsentscheid, entfällt der Kantonsbeitrag.
+1)
+
+6
+
+Fassung gemäss Änderung vom 15. Jan. 2008 (GS 29, 623); in Kraft am 1. Jan. 2008.
+
+412.111
+§ 11ter 1)
+Zuständige Instanzen
+1
+Die Direktion für Bildung und Kultur bezeichnet jene Sonderschulen,
+für die aufgrund von Art. 31 ff. der Interkantonalen Vereinbarung für Soziale
+Einrichtungen IVSE2) Kostenübernahmegarantien beantragt und Vergütungen
+beansprucht werden können. Die Aufnahme einer Schule in eine entsprechende Liste setzt voraus, dass die Schulen einen pädagogisch, therapeutisch
+und wirtschaftlich einwandfreien Betrieb gewährleisten.
+2
+Die kantonale Verbindungsstelle hat im Sinne von Art. 11 der IVSE
+folgende Aufgaben. Sie
+a) holt die Kostenübernahmegarantien ein;
+b) bearbeitet Gesuche um Kostenübernahmegarantien;
+c) koordiniert die Informationen und die Geschäftsbearbeitung mit den Verwaltungen sowie den Einrichtungen und deren Vertretungen innerhalb des
+Kantons;
+d) koordiniert die Information und die Geschäftsbearbeitung mit den Verbindungsstellen anderer Vereinbarungskantone;
+e) führt ein Register über die erteilten Kostenübernahmegarantien;
+f) nimmt an den Sitzungen der Regionalkonferenz teil.
+3
+Die Finanzkontrolle hat folgende Aufgaben. Sie
+a) prüft, ob die zugerischen Schulen im Sinne von Art. 33 der IVSE über eine
+wirtschaftliche Betriebsführung verfügen und im Sinne von Art. 34 der
+IVSE eine Kostenrechnung führen;
+b) prüft in Zusammenarbeit mit der Direktion für Bildung und Kultur die
+Betriebsrechnungen dieser Schulen. Sie kann weitere Unterlagen anfordern.
+
+4. Abschnitt
 
 Gemeindliche Schuldienste
 A. Schularzt-Dienst
@@ -274,20 +325,28 @@ Organisation
 1
 Für jede Gemeinde ist vom Gemeinderat ein Schularzt zu bezeichnen,
 der die gemeindlichen Kindergärten und Schulen ärztlich zu betreuen hat.
+1)
+2)
+
+Fassung gemäss Änderung vom 15. Jan. 2008 (GS 29, 623); in Kraft am 1. Jan. 2008.
+BGS 861.52
+
+7
+2. A. – 10. 4. 2008 – 4
+
+412.111
 2
 Der Schularzt koordiniert seine Tätigkeit mit dem Rektorat. Fachtechnischer Vorgesetzter ist der Kantonsarzt.
 3
 Er untersteht der amtlichen Schweigepflicht. Die Wahrung des ärztlichen Berufsgeheimnisses bleibt in jedem Fall vorbehalten.
 4
 Als Schulärzte sind nur Ärzte wählbar, die im Besitze der Berufsausübungsbewilligung der Gesundheitsdirektion sind.
+
 § 13
 Aufgaben
 1
 Der Schularzt hat folgende Aufgaben:
 a) er berät die Schulbehörden und die Lehrerschaft in allen die Schule belangenden Fragen der Gesundheitspflege und der Präventivmedizin;
-6
-
-412.111
 b) er überwacht den Gesundheitszustand aller Schüler und untersucht zu diesem Zweck die Kindergartenschüler unmittelbar vor der Einschulung und
 die übrigen Schüler im 4. und 9. Schuljahr. Das Untersuchungsergebnis ist
 in die ärztliche Schülerkarte einzutragen. Die Gemeinden regeln deren
@@ -309,25 +368,22 @@ den öffentlich-rechtlichen Schulen zu organisieren.
 2
 Diese Schulen bezeichnen ihren Schularzt unter Mitteilung an die Gesundheitsdirektion und die Direktion für Bildung und Kultur selber.
 3
-Der Schularzt erstattet jährlich dem Kantonsarzt zuhanden des Erziehungsrates einen Tätigkeitsbericht.1)
+Der Schularzt erstattet jährlich dem Kantonsarzt zuhanden der Direktion
+für Bildung und Kultur einen Tätigkeitsbericht.1)
+1)
 
+8
+
+Fassung gemäss Änderung vom 21. Aug. 2007 (GS 29, 309); in Kraft am 1. Aug. 2007.
+
+412.111
 B. Schulzahnarzt-Dienst
-§ 152)
+§ 151)
 Organisation
 1
 Jede Gemeinde organisiert für die Kindergartenschüler und die schulpflichtigen Kinder, deren Erziehungsberechtigte in der Gemeinde Wohnsitz
 haben, einen Schulzahnarzt-Dienst.
-1)
-2)
-
-Fassung gemäss Änderung vom 21. Aug. 2007 (GS 29, 309); in Kraft am 1. Aug. 2007.
-Fassung gemäss Änderung vom 18. Sept. 2001 (GS 27, 201) und 19. Dez. 2006; in Kraft am 22. Sept. 2001,
-resp. 23. Dez. 2006.
-
-7
-2. A. – 1. 1. 2008 – 3
-
-412.111
+2
 Dieser umfasst:
 a) einen jährlichen Untersuch
 b) die konservierende Behandlung
@@ -336,16 +392,14 @@ c) die Behandlung beitragsberechtigter kieferorthopädischer Fälle.
 Die Direktion für Bildung und Kultur sowie die Gesundheitsdirektion
 erlassen Bestimmungen über die Beitragsberechtigung von kieferorthopädischen Fällen. Sie beauftragen auf Vorschlag der Zahnärztegesellschaft einen
 Kieferorthopäden SSO als Begutachter, der über die Beitragsberechtigung jener Fälle entscheidet, die von einem Allgemeinpraktiker zur Behandlung vorgeschlagen werden.
-2
-
-§ 161)
+§ 162)
 Finanzielles
 Die Gemeinden leisten Beiträge, unter Berücksichtigung der finanziellen
 Verhältnisse der Erziehungsberechtigten, für konservierende Behandlungen
 bis zum Abschluss des 9. Schuljahres und für kieferorthopädische Fälle bis
 längstens zwei Jahre nach Abschluss der obligatorischen Schulzeit.
-§ 17 …2)
-4. Abschnitt
+§ 17 …3)
+5. Abschnitt
 
 Kantonale Schuldienste
 § 18
@@ -354,20 +408,23 @@ Schulpsychologischer Dienst
 Der Schulpsychologische Dienst hat folgende Aufgaben:
 a) die Abklärung von Lern-, Leistungs- und Verhaltensstörungen sowie die
 Abklärung der Schulreife und der Kleinklassen- oder Sonderschulbedürftigkeit;
+Fassung gemäss Änderung vom 18. Sept. 2001 (GS 27, 201) und 19. Dez. 2006; in Kraft am 22. Sept. 2001,
+resp. 23. Dez. 2006.
+2)
+Fassung gemäss Änderung vom 19. Dez. 2006 (GS 28,949); in Kraft am 23. Dez. 2006.
+3)
+Aufgehoben durch Änderung vom 19. Dez. 2006 (GS 28, 949); in Kraft am 23. Dez. 2006.
+1)
+
+9
+2. A. – 10. 4. 2008 – 4
+
+412.111
 b) die Beratung von Eltern, Lehrpersonen, Fachstellen und Schulbehörden
 bei schulischen, psychischen und erzieherischen Problemen von Kindern
 sowie in Zusammenhang mit der Schulwahl;
 c) die Behandlung von psychisch bedingten Lern-, Leistungs- und Verhaltensschwierigkeiten, bzw. die Vermittlung und Koordination dieser Behandlung;
 d) die Information von Eltern, Lehrpersonen, Fachstellen und Schulbehörden über schulpsychologische Probleme;
-1)
-2)
-
-8
-
-Fassung gemäss Änderung vom 19. Dez. 2006 (GS 28,949); in Kraft am 23. Dez. 2006.
-Aufgehoben durch Änderung vom 19. Dez. 2006 (GS 28, 949); in Kraft am 23. Dez. 2006.
-
-412.111
 e) die Zusammenarbeit mit Schuldiensten und weiteren Fachstellen;
 f) die Mitarbeit in schulischen und pädagogischen Kommissionen.
 2
@@ -394,23 +451,22 @@ Gymnasiums Menzingen.
 Die Beratungsergebnisse dürfen nur mit ausdrücklicher Zustimmung der
 Ratsuchenden an Dritte weitergegeben werden.
 § 20 …2)
-§ 21
-Verkehrsinstruktion
-1
-Die Verkehrsinstruktion erzieht die Kinder zum richtigen und verantwortungsbewussten Verhalten im Strassenverkehr.
-2
-Der Bildungsrat regelt die Durchführung in Zusammenarbeit mit der
-Polizei.1)
 1)
 2)
 
 Fassung gemäss Änderung vom 21. Aug. 2007 (GS 29, 309); in Kraft am 1. Aug. 2007.
 Aufgehoben durch Änderung vom 21. Aug. 2007.
 
-9
-2. A. – 1. 1. 2008 – 3
+10
 
 412.111
+§ 21
+Polizeiliche Präventionsmassnahmen
+1
+Die Polizei unterrichtet die Schülerinnen und Schüler im verantwortungsbewussten Verhalten im Strassenverkehr und führt an den Schulen Präventionskampagnen im Bereich Gewalt durch.1)
+2
+Der Bildungsrat regelt die Durchführung in Zusammenarbeit mit der
+Polizei.2)
 § 22
 Didaktisches Zentrum
 1
@@ -418,8 +474,8 @@ Das Didaktische Zentrum ist die kantonale Dokumentations- und Verleihstelle für
 2
 Es steht allen Lehrpersonen der Schulen im Kanton Zug, den gemeindlichen und kantonalen Erziehungsbehörden, den zugerischen und den an der
 Pädagogischen Hochschule Zentralschweiz Zug Studierenden sowie im
-Rahmen des bestehenden Angebotes auch den Kursleitern der Erwachsenenbildungsinstitutionen im Kanton Zug zur Verfügung.1)
-§ 22 bis 1)
+Rahmen des bestehenden Angebotes auch den Kursleitern der Erwachsenenbildungsinstitutionen im Kanton Zug zur Verfügung.2)
+§ 231)
 Lehrberechtigung
 1
 Wer im Besitz eines anerkannten Lehrdiploms ist, kann ohne zusätzliche
@@ -433,71 +489,85 @@ Als anerkannt gelten zudem die von der Eidgenössischen Hochschule
 für Sport oder früher von der ETH und kantonalen Universitäten erteilten
 Lehrdiplome für den Turn- und Sportunterricht.
 4
+Die Direktion für Bildung und Kultur führt eine Liste der in der Schweiz
+angebotenen Ausbildungsgänge, die zum Unterrichten eines oder mehrerer
+Fächer an den gemeindlichen und privaten Schulen der Vorschulstufe, Primarstufe und Sekundarstufe I berechtigen.1)
+5
 Stehen nicht genügend Bewerbende mit einem entsprechenden Diplom
 zur Verfügung, so erteilt die Direktion für Bildung und Kultur im Einzelfall
 eine befristete Lehrbewilligung.
-5
+1)
+2)
+
+Fassung gemäss Änderung vom 15. Jan. 2008 (GS 29, 623); in Kraft am 1. Jan. 2008.
+Fassung gemäss Änderung vom 21. Aug. 2007 (GS 29, 309); in Kraft am 1. Aug. 2007.
+
+11
+2. A. – 10. 4. 2008 – 4
+
+412.111
+6
 Eine befristete Lehrbewilligung kann verlängert werden, wenn die
 Gemeinde nachweist, dass in der Zwischenzeit keine geeignete Lehrperson
 mit dem erforderlichen Lehrdiplom gefunden werden konnte oder wenn sich
 die betreffende Lehrperson nachweislich an einer anerkannten Pädagogischen Hochschule zur Nachqualifikation angemeldet hat.
-6
+7
 Für die Zulassung und die Wahl der Lehrer für den Religionsunterricht
 sind die Kirchen zuständig.
 
-1)
+§ 23bis 1)
+Entzug der Lehrberechtigung
+1
+Die Gemeinden können bei Vorliegen entsprechender Gründe der
+Direktion für Bildung und Kultur beantragen, einer Lehrperson die Lehrberechtigung für den Unterricht im Kanton Zug zu entziehen.
+2
+Diese entscheidet über einen allfälligen Entzug und gibt nach Rechtskraft ihres Entscheides im Sinne von Art. 12bis der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen2) dem Generalsekretariat der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren dazu folgende Personendaten bekannt:
+a) Name der Lehrperson
+b) Datum des Lehrdiploms
+c) Daten des Entzugsentscheides
+d) Entzugsbehörde
+e) Dauer des Entzugs.
 
-Fassung gemäss Änderung vom 21. Aug. 2007 (GS 29, 309); in Kraft am 1. Aug. 2007.
-
-10
-
-412.111
-5. Abschnitt
+6. Abschnitt
 
 Lehrer
-§ 23
+§ 241)
 Lehrerberatung
 1
 Die Gemeinden sorgen dafür, dass Lehrpersonen während den ersten
 zwei Jahren ihrer Lehrtätigkeit sowie bei einem Stufenwechsel durch erfahrene Kollegen in pädagogischer, didaktischer und administrativer Hinsicht
 beraten und begleitet werden. Das Rektorat ist für die Organisation verantwortlich. Es informiert die Direktion für Bildung und Kultur zu Beginn des
 Schuljahres über die angeordneten Betreuungen.
+1)
+2)
+
+Fassung gemäss Änderung vom 15. Jan. 2008 (GS 29, 623); in Kraft am 1. Jan. 2008.
+BGS 411.2
+
+12
+
+412.111
 2
-Die Direktion für Bildung und Kultur kann mit einer Lehrerorganisation
-die finanzielle Unterstützung einer weitergehenden Lehrerberatung vereinbaren. Diese Lehrerberatung hat sich auf persönliche Probleme in fachlichen,
-didaktischen, pädagogischen und schulorganisatorischen Belangen zu beschränken. Der Kantonsbeitrag beläuft sich auf maximal 40 % der Besoldungskosten. Er setzt voraus, dass sich die Ratsuchenden an den Kosten beteiligen, wenn die Beratung im Wesentlichen personenbezogene Fragen betrifft.
-3
-Die Gemeinden gewähren für die weitergehende Lehrerberatung einen
-Betrag entsprechend dem Kantonsbeitrag und der Anzahl Lehrpersonen
-(exkl. Musikschullehrpersonen) in der betreffenden Gemeinde.1)
-§ 24
-Kantonale Lehrerfortbildungskurse
+Die weitergehende Lehrerberatung berät die Lehrpersonen bei persönlichen Problemen in fachlichen, didaktischen, pädagogischen und schulorganisatorischen Belangen. Der Kantonsbeitrag beläuft sich auf maximal
+50 % der Betriebskosten.
+
+§ 25
+Kantonale Lehrerweiterbildungskurse 1)
 1
 Kurse, durch welche schulische Neuerungen eingeführt werden, können
 in der Unterrichtszeit angesetzt werden. Alle übrigen Kurse finden ausserhalb
 der Unterrichtszeit statt.
 2
 Der Kanton trägt die Kosten für die vom Bildungsrat beschlossenen Kurse; ein Anspruch auf Spesenentschädigung besteht nicht. Teilnehmerbeiträge
-können erhoben werden für:1)
+können erhoben werden für:2)
 a) Verpflegungs- und Unterkunftskosten;
 b) Kosten für teure Materialien zur Herstellung von Produkten, die in den
 Besitz des Teilnehmers übergehen.
-§ 25 …2)
 
-1)
-2)
-
-Fassung gemäss Änderung vom 21. Aug. 2007 (GS 29, 309); in Kraft am 1. Aug. 2007.
-Aufgehoben durch Änderung vom 21. Aug. 2007.
-
-11
-2. A. – 1. 1. 2008 – 3
-
-412.111
-§ 26
-Intensivfortbildung
+§ 261)
+Intensivweiterbildung
 1
-Die Intensivfortbildung dient den Lehrern dazu, sich im Rahmen einer
+Die Intensivweiterbildung dient den Lehrern dazu, sich im Rahmen einer
 maximal 12 Wochen dauernden besoldeten Freistellung vom Unterricht mit
 den zentralen Fragen des Berufes vertieft auseinanderzusetzen. Dabei geht es
 insbesondere darum,
@@ -507,14 +577,23 @@ eigene Berufsarbeit zu überprüfen;
 c) Mut und Energie zu schöpfen, in der eigenen Alltagsarbeit auf Bestehendes aufzubauen, Neues zu versuchen und offen zu sein für die Anliegen
 der Arbeits- und Gesprächspartner.
 2
-Die Intensivfortbildung wird in erster Linie als institutionalisierter Kurs
-mit Mitgestaltungsmöglichkeit der Teilnehmer angeboten. In zweiter Linie
-kann sie auch für ein individuell zusammengestelltes Programm gewährt werden.
+Die Intensivweiterbildung wird in erster Linie als institutionalisierter
+Kurs mit Mitgestaltungsmöglichkeit der Teilnehmer angeboten. In zweiter
+Linie kann sie auch für ein individuell zusammengestelltes Programm gewährt werden.
 3
-Die Einzelheiten sind in einem separaten Regierungsratsbeschluss
-geregelt.
+Die Einzelheiten sind in einem separaten Reglement3) festgelegt.
+Fassung gemäss Änderung vom 15. Jan. 2008 (GS 29, 623); in Kraft am 1. Jan. 2008.
+Fassung gemäss Änderung vom 21. Aug. 2007 (GS 29, 309); in Kraft am 1. Aug. 2007.
+3)
+BGS 412.35
+1)
+2)
 
-6. Abschnitt
+13
+2. A. – 10. 4. 2008 – 4
+
+412.111
+7. Abschnitt
 
 Kommissionen und Beauftragte
 § 27
@@ -531,19 +610,10 @@ abschliessend bestimmt sind.
 Die Schulordnung und die Disziplinarordnung bedürfen im Sinne von
 § 36 Abs. 1 Ziffer 2 des Gemeindegesetzes1) der Genehmigung der Direktion
 für Bildung und Kultur.2)
-
-1)
-2)
-
-BGS 171.1
-Fassung gemäss Änderung vom 21. Aug. 2007 (GS 29, 309); in Kraft am 1. Aug. 2007.
-
-12
-
-412.111
 § 28
 Fachkommissionen
 Die Direktion für Bildung und Kultur kann im Rahmen des Voranschlagskredites und nach Rücksprache mit den gemeindlichen Schulbehörden einzelne Mitglieder von Fachkommissionen teilweise vom Unterricht entlasten.
+
 § 29
 Projektleiter und Fachbeauftragte
 1
@@ -551,37 +621,26 @@ Die Direktion für Bildung und Kultur kann im Rahmen des Voranschlagskredites f�
 2
 Der Tätigkeitsbereich, die Entschädigung und eine allfällige Unterrichtsentlastung sowie der zeitliche Rahmen dieser Aufträge sind vertraglich
 zu regeln.
-7. Abschnitt
+
+1)
+2)
+
+BGS 171.1
+Fassung gemäss Änderung vom 21. Aug. 2007 (GS 29, 309); in Kraft am 1. Aug. 2007.
+
+14
+
+412.111
+8. Abschnitt
 
 Schulanlagen
-§ 30
-Genehmigungsverfahren
-1
-Vor der definitiven Planung von Schulanlagen hat die Gemeinde den Erziehungsrat über die Bedürfnisabklärung, die Bauabsicht, den vorgesehenen
-Standort und das Raumprogramm zu orientieren. Mit den detaillierten Projektierungsarbeiten darf erst begonnen werden, wenn der Erziehungsrat der
-beabsichtigten Planung zugestimmt hat.
-2
-Vor Beginn der Bauarbeiten sind die Pläne, der Kostenvoranschlag sowie
-die detaillierte Aufstellung der Nutzflächen dem Regierungsrat zur Genehmigung einzureichen. Der Regierungsrat entscheidet auf Antrag des Erziehungsrates sowie nach Vorprüfung durch das Hochbauamt über die Genehmigung des Projektes und sichert den voraussichtlichen Kantonsbeitrag zu.
-3
-Die Direktion für Bildung und Kultur kann in dringenden Fällen einen
-vorzeitigen Baubeginn bewilligen.1)
+§ 30 …1)
 § 312)
 Beitragsberechtigte Anlagen
 1
 Folgende Schulanlagen sind beitragsberechtigt:
 a) Schulhäuser, Turnhallen, Lernschwimmbecken, Pausen- und Turnplätze,
-Spielwiesen. Dies gilt auch für Räumlichkeiten der Rektorate und Schul1)
-2)
-
-Fassung gemäss § 5 Bst. c) DelV vom 23. Nov. 1999 (GS 26, 471); in Kraft am 1. Jan. 2000.
-Fassung gemäss Änderung vom 9. Juli 2002 (GS 27, 439); in Kraft am 20. Juli 2002.
-
-13
-2. A. – 1. 1. 2008 – 3
-
-412.111
-hausleitungen sowie maximal zwei Hauswartswohnungen pro Schulanlage, sofern sie Bestandteil einer solchen Anlage sind;
+Spielwiesen. Dies gilt auch für Räumlichkeiten der Rektorate und Schulhausleitungen sowie maximal zwei Hauswartswohnungen pro Schulanlage, sofern sie Bestandteil einer solchen Anlage sind;
 b) Umbauten, die eine verbesserte Nutzung bewirken.
 c) Einbauten und Ersteinrichtungen in Mietliegenschaften, für die vertraglich gesichert ist, dass sie mindestens 20 Jahre für schulische Zwecke zur
 Verfügung stehen.
@@ -593,6 +652,7 @@ Regierungsrates.
 4
 Werden subventionierte Anlagen nicht mindestens 20 Jahre für schulische oder gemeinnützige Zwecke benützt, so ist die Subvention anteilsmässig
 der Zweckentfremdung zurückzuzahlen.
+
 § 32
 Beitragsgewährung
 1
@@ -602,7 +662,17 @@ Schlussabrechnung ausbezahlt.
 Die Direktion für Bildung und Kultur kann auf Antrag einer Gemeinde
 und nach einer Stellungnahme der Finanzdirektion nach Massgabe der verfügbaren Mittel Teilzahlungen im Umfang bis zu 90 % der getätigten Ausgaben ausrichten.
 
-8. Abschnitt
+1)
+2)
+
+Aufgehoben durch Änderung vom 15. Jan. 2008 (GS 29, 623).
+Fassung gemäss Änderung vom 9. Juli 2002 (GS 27, 439); in Kraft am 20. Juli 2002.
+
+15
+2. A. – 10. 4. 2008 – 4
+
+412.111
+9. Abschnitt
 
 Weiterführende Schulen
 § 33
@@ -615,23 +685,15 @@ Studien- und Lehrgänge und führt darüber ein Verzeichnis:1)
 a) Volkswirtschaftsdirektion: die im Rahmen der Interkantonalen Fachschulvereinbarung von den anderen Vereinbarungskantonen angebotenen
 Studien- und Lehrgänge;
 b) Direktion für Bildung und Kultur: die übrigen weiterführenden Schulen.
-1)
-
-Fassung gemäss Änderung vom 15. Mai 2007 (GS 29, 199); in Kraft am 26. Mai 2007.
-
-14
-
-412.111
 3
 Anspruchsberechtigt sind Absolventen, die gemäss Artikel 23 ff. ZGB
 im Kanton Zug Wohnsitz haben.
-
 § 34
 Beiträge
 Der Beitrag für eine gleichwertige Ausbildung gemäss § 72 Abs. 4 des
 Schulgesetzes ist so anzusetzen, dass er höchstens dem Schulgeld der Absolventen von vergleichbaren Konkordatsschulen entspricht.
 
-9. Abschnitt
+10. Abschnitt
 
 Privatschulen
 § 35
@@ -640,35 +702,33 @@ Kantonsbeiträge
 Der Kantonsbeitrag an die Kosten für Kinder, die von der Gemeinde
 zur Erfüllung der Schulpflicht einer Privatschule zugewiesen werden, richtet
 sich nach den Ansätzen in den regierungsrätlichen Ausführungsbestimmungen zur Einweisung von Kindern und Jugendlichen in Sonderschulen vom
-23. Juni 19981).
+23. Juni 19982).
 2
 Privatschulen, die einen Kantonsbeitrag gemäss § 78 Abs. 2 SchulG anbegehren, haben der Direktion für Bildung und Kultur bei Beginn des Schuljahres die Namen der Zuger Schüler mit Angabe ihres Wohnortes bekanntzugeben und die Auswirkungen des Kantonsbeitrages auf das Schulgeld nachzuweisen.
+1)
+2)
+
+Fassung gemäss Änderung vom 15. Mai 2007 (GS 29, 199); in Kraft am 26. Mai 2007.
+BGS 412.117
+
+16
+
+412.111
 3
 Die Direktion für Bildung und Kultur richtet die Kantonsbeiträge im
 Rahmen des Voranschlagskredites nach Massgabe der verfügbaren Mittel aus,
 wobei Teilzahlungen möglich sind.
 
-10. Abschnitt
-
-Erwachsenenbildung
-§ 362)
+11. Abschnitt
+Allgemeine Weiterbildung 1)
+§ 36 1)
 Beiträge
 1
-Der Kanton schafft die Rahmenbedingungen für ein vielfältiges, qualitativ hochstehendes Erwachsenenbildungsangebot für alle Bevölkerungsschichten auf kantonaler Ebene, indem er Jahresbeiträge und Projektbeiträge
-1)
-2)
-
-BGS 412.117
-Fassung gemäss Änderung vom 25. Juni 2002 (GS 27, 393); in Kraft am 1. Jan. 2003
-
-15
-2. A. – 1. 1. 2008 – 3
-
-412.111
-sowie Beiträge an Dienstleistungen und an Massnahmen zur Verbesserung
-der Rahmenbedingungen gewährt.
+Der Kanton schafft die Rahmenbedingungen für ein vielfältiges, qualitativ hochstehendes Angebot für alle Bevölkerungsschichten auf kantonaler
+Ebene, indem er Jahresbeiträge und Projektbeiträge sowie Beiträge an
+Dienstleistungen und an Massnahmen zur Verbesserung der Rahmenbedingungen gewährt.
 2
-Voraussetzung für die Gewährung von Jahresbeiträgen ist, dass die Antrag stellende Organisation1)
+Voraussetzung für die Gewährung von Jahresbeiträgen ist, dass die Antrag stellende Organisation2)
 a) auf kantonaler Ebene im Bereich der Allgemeinen Weiterbildung tätig ist;
 b) nicht gewinnorientiert ist;
 c) Veranstaltungen anbietet, die öffentlich zugänglich sind;
@@ -685,36 +745,36 @@ der Unterhaltung oder der Therapie dienen;
 b) die von dritter Seite finanziell massgeblich unterstützt werden;
 c) die Veranstaltungen durchführen, die zu ideellen und/oder finanziellen
 Abhängigkeiten führen können.
-§ 372)
+§ 371)
 Kommission
 1
-Die Erwachsenenbildungskommission wird von der Direktion für Bildung und Kultur3) für die Dauer von vier Jahren ernannt.
-2
-Sie hat folgende Aufgaben:4)
+Die Kommission Allgemeine Weiterbildung wird von der Direktion für
+Bildung und Kultur für die Dauer von vier Jahren ernannt.
+1)
+2)
+
+Fassung gemäss Änderung vom 15. Jan. 2008 (GS 29, 623); in Kraft am 1. Jan. 2008.
+Fassung gemäss Änderung vom 21. Aug. 2007 (GS 29, 309); in Kraft am 1. Aug. 2007.
+
+17
+2. A. – 10. 4. 2008 – 4
+
+412.111
+Sie hat folgende Aufgaben:
 a) sie berät den Regierungsrat und die Gemeinden;
-b) sie fördert im Sinne ihres Leitbildes Qualität und Stellenwert der Erwachsenenbildung;
+b) sie fördert im Sinne ihres Leitbildes Qualität und Stellenwert der Allgemeinen Weiterbildung;
 c) sie fördert Koordination und Zusammenarbeit in der Weiterbildung;
 d) sie fördert die Information über die Weiterbildung;
 e) sie erarbeitet Kriterien für die Gewährung von Beiträgen;
 f) sie beantragt der Direktion für Bildung und Kultur die Gewährung von
 Beiträgen.
-Fassung gemäss Änderung vom 21. Aug. 2007 (GS 29, 309); in Kraft am 1. Aug. 2007.
-Fassung gemäss Änderung vom 8. April 1997 (GS 25, 563); in Kraft am 1. Jan. 1998.
-3)
-Fassung gemäss Änderung der DelV vom 18. Dez. 2001 (GS 27, 293); in Kraft am 1. Jan. 2002.
-4)
-Fassung gemäss Änderung vom 25. Juni 2002 (GS 27, 393); in Kraft am 1. Jan. 2003.
-1)
-2)
+2
 
-16
-
-412.111
 § 381)
 Kompetenz
 Die Direktion für Bildung und Kultur entscheidet über die Gewährung
 von Kantonsbeiträgen im Rahmen des vom Kantonsrat beschlossenen Budgetkredites.
-11. Abschnitt
+12. Abschnitt
 
 Übergangs- und Schlussbestimmungen
 § 39
@@ -730,14 +790,6 @@ Zug vom 29. März 19664);
 d) die Verordnung über die Schulzahnpflege und den Schulzahnarzt-Dienst
 vom 8. Juli 19865);
 e) die Vollziehungsverordnung betreffend Beiträge an ausserkantonale höhere Schulen vom 29. August 19786).
-§ 40
-Übergangsbestimmungen
-Die Gemeinden haben bis spätestens zu Beginn des Schuljahres 1994/95
-Schul- und Disziplinarordnungen zu erlassen bzw. bereits bestehende den
-obigen Anforderungen anzupassen.
-§ 41
-Inkrafttreten
-Diese Verordnung tritt auf den 1. August 1992 in Kraft.
 Fassung gemäss Änderung vom 8. April 1997 (GS 25, 563); in Kraft am 1. Jan. 1998.
 GS 19, 739
 3)
@@ -751,5 +803,191 @@ GS 21, 151
 1)
 2)
 
-17
-2. A. – 1. 1. 2008 – 3
+18
+
+412.111
+§ 40
+Übergangsbestimmungen
+Die Gemeinden haben bis spätestens zu Beginn des Schuljahres 1994/95
+Schul- und Disziplinarordnungen zu erlassen bzw. bereits bestehende den
+obigen Anforderungen anzupassen.
+§ 41
+Inkrafttreten
+Diese Verordnung tritt auf den 1. August 1992 in Kraft.
+
+19
+2. A. – 10. 4. 2008 – 4
+
+412.111
+Anhang I
+A
+Verfahren
+bei der Zuweisung von Kindern und Jugendlichen
+zu einer Sonderschulung
+Beobachtungen im Unterricht,
+Gespräche - Lehrperson stellt
+Antrag an Rektorin/Rektor
+
+Rektorin / Rektor
+
+ja
+
+Unterricht in
+gemeindl. Schule
+ist möglich?
+
+Rektorin/Rektor entscheidet über
+Weiterleitung an SPD
+
+nein
+
+Schulpsychologischer Dienst
+(SPD)
+
+Abklärung: Beurteilung des
+besonderen Bildungsbedarf
+
+Gesamtbeurteilung unter
+Einbezug der Beteiligten
+nein
+bei medizinischer
+Indikation
+(z.B. APD-KJ)
+bei sozialfürsorgerische
+Indikation (Sozialamt)
+
+in Absprache
+mit
+Rektorin/Rektor
+
+Sonderschulung
+ist notwendig?
+
+Mitteilung an Rektorin/Rektor
+
+Stelle für Sonderpädagogik (SfS)
+
+SPD stellt Antrag zuhanden der
+Stelle für Sonderpädagogik:
+Schulungsform
+
+
+Durchführungsstelle
+
+Beginn und Dauer
+
+Stellungnahme
+Erziehungsberechtigte,
+Rektorin/Rektor
+
+Kanton
+finanziert die
+Sonderschulung
+mit
+
+Finanzierungsentscheid gemäss
+Leistungsvereinbarung
+Mitteilung an Rektorin/Rektor
+Mitteilung an Institution
+
+ja
+
+bei jugendstrafrechtlicher
+Indikation (Jugendanwaltschaft)
+nein
+
+ja
+Die Rektorin/der Rektor entscheidet über die definitive
+Zuweisung. Bei positivem Finanzierungsentscheid
+übernimmt der Kanton 50% der anfallenden Kosten
+Bei negativem Finanzierungsentscheid übernimmt die
+Gemeinde 100% der anfallenden Kosten.
+
+nein
+
+Zuweisung
+in Sonderschule?
+
+Mitteilung an die Erziehungsberechtigten
+Kopie an die SfS, SPD und
+Verbindungsstelle IVSE
+
+ja
+
+Sonderschule
+
+nein
+
+Verlängerung
+aus Sicht Soschu
+notwendig?
+ja
+
+20
+
+Sonderschulung gemäss Antrag
+und Finanzierungsmodalität
+
+bei 'ja': Prozess startet erneut bei
+Rektorin/ Rektor
+bei 'nein': Mitteilung an Rektorin /
+Rektor
+
+412.111
+Anhang II
+Verfahren bei der Zuweisung zu einer Massnahme
+im Frühbereich
+Beobachtungen im Alltag durch die
+Erziehungsberechtigten, Kinderarzt,
+Spielgruppenleiterin, usw.
+
+Anmeldung beim HPD Zug durch
+die Erziehungsberechtigten
+
+Abklärung durch den HPD Zug
+
+Abklärung: Beurteilung des besonderen Förderbedarfs
+bei Bedarf logopädische Abklärung
+Gesamtbeurteilung unter Einbezug
+der Erziehungsberechtigten
+
+Massnahme
+ist notwendig?
+
+Kurze HFE (bis 6 Monate) ohne Antrag
+
+längerfristige
+Massnahme
+
+Stelle für Sonderpädagogik (SfS)
+
+Entscheid
+
+HPD stellt Antrag zuhanden der
+Stelle für Sonderpädagogik:
+
+Art der Förderung:
+Früherziehung
+Logopädie
+
+Beginn und Dauer
+
+Stellungnahme Erziehungsberechtigte
+
+Mitteilung an die Erziehungsberechtigten
+Kopie an HPD Zug
+
+Durchführung der Massnahme
+
+Verlängerung
+aus Sicht HPD
+notwendig?
+
+bei 'ja' Antrag auf Verlängerung
+an Stelle für Sonderpädagogik
+bei 'nein': Abschluss der Massnahme
+
+ja
+
+21
+2. A. – 10. 4. 2008 – 4
