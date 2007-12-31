@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "141.11"
 title: "LOI sur le droit de cité vaudois"
 lang: "fr"
-version: "2005-05-01"
-source: "https://www.lexfind.ch/tolv/102750/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/102777/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19878"
 format: "pdf"
 ---
 
-Adopté le 28.09.2004, entrée en vigueur le 01.05.2005 - Etat au 01.05.2005 (en vigueur)
+Adopté le 28.09.2004, entrée en vigueur le 01.05.2005 - Etat au 01.01.2008 (en vigueur)
 
 LOI
 sur le droit de cité vaudois
@@ -39,20 +39,27 @@ Art. 2
 Acquisition et perte du droit de cité cantonal et communal
 1
 Le droit de cité cantonal et la bourgeoisie s'acquièrent et se perdent, selon les cas :
-a. par l'effet du droit fédéral A;
-b. par décision de l'autorité fédérale dans les cas où elle est compétente;
-c. par décision de l'autorité cantonale :
-1. naturalisation des étrangers;
-2. naturalisation de Confédérés;
-3. réintégration;
-4. annulation de naturalisation;
-5. libération;
-6. droit de cité d'honneur;
-d. par décision de l'autorité communale :
-1. naturalisation des étrangers;
-2. naturalisation des Confédérés;
-3. acquisition et libération d'une autre bourgeoisie;
+a.
+b.
+c.
+
+d.
+
+par l'effet du droit fédéral A ;
+par décision de l'autorité fédérale dans les cas où elle est compétente ;
+par décision de l'autorité cantonale :
+1. naturalisation des étrangers ;
+2. naturalisation de Confédérés ;
+3. réintégration ;
+4. annulation de naturalisation ;
+5. libération ;
+6. droit de cité d'honneur ;
+par décision de l'autorité communale :
+1. naturalisation des étrangers ;
+2. naturalisation des Confédérés ;
+3. acquisition et libération d'une autre bourgeoisie ;
 4. bourgeoisie d'honneur.
+
 Art. 3
 Interdépendance des droits de cité et de bourgeoisie
 1
@@ -75,7 +82,7 @@ Autorités compétentes
 Le Conseil d'Etat est l'autorité cantonale compétente pour accorder ou refuser le droit de cité cantonal.
 2
 
-Le Département dont relève le droit de cité et la naturalisation Aest l'autorité compétente pour instruire les requêtes
+Le Département dont relève le droit de cité et la naturalisation A est l'autorité compétente pour instruire les requêtes
 d'octroi du droit de cité cantonal et les préaviser pour le Conseil d'Etat, ainsi que pour statuer dans les cas où aucune autre
 autorité cantonale n'a été désignée.
 3
@@ -124,14 +131,21 @@ Art. 8
 Conditions
 1
 Pour demander la naturalisation vaudoise, l'étranger doit :
-1. remplir les conditions d'acquisition de la nationalité suisse fixées par le droit fédéral A;
-2. avoir résidé trois ans dans le canton, dont l'année précédant la demande, et être domicilié ou résider en Suisse durant la
-procédure;
-3. être prêt à remplir ses obligations publiques;
-4. n'avoir pas subi de condamnation pour délit grave et intentionnel, être d'une probité avérée et jouir d'une bonne
-réputation;
-5. s'être intégré à la communauté vaudoise, notamment par sa connaissance de la langue française, et manifester par son
-comportement son attachement à la Suisse et à ses institutions.
+1.
+2.
+3.
+4.
+5.
+
+remplir les conditions d'acquisition de la nationalité suisse fixées par le droit fédéral A ;
+avoir résidé trois ans dans le canton, dont l'année précédant la demande, et être domicilié ou résider en Suisse
+durant la procédure ;
+être prêt à remplir ses obligations publiques ;
+n'avoir pas subi de condamnation pour délit grave et intentionnel, être d'une probité avérée et jouir d'une bonne
+réputation ;
+s'être intégré à la communauté vaudoise, notamment par sa connaissance de la langue française, et manifester
+par son comportement son attachement à la Suisse et à ses institutions.
+
 Art. 9
 Choix de la commune
 1
@@ -244,8 +258,9 @@ A réception de l'autorisation fédérale, le département convoque le candidat 
 Le candidat est appelé à faire, devant le Conseil d'Etat ou une délégation de celui-ci, la promesse suivante :
 – « Vous promettez d'être fidèle à la Constitution fédérale Aet à la Constitution du Canton de Vaud B.
 – Vous promettez de maintenir et de défendre en toute occasion et de tout votre pouvoir les droits, les libertés et
-l'indépendance de votre nouvelle patrie, de procurer et d'avancer son honneur et profit, comme aussi d'éviter tout ce qui
-pourrait lui porter perte ou dommage ».
+l'indépendance de votre nouvelle patrie, de procurer et d'avancer son honneur et profit, comme aussi d'éviter
+tout ce qui pourrait lui porter perte ou dommage ».
+
 3
 
 Si le candidat n'a pas prêté serment dans les six mois dès réception de la convocation, sa requête sera considérée comme
@@ -283,8 +298,8 @@ l'âge de 14 et 24 ans révolus, former une demande de naturalisation facilitée
 a. s'il a accompli cinq ans de scolarité obligatoire en Suisse;
 b. s'il a résidé en Suisse depuis la fin de sa scolarité obligatoire jusqu'au moment du dépôt de la demande;
 c. s'il a résidé précédemment pendant deux ans au moins ou réside depuis deux ans au moins dans le canton;
-d. si l'un de ses parents est ou a été titulaire d'une autorisation de séjour ou d'établissement ou d'un autre droit de séjour
-durable;
+d. si l'un de ses parents est ou a été titulaire d'une autorisation de séjour ou d'établissement ou d'un autre droit de
+séjour durable;
 e. s'il s'est intégré en Suisse;
 f. s'il s'est familiarisé avec les conditions de vie en Suisse et avec la langue française;
 g. s'il se conforme à la législation suisse;
@@ -319,13 +334,11 @@ Art. 25
 Conditions
 1
 L'étranger né en Suisse peut déposer une demande de naturalisation facilitée :
-a. s'il remplit la condition de durée de résidence en Suisse fixée par le droit fédéral A;
-b. s'il a résidé sans interruption en Suisse depuis sa naissance jusqu'au moment du dépôt de la demande;
+a. s'il remplit la condition de durée de résidence en Suisse fixée par le droit fédéral A ;
+b. s'il a résidé sans interruption en Suisse depuis sa naissance jusqu'au moment du dépôt de la demande ;
 c. s'il remplit les conditions énoncées à l'article 22, alinéa 1, lettres c) et e) à h).
 2
-
 Il est présumé remplir les conditions énoncées à l'article 22, alinéa 1, lettres e) et f).
-
 Art. 26
 Procédure
 1
@@ -346,7 +359,7 @@ département désigne la commune dont l'intéressé acquiert la bourgeoisie.
 Art. 28
 Préavis cantonal dans les procédures fédérales
 1
-Le département est compétent pour donner à l'autorité fédérale le préavis prévu par la loi sur la nationalité Apour les
+Le département est compétent pour donner à l'autorité fédérale le préavis prévu par la loi sur la nationalité A pour les
 procédures de naturalisation facilitée fédérales et de réintégration.
 2
 
@@ -355,13 +368,12 @@ Le département peut renoncer à formuler un préavis.
 Art. 29
 Annulation
 1
-Le département est l'autorité compétente pour donner à l'autorité fédérale l'assentiment prévu par la loi sur la nationalité
-A
+Le département est l'autorité compétente pour donner à l'autorité fédérale l'assentiment prévu par la loi sur la nationalité A
 dans les procédures en annulation de naturalisation facilitée fédérale.
 
 TITRE III
 
-NATURALISATION DE CONFÉDÉRÉS
+NATURALISATION DE CONFÉDÉRÉ
 
 Art. 30
 Conditions
@@ -400,8 +412,7 @@ Droit de cité
 
 TITRE IV
 
-RÉINTÉGRATION DANS LE DROIT DE CITÉ VAUDOIS ET LA
-BOURGEOISIE
+RÉINTÉGRATION DANS LE DROIT DE CITÉ VAUDOIS ET LA BOURGEOISIE
 
 Art. 34
 Conditions
@@ -617,14 +628,14 @@ L'émolument reste d¿ même en cas de retrait ou de rejet de la demande.
 Droit de cité
 
 Art. 52
-Recours
+Recours 1
 1
 Les décisions rendues en application de la présente loi par les autorités cantonales et communales sont susceptibles de
-recours auprès du Tribunal administratif.
+recours auprès de la Cour de droit administratif et public.
 2
 
-En cas d'admission du recours, le Tribunal administratif annule la décision attaquée et renvoie l'affaire à l'autorité intimée
-pour nouvelle décision.
+En cas d'admission du recours, la Cour de droit administratif et public annule la décision attaquée et renvoie l'affaire à
+l'autorité intimée pour nouvelle décision.
 
 TITRE XII
 
@@ -652,147 +663,126 @@ Entrée en vigueur
 1
 Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1,
 lettre a de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
-Entrée en vigueur: 01.05.2005
+Entrée en vigueur : 01.05.2005
 
-Historique des modifications (LDCV)
+Tableau des modifications ( LDCV )
 
 141.11
 
 en vigueur
-Etat au 01.05.2005
-
-lien vers arborescence systématique
-actes liés
+Etat au 01.01.2008
 
 Loi sur le droit de cité vaudois (LDCV)
-lien vers acte en vigueur
-
 du 28.09.2004
 
 (RA/FAO 2004 735)
 
-(RA/FAO 2004 735)
-
-Entrée en vigueur le 01.05.2005
-
-lien vers version 0
-
-EMPL :
-
-1er débat :
-
-2ème débat :
-
-24.08.2004 pm 2769 24.08.2004 pm 2905, 15.09.2004 pm 3631, 3643
-
-141.11-00
-lien vers version 0
-
-Art.
-
-(RA/FAO )
-
-(RA/FAO )
-
 ev le 01.05.2005
 
-Alinéa(s)
+EMPL :
+24.08.2004 pm 2769
 
-141.11-01
-lien vers version 1
+1er débat :
+24.08.2004 pm 2905,
+15.09.2004 pm 3631, 3643
 
-Art.
-52
-
-acte intr. le 28.09.2004
+2ème débat :
+22.09.2004 am 3854, 3883
 
 3ème débat :
+28.09.2004 am 3975, 3976
 
-22.09.2004 am 3854, 3883 28.09.2004 am 3975, 3976
+141.11-01
+
+modif. en
+
+(RA/FAO 29.06.2007)
+
+ev le 01.01.2008
+
+(RA/FAO 2004 735)
+
+(RA/FAO 21.08.2007)
+
+bloc le 12.06.2007
+Actes liés
+Art.
+52
 
 Alinéa(s)
 1-2
 
-modif. en bloc le 12.06.2007
+En vigueur le
 
+Etat
 Modification
-
-(RA/FAO 29.06.2007)
-lien vers texte FAO
-
-lien vers article
-
-ev le 01.01.2008
-
-(RA/FAO 21.08.2007)
-lien vers texte FAO
 
 historique article
 
+Tableau des commentaires (LDCV)
+
 141.11
 
-Tableau des commentaires (LDCV)
+en vigueur
 
 lien vers acte en vigueur
 
 Loi sur le droit de cité vaudois (LDCV)
 du 28.09.2004
 Préambule
-Comm. A :
+Comm. A : Constitution du Canton de Vaud du 14.04.2003 ( RSV 101.01)
 
 Art. 2
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 29.09.1952 sur l’acquisition et la perte de la nationalité suisse (RS 141.0)
 
 Art. 4
 
 lien vers article
 
-Comm. A :
+Comm. A : Actuellement Département de l'intérieur
 
 Art. 8
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 29.09.1952 sur l’acquisition et la perte de la nationalité suisse (RS 141.0)
 
 Art. 18
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Constitution fédérale de la Confédération suisse du 18.04.1999 (RS 101)
+Comm. B : Constitution du Canton de Vaud du 14.04.2003 ( RSV 101.01)
 
 Art. 25
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 29.09.1952 sur l’acquisition et la perte de la nationalité suisse (RS 141.0)
 
 Art. 28
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 29.09.1952 sur l’acquisition et la perte de la nationalité suisse (RS 141.0)
 
 Art. 29
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 29.09.1952 sur l’acquisition et la perte de la nationalité suisse (RS 141.0)
 
 Art. 37
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 29.09.1952 sur l’acquisition et la perte de la nationalité suisse (RS 141.0)
 
 Art. 49
 
 lien vers article
 
-Comm. A :
-
-en vigueur
+Comm. A : Code civil suisse du 10.12.1907 (RS 210)
