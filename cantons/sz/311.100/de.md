@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "311.100"
 title: "Gesetz über die Wirtschaftsförderung"
 lang: "de"
-version: "2002-07-01"
-source: "https://www.lexfind.ch/tolv/82984/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/82986/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16807"
 format: "pdf-layout"
 ---
@@ -19,7 +19,7 @@ nach Einsicht einer Vorlage des Regierungsrates, auf Antrag einer Spezialkommiss
 
 beschliesst:
 
-###### § 1 1. Grundsatz
+###### § 1[^3] Grundsatz
 
 <sup>1</sup> Der Kanton sorgt für günstige wirtschaftliche Rahmenbedingungen und beteiligt sich an Massnahmen, die der Förderung einer vielfältigen Wirtschaftsstruktur und der regional ausgewogenen Entwicklung seiner Wirtschaft dienen.
 
@@ -27,52 +27,58 @@ beschliesst:
 
 <sup>3</sup> Die unternehmerische Entscheidungsfreiheit ist zu respektieren, Wettbewerbsverzerrungen sind zu vermeiden, und die natürlichen Lebensgrundlagen sind zu schützen.
 
-###### § 2 2. Ziele
+###### § 2[^4] Ziele
 
 <sup>1</sup> Die Massnahmen zur Wirtschaftsförderung verfolgen den Zweck:
 
 - a) die Entwicklung bestehender und den Zuzug neuer Betriebe zu erleichtern, um damit Arbeits- und Ausbildungsplätze zu erhalten und neue zu schaffen;
-- b) die Infrastruktur im Berggebiet auszubauen und dort die Existenzbedingungen zu verbessern;
+- b) Innovation und Wertschöpfung in den Regionen zu stärken und deren Wettbewerbsfähigkeit zu verbessern;
 - c) die Vorzüge des Kantons Schwyz als Wirtschafts- und Fremdenverkehrsgebiet bekanntzumachen.
 
 <sup>2</sup> Massnahmen, die in wirtschaftlich schwächeren Gebieten wirksam werden, ist Priorität einzuräumen.
 
-###### § 3[^3] 3. Massnahmen
+###### § 3[^5] Massnahmen der Wirtschaftsförderung
 
 <sup>1</sup> Der Kanton kann im Rahmen des Voranschlags Leistungen in Form von Beiträgen und Zinsverbilligungen erbringen für:
 
-- a) die Auslösung von Leistungen des Bundes, die der Strukturverbesserung in Betrieben und Regionen oder Konjunkturbelebung dienen;
-- b) die Mitfinanzierung von Investitionshilfedarlehen an Einzelvorhaben oder Infrastrukturprogramme (Art. 5 Bst. d IHG[^4]) sowie von Tätigkeiten der Regionen (Art. 18 ff. IHG);
-- c) die wirtschaftliche und touristische Standortwerbung;
+- a) die wirtschaftliche und touristische Standortwerbung;
+- b) die Beteiligung an Organisationen und Projekten, welche die Wirtschaftsförderung, den Technologietransfer oder die angewandte Forschung und Entwicklung zum Hauptzweck haben;
+- c) Grossveranstaltungen von nationaler oder internationaler Bedeutung;
 - d) den Erwerb von Grundstücken für Gewerbe-, Industrie- und Dienstleistungszwecke durch die Gemeinden;
 - e) die Verbilligung der Erschliessung von Grundstücken für Gewerbe-, Industrie- und Dienstleistungszwecke durch die Gemeinden;
-- f) die Beteiligung an Organisationen und Projekten, welche die Wirtschaftsförderung, den Technologietransfer oder die angewandte Forschung und Entwicklung zum Hauptzweck haben;
-- g) Grossveranstaltungen von nationaler oder internationaler Bedeutung;
-- h) die Beteiligung an Projekten der internationalen Zusammenarbeit der Regionen.
+- f) die Auslösung von Leistungen des Bundes, die der Strukturverbesserung in Betrieben und Regionen oder der Konjunkturbelebung dienen.
 
-<sup>2</sup> Der Kanton kann innerhalb der vom Bund vorgegebenen Limiten Investitionshilfedarlehen zusichern und Finanzhilfen festsetzen (Art. 8 Abs. 1 und 19 Abs. 1 IHG).
+<sup>2</sup> Der Kanton koordiniert die Wirtschaftsförderung der Bezirke und Gemeinden insbesondere in den Bereichen der Information, der Kontaktvermittlung und der Anbietung guter Dienste.
 
-<sup>3</sup> Der Kanton koordiniert die Wirtschaftsförderung der Bezirke und Gemeinden insbesondere in den Bereichen der Information, der Kontaktvermittlung und der Anbietung guter Dienste.
+###### § 3a[^6] Massnahmen der Regionalpolitik
 
-###### § 4 4. Bedingungen
+<sup>1</sup> Der Kanton entscheidet im Rahmen der verfügbaren Mittel über die Gewährung von Finanzhilfen oder Darlehen gemäss Bundesgesetz über Regionalpolitik (Art. 15 Abs. 3).
 
-<sup>1</sup> Auf Leistungen des Kantons nach § 3 besteht kein Rechtsanspruch.
+<sup>2</sup> Er kann sich im Rahmen des Voranschlags an der Finanzierung von Massnahmen beteiligen (Art. 7 Abs. 2 Bst. b und 16 Abs. 2 Bundesgesetz über Regionalpolitik) und Finanzhilfen an Entwicklungsträger gewähren (Art. 5 Bundesgesetz über Regionalpolitik).
+
+###### § 4[^7] Leistungsgewährung
+
+<sup>1</sup> Auf Leistungen des Kantons gemäss §§ 3 und 3a besteht kein Rechtsanspruch.
 
 <sup>2</sup> An die Leistungen können Bedingungen und Auflagen geknüpft werden, um namentlich Spekulationen zu verhindern.
 
-<sup>3</sup> Leistungen an die Gemeinden nach § 3 Buchstabe d und e setzen ein begründetes Gesuch und eine Beteiligung der Standortgemeinden entsprechend ihrem Interesse und ihrer Finanzkraft voraus.
+<sup>3</sup> Leistungen an die Gemeinden nach § 3 Abs. 1 Buchstabe d und e setzen ein begründetes Gesuch und eine Beteiligung der Standortgemeinden entsprechend ihrem Interesse und ihrer Finanzkraft voraus.
 
-###### § 5[^5] 5. Zuständigkeit
+###### § 5[^8] Zuständigkeiten
 
-<sup>1</sup> Der Regierungsrat regelt die Zuständigkeit für die Zusicherung von Leistungen nach § 3.
+<sup>1</sup> Der Regierungsrat ist zuständig für:
 
-<sup>2</sup> Die Gemeindeversammlung beschliesst über den Erwerb von Grundstücken zu Gewerbe-, Industrie- und Dienstleistungszwecken nach § 3 Buchstabe d und die Verbilligung der Erschliessung von Grundstücken zu Gewerbe-, Industrie- und Dienstleistungszwecken nach § 3 Buchstabe e. Sie kann diese Befugnisse generell oder im Einzelfall dem Gemeinderat übertragen und ihn ermächtigen, Grundstücke zu Gewerbe-, Industrie- und Dienstleistungszwecken an Interessenten zu bestimmten Bedingungen abzugeben.
+- a) den Abschluss von Programmvereinbarungen mit dem Bund (Art. 16 Abs. 2 Bundesgesetz über Regionalpolitik);
+- b) den Abschluss von Leistungsvereinbarungen mit den regionalen Entwicklungsträgern (Art. 5 und 15 Abs. 2 Bundesgesetz über Regionalpolitik);
+- c) die Regelung der weiteren Zuständigkeiten, namentlich für die Zusicherung von Leistungen nach §§ 3 und 3a.
 
-###### § 6 6. Wirtschaftsrat
+<sup>2</sup> Die Gemeindeversammlung beschliesst über Massnahmen nach § 3 Abs. 1 Bst. d und e. Sie kann diese Befugnisse generell oder im Einzelfall dem Gemeinderat übertragen und ihn ermächtigen, Grundstücke zu Gewerbe-, Industrie- und Dienstleistungszwecken an Interessenten zu bestimmten Bedingungen abzugeben.
+
+###### § 6[^9] Wirtschaftsrat
 
 Der Regierungsrat bestellt eine Fachkommission, die ihn in Fragen der Wirtschafts-, Struktur- und Regionalpolitik berät.
 
-###### § 7 7. Schlussbestimmungen – a) Anpassung an Bundesrecht
+###### § 7[^10] Schlussbestimmungen – a) Anpassung an Bundesrecht
 
 Der Kantonsrat ist befugt, dieses Gesetz unter Vorbehalt des fakultativen Referendums den Änderungen des Bundesrechts anzupassen.
 
@@ -82,11 +88,16 @@ Der Kantonsrat ist befugt, dieses Gesetz unter Vorbehalt des fakultativen Refere
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bezeichnet den Zeitpunkt des Inkrafttretens.[^6]
+<sup>3</sup> Der Regierungsrat bezeichnet den Zeitpunkt des Inkrafttretens.[^11]
 
-[^1]: GS 17-657 mit Änderung vom 13. März 2002 (Abl 2002 668).
+[^1]: GS 17-657 mit Änderungen vom 13. März 2002 (GS 20-244) und vom 17. Dezember 2007 (GS 21-161).
 [^2]: Angenommen in der Volksabstimmung vom 21. Juni 1987 mit 7781 Ja gegen 5700 Nein (Abl 1987 604) und Änderung vom 13. März 2002 am 2. Juni 2002 mit 26 520 Ja gegen 8 993 Nein (Abl 2002 917).
-[^3]: Abs. 1 Bst. b und f in der Fassung vom und Bst. g und h neu eingefügt am 13. März 2002; Abs. 2 neu eingefügt am 13. März 2002; bisheriger Abs. 2 wurde zu Abs. 3.
-[^4]: SR 901.1.
-[^5]: Abs. 1 in der Fassung vom 13. März 2002.
-[^6]: 1. Januar 1988 (GS 17-659); Änderung vom 13. März 2002 am 1. Juli 2002 (Abl 2002 1090).
+[^3]: Überschrift in der Fassung vom 17. Dezember 2007.
+[^4]: Überschrift und Abs. 1 Bst. b in der Fassung vom 17. Dezember 2007.
+[^5]: Überschrift und Abs. 1 Bst. a, b, c und f in der Fassung vom 17. Dezember 2007. Abs. 1 Bst. g und h sowie Abs. 2 aufgehoben am 17. Dezember 2007; bisheriger Abs. 3 wird zu Abs. 2.
+[^6]: Neu eingefügt am 17. Dezember 2007.
+[^7]: Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2007.
+[^8]: Fassung vom 17. Dezember 2007.
+[^9]: Überschrift in der Fassung vom 17. Dezember 2007.
+[^10]: Überschrift in der Fassung vom 17. Dezember 2007.
+[^11]: 1. Januar 1988 (GS 17-659); Änderungen vom 13. März 2002 am 1. Juli 2002 (Abl 2002 1090) und vom 17. Dezember 2007 am 1. Januar 2008 (Abl 2008 419).
