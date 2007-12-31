@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/172"
 title: "Verordnung vom 9. März 2007 über Frequenzmanagement und Funkkonzessionen (FKV)"
 short: "FKV"
 lang: "de"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/172/20070401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-172-20070401-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/172/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-172-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über Frequenzmanagement und Funkkonzessionen
 (FKV)
-vom 9. März 2007 (Stand am 1. April 2007)
+vom 9. März 2007 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 13a Absatz 3, 22 Absatz 3, 24 Absatz 2, 26 Absatz 2, 32a,
@@ -120,36 +120,29 @@ Nutzerinnen und Nutzern zu.
 militärisch und zivil gemeinsam zugewiesenen Frequenzbändern teilt das
 BAKOM in Absprache mit der zuständigen militärischen Stelle auf der Basis des
 Frequenzzuweisungsplans und der Frequenzverteilungspläne die einzelnen Frequenzen den zivilen Nutzerinnen und Nutzern zu.
-Art. 6
+Art. 64
 
 Frequenzklassen
 
-1 Exklusivfrequenzen
+1 Die Frequenzklasse A umfasst diejenigen Frequenzen, die in einem bestimmten
 
-werden in einem bestimmten Einsatzgebiet einer einzigen
-Konzessionärin zugeteilt (Frequenzklasse 1).
+Einsatzgebiet einer beschränkten Zahl von Konzessionärinnen zugeteilt werden.
 
 3
+4
 
 2
 
 SR 0.784.403.1
+Fassung gemäss Ziff. I der V vom 7. Dez. 2007 (AS 2007 7085).
 
 Frequenzmanagement und Funkkonzessionen - V
 
 784.102.1
 
-2 Gemeinschaftsfrequenzen
+2 Die Frequenzklasse B umfasst diejenigen Frequenzen, die in einem bestimmten
 
-werden in einem bestimmten Einsatzgebiet einer
-beschränkten Zahl von Konzessionärinnen zugeteilt (Frequenzklasse 2).
-
-3 Sammelfrequenzen werden in einem bestimmten Einsatzgebiet einer unbestimmten
-
-Zahl von Konzessionärinnen zugeteilt (Frequenzklasse 3).
-4 Die Zuteilung richtet sich nach dem Grad der beanspruchten Anruf- und Übertra-
-
-gungssicherheit.
+Einsatzgebiet einer unbeschränkten Zahl von Konzessionärinnen zugeteilt werden.
 
 3. Kapitel: Frequenznutzung
 Art. 7
@@ -167,10 +160,7 @@ Ausnahmen von der Konzessionspflicht
 
 1 Von der Konzessionspflicht ausgenommen sind Frequenznutzungen:
 
-a.
-
-mit Funkanlagen, die auf bestimmten Sammelfrequenzen benützt werden;
-
+a.5 in bestimmten Frequenzbereichen der Frequenzklasse B;
 b.
 
 mit Funkanlagen geringer Leistung in bestimmten Frequenzbereichen;
@@ -185,16 +175,15 @@ d.
 
 mit Funkanlagen, die ausschliesslich für Notrufe auf der ihnen dafür zugeteilten Frequenz benützt werden;
 
-e.
-
-mit Funkempfangsanlagen, die ausschliesslich für den Empfang von öffentlichen Frequenzen wie zum Beispiel Flugfunk, Amateurfunk, Jedermannsfunk oder Radio und Fernsehen benützt werden;
-
+e.6 mit nicht ortsfesten reinen Funkempfangsanlagen und mit ortsfesten reinen
+Funkempfangsanlagen, die keiner Frequenzkoordination bedürfen;
 f.
 
 mit Endgeräten für die Benützung von öffentlichen Fernmeldediensten.
 
-2 Das BAKOM erlässt die technischen und administrativen Vorschriften.
+2 Das BAKOM erlässt die technischen und administrativen Vorschriften. Es be-
 
+stimmt insbesondere die von der Konzessionspflicht ausgenommenen Frequenzbereiche.7
 Art. 9
 
 Kontrolle zur Abklärung der Konzessionspflicht
@@ -207,6 +196,14 @@ Konzessionspflicht ausgenommen sind.
 3 Betreiberinnen und Betreiber von Funkanlagen müssen dem BAKOM unentgelt-
 
 lich Zutritt zu den Anlagen gewähren und Auskunft erteilen.
+5
+6
+7
+
+Fassung gemäss Ziff. I der V vom 7. Dez. 2007 (AS 2007 7085).
+Fassung gemäss Ziff. I der V vom 7. Dez. 2007 (AS 2007 7085).
+Fassung gemäss Ziff. I der V vom 7. Dez. 2007 (AS 2007 7085).
+
 3
 
 784.102.1
@@ -273,11 +270,11 @@ Benützung von Funkanlagen in Luftfahrzeugen
 1 Funkanlagen, die nicht ausschliesslich für die Teilnahme am Flugfunk oder am
 
 mobilen öffentlichen Informationsaustausch aus oder zu Luftfahrzeugen im Sinne
-des Internationalen Radioreglements vom 17. November 19954 bestimmt sind,
+des Internationalen Radioreglements vom 17. November 19958 bestimmt sind,
 dürfen in Luftfahrzeugen grundsätzlich nicht benützt werden.
 2 Das BAKOM bestimmt die Ausnahmen.
 
-4
+8
 
 4
 
@@ -455,8 +452,7 @@ Art. 25
 Anwendungsbereich
 
 Die Bestimmungen dieses Abschnitts sind anwendbar auf Funkkonzessionen, die
-ganz oder teilweise für die Verbreitung von Radio- und Fernsehprogrammen
-bestimmt sind.
+ganz oder teilweise für die Verbreitung von Radio- und Fernsehprogrammen bestimmt sind.
 Art. 26
 
 Erteilung
@@ -475,17 +471,14 @@ Fernmeldeverkehr
 a.
 
 gestützt auf Artikel 47 der Radio- und Fernsehverordnung vom 9. März
-20075 von der verfügbaren Übertragungskapazität vorgesehen sind:
+20079 von der verfügbaren Übertragungskapazität vorgesehen sind:
 1. mindestens 75 Prozent für die Verbreitung von Programmen mit oder
 ohne Zugangsrecht, und
-2. mindestens 50 Prozent für die Verbreitung von Programmen mit
-Zugangsrecht; und
+2. mindestens 50 Prozent für die Verbreitung von Programmen mit Zugangsrecht; und
 
 b.
 
-der Veranstalter oder die Gemeinschaft von der für Programme mit
-Zugangsrecht vorgesehenen Übertragungskapazität mehr als die Hälfte für
-seine oder ihre Programme mit Zugangsrecht beansprucht.
+der Veranstalter oder die Gemeinschaft von der für Programme mit Zugangsrecht vorgesehenen Übertragungskapazität mehr als die Hälfte für seine oder ihre Programme mit Zugangsrecht beansprucht.
 
 2 Sind die Voraussetzungen nach Absatz 1 nicht erfüllt, so werden die Funkkon-
 
@@ -518,17 +511,7 @@ Art. 29
 
 Bei digitaler Übertragung übernimmt die Funkkonzessionärin das Signal eines Programms mit Zugangsrecht am Einspeisepunkt der Signalzusammenschaltung (Multiplexer).
 
-4. Abschnitt: Amateurfunk
-Art. 30
-
-Amateurfunkkonzession
-
-1 Die Amateurfunkkonzession CEPT und die Amateurfunkkonzessionen 1 und 2
-
-berechtigen die Konzessionärin, eine Funkanlage auf den Frequenzbändern des
-Amateurfunks in den Betriebsarten Morsetelegrafie, Fernschreiben, Packet Radio,
-Radiotelefonie, Faksimile und Fernsehen zu benützen.
-5
+9
 
 8
 
@@ -538,9 +521,21 @@ Frequenzmanagement und Funkkonzessionen - V
 
 784.102.1
 
+4. Abschnitt: Amateurfunk
+Art. 3010
+
+Amateurfunkkonzession
+
+1 Die Amateurfunkkonzession CEPT und die Amateurfunkkonzessionen 1 und 2
+
+berechtigen die Konzessionärin, eine Funkanlage auf allen Frequenzbändern des
+Amateurfunks in den Betriebsarten Morsetelegrafie, Fernschreiben, Packet Radio,
+Radiotelefonie, Faksimile und Fernsehen zu benützen.
 2 Die Amateurfunkkonzession 3 berechtigt die Konzessionärin, eine Funkanlage auf
 
-den Frequenzbändern 144–146 MHz und 430–440 MHz in den Betriebsarten Morsetelegrafie, Fernschreiben, Packet Radio, Radiotelefonie und Faksimile zu benützen.
+den für diese Konzessionsart vorgesehenen Frequenzbändern des Amateurfunks in
+den Betriebsarten Morsetelegrafie, Fernschreiben, Packet Radio, Radiotelefonie und
+Faksimile zu benützen.
 Art. 31
 
 Voraussetzungen der Konzessionserteilung
@@ -583,8 +578,16 @@ für persönliche Mitteilungen und Mitteilungen in Notfällen.
 2 Nicht zulässig sind insbesondere:
 
 a.
+10
 
 rechtsgeschäftliche Mitteilungen;
+Fassung gemäss Ziff. I der V vom 7. Dez. 2007 (AS 2007 7085).
+
+9
+
+784.102.1
+
+Fernmeldeverkehr
 
 b.
 
@@ -601,13 +604,6 @@ oder des Luftfahrzeugführers in allen Höhen erlaubt.
 4 Wer eine Amateurfunkkonzession CEPT oder eine Amateurfunkkonzession 1 oder
 
 2 besitzt, darf seine Funkanlage ohne Zustimmung der Konzessionsbehörde ändern.
-
-9
-
-784.102.1
-
-Fernmeldeverkehr
-
 5 Wer eine Amateurfunkkonzession 3 besitzt, darf nur im Handel erhältliche Funk-
 
 anlagen betreiben. Anpassungen an diesen Geräten sind zulässig, sofern sie nicht
@@ -620,8 +616,7 @@ Die Konzessionärin muss über ihre Funkanlage eine Dokumentation führen und
 diese der Konzessionsbehörde auf Verlangen zur Verfügung stellen. Die Dokumentation muss enthalten:
 a.
 
-ein Verzeichnis der Sender und Empfänger mit Angaben über die Frequenzbänder, die Sendearten und die Leistung sowie die Charakteristiken der
-Antennenanlage;
+ein Verzeichnis der Sender und Empfänger mit Angaben über die Frequenzbänder, die Sendearten und die Leistung sowie die Charakteristiken der Antennenanlage;
 
 b.
 
@@ -645,6 +640,12 @@ Art. 37
 Die Funkkonzession für Vorführungen berechtigt die Konzessionärin, in einem
 räumlich und zeitlich begrenzten Rahmen das Funkfrequenzspektrum mit Funkanlagen zu benützen, um deren Funktion zu kontrollieren oder sie Dritten vorzuführen.
 
+10
+
+Frequenzmanagement und Funkkonzessionen - V
+
+784.102.1
+
 6. Abschnitt: Funkversuche
 Art. 38
 
@@ -658,12 +659,6 @@ ter Frequenzen, um neue Technologien, neue Angebote oder Funkanlagen zu erproben
 
 Rahmen zulässig. Die Behörde schränkt die Versuche insbesondere in räumlicher
 und zeitlicher Hinsicht sowie in Bezug auf die Teilnehmerzahl ein.
-10
-
-Frequenzmanagement und Funkkonzessionen - V
-
-784.102.1
-
 4 Eine Funkversuchskonzession wird nur erteilt, wenn die für den Versuch bean-
 
 spruchten Frequenzen verfügbar sind und der Versuch keinen aktuellen oder zukünftigen Regelbetrieb im beanspruchten Frequenzbereich beeinträchtigt.
@@ -686,7 +681,7 @@ diplomierte Ingenieurinnen und Ingenieure ETH, FH oder HTL der Ausbildungsrichtu
 b.
 
 Elektroingenieurinnen und -ingenieure, die im Register A oder B der Stiftung der Schweizerischen Register der Ingenieure, der Architekten und der
-Techniker6 eingetragen sind;
+Techniker11 eingetragen sind;
 
 c.
 
@@ -704,7 +699,18 @@ Jedermannsfunkkonzession
 
 Die Jedermannsfunkkonzession berechtigt die Konzessionärin, mit höchstens drei
 Jedermannsfunkanlagen am Kurzstreckensprech- und Kurzstreckendatenfunk teilzunehmen.
+
+11
+
+Stiftung der Schweizerischen Register der Ingenieure, der Architekten und der Techniker,
+Weinbergstrasse 47, 8006 Zürich.
+
+11
+
+784.102.1
 Art. 41
+
+Fernmeldeverkehr
 
 Frequenzbänder
 
@@ -718,18 +724,6 @@ Benützung der Funkanlagen
 
 einem Anschluss für externe Antennen ausgestattet sind, mit beliebigen für den Frequenzbereich geeigneten Antennen betreiben.
 2 Sie darf keine Geräte zur Erhöhung der Sendeleistung an der Antenne benützen.
-
-6
-
-Stiftung der Schweizerischen Register der Ingenieure, der Architekten und der Techniker,
-Weinbergstrasse 47, 8006 Zürich.
-
-11
-
-784.102.1
-
-Fernmeldeverkehr
-
 3 Sie darf die Funkanlagen nicht zur Übertragung von Musik oder von Radioprogrammen benützen.
 4 Die Konzessionärin und die nach Artikel 11 berechtigten Dritten müssen die Kon-
 
@@ -743,32 +737,45 @@ Grundlagen der Benützung von See-, Rhein- und Flugfunkanlagen
 
 1 Die Benützung von Funkanlagen auf einem Seeschiff richtet sich nach dem Inter-
 
-nationalen Radioreglement vom 17. November 19957.
+nationalen Radioreglement vom 17. November 199512.
 2 Die Benützung von Funkanlagen auf einem Rheinschiff richtet sich nach dem
 
-Internationalen Radioreglement, der Regionalen Vereinbarung über den Binnenschifffahrtsfunk8 und dem Handbuch Binnenschifffahrtsfunk9.
+Internationalen Radioreglement, der Regionalen Vereinbarung über den Binnenschifffahrtsfunk13 und dem Handbuch Binnenschifffahrtsfunk14.
 3 Für die Teilnahme am Flugfunk richtet sich die Benützung der Funkanlagen nach
 
-dem Internationalen Radioreglement, den Vorschriften der Internationalen Zivilluftfahrts-Organisation (ICAO)10 und dem Luftfahrthandbuch der Schweiz (AIP)11.
+dem Internationalen Radioreglement, den Vorschriften der Internationalen Zivilluftfahrts-Organisation (ICAO)15 und dem Luftfahrthandbuch der Schweiz (AIP)16.
 Art. 44
 
 Benützung von Funkanlagen auf einem Seeschiff
 
 Wer eine Funkanlage auf einem Seeschiff benützen will, das den Bestimmungen des
-Internationalen Übereinkommens vom 1. November 197412 zum Schutz des
+Internationalen Übereinkommens vom 1. November 197417 zum Schutz des
 menschlichen Lebens auf See (SOLAS; Safety of Life at Sea) unterstellt ist, muss
 einen der folgenden nach dem Internationalen Radioreglement vom 17. November
-199513 ausgestellten Fähigkeitsausweise besitzen:
+199518 ausgestellten Fähigkeitsausweise besitzen:
 
-7
-8
-9
-10
-11
 12
 13
+14
+15
+16
+17
+18
 
 12
+
+SR 0.784.403.1
+In der AS nicht veröffentlicht.
+Bei der Binnenschifffahrts-Verlag G.m.b.H., Dammstrasse 15–17, D-47119 Duisburg 13
+(Ruhrort) erhältlich.
+Beim Bundesamt für Zivilluftfahrt, Maulbeerstrasse 9, 3003 Bern erhältlich.
+Beim Bundesamt für Zivilluftfahrt, Maulbeerstrasse 9, 3003 Bern erhältlich.
+SR 0.747.363.33
+SR 0.784.403.1
+
+Frequenzmanagement und Funkkonzessionen - V
+
+784.102.1
 
 a.
 
@@ -787,25 +794,12 @@ d.
 Beschränkt gültiges Betriebszeugnis für Funkerinnen und Funker (Restricted
 Operators Certificate).
 
-SR 0.784.403.1
-In der AS nicht veröffentlicht.
-Bei der Binnenschifffahrts-Verlag G.m.b.H., Dammstrasse 15–17, D-47119 Duisburg 13
-(Ruhrort) erhältlich.
-Beim Bundesamt für Zivilluftfahrt, Maulbeerstrasse 9, 3003 Bern erhältlich.
-Beim Bundesamt für Zivilluftfahrt, Maulbeerstrasse 9, 3003 Bern erhältlich.
-SR 0.747.363.33
-SR 0.784.403.1
-
-Frequenzmanagement und Funkkonzessionen - V
-
 Art. 45
-
-784.102.1
 
 Sportschifffahrt mit GMDSS-Anlagen
 
 Wer eine Funkanlage für das weltweite Seenot- und Sicherheitsfunksystem GMDSS
-(Global Maritime Distress and Safety System) auf einem Wasserfahrzeug der Sportschifffahrt benützen will, muss einen der folgenden nach dem Internationalen Radioreglement vom 17. November 199514 ausgestellten Fähigkeitsausweise besitzen:
+(Global Maritime Distress and Safety System) auf einem Wasserfahrzeug der Sportschifffahrt benützen will, muss einen der folgenden nach dem Internationalen Radioreglement vom 17. November 199519 ausgestellten Fähigkeitsausweise besitzen:
 a.
 
 Fähigkeitsausweis nach Artikel 44;
@@ -826,7 +820,7 @@ Sportschifffahrt ohne GMDSS-Anlagen
 Wer eine Funkanlage auf einem Wasserfahrzeug der Sportschifffahrt benützen will,
 das nicht nach dem weltweiten Seenot- und Sicherheitsfunksystem GMDSS (Global
 Maritime Distress and Safety System) ausgerüstet ist, muss einen der folgenden
-nach dem Internationalen Radioreglement vom 17. November 199515 ausgestellten
+nach dem Internationalen Radioreglement vom 17. November 199520 ausgestellten
 Fähigkeitsausweise besitzen:
 a.
 
@@ -853,11 +847,23 @@ Wer eine Sprechfunkanlage auf einem Rheinschiff benützen will, muss einen der
 folgenden Fähigkeitsausweise besitzen:
 a.
 
+19
+20
+
 Fähigkeitsausweis nach Artikel 44, 45 oder 46;
+
+SR 0.784.403.1
+SR 0.784.403.1
+
+13
+
+784.102.1
+
+Fernmeldeverkehr
 
 b.
 
-UKW-Sprechfunkausweis nach der Regionalen Vereinbarung über den Binnenschifffahrtsfunk16;
+UKW-Sprechfunkausweis nach der Regionalen Vereinbarung über den Binnenschifffahrtsfunk21;
 
 c.
 
@@ -870,19 +876,6 @@ Benützung von Funkanlagen in einem Luftfahrzeug
 
 Das Bundesamt für Zivilluftfahrt bestimmt, welche Fähigkeitsausweise für die
 Benützung von Flugfunkanlagen erforderlich sind. Es ist zuständig für die Anerkennung von Flugfunkausweisen.
-14
-15
-16
-
-SR 0.784.403.1
-SR 0.784.403.1
-In der AS nicht veröffentlicht.
-
-13
-
-784.102.1
-
-Fernmeldeverkehr
 
 5. Kapitel:
 Störende Fernmeldeanlagen sowie Ortungs- und
@@ -892,7 +885,7 @@ Art. 49
 
 Bewilligungspflicht und -entzug
 
-1 Fernmeldeanlagen nach Artikel 6 Absatz 4 der Verordnung vom 14. Juni 200217
+1 Fernmeldeanlagen nach Artikel 6 Absatz 4 der Verordnung vom 14. Juni 200222
 
 über Fernmeldeanlagen (FAV) dürfen nur mit einer Bewilligung des BAKOM in
 Betrieb genommen, erstellt und betrieben werden.
@@ -923,9 +916,21 @@ sowie von Ortungs- und Überwachungssystemen
 1 Der
 
 Betrieb von störenden Fernmeldeanlagen sowie von Ortungs- und Überwachungssystemen wird nur bewilligt, wenn die Gesuchstellerin darlegen kann, dass
+
+21
+22
+
+14
+
+In der AS nicht veröffentlicht.
+SR 784.101.2
+
+Frequenzmanagement und Funkkonzessionen - V
+
+784.102.1
+
 durch den Betrieb keine anderen öffentlichen Interessen oder Interessen Dritter
 übermässig beeinträchtigt werden.
-
 2 Fest installierte störende Fernmeldeanlagen dürfen nur in Vollzugsanstalten und
 
 Gefängnissen betrieben werden. Sie dürfen ausserhalb dieser Institutionen keine
@@ -938,16 +943,6 @@ kann.
 
 Betrieb von nicht den Vorschriften entsprechenden Ortungs- und Überwachungssystemen wird nur bewilligt, wenn auf dem Markt keine den Vorschriften
 entsprechenden Anlagen erhältlich sind, die den gleichen Zweck erfüllen.
-
-17
-
-14
-
-SR 784.101.2
-
-Frequenzmanagement und Funkkonzessionen - V
-
-784.102.1
 
 2. Abschnitt: Fest installierte störende Anlagen
 Art. 52
@@ -983,7 +978,13 @@ werden, ist die Anlage oder das System unverzüglich auszuschalten. Der Betrieb
 darf erst wieder aufgenommen werden, nachdem die Störung behoben worden ist.
 Das BAKOM ist über die Ursache der Störung und die eingeleiteten Massnahmen
 zur Störungsbehebung zu informieren.
+
+15
+
+784.102.1
 Art. 55
+
+Fernmeldeverkehr
 
 Änderungen an fest installierten störenden Fernmeldeanlagen
 
@@ -1009,11 +1010,6 @@ Allgemeines Betriebszeugnis für die Sportschifffahrt (Long Range Certificate);
 c.
 
 UKW-Sprechfunkausweis für den Binnenschifffahrtsfunk;
-15
-
-784.102.1
-
-Fernmeldeverkehr
 
 d.
 
@@ -1054,11 +1050,18 @@ Störquellen.
 2 Der ausschliesslich militärisch genutzte Bereich des Frequenzspektrums wird für
 
 militärische Nutzungen durch militärische Stellen kontrolliert.
+
+16
+
+Frequenzmanagement und Funkkonzessionen - V
+
 Art. 60
+
+784.102.1
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 6. Oktober 199718 über Frequenzmanagement und Funkkonzessionen wird aufgehoben.
+Die Verordnung vom 6. Oktober 199723 über Frequenzmanagement und Funkkonzessionen wird aufgehoben.
 Art. 61
 
 Konzessionen nach bisherigem Recht
@@ -1070,18 +1073,7 @@ ohne Erbringen von Fernmeldediensten, welche nach bisherigem Recht erteilt worde
 
 107 Absätze 1, 3 und 4 RTVG verbunden sind, bleiben gleich lang bestehen wie
 diese Konzessionen.
-
-18
-
-16
-
-[AS 1997 2868, 1999 376, 2000 1088, 2001 2725, 2002 2121, 2003 4773, 2005 685]
-
-Frequenzmanagement und Funkkonzessionen - V
-
 Art. 62
-
-784.102.1
 
 Nationaler Frequenzzuweisungsplan
 
@@ -1094,6 +1086,10 @@ Art. 63
 Inkrafttreten
 
 Diese Verordnung tritt am 1. April 2007 in Kraft.
+
+23
+
+[AS 1997 2868, 1999 376, 2000 1088, 2001 2725, 2002 2121, 2003 4773, 2005 685]
 
 17
 
