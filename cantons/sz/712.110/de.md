@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "712.110"
 title: "Kantonale Verordnung zum Bundesgesetz über den Schutz der Gewässer"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/83525/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/83527/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16915"
 format: "pdf-layout"
 ---
@@ -31,11 +31,11 @@ beschliesst:
 
 Die in dieser Verordnung und den Ausführungserlassen verwendeten Begriffe wie Grundeigentümer, Inhaber, Verursacher usw. gelten für Personen beider Geschlechter.
 
-###### § 3 3. Zuständigkeiten – a) Regierungsrat
+###### § 3[^4] 3. Zuständigkeiten – a) Regierungsrat
 
 <sup>1</sup> Der Regierungsrat übt die Oberaufsicht über den Schutz der Gewässer aus. Er regelt Zuständigkeit und Verfahren des Vollzugs, soweit diese Verordnung keine Bestimmungen enthält.
 
-<sup>2</sup> Er kann mit anderen Kantonen sowie öffentlichen und privaten Institutionen Vereinbarungen abschliessen, die dem Vollzug des Bundesrechtes und der Durchführung anderer Massnahmen zum Schutze der Gewässer dienen. Sind Bezirke und Gemeinden davon betroffen, hört er diese zuvor an.
+<sup>2</sup> Er kann mit dem Bund, anderen Kantonen sowie öffentlichen und privaten Institutionen Vereinbarungen abschliessen, die dem Vollzug des Bundesrechtes und der Durchführung anderer Massnahmen zum Schutze der Gewässer dienen. Sind Bezirke und Gemeinden davon betroffen, hört er diese zuvor an.
 
 <sup>3</sup> Er kann Normen und Richtlinien von Fachinstanzen als verbindlich erklären.
 
@@ -115,7 +115,7 @@ Die in dieser Verordnung und den Ausführungserlassen verwendeten Begriffe wie G
 
 <sup>2</sup> Alle Abwassersammelkanäle mit Ausnahme der Gebäude- und Grundstücksanschlussleitungen sind in der Regel öffentlich.
 
-<sup>3</sup> Ist die Groberschliessung Sache mehrerer Grundeigentümer, so beschliessen sie gemeinsam über den Bau und Betrieb von Abwasseranlagen oder übertragen die Aufgabe einer Flurgenossenschaft im Sinne von § 68 des Einführungsgesetzes zum Zivilgesetzbuch.[^4]
+<sup>3</sup> Ist die Groberschliessung Sache mehrerer Grundeigentümer, so beschliessen sie gemeinsam über den Bau und Betrieb von Abwasseranlagen oder übertragen die Aufgabe einer Flurgenossenschaft im Sinne von § 68 des Einführungsgesetzes zum Zivilgesetzbuch.[^5]
 
 ###### § 14 b) private Anlagen
 
@@ -149,7 +149,7 @@ Die in dieser Verordnung und den Ausführungserlassen verwendeten Begriffe wie G
 - d) die Einleitung von industriellem oder gewerblichem Abwasser in die öffentliche Kanalisation;
 - e) die Einleitung von unverschmutztem Abwasser in ein Oberflächengewässer, sofern der generelle Entwässerungsplan dies nicht allgemein zulässt.
 
-<sup>3</sup> Das Bewilligungsverfahren für Abwasseranlagen sowie die vorzeitige Erstellung von öffentlichen Anlagen durch bauwillige Grundeigentümer richten sich nach den Bestimmungen des Planungs- und Baugesetzes.[^5] Die Bewilligungsbehörden können zur Beurteilung der notwendigen Abwasserreinigungsmassnahmen auf Kosten der Gesuchsteller Gutachten von Sachverständigen einholen.
+<sup>3</sup> Das Bewilligungsverfahren für Abwasseranlagen sowie die vorzeitige Erstellung von öffentlichen Anlagen durch bauwillige Grundeigentümer richten sich nach den Bestimmungen des Planungs- und Baugesetzes.[^6] Die Bewilligungsbehörden können zur Beurteilung der notwendigen Abwasserreinigungsmassnahmen auf Kosten der Gesuchsteller Gutachten von Sachverständigen einholen.
 
 ###### § 18 4. Überwachung und Kontrolle
 
@@ -211,7 +211,9 @@ Unter Vorbehalt des Bundesrechts und abweichender Schutzbestimmungen gelten für
 
 <sup>2</sup> Der Regierungsrat regelt im Einzelnen diese Aufgaben und bestimmt, wieweit kantonale Amtsstellen oder Organisationen diese Aufgaben erfüllen.
 
-<sup>3</sup> Im Übrigen gilt die Verordnung über die Schadenwehr[^6] sowie die Vollzugsverordnung zur Verordnung über Massnahmen bei schweren Unglücksfällen und Katastrophen.[^7]
+7
+
+<sup>3</sup> Im Übrigen gilt die Verordnung über die Schadenwehr sowie die Vollzugsverordnung zur Verordnung über Massnahmen bei schweren Unglücksfällen und Katastrophen.[^8]
 
 ###### § 26 2. Treibgut bei Stauanlagen und auf Seen
 
@@ -337,7 +339,7 @@ Alle durch Massnahmen zum Schutz der Gewässer entstehenden Kosten sind in der R
 
 ###### § 39 1. Allgemeines
 
-<sup>1</sup> Das Verfahren für den Erlass von Verfügungen und Entscheiden richtet sich nach der Verordnung über die Verwaltungsrechtspflege.[^8]
+<sup>1</sup> Das Verfahren für den Erlass von Verfügungen und Entscheiden richtet sich nach der Verordnung über die Verwaltungsrechtspflege.[^9]
 
 <sup>2</sup> Die für Gewässerschutzmassnahmen zuständigen Behörden koordinieren ihre Anordnungen mit anderen Behörden und interessierten Stellen.
 
@@ -429,29 +431,23 @@ Abwasserreglemente, die Bestimmungen dieser Verordnung, insbesondere dem Verursa
 
 ###### § 53 3. Aufhebung und Änderung von Erlassen
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung wird die Kantonale Vollzugsverordnung zum Bundesgesetz über den Schutz der Gewässer vom 24. Oktober 1973[^9] aufgehoben.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung wird die Kantonale Vollzugsverordnung zum Bundesgesetz über den Schutz der Gewässer vom 24. Oktober 1973[^10] aufgehoben.
 
-<sup>2</sup> Das Wasserrechtsgesetz[^10] wird wie folgt geändert:
+<sup>2</sup> Das Wasserrechtsgesetz[^11] wird wie folgt geändert:
 
-§ 9 Abs. 3
-
-wird aufgehoben
+§ 9 Abs. 3 wird aufgehoben
 
 § 13 Abs. 2
 
 <sup>2</sup> Innerhalb von 20 Tagen nach der Veröffentlichung der Auflage im Amtsblatt kann wegen Verletzung öffentlicher oder privater Rechte gegen die nachgesuchte Konzession Einsprache erhoben werden.
 
-§ 43 und Überschrift
-
-2. Erhaltung und Wiederherstellung des natürlichen Zustandes
+§ 43 und Überschrift 2. Erhaltung und Wiederherstellung des natürlichen Zustandes
 
 <sup>1</sup> Behörden und Amtsstellen des Kantons, der Bezirke und Gemeinden sorgen dafür, dass öffentliche und private Gewässer als Lebensräume für einheimische Tier- und Pflanzenarten sowie als Landschaftselemente erhalten und wenn möglich verbessert werden.
 
 <sup>2</sup> Kanton und Bezirke unterstützen und fördern Massnahmen, die der Revitalisierung eines Fliessgewässers dienen oder einen naturnahen Hochwasserschutz darstellen.
 
-§ 56 Abs. 1
-
-Muss zur Ausführung von Verbauungs-, Renaturierungs- oder Unterhaltsarbeiten an Gewässern privater Grund und Boden vorübergehend oder dauernd in Anspruch genommen werden, so kann der Bezirksrat die Enteignung verfügen.
+§ 56 Abs. 1 Muss zur Ausführung von Verbauungs-, Renaturierungs- oder Unterhaltsarbeiten an Gewässern privater Grund und Boden vorübergehend oder dauernd in Anspruch genommen werden, so kann der Bezirksrat die Enteignung verfügen.
 
 § 58 und Überschrift
 
@@ -467,16 +463,17 @@ Der bisherige Absatz wird zu Absatz 2.
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^11]
+<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^12]
 
-[^1]: Abl 2000 637.
+[^1]: GS 19-580 mit Änderung vom 28. März 2007 (Umsetzung NFA, GS 21-115h).
 [^2]: SR 814.20.
 [^3]: SRSZ 100.000.
-[^4]: SRSZ 210.100.
-[^5]: SRSZ 400.100.
-[^6]: SRSZ 530.110.
-[^7]: SRSZ 513.111.
-[^8]: SRSZ 234.110.
-[^9]: GS 16-347.
-[^10]: SRSZ 451.100.
-[^11]: 1. Januar 2001 (Abl 2000 1900).
+[^4]: Abs. 2 in der Fassung vom 28. März 2007.
+[^5]: SRSZ 210.100.
+[^6]: SRSZ 400.100.
+[^7]: SRSZ 530.110.
+[^8]: SRSZ 513.111.
+[^9]: SRSZ 234.110.
+[^10]: GS 16-347.
+[^11]: SRSZ 451.100.
+[^12]: 1. Januar 2001 (Abl 2000 1900). Änderung vom 28. März 2007 ist am 1. Januar 2008 (Abl 2007 2398) in Kraft getreten.
