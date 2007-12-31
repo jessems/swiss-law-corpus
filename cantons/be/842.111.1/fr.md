@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "842.111.1"
 title: "Kantonale Krankenversicherungsverordnung"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/103166/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/103188/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19920"
 format: "pdf"
 ---
@@ -152,12 +152,12 @@ période fiscale. [Teneur du 30. 8. 2006]
 2 Pour les personnes imposées à la source, le revenu et la fortune de l'année précédente sont pris par
 
 analogie comme base de calcul.
-Art. 8 [Teneur du 30. 8. 2006]
+Art. 8 [Teneur du 17. 10. 2007]
 
 c Cas particuliers
-Si les données fiscales ne reflètent que de manière insuffisante la situation financière, l’OASSF prend en
-compte dans le calcul de cette dernière l’évolution de la fortune et les ressources effectivement utilisées
-pour l’entretien.
+Si les données fiscales ne reflètent que de manière insuffisante la situation financière, l’OASSF peut
+prendre en compte dans le calcul de cette dernière l’évolution de la fortune et les ressources effectivement
+utilisées pour l’entretien.
 Art. 8a [Introduit le 29. 10. 2003]
 d Personnes résidant à l'étranger
 Pour les personnes résidant à l'étranger et assurées en Suisse, il convient de prendre en considération
@@ -209,18 +209,17 @@ a Principe
 
 a
 
-dans laquelle l'ayant droit était domicilié le 1er septembre de l'année civile précédant celle sur
-laquelle porte la réduction des primes;
+dans laquelle l’ayant droit était domicilié le 1er septembre de l’année civile précédant celle sur
+laquelle porte la réduction des primes, ou [Teneur du 17. 10. 2007]
 
 b
 
-dans laquelle un ayant droit nouvellement arrivé dans le canton a emménagé après le 1er
-septembre;
+dans laquelle l’ayant droit nouvellement arrivé dans le canton a emménagé après le 1er
+septembre; [Teneur du 17. 10. 2007]
 
 c
 
-dans laquelle les parents de personnes réputées membres de la famille au sens de l’article 5
-étaient domiciliés dans les cas prévus aux lettres a ou b . [Teneur du 30. 8. 2006]
+... [Abrogée le 17. 10. 2007]
 
 3 Dans les districts de Berne et de Bienne, la réduction s'élève aux montants mensuels suivants: [Teneur
 
@@ -612,82 +611,112 @@ b
 
 dont le revenu
 déterminant ne dépasse
-pas 8000 francs:
-
-50 pour cent du montant
-moyen de la prime dans
-le pays de résidence;
+pas 8000 francs: 50 pour
+cent du montant moyen
+de la prime dans le pays
+de résidence;
 
 2.
 
 dont le revenu
-40 pour cent du montant
-déterminant est supérieur moyen de la prime dans
+déterminant est supérieur
 à 8001 francs mais ne
-le pays de résidence;
 dépasse pas 16 000
-francs:
+francs: 40 pour cent du
+montant moyen de la
+prime dans le pays de
+résidence;
 
 3.
 
 dont le revenu
-27,5 pour cent du
-déterminant est supérieur montant moyen de la
-à 16 001 francs mais ne prime dans le pays de
+déterminant est supérieur
+à 16 001 francs mais ne
 dépasse pas 24 000
+francs: 27,5 pour cent du
+montant moyen de la
+prime dans le pays de
 résidence;
-francs:
 
 4.
 
 dont le revenu
-15 pour cent du montant
-déterminant est supérieur moyen de la prime dans
-à 24 001 francs mais ne le pays de résidence.
+déterminant est supérieur
+à 24 001 francs mais ne
 dépasse pas 34 000
-francs:
+francs: 15 pour cent du
+montant moyen de la
+prime dans le pays de
+résidence.
 
 Les enfants et les jeunes
 adultes bénéficient d’une
 réduction à hauteur de 50
 pour cent du montant
 moyen de la prime dans le
-pays de résidence s'ils
-font partie de la famille
+pays de résidence s'ils font
+partie de la famille
 conformément à l’article 5
 et que le revenu
 déterminant de cette
 dernière est inférieur à 34
-000 francs, ou s’ils sont
-en formation et que leur
+000 francs, ou s’ils sont en
+formation et que leur
 revenu déterminant ne
 dépasse pas 34 000
 francs.
 
-Art. 11
+Art. 11 [Teneur du 17. 10. 2007]
 b Aides sociales
-Les bénéficiaires de prestations sociales, d'aides matérielles dans le cadre du régime applicable aux
-mineurs délinquants et d'allocations au sens du décret du 16 février 1971 concernant les allocations
-spéciales en faveur des personnes de condition modeste (décret sur les allocations; DAlloc) [RSB 866.1]
-ont droit à la couverture intégrale de leurs primes d'assurance obligatoire des soins.
-Art. 12
+1 Les bénéficiaires de prestations sociales, d’aides matérielles dans le cadre du régime applicable aux
+
+mineurs délinquants et d’allocations au sens du décret du 16 février 1971 concernant les allocations
+spéciales en faveur des personnes de condition modeste (décret sur les allocations, DAlloc) [RSB 866.1]
+ont droit à la réduction ordinaire maximale des primes d’assurance obligatoire des soins accordée dans
+leur région en fonction de leur âge et de leur commune de domicile.
+2 Les bénéficiaires d’aides matérielles dans le cadre du régime applicable aux mineurs délinquants et
+
+d’allocations au sens du décret sur les allocations touchent en outre un montant complémentaire qui,
+ajouté à la réduction ordinaire de leurs primes, correspond à la couverture intégrale de leurs primes
+d’assurance obligatoire des soins.
+3 Les bénéficiaires de prestations sociales touchent, en plus de la réduction ordinaire des primes, les
+
+montants suivants:
+a
+
+jusqu’à la prochaine date à laquelle ils pourront changer de caisse-maladie pour l’assurance
+obligatoire des soins, une somme qui, ajoutée à la réduction ordinaire de leurs primes,
+correspond à la couverture intégrale de celles-ci;
+
+b
+
+après cette date, une somme qui, ajoutée à la réduction ordinaire de leurs primes, correspond à
+la couverture intégrale des primes des 20 caisses-maladie les moins onéreuses de l’assurance
+obligatoire des soins pour la franchise la plus basse en fonction de leur âge et de la région de
+primes.
+
+Art. 12 [Teneur du 17. 10. 2007]
 c Prestations complémentaires
-1 Les bénéficiaires de prestations complémentaires à l'AVS et à l'AI ont droit à la couverture intégrale de
+1 Les bénéficiaires de prestations complémentaires à l’AVS et à l’AI ont droit à la réduction ordinaire
 
-leurs primes d'assurance obligatoire des soins pour autant que ces dernières n'excèdent pas le montant de
-la prime moyenne cantonale fixée par le Département fédéral de l'intérieur.
-2 Le droit à la couverture intégrale des primes prend naissance en même temps que le droit aux
+maximale des primes d’assurance obligatoire des soins accordée dans leur région en fonction de leur âge
+et de leur commune de domicile.
+2 Elles touchent en outre un montant complémentaire qui, ajouté à la réduction ordinaire de leurs primes,
 
-prestations complémentaires. Si un ayant droit reçoit des prestations complémentaire de manière
+correspond à la couverture intégrale de leurs primes d’assurance obligatoire des soins pour autant que ces
+dernières n’excèdent pas le montant de la prime moyenne cantonale fixée par le Département fédéral de
+l’intérieur.
+3 Le droit à une réduction des primes au sens de l’alinéa 1 prend naissance en même temps que le droit
+
+aux prestations complémentaires. Si un ayant droit reçoit des prestations complémentaires de manière
 rétroactive, les montants de la réduction des primes déjà versés pendant la période en question seront
 déduits des prestations complémentaires.
-3 La réduction des primes est incluse dans le calcul de la prestation complémentaire et est versée avec
+4 La réduction des primes est incluse dans le calcul de la prestation complémentaire et est versée avec
 
-cette dernière.
+cette dernière. [Ancien alinéa 3]
 Art. 13
 Constatation du droit
 1 Le droit à la réduction des primes est constaté chaque année, en règle générale d'office.
-
 2 Les personnes suivantes doivent déposer une demande de réduction des primes: [Alinéa 2 selon teneur
 
 du 30. 8. 2006]
@@ -718,6 +747,16 @@ e
 les jeunes adultes en formation qui ne sont pas réputés membres d’une famille en vertu de
 l’article 5, dans la mesure où ils entendent se prévaloir d’un droit à une réduction des primes de
 50 pour cent.
+
+f
+
+les personnes venant de l’étranger qui sont arrivées dans le canton de Berne en cours d’année et
+sont soumises à l’obligation de s’assurer en Suisse; [Introduite le 17. 10. 2007]
+
+g
+
+les personnes dont le domicile au sens du code civil se trouvait dans le canton de Berne au 1er
+janvier, mais dont le domicile fiscal est situé dans un autre canton. [Introduite le 17. 10. 2007]
 
 3 ... [Abrogé le 30. 8. 2006]
 4 La demande de réduction des primes peut être formulée pour la personne assurée
@@ -790,9 +829,9 @@ désigné. Le versement a lieu chaque trimestre pour la période écoulée. [Ten
 3 Pour les familles, la réduction des primes doit être versée sur un compte bancaire ou postal commun.
 
 Les conjoints peuvent exiger des versements séparés.
-4 Pour les bénéficiaires de prestations sociales, la réduction des primes peut être versée par
+4 Pour les bénéficiaires de prestations sociales, la réduction des primes peut être versée au service
 
-l'intermédiaire du service compétent de la commune.
+compétent de la commune, qui les transmet directement à l’assureur. [Teneur du 17. 10. 2007]
 5 Les actes de défaut de biens cédés à l’OASSF en application de l’article 28 LiLAMAM [RSB 842.11] sont
 
 compensés avec les avoirs découlant de la réduction des primes. [Introduit le 30. 8. 2006]
@@ -802,17 +841,25 @@ Communes
 1 L'OASSF peut, dans le cadre de la mise en œuvre de l'obligation de s'assurer et de la réduction des
 
 primes d'assurance obligatoire des soins, édicter à l'intention des services compétents des communes des
+
 directives relatives en particulier au décompte de la réduction des primes destinées aux bénéficiaires
 d'aides sociales.
 2 Les services compétents pour le contrôle des habitants des communes mettent gratuitement à la
 
-disposition de l'OASSF, pour la mise en œuvre de l'obligation de s'assurer et de la réduction des primes
-d'assurance obligatoire des soins, les données suivantes de tous les habitants et habitantes:
-Nom, prénom, adresse, date de naissance, nom et prénom des parents et des parents nourriciers, nom et
-prénom des enfants, numéro AVS, état civil, date d'arrivée et ancien domicile ou date de départ et
-nouveau domicile.
-3 Les services compétents des communes annoncent à l'OASSF les bénéficiaires d'aides sociales.
+disposition de l’OASSF toutes les données concernant leurs habitants et leurs habitantes nécessaires à la
+mise en œuvre de l’obligation de s’assurer et de la réduction des primes d’assurance obligatoire des soins.
+[Teneur du 17. 10. 2007]
+3 Les services compétents en matière d’aide sociale des communes communiquent gratuitement
 
+notamment les données suivantes relatives aux bénéficiaires de prestations sociales à l’OASSF, en vue de
+la réduction de leurs primes d’assurance obligatoire des soins: début et fin de l’octroi de prestations
+sociales, nom, prénom, adresse, date de naissance, numéro GCP, numéro AVS, numéro OFSP de l’actuel
+assureur-maladie, numéro d’assuré, montant actuel de la prime d’assurance-maladie obligatoire des soins.
+[Teneur du 17. 10. 2007]
+4 Les services compétents des communes communiquent toute modification des conditions et des
+
+données déterminantes pour la réduction des primes à l’OASSF une semaine au plus après en avoir eu
+connaissance. [Introduit le 17. 10. 2007]
 Art. 20
 Intendance cantonale des impôts
 1 L'Intendance cantonale des impôts met, par le biais d'une procédure d'appel, à la disposition de
@@ -904,7 +951,6 @@ L'ordonnance du 22 février 1995 fixant les émoluments de l'administration cant
 émoluments; OEmo) [RSB 154.21] est modifiée comme suit:
 Art. 27
 Entrée en vigueur
-
 1 La présente ordonnance entre en vigueur le 1er janvier 2001, sous réserve de l'alinéa 2.
 2 L'article 6 n'entre en vigueur que le 1er janvier 2002.
 
@@ -919,8 +965,11 @@ Modifications
 24.10.2001 O
 ROB 01–82; en vigueur dès le 1. 1. 2002
 23.10.2002 O
+
 ROB 02–79; en vigueur dès le 1. 1. 2003
 29.10.2003 O
 ROB 03–105; en vigueur dès le 1. 1. 2004
 30.8.2006 O
 ROB 06–92; en vigueur dès le 1. 1. 2007
+17.10.2007 O
+ROB 07–106; en vigueur dès le 1. 1. 2008
