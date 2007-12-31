@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "132.1"
 title: "Gesetz über die Gewerbegerichtsbarkeit"
 lang: "fr"
-version: "2003-07-01"
-source: "https://www.lexfind.ch/tolv/18331/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/18333/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4288"
 format: "pdf"
 ---
@@ -63,25 +63,35 @@ Art. 4
 II. Autorité de recours
 Une cour d’appel du Tribunal cantonal est autorité de recours.
 CHAPITRE II
-Eligibilité, nomination, serment
+Eligibilité
 Art. 5
-
-I. Eligibilité
-1. Conditions générales
-Les articles 11 et 12 de la loi d’organisation judiciaire sont applicables aux
-suppléants des présidents, aux assesseurs et aux assesseurs-suppléants.
+I. En général
+L’élection des suppléants des présidents, des assesseurs et des assesseurs
+suppléants est régie par une loi spéciale.
 Art. 6
-2. Suppléant du président
-1 Le suppléant du président doit être licencié ou docteur en droit.
-2 Il peut être choisi parmi les membres ou les greffiers du tribunal
+
+II. Suppléants du président
+
+1 Le suppléant du président doit être titulaire d’une licence ou d’un master
+
+en droit.
+Il peut être choisi parmi les membres ou les greffiers du tribunal
 d’arrondissement.
+
+2
+
 Art. 7
-3. Assesseurs
+
+III. Assesseurs
+
 1 L’un des assesseurs et deux suppléants sont choisis parmi les employeurs
+
 ou les personnes qui exercent une fonction dirigeante dans une entreprise ;
 l’autre assesseur et deux autres suppléants le sont parmi les travailleurs.
 2 Les juges et les suppléants du tribunal d’arrondissement qui remplissent
 les conditions ci-dessus peuvent être nommés assesseurs ou assesseurssuppléants.
+Art. 8 et 9
+…
 
 2
 
@@ -89,22 +99,13 @@ Juridiction des prud'hommes – L
 
 132.1
 
-Art. 8
-II. Nomination
-Sous réserve des dispositions relatives à la limite d’âge, les suppléants des
-présidents, les assesseurs et leurs suppléants sont nommés pour cinq ans
-par le Collège électoral.
-Art. 9
-III. Serment
-S’ils ne remplissent pas déjà une fonction judiciaire pour laquelle ils ont
-été assermentés, les suppléants des présidents, les assesseurs et leurs
-suppléants prêtent serment devant le préfet.
 CHAPITRE III
 Incompatibilités et récusations
 Art. 10
 I. Incompatibilités
-1 Les incompatibilités prévues par la loi d’organisation judiciaire ne sont
-pas applicables aux membres des autorités de prud’hommes.
+1 Les incompatibilités liées à l’exercice de fonctions ou de professions
+prévues par la loi d’organisation judiciaire ne sont pas applicables aux
+membres des autorités de prud’hommes.
 2 Les articles 47 à 52 de la loi d’organisation judiciaire sont réservés en ce
 qui concerne les magistrats et les fonctionnaires judiciaires siégeant dans
 les juridictions des prud’hommes.
@@ -125,6 +126,15 @@ c) s’il s’agit de la majorité des membres d’une chambre, y compris les
 suppléants, par le Tribunal cantonal ;
 d) s’il s’agit du président d’une chambre, par son suppléant, ou si ce
 dernier est également récusé, par le Tribunal cantonal.
+Art. 13
+3. Renvoi à une autre autorité
+En cas de récusation de la majorité des membres d’une chambre, y
+compris les suppléants, le Tribunal cantonal renvoie l’affaire en l’état à
+une autre chambre.
+2 En cas de récusation du président d’une chambre et de son suppléant, le
+Tribunal cantonal désigne un remplaçant parmi les présidents des autres
+chambres.
+1
 
 3
 
@@ -132,14 +142,6 @@ Juridiction des prud'hommes – L
 
 132.1
 
-Art. 13
-3. Renvoi à une autre autorité
-1 En cas de récusation de la majorité des membres d’une chambre, y
-compris les suppléants, le Tribunal cantonal renvoie l’affaire en l’état à
-une autre chambre.
-2 En cas de récusation du président d’une chambre et de son suppléant, le
-Tribunal cantonal désigne un remplaçant parmi les présidents des autres
-chambres.
 CHAPITRE IV
 Organisation et fonctionnement
 Art. 14
@@ -165,12 +167,22 @@ l’organisation interne des autorités judiciaires sont applicables (art. 85-92
 prud’hommes.
 Art. 18
 
-IV. Surveillance, discipline, responsabilité
+IV. Surveillance et responsabilité
 1. En général
-1 Les dispositions de la loi d’organisation judiciaire sur l’indépendance des
-tribunaux (art. 93), la surveillance (art. 95 al. 1 et 4, 96 et 97), la
-responsabilité (art. 98-115) sont applicables.
+1 Les dispositions de la loi d’organisation judiciaire concernant le
+fonctionnement et la surveillance des tribunaux sont applicables. La
+surveillance des juges est régie par une loi spéciale.
 2 Le greffe tient une comptabilité séparée pour la chambre.
+Art. 19
+…
+
+2. Rapport au Tribunal cantonal
+
+Art. 20
+V. Relations avec d’autres autorités
+Les dispositions de la loi d’organisation judiciaire sur les relations des
+autorités judiciaires entre elles et avec d’autres autorités (art. 116, 117 al.
+1, 118 al. 1, 119-121) sont applicables.
 
 4
 
@@ -178,15 +190,6 @@ Juridiction des prud'hommes – L
 
 132.1
 
-Art. 19
-2. Rapport au Tribunal cantonal
-Le président adresse chaque année au Tribunal cantonal un rapport
-d’activité.
-Art. 20
-V. Relations avec d’autres autorités
-Les dispositions de la loi d’organisation judiciaire sur les relations des
-autorités judiciaires entre elles et avec d’autres autorités (art. 116, 117 al.
-1, 118 al. 1, 119-121) sont applicables.
 Art. 21
 VI. Lieu des séances
 Le président et la chambre tiennent séance, en règle générale, dans les
@@ -215,6 +218,17 @@ s’élèvent à raison d’un rapport de travail entre un travailleur, un emplo
 ou un fonds de prévoyance. Les litiges relevant de la loi fédérale du 25 juin
 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité
 sont soumis au tribunal désigné par la législation spéciale.
+Art. 26
+2. Valeur litigieuse
+Dans les limites tracées à l’article précédent, la juridiction des
+prud’hommes connaît de toutes les causes de nature non pécuniaire.
+2 Elle connaît, sans égard à la valeur litigieuse, des causes de nature
+pécuniaire portant sur des litiges de nature civile entre les prestataires de la
+formation à la pratique professionnelle et les personnes en formation,
+découlant d’un contrat d’apprentissage.
+3 Elle connaît des causes de nature pécuniaire dont la valeur litigieuse ne
+dépasse pas 30 000 francs.
+1
 
 5
 
@@ -222,15 +236,6 @@ Juridiction des prud'hommes – L
 
 132.1
 
-Art. 26
-2. Valeur litigieuse
-1 Dans les limites tracées à l’article précédent, la juridiction des
-prud’hommes connaît de toutes les causes de nature non pécuniaire.
-2 Elle connaît, sans égard à la valeur litigieuse, des causes de nature
-pécuniaire visées par l’article 26 de la loi fédérale du 19 avril 1978 sur la
-formation professionnelle.
-3 Elle connaît des causes de nature pécuniaire dont la valeur litigieuse ne
-dépasse pas 30 000 francs.
 Art. 27
 3. Clause compromissoire
 Les litiges qui ressortissent à la juridiction des prud’hommes ne peuvent
@@ -253,13 +258,6 @@ La chambre connaît :
 a) des causes de nature non pécuniaire ;
 b) des causes de nature pécuniaire dont la valeur litigieuse est égale ou
 supérieure à 8000 francs et ne dépasse pas 30 000 francs.
-
-6
-
-Juridiction des prud'hommes – L
-
-132.1
-
 TITRE DEUXIÈME
 Procédure
 CHAPITRE PREMIER
@@ -272,6 +270,13 @@ pas dérogé par la présente loi.
 2 La procédure accélérée est applicable (art. 382ss du code de procédure
 civile).
 3 Le juge établit d’office les faits.
+
+6
+
+Juridiction des prud'hommes – L
+
+132.1
+
 Art. 31a Ibis. Suspension des délais
 Les délais fixés par la loi ou par le juge ne sont pas suspendus (art. 40a du
 code de procédure civile).
@@ -289,7 +294,6 @@ relevant de la juridiction des prud’hommes.
 2 Le jugement est rendu séance tenante ou, le cas échéant, dans un délai
 n’excédant pas dix jours.
 3 ...
-
 1
 
 Art. 34
@@ -298,19 +302,12 @@ IV. Compétence
 1. For
 
 ...
-
-7
-
-Juridiction des prud'hommes – L
-
-132.1
-
 Art. 35
 2. Déclinatoire
 1 Lorsque le déclinatoire est opposé, le juge prononce séance tenante.
 2 S’il admet sa compétence, il procède nonobstant recours.
-3 Le délai pur recourir en appel sur déclinatoire et pour répondre au recours
-est de dix jours.
+3 Le délai pour recourir en appel sur déclinatoire et pour répondre au
+recours est de dix jours.
 Art. 36
 V. Mandataires
 1 Le président décide souverainement, suivant la nature et l’importance du
@@ -321,6 +318,13 @@ représenter ou assister une partie.
 3 Toutefois, la partie empêchée de comparaître personnellement peut, avec
 l’autorisation du président, se faire représenter par un membre de sa
 famille. Le président peut aussi autoriser un secrétaire syndical ou patronal
+
+7
+
+Juridiction des prud'hommes – L
+
+132.1
+
 à assister une partie ou exceptionnellement à représenter une partie
 séjournant durablement à l’étranger.
 Art. 37
@@ -342,6 +346,27 @@ Art. 39
 3. Assistance judiciaire
 1 Les dispositions de la loi sur l’assistance judiciaire sont applicables.
 2 L’article 36 al. 1 de la présente loi est réservé.
+Art. 40
+
+VII. Reconvention
+
+1 Le défendeur ne peut former une demande reconventionnelle ou opposer
+
+la compensation que si l’objet et la valeur litigieuse de la contre-prétention
+ressortissent à la juridiction des prud’hommes.
+2 L’article 135 du code de procédure civile est réservé.
+Art. 41
+
+VIII. Conciliation
+
+1 Il n’y a pas de tentative de conciliation facultative devant le juge de paix.
+2 Avant tout débat devant le juge unique ou devant la chambre, le président
+
+tente la conciliation des parties, le cas échéant en leur seule présence. Il a
+la faculté de s’entretenir successivement avec chacune d’elles.
+3 Le président de la cour d’appel saisie d’un recours peut également, s’il le
+juge opportun, envisager avec les parties la possibilité de mettre fin au
+litige à l’amiable.
 
 8
 
@@ -349,21 +374,6 @@ Juridiction des prud'hommes – L
 
 132.1
 
-Art. 40
-VII. Reconvention
-1 Le défendeur ne peut former une demande reconventionnelle ou opposer
-la compensation que si l’objet et la valeur litigieuse de la contre-prétention
-ressortissent à la juridiction des prud’hommes.
-2 L’article 135 du code de procédure civile est réservé.
-Art. 41
-VIII. Conciliation
-1 Il n’y a pas de tentative de conciliation facultative devant le juge de paix.
-2 Avant tout débat devant le juge unique ou devant la chambre, le président
-tente la conciliation des parties, le cas échéant en leur seule présence. Il a
-la faculté de s’entretenir successivement avec chacune d’elles.
-3 Le président de la cour d’appel saisie d’un recours peut également, s’il le
-juge opportun, envisager avec les parties la possibilité de mettre fin au
-litige à l’amiable.
 CHAPITRE II
 Preuves et mesures provisionnelles
 Art. 42
@@ -381,15 +391,11 @@ L’article 265 du code de procédure civile est applicable à l’administratio
 de la preuve ; toutefois, la partie adverse ne peut exiger que le requérant
 fournisse des sûretés pour les frais que lui occasionne la procédure.
 Art. 44
+
 II. Expertise
+
 1 En principe, l’expertise ne peut être confiée qu’à un seul expert.
 2 L’article 259 al. 2 du code de procédure civile est réservé.
-
-9
-
-Juridiction des prud'hommes – L
-
-132.1
 
 Art. 45
 
@@ -405,6 +411,13 @@ Art. 46
 Sous réserve du recours en appel pour déclinatoire (art. 377 CPC), les
 ordonnances de mesures provisionnelles rendues par le président ou par la
 chambre ne sont pas susceptibles de recours.
+
+9
+
+Juridiction des prud'hommes – L
+
+132.1
+
 CHAPITRE III
 Voie de recours
 Art. 47
@@ -426,13 +439,6 @@ notamment :
 remplacée par la présente ;
 2. l’article 34 de la loi d’application, du 4 février 1969, de la loi fédérale
 du 20 septembre 1963 sur la formation professionnelle.
-
-10
-
-Juridiction des prud'hommes – L
-
-132.1
-
 Art. 50
 II. Modifications
 1 L’article 30 al. 1 de la loi d’application, du 4 février 1969, de la loi
@@ -449,6 +455,12 @@ Art. 51
 III. Procès pendants
 Les procès pendants et ceux dans lesquels les délais de recours ne sont pas
 échus au moment de l’entrée en vigueur de la présente loi sont terminés
+10
+
+Juridiction des prud'hommes – L
+
+132.1
+
 selon les dispositions de la loi du 20 novembre 1958 sur la juridiction des
 prud’hommes.
 Art. 52
