@@ -3,13 +3,13 @@ jurisdiction: "NW"
 number: "521.11_Anhang"
 title: "Vollzugsverordnung zum Gesetz über die Steuern des Kantons und der Gemeinden (Anhang 1)"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/182283/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/182284/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32208"
 format: "pdf"
 ---
 
-521.11_Anhang_1 zur Steuerverordnung
+521.11_Anhang_1 Anhang zur Steuerverordnung
 1
 1 .1
 
@@ -50,8 +50,7 @@ Fahrkosten
 1.
 
 Fahrräder, Motorfahrräder,
-Kleinmotorräder (bis 50 cm³
-Hubraum)
+Kleinmotorräder (bis 50 cm³ Hubraum)
 
 Fr.
 
@@ -61,7 +60,9 @@ je Jahr
 
 2.
 
-Motorräder (über 50 cm³ Hubraum) Fr.
+Motorräder (über 50 cm³ Hubraum)
+
+Fr.
 
 0.40
 
@@ -69,9 +70,7 @@ je km
 
 3.
 
-Autos
-
-für die ersten 10 000 km
+Autos für die ersten 10 000 km
 
 Fr.
 
@@ -79,8 +78,7 @@ Fr.
 
 je km
 
-für die nächsten 10 000
-km
+für die nächsten 10 000 km
 
 Fr.
 
@@ -106,31 +104,19 @@ Bei auswärtiger Verpflegung beziehungsweise Schicht- oder Nachtarbeit:
 
 a)
 
-b)
-
-2.
-
-voller Abzug je Hauptmahlzeit
-bzw. Tag
+voller Abzug je Hauptmahlzeit bzw. Tag
 
 Fr.
 
 15.
 
-im Jahr
-
 Fr.
 
 3200.
 
-je Hauptmahlzeit
-bzw. Tag
-
 Fr.
 
 7.50
-
-im Jahr
 
 Fr.
 
@@ -148,16 +134,27 @@ Fr.
 
 6400.
 
+im Tag
+
 Fr.
 
 22.50
+
+im Jahr
 
 Fr.
 
 4800.
 
-halber
-Abzug
+im Jahr
+
+b)
+
+halber Abzug je Hauptmahlzeit bzw. Tag
+
+im Jahr
+
+2.
 
 Bei auswärtigem Wochenaufenthalt:
 
@@ -167,10 +164,6 @@ b)
 
 gekürzter
 Abzug
-
-im Tag
-
-im Jahr
 
 Der gekürzte Abzug ist anzuwenden, wenn für eine der beiden
 Hauptmahlzeiten nur ein halber Abzug zulässig ist.
@@ -209,7 +202,8 @@ Bei Abschreibungen auf dem Weg der Einmalerledigung sind auf dem Betrag der übe
 (Differenz zwischen vorgenommener und zulässiger Abschreibung) folgende Ausgleichszuschläge
 aufzurechnen:
 
-normaler Abschreibungssatz
+normaler
+Abschreibungssatz
 
 Ausgleichszuschlag
 
@@ -403,13 +397,13 @@ Der Abzug für Versicherungsprämien wird in folgendem Ausmass angerechnet:
 
 AHV/IV/EO-Beiträge: 5,05 %;
 
-2.
+2. 8
 
-Beiträge an die Arbeitslosenkasse: bis Fr. 106 800. 1,0 %, höchstens Fr. 1 068.;
+Beiträge an die Arbeitslosenkasse: bis Fr. 126 000. 1,0 %, höchstens Fr. 1 260.;
 
-3.
+3. 8
 
-Beiträge an die Nichtberufsunfallversicherung: 1,4 %, höchstens Fr. 1 495.20;
+Beiträge an die Nichtberufsunfallversicherung: 1,4 %, höchstens Fr. 1 764.;
 
 4.
 
@@ -435,10 +429,10 @@ Die Abzüge für Familienlasten gemäss Art. 39 des Steuergesetzes betragen Fr. 
 
 9 .4
 
-Steuerfuss 7
+Steuerfuss 8
 
-Dem Tarif wird für die Kantons- und Gemeindesteuern auf der Basis des gewogenen Mittels 2006 ein
-Steuerfuss von 5,3 Einheiten zugrunde gelegt.
+Dem Tarif wird für die Kantons- und Gemeindesteuern auf der Basis des gewogenen Mittels 2007 ein
+Steuerfuss von 5,25 Einheiten zugrunde gelegt.
 
 9 .5
 
@@ -448,9 +442,9 @@ Quellensteuertarife
 Endnoten
 1 Fassung gemäss Regierungsratsbeschluss vom 17. Dezember 2002, A 2002, 2025; in Kraft seit 1. Januar
 2003
-
 2 Fassung gemäss Regierungsratsbeschluss vom 16. Dezember 2003, A 2003, 1824; in Kraft seit 1. Januar
 2004
+
 3 Fassung gemäss Regierungsratsbeschluss vom 7. Dezember 2004, A 2004, 2101; in Kraft seit 1. Januar
 2005
 4 Fassung gemäss Regierungsratsbeschluss vom 15. Februar 2005, A 2005, 309; in Kraft seit 23. Februar
@@ -461,3 +455,5 @@ Dezember 2005
 2006
 7 Fassung gemäss Regierungsratsbeschluss vom 31. Oktober 2006, A 2006, 1894; in Kraft seit 1. Januar
 2007
+8 Fassung gemäss Regierungsratsbeschluss vom 17. Dezember 2007, A 2008, 7; in Kraft seit 1. Januar
+2008
