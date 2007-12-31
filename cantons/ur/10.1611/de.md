@@ -1,201 +1,205 @@
 ---
 jurisdiction: "UR"
 number: "10.1611"
-title: "VERORDNUNG über Beiträge an Sonderschulen"
+title: "VERORDNUNG über das sonderpädagogische Angebot im Kanton Uri"
 lang: "de"
-version: "1998-08-01"
-source: "https://www.lexfind.ch/tolv/89271/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/89275/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18033"
 format: "pdf"
 ---
 
 10.1611
 VERORDNUNG
-über Beiträge an Sonderschulen
-(vom 18. April 1984; Stand am 1. Januar 2007)
+über das sonderpädagogische Angebot im Kanton Uri
+(vom 24. September 2007 1 ; Stand am 1. Januar 2008)
 
 Der Landrat des Kantons Uri,
-gestützt auf Artikel 67 Absatz 1 Buchstabe a Schulgesetz1,
-beschliesst:2
-1. Abschnitt
+gestützt auf Artikel 13 Absatz 2 und Artikel 67 des Schulgesetzes vom
+2. März 1997 2 und auf Artikel 90 Absatz 2 der Kantonsverfassung 3 ,
+beschliesst:
+1. Abschnitt:
 
-Allgemeines
+Allgemeine Bestimmungen
 
-Artikel 13
+Artikel 1
 
-Grundsatz
+Gegenstand
 
-1 Der
-
-Kanton leistet der Gemeinde Beiträge an die Sonderschulung von
-Kindern, die behindert oder in ihrem Verhalten beeinträchtigt sind und deswegen statt in der öffentlichen Volksschule in Sonderschulen oder Heimen
-eine angemessene Pflege, Erziehung und Ausbildung erfahren.
-2 Beitragsberechtigt sind nur Sonderschulmassnahmen, die der Schulrat im
-Einvernehmen mit der zuständigen Direktion4 angeordnet hat.
-Artikel 25
-
-Kostenverteilung
-
-Der Kanton und die Gemeinde, in der das Kind schulpflichtig ist, tragen die
-Kosten der Sonderschulung nach Abzug eines allfälligen Bundesbeitrages
-je zur Hälfte.
-
-___________
-1
-
-RB 10.1111
-Fassung gemäss Art. 54 Schulverordnung (RB 10.1115), in Kraft seit 1. August 1998
-(AB vom 1. Mai 1998)
-3
-Fassung gemäss Art. 54 Schulverordnung (RB 10.1115), in Kraft seit 1. August 1998
-(AB vom 1. Mai 1998)
-4
-Erziehungsdirektion, vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322)
-5
-Fassung gemäss Art. 54 Schulverordnung (RB 10.1115), in Kraft seit 1. August 1998
-(AB vom 1. Mai 1998)
-2
-
-1
-
-10.1611
+Diese Verordnung regelt die Organisation und die Finanzierung des sonderpädagogischen Angebots im Kanton Uri.
 2. Abschnitt:
 
-Schulgeldbeiträge
+Sonderpädagogisches Angebot
 
+Artikel 2
+
+Anspruch auf ein sonderpädagogisches Angebot
+
+1 Die Anspruchsberechtigung auf ein sonderpädagogisches Angebot richtet
+
+sich nach Artikel 12 Absatz 1 und Artikel 27 des Schulgesetzes.
+2 Der Kanton übernimmt zudem die bisherigen Leistungen der Invalidenver-
+
+sicherung an die Sonderschulung und führt sie sinngemäss weiter.
 Artikel 3
 
-Höhe der Schulgeldbeiträge
-a) bei IV-Fällen6
+Angebot
 
-Die von Kanton und Gemeinden im Sinne von Artikel 19 des Bundesgesetzes über die Invalidenversicherung7 zu leistenden Schulgeldbeiträge pro
-Schul- bzw. Aufenthaltstag je Schüler entsprechen der Höhe des Beitrages,
-den das Bundesamt für Sozialversicherung bei seiner Subventionsbemessung voraussetzt.
-Artikel 3a
-
-b) bei Nicht-IV-Fällen8
-
-1 Bei Sonderschulungen, die nicht dem Bundesgesetz über die Invaliden-
-
-versicherung9 unterstehen, tragen der Kanton und die Gemeinde die Kosten
-der Sonderschulung je zur Hälfte.
-2 Die zuständige Direktion10 bestimmt die anrechenbaren Kosten. Sie wendet dabei die Bestimmungen des Bundesgesetzes über die Invalidenversicherung11 sinngemäss an.
-Artikel 4
-
-Beitragsverfahren
-
-1 Die Beiträge werden auf Gesuch hin von der zuständigen Direktion12 an
-
-die betreffenden Institutionen ausgerichtet.
-2 Die kostenpflichtigen Gemeinden erstatten dem Kanton jährlich ihren Anteil.
-3. Abschnitt:
-
-Defizitdeckungsbeiträge an die Betriebskosten
-
-Artikel 5
-
-Höhe der Defizitdeckungsbeiträge
-
-1 Sofern die auf die Sonderschulmassnahmen entfallenden Betriebskosten
-
-nicht durch ordentliche oder ausserordentliche Bundes-, Kantons-, Gemeinde- und Elternbeiträge gemäss Bundesgesetz über die Invalidenversicherung gedeckt sind, werden die verbleibenden Restkosten durch Kanton und
-Gemeinden getragen.
+Das sonderpädagogische Angebot umfasst:
+a) die heilpädagogische Früherziehung;
+b) die Logopädie;
+c) die Psychomotoriktherapie;
+d) die Beratung;
+e) ergänzende individuelle Massnahmen bei der Schulung in der Regelklasse;
 ___________
-
-6
-
-Fassung gemäss Art. 54 Schulverordnung (RB 10.1115), in Kraft seit 1. August 1998
-(AB vom 1. Mai 1998)
-7
-SR 831.20
-8
-Eingefügt durch Art. 54 Schulverordnung (RB 10.1115), in Kraft seit 1. August 1998
-(AB vom 1. Mai 1998)
-9
-SR 831.20
-10
-Erziehungsdirektion, vgl. Art. 1 und Art. 6 Organisationsreglement (RB 2.3322)
-11
-SR 831.20
-12
-Erziehungsdirektion, vgl. Art. 1 und Art. 6 Organisationsreglement (RB 2.3322)
-
+1
 2
+3
+
+AB vom 5. Oktober 2007
+RB 10.1111
+RB 1.1101
+
+1
 
 10.1611
-2 Die Beiträge entsprechen dem Betriebsdefizit pro Schul- bzw. Aufenthalts-
+f) den Sonderschulunterricht in Sonderschulen;
+g) die teilstationäre oder stationäre Unterbringung in Heimen;
+h) die Organisation des Transports.
+Artikel 4
 
-tag je Schüler.
-4. Abschnitt:
+Beratung
 
-Weitere Bestimmungen
+Kinder und Jugendliche mit einer Behinderung sowie deren Eltern werden
+durch die Träger des sonderpädagogischen Angebots beraten.
+Artikel 5
 
+Ergänzende individuelle Massnahmen bei der Schulung
+in der Regelklasse
+
+Ergänzende individuelle Massnahmen bei der Schulung in der Regelklasse
+werden ergriffen:
+a) bei Schülerinnen und Schülern mit einer Behinderung im Sinne von Artikel 8 Absatz 2 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts 4 ;
+b) bei Schülerinnen und Schülern, die trotz angepasster Lernziele dem Unterricht nur mit zusätzlicher Unterstützung zu folgen vermögen.
 Artikel 6
 
-Beitragsverfahren und Bedingungen
+Organisation des Transports
 
-1 Der Kanton richtet die Beiträge an Sonderschulen auf Gesuch hin und,
+Für Kinder, Jugendliche oder junge Erwachsene, die sich aufgrund ihrer
+Behinderung nicht selbst fortbewegen können, wird durch die entsprechende Schule ein Transport bis zur Schule oder Therapiestelle organisiert.
+3. Abschnitt:
 
-falls der Bund Beiträge nach dem Bundesgesetz über die Invalidenversicherung13 leistet, nach Vorliegen der vom Bundesamt für Sozialversicherung überprüften und genehmigten Subventionsabrechnung aus.14
-2 Beitragsgesuche sind der zuständigen Direktion15 in der Regel jährlich, jedoch spätestens zwei Jahre nach Ablauf des Rechnungsjahres einzureichen.
-3 Vorschusszahlungen sind im Rahmen der vorjährigen Beitragsleistungen
-möglich.
-4 Die kostenpflichtigen Gemeinden erstatten dem Kanton jährlich ihren Anteil.
-5 Die Beitragsempfänger sind verpflichtet, der zuständigen Direktion16 Einsicht in den Betrieb und in die Buchhaltung zu gewähren.
-6 Die Ausrichtung von Beiträgen an Sonderschulen kann an weitere Bedingungen geknüpft und mit Auflagen verbunden werden.
-7 Die zuständige Direktion17 entscheidet über die Beitragsgesuche und verfügt die entsprechenden Auszahlungen.
+Organisation
+
 Artikel 7
-...
 
-Änderung bisherigen Rechts
+Träger
 
-18
+1 Träger des sonderpädagogischen Angebots können der Kanton oder Pri-
+
+vate sein.
+Private Träger des sonderpädagogischen Angebots, schliesst der
+Regierungsrat mit der betreffenden Organisation eine Programmvereinbarung ab. Diese hat unter anderem sicherzustellen, dass die Trägerschaft die
+Schulgesetzgebung einhält.
+3 Die Träger des sonderpädagogischen Angebots unterstehen der Aufsicht
+des Erziehungsrats.
+2 Sind
 
 Artikel 8
 
-Aufhebung bisherigen Rechts
+Zuweisung
 
-Es werden aufgehoben:
-1. Landratsbeschluss vom 24. Oktober 1960 über Sonderschulbeiträge für
-bildungsfähige Minderjährige19
+Der Erziehungsrat regelt das Verfahren für die Abklärung und die Zuweisung der Schülerinnen und Schüler zum sonderpädagogischen Angebot.
+___________
+4
+
+SR 830.1
+
+2
+
+10.1611
+4. Abschnitt:
+
+Finanzierung
+
+Artikel 9
+
+Grundsatz
+
+1 Der Kanton trägt die Kosten des sonderpädagogischen Angebots, soweit
+
+sie nicht von den Gemeinden oder den Eltern zu übernehmen sind.
+2 Voraussetzung ist, dass die entsprechende Massnahme durch die zustän-
+
+dige Stelle des Kantons bewilligt wurde.
+Artikel 10
+
+Kostenbeteiligung der Gemeinden
+
+1 Die Gemeinden beteiligen sich an den Kosten der Massnahmen nach Arti-
+
+kel 3 Buchstabe f und g mit folgendem Beitrag pro Schülerin oder Schüler.
+Diese Standardkosten betragen:
+a) Kindergartenstufe 9 000 Franken;
+b) Primarstufe 12 000 Franken;
+c) Oberstufe 16 000 Franken.
+2 Der Regierungsrat erstellt jährlich einen Index für die Kostenentwicklung
+an den Volksschulen. Gestützt darauf passt er die Standardkosten nach
+Absatz 1 der Kostenentwicklung an.
+3 Bei Massnahmen nach Artikel 3 Buchstabe g, die nicht aufgrund einer Invalidität im Sinne von Artikel 8 des Bundesgesetzes über den Allgemeinen
+Teil des Sozialversicherungsrechts 5 angeordnet werden, richtet sich die Beteiligung der Gemeinden nach Artikel 37 Absatz 2 des Sozialhilfegesetzes 6 .
+Artikel 11
+
+Kostenbeitrag der Eltern
+
+Die Eltern haben einen angemessenen Beitrag an die Kosten der Verpflegung und der Betreuung zu entrichten. Der Regierungsrat regelt die Höhe
+dieses Beitrags.
+5. Abschnitt:
+
+Schlussbestimmungen
+
+Artikel 12
+
+Vollzug
+
+Der Regierungsrat und, soweit diese Verordnung es bestimmt, der Erziehungsrat vollziehen diese Verordnung.
 
 ___________
-13
+5
+6
 
-SR 831.20
-Fassung gemäss Art. 54 Schulverordnung (RB 10.1115), in Kraft seit 1. August 1998
-(AB vom 1. Mai 1998)
-15
-Erziehungsdirektion, vgl. Art. 1 und Art. 6 Organisationsreglement (RB 2.3322)
-16
-Erziehungsdirektion, vgl. Art. 1 und Art. 6 Organisationsreglement (RB 2.3322)
-17
-Erziehungsdirektion, vgl. Art. 1 und Art. 6 Organisationsreglement (RB 2.3322)
-18
-Die Änderung wurde in den entsprechenden Erlass eingefügt.
-19
-RB 10.1615
-14
+SR 830.1
+SR 20.3421
 
 3
 
 10.1611
-2. Verordnung vom 21. Dezember 1972, über zusätzliche Kantons- und
-Gemeindebeiträge an Sonderschulen20
-Artikel 9
+Artikel 13
+
+Aufhebung bisherigen Rechts
+
+Folgende Rechtserlasse werden aufgehoben:
+1. Verordnung vom 18. April 1984 über Beiträge an Sonderschulen 7 ,
+2. Verordnung vom 24. April 1991 über die pädagogisch-therapeutischen
+Schuldienste.
+Artikel 14
 
 Inkrafttreten
 
-1 Diese Verordnung unterliegt dem fakultativen Referendum.
-2 Sie tritt rückwirkend auf den 1. Januar 1984 in Kraft.
+1 Diese Verordnung untersteht dem fakultativen Referendum.
+2 Der Regierungsrat bestimmt, wann sie in Kraft tritt 8 . Er kann sie schrittwei-
 
-Im Namen des Landrates:
-Der Präsident: Rudolf Schenk
+se in Kraft setzen.
+
+Im Namen des Landrats
+Der Präsident: Leo Arnold
 Der Kanzleidirektor: Dr. Peter Huber
 
 ___________
-20
+7
+8
+
+RB 10.1611
+Vom Regierungsrat in Kraft gesetzt auf den 1. Januar 2008 (AB vom 25. Januar 2008).
 
 4
-
-RB 10.1617
