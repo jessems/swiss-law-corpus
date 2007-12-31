@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/2/3"
 title: "Landratsverordnung"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/34954/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/34957/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7042"
 format: "pdf"
 ---
@@ -1605,35 +1605,39 @@ Art. 132
 Veröffentlichung der Landratsbeschlüsse
 Die Beschlüsse des Landrates werden im Amtsblatt nach den Vorschriften
 der Publikationsverordnung1) veröffentlicht.
+IX. Kapitel Art. 133 –137**
+......
 
-IX. Kapitel: Entschädigungen
-1. Abschnitt: Ratsmitglieder
-Art. 133 *
-Sitzungsgeld
-Die Ratsmitglieder erhalten für jede Sitzung des Landrates, des Büros und
-der Kommissionen ein Taggeld, welches durch separaten Beschluss des
-Landrates festgelegt wird.
-Art. 134 *
-Reiseentschädigung
-1 Die Reiseentschädigung für Sitzungen des Rates, des Büros und der Kom-
+X. Kapitel: Schlussbestimmungen
+Art. 138
+Notrecht
+Bei Versorgungsstörungen oder schweren Mangellagen im Sinne des Bundesgesetzes über die wirtschaftliche Landesversorgung, bei Katastrophen
+oder kriegerischen Ereignissen ist der Landrat, soweit und solange es die
+Zwecke des Notrechtsgesetzes2) erfordern, an die Vorschriften der Artikel 7
+(Fristen), 8 (Ort und Termine), 10 Absatz 2 (Traktandenliste), 11 Absatz 1
+(Beschlussfähigkeit), 13 Absatz 1 (Öffentlichkeit), 105 (zweite Lesung), 116
+Absatz 3 und 119 Absatz 1 Buchstabe f (Mindestzahl bei Wahlen) nicht
+gebunden.
+Art. 139
+Übergangsrecht
+1
+Für die Berechnung der zulässigen Amtszeit im Sinne von Artikel 28 werden die von den Präsidenten und Mitgliedern der ständigen Kommissionen
+bis zur konstituierenden Sitzung 1994 geleisteten Amtsjahre gezählt, mit
+Ausnahme derjenigen Kommissionen, für die nach bisherigem Recht keine
+Amtszeitbeschränkung galt.
+2 Anlässlich der konstituierenden Sitzung 1994 ist der Ratssekretär für die
+neue Amtsdauer zu wählen. Es finden für diese Wahl die Vorschriften von
+Artikel 118 sinngemäss Anwendung.
+3
+Für Motionen und Postulate, die vor der konstituierenden Sitzung 1994
+überwiesen wurden, gilt das bisherige Recht. Für die Beantwortung von
 
-missionen wird jedem Ratsmitglied ausgerichtet, das an der betreffenden
-Sitzung teilgenommen hat. Die Entschädigung beträgt 60 Rappen pro Kilometer. Pro Tag wird nur eine Reiseentschädigung ausbezahlt.
-2 Der Präsident und die Mitglieder des Büros erhalten die Reiseentschädigung ebenfalls für die Vertretung des Landrats an Veranstaltungen, zu
-denen sie aufgrund ihrer Funktion eingeladen wurden.
-2. Abschnitt: Präsidialzulagen und ausserordentliche Entschädigungen
-Art. 135
-Präsidialzulagen
-1 Der Landratspräsident und die Kommissionspräsidenten erhalten für die
+1) GS I D/24/3
+2) GS V H/2
 
-von ihnen geleiteten Sitzungen das doppelte Sitzungsgeld.
-2 Dem Landratspräsidenten steht für das Amtsjahr eine zusätzliche Entschädigung von 3000 Franken zu.
+** Aufgehoben, Lohnverordnung vom 21. November 2007 per 1. Januar 2008
 
-1)
-
-GS I D/24/3
-
-7. 5. 2006 – 30/31
+1. 7. 2008 – 33
 
 35
 
@@ -1641,60 +1645,14 @@ II A/2/3
 
 Landratsverordnung
 
-Art. 136
-Ausserordentliche Entschädigungen
-Das Büro kann Präsidenten oder Mitgliedern von Kommissionen eine ausserordentliche Aufwand- und Spesenentschädigung zusprechen, wenn sie
-durch eine Aufgabe ungewöhnlich beansprucht wurden.
-Art. 137
-Kontrolle und Auszahlung
-1
-Dem Landratspräsidenten bzw. den Kommissionspräsidenten obliegt die
-Kontrolle über die Taggelder und Reiseentschädigungen der Ratsmitglieder.
-2
-Die Auszahlung der Sitzungs- und Reiseentschädigungen erfolgt jeweils im
-Januar und Juni.
-
-X. Kapitel: Schlussbestimmungen
-Art. 138
-Notrecht
-Bei Versorgungsstörungen oder schweren Mangellagen im Sinne des Bundesgesetzes über die wirtschaftliche Landesversorgung, bei Katastrophen
-oder kriegerischen Ereignissen ist der Landrat, soweit und solange es die
-Zwecke des Notrechtsgesetzes1) erfordern, an die Vorschriften der Artikel 7
-(Fristen), 8 (Ort und Termine), 10 Absatz 2 (Traktandenliste), 11 Absatz 1
-(Beschlussfähigkeit), 13 Absatz 1 (Öffentlichkeit), 105 (zweite Lesung), 116
-Absatz 3 und 119 Absatz 1 Buchstabe f (Mindestzahl bei Wahlen) nicht
-gebunden.
-Art. 139
-Übergangsrecht
-1 Für die Berechnung der zulässigen Amtszeit im Sinne von Artikel 28 werden die von den Präsidenten und Mitgliedern der ständigen Kommissionen
-bis zur konstituierenden Sitzung 1994 geleisteten Amtsjahre gezählt, mit
-Ausnahme derjenigen Kommissionen, für die nach bisherigem Recht keine
-Amtszeitbeschränkung galt.
-2
-Anlässlich der konstituierenden Sitzung 1994 ist der Ratssekretär für die
-neue Amtsdauer zu wählen. Es finden für diese Wahl die Vorschriften von
-Artikel 118 sinngemäss Anwendung.
-3 Für Motionen und Postulate, die vor der konstituierenden Sitzung 1994
-überwiesen wurden, gilt das bisherige Recht. Für die Beantwortung von
 Interpellationen gilt auf jeden Fall Artikel 92; für Interpellationen, die vor der
 konstituierenden Sitzung 1994 eingereicht wurden, fängt die sechsmonatige
 Frist mit dem 1. Juli 1994 zu laufen an.
-1)
-
-GS V H/2
-
-36
-
-Landratsverordnung
-
-II A/2/3
-
-4 Die
-
-Behandlung von Begnadigungsgesuchen, die von der bisherigen
+4 Die Behandlung von Begnadigungsgesuchen, die von der bisherigen
 Begnadigungskommission noch nicht abgeschlossen wurde, geht nach der
 konstituierenden Sitzung 1994 an die Justizkommission über.
-5 Die bei der bisherigen Strassenbaukommission noch hängigen Geschäfte
+5
+Die bei der bisherigen Strassenbaukommission noch hängigen Geschäfte
 werden nach der konstituierenden Sitzung 1994 von der Verkehrskommission übernommen.
 Art. 140
 Aufhebung bisherigen Rechts
@@ -1708,21 +1666,20 @@ den Gesamterneuerungswahlen 1994 in Kraft.1)
 LR 28. Jan. 1998 (SBE 7. Bd. Heft 1 S. 1)
 Art. 27, 28 Abs. 2, (37 Abs. 2), 84, 91 Abs. 1, 105 Abs. 2 in Kraft ab sofort; Art. 27 erst mit Beginn der Amtsdauer 1998/2002 (1. Juli 1998)
 LR 7. Nov. 2001 (SBE 8. Bd. Heft 3 S. 151)
-Art. 134 Abs. 1 in Kraft ab 1. Januar 2001
+(Art. 134 Abs. 1) in Kraft ab 1. Januar 2001
 LR 29. Juni 2005 (SBE 9. Bd. Heft 4 S. 241)
 Art. 22, 28 Abs. 4, 37, 38 Abs. 1, 40 Abs. 1 Bst. b und 2 (+), 45 (+),
 Titel Fünfter Unterabschnitt, 49, 58, 62 Abs. 1, 67 Abs. 3, 70 Abs. 2
 (n), 74a (n), 74b (n), 116 Abs. 4, 117 Sachüberschrift, 118, 119 Abs. 2,
-125, 133 in Kraft ab sofort
+125, (133) in Kraft ab sofort
 Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
 (GS II A/3/2): Art. 32 Abs. 1, 43 Abs. 1 Bst. b, 65, 66, 67 Abs. 1 Bst. a und b und Abs. 3,
 68 Abs. 1, 131 Abs. 1 in Kraft ab LG 2006
+LR 21. Nov. 2007 (SBE 10. Bd. Heft 6 S. 388)
+IX. Kapitel Art. 133 –137 (+) in Kraft ab 1. Januar 2008 (Lohnverordnung)
 
-1)
+1) Konstituierende Sitzung des LR nach den Gesamterneuerungswahlen 1994: 29. Juni
 
-Konstituierende Sitzung des LR nach den Gesamterneuerungswahlen 1994: 29. Juni
 1994
 
-7. 5. 2006 – 30/31
-
-37
+36
