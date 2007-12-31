@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/692"
 title: "Ordonnance du 26 novembre 2003 sur la poste (OPO)"
 short: "OPO"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/692/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-692-20070101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/692/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-692-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la poste
 783.01
 
 (OPO)
-du 26 novembre 2003 (Etat le 5 décembre 2006)
+du 26 novembre 2003 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 3, al. 3, 4, al. 2, 5, al. 1, 6, al. 1 et 5, 7, al. 2, 9, al. 2, et 21
@@ -625,10 +625,9 @@ papier et sous forme électronique au plus tard le 1er avril pour l’année civ
 9
 
 783.01
+Art. 34
 
 Poste
-
-Art. 34
 
 Financement spécial et sûretés
 
@@ -665,43 +664,23 @@ Art. 37
 
 ment.
 
-Section 9
-Prix préférentiels pour le transport de journaux et de périodiques
+Section 97 ...
 Art. 38
-Les prix préférentiels prévus à l’art. 15 LPO s’appliquent au transport des journaux
-et des périodiques qui:
 
 6
 
+7
+
 10
 
-a.
-
-paraissent au moins une fois par trimestre;
-
-b.
-
-ne pèsent pas plus de 1 kg, encarts compris;
-
-c.
-
-sont remis à 1000 abonnés au moins;
-Nouvelle teneur selon le ch. II 78 de l'O du 8 nov. 2006 portant adaptation d'ordonnances
+Nouvelle teneur selon le ch. II 78 de l’O du 8 nov. 2006 portant adaptation d’ordonnances
 du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
 1er janv. 2007 (RO 2006 4705).
+Abrogée par le ch. I de l'O du 31 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5649).
 
 783.01
 
 Ordonnance
-
-d.
-
-ne servent pas de façon prépondérante à des fins commerciales ou publicitaires;
-
-e.
-
-comprennent, dans chaque édition, une partie rédactionnelle représentant
-15 % au moins de la publication.
 
 Section 10
 Traitement et fourniture à des tiers d’adresses postales
@@ -762,13 +741,6 @@ c.
 3 Elle publie chaque année un rapport d’activité dans lequel elle rend compte no-
 
 tamment des évolutions importantes du service universel et du secteur postal.
-
-11
-
-783.01
-
-Poste
-
 Art. 42
 
 Devoir d’information de la Poste
@@ -776,6 +748,13 @@ Devoir d’information de la Poste
 1 Le 1er avril au plus tard, la Poste présente à l’autorité de régulation sur papier et
 
 sous forme électronique les informations ci-après concernant l’année précédente:
+
+11
+
+783.01
+
+Poste
+
 a.
 
 le nombre et la nature des modifications apportées dans les offices de poste
@@ -843,19 +822,18 @@ poste et de la présente ordonnance le requiert.
 2 Le traitement de données personnelles est soumis à la législation sur la protection
 
 des données.
-
-12
-
-783.01
-
-Ordonnance
-
 Art. 44
 
 Publication de données
 
 Si l’accomplissement des tâches prescrites par la législation sur la poste et la présente ordonnance le requiert, les données relatives au service universel, à la production et au rendement ainsi que les valeurs financières de la Poste et des concessionnaires peuvent être publiées dans le rapport d’activité de l’autorité de régulation ou
 dans le rapport sur l’évaluation de l’ouverture progressive du marché.
+
+12
+
+783.01
+
+Ordonnance
 
 Section 12
 
@@ -865,13 +843,13 @@ Art. 45
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 29 octobre 1997 sur la poste7 est abrogée.
+L’ordonnance du 29 octobre 1997 sur la poste8 est abrogée.
 Art. 46
 
 Modification du droit en vigueur
 
 L’ordonnance du 6 décembre 1999 sur l’organisation du Département fédéral de
-l’environnement, des transports, de l’énergie et de la communication8 est modifiée
+l’environnement, des transports, de l’énergie et de la communication9 est modifiée
 comme suit:
 Art. 13a
 ...
@@ -888,8 +866,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-7
 8
+9
 
 [RO 1997 2461, 2000 1662]
 RS 172.217.1. La modification mentionnée ci-dessous est insérée dans ladite
