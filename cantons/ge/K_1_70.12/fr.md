@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.12"
 title: "Règlement d'application de l'ordonnance fédérale sur la réduction des risques liés aux produits chimiques"
 lang: "fr"
-version: "2007-07-05"
-source: "https://www.lexfind.ch/tolv/171631/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/171633/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31054"
 format: "pdf"
 ---
@@ -12,6 +12,7 @@ format: "pdf"
 Règlement d'application de l'ordonnance fédérale
 sur la réduction des risques liés aux produits
 chimiques
+(RaORRChim)
 
 K 1 70.12
 
@@ -19,7 +20,7 @@ Tableau historique
 du 27 juin 2007
 (Entrée en vigueur : 5 juillet 2007)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D'ETAT de la République et canton de Genève,
 vu la loi fédérale sur la protection contre les substances et les préparations dangereuses (LChim), du 15 décembre 2000 (ci-après : loi sur les produits chimiques);
 vu la loi fédérale sur la protection de l'environnement, du 7 octobre 1983;
 vu l'ordonnance sur la réduction des risques liés aux produits chimiques, du 18 mai 2005 (ci-après : l'ordonnance),
@@ -30,7 +31,7 @@ Art. 1 Autorités
 1 Sous réserve des alinéas suivants, le pharmacien cantonal est l'autorité compétente pour appliquer l'ordonnance.
 2 Le service cantonal de toxicologie industrielle et de protection contre les pollutions intérieures est l'autorité compétente pour l'exécution des différentes annexes de l'ordonnance en
 relation avec les bâtiments.
-3 Le service cantonal de gestion des déchets est l'autorité compétente pour le contrôle des installations de compostage ainsi que prévu au chapitre 2.3 de l'annexe 2.6 de l'ordonnance.
+3 Le service de géologie, sols et déchets est l'autorité compétente pour le contrôle des installations de compostage ainsi que prévu au chapitre 2.3 de l'annexe 2.6 de l'ordonnance. (1)
 Art. 2 Autorisations
 1 Le pharmacien cantonal délivre les autorisations citées à l'article 4 de l'ordonnance, une fois qu'il a obtenu le préavis favorable du domaine de l'agriculture ou du domaine de la nature
 et du paysage selon le domaine d'application.
@@ -74,10 +75,17 @@ K 1 70.12
 
 R d'application de l'ordonnance fédérale sur la réduction des risques liés aux produits chimiques
 
-Modification : néant
-
 Date d'adoption
-27.06.200757
 
 Entrée en vigueur
+
+27.06.200757
+
 05.07.2007
+
+16.01.2008
+
+01.01.2008
+
+Modification :
+1. n.t. : 1/3
