@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "761.151"
 title: "Verordnung über die Strassensignalisation"
 lang: "fr"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/106515/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/106523/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20251"
 format: "pdf"
 ---
@@ -56,13 +56,13 @@ chaussées émet les directives nécessaires. L’article 118 de la loi du 9 jui
 [RSB 721.0] demeure réservé.
 Art. 5
 2. Police locale
-1 L’autorité compétente de la police locale arrête les mesures de circulation routière concernant les routes
+1 L’autorité communale compétente [Teneur du 17. 10. 2007] arrête les mesures de circulation routière
 
-communales. Elle arrête également, après avoir entendu les propriétaires concernés, les mesures
-requises pour la sécurité du trafic sur les routes privées ouvertes à la circulation publique. Dans les cas
-suivants, et lorsqu’il ne s’agit pas de mesures provisoires imposées pour un maximum de 60 jours, les
+concernant les routes communales. Elle arrête également, après avoir entendu les propriétaires
+concernés, les mesures requises pour la sécurité du trafic sur les routes privées ouvertes à la circulation
+publique. Dans les cas suivants, et lorsqu’il ne s’agit pas de mesures provisoires imposées pour un
 
-mesures arrêtées doivent être approuvées par l’Office des ponts et chaussées:
+maximum de 60 jours, les mesures arrêtées doivent être approuvées par l’Office des ponts et chaussées:
 a
 
 réglementation des priorités,
@@ -83,14 +83,15 @@ e
 
 marquage des aires de stationnement sur les routes principales.
 
-2 La police locale a la compétence de décider et d’installer les panneaux indicateurs pour les noeuds de
+2 Les autorités communales ont [Teneur du 17. 10. 2007] la compétence de décider et d’installer les
 
-communication locaux importants, les places de stationnement et les entreprises lorsque les mesures
-doivent être prises sur le territoire communal ou sur les tronçons des routes cantonales situés entre les
-panneaux indiquant le début et la fin de la localité. L’autorisation d’installer des panneaux indicateurs
-d’entreprises aux abords de routes cantonales implique l’application des principes régissant la
-signalisation, notamment celui de l'intérêt public. Dans les zones ou les quartiers industriels, la préférence
-sera donnée à un panneau indicateur collectif plutôt qu’à une signalisation individuelle des entreprises.
+panneaux indicateurs pour les noeuds de communication locaux importants, les places de stationnement
+et les entreprises lorsque les mesures doivent être prises sur le territoire communal ou sur les tronçons
+des routes cantonales situés entre les panneaux indiquant le début et la fin de la localité. L’autorisation
+d’installer des panneaux indicateurs d’entreprises aux abords de routes cantonales implique l’application
+des principes régissant la signalisation, notamment celui de l'intérêt public. Dans les zones ou les quartiers
+industriels, la préférence sera donnée à un panneau indicateur collectif plutôt qu’à une signalisation
+individuelle des entreprises.
 Art. 6
 3. Routes privées
 Afin d’assurer la sécurité du trafic sur les routes publiques, les autorités compétentes désignées aux
@@ -98,10 +99,10 @@ articles 4 et 5 peuvent également édicter des mesures réglementant la circula
 routes privées.
 Art. 7
 4. Cas particuliers
-Dans tous les cas, les attributions de la police de la circulation ainsi que celles de l’autorité responsable
-de la construction des routes et de la police locale sont réservées. La désignation des tronçons de routes
-cantonales pour lesquelles le service d’entretien est restreint en hiver incombe aux ingénieurs en chefs
-des arrondissements.
+Dans tous les cas, les attributions de la police de la circulation ainsi que celles des autorités responsables
+de la construction des routes et des autorités communales compétentes [Teneur du 17. 10. 2007] sont
+réservées. La désignation des tronçons de routes cantonales pour lesquelles le service d’entretien est
+restreint en hiver incombe aux ingénieurs en chefs des arrondissements.
 Art. 8
 Journées sans véhicules à moteur
 1. Autorisation obligatoire
@@ -158,12 +159,12 @@ Compétence
 avec son autorisation. L’article 14 est réservé.
 2 Les indications temporaires valables pour les manifestations, les ventes directes des producteurs ou
 
-autres événements incombent aux autorités de police locales sur toutes les routes, à l’exception des
-routes nationales et des autoroutes.
+autres événements incombent à l’autorité communale compétente [Teneur du 17. 10. 2007] sur toutes les
+routes, à l’exception des routes nationales et des autoroutes.
 3 L’obligation d’installer des signaux incombe, en application des prescriptions légales en vigueur, à
 
-l’Office des ponts et chaussées sur les routes cantonales et aux autorités de police locales sur les autres
-routes publiques.
+l’Office des ponts et chaussées sur les routes cantonales et à l’autorité communale compétente [Teneur du
+17. 10. 2007] sur les autres routes publiques.
 Art. 14
 Signaux installés par des particuliers
 1 Lorsque des particuliers sont autorisés à placer des signaux, les autorités compétentes peuvent édicter
@@ -172,9 +173,9 @@ des instructions sur la manière de les installer.
 2 Si des associations de la circulation routière ou d’autres organismes sont autorisés à placer des
 
 signaux, leur plan doit être approuvé par l’Office des ponts et chaussées.
-3 Les autorités de police locales compétentes édictent les directives relatives à la signalisation sur les
+3 L’autorité communale compétente édicte [Teneur du 17. 10. 2007] les directives relatives à la
 
-routes privées.
+signalisation sur les routes privées.
 Art. 15
 Chantiers
 1 Les chantiers doivent être signalés, barrés et éclairés conformément aux dispositions et directives
@@ -253,7 +254,9 @@ détourner la circulation. Ils installent également les signaux nécessaires.
 2 Les mesures de circulation routière en vigueur pour plus de huit jours doivent être approuvées par
 
 l'autorité compétente (art. 4 ou 5).
-3 La régulation du trafic dans les localités incombe aux autorités de police locales.
+3 La régulation du trafic dans les localités incombe aux autorités communales compétentes [Teneur du 17.
+
+10. 2007].
 
 4. Utilisation des routes publiques
 Art. 23
@@ -278,6 +281,8 @@ le chancelier: Nuspliger
 Appendice
 20.10.2004 O
 ROB 04–87; en vigueur dès le 1. 1. 2005
-Modification
+Modifications
 17.5.2006 O
 ROB 06–66 (II.); O cantonale sur la circulation routière (OCCR); en vigueur dès le 1. 8. 2006
+17.10.2007 O
+ROB 07–107 (art. 17); O sur la police (OPol); en vigueur dès le 1. 1. 2008
