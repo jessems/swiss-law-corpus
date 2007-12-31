@@ -3,43 +3,38 @@ jurisdiction: "SZ"
 number: "145.112"
 title: "Personal- und Besoldungsreglement für die Lehrpersonen an Mittel- und Berufsfachschulen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/82154/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/82156/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16669"
 format: "pdf"
 ---
 
 145.112
-Personal- und Besoldungsreglement für die Lehrpersonen an Mittel- und Berufs1
-schulen
+Personal- und Besoldungsreglement für die Lehrpersonen an Mittel- und Berufsschulen 1
 (Vom 4. Juli 2000)
 
 Der Regierungsrat des Kantons Schwyz,
 gestützt auf §§ 21 Buchstabe h, 23 Abs. 3, 32 Abs. 2 Buchstabe d, 33, 44, 51
-Abs. 2, 55, 60 Buchstabe a und 67 Abs. 3 der Personal- und Besoldungsver2
-ordnung vom 26. Juni 1991 sowie auf § 22 Abs. 2 der Verordnung über die
-3
-Berufsbildung und Berufsberatung vom 19. Mai 1983,
+Abs. 2, 55, 60 Buchstabe a und 67 Abs. 3 der Personal- und Besoldungsverordnung vom 26. Juni 19912 sowie auf § 22 Abs. 2 der Verordnung über die
+Berufsbildung und Berufsberatung vom 19. Mai 1983,3
 
 beschliesst:
-
 I. Allgemeine Bestimmungen
 §1
 
 Persönlicher Geltungsbereich
 
 Dieses Reglement gilt für Lehrpersonen, die an den kantonalen Mittelschulen,
-an den Berufsschulen und an der Landwirtschaftlichen Schule
-Unterricht erteilen.
+an den Berufsschulen und an der Landwirtschaftlichen Schule Unterricht erteilen.
 §2
 
 Sachlicher Geltungsbereich
 
-1
-
 Das Arbeitsverhältnis und die Besoldung der Lehrpersonen richten sich grundsätzlich nach der Personal- und Besoldungsverordnung sowie nach der Vollzugsverordnung zur Personal- und Besoldungsverordnung.
 2
 In Abweichung davon enthält dieses Reglement Bestimmungen über die spezielle Beschaffenheit des Arbeitsverhältnisses, über die wöchentliche Normalarbeitszeit und über die Ferien.
+1
+
 §3
 
 Gleichstellung
@@ -48,36 +43,34 @@ Begriffe wie Lehrer, Stellvertreter oder Rektor beziehen sich in gleicher Weise
 auf Männer und Frauen.
 
 II. Arbeitsverhältnisse
-§4
+§44
 
-Unbefristete Arbeitsverhältnisse
+Stellenplan
 
-1
-
-Die auf Dauer benötigten Stellen von Lehrpersonen werden in den Stellenplan
-aufgenommen. Sie werden vom Regierungsrat mit Lehrpersonen besetzt, die
-unbefristet angestellt werden und ein Pensum im Umfang von 50 bis 100 Prozent unterrichten.
-2
-Lehrpersonen an der Landwirtschaftlichen Schule sind sowohl im Unterricht
-als auch in der Beratung tätig.
-SRSZ 1.2.2007
+In Bezug auf den Stellenplan gelten die Bestimmungen der Personal- und Besoldungsverordnung und der Vollzugsverordnung über die Personal- und Besoldungsverordnung.
+SRSZ 1.2.2008
 
 1
 
 145.112
-§5
+§55
 
-Befristete Arbeitsverhältnisse
+Anstellungsbehörde
 
-Die nach variablem oder vorübergehendem Bedarf benötigten Stellen von Lehrpersonen werden nicht in den Stellenplan aufgenommen. Sie werden von der
-Schulleitung mit Lehrpersonen besetzt, die befristet für ein Semester oder ein
-Schuljahr angestellt werden. Befristete Arbeitsverhältnisse können erneuert
-werden.
+1
+In den Berufsfachschulen richtet sich die Zuständigkeit zur Anstellung nach
+der Verordnung über Berufsbildung, Berufsberatung und Weiterbildung.6
+2
+In den Mittelschulen stellt der Regierungsrat den Rektor an. Die übrigen Mitglieder der Schulleitung bestimmt der Regierungsrat auf Vorschlag des Rektors.
+Der Rektor stellt die Lehrpersonen und die übrigen Mitarbeitenden im Rahmen
+der kantonalen Vorschriften an.
+
 §6
 
 Stellvertreter
 
-Stellvertreter übernehmen aushilfsweise das Unterrichtspensum von beurlaubten Lehrpersonen und werden von der Schulleitung befristet angestellt.
+Stellvertreter übernehmen aushilfsweise das Unterrichtspensum von beurlaubten
+Lehrpersonen und werden von der Schulleitung befristet angestellt.
 §7
 
 Probeverhältnis
@@ -88,12 +81,12 @@ Es gibt keine Probezeit.
 Kündigung
 
 1
-
 Das unbefristete Arbeitsverhältnis kann seitens der Lehrpersonen und der
 Anstellungsbehörde mit einer Kündigungsfrist von drei Monaten auf das Ende
 des jeweiligen Semesters schriftlich gekündigt werden.
 2
 Das befristete Arbeitsverhältnis endigt ohne Kündigung durch Ablauf der Vertragsdauer.
+
 §9
 
 Pensionierung
@@ -111,15 +104,14 @@ und Betreuung einzelner Schülerinnen und Schüler sowie Zusammenarbeit
 mit allen an der Ausbildung Beteiligten;
 b) Mitarbeit in der Schule, einschliesslich Mitbeteiligung an Schulaktivitäten,
 in Fach- und Arbeitsgruppen sowie an der Schulentwicklung;
-c) Erhaltung und Förderung der eigenen, berufsbezogenen Kompetenzen,
-einschliesslich Fort- und Weiterbildung.
+c) Erhaltung und Förderung der eigenen, berufsbezogenen Kompetenzen, einschliesslich Fort- und Weiterbildung.
 § 11
-1
 
 Reduzierter beruflicher Auftrag
 
 Lehrpersonen, die ein Pensum von weniger als neun Lektionen pro Woche
 unterrichten oder die ausschliesslich Weiterbildungskurse für die Bevölkerung
+1
 
 2
 
@@ -132,8 +124,6 @@ Unterrichtet eine Lehrperson an mehreren Schulen im Kanton, kann das Pensum zusa
 § 12
 
 Unterrichtsverpflichtung
-
-1
 
 Das Vollpensum der Unterrichtsverpflichtung an Mittelschulen beträgt:
 a) 23 Lektionen pro Woche im Regelfall;
@@ -148,31 +138,30 @@ a) 25 Lektionen pro Woche an kaufmännischen Berufsschulen;
 b) 26 Lektionen pro Woche an gewerblichen Berufsschulen.
 3
 Eine Lektion dauert in der Regel 45 Minuten.
+1
+
 § 13
 
 Einsatz an mehreren Schulen
 
-In besonderen Fällen kann der Regierungsrat Lehrpersonen zum Einsatz in
-mehreren Schulen im Kanton verpflichten.
+In besonderen Fällen kann der Regierungsrat Lehrpersonen zum Einsatz in mehreren Schulen im Kanton verpflichten.
 § 14
 
 Prüfungen
 
 1
-
 Die Mitwirkung bei Aufnahme- und Abschlussprüfungen zählt zur Unterrichtsverpflichtung gemäss § 12 und wird nicht speziell entschädigt.
 2
 Ausnahmen regelt der Regierungsrat.
+
 § 15
 
 Rektoren und Prorektoren
 
-1
-
 Rektoren und Prorektoren erfüllen grundsätzlich eine Unterrichtsverpflichtung.
 Der Regierungsrat setzt nach der Bedeutung und Beanspruchung durch ihre
 Führungsaufgabe die wöchentliche Unterrichtsverpflichtung fest.
-
+1
 2
 
 § 16
@@ -181,7 +170,7 @@ Altersentlastung
 
 Die Unterrichtsverpflichtung für Lehrpersonen an Mittel- und Berufsschulen gemäss § 12 wird ab erfülltem 60. Altersjahr im Sinne einer Entlastung um drei
 Lektionen pro Woche reduziert.
-SRSZ 1.2.2007
+SRSZ 1.2.2008
 
 3
 
@@ -192,13 +181,11 @@ Ausnahme
 
 Die Lehrpersonen an der Landwirtschaftlichen Schule leisten die gleiche wöchentliche Normalarbeitszeit und haben den gleichen Ferienanspruch wie die
 Mitarbeiter der Verwaltung.
-
 § 18
 
 Zusätzliche Unterrichtsverpflichtung
 
 1
-
 Ausnahmsweise darf der Rektor denjenigen Lehrpersonen, die ein Pensum von
 100 Prozent unterrichten, eine zusätzliche Unterrichtsverpflichtung übertragen.
 Als zusätzliche Unterrichtsverpflichtung gelten Lektionen, die während mindestens einem Semester über die vertraglich abgemachte Unterrichtsverpflichtung hinaus erteilt werden.
@@ -210,24 +197,21 @@ Semester oder Schuljahr zu kompensieren. Ist eine Kompensation ausgeschlossen, e
 
 Einzellektionen
 
-1
-
 Lehrpersonen können vom Rektor verpflichtet werden, vorübergehend eine
 Stellvertretung zu übernehmen und Einzellektionen zu erteilen.
 2
 Über die ordentliche Unterrichtsverpflichtung hinausgehende, effektiv erteilte
 Einzellektionen werden zu je 1/40 der anteilmässigen Besoldung für eine Jahreslektion entschädigt.
+1
 
 § 20
 
 Entschädigung für besondere Funktionen oder Aufgaben
 
 1
-
 Der Regierungsrat setzt die Entlastung für besondere Funktionen fest. Zudem
 legt er die Pensenpauschalen an den einzelnen Schulen fest. Die Verantwortung
-für die Verwendung der Pensenpauschalen sowie die Rechenschaftspflicht
-darüber liegt bei den Rektoren.
+für die Verwendung der Pensenpauschalen sowie die Rechenschaftspflicht darüber liegt bei den Rektoren.
 2
 Lehrpersonen, die neben ihrem beruflichen Auftrag gemäss § 10 zusätzliche
 besondere Aufgaben im Dienst der Schule übernehmen, werden dafür je nach
@@ -238,7 +222,6 @@ Art der Aufgabe entweder durch eine Reduktion ihrer wöchentlichen Unterrichtsve
 Arbeitsfreie Tage
 
 Arbeitsfrei sind die vom Kanton festgesetzten öffentlichen Ruhetage.
-
 § 22
 
 Ferien
@@ -247,9 +230,7 @@ Der Ferienanspruch richtet sich nach den Schulferien.
 4
 
 145.112
-§ 22a
-
-4
+§ 22a 7
 
 Mutterschaftsurlaub
 
@@ -260,55 +241,49 @@ IV. Besoldung
 
 Einreihung und Besoldung
 
-1
-
 Die Lehrpersonen werden nach Massgabe der Richtpositionen im Anhang
 dieses Reglementes eingereiht und anteilmässig zum Vollpensum besoldet.
 2
 Anwärter auf eine Stelle als Lehrpersonen an Berufsschulen, die noch eine
-Ausbildung absolvieren müssen, können während der Ausbildung reduziert
-besoldet werden.
+Ausbildung absolvieren müssen, können während der Ausbildung reduziert besoldet werden.
+1
+
 § 24
 
 Lehrpersonen mit befristetem Arbeitsverhältnis und Stellvertreter
 
-1
-
-Der Jahreslohn bei Lehrpersonen mit befristetem Arbeitsverhältnis wird in
-zwölf gleichen Teilbeträgen ausbezahlt.
+Der Jahreslohn bei Lehrpersonen mit befristetem Arbeitsverhältnis wird in zwölf
+gleichen Teilbeträgen ausbezahlt.
 2
 Die Lehrpersonen mit befristetem Arbeitsverhältnis an der Landwirtschaftlichen Schule werden pro erteilte Lektion mit 1/1040 des Jahreslohnes der entsprechenden Lohnklasse besoldet.
 3
-Die Stellvertreter werden im Umfang der effektiv erteilten Einzellektionen zu
-je 1/40 der anteilmässigen Besoldung für eine Jahreslektion besoldet.
+Die Stellvertreter werden im Umfang der effektiv erteilten Einzellektionen zu je
+1/40 der anteilmässigen Besoldung für eine Jahreslektion besoldet.
+1
+
 § 25
 
 Dienstaltersgeschenk
 
 Das Dienstaltersgeschenk kann ganz oder teilweise in einen besoldeten Urlaub
 umgewandelt werden. Ein entsprechendes Gesuch ist dem Rektor einzureichen.
-§ 26
-
-5
-
+§ 26 8
 V. Übergangs- und Schlussbestimmungen
 § 27
 
 Aufhebung bisherigen Rechts
 
-Mit Inkrafttreten dieses Reglementes wird das Personal- und Besoldungsregle6
-ment für die Lehrkräfte an Mittel- und Berufsschulen vom 7. Juli 1992 aufgehoben.
+Mit Inkrafttreten dieses Reglementes wird das Personal- und Besoldungsreglement für die Lehrkräfte an Mittel- und Berufsschulen vom 7. Juli 19929 aufgehoben.
 § 28
 1
 2
 
 Inkrafttreten, Veröffentlichung
-7
 
-Dieses Reglement tritt am 1. August 2000 in Kraft.
+Dieses Reglement tritt am 1. August 2000 in Kraft.10
 Es wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-SRSZ 1.2.2007
+SRSZ 1.2.2008
 
 5
 
@@ -337,8 +312,7 @@ Lohnklasse 21
 −
 −
 
-Lehrer, die nicht sämtliche Ausbildungsbedingungen für die Lohnklasse 22
-erfüllen,
+Lehrer, die nicht sämtliche Ausbildungsbedingungen für die Lohnklasse 22 erfüllen,
 Lehrer für Turnen (Turnlehrer II) ohne die Qualifikation zur Erteilung eines zusätzlichen Faches an der Mittelschule,
 Lehrer mit abgeschlossener Ausbildung für die Sekundarstufe I und längerer
 Berufserfahrung (Richtmass: 10 Jahre).
@@ -367,7 +341,6 @@ Alle anderen Lehrer, nach Stand ihrer Ausbildung und Berufserfahrung.
 B. Richtpositionen der Lehrpersonen mit reduziertem beruflichen Auftrag gemäss § 11 und der Stellvertreter an Mittelschulen
 Die Richtpositionen sind grundsätzlich eine Lohnklasse tiefer als die in Punkt A.
 definierten Richtpositionen.
-
 6
 
 145.112
@@ -385,23 +358,19 @@ Lehrer mit abgeschlossener Hochschulausbildung (z.B. Sprachlehrer, Handelslehrer
 Lehrer mit abgeschlossener Fachhochschulausbildung und pädagogischer Ausbildung (Nachdiplomstudium),
 Turnlehrer II mit der Qualifikation zur Erteilung eines zusätzlichen Faches an der
 Berufsschule,
-Sekundarlehrer mit anerkannter Zusatzausbildung für die Sekundarstufe II
-(Nachdiplomstudium).
+Sekundarlehrer mit anerkannter Zusatzausbildung für die Sekundarstufe II (Nachdiplomstudium).
 
-Lohnklasse 20
-–
-
-–
-–
-–
-–
+Lohnklasse 20 11
 –
 
-8
+–
+–
+–
+–
+–
 
-Lehrer ohne die erforderliche Hochschulausbildung und ohne gleichwertige
-Ausbildung gemäss eidgenössischer Verordnung über die Berufsbildung (BBV),
-jedoch mit anerkannter pädagogischer und fachlicher Ausbildung,
+Lehrer ohne die erforderliche Hochschulausbildung und ohne gleichwertige Ausbildung gemäss eidgenössischer Verordnung über die Berufsbildung (BBV), jedoch
+mit anerkannter pädagogischer und fachlicher Ausbildung,
 Turnlehrer II ohne die Qualifikation zur Erteilung eines zusätzlichen Faches an
 der Berufsschule,
 Turnlehrer I sowie Turnlehrer mit Abschluss Fachhochschule oder Turn- und
@@ -437,12 +406,12 @@ anerkannter pädagogischer Ausbildung,
 Turnlehrer II mit der Qualifikation zur Erteilung eines zusätzlichen Faches an der
 Berufsschule.
 
-SRSZ 1.2.2007
+SRSZ 1.2.2008
 
 7
 
 145.112
-Lohnklasse 20
+Lohnklasse 20 12
 –
 
 –
@@ -450,12 +419,10 @@ Lohnklasse 20
 –
 –
 –
-
-9
 
 Lehrer ohne SIBP-Diplom und ohne gleichwertige Ausbildung gemäss Art. 30 der
-Verordnung über Berufsbildung (BBV), jedoch mit anerkannter pädagogischer
-und fachlicher Ausbildung,
+Verordnung über Berufsbildung (BBV), jedoch mit anerkannter pädagogischer und
+fachlicher Ausbildung,
 Berufsleute mit Diplom einer höheren Fachprüfung und mehrjähriger Berufserfahrung sowie anerkannter pädagogischer Ausbildung,
 Turnlehrer II ohne die Qualifikation zur Erteilung weiterer Fächer an der Berufsschule,
 Turnlehrer I sowie Turnlehrer mit Abschluss Fachhochschule oder Turn- und
@@ -490,14 +457,12 @@ Lehrer mit Fachhochschulabschluss,
 Lehrpersonen mit abgeschlossener Ausbildung für die Sekundarstufe I,
 Turnlehrer II.
 
-Lohnklasse 19
+Lohnklasse 19 13
 –
 –
 –
 –
 –
-
-10
 
 Reallehrer,
 Handarbeitslehrerinnen und Hauswirtschaftslehrerinnen,
@@ -526,36 +491,34 @@ Lohnklasse 15
 Lehrer für den Praxisunterricht an der Landwirtschaftlichen Schule.
 
 1
-
 GS 19-624 mit Änderungen vom 22. Januar 2002 (GS 20-197), vom 14. Dezember 2004 (GS
-20-606) und vom 7. November 2006 (GS 21-94a).
+20-606), vom 7. November 2006 (GS 21-94a) und vom 4. Dezember 2007 (VVzPBV, GS 21155b).
 2
 SRSZ 145.110.
 3
-4
-5
-6
-
 SRSZ 622.110.
-Neu eingefügt am 7. November 2006.
-Aufgehoben am 14. Dezember 2004.
-GS 18-249.
-
+4
+Fassung vom 4. Dezember 2007; Abs. 2 aufgehoben.
+5
+Fassung vom 4. Dezember 2007; Abs. 2 neu.
+6
+SRSZ 622.110.
 7
-
-Änderungen vom 22. Januar 2002 sind am 1. August 2001 (Abl 2002 212), vom 14. Dezember
-2004 am 1. April 2005 (Abl 2004 2103) und vom 7. November 2006 am 1. Januar 2007 (Abl
-2006 1995) in Kraft getreten.
+Neu eingefügt am 7. November 2006.
 8
-Fassung vom 22. Januar 2002.
+Aufgehoben am 14. Dezember 2004.
 9
-
-Fassung vom 22. Januar 2002.
-
+GS 18-249.
 10
-
+Änderungen vom 22. Januar 2002 sind am 1. August 2001 (Abl 2002 212), vom 14. Dezember 2004 am 1. April 2005 (Abl 2004 2103), vom 7. November 2006 am 1. Januar 2007 (Abl
+2006 1995) und vom 4. Dezember 2007 am 1. Januar 2008 (Abl 2007 2387) in Kraft getreten.
+11
+Fassung vom 22. Januar 2002.
+12
+Fassung vom 22. Januar 2002.
+13
 Fassung vom 22. Januar 2002.
 
-SRSZ 1.2.2007
+SRSZ 1.2.2008
 
 9
