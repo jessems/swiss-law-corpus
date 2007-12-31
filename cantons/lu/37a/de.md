@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "37a"
 title: "Beschluss über die Zuordnung der selbständigen Anstalten und Körperschaften zu den Departementen"
 lang: "de"
-version: "2003-07-01"
-source: "https://www.lexfind.ch/tolv/54244/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/54245/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10197"
 format: "pdf"
 ---
@@ -40,25 +40,29 @@ c.
 Finanzdepartement
 1. Luzerner Kantonalbank
 2. Luzerner Pensionskasse
+3. Lustat Statistik Luzern 3
 
 d. Gesundheits- und Sozialdepartement
-1. Ausgleichskasse Luzern
-2. Familienausgleichskasse des Kantons Luzern
-3. Luzerner Familienausgleichskasse für Selbständigerwerbende
-4. IV-Stelle Luzern
+1. Luzerner Kantonsspital
+2. Luzerner Psychiatrie
+3. Ausgleichskasse Luzern
+4. Familienausgleichskasse des Kantons Luzern
+
+5. Luzerner Familienausgleichskasse für Selbständigerwerbende
+6. IV-Stelle Luzern 4
 
 e.
 
 Justiz- und Sicherheitsdepartement
-
 1. Gebäudeversicherung des Kantons Luzern
 2. Stiftung Jugenddorf St. Georg, Bad Knutwil
+
 §2
 
 Aufhebung eines Erlasses
 
 Der Beschluss über die Zuordnung der selbständigen Anstalten und Körperschaften zu den Departementen
-vom 14. August 2000 3 wird aufgehoben.
+vom 14. August 2000 5 wird aufgehoben.
 §3
 
 Inkrafttreten
@@ -74,4 +78,53 @@ Staatsschreiber: Viktor Baumeler
 * G 2003 135
 1 SRL Nr. 36
 2 SRL Nr. 36
-3 G 2000 288 (SRL Nr. 37a)
+3 Eingefügt durch Verordnung über die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle vom 15. Juni 2007, in Kraft
+seit dem 1. Januar 2008 (G 2007 208).
+4 Fassung gemäss Änderung vom 5. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 182).
+5 G 2000 288 (SRL Nr. 37a)
+
+Tabelle der Änderungen des Beschlusses über die Zuordnung der selbständigen Anstalten und
+Körperschaften zu den Departementen vom 6. Mai 2003 (G 2003 135)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+1.
+2.
+
+Änderung
+5. 6. 07
+Verordnung über 15. 6. 07
+die Errichtung, Organisation
+und Finanzierung der zentralen
+Statistikstelle
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+—
+—
+
+G 2007 182
+G 2007 208
+
+§1
+§1
+
+geändert
+geändert
+
+1
