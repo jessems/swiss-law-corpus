@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "211.100"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/16379/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/16380/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3807"
 format: "pdf"
 ---
@@ -77,7 +77,7 @@ IV. Richterliche Aufhebung der Stiftung (ZGB 88, 89) . . . . . . . . . . . . . .
 16
 
 1
-1. 10. 2007 77
+1. 1. 2008 78
 
 211.100
 
@@ -248,7 +248,7 @@ Abs. 2) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 33
 
 3
-1. 10. 2007 77
+1. 1. 2008 78
 
 211.100
 
@@ -435,7 +435,7 @@ II. Verschollenerklärung von Amts wegen, antragsberechtigte Behörde
 49
 
 5
-1. 10. 2007 77
+1. 1. 2008 78
 
 211.100
 
@@ -602,7 +602,7 @@ VIII. Quellen und Brunnen . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 63
 
 7
-1. 10. 2007 77
+1. 1. 2008 78
 
 211.100
 
@@ -620,10 +620,6 @@ Einundzwanzigster Titel: Die Dienstbarkeiten und Grundlasten
 I. Sicherstellung des Eigentümers durch den Nutzniesser
 (ZGB 760–762) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 II. Öffentlich-rechtliche Grundlasten (ZGB 784) . . . . . . . . . . . . . . . . . .
-
-65
-65
-
 Zweiundzwanzigster Titel: Das Grundpfand
 I. Unverpfändbare Grundstücke (ZGB 796) . . . . . . . . . . . . . . . . . . . . .
 II. Massregeln bei Wertverminderung des Grundpfandes . . . . . . . . . . .
@@ -640,18 +636,13 @@ VII. Zahlungsort (ZGB 861) . . . . . . . . . . . . . . . . . . . . . . . . . . .
 VIII. Kraftloserklärung von Titeln und Coupons bei Gült und Schuldbrief
 (ZGB 870, 871) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 IX. Überwachung der Auslosung und Tilgung bei Anleihensobligationen mit Gültsicherung und bei Seriengülten (ZGB 882) . . .
-
-69
-
 Dreiundzwanzigster Titel: Das Fahrnispfand
 I. Viehverpfändung (ZGB 885) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 II. Versatzanstalten (ZGB 907–915) . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 III. Pfandbriefe (ZGB 916–918) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-70
-70
-70
-
+65
+65
 66
 66
 66
@@ -663,6 +654,10 @@ III. Pfandbriefe (ZGB 916–918) . . . . . . . . . . . . . . . . . . . . . . . .
 69
 69
 69
+69
+70
+70
+70
 
 Dritte Abteilung: Besitz und Grundbuch
 Vierundzwanzigster Titel: Der Besitz
@@ -734,7 +729,7 @@ b) Zuständigkeit des Dreiergerichts . . . . . . . . . . . . . . . . . . . . . .
 76
 
 9
-1. 10. 2007 77
+1. 1. 2008 78
 
 211.100
 
@@ -762,17 +757,6 @@ VII. Grundbüchliche Behandlung aufgehobener Rechte (ZGBSchlT 45)
 VIII. Öffentliche Beurkundung und Beglaubigung (ZGBSchlT 55) . . . . .
 1. Zuständige Stelle . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 2. Verfahren bei der Vornahme . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-A. Allgemeines . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-B. Im einzelnen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-a) Taube, Blinde, Stumme . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-b) Austritt bei Folge gänzlicher Nichtigkeit . . . . . . . . . . . . . . . .
-c) Austritt bei Folge teilweiser Nichtigkeit . . . . . . . . . . . . . . . . .
-d) Zeugen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-e) Urkunde . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-aa) Inhalt und Sprache . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-bb) Vorlesung und Unterschrift . . . . . . . . . . . . . . . . . . . . . . .
-f) Dolmetscher . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-g) Beglaubigung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 IX. Sicherung der Sparkasseneinlagen (ZGBSchlT 57) . . . . . . . . . . . . . .
 X. Verkündungs- und Trauungserlaubnis an Ausländer
 (ZGBSchlT 59 Ziff. 7e) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -792,37 +776,26 @@ X. Verkündungs- und Trauungserlaubnis an Ausländer
 80
 81
 81
-81
-81
 82
 82
 82
 82
 82
-83
-83
-83
-83
-84
-84
-85
-85
-85
 
 II. Aufhebung und Änderung kantonalen Rechts
 1. Allgemeines. Gänzliche Aufhebung kantonaler Erlasse . . . . . . . .
 2. Teilweise Aufhebung und Änderung kantonaler Erlasse . . . . . . . .
 
-86
-86
+83
+83
 
 III. Neue kantonale Gesetze . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-86
+83
 
 IV. Inkrafttreten dieses Gesetzes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-86
+83
 
 10
 
@@ -865,7 +838,7 @@ Jetzt: § 19 des Gerichtsorganisationsgesetzes.
 2)
 
 11
-1. 10. 2007 77
+1. 1. 2008 78
 
 211.100
 
@@ -964,7 +937,7 @@ Abschn. V–XI (§§ 9–15) aufgehoben und durch neugefasste Abschn. V–X
 durch den erstgenannten GRB vom 8. 12. 1999.
 
 13
-1. 10. 2007 77
+1. 1. 2008 78
 
 211.100
 
@@ -1080,7 +1053,7 @@ Betr. Aufsicht über Personalvorsorgestiftungen: Siehe V über die berufliche
 Vorsorge vom 22. 2. 2005 (SG 833.100).
 
 15
-1. 10. 2007 77
+1. 1. 2008 78
 
 211.100
 
@@ -1166,7 +1139,7 @@ Titel «Erste Abteilung» und «Dritter Titel» in der Fassung des GRB vom
 2)
 
 17
-1. 10. 2007 77
+1. 1. 2008 78
 
 211.100
 
@@ -1281,7 +1254,7 @@ Abs. 4 beigefügt durch den erstgenannten GRB vom 18. 10. 2006.
 § 28: Untertitel III. und 1. Titel in der Fassung des GRB vom 8. 12. 1999 (wirksam seit 1. 1. 2000); Abs. 3 beigefügt durch denselben GRB.
 
 19
-1. 10. 2007 77
+1. 1. 2008 78
 
 211.100
 
@@ -1391,7 +1364,7 @@ Untertitel V. mit §§ 29a und 29b jeweils samt Titel beigefügt durch GRB vom
 16)
 
 21
-1. 10. 2007 77
+1. 1. 2008 78
 
 211.100
 
@@ -1489,7 +1462,7 @@ Der Rekurs an das Zivilgericht und die Appellation haben keine aufschiebende Wir
 § 32: Siehe Fussnote 19.
 
 23
-1. 10. 2007 77
+1. 1. 2008 78
 
 211.100
 
@@ -1586,7 +1559,7 @@ durch das Grundbuchamt unter Aufsicht des Justizdepartements geführt.
 27)
 
 25
-1. 10. 2007 77
+1. 1. 2008 78
 
 211.100
 
@@ -1663,7 +1636,7 @@ Die Bewilligung ist kurz zu begründen, unter Festsetzung einer Gebühr.
 § 44: Siehe Fussnote 30.
 
 27
-1. 10. 2007 77
+1. 1. 2008 78
 
 211.100
 
@@ -1761,7 +1734,7 @@ Der Rekurs an das Zivilgericht und die Appellation haben keine aufschiebende Wir
 (wirksam seit 1. 1. 2000); Abs. 4 beigefügt durch denselben GRB.
 
 29
-1. 10. 2007 77
+1. 1. 2008 78
 
 211.100
 
@@ -1854,7 +1827,7 @@ Siehe auch Fussnote 34.
 42)
 
 31
-1. 10. 2007 77
+1. 1. 2008 78
 
 211.100
 
@@ -1935,7 +1908,7 @@ und den behördlichen Jugendschutz.
 §§ 60–68 aufgehoben durch G vom 15. 9. 1977.
 
 33
-1. 10. 2007 77
+1. 1. 2008 78
 
 211.100
 
@@ -2009,7 +1982,7 @@ vermögenslos sind oder nur unzureichendes Vermögen besitzen, sowie
 53)
 
 35
-1. 10. 2007 77
+1. 1. 2008 78
 
 211.100
 
@@ -2096,7 +2069,7 @@ Justizdepartement den Sachverhalt unter Darlegung der Gründe der
 Verzögerung mitzuteilen.
 
 37
-1. 10. 2007 77
+1. 1. 2008 78
 
 211.100
 
@@ -2177,7 +2150,7 @@ einen Vorschlag ablehnt, so ist ein neuer Vorschlag einzureichen.
 § 94a samt Titel eingefügt durch G vom 13. 4. 1944.
 
 39
-1. 10. 2007 77
+1. 1. 2008 78
 
 211.100
 
@@ -2247,7 +2220,7 @@ Die nähere Regelung der Revision erfolgt durch eine Verordnung
 des Regierungsrates.
 
 41
-1. 10. 2007 77
+1. 1. 2008 78
 
 211.100
 
@@ -2333,7 +2306,7 @@ und sonstigen Belege verlangen.
 (wirksam seit 23. 11. 1983).
 
 43
-1. 10. 2007 77
+1. 1. 2008 78
 
 211.100
 
@@ -2412,7 +2385,7 @@ Verwahrung genommenen oder in sichere Dritthand übergebenen
 Wertsachen bestimmt sich nach § 96 des Einführungsgesetzes.
 
 45
-1. 10. 2007 77
+1. 1. 2008 78
 
 211.100
 
@@ -2505,7 +2478,7 @@ Vormundschaftsbehörde aus.
 22. 4. 1976.
 
 47
-1. 10. 2007 77
+1. 1. 2008 78
 
 211.100
 
@@ -2603,7 +2576,7 @@ ZGB 550
 § 132 Abs. 1: Zahl fünf durch zehn ersetzt durch G vom 15. 9. 1977.
 
 49
-1. 10. 2007 77
+1. 1. 2008 78
 
 211.100
 
@@ -2694,7 +2667,7 @@ vorbehalten.
 Ratschlag Nr. 05.1156.01).
 
 51
-1. 10. 2007 77
+1. 1. 2008 78
 
 211.100
 
@@ -2780,7 +2753,7 @@ Für Beschwerden gegen Massnahmen des vom Erbschaftsamt ernannten Liquidators is
 § 146 in der Fassung des G vom 11. 2. 1954.
 
 53
-1. 10. 2007 77
+1. 1. 2008 78
 
 211.100
 
@@ -2873,7 +2846,7 @@ deren Anrufung er eine angemessene Frist ansetzt.
 § 153 Abs. 1: Zahl fünf durch zehn ersetzt durch G vom 15. 9. 1977.
 
 55
-1. 10. 2007 77
+1. 1. 2008 78
 
 211.100
 
@@ -2959,7 +2932,7 @@ Bau- und Unterhaltungskosten gemeinsam zu bestreiten. Der Eigentümer des untern
 1999 (wirksam seit 1. 1. 2001, SG 730.100).
 
 57
-1. 10. 2007 77
+1. 1. 2008 78
 
 211.100
 
@@ -3059,7 +3032,7 @@ vom 3. 7. 1923 (Entscheidungen des Appellationsgerichts Bd. 4 S. 112).
 12)
 
 59
-1. 10. 2007 77
+1. 1. 2008 78
 
 211.100
 
@@ -3147,7 +3120,7 @@ SG 730.100).
 17)
 
 61
-1. 10. 2007 77
+1. 1. 2008 78
 
 211.100
 
@@ -3251,7 +3224,7 @@ zu Wasserversorgungen oder andern Unternehmungen des allgemeinen Wohls sind die 
 23)
 
 63
-1. 10. 2007 77
+1. 1. 2008 78
 
 211.100
 
@@ -3345,7 +3318,7 @@ G vom 17. 11. 1999.
 29)
 
 65
-1. 10. 2007 77
+1. 1. 2008 78
 
 211.100
 
@@ -3426,7 +3399,7 @@ ZGB 828–830
 § 192 Abs. 2: Zahl fünf durch zehn ersetzt durch G vom 15. 9. 1977.
 
 67
-1. 10. 2007 77
+1. 1. 2008 78
 
 211.100
 
@@ -3521,7 +3494,7 @@ Das Justizdepartement kann einen Notar oder einen andern Sachverständigen mit d
 Die Kosten trägt der Schuldner.
 
 69
-1. 10. 2007 77
+1. 1. 2008 78
 
 211.100
 
@@ -3603,7 +3576,7 @@ ZGB 961, 966
 § 206: Siehe Fussnote 41.
 
 71
-1. 10. 2007 77
+1. 1. 2008 78
 
 211.100
 
@@ -3618,12 +3591,7 @@ und Verordnungen.
 v. anmeldungen
 ZGB 963; Grundbuchverordnung Art. 20
 
-§ 209.44) Die mit der öffentlichen Beurkundung betrauten Notare
-sind verpflichtet, die von ihnen beurkundeten Geschäfte zur Eintragung ins Grundbuch anzumelden.
-2
-Sie können die Urkunden in zwei Exemplaren oder neben dem Original eine beglaubigte Abschrift einreichen, in der Meinung, dass ihnen
-das Doppel mit dem grundbuchlichen Visum der Anmeldung zurückzugeben ist. Der Notar haftet für die wörtliche Übereinstimmung der
-beiden Exemplare.
+§ 209.44)
 
 va. aufhebung und veränderung der einträge45)
 ZGB 975, 976
@@ -3645,8 +3613,7 @@ Versehen eines Grundbuchbeamten, und muss der Grundbuchverwalter dafür um richt
 43)
 
 § 208 in der Fassung des G vom 15. 12. 1949.
-§ 209: Abs. 3, wonach die Anmeldung von Eigentümer- oder Inhaberschuldbriefen und von Eigentümer- oder Inhabergülten durch einen Notar zu erfolgen habe, wird hier nicht mehr abgedruckt, da das Bundesgericht, II. Zivilabteilung, in seinem Urteil vom 16. 2. 1995 festgestellt hat, dass Art. 20 Abs. 2
-Grundbuchverordnung, auf den sich die Bestimmung abstützt, bundesrechtswidrig ist.
+§ 209 aufgehoben durch GRB vom 18. 1. 2006 (wirksam seit 1. 1. 2008; Ratschlag Nr. 04.1152.01, Kommissionsbericht Nr. 04.1152.02).
 45)
 Untertitel Va. mit § 209a eingefügt durch G vom 9. 10. 1924.
 44)
@@ -3702,7 +3669,7 @@ Untertitel IV. und § 214 samt Titel in der Fassung des GRB vom 8. 2. 1995
 § 214 samt Titel: Siehe Fussnote 1.
 
 73
-1. 10. 2007 77
+1. 1. 2008 78
 
 211.100
 
@@ -3807,7 +3774,7 @@ Untertitel VIII. in der Fassung des G vom 8. 7. 1937.
 8)
 
 75
-1. 10. 2007 77
+1. 1. 2008 78
 
 211.100
 
@@ -3900,7 +3867,7 @@ Fr. 2000.– auf Fr. 3000.– erhöht durch GRB vom 12. 1. 1984 (wirksam seit 1.
 Recht zu beurteilen.
 
 77
-1. 10. 2007 77
+1. 1. 2008 78
 
 211.100
 
@@ -3999,7 +3966,7 @@ ZGB 269
 6)
 
 79
-1. 10. 2007 77
+1. 1. 2008 78
 
 211.100
 
@@ -4074,6 +4041,13 @@ einstweilen in bisheriger Weise bestehen. Allfällige durch das neue
 Recht erforderte Änderungen werden im Verordnungswege festgesetzt. Für neue Überbauten gemäss ZGB 674 werden die kantonalen
 Bau-, Feuer- und Sanitätspolizeivorschriften vorbehalten.
 
+81
+1. 1. 2008 78
+
+211.100
+
+Ergänzungserlasse zum Bundeszivilrecht
+
 viii. öffentliche beurkundung und beglaubigung
 ZGBSchlT 55
 
@@ -4089,61 +4063,37 @@ Für die Beurkundung von Rechtsänderungen, die infolge Erbgangs
 eingetreten sind, ist auch der Vorsteher des Erbschaftsamtes zuständig,
 wenn das Erbschaftsamt die Erbschaft liquidiert oder geteilt hat.
 4
-Für die amtliche Beglaubigung von Unterschriften oder Handzeichen
-sind die Notare und die Staatskanzlei zuständig. Unterschriften von
-Einwohnern einer Landgemeinde können ferner durch den Präsidenten der Einwohnergemeinde oder durch den Gemeindeschreiber beglaubigt werden; der Gemeinderat ist ermächtigt, diese Befugnis weiteren Gemeindebeamten zu übertragen. Beglaubigungen von im Handelsregister einzutragenden Unterschriften können auch vom Handelsregisterführer sowie von dessen Substituten vorgenommen werden.10)
+Für die amtliche Beglaubigung von Unterschriften oder Handzeichen sind zuständig: Die Notare, die Staatskanzlei sowie die Gemeindekanzleien von Riehen und Bettingen; für die Unterschrift der
+Einwohner einer Landgemeinde des Kantons Basel-Stadt auch der
+Präsident dieser Einwohnergemeinde oder der Gemeindeschreiber;
+endlich für im Handelsregister eingetragene Personen auch der
+Handelsregisterführer oder dessen Substituten bezüglich der im Handelsregister eingetragenen Unterschriften.10)
+2. Verfahren bei der Vornahme
+§ 231–239.11)
+ix. sicherung der sparkasseneinlagen
+ZGBSchlT 5712)
+
+§§ 240, 241.13)
+
+x. verkündungs- und trauungserlaubnis an ausländer
+ZGBSchlT 59 Ziff. 7e
+
+§ 242.14)
+
 10)
 
-§ 230 Abs. 4 in der Fassung des GRB vom 24. 6. 1993 (wirksam seit 8. 8. 1993).
-
-81
-1. 10. 2007 77
-
-211.100
-
-Ergänzungserlasse zum Bundeszivilrecht
-
-2. Verfahren bei der Vornahme
-A. Allgemeines
-§ 231. Unter Vorbehalt der Vorschriften des Eidgenössischen Rechtes gelten für alle öffentlichen Urkundspersonen die Bestimmungen
-der §§ 231–239 des Einführungsgesetzes.
-2
-Die Zuständigkeit der Notare, ihre Amtspflichten, ihre Gebühren
-und die Form der Notariatsurkunden richten sich im übrigen nach dem
-Notariatsgesetz und nach den Weisungen der Justizkommission.
-B. Im einzelnen
-a) Taube, Blinde, Stumme
-
-§ 232. Ist eine Person, deren Erklärung beurkundet wird, nach Ansicht der öffentlichen Urkundsperson taub, blind, stumm oder sonstwie
-unfähig zu sprechen, so sollen ein fernerer Notar oder zwei Zeugen beigezogen werden.
-2
-Die Missachtung dieser Vorschrift berührt die Gültigkeit der Beurkundung nicht.
-b) Austritt bei Folge gänzlicher Nichtigkeit
-
-§ 233. Die öffentliche Urkundsperson kann als solche nicht tätig sein
-in Angelegenheiten, bei welchen:
-1. sie selbst, ihre Verlobte, ihr jetziger oder vormaliger Ehegatte oder
-eine mit den Genannten in gerader Linie oder im ersten Grade der
-Seitenlinie verwandte oder verschwägerte Person beteiligt ist;
-2. ihr Gesellschafter oder eine ihm nach Ziff. 1 nahestehende Person
-beteiligt ist;
-3. sie oder ihr Gesellschafter Bevollmächtigter, Vertreter, Vormund
-oder Beistand eines Beteiligten ist;
-4. sie oder ihr Gesellschafter für einen Beteiligten als Anwalt tätig
-war.
-2
-Als Notar oder Zeuge nach § 232 des Einführungsgesetzes kann bei
-der Beurkundung nicht mitwirken, wer zu der Urkundsperson in einem
-Verhältnis der unter § 233 Abs. 1 Ziff. 1 bezeichneten Art steht.
-3
-Bei Missachtung dieser Vorschriften kann die Beurkundung durch
-eine Partei oder ihre Rechtsnachfolger im Klageweg angefochten und
-vom Gericht nach freiem Ermessen, wenn nicht überwiegende Gründe
-die Aufrechterhaltung empfehlen, ganz oder teilweise ungültig erklärt
-werden. Die Klage verjährt mit Ablauf eines Jahres von dem Zeitpunkt
-an gerechnet, da der Kläger von dem Anfechtungsgrund Kenntnis erhielt, jedenfalls aber mit dem Ablauf von zehn Jahren seit dem Tage der
-Beurkundung. Anerkennung des Geschäftes schliesst die Anfechtung
-aus.
+§ 230 Abs. 4 in der Fassung des GRB vom 18. 1. 2006 (wirksam seit 1. 1. 2008;
+Ratschlag Nr. 04.1152.01, Kommissionsbericht Nr. 04.1152.02).
+§§ 231–239 und 278 aufgehoben durch GRB vom 18. 1. 2006 (wirksam seit 1. 1.
+2008; Ratschlag Nr. 04.1152.01, Kommissionsbericht Nr. 04.1152.02).
+12)
+ZGBSchlT 57 aufgehoben durch BG vom 8. 11. 1934.
+13)
+§§ 240 und 241 aufgehoben durch G über das Pfandrecht für Spareinlagen vom
+19. 5. 1938.
+14)
+§ 242 aufgehoben durch G vom 9. 5. 1957.
+11)
 
 82
 
@@ -4151,175 +4101,40 @@ Einführungsgesetz zum ZGB
 
 211.100
 
-c) Austritt bei Folge teilweiser Nichtigkeit
-
-§ 234. Die öffentliche Urkundsperson kann als solche nicht tätig sein:
-1. wenn in der Urkunde eine Verfügung zu ihren Gunsten getroffen
-wird;
-2. wenn sie zu dem, zu dessen Gunsten in der Urkunde eine Verfügung getroffen wird, in einem Verhältnis der in § 233 Abs. 1 Ziff. 1
-des Einführungsgesetzes bezeichneten Art steht.
-2
-Bei Missachtung dieser Vorschrift ist die Beurkundung insoweit nichtig, als sie eine Verfügung zugunsten einer der in Ziff. 1 und 2 hievor bezeichneten Personen enthält.
-d) Zeugen
-
-§ 235. Die bei der Beurkundung eines Rechtsgeschäfts von einer öffentlichen Urkundsperson beigezogenen Zeugen sollen nicht
-1. minderjährig;
-2. infolge strafgerichtlichen Urteils der bürgerlichen Ehren und
-Rechte verlustig;
-3. Angestellte oder Gesellschafter der Urkundsperson sein.
-2
-Die Missachtung dieser Vorschriften berührt die Gültigkeit der Beurkundung nicht.
-e) Urkunde
-aa) Inhalt und Sprache
-
-§ 236. Die öffentliche Urkunde muss bei Vermeidung der Nichtigkeit
-der Beurkundung enthalten:
-1. Ort und Tag der Verhandlung;
-2. die ausreichend deutliche Bezeichnung der Parteien, der für sie
-handelnden Vertreter und der bei der Verhandlung mitwirkenden
-Personen (womöglich nach Namen, Zivilstand, Beruf, Heimat und
-Wohnort);
-3. die Erklärungen der Parteien oder ihrer Vertreter.
-2
-Wird in der Erklärung auf ein Schriftstück Bezug genommen und dieses der Urkunde beigeheftet, so bildet es einen Teil der Urkunde.
-3
-Die Urkunde soll angeben, ob die Urkundsperson, die vor ihr erschienenen Personen persönlich kennt, oder, wenn dies nicht der Fall
-ist, in welcher Weise sie sich Gewissheit über ihre Persönlichkeit verschafft hat. Die Missachtung dieser Vorschrift berührt die Gültigkeit
-der Beurkundung nicht.
-4
-In einer andern als der deutschen Sprache darf die Urkunde nur dann
-abgefasst werden, wenn sämtliche Parteien oder ihre Vertreter dies verlangen und wenn sie und die Mitwirkenden erklären, dieser andern
-Sprache mächtig zu sein. Die Urkundsperson hat sich zu überzeugen,
-dass dies zutrifft; das Begehren und diese Feststellung sollen in die Urkunde aufgenommen werden. Bei Missachtung dieser Vorschriften
-kann die Beurkundung nach den Bestimmungen von Einführungsgesetz § 233 Abs. 3 angefochten werden.
-
-83
-1. 10. 2007 77
-
-211.100
-
-Ergänzungserlasse zum Bundeszivilrecht
-
-bb) Vorlesung und Unterschrift
-
-§ 237. Die Urkunde muss den Parteien, ihren Vertretern und den
-Mitwirkenden vorgelesen oder von ihnen gelesen und hierauf von
-ihnen genehmigt und eigenhändig mit ihrem Namen unterschrieben
-werden. In der Urkunde muss festgestellt werden, dass dies geschehen
-ist und wie die einzelnen vom Inhalt der Urkunde Kenntnis genommen
-haben. Wer seinen Namen nicht unterzeichnen kann, hat an Stelle desselben ein Handzeichen anzubringen; die Urkundsperson hat in der
-Urkunde zu bezeugen, dass das Handzeichen von jener Person herrührt und in der Absicht beigefügt ist, ihre Unterschrift zu ersetzen.
-2
-Erklärt eine dieser Personen, dass sie auch kein Handzeichen anbringen könne, so muss diese Erklärung in der Urkunde festgestellt und bei
-der Verlesung ein Zeuge zugezogen werden; dieser Zuziehung bedarf
-es nicht in den Fällen von § 232 des Einführungsgesetzes.
-3
-Die Urkundsperson und allfällige andere bei der Beurkundung mitwirkende Personen (EG § 232) müssen beim Vorlesen oder Lesen
-sowie bei der Genehmigung und der Unterzeichnung der Urkunde zugegen sein; die Urkundsperson hat zuletzt zu unterzeichnen.
-4
-Fehlt eine der vorgeschriebenen Unterschriften, so ist die Beurkundung nichtig. Bei sonstiger Missachtung der vorstehenden Vorschriften
-kann die Beurkundung nach den Bestimmungen von Einführungsgesetz § 233 Abs. 3 angefochten werden.
-5
-Auf Verlangen einer vor der Urkundsperson erschienenen Person
-soll ihr die Urkunde, auch wenn sie ihr bereits vorgelesen wurde, zur
-Durchsicht vorgelegt werden. Die Missachtung dieser Vorschrift berührt die Gültigkeit der Beurkundung nicht.
-f) Dolmetscher
-
-§ 238. Erklärt eine Partei oder ihr Vertreter, der deutschen Sprache
-nicht mächtig zu sein, so muss dies in der Urkunde erwähnt werden, ansonst jene Partei oder ihre Rechtsnachfolger die Beurkundung nach
-den Bestimmungen von Einführungsgesetz § 233 Abs. 3 anfechten können. Ist die Urkundsperson der Sprache, in der sich eine jener Personen
-erklärt, nicht mächtig, so soll bei der Beurkundung ein Dolmetscher
-beigezogen werden.
-2
-Die Urkunde muss einer Partei oder einem Parteivertreter, welche
-der deutschen Sprache nicht mächtig sind, durch den Dolmetscher oder
-die Urkundsperson in der fremden Sprache vorgetragen werden und
-die Feststellung enthalten, dass dies geschehen sei; ist ein Dolmetscher
-beigezogen, so muss die Urkunde von ihm unterzeichnet werden. Bei
-Missachtung dieser Vorschriften können jene Partei oder ihre Rechtsnachfolger die Beurkundung nach den Bestimmungen von Einführungsgesetz § 233 Abs. 3 anfechten.
-3
-Auf den Dolmetscher finden die nach den §§ 233 Abs. 1, 234 und 235
-des Einführungsgesetzes für die Urkundsperson und die Zeugen geltenden Vorschriften Anwendung.
-
-84
-
-Einführungsgesetz zum ZGB
-
-211.100
-
-g) Beglaubigung
-
-§ 239. Die Beglaubigung einer Unterschrift oder eines Handzeichens
-soll nur erfolgen, wenn die Unterschrift in Gegenwart des Beglaubigenden vollzogen oder anerkannt wird, oder wenn ihre Echtheit sonstwie
-einwandfrei für den Beglaubigenden erstellt ist; die Echtheit einer
-nicht vor ihm selbst vollzogenen oder anerkannten Unterschrift darf er
-jedoch nicht aufgrund des blossen Zeugnisses eines Dritten beglaubigen. Die Missachtung dieser Vorschriften berührt die Gültigkeit der
-Beglaubigung nicht.
-2
-Die Beglaubigung geschieht durch einen unter die Unterschrift zu
-setzenden Vermerk; derselbe muss enthalten: die Bezeichnung dessen,
-der die Unterschrift vollzogen hat; die Angabe, aufgrund welcher Tatsachen der Beglaubigende sich von der Echtheit der Unterschrift überzeugt hat; den Tag und den Ort der Beglaubigung, die Unterschrift und
-das Siegel des Beglaubigenden.
-
-ix. sicherung der sparkasseneinlagen
-ZGBSchlT 5711)
-
-§§ 240, 241.12)
-
-x. verkündungs- und trauungserlaubnis an ausländer
-ZGBSchlT 59 Ziff. 7e
-
-§ 242.13)
-
-11)
-
-ZGBSchlT 57 aufgehoben durch BG vom 8. 11. 1934.
-§§ 240 und 241 aufgehoben durch G über das Pfandrecht für Spareinlagen vom
-19. 5. 1938.
-13)
-§ 242 aufgehoben durch G vom 9. 5. 1957.
-12)
-
-85
-1. 10. 2007 77
-
-211.100
-
-Ergänzungserlasse zum Bundeszivilrecht
-
 II. Aufhebung und Änderung kantonalen Rechts
 1. Allgemeines. Gänzliche Aufhebung kantonaler Erlasse
 § 243. Mit dem Inkrafttreten des Schweizerischen Zivilgesetzbuches
 werden alle mit dem ZGB und diesem Einführungsgesetz in Widerspruch stehenden Bestimmungen kantonaler Gesetze und Verordnungen aufgehoben, soweit nicht deren fortdauernde Geltung durch die
 eidgenössischen und kantonalen Einführungs- und Übergangsbestimmungen ausdrücklich oder stillschweigend vorbehalten ist.
 2
-Insbesondere werden vollständig aufgehoben:14)
+Insbesondere werden vollständig aufgehoben:15)
 2. Teilweise Aufhebung und Änderung kantonaler Erlasse
-§§ 244–276.15)
+§§ 244–276.16)
 
 III. Neue kantonale Gesetze
-§ 277. Gesetz betreffend die kantonalen Versorgungs- und Erziehungsanstalten für Jugendliche.16)
-§ 278. Notariatsgesetz.17)
+§ 277. Gesetz betreffend die kantonalen Versorgungs- und Erziehungsanstalten für Jugendliche.17)
+§ 278. Notariatsgesetz.18)
 
 IV. Inkrafttreten dieses Gesetzes
 § 279. Dieses Gesetz tritt in Kraft am 1. Januar 1912, soweit seine Bestimmungen nicht ihrem Inhalt nach von einem frühern Zeitpunkt an
-durchgeführt werden müssen.18)
+durchgeführt werden müssen.19)
 § 280. Dieses Gesetz ist dem hohen Bundesrate zur Genehmigung zu
-unterbreiten.19) Nach erfolgter Genehmigung ist es zu publizieren; es
+unterbreiten.20) Nach erfolgter Genehmigung ist es zu publizieren; es
 unterliegt dem Referendum.
 
-14)
+15)
 
 Die Liste der durch § 243 aufgehobenen Erlasse wird hier nicht abgedruckt.
 §§ 244–276: Die Abänderungen anderer Gesetze werden hier nicht abgedruckt.
-16)
-Aufgehoben durch § 55 Ziff. 7 des Organisationsgesetzes vom 22. 4. 1976.
 17)
-Das Notariatsgesetz wird hier nicht abgedruckt.
+Aufgehoben durch § 55 Ziff. 7 des Organisationsgesetzes vom 22. 4. 1976.
 18)
-Zwei nachfolgende Absätze werden, weil bedeutungslos, hier nicht abgedruckt.
+§ 278: Siehe Fussnote 11.
 19)
+Zwei nachfolgende Absätze werden, weil bedeutungslos, hier nicht abgedruckt.
+20)
 Vom BR genehmigt am 26. 5. 1911.
-15)
+16)
 
-86
+83
+1. 1. 2008 78
