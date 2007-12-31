@@ -3,152 +3,192 @@ jurisdiction: "ZG"
 number: "621.1"
 title: "Gesetz über den direkten Finanzausgleich"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/112869/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/112888/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20898"
 format: "pdf"
 ---
 
+Kanton Zug
+
 621.1
 
-Gesetz über den direkten Finanzausgleich
-vom 31. August 19891)
+Gesetz
+über den direkten Finanzausgleich
+Vom 30. August 2007 (Stand 1. Januar 2008)
+
 Der Kantonsrat des Kantons Zug,
-gestützt auf § 74 der Kantonsverfassung2),
+gestützt auf § 74 der Kantonsverfassung1),
 beschliesst:
-§1
-Zweck
-Dieses Gesetz bezweckt, die unterschiedliche Steuerkraft der Einwohnergemeinden teilweise auszugleichen und damit eine Annäherung der Steuerfüsse zu fördern.
-§2
-Finanzierung
-Der Finanzausgleich wird durch jährliche Beiträge des Kantons und der
-Einwohnergemeinden finanziert.
-§ 33)
-Beitrag des Kantons
+
+1. Allgemeine Bestimmungen
+§ 1
+Geltungsbereich und Zweck
 1
-Der Kanton leistet die folgenden Beiträge:
-a) 18 % seines Netto-Anteils an der direkten Bundessteuer, mindestens jedoch 16 Mio. Franken;
-b) 15 % des Jahresanfangsbestandes der kantonalen Ausgleichsrückstellung
-für den Finanzausgleich.
+Dieses Gesetz regelt den Finanzausgleich unter den Einwohnergemeinden.
 2
-Sofern der Beitrag aus dem Netto-Anteil an der direkten Bundessteuer
-nicht 16 Mio. Franken erreicht, ist die Differenz aus der Laufenden Rechnung
-zu finanzieren.
-GS 23, 375
+Der Finanzausgleich bezweckt, die unterschiedliche Steuerkraft der Einwohnergemeinden teilweise auszugleichen und damit eine Annäherung der
+Steuerfüsse zu fördern.
+
+2. Bemessungsgrundlagen
+§ 2
+Grundlagen
+1
+Grundlage für die Bemessung der Finanzierungsbeiträge (§ 8) und der
+Ausgleichsleistungen (§ 9) sind der Kantonssteuerertrag und die Wohnbevölkerung.
+§ 3
+Kantonssteuerertrag
+1
+Massgebend ist der Kantonssteuerertrag des vorletzten Jahres gemäss
+kantonaler Steuerverwaltung.
+
+1)
+
 BGS 111.1
-3)
-Fassung gemäss Änderung vom 27. Aug. 1998 (GS 26, 151); in Kraft am 1. Jan. 1999
-1)
-2)
+
+GS 29, 383
 
 1
-2. A. – 1. 1. 2007 – 0
 
 621.1
-§ 41)
-Beiträge der Einwohnergemeinden
-Einwohnergemeinden, deren Kantonssteuerertrag pro Einwohner über
-dem kantonalen Mittel liegt, leisten Beiträge von 30 % des Mehrbetrages.
-§5
-Ausgleichsrückstellung
-1
-Übersteigen die Finanzierungsbeiträge die maximale Ausgleichsleistung
-gemäss § 7, wird der überschiessende Betrag der kantonalen Ausgleichsrückstellung zugewiesen.
 2
-… 2)
-3
-Die kantonale Ausgleichsrückstellung wird nicht verzinst.
-§6
-Bezugsberechtigung
-1
-Anspruch auf eine Ausgleichszahlung haben Einwohnergemeinden, deren Kantonssteuerertrag pro Einwohner unter dem kantonalen Mittel liegt.
-2
-Keinen Anspruch auf Ausgleichszahlungen haben jedoch Einwohnergemeinden, deren aktueller Steuerfuss tiefer liegt als der höchste Vorjahressteuerfuss einer beitragspflichtigen Einwohnergemeinde.3)
-§7
-Ausgleichsleistung
-1
-Ausgeglichen wird die Differenz zwischen dem Kantonssteuerertrag pro
-Einwohner der bezugsberechtigten Einwohnergemeinden und dem kantonalen Mittel.
-2
-Die Höhe der Ausgleichsleistung richtet sich nach den verfügbaren
-Finanzierungsbeiträgen. Ein Ausgleich erfolgt jedoch höchstens bis zum kantonalen Mittel.
-3
-… 2)
-§ 83)
-Bemessungsgrundlagen
-1
-Für die Ermittlung der Finanzierungsbeiträge (§§ 3 und 4), der Bezugsberechtigung (§ 6 Abs.1) und für die Berechnung der Ausgleichsleistung (§ 7)
-ist der Kantonssteuerertrag des vorletzten Jahres gemäss kantonaler Steuer-
 
-Fassung gemäss Änderung vom 27. Aug. 1998 (GS 26, 151); in Kraft am 1. Jan. 1999.
-Aufgehoben durch Änderung vom 27. Aug. 1998 (GS 26, 151).
-3)
-Fassung gemäss Änderung vom 30. Jan. 2003 (GS 27, 695); in Kraft am 1. Jan. 2003.
+Als Kantonssteuerertrag gilt der verbuchte Ertrag aller Steuerarten gemäss
+Steuergesetz1), reduziert um erlassene und uneinbringliche abgeschriebene
+Steuern. Die Gemeindesteuern werden nicht berücksichtigt.
+3
+Steuerfussabhängige Steuerarten werden auf einen einheitlichen Steuerfuss
+von 80 Prozent umgerechnet. Nicht steuerfussabhängige Steuerarten werden
+nicht umgerechnet.
+§ 4
+Wohnbevölkerung
+1
+Bei der Wohnbevölkerung wird auf den von der Direktion des Innern amtlich festgestellten Stand vom 31. Dezember des vorletzten Jahres abgestellt.
+
+3. Finanzausgleichsberechnung
+§ 5
+Grundbetrag
+1
+Der Grundbetrag setzt sich zusammen aus dem Sockelbetrag und einem
+mit der jeweiligen Einwohnerzahl multiplizierten Pro-Kopf-Betrag.
+§ 6
+Sockelbetrag
+1
+Der Sockelbetrag pro Einwohnergemeinde beträgt 0,5 Mio. Franken. Er
+basiert auf dem Landesindex der Konsumentenpreise.
+2
+Der Sockelbetrag wird der Teuerung angepasst, sofern der Index per Dezember des vorletzten Jahres gegenüber dem Index bei der letzten Festsetzung um mindestens 10 % gestiegen ist.
+§ 7
+Pro-Kopf-Betrag
+1
+Der Pro-Kopf-Betrag berechnet sich nach folgender Formel:
+PKB = (A ✕ (TG - SG) + (TN - SN)) / ((A ✕ EG) + EN)
+PKB: Pro-Kopf-Betrag
+A: Abschöpfungsquote
+TG: Kantonssteuerertrag aller Gebergemeinden
+SG: Sockelbetrag aller Gebergemeinden
+TN: Kantonssteuerertrag aller Nehmergemeinden
+SN: Sockelbetrag aller Nehmergemeinden
+EG: Einwohnerzahl aller Gebergemeinden
 1)
-2)
 
 2
-
-621.1
-verwaltung massgebend. Bei der Wohnbevölkerung wird auf den von der Direktion des Innern erwahrten Stand vom 31. Dezember des vorletzten Jahres
-abgestellt.
-2
-Als Kantonssteuerertrag gilt der verbuchte Ertrag aller Steuerarten gemäss Steuergesetz 1), reduziert um erlassene und uneinbringliche abgeschriebene Steuern. Steuerfussabhängige Steuerarten werden auf einen einheitlichen Steuerfuss von 80 Prozent umgerechnet. Nicht steuerfussabhängige
-Steuerarten werden nicht umgerechnet. Die Gemeindesteuern werden nicht
-berücksichtigt.
-§9
-Kalkulatorischer Abschluss
-1
-Von der Laufenden Rechnung der bezugsberechtigten Gemeinden wird
-ein kalkulatorischer Abschluss erstellt. Dieser wird durch folgende Änderungen am tatsächlichen Ergebnis ermittelt:
-a) die Bildung und Auflösung von Rückstellungen und Reserven werden
-auf- bzw. abgerechnet;
-b) es wird der gemäss Gesetz über den Finanzhaushalt des Kantons und der
-Gemeinden2) massgebende Abschreibungssatz angerechnet;
-c) der Grundstückgewinnsteuerertrag wird abgezogen.
-2
-Die Finanzdirektion erlässt Richtlinien zur einheitlichen Berechnung
-des kalkulatorischen Rechnungsabschlusses der Einwohnergemeinden.
-§ 10
-Senkung des Steuerfusses
-1
-Ergibt der kalkulatorische Abschluss der Laufenden Rechnung einen Ertragsüberschuss, so hat eine bezugsberechtigte Einwohnergemeinde einen
-Drittel dieses Überschusses im übernächsten Rechnungsjahr zur Senkung des
-Steuerfusses zu verwenden. Die Höhe der Steuerfuss-Senkung ergibt sich aus
-dem Verhältnis eines Drittels des kalkulatorischen Ertragsüberschusses zu
-einem Prozentpunkt des effektiven Steuerertrages (Einkommens-, Vermögens-, Reingewinn- und Kapitalsteuer sowie Nach- und Strafsteuern). Im
-Maximum ist der Steuerfuss um fünf Prozentpunkte zu senken, angebrochene Prozentpunkte sind aufzurunden.
-2
-Wird die Senkung des Steuerfusses gemäss Abs. 1 nicht oder nur teilweise vorgenommen, so ist die Differenz zwischen dem gemäss Abs. 1 vorgeschriebenen und dem tatsächlich für die Steuerfuss-Senkung verwendeten
-Betrag in die kantonale Ausgleichsrückstellung einzuzahlen. Diese Einzahlung darf den Finanzausgleichsbetrag, den die Gemeinde im für die Steuer1)
-2)
 
 BGS 632.1
-BGS 611.1
-
-3
-2. A. – 1. 1. 2007 – 0
 
 621.1
-fuss-Senkung massgeblichen Rechnungsjahr erhält, nicht übersteigen. Sie hat
-in dem Jahre zu erfolgen, in welchem die Steuerfuss-Senkung nicht oder nur
-teilweise vorgenommen wird. Anstelle einer Einzahlung in die kantonale
-Ausgleichsrückstellung ist eine Verrechnung mit der Finanzausgleichszahlung statthaft.
-§ 111)
-§ 121)
+EN: Einwohnerzahl aller Nehmergemeinden
+§ 8
+Beitragspflicht und Finanzierung
+1
+Einwohnergemeinden, deren Kantonssteuerertrag über dem Grundbetrag
+liegt, leisten von der Differenz Beiträge in Höhe der Abschöpfungsquote
+von 40 Prozent.
+§ 9
+Bezugsberechtigung und Ausgleichsleistung
+1
+Anspruch auf eine Ausgleichsleistung haben Einwohnergemeinden, deren
+Kantonssteuerertrag unter dem Grundbetrag liegt. Der Ausgleich erfolgt bis
+zur Höhe des Grundbetrags.
+2
+Die Ausgleichsleistung einer bezugsberechtigten Einwohnergemeinde reduziert sich um einen Zehntel für jeden halben Prozentpunkt, den ihr aktueller Steuerfuss unter dem durchschnittlichen Vorjahressteuerfuss aller beitragspflichtigen Einwohnergemeinden liegt.
+3
+Der Betrag, um den die Ausgleichsleistung reduziert wird, wird den Gebergemeinden im Verhältnis ihrer Finanzierungsbeiträge gutgeschrieben.
+
+4. Vollzugsbestimmungen
+§ 10
+Zuständigkeiten
+1
+Der Regierungsrat setzt die Finanzierungsbeiträge und die Ausgleichsleistungen fest.
+2
+Der Finanzdirektion obliegen der Beitragsbezug und das Auszahlungsverfahren.
+§ 11
+Zahlungstermine
+1
+Der Bezug der Finanzierungsbeiträge der ausgleichspflichtigen Einwohnergemeinden und die Auszahlung der Ausgleichsleistungen an die bezugsberechtigten Einwohnergemeinden erfolgen zu gleichen Teilen per 1. April,
+1. August und 1. Dezember des laufenden Jahres.
+
+3
+
+621.1
+5. Schlussbestimmungen
+§ 12
+Übergangsbestimmungen
+1
+Die bisherige kantonale Ausgleichsrückstellung für den Finanzausgleich
+wird auf den Zeitpunkt des Inkrafttretens dieses Gesetzes aufgelöst und ins
+freie Eigenkapital des Kantons überführt.
+2
+Eine unter bisherigem Recht entstandene Pflicht bezugsberechtigter Einwohnergemeinden zur Steuerfusssenkung oder zur Einzahlung in die kantonale Ausgleichsrückstellung entfällt ab dem Zeitpunkt des Inkrafttretens
+dieses Gesetzes.
 § 13
-Aufgehobene Erlasse
-Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über den direkten
-Finanzausgleich vom 22. Dezember 19832) aufgehoben.
-§ 14
-Inkrafttreten
-Dieses Gesetz tritt unter Vorbehalt des Referendums gemäss § 34 der
-Kantonsverfassung sofort in Kraft.
+Aufhebung bisherigen Rechts
+1
+Das Gesetz über den direkten Finanzausgleich vom 31. August 19891) ist
+aufgehoben.
 
 1)
-2)
 
 4
 
-Aufgehoben durch Änderung vom 27. Aug. 1998 (GS 26, 151)
-GS 22, 463
+GS 23, 375
+
+621.1
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+30.08.2007
+
+Inkrafttreten
+01.01.2008
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+GS Fundstelle
+GS 29, 383
+
+5
+
+621.1
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+
+6
+
+Beschluss
+30.08.2007
+
+Inkrafttreten
+01.01.2008
+
+Änderung
+Erstfassung
+
+GS Fundstelle
+GS 29, 383
