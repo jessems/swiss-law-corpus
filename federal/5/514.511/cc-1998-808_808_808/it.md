@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/808_808_808"
 title: "Ordinanza del 25 febbraio 1998 concernente il materiale bellico (Ordinanza sul materiale bellico, OMB)"
 short: "OMB"
 lang: "it"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20070501-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente il materiale bellico
 514.511
 
 (Ordinanza sul materiale bellico, OMB)
-del 25 febbraio 1998 (Stato 1° maggio 2007)
+del 25 febbraio 1998 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 vista la legge del 13 dicembre 19961 sul materiale bellico (LMB);
@@ -60,7 +60,7 @@ Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 200
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 312).
 6
-Nuovo testo giusta il n. 10 dell’all. 9 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+Nuovo testo giusta il n. 10 dell’all. 9 all’O del 1° nov. 2006 sulle dogane, in vigore dal
 1° mag. 2007 (RS 631.01).
 
 1
@@ -142,7 +142,7 @@ Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 200
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 312).
 
-Materiale bellico - O
+Materiale bellico – O
 
 514.511
 
@@ -273,7 +273,7 @@ Introdotto dall’art. 50 n. 3 dell’O del 21 set. 1998 sulle armi nel testo de
 (RS 514.541). Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal
 1° mar. 2002 (RU 2002 312).
 
-Materiale bellico - O
+Materiale bellico – O
 
 514.511
 
@@ -399,7 +399,7 @@ tazione.
 6
 
 RS 514.54
-Nuovo testo giusta il n. 10 dell’all. 9 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+Nuovo testo giusta il n. 10 dell’all. 9 all’O del 1° nov. 2006 sulle dogane, in vigore dal
 1° mag. 2007 (RS 631.01).
 RS 946.202
 Nuova denominazione giusta l’art. 21 n. 4 dell’O del 17 nov. 1999, in vigore
@@ -408,7 +408,7 @@ presente testo.
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 312).
 
-Materiale bellico - O
+Materiale bellico – O
 
 Art. 11
 
@@ -464,7 +464,7 @@ l’Ufficio federale di polizia.
 29
 30
 
-Nuovo testo giusta il n. 10 dell’all. 9 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+Nuovo testo giusta il n. 10 dell’all. 9 all’O del 1° nov. 2006 sulle dogane, in vigore dal
 1° mag. 2007 (RS 631.01).
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 312).
@@ -472,7 +472,7 @@ Abrogato dal n. I dell’O del 21 nov. 2001 (RU 2002 312).
 Introdotto dall’art. 50 n. 3 dell’O del 21 set. 1998 sulle armi nel testo del 16 mar. 2001
 (RS 514.541). Abrogato dal n. I dell’O del 21 nov. 2001 (RU 2002 312).
 [RU 1984 1195, 1997 814, 2001 509, 2003 253. RU 2005 1757 art. 17 lett. a]. Vedi ora
-l'O del 23 mar. 2005 concernente la salvaguardia della sovranità sullo spazio aereo
+l’O del 23 mar. 2005 concernente la salvaguardia della sovranità sullo spazio aereo
 (RS 748.111.1).
 
 7
@@ -536,10 +536,10 @@ Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 200
 (RU 2002 312).
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 312).
-Nuovo testo giusta il n. 10 dell’all. 9 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+Nuovo testo giusta il n. 10 dell’all. 9 all’O del 1° nov. 2006 sulle dogane, in vigore dal
 1° mag. 2007 (RS 631.01).
 
-Materiale bellico - O
+Materiale bellico – O
 
 514.511
 
@@ -686,7 +686,7 @@ Introdotta dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 312).
 
-Materiale bellico - O
+Materiale bellico – O
 
 514.511
 
@@ -776,13 +776,8 @@ Art. 25
 Disposizioni transitorie
 
 1 e 2 ...45
-3 Un’autorizzazione di principio per la mediazione all’estero di materiale bellico
+3 ...46
 
-soggetto anche alla legislazione sulle armi rimane in vigore fino a quando il titolare
-di quest’ultima presenta una patente per il commercio di armi che sostituisce d’ora
-in poi la prima, sempreché il titolare dell’autorizzazione di principio provi i suoi
-sforzi per ottenere una simile patente; l’autorizzazione di principio conserva tuttavia
-la sua validità per al massimo un anno dall’entrata in vigore della presente disposizione.46
 Art. 26
 
 Entrata in vigore
@@ -798,11 +793,13 @@ La presente ordinanza entra in vigore il 1° aprile 1998.
 [RU 1973 120 256, 1978 199, 1980 536 art. 91, 1987 791, 1992 2497, 1996 1035 n. II,
 1997 17 art. 38 n. 2]
 Abrogati dal n. I dell’O del 21 nov. 2001 (RU 2002 312).
-Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
+Introdotto dal n. I dell’O del 21 nov. 2001 (RU 2002 312). Abrogato dal n. IV 14 dell’O
+del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal
+1° gen. 2008 (RU 2007 4477).
 
 514.511
 
-Materiale bellico - O
+Materiale bellico – O
 
 Allegato 147
 (art. 2)
@@ -982,7 +979,7 @@ segnalazione.
 
 514.511
 
-Materiale bellico - O
+Materiale bellico – O
 
 Voce
 
@@ -1112,7 +1109,7 @@ Non sono sottoposti a autorizzazione i gas lacrimogeni o altri agenti antisommos
 
 514.511
 
-Materiale bellico - O
+Materiale bellico – O
 
 Voce
 
@@ -1236,7 +1233,7 @@ tecniche o dispositivi connessi appositamente progettati o modificati a fini mil
 
 514.511
 
-Materiale bellico - O
+Materiale bellico – O
 
 Voce
 
@@ -1367,7 +1364,7 @@ KM 2, KM 3, KM 4, KM 6, KM 9, KM 10, Km 12 o KM 19
 
 514.511
 
-Materiale bellico - O
+Materiale bellico – O
 
 Voce
 
@@ -1519,7 +1516,7 @@ KM 22
 (Non contiene nessun KM; figura solo per mantenere il parallelismo
 con la numerazione della ML)
 
-Materiale bellico - O
+Materiale bellico – O
 
 514.511
 Allegato 248
