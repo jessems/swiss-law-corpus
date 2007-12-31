@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "923.721"
 title: "Ausführungsbestimmungen über die Fischerei im Zürichsee und Obersee"
 lang: "de"
-version: "1995-01-01"
-source: "https://zh.odat.ch/cc/923.721-009.html"
+version: "2008-01-01"
+source: "https://zh.odat.ch/cc/923.721-060.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21915"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -12,7 +12,7 @@ license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 
 Ausführungsbestimmungen über die Fischerei im Zürichsee und Obersee
 
-(vom 5. November 1994)[^1]
+(vom 13. Juli 2007)[^1]
 
 Die Fischereikommission für den Zürichsee, Linthkanal und Walensee,
 
@@ -20,367 +20,302 @@ gestützt auf die Übereinkunft zwischen den Kantonen Zürich, Schwyz, Glarus un
 
 beschliesst:
 
-# I. Allgemeine Bestimmungen
+# A. Allgemeine Bestimmungen
 
 ###### § 1 Geltungsbereich
 
-Diese Ausführungsbestimmungen regeln die Fischerei im Zürichsee und Obersee.
+<sup>1</sup> Diese Ausführungsbestimmungen gelten für die Fischerei im Zürichsee und Obersee.
 
-Für die privaten Fischereirechte (vgl. Anhang I) gelten die Abschnitte über
+<sup>2</sup> Mit Ausnahme der §§ 11, 13 und 14 gelten diese Bestimmungen auch für die privaten Fischereirechte Frauenwinkel und Wurmsbach (Anhang I).
 
-- a) Fanggeräte und Fangzeiten (ausgenommen die Netzzahlen und die Anzahl Sportfischergeräte)
-- b) Schutzbestimmungen
-- c) Ausübung der Fischerei (ausgenommem §§ 25–30)
+###### § 2 Fischereiausübung
 
-## 1. Für Berufsfischer
+<sup>1</sup> Fische dürfen nur mit Netzen, Garnen, Reusen und Angelgerät gefangen werden. Krebse dürfen nur mit besonderer Bewilligung der Kantone gefangen werden.
 
-###### § 2 Allgemein
+<sup>2</sup> Angelgeräte sind dauernd zu beaufsichtigen.
 
-Die Berufsfischerei darf mit folgenden von der Fischereiaufsicht plombierten Fanggeräten ausgeübt werden:
+<sup>3</sup> Mit Angelgeräten dürfen Fische nur in der Mundregion gefangen werden.
 
-- Grundnetze (§§ 3 und 4)
-- Schwebnetze in Schweb- und Ankersätzen (§§ 5–7)
-- Zuggarn (§ 9)
+###### § 3 Fischeinsatz
 
-###### § 3 Grundnetze – a) allgemein
+Der Fischeinsatz ist der Fischereikommission und den Kantonen vorbehalten.
 
-Es dürfen Grundnetze mit folgenden Massen wie folgt ver
+# B. Schutzbestimmungen
 
-| wendet werden: |  |
+###### § 4 Schonzeiten
+
+Es gelten folgende Schonzeiten:
+
+- Forellen
+
+  -
+
+- Seesaibling
+
+  -
+
+- Äsche
+
+  -
+
+- Felchen (alle Rassen)
+
+  -
+
+- Hecht
+
+  -
+
+###### § 5 Fangmindestmasse
+
+Die gefangenen Fische müssen von der Kopfspitze bis zum Ende der Schwanzflosse folgende Mindestlängen aufweisen:
+
+| – Forellen | 40 cm |
 |---|---|
-| – Maximallänge: | 90 m |
-| – Maximalhöhe: | 2,50 m |
-
-## Grundnetzfischerei (§ 3)
-
-| Zeiten | Maschenweite mm | Maximale Netzzahl pro Fischer | Maximale Setztiefe (Seegrund) m | Verbotene Setzzeit |
-|---|---|---|---|---|
-| 1. 1.–31. 3. | mind. 30 mind. 32 | 15 15 | – | – |
-| 1. 4.–15. 5. | mind. 35 | 15 |  | – |
-| 16. 5.–31. 8. | mind. 28 zusätzlich mind. 32 | 15 15 | 20 – | werktags: 10.00–16.00 Uhr Sa 10.00–So 16.00 Uhr |
-| 1. 9.–19. 11. | mind. 28 zusätzlich mind. 32 | 15 15 | 20 – | Sa 10.00–So 16.00 |
-| 20. 11.– 31. 12. | – | – | – | Nur mit Spezialbewilligung |
-
-In Gebieten, in denen mehr als 20% Felchen (Tagesfang) gefangen werden, dürfen keine Grundnetze mit einer Maschenweite von weniger als 35 mm gesetzt werden.
-
-###### § 4 b) Treibnetze
-
-Für den Treibnetzsatz dürfen vom 16. 5.–19. 11. und mit Spezialbewilligung bis 31. 12. höchstens vier Einzelnetze mit folgenden Massen verwendet werden:
-
-| – Maximallänge | 90 m |
-|---|---|
-| – Maximalhöhe | 2,50 m |
-| – Mindestmaschenweite | 32 mm |
-
-Unmittelbar nach Setzen des Treibnetzes sind die Fische gegen das Netz zu treiben; hierauf ist das Netz zu heben.
-
-###### § 5 Schwebnetze – a) allgemein
-
-Insgesamt darf folgende Anzahl von Schwebnetzen verwendet werden:
-
-- Zürcher Berechtigte: 11
-- Schwyzer Berechtigte: 7 wovon max. 2 Netzsätze im Zürichsee (nur verankert)
-- St. Galler Berechtigte: 7 im Obersee Schwebnetze dürfen nur in einer Seetiefe gesetzt werden, die mind. 5 m mehr beträgt als die Höhe der verwendeten Netze.
-
-###### § 6 b) Schwebnetzsatz
-
-Für den Schwebsatz dürfen in höchstens zwei Teilsätzen frei-treibende Schwebnetze mit folgenden Massen wie folgt verwendet werden:
-
-- Maximallänge 90 m
-- Maximalhöhe 10 m
-
-###### § 7 c) Ankersatz
-
-Für den Ankersatz dürfen in höchstens zwei Teilsätzen je höchstens fünf Schwebnetze mit folgenden Massen wie folgt verwendet werden:
-
-- Maximallänge 90 m
-
-## Schwebnetzfischerei (§§ 5 und 6)
-
-| Zeiten | Mindestmaschenweite mm | Höchst-maschen-weite mm | Verbotene Setzzeit |
-|---|---|---|---|
-| 1. 1.–15. 5. | 45 | – | – |
-| 16. 5.–31. 8. | 45 | – | Sa 10.00 bis So 16.00 Uhr |
-| 1. 9.–19. 11. | 45 | 50 | Sa 10.00 bis So 16.00 Uhr |
-| 20. 11.–31. 12. | 45 | 50 | Nur mit Spezialbewilligung |
-
-## Ankersatzfischerei (§ 7)
-
-| Zeiten | Maschenweite maximale oder Netzhöhe 10 m | Maschenweite bei minimaler Setztiefe (Oberähre) von 8 m, maximale Netzhöhe 8 m mm (höchstens 5 Netzteile) | Verbotene Setzzeit |
-|---|---|---|---|
-| 1. 1.-15. 5. | mind. 45 | 40–44 | – |
-| 16. 5.-31. 8. | mind. 40 | 40–44 | Sa 10.00-So 16.00 Uhr |
-| 1. 9.-19. 11. | 45–50 | 40–44 | Sa 10.00-So 16.00 Uhr |
-| 20. 11.– 31. 12. | – | – | Nur mit Spezialbewilligung |
-
-###### § 8 d) Albeli-Schwebsatz
-
-Zwei der Schwebnetze des Ankersatze (§ 7) mit Maschenweite von 40–44 mm dürfen vom 1. 1. bis 31. 8. im tiefen Teil des Zürichsees in einem Schwebsatz verwendet werden, sofern der ganze Satz in einer Tiefe von 8 m (gemessen an der Oberähre) ausgelegt ist.
-
-Als tiefer Seeteil gilt der Teil innerhalb der Grenzen des Stegs der Zürcher Schiffahrtsgesellschaft Uetikon – Hafenanlage Rietliau und Seewasserpumpwerk Tiefenbrunnen – Stadtgrenze Zürich-Kilchberg.
-
-###### § 9 Zuggarn
-
-Die Kantone können die Verwendung von Zuggarnen unter den von der Fischereikommission festzulegenden Bedingungen bewilligen.
-
-## 2. Für den Sportfischer
-
-###### § 10
-
-Die Sportfischerei darf ausgeübt werden
-
-- als Freiangelfischerei gemäss § 6 der Übereinkunft
-- als Angelfischerei vom Ufer aus
-- als Fischerei vom stehenden Boot aus
-- als Schleppangelfischerei
-- als Köderfisch- und Futterfischfang
-
-###### § 11 Angelfischerei vom Ufer aus
-
-Für die Angelfischerei vom Ufer aus dürfen verwendet werden:
-
-- eine Angelrute mit bis zu zehn einfachen Angeln ohne Köderfisch oder
-- eine Angelrute mit einem Köderfisch oder einem Spinner oder Löffel mit ausschliesslich einer Dreiangel. Die Verwendung einer mehrhakigen Angel mit Widerhaken ist verboten. Die Hegenenfischerei vom Ufer aus ist verboten.
-
-###### § 12 Fischerei vom stehenden Boot aus
-
-Für die Fischerei vom stehenden Boot aus dürfen nebeneinander verwendet werden:
-
-- höchstens drei Angelruten mit je einer Anbissstelle mit lebenden oder toten Ködern. Nur eine Angelrute darf für die Spinn- oder Löffelfischerei verwendet werden;
-- die Hegene, bestehend aus einer Leitschnur (mit oder ohne Rute) mit bis zu fünf Seitenschnüren mit je einer einfachen mit Schlüchli, Insekten oder Insektenlarven beköderten Angel. Die Verwendung von mehrhakigen Angeln mit Widerhaken ist verboten. Das Werfen mit der Hegene ist verboten.
-
-###### § 13 Schleppangelfischerei – a) Gerätschaften
-
-Für die Schleppangelfischerei dürfen verwendet werden:
-
-- die Schleike mit zwei Rollen oder Angelruten bzw. mit bis zu zwei seitlichen Hauptschnüren, für die gelten:
-- Maximallänge je 40 m;
-- Anbissstellen insgesamt höchstens 5;
-- die Schlüchlifischerei mit einer einzigen einfachen Angel mit künstlichem oder natürlichem Wurm;
-- die Tiefseeschleike mit einer Leitschnur mit höchstens fünf Anbissstellen. Der Fischereiberechtigte kann die Geräte bis höchstens fünf Anbissstellen kombinieren. Die Verwendung lebender Köderfische ist verboten. Die Verwendung von mehrhakigen Angeln mit Widerhaken ist verboten.
-
-###### § 14 b) Beschränkung der Seehunde
-
-Die Verwendung von Seehunden ist vom 1. 4. bis 31. 10. im Seegebiet unterhalb einer Linie vom Schiffsteg Zürichhorn bis zur Schiffswerft Wollishofen verboten.
-
-###### § 15 c) Zeitliche Beschränkung
-
-Die zeitliche Beschränkung im Zusammenhang mit den örtlichen Gegebenheiten für die Tiefseeschleike und für die Schlüchlifischerei ergibt sich aus Anhang II.
-
-Die Schleike ist vom kalendarischen Sonnenaufgang bis zum kalendarischen Sonnenuntergang zugelassen. Sie ist vom 15. 10. bis 25. 12. verboten.
-
-###### § 16 Köderfisch- und Futterfischfang
-
-Es dürfen verwendet werden:
-
-- eine Köderflasche
-- ein Senknetz mit einer Netzfläche von höchstens 1 m <sup>2</sup>.
-
-###### § 17 Jugendfischerei
-
-Die Kantone regeln die Jugendfischerei im Rahmen der §§ 11, 12 und 16.
-
-## 3. Allgemeines
-
-###### § 18 Einschränkungen
-
-Fische dürfen nur mit Netzen, Garnen, Reusen und Angelgeräten gefangen werden.
-
-Es ist untersagt,
-
-- a) für den Fischfang betäubende, explodierende oder sonstwie schädliche Stoffe sowie den elekrischen Strom zu verwenden;
-- b) für den Fischfang Waffen, Harpunen, Fischgabeln, Schlingen, der Tauchfischerei dienende Geräte oder chemische und akustische Lockmittel zu gebrauchen;
-- c) den Durchzug der Fische durch Anbringen von Gittern oder auf andere Weise zu erschweren oder zu verhindern;
-- d) für den Fischfang die Abflussverhältnisse von Gewässern zu verändern. Des weiteren ist untersagt,
-- a) den Fisch mit einem Angelgerät absichtlich an einem anderen Körperteil als dem Maul zu fischen;
-- b) mit der Hand zu fischen. Die Kantone sind ermächtigt, unter Vorbehalt der Genehmigung durch die Fischereikommission, die Verwendung weiterer Fanggeräte und -methoden zu verbieten. In den in diesen Ausführungsbestimmungen vorgesehenen Fällen können die Kantone Geräte und Fangmethoden in Abweichung von den Abs. 1 und 2 anwenden oder unter ihrer Aufsicht zulassen.
-
-###### § 19 Feumer
-
-Alle Fischereiberechtigten sind befugt, einen Feumer als Hilfsgerät zu verwenden.
-
-Verbot der Nachtfischerei
-
-###### § 20
-
-Die Sportfischerei sowie das Heben und Setzen der Netze sind verboten:
-
-- während der Sommerzeit von 23.00–04.00 Uhr
-- während der übrigen Zeit von 20.00–05.00 Uhr Besondere Bestimmungen wegen ausserordentlicher Verhältnisse bleiben vorbehalten.
-
-###### § 21 Schlechte Witterung
-
-Netze, die wegen ungünstiger Witterung während der ordentlichen Fangzeit nicht gehoben werden können, sind baldmöglichst einzuholen. Der zuständige Fischereiaufseher ist unverzüglich zu benachrichtigen.
-
-# II. Schutzbestimmungen
-
-*Schonzeiten*
-
-| § 22. Es gelten folgende Schonzeiten: |  |
-|---|---|
-| – Forellen | 1. 10.–25. 12. |
-| – Rötel (Seesaibling) | 1. 11.–31. 12. |
-| – Äsche | 1. 1.–30. 4. |
-| – Felchen (einschl. Albeli) | 20. 11.–31. 12. |
-| – Hecht | 1. 3.–30. 4. |
-
-###### § 23 Mindestmasse
-
-Die gefangenen Fische müssen von der Kopfspitze bis zum Ende der natürlich ausgebreiteten Schwanzflosse folgende Mindestlänge aufweisen:
-
-| – Forellen | 35 cm |
-|---|---|
-| – Rötel | 25 cm |
+| – Seesaibling | 25 cm |
 | –Äsche | 32 cm |
-| – Felchen (einschl. Albeli) | 28 cm |
+| – Felchen (alle Rassen) | 25 cm |
 | –Hecht | 45 cm |
-| – Egli (Flussbarsch) | 18 cm |
-| –Aal | 50 cm |
 
-###### § 24 Zurückversetzen geschonter Fische ins Wasser
+###### § 6 Schon- und Sperrgebiete
 
-Fische, die während ihrer Schonzeit gefangen werden oder die das festgesetzte Fangmindestmass nicht erreichen, sind sofort und mit aller Sorgfalt ins Gewässer zurückzuversetzen.
+Die Schon- und Sperrgebiete sind aus Anhang II ersichtlich.
 
-Mit Netzen gefangene Fische, die tot oder nicht mehr lebensfähig sind, dürfen nicht zurückversetzt werden.
+###### § 7 Sonderfänge
 
-###### § 25 Schon- und Sperrgebiete
+Die Fischereikommission und die Kantone können für Laichfischfänge, Bestandesregulierungen oder Forschungszwecke von den Schutzbestimmungen abweichen sowie unter ihrer Aufsicht besondere Fanggeräte zulassen. Laichfischfänge werden durch das Sekretariat im Auftrag der Fischereikommission angeordnet. Laichfischfänge dürfen nur mit von der Fischereiaufsicht plombierten Geräten durchgeführt werden.
 
-Die Umgrenzung der Schon- und Sperrgebiete ergibt sich aus dem Anhang
+###### § 8 Köderfischverwendung
 
-- III. Im Einvernehmen mit der Fischereikommission können die Kantone weitere Schon- und Sperrgebiete festlegen.
+<sup>1</sup> Die Verwendung lebender Köderfische ist verboten.
 
-# III. Ausübung der Fischerei (Rechte und Pflichten der Berechtigten)
+<sup>2</sup> Als Köderfische dürfen nur Arten verwendet werden, die in § 5 nicht genannt sind und die aus dem Zürichsee und Obersee stammen.
 
-###### § 26 Berechtigung-zur Fischerei
+###### § 9 Köderfischfang
 
-Die Kantone erteilen die Berechtigung zur Ausübung der Fischerei für ihr Kantonsgebiet und bestimmen die Voraussetzungen dafür.
+<sup>1</sup> Die Verwendung von Köderfischreuse oder Köderfischflasche sowie einem Senknetz mit einer maximalen Netzfläche von 1 m² ist nur Patentinhabern erlaubt.
 
-###### § 27 a) Beschränkung der Berufsfischer Berufsfischerei
+<sup>2</sup> Köderfische dürfen nur für den Eigenbedarf gefangen werden.
 
-Die Kantone können höchstens folgende Anzahl Berufsfischer zulassen:
+# C. Angelfischerei
 
-| –Zürich | 12 |
-|---|---|
-| –Schwyz | 8 |
-| – St. Gallen | 4 |
+###### § 10 Freiangelfischerei
 
-Das Sekretariat der Fischereikommission wird über die abgegebenen Berechtigungen in Kenntnis gesetzt.
+Vom Ufer aus darf ohne Patent mit einer Angelrute oder einer Schnur mit einem einzigen Köder mit einfachem Haken gefischt werden. Erlaubt sind natürliche Köder, Lebensmittel sowie künstliche Fliegen. Ausgenommen sind Köderfische. Fliegen dürfen maximal Hakengrösse 8 aufweisen.
 
-###### § 28 b) Gehilfe
+###### § 11 Patente
 
-Die Kantone können Gehilfen des Berufsfischers die Berechtigung zur Mithilfe bei der Fischerei erteilen.
+<sup>1</sup> Die Kantone geben folgende Patente ab:
 
-Der Gehilfe darf die Fischerei nur in Begleitung des Berufsfischers ausüben. Zusätzliche Boote und Geräte sind nicht erlaubt.
+- a. Ufer- und Bootspatente für ihr Kantonsgebiet.
+- b. Jahres-Zusatzpatent «Zürichsee+». Dieses Patent berechtigt zur Fischerei im Zürichsee und Obersee (ohne private Fischereirechte). Die Kantone legen die Ausgabemodalitäten und den Preis in gegenseitiger Absprache fest.
+- c. Gast-Jahrespatent. Dieses Zusatzpatent berechtigt den Bootsfischer dazu, einen Gast unter seiner Aufsicht ohne zusätzliches Gerät bei gleich bleibenden Tagesfanglimiten mitfischen zu lassen.
 
-###### § 29 c) Stellvertretung
+<sup>2</sup> Personen vom vollendeten 10. bis zum vollendeten 16. Altersjahr erhalten Patente aller Kategorien zu einem reduzierten Preis. Bis zum vollendeten 14. Altersjahr dürfen sie vom Boot aus nur in Begleitung eines erwachsenen Patentinhabers fischen.
 
-Die Kantone können bei längerer Arbeitsunfähigkeit des Berufsfischers die Stellvertretung bewilligen.
+###### § 12 Fanggeräte und Hilfsmittel
 
-Bei unvorhergesehener Arbeitsunfähigkeit oder dringender Abwesenheit kann der zuständige Fischereiaufseher dem Gehilfen oder einem anderen Berufsfischer das Einholen der Geräte gestatten.
+Für die patentpflichtige Fischerei sind folgende Fanggeräte und Hilfsmittel erlaubt:
 
-###### § 30 a) Berechtigungen Sportfischerei
+- a. ein Köder pro Schnur/Zügel (Ausnahme: Hegene),
+- b. höchstens drei Einzel- oder Mehrfachhaken pro Köder,
+- c. Mehrfachhaken (Zwillinge und Drillinge) ohne Widerhaken,
+- d. die Hegene mit höchstens fünf Ködern mit Einfachhaken,
+- e. Feumer (Kescher),
+- f. Fischortungsgeräte,
+- g. Fanggeräte für den Köderfischfang gemäss § 9.
 
-Die Kantone können die Mithilfe einer Person, die nicht von der Fischereiberechtigung ausgeschlossen ist, in Anwesenheit und unter Verantwortung des Berechtigten gestatten. Die Verwendung zusätzlicher Geräte ist ausgeschlossen.
+###### § 13 Beschränkung der Fanggeräte
 
-###### § 31 b) Fangzahlbeschränkung
+Für die patentpflichtige Fischerei dürfen verwendet werden (pro Fischereiberechtigten):
 
-Sportfischer dürfen pro Tag höchstens folgende Anzahl Fische fangen:
+- a. Für die Uferfischerei: Zwei Ruten oder Schnüre (keine zusätzliche Freiangel).
+- b. Vom stehenden Boot: Drei Ruten oder Schnüre.
+- c. Bei der Schleppangelfischerei: Acht Köder. Der Abstand von seitlichen Auslegern (Seehunde u. Ä.) zum Boot darf höchstens 40 m betragen; seitliche Ausleger dürfen vom kalendarischen Sonnenaufgang bis Sonnenuntergang eingesetzt werden. Die Verwendung von seitlichen Auslegern ist im Seegebiet unterhalb der Linie vom Schiffsteg Zürichhorn bis zur Schiffswerft Wollishofen nur vom 1. November bis 31. März erlaubt. Die Verwendung von Tiefseeschleike, Downrigger, Unterwasserseehund und in der Wirkung vergleichbaren Geräten ist gemäss Tabelle in Anhang III geregelt.
+
+###### § 14 Fangzahlbeschränkung
+
+Angelfischer dürfen pro Tag höchstens folgende Anzahl Fische fangen:
 
 | –Forellen | 4 Stück |
 |---|---|
-| – Felchen (einschl. Albeli) | 10 Stück |
-| – Seesaibling (Rötel) | 10 Stück |
-| –Hecht | 4 Stück |
+| – Felchen (alle Arten) | 10 Stück |
+| – Seesaibling | 10 Stück |
+| –Hecht | 5 Stück |
 | – Egli | 50 Stück |
 
-Lebend oder tot mitgeführte Fische werden auf die Fangzahl angerechnet.
+###### § 15 Behandlung gefangener Fische
 
-###### § 32 e) Verbot der Egli- und Felchenfischerei
+Untermassige Fische oder solche, die während ihrer Schonzeit gefangen werden, sind sofort sorgfältig und mit nassen Händen ins Gewässer zurückzusetzen.
 
-In der Zeit vom 1. 4.–15. 5. dürfen die Sportfischer keine Egli, in der Zeit vom 20. 11.–31. 12. keine Felchen fangen.
+###### § 16 Fischereizeiten
 
-###### § 33 Ausweispflicht
+Die Angelfischerei ist erlaubt:
 
-Die Fischer sind verpflichtet, die Berechtigung beim Fischen auf sich zu tragen und sich gegenüber den Aufsichtsorganen und Grundeigentümern auszuweisen.
+- während der Sommerzeit von 04.00 bis 23.00 Uhr,
+- während der Winterzeit von 05.00 bis 22.00 Uhr.
 
-Die Kantone können ergänzende Ausweispflichten vorsehen.
+###### § 17 Ausweispflicht
 
-###### § 34 Statistikpflicht
+Die Fischereiberechtigung sowie ein persönlicher Ausweis sind beim Fischen stets mitzuführen und den Aufsichtsorganen auf Verlangen vorzuweisen.
 
-Die Fischer sind verpflichtet, nach Weisung der Kantone eine Fangstatistik zu führen.
+###### § 18 Fangstatistik
 
-###### § 35 Gegenseitige Rücksichtnahme
+Die Fischer führen gemäss Weisung der Kantone eine Fangstatistik.
 
-Das Berufsfischergerät hat das Platzvorrecht vor dem Sportfischergerät.
+###### § 19 Rücksichtnahme
 
-Berufsfischergeräte dürfen nur von den Berechtigten (Eigentümer, Gehilfen, Fischereiaufsichtsorganen) berührt werden.
+Angelfischer haben von ausgelegten Berufsfischer-Netzen einen Abstand von 50 Metern einzuhalten. Der Berufsfischer hat das Platzvorrecht vor dem Angelfischer.
 
-###### § 36 Geschonte Fische
+# D. Berufsfischerei
 
-Die Berufsfischer können verpflichtet werden, gefangene geschonte Fische zu melden oder zur Verfügung zu halten.
+###### § 20 Sachkundenachweis
 
-###### § 37 Netzleerung
+Bewerber für eine Bewilligung zur Netzfischerei müssen einen Sachkundenachweis erbringen. Die Fischereikommission legt die Anforderungen fest.
 
-Netze sind vom 1. 5.–31. 10. täglich, in der übrigen Zeit mindestens alle zwei Tage zu leeren.
+###### § 21 Zahl der Bewilligungen
 
-###### § 38 Köderfische – a) Fang
+<sup>1</sup> Die Kantone erteilen höchstens folgende Berufsfischerei-Bewilligungen:
 
-Ohne besondere Bewilligung dürfen nur Köderfische für den Eigenbedarf gefangen werden.
+- Zürich: 12
+- Schwyz: 8
+- St. Gallen: 4
 
-Die Kantone können den Fang von Köderfischen über den Eigenbedarf hinaus besonders bewilligen.
+<sup>2</sup> Die erteilten Bewilligungen werden der Fischereikommission mitgeteilt.
 
-###### § 39 b) Verwendung
+###### § 22 Fangstatistik
 
-Als Köderfische dürfen nur Fische verwendet werden, für die keine Schutzbestimmungen gelten und die aus dem Zürichsee und Obersee stammen.
+Die Berufsfischer führen gemäss Weisung der Kantone eine tägliche Fangstatistik. Die Formulare sind jeden Monat an den zuständigen Fischereiaufseher abzuliefern.
 
-Lebende Köderfische dürfen nur an der Mundregion befestigt werden.
+###### § 23 Gehilfen, Stellvertretung
 
-###### § 40 Bauchen
+<sup>1</sup> Die Kantone können Gehilfen des Berufsfischers die Berechtigung zur Mithilfe bei der Fischerei erteilen. Der Gehilfe darf die Fischerei nur in Begleitung des Berufsfischers ausüben. Für Auszubildende können die Kantone Ausnahmen von dieser Regelung gewähren.
 
-Markierungsbojen und Schwimmer haben Mindestdimensionen von 12x16x5 cm aufzuweisen.
+<sup>2</sup> Der zuständige Fischereiaufseher kann auf Gesuch hin nach Rücksprache mit dem Sekretariat der Fischereikommission in begründeten Fällen eine zeitlich befristete Stellvertretung bewilligen oder bei unvorhergesehener Abwesenheit des Berufsfischers dessen Gehilfen oder einem anderen Berufsfischer das Einholen der Geräte gestatten.
 
-Die Berufsfischer haben alle Netzmarkierungen mit ihren Initialen zu versehen.
+###### § 24 Fischereizeiten
 
-###### § 41 Überwachung der Geräte
+<sup>1</sup> Das Heben und Setzen der Reusen und Netze ist vorbehältlich besonderer Einschränkungen erlaubt:
 
-Die Sportfischer haben ihre Angelgeräte dauernd zu beaufsichtigen.
+- während der Sommerzeit von 03.00 bis 23.00 Uhr,
+- während der Winterzeit von 05.00 bis 22.00 Uhr.
 
-# IV. Bewirtschaftung
+<sup>2</sup> Geräte, die infolge ungünstiger Witterung nicht während der zugelassenen Zeit gehoben werden können, sind so bald als möglich zu heben. Der zuständige Fischereiaufseher ist unverzüglich darüber zu informieren.
 
-###### § 42 Besondere Bewirt-schaftungs-massnahmen
+<sup>3</sup> Netze sind vom 1. Mai bis 31. Oktober täglich, in der übrigen Zeit mindestens alle zwei Tage zu leeren.
 
-Die Organe der Fischereikommission sowie nach Absprache mit der Fischereikommission die Kantone können für besondere Zwecke besondere Fang- und Erhebungsgeräte einsetzen und von den Schutzbestimmungen abweichen.
+###### § 25 Zugelassene Fanggeräte
 
-Der Fang von markierten Fischen ist unter Angabe von Länge, Geschlecht, Fangart und Fangzeit der kantonalen Fischereiverwaltung oder der Fischereiaufsicht zu melden. Die Marke ist der Meldung beizulegen.
+<sup>1</sup> Die Berufsfischerei darf folgende von der Fischereiaufsicht plombierte Fanggeräte verwenden:
 
-###### § 43 Laichfischfang
+- a. Grundnetze, höchstens 2,5 m hoch und 90 m lang,
+- b. Schwebnetze, höchstens 10 m hoch und 90 m lang,
+- c. Treibnetze, höchstens 2,5 m hoch und 90 m lang, Maschenweite mindestens 32 mm,
+- d. Zuggarn, unter von der Fischereikommission festzulegenden Bedingungen.
 
-Im Auftrag der Fischereikommission bewilligt das Sekretariat den Laichfischfang oder ordnet ihn an.
+<sup>2</sup> Andere Geräte (außer dem Feumer, Fischortungsgerät, GPS und Radar) dürfen nur mit besonderer Bewilligung der Fischereikommission verwendet werden.
 
-Der Laichfischfang darf nur mit plombierten Geräten durchgeführt werden.
+<sup>3</sup> Weitere Bestimmungen zum Einsatz der Geräte werden durch die Sachbearbeiter der Konkordatskantone besonders geregelt.
 
-###### § 44 Beizug der Berufsfischer
+<sup>4</sup> Berufsfischergeräte dürfen nur durch Berechtigte ausgelegt und gehoben werden.
 
-Die Berufsfischer können zur Mithilfe in Bewirtschaftungs-massnahmen verpflichtet werden.
+###### § 26 Netz- und Reusenmarkierungen
 
-###### § 45 Einsatz von Fischen
+Die Gerätschaften sind gemäss Vorgaben in Anhang IV deutlich zu markieren.
 
-Der Einsatz von Fischen bleibt der Fischereikommission und den Kantonen vorbehalten.
+###### § 27 Behandlung geschonter Fische
 
-# V. Schlussbestimmungen
+Mit Netzen gefangene Fische, die nicht mehr lebensfähig sind, sind anzulanden und zu töten.
 
-###### § 46 Inkraftsetzung
+###### § 28 Beizug der Berufsfischer
 
-Diese Ausführungsbestimmungen treten nach Genehmigung durch das Eidgenössische Departement des Innern[^3] auf 1. Januar 1995 in Kraft.
+Die Berufsfischer können zur Mithilfe bei Bewirtschaftungsmassnahmen verpflichtet werden.
 
-###### § 47 Aufhebung
+# E. Schlussbestimmungen
 
-Mit Inkrafttreten dieser Ausführungsbestimmungen werden die Ausführungsbestimmungen über die Ausübung der Fischerei im Zürichsee und Obersee vom 14. Dezember 1989 samt den darauf beruhenden Beschlüssen aufgehoben.
+###### § 29 Inkraftsetzung
 
-###### § 48 Veröffentlichung
+Diese Ausführungsbestimmungen treten nach Genehmigung durch das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation UVEK[^3] auf den 1. Januar 2008 in Kraft.
 
-Die Ausführungsbestimmungen sind in den Gesetzessammlungen der Kantone Zürich, Schwyz und St. Gallen zu veröffentlichen.
+###### § 30 Aufhebung
 
-[^1]: OS 53, 7.
-[^2]: 973.72.
-[^3]: Genehmigt vom Eidgenössischen Departement des Innern am 12. Dezember 1994.
+Mit Inkrafttreten dieser Ausführungsbestimmungen werden die Ausführungsbestimmungen über die Fischerei im Zürichsee und Obersee vom 5. November 1994 aufgehoben.
+
+###### § 31 Veröffentlichung
+
+Die Ausführungsbestimmungen werden in den Gesetzessammlungen der Kantone Zürich, Schwyz und St. Gallen veröffentlicht.
+
+# Anhang II
+
+Kantonsgrenzen, Sonderrechte und Schon-
+
+Gebiete im Zürichsee und Obersee
+
+# Anhang I
+
+| 1. 1.–30. 4. 1. 5.–30. 9. 1. 10.–19. 11. 20. 11.–31. 12. | Sonnenaufgang bis Sonnenuntergang erlaubt erlaubt erlaubt erlaubt Tiefer Seeteil\*, ausserhalb der 300-m-Uferzone: | Sonnenaufgang bis Sonnenuntergang erlaubt erlaubt erlaubt erlaubt Netzsperrgebiet Stadt Zürich: | 9.00–16.00 Uhr; vom 20. 11. bis 31. 12.: 9.00–14.00 Uhr – erlaubt – erlaubt Übriges Seegebiet, Montag bis Freitag: | Samstag: 9.00 Uhr bis Sonnenuntergang; Sonntag: Sonnenaufgang bis 16.00 Uhr; vom 1. 10. bis 31. 12.: bis 14.00 Uhr – erlaubt erlaubt erlaubt Übriges Seegebiet, Samstag und Sonntag: | -\* Als tiefer Seeteil gilt der Seeteil zwischen der Linie Steg der ZSG Uetikon–Hafenanlage Rietliau und der Linie Seewasserpump werk Tiefenbrunnen–Stadtgrenze Zürich/Kilchberg. |
+|---|---|---|---|---|---|
+
+Zeitliche Zulassung von Tiefseeschleike, Downrigger, Unterwasserseehund und Schlüchli
+
+# Anhang III
+
+Die Grundnetz-Sätze sind an den Enden mit einem leichten, rot-weissen Kunststoff-
+
+Schwimmkörper mit einem Volumen von mindestens 5 l zu signalisieren. Netzenden, welche näher
+
+als 50 m am Ufer liegen, müssen nicht markiert werden. Die rot-weisse Farbaufteilung der
+
+Schwimmkörper ist horizontal oder vertikal anzubringen. Die Schwimmkörper sind mit den
+
+Initialen des Berufsfischers zu versehen.
+
+*50 m*
+
+Ufer
+
+Mindestens 5-l Schwimmkörper,
+
+rot-weiss horizontal/vertikal
+
+Mindestens 5-l Schwimmkörper,
+
+rotweiss horizontal/vertikal
+
+# A ) Grundnetz-Markierungen
+
+# Anhang IV
+
+Mittelmarkierung
+
+Bei mehr als 5 zusammengehängten
+
+Netzen: ein mindestens 5-l
+
+Schwimmkörper, rot-weiss diagonal,
+
+in der Mitte des Satzes
+
+Mindestens 5-l Schwimmkörper,
+
+rot-weiss diagonal
+
+Mindestens 5-l Schwimmkörper, rot-
+
+weiss diagonal
+
+Schwebnetz-Sätze sind an den Enden mit einem leichten, rot-weissen Kunststoff-Schwimmkörper
+
+mit einem Volumen von mindestens 5 l zu markieren. Bei mehr als 5 zusammengehängten Netzen
+
+ist der Satz in der Mitte mit einem rot-weissen mindestens 5 l grossen Schwimmkörper zu
+
+markieren. Die rot-weisse Aufteilung ist diagonal über den Schwimmkörper anzubringen. Die
+
+Schwimmkörper sind mit den Initialen des Berufsfischers zu versehen.
+
+# B) Schwebnetz-Markierungen
+
+[^1]: OS 63, 31.
+[^2]: LS 923.72.
+[^3]: Die §§ 2–17, 21, 24, 25 und 27–29 sind am 18. Dezember 2007 vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation UVEK genehmigt worden. B) Netzsperrgebiet und Schongebiet bei der Linthkanalmündung A) Netzsperrgebiet Stadt Zürich
