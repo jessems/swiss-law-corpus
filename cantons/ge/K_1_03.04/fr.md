@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 03.04"
 title: "Règlement fixant les émoluments perçus par le département de l'économie et de la santé et ses services"
 lang: "fr"
-version: "2007-07-05"
-source: "https://www.lexfind.ch/tolv/178774/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/178776/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31737"
 format: "pdf"
 ---
@@ -12,6 +12,7 @@ format: "pdf"
 Règlement fixant les émoluments perçus par le
 département de l'économie et de la santé et ses
 services
+(REmDES)
 
 K 1 03.04
 
@@ -19,7 +20,7 @@ Tableau historique
 du 22 août 2006
 (Entrée en vigueur : 1 er septembre 2006)
 
-Le CONSEIL D’ETAT de la République et canton de Genève
+Le CONSEIL D'ETAT de la République et canton de Genève
 arrête :
 
 Chapitre I Autorités compétentes et montants des émoluments
@@ -105,6 +106,7 @@ authentification d'un certificat international de vaccination, certificat sanita
 i)
 150 F
 pièces délivrées en vertu des dispositions légales tant fédérales que cantonales sur l'exhumation et le transport des cadavres
+
 j)
 
 autorisation pour accomplir dans le canton de Genève un stage de chiropraticien (article 6, alinéa 1, lettre d, et alinéa 4 du règlement concernant les examens pour la
@@ -130,8 +132,8 @@ attestations diverses, par document
 2°
 copie de documents :
 2F
-– par photocopie de page ou fraction de page
-– à partir de la 11 e page, par page
+- par photocopie de page ou fraction de page
+- à partir de la 11 e page, par page
 3°
 
 1F
@@ -140,11 +142,25 @@ copie de documents :
 taxe d'urgence
 4°
 taxes administratives pour frais de rappel :
-– 1er rappel
-– 2e rappel
+- 1 er rappel
+- 2 e rappel
 
 15 F
 25 F
+
+n) autorisation de pratiquer des expériences sur animaux vivants, y compris les renouvellements et les prolongations :
+facturation en fonction du temps consacré à la prestation selon le barême suivant :
+1°
+
+160 F
+intervention d'un vétérinaire
+
+2°
+
+80 F
+travaux de secrétariat
+
+3° expertises extérieures : à charge du requérant de l'autorisation (3)
 
 Art. 2 Service du pharmacien cantonal
 1 Le département de l'économie et de la santé, soit pour lui le service du pharmacien cantonal, est autorisé à percevoir les émoluments suivants :
@@ -161,7 +177,7 @@ assistant-pharmacien, droguiste, opticien, préparateur en pharmacie
 Au cas où l'autorisation est limitée dans le temps, un émolument inférieur peut être perçu.
 3°
 160 F (1)
-modification d'un arrêté (à l'exception des modifications relatives à l'état-civil, qui sont gratuites)
+modification d'un arrêté (à l'exception des modifications relatives à l'état civil, qui sont gratuites)
 b)
 autorisation d'exploiter une institution de santé :
 1°
@@ -232,7 +248,6 @@ spécialités de comptoir :
 
 100 F
 pour la délivrance de l'autorisation de mettre dans le commerce des spécialités de comptoir contenant un principe actif
-
 2°
 150 F
 pour la délivrance de l'autorisation de mettre dans le commerce des spécialités de comptoir contenant plusieurs principes actifs
@@ -272,8 +287,8 @@ attestations diverses, par document
 2°
 copie de documents :
 2F
-– par photocopie de page ou fraction de page
-– à partir de la 11 e page, par page
+- par photocopie de page ou fraction de page
+- à partir de la 11 e page, par page
 3°
 
 1F
@@ -282,130 +297,163 @@ copie de documents :
 taxe d'urgence
 4°
 taxes administratives pour frais de rappel :
-– 1er rappel
-– 2e rappel
+- 1 er rappel
+- 2 e rappel
 
 15 F
 25 F(2)
 
 2 Lors d'une délégation d'inspection selon l'article 17 du règlement sur les produits thérapeutiques, du 22 août 2006, l'inspecteur délégué facture directement ses prestations à
 l'entreprise concernée en appliquant par analogie les tarifs prévus à l'alinéa 1, lettre g.
-Art. 3 Service de protection de la consommation
-1 Le département de l'économie et de la santé, soit pour lui le service de protection de la consommation, est autorisé à percevoir les émoluments suivants :
+Art. 3 (3) Service de la consommation et des affaires vétérinaires
+1 Le département de l'économie et de la santé, soit pour lui le service de la consommation et des affaires vétérinaires, est autorisé à percevoir les émoluments suivants :
 a) contrôle officiel des denrées alimentaires et des objets usuels :
-1° analyses qui ont donné lieu à contestation facturées selon le tarif établi par l’Association des chimistes cantonaux de Suisse (ci-après : ACCS); des émoluments
-administratifs sont perçus selon le barème horaire (lettre f)
-b) inspection des animaux avant et après l'abattage (ces tarifs peuvent être réduits selon le nombre et la fréquence de ces abattages de manière à correspondre aux coûts
+1° analyses qui ont donné lieu à contestation facturées selon le tarif établi par l'Association des chimistes cantonaux de Suisse (ACCS); des émoluments administratifs sont
+perçus selon le barème horaire (lettre g)
+b) inspection des animaux avant et après l'abattage (ces tarifs peuvent êtres réduits selon le nombre et la fréquence de ces abattages de manière à correspondre aux coûts
 effectifs du contrôle) :
 1° taxe de base perçue par établissement visité
 
-20
-F
+20 F
 
 2° taxe additionnelle perçue par bovin ou cheval inspecté
-12
-F
-3° taxe additionnelle perçue par animal inspecté (veau, mouton, chèvre, porc, gibier d’élevage à onglons)
+
+12 F
+
+3° taxe additionnelle perçue par animal inspecté (veau, mouton, chèvre, porc, gibier d'élevage à onglons)
+
 8F
+
 4° taxe additionnelle perçue par animal abattu (volaille domestique, lapin domestique, gibier à plumes ou lièvre)
-0,20
-F
 5° recherche de trichinelles
 
-34
-F
+0,20 F
+34 F
 
-c) délivrance, effectuée à la demande de tiers, de certificats pour exportation ou de certificats sanitaires :
+c) délivrance effectuée à la demande de tiers, de certificats pour exportation ou de certificats sanitaires :
 1° première demande avec examen de composition
 
-100
-F
+100 F
 
 2° renouvellement de certificat, attestation ou légalisation
-60
-F
-3° émolument supplémentaire pour urgence, par document attestation, légalisation
-30
-F
-4° examen de composition complexe ou documents particuliers nécessitant un long travail de recherche : selon le barème horaire (lettre f)
-d) abattoirs :
-1° l'approbation des plans des petits abattoirs est soumise à un émolument fixé en fonction du temps consacré
-2° l'autorisation d'exploitation des abattoirs est soumise à un émolument fixé en fonction du temps consacré au contrôle de la conformité de l'installation aux plans approuvés
 
+60 F
+
+3° émolument supplémentaire pour urgence, par document attestation, légalisation
+
+30 F
+
+4° examen de composition complexe ou documents particuliers nécessitant un long travail de recherche : selon le barème horaire (lettre g)
+d) abattoirs :
+l'autorisation d'exploitation des abattoirs est soumise à un émolument fixé en fonction du temps consacré à l'examen des plans (approbation) et aux contrôles des
+installations
 e) analyses et expertises effectuées à la demande de tiers :
-1° les prestations, qui font l'objet d'un devis, sont facturées selon le tarif établi par l'ACCS pour le contrôle officiel et le barème horaire (lettre f)
+
+1° les prestations, qui font l'objet d'un devis, sont facturées selon le tarif établi par l'Association des chimistes cantonaux de Suisse pour le contrôle officiel et le barème
+horaire (lettre g)
 2° sur la base d'une directive du service, un rabais, qui ne peut excéder 50%, peut être consenti en fonction du nombre d'échantillons et du temps consacré aux analyses et
 expertises
-f) prestations et contrôles spéciaux, non effectués d’office et ayant occasionné plus de travail que les contrôles habituels ou non prévus par le tarif établi par l’ACCS (lettre a), ou
-effectués à la demande de tiers (lettre e) : le temps consacré à la prestation, y compris le temps nécessaire au déplacement, est facturé selon le barème horaire suivant :
+f) affaires vétérinaires :
+1° autorisation de détention d'animaux domestiques ou sauvages
+2° autorisation, décision et intervention prévues par la loi sur les conditions d'élevage, d'éducation et de détention des chiens, du 1 er octobre 2003
+
+100 F
+200 F à
+1 500 F
+
+3° autorisation de commerce d'animaux et publicité y relative
+
+200 F
+
+4° pièce officielle, authentification de certificat, déclaration sanitaire ou autre type de certificat
+
+30 F
+
+5° retrait d'une autorisation selon le barême horaire (lettre g), mais au minimum
+
+200 F
+
+6° contrôle ou intervention en matière de commerce, d'exposition, de détention ou de transport d'animaux, de pharmacies vétérinaires, de pratiques interdites ou d'hygiène
+de la production primaire, examens particuliers, évaluation de conduite et de maîtrise canine ordonnée officiellement, épidémiosurveillance, frais de dossiers ou autres
+prestations effectuées à la demande de tiers : selon le barème horaire (lettre g)
+g) prestations, interventions et contrôles spéciaux, non effectués d'office et ayant occasionné plus de travail que les contrôles habituels ou non prévus par le tarif établi par
+l'Association des chimistes cantonaux de Suisse (lettre a), ou effectué à la demande de tiers (lettre e) : le temps consacré à la prestation, y compris le temps nécessaire
+au déplacement, est facturé selon le barème horaire suivant :
 1° intervention du chimiste cantonal, de son adjoint ou du vétérinaire désigné
-200
-F(1)
-2° intervention d’un chef de section ou d'un vétérinaire
-160
-F(1)
-3° intervention d’un chimiste
 
-135
-F(1)
+200 F
 
-4° intervention d’un inspecteur ou d'un contrôleur
+2° intervention d'un chef de section ou d'un vétérinaire
 
-110
-F(1)
+160 F
 
-5° intervention d’un technicien ou d’un laborant
+3° intervention d'un chimiste
 
-90
-F(1)
+135 F
+
+4° intervention d'un inspecteur, d'un contrôleur des denrées alimentaires ou d'un collaborateur non vétérinaire du secteur affaires vétérinaires
+
+110 F
+
+5° intervention d'un technicien ou d'un laborant
+
+90 F
 
 6° travaux de secrétariat
 
-80
-F
+80 F
 
-g) inspections qui ont donné lieu à contestation :
+7° intervention d'un inspecteur des ruchers
 
-250
-F
+50 F
+
+h) inspections qui ont donné lieu à contestation :
+
+250 F
 
 (une remise allant jusqu'à 50% peut être consentie pour des établissements de très petite importance ou en cas d'inspections partielles)
-h) émoluments divers :
+i) émoluments divers :
 1° attestations diverses (autres que certificats), par document
-30
-F
+
+30 F
+
 2° copie de documents :
-– par photocopie de page ou fraction de page
+- par photocopie de page ou fraction de page
 
 2F
 
-– à partir de la 11 e page, par page
+- à partir de la 11 e page, par page
 
 1F
 
 3° taxe d'urgence
 
-30
-F
+30 F
 
 4° taxes administratives pour frais de rappel :
-– 1er rappel
+- 1 er rappel
 
-15
-F
+15 F
 
-– 2e rappel
+- 2 e rappel
 
-25
-F
+25 F
 
-2 La taxe sur la valeur ajoutée est perçue sur les prestations effectuées à la demande de tiers (alinéa 1, lettres d, e et f).
+j) indemnités :
+1° les indemnités versées aux vétérinaires et aux inspecteurs des ruchers pour les vacations officielles ordonnées par le vétérinaire cantonal sont versées selon le barème
+horaire (lettre g)
+2° l'indemnité kilométrique est fixée selon l'article 3, alinéa 1, du règlement fixant les débours, frais de représentation et de déplacement et autres dépenses en faveur du
+personnel de l'administration cantonale, du 21 février 2007
+2 La taxe sur la valeur ajoutée est perçue sur les prestations effectuées à la demande de tiers (alinéa 1, lettres d, e et g).
 Art. 4 Autres émoluments
 Sont réservés les émoluments que le département de l'économie et de la santé peut percevoir en exécution d'autres législations cantonales.
 
-Chapitre II Dispositions finales
-Art. 5 Clause abrogatoire
-Le règlement fixant les émoluments perçus par le département de l'économie et de la santé et ses services, du 18 décembre 1991, est abrogé.
+Chapitre II Dispositions finales et transitoires
+Art. 5 (3) Clause abrogatoire
+Sont abrogés :
+a) le règlement fixant les émoluments perçus par le département de l'économie et de la santé et ses services, du 18 décembre 1991;
+b) le règlement sur les émoluments et les honoraires de l'office vétérinaire cantonal, du 19 décembre 1984;
+c) le règlement fixant le montant des indemnités des vétérinaires et des inspecteurs des ruchers pour leurs vacations officielles, du 11 décembre 2002.
 Art. 6 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er septembre 2006.
 
@@ -431,8 +479,13 @@ Entrée en vigueur
 01.01.2007
 05.07.2007
 
+10.12.2007
+
+01.01.2008
+
 Modifications :
 1. n.t. : 1/a 3°, 1/b, 1/e, 1/j, 1/l, 2/1a 3°, 2/1b 2°, 2/1d 1°, 2/1e 1°, 2/1h, 2/1j, 3/1c 1°, 3/1f 1°, 2°, 3°, 4°, 5°
 2. n. : (d. : 2/1c-k
+3. n. : 1/n; n.t. : 3, 5
 
 2/1e-m) 2/1c, 2/1d
