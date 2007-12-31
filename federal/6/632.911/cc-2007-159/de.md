@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Verordnung vom 16. März 2007 über die Präferenz-Zollansätze zugunsten der Entwicklungsländer (Zollpräferenzenverordnung)"
 lang: "de"
-version: "2007-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20070801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20070801-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zugunsten der Entwicklungsländer
 632.911
 
 (Zollpräferenzenverordnung)
-vom 16. März 2007 (Stand am 1. August 2007)
+vom 16. März 2007 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 1 Absatz 1 des Zollpräferenzengesetzes vom 9. Oktober 19811,
@@ -46,13 +46,16 @@ Ursprungserzeugnisse aus Entwicklungsländern gelten die Präferenzzollansätze 
 2 Die Präferenzzollansätze werden nur gewährt, wenn für die betreffenden Erzeug-
 
 nisse ein Ursprungsnachweis nach den Bestimmungen der Ursprungsregelnverordnung vom 17. April 19963 vorliegt.
-Art. 4
+Art. 44
 
 Zollkontingente
 
-1 Die Einfuhr der folgenden Ursprungserzeugnisse aus Entwicklungsländern ist im
+1 Waren, deren jährliche präferenzielle Einfuhrmenge beschränkt ist (Zollkontingen-
 
-Rahmen des nachstehend aufgeführten Zollkontingents und der festgelegten Bedingung zollfrei:
+te), sind in Anhang 2a aufgeführt.
+2 Das Eidgenössische Volkswirtschaftsdepartement (EVD) kann das Zollkontingent
+
+für Waren der Zolltarifnummer 1701.1100 bei ungenügender Versorgung des inländischen Marktes nach Anhörung der interessierten Kreise vorübergehend erhöhen.
 
 AS 2007 875
 1
@@ -61,6 +64,8 @@ SR 632.91
 SR 632.10
 3
 SR 946.39
+4
+Fassung gemäss Ziff. I der V vom 7. Dez. 2007 (AS 2007 7053).
 
 1
 
@@ -68,43 +73,22 @@ SR 946.39
 
 Zollbehandlung zugunsten der Entwicklungsländer
 
-Zolltarifnummer4
+3 Das EVD kann das Zollkontingent für Waren der Zolltarifnummer 1701.9999 nach
 
-Bezeichnung der Ware
-
-Mengen in Tonnen
-(Eigengewicht)
-pro Kalenderjahr
-
-Einschränkung
-
-1701.1100
-
-Roh-Rohrzucker
-
-7000
-
-nur zu Speisezwecken, nicht zur
-Raffination
-
-5
-
-2 Das Eidgenössische Volkswirtschaftsdepartement (EVD) kann die Kontingents-
-
-menge für Roh-Rohrzucker bei ungenügender Versorgung des inländischen Marktes
-nach Anhörung der interessierten Kreise vorübergehend erhöhen.
-3 Die Zollanmeldung von Waren im Rahmen der Zollkontingente hat mittels elek-
+Anhörung der interessierten Kreise erhöhen oder herabsetzen, wenn die Inlandpreise
+nicht den Marktpreisen in der Europäischen Union entsprechen.
+4 Die Zollanmeldung von Waren im Rahmen der Zollkontingente hat mittels elek-
 
 tronischer Datenverarbeitung zu erfolgen.
-4 Zollkontingentsanteile am Zollkontingent nach Absatz 1 werden in der Reihen-
+5 Zollkontingentsanteile an Zollkontingenten nach Absatz 1 werden in der Reihen-
 
 folge der Annahme der Zollanmeldungen zugeteilt.
-5 Am Tag der Ausschöpfung des Zollkontingents wird die Restmenge proportional
+6 Am Tag der Ausschöpfung des jeweiligen Zollkontingents wird die Restmenge
 
-auf die an diesem Tag eingegangenen Gesuche verteilt.
-6 Die Eidgenössische Zollverwaltung veröffentlicht den Stand der Ausschöpfung des
+proportional auf die an diesem Tag eingegangenen Gesuche verteilt.
+7 Die Eidgenössische Zollverwaltung veröffentlicht den Stand der Ausschöpfung der
 
-Zollkontingents periodisch auf elektronischem Weg.
+Zollkontingente periodisch auf elektronischem Weg.
 Art. 5
 
 Ausnahme international wettbewerbsfähiger Waren
@@ -136,22 +120,21 @@ fortgeschrittenen Länder
 
 fortgeschrittenen Ländern (LDC, Least Developed Countries) (Anhang 1 Spalte C)
 ist zollfrei.
-4
+2 Den in der Entwicklung am wenigsten fortgeschrittenen Ländern gleichgestellt
+
+sind Länder, die sich einer internationalen, von der Schweiz mitgetragenen Entschuldungsinitiative angeschlossen haben und bisher noch nicht entschuldet (Anhang 1 Spalte D) sind. Diese temporäre Gleichstellung endet nach der Entschuldung.
+
 5
 
 2
 
-SR 632.10 Anhang
 SR 0.632.11
 
 Zollpräferenzenverordnung
 
-632.911
-
-2 Den in der Entwicklung am wenigsten fortgeschrittenen Ländern gleichgestellt
-
-sind Länder, die sich einer internationalen, von der Schweiz mitgetragenen Entschuldungsinitiative angeschlossen haben und bisher noch nicht entschuldet (Anhang 1 Spalte D) sind. Diese temporäre Gleichstellung endet nach der Entschuldung.
 Art. 7
+
+632.911
 
 Verwaltungszusammenarbeit
 
@@ -195,6 +178,13 @@ Aufhebung bisherigen Rechts
 
 Die Verordnung vom 29. Januar 19978 über die Präferenz-Zollansätze zugunsten der
 Entwicklungsländer wird aufgehoben.
+Art. 10
+
+Übergangsbestimmung
+
+Waren der Tarif-Nr. 1006.4020 (Bruchreis zu Futterzwecken) sowie der TarifNrn. 1701.1100/9999 (Rohrzucker oder Rübenzucker und chemisch reine Saccharose, fest) des schweizerischen Zolltarifs sind von der vollständigen Zollbefreiung
+gemäss Artikel 6 Absatz 1 solange ausgenommen, bis die Zölle gemäss Anhang 3
+vollständig abgebaut sind.
 
 6
 7
@@ -209,16 +199,9 @@ SR 946.201
 3
 
 632.911
-Art. 10
+Art. 11
 
 Zollbehandlung zugunsten der Entwicklungsländer
-
-Übergangsbestimmung
-
-Waren der Tarif-Nr. 1006.4020 (Bruchreis zu Futterzwecken) sowie der TarifNrn. 1701.1100/9999 (Rohrzucker oder Rübenzucker und chemisch reine Saccharose, fest) des schweizerischen Zolltarifs sind von der vollständigen Zollbefreiung
-gemäss Artikel 6 Absatz 1 solange ausgenommen, bis die Zölle gemäss Anhang 3
-vollständig abgebaut sind.
-Art. 11
 
 Inkrafttreten
 
@@ -776,11 +759,11 @@ X
 
 Zollbehandlung zugunsten der Entwicklungsländer
 
-Anhang 2
+Anhang 212
 (Art. 4)
 
 Liste der Präferenzen für Waren aus Entwicklungsländern
-Tarif-Nr.12
+Tarif-Nr.13
 
 0101. 1011
 9091
@@ -806,10 +789,9 @@ frei
 frei
 
 12
+13
 
 10
-
-SR 632.10 Anhang
 
 10.00
 33.00
@@ -887,6 +869,9 @@ frei
 40.00
 40.00
 
+Bereinigt gemäss Ziff. II Abs. 1 der V vom 7. Dez. 2007 (AS 2007 7053).
+SR 632.10 Anhang
+
 632.911
 
 Zollpräferenzenverordnung
@@ -929,10 +914,10 @@ frei
 0402.
 0403.
 
-13
 14
 15
 16
+17
 
 3610
 3691
@@ -988,27 +973,27 @@ frei
 
 30.00
 15.00
-13
-
-75.00
-75.00
-
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
 14
+
+75.00
+75.00
+
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
 15
-15
+16
+16
 
 25.00
 5.00
-frei + bT16
+frei + bT17
 frei + bT
 frei + bT
 frei + bT
@@ -1074,8 +1059,8 @@ anwendbar
 9020/9021
 9090
 
-17
 18
+19
 
 12
 
@@ -1090,9 +1075,9 @@ frei + bT
 3.00
 16.00
 8.00
-17
+18
 
-17
+18
 
 frei
 frei
@@ -1100,7 +1085,7 @@ frei
 frei
 frei
 frei
-18
+19
 
 17.00
 20.00
@@ -1282,8 +1267,8 @@ anwendbar
 
 0809.
 
-19
 20
+21
 
 14
 
@@ -1348,13 +1333,13 @@ Normalansatz minus
 5.00
 
 frei + bT
-19
-
-19
-
 20
 
 20
+
+21
+
+21
 
 10.00
 
@@ -1438,19 +1423,18 @@ anwendbar
 4020
 4090
 1007. 0090
+1008. 9059
 1102. 9059
 1103. 1931/1932
 1104. 3099
 1106. 1090
 2010
 3010
-1107. 1019, 2019
-
-21
 22
 23
 24
 25
+26
 
 Normalansatz minus
 
@@ -1469,12 +1453,12 @@ frei
 8.00
 22.50
 
-21
+22
 
 50 %
-22
 23
 24
+25
 
 46.75
 15.40
@@ -1488,30 +1472,31 @@ frei
 frei
 frei
 frei
+
+0.60
+0.60
+3.00
+3.00
+3.00
+
+26
+
 frei
-
-0.60
-0.60
-3.00
-3.00
-3.00
-
 0.50
 frei
 frei
 
 1.00
 
-25
-
-frei
+27
 
 0812.9080 Erdbeeren = Normal-Ansatz minus Fr. 2.00; andere = Normal-Ansatz minus
 Fr. 5.00
 ex 0813.4081: tropische Früchte = Normal-Ansatz minus Fr. 2.00
 ex 0813.4092/4099: tropische Früchte = Normal-Ansatz minus Fr. 8.00
 ex 0813.5021/5029: tropische Früchte = Normal-Ansatz minus Fr. 2.00
-ex 1106.3010: Bananenmehl = Normal-Ansatz minus Fr. 4.50
+ex 1008.9059: Quinoa (Chenopodium quinoa), Amarant (Amarantus tricolor), Kañiwa
+(Chenopodium pallidi-caule) = frei
 
 15
 
@@ -1524,6 +1509,7 @@ Zollbehandlung zugunsten der Entwicklungsländer
 Präferenz-Zollansatz
 anwendbar
 
+1107. 1019, 2019
 1108. 1110/1120
 1190
 1210/1220
@@ -1564,42 +1550,42 @@ anwendbar
 1404. 2090
 1501. 0018/0019
 0028/0029
-1502. 0091/0099
-
-26
+27
+28
 
 16
 
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-
 Normalansatz minus
+
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
 
 5.00
 5.00
@@ -1613,10 +1599,10 @@ Normalansatz minus
 0.50
 
 frei
-26
-26
-26
+28
+28
 
+ex 1106.3010: Bananenmehl = Normal-Ansatz minus Fr. 4.50
 ex 1501.0018/0019, 0028/0029; ex 1502.0091/0099; ex 1504.1098/1099; 2091/2099,
 3091/3099; ex 1508.1090, 9018/9019, 9098/9099; ex 1509.1091/1099, 9091/9099;
 ex 1510.0091/0099; ex 1511.1090, 9018/9019, 9098/9099; ex 1512.1190, 1918/1919,
@@ -1634,6 +1620,7 @@ Tarif-Nr.
 Präferenz-Zollansatz
 anwendbar
 
+1502. 0091/0099
 1504. 1098/1099
 2091/2099
 3091/3099
@@ -1680,55 +1667,55 @@ anwendbar
 1082, 1087
 1092, 1097
 9062, 9067
-
-27
+29
 
 Normalansatz minus
 
-26
-26
-26
+28
+28
+28
+28
 
 frei
 
 1.00
 10.00
 
-27
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
+29
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
 
 frei + bT
 frei + bT
@@ -1769,8 +1756,10 @@ anwendbar
 1490, 1590
 1690, 1999
 2090
-1701. 1100/1200
-999928
+1701. 1100
+1200
+9999
+9999
 1702. 5000
 9022/9028
 1704. 1010/9031
@@ -1792,14 +1781,12 @@ anwendbar
 2001. 9011
 9020
 9098
-
-28
-29
 30
+31
 
 18
 
-26
+28
 
 frei
 frei
@@ -1807,6 +1794,12 @@ frei
 frei
 
 frei
+
+frei
+frei
+frei
+frei
+ZK30: frei
 
 Normalansatz minus
 
@@ -1821,13 +1814,10 @@ Normalansatz minus
 25.00
 52.00
 
-frei
-frei
-frei
-frei
 22.00
-
-29
+22.00
+ZK 22.00
+7.00
 
 frei
 frei
@@ -1849,10 +1839,9 @@ frei + bT
 frei
 frei + bT
 
-30
+31
 
-Nicht anwendbar vom 1. Sept. 2007 bis am 31. Dez. 2007 (SR 632.912, Art. 1 Abs. 1).
-ex 1701.9999: Kristallzucker, unbearbeitet = Normal-Ansatz minus Fr. 22.00
+ZK: Zollkontingent
 ex 2001.9098: Kapern, in Behältnissen von nicht mehr als 5 kg = frei
 
 632.911
@@ -1902,18 +1891,17 @@ anwendbar
 9098
 9099
 
-31
-
 32
+
 33
 34
 35
 36
 37
+38
 
 Normalansatz minus
-
-31
+32
 
 frei + bT
 frei + bT
@@ -1926,13 +1914,13 @@ frei + bT
 
 frei
 
-32
 33
+34
 
 frei
 frei
 
-32
+33
 
 frei
 frei
@@ -1942,12 +1930,12 @@ frei
 7.50
 12.50
 
-34
+35
 
 frei
 frei + bT
-35
-35
+36
+36
 
 14.00
 14.00
@@ -1956,11 +1944,7 @@ frei
 50.00
 frei
 
-36
-
-frei
-
-36
+37
 
 frei
 
@@ -1968,10 +1952,14 @@ frei
 
 frei
 
-37
+38
 
-37
-37
+frei
+
+38
+
+38
+38
 
 ex 2002.9010: Tomatenpulpe, Tomatenpüree und Tomatenkonzentrat, in luftdicht
 verschlossenen Behältnissen, mit einem Gehalt an Trockensubstanz von 25 Gewichtsprozent oder mehr, aus Tomaten und Wasser bestehend, auch mit Salz oder anderen
@@ -2040,9 +2028,10 @@ anwendbar
 9021
 9022
 9099
+2309. 1021/1029
 
-38
 39
+40
 
 20
 
@@ -2073,8 +2062,8 @@ frei
 10.00
 5.00
 
-38
 39
+40
 
 frei
 frei + bT
@@ -2098,6 +2087,7 @@ frei
 
 29.00
 40.00
+50 %
 
 ex 2106.9021/9023: andere als solche auf der Grundlage von Kernobst = frei + bT
 ex 2106.9024: andere als solche auf der Grundlage von Kernobst = frei
@@ -2111,7 +2101,6 @@ Tarif-Nr.
 Präferenz-Zollansatz
 anwendbar
 
-2309. 1021/1029
 2402. 2010/2020
 2403. 9100/9920
 2501. 0010/
@@ -2153,13 +2142,14 @@ anwendbar
 3808.9900
 3809. 1010
 3809. 1090/
-40
+3811.2900
+3811. 9090/
 41
+42
 
 Normalansatz minus
 
-50 %
-40
+41
 
 frei
 frei
@@ -2190,12 +2180,13 @@ frei
 6.00
 
 frei
-41
+42
 
-41
+42
 
 frei
 4.50
+frei
 
 ex 2402.2010/2020: «Beedies» = frei
 3604.1000/9000: aus China = Normal-Ansatz minus 30 %; aus den übrigen Entwicklungsländern = frei
@@ -2211,8 +2202,6 @@ Zollbehandlung zugunsten der Entwicklungsländer
 Präferenz-Zollansatz
 anwendbar
 
-3811.2900
-3811. 9090/
 3813.0000
 3814. 0090/
 3816.0000
@@ -2255,13 +2244,14 @@ anwendbar
 5702.1000
 5702. 2000
 5702. 3100/
-42
+5704.9000
+5705. 0000
+43
 
 22
 
 Normalansatz minus
 
-frei
 frei
 frei
 frei
@@ -2292,10 +2282,12 @@ frei
 
 50 %
 50 %
-42
+43
 
 50 %
 frei
+50 %
+44
 
 5608.9000: aus Jute = Normal-Ansatz minus 75 %; andere = Normal-Ansatz minus
 50 %
@@ -2309,8 +2301,6 @@ Tarif-Nr.
 Präferenz-Zollansatz
 anwendbar
 
-5704.9000
-5705. 0000
 5801. 1000/
 6304.9990
 6305. 1000
@@ -2322,21 +2312,18 @@ anwendbar
 6602. 0000/
 9706.0000
 
-43
 44
+45
 
 Normalansatz minus
 
 50 %
-43
-
-50 %
 frei
 50 %
 frei
-44
+45
 
-44
+45
 
 frei
 
@@ -2350,6 +2337,40 @@ minus 50 %
 
 Zollbehandlung zugunsten der Entwicklungsländer
 
+Anhang 2a46
+(Art. 4 Abs. 1)
+
+Zollkontingente
+Tarif-Nr.47
+
+Bezeichnung der Ware
+
+1701.1100 Rohrohrzucker
+
+Umfang
+des
+Zollkontingents
+
+Einschränkung
+
+7 000 t netto
+
+nur zu Speisezwecken, nicht zur
+Raffination
+
+1701.9999 Waren dieser Tarifnummer 10 000 t netto
+
+46
+47
+
+24
+
+Eingefügt durch Ziff. II Abs. 2 der V vom 7. Dez. 2007 (AS 2007 7053).
+SR 632.10 Anhang
+
+Zollpräferenzenverordnung
+
+632.911
 Anhang 3
 (Art. 10)
 
@@ -2368,4 +2389,10 @@ Saccharose, fest):
 1. Juli 2008 – Abbau Normaltarif um 80 %
 1. Juli 2009 – vollständiger Abbau
 
-24
+25
+
+632.911
+
+26
+
+Zollbehandlung zugunsten der Entwicklungsländer

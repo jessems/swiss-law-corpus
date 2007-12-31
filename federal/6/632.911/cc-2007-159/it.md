@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Ordinanza del 16 marzo 2007 concernente le aliquote di dazio preferenziali a favore dei Paesi in sviluppo (Ordinanza sulle preferenze tariffali)"
 lang: "it"
-version: "2007-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20070801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20070801-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ a favore dei Paesi in sviluppo
 632.911
 
 (Ordinanza sulle preferenze tariffali)
-del 16 marzo 2007 (Stato 1° agosto 2007)
+del 16 marzo 2007 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 1 capoverso 1 della legge del 9 ottobre 19811 sulle preferenze
@@ -47,15 +47,17 @@ dazio preferenziali di cui all’allegato 2.
 
 stione viene prodotta una prova dell’origine secondo le disposizioni dell’ordinanza
 del 17 aprile 19963 sulle regole d’origine.
-Art. 4
+Art. 44
 
 Contingenti doganali
 
-1 Nel
+1 Le merci il cui quantitativo annuo importato con trattamento preferenziale è limita-
 
-quadro dei contingenti doganali e delle condizioni elencati qui appresso,
-l’importazione dei seguenti prodotti originari provenienti da Paesi in sviluppo è
-esente dai dazi doganali:
+to (contingenti doganali) sono indicate all’allegato 2a.
+2 In caso di approvvigionamento insufficiente del mercato nazionale, il Dipartimento
+
+federale dell’economia (DFE) può aumentare temporaneamente i contingenti per le
+merci della voce di tariffa 1701.1100 dopo aver sentito gli ambienti interessati.
 
 RU 2007 875
 1
@@ -64,6 +66,8 @@ RS 632.91
 RS 632.10
 3
 RS 946.39
+4
+Nuovo testo giusta il n. I dell'O del 7 dic. 2007 (RU 2007 7053).
 
 1
 
@@ -71,45 +75,22 @@ RS 946.39
 
 Ordinamento tariffale a favore dei Paesi in sviluppo
 
-Voce di tariffa4
+3 Dopo aver sentito gli ambienti interessati, il DFE può aumentare o ridurre i contin-
 
-Designazione della merce
-
-Quantità in tonnellate
-(peso netto) per anno
-civile
-
-Limitazione
-
-1701.1100
-
-Zucchero di canna
-greggio
-
-7000
-
-solo a uso commestibile, non per
-raffinazione
-
-2 In caso di approvvigionamento insufficiente del mercato nazionale, il Dipartimento
-
-federale dell’economia (DFE) può aumentare temporaneamente i contingenti di
-zucchero di canna greggio dopo aver sentito gli ambienti interessati.
-3 La dichiarazione doganale di merci che fanno parte di contingenti doganali deve
+genti doganali per le merci della voce di tariffa 1701.9999 se i prezzi interni non
+corrispondono ai prezzi di mercato nell’Unione europea.
+4 La dichiarazione doganale di merci che fanno parte di contingenti doganali deve
 
 essere effettuata per via elettronica.
-4 Le quote del contingente doganale di cui al capoverso 1 sono assegnate in base
+5 Le quote di contingente doganale per contingenti doganali di cui al capoverso 1
 
-all’ordine di accettazione delle dichiarazioni doganali.
-5 Il giorno in cui il contingente doganale è esaurito, il quantitativo rimanente viene
+sono assegnate in base all’ordine di accettazione delle dichiarazioni doganali.
+6 Il giorno in cui il rispettivo contingente doganale è esaurito, il quantitativo rima-
 
-attribuito proporzionalmente ai richiedenti le cui domande sono pervenute quello
-stesso giorno.
-6 L’Amministrazione
+nente viene attribuito proporzionalmente ai richiedenti le cui domande sono pervenute quello stesso giorno.
+7 L’Amministrazione federale delle dogane pubblica periodicamente, per via elettro-
 
-federale delle dogane pubblica periodicamente, per via
-elettronica, lo stato d’utilizzazione del contingente doganale.
-
+nica, lo stato d’utilizzazione dei contingenti doganali.
 Art. 5
 
 Deroga per le merci competitive a livello internazionale
@@ -140,26 +121,24 @@ Regime speciale per i Paesi in sviluppo meno progrediti
 1 L’importazione di prodotti originari dai Paesi in sviluppo meno progrediti (LDC,
 
 Least Developed Countries) (allegato 1 colonna C) è esente da dazio.
-
-4
-5
-
-2
-
-RS 632.10 allegato
-RS 0.632.11
-
-O sulle preferenze tariffali
-
-632.911
-
 2I
 
 Paesi che hanno aderito ad un’iniziativa internazionale per la riduzione del
 debito, condivisa dalla Svizzera, e che non sono ancora sdebitati (allegato 1 colonna
 D), sono equiparati ai Paesi in sviluppo meno progrediti. Questa equiparazione
 temporanea termina dopo lo sdebitamento.
+
+5
+
+2
+
+RS 0.632.11
+
+O sulle preferenze tariffali
+
 Art. 7
+
+632.911
 
 Cooperazione amministrativa
 
@@ -205,6 +184,15 @@ Diritto previgente: abrogazione
 
 L’ordinanza del 29 gennaio 19978 concernente le aliquote di dazio preferenziali a
 favore dei Paesi in sviluppo è abrogata.
+Art. 10
+
+Disposizione transitoria
+
+Le merci della voce di tariffa 1006.4020 (rotture di riso, per l’alimentazione di
+animali) nonché delle voci di tariffa 1701.1100/9999 (zuccheri di canna o di
+barbabietola e saccarosio chimicamente puro, allo stato solido) della tariffa doganale
+svizzera sono escluse dalla franchigia di dazio integrale ai sensi dell’articolo 6
+capoverso 1, fino alla riduzione completa dei dazi conformemente all’allegato 3.
 
 6
 7
@@ -218,18 +206,9 @@ RS 946.201
 3
 
 632.911
-Art. 10
+Art. 11
 
 Ordinamento tariffale a favore dei Paesi in sviluppo
-
-Disposizione transitoria
-
-Le merci della voce di tariffa 1006.4020 (rotture di riso, per l’alimentazione di
-animali) nonché delle voci di tariffa 1701.1100/9999 (zuccheri di canna o di
-barbabietola e saccarosio chimicamente puro, allo stato solido) della tariffa doganale
-svizzera sono escluse dalla franchigia di dazio integrale ai sensi dell’articolo 6
-capoverso 1, fino alla riduzione completa dei dazi conformemente all’allegato 3.
-Art. 11
 
 Entrata in vigore
 
@@ -337,12 +316,12 @@ X
 
 X
 
-Aggiornato dal n. I dell'O del 4 lug. 2007 (RU 2007 3529).
+Aggiornato dal n. I dell’O del 4 lug. 2007 (RU 2007 3529).
 Le aliquote di dazio preferenziali delle voci di tariffa 0901.1200/2200 (caffè) della tariffa
 doganale svizzera non sono applicabili alle merci originarie di questo Paese.
 L’aliquota di dazio preferenziale della voce di tariffa 1701 della tariffa doganale svizzera
 (zuccheri di canna o di barbabietola e saccarosio chimicamente puro, allo stato solido) dal
-1° gennaio 2008 non è applicabile alle merci originarie di questo Paese (art. 5 cpv. 1).
+1° gen. 2008 non è applicabile alle merci originarie di questo Paese (art. 5 cpv. 1).
 
 5
 
@@ -544,7 +523,7 @@ Cambogia
 Kiribati
 Comore
 Saint Kitts e Nevis
-Corea del NordFehler! Textmarke nicht definiert.
+Corea del Nord11
 Kazakistan
 Laos
 Santa Lucia
@@ -559,7 +538,7 @@ Isole Marshall
 Mali
 Myanmar
 Mongolia
-MacaoFehler! Textmarke nicht definiert.
+Macao11
 Isole Marianne Settentrionali
 Mauritania
 Montserrat
@@ -790,11 +769,11 @@ X
 
 Ordinamento tariffale a favore dei Paesi in sviluppo
 
-Allegato 2
+Allegato 212
 (art. 4)
 
 Elenco delle preferenze per merci provenienti da Paesi in sviluppo
-Voce di tariffa12
+Voce di tariffa13
 
 0101. 1011
 9091
@@ -820,10 +799,9 @@ esente
 esente
 
 12
+13
 
 10
-
-RS 632.10 allegato
 
 10.00
 33.00
@@ -901,6 +879,9 @@ esente
 40.00
 40.00
 
+Aggiornato dal n. II cpv. 1 dell'O del 7 dic. 2007 (RU 2007 7053).
+RS 632.10, All.
+
 632.911
 
 O sulle preferenze tariffali
@@ -943,10 +924,10 @@ esente
 0402.
 0403.
 
-13
 14
 15
 16
+17
 
 3610
 3691
@@ -1002,27 +983,27 @@ esente
 
 30.00
 15.00
-13
-
-75.00
-75.00
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
 14
+
+75.00
+75.00
+
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
 15
-15
+16
+16
 
 25.00
 5.00
-esente + em16
+esente + em17
 esente + em
 esente + em
 esente + em
@@ -1088,8 +1069,8 @@ applicabile
 9020/9021
 9090
 
-17
 18
+19
 
 12
 
@@ -1104,9 +1085,9 @@ esente + em
 3.00
 16.00
 8.00
-17
+18
 
-17
+18
 
 esente
 esente
@@ -1114,7 +1095,7 @@ esente
 esente
 esente
 esente
-18
+19
 
 17.00
 20.00
@@ -1297,8 +1278,8 @@ applicabile
 
 0809.
 
-19
 20
+21
 
 14
 
@@ -1363,13 +1344,13 @@ Aliquota normale meno
 5.00
 
 esente + em
-19
-
-19
-
 20
 
 20
+
+21
+
+21
 
 10.00
 
@@ -1454,19 +1435,18 @@ applicabile
 4020
 4090
 1007. 0090
+1008. 9059
 1102. 9059
 1103. 1931/1932
 1104. 3099
 1106. 1090
 2010
 3010
-1107. 1019, 2019
-
-21
 22
 23
 24
 25
+26
 
 Aliquota normale meno
 
@@ -1485,12 +1465,12 @@ esente
 8.00
 22.50
 
-21
+22
 
 50 %
-22
 23
 24
+25
 
 46.75
 15.40
@@ -1504,30 +1484,31 @@ esente
 esente
 esente
 esente
+
+0.60
+0.60
+3.00
+3.00
+3.00
+
+26
+
 esente
-
-0.60
-0.60
-3.00
-3.00
-3.00
-
 0.50
 esente
 esente
 
 1.00
 
-25
-
-esente
+27
 
 0812.9080 fragole = aliquota normale meno Fr. 2.00; altri = aliquota normale meno
 Fr. 5.00
 ex 0813.4081: frutta tropicali = aliquota normale meno Fr. 2.00
 ex 0813.4092/4099: frutta tropicali = aliquota normale meno Fr. 8.00
 ex 0813.5021/5029: frutta tropicali = aliquota normale meno Fr. 2.00
-ex 1106.3010: farina di banane = aliquota normale meno Fr. 4.50
+ex 1008.9059: Quinoa (Chenopodium quinoa), Amarant (Amarantus tricolor), Kañiwa
+(Chenopodium pallidi-caule) = exempt
 
 15
 
@@ -1540,6 +1521,7 @@ Ordinamento tariffale a favore dei Paesi in sviluppo
 Aliquota di dazio preferenziale
 applicabile
 
+1107. 1019, 2019
 1108. 1110/1120
 1190
 1210/1220
@@ -1580,42 +1562,42 @@ applicabile
 1404. 2090
 1501. 0018/0019
 0028/0029
-1502. 0091/0099
-
-26
+27
+28
 
 16
 
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
 Aliquota normale meno
+
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
 
 5.00
 5.00
@@ -1629,10 +1611,10 @@ Aliquota normale meno
 0.50
 
 esente
-26
-26
-26
+28
+28
 
+ex 1106.3010: farina di banane = aliquota normale meno Fr. 4.50
 ex 1501.0018/0019, 0028/0029; ex 1502.0091/0099; ex 1504.1098/1099; 2091/2099,
 3091/3099; ex 1508.1090, 9018/9019, 9098/9099; ex 1509.1091/1099, 9091/9099;
 ex 1510.0091/0099; ex 1511.1090, 9018/9019, 9098/9099; ex 1512.1190, 1918/1919,
@@ -1650,6 +1632,7 @@ Voce di tariffa
 Aliquota di dazio preferenziale
 applicabile
 
+1502. 0091/0099
 1504. 1098/1099
 2091/2099
 3091/3099
@@ -1697,54 +1680,55 @@ applicabile
 1092, 1097
 9062, 9067
 
-27
+29
 
 Aliquota normale meno
 
-26
-26
-26
+28
+28
+28
+28
 
 esente
 
 1.00
 10.00
 
-27
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
-26
+29
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
 
 esente + em
 esente + em
@@ -1784,8 +1768,10 @@ applicabile
 1490, 1590
 1690, 1999
 2090
-1701. 1100/1200
-999928
+1701 1100
+1200
+9999
+9999
 1702. 5000
 9022/9028
 1704. 1010/9031
@@ -1808,13 +1794,12 @@ applicabile
 9020
 9098
 
-28
-29
 30
+31
 
 18
 
-26
+28
 
 esente
 esente
@@ -1822,6 +1807,12 @@ esente
 esente
 
 esente
+
+esente
+esente
+esente
+esente
+cd30: esente
 
 Aliquota normale meno
 
@@ -1836,13 +1827,10 @@ Aliquota normale meno
 25.00
 52.00
 
-esente
-esente
-esente
-esente
 22.00
-
-29
+22.00
+cd 22.00
+7.00
 
 esente
 esente
@@ -1863,10 +1851,9 @@ esente + em
 esente + em
 esente
 esente + em
-30
+31
 
-Non è applicabile dal 1° set. 2007 fino al 31 dic. 2007 (RS 632.912 art. 1 cpv. 1).
-ex 1701.9999: zucchero cristallizzato, non lavorato = aliquota normale meno Fr. 22.00
+cd: contingente doganale
 ex 2001.9098: capperi in recipienti non eccedenti 5 kg = esente
 
 632.911
@@ -1916,17 +1903,17 @@ applicabile
 9098
 9099
 
-31
-
 32
+
 33
 34
 35
 36
 37
+38
 
 Aliquota normale meno
-31
+32
 
 esente + em
 esente + em
@@ -1938,13 +1925,13 @@ esente + em
 30 %
 
 esente
-32
 33
+34
 
 esente
 esente
 
-32
+33
 
 esente
 esente
@@ -1954,12 +1941,12 @@ esente
 7.50
 12.50
 
-34
+35
 
 esente
 esente + em
-35
-35
+36
+36
 
 14.00
 14.00
@@ -1968,11 +1955,7 @@ esente
 50.00
 esente
 
-36
-
-esente
-
-36
+37
 
 esente
 
@@ -1980,10 +1963,14 @@ esente
 
 esente
 
-37
+38
 
-37
-37
+esente
+
+38
+
+38
+38
 
 ex 2002.9010: polpe, puré e concentrati di pomodori, in recipienti ermeticamente chiusi,
 il cui tenore in estratto secco è di 25 % in peso o più, composti di pomodori e acqua,
@@ -2055,8 +2042,8 @@ applicabile
 9022
 9099
 
-38
 39
+40
 
 20
 
@@ -2087,8 +2074,8 @@ esente
 10.00
 5.00
 
-38
 39
+40
 
 esente
 esente + em
@@ -2168,13 +2155,13 @@ applicabile
 3809. 1010
 3809. 1090/
 3811.2900
-40
 41
+42
 
 Aliquota normale meno
 
 50 %
-40
+41
 
 esente
 esente
@@ -2205,9 +2192,9 @@ esente
 6.00
 
 esente
-41
+42
 
-41
+42
 
 esente
 4.50
@@ -2273,7 +2260,7 @@ applicabile
 5702. 3100/
 5704.9000
 5705. 0000
-42
+43
 
 22
 
@@ -2309,12 +2296,12 @@ esente
 
 50 %
 50 %
-42
+43
 
 50 %
 esente
 50 %
-43
+44
 
 5608.9000: di juta = aliquota normale meno 75 %; altri = aliquota normale meno 50 %
 
@@ -2338,8 +2325,8 @@ applicabile
 6602. 0000/
 9706.0000
 
-43
 44
+45
 
 Aliquota normale meno
 
@@ -2347,9 +2334,9 @@ Aliquota normale meno
 esente
 50 %
 esente
-44
+45
 
-44
+45
 
 esente
 
@@ -2364,6 +2351,47 @@ meno 50 %
 
 Ordinamento tariffale a favore dei Paesi in sviluppo
 
+Allegato 2a46
+(art. 4 cpv 1)
+
+Contingenti doganali
+Voce di tariffa47
+
+Designazione della merce
+
+Quantità in tonnellate
+per anno civile
+
+Restrizione
+
+1701.1100
+
+Zucchero di canna
+greggio
+Merci di questa
+voce di tariffa
+
+7 000 t
+peso netto
+10 000 t
+peso netto
+
+solo a uso commestibile, non per
+raffinazione
+
+1701.9999
+
+46
+47
+
+24
+
+Introdotto dal n. II cpv. 2 dell'O del 7 dic. 2007 (RU 2007 7053).
+RS 632.10, All.
+
+O sulle preferenze tariffali
+
+632.911
 Allegato 3
 (art. 10)
 
@@ -2383,4 +2411,10 @@ chimicamente puro, allo stato solido):
 1° luglio 2008 – riduzione dell’80 % dell’aliquota normale
 1° luglio 2009 – riduzione completa
 
-24
+25
+
+632.911
+
+26
+
+Ordinamento tariffale a favore dei Paesi in sviluppo
