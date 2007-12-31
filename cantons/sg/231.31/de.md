@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "231.31"
 title: "Ergänzende Verordnung über das Dienstverhältnis der Lehrpersonen an Berufs- und Weiterbildungszentren"
 lang: "de"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/79275/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/79276/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15968"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ Erlasses zugesichert werden können. Eine Neuanstellung kann in den ersten
 zwei Jahren befristet werden.
 2 In den übrigen Fällen wird befristet angestellt.
 Berufsauftrag
-Art. 4.
+Art. 4.4
 1 Der Berufsauftrag umfasst die Arbeitsfelder:
 a) Unterrichten mit den Bereichen:
 1. Unterrichten und Erziehen;
@@ -59,17 +59,17 @@ b) Schule mit den Bereichen:
 1. Gestalten und Entwickeln der Schule;
 2. Mitwirkung bei der Gestaltung des täglichen Schullebens;
 c) Lehrperson mit dem Bereich der beruflichen und persönlichen Weiterbildung.
-2 Das Erziehungsdepartement regelt die Einzelheiten.
+2 Das Bildungsdepartement regelt die Einzelheiten.
 
 Besoldung
 a) Grundsatz
 Art. 5.
-1 Die Besoldung richtet sich nach der möglichen Laufbahn nach dem Anhang
+1
+Die Besoldung richtet sich nach der möglichen Laufbahn nach dem Anhang
 zu diesem Erlass.
 b) Laufbahnjahre
 Art. 6.
-1
-Voll als Laufbahnjahr nach dem Anhang zu diesem Erlass werden
+1 Voll als Laufbahnjahr nach dem Anhang zu diesem Erlass werden
 
 angerechnet:
 a) Unterricht an einer öffentlichen oder öffentlich anerkannten Schule nach
@@ -105,7 +105,7 @@ diesem Erlass kann befördert werden, wer gute oder besonders gute
 Leistungen erbringt. Das Amt für Berufsbildung regelt das Verfahren zur
 Feststellung.
 3 Vorbehalten bleibt Art. 23 der Besoldungsverordnung vom 27. Februar
-19964.
+19965.
 Kündigung und Übertritt in den Ruhestand
 Art. 9.
 1
@@ -114,7 +114,7 @@ länger als ein Semester dauert, können bis Ende Oktober oder Ende April
 schriftlich auf Semesterende gekündigt werden.
 2
 Der Übertritt in den Ruhestand erfolgt nach der Verordnung über den
-Staatsdienst5 auf das Ende des Semesters.
+Staatsdienst6 auf das Ende des Semesters.
 
 III. Unterrichtsverpflichtung
 Volle Unterrichtsverpflichtung
@@ -182,33 +182,33 @@ V. Schlussbestimmungen
 Änderung bisherigen Rechts
 a) Ergänzende V über das Dienstverhältnis der Mittelschul-Lehrkräfte
 Art. 16.
-Die Ergänzende Verordnung über das Dienstverhältnis der MittelschulLehrkräfte vom 15. Juni 20046 wird wie folgt geändert:
+Die Ergänzende Verordnung über das Dienstverhältnis der MittelschulLehrkräfte vom 15. Juni 20047 wird wie folgt geändert:
 Besoldung
 a) Grundsatz
 
-Art. 5.7
+Art. 5.8
 1
 Hauptlehrkräfte und Lehrbeauftragte werden als Lehrer oder
 Lehrerin III bis X an Mittel- oder Berufsschulen nach den
 Klassen A 22 bis A 29 nach Anhang A zur
-Besoldungsverordnung vom 27. Februar 19968 besoldet.
+Besoldungsverordnung vom 27. Februar 19969 besoldet.
 2
 Lehrbeauftragte, welche die Voraussetzungen als MittelschulLehrkraft nicht erfüllen, werden als Lehrer oder Lehrerin I und
 II an Mittel- oder Berufsschulen nach den Klassen A 20 und
 A 21 nach Anhang A zur Besoldungsverordnung vom
-27. Februar 19969 besoldet.
+27. Februar 199610 besoldet.
 b) RRB über die Anpassung der Besoldung der Berufsschul-Lehrkräfte auf
 das Jahr 2004
 Art. 17.
-Der Regierungsbeschluss über die Anpassung der Besoldung der BerufsschulLehrkräfte auf das Jahr 2004 vom 2. Dezember 200310 wird wie folgt
+Der Regierungsbeschluss über die Anpassung der Besoldung der BerufsschulLehrkräfte auf das Jahr 2004 vom 2. Dezember 200311 wird wie folgt
 geändert:
 
 Ingress. Die Regierung des Kantons St.Gallen erlässt in
 Anwendung von Art. 21 und 23 der Besoldungsverordnung vom
-27. Februar 199611 als Beschluss:
+27. Februar 199612 als Beschluss:
 c) Nachgewährung
 
-Art. 3.12
+Art. 3.13
 1
 Berufsschul-Lehrkräften im Jahr 2003 in den Gehaltsstufen 1,
 2, 3, 4, 5, 6, 7, 8, 9 und 10 wird der auf das Jahr 2004 nicht
@@ -222,7 +222,7 @@ Vorbehalten ist die Anrechenbarkeit eines Dienstjahrs.
 Aufhebung bisherigen Rechts
 Art. 18.
 1 Die Dienst- und Besoldungsordnung für die Lehrer an Berufsschulen vom
-29. April 198613 wird aufgehoben.
+29. April 198614 wird aufgehoben.
 Übergangsbestimmungen
 Art. 19.
 1
@@ -254,12 +254,12 @@ Der Staatssekretär:
 lic. iur. Martin Gehrer
 Anhang
 Besoldung nach Art. 5 der Ergänzenden Verordnung über das
-Dienstverhältnis der Lehrpersonen an Berufs- und Weiterbildungszentren14
+Dienstverhältnis der Lehrpersonen an Berufs- und Weiterbildungszentren15
 
 Kursiv hervorgehobene Stufen kennzeichnen einen Klassenwechsel, dem das
 Verfahren zur lohnwirksamen Leistungsbeurteilung nach Art. 8 Abs. 2 der
 Ergänzenden Verordnung über das Dienstverhältnis der Lehrpersonen an
-Berufs- und Weiterbildungszentren15 voran geht.
+Berufs- und Weiterbildungszentren16 voran geht.
 Laufbahn A: Klassen A22 -- A29
 Lehrpersonen
 - mit fachlichem Abschluss auf der Stufe Universität, Fachhochschule oder
@@ -269,7 +269,7 @@ berufspädagogischer Bildung;
 - in beliebigen Fächern ausser Sport unterrichtend.
 Das Vollpensum beträgt 25 Lektionen.
 Die Einreihung erfolgt als Lehrer oder Lehrerin III bis X an einer Mittel- oder
-Berufsschule nach Anhang A zur Besoldungsverordnung16.
+Berufsschule nach Anhang A zur Besoldungsverordnung17.
 Laufbahnjahre
 
 Klasse/Stufe
@@ -345,7 +345,7 @@ II;
 - in Sport unterrichtend.
 Das Vollpensum beträgt 27 Lektionen.
 Die Einreihung erfolgt als Lehrer oder Lehrerin III bis X an einer Mittel- oder
-Berufsschule nach Anhang A zur Besoldungsverordnung17.
+Berufsschule nach Anhang A zur Besoldungsverordnung18.
 Laufbahnjahre
 
 Klasse/Stufe
@@ -412,7 +412,7 @@ Lehrpersonen mit einem Universitäts- oder Fachhochschulabschluss, in
 beliebigen Fächern unterrichtend.
 Das rechnerische Vollpensum beträgt 28 Lektionen. Die Lehrperson
 unterrichtet in der Regel höchstens 15 Lektionen.
-Die Einreihung erfolgt als Lehrer oder Lehrerin III bis VIII an 3iner Mitteloder Berufsschule nach Anhang A zur Besoldungsverordnung18.
+Die Einreihung erfolgt als Lehrer oder Lehrerin III bis VIII an 3iner Mitteloder Berufsschule nach Anhang A zur Besoldungsverordnung19.
 Laufbahnjahre
 
 Klasse/Stufe
@@ -485,7 +485,7 @@ Fachhochschulabschluss, in beliebigen Fächern unterrichtend.
 Das rechnerische Vollpensum beträgt 28 Lektionen. Die Lehrperson
 unterrichtet in der Regel höchstens 15 Lektionen.
 Die Einreihung erfolgt als Lehrer oder Lehrerin I bis V an einer Mittel- oder
-Berufsschulen nach Anhang A zur Besoldungsverordnung19.
+Berufsschulen nach Anhang A zur Besoldungsverordnung20.
 Laufbahnjahre
 
 Klasse/Stufe
@@ -553,7 +553,7 @@ erfüllen, an Brückenangeboten unterrichtend.
 Das Vollpensum beträgt 27 Lektionen.
 Die Einreihung erfolgt als Lehrer oder Lehrerin III bis VIII an einer Mittel-
 
-oder Berufsschule nach Anhang A zur Besoldungsverordnung20.
+oder Berufsschule nach Anhang A zur Besoldungsverordnung21.
 Laufbahnjahre
 
 Klasse/Stufe
@@ -621,9 +621,9 @@ erfüllen.
 Das rechnerische Vollpensum beträgt 28 Lektionen. Die Lehrperson
 unterrichtet in der Regel höchstens 15 Lektionen.
 Die Einreihung erfolgt als Lehrer oder Lehrerin I an einer Mittel- oder
-Berufsschule nach Anhang A zur Besoldungsverordnung21. Es sind höchstens
+Berufsschule nach Anhang A zur Besoldungsverordnung22. Es sind höchstens
 drei Beförderungen nach Art. 8 Abs. 1 der Ergänzenden Verordnung über das
-Dienstverhältnis der Lehrpersonen an Berufs- und Weiterbildungszentren22
+Dienstverhältnis der Lehrpersonen an Berufs- und Weiterbildungszentren23
 möglich.
 Bei Erlangung der Voraussetzungen für eine der Laufbahnen A bis E:
 Beförderung in die Klasse und Stufe mit der nächsthöheren Besoldung der
@@ -631,25 +631,34 @@ entsprechenden Laufbahn (ausgehend von der aktuellen Besoldung).
 
 1 Art. 8 Abs. 2 zweiter Satz in Vollzug ab 1. Januar2006 für Beförderungen
 auf 1. Januar 2007, übrige Bestimmungen in Vollzug ab 1. August 2005.
+Geändert durch Abschnitt II Ziff. 15 des VI. Nachtrags zum GeschR vom
+30. Oktober 2007, nGS 42-101 (sGS 141.3).
 2 sGS 140.1.
 3 sGS 231.1.
-4 sGS 143.2.
-5 sGS 143.20.
-6 sGS 143.4.
-7 Geändert durch EVD-BS.
-8 sGS 143.2.
+4 Geändert durch VI. Nachtrag zum GeschR.
+5 sGS 143.2.
+6 sGS 143.20.
+7 sGS 143.4.
+8 Geändert durch EVD-BS.
 9 sGS 143.2.
-10 sGS 231.311.
-11 sGS 143.2.
-12 Geändert durch EVD-BS.
-13 nGS 28-44 (sGS 231.31).
-14 sGS 231.31.
+10 sGS 143.2.
+11 sGS 231.311.
+12 sGS 143.2.
+13 Geändert durch EVD-BS.
+14 nGS 28-44 (sGS 231.31).
 15 sGS 231.31.
-16 sGS 143.2.
+16 sGS 231.31.
 17 sGS 143.2.
 18 sGS 143.2.
-19 sGS 143.2.
-20 sGS 143.2.
 
-21 sGS 143.2.
-22 sGS 231.31.
+19
+20
+21
+22
+23
+
+sGS 143.2.
+sGS 143.2.
+sGS 143.2.
+sGS 143.2.
+sGS 231.31.
