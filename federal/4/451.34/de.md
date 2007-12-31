@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/328"
 title: "Verordnung vom 15. Juni 2001 über den Schutz der Amphibienlaichgebiete von nationaler Bedeutung (Amphibienlaichgebiete-Verordnung; AlgV)"
 short: "AlgV"
 lang: "de"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/328/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-328-20070701-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/328/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-328-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ von nationaler Bedeutung
 451.34
 
 (Amphibienlaichgebiete-Verordnung; AlgV)
-vom 15. Juni 2001 (Stand am 1. Juli 2007)
+vom 15. Juni 2001 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 18a Absätze 1 und 3 des Bundesgesetzes vom 1. Juli 19661
@@ -27,11 +27,10 @@ Art. 1
 
 Bundesinventar
 
-1 Das
+1 Das Bundesinventar der Amphibienlaichgebiete von nationaler Bedeutung (Am-
 
-Bundesinventar der Amphibienlaichgebiete von nationaler Bedeutung
-(Amphibienlaichgebiete-Inventar) umfasst die in den Anhängen 1 und 2 aufgezählten Objekte.
-
+phibienlaichgebiete-Inventar) umfasst die in den Anhängen 1 und 2 aufgezählten
+Objekte.
 2 Anhang 1 umfasst die ortsfesten Objekte, Anhang 2 die Wanderobjekte.
 
 Art. 2
@@ -44,11 +43,10 @@ Art. 3
 
 Wanderobjekte
 
-1 Die
+1 Die Wanderobjekte umfassen Rohstoffabbaugebiete, insbesondere Kies- und Ton-
 
-Wanderobjekte umfassen Rohstoffabbaugebiete, insbesondere Kies- und
-Tongruben sowie Steinbrüche, mit Laichgewässern, die im Laufe der Zeit verschoben werden können.
-
+gruben sowie Steinbrüche, mit Laichgewässern, die im Laufe der Zeit verschoben
+werden können.
 2 Ist die Verschiebung der Laichgewässer nicht mehr möglich, so beantragt das
 
 Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) dem Bundesrat, dass das Wanderobjekt:
@@ -250,8 +248,8 @@ Leistungen des Bundes
 nach dieser Verordnung.
 2 Die Abgeltungen des Bundes für die Massnahmen nach den Artikeln 5, 8, 11 und
 
-16 dieser Verordnung richten sich nach den Artikeln 17 und 19 der Verordnung vom
-16. Januar 19917 über den Natur- und Heimatschutz (NHV).
+16 dieser Verordnung richten sich nach den Artikeln 18 und 19 der Verordnung vom
+16. Januar 19917 über den Natur- und Heimatschutz.8
 Art. 15
 
 Empfehlungen des Bundesamtes
@@ -265,8 +263,8 @@ Art. 16
 1 Der Schutz der im Anhang 4 aufgezählten Objekte richtet sich bis zum Entscheid
 
 über ihre Aufnahme in den Anhang 1 oder 2 nach Artikel 29 Absatz 1 Buchstabe a
-NHV8 und nach Artikel 10 dieser Verordnung.
-2 Diese Objekte sind in den Vernehmlassungsunterlagen vom 21. Juni 19949 umschrieben. Sie können bei den in Artikel 4 Absatz 2 bezeichneten Stellen eingesehen
+NHV9 und nach Artikel 10 dieser Verordnung.
+2 Diese Objekte sind in den Vernehmlassungsunterlagen vom 21. Juni 199410 umschrieben. Sie können bei den in Artikel 4 Absatz 2 bezeichneten Stellen eingesehen
 werden.
 
 Art. 17
@@ -277,11 +275,15 @@ Diese Verordnung tritt am 1. August 2001 in Kraft.
 
 7
 8
+
 9
+10
 
 4
 
 SR 451.1
+Fassung gemäss Ziff. I 8 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
+1. Jan. 2008 (AS 2007 5823).
 SR 451.1
 In der AS nicht veröffentlicht.
 
@@ -289,7 +291,7 @@ In der AS nicht veröffentlicht.
 
 Amphibienlaichgebiete
 
-Anhang 110
+Anhang 111
 (Art. 1 Abs. 2)
 
 Liste der Amphibienlaichgebiete von nationaler Bedeutung –
@@ -298,7 +300,7 @@ Nr.
 
 Lokalität
 
-Gemeinde(n)11
+Gemeinde(n)12
 
 Aufnahme
 
@@ -328,8 +330,8 @@ ZH
 ZH
 ZH
 
-10
 11
+12
 
 1 Eselacherried
 2 Ried beim Scheibenstand
@@ -726,7 +728,7 @@ Uster
 Uster
 2001
 Uster, Volketswil
-200112
+200113
 Dübendorf, Schwerzen2007
 bach, Volketswil
 Illnau-Effretikon,
@@ -779,7 +781,7 @@ Allmend III
 ZH 1213 Tüfi-Weiher
 Adliswil, Zürich
 ZH 1252 Alte Oelerdeponie/Munimatt Wettswil a.A.
-12
+13
 
 Revision
 
@@ -806,13 +808,13 @@ Gemeinde(n)
 
 Aufnahme
 
-Dietikon13
+Dietikon14
 
 2001
 
-Altikon14
-Turbenthal15
-Kappel a.A., Knonau16
+Altikon15
+Turbenthal16
+Kappel a.A., Knonau17
 
 2001
 2007
@@ -898,10 +900,10 @@ BE
 BE
 BE
 
-13
 14
 15
 16
+17
 
 8
 
@@ -1250,7 +1252,7 @@ Erlach, Twann
 Müntschemier
 Sorvilier
 Court, Sorvilier
-La Ferrière17
+La Ferrière18
 
 2003
 2001
@@ -1360,7 +1362,7 @@ BE
 1136
 1139
 
-17
+18
 
 Das Objekt liegt in den Gemeinden La Ferrière BE/La Chaux-de-Fonds NE/Les Bois JU.
 
@@ -1842,7 +1844,7 @@ Glarus
 
 Cham, Hünenberg
 Risch
-Baar, Steinhausen18
+Baar, Steinhausen19
 
 2001
 2001
@@ -1915,7 +1917,7 @@ FR
 FR
 FR
 FR
-18
+19
 
 5 Les Grèves, GletterensPortalban
 35 Poutes Paluds
@@ -2276,11 +2278,11 @@ Hallau
 Kanton Appenzell
 Ausserrhoden
 AR
-19
+20
 
 118 Wissenbachschlucht
 
-Herisau19
+Herisau20
 
 2001
 
@@ -2550,8 +2552,8 @@ Gossau
 Gossau
 Gossau, St. Gallen
 Waldkirch
-Flawil20
-Muolen21
+Flawil21
+Muolen22
 
 2001
 2001
@@ -2659,8 +2661,8 @@ Pian di Alne
 Ils Lags Alp Ramosa
 Ogna da Pardiala
 
-20
 21
+22
 
 2001
 2001
@@ -2706,7 +2708,7 @@ Rhäzüns
 Fläsch
 Soglio
 Maienfeld
-San Vittore22
+San Vittore23
 
 2003
 2001
@@ -2869,7 +2871,7 @@ Aufnahme
 
 Kanton Aargau
 
-22
+23
 
 18
 
@@ -3375,13 +3377,13 @@ Forenmoos
 AG 2725 Maiholz
 AG 2795 Feret
 AG 2933 Weihermatthau
-23
+24
 
 Gemeinde(n)
 
 Aufnahme
 
-Spreitenbach23
+Spreitenbach24
 
 2001
 
@@ -3525,8 +3527,8 @@ TG
 TG
 TG
 TG
-24
 25
+26
 
 22
 
@@ -3536,7 +3538,7 @@ TG
 
 Egnach
 Amriswil, Erlen
-Amriswil, ZihlschlachtSitterdorf24
+Amriswil, ZihlschlachtSitterdorf25
 49 Hauptwiler Weiher
 Hauptwil-Gottshaus
 62 Kiesgrube Freudenberg
@@ -3574,7 +3576,7 @@ Stettfurt
 Hüttlingen, Thundorf
 Wolfsbüel
 197 Kiesweiher Weidacker
-Uesslingen-Buch25
+Uesslingen-Buch26
 200 Googlete
 Uesslingen-Buch
 213 Bommer Weiher
@@ -3695,7 +3697,7 @@ Seerhein Chuehorn – Paradies Tägerwilen
 Kiesgrube Wolfsbüel
 Wäldi
 Bichelsee
-Bichelsee-Balterswil26
+Bichelsee-Balterswil27
 Lommiser Riet
 Lommis
 Ägelsee
@@ -3795,7 +3797,7 @@ TI
 8 Vigna lunga – Trebbione
 10 Stagno di Progero
 
-26
+27
 
 Arbedo-Castione
 Cadenazzo, Cugnasco,
@@ -3894,7 +3896,7 @@ TI
 241
 243
 
-27
+28
 
 24
 
@@ -3913,7 +3915,7 @@ Pescicoltura Golino
 Bolle di Magadino
 
 Gudo
-Lumino27
+Lumino28
 Medeglia
 Gudo, Sant’Antonino
 Biasca, Malvaglia
@@ -4409,7 +4411,7 @@ La Chaux-de-Fonds
 Les Brenets
 Cortaillod
 Bevaix, Cortaillod
-La Chaux-de-Fonds28
+La Chaux-de-Fonds29
 
 2001
 2003
@@ -4563,7 +4565,7 @@ Douves
 Rappes
 Château de Choulex
 
-28
+29
 
 2007
 2007
@@ -4809,7 +4811,7 @@ Bonfol
 Coeuve
 Courgenay
 Damphreux
-Les Bois29
+Les Bois30
 
 Aufnahme
 
@@ -4842,7 +4844,7 @@ BE
 2003
 2001
 
-29
+30
 
 Das Objekt liegt in den Gemeinden Les Bois JU/La Ferrière BE/La Chaux-de-Fonds NE.
 
@@ -4852,7 +4854,7 @@ Das Objekt liegt in den Gemeinden Les Bois JU/La Ferrière BE/La Chaux-de-Fonds 
 
 Natur- und Heimatschutz
 
-Anhang 230
+Anhang 231
 (Art. 1 Abs. 2)
 
 Liste der Amphibienlaichgebiete von nationaler Bedeutung –
@@ -4861,7 +4863,7 @@ Nr.
 
 Lokalität
 
-Gemeinde(n)31
+Gemeinde(n)32
 
 Aufnahme
 
@@ -4952,8 +4954,8 @@ BE
 BE
 BE
 
-30
 31
+32
 
 30
 
@@ -5399,9 +5401,9 @@ Anhang 3
 (Art. 4 Abs. 1)
 
 Umschreibung der Amphibienlaichgebiete
-von nationaler Bedeutung32
+von nationaler Bedeutung33
 
-32
+33
 
 34
 
@@ -5413,7 +5415,7 @@ Umwelt und bei den Kantonen eingesehen werden.
 
 Amphibienlaichgebiete
 
-Anhang 433
+Anhang 434
 (Art. 16 Abs. 1)
 
 Liste der nicht definitiv bereinigten Amphibienlaichgebiete
@@ -5514,7 +5516,7 @@ Ennetmoos
 
 Kanton Zug
 
-33
+34
 
 Menzingen
 
