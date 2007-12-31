@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "260"
 title: "Gesetz über die Gerichtsorganisation"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/55610/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/55614/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10480"
 format: "pdf"
 ---
@@ -25,79 +25,72 @@ Erster Abschnitt: Obergericht
 
 A. Zuständigkeit im allgemeinen 2
 
-Das Obergericht ist die oberste kantonale gerichtliche Behörde für bürgerliche Rechtsstreitigkeiten und für
+1 Das Obergericht ist die oberste kantonale gerichtliche Behörde für bürgerliche Rechtsstreitigkeiten und für
+
 Strafsachen.
-1
 
-Es führt die Oberaufsicht über alle unteren Gerichtsbehörden und Gerichtsbeamten sowie über die Anwälte,
+2 Es führt die Oberaufsicht über alle unteren Gerichtsbehörden und Gerichtsbeamten sowie über die Anwälte,
+
 die Notare und die Sachwalter. 3
-2
 
-Ihm steht die Aufsicht zu über das Betreibungs-, Konkurs-, Handänderungs-, Hypothekar- beziehungsweise
+3 Ihm steht die Aufsicht zu über das Betreibungs-, Konkurs-, Handänderungs-, Hypothekar- beziehungsweise
+
 Grundbuchwesen.
-3
-
 §24
 
 B. Zusammensetzung und Wahl
 
-Der Grosse Rat bestimmt die Zahl der vollamtlichen Mitglieder, die Zahl und den Beschäftigungsgrad der
+1 Der Grosse Rat bestimmt die Zahl der vollamtlichen Mitglieder, die Zahl und den Beschäftigungsgrad der
+
 hauptamtlichen Mitglieder sowie die Zahl der Ersatzleute des Obergerichts durch Grossratsbeschluss. 5
-1
 
-2
+2 Die Wahl erfolgt nach § 74 der Staatsverfassung 6 auf eine Amtsdauer von vier Jahren. 7
 
-Die Wahl erfolgt nach § 74 der Staatsverfassung 6 auf eine Amtsdauer von vier Jahren. 7
+3 Die Neuwahl findet jeweils im zweiten Jahr nach der Neuwahl des Grossen Rates statt. Die neugewählten
 
-Die Neuwahl findet jeweils im zweiten Jahr nach der Neuwahl des Grossen Rates statt. Die neugewählten
 Mitglieder und Ersatzleute des Obergerichts treten ihr Amt am 1. Juni nach der Wahl an. 8
-3
 
-Das Obergericht kann sich vor der Wahl von Ersatzleuten zu seinen Bedürfnissen (fachspezifische
+4 Das Obergericht kann sich vor der Wahl von Ersatzleuten zu seinen Bedürfnissen (fachspezifische
+
 Anforderungen, zeitliche Verfügbarkeit usw.) gegenüber dem Grossen Rat äussern. 9
-4
 
-Das Gesamtgericht kann das Pensum der Mitglieder des Gerichts mit deren Zustimmung im Umfang von
+5 Das Gesamtgericht kann das Pensum der Mitglieder des Gerichts mit deren Zustimmung im Umfang von
+
 maximal 20 Stellenprozenten bis höchstens zum Ende der laufenden Amtsperiode ändern. Die Summe der
 Stellenprozente der Mitglieder des Gerichts darf dadurch nicht erhöht werden. 9a
-5
-
 § 2bis 10
 
 C. Unvereinbarkeit
 
-Die Mitglieder des Obergerichts dürfen keine andere Erwerbstätigkeit ausüben und weder der kantonalen
+1 Die Mitglieder des Obergerichts dürfen keine andere Erwerbstätigkeit ausüben und weder der kantonalen
+
 noch einer kommunalen Legislative oder Exekutive angehören.
-1
 
-Das Gesamtgericht kann hauptamtlichen Richtern eine Nebenerwerbstätigkeit bewilligen. Es informiert die
+2 Das Gesamtgericht kann hauptamtlichen Richtern eine Nebenerwerbstätigkeit bewilligen. Es informiert die
+
 Aufsichts- und Kontrollkommission 11 des Grossen Rates durch Zustellung sämtlicher Entscheide.
-2
 
-Durch die Nebenerwerbstätigkeit dürfen die Unabhängigkeit und die Vertrauenswürdigkeit des Richters
+3 Durch die Nebenerwerbstätigkeit dürfen die Unabhängigkeit und die Vertrauenswürdigkeit des Richters
+
 nicht beeinträchtigt werden. Ausgeschlossen ist insbesondere die Tätigkeit als Anwalt, Sachwalter,
 Treuhänder, Notar oder ähnliches sowie als Mitarbeiter in der kantonalen Verwaltung.
-3
 
-Im übrigen gelten die Unvereinbarkeitsgründe nach den §§ 3–5 des Gesetzes über die Rechtsstellung der
+4 Im übrigen gelten die Unvereinbarkeitsgründe nach den §§ 3–5 des Gesetzes über die Rechtsstellung der
+
 obersten Verwaltungs- und Gerichtsbehörden (Behördengesetz) vom 17. November 1970 12 .
-4
 
-Das Obergericht erlässt ein Reglement über die weiteren Voraussetzungen für die Bewilligung einer
+5 Das Obergericht erlässt ein Reglement über die weiteren Voraussetzungen für die Bewilligung einer
+
 Nebenerwerbstätigkeit.
-5
-
 § 3 13
-1
 
 D. Personal
 
-Das Obergericht wählt das Personal nach den kantonalen Bestimmungen über das Personalrecht.
+1 Das Obergericht wählt das Personal nach den kantonalen Bestimmungen über das Personalrecht.
 
-Gerichtsschreiber und Kanzleipersonal des Obergerichts können zur Ausgleichung der Geschäftslast dem
+2 Gerichtsschreiber und Kanzleipersonal des Obergerichts können zur Ausgleichung der Geschäftslast dem
+
 Verwaltungsgericht zur Verfügung gestellt werden.
-2
-
 § 4 14
 
 E. Richterliche Zuständigkeit
@@ -105,11 +98,10 @@ E. Richterliche Zuständigkeit
 Das Obergericht spricht Recht, soweit es nach der Zivil- und der Strafprozessordnung und andern kantonalen
 Erlassen zuständig ist.
 § 5 15
-1
 
 F. Organisation
 
-Das Obergericht bestellt aus seiner Mitte folgende Abteilungen:
+1 Das Obergericht bestellt aus seiner Mitte folgende Abteilungen:
 
 a.
 
@@ -125,77 +117,66 @@ e.
 
 die Kriminal- und Anklagekommission mit drei Richtern.
 
-In der einen Kammer führt der Präsident des Obergerichts, in der andern der Vizepräsident des Obergerichts
-den Vorsitz.
-2
+2 In der einen Kammer führt der Präsident des Obergerichts, in der andern der Vizepräsident des
 
-Die Zuständigkeit, Besetzung und Konstituierung der Abteilungen und die übrige Organisation der dem
+Obergerichts den Vorsitz.
+
+3 Die Zuständigkeit, Besetzung und Konstituierung der Abteilungen und die übrige Organisation der dem
+
 Obergericht gesetzlich zugewiesenen Aufgaben werden durch die Geschäftsordnung geregelt.
-3
 
-Die Geschäftsordnung kann für genau bezeichnete Streitsachen die Zuständigkeit des Einzelrichters
+4 Die Geschäftsordnung kann für genau bezeichnete Streitsachen die Zuständigkeit des Einzelrichters
+
 vorsehen. 16
-4
-
 §§ 6–11 17
 
 Zweiter Abschnitt: Kriminalgericht
 § 12
-1
 
 A. Zuständigkeit
 
-Das Kriminalgericht beurteilt erstinstanzlich die ihm zugewiesenen Straffälle. 18
+1 Das Kriminalgericht beurteilt erstinstanzlich die ihm zugewiesenen Straffälle. 18
 
-Die Befugnisse des Kriminalgerichts sind durch die Strafgesetze, und die Art und Weise der Ausübung
+2 Die Befugnisse des Kriminalgerichts sind durch die Strafgesetze, und die Art und Weise der Ausübung
+
 derselben ist durch die Geschäftsordnung näher bestimmt.
-2
-
 § 13
 
 B. Zusammensetzung und Wahl 19
 
-Der Grosse Rat bestimmt die Zahl der voll-, haupt- und nebenamtlichen Mitglieder, die Zahl der
+1 Der Grosse Rat bestimmt die Zahl der voll-, haupt- und nebenamtlichen Mitglieder, die Zahl der
+
 Kriminalgerichtspräsidenten sowie die Zahl der Ersatzmitglieder durch Grossratsbeschluss. Das
 Kriminalgericht legt den Beschäftigungsgrad der haupt- und der nebenamtlichen Mitglieder vor der
 erstmaligen Wahl fest. 20
-1
 
-2
+2 Die Wahl erfolgt gemäss § 80 der Staatsverfassung 21 . 19
 
-Die Wahl erfolgt gemäss § 80 der Staatsverfassung 21 . 19
+3 Die Neuwahl findet jeweils im zweiten Jahr nach der Neuwahl des Grossen Rates statt. Die neugewählten
 
-Die Neuwahl findet jeweils im zweiten Jahr nach der Neuwahl des Grossen Rates statt. Die neugewählten
 Mitglieder und Ersatzleute des Kriminalgerichts treten ihr Amt am 1. Juni nach der Wahl an. 19
-3
 
-4
+4 Den Mitgliedern ist die Ausübung des Anwaltsberufes vor diesem Gerichte untersagt. 19
 
-Den Mitgliedern ist die Ausübung des Anwaltsberufes vor diesem Gerichte untersagt. 19
+5 Das Kriminalgericht kann den Beschäftigungsgrad seiner Mitglieder mit deren Zustimmung bis höchstens
 
-Das Kriminalgericht kann den Beschäftigungsgrad seiner Mitglieder mit deren Zustimmung bis höchstens
 zum Ende der laufenden Amtsperiode ändern. 20
-5
-
 § 14 22
 
 C. Kanzlei
 
 Zur Besorgung der Kanzleigeschäfte wählt das Kriminalgericht die nötigen Gerichtsschreiber und das
-
 erforderliche Personal sowie einen Weibel.
 § 15 23
 
 D. Amtliche Verteidiger
 
-Der Regierungsrat wählt auf eine Amtsdauer von vier Jahren aus den nach dem Gesetz über das
+1 Der Regierungsrat wählt auf eine Amtsdauer von vier Jahren aus den nach dem Gesetz über das
+
 Anwaltspatent und die Parteivertretung (Anwaltsgesetz) vom 4. März 2002 24 zur Parteivertretung
 zugelassenen Anwälten mehrere amtliche Verteidiger. 25
-1
 
-2
-
-Die amtlichen Verteidiger besorgen die ihnen von der Strafprozessordnung übertragenen Aufgaben.
+2 Die amtlichen Verteidiger besorgen die ihnen von der Strafprozessordnung übertragenen Aufgaben.
 
 Dritter Abschnitt: Amtsgerichte
 § 16
@@ -216,161 +197,141 @@ Hauptort Willisau.
 6. Gerichtsbezirk Entlebuch, bestehend aus den Gemeinden des Amtes Entlebuch.
 Hauptort Entlebuch.
 § 17 26
-1
 
 B. Zusammensetzung
 I. Anzahl und Wahl der Richter
 
-In jedem Gerichtsbezirk besteht ein Amtsgericht mit
+1 In jedem Gerichtsbezirk besteht ein Amtsgericht mit
 
 a.
 
 fünf bis elf Mitgliedern,
 
 b. einem bis drei Amtsgerichtspräsidenten aus dem Kreis der Mitglieder,
-c.
 
-2
+c.
 
 einem bis fünf Ersatzmitgliedern 27 .
 
-Die Neuwahl findet jeweils im ersten Jahr nach der Neuwahl des Grossen Rates statt. 28
+2 Die Neuwahl findet jeweils im ersten Jahr nach der Neuwahl des Grossen Rates statt. 28
 
-Der Grosse Rat bestimmt für jedes Amtsgericht die Zahl der voll-, haupt- und nebenamtlichen Mitglieder,
+3 Der Grosse Rat bestimmt für jedes Amtsgericht die Zahl der voll-, haupt- und nebenamtlichen Mitglieder,
+
 die Zahl der Amtsgerichtspräsidenten sowie die Zahl der Ersatzmitglieder durch Grossratsbeschluss. Er legt
 auch den Beginn der ordentlichen Amtsdauer fest. Das Amtsgericht legt den Beschäftigungsgrad der hauptund der nebenamtlichen Mitglieder vor der erstmaligen Wahl fest. 28a
-3
 
-Die Stimmberechtigten des Gerichtsbezirks wählen die Mitglieder, Amtsgerichtspräsidenten und
+4 Die Stimmberechtigten des Gerichtsbezirks wählen die Mitglieder, Amtsgerichtspräsidenten und
+
 Ersatzmitglieder des Gerichts auf eine Amtsdauer von vier Jahren. 29
-4
 
-Das Amtsgericht kann den Beschäftigungsgrad seiner Mitglieder mit deren Zustimmung bis höchstens zum
+5 Das Amtsgericht kann den Beschäftigungsgrad seiner Mitglieder mit deren Zustimmung bis höchstens zum
+
 Ende der laufenden Amtsperiode ändern. 28a
-5
-
 § 17bis 30
 
 II. Zuständigkeit
 
-Die Amtsgerichte und die Amtsgerichtspräsidenten als Einzelrichter sprechen Recht, soweit sie nach der
+1 Die Amtsgerichte und die Amtsgerichtspräsidenten als Einzelrichter sprechen Recht, soweit sie nach der
+
 Zivil- und der Strafprozessordnung und andern kantonalen Erlassen zuständig sind.
-1
 
-Die Amtsgerichtspräsidenten beaufsichtigen die Geschäftsführung der Friedensrichter und der Konkurs- und
-Betreibungsbeamten ihres Gerichtsbezirks.
-2
+2 Die Amtsgerichtspräsidenten beaufsichtigen die Geschäftsführung der Friedensrichter und der Konkurs-
 
+und Betreibungsbeamten ihres Gerichtsbezirks.
 § 17ter 31
 
 III. Organisation
 a. Konstituierung
 
-Ein Amtsgericht besteht aus mindestens zwei Abteilungen; diese entscheiden unter der Leitung eines
+1 Ein Amtsgericht besteht aus mindestens zwei Abteilungen; diese entscheiden unter der Leitung eines
+
 Präsidenten in Dreierbesetzung. Als Instruktionsrichter amtet der Präsident oder ein von ihm bezeichnetes
 Mitglied der Abteilung. Jeder Präsident ist zudem Einzelrichter.
-1
 
-Jedes Amtsgericht konstituiert sich selbst. Es wählt einen Präsidenten als Geschäftsleiter und einen
+2 Jedes Amtsgericht konstituiert sich selbst. Es wählt einen Präsidenten als Geschäftsleiter und einen
+
 Vizepräsidenten. Im übrigen nimmt es alle ihm nach Gesetz zustehenden Wahlen vor und erlässt die
 administrativen Verfügungen, die in seiner Kompetenz liegen.
-2
+§ 17quater 32
 
-§ 17quater 32 b. Vertretung
-Die Präsidenten eines Amtsgerichts vertreten sich gegenseitig. In Gerichtsbezirken mit nur einem
+b. Vertretung
+
+1 Die Präsidenten eines Amtsgerichts vertreten sich gegenseitig. In Gerichtsbezirken mit nur einem
+
 Präsidenten wird dieser durch den Vizepräsidenten vertreten.
-1
 
-Ist eine Abteilung wegen Ausstands oder aus anderen Gründen nicht beschlussfähig, ergänzt der
+2 Ist eine Abteilung wegen Ausstands oder aus anderen Gründen nicht beschlussfähig, ergänzt der
+
 Vorsitzende die Abteilung im Einvernehmen mit dem geschäftsleitenden Präsidenten durch ein anderes
 Mitglied.
-2
 
 § 18 33
 
 c. Interne Zuständigkeitsordnung
 
-Zu Beginn einer Amtsperiode regelt jedes Amtsgericht die Zuständigkeiten der einzelnen Abteilungen, des
+1 Zu Beginn einer Amtsperiode regelt jedes Amtsgericht die Zuständigkeiten der einzelnen Abteilungen, des
+
 oder der Präsidenten und der übrigen Mitglieder. Diese Beschlüsse bedürfen der Genehmigung des
 Obergerichts und sind im Kantonsblatt zu veröffentlichen.
-1
 
-Die Abteilungspräsidenten führen ihre Abteilung in personeller und organisatorischer Hinsicht. Sie treffen
+2 Die Abteilungspräsidenten führen ihre Abteilung in personeller und organisatorischer Hinsicht. Sie treffen
+
 Massnahmen zur effizienten Geschäftserledigung. 33a
-2
 
-Tritt während der Amtsperiode eine wesentliche Mehrbelastung einer Abteilung oder eines Präsidenten ein,
+3 Tritt während der Amtsperiode eine wesentliche Mehrbelastung einer Abteilung oder eines Präsidenten ein,
+
 kann der geschäftsleitende Präsident nach Rücksprache mit den anderen Präsidenten einzelne Geschäfte
 abweichend von der geltenden Zuständigkeitsordnung zuteilen. 33a
-3
-
 § 18bis 34
-1
 
 d. Jugendgericht
 
-In jedem Gerichtsbezirk besteht ein Jugendgericht. Seine Mitglieder werden vom Amtsgericht gewählt.
+1 In jedem Gerichtsbezirk besteht ein Jugendgericht. Seine Mitglieder werden vom Amtsgericht gewählt.
 
-Das Jugendgericht setzt sich aus drei Mitgliedern des Amtsgerichts und zwei Fachrichtern zusammen. Es
+2 Das Jugendgericht setzt sich aus drei Mitgliedern des Amtsgerichts und zwei Fachrichtern zusammen. Es
+
 entscheidet unter Mitwirkung eines Fachrichters in Dreierbesetzung.
-2
-
 §§ 18ter und 19 35
 § 20
 
 IV. Unvereinbarkeit
 
-Die Stelle eines Gerichtspräsidenten ist mit der Stelle eines Gemeinderatsmitgliedes und eines
+1 Die Stelle eines Gerichtspräsidenten ist mit der Stelle eines Gemeinderatsmitgliedes und eines
+
 Gemeindeschreibers sowie mit der Ausübung des Berufs eines Sachwalters unvereinbar. 36
-1
 
-Die Mitglieder des Amtsgerichts und der Gerichtsschreiber dürfen im eigenen Kreise den Beruf eines
+2 Die Mitglieder des Amtsgerichts und der Gerichtsschreiber dürfen im eigenen Kreise den Beruf eines
+
 Anwaltes nicht ausüben.
-2
-
 § 21 37
 § 22
 
 V. Gerichtsschreiber 37a
 
-Für die Wählbarkeit der Gerichtsschreiber wird der Ausweis über die erforderlichen Kenntnisse und
+1 Für die Wählbarkeit der Gerichtsschreiber wird der Ausweis über die erforderlichen Kenntnisse und
+
 Fähigkeiten verlangt; dieser Ausweis wird vom Obergericht erteilt.
-1
 
-In der Regel haben die Bewerber um Gerichtsschreiberstellen sich einer Prüfung zu unterziehen; hierüber
+2 In der Regel haben die Bewerber um Gerichtsschreiberstellen sich einer Prüfung zu unterziehen; hierüber
+
 erlässt das Obergericht ein Reglement.
-2
 
-Das Obergericht wählt für die Amtsdauer von vier Jahren eine Prüfungskommission mit drei Mitgliedern,
+3 Das Obergericht wählt für die Amtsdauer von vier Jahren eine Prüfungskommission mit drei Mitgliedern,
+
 darunter ein Mitglied des Obergerichts, sowie zwei Ersatzmitgliedern. 38
-3
-
 § 23 39
+
 §§ 24–26 40
 § 27 41
 § 28 42
-§ 29
-
-E. Gerichtsgebäude
-
-Die Gerichtshauptorte stellen auf ihre Kosten den Gerichtsbehörden die erforderlichen Räumlichkeiten für
-die Sitzungen und andere Amtsgeschäfte, sowie die notwendigen Lokale zur Archivierung und feuersichern
-Aufbewahrung der Akten und Protokolle zur Verfügung. Diese Räumlichkeiten dürfen sich nicht in einem
-Wirtshause befinden.
-1
-
-Wenn ein Amtsgericht infolge Sonderorganisation einen ausserordentlichen Raumbedarf aufweist, kann der
-Regierungsrat die übrigen Einwohnergemeinden des Gerichtsbezirkes zu Beiträgen an die dem
-Gerichtshauptort entstehenden Raumkosten verpflichten. 43
-2
+§ 29 43
 
 Vierter Abschnitt: Friedensrichter
 § 30
-1
 
 A. Friedensrichterkreise
 
-Der Kanton wird in folgende Friedensrichterkreise eingeteilt:
+1 Der Kanton wird in folgende Friedensrichterkreise eingeteilt:
 
 I. Der Gerichtsbezirk Luzern-Stadt bildet einen eigenen Friedensrichterkreis.
 
@@ -393,6 +354,7 @@ II. Der Gerichtsbezirk Luzern-Land umfasst folgende Friedensrichterkreise:
 
 III. Der Gerichtsbezirk Hochdorf umfasst folgende Friedensrichterkreise:
 1. Ballwil,
+
 2. Hochdorf,
 3. Hohenrain,
 4. Römerswil, bestehend aus den Gemeinden Römerswil und Retschwil, 43a
@@ -421,9 +383,9 @@ Ziffer 8 43c
 9. Schlierbach,
 10. Triengen, 43c
 11. Winikon,
-
 12. Gunzwil,
 13. Beromünster,
+
 14. Neudorf,
 15. Pfeffikon,
 16. Rickenbach,
@@ -452,9 +414,9 @@ Ziffer 6 43f
 11. Nebikon,
 12. Schötz,
 Ziffer 13 43g
-
 Ziffer 14 43h
 15. Pfaffnau,
+
 16. Reiden,
 Ziffer 17 43h
 18. Roggliswil,
@@ -477,45 +439,38 @@ VI. Der Gerichtsbezirk Entlebuch umfasst folgende Friedensrichterkreise:
 8. Escholzmatt,
 9. Marbach.
 
-Der Grosse Rat kann auf Begehren der beteiligten Gemeinden durch Dekret Friedensrichterkreise, die aus
+2 Der Grosse Rat kann auf Begehren der beteiligten Gemeinden durch Dekret Friedensrichterkreise, die aus
+
 mehreren Gemeinden bestehen, gemeindeweise aufteilen und mehrere Gemeinden zu einem gemeinsamen
 Friedensrichterkreis vereinigen. 44
-2
-
 § 31
 
 B. Wahl
 
-1
+1 Jeder Friedensrichterkreis wählt einen Friedensrichter.
 
-Jeder Friedensrichterkreis wählt einen Friedensrichter.
-
-2
-
-Die Neuwahl findet alle vier Jahre jeweils am gleichen Tag wie die Neuwahl der Amtsgerichte statt. 45
+2 Die Neuwahl findet alle vier Jahre jeweils am gleichen Tag wie die Neuwahl der Amtsgerichte statt. 45
 
 § 32 46
 
 C. Zuständigkeit
 
-Der Friedensrichter bemüht sich um die Vermittlung von Zivil- und Injurienstreitigkeiten, soweit ihn die
+1 Der Friedensrichter bemüht sich um die Vermittlung von Zivil- und Injurienstreitigkeiten, soweit ihn die
+
 Zivil- und die Strafprozessordnung als zuständig erklären.
-1
 
 Absatz 2 47
 
 Fünfter Abschnitt: Konkursämter
 § 33 48
-1
 
 Konkursämter
 
-Jeder Amtsgerichtskreis bildet einen Konkurskreis.
+1 Jeder Amtsgerichtskreis bildet einen Konkurskreis.
 
-Der Konkursbeamte wird vom Obergericht auf die Dauer von vier Jahren gewählt. Der gleiche
+2 Der Konkursbeamte wird vom Obergericht auf die Dauer von vier Jahren gewählt. Der gleiche
+
 Konkursbeamte kann für mehrere Kreise gewählt werden. 49
-2
-
 § 33bis 50
 
 Sechster Abschnitt: Betreibungsämter
@@ -523,27 +478,27 @@ Sechster Abschnitt: Betreibungsämter
 
 Betreibungsämter
 
-Jede Einwohnergemeinde bildet einen Betreibungskreis mit einem Betreibungsbeamten und einem
-Stellvertreter. 51
-1
+1 Jede Einwohnergemeinde bildet einen Betreibungskreis mit einem Betreibungsbeamten und einem
 
-Zwei oder mehr Einwohnergemeinden können sich mit Genehmigung des Regierungsrates zu einem
+Stellvertreter. 51
+
+2 Zwei oder mehr Einwohnergemeinden können sich mit Genehmigung des Regierungsrates zu einem
+
 Betreibungskreis vereinigen. 51
-2
 
 Absätze 3–5 51
 
 Siebenter Abschnitt: Schlichtungsbehörde für Miete und Pacht 52
 § 35 53
-Vor der Schlichtungsbehörde für Miete und Pacht sind Streitigkeiten aus Miete und
+1 Vor der Schlichtungsbehörde für Miete und Pacht sind Streitigkeiten aus Miete und
+
 nichtlandwirtschaftlicher Pacht von Wohn- und Geschäftsräumen anhängig zu machen.
-1
 
-Zuständigkeit und Organisation richten sich nach dem Gesetz über die Schlichtungsbehörde für Miete und
+2 Zuständigkeit und Organisation richten sich nach dem Gesetz über die Schlichtungsbehörde für Miete und
+
 Pacht 54 .
-2
-
 Zwischentitel 55
+
 § 35bis 56
 
 Achter Abschnitt: Arbeitsgericht 57
@@ -551,13 +506,11 @@ Achter Abschnitt: Arbeitsgericht 57
 
 Arbeitsgericht
 
-Für die Beurteilung von Streitigkeiten aus dem Arbeitsverhältnis gemäss Artikel 319 ff. des
+1 Für die Beurteilung von Streitigkeiten aus dem Arbeitsverhältnis gemäss Artikel 319 ff. des
+
 Obligationenrechts besteht ein Arbeitsgericht.
-1
 
-2
-
-Wahlart, Organisation, Kompetenzen und Verfahren des Arbeitsgerichts regelt das Gesetz.
+2 Wahlart, Organisation, Kompetenzen und Verfahren des Arbeitsgerichts regelt das Gesetz.
 
 Neunter Abschnitt: Beeidigung
 § 37
@@ -579,18 +532,14 @@ Zehnter Abschnitt: Führung 60
 
 Leistungsauftrag
 
-Das Obergericht und die ihm unterstellten Gerichte und Dienststellen, mit Ausnahme der Friedensrichter
+1 Das Obergericht und die ihm unterstellten Gerichte und Dienststellen, mit Ausnahme der Friedensrichter
+
 und der Betreibungsämter, geben sich jährlich je einen Leistungsauftrag. Die Leistungsaufträge der
 unterstellten Gerichte und Dienststellen sind vom Obergericht zu genehmigen.
-1
 
-2
+2 Gerichte und Dienststellen können sich gemeinsame Leistungsaufträge geben.
 
-Gerichte und Dienststellen können sich gemeinsame Leistungsaufträge geben.
-
-3
-
-Die Leistungsaufträge umfassen insbesondere
+3 Die Leistungsaufträge umfassen insbesondere
 
 a.
 
@@ -603,10 +552,9 @@ das zur Verfügung stehende Globalbudget;
 
 d. die allgemeinen Rahmenbedingungen.
 
-Die Leistungsaufträge haben gegenüber dem Grossen Rat informativen Charakter, ausgenommen die
-Globalbudgets, die der Grosse Rat beschliesst.
-4
+4 Die Leistungsaufträge haben gegenüber dem Grossen Rat informativen Charakter, ausgenommen die
 
+Globalbudgets, die der Grosse Rat beschliesst.
 § 37ter 62
 
 Leistungsgruppen
@@ -651,13 +599,11 @@ endigt, sobald das Grundbuch im Hypothekarkreis eingeführt ist.
 
 Amtsdauer 1993–1997
 
-Anzahl und Wahl der Mitglieder und Ersatzleute des Obergerichts und der Amtsgerichte richten sich für die
+1 Anzahl und Wahl der Mitglieder und Ersatzleute des Obergerichts und der Amtsgerichte richten sich für die
+
 Amtsdauer 1993–1997 unter Vorbehalt von Absatz 2 nach bisherigem Recht.
-1
 
-2
-
-Scheidet ein Oberrichter oder Amtsrichter während der Amtsdauer 1993–1997 aus dem Amt aus oder ist in
+2 Scheidet ein Oberrichter oder Amtsrichter während der Amtsdauer 1993–1997 aus dem Amt aus oder ist in
 
 dieser Zeit die Zahl der Mitglieder des Obergerichts oder eines Amtsgerichts zu erhöhen, fasst der Grosse
 Rat einen Beschluss gemäss § 17 Absatz 2.
@@ -770,15 +716,14 @@ Absatz 2 wurde neu gefasst zu Absatz 3.
 40 Aufgehoben durch Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229).
 41 Aufgehoben durch Änderung vom 14. Juni 2004, in Kraft seit dem 1. Januar 2005 (G 2004 365).
 42 Aufgehoben durch Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229).
-43 Eingefügt durch G über die Abänderung der Gerichtsorganisation und der Strafprozessordnung vom 26. Januar 1965, in Kraft seit dem
-1. April 1965 (G XVI 618).
+43 Aufgehoben durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 43a Durch das Gesetz über die Vereinigung der Einwohnergemeinden Herlisberg und Römerswil vom 3. Mai 2004, in Kraft seit dem 1.
 Januar 2005 (G 2004 345), wurde Ziffer 4 neu gefasst und Ziffer 10 aufgehoben.
 43b Fassung gemäss Gesetz über die Vereinigung der Einwohnergemeinden Hohenrain und Lieli vom 15. Mai 2006, in Kraft seit dem 1.
 Januar 2007 (G 2006 225).
 43c Durch das Gesetz über die Vereinigung der Einwohnergemeinden Kulmerau, Triengen und Wilihof vom 3. Mai 2004, in Kraft seit dem
-
 1. Januar 2005 (G 2004 341), wurde Ziffer 8 aufgehoben und Ziffer 10 neu gefasst.
+
 43d Aufgehoben durch Gesetz über die Vereinigung der Einwohnergemeinden Beromünster und Schwarzenbach vom 16. Juni 2003, in
 Kraft seit dem 1. September 2004 (G 2003 267).
 43e Fassung gemäss Gesetz über die Vereinigung der Einwohnergemeinden Ettiswil und Kottwil vom 2. Mai 2005, in Kraft seit dem 1.
@@ -1389,6 +1334,10 @@ geändert
 § 30
 
 geändert
+aufgehoben
+geändert
+
+G 2006 225
 
 §§ 21, 23
 §§ 2, 13, 17, 18, 22;
@@ -1396,8 +1345,11 @@ Titel vor § 37bis; § 37bis
 §§ 37ter–37sexies
 § 30
 
+G 2007 342
+
+§ 29
+
 aufgehoben
-geändert
 
 36.
 37.
@@ -1408,12 +1360,14 @@ geändert
 42.
 
 43.
+44.
 
 G über die Vereini- 15. 5. 06
 K 2006 1165
 gung der Einwohnergemeinden Hohenrain und Lieli
-
-G 2006 225
+Änderung
+10. 9. 07
+K 2007 2468
 
 3
 
