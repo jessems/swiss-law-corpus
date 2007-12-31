@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/557-2"
 title: "Verordnung des UVEK vom 26. September 2002 über die Inkraftsetzung der Verordnung über die Beförderung gefährlicher Güter auf dem Rhein (ADNR)"
 short: "ADNR"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/557-2/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-557-2-20050101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/557-2/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-557-2-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des UVEK
 über die Inkraftsetzung der Verordnung
 über die Beförderung gefährlicher Güter auf dem Rhein
 (ADNR)
-vom 26. September 2002 (Stand am 28. Dezember 2004)
+vom 26. September 2002 (Stand am 1. Januar 2008)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation,
@@ -31,16 +31,40 @@ wird in der von der Zentralkommission für die Rheinschifffahrt am 29. November
 auf der Rheinstrecke von der schweizerischen Landesgrenze bis zur Mittleren
 Rheinbrücke in Basel auf den 1. Januar 2003 in Kraft gesetzt.
 Art. 23
-1 Mit Ausnahme der in Absatz 2 aufgeführten Behörden ist der Kanton Basel-Stadt,
+1 Mit Ausnahme der in Absatz 2 aufgeführten Behörden sind die Schweizerischen
 
-vertreten durch die Rheinschifffahrtsdirektion Basel, mit dem Vollzug der Verordnung vom 29. November 20014 über die Beförderung gefährlicher Güter auf dem
-Rhein beauftragt.
+Rheinhäfen mit dem Vollzug der Verordnung vom 29. November 20014 über die
+Beförderung gefährlicher Güter auf dem Rhein beauftragt.
+
+AS 2002 3649
+1
+SR 747.201
+2
+SR 747.224.141. Der Text dieser V wird weder in der AS noch in der SR veröffentlicht.
+Separatdrucke sind beim BBL, Verkauf Bundespublikationen, 3003 Bern,
+erhältlich.
+3
+Fassung gemäss Ziff. I 8 der V des UVEK vom 22. Nov. 2007 über Anpassungen im
+Zusammenhang mit der Gründung der Schweizerischen Rheinhäfen, in Kraft seit 1. Jan.
+2008 (AS 2007 7069).
+4
+SR 747.224.141
+
+1
+
+747.224.141.1
+
+Rheinschifffahrt
+
 2 Zuständige Behörden im Sinne der folgenden Nummern der Verordnung über die
 
 Beförderung gefährlicher Güter auf dem Rhein sind:
 –
 
-das Bundesamt für Wasser und Geologie für die Nummern:
+das Bundesamt für Verkehr für die Nummern:
+
+–
+
 1.5.1.1.1
 
 1.5.1.1.2
@@ -50,29 +74,10 @@ das Bundesamt für Wasser und Geologie für die Nummern:
 1.9
 
 1.8.1.6
-1.8.4
 (in Zusammenarbeit mit
-der Rheinschifffahrtsdirektion
-Basel)
+den Schweizerischen Rheinhäfen)
 
-AS 2002 3649
-1
-SR 747.201
-2
-SR 747.224.141. Der Text dieser Verordnung wird weder in der AS noch in der SR
-veröffentlicht. Separatdrucke sind beim BBL, Verkauf Bundespublikationen, 3003 Bern,
-erhältlich.
-3
-Fassung gemäss Ziff. I der V des UVEK vom 13. Dez. 2004 (AS 2004 5395).
-4
-SR 747.224.141
-
-1
-
-747.224.141.1
-–
-
-Rheinschifffahrt
+1.8.4
 
 das Eidgenössische Starkstrominspektorat für die Nummer:
 1.2.1
@@ -124,25 +129,31 @@ das Eidgenössische Gefahrgutinspektorat für die Nummern:
 
 3 Die
 
-Prüfungsergebnisse der zuständigen Behörden sind der Rheinschifffahrtsdirektion Basel mitzuteilen.
+Prüfungsergebnisse der zuständigen Behörden sind den Schweizerischen
+Rheinhäfen mitzuteilen.
 Art. 3
 
-1 Für die Tätigkeit der Rheinschifffahrtsdirektion Basel ist die jeweils geltende,
+1 Für die Tätigkeit der Schweizerischen Rheinhäfen ist die jeweils geltende Gebüh-
 
-durch den Kanton Basel-Stadt erlassene Gebührenordnung anwendbar.
+renordnung anwendbar.5
 2 Für die Prüfungen durch die übrigen zuständigen Behörden gelten die ihre Tätig-
 
 keit betreffenden Gebührenordnungen sinngemäss.
 Art. 4
-Die Verordnung vom 15. Februar 19945 über die Beförderung gefährlicher Güter auf
+Die Verordnung vom 15. Februar 19946 über die Beförderung gefährlicher Güter auf
 dem Rhein (ADNR) wird aufgehoben, ebenfalls die sie ergänzende Anordnung
-vorübergehender Art6.
+vorübergehender Art7.
 
 5
+
 6
+7
 
 2
 
+Fassung gemäss Ziff. I 8 der V des UVEK vom 22. Nov. 2007 über Anpassungen im
+Zusammenhang mit der Gründung der Schweizerischen Rheinhäfen, in Kraft seit 1. Jan.
+2008 (AS 2007 7069).
 [AS 1994 1780, 1995 3939, 1996 2440 3434, 1997 2130, 1998 2589, 1999 2747,
 2000 2151]
 [AS 1999 1190]
@@ -163,7 +174,7 @@ wird, wenn auch landseitig die zu ihrer Anwendung erforderlichen Massnahmen getr
 9.3.2.25.2 g
 9.3.3.25.2 g
 
-7
+8
 
 7.2.4.15
 8.1.10
@@ -173,7 +184,7 @@ wird, wenn auch landseitig die zu ihrer Anwendung erforderlichen Massnahmen getr
 8.1.2.3 a
 8.6.4
 9.3.2.26
-9.3.3.26 .7
+9.3.3.26 .8
 
 8.1.2.3. j
 9.3.2.25.2 f letzter Satz

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/557-2"
 title: "Ordonnance du DETEC du 26 septembre 2002 mettant en vigueur le règlement pour le transport de matières dangereuses sur le Rhin (ADNR)"
 short: "ADNR"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/557-2/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-557-2-20050101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/557-2/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-557-2-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance du DETEC
 mettant en vigueur le règlement pour le transport
 de matières dangereuses sur le Rhin (ADNR)
-du 26 septembre 2002 (Etat le 28 décembre 2004)
+du 26 septembre 2002 (Etat le 1er janvier 2008)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et
 de la communication,
@@ -28,11 +28,10 @@ le 29 novembre 2001 par la Commission centrale pour la navigation du Rhin et
 publié en annexe2, est mis en vigueur sur la section du Rhin entre la frontière suisse
 et le pont «Mittlere Rheinbrücke» à Bâle avec effet au 1er janvier 2003.
 Art. 23
-1 Le canton de Bâle-Ville, représenté par la Direction de la navigation rhénane de
+1 Les Ports Rhénans Suisses sont chargés de l’exécution du règlement du 29 novem-
 
-Bâle (Rheinschifffahrtsdirektion Basel), est chargé de l’exécution du règlement du
-29 novembre 2001 pour le transport de matières dangereuses sur le Rhin4, sous
-réserve des prescriptions de l’al. 2.
+bre 2001 pour le transport de matières dangereuses sur le Rhin4, sous réserve des
+prescriptions de l’al. 2.
 2 Les autorités compétentes au sens des numéros suivants du règlement pour le
 
 transport de matières dangereuses sur le Rhin sont:
@@ -40,7 +39,7 @@ transport de matières dangereuses sur le Rhin sont:
 
 –
 
-l’Office fédéral des eaux et de la géologie pour les numéros:
+l’Office fédéral des transports pour les numéros:
 1.5.1.1.1
 
 1.5.1.1.2
@@ -50,9 +49,8 @@ l’Office fédéral des eaux et de la géologie pour les numéros:
 1.9
 
 1.8.1.6
-(en collaboration avec
-la Direction de la navigation
-rhénane de Bâle)
+(en collaboration avec les
+Ports Rhénans Suisses)
 
 1.8.4
 
@@ -67,7 +65,9 @@ RS 747.224.141. Le texte de ce règlement n’est publié ni dans le RO ni dans 
 Des tirés à part peuvent être obtenus auprès de l’OFCL, Vente des publications fédérales,
 3003 Berne.
 3
-Nouvelle teneur selon le ch. I de l'O du DETEC du 13 déc. 2004 (RO 2004 5395).
+Nouvelle teneur selon le ch. I 8 de l'O du DETEC du 22 nov. 2007 sur les adaptations en
+relation avec la création des Ports Rhénans Suisses, en vigueur depuis le 1er janv. 2008
+(RO 2007 7069).
 4
 RS 747.224.141
 
@@ -121,13 +121,13 @@ l’Inspection fédérale des matières dangereuses pour les numéros:
 
 9.3.2.12.7
 
-3 Les résultats des examens effectués par les autorités compétentes doivent être com-
+3 Les résultats des examens effectués par les autorités compétentes doivent être
 
-muniqués à la Direction de la navigation rhénane de Bâle.
+communiqués aux Ports Rhénans Suisses.
 Art. 3
-1 Le règlement des émoluments édicté par le canton de Bâle-Ville s’applique à
+1 Le règlement des émoluments édicté par les Ports Rhénans Suisses s’applique à
 
-l’activité de la Direction de la navigation rhénane de Bâle.
+leur activité.5
 2 Les
 
 règlements sur les émoluments relatifs à l’activité des autres autorités
@@ -135,7 +135,7 @@ s’appliquent par analogie aux examens auxquels elles ont procédé.
 Art. 4
 
 Le règlement du 15 février 1994 pour le transport de matières dangereuses sur le
-Rhin (ADNR)5 ainsi que la prescription de caractère temporaire6 qui le complétait
+Rhin (ADNR)6 ainsi que la prescription de caractère temporaire7 qui le complétait
 sont abrogés.
 Art. 5
 1 La présente ordonnance entre en vigueur le 1er janvier 2003.
@@ -147,10 +147,11 @@ les mesures nécessaires à leur mise en œuvre auront été prises côté terre
 8.1.6.6
 9.3.2.25.2 g
 9.3.3.25.2 g
-
 5
+
 6
 7
+8
 
 2
 
@@ -162,12 +163,15 @@ les mesures nécessaires à leur mise en œuvre auront été prises côté terre
 8.1.2.3 a
 8.6.4
 9.3.2.26
-9.3.3.26.7
+9.3.3.26.8
 
 8.1.2.3. j
 9.3.2.25.2 f dernière phrase
 9.3.3.25.2 f dernière phrase
 
+Nouvelle teneur selon le ch. I 8 de l'O du DETEC du 22 nov. 2007 sur les adaptations en
+relation avec la création des Ports Rhénans Suisses, en vigueur depuis le 1er janv. 2008
+(RO 2007 7069).
 [RO 1994 1780, 1995 3939, 1996 2440 3434, 1997 2130, 1998 2589, 1999 2747,
 2000 2151]
 [RO 1999 1190]
