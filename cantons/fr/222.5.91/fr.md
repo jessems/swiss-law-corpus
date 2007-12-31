@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "222.5.91"
 title: "Beschluss über die Festsetzung eines Normalarbeitsvertrages für die Mitarbeiter im Hausdienst"
 lang: "fr"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/22824/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/22827/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5194"
 format: "pdf"
 ---
@@ -59,7 +59,7 @@ contrat-type de travail, plus favorables dans leur ensemble, ou au droit
 public de la Confédération, du canton et des communes.
 Art. 2
 Effets (art. 360 CO)
-1 Sauf accord contraire, le présent CTT s’applique directement aux
+Sauf accord contraire, le présent CTT s’applique directement aux
 rapports de travail qu’il régit.
 2 Doivent être passées en la forme écrite les dérogations aux dispositions
 suivantes du CTT :
@@ -76,10 +76,16 @@ j) article 19 ;
 k) article 21 ;
 l) article 27 al. 1 ;
 m) article 30al. 2.
+1
+
 Art. 3
+
 Dispositions impératives réservées
+
 1 Il ne peut être dérogé aux prescriptions impératives du CO.
-2 Notamment, il est précisé que les dispositions suivantes du CTT
+2
+
+Notamment, il est précisé que les dispositions suivantes du CTT
 concrétisent des prescriptions impératives du CO :
 
 2
@@ -101,8 +107,11 @@ i) article 20 al. 1 et 2.
 dispositives du CO régissent les droits et obligations des parties qui ne sont
 pas réglés dans le présent CTT.
 Art. 4
+
 Formation du contrat (art. 320 CO)
+
 1 Le contrat est réputé conclu lorsque l’employeur accepte, pour une durée
+
 déterminée ou indéterminée, l’exécution d’un travail qui, d’après les
 circonstances, ne doit être fourni qu’en échange d’une rémunération.
 2 L’employeur est tenu de remettre au collaborateur un exemplaire du
@@ -114,10 +123,15 @@ se présente personnellement avant l’engagement.
 SECTION II
 Obligations générales
 Art. 5
+
 Devoir de diligence et de fidélité (art. 321a CO)
+
 1 Le collaborateur est tenu d’exécuter personnellement et avec soin la tâche
+
 qui lui est confiée et d’observer les instructions de l’employeur.
+
 2 Il doit respecter l’ordre de la maison, présenter une attitude convenable et
+
 faire preuve de discrétion.
 3 Pendant la durée du contrat, il lui est interdit de travailler pour un tiers
 dans la mesure où il lèse les intérêts de l’employeur.
@@ -141,11 +155,14 @@ SECTION III
 Durée du travail et vacances
 A. Durée du travail et du repos
 Art. 7
+
 Horaire de travail
+
 1 La durée journalière de travail est fixée à neuf heures.
 2 En règle générale, la journée de travail est comprise entre 6 heures le
+
 matin et 20 heures le soir.
-3 Le collaborateur a droit à une ou plusieurs pauses rémunérées d’une
+Le collaborateur a droit à une ou plusieurs pauses rémunérées d’une
 durée totale d’une demi-heure. En cas de communauté domestique,
 l’employeur accorde, en outre, une pause suffisante lors des repas.
 4 Par ailleurs, la journée de travail doit être interrompue pendant une heure,
@@ -153,9 +170,14 @@ au cours de laquelle le collaborateur a le droit de quitter son poste de
 travail.
 5 En établissant l’horaire de travail, l’employeur tient compte des désirs du
 travailleur dans la mesure compatible avec les besoins du ménage.
+3
+
 Art. 8
+
 Travail supplémentaire (art. 321c CO)
+
 1 Lorsque des heures supplémentaires sont accomplies entre 20 heures du
+
 soir et 6 heures du matin, la compensation des heures supplémentaires est
 fixée à 125% des heures de travail, et la rémunération à 150% du salaire.
 2 En général, le repos entre deux journées de travail dure au moins onze
@@ -230,16 +252,19 @@ collaborateur un décompte mentionnant la période de paie, le salaire brut et
 les différentes retenues opérées.
 Art. 12
 Salaires minimaux
-1 Sur l’ensemble du territoire cantonal, les salaires bruts minimaux
+Sur l’ensemble du territoire cantonal, les salaires bruts minimaux
 s’élèvent, par mois, à:
+
+1
+
 Fr.
 
 a) travailleur jusqu’à 20 ans révolus
-2040.–
+2070.–
 b) travailleur de plus de 20 ans sans formation
-2580.–
+2620.–
 c) travailleur qualifié
-3120.–
+3170.–
 2 Les salaires minimaux sont adaptés chaque début d’année à l’indice
 suisse des prix à la consommation (base : novembre de l’année
 précédente ; indice 100 : décembre 1982).
@@ -286,8 +311,11 @@ lui cause intentionnellement ou par négligence.
 indemnisation seulement s’ils se répètent ou qu’ils ont été causés par
 intention ou négligence grave.
 Art. 16
+
 Communauté domestique (art. 328a CO)
+
 1 Lorsque le collaborateur vit dans le ménage de son employeur, celui-ci
+
 lui fournit une chambre particulière, pouvant se fermer à clef. La chambre
 doit satisfaire aux conditions de l’hygiène, être chauffée par temps froid et
 suffisamment éclairée. Les meubles nécessaires sont mis à disposition,
@@ -299,9 +327,13 @@ cause de maladie, d’accident, de grossesse ou d’accouchement,
 l’employeur lui accorde les secours et soins médicaux nécessaires aussi
 longtemps qu’il est tenu de lui garantir le paiement du salaire.
 Art. 17
+
 Assurances sociales
+
 1 L’employeur veille à annoncer tout nouveau collaborateur aux assurances
+
 sociales obligatoires, soit
+
 7
 
 Contrat-type de travail pour les collaborateurs du service de maison – A
@@ -322,10 +354,14 @@ SECTION VI
 Fin du contrat
 A. Conditions
 Art. 18
+
 Temps d’essai (art. 335b CO)
+
 1 Lorsqu’un temps d’essai est prévu, sa durée est fixée à deux mois.
 2 Durant le temps d’essai, le congé peut être donné, de part et d’autre, sept
+
 jours d’avance pour la fin d’une semaine de travail.
+
 Art. 19
 Contrat de durée indéterminée (art. 335c CO)
 Après le temps d’essai, le contrat de durée indéterminée peut être dénoncé,
@@ -358,7 +394,6 @@ le temps nécessaire en vue de la recherche d’un emploi.
 durée des rapports de travail, ainsi que sur la qualité du travail et la
 conduite du collaborateur. A la demande de ce dernier, le certificat ne
 porte que sur la nature et la durée des rapports de travail.
-
 Art. 21
 Indemnité pour longs rapports de service (art. 339c CO)
 L’indemnité pour longs rapports de service se détermine sur la base du
@@ -367,19 +402,28 @@ SECTION VII
 Des contrats spéciaux
 A. Collaborateurs à temps partiel
 Art. 22
+
 Définition
+
 1 Sont soumis aux dispositions dérogatoires ci-dessous les collaborateurs,
+
 payés à l’heure, qui travaillent au moins deux heures par semaine auprès
 d’un ou plusieurs employeurs.
 2 Toutefois, le collaborateur qui travaille au moins dix heures par semaine
 pour le même employeur est soumis aux dispositions générales du CTT,
 pour cette part de son activité. L’article 23 demeure réservé.
 Art. 23
+
 Durée du travail
+
 1 Le collaborateur ne peut s’engager à travailler plus de neuf heures par
+
 jour.
+
 2 Le temps de travail accompli, cas échéant, dans une autre profession est
+
 imputé également sur la durée journalière maximale susmentionnée.
+
 Art. 24
 Salaire minimal
 Pour l’ensemble du territoire cantonal, le salaire minimal brut est fixé à
@@ -418,10 +462,12 @@ nature, celles-ci sont remplacées par une indemnité forfaitaire mensuelle
 fixée selon les normes de l’AVS.
 Art. 29
 Formation
-1 Le collaborateur doit suivre un enseignement pendant 4 heures au
+Le collaborateur doit suivre un enseignement pendant 4 heures au
 minimum par semaine.
 2 En établissant l’horaire de travail, l’employeur veille à lui accorder le
 temps libre nécessaire pour suivre les cours et les préparer.
+1
+
 C. Jeunes volontaires
 Art. 30
 1 Sont soumis aux dispositions dérogatoires des articles 26 à 28 CTT, les
@@ -459,13 +505,20 @@ du CTT.
 1
 
 Art. 32
+
 Surveillance
+
 1 Le Service public de l’emploi surveille l’évolution de l’emploi et des
+
 salaires, et informe les organisations concernées.
+
 2 Il veille à la publication des normes minimales de salaire, ainsi que des
+
 taux d’indemnisation forfaitaire des prestations en nature.
 Art. 33
+
 Entrée en vigueur
+
 1 Le présent contrat-type de travail entre en vigueur le 1er juillet 1989.
 2 Il remplace le contrat-type de travail pour les employés de maison,
 promulgué le 7 mai 1973.
