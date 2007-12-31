@@ -3,22 +3,18 @@ jurisdiction: "SZ"
 number: "215.211"
 title: "Schürf- und Ausbeutungskonzession des Regierungsrates des Kantons Schwyz"
 lang: "de"
-version: "2003-10-28"
-source: "https://www.lexfind.ch/tolv/83241/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/83243/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16854"
 format: "pdf"
 ---
 
 215.211
-Schürf- und Ausbeutungskonzession des Regierungsrates des Kantons Schwyz
-
-1
-
+Schürf- und Ausbeutungskonzession des Regierungsrates des Kantons Schwyz 1
 (Vom 23. Januar 1963)
-Der SEAG, Aktiengesellschaft für schweizerisches Erdöl, St. Gallen (nachfolgend Konzessionär genannt), wird gestützt auf das Konkordat betreffend die
-2
-Schürfung und Ausbeutung von Erdöl vom 24. September 1955 eine Konzession zur Aufsuchung und Ausbeutung von Erdöl im Rahmen der nachfolgenden
-Bestimmungen erteilt.
+Der SEAG, Aktiengesellschaft für schweizerisches Erdöl, St. Gallen (nachfolgend
+Konzessionär genannt), wird gestützt auf das Konkordat betreffend die Schürfung und Ausbeutung von Erdöl vom 24. September 19552 eine Konzession zur
+Aufsuchung und Ausbeutung von Erdöl im Rahmen der nachfolgenden Bestimmungen erteilt.
 Unter Erdöl im Sinne dieser Konzession wird verstanden: Erdöl, Erdgas, Asphalt
 und andere feste und flüssige Bitumina.
 A. Schürfkonzession
@@ -26,14 +22,13 @@ A. Schürfkonzession
 
 Geltungsbereich
 
-Der Konzessionär wird ermächtigt, nördlich einer Linie durch die Koordinatpunkte 688.600 / 203.350, 700.000 / 203.350, 712.250 / 207.000 im Kan3
-ton (Schürfgebiet) gemäss Plan im Anhang nach Erdöl zu schürfen.
+Der Konzessionär wird ermächtigt, nördlich einer Linie durch die Koordinatpunkte 688.600 / 203.350, 700.000 / 203.350, 712.250 / 207.000 im Kanton
+(Schürfgebiet) gemäss Plan3 im Anhang nach Erdöl zu schürfen.
 2.
 
 Dauer der Schürfkonzession
-4
 
-Die Schürfkonzession wird für die Dauer von fünf Jahren erteilt.
+Die Schürfkonzession wird für die Dauer von fünf Jahren erteilt.4
 Wenn nach Ablauf der Schürfkonzession eine Bohrung in Ausführung begriffen
 ist oder Gewähr besteht für ernsthafte Fortsetzung der Forschung nach Erdöl,
 wird das Schürfrecht angemessen verlängert.
@@ -61,25 +56,25 @@ Untersuchungen, Arbeitsprogramm
 Der Konzessionär ist verpflichtet, die Untersuchungen über die Feststellung von
 Erdölvorkommen nach wissenschaftlich anerkannten Methoden in einwandfreier
 Weise durchzuführen.
-SRSZ 1.2.2006
+SRSZ 1.2.2009
 
 1
 
 215.211
-Vor Beginn der Untersuchungen hat der Konzessionär der Konkordatskommission ein generelles Arbeitsprogramm über die Art und die zeitliche Folge der
-Untersuchungsarbeiten vorzulegen.
+Vor Beginn der Untersuchungen hat der Konzessionär der Konkordatskommission ein generelles Arbeitsprogramm über die Art und die zeitliche Folge der Untersuchungsarbeiten vorzulegen.
 6.
 
 Beginn und Fortsetzung der Schürfarbeiten
 
 Spätestens drei Jahre nach Erteilung der Konzession ist im Schürfgebiet der
 dem Konkordat angeschlossenen Kantone (Konkordatsgebiet) mit einer Ölnachweisbohrung (Explorationsbohrung) zu beginnen. Alle ölgeologisch wichtigen
-Schichten sollen wenn möglich gekernt werden. Falls die Konkordatskommission aus wissenschaftlichen oder andern Gründen zusätzliches Kernen wünscht,
-soll dies zu Lasten der dem Konkordat angeschlossenen Kantone ausgeführt
-werden, vorausgesetzt, dass die Bohrung dadurch nicht gefährdet wird.
+Schichten sollen wenn möglich gekernt werden. Falls die Konkordatskommission
+aus wissenschaftlichen oder andern Gründen zusätzliches Kernen wünscht, soll
+dies zu Lasten der dem Konkordat angeschlossenen Kantone ausgeführt werden,
+vorausgesetzt, dass die Bohrung dadurch nicht gefährdet wird.
 Die Konkordatskommission ist vom Beginn, von einer allfälligen Unterbrechung
-und von der Beendigung von Schürfarbeiten in Kenntnis zu setzen. Der Konzessionär ist überdies verpflichtet, der Konkordatskommission vor dem Beginn
-einer Ölnachweisbohrung die geologischen und geophysikalischen Unterlagen zu
+und von der Beendigung von Schürfarbeiten in Kenntnis zu setzen. Der Konzessionär ist überdies verpflichtet, der Konkordatskommission vor dem Beginn einer
+Ölnachweisbohrung die geologischen und geophysikalischen Unterlagen zu
 unterbreiten und eine Karte vorzulegen, auf der die Lage der vorgesehenen
 Bohrung und das mutmassliche Schichtprofil angegeben sind.
 7.
@@ -117,8 +112,9 @@ sowie über die Gesteinsproben verfügen. Alle geologischen und geophysikali2
 schen Feldberichte sowie allfällige weitere Aufnahmen über ausgeführte Schürfarbeiten sind der Konkordatskommission unentgeltlich zur Verfügung zu stellen.
 Der Konzessionär ist verpflichtet, dem Kanton auf verlangen die Futterrohre, die
 im Bohrloch vorhanden sind, gegen eine angemessene Entschädigung zu überlassen. Dasselbe gilt sinngemäss für Anlagen in Schürfschächten und Stollen.
-Führt der Kanton die Schürfarbeiten weiter, so hat er dem Konzessionär gegenüber angemessen an die Lasten beizutragen, die letzterem für die vom Kanton
-in Anspruch genommene Schürfstelle aus Entschädigung an die Grundeigentümer erwachsen sind.
+Führt der Kanton die Schürfarbeiten weiter, so hat er dem Konzessionär gegenüber angemessen an die Lasten beizutragen, die letzterem für die vom Kanton in
+Anspruch genommene Schürfstelle aus Entschädigung an die Grundeigentümer
+erwachsen sind.
 Für diejenigen offenen Schürfschächte, Stollen und Bohrlöcher des Konzessionärs, über die der Kanton zu verfügen wünscht, erlöschen die Verpflichtungen
 des Konzessionärs. Für alle übrigen Schürfstellen behalten sie dagegen unverändert ihre Gültigkeit.
 B. Ausbeutungskonzession
@@ -148,7 +144,7 @@ Finanzierungsausweis und Vereinbarungen
 
 Der Konzessionär hat den Finanzierungsausweis der Ausbeutungsgesellschaft
 der Konkordatskommission bekanntzugeben.
-SRSZ 1.2.2006
+SRSZ 1.2.2009
 
 3
 
@@ -157,8 +153,8 @@ Die Vereinbarung zwischen dem Konzessionär und der Ausbeutungsgesellschaft,
 besonders über die Höhe der an den Konzessionär zu entrichtenden Entschädigung, soll den Verhältnissen angemessen sein und auf die von beiden Seiten
 getragenen oder zu übernehmenden Risiken Rücksicht nehmen.
 Die Vereinbarung unterliegt der Genehmigung durch die Konkordatskommission.
-Die Genehmigung darf nur verweigert werden, wenn die Richtlinien von Absatz
-2 offensichtlich verletzt sind. Im Streitfall entscheidet darüber das Bundesgericht.
+Die Genehmigung darf nur verweigert werden, wenn die Richtlinien von Absatz 2
+offensichtlich verletzt sind. Im Streitfall entscheidet darüber das Bundesgericht.
 13.
 
 Weiterführung der Schürfarbeiten
@@ -166,10 +162,7 @@ Weiterführung der Schürfarbeiten
 Die Ausbeutungskonzession berechtigt und verpflichtet zur Weiterführung der
 Schürfungen im Konkordatsgebiet.
 Sofern der Konzessionär die Schürfarbeiten nicht in einer den Verhältnissen
-angemessenen Weise weiterführt, so setzt die Konkordatskommission dem
-Konzessionär Frist an zur Weiterführung der Schürfarbeiten, insbesondere zur
-Ansetzung weiterer Ölnachweisbohrungen. Erweiterungsbohrungen werden als
-Ölnachweisbohrungen anerkannt.
+angemessenen Weise weiterführt, so setzt die Konkordatskommission dem Konzessionär Frist an zur Weiterführung der Schürfarbeiten, insbesondere zur Ansetzung weiterer Ölnachweisbohrungen. Erweiterungsbohrungen werden als Ölnachweisbohrungen anerkannt.
 Im Falle von Streitigkeiten über den Umfang der auszuführenden Schürfarbeiten
 entscheidet das Bundesgericht. Bei schweren Verletzungen der Schürfverpflichtungen kann das Bundesgericht die Konzession als erloschen erklären, ausgenommen für die Teilgebiete, welche der Konzessionär zur weiteren Ausbeutung
 der bereits erschlossenen Erdölvorkommen benötigt.
@@ -178,8 +171,8 @@ bestimmte Gebiete auf die Weiterführung der Schürfung und damit auf einen
 Teil des Konkordatsgebietes verzichten. Für diese Gebiete hat der Konzessionär
 die Schürfgebühren so lange weiter zu bezahlen, als für sie keine neuen Konzessionen erteilt werden.
 Sind für das Gebiet, auf welches der Konzessionär verzichtet hat, Bewerber um
-die Erteilung einer neuen Konzession vorhanden, so ist dem früheren Konzessionär eine angemessene Frist anzusetzen, innert welcher er zu erklären hat, ob
-er seinen Verzicht gemäss Absatz 4 zurücknehmen will.
+die Erteilung einer neuen Konzession vorhanden, so ist dem früheren Konzessionär eine angemessene Frist anzusetzen, innert welcher er zu erklären hat, ob er
+seinen Verzicht gemäss Absatz 4 zurücknehmen will.
 14.
 
 Ausbeutung anderer Mineralien
@@ -194,20 +187,18 @@ die betreffende Bohrung nachweisbar entstandenen Kosten angemessen zu
 vergüten, sofern kein Erdöl gefunden oder auf dessen Ausbeutung verzichtet
 wird.
 Wenn der Kanton die gefundenen Lager durch Dritte ausbeuten lassen will, so
-hat der Konzessionär unter gleichen Bedingungen ein Vorzugsrecht auf die
-Ausbeutung aller gefundenen Mineralien, mit Ausnahme des Steinsalzes und
-der Sole.
+hat der Konzessionär unter gleichen Bedingungen ein Vorzugsrecht auf die Ausbeutung aller gefundenen Mineralien, mit Ausnahme des Steinsalzes und der
+Sole.
 4
 
 215.211
-15.
-
-5
+15. 5
 
 Organisation der Ausbeutungsgesellschaft
 
-Die Statuten der Ausbeutungsgesellschaft sowie spätere Änderungen unterliegen der Genehmigung der Konkordatskommission. Die Genehmigung ist zu
-erteilen, wenn der Inhalt der Statuten mit den Konkordats- und Konzessionsbestimmungen im Einklang steht.
+Die Statuten der Ausbeutungsgesellschaft sowie spätere Änderungen unterliegen
+der Genehmigung der Konkordatskommission. Die Genehmigung ist zu erteilen,
+wenn der Inhalt der Statuten mit den Konkordats- und Konzessionsbestimmungen im Einklang steht.
 16.
 
 Vertretung der Kantone in der Ausbeutungsgesellschaft
@@ -215,9 +206,9 @@ Vertretung der Kantone in der Ausbeutungsgesellschaft
 Die Konkordatskommission hat das Recht, im Sinne von Artikel 762 OR einen
 Vertreter mit Sitz und Stimme in den Verwaltungsrat der Ausbeutungsgesellschaft abzuordnen. Übernimmt die Schürfgesellschaft auch die Ausbeutung, so
 richtet sich die Vertretung nach Ziffer 4.
-Falls die dem Konkordat angeschlossenen Kantone von ihrem Rechte zur finanziellen Beteiligung an der Ausbeutungsgesellschaft Gebrauch machen, ist ausserdem durch die Statuten den Kantonen das für die Generalversammlung
-verbindliche Vorschlagsrecht für ihre Vertretung im Verwaltungsrat einzuräumen. Machen die Kantone keine verbindlichen Vorschläge, so ist die Generalversammlung in der Wahl der Kantonsvertreter frei. Die Vertretung aller Kantone
-im Verwaltungsrat muss ihrer gesamten Beteiligung am Aktienkapital entsprechen, wobei Bruchzahlen von Dreivierteln an aufzurunden sind.
+Falls die dem Konkordat angeschlossenen Kantone von ihrem Rechte zur finanziellen Beteiligung an der Ausbeutungsgesellschaft Gebrauch machen, ist ausserdem durch die Statuten den Kantonen das für die Generalversammlung verbindliche Vorschlagsrecht für ihre Vertretung im Verwaltungsrat einzuräumen.
+Machen die Kantone keine verbindlichen Vorschläge, so ist die Generalversammlung in der Wahl der Kantonsvertreter frei. Die Vertretung aller Kantone im Verwaltungsrat muss ihrer gesamten Beteiligung am Aktienkapital entsprechen,
+wobei Bruchzahlen von Dreivierteln an aufzurunden sind.
 17.
 
 Sitz der Ausbeutungsgesellschaft
@@ -243,8 +234,7 @@ Die Ausbeutungsgesellschaft ist verpflichtet, die Landesinteressen in jeder
 Hinsicht zu wahren.
 Die gesamte Produktion soll in erster Linie dem Inlandmarkt zur Verfügung
 gestellt werden.
-
-SRSZ 1.2.2006
+SRSZ 1.2.2009
 
 5
 
@@ -268,10 +258,11 @@ Gebäude usw., fallen nach achtzig Jahren mit allen Rechten unentgeltlich und
 unbelastet dem Kanton anheim.
 Bei Heimfall ist für die Maschinen, Geräte, Werkzeuge, Transportmaterial und
 bewegliche Anlagen eine angemessene Entschädigung zu bezahlen. Vorräte an
-geförderten Rohmaterialien hat der Kanton zum Selbstkostenpreis zu übernehmen. Ist der Selbstkostenpreis höher als der Marktpreis, so ist nur der letztere
-zu vergüten.
-Der Konzessionär ist verpflichtet, beim Heimfall dem Kanton auf dessen Verlangen weitere als die in Absatz 1 genannten Anlagen, die mit der Ausbeutung
-und Aufbereitung von Erdöl in Zusammenhang stehen, gegen eine angemessene, den dannzumaligen Sachwert nicht übersteigende Entschädigung abzutreten.
+geförderten Rohmaterialien hat der Kanton zum Selbstkostenpreis zu übernehmen. Ist der Selbstkostenpreis höher als der Marktpreis, so ist nur der letztere zu
+vergüten.
+Der Konzessionär ist verpflichtet, beim Heimfall dem Kanton auf dessen Verlangen weitere als die in Absatz 1 genannten Anlagen, die mit der Ausbeutung und
+Aufbereitung von Erdöl in Zusammenhang stehen, gegen eine angemessene, den
+dannzumaligen Sachwert nicht übersteigende Entschädigung abzutreten.
 Der Kanton ist berechtigt, in die dannzumal bestehenden Lieferungsverträge
 einzutreten.
 Vom Heimfall sind ausgeschlossen: Sämtliche Anlagen, die nicht direkt der
@@ -337,16 +328,14 @@ Bewerbern den Vorzug.
 Der Kanton hat dem Konzessionär das Angebot eines Dritten mitzuteilen und
 ihm eine Frist von drei Monaten zum Eintreten in dieses Angebot anzusetzen.
 C. Gemeinsame Bestimmungen
-26.
-
-6
+26. 6
 
 Art der Schürf- und Ausbeutungsarbeiten
 
 Dem Konzessionär ist die Anwendung sämtlicher Methoden, die die Erforschung
 des Vorhandenseins und der Ausbeutung von Erdöl zum Ziele haben, gestattet,
 jedoch mit nachfolgenden Einschränkungen:
-SRSZ 1.2.2006
+SRSZ 1.2.2009
 
 7
 
@@ -374,19 +363,21 @@ und die erforderlichen Bewilligungen bei der zuständigen Stelle einzuholen.
 
 Kontrolle der technischen Arbeiten
 
-Der Konzessionär ist verpflichtet, über alle ausgeführten Schürfarbeiten Register zu führen, welche, den neuesten Erkenntnissen entsprechend, die Ergebnisse der Arbeiten enthalten.
-Wenn Bohrungen über 25 m Tiefe ausgeführt werden, so sind genaue Bohrprotokolle zu führen, in denen nach den neuesten Erkenntnissen fortlaufend genaue Aufzeichnungen über die Art des Bohrbetriebes und die dabei gemachten
-Beobachtungen gemacht werden müssen. Von jeder derartigen Bohrung ist
-ferner ein Profil zu erstellen, auf dem die Lage, die technischen und die geologischen Verhältnisse der Bohrung angegeben sind.
-Alle Gesteinsproben aus tieferen Bohrungen sind, soweit sie nicht für Spezialuntersuchungen oder für den eigenen Bedarf benötigt werden, bis zur Beendigung der jeweiligen Bohrung sorgfältig aufzubewahren und darnach der Konkordatskommission zur Verfügung zu stellen.
+Der Konzessionär ist verpflichtet, über alle ausgeführten Schürfarbeiten Register
+zu führen, welche, den neuesten Erkenntnissen entsprechend, die Ergebnisse
+der Arbeiten enthalten.
+Wenn Bohrungen über 25 m Tiefe ausgeführt werden, so sind genaue Bohrprotokolle zu führen, in denen nach den neuesten Erkenntnissen fortlaufend genaue
+Aufzeichnungen über die Art des Bohrbetriebes und die dabei gemachten Beobachtungen gemacht werden müssen. Von jeder derartigen Bohrung ist ferner
+ein Profil zu erstellen, auf dem die Lage, die technischen und die geologischen
+Verhältnisse der Bohrung angegeben sind.
+Alle Gesteinsproben aus tieferen Bohrungen sind, soweit sie nicht für Spezialuntersuchungen oder für den eigenen Bedarf benötigt werden, bis zur Beendigung
+der jeweiligen Bohrung sorgfältig aufzubewahren und darnach der Konkordatskommission zur Verfügung zu stellen.
 28.
 
 Berichterstattung
 
 Der Konzessionär ist verpflichtet, auf das Ende jedes Kalendervierteljahres über
-die ausgeführten Arbeiten und die erzielten geologischen Ergebnisse der Kon-
-
-8
+die ausgeführten Arbeiten und die erzielten geologischen Ergebnisse der Kon8
 
 215.211
 kordatskommission schriftlichen Bericht zu erstatten, begleitet von Karten und
@@ -424,9 +415,7 @@ Stand der Technik entsprechen. Die Verpflichtung, eine verlassene Ausbeutungsste
 Verlassene Schächte sind durch den Aushub wieder fachtechnisch auszufüllen.
 Der frühere Zustand ist soweit möglich wieder herzustellen.
 Aufgegebene Bohrlöcher sind so abzuschliessen, dass das Eindringen von Ober
-flächenwasser verhindert wird. Bohrlöcher, in denen Gas festgestellt oder ge-
-
-SRSZ 1.2.2006
+flächenwasser verhindert wird. Bohrlöcher, in denen Gas festgestellt oder geSRSZ 1.2.2009
 
 9
 
@@ -447,10 +436,10 @@ der Bohrung, so abzuschliessen, dass gemeinschädliche Einwirkungen, namentlich 
 
 Fundgegenstände
 
-Werden Altertümer oder andere Gegenstände von wissenschaftlichem Wert
-gefunden, so gelangen diese unentgeltlich in das Eigentum des Staates (Art.
-724 ZGB). Solche Funde sind unverzüglich dem Regierungsrat anzuzeigen, der
-die erforderlichen Anordnungen zur Verwahrung der Fundgegenstände veranlassen wird.
+Werden Altertümer oder andere Gegenstände von wissenschaftlichem Wert gefunden, so gelangen diese unentgeltlich in das Eigentum des Staates (Art. 724
+ZGB). Solche Funde sind unverzüglich dem Regierungsrat anzuzeigen, der die
+erforderlichen Anordnungen zur Verwahrung der Fundgegenstände veranlassen
+wird.
 33.
 
 Benutzung fremden Grundeigentums
@@ -461,8 +450,10 @@ Der Erwerb des Grundeigentums und anderer damit zusammenhängender, für
 die Schürfarbeiten, den Ausbeutungs-, Verarbeitungs- und Transportbetrieb
 notwendiger Rechte ist ausschliesslich Sache des Konzessionärs.
 Die Expropriation erfolgt nach den gesetzlichen Vorschriften über die Enteignung.
-Der Regierungsrat kann vom Konzessionär den Nachweis über die Notwendigkeit zur Inanspruchnahme fremden Grundeigentums verlangen.
-Die Konkordatskommission und die Kantone erklären sich bereit, dem Konzessionär ausserhalb des Expropriationsverfahrens bei der Inanspruchnahme fremden Grundeigentums nötigenfalls behilflich zu sein.
+Der Regierungsrat kann vom Konzessionär den Nachweis über die Notwendigkeit
+zur Inanspruchnahme fremden Grundeigentums verlangen.
+Die Konkordatskommission und die Kantone erklären sich bereit, dem Konzessionär ausserhalb des Expropriationsverfahrens bei der Inanspruchnahme fremden
+Grundeigentums nötigenfalls behilflich zu sein.
 34.
 
 Aufsicht
@@ -478,16 +469,15 @@ Anlagen zu gestatten. Für die ölgeologischen Fragen sind als Experten erfahren
 Ölgeologen beizuziehen.
 Die generellen Pläne für die Ausbeutung und die Betriebsreglemente sind der
 Konkordatskommission zur Kenntnisnahme vorzulegen.
-Sämtliche Aufsichtsorgane, Behördemitglieder, Experten usw. sind verpflichtet,
-gegenüber Dritten über alle Wahrnehmungen und Kenntnisse im Zusammenhang mit der Tätigkeit des Konzessionärs das strengste Stillschweigen zu beobachten.
+Sämtliche Aufsichtsorgane, Behördemitglieder, Experten usw. sind verpflichtet, gegenüber Dritten über alle Wahrnehmungen und Kenntnisse im Zusammenhang mit der Tätigkeit des Konzessionärs das strengste Stillschweigen zu
+beobachten.
 35.
 
 Haftung für Schäden
 
 Für alle Schäden und Ansprüche, welche durch die Ausübung der Konzessionsrechte, insbesondere durch die Bohrungen und Grabungen oder die damit in
-Zusammenhang stehenden Arbeiten an der Oberfläche oder im Erdinnern erwachsen, haftet ausschliesslich der Konzessionär. Er ist verpflichtet, sich vor
-der Ausübung der Konzessionsrechte bei der Konkordatskommission über den
-Abschluss einer hinreichenden Haftpflichtversicherung auszuweisen.
+Zusammenhang stehenden Arbeiten an der Oberfläche oder im Erdinnern erwachsen, haftet ausschliesslich der Konzessionär. Er ist verpflichtet, sich vor der
+Ausübung der Konzessionsrechte bei der Konkordatskommission über den Abschluss einer hinreichenden Haftpflichtversicherung auszuweisen.
 36.
 
 Sicherungsmassnahmen
@@ -497,9 +487,7 @@ jederzeit auf alle ihr notwendig erscheinenden Sicherheitsmassnahmen aufmerksam 
 Droht Schaden für Leben oder Gesundheit oder werden sonstige öffentliche
 Interessen schwer gefährdet, so kann die Konkordatskommission zur Behebung
 der Gefährdung die Einstellung des Betriebes anordnen.
-37.
-
-7
+37. 7
 
 Bevorzugung einheimischer Industrie und Arbeit
 
@@ -507,18 +495,17 @@ Die Betriebsgesellschaft hat die in gleichen oder ähnlichen Betrieben üblichen
 Lohn- und Arbeitsbedingungen einzuhalten.
 
 D. Finanzielle Bestimmungen
-38.
-
-8
+38. 8
 
 Schürfgebühr
 
-Als Entgelt für die Überlassung des Schürfrechtes hat der Konzessionär folgende Entschädigungen zu leisten:
+Als Entgelt für die Überlassung des Schürfrechtes hat der Konzessionär folgende
+Entschädigungen zu leisten:
 1. Eine einmalige Erteilungsgebühr von Fr. 500.-.
 2. Eine jährliche Abgabe von Fr. 3.- für jeden Quadratkilometer Oberfläche des
 Konkordatsgebietes.
 3. Eine Gebühr von Fr. 5000.- für jede im Kanton angesetzte Ölnachweisbohrung, ausgenommen für Erweiterungsbohrungen.
-SRSZ 1.2.2006
+SRSZ 1.2.2009
 
 11
 
@@ -527,9 +514,9 @@ SRSZ 1.2.2006
 
 Produktionsabgabe
 
-Als Entgelt für die Überlassung des Rechtes zur Gewinnung von Erdöl verpflichtet sich der Konzessionär zu einer Produktionsabgabe (Royalty), die in Prozenten der im Konkordatsgebiet erzielten Jahresproduktion berechnet wird.
+Als Entgelt für die Überlassung des Rechtes zur Gewinnung von Erdöl verpflichtet sich der Konzessionär zu einer Produktionsabgabe (Royalty), die in Prozenten
+der im Konkordatsgebiet erzielten Jahresproduktion berechnet wird.
 Die Produktionsabgabe beträgt
-
 5%
 für die ersten
 300 000 t
@@ -566,8 +553,7 @@ Die Produktion von Erdgas, Asphalt und andern festen und flüssigen Bitumina
 wird in eine unter Berücksichtigung des Gewinnungsortes wirtschaftlich gleichwertige Menge Erdöl umgerechnet und für die Berechnung der Produktionsabgabe zur Erdölproduktion hinzugeschlagen. Im Falle von Meinungsverschiedenheiten entscheidet ein Schiedsgericht im Sinne von Ziff. 21, Abs. 6.
 Die Höhe der Produktion wird von der Konkordatskommission im Einvernehmen
 mit dem Konzessionär festgestellt. Der Berechnung der Produktionsabgabe wird
-nur die kaufmännisch verwertbare Menge (ohne Eigenverbrauch) zugrunde
-gelegt. Der Konzessionär ist verpflichtet, der Konkordatskommission alle dazu
+nur die kaufmännisch verwertbare Menge (ohne Eigenverbrauch) zugrunde gelegt. Der Konzessionär ist verpflichtet, der Konkordatskommission alle dazu
 notwendigen Unterlagen zur Verfügung zu stellen.
 Der Kanton ist verpflichtet, seinen Produktionsanteil dem Konzessionär zum
 Marktwert abzugeben. Als Marktwert gilt der Preis, welchen die Ausbeutungsgesellschaft beim Verkauf ihres Rohöls erzielen könnte.
@@ -575,12 +561,10 @@ Marktwert abzugeben. Als Marktwert gilt der Preis, welchen die Ausbeutungsgesell
 
 Beteiligung am Aktienkapital
 
-Die Kantone haben das Recht, sich innert eines Jahres nach Erteilung des
-Ausbeutungsrechtes oder bei der Gründung der Ausbeutungsgesellschaft, sofern
-diese erst später erfolgt, mit höchstens 25 % am Aktienkapital sowohl der
-Ausbeutungsgesellschaft als auch der Schürfgesellschaft zu beteiligen. Dabei
-sollen die Kantone den Gründeraktionären gleichgestellt sein in der Weise, dass
-sie nachträglich im Verhältnis ihrer Beteiligung alle Lasten übernehmen, die von
+Die Kantone haben das Recht, sich innert eines Jahres nach Erteilung des Ausbeutungsrechtes oder bei der Gründung der Ausbeutungsgesellschaft, sofern
+diese erst später erfolgt, mit höchstens 25 % am Aktienkapital sowohl der Ausbeutungsgesellschaft als auch der Schürfgesellschaft zu beteiligen. Dabei sollen
+die Kantone den Gründeraktionären gleichgestellt sein in der Weise, dass sie
+nachträglich im Verhältnis ihrer Beteiligung alle Lasten übernehmen, die von
 den Gründern getragen worden sind und im Verhältnis ihrer Beteiligung alle
 Vorteile erlangen, die den Gründern zustehen.
 Die Regelung der Beteiligung innerhalb der dem Konkordat angeschlossenen
@@ -617,8 +601,8 @@ Vorbehalten bleibt der teilweise Verzicht gemäss Ziff. 13, Abs. 4.
 
 Erlöschen der Konzession
 
-Bei schwerer Verletzung der Konzessionsbestimmungen setzt die Konkordatskommission dem Konzessionär eine angemessene Frist zur nachträglichen
-Erfüllung der Konzessionsbestimmungen. Nach unbenütztem Fristablauf erlischt die Konzession.
+Bei schwerer Verletzung der Konzessionsbestimmungen setzt die Konkordatskommission dem Konzessionär eine angemessene Frist zur nachträglichen Erfüllung der Konzessionsbestimmungen. Nach unbenütztem Fristablauf erlischt die
+Konzession.
 Die Konzession erlischt ferner mit der Eröffnung des Konkurses über den Konzessionär sowie mit dem Verzicht auf die Konzession im Sinne von Ziffer 42.
 44.
 
@@ -638,7 +622,7 @@ Auslegung und Handhabung der Konzession sollen, soweit dies nach der Bundesgeset
 Erledigung.
 Sofern sich Streitigkeiten aus den Anordnungen der Konkordatskommission
 ergeben, werden die Kantone durch die Konkordatskommission vertreten.
-SRSZ 1.2.2006
+SRSZ 1.2.2009
 
 13
 
@@ -647,42 +631,39 @@ SRSZ 1.2.2006
 
 Inkrafttreten
 
-Die Konzession tritt rückwirkend auf den 1. September 1962 in Kraft.
-
-9 10
+Die Konzession tritt rückwirkend auf den 1. September 1962 in Kraft.9 10 11
 
 1
-
-GS 14-666 und Änderungen vom 23. Juni 1998 (GS 19-311) und vom 26. August 2003 (GS
-21-51).
+GS 14-666 und Änderungen vom 23. Juni 1998 (GS 19-311), vom 26. August 2003 (GS 2151) und vom 14. August 2007 (GS 21-139).
 2
 GS 14-621.
 3
-4
-5
-6
-7
-8
-
 Vergleiche GS 14-683.
-Am 26. August 2003 bis am 31. Dezember 2008 verlängert.
+4
+Am 14. August 2007 bis am 31. Dezember 2013 verlängert.
+5
 Abs. 2 bis 4 am 23. Juni 1998 aufgehoben.
+6
 Ziff. 8 in der Fassung vom 23. Juni 1998.
+7
 Abs. 1 und 2 am 23. Juni 1998 aufgehoben.
+8
 Ziffer 2 in der Fassung vom 26. August 2003.
-
 9
-
 Änderung vom 23. Juni 1998 ist am 23. Juni 1998 durch Zustimmung der anderen Kantone:
-Zürich am 27. Mai 1998, St. Gallen am 21. April 1998, Aargau am 6. Juli 1998, Thurgau am 16.
-Juni 1998, Appenzell Ausserrhoden am 5. Mai 1998, Appenzell Innerrhoden am 9. Juni 1998,
-Zug am 31. März 1998 und Schaffhausen am 23. Juni 1998, in Rechtskraft erwachsen (Abl
-1998 1434).
+Zürich am 27. Mai 1998, St. Gallen am 21. April 1998, Aargau am 6. Juli 1998, Thurgau am
+16. Juni 1998, Appenzell Ausserrhoden am 5. Mai 1998, Appenzell Innerrhoden am 9. Juni
+1998, Zug am 31. März 1998 und Schaffhausen am 23. Juni 1998, in Rechtskraft erwachsen
+(Abl 1998 1434).
 10
 Änderung vom 26. August 2003 ist am 28. Oktober 2003 durch Zustimmung der anderen
-Kantone: Zürich am 10. September 2003, St. Gallen am 12. August 2003, Aargau am 27. August
-2003, Thurgau am 28. Oktober 2003, Appenzell Ausserrhoden am 19. August 2003, Appenzell
-Innerrhoden am 23. September 2003, Zug am 12. August 2003, Glarus am 9. September 2003
-und Schaffhausen am 26. August 2003, in Rechtskraft erwachsen (Abl 2005 2074).
+Kantone: Zürich am 10. September 2003, St. Gallen am 12. August 2003, Aargau am 27.
+August 2003, Thurgau am 28. Oktober 2003, Appenzell Ausserrhoden am 19. August 2003,
+Appenzell Innerrhoden am 23. September 2003, Zug am 12. August 2003, Glarus am 9. September 2003 und Schaffhausen am 26. August 2003, in Rechtskraft erwachsen (Abl 2005
+2074).
+11
+Gemäss Mitteilung der Konkordatskommission vom 18. Januar 2008 haben ausser Aargau alle
+Konkordatskantone der Konzessionsverlängerung bis Ende 2007 zugestimmt. Somit ist die
+Änderung per 1. Januar 2008 in Rechtskraft erwachsen. Aargau ist nicht mehr Konkordatskanton.
 
 14
