@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "922.10"
 title: "Loi sur la faune sauvage"
 lang: "fr"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/61762/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/61764/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11668"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ février
 1995
 
 Loi
-sur la faune sauvage
+sur la faune sauvage (LFS)
 
 Etat au
 er
-1 septembre 2007
+1 janvier 2008
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la chasse et la protection des mammifères et oiseaux
@@ -61,8 +61,6 @@ protégés
 
 Art. 5
 
-Droit applicable
-
 1
 
 Les animaux protégés sont ceux dont la chasse n'est pas autorisée.
@@ -71,6 +69,8 @@ Les animaux protégés sont ceux dont la chasse n'est pas autorisée.
 
 En dehors des périodes de chasse, la protection s'étend à l'ensemble de la
 faune.
+Droit applicable
+
 Art. 6 La conservation de la faune et la chasse dans le canton sont régies
 par:
 a) la convention relative aux zones humides d'importance internationale
@@ -269,6 +269,10 @@ Mesures
 d'encouragement
 
 Art. 16 Le Conseil d'Etat peut prendre des mesures en vue d'encourager:
+a) la recherche dans le domaine de la connaissance de la faune;
+b) l'étude de la gestion de la faune et de l'aménagement des milieux qui lui
+sont favorables;
+c) la lutte contre les maladies de la faune sauvage.
 
 Régulation de
 populations
@@ -282,12 +286,6 @@ Marquage
 
 Art. 18 1L'autorité compétente délivre les autorisations nécessaires pour les
 campagnes de marquage des mammifères et des oiseaux.
-
-a) la recherche dans le domaine de la connaissance de la faune;
-b) l'étude de la gestion de la faune et de l'aménagement des milieux qui lui
-sont favorables;
-c) la lutte contre les maladies de la faune sauvage.
-
 2
 
 Elle en fixe les conditions et détermine les renseignements qui doivent lui être
@@ -351,7 +349,7 @@ c) par le maintien des prédateurs en proportion convenable.
 Compétences du
 Conseil d'Etat
 
-Art. 26 1Le Conseil d'Etat définit les mesures générales de gestion de la
+Art. 2618) 1Le Conseil d'Etat définit les mesures générales de gestion de la
 faune; il arrête notamment les principes d'exécution du plan de tir.
 2
 
@@ -363,6 +361,14 @@ limiter la chasse en tout temps, si les circonstances l'exigent.
 De manière générale, il exerce toutes les compétences dévolues au canton
 par la loi fédérale sur la chasse et la protection des mammifères et oiseaux
 sauvages, à moins que la présente loi ne désigne une autre autorité.
+4
+
+Il signe des conventions-programmes avec la Confédération sur la base
+desquelles le canton reçoit des indemnités globales pour la gestion et
+l’amélioration de la biodiversité, pour la surveillance ainsi que pour
+l’indemnisation des dommages causés par la faune sauvage dans les réserves
+de sauvagine et d’oiseaux migrateurs, d’importance internationale et nationale
+ainsi que dans les districts francs fédéraux.
 
 CHAPITRE 4
 Chasse
@@ -398,6 +404,15 @@ La commission est notamment consultée:
 a) sur les mesures à prendre pour assurer la conservation de la faune et de
 ses biotopes dans le canton de Neuchâtel, ainsi que l'exploitation équilibrée
 par la chasse des populations de gibier;
+17)
+18)
+
+Abrogés par L du 22 mai 1996 (FO 1996 N° 39) avec effet au 1er janvier 1996
+Teneur selon L du 6 novembre 2007 (FO 2007 N° 86)
+
+5
+
+922.10
 b) sur les projets de lois et de règlements;
 c) sur l'utilisation du fonds cantonal pour la conservation de la faune;
 d) sur les repeuplements de gibier.
@@ -405,13 +420,6 @@ d) sur les repeuplements de gibier.
 
 Elle propose en outre les mesures qui lui paraissent nécessaires.
 
-17)
-
-Abrogés par L du 22 mai 1996 (FO 1996 N° 39) avec effet au 1er janvier 1996
-
-5
-
-922.10
 Section 2: Permis de chasse
 Principe
 
@@ -474,7 +482,7 @@ Autorisation
 annuelle de
 chasse
 
-Art. 3418) 1Les titulaires du permis de chasser dans le canton peuvent obtenir
+Art. 3419) 1Les titulaires du permis de chasser dans le canton peuvent obtenir
 une autorisation annuelle de chasse.
 2
 
@@ -482,9 +490,16 @@ Cette autorisation est accordée contre paiement d'une contribution de base de
 400 francs et des taxes supplémentaires suivantes, par catégorie de gibier:
 Fr.
 
+– chevreuil et carnassiers ..............................................................
+19)
+
 6
 
-–
+Teneur selon L du 2 décembre 2003 (FO 2003 N° 95)
+
+330.–
+
+922.10
 –
 –
 –
@@ -492,7 +507,6 @@ Fr.
 –
 –
 
-chevreuil et carnassiers ..............................................................
 sanglier .......................................................................................
 chamois ......................................................................................
 lièvre ...........................................................................................
@@ -500,11 +514,6 @@ gibier à plumes ...............................................................
 gibier d'eau .................................................................................
 bécasse ......................................................................................
 
-18)
-
-Teneur selon L du 2 décembre 2003 (FO 2003 N° 95)
-
-330.–
 150.–
 200.–
 100.–
@@ -512,7 +521,6 @@ Teneur selon L du 2 décembre 2003 (FO 2003 N° 95)
 100.–
 50.–
 
-922.10
 3
 
 La contribution de base et les taxes supplémentaires sont doublées pour les
@@ -572,6 +580,10 @@ La durée du retrait est de trois ans au minimum si la personne s'est déjà vu
 interdire la chasse pour un motif semblable dans les cinq années précédentes.
 Elle est de dix ans au minimum en cas de mise en danger intentionnelle de la
 vie d'autrui.
+
+7
+
+922.10
 Nouvel examen
 
 Art. 37 1A l'issue de la période de retrait, la délivrance du permis peut être
@@ -582,10 +594,6 @@ possède plus les connaissances nécessaires pour l'exercice de la chasse.
 
 L'examen est obligatoire si le permis a été retiré pour une durée de cinq ans
 ou plus.
-
-7
-
-922.10
 Poursuites
 pénales
 
@@ -648,15 +656,15 @@ d) en dehors des périodes fixées par le Conseil d'Etat.
 Art. 43 La chasse est également interdite:
 a) dans les zones protégées par le droit fédéral et les réserves naturelles du
 canton;
+
+8
+
+922.10
 b) là où elle est de nature à mettre en danger les personnes, les animaux
 domestiques ou les choses, en particulier à moins de 100 mètres des
 bâtiments d'habitation;
 c) dans les cimetières;
 d) dans les vignes;
-
-8
-
-922.10
 e) dans les champs cultivés, les cultures maraîchères et les vergers, avant la
 récolte, ainsi que dans les champs fraîchement ensemencés, sauf accord
 du propriétaire ou de l'ayant droit;
@@ -723,6 +731,9 @@ animaux domestiques ou des choses, soit directement, soit par ricochet.
 
 En dehors de l'action de chasse, toute arme doit être déchargée.
 
+9
+
+922.10
 Tir du gibier
 
 Art. 48 1Le tir du gibier doit être accompli à distance adéquate, avec des
@@ -732,10 +743,6 @@ retard.
 
 Le chasseur a l'obligation de rechercher le gibier blessé immédiatement après
 le tir.
-
-9
-
-922.10
 3
 
 Le Conseil d'Etat précise les modalités d'application du présent article. Il fixe
@@ -749,15 +756,15 @@ Dommages causés par la faune
 Mesures de
 protection
 
-Art. 50 1Les propriétaires et leurs ayants droit sont tenus de prendre, dans
+Art. 5020) 1Les propriétaires et leurs ayants droit sont tenus de prendre, dans
 toute la mesure du possible, les précautions nécessaires pour protéger les
 animaux domestiques, les biens-fonds et les cultures contre les dommages
 que la faune sauvage est susceptible de leur causer.
 2
 
 Dans les forêts, les mesures de protection nécessaires sont décidées et
-exécutées en collaboration avec le service cantonal des forêts, afin de
-maintenir l'équilibre sylvocynégétique.
+exécutées en collaboration avec l’unité administrative chargée des forêts, afin
+de maintenir l’équilibre sylvocynégétique.
 Légitime défense
 a) dans les
 bâtiments
@@ -792,18 +799,6 @@ insectes et les
 petits rongeurs
 
 Art. 53 Ne sont pas soumises à autorisation:
-
-Mesures décidées
-par l'autorité
-
-Art. 54 1L'autorité compétente peut décider en tout temps des mesures
-contre certaines espèces de gibier ou contre les espèces protégées désignées
-par le Conseil fédéral qui causent des dommages importants dans les
-habitations et leurs dépendances, dans certains ouvrages ou installations
-techniques, parmi les animaux domestiques, dans les cultures ou en forêt.
-
-10
-
 a) les mesures individuelles de protection et de défense contre les insectes ou
 d'autres sortes d'invertébrés, ainsi que les petits rongeurs, en tant qu'ils
 portent atteinte à l'intégrité corporelle ou aux biens des personnes;
@@ -812,7 +807,21 @@ pour lutter contre les insectes ou d'autres sortes d'invertébrés, ainsi que le
 petits rongeurs qui causent des dommages importants dans les cultures et
 en forêt.
 
+20)
+
+10
+
+Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
+
 922.10
+Mesures décidées
+par l'autorité
+
+Art. 54 1L'autorité compétente peut décider en tout temps des mesures
+contre certaines espèces de gibier ou contre les espèces protégées désignées
+par le Conseil fédéral qui causent des dommages importants dans les
+habitations et leurs dépendances, dans certains ouvrages ou installations
+techniques, parmi les animaux domestiques, dans les cultures ou en forêt.
 2
 
 En principe, ces mesures sont exécutées par les agents de la police de la
@@ -862,11 +871,11 @@ Surveillance
 Agents, de la
 police de la faune
 
-Art. 5819) Ont qualité d'agents de la police de la faune:
-a) le chef du service chargé de la conservation de la faune et les gardes-faune
+Art. 5821) Ont qualité d'agents de la police de la faune:
+a) le chef de l’unité administrative responsable de la faune et les gardes-faune
 permanents;
 b) les gardes-faune auxiliaires;
-c) les agents du service des forêts;
+c) les agents de l’unité administrative responsable des forêts;
 d) les agents de la police neuchâteloise et les employés chargés de tâches de
 police communale;
 e) les gardes-frontière fédéraux, dans la mesure prévue par la législation
@@ -877,11 +886,19 @@ Légitimation
 Art. 59 Les agents de la police de la faune doivent être en mesure de justifier
 leur qualité s'ils en sont requis.
 
+21)
+
+Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1er septembre 2007 et L du 7
+novembre 2007 (FO 2007 N° 86)
+
+11
+
+922.10
 Gardes-faune
 permanents
 
-Art. 60 1Les gardes-faune permanents sont des fonctionnaires rattachés au
-service chargé de la conservation de la faune.
+Art. 6022) 1Les gardes-faune permanents sont des fonctionnaires rattachés à
+l’unité administrative responsable de la faune.
 2
 
 Ils sont assermentés, portent l'uniforme et sont en principe armés pour
@@ -890,14 +907,6 @@ accomplir leur service.
 
 Leur nomination est subordonnée aux conditions fixées par le Conseil d'Etat
 en matière de connaissances et de formation professionnelle.
-19)
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et L du 20 février 2007 (RSN 561.1) avec
-effet au 1er septembre 2007
-
-11
-
-922.10
 4
 
 Ils sont astreints à suivre des cours de formation et de perfectionnement.
@@ -961,9 +970,19 @@ information convenable du public.
 b) tâches
 spéciales
 
-Art. 65 1Les gardes-faune permanents et les gardes-faune auxiliaires sont en
-outre chargés:
+Art. 6523) 1Les gardes-faune permanents et les gardes-faune auxiliaires sont
+en outre chargés:
 a) de collaborer à la protection, la surveillance et l'entretien des biotopes;
+
+22)
+23)
+
+12
+
+Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
+Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
+
+922.10
 b) d'observer, de surveiller et de chercher à dénombrer les animaux
 appartenant à la faune sauvage;
 c) de leur assurer les conditions de vie qui leur sont nécessaires et de les
@@ -973,13 +992,9 @@ d) de collaborer aux mesures de prévention contre les dommages causés par
 la faune;
 e) de prendre toutes mesures utiles à l'égard des animaux morts, blessés,
 malades, faibles ou abandonnés.
-
-12
-
-922.10
 2
 
-Selon les besoins, le chef du service chargé de la conservation de la faune
+Selon les besoins, le chef du l’unité administrative responsable de la faune
 peut leur confier d'autres missions, il peut également recourir à d'autres
 personnes pour certaines tâches.
 Droits et
@@ -1040,6 +1055,9 @@ ou capturés de manière illicite sont toujours séquestrés.
 
 Les biens séquestrés sont remis à l'autorité judiciaire compétente.
 
+13
+
+922.10
 3
 
 Si un bien séquestré est sujet à une prompte détérioration, il est
@@ -1056,15 +1074,13 @@ b) pénétrer sur le territoire d'un autre canton pour y accomplir leur service.
 
 Il peut aussi autoriser, à certaines conditions, les agents de la police de la
 faune d'un autre canton à exercer leurs fonctions sur territoire neuchâtelois.
-13
 
-922.10
 CHAPITRE 7
 Dispositions pénales
 Contraventions
 cantonales
 
-Art. 7220) 1A moins qu'elles ne soient visées par les dispositions pénales de la
+Art. 7224) 1A moins qu'elles ne soient visées par les dispositions pénales de la
 loi fédérale sur la chasse et la protection des mammifères et oiseaux
 sauvages, les infractions à la présente loi et à ses dispositions d'exécution
 sont passibles de l'amende.
@@ -1114,6 +1130,13 @@ communiquée à l'autorité désignée par le Conseil d'Etat.
 
 Si celle-ci en fait la demande, le dossier doit lui être soumis.
 
+24)
+
+14
+
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+
+922.10
 CHAPITRE 8
 Exécution
 Dispositions
@@ -1134,18 +1157,9 @@ de droit
 
 Sous réserve des prescriptions particulières de la présente loi et de
 ses dispositions d'exécution, la procédure et les voies de droit sont régies par
-la loi sur la procédure et la juridiction administratives, du 27 juin 197921), et par
-20)
-21)
-
-14
-
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
-RSN 152.130
-
-922.10
+la loi sur la procédure et la juridiction administratives, du 27 juin 197925), et par
 la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du 22
-mars 198322).
+mars 198326).
 
 CHAPITRE 9
 Dispositions transitoires et finales
@@ -1178,9 +1192,9 @@ transférés au fonds cantonal pour la conservation de la faune.
 Modification du
 droit antérieur
 
-Art. 81 L'article 40 de la loi cantonale sur la pêche, du 14 mars 197823), est
+Art. 81 L'article 40 de la loi cantonale sur la pêche, du 14 mars 197827), est
 abrogé et remplacé par la disposition suivante:
-Art. 4024)
+Art. 4028)
 
 1. Agents
 
@@ -1189,13 +1203,30 @@ antérieur
 
 Sont abrogés dès l'entrée en vigueur de la présente loi:
 
-a) la loi cantonale sur la chasse, du 9 mars 195425);
-b) les articles 43 et 44 de la loi cantonale sur la pêche, du 14 mars 197826).
+a) la loi cantonale sur la chasse, du 9 mars 195429);
+b) les articles 43 et 44 de la loi cantonale sur la pêche, du 14 mars 197830).
 
 Référendum
 
 Art. 83 La présente loi est soumise au référendum facultatif.
 
+25)
+
+RSN 152.130
+RSN 152.100
+27)
+RSN 923.10
+28)
+Texte inséré dans ladite loi
+29)
+RLN II 520
+30)
+RSN 923.10
+26)
+
+15
+
+922.10
 Promulgation
 
 Art. 84 1Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à
@@ -1207,19 +1238,7 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 6 novembre 1996.
 L'entrée en vigueur est fixée avec effet au 1er janvier 1997.
 
-22)
-
-RSN 152.100
-RSN 923.10
-24)
-Texte inséré dans ladite loi
-25)
-RLN II 520
-26)
-RSN 923.10
-23)
-
-15
+16
 
 922.10
 TABLE DES MATIERES
@@ -1305,12 +1324,13 @@ Chasse
 Section 1: Dispositions générales
 Droit de chasse ...............................................................................
 Commission consultative de la faune ..............................................
-Section 2: Permis de chasse
-
-16
 
 27
 28
+
+Section 2: Permis de chasse
+
+17
 
 922.10
 Principe ...........................................................................................
@@ -1403,6 +1423,8 @@ a) dénonciation ...............................................................
 b) identification et contrôle ..............................................................
 c) accès aux biens-fonds privés .....................................................
 
+18
+
 58
 59
 60
@@ -1417,7 +1439,6 @@ c) accès aux biens-fonds privés ..............................................
 66
 67
 68
-17
 
 922.10
 d) saisie des permis ........................................................................
@@ -1459,8 +1480,6 @@ Abrogation du droit antérieur .................................................
 Référendum .....................................................................................
 Promulgation ...................................................................................
 
-18
-
 78
 78
 79
@@ -1469,3 +1488,5 @@ Promulgation ...................................................................
 82
 83
 84
+
+19
