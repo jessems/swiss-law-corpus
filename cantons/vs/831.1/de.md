@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "831.1"
 title: "Ausführungsgesetz zum Bundesgesetz über die Alters- und Hinterlassenenversicherung"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/96867/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/96870/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19072"
 format: "pdf"
 ---
@@ -13,9 +13,9 @@ format: "pdf"
 -1-
 
 Ausführungsgesetz
-zum Bundesgesetz über die Alters- und
-Hinterlassenenversicherung (AGAHVG)
+zum Bundesgesetz über die Alters- und Hinterlassenenversicherung (AGAHVG)
 vom 12. November 1998
+______________________________________________________________
 
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 31, Absatz 3 und 42, Absatz 2 der Kantonsverfassung
@@ -162,18 +162,11 @@ fallen in die Zuständigkeit des Strafuntersuchungsrichters gemäss Artikel
 11bis, Absatz 1, Buchstabe a in fine der Strafprozessordnung.
 
 3. Abschnitt: Finanzierung der AHV/IV
-Art. 151
-Beiträge des Kantons und der Gemeinden
-1
-Die vom Kanton gemäss Art. 103 AHVG und 78 IVG zu leistenden Beiträge
-werden entsprechend den Bestimmungen des Gesetzes über die
-Harmonisierung der Finanzierung der Sozialsysteme sowie der Systeme für die
-soziale und berufliche Eingliederung von Kanton und Gemeinden übernommen.
-2
+Art. 151,2
 Aufgehoben
 
 4. Abschnitt: Verschiedene Bestimmungen
-Art. 16
+Art. 162
 Erlass von Mindestbeiträgen
 1
 Der Gemeinderat der Wohnsitzgemeinde des Versicherten gibt seine Vormeinung über die in Artikel 11, Absatz 2 AHVG erwähnten Erlassgesuche betreffend des Mindestbeitrages ab.
@@ -183,9 +176,9 @@ Gesuchen von Personen, die von der Sozialhilfe unterstützt werden und deren
 Beiträge weder vom Versicherten noch von einer anderen Institution geleistet
 werden, eine positive Vormeinung ab.
 3
-Die Finanzierung des Erlasses der Mindestbeiträge wird zu 70 Prozent vom
-Kanton und zu 30 Prozent von den Gemeinden übernommen und gemäss dem
-in Artikel 15 des vorliegenden Gesetzes vorgesehenen Verteilschlüssel aufgeteilt.
+Die Finanzierung des Erlasses der Mindestbeiträge wird zwischen dem Kanton und den Gemeinden gemäss den Bestimmungen des Gesetzes über die
+Harmonisierung der Finanzierung der Sozialsysteme sowie der Systeme für die
+soziale und berufliche Eingliederung aufgeteilt.
 Art. 17
 Auskunftspflicht
 Gemäss Artikel 93 AHVG erteilen die kantonalen und kommunalen Verwaltungsbehörden sowie die Gerichtsbehörden der Kasse auf Anfrage kostenlos
@@ -196,13 +189,13 @@ Schweigepflicht
 Die Personen, welche die in Artikel 5, Absatz 1 des vorliegenden Gesetzes
 genannten Bestimmungen anwenden oder die deren Anwendung zu kontrollieren haben, sind verpflichtet, ihre Feststellungen und Beobachtungen im Sinne
 der Artikel 50 und 87 AHVG geheim zu halten.
-
-831.1
--5Art. 19
+Art. 19
 Vollzug
 Der Staatsrat erlässt alle Ausführungsbestimmungen, die die Anwendung des
 vorliegenden Gesetzes erfordert.
-Art. 20
+
+831.1
+-5Art. 20
 Übergangs- und Schlussbestimmungen
 1
 Das Dekret vom 14. Februar 1950 betreffend die Anwendung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung sowie sämtliche dem
@@ -224,7 +217,6 @@ Titel und Änderungen
 AG zum BG über die Alters - und Hinterlassenenversicherung vom 12. November 1998
 1
 Änderung vom 8. April 2004: n.W.: Art. 15
-a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
 Publikation
 
@@ -236,3 +228,14 @@ Abl. Nr.
 
 1.2.1999
 1.1.2005
+
+Abl. Nr.
+52/2007
+
+1.1.2008
+
+2
+
+Änderung vom 13. September 2007: a.: Art. 15;
+n.W.: Art. 16 (gültig bis 31.12.2010)
+a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut

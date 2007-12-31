@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "831.1"
 title: "Ausführungsgesetz zum Bundesgesetz über die Alters- und Hinterlassenenversicherung"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/96867/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/96870/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19072"
 format: "pdf"
 ---
@@ -13,9 +13,9 @@ format: "pdf"
 -1-
 
 Loi d’application
-de la loi fédérale sur l’assurance-vieillesse
-et survivants (LALAVS)
+de la loi fédérale sur l’assurance-vieillesse et survivants (LALAVS)
 du 12 novembre 1998
+______________________________________________________________
 
 Le Grand Conseil du canton du Valais,
 vu les articles 31, alinéa 3 et 42, alinéa 2 de la Constitution cantonale du 8 mars
@@ -163,16 +163,11 @@ Les infractions énoncées aux articles 87 à 89 de la LAVS relèvent de la comp
 lettre a in fine du code de procédure pénale.
 
 Section 3: Financement de l’AVS/AI
-Art. 151
-Contributions du canton et des communes
-1
-Les contributions incombant au canton en vertu des articles 103 LAVS et 78
-LAI sont supportées par l’Etat et les communes conformément aux dispositions de la loi sur l’harmonisation du financement des régimes sociaux et d'insertion socio-professionnelle.
-2
+Art. 151,2
 Abrogé
 
 Section 4: Dispositions diverses
-Art. 16
+Art. 162
 Remise des cotisations minimales
 1
 Le Conseil communal du domicile de l'assuré préavise les demandes de remise
@@ -180,9 +175,9 @@ de cotisations minimales prévues par l'article 11, alinéa 2 LAVS.
 2
 Sauf exception dûment motivée, il préavise favorablement les demandes émanant de personnes au bénéfice d’aide sociale dont les cotisations ne sont versées ni par l’assuré ni par un autre organisme.
 3
-Le financement des cotisations minimales remises est supporté à raison de 70
-pour cent par le canton et de 30 pour cent par les communes et réparti selon
-les mêmes clés que celles prévues à l’article 15.
+Le financement des cotisations minimales remises est réparti entre le canton
+et les communes conformément aux dispositions de la loi sur l’harmonisation
+du financement des régimes sociaux et d’insertion socio-professionnelle.
 Art. 17
 Obligation de renseigner
 Conformément à l’article 93 LAVS, les administrations cantonales et communales et les autorités judiciaires sont tenues de donner gratuitement à la Caisse
@@ -201,40 +196,43 @@ Dispositions transitoires et finales
 Le décret du 14 février 1950 réglant l’application de la loi fédérale sur
 l’assurance-vieillesse et survivants ainsi que toutes les dispositions contraires
 sont abrogés.
-
-831.1
--52
-
+2
 Dans un délai de cinq ans dès l’entrée en vigueur de la loi, l’agence locale AVS
 devra en principe être intégrée à l’administration de la commune ou des communes concernées.
 3
 La présente loi n’est pas soumise au référendum facultatif.
-4
+
+831.1
+-54
+
 Sous réserve de l’article 16 qui s’applique avec effet rétroactif au 1er janvier
 1998, le Conseil d’Etat fixera la date d’entrée en vigueur de la présente loi
-après l’approbation du Conseil fédéral1.
+après l’approbation du Conseil fédéral.
 Ainsi adopté en deuxième lecture au Grand Conseil, à Sion, le 12 novembre
 1998.
 Le président du Grand Conseil: François Gay
 Les secrétaires: Grégoire Dayer, Hans-Peter Constantin
-1
-
 Approuvé par le Conseil fédéral le 24 décembre 1998
-
 Intitulé et modifications
+LA de la loi fédérale sur l’assurance vieillesse et survivants du 12 novembre 1998
+1
+Modification du 8 avril 2004: n.t.: art. 15
+2
+Modification du 13 septembre 2007: a.: art. 15;
+n.t.:art. 16 (valable jusqu’au 31.12.2010)
+a.: abrogé; n .: nouveau; n.t.: nouvelle teneur
 
 Publication
 
 Entrée en
 vigueur
 
-LA de la loi fédérale sur l’assurance vieillesse et survivants du 12 novembre 1998
-1
-modification du 8 avril 2004: n.t.: art. 15
-a.: abrogé; n .: nouveau; n.t.: nouvelle teneur
-
 RO/VS 1999, 14
 BO No 19/2004
 
 1.2.1999
 1.1.2005
+
+BO No 52/2007
+
+1.1.2008
