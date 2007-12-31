@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.10"
 title: "Fachhochschulgesetz"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/131824/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/131827/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23460"
 format: "pdf"
 ---
@@ -484,7 +484,7 @@ entzogen, die ihn verliehen hat.
 2 Vorbehalten bleiben die strafrechtlichen Bestimmungen über die
 unbefugte Führung akademischer Titel.
 
-6. Teil: Schluss und Übergangsbestimmungen
+6. Teil: Schluss- und Übergangsbestimmungen
 § 38.3 1 Der Regierungsrat erlässt für die Einführung des Geset- Übergangsregelung
 zes eine Übergangsordnung.
 2 Bis zum Inkrafttreten des Gesetzes über Controlling und Rechnungslegung vom 9. Januar 2006 gelten die Vorschriften des Finanzhaushaltsgesetzes vom 2. September 19797 und die Ausführungserlasse
