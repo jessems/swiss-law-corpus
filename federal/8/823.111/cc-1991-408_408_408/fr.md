@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/408_408_408"
 title: "Ordonnance du 16 janvier 1991 sur le service de l'emploi et la location de services (Ordonnance sur le service de l'emploi, OSE)"
 short: "OSE"
 lang: "fr"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/408_408_408/20060701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-408_408_408-20060701-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/408_408_408/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-408_408_408-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le service de l’emploi et la location de services
 823.111
 
 (Ordonnance sur le service de l’emploi, OSE)
-du 16 janvier 1991 (Etat le 27 juin 2006)
+du 16 janvier 1991 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 41, al. 1, de la loi fédérale du 6 octobre 1989 sur le service de l’emploi
@@ -154,7 +154,7 @@ de Suisse:
 Introduit par le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
 (RO 1999 2711).
 
-Service de l'emploi – O
+Service de l’emploi – O
 
 823.111
 
@@ -311,7 +311,7 @@ Nouvelle dénomination selon l’art. 22 al. 1 ch. 13 de l’O du 17 nov. 1999, 
 depuis le 1er juillet 1999 (RO 2000 187). Il a été tenu compte de cette modification dans
 tout le présent texte.
 
-Service de l'emploi – O
+Service de l’emploi – O
 
 Section 3
 Art. 13
@@ -465,7 +465,7 @@ tout temps. La personne concernée doit être informée de ce droit.
 
 6
 
-Service de l'emploi – O
+Service de l’emploi – O
 
 Art. 20
 
@@ -608,7 +608,7 @@ entreprise locataire.
 Nouvelle teneur selon le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
 (RO 1999 2711).
 
-Service de l'emploi – O
+Service de l’emploi – O
 
 823.111
 
@@ -737,11 +737,11 @@ b.
 une expérience professionnelle de plusieurs années dans les domaines du
 placement, de la location de services, du conseil en personnel, en organisation ou en entreprise ou de la gestion du personnel.
 
-Abrogé par le ch. I de l'O du 16 juin 2006 (RO 2006 2487).
+Abrogé par le ch. I de l’O du 16 juin 2006 (RO 2006 2487).
 Nouvelle teneur selon le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
 (RO 1999 2711).
 
-Service de l'emploi – O
+Service de l’emploi – O
 
 Art. 34
 
@@ -879,7 +879,7 @@ Introduit par le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 
 Introduit par le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
 (RO 1999 2711).
 
-Service de l'emploi – O
+Service de l’emploi – O
 
 Section 4
 Art. 42
@@ -1038,7 +1038,7 @@ tout temps. La personne concernée doit être informée de ce droit.
 
 14
 
-Service de l'emploi – O
+Service de l’emploi – O
 
 Art. 48
 
@@ -1064,7 +1064,8 @@ Dispositions concernant le salaire et la durée du travail
 a.
 
 le salaire minimum, dans lequel ne doivent pas être incorporés d’éventuels
-frais; en l’absence de salaire minimum imposé, son montant ne peut être inférieur au salaire moyen dans l’entreprise;
+frais; en l’absence de salaire minimum imposé, son montant ne peut être
+inférieur au salaire moyen dans l’entreprise;
 
 b.
 
@@ -1212,7 +1213,7 @@ Introduit par le ch. 1 de l’annexe à l’O du 9 déc. 2005, en vigueur depuis
 Introduit par le ch. 1 de l’annexe à l’O du 9 déc. 2005, en vigueur depuis le 1er avril 2006
 (RO 2006 965).
 
-Service de l'emploi – O
+Service de l’emploi – O
 
 823.111
 
@@ -1350,7 +1351,7 @@ Nouvelle teneur selon le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
 (RO 1999 2711).
 
-Service de l'emploi – O
+Service de l’emploi – O
 
 Art. 54
 
@@ -1369,8 +1370,8 @@ de services.
 sont également imputables comme frais de cours.
 Art. 5525
 
-Collaboration des autorités dont relève le marché du travail avec les
-placeurs privés et les bailleurs de services
+Collaboration des autorités dont relève le marché du travail avec
+les placeurs privés et les bailleurs de services
 (art. 35a, al. 2, LSE)
 
 Les données au sens de l’art. 33a, al. 2, LSE qui sont enregistrées dans le système
@@ -1503,7 +1504,7 @@ RS 172.041.0
 Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2903).
 
-Service de l'emploi – O
+Service de l’emploi – O
 
 Art. 59a32
 
@@ -1542,25 +1543,7 @@ Organe de contrôle
 (art. 31 et 40, LSE)
 
 Le SECO surveille l’exécution de la présente ordonnance.
-Art. 63
-
-Abrogation du droit en vigueur
-(art. 42, LSE)
-
-Sont abrogés:
-a.
-
-le règlement d’exécution I du 21 décembre 1951 de la loi fédérale sur le service de l’emploi34;
-
-b.
-
-le règlement d’exécution II du 6 novembre 1959 de la loi fédérale sur le service de l’emploi35;
-
-c.
-
-le règlement d’exécution du 10 juillet 1888 pour la loi fédérale du 22 mars
-1888 concernant les opérations des agences d’émigration36.
-
+Art. 6334
 Art. 64
 
 Entrée en vigueur
@@ -1570,15 +1553,12 @@ La présente ordonnance entre en vigueur le 1er juillet 1991.
 32
 33
 34
-35
-36
 
 Introduit par le ch. I de l’O du 20 oct. 1999 (RO 1999 2711). Nouvelle teneur selon le
 ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2903).
 Abrogé par le ch. I de l’O du 9 déc. 2005, avec effet au 15 janv. 2006 (RO 2006 5).
-[RO 1951 1225]
-[RO 1959 1021]
-[RS 10 234]
+Abrogé par le ch. IV 40 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
 21
 

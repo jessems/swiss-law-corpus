@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/408_408_408"
 title: "Verordnung vom 16. Januar 1991 über die Arbeitsvermittlung und den Personalverleih (Arbeitsvermittlungsverordnung, AVV)"
 short: "AVV"
 lang: "de"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/408_408_408/20060701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-408_408_408-20060701-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/408_408_408/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-408_408_408-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und den Personalverleih
 823.111
 
 (Arbeitsvermittlungsverordnung, AVV)
-vom 16. Januar 1991 (Stand am 27. Juni 2006)
+vom 16. Januar 1991 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 41 Absatz 1 des Bundesgesetzes vom 6. Oktober 19891
@@ -275,12 +275,12 @@ Bewilligungsgesuch
 1 Das Bewilligungsgesuch ist schriftlich bei der vom Kanton bezeichneten Behörde
 
 einzureichen.
-2 Das Staatssekretariat für Wirtschaft (seco)7 stellt den Kantonen Formulare für
+2 Das Staatssekretariat für Wirtschaft (SECO)7 stellt den Kantonen Formulare für
 
 Bewilligungsgesuche zur Verfügung.
 3 Die zuständige kantonale Behörde leitet Gesuche um Bewilligung der Auslandver-
 
-mittlung mit einer Stellungnahme an das seco weiter.
+mittlung mit einer Stellungnahme an das SECO weiter.
 Art. 12
 
 Meldung einer Zweigniederlassung
@@ -363,7 +363,7 @@ in der Entzugsverfügung anordnen, dass der Betrieb ein neues Bewilligungsgesuch
 
 2 Die zuständige kantonale Behörde teilt jede in Anwendung von Artikel 5 AVG
 
-verfügte Sanktion dem seco mit. Insbesondere meldet sie, welche Personen erwiesenermassen nicht in der Lage gewesen sind, für eine fachgerechte Vermittlung
+verfügte Sanktion dem SECO mit. Insbesondere meldet sie, welche Personen erwiesenermassen nicht in der Lage gewesen sind, für eine fachgerechte Vermittlung
 Gewähr zu bieten.
 
 5
@@ -408,13 +408,12 @@ zuständigen kantonalen Behörde nach Abschluss jedes Kalenderjahres die Anzahl
 der vermittelten Personen mit, aufgegliedert nach Geschlecht und Herkunft (Schweiz
 oder Ausland).
 
-2 Das seco stellt einen einheitlichen Meldevorgang sicher.
+2 Das SECO stellt einen einheitlichen Meldevorgang sicher.
 3 Der
 
 Vermittler, dessen Vermittlungstätigkeit bewilligungspflichtig ist, kann im
-Rahmen von Teilerhebungen verpflichtet werden, dem seco in anonymisierter Form
-zusätzliche persönliche und arbeitsmarktbezogene Merkmale der Stellensuchenden
-mitzuteilen.
+Rahmen von Teilerhebungen verpflichtet werden, dem SECO in anonymisierter
+Form zusätzliche persönliche und arbeitsmarktbezogene Merkmale der Stellensuchenden mitzuteilen.
 Art. 19
 
 Datenschutz
@@ -423,6 +422,9 @@ Datenschutz
 1 Der Vermittler darf Daten über Stellensuchende und offene Stellen grundsätzlich
 
 nur mit der Zustimmung der Betroffenen bearbeiten. Eine Zustimmung ist insbesondere erforderlich, wenn er:
+
+6
+
 a.
 
 Daten über Stellensuchende und offene Stellen an andere Geschäftsniederlassungen oder an rechtlich von seinem Betrieb unabhängige Geschäftspartner weitergibt;
@@ -435,16 +437,13 @@ c.
 
 Daten über Stellensuchende und offene Stellen über die Landesgrenzen hinaus weitergibt.
 
-2 Der Vermittler bedarf keiner Zustimmung der Betroffenen, sofern er im Rahmen
-
-seiner Vermittlungstätigkeit Daten über Stellensuchende und offene Stellen weitergibt an:
-
-6
-
 Arbeitsvermittlungsverordnung
 
 823.111
 
+2 Der Vermittler bedarf keiner Zustimmung der Betroffenen, sofern er im Rahmen
+
+seiner Vermittlungstätigkeit Daten über Stellensuchende und offene Stellen weitergibt an:
 a.
 
 Mitarbeiter der eigenen Geschäftsniederlassung;
@@ -675,6 +674,12 @@ Betriebliche Voraussetzungen
 (Art. 13 Abs. 1 Bst. c AVG)
 
 Eine Bewilligung wird nicht erteilt, wenn die Verleihtätigkeit mit weiteren Geschäften verbunden werden könnte, welche die Arbeitnehmer oder Einsatzbetriebe:
+
+9
+10
+
+10
+
 a.
 
 in ihrer Entscheidungsfreiheit beeinträchtigen; oder
@@ -683,7 +688,15 @@ b.
 
 infolge der Übernahme anderer Verpflichtungen in eine zusätzliche Abhängigkeit vom Verleiher bringen.
 
+Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999
+(AS 1999 2711).
+Aufgehoben durch Ziff. I der V vom 16. Juni 2006 (AS 2006 2487).
+
+Arbeitsvermittlungsverordnung
+
 Art. 3311
+
+823.111
 
 Persönliche Voraussetzungen
 (Art. 13 Abs. 1 Bst. c AVG)
@@ -691,23 +704,6 @@ Persönliche Voraussetzungen
 Wer eine Berufslehre abgeschlossen oder eine gleichwertige Ausbildung absolviert
 hat und eine mehrjährige Berufstätigkeit nachweisen kann, verfügt über die nötigen
 fachlichen Fähigkeiten zur Leitung eines Verleihbetriebs, sofern er insbesondere:
-
-9
-10
-11
-
-10
-
-Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999
-(AS 1999 2711).
-Aufgehoben durch Ziff. I der V vom 16. Juni 2006 (AS 2006 2487).
-Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999
-(AS 1999 2711).
-
-Arbeitsvermittlungsverordnung
-
-823.111
-
 a.
 
 eine anerkannte Vermittler- oder Verleiherausbildung besitzt; oder
@@ -757,7 +753,18 @@ lassungen davon entbinden, in ihrem Sitzkanton eine Kaution zu hinterlegen.
 4 Die Kaution für den Personalverleih ins Ausland ist bei der gleichen Stelle zu hin-
 
 terlegen wie diejenige für den Inlandverleih.
+
+11
+
+Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999
+(AS 1999 2711).
+
+11
+
+823.111
 Art. 37
+
+Arbeitsmarkt und Arbeitsbeschaffung
 
 Form der Kaution
 (Art. 14 Abs. 2 AVG)
@@ -780,12 +787,7 @@ d.
 
 als Bareinlage.
 
-11
-
-823.111
 Art. 38
-
-Arbeitsmarkt und Arbeitsbeschaffung
 
 Freigabe der Kaution
 (Art. 14 Abs. 2 AVG)
@@ -821,22 +823,7 @@ Bewilligungsgesuch
 1 Das Bewilligungsgesuch ist schriftlich bei der vom Kanton bezeichneten Behörde
 
 einzureichen.
-2 Das seco stellt den Kantonen Formulare für Bewilligungsgesuche zur Verfügung.
-3 Die zuständige kantonale Behörde leitet Gesuche um Bewilligung des Personalver-
-
-leihs ins Ausland mit einer Stellungnahme an das seco weiter.
-Art. 41
-
-Meldung einer Zweigniederlassung
-(Art. 12 Abs. 3 AVG)
-
-1 Die Meldung einer Zweigniederlassung, die im gleichen Kanton wie der Hauptsitz
-
-liegt, erfolgt durch den Hauptsitz.
-2 Die Meldung umfasst nur Angaben und Beilagen, die von denen des Bewilligungs-
-
-gesuchs des Hauptsitzes verschieden sind.
-3 Artikel 40 gilt sinngemäss.
+2 Das SECO stellt den Kantonen Formulare für Bewilligungsgesuche zur Verfügung.
 
 12
 13
@@ -851,6 +838,22 @@ Eingefügt durch Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999
 Arbeitsvermittlungsverordnung
 
 823.111
+
+3 Die zuständige kantonale Behörde leitet Gesuche um Bewilligung des Personalver-
+
+leihs ins Ausland mit einer Stellungnahme an das SECO weiter.
+Art. 41
+
+Meldung einer Zweigniederlassung
+(Art. 12 Abs. 3 AVG)
+
+1 Die Meldung einer Zweigniederlassung, die im gleichen Kanton wie der Hauptsitz
+
+liegt, erfolgt durch den Hauptsitz.
+2 Die Meldung umfasst nur Angaben und Beilagen, die von denen des Bewilligungs-
+
+gesuchs des Hauptsitzes verschieden sind.
+3 Artikel 40 gilt sinngemäss.
 
 4. Abschnitt: Erteilung, Entzug und Aufhebung der Bewilligung
 Art. 42
@@ -901,9 +904,15 @@ b.
 
 in der Entzugsverfügung anordnen, dass der Betrieb ein neues Bewilligungsgesuch erst nach Ablauf einer Wartefrist von höchstens zwei Jahren einreichen kann.
 
+13
+
+823.111
+
+Arbeitsmarkt und Arbeitsbeschaffung
+
 2 Die zuständige kantonale Behörde teilt jede in Anwendung von Artikel 16 AVG
 
-verfügte Sanktion dem seco mit. Insbesondere meldet sie, welche Personen erwiesenermassen nicht in der Lage gewesen sind, für eine fachgerechte Verleihtätigkeit
+verfügte Sanktion dem SECO mit. Insbesondere meldet sie, welche Personen erwiesenermassen nicht in der Lage gewesen sind, für eine fachgerechte Verleihtätigkeit
 Gewähr zu bieten.
 Art. 45
 
@@ -922,12 +931,6 @@ seine Verleihtätigkeit eingestellt hat.
 2 Die Einstellung der Verleihtätigkeit kann angenommen werden, wenn der Betrieb
 
 während eines ganzen Kalenderjahres keine Arbeitnehmer verliehen hat.
-
-13
-
-823.111
-
-Arbeitsmarkt und Arbeitsbeschaffung
 
 5. Abschnitt: Pflichten des Verleihers
 Art. 46
@@ -950,10 +953,10 @@ b.
 Anzahl, Geschlecht und Herkunft (Schweiz oder Ausland) der verliehenen
 Personen.
 
-3 Das seco stellt einen einheitlichen Meldevorgang sicher.
+3 Das SECO stellt einen einheitlichen Meldevorgang sicher.
 4 Der Verleiher, dessen Verleihtätigkeit bewilligungspflichtig ist, kann im Rahmen
 
-von Teilerhebungen verpflichtet werden, dem seco in anonymisierter Form zusätzliche persönliche und arbeitsmarktbezogene Merkmale der verliehenen Personen
+von Teilerhebungen verpflichtet werden, dem SECO in anonymisierter Form zusätzliche persönliche und arbeitsmarktbezogene Merkmale der verliehenen Personen
 mitzuteilen.
 Art. 47
 
@@ -963,6 +966,9 @@ Datenschutz
 1 Der Verleiher darf Daten über Arbeitssuchende und Arbeitnehmer grundsätzlich
 
 nur mit der Zustimmung der Betroffenen bearbeiten. Eine Zustimmung ist insbesondere erforderlich, wenn er:
+
+14
+
 a.
 
 Daten über Arbeitssuchende und Arbeitnehmer an andere Geschäftsniederlassungen oder an von seinem Betrieb unabhängige Geschäftspartner weitergibt;
@@ -971,7 +977,11 @@ b.
 
 Gutachten und Referenzen über Arbeitssuchende und über seine Arbeitnehmer einholt;
 
+Arbeitsvermittlungsverordnung
+
 c.
+
+823.111
 
 Daten über Arbeitssuchende und Arbeitnehmer über die Landesgrenzen hinaus weitergibt.
 
@@ -996,13 +1006,6 @@ zulassen.
 3 Der Verleiher darf Daten nach Beendigung der Geschäftsbeziehungen nur bearbei-
 
 ten, wenn der Betroffene dazu seine Zustimmung gibt. Vorbehalten bleiben Verpflichtungen aufgrund anderer Normen zur Aufbewahrung einzelner Daten.
-
-14
-
-Arbeitsvermittlungsverordnung
-
-823.111
-
 4 Die Zustimmung der Betroffenen hat schriftlich zu erfolgen und kann jederzeit
 
 widerrufen werden. Die betroffene Person ist auf dieses Recht aufmerksam zu
@@ -1027,6 +1030,8 @@ Lohn- und Arbeitszeitbestimmungen
 
 1 Lohnbestimmungen sind Regelungen über:
 
+14
+
 a.
 
 den Mindestlohn, dem allfällige Spesen nicht hinzuzurechnen sind; ist kein
@@ -1049,6 +1054,15 @@ e.
 
 die bezahlten Feier- und Ruhetage;
 
+Eingefügt durch Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999
+(AS 1999 2711).
+
+15
+
+823.111
+
+Arbeitsmarkt und Arbeitsbeschaffung
+
 f.
 
 die Lohnfortzahlung bei unverschuldeter Verhinderung an der Arbeitsleistung nach Artikel 324a des Obligationenrechts15 (OR) wie infolge Krankheit, Unfall, Invalidität, Militär, Zivilschutz, Zivildienst, Schlechtwetter,
@@ -1060,9 +1074,6 @@ den Prämienanteil an die Krankentaggeldversicherung nach Artikel 324a
 Absatz 4 OR.
 
 2 Arbeitszeitbestimmungen sind Regelungen über:
-
-14
-15
 
 a.
 
@@ -1083,15 +1094,6 @@ die Ferien, Frei- und Feiertage;
 e.
 
 die Absenzen;
-Eingefügt durch Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999
-(AS 1999 2711).
-SR 220
-
-15
-
-823.111
-
-Arbeitsmarkt und Arbeitsbeschaffung
 
 f.
 
@@ -1121,6 +1123,12 @@ Regelung einbezahlt und verwendet.
 
 verliehene Arbeitnehmer hat gleich wie ein Arbeitnehmer der Branche
 Anspruch darauf:
+
+15
+16
+
+16
+
 a.
 
 Weiterbildungsveranstaltungen besuchen zu können, die mit Hilfe der Weiterbildungskostenbeiträge angeboten werden;
@@ -1129,13 +1137,20 @@ b.
 
 zu weiteren Leistungen Zugang zu erhalten, die mit Hilfe der Vollzugskostenbeiträge angeboten werden.
 
+SR 220
+Eingefügt durch Anhang Ziff. 1 der V vom 9. Dez. 2005, in Kraft seit 1. April 2006
+(AS 2006 965).
+
+Arbeitsvermittlungsverordnung
+
 Art. 48c17
+
+823.111
 
 Flexibler Altersrücktritt
 (Art. 20 Abs. 3 AVG)
 
 1 Sieht ein allgemeinverbindlich erklärter Gesamtarbeitsvertrag eine Beitragspflicht
-
 für die Regelung des flexiblen Altersrücktritts vor, so entsteht die Beitragspflicht ab
 dem ersten Arbeitstag für die Zeit, in der ein Arbeitnehmer im Geltungsbereich des
 Gesamtarbeitsvertrages zum Einsatz kommt.
@@ -1156,22 +1171,7 @@ deren Einsatzvertrag auf drei Monate befristet ist.
 3 Die Beiträge werden entsprechend der im Gesamtarbeitsvertrag vorgesehen Rege-
 
 lung einbezahlt und verwendet.
-
-16
-17
-
-16
-
-Eingefügt durch Anhang Ziff. 1 der V vom 9. Dez. 2005, in Kraft seit 1. April 2006
-(AS 2006 965).
-Eingefügt durch Anhang Ziff. 1 der V vom 9. Dez. 2005, in Kraft seit 1. April 2006
-(AS 2006 965).
-
-Arbeitsvermittlungsverordnung
-
 Art. 48d18
-
-823.111
 
 Kontrollkosten und Konventionalstrafen; Kontrollen
 (Art. 20 Abs. 2 AVG)
@@ -1191,14 +1191,33 @@ Stelle unterstehen der Schweigepflicht nach Artikel 34 AVG. Bei nicht geringfüg
 Verleiher kann jederzeit bei der für die Allgemeinverbindlicherklärung
 zuständigen kantonalen Behörde die Kontrolle durch ein besonderes, von den Vertragsparteien unabhängiges Kontrollorgan verlangen. Artikel 6 des Bundesgesetzes
 vom 28. September 195619 über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen gilt sinngemäss.
+
+17
+18
+19
+
+Eingefügt durch Anhang Ziff. 1 der V vom 9. Dez. 2005, in Kraft seit 1. April 2006
+(AS 2006 965).
+Eingefügt durch Anhang Ziff. 1 der V vom 9. Dez. 2005, in Kraft seit 1. April 2006
+(AS 2006 965).
+SR 221.215.311
+
+17
+
+823.111
 Art. 48e20
+
+Arbeitsmarkt und Arbeitsbeschaffung
 
 Rechenschafts- und Berichtspflicht
 (Art. 20 AVG)
 
-1 Die paritätischen Organe sind gegenüber dem seco als Aufsichtsbehörde hinsichtlich der Weiterbildung von verliehenen Arbeitnehmern, der Anwendung von Vorruhestandsregelungen auf verliehene Arbeitnehmer sowie der Verhängung von
+1 Die paritätischen Organe sind gegenüber dem SECO als Aufsichtsbehörde hin-
+
+sichtlich der Weiterbildung von verliehenen Arbeitnehmern, der Anwendung von
+Vorruhestandsregelungen auf verliehene Arbeitnehmer sowie der Verhängung von
 Kontrollkosten und Konventionalstrafen gegenüber fehlbaren Verleihern jederzeit
-rechenschaftspflichtig. Sie haben dem seco jährlich Bericht zu erstatten.
+rechenschaftspflichtig. Sie haben dem SECO jährlich Bericht zu erstatten.
 2 Den von diesen Regelungen betroffenen Verbänden der Verleihbranche sind diese
 
 Berichte offen zu legen.
@@ -1215,21 +1234,6 @@ Verleihvertrag
 (Art. 22 AVG)
 
 Der schriftliche Verleihvertrag muss grundsätzlich vor der Arbeitsaufnahme vorliegen, es sei denn, die zeitliche Dringlichkeit der Arbeitsaufnahme lasse einen schriftlichen Vertragsschluss nicht mehr zu. In solchen Fällen ist der Vertrag zum nächstmöglichen Zeitpunkt schriftlich abzufassen.
-18
-19
-20
-
-Eingefügt durch Anhang Ziff. 1 der V vom 9. Dez. 2005, in Kraft seit 1. April 2006
-(AS 2006 965).
-SR 221.215.311
-Eingefügt durch Anhang Ziff. 1 der V vom 9. Dez. 2005, in Kraft seit 1. April 2006
-(AS 2006 965).
-
-17
-
-823.111
-
-Arbeitsmarkt und Arbeitsbeschaffung
 
 3. Kapitel: Die öffentliche Arbeitsvermittlung
 Art. 51
@@ -1240,7 +1244,7 @@ Erfassung von Stellensuchenden und offenen Stellen
 1 Die Arbeitsmarktbehörden erfassen die sich meldenden Stellensuchenden und die
 
 gemeldeten offenen Stellen nach einheitlichen Kriterien.
-2 Das seco legt die Kriterien im Einvernehmen mit den zuständigen kantonalen
+2 Das SECO legt die Kriterien im Einvernehmen mit den zuständigen kantonalen
 
 Behörden fest.
 3 Die
@@ -1249,7 +1253,19 @@ Arbeitsmarktbehörden schreiben offene Stellen für Angehörige beider
 Geschlechter zur Besetzung aus. Ausnahmen sind in gesetzlich begründeten Fällen
 oder bei Tätigkeiten zulässig, die nur durch eine Person bestimmten Geschlechts
 ausgeführt werden können.
+
+20
+
+18
+
+Eingefügt durch Anhang Ziff. 1 der V vom 9. Dez. 2005, in Kraft seit 1. April 2006
+(AS 2006 965).
+
+Arbeitsvermittlungsverordnung
+
 Art. 52
+
+823.111
 
 Beratung von Stellensuchenden
 (Art. 24 AVG)
@@ -1280,12 +1296,6 @@ ausdehnen, die mindestens sechs Arbeitnehmer betreffen.22
 3 Der meldepflichtige Arbeitgeber muss der zuständigen Amtsstelle folgende Anga-
 
 ben mitteilen:
-
-21
-22
-
-18
-
 a.
 
 Anzahl, Geschlecht und Herkunft (Schweiz oder Ausland) der betroffenen
@@ -1299,16 +1309,7 @@ c.
 
 bei Entlassungen den Arbeitsbereich der betroffenen Arbeitnehmer;
 
-Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999
-(AS 1999 2711).
-Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999
-(AS 1999 2711).
-
-Arbeitsvermittlungsverordnung
-
 d.
-
-823.111
 
 den Zeitpunkt der Wirksamkeit der ausgesprochenen Kündigungen (im
 Berichtsmonat oder auf einen späteren Zeitpunkt).23
@@ -1318,13 +1319,30 @@ Art. 54
 Ausbildung
 (Art. 31 Abs. 4 AVG)
 
-1 Die vom seco unterstützten Kurse für die Schulung und Weiterbildung des Perso-
+1 Die vom SECO unterstützten Kurse für die Schulung und Weiterbildung des Perso-
 
 nals der Arbeitsmarktbehörden stehen nach Möglichkeit auch privaten Arbeitsvermittlern und Personalverleihern offen.
-2 Das seco kann entsprechende Kurse ganz oder teilweise finanzieren. Als Kurs-
+2 Das SECO kann entsprechende Kurse ganz oder teilweise finanzieren. Als Kurs-
 
 kosten gelten auch Auslagen für die Projektierung der Kurse.
+
+21
+22
+23
+
+Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999
+(AS 1999 2711).
+Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999
+(AS 1999 2711).
+Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999
+(AS 1999 2711).
+
+19
+
+823.111
 Art. 5524
+
+Arbeitsmarkt und Arbeitsbeschaffung
 
 Zusammenarbeit mit privaten Arbeitsvermittlern
 (Art. 35a Abs. 2 AVG)
@@ -1355,30 +1373,7 @@ Datenbekanntgabe
 
 Die Arbeitsmarktbehörden dürfen Stellensuchenden von Arbeitgebern gemeldete
 offene Stellen auch ohne deren ausdrückliche Einwilligung bekannt geben.
-
-23
-24
-25
-26
-27
-
-Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999
-(AS 1999 2711).
-Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2903).
-Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999
-(AS 1999 2711).
-Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999
-(AS 1999 2711).
-Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2903).
-
-19
-
-823.111
 Art. 57a28
-
-Arbeitsmarkt und Arbeitsbeschaffung
 
 Kosten der Bekanntgabe und Publikation von Daten
 (Art. 34a AVG)
@@ -1392,7 +1387,32 @@ Gebühr erhoben.
 3 Die Gebühr kann wegen Bedürftigkeit der gebührenpflichtigen Person oder aus
 
 anderen wichtigen Gründen ermässigt oder erlassen werden.
+24
+25
+26
+27
+28
+29
+
+20
+
+Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2903).
+Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999
+(AS 1999 2711).
+Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999
+(AS 1999 2711).
+Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2903).
+Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2903).
+SR 172.041.0
+
+Arbeitsvermittlungsverordnung
+
 Art. 5830
+
+823.111
 
 Auskunftsrecht der betroffenen Person
 (Art. 34a, 34b und 35 AVG)
@@ -1443,24 +1463,7 @@ Statistische Arbeitsmarktbeobachtung
 1 Die zuständigen kantonalen Behörden erheben die Angaben nach den Artikeln 18
 
 und 46 und erfassen die Angaben nach Artikel 53.
-
-28
-29
-30
-
-20
-
-Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2903).
-SR 172.041.0
-Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2903).
-
-Arbeitsvermittlungsverordnung
-
-823.111
-
-2 Die kantonalen Arbeitsämter leiten die Resultate an das seco weiter. Dieses stellt
+2 Die kantonalen Arbeitsämter leiten die Resultate an das SECO weiter. Dieses stellt
 
 ein einheitliches Vorgehen sicher und publiziert die Resultate.
 Art. 59a31
@@ -1471,12 +1474,26 @@ Verleihbetriebe
 
 Mit Ausnahme der Daten nach Artikel 35b Absatz 2 AVG kann das Verzeichnis der
 Öffentlichkeit über Internet oder als Druckerzeugnis bekannt gegeben werden.
+
+30
+31
+
+Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2903).
+Eingefügt durch Ziff. I der V vom 20. Okt. 1999 (AS 1999 2711). Fassung gemäss Ziff. I
+der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2903).
+
+21
+
+823.111
 Art. 60
+
+Arbeitsmarkt und Arbeitsbeschaffung
 
 Arbeitsmarktpolitische Berichterstattung der Kantone
 (Art. 36 Abs. 2 AVG)
 
-1 Die kantonalen Arbeitsämter berichten dem seco:
+1 Die kantonalen Arbeitsämter berichten dem SECO:
 
 a.
 
@@ -1486,7 +1503,7 @@ b.
 
 jährlich über die private Arbeitsvermittlung und den Personalverleih.
 
-2 Das seco erlässt Richtlinien über die Berichterstattung.
+2 Das SECO erlässt Richtlinien über die Berichterstattung.
 
 Art. 6132
 
@@ -1496,51 +1513,20 @@ Art. 62
 Aufsicht
 (Art. 31 und 40 AVG)
 
-Das seco beaufsichtigt den Vollzug dieser Verordnung.
-Art. 63
-
-Aufhebung bisherigen Rechts
-(Art. 42 AVG)
-
-Es werden aufgehoben:
-
-31
-32
-33
-34
-35
-
-a.
-
-die Verordnung I vom 21. Dezember 195133 zum Bundesgesetz über die
-Arbeitsvermittlung;
-
-b.
-
-die Verordnung II vom 6. November 195934 zum Bundesgesetz über die
-Arbeitsvermittlung;
-
-c.
-
-die Vollziehungsverordnung vom 10. Juli 188835 zum Bundesgesetz vom
-22. März 1888 betreffend den Geschäftsbetrieb von Auswanderungsagenturen.
-Eingefügt durch Ziff. I der V vom 20. Okt. 1999 (AS 1999 2711). Fassung gemäss Ziff. I
-der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2903).
-Aufgehoben durch Ziff. I der V vom 9. Dez. 2005, mit Wirkung seit 15. Jan. 2006
-(AS 2006 5).
-[AS 1951 1218 1370]
-[AS 1959 986]
-[BS 10 241]
-
-21
-
-823.111
+Das SECO beaufsichtigt den Vollzug dieser Verordnung.
+Art. 6333
 Art. 64
-
-Arbeitsmarkt und Arbeitsbeschaffung
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1991 in Kraft.
 
+32
+33
+
 22
+
+Aufgehoben durch Ziff. I der V vom 9. Dez. 2005, mit Wirkung seit 15. Jan. 2006
+(AS 2006 5).
+Aufgehoben durch Ziff. IV 40 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
