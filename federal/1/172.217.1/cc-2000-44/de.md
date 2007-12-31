@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/44"
 title: "Organisationsverordnung vom 6. Dezember 1999 für das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (OV-UVEK)"
 short: "OV-UVEK"
 lang: "de"
-version: "2007-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/44/20070901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-44-20070901-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/44/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-44-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Verkehr, Energie und Kommunikation
 172.217.1
 
 (OV-UVEK)
-vom 6. Dezember 1999 (Stand am 1. September 2007)
+vom 6. Dezember 1999 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 43 Absatz 2 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 19971 (RVOG)
@@ -122,6 +122,14 @@ aussenpolitischen Ziele des Landes in Absprache mit den andern Departementen und
 Bundesämtern die Schweiz in internationalen Organisationen und wirken in nationalen und internationalen Fachgremien sowie bei der Erarbeitung und dem Vollzug
 von Staatsverträgen mit.
 
+2. Kapitel:
+Ämter und Verwaltungseinheiten der zentralen Bundesverwaltung
+1. Abschnitt: Das Generalsekretariat
+Art. 5
+1 Das Generalsekretariat übt die Funktionen nach Artikel 42 RVOG aus und nimmt
+
+folgende Kernfunktionen wahr:
+
 4
 5
 6
@@ -137,21 +145,13 @@ Organisationsverordnung für das UVEK
 
 172.217.1
 
-2. Kapitel:
-Ämter und Verwaltungseinheiten der zentralen Bundesverwaltung
-1. Abschnitt: Das Generalsekretariat
-Art. 5
-1 Das Generalsekretariat übt die Funktionen nach Artikel 42 RVOG aus und nimmt
-
-folgende Kernfunktionen wahr:
 a.
 
 Es ist verantwortlich für die Vorbereitung und den Vollzug der Entscheidungen der Departementsvorsteherin oder des Departementsvorstehers.
 
 b.
 
-Es ist betraut mit Strategie, Planung, Controlling und Koordination auf
-Departementsstufe.
+Es ist betraut mit Strategie, Planung, Controlling und Koordination auf Departementsstufe.
 
 c.
 
@@ -197,26 +197,15 @@ Bundesamt für Verkehr
 verkehr.
 2 Es verfolgt entsprechend den politischen Vorgaben insbesondere folgende Ziele:
 
-a.
-
 7
 8
 9
 10
 
+a.
+
 Erhöhung des Anteils des öffentlichen Landverkehrs am nationalen Personenverkehr durch die Gewährleistung eines attraktiven und bedarfsgerechten
 Angebots;
-
-Aufgehoben durch Ziff. I der V vom 18. Okt. 2000 (AS 2000 2611).
-SR 783.0
-SR 783.1
-Aufgehoben durch Ziff. I der V vom 22. Aug. 2007 (AS 2007 3967).
-
-3
-
-172.217.1
-
-Bundeskanzlei und eidgenössische Departemente
 
 b.
 
@@ -231,6 +220,17 @@ d.
 Anpassung der Eisenbahninfrastruktur an die aktuellen Erfordernisse durch
 Ausnützung der vorhandenen Infrastrukturkapazitäten und Realisierung von
 Neubaustrecken;
+
+Aufgehoben durch Ziff. I der V vom 18. Okt. 2000 (AS 2000 2611).
+SR 783.0
+SR 783.1
+Aufgehoben durch Ziff. I der V vom 22. Aug. 2007 (AS 2007 3967).
+
+3
+
+172.217.1
+
+Bundeskanzlei und eidgenössische Departemente
 
 e.
 
@@ -247,9 +247,8 @@ und der sicherheitspolitischen Vorschriften im Rahmen der internationalen
 Zusammenarbeit.
 3 Zur Verfolgung dieser Ziele nimmt das BAV folgende Funktionen wahr:
 
-a.12 Es bereitet die Entscheidungen für eine kohärente Politik im Bereich des
-öffentlichen Verkehrs, mit Ausnahme der Luftfahrt und des Strassenbaus,
-vor und setzt sie um.
+a.12 Es bereitet die Entscheidungen für eine kohärente Politik im Bereich des öffentlichen Verkehrs, mit Ausnahme der Luftfahrt und des Strassenbaus, vor
+und setzt sie um.
 abis.13 Es bereitet die Entscheidungen für eine kohärente Politik im Bereich der
 Binnenwasserstrassen und der Grossschifffahrt in Verbindung mit dem Meer
 vor und setzt sie um.
@@ -274,12 +273,26 @@ Bundesamt für Zivilluftfahrt
 1 Das Bundesamt für Zivilluftfahrt (BAZL) ist die Fachbehörde für die öffentliche
 
 und private Zivilluftfahrt.
+2 Es verfolgt entsprechend den politischen Vorgaben insbesondere folgende Ziele:
 
 11
 12
 13
 
 4
+
+a.
+
+Gewährleistung eines hohen Sicherheitsstandards in der schweizerischen Zivilluftfahrt;
+
+b.
+
+Sicherstellung eines attraktiven, bedarfsgerechten Angebotes der schweizerischen Luftfahrt durch die Stärkung der Wettbewerbsfähigkeit der schweizerischen Luftfahrtunternehmen im schweizerischen und internationalen
+Umfeld;
+
+c.
+
+Sicherstellung einer langfristigen, aktiven Rolle der Schweiz im internationalen Luftverkehr.
 
 Eingefügt durch Ziff. I der V vom 26. Okt. 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 5441).
@@ -291,22 +304,6 @@ Eingefügt durch Ziff. I der V vom 26. Okt. 2005, in Kraft seit 1. Jan. 2006
 Organisationsverordnung für das UVEK
 
 172.217.1
-
-2 Es verfolgt entsprechend den politischen Vorgaben insbesondere folgende Ziele:
-
-a.
-
-Gewährleistung eines hohen Sicherheitsstandards in der schweizerischen
-Zivilluftfahrt;
-
-b.
-
-Sicherstellung eines attraktiven, bedarfsgerechten Angebotes der schweizerischen Luftfahrt durch die Stärkung der Wettbewerbsfähigkeit der schweizerischen Luftfahrtunternehmen im schweizerischen und internationalen
-Umfeld;
-
-c.
-
-Sicherstellung einer langfristigen, aktiven Rolle der Schweiz im internationalen Luftverkehr.
 
 3 Zur Verfolgung dieser Ziele nimmt das BAZL folgende Funktionen wahr:
 
@@ -356,21 +353,7 @@ Anteils der erneuerbaren Energien am Gesamtenergieverbrauch;
 c.15 Gewährleistung eines hohen Sicherheitsstandards bei der Nutzung der Kernenergie, bei Stauanlagen, beim Transport und bei der Verteilung von Elektrizität sowie flüssiger und gasförmiger Brenn- und Treibstoffe;
 d.
 
-14
-15
-
 Steigerung der Effizienz der Energieversorgung unter Wahrung der Wettbewerbsfähigkeit der Energieversorgungsunternehmen.
-
-Aufgehoben durch Ziff. I der V vom 26. Okt. 2005, mit Wirkung seit 1. Jan. 2006
-(AS 2005 5441).
-Fassung gemäss Ziff. I der V vom 26. Okt. 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5441).
-
-5
-
-172.217.1
-
-Bundeskanzlei und eidgenössische Departemente
 
 3 Zur Verfolgung dieser Ziele nimmt das BFE folgende Funktionen wahr:
 
@@ -383,6 +366,24 @@ Vollzug energiepolitischer Erlasse und Programme.
 abis.16 Es bereitet die Entscheidungen für eine kohärente Politik im Bereich der
 Wasserkraftnutzung, einschliesslich der Pumpspeicherung, vor und setzt sie
 um.
+
+14
+15
+16
+
+Aufgehoben durch Ziff. I der V vom 26. Okt. 2005, mit Wirkung seit 1. Jan. 2006
+(AS 2005 5441).
+Fassung gemäss Ziff. I der V vom 26. Okt. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5441).
+Eingefügt durch Ziff. I der V vom 26. Okt. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5441).
+
+5
+
+172.217.1
+
+Bundeskanzlei und eidgenössische Departemente
+
 b.
 
 Es fördert die sparsame und rationelle Energienutzung sowie die erneuerbaren Energien durch Forschung und Entwicklung, Pilot- und Demonstrationsanlagen, Nutzungsunterstützungen und freiwillige Massnahmen.
@@ -413,11 +414,6 @@ Bundesamt für Strassen
 struktur und den individuellen Strassenverkehr.
 2 Es verfolgt entsprechend den politischen Vorgaben insbesondere folgende Ziele:
 
-16
-17
-
-6
-
 a.
 
 Fertigstellung eines sicheren, leistungsfähigen und wirtschaftlichen Nationalstrassennetzes und Erhaltung seiner Substanz;
@@ -438,8 +434,19 @@ e.
 
 Senkung der Umweltbelastung durch den Strassenverkehr.
 
-Eingefügt durch Ziff. I der V vom 26. Okt. 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5441).
+3 Zur Verfolgung dieser Ziele nimmt das ASTRA folgende Funktionen wahr:
+
+a.
+
+17
+
+6
+
+Es bereitet Entscheidungen für eine kohärente Politik im Bereich des Strassenverkehrs, einschliesslich des Strassengüterverkehrs, und der Verkehrssicherheit auf nationaler und internationaler Ebene vor und setzt sie um. Dazu gehören insbesondere: Bau, Unterhalt und Betrieb der Nationalstrassen;
+Vollzug der Regelung über die Verwendung des für den Strassenverkehr bestimmten Anteils an der Mineralölsteuer; Anforderungen an Fahrzeuge und
+Personen im Strassenverkehr, Verhalten im Strassenverkehr, Fuss- und
+Wanderwege, Velowege und historische Verkehrswege (Langsamverkehr).
+
 Eingefügt durch Ziff. I der V vom 26. Okt. 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 5441).
 
@@ -447,26 +454,18 @@ Organisationsverordnung für das UVEK
 
 172.217.1
 
-3 Zur Verfolgung dieser Ziele nimmt das ASTRA folgende Funktionen wahr:
-
-a.
-
-Es bereitet Entscheidungen für eine kohärente Politik im Bereich des Strassenverkehrs, einschliesslich des Strassengüterverkehrs, und der Verkehrssicherheit auf nationaler und internationaler Ebene vor und setzt sie um.
-Dazu gehören insbesondere: Bau, Unterhalt und Betrieb der Nationalstrassen; Vollzug der Regelung über die Verwendung des für den Strassenverkehr bestimmten Anteils an der Mineralölsteuer; Anforderungen an Fahrzeuge und Personen im Strassenverkehr, Verhalten im Strassenverkehr,
-Fuss- und Wanderwege, Velowege und historische Verkehrswege (Langsamverkehr).
-
-b.
-
-Es hat die Oberaufsicht über die Strassen von gesamtschweizerischer Bedeutung.
-
+b.18 Es baut, unterhält und betreibt die Nationalstrassen und übt die Oberaufsicht
+über die Fertigstellung des beschlossenen Nationalstrassennetzes sowie über
+die Strassen von gesamtschweizerischer Bedeutung aus.
 c.
 
-...18
+...19
 
 4 Das ASTRA ist berechtigt, gegen letztinstanzliche kantonale Entscheide, welche
 
 die Strassenverkehrsgesetzgebung betreffen, Beschwerde beim Bundesgericht zu
-erheben. Die kantonalen Behörden haben dem ASTRA solche Entscheide zu eröffnen.19
+erheben. Die kantonalen Behörden haben dem ASTRA solche Entscheide zu eröffnen. Das ASTRA ist in seinem Zuständigkeitsbereich auch zur Beschwerde gegen
+Entscheide des Bundesverwaltungsgerichts betreffend das öffentliche Beschaffungsrecht berechtigt.20 21
 Art. 11
 
 Bundesamt für Kommunikation
@@ -478,10 +477,7 @@ meldewesen und für die elektronische Massen- und Individualkommunikation.
 
 a.
 
-Sicherstellung der landesweiten Grundversorgung, welche sowohl den
-Erfordernissen der Informationsgesellschaft als auch der publizistischen
-Vielfalt und der politischen Information Rechnung trägt und die kulturelle
-Vielfalt fördert;
+Sicherstellung der landesweiten Grundversorgung, welche sowohl den Erfordernissen der Informationsgesellschaft als auch der publizistischen Vielfalt und der politischen Information Rechnung trägt und die kulturelle Vielfalt fördert;
 
 b.
 
@@ -490,19 +486,30 @@ Kommunikationsleistungen führt.
 
 3 Zur Verfolgung dieses Zieles nimmt das BAKOM folgende Funktionen wahr:
 
-a.
-
 18
-
 19
 
-Es bereitet die Entscheidungen für eine kohärente Politik im Bereich der
-Kommunikation vor und setzt sie um. Dazu gehören insbesondere: Überwachung des Konzessionswesens im Bereich von Radio und Fernsehen,
-inklusive Finanzaufsicht über die Schweizerische Radio- und Fernsehgesellschaft und Aufsicht über die Inkassostelle für Radio und Fernsehen.
+20
+21
 
+a.
+
+Es bereitet die Entscheidungen für eine kohärente Politik im Bereich der
+Kommunikation vor und setzt sie um. Dazu gehören insbesondere: Überwachung des Konzessionswesens im Bereich von Radio und Fernsehen, inklusive Finanzaufsicht über die Schweizerische Radio- und Fernsehgesellschaft und Aufsicht über die Inkassostelle für Radio und Fernsehen.
+
+b.
+
+Es stellt die notwendigen Frequenzressourcen im Kommunikationswesen
+und die schweizerischen Nutzungsrechte und Orbitalpositionen von Satelliten für das Fernmeldewesen sicher. Dazu gehören insbesondere: Planung
+und Verwaltung der Frequenzressourcen, Erteilung von Dienste- und Funkkonzessionen sowie deren Aufsicht.
+
+Fassung gemäss Anhang 4 Ziff. II 2 der Nationalstrassenverordnung vom 7. Nov. 2007, in
+Kraft seit 1. Jan. 2008 (SR 725.111).
 Aufgehoben durch Ziff. II 12 der V vom 8. Nov. 2006 über die Anpassung von
 Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit
 1. Jan. 2007 (AS 2006 4705).
+Dritter Satz eingefügt durch Anhang 4 Ziff. II 2 der Nationalstrassenverordnung vom
+7. Nov. 2007, in Kraft seit 1. Jan. 2008 (SR 725.111).
 Eingefügt durch Ziff. II 12 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
 (AS 2006 4705).
 
@@ -511,12 +518,6 @@ Eingefügt durch Ziff. II 12 der V vom 8. Nov. 2006 über die Anpassung von Bund
 172.217.1
 
 Bundeskanzlei und eidgenössische Departemente
-
-b.
-
-Es stellt die notwendigen Frequenzressourcen im Kommunikationswesen
-und die schweizerischen Nutzungsrechte und Orbitalpositionen von Satelliten für das Fernmeldewesen sicher. Dazu gehören insbesondere: Planung
-und Verwaltung der Frequenzressourcen, Erteilung von Dienste- und Funkkonzessionen sowie deren Aufsicht.
 
 c.
 
@@ -530,7 +531,7 @@ Es bereitet die Entscheide zuhanden der Kommunikationskommission
 Adressierungselementen, der Nummernportabilität, der Konzessionierung
 von Fernmeldedienstanbieterinnen, Carrier Selection und der Interkonnektion.
 
-Art. 1220
+Art. 1222
 
 Bundesamt für Umwelt
 
@@ -555,10 +556,6 @@ geologischen Gefahren, namentlich vor Gefahren durch Hochwasser, Erdbeben, Lawin
 
 3 Zur Verfolgung dieser Ziele nimmt das BAFU folgende Funktionen wahr:
 
-20
-
-8
-
 a.
 
 Es bereitet Entscheide für eine umfassende und kohärente Politik der nachhaltigen Bewirtschaftung der natürlichen Ressourcen vor und setzt sie um.
@@ -570,14 +567,7 @@ b.
 Als Grundlage der Ressourcenbewirtschaftung betreibt es Umweltbeobachtung und informiert über den Zustand der Umwelt und die Möglichkeiten,
 die natürlichen Ressourcen ausgewogen zu nutzen und zu schützen.
 
-Fassung gemäss Ziff. I der V vom 26. Okt. 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5441).
-
-Organisationsverordnung für das UVEK
-
-Art. 12a21
-
-172.217.1
+Art. 12a23
 
 Bundesamt für Raumentwicklung
 
@@ -588,13 +578,24 @@ nung sowie für Fragen des Gesamtverkehrs und der nachhaltigen Entwicklung.
 
 a.
 
+22
+23
+
+8
+
 Förderung der nachhaltigen Entwicklung;
+
+Fassung gemäss Ziff. I der V vom 26. Okt. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5441).
+Eingefügt durch Ziff. I der V vom 18. Okt. 2000 (AS 2000 2611).
+
+Organisationsverordnung für das UVEK
+
+172.217.1
 
 b.
 
-Sicherstellung der zweckmässigen und haushälterischen Nutzung des
-Bodens und der geordneten Besiedlung des Landes sowie Schaffung der
-Voraussetzungen für die räumliche Einbindung der Schweiz in Europa;
+Sicherstellung der zweckmässigen und haushälterischen Nutzung des Bodens und der geordneten Besiedlung des Landes sowie Schaffung der Voraussetzungen für die räumliche Einbindung der Schweiz in Europa;
 
 c.
 
@@ -615,8 +616,6 @@ Koordination zwischen den Verkehrsträgern.
 
 3 Zur Verfolgung dieser Ziele nimmt das ARE folgende Funktionen wahr:
 
-21
-
 a.
 
 Es erarbeitet Grundlagen und Strategien in den Bereichen Raumentwicklung, Gesamtverkehr sowie nachhaltige Entwicklung.
@@ -630,8 +629,7 @@ c.
 Es sorgt bei der Erfüllung von raum- und verkehrswirksamen Aufgaben für
 die bundesinterne Koordination. Insbesondere beteiligt es sich an der Erarbeitung von Konzepten und Sachplänen des Bundes, erarbeitet allgemeine
 verkehrsplanerische und verkehrspolitische Grundlagen im Hinblick auf eine
-koordinierte Verkehrspolitik des Bundes und sorgt dafür, dass in den Sachpolitiken des Bundes das Prinzip der nachhaltigen Entwicklung vermehrt
-berücksichtigt wird.
+koordinierte Verkehrspolitik des Bundes und sorgt dafür, dass in den Sachpolitiken des Bundes das Prinzip der nachhaltigen Entwicklung vermehrt berücksichtigt wird.
 
 d.
 
@@ -653,8 +651,6 @@ g.
 Es sorgt zusammen mit den Kantonen für einen korrekten Vollzug des
 Raumplanungsrechts.
 
-Eingefügt durch Ziff. I der V vom 18. Okt. 2000 (AS 2000 2611).
-
 9
 
 172.217.1
@@ -668,12 +664,12 @@ Art. 13
 Unabhängige Untersuchungsorgane
 
 Das Büro für Flugunfalluntersuchungen (Art. 25 Luftfahrtgesetz vom 21. Dez.
-194822, LFG) und das Büro für Eisenbahnunfalluntersuchungen (Art. 15 Eisenbahngesetz vom 20. Dez. 195723; EBG) sind dem Generalsekretariat administrativ zugewiesen.
-Art. 13a24
+194824, LFG) und das Büro für Eisenbahnunfalluntersuchungen (Art. 15 Eisenbahngesetz vom 20. Dez. 195725; EBG) sind dem Generalsekretariat administrativ zugewiesen.
+Art. 13a26
 
 Postregulationsbehörde
 
-Die Postregulationsbehörde (Art. 40 Postverordnung vom 26. Nov. 200325, VPG) ist
+Die Postregulationsbehörde (Art. 40 Postverordnung vom 26. Nov. 200327, VPG) ist
 administrativ dem Generalsekretariat zugewiesen.
 Art. 14
 
@@ -694,19 +690,19 @@ Art. 15
 
 Zugewiesene Beschwerdeorgane
 
-1 Die Eidgenössische Flugunfallkommission (Art. 26 LFG26) ist dem Generalsekre-
+1 Die Eidgenössische Flugunfallkommission (Art. 26 LFG28) ist dem Generalsekre-
 
 tariat administrativ zugewiesen.
 2 Die Unabhängige Beschwerdeinstanz für Radio und Fernsehen (Art. 58 Bundes-
 
-gesetz vom 21. Juni 199127 über Radio und Fernsehen; RTVG) ist dem Generalsekretariat administrativ zugewiesen.
+gesetz vom 21. Juni 199129 über Radio und Fernsehen; RTVG) ist dem Generalsekretariat administrativ zugewiesen.
 
-22
-23
 24
 25
 26
 27
+28
+29
 
 10
 
@@ -729,13 +725,13 @@ Art. 16
 
 Kommunikationskommission
 
-Die Kommunikationskommission (Art. 56 FMG28) ist dem BAKOM administrativ
+Die Kommunikationskommission (Art. 56 FMG30) ist dem BAKOM administrativ
 zugewiesen.
 Art. 17
 
 Schiedskommission im Eisenbahnverkehr
 
-Die Schiedskommission im Eisenbahnverkehr (Art. 40a EBG29) ist dem BAV administrativ zugewiesen.
+Die Schiedskommission im Eisenbahnverkehr (Art. 40a EBG31) ist dem BAV administrativ zugewiesen.
 
 4. Kapitel: Schlussbestimmungen
 Art. 18
@@ -749,8 +745,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2000 in Kraft.
 
-28
-29
+30
+31
 
 SR 784.10
 SR 742.101
@@ -766,31 +762,31 @@ Anhang
 
 Aufhebung und Änderung bisherigen Rechts
 1. Die Verordnung des Eidgenössischen Departement des Innern vom
-12. Juni 199530 über die Landeshydrologie und -geologie wird
+12. Juni 199532 über die Landeshydrologie und -geologie wird
 aufgehoben.
 2. Die Regierungs- und Verwaltungsorganisationsverordnung vom
-25. November 199831 wird wie folgt geändert:
+25. November 199833 wird wie folgt geändert:
 Anhang
 ...
 
-3. Die Verordnung vom 9. Mai 197932 über die Aufgaben der
+3. Die Verordnung vom 9. Mai 197934 über die Aufgaben der
 Departemente, Gruppen und Ämter wird wie folgt geändert:
 Art. 4 Bst. i
 Aufgehoben
 8. Abschnitt (Art. 14 und 15)
 Aufgehoben
 
-4. Die Verordnung vom 28. März 199033 über die Zuständigkeit der
+4. Die Verordnung vom 28. März 199035 über die Zuständigkeit der
 Departemente und der ihnen unterstellten Amtsstellen zur
 selbständigen Erledigung von Geschäften wird wie folgt geändert:
 Art. 7
 Aufgehoben
 
-30
-31
 32
-
 33
+34
+
+35
 
 12
 
@@ -810,14 +806,14 @@ Organisationsverordnung für das UVEK
 7. Abschnitt (Art. 22–26)
 Aufgehoben
 
-5. Die Verordnung vom 2. November 199434 über den Wasserbau
+5. Die Verordnung vom 2. November 199436 über den Wasserbau
 wird wie folgt geändert:
 Art. 18a
 ...
 Art. 26 Abs. 2
 ...
 
-6. Die Verkehrsregelnverordnung vom 13. November 196235
+6. Die Verkehrsregelnverordnung vom 13. November 196237
 wird wie folgt geändert:
 Ersatz von Ausdrücken
 1 Im Artikel 67 Absatz 9 wird der Ausdruck «das Eidgenössische Departement für
@@ -837,8 +833,8 @@ Art. 83 Abs. 3
 Art. 97 Abs. 1 zweiter Satz
 ...
 
-34
-35
+36
+37
 
 SR 721.100.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 SR 741.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
@@ -849,7 +845,7 @@ SR 741.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 Bundeskanzlei und eidgenössische Departemente
 
-7. Die Verordnung vom 11. Januar 191836 betreffend Einrichtung und
+7. Die Verordnung vom 11. Januar 191838 betreffend Einrichtung und
 Führung des Pfandbuches über die Verpfändung von Eisenbahn- und
 Schifffahrtsunternehmungen wird wie folgt geändert:
 Gliederungstitel vor Art. 21a
@@ -857,7 +853,7 @@ Gliederungstitel vor Art. 21a
 Art. 21a
 ...
 
-8. Die Signalisationsverordnung vom 5. September 197937
+8. Die Signalisationsverordnung vom 5. September 197939
 wird wie folgt geändert:
 Ersatz von Ausdrücken
 1 In den Artikeln 12 Absatz 3, 29 Absatz 1, 58 Absatz 4 Buchstabe c, 61, 89 Absatz 8
@@ -868,14 +864,14 @@ und 109 Absatz 2 wird der Ausdruck «UVEK» durch «ASTRA» ersetzt.
 Art. 115
 ...
 
-9. Die Durchgangsstrassenverordnung vom 18. Dezember 199138
+9. Die Durchgangsstrassenverordnung vom 18. Dezember 199140
 wird wie folgt geändert:
 Art. 6 Abs. 2
 ...
 
-36
-37
 38
+39
+40
 
 14
 
@@ -887,14 +883,13 @@ Organisationsverordnung für das UVEK
 
 172.217.1
 
-10. Die Verkehrsversicherungsverordnung vom 20. November 195939
+10. Die Verkehrsversicherungsverordnung vom 20. November 195941
 wird wie folgt geändert:
 Ersatz eines Ausdrucks
-In den Artikeln 76a Absatz 1 erster Satz, in Anhang 2 Buchstabe A Ziffer 2,
-Anhang 3 Buchstabe A Ziffer 2 Buchstabe d sowie Ziffer 7 wird der Ausdruck «Eidgenössisches Departement für Umwelt, Verkehr, Energie und Kommunikation»
-durch «Bundesamt für Strassen» ersetzt.
+In den Artikeln 76a Absatz 1 erster Satz, in Anhang 2 Buchstabe A Ziffer 2, Anhang 3 Buchstabe A Ziffer 2 Buchstabe d sowie Ziffer 7 wird der Ausdruck «Eidgenössisches Departement für Umwelt, Verkehr, Energie und Kommunikation» durch
+«Bundesamt für Strassen» ersetzt.
 
-11. Die Verordnung vom 27. Oktober 197640 über die Zulassung von
+11. Die Verordnung vom 27. Oktober 197642 über die Zulassung von
 Personen und Fahrzeugen zum Strassenverkehr wird wie folgt
 geändert:
 Ersatz von Ausdrücken
@@ -921,8 +916,8 @@ Art. 85 Abs. 5
 Art. 94 Abs. 7
 ...
 
-39
-40
+41
+42
 
 SR 741.31. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 SR 741.51. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
@@ -936,19 +931,19 @@ Bundeskanzlei und eidgenössische Departemente
 Art. 130 Abs. 4
 ...
 
-12. Die Verordnung vom 19. Juni 199541 über die Typengenehmigung
+12. Die Verordnung vom 19. Juni 199543 über die Typengenehmigung
 von Strassenfahrzeugen wird wie folgt geändert:
 Art. 45 Abs. 1
 ...
 
-13. Die Verordnung vom 6. Mai 198142 über die Arbeits- und Ruhezeit
+13. Die Verordnung vom 6. Mai 198144 über die Arbeits- und Ruhezeit
 der berufsmässigen Führer von leichten Personaltransportfahrzeugen
 und schweren Personenwagen wird wie folgt geändert:
 Art. 32
 ...
 
-41
-42
+43
+44
 
 16
 
