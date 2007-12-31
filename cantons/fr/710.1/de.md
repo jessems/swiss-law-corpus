@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "710.1"
 title: "Raumplanungs- und Baugesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/28619/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/28621/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6073"
 format: "pdf"
 ---
@@ -84,8 +84,11 @@ bezeichnet werden. Sie setzt sich aus den Vertretern der Regionen, der
 politischen Parteien und der verschiedenen an der Raumplanung
 interessierten Kreise zusammen.
 Art. 5a
+
 Naturgefahrenkommissionen
+
 1 Es wird eine Naturgefahrenkommission eingesetzt, die die allgemeinen
+
 Probleme im Zusammenhang mit den Naturgefahren prüft, die
 Grundlagenerhebung koordiniert und auf Ersuchen des BRPA oder der
 Gemeinden zu den Entwürfen von Ortsplanungen und zu geplanten
@@ -115,13 +118,16 @@ ein Verzeichnis der Gebiete und Objekte, die im Sinne der Artikel 61 ff.
 schützenswert sind.
 3 Die Direktion, die für die Raumplanung und die Baupolizei zuständig ist,
 ist berechtigt, gegen die Entscheide der Oberamtmänner beim
-Verwaltungsgericht Beschwerde zu erheben.
+Kantonsgericht Beschwerde zu erheben.
 Art. 7
+
 Kulturgüterkommission
+
 1...
 2 Die Kulturgüterkommission schlägt den Gemeinden und dem Staatsrat
+
 die geeigneten Schutzmassnahmen vor.
-3 Sie begutachtet die Raumplanungs- und Bauprojekte, welche die im
+Sie begutachtet die Raumplanungs- und Bauprojekte, welche die im
 Inventar aufgeführten Objekte sowie die öffentlichen Gebäude des Staates,
 der Gemeinden und der kirchlichen Körperschaften betreffen.
 4 Auf Antrag der Gemeinden oder des BRPA begutachtet sie Bauvorhaben,
@@ -131,7 +137,10 @@ einer Ortschaft, eines Quartiers, einer Strasse oder eines Platzes, selbst
 wenn diese nicht im Inventar stehen, von Bedeutung sind.
 5 Die Direktion, die für die Erhaltung der archäologischen Stätten und der
 Kulturgüter zuständig ist 1), ist berechtigt, gegen Entscheide des
-Oberamtmanns beim Verwaltungsgericht Beschwerde zu erheben.
+Oberamtmanns beim Kantonsgericht Beschwerde zu erheben.
+
+3
+
 1) Heute: Direktion für Erziehung, Kultur und Sport.
 
 3
@@ -144,7 +153,7 @@ Art. 7a
 Für den Wald zuständige Direktion
 Die für den Wald zuständige Direktion 1) kann die Entscheide der
 Oberamtmänner über den Wald und den Schutz vor Naturereignissen mit
-Beschwerde an das Verwaltungsgericht anfechten.
+Beschwerde an das Kantonsgericht anfechten.
 1) Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
 
 Art. 8
@@ -172,10 +181,12 @@ b) Regionalplanung;
 c) Ortsplanung.
 Art. 11
 Koordination der raumplanerischen Massnahmen
-1 Die Planungsstudien und die Ausführung der sich daraus ergebenden
+Die Planungsstudien und die Ausführung der sich daraus ergebenden
 Massnahmen sind aufeinander abzustimmen.
 2 Die Direktion stellt die Koordination sicher. Zu diesem Zweck arbeiten
 die Gemeinden und die regionalen Planungsverbände mit ihr zusammen.
+1
+
 4
 
 Raumplanung und Bauwesen – G
@@ -188,9 +199,11 @@ und den Nachbarkantonen zu gewährleisten.
 
 Art. 12
 Befähigung
-1 Planungsaufträge können nur an Personen erteilt werden, deren
+Planungsaufträge können nur an Personen erteilt werden, deren
 Befähigung von der Direktion anerkannt wird.
 2 Der Staatsrat legt hiezu die Bedingungen fest.
+1
+
 Art. 13
 Finanzierung
 1 Die mit Raumplanungsaufgaben betrauten öffentlichen Gemeinwesen
@@ -274,19 +287,27 @@ genehmigt.
 4 Sie werden anlässlich der Gesamtüberprüfung des kantonalen
 Richtplanes neu festgelegt.
 Art. 19
+
 Inhalt des kantonalen Richtplanes
+
 1 Der kantonale Richtplan hält die Entscheide der Kantonalplanung fest.
 2 Er hebt die zu ergreifenden Massnahmen hervor, um die Koordination
+
 der Tätigkeiten der betroffenen Behörden sicherzustellen.
-3 Er zeigt auf, wie diese Tätigkeiten unter Berücksichtigung der
+Er zeigt auf, wie diese Tätigkeiten unter Berücksichtigung der
 technischen, rechtlichen und finanziellen Gegebenheiten zeitlich zu
 verwirklichen sind.
 4 Er enthält ebenfalls einen erläuternden Bericht, der sämtliche für das
 Verständnis der Unterlagen notwendigen Erklärungen sowie die
 Entscheidungsgründe beinhaltet.
+3
+
 Art. 20
+
 Ausarbeitung
+
 1 Der kantonale Richtplan wird von der Direktion in Zusammenarbeit mit
+
 den Oberamtmännern und den interessierten Organen im Rahmen der
 durch den Grossen Rat genehmigten Planungsziele erstellt.
 2 Die Studien des kantonalen Richtplanes können beim BRPA eingesehen
@@ -323,24 +344,37 @@ Gemeinderäten; diese nehmen zuhanden des Staatsrates dazu Stellung.
 6 Bei erheblicher Meinungsverschiedenheit zwischen einer Gemeinde und
 der Direktion hört der Staatsrat die Beteiligten an.
 Art. 22
+
 Annahme und Genehmigung
+
 1 Der Staatsrat nimmt den kantonalen Richtplan an.
 2 Vorher ist dem Grossen Rat ein Bericht über den kantonalen Richtplan
+
 zur Vernehmlassung vorzulegen.
+
 3 Der kantonale Richtplan wird sodann dem Bundesrat zur Genehmigung
+
 zugestellt.
 Art. 23
+
 Wirkungen des kantonalen Richtplanes
+
 1 Mit der Annahme durch den Staatsrat ist der kantonale Richtplan für die
+
 Kantons- und Gemeindebehörden verbindlich.
+
 2 Mit der Genehmigung durch den Bundesrat ist der kantonale Richtplan
+
 für die Behörden des Bundes und der Nachbarkantone nur soweit
 verbindlich, als er den in Artikel 8 des Bundesgesetzes vorgeschriebenen
 Mindestinhalt betrifft.
 Art. 24
+
 Änderung des kantonalen Richtplanes
+
 1 Der kantonale Richtplan wird alle zehn Jahre gesamthaft überprüft.
 2 Auf Begehren der Direktion oder auf Antrag der betroffenen Gemeinden
+
 kann der kantonale Richtplan geändert werden, wenn die in Artikel 9 Abs.
 2 des Bundesgesetzes vorgesehenen Bedingungen erfüllt sind.
 3 Das für die Erstellung, Annahme und Genehmigung des kantonalen
@@ -391,9 +425,8 @@ Durchführung
 einer
 Einigungsverhandlung über die Einsprachen und genehmigt, mit der
 Zustimmung des Staatsrates, die Pläne.
-2
-Der Entscheid der Direktion ist mit Beschwerde an das
-Verwaltungsgericht anfechtbar.
+2 Der Entscheid der Direktion ist mit Beschwerde an das Kantonsgericht
+anfechtbar.
 3 Im übrigen sind die Artikel 79 bis 82 sinngemäss anwendbar.
 Art. 27
 Wirkungen
@@ -472,23 +505,33 @@ interessierten Organe stellen ihre Mitarbeit zur Verfügung.
 zur Genehmigung unterbreitet.
 Art. 32
 Wirkungen
-1 Die regionalen Richtpläne haben die gleichen Wirkungen wie der
+Die regionalen Richtpläne haben die gleichen Wirkungen wie der
 kantonale Richtplan.
 2 Die Gemeinden sind verpflichtet, ihre Ortsplanung den Regionalplänen
 anzupassen. Nötigenfalls kann der Staatsrat sie dazu zwingen.
+1
+
 VIERTER TITEL
 Ortsplanung
 I. KAPITEL
 Allgemeine Bestimmungen
 Art. 33
+
 Planungspflicht
+
 1 Die Planung des Gemeindegebietes obliegt der Gemeinde.
 2 Die Ortsplanung muss mit dem kantonalen Richtplan und gegebenenfalls
+
 mit den regionalen Richtplänen übereinstimmen.
+
 3 Sie muss alle fünfzehn Jahre überprüft und nötigenfalls geändert werden.
+
 Art. 34
+
 Ersatzmassnahmen
+
 1 Wenn die Gemeinde ihre Aufgaben nicht erfüllt, setzt ihr der Staatsrat
+
 nach vorherigem Anhören und nach Einholen der Stellungnahme des
 Oberamtmannes eine Frist.
 2 Nötigenfalls lässt der Staatsrat die erforderlichen Arbeiten auf Kosten der
@@ -515,6 +558,7 @@ Abgrenzung und die Art der Bodennutzung des Grenzgebietes.
 nur für die Grenzgebiete einen Zonennutzungsplan erstellen.
 Art. 36
 Interkommunale Pläne: Einschreiten der Kantonsbehörden
+1
 Verlangt die rationelle Bebauung einen interkommunalen
 Zonennutzungsplan, und werden die betreffenden Gemeinden nicht einig,
 so können eine oder mehrere dieser Gemeinden das Einschreiten des
@@ -526,14 +570,15 @@ Gutachten dem Staatsrat.
 3 Der Staatsrat ergreift nach Anhören der beteiligten Gemeinden die für die
 betreffenden Gebiete erforderlichen Planungsmassnahmen. Artikel 26 ist
 anwendbar.
-1
-
 II. KAPITEL
 Organisation
 Art. 37
+
 Gemeinderat und Planungskommission
+
 1 Der Gemeinderat ist die für die Ortsplanung verantwortliche Behörde.
 2 Er bestellt eine Planungskommission mit der Aufgabe, Vorschläge für die
+
 Erarbeitung des Planes zu machen und Auskünfte im Hinblick auf dessen
 Anwendung zu geben. Sie setzt sich mindestens aus fünf Mitgliedern
 zusammen, deren Mehrheit durch die Gemeindeversammlung oder durch
@@ -581,11 +626,8 @@ Direktion und im Einverständnis der interessierten Organe davon befreit
 werden, Richtpläne auszuarbeiten.
 1. Abschnitt: Grundlagen und Richtpläne
 Art. 42
-
 Planungsziele und erläuternder Bericht
-
 1 Die Gemeinde nimmt eine Analyse der für die Erarbeitung der Studien
-
 notwendigen Grundlagen vor und arbeitet die Planungsziele aus.
 
 13
@@ -671,7 +713,7 @@ erforderlich ist und in dieser Zeit erschlossen wird.
 vorsehen.
 Art. 47
 Arten von Bauzonen
-1 Die Bauzonen können nach ihrer überwiegenden Nutzung namentlich
+Die Bauzonen können nach ihrer überwiegenden Nutzung namentlich
 unterteilt werden in:
 a) Kernzonen;
 b) Wohnzonen;
@@ -684,6 +726,8 @@ vorsehen, namentlich Bauernhauszonen.
 4 Die Gemeindevorschriften können die Möglichkeit zulassen, in einer
 Zone andere als die vorgesehenen Gebäudearten zu errichten, soweit sie
 mit der überwiegenden Nutzungsart zu vereinbaren sind.
+1
+
 Art. 48
 Kernzonen
 Die Kernzonen sind für das Wohnen und für die Dienstleistungsbetriebe
@@ -711,11 +755,8 @@ Immissionen Einschränkungen vorsehen.
 1
 
 Art. 51
-
 Zonen von allgemeinem Interesse
-
 1 Die Zonen von allgemeinem Interesse sind den Gebäuden, Anlagen und
-
 Flächen im öffentlichen Interesse vorbehalten, wie Kirchen, Schulen,
 Spitäler, Verwaltungsgebäude, öffentliche Anlagen, Sportplätze und
 -anlagen, Skipisten, Spazierwege und Plätze sowie die für ihre Benutzung
@@ -723,7 +764,6 @@ notwendigen Verkehrseinrichtungen.
 2 Die privaten Gebäude und Anlagen, die für das Gemeinwesen von
 bedeutendem Interesse sind, wie Kultur-, Hotel- und Sportzentren,
 Kliniken, Institute, können ebenfalls in dieser Zone vorgesehen werden.
-
 Art. 52
 Freihaltezonen
 Innerhalb der Bauzone können Zonen für die Erhaltung oder Schaffung
@@ -765,8 +805,11 @@ Sinne von Artikel 47 entsprechende Bauzonen zu schaffen.
 Artikel 17 Abs. 1, letzter Satz des am 20. Juni 1980 geänderten
 Bundesgesetzes vom 8. Oktober 1971 über den Gewässerschutz geregelt.
 Art. 54
+
 Bestehende, nicht vorschriftsgemässe Gebäude in der Bauzone
+
 1 Wenn ein überwiegendes öffentliches Interesse es rechtfertigt, kann der
+
 Gemeinderat von einem Eigentümer verlangen, sein Gebäude den
 Vorschriften des Gesetzes, den Plänen und den Reglementen anzupassen;
 er räumt ihm dazu eine angemessene Frist ein. Artikel 198 Abs. 2 ist
@@ -885,7 +928,7 @@ durch die Abweichung Begünstigte sämtliche Erschliessungskosten zu
 tragen.
 Art. 59
 Sonderbewilligung: Zuständige Behörde
-1 Jedes Projekt für den Bau, die Erweiterung oder den Umbau eines
+Jedes Projekt für den Bau, die Erweiterung oder den Umbau eines
 Gebäudes oder einer Einrichtung ausserhalb der Bauzone bedarf einer
 Sonderbewilligung
 der
@@ -895,7 +938,7 @@ im
 Rahmen
 des
 Baubewilligungsverfahrens erteilt wird.
-2 Der Entscheid der Direktion ist beim Verwaltungsgericht mit Beschwerde
+2 Der Entscheid der Direktion ist beim Kantonsgericht mit Beschwerde
 anfechtbar. Auch die Gemeinde ist beschwerdeberechtigt.
 3 Die Sonderbewilligung kann mit Bedingungen und Auflagen versehen
 werden, die als öffentlich-rechtliche Eigentumsbeschränkungen ins
@@ -910,6 +953,8 @@ Zweckbestimmung, welche die Erteilung der Sonderbewilligung
 rechtfertigt, zu gewährleisten. Die Beschränkung kann insbesondere das
 Zerstückelungsverbot der von der Sonderbewilligung betroffenen Parzelle
 enthalten.
+1
+
 D) Forstwirtschaftszonen
 Art. 60
 Forstwirtschaftszonen
@@ -939,7 +984,7 @@ Raumplanung und Bauwesen – G
 
 Art. 62
 Besondere Schutzmassnahmen
-1 Anstatt in Schutzzonen eingegliedert zu werden, können die
+Anstatt in Schutzzonen eingegliedert zu werden, können die
 Landschaften,
 Ortsbilder
 und
@@ -963,9 +1008,14 @@ in diesen Zonen bewilligte Bauten, Reparaturen und Umbauten in ihrem
 Stil, in ihren Massen, in ihrem Material und in ihrer Farbe mit der
 Architektur und dem Ortsbild übereinstimmen. Sie können die Erhaltung
 oder den Ersatz von alleinstehenden Bäumen und Hecken vorschreiben.
+1
+
 Art. 63
+
 Unterschutzstellung
+
 1 Die Unterschutzstellung erfolgt durch die Zonennutzungspläne und die
+
 dazugehörenden Vorschriften. Subsidiär und in Ausnahmefällen kann sie
 durch unabhängige Massnahmen erfolgen.
 2 Die Schutzmassnahmen werden von den zuständigen Organen beantragt.
@@ -1007,6 +1057,7 @@ beeinträchtigt.
 Bewilligung der Direktion, die für die Erhaltung der archäologischen
 Stätten und der Kulturgüter zuständig ist, keine Bauarbeiten im Sinne der
 baupolizeilichen Vorschriften durchgeführt werden.
+
 Art. 65
 ...
 
@@ -1100,8 +1151,11 @@ Artikeln 103 und 104 anwendbar. Deren Einziehung ist durch ein
 gesetzliches Pfandrecht im Sinne von Artikel 324 Ziff. 5 EG ZGB ohne
 Eintragung sichergestellt.
 Art. 69
+
 Spezialpläne
+
 1 Gegenstand von Spezialplänen sind:
+
 a) der Bau von Einkaufs- und Verteilerzentren;
 b) die Erstellung von Camping- und Caravaninganlagen;
 c) die Erstellung von Sport- und Freizeitanlagen von regionalem
@@ -1170,10 +1224,12 @@ unterbreitet sie die Gemeinde dem BRPA zur Prüfung.
 Bemerkungen spätestens innert sechs Monaten abgeben.
 Art. 74
 Vernehmlassungsverfahren
-1 Die Entwürfe der Gemeinderichtpläne können zusammen mit den
+Die Entwürfe der Gemeinderichtpläne können zusammen mit den
 Grundlagen und den Planungszielen während dreissig Tagen bei der
 Gemeindeschreiberei eingesehen werden. Das Ausführungsreglement legt
 die Art und Weise des Verfahrens fest.
+1
+
 25
 
 Raumplanung und Bauwesen – G
@@ -1201,7 +1257,6 @@ Gemeinde- und Kantonsbehörden verbindlich.
 2 Sie sind für die Grundeigentümer nicht verbindlich.
 Art. 77
 Änderung der Gemeinderichtpläne
-1
 Die Gemeinderichtpläne werden bei jeder Änderung der
 Zonennutzungspläne überprüft.
 2 Haben sich die Verhältnisse geändert, stellen sich neue Aufgaben oder ist
@@ -1213,6 +1268,7 @@ Planungskommission zuständig. Sie sind der Direktion mitzuteilen. Die
 Änderungen werden in den geltenden Gemeinderichtplänen eingetragen,
 sofern die Direktion nicht innert zwanzig Tagen die Einleitung des
 Verfahrens nach den Artikeln 73 bis 75 anordnet.
+1
 
 26
 
@@ -1231,11 +1287,17 @@ sie die Gemeinde dem BRPA zur Prüfung.
 2 Dieses Amt holt die Gutachten der interessierten Organe ein, welche ihre
 Bemerkungen spätestens innert sechs Monaten anbringen.
 Art. 79
+
 Öffentliche Auflage
+
 1 Die Gemeinde legt die Planungsakten während dreissig Tagen auf der
+
 Gemeindeschreiberei und auf dem Oberamt öffentlich auf.
+
 2 Die Auflage wird im Amtsblatt, im öffentlichen Anschlagskasten und
+
 wenn nötig in der Lokalpresse angekündigt.
+
 Art. 80
 Einsprache
 1 Wer durch die Pläne oder durch ihre Vorschriften betroffen ist und ein
@@ -1273,11 +1335,11 @@ an die Direktion anfechtbar.
 Entschädigungsansprüche der Eigentümer, deren Liegenschaften durch die
 Pläne oder deren Vorschriften betroffen sind, dem Enteignungsrichter
 vorbehält.
-3 Die Entscheide der Direktion sind mit Beschwerde an das
-Verwaltungsgericht anfechtbar.
+3 Die Entscheide der Direktion sind mit Beschwerde an das Kantonsgericht
+anfechtbar.
 Art. 81
 Annahme und Genehmigung
-1 Innert einer Frist von höchstens sechs Monaten seit Abschluss der
+Innert einer Frist von höchstens sechs Monaten seit Abschluss der
 öffentlichen Auflage nimmt der Gemeinderat die Pläne und ihre
 Vorschriften an und überweist der Direktion sämtliche Akten.
 2 Das BRPA erstellt ein Gesamtgutachten, nachdem es nötigenfalls die
@@ -1291,6 +1353,8 @@ vorbehalten bleibt die aufschiebende Wirkung allfälliger Beschwerden, die
 auf Einsprachen zurückgehen. Der Gemeinderat sorgt für die
 Veröffentlichung in der durch das Ausführungsreglement vorgesehen
 Form.
+1
+
 Art. 81a Koordination
 1 Bevor die Direktion über die Beschwerden entscheidet und die Pläne und
 Reglemente genehmigt, wägt sie die Interessen ab.
@@ -1298,9 +1362,11 @@ Reglemente genehmigt, wägt sie die Interessen ab.
 werden, werden gleichzeitig mit dem Entscheid der Direktion eröffnet.
 Art. 82
 Änderung der Pläne und Reglemente
-1 Für Änderungen von Plänen oder Reglementen, die im Verlauf des
+Für Änderungen von Plänen oder Reglementen, die im Verlauf des
 Genehmigungsverfahrens erfolgen, muss ein neues Auflage- und
 Einspracheverfahren durchgeführt werden. Dasselbe gilt für Änderungen,
+
+1
 
 28
 
@@ -1328,8 +1394,11 @@ des BRPA die Erstellung von Bauten bewilligen, die dem Plan
 entsprechen.
 3 Die zeitweilige Bausperre begründet keinen Entschädigungsanspruch.
 Art. 84
+
 Einstellung eines Verfahrens eines Detailbebauungsplanes
+
 1 Wenn ein von den Grundeigentümern unterbreiteter Detailbebauungsplan
+
 in Vorbereitung stehende Planungsmassnahmen zu beeinträchtigen oder zu
 behindern droht, kann die Gemeinde die Prüfung dieses Planes einstellen,
 bis diese Studien abgeschlossen sind. Dieser Entscheid kann durch
@@ -1337,8 +1406,11 @@ Beschwerde bei der Direktion angefochten werden.
 2 Die Einstellung des Verfahrens, welche nicht länger als ein Jahr dauern
 darf, begründet keinen Entschädigungsanspruch.
 Art. 85
+
 Einstellung eines Baugesuchverfahrens
+
 1 Wird ein Baugesuch für eine Baute eingereicht, die in der Bauzone oder
+
 in einem Quartier errichtet werden soll, für welches die Gemeinde den
 bestehenden Plan zu ändern oder einen Detailbebauungsplan zu erstellen
 beabsichtigt, so kann der Oberamtmann von Amtes wegen oder auf
@@ -1373,9 +1445,14 @@ deren Verwirklichung nach Bedarf rechtzeitig sicherzustellen.
 2 Solange die Erschliessung nicht sichergestellt ist, kann keine
 Baubewilligung erteilt werden.
 Art. 87
+
 Grob- und Feinerschliessung
+
 1 Die Groberschliessung umfasst:
-– die Hauptstrassen, die Sammelstrassen und ihre Verbindung mit dem
+
+–
+
+die Hauptstrassen, die Sammelstrassen und ihre Verbindung mit dem
 Hauptstrassennetz sowie die Fussgängerverbindungen;
 – die wichtigsten Versorgungsanlagen und -leitungen für Energie, Trinkund Löschwasser;
 – die erforderlichen Anlagen für die Ableitung, Reinigung und
@@ -1500,9 +1577,13 @@ Kostendeckung nicht verletzt.
 3 Diese Beteiligung kann ebenfalls von Eigentümern verlangt werden, die
 aus Erschliessungseinrichtungen Vorteile ziehen, welche von Dritten im
 Sinne der Artikel 98 Abs. 2 und 99 erstellt wurden.
-Art. 102 Beitragsreglement der Gemeinde
+Art. 102
+
+Beitragsreglement der Gemeinde
+
 1 Die Erhebung der Beiträge erfolgt auf der Grundlage eines Reglementes.
 2
+
 Dieses
 Reglement
 legt
@@ -1525,7 +1606,7 @@ aufgelegt. Letztere können während der Auflagefrist Einsprache erheben.
 2 Der Gemeinderat entscheidet über die Einsprachen innert einer Frist von
 sechzig Tagen.
 3 Der Entscheid über die Einsprachen ist mit Beschwerde an das
-Verwaltungsgericht anfechtbar.
+Kantonsgericht anfechtbar.
 
 33
 
@@ -1549,7 +1630,7 @@ Baulandumlegung
 I. KAPITEL
 Landumlegung
 Art. 105 Grundsätze
-1 Erfordert eine zweckmässige Nutzung der überbauten oder zu
+Erfordert eine zweckmässige Nutzung der überbauten oder zu
 überbauenden Grundstücke der Bauzone eine Umgestaltung des
 Grundeigentums, so wird eine Landumlegung durchgeführt.
 2
@@ -1563,8 +1644,14 @@ Eine Baulandumlegung, die aufgrund der Umstände in die
 landwirtschaftliche Güterzusammenlegung eingeschlossen werden muss,
 erfolgt in deren Rahmen und nach dem vorgesehenen Verfahren der
 Gesetzgebung über die Bodenverbesserungen.
-Art. 106 Eröffnung des Umlegungsverfahrens, Vorarbeiten
+1
+
+Art. 106
+
+Eröffnung des Umlegungsverfahrens, Vorarbeiten
+
 1 Der Gemeinderat leitet das Umlegungsverfahren von sich aus oder auf
+
 Gesuch der Eigentümer ein. Der Staat kann ebenfalls die Durchführung
 einer Umlegung beantragen.
 
@@ -1637,12 +1724,15 @@ Ausführungskosten.
 Art. 111 Beschwerde
 1 Gegen die Beschlüsse der Gründungsversammlung sowie gegen die
 Festlegung des provisorischen Perimeters kann innert dreissig Tagen nach
-der Versammlung beim Verwaltungsgericht Beschwerde erhoben werden.
+der Versammlung beim Kantonsgericht Beschwerde erhoben werden.
 2 Dieselbe Regel gilt für die Beschlüsse der Generalversammlung.
-Art. 112 Genehmigung der Statuten und Anmerkung im Grundbuch
+Art. 112
+
+Genehmigung der Statuten und Anmerkung im Grundbuch
+
 1 Die Statuten der Genossenschaft und der provisorische Perimeter sind
+
 dem Staatsrat zur Genehmigung vorzulegen.
-2
 Diese
 Genehmigung
 verleiht
@@ -1659,8 +1749,14 @@ Unternehmens im Grundbuch auf allen im Perimeter befindlichen
 Grundstücken.
 5 Der Erwerber von Grundstücken in der Umlegung tritt in die Rechte und
 Pflichten des früheren Eigentümers ein.
-Art. 113 Angeordnete Umlegung
+2
+
+Art. 113
+
+Angeordnete Umlegung
+
 1 Kann keine Genossenschaft gebildet werden oder führt sie ihre Aufgaben
+
 nicht aus, ordnet der Gemeinderat die Umlegung an, sofern die
 Bedingungen von Artikel 105 erfüllt sind . Sein Entscheid, der begründet
 werden muss, kann mit einer vorgängigen Beschwerde an den Staatsrat
@@ -1684,17 +1780,24 @@ eine Genossenschaft nicht gebildet werden kann. In diesem Fall ist Artikel
 4 Der begründete Entscheid ist jedem beteiligten Eigentümer und in den
 Fällen der Abs. 2 und 3 der Gemeinde schriftlich mitzuteilen.
 Art. 114 Verbindlichkeit und Anmerkung im Grundbuch
-1 Die angeordnete Landumlegung wird verbindlich, sobald die
+Die angeordnete Landumlegung wird verbindlich, sobald die
 Beschwerdemittel des Artikels 113 erschöpft sind.
 2 Der Gemeinderat verlangt die Anmerkung des Unternehmens im
 Grundbuch.
 3 Artikel 112 Abs. 5 ist ebenfalls anwendbar.
-Art. 115 Grundstückänderung
+1
+
+Art. 115
+
+Grundstückänderung
+
 1 Sobald die Umlegung beschlossen ist, sind alle Massnahmen, die den
+
 Wert der Grundstücke oder deren Zweckbestimmung verändern oder
 welche die Ausführung der Arbeiten erschweren könnten, ohne
 Zustimmung der Direktion untersagt.
 2…
+
 Art. 116 Organisation der Genossenschaft
 1
 Die
@@ -1748,8 +1851,12 @@ Art. 119 Leitung und Aufsicht des Unternehmens
 Organe und der Schätzungskommission, unter Vorbehalt der Befugnisse
 der Generalversammlung und unter Aufsicht der Gemeinde.
 2 Die Direktion übt die Oberaufsicht über das Unternehmen aus.
-Art. 120 Organisation der angeordneten Umlegung
+Art. 120
+
+Organisation der angeordneten Umlegung
+
 1 Die angeordnete Umlegung obliegt der Gemeinde, und ihre Organisation
+
 wird durch das vom Staatsrat genehmigte Reglement bestimmt.
 2 Der Gemeinderat übt die Tätigkeit aus, die gewöhnlich dem Vorstand der
 Genossenschaft zufällt.
@@ -1785,8 +1892,12 @@ Gemeinwesen Eigentümer des Landes im Umlegungsperimeter ist.
 3 Das vorbehaltene Land für die Erschliessungsanlagen wird den
 Eigentümern zugeteilt, wenn es nicht sofort vom öffentlichen
 Gemeinwesen übernommen wird.
-Art. 123 Zuteilungsgrundsätze
+Art. 123
+
+Zuteilungsgrundsätze
+
 1 Die restliche Fläche, nach Abzug der Abtretung für die Erschliessung,
+
 wird auf die Eigentümer im Verhältnis zu ihrer Einlage verteilt, insofern
 eine angemessene Gestaltung der neuen Parzellen dem nicht entgegensteht.
 Diese Zuteilung berücksichtigt die Fläche und den Wert des Landes und
@@ -1815,20 +1926,24 @@ erheblicher Wertunterschied, so wird eine Schätzung und anschliessend
 eine Zuteilung aufgrund dieser Schätzung vorgenommen.
 
 Art. 124 Dienstbarkeiten, andere Sachenrechte
-1 Die Schätzungskommission kann die Dienstbarkeiten und die
+Die Schätzungskommission kann die Dienstbarkeiten und die
 Grundlasten aufheben oder ändern, soweit dies für die Umlegung oder
 Erschliessung erforderlich ist.
 2 Sie kann gleichermassen ebenfalls neue Dienstbarkeiten oder
 Grundlasten errichten.
 3 Die beibehaltenen Dienstbarkeiten und Grundlasten werden angepasst
 und dem neuen Besitzstand übertragen.
+1
+
 Art. 125 Barausgleich, Entschädigung
-1 Erlaubt die Umlegung keinen Realersatz, so werden die Mehr- oder
+Erlaubt die Umlegung keinen Realersatz, so werden die Mehr- oder
 Minderzuteilungen in bar ausgeglichen.
 2 Erhält das öffentliche Gemeinwesen für seine öffentlichen Bauten und
 Anlagen mehr Land, als ihm nach seiner Einlage zugeteilt werden könnte,
 so muss es diesen Zuschlag nach den Bestimmungen über die Enteignung
 entschädigen.
+1
+
 Art. 126 Kosten
 Die aus der Tätigkeit der Umlegung entstandenen Kosten, der
 Barausgleich und die Entschädigungen werden auf die Eigentümer im
@@ -1884,16 +1999,21 @@ Einsprache und erlässt einen begründeten Entscheid, der dem Einsprecher
 unter Angabe der Beschwerdemittel durch eingeschriebenen Brief
 mitgeteilt wird.
 Art. 128 Beschwerde
-1 Bei der Rekurskommission für Bodenverbesserungen, die als letzte
+Bei der Rekurskommission für Bodenverbesserungen, die als letzte
 kantonale Instanz entscheidet, kann Beschwerde geführt werden gegen:
 a) Entscheide des Genossenschaftsvorstands und, im Fall der
 angeordneten Umlegung (Art. 120), gegen solche des Gemeinderats;
 b) Entscheide der Schätzungskommission.
 2 Das Einspracheverfahren nach Artikel 127 Abs. 3 und 4 bleibt
 vorbehalten.
+1
+
 Art. 129 Besitzeinweisung
-1 Der Vorstand kann auf Gutachten der Schätzungskommission die
+Der Vorstand kann auf Gutachten der Schätzungskommission die
 vorzeitige, vollständige oder teilweise Besitzeinweisung beschliessen.
+
+1
+
 41
 
 Raumplanung und Bauwesen – G
@@ -1905,13 +2025,15 @@ Raumplanung und Bauwesen – G
 vorgesehenen Auflageverfahren abgeschlossen sind.
 
 Art. 130 Vermessung und Übergangskataster
-1 Am Ende des Auflageverfahrens über den neuen Besitzstand und die
+Am Ende des Auflageverfahrens über den neuen Besitzstand und die
 Dienstbarkeiten nimmt der patentierte Geometer die Vermessungsarbeiten
 vor und erstellt die Handänderungsakten, welche das Übergangskataster
 bilden.
 2 Das Übergangskataster wird nach Artikel 127 aufgelegt.
+1
+
 Art. 131 Genehmigung und Inkrafttreten des neuen Zustandes
-1 Das Übergangskataster ist dem Staatsrat zur Genehmigung zu
+Das Übergangskataster ist dem Staatsrat zur Genehmigung zu
 unterbreiten.
 2 Durch diese Genehmigung erfolgt der Eigentumsübergang, und der neue
 Zustand der Dienstbarkeiten und Grundlasten tritt in Kraft.
@@ -1921,10 +2043,16 @@ Antrag um Eintragung des neuen Zustandes zu hinterlegen.
 5 Der Grundbuchverwalter überträgt nach Artikel 802 ZGB die
 Pfandrechte, welche die alten Grundstücke belasten, auf die neuen
 Parzellen.
+1
+
 II. KAPITEL
 Sanierungsumlegung von überbauten Quartieren
-Art. 132 Etappenplan
+Art. 132
+
+Etappenplan
+
 1 Ist es nicht möglich, die Quartiersanierung nach dem Plan des neuen
+
 Standes des Grundbesitzes und der Gebäude gleichzeitig zu verwirklichen,
 wird ein Etappenplan erstellt, der die Phasen der Verwirklichung der
 Erschliessung, des Abbruchs und des Wiederaufbaus der Gebäude festlegt.
@@ -1948,18 +2076,28 @@ Entschädigung.
 ihre Aufgaben nicht erfüllen und erfolgt die Sanierung im öffentlichen
 Interesse, so kann sie die Ausführung des Unternehmens nach Artikel 113
 und 120 durch die Gemeinde verlangen.
-Art. 133 Abbruchpflicht
+Art. 133
+
+Abbruchpflicht
+
 1 Der Etappenplan kann für den Eigentümer die Verpflichtung enthalten,
+
 sein Gebäude im gegebenen Zeitpunkt abzubrechen.
-2 Wenn der Eigentümer sein Gebäude in dem durch den Etappenplan
+Wenn der Eigentümer sein Gebäude in dem durch den Etappenplan
 vorgesehenen Zeitpunkt nicht abbrechen will oder kann, so wird der
 Abbruch vom Vorstand der Genossenschaft beziehungsweise von der
 Gemeinde angeordnet. ...
 3 Bei Nichtausführung der erhaltenen Anordnung wird der Vorstand der
 Genossenschaft beziehungsweise die Gemeinde nach den Bestimmungen
 von Artikel 197 vorgehen.
-Art. 134 Baupflicht
+2
+
+Art. 134
+
+Baupflicht
+
 1 Der Etappenplan kann für den Eigentümer die Verpflichtung enthalten,
+
 im gegebenen Zeitpunkt ein Gebäude auf dem neuen Grundbesitz
 entsprechend dem Detailbebauungsplan zu erstellen.
 2 Will oder kann der Eigentümer dieser Verpflichtung nicht nachkommen,
@@ -2091,6 +2229,7 @@ Dieser Anspruch verjährt ein Jahr nach dem Wegfall der Einschränkung.
 Entschädigung alle Schäden, die dem Enteigneten in der Zwischenzeit
 durch die Beschränkung entstanden sind.
 Art. 141 Benützung des Bodens vor der Enteignung
+1
 Das öffentliche Gemeinwesen ist vor der Einleitung des
 Enteignungsverfahrens befugt, unterirdische Kanalisationen zu erstellen,
 wobei dies dem Grundeigentümer mindestens einen Monat im voraus
@@ -2101,8 +2240,6 @@ erheblichen Behinderung in der Bewirtschaftung der Liegenschaft.
 3 Im Streitfalle ruft der Eigentümer innert einer Verwirkungsfrist von
 einem Jahr seit Beendigung der Arbeiten den Enteignungsrichter an, der
 die Höhe der Entschädigung festlegt.
-1
-
 Art. 142 Grundbuchvermerk
 Die Entschädigungszahlung für die materielle Enteignung ist durch einen
 Vermerk im Grundbuch einzutragen.
@@ -2155,9 +2292,12 @@ Anwendungsgebiet, zwingender Charakter
 
 Abweichungen sind nur in den vom Gesetz und den Reglementen
 ausdrücklich vorgesehenen Fällen möglich.
+Art. 146
 
-Art. 146 Bauten: Begriff
+Bauten: Begriff
+
 1 Der Begriff Baute im Sinne des Gesetzes umfasst:
+
 a) die Hochbauten;
 b) die Tiefbauwerke;
 c) die anderen dauernden Einrichtungen.
@@ -2190,12 +2330,21 @@ Jede Baute muss den Bestimmungen des Gesetzes und der
 Ausführungsverordnung, den Gemeindevorschriften sowie den anderen
 einschlägigen Bestimmungen des Bundes, des Kantons und der Gemeinde
 entsprechen.
-Art. 148 Ausführungsreglement
+Art. 148
+
+Ausführungsreglement
+
 1 Das Ausführungsreglement legt namentlich die Vorschriften fest über:
-– die allgemeine Baupolizei;
-– die Sicherheit, die Hygiene und die Sonneneinstrahlung;
-– die rationelle Energienutzung;
-– die ästhetischen Erfordernisse der Gebäude (Material, Farbe, Art und
+
+–
+–
+–
+–
+
+die allgemeine Baupolizei;
+die Sicherheit, die Hygiene und die Sonneneinstrahlung;
+die rationelle Energienutzung;
+die ästhetischen Erfordernisse der Gebäude (Material, Farbe, Art und
 Neigung der Bedachung usw.);
 – die architektonischen Schranken;
 sowie die Vorschriften über:
@@ -2292,13 +2441,15 @@ Gesundheit von Menschen und Tieren bedrohen, darf kein Neubau erstellt
 werden, es sei denn, der Eigentümer habe wirksame Schutzmassnahmen
 getroffen.
 Art. 154 Schädliche Einwirkungen
-1 Weder die Bauten noch ihre Benützung dürfen übermässige
+Weder die Bauten noch ihre Benützung dürfen übermässige
 Einwirkungen
 auslösen.
 Die
 besonderen
 Bestimmungen
 der
+
+1
 
 50
 
@@ -2314,7 +2465,7 @@ Beschränkung der schädlichen Einwirkungen auf ein zulässiges Mass
 erlauben.
 3 Diese Vorschriften sind ebenfalls bei Baustellen anwendbar.
 Art. 155 Eigenschaften hinsichtlich Architektur und Siedlungsgestaltung
-1 Jede Baute muss nach den Regeln der Kunst entworfen sein und in
+Jede Baute muss nach den Regeln der Kunst entworfen sein und in
 architektonischer Hinsicht eine zufriedenstellende Erscheinung bilden.
 2 Sie muss den besonderen Charaktermerkmalen einer Landschaft oder
 Siedlung, einer Ortschaft, eines Quartiers oder einer Strasse sowie dem
@@ -2324,8 +2475,14 @@ Rechnung tragen.
 Ausmasse einen bedeutenden Einfluss auf ihre Umgebung haben, müssen
 erhöhten architektonischen Qualitätserfordernissen entsprechen.
 4 Diese Vorschriften sind ebenfalls auf Gesamtüberbauungen anwendbar.
-Art. 156 Architektonische Schranken
+1
+
+Art. 156
+
+Architektonische Schranken
+
 1 Die der Öffentlichkeit zugänglichen Bauten wie Verwaltungs-, Einkaufs-,
+
 Spital- und Kulturgebäude, Schulen, Sporteinrichtungen sowie ihre
 Zugänge müssen so erstellt werden, dass sie von den Behinderten benützt
 werden können.
@@ -2409,7 +2566,6 @@ Gebäude oder Gebäudeteile, die nicht an der Grundstückgrenze erstellt
 wurden, festlegen. Diese Vorschriften sind im Gemeindereglement oder in
 einem Detailbebauungsplan im Sinne von Artikel 67 dargelegt.
 Art. 162 Ausnützungsziffer
-1
 Die Ausnützungsziffer ist das Verhältnis der gesamten
 Bruttogeschossfläche der zu Wohn- und Arbeitszwecken benutzbaren
 Flächen zu der im Zonennutzungsplan enthaltenen Grundstückfläche.
@@ -2425,12 +2581,20 @@ in den in Artikel 55 vorgesehenen Fällen zugelassen.
 Ausnützungsziffer eines Gebäudes benützt wurde, kann für die
 Berechnung der Ziffer eines zweiten Gebäudes nur insofern verwendet
 werden, als sie bei der Berechnung der ersten Ziffer nicht erforderlich war.
-Art. 163 Überbauungsziffer
+1
+
+Art. 163
+
+Überbauungsziffer
+
 1 Die Überbauungsziffer ist das Verhältnis der überbauten Fläche zu der im
+
 Zonennutzungsplan enthaltenen Grundstückfläche.
-2 Das Ausführungsreglement legt die Berechnungsweise für die
+Das Ausführungsreglement legt die Berechnungsweise für die
 Überbauungsziffer und ihre Höchstwerte je nach der Bauweise und der
 Zonenart fest.
+
+2
 
 53
 
@@ -2441,9 +2605,12 @@ Raumplanung und Bauwesen – G
 3 Der Höchstwert darf nicht überschritten werden. Ausnahmen werden nur
 
 in den in Artikel 55 vorgesehenen Fällen zugelassen.
+Art. 164
 
-Art. 164 Abstände
+Abstände
+
 1 Bei offener Bauweise beträgt der Mindestabstand eines Gebäudes zur
+
 Grundstückgrenze mindestens die Hälfte der Gebäudehöhe, gemessen vom
 gewachsenen Gelände bis zum höchsten Punkt des Gebäudes, mindestens
 jedoch vier Meter.
@@ -2469,7 +2636,7 @@ an der Grundstückgrenze zulassen.
 Forstgesetzgebung sowie jene über die Wasserläufe, die Elektro- und
 Gasanlagen und die unterirdischen Leitungen bleiben vorbehalten.
 Art. 165 Abweichungen von Abständen
-1 Unter Vorbehalt der zivilrechtlichen Bestimmungen können die
+Unter Vorbehalt der zivilrechtlichen Bestimmungen können die
 Privateigentümer schriftlich vereinbaren, von den Vorschriften über die
 Grenzabstände abzuweichen; unter keinen Umständen dürfen sie von den
 Vorschriften über die Gebäudeabstände und jenen über den
@@ -2478,6 +2645,8 @@ Gebäudestandort gemäss Detailbebauungsplan abweichen.
 Anhören der Nachbarn und der Gemeinde Abweichungen zulassen, wenn
 besondere Umstände dies rechtfertigen; unter den gleichen Bedingungen
 kann der Gemeinderat Abweichungen von grösseren Abständen, die sich
+1
+
 54
 
 Raumplanung und Bauwesen – G
@@ -2491,8 +2660,12 @@ können ausnahmsweise für Gebäude angenommen werden, deren Standort
 durch einen Detailbebauungsplan festgelegt wurde und interessante
 planerische und architektonische Eigenschaften aufweist. Die
 Bestimmungen des Privatrechtes und der Feuerpolizei bleiben vorbehalten.
-Art. 166 Entschädigung Dritter
+Art. 166
+
+Entschädigung Dritter
+
 1 Beabsichtigt ein Eigentümer im Besitze einer Ausnahme- (Art. 55 und
+
 165 Abs. 2) oder Sonderbewilligung (Art. 59), ein Gebäude zu erstellen,
 das den benachbarten Eigentümern einen erheblichen Nachteil bringt, so
 können diese von ihm eine Entschädigung verlangen.
@@ -2503,7 +2676,7 @@ Oberamtmann nur dann erteilt, wenn die Entschädigung bezahlt oder die
 vom Richter festgelegten Sicherheiten geleistet wurden.
 4 Das Ausführungsreglement legt das Verfahren fest.
 Art. 167 Höhe
-1 Die zulässige Gesamthöhe einer Baute ist durch eine senkrecht zum
+Die zulässige Gesamthöhe einer Baute ist durch eine senkrecht zum
 gewachsenen Boden gemessene gleichlaufende Fläche begrenzt. Die Baute
 muss sich vollständig in diesen auf diese Art festgelegten Raum
 eingliedern.
@@ -2512,6 +2685,8 @@ die Höchstmasse nach der Zonenart fest.
 3 Das Gemeindereglement kann die Höhe am Schnittpunkt der Fassade und
 des Daches, die Geschossanzahl und die Höhe des Erdgeschosses zum
 gewachsenen Boden festlegen.
+1
+
 Art. 168 Gebäudehöhe ausserhalb der Bauzone
 1 Die Höhe von Wohngebäuden, die auf einem Grundstück ausserhalb der
 Bauzone erstellt werden, darf eine Firsthöhe von 10 Metern nicht
@@ -2546,8 +2721,8 @@ Art. 170 Bewilligung des Oberamtmannes und der Gemeinde
 die Nutzungsänderungen, die keine Arbeiten erfordern, unterstehen einer
 Bewilligung des Gemeinderates. Gegen dessen Entscheid kann beim
 Oberamtmann Beschwerde erhoben werden; der Entscheid des
-Oberamtmanns kann mit Beschwerde an das Verwaltungsgericht
-angefochten werden; dieses fällt einen Präsidialentscheid.
+Oberamtmanns kann mit Beschwerde an das Kantonsgericht angefochten
+werden; dieses fällt einen Präsidialentscheid.
 1bis Geringfügige landwirtschaftliche Bauten sind von der besonderen
 Bewilligung
 der
@@ -2590,8 +2765,12 @@ Projekte von geringfügiger Bedeutung können von der öffentlichen
 Auflage befreit werden; in diesem Fall benachrichtigt der Gemeinderat die
 Interessierten mit eingeschriebenem Brief, unter Ansetzung einer
 Einsprachefrist von vierzehn Tagen.
-Art. 174 Gutachten und Entscheid
+Art. 174
+
+Gutachten und Entscheid
+
 1 Der Gemeinderat begutachtet die Baugesuche und nimmt Stellung zu den
+
 eventuellen Einsprachen. Ausser bei besonderen Umständen übergibt er
 die Akten dem BRPA innert einer Frist von 20 Tagen nach Ablauf der
 öffentlichen Auflage.
@@ -2615,7 +2794,6 @@ Raumplanung und Bauwesen – G
 5 Der Oberamtmann kann bis zur Erledigung von klaren privatrechtlichen
 
 Ansprüchen des Einsprechers seinen Entscheid aufschieben.
-
 Art. 175
 
 Entscheidungsfrist
@@ -2635,8 +2813,8 @@ entscheidet, wägt er die Interessen ab.
 getroffen werden, sind gleichzeitig mit dem Entscheid des Oberamtmannes
 zu eröffnen.
 Art. 176 Beschwerde
-1 Gegen die Entscheide des Oberamtmannes über Baugesuche und
-Einsprachen kann beim Verwaltungsgericht Beschwerde erhoben werden.
+Gegen die Entscheide des Oberamtmannes über Baugesuche und
+Einsprachen kann beim Kantonsgericht Beschwerde erhoben werden.
 2 Zur Beschwerde berechtigt sind der Gesuchsteller, die Einsprecher sowie
 die nach dem Gesetz beschwerdeberechtigten Behörden.
 3 Die Beschwerde hat keine aufschiebende Wirkung; diese kann jedoch
@@ -2645,6 +2823,8 @@ von Amtes wegen oder auf Gesuch hin angeordnet werden.
 Abbruch eines Gebäudes darf von dieser Bewilligung erst Gebrauch
 machen, wenn die Beschwerdefrist abgelaufen ist oder im Falle einer
 Beschwerde keine aufschiebende Wirkung angeordnet wurde.
+1
+
 Art. 176a Sicherheiten
 1 Wurde die aufschiebende Wirkung auf Antrag des Beschwerdeführers
 angeordnet, so kann von diesem die Leistung von Sicherheiten für die
@@ -2667,7 +2847,7 @@ gehandelt hat.
 Gesuch betroffene Gebäude liegt, oder am Wohnsitz des
 Beschwerdeführers zu erheben.
 Art. 177 Gültigkeit der Bewilligung
-1 Die Arbeiten müssen innert zwölf Monaten seit der Erteilung der
+Die Arbeiten müssen innert zwölf Monaten seit der Erteilung der
 Bewilligung begonnen werden, ansonsten wird letztere hinfällig.
 2 Der Oberamtmann kann auf schriftliches Begehren des Gesuchstellers
 und nach Begutachtung durch die Gemeinde aus wichtigen Gründen, und
@@ -2678,21 +2858,30 @@ Androhung von Strafmassnahmen wegen Ungehorsam (Art. 292 StGB)
 und unter Vorbehalt des Widerrufs der Bewilligung eine Frist setzen, um
 die Arbeiten gemäss dem genehmigten Projekt fortzusetzen und
 fertigzustellen.
-Art. 178 Widerruf der Bewilligung
+1
+
+Art. 178
+
+Widerruf der Bewilligung
+
 1 Eine Bewilligung kann auf Antrag der Gemeinde oder der Direktion vom
+
 Oberamtmann widerrufen werden, sofern besondere Umstände es
 rechtfertigen.
 2 Das Recht auf Entschädigung bleibt vorbehalten.
 III. KAPITEL
 Abbruchbewilligung
+
 Art. 179 Voraussetzungen
-1 Jeder vollständige oder teilweise Abbruch unterliegt dem gleichen
+Jeder vollständige oder teilweise Abbruch unterliegt dem gleichen
 Verfahren wie die Baubewilligung.
 2 In Abweichung von Artikel 186 kann ein Abbruchgesuch direkt vom
 Eigentümer eingereicht werden.
 3 Die Erteilung der Bewilligung kann an besondere Voraussetzungen
 geknüpft werden wie die Erstellung eines Aktenheftes über die Aufnahmen
 des Gebäudes und die Erhaltung gewisser Bauelemente.
+1
+
 59
 
 Raumplanung und Bauwesen – G
@@ -2708,7 +2897,7 @@ für dessen Verwirklichung verlangen.
 IV. KAPITEL
 Bewilligung zur Materialausbeutung
 Art. 180 Grundsatz
-1 Die Eröffnung jeder neuen Ausbeutung des Bodens zum Zwecke des
+Die Eröffnung jeder neuen Ausbeutung des Bodens zum Zwecke des
 Abbaus bedarf einer Ausbeutungsbewilligung.
 2 Das gleiche gilt für die Wiedereröffnung einer aufgegebenen
 Ausbeutung, für die Erweiterung oder Änderung des Perimeters einer
@@ -2719,6 +2908,8 @@ Ausbeutungsverfahren.
 Erfordernisse erfüllt sind.
 4 Das Ausführungsreglement legt die für das Bewilligungsgesuch
 erforderlichen Unterlagen fest.
+1
+
 Art. 181
 
 Voraussetzungen zur Erteilung oder Verweigerung der
@@ -2729,8 +2920,12 @@ Schutzes der öffentlichen Sachen, des Gewässer-, des Kulturgüter- und des
 Natur- und Heimatschutzes sowie der Rückerstattung von Subventionen
 mit Bedingungen versehen.
 2 Sie kann aus den gleichen Gründen verweigert werden.
-Art. 182 Sicherheiten
+Art. 182
+
+Sicherheiten
+
 1 Die Direktion verlangt vom Ausbeuter genügende Sicherheiten, um die
+
 Erfüllung seiner Verpflichtungen zu gewährleisten, insbesondere jener, die
 sich auf die Wiederinstandsetzung des Geländes nach der Ausbeutung
 beziehen.
@@ -2748,8 +2943,12 @@ sind, sicherzustellen.
 Verpflichtungen nachgekommen ist.
 4 Der Ausbeuter und der Eigentümer sind verpflichtet, eine ausreichende
 Versicherung zur Deckung ihrer Haftpflichtrisiken abzuschliessen.
-Art. 183 Wiederinstandsetzung des Geländes
+Art. 183
+
+Wiederinstandsetzung des Geländes
+
 1 Spätestens am Ende der Ausbeutung ist der Ausbeuter oder bei dessen
+
 Fehlen der Eigentümer verpflichtet, das Gelände innert angemessener Frist
 wieder instand zu setzen. Bei Vernachlässigung ihrerseits ist Artikel 197
 anwendbar.
@@ -2761,8 +2960,12 @@ vorgeschrieben werden.
 die gleiche sein wie jene vor der Ausbeutung.
 VIERTER TITEL
 Vorprüfungsgesuch und Standortbewilligung
-Art. 184 Vorprüfungsgesuch
+Art. 184
+
+Vorprüfungsgesuch
+
 1 Jedes Bauprojekt kann Gegenstand eines Vorprüfungsgesuches sein mit
+
 dem Zweck, den Gesuchsteller über die Zulässigkeit des Projektes zu
 informieren.
 2 Dieses Gesuch wird ohne öffentliche Auflage dem Gemeinderat, dem
@@ -2787,7 +2990,7 @@ archäologischer Ausgrabungen abzuklären.
 2 Der Staat und die Gemeinden tragen die Kosten für die Arbeiten, die sie
 veranlassen.
 Art. 185 Standortbewilligung
-1 Handelt es sich um ein bedeutendes oder besondere Probleme
+Handelt es sich um ein bedeutendes oder besondere Probleme
 aufweisendes Projekt, hat der Gesuchsteller die Möglichkeit, vor
 Einreichung des endgültigen Gesuches, ein Standortbewilligungsgesuch zu
 unterbreiten.
@@ -2803,10 +3006,11 @@ hinfällig.
 6 Das endgültige Projekt darf grundsätzlich nicht Gegenstand von
 Einsprachen über Punkte sein, die bereits bei Erteilung der
 Standortbewilligung abgeklärt worden sind.
+1
+
 FÜNFTER TITEL
 Befähigung
 Art. 186 Allgemeines
-1
 Das
 Bauprojekt,
 das
@@ -2821,6 +3025,7 @@ Fähigkeitsausweise oder anderer gleichwertiger Befähigungsnachweise zu.
 3 Zur eigenen Information sowie zur Information der Bürgerinnen und
 Bürger führt das BRPA eine Liste der befähigten Personen.
 4 Für die Eintragung in die Liste wird keine Gebühr erhoben.
+1
 
 62
 
@@ -2872,7 +3077,6 @@ Raumplanung und Bauwesen – G
 
 geringfügiger Bedeutung kann das Ausführungsreglement andere Personen
 als die obgenannten zur Projektausarbeitung zulassen.
-
 Art. 190
 ...
 
@@ -2893,8 +3097,12 @@ mussten, haben ebenfalls die Möglichkeit, diese Aufsicht auszuüben und
 nötigenfalls das Einschreiten der Gemeinde zu verlangen.
 3 Das BRPA vergewissert sich der sorgfältigen Ausübung der
 Kontrollpflicht durch die Gemeinden.
-Art. 192 Übereinstimmungsnachweis
+Art. 192
+
+Übereinstimmungsnachweis
+
 1 Der vom Projektverfasser oder von einer anderen qualifizierten Person
+
 im Sinne von Artikel 186 und folgende oder von der Gemeinde auf Kosten
 des Eigentümers erstellte Übereinstimmungsnachweis bestätigt, dass das
 erstellte Bauwerk den genehmigten Plänen und den Bedingungen der
@@ -2911,8 +3119,12 @@ die
 Vermessungsfixpunkte wiederhergestellt worden sind.
 3 Dieser Nachweis muss vor Erteilung der Bezugsbewilligung der
 Gemeinde dem BRPA und dem Oberamt übergeben werden.
-Art. 193 Widerrechtliche Arbeiten
+Art. 193
+
+Widerrechtliche Arbeiten
+
 1 Führt der Eigentümer in Verletzung des Gesetzes, der Reglemente, der
+
 Pläne, der Bedingungen der Bewilligung oder einer Schutzmassnahme
 Arbeiten aus, so ordnet der Oberamtmann von Amtes wegen oder auf
 Begehren hin deren vollständige oder teilweise Einstellung an.
@@ -2935,7 +3147,7 @@ an, nachdem er die interessierten Personen und Organe angehört hat. Die
 Strafmassnahmen sind vorbehalten.
 
 Art. 194 Bezugsbewilligung
-1 Zu Wohnzwecken oder als Arbeitsstätten vorgesehene Räume eines
+Zu Wohnzwecken oder als Arbeitsstätten vorgesehene Räume eines
 neuen, umgebauten oder renovierten Gebäudes dürfen nur bezogen
 werden, wenn der Oberamtmann eine Bewilligung ausgestellt hat.
 2 Der Oberamtmann kann seine Kompetenz an die Gemeinde delegieren.
@@ -2952,6 +3164,8 @@ räumen lassen, wenn die Umstände diese Massnahme rechtfertigen.
 entziehen, wenn die Räume den Sicherheits- und Hygienevorschriften
 nicht entsprechen.
 6…
+1
+
 Art. 195 Unterhaltspflicht
 1 Die überbauten und nichtüberbauten Liegenschaften müssen von ihren
 Eigentümern unterhalten werden, um die öffentliche Sicherheit und
@@ -2982,8 +3196,12 @@ zu beseitigen oder zu vermindern.
 2…
 3 Der Oberamtmann kann eine der im ersten Absatz vorgesehenen
 Massnahmen von Amtes wegen anordnen.
-Art. 197 Ausführung der Massnahmen
+Art. 197
+
+Ausführung der Massnahmen
+
 1 Wenn innert einer angemessenen, von der Gemeinde, vom Oberamtmann
+
 oder vom Staatsrat festgesetzten Frist der Eigentümer den in Anwendung
 der Artikel 54 Abs. 1, 177 Abs. 3, 183 Abs. 1, 193 und 196 erhaltenen
 Aufforderungen nicht Folge leistet, kann die Gemeinde oder der
@@ -3061,8 +3279,12 @@ ihrer Anpassung an das Bundesrecht.
 Art. 201 Andere Pläne und Reglemente
 Die Bestimmungen des vorliegenden Gesetzes sind auf die anderen vor
 dessen Inkraftsetzung genehmigten Pläne und Reglemente anwendbar.
-Art. 202 Frist für die Erstellung der Gemeinderichtpläne
+Art. 202
+
+Frist für die Erstellung der Gemeinderichtpläne
+
 1 In Gemeinden, die beim Inkrafttreten des vorliegenden Gesetzes bereits
+
 einen genehmigten Zonenplan besitzen, werden die Gemeinderichtpläne
 (Art. 43 und ff.) bei jeder Änderung des Nutzungsplanes, spätestens jedoch
 zehn Jahre nach dem Inkrafttreten des vorliegenden Gesetzes, erstellt und
@@ -3110,9 +3332,13 @@ Verunreinigung werden wie folgt geändert:
 Steinbrüchen ist auf die Ausbeutung von Steinbrüchen nicht mehr
 anwendbar. Der Titel dieses Gesetzes wird wie folgt abgeändert:
 …
-Art. 207 Aufhebungen
+Art. 207
+
+Aufhebungen
+
 1 Das Baugesetz vom 15. Mai 1962 ist aufgehoben.
 2 Im Weiteren sind aufgehoben:
+
 a) das Gesetz vom 16. Mai 1972 über die Ausbeutung von Kiesgruben;
 b) das Gesetz vom 23. November 1972 über die Erstellung von
 Einkaufszentren;
