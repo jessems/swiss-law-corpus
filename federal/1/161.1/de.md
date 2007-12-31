@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/688_688_688"
 title: "Bundesgesetz vom 17. Dezember 1976 über die politischen Rechte (BPR)"
 short: "BPR"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/688_688_688/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-688_688_688-20070101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/688_688_688/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-688_688_688-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Bundesgesetz
 
 161.1
 
-vom 17. Dezember 1976 (Stand am 18. April 2006)
+vom 17. Dezember 1976 (Stand am 1. Januar 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 44, 66, 72–74, 90 und 122 der Bundesverfassung1,2
@@ -50,8 +50,8 @@ Wahl- oder Abstimmungstages vorzunehmen, wenn feststeht, dass die Voraussetzunge
 AS 1978 688
 1
 [BS 1 3; AS 1962 1695, 1971 329, 1984 290]. Den genannten Bestimmungen
-entsprechen heute Art. 39, 136, 149 und 192 der Bundesverfassung vom 18. April 1999
-(BV – SR 101).
+entsprechen heute Art. 39, 136, 149 und 192 der Bundesverfassung vom
+18. April 1999 (BV – SR 101).
 2
 Fassung gemäss Ziff. I der V vom 8. Okt. 1999, in Kraft seit 1. März 2000
 (AS 2000 411 413; BBl 1999 7922).
@@ -84,11 +84,9 @@ zettel mit Vordruck dürfen nur handschriftlich geändert werden.
 abgeben.7 Die Stimmabgabe bei Versuchen zur elektronischen Stimmabgabe richtet
 sich nach Artikel 8a.8
 4 und 5 ...9
-6 Stellvertretung
+6 Die Stimme darf durch Drittpersonen zur Urne gebracht werden, soweit das kan-
 
-ist zulässig, soweit das kantonale Recht sie für die kantonalen
-Abstimmungen und Wahlen vorsieht.
-
+tonale Recht dies für die kantonalen Abstimmungen und Wahlen zulässt. Schreibunfähige Stimmberechtigte können den Stimm- oder Wahlzettel durch einen Stimmberechtigten ihrer Wahl nach ihren Anweisungen ausfüllen lassen.10
 7 Das Stimmgeheimnis ist zu wahren.
 
 Art. 6
@@ -114,11 +112,11 @@ gilt dies auch für die eidgenössischen Abstimmungen und Wahlen.
 4 Die Kantone erlassen die zur Erfassung aller Stimmen, zur Sicherung des Stimm-
 
 geheimnisses und zur Verhinderung von Missbräuchen erforderlichen Bestimmungen.
-
 6
 7
 8
 9
+10
 
 2
 
@@ -129,6 +127,9 @@ Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Dez. 1994
 Zweiter Satz eingefügt durch Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3193 3199; BBl 2001 6401).
 Aufgehoben durch Ziff. I des BG vom 18. März 1994 (AS 1994 2414; BBl 1993 III 445).
+Fassung gemäss Ziff. I 1 des BG vom 23. März 2007 betreffend die Änderung der
+Bundesgesetzgebung über die politischen Rechte, in Kraft seit 1. Jan. 2008 (AS 2007 4635
+4637; BBl 2006 5261).
 
 161.1
 
@@ -144,8 +145,8 @@ erlassen insbesondere Bestimmungen, um die Kontrolle der Stimmberechtigung, das
 Stimmgeheimnis und die Erfassung aller Stimmen zu gewährleisten und Missbräuche zu verhindern.
 2 Die briefliche Stimmabgabe ist zulässig ab Erhalt der nach kantonalem Recht zur
 
-gültigen Stimmabgabe nötigen Unterlagen.10
-Art. 8a11
+gültigen Stimmabgabe nötigen Unterlagen.11
+Art. 8a12
 
 Elektronische Stimmabgabe
 
@@ -153,20 +154,51 @@ Elektronische Stimmabgabe
 
 örtlich, zeitlich und sachlich begrenzte Versuche zur elektronischen Stimmabgabe
 zulassen.
+1bis Er kann Kantone, die Versuche zur elektronischen Stimmabgabe über längere
+Zeit erfolgreich und pannenfrei durchgeführt haben, auf Gesuch hin ermächtigen,
+diese Versuche für eine von ihm festgelegte Dauer weiterzuführen. Er kann die
+Ermächtigung mit Auflagen oder Bedingungen versehen oder die elektronische
+Stimmabgabe in Abwägung der gesamten Umstände jederzeit örtlich, sachlich oder
+zeitlich ausschliessen.13
 2 Die Kontrolle der Stimmberechtigung, das Stimmgeheimnis und die Erfassung aller
 
 Stimmen müssen gewährleistet und Missbräuche ausgeschlossen bleiben.
-3 Die Versuche mit elektronischer Stimmabgabe werden wissenschaftlich begleitet
-
-und insbesondere werden Daten zu Geschlecht, Alter und Ausbildung erhoben.
+3 ...14
 4 Der Bundesrat regelt die Einzelheiten.
 
-Art. 912
+Art. 915
 
 Dienstleistende in Militär, Zivilschutz und Zivildienst
 
 Dienstleistende in Militär, Zivilschutz und Zivildienst können auch bei kantonalen
 und kommunalen Urnengängen brieflich stimmen.
+
+11
+12
+13
+
+14
+
+15
+
+Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Dez. 1994
+(AS 1994 2414 2422; BBl 1993 III 445).
+Eingefügt durch Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3193 3199; BBl 2001 6401).
+Eingefügt Ziff. I 1 des BG vom 23. März 2007 betreffend die Änderung der
+Bundesgesetzgebung über die politischen Rechte, in Kraft seit 1. Jan. 2008
+(AS 2007 4635 4637; BBl 2006 5261).
+Aufgehoben durch Ziff. I 1 des BG vom 23. März 2007 betreffend die Änderung der
+Bundesgesetzgebung über die politischen Rechte, mit Wirkung seit 1. Jan. 2008
+(AS 2007 4635 4637; BBl 2006 5261).
+Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3193 3199; BBl 2001 6401).
+
+3
+
+161.1
+
+Politische Rechte
 
 2. Titel: Abstimmungen
 Art. 10
@@ -176,40 +208,16 @@ Anordnung
 1 Der Bundesrat legt die Regeln fest, nach denen die Abstimmungstage bestimmt
 
 werden. Dabei trägt er den Bedürfnissen von Stimmberechtigten, Parlament, Kantonen, Parteien und Zustellorganisationen Rechnung und vermeidet Terminkollisionen,
-die sich aus den Unterschieden zwischen Kalender- und Kirchenjahr ergeben.13
+die sich aus den Unterschieden zwischen Kalender- und Kirchenjahr ergeben.16
 1bis Der Bundesrat legt wenigstens vier Monate vor dem Abstimmungstermin fest,
 welche Vorlagen zur Abstimmung gelangen. Dringlich erklärte Bundesgesetze
-können innerhalb einer kürzeren Frist zur Abstimmung gebracht werden.14
-
-10
-11
-12
-13
-14
-
-Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Dez. 1994
-(AS 1994 2414 2422; BBl 1993 III 445).
-Eingefügt durch Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3193 3199; BBl 2001 6401).
-Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3193 3199; BBl 2001 6401).
-Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3193 3199; BBl 2001 6401).
-Eingefügt durch Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3193 3199; BBl 2001 6401).
-
-3
-
-161.1
-
-Politische Rechte
-
+können innerhalb einer kürzeren Frist zur Abstimmung gebracht werden.17
 2 Jeder Kanton führt die Abstimmung auf seinem Gebiet durch und erlässt die erfor-
 
 derlichen Anordnungen.
 Art. 11
 
-Abstimmungsvorlage, Stimmzettel und Erläuterungen15
+Abstimmungsvorlage, Stimmzettel und Erläuterungen18
 
 1 Der Bund stellt den Kantonen die Abstimmungsvorlagen und Stimmzettel zur Ver-
 
@@ -220,26 +228,43 @@ beigegeben, die auch den Auffassungen wesentlicher Minderheiten Rechnung trägt.
 Die Abstimmungsvorlage muss den Wortlaut der auf dem Stimmzettel gestellten
 Fragen enthalten. Für Volksinitiativen und Referenden teilen die Urheberkomitees
 ihre Argumente dem Bundesrat mit; dieser berücksichtigt sie in seinen Abstimmungserläuterungen. Der Bundesrat kann ehrverletzende, krass wahrheitswidrige
-oder zu lange Äusserungen ändern oder zurückweisen.16
+oder zu lange Äusserungen ändern oder zurückweisen. Verweise auf elektronische
+Quellen dürfen nur in die Abstimmungserläuterungen aufgenommen werden, wenn
+der Urheber der Verweise schriftlich erklärt, dass diese Quellen keine rechtswidrigen
+Inhalte enthalten und nicht zu elektronischen Publikationen rechtswidrigen Inhalts
+führen.19
+
+16
+17
+18
+19
+
+4
+
+Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3193 3199; BBl 2001 6401).
+Eingefügt durch Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3193 3199; BBl 2001 6401).
+Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
+(AS 1997 753 759; BBl 1993 III 445).
+Fassung gemäss Ziff. I 1 des BG vom 23. März 2007 betreffend die Änderung der
+Bundesgesetzgebung über die politischen Rechte, in Kraft seit 1. Jan. 2008
+(AS 2007 4635 4637; BBl 2006 5261).
+
+161.1
+
+Bundesgesetz
+
 3 Die Stimmberechtigten erhalten die nach kantonalem Recht zur gültigen Stimmabgabe nötigen Unterlagen (Stimmzettel, Stimmausweis, Stimmcouvert, Kontrollmarke und dergleichen) mindestens drei und frühestens vier Wochen vor dem
-Abstimmungstag. Abstimmungsvorlage und Erläuterung dürfen auch früher abgegeben werden. Die Bundeskanzlei macht Abstimmungsvorlage und Erläuterung mindestens sechs Wochen vor dem Abstimmungstag elektronisch allgemein zugänglich.17 18
+Abstimmungstag. Abstimmungsvorlage und Erläuterung dürfen auch früher abgegeben werden. Die Bundeskanzlei macht Abstimmungsvorlage und Erläuterung mindestens sechs Wochen vor dem Abstimmungstag elektronisch allgemein zugänglich.20 21
 4 Die Kantone können durch Gesetz die Gemeinden ermächtigen, Abstimmungsvor-
 
-lage und Erläuterung pro Haushalt nur einmal zuzustellen, es sei denn, ein stimmberechtigtes Haushaltsmitglied verlange die persönliche Zustellung.19
+lage und Erläuterung pro Haushalt nur einmal zuzustellen, es sei denn, ein stimmberechtigtes Haushaltsmitglied verlange die persönliche Zustellung.22
 Art. 12
 
 Ungültige Stimmzettel
 
 1 Stimmzettel sind ungültig, wenn sie
-
-15
-16
-17
-18
-19
-20
-
-4
 
 a.
 
@@ -259,23 +284,7 @@ ehrverletzende Äusserungen oder offensichtliche Kennzeichnungen enthalten;
 
 e.
 
-...20
-
-Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
-(AS 1997 753 759; BBl 1993 III 445).
-Zweiter bis vierter Satz eingefügt durch Ziff. I des BG vom 21. Juni 1996, in Kraft seit
-1. April 1997 (AS 1997 753 759; BBl 1993 III 445).
-Dritter Satz eingefügt durch Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3193 3199; BBl 2001 6401).
-Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
-(AS 1994 2414 2422; BBl 1993 III 445).
-Eingefügt durch Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
-(AS 1994 2414 2422; BBl 1993 III 445).
-Aufgehoben durch Ziff. II des BG vom 22. März 1991 (AS 1991 2388; BBl 1990 III 445).
-
-161.1
-
-Bundesgesetz
+...23
 
 2 Vorbehalten bleiben die Ungültigkeits- und Nichtigkeitsgründe, die mit dem kanto-
 
@@ -283,30 +292,57 @@ nalen Verfahren (Stimmkuvert, Kontrollmarke oder -stempel usw.) zusammenhängen.
 3 Für
 
 Pilotversuche mit elektronischer Stimmabgabe umschreibt das Recht des
-durchführenden Kantons die Voraussetzungen gültiger Stimmabgabe und die Ungültigkeitsgründe.21
+durchführenden Kantons die Voraussetzungen gültiger Stimmabgabe und die Ungültigkeitsgründe.24
 
 Art. 13
 
-Feststellung des Abstimmungsergebnisses22
+Feststellung des Abstimmungsergebnisses25
 
 1 Für die Ermittlung des Abstimmungsergebnisses fallen die leeren und ungültigen
 
 Stimmzettel ausser Betracht.
 2 Stehen in einem Kanton den Ja- gleich viele Nein-Stimmen gegenüber, so wird
 
-seine Standesstimme zu den ablehnenden Kantonen gezählt.23
+seine Standesstimme zu den ablehnenden Kantonen gezählt.26
+20
+21
+22
+23
+24
+25
+26
+
+Dritter Satz eingefügt durch Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3193 3199; BBl 2001 6401).
+Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
+(AS 1994 2414 2422; BBl 1993 III 445).
+Eingefügt durch Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
+(AS 1994 2414 2422; BBl 1993 III 445).
+Aufgehoben durch Ziff. II des BG vom 22. März 1991 (AS 1991 2388; BBl 1990 III 445).
+Eingefügt durch Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3193 3199; BBl 2001 6401).
+Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
+(AS 1997 753 759; BBl 1993 III 445).
+Eingefügt durch Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
+(AS 1997 753 759; BBl 1993 III 445).
+
+5
+
+161.1
 Art. 14
+
+Politische Rechte
 
 Abstimmungsprotokoll
 
 1 Über das Ergebnis einer Abstimmung wird in jedem Stimmbüro ein Protokoll
 
-erstellt, das die Gesamtzahl der Stimmberechtigten und die Zahl der stimmberechtigten Auslandschweizer, der Stimmenden, der leeren, ungültigen und gültigen Stimmzettel sowie der Ja- und Nein-Stimmen angibt.24
+erstellt, das die Gesamtzahl der Stimmberechtigten und die Zahl der stimmberechtigten Auslandschweizer, der Stimmenden, der leeren, ungültigen und gültigen Stimmzettel sowie der Ja- und Nein-Stimmen angibt.27
 2 Das Protokoll wird an die Kantonsregierung weitergeleitet. Diese stellt die vorläu-
 
 figen Ergebnisse aus dem ganzen Kanton zusammen, teilt sie der Bundeskanzlei mit
 und veröffentlicht sie innert 13 Tagen nach dem Abstimmungstag im kantonalen
-Amtsblatt. Notfalls gibt sie eine Sondernummer des Amtsblattes heraus.25
+Amtsblatt. Notfalls gibt sie eine Sondernummer des Amtsblattes heraus.28
 3 Die Kantone übermitteln die Protokolle, auf Verlangen auch die Stimmzettel, innert
 zehn Tagen nach Ablauf der Beschwerdefrist (Art. 79 Abs. 3) der Bundeskanzlei.
 Nach der Erwahrung des Abstimmungsergebnisses werden die Stimmzettel vernichtet.
@@ -318,66 +354,26 @@ Erwahrung und Veröffentlichung des Abstimmungsergebnisses
 1 Der
 
 Bundesrat stellt das Abstimmungsergebnis verbindlich fest (Erwahrung),
-sobald feststeht, dass beim Bundesgericht keine Abstimmungsbeschwerden eingegangen sind, oder sobald über diese entschieden worden ist.26
+sobald feststeht, dass beim Bundesgericht keine Abstimmungsbeschwerden eingegangen sind, oder sobald über diese entschieden worden ist.29
 
 2 Der Erwahrungsbeschluss wird im Bundesblatt veröffentlicht.
-
-21
-22
-23
-24
-25
-26
-
-Eingefügt durch Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3193 3199; BBl 2001 6401).
-Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
-(AS 1997 753 759; BBl 1993 III 445).
-Eingefügt durch Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
-(AS 1997 753 759; BBl 1993 III 445).
-Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
-(AS 1997 753 759; BBl 1993 III 445).
-Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3193 3199; BBl 2001 6401).
-Fassung gemäss Anhang Ziff. 2 des Bundesgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.110).
-
-5
-
-161.1
-
-Politische Rechte
-
 3 Änderungen der Bundesverfassung treten mit der Annahme durch Volk und Stände
 
 in Kraft, sofern die Vorlage nichts anderes bestimmt.
 4 Wenn eine Rechtsänderung keinen Aufschub erträgt und das Abstimmungsergebnis
 
 unzweifelhaft deutlich ist, kann der Bundesrat oder die Bundesversammlung Gesetzesvorlagen oder Bundesbeschlüsse über die Genehmigung völkerrechtlicher Verträge vor Ablauf der Erwahrung provisorisch in Kraft setzen oder dringlich erklärte
-Gesetze provisorisch in Kraft belassen oder ausser Kraft setzen.27
+Gesetze provisorisch in Kraft belassen oder ausser Kraft setzen.30
 
 3. Titel: Wahl des Nationalrats
 1. Kapitel: Allgemeines
-Art. 16
+Art. 1631
 
 Verteilung der Sitze auf die Kantone
 
-1 Für
+1 Für die Verteilung der Nationalratssitze auf die Kantone sind die Wohnbevölke-
 
-die Verteilung der Nationalratssitze ist das letzte amtlich veröffentlichte
-Ergebnis der Zählung der Wohnbevölkerung massgebend.28
-
-2 Der Bundesrat stellt nach jeder Volkszählung fest, wie viele Sitze den einzelnen
-
-Kantonen zukommen.29
-Art. 1730
-
-Verteilungsverfahren
-
-Die 200 Sitze des Nationalrats werden nach folgendem Verfahren auf die Kantone
-verteilt:31
-a.
-
+rungszahlen massgebend, die sich aus den Registererhebungen ergeben, die im
 27
 28
 29
@@ -385,6 +381,41 @@ a.
 31
 
 6
+
+Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
+(AS 1997 753 759; BBl 1993 III 445).
+Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3193 3199; BBl 2001 6401).
+Fassung gemäss Anhang Ziff. 2 des Bundesgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.110).
+Eingefügt durch Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3193 3199; BBl 2001 6401).
+Fassung gemäss Art. 17 Ziff. 1 des Volkszählungsgesetzes vom 22. Juni 2007, in Kraft
+seit 1. Jan. 2008 (SR 431.112).
+
+161.1
+
+Bundesgesetz
+
+Rahmen der Volkszählung gemäss dem Volkszählungsgesetz vom 22. Juni 200732
+im ersten auf die letzten Gesamterneuerungswahlen des Nationalrats folgenden
+Kalenderjahr durchgeführt werden.
+2 Gestützt
+
+auf die verbindliche Feststellung der Wohnbevölkerungszahlen nach
+Artikel 13 des Volkszählungsgesetzes vom 22. Juni 2007 stellt der Bundesrat verbindlich fest, wie viele Sitze den einzelnen Kantonen in der folgenden Gesamterneuerungswahl des Nationalrats zukommen.
+Art. 1733
+
+Verteilungsverfahren
+
+Die 200 Sitze des Nationalrats werden nach folgendem Verfahren auf die Kantone
+verteilt:34
+
+32
+33
+34
+
+a.
 
 Vorwegverteilung:
 1. Die Wohnbevölkerung der Schweiz wird durch 200 geteilt. Die nächsthöhere ganze Zahl über dem Ergebnis bildet die erste Verteilungszahl.
@@ -396,21 +427,6 @@ der noch nicht zugeteilten Sitze geteilt. Die nächsthöhere ganze Zahl
 für die weitere Verteilung aus.
 3. Dieses Verfahren wird wiederholt, bis die verbleibenden Kantone die
 letzte Verteilungszahl erreichen.
-
-Eingefügt durch Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3193 3199; BBl 2001 6401).
-Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
-(AS 1994 2414 2422; BBl 1993 III 445).
-Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3193 3199; BBl 2001 6401).
-Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
-(AS 1994 2414 2422; BBl 1993 III 445).
-Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3193 3199; BBl 2001 6401).
-
-161.1
-
-Bundesgesetz
 
 b.
 
@@ -425,19 +441,19 @@ scheiden sie in der Reihenfolge der kleinsten Reste aus, die sich nach der
 Teilung ihrer Bevölkerungszahl durch die erste Verteilungszahl ergeben.
 Sind auch diese Reste gleich, so entscheidet das Los.
 
-Art. 1832
+SR 431.112
+Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
+(AS 1994 2414 2422; BBl 1993 III 445).
+Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3193 3199; BBl 2001 6401).
 
-Unvereinbarkeit
+7
 
-1 Personen, die ein Amt ausüben, das auf Grund der Bundesverfassung oder eines
+161.1
 
-Bundesgesetzes nicht vereinbar ist mit dem Mandat eines abgeordneten Nationalrates
-(Art. 144 BV), haben nach ihrer Wahl in den Nationalrat zu erklären, für welches der
-beiden Ämter sie sich entscheiden.
-2 Personen, die ein Amt innehaben, dessen Unvereinbarkeit mit dem Nationalrats-
+Politische Rechte
 
-mandat nicht durch die Bundesverfassung selber festgelegt ist, scheiden spätestens
-vier Monate nach Eintritt in den Nationalrat aus ihrem andern Amt.
+Art. 1835
 Art. 19
 
 Zeitpunkt der Wahl
@@ -449,39 +465,22 @@ zweitletzten Sonntag im Oktober statt. Ersatz- und Ergänzungswahlen setzt die K
 
 2 Für die ausserordentliche Gesamterneuerung im Sinne von Artikel 193 Absatz 3
 
-der Bundesverfassung setzt der Bundesrat den Zeitpunkt fest.33
+der Bundesverfassung36 setzt der Bundesrat den Zeitpunkt fest.37
 Art. 20
 
 Losentscheid
 
 Muss das Los gezogen werden, so geschieht dies im Kanton durch Anordnung der
 Kantonsregierung, im Bund durch Anordnung des Bundesrats.
-Art. 20a34
+Art. 20a38
 
 Feststellung der Wahlergebnisse
 
 Für die Feststellung der Wahlergebnisse fallen die leeren und die ungültigen Wahlzettel ausser Betracht.
 
-32
-33
-34
-
-Fassung gemäss Ziff. I der V vom 8. Okt. 1999, in Kraft seit 1. März 2000
-(AS 2000 411 413; BBl 1999 7922).
-Fassung gemäss Ziff. I der V vom 8. Okt. 1999, in Kraft seit 1. März 2000
-(AS 2000 411 413; BBl 1999 7922).
-Eingefügt durch Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
-(AS 1994 2414 2422; BBl 1993 III 445).
-
-7
-
-161.1
-
-Politische Rechte
-
 2. Kapitel: Verhältniswahl
 1. Abschnitt: Vorschlag
-Art. 2135
+Art. 2139
 
 Wahlanmeldeschluss
 
@@ -502,32 +501,6 @@ Anzahl und Bezeichnung der Vorgeschlagenen
 
 als im Wahlkreis Nationalräte zu wählen sind, und keinen Namen mehr als zweimal.
 Enthält ein Wahlvorschlag mehr Namen, werden die letzten gestrichen.
-2 Die
-
-Wahlvorschläge müssen angeben: Familien- und Vornamen, Geschlecht,
-Geburtsdatum, Beruf, Wohnadresse und Heimatort der Vorgeschlagenen.36
-
-3 Jeder
-
-Vorgeschlagene muss schriftlich bestätigen, dass er den Wahlvorschlag
-annimmt. Fehlt die Bestätigung, so wird sein Name gestrichen.37
-
-Art. 23
-
-Bezeichnung des Wahlvorschlages
-
-Jeder Wahlvorschlag muss eine zu seiner Unterscheidung von andern Wahlvorschlägen geeignete Bezeichnung tragen. Gruppierungen, welche Wahlvorschläge mit
-identischen Elementen in der Hauptbezeichnung einreichen und diese miteinander
-verbinden wollen, bezeichnen einen der Wahlvorschläge als Stammliste.38
-Art. 24
-
-Unterzeichnungsquoren39
-
-1 Jeder Wahlvorschlag muss handschriftlich von einer Mindestzahl Stimmberechtig-
-
-ter mit politischem Wohnsitz im Wahlkreis unterzeichnet sein. Die Mindestzahl
-beträgt:
-
 35
 36
 37
@@ -536,14 +509,13 @@ beträgt:
 
 8
 
-Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
-(AS 1994 2414 2422; BBl 1993 III 445).
-Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3193 3199; BBl 2001 6401).
+Aufgehoben durch Anhang Ziff. II 1 des Parlamentsgesetzes vom 13. Dez. 2002,
+mit Wirkung ab dem ersten Tag der Wintersession 2007 (SR 171.10).
+SR 101
+Fassung gemäss Ziff. I der V vom 8. Okt. 1999, in Kraft seit 1. März 2000
+(AS 2000 411 413; BBl 1999 7922).
 Eingefügt durch Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
 (AS 1994 2414 2422; BBl 1993 III 445).
-Zweiter Satz eingefügt durch Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3193 3199; BBl 2001 6401).
 Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
 (AS 1994 2414 2422; BBl 1993 III 445).
 
@@ -551,6 +523,31 @@ Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
 
 Bundesgesetz
 
+2 Die
+
+Wahlvorschläge müssen angeben: Familien- und Vornamen, Geschlecht,
+Geburtsdatum, Beruf, Wohnadresse und Heimatort der Vorgeschlagenen.40
+
+3 Jeder
+
+Vorgeschlagene muss schriftlich bestätigen, dass er den Wahlvorschlag
+annimmt. Fehlt die Bestätigung, so wird sein Name gestrichen.41
+
+Art. 23
+
+Bezeichnung des Wahlvorschlages
+
+Jeder Wahlvorschlag muss eine zu seiner Unterscheidung von andern Wahlvorschlägen geeignete Bezeichnung tragen. Gruppierungen, welche Wahlvorschläge mit
+identischen Elementen in der Hauptbezeichnung einreichen und diese miteinander
+verbinden wollen, bezeichnen einen der Wahlvorschläge als Stammliste.42
+Art. 24
+
+Unterzeichnungsquoren43
+
+1 Jeder Wahlvorschlag muss handschriftlich von einer Mindestzahl Stimmberechtig-
+
+ter mit politischem Wohnsitz im Wahlkreis unterzeichnet sein. Die Mindestzahl
+beträgt:
 a.
 
 100 in Kantonen mit 2–10 Sitzen;
@@ -561,11 +558,19 @@ b.
 
 c.
 
-400 in Kantonen mit mehr als 20 Sitzen.40
+400 in Kantonen mit mehr als 20 Sitzen.44
 
 2 Ein Stimmberechtigter darf nicht mehr als einen Wahlvorschlag unterzeichnen. Er
+
 kann nach der Einreichung des Wahlvorschlages seine Unterschrift nicht zurückziehen.
 3 Die Quoren nach Absatz 1 gelten nicht für eine Partei, die:
+
+40
+41
+42
+43
+44
+45
 
 a.
 
@@ -579,12 +584,31 @@ c.
 
 in der ablaufenden Amtsdauer für den gleichen Wahlkreis im Nationalrat
 vertreten ist oder bei der letzten Gesamterneuerungswahl im gleichen Kanton
-mindestens drei Prozent der Stimmen erreichte.41
+mindestens drei Prozent der Stimmen erreichte.45
+
+Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3193 3199; BBl 2001 6401).
+Eingefügt durch Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
+(AS 1994 2414 2422; BBl 1993 III 445).
+Zweiter Satz eingefügt durch Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3193 3199; BBl 2001 6401).
+Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
+(AS 1994 2414 2422; BBl 1993 III 445).
+Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
+(AS 1994 2414 2422; BBl 1993 III 445).
+Eingefügt durch Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3193 3199; BBl 2001 6401).
+
+9
+
+161.1
+
+Politische Rechte
 
 4 Die Partei nach Absatz 3 muss lediglich die rechtsgültigen Unterschriften aller
 
 Kandidatinnen und Kandidaten sowie der präsidierenden und der geschäftsführenden
-Personen einreichen.42
+Personen einreichen.46
 Art. 25
 
 Vertreter des Wahlvorschlages
@@ -603,7 +627,7 @@ Einsichtnahme in Wahlvorschläge
 
 Die Stimmberechtigten des Wahlkreises können die Wahlvorschläge und die Namen
 der Unterzeichner bei der zuständigen Behörde einsehen.
-Art. 2743
+Art. 2747
 
 Mehrfach Vorgeschlagene
 
@@ -611,26 +635,6 @@ Mehrfach Vorgeschlagene
 
 Wahlkreises, so wird er vom Kanton unverzüglich auf allen diesen Wahlvorschlägen
 gestrichen.
-40
-41
-42
-43
-
-Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
-(AS 1994 2414 2422; BBl 1993 III 445).
-Eingefügt durch Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3193 3199; BBl 2001 6401).
-Eingefügt durch Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3193 3199; BBl 2001 6401).
-Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
-(AS 1994 2414 2422; BBl 1993 III 445).
-
-9
-
-161.1
-
-Politische Rechte
-
 2 Die
 
 Bundeskanzlei streicht unverzüglich jene Vorgeschlagenen vom Wahlvorschlag, deren Name bereits auf einer Liste oder einem Wahlvorschlag aus einem
@@ -639,7 +643,7 @@ andern Kanton steht.
 3 Die Bundeskanzlei teilt den betroffenen Kantonen ihre Streichungen unverzüglich
 
 mit.
-Art. 2844
+Art. 2848
 Art. 29
 
 Behebung von Mängeln; Ersatzvorschläge
@@ -647,12 +651,32 @@ Behebung von Mängeln; Ersatzvorschläge
 1 Der Kanton prüft die Wahlvorschläge und setzt dem Vertreter der Unterzeichner
 
 eine Frist an, innert welcher er Mängel des Wahlvorschlages beheben, Bezeichnungen, die zu Verwechslungen Anlass geben, ändern und für Vorgeschlagene, deren
-Namen amtlich gestrichen wurden, Ersatzvorschläge einreichen kann.45
+Namen amtlich gestrichen wurden, Ersatzvorschläge einreichen kann.49
+
+46
+47
+48
+49
+
+10
+
+Eingefügt durch Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3193 3199; BBl 2001 6401).
+Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
+(AS 1994 2414 2422; BBl 1993 III 445).
+Aufgehoben durch Ziff. I des BG vom 18. März 1994 (AS 1994 2414; BBl 1993 III 445).
+Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
+(AS 1997 753 759; BBl 1993 III 445).
+
+161.1
+
+Bundesgesetz
+
 2 Die für den Ersatz Vorgeschlagenen müssen schriftlich bestätigen, dass sie den
 
 Wahlvorschlag annehmen. Fehlt diese Bestätigung oder steht der betreffende Name
 schon auf einem andern Wahlvorschlag oder ist der Vorgeschlagene nicht wahlfähig,
-so wird der Ersatzvorschlag gestrichen.46 Wenn der Vertreter des Wahlvorschlages
+so wird der Ersatzvorschlag gestrichen.50 Wenn der Vertreter des Wahlvorschlages
 nichts anderes verlangt, werden die Ersatzvorschläge am Ende des Wahlvorschlages
 angereiht.
 3 Wird ein Mangel nicht fristgemäss behoben, so ist der Wahlvorschlag ungültig.
@@ -661,7 +685,7 @@ Betrifft der Mangel nur einen Vorgeschlagenen, so wird lediglich dessen Name
 gestrichen.
 4 Ab dem zweiten Montag nach dem Schlusstermin für die Wahlanmeldung kann
 
-kein Wahlvorschlag mehr geändert werden. Das kantonale Recht kann die Bereinigungsfrist auf eine Woche verkürzen.47
+kein Wahlvorschlag mehr geändert werden. Das kantonale Recht kann die Bereinigungsfrist auf eine Woche verkürzen.51
 Art. 30
 
 Listen
@@ -669,26 +693,7 @@ Listen
 1 Die bereinigten Wahlvorschläge heissen Listen.
 2 Die Listen werden mit Ordnungsnummern versehen.
 
-44
-45
-46
-47
-
-10
-
-Aufgehoben durch Ziff. I des BG vom 18. März 1994 (AS 1994 2414; BBl 1993 III 445).
-Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
-(AS 1997 753 759; BBl 1993 III 445).
-Fassung der ersten zwei Sätze gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit
-15. Nov. 1994 (AS 1994 2414 2422; BBl 1993 III 445).
-Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
-(AS 1994 2414 2422; BBl 1993 III 445).
-
-161.1
-
-Bundesgesetz
-
-Art. 3148
+Art. 3152
 
 Verbundene Listen
 
@@ -705,7 +710,7 @@ vermerken.
 3 Erklärungen über Listen- und Unterlistenverbindungen können nicht widerrufen
 
 werden.
-Art. 3249
+Art. 3253
 
 Bekanntmachung der Listen
 
@@ -713,9 +718,30 @@ Bekanntmachung der Listen
 
 mern sowie mit dem Hinweis auf Listen- und Unterlistenverbindungen so früh wie
 möglich im kantonalen Amtsblatt.
+
+50
+51
+52
+53
+
+Fassung der ersten zwei Sätze gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit
+15. Nov. 1994 (AS 1994 2414 2422; BBl 1993 III 445).
+Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
+(AS 1994 2414 2422; BBl 1993 III 445).
+Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
+(AS 1994 2414 2422; BBl 1993 III 445).
+Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
+(AS 1994 2414 2422; BBl 1993 III 445).
+
+11
+
+161.1
+
+Politische Rechte
+
 2 Die Bundeskanzlei veröffentlicht unter Hinweis im Bundesblatt die Listen mit
 
-Familien- und Vornamen, Geburtsjahr, Beruf, Heimatort und Wohnort der Kandidatinnen und Kandidaten in elektronischer Form.50
+Familien- und Vornamen, Geburtsjahr, Beruf, Heimatort und Wohnort der Kandidatinnen und Kandidaten in elektronischer Form.54
 Art. 33
 
 Erstellung und Zustellung der Wahlzettel
@@ -723,7 +749,7 @@ Erstellung und Zustellung der Wahlzettel
 1 Die Kantone erstellen für sämtliche Listen Wahlzettel, auf denen Listenbezeich-
 
 nung, allenfalls Listenverbindung, Ordnungsnummer und Kandidatenangaben (mindestens Familien- und Vornamen sowie Wohnort) vorgedruckt sind, sowie Wahlzettel ohne Vordruck.
-1bis Erstellt ein Kanton statt Wahlzettel Erfassungsbelege, so erhalten die Stimmberechtigten zusätzlich eine Zusammenstellung der Angaben über sämtliche Kandidaten sowie über Listenbezeichnungen, Listenverbindungen und Unterlistenverbindungen.51
+1bis Erstellt ein Kanton statt Wahlzettel Erfassungsbelege, so erhalten die Stimmberechtigten zusätzlich eine Zusammenstellung der Angaben über sämtliche Kandidaten sowie über Listenbezeichnungen, Listenverbindungen und Unterlistenverbindungen.55
 2 Die
 
 Kantone lassen den Stimmberechtigten bis spätestens zehn Tage vor dem
@@ -733,33 +759,13 @@ Wahltag einen vollständigen Satz aller Wahlzettel zustellen.
 
 zettel mit Vordruck zum Selbstkostenpreis beziehen.
 
-48
-49
-50
-51
-
-Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
-(AS 1994 2414 2422; BBl 1993 III 445).
-Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
-(AS 1994 2414 2422; BBl 1993 III 445).
-Eingefügt durch Art. 21 Ziff. 1 des Publikationsgesetzes vom 18. Juni 2004, in Kraft seit
-1. Jan. 2005 (SR 170.512).
-Eingefügt durch Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
-(AS 1994 2414 2422; BBl 1993 III 445).
-
-11
-
-161.1
-
-Politische Rechte
-
 2. Abschnitt: Wahlakt und Ermittlung der Ergebnisse
-Art. 3452
+Art. 3456
 
 Wahlanleitung
 
-Die Bundeskanzlei erstellt vor jeder Gesamterneuerungswahl eine kurze Wahlanleitung, welche den Stimmberechtigten zusammen mit den Wahlzetteln (Art. 33 Abs. 2)
-zugestellt wird.
+Die Bundeskanzlei erstellt vor jeder Gesamterneuerungswahl eine kurze Wahlanleitung, die den Stimmberechtigten der Kantone mit Verhältniswahl zusammen
+mit den Wahlzetteln (Art. 33 Abs. 2) zugestellt wird.
 Art. 35
 
 Ausfüllen des Wahlzettels
@@ -775,6 +781,25 @@ oder durch eine andere ersetzen.
 3 Er kann den Namen des gleichen Kandidaten auf dem Wahlzettel zweimal auffüh-
 
 ren (kumulieren).
+
+54
+55
+56
+
+12
+
+Eingefügt durch Art. 21 Ziff. 1 des Publikationsgesetzes vom 18. Juni 2004, in Kraft seit
+1. Jan. 2005 (SR 170.512).
+Eingefügt durch Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
+(AS 1994 2414 2422; BBl 1993 III 445).
+Fassung gemäss Ziff. I 1 des BG vom 23. März 2007 betreffend die Änderung der
+Bundesgesetzgebung über die politischen Rechte, in Kraft seit 1. Jan. 2008
+(AS 2007 4635 4637; BBl 2006 5261).
+
+161.1
+
+Bundesgesetz
+
 Art. 36
 
 Stimmen für Verstorbene
@@ -794,27 +819,12 @@ so zählen die leeren Linien nicht (leere Stimmen).
 
 worden, so werden Zusatzstimmen auf einem Wahlzettel, der nicht mit der Region
 bezeichnet ist, jener Liste zugezählt, in deren Region der Wahlzettel abgegeben
-wurde.53
-
-52
-53
-
-12
-
-Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
-(AS 1994 2414 2422; BBl 1993 III 445).
-Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
-(AS 1994 2414 2422; BBl 1993 III 445).
-
-161.1
-
-Bundesgesetz
-
+wurde.57
 2bis Bei den anderen Anwendungsmöglichkeiten des Artikels 31 Absatz 1bis werden
 
 die Zusatzstimmen jener Liste zugerechnet, deren Bezeichnung der Wahlzettel trägt.
 Die Zusatzstimmen auf ungenügend bezeichneten Wahlzetteln werden jener Liste
-zugerechnet, welche die Gruppierung als Stammliste bezeichnet hat.54 55
+zugerechnet, welche die Gruppierung als Stammliste bezeichnet hat.58 59
 3 Namen, die auf keiner Liste des Wahlkreises stehen, werden gestrichen. Die auf sie
 
 entfallenden Stimmen werden jedoch als Zusatzstimmen gezählt, wenn der Wahlzettel eine Listenbezeichnung oder Ordnungsnummer trägt. Fehlt eine solche, so
@@ -827,6 +837,11 @@ Art. 38
 Ungültige Wahlzettel und Kandidatenstimmen
 
 1 Wahlzettel sind ungültig, wenn sie
+
+57
+58
+59
+60
 
 a.
 
@@ -846,7 +861,21 @@ ehrverletzende Äusserungen oder offensichtliche Kennzeichnungen enthalten;
 
 e.
 
-...56
+...60
+
+Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
+(AS 1994 2414 2422; BBl 1993 III 445).
+Zweiter Satz eingefügt durch Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3193 3199; BBl 2001 6401).
+Eingefügt durch Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
+(AS 1994 2414 2422; BBl 1993 III 445).
+Aufgehoben durch Ziff. II des BG vom 22. März 1991 (AS 1991 2388; BBl 1990 III 445).
+
+13
+
+161.1
+
+Politische Rechte
 
 2 Steht der Name eines Kandidaten mehr als zweimal auf einem Wahlzettel, so werden die überzähligen Wiederholungen gestrichen.
 3 Enthält ein Wahlzettel mehr Namen, als Sitze zu vergeben sind, so werden die
@@ -854,33 +883,11 @@ e.
 letzten Namen gestrichen.
 4 Vorbehalten bleiben die Ungültigkeits- und Nichtigkeitsgründe, die mit dem kan-
 
-tonalen Verfahren (Stimmcouvert, Kontrollmarke oder -stempel usw.) zusammenhängen.57
+tonalen Verfahren (Stimmcouvert, Kontrollmarke oder -stempel usw.) zusammenhängen.61
 5 Für
 
 Pilotversuche mit elektronischer Stimmabgabe umschreibt das Recht des
-durchführenden Kantons die Voraussetzungen gültiger Stimmabgabe und die Ungültigkeitsgründe.58
-
-54
-55
-56
-57
-58
-
-Zweiter Satz eingefügt durch Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3193 3199; BBl 2001 6401).
-Eingefügt durch Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
-(AS 1994 2414 2422; BBl 1993 III 445).
-Aufgehoben durch Ziff. II des BG vom 22. März 1991 (AS 1991 2388; BBl 1990 III 445).
-Eingefügt durch Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
-(AS 1994 2414 2422; BBl 1993 III 445).
-Eingefügt durch Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3193 3199; BBl 2001 6401).
-
-13
-
-161.1
-
-Politische Rechte
+durchführenden Kantons die Voraussetzungen gültiger Stimmabgabe und die Ungültigkeitsgründe.62
 
 Art. 39
 
@@ -901,8 +908,8 @@ c.
 die Zahl der Stimmen, welche die einzelnen Kandidaten jeder Liste erhalten
 haben (Kandidatenstimmen);
 
-d.59 die Zahl der Zusatzstimmen jeder Liste (Art. 37);
-e.60 die Summe der Kandidaten- und Zusatzstimmen der einzelnen Listen (Parteistimmen);
+d.63 die Zahl der Zusatzstimmen jeder Liste (Art. 37);
+e.64 die Summe der Kandidaten- und Zusatzstimmen der einzelnen Listen (Parteistimmen);
 f.
 
 für die verbundenen Listen die Gesamtzahl der auf die Listengruppe entfallenden Stimmen;
@@ -913,34 +920,50 @@ die Zahl der leeren Stimmen.
 
 Art. 40
 
-Erste Verteilung der Mandate auf die Listen61
+Erste Verteilung der Mandate auf die Listen65
 
 1 Die Zahl der gültigen Parteistimmen aller Listen wird durch die um eins vergrös-
 
 serte Zahl der zu vergebenden Mandate geteilt. Die nächsthöhere ganze Zahl heisst
-Verteilungszahl.62
+Verteilungszahl.66
 2 Jeder Liste werden so viele Mandate zugeteilt, als die Verteilungszahl in ihrer
 
 Stimmenzahl enthalten ist.
-3 ...63
+61
+62
+63
+64
+65
+66
 
-Art. 4164
+14
+
+Eingefügt durch Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
+(AS 1994 2414 2422; BBl 1993 III 445).
+Eingefügt durch Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3193 3199; BBl 2001 6401).
+Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3193 3199; BBl 2001 6401).
+Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3193 3199; BBl 2001 6401).
+Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
+(AS 1994 2414 2422; BBl 1993 III 445).
+Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
+(AS 1994 2414 2422; BBl 1993 III 445).
+
+161.1
+
+Bundesgesetz
+
+3 ...67
+
+Art. 4168
 
 Weitere Verteilungen
 
 1 Sind noch nicht alle Mandate verteilt, so werden die verbliebenen einzeln und
 
 nacheinander nach folgenden Regeln zugeteilt:
-
-59
-60
-61
-62
-63
-64
-
-14
-
 a.
 
 Die Stimmenzahl jeder Liste wird durch die um eins vergrösserte Anzahl der
@@ -949,22 +972,6 @@ ihr bereits zugeteilten Mandate geteilt.
 b.
 
 Das nächste Mandat wird derjenigen Liste zugeteilt, die den grössten Quotienten aufweist.
-
-Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3193 3199; BBl 2001 6401).
-Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3193 3199; BBl 2001 6401).
-Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
-(AS 1994 2414 2422; BBl 1993 III 445).
-Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
-(AS 1994 2414 2422; BBl 1993 III 445).
-Aufgehoben durch Ziff. I des BG vom 18. März 1994 (AS 1994 2414; BBl 1993 III 445).
-Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
-(AS 1994 2414 2422; BBl 1993 III 445).
-
-161.1
-
-Bundesgesetz
 
 c.
 
@@ -998,7 +1005,7 @@ Verteilung der Mandate an verbundene Listen
 zunächst wie eine einzige Liste behandelt.
 2 Auf die einzelnen Listen der Gruppe werden die Mandate nach den Artikeln 40 und
 
-41 verteilt. Artikel 37 Absätze 2 und 2bis bleiben vorbehalten.65
+41 verteilt. Artikel 37 Absätze 2 und 2bis bleiben vorbehalten.69
 Art. 43
 
 Ermittlung der Gewählten und der Ersatzleute
@@ -1012,13 +1019,28 @@ gewählt, die am meisten Stimmen erhalten haben.
 Stimmen.
 3 Bei Stimmengleichheit bestimmt das Los die Reihenfolge.
 
+67
+68
+69
+
+Aufgehoben durch Ziff. I des BG vom 18. März 1994 (AS 1994 2414; BBl 1993 III 445).
+Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
+(AS 1994 2414 2422; BBl 1993 III 445).
+Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
+(AS 1994 2414 2422; BBl 1993 III 445).
+
+15
+
+161.1
 Art. 44
+
+Politische Rechte
 
 Überzählige Mandate
 
 Werden einer Liste mehr Mandate zugeteilt, als sie Kandidaten aufführt, so findet für
 die überzähligen Mandate eine Ergänzungswahl nach Artikel 56 statt.
-Art. 4566
+Art. 4570
 
 Stille Wahl
 
@@ -1029,20 +1051,6 @@ sind, so werden alle Kandidaten von der Kantonsregierung als gewählt erklärt.
 
 sind, so finden für die restlichen Sitze Ergänzungswahlen nach Artikel 56 Absatz 3
 statt.
-65
-66
-
-Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
-(AS 1994 2414 2422; BBl 1993 III 445).
-Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
-(AS 1994 2414 2422; BBl 1993 III 445).
-
-15
-
-161.1
-
-Politische Rechte
-
 Art. 46
 
 Wahl ohne Listen
@@ -1052,8 +1060,8 @@ Wahl ohne Listen
 Gewählt sind die Personen mit den höchsten Stimmenzahlen.
 2 Enthält ein Wahlzettel mehr Namen, als Mandate zu vergeben sind, so werden die
 
-letzten Namen gestrichen.67
-3 Im übrigen gelten die für die Einerwahlkreise massgebenden Bestimmungen sinn-
+letzten Namen gestrichen.71
+3 Im Übrigen gelten die für die Einerwahlkreise massgebenden Bestimmungen sinn-
 
 gemäss.
 
@@ -1066,14 +1074,35 @@ Verfahren
 
 jede wählbare Person gestimmt werden. Gewählt ist, wer am meisten Stimmen
 erhält. Bei Stimmengleichheit entscheidet das Los.
-2 Das kantonale Recht kann jedoch eine stille Wahl vorsehen, wenn bei der zuständi-
+2 Das kantonale Recht kann eine stille Wahl vorsehen, wenn bei der zuständigen
 
-gen kantonalen Behörde bis zum 30. Tag vor der Wahl eine einzige gültige Kandidatur angemeldet worden ist.68
+kantonalen Behörde bis zum 48. Tag (7. Montag) vor der Wahl um 12.00 Uhr eine
+einzige gültige Kandidatur eingetroffen ist.72
 Art. 48
 
 Wahlzettel
 
 Die Kantone lassen den Stimmberechtigten bis spätestens zehn Tage vor dem Wahltag einen Wahlzettel zustellen.
+
+70
+71
+72
+
+16
+
+Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
+(AS 1994 2414 2422; BBl 1993 III 445).
+Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
+(AS 1994 2414 2422; BBl 1993 III 445).
+Eingefügt durch Ziff. I des BG vom 18. März 1994 (AS 1994 2414; BBl 1993 III 445).
+Fassung gemäss Ziff. I 1 des BG vom 23. März 2007 betreffend die Änderung der
+Bundesgesetzgebung über die politischen Rechte, in Kraft seit 1. Jan. 2008
+(AS 2007 4635 4637; BBl 2006 5261).
+
+161.1
+
+Bundesgesetz
+
 Art. 49
 
 Ungültige Wahlzettel
@@ -1098,41 +1127,66 @@ ehrverletzende Äusserungen oder offensichtliche Kennzeichnungen enthalten;
 
 e.
 
-...69
+...73
 
 2 Vorbehalten bleiben die Ungültigkeits- und Nichtigkeitsgründe, die mit dem kan-
 
-tonalen Verfahren (Stimmcouvert, Kontrollmarke oder -stempel usw.) zusammenhängen.70
-67
-68
-69
-70
-
-16
-
-Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
-(AS 1994 2414 2422; BBl 1993 III 445).
-Eingefügt durch Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
-(AS 1994 2414 2422; BBl 1993 III 445).
-Aufgehoben durch Ziff. II des BG vom 22. März 1991 (AS 1991 2388; BBl 1990 III 445).
-Eingefügt durch Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
-(AS 1994 2414 2422; BBl 1993 III 445).
-
-161.1
-
-Bundesgesetz
-
+tonalen Verfahren (Stimmcouvert, Kontrollmarke oder -stempel usw.) zusammenhängen.74
 3 Für
 
 Pilotversuche mit elektronischer Stimmabgabe umschreibt das Recht des
-durchführenden Kantons die Voraussetzungen gültiger Stimmabgabe und die Ungültigkeitsgründe.71
+durchführenden Kantons die Voraussetzungen gültiger Stimmabgabe und die Ungültigkeitsgründe.75
 
-Art. 5072
-Art. 5173
+Art. 5076
+
+Kantone mit der Möglichkeit stiller Wahl
+
+1 Kennt das kantonale Recht die Möglichkeit der stillen Wahl, so sind alle frist-
+
+gerecht vorgeschlagenen Kandidaten auf dem Wahlzettel vorgedruckt aufzuführen.
+2 Für die Stimmabgabe kreuzt der Wähler eigenhändig das Feld neben dem Namens-
+
+zug des Kandidaten an.
+3 Ungültig sind:
+
+a.
+
+Stimmen, die auf nicht vorgedruckte Kandidaturen lauten;
+
+b.
+
+Stimmzettel, auf denen mehr als eine Kandidatur angekreuzt ist.
+
+Art. 5177
 
 Ersatzwahlen
 
 Die Artikel 47–49 gelten auch für Ersatzwahlen.
+
+73
+74
+75
+76
+
+77
+
+Aufgehoben durch Ziff. II des BG vom 22. März 1991 (AS 1991 2388; BBl 1990 III 445).
+Eingefügt durch Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
+(AS 1994 2414 2422; BBl 1993 III 445).
+Eingefügt durch Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3193 3199; BBl 2001 6401).
+Aufgehoben durch Ziff. I des BG vom 18. März 1994 (AS 1994 2414; BBl 1993 III 445).
+Fassung gemäss Ziff. I 1 des BG vom 23. März 2007 betreffend die Änderung der
+Bundesgesetzgebung über die politischen Rechte, in Kraft seit 1. Jan. 2008
+(AS 2007 4635 4637; BBl 2006 5261).
+Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
+(AS 1994 2414 2422; BBl 1993 III 445).
+
+17
+
+161.1
+
+Politische Rechte
 
 4. Kapitel: Veröffentlichung der Ergebnisse und Wahlprüfung
 Art. 52
@@ -1145,16 +1199,16 @@ Wahl unverzüglich schriftlich mit und bringt dem Bundesrat die Namen der Gewäh
 2 Der Kanton veröffentlicht die Ergebnisse aller Kandidatinnen und Kandidaten und
 
 gegebenenfalls aller Listen unter Hinweis auf die Beschwerdemöglichkeit spätestens
-innert acht Tagen nach dem Wahltag im kantonalen Amtsblatt.74
+innert acht Tagen nach dem Wahltag im kantonalen Amtsblatt.78
 3 Die Ergebnisse von Gesamterneuerungs-, Ergänzungs- und Ersatzwahlen sind im
 
-Bundesblatt zu veröffentlichen. Die Veröffentlichung erfolgt auch in der elektronischen Fassung im Wortlaut.75 76
+Bundesblatt zu veröffentlichen. Die Veröffentlichung erfolgt auch in der elektronischen Fassung im Wortlaut.79 80
 4 Der
 
 Kanton übermittelt das Wahlprotokoll nach Ablauf der Beschwerdefrist
 (Art. 77 Abs. 2) unverzüglich der Bundeskanzlei. Die Wahlzettel werden innert zehn
 Tagen nach Ablauf der Beschwerdefrist an den von der Bundeskanzlei bestimmten
-Ort übersandt.77
+Ort übersandt.81
 
 Art. 53
 
@@ -1163,19 +1217,25 @@ Wahlprüfung
 1 Die konstituierende Sitzung des neu gewählten Nationalrates findet am siebenten
 
 Montag nach der Wahl statt. An dieser Sitzung ist zunächst die Gültigkeit der Wahlen festzustellen. Der Rat ist konstituiert, sobald die Wahlen von wenigstens der
-71
-72
-73
-74
-75
-76
-77
+Mehrheit seiner Mitglieder für gültig erklärt wurden. Der Nationalrat regelt das
+Verfahren in seinem Reglement.82
+2 Bei diesen Verhandlungen hat Sitz und Stimme, ausser in eigener Sache, wer sich
 
-Eingefügt durch Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3193 3199; BBl 2001 6401).
-Aufgehoben durch Ziff. I des BG vom 18. März 1994 (AS 1994 2414; BBl 1993 III 445).
-Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
-(AS 1994 2414 2422; BBl 1993 III 445).
+durch eine Wahlbestätigung seiner Kantonsregierung ausweist.
+3 Beim Nachrücken sowie bei Ersatz- oder Ergänzungswahlen darf ein neu gewähltes
+
+Mitglied erst an den Verhandlungen teilnehmen, nachdem seine Wahl als gültig
+erklärt ist.83
+
+78
+79
+80
+81
+82
+83
+
+18
+
 Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3193 3199; BBl 2001 6401).
 Zweiter Satz eingefügt durch Art. 21 Ziff. 1 des Publikationsgesetzes vom 18. Juni 2004,
@@ -1184,22 +1244,14 @@ Eingefügt durch Art. 17 Ziff. 1 des BG vom 21. März 1986 über die Gesetzessam
 und das Bundesblatt, in Kraft seit 15. Mai 1987 [AS 1987 600].
 Eingefügt durch Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
 (AS 1994 2414 2422; BBl 1993 III 445).
-
-17
+Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3193 3199; BBl 2001 6401).
+Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
+(AS 1994 2414 2422; BBl 1993 III 445).
 
 161.1
 
-Politische Rechte
-
-Mehrheit seiner Mitglieder für gültig erklärt wurden. Der Nationalrat regelt das
-Verfahren in seinem Reglement.78
-2 Bei diesen Verhandlungen hat Sitz und Stimme, ausser in eigener Sache, wer sich
-
-durch eine Wahlbestätigung seiner Kantonsregierung ausweist.
-3 Beim Nachrücken sowie bei Ersatz- oder Ergänzungswahlen darf ein neu gewähltes
-
-Mitglied erst an den Verhandlungen teilnehmen, nachdem seine Wahl als gültig
-erklärt ist.79
+Bundesgesetz
 
 5. Kapitel: Änderungen während der Amtsdauer
 Art. 54
@@ -1226,47 +1278,44 @@ Ergänzungswahl
 
 Unterzeichnerinnen und Unterzeichner der Liste (Art. 24 Abs. 1) beziehungsweise
 der Vorstand der kantonalen Partei (Art. 24 Abs. 3), die die Liste eingereicht hat, auf
-der das ausgeschiedene Mitglied des Nationalrates aufgeführt war, einen Wahlvorschlag unterbreiten.80
+der das ausgeschiedene Mitglied des Nationalrates aufgeführt war, einen Wahlvorschlag unterbreiten.84
 2 Der
 
 so vorgeschlagene Kandidat wird, nach Bereinigung des Wahlvorschlages
 (Art. 22 und Art. 29), ohne Urnengang von der Kantonsregierung nach Artikel 45 als
-gewählt erklärt.81
+gewählt erklärt.85
 
-3 Wird das Vorschlagsrecht nicht genutzt, so findet eine Volkswahl statt.82 Sind
+3 Wird das Vorschlagsrecht nicht genutzt, so findet eine Volkswahl statt.86 Sind
 mehrere Sitze zu besetzen, so finden die Bestimmungen über das Verhältniswahlverfahren Anwendung, andernfalls diejenigen über das Mehrheitswahlverfahren.
 
-78
-79
-80
-81
-82
-
-18
-
-Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3193 3199; BBl 2001 6401).
-Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
-(AS 1994 2414 2422; BBl 1993 III 445).
-Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3193 3199; BBl 2001 6401).
-Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
-(AS 1994 2414 2422; BBl 1993 III 445).
-Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3193 3199; BBl 2001 6401).
-
-161.1
-
-Bundesgesetz
-
-Art. 5783
+Art. 5787
 
 Ende der Amtsdauer
 
 Die Amtsdauer des Nationalrates endet mit der Konstituierung des neu gewählten
 Rates.
 
-4. Titel:84 Referendum
+84
+85
+86
+87
+
+Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3193 3199; BBl 2001 6401).
+Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
+(AS 1994 2414 2422; BBl 1993 III 445).
+Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3193 3199; BBl 2001 6401).
+Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
+(AS 1994 2414 2422; BBl 1993 III 445).
+
+19
+
+161.1
+
+Politische Rechte
+
+4. Titel:88 Referendum
 1. Kapitel: Obligatorisches Referendum
 Art. 58
 
@@ -1277,68 +1326,68 @@ Annahme durch die Bundesversammlung veröffentlicht. Der Bundesrat ordnet die
 Abstimmung an.
 
 2. Kapitel: Fakultatives Referendum
-1. Abschnitt: Allgemeines85
-Art. 5986
+1. Abschnitt: Allgemeines89
+Art. 5990
 
 Frist
 
 Für die Erlasse, die dem fakultativen Referendum unterstehen, dauert die Frist für
 die Unterschriftensammlung einschliesslich der Ausstellung der Stimmrechtsbescheinigungen von der amtlichen Veröffentlichung im Bundesblatt an gerechnet
 100 Tage.
-Art. 59a87
+Art. 59a91
 
 Bedeutung der Frist
 
 Das Referendum muss von der verfassungsmässigen Anzahl von Kantonen ergriffen
 werden oder mit der nötigen Anzahl Unterschriften samt Stimmrechtsbescheinigung
 innerhalb der Referendumsfrist bei der Bundeskanzlei eintreffen.
-Art. 59b88
+Art. 59b92
 
 Unzulässigkeit des Rückzugs
 
 Ein Referendum kann nicht zurückgezogen werden.
-
-83
-84
-
-85
-86
-87
-88
-
-Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
-(AS 1994 2414 2422; BBl 1993 III 445).
-Die durch BG vom 21. Juni 1996 (AS 1997 753) revidierten Bestimmungen des 4. Tit.
-(Art. 59–67) des Gesetzes gelten nur für Erlasse, die von den eidgenössischen Räten nach
-dem 31. März 1997 verabschiedet werden (AS 1997 760 Art. 2 Abs. 1).
-Eingefügt durch Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
-(AS 1997 753 759; BBl 1993 III 445).
-Fassung gemäss Anhang Ziff. II 1 des BG vom 13. Dez. 2002 über die Bundesversammlung, in Kraft seit 1. Dez. 2003 (SR 171.10).
-Eingefügt durch Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
-(AS 1997 753 759; BBl 1993 III 445).
-Eingefügt durch Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
-(AS 1997 753 759; BBl 1993 III 445).
-
-19
-
-161.1
-
-Politische Rechte
-
-Art. 59c89
+Art. 59c93
 
 Volksabstimmung
 
 Ist das Referendum zustandegekommen, so ordnet der Bundesrat die Volksabstimmung an.
 
-2. Abschnitt: Volksreferendum90
+88
+
+89
+90
+91
+92
+93
+
+20
+
+Die durch BG vom 21. Juni 1996 (AS 1997 753) revidierten Bestimmungen des 4. Tit.
+(Art. 59–67) des Gesetzes gelten nur für Erlasse, die von den eidgenössischen Räten nach
+dem 31. März 1997 verabschiedet werden (AS 1997 760 Art. 2 Abs. 1).
+Eingefügt durch Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
+(AS 1997 753 759; BBl 1993 III 445).
+Fassung gemäss Anhang Ziff. II 1 des Parlamentsgesetzes vom 13. Dez. 2002, in Kraft
+seit 1. Dez. 2003 (SR 171.10).
+Eingefügt durch Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
+(AS 1997 753 759; BBl 1993 III 445).
+Eingefügt durch Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
+(AS 1997 753 759; BBl 1993 III 445).
+Eingefügt durch Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
+(AS 1997 753 759; BBl 1993 III 445).
+
+161.1
+
+Bundesgesetz
+
+2. Abschnitt: Volksreferendum94
 Art. 60
 
 Unterschriftenliste
 
 1 Wird ein Referendumsbegehren zur Unterzeichnung aufgelegt, so hat die Unter-
 
-schriftenliste (auf Bogen, Blatt oder Karte) folgende Angaben zu enthalten:91
+schriftenliste (auf Bogen, Blatt oder Karte) folgende Angaben zu enthalten:95
 a.
 
 den Kanton und die politische Gemeinde, wo der Unterzeichner stimmberechtigt ist;
@@ -1348,59 +1397,59 @@ b.
 die Bezeichnung des Erlasses mit dem Datum der Beschlussfassung durch
 die Bundesversammlung;
 
-c.92 den Hinweis, dass sich strafbar macht, wer das Ergebnis einer Unterschriftensammlung für ein Referendum fälscht (Art. 282 StGB93) oder wer bei der
+c.96 den Hinweis, dass sich strafbar macht, wer das Ergebnis einer Unterschriftensammlung für ein Referendum fälscht (Art. 282 StGB97) oder wer bei der
 Unterschriftensammlung besticht oder sich bestechen lässt (Art. 281 StGB).
 2 Werden mehrere Volksbegehren zur Unterzeichnung aufgelegt, so bildet ein jedes
 
-Gegenstand einer eigenen Unterschriftenliste. Unterschriftenlisten mehrerer Volksbegehren dürfen auf der gleichen Seite aufgeführt werden, sofern sie für die Einreichung voneinander getrennt werden können.94
-Art. 60a95
+Gegenstand einer eigenen Unterschriftenliste. Unterschriftenlisten mehrerer Volksbegehren dürfen auf der gleichen Seite aufgeführt werden, sofern sie für die Einreichung voneinander getrennt werden können.98
+Art. 60a99
 
 Angebot von Unterschriftenlisten in elektronischer Form
 
 Wer eine elektronisch zur Verfügung gestellte Unterschriftenliste zu einem Referendum herunterlädt, ist dafür verantwortlich, dass diese allen gesetzlichen Formerfordernissen genügt.
-
-89
-90
-91
-92
-93
-94
-95
-
-20
-
-Eingefügt durch Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
-(AS 1997 753 759; BBl 1993 III 445).
-Eingefügt durch Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
-(AS 1997 753 759; BBl 1993 III 445).
-Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
-(AS 1997 753 759; BBl 1993 III 445).
-Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
-(AS 1997 753 759; BBl 1993 III 445).
-SR 311.0
-Eingefügt durch Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
-(AS 1997 753 759; BBl 1993 III 445).
-Eingefügt durch Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3193 3199; BBl 2001 6401).
-
-161.1
-
-Bundesgesetz
-
 Art. 61
 
 Unterschrift
 
 1 Der Stimmberechtigte muss seinen Namen handschriftlich und leserlich auf die
 
-Unterschriftenliste schreiben sowie zusätzlich seine eigenhändige Unterschrift beifügen.96
+Unterschriftenliste schreiben sowie zusätzlich seine eigenhändige Unterschrift beifügen.100
 1bis Schreibunfähige Stimmberechtigte können die Eintragung ihres Namenszuges
 durch einen Stimmberechtigten ihrer Wahl vornehmen lassen. Dieser setzt seine
 eigene Unterschrift zum Namenszug der schreibunfähigen Person und bewahrt über
-den Inhalt der empfangenen Anweisungen Stillschweigen.97
+den Inhalt der empfangenen Anweisungen Stillschweigen.101
+94
+
+Eingefügt durch Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
+(AS 1997 753 759; BBl 1993 III 445).
+95
+Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
+(AS 1997 753 759; BBl 1993 III 445).
+96
+Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
+(AS 1997 753 759; BBl 1993 III 445).
+97
+SR 311.0
+98
+Eingefügt durch Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
+(AS 1997 753 759; BBl 1993 III 445).
+99
+Eingefügt durch Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3193 3199; BBl 2001 6401).
+100 Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
+(AS 1997 753 759; BBl 1993 III 445).
+101 Eingefügt durch Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
+(AS 1997 753 759; BBl 1993 III 445).
+
+21
+
+161.1
+
+Politische Rechte
+
 2 Der Stimmberechtigte muss alle weiteren Angaben machen, die zur Feststellung
 
-seiner Identität nötig sind, wie Vornamen, Geburtsdatum und Adresse.98
+seiner Identität nötig sind, wie Vornamen, Geburtsdatum und Adresse.102
 3 Er darf das gleiche Referendumsbegehren nur einmal unterschreiben.
 
 Art. 62
@@ -1434,46 +1483,44 @@ Artikels 61 nicht erfüllt sind.
 bescheinigt.
 3 Der Verweigerungsgrund ist auf der Unterschriftenliste anzugeben.
 
-96
-97
-98
-
-Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
-(AS 1997 753 759; BBl 1993 III 445).
-Eingefügt durch Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
-(AS 1997 753 759; BBl 1993 III 445).
-Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
-(AS 1997 753 759; BBl 1993 III 445).
-
-21
-
-161.1
-
-Politische Rechte
-
 Art. 64
 
-Ausschluss der Einsichtnahme99
+Ausschluss der Einsichtnahme103
 
-1 ...100
+1 ...104
 2 Eingereichte Unterschriftenlisten werden nicht zurückgegeben und können nicht
 
 eingesehen werden.
-Art. 65101
+Art. 65105
 Art. 66
 
 Zustandekommen
 
 1 Nach Ablauf der Referendumsfrist stellt die Bundeskanzlei fest, ob das Referen-
 
-dum die vorgeschriebene Zahl gültiger Unterschriften aufweist. Ist das verfassungsmässige Quorum um mehr als die Hälfte verfehlt, so wird im Bundesblatt lediglich
+dum die vorgeschriebene Zahl gültiger Unterschriften aufweist. Ist das verfassungs102
+
+Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
+(AS 1997 753 759; BBl 1993 III 445).
+103 Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
+(AS 1997 753 759; BBl 1993 III 445).
+104 Aufgehoben durch Ziff. I des BG vom 21. Juni 1996 (AS 1997 753; BBl 1993 III 445).
+105 Aufgehoben durch Ziff. I des BG vom 21. Juni 1996 (AS 1997 753; BBl 1993 III 445).
+
+22
+
+161.1
+
+Bundesgesetz
+
+mässige Quorum um mehr als die Hälfte verfehlt, so wird im Bundesblatt lediglich
 ein Hinweis auf den unbenützten Ablauf der Referendumsfrist veröffentlicht.
-Andernfalls erklärt die Bundeskanzlei durch Verfügung, ob das Referendum zustandegekommen ist.102
+Andernfalls erklärt die Bundeskanzlei durch Verfügung, ob das Referendum zustandegekommen ist.106
 2 Ungültig sind:
 
-a.103 Unterschriften auf Listen, welche die Erfordernisse nach Artikel 60 nicht
+a.107 Unterschriften auf Listen, welche die Erfordernisse nach Artikel 60 nicht
 erfüllen;
-b.104 Unterschriften von Personen, deren Stimmrecht nicht bescheinigt worden ist;
+b.108 Unterschriften von Personen, deren Stimmrecht nicht bescheinigt worden ist;
 c.
 
 Unterschriften auf Listen, die nach Ablauf der Referendumsfrist eingereicht
@@ -1481,47 +1528,29 @@ worden sind.
 
 3 Die Bundeskanzlei zählt die gültigen Unterschriften nur bis zur Erreichung des
 
-verfassungsmässigen Quorums und veröffentlicht die Verfügung über das Zustandekommen im Bundesblatt.105
+verfassungsmässigen Quorums und veröffentlicht die Verfügung über das Zustandekommen im Bundesblatt.109
 
-99
-100
-101
-102
-103
-104
-105
-
-22
-
-Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
-(AS 1997 753 759; BBl 1993 III 445).
-Aufgehoben durch Ziff. I des BG vom 21. Juni 1996 (AS 1997 753; BBl 1993 III 445).
-Aufgehoben durch Ziff. I des BG vom 21. Juni 1996 (AS 1997 753; BBl 1993 III 445).
-Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
-(AS 1997 753 759; BBl 1993 III 445).
-Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3193 3199; BBl 2001 6401).
-Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3193 3199; BBl 2001 6401).
-Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3193 3199; BBl 2001 6401).
-
-161.1
-
-Bundesgesetz
-
-3. Abschnitt: Kantonsreferendum106
-Art. 67107
+3. Abschnitt: Kantonsreferendum110
+Art. 67111
 
 Zuständigkeit
 
 Bestimmt das kantonale Recht nichts anderes, so entscheidet das Kantonsparlament,
 ob das Kantonsreferendum ergriffen wird.
-Art. 67a108
+Art. 67a112
 
 Form
 
 Das Schreiben der Kantonsregierung an die Bundeskanzlei bezeichnet:
+
+106
+107
+108
+109
+110
+111
+112
+
 a.
 
 den Erlass mit dem Datum der Beschlussfassung durch die Bundesversammlung;
@@ -1538,13 +1567,34 @@ d.
 
 das Datum und das Ergebnis des Referendumsbeschlusses.
 
-Art. 67b109
+Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
+(AS 1997 753 759; BBl 1993 III 445).
+Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3193 3199; BBl 2001 6401).
+Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3193 3199; BBl 2001 6401).
+Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3193 3199; BBl 2001 6401).
+Eingefügt durch Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
+(AS 1997 753 759; BBl 1993 III 445).
+Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
+(AS 1997 753 759; BBl 1993 III 445).
+Eingefügt durch Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
+(AS 1997 753 759; BBl 1993 III 445).
+
+23
+
+161.1
+
+Politische Rechte
+
+Art. 67b113
 
 Zustandekommen
 
 1 Nach Ablauf der Referendumsfrist stellt die Bundeskanzlei fest, ob das Referen-
 
-dum von der erforderlichen Anzahl Kantone ergriffen worden ist.110
+dum von der erforderlichen Anzahl Kantone ergriffen worden ist.114
 2 Ungültig sind Referendumsbegehren, die:
 
 a.
@@ -1564,52 +1614,59 @@ nicht zweifelsfrei erkennen lassen, für welchen Bundeserlass die Volksabstimmun
 
 zustandekommen des Kantonsreferendums schriftlich den Regierungen aller Kantone, die es ergriffen haben, und veröffentlicht sie unter Angabe der Anzahl der gültigen und ungültigen kantonalen Referendumsbegehren im Bundesblatt.
 
-106
-107
-108
-109
-110
-
-Eingefügt durch Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
-(AS 1997 753 759; BBl 1993 III 445).
-Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
-(AS 1997 753 759; BBl 1993 III 445).
-Eingefügt durch Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
-(AS 1997 753 759; BBl 1993 III 445).
-Eingefügt durch Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
-(AS 1997 753 759; BBl 1993 III 445).
-Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3193 3199; BBl 2001 6401).
-
-23
-
-161.1
-
-Politische Rechte
-
-5. Titel:111 Volksinitiative
+5. Titel:115 Volksinitiative
 Art. 68
 
 Unterschriftenliste
 
 1 Wird eine Volksinitiative zur Unterzeichnung aufgelegt, so hat die Unterschriften-
 
-liste (auf Bogen, Blatt oder Karte) folgende Angaben zu enthalten:112
+liste (auf Bogen, Blatt oder Karte) folgende Angaben zu enthalten:116
 a.
 
 den Kanton und die politische Gemeinde, wo der Unterzeichner stimmberechtigt ist;
 
-b.113 Titel und Wortlaut der Initiative sowie das Datum der Veröffentlichung im
+b.117 Titel und Wortlaut der Initiative sowie das Datum der Veröffentlichung im
 Bundesblatt;
 c.
 
 eine vorbehaltlose Rückzugsklausel;
 
-d.114 den Hinweis, dass sich strafbar macht, wer das Ergebnis einer Unterschriftensammlung für eine Volksinitiative fälscht (Art. 282 StGB115) oder wer bei
+d.118 den Hinweis, dass sich strafbar macht, wer das Ergebnis einer Unterschriftensammlung für eine Volksinitiative fälscht (Art. 282 StGB119) oder wer bei
 der Unterschriftensammlung besticht oder sich bestechen lässt (Art. 281
 StGB);
-e.116 die Namen und Adressen von mindestens sieben und höchstens 27 stimmberechtigten Urhebern der Initiative (Initiativkomitee).
-2 Artikel 60 Absatz 2 gilt auch für Volksinitiativen.117
+
+113
+114
+115
+
+116
+117
+118
+119
+
+24
+
+Eingefügt durch Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
+(AS 1997 753 759; BBl 1993 III 445).
+Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3193 3199; BBl 2001 6401).
+Die durch BG vom 21. Juni 1996 (AS 1997 753) revidierten Bestimmungen des 5. Tit.
+(Art. 68–74) des Gesetzes gelten nur für Volksinitiativen, für welche die Unterschriftensammlung nach dem 31. März 1997 beginnt (AS 1997 760 Art. 2 Abs. 2).
+Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
+(AS 1997 753 759; BBl 1993 III 445).
+Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
+(AS 1997 753 759; BBl 1993 III 445).
+Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
+(AS 1997 753 759; BBl 1993 III 445).
+SR 311.0
+
+161.1
+
+Bundesgesetz
+
+e.120 die Namen und Adressen von mindestens sieben und höchstens 27 stimmberechtigten Urhebern der Initiative (Initiativkomitee).
+2 Artikel 60 Absatz 2 gilt auch für Volksinitiativen.121
 
 Art. 69
 
@@ -1620,52 +1677,19 @@ Vorprüfung
 fest, ob die Unterschriftenliste den gesetzlichen Formen entspricht.
 2 Ist der Titel einer Initiative irreführend, enthält er kommerzielle oder persönliche
 
-Werbung oder gibt er zu Verwechslungen Anlass, so wird er durch die Bundeskanzlei geändert.118
+Werbung oder gibt er zu Verwechslungen Anlass, so wird er durch die Bundeskanzlei geändert.122
 3 Die Bundeskanzlei prüft die Initiativtexte auf ihre sprachliche Übereinstimmung
 
 und nimmt allfällige Übersetzungen vor.
-
-111
-
-112
-113
-114
-115
-116
-117
-118
-
-24
-
-Die durch BG vom 21. Juni 1996 (AS 1997 753) revidierten Bestimmungen des 5. Tit.
-(Art. 68–74) des Gesetzes gelten nur für Volksinitiativen, für welche die Unterschriftensammlung nach dem 31. März 1997 beginnt (AS 1997 760 Art. 2 Abs. 2).
-Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
-(AS 1997 753 759; BBl 1993 III 445).
-Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
-(AS 1997 753 759; BBl 1993 III 445).
-Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
-(AS 1997 753 759; BBl 1993 III 445).
-SR 311.0
-Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
-(AS 1997 753 759; BBl 1993 III 445).
-Eingefügt durch Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
-(AS 1997 753 759; BBl 1993 III 445).
-Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
-(AS 1997 753 759; BBl 1993 III 445).
-
-161.1
-
-Bundesgesetz
-
 4 Titel und Text der Initiative sowie die Namen der Urheber werden im Bundesblatt
 
-veröffentlicht.119
-Art. 69a120
+veröffentlicht.123
+Art. 69a124
 
 Angebot von Unterschriftenlisten in elektronischer Form
 
 Wer eine elektronisch zur Verfügung gestellte Unterschriftenliste zu einer Volksinitiative herunterlädt, ist dafür verantwortlich, dass diese allen gesetzlichen Formerfordernissen genügt.
-Art. 70121
+Art. 70125
 
 Ergänzende Bestimmungen
 
@@ -1681,6 +1705,32 @@ und spätestens 18 Monate seit der Veröffentlichung des Initiativtextes im Bund
 2 Eingereichte Unterschriftenlisten werden nicht zurückgegeben und können nicht
 
 eingesehen werden.
+120
+121
+122
+123
+124
+125
+
+Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
+(AS 1997 753 759; BBl 1993 III 445).
+Eingefügt durch Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
+(AS 1997 753 759; BBl 1993 III 445).
+Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
+(AS 1997 753 759; BBl 1993 III 445).
+Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
+(AS 1997 753 759; BBl 1993 III 445).
+Eingefügt durch Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3193 3199; BBl 2001 6401).
+Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
+(AS 1997 753 759; BBl 1993 III 445).
+
+25
+
+161.1
+
+Politische Rechte
+
 Art. 72
 
 Zustandekommen
@@ -1689,14 +1739,8 @@ Zustandekommen
 
 die vorgeschriebene Zahl gültiger Unterschriften aufweist. Ist das verfassungsmässige Quorum um mehr als die Hälfte verfehlt, so wird im Bundesblatt lediglich ein
 Hinweis auf den unbenützten Ablauf der Sammelfrist veröffentlicht. Andernfalls
-erklärt die Bundeskanzlei durch Verfügung, ob die Volksinitiative zustandegekommen ist.122
+erklärt die Bundeskanzlei durch Verfügung, ob die Volksinitiative zustandegekommen ist.126
 2 Ungültig sind:
-
-119
-120
-121
-122
-123
 
 a.
 
@@ -1709,29 +1753,13 @@ Unterschriften von Personen, deren Stimmrecht nicht bescheinigt worden ist;
 
 c.
 
-Unterschriften auf Listen, die nach Ablauf der Sammelfrist eingereicht worden sind.123
-Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
-(AS 1997 753 759; BBl 1993 III 445).
-Eingefügt durch Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3193 3199; BBl 2001 6401).
-Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
-(AS 1997 753 759; BBl 1993 III 445).
-Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
-(AS 1997 753 759; BBl 1993 III 445).
-Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3193 3199; BBl 2001 6401).
-
-25
-
-161.1
-
-Politische Rechte
+Unterschriften auf Listen, die nach Ablauf der Sammelfrist eingereicht worden sind.127
 
 3 Die Bundeskanzlei veröffentlicht die Verfügung über das Zustandekommen samt
 
 der nach Kantonen aufgeteilten Zahl der gültigen und ungültigen Unterschriften im
 Bundesblatt.
-Art. 73124
+Art. 73128
 
 Rückzug
 
@@ -1744,7 +1772,7 @@ mung festsetzt. Die Bundeskanzlei lädt das Initiativkomitee vorgängig zur Beka
 3 Eine Initiative in Form der allgemeinen Anregung kann nicht mehr zurückgezogen
 
 werden, nachdem ihr die Bundesversammlung zugestimmt hat.
-Art. 74125
+Art. 74129
 
 Behandlung
 
@@ -1752,7 +1780,30 @@ Behandlung
 
 Bundesrat unterbreitet die Volksinitiative innert zehn Monaten nach der
 Schlussabstimmung in den eidgenössischen Räten, spätestens aber zehn Monate nach
-Ablauf der dem Parlament reservierten gesetzlichen Behandlungsfristen der Volksabstimmung.126
+Ablauf der dem Parlament reservierten gesetzlichen Behandlungsfristen der Volksabstimmung.130
+
+126
+127
+128
+129
+130
+
+26
+
+Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
+(AS 1997 753 759; BBl 1993 III 445).
+Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3193 3199; BBl 2001 6401).
+Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
+(AS 1997 753 759; BBl 1993 III 445).
+Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
+(AS 1997 753 759; BBl 1993 III 445).
+Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3193 3199; BBl 2001 6401).
+
+161.1
+
+Bundesgesetz
 
 2 Bei
 
@@ -1766,56 +1817,34 @@ zur Abstimmung unterbreitet.
 4 Für die Behandlung einer Volksinitiative durch den Bundesrat und die Bundesver-
 
 sammlung und die dabei zu beachtenden Fristen gelten die Bestimmungen des
-Geschäftsverkehrsgesetzes vom 23. März 1962127.128
-
-124
-125
-126
-127
-
-128
-
-26
-
-Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
-(AS 1997 753 759; BBl 1993 III 445).
-Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. April 1997
-(AS 1997 753 759; BBl 1993 III 445).
-Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3193 3199; BBl 2001 6401).
-[AS 1962 773, 1966 1325, 1970 1253, 1972 241 1486, 1974 1051 Ziff. I, II 1,
-1978 688 Art. 88 Ziff. 2, 1979 114 Art. 66 679 1318, 1984 768, 1985 452, 1986 1712,
-1987 600 Art. 16 Ziff. 3, 1989 257 260, 1990 1530 1642, 1991 857 Anhang Ziff. I,
-1992 641 2344, 1994 360 2147, 1995 4840, 1996 1725 Anhang Ziff. I 2868,
-1997 753 Ziff. II 760 Art. 1 2022 Anhang Ziff. 4, 1998 646 Ziff. I, II, 1418 2847 Anhang
-Ziff. 8, 1999 468, 2000 273 2093, 2001 114 Ziff. I 1, 2002 3371 Anhang Ziff. 1,
-2003 2119. AS 2003 3543 Anhang Ziff. I 3]. Heute: das Parlamentsgesetz vom
-13. Dez. 2002 (SR 171.10).
-Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3193 3199; BBl 2001 6401).
-
-161.1
-
-Bundesgesetz
-
+Geschäftsverkehrsgesetzes vom 23. März 1962131.132
 Art. 75
 
-Prüfung der Gültigkeit129
+Prüfung der Gültigkeit133
 
 1 Ist bei einer Volksinitiative die Einheit der Materie (Art. 139 Abs. 3 und Art. 194
 
-Abs. 2 BV) oder die Einheit der Form (Art. 139 Abs. 3 und Art. 194 Abs. 3 BV)
-nicht gewahrt oder verletzt die Volksinitiative zwingende Bestimmungen des Völkerrechts (Art. 139 Abs. 3, 193 Abs. 4 und 194 Abs. 2 BV), so erklärt die Bundesversammlung sie soweit notwendig für ganz oder teilweise ungültig.130
+Abs. 2 BV134) oder die Einheit der Form (Art. 139 Abs. 3 und Art. 194 Abs. 3 BV)
+nicht gewahrt oder verletzt die Volksinitiative zwingende Bestimmungen des Völkerrechts (Art. 139 Abs. 3, 193 Abs. 4 und 194 Abs. 2 BV), so erklärt die Bundesversammlung sie soweit notwendig für ganz oder teilweise ungültig.135
 2 Die Einheit der Materie ist gewahrt, wenn zwischen den einzelnen Teilen einer
 
 Initiative ein sachlicher Zusammenhang besteht.
 3 Die Einheit der Form ist gewahrt, wenn die Initiative ausschliesslich in der Form
 
 der allgemeinen Anregung oder des ausgearbeiteten Entwurfs gestellt ist.
-Art. 76131
+Art. 76136
 1 Beschliesst die Bundesversammlung einen Gegenentwurf, so werden den Stimm-
 
 berechtigten auf dem gleichen Stimmzettel drei Fragen vorgelegt. Jede stimmberechtigte Person kann uneingeschränkt erklären:
+
+131
+
+132
+133
+134
+135
+136
+
 a.
 
 ob sie die Volksinitiative dem geltenden Recht vorziehe;
@@ -1828,6 +1857,29 @@ c.
 
 welche der beiden Vorlagen in Kraft treten soll, falls Volk und Stände beide
 Vorlagen dem geltenden Recht vorziehen sollten.
+[AS 1962 773, 1966 1325, 1970 1253, 1972 241 1486, 1974 1051 Ziff. I, II 1, 1978 688
+Art. 88 Ziff. 2, 1979 114 Art. 66 679 1318, 1984 768, 1985 452, 1986 1712, 1987 600
+Art. 16 Ziff. 3, 1989 257 260, 1990 1530 1642, 1991 857 Anhang Ziff. I, 1992 641 2344,
+1994 360 2147, 1995 4840, 1996 1725 Anhang Ziff. I 2868, 1997 753 Ziff. II 760 Art. 1
+2022 Anhang Ziff. 4, 1998 646 Ziff. I, II, 1418 2847 Anhang Ziff. 8, 1999 468,
+2000 273 2093, 2001 114 Ziff. I 1, 2002 3371 Anhang Ziff. 1, 2003 2119. AS 2003 3543
+Anhang Ziff. I 3]. Heute: das Parlamentsgesetz vom 13. Dez. 2002 (SR 171.10).
+Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3193 3199; BBl 2001 6401).
+Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3193 3199; BBl 2001 6401).
+SR 101
+Fassung gemäss Ziff. I der V vom 8. Okt. 1999, in Kraft seit 1. März 2000
+(AS 2000 411 413; BBl 1999 7922).
+Aufgehoben durch Ziff. II des BG vom 7 Okt. 1988 (AS 1989 260; BBl 1987 III 377 388).
+Fassung gemäss Ziff. I der V vom 8. Okt. 1999, in Kraft seit 1. März 2000
+(AS 2000 411 413; BBl 1999 7922).
+
+27
+
+161.1
+
+Politische Rechte
 
 2 Das absolute Mehr wird für jede Frage getrennt ermittelt. Unbeantwortete Fragen
 
@@ -1837,37 +1889,14 @@ fallen ausser Betracht.
 entscheidet das Ergebnis der dritten Frage. In Kraft tritt die Vorlage, die bei dieser
 Frage mehr Volks- und mehr Standesstimmen erzielt.
 
-5a. Titel:132 Parteienregister
+5a. Titel:137 Parteienregister
 Art. 76a
 1 Eine politische Partei kann sich bei der Bundeskanzlei amtlich registrieren lassen,
 
 wenn sie:
 a.
 
-129
-130
-131
-
-132
-133
-
-die Rechtsform eines Vereins im Sinne der Artikel 60–79 des Zivilgesetzbuches133 aufweist; und
-Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3193 3199; BBl 2001 6401).
-Fassung gemäss Ziff. I der V vom 8. Okt. 1999, in Kraft seit 1. März 2000
-(AS 2000 411 413; BBl 1999 7922).
-Aufgehoben durch Ziff. II des BG vom 7 Okt. 1988 (AS 1989 260; BBl 1987 III 377 388).
-Fassung gemäss Ziff. I der V vom 8. Okt. 1999, in Kraft seit 1. März 2000
-(AS 2000 411 413; BBl 1999 7922).
-Eingefügt durch Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3193 3199; BBl 2001 6401).
-SR 210
-
-27
-
-161.1
-
-Politische Rechte
+die Rechtsform eines Vereins im Sinne der Artikel 60–79 des Zivilgesetzbuches138 aufweist; und
 
 b.
 
@@ -1900,9 +1929,25 @@ Beschwerden
 
 1 Bei der Kantonsregierung kann Beschwerde geführt werden:
 
-a.134 wegen Verletzung des Stimmrechts nach den Artikeln 2–4, Artikel 5
+a.139 wegen Verletzung des Stimmrechts nach den Artikeln 2–4, Artikel 5
 Absätze 3 und 6 sowie den Artikeln 62 und 63 (Stimmrechtsbeschwerde);
-b.135 wegen Unregelmässigkeiten bei Abstimmungen (Abstimmungsbeschwerde);
+b.140 wegen Unregelmässigkeiten bei Abstimmungen (Abstimmungsbeschwerde);
+137
+
+Eingefügt durch Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3193 3199; BBl 2001 6401).
+138 SR 210
+139 Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
+(AS 1994 2414 2422; BBl 1993 III 445).
+140 Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
+(AS 1994 2414 2422; BBl 1993 III 445).
+
+28
+
+161.1
+
+Bundesgesetz
+
 c.
 
 wegen Unregelmässigkeiten bei der Vorbereitung und Durchführung der
@@ -1910,7 +1955,7 @@ Nationalratswahlen (Wahlbeschwerde).
 
 2 Die Beschwerde ist innert drei Tagen seit der Entdeckung des Beschwerdegrundes,
 
-spätestens jedoch am dritten Tag nach Veröffentlichung der Ergebnisse im kantonalen Amtsblatt eingeschrieben einzureichen.136
+spätestens jedoch am dritten Tag nach Veröffentlichung der Ergebnisse im kantonalen Amtsblatt eingeschrieben einzureichen.141
 Art. 78
 
 Beschwerdeschrift
@@ -1920,23 +1965,7 @@ Beschwerdeschrift
 Beschwerdeschriften müssen zur Begründung eine kurze Darstellung des
 Sachverhalts enthalten.
 
-2 ...137
-
-134
-
-Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
-(AS 1994 2414 2422; BBl 1993 III 445).
-135 Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
-(AS 1994 2414 2422; BBl 1993 III 445).
-136 Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3193 3199; BBl 2001 6401).
-137 Aufgehoben durch Ziff. I des BG vom 18. März 1994 (AS 1994 2414; BBl 1993 III 445).
-
-28
-
-161.1
-
-Bundesgesetz
+2 ...142
 
 Art. 79
 
@@ -1952,35 +1981,35 @@ notwendigen Verfügungen zur Behebung der Mängel.
 2bis Die Kantonsregierung weist Abstimmungs- oder Wahlbeschwerden ohne nähere
 Prüfung ab, wenn die gerügten Unregelmässigkeiten weder nach ihrer Art noch nach
 ihrem Umfang dazu geeignet waren, das Hauptresultat der Abstimmung oder Wahl
-wesentlich zu beeinflussen.138
+wesentlich zu beeinflussen.143
 3 Die Kantonsregierung eröffnet ihre Beschwerdeentscheide und andere Verfügun-
 
-gen nach den Artikeln 34–38 und 61 Absatz 2 des Verwaltungsverfahrensgesetzes
-vom 20. Dezember 1968139 und teilt sie auch der Bundeskanzlei mit.140
-Art. 80141
+gen nach den Artikeln 34–38 und 61 Absatz 2 des Verwaltungsverfahrensgesetzes144
+und teilt sie auch der Bundeskanzlei mit.145
+Art. 80146
 
 Beschwerde an das Bundesgericht
 
 1 Gegen Beschwerdeentscheide der Kantonsregierung (Art. 77) kann nach Massgabe
 
-des Bundesgerichtsgesetzes vom 17. Juni 2005142 beim Bundesgericht Beschwerde
+des Bundesgerichtsgesetzes vom 17. Juni 2005147 beim Bundesgericht Beschwerde
 geführt werden.
 2 Die Beschwerde an das Bundesgericht ist ferner zulässig gegen Verfügungen der
 
-Bundeskanzlei über das Zustandekommen einer Volksinitiative oder eines Referendums.
-3 Den Mitgliedern des Initiativkomitees steht die Beschwerde auch gegen Verfügun-
-
-gen der Bundeskanzlei über die formelle Gültigkeit der Unterschriftenliste (Art. 69
-Abs. 1) und betreffend den Titel der Initiative (Art. 69 Abs. 2) zu.
-Art. 81–82143
-
-138
-139
-140
+Bundeskanzlei über die Verweigerung des Eintrags in das Parteienregister oder über
+das Nicht-Zustandekommen einer Volksinitiative oder eines Referendums. Gegen
+einen blossen Hinweis im Bundesblatt über das deutliche Verfehlen des Quorums bei
 141
 142
 143
+144
+145
+146
+147
 
+Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3193 3199; BBl 2001 6401).
+Aufgehoben durch Ziff. I des BG vom 18. März 1994 (AS 1994 2414; BBl 1993 III 445).
 Eingefügt durch Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
 (AS 1994 2414 2422; BBl 1993 III 445).
 SR 172.021
@@ -1989,14 +2018,20 @@ Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
 Fassung gemäss Anhang Ziff. 2 des Bundesgerichtsgesetzes vom 17. Juni 2005,
 in Kraft seit 1. Jan. 2007 (SR 173.110).
 SR 173.110
-Aufgehoben durch Anhang Ziff. 2 des Bundesgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (SR 173.110).
 
 29
 
 161.1
 
 Politische Rechte
+
+eidgenössischen Volksbegehren (Art. 66 Abs. 1 und Art. 72 Abs. 1) steht keine
+Beschwerde offen.148
+3 Den Mitgliedern des Initiativkomitees steht die Beschwerde auch gegen Verfügun-
+
+gen der Bundeskanzlei über die formelle Gültigkeit der Unterschriftenliste (Art. 69
+Abs. 1) und betreffend den Titel der Initiative (Art. 69 Abs. 2) zu.
+Art. 81–82149
 
 7. Titel: Gemeinsame Bestimmungen
 Art. 83
@@ -2005,7 +2040,7 @@ Kantonales Recht
 
 Soweit dieses Gesetz und die Ausführungserlasse des Bundes keine Bestimmungen
 enthalten, gilt kantonales Recht. Vorbehalten bleibt das Bundesrechtspflegegesetz
-vom 16. Dezember 1943144.
+vom 16. Dezember 1943150.
 Art. 84
 
 Verwendung technischer Hilfsmittel
@@ -2013,34 +2048,26 @@ Verwendung technischer Hilfsmittel
 1 Der Bundesrat kann die Kantonsregierungen ermächtigen, für die Ermittlung der
 
 Wahl- und Abstimmungsergebnisse mit technischen Mitteln von diesem Gesetz
-abweichende Bestimmungen zu erlassen.145
+abweichende Bestimmungen zu erlassen.151
 2 Wahl- und Abstimmungsverfahren mit technischen Mitteln bedürfen der Genehmi-
 
-gung des Bundesrates.146
-Art. 85147
-Art. 86148
+gung des Bundesrates.152
 
-Unentgeltlichkeit der Amtshandlungen
-
-1 Für Amtshandlungen aufgrund dieses Gesetzes dürfen keine Kosten erhoben wer-
-
-den. Bei trölerischen oder gegen den guten Glauben verstossenden Beschwerden
-können die Kosten dem Beschwerdeführer überbunden werden.
-2 Im
-
-Verfahren vor dem Bundesgericht richtet sich die Kostenpflicht nach dem
-Bundesgerichtsgesetz vom 17. Juni 2005149.
-
-144
-
-145
-146
-147
 148
+
 149
+150
+
+151
+152
 
 30
 
+Fassung gemäss Ziff. I 1 des BG vom 23. März 2007 betreffend die Änderung der
+Bundesgesetzgebung über die politischen Rechte, in Kraft seit 1. Jan. 2008
+(AS 2007 4635 4637; BBl 2006 5261).
+Aufgehoben durch Anhang Ziff. 2 des Bundesgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (SR 173.110).
 [BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b
 767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450,
 1979 42, 1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang
@@ -2059,15 +2086,24 @@ Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
 (AS 1994 2414 2422; BBl 1993 III 445).
 Eingefügt durch Ziff. I des BG vom 18. März 1994, in Kraft seit 15. Nov. 1994
 (AS 1994 2414 2422; BBl 1993 III 445).
-Aufgehoben durch Anhang Ziff. 2 des Bundesgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (SR 173.110).
-Fassung gemäss Anhang Ziff. 2 des Bundesgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.110).
-SR 173.110
 
 161.1
 
 Bundesgesetz
+
+Art. 85153
+Art. 86154
+
+Unentgeltlichkeit der Amtshandlungen
+
+1 Für Amtshandlungen aufgrund dieses Gesetzes dürfen keine Kosten erhoben wer-
+
+den. Bei trölerischen oder gegen den guten Glauben verstossenden Beschwerden
+können die Kosten dem Beschwerdeführer überbunden werden.
+2 Im
+
+Verfahren vor dem Bundesgericht richtet sich die Kostenpflicht nach dem
+Bundesgerichtsgesetz vom 17. Juni 2005155.
 
 Art. 87
 
@@ -2089,13 +2125,39 @@ Art. 88
 
 Änderung von Bundesgesetzen
 
-1. Das Strafgesetzbuch150 wird wie folgt geändert:
+1. Das Strafgesetzbuch156 wird wie folgt geändert:
 Art. 282bis
 ...
-2. Das Geschäftsverkehrsgesetz vom 23. März 1962151 wird wie folgt geändert:
-Im Abschnitt III/3 wird der Ausdruck «Volksbegehren» durch «Volksinitiative», der
-Ausdruck «Begehren» durch «Initiative» ersetzt.
+2. Das Geschäftsverkehrsgesetz vom 23. März 1962157 wird wie folgt geändert:
+Im Abschnitt III/3 wird der Ausdruck «Volksbegehren» durch «Volksinitiative»,
+der Ausdruck «Begehren» durch «Initiative» ersetzt.
 Art. 22
+153
+154
+155
+156
+157
+
+Aufgehoben durch Anhang Ziff. 2 des Bundesgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (SR 173.110).
+Fassung gemäss Anhang Ziff. 2 des Bundesgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.110).
+SR 173.110
+SR 311.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+[AS 1962 773, 1966 1325, 1970 1253, 1972 241 1486, 1974 1051 Ziff. I, II 1, 1978 688
+Art. 88 Ziff. 2, 1979 114 Art. 66 679 1318, 1984 768, 1985 452, 1986 1712, 1987 600
+Art. 16 Ziff. 3, 1989 257 260, 1990 1530 1642, 1991 857 Anhang Ziff. I, 1992 641 2344,
+1994 360 2147, 1995 4840, 1996 1725 Anhang Ziff. I 2868, 1997 753 Ziff. II 760
+Art. 1 2022 Anhang Ziff. 4, 1998 646 Ziff. I, II, 1418 2847 Anhang Ziff. 8, 1999 468,
+2000 273 2093, 2001 114 Ziff. I 1, 2002 3371 Anhang Ziff. 1, 2003 2119. AS 2003 3543
+Anhang Ziff. I 3].
+
+31
+
+161.1
+
+Politische Rechte
+
 Aufgehoben
 Art. 23
 ...
@@ -2105,25 +2167,6 @@ Art. 27 Abs. 1
 ...
 Art. 28 Abs. 1
 ...
-
-150
-151
-
-SR 311.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-[AS 1962 773, 1966 1325, 1970 1253, 1972 241 1486, 1974 1051 Ziff. I, II 1,
-1978 688 Art. 88 Ziff. 2, 1979 114 Art. 66 679 1318, 1984 768, 1985 452, 1986 1712,
-1987 600 Art. 16 Ziff. 3, 1989 257 260, 1990 1530 1642, 1991 857 Anhang Ziff. I,
-1992 641 2344, 1994 360 2147, 1995 4840, 1996 1725 Anhang Ziff. I 2868,
-1997 753 Ziff. II 760 Art. 1 2022 Anhang Ziff. 4, 1998 646 Ziff. I, II, 1418 2847 Anhang
-Ziff. 8, 1999 468, 2000 273 2093, 2001 114 Ziff. I 1, 2002 3371 Anhang Ziff. 1,
-2003 2119. AS 2003 3543 Anhang Ziff. I 3].
-
-31
-
-161.1
-
-Politische Rechte
-
 Art. 29 Abs. 2 und 3
 Aufgehoben
 Art. 29 Abs. 4
@@ -2132,45 +2175,34 @@ Art. 30
 ...
 Art. 67 Abs. 2 und 3
 ...
-3. Das Bundesrechtspflegegesetz vom 16. Dezember 1943152 wird wie folgt geändert:
+3. Das Bundesrechtspflegegesetz vom 16. Dezember 1943158 wird wie folgt
+geändert:
 Art. 100 Bst. p
 ...
 Art. 106 Abs. 1
 ...
-4. Das Bundesgesetz vom 15. Juni 1934153 über die Bundesstrafrechtspflege
-wird wie folgt geändert:
+4. Das Bundesgesetz vom 15. Juni 1934159 über die Bundesstrafrechtspflege wird wie
+folgt geändert:
 Art. 4 Abs. 1, 5 und 6
 ...
 Art. 5
 Aufgehoben
 
-152
-
-[BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b
-767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 1450, 1979 42, 1980 31
-Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang Ziff. 13, 1983 1886
-Art. 36 Ziff. 1, 1986 926 Art. 59 Ziff. 1, 1987 226 Ziff. II 1 1665 Ziff. II, 1988 1776
-Anhang Ziff. II 1, 1989 504 Art. 33 Bst. a, 1990 938 Ziff. III Abs. 5, 1992 288, 1993 274
-Art. 75 Ziff. 1 1945 Anhang Ziff. 1, 1995 1227 Anhang Ziff. 3 4093 Anhang Ziff. 4,
-1996 508 Art. 36 750 Art. 17 1445 Anhang Ziff. 2 1498 Anhang Ziff. 2, 1997 1155
-Anhang Ziff. 6 2465 Anhang Ziff. 5, 1998 2847 Anhang Ziff. 3 3033 Anhang Ziff. 2,
-1999 1118 Anhang Ziff. 1 3071 Ziff. I 2, 2000 273 Anhang Ziff. 6 416 Ziff. I 2 505
-Ziff. I 1 2355 Anhang Ziff. 1 2719, 2001 114 Ziff. I 4 894 Art. 40 Ziff. 3 1029 Art. 11
-Abs. 2, 2002 863 Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang Ziff. 1,
-2003 2133 Anhang Ziff. 7 3543 Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1,
-2004 1985 Anhang Ziff. II 1 4719 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7.
-AS 2006 1205 Art. 131 Abs. 1]
-153 SR 312.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+158
+159
 
 32
+
+SR 173.110. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+SR 312.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
 161.1
 
 Bundesgesetz
 
-5. Das Bundesgesetz vom 12. März 1948154 über die Rechtskraft der Bereinigten
-Sammlung der Bundesgesetze und Verordnungen für die Jahre 1848–1947 und über
-die neue Reihe der Sammlung wird wie folgt geändert:
+5. Das Bundesgesetz vom 12. März 1948160 über die Rechtskraft der Bereinigten
+Sammlung der Bundesgesetze und Verordnungen für die Jahre 1848–1947 und
+über die neue Reihe der Sammlung wird wie folgt geändert:
 Art. 4 Bst. a
 ...
 Art. 89
@@ -2180,28 +2212,28 @@ Aufhebung von Bundesgesetzen
 Es werden aufgehoben:
 a.
 
-das Bundesgesetz vom 19. Juli 1872155 betreffend die eidgenössischen Wahlen und Abstimmungen;
+das Bundesgesetz vom 19. Juli 1872161 betreffend die eidgenössischen Wahlen und Abstimmungen;
 
 b.
 
-das Bundesgesetz vom 17. Juni 1874156 betreffend Volksabstimmung über
+das Bundesgesetz vom 17. Juni 1874162 betreffend Volksabstimmung über
 Bundesgesetze und Bundesbeschlüsse;
 
 c.
 
-das Bundesgesetz vom 23. März 1962157 über das Verfahren bei Volksbegehren auf Revision der Bundesverfassung (Initiativengesetz);
+das Bundesgesetz vom 23. März 1962163 über das Verfahren bei Volksbegehren auf Revision der Bundesverfassung (Initiativengesetz);
 
 d.
 
-das Bundesgesetz vom 25. Juni 1965158 über die Einführung von Erleichterungen der Stimmabgabe an eidgenössischen Wahlen und Abstimmungen;
+das Bundesgesetz vom 25. Juni 1965164 über die Einführung von Erleichterungen der Stimmabgabe an eidgenössischen Wahlen und Abstimmungen;
 
 e.
 
-das Bundesgesetz vom 8. März 1963159 über die Verteilung der Abgeordneten des Nationalrates unter die Kantone;
+das Bundesgesetz vom 8. März 1963165 über die Verteilung der Abgeordneten des Nationalrates unter die Kantone;
 
 f.
 
-das Bundesgesetz vom 14. Februar 1919160 betreffend die Wahl des Nationalrates.
+das Bundesgesetz vom 14. Februar 1919166 betreffend die Wahl des Nationalrates.
 
 2. Kapitel: Übergangsrecht, Vollzug und Inkrafttreten
 Art. 90
@@ -2219,13 +2251,13 @@ listen entgegengenommen, welche den Bestimmungen dieses Gesetzes entsprechen.
 3 Die am 31. Mai 1935 von der Sozialdemokratischen Partei der Schweiz einge-
 
 reichte Volksinitiative betreffend die Gewährleistung der Pressefreiheit wird im Einverständnis mit den Urhebern abgeschrieben.
-154
-155
-156
-157
-158
-159
 160
+161
+162
+163
+164
+165
+166
 
 [AS 1949 1523 1650, 1967 17 Art. 4 Abs. 2, 1979 114 Art. 72 Bst. 1. AS 1987 600
 Art. 16 Ziff. 1]
@@ -2244,7 +2276,7 @@ Politische Rechte
 
 4 Für die Gesamterneuerung des Nationalrates 1979 legt der Bundesrat die Sitzver-
 
-teilung nach Gründung des Kantons Jura fest (Abweichung von Art. 16 Abs. 2).161
+teilung nach Gründung des Kantons Jura fest (Abweichung von Art. 16 Abs. 2).167
 Art. 91
 
 Vollzug
@@ -2253,7 +2285,7 @@ Vollzug
 2 Die
 
 kantonalen Ausführungsbestimmungen bedürfen zu ihrer Gültigkeit der
-Genehmigung des Bundes162. Sie sind, nach Annahme dieses Gesetzes durch die
+Genehmigung des Bundes168. Sie sind, nach Annahme dieses Gesetzes durch die
 Bundesversammlung, innert 18 Monaten zu erlassen.
 Art. 92
 
@@ -2262,14 +2294,14 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Juli 1978163
+Datum des Inkrafttretens: 1. Juli 1978169
 
-161
+167
 
 Eingefügt durch Ziff. III des BG vom 9. März 1978, in Kraft seit 1. Jan. 1979
 (AS 1978 1694 1695; BBl 1977 III 819).
-162 Ausdruck gemäss Ziff. III des BG vom 15. Dez. 1989 über die Genehmigung kantonaler
+168 Ausdruck gemäss Ziff. III des BG vom 15. Dez. 1989 über die Genehmigung kantonaler
 Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362 369; BBl 1988 II 1333).
-163 BRB vom 24. Mai 1978 (AS 1978 711)
+169 BRB vom 24. Mai 1978 (AS 1978 711)
 
 34
