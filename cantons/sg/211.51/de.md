@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "211.51"
 title: "Stipendienverordnung"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/74468/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/74469/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14748"
 format: "pdf"
 ---
@@ -358,26 +358,25 @@ Art. 39.
 1
 Studiendarlehen werden in Halbjahresraten ausbezahlt.
 Zinsen und Rückzahlung
-Art. 40.
+Art. 40.16
 1
-Die Finanzverwaltung stellt für Zinsen und Rückzahlung der
+Das Amt für Finanzdienstleistungen stellt für Zinsen und Rückzahlung der
 Studiendarlehen vor dem Zahlungstermin Rechnung.
 2
 Werden Zinsen oder Rückzahlungen von Studiendarlehen nicht rechtzeitig
-geleistet, mahnt die Finanzverwaltung die pflichtige Person unter Ansetzung
 
-einer Verzugsfrist von 30 Tagen. Nach Ablauf der Verzugsfrist wird ein
-Verzugszins erhoben. Überdies sind die Barauslagen zu erstatten, die dem
-Kanton aus dem Inkasso erwachsen.
+geleistet, mahnt das Amt für Finanzdienstleistungen die pflichtige Person
+unter Ansetzung einer Verzugsfrist von 30 Tagen. Nach Ablauf der
+Verzugsfrist wird ein Verzugszins erhoben. Überdies sind die Barauslagen zu
+erstatten, die dem Kanton aus dem Inkasso erwachsen.
 
 IV. Schlussbestimmungen
 Aufhebung bisherigen Rechts
 Art. 41.
-1
-Aufgehoben werden:
-a) Vollzugsverordnung zum Stipendiengesetz vom 22. September 196916;
+1 Aufgehoben werden:
+a) Vollzugsverordnung zum Stipendiengesetz vom 22. September 196917;
 b) Regierungsbeschluss über die Bemessung der Stipendien und
-Studiendarlehen vom 3. Dezember 197417.
+Studiendarlehen vom 3. Dezember 197418.
 Übergangsrecht
 Art. 42.
 1 Wer nach neuem Recht schlechter gestellt wird als nach bisherigem Recht,
@@ -402,31 +401,32 @@ Fr.
 Elternbeitrag
 Fr.
 
-42 000.42 500.43 000.43 500.44 000.44 500.45 000.45 500.46 000.46 500.47 000.47 500.48 000.48 500.49 000.49 500.50 000.50 500.51 000.51 500.52 000.52 500.53 000.53 500.54 000.54 500.55 000.55 500.56 000.56 500.57 000.-
+42 000.42 500.43 000.43 500.44 000.44 500.45 000.45 500.46 000.46 500.47 000.47 500.48 000.48 500.49 000.49 500.50 000.50 500.51 000.51 500.52 000.52 500.53 000.53 500.54 000.54 500.55 000.55 500.56 000.56 500.-
 
-500.600.700.800.900.1 000.1 100.1 250.1 400.1 550.1 700.1 850.2 000.2 150.2 300.2 450.2 600.2 750.2 900.3 050.3 200.3 350.3 500.3 650.3 800.3 950.4 100.4 250.4 400.4 600.4 800.-
+500.600.700.800.900.1 000.1 100.1 250.1 400.1 550.1 700.1 850.2 000.2 150.2 300.2 450.2 600.2 750.2 900.3 050.3 200.3 350.3 500.3 650.3 800.3 950.4 100.4 250.4 400.4 600.-
 
-57 500.-
+57 000.-
 
-5 000.-
+4 800.-
 
-58 000.58 500.59 000.59 500.60 000.60 500.61 000.61 500.62 000.62 500.63 000.63 500.64 000.64 500.65 000.65 500.66 000.66 500.67 000.67 500.68 000.68 500.69 000.69 500.70 000.70 500.71 000.71 500.72 000.72 500.73 000.73 500.74 000.74 500.75 000.75 500.76 000.76 500.77 000.77 500.78 000.78 500.79 000.79 500.80 000.80 500.81 000.81 500.82 000.82 500.83 000.83 500.84 000.84 500.85 000.85 500.86 000.86 500.87 000.87 500.88 000.88 500.89 000.89 500.90 000.90 500.91 000.-
+57 500.58 000.58 500.59 000.59 500.60 000.60 500.61 000.61 500.62 000.62 500.63 000.63 500.64 000.64 500.65 000.65 500.66 000.66 500.67 000.67 500.68 000.68 500.69 000.69 500.70 000.70 500.71 000.71 500.72 000.72 500.73 000.73 500.74 000.74 500.75 000.75 500.76 000.76 500.77 000.77 500.78 000.78 500.79 000.79 500.80 000.80 500.81 000.81 500.82 000.82 500.83 000.83 500.84 000.84 500.85 000.85 500.86 000.86 500.87 000.87 500.88 000.88 500.89 000.89 500.90 000.90 500.-
 
-5 200.5 400.5 600.5 800.6 000.6 200.6 400.6 600.6 900.7 200.7 500.7 800.8 100.8 400.8 700.9 000.9 300.9 600.9 900.10 200.10 500.10 800.11 100.11 400.11 700.12 000.12 300.12 600.12 900.13 200.13 500.13 800.14 100.14 400.14 700.15 000.15 300.15 600.15 900.16 200.16 500.16 800.17 100.17 400.17 700.18 000.18 300.18 600.18 900.19 200.19 500.19 800.20 100.20 400.20 700.21 000.21 300.21 600.21 900.22 200.22 500.22 800.23 100.23 400.23 700.24 000.24 300.-
+5 000.5 200.5 400.5 600.5 800.6 000.6 200.6 400.6 600.6 900.7 200.7 500.7 800.8 100.8 400.8 700.9 000.9 300.9 600.9 900.10 200.10 500.10 800.11 100.11 400.11 700.12 000.12 300.12 600.12 900.13 200.13 500.13 800.14 100.14 400.14 700.15 000.15 300.15 600.15 900.16 200.16 500.16 800.17 100.17 400.17 700.18 000.18 300.18 600.18 900.19 200.19 500.19 800.20 100.20 400.20 700.21 000.21 300.21 600.21 900.22 200.22 500.22 800.23 100.23 400.23 700.24 000.-
 
-91 500.92 000.-
+91 000.91 500.-
 
-24 600.24 900.-
+24 300.24 600.-
 
-92 500.93 000.93 500.94 000.94 500.95 000.95 500.96 000.96 500.97 000.97 500.98 000.98 500.99 000.99 500.100 000.-
+92 000.92 500.93 000.93 500.94 000.94 500.95 000.95 500.96 000.96 500.97 000.97 500.98 000.98 500.99 000.99 500.100 000.-
 
-25 200.25 500.25 800.26 100.26 400.26 700.27 000.27 300.27 600.27 900.28 200.28 500.28 800.29 100.29 400.29 700.-
+24 900.25 200.25 500.25 800.26 100.26 400.26 700.27 000.27 300.27 600.27 900.28 200.28 500.28 800.29 100.29 400.29 700.-
 
 Bei einem Reineinkommen von über Fr. 100 000.- erhöht sich der
 Elternbeitrag je zusätzlich Fr. 500.- Reineinkommen um Fr. 300.-.
 
 1 In Vollzug ab 1. August 2003. Geändert durch Nachtrag vom 9. Januar
-2007, nGS 42-63.
+2007, nGS 42-63; Abschnitt II Ziff. 5 des VI. Nachtrags zum GeschR vom
+30. Oktober 2007, nGS 42-101 (sGS 141.3).
 2 sGS 211.5.
 3 Art. 4 StipG, sGS 211.5.
 4 SR 412.10.
@@ -449,5 +449,6 @@ Bern.
 13 Art. 2 Abs. 1 zweiter Satz StipG, sGS 211.5.
 14 Art. 9 StipG, sGS 211.5.
 15 Fassung gemäss Nachtrag.
-16 nGS 26-81 (sGS 211.51).
-17 nGS 28-54 (sGS 211.53).
+16 Geändert durch VI. Nachtrag zum GeschR.
+17 nGS 26-81 (sGS 211.51).
+18 nGS 28-54 (sGS 211.53).
