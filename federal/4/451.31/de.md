@@ -4,8 +4,8 @@ sr: "451.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2080_2080_2080"
 title: "Verordnung vom 28. Oktober 1992 über den Schutz der Auengebiete von nationaler Bedeutung (Auenverordnung)"
 lang: "de"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2080_2080_2080/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2080_2080_2080-20070701-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2080_2080_2080/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2080_2080_2080-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von nationaler Bedeutung
 451.31
 
 (Auenverordnung)
-vom 28. Oktober 1992 (Stand am 1. Juli 2007)
+vom 28. Oktober 1992 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 18a Absätze 1 und 3 des Bundesgesetzes vom 1. Juli 19661
@@ -198,18 +198,20 @@ Leistungen des Bundes
 dieser Verordnung.
 2 Die Abgeltungen des Bundes für die Massnahmen nach den Artikeln 3, 5 und 8
 
-dieser Verordnung richten sich nach den Artikeln 17 und 19 der Verordnung vom
-16. Januar 19918 über den Natur- und Heimatschutz.
-
+dieser Verordnung richten sich nach den Artikeln 18 und 19 der Verordnung vom
+16. Januar 19918 über den Natur- und Heimatschutz.9
 6
 7
 8
+9
 
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 Fassung gemäss Ziff. I der V vom 29. Okt. 2003, in Kraft seit 1. Dez. 2003
 (AS 2003 4131).
 SR 451.1
+Fassung gemäss Ziff. I 5 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
+1. Jan. 2008 (AS 2007 5823).
 
 3
 
@@ -228,7 +230,7 @@ Diese Verordnung tritt am 15. November 1992 in Kraft.
 
 Auenverordnung
 
-Anhang 19
+Anhang 110
 (Art. 1)
 
 Liste der Auengebiete von nationaler Bedeutung
@@ -248,9 +250,9 @@ Kanton Zürich
 344 Dättlikon–Freienstein
 345 Oberglatt
 
-Andelfingen, Flaach, Kleinandelfingen, Marthalen10
-Obfelden, Ottenbach11
-Obfelden12
+Andelfingen, Flaach, Kleinandelfingen, Marthalen11
+Obfelden, Ottenbach12
+Obfelden13
 Eglisau, Freienstein-Teufen,
 Rorbas
 Dättlikon, Embrach,
@@ -279,11 +281,11 @@ der Zihl
 53 Niederried–Oltigenmatt
 55 Senseauen
 
-9
 10
 11
 12
 13
+14
 
 Burgdorf, Hasle bei Burgdorf, Heimiswil, Rüegsau
 Utzenstorf
@@ -300,7 +302,7 @@ Golaten, Mühleberg,
 Niederried bei Kallnach,
 Radelfingen, Wileroltigen
 Albligen, Guggisberg, Köniz,
-Neuenegg, Wahlern13
+Neuenegg, Wahlern14
 
 1992
 
@@ -391,9 +393,9 @@ Bim Stei–Oybedly
 324 Lochweid
 325 Gastere bei Selden
 326 Tschingel
-14
 15
 16
+17
 
 6
 
@@ -405,13 +407,13 @@ Grindelwald
 Brienz
 Meiringen
 Innertkirchen
-Gampelen, Ins14
-Arch, Leuzigen15
+Gampelen, Ins15
+Arch, Leuzigen16
 Erlach, Twann
 Hagneck, Lüscherz,
 Täuffelen
 Lauenen
-Guggisberg16
+Guggisberg17
 Guggisberg, Rüschegg
 Eggiwil, Schangnau
 Habkern, Oberried am
@@ -499,7 +501,7 @@ Guttannen
 Schattenhalb
 Guttannen
 Adelboden
-Kandersteg17
+Kandersteg18
 Reichenbach im Kandertal
 
 2003
@@ -528,7 +530,7 @@ Silenen
 Hospental, Realp
 Isenthal
 Spiringen, Unterschächen
-Attinghausen18
+Attinghausen19
 Wassen
 Gurtnellen
 Silenen
@@ -594,8 +596,8 @@ Kanton Uri
 1228 Kartigelfirn
 1229 Wallenburfirn
 
-17
 18
+19
 
 2003
 2003
@@ -626,7 +628,7 @@ Kanton Schwyz
 225 Aahorn
 
 Muotathal
-Einsiedeln, Rothenthurm19
+Einsiedeln, Rothenthurm20
 Lachen
 
 1992
@@ -637,7 +639,7 @@ Alpnach
 Alpnach
 Giswil
 Giswil, Sarnen
-Engelberg20
+Engelberg21
 
 1992
 1992
@@ -653,18 +655,18 @@ Linthal
 1992
 2001
 
-Hünenberg21
+Hünenberg22
 Cham
-Oberägeri22
+Oberägeri23
 
 1992
 1992
 1992
 
-Villeneuve23
+Villeneuve24
 Alterswil, Heitenried,
 Plaffeien, St. Antoni,
-Ueberstorf, Zumholz24
+Ueberstorf, Zumholz25
 Hauterive, Marly
 Giffers, Marly,
 Pierrafortscha, Plasselb,
@@ -706,12 +708,12 @@ Kanton Freiburg
 60 Bois du Dévin
 61 Ärgera: Plasselb–Marly
 
-19
 20
 21
 22
 23
 24
+25
 
 8
 
@@ -751,17 +753,17 @@ Grandvillard, Gruyères
 Grandvillard, Haut-Intyamon,
 Villars-sous-Mont
 203 Les Grèves d’Yvonand–
-Cheyres25
+Cheyres26
 Cheyres
 204 Les Grèves de Cheyres–Font Châbles, Cheyres, Font
 205 Les Grèves d’EstavayerAutavaux, Estavayer-le-Lac,
 le-Lac–Chevroux
-Forel26
+Forel27
 206 Les Grèves de Chevroux–
-Gletterens, Portalban27
+Gletterens, Portalban28
 Portalban
 207 Les Grèves de Portalban–
-Delley28
+Delley29
 Cudrefin
 217 La Neirigue et la Glâne
 Autigny, Le Glèbe,
@@ -774,7 +776,7 @@ Charmey
 313 Muscherensense
 Plaffeien
 314 Kalte Sense
-Plaffeien29
+Plaffeien30
 
 Aufnahme
 
@@ -817,7 +819,7 @@ Kanton Solothurn
 221 Aare bei Altreu
 
 Luterbach, Zuchwil
-Bettlach, Selzach30
+Bettlach, Selzach31
 
 1992
 1992
@@ -825,12 +827,12 @@ Bettlach, Selzach30
 Kanton Basel-Stadt
 Keine Objekte
 
-25
 26
 27
 28
 29
 30
+31
 
 Das Objekt liegt in den Gemeinden Cheyres FR/, Yvonand VD.
 Das Objekt liegt in den Gemeinden Autavaux, Estavayer-le-Lac, Forel FR/Chevroux VD.
@@ -867,13 +869,13 @@ Kanton Schaffhausen
 342 Bibermüli
 
 Schleitheim
-Buchberg, Rüdlingen31
+Buchberg, Rüdlingen32
 Hemishofen, Ramsen
 
 Kanton Appenzell-Ausserrhoden
 371 Ampferenboden
 
-Urnäsch32
+Urnäsch33
 
 2003
 
@@ -893,7 +895,7 @@ Lütisburg
 374 Rheinau/Cholau
 376 Sarelli–Rosenbergli
 
-Niederbüren33
+Niederbüren34
 Flawil, Oberbüren,
 Oberuzwil
 Niederhelfenschwil,
@@ -904,7 +906,7 @@ Lütisburg, Mogelsberg
 Thal
 Goldach, Mörschwil,
 St. Gallen, Untereggen
-Krummenau34
+Krummenau35
 Flums
 Sevelen, Wartau
 Bad Ragaz
@@ -929,10 +931,10 @@ Kanton Graubünden
 28 Cumparduns
 29 Cauma
 30 Plaun da Foppas
-31
 32
 33
 34
+35
 
 10
 
@@ -984,7 +986,7 @@ Tujetsch
 Breil/Brigels, Rueun,
 Waltensburg/Vuorz
 157 Isola
-San Vittore35
+San Vittore36
 158 Ai Fornas
 Roveredo, San Vittore
 160 Pascoletto
@@ -1054,7 +1056,7 @@ Stampa
 Samedan
 1238 Vadret da Morteratsch
 Pontresina
-35
+36
 
 Aufnahme
 
@@ -1220,12 +1222,12 @@ Unterlunkhofen
 92 Still Rüss–Rickenbach
 Aristau, Jonen, Merenschwand, Oberlunkhofen,
 Rottenschwil,
-Unterlunkhofen36
+Unterlunkhofen37
 95 Ober Schachen–Rüssspitz
-Merenschwand, Mühlau37
+Merenschwand, Mühlau38
 
-36
 37
+38
 
 12
 
@@ -1291,7 +1293,7 @@ Warth-Weiningen
 Felben-Wellhausen,
 Hüttlingen, Pfyn
 Bischofszell
-Bischofszell38
+Bischofszell39
 
 1992 2003
 1992 2003/07
@@ -1308,7 +1310,7 @@ Ponto Valentino, Prugiasco,
 Torre
 Olivone
 Lumino
-Lumino39
+Lumino40
 Gudo, Sementina
 Cadenazzo, Cugnasco, Gudo,
 Locarno
@@ -1370,8 +1372,8 @@ Kanton Tessin
 172 Somprei–Lovalt
 227 Sonlèrt–Sabbione
 228 Foce della Maggia
-38
 39
+40
 
 2003
 
@@ -1455,7 +1457,7 @@ Bignasco
 2001
 
 Le Chenit
-Granges-près-Marnand40
+Granges-près-Marnand41
 Château-d’Oex
 
 1992
@@ -1482,7 +1484,7 @@ Bonvillars, Grandson,
 Onnens
 Grandson, Montagny-prèsYverdon, Yverdon-les-Bains
 Cheseaux-Noréaz, Yverdonles-Bains, Yvonand
-Yvonand41
+Yvonand42
 
 1992
 
@@ -1545,8 +1547,8 @@ Les Tuileries
 Yvonand
 203 Les Grèves d’Yvonand–
 Cheyres
-40
 41
+42
 
 14
 
@@ -1579,19 +1581,19 @@ Aufnahme
 
 Revision
 
-Chevroux42
-
-1992
-
-2001
-
 Chevroux43
 
 1992
 
 2001
 
-Chabrey, Cudrefin44
+Chevroux44
+
+1992
+
+2001
+
+Chabrey, Cudrefin45
 
 1992
 
@@ -1670,9 +1672,9 @@ Randa, Täsch
 Saas Fee
 1160 Abberggletscher
 St. Niklaus
-42
 43
 44
+45
 
 1992
 1992
@@ -1738,7 +1740,7 @@ Bagnes
 Hérémence
 Nendaz
 Oberwald
-Leukerbad45
+Leukerbad46
 
 2001
 2001
@@ -1750,7 +1752,7 @@ Leukerbad45
 1992
 2001
 
-Marin-Epagnier46
+Marin-Epagnier47
 
 1992
 
@@ -1787,8 +1789,8 @@ Kanton Jura
 145 La Lomenne
 399 Clairbief
 
-45
 46
+47
 
 16
 
@@ -1805,12 +1807,12 @@ Revision
 
 Auenverordnung
 
-Anhang 247
+Anhang 248
 (Art. 2)
 
 Umschreibung der Auengebiete von nationaler Bedeutung
 
-47
+48
 
 Der Text dieses Anhangs und seiner Änd. wird in der AS nicht veröffentlicht
 (siehe AS 2003 4131, 2007 2551). Nach Art. 2 Abs. 2 kann er jederzeit beim Bundesamt

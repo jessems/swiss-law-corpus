@@ -4,8 +4,8 @@ sr: "451.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2080_2080_2080"
 title: "Ordonnance du 28 octobre 1992 sur la protection des zones alluviales d'importance nationale (Ordonnance sur les zones alluviales)"
 lang: "fr"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2080_2080_2080/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2080_2080_2080-20070701-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2080_2080_2080/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2080_2080_2080-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’importance nationale
 451.31
 
 (Ordonnance sur les zones alluviales)
-du 28 octobre 1992 (Etat le 1er juillet 2007)
+du 28 octobre 1992 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 18a, al. 1 et 3, de la loi fédérale du 1er juillet 19661
@@ -216,10 +216,10 @@ Prestations de la Confédération
 Confédération conseille et soutient les cantons dans l’accomplissement des
 tâches prévues par la présente ordonnance.
 
-2 Les indemnités de la Confédération pour les mesures prévues aux art. 3, 5 et 8 de la
-présente ordonnance sont régies par les art. 17 et 19 de l’ordonnance du 16 janvier
-19918 sur la protection de la nature et du paysage.
+2 Les indemnités de la Confédération pour les mesures prévues aux art. 3, 5 et 8 de
 
+la présente ordonnance sont régies par les art. 18 et 19 de l’ordonnance du 16 janvier
+1991 sur la protection de la nature et du paysage8.9
 Art. 12
 
 Entrée en vigueur
@@ -227,16 +227,20 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 15 novembre 1992.
 
 8
+9
 
 4
 
 RS 451.1
+Nouvelle teneur selon le ch. I 5 de l’O du 7 nov. 2007 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
+depuis le 1er janv. 2008 (RO 2007 5823).
 
 451.31
 
 Zones alluviales
 
-Annexe 19
+Annexe 110
 (art. 1)
 
 Liste des zones alluviales d’importance nationale
@@ -256,9 +260,9 @@ Canton de Zurich
 
 Andelfingen, Flaach,
 Kleinandelfingen,
-Marthalen10
-Obfelden, Ottenbach11
-Obfelden12
+Marthalen11
+Obfelden, Ottenbach12
+Obfelden13
 Eglisau, Freienstein-Teufen,
 Rorbas
 Dättlikon, Embrach,
@@ -287,10 +291,10 @@ der Zihl
 53 Niederried–Oltigenmatt
 55 Senseauen
 
-9
 10
 11
 12
+13
 
 Burgdorf, Hasle bei Burgdorf, Heimiswil, Rüegsau
 Utzenstorf
@@ -307,7 +311,7 @@ Golaten, Mühleberg,
 Niederried bei Kallnach,
 Radelfingen, Wileroltigen
 Albligen, Guggisberg, Köniz,
-Neuenegg, Wahlern13
+Neuenegg, Wahlern14
 
 1992
 
@@ -394,10 +398,10 @@ Bim Stei–Oybedly
 322 Rezliberg
 323 Hornbrügg
 324 Lochweid
-13
 14
 15
 16
+17
 
 6
 
@@ -409,13 +413,13 @@ Grindelwald
 Brienz
 Meiringen
 Innertkirchen
-Gampelen, Anet14
-Arch, Leuzigen15
+Gampelen, Anet15
+Arch, Leuzigen16
 Erlach, Twann
 Hagneck, Lüscherz,
 Täuffelen
 Lauenen
-Guggisberg16
+Guggisberg17
 Guggisberg, Rüschegg
 Eggiwil, Schangnau
 Habkern, Oberried am
@@ -503,7 +507,7 @@ Guttannen
 Schattenhalb
 Guttannen
 Adelboden
-Kandersteg17
+Kandersteg18
 Reichenbach im Kandertal
 
 2003
@@ -535,7 +539,7 @@ Silenen
 Hospental, Realp
 Isenthal
 Spiringen, Unterschächen
-Attinghausen18
+Attinghausen19
 Wassen
 Gurtnellen
 Silenen
@@ -599,8 +603,8 @@ Canton d’Uri
 1228 Kartigelfirn
 1229 Wallenburfirn
 
-17
 18
+19
 
 2003
 2003
@@ -629,7 +633,7 @@ Canton de Schwyz
 225 Aahorn
 
 Muotathal
-Einsiedeln, Rothenthurm19
+Einsiedeln, Rothenthurm20
 Lachen
 
 1992
@@ -640,7 +644,7 @@ Alpnach
 Alpnach
 Giswil
 Giswil, Sarnen
-Engelberg20
+Engelberg21
 
 1992
 1992
@@ -656,18 +660,18 @@ Linthal
 1992
 2001
 
-Hünenberg21
+Hünenberg22
 Cham
-Oberägeri22
+Oberägeri23
 
 1992
 1992
 1992
 
-Villeneuve23
+Villeneuve24
 Alterswil, Heitenried,
 Planfayon, St. Antoni,
-Ueberstorf, Zumholz24
+Ueberstorf, Zumholz25
 Hauterive, Marly
 Giffers, Marly,
 Pierrafortscha, Plasselb,
@@ -709,12 +713,12 @@ Canton de Fribourg
 60 Bois du Dévin
 61 Ärgera: Plasselb–Marly
 
-19
 20
 21
 22
 23
 24
+25
 
 8
 
@@ -753,7 +757,7 @@ Enney, Estavannens,
 Grandvillard, Gruyères
 Grandvillard, Haut-Intyamon,
 Villars-sous-Mont
-Cheyres25
+Cheyres26
 
 1992
 
@@ -763,15 +767,15 @@ Cheyres25
 
 Châbles, Cheyres, Font
 Autavaux, Estavayer-le-Lac,
-Forel26
-Gletterens, Portalban27
+Forel27
+Gletterens, Portalban28
 
 1992
 1992
 
 2001
 
-Delley28
+Delley29
 
 1992
 
@@ -785,7 +789,7 @@ Bas-Vully, Galmiz,
 Muntelier
 Charmey
 Planfayon
-Planfayon29
+Planfayon30
 
 1992
 
@@ -796,7 +800,7 @@ Planfayon29
 2003
 
 Luterbach, Zuchwil
-Bettlach, Selzach30
+Bettlach, Selzach31
 
 1992
 1992
@@ -836,12 +840,12 @@ Canton de Soleure
 Canton de Bâle-Ville
 Aucun objet
 
-25
 26
 27
 28
 29
 30
+31
 
 L’objet est situé dans les communes de Cheyres FR/Yvonand VD.
 L’objet est situé dans les communes de Autavaux, Estavayer-le-Lac, Forel FR/
@@ -871,7 +875,7 @@ Canton de Schaffhouse
 342 Bibermüli
 
 Schleitheim
-Buchberg, Rüdlingen31
+Buchberg, Rüdlingen32
 Hemishofen, Ramsen
 
 1992
@@ -883,7 +887,7 @@ Hemishofen, Ramsen
 Canton d’Appenzell Rhodes-Extérieures
 371 Ampferenboden
 
-Urnäsch32
+Urnäsch33
 
 2003
 
@@ -903,7 +907,7 @@ Lütisburg
 374 Rheinau / Cholau
 376 Sarelli–Rosenbergli
 
-Niederbüren33
+Niederbüren34
 Flawil, Oberbüren,
 Oberuzwil
 Niederhelfenschwil,
@@ -914,7 +918,7 @@ Lütisburg, Mogelsberg
 Thal
 Goldach, Mörschwil,
 St. Gallen, Untereggen
-Krummenau34
+Krummenau35
 Flums
 Sevelen, Wartau
 Bad Ragaz
@@ -939,10 +943,10 @@ Canton des Grisons
 28 Cumparduns
 29 Cauma
 30 Plaun da Foppas
-31
 32
 33
 34
+35
 
 10
 
@@ -993,7 +997,7 @@ Disentis/Mustér
 Tujetsch
 Breil/Brigels, Rueun,
 Waltensburg/Vuorz
-San Vittore35
+San Vittore36
 Roveredo, San Vittore
 Grono, Leggia
 Lostallo
@@ -1068,7 +1072,7 @@ Seglias
 1231 Vadrec da Fedoz
 1235 Vadret da Roseg
 1238 Vadret da Morteratsch
-35
+36
 
 Inscription Révisions
 
@@ -1230,12 +1234,12 @@ Unterlunkhofen
 92 Still Rüss–Rickenbach
 Aristau, Jonen, Merenschwand, Oberlunkhofen,
 Rottenschwil,
-Unterlunkhofen36
+Unterlunkhofen37
 95 Ober Schachen–Rüssspitz
-Merenschwand, Mühlau37
+Merenschwand, Mühlau38
 
-36
 37
+38
 
 12
 
@@ -1298,7 +1302,7 @@ Frauenfeld, WarthWeiningen
 Felben-Wellhausen,
 Hüttlingen, Pfyn
 Bischofszell
-Bischofszell38
+Bischofszell39
 
 1992 2003
 1992 2003/07
@@ -1315,7 +1319,7 @@ Ponto Valentino, Prugiasco,
 Torre
 Olivone
 Lumino
-Lumino39
+Lumino40
 Gudo, Sementina
 Cadenazzo, Cugnasco, Gudo,
 Locarno
@@ -1377,8 +1381,8 @@ Canton du Tessin
 172 Somprei–Lovalt
 227 Sonlèrt–Sabbione
 228 Foce della Maggia
-38
 39
+40
 
 2003
 
@@ -1460,7 +1464,7 @@ Bignasco
 2001
 
 Le Chenit
-Granges-près-Marnand40
+Granges-près-Marnand41
 Château-d’Oex
 
 1992
@@ -1488,7 +1492,7 @@ Onnens
 Grandson, Montagny-prèsYverdon, Yverdon-les-Bains
 Cheseaux-Noréaz,
 Yverdon-les-Bains, Yvonand
-Yvonand41
+Yvonand42
 
 1992
 
@@ -1551,8 +1555,8 @@ Les Tuileries
 Yvonand
 203 Les Grèves d’Yvonand–
 Cheyres
-40
 41
+42
 
 14
 
@@ -1583,19 +1587,19 @@ Commune(s)
 
 Inscription Révisions
 
-Chevroux42
-
-1992
-
-2001
-
 Chevroux43
 
 1992
 
 2001
 
-Chabrey, Cudrefin44
+Chevroux44
+
+1992
+
+2001
+
+Chabrey, Cudrefin45
 
 1992
 
@@ -1700,9 +1704,9 @@ Canton du Valais
 1147 Triftgletscher VS
 1148 Hohlichtgletscher
 1154 Feegletscher N
-42
 43
 44
+45
 
 2003
 
@@ -1746,7 +1750,7 @@ Bagnes
 Hérémence
 Nendaz
 Oberwald
-Leukerbad45
+Leukerbad46
 
 2001
 2001
@@ -1759,7 +1763,7 @@ Leukerbad45
 1992
 2001
 
-Marin-Epagnier46
+Marin-Epagnier47
 
 1992
 
@@ -1796,8 +1800,8 @@ Canton du Jura
 145 La Lomenne
 399 Clairbief
 
-45
 46
+47
 
 16
 
@@ -1811,12 +1815,12 @@ L’objet est situé dans les communes de Gampelen, Anet BE/ Marin-Epagnier NE.
 Zones alluviales
 
 451.31
-Annexe 247
+Annexe 248
 (art. 2)
 
 Description des zones alluviales d’importance nationale
 
-47
+48
 
 Non publié au RO, le texte de cette annexe et de ses modifications ne figure pas dans le
 présent recueil (voir RO 2003 4131, 2007 2551). Conformément à l’art. 2, al. 2, il peut
