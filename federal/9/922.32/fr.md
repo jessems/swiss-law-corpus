@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/298_298_298"
 title: "Ordonnance du 21 janvier 1991 sur les réserves d'oiseaux d'eau et de migrateurs d'importance internationale et nationale (OROEM)"
 short: "OROEM"
 lang: "fr"
-version: "2004-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/298_298_298/20040301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-298_298_298-20040301-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/298_298_298/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-298_298_298-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’importance internationale et nationale
 922.32
 
 (OROEM)
-du 21 janvier 1991 (Etat le 9 mars 2004)
+du 21 janvier 1991 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 11 de la loi fédérale du 20 juin 19861 sur la chasse et la protection des
@@ -49,17 +49,21 @@ nationale et nationale les objets énumérés dans l’annexe 1.
 internationale et nationale (Inventaire) comprend pour chaque zone protégée:
 a.
 
-Une représentation cartographique du périmètre et une description de la
-zone;
+une représentation cartographique du périmètre et une description de la zone;
 
 b.
 
-Le but visé par la protection;
+le but visé par la protection;
 
 c.
 
-Des mesures particulières pour la protection des espèces ainsi que la durée de
+des mesures particulières pour la protection des espèces ainsi que la durée de
 validité de ces mesures;
+
+d.
+
+eventuellement un périmètre à l’extérieur de la zone protégée, dans lequel les
+dommages causés par la faune sauvage sont indemnisés.
 
 RO 1991 298
 1
@@ -72,12 +76,8 @@ RS 0.451.45
 1
 
 922.32
-d.
 
 Chasse
-
-Eventuellement un périmètre à l’extérieur de la zone protégée, dans lequel
-les dommages causés par la faune sauvage sont indemnisés.
 
 3 L’Inventaire, qui fait partie intégrante de la présente ordonnance, n’est pas publié
 
@@ -128,41 +128,42 @@ seaux d’eau et de migrateurs:
 
 a.
 
-La chasse est interdite; les dispositions particulières prises en vertu de
-l’art. 2, al. 2, sont réservées;
+la chasse est interdite; les dispositions particulières prises en vertu de l’art. 2,
+al. 2, sont réservées;
 
 b.
 
-Les animaux ne doivent pas être dérangés, traqués ni attirés hors de la zone;
+les animaux ne doivent pas être dérangés, traqués ni attirés hors de la zone;
 
 c.
 
-Les chiens doivent être tenus en laisse; les dispositions particulières prises en
+les chiens doivent être tenus en laisse; les dispositions particulières prises en
 vertu de l’art. 2, al. 2, sont réservées;
 
 d.
 
-Il est interdit d’y porter ou d’y conserver des armes et des pièges. Les cantons peuvent accorder des dérogations aux personnes habitant à l’intérieur de
+il est interdit d’y porter ou d’y conserver des armes et des pièges. Les cantons peuvent accorder des dérogations aux personnes habitant à l’intérieur de
 la zone. Les personnes autorisées à chasser ou qui sont astreintes au service
 militaire ont le droit, respectivement pendant la chasse ou pour remplir leurs
+obligations militaires (service, tir et inspection obligatoires), de traverser la
+zone munies d’armes non chargées en empruntant des chemins et des routes;
 
-RS 170.512
+[RO 1987 600. RO 2004 4929 art. 20]. Voir actuellement l’art. 5 de la loi du 18 juin 2004
+(RS 170.512).
 Nouvelle teneur selon le ch. II de l’O du 18 fév. 2004 (RO 2004 1265).
 
 Réserves d’oiseaux d’eau et de migrateurs
 
 922.32
 
-obligations militaires (service, tir et inspection obligatoires), de traverser la
-zone munies d’armes non chargées en empruntant des chemins et des routes;
 e.
 
-Les exercices militaires avec de la munition pour tir réel ou à blanc sont interdits. L’utilisation de places de tir et d’installations militaires particulières
+les exercices militaires avec de la munition pour tir réel ou à blanc sont interdits. L’utilisation de places de tir et d’installations militaires particulières
 selon des dispositions contractuelles est réservée;
 
 f.
 
-Les cantons peuvent autoriser des mesures particulières de développement et
+les cantons peuvent autoriser des mesures particulières de développement et
 de protection des peuplements de poissons (mesures de gestion halieutique)
 pour autant qu’elles ne compromettent pas l’objectif visé par les réserves
 d’oiseaux d’eau et de migrateurs.
@@ -183,10 +184,10 @@ Protection des biotopes
 assurer la prise en compte de la protection visée par les réserves d’oiseaux d’eau et
 de migrateurs. Dans le cas particulier où d’autres intérêts sont en jeu, la décision sera
 prise sur la base d’une appréciation de tous les intérêts.
-1bis Lorsque des autorités fédérales autres que l’Office fédéral de l’environnement,
-des forêts et du paysage (Office) sont compétentes pour l’exécution, la collaboration
-de ce dernier est régie par les art. 62a et 62b de la loi fédérale du 21 mars 1997 sur
-l’organisation du gouvernement et de l’administration6.7
+1bis Lorsque des autorités fédérales autres que l’Office fédéral de l’environnement6,
+
+(Office) sont compétentes pour l’exécution, la collaboration de ce dernier est régie
+par les art. 62a et 62b de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration7.8
 2 Les réserves d’oiseaux d’eau et de migrateurs doivent être prises en considération
 
 lors de l’élaboration de plans directeurs et de plans d’affectation.
@@ -207,9 +208,14 @@ soient informés sur les réserves d’oiseaux d’eau et de migrateurs.
 le terrain.
 3 Aux entrées principales des réserves ainsi que, dans le cas des biotopes particuliè-
 
-rement dignes de protection, à l’intérieur de ces zones, il y a lieu de placer des pan6
-7
+rement dignes de protection, à l’intérieur de ces zones, il y a lieu de placer des pan-
 
+6
+7
+8
+
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 RS 172.010
 Introduit par le ch. II 21 de l’O du 2 fév. 2000 relative à la loi fédérale sur la coordination
 et la simplification des procédures de décision (RO 2000 703).
@@ -372,70 +378,100 @@ Formation
 
 latifs aux réserves d’oiseaux d’eau et de migrateurs.
 
-Chapitre 5
-
-Indemnités
-
+Chapitre 59 Indemnités
 Art. 14
 
-Surveillance et formation
+Surveillance
 
-1 La Confédération alloue aux cantons, selon leur capacité financière, des indemnités
+1 Le montant des indemnités globales allouées pour les frais de surveillance dans les
 
-représentant 30 à 50 pour cent des frais occasionnés par la surveillance dans les réserves.
-2 Peuvent être indemnisées, en règle générale, des charges salariales d’un montant
-
-global de 60 000 francs (un poste de surveillant) par réserve d’importance internationale, et des charges salariales d’un montant global de 30 000 francs (un demi
-poste de surveillant) par réserve d’importance nationale.
-3 Dans les limites des crédits alloués, la Confédération peut en outre soutenir les me-
-
-sures suivantes par des subventions représentant 30 à 50 pour cent des frais, selon la
-capacité financière des cantons:
+réserves d’oiseaux d’eau et de migrateurs est négocié entre l’Office et le canton
+concerné. Il est fonction:
 a.
 
-Formation de base et équipement des surveillants des réserves ainsi que renforcement temporaire ou personnel auxiliaire;
+de l’importance internationale ou nationale des réserves;
 
 b.
 
-Infrastructure pour la surveillance;
+des coûts de la formation de base et de l’équipement des surveillants des
+réserves ainsi que du renforcement temporaire ou du personnel auxiliaire;
 
 c.
 
-Signalisation des réserves d’oiseaux d’eau et de migrateurs sur le terrain.
+de l’infrastructure nécessaire pour la surveillance et pour la signalisation des
+réserves sur le terrain;
+
+d.
+
+des plans de gestion élaborés avec l’Office pour prévenir d’importants
+dérangements.
+
+2 Les contributions de base annuelles s’élèvent à:
+
+a.
+
+28 000 francs pour toutes les réserves d’importance internationale;
+
+b.
+
+14 000 francs pour toutes les réserves d’importance nationale.
 
 Art. 15
 
 Dommages causés par la faune sauvage
 
-1 La Confédération verse aux cantons, selon leur capacité financière, des indemnités
+1 Des indemnités globales sont allouées pour:
 
-représentant 30 à 50 pour cent des frais d’indemnisation des dégâts causés par la
-faune sauvage dans une réserve d’oiseaux d’eau et de migrateurs ou à l’intérieur d’un
-périmètre délimité conformément à l’art. 2, al. 2.
-2 La Confédération peut prendre à sa charge 30 à 50 pour cent des dépenses occa-
+a.
 
-sionnées par des mesures de prévention des dégâts causés par la faune sauvage.
-3 Les dépenses occasionnées par les mesures de prévention doivent être prises en
+la réparation des dommages causés par la faune sauvage dans une réserve
+d’oiseaux d’eau ou à l’intérieur d’un périmètre délimité conformément à
+l’art. 2, al. 2;
 
-compte lors de l’indemnisation.
-4 Il ne sera pas versé d’indemnité si les mesures prévues aux art. 8 ou 10 n’ont pas
+b.
+
+la prévention de tels dégâts.
+
+2 Le montant des indemnités est fonction:
+
+a.
+
+de l’importance internationale ou nationale des réserves;
+
+b.
+
+exceptionnellement, de l’ampleur de dommages particulièrement élevés.
+
+3 Le montant est négocié entre l’office fédéral et le canton concerné.
+4 Il ne sera pas versé d’indemnités si les mesures prévues aux art. 8 ou 10 n’ont pas
 
 été prises.
-Art. 16
-
-Disposition commune
-
-La Confédération cesse de verser des indemnités lorsque le but visé par la protection
-est trop fortement compromis par d’autres formes d’exploitation.
+9
 
 6
+
+Nouvelle teneur selon le ch. I 23 de l'O du 7 nov. 2007 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
+depuis le 1er janv. 2008 (RO 2007 5823).
 
 Réserves d’oiseaux d’eau et de migrateurs
 
 922.32
 
-Art. 16a8 Compétence
-Les décisions relatives aux indemnités sont prises par l’Office
+Art. 16
+Abrogé
+Art. 16a
+
+Compétence et procédures
+
+1 L’office conclut les conventions-programmes avec l’autorité cantonale compétente.
+2 Il édicte des directives sur la procédure à suivre dans le cadre des conventions-
+
+programmes et sur les informations et documents relatifs aux objets de celles-ci.
+3 Les art. 10 à 11 de l’ordonnance du 16 janvier 1991 sur la protection de la nature et
+
+du paysage10 s’appliquent par analogie au versement, au compte rendu et au
+contrôle, ainsi qu’aux mesures à prendre en cas d’exécution imparfaite de l’obligation de présenter un compte rendu et de fournir une prestation.
 
 Chapitre 6
 
@@ -444,10 +480,9 @@ Entrée en vigueur
 Art. 17
 La présente ordonnance entre en vigueur le 1er février 1991.
 
-8
+10
 
-Introduit par le ch. I 2.10 de l’O du 26 juin 1996 sur l’attribution de nouvelles compétences de décision dans l’administration fédérale, en vigueur depuis le 1er août 1996
-(RO 1996 2243).
+RS 451.1
 
 7
 
@@ -455,7 +490,7 @@ Introduit par le ch. I 2.10 de l’O du 26 juin 1996 sur l’attribution de nouv
 
 Chasse
 
-Annexe 19
+Annexe 111
 (art. 2, al. 1)
 
 Réserves d’importance internationale
@@ -602,7 +637,7 @@ SO
 112
 113
 
-9
+11
 
 8
 
@@ -656,17 +691,16 @@ Révision
 
 Chasse
 
-Annexe 210
+Annexe 212
 (art. 2, al. 2 et 3)
 
 Inventaire fédéral des réserves d’oiseaux d’eau et de migrateurs
 d’importance internationale et nationale
 
-10
+12
 
 10
 
 Non publées au RO, cette annexe et ses modifications ne figurent pas dans le présent
 recueil. Elle peut être consultée en tout temps à la Chancellerie fédérale, à l’Office fédéral
-de l’environnement, des forêts et du paysage et auprès des cantons. (voir RO 1991 305,
-1992 1311, 2001 1908).
+de l’environnement et auprès des cantons. (voir RO 1991 305, 1992 1311, 2001 1908).
