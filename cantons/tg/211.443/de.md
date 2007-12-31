@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "211.443"
 title: "Verordnung des Regierungsrates über die Gebühren für Vermessungsdaten"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/90615/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/90616/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18244"
 format: "pdf"
 ---
@@ -57,7 +57,7 @@ Verwendungszweck
 gemäss RRV vom 30. November 2004, in Kraft gesetzt auf den
 1. Januar 2005.
 
-1/2005
+1/2008
 
 1
 
@@ -118,7 +118,7 @@ gemäss RRV vom 30. November 2004, in Kraft gesetzt auf den
 
 2
 
-1/2005
+1/2008
 
 Gebühren für Vermessungsdaten - RRV
 
@@ -181,7 +181,7 @@ und Teilbezüge
 gemäss RRV vom 30. November 2004, in Kraft gesetzt auf den
 1. Januar 2005.
 
-1/2005
+1/2008
 
 3
 
@@ -236,7 +236,7 @@ Die Gebühr für die Betriebskosten beträgt:
 2. für besondere graphische Ausgaben (Plotausgaben), die nach Inhalt
 oder Massstab vom Originalplan abweichen, Fr. 10.– je Quadratdezimeter nutzbare Planfläche; bei Vergrösserungen gilt der Originalmassstab als Berechnungsgrundlage.
 
-1/2005
+1/2008
 
 Gebühren für Vermessungsdaten - RRV
 
@@ -275,12 +275,8 @@ Ablauf dieser Frist ist ein Verzugszins von fünf Prozent zu entrichten.
 § 16
 1
 Die Entschädigung für die Bearbeitungskosten steht der Datenausgabestelle zu.
-2
-Aus den Gebühreneinnahmen für die Abgabe von rasch numerisierten
-Daten werden vorgängig die Aufwendungen zu deren Ersterfassung abgegolten. Von den verbleibenden Gebühreneinnahmen stehen dem Kanton
-35 Prozent und den Gemeinden 65 Prozent zu.
-1)3 Die Abrechnung über die Gebühreneinnahmen erfolgt gemeindeweise.
-Das Amt regelt den Zahlungsverkehr.
+2)2 Die Gebühreneinnahmen stehen dem Kanton zu.
+2)3 ...
 
 Gebühreneinzug
 
@@ -290,8 +286,9 @@ Gebührenverteilung
 
 gemäss RRV vom 30. November 2004, in Kraft gesetzt auf den
 1. Januar 2005.
+2) Fassung gemäss RRV vom 11. Dezember 2007, in Kraft gesetzt auf den 1. Januar 2008.
 
-1/2005
+1/2008
 
 5
 
@@ -319,4 +316,4 @@ Diese Verordnung tritt auf den 1. Oktober 1998 in Kraft.
 
 6
 
-1/2005
+1/2008
