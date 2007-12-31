@@ -3,19 +3,18 @@ jurisdiction: "GR"
 number: "173.110"
 title: "Verordnung über die Organisation und Geschäftsführung des Kantonsgerichtes"
 lang: "de"
-version: "1979-01-01"
-source: "https://www.lexfind.ch/tolv/49628/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/49630/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9379"
 format: "pdf"
 ---
 
 173.110 Verordnung über die Organisation und Geschäftsführung des Kantonsgerichtes
 vom Grossen Rat erlassen am 2. Juni 1961 1
-Organisation 2
-
 I.
 Art.
 
+Organisation 2
 1 3
 
 1 Das Kantonsgericht besteht aus einem vollamtlichen Präsidenten, zwei vollamtlichen Vizepräsidenten und zehn
@@ -47,120 +46,10 @@ vorbehalten sind;
 b) die Wahlen sowie die dieser Kammer im Sinne von Artikel 1 Absatz 2 litera a vom Gesamtgericht zugewiesenen
 Angelegenheiten der Justizverwaltung.
 Art.
-
-3
-
-1 Die Besoldungs- und Anstellungsverhältnisse des Personals richten sich nach der grossrätlichen Personalverordnung 6
-
-und den Ausführungsbestimmungen der Regierung 7 dazu, wobei die dort der Regierung oder den Departementen
-zugewiesenen Entscheidungsbefugnisse sinngemäss vom Kantonsgericht ausgeübt werden.
-2 Als Aktuar ist nur wählbar, wer den bündnerischen Fähigkeitsausweis für Rechtsanwälte besitzt.
-
-Art.
-
-4 8
-
-Art.
-
-5
-
-1 Mitglieder des Kantonsgerichtes, die einer Sitzung nicht beiwohnen können, haben dies dem Präsidenten unter
-
-Bekanntgabe der Gründe rechtzeitig mitzuteilen.
-2
-
-9 Sie werden durch Richter anderer Kammern ersetzt, wobei der Präsident für eine möglichst gleichmässige Belastung
-
-der Richter sorgt.
-Art.
-II.
-Art.
-
-6 10
-Obliegenheiten des Kantonsgerichtspräsidenten
-7
-
-1 Der Präsident überwacht die gesamten kantonsgerichtlichen Geschäfte. Er leitet die Sitzungen des Gerichtes und
-
-seiner Abteilungen und sorgt dafür, dass die Geschäfte rasch erledigt werden.
-2 Er stellt in der Regel monatlich das Geschäftsverzeichnis auf, bringt es den Richtern zur Kenntnis und beruft das
-
-Gericht ein.
-3 Der Präsident entscheidet die Präsidialfälle und trifft nötigenfalls vorsorgliche Verfügungen.
-
-4 Er vertritt das Gericht nach aussen.
-
-Art.
-
-8
-
-1 Der Präsident empfängt alle für das Kantonsgericht und seine Abteilungen bestimmten Eingaben und
-
-Korrespondenzen. Er lässt Vernehmlassungen einholen oder, soweit solche möglich sind, Gegenbemerkungen an die
-Gerichte des Bundes ausarbeiten.
-2 Er genehmigt und unterzeichnet die Urteils- und Beschlussausfertigungen.
-
-Art.
-III.
-Art.
-
-9 11
-Obliegenheiten der Kantonsgerichtsaktuare
-10
-
-1 Die Aktuare nehmen an den Gerichtssitzungen teil. Sie führen das Handprotokoll über die Verhandlungen des
-
-Kantonsgerichtes und seiner Abteilungen, verfassen die Begründung der Urteile und Beschlüsse und legen sie dem
-Präsidenten zur Genehmigung vor.
-2 Sie unterzeichnen mit dem Präsidenten die Urteils- und Beschlussausfertigungen des Gerichtes und seiner
-
-Abteilungen.
-Art.
-
-11
-
-Den Aktuaren steht die direkte Aufsicht über die Kanzlei zu. Sie vergleichen jeden Monat die Bargeld- und
-Postcheckbestände der Kasse des Kantonsgerichtes mit dem Buchsaldo .
-Art.
-
-12
-
-1 Die Aktuare betreuen nach Weisung des Präsidenten die kantonsgerichtliche Bibliothek. Diese steht bündnerischen
-
-Gerichtspersonen und Inhabern des bündnerischen Fähigkeitsausweises für Rechtsanwälte an Ort und Stelle zur
-Benützung offen.
-2 Die Aktuare bearbeiten unter Leitung des Präsidenten die alljährlich vom Kantonsgericht herauszugebende
-
-Entscheidsammlung (Praxis des Kantonsgerichtes von Graubünden).
-Art.
-
-13
-
-Über den Beizug von Aktuaren ad hoc und Rechtsanwaltspraktikanten als Substituten der Aktuare entscheidet der
-Präsident.
-IV.
-Art.
-
-Obliegenheiten der Kantonsgerichtskanzlei
-14
-
-Die Kantonsgerichtskanzlei besteht aus einem Sekretär und dem erforderlichen weiteren Personal.
-Art.
-
-15
-
-Dem Sekretär obliegen die Registratur der eingehenden Fälle, die Führung des Rechnungswesens und der Kasse nach
-den für die kantonalen Dienststellen geltenden Grundsätzen und Weisungen, die Abfassung der Korrespondenz in
-Prozessachen nach Anleitung des Präsidenten oder der Aktuare, die Aufbewahrung der Protokolle, Urteile, Beschlüsse
-und Akten, die Zustellung von Vorladungen, Urteilen und Beschlüssen, die Sorge für Archiv und Büromaterial.
-Art.
-
-16
-
-Das übrige Kanzleipersonal besorgt die schriftlichen Arbeiten nach den Weisungen der Aktuare oder des Sekretärs.
 V.
 Art.
 
+3 –16 6
 Vorschriften für den Geschäftsgang
 17
 
@@ -187,7 +76,7 @@ In verwickelten Fällen oder für besondere Sachgebiete kann das Kantonsgericht 
 (Referenten) bestellen.
 Art.
 
-21 12
+21 7
 
 Art.
 
@@ -195,6 +84,7 @@ Art.
 
 Der Präsident und mit seinem Einverständnis die Aktuare können die Öffentlichkeit über einen in Rechtskraft
 erwachsenen Entscheid orientieren, soweit ein berechtigtes öffentliches Interesse vorliegt.
+
 Art.
 
 23
@@ -224,18 +114,16 @@ Art.
 
 1 Die Richter nehmen ihre Plätze nach dem Amtsalter und bei gleichem Amtsalter nach dem Lebensalter ein.
 2 Der Vizepräsident sitzt zur Rechten des Präsidenten.
-3 ....
+3 .... 8
 
 Art.
-1
-
-13
 
 27
 
-14 Zu den Sitzungen mit Parteivortritt haben Richter, Aktuare und Rechtsvertreter in dunkler Kleidung oder im Talar zu
-
+9 Zu den Sitzungen mit Parteivortritt haben Richter, Aktuare und Rechtsvertreter in dunkler Kleidung oder im Talar zu
 erscheinen.
+1
+
 2 Das Kantonsgericht kann den Talar für die Richter obligatorisch erklären.
 3 Wenn der Angeklagte in Strafsachen vor dem Gesamtgericht zu erscheinen hat, ist in der Sitzung ein Kantonspolizist in
 
@@ -246,7 +134,7 @@ Art.
 
 28
 
-Gerichtssprachen sind die in der Kantonsverfassung verankerten Landessprachen. 15 Die Urteilsausfertigung erfolgt in
+Gerichtssprachen sind die in der Kantonsverfassung verankerten Landessprachen. 10 Die Urteilsausfertigung erfolgt in
 deutscher Sprache. Den Parteien im italienischsprachigen Landesteil ist eine italienische Übersetzung beizulegen. Für
 die Rechtskraft massgebend ist der deutsche Text der Urteile und Beschlüsse.
 Art.
@@ -261,27 +149,10 @@ Art.
 
 Die mündliche Eröffnung eines Entscheides haben die Parteien, ihre Rechtsvertreter und das Publikum stehend
 entgegenzunehmen.
-VI.
-
-Schlussbestimmungen
-
 Art.
 
-31 16
+31 –33 11
 
-Art.
-
-32
-
-Diese Verordnung ersetzt die Geschäftsordnung für das Kantonsgericht vom 3. November 1857 17 und die grossrätliche
-Verordnung betreffend die Organisation der Kantonsgerichtskanzlei vom 18. November 1913 18 und tritt sofort in Kraft.
-Art.
-
-33
-
-Die Teilrevision vom 21. Februar 1978 19 wird von der Regierung in Kraft gesetzt 20 . Auf den Zeitpunkt ihres
-Inkrafttretens wählt der Grosse Rat sieben weitere nebenamtliche Kantonsrichter. Mit deren Amtsantritt erlöschen die
-Funktionen der amtierenden Kantonsrichter-Stellvertreter.
 Endnoten
 1
 
@@ -294,12 +165,12 @@ Art. 98a OG; AGS 1995, 3414
 
 3
 
-Fassung gemäss Revision durch Art. 1 Ziff. 1 Grv über die Anpassung grossrätlicher Erlasse an Art. 6 Ziff. 1 EMRK und
+Fassung gemäss Revision durch Art. 1 Ziff. 1 GrV über die Anpassung grossrätlicher Erlasse an Art. 6 Ziff. 1 EMRK und
 Art. 98a OG AGS 1995, 3414
 
 4
 
-BR 310.000
+Zuständigkeit ergibt sich nun aus Art. 58 GOG, BR 173.000
 
 5
 
@@ -307,15 +178,16 @@ Fassung gemäss GRB vom 21. Februar 1978; B vom 29. Juni 1976, 99, 137; GRP 1976
 
 6
 
-BR 170.400
+Aufgehoben gemäss Verordnung über die Aufhebung und Anpassung grossrätlicher Verordnungen im Zusammenhang
+mit dem Erlass des GOG; AGS 2007, KA 2007 1042; am 1. Januar 2008 in Kraft getreten.
 
 7
 
-BR 170.410
+Streichung durch GRB vom 21. Februar 1978; siehe FN zu Art. 2
 
 8
 
-Aufgehoben durch GRB vom 21. Februar 1978; siehe FN zu Art. 2
+Streichung durch GRB vom 21. Februar 1978; siehe FN zu Art. 2
 
 9
 
@@ -323,45 +195,9 @@ Fassung gemäss GRB vom 21. Februar 1978; siehe FN zu Art. 2
 
 10
 
-Aufgehoben durch GRB vom 21. Februar 1978; siehe FN zu Art. 2
+Aufgehoben durch GRB vom 19. Oktober 2006, GRP 2006/2007, 395
 
 11
 
-Aufgehoben durch GRB vom 21. Februar 1978; siehe FN zu Art. 2
-
-12
-
-Streichung durch GRB vom 21. Februar 1978; siehe FN zu Art. 2
-
-13
-
-Streichung durch GRB vom 21. Februar 1978; siehe FN zu Art. 2
-
-14
-
-Fassung gemäss GRB vom 21. Februar 1978; siehe FN zu Art. 2
-
-15
-
-siehe Art. 46 Kantonsverfassung, BR 110.100
-
-16
-
-Art. 31 samt Eidesformeln im Anhang aufgehoben durch GRB vom 21. Februar 1978; siehe FN zu Art. 2; neue
-Eidesformel siehe Art. 7 Gerichtsverfassungsgesetz, BR 310.000
-
-17
-
-Bisherigen Wortlaut siehe aRB 200
-
-18
-
-Bisherigen Wortlaut siehe aRB 198
-
-19
-
-Gemäss Fussnoten zu den einzelnen Artikeln
-
-20
-
-Mit RB vom 23. Oktober 1978 auf den 1. Januar 1979 in Kraft gesetzt.
+Aufgehoben gemäss Verordnung über die Aufhebung und Anpassung grossrätlicher Verordnungen im
+Zusammenhang mit dem Erlass des GOG; AGS 2007, KA 2007 1042; am 1. Januar 2008 in Kraft getreten.
