@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.246"
 title: "Règlement concernant l'utilisation du crédit d'impulsion en faveur de l'intégration des technologies de l'information et de la communication dans les écoles neuchâteloises"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/61825/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/61826/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11682"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ de l'intégration des technologies de l'information et de
 la communication dans les écoles neuchâteloises
 
 Etat au
-24 mai 2006
+1er janvier 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu le rapport du Conseil d'Etat au Grand Conseil à l'appui d'un projet de décret
@@ -123,24 +123,24 @@ les risques usuels pour ce type d'appareils.
 
 Service technique
 
-Art. 8 1Pour tous les postes et périphériques installés dans le cadre du crédit
-d'impulsion, le service technique est en principe assuré par le service du
-traitement de l’information de l’Etat (STI) sur mandat du département.
+Art. 82) 1Pour tous les postes et périphériques installés dans le cadre du
+crédit d'impulsion, le service technique est en principe assuré par le service
+informatique de l'Entité neuchâteloise (SIEN) sur mandat du département.
 2
 
-En accord avec le département, le STI peut prendre des dispositions pour
+En accord avec le département, le SIEN peut prendre des dispositions pour
 sous-traiter la maintenance afin de garantir la qualité des prestations
 convenue.
 Correspondant
 informatique
 
-Art. 9 1Les autorités scolaires désignent parmi les membres du corps
+Art. 93) 1Les autorités scolaires désignent parmi les membres du corps
 enseignant, les correspondants informatiques chargés des contacts avec le
 département.
 2
 
 En cas de panne, le correspondant informatique informe directement le
-service technique du STI chargé de la maintenance.
+service technique du SIEN chargé de la maintenance.
 Maintenance
 
 Art. 10 Le département prend à sa charge:
@@ -148,12 +148,18 @@ a) le suivi des contrats d’achat et de garantie avec les fournisseurs de
 matériels et de logiciels informatiques;
 b) la maintenance du matériel informatique installé dans le cadre du crédit
 d'impulsion durant une période de 4 ans;
-c) la maintenance et le développement technologique du RPN ainsi que les
-prestations qui lui sont liées.
+
+2)
+3)
 
 2
 
+Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
+Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
+
 410.246
+c) la maintenance et le développement technologique du RPN ainsi que les
+prestations qui lui sont liées.
 Formation du
 corps enseignant
 
@@ -204,7 +210,7 @@ La redevance est fixée à 44 francs par élève et par année.
 Le département peut adapter ce montant aux coûts effectifs de l’informatique
 scolaire. L’adaptation s’applique alors uniformément à toutes les écoles
 concernées du canton.
-Sécurité du réseau Art. 14 Afin de protéger les usagers et les composants du réseau
+Sécurité du réseau Art. 144) Afin de protéger les usagers et les composants du réseau
 et protection des
 pédagogique et de garantir la sécurité et l'intégrité des données qui y sont
 données
@@ -213,23 +219,27 @@ stockées, les autorités scolaires s'engagent à:
 
 a) ne pas laisser installer de matériel ni de logiciels télématiques (logiciels
 serveurs par exemple) sans l'autorisation formelle du département,
-éventuellement représenté en la matière par le STI;
+éventuellement représenté en la matière par le SIEN;
 b) prendre les mesures adéquates pour interdire l’accès aux postes de travail
 connectés au réseau informatique à toute personne extérieure à
 l’environnement scolaire;
 c) rédiger des consignes internes à l'attention du corps enseignant afin de
 garder la confidentialité des informations personnelles des enseignants et
 des élèves (noms d'utilisateurs, mots de passe, etc.);
+
+4)
+
+Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
+
+3
+
+410.246
 d) rédiger des consignes internes à l'attention des utilisateurs, et notamment
 des élèves, afin d'interdire les copies illicites de logiciels sur les postes du
 RPN;
 e) faire diffuser auprès de l’ensemble des usagers de chaque école une charte
 de bonne conduite et de respect mutuel dans le cadre de l’engagement de
 ces moyens pédagogiques.
-
-3
-
-410.246
 Non-respect des
 règles de sécurité
 
@@ -249,7 +259,7 @@ facturés au prix coûtant.
 
 La redevance liée à l’entretien et à la maintenance des appareils
 supplémentaires se monte à 300 francs par année et par poste de travail.
-Comité de pilotage Art. 17
+Comité de pilotage Art. 175)
 
 1
 
@@ -265,7 +275,7 @@ Il est placé sous la présidence du secrétaire général du département.
 Sont notamment représentés dans ce comité de pilotage:
 
 – les services d'enseignement du département;
-– le service du traitement de l'information;
+– le service informatique de l'Entité neuchâteloise;
 – les utilisateurs de l'informatique scolaire;
 – des personnes reconnues pour leurs compétences dans le domaine des
 nouvelles technologies de l'information et de la communication dans le
@@ -294,12 +304,13 @@ Art. 19 La durée de validité du présent règlement englobe la période
 Exécution et
 publication
 
-Art. 202) Le département est chargé de l'application du présent arrêté. Il sera
+Art. 206) Le département est chargé de l'application du présent arrêté. Il sera
 publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
-
-2)
+5)
+6)
 
 4
 
+Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
