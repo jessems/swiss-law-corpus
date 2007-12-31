@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.510"
 title: "Loi sur le statut de la fonction publique"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/60923/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/60925/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11530"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur le statut de la fonction publique (LSt)
 
 Etat au
 er
-1 janvier 2007
+1 janvier 2008
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 3 mai 1995,
@@ -536,10 +536,15 @@ prise d'un domicile en un lieu déterminé.
 Poursuites
 pénales
 
-Art. 35 1Si un titulaire de fonction publique est poursuivi pénalement en
+Art. 358) 1Si un titulaire de fonction publique est poursuivi pénalement en
 raison d'un crime ou d'un délit intentionnel, il en avise immédiatement l'autorité
 dont il dépend.
 2
+
+Le ministère public informe d'office cette autorité des poursuites pénales
+ouvertes contre un titulaire de fonction publique en raison d'un crime ou d'un
+délit intentionnel.
+3
 
 La décision qui statue sur la cause est transmise sans délai à cette autorité.
 
@@ -568,29 +573,30 @@ CHAPITRE 3
 Cessation des rapports de service
 Causes
 
-Art. 378) Les rapports de service des titulaires de fonctions publiques
+Art. 379) Les rapports de service des titulaires de fonctions publiques
 prennent fin par:
 a) le décès;
 b) la retraite;
 c) l'invalidité;
 d) la démission;
 e) la suppression de poste;
-f) le renvoi pour de justes motifs ou pour raisons graves;
-g) la démission résultant d'une incompatibilité de fonction.
-
 8)
+9)
 
+Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
 Teneur selon L du 25 janvier 2005 (FO 2005 N° 10)
 
 7
 
 152.510
+f) le renvoi pour de justes motifs ou pour raisons graves;
+g) la démission résultant d'une incompatibilité de fonction.
 Mise à la retraite
 a) en général
 
 Art. 38 1Les titulaires de fonctions publiques sont mis d'office à la retraite à la
 fin du mois au cours duquel ils atteignent l'âge fixé par la loi fédérale sur
-l'assurance-vieillesse et survivants (LAVS), du 20 décembre 19469), pour
+l'assurance-vieillesse et survivants (LAVS), du 20 décembre 194610), pour
 l'ouverture du droit à une rente de vieillesse simple.
 2
 
@@ -629,7 +635,7 @@ nomination
 Art. 41 1L'autorité de nomination peut mettre à la retraite anticipée, totale ou
 partielle, dès la fin du mois au cours duquel ils atteignent l'âge de 55 ans, les
 titulaires de fonctions publiques qui, sans être invalides au sens de la loi
-concernant la Caisse de pensions de l'Etat de Neuchâtel, du 19 mars 199010),
+concernant la Caisse de pensions de l'Etat de Neuchâtel, du 19 mars 199011),
 ne sont plus à même de remplir convenablement leurs fonctions, sans qu'il y
 ait faute de leur part.
 2
@@ -650,25 +656,26 @@ l'autorité de nomination peut prolonger les rapports de service.
 3
 
 L'octroi d'une rente entière d'invalidité en application de la loi fédérale sur
-l'assurance-invalidité (LAI), du 19 juin 195911), met toutefois toujours fin aux
+l'assurance-invalidité (LAI), du 19 juin 195912), met toutefois toujours fin aux
 rapports de service.
+
+10)
+
+RS 831.10
+RSN 152.551
+12)
+RS 831.20
+11)
+
+8
+
+152.510
 Démission et
 Art. 43 1En cas de démission ou de départ anticipé à la retraite, les titulaires
 départ anticipé à la
 de fonctions publiques avertissent par écrit l'autorité qui les a nommés:
 retraite
 
-9)
-
-RS 831.10
-RSN 152.551
-11)
-RS 831.20
-10)
-
-8
-
-152.510
 a) six mois à l'avance pour la fin d'un semestre scolaire, dans le cas des
 directeurs des établissements d'enseignement public et du personnel
 enseignant de l'université;
@@ -717,7 +724,6 @@ graves ne permettent plus la poursuite des rapports de service, l'autorité qui 
 a) principe
 
 nommé peut ordonner le renvoi d'un titulaire de fonction publique.
-
 2
 
 Aucun renvoi ne peut être prononcé de façon abusive au sens de l'article 336
@@ -736,20 +742,20 @@ suggère autant que possible certains moyens.
 
 Faute d'amélioration constatée dans le délai imparti, le chef de service
 transmet le dossier à l'autorité de nomination avec ses observations.
-3
-
-Il en informe par écrit l'intéressé en mentionnant les faits ou omissions qui lui
-sont reprochés.
 
 9
 
 152.510
+3
+
+Il en informe par écrit l'intéressé en mentionnant les faits ou omissions qui lui
+sont reprochés.
 c) procédure
 
 Art. 47 Avant de prendre sa décision, l'autorité de nomination entend
 l'intéressé en lui indiquant les faits ou omissions qui lui sont reprochés, ainsi
 que les moyens de défense dont il dispose, conformément à la loi sur la
-procédure et la juridiction administratives (LPJA), du 27 juin 197912), en
+procédure et la juridiction administratives (LPJA), du 27 juin 197913), en
 particulier son droit de consulter le dossier et de se faire assister d'un
 mandataire.
 
@@ -791,7 +797,7 @@ résultant d'une
 incompatibilité de
 fonction
 
-Art. 49a13) 1En cas d'incompatibilité de fonction avec la qualité de député-e
+Art. 49a14) 1En cas d'incompatibilité de fonction avec la qualité de député-e
 ou de député-e suppléant-e du Grand Conseil, le ou la titulaire de fonction
 publique est réputé-e démissionnaire de facto de son poste.
 2
@@ -816,13 +822,9 @@ plus de cinq ans après que les faits se sont produits.
 
 Si ces faits sont punissables pénalement, l'autorité peut statuer tant que la
 prescription de l'action pénale n'est pas acquise.
-3
 
-Il ne peut plus être fait état des faits qui ont motivé un blâme ou un
-déplacement après l'écoulement d'un laps de temps de cinq ans à compter du
-jour où ils ont été prononcés.
-12)
 13)
+14)
 
 10
 
@@ -830,6 +832,11 @@ RSN 152.130
 Introduit par L du 25 janvier 2005 (FO 2005 N° 10)
 
 152.510
+3
+
+Il ne peut plus être fait état des faits qui ont motivé un blâme ou un
+déplacement après l'écoulement d'un laps de temps de cinq ans à compter du
+jour où ils ont été prononcés.
 Suspension
 provisoire
 
@@ -897,13 +904,13 @@ extraordinaire
 
 Art. 54 Lorsqu'il s'agit de s'assurer la collaboration d'une personne
 particulièrement qualifiée ou de la retenir au service de l'Etat, le Conseil d'Etat
-peut accorder au personnel administratif un supplément temporaire ou définitif
-de traitement jusqu'à concurrence du montant fixé par le tableau annexé à la
-présente loi.
 
 11
 
 152.510
+peut accorder au personnel administratif un supplément temporaire ou définitif
+de traitement jusqu'à concurrence du montant fixé par le tableau annexé à la
+présente loi.
 Autres dispositions Art. 55
 
 Le Conseil d'Etat détermine:
@@ -961,6 +968,7 @@ Ce montant est réexaminé périodiquement.
 
 Chaque enfant
 complémentaire.
+4
 
 ne
 
@@ -978,24 +986,19 @@ seule
 
 allocation
 
-4
-
 L'allocation complémentaire est proportionnelle au temps de travail effectué
 par le titulaire de fonction publique concerné et est versée au prorata des jours
 de travail lorsque le début ou la cessation d'activité intervient au cours d'un
 mois.
-5
-
-L'article 14 de la loi sur les allocations familiales, du 25 juin 198614), s'applique
-par analogie.
-
-14)
 
 12
 
-RSN 822.10; actuellement L du 24 mars 1997
-
 152.510
+5
+
+L'article 14 de la loi sur les allocations familiales, du 25 juin 198615), s'applique
+par analogie.
+
 6
 
 L'allocation n'est pas versée aux maîtres de l'Ecole d'ingénieurs ETS, des
@@ -1043,35 +1046,38 @@ professionnelle
 Art. 62 Les titulaires de fonctions publiques sont assurés contre les
 conséquences économiques de la retraite, du décès et de l'invalidité
 conformément à la loi concernant la Caisse de pensions de l'Etat de Neuchâtel
-(LCP), du 19 mars 199015).
+(LCP), du 19 mars 199016).
 
 Accidents
 
 Art. 63 1Les titulaires de fonctions publiques sont assurés contre les
 accidents professionnels et non professionnels et contre les maladies
 professionnelles conformément aux prescriptions de la loi fédérale sur
-l'assurance-accidents (LAA), du 20 mars 198116).
+l'assurance-accidents (LAA), du 20 mars 198117).
 2
 
 Les primes de l'assurance contre les accidents non professionnels sont à leur
 charge.
+
+15)
+
+RSN 822.10; actuellement L du 24 mars 1997
+RSN 152.551
+17)
+RS 832.20
+16)
+
+13
+
+152.510
 Autres assurances Art. 64
 
 Le Conseil d'Etat peut souscrire des assurances supplémentaires et
 autoriser l'employeur à assurer lui-même ses titulaires de fonctions publiques,
 le cas échéant également contre d'autres risques. Dans ces cas, il peut
-
-15)
-16)
-
-RSN 152.551
-RS 832.20
-
-13
-
-152.510
 imposer certaines restrictions aux conditions d'assurance et déterminer les
 modalités de la participation de l'employeur au paiement des primes.
+
 Frais de
 remplacement
 
@@ -1079,7 +1085,7 @@ Art. 65 Les frais de remplacement des directeurs et du personnel enseignant
 des établissements d'enseignement public en cas de maladie, d'accident ou de
 maternité sont couverts en principe par la caisse régie par la loi sur la Caisse
 cantonale de remplacement du personnel des établissements d'enseignement
-public, du 2 octobre 196817).
+public, du 2 octobre 196818).
 
 CHAPITRE 5
 Pension de retraite
@@ -1133,7 +1139,7 @@ retraite intervient plus tôt.
 Dans ce dernier cas, le surplus de dépense qui en résulte pour la Caisse de
 pensions est financé par l'Etat.
 
-17)
+18)
 
 14
 
@@ -1211,7 +1217,7 @@ s'agit d'un couple relevant du budget de l'Etat, le congé peut, le cas échéan
 15
 
 152.510
-e) sabbatique pour Art. 75a18) 1Après cinq années d'activité ininterrompue, les membres de la
+e) sabbatique pour Art. 75a19) 1Après cinq années d'activité ininterrompue, les membres de la
 les membres de
 direction et du personnel enseignant d'un établissement d'enseignement public
 la direction et
@@ -1239,7 +1245,7 @@ réglementaire.
 Temps consacré à
 l'allaitement
 
-Art. 75b19) 1Lorsque la mère allaite son enfant sur le lieu de son travail, le
+Art. 75b20) 1Lorsque la mère allaite son enfant sur le lieu de son travail, le
 temps consacré à l'allaitement est réputé temps de travail.
 2
 
@@ -1289,8 +1295,8 @@ l'amélioration du fonctionnement des services de l'Etat, de ses
 Le Conseil d'Etat règle l'organisation du service du personnel et fixe ses
 attributions.
 
-18)
 19)
+20)
 
 16
 
@@ -1345,7 +1351,7 @@ subordonnée ou par un chef de service concernant la situation d'un titulaire de
 fonction publique peut faire l'objet d'un recours au département compétent,
 puis au Tribunal administratif conformément à la loi sur la procédure et la
 juridiction administratives, du 27 juin 1979, et à la loi sur l'organisation du
-Conseil d'Etat et de l'administration cantonale, du 22 mars 198320).
+Conseil d'Etat et de l'administration cantonale, du 22 mars 198321).
 2
 
 En dérogation à l'alinéa précédent, les décisions concernant la marche du
@@ -1359,11 +1365,11 @@ provisoire (art. 51) peuvent faire l'objet d'un recours au Tribunal administrati
 Procédure
 
 Art. 83 Sous réserve des dispositions particulières de la présente loi, la loi
-sur la procédure et la juridiction administratives, du 27 juin 197921), est
+sur la procédure et la juridiction administratives, du 27 juin 197922), est
 applicable.
 
-20)
 21)
+22)
 
 RSN 152.100
 RSN 152.130
@@ -1415,7 +1421,7 @@ retraite:
 professions
 pénibles
 
-Art. 8722) Le supplément temporaire prévu à l'article 67, alinéa 1, in fine, est à
+Art. 8723) Le supplément temporaire prévu à l'article 67, alinéa 1, in fine, est à
 la charge de la Caisse de pensions de l'Etat jusqu'au 31 décembre 2006
 conformément à l'article 118 de la loi sur la Caisse de pensions de l'Etat de
 Neuchâtel.
@@ -1424,16 +1430,16 @@ Dispositions
 modifiées
 
 Art. 88 Les articles 28, alinéa 2, et 31, lettre d, de la loi sur la procédure et la
-juridiction administratives, du 27 juin 197923), sont abrogés et remplacés par
+juridiction administratives, du 27 juin 197924), sont abrogés et remplacés par
 les dispositions suivantes:
-Art. 2824)
-Art. 3125)
+Art. 2825)
+Art. 3126)
 
 Abrogation du droit Art. 89
 antérieur
 
 La loi concernant le statut général du personnel relevant du budget de
-l'Etat, du 4 février 198126), est abrogée.
+l'Etat, du 4 février 198127), est abrogée.
 
 Référendum
 
@@ -1448,17 +1454,17 @@ l'exécution de la présente loi.
 
 Il fixe la date de son entrée en vigueur.
 
-22)
+23)
 
 Teneur selon L du 7 décembre 2005 (FO 2005 N° 96)
 RSN 152.130
-24)
-Texte inséré dans ladite loi
 25)
 Texte inséré dans ladite loi
 26)
+Texte inséré dans ladite loi
+27)
 RLN VII 984
-23)
+24)
 
 18
 
@@ -1476,23 +1482,14 @@ l'entrée en vigueur des articles 34, 40, 52 à 55, 67 et 87 (FO 1996 N° 97).
 
 152.510
 Tableau des traitements versés par l'Etat
-aux titulaires de fonctions publiques27)
+aux titulaires de fonctions publiques
 (art. 53 de la loi sur le statut de la fonction publique)
 
 Traitements annuels de base au 1er janvier 2001
 (en francs, indice des prix à la consommation de référence 101,1, de
 novembre 2000, selon base 100 de mai 2000).
 1. Conseillère ou conseiller d'Etat ........................
-2. Magistrates ou magistrats de l'ordre judiciaire
-– membre du Tribunal cantonal ..........................
-– procureur général ............................................
-– substitut du procureur général .........................
-– présidente ou président d'un tribunal de district
-.........................................................................
-– présidente ou président du tribunal fiscal28) .....
-– juge d'instruction .............................................
-– présidente ou président des autorités
-régionales de conciliation ................................
+2.28)
 3. Fonctionnaires ...............................................
 4. Membres d'une direction d'école .....................
 5. Personnel enseignant ......................................
@@ -1500,25 +1497,6 @@ régionales de conciliation ................................
 6. Supplément extraordinaire ..............................
 
 214.680.–
-170.980.–
-170.980.–
-164.650.–
-Minimum
-143.020.–
-
-Maximum
-158.560.–
-
-143.020.–
-143.020.–
-
-158.560.–
-158.560.–
-
-143.020.–
-
-158.560.–
-
 44.780.– 170.980.–
 102.590.– 158.560.–
 54.100.– 122.820.–
@@ -1541,18 +1519,16 @@ calcul des traitements versés dès le 1er janvier 200830).
 définis ci-devant, sont augmentés de 4% hors indexation pour le calcul
 des traitements versés dès le 1er janvier 200931).
 
-27)
+28)
 
-Teneur selon L du 19 novembre 2001 (FO 2001 N° 90)
-Introduit par L du 3 octobre 2000 (FO 2000 N° 77)
-29)
+Abrogé par L du 30 janvier 2007 (FO 2007 N° 11) avec effet au 1er janvier 2008
 Teneur selon L du 2 décembre 2003 (FO 2003 N° 95), L du 7 décembre 2005 (FO 2005 N°
 96) et L du 5 décembre 2006 (FO 2006 N° 95)
 30)
 Introduit par L du 5 décembre 2006 (FO 2006 N° 95)
 31)
 Introduit par L du 5 décembre 2006 (FO 2006 N° 95)
-28)
+29)
 
 20
 
@@ -1632,6 +1608,7 @@ CHAPITRE 3
 12
 13
 14
+
 15
 16
 17
@@ -1702,6 +1679,7 @@ Section 2
 63
 64
 65
+
 66
 67
 68
@@ -1848,6 +1826,6 @@ Tableau des traitements versés par l'Etat aux titulaires de
 fonctions publiques
 
 Page
-24
+20
 
 23
