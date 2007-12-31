@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "634.2.11"
 title: "Ausführungsbeschluss zum Bundesgesetz über die Verrechnungssteuer"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/18984/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/18987/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4417"
 format: "pdf"
 ---
@@ -94,7 +94,6 @@ les cas de successions, pour les contribuables qui ont quitté le canton et
 dont les impôts sont acquittés, dans les cas de faillite pour les revenus
 échus après l’ouverture de la faillite et, d’une manière générale, dans tous
 les cas où la procédure d’imputation n’est pas possible (art. 31 al. 1 LIA).
-
 2
 
 Impôt anticipé – A
@@ -107,8 +106,8 @@ Voies de droit
 a) Principe
 1 La décision de remboursement peut faire l’objet d’une réclamation écrite
 auprès du Service (art. 53 et 55 LIA).
-2 La décision sur réclamation est sujette à recours au Tribunal administratif
-(art. 54 et 55 LIA).
+2 La décision sur réclamation est sujette à recours au Tribunal cantonal (art.
+54 et 55 LIA).
 Art. 8
 b) Procédure
 1 La procédure est régie par la législation fédérale ou, lorsque la décision
@@ -119,8 +118,11 @@ concernent la réclamation et le recours de la commune.
 2 Au surplus, le code de procédure et de juridiction administrative est
 applicable.
 Art. 9
+
 Règlement des comptes
+
 1 Le Service tient la comptabilité de tous les montants d’impôt anticipé
+
 imputés et remboursés (art. 67 al. 3 OIA).
 2 Il établit les décomptes nécessaires pour le règlement périodique des
 comptes avec la Confédération (art. 57 al. 1 LIA).
@@ -132,15 +134,17 @@ Art. 10
 Infractions
 La procédure pour l’inobservation de prescriptions d’ordre se règle d’après
 les articles 219 et suivants LICD (art. 67 al. 3 LIA).
+
 Art. 11
 Dispositions finales
 L’arrêté du 19 avril 1983 d’exécution de la loi fédérale du 13 octobre 1965
 sur l’impôt anticipé (RSF 634.2.11) est abrogé.
 Art. 12
 1 La Direction des finances est chargée de l’exécution du présent arrêté.
-2 Le présent arrêté entre en vigueur dès son approbation par l’autorité
-fédérale compétente.
+2 Le
 
+présent arrêté entre en vigueur dès son approbation par l’autorité
+fédérale compétente.
 3
 
 Impôt anticipé – A
