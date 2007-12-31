@@ -3,305 +3,171 @@ jurisdiction: "OW"
 number: "853.1"
 title: "Einführungsgesetz zum Bundesgesetz über die Alters- und Hinterlassenenversicherung"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/69279/de"
+version: "2008-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/853.1/versions/1692/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13552"
-format: "pdf"
+format: "lexwork"
 ---
 
 853.1
-Einführungsgesetz
-zum Bundesgesetz über die Alters- und
-Hinterlassenenversicherung
-vom 25. Januar 20021
+
+Einführungsgesetz<br>zum Bundesgesetz über die Alters- und Hinterlassenenversicherung
+
+(EG AHVG)
+
+vom 25.01.2002 (Stand 01.01.2008)
 
 Der Kantonsrat des Kantons Obwalden,
-in Ausführung von Artikel 61 des Bundesgesetzes über die Alters- und
-Hinterlassenenversicherung (AHVG) vom 20. Dezember 19462,
-gestützt auf Artikel 32 und 60 der Kantonsverfassung vom 19. Mai 19683,
+
+in Ausführung von Artikel 61 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946[^1],
+
+gestützt auf Artikel 32 und 60 der Kantonsverfassung vom 19. Mai 1968[^2],
+
 beschliesst:
 
-I. Organisation
-Art. 1
+# 1. Organisation
 
-Rechtsform
+###### Art. 1 Rechtsform
 
-Unter der Bezeichnung "Ausgleichskasse Obwalden“ (im Folgenden Ausgleichskasse genannt) besteht eine selbstständige öffentlich-rechtliche
-Anstalt mit eigener Rechtspersönlichkeit und Sitz in Sarnen.
-Art. 2
+<sup>1</sup> Unter der Bezeichnung "Ausgleichskasse Obwalden" (im Folgenden Ausgleichskasse genannt) besteht eine selbstständige öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit und Sitz in Sarnen.
 
-Aufgaben
+###### Art. 2 Aufgaben
 
-1
+<sup>1</sup> Die Ausgleichskasse erfüllt alle Aufgaben, die ihr durch das Bundesrecht übertragen werden.
 
-Die Ausgleichskasse erfüllt alle Aufgaben, die ihr durch das Bundesrecht
-übertragen werden.
+<sup>2</sup> Der Kanton kann der Ausgleichskasse weitere sachverwandte Aufgaben übertragen.
 
-2
+###### Art. 3 Regierungsrat
 
-Der Kanton kann der Ausgleichskasse weitere sachverwandte Aufgaben
-übertragen.
-Art. 3
+<sup>1</sup> Der Regierungsrat:
 
-Regierungsrat
+- a. stellt die Leiterin oder den Leiter der Ausgleichskasse (im Folgenden Leitung genannt) mit einem öffentlich-rechtlichen Vertrag an;
+- b. legt auf Antrag der Leitung die Höhe der Verwaltungskostenbeiträge fest;
+- c. kann der Ausgleichskasse weitere Aufgaben übertragen.
 
-Der Regierungsrat:
-a. stellt die Leiterin oder den Leiter der Ausgleichskasse (im Folgenden
-Leitung genannt) mit einem öffentlich-rechtlichen Vertrag an;
-b. legt auf Antrag der Leitung die Höhe der Verwaltungskostenbeiträge fest;
-c. kann der Ausgleichskasse weitere Aufgaben übertragen.
-Art. 4
+###### Art. 4 Zuständiges Departement
 
-Zuständiges Departement
+<sup>1</sup> Das zuständige Departement ist die kantonale Aufsichtsbehörde. Es übt die Aufsicht über die Ausgleichskasse im Verwaltungsbereich aus, soweit Bundesrecht oder andere Bestimmungen nicht etwas anderes vorsehen.
 
-1
+<sup>2</sup> Das zuständige Departement:
 
-Das zuständige Departement ist die kantonale Aufsichtsbehörde. Es übt
-die Aufsicht über die Ausgleichskasse im Verwaltungsbereich aus, soweit
-Bundesrecht oder andere Bestimmungen nicht etwas anderes vorsehen.
+- a. beschliesst auf Antrag der Leitung der Ausgleichskasse und nach Anhörung der Einwohnergemeinden über die Führung der Zweigstellen und deren Aufgaben und Entschädigung;
+- b. bestimmt die Revisionsstelle der Ausgleichskasse;
+- c. kann in Einzelfällen Sonderprüfungen über die Organisation und Administration der Ausgleichskasse anordnen;
+- d. genehmigt, soweit am Kanton, den jährlichen Bericht der Leitung und nimmt vom Revisionsbericht Kenntnis.
 
-2
+###### Art. 5 Leitung
 
-Das zuständige Departement:
-a. beschliesst auf Antrag der Leitung der Ausgleichskasse und nach
-Anhörung der Einwohnergemeinden über die Führung der Zweigstellen
-und deren Aufgaben und Entschädigung;
-b. bestimmt die Revisionsstelle der Ausgleichskasse;
-c. kann in Einzelfällen Sonderprüfungen über die Organisation und
-Administration der Ausgleichskasse anordnen;
-d. genehmigt, soweit am Kanton, den jährlichen Bericht der Leitung und
-nimmt vom Revisionsbericht Kenntnis.
+<sup>1</sup> Die Leitung der Ausgleichskasse führt die Geschäfte und erfüllt alle Aufgaben, die nicht einem anderen Organ vorbehalten sind.
 
-EG zum BG über die Alters- und Hinterlassenenversicherung
+<sup>2</sup> Die Leitung:
 
-Art. 5
+- a. bestimmt die Organisation der Ausgleichskasse;
+- b. stellt das für die Erfüllung der Aufgaben erforderliche Personal an;
+- c. kann die Durchführung der Arbeitgeberkontrolle an eine aussenstehende Revisionsstelle übertragen;
+- d. übt die fachliche Aufsicht über die Zweigstellen aus;
+- e. erstattet dem zuständigen Departement jährlich Bericht.
 
-853.1
+###### Art. 6 Zweigstellen
 
-Leitung
+<sup>1</sup> Jede Einwohnergemeinde bezeichnet eine Zweigstelle.
 
-1
+<sup>2</sup> Mehrere Gemeinden können gemeinsam eine Zweigstelle führen. Die Aufgaben einer Zweigstelle können auch der Ausgleichskasse übertragen werden.
 
-Die Leitung der Ausgleichskasse führt die Geschäfte und erfüllt alle
-Aufgaben, die nicht einem anderen Organ vorbehalten sind.
+<sup>3</sup> Die Aufgaben der Zweigstelle richten sich nach den Anforderungen des Bundesrechts.
 
-2
+<sup>4</sup> Der Einwohnergemeinderat bezeichnet die Zweigstellenleitung unter Vorbehalt der Zustimmung der Leitung der Ausgleichskasse.
 
-Die Leitung:
-a. bestimmt die Organisation der Ausgleichskasse;
-b. stellt das für die Erfüllung der Aufgaben erforderliche Personal an;
-c. kann die Durchführung der Arbeitgeberkontrolle an eine aussenstehende
-Revisionsstelle übertragen;
-d. übt die fachliche Aufsicht über die Zweigstellen aus;
-e. erstattet dem zuständigen Departement jährlich Bericht.
-Art. 6
+###### Art. 7 Revisionsstelle
 
-1
+<sup>1</sup> Die Revisionsstelle führt die Revision gemäss den Anforderungen des Bundesrechts sowie in Bezug auf die Organisation gemäss den Prüfungsgrundsätzen des Kantons durch und erstattet dem zuständigen Departement jährlich Bericht.
 
-Zweigstellen
+###### Art. 8 Personal
 
-Jede Einwohnergemeinde bezeichnet eine Zweigstelle.
+<sup>1</sup> Das Personal wird privatrechtlich nach den Bestimmungen des Schweizerischen Obligationenrechts angestellt.
 
-2
+<sup>2</sup> Das Personal wird bei der Vorsorgeeinrichtung versichert, die für die kantonale Verwaltung bestimmt ist.
 
-Mehrere Gemeinden können gemeinsam eine Zweigstelle führen. Die Aufgaben einer Zweigstelle können auch der Ausgleichskasse übertragen
-werden.
+# 2. Kosten, Haftung und Beiträge
 
-3
+###### Art. 9 Verwaltungskosten der Ausgleichskasse
 
-Die Aufgaben der Zweigstelle richten sich nach den Anforderungen des
-Bundesrechts.
+<sup>1</sup> Die Ausgleichskasse erhebt von den angeschlossenen Mitgliedern Verwaltungskostenbeiträge, die zusammen mit den ihr nach den Bundesvorschriften zustehenden Vergütungen und Zuschüssen ihre Verwaltungskosten decken.
 
-4
+###### Art. 10 Kosten der Zweigstellen
 
-Der Einwohnergemeinderat bezeichnet die Zweigstellenleitung unter
-Vorbehalt der Zustimmung der Leitung der Ausgleichskasse.
-Art. 7
+<sup>1</sup> Die Ausgleichskasse richtet den Einwohnergemeinden für die Führung ihrer Zweigstellen eine angemessene Entschädigung aus, die bei rationeller Organisation und Führung zur Deckung der Kosten ausreicht.
 
-Revisionsstelle
+###### Art. 11 Haftung
 
-Die Revisionsstelle führt die Revision gemäss den Anforderungen des
-Bundesrechts sowie in Bezug auf die Organisation gemäss den
-Prüfungsgrundsätzen des Kantons durch und erstattet dem zuständigen
-Departement jährlich Bericht.
-Art. 8
+<sup>1</sup> Der Kanton haftet weder für Verbindlichkeiten noch für allfällige Verwaltungskostendefizite der Ausgleichskasse. Vorbehalten bleibt die Haftung für Schäden gemäss Art. 70 AHVG[^3].
 
-Personal
+<sup>2</sup> Sofern der Kanton haftet, richtet sich das Rückgriffsrecht auf die verantwortlichen Organe oder das Personal der Ausgleichskasse und Zweigstellen nach dem kantonalen Haftungsgesetz[^4].
 
-1
+###### Art. 12 \* …
 
-Das Personal wird privatrechtlich nach den
-Schweizerischen Obligationenrechts angestellt.
+###### Art. 13 Mindestbeiträge
 
-Bestimmungen
+<sup>1</sup> Über den Erlass gemäss Art. 11 Abs. 2 AHVG[^5] entscheidet die Leitung der Ausgleichskasse nach Anhörung des Einwohnergemeinderates.
 
-des
+<sup>2</sup> Die der Ausgleichskasse durch den Kanton zu entrichtenden AHV-Mindestbeiträge sind vollständig von der Wohnsitzgemeinde zu übernehmen.
 
-2
+# 3. Schluss- und Übergangsbestimmungen
 
-Das Personal wird bei der Vorsorgeeinrichtung versichert, die für die
-kantonale Verwaltung bestimmt ist.
+###### Art. 14 Änderung bisherigen Rechts
 
-II. Kosten, Haftung und Beiträge
-Art. 9
+<sup>1</sup> ...[^6]
 
-Verwaltungskosten der Ausgleichskasse
+###### Art. 15 Aufhebung bisherigen Rechts
 
-Die Ausgleichskasse erhebt von den angeschlossenen Mitgliedern Verwaltungskostenbeiträge, die zusammen mit den ihr nach den Bundesvorschriften zustehenden Vergütungen und Zuschüssen ihre Verwaltungskosten decken.
-Art. 10
+<sup>1</sup> Mit dem Inkrafttreten dieses Einführungsgesetzes werden aufgehoben:
 
-Kosten der Zweigstellen
+- a. das Gesetz betreffend Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 9. Mai 1948[^7];
+- b. die Vollziehungsverordnung zum Gesetz betreffend Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 23. Juli 1948[^8];
+- c. die Ausführungsbestimmungen über das Dienstverhältnis des Personals der kantonalen Ausgleichskasse und der IV-Stelle vom 13. April 1999[^9].
 
-Die Ausgleichskasse richtet den Einwohnergemeinden für die Führung ihrer
-Zweigstellen eine angemessene Entschädigung aus, die bei rationeller
-Organisation und Führung zur Deckung der Kosten ausreicht.
+###### Art. 16 Übergangsbestimmung
 
-EG zum BG über die Alters- und Hinterlassenenversicherung
+<sup>1</sup> Die Bezeichnung der Zweigstellen gemäss Art. 6 Abs. 1 dieses Gesetzes und die Bezeichnung der Zweigstellenleitungen gemäss Art. 6 Abs. 4 dieses Gesetzes müssen bis spätestens 31. Dezember 2002 erfolgt sein.
 
-Art. 11
+<sup>2</sup> Die bisherigen öffentlich-rechtlichen Anstellungsverträge des Personals der Ausgleichskasse sind innert sechs Monaten seit Inkrafttreten dieses Gesetzes unter Besitzstandwahrung in privatrechtliche Verträge umzuwandeln.
 
-853.1
+###### Art. 17 Inkrafttreten
 
-Haftung
+<sup>1</sup> Dieses Gesetz tritt nach der Genehmigung durch den Bund[^10] rückwirkend auf den 1. Januar 2002 in Kraft. Es unterliegt dem fakultativen Referendum[^11].
 
-1
+**Informationen zum Erlass**
 
-Der Kanton haftet weder für Verbindlichkeiten noch für allfällige Verwaltungskostendefizite der Ausgleichskasse. Vorbehalten bleibt die Haftung für
-Schäden gemäss Art. 70 AHVG4.
+Ursprüngliche Fundstelle: OGS 2002, 2, 25 und 85
 
-2
+geändert durch
 
-Sofern der Kanton haftet, richtet sich das Rückgriffsrecht auf die
-verantwortlichen Organe oder das Personal der Ausgleichskasse und
-Zweigstellen nach dem kantonalen Haftungsgesetz5.
-Art. 12
+- das Gesetz über die Umsetzung der Neuverteilung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) vom 29. Juni 2007, in Kraft seit 1. Januar 2008 (OGS 2007, 38)
 
-Finanzierung
+OGS 2002, 2
 
-Der Beitrag im Sinne von Art. 102 bis 106 AHVG6 wird vom Kanton
-getragen.
-Art. 13
+# Änderungstabelle - Nach Beschluss
 
-Mindestbeiträge
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 25.01.2002 | 01.01.2002 | Erlass | Erstfassung | OGS 2002, 2 |
+| 29.06.2007 | 01.01.2008 | Art. 12 | aufgehoben | OGS 2007, 38 |
 
-1
+# Änderungstabelle - Nach Artikel
 
-Über den Erlass gemäss Art. 11 Abs. 2 AHVG7 entscheidet die Leitung der
-Ausgleichskasse nach Anhörung des Einwohnergemeinderates.
-2
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 25.01.2002 | 01.01.2002 | Erstfassung | OGS 2002, 2 |
+| Art. 12 | 29.06.2007 | 01.01.2008 | aufgehoben | OGS 2007, 38 |
 
-Die der Ausgleichskasse durch den Kanton zu entrichtenden AHV-Mindestbeiträge sind vollständig von der Wohnsitzgemeinde zu übernehmen.
-
-III. Schluss- und Übergangsbestimmungen
-Art. 14
-
-Änderung bisherigen Rechts
-
-1
-
-Artikel 1 Absatz 2 der Personalverordnung vom 29. Januar 19988 wird wie
-folgt geändert: Die Vorschriften dieser Verordnung gelten auch für das
-Personal des Kantonsspitals und die Leitung der kantonalen Ausgleichskasse, soweit die Gesetzgebung oder die Anstellungsverträge keine
-abweichenden Vorschriften enthalten.
-
-2
-
-Die Verordnung zum Bundesgesetz über die Invalidenversicherung vom
-19. November 19939 wird wie folgt geändert:
-a. Art. 3
-Regierungsrat
-Der Regierungsrat ist zuständig für:
-a. die Anstellung der Leitung der IV-Stelle;
-b. die Bestellung des Schiedsgerichts nach Art. 26 Abs. 4 IVG und die
-Festsetzung des Verfahrens.
-b. Art. 3a
-Zuständiges Departement
-Das zuständige Departement übt in personeller und organisatorischer
-Hinsicht die Aufsicht aus, soweit sie nicht den Bundesorganen
-übertragen ist.
-c. Art. 4 Abs. 1 und 2
-1
-Die Leitung der IV-Stelle obliegt der Leitung der kantonalen
-Ausgleichskasse.
-2
-Als geschäftsführendes Organ ist die Leitung verantwortlich für die
-Organisation und Führung der IV-Stelle, soweit diese Aufgaben nicht
-ausdrücklich einem andern Organ übertragen sind. Ihr obliegt
-insbesondere:
-a. die Anstellung des Personals;
-b. der Verkehr mit den Bundes-, Durchführungs- und Spezialstellen
-sowie mit den Versicherten;
-c. die wirkungsvolle Zusammenarbeit mit der kantonalen Ausgleichskasse.
-
-EG zum BG über die Alters- und Hinterlassenenversicherung
-
-853.1
-
-d. Art. 5 Abs. 1
-1
-Für die Leitung und das Personal der IV-Stelle gelten die Bestimmungen, die für die Leitung und das Personal der Ausgleichskasse
-gelten.
-Art. 15
-
-Aufhebung bisherigen Rechts
-
-Mit dem Inkrafttreten dieses Einführungsgesetzes werden aufgehoben:
-a. das Gesetz betreffend Einführung des Bundesgesetzes über die Altersund Hinterlassenenversicherung vom 9. Mai 194810;
-b. die Vollziehungsverordnung zum Gesetz betreffend Einführung des
-Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom
-23. Juli 194811,
-c. die Ausführungsbestimmungen über das Dienstverhältnis des Personals
-der kantonalen Ausgleichskasse und der IV-Stelle vom 13. April 199912.
-Art. 16
-
-Übergangsbestimmung
-
-1
-
-Die Bezeichnung der Zweigstellen gemäss Art. 6 Abs. 1 dieses Gesetzes
-und die Bezeichnung der Zweigstellenleitungen gemäss Art. 6 Abs. 4 dieses
-Gesetzes müssen bis spätestens 31. Dezember 2002 erfolgt sein.
-
-2
-
-Die bisherigen öffentlich-rechtlichen Anstellungsverträge des Personals der
-Ausgleichskasse sind innert sechs Monaten seit Inkrafttreten dieses
-Gesetzes unter Besitzstandwahrung in privatrechtliche Verträge umzuwandeln.
-Art. 17
-
-Inkrafttreten
-
-Dieses Gesetz tritt nach der Genehmigung durch den Bund13 rückwirkend
-auf den 1. Januar 2002 in Kraft. Es unterliegt dem fakultativen
-Referendum14.
-
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-
-ABl 2002, 102, sowie Anhang (Abstimmungsvorlage vom 2. Juni 2002, S. 10) und 762
-SR 831.10
-GDB 101
-SR 831.10
-GDB 130.3
-SR 831.10
-SR 831.10
-GDB 141.11
-GDB 853.31
-LB VIII, 213, IX, 75, XI, 365
-LB VIII, 220, IX, 131, X, 381
-LB XXV, 227
-Vom Eidgenössischen Departement des Innern am 16. April 2002 genehmigt
-Gegen das Gesetz wurde das Referendum ergriffen (ABl 2002, 334); das Gesetz
-wurde an der Volksabstimmung vom 2. Juni 2002 angenommen (ABl 2002, 713)
+[^1]: SR 831.10
+[^2]: GDB 101.0
+[^3]: SR 831.10
+[^4]: GDB 130.3
+[^5]: SR 831.10
+[^6]: Die Änderungen bisherigen Rechts sind in den entsprechenden Erlassen nachgeführt und können unter OGS 2002, 2 konsultiert werden
+[^7]: OGS 1950, 78, OGS 1958, 29, OGS 1966, 105
+[^8]: OGS 1950, 80, OGS 1958, 48, OGS 1962, 90
+[^9]: OGS 1999, 72
+[^10]: Vom Eidgenössischen Departement des Innern am 16. April 2002 genehmigt
+[^11]: Gegen das Gesetz wurde das Referendum ergriffen (OGS 2002, 5); das Gesetz wurde an der Volksabstimmung vom 2. Juni 2002 angenommen (OGS 2002, 20)
