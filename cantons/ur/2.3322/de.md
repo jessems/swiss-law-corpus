@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "2.3322"
 title: "REGLEMENT über die Organisation der Regierungs- und der Verwaltungstätigkeit"
 lang: "de"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/181931/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/181932/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32186"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 REGLEMENT
 über die Organisation der Regierungs- und der Verwaltungstätigkeit
 (Organisationsreglement, ORR)
-(vom 29. August 20071; Stand am 1. September 2007)
+(vom 29. August 20071; Stand am 1. Januar 2008)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf Artikel 3, 4, 10, 11, 38, 43, 49 und 85 der Verordnung vom
@@ -106,6 +106,10 @@ RB 40.4101
 2.3322
 Pachtverträge, die vom Regierungsrat oder von der Baudirektion
 genehmigt sind
+d) das Amt für Betrieb Nationalstrassen:4
+- zur Unterzeichnung sämtlicher Verträge über Projektierungsarbeiten
+und Bauleitungen im Tiefbau, die vom Regierungsrat oder von der
+Baudirektion genehmigt sind
 Artikel 4
 
 c) im Bereich der Finanzdirektion
@@ -141,13 +145,19 @@ sind, wenn die einzelne Ausgabe:
 a) nicht mehr als 100 000 Franken beträgt;
 b) regelmässig wiederkehrt, ohne der Direktion einen grossen Ermessensspielraum zu eröffnen, wie Druck- und Bürokosten sowie die Beschaffung von Heizöl, oder
 c) für die Beschaffung von Waren zum Wiederverkauf aufgewendet wird.
-4 Sind die Voraussetzungen nach Absatz 2 oder 3 erfüllt, kann auch das
-Amt über Kredite für seinen Aufgabenbereich verfügen, sofern die zuständige Direktionsvorsteherin oder der zuständige Direktionsvorsteher dem
-allgemein oder im Einzelfall zustimmt.
+___________
+4
+
+Eingefügt durch RRB vom 30. Oktober 2007, in Kraft gesetzt auf den 1. Januar 2008
+(AB vom 30. November 2007).
 
 3
 
 2.3322
+4 Sind die Voraussetzungen nach Absatz 2 oder 3 erfüllt, kann auch das
+
+Amt über Kredite für seinen Aufgabenbereich verfügen, sofern die zuständige Direktionsvorsteherin oder der zuständige Direktionsvorsteher dem
+allgemein oder im Einzelfall zustimmt.
 Artikel 7
 
 b) im Bereich des Regierungsrats
@@ -177,6 +187,19 @@ Gemeindestrassen und für den Gewässerunterhalt, jedoch höchstens
 75 000 Franken im Einzelfall
 c) das Amt für Hochbau:
 - zu Ausgaben von 75 000 Franken pro Einzelgeschäft, das mit Projektierungen, Materiallieferungen, Bauarbeiten oder Liegenschaftsverwaltungen im Hochbau zusammenhängt
+d) das Amt für Betrieb Nationalstrassen:5
+- zu Ausgaben und Vergaben gemäss einem besonderen vom
+Regierungsrat zu erlassenden Reglement
+
+___________
+5
+
+Eingefügt durch RRB vom 30. Oktober 2007, in Kraft gesetzt auf den 1. Januar 2008
+(AB vom 30. November 2007).
+
+4
+
+2.3322
 Artikel 9
 
 d) im Bereich der Bildungs- und Kulturdirektion
@@ -186,16 +209,7 @@ Rahmen des Voranschlags zu folgenden nicht eindeutig bestimmten
 Ausgaben zuständig:
 a) die Direktion:
 - zur Zusicherung und Auszahlung von Beiträgen nach Artikel 19
-Absatz 2 des Reglements über die Förderung des Sports4
-
-___________
-4
-
-RB 10.4113
-
-4
-
-2.3322
+Absatz 2 des Reglements über die Förderung des Sports6
 Artikel 10
 
 e) im Bereich der Finanzdirektion
@@ -230,22 +244,25 @@ g) im Bereich der Justizdirektion
 Über Artikel 6 hinaus sind die Direktion, die Ämter und die Abteilungen im
 Rahmen des Voranschlags zu folgenden nicht eindeutig bestimmten Ausgaben zuständig:
 a) die Direktion:
-- zur Zusicherung und Auszahlung von Kantonsbeiträgen an die
-fachgerechte Erarbeitung und die Änderung von Orts- und
-Zonenplanungen, jedoch höchstens 100 000 Franken im Einzelfall
-- zu Ausgaben von 50 000 Franken pro Einzelgeschäft, das mit der
-Planung im Dienst der Raumplanung oder des Natur- und
-Landschaftsschutzes zusammenhängt
-- zur Zusicherung von Kantonsbeiträgen nach dem Gesetz über den
-Natur- und Heimatschutz5 bis zu einem Betrag von 50 000 Franken
 ___________
-5
+6
 
-RB 10.5101
+RB 10.4113
 
 5
 
 2.3322
+-
+
+zur Zusicherung und Auszahlung von Kantonsbeiträgen an die
+fachgerechte Erarbeitung und die Änderung von Orts- und
+Zonenplanungen, jedoch höchstens 100 000 Franken im Einzelfall
+zu Ausgaben von 50 000 Franken pro Einzelgeschäft, das mit der
+Planung im Dienst der Raumplanung oder des Natur- und
+Landschaftsschutzes zusammenhängt
+zur Zusicherung von Kantonsbeiträgen nach dem Gesetz über den
+Natur- und Heimatschutz7 bis zu einem Betrag von 50 000 Franken
+
 b) das Amt für Raumplanung:
 - zur Zusicherung und Auszahlung der Kantonsbeiträge an die fachgerechte Erarbeitung und die Änderung von Orts- und Zonenplanungen, jedoch höchstens 50 000 Franken im Einzelfall
 - zu Ausgaben von 30 000 Franken pro Einzelgeschäft, das mit der
@@ -278,7 +295,18 @@ a) die Direktion:
 Beschaffung von Ausrüstungsgegenständen
 - zu Ausgaben von 75 000 Franken pro Einzelgeschäft, das mit Projektierungen, Materiallieferungen oder Bauarbeiten im Forstbereich
 zusammenhängt
-- zur Zusicherung und Auszahlung von Subventionen nach der Kantonalen Waldverordnung6, soweit der Beitrag im Einzelfall 75 000 Franken nicht übersteigt
+___________
+7
+
+RB 10.5101
+
+6
+
+2.3322
+-
+
+zur Zusicherung und Auszahlung von Subventionen nach der Kantonalen Waldverordnung8, soweit der Beitrag im Einzelfall 75 000 Franken nicht übersteigt
+
 Artikel 14
 
 i) im Bereich der Volkswirtschaftsdirektion
@@ -286,14 +314,6 @@ i) im Bereich der Volkswirtschaftsdirektion
 Über Artikel 6 hinaus sind die Direktion, die Ämter und die Abteilungen im
 Rahmen des Voranschlags zu folgenden nicht eindeutig bestimmten
 Ausgaben zuständig:
-___________
-6
-
-RB 40.2111
-
-6
-
-2.3322
 a) die Direktion
 - zur Zusicherung von Kantonsbeiträgen nach der Gesetzgebung über
 die Verbesserung der Wohnverhältnisse im Berggebiet, soweit der
@@ -307,7 +327,7 @@ Finanzkontrolle
 Finanzkontrolle ist fachlich unabhängig und untersteht administrativ
 der Finanzdirektion.
 2 Sie erfüllt die Aufgaben, die ihr Artikel 48 der Verordnung über den
-Finanzhaushalt des Kantons Uri7 überträgt. Namentlich besorgt sie:
+Finanzhaushalt des Kantons Uri9 überträgt. Namentlich besorgt sie:
 a) die Finanzaufsicht über die Direktionen mit allen Verwaltungsstellen;
 b) die Finanzaufsicht über die staatlichen Anstalten und Betriebe mit eigener Rechnungsführung;
 c) die formelle Finanzaufsicht über die Gemeinden.
@@ -330,6 +350,17 @@ Direktionsvorsteher. Eine Abteilung ist hierarchisch einem Amt oder dem
 Direktionssekretariat untergeordnet.
 2 Für administrative Belange kann ein Amt auch dem Direktionssekretariat
 unterstellt werden.
+
+___________
+8
+9
+
+RB 40.2111
+RB 3.2111
+
+7
+
+2.3322
 Artikel 17
 
 Direktionsinterne Gliederung
@@ -339,15 +370,6 @@ Direktionsinterne Gliederung
 Organisation der zugeteilten Ämter und Abteilungen. Diese können insbesondere in kleinere Verwaltungseinheiten gegliedert werden.
 2 Die direktionsinterne Gliederung der Ämter und Abteilungen entfaltet keine
 Rechtswirkung nach aussen.
-
-___________
-7
-
-RB 3.2111
-
-7
-
-2.3322
 2. Abschnitt:
 
 Direktionen
@@ -361,20 +383,23 @@ a) Standeskanzlei
 1. Abteilung Stabsstelle
 2. Abteilung Administration
 b) Rechtsdienst
-Artikel 19
+Artikel 1910
 
 Baudirektion (BD)
 
 Die Baudirektion ist wie folgt gegliedert:
 a) Direktionssekretariat
 b) Amt für Tiefbau
-1. Abteilung Stabsstelle
-2. Abteilung Nationalstrassen
-3. Abteilung Kantonsstrassen
-4. Abteilung Betriebe
-5. Abteilung Wasserbau
+1. Abteilung Strassen
+2. Abteilung Betrieb
+3. Abteilung Wasserbau
 c) Amt für Energie
 d) Amt für Hochbau
+e) Amt für Betrieb Nationalstrassen
+1. Abteilung Management Service
+2. Abteilung Elektrotechnik
+3. Abteilung Betrieb
+4. Abteilung Infrastruktur und Baudienste
 Artikel 20
 
 Bildungs- und Kulturdirektion (BKD)
@@ -382,6 +407,15 @@ Bildungs- und Kulturdirektion (BKD)
 Die Bildungs- und Kulturdirektion ist wie folgt gegliedert:
 a) Direktionssekretariat
 b) Amt für Volksschulen
+___________
+10
+
+Fassung gemäss RRB vom 30. Oktober 2007, in Kraft gesetzt auf den 1. Januar 2008
+(AB vom 30. November 2007).
+
+8
+
+2.3322
 c) Amt für Berufsbildung und Mittelschulen
 d) Amt für Beratungsdienste
 1. Abteilung Schulpsychologischer Dienst
@@ -390,10 +424,6 @@ e) Amt für Kultur und Sport
 1. Abteilung Kulturförderung und Jugendarbeit
 2. Abteilung Sport
 f) Amt für Staatsarchiv
-
-8
-
-2.3322
 Artikel 21
 
 Finanzdirektion (FD)
@@ -424,6 +454,10 @@ c) Amt für Soziales
 d) Amt für Umweltschutz
 1. Abteilung Gewässerschutz
 2. Abteilung Immissionsschutz
+
+9
+
+2.3322
 Artikel 23
 
 Justizdirektion (JD)
@@ -438,9 +472,6 @@ c) Amt für das Grundbuch
 d) Beschwerdedienst
 e) Amt für Raumplanung
 1. Abteilung Raumplanung
-9
-
-2.3322
 2. Abteilung Natur- und Heimatschutz
 Artikel 24
 
@@ -466,6 +497,10 @@ e) Amt für Forst und Jagd
 1. Abteilung Forst
 2. Abteilung Jagd
 3. Abteilung Naturgefahren
+
+10
+
+2.3322
 Artikel 25
 
 Volkswirtschaftsdirektion (VD)
@@ -482,9 +517,6 @@ c) Amt für Arbeit und Migration
 1. Abteilung Industrie und Gewerbe
 2. Abteilung Migration
 3. Abteilung Regionale Arbeitsvermittlung
-10
-
-2.3322
 4. Abteilung Arbeitslosenkasse
 d) Amt für Landwirtschaft
 1. Abteilung Landwirtschaft
@@ -513,7 +545,13 @@ der Planung, Organisation und Koordination der Tätigkeit der Direktion sowie be
 jenen der anderen Direktionen und des Regierungsrats koordiniert
 werden
 - nimmt Aufsichtsfunktionen nach den Anordnungen der Direktionsvorsteherin oder des Direktionsvorstehers wahr
-- bearbeitet allgemeine Rechtsetzungs- und Vollzugsaufgaben der
+
+11
+
+2.3322
+-
+
+bearbeitet allgemeine Rechtsetzungs- und Vollzugsaufgaben der
 Direktion
 - besorgt das Personal- und Rechnungswesen der Direktion
 - ist die Informationsstelle der Direktion
@@ -527,9 +565,6 @@ oder der Abteilung
 - die Planung und Organisation des Amts oder der Abteilung
 - die amts- oder abteilungsinterne Information
 - die fachtechnische Information nach aussen
-11
-
-2.3322
 2. Abschnitt:
 
 Aufgaben
@@ -556,8 +591,13 @@ der Kantonsverwaltung und des Regierungsrats
 - Aufgaben nach Artikel 26 dieses Reglements
 2. Abteilung Administration
 - Reisepässe, Fisch- und Jagdpatente
-- Wahlen und Abstimmungen
-- Drucksachenverwaltung (Amtsblatt, Staatskalender, Rechtsbuch
+12
+
+2.3322
+-
+
+Wahlen und Abstimmungen
+Drucksachenverwaltung (Amtsblatt, Staatskalender, Rechtsbuch
 und übrige Drucksachen der Standeskanzlei)
 - Verwaltung des Lotteriefonds
 b) Rechtsdienst
@@ -574,49 +614,43 @@ Baudirektion (BD)
 Der Baudirektion sind folgende Aufgaben zugeteilt:
 a) Direktionssekretariat
 - Kauf und Verkauf von Liegenschaften
-12
-
-2.3322
 - Regelungen von Rechten und Lasten auf Kantonseigentum
 - Betreuung des Archivs
 - Aufgaben nach Artikel 26 dieses Reglements
-b) Amt für Tiefbau
-1. Abteilung Stabsstelle
-- Stabsstelle des Amts für Tiefbau
-- Verkehrswesen
-- Lärmschutz
-- allgemeine Finanzen des Amts und Controlling
-- Administration
-2. Abteilung Nationalstrassen
-- Infrastruktur-Bewirtschaftung
+b) Amt für Tiefbau11
+1. Abteilung Strassen
+- Bewirtschaftung, Infrastruktur und Verkehr
 - Strassenbau
 - Strassenunterhalt
-- Sicherheit
-- Finanzen
-- Labor
-3. Abteilung Kantonsstrassen
-- Infrastruktur-Bewirtschaftung
-- Strassenbau
-- Strassenunterhalt
-- Sicherheit
+- Strassensicherheit
 - Elektromechanik
-- Vermessung
-4. Abteilung Betriebe
-- Betrieb der National- und Kantonsstrassen
-- betriebliches Rechnungswesen
-- kantonale Fachstelle für die Schadenwehr
-- kantonale Fachstelle für Arbeitssicherheit
-5. Abteilung Wasserbau
-- Infrastruktur und Bewirtschaftung der Gewässer
-- Koordination des Hochwasserschutzes
-- Gewässerunterhalt
-- Wasserbau
-- Vollzug der Gesetzgebung über den Wasserbau
-- kantonale Fachstelle für Wasserwirtschaft (ohne Nutzung der
-Wasserkraft)
+- Verkehr
+- Lärmschutz
+- Geomatik
+2. Abteilung Betrieb
+- Betrieb der Kantonsstrassen
+- betriebliche Instandhaltung der Kantonsstrassen
+- Betriebssicherheit der Kantonsstrassen
+- Unterhalt Werkhof
+3. Abteilung Wasserbau
+___________
+11
+
+Fassung gemäss RRB vom 30. Oktober 2007, in Kraft gesetzt auf den 1. Januar 2008
+(AB vom 30. November 2007).
+
 13
 
 2.3322
+-
+
+Bewirtschaftung und Infrastruktur der Gewässer
+Koordination des Hochwasserschutzes
+Wasserbau
+Gewässerunterhalt
+Vollzug der Gesetzgebung über den Wasserbau
+kantonale Fachstelle für Wasserwirtschaft (ohne Nutzung der
+Wasserkraft)
 c) Amt für Energie
 - kantonale Fachstelle für Energiewirtschaft, Nutzung der Wasserkraft
 sowie der Wärme aus Grundwasser und Untergrund
@@ -635,6 +669,12 @@ Ausbau und Unterhalt kantonaler Liegenschaften und Gebäude
 - Bearbeitung der Gebäudeversicherung
 - Fachstelle für die Unterbringung der Kantonsverwaltung
 - Zentralstelle für Büromobiliar der Kantonsverwaltung
+e) Amt für Betrieb Nationalstrassen12
+- Erfüllung der zwischen der Schweizerischen Eidgenossenschaft und
+dem Kanton Uri geschlossenen Leistungsvereinbarung über den
+betrieblichen Unterhalt, den projektfreien baulichen Unterhalt auf den
+Nationalstrassen und ihren Bestandteilen und den Objekten nach
+Unterhalts- und Betriebsperimeter der Gebietseinheit XI.
 Artikel 29
 
 Bildungs- und Kulturdirektion (BKD)
@@ -643,10 +683,21 @@ Der Bildungs- und Kulturdirektion sind folgende Aufgaben zugeteilt:
 a) Direktionssekretariat
 - Bildungsplanung, Koordination und Statistik
 - Beziehungen zu den höheren Schulen
-- Beziehungen zur Musikschule
-- Verhältnis zwischen Kirche und Staat
-- Abrechnungen mit Gemeinden, Kantonen und Bundesstellen
-- Vollzug der Gesetzgebung über die Stipendien und die Beratung in
+___________
+12
+
+Eingefügt durch RRB vom 30. Oktober 2007, in Kraft gesetzt auf den 1. Januar 2008
+(AB vom 30. November 2007).
+
+14
+
+2.3322
+-
+
+Beziehungen zur Musikschule
+Verhältnis zwischen Kirche und Staat
+Abrechnungen mit Gemeinden, Kantonen und Bundesstellen
+Vollzug der Gesetzgebung über die Stipendien und die Beratung in
 Stipendienfragen
 - Aufgaben nach Artikel 26 dieses Reglements
 b) Amt für Volksschulen
@@ -657,9 +708,6 @@ b) Amt für Volksschulen
 - Schulkoordination und -entwicklung
 - Schulanlagen
 - Ansprechstelle für Integrationsfragen
-14
-
-2.3322
 c) Amt für Berufsbildung und Mittelschulen
 - Vollzug der Gesetzgebung über die Berufsbildung und die Mittelschule
 - Kontakte zu den Berufsfachschulen und zur Kantonalen Mittelschule
@@ -669,8 +717,7 @@ und Betreuung der entsprechenden Schulabkommen und Konkordate
 - Erwachsenenbildung
 d) Amt für Beratungsdienste
 1. Abteilung Schulpsychologischer Dienst
-- allgemeine Beratung bei erzieherischen und schulischen
-Problemen
+- allgemeine Beratung bei erzieherischen und schulischen Problemen
 - individuelle Abklärungen, Beratungen und Behandlungen
 - kantonale Fachstelle für Kindesschutz
 2. Abteilung Berufs-, Studien- und Laufbahnberatung
@@ -680,6 +727,10 @@ Problemen
 - Zusammenarbeit mit den Schulen bei der Vorbereitung auf
 Berufswahl und Studium
 - Lehrstellennachweis
+
+15
+
+2.3322
 e) Amt für Kultur und Sport
 1. Abteilung Kulturförderung und Jugendarbeit
 - Planung, Koordination und Beiträge in den Bereichen Kulturförderung und Jugendarbeit
@@ -696,19 +747,13 @@ Kantonsverwaltung und der kantonalen Behörden sowie deren
 Kommissionen
 - Übernahme, Erschliessung, Archivierung und Verwaltung von
 angebotenen archivwürdigen nicht staatlichen Unterlagen
-15
-
-2.3322
--
-
-Betreuung archivischer Sammlungen
-Pflege und Erhaltung des gesamten Archivguts
-Auskunft und Beratung in Archivfragen für Kantonsverwaltung,
+- Betreuung archivischer Sammlungen
+- Pflege und Erhaltung des gesamten Archivguts
+- Auskunft und Beratung in Archivfragen für Kantonsverwaltung,
 kantonale Behörden und Dritte
-wissenschaftliche und publizistische Tätigkeit
-Äufnung und Verwaltung der «Kantonalen Kunst- und KulturgutSammlung Uri»
-Ausstellungen zu Kunst und Kultur
-
+- wissenschaftliche und publizistische Tätigkeit
+- Äufnung und Verwaltung der «Kantonalen Kunst- und KulturgutSammlung Uri»
+- Ausstellungen zu Kunst und Kultur
 Artikel 30
 
 Finanzdirektion (FD)
@@ -722,8 +767,10 @@ jenem zum Bund
 - administrative Verbindungsstelle zur UKB
 - Bearbeitung und Koordination der Sach- und Haftpflichtversicherungen
 - Sekretariat der Gebäudeversicherungskommission
-- Bewirtschaftung der Aktiv- und Passivkapitalien des Kantons,
-einschliesslich der Beschaffung kurz-, mittel- und langfristiger Mittel
+- Bewirtschaftung der Aktiv- und Passivkapitalien des Kantons, einschliesslich der Beschaffung kurz-, mittel- und langfristiger Mittel
+16
+
+2.3322
 - Vollzug des kantonalen Finanz- und Lastenausgleichs
 - kantonale Fachstelle für Statistik
 - Aufgaben nach Artikel 26 dieses Reglements
@@ -737,10 +784,6 @@ b) Amt für Finanzen
 - Debitorenbewirtschaftung, einschliesslich Gerichte und Steuern
 - Bearbeitung der Betreibungen, Rechtsöffnungen und Verwertungen
 - Gewährung von Zahlungsaufschub, Teilzahlung und Erlass
-
-16
-
-2.3322
 c) Amt für Personal
 1. Abteilung Personal
 - Bearbeiten der Grundlagen und Instrumente zur Gewinnung,
@@ -761,13 +804,12 @@ Kantons Uri
 d) Amt für Informatik
 - Erstellen des Informatikbudgets und Bearbeitung von Verträgen;
 Entwicklung von IT-Strategien, Methoden und Standards
-- Projektmanagement und Controlling sowie Führung eines ITProjektportfolios, Koordination mit andern Kantonen und Dritten im
-Bereich
-der
-gemeinsamen
-Softwareentwicklung
-sowie
-Synergienutzung im gesamten IT-Bereich
+- Projektmanagement und Controlling sowie Führung eines IT-Projektportfolios, Koordination mit andern Kantonen und Dritten im Bereich
+17
+
+2.3322
+der gemeinsamen Softwareentwicklung sowie Synergienutzung im
+gesamten IT-Bereich
 - Netzwerke: Aufbau und Betrieb von Netzwerken, Treffen von ITSicherheitsmassnahmen
 - Installation, Betrieb und Unterhalt von Serversystemen sowie
 Betreuung der Kernapplikationen, Installation und Administration von
@@ -779,10 +821,6 @@ e) Amt für Steuern
 - Veranlagung der direkten Steuern der natürlichen Personen
 - Veranlagung der Verrechnungssteuern
 - Repartitionen der direkten Bundessteuern
-
-17
-
-2.3322
 2. Abteilung juristische Personen und Sondersteuern
 - Veranlagung der direkten Steuern der juristischen Personen
 - Veranlagung der Grundstückgewinnsteuern
@@ -797,9 +835,19 @@ e) Amt für Steuern
 - Bearbeitung der Grundstückschätzungen
 - Sekretariat der Grundstückschätzungskommission
 f) Pensionskasse Uri
-- Vollzug der Verordnung über die Pensionskasse Uri8
-- Vollzug der Verordnung über die Vorsorge für Mitglieder des
-Regierungsrates9
+- Vollzug der Verordnung über die Pensionskasse Uri13
+- Vollzug der Verordnung über die Vorsorge für Mitglieder des Regierungsrates14
+
+___________
+13
+14
+
+RB 2.4221
+RB 2.3325
+
+18
+
+2.3322
 Artikel 31
 
 Gesundheits- Sozial- und Umweltdirektion (GSUD)
@@ -819,19 +867,7 @@ Bereich des Gesundheitswesens
 - Vollzug der Gesetzgebung über das Kantonsspital Uri
 - Vollzug der Gesetzgebung über die Krankenversicherung
 - Vollzug der Prämienverbilligung in der obligatorischen Krankenversicherung
-___________
-8
-9
-
-RB 2.4221
-RB 2.3325
-
-18
-
-2.3322
--
-
-Vollzug der Gesetzgebung über die Bekämpfung übertragbarer
+- Vollzug der Gesetzgebung über die Bekämpfung übertragbarer
 Krankheiten des Menschen
 - Vollzug der Gesetzgebung über Lebensmittel- und Gebrauchsgegenstände
 - Vollzug der Gesetzgebung über die Betäubungsmittel
@@ -840,40 +876,34 @@ Krankheiten des Menschen
 - Bearbeitung von Fragen der Gesundheitsförderung und der Statistik
 - Bearbeitung von Fragen der Suchtbekämpfung sowie Verwaltung des
 Suchtmittelfonds
-- administrative Verbindungsstelle zur Kantonsärztin oder zum
-Kantonsarzt
+- administrative Verbindungsstelle zur Kantonsärztin oder zum Kantonsarzt
 c) Amt für Soziales
 - Bearbeitung allgemeiner Rechtsetzungs- und Vollzugsaufgaben im
 Bereich der Sozialhilfe und Alimentenbevorschussung
 - Aufsicht im Bereich der Sozialhilfe
 - Planung und Koordination der öffentlichen und privaten Angebote der
 Sozialhilfe
-- Vollzug der Gesetzgebung über die Zuständigkeit für die
-Unterstützung Bedürftiger
+- Vollzug der Gesetzgebung über die Zuständigkeit für die Unterstützung Bedürftiger
 - Koordination der Betreuung und Unterbringung von Asylsuchenden
 und Flüchtlingen
-- Verbindungsstelle gemäss Interkantonaler Vereinbarung für soziale
-Einrichtungen10
+19
+
+2.3322
+-
+
+Verbindungsstelle gemäss Interkantonaler Vereinbarung für soziale
+Einrichtungen15
 - Aufsicht im Bereich der Vormundschaft
 - Aufsicht über die Beratungsstelle der Opferhilfe sowie der Ehe-,
 Familien- und Schwangerschaftsberatung
 - Vollzug der Gesetzgebung über die kollektiven Leistungen der
 Invalidenversicherung
-- Vollzug der Gesetzgebung über Baubeiträge nach dem
-Sozialhilfegesetz im Bereich der Behindertenheime und -werkstätten
+- Vollzug der Gesetzgebung über Baubeiträge nach dem Sozialhilfegesetz im Bereich der Behindertenheime und -werkstätten
 - administrative Verbindungsstelle zum Sozialdienst Uri
 d) Amt für Umweltschutz
 - Bearbeitung allgemeiner Fragen aus dem Bereich des Umweltschutzes
 - Information und Beratung von Öffentlichkeit, Behörden und Kantonsverwaltung im Bereich des Umweltschutzes
 - UVP-Fachstelle
-___________
-10
-
-RB 20.3481
-
-19
-
-2.3322
 - Fischereiverwaltung
 - kantonale Fachstelle ABC-Schutzdienst (ABCSD)
 - Vollzug der Gesetzgebung über die Schadenwehr
@@ -900,14 +930,26 @@ Laserstrahlen, Lichtschutz, Sonderabfälle, Altlasten und
 Störfallvorsorge sowie Bearbeitung allgemeiner Fragen aus
 diesen Bereichen
 - Führung verschiedener Kataster wie Risikokataster, Kataster der
+___________
+15
+
+RB 20.3481
+
+20
+
+2.3322
+
+-
+
 belasteten Standorte und Emissionskataster sowie verschiedener
 Verzeichnisse wie das Sonderabfallverzeichnis
-- Vollzug der Gefahrgutbeauftragtenverordnung11 zusammen mit
+Vollzug der Gefahrgutbeauftragtenverordnung16 zusammen mit
 der Kantonspolizei
-- Vollzug der Strahlenschutzgesetzgebung im Bereich Radon
-- Vollzug der Gesetzgebung über den Schutz vor gefährlichen
+Vollzug der Strahlenschutzgesetzgebung im Bereich Radon
+Vollzug der Gesetzgebung über den Schutz vor gefährlichen
 Stoffen und Zubereitungen
-- Vollzug der Gesetzgebung über die Gentechnik im ausserhumanen Bereich
+Vollzug der Gesetzgebung über die Gentechnik im ausserhumanen Bereich
+
 Artikel 32
 
 Justizdirektion (JD)
@@ -916,18 +958,8 @@ Der Justizdirektion sind folgende Aufgaben zugeteilt:
 a) Direktionssekretariat
 - Dienstaufsicht über die Gerichtsverwaltung, die Staats- und Jugendanwaltschaft, die Verhörrichterinnen oder Verhörrichter und die
 beauftragte Person für Datenschutz
-___________
-11
-
-SR 741.622
-
-20
-
-2.3322
--
-
-administrative Verbindungsstelle zur Lisag
-administrative Verbindungsstelle zur Gerichts- und Justizverwaltung
+- administrative Verbindungsstelle zur Lisag
+- administrative Verbindungsstelle zur Gerichts- und Justizverwaltung
 (Gerichtskanzlei, Konkursamt, Staatsanwaltschaft, Jugendanwaltschaft, Verhörrichter)
 - administrative Betreuung der Vermessungsaufsicht
 - Aufgaben nach Artikel 26 dieses Reglements
@@ -938,7 +970,7 @@ b) Amt für Justiz
 - Betrieb des Straf- und Untersuchungsgefängnisses
 - administrative Betreuung der Bewährungshilfe
 - kantonale Koordinationsstelle nach der Verordnung über das
-Strafregister12
+Strafregister17
 2. Abteilung Justiz und Handelsregister
 - Erteilung der Bewilligungen im Abstimmungswesen
 - Gebührenerlass, -stundung und -abschreibung im Bereich der
@@ -947,8 +979,20 @@ Justiz
 - Notariat
 - Behandlung von Entschädigungs- und Genugtuungsgesuchen
 nach der Gesetzgebung über die Hilfe an Opfer von Straftaten
-- Verbindung zur Fachstelle des Bunds für Rassismusbekämpfung
-- Führung des Registers über die öffentlich-rechtlichen und
+___________
+16
+17
+
+SR 741.622
+SR 331
+
+21
+
+2.3322
+-
+
+Verbindung zur Fachstelle des Bunds für Rassismusbekämpfung
+Führung des Registers über die öffentlich-rechtlichen und
 privatrechtlichen Körperschaften nach kantonalem Recht
 3. Abteilung Bürgerrecht und Zivilstand (Zivilstandsamt Uri)
 - Bearbeitung der Adoptions- und Namensänderungsgesuche
@@ -962,15 +1006,7 @@ Eintragung der Partnerschaft
 - Bearbeitung der im Ausland erfolgten Zivilstandsereignisse
 - Vollzug der Gesetzgebung über die berufliche Vorsorge
 (kantonale BVG-Aufsichtsbehörde) im Rahmen des Konkordats
-___________
-12
-
-SR 331
-
-21
-
-2.3322
-über die Zentralschweizer BVG- und Stiftungsaufsicht13
+über die Zentralschweizer BVG- und Stiftungsaufsicht18
 c) Amt für das Grundbuch
 - Führung des Grundbuchs
 - Führung des Schiffsregisters
@@ -991,6 +1027,14 @@ Bereich der Raumplanung
 - kantonale Fachstelle für Bauten ausserhalb der Bauzone
 - Vollzug der Fuss- und Wanderweggesetzgebung
 - kantonale Koordinationsstelle für Bikefragen
+___________
+18
+
+RB 9.3102
+
+22
+
+2.3322
 2. Abteilung Natur- und Landschaftsschutz
 - kantonale Fachstelle für den Naturschutz, Heimatschutz und die
 Denkmalpflege
@@ -1005,22 +1049,10 @@ regionaler Bedeutung
 - Beurteilung von kommunalen Nutzungs- und Sondernutzungsplänen hinsichtlich Natur- und Heimatschutz, Denkmalpflege und
 Ortsbildschutz
 - Sicherstellung der Zusammenarbeit mit der kantonalen Fachstelle
-___________
-13
-
-RB 9.3102
-
-22
-
-2.3322
--
-
 für Kulturgüterschutz
-Information der Öffentlichkeit über die Bedeutung und den
-Zustand von Natur und Landschaft
-Sekretariat der Natur- und Heimatschutzkommission
-Sekretariat der Reussdeltakommission
-
+- Information der Öffentlichkeit über die Bedeutung und den Zustand von Natur und Landschaft
+- Sekretariat der Natur- und Heimatschutzkommission
+- Sekretariat der Reussdeltakommission
 Artikel 33
 
 Sicherheitsdirektion (SID)
@@ -1039,7 +1071,12 @@ b) Amt für Kantonspolizei
 - allgemeine Stabsdienste für das Polizeikommando
 - Personal, Organisation, Ausbildung und Information für das Polizeikommando
 - allgemeine Sekretariatsdienste für die Kantonspolizei
-- Vollzug der Gesetzgebung über die besondere Sicherheitspolizei,
+23
+
+2.3322
+-
+
+Vollzug der Gesetzgebung über die besondere Sicherheitspolizei,
 wie Waffenhandel und Sprengstoff
 - Bearbeitung der Bussenverfügungen, namentlich im Bereich des
 Strassenverkehrsrechts und Gastwirtschaftsgesetzes
@@ -1054,10 +1091,6 @@ ZGB)
 - Polizeibehörde und Polizeistelle für Massnahmen nach der
 Gesetzgebung über Massnahmen zur Wahrung der inneren
 Sicherheit
-
-23
-
-2.3322
 3. Abteilung Verkehrspolizei
 - Regelung, Überwachung und Kontrolle des Strassen- und Schiffsverkehrs
 - Massnahmen zur Verhütung von Verkehrsunfällen, insbesondere
@@ -1069,15 +1102,25 @@ Verkehrserziehung
 c) Amt für Strassen- und Schiffsverkehr
 1. Abteilung Massnahmen und Bewilligungen
 - Vollzug der Gesetzgebung über den Strassenverkehr
-- Vollzug der Verordnung über das automatisierte Administrativmassnahmen- Register14
+- Vollzug der Verordnung über das automatisierte Administrativmassnahmen- Register19
 - Vollzug der Verordnung über die Beförderung gefährlicher Güter
-auf der Strasse15
+auf der Strasse20
 - Vollzug der Ausführungsbestimmungen zur Gesetzgebung über
 die Luftfahrt
 - Erteilen von Sonderbewilligungen für Ausnahmefahrzeuge und
 -transporte
-- Erteilen von Bewilligungen für die Durchfahrt durch den Gotthardtunnel mit gefährlichen Gütern
-- Verfügung von Administrativmassnahmen bei Motorfahrzeugführerinnen und Motorfahrzeugführern sowie Schiffsführerinnen
+- Erteilen von Bewilligungen für die Durchfahrt durch den Gotthard___________
+19
+20
+
+SR 741.55
+SR 741.621
+
+24
+
+2.3322
+tunnel mit gefährlichen Gütern
+Verfügung von Administrativmassnahmen bei Motorfahrzeugführerinnen und Motorfahrzeugführern sowie Schiffsführerinnen
 und Schiffsführern
 - Erteilen von Bewilligungen für Luftfahrzeuge im Einzelfall oder auf
 unbestimmte Zeit für Luftfahrzeuge mit motorischem Antrieb
@@ -1091,21 +1134,11 @@ von Luftfahrzeugen zu Reklame- und Propagandazwecken
 2. Abteilung Verkehrszulassung
 - Vollzug der Gesetzgebung über den Strassenverkehr
 - Vollzug der Gesetzgebung über die Strassenverkehrssteuer
-___________
-14
-15
-
-SR 741.55
-SR 741.621
-
-24
-
-2.3322
-Vollzug der Verkehrsversicherungsverordnung16
-Vollzug der Verkehrsregelnverordnung17
-Vollzug der Verordnung über die Zulassung von Personen und
-Fahrzeugen zum Strassenverkehr18
-- Vollzug der Verordnung über eine leistungsabhängige Schwerverkehrsabgabe19
+- Vollzug der Verkehrsversicherungsverordnung21
+- Vollzug der Verkehrsregelnverordnung22
+- Vollzug der Verordnung über die Zulassung von Personen und
+Fahrzeugen zum Strassenverkehr23
+- Vollzug der Verordnung über eine leistungsabhängige Schwerverkehrsabgabe24
 - Immatrikulation von Fahrzeugen
 - Erteilen von Lernfahr- und Führerausweisen
 - Disposition von Führer-, Fahrzeug-, Schiffsführer- und Schiffsprüfungen
@@ -1119,8 +1152,24 @@ Schiffsverkehr
 - Vollzug der Gesetzgebung über den Strassenverkehr
 - Vollzug der Gesetzgebung über die Binnenschifffahrt
 - Vollzug der Verordnung über die technischen Anforderungen an
-Strassenfahrzeuge20
-- Vollzug der Verordnung über technische Anforderungen an Transportmotorwagen und deren Anhänger21
+___________
+-
+
+21
+
+SR 741.31
+SR 741.11
+23
+SR 741.51
+24
+SR 641.811
+22
+
+25
+
+2.3322
+Strassenfahrzeuge25
+- Vollzug der Verordnung über technische Anforderungen an Transportmotorwagen und deren Anhänger26
 - Durchführung von Fahrzeugprüfungen
 - Abnahme von theoretischen und praktischen Fahrzeugführer- und
 Schiffsführerprüfungen
@@ -1131,29 +1180,9 @@ Schiffsführerprüfungen
 - Erstellen von Expertisen
 4. Abteilung Eichstätte
 - Vollzug der Verordnung über die Aufgaben und Befugnisse der
--
-
-___________
-16
-
-SR 741.31
-SR 741.11
-SR 741.51
-19
-SR 641.811
-20
-SR 741.41
-21
-SR 741.412
-17
-18
-
-25
-
-2.3322
-Kantone im Messwesen22
+Kantone im Messwesen27
 - Vollzug der Verordnung über die Eich- und Kontrollgebühren im
-Messwesen23
+Messwesen28
 - Eichung (amtliche Prüfung und Stempelung) im zuständigen
 Eichkreis (Messmittel in Handel und Verkehr sowie Abgasmessgeräte)
 - Nachschau über die Verwendung der Messmittel
@@ -1162,14 +1191,32 @@ Eichkreis (Messmittel in Handel und Verkehr sowie Abgasmessgeräte)
 Massbehältnissen
 5. Abteilung Arbeits- und Ruhezeitkontrolle
 - Vollzug der Verordnung über die Arbeits- und Ruhezeit der
-berufsmässigen Motorfahrzeugführer und -führerinnen24
+berufsmässigen Motorfahrzeugführer und -führerinnen29
 - Vollzug der Verordnung über die Arbeits- und Ruhezeit der
-berufsmässigen Führer von leichten Personentransportfahrzeugen und schweren Personenwagen25
+berufsmässigen Führer von leichten Personentransportfahrzeugen und schweren Personenwagen30
 - Durchführung von Betriebskontrollen bei Betrieben, die der
 Gesetzgebung über die Arbeits- und Ruhezeitkontrolle unterstehen
 - Durchführung von Strassenkontrollen bei den berufsmässigen
 Führerinnen und Führern von leichten Personentransportfahrzeugen und schweren Personenwagen über die Einhaltung der
 Vorschriften
+___________
+25
+
+SR 741.41
+SR 741.412
+SR 941.292
+28
+SR 941.298
+29
+SR 822.221
+30
+SR 822.222
+26
+27
+
+26
+
+2.3322
 d) Amt für Militär und Bevölkerungsschutz
 1. Abteilung Kreiskommando
 - Vollzug der mit dem Kreiskommando verbundenen Aufgaben
@@ -1178,32 +1225,14 @@ Uri
 - Kontakt mit den Bundesämtern, militärischen Kommandostellen
 und zugewiesenen Truppenkommandanten
 - Vollzug der Verordnungen über die Rekrutierung
-- Vollzug der Verordnung über die Militärdienstpflicht26
+- Vollzug der Verordnung über die Militärdienstpflicht31
 - Vollzug der Gesetzgebung über das militärische Kontrollwesen
 - Entlassung von Armeeangehörigen aus der Militärdienstpflicht
 - Vollzug der Gesetzgebung über die Wehrpflicht und den
 Wehrpflichtersatz
-___________
-22
-
-SR 941.292
-SR 941.298
-24
-SR 822.221
-25
-SR 822.222
-26
-SR 512.21
-23
-
-26
-
-2.3322
--
-
-Sicherstellung des EDV-Supports im Amt und PISA-Koordination
-Unterstützung der Kontrollführung im Zivilschutz
-Überwachung und Koordination des Materialflusses bei den
+- Sicherstellung des EDV-Supports im Amt und PISA-Koordination
+- Unterstützung der Kontrollführung im Zivilschutz
+- Überwachung und Koordination des Materialflusses bei den
 Aufträgen der Gruppe Rüstung und der damit verbundenen
 Auftragserteilung an Dritte
 - Verwaltung, Lagerung, Unterhalt und Instandstellung der historischen kantonalen Kostüme, Flaggen und Fahnen und des kantonalen Jugend + Sport-Materials
@@ -1219,9 +1248,17 @@ technischer Hinsicht
 - Führung der kantonalen Zivilschutzstelle Uri
 - Koordination, Überwachung und Einsatzbereitschaft des Zivilschutzmaterials
 - Beratung der Behörden und Gemeindeführungsstäbe in Zivilschutzfragen
+___________
+31
+
+SR 512.21
+
+27
+
+2.3322
 3. Abteilung Feuerschutz
 - Vollzug der Gesetzgebung über den Feuerschutz
-- Vollzug des Reglements über den kantonalen Feuerlöschfonds27
+- Vollzug des Reglements über den kantonalen Feuerlöschfonds32
 - Erlass von Weisungen im Bereich der Feuerwehren im Kanton Uri
 - Koordination und Überwachung der materiellen Ausrüstung der
 Stützpunkt- und Gemeindefeuerwehren
@@ -1232,14 +1269,6 @@ Feuerwehr
 - Bewirtschaftung der Ausbildungsinfrastruktur und Belegung des
 Zivilschutz-Ausbildungszentrums «Krump»
 - Unterstützung bei der kantonalen Zivilschutzausbildung
-___________
-27
-
-RB 30.3313
-
-27
-
-2.3322
 e) Amt für Forst und Jagd
 1. Abteilung Forst
 - Vollzug der Gesetzgebung über den Wald
@@ -1260,6 +1289,15 @@ deren Aufforstungen
 - Beobachtung, Kartierung und Beurteilung von Naturgefahren
 sowie Führung des Ereigniskatasters
 - Durchführung von Gletschermessungen
+
+___________
+32
+
+RB 30.3313
+
+28
+
+2.3322
 Artikel 34
 
 Volkswirtschaftsdirektion (VD)
@@ -1269,26 +1307,14 @@ a) Direktionssekretariat
 - Behandlung allgemeiner Fragen aus dem Bereich des Tourismus
 - Vollzug der Gesetzgebung über die Investitionshilfe und die Hotelund Kurortförderung in Berggebieten
 - kantonale Fachstelle gemäss Bundesgesetz über Investitionshilfe für
-Berggebiete28
+Berggebiete33
 - NEAT-Koordinationsstelle
 - Aufgaben nach Artikel 26 dieses Reglements
 b) Amt für Wirtschaft und öffentlichen Verkehr
 1. Abteilung wirtschaftliche Entwicklung
 - Bearbeitung allgemeiner Fragen aus dem Bereich der Wirtschaftspolitik
-- Vollzug des Wirtschaftsförderungsgesetzes29
-___________
-28
-29
-
-SR 901.1
-RB 70.1611
-
-28
-
-2.3322
--
-
-Vollzug der Gesetzgebung zugunsten wirtschaftlicher Erneuerungsgebiete
+- Vollzug des Wirtschaftsförderungsgesetzes34
+- Vollzug der Gesetzgebung zugunsten wirtschaftlicher Erneuerungsgebiete
 - Vollzug der Gesetzgebung über steuerbegünstigte Arbeitsbeschaffungsreserven
 - Vollzug der Gesetzgebung über den Erwerb von Grundstücken
 durch Personen im Ausland
@@ -1298,7 +1324,7 @@ allgemeiner Fragen aus diesem Bereich
 - Förderung der Heimarbeit mit Berücksichtigung der Randregionen
 3. Abteilung Mietrecht
 - Vollzug der gesetzlichen Aufgaben nach dem Reglement zum
-Miet- und Pachtrecht im Obligationenrecht30
+Miet- und Pachtrecht im Obligationenrecht35
 - Beratungsstelle für Mieter und Vermieter in allen Mietrechtsfragen
 - Sekretariat der kantonalen Schlichtungsbehörde
 4. Abteilung öffentlicher Verkehr
@@ -1306,6 +1332,18 @@ Miet- und Pachtrecht im Obligationenrecht30
 Verkehrs
 - Vollzug der Gesetzgebung über die Förderung des öffentlichen
 Verkehrs
+___________
+33
+34
+35
+
+SR 901.1
+RB 70.1611
+RB 9.4222
+
+29
+
+2.3322
 5. Kantonale Zentralstelle für wirtschaftliche Landesversorgung
 - Vollzug der Gesetzgebung über die wirtschaftliche Landesversorgung, soweit nicht eine andere Verwaltungsstelle ausdrücklich
 damit beauftragt ist
@@ -1323,16 +1361,8 @@ der Schwarzarbeit
 - Vollzug der Gesetzgebung über die Arbeit in Industrie, Gewerbe
 und Handel
 - Melden von Verstössen gegen die Umweltschutzgesetzgebung
-___________
-30
-
-RB 9.4222
-
-29
-
-2.3322
 bei Betrieben, die dem Arbeitsgesetz unterstellt sind
-Vollzug der Sprengstoffgesetzgebung im Bereich der Lagerung
+- Vollzug der Sprengstoffgesetzgebung im Bereich der Lagerung
 von Sprengmitteln und pyrotechnischen Gegenständen
 - Vollzug der Gesetzgebung über den Arbeitnehmerschutz im
 Bereich des Unfallversicherungsgesetzes
@@ -1347,10 +1377,18 @@ Bereich des Unfallversicherungsgesetzes
 - Auskunftsstelle für Ausländerfragen
 - Vollzug der Gesetzgebung über Ausländerinnen und Ausländer
 - Teilvollzug der Gesetzgebung über das Asylwesen
-- Vollzug der Verordnung über die Einführung des freien Personenverkehrs31
+- Vollzug der Verordnung über die Einführung des freien Personenverkehrs36
+___________
+36
+
+SR 142.203
+
+30
+
+2.3322
 3. Abteilung Regionale Arbeitsvermittlung
 - Beratungsstelle für Arbeitgeberinnen oder Arbeitgeber und Stellensuchende
-- regionale Arbeitsvermittlungsstelle gemäss Arbeitslosenversicherungsgesetz32
+- regionale Arbeitsvermittlungsstelle gemäss Arbeitslosenversicherungsgesetz37
 - Vermittlungsstelle von arbeitsmarktlichen Massnahmen
 4. Abteilung Arbeitslosenkasse
 - Beratungsstelle für alle Entschädigungsarten der Arbeitslosenversicherung
@@ -1360,24 +1398,10 @@ d) Amt für Landwirtschaft
 1. Abteilung Landwirtschaft
 - Bearbeitung allgemeiner Agrarfragen
 - Agrardatenerfassung und -verwaltung gemäss Verordnung über
-die Erhebung und Bearbeitung von landwirtschaftlichen Daten33
+die Erhebung und Bearbeitung von landwirtschaftlichen Daten38
 - Vollzug der allgemeinen Direktzahlungen, Sömmerungsbeiträge
-sowie Beiträge an den ökologischen Ausgleich und den landwirt___________
--
-
-31
-32
-33
-
-SR 142.203
-SR 837.0
-SR 919.117.71
-
-30
-
-2.3322
-schaftlichen Naturschutz (ohne ökologischen Leistungsausweis)
-Vollzug der Gesetzgebung über die Landwirtschaft im Allgemeinen sowie über das bäuerliche Boden- und Pachtrecht
+sowie Beiträge an den ökologischen Ausgleich und den landwirtschaftlichen Naturschutz (ohne ökologischen Leistungsausweis)
+- Vollzug der Gesetzgebung über die Landwirtschaft im Allgemeinen sowie über das bäuerliche Boden- und Pachtrecht
 - Vollzug der Massnahmen auf dem Gebiet der Viehwirtschaft
 - Vollzug der Gesetzgebung über die wirtschaftliche Landesversorgung im Bereich der landwirtschaftlichen Produktion
 - Zentralstelle für den freiwilligen Landdienst
@@ -1388,21 +1412,34 @@ Vollzug der Gesetzgebung über die Landwirtschaft im Allgemeinen sowie über das
 - landwirtschaftliche Kurse und Weiterbildung
 - Vollzug des ökologischen Leistungsnachweises, der ökologischen
 Direktzahlungen (ohne ökologischer Ausgleich), des Biolandbaus
-sowie der Öko-Qualitätsverordnung34
+sowie der Öko-Qualitätsverordnung39
 - kantonale Zentralstelle für Pflanzenschutz
 3. Abteilung Meliorationen
 - Vollzug der Gesetzgebung über Strukturverbesserungen und
 Betriebshilfe in der Landwirtschaft
-- Vorbereitung und Verwirklichung von Strukturverbesserungsprojekten
-- Beobachtung, Kartierung und Beurteilung von Naturgefahren im
-Alp- und Weidegebiet
-- Vollzug der Gesetzgebung über die Verbesserung der Wohnverhältnisse im Berggebiet
-- Vollzug der Gesetzgebung über die Luftseilbahn- und Skiliftkontrolle sowie über die Flughindernisse
-- Vollzug der Gesetzgebung über die Hilfe bei nicht versicherbaren
-Elementarschäden
-- Vollzug der Gesetzgebung über den sozialen Wohnungsbau und
-die Eigentumsförderung
+___________
+37
+38
+39
+
+SR 837.0
+SR 919.117.71
+SR 910.14
+
+31
+
+2.3322
 -
+
+Vorbereitung und Verwirklichung von Strukturverbesserungsprojekten
+Beobachtung, Kartierung und Beurteilung von Naturgefahren im
+Alp- und Weidegebiet
+Vollzug der Gesetzgebung über die Verbesserung der Wohnverhältnisse im Berggebiet
+Vollzug der Gesetzgebung über die Luftseilbahn- und Skiliftkontrolle sowie über die Flughindernisse
+Vollzug der Gesetzgebung über die Hilfe bei nicht versicherbaren
+Elementarschäden
+Vollzug der Gesetzgebung über den sozialen Wohnungsbau und
+die Eigentumsförderung
 
 4. Kapitel
 
@@ -1413,18 +1450,8 @@ Artikel 35
 Aufhebung bisherigen Rechts
 
 Das Reglement vom 28. Februar 1983 über die Organisation der
-Regierungs- und der Verwaltungstätigkeit (Organisationsreglement)35 wird
+Regierungs- und der Verwaltungstätigkeit (Organisationsreglement)40 wird
 aufgehoben.
-___________
-34
-35
-
-SR 910.14
-RB 2.3322
-
-31
-
-2.3322
 Artikel 36
 
 Inkrafttreten
@@ -1433,5 +1460,10 @@ Dieses Reglement tritt am 1. September 2007 in Kraft.
 Im Namen des Regierungsrats
 Der Landammann: Dr. Markus Stadler
 Der Kanzleidirektor: Dr. Peter Huber
+
+___________
+40
+
+RB 2.3322
 
 32
