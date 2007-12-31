@@ -3,95 +3,380 @@ jurisdiction: "BE"
 number: "661.521.1"
 title: "Verordnung über das Veranlagungsverfahren"
 lang: "fr"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/109454/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/109478/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20552"
 format: "pdf"
 ---
 
+1
+
 661.521.1
-30 janvier 2002
 
 Ordonnance
-sur la procédure de taxation des personnes physiques (OPT)
+sur la procédure de taxation * (OPT)
+du 30.01.2002 (état au 01.01.2008)
+
 Le Conseil-exécutif du canton de Berne,
-vu l'article 215, lettre d de la loi du 21 mai 2000 sur les impôts (LI) [RSB 661.11] ,
+vu l'article 215, lettre d de la loi du 21 mai 2000 sur les impôts (LI) 1),
 sur proposition de la Direction des finances,
 arrête:
-1. Champ d'application
+
+1 Champ d'application
 Art. 1
-1 La présente ordonnance règle la procédure de taxation pour les impôts périodiques des personnes
+1
+La présente ordonnance règle la procédure de taxation en matière d’impôts
+périodiques des personnes physiques et d’impôt sur les gains immobiliers. *
+2
 
-physiques.
-2 La rémunération des prestations de services fiscaux que le canton fournit pour les communes est régie
+La rémunération des prestations de services fiscaux que le canton fournit pour
+les communes est régie par l'ordonnance du 12 décembre 2001 sur la
+rémunération des prestations de services en procédure fiscale (ORPS) 2).
 
-par l'ordonnance du 12 décembre 2001 sur la rémunération des prestations de services en procédure
-fiscale (ORPS) [RSB 661.113] .
-2. Disposition générale
+2 Procédure de taxation en matière d’impôts périodiques des
+personnes physiques *
 Art. 2
-1 Les personnes contribuables sont invitées à déposer leur déclaration d'impôt par voie de publication et
+Disposition générale *
+1
+Les personnes contribuables sont invitées à déposer leur déclaration d'impôt
+par voie de publication et par expédition des formulaires. Les personnes
+contribuables qui ne reçoivent pas de formulaires doivent se les procurer
+auprès de l'autorité compétente.
+2
 
-par expédition des formulaires. Les personnes contribuables qui ne reçoivent pas de formulaires doivent
-se les procurer auprès de l'autorité compétente.
-2 La déclaration d'impôt peut être déposée sur papier (art. 3 ss) ou via Internet (art. 6).
+La déclaration d'impôt peut être déposée sur papier (art. 3 ss) ou via Internet
+(art. 6).
 
-3. Déclaration d'impôt sur papier
+1)
+
+RSB 661.11
+Abrogée par O du 28. 10. 2009 sur la rémunération des prestations de services en procédure
+fiscale (ORPS); RSB 661.113
+* Tableaux des modifications à la fin du document
+02-13
+2)
+
+2
+
+661.521.1
+
+3…*
 Art. 3
 Dépôt de la déclaration d'impôt
-1 La déclaration d'impôt sur papier doit être exclusivement établie sur les formulaires officiels ou sur les
+1
+La déclaration d'impôt sur papier doit être exclusivement établie sur les
+formulaires officiels ou sur les formulaires établis sur PC agréés par
+l'Intendance cantonale des impôts et comportant un code-barres. L'Intendance
+cantonale des impôts détermine les formulaires devant être signés pour que la
+déclaration d'impôt soit valable.
+2
 
-formulaires établis sur PC agréés par l'Intendance cantonale des impôts et comportant un code-barres.
-L'Intendance cantonale des impôts détermine les formulaires devant être signés pour que la déclaration
-d'impôt soit valable.
-2 La déclaration d'impôt doit être déposée dans le délai imparti auprès de la commune tenant le registre
-
-(art. 165 LI [RSB 661.11] ).
+La déclaration d'impôt doit être déposée dans le délai imparti auprès de la
+commune tenant le registre (art. 165 LI1)).
 Art. 4
 Commune tenant le registre
-1 La commune tenant le registre vérifie que les déclarations d'impôt reçues sont complètes. Elle réclame
+1
+La commune tenant le registre vérifie que les déclarations d'impôt reçues sont
+complètes. Elle réclame les formulaires et justificatifs manquants.
+2
 
-les formulaires et justificatifs manquants.
-2 Si une déclaration d'impôt n'est pas signée ou ne l'est que par un seul époux, la commune octroie un
+Si une déclaration d'impôt n'est pas signée ou ne l'est que par un seul époux,
+la commune octroie un délai à la personne qui n'a pas signé pour le faire après
+coup.
+3
 
-délai à la personne qui n'a pas signé pour le faire après coup.
-3 Après avoir terminé le contrôle d'intégralité, la commune prépare les dossiers fiscaux pour la suite du
-
-traitement puis les transmet au centre de saisie Impôts compétent (art. 5).
+Après avoir terminé le contrôle d'intégralité, la commune prépare les dossiers
+fiscaux pour la suite du traitement puis les transmet au centre de saisie Impôts
+compétent (art. 5).
 Art. 5
 Centre de saisie Impôts
-1 Les centres de saisie Impôts sont les communes prévues pour assurer cette fonction d'un commun
+1
+Les centres de saisie Impôts sont les communes prévues pour assurer cette
+fonction d'un commun accord avec l'Intendance cantonale des impôts.
+L'Intendance cantonale des impôts peut aussi confier à des tiers des tâches de
+centres de saisie.
+2
 
-accord avec l'Intendance cantonale des impôts. L'Intendance cantonale des impôts peut aussi confier à
-des tiers des tâches de centres de saisie.
-2 Le centre de saisie Impôts se charge de l'enregistrement des déclarations d'impôt dans le système
+Le centre de saisie Impôts se charge de l'enregistrement des déclarations
+d'impôt dans le système informatique cantonal.
+3
 
-informatique cantonal.
+Sa coopération avec le canton est présentée dans un manuel d'organisation et
+fait l'objet d'un contrat.
 
-3 Sa coopération avec le canton est présentée dans un manuel d'organisation et fait l'objet d'un contrat.
+4…*
+Art. 6 *
+Déclaration d’impôt par Internet
+1
+Les personnes contribuables peuvent également établir puis transmettre leur
+déclaration par Internet dans le délai imparti.
+1)
 
-4. Déclaration d'impôt par Internet
-Art. 6
-1 Les personnes contribuables peuvent également établir puis transmettre leur déclaration par Internet
+RSB 661.11
 
-dans le délai imparti.
-2 L'Intendance cantonale des impôts en communique les conditions et le fonctionnement concret sur son
+3
 
-site. La déclaration d'impôt nécessite une signature manuscrite sur papier.
-3 L'Intendance cantonale des impôts veille à la sécurité des données.
+661.521.1
 
-5. Taxation
+2
+
+L'Intendance cantonale des impôts en communique les conditions et le
+fonctionnement concret sur son site. La déclaration d'impôt nécessite une
+signature manuscrite sur papier.
+3
+
+L'Intendance cantonale des impôts veille à la sécurité des données.
+
+5…*
 Art. 7
-1 La taxation ressortit à l'Intendance cantonale des impôts.
-2 Les décisions et les décisions sur réclamation sont notifiées par écrit à la personne contribuable. Leur
+Taxation *
+1
+La taxation ressortit à l'Intendance cantonale des impôts.
+2
 
-notification aux communes peut intervenir sous une autre forme (ex: sur supports de données ou par
-système de communication informatique).
-6. Disposition finale
+Les décisions et les décisions sur réclamation sont notifiées par écrit à la
+personne contribuable. Leur notification aux communes peut intervenir sous
+une autre forme (ex: sur supports de données ou par système de
+communication informatique).
+
+5a *
+Art. 7a *
+Obligation d’annoncer
+1
+Les bureaux du registre foncier annoncent à l’Intendance cantonale des
+impôts chaque fait parvenu à leur connaissance pouvant donner matière à
+l’imposition d’un gain immobilier.
+2
+
+La personne contribuable est tenue d’annoncer à l’Intendance cantonale des
+impôts dans le délai d’un mois à compter de la conclusion du contrat tout
+transfert de propriété économique au sens de l’article 130, alinéa 2, lettre a LI 1).
+3
+
+Sur la base de cette annonce, l’Intendance cantonale des impôts envoie une
+déclaration d’impôt à la personne contribuable s’il y a matière à imposition d’un
+gain immobilier.
+Art. 7b *
+Déclaration sommaire
+1
+Avec la réquisition d’inscription d’une vente immobilière au registre foncier,
+l’aliénateur ou l’aliénatrice peut déposer une déclaration sommaire du montant
+présumé du gain immobilier.
+2
+
+a
+
+1)
+
+La déclaration sommaire est obligatoire dans les cas suivants:
+en cas de transfert de propriété assujetti à l’impôt sur le revenu (art. 21, al.
+4 LI) ou à l’impôt sur le bénéfice (art. 85, al. 4 LI),
+
+RSB 661.11
+
+4
+
+661.521.1
+
+en cas de transfert de propriété à titre gratuit au sens de l’article 131 LI 1),
+l’acte de transfert devant être déposé simultanément.
+3
+Le dépôt de la déclaration sommaire ne dispense pas la personne
+contribuable de l’obligation de déposer sa déclaration d’impôt et les éventuels
+justificatifs visés à l’article 177, alinéa 2 LI.
+b
+
+6 Disposition finale
 Art. 8
-La présente ordonnance entre en vigueur avec effet rétroactif au 1 er janvier 2002.
+1
+La présente ordonnance entre en vigueur avec effet rétroactif au 1 er janvier
+2002.
+
 Berne, le 30 janvier 2002
+
+1)
+
+RSB 661.11
+
 Au nom du Conseil-exécutif,
 le président: Luginbühl
 le chancelier: Nuspliger
-Appendice
-30. 1. 2002 O ROB 02–13; en vigueur dès le 1. 1. 2002
+
+5
+
+661.521.1
+
+Tableau des modifications par date de décision
+Décision
+30.01.2002
+17.10.2007
+
+Entrée en
+vigueur
+01.01.2002
+01.01.2008
+
+17.10.2007
+17.10.2007
+17.10.2007
+17.10.2007
+17.10.2007
+17.10.2007
+17.10.2007
+17.10.2007
+17.10.2007
+17.10.2007
+17.10.2007
+
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+
+Elément
+
+Modification
+
+Référence ROB
+
+Texte législatif
+Titre de l'acte
+législatif
+Art. 1 al. 1
+Titre 2
+Art. 2
+Titre 3
+Titre 4
+Art. 6
+Titre 5
+Art. 7
+Titre 5a
+Art. 7a
+Art. 7b
+
+première version
+modifié
+
+02-13
+07-112
+
+modifié
+modifié
+titre modifié
+abrogé
+abrogé
+modifié
+introduit
+titre modifié
+introduit
+introduit
+introduit
+
+07-112
+07-112
+07-112
+07-112
+07-112
+07-112
+07-112
+07-112
+07-112
+07-112
+07-112
+
+6
+
+661.521.1
+
+Tableau des modifications par disposition
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+30.01.2002
+17.10.2007
+
+Entrée en
+vigueur
+01.01.2002
+01.01.2008
+
+Texte législatif
+Titre de l'acte
+législatif
+Art. 1 al. 1
+Titre 2
+Art. 2
+Titre 3
+Titre 4
+Art. 6
+Titre 5
+Art. 7
+Titre 5a
+Art. 7a
+Art. 7b
+
+première version
+modifié
+
+02-13
+07-112
+
+17.10.2007
+17.10.2007
+17.10.2007
+17.10.2007
+17.10.2007
+17.10.2007
+17.10.2007
+17.10.2007
+17.10.2007
+17.10.2007
+17.10.2007
+
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+
+modifié
+modifié
+titre modifié
+abrogé
+abrogé
+modifié
+introduit
+titre modifié
+introduit
+introduit
+introduit
+
+07-112
+07-112
+07-112
+07-112
+07-112
+07-112
+07-112
+07-112
+07-112
+07-112
+07-112
