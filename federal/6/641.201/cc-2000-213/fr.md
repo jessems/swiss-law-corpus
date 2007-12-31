@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/213"
 title: "Ordonnance du 29 mars 2000 relative à la loi fédérale régissant la taxe sur la valeur ajoutée (OLTVA)"
 short: "OLTVA"
 lang: "fr"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/213/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-213-20070501-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/213/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-213-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative à la loi sur la TVA
 641.201
 
 (OLTVA)
-du 29 mars 2000 (Etat le 1er mai 2007)
+du 29 mars 2000 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 2 septembre 1999 régissant la taxe sur la valeur ajoutée
@@ -764,13 +764,11 @@ Importations exonérées de l’impôt
 (art. 74, al. 2, LTVA)
 
 Sont exonérés de l’impôt sur l’importation:
-a.
-
-les biens destinés aux chefs d’Etat ainsi qu’aux offices diplomatiques,
-consulaires et internationaux et à leurs membres, qui sont exempts de droits
-de douane en vertu de l’art. 6 de l’ordonnance du 1er novembre 2006 sur les
-douanes (OD)16;
-
+a.16 les biens destinés aux chefs d’Etat, ainsi qu’aux bénéficiaires institutionnels
+et aux personnes bénéficiaires de privilèges, d’immunités et de facilités visés
+à l’art. 2 de la loi du 22 juin 2007 sur l’Etat hôte (LEH)17 qui sont exempts
+de droits de douane en vertu de l’art. 6 de l’ordonnance du 1er novembre
+2006 sur les douanes18;
 b.
 
 les cercueils, les urnes et les ornements funéraires exempts de droits de
@@ -810,24 +808,29 @@ a.
 14
 15
 16
+17
+18
 
 12
 
 au moins 20 % de l’impôt accumulé durant une période de 60 jours, si
 l’importateur est enregistré à l’Administration fédérale des contributions
-dans le registre des personnes assujetties à l’impôt et si les conditions de la
-PCD sont observées;
 
 RS 152.1
-Introduite par le ch. 24 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur
+Introduite par le ch. 24 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur
 depuis le 1er mai 2007 (RS 631.01).
+Nouvelle teneur selon le ch. 9 de l’annexe à l’O du 7 déc. 2007 sur l’Etat hôte, en vigueur
+depuis le 1er janv. 2008 ( RS 192.121).
+RS 192.12
 RS 631.01
 
 Ordonnance relative à la loi sur la TVA
 
-b.
-
 641.201
+
+dans le registre des personnes assujetties à l’impôt et si les conditions de la
+PCD sont observées;
+b.
 
 100 % de l’impôt accumulé durant une période de 60 jours, si l’importateur
 n’est pas enregistré à l’Administration fédérale des contributions dans le
@@ -842,7 +845,7 @@ et de facilités de paiement
 
 Le montant de la sûreté lorsque la créance fiscale est conditionnelle ou en cas
 d’octroi de facilités de paiement (art. 76, al. 1, de la loi du 18 mars 2005 sur les
-douanes, LD17) s’élève à:
+douanes, LD19) s’élève à:
 a.
 
 au moins 25 % en cas de garantie de la créance fiscale par la PCD;
@@ -896,7 +899,7 @@ toire n’est dû.
 
 a.
 
-17
+19
 
 si la créance fiscale est garantie par un dépôt d’espèces;
 
@@ -905,12 +908,13 @@ RS 631.0
 13
 
 641.201
+
 b.
 
 Impôts
 
-si les biens mis en libre pratique (art. 48 LD18) ont, pour des raisons inhérentes au droit douanier, d’abord été taxés provisoirement (art. 39 LD et art. 93
-OD19) et si l’importateur était enregistré à l’Administration fédérale des
+si les biens mis en libre pratique (art. 48 LD20) ont, pour des raisons inhérentes au droit douanier, d’abord été taxés provisoirement (art. 39 LD et art. 93
+OD21) et si l’importateur était enregistré à l’Administration fédérale des
 contributions dans le registre des personnes assujetties à l’impôt au moment
 de l’acceptation de la déclaration en douane.
 
@@ -939,7 +943,7 @@ l’Administration fédérale des douanes;
 c.
 
 pour les régimes assortis d’une obligation de paiement conditionnelle
-(art. 49, 58 et 59 LD20): à partir du 61e jour après apurement du régime.
+(art. 49, 58 et 59 LD22): à partir du 61e jour après apurement du régime.
 
 3 Le délai sans intérêts de 60 jours ne commence à courir que lorsque:
 
@@ -951,7 +955,7 @@ nécessaires à l’établissement des faits et à l’appréciation de la requ�
 b.
 
 le recours contre la décision de taxation répond aux exigences de l’art. 52 de
-la loi fédérale du 20 décembre 1968 sur la procédure administrative21;
+la loi fédérale du 20 décembre 1968 sur la procédure administrative23;
 
 c.
 
@@ -963,10 +967,10 @@ douanes.
 
 l’art. 84 LTVA.
 
-18
-19
 20
 21
+22
+23
 
 14
 
@@ -980,87 +984,88 @@ Ordonnance relative à la loi sur la TVA
 641.201
 
 Section 9
-Dégrèvement de la TVA pour les missions diplomatiques, les missions
-permanentes, les postes consulaires et les organisations internationales,
-ainsi que pour certaines catégories de personnes
+Dégrèvement de la TVA pour les bénéficiaires d’exemptions fiscales
+visés à l’art. 2 LEH24 25
 (art. 90, al. 2, let. a, LTVA)
 
 Art. 20
 
 Droit au dégrèvement de l’impôt
 
-1 Ont droit au dégrèvement de l’impôt:
+1 Ont droit au dégrèvement de la TVA:
+
+24
+25
+26
+27
 
 a.
 
-les missions diplomatiques, les missions permanentes, les postes consulaires
-et les organisations internationales (institutions bénéficiaires);
+les bénéficiaires institutionnels visés à l’art. 2, al. 1, LEH26 qui bénéficient
+de l’exemption des impôts indirects en vertu du droit international, d’un
+accord conclu avec le Conseil fédéral prévoyant l’exemption des impôts
+indirects ou d’une décision du Département fédéral des affaires étrangères
+(DFAE) prise conformément à l’art. 26, al. 3, LEH (bénéficiaires institutionnels);
 
 b.
 
-les agents diplomatiques, les fonctionnaires consulaires et les hauts fonctionnaires des organisations internationales (personnes bénéficiaires). Y ont également droit les membres de la famille des personnes désignées, admis au
-titre du regroupement familial, à condition qu’ils jouissent du même statut
-diplomatique.
-
-2 Les ressortissants suisses n’ont pas droit au dégrèvement de l’impôt.
-3 Le dégrèvement de la TVA s’opère par voie d’exonération, conformément aux
-
-art. 22 et 23 (exonération à la source) et, exceptionnellement, par voie de remboursement, conformément à l’art. 24.
-Art. 21
-
-Définitions
-
-1 Sont réputées organisations internationales:
-
-a.
-
-les organisations internationales ayant conclu avec le Conseil fédéral un
-accord de siège ou un accord de nature fiscale prévoyant l’exemption des
-impôts indirects;
-
-b.
-
-les organisations internationales exemptées des impôts indirects par un acte
-constitutif, par un protocole sur les privilèges et les immunités ou par
-d’autres accords internationaux.
-
-2 Sont réputées missions permanentes:
-
-a.
-
-les missions permanentes auprès de l’Office des Nations Unies ou d’autres
-organisations internationales;
-
-b.
-
-les missions permanentes auprès de l’Organisation mondiale du commerce;
+les bénéficiaires institutionnels au sens de l’art. 2, al. 1, LEH sur l’Etat hôte
+qui ont leur siège à l’étranger, lorsqu’ils sont exemptés des impôts indirects
+par un acte constitutif, un protocole sur les privilèges et les immunités ou
+d’autres accords internationaux;
 
 c.
 
-les représentations permanentes auprès de la Conférence du désarmement;
+les chefs d’Etat et de gouvernement pendant l’exercice effectif d’une fonction officielle en Suisse, ainsi que les personnes autorisées à les accompagner qui jouissent du statut diplomatique;
 
 d.
 
-les délégations permanentes d’organisations internationales auprès des organisations internationales;
+les agents diplomatiques, les fonctionnaires consulaires et les personnes
+autorisées à les accompagner qui jouissent en Suisse du même statut diplomatique;
 
 e.
 
-les bureaux d’observateurs et assimilés;
+les hauts fonctionnaires des bénéficiaires institutionnels visés à la let. a qui
+jouissent en Suisse du statut diplomatique et les personnes autorisées à les
+accompagner qui jouissent du même statut diplomatique, lorsqu’ils bénéficient de l’exemption des impôts indirects en vertu d’un accord conclu entre
+le bénéficiaire institutionnel concerné et le Conseil fédéral ou le DFAE, ou
+en vertu d’une décision unilatérale du Conseil fédéral ou du DFAE;
 
 f.
 
-les missions spéciales à Genève.
+les délégués aux conférences internationales qui ont un rang diplomatique,
+lorsque la conférence internationale à laquelle ils participent bénéficie ellemême de l’exemption des impôts indirects conformément à la let. a;
 
-3 Sont réputés hauts fonctionnaires des organisations internationales les fonctionnai-
+g.
 
-res de ces organisations qui jouissent en Suisse du statut diplomatique.
+les personnalités exerçant un mandat international visées à l’art. 2, al. 2,
+let. b, LEH, qui jouissent en Suisse du statut diplomatique et les personnes
+autorisées à les accompagner qui jouissent du même statut diplomatique,
+lorsqu’elles bénéficient de l’exemption des impôts indirects en vertu d’une
+décision du Conseil fédéral.27
+
+RS 192.12
+Nouvelle teneur selon le ch. 9 de l’annexe à l’O du 7 déc. 2007 sur l’Etat hôte, en vigueur
+depuis le 1er janv. 2008 ( RS 192.121).
+RS 192.12
+Nouvelle teneur selon le ch. 9 de l’annexe à l’O du 7 déc. 2007 sur l’Etat hôte
+( RS 192.121).
 
 15
 
 641.201
-Art. 22
 
 Impôts
+
+1bis Les personnes mentionnées à l’al. 1, let. c à g, sont désignées ci-après en tant
+
+que «personnes bénéficiaires».28
+2 Les ressortissants suisses n’ont pas droit au dégrèvement de l’impôt.
+3 Le dégrèvement de la TVA s’opère par voie d’exonération, conformément aux
+
+art. 22 et 23 (exonération à la source) et, exceptionnellement, par voie de remboursement, conformément à l’art. 24.
+Art. 2129
+Art. 22
 
 Exonération de l’impôt
 
@@ -1085,24 +1090,42 @@ a.
 
 b.
 
-à des institutions bénéficiaires, à condition qu’elles soient destinées exclusivement à leur usage officiel.
+à des bénéficiaires institutionnels, à condition qu’elles soient destinées exclusivement à leur usage officiel.
 
 Art. 23
 
 Conditions de l’exonération de l’impôt
 
-1 Une institution bénéficiaire qui veut faire valoir l’exonération de l’impôt doit,
+1 Un bénéficiaire institutionnel30 qui veut faire valoir l’exonération de l’impôt doit,
 
 avant chaque acquisition de biens ou de prestations de services, attester sur la formule officielle que les prestations acquises sont destinées à son usage officiel.
-2 Une personne bénéficiaire qui veut faire valoir l’exonération de l’impôt doit, avant
+2 Une personne bénéficiaire qui peut faire valoir l’exonération de l’impôt doit, avant
 
-chaque acquisition de biens ou de prestations de services, faire attester par
-l’institution à laquelle elle appartient, sur la formule officielle, qu’elle jouit du statut
-lui donnant droit, en vertu de l’art. 20, al. 1, let. b, à l’acquisition en franchise
-d’impôt. Elle doit remettre au fournisseur de prestations la formule officielle signée
-par elle et, lors de chaque acquisition de biens ou de prestations de services, justifier
-de sa qualité au moyen de la carte de légitimation délivrée par l’autorité fédérale
-compétente.
+chaque acquisition de biens ou de prestations de services, faire attester par le bénéficiaire institutionnel auquel elle appartient, sur la formule officielle, qu’elle jouit du
+statut lui donnant droit, en vertu de l’art. 20, al. 1, let. c à g, à l’acquisition en franchise d’impôt. Elle doit remettre au fournisseur de prestations la formule officielle
+signée par elle et, lors de chaque acquisition de biens ou de prestations de services,
+justifier de sa qualité au moyen de la carte de légitimation délivrée par l’autorité
+fédérale compétente.31
+
+28
+29
+30
+31
+
+16
+
+Nouvelle teneur selon le ch. 9 de l’annexe à l’O du 7 déc. 2007 sur l’Etat hôte
+( RS 192.121).
+Abrogé par le ch. 9 de l’annexe à l’O du 7 déc. 2007 sur l’Etat hôte ( RS 192.121).
+Nouvelle expression selon le ch. 9 de l’annexe à l’O du 7 déc. 2007 sur l’Etat hôte
+( RS 192.121). Il a été tenu compte de cette modification dans tout le présent texte.
+Nouvelle teneur selon le ch. 9 de l’annexe à l’O du 7 déc. 2007 sur l’Etat hôte
+( RS 192.121).
+
+Ordonnance relative à la loi sur la TVA
+
+641.201
+
 3 L’exonération de l’impôt visée à l’art. 22, al. 1, let. a, peut uniquement être accor-
 
 dée si le prix d’achat effectif des biens et des prestations de services mentionnés
@@ -1112,26 +1135,14 @@ amenée par des conduites, ni aux livraisons de gaz et d’électricité par des
 de distribution.
 4 Les conditions prévues aux al. 1 à 3 pour faire valoir l’exonération d’impôt ne
 
-s’appliquent pas aux acquisitions de carburant pour lesquelles une institution bénéficiaire ou une personne bénéficiaire peut faire valoir l’exonération de l’impôt sur
+s’appliquent pas aux acquisitions de carburant pour lesquelles un bénéficiaire institutionnel ou une personne bénéficiaire peut faire valoir l’exonération de l’impôt sur
 les huiles minérales en vertu des art. 26 à 28 de l’ordonnance du 20 novembre 1996
-sur l’imposition des huiles minérales22, des art. 30 et 31 de l’ordonnance du 23 août
+sur l’imposition des huiles minérales32, des art. 30 et 31 de l’ordonnance du 23 août
 1989 concernant les privilèges douaniers des missions diplomatiques à Berne et des
-postes consulaires en Suisse23, ainsi que des art. 28 et 29 de l’ordonnance du
-13 novembre 1985 concernant les privilèges douaniers des organisations internatio22
-23
-
-16
-
-RS 641.611
-RS 631.144.0
-
-Ordonnance relative à la loi sur la TVA
-
-641.201
-
-nales, des Etats dans leurs relations avec ces organisations et des Missions spéciales
-d’Etats étrangers24. Dans ce cas, le fournisseur de la prestation doit pouvoir prouver
-que l’Administration fédérale des douanes n’a pas perçu l’impôt sur les huiles minérales ou qu’elle le lui a remboursé.25
+postes consulaires en Suisse33, ainsi que des art. 28 et 29 de l’ordonnance du
+13 novembre 1985 concernant les privilèges douaniers des organisations internationales, des Etats dans leurs relations avec ces organisations et des Missions spéciales
+d’Etats étrangers34. Dans ce cas, le fournisseur de la prestation doit pouvoir prouver
+que l’Administration fédérale des douanes n’a pas perçu l’impôt sur les huiles minérales ou qu’elle le lui a remboursé.35
 Art. 24
 
 Remboursement de l’impôt
@@ -1141,7 +1152,7 @@ Remboursement de l’impôt
 peut exceptionnellement rembourser les montants de l’impôt déjà payé pour lequel il
 existe un droit à l’exonération; elle peut à cet effet, après entente avec le Département fédéral des affaires étrangères, percevoir des frais de traitement.
 2 Pour le remboursement de l’impôt, l’art. 23, al. 3, est applicable par analogie.
-3 Une institution bénéficiaire peut présenter au maximum deux demandes de rem-
+3 Un bénéficiaire institutionnel peut présenter au maximum deux demandes de rem-
 
 boursement par année civile au moyen de la formule officielle de l’Administration
 fédérale des contributions.
@@ -1154,7 +1165,23 @@ unique.
 
 ment fédéral des affaires étrangères, fixer un montant remboursable minimum par
 demande. Aucun intérêt rémunératoire ne sera versé sur les montants remboursés.
+
+32
+33
+34
+35
+
+RS 641.611
+RS 631.144.0
+RS 631.145.0
+Introduit par le ch. I de l’O du 10 déc. 2004 (RO 2004 5387).
+
+17
+
+641.201
 Art. 25
+
+Impôts
 
 Obligation de conserver les documents
 
@@ -1175,35 +1202,39 @@ Perception ultérieure de l’impôt et infractions
 remplies ou si elles ne le sont plus ultérieurement, l’institution ou la personne bénéficiaire a l’obligation, en cas d’exonération de l’impôt au sens de l’art. 22, al. 1,
 let. a, de payer à l’assujetti le montant correspondant à l’impôt. Si ce montant n’est
 pas recouvrable, il est dû par l’assujetti, dans la mesure où celui-ci a commis une
-24
-25
-
-RS 631.145.0
-Introduit par le ch. I de l’O du 10 déc. 2004 (RO 2004 5387).
-
-17
-
-641.201
-
-Impôts
-
 faute. Lors de l’acquisition de prestations de services d’entreprises ayant leur siège à
 l’étranger, les institutions et les personnes bénéficiaires ont l’obligation de payer
 l’impôt après coup.
-2 Les Conventions de Vienne du 18 avril 1961 sur les relations diplomatiques26 et du
-24 avril 1963 sur les relations consulaires27 ainsi que les accords de siège sont réservés.
+2 Les Conventions de Vienne du 18 avril 1961 sur les relations diplomatiques36 et du
+24 avril 1963 sur les relations consulaires37 ainsi que les accords de siège sont réservés.
 
-Art. 27a28
+Art. 27a38
 
 Option pour l’imposition d’opérations exclues du champ de l’impôt
 
 L’Administration fédérale des contributions peut autoriser l’option pour l’imposition
 des opérations mentionnées à l’art. 18, ch. 20 et 21, de la loi (sans la valeur du sol)
-s’il est établi qu’elles sont fournies à des institutions bénéficiaires au sens de
-l’art. 20, al. 1, let. a, en relation avec l’art. 21, al. 1 et 2, assujetties en Suisse ou non,
-à condition qu’il s’agisse de locaux administratifs, notamment des bureaux, des salles de conférences, des dépôts et des places de parking, ou de la résidence du chef
-d’une mission diplomatique, d’une mission permanente ou d’un poste consulaire. Au
-surplus, l’art. 26 de la loi s’applique.
+s’il est établi qu’elles sont fournies à des bénéficiaires institutionnels au sens de
+l’art. 20, al. 1, let. a, assujetties en Suisse ou non, à condition qu’il s’agisse de
+locaux administratifs, notamment des bureaux, des salles de conférences, des dépôts
+et des places de parking, ou de la résidence du chef d’une mission diplomatique,
+d’une mission permanente ou autre représentation auprès des organisations intergouvernementales ou d’un poste consulaire. Au surplus, l’art. 26 de la loi s’applique.
+
+36
+37
+38
+
+18
+
+RS 0.191.01
+RS 0.191.02
+Introduit par le ch. I de l’O du 19 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4353). Nouvelle teneur selon le ch. 9 de l’annexe à l’O du 7 déc. 2007 sur
+l’Etat hôte ( RS 192.121).
+
+Ordonnance relative à la loi sur la TVA
+
+641.201
 
 Section 10
 Remboursement de la TVA à des destinataires dont le domicile
@@ -1235,12 +1266,6 @@ siège social.
 
 2 Le droit au remboursement de l’impôt demeure lorsque le requérant:
 
-26
-27
-28
-
-18
-
 a.
 
 n’effectue que des transports exonérés de l’impôt en vertu de l’art. 19, al. 2,
@@ -1250,15 +1275,6 @@ b.
 
 ne fournit que des prestations de services pour lesquelles le destinataire doit
 acquitter l’impôt en vertu des art. 10, let. a, et 24 de la loi.
-
-RS 0.191.01
-RS 0.191.02
-Introduit par le ch. I de l’O du 19 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4353).
-
-Ordonnance relative à la loi sur la TVA
-
-641.201
 
 3 Le remboursement de l’impôt suppose en outre que le pays du domicile ou du
 
@@ -1287,7 +1303,13 @@ biens et de prestations de services qu’elles refacturent comme tels à leurs c
 5 Les montants de l’impôt remboursables ne sont restitués que si leur somme atteint
 
 au moins 500 francs par année civile.
+
+19
+
+641.201
 Art. 30
+
+Impôts
 
 Délai pour demander le remboursement
 
@@ -1319,11 +1341,6 @@ a.
 
 Ils ont un contenu religieux, littéraire, artistique, récréatif, éducatif, instructif, informatif, technique ou scientifique; ils ne doivent toutefois pas servir à
 des fins publicitaires.
-19
-
-641.201
-
-Impôts
 
 b.
 
@@ -1356,20 +1373,18 @@ Art. 35
 Médicaments
 
 Sont réputés médicaments au sens de l’art. 36, al. 1, let. a, ch. 8, de la loi:
-a.29 les médicaments prêts à l’emploi et les prémélanges pour aliments médicamenteux à usage vétérinaire classés dans les catégories de remise A à D;
-abis.30 les médicaments prêts à l’emploi au sens de l’art. 9, al. 2, let. b et c de la
-loi du 15 décembre 2000 sur les produits thérapeutiques31;
-b.32 les médicaments homéopathiques et anthroposophiques prêts à l’emploi dans
-la mesure où ils correspondent à la législation sur les produits thérapeutiques;
-
-29
-30
-31
-32
-33
 
 20
 
+Ordonnance relative à la loi sur la TVA
+
+641.201
+
+a.39 les médicaments prêts à l’emploi et les prémélanges pour aliments médicamenteux à usage vétérinaire classés dans les catégories de remise A à D;
+abis.40 les médicaments prêts à l’emploi au sens de l’art. 9, al. 2, let. b et c de la
+loi du 15 décembre 2000 sur les produits thérapeutiques41;
+b.42 les médicaments homéopathiques et anthroposophiques prêts à l’emploi dans
+la mesure où ils correspondent à la législation sur les produits thérapeutiques;
 c.
 
 les préparations magistrales, au sens strict, de la médecine classique ou complémentaire, qui sont utilisées pour prévenir, diagnostiquer (in vivo) ou traiter des maladies de l’homme ou des animaux;
@@ -1382,20 +1397,7 @@ aux animaux;
 
 e.
 
-...33
-
-Nouvelle teneur selon le ch. II 4 de l’O du 17 oct. 2001, en vigueur depuis le
-1er janv. 2002 (RO 2001 3294).
-Introduite par le ch. II 4 de l’O du 17 oct. 2001, en vigueur depuis le 1er janv. 2002
-(RO 2001 3294).
-RS 812.21
-Nouvelle teneur selon le ch. II 4 de l’O du 17 oct. 2001, en vigueur depuis le
-1er janv. 2002 (RO 2001 3294).
-Abrogée par le ch. II 4 de l’O du 17 oct. 2001 (RO 2001 3294).
-
-Ordonnance relative à la loi sur la TVA
-
-641.201
+...43
 
 f.
 
@@ -1418,10 +1420,17 @@ Exonération de l’impôt
 
 1 Sont exonérées de l’impôt les opérations et les importations portant sur:
 
+39
+40
+41
+42
+43
+44
+
 a.
 
 les monnaies d’or émises par des Etats, des numéros 7118.9010 et
-9705.0000 du tarif douanier34;
+9705.0000 du tarif douanier44;
 
 b.
 
@@ -1437,6 +1446,22 @@ l’or sous forme brute ou mi-ouvrée destiné à l’affinage ou à la récupé
 d.
 
 l’or sous forme de déchets ou de rebuts.
+
+Nouvelle teneur selon le ch. II 4 de l’O du 17 oct. 2001, en vigueur depuis le
+1er janv. 2002 (RO 2001 3294).
+Introduite par le ch. II 4 de l’O du 17 oct. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 3294).
+RS 812.21
+Nouvelle teneur selon le ch. II 4 de l’O du 17 oct. 2001, en vigueur depuis le
+1er janv. 2002 (RO 2001 3294).
+Abrogée par le ch. II 4 de l’O du 17 oct. 2001 (RO 2001 3294).
+RS 632.10 annexe
+
+21
+
+641.201
+
+Impôts
 
 2 Sont également réputés être de l’or au sens de l’al. 1, let. c et d, les alliages qui
 
@@ -1465,17 +1490,6 @@ l’impôt dû sur l’importation de biens, mais déclarer celui-ci dans les d�
 d’impôt périodiques remis à l’Administration fédérale des contributions et le déduire
 au titre de l’impôt préalable, doit obtenir une autorisation.
 2 L’autorisation est délivrée par l’Administration fédérale des contributions.
-
-34
-
-RS 632.10 annexe
-
-21
-
-641.201
-
-Impôts
-
 3 S’il est douteux que les conditions du report de l’impôt à l’importation soient rem-
 
 plies, l’Administration fédérale des douanes prélève l’impôt.
@@ -1518,7 +1532,13 @@ qu’il n’a pas enfreint les prescriptions fiscales.
 2 L’autorisation peut être subordonnée à la fourniture de sûretés destinées à couvrir
 
 les prétentions présumées.
+22
+
+Ordonnance relative à la loi sur la TVA
+
 Art. 40
+
+641.201
 
 Disparition des conditions de l’autorisation
 
@@ -1536,14 +1556,7 @@ de sûretés destinées à couvrir les prétentions présumées.
 2 Aucune nouvelle autorisation ne pourra être accordée dans les cinq ans qui sui-
 
 vront la fin de l’année au cours de laquelle un retrait sera entré en force.
-
-22
-
-Ordonnance relative à la loi sur la TVA
-
 Art. 42
-
-641.201
 
 Non-perception de l’impôt sur les opérations réalisées sur
 le territoire suisse
@@ -1590,25 +1603,21 @@ Reproduction
 1 Les assujettis qui transmettent, reçoivent et conservent électroniquement ou de
 
 façon analogue des données et des informations pertinentes pour la déduction de
+23
+
+641.201
+
+Impôts
+
 l’impôt préalable, pour la perception ou pour le recouvrement de l’impôt doivent
 garantir que ces données et ces informations puissent être lisibles en tout temps pendant la durée du délai légal de conservation. A cet effet, l’assujetti doit mettre à disposition les moyens nécessaires. Il doit, sur demande, permettre à l’Administration
 fédérale des contributions d’accéder directement aux données conservées électroniquement ou de façon analogue.
 2 En ce qui concerne la tenue et la conservation par un moyen électronique ou de
 
 façon analogue des livres comptables, des pièces comptables et de la correspondance
-commerciale, les prescriptions de l’art. 957 du code des obligations (CO)35 sont
+commerciale, les prescriptions de l’art. 957 du code des obligations (CO)45 sont
 applicables par analogie.
-
-35
-
-RS 220
-
-23
-
-641.201
 Art. 45
-
-Impôts
 
 Dispositions d’exécution
 
@@ -1617,13 +1626,13 @@ organisationnelle ou en matière de technique de la procédure afin de garantir 
 il se doit la sécurité et le contrôle des données et des informations transmises et conservées électroniquement ou de façon analogue, conformément aux dispositions de
 la présente section.
 
-Section 14a36 Traitement des vices de forme
+Section 14a46 Traitement des vices de forme
 Art. 45a
 Un vice de forme n’entraîne pas à lui seul une reprise d’impôt s’il apparaît ou si
 l’assujetti prouve que la Confédération n’a subi aucun préjudice financier du fait du
 non-respect d’une prescription de forme prévue par la loi ou par la présente ordonnance sur l’établissement de justificatifs.
 
-Section 14b37 Procédure de recours
+Section 14b47 Procédure de recours
 Art. 45b
 1 Le recours contre les décisions sur réclamation et les demandes de sûretés de
 
@@ -1634,6 +1643,21 @@ la procédure fédérale.
 fédérale des contributions a également qualité pour recourir
 devant le Tribunal fédéral.
 
+45
+46
+47
+
+24
+
+RS 220
+Introduite par le ch. I de l’O du 24 mai 2006, en vigueur depuis le 1er juillet 2006
+(RO 2006 2353).
+Introduite par le ch. II 45 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du
+Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
+1er janv. 2007 (RO 2006 4705).
+
+Ordonnance relative à la loi sur la TVA
+
 Section 15
 
 Dispositions finales
@@ -1642,49 +1666,33 @@ Art. 46
 
 Abrogation du droit en vigueur
 
+641.201
+
 Sont abrogées:
 a.
 
-36
-37
-
-38
-
-24
-
 l’ordonnance du 26 juin 1995 relative au dégrèvement de la taxe sur la
 valeur ajoutée pour les missions diplomatiques, les missions permanentes,
-les postes consulaires et les organisations internationales, ainsi que pour certaines catégories de personnes38;
-
-Introduite par le ch. I de l’O du 24 mai 2006, en vigueur depuis le 1er juillet 2006
-(RO 2006 2353).
-Introduite par le ch. II 45 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du
-Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
-1er janv. 2007 (RO 2006 4705).
-[RO 1995 2888]
-
-Ordonnance relative à la loi sur la TVA
-
-641.201
+les postes consulaires et les organisations internationales, ainsi que pour certaines catégories de personnes48;
 
 b.
 
 l’ordonnance du 14 décembre 1994 régissant le remboursement de l’impôt à
-des destinataires dont le domicile ou le siège social est à l’étranger39;
+des destinataires dont le domicile ou le siège social est à l’étranger49;
 
 c.
 
-l’ordonnance du 14 décembre 1994 relative à la délimitation des biens imposables au taux réduit40;
+l’ordonnance du 14 décembre 1994 relative à la délimitation des biens imposables au taux réduit50;
 
 d.
 
 l’ordonnance du 14 décembre 1994 relative à l’imposition des opérations et
-de l’importation de monnaies d’or et d’or fin41;
+de l’importation de monnaies d’or et d’or fin51;
 
 e.
 
 l’ordonnance du 14 décembre 1994 relative au report du paiement de
-l’impôt42.
+l’impôt52.
 
 Art. 47
 
@@ -1700,11 +1708,13 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2001.
 
-39
-40
-41
-42
+48
+49
+50
+51
+52
 
+[RO 1995 2888]
 [RO 1994 3162]
 [RO 1994 3164]
 [RO 1994 3166]
