@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "740.10"
 title: "Règlement d'exécution de la loi cantonale sur l'énergie"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/59637/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/59642/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11290"
 format: "pdf"
 ---
@@ -16,6 +16,10 @@ novembre
 
 Règlement
 d'exécution de la loi cantonale sur l'énergie (RELCEn)
+
+Etat au
+er
+1 janvier 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'énergie (LEn), du 26 juin 19981), et son ordonnance
@@ -67,6 +71,7 @@ Principe
 Art. 4 Les constructions et installations, ainsi que les équipements s’y
 trouvant, doivent être conçus, réalisés et exploités de manière à garantir une
 utilisation économe et rationnelle de l’énergie.
+
 FO 2002 No 88
 1)
 RS 730.0
@@ -120,7 +125,7 @@ b) aux constructions rarement utilisées.
 
 Définitions
 
-Art. 8 1Sous réserve de l'alinéa 2, les définitions sont celles de l’article 1
+Art. 84) 1Sous réserve de l'alinéa 2, les définitions sont celles de l’article 1
 OEne, ainsi que celles figurant au chapitre 1 de la norme SIA 380/1.
 2
 
@@ -140,22 +145,26 @@ c) Equipements/installations du bâtiment: dispositifs en rapport avec un
 bâtiment ou une installation et qui sont liés de façon significative à la
 consommation d’énergie, comme par exemple: chaudière, monobloc de
 ventilation, etc.
-d) Transformations: un élément d'enveloppe est dit "touché par les
-transformations" si l’on y entreprend des travaux plus importants qu’un
-ravalement ou des réparations mineures.
+
+4)
 
 2
 
+Teneur selon A du 21 novembre 2007 (FO 2007 N° 89)
+
 740.10
+d) Transformations: un élément d'enveloppe est dit "touché par les
+transformations" si l’on y entreprend des travaux plus importants qu’un
+ravalement ou des réparations mineures.
 e) Modification: une installation du bâtiment est dite "touchée par la
 modification" si des travaux ou des réglages allant au-delà de l'entretien et
 de la maintenance ou des réparations mineures sont entrepris.
 f) Changement d’affectation: un élément de construction est dit "touché par le
 changement d’affectation" si ce dernier entraîne une différence de
 température en admettant des conditions normales d’utilisation.
-g) Norme SIA 380/1: il est fait référence à la norme "L’énergie thermique dans
-le bâtiment", édition 2001, de la Société suisse des ingénieurs et
-architectes.
+g) Norme SIA 380/1: il est fait référence à l'édition en vigueur de la norme
+“L'énergie thermique dans le bâtiment” de la Société suisse des ingénieurs
+et architectes.
 Etat de la
 technique
 
@@ -220,25 +229,37 @@ d'essais est inférieur à 50 heures par an;
 d) l'installation alimente des équipements qui ne peuvent pas être raccordés
 au réseau électrique.
 
+3
+
+740.10
 CHAPITRE 3
 Isolation thermique des constructions
 Exigences et
 justification
 
-Art. 11 1Excepté pour les locaux frigorifiques et les serres, l’isolation
+Art. 115) 1Excepté pour les locaux frigorifiques et les serres, l’isolation
 thermique des constructions doit être déterminée et réalisée conformément
 aux méthodes de calculs et aux exigences de la norme SIA 380/1.
-3
-
-740.10
 2
 
-Le calcul des besoins de chaleur pour le chauffage s’effectue:
+La justification de la qualité de l'enveloppe thermique du bâtiment doit se
+référer:
+a) aux performances ponctuelles requises, dans le domaine d'application
+défini par la norme SIA 380/1, ou
+b) à une performance globale requise.
+3
+
+En cas de performances ponctuelles, les coefficients de transmission
+thermique à respecter, différenciés selon la présence ou l'absence d'un
+justificatif des ponts thermiques, sont mentionnés à l'annexe 2.
+4
+
+En cas de performance globale, le calcul des besoins de chaleur s'effectue:
 
 a) à l'aide d'un logiciel certifié et
 b) avec les données climatiques de la station de Neuchâtel pour les bâtiments
-situés à une altitude inférieure ou égale à 800 m et de celles de La Chauxde-Fonds pour les bâtiments situés à une altitude supérieure.
-3
+situés à une altitude inférieure ou égale à 800 m et de celle de La Chauxde-Fonds pour les bâtiments situés à une altitude supérieure.
+5
 
 Lors de transformations ou de changements d’affectation:
 
@@ -251,7 +272,7 @@ dépasser, directement ou indirectement, la valeur limite requise lors d'une
 précédente autorisation de construire;
 b) les exigences ponctuelles requises portent sur tous les éléments
 d'enveloppe touchés par les transformations et le changement d’affectation.
-4
+6
 
 Les bâtiments à construire sont soumis en outre aux exigences du chapitre 4
 du présent règlement.
@@ -268,6 +289,13 @@ d) les changements d’affectation qui n’impliquent pas d’élévation ou de 
 de la température ambiante et pas de consommation accrue d'énergie
 thermique ou électrique.
 
+5)
+
+4
+
+Teneur selon A du 21 novembre 2007 (FO 2007 N° 89)
+
+740.10
 Dérogation
 
 Art. 13 Les constructions provisoires érigées chaque année durant la
@@ -292,9 +320,6 @@ utile, les exigences sont aussi satisfaites si l'ensemble des éléments de
 construction présente une valeur U moyenne inférieure ou égale à
 0,15 W/m2K.
 
-4
-
-740.10
 Serres
 
 Art. 15 Les serres artisanales et agricoles dans lesquelles la reproduction, la
@@ -341,6 +366,10 @@ dépasser 1000 m2.
 
 Les exigences du chapitre 3 du présent règlement restent cependant
 applicables.
+
+5
+
+740.10
 Principes de calcul Art. 20
 
 1
@@ -367,49 +396,74 @@ Justification à
 l'aide de solutions
 standard
 
-Art. 21 L’exigence requise à l’article 18 est considérée comme satisfaite si
+Art. 216) L’exigence requise à l’article 18 est considérée comme satisfaite si
 l’une des solutions standard ci-après est exécutée dans les règles de l’art,
 sans comprendre de chauffage électrique de locaux:
 1. Meilleure isolation thermique:
-5
+– respect des coefficients de transmission thermique selon annexe 3,
+différenciés selon la présence ou l'absence d'un justificatif des ponts
+thermiques.
+2. Meilleure isolation thermique et énergies renouvelables pour la production
+d'eau chaude dans les maisons d'habitation:
+– respect des coefficients de transmission thermique selon annexe 4,
+différenciés selon la présence ou l'absence d'un justificatif des ponts
+thermiques;
+– au choix, capteurs solaires vitrés dont la surface des absorbeurs
+représente au minimum 2% de la surface de référence énergétique ou
+chauffe-eau pompe à chaleur couvrant au moins le 50% des besoins de
+chaleur pour la production d'eau chaude sanitaire, dans les conditions
+normales d'utilisation selon SIA 380/1.
+3. Meilleure isolation thermique et ventilation mécanique:
+– respect des coefficients de transmission thermique selon annexe 4,
+différenciés selon la présence ou l'absence d'un justificatif des ponts
+thermiques;
+– ventilation mécanique avec pulsion, extraction et récupération de
+chaleur. Le rendement du système de récupération de chaleur doit être
+au minimum de 75%. Le débit d'air frais hygiéniquement nécessaire doit
+être garanti.
+4. Pompe à chaleur:
+– respect de la performance globale requise ou des coefficients de
+transmission thermique selon annexe 2, différenciés selon la présence
+ou l'absence d'un justificatif des ponts thermiques;
+– pompe à chaleur électrique assurant au moins 50% des besoins de
+chaleur admissibles pour le chauffage et la production d'eau chaude
+sanitaire.
+6)
+
+6
+
+Teneur selon A du 21 novembre 2007 (FO 2007 N° 89)
 
 740.10
-– amélioration d’au moins 30% de la valeur U de tous les éléments de
-l'enveloppe.
-2. Meilleure isolation thermique et énergies renouvelables pour la production
-d’eau chaude dans les maisons d'habitation:
-– amélioration d’au moins 20% de la valeur U de tous les éléments de
-l'enveloppe;
-– au choix, pour la production d’eau chaude sanitaire, pompe à chaleur ou
-capteurs solaires vitrés dont la surface des absorbeurs représente au
-minimum 3% de la surface de référence énergétique.
-3. Meilleure isolation thermique et ventilation mécanique:
-– amélioration d’au moins 20% de la valeur U de tous les éléments de
-l'enveloppe;
-– ventilation mécanique avec récupération de chaleur et débit d'air neuf
-total au moins égal à celui des conditions normales d’utilisation. Le
-rendement du système de récupération de chaleur doit être supérieur à
-75%.
-4. Pompe à chaleur:
-– pompe à chaleur électrique assurant au moins 50% des besoins de
-chaleur admissibles pour le chauffage et l’eau chaude sanitaire.
 5. Chauffage au bois:
+– respect de la performance globale requise ou des coefficients de
+transmission thermique selon annexe 2, différenciés selon la présence
+ou l'absence d'un justificatif des ponts thermiques;
 – poêles, fourneaux à bois décentralisés assurant 100% des besoins de
 chaleur pour le chauffage ou chaudière à bois comportant les
 infrastructures requises pour couvrir au moins 20% des besoins de
 chaleur pour le chauffage et l’eau chaude sanitaire ou raccordement à un
 réseau de chauffage à distance présentant les mêmes caractéristiques.
 6. Capteurs solaires pour maisons d'habitation:
+– respect de la performance globale requise ou des coefficients de
+transmission thermique selon annexe 2, différenciés selon la présence
+ou l'absence d'un justificatif des ponts thermiques;
 – capteurs solaires vitrés dont la surface des absorbeurs représente au
-minimum 10% de la surface de référence énergétique, destinés à la
-production d’eau chaude sanitaire et à l’appoint au chauffage.
+minimum 7% de la surface de référence énergétique, destinés à la
+production d'eau chaude sanitaire et à l'appoint au chauffage.
 7. Utilisation des rejets thermiques:
+– respect de la performance globale requise ou des coefficients de
+transmission thermique selon annexe 2, différenciés selon la présence
+ou l'absence d'un justificatif des ponts thermiques;
 – utilisation directe des rejets thermiques provenant des installations de
 réfrigération et des processus industriels ou artisanaux couvrant au
 moins 30% des besoins de chaleur admissibles pour le chauffage et
 l’eau chaude sanitaire.
 8. Chauffage à distance utilisant les rejets de chaleur d’une usine
 d’incinération des ordures ou d’une station d’épuration:
+– respect de la performance globale requise ou des coefficients de
+transmission thermique selon annexe 2, différenciés selon la présence
+ou l'absence d'un justificatif des ponts thermiques;
 – raccordement à un réseau de chauffage à distance exploitant les rejets
 de chaleur d’une usine d’incinération des ordures ou d’une station
 d’épuration.
@@ -419,12 +473,8 @@ Installations techniques
 Dimensionnement
 et exploitation
 
-6
-
 Art. 22 1Le dimensionnement des installations doit correspondre à l'état de la
 technique.
-
-740.10
 2
 
 Lors du remplacement d'installations, tout nouvel équipement devra être
@@ -438,11 +488,15 @@ l'art et dotées d'un dossier d'exploitation spécifique à l'installation.
 
 Elles font l'objet d'une réception. Lors du contrôle de conformité, le service
 peut demander d'examiner le protocole établi à ce moment-là.
+
+7
+
+740.10
 Production et
 stockage de
 chaleur
 
-Art. 23 1Les exigences requises en matière de pertes par effluents gazeux
+Art. 237) 1Les exigences requises en matière de pertes par effluents gazeux
 sont fixées par les dispositions de la législation sur la protection de l'air
 (OPair).
 2
@@ -454,7 +508,7 @@ exploiter la chaleur de condensation lorsqu'ils fonctionnent au gaz.
 
 L'isolation thermique des chauffe-eau ainsi que celle des accumulateurs d'eau
 chaude sanitaire et de chaleur pour lesquels aucune exigence légale n'existe
-au niveau fédéral doit respecter les épaisseurs indiquées dans l'annexe 2.
+au niveau fédéral doit respecter les épaisseurs indiquées dans l'annexe 5.
 4
 
 Les chauffe-eau doivent être dimensionnés et réglés sur une température
@@ -470,15 +524,15 @@ travaux.
 Distribution de
 chaleur
 
-Art. 24 1Les systèmes d’émission de chaleur neufs ou mis à neuf doivent être
-dimensionnés et exploités de manière à ce que les températures de départ ne
-dépassent pas 50°C lorsque la température extérieure atteint la valeur servant
-au dimensionnement.
+Art. 248) 1Les systèmes d’émission de chaleur neufs ou mis à neuf doivent
+être dimensionnés et exploités de manière à ce que les températures de
+départ ne dépassent pas 50°C lorsque la température extérieure atteint la
+valeur servant au dimensionnement.
 2
 
 Les nouvelles installations et les installations mises à neuf à l’occasion de
 transformations doivent être entièrement isolées contre les pertes thermiques
-conformément aux exigences fixées à l’annexe 3. Ceci s'applique à la
+conformément aux exigences fixées à l’annexe 6. Ceci s'applique à la
 robinetterie et aux pompes, ainsi qu'aux conduites:
 a) de distribution de chaleur dans des locaux non chauffés;
 b) d’eau chaude sanitaire dans des locaux non chauffés, excepté celles
@@ -495,10 +549,6 @@ justifie, comme par exemple:
 a) les intersections ou la traversée de murs et de parois;
 b) des températures de départ maximales de 30°C;
 c) la robinetterie et les pompes.
-
-7
-
-740.10
 Les épaisseurs indiquées sont valables pour des températures d’exploitation
 allant jusqu’à 90°C. En cas de températures d’exploitation plus élevées,
 l’isolation thermique sera augmentée proportionnellement.
@@ -506,12 +556,21 @@ l’isolation thermique sera augmentée proportionnellement.
 
 Lors du remplacement d’une chaudière ou d’un chauffe-eau, les conduites
 existantes non isolées et accessibles doivent être isolées conformément aux
-exigences indiquées à l’annexe 3, dans la mesure où la place à disposition le
+exigences indiquées à l’annexe 6, dans la mesure où la place à disposition le
 permet.
+7)
+8)
+
+8
+
+Teneur selon A du 21 novembre 2007 (FO 2007 N° 89)
+Teneur selon A du 21 novembre 2007 (FO 2007 N° 89)
+
+740.10
 5
 
 Les conduites enterrées doivent être isolées de façon à ce que les valeurs
-indiquées dans l’annexe 4 ne soient pas dépassées.
+indiquées dans l’annexe 7 ne soient pas dépassées.
 6
 
 Les locaux chauffés doivent être équipés de dispositifs permettant de fixer
@@ -578,10 +637,6 @@ dispositifs permettant une exploitation différenciée.
 Le montage, le remplacement ou la modification d'installations de ventilation
 doit être annoncé au service suffisamment tôt, afin que la conformité puisse
 être vérifiée avant le début des travaux.
-
-8
-
-740.10
 Réfrigération et/ou
 humidification
 
@@ -593,6 +648,10 @@ technique.
 
 Le besoin de réfrigérer et/ou d’humidifier est établi si des conditions de confort
 raisonnables ou requises par une affectation particulière ne peuvent pas être
+
+9
+
+740.10
 garanties, malgré la mise en place de mesures constructives conformes à l'état
 de la technique.
 3
@@ -654,23 +713,23 @@ a) la pose d'un autre système de chauffage n'est pas possible, ou
 b) l'installation est nécessaire à la sécurité des biens ou à la protection
 d'équipements techniques (lorsque des mesures de construction ou
 d'exploitation sont impossibles à prendre ou exagérément onéreuses), ou
-
-9
-
-740.10
 c) l'électricité utilisée pour le chauffage est intégralement produite localement
 par un producteur indépendant à partir d'agents énergétiques
 renouvelables.
+
+10
+
+740.10
 Energie électrique
 dans les grands
 bâtiments
 
-Art. 30 Dans les bâtiments à construire ou faisant l’objet de transformations
+Art. 309) Dans les bâtiments à construire ou faisant l’objet de transformations
 ou d’un changement d’affectation et qui comprennent une surface de plancher
 de plus de 2000 m2 affectée à des activités de services, commerciales ou du
 secteur public, les besoins spécifiques d’électricité pour l’éclairage, la
 ventilation et la réfrigération doivent être justifiés et optimisés au sens de la
-recommandation SIA 380/4 "L'énergie électrique dans le bâtiment".
+norme SIA 380/4 "L'énergie électrique dans le bâtiment".
 
 CHAPITRE 6
 Décompte individuel des frais de chauffage et d'eau chaude
@@ -721,7 +780,11 @@ c) qui remplissent les conditions du standard MINERGIE, ou
 d) dont la plus grande partie n'est pas habitée de manière permanente
 (résidence secondaire, maison de vacances).
 
-10
+9)
+
+Teneur selon A du 21 novembre 2007 (FO 2007 N° 89)
+
+11
 
 740.10
 CHAPITRE 7
@@ -783,12 +846,12 @@ applicables.
 Bâtiments
 existants assainis
 
+12
+
 Art. 38 En cas d'assainissement de bâtiments publics existants ou de
 remplacement d'installations existantes, les principes de l'article 34 seront
 observés en tenant compte des conditions particulières fixées par la faisabilité
 technique, les contraintes d'exploitation et les aspects économiques.
-
-11
 
 740.10
 CHAPITRE 8
@@ -866,7 +929,7 @@ Dans ce cas, le département passe avec les gros consommateurs des
 conventions individuelles ou collectives dans lesquelles sont fixés des objectifs
 de consommation à moyen et long termes. A cet effet, on prendra en compte
 l’efficacité avec laquelle l’énergie est utilisée au moment de la fixation des
-12
+13
 
 740.10
 objectifs, ainsi que l’évolution technique et économique probable de
@@ -923,7 +986,7 @@ s'engagent au sein d'un groupe.
 La consommation d'énergie annuelle minimale d'un tel groupe doit être de 5
 GWh thermiques ou 0,5 GWh électriques.
 
-13
+14
 
 740.10
 CHAPITRE 10
@@ -955,7 +1018,6 @@ constructions, le justificatif énergétique du projet fait partie intégrante d
 de construire
 
 demande de permis de construire.
-
 2
 
 Le dossier est alors traité conformément aux dispositions du règlement
@@ -1014,7 +1076,7 @@ rentabilité prenant en compte les coûts externes de l'énergie; un arrêté du
 Conseil d'Etat fixe périodiquement les modalités de calculs et la valeur des
 coûts externes.
 
-14
+15
 
 740.10
 Contrôle de
@@ -1076,31 +1138,31 @@ Art. 56
 Sont abrogés dès l'entrée en vigueur du présent règlement:
 
 a) l'arrêté concernant l'utilisation rationnelle de l'énergie dans le bâtiment
-(AURE), du 23 décembre 19964);
+(AURE), du 23 décembre 199610);
 b) l'arrêté concernant le décompte individuel des frais de chauffage (DIFC) et
-d'eau chaude (DIFEC) dans les bâtiments neufs, du 15 mai 19955);
-c) l'arrêté concernant les piscines chauffées (APIC), du 14 décembre 19986);
+d'eau chaude (DIFEC) dans les bâtiments neufs, du 15 mai 199511);
+c) l'arrêté concernant les piscines chauffées (APIC), du 14 décembre 199812);
 d) l'arrêté concernant le chauffage électrique des locaux (ACEL), du 14
-décembre 19987);
+décembre 199813);
 
-4)
-5)
-6)
-7)
+10)
 
 FO 1997 N° 1
 FO 1995 N° 38
+12)
 FO 1998 N° 97
+13)
 FO 1998 N° 97
+11)
 
-15
+16
 
 740.10
 e) l'arrêté concernant les installations utilisant de l'énergie renouvelable, du 9
-septembre 19818);
+septembre 198114);
 f) l'arrêté concernant l'utilisation des énergies renouvelables dans les
 bâtiments appartenant au canton et aux communes, du 23 décembre
-19969).
+199615).
 Entrée en vigueur
 
 Art. 57 1Le présent règlement entre en vigueur le 1er janvier 2003, sous
@@ -1114,16 +1176,16 @@ Les articles 18 à 21 entrent en vigueur le 1er janvier 2004.
 Le présent règlement fera l'objet d'une publication dans la Feuille officielle et
 sera inséré au Recueil de la législation neuchâteloise.
 
-8)
-9)
-
-16
+14)
+15)
 
 RLN VIII 64
 FO 1997 N° 1
 
+17
+
 740.10
-ANNEXES
+ANNEXES16)
 Annexe 1 (art. 10, al.2)
 Usage de l'énergie dans les installations productrices d'électricité alimentées
 aux combustibles fossiles (CCF)
@@ -1143,22 +1205,328 @@ interdit
 
 55%
 
-Annexe 2 (art. 23, al.3)
-Epaisseur de l'isolation thermique des chauffe-eau, des accumulateurs d'eau
-chaude sanitaire et de chaleur
+Annexe 2 (art. 11, al. 3, et art. 21, pts 4 à 8)
+Valeurs-limites exigées pour performances ponctuelles
+2
+
+Valeurs-limites Uli en W/m K
+sans justificatif des ponts
+thermiques
+éléments d’enveloppe contre
+éléments
+
+l’extérieur ou
+locaux non
+enterrés à
+chauffés ou
+moins de 2 m enterrés à plus de
+2m
+
+2
+
+Valeurs-limites Uli en W/m K
+avec justificatif des ponts thermiques
+l’extérieur ou
+enterrés à
+moins de 2 m
+
+locaux non chauffés
+ou enterrés à plus
+de 2 m
+
+éléments opaques (toit, mur,
+sol)
+
+0,20
+
+0,30
+
+0,25
+
+0,35
+
+éléments opaques avec
+système de chauffage intégré
+
+0,20
+
+0,25
+
+0,25
+
+0,30
+
+fenêtres, portes vitrées et portes
+
+1,5
+
+1,7
+
+1,5
+
+1,7
+
+fenêtres avec corps de chauffe
+en applique
+
+1,2
+
+1,5
+
+1,2
+
+1,5
+
+1,7
+
+2,0
+
+1,7
+
+2,0
+
+0,50
+
+0,50
+
+0,60
+
+0,60
+
+portes de plus de 6 m
+caissons de stores
+
+2
+
+2
+
+Valeurs-limites pour coefficients de transmission thermique U en W/m K, à une température ambiante de
+20° C
+
+16)
+
+18
+
+Teneur selon A du 21 novembre 2007 (FO 2007 N° 89)
+
+740.10
+
+Annexe 3 (art. 21, pt 1)
+Valeurs-limites exigées pour la solution standard 1
+2
+
+Valeurs-limites Uli en W/m K
+sans justificatif des ponts
+thermiques
+éléments d’enveloppe contre
+éléments
+
+l’extérieur ou
+locaux non
+enterrés à
+chauffés ou
+moins de 2 m enterrés à plus de
+2m
+
+2
+
+Valeurs-limites Uli en W/m K
+avec justificatif des ponts thermiques
+l’extérieur ou
+enterrés à
+moins de 2 m
+
+locaux non chauffés
+ou enterrés à plus
+de 2 m
+
+éléments opaques (toit, mur,
+sol)
+
+0,20
+
+0,25
+
+0,20
+
+0,30
+
+éléments opaques avec
+système de chauffage intégré
+
+0,20
+
+0,20
+
+0,20
+
+0,25
+
+fenêtres, portes vitrées et portes
+
+1,0
+
+1,2
+
+1,0
+
+1,2
+
+fenêtres avec corps de chauffe
+en applique
+
+0,7
+
+1,0
+
+0,7
+
+1,0
+
+1,7
+
+2,0
+
+1,7
+
+2,0
+
+0,50
+
+0,50
+
+0,60
+
+0,60
+
+portes de plus de 6 m
+
+2
+
+caissons de stores
+
+2
+
+Valeurs-limites pour coefficients de transmission thermique U en W/m K, à une température ambiante de
+20° C.
+
+Annexe 4 (art. 21, pt 2 et 3)
+Valeurs-limites exigées pour les solutions standard 2 et 3
+2
+
+Valeurs-limites Uli en W/m K
+sans justificatif des ponts
+thermiques
+éléments d’enveloppe contre
+éléments
+
+l’extérieur ou
+locaux non
+enterrés à
+chauffés ou
+moins de 2 m enterrés à plus de
+2m
+
+2
+
+Valeurs-limites Uli en W/m K
+avec justificatif des ponts thermiques
+l’extérieur ou
+enterrés à
+moins de 2 m
+
+locaux non chauffés
+ou enterrés à plus
+de 2 m
+
+éléments opaques (toit, mur,
+sol)
+
+0,20
+
+0,25
+
+0,20
+
+0,30
+
+éléments opaques avec
+système de chauffage intégré
+
+0,20
+
+0,20
+
+0,20
+
+0,25
+
+fenêtres, portes vitrées et portes
+
+1,2
+
+1,4
+
+1,2
+
+1,4
+
+fenêtres avec corps de chauffe
+en applique
+
+0,9
+
+1,2
+
+0,9
+
+1,2
+
+1,7
+
+2,0
+
+1,7
+
+2,0
+
+0,50
+
+0,50
+
+0,60
+
+0,60
+
+portes de plus de 6 m
+caissons de stores
+
+2
+
+2
+
+Valeurs-limites pour coefficients de transmission thermique U en W/m K, à une température ambiante de
+20° C.
+
+19
+
+740.10
+
+Annexe 5 (art. 23 al.3)
+Epaisseur de l'isolation thermique des chauffe-eau, des accumulateurs d'eau chaude sanitaire et de
+chaleur
 Capacité en litres
 
-Epaisseur de
-l'isolation thermique
+Epaisseur de l'isolation
+thermique
 
-Epaisseur de
-l'isolation thermique
+Epaisseur de l'isolation
+thermique
 
-si λ > 0.03 W/mK
+si λ > 0.03 W/mK jusqu'à λ ≤ 0.05
+W/mK
 
 si λ ≤ 0.03 W/mK
-
-jusqu'à λ ≤ 0.05 W/mK
 
 jusqu'à 400 litres
 
@@ -1166,40 +1534,34 @@ jusqu'à 400 litres
 
 90 mm
 
-de 401 à 2000 litres
+de 401 à 2.000 litres
 
 130 mm
 
 100 mm
 
-supérieur à 2000 litres
+supérieur à 2.000 litres
 
 160 mm
 
 120 mm
 
-17
-
-740.10
-Annexe 3 (art. 24, al.2)
-Epaisseur de l'isolation thermique des conduites de chauffage et d'eau chaude
-sanitaire
+Annexe 6 (art. 24 al.2 et 4)
+Epaisseur de l'isolation thermique des conduites de chauffage et d'eau chaude sanitaire
 Diamètre de la conduite
+
+Epaisseur de l'isolation
+
+Epaisseur de l'isolation
+
 [DN]
 
 [pouce]
 
-Epaisseur de
-l'isolation
-
-Epaisseur de
-l'isolation
-
-si λ > 0.03 W/mK
+si λ > 0.03 W/mKjusqu'à λ ≤
+0.05 W/mK
 
 si λ ≤ 0.03 W/mK
-
-jusqu'à λ ≤ 0.05 W/mK
 
 10 - 15
 
@@ -1211,7 +1573,7 @@ jusqu'à λ ≤ 0.05 W/mK
 
 20 - 32
 
-¾" – 1¼"
+¾" - 1¼"
 
 50 mm
 
@@ -1219,7 +1581,7 @@ jusqu'à λ ≤ 0.05 W/mK
 
 40 - 50
 
-1½" – 2"
+1½" - 2"
 
 60 mm
 
@@ -1227,7 +1589,7 @@ jusqu'à λ ≤ 0.05 W/mK
 
 65 - 80
 
-2½" – 3"
+2½" - 3"
 
 80 mm
 
@@ -1235,7 +1597,7 @@ jusqu'à λ ≤ 0.05 W/mK
 
 100 - 150
 
-4" – 6"
+4" - 6"
 
 100 mm
 
@@ -1243,17 +1605,16 @@ jusqu'à λ ≤ 0.05 W/mK
 
 175 - 200
 
-7" – 8"
+7" - 8"
 
 120 mm
 
 80 mm
 
-Annexe 4 (art. 24, al.5)
-Coefficient linéique de transmission de chaleur pour les conduites enterrées en
-W/mK
+Annexe 7 (art. 24 al.5)
+Coefficient linéique de transmission de chaleur pour les conduites enterrées en W/mK
 
-18
+20
 
 DN
 
@@ -1337,8 +1698,7 @@ rigides
 
 Conduites
 souples et
-tubes
-jumelés
+tubes jumelés
 [W/mK]
 
 0.16
