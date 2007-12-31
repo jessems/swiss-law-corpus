@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "807.100"
 title: "Strassengesetz des Kantons Graubünden"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/41864/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/41867/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7951"
 format: "pdf"
 ---
@@ -17,9 +17,11 @@ Graubünden 3 ,
 nach Einsicht in die Botschaft der Regierung vom 12. April 2005 4 ,
 beschliesst:
 I.
-Art.
 
 Allgemeine Bestimmungen
+
+Art.
+
 1
 
 Geltungsbereich und Grundsätze
@@ -42,8 +44,15 @@ Art.
 Zuständigkeiten
 
 1 Die Regierung übt die Oberaufsicht über das kantonale Strassenwesen aus.
-2 Das Departement übt die Aufsicht über die Projektierung, den Bau, den Unterhalt und die Strassenbaupolizei aus.
-3 Dem Departement ist das kantonale Tiefbauamt (Tiefbauamt) als Fachstelle für das Strassenwesen unterstellt.
+2
+
+5 Die Regierung ist ermächtigt, für die Ausführung des betrieblichen und des projektfreien baulichen Unterhalts der
+
+Nationalstrassen sowie für weitere Aufgaben in diesem Bereich Leistungsvereinbarungen mit dem Bund abzuschliessen.
+3 6 Das Departement übt die Aufsicht über die Projektierung, den Bau, den Unterhalt und die Strassenbaupolizei aus.
+4
+
+7 Dem Departement ist das kantonale Tiefbauamt (Tiefbauamt) als Fachstelle für das Strassenwesen unterstellt.
 
 Art.
 
@@ -96,10 +105,10 @@ Langsamverkehr
 1 Der Langsamverkehr umfasst insbesondere den Fussverkehr und das Wandern, das Radfahren sowie die
 
 Fortbewegung mit fahrzeugähnlichen Geräten.
+
 2 Der Kanton koordiniert die Planung und den Bau der Anlagen von kantonalem Interesse. Die Regierung legt die
 
 entsprechenden Wegnetze nach Anhören der Gemeinden und der Regionen fest.
-
 3 Der Kanton sorgt zusammen mit den Gemeinden für die Signalisation der Anlagen im kantonalen Interesse.
 4 Die Gemeinden projektieren, bauen und unterhalten die Anlagen.
 5 Die Gemeinden sorgen dafür, dass die Anlagen möglichst gefahrlos benützt werden können und der öffentliche Zugang
@@ -180,10 +189,10 @@ Bewilligung einer anderen Verbindung
 1 Haben sich bei einer Gemeinde oder einer Fraktion die Anschluss- und Verkehrsinteressen grundlegend geändert,
 
 kann im Abtausch eine andere kantonale Verbindung bewilligt werden.
+
 2 Erstreckt sich die bisherige Verbindung auf Gebiet mehrerer Gemeinden, haben diese die auf ihrem Territorium
 
 liegenden Strassenstrecken zu Eigentum zu übernehmen.
-
 3 Die Bewilligung einer anderen kantonalen Verbindung erfolgt durch die Regierung.
 
 II.
@@ -278,10 +287,10 @@ Baulinien
 
 Räumen entlang von Kantonsstrassen, namentlich im Interesse der Verkehrssicherheit, des Gesundheitsschutzes und
 des künftigen Strassenausbaus.
+
 2 Legen Gemeinden im Bereich von Kantonsstrassen Bau- oder Baugestaltungslinien fest, haben sie diese vorgängig mit
 
 dem Tiefbauamt abzustimmen.
-
 Art.
 
 18
@@ -389,7 +398,6 @@ Vereinfachtes Verfahren
 
 und Grundeigentümer betreffen, keine schutzwürdigen Interessen Dritter berühren und sich nicht erheblich auf Raum
 und Umwelt auswirken, kann auf die öffentliche Auflage verzichtet werden.
-
 2 In solchen Fällen gibt das Tiefbauamt das Projekt oder die Projektänderung den Grundeigentümerinnen und
 
 Grundeigentümern sowie betroffenen Dritten schriftlich bekannt. Diese können innert 30 Tagen beim Tiefbauamt die
@@ -481,6 +489,7 @@ Innerortsstrecke
 2 Fehlen die Ortstafeln, gilt der Beginn der lockeren Überbauung als Innerortsgrenze. Die Anfangs- und Endpunkte der
 
 Innerortsstrecke werden in diesem Fall vom Departement bestimmt.
+
 Art.
 
 34
@@ -584,8 +593,8 @@ Kantonsstrassen erforderliche Wasser unentgeltlich abzugeben.
 2 Die Gemeinden haben dem Kanton die für den Bau und den Unterhalt von Kantonsstrassen benötigten Rohmaterialien
 
 wie Steine, Sand und Kies aus Bächen und Flüssen, mit Einschluss der Kiesfänge, gegen Entschädigung zur Verfügung
-zu stellen.
 
+zu stellen.
 3 Der Kanton entnimmt die Rohmaterialien aus geeigneten, möglichst nahe beim Verwendungsort liegenden Standorten.
 4 In Notsituationen geht das Bezugsrecht des Kantons Sondernutzungsrechten Dritter vor.
 
@@ -682,8 +691,8 @@ Art.
 Bauliche Anforderungen
 
 Bauten und Anlagen an Kantonsstrassen sind so zu erstellen und zu unterhalten, dass sie den Einwirkungen der
-Strasse sowie der Beanspruchung durch den Verkehr und den Strassenunterhalt standhalten.
 
+Strasse sowie der Beanspruchung durch den Verkehr und den Strassenunterhalt standhalten.
 2
 
 Sofern die Verkehrssicherheit es erfordert, kann von den Eigentümerinnen und Eigentümern der anstossenden
@@ -777,10 +786,12 @@ Spezialfinanzierung, Kompetenzen, Abgrenzungen
 
 als Spezialfinanzierung im Sinne des Finanzhaushaltsgesetzes geführt.
 2 Der Grosse Rat beschliesst in eigener Kompetenz die jährlichen Ausgaben im Rahmen der Strassenrechnung.
-3 Er legt mit dem Budget den ordentlichen Beitrag aus allgemeinen Staatsmitteln an die Strassenrechnung fest. Dieser
 
-Beitrag beträgt mindestens 45 und höchstens 110 Prozent der Verkehrssteuern. Bei positivem Abschluss der
+3
 
+8 Er legt mit dem Budget den ordentlichen Beitrag aus allgemeinen Staatsmitteln an die Strassenrechnung fest. Dieser
+
+Beitrag beträgt mindestens 75 und höchstens 125 Prozent der Verkehrssteuern. Bei positivem Abschluss der
 Staatsrechnung kann der Grosse Rat zusätzliche Beiträge zum Abbau der Strassenschuld beschliessen.
 4 Die Strassenschuld ist auf 250 Mio. Franken begrenzt.
 
@@ -886,6 +897,7 @@ Kantonsstrassen im Innerortsbereich.
 2 Die Höhe der Beiträge setzt die Regierung unter Berücksichtigung der Interessen des Kantons und der finanziellen
 
 Leistungsfähigkeit der Gemeinden fest.
+
 Art.
 
 60
@@ -963,11 +975,11 @@ Zustandes angeordnet und durchgesetzt.
 3 Verfügungen in Fällen unmittelbar drohender Gefahr für Strasse und Verkehr sind sofort vollstreckbar.
 4
 
-5 Im Übrigen richtet sich die Vollstreckung nach dem Verwaltungsrechtspflegegesetz 6 .
+9 Im Übrigen richtet sich die Vollstreckung nach dem Verwaltungsrechtspflegegesetz 10 .
 
 Art.
 
-64 7
+64 11
 
 VIII.
 
@@ -979,7 +991,7 @@ Art.
 
 Aufhebung bisherigen Rechts
 
-Mit Erlass dieses Gesetzes wird das Strassengesetz des Kantons Graubünden vom 10. März 1985 8 aufgehoben.
+Mit Erlass dieses Gesetzes wird das Strassengesetz des Kantons Graubünden vom 10. März 1985 12 aufgehoben.
 Art.
 
 66
@@ -998,7 +1010,8 @@ Art.
 In-Kraft-Treten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens 9 dieses Gesetzes.
+
+2 Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens 13 dieses Gesetzes.
 
 Endnoten
 1
@@ -1019,23 +1032,41 @@ Seite 321
 
 5
 
-Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3324, am 1. Januar 2007
-in Kraft getreten.
+Einfügung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur Umsetzung des NFA-GR vom 9. Januar 2007,
+1937; AGS 2007, KA 2007_1628; am 1. Januar 2008 in Kraft getreten.
 
 6
 
-BR 370.100
+Neue Numerierung nach Einfügung von Absatz 2
 
 7
+
+Neue Numerierung nach Einfügung von Absatz 2
+
+8
+
+Fassung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur Umsetzung des NFA-GR vom 9. Januar 2007,
+1937; AGS 2007, KA 2007_1628; am 1. Januar 2008 in Kraft getreten.
+
+9
+
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3324, am 1. Januar 2007
+in Kraft getreten.
+
+10
+
+BR 370.100
+
+11
 
 Aufgehoben gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3324, am 1. Januar
 2007 in Kraft getreten.
 
-8
+12
 
 AGS 1985, 1440, AGS 1998, 4156 und AGS 2005, KA 850
 
-9
+13
 
-Die Referendumsfrist ist am 7. Dezember 2005 unbenutzt abgelaufen. Mit RB vom 20. Dezember 2005 auf den 1. Januar
-2006 in Kraft gesetzt.
+Die Referendumsfrist ist am 7. Dezember 2005 unbenutzt abgelaufen. Mit RB vom 20. Dezember 2005 auf den 1.
+Januar 2006 in Kraft gesetzt.
