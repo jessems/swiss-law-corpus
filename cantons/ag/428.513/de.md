@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "428.513"
 title: "Verordnung über die integrative Schulung von Kindern und Jugendlichen mit Behinderungen, die Sonderschulung sowie die besonderen Förder- und Stützmassnahmen"
 lang: "de"
-version: "2007-05-01"
-source: "https://www.lexfind.ch/tolv/4363/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/4365/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1242"
 format: "pdf"
 ---
@@ -62,8 +62,6 @@ Voraussetzungen
 Zuständigkeit
 und Verfahren
 
-2
-
 § 3
 Die Schulung eines Kinds oder Jugendlichen mit einer Behinderung oder
 einer erheblichen sozialen Beeinträchtigung im Sinne von § 15 Abs. 2
@@ -78,26 +76,33 @@ Leben der Abteilung teilzuhaben,
 c) die Rahmenbedingungen an der Schule geeignet sind,
 d) mit den zusätzlichen Massnahmen gemäss den §§ 5-8 eine geeignete,
 den Bedürfnissen des Kinds oder Jugendlichen angemessene Unterstützung gewährleistet ist,
-e) die Schulleitung des Schulorts und der Kantonale Schulpsychologische Dienst beziehungsweise der Kantonale Kinder- und Jugendpsychiatrische Dienst die integrative Schulung insgesamt positiv beurteilen.
+e) 1) die Schulleitung des Schulorts und die zuständige Fachstelle gemäss
+§ 4 die integrative Schulung insgesamt positiv beurteilen.
 § 4
 1
 Die Schulpflege am Aufenthaltsort des Kinds oder Jugendlichen entscheidet über die integrative Schulung beziehungsweise deren Weiterführung.
 2
-Die Schulpflege ordnet mit dem Einverständnis der Inhaber der elterlichen Sorge die vorzunehmenden Abklärungen an und bestimmt die Fachstelle. Diese stellt der Schulpflege Antrag hinsichtlich der künftigen
-Schulung des Kinds oder Jugendlichen.
+Die Schulpflege ordnet mit dem Einverständnis der Inhaber der elterlichen Sorge die vorzunehmenden Abklärungen an und bestimmt die Fachstelle. Diese erstellt einen Fachbericht und gibt eine Empfehlung ab hinsichtlich der künftigen Schulung des Kinds oder Jugendlichen. 2)
 3
-Als Fachstellen gelten der Kantonale Schulpsychologische Dienst und
-der Kantonale Kinder- und Jugendpsychiatrische Dienst, wobei sich diese
-auf Abklärungen anderer Fachstellen und Fachpersonen abstützen können.
-4
-Die Schulpflege überprüft jeweils rechtzeitig vor Ende des Schuljahres,
-ob die Voraussetzungen für die integrative Schulung auch für das fol-
+Als Fachstellen gelten der Kantonale Schulpsychologische Dienst, der
+Kinder- und Jugendpsychiatrische Dienst des Kantons sowie die zur
+selbständigen Berufsausübung im Kanton Aargau zugelassenen Fachärz1) Fassung gemäss Verordnung vom 7. November 2007, in Kraft seit 1. Januar
+
+2008 (AGS 2007 S. 475).
+2) Fassung gemäss Verordnung vom 7. November 2007, in Kraft seit 1. Januar
+
+2008 (AGS 2007 S. 475).
+
+2
 
 V Sonderschulung
 
 428.513
 
-gende Schuljahr erfüllt sind. Sie kann diese Aufgabe der Schulleitung
+tinnen und Fachärzte für Kinder- und Jugendpsychiatrie und -psychotherapie, wobei sich diese auf Abklärungen anderer Fachstellen und Fachpersonen abstützen können. 1)
+4
+Die Schulpflege überprüft jeweils rechtzeitig vor Ende des Schuljahres,
+ob die Voraussetzungen für die integrative Schulung auch für das folgende Schuljahr erfüllt sind. Sie kann diese Aufgabe der Schulleitung
 übertragen.
 § 5
 1
@@ -112,15 +117,14 @@ Zuständig für die Bewilligung ist das Departement Bildung, Kultur und
 Sport auf Antrag der Schulpflege am Aufenthaltsort des Kinds oder
 Jugendlichen.
 4
-Die Schulpflege hat ihrem Antrag den Abklärungsbericht des zuständigen Schuldiensts beizulegen.
+Die Schulpflege hat ihrem Antrag den Abklärungsbericht der zuständigen Fachstelle beizulegen. 2)
 5
 Die Schulleitung plant den Förderunterricht in Zusammenarbeit mit den
-beteiligten Lehrpersonen und dem zuständigen Schuldienst und unter
-Einbezug des Inspektorats für den Kindergarten und die Volksschule.
+beteiligten Lehrpersonen und unter Einbezug des Inspektorats für den
+Kindergarten und die Volksschule sowie der zuständigen Fachstelle. 3)
 6
-Der Förderunterricht wird von Fachpersonen erteilt, die über eine Ausbildung gemäss den Richtlinien des Departements verfügen.
+Der Förderunterricht wird von Fachpersonen erteilt, die über eine entsprechende Ausbildung verfügen. 4)
 § 6
-1
 Für Kinder und Jugendliche mit einer schweren Behinderung der Spra- Sprachheilche oder des Sprechens werden bis zu sechs Wochenlektionen Sprach- unterricht
 heilunterricht gemäss § 26 bewilligt.
 2
@@ -128,19 +132,21 @@ Zuständig für die Bewilligung ist das Departement Bildung, Kultur und
 Sport auf Antrag der Schulpflege am Aufenthaltsort des Kinds oder
 Jugendlichen.
 3
-Die Schulpflege hat ihrem Antrag den Abklärungsbericht des Schulpsychologischen Schuldiensts beizulegen.
-4
-Bezüglich Durchführung des Sprachheilunterrichts und Transportkosten
-sind die §§ 31 und 36 anwendbar.
-§ 7
+Die Schulpflege hat ihrem Antrag den Abklärungsbericht des Schulpsychologischen Diensts beizulegen. 1)
 1
-Für Kinder und Jugendliche mit einer Sehbehinderung, einer Hörbehin- Behinderungsderung, einer schweren Körperbehinderung oder einer schweren Form von spezifische
-Beratung und
-Autismus erfolgt die Unterstützung durch behinderungsspezifische Bera- Begleitung
-tung und Begleitung gemäss den §§ 27 und 35.
-2
-Für Kinder und Jugendliche mit einer schweren Form von Autismus
-werden zusätzlich bis zu sechs Wochenlektionen Förderunterricht bewilligt. Dabei gilt § 8 Abs. 2–4.
+
+1) Fassung gemäss Verordnung vom 7. November 2007, in Kraft seit 1. Januar
+
+2008 (AGS 2007 S. 475).
+2) Fassung gemäss Verordnung vom 7. November 2007, in Kraft seit 1. Januar
+
+2008 (AGS 2007 S. 475).
+3) Fassung gemäss Verordnung vom 7. November 2007, in Kraft seit 1. Januar
+
+2008 (AGS 2007 S. 475).
+4) Fassung gemäss Verordnung vom 7. November 2007, in Kraft seit 1. Januar
+
+2008 (AGS 2007 S. 475).
 
 3
 
@@ -148,18 +154,35 @@ werden zusätzlich bis zu sechs Wochenlektionen Förderunterricht bewilligt. Dab
 
 V Sonderschulung
 
+3bis
+Die Schulleitung plant den Sprachheilunterricht in Zusammenarbeit
+mit den beteiligten Lehrpersonen und unter Einbezug des Inspektorats für
+den Kindergarten und die Volksschule sowie des Schulpsychologischen
+Diensts. 2)
+4
+Bezüglich Durchführung des Sprachheilunterrichts und Transportkosten
+sind die §§ 31 und 36 anwendbar.
+
+Behinderungsspezifische
+Beratung und
+Begleitung
+
 Förderunterricht
 bei sozialer
 Beeinträchtigung
 
-1
-
 Bildungsziele
 und Beurteilung
 
+§ 7
 1
-
+Für Kinder und Jugendliche mit einer Sehbehinderung, einer Hörbehinderung, einer schweren Körperbehinderung oder einer schweren Form von
+Autismus erfolgt die Unterstützung durch behinderungsspezifische Beratung und Begleitung gemäss den §§ 27 und 35.
+2
+Für Kinder und Jugendliche mit einer schweren Form von Autismus
+werden zusätzlich bis zu sechs Wochenlektionen Förderunterricht bewilligt. Dabei gilt § 8 Abs. 2–4.
 § 8
+1
 Für Kinder und Jugendliche mit erheblicher sozialer Beeinträchtigung
 werden bis zu sechs Wochenlektionen Förderunterricht bewilligt.
 2
@@ -167,15 +190,37 @@ Zuständig für die Bewilligung ist das Departement Bildung, Kultur und
 Sport auf Antrag der Schulpflege am Aufenthaltsort des Kinds oder
 Jugendlichen.
 3
-Die Schulpflege hat ihrem Antrag den Abklärungsbericht des zuständigen Schuldiensts, die Empfehlung des Inspektorats für den Kindergarten
-und die Volksschule sowie eine individuelle Lernvereinbarung beizulegen.
+Die Schulpflege hat ihrem Antrag den Abklärungsbericht der zuständigen Fachstelle, die Empfehlung des Inspektorats für den Kindergarten und
+die Volksschule sowie eine individuelle Lernvereinbarung beizulegen. 3)
 4
 Die Schulleitung plant den Förderunterricht in Zusammenarbeit mit den
-beteiligten Lehrpersonen und dem zuständigen Schuldienst und unter
-Einbezug des Inspektorats für den Kindergarten und die Volksschule.
+beteiligten Lehrpersonen und unter Einbezug des Inspektorats für den
+Kindergarten und die Volksschule sowie der zuständigen Fachstelle. 4)
 § 9
 Grundsätzlich gelten für die integrativ geschulten Kinder und Jugendlichen mit Behinderungen oder erheblicher sozialer Beeinträchtigung die
 Bildungsziele des Regelkindergartens beziehungsweise der Regelschule.
+
+1
+
+1) Fassung gemäss Verordnung vom 7. November 2007, in Kraft seit 1. Januar
+
+2008 (AGS 2007 S. 475).
+2) Eingefügt durch Verordnung vom 7. November 2007, in Kraft seit 1. Januar
+
+2008 (AGS 2007 S. 475).
+3) Fassung gemäss Verordnung vom 7. November 2007, in Kraft seit 1. Januar
+
+2008 (AGS 2007 S. 475).
+4) Fassung gemäss Verordnung vom 7. November 2007, in Kraft seit 1. Januar
+
+2008 (AGS 2007 S. 475).
+
+4
+
+V Sonderschulung
+
+428.513
+
 Je nach Behinderung wird in einzelnen Fächern oder generell davon
 abgewichen und es werden von der Schule Bildungsziele festgelegt, welche den individuellen Möglichkeiten und Perspektiven der Kinder und
 Jugendlichen angepasst sind. Gestützt darauf erfolgt an den ordentlichen
@@ -189,21 +234,11 @@ welcher Klasse oder in welchem Oberstufentyp ein Kind oder ein Jugendlicher inte
 
 3. Sonderschulung
 3.1. Allgemeines
-
-Zweck
-
-4
-
 § 10
-Die Sonderschulung bezweckt, Kindern und Jugendlichen mit einer
+Die Sonderschulung bezweckt, Kindern und Jugendlichen mit einer Zweck
 Behinderung oder erheblichen sozialen Beeinträchtigung im Sinne von
 § 15 Abs. 2, deren Bildung nur mittels spezifischer Schulung, Therapie,
 Betreuung oder Pflege in einer Sonderschule gewährleistet werden kann,
-
-V Sonderschulung
-
-428.513
-
 einen ihren besonderen Bedürfnissen angepassten Grundschulunterricht
 zu vermitteln.
 § 11
@@ -223,6 +258,12 @@ c) erreichte Entwicklungsniveaus zu erhalten,
 d) degressiven Entwicklungen entgegenzuwirken.
 2
 Zu den pädagogisch-therapeutischen Angeboten gehören insbesondere
+5
+
+428.513
+
+V Sonderschulung
+
 a) Sprachheilunterricht und
 b) Psychomotorik-Therapie.
 3
@@ -230,37 +271,54 @@ Zu den medizinisch-therapeutischen Angeboten gehören insbesondere
 a) Ergotherapie,
 b) Physiotherapie und
 c) Psychotherapie.
+
+Schülertransport
+
+Verpflegung und
+Betreuung über
+Mittag
+
 § 13
-1
-Für Schülerinnen und Schüler, die den Sonderkindergarten oder die Schülertransport
+Für Schülerinnen und Schüler, die den Sonderkindergarten oder die
 Sonderschule nicht selbstständig zu Fuss, mit dem Fahrrad oder mit
 öffentlichen Verkehrsmitteln erreichen können, organisiert die Schule den
 Transport.
 2
 Die Sonderkindergärten und Sonderschulen übernehmen die notwendigen Transportkosten.
+3
+Notwendige Transportkosten meint die kostengünstigste Variante für
+Fahrten der Schülerinnen und Schüler mit öffentlichen Verkehrsmitteln
+vom Wohnort zur Schule und umgekehrt an Schultagen beziehungsweise
+am Anfang und am Ende der Schulwoche bei stationärer Sonderschulung.
+Ist der Transport mit öffentlichen Verkehrsmitteln oder mit dem Sammeltransport der Schule im Einzelfall nicht zumutbar, werden für die Verwendung eines privaten Transportmittels pro Kilometer 45 Rappen (Personenwagen) beziehungsweise 18 Rappen (Motorrad) oder die Auslagen
+für Taxifahrten vergütet. 1)
+4
+Können sich die Schule und die gesetzliche Vertretung der Schülerin
+oder des Schülers über die Modalitäten des Transports und den Kostenersatz nicht einigen, entscheidet darüber das Departement Bildung, Kultur
+und Sport. 2)
+1
+
 § 14
-Die Tagessonderkindergärten und Tagessonderschulen organisieren für Verpflegung und
-Betreuung über
+Die Tagessonderkindergärten und Tagessonderschulen organisieren für
 ihre Schülerinnen und Schüler Verpflegung und Betreuung über Mittag.
-Mittag
 
-5
+1) Eingefügt durch Verordnung vom 7. November 2007, in Kraft seit 1. Januar
 
-428.513
+2008 (AGS 2007 S. 475).
+2) Eingefügt durch Verordnung vom 7. November 2007, in Kraft seit 1. Januar
 
-V Sonderschulung
-
-3.2. Zuweisung
-
-Voraussetzungen
-
-Zuständigkeit
+2008 (AGS 2007 S. 475).
 
 6
 
+V Sonderschulung
+
+428.513
+
+3.2. Zuweisung
 § 15
 1
-Die Zuweisung in einen Sonderkindergarten oder in eine Sonderschule
+Die Zuweisung in einen Sonderkindergarten oder in eine Sonderschule Voraussetzungen
 setzt voraus, dass
 a) die Voraussetzungen für integrative Schulung gemäss § 3 geprüft und
 als nicht erfüllt beurteilt wurden,
@@ -292,55 +350,11 @@ folgenden Voraussetzungen erfüllt sein muss
 gesellschaftlichen Integration.
 § 16
 1
-Die Schulpflege am Aufenthaltsort des Kinds oder Jugendlichen entscheidet über die Zuweisung in einen Tagessonderkindergarten oder in
+Die Schulpflege am Aufenthaltsort des Kinds oder Jugendlichen ent- Zuständigkeit
+scheidet über die Zuweisung in einen Tagessonderkindergarten oder in
 eine Tagessonderschule.
 2
 Die Schulpflege am zivilrechtlichen Wohnsitz des Kinds oder Jugendlichen entscheidet mit dem Einverständnis der Inhaber der elterlichen Sorge
-
-V Sonderschulung
-
-428.513
-
-über die Zuweisung in einen stationären Sonderkindergarten oder in eine
-stationäre Sonderschule. Unterbringungen gegen den Willen der Inhaber
-der elterlichen Sorge erfolgen nach den Bestimmungen des Kindsschutzrechts durch die Vormundschaftsbehörden.
-3
-Bei ausserkantonalen Platzierungen ist die Schulpflege zuständig für das
-rechtzeitige Einholen der erforderlichen Bewilligung des Departements
-Bildung, Kultur und Sport.
-4
-Bei Platzierungen in Sonderkindergärten und Sonderschulen, die ohne
-Zustimmung der zuständigen Schulpflege erfolgen, entfällt jede Leistungspflicht von Kanton und Gemeinden.
-§ 17
-1
-Die Schulpflege ordnet mit dem Einverständnis der Inhaber der elterli- Abklärungen
-chen Sorge die vorzunehmenden Abklärungen an und bestimmt die Fachstelle. Diese stellt der Schulpflege Antrag hinsichtlich der künftigen
-Schulung des Kinds oder Jugendlichen.
-2
-Als Fachstellen gelten der Kantonale Schulpsychologische Dienst und
-der Kantonale Kinder- und Jugendpsychiatrische Dienst, wobei sich diese
-auf Abklärungen anderer Fachstellen und Fachpersonen abstützen können.
-§ 18
-1
-Die Leitung des Sonderkindergartens beziehungsweise der Sonderschule Therapeutische
-entscheidet nach fachlichen Kriterien über den wirkungsvollsten Einsatz Angebote
-der pädagogisch-therapeutischen Angebote.
-2
-Medizinische Therapien müssen ärztlich verordnet werden.
-
-3.3. Bildungsziele und Schulbetrieb
-§ 19
-1
-Grundsätzlich gelten für die Schülerinnen und Schüler des Sonderkin- Bildungsziele
-dergartens und der Sonderschule die Bildungsziele des Regelkindergar- und Beurteilung
-tens beziehungsweise der Regelschule. Je nach Behinderung wird in
-einzelnen Fächern oder generell davon abgewichen und es werden von der
-Schule Bildungsziele festgelegt, welche den individuellen Möglichkeiten
-und Perspektiven der Schülerinnen und Schüler angepasst sind. Gestützt
-darauf erfolgt an den ordentlichen Promotionsterminen eine individuelle
-Beurteilung mit einem Lernbericht und/oder einem Zeugnis mit Noten.
-2
-Der Lernbericht enthält eine Gesamtbeurteilung über die Sach-, Selbstund Sozialkompetenz sowie über die Entwicklung der Schülerin beziehungsweise des Schülers.
 
 7
 
@@ -348,16 +362,69 @@ Der Lernbericht enthält eine Gesamtbeurteilung über die Sach-, Selbstund Sozia
 
 V Sonderschulung
 
-Unterrichtspensum und
--zeiten
+über die Zuweisung in einen stationären Sonderkindergarten oder in eine
+stationäre Sonderschule. Unterbringungen gegen den Willen der Inhaber
+der elterlichen Sorge erfolgen nach den Bestimmungen des Kindsschutzrechts durch die Vormundschaftsbehörden.
+3
+Bei ausserkantonalen Platzierungen ist die zuweisende Behörde zuständig für das rechtzeitige Einholen der erforderlichen Bewilligung des
+Departements Bildung, Kultur und Sport. 1)
+4
+Bei Platzierungen in Sonderkindergärten und Sonderschulen, die ohne
+Zustimmung der zuständigen Schulpflege erfolgen, entfällt jede Leistungspflicht von Kanton und Gemeinden.
 
+Abklärungen
+
+Therapeutische
+Angebote
+
+§ 17 2)
 1
+Die Schulpflege ordnet mit dem Einverständnis der Inhaber der elterlichen Sorge die vorzunehmenden Abklärungen an und bestimmt die Fachstelle. Diese erstellt einen Fachbericht und gibt eine Empfehlung ab hinsichtlich der künftigen Schulung des Kinds oder Jugendlichen.
+2
+Als Fachstellen gelten der Kantonale Schulpsychologische Dienst, der
+Kinder- und Jugendpsychiatrische Dienst des Kantons sowie die zur
+selbständigen Berufsausübung im Kanton Aargau zugelassenen Fachärztinnen und Fachärzte für Kinder- und Jugendpsychiatrie und -psychotherapie, wobei sich diese auf Abklärungen anderer Fachstellen und Fachpersonen abstützen können.
+§ 18
+1
+Die Leitung des Sonderkindergartens beziehungsweise der Sonderschule
+entscheidet nach fachlichen Kriterien über den wirkungsvollsten Einsatz
+der pädagogisch-therapeutischen Angebote.
+2
+Medizinische Therapien müssen ärztlich verordnet werden.
 
-Reduktion des
-Unterrichtspensums
+3.3. Bildungsziele und Schulbetrieb
 
+Bildungsziele
+und Beurteilung
+
+§ 19
+1
+Grundsätzlich gelten für die Schülerinnen und Schüler des Sonderkindergartens und der Sonderschule die Bildungsziele des Regelkindergartens beziehungsweise der Regelschule. Je nach Behinderung wird in
+einzelnen Fächern oder generell davon abgewichen und es werden von der
+1) Fassung gemäss Verordnung vom 7. November 2007, in Kraft seit 1. Januar
+
+2008 (AGS 2007 S. 475).
+2) Fassung gemäss Verordnung vom 7. November 2007, in Kraft seit 1. Januar
+
+2008 (AGS 2007 S. 475).
+
+8
+
+V Sonderschulung
+
+428.513
+
+Schule Bildungsziele festgelegt, welche den individuellen Möglichkeiten
+und Perspektiven der Schülerinnen und Schüler angepasst sind. Gestützt
+darauf erfolgt an den ordentlichen Promotionsterminen eine individuelle
+Beurteilung mit einem Lernbericht und/oder einem Zeugnis mit Noten.
+2
+Der Lernbericht enthält eine Gesamtbeurteilung über die Sach-, Selbstund Sozialkompetenz sowie über die Entwicklung der Schülerin beziehungsweise des Schülers.
 § 20
-Die Pflichtlektionen für Schülerinnen und Schüler des Regelkindergartens und der Regelklasse gelten für die gleichaltrigen Schülerinnen und
+1
+Die Pflichtlektionen für Schülerinnen und Schüler des Regelkindergar- Unterrichtsund
+tens und der Regelklasse gelten für die gleichaltrigen Schülerinnen und pensum
+-zeiten
 Schüler des Sonderkindergartens und der Sonderschule als Richtzahl.
 2
 Das wöchentliche Unterrichtspensum ist auf fünf Vormittage und mindestens zwei Nachmittage zu verteilen. Im Übrigen gelten bezüglich
@@ -369,7 +436,8 @@ Die Therapien im Rahmen der Sonderschulung finden während der
 Unterrichtszeiten statt.
 § 21
 1
-Aus gesundheitlichen Gründen kann das Unterrichtspensum einer Schülerin oder eines Schülers auf Gesuch der Inhaber der elterlichen Sorge hin
+Aus gesundheitlichen Gründen kann das Unterrichtspensum einer Schü- Reduktion des
+lerin oder eines Schülers auf Gesuch der Inhaber der elterlichen Sorge hin Unterrichtspensums
 reduziert werden. Dem Gesuch muss ein Arztzeugnis beiliegen.
 2
 Zuständig für den Entscheid ist die Schulpflege am Aufenthaltsort des
@@ -378,14 +446,21 @@ bei stationärer Sonderschulung.
 
 4. Besondere Förder- und Stützmassnahmen
 4.1. Angebote
-
-Logopädie für
-Säuglinge und
-Kleinkinder
-
 § 22
 1
-Logopädie für Säuglinge und Kleinkinder mit schweren Ess- und Trinkstörungen sowie mit schweren Beeinträchtigungen der Kommunikationsfähigkeit und der Sprachentwicklung umfasst
+Logopädie für Säuglinge und Kleinkinder mit schweren Ess- und Trink- Logopädie für
+und
+störungen sowie mit schweren Beeinträchtigungen der Kommunikations- Säuglinge
+Kleinkinder
+fähigkeit und der Sprachentwicklung umfasst
+1) SAR 421.311
+
+9
+
+428.513
+
+V Sonderschulung
+
 a) spezifische Abklärungen,
 b) logopädische Therapie,
 c) fachliche Beratung und Anleitung der Eltern.
@@ -393,42 +468,40 @@ c) fachliche Beratung und Anleitung der Eltern.
 Die Logopädie dauert in der Regel längstens bis zum Eintritt in den
 Kindergarten.
 
-1) SAR 421.311
+Heilpädagogische
+Früherziehung
 
-8
+Sozialberatung
+für Eltern mit
+behinderten
+Säuglingen und
+Kleinkindern
 
-V Sonderschulung
-
-428.513
+PsychomotorikTherapie
 
 § 23
-1
-Heilpädagogische Früherziehung für Säuglinge und Kleinkinder mit Heilpädagogische
-Behinderungen, Verhaltensauffälligkeiten oder Beeinträchtigungen in der Früherziehung
-Gesamtentwicklung umfasst
+Heilpädagogische Früherziehung für Säuglinge und Kleinkinder mit
+Behinderungen, Verhaltensauffälligkeiten oder Beeinträchtigungen in der
+Gesamtentwicklung umfasst im familiären Kontext 1)
 a) Erfassung und Abklärung der Behinderungen, Beeinträchtigungen
 und Entwicklungsmöglichkeiten,
 b) heilpädagogische Förderung,
 c) fachliche Beratung und Anleitung der Eltern.
 2
-Die heilpädagogische Früherziehung endet in der Regel mit dem Eintritt
-in den Kindergarten.
+Die heilpädagogische Früherziehung endet spätestens mit dem Eintritt in
+die Schule. 2)
+1
+
 § 24
 1
-Sozialberatung für Eltern mit Säuglingen und Kleinkindern, die behin- Sozialberatung
-für Eltern mit
-dert oder in ihrer Gesamtentwicklung beeinträchtigt sind, umfasst
-behinderten
-Säuglingen und
+Sozialberatung für Eltern mit Säuglingen und Kleinkindern, die behindert oder in ihrer Gesamtentwicklung beeinträchtigt sind, umfasst
 a) Vermittlung von geeigneten Unterstützungsangeboten,
-Kleinkindern
 b) behinderungs- und entwicklungsspezifische Beratung,
 c) Familienberatung.
 2
 Die Sozialberatung endet in der Regel mit dem Eintritt in den Kindergarten.
 § 25
-1
-Psychomotorik-Therapie für Kinder und Jugendliche, die in ihrer Wahr- Psychomotoriknehmung, Aufmerksamkeit, Motorik oder in ihrem Verhalten erheblich Therapie
+Psychomotorik-Therapie für Kinder und Jugendliche, die in ihrer Wahrnehmung, Aufmerksamkeit, Motorik oder in ihrem Verhalten erheblich
 beeinträchtigt sind, umfasst
 a) Abklärungen und Kontrollen,
 b) Therapie,
@@ -437,6 +510,21 @@ c) fachliche Beratung und Anleitung der Lehrpersonen und der Eltern.
 Die Psychomotorik-Therapie beginnt in der Regel frühestens mit dem
 Eintritt in den Kindergarten und endet spätestens mit dem Austritt aus der
 Volksschule.
+1
+
+1) Fassung des Einleitungssatzes gemäss Verordnung vom 7. November 2007, in
+
+Kraft seit 1. Januar 2008 (AGS 2007 S. 475).
+2) Fassung gemäss Verordnung vom 7. November 2007, in Kraft seit 1. Januar
+
+2008 (AGS 2007 S. 475).
+
+10
+
+V Sonderschulung
+
+428.513
+
 § 26
 1
 Sprachheilunterricht für Kinder und Jugendliche mit einer erheblichen SprachheilStörung oder einer schweren Behinderung der Sprache oder des Sprechens unterricht
@@ -447,42 +535,25 @@ c) fachliche Beratung und Anleitung der Lehrpersonen und der Eltern.
 2
 Der Sprachheilunterricht beginnt frühestens ab dem 3. Altersjahr und
 endet spätestens mit dem Austritt aus der Volksschule.
-
-9
-
-428.513
-
-Behinderungsspezifische
-Beratung und
-Begleitung
-
-V Sonderschulung
-
 § 27
-Behinderungsspezifische Beratung und Begleitung für Kinder und
-Jugendliche mit einer Sehbehinderung, einer Hörbehinderung, einer Körperbehinderung oder einer schweren Form von Autismus umfasst
+Behinderungsspezifische Beratung und Begleitung für Kinder und BehinderungsJugendliche mit einer Sehbehinderung, einer Hörbehinderung, einer Kör- spezifische
+Beratung und
+perbehinderung oder einer schweren Form von Autismus umfasst
+Begleitung
 a) Abklärungen und Kontrollen,
 b) fachliche Beratung und Begleitung der Kinder und Jugendlichen,
 c) fachliche Beratung und Anleitung der Lehrpersonen und der Eltern,
 d) notwendige Betreuung während des Unterrichts bei Pflegebedürftigkeit.
 
 4.2. Aufnahme, Zuweisung und Durchführung
-
-Logopädie für
-Säuglinge und
-Kleinkinder,
-heilpädagogische
-Früherziehung
-
-PsychomotorikTherapie
-
-10
-
 § 28
 1
-Die Leitung der Durchführungsstelle von Logopädie für Säuglinge und
-Kleinkinder beziehungsweise die Leitung des heilpädagogischen Früherziehungsdiensts entscheidet mit dem Einverständnis der Inhaber der
-elterlichen Sorge über die Aufnahme der Säuglinge und Kleinkinder zur
+Die Leitung der Durchführungsstelle von Logopädie für Säuglinge und Logopädie für
+und
+Kleinkinder beziehungsweise die Leitung des heilpädagogischen Früher- Säuglinge
+Kleinkinder,
+ziehungsdiensts entscheidet mit dem Einverständnis der Inhaber der heilpädagogische
+elterlichen Sorge über die Aufnahme der Säuglinge und Kleinkinder zur Früherziehung
 Erfassung, Abklärung, Förderung und Therapie.
 2
 Logopädische Therapie und heilpädagogische Förderung setzen eine
@@ -493,8 +564,16 @@ Die Leitung entscheidet nach fachlichen Kriterien über den wirkungsvollsten Ein
 Für Massnahmen eines vom Kanton nicht anerkannten Früherziehungsdiensts oder einer vom Kanton nicht anerkannten Durchführungsstelle
 entfällt jede Leistungspflicht von Kanton und Gemeinden.
 § 29
-Die Leitung des Ambulatoriums für Psychomotorik-Therapie entscheidet
-mit dem Einverständnis der Inhaber der elterlichen Sorge über die Aufnahme der Kinder und Jugendlichen zur Abklärung und Therapie sowie
+1
+Die Leitung des Ambulatoriums für Psychomotorik-Therapie entscheidet Psychomotorikmit dem Einverständnis der Inhaber der elterlichen Sorge über die Auf- Therapie
+
+11
+
+428.513
+
+V Sonderschulung
+
+nahme der Kinder und Jugendlichen zur Abklärung und Therapie sowie
 über weitere Massnahmen.
 2
 Die Therapie setzt eine fachärztliche Untersuchung voraus.
@@ -503,18 +582,21 @@ Die Leitung entscheidet nach fachlichen Kriterien über den wirkungsvollsten Ein
 4
 Für Massnahmen eines vom Kanton nicht anerkannten Ambulatoriums
 entfällt jede Leistungspflicht von Kanton und Gemeinden.
-1
 
-V Sonderschulung
+Sprachheilunterricht,
+Zuweisung und
+Abklärung
 
-428.513
+Durchführung
+des Sprachheilunterrichts
+
+Reihenuntersuchungen
 
 § 30
 1
-Die Zuweisung zum Sprachheilunterricht erfolgt mit dem Einverständnis Sprachheilder Inhaber der elterlichen Sorge durch die Schulpflege am Schulort unterricht,
-Zuweisung und
+Die Zuweisung zum Sprachheilunterricht erfolgt mit dem Einverständnis
+der Inhaber der elterlichen Sorge durch die Schulpflege am Schulort
 beziehungsweise am Aufenthaltsort bei Kindern im Vorschulalter.
-Abklärung
 2
 Die Zuweisung zur Logopädie setzt eine Abklärung durch eine Logopädin oder einen Logopäden voraus.
 3
@@ -529,16 +611,25 @@ der Gemeinde beziehungsweise vom Schulpsychologischen Dienst durchgeführt wurde
 Schulpflege angeordnet wurden.
 § 31
 1
-Der Sprachheilunterricht wird in der Regel von den zuständigen Sprach- Durchführung
-Sprachheilheilfachpersonen am Schulort des Kinds oder Jugendlichen beziehungs- des
-unterrichts
-weise bei Kindern im Vorschulalter an deren Aufenthaltsort erteilt.
+Der Sprachheilunterricht wird in der Regel von den zuständigen Sprachheilfachpersonen am Schulort des Kinds oder Jugendlichen beziehungsweise bei Kindern im Vorschulalter an deren Aufenthaltsort erteilt.
 2
 Für die Durchführung des Sprachheilunterrichts stellen die Gemeinden
 geeignete Räumlichkeiten zur Verfügung.
 § 32
-Zur Früherkennung von sprachlichen Beeinträchtigungen führen die ReihenunterGemeinden in den Kindergärten und Schulen bis zum Ende der 1. Klasse suchungen
+Zur Früherkennung von sprachlichen Beeinträchtigungen führen die
+Gemeinden in den Kindergärten und Schulen bis zum Ende der 1. Klasse
 Reihenuntersuchungen durch.
+
+1) Fassung gemäss Verordnung vom 14. März 2007, in Kraft seit 1. Mai 2007
+
+(AGS 2007 S. 29).
+
+12
+
+V Sonderschulung
+
+428.513
+
 § 33
 1
 Den Gemeinden beziehungsweise den Sprachheilverbänden der Gemein- Pensenpool für
@@ -550,39 +641,21 @@ zur Verfügung.
 Auf jeweils 100 Kinder, die den Regelkindergarten, die Primarschule
 oder ein entsprechendes Angebot einer Privatschule in der Gemeinde
 besuchen, werden der Gemeinde oder dem Sprachheilverband pro
-
-1) Fassung gemäss Verordnung vom 14. März 2007, in Kraft seit 1. Mai 2007
-
-(AGS 2007 S. 29).
-
-11
-
-428.513
-
-V Sonderschulung
-
 Schuljahr 8 Wochenlektionen zugesprochen. Basis für die Berechnung
 bilden die Schülerzahlen des Vorjahrs. 1)
 3
 Die Schulpflege beziehungsweise das zuständige Organ des Sprachheilverbands entscheidet in Rücksprache mit den Sprachheilfachpersonen
 über den wirkungsvollsten Einsatz der vorhandenen Ressourcen.
-
-Berichterstattung
-zum Sprachheilunterricht
-
-Behinderungsspezifische
-Beratung und
-Begleitung
-
-Transportkosten
-
 § 34
-Schulpflegen und Sprachheilverbände erstatten dem Departement Bildung, Kultur und Sport nach dessen Vorgaben Bericht zum Sprachheilunterricht.
+Schulpflegen und Sprachheilverbände erstatten dem Departement Bil- Berichterstattung
+Sprachheildung, Kultur und Sport nach dessen Vorgaben Bericht zum Sprachheil- zum
+unterricht
+unterricht.
 § 35
 1
-Für die Zuweisung der integrativ geschulten Kinder und Jugendlichen
-zur behinderungsspezifischen Beratung und Begleitung ist die
-Schulpflege des Schulorts zuständig. Bei Kindern im Vorschulalter
+Für die Zuweisung der integrativ geschulten Kinder und Jugendlichen Behinderungszur behinderungsspezifischen Beratung und Begleitung ist die spezifische
+Beratung und
+Schulpflege des Schulorts zuständig. Bei Kindern im Vorschulalter Begleitung
 entscheidet die Leitung des Beratungs- und Begleitdiensts über deren
 Aufnahme.
 2
@@ -591,13 +664,28 @@ Die Leitung des Beratungs- und Begleitdiensts entscheidet nach fachlichen Kriter
 Für Massnahmen eines vom Kanton nicht anerkannten Beratungs- und
 Begleitdiensts entfällt jede Leistungspflicht von Kanton und Gemeinden.
 § 36
-Beim Sprachheilunterricht werden die notwendigen Transportkosten im
+1
+Beim Sprachheilunterricht werden die notwendigen Transportkosten im Transportkosten
 Sinne von § 53 Abs. 4 lit. c des Schulgesetzes von den Gemeinden ab dem
 Kindergarten übernommen.
+1bis
+Bei heilpädagogischer Früherziehung, die in den Räumlichkeiten des
+Früherziehungsdiensts durchgeführt wird, werden den Eltern die notwendigen Transportkosten vom Departement Bildung, Kultur und Sport ver1) Fassung gemäss Verordnung vom 14. März 2007, in Kraft seit 1. Mai 2007
+
+(AGS 2007 S. 29).
+
+13
+
+428.513
+
+V Sonderschulung
+
+gütet. Die Modalitäten des Transports und der Kostenersatz werden vom
+Früherziehungsdienst festgelegt. Kommt keine Einigung zustande, erlässt
+das Departement eine Verfügung. 1)
 2
 Bei den übrigen besonderen Förder- und Stützmassnahmen tragen die
 Eltern allfällige Transportkosten.
-1
 
 5. Private Schulung
 
@@ -610,17 +698,6 @@ Unterrichts
 Bei privater Schulung schulpflichtiger Kinder und Jugendlicher mit
 Behinderungen oder erheblichen sozialen Beeinträchtigungen im Sinne
 von § 15 Abs. 2 wird der Nachweis des genügenden Unterrichts gemäss
-
-1) Fassung gemäss Verordnung vom 14. März 2007, in Kraft seit 1. Mai 2007
-
-(AGS 2007 S. 29).
-
-12
-
-V Sonderschulung
-
-428.513
-
 § 58 Abs. 3 des Schulgesetzes von den Eltern gegenüber der zuständigen
 Schulpflege erbracht, wenn
 a) die Bildungsziele behinderungsspezifisch jenen der Sonderschulen
@@ -643,6 +720,16 @@ Inspektorat mindestens einmal jährlich überprüft. Erweist sich der Unterricht
 zuständige Inspektor der Schulpflege die Zuweisung des Kinds oder
 Jugendlichen in die öffentliche Schule.
 
+1) Eingefügt durch Verordnung vom 7. November 2007, in Kraft seit 1. Januar
+
+2008 (AGS 2007 S. 475).
+
+14
+
+V Sonderschulung
+
+428.513
+
 6. Inspektorat
 § 38
 1
@@ -660,32 +747,22 @@ Das Departement Bildung, Kultur und Sport teilt den einzelnen Sonderkindergärte
 sowie beim Sprachheilunterricht den Sprachheilfachpersonen und bei
 privater Schulung den Eltern oder Lehrpersonen die für sie zuständigen
 Inspektorinnen und Inspektoren zu.
-
-13
-
-428.513
-
-V Sonderschulung
-
+4
 Die pädagogische und fachliche Aufsicht über die integrative Schulung
 von Kindern und Jugendlichen mit Behinderungen oder erheblicher sozialer Beeinträchtigung wird vom Inspektorat für den Kindergarten und die
 Volksschule ausgeübt.
-
-4
-
-Rechte der
-Inspektorinnen
-und Inspektoren
-
 § 39
-Die Inspektorinnen und Inspektoren haben das Recht, unmittelbar von
-Lehrpersonen, anderen Fachpersonen, Schul- und Einrichtungsleitungen
+Die Inspektorinnen und Inspektoren haben das Recht, unmittelbar von Rechte der
+Lehrpersonen, anderen Fachpersonen, Schul- und Einrichtungsleitungen Inspektorinnen
+und Inspektoren
 (Leitungen), Schulpflegen, Trägerschaften, Eltern sowie Kindern und
 Jugendlichen die für ihre Arbeit erforderlichen Auskünfte zu verlangen,
 Einblick in die einschlägigen Unterlagen zu nehmen und diesbezüglich
 direkte Weisungen an die betroffenen Personen zu erteilen.
 § 40
-Schulpflege, Trägerschaft und Leitung können das Inspektorat Sonderschulung um Beaufsichtigung einzelner Lehrpersonen und Fachpersonen
+1
+Schulpflege, Trägerschaft und Leitung können das Inspektorat Sonder- Einzelaufsicht
+schulung um Beaufsichtigung einzelner Lehrpersonen und Fachpersonen
 ersuchen.
 2
 Lehrpersonen und Fachpersonen können von sich aus eine persönliche
@@ -693,27 +770,21 @@ Einzelaufsicht verlangen.
 3
 Die Inspektorinnen und Inspektoren beaufsichtigen die Lehrpersonen
 und Fachpersonen in fachlicher, didaktischer und pädagogischer Hinsicht.
-
-Einzelaufsicht
-
+§ 41
 1
+Die Inspektorinnen und Inspektoren können
 
 Massnahmen
 
-1
+15
 
-Beratung der
-Lehrpersonen
-und
-Fachpersonen
+428.513
 
-1
+V Sonderschulung
 
-14
+a)
 
-§ 41
-Die Inspektorinnen und Inspektoren können
-a) der zuständigen Leitung, Schulpflege, Trägerschaft und dem
+der zuständigen Leitung, Schulpflege, Trägerschaft und dem
 Departement Bildung, Kultur und Sport Bericht erstatten,
 b) im Einvernehmen mit der zuständigen Anstellungsinstanz dem
 Departement Bildung, Kultur und Sport besondere Massnahmen
@@ -723,43 +794,58 @@ arbeitsrechtlichen Vorgaben bis hin zur Auflösung von Anstellungsverhältnissen
 2
 Berichte an die Leitung, die Trägerschaft und an die Behörden sind der
 betroffenen Person vorgängig zu erläutern.
+
+Beratung der
+Lehrpersonen
+und
+Fachpersonen
+
+Beratung der
+Einrichtungen
+
 § 42
 Die Inspektorinnen und Inspektoren beraten und unterstützen die Lehrpersonen und die Fachpersonen auf deren Ersuchen hin.
 2
 Sie können weitere Fachpersonen beiziehen oder vermitteln.
-
-V Sonderschulung
-
-428.513
+1
 
 § 43
-Die Inspektorinnen und Inspektoren beraten und unterstützen die Leitun- Beratung der
-Einrichtungen
-gen, Schulpflegen und Trägerschaften
+Die Inspektorinnen und Inspektoren beraten und unterstützen die Leitungen, Schulpflegen und Trägerschaften
 a) bei der Schul- und Organisationsentwicklung,
 b) bei der Bewältigung schwieriger Situationen.
 
 7. Übergangs- und Schlussbestimmungen
 § 44
-Die Verordnung über die Sonderschulung vom 2. Mai 1988 1) ist aufgeho- Aufhebung
+Aufhebung
 bisherigen Rechts
-ben.
+
+Die Verordnung über die Sonderschulung vom 2. Mai 1988 1) ist aufgehoben.
+
+Übergangsrecht
+
+1
+
 § 45
-Bis zum Inkrafttreten der Neugestaltung des Finanzausgleichs und der Übergangsrecht
+Bis zum Inkrafttreten der Neugestaltung des Finanzausgleichs und der
 Aufgabenteilung zwischen Bund und Kantonen (NFA) endet die heilpädagogische Früherziehung in der Regel mit dem Schuleintritt des Kinds.
 2
 Bezüglich Pensenpool für den Sprachheilunterricht gelten bis am Ende
 des Schuljahres 2006/2007 die Bestimmungen des bisherigen Rechts.
-1
-
-§ 46
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt Publikation und
-Inkrafttreten
-am 1. Januar 2007 in Kraft.
 
 1) AGS
 
 Bd. 12 S. 605; 1997 S. 145, 240; 2002 S. 193, 439; 2004 S. 272;
 2005 S. 411 (SAR 428.511)
 
-15
+16
+
+V Sonderschulung
+
+428.513
+
+§ 46
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt Publikation und
+Inkrafttreten
+am 1. Januar 2007 in Kraft.
+
+17
