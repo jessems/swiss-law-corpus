@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "414.215"
 title: "Reglement über die Maturitätsprüfungen"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/67068/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/67069/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13055"
 format: "pdf"
 ---
@@ -116,12 +116,11 @@ Art. 5
 Ausstandsvorschriften
 
 1
-
-Expertinnen oder Experten haben in den Ausstand zu treten, wenn sie:
-a. mit einer Kandidatin oder einem Kandidaten in gerader Linie oder in der
-Seitenlinie bis zum dritten Grad verwandt oder verschwägert sind,
-b. aus andern Gründen als befangen erscheinen.
+Expertinnen oder Experten haben in den Ausstand zu treten, wenn ein
+Ausstandsgrund gemäss dem Gesetz über die Gerichtsorganisation7
+vorliegt.8
 2
+
 Examinatorinnen oder Examinatoren haben unter den Voraussetzungen
 von Absatz 1 für das betreffende Fach bei der Abnahme der mündlichen und
 Korrektur der schriftlichen Prüfung in Ausstand zu treten. Die Maturitätsprüfungskommission bestimmt einen Ersatz.
@@ -154,9 +153,9 @@ Art. 7
 Entschädigungen
 
 Die Mitglieder und Ersatzmitglieder der Maturitätsprüfungskommission
-beziehen das für die Kommissionen im Behördengesetz7 festgesetzte
+beziehen das für die Kommissionen im Behördengesetz9 festgesetzte
 Taggeld und die Vergütung der tatsächlichen Reiseauslagen. Für kantonale
-Angestellte gilt die Personalverordnung8. 9
+Angestellte gilt die Personalverordnung10. 11
 
 Reglement über die Maturitätsprüfungen
 
@@ -169,7 +168,7 @@ Art. 8
 Ziel
 
 Die Maturitätsprüfung soll feststellen, ob die Kandidatin oder der Kandidat
-die Hochschulreife erlangt hat. Dies setzt im Sinn von Art. 5 MAR10 den
+die Hochschulreife erlangt hat. Dies setzt im Sinn von Art. 5 MAR12 den
 sichern Besitz grundlegender Kenntnisse voraus, verlangt aber ebenso
 selbständiges Denken und Arbeiten sowie die Fähigkeit, sich richtig und
 sprachlich treffend auszudrücken.
@@ -317,7 +316,7 @@ Unterrichtsdauer
 
 In den Prüfungsfächern ist der Unterricht bis zum Ende der Schulzeit zu
 führen. In den übrigen Fächern darf er nicht früher als zwei Jahre vor Ende
-der gesamten Schulzeit abgeschlossen werden. Über Ausnahmen entscheidet auf Gesuch der jeweiligen Schule hin die Maturitätsprüfungskommission.11
+der gesamten Schulzeit abgeschlossen werden. Über Ausnahmen entscheidet auf Gesuch der jeweiligen Schule hin die Maturitätsprüfungskommission.13
 
 Reglement über die Maturitätsprüfungen
 
@@ -508,7 +507,7 @@ Mitglieder der Schlusskonferenz einer Kandidatin oder einem Kandidaten die
 Note einer schriftlichen oder mündlichen Maturitätsprüfung oder die letzte
 Zeugnisnote um höchstens eine halbe Note anheben, wenn die Kandidatin
 oder der Kandidat dadurch die notwendigen Bedingungen zum Bestehen der
-Prüfung erfüllt.12
+Prüfung erfüllt.14
 
 Art. 29
 
@@ -527,7 +526,7 @@ Art. 30
 Maturitätsausweis
 
 1
-Der Maturitätsausweis wird nach den Vorschriften von Art. 20 MAR13
+Der Maturitätsausweis wird nach den Vorschriften von Art. 20 MAR15
 ausgestellt.
 2
 
@@ -557,7 +556,7 @@ Art. 32
 Aufhebung des bisherigen Rechts
 
 Mit dem Inkrafttreten dieses Reglements wird das Reglement für die
-Maturitätsprüfungen vom 8. September 198714 aufgehoben.
+Maturitätsprüfungen vom 8. September 198716 aufgehoben.
 Art. 33
 
 Inkrafttreten
@@ -572,9 +571,13 @@ Art. 8 bis 30 treten auf den 1. August 1999 in Kraft. Sie finden erstmals
 Anwendung für die Maturitätsprüfungen am Ende des Schuljahres 1999/
 2000.
 
-Reglement über die Maturitätsprüfungen
-
 1
+
+LB XXIV, 280; geändert durch Nachtrag vom 10. März 1998, in Kraft seit 1. August
+1999 (LB XXV, 64), Nachtrag vom 18. Februar 2003, in Kraft seit 1. März 2003
+(ABl 2003, 222), die Ausführungsbestimmungen über die Bereinigung des
+
+Reglement über die Maturitätsprüfungen
 
 2
 3
@@ -589,19 +592,22 @@ Reglement über die Maturitätsprüfungen
 12
 13
 14
+15
+16
 
 414.215
 
-LB XXIV, 280; geändert durch Nachtrag vom 10. März 1998, in Kraft seit 1. August
-1999 (LB XXV, 64), Nachtrag vom 18. Februar 2003, in Kraft seit 1. März 2003
-(ABl 2003, 222), und die Ausführungsbestimmungen über die Bereinigung des
 Verordnungsrechts des Regierungsrats vom 1. Mai 2007, in Kraft seit 1. August 2007
-(ABl 2007, 810 und 1003)
+(ABl 2007, 810 und 1003), und das Einführungsgesetz zum Partnerschaftsgesetz vom
+25. Oktober 2007, in Kraft seit 1. Januar 2008 (ABl 2007, 1755)
 SR 413.11
 GDB 414.111
 LB XVI, 121 (heute Bildungsgesetz, GDB 410.1)
 GDB 414.21
 Geändert durch Nachtrag vom 18. Februar 2003
+GDB 134.1
+Geändert durch EG zum Partnerschaftsgesetz vom 25. Oktober 2007 (Anhang,
+Ziff. II. 8.)
 GDB 130.4 sowie RRB vom 12. Dezember 2000, Nr. 285
 GDB 141.11
 Geändert durch die Ausführungsbestimmungen über die Bereinigung des
