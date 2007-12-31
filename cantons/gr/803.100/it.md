@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "803.100"
 title: "Enteignungsgesetz des Kantons Graubünden"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/42067/it"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/42072/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7970"
 format: "pdf"
 ---
@@ -75,11 +75,12 @@ Oggetto
 1 Possono far oggetto d'espropriazione i diritti reali sui fondi, i diritti risultanti dalle disposizioni sulla proprietà fondiaria in
 
 materia di rapporti di vicinato nonché i diritti dei conduttori e degli affittuari del fondo da espropriare.
-7 Salvo disposizione contraria di legge, i diritti costituiti sopra fondi usati a uno scopo di pubblica utilità possono pure
-essere espropriati. Il Governo impone condizioni all'espropriante al fine di mantenere le vie di comunicazione necessarie
-o di salvaguardare la sicurezza pubblica e i fondi vicini.
 2
 
+7 Salvo disposizione contraria di legge, i diritti costituiti sopra fondi usati a uno scopo di pubblica utilità possono pure
+
+essere espropriati. Il Governo impone condizioni all'espropriante al fine di mantenere le vie di comunicazione necessarie
+o di salvaguardare la sicurezza pubblica e i fondi vicini.
 3 Ove basti costituire un diritto reale limitato, non si deve estinguere il diritto di proprietà senza il consenso
 
 dell'espropriato. Così pure non si effettuerà un'espropriazione a titolo permanente, se l'espropriazione a titolo
@@ -136,15 +137,15 @@ valore di essa, l'espropriante può chiedere l'espropriazione totale.
 
 per l'espropriazione parziale o per l'espropriazione totale.
 Art.
-1
 
 8
 
 Rinuncia
 
 8 Entro venti giorni dalla data in cui la decisione sull'indennità è divenuta definitiva l'espropriante può dichiarare per
-
 iscritto all'espropriato che rinuncia all'espropriazione, se non ha già chiesto l'immissione anticipata in possesso.
+1
+
 2 L'espropriante deve risarcire all'espropriato l'eventuale danno comprovato derivante dalla sua rinuncia. Se le parti non
 
 riescono ad accordarsi sull'importo di tale risarcimento, decide al riguardo quella autorità che ha fissato definitivamente
@@ -253,10 +254,11 @@ Atti preparatori
 1 Gli atti necessari alla preparazione di un'opera per la quale si può pretendere l'espropriazione devono essere tollerati
 
 dal proprietario, che però ne va informato tempestivamente. L'espropriante è tenuto al risarcimento integrale.
-11 Per tali atti preparatori è necessaria l'autorizzazione del Dipartimento, che può farla dipendere dalla prestazione di
-una garanzia.
 2
 
+11 Per tali atti preparatori è necessaria l'autorizzazione del Dipartimento, che può farla dipendere dalla prestazione di
+
+una garanzia.
 3 Le azioni di risarcimento sono di competenza dei tribunali ordinari.
 
 Art.
@@ -279,7 +281,7 @@ Art.
 
 Bando di espropriazione
 
-1 Dal giorno in cui è stato reso noto al pubblico il deposito dei piani e, nella procedura abbreviata, dal giorno in cui si è
+1 Dal giorno in cui è stato reso noto al pubblico il deposito dei piani e, nella procedura abbreviata , dal giorno in cui si è
 
 ricevuta la citazione, non è più lecito senza il consenso dell'espropriante prendere provvedimenti di diritto o di fatto che
 rendano l'espropriazione più gravosa. Se necessario, l'espropriante può far annotare nel registro fondiario anche una
@@ -313,7 +315,7 @@ commissione di espropriazione composta di tre membri e due supplenti in carica p
 Governo. Circa la tenuta del verbale decide la commissione stessa.
 2
 
-16 Per la ricusa fanno stato le disposizioni della legge statutaria sui tribunali. 17
+16 Per la ricusa fanno stato le disposizioni della legge sull'organizzazione giudiziaria.
 
 3 Se l'opera da eseguire si estende a più circondari d'espropriazione, il Governo designa una commissione
 
@@ -348,7 +350,7 @@ l'immissione anticipata in possesso e i provvedimenti relativi,
 
 f)
 
-... 18
+... 17
 
 g)
 
@@ -364,33 +366,39 @@ la possibilità della retrocessione e l'ammontare dell'eventuale controprestazio
 
 k)
 
-19 le pretese d'indennità per fatti simili a espropriazioni (espropriazione materiale),
+18 le pretese d'indennità per fatti simili a espropriazioni (espropriazione materiale),
 
 l)
 
-20 le pretese susseguenti d'indennità se non venne effettuata una procedura d'espropriazione oppure se essa non
+19 le pretese susseguenti d'indennità se non venne effettuata una procedura d'espropriazione oppure se essa non
 
 venne effettuata contro il danneggiato.
 m)
 
-21 l'esistenza di un'espropriazione materiale.
+20 l'esistenza di un'espropriazione materiale.
 
 Art.
 
-21 22
+21 21
+
+Vigilanza
+
+1 Il Tribunale amministrativo esercita la vigilanza sulle commissioni d'espropriazione.
+2 Esso esercita in maniera opportuna la vigilanza sul loro funzionamento e può impartire loro istruzioni generali.
+3 Le disposizioni della legge sull'organizzazione giudiziaria relative alla vigilanza sulla giustizia si applicano per analogia.
+
+22 22
 
 Art.
-
-22 23
 
 Tribunale amministrativo
 
 1 L'espropriante e l'espropriato possono presentare ricorso quando non sia esplicitamente disposto in altro modo, al
 
-Tribunale amministrativo contro tutte le decisioni della commissione d'espropriazione su oggetti. 24
+Tribunale amministrativo contro tutte le decisioni della commissione d'espropriazione su oggetti. 23
 2 Se una parte presenta ricorso, l'altra parte ha diritto di aderivi.
-3 ... 25
-4 ... 26
+3 ... 24
+4 ... 25
 
 VI.
 
@@ -410,30 +418,29 @@ Art.
 
 Pagamento dell'indennità
 
-1 ... 27
+1 ... 26
 2 Se l'importo esatto dell'indennità non può essere stabilito prima della fine dei lavori di costruzione, va pagato dapprima
 
 l'80 percento della somma presunta e il resto subito dopo la posa dei termini e la misurazione.
-3 ... 28
+3 ... 27
 
 Art.
-1
 
 25
 
 Ripartizione
 
-29 L'espropriante può versare al proprietario le indennità pagate per l'espropriazione di un fondo e per il
-
+28 L'espropriante può versare al proprietario le indennità pagate per l'espropriazione di un fondo e per il
 deprezzamento di una frazione non espropriata solo col consenso di eventuali titolari di diritti reali limitati o di diritti
 personali annotati.
+1
+
 2 L'indennità per l'espropriazione di servitù non può essere versata agli aventi diritto e non col consenso dei titolari di
 
 diritti di pegno immobiliare o di oneri fondiari gravanti il fondo dominante.
 3 Se gli aventi diritto non riescono ad accordarsi circa la ripartizione, il presidente della commissione prende le misure
 
 che gli sembrano adeguate. Egli è competente a fissare un termine per l'inizio di una azione con la comminatoria che in
-
 caso di inosservanza del termine la ripartizione verrà fatta nel modo da lui previsto.
 Art.
 
@@ -472,19 +479,17 @@ Art.
 
 Immissione anticipata in possesso
 
-30 Dopo l'introduzione della procedura di stima ad opera del presidente della commissione, eseguito il sopralluogo e
+29 Dopo l'introduzione della procedura di stima ad opera del presidente della commissione, eseguito il sopralluogo e
 
 udite le persone tenute alla cessione, l'espropriante può essere autorizzato a prendere possesso del fondo già prima del
 pagamento dell'indennità, se a causa di un ritardo all'espropriante deriverebbero notevoli pregiudizi.
-2
-
-31 Se il presidente della commissione accoglie una tale domanda, deve contemporaneamente ordinare le misure volte
-
+30 Se il presidente della commissione accoglie una tale domanda, deve contemporaneamente ordinare le misure volte
 a garantire la futura determinazione dell'indennità. Su richiesta dell'espropriato può inoltre esigere la prestazione di una
 garanzia.
-3
+2
 
-In ogni caso si addebita all'espropriante un interesse del 5 percento dell'indennità definitiva calcolata dal giorno
+3 In ogni caso si addebita all'espropriante un interesse del 5 percento dell'indennità definitiva calcolata dal giorno
+
 dell'immissione in possesso.
 VII.
 
@@ -529,20 +534,21 @@ Decisione
 
 Qualora il diritto di ottenere la retrocessione sia contestato o le parti non possano intendersi sull'importo della
 controprestazione, la decisione spetta a quell'autorità che ha fissato definitivamente l'indennità di espropriazione.
+
 VIII.
 
 Disposizioni finali e transitorie
 
 Art.
 
-33 32
+33 31
 
 Ordinanza d'esecuzione
 
 1 Il Gran Consiglio regola la procedura per l'esercizio del diritto d'espropriazione da parte del Cantone, per il
 
 conferimento del diritto d'espropriazione da parte del Dipartimento, per il giudizio su pretese derivanti da espropriazione
-materiale nonché per la fissazione dell'indennità d'espropriazione. 33
+materiale nonché per la fissazione dell'indennità d'espropriazione. 32
 2 La procedura dev'essere tale da garantire una rapida esecuzione dell'espropriazione pur rispettando gli interessi
 
 tutelabili dell'espropriato.
@@ -552,10 +558,10 @@ Art.
 
 Entrata in vigore, abrogazioni
 
-1 Il Governo fissa l'entrata in vigore di questa legge, una volta che sia stata accettata dal Popolo. 34
+1 Il Governo fissa l'entrata in vigore di questa legge, una volta che sia stata accettata dal Popolo. 33
 2 A tal data si abrogano la legge sulla cessione di proprietà stabile provata a scopi d'utilità pubblica del 13 luglio 1839 e
 
-gli articoli suppletivi dell'8 gennaio 1853 35 , nonché gli articoli 2-6 della legge edilizia del 6 maggio 1894. 36
+gli articoli suppletivi dell'8 gennaio 1853 34 , nonché gli articoli 2–6 della legge edilizia del 6 maggio 1894. 35
 Art.
 
 35
@@ -642,15 +648,16 @@ Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2a
 
 16
 
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2a
+Testo giusta l'appendice alla legge sull'organizzazione giudiziaria n. 12, AGS 2006, FUC 4647; entrato in vigore il
+1° gen. 2008.
 
 17
 
-CSC 310.000
+Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2a
 
 18
 
-Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2a
+Introduzione giusta decreto popolare 24 set. 1978. Per la documentazione vedi nota all'art. 1
 
 19
 
@@ -662,19 +669,20 @@ Introduzione giusta decreto popolare 24 set. 1978. Per la documentazione vedi no
 
 21
 
-Introduzione giusta decreto popolare 24 set. 1978. Per la documentazione vedi nota all'art. 1
+Testo giusta l'appendice alla legge sull'organizzazione giudiziaria n. 12, AGS 2006, FUC 4647; entrato in vigore il
+1° gen. 2008.
 
 22
 
-Art. 21 abrogato nell'art. 83 cifra 7 LTA, CSC 370.100
+Testo giusta decreto popolare 24 set. 1978. Per la documentazione vedi nota all'art. 1
 
 23
 
-Testo giusta decreto popolare 24 set. 1978. Per la documentazione vedi nota all'art. 1
+Vedi gli art. 52 sgg. LTA, CSC 370.100
 
 24
 
-Vedi gli art. 52 sgg. LTA, CSC 370.100
+Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2a
 
 25
 
@@ -690,7 +698,7 @@ Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2a
 
 28
 
-Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2a
+Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2a
 
 29
 
@@ -706,22 +714,18 @@ Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2a
 
 32
 
-Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 2a
-
-33
-
 Cfr. OE della presente legge, CSC 803.110
 
-34
+33
 
 Legge entrata in vigore il 1o gen. 1959 giusta DG 30 dic. 1958; revisione entrata in vigore il 1o gen. 1979 giusta DG 30
 ott. 1978
 
-35
+34
 
 RC I, 127
 
-36
+35
 
 RC V, 503. Tutta questa legge venne abrogata dalla legge 26 apr. 1964 sulle costruzioni e la pianificazione, RC 1964,
 430, abrogata a sua volta dalla legge 20 mag. 1973 sulla pianificazione territoriale del Canton Grigione, CSC 801.100
