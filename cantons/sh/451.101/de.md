@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "451.101"
 title: "Verordnung über den Naturschutz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/73491/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/73493/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14543"
 format: "pdf"
 ---
@@ -74,6 +74,7 @@ Baudepartementes 2).
 1 Die Schädlingsbekämpfung mit Giftstoffen und andere Verwendungen chemischer Stoffe und Erzeugnisse, welche schützenswerte Tiere und
 
 Pflanzen nachweislich gefährden, ist untersagt.
+
 2 Bachgräben und Kanäle dürfen nicht mit Chemikalien gereinigt werden.
 
 § 7
@@ -142,7 +143,6 @@ Hemmental
 (gesamtes Gemeindegebiet)
 Löhningen
 (Teilgebiet)
-Merishausen
 
 827 ha
 680 ha
@@ -151,6 +151,7 @@ Merishausen
 1'078 ha
 274 ha
 
+Merishausen
 (gesamtes Gemeindegebiet)
 Schaffhausen
 (Teilgebiet)
@@ -228,6 +229,7 @@ Das Zerstören von Ameisenhaufen im Walde ist verboten.
 1 Das Planungs- und Naturschutzamt vermittelt Pflegestellen für die Heilung freilebender kranker und verletzter Tiere sowie für verlassene
 
 Jungtiere. 13)
+
 2 Verletzte jagdbare Tiere sind dem örtlichen Jagdpächter zu melden.
 
 § 17
@@ -274,28 +276,43 @@ Der Regierungsrat kann das Sammeln bestimmter Arten von Pilzen, Beeren, Tee- und
 bestimmten Gebieten zeitlich beschränkt verbieten.
 
 IV. Organisation und Vollzug
-§ 22
+§ 22 15)
 I. Baudepartement
 
-Der Vollzug dieser Verordnung obliegt dem Baudepartement 2).
+1 Der Vollzug dieser Verordnung obliegt dem Baudepartement.
+2 Das Planungs- und Naturschutzamt ist unter Vorbehalt der Genehmigung des Vorstehers des Baudepartementes und des Regierungsrates
+
+zuständig, Programm- beziehungsweise Leistungsvereinbarungen mit dem Bund in den Bereichen
+Landschaftsschutzgesetzgebung und der Gesetzgebung über die Wasser- und Zugvogelreservate auszuarbeiten.
+
+der
+
+Natur-
+
+und
+
 § 23
 II.
 
 Kantonale Natur- und Heimatschutzkommission
 
-1 Der kantonalen Natur- und Heimatschutzkommission sind alle Fragen aus dem Gebiet des Naturschutzes, die ein spezielles Fachwissen
+1 Der Kantonalen Natur- und Heimatschutzkommission sind alle Fragen aus dem Gebiet des Naturschutzes, die ein spezielles Fachwissen
 
-erheischen oder sonst von besonderer Bedeutung sind, wie namentlich die Veränderung an Biotopen (§ 2) oder die Beseitigung der
-Ufervegetation (§ 4), zur Stellungnahme zu unterbreiten.
+erfordern oder sonst von besonderer Bedeutung sind, wie namentlich die Programm- beziehungsweise Leistungsvereinbarungen mit dem Bund,
+Veränderungen an Biotopen (§ 2) oder die Beseitigung der Ufervegetation (§ 4), zur Stellungnahme zu unterbreiten. 15)
 2 Der Rechtsdienst des Baudepartementes 2) führt das Sekretariat der Natur- und Heimatschutzkommission.
 3 Der Sekretär hat in den Sitzungen der Kommission beratende Stimme.
 
-§ 24 13)
+§ 24 15)
 III. Planungs- und Naturschutzamt 13)
 
-Über die in dieser Verordnung ausdrücklich erwähnten Aufgaben hinaus berät das Planungs- und Naturschutzamt die Gemeinden bei der
-Erfüllung von Aufgaben des Naturschutzes und wirkt auf die Verbreitung des Naturschutzgedankens in der Bevölkerung hin.
+1 Über die in dieser Verordnung ausdrücklich erwähnten Aufgaben hinaus berät das Planungs- und Naturschutzamt die Gemeinden bei der
 
+Erfüllung von Aufgaben des Naturschutzes und wirkt auf die Verbreitung des Naturschutzgedankens in der Bevölkerung hin.
+2 Das Planungs- und Naturschutzamt ist zuständig für die fachgerechte Pflege und die Vernetzung der Schutzgebiete von nationaler und
+
+kantonaler Bedeutung sowie für den Vollzug von Art. 7 ff. der Verordnung des Bundesrates über die Wasser- und Zugvogelreservate von
+internationaler und nationaler Bedeutung vom 21. Januar 1991.
 § 25
 IV. Naturschutzwacht
 
@@ -409,9 +426,9 @@ alle Fledermäuse 10)
 
 sämtliche nicht jagdbaren Vogelarten,
 die in der Schweiz (als Stand-,
-
 Strich-, Nist- oder Zugvögel oder als
 Wintergäste) frei vorkommen 9)
+
 Gattung Phasianus
 
 -
@@ -898,6 +915,7 @@ Amtsblatt 1979, S. 259; Rechtsbuch 1964, Nr. 252
 5) Eingefügt durch RRB vom 26. März 1991, in Kraft getreten am 1. September
 1991 (Amtsblatt 1991, S. 405).
 6) Fassung gemäss RRB vom 10. Mai 1994, in Kraft getreten am 1. Juni 1994
+
 (Amtsblatt 1994, S. 589).
 7) Fassung gemäss RRB vom 20. Januar 1998, in Kraft getreten am 1. Februar
 1998 (Amtsblatt 1998, S. 178).
@@ -905,7 +923,6 @@ Amtsblatt 1979, S. 259; Rechtsbuch 1964, Nr. 252
 9) Vgl. Art. 4 des Bundesgesetzes über Jagd und Vogelschutz vom 10. Juni 1925
 (SR 922.0).
 10) Vgl. Art. 24 Abs. 1 der Vollziehungsverordnung zum Bundesgesetz über den
-
 Natur- und Heimatschutz vom 27. Dezember 1966 (SR 451.1).
 11) Fassung gemäss V vom 15. November 1992, in Kraft getreten am 1. Januar
 1993 (Amtsblatt 1993, S. 319).
@@ -914,3 +931,5 @@ Natur- und Heimatschutz vom 27. Dezember 1966 (SR 451.1).
 2003 (Amtsblatt 2002, S. 2015).
 14) Fassung gemäss V vom 19. Dezember 2006, in Kraft getreten am 1. Januar
 2007 (Amtsblatt 2006, S. 1851).
+15) Fassung gemäss RRB vom 27. November 2007, in Kraft getreten am 1. Januar
+2008 (Amtsblatt 2007, S. 1805).
