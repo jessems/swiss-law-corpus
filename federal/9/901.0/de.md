@@ -4,8 +4,8 @@ sr: "901.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/136"
 title: "Bundesgesetz vom 6. Oktober 2006 über Regionalpolitik"
 lang: "de"
-version: "2007-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/136/20070315/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-136-20070315-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/136/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-136-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Bundesgesetz
 
 901.0
 
-vom 6. Oktober 2006 (Stand am 15. März 2007)
+vom 6. Oktober 2006 (Stand am 1. Januar 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 103 der Bundesverfassung1,
@@ -53,8 +53,7 @@ Zusammenarbeit mit den Regionen sicher.
 
 e.
 
-Die Bundesstellen pflegen untereinander und mit in- und ausländischen
-Institutionen und Organisationen eine enge Zusammenarbeit.
+Die Bundesstellen pflegen untereinander und mit in- und ausländischen Institutionen und Organisationen eine enge Zusammenarbeit.
 
 Art. 3
 
@@ -105,13 +104,11 @@ die Innovationsfähigkeit in einer Region stärken;
 
 c.
 
-regionale Potenziale ausschöpfen und Wertschöpfungssysteme aufbauen
-oder verbessern; oder
+regionale Potenziale ausschöpfen und Wertschöpfungssysteme aufbauen oder verbessern; oder
 
 d.
 
-die Zusammenarbeit unter öffentlichen und privaten Institutionen, unter
-Regionen und mit den Agglomerationen fördern.
+die Zusammenarbeit unter öffentlichen und privaten Institutionen, unter Regionen und mit den Agglomerationen fördern.
 
 2 Die Finanzhilfen werden nur gewährt, wenn:
 
@@ -121,8 +118,7 @@ die Initiativen, Programme und Projekte für die betroffene Region Innovationsch
 
 b.
 
-der Nutzen der geförderten Initiativen, Programme und Projekte zum grössten Teil in Regionen anfällt, die mehrheitlich spezifische Entwicklungsprobleme und Entwicklungsmöglichkeiten des Berggebietes und des Weiteren
-ländlichen Raumes aufweisen.
+der Nutzen der geförderten Initiativen, Programme und Projekte zum grössten Teil in Regionen anfällt, die mehrheitlich spezifische Entwicklungsprobleme und Entwicklungsmöglichkeiten des Berggebietes und des weiteren ländlichen Raumes aufweisen.
 
 Art. 5
 
@@ -195,7 +191,7 @@ Region induzieren.
 
 a.
 
-deren Nutzen zum grössten Teil in Regionen anfällt, die mehrheitlich spezifische Entwicklungsprobleme und Entwicklungsmöglichkeiten des Berggebietes und des Weiteren ländlichen Raumes aufweisen;
+deren Nutzen zum grössten Teil in Regionen anfällt, die mehrheitlich spezifische Entwicklungsprobleme und Entwicklungsmöglichkeiten des Berggebietes und des weiteren ländlichen Raumes aufweisen;
 
 b.
 
@@ -246,7 +242,7 @@ Art. 10
 
 Berggebiet und weiterer ländlicher Raum
 
-Der Bundesrat legt zusammen mit den Kantonen das Gebiet fest, welches mehrheitlich spezifische Entwicklungsprobleme und Entwicklungsmöglichkeiten des Berggebietes und des Weiteren ländlichen Raumes aufweist (Art. 4 Abs. 2 Bst. b und 7
+Der Bundesrat legt zusammen mit den Kantonen das Gebiet fest, welches mehrheitlich spezifische Entwicklungsprobleme und Entwicklungsmöglichkeiten des Berggebietes und des weiteren ländlichen Raumes aufweist (Art. 4 Abs. 2 Bst. b und 7
 Abs. 2 Bst. a).
 Art. 11
 
@@ -318,8 +314,7 @@ die Schaffung und den Betrieb eines Wissenssystems zur Regionalentwicklung;
 d.
 
 die Qualifizierung der regionalen Geschäftsführerinnen und Geschäftsführer
-und der anderen regionalen Akteure sowie der Verantwortlichen für die
-Vorbereitung und Realisierung von Initiativen, Programmen und Projekten.
+und der anderen regionalen Akteure sowie der Verantwortlichen für die Vorbereitung und Realisierung von Initiativen, Programmen und Projekten.
 
 3. Abschnitt: Umsetzung
 Art. 14
@@ -404,8 +399,7 @@ departements. Dieses entscheidet über die Einräumung und das Ausmass von Steue
 3 Die Steuererleichterungen bei der direkten Bundessteuer werden, nach Massgabe
 
 des vom Eidgenössischen Volkswirtschaftsdepartement getroffenen Entscheides und
-im Einvernehmen mit dem Eidgenössischen Finanzdepartement, von der für die
-Veranlagung der Unternehmen zuständigen kantonalen Behörde verfügt.
+im Einvernehmen mit dem Eidgenössischen Finanzdepartement, von der für die Veranlagung der Unternehmen zuständigen kantonalen Behörde verfügt.
 Art. 20
 
 Zusammenarbeit
@@ -430,8 +424,8 @@ gutzuschreiben.
 
 6
 
-AS 1997 2995, 2000 179 187 Art. 9, 2002 290 2504, 2003 267, 2004 3439 Art. 1,
-2006 2197 Anhang Ziff. 122 2359 Art. 1
+[AS 1997 2995, 2000 179 187 Art. 9, 2002 290 2504, 2003 267, 2004 3439 Art. 1,
+2006 2197 Anhang Ziff. 122 2359 Art. 1]
 
 Regionalpolitik - BG
 
@@ -477,17 +471,16 @@ Bestimmungen des IHG.
 3 Die Auszahlung der Verpflichtungen, welche gestützt auf das IHG, das Bundes-
 
 gesetz vom 8. Oktober 19996 über die Förderung der schweizerischen Beteiligung an
-die Gemeinschaftsinitiative für grenzüberschreitende, transnationale und interregionale Zusammenarbeit (INTERREG III) in den Jahren 2000–2006, den Bundesbeschluss vom 21. März 19977 über die Unterstützung des Strukturwandels im ländlichen Raum und den Artikel 6a des Bundesbeschlusses vom 6. Oktober 19958
-5
+die Gemeinschaftsinitiative für grenzüberschreitende, transnationale und interregionale Zusammenarbeit (INTERREG III) in den Jahren 2000–2006, den Bundesbeschluss vom 21. März 19977 über die Unterstützung des Strukturwandels im ländlichen Raum und den Artikel 6a des Bundesbeschlusses vom 6. Oktober 19958 zu5
 6
 7
 8
 
-AS 1997 2995, 2000 179 187 Art. 9, 2002 290 2504, 2003 267, 2004 3439 Art. 1,
-2006 2197 Anhang Ziff. 122 2359 Art. 1
-AS 2000 609, 2006 4275
-AS 1997 1610, 2000 187 Art. 11, 2006 2197 Anhang Ziff. 124 4297
-AS 1996 1918, 2001 1911, 2006 2197 Anhang Ziff. 144 4301
+[AS 1997 2995, 2000 179 187 Art. 9, 2002 290 2504, 2003 267, 2004 3439 Art. 1,
+2006 2197 Anhang Ziff. 122 2359 Art. 1]
+[AS 2000 609, 2006 4275]
+[AS 1997 1610, 2000 187 Art. 11, 2006 2197 Anhang Ziff. 124 4297]
+[AS 1996 1918, 2001 1911, 2006 2197 Anhang Ziff. 144 4301]
 
 7
 
@@ -495,9 +488,8 @@ AS 1996 1918, 2001 1911, 2006 2197 Anhang Ziff. 144 4301
 
 Wirtschaftliche Entwicklung
 
-zugunsten wirtschaftlicher Erneuerungsgebiete vom Bund eingegangen wurden,
-wird nach Inkrafttreten dieses Gesetzes durch den Fonds für Regionalentwicklung
-sichergestellt.
+gunsten wirtschaftlicher Erneuerungsgebiete vom Bund eingegangen wurden, wird
+nach Inkrafttreten dieses Gesetzes durch den Fonds für Regionalentwicklung sichergestellt.
 Art. 26
 
 Referendum und Inkrafttreten
@@ -505,14 +497,15 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:9
-Art. 14 und 22: 15. März 2007
-Das Inkrafttreten der übrigen Bestimmungen wird später festgelegt.
+Datum des Inkrafttretens: 1. Jan. 20089
+Art. 14 und 22: 15. März 200710
 
 9
+10
 
 8
 
+V vom 28. November 2007 (AS 2007 6861)
 BRB vom 28. Febr. 2007 (AS 2007 688)
 
 901.0
@@ -527,79 +520,57 @@ I
 Folgende Erlasse werden aufgehoben:
 1.
 
-Bundesgesetz vom 8. Oktober 199910 über die Förderung der schweizerischen Beteiligung an der Gemeinschaftsinitiative für grenzüberschreitende,
+Bundesgesetz vom 8. Oktober 199911 über die Förderung der schweizerischen Beteiligung an der Gemeinschaftsinitiative für grenzüberschreitende,
 transnationale und interregionale Zusammenarbeit (INTERREG III) in den
 Jahren 2000–2006.
 
 2.
 
-Bundesgesetz vom 21. März 199711 über Investitionshilfe für Berggebiete.
+Bundesgesetz vom 21. März 199712 über Investitionshilfe für Berggebiete.
 
 3.
 
-Bundesbeschluss vom 21. März 199712 über die Unterstützung des Strukturwandels im ländlichen Raum.
+Bundesbeschluss vom 21. März 199713 über die Unterstützung des Strukturwandels im ländlichen Raum.
 
 4.
 
-Bundesbeschluss vom 6. Oktober 199513 zugunsten wirtschaftlicher Erneuerungsgebiete
+Bundesbeschluss vom 6. Oktober 199514 zugunsten wirtschaftlicher Erneuerungsgebiete
 
 II
-Das Bundesgesetz vom 25. Juni 197614 über die Gewährung von Bürgschaften und
+Das Bundesgesetz vom 25. Juni 197615 über die Gewährung von Bürgschaften und
 Zinskostenbeiträgen in Berggebieten wird wie folgt geändert:
 Titel
 
-Bundesgesetz
-über die Gewährung von Bürgschaften und Zinskostenbeiträgen
-im Berggebiet und im weiteren ländlichen Raum
+...
 Art. 1 Abs. 1
-1 Dieses Gesetz will die Beschaffung von lang- und mittelfristigem Darlehenskapital
+…
+Art. 2
+…
+Art. 3
+…
 
-zu Gunsten von Klein- und Mittelbetrieben im Berggebiet und im weiteren ländlichen Raum erleichtern.
-
-10
 11
 12
 13
 14
+15
 
-AS 2000 609, 2006 4275
-AS 1997 2995, 2000 179 187 Art. 9, 2002 290 2504, 2003 267, 2004 3439 Art. 1,
-2006 2197 Anhang Ziff. 122 2359 Art. 1
-AS 1997 1610, 2000 187 Art. 11, 2006 2197 Anhang Ziff. 124 4297
-AS 1996 1918, 2001 1911, 2006 2197 Anhang Ziff. 144 4301
-SR 901.2
+[AS 2000 609, 2006 4275]
+[AS 1997 2995, 2000 179 187 Art. 9, 2002 290 2504, 2003 267, 2004 3439 Art. 1,
+2006 2197 Anhang Ziff. 122 2359 Art. 1]
+[AS 1997 1610, 2000 187 Art. 11, 2006 2197 Anhang Ziff. 124 4297]
+[AS 1996 1918, 2001 1911, 2006 2197 Anhang Ziff. 144 4301]
+SR 901.2. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
 9
 
 901.0
-Art. 2
-
-Wirtschaftliche Entwicklung
-
-Örtlicher Anwendungsbereich
-
-Das Gesetz gilt für das Gebiet, das der Bundesrat gestützt auf Artikel 10 des Bundesgesetzes vom 6. Oktober 200615 über Regionalpolitik festlegt.
-Art. 3
-
-Sachlicher Geltungsbereich
-
-1 Dieses Gesetz gilt für Bürgschaftsgewährung und Zinskostenbeiträge zu Gunsten
-
-leistungs- oder entwicklungsfähiger bestehender oder neu zu gründender Klein- und
-Mittelbetriebe.
-2 Leistungen nach diesem Gesetz werden nur für Betriebe erbracht, die der Bund
-
-nicht schon auf andere Weise unterstützt.
 Art. 9 Abs. 3
 Aufgehoben
 Art. 10 Abs. 1 und 4
-1 Über die Gesuche um Bürgschaftsgewährung entscheidet die Zentralstelle für das
-
-gewerbliche Bürgschaftswesen der Schweiz endgültig. Sie schliesst mit den Gesuchstellern die Bürgschaftsverträge ab.
+…
 4 Aufgehoben
-
-15
 
 10
 
-SR 901.0
+Wirtschaftliche Entwicklung
