@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.4.1"
 title: "Gesetz über die Besteuerung der Motorfahrzeuge und Anhänger"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/26566/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/26568/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5797"
 format: "pdf"
 ---
@@ -29,8 +29,11 @@ sind und auf öffentlichen Strassen verkehren.
 erfolgt an den Stationierungsort der Nutzfahrzeuge oder an den Wohnort
 des Halters anderer Fahrzeuge.
 Art. 1a
+
 Anpassung des Tarifs
+
 1 Der Grosse Rat kann den Tarif dem durchschnittlichen Jahresindex der
+
 Konsumentenpreise anpassen, sofern sich dieser Index um mindestens 5 %
 verändert.
 2 Die Anpassung tritt frühestens am 1. Januar nach dem Jahr in Kraft, in
@@ -64,7 +67,6 @@ Schildern verkehren, so beträgt die Steuer für das zweite Fahrzeug
 zuzüglich 20 %.
 Art. 5
 Steuerbefreiung
-1
 Die
 Fahrzeuge
 öffentlich
@@ -76,6 +78,8 @@ Feuerwehrdienstes sind von der Fahrzeugsteuer befreit.
 2 Die für die Fahrzeugsteuer zuständige Direktion 1) kann auch die
 Fahrzeuge unbemittelter Kranken teilweise oder gänzlich von der Steuer
 befreien.
+1
+
 1) Heute: Sicherheits- und Justizdirektion.
 
 Art. 6
@@ -88,13 +92,13 @@ Besitz der Kontrollschilder war, jedoch für mindestens dreissig Tage.
 3 Die Steuer wird jährlich, jeweils für ein ganzes Jahr erhoben.
 Art. 7
 Steuergrundlage
-1
 Die Motorfahrräder, Landwirtschaftstraktoren, Sattelschlepper,
 Arbeitsmaschinen und ähnliche Motorfahrzeuge werden nach
 Fahrzeugkategorien einheitlich besteuert.
 2 Die Personenwagen, Motorräder und ähnliche Motorfahrzeuge, die
 leichten Sattelschlepper, Traktoren und Nutzfahrzeuge bis 999 kg Nutzlast
 werden auf Grund des Motor-Hubraumes besteuert.
+1
 
 2
 
@@ -110,14 +114,23 @@ Nutzlast besteuert.
 4 Die Kleinbusse und Gesellschaftswagen (Autocars) werden auf Grund
 der Sitzplätze besteuert. Der Führersitz wird nicht gezählt.
 Art. 8
+
 Verfahren
+
 1 Der Staatsrat bestimmt das Taxationsverfahren und das Verfahren der
+
 Steuereinziehung auf dem Verordnungsweg.
-2 Der Staat fakturiert den Gemeinden die Steuererhebungskosten im
+Der Staat fakturiert den Gemeinden die Steuererhebungskosten im
 gleichen Verhältnis, wie er ihnen Steuern vergütet.
+
+2
+
 Art. 9
+
 Zahlungsmodalitäten
+
 1 Die Steuer für Fahrzeuge der Kategorien 1 bis 6 des beiliegenden Tarifs
+
 ist auf einmal zu Beginn der Steuerperiode oder anlässlich der
 Aushändigung der Kontrollschilder oder Kennmarken zu bezahlen.
 2 Die Steuer für Fahrzeuge der Kategorien 7 bis 15 des Tarifs kann in ein
@@ -175,17 +188,12 @@ Art. 14
 Jede an einem besteuerten Fahrzeug vorgenommene Änderung, soweit
 dadurch die Besteuerungsgrundlage berührt wird, ist unverzüglich der
 zuständigen kantonalen Amtsstelle zu melden.
-Art. 14a
-
-Rechtsmittel
-
+Art. 14a Rechtsmittel
 1 Gegen Verfügungen, welche die Steuer festsetzen, kann innert dreissig
-
 Tagen bei der Behörde, welche die angefochtene Verfügung getroffen hat,
 Einsprache erhoben werden.
-2
-Die Einspracheentscheide sind mit Beschwerde an das
-Verwaltungsgericht anfechtbar.
+2 Die Einspracheentscheide sind mit Beschwerde an das Kantonsgericht
+anfechtbar.
 Art. 15
 Strafbestimmungen
 Wer den Bestimmungen der Artikel 13 und 14 dieses Gesetzes
