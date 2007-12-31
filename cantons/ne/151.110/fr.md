@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NE"
 number: "151.110"
-title: "Loi sur la haute surveillance de la gestion du Tribunal cantonal et l'exercice des autres compétences du Grand Conseil en matière judiciaire"
+title: "Loi sur la haute surveillance de la gestion des autorités judiciaires et l'exercice des autres compétences du Grand Conseil en matière judiciaire"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/55026/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/55028/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10355"
 format: "pdf"
 ---
@@ -16,17 +16,17 @@ janvier
 
 Loi
 sur la haute surveillance
-de la gestion du Tribunal cantonal
+de la gestion des autorités judiciaires
 et l'exercice des autres compétences du Grand Conseil
-en matière judiciaire (loi sur la haute surveillance, LHS)
+en matière judiciaire (loi sur la haute surveillance, LHS)1)
 
 Etat au
 er
-1 janvier 2007
+1 janvier 2008
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 55, 59, 60, 61, alinéa 1, lettres g et h, et 84 de la Constitution
-cantonale, du 24 septembre 20001);
+cantonale, du 24 septembre 20002);
 sur la proposition de la commission législative, du 24 octobre 2003,
 décrète:
 
@@ -35,13 +35,13 @@ Dispositions générales
 But et champ
 d'application
 
-Article premier 1La présente loi a pour but de régler l'exercice des
+Article premier3) 1La présente loi a pour but de régler l'exercice des
 compétences du Grand Conseil en matière judiciaire.
 2
 
 Elle porte sur:
 
-a) l'exercice de la haute surveillance sur la gestion du Tribunal cantonal;
+a) l'exercice de la haute surveillance sur la gestion des autorités judiciaires;
 b) la préparation des élections judiciaires;
 c) la résolution des conflits de compétence qui surgissent entre les autorités
 cantonales;
@@ -72,10 +72,15 @@ Grand Conseil
 
 Art. 4 1La commission rédige un rapport annuel sur l'ensemble de ses
 activités à l'intention du Grand Conseil.
-
-FO 2004 No 10
 1)
+
+Teneur selon L du 30 janvier 2007 (RSN 162.7) avec effet au 1er janvier 2008
+o
+FO 2004 N 10
+2)
 RSN 101
+3)
+Teneur selon L du 30 janvier 2007 (RSN 162.7) avec effet au 1er janvier 2008
 
 1
 
@@ -86,62 +91,35 @@ Elle peut en outre lui adresser en tout temps d'autres rapports lorsqu'elle le
 juge utile.
 
 CHAPITRE 2
-Haute surveillance sur la gestion du Tribunal cantonal
+Haute surveillance sur la gestion des autorités judiciaires4)
 Portée de la haute
 surveillance
 
-Art. 5
-
-1
-
-La haute surveillance a pour objet la gestion du Tribunal cantonal.
-
+Art. 55) 1La commission exerce la haute surveillance sur la gestion des
+autorités judiciaires sur la base du rapport que le Conseil de la magistrature lui
+adresse chaque année à l’intention du Grand Conseil.
 2
 
-Elle doit notamment porter sur:
-
-a) la célérité avec laquelle il rend la justice;
-b) les qualifications personnelles de ses membres;
-c) les règlements, ordonnances, circulaires et directives qu'il édicte;
-d) les directives qu'il émet à l'intention des magistrat-e-s ou autorités;
-e) les besoins des autorités judiciaires.
-3
-
-La haute surveillance porte en outre sur la surveillance exercée par le
-Tribunal cantonal sur les magistrat-e-s de l'ordre judiciaire.
+Elle discute ce rapport avec le Conseil de la magistrature et peut demander
+tout complément d’information nécessaire.
 Moyens de
 contrôle
 1. Rapport de
 gestion
 
-Art. 6 1La commission procède à l'examen de la gestion du Tribunal cantonal
-sur la base du rapport que celui-ci adresse chaque année au Grand Conseil.
+Art. 66)
 
 2. Autres moyens
 de contrôle
 
-Art. 72)
-
-2
-
-Elle discute ce rapport avec le Tribunal cantonal, qu'elle rencontre au moins
-une fois par année en ses locaux.
-1
-
-La commission peut en outre:
-
-a) entendre les magistrat-e-s du Tribunal cantonal et son personnel;
-b) faire procéder par le contrôle cantonal des finances à un audit, partiel ou
-total, du Tribunal cantonal;
-c) prendre d'autres mesures qu'elle juge indispensables pour remplir sa
-mission.
+Art. 77)
 
 Information
 
-Art. 8 1La commission peut exiger des services de l'administration, par
-l'intermédiaire du Conseil d'Etat, et des autorités judiciaires, par l'intermédiaire
-du Tribunal cantonal, tous les renseignements et toute la documentation
-nécessaires à l'exercice de son mandat.
+Art. 88) 1La commission peut exiger des services de l'administration, par
+l'intermédiaire du Conseil d’Etat, et des autorités judiciaires, par l'intermédiaire
+du Conseil de la magistrature, tous les renseignements et toute la
+documentation nécessaires à l'exercice de son mandat.
 2
 
 La commission ne peut accéder aux dossiers d'affaires judiciaires en cours
@@ -149,27 +127,18 @@ que si cela s'avère indispensable, notamment sous l'angle de la
 proportionnalité, à l'accomplissement de ses missions.
 Directives
 
-Art. 9 Après consultation du Tribunal cantonal, la commission peut:
-a) établir des directives sur les éléments qu'elle souhaite voir traités par le
-Tribunal cantonal dans ses rapports de gestion;
-b) établir des directives sur les procédures à suivre pour l'examen d'éléments
-particuliers de la gestion du Tribunal cantonal.
+Art. 99)
 
 Echanges de vue
 
-Art. 10 La commission organise avec le Tribunal cantonal des échanges de
-vue sur des questions d'actualité concernant l'autorité judiciaire.
+Art. 1010) La commission organise régulièrement des échanges de vue sur
+des questions d'actualité concernant l'autorité judiciaire avec le Conseil de la
+magistrature et le bureau de la Conférence judiciaire, ou avec une délégation
+de ceux-ci.
 
-2)
-
-2
-
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 79)
-
-151.110
 Plaintes
 
-Art. 11 1La commission est saisie de toutes les plaintes à l'encontre des
+Art. 1111) 1La commission est saisie de toutes les plaintes à l'encontre des
 autorités judiciaires qui parviennent au Grand Conseil ou qu'elle reçoit ellemême.
 2
 
@@ -179,8 +148,30 @@ administrative relatives aux plaintes contre les autorités judiciaires étant
 réservées.
 3
 
-Elle propose au Tribunal cantonal ou, au besoin, au Grand Conseil les
-moyens de remédier aux carences qu'elle constate.
+Elle propose au Grand Conseil les moyens de remédier aux carences qu'elle
+constate.
+
+4)
+
+Teneur selon L du 30 janvier 2007 (RSN 162.7) avec effet au 1er janvier 2008
+Teneur selon L du 30 janvier 2007 (RSN 162.7) avec effet au 1er janvier 2008
+6)
+Abrogé par L du 30 janvier 2007 (RSN 162.7) avec effet au 1er janvier 2008
+7)
+Abrogé par L du 30 janvier 2007 (RSN 162.7) avec effet au 1er janvier 2008
+8)
+Teneur selon L du 30 janvier 2007 (RSN 162.7) avec effet au 1er janvier 2008
+9)
+Abrogé par L du 30 janvier 2007 (RSN 162.7) avec effet au 1er janvier 2008
+10)
+Teneur selon L du 30 janvier 2007 (RSN 162.7) avec effet au 1er janvier 2008
+11)
+Teneur selon L du 30 janvier 2007 (RSN 162.7) avec effet au 1er janvier 2008
+5)
+
+2
+
+151.110
 Secret de fonction
 des magistrat-e-s
 ou des
@@ -253,9 +244,6 @@ les nom, prénom, titre et domicile des candidates et des candidats sont
 communiqués.
 3
 
-151.110
-3
-
 L'absence de réponse à la consultation vaut acceptation des candidatures.
 
 4. Entretien de
@@ -274,20 +262,31 @@ réélection
 
 Art. 20 1Dix mois au moins avant la fin de la période de fonction des autorités
 judiciaires, la commission demande aux titulaires s'ils se représentent.
+
+3
+
+151.110
 2
 
 Si le ou la titulaire ne se représente pas, son poste est mis au concours.
 
-6. Réélection
+6. Rapport du
+Conseil de la
+magistrature
+
+Art. 20a12) Le Conseil de la magistrature adresse à la commission un rapport
+en vue des réélections.
+
+7. Réélection
 contestée
 
-Art. 21 1Si la réélection d'un ou d'une titulaire qui se représente est contestée
-ou qu'elle paraît controversée ou douteuse au vu des constatations de la
-commission ou de plaintes qui lui ont été adressées, la commission en informe
-immédiatement la personne concernée et elle l'entend.
+Art. 2113) 1Si la réélection d'un ou d'une titulaire qui se représente est
+contestée ou qu'elle paraît controversée ou douteuse au vu des constatations
+de la commission ou de plaintes qui lui ont été adressées, la commission en
+informe immédiatement la personne concernée et elle l'entend.
 2
 
-Elle entend également l'autorité de surveillance des magistrat-e-s.
+Elle entend également le Conseil de la magistrature.
 
 3
 
@@ -344,10 +343,6 @@ pouvoirs.
 En cas de dysfonctionnement, elle fait rapport au Grand Conseil en lui
 proposant des mesures aptes à rétablir un fonctionnement normal des
 institutions.
-
-4
-
-151.110
 Procédure
 1. Saisine
 
@@ -358,6 +353,15 @@ Tribunal cantonal.
 
 Elle peut également se saisir d'office des conflits de compétence entre
 autorités qui parviennent à sa connaissance.
+12)
+13)
+
+4
+
+Introduit par L du 30 janvier 2007 (RSN 162.7) avec effet au 1er janvier 2008
+Teneur selon L du 30 janvier 2007 (RSN 162.7) avec effet au 1er janvier 2008
+
+151.110
 2. Transmission
 des documents
 
@@ -418,9 +422,6 @@ Conseil d'Etat
 Art. 32 Les compétences du Conseil d'Etat relatives à l'application du droit
 cantonal et fédéral sont réservées.
 
-5
-
-151.110
 CHAPITRE 6
 Dispositions finales
 Modification du
@@ -430,16 +431,36 @@ d'organisation
 du Grand
 Conseil (OGC)
 
-Art. 33 La loi d'organisation du Grand Conseil (OGC), du 22 mars 19933), est
+Art. 33 La loi d'organisation du Grand Conseil (OGC), du 22 mars 199314), est
 modifiée comme suit:
+Art. 5a, al. 1, 2 et 3 15)
+Art. 19, ch. 5 16)
+Art. 21b 17)
+Art. 121, al. 2 18)
+Art. 126 – Abrogé
 
+14)
+
+RSN 151.10
+Texte inséré dans ladite loi
+16)
+Texte inséré dans ladite loi
+17)
+Texte inséré dans ladite loi
+18)
+Texte inséré dans ladite loi
+15)
+
+5
+
+151.110
 2. Loi
 d'organisation
 judiciaire
 neuchâteloise
 (OJN)
 
-Art. 34 La loi d'organisation judiciaire neuchâteloise (OJN), du 27 juin 19798),
+Art. 34 La loi d'organisation judiciaire neuchâteloise (OJN), du 27 juin 197919),
 est modifiée comme suit:
 
 Référendum
@@ -452,14 +473,8 @@ et promulgation
 
 Art. 36
 
-Art. 5a, al. 1, 2 et 3 4)
-Art. 19, ch. 5 5)
-Art. 21b 6)
-Art. 121, al. 2 7)
-Art. 126 – Abrogé
-
-TITRE II 9)
-Art. 25, al. 1 10)
+TITRE II 20)
+Art. 25, al. 1 21)
 Art. 44f – Abrogé
 
 1
@@ -473,22 +488,12 @@ Il pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
 Loi promulguée par le Conseil d'Etat le 24 mars 2004.
 L'entrée en vigueur est immédiate.
 
-3)
+19)
 
-RSN 151.10
-Texte inséré dans ladite loi
-5)
-Texte inséré dans ladite loi
-6)
-Texte inséré dans ladite loi
-7)
-Texte inséré dans ladite loi
-8)
 RSN 161.1
-9)
 Titre inséré dans ladite loi
-10)
+21)
 Texte inséré dans ladite loi
-4)
+20)
 
 6
