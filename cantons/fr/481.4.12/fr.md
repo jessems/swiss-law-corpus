@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "481.4.12"
 title: "Verordnung über die Prüfungen am Konservatorium"
 lang: "fr"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/22046/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/22047/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5030"
 format: "pdf"
 ---
@@ -63,29 +63,36 @@ l’examinateur ou de l’examinatrice, celui-ci ou celle-ci peut se récuser.
 3 Si un examinateur ou une examinatrice se récuse ou ne peut fonctionner,
 le directeur ou la directrice du Conservatoire désigne un remplaçant ou une
 remplaçante.
-4 La personne candidate qui entend demander la récusation doit formuler sa
-requête dès qu’elle a connaissance du nom de l’examinateur ou de
+4 La personne candidate qui entend demander la récusation doit formuler
+sa requête dès qu’elle a connaissance du nom de l’examinateur ou de
 l’examinatrice.
 Art. 4
+
 b) Récusation d’un membre du jury
+
 1 Lorsqu’un membre du jury est parent ou allié d’une personne candidate
+
 en ligne directe ou jusqu’au quatrième degré inclusivement en ligne
 collatérale ou qu’il est son tuteur ou son curateur, il doit se récuser.
 2 Lorsque des motifs sérieux rendent douteuse l’impartialité d’un membre
 du jury, celui-ci peut se récuser.
 3 Si un membre du jury se récuse ou ne peut fonctionner, le président ou la
 présidente du jury désigne un remplaçant ou une remplaçante.
-4 La personne candidate qui entend demander la récusation doit formuler sa
-requête dès qu’elle a connaissance de la composition du jury.
+4 La personne candidate qui entend demander la récusation doit formuler
+sa requête dès qu’elle a connaissance de la composition du jury.
 Art. 5
 c) Discrétion
 L’examinateur ou l’examinatrice et les membres du jury sont tenus de
 garder le secret sur tout ce qui touche aux examens, en particulier sur les
 questions des épreuves, les délibérations et les résultats non proclamés.
 Art. 6
+
 Fraude
+
 1 La personne candidate qui a recours à des moyens frauduleux est exclue
+
 de la session par le président ou la présidente du jury.
+
 2 Cette exclusion est considérée comme un échec.
 
 2
@@ -118,10 +125,15 @@ l’accomplissement de leur sixième semestre dans le degré qu’ils
 fréquentent ne peuvent, sauf circonstances particulières, demeurer inscrits
 au Conservatoire.
 Art. 11
+
 Examinateur ou examinatrice
+
 1 Le directeur ou la directrice ou un doyen ou une doyenne examine les
+
 aptitudes des personnes candidates.
+
 2 Le directeur ou la directrice peut charger un expert ou une experte de son
+
 choix d’examiner à sa place les personnes candidates.
 Art. 12
 
@@ -130,6 +142,7 @@ Déroulement de l’examen
 1 Les examens ont lieu à huis clos, en présence du ou de la professeur-e de
 
 la personne candidate.
+
 2 L’examen porte sur le programme d’études fixé pour chaque degré et
 
 dure quinze minutes pour l’accès au degré moyen, vingt minutes pour
@@ -159,10 +172,15 @@ b) Réussite
 La personne candidate qui a réussi l’examen de passage est admise au
 degré immédiatement supérieur et reçoit une attestation de la direction.
 Art. 15
+
 c) Echec
+
 1 La personne candidate qui a échoué à l’examen de passage peut être
+
 admise à un second examen au plus tard l’année suivante.
+
 2 Un nouvel échec est définitif.
+
 CHAPITRE III
 Examens concernant l’octroi de certificats et de diplômes
 SECTION 1
@@ -217,9 +235,10 @@ certificat d’études supérieures.
 3. Examen final
 Art. 21
 Notion
-1 L’examen final consiste en une audition (exécution instrumentale ou
+L’examen final consiste en une audition (exécution instrumentale ou
 vocale) devant le jury.
 2 La durée de l’audition est de trente à quarante-cinq minutes.
+1
 
 5
 
@@ -257,7 +276,7 @@ second examen final à la session suivante. Un nouvel échec est définitif.
 4. Examens des disciplines théoriques
 Art. 25
 Délais
-1 La personne candidate peut se présenter aux examens des disciplines
+La personne candidate peut se présenter aux examens des disciplines
 théoriques au cours de sa formation dans la classe de certificat d’études
 préparatoires, mais au plus tard au terme de celle-ci.
 2 La personne candidate peut se présenter aux examens des disciplines
@@ -265,6 +284,7 @@ théoriques au terme de sa formation dans la classe de certificat amateur,
 voire au cours de cette formation, mais au plus tard dans les trois ans qui
 suivent l’examen final, faute de quoi ce dernier doit être subi de nouveau.
 3 La direction peut accorder des dérogations pour des raisons justifiées.
+1
 
 6
 
@@ -368,14 +388,22 @@ Choix des sujets des examens théoriques
 Les sujets et les questions des examens théoriques sont choisis par un
 membre du jury et approuvés par le jury, qui s’assure de leur qualité.
 Art. 39
+
 Examen éliminatoire
+
 1 L’examen éliminatoire consiste en une audition devant le jury qui a lieu
+
 en principe huit semaines avant l’examen final.
+
 2 La durée de l’examen éliminatoire est de trente à quarante-cinq minutes.
+
 Art. 40
+
 Conditions générales d’admission à l’examen final
+
 1 La direction décide de l’admission à l’examen final.
 2 Pour être admise à l’examen final, la personne candidate doit :
+
 a) avoir suivi pendant huit semestres au moins, de façon régulière, une
 classe HEM ;
 b) avoir réussi les examens théoriques définis dans le plan d’études ;
@@ -386,13 +414,14 @@ e) avoir déposé une inscription aux examens quatre mois au moins avant
 la date de l’examen éliminatoire.
 Art. 41
 Objet général de l’examen
-1 L’audition, qui dure de trente à quarante-cinq minutes, porte sur des
+L’audition, qui dure de trente à quarante-cinq minutes, porte sur des
 œuvres de toutes les époques et de tous les styles, dans la mesure où un tel
 répertoire existe.
 2 Les œuvres choisies par la personne candidate et son ou sa professeur-e
 sont proposées à la direction environ quatre mois avant l’audition. La
 direction peut exiger de la personne candidate qu’elle modifie son
 programme.
+1
 
 9
 
@@ -416,10 +445,15 @@ b) Echec
 La personne candidate qui a échoué à l’examen final peut être admise à un
 second examen final à la session suivante. Un nouvel échec est définitif.
 Art. 44
+
 Conditions d’octroi
+
 1 Le diplôme est décerné aux personnes candidates qui ont réussi l’examen
+
 final.
+
 2 Le diplôme est délivré par la DICS.
+
 Art. 45
 Mentions
 Les diplômes portent une des mentions suivantes :
@@ -504,9 +538,9 @@ l’objet d’un recours à la DICS, dans les trente jours dès sa communication
 2 La DICS se prononce sur la décision de l’examinateur ou de
 l’examinatrice sous l’angle du respect des règles d’organisation ou de
 procédure et de l’interdiction de l’arbitraire.
-Art. 54 bb) au Tribunal administratif
+Art. 54 bb) au Tribunal cantonal
 La décision de la DICS peut faire l’objet d’un recours auprès du Tribunal
-administratif. Les dispositions du code de procédure et de juridiction
+cantonal. Les dispositions du code de procédure et de juridiction
 administrative sont applicables.
 Art. 55
 
@@ -523,11 +557,10 @@ aa) à la DICS
 dans les trente jours dès sa communication.
 2 La DICS se prononce sur la décision du jury sous l’angle du respect des
 règles d’organisation ou de procédure et de l’interdiction de l’arbitraire.
-
 Art. 57
-bb) au Tribunal administratif
+bb) au Tribunal cantonal
 La décision de la DICS peut faire l’objet d’un recours auprès du Tribunal
-administratif. Les dispositions du code de procédure et de juridiction
+cantonal. Les dispositions du code de procédure et de juridiction
 administrative sont applicables.
 12
 
