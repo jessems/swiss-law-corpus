@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.16"
 title: "Gesetz über das Kantonsspital Winterthur"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/131361/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/131366/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23367"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ dafür zur Verfügung gestellten Mittel nicht beeinträchtigt werden.
 tungsaufträge jährliche Leistungsvereinbarungen ab, mit denen die
 Leistungsmengen und Preise festgelegt werden.
 
-1. 1. 07 - 55
+1. 7. 08 - 61
 
 1
 
@@ -59,7 +59,7 @@ Versorgung
 § 5. Patientinnen und Patienten mit Wohnsitz im Kanton Zürich
 und solche mit Wohnsitz in einem Kanton, dem gegenüber sich der
 Kanton Zürich vertraglich zur Versorgung seiner Bevölkerung verpflichtet hat, haben bei der medizinischen Versorgung gegenüber
-anderen Personen den Vorrang. Vorbehalten bleibt die Beistandspflicht nach dem Gesundheitsgesetz6.
+anderen Personen den Vorrang. Vorbehalten bleibt die Beistandspflicht nach dem Gesundheitsgesetz7.
 
 Beteiligung und
 Auslagerung
@@ -135,7 +135,7 @@ spitals Winterthur.
 3. stellt bei der für das Gesundheitswesen zuständigen Direktion des
 Regierungsrates Antrag zum Globalbudget und zu weiteren
 Staatsleistungen zuhanden des Regierungsrates,
-1. 1. 07 - 55
+1. 7. 08 - 61
 
 3
 
@@ -165,12 +165,11 @@ Kantonsspitals Winterthur und vertritt dieses gegen aussen.
 2 Sie besteht aus der Leiterin oder dem Leiter der Verwaltung, des
 Pflegedienstes und des ärztlichen Dienstes. Sie kann mit Vertreterinnen oder Vertretern weiterer Bereiche erweitert werden. Der Spitalrat
 legt den Vorsitz und dessen Kompetenzen fest.
-3 Die Spitaldirektion
+3 Die Spitaldirektion11
 1. stellt die Wirtschaftlichkeit der Betriebsführung sicher,
 2. erstellt die Rechenschaftsberichte und den Antrag zur Gewinnverwendung zuhanden des Spitalrates,
 3. erstellt den Entwicklungs- und Finanzplan zuhanden des Spitalrates,
-4. nimmt im Bereich der ärztlichen Zusatzhonorare die Kompetenzen wahr, die durch das Gesundheitsgesetz6 der Gesundheitsdirektion oder der Verwaltungsdirektion zugewiesen sind,
-5. führt alle weiteren Geschäfte, die keinem anderen Organ übertragen sind.
+4. führt alle weiteren Geschäfte, die keinem anderen Organ übertragen sind.
 4 Im Übrigen richtet sich die Führungsorganisation nach dem
 Spitalstatut.
 
@@ -187,9 +186,9 @@ werden.
 2 Für das öffentlichrechtlich angestellte Personal gelten die für das
 Staatspersonal anwendbaren Bestimmungen. Das Personalreglement
 kann von den für das Staatspersonal geltenden Bestimmungen abweichen, soweit dies aus betrieblichen Gründen erforderlich ist.
-§ 13. Die Erwirtschaftung und Verwendung von ärztlichen Zu- Ärztliche
-Zusatzhonorare
-satzhonoraren richten sich nach dem Gesundheitsgesetz6.
+§ 13.11 Die Erwirtschaftung und die Verwendung von ärztlichen Ärztliche
+Zusatzhonoraren richten sich nach dem Gesetz über die ärztlichen Zusatzhonorare
+Zusatzhonorare9.
 § 14. 1 Das Personal untersteht der kantonalen Pensionskassen- Berufliche
 gesetzgebung und wird bei der Versicherungskasse für das Staats- Vorsorge
 personal (BVK)4 versichert.
@@ -210,10 +209,8 @@ abgeschlossenen Leistungsvereinbarungen.
 § 17. Die Erfüllung weiterer Leistungen gemäss § 3 Abs. 3 finan- 2. Weitere
 Leistungen
 ziert das Kantonsspital Winterthur aus Eigen- oder Drittmitteln.
-§ 18. 1 Die Voraussetzung für die Ausrichtung von Kostenbeiträ- 3. Vorausgen an staatsbeitragsberechtigte Spitäler müssen auch vom Kantons- setzungen
-spital Winterthur erfüllt werden.
 
-1. 1. 07 - 55
+1. 7. 08 - 61
 
 5
 
@@ -221,6 +218,9 @@ spital Winterthur erfüllt werden.
 
 Gesetz über das Kantonsspital Winterthur (KSWG)
 
+3. Voraussetzungen
+
+§ 18. 1 Die Voraussetzung für die Ausrichtung von Kostenbeiträgen an staatsbeitragsberechtigte Spitäler müssen auch vom Kantonsspital Winterthur erfüllt werden.
 2 Insbesondere gelten die Bestimmungen zur Wirtschaftlichkeit der
 Betriebsführung, zur Benützung gemeinsamer Einrichtungen sowie
 zur Zuweisung von Patientinnen und Patienten durch die für das
@@ -258,9 +258,6 @@ Abteilung oder mit Beanspruchung anderer Zusatzleistungen können
 über den Vollkosten liegende Taxen erhoben werden. Ergänzend wird
 ein ärztliches Zusatzhonorar verrechnet. Die Taxen und die ärztlichen
 Zusatzhonorare werden nach marktwirtschaftlichen Grundsätzen festgelegt.
-3 Neben den Patientinnen und Patienten haften solidarisch
-1. die in rechtlich ungetrennter Ehe lebenden Ehegatten,
-2. die Inhaber der elterlichen Sorge,
 
 6
 
@@ -268,15 +265,26 @@ Gesetz über das Kantonsspital Winterthur (KSWG)
 
 813.16
 
-3. die in registrierter oder eingetragener Partnerschaft lebenden Partnerinnen oder Partner,
+3
+
+Neben den Patientinnen und Patienten haften solidarisch
+die in rechtlich und tatsächlich ungetrennter Ehe lebenden Ehegatten,
+2. die Inhaber der elterlichen Sorge,
+3.10 die Partnerinnen oder Partner, die mit den Patientinnen bzw.
+Patienten in tatsächlich ungetrennter eingetragener Partnerschaft
+leben,
 4. Taxgaranten und Auftraggeber für Leistungen, die in ihrem Auftrag erbracht worden sind.
 4 Der Spitalrat erlässt eine Taxordnung.
+10
+
+1.
+
 § 23. Das Kantonsspital Winterthur darf keine Fremdmittel auf- Fremdmittel
 nehmen.
 
 E. Finanzhaushalt und Rechnungsführung
 § 24. 1 Für die Haushaltführung gelten die Vorschriften über den Finanzhaushalt
-kantonalen Finanzhaushalt5.
+kantonalen Finanzhaushalt6.
 2 Das Finanzreglement kann Abweichungen vom Finanzhaushaltsrecht vorsehen, soweit die betrieblichen Verhältnisse dies erfordern.
 § 25. 1 Das Kantonsspital Winterthur erstellt einen Entwicklungs- Entwicklungsund Finanzplan. Dieser umfasst alle Unternehmensbereiche, die in der und Finanzplan
 Jahresrechnung konsolidiert werden.
@@ -291,7 +299,7 @@ Bestimmungen konsolidiert. Das Finanzreglement bestimmt die Einzelheiten.
 Gesellschaftsgründungen gemäss § 6 kann der Regierungsrat weitere
 Auflagen betreffend die Jahresrechnung machen.
 
-1. 1. 07 - 55
+1. 7. 08 - 61
 
 7
 
@@ -322,7 +330,7 @@ Entscheidbefugnis der Organe und Organisationseinheiten des Kantonsspitals Winte
 2 Dem Rekurs in personalrechtlichen Streitigkeiten kommt keine
 aufschiebende Wirkung zu.
 3 Im Übrigen richtet sich das Verfahren nach den Vorschriften des
-Verwaltungsrechtspflegegesetzes3, unter Vorbehalt der Bestimmungen der Patientenrechtsgesetzgebung7.
+Verwaltungsrechtspflegegesetzes3, unter Vorbehalt der Bestimmungen der Patientenrechtsgesetzgebung8.
 
 G. Schluss- und Übergangsbestimmungen
 Betriebsübernahme
@@ -334,8 +342,7 @@ Betriebsübernahme
 
 1.
 2.
-
-8
+Weitergeltendes Recht
 
 § 31. 1 Mit Inkrafttreten dieses Gesetzes
 führt die selbstständige öffentlichrechtliche Anstalt den Betrieb
@@ -349,12 +356,16 @@ legt der Regierungsrat die Eröffnungsbilanz fest,
 wählt der Regierungsrat den Spitalrat, dessen erste Amtsperiode
 am 30. Juni 2011 endet.
 
+§ 32. Bis zum Erlass neuer Regelungen gelten die bisherigen Verordnungen und Reglemente.
+
+8
+
 Gesetz über das Kantonsspital Winterthur (KSWG)
 
 813.16
 
-§ 32. Bis zum Erlass neuer Regelungen gelten die bisherigen Ver- Weitergeltendes Recht
-ordnungen und Reglemente.
+Übergangsbestimmung zur Änderung vom 9. Juli 2007 (OS 62, 429)
+Bis zur Aufhebung des Gesetzes über die Registrierung gleichgeschlechtlicher Paare5 gilt § 22 Abs. 3 Ziff. 3 sinngemäss für eine Person, die mit der Patientin oder dem Patienten in registrierter Partnerschaft lebt.
 
 1
 
@@ -362,11 +373,17 @@ OS 61, 436. Inkrafttreten: 1. Januar 2007.
 ABl 2003, 185.
 3 LS 175.2.
 4 LS 177.201.
-5 LS 611.
-6 LS 810.1.
-7 LS 813.13.
+5 LS 231.2.
+6 LS 611.
+7 LS 810.1.
+8 LS 813.13.
+9 LS 813.14.
+10 Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In
+Kraft seit 1. Januar 2008.
+11 Fassung gemäss G vom 14. Januar 2008 (OS 63, 201; ABl 2007, 1607). In Kraft
+seit 1. Januar 2008.
 2
 
-1. 1. 07 - 55
+1. 7. 08 - 61
 
 9
