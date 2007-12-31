@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "741.1"
 title: "Strassengesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/20416/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/20422/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4686"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ anderes Zubehör.
 
 1
 
-Strassen – G
+Strassengesetz
 
 741.1
 
@@ -63,19 +63,26 @@ eidgenössische und kantonale Gesetzgebung geregelt.
 A. Planung
 Art. 4
 Kantonales Strassennetz
-1 Das kantonale Strassennetz wird im Rahmen der Grundlagen, der
+Das kantonale Strassennetz wird im Rahmen der Grundlagen, der
 Sachpläne, der Planungsziele und des kantonalen Richtplanes im Sinne der
 Artikel 16 bis 19 des Raumplanungs- und Baugesetzes (RPBG) geplant.
 2 Der Staatsrat legt auf der Grundlage dieser Planung periodisch das
 Arbeitsprogramm für den Bau und Ausbau der Kantonsstrassen fest.
+1
+
 Art. 5
+
 Gemeindestrassennetz
+
 1 Das Gemeindestrassennetz wird im Rahmen des Verkehrsrichtplanes für
+
 das gesamte Gemeindegebiet geplant (Art.44 RPBG).
-2 Für die Planung des regionalen Gemeindestrassennetzes sind die
+Für die Planung des regionalen Gemeindestrassennetzes sind die
 Bestimmungen der Artikel 28 ff. RPBG anwendbar.
 3 Die Planung des Strassennetzes nach den Absätzen 1 und 2 muss mit
 jener des kantonalen Strassennetzes übereinstimmen.
+2
+
 Art. 6
 Strassennamen
 Der Gemeinderat benennt die Strassen, Wege und öffentlichen Plätze der
@@ -86,7 +93,7 @@ unterbreiten.
 
 741.1
 
-Strassen – G
+Strassengesetz
 
 B. Einteilung
 Art. 7
@@ -132,7 +139,7 @@ f) die regionalen Zentren miteinander zu verbinden;
 
 3
 
-Strassen – G
+Strassengesetz
 
 741.1
 
@@ -174,11 +181,12 @@ Ausführungsreglement festgelegt.
 4 Das Ausführungsreglement legt die Kriterien fest, die ein besonders
 verkehrsverursachendes Zentrum erfüllen muss, damit es an das kantonale
 oder nationale Strassennetz angeschlossen werden kann.
+
 4
 
-741.1
+Strassengesetz
 
-Strassen – G
+741.1
 
 Art. 12
 3. Gemeindestrassen
@@ -200,12 +208,8 @@ bestimmten land- oder forstwirtschaftlichen Zweck für Gemeingebrauch
 erstellt worden, so sind nur die Artikel 83 (Unterhalt), 85 (Einschränkung
 oder Aufhebung des Gemeingebrauches), 122 und 123 (Private Zufahrten),
 127 bis 132 (Ausführungsorgane) des vorliegenden Gesetzes anwendbar.
-Art. 13a
-
-5. Öffentliche Flurwege, andere Strassen und Wege
-
+Art. 13a 5. Öffentliche Flurwege, andere Strassen und Wege
 1 Die öffentlichen Flurwege und die anderen öffentlichen Gemeindewege
-
 in der Bauzone unterstehen den Bestimmungen der Kapitel IV bis VII
 dieses Gesetzes. Sie werden als Teil der Groberschliessung für das gesamte
 Gemeindegebiet, gegebenenfalls der Feinerschliessung, nach den Artikeln
@@ -220,12 +224,14 @@ Signalisation und die Reklame.
 Zivilgesetzbuch anwendbar.
 Art. 14
 Beschränkung der Zugänge
-1 Die Kantons- und Gemeindestrassen werden in Kategorien, die den
+Die Kantons- und Gemeindestrassen werden in Kategorien, die den
 Begrenzungsgrad ihrer Zugänge bestimmen, eingeteilt:
+
+1
 
 5
 
-Strassen – G
+Strassengesetz
 
 741.1
 
@@ -255,8 +261,11 @@ Art. 15 und 16
 ...
 C. Zweckbestimmung und Änderung
 Art. 17
+
 I. Zweckbestimmung
+
 1 Die Strassen, welche vom Staat und von den Gemeinden zur allgemeinen
+
 Benützung gebaut werden, stehen mit der Übergabe an den Verkehr im
 Gemeingebrauch.
 2 Von den Eigentümern auf ihrem eigenen Grund oder auf demjenigen
@@ -275,7 +284,7 @@ werden.
 
 6
 
-Strassen – G
+Strassengesetz
 
 741.1
 
@@ -283,7 +292,6 @@ Strassen – G
 
 Zweckbestimmung der Bodenverbesserungswege zum Gemeingebrauch
 richten sich nach dem Gesetz über die Bodenverbesserungen.
-
 Art. 18
 Folgen der Zweckbestimmung
 1 Wird eine Strasse zur allgemeinen Benützung bestimmt, so können die
@@ -294,7 +302,7 @@ noch durch Bestellung dinglicher Rechte oder durch Zwangsvollstreckung
 geändert oder aufgehoben werden.
 Art. 19
 II. Änderung
-1 Die Zweckbestimmung nach Artikel 17 Abs. 1 kann nur von der
+Die Zweckbestimmung nach Artikel 17 Abs. 1 kann nur von der
 zuständigen Behörde (Direktion oder Gemeinderat) nach einer 30 Tage
 dauernden, öffentlichen Auflage aufgehoben werden.
 2 Ohne Anhörung des Eigentümers und der Berechtigten kann die
@@ -311,6 +319,8 @@ Gesetz
 über
 die
 Bodenverbesserungen.
+1
+
 2. KAPITEL
 Bau und Ausbau der Strassen
 A. Allgemeine Bestimmungen
@@ -326,7 +336,7 @@ festgesetzt.
 
 7
 
-Strassen – G
+Strassengesetz
 
 741.1
 
@@ -375,7 +385,7 @@ Verkehrsmittel und anderer fahrplanmässiger Betriebe, sind zu bauen,
 
 8
 
-Strassen – G
+Strassengesetz
 
 741.1
 
@@ -387,6 +397,7 @@ können diesen gleichgestellt werden.
 Reglement bestimmt.
 Art. 25
 Strassenkreuzungen
+1
 Die Kreuzungen umfassen Abzweigungen, höhengleiche und
 höhenungleiche Kreuzungen sowie die Anschlüsse von Strassen.
 2 Die Kosten für den Bau neuer Kreuzungen fallen zu Lasten der neuen
@@ -400,8 +411,6 @@ Kriterien für die Sanierung und Kostenverteilung sowie für den Unterhalt
 fest.
 4 Die Beteiligten können eine andere Kostenverteilung vereinbaren.
 5 Bei Streitfällen entscheidet die Direktion über die Verteilung.
-1
-
 Art. 26
 Brücken
 Beim Bau oder bei der Wiederherstellung von Brücken oder Durchlässen
@@ -422,7 +431,7 @@ Verkehrsumleitung
 vorübergehend für die Aufrechterhaltung des Verkehrs gegen eine
 9
 
-Strassen – G
+Strassengesetz
 
 741.1
 
@@ -466,7 +475,7 @@ Kantonsstrasse erheblich erschweren würden.
 belegte Zone oder der Baugrenzenplan nicht öffentlich aufgelegt wurde.
 10
 
-Strassen – G
+Strassengesetz
 
 741.1
 
@@ -511,9 +520,9 @@ Bestimmungen dieses Gesetzes über die Baugrenzen geregelt.
 
 11
 
-741.1
+Strassengesetz
 
-Strassen – G
+741.1
 
 Art. 36
 Plan des Ausführungsprojekts
@@ -556,7 +565,7 @@ Artikel 140 Abs. 3 sinngemäss anwendbar.
 
 12
 
-Strassen – G
+Strassengesetz
 
 741.1
 
@@ -600,7 +609,7 @@ von Artikel 41bis Absatz 1 Buchstabe a kann im Grundbuch angemerkt
 werden.
 13
 
-Strassen – G
+Strassengesetz
 
 741.1
 
@@ -635,10 +644,12 @@ I. Kantonsstrassen
 vom Staatsrat angeordnet.
 2 Die Ausschreibung und die Bauleitung obliegen dem Tiefbauamt.
 3 Der Staatsrat vergibt die Arbeiten.
-
 Art. 45
+
 II. Gemeindestrassen
+
 1 Die Ausführung der Bau- und Ausbauarbeiten an Gemeindestrassen wird
+
 vom Gemeinderat angeordnet, gegebenenfalls vom Vorstand des
 Zweckverbandes der beteiligten Gemeinden.
 2 Die Bestimmungen des Gesetzes über die Gemeinden betreffend die
@@ -647,9 +658,9 @@ vorbehalten.
 
 14
 
-741.1
+Strassengesetz
 
-Strassen – G
+741.1
 
 F. Bau- und Ausbaukosten der Kantonsstrassen
 Art. 46
@@ -661,8 +672,7 @@ Art. 47 und 48
 ...
 Art. 49
 Kosten zu Lasten des Strassenkontos
-1 Die
-Ausgaben für Projektierung, Grundstückerwerb, Arbeiten,
+Die Ausgaben für Projektierung, Grundstückerwerb, Arbeiten,
 Bauaufsicht und Vermarkung gehen zu Lasten des Strassenkontos.
 2 ...
 3 Die Kosten für Arbeiten, Bauten und Anlagen städtebaulichen Charakters
@@ -670,6 +680,8 @@ fallen jedoch nicht zu Lasten der Strassenrechnung, sondern bleiben zu
 Lasten der Gemeinde oder der beteiligten Dritten.
 4 Die Kosten für den Bau von Trottoirs auf Brücken und in Tunnels gehen
 zu Lasten des Strassenkontos.
+1
+
 Art. 50
 ...
 
@@ -690,9 +702,9 @@ d) ...
 
 15
 
-741.1
+Strassengesetz
 
-Strassen – G
+741.1
 
 e) die Signalisation, welche mit diesen genannten Ausbauten verbunden
 ist, sowie jene von Regionen, Orten, Objekten, Gebäuden oder
@@ -735,9 +747,10 @@ der Gemeinden. Der Staat beteiligt sich daran bis zum Betrag, der für einen
 Ausbau entlang einer Kantonsstrasse hätte bezahlt werden müssen.
 3 Die Merkmale dieser Werke werden im Ausführungsreglement festgelegt.
 4 ...
+
 16
 
-Strassen – G
+Strassengesetz
 
 741.1
 
@@ -763,26 +776,29 @@ und setzt den Anteil fest, den jede Gemeinde zu leisten hat. ...
 Art. 58-65a
 ...
 Art. 65b Haltestellen – Kostentragung
-1
 Die Haltestellen für öffentliche Verkehrsmittel entlang der
 Gemeindestrassen werden von der Gemeinde gebaut.
 2 Die öffentlichen Verkehrsunternehmen und die beteiligten Dritten leisten
 an die Kosten dieser Bauten einen Beitrag aufgrund einer Vereinbarung.
+1
+
 Art. 65c-68
 ...
 Art. 69
 Ausschreibung und Aufsicht
-1 Die Ausschreibung und die Vergabe der Arbeiten werden durch die
+Ausschreibung und die Vergabe der Arbeiten werden durch die
 Spezialgesetzgebung geregelt.
 2 ...
 3 Mit der Aufsicht über die Arbeiten muss eine qualifizierte Person
 beauftragt werden, die vom ausführenden Unternehmen unabhängig ist.
+1 Die
 
 17
 
+Strassengesetz
+
 741.1
 
-Strassen – G
 4 ...
 
 Art. 70
@@ -821,7 +837,7 @@ Genehmigungsverfahren unterstehen.
 
 18
 
-Strassen – G
+Strassengesetz
 
 741.1
 
@@ -833,6 +849,53 @@ zusammen.
 der Ausbau dieser Strecken erfordern, finanziell beteiligen.
 3 Das Ausführungsreglement legt im besondern die Art und Weise der in
 Absatz 1 vorgesehenen Mitarbeit fest.
+2bis. KAPITEL
+Lärmschutz – Beiträge
+Art. 72c Grundsatz
+Der
+Staat
+gewährt
+Beiträge
+für
+Sanierungen
+und
+Schallschutzmassnahmen an bestehenden Gebäuden bis zum Ablauf der
+Sanierungsfristen nach Artikel 17 der Lärmschutz-Verordnung vom 15.
+Dezember 1986 (LSV) bei:
+a) Gemeindestrassen,
+b) Privatstrassen im Gemeingebrauch.
+2 Es werden Arbeiten subventioniert, die in einer Programmvereinbarung
+vorgesehen sind und mit denen die in der Vereinbarung definierten Ziele
+erreicht werden können. Werden Mittel frei, weil Arbeiten aufgeschoben
+oder aufgegeben werden, so können mit diesen Mitteln Arbeiten
+subventioniert werden, die in der Programmvereinbarung zwar nicht
+vorgesehen waren, aber ähnliche Ziele verfolgen.
+3 Die Subventionen werden als nicht rückzahlbare Beiträge gewährt.
+Werden die Arbeiten im Sinne von Artikel 27 LSV nicht oder mangelhaft
+ausgeführt, so richtet sich die Rückforderung nach den Artikeln 37 und 38
+des Subventionsgesetzes vom 17. November 1999.
+4 Die Höhe der Subventionen kann den in der Programmvereinbarung
+festgelegten Betrag nicht übersteigen.
+1
+
+Art. 72d Beitragsbemessung
+1 Die Höhe der Beiträge für Sanierungen richtet sich nach:
+a) der Anzahl Personen, die durch diese Massnahmen geschützt werden,
+und
+b) der Reduktion der Lärmbelastung.
+19
+
+Strassengesetz
+
+741.1
+
+2
+
+Für Schallschutzmassnahmen an bestehenden Gebäuden wird ein
+Pauschalbetrag pro Schallschutzfenster oder andere bauliche, in ihrer
+Wirkung gleichwertige Schallschutzmassnahme gewährt.
+3 Der Staatsrat legt die Beiträge, die Berechnungsweise sowie die
+Zahlungsmodalitäten fest.
 3. KAPITEL
 Unterhalt der Strassen
 A. Allgemeine Bestimmungen
@@ -861,14 +924,23 @@ b) bei Kreuzungen auf unterschiedlicher Höhe geht der Unterhalt des
 Werkes zu Lasten der höher klassierten Strasse; der Unterhalt der
 übrigen Kreuzungsteile belastet die Strassen, deren Bestandteil sie
 bilden.
-19
-
-741.1
-
-Strassen – G
 2 Die Beteiligten können eine andere Kostenverteilung vereinbaren.
 3 Bei Streitfällen entscheidet die Direktion über die Verteilung.
 
+20
+
+Strassengesetz
+
+741.1
+
+Abis. Betrieblicher Unterhalt der Nationalstrassen
+Art. 76a Ausführung der Arbeiten
+Der Staat stellt den betrieblichen Unterhalt der Nationalstrassen sicher.
+Grundlage ist die mit dem Bund abgeschlossene Leistungsvereinbarung.
+Art. 76b Kompetenzen
+Der Staatsrat wird ermächtigt, die notwendigen Verträge zu unterzeichnen.
+Art. 76c Vorschüsse
+Der Staat schiesst die notwendigen Mittel vor.
 B. Ausführung der Unterhaltsarbeiten an Kantonsstrassen
 Art. 77
 Durch den Staat ausgeführte Arbeiten
@@ -882,38 +954,40 @@ sofern dieses Vorgehen rationeller und billiger ist.
 den Winterdienst und andere Unterhaltsarbeiten auszuführen.
 Art. 78
 Durch die Gemeinde ausgeführte Arbeiten
-1 Die Gemeinde unterhält die städtebaulichen Werke und Anlagen, die
+Gemeinde unterhält die städtebaulichen Werke und Anlagen, die
 Radwege sowie die Beleuchtung entlang der Kantonsstrassen, wenn diese
 Beleuchtung den im Zonennutzungsplan bezeichneten Abschnitten dient.
 2 Sie besorgt im Rahmen ihrer Mittel die Räumung des am Strassenrand
 angehäuften Schnees, damit der Zugang zu den anstossenden Häusern
 ermöglicht wird.
+1 Die
+
 Art. 79
 Pflichten der Anstösser
 Die Gemeinden können durch Reglement den Anstössern die Reinigung
 und Räumung der Trottoirs, Fussgängertreppen und -zugänge oder die
 Kosten für diese Arbeiten ganz oder teilweise auferlegen.
+
+21
+
+Strassengesetz
+
+741.1
+
 Art. 80
-
 Vernachlässigung des Unterhalts
-
 1 Ist der Strassenunterhalt durch Verschulden der Gemeinde mangelhaft
-
 und versäumt sie, den Mangel innert der gesetzten Frist zu beheben, so
 können die notwendigen Arbeiten zu ihren Lasten von der Direktion
 angeordnet werden.
 2 In dringenden Fällen kann die Direktion die Arbeiten ausführen.
-
-20
-
-741.1
-
-Strassen – G
-
 C. Unterhaltskosten der Kantonsstrassen
 Art. 81
+
 Grundsatz
+
 1 Die Kosten für die Unterhaltsarbeiten an Kantonsstrassen nach Artikel 77
+
 gehen zu Lasten des Staates.
 2 ...
 3 Jede Gemeinde trägt die Kosten jener Unterhaltsarbeiten, die sie gemäss
@@ -936,28 +1010,30 @@ Grundsatz
 Der Unterhalt von Privatstrassen im Gemeingebrauch wird in Ermangelung
 anderweitiger gesetzlicher oder vertraglicher Bestimmungen durch das
 Privatrecht geregelt.
+
+22
+
+Strassengesetz
+
+741.1
+
 3bis. KAPITEL
 Strassensignalisation
 Art. 83a Ausführung der Signalisation
-1 Die von der zuständigen Behörde beschlossenen Massnahmen zur
+Die von der zuständigen Behörde beschlossenen Massnahmen zur
 Anwendung der Signalisation werden vom Eigentümer der betreffenden
 Strasse ausgeführt.
 2 Bei Kreuzungen werden diese Massnahmen gesamthaft vom Eigentümer
 der höher eingeteilten Strasse ausgeführt.
-21
-
-Strassen – G
-
-741.1
-
 3 Der Staatsrat kann einer Gemeinde oder einem Gemeindeverband, die
-
 über einen technischen Dienst verfügen und ein Gesuch eingereicht haben,
 die Befugnis erteilen, die Signalisation für die durch Vereinbarung
 festgelegten Kantonsstrassenabschnitte auszuführen; er hört vorgängig die
 Direktion an.
 4 ...
 5 ...
+1
+
 Art. 83b Kostentragung
 1 Die Kosten für die Errichtung, die Erneuerung, den Betrieb und den
 Unterhalt der Strassensignalisation fallen zu Lasten des Eigentümers der
@@ -976,25 +1052,25 @@ Im Streitfalle entscheidet die Direktion über die Verteilung.
 5 Auf dem Gebiet einer Gemeinde nach Artikel 83a Abs. 3 wird die
 Signalisation auf einer Kantonsstrasse von der Gemeinde oder vom
 Gemeindeverband finanziert.
+
+23
+
+Strassengesetz
+
+741.1
+
 Art. 83c Touristische Signalisation
 1 Die in den Artikeln 83a und 83b dargelegten Bestimmungen sind für die
 von der eidgenössischen Gesetzgebung über die Signalisation vorgesehene
 touristische Signalisation anwendbar.
 2 Das Ausführungsreglement bestimmt die Kostenverteilung dieser
 Signalisation auf die Beteiligten.
-
-22
-
-Strassen – G
-
-741.1
-
 4. KAPITEL
 Benützung der Strassen
 A. Allgemeine Bestimmungen
 Art. 84
 Gemeingebrauch
-1 Jeder kann im Rahmen der Gesetzesbestimmungen eine öffentliche
+Jeder kann im Rahmen der Gesetzesbestimmungen eine öffentliche
 Strasse benützen.
 2 Im Rahmen des Gemeingebrauches geniesst der fliessende Verkehr
 gegenüber dem ruhenden den Vorrang. Wird die Strasse vorwiegend für
@@ -1002,36 +1078,47 @@ andere Zwecke als diejenigen des Verkehrs benützt, liegt kein
 Gemeingebrauch vor.
 3 Der Gemeingebrauch kann aus polizeilichen Gründen eingeschränkt
 werden.
+1
+
 B. Sonderbestimmungen für die Benützung der öffentlichen Strassen
 Art. 85
 Einschränkung oder Aufhebung des Gemeingebrauches
-1 Der Gemeingebrauch der öffentlichen Strassen kann dauernd oder
+Der Gemeingebrauch der öffentlichen Strassen kann dauernd oder
 zeitweilig eingeschränkt oder aufgehoben werden, wie dies die besondere
 Gesetzgebung über den Strassenverkehr vorsieht.
 2 Niemand kann irgendein Recht geltend machen, um sich der
 Beschränkung oder Aufhebung des Gemeingebrauches zu widersetzen,
 auch nicht, um davon einen Entschädigungsanspruch abzuleiten.
+1
+
 Art. 86
+
 Seitenanschluss, Aufhebung, Einschränkung
+
 1 Der Zugang zu einer öffentlichen Strasse kann im Interesse der Strasse
+
 oder der Strassensicherheit untersagt, begrenzt oder geändert werden, ohne
 dass jemand dagegen Einspruch erheben kann.
+
+24
+
+Strassengesetz
+
+741.1
+
 2 Wenn ein Anstösser den Zugang zur öffentlichen Strasse verliert, sei es,
+
 weil diese selbst aufgehoben, verlegt oder umnivelliert wurde oder weil
 der Zugang aufgehoben wurde, so kann aus der Vorteilseinbusse kein
 Entschädigungsanspruch geltend gemacht werden. Der Strasseneigentümer
 ist jedoch gehalten, in vernünftigem Masse und zu seinen Lasten einen
 genügenden Zugang zu erstellen.
-
-23
-
-Strassen – G
-
-741.1
-
 Art. 87
+
 Bauten und Anlagen im Strassenbereich
+
 1 Im Strassenbereich gemäss Artikel 2 dieses Gesetzes dürfen Dritte kein
+
 Werk, keine Anlage und keine Ablagen errichten, sofern nicht vorgängig
 vom Strasseneigentümer ein Benützungsrecht eingeräumt wird.
 2 Diese Bestimmung bezieht sich insbesondere auf den Bau von Unter- und
@@ -1045,8 +1132,11 @@ ausserhalb der Schultern aufgestellt werden. Die Stromleitungen und
 Leitungsdrähte müssen sich mindestens 6 Meter über der Fahrbahn
 befinden.
 Art. 88
+
 Haltestellen
+
 1 Die Haltestellen öffentlicher und privater Verkehrsbetriebe mit festem
+
 Fahrplan werden, nach Anhören des konzessionierten Unternehmens, bei
 Kantonsstrassen von der Direktion und bei Gemeindestrassen vom
 Gemeinderat bestimmt.
@@ -1062,17 +1152,17 @@ Belag versehen sind, ist untersagt.
 2 Es ist auf anderen Strassen nur zulässig, wenn sie mit genügend Schnee
 oder Eis bedeckt sind, um den Schutz der Fahrbahn zu gewährleisten, und
 nur soweit, als es den Verkehr nicht behindert.
+
+25
+
+Strassengesetz
+
+741.1
+
 Art. 90
 Fahrzeuge ohne Gummibereifung
 Es ist untersagt, mit Bitumenbelägen versehene Strassen mit schweren
 Fahrzeugen ohne Gummibereifung zu befahren.
-
-24
-
-Strassen – G
-
-741.1
-
 Art. 91
 Missbräuchliche Benützung der Strasse
 1 Es ist untersagt, die Strassen zu versperren, zu verunreinigen oder zu
@@ -1085,7 +1175,7 @@ Urhebers des Schadens.
 4 Die Strafmassnahmen dieses Gesetzes bleiben vorbehalten.
 Art. 92
 Ungewöhnliche Abnützung
-1 Haben Transporte eine ungewöhnliche Abnützung oder Beschädigung
+Haben Transporte eine ungewöhnliche Abnützung oder Beschädigung
 der Strasse zur Folge, so kann jener, der diese Transporte angeordnet,
 subsidiär jener, der sie unternommen hat, zur Tragung der Ausbesserungsoder Unterhaltskosten herangezogen werden.
 2 Dieser Kostenbeitrag, der bis zur vollen Höhe des Schadens gehen kann,
@@ -1096,6 +1186,8 @@ vorher zu regeln, bleibt vorbehalten.
 3 Die vorausgehenden Absätze sind ebenfalls anwendbar, wenn diese
 Abnützung durch Fahrzeuge des Bundes oder seiner Betriebe verursacht
 wird.
+1
+
 5. KAPITEL
 Bestimmungen über die an öffentliche Strassen grenzenden
 Grundstücke
@@ -1105,19 +1197,19 @@ Allgemeine Grundsätze
 dürfen keine Bauten, Anlagen, Lager oder Pflanzungen aufweisen, die den
 Verkehr gefährden könnten. Sie dürfen auch nicht Ort von Tätigkeiten
 sein, die eine solche Gefahr darstellen könnten.
-2 Die Benützung dieser Grundstücke darf namentlich weder die Sicht der
-Benützer der Strasse und der Zugänge behindern noch einen übermässigen
-Schatten auf der Strasse bewirken, noch nachteilige Auswirkungen für die
-Nachbarn verschärfen.
 
-25
+26
 
-Strassen – G
+Strassengesetz
 
 741.1
 
-3 Insoweit es die örtlichen Sicherheitsverhältnisse rechtfertigen, kann die
+2 Die Benützung dieser Grundstücke darf namentlich weder die Sicht der
 
+Benützer der Strasse und der Zugänge behindern noch einen übermässigen
+Schatten auf der Strasse bewirken, noch nachteilige Auswirkungen für die
+Nachbarn verschärfen.
+3 Insoweit es die örtlichen Sicherheitsverhältnisse rechtfertigen, kann die
 Direktion auf Gutachten der Gemeinde Bedingungen festlegen oder die in
 den Artikeln 93a bis 114 vorgesehenen Bestimmungen verschärfen. Sie
 kann zudem die Beseitigung einer Gefahrenursache anordnen.
@@ -1126,7 +1218,6 @@ Direktion und für die Gemeindestrassen durch den Gemeinderat, sofern sie
 durch besondere Umstände gerechtfertigt sind, dem öffentlichen Interesse
 nicht entgegenstehen und die Nachbarn nicht benachteiligen. Diese sind
 vorher anzuhören.
-
 A. Mauern, Einfriedungen, Pflanzungen
 Art. 93a 1. Mauern und Einfriedungen
 1 Mauern und Einfriedungen dürfen nur in einem Abstand von mindestens
@@ -1158,24 +1249,27 @@ Art. 94
 öffentlichen Strassen einen Abstand von mindestens 1,65 m vom
 Strassenrand aufweisen. Sie müssen jedes Jahr vor dem 1. November
 geschnitten werden.
-2 Sie dürfen die Höhe der Fahrbahn nicht mehr als 0,90 m überragen.
-3 In den Kurven und in deren Anfahrt sind Bepflanzungen innerhalb der
-Baugrenzen untersagt, wenn sie die Sicht der Benützer behindern.
+27
 
-26
+Strassengesetz
 
 741.1
 
-Strassen – G
+2 Sie dürfen die Höhe der Fahrbahn nicht mehr als 0,90 m überragen.
+3 In den Kurven und in deren Anfahrt sind Bepflanzungen innerhalb der
 
+Baugrenzen untersagt, wenn sie die Sicht der Benützer behindern.
 Art. 95
 3. Bäume
 Entlang einer öffentlichen Strasse darf bis zu 5 Meter vom Strassenrand
 kein Baum gepflanzt werden. Die Äste, welche in die Fahrbahn reichen,
 müssen über der Fahrbahn bis auf 5 Meter Höhe geschnitten werden.
 Art. 96
+
 4. Wald
+
 1 Längs der öffentlichen Strassen, die Wälder durchqueren oder an solchen
+
 entlang führen, muss grundsätzlich eine 6 m breite Zone vom Strassenrand
 an geschlagen werden.
 2 Nötigenfalls muss diese Zone verbreitert werden, um die Sichtweite und
@@ -1202,25 +1296,21 @@ Art. 99
 
 2. Verschiedene Einrichtungen
 
+28
+
+Strassengesetz
+
+741.1
+
 Art. 100 3. Brunnen, Jauchegruben, Miststöcke
 1 Die Brunnen, Zisternen, Klärgruben, Jauchegruben und Jaucheausläufe,
 Miststöcke und andere ähnliche Anlagen müssen mindestens 5 m vom
 Strassenrand entfernt sein. Sie sind so anzulegen, dass sie weder die
 Strasse noch ihre Benützer behelligen.
-
-27
-
-741.1
-
-Strassen – G
-
 2 Die bereits vorhandenen Miststöcke in einer geringeren Entfernung sind
-
 mit einer Schutzmauer zu umgeben, deren Höhe 90 Zentimeter nicht
 übersteigen darf.
-
 Art. 101 4. Verschiedene Ablagen / Laden und Abladen der Fahrzeuge
-1
 Längs
 der
 öffentlichen Strassen müssen Ablagen und
@@ -1230,6 +1320,8 @@ Die Stapelung ist abrutschsicher zu erstellen.
 3 Es ist untersagt, die Fahrbahn zum Laden oder Ausladen der Fahrzeuge
 zu benützen, ausser wenn dies wegen der Ortsbeschaffenheit nicht anders
 möglich ist.
+1
+
 Art. 102
 
 5. Tankstellen
@@ -1246,22 +1338,28 @@ Art. 103 6. Änderung am Gelände
 Die Eigentümer dürfen an dem an Strassen anstossenden Grund keine
 Änderungen vornehmen, welche die Festigkeit der Strasse und die
 Verkehrssicherheit beeinträchtigen.
-Art. 104 a) Natürliche Änderung
+Art. 104
+
+a) Natürliche Änderung
+
 1 Wird durch eine natürliche Veränderung des benachbarten Grundes der
+
 Bestand der Strasse bedroht oder der Verkehr gefährdet, so ist der
 Strasseneigentümer gehalten, die notwendigen Sicherheitsmassnahmen auf
 eigene Kosten zu treffen. Erfordern es die Umstände, so ordnet die
 zuständige Behörde diese Massnahmen an Ort und Stelle an.
-2 Wird dabei fremdes Eigentum in Anspruch genommen, so ist der
-Eigentümer angemessen zu entschädigen. Kann keine Einigung erzielt
-werden, so entscheidet der Enteignungsrichter.
 
-28
+29
 
-Strassen – G
+Strassengesetz
 
 741.1
 
+2
+
+Wird dabei fremdes Eigentum in Anspruch genommen, so ist der
+Eigentümer angemessen zu entschädigen. Kann keine Einigung erzielt
+werden, so entscheidet der Enteignungsrichter.
 Art. 105
 
 b) Änderungen durch Handlung eines Eigentümers oder eines
@@ -1272,7 +1370,7 @@ sind sie gehalten, die notwendigen Arbeiten auszuführen. In dringenden
 Fällen oder bei Untätigkeit des Verantwortlichen handelt der Staat oder die
 Gemeinde von Amtes wegen auf Kosten des Fehlbaren.
 Art. 106 Gräben, Steinbrüche, Aufschüttungen
-1 Es ist untersagt, ohne Bewilligung der Direktion, bzw. des
+Es ist untersagt, ohne Bewilligung der Direktion, bzw. des
 Gemeinderates, in der Nähe öffentlicher Strassen Steinbrüche und
 Kiesgruben zu eröffnen, Gräben auszuheben, Aufschüttungen, Gruben und
 andere ähnliche Arbeiten auszuführen.
@@ -1280,6 +1378,8 @@ andere ähnliche Arbeiten auszuführen.
 mit hinreichenden Abschrankungen zu versehen.
 3 Die im Raumplanungs- und Baugesetz vorgesehene Bewilligungspflicht
 bleibt vorbehalten.
+1
+
 Art. 107 Unterirdischer Aushub
 Unterirdische Aushubarbeiten dürfen innerhalb einer waagrechten
 Entfernung von 50 Meter von der Strassenachse nicht ohne Bewilligung
@@ -1294,15 +1394,15 @@ leiten oder darüber fliessen zu lassen.
 2 Das Dachwasser darf nicht auf die Strasse fliessen. Es muss in
 Dachtraufen gesammelt und so abgeleitet werden, dass die öffentliche
 Strasse nicht beschädigt wird.
-3 Es ist untersagt, Abwasser in die Gräben und Rinnen längs der Strasse
-fliessen zu lassen.
-
-29
+30
 
 741.1
 
-Strassen – G
+Strassengesetz
 
+3 Es ist untersagt, Abwasser in die Gräben und Rinnen längs der Strasse
+
+fliessen zu lassen.
 Art. 110 Zuleitung in die Strassenanlangen
 Die Zuleitung von Wasser aus Privatgrundstücken
 Strassenentwässerungsanlage bedarf einer Bewilligung.
@@ -1334,18 +1434,19 @@ oder zu beschädigen, die dazu bestimmt sind, das Abwasser der Strasse
 oder der auf gleicher Höhe oder höher gelegenen Grundstücke zu sammeln
 und abzuleiten.
 Art. 114 Pflichten des Eigentümers einer öffentlichen Kanalisation
-1 Der Eigentümer einer öffentlichen Kanalisation ist verpflichtet, das
+Der Eigentümer einer öffentlichen Kanalisation ist verpflichtet, das
 Strassenabwasser aufzunehmen, sofern seine Anlage hiezu geeignet ist. Es
 kann ein Benützungsbeitrag erhoben werden.
 2…
 3 Die Anschlüsse an die Sammelleitung werden vom Strasseneigentümer
 erstellt und unterhalten.
+1
 
-30
+31
+
+Strassengesetz
 
 741.1
-
-Strassen – G
 
 D. Baugrenzen
 Art. 115 I. Baugrenzen
@@ -1358,12 +1459,8 @@ verläuft oder zur Fahrbahnachse denselben Abstand aufweist wie die
 gegenüberliegende Baugrenze. Bei der Festlegung ist besonders auf die
 Sicherheit des Verkehrs, die Wohnhygiene sowie auf eine mögliche
 spätere Strassenverbreiterung Rücksicht zu nehmen.
-Art. 116
-
-Baugrenzenabstand
-
+Art. 116 Baugrenzenabstand
 1 Der Baugrenzenabstand wird in Zonen mit offener Bauweise wie folgt
-
 festgelegt:
 14 m für einspurige Fahrbahnen,
 16 m für zweispurige Fahrbahnen von 2,50 m und 2,75 m,
@@ -1379,14 +1476,16 @@ kann desgleichen für zweispurige Fahrbahnen zu 3 Meter auf 20 Meter
 oder 24 Meter angesetzt werden und für zweispurige Fahrbahnen zu 3,50
 m auf 24 Meter oder 30 Meter.
 Art. 117 Ausnahmen
-1 Der Baugrenzenabstand kann erhöht werden, wenn es die örtlichen
+Der Baugrenzenabstand kann erhöht werden, wenn es die örtlichen
 Verhältnisse und die Verkehrssicherheit erfordern, namentlich in
 Kreuzungen und in deren Umgebung, auch um die Überbreiten und
 Vorsortierungen zu berücksichtigen.
 
-31
+1
 
-Strassen – G
+32
+
+Strassengesetz
 
 741.1
 
@@ -1395,9 +1494,12 @@ Strassen – G
 In den Ortschaften und in ihrer unmittelbaren Umgebung kann der
 Abstand aus wichtigen Gründen, und wenn das öffentliche Interesse es
 erlaubt, herabgesetzt werden.
+Art. 118
 
-Art. 118 II. Von Baugrenzen nicht bestimmte Abstände
+II. Von Baugrenzen nicht bestimmte Abstände
+
 1 Ist der Abstand durch keine Baugrenze bestimmt oder erweisen sich die
+
 vor dem Inkrafttreten dieses Gesetzes in einem Plan festgelegten
 Baugrenzen als ungenügend, so wird der längs der öffentlichen Strassen
 einzuhaltende Abstand für Bauten, Anlagen und andere Werke nach
@@ -1420,8 +1522,12 @@ Gemeingebrauch handelt.
 3 Der Gemeinderat ist allein zuständig, wenn es sich um die Abweichung
 von Gemeindevorschriften handelt, die über die Vorschriften des Kantons
 hinausgehen.
-Art. 120 Wiederaufbau
+Art. 120
+
+Wiederaufbau
+
 1 Befindet sich das Grundmauerwerk eines abgebrochenen oder zerstörten
+
 Hauses in der Bauverbotszone und kann die Abweichung für den
 Wiederaufbau auf dem gleichen Grundmauerwerk nicht gewährt werden,
 so hat der Strasseneigentümer die zusätzlichen Baukosten zu übernehmen,
@@ -1430,11 +1536,11 @@ ohne Unterbrechung ausgeführt werden.
 2 Kann keine Einigung über die zu bezahlende Entschädigung erzielt
 werden, so setzt der Enteignungsrichter diese fest.
 
-32
+33
+
+Strassengesetz
 
 741.1
-
-Strassen – G
 
 Art. 121 Auskragungen in der Bauverbotszone
 Für die Auskragungen in der Bauverbotszone finden die Bestimmungen
@@ -1446,7 +1552,7 @@ bestehender Zufahrten zu einer öffentlichen Strasse unterliegen der im
 Raumplanungs- und Baugesetz vorgesehenen Baubewilligung.
 2 Artikel 14 Abs. 3 ist anwendbar.
 Art. 123 Anforderungen
-1 Die Zufahrten sind nach den technischen Anforderungen und den
+Die Zufahrten sind nach den technischen Anforderungen und den
 Weisungen der Aufsichtsbehörde der Strasse und des Verkehrs so zu bauen
 und anzulegen, dass sie durch ihre Lage und ihre Benützung den Verkehr
 auf den öffentlichen Strassen weder gefährden noch behindern. Sie müssen
@@ -1455,24 +1561,36 @@ gut unterbaut und nötigenfalls mit einem Belag versehen sein.
 die ausgebaute Strasse, die Tieferlegung oder Verstärkung der Trottoirs
 oder der Schultern verursacht werden, sind vom Eigentümer der Zufahrt zu
 tragen.
+1
+
 F. Unterhalt und Aufhebung der Anlagen
-Art. 124 Unterhalt
+Art. 124
+
+Unterhalt
+
 1 Die Mauern, Einfriedungen, Bäume, Bauten und andere Anlagen längs
+
 der Strasse müssen in gutem Zustand gehalten werden.
-2 Stellen sie eine Gefahr dar, so hat der Eigentümer oder der
+Stellen sie eine Gefahr dar, so hat der Eigentümer oder der
 verantwortliche Dritte sofort Vorkehren zu treffen, um die Sicherheit der
 Strasse zu gewährleisten.
+
+2
+
 Art. 125
 …
 
 Untätigkeit des Eigentümers
 
 Art. 126 Entschädigung
-1 Anlagen, Bepflanzungen und andere bestehende Objekte können nur
+Anlagen, Bepflanzungen und andere bestehende Objekte können nur
 gegen eine angemessene Entschädigung, in Anwendung von Artikel 93
-33
 
-Strassen – G
+1
+
+34
+
+Strassengesetz
 
 741.1
 
@@ -1483,6 +1601,7 @@ wohlerworbenen Rechts steht.
 Ausführung der Massnahmen
 Art. 126a Ersatzvornahme
 1 Kommt der Eigentümer oder der verantwortliche Dritte nach Mahnung
+
 den Verpflichtungen aus den Artikeln 93 ff. nicht nach, so lässt die
 Behörde, die den Entscheid getroffen hat, die notwendigen Arbeiten
 ausführen und die betreffenden Objekte auf dessen Kosten entfernen.
@@ -1508,17 +1627,21 @@ Oberaufsicht über die öffentlichen Strassen des Kantons aus, insbesondere:
 a) erlässt er das kantonale Ausführungsreglement;
 b) …
 c) …
-34
+35
 
-Strassen – G
+Strassengesetz
 
 741.1
 
 d) übt er die ihm gemäss diesem Gesetze zustehenden Befugnisse aus;
 e) überwacht er die Koordination der Bauarbeiten der Kantons- und
 Gemeindestrassen.
-Art. 128 Direktion
+Art. 128
+
+Direktion
+
 1 Der Direktion 1) obliegt die Aufsicht über die öffentlichen Strassen des
+
 Kantons.
 2 Sie übt ihre Befugnisse durch das Tiefbauamt aus.
 1) Heute: Raumplanungs-, Umwelt- und Baudirektion.
@@ -1547,19 +1670,22 @@ Kenntnis erhalten, anzuzeigen.
 Art. 132 Verkehr und Signalisation
 Der Verkehr und die Strassensignalisation werden durch die einschlägige
 eidgenössische und kantonale Gesetzgebung geregelt.
-35
+36
 
-Strassen – G
+Strassengesetz
 
 741.1
 
 6bis. KAPITEL
 Rechtsmittel
 Art. 132a
-1 Die in Anwendung dieses Gesetzes getroffenen Entscheide sind mit
+Die in Anwendung dieses Gesetzes getroffenen Entscheide sind mit
 Beschwerde gemäss dem Gesetz über die Verwaltungsrechtspflege
 anfechtbar.
 2 ...
+
+1
+
 7. KAPITEL
 Strafbestimmungen
 Art. 133 Widerhandlungen
@@ -1570,8 +1696,12 @@ Franken geahndet.
 2 Anstifter und Gehilfen sind wie der Urheber der Widerhandlung zu
 bestrafen.
 3…
-Art. 134 Verfahren
+Art. 134
+
+Verfahren
+
 1 Die Busse wird vom Oberamtmann nach dem Verfahren des Strafbefehls
+
 auferlegt.
 2…
 3…
@@ -1583,24 +1713,43 @@ Art. 135 Bussenverwendung
 Der Erlös aus Bussen kommt der Staatskasse zu, bzw. der Gemeindekasse,
 wenn sich die Widerhandlung auf eine Gemeindestrasse bezieht.
 
-36
+37
+
+Strassengesetz
 
 741.1
-
-Strassen – G
 
 8. KAPITEL
 Schlussbestimmungen
 Art. 136
-…
 
-Änderung – EG-ZGB
-
+Bahnübergänge
+a) Grundsätze
+1 Der Staat kann von 2008 bis 2014 finanzielle Beiträge an die Kosten für
+die Aufhebung oder Sicherung von gefährlichen Bahnübergängen leisten.
+2 Als gefährlich gelten Bahnübergänge, bei denen die Sichtzeit bis zum
+Eintreffen des Zuges weniger als 12 Sekunden beträgt.
 Art. 137
-…
 
-Ergänzung zum Baugesetz
+b) Subventionen
 
+1 Anrecht auf Subventionen haben Eigentümer von öffentlichen Strassen,
+
+Eigentümer
+von
+Privatstrassen
+im
+Gemeingebrauch
+sowie
+Bahnunternehmungen.
+2 Die Subventionen werden als nicht rückzahlbare Beiträge gewährt (Art.
+15 des Subventionsgesetzes vom 17. November 1999).
+3 Die Subventionen betragen 65 % der effektiven Kosten gemäss
+Schlussabrechnung für die Sanierungsarbeiten. Es können jedoch Kosten
+von höchstens 120 000 Franken geltend gemacht werden.
+4
+Der Staatsrat legt fest, welche Kosten berücksichtigt werden und welchen
+formellen Anforderungen die Schlussabrechnung zu genügen hat.
 Art. 138 Aufhebung
 Mit Inkrafttreten dieses Gesetzes werden alle entgegenstehenden
 Gesetzesbestimmungen aufgehoben, insbesondere das Gesetz über das
@@ -1610,4 +1759,4 @@ Der Staatsrat ist mit der Ausführung dieses Gesetzes beauftragt; er setzt
 sein Inkrafttreten fest. 1)
 1) Datum des Inkrafttretens: 15. April 1968 (StRB 2.4.1968).
 
-37
+38
