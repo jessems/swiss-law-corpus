@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "731.0.21"
 title: "Verordnung betreffend die Richtlinien für die Gewährung von Beiträgen an die Kosten der Feuerschutz- und Feuerbekämpfungsmassnahmen"
 lang: "de"
-version: "2007-03-01"
-source: "https://www.lexfind.ch/tolv/21310/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/21312/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4863"
 format: "pdf"
 ---
@@ -37,8 +37,11 @@ werden die durch Bereitstellung des erforderlichen Kapitals verursachten
 Kosten, die Sitzungsgelder, die Vergütungen an die Gemeindebehörden,
 die Verwaltungs- und Einweihungskosten, usw.
 Art. 2
+
 Beitragsgesuch
+
 1 Sämtliche Beitragsgesuche sind vor Inangriffnahme der Arbeiten und vor
+
 Anschaffung von Geräten, Material und Ausrüstungen der Kantonalen
 Gebäudeversicherung (die Gebäudeversicherung) schriftlich einzureichen.
 2 Die Nichtbeachtung dieser Bestimmung zieht die Beitragsverweigerung
@@ -62,8 +65,11 @@ könnte.
 4 Die Beiträge werden nur an die durch den Feuerschutz verursachten
 Mehrkosten gewährt.
 Art. 4
+
 Auszahlung der Beiträge
+
 1 Die Auszahlung der Beiträge erfolgt erst nach Ausführung der Arbeiten
+
 oder nach Anschaffung von Geräten, Material und Ausrüstungen auf
 Grund der vorgelegten Rechnungen und Belege und nach Anerkennung
 durch die zuständigen Organe.
@@ -81,8 +87,12 @@ von derselben genehmigt wurde.
 5 Der Beitrag wird verweigert, wenn die anlässlich der Beitragsgewährung
 angebrachten Bedingungen nicht eingehalten werden.
 Art. 5
+
 Anerkennung durch die Gebäudeversicherung
-1 Für die Begutachtung der Arbeiten und die Prüfung der FeuerschutzInstallationen, der Geräte und des Materials ist die Gebäudeversicherung
+
+1 Für die Begutachtung der Arbeiten und die Prüfung der Feuerschutz-
+
+Installationen, der Geräte und des Materials ist die Gebäudeversicherung
 zuständig.
 2 Sie kann auch Experten beiziehen, die nicht der Gebäudeversicherung
 angehören.
@@ -198,14 +208,13 @@ Feuerschutz- und Feuerbekämpfungsmassnahmen, Beiträge – V
 Schieber-System ist so anzuordnen, dass bei Leitungsbruch oder
 Reparatur-Arbeiten in einem Abschnitt die andern Netzteile durch das
 Kreissystem gespiesen werden können.
-
 Art. 14
 Niederdruck
 Beträgt der Druck bei den Hydranten weniger als 3 Atmosphären wie in
 Artikel 13 Abs. 5 vorgeschrieben, wird das Netz als NiederdruckInstallation bezeichnet.
+
 Art. 15
 Anzahl und Standort der Hydranten
-1
 Anzahl und Standort der Hydranten werden von der
 Gebäudeversicherung bestimmt, unter Berücksichtigung der Brandrisiken
 und der Bedeutung der Gebäude, die sich in der Schutzzone befinden.
@@ -213,21 +222,27 @@ und der Bedeutung der Gebäude, die sich in der Schutzzone befinden.
 einzuhalten.
 3 Kein Eigentümer kann sich der Versetzung eines Hydranten auf seinem
 Grund und Boden widersetzen.
+1
+
 Art. 16
 Hydrant-Modell
-1 Es sind nur Überflur-Hydranten, Modell Klus, mit 100 mm
+Es sind nur Überflur-Hydranten, Modell Klus, mit 100 mm
 Eingangsanschluss am Fuss und mit 2 Druckstutzen von 55 mm mit
 Storzanschlüssen, zulässig.
 2 In Spezialfällen kann die Gebäudeversicherung das Versetzen von
 Unterflur-Hydranten gestatten.
+1
+
 Art. 17
 Prüfung der Projekte
-1 Die Gebäudeversicherung lässt die Projekte durch ihren technischen
+Die Gebäudeversicherung lässt die Projekte durch ihren technischen
 Dienst prüfen. Sie kann sie auch durch aussenstehende Spezialisten,
 welche der Gebäudeversicherung nicht angehören, prüfen lassen.
 2 Die Gebäudeversicherung hat das Recht, nötig erscheinende Änderungen
 und Ergänzungen zu verlangen und unvollständige Projekte
 zurückzuweisen.
+1
+
 Art. 18
 Arbeits-Ausschreibung und Übergabe
 Arbeiten, welche auf über 100 000 Franken geschätzt werden, haben
@@ -252,16 +267,21 @@ Die Arbeitsvergebung kann nur im Einvernehmen mit der
 Gebäudeversicherung erfolgen.
 Art. 19
 Ausführung der Arbeiten
-1 Die Arbeiten sind in der Regel durch Unternehmer auszuführen, die
+Die Arbeiten sind in der Regel durch Unternehmer auszuführen, die
 gemäss dem Raumplanungs- und Baugesetz qualifiziert sind.
 2 Das Programm der Arbeitsausführungen ist gleichzeitig mit den
 Vorschlägen für die Arbeitsübergaben zu unterbreiten.
 3 Die Arbeiten sind innerhalb eines Jahres, gerechnet seit dem Tag der
 Beitragsgewährung, in Angriff zu nehmen, ansonst die Beitragszusage
 hinfällig wird.
+1
+
 Art. 20
+
 Gruppenwasserversorgungen
+
 1 Die Projekte von Gruppenwasserversorgungen haben den Vorrang auf
+
 alle anderen Projekte. Sie sind so zu gestalten, dass sie auch dem künftigen
 Bedarf aller zusammengeschlossenen Gemeinden genügen. Zudem sind die
 Installationen so zu berechnen, dass der spätere Anschluss von anderen
@@ -273,7 +293,7 @@ vorenthalten werden, wenn sie sich später für die Ausführung einer
 eigenen Anlage entschliesst.
 Art. 21
 Pflicht der Wasserlieferung
-1 Besitzt eine Gemeinde oder eine Gruppe von Gemeinden eine
+Besitzt eine Gemeinde oder eine Gruppe von Gemeinden eine
 überbemessene Installation (Wasser im Überfluss, grosser Inhalt der
 Behälter, grosser Rohrdurchmesser usw.) im Hinblick auf den späteren
 Anschluss anderer Gemeinden, besteht die Pflicht, das überflüssige Wasser
@@ -282,6 +302,7 @@ herrscht.
 2 Sie haben auch den direkten Anschluss von Installationen einer
 Nachbargemeinde an ihren Behälter und an ihr Wassernetz unter
 angemessenen Bedingungen zu gestatten.
+1
 
 6
 
@@ -325,11 +346,9 @@ Beschaffenheit und den Durchmesser der Schläuche.
 C. Gedeckte Behälter für die direkte Wasserentnahme (Feuerweiher)
 Art. 27
 Einzureichende Unterlagen
-Dem Beitragsgesuch sind ein Situationsplan im Massstab des
+1 Dem Beitragsgesuch sind ein Situationsplan im Massstab des
 Katasterplanes, die durch einen Tiefbau-Ingenieur ausgefertigten Baupläne
 und ein detaillierter Kostenvoranschlag beizulegen.
-
-1
 
 7
 
@@ -341,7 +360,6 @@ Feuerschutz- und Feuerbekämpfungsmassnahmen, Beiträge – V
 
 Die Vergleichsaufstellung der Eingaben ist vor Inangriffnahme der
 Arbeiten zu unterbreiten.
-
 Art. 28
 
 Bauausführung
@@ -362,8 +380,11 @@ Brunnenüberläufe, Entwässerungsabflüsse usw.
 2
 
 Art. 29
+
 Inhalt der Behälter
+
 1 Die Behälter für die direkte Wasserentnahme müssen einen Inhalt von
+
 mindestens 200 m3 aufweisen.
 2 In Einzelfällen kann die Gebäudeversicherung einen kleineren Inhalt
 bewilligen, wenn sich in der Nähe ein Wasserbezugsort befindet.
@@ -374,12 +395,14 @@ Gebäudeversicherung verlangen, dass die Behälter unter sich mit einer
 Leitung von mindestens 100 mm Durchmesser verbunden werden.
 Art. 30
 Verbesserung bestehender Behälter
-1 Die Verbesserungsarbeiten an einem bestehenden Behälter können
+Die Verbesserungsarbeiten an einem bestehenden Behälter können
 beitragsberechtigt sein, wenn es sich um die Erhöhung des Inhaltes, die
 Anbringung einer armierten Betondecke oder die Abänderung der
 Wasserzufuhr handelt.
 2 Unterhalts-, Reparatur- und Ausbesserungs-Arbeiten sind nicht
 beitragsberechtigt.
+1
+
 Art. 31
 Ausführung der Arbeiten
 Die Arbeiten sind in der Regel durch Bauunternehmer auszuführen, die
@@ -426,8 +449,8 @@ der geltenden Verordnung über die Feuerpolizei zu genügen.
 
 Art. 37
 Beitragsgesuch
-Für alle Geräte- und Materialanschaffungen im Betrag von mehr als 3000
-Franken ist für die Gewährung von Beiträgen vorgängig ein
+Für alle Geräte- und Materialanschaffungen im Betrag von mehr als
+5000 Franken ist für die Gewährung von Beiträgen vorgängig ein
 Beitragsgesuch einzureichen. Dem Gesuch ist der Kostenvoranschlag und
 gegebenenfalls ein Prospekt beizulegen.
 
@@ -451,10 +474,15 @@ nicht beitragsberechtigt.
 2 Das Gleiche gilt für Unterhalts- und Reparaturkosten sowie für die
 Beschaffung von Ersatzteilen.
 Art. 40
+
 Schlauchmaterial
+
 1 Der Durchmesser der Schläuche hat in der Regel 55 mm zu betragen, mit
+
 55 mm Storz-Anschlüssen.
+
 2 Die Gebäudeversicherung kann von Fall zu Fall die Anschaffung von
+
 40 mm Schläuchen mit 55 mm Storz-Anschlüssen bewilligen sowie 75 mm
 Schläuche mit 75 mm Storz-Anschlüssen.
 3 Die Schläuche müssen den Vorschriften des Normen-Blattes des SFV
@@ -555,13 +583,14 @@ Sinne, dass für den Kauf des Apparates dennoch ein Beitrag bezahlt
 wird. Der Entscheid wird von der Gebäudeversicherung gefällt.
 Art. 44
 Persönliche Ausrüstung
-1 Dem Beitragsgesuch mit Kostenvoranschlag ist ein Stoffmuster
+Dem Beitragsgesuch mit Kostenvoranschlag ist ein Stoffmuster
 beizulegen. Nur die Stoffarbe grau/schwarz ist zulässig.
 2 Die persönliche Ausrüstung umfasst mindestens: Helm, Weste, Hose und
 Gurt.
 3 Wasserdichte Westen, Offiziers- und Kader-Mützen sowie die
 Ausrüstung von Spezial-Mannschaften (Elektriker, Polizei usw.) sind
 beitragsberechtigt.
+1
 
 12
 
@@ -595,10 +624,12 @@ wenn im Rahmen der Organisation eines gemeinsamen Feuerwehrdienstes
 eine der Gemeinden schon über ein gutes Gerät verfügt.
 Art. 48
 Periodische Kontrollen
-1 Die periodischen Kontrollen der Motorspritzen sind obligatorisch. Zu
+Die periodischen Kontrollen der Motorspritzen sind obligatorisch. Zu
 diesem Zweck ist bei der Anschaffung mit dem Fabrikanten ein KontrollVertrag für Motorspritzen und für Tanklöschfahrzeuge abzuschliessen.
 2 Reparatur-Arbeiten, Ersatzteile, Ölwechsel und Öl-Anschaffungen sind
 nicht beitragsberechtigt.
+1
+
 Art. 49
 Motorspritzen, Schweizerfabrikation oder gemischt
 Eine Motorspritze wird als Schweizerfabrikat oder als gemischtes Fabrikat
@@ -628,11 +659,13 @@ Subventionierung der Geräte und Motorfahrzeuge für die FeuerwehrStützpunkte f
 G. Material-Magazine
 Art. 52
 Einzureichende Unterlagen
-1 Dem Beitragsgesuch sind ein Situationsplan im Massstab des
+Dem Beitragsgesuch sind ein Situationsplan im Massstab des
 Katasterplanes, die Baupläne und ein detaillierter Kostenvoranschlag
 beizulegen.
 2 Die Vergleichsaufstellung der Eingaben ist vor Inangriffnahme der
 Arbeiten einzureichen.
+1
+
 Art. 53
 Bauweise
 Magazine für Motorspritzen, Tanklöschfahrzeuge und andere
@@ -643,8 +676,11 @@ vorgängig von der Gebäudeversicherung zu genehmigen.
 1
 
 Art. 54
+
 Prüfung des Projektes
+
 1 Die Projekte werden von der Gebäudeversicherung geprüft, welche die
+
 Inneneinrichtung und die Aussenausführung sowie alle nötig
 erscheinenden Änderungen verlangen kann. Die Gebäudeversicherung
 kann zu gross bemessene und unzulängliche Projekte zurückweisen.
@@ -759,11 +795,11 @@ Die Gebäudeversicherung kann ebenfalls die Organisation einer
 Betriebsfeuerwehr, die Beschaffung des nötigen Materials für die
 Bekämpfung von Brandausbrüchen und die Installation von
 Innenhydranten verlangen.
-
 J. Installation von Blitzableitern
 Art. 69
 Anrecht auf Beitrag
 Alle Blitzschutzanlagen sind beitragsberechtigt.
+
 Art. 70
 Einzureichende Unterlagen
 Das Beitragsgesuch ist auf einem Spezial-Formular einzureichen, welches
@@ -772,13 +808,15 @@ detaillierter Kostenvoranschlag und eine Skizze der Installation
 beizufügen. Es können andere Unterlagen verlangt werden.
 Art. 71
 Erstellung der Anlage
-1 Die Installation ist gemäss den Richtlinien des Schweizerischen
+Die Installation ist gemäss den Richtlinien des Schweizerischen
 Elektrotechnischen Vereins (SEV) zu erstellen.
 2 Die Gebäudeversicherung kann ihr nötig erscheinende Ergänzungen und
 Abänderungen verlangen. Ungenügende Projekte können zurückgewiesen
 werden.
 3 Die Arbeit kann nur durch einen von der Gebäudeversicherung
 konzessionierten Installateur ausgeführt werden.
+1
+
 Art. 72
 Nicht beitragsberechtigte Arbeiten
 Für Unterhalts- und Reparaturarbeiten an Blitzschutzanlagen wird kein
@@ -814,16 +852,22 @@ der Verordnung über die Feuerpolizei nicht dazu verpflichtet ist.
 Brandmauer, Scheidemauer oder nicht, dass sie alsdann den
 Vorschriften entspricht.
 Art. 74
+
 Nicht beitragsberechtigte Kosten
+
 1 Die Erstellung einer Brandmauer in einem Neubau, in einem Gebäude,
+
 das wiederaufgebaut wird, oder in einem Gebäude, das in beiden
 Gebäudeteilen umgebaut wird, ist nicht beitragsberechtigt.
 2 Die Erstellung einer Betondecke über der Wohnung, an Stelle der
 Führung der Brandmauer bis zum Dachgiebel, ist ebenfalls nicht
 beitragsberechtigt.
 Art. 75
+
 Einzureichende Unterlagen
+
 1 Dem Beitragsgesuch sind die Baupläne der Mauer im Massstab 1: 50, mit
+
 allen Massen und Angaben (Grundriss und Schnitt der Mauer), und ein
 detaillierter Kostenvoranschlag, ausgefertigt durch den Unternehmer, der
 die Arbeiten ausführen wird, beizulegen. Der Unternehmer muss in der
@@ -832,8 +876,10 @@ Regel gemäss dem Raumplanungs- und Baugesetz qualifiziert sein.
 des Gesuches eine Ortsbesichtigung vor.
 Art. 76
 Erstellung der Mauer
-1 Die Brandmauern sind gemäss den Vorschriften der geltenden
+Die Brandmauern sind gemäss den Vorschriften der geltenden
 Verordnung über die Feuerpolizei zu erstellen.
+
+1
 
 18
 
@@ -847,7 +893,7 @@ geführt wird.
 
 Art. 77
 Beitragsauszahlung
-1 Die Auszahlung des Beitrages erfolgt erst nach Anerkennung der
+Die Auszahlung des Beitrages erfolgt erst nach Anerkennung der
 Arbeiten und nach Einreichung der Rechnungen und Abrechnungen. Die
 Ausmasse und Einheitspreise sind genau aufzuführen.
 2 Der Beitrag wird verweigert, wenn die Arbeiten nicht den Bedingungen
@@ -866,14 +912,22 @@ wird
 von
 der
 Gebäudeversicherung kein Beitrag gewährt.
+1
+
 Verschiedene Bestimmungen
 Art. 78
+
 Betrügerische Machenschaften
+
 1 Wissentlich falsche oder irreführende Angaben ziehen den Verlust des
+
 Beitragsanspruches nach sich.
-2 Wurde der Beitrag bereits ausbezahlt, so ist der Begünstigte zur
+Wurde der Beitrag bereits ausbezahlt, so ist der Begünstigte zur
 Rückzahlung desselben verpflichtet, unbeschadet der strafrechtlichen
 Verfolgung.
+
+2
+
 Art. 79
 Unterhalt der Installationen
 Subventionierte Installationen, Geräte und Material sind stets in gutem
@@ -885,10 +939,12 @@ Der Beitragsempfänger ist zur Rückzahlung verpflichtet, wenn er seinen
 Verpflichtungen nicht nachkommt.
 Art. 81
 Aufhebung oder Verkauf von Installationen
-1
 Es ist untersagt, ohne Bewilligung der Gebäudeversicherung
 Installationen und Material aufzuheben oder zu verkaufen, wenn hierfür
 ein Beitrag gewährt wurde.
+
+1
+
 19
 
 Feuerschutz- und Feuerbekämpfungsmassnahmen, Beiträge – V
