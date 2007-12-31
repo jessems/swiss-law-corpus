@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "413.201"
 title: "Verordnung des Erziehungsrates über Aufnahme, Promotionen und Zeugnisse der Schülerinnen und Schüler der Maturitätsschule sowie über die Maturitätsprüfungen an der Kantonsschule Schaffhausen"
 lang: "de"
-version: "2007-03-08"
-source: "https://www.lexfind.ch/tolv/73174/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/73175/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14473"
 format: "pdf"
 ---
@@ -64,9 +64,12 @@ Austritt
 Nach Erfüllung der obligatorischen Schulzeit ist ein Austritt aus der Schule jederzeit möglich. Er erfolgt gestützt auf die schriftliche Mitteilung
 eines Inhabers der elterlichen Gewalt, bzw. der mündigen Schülerin oder des mündigen Schülers. Besondere Austrittszeugnisse werden nicht
 ausgestellt.
-§ 6a 12)
-Förder-programm Sport und Kultur
+§
 
+6a
+
+12)
+Förder-programm Sport und Kultur
 1 Über die Aufnahme in das Förderprogramm Sport und Kultur entscheidet die Rektoratskommission auf Antrag der Schulkoordinatorin bzw.
 
 des Schulkoordinators Sport und Kultur.
@@ -107,7 +110,10 @@ Deutsch,
 
 Latein und Französisch,
 
+-
+
 Mathematik.
+
 2 Es wird schriftlich geprüft.
 
 § 9
@@ -126,11 +132,13 @@ beigezogen.
 § 11
 Aufnahme
 1 Provisorische Aufnahme erfolgt, wenn die Notensumme der Prüfungsfächer mindestens 12 beträgt.
-2 Bei Prüfungsversagen erfolgt die provisorische Aufnahme durch Beschluss der Prüfungskonferenz auf Antrag des Klassenlehrers oder der
+2 Bei Nichterreichen dieser Notensumme erfolgt die provisorische Aufnahme durch Beschluss der Prüfungskonferenz auf Antrag des
 
-Klassenlehrerin. Das Antragsrecht besteht nur, wenn die Schülerin oder der Schüler auf dem Anmeldeblatt empfohlen oder mit zureichender
-Begründung als noch nicht beurteilbar qualifiziert worden ist. Auf dem Anmeldeblatt empfohlen werden sollen nur Kinder, welche der
-Klassenlehrer oder die Klassenlehrerin aufgrund ihrer bisherigen Leistungen für die Maturitätsschule geeignet halten. 10)
+Klassenlehrers oder der Klassenlehrerin. Das Antragsrecht besteht nur, wenn die Schülerin oder der Schüler auf dem Anmeldeblatt empfohlen
+oder mit zureichender Begründung als noch nicht beurteilbar qualifiziert worden ist. Auf dem Anmeldeblatt empfohlen werden sollen nur
+Schülerinnen und Schüler, welche der Klassenlehrer oder die Klassenlehrerin aufgrund ihrer bisherigen Leistungen für die Maturitätsschule
+geeignet hält. Stellt der Klassenlehrer oder die Klassenlehrerin keinen Antrag auf provisorische Aufnahme, obwohl die Schülerin oder der
+Schüler auf dem Anmeldeblatt empfohlen worden ist, so hat er oder sie dies an der Prüfungskonferenz zu begründen. 13)
 3 Die Aspekte der Mündlichkeit können im Fach Französisch im Antrag des Klassenlehrers oder der Klassenlehrerin erwähnt werden und sind
 angemessen zu berücksichtigen. 11)
 
@@ -142,12 +150,12 @@ Probezeit
 Schülerin oder ein Schüler in den Ausbildungsprofilen M und N in den Aufnahmeprüfungsfächern Deutsch, Französisch und Mathematik oder
 im Ausbildungsprofil S in den Aufnahmeprüfungsfächern Deutsch, Latein und Mathematik nicht mindestens die Notensumme von 12 Punkten,
 so gilt die Probezeit als nicht bestanden und die Maturitätsschule muss verlassen werden. Bei einer günstigen Prognose kann die
+
 Promotionskonferenz auf Antrag einer Fachlehrerin oder eines Fachlehrers jedoch den weiteren Verbleib in der Probezeit beschliessen. 10)
 3 Auf Ende des ersten Semesters entscheidet die Promotionskonferenz über die definitive Aufnahme oder Abweisung nach den ordentlichen
 
 Promotionsbedingungen (§ 23 und § 24).
 4 In Berücksichtigung ausserordentlicher Umstände kann die Promotionskonferenz der Rektoratskommission empfehlen, die Probezeit für
-
 einzelne Schülerinnen und Schüler zu verlängern. Die Rektoratskommission entscheidet und bestimmt die Dauer der Verlängerung. 10)
 
 C. Aufnahme in die zweite Klasse
@@ -214,7 +222,6 @@ Wechsel des
 Ausbildungsprofils
 oder des
 Schwerpunktfaches
-
 1 Schülerinnen und Schüler, welche auf gleicher Stufe in ein anderes Ausbildungsprofil übertreten wollen, müssen in denjenigen
 
 Promotionsfächern, welche im zukünftigen Profil für sie neu sind oder wesentlich andere Anforderungen stellen, eine Prüfung ablegen. Dieselbe
@@ -284,7 +291,6 @@ Zwischenbericht beurteilt.
 
 beurteilt.
 § 27
-
 Repetition
 
 Repetentinnen und Repetenten werden nur provisorisch in eine entsprechend tiefere Klasse aufgenommen.
@@ -342,12 +348,12 @@ Schaffhausen absolviert haben und deren Maturaarbeit angenommen worden ist.
 § 34
 Maturitätsprüfungskommission
 1 Die Maturitätsprüfung steht unter Aufsicht der Maturitätsprüfungskommission.
+
 2 Dieser Kommission gehören an: Ein Mitglied des Erziehungsrates als Präsident bzw. Präsidentin, zwei Mitglieder der Aufsichtskommission,
 
 der Rektor bzw. die Rektorin und ein weiteres Mitglied der Rektoratskommission.
 § 35
 Maturitätsfächer
-
 1 Sieben Grundlagenfächer, ein Schwerpunktfach und ein Ergänzungsfach bilden die Maturitätsfächer.
 2 Grundlagenfächer sind: Deutsch, Französisch, Latein, Englisch, Mathematik, Naturwissenschaften (bestehend aus Physik, Biologie und
 
@@ -409,12 +415,12 @@ Wer unerlaubte Hilfsmittel verwendet oder sich anderweitig unerlaubte Vorteile v
 Wiederholung der Prüfung
 
 Zur Erlangung des Maturitätsausweises sind zwei Versuche zulässig. Das letzte Jahr vor der Prüfung muss wiederholt werden. Die Maturaarbeit
+
 muss ebenfalls wiederholt werden.
 § 44
 Maturitätsausweis
 
 Der Maturitätsausweis enthält:
-
 a) die Aufschrift "Schweizerische Eidgenossenschaft" sowie den Untertitel "Kanton Schaffhausen"; darunter der Vermerk: "Maturitätsausweis,
 ausgestellt nach dem Erlass des Bundesrates und der EDK über die Anerkennung von gymnasialen Maturitätsausweisen vom 16. Januar/17.
 Februar 1995";
@@ -468,13 +474,13 @@ Amtsblatt 1996, S. 185
 2) SHR 413.001.
 3) SHR 172.200.
 4) Amtsblatt 1996, S. 1855.
+
 5) Fassung gemäss ERB vom 24. Oktober 2001, in Kraft getreten am 1. Januar
 2002 (Amtsblatt 2001, S. 1635).
 6) Eingefügt durch ERB vom 24. Oktober 2001, in Kraft getreten am 1. Januar
 2002 (Amtsblatt 2001, S. 1635).
 7) Aufgehoben durch ERB vom 24. Oktober 2001, in Kraft getreten am 1. Januar
 2002 (Amtsblatt 2001, S. 1635).
-
 8) Fassung gemäss ERB vom 21. November 2001, in Kraft getreten am 1. Januar
 2002 (Amtsblatt 2001, S. 1789).
 9) Fassung gemäss ERB vom 17. Dezember 2003, in Kraft getreten am 1. Januar
@@ -485,3 +491,5 @@ Amtsblatt 1996, S. 185
 (Amtsblatt 2005, S. 678).
 12) Eingefügt durch ERB vom 7. März 2007, in Kraft getreten am 8. März 2007
 (Amtsblatt 2007, S. 399).
+13) Fassung gemäss ERB vom 12. Dezember 2007, in Kraft getreten am 1. Januar
+2008 (Amtsblatt 2008, S. 29).
