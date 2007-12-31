@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "721.1"
 title: "Bauverordnung"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/108191/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/108213/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20417"
 format: "pdf"
 ---
@@ -340,7 +340,8 @@ l'élargissement de pistes de ski, le maintien à ciel ouvert de carrières et d
 uniquement si elles n'altèrent pas durablement la nature et le paysage.
 2 Avant de rendre sa décision, l'autorité chargée de l'octroi du permis de construire requiert le corapport
 
-des services cantonaux et des régions d’aménagement [Teneur du 25. 5. 2005] intéressés.
+des services cantonaux et des régions d’aménagement ou des conférences régionales [Teneur du 24. 10.
+2007] intéressés.
 Art. 16
 6. Projets de construction sur les lacs et rivières et sur leurs rives [Teneur du 25. 10. 2000]
 1 Les projets de construction dont l'implantation est imposée par leur destination et qui sont d'intérêt
@@ -356,6 +357,7 @@ zones au sens de l'article 18 de la loi sur l'aménagement du territoire [RS 700
 désignent dans le plan de zones ou dans les plans de quartier; l'Office des affaires communales et de
 l'organisation du territoire les désigne lorsqu'il s'agit d'eaux échappant à la souveraineté communale; les
 services cantonaux intéressés doivent être consultés.
+
 3 Le Conseil-exécutif tient la liste des rivières qui tombent sous le coup de l'article 11 de la loi sur les
 
 constructions [RSB 721.0].
@@ -431,7 +433,6 @@ de quartier édicté à leur effet.
 2 Les dispositions du présent chapitre doivent être prises en considération dans les plans de quartier si
 
 possible, mais en tout cas lors de la procédure d'octroi du permis de construire.
-
 3 L'application à titre supplétif des autres prescriptions du droit des constructions et de l'aménagement est
 
 réservée.
@@ -512,7 +513,6 @@ Art. 23
 1 Sont réputés maisons en terrasses les bâtiments contigus construits en gradins sur les pentes et
 
 comportant, vus depuis le bas de la pente, plus de deux bâtiments en gradins.
-
 2 Le règlement de quartier doit au moins réglementer
 
 a
@@ -563,8 +563,9 @@ Art. 25
 6.2.1 Sauvegarde des principes applicables au milieu bâti
 1 Les centres d'achat doivent être conformes aux principes applicables au milieu bâti qui sont fixés dans
 
-les plans directeurs et les plans d'affectation de la commune-siège et de la région d’aménagement [Teneur
-du 25. 5. 2005] ainsi que des communes et régions d’aménagement [Teneur du 25. 5. 2005] voisines.
+les plans directeurs et les plans d'affectation de la commune-siège et de la région d’aménagement ou de
+la conférence régionale [Teneur du 24. 10. 2007] ainsi que des communes et régions d’aménagement ou
+conférences régionales [Teneur du 24. 10. 2007] voisines.
 2 L'ouverture ou l'agrandissement d'un centre d'achat ne sont notamment pas admis, si, selon toute
 
 probabilité
@@ -596,6 +597,7 @@ intervalles brefs, est située à une distance n'excédant pas 300 m (longueur d
 peuvent y accéder sans danger, ou lorsque un service régulier de desserte est assuré en permanence
 entre le centre d'achat et la halte la plus proche.
 Art. 27
+
 6.2.3 Trafic des véhicules à moteur privés
 1 Le trafic des véhicules à moteur provoqué par le centre d'achat ne doit pas surcharger le réseau des
 
@@ -672,12 +674,11 @@ Art. 29a [Introduit le 20. 9. 2000]
 1 L'enneigement technique d'une surface de plus de 5000 m2 ainsi que les modifications du terrain et les
 
 installations annexes nécessaires à l'enneigement requièrent une base dans un plan d'affectation.
-2 Les régions d’aménagement [Teneur du 25. 5. 2005] indiquent dans des programmes, des plans
+2 Les régions d’aménagement ou les conférences régionales [Teneur du 24. 10. 2007] indiquent dans des
 
-sectoriels ou des plans directeurs de quelle manière les principes de l'aménagement ainsi que les
-exigences de la législation sur la protection de l'environnement et d'autres actes législatifs applicables sont
-respectés lors de l'enneigement de domaines skiables d'un seul tenant.
-
+programmes, des plans sectoriels ou des plans directeurs de quelle manière les principes de
+l'aménagement ainsi que les exigences de la législation sur la protection de l'environnement et d'autres
+actes législatifs applicables sont respectés lors de l'enneigement de domaines skiables d'un seul tenant.
 Art. 29b [Introduit le 20. 9. 2000]
 2. Paysage
 1 Les terrains modifiés pour la construction d'une installation doivent être rendus à l'agriculture
@@ -749,7 +750,6 @@ façon durable ou à long terme.
 
 devaient se concentrer sur le tronçon qui traverse des zones d'habitation ou qui passe à proximité
 d'hôpitaux, de foyers ou d'écoles et que les atteintes en résultant ne puissent être évitées d'une autre
-
 manière, l'utilisation d'une route de contournement doit être ordonnée dans le permis de construire. Si
 aucune route de ce type n'existe, le permis de construire doit être refusé, tant que l'aménagement d'une
 route de contournement n'est pas garanti.
@@ -814,7 +814,6 @@ frais, interventions et démarches.
 
 réservées.
 VI. Entreprises de démolition d'automobiles
-
 Art. 36
 1. Définitions
 1 Par places collectrices des entreprises de démolition d'automobiles, on entend le terrain ainsi que les
@@ -880,12 +879,12 @@ long des routes publiques.
 
 démontage de pièces de véhicules, compressage de carrosserie, etc.) doivent être situés sur un sol
 imperméable, équipé de séparateurs d'huile et d'essence, et placés sous toit.
+
 3 Si les impératifs de la protection des eaux le commandent, les parties du terrain destinées à
 
 l'entreposage temporaire des vieux matériaux doivent être recouvertes d'un revêtement imperméable et
 pourvues de séparateurs d'huile et d'essence.
 Art. 41
-
 3.4 Prescriptions d'exploitation
 1 Immédiatement après leur livraison, les vieux matériaux doivent être vidés de tout liquide pouvant
 
@@ -952,7 +951,6 @@ appartements, mais au minimum 20 m2, ou bien l'ajouter à la surface au sens du 
 3 L'autorité chargée de l'octroi du permis de construire peut – s'il reste établi que l'agencement des aires
 
 de loisirs et des places de jeux pour enfants sera adéquat – réduire équitablement la surface minimale
-
 requise si les conditions liées au bien-fonds sont difficiles ou si la surface calculée conformément aux
 premier et deuxième alinéas devait être disproportionnée au vu de circonstances particulières.
 4 La surface des terrasses, balcons et autres, larges de 2 m au moins, peut être imputée à concurrence
@@ -1007,6 +1005,7 @@ différemment.
 Art. 50 [Teneur du 22. 12. 1999]
 2. Véhicules à moteur
 2.1 Fourchette [Teneur du 22. 12. 1999]
+
 1 Le nombre de places de stationnement est limité par une fourchette à l'intérieur de laquelle il est
 
 déterminé par la partie requérante.
@@ -1241,7 +1240,6 @@ par 100 m² de SBP
 2 Les places de stationnement seront disposées de façon à pouvoir être atteintes par un chemin d'accès
 
 court et sûr. La moitié d'entre elles au moins seront couvertes.
-
 3 Il y a circonstances particulières justifiant une dérogation au nombre prévu par le 1er alinéa, lorsque,
 
 notamment, la part du trafic cycliste est nettement supérieure ou inférieure à la moyenne, par exemple en
@@ -1312,7 +1310,6 @@ chute pour les personnes, être pourvus de balustrades ou d'autres dispositifs d
 
 installations du trafic, les voies internes de circulation, les aires de loisirs et les places de jeu ainsi que sur
 les places de stationnement pour voitures.
-
 3 Les chéneaux des façades donnant sur rue doivent être pourvus de tuyaux d'écoulement allant jusqu'à
 
 terre.
@@ -1374,7 +1371,6 @@ pièces destinées aux travaux ménagers.
 2 Sont réputés locaux de travail tous les locaux auxquels sont attachés des emplois fixes, tels que les
 
 bureaux, les cabinets, les études, les locaux de vente, les ateliers, les salles de fabrication.
-
 Art. 64
 3. Prescriptions applicables aux locaux d'habitation et aux locaux de travail
 3.1 Luminosité, ensoleillement et aération
@@ -1438,10 +1434,10 @@ alinéa ci-après est réservé.
 3 Les cuisines ne doivent pas être aménagées dans une pièce borgne. Les coins-cuisines doivent recevoir
 
 suffisamment de lumière naturelle du reste de la pièce et être équipés d'une bonne aération artificielle; leur
+
 surface au plancher doit être ajoutée à celle de la pièce voisine pour le calcul des dimensions requises des
 fenêtres.
 Art. 69
-
 5. Installations sanitaires
 1 Tout bâtiment abritant des locaux d'habitation et de travail doit avoir l'eau potable.
 2 Tout appartement, atelier ou magasin indépendant doit être équipé de toilettes séparées satisfaisant aux
@@ -1515,7 +1511,6 @@ d
 
 Art. 73
 2.3 Dortoirs
-
 1 Lorsque les ouvriers sont logés sur le chantier, il faut prévoir, en plus d'un local de séjour au sens de
 
 l'article 72, des dortoirs et des installations sanitaires supplémentaires.
@@ -1595,6 +1590,7 @@ empiètent sur la voie publique et l'espace sus-jacent, l'autorisation du propri
 2 L'autorisation doit être accordée uniquement si la sécurité de tous les usagers du trafic reste assurée et
 
 que le trafic ne soit pas trop fortement entravé.
+
 3 Lorsque l'autorisation est accordée, les règles suivantes sont applicables:
 
 a
@@ -1675,12 +1671,12 @@ bennes et autres relevés, ceux-ci doivent être étayés pour empêcher qu'ils 
 3 Il est interdit de monter sur une machine en mouvement ou d'en descendre.
 
 Art. 80
+
 5.3 Echafaudages, coffrages, garde-corps
 1 Tous les échafaudages, coffrages et étais doivent être construits en fonction de la charge à supporter,
 
 de la hauteur et du mode d'assemblage de l'échafaudage et du travail à accomplir, de manière à satisfaire
 en toute circonstance à l'usage auquel ils sont destinés.
-
 2 L'autorité de police des constructions peut exiger la mise en place d'échafaudages spéciaux et
 
 déterminer leur système de cas en cas.
@@ -1745,11 +1741,11 @@ suffisamment aspergés d'eau.
 les courants d'air durant la saison froide.
 XII. Mesures à prendre pour les handicapés
 Art. 85
+
 1. Généralités
 1 Les bâtiments et installations doivent être du mieux possible aménagés de manière à être facilement
 
 accessibles et utilisables par les personnes âgées et par les handicapés, et de manière à ne pas créer de
-
 risque inutile de blessure.
 2 Pour les questions de détail, il faut respecter les prescriptions relatives à
 
@@ -1825,6 +1821,7 @@ Art. 88
 1 Les chemins pour piétons et les trottoirs doivent si possible être conçus de manière à être praticables en
 
 fauteuil roulant.
+
 2 La traversée des routes doit être facilitée par les mesures suivantes:
 
 a
@@ -1898,12 +1895,12 @@ XIV. Notions de la législation sur les constructions et sur l'aménagement du t
 Art. 92
 1. Degré de l'affectation
 1.1 Généralités
+
 1 Le degré de l'affectation autorisée en matière de construction est déterminé, à défaut de prescriptions
 
 spéciales au sens du 2e alinéa, par les mesures de police des constructions (distances, dimensions des
 bâtiments) en vigueur pour le terrain à bâtir. Les dispositions s'opposant dans tous les cas à cette
 affectation, en particulier l'article 9, 2e alinéa de la loi sur les constructions [RSB 721.0] et l'article 12 de la
-
 présente ordonnance, sont réservées.
 2 Les communes peuvent définir le degré de l'affectation autorisée en matière de construction par des
 
@@ -2006,7 +2003,6 @@ les parties de biens-fonds attribuées à un autre mode d'affectation.
 4 Dans leurs prescriptions, les communes peuvent prévoir que les espaces verts et les espaces d'utilité
 
 publique seront imputables, dans la mesure où ils servent à la détente.
-
 Art. 94
 1.2.2 Transfert de l'affectation
 1 Les propriétaires fonciers concernés peuvent convenir par contrat constitutif de servitude que
@@ -2073,6 +2069,7 @@ que le terrain initial.
 le mesurage de la hauteur des bâtiments.
 Art. 98
 3. Distances entre les bâtiments; mesurage
+
 1 Pour déterminer les distances entre les bâtiments, on mesure l'écart entre les surfaces extérieures des
 
 ouvrages de maçonnerie brute et, en cas d'isolation extérieure, l'écart entre les surfaces extérieures du
@@ -2224,11 +2221,11 @@ construction ne peut débuter que si l'autorité compétente (4e al.) a donné s
 
 remplies pour les ayants cause également; au besoin, elle entend préalablement les éventuels intéressés.
 [Teneur du 26. 10. 1994]
+
 5 Les décisions rendues selon le 4e alinéa peuvent être attaquées au même titre que celles qui portent sur
 
 l'octroi du permis de construire. [Teneur du 26. 10. 1994]
 Art. 106
-
 ... [Abrogé le 26. 10. 1994]
 Art. 107
 8. Police des constructions [Ancien titre marginal 7]
@@ -2295,11 +2292,11 @@ périmètre pris en compte.
 spécialisés qui sont concernés afin qu'ils lui communiquent leurs consignes dans un délai d'un mois; il
 coordonne ensuite les informations et les transmet à l'autorité chargée de l'aménagement.
 Art. 110
-
 1.3 Entrée en vigueur; droit à la consultation [Teneur du 10. 6. 1998]
-1 Les plans et prescriptions des communes et des régions d’aménagement [Teneur du 25. 5. 2005] entrent
+1 Les plans et prescriptions des communes et des régions d’aménagement ou des conférences
 
-en vigueur au plus tôt dès la date de leur approbation. Celle-ci doit être rendue publique.
+régionales [Teneur du 24. 10. 2007] entrent en vigueur au plus tôt dès la date de leur approbation. Celle-ci
+doit être rendue publique.
 2 Les plans et prescriptions doivent pouvoir être consultés par quiconque auprès des services suivants:
 
 a
@@ -2310,16 +2307,16 @@ préfecture compétente et de l'Office des affaires communales et de l'organisat
 
 b
 
-pour les plans et prescriptions de la région, auprès du secrétariat de la région d’aménagement
-[Teneur du 25. 5. 2005] , des communes de la région et de l'Office des affaires communales et de
-l'organisation du territoire [Teneur du 10. 11. 1993] ;
+pour les plans et prescriptions de la région, auprès du secrétariat de la région d’aménagement ou
+de la conférence régionale, des communes de la région et de l’Office des affaires communales et
+de l’organisation du territoire; [Teneur du 24. 10. 2007]
 
 c
 
 pour les plans et prescriptions du canton ainsi que le plan directeur au sens de la loi fédérale sur
 l'aménagement du territoire [RS 700], auprès de l'Office des affaires communales et de
 l'organisation du territoire [Teneur du 10. 11. 1993] ainsi que des communes et des régions
-d’aménagement [Teneur du 25. 5. 2005] concernées;
+d’aménagement ou des conférences régionales [Teneur du 24. 10. 2007] concernées;
 
 d
 
@@ -2377,27 +2374,28 @@ l'approbation.
 directeur et le rapport technique en six exemplaires chacun à l'Office des affaires communales et de
 l'organisation du territoire [Teneur du 10. 11. 1993] pour approbation.
 Art. 113
+
 2.2 Plans directeurs régionaux
-1 Les projets de plan directeur de la région d’aménagement doivent être adressés, accompagnés des
+1 Les projets de plan directeur de la région d’aménagement ou de la conférence régionale [Teneur du 24.
 
-rapports techniques ainsi que du rapport sur l’information et la participation de la population, à l’Office des
-affaires communales et de l’organisation du territoire en vue de leur examen préalable. [Teneur du 25. 5.
+10. 2007] doivent être adressés, accompagnés des rapports techniques ainsi que du rapport sur
 
-2005]
-2 Une fois la décision prise par l'organe compétent de la région d’aménagement [Teneur du 25. 5. 2005] , le
+l’information et la participation de la population, à l’Office des affaires communales et de l’organisation du
+territoire en vue de leur examen préalable. [Teneur du 25. 5. 2005]
+2 Une fois la décision prise par l’organe compétent de la région d’aménagement ou de la conférence
 
-comité directeur de la région d’aménagement [Teneur du 25. 5. 2005] adresse le plan directeur et le rapport
-technique en 15 exemplaires à l'Office des affaires communales et de l'organisation du territoire [Teneur
-du 10. 11. 1993] pour approbation.
+régionale, le comité directeur de la région d’aménagement ou le directoire de la conférence régionale
+adresse le plan directeur et le rapport technique en 15 exemplaires à l’Office des affaires communales et
+de l’organisation du territoire pour approbation. [Teneur du 24. 10. 2007]
 Art. 114
 ... [Abrogé le 25. 5. 2005]
 Art. 115
 2.4 Modification des plans directeurs
-1 Les plans directeurs des communes et des régions d’aménagement [Teneur du 25. 5. 2005] peuvent faire
+1 Les plans directeurs des communes et des régions d’aménagement ou des conférences régionales
 
-l'objet de modifications, si le changement des circonstances ou des oppositions motivées formées contre
-des prescriptions communales élaborées sur la base des plans directeurs ou contre des plans de quartier
-cantonaux l'exigent.
+[Teneur du 24. 10. 2007] peuvent faire l'objet de modifications, si le changement des circonstances ou des
+oppositions motivées formées contre des prescriptions communales élaborées sur la base des plans
+directeurs ou contre des plans de quartier cantonaux ou régionaux [Teneur du 24. 10. 2007] l'exigent.
 2 Les plans directeurs doivent être adaptés aux modifications arrêtées selon la procédure au sens des
 
 articles 112 ou 113.
@@ -2440,6 +2438,7 @@ l'ombragement et l'utilisation.
 
 à certains documents ou en exiger d'autres (p. ex. maquettes ou montages-photo) et prescrire la pose de
 profils. Si la nécessité de procéder à l'examen préalable en temps utile l'exige, il peut également réclamer
+
 des exemplaires supplémentaires des documents à lui adresser.
 4 Il examine
 
@@ -2523,9 +2522,27 @@ plan de quartier. Dans sa décision, elle traite les oppositions non vidées. [T
 
 d'élaboration du plan de quartier cantonal, les directions ou services déterminants d'après la législation
 spéciale restent compétents. [Ancien alinéa 5]
-Art. 122
+Art. 121a [Introduit le 24. 10. 2007]
+4.3 Plans de quartier régionaux
+1 L’assemblée régionale de la conférence régionale arrête l’introduction de la procédure d’édiction d’un
 
-4.3 Modification mineure de plans d'affectation
+plan de quartier régional au sens de l’article 98b LC [RSB 721.0].
+2 Le directoire de la conférence régionale conduit la procédure de participation au sens de l’article 58 LC.
+
+Il dépose publiquement les projets dans les communes du périmètre concerné.
+3 Pendant la durée du dépôt, une opposition écrite et motivée peut être formée devant le directoire de la
+
+conférence régionale. Les collectivités, personnes et organisations mentionnées à l’article 35 LC ont
+qualité pour former opposition. Le directoire mène les pourparlers de conciliation avant l’arrêté de
+l’assemblée régionale prévu à l’alinéa 4.
+4 L’assemblée régionale arrête les plans de quartier régionaux sous réserve de la votation populaire
+
+facultative. Dans son arrêté, elle prend position au sujet des oppositions non vidées.
+5 L’Office des affaires communales et de l’organisation du territoire approuve les plans de quartier
+
+régionaux et vide les oppositions encore pendantes. Les articles 61 s. LC sont applicables par analogie.
+Art. 122
+4.4 Modification mineure de plans d’affectation [Teneur du 24. 10. 2007]
 1 Le conseil communal peut décider la modification mineure de plans et prescriptions sans examen
 
 préalable et sans dépôt public.
@@ -2540,11 +2557,14 @@ approuve et qu'il statue sur les oppositions non vidées. [Teneur du 26. 10. 199
 
 quartier cantonaux. L’article 102 de la loi sur les constructions [RSB 721.0] règle les questions de
 compétence et de voies de recours. [Teneur du 25. 5. 2005]
-5 S'il est douteux qu'une modification projetée puisse être considérée comme mineure, la procédure
+5 L’assemblée régionale arrête souverainement les modifications mineures de plans de quartier
+
+régionaux. Au surplus, les alinéas 1 à 4 sont applicables par analogie. [Teneur du 24. 10. 2007]
+6 S'il est douteux qu'une modification projetée puisse être considérée comme mineure, la procédure
 
 d'opposition au sens de l'article 60 de la loi sur les constructions [RSB 721.0] doit être menée, avec
 mention de la volonté de procéder à la modification selon la procédure applicable pour la modification
-mineure de plans d'affectation.
+mineure de plans d'affectation. [Ancien alinéa 5]
 Art. 122a [Teneur du 10. 6. 1998]
 5. Renonciation à un plan de quartier après un concours de projets (art. 93,1er al., lit. b LC)
 1 Le programme du concours mentionnera l'intention de renoncer à l'édiction du plan de quartier. Il
@@ -2569,6 +2589,7 @@ résultat du concours.
 6 La décision relative à la renonciation définitive est notifiée en même temps que celle qui concerne le
 
 permis de construire et peut être attaquée conjointement avec cette dernière par voie de recours.
+
 Art. 122b [Introduit le 26. 10. 1994]
 6. Plan de quartier ayant valeur de permis de construire
 Pour qu'un plan de quartier ait valeur de permis de construire général ou ordinaire au sens de l'article 1,
@@ -2709,6 +2730,7 @@ les plans de mesures de protection de l'air; en vigueur dès le 1. 1. 1994
 26.10.1994 O
 ROB 94–127; en vigueur dès le 1. 1. 1995
 Dispositions transitoires
+
 1. Reconnaissance des inventaires existants
 Les inventaires des objets particulièrement dignes de protection dressés avant le 1er janvier 1995
 peuvent être reconnus par le service spécialisé à titre d'inventaires au sens de l'article 10, 2e
@@ -2734,7 +2756,6 @@ Dispositions transitoires
 stationnement seront adaptés dans les trois ans à compter de l'entrée en vigueur de la présente
 modification de l'ordonnance sur les constructions.
 2. Passé ce délai, les prescriptions communales contraires à ces dispositions perdront leur validité.
-
 20.9.2000 O
 ROB 00–82; en vigueur dès le 1. 12. 2000
 Disposition transitoire
@@ -2764,6 +2785,7 @@ désignés au sens de l'article 152 de la loi sur les constructions.
 ROB 03–31 (II.); O sur l'organisation et les tâches de la Direction de l'économie publique (O d'organisation
 ECO, OO ECO); en vigueur dès le 1. 5. 2003
 11.2.2004 O
+
 ROB 04–21 (art. 40); O sur les déchets (OD); en vigueur dès le 1. 6. 2004
 26.1.2005 O
 ROB 05–11 (II.); O sur l'organisation et les tâches de la Direction des travaux publics, des transports et de
@@ -2773,3 +2795,5 @@ ROB 05–59; en vigueur dès le 1. 8. 2005
 26.10.2005 O
 ROB 05–129 (II.); O sur l’organisation et les tâches de la Direction des travaux publics, des transports et
 de l’énergie (O d’organisation TTE, OO TTE); en vigueur dès le 1. 1. 2006
+24.10.2007 O
+ROB 07–119 (art. 12); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2008
