@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "102.1"
 title: "Gesetz über das Sonderstatut des Berner Juras und über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/130019/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/130028/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23121"
 format: "pdf"
 ---
@@ -655,6 +655,16 @@ Art. 62
 Streitigkeiten
 Für Streitigkeiten in Bezug auf die Anwendung des Vertrags gilt der Gerichtsstand der beklagten Partei.
 
+Art. 62a [Eingefügt am 17. 6. 2007]
+Regionalkonferenz
+1 Wird in den Verwaltungsregionen Berner Jura und Seeland eine Regionalkonferenz Biel/Bienne-
+
+Seeland-Jura bernois nach den Bestimmungen des Gemeindegesetzes vom 16. März 1998 (GG [BSG
+170.11]) eingesetzt, kann sich die bisherige Gemeindepräsidentenkonferenz durch Beschluss als
+Teilkonferenz konstituieren, um die Aufgaben gemäss Artikel 60 wahrzunehmen.
+2 Die Übertragung von weiteren Aufgaben richtet sich nach den Bestimmungen des Gemeindegesetzes.
+3 Im Übrigen gelten für die Teilkonferenz die Artikel 137 ff. GG.
+
 11. Finanzhilfen
 11.1 Lokale und regionale Veranstalter von Radioprogrammen
 Art. 63
@@ -704,6 +714,7 @@ den Berner Jura gewähren.
 12. Vollzug
 Art. 68
 Der Regierungsrat erlässt die erforderlichen Vollzugsbestimmungen.
+
 13. Übergangs- und Schlussbestimmungen
 Art. 69
 Auflösung des Regionalrats
@@ -712,7 +723,6 @@ Auflösung des Regionalrats
 
 Bernjurassischen Rats wahr.
 Art. 70
-
 Hängige Dossiers, Budget
 1 Der Bernjurassische Rat übernimmt die hängigen Dossiers des Regionalrats.
 2 Er übernimmt ebenfalls das Budget des Regionalrats bis zum Ende des laufenden Jahres.
@@ -740,3 +750,6 @@ Der Vizestaatsschreiber: Krähenbühl
 Anhang
 13.9.2004 G
 BAG 05–43, in Kraft am 1. 1. 2006
+Änderungen
+17.6.2007 G
+Gemeindegesetz, BAG 07–103 (II.), in Kraft am 1. 1. 2008

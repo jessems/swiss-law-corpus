@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "102.1"
 title: "Gesetz über das Sonderstatut des Berner Juras und über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/130019/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/130028/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23121"
 format: "pdf"
 ---
@@ -641,7 +641,18 @@ convention.
 Art. 62
 Litiges
 Les litiges découlant de l’application de la convention sont vidés au for de la partie défenderesse.
+Art. 62a [Introduit le 17. 6. 2007]
+Conférence régionale
+1 Si une conférence régionale Biel/Bienne-Seeland-Jura bernois est instituée dans les régions
+
+administratives du Jura bernois et du Seeland selon les dispositions de la loi du 16 mars 1998 sur les
+communes (LCo) [RSB 170.11], la Conférence des maires peut, par voie d'arrêté, se constituer en une
+sous-conférence pour accomplir les tâches prévues à l'article 60.
+2 Le transfert d'autres tâches est régi par les dispositions de la loi sur les communes.
+3 Pour le surplus, les articles 137 ss LCo sont applicables à la sous-conférence.
+
 11. Aides financières
+
 11.1 Diffuseurs radiophoniques locaux et régionaux
 Art. 63
 Bénéficiaires
@@ -699,6 +710,7 @@ du Conseil du Jura bernois.
 Art. 70
 Dossiers en cours, budget
 1 Le Conseil du Jura bernois reprend les dossiers en suspens du Conseil régional.
+
 2 Il reprend également le budget du Conseil régional jusqu’à la fin de l’année en cours.
 
 Art. 71
@@ -707,7 +719,6 @@ Les actes législatifs suivants sont modifiés:
 1. Loi du 5 mai 1980 sur les droits politiques (LDP): [RSB 141.1]
 2. Loi du 8 novembre 1988 sur le Grand Conseil (LGC): [RSB 151.21]
 3. Loi du 9 avril 2003 sur le Centre interrégional de perfectionnement (LCIP): [RSB 435.311]
-
 4. Loi du 4 mai 1993 sur les loteries: [RSB 935.52]
 Art. 72
 Abrogation d’un acte législatif
@@ -724,3 +735,6 @@ le vice-chancelier: Krähenbühl
 Appendice
 13.9.2004 L
 ROB 05–43; en vigueur dès le 1. 1. 2006
+Modification
+17.6.2007 L
+ROB 07–103 (II.); L sur les communes (LCo); en vigueur dès le 1. 1. 2008
