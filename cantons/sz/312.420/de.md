@@ -3,36 +3,26 @@ jurisdiction: "SZ"
 number: "312.420"
 title: "Kantonale Vollzugsverordnung zum Bundesgesetz über die Bekämpfung von Tierseuchen"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/83928/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/83930/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16997"
 format: "pdf"
 ---
 
 312.420
 Kantonale Vollzugsverordnung zum Bundesgesetz über die Bekämpfung von
-1
-Tierseuchen
+Tierseuchen 1
 (Vom 28. November 1991)
 
 Der Kantonsrat des Kantons Schwyz,
-2
-
-gestützt auf Art. 59 des Tierseuchengesetzes des Bundes vom 1. Juli 1966,
-Art. 62 der Verordnung zum Bundesgesetz über die Bekämpfung von Tierseu3
-chen vom 15. Dezember 1967 sowie §§ 2 und 14 des Gesetzes über die Land4
-wirtschaft, nach Einsicht in Bericht und Vorlage des Regierungsrates,
+gestützt auf Art. 59 des Tierseuchengesetzes des Bundes vom 1. Juli 1966,2
+Art. 62 der Verordnung zum Bundesgesetz über die Bekämpfung von Tierseuchen vom 15. Dezember 19673 sowie §§ 2 und 14 des Gesetzes über die Landwirtschaft,4 nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
-
 I. Organisation und Zuständigkeit
-§1
-
-5
+§15
 
 1. Regierungsrat
-
-1
 
 Der Regierungsrat übt die Aufsicht über die Tierseuchenpolizei aus.
 Der Regierungsrat ist insbesondere zuständig für:
@@ -41,15 +31,12 @@ b) die Ernennung der Amtstierärzte und ihrer Stellvertreter;
 c) die Regelung der Kosten und Entschädigungen für die kantonalen Organe
 der Tierseuchenpolizei;
 d) den Erlass der Gebührenordnung.
+1
 2
 
-§2
-
-6
+§26
 
 2. Departement
-
-1
 
 Das vom Regierungsrat bezeichnete Departement vollzieht die Vorschriften des
 Bundes und dieser Verordnung, soweit dafür keine besondere Amtsstelle zuständig ist.
@@ -66,12 +53,8 @@ g) die Mitwirkung bei Tiergesundheitsdiensten.
 3
 Das Departement arbeitet mit dem Kantonstierarzt zusammen und koordiniert
 die Massnahmen mit den Amtsstellen für die Gesundheitspolizei, die Lebensmittelkontrolle sowie die Jagd und Fischerei.
-
-SRSZ 31.1.2003
-
 1
 
-312.420
 §3
 
 3. Kantonstierarzt
@@ -79,13 +62,14 @@ SRSZ 31.1.2003
 Der Kantonstierarzt leitet die Bekämpfung aller tierischen Krankheiten auf dem
 Kantonsgebiet und erfüllt die Aufgaben, die ihm durch eidgenössisches und
 kantonales Recht übertragen werden.
-§4
-
-7
-
-4. Amtstierärzte
+SRSZ 1.2.2009
 
 1
+
+312.420
+§47
+
+4. Amtstierärzte
 
 Die Amtstierärzte erfüllen die ihnen nach Bundesrecht obliegenden Aufgaben.
 Sie unterstützen die Tätigkeit des Kantonstierarztes.
@@ -95,30 +79,28 @@ a) Seuchenpolizeiliche Überwachung von Tiertransporten, Märkten und Ausstellun
 b) Seuchenbekämpfung bei Ausbruch von Tierseuchen nach Anordnung des
 Kantonstierarztes;
 c) Kontrollaufgaben in den Bereichen Tiergesundheit, Tierschutz und Lebensmittel tierischer Herkunft.
+1
+
 §5
 
 5. Andere Tierärzte
-
-1
 
 Die Tierärzte erfüllen die ihnen vom Departement und vom Kantonstierarzt
 übertragenen Aufgaben.
 2
 Bei Seuchengefahr oder bei Ausbruch von Tierseuchen sind alle Tierärzte des
 Kantons verpflichtet, sich auch ausserhalb ihres Praxisgebietes zur Seuchenbekämpfung zur Verfügung zu halten.
-§6
+1
 
-8
-
+§68
 §7
 
 7. Bieneninspektoren
 
-1
-
 Der Regierungsrat teilt das Kantonsgebiet in Bieneninspektionskreise ein.
 Die Bieneninspektoren vollziehen in ihrem Kreis die Vorschriften über den
 Verkehr mit Bienen und über die Bekämpfung der Bienenkrankheiten.
+1
 2
 
 §8
@@ -134,42 +116,40 @@ b) Gemeinderat
 
 Der Gemeinderat ist zuständig für die Anordnung der erforderlichen Massnahmen.
 § 10
-1
-
-2
 
 c) Wasenmeister
 
 Der Gemeinderat wählt einen Wasenmeister und seinen Stellvertreter.
-
-312.420
-2
-
 Der Wasenmeister ist zuständig für die unschädliche Beseitigung der Tierkörper und überwacht die Gemeindesammelstelle.
 3
 Mehrere Gemeinden können eine gemeinsame Sammelstelle vereinbaren und
 zusammen einen Wasenmeister wählen.
+1
+2
+
+2
+
+312.420
 II. Einrichtungen
 § 11
 
 9. Notschlachtungen
 
 1
-
 Notschlachtungen und Schlachtungen kranker Tiere sind in besonderen Notschlachtlokalen vorzunehmen.
 2
 Der Regierungsrat bestimmt regionale Notschlachtlokale. Er kann über den
 Bau und Betrieb von Notschlachtlokalen Vereinbarungen abschliessen oder die
 Notschlachtlokale auf Kosten des Kantons erstellen und betreiben.
 3
-Der Kanton und die Gemeinden tragen nach Abzug von Beiträgen und Gebühren Dritter die Kosten von Bau und Betrieb der Notschlachtlokale je zur Hälfte.
-Der Anteil der Gemeinden wird nach Massgabe der Wohnbevölkerung ermittelt.
+Der Kanton und die Gemeinden tragen nach Abzug von Beiträgen und Gebühren Dritter die Kosten von Bau und Betrieb der Notschlachtlokale je zur
+Hälfte. Der Anteil der Gemeinden wird nach Massgabe der Wohnbevölkerung
+ermittelt.
+
 § 12
 
 10. Tierkörperbeseitigung
 a) Anlagen
-
-1
 
 Die Tierkörper sind unschädlich zu beseitigen, soweit sie nach den Vorschriften
 des Bundes nicht verwertet werden dürfen.
@@ -181,12 +161,13 @@ c) Tierkörperbeseitigungsanlagen.
 3
 In besonderen Fällen kann der Regierungsrat Vorschriften über das Vergraben
 von Tierkörpern erlassen.
+1
+
 § 13
 
 b) Gemeindesammelstelle
 
 1
-
 Die Gemeinden unterhalten eigene Sammelstellen, wo Tierkörper abzuliefern
 sind.
 2
@@ -196,31 +177,27 @@ Sammelstellen sowie der Abfuhr der Tierkörper in die regionalen Sammelstellen.
 Von der Entsorgung über die Gemeindesammelstellen ausgenommen sind
 Tiere, die aus seuchenpolizeilichen Gründen abgetan werden müssen oder die
 wegen Tierseuchen umgestanden sind.
+
 § 14
 
 c) regionale Sammelstellen
 
-1
-
 Der Regierungsrat bestimmt regionale Sammelstellen, wo die Tierkörper aus
 den Gemeindesammelstellen abzuliefern sind. Er kann über den Bau und Betrieb von regionalen Sammelstellen Vereinbarungen abschliessen oder die regionalen Sammelstellen auf Kosten des Kantons erstellen und betreiben.
-SRSZ 31.1.2003
+2
+Der Kanton und die Gemeinden tragen nach Abzug von Beiträgen und Gebühren Dritter die Kosten von Bau und Betrieb der regionalen Sammelstellen sowie
+der Abfuhr der Tierkörper in die Tierkörperbeseitigungsanlagen je zur Hälfte. Der
+Anteil jeder Gemeinde wird nach Massgabe der Wohnbevölkerung ermittelt.
+1
+
+SRSZ 1.2.2009
 
 3
 
 312.420
-2
-
-Der Kanton und die Gemeinden tragen nach Abzug von Beiträgen und Gebühren Dritter die Kosten von Bau und Betrieb der regionalen Sammelstellen sowie
-der Abfuhr der Tierkörper in die Tierkörperbeseitigungsanlagen je zur Hälfte. Der
-Anteil jeder Gemeinde wird nach Massgabe der Wohnbevölkerung ermittelt.
-§ 15
-
-9
+§ 15 9
 
 d) Tierkörperbeseitigungsanlagen
-
-1
 
 Der Regierungsrat bestimmt die Tierkörperbeseitigungsanlagen, wo die Tierkörper abzuliefern und zu beseitigen sind. Er kann mit Tierkörperbeseitigungsanlagen Vereinbarungen über die Abfuhr und Entsorgung von Tierkörpern abschliessen.
 2
@@ -232,6 +209,8 @@ Entsorgung in Tierkörperbeseitigungsanlagen sowie der Vorhaltekapazität für d
 Entsorgung in Seuchen- und Katastrophenfällen nach Abzug von Beiträgen und
 Gebühren Dritter je zur Hälfte. Der Anteil jeder Gemeinde bestimmt sich nach
 ihrer Wohnbevölkerung.
+1
+
 § 16
 
 e) besondere Abfälle
@@ -249,7 +228,6 @@ III. Beiträge
 12. Tierverluste
 
 1
-
 Der Kanton richtet an die Tiereigentümer Entschädigungen für Tierverluste aus
 seuchenpolizeilichen Gründen aus.
 2
@@ -257,37 +235,33 @@ Er kann zur Bekämpfung von ansteckenden Tierkrankheiten Entschädigungen
 für die Beseitigung von Tieren ausrichten.
 3
 Der Regierungsrat setzt für die einzelnen Tierkrankheiten die Entschädigungssätze in Prozenten des Schatzungswertes der Tiere oder in Form eines Pauschalbeitrages fest und regelt das Verfahren.
+
 § 19
 
 13. Prämien
 
 Der Regierungsrat kann aus seuchenpolizeilichen Gründen die Beseitigung von
 Wild anordnen und dafür Prämien ausrichten.
-
-4
-
-312.420
 § 20
 1
 2
+
+4
 
 14. Tiergesundheitsdienste
 
 Der Kanton fördert Tiergesundheitsdienste.
 Der Regierungsrat setzt die Beiträge fest und regelt die Durchführung.
 
+312.420
 IV. Spezialfinanzierung
-§ 21
-
-10
+§ 21 10
 
 15. Zweck
 
 Die Kosten des Kantons für die Bekämpfung von Tierkrankheiten, für die Einrichtungen und Beiträge nach dieser Verordnung sowie für die Fleischkontrolle
 werden durch eine Spezialfinanzierung gedeckt.
-§ 22
-
-11
+§ 22 11
 
 16. Einnahmen
 
@@ -305,17 +279,16 @@ pro Schwein;
 c) vom Kanton: Fr. 8.-- pro Einwohner;
 d) die Gebühren für die Fleischkontrolle;
 e) der Zins aus der Verpflichtung für die Spezialfinanzierung.
-
 V. Schlussbestimmungen
 § 23
 
 17. Rechtsschutz
 
-1
-
 Verfügungen der Organe der Tierseuchenpolizei können mit Verwaltungsbeschwerde beim Regierungsrat angefochten werden.
 2
 Für Verfügungen und Entscheide, mit denen die Entschädigungen für Tierverluste festgesetzt werden, werden keine Kosten erhoben.
+1
+
 § 24
 
 18. Viehkassafonds
@@ -324,31 +297,29 @@ Der Bestand des Viehkassafonds, der nach dem Gesetz über die Finanzierung
 der Tierseuchenbekämpfung vom 11. Februar 1966 geäufnet worden ist, wird
 mit Inkrafttreten dieser Verordnung als Verpflichtung für die Spezialfinanzierung
 nach § 21 verbucht.
-SRSZ 31.1.2003
-
-5
-
-312.420
 § 25
 
 19. Aufhebung bisherigen Rechts
 
 Mit Inkrafttreten dieser Verordnung werden aufgehoben:
-a) das Gesetz über die Finanzierung der Tierseuchenbekämpfung vom 11. Feb12
-ruar 1966;
+a) das Gesetz über die Finanzierung der Tierseuchenbekämpfung vom 11. Februar 1966;12
 b) die kantonale Vollzugsverordnung zum Bundesgesetz über die Bekämpfung
-13
-von Tierseuchen vom 2. Juli 1969.
+von Tierseuchen vom 2. Juli 1969.13
+SRSZ 1.2.2009
+
+5
+
+312.420
 § 26
 
 20. Referendum, Veröffentlichung
-
-1
 
 Diese Verordnung wird dem fakultativen Referendum nach § 31 Abs. 1 der
 Kantonsverfassung unterstellt.
 2
 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+1
+
 § 27
 1
 2
@@ -356,21 +327,24 @@ Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlu
 21. Vollzug
 
 Der Regierungsrat wird mit dem Vollzug beauftragt.
-14
-Er bestimmt den Zeitpunkt des Inkrafttretens.
+Er bestimmt den Zeitpunkt des Inkrafttretens.14
 
-§ 28
-
-15
+§ 28 15
 
 Übergangsbestimmung zur Änderung vom 20. November 2002
 
 Die bis zum 30. Juni 2004 gewählten Bezirkstierärzte erfüllen bis zu diesem
 Zeitpunkt die ihnen vom Kantonstierarzt übertragenen Aufgaben.
+§ 29 16
+
+Vorübergehende Änderung vom 19. November 2008
+
+Der Kantonsbeitrag nach § 22 Bst. c wird für die Jahre 2008 und 2009 auf je
+Fr. 19.-- pro Einwohner festgesetzt.
 
 1
-
-GS 18-169 mit Änderungen vom 29. Oktober 1997 (GS 19-228), vom 7. Februar 2001 (Finanzausgleichsgesetz, Abl 2001 281) und vom 20. November 2002 (Abl 2002 1983).
+GS 18-169 mit Änderungen vom 29. Oktober 1997 (GS 19-228), vom 7. Februar 2001 (Finanzausgleichsgesetz, GS 20-41), vom 20. November 2002 (GS 20-381), vom 21. November
+2007 (GS 21-151) und vom 19. November 2008 (GS 22-40).
 2
 SR 916.40.
 3
@@ -397,10 +371,13 @@ GS 15-226.
 13
 GS 15-634.
 14
-Am 1. Januar 1992 in Kraft getreten (GS 18-173); Änderungen vom 29. Oktober 1997 am
-1. Januar 1998 (Abl 1998 2), vom 7. Februar 2001 am 1. Januar 2002 (Abl 2001 970) und
-vom 20. November 2002 am 1. Januar 2003 (Abl 2003 39).
+Am 1. Januar 1992 in Kraft getreten (GS 18-173); Änderungen vom 29. Oktober 1997 am 1.
+Januar 1998 (Abl 1998 2), vom 7. Februar 2001 am 1. Januar 2002 (Abl 2001 970), vom 20.
+November 2002 am 1. Januar 2003 (Abl 2003 39), vom 21. November 2007 am 1. Januar
+2008 (Abl 2008 131) und vom 19. November 2008 am 1. Januar 2008 (Abl 2009 66).
 15
 Neu eingefügt am 20. November 2002.
+16
+Fassung vom 19. November 2008.
 
 6
