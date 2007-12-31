@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "420.575"
 title: "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen"
 lang: "rm"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/47839/rm"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/47849/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9006"
 format: "pdf"
 ---
@@ -48,25 +48,24 @@ cun la confedechantuns, ston vegnir tschertgadas soluziuns cuminaivlas.
 raziun 5 )
 2
 La collavuraziun cun la confederaziun succeda en spezial en ils secturs:
-
+a) da la renconuschientscha da la maturitad (maturitad generala per la
+scola auta);
 1) midada dals 16 da zercladur 2005
 2) midada dals 16 da zercladur 2005
 3) midada dals 16 da zercladur 2005
 4) midada dals 16 da zercladur 2005
 5) midada dals 16 da zercladur 2005
 
-1-1-2011
+1-4-2013
 
 1
 
 420.575
 
 Renconuschientscha da certificats da scolaziun
-a)
+b)
 
-da la renconuschientscha da la maturitad (maturitad generala per la
-scola auta);
-b) da la renconuschientscha da la maturitad spezialisada en spezial e da
+da la renconuschientscha da la maturitad spezialisada en spezial e da
 la maturitad generala per la scola auta spezialisada en general;
 c) da la renconuschientscha dals diploms d'instrucziun per scolas
 professiunalas spezialisadas;
@@ -120,20 +119,20 @@ Ils reglaments da renconuschientscha fixeschan per singuls certificats da
 scolaziun u per gruppas da certificats da scolaziun parentads spezialmain:
 a) las premissas da la renconuschientscha (art. 7);
 b) la procedura da renconuschientscha; e
+c) las premissas per renconuscher certificats da scolaziun esters.
+
 1) midada dals 16 da zercladur 2005
 2) midada dals 16 da zercladur 2005
 3) midada dals 16 da zercladur 2005
 
 2
 
-1-1-2011
+1-4-2013
 
 Renconuschientscha da certificats da scolaziun
 
 420.575
 
-c) las premissas per renconuscher certificats da scolaziun esters.
-2
 L'autoritad da renconuschientscha relascha il reglament da
 renconuschientscha suenter avair consultà las organisaziuns professiunalas
 e las uniuns professiunalas ch'èn participadas directamain. En cas d'ina
@@ -144,6 +143,8 @@ Il reglament da renconuschientscha respectivamain l'approvaziun da tal
 basegna il consentiment da dus terzs da las commembras e dals
 commembers da l'autoritad da renconuschientscha cumpetenta cun dretg
 da votar.
+2
+
 Art. 7
 1
 Las premissas da renconuschientscha numnan las pretensiuns minimalas, Premissa da rena las qualas in certificat da scolaziun sto satisfar. Standards svizzers da conuschientscha
@@ -159,7 +160,7 @@ Ulteriuras pretensiuns pon vegnir fixadas, sco:
 a) la durada da la scolaziun;
 b) las premissas d'admissiun per la scolaziun;
 c) la materia d'instrucziun; e
-d) la qualificaziun da las persunas d'instrucziun.
+d la qualificaziun da las persunas d'instrucziun.
 Art. 8
 1
 La renconuschientscha documentescha ch'il certificat da scolaziun Effects da la rencorrespunda a las premissas fixadas en questa cunvegna ed en il reglament conuschientscha
@@ -180,7 +181,7 @@ Titularas e titulars d'in certificat da scolaziun renconuschì èn autorisads
 da purtar in titel correspundent protegì, premess ch'il reglament da
 renconuschientscha prevesa expressivamain quai.
 
-1-1-2011
+1-4-2013
 
 3
 
@@ -198,52 +199,54 @@ maina ina documentaziun davart ils certificats da scolaziun renconuschids.
 2
 Ils chantuns da cunvegna s'obligheschan da publitgar ils reglaments da
 renconuschientscha en ils organs uffizials da publicaziun. 1)
+1) reglaments: per la renconuschientscha dals diploms en art figurativ, CUL 1996,
 
-1) per la renconuschientscha dals diploms en art figurativ, CUL 1996, 3694; davart
-
-la renconuschientscha dals diploms per la furmaziun superiura en musica, CUL
-1997, 3963; davart la renconuschientscha dals diploms per magistras e per
-magisters per creschids, CUL 1998, 4150; davart la renconuschientscha dals
-diploms d'instrucziun per pedagogia curativa en scola, CUL AGS 1998, 4467 e
-FUC 2007, 2738; davart la renconuschientscha dals diploms d'instrucziun per
-scolas da maturitad, CUL 1998, 4473 e FUC 2007, 2734; davart la
-renconuschientscha da certificats da maturitad gimnasials, CUL 2000, 4912;
-davart la renconuschientscha dals diploms da las scolas spezialisadas superiuras
-per lavur sociala, CUL 2000, 4921; davart la renconuschientscha dals diploms
-chantunals da scolas autas spezialisadas, CUL 2000, 4927; davart la
-renconuschientscha dals diploms da scolas autas per persunas d'instrucziun dal
-stgalim prescolar e primar, CUL 2000, 4932 e FUC 2007, 2742; davart la
-renconuschientscha dals diploms da scolas autas per persunas d'instrucziun dal
-stgalim secundar I, 2000, 4938 e FUC 2007, 2745; da la CCS davart la
-renconuschientscha da certificats da scolaziun da l'exteriur, FUC 2001, 416; da
-la CCS davart la renconuschientscha da certificats da scolaziun chantunals,
-FUC 2001, 420; da la CDS davart la renconuschientscha da certificats da
-scolaziun da l'exteriur, FUC 2001, 423; da la CDS davart la renconuschientscha
-da certificats da scolaziun chantunals dal sectur da sanadad en Svizra, FUC
-2001, 426; da la CDS davart la renconuschientscha dals diploms chantunals da
-scolas autas spezialisadas dal sectur da sanadad, FUC 2002, 2068; statut da la
-CDS davart l'examen standardisà da chiropratica en Svizra, FUC 2004, 1897;
-reglament davart l'examen interchantunal da chiropratica FUC 2004, 1901;
-davart la renconuschientscha dals diploms da furmaziuns supplementaras per la
+3694; davart la renconuschientscha dals diploms per la furmaziun superiura en
+musica, CUL 1997, 3963; davart la renconuschientscha dals diploms per
+magistras e per magisters per creschids, CUL 1998, 4150; davart la
+renconuschientscha dals diploms d'instrucziun per pedagogia curativa en scola,
+CUL AGS 1998, 4467 e FUC 2007, 2738; davart la renconuschientscha dals
+diploms d'instrucziun per scolas da maturitad, CUL 1998, 4473 e FUC 2007,
+2734; davart la renconuschientscha da certificats da maturitad gimnasials, CUL
+2000, 4912; davart la renconuschientscha dals diploms da las scolas
+spezialisadas superiuras per lavur sociala, CUL 2000, 4921; davart la
+renconuschientscha dals diploms chantunals da scolas autas spezialisadas, CUL
+2000, 4927; davart la renconuschientscha dals diploms da scolas autas per
+persunas d'instrucziun dal stgalim prescolar e primar, CUL 2000, 4932 e FUC
+2007, 2742; davart la renconuschientscha dals diploms da scolas autas per
+persunas d'instrucziun dal stgalim secundar I, CUL 2000, 4938 e FUC 2007,
+2745; da la CCS davart la renconuschientscha da certificats da scolaziun da
+l'exteriur, FUC 2001, 416; da la CCS davart la renconuschientscha da certificats
+da scolaziun chantunals, FUC 2001, 420; da la CDS davart la
+renconuschientscha da certificats da scolaziun da l'exteriur, FUC 2001, 423; da
+la CDS davart la renconuschientscha da certificats da scolaziun chantunals dal
+sectur da sanadad en Svizra, FUC 2001, 426; da la CDS davart la
+renconuschientscha dals diploms chantunals da scolas autas spezialisadas dal
+sectur da sanadad, FUC 2002, 2068; statut da la CDS davart l'examen
+standardisà da chiropratica en Svizra, FUC 2004, 1897; reglament davart
+l'examen interchantunal da chiropratica FUC 2004, 1901; davart la
+renconuschientscha dals diploms da furmaziuns supplementaras per la
 professiun da magistra u da magister, FUC 2007, 2833; davart la
 renconuschientscha dals diploms da scolas autas en logopedia e da diploms da
 scolas autas en terapia da psicomotorica, FUC 2007, 2826; davart la
 renconuschientscha dals certificats da maturitad professiunala per l'admissiun a
 las scolas autas universitaras (reglament da passarella); davart la
-renconuschientscha dals diploms da scolas medias spezialisadas, FUC
-2007, 2639; davart la renconuschientscha dals diploms en il sectur da la
-pedagogia speziala (direcziun d'approfundaziun educaziun prescolara
-pedagogic-curativa e direcziun d'approfundaziun pedagogia curativa da scola)
-FUC 2011, 02; davart la renconuschientscha dals diploms da scolas autas per
-persunas d'instrucziun dal stgalim prescolar e primar FUC 2011, 11; davart la
-renconuschientscha dals diploms da scolas autas per persunas d'instrucziun dal
-stgalim secundar I FUC 2011, 20; cunvegna interchantunala per las
-contribuziuns als custs da las scolas professiunalas spezialisadas (cunvegna
-davart las scolas professiunalas spezialisadas, CSPS) FUC 2011, 28
+renconuschientscha dals diploms da scolas medias spezialisadas, FUC 2007,
+2639; davart la renconuschientscha dals diploms en il sectur da la pedagogia
+speziala (direcziun d'approfundaziun educaziun prescolara pedagogic-curativa e
+direcziun d'approfundaziun pedagogia curativa da scola) FUC 2011, 02; davart
+la renconuschientscha dals diploms da scolas autas per persunas d'instrucziun
+dal stgalim prescolar e primar FUC 2011, 11; davart la renconuschientscha dals
+diploms da scolas autas per persunas d'instrucziun dal stgalim secundar I FUC
+2011, 20; cunvegna interchantunala per las contribuziuns als custs da las scolas
+professiunalas spezialisadas (cunvegna davart las scolas professiunalas
+spezialisadas, CSPS) FUC 2011, 28; da la CDS davart la renconuschientscha e
+la controlla da qualificaziuns professiunalas estras en osteopatia, FUC 2012,
+4089; davart la midada da l'ordinaziun da taxas da la CDS, FUC 2013, 911
 
 4
 
-1-1-2011
+1-4-2013
 
 Renconuschientscha da certificats da scolaziun
 
@@ -298,7 +301,7 @@ decisiun en in reglament da taxas.
 2) il chasti admissibel sa drizza tenor l'art. 4 al. 1 PP (mo pli multa)
 3) midada dals 16 da zercladur 2005
 
-1-1-2011
+1-4-2013
 
 5
 
@@ -367,7 +370,7 @@ da naschientscha e lieu da naschientscha, naziunalitad) da las titularas dal
 
 6
 
-1-1-2011
+1-4-2013
 
 Renconuschientscha da certificats da scolaziun
 
@@ -420,7 +423,7 @@ participaziun al cussegl federal.
 La cunvegna po vegnir desditga mintgamai cun la fin d'in onn chalendar,
 resguardond in termin da 3 onns.
 
-1-1-2011
+1-4-2013
 
 7
 
@@ -465,20 +468,6 @@ Hans Ulrich Stöckling
 Il secretari general
 Hans Ambühl
 
-1) messa en vigur da la CDEP ils 27 d'october 1994 per il 1. da schaner 1995
-2) approvada dal DFI ils 24 da november 1994
-3) las midadas dals 16 da zercladur 2005 èn vegnidas messas en vigur da la
-
-suprastanza per il 1. da schaner 2008
-
-8
-
-1-1-2011
-
-Renconuschientscha da certificats da scolaziun
-
-420.575
-
 Agiunta tenor l'art. 12ter al. 1
 chiropraticantas e chiropraticants
 osteopatas ed osteopats
@@ -488,6 +477,21 @@ tgirunzas e tgirunzs per la tgira psichiatrica da persunas
 malsaunas
 tgirunzas e tgirunzs per la tgira d'uffants malsauns, da
 pagliolancas e d'uffants pitschens
+
+1) messa en vigur da la CDEP ils 27 d'october 1994 per il 1. da schaner 1995
+2) approvada dal DFI ils 24 da november 1994
+3) las midadas dals 16 da zercladur 2005 èn vegnidas messas en vigur da la
+
+suprastanza per il 1. da schaner 2008
+
+8
+
+1-4-2013
+
+Renconuschientscha da certificats da scolaziun
+
+420.575
+
 tgirunzas e tgirunzs per la tgira integrada da persunas malsaunas
 tgirunzas e tgirunzs cun diplom dal nivel I (DNI)
 tgirunzas e tgirunzs cun certificat professiunal da la crusch
@@ -507,6 +511,6 @@ fisioterapeutas e fisioterapeuts
 igienicras ed igienichers da dents
 emploiadas spezialisadas ed emploiads spezialisads da sanadad
 
-1-1-2011
+1-4-2013
 
 9
