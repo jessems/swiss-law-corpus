@@ -1,1419 +1,1199 @@
 ---
 jurisdiction: "FR"
 number: "635.2.1"
-title: "Gesetz betreffend die Einregistrierungsgebühren"
+title: "Gesetz über die Erbschafts- und Schenkungssteuer"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/29012/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/29021/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6128"
 format: "pdf"
 ---
 
 635.2.1
 Loi
-du 4 mai 1934
+du 14 septembre 2007
 
-sur les droits d’enregistrement 1)
-1) La présente loi est en grande partie dépassée :
-
-– seules ses dispositions qui prévoient le prélèvement de droits proportionnels
-sur les libéralités entre vifs ou pour cause de mort ainsi que sur les actes de
-fondation restent applicables (cf. art. 68 al. 1 de la loi du 1.5.1996 sur les
-droits de mutation et les droits sur les gages immobiliers) ;
-– la désignation des autorités compétentes ne correspond pas à la situation
-actuelle et il n’a pas été possible de l’adapter à la nouvelle organisation de
-l’administration cantonale entrée en vigueur le 1.1.2003 ;
-– actuellement, le Service des impôts sur les successions et les donations est
-l’autorité de taxation pour les droits d’enregistrement et pour les centimes
-additionnels communaux ; et le Service financier du district de la Sarine est
-compétent pour l’encaissement des droits d’enregistrement, des centimes
-additionnels communaux et des amendes, ainsi que pour l’octroi de facilités
-de paiement.
+sur l’impôt sur les successions et les donations (LISD)
 
 Le Grand Conseil du canton de Fribourg
-Vu le message du Conseil d’Etat du 19 janvier 1934 ;
+Vu l’article 81 de la Constitution du canton de Fribourg du 16 mai 2004 ;
+Vu le message du Conseil d’Etat du 17 avril 2007 ;
 Sur la proposition de cette autorité,
 
 Décrète :
-TITRE PREMIER
-De l’enregistrement, des droits et de leur application
+CHAPITRE PREMIER
+Dispositions générales
 Art. 1
-1 L’enregistrement est la transcription ou la mention des actes ou des
-contrats dans un registre spécial.
-2 Il assure la conservation des conventions faites sous seing privé.
-3 L’enregistrement est obligatoire pour tous actes et contrats portant
-reconnaissance, condamnation, adjudication de sommes ou de valeurs et
-leur cession ; pour toute transmission de propriété ou d’usufruit de biens
-1
 
-Droits d'enregistrement – L
-
-635.2.1
-
-meubles ou immeubles, soit entre vifs, soit par décès ou ensuite de
-déclaration d’absence ; pour tous actes passés devant notaire ; pour tous
-actes concernant les immeubles ; pour les contrats du droit matrimonial ;
-pour les actes de partage de biens formant une propriété commune ou une
-copropriété, les actes de société et de fondation, les cautionnements, les
-concessions d’exploitation de mines, gravières, carrières et tourbières.
-4 Les actes passés dans le canton sont soumis à l’enregistrement, même
-s’ils doivent produire leur effet hors du canton, de même que les actes
-passés hors du canton, s’ils sont destinés à produire leur effet dans le
-canton.
-5 Sont dispensés de l’enregistrement :
-a) les légalisations de signature et les vidimus ;
-b) les certificats de vie ;
-c) les testaments et les donations à cause de mort, avant leur publication ;
-d) les baux ;
-e) les contrats de crédit non garantis par gage immobilier ;
-f) les ventes de biens meubles, sauf celles qui se rapportent au mobilier
-transmis comme accessoire d’un immeuble ;
-g) les actes soumis aux droits de timbre fédéraux.
-6 Cependant, on peut requérir l’enregistrement de tous actes et contrats.
+Souveraineté
+a) Etat
+L’Etat prélève un impôt sur les successions et les donations.
 Art. 2
-1 Les droits dus pour l’enregistrement des actes et des contrats sont perçus
-d’après les bases et en conformité des règles déterminées par la présente
-loi.
-2 Ils sont fixes ou proportionnels.
+
+b) Communes
+
+1 Les communes peuvent prélever des centimes additionnels à l’impôt sur
+
+les successions et les donations.
+
+2 Les décisions relatives à l’impôt sur les successions et les donations ont
+
+force obligatoire dans la même mesure pour les centimes additionnels.
 Art. 3
-Le droit fixe s’applique aux actes et contrats soumis à l’enregistrement et
-ne donnant pas ouverture au droit proportionnel.
+
+Champ d’application
+a) Impôt
+1 L’impôt est prélevé lorsque :
+a) le défunt ou la défunte avait son dernier domicile dans le canton ou
+lorsque la succession est ouverte dans le canton ;
+b) le donateur ou la donatrice a son domicile ou son siège au regard du
+droit fiscal dans le canton au moment de la libéralité ;
+
+1
+
+Impôt sur les successions et les donations – L
+
+635.2.1
+
+c) le transfert entre vifs ou par succession porte sur des immeubles situés
+dans le canton ou sur des droits grevant de tels immeubles.
+2 Le transfert des actions d’une société immobilière est soumis à l’impôt
+sur les successions et les donations au lieu de domicile du défunt ou de la
+défunte ou du donateur ou de la donatrice conformément à l’alinéa 1 let. a
+et b.
+3 Dans les rapports internationaux, l’impôt est également prélevé lorsque
+des biens mobiliers sis dans le canton sont transmis à titre gratuit et
+doivent être, en vertu d’une convention internationale, imposés dans l’Etat
+du lieu de situation ou de l’établissement stable.
+4 Dans tous les cas, les dispositions énoncées dans les conventions
+internationales sont réservées.
 Art. 4
-1 Le droit proportionnel s’applique aux actes et contrats portant
-reconnaissance, condamnation, adjudication de sommes ou de valeurs et
-leur cession, à toute transmission de propriété ou d’usufruit de biens
-meubles ou immeubles, soit entre vifs, soit par décès ou ensuite de
-déclaration d’absence.
 
-2
+b) Centimes additionnels communaux
 
-Droits d'enregistrement – L
+1 Les centimes additionnels sont dus soit à la commune du lieu du dernier
 
-635.2.1
-
-2 Il est assis sur les valeurs.
-3 Sont assimilés aux mutations d’immeubles, les transferts d’actions ou de
-
-parts, de sociétés anonymes, de sociétés à responsabilité limitée, de
-sociétés coopératives ou de sociétés en commandite par actions
-immobilières au sens de l’article 4 de la loi du 23 mai 1957, conférant à
-l’acquéreur la libre disposition juridique ou économique de l’immeuble.
-4 ...
-5 Le droit proportionnel s’applique également aux acquisitions de parts
-résultant d’un changement de personnes au sein d’une communauté en
-main commune ou d’une modification des parts des personnes composant
-cette communauté, notamment à l’occasion d’un partage.
-6 Sont exceptées les transmissions ou mutations de biens qui s’opèrent en
-ligne directe par suite de décès ou de convention successorale ainsi que
-celles qui s’opèrent entre époux ou entre partenaires enregistrés.
+domicile du défunt ou de la défunte ou du lieu d’ouverture de la
+succession, soit à la commune du domicile ou du siège au regard du droit
+fiscal du donateur ou de la donatrice au moment de la libéralité.
+2 S’il s’agit d’une personne sous tutelle, les centimes additionnels sont dus
+à la commune de son dernier domicile de fait, à l’exclusion de la commune
+de son dernier séjour, à la condition que ce dernier domicile soit situé dans
+le canton.
+3 Si une succession, un legs ou une libéralité porte sur un immeuble, les
+centimes additionnels sont dus proportionnellement à la commune du lieu
+de situation selon la règle de répartition figurant à l’article 23.
 Art. 5
-Les droits fixes et les droits proportionnels sont perçus aux taux réglés par
-le tarif annexé à la présente loi.
-Art. 6
-1 Le droit proportionnel est calculé sur la somme imposable arrondie à la
-dizaine suivante.
-2 Cependant, il ne peut être perçu moins de deux francs pour
-l’enregistrement des actes ou contrats dont les sommes ou valeurs ne
-produiraient pas deux francs de droit proportionnel.
-Art. 7
-1 L’enregistrement est opéré :
 
-–
-–
-
-pour les actes des notaires, sur la base des expéditions ;
-pour les actes des autorités judiciaires soumis à cette formalité, sur la
-base des expéditions ou si celles-ci ne sont pas demandées, sur la base
-d’un extrait exécutoire délivré d’office par le greffier ;
-– pour les adjudications, sur la base du procès-verbal dressé par les
-préposés aux poursuites et aux faillites.
-2 Chaque expédition doit être enregistrée, savoir : la première, pour le droit
-proportionnel ou pour le droit fixe, selon le cas, et chacune des autres
-expéditions pour le droit fixe seulement.
-
-3
-
-Droits d'enregistrement – L
-
-635.2.1
-
-Art. 8
-L’enregistrement d’un contrat de société est opéré sur l’original ; à ce
-défaut, il est enregistré au vu d’un extrait de l’inscription au registre du
-commerce délivré par le fonctionnaire chargé de la tenue du registre.
-Art. 9
-1 Les actes sous seing privé sont enregistrés au vu des originaux.
-2 S’ils sont faits en plusieurs doubles, le premier est enregistré pour le droit
-proportionnel ou le droit fixe, selon le cas, et chacun des autres doubles
-pour le droit fixe.
-Art. 10
-Dans le cas de transmission de biens, l’obligation nominative consentie
-entre les contractants par le même acte ou le même jour, pour la totalité ou
-une partie du prix, ne peut être sujette à un droit particulier
-d’enregistrement, si le transfert des biens a déjà été soumis au paiement du
-droit proportionnel.
-Art. 11
-Lorsque, dans un acte ou contrat, il y a plusieurs dispositions
-indépendantes ou ne dérivant pas nécessairement les unes des autres, il est
-dû, pour chacune d’elles et selon son espèce, le droit particulier prévu au
-tarif.
-Art. 12
-La mutation d’un immeuble au registre foncier, en propriété ou en usufruit,
-de même que tout enregistrement, peut être subordonnée au paiement
-préalable des droits.
-Art. 13
-Aucune succession ni legs ne peuvent être délivrés par l’autorité ou
-l’administrateur d’une succession avant que les droits aient été payés, à
-moins que l’intéressé ne fournisse une sûreté suffisante.
-
-4
-
-Droits d'enregistrement – L
-
-635.2.1
-
-TITRE II
-Des valeurs sur lesquelles le droit proportionnel est assis et de
-l’expertise
-Art. 14
-La valeur de la propriété ou de l’usufruit de biens meubles ou immeubles
-est déterminée, pour la fixation du droit proportionnel comme suit :
-a) pour les créances, pour les constitutions d’hypothèques, pour tous les
-actes ou contrats portant reconnaissance de sommes ou de valeurs, pour
-leur cession ou transport, par le capital exprimé dans l’acte et qui en
-fait l’objet ;
-1
-b)
-pour les ventes et autres transmissions à titre onéreux de biens
-meubles ou immeubles, par le prix exprimé et le capital des charges qui
-peuvent s’ajouter au prix ou par une estimation d’experts dans les cas
-prévus par la présente loi.
-1bis Le droit se calcule également sur toutes autres prestations assumées
-par l’acheteur ou en sa faveur par un tiers, telles que celles découlant
-d’un contrat d’entreprise lié à la vente d’unités de propriété par étages
-ou de la cession de droits d’emption, de préemption et de promesses de
-vente.
-2 Si l’usufruit est réservé par le vendeur, le droit est également dû pour
-le prix total de la vente et pour l’usufruit selon l’échelle suivante :
-1. si l’usufruit est réservé pour la vie du vendeur, il est évalué à la
-moitié du prix de vente ;
-2. si l’usufruit est limité à un temps déterminé, il est évalué au capital
-formé par la rente annuelle estimée au 4 % du capital exprimé dans
-l’acte de vente, multipliée par le nombre des années pendant
-lesquelles l’usufruit est réservé, toutefois sans que l’évaluation
-ainsi faite puisse dépasser la moitié du prix de vente. Il n’est dû
-aucun droit pour la réunion de l’usufruit à la propriété ; mais si
-cette réunion a lieu par cession et que le prix en soit supérieur à
-l’évaluation qui en aura été faite d’après les prescriptions
-précédentes, il sera dû un droit par supplément sur ce qui se
-trouvera excéder cette évaluation. S’il n’est point réservé de prix
-dans l’acte de cession, il n’est pas perçu de droit ;
-c) pour création, cession et transport de rentes viagères ou de contrats
-d’entretien viager, aussi à titre onéreux, par le capital constitué ou
-aliéné ;
-
-5
-
-635.2.1
-
-Droits d'enregistrement – L
-
-d)
-
-1 pour les transmissions de biens entre vifs, à titre gratuit, et celles qui
-
-s’opèrent par décès, par la déclaration des parties ou l’estimation des
-experts, sans distraction des charges pour les biens meubles, et par la
-valeur fiscale au jour du transfert ou de la dévolution, valeur fixée
-conformément à la loi sur les impôts cantonaux directs, sans distraction
-des charges pour les biens immeubles ; mais, dans les deux cas, avec
-déduction des dettes existant au moment de la donation ou du décès.
-1bis Sont ajoutées les dépenses faites depuis la fixation de la valeur
-fiscale immobilière prise en considération, pour l’amélioration et la
-plus-value de l’immeuble et la valeur du travail personnel du
-propriétaire dans ce même but, pour autant que la totalité de ces
-dépenses atteigne 20 % de la valeur fiscale déterminante.
-2 Il n’est rien dû pour la réunion de l’usufruit à la propriété, lorsque le
-droit d’enregistrement a été payé sur la valeur entière de la propriété.
-3 La répartition des droits est faite entre les héritiers, donataires ou
-usufruitiers, de manière que le même capital ne soit pas atteint de deux
-droits ;
-1
-e)
-L’usufruit transmis seul à titre gratuit, entre vifs ou par décès,
-s’évalue à raison d’un capital déterminé conformément à la littera g ciaprès. Le rendement de l’usufruit est fixé aux taux moyens arrêtés par
-le Conseil d’Etat.
-2 Lorsque l’usufruitier qui a payé le droit d’enregistrement pour son
-usufruit, acquiert la nue-propriété, il paie le droit d’enregistrement pour
-la valeur de la propriété, sans qu’il y ait lieu d’y joindre celle de
-l’usufruit ;
-f) 1 pour les échanges, par la valeur fiscale ; si les immeubles objets de
-l’échange n’ont pas une valeur égale, par la valeur la plus élevée, dans
-les deux cas, sans distraction des charges.
-2 Dans le cas où l’une des parties s’engage à payer une soulte ou un
-retour à l’autre, cette soulte ou ce retour sont soumis au même droit
-que les ventes et le droit frappant l’opération de l’échange est calculé
-sur la valeur fiscale la plus faible ;
-g) pour les rentes viagères et les contrats d’entretien viager et autres
-prestations périodiques de toutes espèces, à raison d’un capital
-déterminé comme suit :
-capital correspondant à une rente viagère annuelle immédiate de
-100 francs payable en douze mensualités de 8,333 francs au début de
-chaque mois.(*)
-Age
-
-Hommes
-
-Femmes
-6
-
-635.2.1
-
-Droits d'enregistrement – L
-
-Age
-
-Hommes
-
-Femmes
-
-0
-1
+Objet de l’impôt
+a) En général
+1 Sont soumis à l’impôt sur les successions les transferts de biens par suite
+de succession légale, d’institution d’héritier, de legs, d’affectation à une
+fondation pour cause de mort, de substitution vulgaire ou
+fidéicommissaire, de donation pour cause de mort.
+2 Sont soumis à l’impôt sur les donations les transferts de biens par suite de
+libéralités entre vifs procurant à leur bénéficiaire un enrichissement sans
+contre-prestation équivalente, telles qu'affectation de biens à la création
+d’une fondation ou à une fondation existante, acte constitutif d’entretien
+viager ou de rente viagère, acquisition de certains droits réels restreints ou
+de droits personnels.
+3 Les liquidations anticipées de droits héréditaires, avancements d’hoirie,
+abandons de biens et autres actes entre vifs faits en vue d’une succession
 2
+
+Impôt sur les successions et les donations – L
+
+635.2.1
+
+future, les libéralités entre vifs provenant de pactes successoraux ainsi que
+les pactes de renonciation à succession à titre onéreux sont assimilés aux
+donations.
+Art. 6
+b) En particulier
+Sont soumises à l’impôt sur les successions et les donations :
+a) la constitution de droits d’usufruit ou d’habitation ainsi que la
+constitution et la cession de droits de superficie ;
+b) les remises de dettes faites à un débiteur ou une débitrice solvable ;
+c) la charge si elle constitue une libéralité entre vifs ou pour cause de
+mort en faveur d’un tiers ;
+d) l’acquisition à titre gratuit résultant d’un changement des personnes au
+sein d’une communauté en main commune ou d’une modification des
+parts des personnes composant cette communauté, notamment à
+l’occasion d’un partage ;
+e) les prestations uniques ou périodiques d’assurance versées par suite de
+décès ou échues du vivant du donateur ou de la donatrice, dans la
+mesure où elles ne sont pas imposées au titre de l’impôt sur le revenu ;
+f) toute opération juridique effectuée pour éluder le prélèvement de
+l’impôt et des centimes additionnels.
+Art. 7
+c) Donation mixte
+L’acte juridique à titre onéreux dans lequel la prestation de l’une des
+parties est en disproportion manifeste avec celle de l’autre partie est
+assimilé à une donation pour la différence de valeur entre les deux
+prestations, lorsque cette différence de valeur correspond à l’intention
+d’effectuer une libéralité.
+Art. 8
+
+Exonérations
+
+1 Sont exonérés de l’impôt sur les successions et les donations :
+
+a) la Confédération et ses établissements, dans les limites fixées par la
+législation fédérale ;
+b) l’Etat de Fribourg et ses établissements ;
+c) les communes, les groupements de communes et leurs établissements ;
+d) les corporations ecclésiastiques et les personnes juridiques canoniques
+reconnues de droit public, ainsi que les autres collectivités territoriales
+du canton, et leurs établissements ;
+e) le conjoint ou la conjointe et le ou la partenaire enregistré-e ;
 3
+
+Impôt sur les successions et les donations – L
+
+635.2.1
+
+f) les parents en ligne directe.
+2 Sont également exonérés de l’impôt sur les successions et les donations :
+a) les personnes morales qui bénéficient de l’exonération fiscale selon
+l’article 97 al. 1 let. g et h de la loi du 6 juin 2000 sur les impôts
+cantonaux directs (LICD) en raison des buts de service public, d’utilité
+publique ou cultuel qu’elles poursuivent ;
+b) les institutions de prévoyance professionnelle aux conditions prévues
+par l’article 80 al. 2 de la loi fédérale du 25 juin 1982 sur la
+prévoyance professionnelle vieillesse, survivants et invalidité (LPP) ;
+c) les entreprises de personnes et les personnes morales pour les
+acquisitions de fortune en cas de restructuration au sens des articles 8
+al. 3 et 24 al. 3 et 3quater de la loi fédérale du 14 décembre 1990 sur
+l’harmonisation des impôts directs des cantons et des communes ;
+d) les parents pour les acquisitions de fortune tenant lieu de partage total
+ou partiel, ou consécutives à de telles opérations, lorsqu’elles portent
+sur des objets provenant de ligne directe. Le conjoint ou la conjointe
+survivant-e ou le ou la partenaire enregistré-e survivant-e est également
+exonéré-e lorsqu’il ou elle participe à ces opérations ;
+e) le conjoint ou la conjointe divorcé-e et le ou la partenaire lors de la
+dissolution du partenariat enregistré si les acquisitions de fortune au
+sens de la lettre d portent sur des objets acquis sur la base d’un
+jugement de divorce ou de dissolution du partenariat enregistré ;
+f) le détenteur ou la détentrice de droits de participation revêtant la
+qualité de personne physique pour les acquisitions d’immeubles d’une
+société immobilière, en proportion de ses droits et en cas de liquidation
+totale de la société ;
+g) les bénéficiaires lors de transferts immobiliers déterminés par des
+opérations d’améliorations foncières et visés par le service chargé des
+améliorations foncières 1) ou le service chargé des forêts et de la faune 2)
+ou lors de transferts immobiliers réalisés en vue d’une régularisation
+peu importante de limites dictée par des raisons cadastrales ;
+h) les bénéficiaires de droits de superficie sous forme de servitude
+concédés par une collectivité publique en vue d’une activité sportive,
+culturelle ou sociale et pouvant être assimilés à des subventions ;
+i) les bénéficiaires dans les cas prévus par d’autres dispositions légales.
+3 Pour les personnes morales exonérées selon l’alinéa 2 let. a, l’impôt sera
+prélevé s’il est donné à l’objet de la libéralité une destination différente
+dans les dix ans qui suivent le transfert.
+
 4
 
-2362
-2380
-2375
-2369
-2363
+Impôt sur les successions et les donations – L
 
-2411
-2425
-2421
-2416
-2412
+635.2.1
+
+4
+
+Les institutions établies hors du canton sont exonérées de l’impôt
+lorsqu’elles sont exonérées dans le canton où se trouve leur siège ou
+pourraient l’être selon la présente loi.
+1) Actuellement : Service de l'agriculture.
+2) Actuellement : Service des forêts et de la faune.
+
+Art. 9
+Privilège fiscal
+1 Le transfert d’une part ou d’une entreprise exploitée en la forme
+commerciale peut, sur demande, être exonéré totalement ou partiellement
+de l’impôt sur les successions et les donations si le repreneur a son
+domicile fiscal dans le canton et si l’entreprise sert les intérêts de
+l’économie fribourgeoise.
+2 Si les conditions auxquelles le privilège fiscal est subordonné ne sont pas
+respectées, celui-ci est révocable avec effet rétroactif à la date de l’octroi.
+3 La Direction chargée de l'impôt sur les successions et les donations 1)
+statue à titre définitif après avoir requis le préavis de la Direction chargée
+de la promotion économique 2) et de la commune créancière des centimes
+additionnels.
+4 La demande ne suspend pas le délai de réclamation.
+1) Actuellement : Direction des finances.
+2) Actuellement : Direction de l'économie et de l'emploi.
+
+Art. 10
+Débiteurs ou débitrices
+1 L’impôt et les centimes additionnels sont dus :
+a) par le ou la bénéficiaire de la libéralité entre vifs ;
+b) par l’héritier ou l’héritière et le ou la légataire ;
+c) par la personne grevée, puis par la personne appelée, en cas de
+substitution fidéicommissaire ;
+d) par l’ayant droit, lors de l’acquisition d’un droit réel restreint ou d’un
+droit personnel ;
+e) par le tiers bénéficiaire lors de prestations découlant d’une assurance.
+2 Les héritiers et héritières répondent solidairement, jusqu’à concurrence
+de leur part héréditaire, du paiement de l’impôt et des centimes
+additionnels dus par le défunt ou la défunte.
 
 5
-6
-7
-8
-9
 
-2356
-2349
-2342
-2334
-2326
-
-2407
-2402
-2396
-2390
-2384
-
-10
-11
-12
-13
-14
-
-2318
-2309
-2300
-2290
-2280
-
-2377
-2370
-2363
-2356
-2348
-
-15
-16
-17
-18
-19
-
-2270
-2259
-2249
-2238
-2228
-
-2340
-2332
-2323
-2315
-2306
-
-20
-21
-22
-23
-24
-
-2218
-2207
-2196
-2185
-2172
-
-2296
-2286
-2276
-2266
-2255
-
-7
+Impôt sur les successions et les donations – L
 
 635.2.1
 
-Droits d'enregistrement – L
+CHAPITRE 2
+Assiette de l’impôt
+Art. 11
+En général
+La base de calcul est donnée en règle générale par la valeur vénale des
+biens au moment où naît le droit de taxer.
+Art. 12
 
-Age
+En particulier
+a) Immeubles
+Pour les immeubles, la base de calcul est donnée par la valeur fiscale fixée
+en application de la loi sur les impôts cantonaux directs d’après l’état de
+l’immeuble à la fin de la dernière période fiscale. Est réservée la plusvalue depuis le début de la période fiscale en cours jusqu’au moment où
+naît le droit de taxer.
+Art. 13
 
-Hommes
+b) Biens mobiliers
 
-Femmes
+1 Pour les biens mobiliers qui font partie de la fortune commerciale, la
 
-25
-26
-27
-28
-29
+valeur déterminante est la valeur comptable.
 
-2160
-2146
-2132
-2117
-2101
+2 Le mobilier de ménage usuel, les objets personnels d’usage courant ainsi
 
-2243
-2231
-2219
-2206
-2193
+que les présents d’usage ne sont pas imposables.
+Art. 14
 
-30
-31
-32
-33
-34
+c) Créances et participations
 
-2085
-2068
-2050
-2032
-2013
+1 La base de calcul des créances et des participations cotées en bourse
 
-2179
-2164
-2149
-2133
-2117
+correspond à leur valeur boursière au moment où naît le droit de taxer.
+Pour la base de calcul des créances et des participations non cotées,
+l’article 57 al. 2 et 3 LICD est applicable par analogie.
 
-35
-36
-37
-38
-39
+2
 
-1993
-1972
-1951
-1928
-1905
-
-2100
-2082
-2064
-2045
-2026
-
-40
-41
-42
-43
-44
-
-1881
-1856
-1831
-1804
-1777
-
-2006
-1985
-1964
-1942
-1919
-
-45
-46
-47
-48
-49
-
-1749
-1720
-1691
-1661
-1630
-
-1895
-1871
-1846
-1820
-1793
-
-8
-
-635.2.1
-
-Droits d'enregistrement – L
-
-Age
-
-Hommes
-
-Femmes
-
-50
-51
-52
-53
-54
-
-1598
-1565
-1532
-1499
-1464
-
-1766
-1737
-1708
-1678
-1647
-
-55
-56
-57
-58
-59
-
-1430
-1395
-1360
-1325
-1290
-
-1615
-1583
-1549
-1514
-1479
-
-60
-61
-62
-63
-64
-
-1254
-1219
-1184
-1149
-1114
-
-1443
-1406
-1368
-1330
-1291
-
-65
-66
-67
-68
-69
-
-1079
-1044
-1008
-972
-937
-
-1251
-1210
-1169
-1127
-1085
-
-70
-71
-72
-73
-74
-
-901
-866
-831
-797
-763
-
-1042
-999
-955
-912
-869
-
-9
-
-635.2.1
-
-Droits d'enregistrement – L
-
-Age
-
-Hommes
-
-Femmes
-
-75
-76
-77
-78
-79
-
-730
-698
-666
-635
-604
-
-826
-785
-744
-705
-667
-
-80
-81
-82
-83
-84
-
-573
-543
-515
-489
-464
-
-631
-597
-565
-535
-506
-
-85
-86
-87
-88
-89
-
-440
-418
-397
-377
-359
-
-479
-454
-431
-408
-387
-
-90
-91
-92
-93
-94
-
-341
-324
-308
-293
-279
-
-368
-349
-331
-315
-299
-
-95
-265
-284
-96
-252
-270
-97
-240
-256
-98
-228
-243
-99
-217
-231
-Table tirée de l’ouvrage Stauffer et Schaetzle, IIIe édition 1970 (Table 50
-int. 4 %)
-10
-
-Droits d'enregistrement – L
-
-635.2.1
-
-(*) Pour les rentes payables trimestriellement, semestriellement ou annuellement, au début
-du trimestre, du semestre ou de l’année, le barème est augmenté respectivement de 8, 21
-ou 46.
-Pour les rentes payables mensuellement, trimestriellement, semestriellement ou
-annuellement à la fin du mois, du trimestre, du semestre ou de l’année, le barème est
-diminué respectivement de 8, 16, 29 ou 54.
-
-Les rentes viagères, payables en nature, et les contrats d’entretien
-viager sont évalués selon l’usage local et suivant la condition sociale
-des parties ;
-h) pour les actes et jugements portant condamnation, adjudication ou
-transmission de biens, par le capital des sommes, des intérêts et dépens
-liquidés, par la valeur des meubles et des immeubles, éventuellement
-fixée par experts et, à défaut de cette fixation, pour les immeubles, par
-la valeur fiscale ;
-i) pour les capitaux ou rentes exigibles en vertu d’une police d’assurance
-sur la vie, par le capital versé au bénéficiaire.
 Art. 15
-Si les sommes ou valeurs ne sont pas déterminées dans un acte, un contrat
-ou un jugement donnant lieu au droit proportionnel, les parties sont tenues
-d’y suppléer avant l’enregistrement, par une déclaration estimative,
-certifiée et signée au pied de l’acte.
+d) Biens immatériels
+Pour la base de calcul des biens immatériels, l’article 58 LICD est
+applicable par analogie.
 Art. 16
-1 Si le prix énoncé dans un acte translatif de propriété ou d’usufruit de
-biens immeubles à titre onéreux paraît inférieur à leur valeur vénale, le
-directeur de l’enregistrement, les chefs de bureau ou leurs substituts
-doivent en prévenir la Direction des finances, qui peut ordonner une
-évaluation par experts.
-2 A cet effet, la Direction des finances fait citer le contribuable devant le
-président du tribunal de l’arrondissement dans lequel se trouvent
-l’immeuble ou les immeubles de la plus grande valeur, et demande la
-nomination de trois experts. Ceux-ci sont assermentés et le président fixe
-un délai d’un mois au maximum, dans lequel leur procès-verbal doit être
-remis à la Direction des finances.
-3 Les experts procèdent à l’évaluation. Si aucune majorité ne peut se
-former, l’évaluation moyenne fait règle.
-4 Le procès-verbal d’expertise est notifié au contribuable qui peut recourir
-au Tribunal administratif dans les trente jours.
+e) Prestations d’assurance
+La base de calcul des prestations d’assurance est donnée par la valeur de
+rachat ou la somme d’assurance versée.
 
-11
+6
 
-Droits d'enregistrement – L
+Impôt sur les successions et les donations – L
 
 635.2.1
-
-5 Le Tribunal administratif statue sur le recours et ordonne éventuellement
-
-une seconde expertise, qui devient définitive.
-Les frais de l’expertise sont à la charge du contribuable, lorsque
-l’évaluation excède d’un cinquième au moins le prix énoncé dans le
-contrat.
-7 Le double droit est dû, dans tous les cas, pour l’excédent résultant de
-l’expertise.
-6
 
 Art. 17
-En cas de donation de biens meubles, il est procédé à l’expertise dans la
-forme prévue à l’article précédent, lorsqu’il y a insuffisance d’évaluation
-par les parties ou lorsque les donataires refusent de faire les déclarations
-prescrites.
-TITRE III
-Des délais pour l’enregistrement des actes et pour les déclarations
+f) Substitution fidéicommissaire
+1 Lorsque la personne grevée est tenue de sauvegarder la substance de la
+succession, la base de calcul est donnée par le rendement capitalisé de la
+succession dévolue.
+2 Lorsque la personne grevée acquiert un héritage ou un legs à titre
+définitif, elle est tenue d’acquitter l’impôt ordinaire sur les successions. Le
+montant de l’impôt qui aura déjà été acquitté lui est porté en compte sans
+intérêts.
+3 Lorsque la substitution fidéicommissaire porte sur les biens résiduels, la
+base de calcul est donnée par la valeur des biens dévolus à la personne
+grevée.
+4 Au moment de l’ouverture de la substitution fidéicommissaire, qu’elle
+porte ou non sur les biens résiduels, la base de calcul est donnée par la
+valeur des biens dévolus à la personne appelée.
 Art. 18
-1 Il est accordé un délai de 30 jours pour le dépôt à l’enregistrement des
-actes des notaires, des autorités judiciaires et des offices de poursuite et de
-faillite, soumis à cette formalité. Ce délai ne court pour les actes des
-autorités judiciaires qu’à partir du jour où ils sont devenus définitifs.
-Lorsqu’une autorisation ultérieure est nécessaire et qu’elle ne parvient au
-requérant que postérieurement au délai de 30 jours, l’acte doit être déposé
-dans les cinq jours dès réception de l’autorisation.
-2 Sauf dispense formelle par la Direction de l’enregistrement, les actes
-doivent être enregistrés dans les 45 jours, dès leur dépôt.
-Art. 19
-1 Les actes sous seing privé, portant reconnaissance de sommes ou de
-valeurs, leur cession ou transport, les rentes viagères et les contrats
-d’entretien viager, leur cession ou transport, les actes d’association, les
-contrats de société, les actes qui les modifient, qui en prolongent la durée
-ou en déterminent la dissolution, les partages d’immeubles, sont déposés à
-l’enregistrement dans le délai de 30 jours, dès leur date, s’ils sont passés
-dans le canton.
-2 Les actes passés hors du canton, mais qui sont destinés à produire leur
-effet sur son territoire, sont enregistrés avant qu’il en soit fait usage dans le
-canton, double imposition réservée.
-12
-
-Droits d'enregistrement – L
-
-635.2.1
-
-Art. 20
-Le délai pour les déclarations que les donataires ou héritiers ont à faire des
-biens à eux transmis ou échus par donation entre vifs ou par suite de décès,
-est de 30 jours à compter de l’acceptation expresse ou tacite de la donation
-ou de la succession. Ce délai est fixé à six mois, lorsqu’il s’agit de biens
-appartenant à une succession ouverte hors du canton.
-Art. 21
-Dans les délais fixés par les articles précédents, le jour de la date de l’acte,
-celui de l’ouverture de la succession et celui de la publication des
-dispositions de dernières volontés ne sont pas comptés. Il en est de même
-du dernier jour qui tomberait sur un dimanche ou un jour férié.
-TITRE IV
-Des bureaux où les actes doivent être enregistrés
-Art. 22
-1 Les notaires font enregistrer leurs actes au bureau de l’arrondissement
-dans lequel ils ont leur étude ; les actes ayant pour objet la propriété d’un
-immeuble ou un droit sur un immeuble doivent par contre être enregistrés
-au bureau de l’arrondissement du lieu de situation de l’immeuble.
-2 Les actes et les jugements des autorités judiciaires et les adjudications
-des offices de poursuite et de faillite sont enregistrés au bureau de
-l’arrondissement dans lequel ces autorités ou offices ont leur siège.
-3 Les actes sous seing privé et les actes passés hors du canton peuvent être
-enregistrés dans n’importe quel bureau.
-TITRE V
-Des déclarations qui doivent être faites par les héritiers ou donataires
-Art. 23
-1 Les déclarations faites ensuite de décès ou de donation doivent être
-signifiées au juge de paix par les héritiers ou donataires, leurs tuteurs,
-curateurs ou représentants légaux.
-2 Elles doivent comprendre les biens immobiliers situés dans le canton, les
-droits, actions, obligations, créances, assurances sur la vie et tous autres
-biens mobiliers, de quelque nature qu’ils soient, y compris pour les
-capitaux, le rate d’intérêt couru.
-13
-
-Droits d'enregistrement – L
-
-635.2.1
-
-Art. 24
-1 Les capitaux constitués par des titres inscrits à l’impôt, sont déclarés pour
-la valeur imposable ; il en est de même des autres créances.
-2 Les actions, obligations et autres titres cotés sont déclarés au cours du
-jour.
-Art. 25
-1 Le contribuable qui demande la déduction de dettes doit en fournir un
-état détaillé et les justifier.
-2 Il y a lieu à répartition proportionnelle du passif, lorsque le contribuable
-est soumis à plus d’une souveraineté fiscale.
-TITRE VI
-Du paiement des droits et de ceux qui les doivent
-Art. 26
-Les droits sont payés dans le délai de 30 jours dès la sommation.
-Art. 26bis
-1 Si, en cas de succession, le paiement des droits et centimes additionnels
-dans le délai prévu devait avoir pour le débiteur des conséquences
-particulièrement dures, le bureau d’enregistrement peut accorder un sursis
-ou autoriser des versements par acomptes.
-2 Le sursis et le versement par acomptes peuvent être subordonnés à la
-constitution de sûretés.
-3 Ces dispositions valent aussi pour les droits des communes.
-4 Les décisions concernant le sursis et le versement par acomptes sont
-sujettes à recours à la Direction des finances, qui statue définitivement.
-Art. 26ter
-1 En cas de succession, les droits, les centimes additionnels, les pénalités et
-les intérêts de retard ou l’amende peuvent être remis totalement ou
-partiellement aux débiteurs qui sont tombés dans le dénuement ou qui,
-pour toute autre raison, se trouvent dans une situation telle que le paiement
-aurait pour eux des conséquences trop dures.
-2 Les demandes en remise, motivées par écrit et accompagnées des preuves
-nécessaires, sont adressées à la Direction des finances. Elle statue
-définitivement, sur préavis de l’autorité communale.
-14
-
-Droits d'enregistrement – L
-
-635.2.1
-
-3 La décision sur remise a force obligatoire dans la même mesure pour les
-
-droits communaux.
-Art. 27
-1 Les droits des actes civils, portant reconnaissance de sommes ou valeurs,
-sont supportés par les créanciers et les débiteurs solidairement ; ceux des
-actes judiciaires emportant les mêmes effets, par les débiteurs.
-2 Les droits des actes civils et judiciaires translatifs de propriété ou
-d’usufruit de biens meubles ou immeubles, sont payés par les nouveaux
-possesseurs.
-3 Ceux de tous les autres actes ou contrats le sont par les parties auxquelles
-ils profitent, lorsqu’il n’a pas été stipulé de dispositions contraires.
-Art. 28
-1 Les droits de mutation par décès sont payés par les héritiers ou
-donataires.
-2 Les cohéritiers sont solidaires.
-Art. 29
-1 Lorsque la mutation a pour objet des biens grevés d’usufruit, l’héritier
-paye le droit ; par contre, l’usufruitier lui en sert annuellement l’intérêt au
-taux légal, à partir de la date de la quittance du droit, jusqu’à l’expiration
-de l’usufruit.
-2 Sont de plus réservées les dispositions des articles 765 et 766 CCS
-réglant les rapports entre le propriétaire et l’usufruitier.
-Art. 30
-Lorsque les biens soumis au droit de mutation font l’objet d’une
-substitution, le premier institué paye le droit d’après son degré de parenté.
-Art. 31
-Si la substitution vient à s’ouvrir en faveur de l’appelé, celui-ci rembourse
-au grevé ou à ses héritiers le droit payé ; si l’appelé est soumis
-personnellement à un droit plus fort que le grevé, il est tenu de payer la
-différence.
-Art. 32
-1 Le droit de mutation dû pour un legs est payé par l’héritier, à charge de
-remboursement par le légataire.
-15
-
-Droits d'enregistrement – L
-
-635.2.1
-
-2 Celui-ci n’est pas tenu au remboursement, si la disposition de dernière
-
-volonté met le paiement du droit à la charge de la succession. L’héritier
-n’en fait pas l’avance, si l’objet du legs est en la possession du légataire au
-moment de l’ouverture de la succession.
-Art. 33
-L’héritier qui a fait l’avance du droit n’est tenu de délivrer la chose au
-légataire que contre remboursement du droit.
-Art. 34
-Si le legs est fait à titre onéreux, la charge est déduite pour le légataire,
-mais comptée à celui qui en a le bénéfice.
-TITRE VII
-Pénalités
-Art. 35
-Les notaires, greffiers et préposés qui négligent de déposer à
-l’enregistrement, dans le délai fixé, les actes, contrats ou jugements qu’ils
-sont tenus de présenter à cette formalité, sont passibles, pour chaque
-contravention, d’une amende de 10 à 100 francs.
-2 Le chef du bureau d’enregistrement qui ne procède pas à l’enregistrement
-des actes dans le délai de 45 jours, fixé par l’article 18, est passible de la
-même peine.
+g) Droit d’usufruit, droit d’habitation et prestations périodiques
+La base de calcul des droits d’usufruit et d’habitation ainsi que des
+prestations périodiques est donnée par la capitalisation effectuée d’après
+les tables usuelles ayant cours en matière judiciaire. Pour les droits de
+durée indéterminée concédés à une personne morale, la capitalisation
+s’opère comme pour une rente perpétuelle.
+2 Pour les droits d’usufruit et d’habitation, la capitalisation ne peut excéder
+les trois quarts de la valeur déterminante pour le genre de bien sur lequel le
+droit porte.
+3 Les taux nécessaires pour opérer la capitalisation sont fixés par le Conseil
+d’Etat.
 1
 
+Art. 19
+h) Droit de superficie
+La base de calcul du droit de superficie est donnée par la valeur fiscale de
+l’immeuble sur lequel le droit porte, escomptée selon les tables usuelles
+ayant cours en matière judiciaire et au taux fixé par le Conseil d’Etat.
+Art. 20
+i) A titre subsidiaire
+Si les principes énumérés ci-dessus ne permettent pas de déterminer une
+base de calcul, l’autorité de taxation fixe l’impôt par appréciation, après
+avoir entendu le débiteur ou la débitrice et, au besoin, après avoir fait
+procéder à une expertise.
+
+7
+
+Impôt sur les successions et les donations – L
+
+635.2.1
+
+Art. 21
+Donation mixte
+En cas de donation mixte, la base de calcul est donnée :
+a) pour le transfert d’immeubles appartenant à la fortune privée du cédant
+ou de la cédante, par la valeur fiscale, déduction faite des prestations
+convenues ;
+b) pour le transfert d’une entreprise commerciale ou d’un bien
+appartenant à la fortune commerciale du cédant ou de la cédante, par la
+valeur comptable déterminante pour l’impôt direct, déduction faite des
+prestations convenues ;
+c) pour le transfert de participations dans une société commerciale, par la
+valeur la plus basse entre la valeur proportionnelle du capital propre
+déterminant pour le calcul de l’impôt direct et la valeur des
+participations fixée conformément à l’article 14, déduction faite des
+prestations convenues.
+Art. 22
+Déductions objectives
+1 Sont déduits de la succession, pour le calcul de l’impôt :
+a) les dettes du défunt ou de la défunte, y compris les dettes hypothécaires
+et l’indemnité équitable prévue aux articles 334 et 334bis du code civil
+suisse (CC) ;
+b) les dettes de la succession, tels les frais funéraires jusqu’à un maximum
+fixé par le Conseil d’Etat, les frais de la dévolution, les frais d’entretien
+au sens de l’article 606 CC et les frais d’éducation au sens de l’article
+631 al. 2 CC. Sont exclus les frais en relation avec le partage ;
+c) les legs.
+2 Sont déduites de la libéralité les dettes mises à la charge du ou de la
+légataire et du ou de la donataire.
+3 Si les biens dévolus ou transférés sont grevés d’un droit d’usufruit,
+d’habitation, de superficie ou liés à l’obligation de verser des prestations
+périodiques, la valeur capitalisée de la charge est déduite. Il en est de
+même de la valeur économique des charges et des conditions qui diminuent
+l’enrichissement du ou de la bénéficiaire d’une libéralité entre vifs ou pour
+cause de mort.
+4 Si un droit d’usufruit, d’habitation ou de superficie est constitué en même
+temps que la dévolution ou le transfert du bien grevé, la valeur capitalisée
+de la charge est déduite de la valeur du bien.
+
+8
+
+Impôt sur les successions et les donations – L
+
+635.2.1
+
+Art. 23
+Répartition
+1 Lorsque la succession d’une personne qui, au moment de son décès, était
+domiciliée hors du canton comprend des immeubles situés dans le canton,
+l’impôt est perçu sur la valeur de ces immeubles, déduction faite d’une part
+proportionnelle des dettes de la succession.
+2 Si une succession comprend des immeubles situés hors du canton, ces
+immeubles contribuent au paiement des dettes de la succession, dans la
+proportion de leur valeur.
+3 La même règle est applicable lorsque les centimes additionnels
+concernent plusieurs communes du canton.
+CHAPITRE 3
+Calcul de l’impôt
+Art. 24
+
+Déduction personnelle
+
+1 Il est déduit 5000 francs des libéralités faites à chaque bénéficiaire.
+2 Lorsqu’un ou une bénéficiaire reçoit plusieurs libéralités entre vifs ou
+
+pour cause de mort d’une même personne pendant cinq ans, le montant
+exonéré n’est accordé au total qu’une seule fois.
+Art. 25
+
+Taux
+a) Impôt
+1 L’impôt dû à l’Etat est calculé aux taux d’imposition suivants :
+a) pour les bénéficiaires issus de la deuxième parentèle :
+Frères et sœurs
+
+5,25 %
+
+Neveux et nièces
+
+8,25 %
+
+Petits-neveux et petites-nièces
+
+10,50 %
+
+Descendants des petits-neveux et petites-nièces
+
+12,75 %
+
+b) pour les bénéficiaires issus de la troisième parentèle :
+Oncles et tantes
+
+8,25 %
+
+Cousins et cousines
+
+12,75 %
+
+9
+
+Impôt sur les successions et les donations – L
+
+Descendants des cousins et cousines
+
+635.2.1
+17,25 %
+
+c) pour les autres bénéficiaires avec ou sans degré de parenté :
+Enfants du ou de la conjoint-e ou partenaire enregistré-e,
+enfants placés ou recueillis, et leurs descendants
+
+7,75 %
+
+Personnes faisant ménage commun depuis dix ans au
+moins et ayant le même domicile fiscal
+
+8,25 %
+
+Autres bénéficiaires avec ou sans degré de parenté
+
+22,00 %
+
+2 Pour les personnes faisant ménage commun et ayant le même domicile
+
+fiscal, la communauté de vie doit avoir duré pendant dix ans au moins sans
+discontinuité et exister au moment où naît le droit de taxer. La preuve de la
+durée du ménage commun incombe aux bénéficiaires.
+3 Pour les associations, fondations et autres personnes morales poursuivant
+un but idéal et non exonérées selon l’article 8 al. 2 let. a, l’impôt dû à
+l’Etat est de 3 %.
+Art. 26
+
+b) Centimes additionnels communaux
+
+1 Le taux des centimes additionnels ne peut excéder 70 % de l’impôt.
+2 Est applicable le taux en vigueur lors de la naissance du droit de taxer.
+3 Chaque commune informe le service compétent en matière d’impôt sur
+
+les successions et les donations du taux de ses centimes additionnels ainsi
+que de chaque modification de ce taux avec la date d’entrée en vigueur.
+CHAPITRE 4
+Autorités d’application
+
+Art. 27
+Autorités
+Les autorités d’application sont :
+a) le Conseil d’Etat ;
+b) la Direction chargée de l’impôt sur les successions et les donations 1)
+(ci-après : la Direction) ;
+c) le service compétent en matière d’impôt sur les successions et les
+donations 2) (ci-après : le Service) ;
+d) le service chargé de l’encaissement 3).
+10
+
+Impôt sur les successions et les donations – L
+
+635.2.1
+
+1) Actuellement : Direction des finances.
+2) Actuellement : Service des impôts sur les successions et les donations.
+3) Actuellement : Service financier cantonal.
+
+Art. 28
+
+Attributions
+a) Conseil d’Etat
+Le Conseil d’Etat édicte les dispositions nécessaires à l’exécution de la
+présente loi et exerce la haute surveillance en la matière.
+Art. 29
+
+b) Direction
+
+1 La Direction veille à une application uniforme de la présente loi ; elle
+
+donne les instructions nécessaires aux organes administratifs chargés de
+l’appliquer et peut procéder à des contrôles.
+2 Elle statue :
+a) sur les réclamations dans les cas prévus par la présente loi ;
+b) sur les cas d’exonération prévus à l’article 8 al. 2 let. a à c ;
+c) sur les cas de remise.
+3 Elle prononce les amendes prévues par la présente loi pour les
+contraventions et dénonce au juge pénal ordinaire les cas d’infraction visés
+à l’article 68 al. 1.
+
+Art. 30
+c) Service
+Le Service est autorité de taxation et de rappel pour l’impôt et les
+centimes additionnels.
+2 Il statue d’office sur les cas d’exonération non dévolus à la Direction et
+statue sur les demandes en restitution de l’indu.
+1
+
+Art. 31
+
+d) Service chargé de l’encaissement
+
+1 Le service chargé de l’encaissement recouvre et comptabilise l’impôt, les
+
+centimes additionnels, les intérêts moratoires et les amendes.
+2 Il prélève, pour l’Etat, une commission d’encaissement calculée sur le
+capital des centimes additionnels dus et dont le taux est fixé par le Conseil
+d’Etat.
+3 Il est compétent pour accorder un sursis ou autoriser un versement par
+acomptes et pour requérir l’inscription de l’hypothèque légale.
+
+11
+
+Impôt sur les successions et les donations – L
+
+635.2.1
+
+CHAPITRE 5
+Taxation
+Art. 32
+Droit de taxer
+1 Le droit de taxer naît :
+a) à l’ouverture de la succession, lorsque les biens sont dévolus pour
+cause de mort ;
+b) à l’ouverture de la substitution fidéicommissaire, lorsque les biens sont
+dévolus à la personne appelée ;
+c) au moment de l’exécution de la libéralité, lorsque les biens sont
+dévolus par donation ou par un autre acte entre vifs assimilé à une
+donation ;
+d) au moment de l’avènement de la condition, lorsque la libéralité est
+soumise à une condition suspensive.
+2 La déclaration d’absence est assimilée au décès.
+Art. 33
+
+Impôt sur les successions
+a) Inventaire
+1 La taxation se fait sur la base de l’inventaire officiel de la succession
+établi et communiqué par le ou la juge de paix dans les deux semaines qui
+suivent le décès, compte tenu des dispositions pour cause de mort. Aucun
+inventaire n’est établi lorsque les circonstances permettent de présumer
+que le défunt ou la défunte n’a pas laissé de fortune.
+2 L’inventaire comprend la fortune successorale et mentionne tous les faits
+revêtant une importance pour la taxation. Les articles 197 à 200 LICD sont
+applicables.
+Art. 34
+b) Obligation de renseigner
+Chaque bénéficiaire d’une libéralité pour cause de mort, ou son
+représentant ou organe légal, doit communiquer au Service tous les
+renseignements et toutes les pièces nécessaires pour déterminer l’existence
+et l’étendue de l’impôt à payer.
+2 La même obligation incombe au ou à la notaire pour toutes les
+informations et pièces dont il ou elle a connaissance dans l’exercice de son
+activité professionnelle et qui sont nécessaires pour assurer une taxation
+complète et exacte.
+1
+
+12
+
+Impôt sur les successions et les donations – L
+
+635.2.1
+
+Art. 35
+
+Impôt sur les donations
+a) Déclaration et information
+1 La taxation se fait sur la base de la déclaration faite au Service.
+2 La déclaration doit être faite par chaque bénéficiaire d’une libéralité entre
+vifs dans les trente jours qui suivent l’exécution de la libéralité. Cette
+obligation de déclarer incombe également à l’auteur-e de la libéralité, si le
+ou la bénéficiaire est domicilié-e hors du canton.
+3 Lorsqu’il existe un représentant ou organe légal, les devoirs mentionnés à
+l’alinéa précédent lui incombent.
+4 Le ou la notaire doit informer le ou la bénéficiaire et, le cas échéant,
+l’auteur-e de la libéralité, ou le représentant ou organe légal, de leur
+obligation de faire la déclaration dans les délais.
 Art. 36
-Lorsque les parties n’ont pas payé les droits dans le délai prescrit à l’article
-26, le recouvrement en est poursuivi par les services financiers de district
-contre les parties qui supportent en outre un intérêt moratoire dès
-l’échéance ainsi que les frais de recouvrement. Le taux de l’intérêt
-moratoire correspond à celui qui est fixé en application de l’article 207 al.
-3 de la loi du 6 juin 2000 sur les impôts cantonaux directs.
+
+b) Obligation de renseigner
+
+1 Chaque partie à un acte comportant une libéralité, ou son représentant ou
+
+organe légal, doit communiquer au Service tous les renseignements et
+toutes les pièces nécessaires pour déterminer l’existence et l’étendue de
+l’impôt à payer.
+2 La même obligation incombe au ou à la notaire pour toutes les
+informations et pièces dont il ou elle a connaissance dans l’exercice de son
+activité professionnelle et qui sont nécessaires pour assurer une taxation
+complète et exacte.
 Art. 37
-Les actes sous seing privé, désignés à l’article 19, qui n’ont pas été
-déposés à l’enregistrement dans les délais utiles, sont passibles d’une
-pénalité de 20 % des droits dus.
+
+Collaboration
+
+1 Les autorités administratives et judiciaires de l’Etat et des communes
+
+communiquent sur demande et gratuitement tous les renseignements
+nécessaires à l’application de la présente loi aux autorités chargées de son
+exécution. Elles peuvent signaler spontanément à celles-ci les cas qui
+pourraient avoir fait l’objet d’une imposition incomplète.
+2 Les autorités compétentes en matière d’impôts cantonaux directs
+communiquent sur demande ou spontanément les éléments nécessaires à
+l’application de la présente loi. Ces données peuvent être rendues
+accessibles au moyen d’une procédure d’appel électronique.
+Art. 38
+Taxation d’office
+1 Le Service peut procéder à une taxation d’office, sur la base des éléments
+connus, lorsque, malgré une sommation, il n’est pas donné suite à une
+demande de renseignements ou de pièces ou qu’il n’est pas donné suite à
+une citation à comparaître pour être entendu.
+13
+
+Impôt sur les successions et les donations – L
+
+635.2.1
+
+2 L’application des dispositions pénales est réservée.
+
+Art. 39
+
+Délai – Forme
+
+1 La taxation a lieu en règle générale dans les trente jours qui suivent la
+
+réception de tous les éléments et pièces nécessaires à la taxation ; une
+taxation partielle peut être établie lorsque certains éléments sur lesquels se
+fonde la taxation ne sont pas encore connus.
+2 La taxation fait l’objet d’un bordereau daté et signé contenant la base
+d’imposition, le taux applicable et le montant de l’impôt et des centimes
+additionnels. Lorsque le Service s’écarte de la base de calcul résultant des
+éléments fournis par les parties, il en indique les motifs essentiels. Si la
+taxation est partielle, mention en est faite sur le bordereau.
+3 Le bordereau est adressé au débiteur ou à la débitrice avec l’indication
+d’un délai de paiement de trente jours, des conséquences prévues aux
+articles 50 et 51 et de la voie de droit utilisable.
+Art. 40
+Exonérations
+Pour les cas d’exonération dévolus à la Direction, le Service lui transmet le
+dossier avec son préavis.
+CHAPITRE 6
+Voies de droit
+Art. 41
+
+Réclamation
+a) Décisions sujettes à réclamation
+1 Le débiteur ou la débitrice peut, dans les trente jours dès la notification
+du bordereau, interjeter une réclamation à la Direction.
+2 Une réclamation peut également être interjetée, dans les trente jours,
+contre les décisions relatives au rappel, à une contravention, à une
+restitution de l’indu, à une exonération prise en application de l’article 8 al.
+2 let. a à c ou à l’intérêt moratoire ou rémunératoire.
+Art. 42
+b) Forme et contenu
+La réclamation doit être écrite, brièvement motivée et contenir les
+conclusions du réclamant ou de la réclamante.
+2 L’autorité de réclamation peut accorder un délai supplémentaire pour
+compléter l’exposé des motifs.
+1
+
+14
+
+Impôt sur les successions et les donations – L
+
+635.2.1
+
+3
+
+Les réclamations qui ne contiennent ni conclusions ni motifs sont
+irrecevables.
+Art. 43
+c) Effet suspensif
+La réclamation suspend l’exigibilité de la créance mais non le cours de
+l’intérêt moratoire.
+Art. 44
+
+d) Instruction et décision
+
+1 L’autorité dispose des mêmes compétences que lors de la prise de la
+
+décision attaquée.
+Elle vérifie la décision dans son ensemble, sans être liée par les
+conclusions du réclamant ou de la réclamante, même au désavantage de
+celui-ci ou de celle-ci et sans égard à un éventuel retrait de réclamation.
+Lorsque l’autorité envisage une modification de la décision au détriment
+du réclamant ou de la réclamante, elle l’en avise et lui fixe un délai pour
+présenter ses observations et produire éventuellement de nouveaux moyens
+de preuve.
+3 Les décisions sur réclamation doivent être motivées et indiquer la voie de
+droit utilisable.
+2
+
+Art. 45
+
+Recours
+a) Décisions sujettes à recours
+Les décisions sur réclamation peuvent faire l’objet d’un recours au
+Tribunal cantonal.
+Art. 46
+b) Procédure
+La procédure de recours est régie par le code de procédure et de juridiction
+administrative, sous réserve des dispositions qui suivent.
+Art. 47
+c) Effet suspensif
+Le recours suspend l’exigibilité de la créance mais non le cours de l’intérêt
+moratoire.
+
+Art. 48
+d) Instruction et retrait du recours
+Le président ou la présidente de l’autorité de recours procède à
+l’instruction de la cause. Il ou elle peut déléguer, par voie de compétence
+générale ou spéciale, ses compétences à un autre membre de l’autorité ou à
+un greffier rapporteur ou une greffière rapporteure.
+
+1
+
+15
+
+Impôt sur les successions et les donations – L
+
+635.2.1
+
+2 L’autorité d’instruction dispose des mêmes compétences que l’autorité de
+
+première instance.
+
+3 Lorsque l’autorité envisage une modification de la décision au détriment
+
+du recourant ou de la recourante, elle l’en avise de même que l’autorité
+dont la décision est attaquée et leur fixe un délai pour présenter leurs
+observations et produire éventuellement de nouveaux moyens de preuve.
+4 L’autorité n’est pas liée par un éventuel retrait du recours.
+Art. 49
+Révision
+Les décisions passées en force peuvent être révisées pour les motifs et
+selon la procédure prévus par les articles 188, 189 et 190 LICD applicables
+par analogie.
+CHAPITRE 7
+Perception et garantie
+Art. 50
+
+Délai de paiement – Intérêt moratoire
+
+1 L’impôt et les centimes additionnels doivent être payés au service chargé
+
+de l’encaissement dans un délai de trente jours.
+
+2 Pour l’impôt et les centimes additionnels non payés dans le délai, il est dû
+
+dès l’échéance un intérêt moratoire aux conditions fixées par la Direction.
+Art. 51
+
+Sommation – Poursuite
+
+1 Pour l’impôt et les centimes additionnels non payés dans les trente jours à
+
+partir de l’échéance, le service chargé de l’encaissement notifie une
+sommation au débiteur ou à la débitrice.
+2 Si le paiement n’est pas effectué dans le délai fixé par la sommation, une
+poursuite peut être introduite.
+3 Si le débiteur ou la débitrice n’a pas de domicile en Suisse ou si un
+séquestre a été ordonné sur tout ou partie de ses biens, une poursuite peut
+être introduite sans sommation préalable.
+4 Les frais de perception sont mis à la charge du débiteur ou de la débitrice.
+Art. 52
+Responsabilité
+Les héritiers et héritières sont solidairement responsables, jusqu’à
+concurrence de leur part héréditaire, de la totalité de l’impôt et des
+centimes additionnels grevant la succession, y compris ceux qui grèvent
+les legs.
+1
 
 16
 
-Droits d'enregistrement – L
-
-635.2.1
-
-Art. 38
-Les héritiers ou donataires qui n’ont pas fait, dans les délais prescrits, la
-déclaration des biens à eux transmis, paient à titre d’amende le 5 % du
-droit, par semaine de retard, avec un minimum de cinq francs. Toutefois,
-cette amende n’est due qu’à partir de 15 jours depuis la mise en demeure.
-Art. 39
-La pénalité pour les omissions ou déclarations insuffisantes est égale au
-montant du droit dû pour les objets omis ou insuffisamment déclarés.
-Art. 40
-Les tuteurs, curateurs et représentants légaux supportent personnellement
-les pénalités fixées ci-dessus, lorsqu’ils ont négligé de faire les
-déclarations dans les délais, ou qu’ils ont fait des omissions ou des
-estimations insuffisantes.
-Art. 41
-Si le prix stipulé dans un acte, donnant ouverture au droit proportionnel,
-est inférieur à celui qui a été réellement convenu entre parties, la différence
-est soumise au droit, majoré d’une amende égale à deux fois le droit, à la
-charge de chaque partie contractante.
-Art. 42
-Les pénalités prévues par la présente loi sont prononcées par la Direction
-des finances, sous réserve de recours au Tribunal administratif.
-TITRE VIII
-Obligations spéciales des officiers publics et fonctionnaires
-Art. 43
-1 Les notaires, greffiers et secrétaires des administrations cantonales et
-communales ne peuvent procéder en vertu d’un acte ou contrat soumis à
-l’enregistrement, avant que les mesures en vue de l’enregistrement aient
-été prises, ce sous peine d’une amende de 10 à 50 francs, sans préjudice
-des droits dont l’acte est passible.
-2 Sont exceptés les actes des notaires qui, se rattachant à la même affaire,
-sont stipulés l’un immédiatement à la suite de l’autre, pourvu qu’ils soient
-présentés simultanément à l’enregistrement dans le délai requis.
-
-17
-
-Droits d'enregistrement – L
-
-635.2.1
-
-Art. 44
-1 Les notaires peuvent toutefois procéder, en vertu d’actes sous seing privé
-ou passés hors du canton non enregistrés et les mentionner dans leurs
-actes, mais sous la condition que chacun de ces actes sous seing privé ou
-passés hors du canton demeurera annexé à celui dans lequel il se trouvera
-mentionné et qu’il sera soumis avant cet acte ou en même temps, à la
-formalité de l’enregistrement.
-2 Dans ce cas, les notaires sont personnellement responsables, non
-seulement des droits d’enregistrement, mais encore des amendes
-auxquelles les actes sous seing privé ou passés hors du canton peuvent être
-assujettis.
-Art. 45
-Il est fait mention, dans les pièces créées en vertu d’actes sous seing privé
-ou passés hors du canton et qui sont soumises au droit proportionnel, de la
-quittance des droits payés par une transcription littérale et entière de cette
-quittance, sous peine d’une amende de 10 francs.
-Art. 46
-Les notaires et les greffiers qui délivrent de secondes et subséquentes
-expéditions des actes et jugements assujettis au droit proportionnel, sont
-tenus de faire mention, dans chacune de ces expéditions, de la quittance du
-droit payé pour la première, par une transcription littérale de cette
-quittance, sous peine d’une amende de 10 francs.
-Art. 47
-Dans le cas de fausse mention d’enregistrement, le délinquant est dénoncé
-par le directeur ou les autres employés de l’enregistrement et poursuivi à la
-requête du Ministère public, conformément aux lois pénales.
-Art. 48
-1 Les juges et arbitres, les administrations cantonales et communales,
-appelés à rendre un jugement ou une ordonnance ou à prendre un arrêté ou
-une décision, en vertu d’actes soumis au droit proportionnel et qui n’ont
-pas été enregistrés, les dénoncent en remettant au préposé à
-l’enregistrement, une copie vidimée de la pièce incriminée, aussitôt après
-le prononcé ou la décision, à moins que l’acte original ne puisse être
-produit sans arrêter le cours de la procédure, ce sous peine d’une amende
-de 10 francs.
-
-18
-
-Droits d'enregistrement – L
+Impôt sur les successions et les donations – L
 
 635.2.1
 
 2
 
-Cette disposition est applicable, par analogie, aux préposés aux
-poursuites et aux faillites.
-
-Art. 49
-Les notaires, les greffiers et les préposés aux poursuites et faillites tiennent
-des répertoires sur lesquels ils inscrivent, jour par jour, sans blanc, ni
-interligne et par ordre de numérotation sous peine d’une amende de cinq
-francs pour chaque omission, savoir :
-a) les notaires, tous les actes et contrats qu’ils reçoivent. Sont exceptées
-les dispositions de dernières volontés avant leur publication ;
-b) les greffiers de tribunaux, tous les actes et jugements qui, aux termes
-de la présente loi, doivent être enregistrés sur les expéditions ou si
-celles-ci ne sont pas demandées, sur un extrait exécutoire délivré
-d’office par le greffier ;
-c) les préposés aux poursuites et aux faillites, toutes les adjudications
-d’immeubles ou de titres soumis à l’enregistrement.
-Art. 50
-Une copie des répertoires est transmise à la Direction de l’enregistrement,
-sous peine d’une amende de cinq francs par semaine de retard :
-– pour le 1er trimestre, du 1er au 15 mai ;
-– pour le 2e trimestre, du 1er au 15 août ;
-– pour le 3e trimestre, du 1er au 15 novembre ;
-– pour le 4e trimestre, du 1er au 15 février.
-Art. 51
-Lorsqu’il n’y a point d’acte inscrit dans le répertoire, il en est donné avis,
-sous la même peine, à la Direction de l’enregistrement.
-Art. 52
-Indépendamment de la copie ordonnée par l’article 50, les notaires, les
-greffiers et les préposés aux poursuites et aux faillites sont tenus de
-communiquer leurs répertoires à toute réquisition aux préposés à
-l’enregistrement qui se présentent chez eux pour les vérifier, ce sous peine
-d’une amende de 50 francs, en cas de refus.
-
-19
-
-Droits d'enregistrement – L
-
-635.2.1
+En cas de libéralité entre vifs, le donateur ou la donatrice répond
+solidairement avec le ou la bénéficiaire de la libéralité ; si la libéralité est
+faite à plusieurs personnes en commun, les bénéficiaires sont solidairement
+responsables avec le donateur ou la donatrice, jusqu’à concurrence du
+montant de la part qui leur revient.
 
 Art. 53
-1 Les notaires, préposés aux poursuites et aux faillites, greffiers et les
-secrétaires des administrations cantonales et communales sont tenus de
-communiquer, sans les déplacer, les actes soumis au droit proportionnel,
-dont ils sont dépositaires, aux préposés à l’enregistrement et de leur laisser
-prendre, sans frais, les renseignements, extraits ou copies qui leur sont
-nécessaires pour les intérêts de l’Etat sous peine d’une amende de 50
-francs.
-2 Les préposés à l’enregistrement qui veulent faire ces recherches doivent
-se munir de l’autorisation de la Direction des finances.
+Hypothèque légale
+Lorsque la libéralité entre vifs ou pour cause de mort porte sur un
+immeuble, le paiement de l’impôt, des centimes additionnels et de l’intérêt
+moratoire est garanti par une hypothèque légale sans inscription au registre
+foncier, primant tous les gages immobiliers inscrits.
+2 Si l’hypothèque légale est d’un montant supérieur à 1000 francs, elle
+n’est opposable au tiers de bonne foi que si elle a été inscrite au registre
+foncier dans les six mois à compter de l’entrée en force de la taxation.
+1
+
 Art. 54
-1 Les préposés à l’enregistrement ne peuvent, sous aucun prétexte, même
-
-lorsqu’il y a lieu à expertise, différer l’enregistrement des actes et
-mutations dont les droits ont été payés. Par contre, ils ne sont pas tenus de
-délivrer l’acte au débiteur des droits, tant que ceux-ci ne sont pas payés.
-2 Ils ne peuvent non plus suspendre ni arrêter le cours de la procédure, en
-retenant les actes. Cependant, si un acte, dont il n’y a pas de minute,
-contient des renseignements propres à faciliter la découverte des droits
-proportionnels dus, le bureau d’enregistrement a la faculté d’en prendre
-une copie et de faire certifier celle-ci conforme à l’original, par le
-fonctionnaire qui la détient.
-3 En cas de refus, il peut retenir l’acte pendant 24 heures, pour s’en
-procurer une copie vidimée.
-4 Cette disposition est applicable aux actes sous seing privé, quand ils sont
-présentés à l’enregistrement.
+Sursis et acomptes
+1 Si le paiement, dans le délai prévu, de l’impôt, des centimes additionnels
+ou de l’amende prononcée par la Direction devait avoir pour le débiteur ou
+la débitrice des conséquences particulièrement dures, le service chargé de
+l’encaissement peut accorder, sur demande motivée, un sursis ou la
+possibilité d’effectuer un versement par acomptes. L’intérêt moratoire
+reste dû.
+2 Les décisions concernant les facilités de paiement ne peuvent être
+contestées au moyen des voies de droit ordinaires.
 Art. 55
-1 La quittance de l’enregistrement est apposée sur l’acte enregistré.
-2 Le préposé à l’enregistrement y exprime, en toutes lettres, la date de
-l’enregistrement et la somme des droits perçus, puis, en chiffres, le
-numéro, le folio du registre et l’article du tarif appliqué.
-3 Lorsque l’acte renferme plusieurs dispositions donnant ouverture chacune
-à un droit particulier, il les indique sommairement dans sa quittance et y
-énonce distinctement la quotité de chaque droit perçu, sous peine d’une
-amende de 5 à 10 francs pour chaque omission.
 
-20
+Dation en paiement
 
-Droits d'enregistrement – L
+1 Moyennant accord de l’Etat et du débiteur ou de la débitrice de l’impôt et
+
+des centimes additionnels, ceux-ci peuvent être acquittés totalement ou
+partiellement au moyen de biens culturels. En cas d’accord, l’Etat verse les
+centimes additionnels à la commune créancière.
+2 Est réputé bien culturel tout bien meuble tel qu'œuvre d’art, livre, objet
+de collection ou document, dans la mesure où il présente une haute valeur
+artistique, historique ou scientifique. Le paiement de l’impôt et des
+centimes additionnels au moyen d’immeubles est exclu.
+3 Il n’est pas nécessaire que le bien dont la mise en paiement est proposée
+fasse partie de la succession ou de la donation soumise à l’impôt.
+4 La procédure est réglée par le Conseil d’Etat.
+
+17
+
+Impôt sur les successions et les donations – L
 
 635.2.1
 
 Art. 56
-Les bureaux d’enregistrement doivent être ouverts au public aux heures
-fixées par les règlements, sous peine, pour le chef du bureau, d’être rendu
-responsable des conséquences du défaut d’enregistrement des actes
-présentés.
+Remise
+1 Exceptionnellement, l’impôt, les centimes additionnels et l’intérêt
+moratoire peuvent, sur demande, être remis totalement ou partiellement à
+la personne débitrice qui est tombée dans le dénuement ou qui, pour toute
+autre raison, se trouve dans une situation telle que le paiement aurait pour
+elle des conséquences trop dures.
+2 La demande en remise doit être écrite, motivée et accompagnée des
+preuves nécessaires.
+3 La Direction statue à titre définitif, au besoin après avoir requis le préavis
+de la commune créancière des centimes additionnels.
+4 La demande en remise ne suspend pas le délai de réclamation.
 Art. 57
-1 Les bureaux d’enregistrement peuvent délivrer aux parties des copies,
-certifiées conformes, des actes sous seing privé enregistrés. Toutefois, ils
-ne peuvent délivrer des extraits aux tiers, ni leur laisser faire des
-recherches dans les registres que sur une ordonnance du président du
-tribunal.
-2 Il leur est payé, pour les recherches, 50 centimes par quart d’heure, et
-pour les extraits, 1 franc par page, outre le droit de timbre.
-3 A l’exception des émoluments prévus par le présent article, les
-fonctionnaires et employés de l’enregistrement ne peuvent rien exiger pour
-l’accomplissement des devoirs que leur impose la présente loi.
+Rappel
+1 Lorsque, en raison de faits ou de moyens de preuve que l’autorité
+compétente ne pouvait pas connaître, une taxation définitive est restée
+incomplète, même en l’absence de faute du débiteur ou de la débitrice, le
+Service procède au rappel de l’impôt et des centimes additionnels.
+2 L’application des dispositions pénales est réservée.
 Art. 58
-1 Les officiers d’état civil ont l’obligation d’aviser le juge de paix du cercle
-et le bureau d’enregistrement du domicile du défunt, de tous les décès
-inscrits dans leurs registres. Ces avis doivent être expédiés immédiatement
-après l’inscription du décès.
-2 Ils doivent indiquer si le défunt a des parents en ligne directe.
-3 Ils adressent, dans les huit premiers jours de chaque mois à la Direction
-de l’enregistrement, l’avis de tous les décès survenus pendant le mois
-précédent dans leur arrondissement. S’il n’y a pas eu de décès pendant le
-mois, avis en est donné dans le même délai.
+
+Demande en restitution de l’indu
+
+1 La personne débitrice peut, sur demande formulée par écrit, motivée et
+
+adressée au Service, obtenir la restitution de l’impôt, des centimes
+additionnels, de l’intérêt moratoire ou d’une amende qu’elle a payés :
+a) lorsque l’opération soumise à prélèvement est frappée d’annulation
+judiciaire ;
+b) lorsque, en cas de libéralité entre vifs, les parties ont annulé l’opération
+soumise à prélèvement et que la personne débitrice apporte la preuve
+que les conditions d’une cause légale de nullité ou d’annulabilité sont
+réunies ;
+c) lorsque la décision en vertu de laquelle elle a payé est annulée ou
+modifiée par suite de réclamation, de recours ou de révision ;
+d) lorsque, par erreur, elle a payé ce qu’elle ne devait pas ou plus qu’elle
+ne devait ;
+e) lorsque les conditions posées par l’article 86 de la loi fédérale du 11
+avril 1889 sur la poursuite pour dettes et la faillite sont remplies.
+2 La restitution n’a pas lieu lorsqu’il se révèle que l’opération ayant fondé
+le prélèvement comprend une soustraction commise intentionnellement.
+
+18
+
+Impôt sur les successions et les donations – L
+
+635.2.1
+
+3 Les montants qui sont restitués portent intérêts rémunératoires dès le jour
+
+du paiement aux conditions fixées par la Direction.
+
 Art. 59
-1 Toute personne physique ou morale, non liée par un secret professionnel,
-domicilié dans le canton, dépositaire de numéraire, créances, titres,
-marchandises, en un mot de valeurs imposables appartenant, ou présumées
-appartenir à une succession ou faisant partie d’une donation pour cause de
-mort, donnant ouverture aux droits, en adresse l’état circonstancié au juge
-de paix dans les 10 jours, dès le moment où le décès lui est connu, ce sous
-peine d’une amende de 10 à 5000 francs.
+Force exécutoire
+Les décisions définitives prises en application de la présente loi portant
+obligation de payer une somme d’argent sont assimilées aux jugements
+exécutoires au sens de l’article 80 de la loi fédérale du 11 avril 1889 sur la
+poursuite pour dettes et la faillite.
+CHAPITRE 8
+Dispositions pénales
+Art. 60
+
+Contraventions
+a) Inobservation de prescriptions d’ordre
+1 La personne qui, malgré une sommation et sans qu’il y ait soustraction ni
+tentative de soustraction, enfreint intentionnellement ou par négligence
+notamment les obligations qui lui incombent dans la procédure
+d’établissement d’inventaire (art. 33 al. 2) ou l’obligation de renseigner
+(art. 34 et 36) est passible d’une amende de 1000 francs au plus.
+2 Dans les cas graves ou de récidive, l’amende est de 10 000 francs au
+plus.
+Art. 61
+
+b) Inobservation du devoir de déclarer ou d’informer
+
+1 La personne qui, intentionnellement ou par négligence et sans qu’il y ait
+
+soustraction ni tentative de soustraction, enfreint l’obligation de déclarer
+dans le délai légal une opération soumise à l’impôt (art. 35 al. 2 et 3) est
+passible d’une amende de 1000 francs au plus.
+2 La personne qui, intentionnellement ou par négligence et sans
+participation à soustraction, enfreint son devoir d’informer le ou la
+bénéficiaire ou l’auteur-e de la libéralité de son obligation d’annoncer dans
+le délai légal une opération soumise à l’impôt (art. 35 al. 4) est passible
+d’une amende de 1000 francs au plus.
+3 Dans les cas graves ou de récidive visés aux alinéas 1 et 2, l’amende est
+de 10 000 francs au plus.
+Art. 62
+
+c) Soustraction
+aa) Commission
+1 Est puni-e de l’amende :
+
+19
+
+Impôt sur les successions et les donations – L
+
+635.2.1
+
+a) le débiteur ou la débitrice qui, intentionnellement ou par négligence,
+fait en sorte qu’une taxation ne soit pas effectuée alors qu’elle devrait
+l’être, notamment en n’annonçant pas une opération ou la réalisation
+d’une condition fondant un prélèvement, ou qu’une taxation entrée en
+force soit incomplète ;
+b) le débiteur ou la débitrice qui, intentionnellement ou par négligence,
+obtient une restitution d’impôt illégale ou une remise d’impôt
+injustifiée.
+2 L’amende est fixée au montant allant au maximum à deux fois celui de
+l’impôt soustrait.
+3 Lorsque le débiteur ou la débitrice annonce spontanément la soustraction,
+l’amende est en règle générale réduite jusqu’à la moitié de l’impôt
+soustrait.
+4 L’impôt et les centimes additionnels sont dus en plus de l’amende.
+Art. 63
+
+bb) Tentative
+
+1 Le débiteur ou la débitrice qui tente de commettre une soustraction est
+
+puni-e d’une amende.
+
+2 L’amende est fixée au montant allant jusqu’aux deux tiers de la peine qui
+
+serait infligée si la soustraction avait été consommée.
+
+Art. 64
+cc) Instigation et complicité
+La personne qui, intentionnellement, incite autrui à commettre une
+soustraction ou lui prête assistance est passible, si la soustraction a été
+commise et indépendamment de la peine encourue par le débiteur ou la
+débitrice, d’une amende de 10 000 francs au plus. Dans les cas graves ou
+de récidive, l’amende est de 20 000 francs au plus.
+2 En outre, le paiement solidaire de l’impôt et des centimes additionnels
+soustraits pourra être exigé de la personne instigatrice ou complice.
+1
+
+Art. 65
+
+d) Dissimulation ou distraction de biens successoraux dans une
+procédure d’inventaire
+1 Est punie de l’amende :
+a) la personne qui, en sa qualité d’héritier, de représentant des héritiers,
+d’exécuteur testamentaire ou de tiers, dissimule ou distrait des biens
+successoraux dont elle est tenue d’annoncer l’existence dans la
+procédure d’inventaire, dans le dessein de les soustraire à l’inventaire ;
+b) la personne qui incite à un tel acte ou y prête son assistance ou le
+favorise.
+20
+
+Impôt sur les successions et les donations – L
+
+635.2.1
+
+2 L’amende est de 10 000 francs au plus ; elle est de 50 000 francs au plus
+
+dans les cas graves ou de récidive.
+
+3 La tentative de dissimulation ou de distraction des biens successoraux est
+
+également punissable. Une peine plus légère que celle qui est encourue en
+cas d’infraction consommée peut être prononcée.
+
+Art. 66
+e) Personnes morales
+Lorsqu’une contravention a été commise au profit d’une personne
+morale, celle-ci est punie d’une amende.
+2 Lorsqu’une personne morale a incité, prêté assistance ou participé, dans
+l’exercice de son activité, à la soustraction commise par un tiers, l’article
+64 lui est applicable par analogie.
+3 La poursuite pénale des organes ou des représentants de la personne
+morale en vertu de l’article 64 est réservée.
+1
+
+Art. 67
+
+f) Procédure
+
+1 La Direction informe de l’ouverture de la procédure l’auteur-e présumé-e
+
+d’une contravention à la présente loi et l’invite à présenter ses
+observations.
+2 Elle fixe le montant de l’amende en tenant compte du degré de
+culpabilité, des circonstances de l’acte et des conditions personnelles.
+3 Elle notifie sa décision au contrevenant ou à la contrevenante, avec
+indication de la voie de droit utilisable.
+Art. 68
+
+Délit
+a) Usage de faux
+1 La personne qui, dans le but de commettre une soustraction d’impôt ou
+de centimes additionnels, fait usage de titres faux, falsifiés ou inexacts
+quant à leur contenu est punie d’une peine privative de liberté de trois ans
+au plus ou d’une peine pécuniaire.
+2 La répression de la soustraction de l’impôt et des centimes additionnels
+est réservée.
+Art. 69
+
+b) Autorité – Règles applicables
+
+1 L’infraction visée à l’article 68 al. 1 est de la compétence du juge pénal
+
+ordinaire.
+Les dispositions générales du code pénal suisse ainsi que la loi
+d’organisation judiciaire et le code de procédure pénale sont applicables,
+sous réserve des règles spéciales figurant aux articles 75 et 76.
+
+2
 
 21
 
-Droits d'enregistrement – L
+Impôt sur les successions et les donations – L
 
 635.2.1
 
-2 La même amende est applicable aux personnes physiques ou morales, qui
+CHAPITRE 9
+Prescription et péremption
+Art. 70
 
-refusent de déclarer au juge de paix les biens appartenant ou présumés
-appartenir à une succession.
-Art. 60
-Dans les 30 jours qui suivent l’ouverture des dispositions de dernières
-volontés et la stipulation des donations, les notaires remettent au bureau
-d’enregistrement du domicile du défunt ou du donateur copie de la partie
-des testaments et des donations sujettes au droit de mutation.
-Art. 61
-Les greffiers des tribunaux remettent au bureau d’enregistrement, dans les
-30 jours qui suivent leur publication, la copie des dispositions des
-testaments oraux donnant ouverture au même droit.
-Art. 62
-1 Dans les 48 heures qui suivent l’avis reçu, en vertu des prescriptions de
-l’article 58, le juge de paix dresse inventaire de toutes les valeurs
-imposables de la succession, non compris toutefois les immeubles portés
-au registre foncier.
-2 Dans les cas urgents, le juge doit procéder immédiatement à l’apposition
-des scellés.
-3 Il fait procéder à l’évaluation de tous les biens mobiliers, au besoin par
-des taxateurs assermentés.
-4 Si dans le délai de trois mois, dès le décès de son conjoint, l’époux
-survivant n’a pas exercé le droit d’option prévu à l’article 462 al. 1 CCS, le
-juge de paix, après une dernière sommation, dresse inventaire des biens du
-défunt, aux frais de la succession et l’époux survivant paie les droits
-comme s’il avait opté pour le quart de la propriété.
-Art. 63
-Les héritiers ou donataires doivent payer les droits dans le délai de trente
-jours dès l’avis de la fixation ; passé ce délai, il est dû un intérêt moratoire,
-les frais de recouvrement étant au surplus à la charge des débiteurs. Le
-taux de l’intérêt moratoire correspond à celui qui est fixé en application de
-l’article 207 al. 3 de la loi du 6 juin 2000 sur les impôts cantonaux directs.
-Art. 64
-Les contraventions aux articles 58, 60, 61 et 62 sont punies d’une amende
-de 5 francs par semaine de retard.
+Impôt et centimes additionnels
+a) Taxation
+1 Le droit de taxer se prescrit par cinq ans à compter du jour de l’ouverture
+de la succession ou de l’exécution de la libéralité.
+2 Il se périme par dix ans à compter de ce jour, sous réserve d’un délai plus
+long du droit de sanctionner.
+Art. 71
+b) Rappel
+Le droit de procéder au rappel de l’impôt et des centimes additionnels se
+périme par dix ans à compter du jour où la taxation est devenue définitive,
+sous réserve d’un délai plus long du droit de sanctionner.
+Art. 72
+
+c) Créances
+
+1 La créance d’impôt et celle des centimes additionnels se prescrivent par
+
+cinq ans à compter du jour où elles sont devenues exigibles.
+
+2 La péremption est acquise par dix ans à compter de ce jour.
+
+Art. 73
+d) Restitution de l’indu
+Le droit de demander la restitution de l’indu se périme par dix ans à
+compter du jour du paiement.
+Art. 74
+e) Suspension et interruption de la prescription
+L’article 151 al. 2 et 3 LICD est applicable par analogie à la suspension et
+à l’interruption de la prescription.
+Art. 75
+
+Infractions
+a) Droit de sanctionner
+1 Le droit de sanctionner les infractions prévues aux articles 60 et 61 se
+périme par cinq ans à compter de la commission de l’infraction.
+2 Il se périme par quinze ans pour les infractions prévues aux articles 62 à
+69.
+
 22
 
-Droits d'enregistrement – L
+Impôt sur les successions et les donations – L
 
 635.2.1
 
-Art. 65
-L’arrêté d’exécution détermine les devoirs des juges de paix, des chefs de
-bureaux d’enregistrement pour l’inventaire des biens imposables, leur
-évaluation et le paiement des droits ; il prévoit pour les cas de
-contravention la même peine que celle déterminée par l’article précédent.
-Art. 66
-1 Les bureaux d’enregistrement envoient au receveur d’Etat la recette du
-mois, accompagnée d’un bordereau des droits perçus, au plus tard jusqu’au
-cinq du mois suivant.
-2 Un double de ce bordereau, portant quittance de la recette d’Etat et le
-tableau des recettes journalières de l’enregistrement sont adressés chaque
-mois à la Direction de l’enregistrement, sous peine d’une amende de 40 à
-100 francs pour chaque mois de retard.
-Art. 67
-1 La Direction de l’enregistrement compare ces états avec ceux qui lui sont
-parvenus en conformité des dispositions des articles 50, 58 et 66.
-2 Elle avise la Trésorerie des perceptions opérées par les receveurs et veille
-à ce que les actes en retard soient enregistrés et à ce que, s’il y a lieu, les
-contrevenants soient soumis aux amendes encourues.
-Art. 67a
-Le Service cantonal des contributions communique sur demande les
-éléments nécessaires à l’application de la présente loi. Ces données
-peuvent être rendues accessibles au moyen d’une procédure d’appel
-électronique.
-TITRE IX
-Des droits acquis et des prescriptions
-Art. 68
-Les droits d’enregistrement perçus régulièrement ne peuvent être restitués,
-si la cause juridique de l’acte enregistré existait valablement au moment de
-l’enregistrement.
+Art. 76
+b) Amendes
+1 Les amendes prononcées en application des articles 60 à 69 se prescrivent
+par cinq ans à compter du jour où le prononcé est devenu définitif ;
+l’article 74 est applicable.
+2 La péremption est acquise par dix ans à compter du jour où le prononcé
+est devenu définitif.
+CHAPITRE 10
+Dispositions finales
+Art. 77
+Droit transitoire
+Le prélèvement de l’impôt et des centimes additionnels pour les
+successions ouvertes avant l’entrée en vigueur de la présente loi ainsi que
+pour les libéralités dont l’exécution a eu lieu avant l’entrée en vigueur de
+la présente loi demeure régi par la loi et le tarif sur les droits
+d’enregistrement.
+2 Les dispositions de la présente loi concernant la procédure de taxation et
+la perception de l’impôt s’appliquent dès l’entrée en vigueur de la présente
+loi, même lorsque la succession a été ouverte ou la libéralité exécutée
+avant son entrée en vigueur.
+3 Les infractions fiscales commises avant l’entrée en vigueur de la présente
+loi sont jugées d’après la législation antérieure, à moins que l’application
+des nouvelles dispositions ne conduise à une sanction moins sévère.
+1
+
+Art. 78
+
+Modifications
+a) Loi sur les impôts communaux
+La loi du 10 mai 1963 sur les impôts communaux (RSF 632.1) est
+modifiée comme il suit :
+…
+Art. 79
+
+b) Loi sur les droits de mutation et les droits sur les gages
+immobiliers
+er
+La loi du 1 mai 1996 sur les droits de mutation et les droits sur les gages
+immobiliers (RSF 635.1.1) est modifiée comme il suit :
+…
 
 23
 
-Droits d'enregistrement – L
+Impôt sur les successions et les donations – L
 
 635.2.1
 
-Art. 69
-Il y a prescription, après deux années, à compter du jour de
-l’enregistrement, pour toute demande des parties, en restitution de droits
-perçus irrégulièrement.
-Art. 70
-1 Il y a prescription également pour la demande des droits :
-a) après deux ans, dès le jour de l’enregistrement, s’il s’agit d’un droit
-non perçu sur une disposition particulière d’un acte ou d’un
-supplément sur une perception insuffisamment faite ;
-b) après cinq ans, dès le jour de l’enregistrement, s’il s’agit d’une fausse
-évaluation, à constater par une expertise ou d’une omission de biens,
-dans une déclaration faite après décès ;
-c) après 20 ans, dès le jour du décès, pour les successions non déclarées ;
-d) après 10 ans, dès la création de l’acte, pour tous les autres droits.
-2 La preuve de la date incombe au débiteur des droits.
-TITRE X
-Bordereaux, voies de droit et perception
-Art. 71
-Les bordereaux des droits à payer sont dressés et communiqués par les
-chefs des bureaux d’enregistrement dans les cinq jours, dès le dépôt de
-l’acte ; ceux qui concernent les successions et donations sont établis par la
-Direction de l’enregistrement, sur la base d’un projet élaboré par le chef du
-bureau d’enregistrement et transmis par lui aux intéressés.
-Art. 72
-Le contribuable peut, dans les trente jours dès la notification du bordereau
-des droits à payer, interjeter une réclamation à la Direction des finances.
-Art. 73
-Les décisions sur réclamation sont sujettes à recours au Tribunal
-administratif.
+Art. 80
+
+c) Loi sur l’impôt destiné à compenser la diminution de l’aire
+agricole
+La loi du 28 septembre 1993 sur l’impôt destiné à compenser la diminution
+de l’aire agricole (RSF 635.6.1) est modifiée comme il suit :
+…
+Art. 81
+Abrogations
+Sont abrogés :
+a) la loi du 4 mai 1934 sur les droits d’enregistrement (RSF 635.2.1) ;
+b) le tarif du 4 mai 1934 des droits d’enregistrement (RSF 635.2.10) ;
+c) la directive du 24 juin 2003 portant sur l’application de l’article 16 let.
+b du tarif des droits d’enregistrement (RSF 635.2.106).
+Art. 82
+
+Entrée en vigueur et referendum
+
+1 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi. 1)
+2
+
+La présente loi est soumise au referendum législatif. Elle n’est pas
+soumise au referendum financier.
+1) Date d’entrée en vigueur : 1er janvier 2008 (ACE 6.11.2007).
 
 24
-
-Droits d'enregistrement – L
-
-635.2.1
-
-Art. 73a
-La procédure de réclamation, de recours et de révision est régie par
-l’application analogique des dispositions de la loi sur les droits de mutation
-et les droits sur les gages immobiliers relatives aux voies de droit et, au
-surplus, par le code de procédure et de juridiction administrative.
-Art. 74
-1 Les bureaux d’enregistrement sont chargés de la perception des droits et
-des pénalités.
-2 La réclamation et le recours suspendent l’exigibilité de la créance mais
-non pas le cours de l’intérêt moratoire prévu à l’article 36.
-Art. 75
-Les droits d’enregistrement dus à l’Etat et aux communes et les centimes
-additionnels sont garantis par une hypothèque légale sans inscription,
-primant tous les gages immobiliers inscrits.
-TITRE XI
-Des actes qui sont exempts des droits d’enregistrement
-Art. 76
-Sont exempts du paiement des droits :
-a) les transferts immobiliers visés à l’article 9 let. e de la loi du 1er mai
-1996 sur les droits de mutation et les droits sur les gages immobiliers,
-aux conditions prévues par cette disposition;
-b) ...
-c) la rente ou l’entretien viagers constitués par donation ou disposition de
-dernières volontés, lorsque le débiteur de la rente ou de l’entretien
-viagers a payé le droit de mutation pour les biens transmis à charge de
-payer la rente ou l’entretien viagers ;
-d) la constitution de rentes ou d’entretien viagers, créés en extinction d’un
-usufruit qui a déjà été soumis au droit proportionnel, pour autant que
-leur valeur n’est pas supérieure à celle de l’usufruit, auquel cas, il y a
-lieu de liquider les droits sur l’excédent de cette valeur ;
-e) les transferts immobiliers déterminés par des opérations
-d’améliorations foncières et visés par le Service des améliorations
-foncières ou l’inspection cantonale des forêts, ainsi que les transferts
-
-25
-
-Droits d'enregistrement – L
-
-f)
-
-g)
-h)
-
-i)
-
-j)
-
-k)
-l)
-
-635.2.1
-
-de propriétés réalisés en vue d’une régularisation peu importante de
-limites dictées par des raisons cadastrales ;
-les acquisitions tenant lieu de partage total ou partiel entre parents, ou
-consécutives à de telles opérations, lorsqu’elles portent sur des objets
-provenant de ligne directe ;
-ces acquisitions sont par ailleurs exonérées lorsqu’elles sont opérées
-entre ces parents et le conjoint ou le partenaire enregistré survivant ;
-elles sont également exonérées si elles sont opérées entre ces parents et
-le conjoint divorcé lorsqu’elles portent sur des objets acquis sur la base
-d’un jugement de divorce, ou entre ces parents et le partenaire
-enregistré après dissolution du partenariat, lorsqu’elles portent sur des
-objets acquis sur la base de la liquidation des biens découlant de la
-dissolution du partenariat ;
-les acquisitions résultant d’un partage entre indivis (art. 336 CCS) ou
-entre cohéritiers (art. 602 CCS);
-1 les donations entre vifs ou par décès, d’une valeur qui n’excède pas
-1000 francs, faites en faveur de personnes indigentes et celles
-n’excédant pas 100 francs faites en faveur de filleuls, d’employés et
-domestiques du donateur.
-2 ...
-1 ...
-2 Les mutations en propriété ou en usufruit de biens meubles ou
-immeubles qui s’effectuent ensuite de donation entre vifs ou par décès,
-en faveur des communes, des corporations ecclésiastiques et des
-personnes juridiques canoniques reconnues de droit public, des
-fondations ou établissements destinés à être perpétués et créés dans un
-but reconnu d’utilité publique par l’Etat, ainsi que les prestations
-initiales ou ultérieures en faveur d’institutions de prévoyance et de
-retraite reconnues comme telles par l’autorité de surveillance
-cantonale, pour autant que ces bénéficiaires ont leur siège dans le
-canton ou dans un canton assurant la réciprocité.
-3 S’il est donné une destination différente à la donation, les droits
-seront perçus;
-les acquisitions faites par la Confédération et les établissements
-fédéraux si les lois spéciales le prévoient ainsi que les acquisitions
-faites par l’Etat de Fribourg;
-...
-les transferts juridiques d’immeubles d’une société immobilière à un
-détenteur de droits de participation revêtant la qualité de personne
-26
-
-635.2.1
-
-Droits d'enregistrement – L
-
-physique, en proportion de ses droits et en cas de liquidation totale de
-la société;
-m) ...
-TITRE XII
-Organisation des bureaux d’enregistrement
-Art. 77
-Les conservateurs
-d’enregistrement.
-
-du
-
-registre
-
-foncier
-
-sont
-
-chefs
-
-des
-
-bureaux
-
-Art. 78
-...
-Art. 79
-Les professions de notaire et d’avocat, ainsi que les fonctions de greffier et
-de préposé aux poursuites et aux faillites sont incompatibles avec tout
-emploi dans l’enregistrement.
-Art. 80
-Le directeur de l’enregistrement est spécialement chargé de la surveillance
-des bureaux d’enregistrement et de l’application de la présente loi. Il
-exerce ces fonctions sous le contrôle de la Direction des finances.
-TITRE XIII
-Dispositions finales et transitoires
-Art. 81
-Les jugements exécutoires, les actes ou contrats passés avant l’entrée en
-vigueur de la présente loi, mais présentés à l’enregistrement après cette
-date, sont soumis aux prescriptions de la loi ancienne. Il en est de même
-pour les successions ouvertes avant l’entrée en vigueur de la nouvelle loi.
-Art. 82
-Les actes passés avant l’entrée en vigueur de la présente loi, mais ne
-donnant ouverture aux droits que lors de leur inscription au registre
-foncier, les jugements non encore exécutoires, ainsi que les actes passés
-
-27
-
-Droits d'enregistrement – L
-
-635.2.1
-
-hors du canton, présentés après l’entrée en vigueur, sont soumis aux
-dispositions nouvelles.
-Art. 83
-Le Conseil d’Etat est autorisé à permettre l’usage de timbres d’application
-pour la perception des droits d’enregistrement, lorsque cette utilisation
-pourra avoir lieu sans nuire au but de la présente loi.
-Art. 84
-Sont abrogées toutes les dispositions contraires, notamment :
-– la loi du 8 mars 1882 ;
-– la loi du 16 mai 1882 ;
-– la loi du 16 mai 1883 ;
-– la loi du 11 mai 1886 ;
-– la loi du 28 décembre 1916 ;
-– la loi du 19 décembre 1919 ;
-– la loi du 8 février 1933 ;
-– l’alinéa 3 de l’article 5 de la loi du 20 novembre 1913 sur la Banque de
-l’Etat.
-Art. 85
-Le Conseil d’Etat est chargé de l’exécution de la présente loi, qui entrera
-en vigueur dès sa promulgation. 1)
-1) Date d'entrée en vigueur : 1er juillet 1934 (ACE 19.6.1934).
-
-28
