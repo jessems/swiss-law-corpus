@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "642.11.3"
 title: "RÈGLEMENT remplaçant provisoirement le règlement du 11 décembre 2000 sur l'imposition de la famille"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/189507/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/189513/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32767"
 format: "pdf"
 ---
 
-Adopté le 11.01.2006, entrée en vigueur le 01.01.2006 - Etat au 01.01.2006 (en vigueur)
+Adopté le 11.01.2006, entrée en vigueur le 01.01.2006 - Etat au 01.01.2008 (en vigueur)
 
 RÈGLEMENT
 642.11.3
@@ -31,18 +31,18 @@ Art. 1
 1
 
 Le présent règlement arrête les dispositions d'application relatives :
-a. à la répartition du revenu et de la fortune de l'enfant mineur entre ses père et mère imposés séparément et exerçant
-conjointement l'autorité parentale (art. 9, al. 4 LI) A;
+a. à la répartition du revenu et de la fortune de l'enfant mineur entre ses père et mère imposés séparément et
+exerçant conjointement l'autorité parentale (art. 9, al. 4 LI) A;
 b. à la déduction pour frais de garde (art. 41 LI);
-c. à la répartition de la part de quotient de 0,5 entre des père et mère imposés séparément, lorsqu'aucune contribution pour
-l'entretien de l'enfant n'est déductible (art. 43, al. 2, let. d LI);
-d. à la répartition de la déduction pour contribuable modeste résultant de l'article 42 LI entre les père et mère imposés
-séparément, lorsqu'aucune contribution pour l'entretien de l'enfant n'est déductible (art. 45 LI);
-e. à la répartition de la déduction d'assurances et d'intérêts de capitaux d'épargne pour enfant au sens de l'article 37, alinéa
-1, lettre g LI entre les père et mère imposés séparément, lorsqu'aucune contribution pour l'entretien de l'enfant n'est
-déductible (art. 45 LI);
-f. à l'attribution de la part de quotient de 1,8 en cas de maintien de l'exercice conjoint de l'autorité parentale (art. 43, al. 2,
-let. c Arrêté) B.
+c. à la répartition de la part de quotient de 0,5 entre des père et mère imposés séparément, lorsqu'aucune
+contribution pour l'entretien de l'enfant n'est déductible (art. 43, al. 2, let. d LI);
+d. à la répartition de la déduction pour contribuable modeste résultant de l'article 42 LI entre les père et mère
+imposés séparément, lorsqu'aucune contribution pour l'entretien de l'enfant n'est déductible (art. 45 LI);
+e. à la répartition de la déduction d'assurances et d'intérêts de capitaux d'épargne pour enfant au sens de l'article
+37, alinéa 1, lettre g LI entre les père et mère imposés séparément, lorsqu'aucune contribution pour l'entretien
+de l'enfant n'est déductible (art. 45 LI);
+f. à l'attribution de la part de quotient de 1,8 en cas de maintien de l'exercice conjoint de l'autorité parentale (art.
+43, al. 2, let. c Arrêté) B.
 
 Chapitre I
 
@@ -265,55 +265,50 @@ ils assurent l'entretien complet, la part de quotient de 1,8 est octroyée au pa
 
 R.imposition de la famille
 
-Art. 23
+Art. 23 1
 1
 
 Le Département des finances est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2006. Il
-remplace le règlement du 11 décembre 2000 sur l'imposition de la famille jusqu'au 31 décembre 2006 {A}.
+remplace le règlement du 11 décembre 2000 sur l'imposition de la famille jusqu'au 31 décembre 2008 A.
 
-Historique des modifications (RIFam)
+Tableau des modifications ( RIFam )
 
 642.11.3
 
 en vigueur
-Etat au 01.01.2006
+Etat au 01.01.2008
 
-lien vers arborescence systématique
-actes liés
+Règlement remplaçant provisoirement le règlement
+du 11 décembre 2000 sur l'imposition de la famille (RIFam)
 
-Règlement remplaçant provisoirement le règlement du 11 décembre 2000 sur
-l'imposition de la famille (RIFam)
-lien vers acte en vigueur
+642.11.3-01
 
 du 11.01.2006
 
 (RA/FAO 20.01.2006)
 
+ev le 01.01.2006
+
 (RA/FAO 20.01.2005)
 
-Entrée en vigueur le 01.01.2006
-
-lien vers version 0
-
-642.11.3-01
-lien vers version 1
-
-Art.
-23
-
-modif. en bloc le 21.11.2007
+modif. en
 
 (RA/FAO 30.11.2007)
-lien vers texte FAO
 
 ev le 01.01.2008
 
 (RA/FAO 30.11.2007)
 
-Alinéa(s)
-Modification
+bloc le 21.11.2007
+Art.
+23
 
-lien vers article
+Alinéa(s)
+
+En vigueur le
+
+Etat
+Modification
 
 historique article
 
@@ -418,6 +413,12 @@ lien vers article
 Comm. A :
 
 Art. 21
+
+lien vers article
+
+Comm. A :
+
+Art. 23
 
 lien vers article
 
