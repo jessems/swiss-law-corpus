@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "213.11"
 title: "Vollziehungsverordnung über die amtliche Vermessung"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/65411/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/65413/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12661"
 format: "pdf"
 ---
@@ -15,15 +15,8 @@ Vollziehungsverordnung
 vom 27. April 19951
 
 Der Kantonsrat des Kantons Obwalden,
-in Ausführung der eidgenössischen Verordnung
+in Ausführung der eidgenössischen Verordnung über die amtliche
 Vermessung (VAV) vom 18. November 19922,
-
-über
-
-die
-
-amtliche
-
 gestützt auf Artikel 44 und 72 Ziffer 2 der Kantonsverfassung vom 19. Mai
 19683,
 beschliesst:
@@ -174,6 +167,7 @@ Art. 12
 Projektmutation
 
 1
+
 Im Einverständnis mit dem Grundeigentümer wird auf das Anbringen von
 Grenzzeichen vorläufig verzichtet, wenn die Grenzzeichen durch
 bevorstehende bauliche Massnahmen gefährdet wären oder aus andern
@@ -376,9 +370,9 @@ Verursacher und Grundeigentümer müssen dem Nachführungsgeometer
 Beschädigungen, Versetzungen oder das Entfernen von Grenzzeichen
 melden. Der Nachführungsgeometer stellt das Grenzzeichen wieder her.
 2
+
 Nicht gemeldete Mängel sind bei der Ausführung der Mutationsaufträge zu
 beheben.
-
 C. Vermessung
 Art. 25
 
@@ -485,8 +479,8 @@ Kostentragung 8
 
 1
 
-Die nach Abzug der Beiträge des Bundes, der Dauerbenützer und
-allfälliger Dritter verbleibenden Kosten werden vom Kanton getragen. 9
+Die nach Abzug der Beiträge des Bundes, der Dauerbenützer und allfälliger
+Dritter verbleibenden Kosten werden vom Kanton getragen.9
 2
 
 ...10
@@ -520,56 +514,52 @@ Rechnung
 
 Der Nachführungsgeometer stellt Rechnung. Er besorgt das Inkasso der
 Kosten, die zu Lasten des Grundeigentümers gehen.
-Art. 38
+Art. 3811
 
 Vermessungsfixpunkte
 
 Die nach Abzug der Bundesbeiträge verbleibenden Kosten für Errichtung,
-Unterhalt und Nachführung der Vermessungsfixpunkte der Kategorie 2
-(Signale) trägt der Kanton, jene für die Vermessungsfixpunkte der
-Kategorie 3 (Polygonpunkte) tragen der Kanton und die Gemeinden je zur
-Hälfte. Vorbehalten bleibt der Rückgriff des Gemeinwesens auf den
-Schadenverursacher.
+Unterhalt und Nachführung der Vermessungsfixpunkte der Kategorien 2
+(Signale) und 3 (Polygonpunkte) trägt der Kanton. Vorbehalten bleibt der
+Rückgriff des Gemeinwesens auf den Schadenverursacher.
 Art. 39
-1
 
 Vermarkung
 a. Grenzzeichen
 
+1
+
 Die Kosten für Unterhalt und Wiederherstellung der Grenzzeichen tragen
 die Grundeigentümer. Vorbehalten bleibt der Rückgriff des Grundeigentümers auf den Schadenverursacher.
-
-Vollziehungsverordnung über die amtliche Vermessung
-
-213.11
-
 2
 
 Für die Kosten der Vermarkung neuer Grenzen haben die
 Grundeigentümer aufzukommen, welche die Grenzziehung verursacht
 haben.
+
+Vollziehungsverordnung über die amtliche Vermessung
+
 Art. 40
+
+213.11
 
 b. Hoheitszeichen
 
 Der Unterhalt und das Anbringen besonderer Kantons- und Gemeindegrenzzeichen geht zu Lasten der beteiligten Kantone beziehungsweise der
 Gemeinden.
 C. Periodische Nachführung
-Art. 41
+Art. 4112
 
-Kostenteilung
+Kostentragung
 
 Die nach Abzug des Bundesbeitrags und allfälliger Beiträge Dritter
-verbleibenden Kosten der periodischen Nachführung tragen der Kanton und
-die Gemeinden je zur Hälfte.
+verbleibenden Kosten der periodischen Nachführung trägt der Kanton.
 D. Leitung, Verifikation und Abrechnung
-Art. 42
+Art. 4213
 
-Kostenteilung
+Kostentragung
 
-Die Kosten für die Leitung, Verifikation und Abrechnung tragen der Kanton
-und die Gemeinden je zur Hälfte. Der Anteil der Gemeinden wird
-proportional zu den Jahreskosten der einzelnen Gemeinden verteilt.
+Die Kosten für die Leitung, Verifikation und Abrechnung trägt der Kanton.
 
 XII. Rechtschutz
 Art. 43
@@ -584,6 +574,7 @@ zuständigen Departement Aufsichtsbeschwerde erhoben werden.
 beim
 
 2
+
 Gegen Verfügungen und Entscheide des Gemeinderates, der
 Nomenklaturkommission und des zuständigen Departementes kann innert
 20 Tagen seit Eröffnung schriftlich und begründet beim Regierungsrat
@@ -596,23 +587,33 @@ Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieser Vollziehungsverordnung werden aufgehoben:
 a. die Verordnung über die Vermarkung und Grundbuchvermessung vom
-28. Januar 193611;
+28. Januar 193614;
 b. das Reglement über die Nachführung der Grundbuchvermessungen vom
-5. Dezember 195912;
-c. Art. 1 der Ausführungsbestimmungen über die Erhebung und Schreibweise der Lokalnamen vom 5. Juli 198313.
+5. Dezember 195915;
+c. Art. 1 der Ausführungsbestimmungen über die Erhebung und Schreibweise der Lokalnamen vom 5. Juli 198316.
 Art. 45
 
 Inkrafttreten
 
 Der Regierungsrat bestimmt, wann diese Vollziehungsverordnung in Kraft
-tritt.14 Sie unterliegt dem fakultativen Referendum.
-
-Vollziehungsverordnung über die amtliche Vermessung
+tritt.17 Sie unterliegt dem fakultativen Referendum.
 
 1
 
 2
 3
+
+LB XXIII, 362; geändert durch das Gesetz über die Aufgabenteilung zwischen Kanton
+und Gemeinden (Finanzpaket) vom 20. September 2001, in Kraft seit 1. Januar 2002
+(ABl 2001, Anhang: Abstimmungsvorlage vom 2. Dezember 2001, S. 48), und das
+Gesetz über die Umsetzung der Neuverteilung des Finanzausgleichs und der
+Aufgabenteilung zwischen Bund und Kantonen (NFA) vom 29. Juni 2007, in Kraft seit
+1. Januar 2008 (ABl 2007, 1114)
+SR 211.432.2
+GDB 101
+
+Vollziehungsverordnung über die amtliche Vermessung
+
 4
 5
 6
@@ -624,14 +625,12 @@ Vollziehungsverordnung über die amtliche Vermessung
 12
 13
 14
+15
+16
+17
 
 213.11
 
-LB XXIII, 362; geändert durch das Gesetz über die Aufgabenteilung zwischen Kanton
-und Gemeinden (Finanzpaket) vom 20. September 2001, in Kraft seit 1. Januar 2002
-(ABl 2001, Anhang: Abstimmungsvorlage vom 2. Dezember 2001, S. 48)
-SR 211.432.2
-LB XIII, 1
 Technische Verordnung über die amtliche Vermessung des Eidgenössischen Justizund Polizeidepartementes
 SR 210
 SR 510.622; AS 1994, 85
@@ -642,6 +641,9 @@ Geändert durch Art. 18 Bst. b des Gesetzes über die Aufgabenteilung zwischen
 Kanton und Gemeinden (Finanzpaket) vom 20. September 2001
 Aufgehoben durch Art. 18 Bst. b des Gesetzes über die Aufgabenteilung zwischen
 Kanton und Gemeinden (Finanzpaket) vom 20. September 2001
+Fassung gemäss Gesetz über die Umsetzung der NFA (Ziff. IV. 1.a.)
+Fassung gemäss Gesetz über die Umsetzung der NFA (Ziff. IV. 1.b.)
+Fassung gemäss Gesetz über die Umsetzung der NFA (Ziff. IV. 1.c.)
 LB VII, 203
 LB X, 123
 LB XVIII, 229
