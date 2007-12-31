@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.214"
 title: "Reglement über die Arbeitszeit"
 lang: "de"
-version: "2006-12-16"
-source: "https://www.lexfind.ch/tolv/109381/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/109385/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20547"
 format: "pdf"
 ---
@@ -25,31 +25,36 @@ Personalkategorien (z.B. Polizei, Rettungsdienste, Strafvollzug, Strassenunterha
 Teilzeitbeschäftigung, Aushilfspersonal, Hilfskräfte) findet dieses Reglement
 auf das gesamte Staatspersonal Anwendung.
 2
-Die Direktionen können nach Rücksprache mit dem Personalamt in begründeten Fällen einzelne Mitarbeiterinnen und Mitarbeiter mit funktionell
-bedingten erheblichen Arbeitszeitschwankungen dem Reglement über die
-Jahresarbeitszeit4) unterstellen. Für eine allfällige Unterstellung von Amtsleiterinnen und Amtsleitern oder ganzen Ämtern unter das Reglement über die
-Jahresarbeitszeit ist der Regierungsrat zuständig.5)
+Die Direktionen können nach Rücksprache mit dem Personalamt einzelne Mitarbeiterinnen und Mitarbeiter, Abteilungen oder ganze Ämter dem
+Reglement über die Jahresarbeitszeit4) unterstellen.5)
+3
+In jedem Fall gelangt § 3a Abs. 2 der Personalverordnung3) sinngemäss
+zur Anwendung.5)
+4
+Der Kundendienst muss gewährleistet sein und die Aufgabenerfüllung
+hat in gleich bleibender Qualität zu erfolgen.5)
+
+GS 25, 431
+BGS 154.21
+3)
+BGS 154.211
+4)
+BGS 154.217
+5)
+Fassung gemäss Änderung vom 19. Dez. 2007 (GS 29, 613); in Kraft am 1. Jan. 2008.
+1)
+2)
+
+1
+2. A. – 1. 1. 2008 – 3
+
+154.214
 II. Normalarbeitszeit
 §2
 Wöchentliche Normalarbeitszeit
 1
 Die wöchentliche Normalarbeitszeit beträgt 42 Stunden, verteilt auf die
 fünf Tage Montag bis Freitag. Bei Teilzeitarbeit reduziert sich die wöchentliche Normalarbeitszeit entsprechend dem Beschäftigungsgrad.
-3)
-GS 25, 431
-BGS 154.211
-4)
-BGS 154.21
-BGS 154.217
-5)
-Fassung gemäss § 16 R Jahresarbeitszeit vom 29. Nov. 2005 (GS 28, 549); in Kraft am 1. Jan. 2006.
-1)
-2)
-
-1
-2. A. – 1. 1. 2007 – 0
-
-154.214
 2
 Soweit die einwandfreie Aufgabenerfüllung und der ordnungsgemässe
 Betriebsablauf nicht beeinträchtigt werden, kann die wöchentliche Normalarbeitszeit um eine Stunde verlängert werden. Zum Ausgleich besteht im betreffenden Jahr Anspruch auf eine arbeitsfreie Woche.
@@ -60,7 +65,6 @@ betreffenden Jahr um eine Woche reduziert.
 4
 Die wahlweise Verlängerung oder Verkürzung der wöchentlichen Normalarbeitszeit gilt jeweils für ein Kalenderjahr und ist den Vorgesetzten bis
 Ende Oktober des Vorjahres anzuzeigen.1)
-
 §3
 Tägliche Normalarbeitszeit
 1
@@ -79,12 +83,6 @@ Grundsatz
 Ausserhalb der Zeit, während welcher zur Gewährleistung der innerund ausserbetrieblichen Kontakte Präsenzpflicht besteht (Blockzeit), kann –
 soweit die einwandfreie Aufgabenerfüllung und der ordnungsgemässe Betriebsablauf sichergestellt sind – die Arbeitszeit in einem bestimmten Rahmen
 flexibel gestaltet werden (Gleitzeit).
-2
-Ungeachtet der gleitenden Arbeitszeit ist die Auskunfts- und Dienstleistungsbereitschaft der Verwaltung während der Bürozeiten sicherzustellen.
-Die Büros sind geöffnet von 08.30 Uhr bis 11.45 Uhr und von 14.00 Uhr bis
-17.00 Uhr, montags bis 18.00 Uhr. Im Interesse des Publikums können die
-Direktionen andere Öffnungszeiten festlegen.1)
-
 1)
 
 2
@@ -92,6 +90,12 @@ Direktionen andere Öffnungszeiten festlegen.1)
 Fassung gemäss Änderung vom 19. Sept. 2006 (GS 28, 879); in Kraft am 16. Dez. 2006.
 
 154.214
+2
+Ungeachtet der gleitenden Arbeitszeit ist die Auskunfts- und Dienstleistungsbereitschaft der Verwaltung während der Bürozeiten sicherzustellen.
+Die Büros sind geöffnet von 08.30 Uhr bis 11.45 Uhr und von 14.00 Uhr bis
+17.00 Uhr, montags bis 18.00 Uhr. Im Interesse des Publikums können die
+Direktionen andere Öffnungszeiten festlegen.1)
+
 § 51)
 Blockzeit
 Die Blockzeit dauert von 09.00 Uhr bis 11.00 Uhr und von 14.00 Uhr bis
@@ -124,18 +128,18 @@ Der negative Gleitzeitsaldo darf 20 Stunden nicht übersteigen.1)
 4
 Bei Teilzeitbeschäftigung reduziert sich die Zahl der übertragbaren
 Stunden entsprechend dem Beschäftigungsgrad.
-§ 10
-Gleitzeitsaldo bei Auflösung des Arbeitsverhältnisses
-Vor der Auflösung des Arbeitsverhältnisses ist ein positiver oder negativer
-Gleitzeitsaldo abzutragen. Ein positiver Gleitzeitsaldo am Austrittstag verfällt. Ein negativer Gleitzeitsaldo am Austrittstag führt zu einer entsprechenden Gehaltsreduktion.
 1)
 
 Fassung gemäss Änderung vom 19. Sept. 2006 (GS 28, 879); in Kraft am 16. Dez. 2006.
 
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 154.214
+§ 10
+Gleitzeitsaldo bei Auflösung des Arbeitsverhältnisses
+Vor der Auflösung des Arbeitsverhältnisses ist ein positiver oder negativer
+Gleitzeitsaldo abzutragen. Ein positiver Gleitzeitsaldo am Austrittstag verfällt. Ein negativer Gleitzeitsaldo am Austrittstag führt zu einer entsprechenden Gehaltsreduktion.
 § 11
 Kompensation
 1
@@ -166,19 +170,19 @@ oder teilweise arbeitsfreien Werktage.
 wird nicht an den Gleitzeitsaldo angerechnet. Der Ausgleich hat, soweit möglich, im gleichen Kalenderjahr zu erfolgen.
 5
 Soweit eine zeitliche Kompensation aus betrieblichen Gründen nicht
-möglich oder nicht angezeigt ist, wird bis und mit 19. Gehaltsklasse die Überstundenarbeit vergütet. Die Vergütung von Überstundenarbeit bedarf im Einzelfall eines entsprechenden Entscheids der Direktion aufgrund eines Antrages der Leiterinnen und Leiter der Ämter und Abteilungen.
-§ 13
-Kompensation und Vergütung
-1
-Bei Kompensation von Überstundenarbeit wird ein Zeitzuschlag, bei
-Vergütung bis und mit 19. Gehaltsklasse ein Geldzuschlag gewährt, sofern die
-1)
+möglich oder nicht angezeigt ist, wird bis und mit 19. Gehaltsklasse die Über1)
 
 4
 
 Fassung gemäss Änderung vom 19. Sept. 2006 (GS 28, 879); in Kraft am 16. Dez. 2006.
 
 154.214
+stundenarbeit vergütet. Die Vergütung von Überstundenarbeit bedarf im Einzelfall eines entsprechenden Entscheids der Direktion aufgrund eines Antrages der Leiterinnen und Leiter der Ämter und Abteilungen.
+§ 13
+Kompensation und Vergütung
+1
+Bei Kompensation von Überstundenarbeit wird ein Zeitzuschlag, bei
+Vergütung bis und mit 19. Gehaltsklasse ein Geldzuschlag gewährt, sofern die
 Überstundenarbeit nicht während der Gleitzeit geleistet werden kann. Der
 Zuschlag beträgt:
 a) 25 Prozent bei Überstundenarbeit montags bis donnerstags jeweils zwischen dem Ende der Gleitzeit am Abend und dem Beginn der Gleitzeit am
@@ -196,6 +200,7 @@ einschliesslich 13. Monatsgehalt und Treue- und Erfahrungszulage sowie ein
 Total von 2184 Jahresarbeitsstunden zugrundegelegt.
 4
 Ab der 20. Gehaltsklasse besteht kein Anspruch auf finanzielle Abgeltung von Überstundenarbeit.
+
 V. Arbeitspausen
 § 14
 Mittagspause
@@ -205,20 +210,19 @@ Arbeitszeit abzuziehen.
 Morgen- und Nachmittagspause
 Pro Halbtag kann eine Pause von höchstens 15 Minuten eingelegt werden.
 Diese Pausen werden nicht von der Arbeitszeit abgezogen.
-
-VI. Absenzen
-§ 16
-Verhinderung an der Arbeitsleistung, Ferien und Urlaub
-Verhinderungen an der Arbeitsleistung durch Krankheit, Unfall, Mutterschaftsurlaub, obligatorische Dienstleistung sowie Ferien und Urlaub werden
-als Normalarbeitszeit angerechnet.
 1)
 
 Fassung gemäss Änderung vom 19. Sept. 2006 (GS 28, 879); in Kraft am 16. Dez. 2006.
 
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 154.214
+VI. Absenzen
+§ 16
+Verhinderung an der Arbeitsleistung, Ferien und Urlaub
+Verhinderungen an der Arbeitsleistung durch Krankheit, Unfall, Mutterschaftsurlaub, obligatorische Dienstleistung sowie Ferien und Urlaub werden
+als Normalarbeitszeit angerechnet.
 § 17
 Absenzen
 1
@@ -247,13 +251,6 @@ f) 31. Dezember
 Vorbehalten bleiben besondere Arbeitszeitregelungen im Hinblick auf
 bewegliche Feiertage.
 
-VIII. Vollzug
-§ 19
-Verantwortlichkeit
-Unter Vorbehalt der Zuständigkeit der Direktionen sind die Leiterinnen
-und Leiter der Ämter und Abteilungen im Rahmen ihrer Führungsaufgaben
-für die Einhaltung der Bestimmungen dieses Reglements verantwortlich. Das
-Personalamt kann stichprobenweise Kontrollen durchführen.
 1)
 
 6
@@ -261,6 +258,14 @@ Personalamt kann stichprobenweise Kontrollen durchführen.
 Fassung gemäss Änderung vom 19. Sept. 2006 (GS 28, 879); in Kraft am 16. Dez. 2006.
 
 154.214
+VIII. Vollzug
+§ 19
+Verantwortlichkeit
+Unter Vorbehalt der Zuständigkeit der Direktionen sind die Leiterinnen
+und Leiter der Ämter und Abteilungen im Rahmen ihrer Führungsaufgaben
+für die Einhaltung der Bestimmungen dieses Reglements verantwortlich. Das
+Personalamt kann stichprobenweise Kontrollen durchführen.
+
 IX. Schlussbestimmungen
 § 20
 Inkrafttreten
@@ -279,4 +284,4 @@ GS 20, 733
 nicht in GS
 
 7
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
