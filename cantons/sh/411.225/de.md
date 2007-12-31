@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "411.225"
 title: "Verordnung über die Beiträge des Kantons an die Sonderschulung"
 lang: "de"
-version: "2006-02-01"
-source: "https://www.lexfind.ch/tolv/72786/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/72788/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14407"
 format: "pdf"
 ---
@@ -24,75 +24,80 @@ Allgemeine Bestimmungen
 
 § 1
 Geltungsbereich
-1 Diese Verordnung findet Anwendung auf die Sonderschulen im Sinne von Art. 15a und 52a des Schulgesetzes.
+1 Diese Verordnung findet Anwendung auf die Sonderschulung im Sinne von Art. 15a und 52a des Schulgesetzes. 4)
 2 Schulen, welche von Justiz- oder Vormundschaftsbehörden eingewiesene Kinder betreuen, fallen nicht unter diese Verordnung.
 
 § 2
 Kostengutsprache, Rekursmöglichkeit
-1 Nach Anordnung der Sonderschulung durch die zuständige Schulbehörde ist in der Regel vor Beginn der Sonderschulung beim
+1 Die Schulbehörde beantragt den Status und den Rahmenvorschlag eines Massnahmenpaketes bei der Abteilung Sonderpädagogik, die für die
 
-Erziehungsdepartement die Kostengutsprache einzuholen.
+fachliche und formale Überprüfung zuständig ist. Gestützt auf den Entscheid der Abteilung Sonderpädagogik verfügt die Schulbehörde die
+Massnahme. Die Abteilung Sonderpädagogik erteilt die Kostengutsprache. 4)
 2 Ohne Kostengutsprache werden keine Leistungen ausgerichtet.
-3 Lehnt das Erziehungsdepartement eine Kostengutsprache ganz oder teilweise ab, so kann der Entscheid durch die Erziehungsberechtigten mit
+3 Lehnt die Abteilung Sonderpädagogik eine Kostengutsprache ganz oder teilweise ab, so kann der Entscheid durch die Erziehungsberechtigten
 
-Rekurs beim Regierungsrat angefochten werden. Die Rekursfrist beträgt 20 Tage. Das Verfahren richtet sich nach den Vorschriften des Gesetzes
-über den Rechtsschutz in Verwaltungssachen.
-§ 3 3)
-Fachstelle Sonderpädagogik 3)
-1 Der Kanton führt eine Fachstelle Sonderpädagogik.
-2 Die Fachstelle Sonderpädagogik ist unter anderem zuständig für verschiedene Bereiche des Rechnungswesens, die Koordination der
+mit Rekurs beim Regierungsrat angefochten werden. Die Rekursfrist beträgt 20 Tage. Das Verfahren richtet sich nach den Vorschriften des
+Gesetzes über den Rechtsschutz in Verwaltungssachen. 4)
+§ 3 4)
+Abteilung Sonderpädagogik 4)
+1 Der Kanton führt die Abteilung Sonderpädagogik.
+2 Sie ist insbesondere zuständig für:
 
-Kostengutsprachen sowie für die Zusammenarbeit mit den Koordinationsstellen des Sonderschulwesens anderer Kantone.
+a) die Sicherstellung und Überprüfung der Angebote im sonderpädagogischen Bereich;
+b) die Überprüfung der beantragten Massnahmen;
+c) die Koordination der Kostengutsprachen;
+d) die Finanzierung der Sonderschulung;
+e) die Zusammenarbeit mit den Fachstellen anderer Kantone.
 
 II.
 
-Beiträge an Sonderschulen im Kanton Schaffhausen
+Beiträge an die Sonderschulung im Kanton Schaffhausen 4)
 
 1.
 
 Beitragsarten und Höhe im Allgemeinen
 
-§ 4
+§ 4 4)
 Grundsatz
 
-Die Kosten für die von der zuständigen Behörde angeordnete Sonderschulung sowie für weitere Angebote der Sonderschulinstitutionen gemäss
-Leistungsvereinbarung werden vom Kanton getragen, soweit sie nicht durch anderweitige Beiträge gedeckt sind.
+Die Kosten für die von der zuständigen Behörde angeordnete Sonderschulung sowie für weitere Angebote gemäss Leistungsvereinbarung
+werden vom Kanton getragen, soweit sie nicht durch anderweitige Beiträge gedeckt sind.
 § 5
 Leistungsvereinbarung
 1 Das Erziehungsdepartement schliesst mit den Schaffhauser Sonderschulen sowie mit den bewilligten privaten Sonderschulen gemäss Art. 15a
 
-des Schulgesetzes eine Leistungsvereinbarung ab, in der die zu erbringenden Leistungen und deren Abgeltung durch den Kanton geregelt
-werden. Die Leistungsvereinbarung bedarf der Genehmigung durch den Regierungsrat.
+des Schulgesetzes und weiteren Institutionen eine Leistungsvereinbarung ab, in der die zu erbringenden Leistungen und deren Abgeltung durch
+den Kanton geregelt werden. Die Leistungsvereinbarung bedarf der Genehmigung durch den Regierungsrat. 4)
 2 Die Leistungsvereinbarung umschreibt die Zielgruppe sowie Art, Umfang und Qualität der zu erbringenden Leistungen.
 3 Die Abgeltung der Leistungen erfolgt in Form einer Nettokostenpauschale pro Leistungseinheit.
 4 Die Leistungsvereinbarung ist entsprechend anzupassen bei neuen oder wesentlich veränderten Verhältnissen oder bei ausserordentlichen
 
 Vorkommnissen, die einen wesentlichen Einfluss auf die Berechnung der Nettokosten haben.
-§ 6
+§ 6 4)
 Nettokostenpauschale
-1 Die abzugeltenden Nettokosten pro Schüler errechnen sich aus den budgetierten und zur Erfüllung der Leistungsvereinbarung erforderlichen
+1 Die abzugeltenden Nettokosten pro Schüler bzw. Schülerin errechnen sich aus den budgetierten und zur Erfüllung der Leistungsvereinbarung
 
-Aufwendungen abzüglich Beiträge Dritter.
-2 Ein angebrochenes Quartal gilt als volles Aufenthaltsquartal. Pro Schuljahr können jedoch nicht mehr als vier Aufenthaltsquartale abgerechnet
+erforderlichen Aufwendungen abzüglich der Beiträge Dritter.
+2 Ein angebrochenes Quartal gilt im Schulbereich als volles Aufenthaltsquartal. Pro Schuljahr können jedoch nicht mehr als vier
 
-werden.
+Aufenthaltsquartale abgerechnet werden.
 § 7
 Abgeltung
 1 Die Abgeltungsmodalitäten werden in der Leistungsvereinbarung festgehalten.
 2 Den Sonderschulinstitutionen ohne Leistungsvereinbarung werden die Betriebsbeiträge wie folgt ausbezahlt:
 
 a) die Akontobeiträge an das Restdefizit gemäss interkantonaler Vereinbarung;
-b) die Restdefizitbeiträge nach Vorliegen der von der eidgenössischen Invalidenversicherung erstellten Abrechnung.
+b) die Restdefizitbeiträge nach erstellter Abrechnung gemäss interkantonaler Vereinbarung. 4)
 
 2.
 
 Anrechenbare Aufwendungen
 
-§ 8
-Betriebsbeiträge
+§ 8 4)
+Betriebsbeiträge und Abgeltung der Leistungen 4)
 
 Für die Ermittlung der Betriebsbeiträge bzw. für die Abgeltung der einzelnen Leistungen werden nur jene Aufwendungen angerechnet, welche
-zur Erfüllung der Aufgabe der Sonderschule notwendig sind und die allgemein üblichen Ansätze nicht übersteigen.
+zur Erfüllung der Aufgabe der Sonderschulung notwendig sind und die allgemein üblichen Ansätze nicht übersteigen.
 § 9
 Besoldungen
 1 Für das notwendige Personal sind die tatsächlichen Gehaltsaufwendungen anrechenbar. Höchstens anrechenbar sind jedoch die kantonalen
@@ -102,11 +107,10 @@ Ansätze.
 3 Die Arbeitgeberbeiträge für Sozialversicherungen werden angerechnet, soweit sie die in den öffentlichen Schulen geltenden Ansätze nicht
 
 übersteigen.
-§ 10
+§ 10 4)
 Raumkosten
 
-Betriebskosten für in der Leistungsvereinbarung bezeichnete Schul- und Internatsräumlichkeiten werden als anrechenbar anerkannt, soweit sie
-marktkonform sind.
+Betriebskosten für in der Leistungsvereinbarung bezeichnete Räumlichkeiten werden als anrechenbar anerkannt, soweit sie marktkonform sind.
 
 3.
 
@@ -123,8 +127,11 @@ Gemeindebeitrag
 Schulgeldes im Sinne von Art. 91 des Schulgesetzes. Das Erziehungsdepartement setzt diesen Beitrag fest.
 2 Die Höhe des Gemeindebeitrages richtet sich grundsätzlich nach dem Schulgeld, das die Stadt Schaffhausen als Kreisschulort den
 
-angeschlossenen Gemeinden für Schüler in Sonderklassen in Rechnung stellt. Massgebend sind die Durchschnittskosten pro
-Sonderklassenschüler der Primar- und Orientierungsschule.
+angeschlossenen Gemeinden für Schüler bzw. Schülerinnen in Sonderklassen in Rechnung stellt. Massgebend sind die Durchschnittskosten pro
+Sonderklassenschüler bzw. Sonderklassenschülerin der Primar- und Orientierungsschule. 4)
+3 Bei punktuell oder umfassend benötigten individuellen sonderpädagogischen Massnahmen im Rahmen der integrativen Sonderschulung kann
+der Gemeindebeitrag angemessen reduziert werden. 5)
+
 § 13
 Elternbeiträge
 1 Die Eltern leisten einen angemessenen Beitrag an die Kosten für Unterkunft und Verpflegung gemäss Ansätzen des Erziehungsdepartements.
@@ -145,7 +152,6 @@ Lohnentwicklung
 
 Die errechneten Nettokosten werden gemäss den jeweiligen Beschlüssen des Regierungsrates über die Verwendung der vom Kantonsrat
 bewilligten Lohnsumme angepasst.
-
 § 15
 Eigenmittel
 1 Ein von der Vereinbarungsinstitution unter Einhaltung der in der Leistungsvereinbarung festgehaltenen Verpflichtungen erwirtschafteter
@@ -188,19 +194,18 @@ Beiträge an Sonderschulen ausserhalb des Kantons Schaffhausen
 
 § 19
 Voraussetzungen
-1 Der Kanton stellt die Erfüllung von Bedürfnissen, welche durch Institutionen im Kanton Schaffhausen nicht abgedeckt werden, durch die
-
-Übernahme der Kosten auswärtiger Institutionen sicher.
+1 Der Kanton stellt Angebote im Bereich der Sonderschulung, welche im Kanton Schaffhausen nicht abgedeckt werden, durch die Übernahme
+der Kosten auswärtiger Institutionen sicher. 4)
 2 Die Voraussetzungen richten sich nach der Vereinbarung betreffend die Übernahme der Betriebsdefizite von Sonderschulen vom 3. Juni 1983.
 
 IV.
 
 Aufsicht
 
-§ 20
+§ 20 4)
 Berichterstattung
-1 Die Vereinbarungsinstitutionen stehen unter der Aufsicht des Kantons gemäss eidgenössischer und kantonaler Gesetzgebung.
-2 Das Erziehungsdepartement überprüft im Rahmen der Berichterstattung über die Umsetzung der Leistungsvereinbarung die erbrachten
+1 Die Vereinbarungsinstitutionen stehen unter der Aufsicht des Kanntons gemäss kantonaler Gesetzgebung.
+2 Die Abteilung Sonderpädagogik überprüft im Rahmen der Berichterstattung über die Umsetzung der Leistungsvereinbarung die erbrachten
 
 Leistungen der Vereinbarungsinstitutionen.
 § 21
@@ -230,5 +235,7 @@ Amtsblatt 2004, S. 1799
 1) Amtsblatt 2004, S. 1799.
 2) Aufgehoben durch RRB vom 15. November 2005, in Kraft getreten am 18.
 November 2005 (Amtsblatt 2005, S. 1562).
-3) Fassung gemäss RRB vom 17. Januar 2006, in Kraft getreten am 1. Februar
-2006 (Amtsblatt 2006, S. 87).
+4) Fassung gemäss RRB vom 27. November 2007, in Kraft getreten am 1. Januar
+2008 (Amtsblatt 2007, S. 1797).
+5) Eingefügt durch RRB vom 27. November 2007, in Kraft getreten am 1. Januar
+2008 (Amtsblatt 2007, S. 1797).
