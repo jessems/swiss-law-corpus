@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "921.10"
 title: "Règlement d'exécution de la loi cantonale sur les forêts"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/56590/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/56592/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10680"
 format: "pdf"
 ---
@@ -15,10 +15,11 @@ novembre
 1996
 
 Règlement d'exécution
-de la loi cantonale sur les forêts
+de la loi cantonale sur les forêts (RELCFo)
 
 Etat au
-24 mai 2006
+er
+1 janvier 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les forêts (LFo), du 4 octobre 19911), et l'ordonnance sur
@@ -924,70 +925,116 @@ Les versements sont effectués par le service sur la base de rapports
 d'exécution des travaux et de décomptes présentés par l'ingénieur forestier
 d'arrondissement. Le dernier versement intervient une fois que le succès des
 travaux est assuré.
-Subventions
+Subventions aux
+propriétaires
 a) autorité
 compétente
 
-Art. 57 1Le département est l'autorité compétente pour l'octroi des
-subventions cantonales (aides financières et indemnités) aux propriétaires de
-forêts.
+Art. 576) 1Le département est l'autorité compétente pour l'octroi des
+subventions cantonales (aides financières et indemnités).
 2
 
-Il fixe les forfaits admis pour chaque type de mesure subventionnable.
+Il signe les accords de prestations passés avec les propriétaires.
 
 3
 
-Il édicte un règlement permettant de déterminer, de cas en cas, le taux de
-subventionnement.
-b) tâches du
-service
+Il établit un règlement contenant le catalogue des
+subventionnables et les forfaits admis pour chacune d'elles.
+
+6)
 
 12
 
-Art. 58 1Le service veille à l'information des propriétaires de forêts sur les
-possibilités d'appuis financiers du canton et de la Confédération.
+Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
+
+prestations
 
 921.10
+b) tâches du
+service
+
+Art. 587) 1Le service informe les intéressés sur les possibilités d'appuis
+financiers du canton.
 2
 
-Il instruit les demandes de subventions et les transmet, avec son préavis, au
-département ainsi qu'à la Confédération.
+Il prépare les accords de prestations et les transmet aux propriétaires et
+autorités concernés.
 3
 
-Il pourvoit au versement des subventions et contrôle l'exécution des mesures
-subventionnées.
-c) demande de
-subvention
+Il instruit les demandes de subventions relatives aux projets particuliers et les
+transmet, avec son préavis, au département.
+4
 
-Art. 59 1Les mesures pouvant bénéficier d'une subvention doivent faire l'objet
-d'une demande du propriétaire de forêts.
+Il pourvoit au versement des subventions et contrôle l'exécution des
+prestations subventionnées.
+c) accords de
+prestations
+
+Art. 598) 1Les accords de prestations portent sur un programme pluriannuel
+relatif à l'entretien des forêts.
 2
 
-Les propriétaires qui ne disposent que de faibles surfaces sont tenus de se
-grouper pour présenter un projet commun.
+Ils peuvent comprendre les diverses prestations énumérées à l'article 74 de la
+loi cantonale sur les forêts, à l'exception de la maîtrise des dangers naturels et
+de la rationalisation de la gestion des massifs forestiers.
 3
 
-Les mesures donnant lieu à indemnité sont ordonnées par le service.
+Ils doivent mentionner au moins:
 
-d) constitution des
+a) un périmètre d'application;
+b) une durée;
+c) les objectifs à atteindre;
+d) les prestations du propriétaire;
+e) les subventions fournies par le canton;
+f) les mesures de contrôle et de surveillance.
+d) projets
+particuliers
+
+Art. 59a9) 1Les projets particuliers peuvent porter sur les diverses prestations
+énumérées aux articles 74 et 78 de la loi cantonale sur les forêts.
+2
+
+Les demandes de subventions doivent être présentées sur la base du
+catalogue de prestations établi par le département, puis remises au service.
+e) constitution des
 dossiers
 
-Art. 60 1En forêts publiques, les dossiers visant à l'octroi de subventions sont
-constitués par les ingénieurs forestiers d'arrondissement.
+Art. 6010) 1En forêts publiques, les dossiers visant à l'octroi de subventions
+sont constitués par les ingénieurs forestiers d'arrondissement.
 2
 
-Dans la mesure où un dossier est exigible, les propriétaires privés sont tenus
-d'en confier la constitution et le suivi à la même personne.
-3
+En forêts privées, les dossiers sont vérifiés par les ingénieurs forestiers
+d'arrondissement.
+f) participation à
+des mesures
+d'entraide
 
-Le dossier est ensuite vérifié par l'ingénieur forestier d'arrondissement.
+Art. 60a11) A l'exception des prestations destinées à maîtriser les dangers
+naturels, le versement des subventions est subordonné à la participation des
+propriétaires à des mesures d'entraide de l'économie forestière et de l'industrie
+du bois.
 
-e) directives
+g) directives
 complémentaires
 
 Art. 61 Le service émet pour le surplus les directives administratives et
 techniques nécessaires.
 
+7)
+
+Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
+Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
+9)
+Introduit par A du 19 décembre 2007 (FO 2007 N° 97)
+10)
+Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
+11)
+Introduit par A du 19 décembre 2007 (FO 2007 N° 97)
+8)
+
+13
+
+921.10
 CHAPITRE 7
 Dispositions transitoires et finales
 Plan de gestion
@@ -1007,33 +1054,20 @@ vingt ans prévu à l'article 2b, alinéa 3, de la loi forestière, du 21 mai 19
 Abrogation
 
 Art. 64 Sont abrogés:
-a) le règlement d'exécution de la loi forestière, du 28 juin 19216);
+a) le règlement d'exécution de la loi forestière, du 28 juin 192112);
 b) l'arrêté concernant la constitution de servitudes pour diverses installations
-traversant une forêt ou un pâturage boisé, du 22 octobre 19747);
-c) l'arrêté concernant le ramassage du bois mort, du 7 juillet 19598);
+traversant une forêt ou un pâturage boisé, du 22 octobre 197413);
+c) l'arrêté concernant le ramassage du bois mort, du 7 juillet 195914);
 d) l'arrêté concernant l'affectation des réserves forestières des communes et
-des corporations, du 30 mars 19739);
+des corporations, du 30 mars 197315);
 e) l'arrêté concernant la constitution de servitudes en vue de la construction,
 de l'entretien et de l'utilisation d'ouvrages militaires de toute nature, du 17
 avril 1973;
-
-6)
-7)
-8)
-9)
-
-RLN I 414
-RLN V 796
-RLN II 807
-RLN V 352
-
-13
-
-921.10
 f) l'arrêté concernant les subventions versées aux propriétaires de forêts pour
 encourager ou indemniser les mesures prises en vue de promouvoir le rôle
 protecteur des forêts, de prévenir et de réparer les dégâts aux forêts et
-d'assurer la gestion des forêts, du 31 mars 199310).
+d'assurer la gestion des forêts, du 31 mars 199316).
+
 Entrée en vigueur
 
 Art. 65
@@ -1047,11 +1081,19 @@ Le présent règlement entre en vigueur le 1er janvier 1997.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-10)
+12)
+
+RLN I 414
+RLN V 796
+14)
+RLN II 807
+15)
+RLN V 352
+16)
+FO 1993 N° 27
+13)
 
 14
-
-FO 1993 N° 27
 
 921.10
 
@@ -1142,7 +1184,7 @@ annuellement par le département aux bénéficiaires.
 Fonction
 protectrice
 
-Article 2011) La forêt exerce une fonction protectrice lorsque, directement ou
+Article 2017) La forêt exerce une fonction protectrice lorsque, directement ou
 indirectement, elle favorise la sécurité et la santé, notamment en protégeant la
 population ou des biens de valeur notable, en contribuant à régulariser le
 climat et le régime des eaux, en purifiant et régénérant l'air et l'eau et en
@@ -1193,7 +1235,7 @@ accès tel que prévu par le code civil suisse.
 La fonction sociale est réputée restreinte dans les sites forestiers sensibles où
 la présence humaine serait source de perturbations.
 
-11)
+17)
 
 16
 
@@ -1242,6 +1284,10 @@ Département ...................................................................
 Service .............................................................................................
 a) organisation ................................................................................
 b) tâches .........................................................................................
+
+18
+
+Article
 
 1
 2
@@ -1325,12 +1371,8 @@ Contenu ........................................................................
 27
 28
 
-CHAPITRE 3
-18
-
-Article
-
 921.10
+CHAPITRE 3
 Protection de la forêt
 Section 1: Coordination des procédures
 En général .......................................................................................
@@ -1411,10 +1453,9 @@ Fonds forestier de réserve ....................................................
 a) niveau maximum .........................................................................
 b) retenue obligatoire ......................................................................
 Fonds cantonal pour la conservation de la forêt .............................
-Subventions .....................................................................................
+Subventions aux propriétaires
 a) autorité compétente ....................................................................
 b) tâches du service ........................................................................
-c) demande de subvention .............................................................
 
 48
 49
@@ -1429,19 +1470,23 @@ c) demande de subvention .......................................................
 55
 56
 57
-57
 58
-59
 19
 
 921.10
 
 20
 
-d) constitution des dossiers ............................................................
-e) directives complémentaires ........................................................
+c) accords de prestations ................................................................
+d) projets particuliers .......................................................................
+e) constitution des dossiers ............................................................
+f) participation à des mesures d'entraide .......................................
+g) directives complémentaires ........................................................
 
+59
+59a
 60
+60a
 61
 
 CHAPITRE 7
