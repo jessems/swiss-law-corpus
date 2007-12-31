@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "842.1.15"
 title: "Verordnung über die Anwendung von Artikel 55a des Bundesgesetzes über die Krankenversicherung"
 lang: "fr"
-version: "2005-07-04"
-source: "https://www.lexfind.ch/tolv/25691/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/25693/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5668"
 format: "pdf"
 ---
@@ -62,15 +62,17 @@ privée en cabinet.
 hospitalière.
 Art. 4
 b) Exceptionnelle
-1 Les nombres limites de médecins admis dans les diverses catégories,
+Les nombres limites de médecins admis dans les diverses catégories,
 fixés par l’ordonnance fédérale, ne sont pas applicables :
 a) lorsque la couverture en soins dans une région est insuffisante, ou
 b) lorsque des soins particuliers ne sont pas localement disponibles en
 l’absence de spécialistes.
 2 En principe, l’admission exceptionnelle est limitée géographiquement.
+1
+
 Art. 5
 c) Procédure
-1 La demande d’admission doit être adressée au Service de la santé
+La demande d’admission doit être adressée au Service de la santé
 publique (ci-après : le Service) qui s’assure que les conditions des articles
 3 ou 4 de la présente ordonnance sont remplies. Sur le préavis du Service,
 la Direction de la santé et des affaires sociales (ci-après : la Direction)
@@ -85,6 +87,7 @@ décisions positives et négatives prononcées sur la base de la présente
 ordonnance. Pour sa part, santésuisse transmet régulièrement au Service la
 liste des médecins auxquels un numéro de registre de code créancier
 (numéro rcc) de santésuisse a été délivré.
+1
 
 2
 
@@ -97,8 +100,11 @@ d) Emolument
 La décision d’admission donne lieu à la perception d’un émolument de 300
 à 500 francs, compte tenu du temps et du travail requis.
 Art. 7
+
 Expiration des admissions
+
 1 L’admission est caduque lorsque le ou la médecin n’en fait pas usage
+
 dans un délai de douze mois après sa délivrance en pratiquant à la charge
 de l’assurance-maladie obligatoire. Est notamment considéré-e comme
 ayant fait usage de son admission le ou la médecin qui a obtenu un numéro
@@ -118,10 +124,10 @@ l’assurance-maladie obligatoire au plus tard jusqu’au 3 juillet 2006. Est
 considéré-e comme ayant pratiqué le ou la médecin qui a obtenu un
 numéro rcc auprès de santésuisse. Une prolongation de ce délai, aux
 conditions de l’alinéa 2, est réservée.
-Art. 8
 Voies de droit
+Art. 8
 Les décisions prises en application de la présente ordonnance sont sujettes
-à recours auprès du Tribunal administratif.
+à recours auprès du Tribunal cantonal.
 Art. 9
 Abrogation
 L’ordonnance du 17 décembre 2002 d’application de l’article 55a de la loi

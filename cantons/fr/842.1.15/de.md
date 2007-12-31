@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "842.1.15"
 title: "Verordnung über die Anwendung von Artikel 55a des Bundesgesetzes über die Krankenversicherung"
 lang: "de"
-version: "2005-07-04"
-source: "https://www.lexfind.ch/tolv/25691/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/25693/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5668"
 format: "pdf"
 ---
@@ -69,8 +69,11 @@ erlaubt, angestellt werden.
 2 Bei Anstellung in einem Spital ist die Zulassung an die Spitaltätigkeit
 gebunden.
 Art. 4
+
 b) Ausserordentliche Zulassung
+
 1 Die in der Bundesverordnung festgesetzten Höchstzahlen für die in den
+
 verschiedenen Kategorien zugelassenen Ärztinnen und Ärzte gelten nicht,
 wenn:
 a) die Pflegebedarfsdeckung in einer Region unzureichend ist, oder
@@ -93,7 +96,6 @@ Freiburg einholen.
 Entscheide mit, die aufgrund dieser Verordnung gefällt werden.
 Santésuisse ihrerseits übermittelt dem Amt regelmässig die Liste der
 Ärztinnen und Ärzte, denen eine Zahlstellenregister-Nummer (ZSRNummer) von santésuisse zugeteilt wurde.
-
 2
 
 Krankenversicherung, Anwendung von Art. 55a KVG – V
@@ -105,8 +107,11 @@ d) Gebühr
 Für den Zulassungsentscheid wird eine Gebühr erhoben, die je nach dem
 erforderlichen Zeit- und Arbeitsaufwand 300–500 Franken beträgt.
 Art. 7
+
 Verfall der Zulassungen
+
 1 Die Zulassung verfällt, wenn die Ärztin oder der Arzt innert 12 Monaten
+
 nach ihrer Erteilung davon keinen Gebrauch macht, d.h. keine Tätigkeit zu
 Lasten der obligatorischen Krankenversicherung ausübt. Dabei wird
 namentlich anerkannt, dass Ärztinnen und Ärzte, die von santésuisse eine
@@ -126,10 +131,10 @@ spätestens bis 3. Juli 2006 zu Lasten der obligatorischen
 Krankenversicherung praktizieren. Als praktizierend gelten Ärztinnen und
 Ärzte, die von santésuisse eine ZSR-Nummer erhalten haben. Eine
 Verlängerung dieser Frist nach Absatz 2 bleibt vorbehalten.
-Art. 8
 Rechtsmittel
+Art. 8
 Die Entscheide in Anwendung dieser Verordnung können mit Beschwerde
-beim Verwaltungsgericht angefochten werden.
+beim Kantonsgericht angefochten werden.
 Art. 9
 Aufhebung bisherigen Rechts
 Die Verordnung vom 17. Dezember 2002 über die Anwendung von Artikel
@@ -141,3 +146,9 @@ Die Verordnung tritt am 4. Juli 2005 in Kraft und gilt längstens bis 3. Juli
 2008.
 
 3
+
+Krankenversicherung, Anwendung von Art. 55a KVG – V
+
+842.1.15
+
+4
