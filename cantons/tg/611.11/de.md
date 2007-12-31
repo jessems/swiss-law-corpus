@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "611.11"
 title: "Verordnung des Regierungsrates zum Gesetz über den Finanzhaushalt"
 lang: "de"
-version: "2004-02-06"
-source: "https://www.lexfind.ch/tolv/86391/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/86393/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17573"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ Vertretung
 1) Fassung gemäss RRV vom 20. Dezember 1994.
 2) 611.1
 
-2/2004
+1/2008
 
 1
 
@@ -104,7 +104,7 @@ kantonalen Anstalten unterliegen, ist der Regierungsrat zuständig.
 
 2
 
-2/2004
+1/2008
 
 Finanzhaushalt - RRV
 
@@ -157,7 +157,7 @@ Investitionsrechnung
 
 2002.
 
-2/2004
+1/2008
 
 3
 
@@ -220,7 +220,7 @@ und Globalbudget.
 
 4
 
-2/2004
+1/2008
 
 Finanzhaushalt - RRV
 
@@ -278,7 +278,7 @@ Teilzahlungen
 
 2) Eingefügt durch RRV vom 1. Juli 1997.
 
-2/2004
+1/2008
 
 5
 
@@ -333,7 +333,7 @@ Visumsberechtigte sind die sachlich Verantwortlichen.
 
 6
 
-2/2004
+1/2008
 
 Finanzhaushalt - RRV
 
@@ -381,7 +381,7 @@ gemäss Entscheid
 2) Jetzt Generalsekretär.
 3) Eingefügt durch RRV vom 20. Dezember 1994.
 
-2/2004
+1/2008
 
 7
 
@@ -409,33 +409,41 @@ Im Finanzvermögen sind zu bewerten:
 
 Abschreibungen
 
-§ 27
+§ 27 2)
 1
-Die Abschreibungen werden so angesetzt, dass eine angemessene Selbstfinanzierung gewährleistet ist.
-1)2 In der Regel gelten folgende Sätze vom jeweiligen Restbuchwert:
-1. Investitionen im Tief- und Hochbau
+Die Abschreibungen werden so angesetzt, dass eine angemessene
+Selbstfinanzierung gewährleistet ist.
+2
+In der Regel gelten folgende Sätze vom jeweiligen Restbuchwert:
+1. Investitionen im Tief- und Hochbau mindestens
 10 %
 2. Investitionen in Mobilien, Maschinen, Werkzeuge
+mindestens
 20 %
 3. Investitionsbeiträge
-20 – 50 %
-1)3 Sofern es aus betrieblicher Sicht sinnvoll erscheint, kann auch linear
-abgeschrieben werden. Die linearen Abschreibungen berechnen sich wie
+50-100 %
+3
+Sofern es aus betrieblicher Sicht sinnvoll erscheint, kann auch linear abgeschrieben werden. Die linearen Abschreibungen berechnen sich wie
 folgt vom Anschaffungswert:
-1. Investitionen im Tief- und Hochbau
+1. Investitionen im Tief- und Hochbau mindestens
 5%
 2. Investitionen in Mobilien, Maschinen, Werkzeuge
+mindestens
 10 %
-3. Informatikinvestitionen
+3. Informatikinvestitionen mindestens
 20 %
 
 1) Fassung gemäss RRV vom 5. Februar 2002, in Kraft gesetzt auf den 1. Februar
 
 2002.
 
+2) Fassung gemäss RRV vom 13. November 2007, in Kraft gesetzt auf den 1. Ja-
+
+nuar 2008.
+
 8
 
-2/2004
+1/2008
 
 Finanzhaushalt - RRV
 
@@ -491,7 +499,7 @@ Beanstandungen
 
 2002.
 
-2/2004
+1/2008
 
 9
 
@@ -523,4 +531,4 @@ Diese Verordnung tritt am 1. Juni 1992 in Kraft.
 
 10
 
-2/2004
+1/2008
