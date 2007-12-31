@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.70.1"
 title: "Gesetz über das Staatspersonal"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/28846/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/28847/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6105"
 format: "pdf"
 ---
@@ -40,10 +40,10 @@ Staates mit eigener Rechtspersönlichkeit (die Anstalten), des Sekretariats
 des Grossen Rates und der Gerichtsbehörden.
 Art. 3
 b) Ausnahmen
-1 Die Mitglieder des Staatsrates, des Kantonsgerichts und des
-Verwaltungsgerichts sind diesem Gesetz nicht unterstellt. Für die
-Oberamtmänner und Oberamtfrauen gilt dieses Gesetz sinngemäss im
-Rahmen der für sie massgebenden Gesetzgebung.
+1 Die Mitglieder des Staatsrates und des Kantonsgerichts sind diesem
+Gesetz nicht unterstellt. Für die Oberamtmänner und Oberamtfrauen gilt
+dieses Gesetz sinngemäss im Rahmen der für sie massgebenden
+Gesetzgebung.
 1
 
 Staatspersonal – G
@@ -171,11 +171,8 @@ Anstalt fallen, an Stabseinheiten oder an die Dienstchefinnen und
 Dienstchefs delegieren. Die Genehmigung durch den Staatsrat nach Artikel
 8 Bst. e bleibt vorbehalten.
 Art. 10
-
 Dienstchefin oder Dienstchef
-
 1 Die Dienstchefinnen oder -chefs haben folgende Aufgaben:
-
 a) Sie geben die notwendigen Anweisungen, damit das Personal der
 Dienststelle seine Arbeit im Hinblick auf die zu erreichenden Ziele
 planen und organisieren kann.
@@ -270,8 +267,11 @@ wenn sie vom Staatsrat dazu aufgefordert wird.
 4. KAPITEL
 Instrumente zur Personalführung und -bewirtschaftung
 Art. 16
+
 Stellenplan
+
 1 Es wird ein informatikgestützter Plan der beim Staat und seinen Anstalten
+
 bestehenden Stellen erstellt. Der Stellenplan enthält Informationen über die
 Funktion, die Budgetposition, den Kredit, die Anzahl in Vollzeitstellen
 umgerechnete Stelleneinheiten und den Beschäftigungsgrad der
@@ -319,13 +319,15 @@ von der Funktion geforderten und bei den Stelleninhaberinnen und
 -inhabern ausgewiesenen Kompetenzen erlaubt.
 Art. 20
 Aus- und Weiterbildung
-1 Der Staatsrat erstellt ein allgemeines Konzept für die Weiterbildung
+Staatsrat erstellt ein allgemeines Konzept für die Weiterbildung
 sowie für die Ausbildung des Kaders, insbesondere im Bereich der
 Personalführung.
 2 Die Direktionen und Anstalten erstellen soweit nötig spezifische
 Konzepte für die ihnen unterstellten Personalkategorien. Die Konzepte
 werden nach Stellungnahme des Amtes für Personal und Organisation dem
 Staatsrat zur Genehmigung unterbreitet.
+1 Der
+
 7
 
 Staatspersonal – G
@@ -366,7 +368,9 @@ seiner Anstalten untersteht dem öffentlichen Recht.
 2. ABSCHNITT
 Entstehung des Dienstverhältnisses
 Art. 25
+
 Ausschreibung
+
 1 Offene Stellen werden intern oder extern ausgeschrieben.
 
 8
@@ -398,9 +402,13 @@ Bewerber erklärt sich schriftlich damit einverstanden. Sie oder er wird
 4 Die verfassungsmässigen und gesetzlichen Unvereinbarkeiten bleiben
 vorbehalten.
 Art. 27
+
 Nichtanstellung
+
 1 Es besteht kein Anspruch auf Anstellung.
-2 Macht eine Bewerberin oder ein Bewerber ein auf konkreten
+2
+
+Macht eine Bewerberin oder ein Bewerber ein auf konkreten
 Anhaltspunkten
 beruhendes
 diskriminierendes
@@ -493,11 +501,8 @@ Mitarbeitern vorsehen, bleiben vorbehalten.
 3. ABSCHNITT
 Änderung des Dienstverhältnisses
 Art. 33
-
 Vorläufige Dienstenthebung und vorläufige Versetzung
-
 1 Wenn dienstliche Gründe es rechtfertigen, kann die Anstellungsbehörde
-
 als vorsorgliche Massnahme die sofortige Dienstenthebung verfügen. Aus
 gleichen Gründen kann sie auch die vorläufige Versetzung von
 Mitarbeiterinnen und Mitarbeitern an eine Stelle, die ihren Fähigkeiten
@@ -558,8 +563,9 @@ Einreihung der neuen Funktion angepasst.
 Ordentliche Beendigung des Dienstverhältnisses
 Art. 36
 Befristeter Vertrag
-1 Der befristete Vertrag endet von Rechts wegen zum vertraglich
+Der befristete Vertrag endet von Rechts wegen zum vertraglich
 vereinbarten Zeitpunkt.
+1
 
 12
 
@@ -582,6 +588,7 @@ a) Grundsatz
 Der unbefristete Vertrag kann mit einer Kündigungsfrist von 3 Monaten
 auf das Ende eines Monats gekündigt werden. Artikel 42 Abs. 2 bleibt
 vorbehalten.
+
 Art. 38
 b) Kündigungsgründe
 Die Anstellungsbehörde spricht die Kündigung aus, wenn die
@@ -788,7 +795,7 @@ erfordert, insbesondere beim Lehrpersonal, so kann der Staatsrat einen
 anderen Kündigungstermin als für die Pensionierung festsetzen.
 Art. 51
 Pensionierung von Rechts wegen
-1 Hat die Mitarbeiterin oder der Mitarbeiter das Höchstalter für die
+Hat die Mitarbeiterin oder der Mitarbeiter das Höchstalter für die
 Pensionierung erreicht, so endet das Dienstverhältnis von Rechts wegen.
 2
 Das
@@ -816,6 +823,8 @@ dem die Mitarbeiterin oder der Mitarbeiter das Höchstalter erreicht hat.
 Wenn es die Besonderheit der Funktion erfordert, insbesondere beim
 Lehrpersonal, können die Ausführungsbestimmungen einen anderen
 Termin vorsehen.
+1
+
 17
 
 Staatspersonal – G
@@ -827,7 +836,6 @@ Staatspersonal – G
 In besonderen Fällen kann der Staatsrat im Einvernehmen mit der
 Mitarbeiterin oder dem Mitarbeiter die Beendigung des Dienstverhältnisses
 über das Höchstalter hinaus bis spätestens zum 70. Altersjahr verschieben.
-
 Art. 52
 
 Versetzung in den Ruhestand
@@ -876,12 +884,12 @@ Staatspersonal – G
 Bestehen diese Massnahmen in einem finanziellen Beitrag an das
 Personal oder an die Pensionskasse des Staatspersonals, so muss dieser
 durch mindestens gleichwertige Gesamteinsparungen kompensiert werden.
-
 6. KAPITEL
 Pflichten des Personals
+
 Art. 56
 Allgemeine Pflichten
-1 Die Mitarbeiterinnen und Mitarbeiter führen ihre Arbeit sorgfältig,
+Die Mitarbeiterinnen und Mitarbeiter führen ihre Arbeit sorgfältig,
 beruflich kompetent und loyal zu ihrem Arbeitgeber aus. Sie verpflichten
 sich, durch die Qualität ihrer Leistungen den Interessen des Staates und des
 öffentlichen Dienstes zu dienen.
@@ -889,12 +897,11 @@ sich, durch die Qualität ihrer Leistungen den Interessen des Staates und des
 festgelegten Ziele zu erreichen.
 3 Sie erweisen sich mit ihrem Verhalten des Ansehens und Vertrauens
 würdig, die mit ihrer Funktion im öffentlichen Dienst verbunden sind.
+1
+
 Art. 57
-
 Besondere Pflichten der direkten Vorgesetzten
-
 1 Die direkten Vorgesetzten haben die folgenden besonderen Pflichten:
-
 a) Sie definieren klar ihre Erwartungen bezüglich der Aufträge, Aufgaben
 und Ziele.
 b) Sie geben den ihnen unterstellten Mitarbeiterinnen und Mitarbeitern
@@ -908,11 +915,8 @@ d) Sie behandeln das Personal gerecht und mit Respekt.
 2 Sie tragen die Verantwortung für die gemäss ihren Weisungen
 ausgeführten Handlungen.
 Art. 58
-
 Arbeitsdauer und Arbeitszeit
-
 1 Die Mitarbeiterinnen und Mitarbeiter widmen ihrer Arbeit die ganze Zeit,
-
 die in den Vorschriften über die Arbeitsdauer und Arbeitszeit in den
 Reglementen und im Anstellungsvertrag dafür vorgesehen ist.
 
@@ -932,7 +936,7 @@ Dienststellen und der Personalkategorien verschiedene Arbeitszeitmodelle
 vorsehen.
 Art. 59
 Überstunden und besondere Dienstzeiten
-1 Die Mitarbeiterinnen und Mitarbeiter können verpflichtet werden,
+Die Mitarbeiterinnen und Mitarbeiter können verpflichtet werden,
 Überstunden zu leisten. Diese Überstunden müssen noch im laufenden Jahr
 durch Freizeit ausgeglichen werden. Ist dies nicht möglich, haben die
 Mitarbeiterinnen und Mitarbeiter Anspruch auf die Vergütung nach Artikel
@@ -942,9 +946,11 @@ Mitarbeiter verpflichtet werden, besondere Dienstzeiten wie Nachtdienst,
 Pikettdienst oder Präsenzdienst zu leisten. Die Grenzen dieser Dienstzeiten
 sowie der Ausgleich und die Vergütung, zu denen sie berechtigen, werden
 in den Ausführungsbestimmungen geregelt.
+1
+
 Art. 60
 Amtsgeheimnis
-1 Es ist den Mitarbeiterinnen und Mitarbeitern untersagt, dienstliche
+Es ist den Mitarbeiterinnen und Mitarbeitern untersagt, dienstliche
 Angelegenheiten zu verbreiten, von denen sie in Ausübung ihrer Funktion
 Kenntnis erhalten und die ihrer Natur und den Umständen nach oder
 gemäss besonderen Vorschriften geheim zu halten sind.
@@ -953,6 +959,8 @@ Dokumente Dritten im Original oder in Kopie zugänglich zu machen oder
 diese über den dienstlichen Bedarf hinaus im Besitz zu behalten.
 3 Diese Geheimhaltungspflicht bleibt auch nach der Auflösung des
 Dienstverhältnisses bestehen.
+1
+
 Art. 61
 
 Informationspflicht
@@ -999,7 +1007,7 @@ Mitarbeiterinnen und Mitarbeiter, die Personendaten bearbeiten, sind
 verpflichtet, die Gesetzgebung über den Datenschutz zu befolgen.
 Art. 65
 Zeugnis vor Gericht
-Unter Vorbehalt von Artikel 77 der Strafprozessordnung vom
+1 Unter Vorbehalt von Artikel 77 der Strafprozessordnung vom
 14. November 1996 dürfen Mitarbeiterinnen und Mitarbeiter vor Gericht
 als Zeugen oder Experten über Tatbestände, von denen sie in Ausübung
 ihrer Funktion Kenntnis erhalten haben, nur mit schriftlicher Ermächtigung
@@ -1010,8 +1018,6 @@ eingeholt werden.
 erhebliches öffentliches Interesse dies erfordert.
 3 Die gleichen Vorschriften gelten für das Vorlegen offizieller Akten vor
 Gericht und für das Aushändigen von Bestätigungen.
-1
-
 21
 
 Staatspersonal – G
@@ -1104,11 +1110,8 @@ Die zivilrechtliche Verantwortlichkeit der Mitarbeiterinnen und Mitarbeiter
 ist im Gesetz über die Haftung der Gemeinwesen und ihrer Amtsträger
 geregelt.
 Art. 77
-
 Mitteilung der Strafbehörde an die Verwaltungsbehörde
-
 1 Die Strafbehörde, die mit einem Fall betraut ist, in dem eine Mitarbeiterin
-
 oder ein Mitarbeiter als beschuldigte Person auftritt, ist verpflichtet, die
 betroffene Direktion davon in Kenntnis zu setzen, wenn die dieser Person
 zur Last gelegte Straftat in Zusammenhang mit ihrer Funktion steht oder
@@ -1152,8 +1155,11 @@ der Konsumentenpreise von 104 Punkten (Mai 1993 = 100 Punkte). Sie
 werden bei Inkrafttreten des Gesetzes dem gewährten Index angepasst.
 Art. 80
 Struktur
-1 Jede Gehaltsskala ist in Gehaltsklassen unterteilt, deren Zahl vom
+Jede Gehaltsskala ist in Gehaltsklassen unterteilt, deren Zahl vom
 Staatsrat festgesetzt wird.
+
+1
+
 24
 
 Staatspersonal – G
@@ -1164,10 +1170,12 @@ Staatspersonal – G
 
 Jede Gehaltsklasse hat einen Mindest- und einen Höchstbetrag. Die
 Differenz zwischen diesen Beträgen ist in Stufen unterteilt.
-
 Art. 81
+
 Anpassung
+
 1 Der Staatsrat prüft jedes Jahr, ob die Gehaltsskalen angepasst werden
+
 müssen.
 2 Diese Prüfung erfolgt nach Anhören des Personals und unter
 Berücksichtigung der folgenden Faktoren :
@@ -1548,12 +1556,14 @@ des Staatspersonals geregelt.
 10. KAPITEL
 Ferien und Urlaub
 Art. 117 Ferien
-1 Die Feriendauer beträgt mindestens 4 Wochen. Sie kann je nach
+Die Feriendauer beträgt mindestens 4 Wochen. Sie kann je nach
 Personalkategorie und Alter der Mitarbeiterin oder des Mitarbeiters
 unterschiedlich sein.
 2 Die Feriendauer sowie die Regeln für eine Kürzung der Feriendauer bei
 Abwesenheit der Mitarbeiterinnen und Mitarbeiter werden in den
 Ausführungsbestimmungen geregelt.
+1
+
 Art. 118
 
 Bezahlter Urlaub
@@ -1599,26 +1609,18 @@ Den Mitarbeiterinnen und Mitarbeitern kann aus den in den Artikeln 118
 und 119 aufgeführten Gründen auch unbezahlter Urlaub gewährt werden.
 11. KAPITEL
 Übrige Rechte
-Art. 121
-
-Recht auf berufliche Weiterbildung
-es der Dienstbetrieb erlaubt, haben die Mitarbeiterinnen und
+Art. 121 Recht auf berufliche Weiterbildung
+1 Soweit es der Dienstbetrieb erlaubt, haben die Mitarbeiterinnen und
 Mitarbeiter zusätzlich zu den obligatorischen Ausbildungsprogrammen
 nach Artikel 73 das Recht auf berufliche Weiterbildung.
 2 Die Modalitäten der freiwilligen beruflichen Weiterbildung sind
 Gegenstand einer Vereinbarung zwischen dem Staat und den betroffenen
 Mitarbeiterinnen und Mitarbeitern.
-1 Soweit
-
 Art. 122 Vereinsrecht
 Das Vereinsrecht ist den Mitarbeiterinnen und Mitarbeitern im Rahmen der
 Bundesverfassung gewährleistet.
-Art. 123
-
-Recht auf Konsultation und Information
-
+Art. 123 Recht auf Konsultation und Information
 1 Das Personal hat das Recht, zu Entwürfen von Gesetzesbestimmungen
-
 und von allgemein verbindlichen Entscheiden, die das Personal betreffen,
 im Voraus konsultiert und darüber informiert zu werden.
 2 Das Personal wird über die Direktionen, die Anstalten und die
@@ -1707,12 +1709,13 @@ Ausführungsbestimmungen geregelt.
 13. KAPITEL
 Administrativuntersuchung
 Art. 129
-1 Im Falle einer Administrativuntersuchung über den Betrieb einer
+Im Falle einer Administrativuntersuchung über den Betrieb einer
 Verwaltungseinheit sind die Mitarbeiterinnen und Mitarbeiter verpflichtet,
 die Untersuchung durch Zeugenaussagen und Beibringen aller nötigen
 Beweismittel zu unterstützen.
 2 Die Administrativuntersuchung kann zur Einleitung eines Verfahrens
 gegen Mitarbeiterinnen und Mitarbeiter führen.
+1
 
 37
 
@@ -1734,7 +1737,7 @@ nochmals eingeholt.
 14. KAPITEL
 Verfahren und Rechtsmittel
 Art. 130 Verfahren bei Persönlichkeitsverletzung
-Der Staatsrat ergreift die nötigen Massnahmen zur Vorbeugung,
+1 Der Staatsrat ergreift die nötigen Massnahmen zur Vorbeugung,
 Feststellung
 und
 Beendigung
@@ -1745,8 +1748,6 @@ der anderen Mitarbeiterinnen und Mitarbeiter bei der Arbeit oder am
 Arbeitsplatz.
 2 In den Ausführungsbestimmungen wird ein informelles Beschwerde- und
 Schlichtungsverfahren eingeführt.
-1
-
 Art. 131 Verfahren zur Wiedererwägung der Personalbeurteilung
 Der Staatsrat erlässt Vorschriften über die Wiedererwägung der
 Personalbeurteilung einer Mitarbeiterin oder eines Mitarbeiters durch die
@@ -1762,7 +1763,7 @@ Anwendung dieses Gesetzes über eine Mitarbeiterin oder einen Mitarbeiter
 fällt, kann mit einer Beschwerde an die jeweils vorgesetzte Behörde, bis
 hin zum Staatsrat, angefochten werden.
 2 Die erstinstanzlichen Entscheide und Beschwerdeentscheide des
-Staatsrats können mit einer Beschwerde an das Verwaltungsgericht
+Staatsrats können mit einer Beschwerde an das Kantonsgericht
 angefochten werden.
 38
 
@@ -1825,12 +1826,8 @@ Gehälter an die Reallohnentwicklung, die gemäss Artikel 81 beschlossen
 werden, in die Gehaltsskalen integriert werden. Die erste Anpassung, bei
 der ein Teil der Treueprämie integriert wird, erfolgt bei Inkrafttreten des
 Gesetzes.
-Art. 138
-
-Gehaltsanspruch
-
+Art. 138 Gehaltsanspruch
 1 Der Staatsrat erlässt die nötigen Übergangsbestimmungen für diejenigen
-
 Mitarbeiterinnen und Mitarbeiter, die bei Inkrafttreten dieses Gesetzes
 einen Gehaltsanspruch wegen Krankheit, Unfall, Schwangerschaft,
 Mutterschaft oder Militärdienst haben.

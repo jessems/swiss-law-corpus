@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.70.1"
 title: "Gesetz über das Staatspersonal"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/28846/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/28847/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6105"
 format: "pdf"
 ---
@@ -39,10 +39,13 @@ collaborateurs et collaboratrices de l’administration cantonale – y compris
 des établissements personnalisés de l’Etat (ci-après : établissements) –, du
 Secrétariat du Grand Conseil et de l’ordre judiciaire.
 Art. 3
+
 b) Exceptions
-1 Les membres du Conseil d’Etat, du Tribunal cantonal et du Tribunal
-administratif ne sont pas soumis à la présente loi. Les préfets n’y sont
-soumis que par analogie, conformément à la législation qui les concerne.
+membres du Conseil d’Etat et du Tribunal cantonal ne sont pas
+soumis à la présente loi. Les préfets n’y sont soumis que par analogie,
+conformément à la législation qui les concerne.
+
+1 Les
 
 1
 
@@ -98,15 +101,12 @@ Concept général
 2 Le concept prend en compte les besoins de l’employeur, du collaborateur
 ou de la collaboratrice et des destinataires des prestations étatiques.
 Art. 6
-
 Décentralisation des compétences
-les limites de la législation, les Directions et les établissements
+1 Dans les limites de la législation, les Directions et les établissements
 développent, au besoin, des lignes directrices complémentaires en matière
 de politique du personnel, qui sont soumises à l’approbation du Conseil
 d’Etat, sur le préavis du Service du personnel et d’organisation.
 2 Ces compétences peuvent être déléguées aux chef-fe-s de service.
-1 Dans
-
 Art. 7
 Principes de la rémunération
 La politique du personnel en matière de rémunération respecte les
@@ -198,6 +198,7 @@ Service du personnel et d’organisation
 a) Statut
 Le Service du personnel et d’organisation est un service central. Le
 Conseil d’Etat détermine la Direction dont il relève.
+
 Art. 12
 b) Attributions
 Le Service du personnel et d’organisation a les attributions suivantes :
@@ -233,7 +234,6 @@ Personnel de l'Etat – L
 
 Service du personnel et d’organisation apporte sa collaboration à
 l’organisation de cette entité.
-
 Art. 14
 
 Commission consultative
@@ -303,11 +303,8 @@ Gestion des compétences
 Le Conseil d’Etat adopte un système de gestion des compétences requises
 pour l’exercice des fonctions et des compétences acquises par les titulaires.
 Art. 20
-
 Formation
-
 1 Le Conseil d’Etat établit un concept général de formation continue et de
-
 formation des cadres, notamment dans le domaine de la conduite du
 personnel.
 2 Dans la mesure nécessaire, les Directions et les établissements établissent
@@ -389,7 +386,7 @@ ou à l’origine est la cause du refus d’embauche, il ou elle peut demander �
 l’autorité d’engagement de motiver son refus.
 Art. 28
 Examen médical
-Lorsque l’engagement a été conclu pour une période durable, le
+1 Lorsque l’engagement a été conclu pour une période durable, le
 collaborateur ou la collaboratrice doit se soumettre à un examen médical
 avant son entrée en fonction.
 2 Le ou la médecin-conseil de l’Etat détermine si l’état de santé du candidat
@@ -399,8 +396,6 @@ cas, l’engagement devient caduc.
 médical lorsque le collaborateur ou la collaboratrice est engagé-e à un
 faible taux d’activité.
 4 La loi sur la Caisse de prévoyance du personnel de l’Etat reste réservée.
-1
-
 Art. 29
 Prestation de serment ou de promesse
 1 Le Conseil d’Etat détermine les catégories de personnel qui doivent prêter
@@ -571,7 +566,7 @@ donné suffisamment tôt pour permettre au collaborateur ou à la
 collaboratrice de répondre aux exigences du poste.
 Art. 40
 d) Procédure de licenciement
-1 Le licenciement a lieu à la suite d’une procédure garantissant au
+Le licenciement a lieu à la suite d’une procédure garantissant au
 collaborateur ou à la collaboratrice le droit d’être entendu-e.
 2 L’autorité d’engagement est compétente pour mener la procédure. Elle
 peut confier la conduite de cette procédure à une autre personne, interne ou
@@ -580,6 +575,8 @@ externe à l’administration.
 4 Pour le surplus, la procédure de licenciement est régie par le code de
 procédure et de juridiction administrative et par les dispositions
 d’exécution de la présente loi.
+1
+
 Art. 41
 e) Conséquences d’un licenciement injustifié
 Lorsque les motifs de licenciement se révèlent injustifiés, le collaborateur
@@ -626,6 +623,7 @@ pas d’exiger de l’autorité d’engagement le maintien des rapports de
 service, l’autorité d’engagement peut décider du renvoi pour de justes
 motifs du collaborateur ou de la collaboratrice.
 2 La décision de renvoi a un effet immédiat.
+
 Art. 45
 b) Procédure
 1 La procédure est celle qui est prévue à l’article 40. Toutefois, dans les cas
@@ -717,9 +715,7 @@ manière différée.
 2 L’article 110 relatif au droit au traitement en cas d’incapacité de travail
 pour cause de maladie ou d’accident reste réservé.
 Art. 49
-
 Décès et disparition
-
 1 Les rapports de service cessent de plein droit le jour du décès.
 2 Si le collaborateur ou la collaboratrice disparaît en danger de mort ou
 sans donner de nouvelles, les rapports de service cessent de plein droit
@@ -800,18 +796,14 @@ déterminé par les dispositions d’exécution.
 défaut de comportement du collaborateur ou de la collaboratrice, les
 prestations de l’Etat sont réduites ou supprimées.
 Art. 55
-
 Encouragement à la retraite
-
 1 Le Conseil d’Etat peut prendre des mesures temporaires ou définitives
-
 d’encouragement à la prise volontaire de la retraite avant l’âge limite.
 2 Lorsque ces mesures consistent en un apport financier au personnel ou à
 la Caisse de prévoyance du personnel de l’Etat, cet apport doit être
 compensé par une économie globale au moins équivalente.
 CHAPITRE VI
 Devoirs du personnel
-
 Art. 56
 Devoirs généraux
 1 Le collaborateur ou la collaboratrice accomplit son travail avec diligence,
@@ -831,8 +823,11 @@ preuve d’initiative, dans le but d’atteindre les objectifs fixés.
 considération que sa fonction, en tant qu’agent ou agente des services
 publics, lui confère.
 Art. 57
+
 Devoirs spécifiques du ou de la supérieur-e hiérarchique
+
 1 Le ou la supérieur-e hiérarchique a les devoirs spécifiques suivants :
+
 a) définir clairement ses attentes en termes de missions, de tâches et
 d’objectifs ;
 b) donner à ses subordonné-e-s les instructions nécessaires pour que ceuxci ou celles-ci puissent planifier et organiser leur travail ;
@@ -843,8 +838,11 @@ d) traiter son personnel avec respect et équité.
 2 Il ou elle est responsable des actes accomplis conformément aux
 instructions qu’il ou elle a données.
 Art. 58
+
 Durée du travail et horaire
+
 1 Le collaborateur ou la collaboratrice consacre à son travail tout le temps
+
 prévu par les prescriptions relatives à la durée du travail et à l’horaire fixés
 dans les règlements et dans son contrat d’engagement.
 2 Les dispositions d’exécution fixent la durée du travail du personnel. Elles
@@ -873,11 +871,8 @@ piquet, de permanence ou de garde. Les dispositions d’exécution fixent les
 limites de ces services ainsi que la compensation et la rémunération
 auxquelles ils donnent droit.
 Art. 60
-
 Secret de fonction
-
 1 Il est interdit au collaborateur ou à la collaboratrice de divulguer des faits
-
 dont il ou elle a eu connaissance dans l’exercice de ses fonctions et qui
 doivent rester secrets en raison de leur nature, des circonstances ou
 d’instructions spéciales.
@@ -974,19 +969,21 @@ Personnel de l'Etat – L
 Dans les limites de leurs compétences, les collaborateurs et
 collaboratrices sont tenus de s’entraider et de se remplacer dans leur
 service sans en être spécialement requis.
-
 Art. 70
 Récusation
 Les articles 21 à 25 du code de procédure et de juridiction administrative
 sont applicables à la récusation du collaborateur ou de la collaboratrice.
+
 Art. 71
 Domicile et logement de service
-1 Pour certaines catégories de personnel, les dispositions d’exécution
+Pour certaines catégories de personnel, les dispositions d’exécution
 peuvent fixer une obligation de domicile dans le canton en raison de la
 spécificité de la fonction.
 2 Lorsque les besoins du service l’exigent, l’autorité d’engagement peut
 obliger le collaborateur ou la collaboratrice à fixer son domicile en un
 certain lieu ou à occuper un logement de service.
+1
+
 Art. 72
 Evaluation des prestations
 Le collaborateur ou la collaboratrice est soumis-e à une évaluation
@@ -997,14 +994,13 @@ Le collaborateur ou la collaboratrice est tenu-e de suivre les programmes
 obligatoires de formation.
 Art. 74
 Inventions
-inventions faites par les collaborateurs et collaboratrices dans le
+1 Les inventions faites par les collaborateurs et collaboratrices dans le
 cadre de leur activité au service de l’Etat appartiennent à celui-ci.
 2 Les contrats d’engagement spécifient que, conformément à l’alinéa 1,
 tous les droits des collaborateurs et collaboratrices sur les inventions sont
 cédés à l’Etat. L’article 95 est réservé.
 3 Les lois spéciales, notamment la loi sur l’Université, sont en outre
 réservées.
-1 Les
 
 22
 
@@ -1068,17 +1064,15 @@ douze salaires mensuels. Ils correspondent à l’indice suisse des prix à la
 consommation de 104 points (mai 1993 = 100 pts). Ils sont adaptés à
 l’indice octroyé lors de l’entrée en vigueur de la loi.
 Art. 80
-
 Structure
-
 1 Chaque échelle est divisée en classes de traitement dont le nombre est
-
 fixé par le Conseil d’Etat.
 2 Chaque classe de traitement a un montant minimal et un montant
 maximal ; la différence entre ces montants est divisée en paliers.
 Art. 81
+
 Adaptation
-1 Chaque année, le Conseil d’Etat examine s’il y a lieu d’adapter les
+année, le Conseil d’Etat examine s’il y a lieu d’adapter les
 échelles de traitement.
 2 L’examen se fait, après consultation du personnel, en tenant compte des
 éléments suivants :
@@ -1091,6 +1085,8 @@ consommation au moins tous les trois ans ; lorsque la situation financière
 de l’Etat le justifie, l’adaptation peut n’être que partielle.
 4 Selon la même périodicité que celle qui est prévue à l’alinéa 3, le Conseil
 d’Etat procède à une adaptation des échelles à l’évolution des salaires
+1 Chaque
+
 24
 
 Personnel de l'Etat – L
@@ -1195,7 +1191,7 @@ règlement, le droit à l’augmentation, la périodicité et les modalités
 d’octroi. Les lois spéciales sont en outre réservées.
 Art. 89
 b) Refus de l’augmentation ou report dans l’année
-Lorsque le collaborateur ou la collaboratrice ne répond pas ou que
+1 Lorsque le collaborateur ou la collaboratrice ne répond pas ou que
 partiellement aux exigences de la fonction sous l’angle des prestations, du
 comportement ou des aptitudes, l’augmentation n’est pas octroyée, n’est
 octroyée que partiellement ou est reportée dans l’année.
@@ -1203,13 +1199,10 @@ octroyée que partiellement ou est reportée dans l’année.
 prestations du collaborateur ou de la collaboratrice.
 3 Les dispositions d’exécution règlent les cas de l’octroi de l’augmentation
 en cas d’absence prolongée du collaborateur ou de la collaboratrice.
-1
-
 SECTION 5
 Naissance et extinction du droit au traitement
 Art. 90
 1 Le droit au traitement naît le jour de l’entrée du collaborateur ou de la
-
 collaboratrice au service de l’Etat.
 2 Il prend fin avec la cessation des rapports de service. Toutefois, en cas de
 décès du collaborateur ou de la collaboratrice, le droit au traitement ne
@@ -1287,8 +1280,9 @@ une allocation allant jusqu’au montant d’un traitement annuel au maximum
 peut être octroyée respectivement au collaborateur, à la collaboratrice ou à
 leurs survivants eu égard à leur situation matérielle.
 Art. 98
+
 Gratification d’ancienneté
-1 Une gratification d’ancienneté est octroyée au collaborateur ou à la
+gratification d’ancienneté est octroyée au collaborateur ou à la
 collaboratrice ayant accompli vingt-cinq et trente-cinq années de service.
 2 La gratification consiste, au choix de la personne concernée, en une
 somme d’argent, un congé payé, ou encore en une combinaison des deux.
@@ -1297,6 +1291,8 @@ l’aménagement du temps de travail du collaborateur ou de la collaboratrice
 si les besoins du service le permettent.
 4 Les dispositions d’exécution fixent le montant de la gratification et sa
 correspondance en congé payé.
+1 Une
+
 SECTION 9
 Indemnités spéciales
 Art. 99
@@ -1376,12 +1372,8 @@ concerné-e était de bonne foi, il peut être renoncé à la répétition de to
 partie de l’indu.
 CHAPITRE IX
 Protection sociale
-Art. 108
-
-Assurance-accidents et maladie professionnelle
-
+Art. 108 Assurance-accidents et maladie professionnelle
 1 Le collaborateur ou la collaboratrice est assuré-e par l’Etat contre les
-
 accidents professionnels et non professionnels et contre la maladie
 professionnelle, conformément à la législation sur l’assurance-accidents.
 2 La part des primes afférentes aux risques professionnels est à la charge de
@@ -1449,28 +1441,19 @@ Art. 114 Adoption
 payé.
 2 Le collaborateur peut bénéficier d’un congé payé allant jusqu’à quatre
 semaines, lorsque les démarches visant à accueillir l’enfant le nécessitent.
-Art. 115
-
-Aide sociale
-
+Art. 115 Aide sociale
 1 Le collaborateur ou la collaboratrice en difficulté peut demander une aide
-
 matérielle temporaire au Fonds d’entraide sociale.
 2 Les conditions d’octroi de l’aide sont fixées par les dispositions
 d’exécution.
-
 Art. 116 Prévoyance professionnelle
 La prévoyance professionnelle vieillesse, survivants et invalidité est régie
 par la législation spéciale, notamment celle sur la Caisse de prévoyance du
 personnel de l’Etat.
 CHAPITRE X
 Vacances et congés
-Art. 117
-
-Vacances
-
+Art. 117 Vacances
 1 La durée des vacances est au minimum de quatre semaines. Elle peut être
-
 différente selon les catégories de personnel et l’âge du collaborateur ou de
 la collaboratrice.
 2 Les dispositions d’exécution fixent la durée des vacances ainsi que les
@@ -1493,8 +1476,12 @@ particuliers.
 2 Le collaborateur ou la collaboratrice peut bénéficier de congés payés
 prolongés liés à l’accomplissement d’une formation, d’une tâche d’intérêt
 général ou pour d’autres motifs justifiés.
-Art. 119 b) Charges publiques
+Art. 119
+
+b) Charges publiques
+
 1 Le collaborateur ou la collaboratrice a droit à des congés payés d’une
+
 durée maximale de quinze jours ouvrables par année pour l’exercice d’une
 charge publique non obligatoire à teneur de la législation fédérale ou
 cantonale.
@@ -1589,7 +1576,7 @@ négligence grave ses devoirs de service.
 CHAPITRE XII
 Associations professionnelles et syndicats
 Art. 128 Partenaires reconnus
-Dans le cadre du droit à la consultation et à l’information par
+1 Dans le cadre du droit à la consultation et à l’information par
 l’intermédiaire des associations de personnel tel qu’il est prévu à l’article
 123, l’Etat reconnaît comme partenaires la Fédération des associations du
 personnel des services publics du canton de Fribourg, l’Association des
@@ -1598,15 +1585,14 @@ organisations syndicales.
 2 Le Conseil d’Etat traite avec ces mêmes partenaires lorsqu’il décide de
 soumettre certains objets de portée générale, en négociation avec le
 personnel.
-1
-
 Art. 128a Contribution de soutien facultative
-1 Le collaborateur ou la collaboratrice engagé-e pour une période
+Le collaborateur ou la collaboratrice engagé-e pour une période
 indéterminée est appelé-e à verser facultativement une contribution
 annuelle de soutien en faveur de la Fédération des associations du
 personnel des services publics du canton de Fribourg.
 2 La contribution sert à financer une partie des frais administratifs de la
 Fédération en tant que partenaire reconnu au sens de l’article 128.
+1
 
 36
 
@@ -1623,7 +1609,7 @@ de la contribution ainsi que le délai et la forme de la déclaration de refus.
 CHAPITRE XIII
 Enquête administrative
 Art. 129
-1 En cas d’enquête administrative sur le fonctionnement d’une unité
+En cas d’enquête administrative sur le fonctionnement d’une unité
 administrative, les collaborateurs et collaboratrices sont tenus de collaborer
 à l’enquête, par leurs témoignages et la production de toutes les pièces
 requises.
@@ -1637,14 +1623,12 @@ peuvent être retenus contre un collaborateur ou une collaboratrice. Si
 nécessaire, ils sont requis à nouveau dans le cadre de la procédure ouverte
 contre le collaborateur ou la collaboratrice et soumise aux dispositions du
 code de procédure et de juridiction administrative.
+1
+
 CHAPITRE XIV
 Procédure et voies de droit
-Art. 130
-
-Procédure en cas d’atteinte à la personnalité
-
+Art. 130 Procédure en cas d’atteinte à la personnalité
 1 Le Conseil d’Etat prend les mesures nécessaires à la prévention, à la
-
 constatation et à la cessation de toute atteinte à la personnalité du
 collaborateur ou de la collaboratrice, notamment les cas de harcèlement
 sexuel et psychologique causés au lieu ou dans le cadre du travail par des
@@ -1672,7 +1656,7 @@ présente loi à l’égard d’un collaborateur ou d’une collaboratrice est
 susceptible de recours auprès de l’autorité hiérarchique supérieure,
 jusqu’au Conseil d’Etat.
 2 Les décisions prises en première instance ou sur recours par le Conseil
-d’Etat sont susceptibles de recours auprès du Tribunal administratif.
+d’Etat sont susceptibles de recours auprès du Tribunal cantonal.
 3 Toutefois, les décisions relatives à l’évaluation des prestations ne sont
 pas susceptibles de recours séparé.
 4 Les lois spéciales sont réservées.
@@ -1688,10 +1672,14 @@ elle les a occasionnés par sa faute ou en cas de procédure téméraire,
 abusive ou introduite à la légère.
 CHAPITRE XV
 Dispositions finales et transitoires
-Art. 134 Passage de l’ancien au nouveau statut
-1 L’ancien droit reste applicable au collaborateur ou à la collaboratrice
+Art. 134
+
+Passage de l’ancien au nouveau statut
+droit reste applicable au collaborateur ou à la collaboratrice
 jusqu’au terme du temps d’essai fixé dans la décision ou le contrat
 d’engagement.
+
+1 L’ancien
 
 38
 
@@ -1716,7 +1704,7 @@ Art. 136 Situation salariale acquise
 Le passage de l’ancienne à la nouvelle loi ne doit pas porter atteinte à la
 situation salariale acquise à la date d’entrée en vigueur de la nouvelle loi.
 Art. 137 Prime de fidélité
-1 Les collaborateurs et collaboratrices qui bénéficient de la prime de
+Les collaborateurs et collaboratrices qui bénéficient de la prime de
 fidélité telle qu’elle est prévue dans le cadre de l’ancienne loi continuent à
 la recevoir chaque année, sous réserve de l’alinéa 2. Toutefois, son
 montant est bloqué au niveau acquis.
@@ -1725,12 +1713,10 @@ traitement lors d’adaptations annuelles des traitements à l’évolution des
 salaires réels décidées en application de l’article 81. La première
 adaptation intégrant une partie de la prime de fidélité a lieu dès l’entrée en
 vigueur de la loi.
-Art. 138
+1
 
-Droit au traitement
-
+Art. 138 Droit au traitement
 1 Le Conseil d’Etat édicte les dispositions transitoires nécessaires pour les
-
 collaborateurs et collaboratrices qui ont un droit au traitement pour cause
 de maladie, accident, grossesse, maternité, service militaire, lors de
 l’entrée en vigueur de la présente loi.
@@ -1760,15 +1746,10 @@ Art. 142 d) Autres lois
 Les modifications d’autres lois et règlements rendues nécessaires par
 l’entrée en vigueur de la présente loi sont opérées par une loi et un arrêté
 d’adaptation.
-Art. 143
-
-Exécution et entrée en vigueur
-
+Art. 143 Exécution et entrée en vigueur
 1 Le Conseil d’Etat est chargé de l’exécution de la présente loi dont il fixe
-
 la date d’entrée en vigueur. 1)
 2 Il peut prévoir une entrée en vigueur différée de certaines dispositions.
-
 1) Date d’entrée en vigueur : 1er janvier 2003, à l’exception des articles 48 al. 2,
 
 78 à 90, 96 à 107, 110, 136 à 138 et 140 qui sont entrés en vigueur le 1er
