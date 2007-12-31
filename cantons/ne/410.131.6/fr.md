@@ -1,0 +1,651 @@
+---
+jurisdiction: "NE"
+number: "410.131.6"
+title: "Règlement transitoire d'exécution de la loi fédérale concernant l’adoption et la modification d’actes dans le cadre de la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT) en matière de formation scolaire spéciale"
+lang: "fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/63327/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/12068"
+format: "pdf"
+---
+
+410.131.6
+19
+décembre
+2007
+
+Règlement transitoire d'exécution
+de la loi fédérale concernant l’adoption et la modification
+d’actes dans le cadre de la réforme de la péréquation
+financière et de la répartition des tâches entre la
+Confédération et les cantons (RPT) en matière de
+formation scolaire spéciale (REFOSCOS)
+
+Le Conseil d'Etat de la République et Canton de Neuchâtel,
+vu l’arrêté fédéral concernant la réforme de la péréquation financière et de la
+répartition des tâches entre la Confédération et les cantons (RPT), du 3
+octobre 2003;
+vu la loi fédérale concernant l’adoption et la modification d’actes dans le cadre
+de la réforme de la péréquation financière et de la répartition des tâches entre
+la Confédération et les cantons (RPT), du 6 octobre 2006;
+vu la loi fédérale sur l’élimination des inégalités frappant les personnes
+handicapées (Lhand), du 13 décembre 20021);
+vu la loi sur l’organisation scolaire (LOS), du 28 mars 19842);
+vu la loi sur l’aide financière aux établissements spécialisés pour enfants et
+adolescents du canton (LESEA), du 22 novembre 19673);
+vu la loi sur les mesures en faveur des invalides, du 11 décembre 19724);
+vu la loi de santé, du 6 février 19955);
+sur la proposition de son président,
+arrête:
+
+TITRE PREMIER
+Dispositions générales
+But
+
+Article premier Le présent règlement vise à garantir aux enfants, aux
+adolescents et aux jeunes de zéro à vingt ans révolus (ci-après: les enfants), la
+prise en charge par le canton des prestations de l’assurance-invalidité en
+matière de formation scolaire spéciale, dans la même mesure que sous
+l’ancien droit.
+
+Conditions d’octroi
+
+Art. 2 Les conditions d’octroi des prestations sont liées aux critères médicaux
+définis par l’ancien droit, ainsi qu’aux dispositions réglant le lieu de
+scolarisation des élèves.
+
+FO 2007 No 97
+1)
+RS 151.3
+2)
+RSN 410.10
+3)
+RSN 832.10
+4)
+RSN 820.22
+5)
+RSN 800.1
+
+1
+
+410.131.6
+Définitions
+
+Art. 3 1Par formation scolaire spéciale on entend la scolarisation proprement
+dite et les mesures qui y sont liées (nourriture, logement, transport), les
+mesures dispensées à des enfants invalides d’âge préscolaire, notamment
+pour la préparation à leur scolarisation et les mesures complémentaires
+nécessaires pour suivre cet enseignement, ainsi que, pour les autres enfants
+incapables ou peu capables d’assimiler les disciplines scolaires élémentaires,
+des mesures destinées à développer soit leur habileté manuelle, soit leur
+aptitude à accomplir les actes ordinaires de la vie ou à établir des contacts
+avec leur entourage.
+2
+
+Par mesures pédago-thérapeutiques, on entend les prestations d’orthophonie
+pour les enfants atteints de graves difficultés d’élocution, y compris la thérapie
+de la dyslexie, mais sans celle de la dyscalculie, l’enseignement de la lecture
+labiale et l’entraînement auditif pour les enfants sourds ou atteints de graves
+troubles de l’ouïe, l’éducation précoce spécialisée, ainsi que la gymnastique
+spéciale (thérapie psychomotrice pouvant être indiquée pour le traitement des
+troubles des fonctions motrices, perceptives et exécutives associés à diverses
+infirmités congénitales du système nerveux central selon les anciens codes AI
+390.6 et 404) destinée à développer la motricité des enfants souffrant de
+troubles des organes sensoriels ou d’une grave débilité mentale.
+3
+
+Par écoles spécialisées, on entend les institutions et les personnes reconnues
+par le canton qui, dans le cadre de l’assurance-invalidité, donnaient un
+enseignement spécial à des enfants ou les préparaient à suivre l’enseignement
+de l’école publique ou à recevoir une formation scolaire spéciale.
+
+TITRE II
+L’office de l’enseignement spécialisé
+Organisation et
+compétences
+1. En lien avec la
+RPT
+
+Art. 4 1L’office de l’enseignement spécialisé (ci-après: l’office) est rattaché au
+service de l’enseignement obligatoire.
+2
+
+Il assume les compétences exercées sous l’ancien droit par l’office cantonal
+de l’assurance-invalidité en matière de formation scolaire spéciale.
+3
+
+A cet effet, il procède aux investigations nécessaires, rend les décisions et
+contrôle l’application du présent règlement.
+4
+
+Il collabore avec les services compétents en matière d’enseignement et
+d’établissements spécialisés, ainsi qu’avec les autorités scolaires, institutions,
+organes et personnes concernés.
+5
+
+Pour les enfants domiciliés dans d’autres cantons scolarisés dans des
+établissements spécialisés neuchâtelois, ou domiciliés dans le canton de
+Neuchâtel et scolarisés dans des établissements spécialisés d’autres cantons,
+l’office assure le suivi des dossiers transmis par l’office de liaison au sens de
+l’article 10 de la Convention intercantonale relative aux institutions sociales
+(CIIS), du 13 décembre 20026).
+6
+
+Il édicte les directives nécessaires, notamment quant à la forme et au contenu
+des dossiers et documents nécessaires au traitement des demandes de prise
+en charge régies par le présent règlement.
+7
+
+Il élabore le plan stratégique en matière de formation scolaire spéciale au
+sens de l’article 197, chiffre 2, des dispositions transitoires de la Constitution
+fédérale.
+6)
+
+2
+
+Non publiée
+
+410.131.6
+8
+
+Il prépare la mise en œuvre du projet d’accord intercantonal sur la
+collaboration dans le domaine de la pédagogie spécialisée de la Conférence
+suisse des directeurs cantonaux de l’instruction publique (CDIP).
+2. En général
+
+Art. 5
+
+1
+
+L’office favorise, en collaboration avec les partenaires impliqués:
+
+a) une réflexion continue pour les élèves ayant des difficultés d’apprentissage
+et/ou de comportement;
+b) l’intégration et le soutien des élèves ayant des besoins particuliers.
+2
+
+Il assure:
+
+a) le contrôle pédagogique et administratif des écoles spécialisées en
+collaboration avec les directions des institutions concernées;
+b) le lien fonctionnel avec l’office de l’assurance-invalidité lorsque nécessaire;
+c) la coordination des mesures et des prestations d’orthophonie en
+collaboration avec le colloque des responsables de l’orthophonie (CRO);
+d) la coordination des mesures et des prestations de psychomotricité en
+collaboration avec le centre de psychomotricité et les psychomotriciens;
+e) la coordination des mesures et des prestations d’éducation précoce
+spécialisée avec le service éducatif itinérant;
+f) la coordination avec les services partenaires, notamment le service médicopsychologique pour enfants et adolescents (SMPea), le service des
+établissements spécialisés (SES), le service des mineurs et tutelles (SMT),
+et le service de l’orientation scolaire et professionnelle (SOSP);
+g) la conduite et la gestion de la structure spécialisée pour le soutien itinérant
+aux élèves sourds et malentendants;
+h) le lien fonctionnel avec le soutien itinérant pour les élèves malvoyants;
+i) le lien fonctionnel avec le service de l’enseignement obligatoire et les
+services socio-éducatifs;
+j) le lien fonctionnel avec d’autres services ou entités lorsque nécessaire.
+3
+
+Il collabore sur demande avec les partenaires associés à l’enseignement
+spécialisé, dont la HEP-BEJUNE, notamment en matière de formation
+complémentaire pour l’enseignement spécialisé.
+4
+
+Il prend part aux travaux de la Commission romande de l’enseignement
+spécialisé (CES), ainsi qu’à toute forme de représentation ou de délégation à
+des rencontres intercantonales en lien avec l’enseignement spécialisé.
+5
+
+Il représente l’Etat dans les conseils de fondation qui lui sont attribués.
+
+TITRE III
+Mesures pédago-thérapeutiques ambulatoires
+CHAPITRE PREMIER
+Disposition générale
+Mesures
+concernées
+
+Art. 6 Le présent titre régit les modalités d’octroi des traitements
+d’orthophonie et de psychomotricité, de l’éducation précoce spécialisée, ainsi
+que du soutien pédagogique spécialisé intégralement financés par le canton.
+
+3
+
+410.131.6
+CHAPITRE 2
+Organisation et procédure
+Section 1: Premiers bilans
+Compétences
+1. Orthophonie
+
+Art. 7 1Les demandes de premier bilan, qui émanent des parents ou de toute
+autre personne ou autorité en relation avec l’enfant, sont transmises par
+l’établissement scolaire concerné à un prestataire reconnu par le canton.
+2
+
+Pour les enfants non scolarisés, les demandes sont directement adressées
+audit prestataire.
+3
+
+Ce dernier procède aux examens nécessaires à l’établissement d’un premier
+bilan.
+2. Psychomotricité Art. 8
+
+1
+
+Les demandes de premier bilan, qui émanent des parents ou de toute
+autre personne ou autorité en relation avec l’enfant, sont transmises
+directement au centre cantonal de psychomotricité ou à un prestataire reconnu
+par le canton.
+
+2
+
+Celui-ci procède aux examens nécessaires à l’établissement d’un premier
+bilan.
+3. Education
+précoce
+spécialisée
+
+Art. 9 1Les demandes de premier bilan, qui émanent des parents ou de toute
+autre personne ou autorité en relation avec l’enfant, sont transmises
+directement au service éducatif itinérant.
+2
+
+Ce dernier procède aux examens nécessaires à l’établissement d’un premier
+bilan.
+Prise en charge
+
+Art. 10 Le canton prend en charge le premier bilan d’orthophonie dont il
+assume les frais de traitement au sens de l’article 14 du présent règlement.
+
+Section 2: Procédure
+Demande de
+mesures
+
+Art. 11 Si le premier bilan conclut à la nécessité d’entreprendre un traitement,
+et qu’il répond aux critères médicaux selon l’ancien droit, la demande de
+mesures est transmise par le prestataire à l’office pour décision, avec l’accord
+écrit des représentants légaux de l’enfant.
+
+Avis
+complémentaire
+
+Art. 12 1Lorsqu’il estime qu’un avis complémentaire de nature médicale est
+nécessaire, l’office en informe les représentants légaux de l’enfant, à charge
+pour ces derniers de requérir un tel avis auprès du spécialiste ad hoc.
+2
+
+L’office prend en charge les frais d’établissement des avis qui ne sont pas
+remboursés par les caisses-maladie.
+Décision
+
+Art. 13 L’office rend sa décision dans un délai maximal de trois mois dès
+réception du premier bilan, ou de l’avis complémentaire dans les cas prévus à
+l’article 12.
+
+Prise en charge
+
+Art. 14 Seuls les traitements entrepris après réception de la décision positive
+de l’office sont pris en charge par le canton.
+
+4
+
+410.131.6
+Recours
+
+Art. 15 1Les décisions rendues par l’office sont susceptibles de recours dans
+un délai de trente jours.
+2
+
+Pour le reste, la procédure est régie par la loi sur la procédure et la juridiction
+administratives (LPJA), du 27 juin 19797).
+
+Section 3: Soutien pédagogique spécialisé pour les enfants sourds,
+malentendants, malvoyants ou atteints de graves troubles de l’élocution
+ou du langage
+Signalement
+
+Art. 16 Sur demande ou avec l’accord de leurs représentants légaux, les
+enfants sourds, malentendants, malvoyants ou atteints de graves troubles de
+l’élocution ou du langage font l’objet d’un signalement à l’office par
+l’établissement scolaire concerné, accompagné du préavis positif de
+l’inspection de l’enseignement spécialisé.
+
+Expertise
+
+Art. 17
+
+1
+
+L’office procède aux investigations nécessaires.
+
+2
+
+Il requiert en cas de besoin une expertise médicale ou autre.
+
+TITRE IV
+Ecoles spécialisées
+CHAPITRE PREMIER
+Dispositions générales
+Etablissements
+concernés
+
+Art. 18 Sont considérés comme écoles spécialisées au sens du présent
+règlement les établissements spécialisés reconnus suivants:
+a) le Centre pédagogique de Malvilliers (CPM);
+b) le secteur "enfance et adolescence" du Centre régional d’apprentissages
+spécialisés Berne, Jura, Neuchâtel (CERAS); et
+c) le secteur "enfance et adolescence" de la fondation Les Perce-Neige.
+
+CHAPITRE 2
+Organisation et procédure
+Section 1: Signalements et indications
+Signalement
+
+Art. 19 1Sur demande des représentants légaux ou de toute autre personne
+ou autorité en relation avec l’enfant, l’établissement scolaire concerné signale
+le cas à l’office.
+2
+
+Le signalement est accompagné de l’accord écrit des représentants légaux,
+ainsi que des informations nécessaires à une première évaluation du cas par
+l’office.
+3
+
+Pour les enfants en âge préscolaire, le signalement est adressé directement à
+l’office, accompagné d’un rapport médical.
+
+7)
+
+RSN 152.130
+
+5
+
+410.131.6
+Indication
+1. Notion
+
+Art. 20 L’indication est une orientation du cas signalé vers une solution
+institutionnelle, intégrative, voire une prise en charge hors canton.
+
+2. Examen du
+dossier
+
+Art. 21 1En cas de besoin, l’office peut requérir l’avis d’experts ou de la
+commission consultative au sens du titre V du présent règlement.
+2
+
+Il sollicite au demeurant les observations du prestataire auprès duquel il
+envisage d’adresser l’enfant.
+
+Section 2: Stages, admissions et procédure
+Communication
+
+Art. 22 1L’indication est communiquée aux représentants légaux et aux
+partenaires concernés.
+2
+
+L’école spécialisée concernée reçoit également de l’office le dossier de
+l’intéressé.
+Accès au dossier
+
+Art. 23 Sur demande, le dossier peut être consulté par les représentants
+légaux et/ou l’enfant concerné.
+
+Stage
+
+Art. 24 A la suite du préavis positif de l’office, les représentants légaux de
+l’intéressé prennent contact avec l’école spécialisée concernée, qui accueille
+l’enfant en stage.
+
+Projet de prise en
+charge
+
+Art. 25 A l’issue du stage, un projet de prise en charge scolaire et éducative,
+en coordination avec une éventuelle prise en charge thérapeutique, est discuté
+avec les représentants légaux, puis soumis à l’office.
+
+Procédure
+
+Art. 26 1L’office rend sa décision dans un délai maximal de trois mois dès que
+le dossier est complet.
+2
+
+Les modalités de recours sont régies par l’article 15 du présent règlement.
+
+Section 3: Communication de données
+Communication de Art. 27 Lors du dépôt d’une demande de prise en charge pour une formation
+données
+
+professionnelle initiale auprès de l’office de l’assurance-invalidité compétent, le
+dossier de l’intéressé est transmis à cet office, ainsi que toutes les données
+nécessaires au traitement de la demande.
+
+TITRE V
+Commission de conseil et d’expertise
+Nomination et
+composition
+
+Art. 28 La commission de conseil et d’expertise en matière de pédagogie
+spécialisée (ci-après: la commission), est une commission consultative
+nommée au début de chaque législature par le Département de l’éducation, de
+la culture et des sports (ci-après: le département), et composée des personnes
+suivantes:
+a) un-e représentant-e par école spécialisée au sens de l’article 18;
+b) deux représentants des directions de l’enseignement obligatoire;
+
+6
+
+410.131.6
+c) un-e représentant-e de la filière 4 de l’ANMEA (Association neuchâteloise
+des maisons d’éducation pour enfants, adolescents et adultes);
+d) un-e représentant-e du service éducatif itinérant;
+e) un-e représentant-e des assistants d’inspection;
+f) l’inspecteur-trice de l’enseignement spécialisé;
+g) un-e orthophoniste;
+h) un-e psychomotricien-ne;
+i) un-e représentant-e du SMPea;
+j) un-e représentant-e du SMT;
+k) un-e représentant-e du SOSP;
+l) un médecin;
+m) un membre de l’association neuchâteloise de pédiatrie;
+n) deux représentants des associations de parents siégeant au sein de la
+commission cantonale d’intégration scolaire;
+o) le-la chef-fe de l’office, qui en assure la présidence.
+Tâches
+
+Art. 29 La commission a pour tâches de prendre connaissance et d’examiner
+les problèmes relatifs à l’application, dans le canton, du présent règlement, soit
+notamment de:
+a) conseiller l’office pour les changements éventuels à opérer ainsi que les
+prestations à développer;
+b) donner son avis lorsqu’elle est consultée sur des questions particulières.
+
+Convocation
+
+Art. 30 1La commission se réunit au moins deux fois par année, sur
+convocation de la présidence.
+2
+
+Pour le reste, elle détermine elle-même son organisation
+fonctionnement, sous réserve des dispositions ci-dessous.
+Bureau
+1. Composition et
+organisation
+
+et
+
+son
+
+Art. 31 1La commission désigne les membres de son bureau, également
+présidé par le-la chef-fe d’office.
+2
+
+Le bureau, dont le nombre de membres est inférieur à celui de la commission,
+mais au moins égal à trois, invite au minimum deux autres membres de la
+commission, des experts et toute autre personne dont l’apport est nécessaire
+au traitement des questions et dossiers mis à l’ordre du jour.
+3
+
+Le bureau se réunit aussi souvent que nécessaire.
+
+2. Tâches
+
+Art. 32 Le bureau est chargé notamment d’expédier les affaires courantes,
+d’étudier les dossiers soumis à l’office et de conseiller ce dernier dans ses
+décisions.
+
+Devoir de réserve
+et de discrétion
+
+Art. 33 1Les membres de la commission, du bureau et leurs invités sont tenus
+à un devoir général de réserve et de discrétion.
+2
+
+Les dispositions particulières applicables en matière de secret de fonction et
+de secret médical demeurent réservées.
+7
+
+410.131.6
+TITRE VI
+Dispositions financières
+CHAPITRE PREMIER
+Disposition générale
+Principe
+
+Art. 34 Le canton assure le paiement des prestations individuelles en matière
+de formation scolaire spéciale auparavant prises en charge par l’assuranceinvalidité, les charges occasionnées par la scolarisation spéciale
+extracantonale, ainsi que les frais de construction et d’exploitation des écoles
+spécialisées au sens de l’article 18.
+
+CHAPITRE 2
+Mesures pédago-thérapeutiques ambulatoires
+Modalités
+
+Art. 35 1Les tarifs applicables aux prestations allouées au titre de mesures
+pédago-thérapeutiques ambulatoires sont fixés dans le cadre des conventions
+tarifaires négociées entre les associations professionnelles concernées et le
+département.
+2
+
+Si aucun accord ne peut être trouvé, les tarifs sont fixés par le Conseil d’Etat.
+
+CHAPITRE 3
+Ecoles spécialisées
+Surveillance
+
+Art. 36 Les écoles spécialisées au sens de l’article 18 sont soumises à la
+surveillance financière et pédagogique de l’office.
+
+Participation des
+parents
+
+Art. 37 Le montant de la participation équitable des parents aux frais de
+pension d’un interne s’élève à 16 francs par jour, et à 8 francs par repas
+principal pour un externe.
+
+CHAPITRE 4
+Organismes formant des spécialistes
+Subventions
+
+Art. 38 Le canton alloue des subventions aux organismes formant des
+spécialistes dans la même mesure que sous l’ancien droit.
+
+TITRE VII
+Dispositions transitoire et finales
+Disposition
+transitoire
+
+8
+
+Art. 39 L’office de l’assurance-invalidité assure le financement de la part des
+traitements effectués avant le 1er janvier 2008, le solde étant pris en charge par
+l’office.
+
+410.131.6
+Modification du
+droit antérieur
+
+Art. 40 1Le règlement d’organisation du Département de l’éducation, de la
+culture et des sports, du 18 octobre 20068), est modifié comme suit:
+Art. 4, al. 4 et 5, let. c9)
+Art. 5, al. 4, let. c (nouvelle)10)
+Art. 7a (nouveau)11)
+2
+
+Le règlement d’exécution de la loi sur l’aide financière aux établissements
+spécialisés pour enfants et adolescents du canton, du 29 mars 198912), est
+modifié comme suit:
+Article 3a (nouveau)13)
+3
+
+Le règlement d’exécution de la loi sur les mesures en faveur des invalides, du
+29 mars 198914), est modifié comme suit:
+Article 4a (nouveau)15)
+4
+
+L’arrêté concernant l’orthophonie, du 2 février 200516), est modifié comme suit:
+Article premier17)
+Art. 218)
+Art. 3, note marginale (nouvelle)19)
+Art. 420)
+
+5
+
+Le règlement concernant l’exercice des professions médicales et des autres
+professions de la santé, du 2 mars 199821), est modifié comme suit:
+Art. 41, al. 222)
+Abrogation
+
+Art. 41 L’article 6 de l’arrêté fixant les modalités de subventionnement des
+dépenses scolaires (scolarité obligatoire), du 20 décembre 200023), est abrogé.
+
+Publication et
+entrée en vigueur
+
+Art. 42
+
+1
+
+Le présent règlement entre en vigueur le 1er janvier 2008.
+
+2
+
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
+
+8)
+
+RSN 152.100.05
+Abrogés dans ledit R
+10)
+Texte inséré dans ledit R
+11)
+Texte inséré dans ledit R
+12)
+RSN 832.101
+13)
+Texte inséré dans ledit R
+14)
+RSN 820.221
+15)
+Texte inséré dans ledit R
+16)
+RSN 410.840
+17)
+Texte inséré dans ledit A
+18)
+Texte inséré dans ledit A
+19)
+Texte inséré dans ledit A
+20)
+Texte inséré dans ledit A
+21)
+RSN 801.100
+22)
+Texte inséré dans ledit R
+23)
+RSN 410.106
+9)
+
+9
