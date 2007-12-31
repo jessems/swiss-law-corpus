@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 7 10"
 title: "Loi sur les prestations fédérales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité"
 lang: "fr"
-version: "2007-01-27"
-source: "https://www.lexfind.ch/tolv/177077/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/177079/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31567"
 format: "pdf"
 ---
@@ -12,6 +12,7 @@ format: "pdf"
 Loi sur les prestations fédérales
 complémentaires à l'assurance-vieillesse et
 survivants et à l'assurance-invalidité(14)
+(LPFC)
 
 J 7 10
 
@@ -19,22 +20,31 @@ Tableau historique
 du 14 octobre 1965 (14)
 (Entrée en vigueur : 1 er janvier 1966)
 
-Le GRAND CONSEIL de la République et canton de Genève
+Le GRAND CONSEIL de la République et canton de Genève,
+vu la loi fédérale sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité (loi sur les prestations complémentaires), du 6 octobre 2006 (ci-après : loi
+fédérale),(19)
 décrète ce qui suit :
 
 Chapitre I Conditions personnelles
 Art. 1 (15) Principe
-Ont droit aux prestations complémentaires fédérales les personnes :
+1 Ont droit aux prestations complémentaires fédérales les personnes :
 a) qui ont leur domicile sur le territoire de la République et canton de Genève; (17)
 b) qui répondent aux conditions de la législation fédérale et de la législation cantonale relatives aux prestations fédérales complémentaires à l'assurance-vieillesse et survivants
 et à l'assurance-invalidité.
-Art. 2 (15) Réglementation cantonale
-1 Les réglementations qui, aux termes de la législation fédérale, relèvent de la compétence des cantons sont édictées par le Conseil d'Etat.
-2 Ces dispositions concernent :
-a) le montant destiné à la couverture des besoins vitaux;
-b) le montant des frais de loyer;
-c) le montant laissé à la disposition des personnes séjournant dans un home ou dans un établissement médico-social pour les dépenses personnelles;
-d) le montant de la franchise pour les immeubles.
+2 Le séjour dans un home ou dans un établissement médico-social situé hors du canton ne met pas fin à ce droit. (19)
+Art. 2 (19) Réglementation cantonale
+1 Le Conseil d'Etat détermine :
+a) la taxe journalière maximale à prendre en considération en raison du séjour dans un établissement médico-social ou dans un établissement pour personnes handicapées;
+b) les montants laissés à la disposition des personnes séjournant dans un home ou dans un établissement médico-social pour les dépenses personnelles;
+c) les frais de maladie et d'invalidité qui peuvent être remboursés, en application de l'article 14, alinéas 1 et 2, de la loi fédérale. Ils répondent aux règles suivantes :
+1° les montants maximaux remboursés correspondent aux montants figurant à l'article 14, alinéa 3, de la loi fédérale,
+2° les remboursements sont limités aux dépenses nécessaires dans le cadre d'une fourniture économique et adéquate des prestations.
+2 Pour les personnes vivant dans un home ou dans un établissement médico-social, en dérogation à l'article 11, alinéa 1, lettre c, de la loi fédérale, la part de la fortune nette prise en
+compte dans le calcul du revenu déterminant est de un huitième, respectivement de un cinquième pour les bénéficiaires de rentes de vieillesse, après déduction des franchises prévues
+par cette disposition.
+3 La fortune est évaluée selon les règles de la loi sur l'imposition des personnes physiques - Impôt sur la fortune (LIPP III), du 22 septembre 2000, à l'exception des règles concernant
+les diminutions de la valeur des immeubles et les déductions sociales sur la fortune, prévues aux articles 7, lettre e, et 15, de ladite loi, qui ne sont pas applicables. Les règles
+d'évaluation prévues par la loi fédérale et ses dispositions d'exécution sont réservées.
 
 Chapitre II Organisation
 Art. 3 Organe d'exécution
@@ -48,10 +58,8 @@ Art. 4 Décisions
 ou pour toute autre cause, l'office n'est pas en mesure de rendre sa décision dans le délai, il peut accorder, sur demande écrite de l'intéressé, des avances sur prestations,
 remboursables en cas de décision négative.
 3 Le droit aux prestations mensuelles et le droit au remboursement des frais de maladie font l'objet de décisions séparées.
-Art. 5 (17) Assistance administrative
-Conformément à l'article 32 de la loi fédérale sur la partie générale du droit des assurances sociales, du 6 octobre 2000, les autorités administratives et judiciaires ainsi que les organes
-d'assurances sociales fournissent gratuitement, dans des cas particuliers et sur demande écrite et motivée, les données et pièces nécessaires à l'exécution de la loi fédérale sur les
-prestations complémentaires à l'assurance-vieillesse, survivants et invalidité, du 19 mars 1965 (ci-après loi fédérale) et de la présente loi.
+Art. 5 (19) Assistance administrative
+L'article 32 de la loi fédérale sur la partie générale du droit des assurances sociales, du 6 octobre 2000 est applicable.
 Art. 5A (17) Collaboration lors de la mise en œuvre
 1 La personne intéressée et les employeurs doivent collaborer gratuitement à l'exécution de la présente loi.
 2 Celui qui fait valoir son droit à des prestations doit fournir gratuitement tous les renseignements nécessaires pour établir ce droit et fixer les prestations dues.
@@ -67,8 +75,8 @@ dossier ou clore l'instruction et décider de ne pas entrer en matière.
 Art. 5C (17) Restitution des prestations indues et remise
 1 Les prestations indûment touchées doivent être restituées. La restitution ne peut être exigée lorsque l'intéressé était de bonne foi et qu'elle le mettrait dans une situation difficile.
 2 Le règlement fixe la procédure de la demande de remise ainsi que les conditions de la situation difficile.
-Art. 6 (17) Obligation de garder le secret
-Les collaborateurs de l'office sont assermentés par le Conseil d'Etat. Ils sont tenus de garder le secret à l'égard des tiers. L'article 13 de la loi fédérale est réservé.
+Art. 6 (19) Obligation de garder le secret
+Les collaborateurs de l'office sont tenus de garder le secret à l'égard des tiers. L'article 26 de la loi fédérale est réservé.
 Art. 7 Couverture des dépenses
 Après déduction des subventions fédérales, la somme nécessaire au paiement des prestations complémentaires et des frais d'administration est prélevée sur les ressources de l'office.
 
@@ -81,6 +89,7 @@ décisions d'ordonnancement de la procédure.
 4 La décision sur opposition doit être rendue dans un délai approprié. Elle est écrite et motivée. Elle mentionne expressément le délai de recours et l'autorité auprès de laquelle il peut
 être formé recours.(17)
 Art. 9 (16) Recours
+
 Les décisions sur opposition, et celles contre lesquelles la voie de l'opposition n'est pas ouverte, peuvent faire l'objet d'un recours auprès du Tribunal cantonal des assurances sociales,
 dans un délai de 30 jours à partir de leur notification.
 Art. 10(17) Révision et reconsidération
@@ -88,13 +97,12 @@ Art. 10(17) Révision et reconsidération
 importants ou trouve des nouveaux moyens de preuve qui ne pouvaient être produits avant.
 2 L'office peut revenir sur les décisions ou les décisions sur opposition formellement passées en force lorsqu'elles sont manifestement erronées et que leur rectification revêt une
 importance notable.
-
 3 Jusqu'à l'envoi de son préavis à l'autorité de recours, l'office peut reconsidérer une décision ou une décision sur opposition contre laquelle un recours a été formé.
 Art. 11(17) Suspension des délais
 Les délais en jours ou en mois fixés par la loi ou par l'office ne courent pas :
 a) du 7 e jour avant Pâques au 7 e jour après Pâques inclusivement;
 b) du 15 juillet au 15 août inclusivement;
-c) du 18 décembre au 1 er janvier inclusivement.
+c) du 18 décembre au 2 janvier inclusivement. (19)
 Art. 12(17) Assistance juridique gratuite
 1 Lorsque les circonstances l'exigent, l'assistance gratuite d'un conseil juridique est accordée au demandeur pour la procédure devant l'office.
 2 Les modalités d'octroi de cette assistance sont définies par le règlement.
@@ -102,8 +110,8 @@ Art. 12(17) Assistance juridique gratuite
 judiciaire, du 22 novembre 1941.
 
 Chapitre IV Dispositions pénales
-Art. 13(17) Infractions
-Les infractions à la présente loi sont passibles des peines prévues à l'article 16 de la loi fédérale.
+Art. 13(19) Infractions
+Les infractions à la présente loi sont passibles des peines prévues à l'article 31 de la loi fédérale.
 Art. 14(18)
 
 Chapitre V Dispositions finales
@@ -167,8 +175,10 @@ l’assurance-invalidité
 01.04.2005
 
 17.11.2006
+13.12.2007
 
 27.01.2007
+01.01.2008
 
 Modifications :
 
@@ -200,5 +210,4 @@ a. : 14-15, 22A/3
 13-15) 11, 12;
 n.t. : 1/a, 3/1, 4/1, 5, 6, chap. III
 18. a. : 14
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+19. n. : cons., 1/2; n.t. : 2, 5, 6, 11/c, 13
