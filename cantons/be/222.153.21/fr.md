@@ -1,462 +1,634 @@
 ---
 jurisdiction: "BE"
 number: "222.153.21"
-title: "Normalarbeitsvertrag für Betriebs- und Hausangestellte in der Landwirtschaft"
+title: "Normalarbeitsvertrag für die Landwirtschaft"
 lang: "fr"
-version: "2001-04-01"
-source: "https://www.lexfind.ch/tolv/120510/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/120518/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21814"
 format: "pdf"
 ---
 
 222.153.21
-22 décembre 1971
+24 octobre 2007
 
-Contrat-type
-de travail pour le personnel d'exploitation et de maison dans
-l'agriculture
-Le Conseil-exécutif du canton de Berne,
-vu les articles 359 et 359a de la loi fédérale du 30 mars 1911 complétant le code civil suisse (Livre
-cinquième: Droit des obligations [CO]) [RS 220] et l'article 9 de la loi du 28 mai 1911 sur l'introduction du
-code civil suisse (Li CCS) [RSB 211.1] , [Teneur du 17. 1. 2001]
-sur proposition de la Direction de l'agriculture,
-arrête:
-Sauf conventions dérogatoires écrites (art. 360, 2 e al., CO), les conditions de service du personnel
-d'exploitation et de maison dans l'agriculture sont régies dans le canton de Berne par le
 Contrat-type de travail
-qui suit:
-Article premier
-Champ d'application et définitions
-1 Par personnel agricole d'exploitation et de maison, à teneur du présent contrat, il faut entendre des
+pour l’agriculture (CTT agriculture)
+Le Conseil-exécutif du canton de Berne,
+vu les articles 359 et 359a du Code des obligations (CO) [RS 220] et l’article 9 de la loi du 28 mai 1911 sur
+l’introduction du Code civil suisse (LiCCS) [RSB 211.1],
+sur proposition de la Direction de l’économie publique,
+arrête:
+1. Dispositions générales
+Art. 1
+Champ d’application
+1 Le présent contrat-type pour l’agriculture s’applique à tous les rapports de travail dans une exploitation
 
-travailleurs et travailleuses à plein emploi, qui travaillent principalement dans une exploitation rurale ou
-dans le ménage qu'elle comprend.
-2 Le présent contrat s'applique également à la main-d'œuvre étrangère, pour autant que ses rapports de
-
-travail [Teneur du 8. 1. 1986] ne sont pas réglés par des conventions spéciales.
-3 Sont considérés comme jeunes travailleurs ceux qui n'ont pas encore 20 ans [Teneur du 8. 1. 1986]
-
-révolus.
-4 Les personnes soumises à un contrat d'apprentissage ne sont touchées par les présentes dispositions
-
-que dans la mesure où le contrat ou les prescriptions impératives du droit du contrat de travail relatives au
-contrat d'apprentissage ne contiennent pas une réglementation contraire.
-5 Les dispositions du présent contrat-type sont applicables par analogie aux rapports de travail des
-
-familles de bergers et des personnes qui ne sont occupées dans l'agriculture qu'à titre temporaire
-(journaliers) ou qu'à titre partiel (travail à temps partiel).
-Art. 2
-Principes
-1 Les employeurs et les travailleurs sont tenus de contribuer à une bonne entente entre eux par leur bonne
-
-volonté et le sentiment de leur responsabilité.
-2 Le travailleur exécute avec soin le travail qui lui est confié et sauvegarde fidèlement les intérêts légitimes
-
-de l'employeur (art. 321a, 1 er al., CO [RS 220] ).
-3 L'employeur protège et respecte, dans les rapports de travail [Teneur du 8. 1. 1986] , la personnalité du
-
-travailleur; il manifeste les égards voulus pour sa santé et veille au maintien de la moralité (art. 328, 1 er
-al., CO).
-4 Pour l'exercice des droits prévus, il sera tenu compte des conditions et nécessités particulières de
-
-l'exploitation et du travailleur.
-5 Les principes de la communauté domestique rurale seront fixés selon les conceptions locales.
-
-Art. 3
-Jeunes travailleurs
-L'employeur s'occupera avec un soin particulier des intérêts spirituels et corporels des jeunes travailleurs.
-Art. 4 [Teneur du 8. 1. 1986]
-
-Conditions de travail [Titre marginal selon teneur du 8. 1. 1986]
-Les conditions de travail seront adaptées aux conditions particulières individuelles.
-Art. 5 [Teneur du 14. 1. 1981]
-Communauté domestique
-1 Le travailleur doit se soumettre à l'ordre de la maison (art. 331 s CCS [RS 210] ).
-2 L'ordre de la maison doit être établi de manière à tenir équitablement compte des intérêts personnels du
-
-travailleur (art. 332 CCS).
-Art. 6
-Durée du travail
-1 Pour les travailleurs âgés de plus de 20 ans, la durée de travail ordinaire est de 55 heures par semaine.
-
-Si les horaires de travail fixés pour l'été et pour l'hiver divergent de la norme, il ne faut toutefois pas que la
-durée de travail ordinaire sur l'année (en cas de contrat à durée déterminée, la durée totale de travail
-prévue par le contrat) s'en trouve dépassée. [Teneur du 17. 1. 2001]
-2 La durée du travail sera adaptée aux forces du travailleur et aux autres circonstances. [Teneur du 8. 1.
-
-1986]
-3 La durée du travail sera fixée de façon à permettre aux parents de remplir leurs devoirs parentaux sans
-
-préjudice pour eux ou leurs enfants. [Teneur du 8. 1. 1986]
-4 Le dimanche et les jours fériés légaux, le travail sera réduit au strict nécessaire, en particulier aux soins
-
-du bétail ou à la mise en sûreté des récoltes périssables. [Teneur du 17. 1. 2001]
-Art. 7
-Heures de travail supplémentaires
-1 Dans les cas urgents, le travailleur est tenu d'exécuter temporairement un travail supplémentaire au-delà
-
-de la durée normale (art. 6), dans la mesure où il peut s'en charger et où les règles de la bonne foi
-permettent de le lui demander (art. 321c, 1 er al. CO [RS 220] ).
-2 L'accomplissement d'heures de travail supplémentaires est exigé spécialement pour la rentrée des
-
-récoltes, la garde d'écurie, de même qu'en cas de maladie dans la famille de l'employeur ou parmi le
-personnel.
-3 Il sera tenu compte du développement corporel des adolescents appelés à fournir un travail
-
-supplémentaire. [Ancien alinéa 9]
-4 Les parents ne peuvent être sollicités pour des heures supplémentaires que dans une mesure ne portant
-
-pas préjudice à leurs obligations parentales. [Teneur du 8. 1. 1986]
-Art. 7a [Introduit le 8. 1. 1986]
-Compensation des heures supplémentaires
-1 L'employeur peut, avec l'accord du travailleur, compenser les heures de travail supplémentaires par un
-
-congé d'une durée au moins égale.
-2 La compensation se fera en règle générale dans les trois mois.
-3 Si les heures supplémentaires ne sont pas compensées par un congé, l'employeur est tenu d'indemniser
-
-ce travail en espèces.
-4 L'indemnité en espèces correspond au salaire horaire majoré de 25%.
-5 Par salaire horaire on entend en règle générale la 250 e partie du salaire mensuel convenu en espèces
-
-et en nature.
-6 L'indemnité en espèces sera versée avec le prochain salaire.
-
-Art. 8
-Congé
-1 Le travailleur bénéficiera d'un jour et demi de congé par semaine. [Teneur du 17.1. 2001]
-2 Une fois par mois, au moins, le jour de congé devra être un dimanche. [Teneur du 5. 8. 1987]
-3 L'employeur peut grouper les jours de congé auxquels le travailleur peut prétendre ou accorder deux
-
-demi-jours au lieu d'un jour complet, si le travailleur y consent (art. 329, 2 e al., CO).
-4 Les parties tiennent équitablement compte de leurs intérêts réciproques pour fixer les heures et jours de
-
-congé.
-5 Si la nourriture fait partie du salaire en nature, le travailleur est autorisé à prendre ses repas chez
-
-l'employeur aussi pendant son jour de congé.
-Art. 9
-Fréquentation du culte et de cours
-1 Occasion sera donnée aux travailleurs de fréquenter le culte sans imputation sur leurs heures de loisirs.
-2 La participation à des cours et conférences en vue de la formation et du perfectionnement professionnels
-
-sera autorisée et encouragée dans la mesure du possible. Le travailleur et l'employeur se mettront
-d'accord sur la participation à des cours de perfectionnement et sur la prise en charge des frais. Si ces
-cours ont lieu pendant les heures de travail, il n'est possible de les imputer sur les vacances ou les jours
-de congé ou d'opérer une retenue sur le salaire que s'ils ont duré plus de cinq jours par année. [Teneur du
-17. 1. 2001]
-
-Art. 10
-Vacances
-a régime des vacances
-1 L'employeur doit accorder au travailleur quatre semaines de vacances par année de service. [Teneur du
-
-5. 8. 1987]
-2 Le droit aux vacances est de cinq semaines par année de service dès que le travailleur a atteint l'âge de
-
-50 ans révolus et qu'il travaille dans l'exploitation depuis cinq ans. [Teneur du 8. 1. 1986]
-3 Cinq semaines de vacances par année seront accordées aux jeunes travailleurs jusqu'à l'âge de 20 ans
-
-révolus. [Teneur du 8. 1. 1986]
-4 Les vacances sont fixées proportionnellement à la durée des rapports de travail [Teneur du 8. 1. 1986]
-
-lorsque l'année de service n'est pas complète.
-Art. 10a [Introduit le 14. 1. 1981]
-b Congé
-Le travailleur a droit à un congé, lors des événements suivants, sans que cela soit imputé à ses jours de
-congé ou de vacances:
-–
-–
-–
-
-trois jours lors du décès de son conjoint, d'un parent en ligne ascendante ou descendante, d'un
-beau-fils ou d'une belle-fille ou d'un enfant adoptif, ainsi que lors de son propre mariage;
-deux jours, lors de l'accouchement de l'épouse du travailleur ou d'un déménagement,
-un jour, lors du décès d'un frère ou d'une sœur, d'un de ses beaux-parents ou beaux-frères et
-belles-sœurs, ainsi que lors du baptême ou du mariage d'un de ses propres enfants ou d'un
-beau-fils ou d'une belle-fille.
-
-Art. 11
-c versement du salaire pendant les vacances et les congés [Titre marginal selon teneur du 8. 1. 1986]
-1 Le salaire en espèces ainsi qu'une indemnité pour les prestations en nature non perçues seront versés
-
-pendant les vacances et les congés. Le travailleur n'a droit à une indemnité de pension, pendant ses
-congés, que dans la mesure où il lui est impossible de prendre ses repas chez l'employeur. [Teneur du 8. 1.
-1986]
-2 L'indemnité de pension se règle d'après les taux fixés par l'assurance vieillesse et survivants (AVS).
-
-[Teneur du 8. 1. 1986]
-3 D'un commun accord, l'indemnité de pension peut aussi consister en prestations en nature.
-
-Art. 12
-Salaire
-1 En règle générale, le salaire se compose des prestations en nature et d'une rétribution en espèces.
-2 Le salaire en espèces est fixé d'après la convention passée entre l'employeur et le travailleur.
-3 Les salaires convenus entre l'Organisation agricole bernoise et des régions limitrophes (LOBAG) [Teneur
-
-du 17. 1. 2001] et l'Union bernoise des employés agricoles sont réputés salaires indicatifs.
-4 Le salaire en nature comprend en règle générale le logement, la subsistance ou l'octroi de prestations en
-
-nature ainsi que le soin du linge sans les raccommodages.
-5 Lorsque les prestations en nature ne sont pas fournies, ou qu'elles le sont partiellement, il y a lieu
-
-d'augmenter équitablement la rétribution en espèces conformément aux directives de la LOBAG [Teneur du
-17. 1. 2001] .
-6 Le salaire en espèces et les indemnités éventuelles pour travail supplémentaire sont payés à la fin de
-
-chaque mois.
-7 Le travailleur a droit à un décompte établi par écrit.
-8 L'employeur peut retenir le salaire d'une semaine sur la première rétribution mensuelle.
-9 La retenue du salaire d'une semaine de travail sera versée à la fin des rapports de travail [Teneur du 8. 1.
-
-1986] sous réserve de créances éventuelles de l'employeur contre le travailleur.
-10 Les allocations de famille pour les travailleurs agricoles et les autres allocations sociales ne font pas
-
-partie du salaire; elles seront versées au travailleur sans déduction aucune.
-11 Lors de la fixation du salaire, il ne doit pas être tenu compte des allocations de famille et des autres
-
-allocations sociales.
-Art. 12a [Introduit le 14. 1. 1981]
-Prime de fidélité
-1 Le travailleur a droit à une prime de fidélité correspondant au cinquième du salaire mensuel après cinq
-
-années de service, au tiers du salaire mensuel après dix années de service, à la moitié du salaire mensuel
-après quinze années de service, aux trois quarts du salaire mensuel après vingt années de service, à un
-mois de salaire mensuel après vingt-cinq années de service ainsi que toutes les cinq années de service
-suivantes.
-2 La prime peut être réduite ou supprimée si le travailleur met fin sans justes motifs aux rapports de travail
-
-[Teneur du 8. 1. 1986] ou si l'employeur résilie le contrat avec effet immédiat pour de justes motifs.
-
-Art. 13
-Nourriture
-Le travailleur a droit à une nourriture bonne et suffisante.
-Art. 14
-Logement
-1 Le travailleur disposera d'une chambre confortable, saine et pouvant être chauffée. [Teneur du 14. 1.
-
-1981]
-2 Durant ses heures de loisirs, le travailleur devra pouvoir séjourner dans la chambre de famille ou dans
-
-un autre local habitable et chauffé en hiver. [Ancien alinéa 3, 4 et 5]
-3 L'employeur mettra à la disposition du travailleur marié un logement sain, rationnel et adapté aux
-
-conditions familiales. [Ancien alinéa 3, 4 et 5]
-4 Des sous-locataires ne pourront habiter dans les locaux mis à disposition qu'avec l'assentiment de
-
-l'employeur. [Ancien alinéa 3, 4 et 5]
-5 Si l'employeur met à la disposition du travailleur un logement, la résiliation des rapports de travail
-
-signifiera aussi l'extinction du droit d'utilisation du logement. Les dispositions obligatoires du droit fédéral
-concernant la protection des locataires sont réservées. [Introduit le 8. 1. 1986]
-Art. 15
-Collaboration des proches du travailleur
-1 Pour le temps durant lequel l'épouse ou les enfants du travailleur sont occupés dans l'exploitation, ils ont
-
-droit à la rétribution en espèces et à la pension à la table de l'employeur.
-2 La pension peut être remplacée par des prestations en nature ou par une indemnité correspondante.
-3 L'épouse du travailleur disposera du temps nécessaire à l'entretien de son ménage et aux soins des
-
-enfants.
-Art. 16
-
-Fournitures en nature
-1 L'employeur fournira au travailleur marié, au prix de revient, les produits de son exploitation tels que le
-
-lait, les pommes de terre, les légumes, les fruits, le bois, etc.
-2 Il mettra en outre à sa disposition, pour la culture des légumes, jusqu'à deux ares de terrain fumé.
-3 Cette parcelle sera exploitée de façon convenable.
-
-Art. 17 [Teneur du 29. 5. 1996]
-Salaire et entretien en cas de maladie ou d'accident
-1 Si le travailleur est empêché de travailler sans faute de sa part pour cause de maladie ou d'accident, il a
-
-droit au salaire en espèces et au salaire en nature, aux soins et aux traitements médicaux.
-2 Le droit aux prestations dure
+ou un ménage agricole.
+2 Il ne s’applique pas aux personnes qui entretiennent les liens suivants avec l’exploitant ou l’exploitante:
 
 a
+
+époux ou épouse,
+
 b
+
+partenaire enregistré ou partenaire enregistrée,
+
 c
+
+parents par le sang en ligne ascendante et descendante, ainsi que leur conjoint, leur partenaire
+enregistré ou leur partenaire enregistrée,
+
 d
 
-pendant la première et la deuxième année de service
-de la troisième à la cinquième année de service
-de la sixième à la dixième année de service
-à partir de la onzième année de service
+beau-fils ou belle-fille, pour autant que ceux-ci souhaitent reprendre l’exploitation.
 
-un mois;
-deux mois;
-trois mois et
-quatre mois.
+3 Il s’applique à l’apprentissage, pour autant que le droit de la formation professionnelle n’en dispose pas
 
-3 Ces prétentions existent dans la mesure où les rapports de travail ont duré plus de trois mois ou ont été
+autrement.
+Art. 2
+Exceptions
+1 Le contrat-type de travail ne s’applique pas
 
-fixés pour plus de trois mois.
-4 En cas de maladie ou d'accident du travailleur, l'indemnité journalière versée par la caisse-maladie ou
+a
 
-par l'assurance-accidents peut être déduite du salaire à payer.
+aux travailleurs et travailleuses d’une entreprise ou partie d’entreprise assujettie à une
+convention collective de travail (CCT);
+
+b
+
+aux membres du personnel d’une entreprise assujettie à une CCT, qui en sont expressément
+exceptés;
+
+c
+
+aux travailleurs et travailleuses occupés dans des organisations de droit public ou dans des
+organisations assimilées;
+
+d
+
+aux entreprises ou parties d’entreprises soumises à la législation fédérale sur le travail dans
+l’industrie, l'artisanat et le commerce.
+
+2 Si un travailleur ou une travailleuse est actif ou active aussi bien dans l’exploitation agricole ou le
+
+ménage agricole que dans une exploitation assujettie à une CCT, et que la CCT ne contient aucune règle
+en matière de coordination, c’est la CCT qui s’applique, sauf
+a
+
+si le contrat individuel de travail écrit en dispose autrement ou
+
+b
+
+si l’employeur apporte la preuve qu’au moins 75 pour cent du temps de travail est en moyenne
+annuelle consacré à l’exploitation agricole ou au ménage agricole.
+
+Art. 3
+Dérogations
+Il peut être dérogé au contrat-type de travail avec un contrat individuel de travail écrit.
+Art. 4
+
+Droit supplétif
+Les dispositions légales pertinentes, en particulier les dispositions du Code des obligations (CO [RS 220]),
+s’appliquent pour autant que le présent contrat-type de travail ne contienne pas de dispositions et que les
+parties n’aient pas conclu d’accords écrits autorisés.
+Art. 5
+Remise du contrat-type de travail
+L’employeur remet un exemplaire du présent contrat-type de travail aux travailleurs et travailleuses
+a
+
+lors de l’engagement,
+
+b
+
+lors de chaque modification du contrat-type de travail.
+
+Art. 6
+Devoir de réserve
+1 Les travailleurs et travailleuses sont tenus à une stricte réserve à l’égard des tiers en ce qui concerne
+
+les relations d’affaires et les données personnelles dont ils ont connaissance de par leur activité dans
+l’entreprise.
+2 Le devoir de réserve est valable pendant la durée des rapports de travail; il persiste même après la fin
+
+des rapports de travail, dans la mesure où l’exige la sauvegarde des intérêts légitimes de l’employeur.
+Art. 7
+Fonctions publiques et activités annexes
+1 Les travailleurs et travailleuses ne peuvent exercer de fonctions publiques affectant les heures de travail
+
+qu’avec l’accord de l’employeur.
+2 Les travailleurs et travailleuses n’ont le droit d’exercer des activités annexes qu’après autorisation écrite
+
+préalable de l’employeur. L’autorisation accordée peut être retirée si le travail chez l’employeur s’en trouve
+affecté de manière négative.
+2. Temps d’essai et résiliation des rapports de travail
+Art. 8
+Temps d’essai
+1 Le temps d’essai est d’un mois. Il peut, par un accord écrit, être prolongé de trois mois au plus ou être
+
+réduit ou encore être complètement supprimé.
+2 Il est de deux semaines si la durée prévue des rapports de travail ne dépasse pas quatre mois.
+
+Art. 9
+Résiliation des rapports de travail et terme de résiliation
+1 La résiliation des rapports de travail se fait en principe par écrit.
+2 S’il s’agit de rapports de travail de durée déterminée, la résiliation n’est possible que s’il en a été
+
+convenu ainsi par écrit.
+3 Pendant le temps d’essai, les rapports de travail peuvent être résiliés à tout moment, et par la suite
+
+toujours pour la fin d’un mois.
+4 Les conditions prévues par l’article 337 ss CO doivent être remplies pour une résiliation immédiate. Une
+
+résiliation orale est possible en présence de témoins et doit être confirmée par écrit dans un délai de sept
+jours.
+Art. 10
+Délai de résiliation
+1 Pendant le temps d’essai, le délai de résiliation est de sept jours.
+2 Après échéance du temps d’essai, il est
+
+a
+
+d’un mois au cours de la première année de service,
+
+b
+
+de deux mois au cours des deuxième et troisième années de service,
+
+c
+
+de trois mois à partir de la quatrième année de service.
+
+Art. 11
+Protection contre les congés
+1 L’employeur n’a en particulier pas le droit de résilier les rapports de travail après l’échéance du temps
+
+d’essai si le travailleur ou la travailleuse est, sans qu’il y ait faute de sa part, entièrement ou partiellement
+empêchée de travailler pour cause de maladie ou d’accident.
+2 La protection contre les congés dure
+
+a
+
+30 jours au cours de la première année de service,
+
+b
+
+90 jours de la deuxième à la cinquième année de service,
+
+c
+
+180 jours à partir de la sixième année de service.
+
+3 L’employeur n’a pas le droit de licencier une travailleuse pendant la grossesse et pendant les 16
+
+semaines qui suivent la naissance.
+4 Pour le reste, les articles 336 ss CO s’appliquent pour la protection contre les congés.
+
+Art. 12
+Résiliation du bail
+1 Si le contrat de travail est lié à un bail pour un logement, le bail est considéré comme résilié en même
+
+temps que les rapports de travail.
+2 Le délai de résiliation est cependant d’au moins deux semaines pour une chambre individuelle, d’au
+
+moins trois mois pour un appartement.
+3. Temps de travail et de repos, pauses et heures supplémentaires
+Art. 13
+Temps de travail
+1 Le temps de travail est la durée pendant laquelle les travailleurs et travailleuses doivent être disponibles
+
+pour le travail.
+2 Il doit être convenu par écrit ou fixé au moins une semaine à l’avance dans des plans de travail.
+3 Il comporte au plus 2750 heures par année civile et dix heures par jour.
+4 Il peut être fixé au préalable et par écrit de manière différenciée selon la saison, pour autant qu’il ne
+
+dépasse pas 12 heures par jour et en moyenne dix heures par jour. La moyenne est calculée sur la base
+de la durée totale des rapports de travail et, pour les rapports de travail d’une durée supérieure à une
+année, sur la base de l’année civile.
+Art. 14
+Repos quotidien
+1 Le repos quotidien doit durer dix heures consécutives au moins.
+2 Il peut être réduit à huit heures pour autant que la durée de dix heures en moyenne sur deux semaines
+
+soit respectée.
+Art. 15
+Pauses
+1 Il faut garantir une pause non payée d’une heure pour un repas principal, en général à midi.
+2 Il faut en outre garantir, par demi-journée, une pause d’un quart d’heure.
+
+Art. 16
+Heures supplémentaires
+1 Sur ordre de l’employeur, les travailleurs et travailleuses accomplissent des heures supplémentaires
+
+lorsque celles-ci sont nécessaires et peuvent être raisonnablement exigées d’eux.
+2 L’employeur doit consigner par écrit, pour chaque travailleur et travailleuse, les heures supplémentaires
+
+effectuées. Les travailleurs et travailleuses ont en tout temps le droit de consulter les relevés les
+concernant.
+3 Les heures supplémentaires doivent être compensées au cours de l’année civile par des congés ou
+
+vacances supplémentaires de même durée ou par le versement d’un salaire comportant un supplément de
+25 pour cent par rapport au salaire horaire.
+4 Pour l’indemnisation selon l’alinéa 3, la 229e partie du salaire mensuel ou la 2750e partie du salaire
+
+annuel est réputée salaire horaire.
+5 Pour les rapports de travail de durée déterminée, la compensation ou l’indemnisation doit avoir lieu au
+
+plus tard lors de la fin des rapports de travail.
+Art. 17
+Formation et perfectionnement professionnel
+1 L’employeur encourage la formation et le perfectionnement professionnel dans la mesure des
+
+possibilités de l’entreprise.
+2 Les cours de formation et de perfectionnement professionnel sont considérés comme temps de travail
+
+lorsque l’employeur en ordonne la fréquentation ou l’autorise pendant les heures de travail.
+3 Par ailleurs, il n’existe pas, pour les travailleurs et travailleuses, de droit à l’imputation de cours de
+
+formation et de perfectionnement professionnel comme temps de travail.
+4. Jours de congé, vacances et congés
 Art. 18
-Versement du salaire en cas de décès
-En cas de décès du travailleur, l'employeur doit payer le salaire, à partir du jour du décès, pour un mois
-encore et, si les rapports de travail [Teneur du 8. 1. 1986] ont duré plus de cinq ans, pour deux mois encore,
-si le travailleur laisse un conjoint ou des enfants mineurs ou, à défaut, d'autres personnes en faveur
-desquelles il remplissait une obligation d'entretien.
+Jours de congé
+1 Les travailleurs et travailleuses ont droit à un jour et demi de congé par semaine.
+2 L’employeur décide de la date des jours de congé et tient compte ce faisant des souhaits des
+
+travailleurs et travailleuses.
+3 Toutes les deux semaines, un jour entier de repos doit tomber sur un dimanche.
+4 Toutes les deux semaines, au moins un jour entier doit être pris en tant que jour de repos, les autres
+
+jours pouvant être pris au cours des trois mois suivants.
 Art. 19
-Versement du salaire en cas d'empêchement du travailleur pour d'autres causes
-1 Si le travailleur est empêché de travailler sans faute de sa part pour des causes inhérentes à sa
+Indemnisation de jours de congé
+1 Un paiement en lieu et place de l’octroi de jours de congé est possible sous réserve de l’article 18,
 
-personne, le versement du salaire est fixé d'après les dispositions de l'article 324a CO.
-2 Demeurent réservées les prescriptions du régime des allocations pour perte de gain en cas
+alinéa 4 en cas de résiliation des rapports de travail et en cas de rapports de travail d’une durée de trois
+mois au plus.
+2 Pour l’indemnisation selon l’alinéa 1, c’est la 22,9e partie du salaire mensuel ou la 275e partie du salaire
 
-d'empêchement de travailler en raison du service militaire obligatoire en Suisse.
-Art. 20 [Teneur du 29. 5. 1996]
-Assurance-maladie
-1 L'assurance de base obligatoire est réglée selon les dispositions de la loi fédérale du 18 mars 1994 sur
+annuel qui fait office de salaire journalier.
+Art. 20
+Dimanches et jours féries officiels
+1 Les dimanches et les jours fériés officiels, les travaux doivent être limités au minimum nécessaire. Les
 
-l'assurance-maladie [RS 832.10] .
-2 L'employeur doit conclure en faveur du travailleur une assurance d'indemnité journalière qui couvre 80
+jours fériés officiels sont Nouvel-An, le 2 janvier, Vendredi-Saint, Pâques et le lundi de Pâques,
+l’Ascension, Pentecôte et le lundi de Pentecôte, le 1er août, le Jeûne fédéral, Noël ainsi que le 26
+décembre.
+2 Si la durée du travail n’excède pas quatre heures, ce jour férié compte comme demi-journée de travail,
 
-pour cent du salaire en espèces et du salaire en nature pendant 720 jours sur une période de 900 jours
-consécutifs.
-3 La moitié des primes de l'assurance d'indemnité journalière est à la charge de l'employeur.
-4 L'employeur doit verser les prestations en cas de défaut de couverture d'assurance.
+même si le travail doit être accompli aussi bien le matin que le soir. Cette demi-journée de travail doit être
+octroyée ultérieurement comme demi-journée de congé.
+3 Les jours fériés officiels qui tombent pendant les vacances ne comptent pas comme jours de vacances.
 
-Art. 21–23
-... [Abrogé le 29. 5. 1996]
+Art. 21
+Vacances
+1 Les travailleurs et travailleuses ont droit à quatre semaines de vacances payées par année civile.
+2 Ils ont droit à cinq semaines de vacances
+
+a
+
+jusqu’à et y compris l’année civile au cours de laquelle ils atteignent l’âge de 20 ans,
+
+b
+
+à partir de l’année civile au cours de laquelle ils atteignent l’âge de 50 ans.
+
+3 Pour les années qui ne sont pas complètes, le droit aux vacances est accordé en fonction de la durée
+
+des rapports de travail au cours de l’année civile concernée.
+4 Au moins deux semaines de vacances par année doivent être prises d’une manière continue.
+5 L’employeur doit consigner par écrit, pour chaque travailleur et travailleuse, le crédit de vacances. Les
+
+travailleurs et travailleuses ont le droit de consulter en tout temps les relevés les concernant.
+6 L’employeur décide du moment des vacances et tient compte ce faisant des souhaits des travailleurs et
+
+travailleuses.
+Art. 22
+Congés payés
+1 Les travailleurs et travailleuses ont droit à un congé payé
+
+a
+
+de trois jours pour leur propre mariage ou l’enregistrement de leur partenariat, le décès du
+conjoint, le décès du partenaire enregistré ou de la partenaire enregistrée, le décès d’un enfant,
+d’un enfant adoptif ou de leur père ou mère,
+
+b
+
+d’un jour pour le baptême ou le mariage d’un enfant ou d’un enfant adoptif, leur propre
+déménagement, le décès d’un frère ou d’une soeur, d’un beau-père ou d’une belle-mère, d’une
+bellesoeur ou d’un beau-frère.
+
+2 Les travailleurs ont droit à un congé payé de deux jours pour la naissance d’un propre enfant.
+
+Art. 23
+Congé de maternité
+Après l’accouchement, la travailleuse a droit à un congé de maternité d’au moins 14 semaines.
 Art. 24
-Assurance accidents
-1 Sont applicables en matière d'assurance accidents la loi fédérale du 20 mars 1981 sur l'assurance
+Interdiction d’imputer
+Il est interdit d’imputer les jours de congé, les vacances et les congés les uns sur les autres.
+Art. 25
+Logement et nourriture
+1 Le droit au logement et à la nourriture perdure pendant les jours de congé, les vacances et les congés.
+2 Lorsque le travailleur ou la travailleuse ne prend pas de repas, l’employeur lui doit une indemnité selon
 
-accidents (LAA [RS 832.20] ) et les textes d'exécution s'y rapportant. [Teneur du 8. 1. 1986]
-2 Les primes de l'assurance contre les accidents professionnels et les maladies professionnelles
-
-incombent à l'employeur, celles de l'assurance contre les accidents non professionnels sont à la charge du
-travailleur. [Introduit le 8. 1. 1986]
-Art. 25 [Abrogé le 14. 1. 1981; introduit le 8. 1. 1986]
-Prévoyance professionnelle
-1 Sont applicables en matière de prévoyance professionnelle la loi fédérale du 25 juin 1982 sur la
-
-prévoyance professionnelle vieillesse, survivants et invalidité (LPP) et les textes d'exécution s'y rapportant.
-2 L'employeur versera des cotisations au moins égales à celles du travailleur.
-
+les taux de l’AVS.
+5. Salaire et gratification pour ancienneté de service
 Art. 26
-Réparation des dommages
-1 Le travailleur répond envers l'employeur de tout dommage causé intentionnellement ou par négligence.
-2 Il est tenu de signaler immédiatement à l'employeur les dommages qu'il constate.
-3 Le droit aux dommages-intérêts de l'employeur est limité dans le mois qui suit la constatation du
+Montant du salaire
+1 Le salaire correspond aux tâches, à la formation et aux aptitudes des travailleurs et travailleuses.
+2 Il doit être réexaminé chaque année. Une adaptation prend en considération les prestations,
 
-dommage.
+l’ancienneté et le renchérissement.
+3 S’il n’en a pas été convenu autrement par écrit, les montants figurant dans la «Directive salariale pour
+
+les travailleurs et travailleuses » selon l’annexe au présent contrat-type de travail s’appliquent.
+4 Les hommes et les femmes qui fournissent le même travail ont droit au même salaire.
+5 Si l’employeur empêche par sa faute l’exécution du travail ou si, pour d’autres motifs, il est en demeure,
+
+il reste tenu de payer le salaire sans que le travailleur ou la travailleuse doive encore fournir une prestation
+ultérieure. Ce principe est en particulier valable pour le temps de travail convenu.
 Art. 27
-Temps d'essai
-1 Les deux premières semaines à partir de l'entrée au service de l'employeur sont réputées temps d'essai.
-2 Pendant le temps d'essai, il est loisible à chacune des parties de résilier le contrat en observant un délai
+Allocations
 
-d'au moins trois jours.
+1 Les allocations familiales et les allocations pour enfants doivent être versées en sus du salaire convenu.
+2 Elles ne doivent ni être prises en considération lors de la fixation du salaire, ni être déduites de celui-ci.
+
 Art. 28
-Résiliation [Titre marginal introduit le 8. 1. 1986]
-1 Le contrat (rapport de travail) qui a duré moins d'un an peut être résilié pour la fin du mois qui suit celui
+Communauté domestique
+1 Lorsque les travailleurs ou travailleuses vivent dans le ménage de l’employeur, le logement et la
 
-de la résiliation. [Teneur du 14. 1. 1981]
-2 Pendant les mois de septembre à décembre inclus l'employeur ne peut congédier un travailleur, qui a
-
-travaillé chez lui tout l'été, qu'en observant un délai minimum de six semaines; le travailleur, qui est resté
-en service tout l'hiver ne peut donner son congé pendant les mois de février à mai inclus, qu'en observant
-le même délai. [Teneur du 14. 1. 1981]
-3 Si les rapports de travail ont duré plus d'une année, le congé pourra être donné pour la fin du mois en
-
-observant un délai de résiliation de deux mois jusqu'à la cinquième année de service et de trois mois à
-partir de la sixième année de service. [Introduit le 8. 1. 1986]
-4 Par ailleurs, les dispositions des articles 336 d–g CO [RS 220] sont applicables. [Teneur du 14. 1. 1981]
+nourriture font partie du salaire.
+2 La part du salaire correspondant au logement et à la nourriture est calculée selon les taux de l’AVS.
 
 Art. 29
-Résiliation immédiate
-1 L'employeur et le travailleur peuvent résilier immédiatement le contrat en tout temps pour de justes
+Versement du salaire
+1 Le salaire, y compris les éventuelles allocations, doit être versé au plus tard à la fin de chaque mois.
+2 L’employeur doit remettre au travailleur ou à la travailleuse, au plus tard lors du versement, un décompte
 
-motifs.
-2 Sont applicables les dispositions des articles 337 à 337d CO.
+écrit de salaire contenant les indications suivantes:
+a
+
+le salaire mensuel avec toutes les déductions et suppléments,
+
+b
+
+les heures supplémentaires fournies et compensées,
+
+c
+
+les jours de vacances et les jours de congé pris.
 
 Art. 30
-Certificat
-1 Le travailleur peut exiger en tout temps de l'employeur la délivrance d'un certificat mentionnant la nature
+Retenue sur le salaire
+1 Peuvent être retenus sur le premier salaire mensuel
 
-et la durée du service accompli ainsi que la qualité du travail et la conduite de l'employé.
-2 Sur demande expresse du travailleur, le certificat peut se limiter aux indications portant sur la nature et la
+a
 
-durée des rapports de service.
+les frais de placement et de voyage pour la prise de l’emploi avancés par l’employeur,
+
+b
+
+jusqu’à un quart du premier salaire mensuel à titre de garantie pour d’autres créances de
+l’employeur.
+
+2 La retenue sur le salaire ne doit au total pas dépasser la moitié du premier salaire mensuel.
+3 Elle doit être gérée d’après les dispositions sur la sûreté selon l’article 330 CO.
+
 Art. 31
-Indemnité pour ancienneté de service
-1 Si les rapports de travail d'un travailleur âgé d'au moins cinquante ans prennent fin après vingt ans de
+Salaire en cas d’empêchement de travailler
+1 Les travailleurs et travailleuses ont droit à la poursuite du versement de leur salaire, pour autant que les
 
-service ou plus dans la même exploitation, l'employeur versera au travailleur une indemnité pour
-ancienneté de service. [Teneur du 8. 1. 1986]
+rapports de travail aient duré plus de trois mois ou que la durée prévue des rapports de travail soit
+supérieure à trois mois.
+2 Les travailleurs et travailleuses y ont droit s’ils sont empêchés de travailler, sans qu’il y ait faute de leur
 
-2 L'indemnité pour ancienneté de service se monte à
+part, pour des motifs tels que la maladie, l’accident, l’accomplissement d’une obligation légale ou l’exercice
+d’une fonction publique.
+3 Le droit est
 
-a deux salaires mensuels pour 20 à 25 années de service;
-b trois salaires mensuels pour 26 à 30 années de service;
-c quatre salaires mensuels pour 31 à 35 années de service;
-d cinq salaires mensuels pour 36 à 40 années de service;
-e six salaires mensuels pour plus de 40 années de service.
-le salaire mensuel se compose du salaire en espèces et du salaire en nature. [Teneur du 8. 1. 1986]
-3 Par ailleurs, les articles 339b ss CO règlent l'obligation de l'employeur de verser une indemnité en raison
+a
 
-de longs rapports de service, ainsi que, notamment la suppression de cette indemnité dans la mesure où
-le travailleur perçoit des prestations de remplacement.
+d’un mois lors de la première et de la deuxième année de service,
+
+b
+
+de deux mois, de la troisième à la cinquième année de service,
+
+c
+
+de trois mois, de la sixième à la dixième année de service,
+
+d
+
+de quatre mois, à partir de la onzième année de service.
+
 Art. 32
-Office de conciliation
-La Direction de l'économie publique [Teneur du 30. 6. 1993] instituera, en vue de liquider à l'amiable les
-litiges pouvant découler des rapports de travail [Teneur du 8. 1. 1986] un office de renseignements et de
-conseils, qui sera gratuitement à disposition des employeurs et des travailleurs.
+Salaire en cas de grossesse et de maternité
+1 Si la travailleuse est empêchée de travailler du fait de la grossesse, l’employeur doit verser le salaire
+
+dont l’ampleur est fixée selon les dispositions de l’article 31, alinéa 3 du présent contrat-type de travail.
+2 L’allocation pour maternité est régie par la loi fédérale du 25 septembre 1952 sur les allocations pour
+
+perte de gain en cas de service et de maternité (loi sur les allocations pour perte de gain, LAPG) [RS
+834.1].
+
 Art. 33
-Procédure civile
-La procédure civile est réglée par l'article 343 CO.
+Droit de l’employeur
+L’employeur a droit à l’indemnité pour perte de salaire découlant d’une assurance pour perte de gain à
+concurrence de l’obligation de continuer de verser le salaire, pour autant qu’il ait payé au moins la moitié
+des primes.
 Art. 34
-Réserve en faveur du droit du contrat de travail
-1 A défaut de dispositions dans le présent contrat-type de travail et lorsque les parties n'ont pas conclu
+Gratification pour ancienneté de service
+1 Le travailleur ou la travailleuse a droit aux gratifications pour ancienneté de service suivantes:
 
-d'accords licites, sont applicables les prescriptions portant sur le contrat de travail du Code des obligations
-du 25 juin 1971.
-2 Pour être valables, les dérogations au présent contrat-type de travail doivent être passées en la forme
+a
 
-écrite.
-3 Il ne peut être dérogé aux prescriptions citées à l'article 361 CO et aux dispositions y relatives du présent
+un cinquième du salaire mensuel après cinq années de service,
 
-contrat-type, ni au détriment de l'employeur ni au détriment du travailleur.
-4 Les prescriptions citées à l'article 362 CO et les dispositions y relatives du présent contrat-type ne
+b
 
-doivent pas être modifiées au détriment du travailleur.
+un tiers du salaire mensuel après dix années de service,
+
+c
+
+la moitié du salaire mensuel après 15 années de service,
+
+d
+
+les trois quarts du salaire mensuel après 20 années de service,
+
+e
+
+un salaire mensuel après 25 années de service.
+
+2 Il ou elle peut profiter de sa gratification pour ancienneté de service intégralement ou en partie sous
+
+forme de vacances. Un salaire mensuel correspond à des vacances d’une durée de 22 jours de travail.
+3 S’il ou elle désire profiter de sa gratification pour ancienneté de service intégralement ou en partie sous
+
+forme de vacances, il ou elle le communique en temps utile à l’employeur.
+6. Prévoyance
 Art. 35
-Remise du contrat-type de travail
-1 Lors de la conclusion du contrat, l'employeur en remettra un exemplaire au travailleur.
-2 Lorsque les rapports de travail [Teneur du 8. 1. 1986] existent déjà, l'employeur remettra au travailleur le
+Principe
+1 L’employeur déclare les travailleurs et travailleuses auprès de sa caisse de compensation AVS.
+2 Il doit
 
-nouveau contrat-type de travail au moment de son entrée en vigueur.
+a
+
+affilier les travailleurs et travailleuses à une caisse de pension conformément à la législation
+fédérale sur la prévoyance vieillesse, survivants et invalidité;
+
+b
+
+assurer les travailleurs et travailleuses contre les pertes de gain suite à une maladie, pour autant
+qu’une telle assurance n’existe pas déjà;
+
+c
+
+protéger les travailleurs et travailleuses avec une assuranceaccidents conformément à la
+législation fédérale sur l’assuranceaccidents.
+
 Art. 36
-Abrogation de prescriptions antérieures
-1 Le contrat-type de travail du 19 mars 1963 pour le personnel d'exploitation et de maison dans
+Assurance-maladie
+1 Les indemnités journalières pour maladie à garantir selon l’article 35, alinéa 2, lettre b se montent à 80
 
-l'agriculture est abrogé.
-2 Sauf dérogation convenue par écrit, le nouveau contrat-type est également applicable aux rapports de
+pour cent du salaire brut avec un délai d’attente de 30 jours pour une durée du droit aux prestations de
+720 jours (sous déduction du délai d’attente) sur 900 jours civils.
+2 Si une assurance pour indemnités journalières en cas de maladie fait défaut, l’employeur fournit les
 
-travail [Teneur du 8. 1. 1986] existants.
+mêmes prestations.
+3 L’employeur vérifie si les travailleurs et travailleuses ont conclu l’assurance obligatoire des soins
+
+conformément aux dispositions de la législation fédérale sur l’assurance-maladie.
 Art. 37
+Primes d’assurances sociales
+1 L’employeur prend intégralement à sa charge les primes pour les allocations familiales conformément à
+
+la loi fédérale du 20 juin 1952 sur les allocations familiales dans l’agriculture (LFA) [RS 836.1] et pour
+l’assurance contre les accidents professionnels.
+2 Il prend à sa charge au moins la moitié du montant des primes des autres assurances.
+3 Les travailleurs et travailleuses prennent à leur charge la prime pour l’assurance contre les accidents
+
+non professionnels.
+
+Art. 38
+Indemnité de départ
+1 Les travailleurs et travailleuses âgés d’au moins 50 ans ont droit aux indemnités de départ suivantes:
+
+a
+
+deux salaires mensuels pour 20 à 25 années de service,
+
+b
+
+trois salaires mensuels pour 26 à 30 années de service,
+
+c
+
+quatre salaires mensuels pour 31 à 35 années de service,
+
+d
+
+cinq salaires mensuels pour 36 à 40 années de service,
+
+e
+
+six salaires mensuels pour plus de 40 années de service.
+
+2 L’obligation de l’employeur de verser une indemnité de départ, notamment aussi la suppression de
+
+l’indemnité consécutive à des prestations de remplacement, est par ailleurs régie par les articles 339b ss
+CO.
+7. Protection de la santé
+Art. 39
+Travail
+Les employeurs occupent les travailleurs et travailleuses conformément à leurs aptitudes et aux besoins
+de l’entreprise.
+Art. 40
+Annonce de l’incapacité de travailler
+1 Les travailleurs et travailleuses annoncent immédiatement une éventuelle incapacité de travailler à
+
+l’employeur.
+2 Ils présentent spontanément un certificat médical si la durée de l’incapacité de travailler dépasse trois
+
+jours de travail.
+3 L’employeur se réserve le droit d’ordonner des examens par un médecin-conseil. Les travailleurs et
+
+travailleuses s’engagent, le cas échéant, à laisser le médecin-conseil procéder aux examens.
+Art. 41
+Protection des femmes enceintes et des mères qui allaitent
+1 Les dispositions en matière de protection de la loi fédérale du 13 mars 1964 sur le travail dans
+
+l’industrie, l’artisanat et le commerce (loi sur le travail, LTr) [RS 822.11] et de l’ordonnance 1 du 10 mai
+2000 relative à la loi sur le travail (OLT 1) [RS 822.111] sont applicables pour les femmes enceintes qui
+travaillent et les mères qui allaitent.
+2 Sur simple avis, les femmes enceintes peuvent à tout moment se dispenser d'aller au travail ou le
+
+quitter. Les mères qui allaitent doivent disposer du temps nécessaire à cet effet.
+Art. 42
+Protection des jeunes
+Les dispositions en matière de protection concernant l'âge minimum de la LTr et de l’ordonnance 5 du 28
+septembre 2007 relative à la loi sur le travail (ordonnance sur la protection des jeunes travailleurs, OLT 5)
+[RS 822.115] sont applicables pour les jeunes travailleurs et travailleuses.
+Art. 43
+Protection des travailleurs ayant des charges familiales
+Les dispositions en matière de protection de la LTr et de l’OLT 1 sont applicables pour les travailleurs et
+travailleuses ayant des charges familiales.
+Art. 44
+Hygiène du travail et sécurité au travail
+1 Les employeurs doivent prendre des mesures suffisantes pour garantir l’hygiène du travail et la sécurité
+
+au travail ainsi que pour assurer la prévention contre les accidents et la prévention générale contre les
+dommages, afin de protéger la vie et la santé des travailleurs et travailleuses.
+
+2 Les mesures doivent être respectées et soutenues par les travailleurs et travailleuses.
+
+8. Certificat, responsabilité et for
+Art. 45
+Certificat
+1 Les travailleurs et travailleuses peuvent en tout temps demander à l’employeur de leur délivrer un
+
+certificat portant sur la nature et la durée des rapports de travail, ainsi que sur la qualité de leur travail et
+sur leur conduite.
+2 A la demande expresse des travailleurs et travailleuses, le certificat ne porte que sur la nature et la
+
+durée des rapports de travail.
+Art. 46
+Responsabilité des travailleurs
+1 Les travailleurs et travailleuses répondent du dommage qu’ils causent à l’employeur intentionnellement
+
+ou par négligence grave.
+2 Ils annoncent immédiatement à l’employeur les dommages causés.
+
+Art. 47
+For
+Les actions concernant des litiges liés aux rapports de travail peuvent être intentées auprès du tribunal du
+lieu de domicile ou du siège de la partie défenderesse ou auprès du tribunal du lieu de travail.
+9. Dispositions transitoires et dispositions finales
+Art. 48
+Rapports de travail existants
+1 Le présent contrat-type de travail est également applicable aux rapports de travail existants.
+2 Si les contrats individuels de travail écrits existants ne sont pas renouvelés jusqu’au 30 juin 2008, le
+
+présent contrat-type de travail s’applique.
+Art. 49
+Abrogation d’un acte législatif
+L’arrêté du Conseil-exécutif du 22 décembre 1971 concernant le contrat-type de travail pour le personnel
+d’exploitation et de maison dans l’agriculture (RSB 222.153.21) est abrogé.
+Art. 50
 Entrée en vigueur
-1 Le présent contrat-type de travail entrera en vigueur le 1 er janvier 1972.
-2 Il sera publié dans la Feuille officielle et inséré dans le Bulletin des lois.
-3 Les assurances-maladie seront adaptées aux nouvelles dispositions jusqu'au 31 décembre 1972.
-
-Berne, 22 décembre 1971
-
+Le présent contrat-type de travail entre en vigueur le 1er janvier 2008.
+Berne, le 24 octobre 2007
 Au nom du Conseil-exécutif,
-le vice-président: Kohler
-le chancelier: Josi
+le président: Gasche
+le chancelier: Nuspliger
+Annexe
+à l’article 26, alinéa 3
+Directive salariale pour les employés et employées agricoles payés au mois
+Le critère déterminant pour l’attribution à une classe de salaire n’est pas la formation, mais la fonction
+exercée dans l’entreprise.
+
 Appendice
-22. 12. 1971 ACE BL 1971/417; en vigueur dès le 1. 1. 1972
-Modifications
-14. 1. 1981 ACE BL 1981/10; en vigueur dès le 28. 2. 1981
-4. 1. 1984 ACE BL 1984/28; en vigueur dès le 1. 1. 1984
-8. 1. 1986 ACE BL 1986/54; en vigueur dès le 1. 1. 1986
-5. 8. 1987 ACE BL 1987/230; en vigueur dès le 1. 9. 1987
-30. 6. 1993 O BL 1993/504; en vigueur dès le 1. 1. 1993
-29. 5. 1996 ACE ROB 96–46; en vigueur dès le 1. 8. 1996
-17. 1. 2001 ACE ROB 01–13; en vigueur dès le 1. 4. 2001
+24.10.2007 CT
+ROB 07–130; en vigueur dès le 1. 1. 2008
