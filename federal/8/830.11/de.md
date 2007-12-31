@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/569"
 title: "Verordnung vom 11. September 2002 über den Allgemeinen Teil des Sozialversicherungsrechts (ATSV)"
 short: "ATSV"
 lang: "de"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/569/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-569-20070501-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/569/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-569-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des Sozialversicherungsrechts
 830.11
 
 (ATSV)
-vom 11. September 2002 (Stand am 1. Mai 2007)
+vom 11. September 2002 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20001
@@ -128,13 +128,13 @@ mit den nötigen Belegen zu versehen und spätestens 30 Tage nach Eintritt der
 Rechtskraft der Rückforderungsverfügung einzureichen.
 5 Über den Erlass wird eine Verfügung erlassen.
 
-Art. 5
+Art. 52
 
 Grosse Härte
 
 1 Eine grosse Härte im Sinne von Artikel 25 Absatz 1 ATSG liegt vor, wenn die
 
-vom Bundesgesetz vom 19. März 19652 über Ergänzungsleistungen zur Alters-,
+vom Bundesgesetz vom 6. Oktober 20063 über Ergänzungsleistungen zur Alters-,
 Hinterlassenen- und Invalidenversicherung (ELG) anerkannten Ausgaben und die
 zusätzlichen Ausgaben nach Absatz 4 die nach ELG anrechenbaren Einnahmen
 übersteigen.
@@ -142,49 +142,50 @@ zusätzlichen Ausgaben nach Absatz 4 die nach ELG anrechenbaren Einnahmen
 
 a.
 
-bei zu Hause wohnenden Personen:
-1. als Betrag für den allgemeinen Lebensbedarf: der jeweilige Höchstbetrag nach Artikel 3b Absatz 1 Buchstabe a ELG,
-2. als Mietzins: der jeweilige Höchstbetrag nach Artikel 5 Absatz 1 Buchstabe b ELG;
+bei zu Hause lebenden Personen: als Mietzins der jeweilige Höchstbetrag
+nach Artikel 10 Absatz 1 Buchstabe b ELG;
 
 b.
 
-bei in Heimen wohnenden Personen: 4800 Franken pro Jahr als Betrag für
-persönliche Auslagen;
+bei in Heimen oder Spitälern lebenden Personen: 4800 Franken pro Jahr als
+Betrag für persönliche Auslagen;
 
 c.
 
 bei allen Personen: als Pauschalbetrag für die obligatorische Krankenpflegeversicherung die höchste Prämie für die jeweilige Personenkategorie nach
-der jeweils gültigen Verordnung des EDI über die kantonalen Durchschnittsprämien der Krankenpflegeversicherung für die Berechnung der
-Ergänzungsleistungen3.4
+der jeweils gültigen Verordnung des EDI über die kantonalen und regionalen
+Durchschnittsprämien der Krankenpflegeversicherung für die Berechnung
+der Ergänzungsleistungen4.
 
-3 Der Freibetrag für Liegenschaften nach Artikel 3c Absatz 1 Buchstabe c ELG
-
-beträgt 75 000 Franken. Der Vermögensverzehr bei Altersrentnerinnen und -rentnern in Heimen und Spitälern (Art. 3c Abs. 1 Bst. c ELG) beträgt ein Zehntel. Bei
-Teilinvaliden wird nur das tatsächlich erzielte Erwerbseinkommen angerechnet. Eine
-allfällige kantonale Begrenzung der Heimkosten wird nicht berücksichtigt.
-4 Als zusätzliche Ausgabe wird angerechnet:
+3 Der Vermögensverzehr bei in Heimen oder Spitälern lebenden Personen beträgt
+ein Fünfzehntel; bei in Heimen oder Spitälern lebenden Altersrentnerinnen und
+-rentnern beträgt er ein Zehntel. Bei Teilinvaliden wird nur das tatsächlich erzielte
+Erwerbseinkommen angerechnet. Eine allfällige kantonale Begrenzung der Heimkosten wird nicht berücksichtigt.
+4 Als zusätzliche Ausgabe werden angerechnet:
 
 2
+
 3
 4
 
 a.
 
-bei Alleinstehenden ein Betrag von 8000 Franken;
+bei Alleinstehenden: 8000 Franken;
 
 b.
 
-bei Ehepaaren ein Betrag von 12 000 Franken;
+bei Ehepaaren: 12 000 Franken;
 
 c.
 
-bei Waisen und Kindern, die einen Anspruch auf Kinderrente der AHV oder
-IV begründen, ein Betrag von 4000 Franken pro Kind.
+bei rentenberechtigten Waisen und bei Kindern, die einen Anspruch auf
+Kinderrente der AHV oder IV begründen: 4000 Franken pro Kind.
 
+Fassung gemäss Ziff. I 15 der V vom 7. Nov. 2007 über die Neugestaltung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
+1. Jan. 2008 (AS 2007 5823).
 SR 831.30
 SR 831.309.1
-Fassung gemäss Ziff. I der V vom 22. Sept. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4139).
 
 3
 
@@ -195,21 +196,7 @@ Sozialversicherung
 3. Abschnitt: Verzugszins auf Leistungen
 (Art. 26 Absatz 2 ATSG)
 
-Art. 6
-
-Anspruch
-
-Keinen Anspruch auf Verzugszinsen nach Artikel 26 Absatz 2 ATSG haben:
-a.
-
-die leistungsberechtigte Person bzw. deren Erben, wenn die Nachzahlung an
-Dritte erfolgt;
-
-b.
-
-Dritte, welche Vorschusszahlungen oder Vorleistungen erbracht haben oder
-die Nachzahlung im Sinne von Artikel 2 Absatz 3 beanspruchen können.
-
+Art. 65
 Art. 7
 
 Zinssatz und Berechnung
@@ -240,19 +227,14 @@ Gesuch abhängig machen.
 2 Die Akteneinsicht wird grundsätzlich am Sitz des Versicherers oder seiner Durch-
 
 führungsorgane gewährt. Auf Wunsch der gesuchstellenden Person kann der Versicherer Kopien der Akten zustellen. Vorbehalten bleiben Artikel 47 Absatz 2 ATSG
-und Artikel 8 Absatz 5 des Bundesgesetzes vom 19. Juni 19925 über den Datenschutz.
+und Artikel 8 Absatz 5 des Bundesgesetzes vom 19. Juni 19926 über den Datenschutz.
+3 Der Versicherer hat die Akten oder Kopien davon zur Einsichtnahme zuzustellen:
 
 5
+6
+7
 
 4
-
-SR 235.1
-
-Allgemeiner Teil des Sozialversicherungsrechts. V
-
-830.11
-
-3 Der Versicherer hat die Akten oder Kopien davon zur Einsichtnahme zuzustellen:
 
 a.
 
@@ -261,17 +243,26 @@ Behörden;
 b.
 
 den anderen Versicherern sowie den Personen, die nach Artikel 2 des
-Anwaltsgesetzes vom 23. Juni 20006 Parteien vor Gerichtsbehörden vertreten können.
+Anwaltsgesetzes vom 23. Juni 20007 Parteien vor Gerichtsbehörden vertreten können.
+
+Aufgehoben durch Ziff. II 1 der V vom 28. Sept. 2007, mit Wirkung seit 1. Dez. 2007
+(AS 2007 5155).
+SR 235.1
+SR 935.61
+
+Allgemeiner Teil des Sozialversicherungsrechts. V
 
 Art. 9
+
+830.11
 
 Kosten
 
 1 Die Akteneinsicht ist grundsätzlich unentgeltlich.
-2 Eine Gebühr nach der Verordnung vom 10. September 19697 über Kosten und
+2 Eine Gebühr nach der Verordnung vom 10. September 19698 über Kosten und
 
 Entschädigungen im Verwaltungsverfahren kann verlangt werden, wenn die Gewährung der Akteneinsicht mit einem besonders grossen Arbeitsaufwand verbunden ist.
-Vorbehalten bleibt Artikel 2 der Verordnung vom 14. Juni 19938 zum Bundesgesetz
+Vorbehalten bleibt Artikel 2 der Verordnung vom 14. Juni 19939 zum Bundesgesetz
 über den Datenschutz.
 
 2. Abschnitt: Einspracheverfahren
@@ -287,12 +278,11 @@ Grundsatz
 a.
 
 der Einsprache nach Artikel 52 ATSG unterliegt und eine Leistung nach
-dem Bundesgesetz vom 25. Juni 19829 über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung oder deren Rückforderung
-zum Gegenstand hat;
+dem Bundesgesetz vom 25. Juni 198210 über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung oder deren Rückforderung zum Gegenstand hat;
 
 b.
 
-von einem Durchführungsorgan der Arbeitssicherheit im Sinne der Artikel 47–51 der Verordnung vom 19. Dezember 198310 über die Verhütung
+von einem Durchführungsorgan der Arbeitssicherheit im Sinne der Artikel 47–51 der Verordnung vom 19. Dezember 198311 über die Verhütung
 von Unfällen und Berufskrankheiten erlassen wurde.
 
 3 In allen übrigen Fällen kann die Einsprache wahlweise schriftlich oder bei persön-
@@ -303,14 +293,17 @@ licher Vorsprache mündlich erhoben werden.
 den Person oder ihres Rechtsbeistands enthalten. Bei einer mündlich erhobenen
 Einsprache hält der Versicherer die Einsprache in einem Protokoll fest; die Person,
 welche die Einsprache führt, oder ihr Rechtsbeistand muss das Protokoll unterzeichnen.
+5 Genügt die Einsprache den Anforderungen nach Absatz 1 nicht oder fehlt die
 
-6
-7
+Unterschrift, so setzt der Versicherer eine angemessene Frist zur Behebung der
+Mängel an und verbindet damit die Androhung, dass sonst auf die Einsprache nicht
+eingetreten wird.
+
 8
 9
 10
+11
 
-SR 935.61
 SR 172.041.0
 SR 235.11
 SR 837.0
@@ -322,11 +315,6 @@ SR 832.30
 
 Sozialversicherung
 
-5 Genügt die Einsprache den Anforderungen nach Absatz 1 nicht oder fehlt die
-
-Unterschrift, so setzt der Versicherer eine angemessene Frist zur Behebung der
-Mängel an und verbindet damit die Androhung, dass sonst auf die Einsprache nicht
-eingetreten wird.
 Art. 11
 
 Aufschiebende Wirkung
@@ -361,24 +349,11 @@ den. Er kann die Verfügung zu Gunsten oder zu Ungunsten der Einsprache führend
 
 abzuändern, gibt er ihr Gelegenheit zum Rückzug der Einsprache.
 
-3. Abschnitt:11 Kosten einer unentgeltlichen Rechtsverbeiständung
+3. Abschnitt:12 Kosten einer unentgeltlichen Rechtsverbeiständung
 Art. 12a
-Die Artikel 8–13 des Reglements vom 11. Dezember 200612 über die Kosten und
+Die Artikel 8–13 des Reglements vom 11. Dezember 200613 über die Kosten und
 Entschädigungen vor dem Bundesverwaltungsgericht sind sinngemäss auf die
-Anwaltskosten einer Partei anwendbar, welche die unentgeltliche Rechtsverbeiständung geniesst
-
-11
-12
-
-6
-
-Eingefügt durch Ziff. II der V vom 21. Febr. 2007, in Kraft seit 1. Mai 2007
-(AS 2007 1075).
-SR 173.320.2
-
-Allgemeiner Teil des Sozialversicherungsrechts. V
-
-830.11
+Anwaltskosten einer Partei anwendbar, welche die unentgeltliche Rechtsverbeiständung geniesst.
 
 3. Kapitel: Rückgriff
 (Art. 72 ATSG)
@@ -390,7 +365,21 @@ Grundsatz
 Die Versicherungsträger, denen das Rückgriffsrecht nach den Artikeln 72–75 ATSG
 zusteht, können untereinander und mit anderen Beteiligten Vereinbarungen treffen,
 um die Erledigung der Regressfälle zu vereinfachen.
+
+12
+13
+
+6
+
+Eingefügt durch Ziff. II der V vom 21. Febr. 2007, in Kraft seit 1. Mai 2007
+(AS 2007 1075).
+SR 173.320.2
+
+Allgemeiner Teil des Sozialversicherungsrechts. V
+
 Art. 14
+
+830.11
 
 Geltendmachung für die AHV/IV
 
@@ -408,7 +397,7 @@ Art. 15
 Geltendmachung für die Arbeitslosenversicherung
 
 Für die Arbeitslosenversicherung macht die gemäss dem Bundesgesetz vom 25. Juni
-198213 über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung zuständige Durchführungsstelle der Arbeitslosenversicherung die Rückgriffsansprüche geltend. Die Geltendmachung von Rückgriffsansprüchen kann auch
+198214 über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung zuständige Durchführungsstelle der Arbeitslosenversicherung die Rückgriffsansprüche geltend. Die Geltendmachung von Rückgriffsansprüchen kann auch
 durch das Staatssekretariat für Wirtschaft erfolgen.
 Art. 16
 
@@ -423,7 +412,7 @@ Mehrere am Rückgriff beteiligte Versicherungsträger einigen sich auf eine einz
 Vertretung gegenüber dem Haftpflichtigen. Kommt keine Einigung zustande, ist die
 Vertretung in folgender Reihenfolge vorzunehmen:
 
-13
+14
 
 a.
 
