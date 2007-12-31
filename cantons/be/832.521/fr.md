@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "832.521"
 title: "Verordnung über den Vollzug der Eidgenössischen Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer"
 lang: "fr"
-version: "1995-05-01"
-source: "https://www.lexfind.ch/tolv/104059/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/104070/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20000"
 format: "pdf"
 ---
@@ -30,9 +30,10 @@ Berne (Police cantonale), les organes de police des communes et l'Office de la c
 navigation (OCRN).
 Art. 2
 Police
-1 Le Commandement de la police cantonale et les organes de la police communale qui disposent du
+1 La Police cantonale et les communes qui y sont habilitées conformément aux dispositions de la loi du 8
 
-personnel formé à cet effet, sont compétents pour organiser des contrôles sur les routes.
+juin 1997 sur la police (LPol) [RSB 551.1] sont compétentes pour organiser des contrôles sur les routes.
+[Teneur du 17. 10. 2007]
 2 Les contrôles doivent être effectués périodiquement et de manière systématique.
 
 Art. 3
@@ -41,8 +42,8 @@ L'Office de la circulation routière et de la navigation est compétent
 a
 
 pour contrôler l'installation de tachygraphes sur les véhicules énumérés à l'article 33 de
-l'ordonnance fédérale sur la construction et l'équipement des véhicules routiers [RS 741.41]
-(OCE);
+l'ordonnance fédérale sur la construction et l'équipement des véhicules routiers (OCE) [RS
+741.41];
 
 b
 
@@ -113,10 +114,9 @@ toutes les autorisations spéciales délivrées et les décisions rendues en ver
 5e alinéas OTR [RS 822.22], par l'inspection de police de la ville de Berne, au moyen d'un
 double.
 
-2 Les organes de police des communes et l'Inspection de police de la ville de Berne établissent tous les
+2 Les communes autorisées et l’Inspection de la police de la ville de Berne remettent chaque année à la
 
-ans à l'intention de la Police cantonale un corapport sur l'exécution de l'ordonnance sur les chauffeurs.
-[Teneur du 31. 3. 1993]
+Police cantonale un rapport sur l’exécution de l’ordonnance sur les chauffeurs. [Teneur du 17. 10. 2007]
 3 La Police cantonale [Teneur du 31. 3. 1993] doit transmettre si nécessaire toutes les communications aux
 
 offices compétents (art. 16, 2e et 5e al. et art. 29 et 30 OTR [RS 822.22]).
@@ -131,8 +131,9 @@ l'exécution de l'ordonnance, conformément à l'article 5.
 
 Art. 8 [Teneur du 31. 3. 1993]
 Plaintes pénales
-La Police cantonale et les organes de police des communes sont tenus de déposer des plaintes pénales
-contre les contrevenants auprès des juges d'instruction compétents (art. 28 OTR [RS 822.22]).
+La Police cantonale et les communes autorisées sont tenues [Teneur du 17. 10. 2007] de déposer des
+plaintes pénales contre les contrevenants auprès des juges d'instruction compétents (art. 28 OTR [RS
+822.22]).
 Art. 9
 Voies de recours
 1 Des recours contre les décisions prises en vertu de la présente ordonnance peuvent être portés devant
@@ -164,10 +165,11 @@ tous les six mois par écrit, les changements d'adresse des détenteurs de taxis
 3e al. OTR [RS 822.22]).
 Art. 11
 Dispositions transitoires
-Pour les communes qui édictent des dispositions spéciales pour les chauffeurs de taxis en vertu de l'article
-10, les articles 6 à 13, 14, 4e, 5e et 6e alinéas, de l'ordonnance cantonale du 17 juillet 1974 sur la durée de
-travail et de repos des conducteurs professionnels de véhicules automobiles restent en vigueur jusqu'à ce
-que les communes aient édicté leurs propres dispositions, mais au plus tard jusqu'au 30 juin 1983.
+Pour les communes qui édictent des dispositions spéciales pour les chauffeurs de taxis en vertu de
+l'article 10, les articles 6 à 13, 14, 4e, 5e et 6e alinéas, de l'ordonnance cantonale du 17 juillet 1974 sur la
+durée de travail et de repos des conducteurs professionnels de véhicules automobiles restent en vigueur
+jusqu'à ce que les communes aient édicté leurs propres dispositions, mais au plus tard jusqu'au 30 juin
+1983.
 Art. 12
 Abrogation de textes législatifs
 L'ordonnance du 17 juillet 1974 sur la durée du travail et du repos des chauffeurs professionnels de
@@ -187,3 +189,5 @@ Modifications
 BL 1993/283; en vigueur dès le 1. 5. 1993
 22.2.1995 O
 ROB 95–24 (art. 37); O fixant les émoluments de l'administration cantonale; en vigueur dès le 1. 5. 1995
+17.10.2007 O
+ROB 07–107 (art. 17); O sur la police (OPol); en vigueur dès le 1. 1. 2008

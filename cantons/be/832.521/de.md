@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "832.521"
 title: "Verordnung über den Vollzug der Eidgenössischen Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer"
 lang: "de"
-version: "1995-05-01"
-source: "https://www.lexfind.ch/tolv/104059/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/104070/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20000"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung
 (Chauffeurverordnung)
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 31 der Eidgenössischen Verordnung vom 6. Mai 1981 über die Arbeits- und Ruhezeit
-der berufsmässigen Motorfahrzeugführer [SR 822.22] (Chauffeurverordnung/ARV) und Artikel 46 a ff. des
+der berufsmässigen Motorfahrzeugführer (Chauffeurverordnung/ARV [SR 822.22]) und Artikel 46 a ff. des
 Gesetzes vom 29. September 1968 über den Finanzhaushalt des Staates Bern [Aufgehoben, jetzt G vom
 26. 3. 2002 über die Steuerung von Finanzen und Leistungen, BSG 620.0],
 auf Antrag der Volkswirtschaftsdirektion und der Polizeidirektion,
@@ -28,9 +28,9 @@ Kantonale Vollzugsbehörden sind das Polizeikorps des Kantons Bern (Kantonspoliz
 Polizeibehörden der Gemeinden und das Strassenverkehrs- und Schiffahrtsamt (SVSA).
 Art. 2
 Polizei
-1 Das kantonale Polizeikommando und die Polizeibehörden der Gemeinden, welche über entsprechend
+1 Die Kantonspolizei und die nach den Bestimmungen des Polizeigesetzes vom 8. Juni 1997 (PolG [BSG
 
-ausgebildetes Personal verfügen, sind für die Strassenkontrollen zuständig.
+551.1]) ermächtigten Gemeinden sind für die Strassenkontrollen zuständig. [Fassung vom 17. 10. 2007]
 2 Diese sind periodisch und systematisch durchzuführen.
 
 Art. 3
@@ -99,19 +99,19 @@ durch das kantonale Rechenzentrum die Mutationen im massgebenden Fahrzeugbestand
 
 b
 
-durch die Vollzugsbehörden des Staates und der Gemeinden mittels einer Kopie alle
-Strafanzeigen betreffend Widerhandlungen gegen die Vorschriften der Chauffeurverordnung
-sowie gegen Artikel 33 Absätze 3–6 und Artikel 85 Absätze 1 und 2 BAV [SR 741.41];
+durch die Vollzugsbehörden des Kantons [Fassung vom 17. 10. 2007] und der Gemeinden mittels
+einer Kopie alle Strafanzeigen betreffend Widerhandlungen gegen die Vorschriften der
+Chauffeurverordnung sowie gegen Artikel 33 Absätze 3–6 und Artikel 85 Absätze 1 und 2 BAV
+[SR 741.41];
 
 c
 
 durch das Polizeiinspektorat der Stadt Bern mittels Kopien alle nach Artikel 16 Absätze 2 und 5
 ARV [SR 822.22] erlassenen Sonderbewilligungen und Verfügungen.
 
-2 Die Polizeibehörden der Gemeinden und das Polizeiinspektorat der Stadt Bern haben der
+2 Die ermächtigten Gemeinden und das Polizeiinspektorat der Stadt Bern haben der Kantonspolizei
 
-Kantonspolizei jährlich einen Mitbericht über den Vollzug der Chauffeurverordnung abzugeben. [Fassung
-vom 31. 3. 1993]
+jährlich einen Bericht über den Vollzug der Chauffeurverordnung abzugeben. [Fassung vom 17. 10. 2007]
 3 Die Kantonspolizei [Fassung vom 31. 3. 1993] hat alle Meldungen soweit erforderlich an die zuständigen
 
 Amtsstellen weiterzuleiten (Art. 16 Abs. 2 und 5 sowie Art. 29 und 30 ARV).
@@ -126,8 +126,8 @@ gemäss Artikel 5 der Gemeinde Bern zu. [Fassung vom 22. 2. 1995]
 
 Art. 8 [Fassung vom 31. 3. 1993]
 Strafanzeigen
-Die Kantonspolizei und die Polizeibehörden der Gemeinden sind verpflichtet, gegen Fehlbare beim
-zuständigen Untersuchungsrichter Strafanzeige einzureichen (Art. 28 ARV [SR 822.22]).
+Die Kantonspolizei und die ermächtigten Gemeinden [Fassung vom 17. 10. 2007] sind verpflichtet, gegen
+Fehlbare beim zuständigen Untersuchungsrichter Strafanzeige einzureichen (Art. 28 ARV [SR 822.22]).
 Art. 9
 Rechtspflege
 1 Gegen Verfügungen, die gestützt auf diese Verordnung erlassen werden, kann bei der Polizei und
@@ -180,3 +180,5 @@ Anhang
 GS 1993/268, in Kraft am 1. 5. 1993
 22.2.1995 V
 über die Gebühren der Kantonsverwaltung, BAG 95–24 (Art. 37), in Kraft am 1. 5. 1995
+17.10.2007 V
+Polizeiverordnung, BAG 07–107 (Art. 17), in Kraft am 1. 1. 2008
