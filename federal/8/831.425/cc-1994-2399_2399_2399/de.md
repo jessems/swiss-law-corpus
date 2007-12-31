@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399"
 title: "Verordnung vom 3. Oktober 1994 über die Freizügigkeit in der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge (Freizügigkeitsverordnung, FZV)"
 short: "FZV"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2399_2399_2399-20070101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2399_2399_2399-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Hinterlassenen- und Invalidenvorsorge
 831.425
 
 (Freizügigkeitsverordnung, FZV)
-vom 3. Oktober 1994 (Stand am 17. Oktober 2006)
+vom 3. Oktober 1994 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 26 des Freizügigkeitsgesetzes (FZG) vom 17. Dezember 19931,
@@ -227,7 +227,8 @@ Gruppe; oder
 
 b.
 
-einer öffentlich-rechtlichen Versicherungseinrichtung nach Artikel 67 Absatz 1 des BVG18.
+einer öffentlich-rechtlichen Versicherungseinrichtung nach Artikel 67
+Absatz 1 des BVG18.
 
 3 Als Freizügigkeitskonten gelten besondere, ausschliesslich und unwiderruflich der
 
@@ -315,53 +316,39 @@ Begünstigte Personen
 
 1 Für die Erhaltung des Vorsorgeschutzes gelten als Begünstigte:
 
+a.
+
 20
 21
 22
-23
-24
-
-25
-
-a.
 
 im Erlebensfall die Versicherten;
-
-b.23
-
-im Todesfall in nachstehender Reihe:
-1.24 die Hinterlassenen nach Artikel 19, 19a und 20 BVG25,
-2. natürliche Personen, die von der versicherten Person in erheblichem
-Masse unterstützt worden sind, oder die Person, die mit dieser in den
 
 Fassung gemäss Ziff. II der V vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 3086).
 SR 831.40
 SR 220
-Fassung gemäss Anhang Ziff. 3 der V vom 27. Okt. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4643).
-Fassung gemäss Ziff. I 2 der V vom 29. Sept. 2006 über die Umsetzung des
-Partnerschaftsgesetzes vom 18. Juni 2004 in der beruflichen Alters-, Hinterlassenen- und
-Invalidenvorsorge, in Kraft seit 1. Jan. 2007 (AS 2006 4155).
-SR 831.40
 
 5
 
 831.425
 
-3.
-4.
-
 Berufliche Alters-, Hinterlassenen- und Invalidenversicherung
 
+b.23 im Todesfall in nachstehender Reihe:
+1.24 die Hinterlassenen nach Artikel 19, 19a und 20 BVG25,
+2. natürliche Personen, die von der versicherten Person in erheblichem
+Masse unterstützt worden sind, oder die Person, die mit dieser in den
 letzten fünf Jahren bis zu ihrem Tod ununterbrochen eine Lebensgemeinschaft geführt hat oder die für den Unterhalt eines oder mehrerer
 gemeinsamer Kinder aufkommen muss,
-die Kinder des Verstorbenen, welche die Voraussetzungen nach Artikel 20 BVG nicht erfüllen, die Eltern oder die Geschwister,
-die übrigen gesetzlichen Erben, unter Ausschluss des Gemeinwesens.
+3. die Kinder des Verstorbenen, welche die Voraussetzungen nach Artikel 20 BVG nicht erfüllen, die Eltern oder die Geschwister,
+4. die übrigen gesetzlichen Erben, unter Ausschluss des Gemeinwesens.
+2 Die
 
-2 Die Versicherten können im Vertrag die Ansprüche der Begünstigten näher be-
+Versicherten können im Vertrag die Ansprüche der Begünstigten näher
+bezeichnen und den Kreis von Personen nach Absatz 1 Buchstabe b Ziffer 1 mit
+solchen nach Ziffer 2 erweitern.26
 
-zeichnen und den Kreis von Personen nach Absatz 1 Buchstabe b Ziffer 1 mit solchen nach Ziffer 2 erweitern.26
 Art. 1627
 
 Auszahlung der Altersleistungen
@@ -382,16 +369,11 @@ Abtretung und Verpfändung
 Das Vorsorgekapital oder der nicht fällige Leistungsanspruch kann weder verpfändet
 noch abgetreten werden. Vorbehalten bleiben die Artikel 22 und 22d FZG sowie die
 Artikel 30b BVG30 und 331d OR31.
-Art. 18
 
-Finanzierung
+23
+24
 
-1 Die Leistungen werden durch die eingebrachte Austrittsleistung finanziert.
-2 Aufwendungen für die zusätzliche Deckung der Risiken Tod und Invalidität kön-
-
-nen auf dem Vorsorgekapital erhoben oder durch zusätzliche Prämien finanziert
-werden.
-
+25
 26
 27
 28
@@ -404,6 +386,12 @@ werden.
 
 Fassung gemäss Anhang Ziff. 3 der V vom 27. Okt. 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 4643).
+Fassung gemäss Ziff. I 2 der V vom 29. Sept. 2006 über die Umsetzung des
+Partnerschaftsgesetzes vom 18. Juni 2004 in der beruflichen Alters-, Hinterlassenen- und
+Invalidenvorsorge, in Kraft seit 1. Jan. 2007 (AS 2006 4155).
+SR 831.40
+Fassung gemäss Anhang Ziff. 3 der V vom 27. Okt. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4643).
 Fassung gemäss Ziff. I der V vom 9. Dez. 1996 (AS 1996 3450).
 SR 831.40
 Fassung gemäss Ziff. I 2 der V vom 29. Sept. 2006 über die Umsetzung des
@@ -414,9 +402,18 @@ SR 220
 
 Freizügigkeitsverordnung
 
-Art. 19
+Art. 18
 
 831.425
+
+Finanzierung
+
+1 Die Leistungen werden durch die eingebrachte Austrittsleistung finanziert.
+2 Aufwendungen für die zusätzliche Deckung der Risiken Tod und Invalidität kön-
+
+nen auf dem Vorsorgekapital erhoben oder durch zusätzliche Prämien finanziert
+werden.
+Art. 19
 
 Anlagevorschriften für Freizügigkeitsstiftungen
 
@@ -454,26 +451,35 @@ der gesamte Versichertenbestand im Sinne von Artikel 24b Absatz 3 FZG.
 wortlich. Er sorgt insbesondere für die Beachtung der Bestimmungen der Datenschutzgesetzgebung und für die Datensicherheit.
 3 In das Register werden folgende Daten aufgenommen:
 
+32
+33
+34
+35
+
 a.
 
 Name und Vorname, Geburtsdatum und AHV-Versichertennummer der Versicherten; sowie
 
 b.
 
-der Name der Vorsorgeeinrichtungen oder der Einrichtungen, die für die betroffenen Versicherten Freizügigkeitskonten oder -policen führen.
+der Name der Vorsorgeeinrichtungen oder der Einrichtungen, die für die
+betroffenen Versicherten Freizügigkeitskonten oder -policen führen.
 
+SR 831.40
+SR 831.441.1
+SR 952.0
+Eingefügt durch Ziff. I der V vom 19. April 1999 (AS 1999 1773).
+
+7
+
+831.425
 Art. 19b
+
+Berufliche Alters-, Hinterlassenen- und Invalidenversicherung
 
 Einsicht in das Register
 
 Das Register kann eingesehen werden durch:
-
-32
-33
-34
-35
-36
-
 a.
 
 das Bundesamt für Sozialversicherungen36 (BSV);
@@ -482,19 +488,7 @@ b.
 
 die kantonalen Aufsichtsbehörden.
 
-SR 831.40
-SR 831.441.1
-SR 952.0
-Eingefügt durch Ziff. I der V vom 19. April 1999 (AS 1999 1773).
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
-
-7
-
-831.425
 Art. 19c
-
-Berufliche Alters-, Hinterlassenen- und Invalidenversicherung
 
 Meldepflicht
 
@@ -536,59 +530,40 @@ für die Zentralstelle 2. Säule aus den Beiträgen nach Artikel 16 der Verordnu
 
 cen führen, jeweils per Jahresende einen kostendeckenden Beitrag für die vermittelten Fälle erheben.
 
-3. Abschnitt: Schlussbestimmungen
-Art. 20
-
-Wirkungsanalyse
-
-Das BSV führt mit den Fachkreisen eine Analyse über die Wirkungen der Freizügigkeit bei den Versicherten, den Vorsorgeeinrichtungen und den Freizügigkeitseinrichtungen durch.
-Art. 21
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung vom 12. November 198638 über die Erhaltung des Vorsorgeschutzes und die Freizügigkeit wird aufgehoben.
+36
 37
 
 8
 
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 SR 831.432.1
 
 Freizügigkeitsverordnung
 
-Art. 22
-
 831.425
+
+3. Abschnitt: Schlussbestimmungen
+Art. 2038
+Art. 21
+
+Aufhebung bisherigen Rechts
+
+Die Verordnung vom 12. November 198639 über die Erhaltung des Vorsorgeschutzes und die Freizügigkeit wird aufgehoben.
+Art. 22
 
 Änderung bisherigen Rechts
 
-1. Die Verordnung vom 18. April 198439 über die berufliche Alters-,
+1. Die Verordnung vom 18. April 198440 über die berufliche Alters-,
 Hinterlassenen- und Invalidenvorsorge (BVV 2) wird wie folgt geändert:
 Art. 11 Abs. 3 Bst. a
 ...
-2. Die Verordnung vom 13. November 198540 über die steuerliche Abzugsberechtigung für Beiträge an anerkannte Vorsorgeformen (BVV 3)
+2. Die Verordnung vom 13. November 198541 über die steuerliche Abzugsberechtigung für Beiträge an anerkannte Vorsorgeformen (BVV 3)
 wird wie folgt geändert:
 Art. 3 Abs. 2 Bst. d
 ...
-Art. 23
-
-Übergangsbestimmung
-
-Die Kantonalbanken, welche Freizügigkeitskonten ausserhalb einer Stiftung führen,
-müssen diese Konten spätestens ein Jahr nach Inkrafttreten dieser Verordnung in
-eine Stiftung eingebracht haben.
-Art. 23a41
-
-Übergangsbestimmungen zur Änderung des FZG
-vom 18. Dezember 199842
-
-1 Die Vorsorgeeinrichtungen sowie die Einrichtungen, die Freizügigkeitskonten und
-
--policen führen, müssen ihre Meldepflicht nach den Artikel 24a und 24b Absätze 2
-und 3 FZG erstmals bis 31. Dezember 1999 erfüllt haben.
-2 Die im Zeitpunkt des Inkrafttretens dieser Änderung beim BSV hängigen Anfragen
-
-von Versicherten und Begünstigten (Art. 19d) sind zur weiteren Bearbeitung der
-Zentralstelle 2. Säule zu übertragen.
+Art. 2342
+Art. 23a43
 Art. 24
 
 Inkrafttreten
@@ -600,12 +575,18 @@ Diese Verordnung tritt am 1. Januar 1995 in Kraft.
 40
 41
 42
+43
 
+Aufgehoben durch Ziff. IV 48 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 [AS 1986 2008]
 SR 831.441.1. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 SR 831.461.3. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-Eingefügt durch Ziff. I der V vom 19. April 1999 (AS 1999 1773).
-AS 1999 1384 Ziff. III
+Aufgehoben durch Ziff. IV 48 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+Eingefügt durch Ziff. I der V vom 19. April 1999 (AS 1999 1773). Aufgehoben durch
+Ziff. IV 48 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit
+Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
 9
 

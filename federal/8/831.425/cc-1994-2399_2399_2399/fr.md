@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399"
 title: "Ordonnance du 3 octobre 1994 sur le libre passage dans la prévoyance professionnelle vieillesse, survivants et invalidité (Ordonnance sur le libre passage, OLP)"
 short: "OLP"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2399_2399_2399-20070101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2399_2399_2399-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ professionnelle vieillesse, survivants et invalidité
 831.425
 
 (Ordonnance sur le libre passage, OLP)
-du 3 octobre 1994 (Etat le 17 octobre 2006)
+du 3 octobre 1994 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 26 de la loi fédérale du 17 décembre 1993 sur le libre passage (LFLP)1,
@@ -51,7 +51,6 @@ Obligation de constater et de communiquer
 
 50 ans après le 1er janvier 1995 ou qui se marie ou conclut un partenariat enregistré
 après cette date la prestation de sortie à laquelle il a droit à ce moment-là.4
-2 Elle doit, en outre, déterminer pour chaque assuré:
 
 RO 1994 2399
 1
@@ -59,11 +58,11 @@ RS 831.42
 2
 RS 221.229.1
 3
-Nouvelle teneur selon le ch. I 2 de l’O du 29 sept. 2006 sur la mise en oeuvre de la loi du
+Nouvelle teneur selon le ch. I 2 de l’O du 29 sept. 2006 sur la mise en œuvre de la loi du
 18 juin 2004 sur le partenariat dans la prévoyance professionnelle vieillesse, survivants et
 invalidité, en vigueur depuis le 1er janv. 2007 (RO 2006 4155).
 4
-Nouvelle teneur selon le ch. I 2 de l’O du 29 sept. 2006 sur la mise en oeuvre de la loi du
+Nouvelle teneur selon le ch. I 2 de l’O du 29 sept. 2006 sur la mise en œuvre de la loi du
 18 juin 2004 sur le partenariat dans la prévoyance professionnelle vieillesse, survivants et
 invalidité, en vigueur depuis le 1er janv. 2007 (RO 2006 4155).
 
@@ -72,6 +71,8 @@ invalidité, en vigueur depuis le 1er janv. 2007 (RO 2006 4155).
 831.425
 
 Prévoyance professionnelle vieillesse, survivants et invalidité
+
+2 Elle doit, en outre, déterminer pour chaque assuré:
 
 a.
 
@@ -172,21 +173,12 @@ Art. 8
 Taux d’intérêt technique
 
 La marge du taux d’intérêt technique oscille entre 3,5 et 4,5 %.
-Art. 8a11
 
-Taux d’intérêt en cas de partage de la prestation de sortie
-à la suite d’un divorce ou de la dissolution judiciaire d’un partenariat
-enregistré12
-
-1 Lors du partage de la prestation de sortie en cas de divorce, conformément à
-
-l’art. 22 LFLP, le taux d’intérêt applicable aux prestations de sortie et de libre pas6
+6
 7
 8
 9
 10
-11
-12
 
 Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 27 oct. 2004, en vigueur depuis le
 1er janv. 2005 (RO 2004 4643).
@@ -196,11 +188,6 @@ RS 831.441.1
 Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 27 oct. 2004, en vigueur depuis le
 1er janv. 2005 (RO 2004 4643).
 RS 831.40
-Introduit par le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000
-(RO 1999 3604).
-Nouvelle teneur selon le ch. I 2 de l’O du 29 sept. 2006 sur la mise en oeuvre de la loi du
-18 juin 2004 sur le partenariat dans la prévoyance professionnelle vieillesse, survivants et
-invalidité, en vigueur depuis le 1er janv. 2007 (RO 2006 4155).
 
 3
 
@@ -208,7 +195,15 @@ invalidité, en vigueur depuis le 1er janv. 2007 (RO 2006 4155).
 
 Prévoyance professionnelle vieillesse, survivants et invalidité
 
-sage acquises au moment de la conclusion du mariage et aux versements uniques
+Art. 8a11
+
+Taux d’intérêt en cas de partage de la prestation de sortie
+à la suite d’un divorce ou de la dissolution judiciaire d’un partenariat
+enregistré12
+
+1 Lors du partage de la prestation de sortie en cas de divorce, conformément à
+
+l’art. 22 LFLP, le taux d’intérêt applicable aux prestations de sortie et de libre passage acquises au moment de la conclusion du mariage et aux versements uniques
 effectués jusqu’au moment du divorce correspond au taux minimal fixé à l’art. 12
 OPP 213. L’art. 65d, al. 4, LPP14 n’est pas applicable.15
 1bis L’al. 1 s’applique par analogie lors du partage de la prestation de sortie en cas de
@@ -232,6 +227,20 @@ compte de libre passage.
 
 compris d’éventuelles assurances complémentaires décès ou invalidité, qui sont
 affectées exclusivement et irrévocablement à la prévoyance et qui ont été conclues:
+
+11
+12
+
+13
+14
+15
+16
+
+17
+18
+
+4
+
 a.
 
 auprès d’une institution d’assurance soumise à la surveillance ordinaire des
@@ -241,6 +250,26 @@ b.
 
 auprès d’une institution d’assurance de droit public au sens de l’art. 67, al. 1,
 LPP18.
+
+Introduit par le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000
+(RO 1999 3604).
+Nouvelle teneur selon le ch. I 2 de l’O du 29 sept. 2006 sur la mise en oeuvre de la loi du
+18 juin 2004 sur le partenariat dans la prévoyance professionnelle vieillesse, survivants et
+invalidité, en vigueur depuis le 1er janv. 2007 (RO 2006 4155).
+RS 831.441.1
+RS 831.40
+Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 27 oct. 2004, en vigueur depuis le
+1er janv. 2005 (RO 2004 4643).
+Introduit par le ch. I 2 de l’O du 29 sept. 2006 sur la mise en oeuvre de la loi du
+18 juin 2004 sur le partenariat dans la prévoyance professionnelle vieillesse, survivants et
+invalidité, en vigueur depuis le 1er janv. 2007 (RO 2006 4155).
+Abrogé par le ch. 3 de l’annexe à l’O du 27 oct. 2004, avec effet au 1er janv. 2005
+(RO 2004 4643).
+RS 831.40
+
+Ordonnance sur le libre passage
+
+831.425
 
 3 Par comptes de libre passage, on entend des contrats spéciaux qui sont affectés
 
@@ -252,35 +281,7 @@ Réserves pour raisons de santé
 
 Les art. 14 LFLP et 331c du code des obligations (CO)19 sont applicables par analogie aux polices de libre passage ainsi qu’aux assurances complémentaires visées à
 l’art. 10, al. 3, deuxième phrase.
-
-13
-14
-15
-16
-
-17
-18
-19
-
-4
-
-RS 831.441.1
-RS 831.40
-Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 27 oct. 2004, en vigueur depuis le
-1er janv. 2005 (RO 2004 4643).
-Introduit par le ch. I 2 de l’O du 29 sept. 2006 sur la mise en oeuvre de la loi du
-18 juin 2004 sur le partenariat dans la prévoyance professionnelle vieillesse, survivants et
-invalidité, en vigueur depuis le 1er janv. 2007 (RO 2006 4155).
-Abrogé par le ch. 3 de l’annexe à l’O du 27 oct. 2004, avec effet au 1er janv. 2005
-(RO 2004 4643).
-RS 831.40
-RS 220
-
-Ordonnance sur le libre passage
-
 Art. 1220
-
-831.425
 
 Transmission
 
@@ -324,7 +325,23 @@ Art. 14
 Paiement en espèces
 
 L’art. 5 LFLP s’applique par analogie au paiement en espèces.
+19
+20
+21
+22
+
+RS 220
+Nouvelle teneur selon le ch. II de l’O du 27 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 3086).
+RS 831.40
+RS 220
+
+5
+
+831.425
 Art. 15
+
+Prévoyance professionnelle vieillesse, survivants et invalidité
 
 Bénéficiaires
 
@@ -335,40 +352,16 @@ a.
 
 en cas de survie, les assurés;
 
-b.23 en cas de décès, les personnes ci-après dans l’ordre suivant:
+b.23
+
+en cas de décès, les personnes ci-après dans l’ordre suivant:
 1.24 les survivants au sens des art. 19, 19a et 20 LPP25,
-20
-21
-22
-23
-24
-
-Nouvelle teneur selon le ch. II de l’O du 27 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 3086).
-RS 831.40
-RS 220
-Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 27 oct. 2004, en vigueur depuis le
-1er janv. 2005 (RO 2004 4643).
-Nouvelle teneur selon le ch. I 2 de l’O du 29 sept. 2006 sur la mise en oeuvre de la loi du
-18 juin 2004 sur le partenariat dans la prévoyance professionnelle vieillesse, survivants et
-invalidité, en vigueur depuis le 1er janv. 2007 (RO 2006 4155).
-
-5
-
-831.425
-2.
-
-3.
-4.
-
-Prévoyance professionnelle vieillesse, survivants et invalidité
-
-les personnes à l’entretien desquelles l’assuré subvenait de façon substantielle, ou la personne qui avait formé avec lui une communauté de
+2. les personnes à l’entretien desquelles l’assuré subvenait de façon substantielle, ou la personne qui avait formé avec lui une communauté de
 vie ininterrompue d’au moins cinq ans immédiatement avant le décès
 ou qui doit subvenir à l’entretien d’un ou de plusieurs enfants communs,
-les enfants du défunt qui ne remplissent pas les conditions de l’art. 20
+3. les enfants du défunt qui ne remplissent pas les conditions de l’art. 20
 LPP, les parents ou les frères et sœurs,
-les autres héritiers légaux, à l’exclusion des collectivités publiques.
+4. les autres héritiers légaux, à l’exclusion des collectivités publiques.
 
 2 L’assuré peut préciser dans le contrat les droits de chacun des bénéficiaires et
 
@@ -386,7 +379,36 @@ ordinaire de la retraite visé à l’art. 13, al. 1, LPP28 et au plus tard cinq
 
 que d’invalidité n’est pas assuré à titre complémentaire au sens de l’art. 10, al. 2 et
 3, deuxième phrase, la prestation de vieillesse lui est versée plus tôt, sur sa demande.
+
+23
+24
+
+25
+26
+27
+28
+29
+
+6
+
+Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 27 oct. 2004, en vigueur depuis le
+1er janv. 2005 (RO 2004 4643).
+Nouvelle teneur selon le ch. I 2 de l’O du 29 sept. 2006 sur la mise en oeuvre de la loi du
+18 juin 2004 sur le partenariat dans la prévoyance professionnelle vieillesse, survivants et
+invalidité, en vigueur depuis le 1er janv. 2007 (RO 2006 4155).
+RS 831.40
+Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 27 oct. 2004, en vigueur depuis le
+1er janv. 2005 (RO 2004 4643).
+Nouvelle teneur selon le ch. I de l’O du 9 déc. 1996 (RO 1996 3450).
+RS 831.40
+Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 27 oct. 2004, en vigueur depuis le
+1er janv. 2005 (RO 2004 4643).
+
+Ordonnance sur le libre passage
+
 Art. 1730
+
+831.425
 
 Cession et mise en gage
 
@@ -400,37 +422,7 @@ Financement
 2 Les frais résultant de la couverture supplémentaire des risques de décès et d’inva-
 
 lidité peuvent être prélevés sur le capital de prévoyance ou couverts par des cotisations supplémentaires.
-
-25
-26
-27
-28
-29
-30
-
-31
-32
-
-6
-
-RS 831.40
-Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 27 oct. 2004, en vigueur depuis le
-1er janv. 2005 (RO 2004 4643).
-Nouvelle teneur selon le ch. I de l’O du 9 déc. 1996 (RO 1996 3450).
-RS 831.40
-Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 27 oct. 2004, en vigueur depuis le
-1er janv. 2005 (RO 2004 4643).
-Nouvelle teneur selon le ch. I 2 de l’O du 29 sept. 2006 sur la mise en œuvre de la loi du
-18 juin 2004 sur le partenariat dans la prévoyance professionnelle vieillesse, survivants et
-invalidité, en vigueur depuis le 1er janv. 2007 (RO 2006 4155).
-RS 831.40
-RS 220
-
-Ordonnance sur le libre passage
-
 Art. 19
-
-831.425
 
 Dispositions en matière de placement pour les fondations
 de libre passage
@@ -467,6 +459,31 @@ les données de tous les assurés visés à de l’art. 24b, al. 3, LFLP.
 
 veille en particulier à l’observation des dispositions sur la protection des données et
 à la sécurité des données.
+30
+
+31
+32
+33
+34
+35
+36
+
+Nouvelle teneur selon le ch. I 2 de l’O du 29 sept. 2006 sur la mise en œuvre de la loi du
+18 juin 2004 sur le partenariat dans la prévoyance professionnelle vieillesse, survivants et
+invalidité, en vigueur depuis le 1er janv. 2007 (RO 2006 4155).
+RS 831.40
+RS 220
+RS 831.40
+RS 831.441.1
+RS 952.0
+Introduite par le ch. I de l’O du 19 avril 1999 (RO 1999 1773).
+
+7
+
+831.425
+
+Prévoyance professionnelle vieillesse, survivants et invalidité
+
 3 Le registre doit contenir:
 
 a.
@@ -499,22 +516,6 @@ Obligation d’annoncer
 
 polices de libre passage annoncent les assurés à la Centrale du 2e pilier, dans la
 mesure où elles ne peuvent plus atteindre la personne concernée.
-33
-34
-35
-36
-
-RS 831.40
-RS 831.441.1
-RS 952.0
-Introduite par le ch. I de l’O du 19 avril 1999 (RO 1999 1773).
-
-7
-
-831.425
-
-Prévoyance professionnelle vieillesse, survivants et invalidité
-
 2 Les institutions de prévoyance et les institutions qui gèrent des comptes ou des
 
 polices de libre passage et qui renoncent au contact périodique annoncent à la Centrale du 2e pilier les données de tous les assurés au moins une fois par année
@@ -548,84 +549,65 @@ moyen des cotisations visées à l’art. 16 de l’ordonnance du 22 juin 1998 s
 qui gèrent des comptes ou des polices de libre passage une cotisation couvrant les
 coûts qui résultent pour lui de la transmission de cas.
 
-Section 3
-
-Dispositions finales
-
-Art. 20
-
-Analyse des conséquences
-
-L’OFAS procède, de concert avec les experts, à une analyse des conséquences du
-libre passage sur les assurés, les institutions de prévoyance et sur les institutions de
-libre passage.
-Art. 21
-
-Abrogation du droit en vigueur
-
-L’ordonnance du 12 novembre 198638 sur le maintien de la prévoyance et le libre
-passage est abrogée.
-
 37
-38
 
 8
 
 RS 831.432.1
-[RO 1986 2008]
 
 Ordonnance sur le libre passage
 
-Art. 22
+Section 3
 
 831.425
+
+Dispositions finales
+
+Art. 2038
+Art. 21
+
+Abrogation du droit en vigueur
+
+L’ordonnance du 12 novembre 198639 sur le maintien de la prévoyance et le libre
+passage est abrogée.
+Art. 22
 
 Modification du droit en vigueur
 
 1. L’ordonnance du 18 avril 1984 sur la prévoyance professionnelle vieillesse,
-survivants et invalidité (OPP 2)39 est modifiée comme il suit:
+survivants et invalidité (OPP 2)40 est modifiée comme il suit:
 Art. 11, al. 3, let. a
 ...
 2. L’ordonnance du 13 novembre 1985 sur les déductions admises fiscalement pour
-les cotisations versées à des formes reconnues de prévoyance (OPP 3)40 est modifiée
+les cotisations versées à des formes reconnues de prévoyance (OPP 3)41 est modifiée
 comme il suit:
 Art. 3, al. 2, let. d
 ...
-Art. 23
-
-Disposition transitoire
-
-Les banques cantonales qui gèrent des comptes de libre passage en dehors d’une
-fondation de libre passage doivent transférer ces comptes dans une fondation, au
-plus tard une année après l’entrée en vigueur de la présente ordonnance.
-Art. 23a41
-
-Disposition transitoire relative à la modification de la LFLP
-du 18 décembre 199842
-
-1 Les institutions de prévoyance et les institutions qui gèrent des comptes ou des
-
-polices de libre passage doivent remplir pour la première fois d’ici au 31 décembre
-1999 leur obligation d’annoncer visée aux art. 24a et 24b, al. 2 et 3, LFLP.
-2 Les demandes des assurés et des bénéficiaires, pendantes auprès de l’OFAS au
-
-moment de l’entrée en vigueur de la présente modification (art. 19d), doivent être
-transmises à la Centrale du 2e pilier pour la poursuite de la procédure.
+Art. 2342
+Art. 23a43
 Art. 24
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1995.
 
+38
 39
 40
 41
 42
+43
 
+Abrogé par le ch. IV 48 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+[RO 1986 2008]
 RS 831.441.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 RS 831.461.3. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-Introduit par le ch. I de l’O du 19 avril 1999 (RO 1999 1773).
-RO 1999 1384 ch. III
+Abrogé par le ch. IV 48 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+Introduit par le ch. I de l’O du 19 avril 1999 (RO 1999 1773). Abrogé par le ch. IV 48 de
+l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au
+1er janv. 2008 (RO 2007 4477).
 
 9
 

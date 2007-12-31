@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399"
 title: "Ordinanza del 3 ottobre 1994 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l'invalidità (Ordinanza sul libero passaggio, OLP)"
 short: "OLP"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2399_2399_2399-20070101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2399_2399_2399-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ per la vecchiaia, i superstiti e l’invalidità
 831.425
 
 (Ordinanza sul libero passaggio, OLP)
-del 3 ottobre 1994 (Stato 17 ottobre 2006)
+del 3 ottobre 1994 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 26 della legge del 17 dicembre 19931 sul libero passaggio (LFLP);
@@ -98,7 +98,8 @@ Restituzione della prestazione d’uscita
 
 Se il nuovo istituto di previdenza deve restituire al precedente istituto prestazioni
 d’uscita secondo l’articolo 3 capoverso 2 LFLP, le eventuali riduzioni delle prestazioni a causa di sovraindennizzo possono non essere tenute in considerazione nel
-calcolo del valore attuale. Il valore attuale si calcola sulla base dei dati attuariali dell’istituto di previdenza soggetto a prestazione.
+calcolo del valore attuale. Il valore attuale si calcola sulla base dei dati attuariali
+dell’istituto di previdenza soggetto a prestazione.
 Art. 5
 
 Calcolo della prestazione d’uscita
@@ -532,7 +533,8 @@ Art. 19e
 
 Rapporti
 
-Nel suo rapporto annuale il Fondo di garanzia riferisce in merito all’attività dell’Ufficio centrale del 2° pilastro, segnatamente in merito alle richieste ricevute e al
+Nel suo rapporto annuale il Fondo di garanzia riferisce in merito all’attività
+dell’Ufficio centrale del 2° pilastro, segnatamente in merito alle richieste ricevute e al
 numero dei casi trattati o liquidati.
 Art. 19f
 
@@ -548,24 +550,22 @@ libero passaggio, alla fine di ogni anno civile, un contributo destinato a copri
 spese risultanti dai casi trasmessi.
 
 Sezione 3: Disposizioni finali
-Art. 20
-
-Analisi delle ripercussioni
-
-L’UFAS, in collaborazione con esperti, analizza le ripercussioni del libero passaggio
-sugli assicurati, sugli istituti di previdenza e sugli istituti di libero passaggio.
+Art. 2037
 Art. 21
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 12 novembre 198637 sul mantenimento della previdenza e del libero
+L’ordinanza del 12 novembre 198638 sul mantenimento della previdenza e del libero
 passaggio è abrogata.
 36
 37
+38
 
 8
 
 RS 831.432.1
+Abrogato dal n. IV 48 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 [RU 1986 2008]
 
 Libero passaggio – O
@@ -576,49 +576,35 @@ Art. 22
 
 Modifica del diritto vigente
 
-1. L’ordinanza del 18 aprile 198438 sulla previdenza professionale
+1. L’ordinanza del 18 aprile 198439 sulla previdenza professionale
 per la vecchiaia, i superstiti e l’invalidità (OPP 2) è modificata come segue:
 Art. 11 cpv. 3 lett. a
 ...
-2. L’ordinanza del 13 novembre 198539 sulla legittimazione alle deduzioni fiscali per
+2. L’ordinanza del 13 novembre 198540 sulla legittimazione alle deduzioni fiscali per
 i contributi a forme di previdenza riconosciute (OPP 3)
 è modificata come segue:
 Art. 3 cpv. 2 lett. d
 ...
-Art. 23
-
-Disposizione transitoria
-
-Le banche cantonali che gestiscono conti di libero passaggio fuori di una fondazione
-devono trasferirli in una fondazione, entro un anno dall’entrata in vigore della presente ordinanza.
-Art. 23a40
-
-Disposizioni transitorie relative alla modifica della LFLP
-del 18 dicembre 199841
-
-1 Gli istituti di previdenza e gli istituti che gestiscono conti e polizze di libero pas-
-
-saggio devono aver adempiuto il loro obbligo d’annuncio di cui agli articoli 24a e 24b
-capoversi 2 e 3 LFLP per la prima volta il 31 dicembre 1999.
-2 Le richieste di assicurati e beneficiari (art. 19d) pendenti presso l’UFAS al momento
-dell’entrata in vigore della presente modifica vanno trasmesse all’Ufficio centrale del
-2° pilastro per l’ulteriore trattazione.
-
+Art. 2341
+Art. 23a42
 Art. 24
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1995.
 
-38
 39
 40
 41
+42
 
 RS 831.441.1. Testo inserito nell’O menzionata.
 RS 831.461.3. Testo inserito nell’O menzionata.
-Introdotto dal n. I dell’O del 19 apr. 1999 (RU 1999 1773).
-RU 1999 1384 n. III
+Abrogato dal n. IV 48 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+Introdotto dal n. I dell’O del 19 apr. 1999 (RU 1999 1773). Abrogato dal n. IV 48 dell’O del
+22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal
+1° gen. 2008 (RU 2007 4477).
 
 9
 
