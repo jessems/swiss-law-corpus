@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "400"
 title: "Raumplanungs- und Baugesetz"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/9109/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/9110/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2515"
 format: "pdf"
 ---
@@ -107,7 +107,7 @@ Bundesgesetzes über die Raumplanung und achtet insbesondere darauf, dass:
 In der Volksabstimmung vom 15. März 1998 angenommen.
 GS 29.276, SGS 100
 
-79 - 1.9.2007
+80 - 1.1.2008
 
 §7
 Information und Mitwirkung der Bevölkerung
@@ -144,14 +144,15 @@ Das Konzept enthält Angaben über alle raumwirksamen Sachbereiche und
 deren wechselseitigen Verknüpfungen.
 1
 
-§9
-Kantonaler Richtplan
-1
-Der kantonale Richtplan zeigt:
-a. den Stand der Koordination aller wesentlichen raumwirksamen Tätigkeiten
-von Bund, Kanton und Gemeinden, soweit sie das Kantonsgebiet betreffen;
-b. die wesentlichen Bestandteile der künftigen räumlichen Ordnung des Kantonsgebietes, die als Vorgaben für die Regelung der Nutzung des Bodens
-(Nutzungsplanung) festgelegt werden.
+2
+
+Der Landrat genehmigt das kantonale Konzept der räumlichen Entwicklung und
+erlässt den kantonalen Richtplan sowie die kantonalen Spezialrichtpläne.
+3
+Kantonale Richtpläne unterstehen dem fakultativen Planungsreferendum.
+
+Ibis .1
+
 2
 
 Der kantonale Richtplan dient als Grundlage und Rahmen für die kommunale
@@ -172,19 +173,35 @@ Verfahren
 1
 Der Regierungsrat sorgt für die Ausarbeitung des kantonalen Konzepts der
 räumlichen Entwicklung, des kantonalen Richtplans sowie der kantonalen Spezialrichtpläne.
-79 - 1.9.2007
+80 - 1.1.2008
+
+Agglomerationsprogramm
+
+§ 11a 2
+Verkehrsinfrastrukturen in Agglomerationen
+Der Kanton erarbeitet ein Agglomerationsprogramm.
+2
+Er kann sich dazu mit anderen Kantonen zusammenschliessen oder sich an
+privat- oder öffentlich-rechtlichen Organisationen beteiligen oder solche gründen,
+die ein Agglomerationsprogramm erarbeiten.
+3
+Das Agglomerationsprogramm wird vom Regierungsrat beschlossen.
+
+1
+
+II.
+§9
+Kantonaler Richtplan
+1
+Der kantonale Richtplan zeigt:
+a. den Stand der Koordination aller wesentlichen raumwirksamen Tätigkeiten
+von Bund, Kanton und Gemeinden, soweit sie das Kantonsgebiet betreffen;
+b. die wesentlichen Bestandteile der künftigen räumlichen Ordnung des Kantonsgebietes, die als Vorgaben für die Regelung der Nutzung des Bodens
+(Nutzungsplanung) festgelegt werden.
 
 400
 
 4
-2
-
-Der Landrat genehmigt das kantonale Konzept der räumlichen Entwicklung und
-erlässt den kantonalen Richtplan sowie die kantonalen Spezialrichtpläne.
-3
-Kantonale Richtpläne unterstehen dem fakultativen Planungsreferendum.
-
-II.
 
 Kantonale Nutzungsplanung
 
@@ -212,9 +229,20 @@ Die kantonalen verdrängen die kommunalen Nutzungspläne, soweit sie zueinander 
 5
 Die kantonalen Nutzungspläne sind für jedermann verbindlich.
 § 13
-Verfahren
-Der Regierungsrat sorgt für die Ausarbeitung der kantonalen Nutzungspläne.
+1
 2
+
+Verfahren
+
+Ergänzung vom 21. Juni 2007 (GS 36.267), in Kraft seit 1. Januar 2008.
+Ergänzung vom 21. Juni 2007 (GS 36.267), in Kraft seit 1. Januar 2008.
+
+400
+
+5
+1
+
+Der Regierungsrat sorgt für die Ausarbeitung der kantonalen Nutzungspläne.
 Die kantonalen Nutzungspläne sind von der Bau- und Umweltschutzdirektion zu
 erlassen. Diejenigen, die sich nicht auf den kantonalen Richtplan oder einen
 kantonalen Spezialrichtplan stützen, sind vom Landrat zu genehmigen; ausgenommen von der Genehmigung durch den Landrat sind die Baulinien entlang der
@@ -226,16 +254,6 @@ Amtsblatt und auf andere geeignete Weise bekannt zu machen. Auswärts wohnende G
 Brief auf die Auflage hinzuweisen.
 4
 Innerhalb der Auflagefrist können bei der Bau- und Umweltschutzdirektion
-1
-
-400
-
-5
-
-400
-
-6
-
 schriftlich und begründet Einsprache erheben:
 a. die Gemeinden;
 b. die betroffenen Grundeigentümerinnen und Grundeigentümer;
@@ -243,14 +261,7 @@ c. kantonale Vereinigungen in Form einer juristischen Person, die sich nach
 den Statuten hauptsächlich und dauernd dem Natur- und Heimatschutz oder
 dem Umweltschutz widmen, und die seit mindestens fünf Jahren vor der
 Einspracheerhebung bestehen;
-
-te Bauweise, soweit dem nicht Interessen des Ortsbild- und Landschaftsschutzes
-oder andere übergeordnete Planungsziele entgegenstehen.
-3
-Die verdichtete Bauweise muss eine hohe Siedlungs- und Wohnqualität sowie
-eine gute Einfügung in die landschaftliche und bauliche Umgebung gewährleisten. Die verdichtete Bauweise ist sicherzustellen insbesondere durch:
-a. Quartierpläne
-b. Ausnahmeüberbauungen nach einheitlichem Plan.
+2
 
 5
 Die Einsprachen sind von der Bau- und Umweltschutzdirektion soweit als
@@ -258,8 +269,53 @@ möglich auf dem Wege der Verständigung zu erledigen. Über die unerledigten
 Einsprachen entscheidet der Regierungsrat als Beschwerdebehörde. Das Verfahren ist unter Vorbehalt von § 20 Absatz 2 des Verwaltungsverfahrensgesetzes
 vom 13. Juni 1988 1 kostenlos.2
 
+Bestandteilen der räumlichen Ordnung, insbesondere:
+a. zur Nutzungsstruktur, zur Gestaltung, zur Pflege und zum Schutz der Siedlung und der Landschaft;
+b. zu den Netzen und Anlagen des öffentlichen und privaten Verkehrs;
+c. zu den Netzen und Anlagen der Versorgung und der Entsorgung;
+d. zu den öffentlichen Werken und Anlagen.
 4
 
+I.
+
+Ortsplanung
+Kommunale Richtplanung
+
+§ 14
+Kommunaler Richtplan
+1
+Die Gemeinden können einen kommunalen Richtplan erlassen. Er zeigt in einer
+Gesamtschau die künftige räumliche Ordnung des ganzen Gemeindegebietes
+nach den Vorstellungen über die anzustrebende räumliche Entwicklung der
+Gemeinde.
+2
+Der kommunale Richtplan dient als Grundlage und konzeptioneller Rahmen für
+die kommunale Nutzungsplanung.
+3
+Der kommunale Richtplan macht generelle Angaben zu den wesentlichen
+1
+2
+
+GS 29.677, SGS 175
+Fassung vom 10. Juni 2004 (GS 35.302), in Kraft seit 1. Januar 2005.
+
+80 - 1.1.2008
+
+Der kommunale Richtplan ist für die Behörden verbindlich.
+
+§ 15
+Siedlungsentwicklung
+1
+Die Gemeinden sorgen für eine bedarfsgerechte und zweckmässige Siedlungsentwicklung.
+2
+Die Gemeinden fördern die Siedlungsentwicklung nach innen und die verdichtete Bauweise, soweit dem nicht Interessen des Ortsbild- und Landschaftsschutzes
+oder andere übergeordnete Planungsziele entgegenstehen.
+3
+Die verdichtete Bauweise muss eine hohe Siedlungs- und Wohnqualität sowie
+eine gute Einfügung in die landschaftliche und bauliche Umgebung gewährleisten. Die verdichtete Bauweise ist sicherzustellen insbesondere durch:
+a. Quartierpläne
+b. Ausnahmeüberbauungen nach einheitlichem Plan.
+4
 Die Gemeinden können im Richtplan grössere, nicht oder nur teilweise überbaute Gebiete bezeichnen, die im Interesse der verdichteten Bauweise nur mit einem
 Quartierplan überbaut werden sollen.
 
@@ -278,38 +334,23 @@ c. die Gestaltung von Fuss- und Radwegnetzen,
 d. den ökologischen Ausgleich und den Biotopverbund,
 e. die Förderung von durchlässig bewachsenen Plätzen,
 f. die lufthygienischen und klimaökologischen Aspekte.
-
 1
 
 C.
-I.
 
-Ortsplanung
-Kommunale Richtplanung
+400
 
-§ 14
-Kommunaler Richtplan
-1
-Die Gemeinden können einen kommunalen Richtplan erlassen. Er zeigt in einer
-Gesamtschau die künftige räumliche Ordnung des ganzen Gemeindegebietes
-nach den Vorstellungen über die anzustrebende räumliche Entwicklung der
-Gemeinde.
-2
-Der kommunale Richtplan dient als Grundlage und konzeptioneller Rahmen für
-die kommunale Nutzungsplanung.
-3
-Der kommunale Richtplan macht generelle Angaben zu den wesentlichen
-Bestandteilen der räumlichen Ordnung, insbesondere:
-a. zur Nutzungsstruktur, zur Gestaltung, zur Pflege und zum Schutz der Siedlung und der Landschaft;
-b. zu den Netzen und Anlagen des öffentlichen und privaten Verkehrs;
-c. zu den Netzen und Anlagen der Versorgung und der Entsorgung;
-d. zu den öffentlichen Werken und Anlagen.
-4
+6
 
-Der kommunale Richtplan ist für die Behörden verbindlich.
+400
+
+8
+
+400
 
 § 17
 Verfahren
+1
 Der Gemeinderat sorgt für die Ausarbeitung des kommunalen Richtplans.
 2
 Die Gemeindeversammlung bzw. der Einwohnerrat erlässt den kommunalen
@@ -317,14 +358,32 @@ Richtplan.
 3
 Der Regierungsrat genehmigt den kommunalen Richtplan, sofern die Interessen
 der Nachbargemeinden und des Kantons gewahrt bleiben.
-1
 
-§ 15
-Siedlungsentwicklung
-1
-Die Gemeinden sorgen für eine bedarfsgerechte und zweckmässige Siedlungsentwicklung.
+f.
+
+Zonen, deren Nutzung noch nicht bestimmt ist oder in denen eine Nutzung
+erst später zugelassen wird.
+
+7
+
 2
-Die Gemeinden fördern die Siedlungsentwicklung nach innen und die verdichte-
+
+Die Nutzungszonen können insbesondere durch Schutz- oder Gefahrenzonen
+überlagert werden.
+§ 20
+Bauzonen
+Die Bauzonen können insbesondere unterteilt werden in:
+a. Wohnzonen,
+b. Wohn- und Geschäftszonen,
+c. Kernzonen,
+d. Zentrumszonen,
+e. Gewerbezonen,
+f. Industriezonen,
+g. Zonen für öffentliche Werke und Anlagen,
+h. Zonen mit Quartierplanpflicht,
+i. Zonen für Sport- und Freizeitanlagen.
+
+1
 
 II.
 
@@ -334,22 +393,9 @@ Kommunale Nutzungsplanung
 
 Rahmennutzungsplanung
 
-1
-2
-
 § 18
-
-GS 29.677, SGS 175
-Fassung vom 10. Juni 2004 (GS 35.302), in Kraft seit 1. Januar 2005.
-
-79 - 1.9.2007
-
 Zonenpläne und Zonenreglemente (Zonenvorschriften)
-
-400
-
-8
-
+1
 Die Gemeinden erlassen Zonenvorschriften für das ganze Gemeindegebiet. Die
 Zonenvorschriften bestehen aus Zonenplänen und Zonenreglementen. Für
 einzelne Teile des Gemeindegebietes können Teilzonenpläne und Teilzonenreglemente erlassen werden, welche besondere Vorschriften enthalten.
@@ -366,15 +412,6 @@ Die Zonenreglemente können im Interesse eines harmonischen Strassen-, Ortsund L
 Farbgebung der Bauten und Anlagen sowie über die Bepflanzung, den ökologischen Ausgleich und den Biotopverbund enthalten.
 5
 Die Zonenvorschriften sind für jedermann verbindlich.
-
-f.
-g.
-h.
-i.
-
-7
-1
-
 § 19
 Nutzungszonen
 Es werden die folgenden Nutzungszonen unterschieden:
@@ -383,14 +420,6 @@ b. Grünzonen,
 c. Landwirtschaftszonen,
 d. Waldareal,
 e. Spezialzonen,
-f. Zonen, deren Nutzung noch nicht bestimmt ist oder in denen eine Nutzung
-erst später zugelassen wird.
-
-400
-Industriezonen,
-Zonen für öffentliche Werke und Anlagen,
-Zonen mit Quartierplanpflicht,
-Zonen für Sport- und Freizeitanlagen.
 
 2
 
@@ -415,6 +444,12 @@ zugelassen sind. Die Zonenvorschriften bestimmen Umfang und Art der Betriebe.
 
 1
 
+1
+
+Richtlinie des Instituts für Orts-, Regional- und Landesplanung der ETH Zürich.
+
+80 - 1.1.2008
+
 § 22
 Kernzonen und Zentrumszonen
 Kernzonen umfassen architektonisch und städtebaulich wertvolle Stadt- und
@@ -424,25 +459,9 @@ Zentrumszonen umfassen Gebiete, die zur Entwicklung von Orts- und Quartierzentre
 Betriebe.
 1
 
-2
+9
 
-Die Nutzungszonen können insbesondere durch Schutz- oder Gefahrenzonen
-überlagert werden.
-§ 20
-Bauzonen
-1
-Die Bauzonen können insbesondere unterteilt werden in:
-a. Wohnzonen,
-b. Wohn- und Geschäftszonen,
-c. Kernzonen,
-d. Zentrumszonen,
-e. Gewerbezonen,
-
-1
-
-Richtlinie des Instituts für Orts-, Regional- und Landesplanung der ETH Zürich.
-
-79 - 1.9.2007
+400
 
 § 23
 Gewerbezonen und Industriezonen
@@ -460,26 +479,27 @@ Die Gemeinden sorgen im Rahmen der Nutzungsplanung dafür, dass Gewerbeund Indus
 intensiv genutzt werden können.
 5
 In den Gewerbe- und Industriezonen sind ausschliesslich Wohnungen für
-
-1
-
-400
-
-10
-
 Betriebsinhaberinnen und Betriebsinhaber, für standortgebundenes und in
 beschränktem Umfang für betriebseigenes Personal zugelassen. Ausnahmsweise können zeitlich befristete provisorische Unterkünfte im Zusammenhang mit
 grösseren Bauvorhaben bewilligt werden.
 
-f.
-g.
+1
 
-9
+10
 
 400
-Deponiezonen;
-Aufforstungszonen.
 
+bauung freizuhalten sind. Sie dienen der Erholung, der Gliederung des Siedlungsraumes sowie dem ökologischen Ausgleich und dem Biotopverbund.
+§ 28
+Spezialzonen
+Spezialzonen umfassen Gebiete, die einer besonderen Nutzung dienen. Spezialzonen sind insbesondere:
+a. Rebbauzonen;
+b. Familiengartenzonen;
+c. Gärtnereizonen;
+d. Bauernhofzonen innerhalb des Siedlungsraumes;
+e. Abbauzonen zur Gewinnung von Steinen, Kies, Lehm, Sand usw.;
+f. Deponiezonen;
+g. Aufforstungszonen.
 § 29
 Schutzzonen und schützenswerte Einzelobjekte
 Schutzzonen umfassen Gebiete, die bestimmte im öffentlichen Interesse liegende Funktionen erfüllen. Die Nutzung muss auf das Schutzziel ausgerichtet sein.
@@ -514,33 +534,26 @@ Zusätzlich sind in beschränktem Umfange andere Nutzungen zulässig, sofern
 sie mit der Erfüllung der öffentlichen Aufgaben verträglich sind.
 § 25
 Zonen mit Quartierplanpflicht
-1
 Zonen mit Quartierplanpflicht umfassen Gebiete, in denen nur aufgrund eines
 Quartierplans gebaut werden darf.
 2
 Für Zonen mit Quartierplanpflicht können die Zonenvorschriften Bestimmungen
 über die quartierplanmässige Nutzung und Gestaltung enthalten.
+
+1
+
 § 26
 Zonen für Sport- und Freizeitanlagen
 Zonen für Sport- und Freizeitanlagen umfassen Gebiete, in denen insbesondere
 private Bauten und Anlagen für Sport und Freizeit errichtet werden dürfen.
 § 27
 Grünzonen
-Grünzonen umfassen Gebiete, die im öffentlichen Interesse dauernd vor Überbauung freizuhalten sind. Sie dienen der Erholung, der Gliederung des Siedlungsraumes sowie dem ökologischen Ausgleich und dem Biotopverbund.
-§ 28
-Spezialzonen
-Spezialzonen umfassen Gebiete, die einer besonderen Nutzung dienen. Spezialzonen sind insbesondere:
-a. Rebbauzonen;
-b. Familiengartenzonen;
-c. Gärtnereizonen;
-d. Bauernhofzonen innerhalb des Siedlungsraumes;
-e. Abbauzonen zur Gewinnung von Steinen, Kies, Lehm, Sand usw.;
-79 - 1.9.2007
+Grünzonen umfassen Gebiete, die im öffentlichen Interesse dauernd vor Über80 - 1.1.2008
 
 3
+
 Schützenswerte Einzelobjekte werden in den Zonenvorschriften bezeichnet und
 umschrieben.
-
 § 30
 Gefahrenzonen
 Gefahrenzonen umfassen Gebiete, die aus Sicherheitsgründen, namentlich
@@ -550,6 +563,11 @@ Verfahren
 1
 Die Zonenvorschriften werden durch die Gemeindeversammlung bzw. den
 Einwohnerrat erlassen. Sie sind während dreissig Tagen öffentlich aufzulegen.
+
+400
+
+11
+
 Die Auflage ist im Amtsblatt und auf andere geeignete Weise bekannt zu machen. Auswärts wohnende Grundeigentümerinnen und Grundeigentümer sind mit
 eingeschriebenem Brief auf die Auflage hinzuweisen.
 2
@@ -564,13 +582,8 @@ Einspracheerhebung bestehen.
 
 Die Einsprachen sind vom Gemeinderat soweit als möglich auf dem Wege der
 Verständigung zu erledigen. Über die unerledigten Einsprachen entscheidet der
-
-400
-
-11
-
 Regierungsrat als Beschwerdebehörde. Das Verfahren ist unter Vorbehalt von §
-20 Absatz 2 des Verwaltungsverfahrensgesetzes vom 13. Juni 19881 kostenlos.2
+20 Absatz 2 des Verwaltungsverfahrensgesetzes vom 13. Juni 1988 1 kostenlos.2
 4
 Die Gemeinden reichen mit dem Antrag zur Genehmigung der Zonenvorschriften den nach Bundesrecht vorgeschriebenen Bericht ein.
 5
@@ -603,6 +616,18 @@ Die Gemeinden sorgen insbesondere dafür, dass die Bauzonen nach dem
 voraussichtlichen Bedarf in angemessenen Etappen erschlossen werden.
 3
 Die Erschliessungsplanung sorgt dafür, dass die einzelnen Bauparzellen
+1
+2
+
+GS 29.677, SGS 175
+Fassung vom 10. Juni 2004 (GS 35.302), in Kraft seit 1. Januar 2005.
+
+80 - 1.1.2008
+
+12
+
+400
+
 zweckmässig und haushälterisch genutzt werden können.
 § 34
 Kommunale Strassennetzpläne
@@ -613,13 +638,9 @@ Die kommunalen Strassennetzpläne enthalten die bestehenden, die zu korrigierend
 sehen insbesondere vor:
 a. Anschlussbereiche an die Kantonsstrassen,
 b. Anschlussbereiche der Feinerschliessung,
+c. Verkehrsberuhigungszonen.
 
-400
-
-12
-c.
-
-Verkehrsberuhigungszonen.
+1
 
 3
 
@@ -632,7 +653,6 @@ Bestimmungen über die Bausperre und die Planungszone.
 5
 Kommunale Strassennetzpläne sind gleichzeitig mit den Zonenvorschriften zu
 erlassen oder nötigenfalls anzupassen.
-
 § 35
 Bau- und Strassenlinienpläne
 Bau- und Strassenlinienpläne konkretisieren die im kommunalen Strassennetzplan vorgesehenen Verkehrsflächen, legen die Feinerschliessung für neue
@@ -653,19 +673,12 @@ Erschliessungsreglemente
 Die Gemeinden erlassen Erschliessungsreglemente, in denen insbesondere die
 Art und die Funktion der Erschliessungsanlagen, die Trägerschaft, die Eigentumsverhältnisse, die Finanzierung und der Unterhalt geregelt werden.
 
+400
+
+13
 3.
 
 Sondernutzungsplanung (Quartierplanung)
-
-1
-
-1
-2
-
-GS 29.677, SGS 175
-Fassung vom 10. Juni 2004 (GS 35.302), in Kraft seit 1. Januar 2005.
-
-79 - 1.9.2007
 
 § 37
 Zweck
@@ -674,16 +687,29 @@ Quartierpläne bezwecken eine haushälterische Nutzung sowie eine architektonisc
 Wohnbedürfnisse der Bevölkerung ausgerichtete Überbauung eines zusammenhängenden Teilgebietes der Bauzonenfläche.
 2
 Die Erstellung eines Quartierplans kann von den beteiligten Grundeigentümerinnen bzw. Grundeigentümern oder von der Gemeinde veranlasst werden.
-§ 38
 
-Inhalt
-
-13
+14
 
 400
 
+§ 41
+Ordentliches Verfahren
+Die Gemeindeversammlung bzw. der Einwohnerrat erlässt nach dem Verfahren
+über die Aufstellung der Zonenvorschriften:
+a. Quartierpläne innerhalb von Zonen mit Quartierplanpflicht, für welche die
+Zonenvorschriften keine Bestimmungen über die quartierplanmässige Nutzung und Gestaltung enthalten;
+b. Quartierpläne ausserhalb von Zonen mit Quartierplanpflicht.
+§ 42
+Vereinfachtes Verfahren
+Der Gemeinderat erlässt den Quartierplan, sofern die Zonenvorschriften Bestimmungen über Art und Mass der quartierplanmässigen Nutzung und Gestaltung sowie über die verkehrsmässige Erschliessung enthalten.
+2
+Für das Verfahren gelten im übrigen die Bestimmungen über das ordentliche
+Quartierplanverfahren.
 1
 
+§ 38
+Inhalt
+1
 Quartierpläne legen für neu zu überbauende oder überbaute Quartiere die Vorschriften für die Nutzung und Überbauung bzw. für die Erneuerung und Erhaltung
 fest.
 2
@@ -710,26 +736,9 @@ Quartierpläne können von den Zonenvorschriften und der Erschliessungsplanung a
 Zonenvorschriften, Strassennetz- sowie Bau- und Strassenlinienpläne gelten als
 aufgehoben, soweit sie im Widerspruch zu einem rechtskräftigen Quartierplan
 stehen.
-§ 41
-Ordentliches Verfahren
-Die Gemeindeversammlung bzw. der Einwohnerrat erlässt nach dem Verfahren
-über die Aufstellung der Zonenvorschriften:
-a. Quartierpläne innerhalb von Zonen mit Quartierplanpflicht, für welche die
-Zonenvorschriften keine Bestimmungen über die quartierplanmässige Nutzung und Gestaltung enthalten;
-b. Quartierpläne ausserhalb von Zonen mit Quartierplanpflicht.
-§ 42
-Vereinfachtes Verfahren
-1
-Der Gemeinderat erlässt den Quartierplan, sofern die Zonenvorschriften Be79 - 1.9.2007
 
-14
+80 - 1.1.2008
 
-400
-
-stimmungen über Art und Mass der quartierplanmässigen Nutzung und Gestaltung sowie über die verkehrsmässige Erschliessung enthalten.
-2
-Für das Verfahren gelten im übrigen die Bestimmungen über das ordentliche
-Quartierplanverfahren.
 § 43
 Eigentumsverhältnisse
 Für Quartierpläne innerhalb von Zonen mit Quartierplanpflicht gilt:
@@ -751,34 +760,32 @@ b. Wird der Quartierplan von der Gemeinde veranlasst, muss ihm eine Mehrheit
 von Grundeigentümerinnen und Grundeigentümern zustimmen, die zusammen über mindestens 2/3 der Quartierplanfläche verfügt. Die Eigentumsverhältnisse sowie weitere Rechte und Pflichten werden vom Gemeinderat
 nach den Bestimmungen über die Durchführung der Baulandumlegung
 festgelegt.
-
 § 44
 Übernahme des Grundstückes
 Grundeigentümerinnen und Grundeigentümer, die gegen den Quartierplan
 Einsprache erhoben haben, können innert eines Jahres nach Eintritt der Rechtskraft des Quartierplans von der Gemeinde die Übernahme ihrer im betroffenen
 Gebiet liegenden Grundstücke verlangen.
-2
-Art und Höhe der Entschädigung werden im Streitfall vom Enteignungsgericht
-festgesetzt.
-1
-
-§ 45
-Baulandumlegung im Quartierplanverfahren
-Für die Regelung der Eigentumsverhältnisse sowie weiterer Rechte und Pflichten und für die Ausscheidung und Abtretung des für Verkehrsflächen sowie
-öffentliche Werke und Anlagen benötigten Landes gelten sinngemäss die Bestimmungen über die Baulandumlegung.
-2
-Einsprachen gegen die Neuzuteilung können während der Auflage des Quartierplans geltend gemacht werden.
 
 1
 
 400
 
 15
-3
+2
 
+Art und Höhe der Entschädigung werden im Streitfall vom Enteignungsgericht
+festgesetzt.
+§ 45
+Baulandumlegung im Quartierplanverfahren
+Für die Regelung der Eigentumsverhältnisse sowie weiterer Rechte und Pflichten und für die Ausscheidung und Abtretung des für Verkehrsflächen sowie
+öffentliche Werke und Anlagen benötigten Landes gelten sinngemäss die Bestimmungen über die Baulandumlegung.
+2
+Einsprachen gegen die Neuzuteilung können während der Auflage des Quartierplans geltend gemacht werden.
+3
 Die Planungskosten werden, sofern nichts anderes vereinbart wird, nach Abzug
 allfälliger Beiträge der öffentlichen Hand, auf die beteiligten Grundeigentümerinnen und Grundeigentümer verteilt. Dabei ist das für Baulandumlegungen
 geltende Verfahren sinngemäss anzuwenden.
+1
 
 § 46
 Genehmigung
@@ -787,33 +794,6 @@ Die Quartierpläne bedürfen zu ihrer Gültigkeit der Genehmigung des Regierungs
 2
 Die Genehmigung wird nur erteilt, wenn die Regelung der Eigentumsverhältnisse sowie weiterer Rechte und Pflichten in einem Quartierplanvertrag oder in
 einem Baulandumlegungsverfahren hinreichend sichergestellt sind.
-
-400
-
-16
-1
-
-Die Zonenvorschriften können vorsehen, dass der Gemeinderat bei Überbauungen nach einheitlichem Plan im Baubewilligungsverfahren Ausnahmen, unter
-anderem von den Bebauungs- und Nutzungsziffern, der Gebäudelänge und der
-Gebäudehöhe im Sinne der verdichteten Bauweise gestatten kann, sofern eine
-hohe Wohnqualität und gute Einfügung in die landschaftliche und bauliche
-Umgebung gewährleistet sind.
-2
-Die Zonenvorschriften regeln die Mindestfläche für eine solche Überbauung und
-legen die maximal zulässigen Abweichungen von den für dieses Gebiet geltenden Zonenvorschriften fest.
-
-§ 51
-Gebiete für neue Verkaufseinheiten
-Neue Verkaufseinheiten für Waren des täglichen und periodischen Bedarfs bis
-zu 1000m 2 Nettoladenfläche sind in den Wohn-, Wohn- und Geschäfts-, Kernund Zentrumszonen zulässig.
-2
-Verkaufseinheiten mit mehr als 1000m 2 Nettoladenfläche sind quartierplanpflichtig und unter Berücksichtigung der Grundsätze der kantonalen und kommunalen
-Raumordnung in allen Bauzonenarten zugelassen.
-3
-Der Regierungsrat regelt in der Verordnung das Verfahren, die Berechnung der
-Nettoladenfläche und die Erschliessungsvoraussetzungen.
-1
-
 § 47
 Änderung und Aufhebung des Quartierplans
 Änderungen des Quartierplans können nur im Verfahren durchgeführt werden,
@@ -831,21 +811,20 @@ der Gemeinde oder anderer am Quartierplan beteiligter Personen vom Regierungsrat
 
 4.
 
-§ 52
-Musterreglemente
-Der Regierungsrat erstellt Musterreglemente für die Nutzungs- und Erschliessungsplanung, wobei u.a. Darstellungen, Definitionen und Berechnungsweisen
-in der Verordnung festgelegt werden.
-
 Spezielle Bestimmungen
-D.
 
 § 48
 Nutzungskonzentration
 Die Gemeinden können bei der Aufhebung eines Teils einer Bauzone die wegfallende Nutzung über Teilzonen- oder Quartierpläne durch Nutzungskonzentration
 auf den verbleibenden Teil der Bauzone verlagern.
+80 - 1.1.2008
+
+400
+
+16
+
 § 49
 Kommunale Baulinien
-1
 Die Gemeinden können im Rahmen ihrer Nutzungsplanung Baulinien festlegen,
 sofern nicht der Kanton zuständig ist oder der Kanton auf die Festlegung von
 Baulinien verzichtet.
@@ -853,11 +832,39 @@ Baulinien verzichtet.
 Die Gemeinden können hinter den kantonalen Baulinien eigene legen.
 3
 Das Verfahren richtet sich nach den Bestimmungen über den Erlass der Zonenvorschriften.
+
+1
+
 § 50
-
 Ausnahmeüberbauung nach einheitlichem Plan
+Die Zonenvorschriften können vorsehen, dass der Gemeinderat bei Überbauungen nach einheitlichem Plan im Baubewilligungsverfahren Ausnahmen, unter
+anderem von den Bebauungs- und Nutzungsziffern, der Gebäudelänge und der
+Gebäudehöhe im Sinne der verdichteten Bauweise gestatten kann, sofern eine
+hohe Wohnqualität und gute Einfügung in die landschaftliche und bauliche
+Umgebung gewährleistet sind.
+2
+Die Zonenvorschriften regeln die Mindestfläche für eine solche Überbauung und
+legen die maximal zulässigen Abweichungen von den für dieses Gebiet geltenden Zonenvorschriften fest.
 
-79 - 1.9.2007
+1
+
+§ 51
+Gebiete für neue Verkaufseinheiten
+1
+Neue Verkaufseinheiten für Waren des täglichen und periodischen Bedarfs bis
+zu 1000m 2 Nettoladenfläche sind in den Wohn-, Wohn- und Geschäfts-, Kernund Zentrumszonen zulässig.
+2
+Verkaufseinheiten mit mehr als 1000m 2 Nettoladenfläche sind quartierplanpflichtig und unter Berücksichtigung der Grundsätze der kantonalen und kommunalen
+Raumordnung in allen Bauzonenarten zugelassen.
+3
+Der Regierungsrat regelt in der Verordnung das Verfahren, die Berechnung der
+Nettoladenfläche und die Erschliessungsvoraussetzungen.
+§ 52
+Musterreglemente
+Der Regierungsrat erstellt Musterreglemente für die Nutzungs- und Erschliessungsplanung, wobei u.a. Darstellungen, Definitionen und Berechnungsweisen
+in der Verordnung festgelegt werden.
+
+D.
 
 Vorsorgliche Massnahmen zur Sicherung der Raumplanung
 
@@ -866,6 +873,13 @@ Planungszonen
 Während der Zeit, in welcher der Erlass oder die Änderung von Richt- und
 Nutzungsplänen und den dazugehörigen Reglementen vorbereitet wird, können
 Planungszonen für das ganze Gemeindegebiet, Teile davon oder einzelne
+
+1
+
+400
+
+17
+
 Parzellen beschlossen werden, um Vorkehren zu verhindern, welche die Verwirklichung der laufenden Planung verunmöglichen oder erschweren könnten.
 2
 Der Beschluss über die Planungszonen umschreibt, welche baubewilligungspflichtigen Vorkehren während der Dauer der Planungszone zu unterlassen sind.
@@ -874,36 +888,29 @@ Das Verfahren für den Erlass der Planungszonen ist wie folgt geregelt:
 a. Die Bau- und Umweltschutzdirektion erlässt Planungszonen, soweit sie der
 Sicherung und Durchführung der kantonalen Richt- und Nutzungsplanung
 dienen. Der Gemeinderat erlässt Planungszonen zur Sicherung und Durchführung der kommunalen Richt- und Nutzungsplanung.
-
-1
-
-17
+b. Der Erlass der Planungszonen ist öffentlich bekanntzumachen und den
+betroffenen Grundeigentümerinnen und Grundeigentümern sowie den Inhaberinnen und Inhabern von Baurechten schriftlich mitzuteilen.
+c. Gegen die Planungszone kann innert zehn Tagen beim Regierungsrat Beschwerde erhoben werden. Der Beschwerde kommt keine aufschiebende
+Wirkung zu.
 
 400
 
 18
 
-400
-
-b.
-
-Der Erlass der Planungszonen ist öffentlich bekanntzumachen und den
-betroffenen Grundeigentümerinnen und Grundeigentümern sowie den Inhaberinnen und Inhabern von Baurechten schriftlich mitzuteilen.
-Gegen die Planungszone kann innert zehn Tagen beim Regierungsrat Beschwerde erhoben werden. Der Beschwerde kommt keine aufschiebende
-Wirkung zu.
-
-b.
-
-als Begleitmassnahme zur Nutzungsplanung, etwa bei der Nutzungskonzentration im Teilzonen- oder Quartierplanverfahren;
-zur Erschliessung von Land für Wohn-, Gewerbe- und Industriebauten;
-zur Erneuerung von bereits bestehenden Quartieren;
-zur Ausscheidung von Land für Werke und Anlagen, die zur Erfüllung öffentlicher Aufgaben erstellt werden sollen.
-
-c.
-
-c.
-d.
-e.
+§ 55
+Zweck
+1
+Mit der Baulandumlegung wird die bestehende Parzellenordnung auf die Nutzungsplanung abgestimmt.
+2
+Grundstücke sind in der Weise neu zu bilden, dass sie sich in Lage, Form und
+Grösse für eine recht- und zweckmässige bauliche Nutzung eignen.
+3
+Die Baulandumlegung dient insbesondere:
+a. zur Realisierung der rechtskräftigen Nutzungsplanung;
+b. als Begleitmassnahme zur Nutzungsplanung, etwa bei der Nutzungskonzentration im Teilzonen- oder Quartierplanverfahren;
+c. zur Erschliessung von Land für Wohn-, Gewerbe- und Industriebauten;
+d. zur Erneuerung von bereits bestehenden Quartieren;
+e. zur Ausscheidung von Land für Werke und Anlagen, die zur Erfüllung öffentlicher Aufgaben erstellt werden sollen.
 
 4
 
@@ -932,9 +939,10 @@ Sofern nach Ablauf der Bausperre keine Planungszone erlassen wird, behandelt
 die Baubewilligungsbehörde das Baugesuch weiter.
 1
 
-Zweiter Teil: Baulandumlegung und Grenzmutationen
-A.
-
+§ 56
+Umlegungsgebiet
+Das Umlegungsgebiet umfasst Grundstücke in der Bauzone. Es können auch
+anstossende Grundstücke ausserhalb der Bauzone zur Arrondierung und Entflechtung einbezogen werden.
 § 57
 Information
 Der Gemeinderat informiert die Grundeigentümerinnen und Grundeigentümer
@@ -956,36 +964,29 @@ c. er es selbst als zweckmässig erachtet.
 
 2
 
-Der Beschluss, eine Baulandumlegung einzuleiten, kann nur zusammen mit
-dem Umlegungsperimeter angefochten werden.
+Zweiter Teil: Baulandumlegung und Grenzmutationen
+A.
 
 Grundsätze der Baulandumlegung
 
-§ 55
-Zweck
-1
-Mit der Baulandumlegung wird die bestehende Parzellenordnung auf die Nutzungsplanung abgestimmt.
-2
-Grundstücke sind in der Weise neu zu bilden, dass sie sich in Lage, Form und
-Grösse für eine recht- und zweckmässige bauliche Nutzung eignen.
-3
-Die Baulandumlegung dient insbesondere:
-a. zur Realisierung der rechtskräftigen Nutzungsplanung;
-
-1
-
-§ 56
-Umlegungsgebiet
-Das Umlegungsgebiet umfasst Grundstücke in der Bauzone. Es können auch
-anstossende Grundstücke ausserhalb der Bauzone zur Arrondierung und Entflechtung einbezogen werden.
-
-Vom Bund genehmigt am 22. Juni 1998.
-
-79 - 1.9.2007
-
+Der Beschluss, eine Baulandumlegung einzuleiten, kann nur zusammen mit
+dem Umlegungsperimeter angefochten werden.
 § 59
 Umlegungsperimeter
 Nachdem der Gemeinderat die in Frage kommenden Grundeigentümerinnen
+
+1
+
+1
+
+Vom Bund genehmigt am 22. Juni 1998.
+
+80 - 1.1.2008
+
+19
+
+400
+
 und Grundeigentümer angehört hat, bestimmt er innerhalb von drei Monaten seit
 dem Einleitungsbeschluss den Umlegungsperimeter und gibt ihn der zuständigen
 kantonalen Behörde zur Vorprüfung.
@@ -996,12 +997,6 @@ betroffenen Grundeigentümerinnen und Grundeigentümer werden mit eingeschrieben
 3
 Grundeigentümerinnen und Grundeigentümer, deren Grundstücke innerhalb des
 Umlegungsperimeters oder daran angrenzend liegen, können innerhalb der
-1
-
-400
-
-19
-
 Auflagefrist beim Regierungsrat schriftlich und begründet Beschwerde erheben.
 Das Verfahren ist unter Vorbehalt von § 20 Absatz 2 des Verwaltungsverfahrensgesetzes vom 13. Juni 1988 1 kostenlos. Sobald über die Beschwerde rechtskräftig entschieden ist, gilt die Baulandumlegung als beschlossen.2
 4
@@ -1028,39 +1023,42 @@ eine Vollzugskommission als ausführendes Organ sowie eine Schätzungskommission
 4
 Den beiden Kommissionen dürfen nicht die gleichen Mitglieder angehören. Die
 an der Baulandumlegung beteiligten Grundeigentümerinnen und Grundeigentümer dürfen nicht in die Schätzungskommission gewählt werden.
+
 1
 
 § 62
 Massnahmen zur Sicherung der Baulandumlegung
 Nach Einleitung des Baulandumlegungsverfahrens kann der Gemeinderat über
 das Umlegungsgebiet eine Planungszone beschliessen oder Bausperren beantragen.
+
+1
+
+1
 2
+3
+
+GS 29.677, SGS 175
+Fassung vom 10. Juni 2004 (GS 35.302), in Kraft seit 1. Januar 2005.
+Vom Bund genehmigt am 22. Juni 1998.
+
+80 - 1.1.2008
+
+400
+
+20
+2
+
 Ist der Umlegungsperimeter rechtskräftig, dürfen an den Grundstücken des
 Umlegungsgebietes ohne Zustimmung der Vollzugskommission und der zuständigen kantonalen Behörde weder tatsächliche noch rechtliche Änderungen
 vorgenommen werden, welche die Baulandumlegung erschweren könnten
 (Umlegungsbann).
 
-1
-
 C.
-1
-2
-3
 
 Durchführung der Baulandumlegung
-GS 29.677, SGS 175
-Fassung vom 10. Juni 2004 (GS 35.302), in Kraft seit 1. Januar 2005.
-Vom Bund genehmigt am 22. Juni 1998.
-
-79 - 1.9.2007
-
-20
-
-400
 
 § 63
 Neuzuteilung
-1
 Neu zugeteilt werden die eingebrachten Flächen nach Abzug der benötigten
 Flächen für den Gemeinbedarf wie Verkehrsanlagen, Spielplätze, Freizeitanlagen
 und weitere, den gemeinsamen Bedürfnissen des Umlegungsgebietes dienenden
@@ -1080,9 +1078,10 @@ c. die rechtsgültigen Daten der amtlichen Vermessung;
 d. die Eintragung im Grundbuch;
 e. die wertbestimmenden Faktoren wie Baugrund, Vorzugslage oder besondere
 Investitionen.
+1
+
 § 64
 Wertausgleich
-1
 Durch Boden nicht ausgleichbare Mehr- oder Minderwerte sind in Geld auszugleichen.
 2
 Dinglich Berechtigten, welchen aus der Baulandumlegung ein besonderer
@@ -1091,9 +1090,17 @@ Erwächst ihnen ein besonderer Nachteil, werden sie entschädigt.
 3
 Grundeigentümerinnen und Grundeigentümer, deren Anteil an der Verteilungsfläche nicht ausreicht, um ein Grundstück zu bilden, welches sich zur zonen- oder
 quartierplanmässigen Überbauung eignet, haben keinen Anspruch auf Neuzuteilung von Land. Sie erhalten stattdessen volle Entschädigung in Geld.
+1
+
 § 65
 Flächen für den Gemeinbedarf
+1
 Flächen für Verkehrsanlagen, die der Erschliessung der einzelnen Grundstücke
+
+21
+
+400
+
 im Umlegungsgebiet dienen und Kinderspielplätze, die den Bedürfnissen der
 Bevölkerung im Umlegungsgebiet dienen, sind entweder dem Gemeinwesen
 entschädigungslos abzutreten oder unentgeltlich als Anmerkungsgrundstücke
@@ -1103,13 +1110,6 @@ Zu den Verkehrsanlagen zählen insbesondere die Strassen sowie die gemäss
 Strassengesetz dazugehörenden Anlagen.
 3
 Weitergehende Abtretungen für Flächen des Gemeinbedarfs hat das Gemeinwesen voll zu entschädigen.
-
-1
-
-21
-
-400
-
 § 66
 Massgebender Wert
 1
@@ -1148,27 +1148,21 @@ Schätzungskommission aufgelegt, welche für die Neuzuteilung massgebend
 sind.
 4
 Dinglich Berechtigte, welche von der Baulandumlegung unmittelbar betroffen
+
+1
+
+80 - 1.1.2008
+
+400
+
+22
+
 sind, können innert der Auflagefrist bei der Vollzugskommission schriftlich und
 begründet Einsprache erheben. Die eingegangenen Einsprachen erledigt die
 Vollzugskommission soweit als möglich auf dem Wege der Verständigung. Über
 unerledigte Einsprachen entscheidet der Regierungsrat. Das Verfahren ist unter
 Vorbehalt von § 20 Absatz 2 des Verwaltungsverfahrensgesetzes vom 13. Juni
 19881 kostenlos.2
-
-1
-
-1
-2
-
-GS 29.677, SGS 175
-Fassung vom 10. Juni 2004 (GS 35.302), in Kraft seit 1. Januar 2005.
-
-79 - 1.9.2007
-
-400
-
-22
-
 § 70
 Genehmigung und Eintrag im Grundbuch
 1
@@ -1182,6 +1176,7 @@ Der genehmigte Neuzuteilungsplan bildet den Rechtsgrundausweis für die
 Eintragung des neuen Besitzstandes in das Grundbuch.
 § 71
 Ausgleichszahlungen und Umlegungskosten (Kostenverteiler)
+1
 Nach Genehmigung der Neuzuteilung legt die Schätzungskommission den
 Kostenverteiler unter Anzeige an die Betroffenen während dreissig Tagen auf.
 2
@@ -1201,49 +1196,68 @@ abgetreten werden.
 Die Betroffenen können innert der Auflagefrist bei der Schätzungskommission
 schriftlich und begründet Einsprache erheben. Die eingegangenen Einsprachen
 erledigt die Schätzungskommission soweit als möglich auf dem Wege der Verständigung. Über unerledigte Einsprachen entscheidet das Enteignungsgericht.
-1
 
 D.
 
+1
+2
+
 Vereinfachtes Verfahren
+
+GS 29.677, SGS 175
+Fassung vom 10. Juni 2004 (GS 35.302), in Kraft seit 1. Januar 2005.
+
+400
+
+24
+
+400
 
 § 72
 Grenzregulierung
+1
 Wird die zweckmässige Überbauung nur eines Grundstücks oder nur einer
 Gruppe von Grundstücken infolge ungünstigen Grenzverlaufs erschwert oder
 verunmöglicht, so kann zur Grenzverbesserung eine Baulandumlegung im
 vereinfachten Verfahren (Grenzregulierung) gemäss dem Wohnbau- und Eigentumsförderungsgesetz des Bundes1 durchgeführt werden.
 2
 Die interessierte Grundeigentümerin bzw. der interessierte Grundeigentümer
-kann beim Gemeinderat die Mitwirkung der Eigentümerinnen bzw. der Eigentü-
-
-1
-
-1
-
-SR 843, Art. 7-11 WEG
-
-400
-
-23
-
-mer der anstossenden Grundstücke verlangen.
+kann beim Gemeinderat die Mitwirkung der Eigentümerinnen bzw. der Eigentümer der anstossenden Grundstücke verlangen.
 3
 Der Gemeinderat beschliesst nach Anhörung der betroffenen dinglich Berechtigten ohne Auflageverfahren über die Einleitung einer Grenzregulierung, über den
 neuen Grenzverlauf und über allfällige Ausgleichszahlungen. Dieser Beschluss
 kann beim Regierungsrat angefochten werden.
 
-dung der Bewilligungsbehörde hin im Grundbuch anzumerken.1
+a.
+b.
+
+die Grenzen zwischen Grundstücken durch Vereinbarung neu festgelegt,
+Grundstücke einer Grundeigentümerin oder eines Grundeigentümers vereinigt oder
+ein Grundstück einer Grundeigentümerin oder eines Grundeigentümers in
+mehrere Grundstücke aufgeteilt.
+
+23
+
+c.
+
+2
+Durch Grenzmutationen darf kein Zustand herbeigeführt werden, welcher der
+Nutzungsplanung und den Bauvorschriften widerspricht.
+3
+Der Regierungsrat regelt in der Verordnung, in welchen Fällen Grenzmutationen
+der Bewilligung einer kantonalen Behörde bedürfen.
+4
+Auflagen, die mit der Mutationsbewilligung verbunden werden, sind auf Anmeldung der Bewilligungsbehörde hin im Grundbuch anzumerken.1
 
 Dritter Teil: Enteignung und Eigentumsbeschränkungen
-A.
-
 E.
 
 Baulandumlegung nach privatrechtlicher Vereinbarung
+A.
 
 § 73
 Anforderungen und Verfahren
+1
 Baulandumlegungen können auch durch privatrechtliche Vereinbarung eingeleitet und durchgeführt werden.
 2
 Die beteiligten Grundeigentümerinnen bzw. Grundeigentümer teilen den Umlegungsperimeter dem Gemeinderat und der zuständigen kantonalen Behörde mit.
@@ -1257,29 +1271,6 @@ Der Regierungsrat legt in der Verordnung diejenigen Bestimmungen des öffentlich
 5
 Die Neuzuteilung wird im Grundbuch eingetragen, wenn die dinglich Berechtigten den Neuzuteilungsplan unterzeichnet haben und dieser öffentlich beurkundet
 ist.
-1
-
-F.
-
-Grenzm utationen
-
-§ 74
-Begriff und Voraussetzungen
-1
-Mit der Grenzmutation werden:
-a. die Grenzen zwischen Grundstücken durch Vereinbarung neu festgelegt,
-b. Grundstücke einer Grundeigentümerin oder eines Grundeigentümers vereinigt oder
-c. ein Grundstück einer Grundeigentümerin oder eines Grundeigentümers in
-mehrere Grundstücke aufgeteilt.
-2
-
-Durch Grenzmutationen darf kein Zustand herbeigeführt werden, welcher der
-Nutzungsplanung und den Bauvorschriften widerspricht.
-3
-Der Regierungsrat regelt in der Verordnung, in welchen Fällen Grenzmutationen
-der Bewilligung einer kantonalen Behörde bedürfen.
-4
-Auflagen, die mit der Mutationsbewilligung verbunden werden, sind auf Anmel-
 
 Allgem eine Bestimmungen
 
@@ -1307,12 +1298,35 @@ ein Werk realisieren.
 
 1
 
+F.
+
+Grenzm utationen
+
+§ 74
+Begriff und Voraussetzungen
+1
+Mit der Grenzmutation werden:
+
+1
+
+SR 843, Art. 7-11 WEG
+
+80 - 1.1.2008
+
+1
+
+Vom Bund genehmigt am 22. Juni 1998.
+
+400
+
+25
 C.
 
 Eigentum sbeschränkungen
 
 § 78
 Entschädigung und Rückgriff
+1
 Führen raumplanerische Massnahmen zu Eigentumsbeschränkungen, die einer
 Enteignung gleichkommen, hat das Gemeinwesen, das die Planung erlassen hat,
 die Betroffenen voll zu entschädigen.
@@ -1320,46 +1334,22 @@ die Betroffenen voll zu entschädigen.
 Auf Klage hin entscheidet das Enteignungsgericht über die Entschädigung. Der
 Entschädigungsanspruch verwirkt mit Ablauf von sechs Monaten ab Rechtskraft
 des Beschlusses der Eigentumsbeschränkung. Diese Frist kann nur durch
-1
-
-1
-
-79 - 1.9.2007
-
-400
-
-24
-
-Vom Bund genehmigt am 22. Juni 1998.
-
-400
-
-26
-
 schriftliche Abrede der Parteien erstreckt werden.
+3
 Das entschädigungspflichtige Gemeinwesen kann auf andere Träger einer
 öffentlichen Aufgabe Rückgriff nehmen, für deren Werke die Planung erlassen
 wurde.
-
-A.
-
-25
-
-400
-Baureife der Grundstücke
-
-3
-
 § 79
 Anmerkung im Grundbuch
-1
 Bei Eigentumsbeschränkungen, die einer Enteignung gleichkommen, ist die
 Auszahlung von Entschädigungen und deren Betrag im Grundbuch anzumerken. 1
 2
 Die Anmeldung dieser Anmerkung beim Grundbuchamt obliegt dem entschädigungspflichtigen Gemeinwesen.
+
+1
+
 § 80
 Umwandlung in eine Enteignung
-1
 Kommt die Eigentumsbeschränkung einer Enteignung gleich und ist sie für die
 Eigentümerin bzw. den Eigentümer unzumutbar, können diese beim Enteignungsgericht die Enteignung verlangen (Heimschlagsrecht).
 2
@@ -1369,16 +1359,11 @@ des Verkehrswertes des ursprünglichen, ungeschmälerten Rechtes ausmacht.
 3
 Das Verfahren richtet sich sinngemäss nach den Bestimmungen über die
 Ausdehnung der Enteignung.
-§ 81
-Verzicht auf die Eigentumsbeschränkung
-Innert sechs Monaten, nachdem der Entscheid über die Entschädigung in
-Rechtskraft erwachsen ist, kann das betroffene Gemeinwesen anstelle der
-Bezahlung der Entschädigung die Eigentumsbeschränkung aufheben.
-§ 82
-Rückerstattung
-1
-Wird die Eigentumsbeschränkung vor Ablauf von zehn Jahren rechtskräftig
-aufgehoben oder wesentlich gemildert, so kann von der jeweiligen Eigentümerin
+
+400
+
+26
+
 bzw. vom jeweiligen Eigentümer eine angemessene Rückerstattung verlangt
 werden.
 2
@@ -1386,11 +1371,9 @@ Die Rückerstattung ist vom Gemeinwesen, das die Entschädigung bezahlt hat,
 beim Enteignungsgericht innert sechs Monaten seit der Aufhebung oder Milderung der Eigentumsbeschränkung geltend zu machen.
 
 Vierter Teil: Allgemeine Bauvorschriften
-1
+A.
 
-Vom Bund genehmigt am 22. Juni 1998.
-
-79 - 1.9.2007
+Baureife der Grundstücke
 
 § 83
 Baureife
@@ -1405,6 +1388,25 @@ a. die für die betreffende Nutzung hinreichende Zufahrt besteht und die erforde
 so nahe heranführen, dass ein Anschluss ohne erheblichen Aufwand möglich
 ist oder
 b. die Erschliessungsanlagen gleichzeitig mit dem Neubau erstellt werden.
+
+1
+
+§ 81
+Verzicht auf die Eigentumsbeschränkung
+Innert sechs Monaten, nachdem der Entscheid über die Entschädigung in
+Rechtskraft erwachsen ist, kann das betroffene Gemeinwesen anstelle der
+Bezahlung der Entschädigung die Eigentumsbeschränkung aufheben.
+§ 82
+Rückerstattung
+1
+Wird die Eigentumsbeschränkung vor Ablauf von zehn Jahren rechtskräftig
+aufgehoben oder wesentlich gemildert, so kann von der jeweiligen Eigentümerin
+1
+
+Vom Bund genehmigt am 22. Juni 1998.
+
+80 - 1.1.2008
+
 § 84
 Vorfinanzierung der Erschliessung
 Die Grundeigentümer und Grundeigentümerinnen können die Kosten für die
@@ -1428,18 +1430,45 @@ Gemeinde die Kredite später bewilligt.
 § 85
 Selbsterschliessung
 Die Grundeigentümerinnen bzw. Grundeigentümer können die Erschliessungsanlagen selber projektieren und erstellen, wenn:
-a. der kommunalen Erschliessungsplanung entsprechende Projekte vorliegen,
-die von der Gemeinde oder, sofern Gemeindereglemente dies vorsehen, vom
-Gemeinderat genehmigt worden sind;
-b. die in den Erschliessungsreglementen enthaltenen Vorgaben erfüllt sind;
-c. ein von der Gemeinde genehmigter öffentlichrechtlicher Vertrag über die
-weiteren Modalitäten wie Zeitpunkt und Übernahme von Rechten und Pflichten durch das Gemeinwesen, Anschlussmöglichkeiten und Mitfinanzierung
-der Nachbarn, Enteignungsfragen u.a. vorliegt.
+
+27
 
 400
 
-27
+28
+
+a.
+
+der kommunalen Erschliessungsplanung entsprechende Projekte vorliegen,
+die von der Gemeinde oder, sofern Gemeindereglemente dies vorsehen, vom
+Gemeinderat genehmigt worden sind;
+die in den Erschliessungsreglementen enthaltenen Vorgaben erfüllt sind;
+ein von der Gemeinde genehmigter öffentlichrechtlicher Vertrag über die
+weiteren Modalitäten wie Zeitpunkt und Übernahme von Rechten und Pflichten durch das Gemeinwesen, Anschlussmöglichkeiten und Mitfinanzierung
+der Nachbarn, Enteignungsfragen u.a. vorliegt.
+
+C.
+
+b.
+c.
+
 B.
+
+I.
+
+400
+Abstände und Baulinien
+Abstandsvorschriften zwischen Nachbargrundstücken
+
+§ 90
+Grenzabstände
+1
+Der Grenzabstand ist die kürzeste Entfernung zwischen Fassadenaussenfläche
+und Grundstücksgrenze.
+2
+Fassaden mit oder ohne Öffnung müssen entsprechend ihrer Länge und Geschosszahl folgende Grenzabstände gegenüber Nachbargrundstücken einhalten:
+Geschosszahl
+Fassadenlänge
 
 Nutzung der Grundstücke
 
@@ -1459,13 +1488,30 @@ auf das zonenkonforme Immissionsmass reduziert werden können.
 
 1
 
-400
+§ 88
+Nutzungsübertragung
+Die Gemeinden können in den Zonenvorschriften die Übertragung nicht beanspruchter baulicher Nutzung auf benachbarte Grundstücke vorsehen.
+2
+Die Übertragung erfolgt durch die Bestellung von Dienstbarkeiten, die nur mit
+Zustimmung der Baubewilligungsbehörde gelöscht werden können.
+3
+Gemeinden, welche die Nutzungsübertragung gestatten, haben einen nach
+Grundstücken geführten Ausnützungskataster anzulegen, der Auskunft über die
+grundstückseigene und die erworbene bzw. übertragene Ausnützung gibt.
 
-28
+1
 
-Geschosszahl
+§ 89
+Nutzungsumlagerung
+1
+Sofern eine Bebauungs- und Nutzungsziffer vorgesehen ist, können die Gemeinden eine Nutzungsumlagerung gestatten, wobei von der Bebauungsziffer
+abgewichen werden kann.
+2
+Die Gemeinden regeln in den Zonenvorschriften die Voraussetzungen für die
+Nutzungsumlagerung.
 
-Fassadenlänge
+80 - 1.1.2008
+
 bis
 über
 über
@@ -1518,27 +1564,15 @@ Grenzabstand von der Baubewilligungsbehörde unter Berücksichtigung der
 örtlichen Verhältnisse festgelegt.
 4
 Der Regierungsrat regelt in der Verordnung die Einzelheiten über die Berechnung der Grenzabstände und bestimmt den Abstand unterirdischer Bauten.
-
-1
-
 § 91
 Gebäudeabstand
-1
 Der Gebäudeabstand ist gleich der Summe der beiden vorgeschriebenen
 Grenzabstände.
 2
 Bei Bauten auf demselben Grundstück ist er in gleicher Weise einzuhalten, wie
 wenn eine Grenze zwischen ihnen läge, sofern es sich nicht um eingeschossige,
 unbewohnbare Nebenbauten wie Garagen, Schöpfe und Kleinbauten handelt.
-
-§ 89
-Nutzungsumlagerung
 1
-Sofern eine Bebauungs- und Nutzungsziffer vorgesehen ist, können die Gemeinden eine Nutzungsumlagerung gestatten, wobei von der Bebauungsziffer
-abgewichen werden kann.
-2
-Die Gemeinden regeln in den Zonenvorschriften die Voraussetzungen für die
-Nutzungsumlagerung.
 
 § 92
 Stützmauern und Einfriedigungen
@@ -1554,62 +1588,30 @@ Höhe von 2,5 m überschreiten, gelten die Abstandsvorschriften zwischen Nachbar
 4
 Die Höhe der Stützmauern und Einfriedigungen wird vom tiefer liegenden
 Terrain gemessen.
+1
+
+400
+
+29
 5
+
 Für Grünhecken gelten die Vorschriften des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch.
-
-§ 88
-Nutzungsübertragung
-Die Gemeinden können in den Zonenvorschriften die Übertragung nicht beanspruchter baulicher Nutzung auf benachbarte Grundstücke vorsehen.
-2
-Die Übertragung erfolgt durch die Bestellung von Dienstbarkeiten, die nur mit
-Zustimmung der Baubewilligungsbehörde gelöscht werden können.
-3
-Gemeinden, welche die Nutzungsübertragung gestatten, haben einen nach
-Grundstücken geführten Ausnützungskataster anzulegen, der Auskunft über die
-grundstückseigene und die erworbene bzw. übertragene Ausnützung gibt.
-
-C.
-I.
-
-Abstände und Baulinien
-
-1
-
-Abstandsvorschriften zwischen Nachbargrundstücken
-
-§ 90
-Grenzabstände
-1
-Der Grenzabstand ist die kürzeste Entfernung zwischen Fassadenaussenfläche
-und Grundstücksgrenze.
-2
-Fassaden mit oder ohne Öffnung müssen entsprechend ihrer Länge und Geschosszahl folgende Grenzabstände gegenüber Nachbargrundstücken einhalten:
-79 - 1.9.2007
-
 § 93
 Abgrabungen und Aufschüttungen
 Abgrabungen und Aufschüttungen, die nicht durch eine Stützmauer gesichert
 sind, dürfen das Nachbargrundstück nicht unzumutbar beeinträchtigen und
 müssen einen Abstand von 0,6 m zur Grenze einhalten. Mit schriftlicher Zustimmung der Nachbarschaft kann von dieser Abstandsvorschrift abgewichen
 werden.
-
-1
-
-400
-
-29
 2
-
 Stützmauern, steile Böschungen und sonstige bauliche Anlagen, bei denen eine
 Absturzgefahr besteht, sind mit den notwendigen Abschrankungen zu versehen.
 Diese unterliegen nicht den Abstandsvorschriften.
 
+1
+
 II.
 
-c.
-
 Abstandsvereinbarungen
-d.
 
 § 94
 Näher- und Grenzbaurecht
@@ -1631,6 +1633,7 @@ b. Reihenhäuser oder Bauten gemäss Quartierplan oder Ausnahmeüberbauung
 nach einheitlichem Plan erstellt werden;
 c. bereits an der Grenze ein Gebäude steht (gesetzliches Grenzbaurecht).
 5
+
 In allen anderen Fällen bestimmt sich der Umfang des Grenzbaurechtes nach
 der der Bestellung des Grenzbaurechtes zugrundeliegenden Vereinbarung.
 
@@ -1640,6 +1643,13 @@ Friedhöfen
 
 Abstand der Bauten von Verkehrswegen, Wäldern, Gewässern
 und Friedhöfen
+
+80 - 1.1.2008
+
+30
+
+400
+
 Wo die Baulinien nichts anderes vorsehen, gelten folgende Minimalabstände für
 Bauten:
 a. an Kantonsstrassen:
@@ -1647,28 +1657,22 @@ fünf Meter von der Strassenlinie, jedoch mindestens zehn Meter von der
 Strassenachse;
 b. an Gemeindestrassen und Privatstrassen, die dem allgemeinen Verkehr
 gewidmet sind und später von der Gemeinde übernommen werden sollen:
-
-e.
-f.
-
-g.
-
 vier Meter von der Strassenlinie, jedoch mindestens sieben Meter von der
 Strassenachse;
-an Schienenwegen:
+c. an Schienenwegen:
 zehn Meter von der äussersten Geleiseachse; ausgenommen sind Bauten,
 die mit dem Bahnbetrieb zusammenhängen oder die durch die Schiene
 erschlossen werden;
-an öffentlichen Gewässern:
+d. an öffentlichen Gewässern:
 der ordentliche Grenzabstand, jedoch mindestens sechs Meter. Wo keine
 Parzellengrenze besteht, wird der Abstand von der Oberkante der Uferböschung aus gemessen; ausgenommen sind Bauten im Bereich von Hafenanlagen. Der Regierungsrat regelt in der Verordnung den Abstand von
 eingedolten öffentlichen Gewässern;
-an Waldrändern:
+e. an Waldrändern:
 zwanzig Meter;
-an Fusswegen und Privatstrassen, die von der Gemeinde nicht übernommen
+f. an Fusswegen und Privatstrassen, die von der Gemeinde nicht übernommen
 werden:
 die gegenüber Nachbargrundstücken einzuhaltenden Grenzabstände;
-an Friedhöfen:
+g. an Friedhöfen:
 zwanzig Meter.
 
 IV. Bau- und Strassenlinien
@@ -1684,25 +1688,25 @@ Baulinienarten
 Baulinien legen den Mindestabstand einer Baute fest:
 a. von bestehenden und geplanten Strassen, Wegen, Plätzen und Parkierungsflächen;
 b. entlang von Schienenwegen;
-c. entlang von Leitungen von regionaler Bedeutung;
-d. entlang von Gewässern;
-e. entlang von Waldrändern;
-f. entlang von Schutzzonen;
-g. entlang von Friedhöfen.
-2
-
-79 - 1.9.2007
-
-400
-
-30
-
-Gestaltungsbaulinien legen die Flucht eines Gebäudes verbindlich fest. Den
 
 400
 
 31
+c.
+d.
+e.
+f.
+g.
 
+entlang von Leitungen von regionaler Bedeutung;
+entlang von Gewässern;
+entlang von Waldrändern;
+entlang von Schutzzonen;
+entlang von Friedhöfen.
+
+2
+
+Gestaltungsbaulinien legen die Flucht eines Gebäudes verbindlich fest. Den
 Gestaltungsbaulinien gleichgestellt sind die im Rahmen der Zonenplanung
 ausgeschiedenen Gebäudegrundrisse oder Baufelder.
 3
@@ -1739,24 +1743,22 @@ Massgebend ist die Strassenlinie oder, wo keine festgelegt ist, die Grundstücks
 Wo Strassenlinien festgelegt sind, dürfen Stützmauern, Einfriedigungen, Abgrabungen und Aufschüttungen nicht vor dieser Linie errichtet werden.
 4
 Stützmauern, Einfriedigungen, Abgrabungen und Aufschüttungen für den öffentlichen Strassen- und Wasserbau unterliegen nicht den Abstandsvorschriften
-dieses Gesetzes. Dies gilt auch für Stützmauern, Aufschüttungen und Anlagen
-Privater, die nachweisbar dem Lärmschutz (Lärmschutzwände) dienen. Der
-Regierungsrat regelt in der Verordnung die Voraussetzungen, die in diesem Falle
-lärmschutzmässig erfüllt sein müssen.
-§ 100
-
 1
-
-Verordnung
 
 Fassung vom 5. Februar 2004 (GS 35.170), in Kraft seit 1. Juli 2004.
 
-79 - 1.9.2007
+80 - 1.1.2008
 
 400
 
 32
 
+dieses Gesetzes. Dies gilt auch für Stützmauern, Aufschüttungen und Anlagen
+Privater, die nachweisbar dem Lärmschutz (Lärmschutzwände) dienen. Der
+Regierungsrat regelt in der Verordnung die Voraussetzungen, die in diesem Falle
+lärmschutzmässig erfüllt sein müssen.
+§ 100
+Verordnung
 Der Regierungsrat regelt in der Verordnung:
 a. das Verhältnis sich konkurrenzierender Abstände und Baulinien untereinander;
 b. wie und unter welchen Voraussetzungen das Gebiet zwischen Bau- und
@@ -1791,18 +1793,23 @@ Die Baubewilligungsbehörde kann auf Kosten der Bauherrschaft Untersuchungen üb
 Baugrundes in Frage gestellt ist.
 4
 Bewilligungen für den Bau oder für wesentliche Änderungen von Grossüberbauungen oder von Läden für Güter des täglichen Bedarfs mit mehr als 500 m 2
-Nettoverkaufsfläche werden nur erteilt, wenn:
-a. ein angemessener Platz für die Einrichtung von Sammelstellen für wiederverwertbare Abfälle und Sonderabfälle aus Haushalten und
-b. eine genügende Anzahl gedeckter Veloabstellplätze vorgesehen ist.
-§ 102
 
-Bauvorgang
+33
 
 400
 
-33
-1
+Nettoverkaufsfläche werden nur erteilt, wenn:
+a. ein angemessener Platz für die Einrichtung von Sammelstellen für wiederverwertbare Abfälle und Sonderabfälle aus Haushalten und
+b. eine genügende Anzahl gedeckter Veloabstellplätze vorgesehen ist.
 
+Reklamevorschriften erlassen, gelten die Bestimmungen der Verordnung.
+4
+Bewilligungsbehörde ist der Gemeinderat.
+
+E.
+§ 102
+Bauvorgang
+1
 Bei der Erstellung baulicher Anlagen sind die anerkannten Regeln der Baukunde zu beachten.
 2
 Insbesondere sind bei Bau- und Abbrucharbeiten die dem Stand der Technik
@@ -1827,6 +1834,7 @@ b. für das Wohnumfeld wertvolle Innenhöfe,
 c. für das Siedlungsbild wichtige Baumbestände.
 § 105
 Reklamen
+1
 Im Interesse der Verkehrssicherheit sowie des Orts- und Landschaftsbildes ist
 das Aufstellen, Anbringen, Versetzen oder Ändern von Reklamen bewilligungspflichtig.
 2
@@ -1835,24 +1843,17 @@ kann Ausnahmen von der Bewilligungspflicht vorsehen.
 3
 Die Gemeinden können im Rahmen des Bundesrechts und des kantonalen
 Rechts eigene Reklamevorschriften erlassen. Soweit die Gemeinden keine
-Reklamevorschriften erlassen, gelten die Bestimmungen der Verordnung.
-4
-Bewilligungsbehörde ist der Gemeinderat.
-
-1
-
-E.
-
-Ausstattung der Bauten und Anlagen
-
-79 - 1.9.2007
-
-34
+80 - 1.1.2008
 
 400
 
+34
+
+Ausstattung der Bauten und Anlagen
+
 § 106
 Abstellplätze
+1
 Die Erstellung, der Umbau und die Zweckänderung von Bauten und Anlagen,
 für die ein Abstellplatzbedarf für Motorfahrzeuge und Fahrräder besteht, dürfen
 nur bewilligt werden, wenn eine bestimmte Anzahl Abstellplätze ausgewiesen
@@ -1871,9 +1872,6 @@ kann.
 5
 Die Bau- und Umweltschutzdirektion legt nach Anhören der Gemeinde Reduktionsfaktoren fest, wobei insbesondere die Qualität der Erschliessung durch den
 öffentlichen Verkehr berücksichtigt wird.
-
-1
-
 § 107
 Ersatzabgabe
 1
@@ -1896,7 +1894,14 @@ erstellt werden.
 Die Baubewilligungsbehörde kann auf Antrag der Gemeinde die Sicherstellung
 der Ersatzabgabe vor der Erteilung der Baubewilligung verlangen.
 § 108
+
 Behindertengerechte Bauweise
+
+400
+
+35
+1
+
 Bauten und Anlagen mit Publikumsverkehr und öffentlichem Zugang sind so zu
 gestalten, dass ihre Benützung auch Behinderten möglich ist.
 2
@@ -1904,15 +1909,8 @@ In Mehrfamilienhäusern mit mehr als sechs Wohnungen sind die Wohnungen im
 Erdgeschoss, bei solchen mit Erschliessung durch Lift zum Teil auch in den
 Obergeschossen, so zu erstellen, dass eine Anpassung an die Bedürfnisse
 Behinderter möglich ist. Die Zugänge zu den Wohnungen und Nebenräumen
-sowie Aussenanlagen sind hindernisfrei (rollstuhlgängig) zu gestalten. In schwie-
-
-1
-
-400
-
-35
-
-rigen topographischen Verhältnissen können Ausnahmen gestattet werden.
+sowie Aussenanlagen sind hindernisfrei (rollstuhlgängig) zu gestalten. In schwierigen topographischen Verhältnissen können Ausnahmen gestattet werden.
+3
 Für Bauten, die Arbeitsplätze enthalten, gilt Absatz 2 sinngemäss.
 4
 Bei Umbauten und bei Nutzungsänderungen kann auf eine behindertengerechte
@@ -1921,11 +1919,47 @@ Bauweise verzichtet werden, wenn der Aufwand und die Mehrkosten unverhältnismä
 Bei Parkplätzen von öffentlichen Gebäuden und Gebäuden mit Publikumsverkehr sind Parkfelder für Rollstuhlbenützerinnen und -benützer in der Nähe der
 Eingänge vorzusehen und deutlich zu kennzeichnen.
 
-3
-
 Fünfter Teil:
 Bestandesgarantie, Ausnahmen von den allgemeinen
 Bauvorschriften und Bauen ausserhalb der Bauzone
+
+36
+
+400
+
+Interessen Ausnahmen gestatten, wenn die Anwendung der allgemeinen Bauvorschriften bei der Veränderung bestehender oder beim Wiederaufbau zerstörter
+Bauten und Anlagen für die Bauherrschaft mit erheblichen Nachteilen verbunden
+ist.
+2
+Vorbehalten bleiben die Ausnahmeregelungen im Rahmen der kantonalen und
+kommunalen Nutzungsplanung.
+§ 112
+Erschliessung
+Die Baubewilligungsbehörde kann auf Antrag des Gemeinderates Ausnahmen
+von den Vorschriften über die Erschliessungsvoraussetzungen eines Grundstückes machen:
+a. für Parzellen, die im Rahmen eines Quartierplanes oder einer Ausnahmeüberbauung nach einheitlichem Plan überbaut werden sollen;
+b. für Gebäude und Gebäudegruppen, die in topographisch schwierigem Gelände erstellt werden;
+c. für landwirtschaftlich genutzte Kleinbauten;
+d. für Parzellen, bei denen der Zugang durch dingliche Rechte genügend und
+dauernd gesichert ist.
+§ 113
+Abstände
+Die Baubewilligungsbehörde kann Ausnahmen von den Grenz- und Gebäudeabstandsvorschriften gestatten:
+a. für Bauten, die innerhalb eines Quartierplanperimeters erstellt werden und,
+wenn bei der stufenweisen Verwirklichung der Quartierplanüberbauung
+zwischen Neu- und Altbauten die Grenz- und Gebäudeabstände nicht eingehalten werden können;
+b. für Bauten, die innerhalb einer Ausnahmeüberbauung nach einheitlichem
+Plan erstellt werden;
+c. für Bauten innerhalb von Zonen für öffentliche Werke und Anlagen;
+d. um architektonisch und städtebaulich wertvolle Ortsteile zu erhalten;
+e. für Bauten innerhalb von Industrie- und Gewerbezonen, unter Berücksichtigung feuerpolizeilicher Gesichtspunkte;
+f. wenn auf der Nachbarparzelle bei Inkrafttreten dieses Gesetzes bereits ein
+Gebäude mit geringerem Abstand, als dieses Gesetz vorschreibt, steht;
+g. bei nachträglichen, energietechnisch bedingten Aussendämmungen;
+h. für unterirdische Einstellhallen und Garagen, welche das gewachsene Terrain geringfügig überragen.
+
+1
+
 A.
 
 Bestandesgarantie innerhalb der Bauzonen
@@ -1946,75 +1980,51 @@ B.
 
 Ausnahm en von den allgem einen Bauvorschriften
 
-36
-
-400
-
-§ 112
-Erschliessung
-Die Baubewilligungsbehörde kann auf Antrag des Gemeinderates Ausnahmen
-von den Vorschriften über die Erschliessungsvoraussetzungen eines Grundstückes machen:
-a. für Parzellen, die im Rahmen eines Quartierplanes oder einer Ausnahmeüberbauung nach einheitlichem Plan überbaut werden sollen;
-b. für Gebäude und Gebäudegruppen, die in topographisch schwierigem Gelände erstellt werden;
-c. für landwirtschaftlich genutzte Kleinbauten;
-d. für Parzellen, bei denen der Zugang durch dingliche Rechte genügend und
-dauernd gesichert ist.
-§ 113
-Abstände
-1
-Die Baubewilligungsbehörde kann Ausnahmen von den Grenz- und Gebäudeabstandsvorschriften gestatten:
-a. für Bauten, die innerhalb eines Quartierplanperimeters erstellt werden und,
-wenn bei der stufenweisen Verwirklichung der Quartierplanüberbauung
-zwischen Neu- und Altbauten die Grenz- und Gebäudeabstände nicht eingehalten werden können;
-b. für Bauten, die innerhalb einer Ausnahmeüberbauung nach einheitlichem
-Plan erstellt werden;
-c. für Bauten innerhalb von Zonen für öffentliche Werke und Anlagen;
-d. um architektonisch und städtebaulich wertvolle Ortsteile zu erhalten;
-e. für Bauten innerhalb von Industrie- und Gewerbezonen, unter Berücksichtigung feuerpolizeilicher Gesichtspunkte;
-f. wenn auf der Nachbarparzelle bei Inkrafttreten dieses Gesetzes bereits ein
-Gebäude mit geringerem Abstand, als dieses Gesetz vorschreibt, steht;
-g. bei nachträglichen, energietechnisch bedingten Aussendämmungen;
-h. für unterirdische Einstellhallen und Garagen, welche das gewachsene Terrain geringfügig überragen.
 2
 
 § 111
 Härtefall
 1
 Die Baubewilligungsbehörde kann in Abwägung der öffentlichen und privaten
-Interessen Ausnahmen gestatten, wenn die Anwendung der allgemeinen Bauvorschriften bei der Veränderung bestehender oder beim Wiederaufbau zerstörter
-Bauten und Anlagen für die Bauherrschaft mit erheblichen Nachteilen verbunden
-ist.
-2
-Vorbehalten bleiben die Ausnahmeregelungen im Rahmen der kantonalen und
-kommunalen Nutzungsplanung.
-
-79 - 1.9.2007
+80 - 1.1.2008
 
 Die Baubewilligungsbehörde kann Ausnahmen von den Abstandsvorschriften
 für Stützmauern, Einfriedigungen, Abgrabungen und Aufschüttungen gestatten:
-a. im Bereich öffentlicher Verkehrsflächen mit Zustimmung des Eigentümers;
-b. innerhalb von Industrie- und Gewerbezonen;
-c. im Interesse des Lärmschutzes, wenn Parzellen an gewerblich oder industriell genutzte Grundstücke anstossen.
+
+37
+
+400
+
+a.
+b.
+c.
+
+im Bereich öffentlicher Verkehrsflächen mit Zustimmung des Eigentümers;
+innerhalb von Industrie- und Gewerbezonen;
+im Interesse des Lärmschutzes, wenn Parzellen an gewerblich oder industriell genutzte Grundstücke anstossen.
+
 3
 
 Die Baubewilligungsbehörde kann für Garagen Ausnahmen vom Abstand zur
 Strassenlinie gestatten, sofern die topographischen Verhältnisse es erfordern und
 die Verkehrssicherheit nicht beeinträchtigt wird.
 4
-Bei vorbestandenen Bauten ausserhalb der Bauzone kann die Baubewilligungs-
-
-400
-
-37
-
-400
-
-38
-
-behörde Ausnahmen von den gesetzlichen Waldabstandsbestimmungen gewähren, sofern topographische oder betriebliche Gründe oder öffentliche Interessen
+Bei vorbestandenen Bauten ausserhalb der Bauzone kann die Baubewilligungsbehörde Ausnahmen von den gesetzlichen Waldabstandsbestimmungen gewähren, sofern topographische oder betriebliche Gründe oder öffentliche Interessen
 dies rechtfertigen.1
 
+§ 117
+Zuständigkeit
+Ausnahmebewilligungen werden unter Vorbehalt der Zuständigkeitsregelung in
+der kantonalen Waldgesetzgebung von der Bau- und Umweltschutzdirektion
+erteilt.
+2
+Baubewilligungen für zonenfremde Bauten und Anlagen ausserhalb der Bauzone dürfen erst erteilt werden, wenn die rechtskräftige Ausnahmebewilligung
+vorliegt.
+
+1
+
 Sechster Teil: Baupolizei- und Baubewilligungswesen
+A.
 
 § 114
 Revers
@@ -2031,18 +2041,6 @@ Der Revers ist im Grundbuch anzumerken. Nach Ablauf von fünf Jahren seit der
 Eintragung verringert sich der von der Grundeigentümerin oder vom Grundeigentümer zu tragende Mehrwert um jährlich 5%. Nach Ablauf von 25 Jahren
 erlischt der Revers.2
 
-§ 118
-Zuständigkeiten
-1
-Das Baupolizei- und Baubewilligungswesen ist Sache des Kantons.
-2
-Der Regierungsrat legt in der Verordnung fest, für welche Bauten und Anlagen
-die Gemeinden zuständig sind und bestimmt das Verfahren.
-3
-Der Regierungsrat kann das Baupolizei- und Baubewilligungswesen an die
-Gemeinden übertragen, wenn diese darum ersuchen und über eine geeignete
-Organisation verfügen.
-
 C.
 
 Bauten und Anlagen ausserhalb der Bauzone
@@ -2055,21 +2053,13 @@ Anlagen ausserhalb der Bauzonen richten sich nach den Vorschriften des Bundesrec
 2
 Ausnahmen gemäss Artikel 24 d des Bundesgesetzes über die Raumplanung
 werden zugelassen.
-§ 116 4
-§ 117
-Zuständigkeit
-Ausnahmebewilligungen werden unter Vorbehalt der Zuständigkeitsregelung in
-der kantonalen Waldgesetzgebung von der Bau- und Umweltschutzdirektion
-erteilt.
-2
-Baubewilligungen für zonenfremde Bauten und Anlagen ausserhalb der Bauzone dürfen erst erteilt werden, wenn die rechtskräftige Ausnahmebewilligung
-vorliegt.
-
-1
+§ 116
 
 1
 2
 3
+4
+
 4
 
 Ergänzung vom 5. Februar 2004 (GS 35.170), in Kraft seit 1. Juli 2004.
@@ -2077,14 +2067,28 @@ Vom Bund genehmigt am 22. Juni 1998.
 Fassung vom 8. Juni 2006 (GS 35.954), in Kraft seit 1. September 2006.
 Aufgehoben am 8. Juni 2006 (GS 35.954), mit Wirkung ab 1. September 2006.
 
-79 - 1.9.2007
+80 - 1.1.2008
 
-A.
+400
+
+38
 
 Organisation
 
+§ 118
+Zuständigkeiten
+1
+Das Baupolizei- und Baubewilligungswesen ist Sache des Kantons.
+2
+Der Regierungsrat legt in der Verordnung fest, für welche Bauten und Anlagen
+die Gemeinden zuständig sind und bestimmt das Verfahren.
+3
+Der Regierungsrat kann das Baupolizei- und Baubewilligungswesen an die
+Gemeinden übertragen, wenn diese darum ersuchen und über eine geeignete
+Organisation verfügen.
 § 119
 Verfahrenskoordination
+1
 Sind für Bauvorhaben neben der Baubewilligung noch andere Bewilligungen
 erforderlich, sind die verschiedenen Verfahren bei gleichzeitiger Durchführung
 inhaltlich aufeinander abzustimmen.
@@ -2093,8 +2097,6 @@ Das Baubewilligungsverfahren bildet das Leitverfahren. Zuständig für die Koord
 3
 Erweist sich ein anderes Verfahren als Leitverfahren, hat die dafür zuständige
 Behörde die Verfahrenskoordination zu übernehmen.
-
-1
 
 B.
 
@@ -2108,22 +2110,34 @@ a. das Erstellen neuer Bauten, die Erweiterung oder Abänderung bestehender
 Bauten und Bauteile sowie für alle baulichen Anlagen über oder unter der
 Erde;
 b. die Änderung der Benützungsart bestehender Bauten und Anlagen, insbesondere bei wesentlicher Änderung der gewerblichen Nutzung;
-c. Deponien, Ablagerungsplätze, Materialgruben und Steinbrüche;
-d. Stützmauern, Abgrabungen und Aufschüttungen sowie bauliche Anlagen, die
-dem Lärmschutz dienen;
-e. Einfriedigungen, sofern die Gemeinden sie unter die Baubewilligungspflicht
-stellen;
-f. die Errichtung von Campingplätzen und das Aufstellen von Wohnwagen;
-g. Aussenantennenanlagen.
-2
 
-Eine Bewilligung ist erforderlich für den Abbruch von Bauten und Bauteilen von
-Liegenschaften in Kernzonen.
+39
 
 400
 
 40
 
+c.
+d.
+
+Deponien, Ablagerungsplätze, Materialgruben und Steinbrüche;
+Stützmauern, Abgrabungen und Aufschüttungen sowie bauliche Anlagen, die
+dem Lärmschutz dienen;
+Einfriedigungen, sofern die Gemeinden sie unter die Baubewilligungspflicht
+stellen;
+die Errichtung von Campingplätzen und das Aufstellen von Wohnwagen;
+Aussenantennenanlagen.
+
+C.
+
+e.
+f.
+g.
+2
+
+Eine Bewilligung ist erforderlich für den Abbruch von Bauten und Bauteilen von
+Liegenschaften in Kernzonen.
+3
 Der Regierungsrat legt in der Verordnung fest, welche baulichen Massnahmen
 nach Art, Umfang und Befristung der Aufstellungsdauer von der Baubewilligungspflicht befreit sind.
 4
@@ -2131,12 +2145,6 @@ Keine Baubewilligung ist erforderlich
 a. für öffentliche Leitungen und Tiefbauten, insbesondere Kanalisationen, Wasserleitungen, Energieleitungen, Strassen, Brücken und Wassernutzungsbauten. Vorbehalten bleiben die Aufgrabungs-, beziehungsweise Anschlussbewilligungen der Werkeigentümerin oder des Werkeigentümers sowie die
 Durchführung gesetzlich vorgeschriebener Auflageverfahren;
 b. für Lärmschutzanlagen im Zusammenhang mit dem öffentlichen Strassenbau.
-
-c.
-
-39
-3
-
 § 121
 Vorentscheid
 Zur Abklärung wichtiger Baufragen kann die Baubewilligungsbehörde um einen
@@ -2144,13 +2152,11 @@ Vorentscheid ersucht werden. Der Regierungsrat regelt in der Verordnung die
 Voraussetzungen und das Verfahren.
 § 122
 Abweichen von den Plänen
+1
 Von den genehmigten Plänen darf nur mit Zustimmung der Baubewilligungsbehörde und nach Anhörung der Gemeinde und der betroffenen Nachbarschaft
 abgewichen werden.
 2
 Bei erheblichen Abweichungen ist eine neue Baubewilligung erforderlich.
-
-1
-
 § 123
 Haftung
 Mit der Erteilung der Baubewilligung, der amtlichen Prüfung von Bauten, Einrichtungen oder Betrieben und mit der Kontrolle der Bauarbeiten übernimmt die
@@ -2159,10 +2165,21 @@ der Anlage oder ihrem Betrieb entstehen. Dagegen trägt das Gemeinwesen die
 Verantwortung für die von ihr getroffenen Anordnungen nach Massgabe der
 Bestimmungen über die Verantwortung der Behörden und Beamten.
 
-C.
+80 - 1.1.2008
 
 400
-für welche baulichen Massnahmen Bauprofile aufzustellen sind.
+Baubewilligungsverfahren
+
+§ 124
+Gesuche
+Gesuche sind auf dem amtlichen Formular mit allen für die Prüfung erforderlichen Unterlagen bei der Baubewilligungsbehörde einzureichen.
+2
+Der Regierungsrat bestimmt in der Verordnung:
+a. von wem das Gesuch und die Unterlagen zu unterschreiben sind;
+b. welche Unterlagen dem Baugesuch beizulegen sind;
+c. für welche baulichen Massnahmen Bauprofile aufzustellen sind.
+
+1
 
 3
 
@@ -2204,17 +2221,9 @@ Während der Dauer der öffentlichen Auflage müssen die Bauprofile aufgestellt
 sein.
 1
 
-Baubewilligungsverfahren
+41
 
-§ 124
-Gesuche
-1
-Gesuche sind auf dem amtlichen Formular mit allen für die Prüfung erforderlichen Unterlagen bei der Baubewilligungsbehörde einzureichen.
-2
-Der Regierungsrat bestimmt in der Verordnung:
-a. von wem das Gesuch und die Unterlagen zu unterschreiben sind;
-b. welche Unterlagen dem Baugesuch beizulegen sind;
-79 - 1.9.2007
+400
 
 § 127
 Einsprachen
@@ -2228,24 +2237,11 @@ Der Gemeinderat ist verpflichtet, Einsprache zu erheben, wenn Bau- und
 Planungsvorschriften verletzt sind.
 4
 Einsprachen sind innerhalb der Auflagefrist schriftlich an die Baubewilligungsbehörde zu richten. Sie sind innert zehn Tagen nach Ablauf der Auflagefrist zu
-
-41
-
-400
-
 begründen.
+5
 Die Baubewilligungsbehörde tritt auf Einsprachen nicht ein, wenn
 a. sie nicht innert Frist erhoben oder
 b. nicht innert Frist begründet wurden.
-
-42
-
-400
-
-auf Anmeldung der Bewilligungsbehörde hin im Grundbuch anzumerken.1
-
-5
-
 6
 
 Liegen privatrechtliche Einsprachen vor, tritt die Baubewilligungsbehörde darauf
@@ -2275,13 +2271,8 @@ nach Ablauf eines Jahres seit Einreichung des Baugesuches.
 
 1
 
-§ 129
-Erteilung der Baubewilligung
-1
-Die Baubewilligung wird unter Vorbehalt der privaten Rechte erteilt, wenn das
-Bauvorhaben den gesetzlichen Bestimmungen entspricht und über die Einsprachen öffentlich-rechtlicher Natur rechtskräftig entschieden worden ist.
-2
-Die Baubewilligungsbehörde knüpft an die Baubewilligung die erforderlichen
+42
+
 Nebenbestimmungen wie Auflagen, Bedingungen und Befristungen.
 3
 Bei Bauvorhaben, für die eine Umweltverträglichkeitsprüfung vorgenommen
@@ -2290,7 +2281,7 @@ kantonale Umweltschutzfachstelle und der Entscheid der Baubewilligungsbehörde (
 Amtsblatt während dreissig Tagen öffentlich aufgelegt.
 4
 Auflagen, die grundstücksbezogen mit der Baubewilligung verbunden sind, sind
-
+auf Anmeldung der Bewilligungsbehörde hin im Grundbuch anzumerken.1
 § 130
 Beginn der Bauarbeiten
 Mit den Abbruch- oder Bauarbeiten darf erst begonnen werden, wenn die
@@ -2325,28 +2316,71 @@ Wirkung.
 
 § 132
 Erlöschen
-1
 Die Baubewilligung erlischt, wenn mit den Bauarbeiten nicht innerhalb zweier
 Jahre seit Eintritt der Rechtskraft begonnen wurde.
 2
 Die Frist kann auf schriftliches Gesuch hin aus wichtigen Gründen von der
 Baubewilligungsbehörde um ein Jahr verlängert werden.
-3
-Wird der Bau nicht innert nützlicher Frist beendet, setzt die Baubewilligungsbehörde unter Androhung des Erlöschens der Baubewilligung eine Fertigstellungsfrist an.
-4
-Verstreicht die angesetzte Frist ungenutzt, erklärt die Baubewilligungsbehörde
-die Baubewilligung für erloschen und verfügt gleichzeitig über die Beseitigung
-schon erstellter Bauteile.
+1
+
+§ 129
+Erteilung der Baubewilligung
+Die Baubewilligung wird unter Vorbehalt der privaten Rechte erteilt, wenn das
+Bauvorhaben den gesetzlichen Bestimmungen entspricht und über die Einsprachen öffentlich-rechtlicher Natur rechtskräftig entschieden worden ist.
+2
+Die Baubewilligungsbehörde knüpft an die Baubewilligung die erforderlichen
 
 1
 
-79 - 1.9.2007
+80 - 1.1.2008
+
+400
+
+1
 
 Ergänzung vom 16. November 2006 (GS 36.214), in Kraft seit 1. August 2007.
 
 400
 
 43
+3
+
+Wird der Bau nicht innert nützlicher Frist beendet, setzt die Baubewilligungsbehörde unter Androhung des Erlöschens der Baubewilligung eine Fertigstellungsfrist an.
+4
+Verstreicht die angesetzte Frist ungenutzt, erklärt die Baubewilligungsbehörde
+die Baubewilligung für erloschen und verfügt gleichzeitig über die Beseitigung
+schon erstellter Bauteile.
+
+400
+
+44
+werden.1
+
+E.
+
+Gebühren, Strafen und Verwaltungsm assnahm en
+
+§ 135
+Gebühren
+Für die Bewilligung von Bauten und Anlagen sowie für Zweckänderungen wird
+eine Gebühr bis 100'000 Fr. erhoben. Der Regierungsrat erlässt eine Gebührenordnung.
+2
+Die Gebühr richtet sich nach Art und Umfang des Bauobjektes und den Prüfungskosten. Sie wird auch für Vorabklärungen erhoben. In besonders aufwendigen Verfahren oder bei Verfahren, welche eine Umweltverträglichkeitsprüfung
+erfordern, kann die Gebühr angemessen erhöht werden.
+3
+Die Baubewilligungsgebühr fällt zu zwei Dritteln an den Kanton und zu einem
+Drittel an die Gemeinde. Ist die Gemeinde für die Erteilung der Baubewilligung
+zuständig, erhält sie zwei Drittel der Gebühr.
+4
+Bei Bauvorhaben mit Umweltverträglichkeitsprüfung reduziert sich der Anteil der
+Gemeinde auf einen Viertel der Gebühr. Ist die Gemeinde für die Erteilung der
+Baubewilligung zuständig, erhält sie die Hälfte der Gebühr.
+5
+Die Bewilligungsgebühr wird auch für Bauvorhaben des Kantons, der Einwohner- und der Bürgergemeinden, der staatlich anerkannten Kirchen und ihren
+Gemeinden sowie des Kirchen- und Schulgutes erhoben.
+
+1
+
 D.
 
 Beschwerdeverfahren
@@ -2373,7 +2407,6 @@ bereits im Einspracheverfahren mitgewirkt hat.
 Wird die Baubewilligung von der Gemeinde erteilt, ist die Bau- und Umweltschutzdirektion beschwerdeberechtigt.
 § 134
 Baurekurskommission
-1
 Die Baurekurskommission besteht aus fünf ordentlichen Mitgliedern und drei
 Ersatzmitgliedern. Diese dürfen nicht gleichzeitig dem Kantonsgericht angehören
 und nicht als Vertreterin oder Vertreter einer Partei auftreten.2
@@ -2389,64 +2422,50 @@ Der Regierungsrat regelt in der Verordnung die Organisation und das Verfahren
 der Baurekurskommission.
 5
 Entscheide der Baurekurskommission können beim Kantonsgericht angefochten
-werden.3
 
-E.
-
-Gebühren, Strafen und Verwaltungsm assnahm en
-
-§ 135
-Gebühren
 1
-Für die Bewilligung von Bauten und Anlagen sowie für Zweckänderungen wird
-eine Gebühr bis 100'000 Fr. erhoben. Der Regierungsrat erlässt eine Gebühren1
+
+1
 2
-3
 
 Aufgehoben am 10. Juni 2004 (GS 35.302), mit Wirkung ab 1. Januar 2004.
 Ergänzung vom 22. Februar 2001 (GS 34.208), in Kraft seit 1. April 2002.
-Ergänzung vom 22. Februar 2001 (GS 34.208), in Kraft seit 1. April 2002.
 
-79 - 1.9.2007
+80 - 1.1.2008
 
-44
-
-400
-
-ordnung.
-2
-Die Gebühr richtet sich nach Art und Umfang des Bauobjektes und den Prüfungskosten. Sie wird auch für Vorabklärungen erhoben. In besonders aufwendigen Verfahren oder bei Verfahren, welche eine Umweltverträglichkeitsprüfung
-erfordern, kann die Gebühr angemessen erhöht werden.
-3
-Die Baubewilligungsgebühr fällt zu zwei Dritteln an den Kanton und zu einem
-Drittel an die Gemeinde. Ist die Gemeinde für die Erteilung der Baubewilligung
-zuständig, erhält sie zwei Drittel der Gebühr.
-4
-Bei Bauvorhaben mit Umweltverträglichkeitsprüfung reduziert sich der Anteil der
-Gemeinde auf einen Viertel der Gebühr. Ist die Gemeinde für die Erteilung der
-Baubewilligung zuständig, erhält sie die Hälfte der Gebühr.
-5
-Die Bewilligungsgebühr wird auch für Bauvorhaben des Kantons, der Einwohner- und der Bürgergemeinden, der staatlich anerkannten Kirchen und ihren
-Gemeinden sowie des Kirchen- und Schulgutes erhoben.
 § 136
 Strafen
 Wer vorsätzlich oder fahrlässig gegen dieses Gesetz oder die sich darauf
 stützenden Erlasse und vollstreckbaren Verfügungen des Kantons und der
-Gemeinden verstösst, wird mit Busse bestraft.1
+Gemeinden verstösst, wird mit Busse bestraft.2
 2
-In schweren Fällen kann die Busse auf 100'000 Fr. erhöht werden.2
+In schweren Fällen kann die Busse auf 100'000 Fr. erhöht werden.3
 3
 Widerrechtliche Gewinne werden nach den Bestimmungen des Schweizerischen Strafgesetzbuches eingezogen.
 1
 
 § 137
 Einstellung der Bauarbeiten und Benützungsverbot
-1
 Wird mit den Bauarbeiten unberechtigterweise begonnen oder werden Bauten
 nicht den genehmigten Plänen entsprechend oder entgegen gesetzlichen Vorschriften gebaut oder genutzt, verfügt die Baubewilligungsbehörde die Baueinstellung oder nötigenfalls ein Benutzungsverbot unter Androhung der Ungehorsamsstrafe gemäss Schweizerischem Strafgesetzbuch.
 2
 Baueinstellungen und Benutzungsverbote sind sofort vollstreckbar.
+
+1
+
+1
+2
 3
+
+Ergänzung vom 22. Februar 2001 (GS 34.208), in Kraft seit 1. April 2002.
+Fassung vom 21. April 2005 (GS 35.1089), in Kraft seit 1. Januar 2007.
+Fassung vom 21. April 2005 (GS 35.1089), in Kraft seit 1. Januar 2007.
+
+400
+
+45
+3
+
 Falls eine nachträgliche Baubewilligung nicht erteilt werden kann, ordnet die
 Baubewilligungsbehörde unter Ansetzung einer angemessenen Frist die Wiederherstellung des rechtmässigen Zustandes an.
 § 138
@@ -2457,16 +2476,6 @@ Androhung einer Ungehorsamsstrafe gemäss Schweizerischem Strafgesetzbuch
 die Beseitigung vorschriftswidriger Zustände verfügen.
 2
 Als vorschriftswidrig gilt auch der ungenügende Unterhalt von Bauten und
-1
-2
-
-Fassung vom 21. April 2005 (GS 35.1089), in Kraft seit 1. Januar 2007.
-Fassung vom 21. April 2005 (GS 35.1089), in Kraft seit 1. Januar 2007.
-
-400
-
-45
-
 Anlagen, wenn dadurch Gefahren für Mensch und Tier ausgehen.
 3
 Sofern dieser Anordnung nicht innert der angesetzten Frist Folge geleistet wird,
@@ -2476,22 +2485,7 @@ Für die entstehenden Kosten steht dem Kanton bzw. der Gemeinde ohne
 Eintragung im Grundbuch ein gesetzliches Pfandrecht an der Liegenschaft zu,
 das allen anderen Pfandrechten vorgeht.
 
-400
-
-46
-
-Das Gesetz vom 30. Mai 19111 über die Einführung des Zivilgesetzbuches (EG
-ZGB) wird wie folgt geändert: ...2
-§ 144
-
-Änderung des Gesetzes über das Gastgewerbe und den Kleinund Mittelhandel mit alkoholhaltigen Getränken
-(Wirtschaftsgesetz)
-Das Gesetz vom 26. Februar 19593 über das Gastgewerbe und den Klein- und
-Mittelhandel mit alkoholhaltigen Getränken (Wirtschaftsgesetz) wird wie folgt
-geändert: ...4
-
 Siebenter Teil: Übergangs- und Schlussbestimmungen
-§ 145
 A.
 
 Übergangsbestimmungen
@@ -2505,18 +2499,7 @@ Gemeinden auf deren Gesuch hin erstrecken.
 Die bei Inkrafttreten dieses Gesetzes hängigen Baugesuche werden nach dem
 neuen Recht, die hängigen Beschwerden nach dem alten Recht beurteilt.
 
-Änderung des Gesetzes über den Wasserbau und die Nutzung
-der Gewässer
-Das Gesetz vom 2. September 19745 über den Wasserbau und die Nutzung der
-Gewässer wird wie folgt geändert: ...6
-
 1
-
-§ 146
-Änderung des Umweltschutzgesetzes Basel-Landschaft
-Das Umweltschutzgesetz Basel-Landschaft vom 27. Februar 1991 7 wird wie folgt
-geändert: ...8
-§ 147
 
 B.
 
@@ -2527,71 +2510,89 @@ B.
 Das Verwaltungsverfahrensgesetz vom 13. Juni 1988 1 wird wie folgt geändert: ...2
 § 141
 
-Änderung des Gesetzes über die Verfassungs- und
-Verwaltungsprozessordnung
-Das Gesetz vom 16. Dezember 1993 3 über die Verfassungs- und Verwaltungsprozessordnung wird wie folgt geändert: ...4
-§ 142
-Änderung des Gesetzes über die Enteignung
-Das Gesetz vom 19. Juni 1950 über die Enteignung wird wie folgt geändert: ...5
-§ 143
-
 1
 2
-3
-4
-5
 
-Änderung des Gesetzes über die Einführung des
-Zivilgesetzbuches (EG ZGB)
+Änderung des Gesetzes über die Verfassungs- und
+Verwaltungsprozessordnung
 
 GS 29.677, SGS 175
 GS 33.331
-GS 31.847, SGS 271
-GS 33.331
-GS 33.333
 
-79 - 1.9.2007
+80 - 1.1.2008
+
+46
+
+400
+
+Das Gesetz vom 16. Dezember 1993 1 über die Verfassungs- und Verwaltungsprozessordnung wird wie folgt geändert: ...2
+§ 142
+Änderung des Gesetzes über die Enteignung
+Das Gesetz vom 19. Juni 1950 über die Enteignung wird wie folgt geändert: ...3
+§ 143
+
+Änderung des Gesetzes über die Einführung des
+Zivilgesetzbuches (EG ZGB)
+Das Gesetz vom 30. Mai 19114 über die Einführung des Zivilgesetzbuches (EG
+ZGB) wird wie folgt geändert: ...5
+§ 144
+
+Änderung des Gesetzes über das Gastgewerbe und den Kleinund Mittelhandel mit alkoholhaltigen Getränken
+(Wirtschaftsgesetz)
+Das Gesetz vom 26. Februar 19596 über das Gastgewerbe und den Klein- und
+Mittelhandel mit alkoholhaltigen Getränken (Wirtschaftsgesetz) wird wie folgt
+geändert: ...7
+§ 145
+
+Änderung des Gesetzes über den Wasserbau und die Nutzung
+der Gewässer
+Das Gesetz vom 2. September 1974 8 über den Wasserbau und die Nutzung der
+Gewässer wird wie folgt geändert: ...9
+§ 146
+Änderung des Umweltschutzgesetzes Basel-Landschaft
+Das Umweltschutzgesetz Basel-Landschaft vom 27. Februar 1991 10 wird wie folgt
+geändert: ...11
+§ 147
 
 Änderung des Gesetzes über die Erbschafts- und
 Schenkungssteuer
-Das Gesetz vom 7. Januar 1980 9 über die Erbschafts- und Schenkungssteuer
-wird wie folgt geändert: ...10
-§ 148
-
-Änderung des Gesetzes betreffend die Zivilprozessordnung
-(ZPO)
-Das Gesetz vom 21. September 1961 11 betreffend die Zivilprozessordnung (ZPO)
-wird wie folgt geändert: ...12
-§ 149
-
-Änderung des Gesetzes über die Organisation und die
-Verwaltung der Gemeinden (Gemeindegesetz)
-
-1 GS 16.104, SGS 211
-2 GS 33.333
-3 GS 21.425, SGS 540
-4 GS 33.334
-5 GS 25.653, SGS 445
-6 GS 33.335
-7 GS 30.787, SGS 780
-8 GS 33.335
-9 GS 27.476, SGS 334
-10 GS 33.335
-11 GS 22.34, SGS 221
-12 GS 33.336
+Das Gesetz vom 7. Januar 1980 12 über die Erbschafts- und Schenkungssteuer
+wird wie folgt geändert: ...13
+1 GS 31.847, SGS 271
+2 GS 33.331
+3 GS 33.333
+4 GS 16.104, SGS 211
+5 GS 33.333
+6 GS 21.425, SGS 540
+7 GS 33.334
+8 GS 25.653, SGS 445
+9 GS 33.335
+10 GS 30.787, SGS 780
+11 GS 33.335
+12 GS 27.476, SGS 334
+13 GS 33.335
 
 400
 
 47
+§ 148
 
-Das Gesetz vom 28. Mai 19701 über die Organisation und die Verwaltung der
-Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...2
+Änderung des Gesetzes betreffend die Zivilprozessordnung
+(ZPO)
+Das Gesetz vom 21. September 19611 betreffend die Zivilprozessordnung (ZPO)
+wird wie folgt geändert: ...2
+§ 149
+
+Änderung des Gesetzes über die Organisation und die
+Verwaltung der Gemeinden (Gemeindegesetz)
+Das Gesetz vom 28. Mai 19703 über die Organisation und die Verwaltung der
+Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...4
 § 150
 Änderung des Strassengesetzes
-Das Strassengesetz vom 24. März 1986 3 wird wie folgt geändert: ...4
+Das Strassengesetz vom 24. März 1986 5 wird wie folgt geändert: ...6
 § 151
 Änderung des Rheinhafengesetzes
-Das Rheinhafengesetz vom 30. März 1992 5 wird wie folgt geändert: ...6
+Das Rheinhafengesetz vom 30. März 1992 7 wird wie folgt geändert: ...8
 
 C.
 
@@ -2600,24 +2601,29 @@ Aufhebung bisherigen Rechts
 § 152
 Aufhebung bisherigen Rechts
 Durch dieses Gesetz werden insbesondere aufgehoben:
-a. das Baugesetz vom 15. Juni 1967 7 ;
-b. das Dekret vom 27. Januar 1969 8 zum Baugesetz vom 15. Juni 1967;
-c. der Landratsbeschluss vom 13. März 1975 9 über das Verfahren bei Schaffung neuer Verkaufsflächen;
-d. die Verordnung vom 24. Mai 198810 über das Bauen ausserhalb der Bauzonen.
+a. das Baugesetz vom 15. Juni 1967 9 ;
+b. das Dekret vom 27. Januar 1969 10 zum Baugesetz vom 15. Juni 1967;
+c. der Landratsbeschluss vom 13. März 1975 11 über das Verfahren bei Schaffung neuer Verkaufsflächen;
+d. die Verordnung vom 24. Mai 198812 über das Bauen ausserhalb der Bauzonen.
 § 153
 Inkrafttreten
-Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes 11 .
-
-1 GS 24.293, SGS 180
+Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes 13 .
+1 GS 22.34, SGS 221
 2 GS 33.336
-3 GS 29.252, SGS 430
+3 GS 24.293, SGS 180
 4 GS 33.336
-5 GS 31.323, SGS 421
-6 GS 33.338
-7 GS 23.607, SGS 400
-8 GS 24.22, SGS 400.1
-9 GS 25.791, SGS 403
-10 GS 29.612, SGS 400.12
-11 Vom Regierungsrat am 27. Oktober 1998 auf den 1. Januar 1999 in Kraft gesetzt.
+5 GS 29.252, SGS 430
+6 GS 33.336
+7 GS 31.323, SGS 421
+8 GS 33.338
+9 GS 23.607, SGS 400
+10 GS 24.22, SGS 400.1
+11 GS 25.791, SGS 403
+12 GS 29.612, SGS 400.12
+13 Vom Regierungsrat am 27. Oktober 1998 auf den 1. Januar 1999 in Kraft gesetzt.
 
-79 - 1.9.2007
+80 - 1.1.2008
+
+48
+
+400
