@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.312.56"
 title: "Verordnung über die Berufskosten"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/109570/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/109581/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20565"
 format: "pdf"
 ---
@@ -72,7 +72,9 @@ Sozialversicherungen abgerechnet wird.
 3. Pauschalabzug
 Art. 5
 
-1 Der Pauschalabzug beträgt 20 Prozent des Nettolohnes, jedoch höchstens 7'000 Franken pro Jahr.
+1 Der Pauschalabzug beträgt 20 Prozent des Nettolohnes, jedoch höchstens 7'200 Franken [Fassung vom
+
+17. 10. 2007] pro Jahr.
 2 Die Finanzdirektion passt den maximal zulässigen Abzug entsprechend an, sobald die Teilpauschalen
 
 nach Artikel 6 Absatz 2 verändert werden.
@@ -123,9 +125,9 @@ bei durchgehender Schicht- oder Nachtarbeit.
 Kosten ist ausgeschlossen.
 3 Nur der halbe Abzug ist zulässig, wenn die Verpflegung von der Arbeitgeberin oder dem Arbeitgeber
 
-verbilligt wird (Beiträge in bar, Abgabe von Gutscheinen usw.) oder wenn sie in einer Kantine, einem
+anders als in bar verbilligt wird (Abgabe von Gutscheinen) oder wenn sie in einer Kantine, einem
 Personalrestaurant oder einer Gaststätte der Arbeitgeberin oder des Arbeitgebers eingenommen werden
-kann.
+kann. [Fassung vom 17. 10. 2007]
 4 Kein Abzug ist mangels Mehrkosten zulässig, wenn die Arbeitgeberin bzw. der Arbeitgeber bei der
 
 Bewertung von Naturalbezügen die von den Steuerbehörden festgelegten Ansätze unterschreitet oder
@@ -134,15 +136,14 @@ liegen.
 5 Der Schichtarbeit ist die gestaffelte (unregelmässige) Arbeitszeit gleichgestellt, sofern beide
 
 Hauptmahlzeiten nicht zur üblichen Zeit zu Hause eingenommen werden können.
-6 Die Anzahl Tage mit Schicht- oder Nachtarbeit ist von der Arbeitgeberin bzw. dem Arbeitgeber im
+6 Die Arbeitgeberin oder der Arbeitgeber muss die Anzahl Tage mit Schicht- oder Nachtarbeit sowie den
 
-Lohnausweis anzugeben.
+Arbeitsort auf Verlangen bescheinigen. [Fassung vom 17. 10. 2007]
 Art. 9
 Übrige Berufskosten
 1 Als übrige Berufskosten können die für die Berufsausübung erforderlichen Auslagen für
 
 Berufswerkzeuge (inkl. EDV-Hard- und -Software), Fachliteratur, privates Arbeitszimmer, Berufskleider,
-
 besonderen Schuh- und Kleiderverschleiss, Schwerarbeit usw. abgezogen werden.
 2 Die Kosten für ein Arbeitszimmer in der Privatwohnung sind abziehbar, wenn folgende drei Bedingungen
 
@@ -165,8 +166,8 @@ benützt.
 Kosten bleibt vorbehalten.
 Art. 10
 Mitgliederbeiträge
-Abziehbar sind die Mitgliederbeiträge an Berufsverbände, sofern die Mitgliedschaft mit der Erwerbstätigkeit
-in Zusammenhang steht.
+Abziehbar sind die Mitgliederbeiträge an Berufsverbände, sofern die Mitgliedschaft mit der
+Erwerbstätigkeit in Zusammenhang steht.
 Art. 11
 Weiterbildungs- und Umschulungskosten
 1 Abziehbar sind Weiterbildungskosten, sofern sie
@@ -218,4 +219,7 @@ Die Präsidentin: Andres
 Der Staatsschreiber: Nuspliger
 Anhang
 18.10.2000 V
-BAG 00–96. in Kraft am 1. 1. 2001
+BAG 00–96, in Kraft am 1. 1. 2001
+Änderungen
+17.10.2007 V
+BAG 07–111, in Kraft am 1. 1. 2008
