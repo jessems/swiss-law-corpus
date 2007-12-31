@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/512"
 title: "Ordinanza dell'Assemblea federale del 3 ottobre 2003 relativa alla legge sul Parlamento e all'amministrazione parlamentare (Ordinanza sull'amministrazione parlamentare, Oparl)"
 short: "Oparl"
 lang: "it"
-version: "2007-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/512/20070801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-512-20070801-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/512/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-512-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e all’amministrazione parlamentare
 171.115
 
 (Ordinanza sull’amministrazione parlamentare, Oparl)
-del 3 ottobre 2003 (Stato 1° agosto 2007)
+del 3 ottobre 2003 (Stato 1° gennaio 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 4 capoverso 1, 5 capoverso 2 e 70 capoverso 1 della legge del
@@ -135,12 +135,20 @@ concernente la parte di seduta alla quale hanno presenziato.
 3 Il presidente della Camera e i membri della commissione omologa dell’altra Came-
 
 ra ricevono i verbali se ne fanno richiesta.
-4 I verbali concernenti i seguenti oggetti in deliberazione sono inoltre distribuiti alle
+4 I verbali concernenti i seguenti oggetti in deliberazione sono distribuiti su richiesta
 
-segreterie dei gruppi parlamentari e, su richiesta, ai membri delle due Camere:
-a.
+ai membri delle due Camere e, per quanto non siano disponibili in Extranet, alle
+segreterie dei gruppi parlamentari:4
+4
 
 2
+
+Nuovo testo giusta il n. I dell’O dell’AF del 6 ott. 2006, in vigore dal 1° gen. 2008
+(RU 2008 47 48; FF 2006 6899 6907).
+
+Amministrazione parlamentare
+
+a.
 
 disegni e progetti di atti legislativi;
 
@@ -151,8 +159,6 @@ iniziative parlamentari;
 c.
 
 iniziative dei Cantoni;
-
-Amministrazione parlamentare
 
 d.
 
@@ -171,6 +177,41 @@ rapporti che non concernono l’alta vigilanza.
 5 Le commissioni e delegazioni di vigilanza disciplinano la distribuzione dei verbali
 
 nel settore dell’alta vigilanza.
+Art. 6a5
+
+Extranet
+
+1 I verbali delle commissioni sono resi elettronicamente accessibili in un sistema
+
+informatico protetto (Extranet), per quanto tecnicamente possibile.
+2 L’accesso ai verbali delle commissioni in Extranet è dato:
+
+a.
+
+ai membri delle commissioni;
+
+b.
+
+ai membri dell’altra Camera con compiti uguali o analoghi (commissione
+omologa);
+
+c.
+
+ai competenti collaboratori dei Servizi del Parlamento;
+
+d.
+
+ai collaboratori delle segreterie dei gruppi parlamentari, per quanto si tratti
+di verbali di commissioni concernenti oggetti in deliberazione di cui all’articolo 6 capoverso 4.
+
+3 Le commissioni e delegazioni di vigilanza disciplinano i diritti di accesso in mate-
+
+ria di alta vigilanza.
+4 Il
+
+presidente della commissione può eccezionalmente rinunciare alla messa a
+disposizione elettronica in Extranet qualora preponderanti interessi privati o pubblici
+lo giustifichino. I membri della commissione ne sono informati.
 Art. 7
 
 Diritto di consultazione dei verbali
@@ -191,6 +232,18 @@ per scopi scientifici.
 2 L’approvazione delle domande ai sensi del capoverso 1 compete al segretario
 
 generale dell’Assemblea federale.
+
+5
+
+Introdotto dal n. I dell’O dell’AF del 6 ott. 2006, in vigore dal 1° gen. 2008
+(RU 2008 47 48; FF 2006 6899 6907).
+
+3
+
+171.115
+
+Assemblea federale
+
 3 Nel caso di oggetti ancora in deliberazione secondo l’articolo 6 capoverso 4, il
 
 presidente della commissione può eccezionalmente permettere la consultazione dei
@@ -207,24 +260,22 @@ singoli partecipanti.
 6 La consultazione può essere subordinata all’adempimento di condizioni ed oneri;
 
 in particolare può essere chiesto che i dati personali siano resi anonimi.
-Art. 8
+Art. 86
 
 Documenti
 
-Le disposizioni sulla distribuzione dei verbali delle commissioni e sul diritto di
-consultarli si applicano per analogia ai documenti delle commissioni.
+1 Le disposizioni concernenti la distribuzione dei verbali delle commissioni, la loro
+
+disponibilità elettronica e il diritto di consultarli si applicano per analogia ai documenti delle commissioni.
+2 I documenti voluminosi sono resi disponibili sia in forma cartacea sia in forma
+
+elettronica.
 Art. 9
 
 Verbali e documenti degli Uffici e delle delegazioni
 
 Gli articoli 4–8 si applicano per analogia anche alla verbalizzazione delle sedute
 degli Uffici e delle delegazioni delle Camere.
-
-3
-
-171.115
-
-Assemblea federale
 
 Sezione 3: Controllo parlamentare dell’amministrazione
 Art. 10
@@ -249,6 +300,17 @@ LParl.
 3 L’OPCA dispone degli stessi diritti all’informazione della segreteria delle Com-
 
 missioni della gestione. Può far capo a periti esterni e conferire loro pertinenti diritti.
+6
+
+4
+
+Nuovo testo giusta il n. I dell’O dell’AF del 6 ott. 2006, in vigore dal 1° gen. 2008
+(RU 2008 47 48; FF 2006 6899 6907).
+
+Amministrazione parlamentare
+
+171.115
+
 4 Per far capo ai periti, l’OPCA dispone autonomamente di un apposito credito, sul
 
 cui impiego riferisce annualmente alle Commissioni della gestione.
@@ -266,22 +328,12 @@ Art. 11
 
 blea federale.
 2 I Servizi del Parlamento possono procedere a accreditamenti giornalieri.
-3 L’ordinanza del 21 dicembre 19904 sull’accreditamento dei giornalisti è applicabile per analogia.
+3 L’ordinanza del 21 dicembre 19907 sull’accreditamento dei giornalisti è applicabile per analogia.
 4 Negli ambiti di competenza dell’Assemblea federale, la Delegazione amministrati-
 
 va può privare delle agevolazioni connesse all’accreditamento gli operatori che
 abusano gravemente della libertà di movimento loro concessa. L’interessato
 dev’essere previamente sentito.
-
-4
-
-4
-
-RS 170.61
-
-Amministrazione parlamentare
-
-171.115
 
 Sezione 5: Radiotelevisione
 Art. 12
@@ -301,7 +353,17 @@ Informazione sulle trasmissioni in diretta
 
 Se i dibattiti parlamentari vengono trasmessi in diretta, i deputati ne devono essere
 informati.
+
+7
+
+RS 170.61
+
+5
+
+171.115
 Art. 15
+
+Assemblea federale
 
 Altre registrazioni
 
@@ -360,12 +422,6 @@ b.
 
 indirizzo di posta elettronica;
 
-5
-
-171.115
-
-Assemblea federale
-
 c.
 
 stato civile;
@@ -378,7 +434,7 @@ numero dei figli.
 
 Internet.
 
-Sezione 7:5 Diritto di polizia
+Sezione 7:8 Diritto di polizia
 Art. 16a
 
 Tessere di accesso
@@ -387,6 +443,16 @@ Tessere di accesso
 
 tessera di accesso.
 2 Vi sono due tipi di tessere di accesso:
+
+8
+
+6
+
+Introdotta dal n. I dell’O dell’AF del 18 giu. 2004 (RU 2004 2993; FF 2004 1415 1421).
+
+Amministrazione parlamentare
+
+171.115
 
 a.
 
@@ -435,10 +501,6 @@ fotografia.
 3 Chi intende chiedere una tessera di accesso giornaliera è tenuto a fornire al servizio
 incaricato della sicurezza i dati seguenti:
 
-5
-
-6
-
 a.
 
 cognome e nome;
@@ -447,13 +509,7 @@ b.
 
 indirizzo;
 
-Introdotta dal n. I dell’O dell’AF del 18 giu. 2004 (RU 2004 2993; FF 2004 1415 1421).
-
-Amministrazione parlamentare
-
 c.
-
-171.115
 
 numero di un documento di legittimazione ufficiale o di una tessera di legittimazione del personale della Confederazione.
 
@@ -477,6 +533,12 @@ essere stati rilevati.
 7 Il segretario generale dell’Assemblea federale può permettere che la tessera di
 accesso del personale dei Servizi del Parlamento sia impiegata per altri scopi, in
 particolare per la registrazione delle ore lavorative.
+
+7
+
+171.115
+
+Assemblea federale
 
 Capitolo 2: Amministrazione parlamentare
 Sezione 1: Compiti dei Servizi del Parlamento e collaborazione
@@ -514,12 +576,6 @@ Collaborazione con terzi
 I Servizi del Parlamento possono, per singole prestazioni, concludere contratti con
 terzi.
 
-7
-
-171.115
-
-Assemblea federale
-
 Sezione 2: Organizzazione e direzione dei Servizi del Parlamento
 Art. 20
 
@@ -529,6 +585,8 @@ Delegazione amministrativa
 
 Vigila sulla loro gestione e sulle loro finanze.
 2 La Delegazione amministrativa è in particolare competente per:
+
+8
 
 a.
 
@@ -547,6 +605,10 @@ d.
 
 il disciplinamento del controllo gestionale e del sistema dei rapporti relativo
 al personale dei Servizi del Parlamento;
+
+Amministrazione parlamentare
+
+171.115
 
 e.
 
@@ -598,13 +660,7 @@ Segretario generale dell’Assemblea federale
 e ne presiede la Direzione.
 2 Egli dirige inoltre la segreteria del Consiglio nazionale e dell’Assemblea federale.
 
-8
-
-Amministrazione parlamentare
-
 Art. 23
-
-171.115
 
 Segretario del Consiglio degli Stati
 
@@ -613,17 +669,32 @@ Segretario del Consiglio degli Stati
 tario generale aggiunto dell’Assemblea federale.
 2 Assume la supplenza del segretario generale nell’Assemblea federale plenaria e
 
-nella direzione dei Servizi del Parlamento secondo l’articolo 22 capoverso 1.6
+nella direzione dei Servizi del Parlamento secondo l’articolo 22 capoverso 1.9
 Art. 24
 
 Direzione
 
 1 La composizione della Direzione è definita nel regolamento interno dei Servizi del
 
-Parlamento.7
+Parlamento.10
+
+9
+10
+
+Nuovo testo giusta il n. I dell’O dell’AF del 22 giu. 2007 (Modifica delle strutture di
+direzione), in vigore dal 1° ago. 2007 (RU 2007 3475 3476; FF 2007 3917).
+Nuovo testo giusta il n. I dell’O dell’AF del 22 giu. 2007 (Modifica delle strutture di
+direzione), in vigore dal 1° ago. 2007 (RU 2007 3475 3476; FF 2007 3917).
+
+9
+
+171.115
+
+Assemblea federale
+
 2 La Direzione coadiuva il segretario generale dell’Assemblea federale nell’adem-
 
-pimento dei compiti seguenti:8
+pimento dei compiti seguenti:11
 a.
 
 emanazione del regolamento relativo all’organizzazione e ai compiti dei
@@ -651,7 +722,7 @@ Art. 25
 
 Principio
 
-Il personale dei Servizi del Parlamento soggiace alla legge del 24 marzo 20009 sul
+Il personale dei Servizi del Parlamento soggiace alla legge del 24 marzo 200012 sul
 personale federale. Sempre che la presente ordinanza non disponga altrimenti, sono
 pure applicabili le disposizioni emanate in esecuzione di tale legge.
 Art. 26
@@ -661,28 +732,6 @@ Segretario generale dell’Assemblea federale
 1 La Conferenza di coordinamento nomina il segretario generale dell’Assemblea
 
 federale. La nomina necessita della ratifica dell’Assemblea federale plenaria.
-
-6
-
-7
-8
-9
-
-Nuovo testo giusta il n. I dell'O dell'AF del 22 giu. 2007 (Modifica delle strutture di
-direzione), in vigore dal 1° ago. 2007
-(RU 2007 3475 3476; FF 2007 3917).
-Nuovo testo giusta il n. I dell'O dell'AF del 22 giu. 2007 (Modifica delle strutture di
-direzione), in vigore dal 1° ago. 2007 (RU 2007 3475 3476; FF 2007 3917).
-Nuovo testo giusta il n. I dell'O dell'AF del 22 giu. 2007 (Modifica delle strutture di
-direzione), in vigore dal 1° ago. 2007 (RU 2007 3475 3476; FF 2007 3917).
-RS 172.220.1
-
-9
-
-171.115
-
-Assemblea federale
-
 2 Il mandato del segretario generale dura quattro anni. Decorre dal 1° gennaio che
 
 segue l’inizio della legislatura del Consiglio nazionale e termina il 31 dicembre che
@@ -697,16 +746,33 @@ Assunzione del personale dei Servizi del Parlamento
 1 La Delegazione amministrativa è competente per la costituzione, la modifica e la
 
 risoluzione dei rapporti di lavoro:
+
+11
+12
+13
+
+10
+
 a.
 
-...10
+...13
 
 b.
 
 del segretario del Consiglio degli Stati; l’Ufficio del Consiglio degli Stati è
 previamente sentito;
 
-bbis.11 dei capisettore;
+Nuovo testo giusta il n. I dell’O dell’AF del 22 giu. 2007 (Modifica delle strutture di
+direzione), in vigore dal 1° ago. 2007 (RU 2007 3475 3476; FF 2007 3917).
+RS 172.220.1
+Abrogata n. I dell’O dell’AF del 22 giu. 2007 (Modifica delle strutture di direzione),
+con effetto dal 1° ago. 2007 (RU 2007 3475 3476; FF 2007 3917).
+
+Amministrazione parlamentare
+
+171.115
+
+bbis.14 dei capisettore;
 c.
 
 del segretario delle Commissioni della gestione e della Delegazione della
@@ -739,29 +805,12 @@ b.
 
 il segretario generale dell’Assemblea federale per tutti gli altri casi.
 
-2 Nei casi in cui l’ordinanza del 3 luglio 200112 sul personale federale (Opers)
+2 Nei casi in cui l’ordinanza del 3 luglio 200115 sul personale federale (Opers)
 
 subordini una decisione in materia di personale all’accordo o all’informazione del
 Dipartimento federale delle finanze, il segretario generale dell’Assemblea federale si
 rivolge, invece che al Dipartimento, alla Delegazione amministrativa.
-
-10
-11
-12
-
-10
-
-Abrogata n. I dell'O dell'AF del 22 giu. 2007 (Modifica delle strutture di direzione),
-con effetto dal 1° ago. 2007 (RU 2007 3475 3476; FF 2007 3917).
-Introdotta dal n. I dell'O dell'AF del 22 giu. 2007 (Modifica delle strutture di direzione),
-in vigore dal 1° ago. 2007 (RU 2007 3475 3476; FF 2007 3917).
-RS 172.220.111.3
-
-Amministrazione parlamentare
-
 Art. 29
-
-171.115
 
 Commissione del personale
 
@@ -785,7 +834,20 @@ a tempo determinato.
 colloquio sulle reciproche aspettative; questo colloquio non incide sullo stipendio.
 3 Il 1° gennaio di ogni anno lo stipendio dei collaboratori di cui al capoverso 1 viene
 
-aumentato almeno del 2 per cento e al massimo del 3 per cento, fino al raggiungimento dell’importo massimo del livello di valutazione A della classe di stipendio
+aumentato almeno del 2 per cento e al massimo del 3 per cento, fino al raggiun14
+15
+
+Introdotta dal n. I dell’O dell’AF del 22 giu. 2007 (Modifica delle strutture di direzione),
+in vigore dal 1° ago. 2007 (RU 2007 3475 3476; FF 2007 3917).
+RS 172.220.111.3
+
+11
+
+171.115
+
+Assemblea federale
+
+gimento dell’importo massimo del livello di valutazione A della classe di stipendio
 convenuta nel contratto di lavoro. Stipendi più elevati o altri scatti di stipendio non
 sono possibili.
 Art. 31
@@ -799,7 +861,7 @@ segretario generale dell’Assemblea federale;
 
 b.
 
-...13
+...16
 
 c.
 
@@ -824,23 +886,10 @@ la assegna a una classe di stipendio.
 2 Il servizio competente in materia di personale elabora una raccomandazione in
 
 merito.
-3 Sono applicabili per analogia i criteri di valutazione di cui all’Opers14 e le direttive
+3 Sono applicabili per analogia i criteri di valutazione di cui all’Opers17 e le direttive
 
 del Dipartimento federale delle finanze. Possono essere consultati gli organi di
 valutazione competenti secondo l’articolo 53 lettere a e b Opers.
-13
-14
-
-Abrogata n. I dell'O dell'AF del 22 giu. 2007 (Modifica delle strutture di direzione),
-con effetto dal 1° ago. 2007 (RU 2007 3475 3476; FF 2007 3917).
-RS 172.220.111.3
-
-11
-
-171.115
-
-Assemblea federale
-
 4 Prima di assegnare una funzione alle classi di stipendio 32–38, la Delegazione
 
 amministrativa consulta la Delegazione delle finanze.
@@ -860,11 +909,25 @@ Per le esigenze specifiche dei Servizi del Parlamento, il segretario generale
 dell’Assemblea federale può adeguare o completare le disposizioni esecutive del
 Dipartimento federale delle finanze concernenti le altre prestazioni del datore di
 lavoro.
+
+16
+17
+
+12
+
+Abrogata n. I dell’O dell’AF del 22 giu. 2007 (Modifica delle strutture di direzione),
+con effetto dal 1° ago. 2007 (RU 2007 3475 3476; FF 2007 3917).
+RS 172.220.111.3
+
+Amministrazione parlamentare
+
 Art. 35
+
+171.115
 
 Limitazione del diritto di sciopero
 
-1 I collaboratori dei Servizi del Parlamento che, nell’ambito dell’articolo 96 Opers15,
+1 I collaboratori dei Servizi del Parlamento che, nell’ambito dell’articolo 96 Opers18,
 
 adempiono compiti essenziali per garantire il funzionamento delle commissioni e lo
 svolgimento delle sessioni dell’Assemblea federale non possono scioperare.
@@ -882,7 +945,7 @@ Art. 37
 
 Diritto previgente: abrogazione
 
-L’ordinanza dell’Assemblea federale del 7 ottobre 198816 sui Servizi del Parlamento
+L’ordinanza dell’Assemblea federale del 7 ottobre 198819 sui Servizi del Parlamento
 è abrogata.
 Art. 38
 
@@ -891,24 +954,16 @@ Entrata in vigore
 Eccettuato l’articolo 23 capoverso 2, la presente ordinanza entra in vigore il 1° dicembre 2003. La Conferenza di coordinamento determina l’entrata in vigore
 dell’articolo 23 capoverso 2.
 
-15
-16
-
-12
-
-RS 172.220.111.3
-[RU 1989 334, 1991 482, 1993 3, 1995 4880, 2000 284, 2001 3590]
-
-Amministrazione parlamentare
-
-171.115
-
-Disposizione transitoria della modifica del 22 giugno 200717
+Disposizione transitoria della modifica del 22 giugno 200720
 Gli attuali segretari generali aggiunti conservano tale titolo sino alla risoluzione del
 rapporto di lavoro.
 
-17
+18
+19
+20
 
+RS 172.220.111.3
+[RU 1989 334, 1991 482, 1993 3, 1995 4880, 2000 284, 2001 3590]
 RU 2007 3475; FF 2007 3917
 
 13
