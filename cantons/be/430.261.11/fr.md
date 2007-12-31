@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.261.11"
 title: "Vorsorgereglement über die Leistungen und Beiträge der Bernischen Lehrerversicherungskasse (BLVK)"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/116118/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/116129/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21217"
 format: "pdf"
 ---
@@ -32,5 +32,5 @@ ROB 06–80; en vigueur dès le 1. 6. 2005 et le 1. 1. 2006
 ROB 07–58; en vigueur dès le 1. 1. 2007
 4.7.2007 R
 ROB 07–77; en vigueur dès le 1. 1. 2007
-24.11.2007 R
+21.11.2007 R
 ROB 08–2; en vigueur dès le 1. 1. 2008 et le 1. 8. 2008
