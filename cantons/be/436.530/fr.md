@@ -1,65 +1,89 @@
 ---
 jurisdiction: "BE"
 number: "436.530"
-title: "Direktionsverordnung über die Tarife der Zahnmedizinischen Kliniken (ZMK) der Medizinischen Fakultät der Universität Bern"
+title: "Direktionsverordnung über die Gebühren der Zahnmedizinischen Kliniken der Medizinischen Fakultät der Universität Bern"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/113940/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/113947/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20998"
 format: "pdf"
 ---
 
 436.530
-11 novembre 2004
+29 octobre 2007
 
-Ordonnance de Direction
-fixant les tarifs des cliniques de médecine dentaire de la Faculté de
-médecine de l’Université de Berne
-La Direction de l’instruction publique du canton de Berne,
+Ordonnance
+de Direction fixant les tarifs des cliniques de médecine dentaire de la
+Faculté de médecine de l’Université de Berne
+La Direction de l’instruction publique,
 vu l’article 68, alinéa 2 de la loi du 5 septembre 1996 sur l’Université (LUni) [RSB 436.11] et l’article 122a
-de l’ordonnance du 27 mai 1998 sur l’Université (OUni) [RSB 436.111.1] ,
+de l'ordonnance du 27 mai 1998 sur l’Université (OUni) [RSB 436.111.1] ,
+arrête:
 
 Art. 1
 Champ d’application
-La présente ordonnance de Direction s’applique à l’ensemble des prestations de médecine dentaire
-fournies dans les cliniques de médecine dentaire de la Faculté de médecine de l’Université de Berne.
+La présente ordonnance de Direction s’applique à l’ensemble des examens et prestations médicaux et de
+médecine dentaire fournis dans les cliniques de médecine dentaire de la Faculté de médecine de
+l’Université de Berne.
 Art. 2
-Principes de tarification
-1 Les cliniques de médecine dentaire tarifient leurs prestations d’après le barème établi par la Société
+Tarification
+Le montant du tarif en francs se calcule en multipliant le nombre de points tarifaires par la valeur du point.
+Art. 3
+Système de points tarifaires
+1 Les cliniques de médecine dentaire tarifient leurs examens et leurs prestations de médecine dentaire
 
-suisse d’odonto-stomatologie (SSO), d’après celui de l’Association des laboratoires de prothèse dentaire
-de Suisse (ALPDS) et conformément au contrat conclu entre santésuisse et l’Université de Berne
-(TARMED).
-2 Les prestations fournies par des étudiants et des étudiantes sont facturées à raison de 75 pour cent de
+d’après le barème de points tarifaires du 1er avril 1994 établi par la Société suisse d’odontostomatologie
+(SSO) et d’après celui du 1er avril 1994 de l’Association des laboratoires de prothèse dentaire de Suisse
+(ALPDS).
+2 Les examens médicaux pratiqués et les prestations médicales fournies dans les cliniques de médecine
 
-la valeur du point tarifaire fixée par la Caisse nationale suisse d’assurance en cas d’accidents (SUVA). Les
-chiffres obtenus par le calcul des montants à tarifier sont arrondis selon des principes mathématiques au
-vingtième voire au dixième de franc supérieur ou inférieur.
-3 Les prestations fournies par des assistants et des assistantes sont facturées selon la valeur du point
+dentaire sont rétribués à raison des points tarifaires TARMED.
+Art. 4
+Valeur du point tarifaire
+1 Les prestations fournies par des assistants ou des assistantes, des maîtres assistants ou des maîtres
 
-tarifaire fixée par la SUVA.
-4 Les prestations fournies par des maîtres assistants et des maîtres assistantes, des privat-docents, des
+assistantes, des privatdocents, des professeurs ou des professeures ainsi que des hygiénistes dentaires
+sont facturées selon les valeurs des points tarifaires des barèmes SSO et ALPDS. La valeur des points
+tarifaires de la Suva du 1er avril 1994 n’est appliquée que dans les cas où les prestations sont payées par
+une assurance (LAMal, LAA).
+2 Pour les prestations fournies par des étudiants et des étudiantes, la valeur du point tarifaire équivaut à
 
-professeurs et des professeures ainsi que des hygiénistes dentaires sont facturées selon les positions du
-barème SSO. La valeur du point tarifaire de la SUVA n’est appliquée que dans les cas où les prestations
-sont payées par une assurance.
-5 Les prestations odonto-techniques ainsi que les matériaux et les médicaments utilisés sont facturés
+un franc.
+3 La valeur du point tarifaire TARMED est fixée par convention entre l’Université et santésuisse.
+
+Art. 5
+Réglementation spéciale
+1 A la clinique d’orthodontie, une limite supérieure du montant facturé peut être fixée, dans l’intérêt de
+
+l’enseignement, pour un traitement prodigué dans le cadre des cas étudiés en cours.
+2 Les prestations odonto-techniques ainsi que les matériaux et les médicaments utilisés sont facturés
 
 séparément.
-Art. 3
-Réglementation spéciale
-A la clinique d’orthodontie, un montant forfaitaire de 1 500 francs (diagnostic non compris) s’applique aux
-traitements prodigués dans le cadre de cas étudiés en cours.
-Art. 4
-Abrogation d’un acte législatif
-L’ordonnance de Direction du 19 avril 2000 fixant les tarifs des cliniques de médecine dentaire de la
-Faculté de médecine de l’Université de Berne est abrogée.
-Art. 5
-Entrée en vigueur
-La présente ordonnance de Direction entre en vigueur le 1er janvier 2005.
-Berne, le 11 novembre 2004
-Le directeur de l’instruction publique: Annoni
+Art. 6
+Examens et prestations fournies à l’extérieur
 
+Pour les examens effectués et les prestations fournies à l’extérieur, la durée nécessaire pour parcourir le
+trajet aller et retour à partir du lieu de travail ou du domicile est prise en compte.
+Art. 7
+Accords contractuels sur les prix
+En dérogation à l’article 4, les cliniques de médecine dentaire peuvent conclure des conventions de
+prestations et des accords tarifaires particuliers avec le mandant ou la mandante, pour autant que ceux-ci
+présentent un intérêt pour l’enseignement, la recherche et les prestations. Ces conventions doivent être
+approuvées par la direction de l’Université.
+Art. 8
+Disposition transitoire TARMED
+Tant qu’il n’existe pas de convention entre l’Université et santésuisse au sens de l’article 4, alinéa 4, la
+valeur du point tarifaire TARMED du 16 mai 2006 de la Société des médecins du canton de Berne est
+applicable.
+Art. 9
+Abrogation d’un acte législatif
+L’ordonnance de Direction du 11 novembre 2004 fixant les tarifs des cliniques de médecine dentaire de la
+Faculté de médecine de l’Université de Berne (RSB 436.530) est abrogée.
+Art. 10
+Entrée en vigueur
+La présente ordonnance entre en vigueur le 1er janvier 2008.
+Berne, le 29 octobre 2007
+Le Directeur de l’instruction publique:Pulver
 Appendice
-11.11.2004 OD
-ROB 05–2; en vigueur dès le 1. 1. 2005
+29.10.2007 OD
+ROB 07–133; en vigueur dès le 1. 1. 2008
