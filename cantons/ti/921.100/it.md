@@ -3,11 +3,13 @@ jurisdiction: "TI"
 number: "921.100"
 title: "Legge cantonale sulle foreste"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/103164/it"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/103182/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19922"
 format: "pdf"
 ---
+
+8.4.1.1: L cantonale sulle foreste (LCFo) - 21 aprile 1998
 
 8.4.1.1
 Legge
@@ -17,8 +19,8 @@ IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
 -
 
-in applicazione della legge federale sulle foreste del 4 ottobre 1991 e dell’Ordinanza sulle foreste del
-30 novembre 1992;
+in applicazione della legge federale sulle foreste del 4 ottobre 1991 e dell’Ordinanza sulle foreste del 30
+novembre 1992;
 visto il messaggio 3 giugno 1997 no. 4653 del Consiglio di Stato;
 visto il rapporto 27 marzo 1998 no. 4653 R della Commissione speciale delle bonifiche fondiarie,
 d e c r e t a :
@@ -71,7 +73,7 @@ Art. 5
 3Unitamente alla domanda di dissodamento il Consiglio di Stato decide eventuali oneri e condizioni, le
 
 misure di compenso, la tassa e l’eventuale contributo di compensazione.
-4 1)
+4 [1]
 …
 Distanza dal bosco (art. 17 cpv. 2 LFo)
 1Il piano regolatore fissa la distanza degli edifici e degli impianti dal bosco.
@@ -79,7 +81,8 @@ Art. 6
 2Edifici ed impianti devono rispettare una distanza di almeno 10 m dal bosco.
 3
 In casi eccezionali e con il consenso dell’autorità cantonale il Municipio può concedere deroghe sino a 6 m
-dal limite del bosco.2)
+[2]
+dal limite del bosco.
 Misure di compenso (art. 7 LFo)
 Art. 7
 Di regola le misure di compenso ai sensi dell’articolo 7 capoversi 2 e 3 LFo sono eseguite sulla
@@ -125,11 +128,13 @@ Circolazione con veicoli a motore (art. 15 LFo)
 1
 Art. 13
 Sulle strade forestali è ammesso il traﬃco di veicoli a motore unicamente per scopi forestali,
-agricoli o di interesse pubblico.3)
+[3]
+agricoli o di interesse pubblico.
 2Il proprietario della strada può rilasciare un’autorizzazione eccezionale, sulla base del regolamento deﬁnito
 dal Consiglio di Stato.
 3Il beneﬁciario di un’autorizzazione eccezionale è tenuto a partecipare in misura adeguata ai costi di
 manutenzione.
+
 4Il proprietario provvede ad un’adeguata segnaletica e collabora con il Comune ai necessari controlli.
 
 Utilizzazioni dannose (art. 16 LFo)
@@ -190,8 +195,8 @@ Piano di gestione (art. 20 cpv. 2 LFo)
 1Il piano di gestione è lo strumento che concretizza le indicazioni del piano forestale cantonale e
 Art. 21
 regola nel dettaglio la gestione del bosco per uno o più proprietari.
-2Il piano di gestione è approvato dal Consiglio di Stato e vincola il proprietario.
 
+2Il piano di gestione è approvato dal Consiglio di Stato e vincola il proprietario.
 3Il Consiglio di Stato ne disciplina i contenuti e la procedura di adozione e di revisione.
 
 Gestione (art. 20 LFo)
@@ -219,7 +224,10 @@ della conservazione del bosco.
 2Nell’ambito della pianiﬁcazione forestale devono essere predisposte adeguate misure di prevenzione
 contro i danni causati dalla selvaggina.
 TITOLO V
-Provvedimenti promozionali
+Provvedimenti promozionali e prestazioni finanziarie
+
+[4]
+
 Formazione (art. 30 LFo)
 1Il Consiglio di Stato promuove e sostiene l’istituzione di un centro per la formazione
 Art. 26
@@ -237,49 +245,79 @@ Uso del legno
 1Il Consiglio di Stato promuove e sostiene l’utilizzazione del legno indigeno.
 Art. 28
 2In particolare essa è favorita nel settore dell’edilizia pubblica e dell’approvvigionamento energetico.
-Principi generali
-1Il Gran Consiglio decide la concessione sul sussidio superiore a fr. 1'000’000.--. Negli altri casi
+[5]
+Competenze
+[6]
+1
 Art. 29
-la competenza decisionale spetta al Consiglio di Stato.
+I sussidi sono concessi sino a fr. 1'000’000.-- dal Consiglio di Stato; per importi superiori la
+competenza è del Gran Consiglio.
 2
-I provvedimenti sussidiabili sono da addebitare al conto degli investimenti, riservati quelli relativi
-all’indagine, ricerca e informazione (art. 27) da addebitare al conto di gestione corrente.4)
-3Ai sussidi con la partecipazione della Confederazione è applicabile la Legge federale sugli aiuti ﬁnanziari e
-le indennità del 5 ottobre 1990.
-4Ai sussidi senza la partecipazione della Confederazione è applicabile la Legge sui sussidi cantonali del 22
-giugno 1994.
-Sussidi con la partecipazione
-della Confederazione (art. 35 ss LFo)
-1Il Cantone concede sussidi ﬁno al 50% dei costi sussidiabili riconosciuti dalla Confederazione
+Il Consiglio di Stato designa nel Regolamento le autorità competenti in materia di prestazioni ﬁnanziarie e
+di controllo di qualità.
+3
+I provvedimenti sussidiabili sono da addebitare al conto degli investimenti, riservati quelli previsti dall’art.
+27 da addebitare al conto di gestione corrente.
+[7]
+Provvedimenti sussidiabili
+[8]
+1
 Art. 30
-per:
+Nei limiti determinati dalla pianiﬁcazione ﬁnanziaria e dai crediti stanziati, il Cantone,
+conformemente al diritto federale, accorda sussidi per i seguenti provvedimenti:
 
-a) provvedimenti e misure relative alla gestione del bosco (art. 38 cpv. 1 e 2 LFo);
-b) provvedimenti intesi a prevenire e riparare i danni al bosco (art. 37 LFo).
-2Il Cantone accorda sussidi fino al 45% dei costi sussidiabili riconosciuti dalla Confederazione per:
-a) proteggere la vita ed i beni materiali considerevoli dai pericoli naturali (art. 36 LFo);
-b) istituire e curare le riserve forestali e genetiche (art. 38 cpv. 3 LFo).
-3Il Cantone accorda sussidi ﬁno al 40% dei costi sussidiabili riconosciuti dalla Confederazione per la ricerca
-e lo sviluppo (art. 31 LFo) e per la creazione e la sistemazione di sentieri in bosco.
-4Nel caso di danni causati da eventi naturali o di enti con debole capacità ﬁnanziaria il sussidio riguardante
-le premunizioni può essere aumentato fino al 50%, quello relativo alle strutture di raccordo fino al 60%.
-Sussidi senza la partecipazione
-della Confederazione
-1Il Cantone può concedere sussidi fino al 50% dei costi riconosciuti sussidiabili per:
+a) la protezione dai pericoli naturali (art. 36 LFo);
+b) il bosco di protezione (art. 37 LFo);
+c) la diversità biologica del bosco (art. 38 LFo);
+d) l’economia forestale (art. 38a LFo).
+2
+Nei limiti determinati dalla pianiﬁcazione ﬁnanziaria e dai crediti stanziati, il Cantone accorda inoltre sussidi
+per i seguenti provvedimenti:
+a) l’accessibilità in bosco;
+b) la gestione dei boschi di svago;
+c)
+i provvedimenti previsti dal Piano forestale cantonale (misure operative) approvato dal Consiglio di
+Stato.
+[9]
+Fornitori di prestazioni
+[10]
 Art. 31
-a) interventi selvicolturali in boschi con funzioni particolari, segnatamente quelli ﬁnalizzati alla prevenzione
-di pericoli naturali;
-b) le strutture di raccordo e per il miglioramento della gestione del bosco.
-2Il Cantone può concedere sussidi fino al 40% dei costi riconosciuti sussidiabili per:
-a) interventi finalizzati al ripristino ed alla cura di paesaggi naturali e culturali caratteristici;
-b) ricerche e indagini su temi forestali riguardanti il bosco ticinese;
-c) impianti a scopi energetici utilizzanti legna indigena;
-d) promovimento e sostegno dell’utilizzazione del legno indigeno.
-3Nel caso di danni causati da eventi naturali o di enti con debole capacità ﬁnanziaria il sussidio riguardante
-le strutture di raccordo può essere aumentato fino al 60%.
-4I costi riconosciuti sussidiabili sono stabiliti in sede di preventivo. Per il calcolo del sussidio sono
-computate tutte le spese eﬀettive e indispensabili per un adempimento razionale ed economico. Esse sono
-verificate dall’autorità esecutiva in sede di liquidazione parziale e finale.
+I fornitori di prestazioni beneficiari dei sussidi di cui all’art. 30 sono segnatamente:
+a) i proprietari di bosco;
+b) i proprietari di beni minacciati da pericoli naturali:
+c) i Comuni;
+d) i consorzi di costruzione e/o manutenzione;
+e) le aziende, le imprese forestali e le associazioni della filiera bosco-legno.
+Costi riconosciuti
+[11]
+Art. 31a
+Il Consiglio di Stato definisce nel Regolamento i costi riconosciuti per il calcolo del sussidio.
+Commisurazione del sussidio
+[12]
+Art. 31b
+Dal punto di vista finanziario, il sussidio è stabilito tenuto conto segnatamente:
+a) dell’importanza del provvedimento dal profilo dell’interesse pubblico;
+b) della capacità finanziaria del fornitore di prestazioni.
+Ammontare del sussidio
+[13] 1
+Art. 31c
+Per i provvedimenti riguardanti la protezione dai pericoli naturali e il bosco di protezione, il
+sussidio complessivo massimo è dell’80% dei costi riconosciuti.
+2
+Per i provvedimenti riguardanti la costruzione, la gestione e la manutenzione di stazioni
+nivometereologiche d’importanza cantonale e/o nazionale il sussidio complessivo massimo è del 100% dei
+costi riconosciuti.
+3
+Per i provvedimenti riguardanti la diversità biologica del bosco e l’economia forestale, il sussidio
+complessivo massimo è del 70% dei costi riconosciuti.
+4
+In ogni caso il sussidio cantonale (senza partecipazione federale) o la partecipazione cantonale al sussidio
+complessivo ammonta al massimo al 60% dei costi riconosciuti.
+Diritto suppletorio
+[14]
+Art. 31d
+Per quanto la presente legge non dispone diversamente, è applicabile la Legge sui sussidi
+cantonali del 22 giugno 1994.
 Mutuo di investimento (art. 40 LFo)
 1Il Consiglio di Stato amministra il mutuo globale concesso dalla Confederazione.
 Art. 32
@@ -296,12 +334,14 @@ c) da altri versamenti finalizzati alla conservazione del bosco.
 TITOLO VI
 Disposizioni varie
 Collaborazione e delega
+
 1Il Consiglio di Stato assolve i compiti conferiti dalla legislazione forestale in collaborazione con i
 Art. 34
 proprietari, i Patriziati, i Comuni, le associazioni e le organizzazioni del settore.
 2Esso può delegare a terzi compiti stabiliti dalla presente legge come la promozione della gestione, la
 valorizzazione del legno, la formazione professionale e l’informazione.
 3Il Consiglio di Stato definisce le condizioni e le modalità per le deleghe.
+
 Espropriazione
 Art. 35
 Per tutte le opere ed i provvedimenti forestali previsti nella presente legge o autorizzati in
@@ -313,7 +353,6 @@ dai boschi e dagli alpi di proprietà del Cantone;
 dagli edifici e dagli impianti ivi ubicati;
 dal vivaio forestale.
 2Per quanto non stabilito dalla presente legge è applicabile la legge sul demanio del 18 marzo 1986.
-
 Prestazioni a terzi
 Art. 37
 Il Consiglio di Stato fattura le prestazioni eseguite dal personale forestale a terzi.
@@ -352,11 +391,13 @@ entro il termine di 15 giorni.
 termine di 15 giorni.
 3
 La procedura è retta dalla legge di procedura per le cause amministrative del 19 aprile 1966. Se è prevista
-una procedura di opposizione, chi non ha fatto opposizione non può interporre ricorso.5)
-4 6)
+[15]
+una procedura di opposizione, chi non ha fatto opposizione non può interporre ricorso.
+4 [16]
 …
 TITOLO IX
 Disposizioni finali e transitorie
+
 Applicazione diretta (art. 50 cpv. 1 LFo)
 Art. 43
 Il Consiglio di Stato per quanto non stabilito dalla presente legge, emana direttamente le
@@ -371,34 +412,45 @@ Entrata in vigore
 1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata,
 Art. 45
 unitamente al suo allegato, nel Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone Ticino.
-2Il Consiglio di Stato ne fissa la data dell’entrata in vigore. 7)
+2Il Consiglio di Stato ne fissa la data dell’entrata in vigore. [17]
 
 Pubblicato nel BU 1999, 67.
 
-Note:
-1)
+[1]
+[2]
 
 Cpv. abrogato dalla L 10.10.2005; in vigore dal 1.1.2007 - BU 2006, 435.
 
-2)
-Cpv. modiﬁcato dalla L 4.12.2000; in vigore dal 1.4.2001 - BU 2001, 65; sostituisce il testo
-originale non entrato in vigore per mancanza dell’approvazione federale - BU 1999, 75.
-3)
-
+Cpv. modiﬁcato dalla L 4.12.2000; in vigore dal 1.4.2001 - BU 2001, 65; sostituisce il testo originale non
+entrato in vigore per mancanza dell’approvazione federale - BU 1999, 75.
+[3]
 Cpv. modificato dalla L 10.10.2005; in vigore dal 1.1.2007 - BU 2006, 435.
-
-4)
-
-Cpv. modificato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 528.
-
-5)
-
+[4]
+Titolo modificato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 715.
+[5]
+Nota marginale modificata dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 715.
+[6]
+Art. modificato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 715; precedente modifica: BU 2006, 528.
+[7]
+Nota marginale modificata dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 715.
+[8]
+Art. modificato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 715.
+[9]
+Nota marginale modificata dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 715.
+[10]
+Art. modificato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 715.
+[11]
+Art. introdotto dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 715.
+[12]
+Art. introdotto dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 715.
+[13]
+Art. introdotto dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 715.
+[14]
+Art. introdotto dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 715.
+[15]
 Cpv. modificato dalla L 10.10.2005; in vigore dal 1.1.2007 - BU 2006, 435.
-
-6)
-
+[16]
 Cpv. abrogato dalla L 10.10.2005; in vigore dal 1.1.2007 - BU 2006, 435.
-
-7)
+[17]
 Entrata in vigore: 1° marzo 1999 - BU 1999, 75.
 Approvazione federale: 23 marzo 1999 - BU 2003, 2.
