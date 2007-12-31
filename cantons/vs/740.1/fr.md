@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "740.1"
 title: "Gesetz über den öffentlichen Verkehr"
 lang: "fr"
-version: "1999-06-01"
-source: "https://www.lexfind.ch/tolv/94771/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/94774/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18779"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Loi
 sur les transports publics (LTP)
 du 28 septembre 1998
-
+______________________________________________________________
 Le Grand Conseil du canton du Valais
 vu les articles 6, 31 et 69 de la Constitution cantonale;
 vu la loi fédérale sur les chemins de fer du 20 décembre 1957 modifiée le
@@ -33,7 +33,7 @@ Elle vise le respect et la protection de l'environnement et l'utilisation ration
 en application des directives fédérales et cantonales en la matière.
 3
 A cet effet, elle permet au canton:
-a) d'encourager le transfert du trafic individuel des personnes et des marchandises sur les entreprises de transports publics (ci-après entreprises de transport);
+a) d'encourager le transfert du trafic individuel des personnes et des marchandises sur les entreprises de transports publics (ci-après entreprises de transport );
 b) de favoriser l'ouverture économique des villages de montagne et des vallées éloignées du trafic principal;
 c) d'améliorer la coordination entre entreprises de transports publics d'une
 part, entre transports publics et transports individuels d'autre part;
@@ -49,10 +49,11 @@ publics et par voies aériennes.
 Art. 2
 Principes
 Les entreprises de transport établissent l'offre et le compte prévisionnel pour
-les prestations de trafic régional commandées conjointement par la Confédération et le canton. Elles participent, selon les besoins et sur demande du Département, à l'information des régions et des communes.
+les prestations de trafic régional commandées conjointement par la Confédération et le canton. Elles participent, selon les besoins et sur demande du Dé-
 
 740.1
--2Art. 3
+-2partement, à l'information des régions et des communes.
+Art. 3
 Mesures
 1
 Le canton définit dans les lignes directrices de la politique gouvernementale
@@ -62,7 +63,7 @@ long terme.
 Il octroie aux entreprises de transport, au sens de la législation fédérale, des
 indemnités, des prêts et des aides financières pour leurs besoins d'investissements et leurs coûts d'exploitation.
 3
-Il peut prendre des participations dans les entreprises de transport .
+Il peut prendre des participations dans les entreprises de transport.
 4
 Il peut participer, sur le plan de l'organisation et du financement, à la constitution et à l'exploitation de communautés tarifaires ainsi qu'à la mise en œuvre
 d'autres mesures tarifaires.
@@ -104,11 +105,10 @@ les remplacements ou les compléments d’installations et d’équipements, les
 acquisitions de véhicules destinés à:
 a) augmenter sensiblement la rentabilité et la capacité;
 b) assurer ou améliorer la sécurité de l'exploitation;
-c) prendre des mesures en faveur des handicapés.
 
 740.1
--33
-
+-3c) prendre des mesures en faveur des handicapés.
+3
 Les véhicules et les installations doivent être conçus de façon à être accessibles aux handicapés en respectant le principe de proportionnalité.
 Art. 7
 Conditions
@@ -128,7 +128,7 @@ Autres prestations
 Le canton peut, à titre exceptionnel, octroyer des aides financières au sens de
 la législation cantonale sur les subventions à des entreprises de transport pour
 d'autres prestations qu'il commande ou qu'il reconnaît, notamment pour des
-transports de voy ageurs à caractère touristique, pour des transports de marchandises, ainsi que pour des liaisons intercantonales ou internationales non
+transports de voyageurs à caractère touristique, pour des transports de marchandises, ainsi que pour des liaisons intercantonales ou internationales non
 exploitées toute l'année.
 2
 Il peut faire dépendre ces aides de l'application de principes de comptabilité
@@ -158,44 +158,35 @@ les chemins de fer et ses dispositions d’application.
 Les communes participent aux indemnités du trafic régional et aux aides
 financières pour l'exploitation du trafic d'agglomération.
 3
-La Confédération et le canton peuvent octroyer des contributions d'investissements aux entreprises de chemin de fer, de téléphérique, de navigation et
-d'automobile concessionnaires.
+La Confédération et le canton peuvent octroyer des contributions d'investis-
 
 740.1
--44
-
+-4sements aux entreprises de chemin de fer, de téléphérique, de navigation et
+d'automobile concessionnaires.
+4
 La participation du canton au déficit d'exploitation et aux investissements
 des aéroports d'importance cantonale est fixée à 50 pour cent.
 5
 Le Grand Conseil alloue les crédits annuels nécessaires au paiement des
 parts cantonales par la voie budgétaire.
-Art. 11
+Art. 111
+
 Répartition entre le canton et les communes
+
 1
-La part cantonale de l'aide financière pour l'exploitation du trafic régional et
-d'agglomération est répartie entre le canton et les communes en fonction du
-mode de transport et de son importance selon les modalités suivantes:
-a) Chemins de fer, transports publics d’importance intercantonale et/ou transfrontalière:
-canton
-60 %
-ensemble des communes du canton
-20 %
-communes desservies
-20 %
-b) Transports publics d’importance régionale:
-canton
-60 %
-communes de la région
-20 %
-communes desservies
-20 %
-c) Transports publics d’agglomération:
-canton
-15 %
-communes de la région
-15 %
-communes desservies
-70 %
+
+La part cantonale de l'aide financière pour l'exploitation du trafic régional
+des lignes subventionnées par la Confédération et d'agglomération est répartie
+entre le canton et les communes en fonction du mode de transport et de son
+importance selon le tableau figurant en annexe 1 à la présente loi. Ces taux
+sont susceptibles d'adaptations périodiques par décision du Grand Conseil en
+fonction de l'évolution des taux de participation cantonale définis par la
+Confédération ainsi que par d'autres modifications légales ou structurelles
+fédérales ou cantonales.
+1bis
+Pour les lignes non subventionnées par la Confédération mais reconnues
+par le canton une participation cantonale en principe limitée à 60 pour cent au
+maximum peut être accordée en vertu de l’article 8.
 2
 Le Département est chargé de la répartition des indemnités et des aides financières entre le canton et les communes participant au financement des
 prestations de trafic régional et d’agglomération.
@@ -203,8 +194,11 @@ prestations de trafic régional et d’agglomération.
 Par trafic d'agglomération, il faut entendre celui qui dessert les agglomérations et villes au sens des définitions de l’Office fédéral de la statistique et de
 l'ordonnance fédérale sur la séparation des courants de trafic.
 Art. 12
+
 Répartition intercommunale
+
 1
+
 La répartition des participations communales s’effectue sur la base d’un tableau dressé annuellement par le Département et tenant compte, dans une
 égale proportion, des facteurs suivants:
 a) la population;
@@ -213,8 +207,10 @@ c) la desserte (nombre d’arrêts × nombre de courses).
 2
 Les participations communales sont notifiées aux communes par le Département.
 Art. 13
-Recours
 1
+
+Recours
+
 Les décisions relatives aux participations communales peuvent faire l’objet
 d’une réclamation adressée au Département.
 2
@@ -266,10 +262,10 @@ câbles dont l’approbation est de la compétence fédérale;
 e) il délivre, après consultation des communes, des services et des instances
 intéressés, les autorisations de construire et d'exploiter les téléphériques et
 skilifts sans concession fédérale;
+f) il procède, d’entente avec la Confédération, les cantons et les régions
 
 740.1
--6f) il procède, d’entente avec la Confédération, les cantons et les régions
-concernés à la commande et à l’analyse de l’offre des prestations de trafic
+-6concernés à la commande et à l’analyse de l’offre des prestations de trafic
 régional et signe les conventions y relatives;
 g) il consulte de manière appropriée, en matière de prestations de trafic régional, les régions et les communes concernées;
 h) il attribue les autorisations de transport relevant de sa compétence en vertu
@@ -358,11 +354,56 @@ Entrée en vigueur
 1
 La présente loi est soumise au référendum facultatif.
 2
-Le Conseil d’Etat fixe la date de l’entrée en vigueur de la présente loi.1
+Le Conseil d’Etat fixe la date de l’entrée en vigueur de la présente loi.
 Ainsi adopté en deuxièmes débats au Grand Conseil, à Sion, le 28 septembre
 1998.
 Le président du Grand Conseil: François Gay
 Les secrétaires: Grégoire Dayer, Hans-Peter Constantin
+Intitulé et modifications
+L sur les transports publics du 28 septembre
+1998
 1
+Modification du 13 septembre 2007: n.t.: art. 11;
+n.: Annexe I (valable jusqu’au 31.12.2010)
+a.: abrogé; n .: nouveau; n.t.: nouvelle teneur
 
-Entrée en vigueur le 1 er juin 1999.
+Publication
+
+Entrée en
+vigueur
+
+RO/VS 1999, 6
+
+1.6.1999
+
+BO No 52/2007
+
+1.1.2008
+
+740.1
+-8Annexe I
+Répartition entre canton et communes de la part cantonale de l'aide financière pour l'exploitation des transports publics
+La part cantonale à l'aide financière pour l'exploitation des transports publics
+se répartit en fonction du mode de transport et de son importance selon les
+modalités suivantes:
+a) Chemins de fer, transports publics d’importance intercantonale et/ou transfrontalière:
+canton
+86%
+ensemble des communes du canton
+7%
+communes desservies
+7%
+b) Transports publics d’importance régionale:
+canton
+86%
+communes de la région
+7%
+communes desservies
+7%
+c) Transports publics d’agglomération:
+canton
+15%
+communes de la région
+15%
+communes desservies
+70%
