@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "142.104"
 title: "Reglement über die Festsetzung der fremdenpolizeilichen Gebühren und den Verteilungsmodus zwischen Kanton und Gemeinden"
 lang: "fr"
-version: "2006-11-01"
-source: "https://www.lexfind.ch/tolv/98577/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/98578/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19312"
 format: "pdf"
 ---
@@ -62,15 +62,17 @@ d’un étranger séjournant hors de Suisse reste valable
 2
 Pour les enfants célibataires de moins de 18 ans, la taxe selon le chiffre 1
 s’élève à 30 francs et la taxe selon le chiffre 3 s’élève à 12 francs 50.
-Art. 5
+Art. 52
 Taxes réparties entre l’Etat et les communes
 1. Autorisation d’entrée, assurance d’une autorisation
 65 francs
 2. Autorisation de séjour de courte durée, de séjour ou pour
 frontalier, ou son renouvellement
 65 francs
-3. Autorisation d’établissement et prolongation du délai de
-contrôle de l’autorisation
+3. Autorisation d’établissement
+95 francs
+3bis Prolongation du délai de contrôle de l’autorisation
+d’établissement
 65 francs
 4. Modification (changement d’état civil avec changement de
 nom, changement de commune, changement de canton,
@@ -87,7 +89,7 @@ correspondance pour les frontaliers
 65 francs
 2
 Pour les enfants célibataires de moins de 18 ans, la taxe selon les chiffres 1,
-2, 3, 4 et 7 s’élève à 30 francs et la taxe pour les chiffres 5 et 6 s’élève à
+2, 3, 3bis, 4 et 7 s’élève à 30 francs et la taxe pour les chiffres 5 et 6 s’élève à
 12 francs 50.
 3
 Les montants ci-dessus sont répartis entre l’Etat et les communes à raison de
@@ -104,6 +106,7 @@ Art. 71
 
 Taxes pour les décisions préalables du Service de l’industrie, du
 commerce et du travail
+1
 Durant la phase transitoire, les taxes suivantes sont perçues:
 1. autorisation de séjour CE/AELE
 300 francs
@@ -113,7 +116,6 @@ Durant la phase transitoire, les taxes suivantes sont perçues:
 4. autorisation de séjour de courte durée CE/AELE
 non contingentée
 50 francs
-1
 
 142.104
 -35. autorisation frontalière
@@ -125,7 +127,7 @@ positive. Elle revient à l’Etat.
 
 II. Taxes pour les étrangers auxquels ne s’applique pas l’accord
 sur la libre circulation des personnes
-Art. 8
+Art. 82
 Taxes revenant à l’Etat
 1
 Les taxes suivantes reviennent à l’Etat:
@@ -133,36 +135,35 @@ Les taxes suivantes reviennent à l’Etat:
 représentation suisse à l’étranger à délivrer un visa, autorisation
 d’entrée pour frontaliers, assurance interne d’une première
 autorisation de travail
-65 francs
+95 francs
 2. Décision interne de prise d’emploi, de changement de canton,
 de place ou de profession
-65 francs
+95 francs
 3. Prolongation du délai pendant lequel l’autorisation
 d’établissement d’un étranger séjournant hors de Suisse demeure
 valable
 65 francs
 4. Visa de retour ou modification d’un visa délivré par l’Office
-fédéral des étrangers ou par une représentation diplomatique
+fédéral des migrations ou par une représentation diplomatique
 ou consulaire suisse
-36 francs
-5. Examen et approbation d’une déclaration de garantie
+45 francs
+5. Examen et approbation d’une déclaration de prise en charge
 30 francs
 6. Octroi d’un sauf-conduit
 50 francs
 2
-Pour les enfants célibataires de moins de 18 ans, la taxe selon les chiffres 1,
-2, et 3 s’élève à 30 francs.
+Pour les enfants célibataires de moins de 18 ans, la taxe selon les chiffres 1 et
+2 s’élève à 60 francs.
 3
 Les montants ci-dessus reviennent à l’Etat, le cas échéant après déduction de
 la taxe de l’Office fédéral des étrangers pour le traitement des données dans le
 Registre central des étrangers.
-Art. 9
+Art. 92
 Taxes réparties entre l’Etat et les communes
 1. Autorisation de séjour de courte durée, de séjour ou pour
-frontaliers, ou son renouvellement
-2. Autorisation de prise d’emploi, de changement de canton,
-de place ou de profession
-3. Assentiment
+frontaliers, ou son renouvellement ou sa prolongation
+2. abrogé
+3. abrogé
 4. Autorisation d’établissement
 5. Prolongation du délai de contrôle de l’autorisation
 d’établissement
@@ -174,35 +175,33 @@ du livret pour étranger
 domicile
 8. Changement d’employeur ou de lieu de travail pour les
 frontaliers
+9. Changement d’adresse à l’étranger pour les frontaliers
 
-65 francs
-65 francs
-65 francs
-65 francs
+95 francs
+95 francs
 65 francs
 
 65 francs
 25 francs
-65 francs
+95 francs
+25 francs
 
 142.104
--49. Changement d’adresse à l’étranger pour les frontaliers
-25 francs
-10. Prolongation de l’admission provisoire
+-410. Prolongation de l’admission provisoire
 65 francs
 11. Modification ou remplacement d’un livret pour étrangers
 des personnes admises provisoirement
 65 francs
 2
 Pour les enfants célibataires de moins de 18 ans, la taxe selon les chiffres 1,
-2, 3, 4, 5, 6, 8, 10 et 11 s’élève à 30 francs et la taxe pour les chiffres 7 et 9
-s’élève à 12 francs 50.
+4 et 8 s’élève à 60 francs et la taxe pour les chiffres 5, 6, 10 et 11 s’élève à 30
+francs.
 3
 Les montants ci-dessus sont répartis entre l’Etat et les communes à raison de
 50 pour cent pour l’Etat et 50 pour cent pour les communes, après déduction
 de la taxe de l’Office fédéral des étrangers pour le traitement des données
 dans le Registre central des étrangers qui s’élève à 6 francs par prestation.
-Art. 10
+Art. 102
 Taxes revenant aux communes
 Les taxes suivantes reviennent aux communes:
 1. Préavis des demandes d’autorisation de séjour pour une première
@@ -210,7 +209,7 @@ entrée
 20 francs
 2. Annonce d’arrivée
 25 francs
-3. Visa d’une déclaration de garantie, en plus des frais
+3. Visa d’une déclaration de prise en charge, en plus des frais
 10 francs
 Art. 111
 
@@ -252,11 +251,11 @@ Dispositions finales
 1
 Toutes les dispositions contraires au présent règlement, en particulier l’arrêté
 fixant les taxes de police des étrangers du 29 mai 2002 et le règlement
-d’exécution fixant le mode de répartition des taxes perçues en matière de po-
+d’exécution fixant le mode de répartition des taxes perçues en matière de police des étrangers du 10 octobre 1967, sont abrogées.
 
 142.104
--5lice des étrangers du 10 octobre 1967, sont abrogées.
-2
+-52
+
 Le département de l’économie, des institutions et de la sécurité est chargé de
 son application.
 3
@@ -270,6 +269,8 @@ R fixant les taxes de police des étrangers et leur
 mode de répartition entre l’Etat et les communes du 18 décembre 2002
 1
 Modification du 6 décembre 2006: n.t.: art. 7, 11
+2
+Modification du 9 janvier 2008: n.t.: art. 5, 8 à 10
 a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
 
 Publication
@@ -278,7 +279,9 @@ Entrée
 en vigueur
 
 RO/VS 2002, 220
-BO No 52/2006
+RO/VS 2006, 194
+BO No 2/2008
 
 1.1.2003
 1.11.2006
+1.1.2008
