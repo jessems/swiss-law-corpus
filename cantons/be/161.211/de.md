@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "161.211"
 title: "Verordnung über die Aus- und Weiterbildung der Gerichtspersonen"
 lang: "de"
-version: "1997-01-01"
-source: "https://www.lexfind.ch/tolv/123928/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/123933/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22283"
 format: "pdf"
 ---
@@ -16,8 +16,9 @@ Verordnung
 über die Aus- und Weiterbildung der Gerichtspersonen
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 12 Absatz 2 Ziffer 3 des Gesetzes vom 14. März 1995 über die Organisation der
-Gerichtsbehörden in Zivil- und Strafsachen [BSG 161.1] (GOG) und Artikel 60 f. der Verordnung über das
-öffentliche Dienstrecht vom 12. Mai 1993 [BSG 153.011.1] (Personalverordnung),
+Gerichtsbehörden in Zivil- und Strafsachen (GOG [BSG 161.1]) und Artikel 60 f. der Verordnung über das
+öffentliche Dienstrecht vom 12. Mai 1993 (Personalverordnung [Aufgehoben durch Personalgesetz vom 16.
+9. 2004; BSG 153.01, jetzt Personalverordnung vom 18. 5. 2005; BSG 153.011.1]),
 auf Antrag der Justiz-, Gemeinde- und Kirchendirektion,
 beschliesst:
 I. Zuständigkeit und Organisation
@@ -34,16 +35,24 @@ der Aus- und Weiterbildung.
 2 Der Kommission gehören an:
 
 a
-b
-c
-d
-e
 
 drei Mitglieder des Obergerichts, wovon ein Mitglied der Anklagekammer und mindestens je ein
 Mitglied der beiden Abteilungen sind,
+
+b
+
 eine Vertreterin oder ein Vertreter der Staatsanwaltschaft,
+
+c
+
 eine Gerichtspräsidentin oder ein Gerichtspräsident,
+
+d
+
 eine Untersuchungsrichterin oder ein Untersuchungsrichter sowie
+
+e
+
 eine Kammerschreiberin oder ein Kammerschreiber.
 
 3 Das Obergericht bestimmt die Präsidentin oder den Präsidenten. Im übrigen konstituiert sich die
@@ -70,13 +79,14 @@ dieser Verordnung vorgesehene Ausbildung erhalten.
 
 Art. 4
 Durchführung
-
 1 Die Weiterbildungskommission erlässt in Zusammenarbeit mit dem Polizeikommando des Kantons Bern,
 
 dem Institut für Rechtsmedizin und weiteren Institutionen den Lehrgang für die Ausbildung und ist für den
 Vollzug verantwortlich.
 2 Auswärtige Referentinnen und Referenten können beigezogen werden.
-3 Die Kurse können mit der Ausbildung der Polizeibeamtinnen und -beamten koordiniert werden.
+3 Die Kurse können mit der Ausbildung der Polizeimitarbeiterinnen und -mitarbeiter [Fassung vom 17. 10.
+
+2007]koordiniert werden.
 4 Der französischen Sprache ist durch spezielle Kurse oder Integration Rechnung zu tragen.
 
 Art. 5
@@ -113,9 +123,9 @@ Die Amtsinhaberinnen und Amtsinhaber haben mindestens alle zwei Jahre eine
 Weiterbildungsveranstaltung zu besuchen.
 Art. 10
 Durchführung
-1 Die Weiterbildungsveranstaltungen werden jährlich nach Bedarf ein oder mehrere Male durchgeführt. Sie
+1 Die Weiterbildungsveranstaltungen werden jährlich nach Bedarf ein oder mehrere Male durchgeführt.
 
-können in der Form von Tageskursen oder mehrtägigen Seminaren organisiert werden.
+Sie können in der Form von Tageskursen oder mehrtägigen Seminaren organisiert werden.
 2 Die Weiterbildung kann mit Veranstaltungen anderer Institutionen, die sich mit der entsprechenden Aus-
 
 und Weiterbildung befassen, koordiniert werden.
@@ -127,20 +137,27 @@ Inhalt
 1 Gegenstand der Weiterbildung sind insbesondere:
 
 a
-b
-c
-
-d
-e
 
 Neuerungen im internationalen, eidgenössischen und kantonalen Recht, in der Technik und in
 andern Lebensbereichen,
+
+b
+
 neue Erkenntnisse im zivilrechtlichen und zivilprozessualen Bereich,
+
+c
+
 neue Erkenntnisse im strafrechtlichen und strafprozessualen Bereich, neue kriminalistische
 Methoden oder Erfahrungen, besondere oder neue Formen der Kriminalität, ihre Vorbeugung
 und Bekämpfung,
+
+d
+
 Probleme bei der Zusammenarbeit der Justizbehörden, Vereinfachungen, Änderungen der
 Organisationsstrukturen, Vereinheitlichungen,
+
+e
+
 Belange der Verhandlungsführung, der Entscheidsfindung und der Verfahrenspsychologie.
 
 2 Ausserdem soll der Erfahrungsaustausch gefördert werden.
@@ -152,9 +169,9 @@ Art. 12
 1 Die Präsidentinnen und Präsidenten der Kreis-, der Einzel-und der Jugendgerichte sowie die
 
 Untersuchungsrichterämter organisieren unter Beizug der Staatsanwaltschaft die Weiterbildung.
-2 Die Weiterbildungskommission setzt für die Gerichtskreise I-IIIIV-VI, VII-IX, X-XIII, für das Jugendgericht
+2 Die Weiterbildungskommission setzt für die Gerichtskreise I–IIIIV–VI, VII–IX, X–XIII, für das
 
-und gemeinsam für die vier regionalen Untersuchungsrichterämter und das kantonale
+Jugendgericht und gemeinsam für die vier regionalen Untersuchungsrichterämter und das kantonale
 Untersuchungsrichteramt je eine Arbeitsgruppe ein, die diese Veranstaltungen in ihrem
 Zuständigkeitsbereich vorzubereiten und durchzuführen hat. In die Arbeitsgruppen sind auch
 Vertreterinnen oder Vertreter der Auszubildenden zu delegieren.
@@ -178,7 +195,9 @@ Kosten
 1 Der Kanton trägt die Kosten für Unterkunft, Verpflegung und Reise im Rahmen der kantonalen
 
 Vorschriften, sowie für Kurs-, Schul- und Taggelder.
-2 Im übrigen gelten die Bestimmungen der Personalverordnung [BSG 153.011.1] (Art. 60 f.)
+2 Im übrigen gelten die Bestimmungen der Personalverordnung (Art. 60 f.) [Aufgehoben durch
+
+Personalgesetz vom 16. 9. 2004; BSG 153.01, jetzt Personalverordnung vom 18. 5. 2005; BSG 153.011.1].
 3 Während der Dauer der Teilnahme an einer Weiterbildungsveranstaltung darf in der Regel keine
 
 Stellvertretung angestellt werden.
@@ -187,6 +206,7 @@ Teilnahme von Personal der Zentralverwaltung oder von Dritten
 1 Die unentgeltliche Teilnahme an Veranstaltungen der Weiterbildungskommission steht auf
 
 entsprechendes Gesuch hin auch den Mitarbeiterinnen und Mitarbeiter der Justiz-, Gemeinde- und
+
 Kirchendirektion sowie der andern Direktionen und der Staatskanzlei offen. Dem Gesuch ist zu
 entsprechen, sofern dadurch nicht die Bedürfnisse der Justiz beeinträchtigt werden.
 2 Auf entsprechendes Gesuch hin können auch Personen zu den Veranstaltungen der
@@ -194,13 +214,12 @@ entsprechen, sofern dadurch nicht die Bedürfnisse der Justiz beeinträchtigt we
 Weiterbildungskommission zugelassen werden, die nicht der bernischen Verwaltung oder Justiz
 angehören. Diese Teilnehmerinnen und Teilnehmer haben jedoch einen Kostenbeitrag zu leisten, der für
 die betreffende Veranstaltung durch die Weiterbildungskommission festgelegt wird.
-
 Art. 16
 Entschädigung
 1 Die Aus- und Weiterbildungskurse zählen als Arbeitszeit.
-2 Erfordert die Teilnahme an den Aus- und Weiterbildungsveranstaltungen die Abwesenheit vom Dienstort,
+2 Erfordert die Teilnahme an den Aus- und Weiterbildungsveranstaltungen die Abwesenheit vom
 
-so gilt die Reise als Dienstreise und berechtigt zu den üblichen Entschädigungen.
+Dienstort, so gilt die Reise als Dienstreise und berechtigt zu den üblichen Entschädigungen.
 VI. Schlussbestimmungen
 Art. 17
 Aufhebung eines Erlasses
@@ -214,4 +233,8 @@ Im Namen des Regierungsrates
 Der Präsident: Lauri
 Der Staatsschreiber: Nuspliger
 Anhang
-9. 10. 1996 V BAG 96-86, in Kraft am 1. 1. 1997
+9.10.1996 V
+BAG 96–86, in Kraft am 1. 1. 1997
+Änderungen
+17.10.2007 V
+Polizeiverordnung, BAG 07–107 (Art. 17), in Kraft am 1. 1. 2008
