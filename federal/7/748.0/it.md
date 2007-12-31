@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1950/471_491_479"
 title: "Legge federale del 21 dicembre 1948 sulla navigazione aerea (LNA)"
 short: "LNA"
 lang: "it"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/471_491_479/20070401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1950-471_491_479-20070401-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/471_491_479/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1950-471_491_479-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla navigazione aerea
 748.0
 
 (LNA1)
-del 21 dicembre 1948 (Stato 1° aprile 2007)
+del 21 dicembre 1948 (Stato 1° gennaio 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 36 e 37ter della Costituzione federale2;3
@@ -3163,58 +3163,16 @@ aerea svizzera per l’esercizio di linee aeree regolari.190
 beneficiario.
 Art. 101a191
 
-2. Agli
-aerodromi
-
-1 La Confederazione può concedere prestiti con interessi e condizioni
-
-d’ammortamento preferenziali per migliorie e ampliamenti degli aeroporti di Basilea–Mulhouse, Ginevra e Zurigo sino a concorrenza del
-25 per cento delle spese di costruzione; se motivi importanti lo giustificano, essa può in via eccezionale superare questo limite.
-2 La Confederazione può concedere prestiti con interessi preferenziali
-
-sino a concorrenza del 25 per cento:
-a.
-
-delle spese di costruzione, di installazione, di miglioria o di
-ampliamento di aerodromi che servono principalmente al traffico commerciale regionale oppure servono in ampia misura
-all’istruzione e al perfezionamento aeronautici o alla Scuola
-svizzera di aviazione da trasporto;
-
-b.
-
-delle indennità che devono essere versate per le restrizioni della proprietà fondiaria giusta l’articolo 44 capoverso 1.
+2. ...
 
 Art. 102192
 II. Partecipazioni
 
-188
-189
-190
-191
-192
-
-46
-
 La Confederazione può partecipare a imprese esercitanti aerodromi e a
 imprese di trasporto aereo se siffatta partecipazione è giustificata
 dall’interesse generale.
-
-Nuovo testo giusta il n. I 62 della LF del 14 dic. 1984 sui provvedimenti di risparmio
-1984, in vigore dal 1° gen. 1986 (RU 1985 660; FF 1984 I 1013).
-Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
-(RU 1994 3010 3024; FF 1992 I 540).
-Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
-(RU 1994 3010 3024; FF 1992 I 540).
-Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
-(RU 1994 3010 3024; FF 1992 I 540).
-Nuovo testo giusta il n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974
-(RU 1973 1738 1750; FF 1971 I 197).
-
-748.0
-
-Legge federale
-
 Art. 103193
+
 III. Esame degli
 aiuti pubblici
 
@@ -3223,13 +3181,47 @@ aiuti pubblici
 Commissione della concorrenza esamina la compatibilità con
 l’articolo 13 dell’accordo del 21 giugno 1999194 tra la Confederazione
 Svizzera e la Comunità europea sul trasporto aereo:
-a.
-
-dei progetti di decisioni del Consiglio federale che favoriscono
+a.195 dei progetti di decisioni del Consiglio federale che favoriscono
 singole imprese o rami di produzione rientranti nel campo
 d’applicazione di tale accordo, segnatamente le prestazioni e
-le partecipazioni previste negli articoli 101, 101a e 102 della
-presente legge;
+le partecipazioni previste negli articoli 101 e 102 della presente legge;
+
+188
+189
+190
+191
+
+192
+193
+
+194
+195
+
+46
+
+Nuovo testo giusta il n. I 62 della LF del 14 dic. 1984 sui provvedimenti di risparmio
+1984, in vigore dal 1° gen. 1986 (RU 1985 660; FF 1984 I 1013).
+Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
+(RU 1994 3010 3024; FF 1992 I 540).
+Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
+(RU 1994 3010 3024; FF 1992 I 540).
+Introdotto dal n. I della LF del 18 giu. 1993 (RU 1994 3010; FF 1992 I 540). Abrogato
+dal n. II 21 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e
+della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008
+(RU 2007 5779 5817; FF 2005 5349).
+Nuovo testo giusta il n. I della LF del 17 dic. 1971, in vigore dal 1° gen. 1974
+(RU 1973 1738 1750; FF 1971 I 197).
+Abrogato giusta il n. I della LF del 26 giu. 1998 (RU 1998 2566; FF 1997 III 982).
+Nuovo testo giusta il n. I della LF del 19 mar. 2004, in vigore dal 1° set. 2004
+(RU 2004 3867 3868; FF 2003 5424).
+RS 0.748.127.192.68
+Nuovo testo giusta il n. II 21 della LF del 6 ott. 2006 (Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
+in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+
+748.0
+
+Legge federale
 
 b.
 
@@ -3245,7 +3237,7 @@ Consiglio federale e dall’Amministrazione.
 3 Le autorità competenti per la decisione tengono conto del risultato di
 
 tale esame.
-Art. 103a195
+Art. 103a196
 IV. Istruzione e
 perfezionamento
 aeronautici
@@ -3263,23 +3255,7 @@ spese al prezzo di costo. I dettagli sono disciplinati in via contrattuale.
 4 Il Consiglio federale disciplina la sorveglianza e istituisce un organo
 
 incaricato di conciliare gli interessi dei servizi interessati.
-
-193
-
-Abrogato giusta il n. I della LF del 26 giu. 1998 (RU 1998 2566; FF 1997 III 982).
-Nuovo testo giusta il n. I della LF del 19 mar. 2004, in vigore dal 1° set. 2004
-(RU 2004 3867 3868; FF 2003 5424).
-194 RS 0.748.127.192.68
-195 Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
-(RU 1994 3010 3024; FF 1992 I 540).
-
-47
-
-748.0
-
-Navigazione aerea
-
-Art. 103b196
+Art. 103b197
 V. Scuola
 svizzera di
 aviazione da
@@ -3296,12 +3272,27 @@ dell’Ufficio federale per esercitare la propria attività.
 3 Il Consiglio federale stabilisce i dettagli dei compiti, delle condizioni
 
 di ammissione, dell’esercizio e della ripartizione dei costi.
-Art. 103c197
+Art. 103c198
 2. Sorveglianza
 
 La Scuola sottostà alla sorveglianza dell’Ufficio federale.
-Art. 103d198
 
+196
+
+Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
+(RU 1994 3010 3024; FF 1992 I 540).
+197 Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
+(RU 1994 3010 3024; FF 1992 I 540).
+198 Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
+(RU 1994 3010 3024; FF 1992 I 540).
+
+47
+
+748.0
+
+Navigazione aerea
+
+Art. 103d199
 3. Prestazioni
 finanziarie
 
@@ -3309,7 +3300,7 @@ Il Dipartimento disciplina le prestazioni finanziarie degli allievi e delle
 imprese di navigazione aerea alla Scuola.
 
 Parte quarta: Applicazione e disposizioni finali
-Art. 104199
+Art. 104200
 I. Riserva della
 legislazione sulle
 telecomunicazioni
@@ -3332,28 +3323,10 @@ aeromobili
 militari
 1. In generale
 
-196
-
 1 La Confederazione risponde soltanto conformemente agli articoli 64
 
 a 74 e 77 a 79 dei danni cagionati da aeromobili militari svizzeri a
 persone ed a beni che si trovano a terra.
-
-Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
-(RU 1994 3010 3024; FF 1992 I 540).
-197 Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
-(RU 1994 3010 3024; FF 1992 I 540).
-198 Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
-(RU 1994 3010 3024; FF 1992 I 540).
-199 Nuovo testo giusta il n. 18 dell’all. alla LF del 30 apr. 1997 sull’organizzazione delle
-poste, in vigore dal 1° gen. 1998 (RS 783.1).
-
-48
-
-748.0
-
-Legge federale
-
 2 Del rimanente, la presente legge si applica agli aeromobili militari
 
 soltanto nella misura in cui essa è espressamente dichiarata applicabile
@@ -3365,17 +3338,30 @@ circolazione e
 ordinanza sui
 segnali
 
+199
+
 Il servizio competente del Dipartimento federale della difesa, della
 protezione della popolazione e dello sport prende, d’intesa con l’Ufficio federale, i provvedimenti necessari affinché gli aeromobili militari osservino le norme emanate per la sicurezza della circolazione,
 nonché l’ordinanza sui segnali. Se queste norme sono fissate da accordi internazionali conclusi dalla Svizzera, esse si applicano senz’altro
 agli aeromobili militari svizzeri.
 
+Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
+(RU 1994 3010 3024; FF 1992 I 540).
+200 Nuovo testo giusta il n. 18 dell’all. alla LF del 30 apr. 1997 sull’organizzazione delle
+poste, in vigore dal 1° gen. 1998 (RS 783.1).
+
+48
+
+748.0
+
+Legge federale
+
+Art. 107a201
 IIIa. Protezione
 dei dati
 
 1 L’Ufficio federale tratta i dati personali necessari all’applicazione
 
-Art. 107a200
 della presente legge, compresi i dati:
 a.
 
@@ -3415,21 +3401,7 @@ gli aeromobili a motore senza occupanti;
 d.
 
 gli aeromobili a motore con occupanti e il cui peso o carico
-alare sono minimi.201
-
-200
-
-Introdotto dal n. I 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
-delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029).
-201 Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
-(RU 1994 3010 3024; FF 1992 I 540).
-
-49
-
-748.0
-
-Navigazione aerea
+alare sono minimi.202
 
 2 Se è il caso esso può fissare norme speciali per queste categorie di
 
@@ -3451,6 +3423,20 @@ b.
 
 l’applicazione alla circolazione aerea nella Svizzera delle norme contenute in detti accordi;
 
+201
+
+Introdotto dal n. I 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
+delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
+(RU 1999 3071 3124; FF 1998 2029).
+202 Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
+(RU 1994 3010 3024; FF 1992 I 540).
+
+49
+
+748.0
+
+Navigazione aerea
+
 c.
 
 l’adattamento alle innovazioni tecniche nel campo della navigazione aerea.
@@ -3463,14 +3449,14 @@ Con l’entrata in vigore della presente legge sono abrogate tutte le
 disposizioni contrarie ad essa; in particolare:
 a.
 
-il decreto del Consiglio federale del 27 gennaio 1920202 che
+il decreto del Consiglio federale del 27 gennaio 1920203 che
 regola la circolazione aerea in Svizzera e le prescrizioni esecutive emanate dal Dipartimento federale dell’ambiente, dei
 trasporti, dell’energia e delle comunicazioni e dall’Ufficio
 federale;
 
 b.
 
-le prescrizioni del Consiglio federale del 24 gennaio 1921203
+le prescrizioni del Consiglio federale del 24 gennaio 1921204
 concernenti la circolazione degli aeromobili sopra e sulle
 acque.
 
@@ -3481,23 +3467,9 @@ Esecuzione
 
 Il Consiglio federale fissa la data dell’entrata in vigore della presente
 legge; esso è incaricato di eseguirla.
-Data dell’entrata in vigore: 15 giugno 1950204
+Data dell’entrata in vigore: 15 giugno 1950205
 
-202
-203
-204
-
-50
-
-[RU 36 183]
-[RU 37 84]
-DCF del 5 giu. 1950 (RU 1950 I 504).
-
-748.0
-
-Legge federale
-
-Disposizioni finali della modifica del 17 dicembre 1971205
+Disposizioni finali della modifica del 17 dicembre 1971206
 III
 1 Nell’applicazione
 
@@ -3507,17 +3479,37 @@ zone di rumore.
 
 2 Le procedure giusta l’articolo 44 che, al momento dell’entrata in
 
-vigore della presente legge206, sono avviate secondo il diritto cantonale nell’intento di istituire zone di sicurezza o di rumore vanno portate
+vigore della presente legge207, sono avviate secondo il diritto cantonale nell’intento di istituire zone di sicurezza o di rumore vanno portate
 a termine secondo il diritto cantonale.
+
+203
+204
+205
+206
+207
+
+50
+
+[RU 36 183]
+[RU 37 84]
+DCF del 5 giu. 1950 (RU 1950 I 504).
+RU 1973 1738; FF 1971 I 197
+Questa L è entrata in vigore il 1° gen. 1974, salvo l’art. 34 che è entrato in vigore il
+23 nov. 1973 (RU 1973 1750).
+
+748.0
+
+Legge federale
+
 IV
-Dopo due anni dall’entrata in vigore della presente legge207,
+Dopo due anni dall’entrata in vigore della presente legge208,
 l’iscrizione di aeromobili cui è applicabile l’articolo 53 è cancellata
 d’ufficio dalla matricola se il proprietario o l’esercente non rispondono alle prescrizioni di detto articolo.
 V
 La consegna del certificato di rumore previsto nell’articolo 56 capoverso 1 lettera c può essere attuata successivamente per le diverse
 categorie d’aeromobili.
 
-Disposizioni finali della modifica del 26 giugno 1998208
+Disposizioni finali della modifica del 26 giugno 1998209
 1 Le autorizzazioni di esercizio rilasciate in virtù del diritto previgente
 
 rimangono in vigore fino alla scadenza della loro validità. Non possono più essere modificate o rinnovate.
@@ -3529,31 +3521,24 @@ tali diritti venissero pregiudicati da accordi internazionali, non può
 essere preteso alcun indennizzo dalla Confederazione. I diritti in concessione esistenti possono essere revocati o limitati con riserva di
 indennizzo.
 
-205
-206
-
-RU 1973 1738; FF 1971 I 197
-Questa L è entrata in vigore il 1° gen. 1974, salvo l’art. 34 che è entrato in vigore il
-23 nov. 1973 (RU 1973 1750).
-207 Questa L è entrata in vigore il 1° gen. 1974, salvo l’art. 34 che è entrato in vigore il
-23 nov. 1973 (RU 1973 1750).
-208 RU 1998 2566; FF 1997 III 982
-
-51
-
-748.0
-
-Navigazione aerea
-
-Disposizioni finali della modifica del 18 giugno 1999209
+Disposizioni finali della modifica del 18 giugno 1999210
 1 Le procedure di concessione edilizia e di autorizzazione di costru-
 
 zione pendenti al momento dell’entrata in vigore della presente modifica sono continuate come procedure d’approvazione dei piani. Per le
 espropriazioni va, se del caso, attuata a posteriori la procedura d’opposizione.
 2 Ai ricorsi pendenti si applica il diritto procedurale previgente.
 
-209
+208
+
+Questa L è entrata in vigore il 1° gen. 1974, salvo l’art. 34 che è entrato in vigore il
+23 nov. 1973 (RU 1973 1750).
+209 RU 1998 2566; FF 1997 III 982
+210 RU 1999 3071; FF 1998 2029
+
+51
+
+748.0
 
 52
 
-RU 1999 3071; FF 1998 2029
+Navigazione aerea
