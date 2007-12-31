@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1371_1371_1371"
 title: "Ordinanza del 12 aprile 1995 sulla compensazione dei rischi nell'assicurazione malattie (OCoR)"
 short: "OCoR"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1371_1371_1371/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1371_1371_1371-20070101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1371_1371_1371/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1371_1371_1371-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ nell’assicurazione malattie
 832.112.1
 
 (OCoR)1
-del 12 aprile 1995 (Stato 5 dicembre 2006)
+del 12 aprile 1995 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 18 e 105 della legge federale del 18 marzo 19942 sull’assicurazione
@@ -502,26 +502,16 @@ Disposizioni finali
 1 L’ordinanza IX del 31 agosto 199229 sull’assicurazione contro le malattie concer-
 
 nente la compensazione dei rischi tra le casse malati (ordinanza IX) è abrogata.
-2 La compensazione dei rischi 1994 e 1995 soggiace al diritto previgente. Se la
-
-gestione della compensazione dei rischi è trasferita dal Concordato degli assicuratori
-malattie svizzeri all’istituzione comune, l’articolo 15 della presente ordinanza è
-applicabile anche alla compensazione dei rischi secondo il previgente diritto, per
-quanto l’UFSP non abbia ancora notificato alcuna decisione.
-3 Per gli anni civili 1995 e 1996, gli assicuratori trasmettono i dati all’organo di
-
-gestione della compensazione dei rischi ai sensi degli articoli 3 e 12 dell’ordinanza
-IX e degli articoli 2 e 10 della presente ordinanza.
+2 e 3 ...30
 4 La presente ordinanza entra in vigore il 1° gennaio 1996 con effetto sino al 31 dicembre 2005.
 5 La durata di validità della presente ordinanza è prorogata di 5 anni alla scadenza
-del termine secondo il capoverso 4.30
+del termine secondo il capoverso 4.31
 
-Disposizione finale della modificazione del 15 giugno 199831
-La compensazione dei rischi 1997 e la compensazione dei rischi 1998 sono effettuate secondo il diritto anteriore.
-
-Disposizione finale della modificazione del 3 dicembre 200432
-L’articolo 6 capoverso 4 non si applica all’acconto per la compensazione provvisoria
-dei rischi 2005.
+Disposizione finale della modificazione del 15 giugno 199832
+Disposizione finale della modificazione del 3 dicembre 200433
+Disposizione finale della modificazione del 9 novembre 200534
+La presente modifica è valida per la compensazione definitiva dei rischi a partire dal
+2004.
 
 28
 29
@@ -529,31 +519,22 @@ dei rischi 2005.
 31
 32
 
+33
+
+34
+
 8
 
 Nuovo testo giusta il n. I dell’O del 9 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5643).
 [RU 1992 1738, 1993 2013]
+Abrogati dal n. IV 52 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 Introdotto dal n. I dell’O del 9 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5643).
-RU 1998 1841
-RU 2004 5079
-
-Compensazione dei rischi
-
-832.112.1
-
-Disposizione finale della modificazione del 9 novembre 200533
-La presente modifica è valida per la compensazione definitiva dei rischi a partire dal
-2004.
-
-33
-
+RU 1998 1841. Abrogata dal n. IV 52 dell’O del 22 ago. 2007 concernente
+l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008
+(RU 2007 4477).
+RU 2004 5079. Abrogata dal n. IV 52 dell’O del 22 ago. 2007 concernente
+l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008
+(RU 2007 4477).
 RU 2005 5643
-
-9
-
-832.112.1
-
-10
-
-Assicurazione contro le malattie
