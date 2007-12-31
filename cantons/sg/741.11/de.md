@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "741.11"
 title: "Energieverordnung"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/78509/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/78512/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15759"
 format: "pdf"
 ---
@@ -26,9 +26,9 @@ Die Anforderungen an eine sparsame und rationelle Energieverwendung
 gelten für Neubauten und Umbauten, die beheizt, gekühlt oder befeuchtet
 werden.
 Allgemeine Anforderungen an den Wärmeschutz von Bauten
-Art. 2.
+Art. 2.3
 1 Neubauten und Umbauten entsprechen der Norm SIA 380/1, Thermische
-Energie im Hochbau, Ausgabe 2001, soweit diese Verordnung keine
+Energie im Hochbau, Ausgabe 2007, soweit diese Verordnung keine
 besonderen Vorschriften enthält.
 2 Es gelten die Grenzwerte.
 Klimadaten
@@ -44,15 +44,15 @@ Energie.
 2 Die zu Heizzwecken zugeführte Elektrizität wird doppelt gewichtet.
 b) Standardlösungen
 Art. 5.
-1
-Die Anforderung nach Art. 5 Abs. 1 des Energiegesetzes vom 26. Mai 20003
+1 Die Anforderung nach Art. 5 Abs. 1 des Energiegesetzes vom 26. Mai 20004
 gilt als erfüllt, wenn eine der im Anhang 1 zu dieser Verordnung geregelten
 Standardlösungen ausgeführt und keine elektrische Widerstandsheizung
 eingesetzt wird.
 c) Ausnahmen
 Art. 6.
-1 Von der Erfüllung der Anforderung nach Art. 5 Abs. 1 des Energiegesetzes
-vom 26. Mai 20004 befreit sind Erweiterungen von bestehenden Bauten,
+1
+Von der Erfüllung der Anforderung nach Art. 5 Abs. 1 des Energiegesetzes
+vom 26. Mai 20005 befreit sind Erweiterungen von bestehenden Bauten,
 wenn die neugeschaffene Energiebezugsfläche:
 a) weniger als 50 m 2 beträgt;
 b) höchstens 20 Prozent der Energiebezugsfläche des bestehenden
@@ -62,14 +62,14 @@ a) Kühlräume
 Art. 7.
 1 Wird ein Raum auf unter 8 °C gekühlt, darf der mittlere Wärmezufluss
 durch die umschliessenden Bauteile 5 W/m2 nicht überschreiten.
-2 Für die Berechnung massgebend sind die Auslegungstemperatur des
+2
+Für die Berechnung massgebend sind die Auslegungstemperatur des
 gekühlten Raumes und die Umgebungstemperatur. Als Umgebungstemperatur
 gilt gegen:
 a) beheizte Räume: Auslegungstemperatur für die Beheizung;
 b) Aussenklima: 20 °C;
 c) Erdreich oder unbeheizte Räume: 10 °C.
-3
-Die Anforderungen nach Abs. 1 dieser Bestimmung gelten nicht für
+3 Die Anforderungen nach Abs. 1 dieser Bestimmung gelten nicht für
 gekühlte Räume mit weniger als 30 m3 Nutzvolumen, deren umschliessende
 
 Bauteile einen mittleren U-Wert von höchstens 0,15 W/m 2K einhalten.
@@ -92,7 +92,7 @@ Nachweis
 Art. 11.
 1 Mit dem Baugesuch wird nachgewiesen, dass die Anforderungen nach
 dieser Verordnung und nach Art. 5 Abs. 1 des Energiegesetzes vom 26. Mai
-20005 erfüllt werden.
+20006 erfüllt werden.
 2 Der Nachweis kann nach Erteilung der Baubewilligung erbracht werden
 .Mit den Bauarbeiten kann begonnen werden, wenn der Nachweis von der
 Gemeindebehörde genehmigt ist.
@@ -107,7 +107,7 @@ b) von der Erfüllung der Anforderungen
 Art. 13.
 1
 Von den Anforderungen nach dieser Verordnung und nach Art. 5 Abs. 1 des
-Energiegesetzes vom 26. Mai 20006 befreit sind:
+Energiegesetzes vom 26. Mai 20007 befreit sind:
 a) Ersatz, Änderung und Instandstellung energetisch wichtiger Bauteile,
 wenn die Baukosten Fr.25 000.- nicht erreichen;
 b) Bauten, die auf weniger als 10 °C aktiv beheizt werden, ausgenommen
@@ -143,7 +143,7 @@ c) der MINERGIE-Standard eingehalten wird.
 Ausnahmen von der Bewilligungspflicht von Anlagen
 
 Art. 17.
-1 Keiner Bewilligung nach dem Energiegesetz vom 26. Mai 2000 7 bedürfen:
+1 Keiner Bewilligung nach dem Energiegesetz vom 26. Mai 2000 8 bedürfen:
 a) Anlagen zur Kühlung, wenn die gesamte in einer Baute installierte
 Kälteleistung weniger als 20 kW beträgt;
 b) Anlagen zur Kühlung, wenn die Kälteleistung mit erneuerbaren Energien
@@ -174,72 +174,312 @@ Art. 19.
 1
 Auf Grossverbraucher werden für die Dauer der Vereinbarung Art. 9 und 10
 dieser Verordnung sowie Art. 10 Abs. 1 lit. a und Art. 11 des Energiegesetzes
-vom 26. Mai 20008 nicht angewendet.
+vom 26. Mai 20009 nicht angewendet.
 Zusammenschluss von Grossverbrauchern
-Art. 20.
+Art. 20.10
 1 Grossverbraucher können sich zu Gruppen zusammenschliessen.
-2 Schliessen sich Grossverbraucher zusammen, bezeichnen sie eine
+2
+Schliessen sich Grossverbraucher zusammen, bezeichnen sie eine
 gemeinsame Vertretung.
 3
-Der Austritt oder Ausschluss bedarf der Zustimmung des Amtes für
-Umweltschutz.
+Der Austritt oder Ausschluss bedarf der Zustimmung des Amtes für Umwelt
+und Energie.
 
 III. Vollzug
 1. Zuständige Stelle des Staates
-Amt für Umweltschutz
-Art. 21.
-1
-Das Amt für Umweltschutz ist zuständige Stelle des Staates für den Vollzug
-der Energiegesetzgebung, soweit nichts anderes bestimmt ist.
+Amt für Umwelt und Energie
+Art. 21.11
+1 Das Amt für Umwelt und Energie ist zuständige Stelle des Kantons für den
+Vollzug der Energiegesetzgebung, soweit nichts anderes bestimmt ist.
 
-2. Private Kontrolle9
-Art. 22.10
-Art. 23.11
-Art. 24.12
-Art. 25.13
-Art. 26.14
-Art. 27.15
+2. Private Kontrolle12
+Art. 22.13
+Art. 23.14
+Art. 24.15
+Art. 25.16
+Art. 26.17
+Art. 27.18
 Nachkontrolle
-Art. 28.
+Art. 28.19
 1
 Die politische Gemeinde überprüft wenigstens 10 Prozent der Nachweise
 und der Bestätigungen auf deren Rechtmässigkeit.
-2
-Sie meldet Unregelmässigkeiten unverzüglich dem Amt für Umweltschutz.
 
-Art. 29.16
+2
+
+Sie meldet Unregelmässigkeiten unverzüglich dem Amt für Umwelt und
+Energie.
+
+Art. 29.20
 
 VI. Schlussbestimmungen
 Aufhebung bisherigen Rechts
 Art. 30.
 1
-Die Energieverordnung vom 8. Januar 1991 17 wird aufgehoben.
+Die Energieverordnung vom 8. Januar 1991 21 wird aufgehoben.
 Vollzugsbeginn
 Art. 31.
 1
 Diese Verordnung wird ab 1. Juli 2001 angewendet.
-Der Präsident der Regierung:
-lic. iur. Anton Grüninger, Landammann
-Der Staatssekretär:
-lic. iur. Martin Gehrer
 
 Anhang 1
 Standardlösungen
 
 1.Verbesserte Wärmedämmung
-- Verbesserung aller U-Werte der Einzelbauteile um wenigstens 30 Prozent
+- Verbesserung aller U-Werte der Einzelbauteile gemäss Tabelle
 
-2.Verbesserte Wärmedämmung der Gebäudehülle und erneuerbare Energien
-für Warmwasser bei Wohnbauten:
-- Verbesserung aller U-Werte der Einzelbauteile um wenigstens 20 Prozent
+Bauteil gegen
+Bauteil
+
+Grenzwerte Uli in W/(m2 K)
+
+Grenzwerte Uli in W/(m2 K)
+
+ohne Wärmebrückennachweis
+Aussenklima
+unbeheizte
+oder weniger
+Räume oder
+als 2 m im
+mehr als 2 m im
+Erdreich
+Erdreich
+0,20
+0,25
+
+mit Wärmebrückennachweis
+Aussenklima
+unbeheizte
+oder weniger als Räume oder
+2 m im Erdreich mehr als 2 m im
+Erdreich
+0,20
+0,30
+
+opake Bauteile
+(Decke, Wand,
+Boden)
+opake Bauteile
+0,20
+mit
+Flächenheizungen
+Fenster,
+1,00
+Fenstertüren und
+Türen
+Fenster mit
+0,70
+vorgelagerten
+Heizkörpern
+Tore (Türen
+1,70
+grösser als 6 m2 )
+Storenkasten
+
+0,50
+
+0,20
+
+0,20
+
+0,25
+
+1,20
+
+1,00
+
+1,20
+
+1,00
+
+0,70
+
+1,00
+
+2,00
+
+1,70
+
+2,00
+
+0,50
+
+0,60
+
+0,60
+
+2.Verbesserte Wärmedämmung und erneuerbare Energien für Warmwasser
+bei Wohnbauten
+- Verbesserung aller U-Werte der Einzelbauteile gemäss Tabelle
 - wahlweise Sonnenkollektoranlage mit einer verglasten Absorberfläche von
-wenigstens 3 Prozent der Energiebezugsfläche oder Wassererwärmung mit
+wenigstens 2 Prozent der Energiebezugsfläche oder Wassererwärmung mit
 Wärmepumpe
 
-3.Verbesserte Wärmedämmung der Gebäudehülle und mechanische Lüftung:
-- Verbesserung aller U-Werte der Einzelbauteile um wenigstens 20 Prozent
+Bauteil gegen
+Bauteil
+
+Grenzwerte Uli in W/(m2 K)
+
+Grenzwerte Uli in W/(m2 K)
+
+ohne Wärmebrückennachweis
+Aussenklima
+unbeheizte
+oder weniger
+Räume oder
+als 2 m im
+mehr als 2 m im
+Erdreich
+Erdreich
+0,20
+0,25
+
+mit Wärmebrückennachweis
+Aussenklima
+unbeheizte
+oder weniger als Räume oder
+2 m im Erdreich mehr als 2 m im
+Erdreich
+0,20
+0,30
+
+opake Bauteile
+(Decke, Wand,
+Boden)
+opake Bauteile
+0,20
+mit
+Flächenheizungen
+Fenster,
+1,20
+Fenstertüren und
+Türen
+Fenster mit
+0,90
+vorgelagerten
+Heizkörpern
+Tore (Türen
+1,70
+grösser als 6 m2 )
+Storenkasten
+
+0,50
+
+0,20
+
+0,20
+
+0,25
+
+1,40
+
+1,20
+
+1,40
+
+1,20
+
+0,90
+
+1,20
+
+2,00
+
+1,70
+
+2,00
+
+0,50
+
+0,60
+
+0,60
+
+3.Verbesserte Wärmedämmung und mechanische Lüftung
+
+- Verbesserung aller U-Werte der Einzelbauteile gemäss Tabelle
 - mechanische Lüftung mit Wärmerückgewinnung und einem mittleren
 Luftwechsel von wenigstens dem Standardluftwechsel bis höchstens 0,6/h
+
+Bauteil gegen
+Bauteil
+
+Grenzwerte Uli in W/(m2 K)
+
+Grenzwerte Uli in W/(m2 K)
+
+ohne Wärmebrückennachweis
+Aussenklima
+unbeheizte
+oder weniger
+Räume oder
+als 2 m im
+mehr als 2 m im
+Erdreich
+Erdreich
+0,20
+0,25
+
+mit Wärmebrückennachweis
+Aussenklima
+unbeheizte
+oder weniger als Räume oder
+2 m im Erdreich mehr als 2 m im
+Erdreich
+0,20
+0,30
+
+opake Bauteile
+(Decke, Wand,
+Boden)
+opake Bauteile
+0,20
+mit
+Flächenheizungen
+Fenster,
+1,20
+Fenstertüren und
+Türen
+Fenster mit
+0,90
+vorgelagerten
+Heizkörpern
+Tore (Türen
+1,70
+grösser als 6 m2 )
+Storenkasten
+
+0,50
+
+0,20
+
+0,20
+
+0,25
+
+1,40
+
+1,20
+
+1,40
+
+1,20
+
+0,90
+
+1,20
+
+2,00
+
+1,70
+
+2,00
+
+0,50
+
+0,60
+
+0,60
 
 4.Wärmepumpe
 - Elektro-Wärmepumpe für wenigstens 50 Prozent des zulässigen
@@ -252,7 +492,7 @@ des zulässigen Wärmebedarfes für Heizung und Warmwasser
 
 6.Sonnenkollektoren für Wohnbauten
 - Sonnenkollektoranlage mit einer verglasten Absorberfläche von wenigstens
-10 Prozent der Energiebezugsfläche für Warmwasser und
+7 Prozent der Energiebezugsfläche für Warmwasser und
 Heizungsunterstützung
 
 7.Abwärmenutzung
@@ -270,7 +510,6 @@ Haustechnische Anlagen
 
 1.Wärmeerzeugung und -speicherung
 1.1 Die Dämmstärke von Wassererwärmern sowie Warmwasser- und
-
 Wärmespeichern beträgt allseitig wenigstens:
 Speicherinhalt in Litern
 
@@ -299,6 +538,7 @@ aus betrieblichen oder aus hygienischen Gründen höher sein muss.
 
 2.Wärmeverteilung und -abgabe
 2.1 Die Vorlauftemperaturen für neue oder ersetzte Wärmeabgabesysteme
+
 betragen bei der massgebenden Auslegetemperatur höchstens 50 °C.
 Ausgenommen sind Hallenheizungen mit Bandstrahler sowie
 Heizungssysteme, namentlich für Gewächshäuser, sofern diese eine
@@ -421,7 +661,6 @@ beheizt werden.
 3.1 Lüftungstechnische Anlagen mit Aussenluft und Fortluft werden mit
 einer Wärmerückgewinnung ausgerüstet.
 3.2 Mechanische Abluftanlagen von beheizten Räumen werden entweder mit
-
 einer kontrollierten Zuführung der Ersatzluft und einer
 Wärmerückgewinnung oder einer Nutzung der Abluftwärme ausgerüstet,
 sofern der Abluftvolumenstrom mehr als 2500 m3 je Stunde und die
@@ -460,6 +699,7 @@ bis
 7 m/s.
 
 3.4 Grössere Luftgeschwindigkeiten sind zulässig:
+
 a) wenn mit einer fachgerechten Energieverbrauchsrechnung nachgewiesen
 wird, dass kein erhöhter Energieverbrauch auftritt;
 b) bei weniger als 1000 Jahresbetriebsstunden;
@@ -468,23 +708,29 @@ c) wenn sie wegen einzelner räumlicher Hindernisse nicht vermeidbar sind.
 wesentlich abweichenden Nutzungen oder Betriebszeiten werden mit
 Einrichtungen versehen, die einen individuellen Betrieb ermöglichen.
 
-1 In Vollzug ab 1. Juli 2001. Geändert durch Nachtrag vom 13. Dezember
-2005, nGS 41-16.
+1 nGS 36-57. In Vollzug ab 1. Juli2001. Geändert durch Nachtrag vom
+13. Dezember 2005, nGS 41-16; Abschnitt II Ziff. 48 des VI. Nachtrags zum
+GeschR vom 30. Oktober 2007, nGS 42-101 (sGS 141.3); II. Nachtrag vom
+9. Oktober 2007, nGS 42-122.
 2 sGS 741.1.
-3 sGS 741.1.
+3 Fassung gemäss II. Nachtrag.
 4 sGS 741.1.
 5 sGS 741.1.
 6 sGS 741.1.
 7 sGS 741.1.
 8 sGS 741.1.
-9 Der Vollzug richtet sich nach der interkantonalen Vereinbarung über den
+9 sGS 741.1.
+10 Geändert durch VI. Nachtrag zum GeschR.
+11 Geändert durch VI. Nachtrag zum GeschR.
+12 Der Vollzug richtet sich nach der interkantonalen Vereinbarung über den
 Vollzug der Privaten Kontrolle im Energiebereich vom 13. Januar 2005, sGS
 741.115.
-10 Aufgehoben durch Nachtrag.
-11 Aufgehoben durch Nachtrag.
-12 Aufgehoben durch Nachtrag.
 13 Aufgehoben durch Nachtrag.
 14 Aufgehoben durch Nachtrag.
 15 Aufgehoben durch Nachtrag.
 16 Aufgehoben durch Nachtrag.
-17 nGS 33-74 (sGS 741.11).
+17 Aufgehoben durch Nachtrag.
+18 Aufgehoben durch Nachtrag.
+19 Geändert durch VI. Nachtrag zum GeschR.
+20 Aufgehoben durch Nachtrag.
+21 nGS 33-74 (sGS 741.11).
