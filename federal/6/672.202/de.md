@@ -4,8 +4,8 @@ sr: "672.202"
 eli: "https://fedlex.data.admin.ch/eli/cc/1962/1622_1680_1702"
 title: "Verordnung vom 14. Dezember 1962 über Massnahmen gegen die ungerechtfertigte Inanspruchnahme von Doppelbesteuerungsabkommen des Bundes"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1622_1680_1702/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1622_1680_1702-20070101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1622_1680_1702/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1622_1680_1702-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Doppelbesteuerungsabkommen des Bundes
 
 672.202
 
-vom 14. Dezember 1962 (Stand am 5. Dezember 2006)
+vom 14. Dezember 1962 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf den Bundesbeschluss vom 22. Juni 19511 über die Durchführung von
@@ -25,10 +25,12 @@ Doppelbesteuerung,
 in Ausführung der vom Bund abgeschlossenen Abkommen zur Vermeidung der
 Doppelbesteuerung,
 bestimmt:
+
 Art. 1
-I. Ungerechtfertigte Inanspruchnahme einer
-Steuerentlastung
-1. Im allgemeinen
+I. Ungerechtfertigte Inanspruchnahme
+einer Steuerentlastung
+1. Im
+allgemeinen
 
 1 Die in einem zwischenstaatlichen Abkommen des Bundes zur Ver-
 
@@ -62,10 +64,10 @@ kommt.
 2 Eine Steuerentlastung wird insbesondere dann missbräuchlich bean-
 
 sprucht, wenn sie Einkünfte betrifft,
-
 AS 1962 1622
-1
 SR 672.2
+
+1
 
 1
 
@@ -77,18 +79,21 @@ a.
 
 die zu einem wesentlichen Teil direkt oder indirekt zur Erfüllung von Ansprüchen nicht abkommensberechtigter Personen
 verwendet werden; der Erfüllung von Ansprüchen ist in der
-Regel gleichgestellt die Verwendung der Einkünfte zur Abschreibung von Vermögenswerten, deren Gegenwert direkt
+Regel gleichgestellt die Verwendung der Einkünfte zur
+Abschreibung von Vermögenswerten, deren Gegenwert direkt
 oder indirekt nicht abkommensberechtigten Personen zugekommen ist oder zukommt;
 
 b.
 
 die einer juristischen Person mit Sitz in der Schweiz zugute
-kommen, an der nicht abkommensberechtigte Personen zu einem wesentlichen Teil direkt oder indirekt durch Beteiligung
+kommen, an der nicht abkommensberechtigte Personen zu
+einem wesentlichen Teil direkt oder indirekt durch Beteiligung
 oder in anderer Weise interessiert sind und die keine angemessenen Gewinnausschüttungen vornimmt;
 
 c.
 
-die auf Grund eines Treuhandverhältnisses einem nicht abkommensberechtigten Treugeber zugute kommen;
+die auf Grund eines Treuhandverhältnisses einem nicht
+abkommensberechtigten Treugeber zugute kommen;
 
 d.
 
@@ -103,7 +108,8 @@ II. Verfahren
 Sachverhalts
 
 Die Steuerbehörden der Kantone und des Bundes sind befugt, von Personen, die einen Antrag auf Steuerentlastung stellen oder denen die
-Steuerentlastung zugute kommt, die erforderlichen Auskünfte, Bescheinigungen und Belege zu verlangen.
+Steuerentlastung zugute kommt, die erforderlichen Auskünfte,
+Bescheinigungen und Belege zu verlangen.
 Art. 4
 
 2. Massnahmen
@@ -139,7 +145,8 @@ der Steuerbehörde des Vertragsstaates von der Tatsache der
 ungerechtfertigten Inanspruchnahme einer Steuerentlastung
 Kenntnis zu geben, sofern auf andere Weise weder der Mangel
 
-Ungerechtfertigte Inanspruchnahme von Doppelbesteuerungsabkommen
+Massnahmen gegen die ungerechtfertigte Inanspruchnahme
+von Doppelbesteuerungsabkommen. BRB
 
 672.202
 
@@ -148,13 +155,13 @@ behoben noch eine künftige ungerechtfertigte Inanspruchnahme der Steuerentlastu
 
 seitig die von ihnen festgestellten ungerechtfertigten Steuerentlastungen und die von ihnen beabsichtigten oder getroffenen Massnahmen.
 3 Der Verkehr mit ausländischen Steuerbehörden (Abs. 1 Buchst. c und
+
 e) und die Einforderung ausländischer Quellensteuern (Abs. 1 Buchst.
 d) sind ausschliesslich Sache der Eidgenössischen Steuerverwaltung.
-4 Vorbehalten bleiben weitergehende Bestimmungen in Bundesratsbe-
+4 Vorbehalten bleiben weitergehende Bestimmungen in Bundesrats-
 
-schlüssen oder in Vereinbarungen mit ausländischen Behörden über die
-Durchführung von Abkommen sowie die strafrechtliche Verfolgung
-gemäss Artikel 6.
+beschlüssen oder in Vereinbarungen mit ausländischen Behörden über
+die Durchführung von Abkommen sowie die strafrechtliche Verfolgung gemäss Artikel 6.
 Art. 52
 3. Entscheide
 und Rechtsmittel
@@ -227,30 +234,25 @@ Quellensteuern nicht nachkommt,
 unterliegt den Strafdrohungen des Artikels 62 des Verrechnungssteuergesetzes.
 3 Im Übrigen finden auf die Widerhandlungen die Vorschriften der
 
-Artikel 64 und 67 des Verrechnungssteuergesetzes sinngemäss Anwendung.
+Artikel 64 und 67 des Verrechnungssteuergesetzes sinngemäss
+Anwendung.
 Art. 7
 IV. Schlussbestimmungen
 1. Durchführung
 
-1 Das Eidgenössische Finanz- und Zolldepartement ist befugt, die er-
+1 Das
 
-forderlichen Verfahrensvorschriften aufzustellen.
+Eidgenössische Finanz- und Zolldepartement ist befugt, die
+erforderlichen Verfahrensvorschriften aufzustellen.
+
 2 Die Eidgenössische Steuerverwaltung trifft als zuständige schweize-
 
 rische Verwaltungsbehörde im Sinne der Abkommen die für die
 gleichmässige und richtige Durchführung dieses Beschlusses erforderlichen Massnahmen und Anordnungen.
-Art. 8
-2. Änderung der
-Ausführungsbestimmungen zum
-schweizerisch-amerikanischen Einkommenssteuerabkommen
+Art. 84
+2. ...
 
-Der Bundesratsbeschluss vom 2. November 19514 über die Ausführung
-des Abkommens zwischen der Schweizerischen Eidgenossenschaft und
-den Vereinigten Staaten von Amerika zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen wird wie folgt
-geändert:
-...
 Art. 9
-
 3. Inkrafttreten
 
 1 Dieser Beschluss tritt am 31. Dezember 1962 in Kraft.
@@ -261,29 +263,19 @@ findet auf Steuerentlastungen Anwendung, die für nach dem
 
 3 Abweichend von Absatz 2 finden Anwendung
 
-a.
 4
 
 4
+
+a.
 
 Artikel 6 auf alle Tatbestände, die nach dem Inkrafttreten dieses
 Beschlusses eingetreten sind;
 
-[AS 1951 1031, 1967 83, 1974 1962, 1975 2266. AS 1998 1807 Art. 22]
-
-Ungerechtfertigte Inanspruchnahme von Doppelbesteuerungsabkommen
-
 b.
-
-672.202
 
 Artikel 8 auf alle Entscheide der Eidgenössischen Steuerverwaltung, die nach dem Inkrafttreten dieses Beschlusses eröffnet
 werden.
 
-5
-
-672.202
-
-6
-
-Doppelbesteuerung
+Aufgehoben durch Ziff. IV 17 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).

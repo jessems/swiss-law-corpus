@@ -4,8 +4,8 @@ sr: "672.202"
 eli: "https://fedlex.data.admin.ch/eli/cc/1962/1622_1680_1702"
 title: "Ordinanza del 14 dicembre 1962 concernente i provvedimenti contro l'uso senza causa legittima delle convenzioni conchiuse dalla Confederazione per evitare le doppie imposizioni"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1622_1680_1702/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1622_1680_1702-20070101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1622_1680_1702/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1622_1680_1702-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ concernente i provvedimenti contro l’uso
 senza causa legittima delle convenzioni conchiuse
 dalla Confederazione per evitare
 le doppie imposizioni
-del 14 dicembre 1962 (Stato 5 dicembre 2006)
+del 14 dicembre 1962 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visto il decreto federale del 22 giugno 19511 concernente l’esecuzione delle
@@ -26,6 +26,7 @@ doppia imposizione,
 in esecuzione delle convenzioni conchiuse dalla Confederazione per evitare le
 doppie imposizioni,
 decreta:
+
 Art. 1
 I. Pretesa senza
 causa legittima
@@ -45,14 +46,18 @@ convenzione»).
 tima:
 a.
 
-quando non si verificano le condizioni specificate nella convenzione, in particolare quelle concernenti il domicilio o la sede in Svizzera, il diritto di godimento, l’imposizione;
+quando non si verificano le condizioni specificate nella convenzione, in particolare quelle concernenti il domicilio o la
+sede in Svizzera, il diritto di godimento, l’imposizione;
 
 b.
 
 quando essa è abusiva.
 
 Art. 2
-2. Pretesa abusiva a uno sgravio d’imposta
+2. Pretesa
+abusiva a uno
+sgravio
+d’imposta
 
 1 Una persona fisica, una persona giuridica o una società di persone
 
@@ -60,9 +65,7 @@ con domicilio o sede in Svizzera pretende abusivamente uno sgravio
 d’imposta quando la pretesa avrebbe per conseguenza che di una parte
 essenziale dello sgravio fruirebbero, direttamente o indirettamente,
 persone non aventi diritto ai vantaggi della convenzione.
-2 Uno sgravio d’imposta è, in modo particolare, preteso abusivamente
 
-quando riguarda entrate:
 RU 1962 1702
 1
 RS 672.2
@@ -73,12 +76,16 @@ RS 672.2
 
 Doppia imposizione
 
+2 Uno sgravio d’imposta è, in modo particolare, preteso abusivamente
+
+quando riguarda entrate:
 a.
 
 che, per una parte essenziale, sono, direttamente o indirettamente, impiegate a soddisfare diritti di persone non aventi
 diritto ai vantaggi della convenzione; di regola, è equiparato al
 soddisfacimento di diritti l’impiego di entrate per ammortare
-beni il cui controvalore è stato o è conferito, direttamente o indirettamente, a persone non aventi diritto ai vantaggi della
+beni il cui controvalore è stato o è conferito, direttamente o
+indirettamente, a persone non aventi diritto ai vantaggi della
 convenzione;
 
 b.
@@ -97,26 +104,32 @@ non avente diritto ai vantaggi della convenzione;
 d.
 
 di cui fruiscono una fondazione di famiglia con sede in Svizzera o una società di persone che pur avendo la sede in Svizzera non vi esercita un’azienda, alle quali sono interessate, per
-una parte essenziale, persone non aventi diritto ai vantaggi della convenzione.
+una parte essenziale, persone non aventi diritto ai vantaggi
+della convenzione.
 
 Art. 3
 II. Procedura
 1. Accertamento
 della fattispecie
 
-Le autorità fiscali dei Cantoni e della Confederazione possono le persone presentano un’istanza di sgravio d’imposta o le persone che fruiscono dello sgravio forniscano le informazioni, i certificati e i documenti giustificativi necessari.
+Le autorità fiscali dei Cantoni e della Confederazione possono esigere
+che le persone che presentano un’istanza di sgravio d’imposta o le
+persone che fruiscono dello sgravio forniscano le informazioni, i
+certificati e i documenti giustificativi necessari.
 Art. 4
 
 2. Provvedimenti 1 Quando l’autorità fiscale competente rileva, sia in proprio, sia sulla
 
 scorta d’informazioni pervenutele da un’autorità fiscale svizzera o
-straniera, che uno sgravio d’imposta è o è stato preteso senza causa legittima, essa deve:
+straniera, che uno sgravio d’imposta è o è stato preteso senza causa
+legittima, essa deve:
 
 2
 
 a.
 
-rifiutare di apporre sul modulo dell’istanza l’attestazione richiesta;
+rifiutare di apporre sul modulo dell’istanza l’attestazione
+richiesta;
 
 b.
 
@@ -129,13 +142,15 @@ revocare un’attestazione già data;
 d.
 
 procedere all’esazione, per conto dell’autorità fiscale dello
-Stato contraente, dell’imposta alla fonte di tale Stato nella misura in cui lo sgravio d’imposta è stato preteso senza causa legittima;
-
-Provvedimenti contro l'uso senza causa legittima di convenzioni
-
-e.
+Stato contraente, dell’imposta alla fonte di tale Stato nella
+misura in cui lo sgravio d’imposta è stato preteso senza causa
+legittima;
 
 672.202
+
+Provvedimenti contro l'uso senza causa legittima di convenzioni. DCF
+
+e.
 
 informare l’autorità fiscale dello Stato contraente che uno
 sgravio d’imposta è stato preteso senza causa legittima, qualora non sia in altro modo possibile né correggere il difetto, né
@@ -147,9 +162,9 @@ sgravio d’imposta.
 vicendevolmente degli sgravi d’imposta senza causa legittima da esse
 accertati e dei provvedimenti che intendono prendere o hanno presi.
 3 I rapporti con le autorità fiscali straniere (cpv. 1 lett. c ed e) e l’esazione delle imposte alla fonte straniere (cpv. 1 lett. d) sono di competenza esclusiva dell’Amministrazione federale delle contribuzioni.
-4 Sono riservate le disposizioni più ampie dei decreti del Consiglio fe-
+4 Sono riservate le disposizioni più ampie dei decreti del Consiglio
 
-derale o degli accordi con le autorità straniere concernenti l’esecuzione delle convenzioni, e quelle relative al perseguimento penale di
+federale o degli accordi con le autorità straniere concernenti l’esecuzione delle convenzioni, e quelle relative al perseguimento penale di
 cui all’articolo 6.
 Art. 52
 3. Decisioni e
@@ -165,7 +180,15 @@ Questa deve essere motivata e indicare i rimedi giuridici.
 
 2 Il ricorso contro la decisione dell’Amministrazione federale delle
 
-contribuzioni è retto dalle disposizioni generali concernenti l’organizzazione giudiziaria.
+contribuzioni è retto dalle
+l’organizzazione giudiziaria.
+
+disposizioni
+
+generali
+
+concernenti
+
 3 Le
 
 decisioni dell’Amministrazione federale delle contribuzioni
@@ -187,7 +210,7 @@ penali
 un profitto a sé o a un terzo, ottiene senza causa legittima uno sgravio
 d’imposta, è punito conformemente all’articolo 61 della legge su l’imposta preventiva.
 
-Nuovo testo giusta il n. II 49 dell'O dell'8 nov. 2006 concernente l’adeguamento di
+Nuovo testo giusta il n. II 49 dell’O dell’8 nov. 2006 concernente l’adeguamento di
 ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
 federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
 RS 281.1
@@ -225,8 +248,7 @@ e.
 
 non dà seguito alle ingiunzioni concernenti la restituzione di
 imposte estere alla fonte,
-è punito conformemente all’articolo 62 della legge su
-l’imposta
+è punito conformemente all’articolo 62 della legge su l’imposta
 preventiva.
 
 3 Per il rimanente, alle infrazioni si applicano per analogia le disposi-
@@ -240,24 +262,17 @@ finali
 1 Il Dipartimento federale delle finanze e delle dogane può emanare le
 
 prescrizioni di procedura necessarie.
-2 L’Amministrazione federale delle contribuzioni, quale autorità am-
+2 L’Amministrazione
 
-ministrativa svizzera competente nel senso delle convenzioni, prende
-o ordina i provvedimenti necessari per l’applicazione uniforme ed
-esatta del presente decreto.
-Art. 8
-2. Modificazione
-delle disposizioni d’esecuzione della convenzione tra la
-Svizzera e gli
-Stati Uniti concernente le imposte sul reddito
+federale delle contribuzioni, quale autorità
+amministrativa svizzera competente nel senso delle convenzioni,
+prende o ordina i provvedimenti necessari per l’applicazione uniforme
+ed esatta del presente decreto.
+Art. 85
 
-Il decreto del Consiglio federale del 2 novembre 19515 concernente
-l’esecuzione della convenzione tra la Confederazione Svizzera e gli
-Stati Uniti d’America intesa a evitare i casi di doppia imposizione in
-materia d’imposte sul reddito è modificato nel modo seguente:
-...
+2. ...
+
 Art. 9
-
 3. Entrata
 in vigore
 
@@ -265,20 +280,11 @@ in vigore
 2 Esso si applica a tutti gli sgravi d’imposta chiesti per le entrate matu-
 
 rate dopo il 31 dicembre 1961.
+3 In deroga al capoverso 2 sono applicabili:
 
 5
 
-[RU 1951 1058, 1962 1702 art. 8, 1967 76, 1974 1962, 1975 2266. RU 1998 1807
-
-art. 22]
-
 4
-
-Provvedimenti contro l'uso senza causa legittima di convenzioni
-
-672.202
-
-3 In deroga al capoverso 2 sono applicabili:
 
 a.
 
@@ -290,10 +296,5 @@ b.
 l’articolo 8: a tutte le decisioni dell’Amministrazione federale
 delle contribuzioni intimate dopo l’entrata in vigore del presente decreto.
 
-5
-
-672.202
-
-6
-
-Doppia imposizione
+Abrogato dal n. IV 17 dell'O del 22 ago. 2007 concernente l'aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
