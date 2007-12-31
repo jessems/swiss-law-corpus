@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "832.111"
 title: "Verordnung über den Vollzug des Krankenversicherungsgesetzes"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/71166/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/71168/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14093"
 format: "pdf"
 ---
@@ -89,6 +89,7 @@ Krankenversicherung vom 18. März 1994 (KVG). 25)
 Ausstand von Leistungserbringern
 
 Leistungserbringer, welche im Sinne von Art. 44 Abs. 2 des Bundesgesetzes über die Krankenversicherung vom 18. März 1994 (KVG) 3) in den
+
 Ausstand treten wollen, haben dem Departement des Innern zeitgerecht Meldung zu erstatten.
 
 II.
@@ -162,7 +163,6 @@ Bei Entscheiden der AHV-Ausgleichskasse bezüglich der Befreiung von der Versich
 Dekretes sinngemäss.
 
 III. Prämienverbilligung
-
 § 11 22)
 Antragsformulare
 
@@ -224,6 +224,7 @@ Verhältnisse.
 
 Drittauszahlung verlangen. Liegt keine schriftliche Zustimmung der anspruchsberechtigten Person vor, kann eine Drittauszahlung nur erfolgen,
 wenn die unterstützende Stelle nachweist, dass sie die Prämien direkt bezahlt hat.
+
 3 Werden für das gleiche Jahr Ansprüche in ordentlichen Verfahren sowie im Sinne von § 19 des Dekrets geltend gemacht, so geht das
 Verfahren gemäss § 19 vor. Die Ansprüche werden gegenseitig verrechnet. ... 8)
 
@@ -298,8 +299,8 @@ Ausgleichskasse weitergeleitet.
 Asylsuchende, vorläufig Aufgenommene
 
 Das kantonale Sozialamt unterstützt die AHV-Ausgleichskasse mit den nötigen Angaben betreffend die asylsuchenden und vorläufig
-aufgenommenen Personen, deren Krankenversicherung durch den Bund gewährleistet wird (§ 9 Abs. 4 des Dekretes).
 
+aufgenommenen Personen, deren Krankenversicherung durch den Bund gewährleistet wird (§ 9 Abs. 4 des Dekretes).
 § 24
 Anhang
 
@@ -326,87 +327,111 @@ Inkrafttreten
 1 Diese Verordnung tritt rückwirkend auf den 1. Januar 1996 in Kraft.
 2 Sie ist im Amtsblatt zu veröffentlichen 12) und in die kantonale Gesetzessammlung aufzunehmen.
 
-Durchführung der Prämienverbilligung im Jahre 2007 27) Anhang
+Durchführung der Prämienverbilligung im Jahre 2008 28) Anhang
 1. Berechnungsgrundlagen, ordentliches Verfahren
 1 Die Richtprämien gemäss § 11 des Dekretes (Jahresprämien) werden wie folgt festgelegt:
 
-a) Personen der Jahrgänge 1981 und älter
+a) Personen der Jahrgänge 1982 und älter
 
 Fr. 3’120.-
 
-b) Personen der Jahrgänge 1982-1988
+b)
+
+Personen der Jahrgänge 1983-1989
 
 Fr. 2’520.-
 
-c) Kinder (Jahrgänge 1989 und jünger)
+c)
+
+Kinder (Jahrgänge 1990 und jünger)
 
 Fr. 750.-
 
 2 Der maximale Beitrag im Sinne von § 13 Abs. 3 des Dekretes wird auf 75 Prozent der Richtprämie festgelegt.
 3 Zur Bestimmung des anrechenbaren Einkommens im Sinne von § 12 der Verordnung wird auf die Steuerfaktoren abgestellt, die an einem von
 
-den Steuerbehörden nach den technischen Erfordernissen des Vollzugs festzulegenden Datum im März 2007 verfügbar sind.
+den Steuerbehörden nach den technischen Erfordernissen des Vollzugs festzulegenden Datum im März 2008 verfügbar sind.
 
 2. Richtprämien Sozialhilfe
 1 Die Richtprämien für Personen, die durch die öffentliche Sozialhilfe unterstützt werden (§ 19 des Dekretes, § 19 der Verordnung,
 
-Jahresprämien) werden für die Prämienregion 1 (Stadt Schaffhausen und Gemeinde Neuhausen am Rheinfall) wie folgt festgelegt:
-a) Personen der Jahrgänge 1981 und älter
+Jahresprämien), werden für die Prämienregion 1 (Stadt Schaffhausen und Gemeinde Neuhausen am Rheinfall) wie folgt festgelegt:
+a) Personen der Jahrgänge 1982 und älter
 
-Fr. 3’348.-
+Fr. 3'414.-
 
-b) Personen der Jahrgänge 1982-1988
+b)
 
-Fr. 2’682.-
+Personen der Jahrgänge 1983-1989
 
-c) Kinder (Jahrgänge 1989 und jünger)
+Fr. 2’706.-
 
-Fr. 817.-
+c)
+
+Kinder (Jahrgänge 1990 und jünger)
+
+Fr. 825.-
 
 2 Für Personen mit Wohnsitz in der Prämienregion 2 (übrige Gemeinden), die durch die Sozialhilfe unterstützt werden, gelten folgende
 
 Richtprämien:
-a) Personen der Jahrgänge 1981 und älter
+a) Personen der Jahrgänge 1982 und älter
 
 Fr. 3’276.-
 
-b) Personen der Jahrgänge 1982-1988
+b)
 
-Fr. 2’574.-
+Personen der Jahrgänge 1983-1989
 
-c) Kinder (Jahrgänge 1989 und jünger)
+Fr. 2’592.-
+
+c)
+
+Kinder (Jahrgänge 1990 und jünger)
 
 Fr. 789.-
 
 3. Versand Antragsformulare
 Antragsformulare sind durch die AHV-Ausgleichskasse zumindest jenen direkt besteuerten Personen zuzustellen, deren anrechenbares
 Einkommen im Sinne von § 12 des Dekrets über den Vollzug des Krankenversicherungsgesetzes die folgenden Grenzwerte unterschreitet:
-a) Alleinstehende Jahrgang 1981 und älter
+a) Alleinstehende Jahrgang 1982 und älter
 
 Fr. 25’750.-
 
-b) Alleinstehende Jahrgang 1982 bis 1986
+b)
 
 Fr. 20’750.-
 
-c) Verheiratete (gemeinsam besteuert)
+Alleinstehende Jahrgang 1983 bis 1987
+
+c)
+
+Verheiratete (gemeinsam besteuert)
 
 Fr. 51’750.-
 
-d) Zuschlag pro Kind Jahrgang 1989 und jünger
+d)
+
+Zuschlag pro Kind Jahrgang 1990 und jünger
 
 Fr. 6'250.-
 
-e) Zuschlag pro Kind Jahrgang 1987 / 1988
+e) Zuschlag pro Kind Jahrgang 1988 / 1989
 
 Fr. 21’000.-
 
 4. Fristen
 1 Für das Antragsverfahren gelten die folgenden Termine:
 
-a) Versand der Antragsformulare an ordentlich besteuerte Personen bis 15. April 2007;
-b) ordentliche Frist zur Einreichung der Anträge: 30. September 2007;
-c) letzte Nachfrist bei wichtigen Gründen gemäss § 15 Abs. 2: 15. November 2007.
+a) Versand der Antragsformulare an ordentlich besteuerte Personen bis 15. April 2008;
+b)
+
+ordentliche Frist zur Einreichung der Anträge: 30. September 2008;
+
+c)
+
+letzte Nachfrist bei wichtigen Gründen gemäss § 15 Abs. 2: 15. November 2008.
+
 2 Die Auszahlung der Prämienverbilligungsbeiträge erfolgt laufend nach Eingang der Anträge, spätestens jedoch im Dezember. Spätere
 
 Auszahlungen in Einzelfällen mit besonderem Klärungsbedarf bleiben vorbehalten.
@@ -444,5 +469,5 @@ Januar 2003 (Amtsblatt 2002, S. 2067).
 2006 (Amtsblatt 2006, S. 1359).
 26) Fassung gemäss RRB vom 3. Oktober 2006, in Kraft getreten am 1. Oktober
 2006 (Amtsblatt 2006, S. 1359).
-27) Fassung gemäss RRB vom 5. Dezember 2006, in Kraft getreten am 1. Januar
-2007 (Amtsblatt 2006, S. 1683).
+28) Fassung gemäss RRB vom 18. Dezember 2007, in Kraft getreten am 1. Januar
+2008 (Amtsblatt 2007, S. 1929, 2008, S. 84).
