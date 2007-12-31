@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.6.1"
 title: "Gesetz über die Steuer zum Ausgleich der Verminderung des Kulturlandes"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/28151/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/28153/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6003"
 format: "pdf"
 ---
@@ -63,13 +63,12 @@ d’aliénation. Il en est de même de la cession de tels droits constitués en
 faveur du propriétaire.
 Art. 5
 Débiteurs
+1
 L’aliénateur est le débiteur de l’impôt.
 2 S’il y a plusieurs débiteurs, ils sont solidairement responsables du
 paiement de l’impôt.
 3 Les héritiers répondent solidairement, jusqu’à concurrence de leur part
 héréditaire, du paiement de l’impôt dû par le défunt.
-1
-
 Art. 6
 Exemption
 L’Etat est exempté de l’impôt.
@@ -109,13 +108,25 @@ L’impôt est prélevé au taux de 4 %.
 CHAPITRE DEUXIÈME
 Autorités d’application
 Art. 10
+
 Autorités
+
 1 Les autorités d’application sont :
-a) le Conseil d’Etat ;
-b) la Direction en charge de l’agriculture 1) (ci-après : la Direction) ;
-c) les conservateurs du registre foncier ;
-d) les Services financiers.
-2 Le Service cantonal des contributions communique sur demande les
+
+a)
+b)
+c)
+d)
+
+le Conseil d’Etat ;
+la Direction en charge de l’agriculture 1) (ci-après : la Direction) ;
+les conservateurs du registre foncier ;
+le service chargé de l’encaissement 1).
+1) Actuellement : Service financier cantonal.
+
+2
+
+Le Service cantonal des contributions communique sur demande les
 éléments nécessaires à l’application de la présente loi. Ces données
 peuvent être rendues accessibles au moyen d’une procédure d’appel
 électronique.
@@ -138,7 +149,6 @@ Art. 13
 c) Conservateurs du registre foncier
 1 Les conservateurs du registre foncier sont autorité de taxation et de rappel
 pour l’impôt concernant les terrains sis sur le territoire de leur district.
-
 3
 
 Impôt destiné à compenser la diminution de l’aire agricole – L
@@ -148,16 +158,16 @@ Impôt destiné à compenser la diminution de l’aire agricole – L
 2 Ils statuent sur les demandes en restitution de l’indu.
 
 Art. 14
-d) Services financiers
-1 Les Services financiers recouvrent et comptabilisent l’impôt, l’intérêt
-moratoire et l’amende.
-2 Ils sont compétents pour accorder un sursis et pour autoriser un
-versement par acomptes.
+d) Service chargé de l’encaissement
+1 Le service chargé de l’encaissement recouvre et comptabilise l’impôt,
+l’intérêt moratoire et l’amende.
+2 Il est compétent pour accorder un sursis ou autoriser un versement par
+acomptes et requérir l’inscription de l’hypothèque légale.
 CHAPITRE TROISIÈME
 Taxation
 Art. 15
 Eléments
-1 La taxation se fait sur la base des pièces justificatives jointes à la
+La taxation se fait sur la base des pièces justificatives jointes à la
 réquisition d’inscription au registre foncier.
 2 Elle se fait également à partir des indications complémentaires que
 doivent fournir, sur demande, le débiteur de l’impôt ou son représentant à
@@ -167,6 +177,8 @@ la loi du 6 juin 2000 sur les impôts cantonaux directs sont au surplus
 applicables.
 3 Au besoin, l’autorité de taxation soumet le cas à une commission
 d’estimation.
+1
+
 Art. 16
 Forme
 1 La taxation fait l’objet d’un bordereau daté et signé, contenant la base de
@@ -216,7 +228,7 @@ Art. 21
 Recours
 a) Décisions sujettes à recours
 1 Les décisions sur réclamation peuvent faire l’objet d’un recours au
-Tribunal administratif.
+Tribunal cantonal.
 2 Les décisions concernant le sursis, le versement par acomptes et la remise
 ne sont pas susceptibles de recours.
 Art. 22
@@ -249,13 +261,14 @@ produire éventuellement de nouveaux moyens de preuve.
 Art. 25
 Révision
 Les décisions passées en force peuvent être révisées pour les motifs et
-selon la procédure prévus par le code de procédure et de juridiction
-administrative.
+selon la procédure prévus par les articles 188, 189 et 190 de la loi du 6 juin
+2000 sur les impôts cantonaux directs applicables par analogie.
 CHAPITRE CINQUIÈME
 Perception
 Art. 26
 Délai de paiement
-L’impôt doit être payé au Service financier dans un délai de trente jours.
+L’impôt doit être payé au service chargé de l’encaissement dans un délai
+de trente jours.
 Art. 27
 Intérêt moratoire
 Pour l’impôt non payé dans le délai, il est dû dès l’échéance un intérêt
@@ -264,23 +277,28 @@ l’article 207 al. 3 de la loi du 6 juin 2000 sur les impôts cantonaux directs
 Art. 28
 Sommation et poursuite
 1 Si le montant de l’impôt dû n’est pas payé dans les trente jours à partir de
-l’échéance, le Service financier notifie une sommation au débiteur.
+l’échéance, le service chargé de l’encaissement notifie une sommation au
+débiteur.
 2 Si le paiement n’est pas effectué dans le délai fixé par la sommation, une
 poursuite peut être introduite.
 3 Si le débiteur n’a pas de domicile en Suisse ou si un séquestre a été
 ordonné sur tout ou partie de ses biens, une poursuite peut être introduite
 sans sommation préalable.
-4 Les frais de perception sont mis à la charge du débiteur.
 6
 
 Impôt destiné à compenser la diminution de l’aire agricole – L
 
 635.6.1
 
+4 Les frais de perception sont mis à la charge du débiteur.
+
 Art. 29
 Garantie
-Le paiement de l’impôt est garanti par une hypothèque légale sans
+1 Le paiement de l’impôt est garanti par une hypothèque légale sans
 inscription au registre foncier, primant tous les gages immobiliers inscrits.
+2 Si l’hypothèque légale est d’un montant supérieur à 1000 francs, elle
+n’est opposable au tiers de bonne foi que si elle a été inscrite au registre
+foncier dans les six mois à compter de l’entrée en force de la taxation.
 Art. 30
 Sursis et acomptes
 1 Si le paiement, dans le délai prévu, de l’impôt ou de l’amende prononcée
@@ -310,21 +328,17 @@ l’impôt, de l’intérêt moratoire ou de l’amende qu’il a payés.
 2 La demande doit être formulée par écrit, motivée et adressée à l’autorité
 de taxation.
 3 Le droit de demander la restitution de l’indu se périme par dix ans à
-compter du jour du paiement, sous réserve d’un délai plus long du droit de
-demander une révision.
-Art. 34
-Rappel
-Lorsque, en raison de faits ou de moyens de preuve que l’autorité
-compétente ne pouvait pas connaître, une taxation définitive est restée
-
-1
-
+compter du jour du paiement.
 7
 
 Impôt destiné à compenser la diminution de l’aire agricole – L
 
 635.6.1
 
+Art. 34
+Rappel
+1 Lorsque, en raison de faits ou de moyens de preuve que l’autorité
+compétente ne pouvait pas connaître, une taxation définitive est restée
 incomplète, même en l’absence de faute du débiteur, l’autorité de taxation
 procède au rappel de l’impôt.
 2 Le droit de procéder à un rappel se périme par dix ans à compter du jour
@@ -359,7 +373,6 @@ allant de la moitié jusqu’au triple du montant de l’impôt soustrait.
 2 Lorsque le débiteur annonce spontanément la soustraction, l’amende est
 en règle générale réduite jusqu’au cinquième de l’impôt soustrait.
 3 L’impôt éludé est dû en plus de l’amende.
-
 8
 
 Impôt destiné à compenser la diminution de l’aire agricole – L

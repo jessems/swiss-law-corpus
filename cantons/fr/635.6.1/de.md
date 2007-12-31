@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.6.1"
 title: "Gesetz über die Steuer zum Ausgleich der Verminderung des Kulturlandes"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/28151/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/28153/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6003"
 format: "pdf"
 ---
@@ -37,10 +37,15 @@ Gesetzes vom 30. Mai 1990 über die Bodenverbesserungen.
 Der Staatsrat berichtet dem Grossen Rat im jährlichen
 Rechenschaftsbericht über den Ertrag der Steuer und dessen Verwendung.
 Art. 3
+
 Steuerpflichtige Geschäfte
+
 1 Die Steuer wird bei der Veräusserung von produktivem Boden erhoben,
+
 die eine Verminderung des Kulturlandes zur Folge hat.
+
 2 Wurde das Grundstück in den zwei Jahren vor seiner Veräusserung dem
+
 Kulturland entzogen, so wird die Steuer bei der Veräusserung erhoben,
 soweit sie nicht bereits vorher erhoben wurde.
 1
@@ -61,17 +66,22 @@ Kiesgruben und Torfmoore, zugunsten eines Dritten wird einer
 Veräusserung gleichgesetzt. Dies gilt auch für die Abtretung solcher
 Rechte, die zugunsten des Eigentümers errichtet wurden.
 Art. 5
+
 Schuldner
+
 1 Die Steuer wird vom Veräusserer geschuldet.
 2 Mehrere Schuldner haften solidarisch für die Bezahlung der Steuer.
-3 Die Erben haften bis zur Höhe ihrer Erbanteile solidarisch für die
+3
+
+Die Erben haften bis zur Höhe ihrer Erbanteile solidarisch für die
 Bezahlung der Steuer.
 Art. 6
 Steuerbefreiung
 Der Staat ist von der Steuer befreit.
+
 Art. 7
 Verjährung und Verwirkung des Rechts zur Veranlagung
-1 Das Recht zur Veranlagung verjährt fünf Jahre nach Abschluss des
+Das Recht zur Veranlagung verjährt fünf Jahre nach Abschluss des
 steuerpflichtigen Rechtsgeschäfts.
 2 Der Artikel 151 Abs. 2 und 3 des Gesetzes vom 6. Juni 2000 über die
 direkten Kantonssteuern gilt sinngemäss für den Stillstand und die
@@ -79,14 +89,17 @@ Unterbrechung der Verjährung.
 3 Das Recht zur Veranlagung ist zehn Jahre nach Abschluss des
 steuerpflichtigen Rechtsgeschäfts verwirkt, sofern für das Recht zur
 Strafverfolgung nicht eine längere Frist vorgesehen ist.
+1
+
 Art. 8
 Berechnungsgrundlage
-1 Die Steuer wird auf der Grundlage des Veräusserungspreises des
+Die Steuer wird auf der Grundlage des Veräusserungspreises des
 Grundstücks berechnet. Wurde kein Preis vereinbart oder entspricht dieser
 offensichtlich nicht dem Verkehrswert des Grundstücks, so wird die Steuer
 auf der Grundlage des Verkehrswerts berechnet.
 2 Ist das Grundstück bei der Veräusserung bereits erschlossen oder bebaut,
 so werden die vom Veräusserer bezahlten Detailerschliessungskosten und
+1
 
 2
 
@@ -104,13 +117,25 @@ Der Steuersatz beträgt 4 %.
 2. KAPITEL
 Vollzugsbehörden
 Art. 10
+
 Behörden
+
 1 Die Vollzugsbehörden sind:
-a) der Staatsrat;
-b) die für die Landwirtschaft zuständige Direktion 1) (die Direktion);
-c) die Grundbuchverwalter;
-d) die Finanzdienste.
-2 Die Kantonale Steuerverwaltung teilt auf Ersuchen die für die
+
+a)
+b)
+c)
+d)
+
+der Staatsrat;
+die für die Landwirtschaft zuständige Direktion 1) (die Direktion);
+die Grundbuchverwalter;
+der mit dem Inkasso beauftragte Dienst 1).
+1) Heute: kantonaler Finanzdienst.
+
+2
+
+Die Kantonale Steuerverwaltung teilt auf Ersuchen die für die
 Anwendung dieses Gesetzes erforderlichen Elemente mit. Diese Daten
 können durch ein elektronisches Abrufverfahren zugänglich gemacht
 werden.
@@ -130,7 +155,6 @@ b) Direktion
 3 Sie verhängt die in diesem Gesetz für Übertretungen vorgesehenen
 Bussen und zeigt die Fälle an, die in die Zuständigkeit des ordentlichen
 Strafrichters fallen.
-
 3
 
 Steuer zum Ausgleich der Verminderung des Kulturlandes – G
@@ -143,16 +167,22 @@ c) Grundbuchverwalter
 für die in ihrem Grundbuchkreis gelegenen Grundstücke.
 2 Sie entscheiden über Steuerrückforderungen.
 Art. 14
-d) Finanzdienste
-1 Die Finanzdienste ziehen die Steuer, den Verzugszins und die Busse ein
-und führen darüber Buch.
-2 Sie sind für die Gewährung einer Stundung oder die Bewilligung von
-Ratenzahlungen zuständig.
+d) Mit dem Inkasso beauftragter Dienst
+Der mit dem Inkasso beauftragte Dienst zieht die Steuern, den
+Verzugszins und die Busse ein und führt darüber Buch.
+2 Er ist für die Gewährung einer Stundung oder die Bewilligung von
+Ratenzahlungen sowie die Grundbuchanmeldung des gesetzlichen
+Grundpfands zuständig.
+1
+
 3. KAPITEL
 Veranlagung
 Art. 15
+
 Grundlagen
+
 1 Die Veranlagung beruht auf den Belegen, die der Grundbuchanmeldung
+
 beiliegen.
 2 Sie beruht ausserdem auf den zusätzlichen Auskünften, die der
 Steuerschuldner oder sein Vertreter beim Rechtsgeschäft, die
@@ -214,7 +244,7 @@ Art. 21
 
 Beschwerde
 a) Anfechtbare Entscheide
-1 Gegen Einspracheentscheide kann beim Verwaltungsgericht Beschwerde
+1 Gegen Einspracheentscheide kann beim Kantonsgericht Beschwerde
 geführt werden.
 2 Entscheide über eine Stundung, eine Ratenzahlung oder einen Erlass sind
 nicht mit Beschwerde anfechtbar.
@@ -252,17 +282,15 @@ gebunden.
 Art. 25
 Revision
 Rechtskräftige Entscheide können aus den Gründen und nach dem
-Verfahren, die im Gesetz über die Verwaltungsrechtspflege vorgesehen
-sind, durch Revision abgeändert werden.
+Verfahren nach den Artikeln 188, 189 und 190 des Gesetzes vom 6. Juni
+2000 über die direkten Kantonssteuern, die sinngemäss gelten, revidiert
+werden.
 5. KAPITEL
 Bezug
 Art. 26
 Zahlungsfrist
-Die Steuer ist dem Finanzdienst innert 30 Tagen zu entrichten.
-Art. 27
-Verzugszins
-Auf der nicht innert dieser Frist bezahlten Steuer wird ab Fristablauf ein
-Verzugszins geschuldet, dessen Satz dem in Anwendung von Artikel 207
+Die Steuer ist dem mit dem Inkasso beauftragten Dienst innert 30 Tagen zu
+entrichten.
 
 6
 
@@ -270,12 +298,17 @@ Steuer zum Ausgleich der Verminderung des Kulturlandes – G
 
 635.6.1
 
+Art. 27
+Verzugszins
+Auf der nicht innert dieser Frist bezahlten Steuer wird ab Fristablauf ein
+Verzugszins geschuldet, dessen Satz dem in Anwendung von Artikel 207
 Abs. 3 des Gesetzes vom 6. Juni 2000 über die direkten Kantonssteuern
 festgesetzten Satz entspricht.
 Art. 28
 Mahnung und Betreibung
 1 Wird der Steuerbetrag nicht innert 30 Tagen seit der Fälligkeit entrichtet,
-so stellt der Finanzdienst dem Schuldner eine Mahnung zu.
+so stellt der mit dem Inkasso beauftragte Dienst dem Schuldner eine
+Mahnung zu.
 2 Erfolgt die Zahlung nicht innert der in der Mahnung angesetzten Frist, so
 kann die Betreibung eingeleitet werden.
 3 Hat der Schuldner seinen Wohnsitz nicht in der Schweiz oder wurde über
@@ -287,6 +320,12 @@ Sicherung
 Die Bezahlung der Steuer wird durch ein nicht im Grundbuch
 eingetragenes gesetzliches Grundpfandrecht gesichert, das allen
 eingetragenen Pfandrechten vorgeht.
+2 Ein gesetzliches Grundpfand im Betrag von über 1000 Franken kann
+gutgläubigen Dritten gegenüber nur dann entgegengehalten werden, wenn
+es innert sechs Monaten, nachdem die Veranlagung rechtskräftig wurde,
+ins Grundbuch eingetragen wurde.
+1
+
 Art. 30
 Stundung und Ratenzahlungen
 1 Ist die fristgerechte Bezahlung der Steuer oder der von der Direktion
@@ -296,37 +335,49 @@ Ratenzahlungen gewährt werden.
 2 Der Verzugszins bleibt geschuldet.
 Art. 31
 Erlass
-1 Dem Schuldner, der sich in einer Notlage befindet oder für den die
+Dem Schuldner, der sich in einer Notlage befindet oder für den die
 Bezahlung aus einem anderen Grund eine zu grosse Härte bedeuten würde,
 können die geschuldete Steuer und der Verzugszins auf Gesuch hin ganz
 oder teilweise erlassen werden.
-2 Das Erlassgesuch ist schriftlich, begründet und unter Beilage der
-notwendigen Beweismittel einzureichen.
-3 Das Erlassgesuch schiebt die Einsprachefrist nicht auf.
-Art. 32
-Verjährung und Verwirkung der Steuerforderung
-1 Die Steuerforderung verjährt fünf Jahre nach Eintritt der Fälligkeit. Der
-Artikel 7 Abs. 2 gilt sinngemäss.
-2 Sie ist zehn Jahre nach Eintritt der Fälligkeit verwirkt.
+
+1
+
 7
 
 Steuer zum Ausgleich der Verminderung des Kulturlandes – G
 
 635.6.1
 
+2
+
+Das Erlassgesuch ist schriftlich, begründet und unter Beilage der
+notwendigen Beweismittel einzureichen.
+3 Das Erlassgesuch schiebt die Einsprachefrist nicht auf.
+Art. 32
+
+Verjährung und Verwirkung der Steuerforderung
+
+1 Die Steuerforderung verjährt fünf Jahre nach Eintritt der Fälligkeit. Der
+
+Artikel 7 Abs. 2 gilt sinngemäss.
+2 Sie ist zehn Jahre nach Eintritt der Fälligkeit verwirkt.
 Art. 33
+
 Steuerrückforderung
+
 1 In den Fällen nach Artikel 213 Abs. 1 des Gesetzes vom 6. Juni 2000
+
 über die direkten Kantonssteuern kann der Schuldner die Steuer, den
 Verzugszins oder die Busse, die er gezahlt hat, zurückfordern.
 2 Das Gesuch ist schriftlich und begründet an die Veranlagungsbehörde zu
 richten.
-3 Der Rückforderungsanspruch ist zehn Jahre nach der Bezahlung verwirkt,
-sofern für das Recht, ein Revisionsgesuch zu stellen, nicht eine längere
-Frist vorgesehen ist.
+3 Der Rückforderungsanspruch ist 10 Jahre nach der Bezahlung verwirkt.
 Art. 34
+
 Nachsteuer
+
 1 Ist eine in Rechtskraft erwachsene Veranlagung unvollständig geblieben,
+
 weil die zuständige Behörde gewisse Tatsachen und Beweismittel nicht
 kannte, so erhebt die Veranlagungsbehörde eine Nachsteuer, auch wenn
 den Schuldner kein Verschulden trifft.
@@ -340,6 +391,13 @@ Die in Anwendung dieses Gesetzes getroffenen rechtskräftigen Entscheide,
 die zur Bezahlung eines Geldbetrags verpflichten, sind vollstreckbaren
 gerichtlichen Urteilen im Sinne von Artikel 80 des Bundesgesetzes über
 Schuldbetreibung und Konkurs gleichgestellt.
+
+8
+
+Steuer zum Ausgleich der Verminderung des Kulturlandes – G
+
+635.6.1
+
 6. KAPITEL
 Strafbestimmungen
 1. Übertretungen
@@ -352,12 +410,6 @@ Anwendung getroffen wurde, wird mit einer Busse von bis zu 1000
 Franken bestraft.
 2 In schweren Fällen oder bei einem Rückfall beträgt die Busse bis zu
 10 000 Franken.
-8
-
-Steuer zum Ausgleich der Verminderung des Kulturlandes – G
-
-635.6.1
-
 Art. 37
 
 Steuerhinterziehung
@@ -378,14 +430,23 @@ einer Busse in der Höhe von bis zu zwei Dritteln der Busse bestraft, die bei
 Begehung einer vollendeten Steuerhinterziehung festzusetzen wäre.
 Art. 39
 c) Anstiftung und Gehilfenschaft
-1 Wer einen anderen vorsätzlich zur Hinterziehung anstiftet oder ihm
+Wer einen anderen vorsätzlich zur Hinterziehung anstiftet oder ihm
 vorsätzlich dabei Hilfe leistet, wird, sofern es sich um vollendete
 Hinterziehung handelt, ohne Rücksicht auf die Strafbarkeit des Schuldners
 mit einer Busse bis zu 10 000 Franken bestraft. In schweren Fällen oder
 bei Rückfall beträgt die Busse bis zu 20 000 Franken.
 2 Ausserdem kann vom Anstifter oder Gehilfen die solidarische Bezahlung
 der hinterzogenen Steuer verlangt werden.
+1
+
+9
+
+Steuer zum Ausgleich der Verminderung des Kulturlandes – G
+
+635.6.1
+
 3 Diese Bestimmung gilt sinngemäss auch für juristische Personen, die in
+
 Ausübung ihrer Tätigkeit zu einer von einem Dritten begangenen
 Hinterziehung angestiftet, dazu Hilfe geleistet oder daran mitgewirkt
 haben.
@@ -400,13 +461,6 @@ Art. 41
 wird diese mit Busse bestraft.
 2 Der Artikel 39 bleibt im übrigen den Organen oder Vertretern der
 juristischen Personen gegenüber vorbehalten.
-
-9
-
-Steuer zum Ausgleich der Verminderung des Kulturlandes – G
-
-635.6.1
-
 Art. 42
 Verfahren
 1 Die Direktion teilt dem Übertreter die Eröffnung des Verfahrens mit und
@@ -418,17 +472,30 @@ fest.
 mit.
 2. Steuervergehen
 Art. 43
+
 Steuerbetrug
+
 1 Wer zum Zwecke einer Steuerhinterziehung gefälschte, verfälschte oder
+
 inhaltlich unwahre Urkunden verwendet, wird mit einer Freiheitsstrafe von
 höchstens drei Jahren oder mit einer Geldstrafe bestraft.
 2 Die Bestrafung wegen Steuerhinterziehung bleibt vorbehalten.
 Art. 44
+
 Anwendbarkeit des Strafrechts und des Strafprozessrechts
+
 1 Die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches
+
 sind unter Vorbehalt der besonderen Bestimmungen der Artikel 45 und 46
 anwendbar.
 2 Die Bestimmungen des kantonalen Strafprozessrechts sind anwendbar.
+
+10
+
+Steuer zum Ausgleich der Verminderung des Kulturlandes – G
+
+635.6.1
+
 3. Verjährung und Verwirkung
 Art. 45
 Recht zur Strafverfolgung
@@ -439,19 +506,12 @@ verwirkt.
 nach 15 Jahren verwirkt.
 Art. 46
 Busse
-1 Die in Anwendung der Artikel 36-40 und 43 verhängten Bussen
+Die in Anwendung der Artikel 36-40 und 43 verhängten Bussen
 verjähren fünf Jahre nach dem Tag, an dem sie rechtskräftig wurden. Der
 Artikel 7 Abs. 2 ist sinngemäss anwendbar.
-
-10
-
-Steuer zum Ausgleich der Verminderung des Kulturlandes – G
-
-635.6.1
-
 2 Die Verwirkung tritt zehn Jahre nach dem Tag ein, an dem eine Busse
-
 rechtskräftig wurde.
+1
 
 7. KAPITEL
 Schlussbestimmungen
@@ -474,6 +534,13 @@ b) Gesetz über die Bodenverbesserungen
 Das Gesetz vom 30. Mai 1990 über die Bodenverbesserungen (SGF 917.1)
 wird wie folgt geändert:
 …
+
+11
+
+Steuer zum Ausgleich der Verminderung des Kulturlandes – G
+
+635.6.1
+
 Art. 50
 Aufhebung bisherigen Rechts
 Die Ausführungsverordnung vom 31. Oktober 1969 zu den Artikeln 1 und
@@ -486,4 +553,4 @@ Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er
 bestimmt den Zeitpunkt des Inkrafttretens. 1)
 1) Datum des Inkrafttretens: 1. Januar 1994 (StRB 10.1.1994).
 
-11
+12
