@@ -1,0 +1,165 @@
+---
+jurisdiction: "NW"
+number: "761.3_Anhang_3"
+title: "Interkantonale Vereinbarung für soziale Einrichtungen (Anhang 3: Liste der Vereinbarungskantone mit den Bereichen für die der Beitritt gilt (in der Reihenfolge der Beschlüsse))"
+lang: "de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/69700/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/13660"
+format: "pdf"
+---
+
+Anhang 3 761.3
+
+IVSE
+
+LISTE DER VEREINBARUNGSKANTONE MIT DEN BEREICHEN
+FÜR DIE DER BEITRITT GILT (IN DER REIHENFOLGE DER
+BESCHLÜSSE)
+Kanton:
+BS
+AG
+BE
+UR
+GL
+FR
+BL
+SO
+LU
+OW
+SZ
+NE
+VD
+TI
+UR
+VS
+SG
+NW
+JU
+FL
+SZ
+AI
+ZG
+AG
+SG
+TG
+SH
+AR
+ZH
+GE
+GR
+SH
+BS
+FL
+
+Beschluss vom:
+20.05.2003
+04.11.2003
+10.12.2003
+16.12.2003
+14.01.2004
+10.02.2004
+23.03.2004
+24.08.2004
+07.09.2004
+19.10.2004
+07.12.2004
+22.12.2004
+19.01.2005
+05.04.2005
+31.05.2005
+22.06.2005
+16.08.2005
+18.10.2005
+26.10.2005
+02.12.2005
+20.09.2006
+26.09.2006
+24.10.2006
+08.11.2006
+13.02.2007
+20.08.2007
+17.09.2007
+29.10.2007
+14.11.2007
+20.11.2007
+22.10.2007
+27.10.2008
+10.03.2009
+10.11.2009
+
+Stand: 1. April 2015
+
+Beitritt per:
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.04.2009
+01.01.2009
+01.07.2007
+01.01.2010
+
+Bereiche:
+A, B, D
+A, D
+A, B, C, D
+A, B
+A, B, D
+A, B, C, D
+A, B, D
+A, B, C, D
+A, B, C, D
+A, B, D
+A, B, D
+A, B, C, D
+A, B, C, D
+A, B, C, D
+D
+A, B, C, D
+A, B
+A, B, D
+A, B, C, D
+B
+C
+A, B
+A, B, C, D
+B
+D
+A, B, D
+B, C
+A, B, C, D
+A, B, C, D
+A, B, C, D
+A, B, C, D
+A, D
+C
+A, D
+
+23
