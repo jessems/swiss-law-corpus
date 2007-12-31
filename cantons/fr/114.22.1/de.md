@@ -1,98 +1,157 @@
 ---
 jurisdiction: "FR"
 number: "114.22.1"
-title: "Ausführungsgesetz zum Bundesgesetz vom 26. März 1931 über Aufenthalt und Niederlassung der Ausländer"
+title: "Ausführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/26134/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/26137/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5725"
 format: "pdf"
 ---
 
 114.22.1
 Ausführungsgesetz
-vom 17. November 1933
+vom 13. November 2007
 
-zum Bundesgesetz vom 26. März 1931 über Aufenthalt und
-Niederlassung der Ausländer
+zum Bundesgesetz über die Ausländerinnen und Ausländer
+(AGAuG)
 
 Der Grosse Rat des Kantons Freiburg
-im Hinblick auf das Bundesgesetz vom 26. März 1931 über Aufenthalt und
-Niederlassung der Ausländer;
-im Hinblick auf die Vollziehungsverordnung zu diesem Gesetz vom 5. Mai
-1933;
-im Hinblick auf die Botschaft des Staatsrates vom 27. Oktober 1933;
+gestützt auf das Bundesgesetz vom 16. Dezember 2005 über die
+Ausländerinnen und Ausländer (AuG);
+gestützt auf die Botschaft des Staatsrats vom 10. September 2007;
 auf Antrag dieser Behörde,
 
 beschliesst:
 Art. 1
-1 Um ihre Aufgaben zu erfüllen, verfügt die für die Fremdenpolizei und die
-ausländischen Arbeitskräfte zuständige Direktion 1) (die Direktion) über
-das Amt für Bevölkerung und Migration (das Amt).
-2 Das Amt übt, unter der Aufsicht der Direktion, alle in der einschlägigen
-Bundesgesetzgebung vorgesehenen Befugnisse aus.
-1) Heute: Sicherheits- und Justizdirektion.
-
-Art. 2 und 3
-...
-Art. 4
-1 Die in Anwendung dieses Gesetzes getroffenen Entscheide sind mit
-Beschwerde gemäss dem Gesetz über die Verwaltungsrechtspflege
-anfechtbar.
-2 Beschwerden gegen Entscheide des Amts sind jedoch direkt an das
-Verwaltungsgericht zu richten.
+Gegenstand
+1 Dieses Gesetz bezeichnet die zuständigen Behörden im Bereich des
+Ausländerrechts und regelt das Verfahren für Zwangsmassnahmen.
+2 Die Integration der Ausländerinnen und Ausländer wird in einem
+Spezialgesetz geregelt.
+Art. 2
+Ergänzendes Recht
+Der Staatsrat erlässt die notwendigen Ausführungsbestimmungen zum
+Bundesgesetz über die Ausländerinnen und Ausländer und zu den
+dazugehörigen Ausführungsverordnungen.
+2 Er setzt den Ort und die Bedingungen des Freiheitsentzugs bei
+Zwangsmassnahmen
+fest;
+die
+einschlägigen
+interkantonalen
+Vereinbarungen bleiben vorbehalten.
+3 Er setzt den Tarif der kantonalen Gebühren und Abgaben fest.
+4
+Er
+kann
+ein
+kantonales
+Büro
+für
+Rückkehrund
+Wiedereingliederungshilfe schaffen.
 1
 
-Aufenthalt und Niederlassung der Ausländer – G
+1
+
+Ausländerinnen und Ausländer – G
+
+114.22.1
+
+Art. 3
+Zuständige Behörden
+1 Für die Erfüllung ihrer Aufgaben verfügt die für die Fremdenpolizei und
+die ausländischen Arbeitskräfte zuständige Direktion 1) (die Direktion) über
+ein spezialisiertes Amt 2) (das Amt).
+2 Das Amt übt unter der Aufsicht der Direktion alle in der einschlägigen
+Bundesgesetzgebung vorgesehenen Befugnisse aus.
+3 Vorbehalten bleiben die besonderen Aufgaben und Zuständigkeiten, die
+einem anderen Organ zustehen, insbesondere in den Bereichen der
+Integration der Migrantinnen und Migranten, der Rückkehr- und
+Wiedereingliederungshilfe und der Zwangsmassnahmen.
+1) Heute: Sicherheits- und Justizdirektion.
+2) Heute: Amt für Bevölkerung und Migration.
+
+Art. 4
+
+Zwangsmassnahmen
+a) Zuständige Behörde
+1 Auf dem Gebiet der Zwangsmassnahmen hat die Präsidentin oder der
+Präsident des für das Ausländerrecht zuständigen Hofes des
+Kantonsgerichts oder die Person, die sie oder ihn vertritt, folgende
+Zuständigkeiten:
+a) Sie oder er prüft die Rechtmässigkeit und die Angemessenheit der
+Haft.
+b) Sie oder er prüft nachträglich die Rechtmässigkeit der kurzfristigen
+Festhaltung.
+c) Sie oder er entscheidet über die Verlängerung der Ausschaffungshaft
+oder der Durchsetzungshaft.
+d) Sie oder er entscheidet über Haftentlassungsgesuche.
+e) Sie oder er prüft die Beschwerden gegen das Verbot, ein zugewiesenes
+Gebiet zu verlassen, und gegen das Verbot, ein bestimmtes Gebiet zu
+betreten.
+f) Sie oder er ordnet die Durchsuchung einer Wohnung oder anderer
+Räume an.
+2 Der Entscheid der Präsidentin oder des Präsidenten des für das
+Ausländerrecht zuständigen Hofes des Kantonsgerichts oder der Person,
+die sie oder ihn vertritt, kann auf kantonaler Ebene nicht angefochten
+werden.
+
+2
+
+Ausländerinnen und Ausländer – G
 
 114.22.1
 
 Art. 5
-1 Auf dem Gebiet der Zwangsmassnahmen im Ausländerrecht hat der
-Präsident des 1. Verwaltungsgerichtshofes des Verwaltungsgerichts oder
-dessen Vertreter folgende Zuständigkeiten:
-a) Er überprüft die Rechtmässigkeit und die Angemessenheit der Haft
-sowie die Gesuche um Haftentlassung.
-b) Er entscheidet über die Verlängerung der Ausschaffungshaft.
-c) Er prüft die Beschwerden gegen das Verbot, ein zugewiesenes Gebiet
-zu verlassen, und gegen das Verbot, ein bestimmtes Gebiet zu betreten.
-d) Er ordnet die Durchsuchung einer Wohnung oder anderer Räume an.
-2 Der Entscheid des Präsidenten des 1. Verwaltungsgerichtshofes oder
-dessen Vertreters kann auf kantonaler Ebene nicht angefochten werden.
-Art. 5a
-1 Unter Vorbehalt der Bundesgesetzgebung gelten für das Verfahren über
-die Anwendung von Zwangsmassnahmen im Ausländerrecht die
+b) Anwendbares Recht
+1 Unter Vorbehalt der Bundesgesetzgebung richtet sich das Verfahren für
+die Anwendung von Zwangsmassnahmen im Ausländerrecht nach den
 Vorschriften des Gesetzes über die Verwaltungsrechtspflege.
 2 Der inhaftierten mittellosen Person wird jedoch auf Verlangen
-unverzüglich ein Verteidiger bestellt. Ausserdem wird der inhaftierten
-Person, die noch keinen Verteidiger bestellt hat, nach dreissig Tagen Haft
-von Amtes wegen ein Verteidiger bestellt.
-Art. 5b
-1 Die Rechte der Personen, die in Anwendung der Zwangsmassnahmen im
+unverzüglich eine Verteidigerin oder ein Verteidiger bestellt. Ausserdem
+wird einer inhaftierten Person, die noch keine Verteidigung bestellt hat,
+nach dreissig Tagen Haft von Amtes wegen eine Verteidigerin oder ein
+Verteidiger bestellt.
+Art. 6
+c) Rechte der inhaftierten Person
+Die Rechte der Personen, die in Anwendung der Zwangsmassnahmen im
 Ausländerrecht inhaftiert sind, dürfen nur soweit beschränkt werden, als es
 der Haftzweck und der geordnete Betriebsablauf der Anstalt erfordern.
-2 Der Staatsrat setzt den Ort und die Bedingungen der Haft fest; die
-einschlägigen interkantonalen Abkommen bleiben vorbehalten.
-Art. 6
-Die Verfolgung und die Beurteilung der bundesrechtlich geregelten
-Zuwiderhandlungen richten sich nach der Strafprozessordnung.
 Art. 7
-Der Staatsrat ist mit der Aufstellung der erforderlichen Verordnungen zur
-Ausführung des Bundesgesetzes vom 26. März 1931 und der
-Vollziehungsvorschriften beauftragt. Er setzt den Tarif der Gebühren und
-Abgaben betreffend die Bewilligungen fest.
-2
 
-Aufenthalt und Niederlassung der Ausländer – G
+Verfahren
+a) Im Allgemeinen
+1 Die in Anwendung dieses Gesetzes getroffenen Entscheide können mit
+Beschwerde gemäss dem Gesetz über die Verwaltungsrechtspflege
+angefochten werden; vorbehalten bleibt Artikel 4 Abs. 2.
+2 Beschwerden gegen Entscheide des Amts sind jedoch direkt an das
+Kantonsgericht zu richten.
+Art. 8
+b) Strafverfahren
+Die Verfolgung und die Beurteilung der bundesrechtlich geregelten
+strafbaren Handlungen richten sich nach der Strafprozessordnung.
+Art. 9
+Aufhebung bisherigen Rechts
+Das Ausführungsgesetz vom 17. November 1933 zum Bundesgesetz vom
+26. März 1931 über Aufenthalt und Niederlassung der Ausländer (SGF
+114.22.1) wird aufgehoben.
+Art. 10
+
+Inkrafttreten und Referendum
+
+1 Der Staatsrat legt das Inkrafttreten dieses Gesetzes fest. 1)
+2 Dieses Gesetz untersteht dem Gesetzesreferendum. Es untersteht nicht
+
+dem Finanzreferendum.
+
+1) Datum des Inkrafttretens: 1. Januar 2008 (StRB 8.1.2008).
+
+3
+
+Ausländerinnen und Ausländer – G
 
 114.22.1
 
-Art. 8
-Sämtliche, diesem Gesetze entgegenstehende Bestimmungen sind
-aufgehoben, insbesondere die einschlägigen Vorschriften des Gesetzes
-vom 19. Mai 1894 über die Gemeinden und Pfarreien.
-Art. 9
-Vorliegendes Gesetz tritt mit seiner Promulgierung in Kraft. 1)
-1) Promulgierung durch Beschluss vom 16.12.1933.
-
-3
+4
