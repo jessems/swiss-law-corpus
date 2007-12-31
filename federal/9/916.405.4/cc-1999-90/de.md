@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/90"
 title: "Verordnung vom 13. Januar 1999 über die Unterstützung des Beratungs- und Gesundheitsdienstes für Kleinwiederkäuer (BGKV)"
 short: "BGKV"
 lang: "de"
-version: "2003-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/90/20030501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-90-20030501-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/90/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-90-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,11 +17,12 @@ Gesundheitsdienstes für Kleinwiederkäuer
 916.405.4
 
 (BGKV)
-vom 13. Januar 1999 (Stand am 6. Mai 2003)
+vom 13. Januar 1999 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 11a des Tierseuchengesetzes vom 1. Juli 19661
-und Artikel 142 Absatz 1 Buchstabe b des Landwirtschaftsgesetzes2
+und Artikel 142 Absatz 1 Buchstabe b des Landwirtschaftsgesetzes vom 29. April
+19982
 verordnet:
 
 1. Abschnitt: Grundsätze
@@ -41,14 +42,6 @@ Voraussetzungen
 
 Der Bund richtet seine Finanzhilfe nur aus, wenn die Bestimmungen über die Finanzierung (3. Abschnitt) sowie über die Aufgaben des BGK (4. Abschnitt) erfüllt
 sind.
-Art. 3
-
-Höhe
-
-1 Die Finanzhilfe des Bundes an den BGK entspricht dem Anteil, den die Kantone
-
-an die anrechenbaren Kosten leisten, jedoch höchstens 40 Prozent dieser Kosten.
-Die Finanzhilfe unterliegt der Kreditbewilligung durch die Eidgenössischen Räte.
 
 AS 1999 611
 1
@@ -56,14 +49,22 @@ SR 916.40
 2
 SR 910.1
 3
-Fassung gemäss Anhang Ziff. 2 der V vom 9. April 2003 (AS 2003 956).
+Fassung gemäss Anhang Ziff. 2 der V vom 9. April 2003, in Kraft seit 1. Mai 2003
+(AS 2003 956).
 
 1
 
 916.405.4
+Art. 3
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
+Höhe
+
+1 Die Finanzhilfe des Bundes an den BGK entspricht dem Anteil, den die Kantone
+
+an die anrechenbaren Kosten leisten, jedoch höchstens 40 Prozent dieser Kosten. Die
+Finanzhilfe unterliegt der Kreditbewilligung durch die Eidgenössischen Räte.
 2 Grundlage für die Berechnung der Finanzhilfe bilden die anrechenbaren Kosten
 
 des Vorjahres.
@@ -86,8 +87,8 @@ d.
 der Tiere aller Kleinwiederkäuerbetriebe.4
 
 4 Leistet ein Kanton weniger als seinen Anteil, so vermindert sich die Finanzhilfe
-des Bundes für sein Gebiet um den entsprechenden Betrag.
 
+des Bundes für sein Gebiet um den entsprechenden Betrag.
 Art. 4
 
 Anrechenbare Kosten
@@ -95,7 +96,8 @@ Anrechenbare Kosten
 Anrechenbar sind:
 a.
 
-die Kosten für die Löhne und Sozialleistungen der Mitarbeiter des BGK sowie die Kosten ihrer Aus- und Weiterbildung;
+die Kosten für die Löhne und Sozialleistungen der Mitarbeiter des BGK
+sowie die Kosten ihrer Aus- und Weiterbildung;
 
 b.
 
@@ -137,7 +139,8 @@ Dienstleistungen.
 
 2
 
-Fassung gemäss Anhang Ziff. 2 der V vom 9. April 2003 (AS 2003 956).
+Fassung gemäss Anhang Ziff. 2 der V vom 9. April 2003, in Kraft seit 1. Mai 2003
+(AS 2003 956).
 
 Unterstützung des Beratungs- und Gesundheitsdienstes für Kleinwiederkäuer
 
@@ -148,7 +151,8 @@ Art. 6
 
 Zweck
 
-Der BGK fördert das Wohlbefinden und die Gesundheit von Kleinwiederkäuern sowie die Herstellung von einwandfreien Lebensmitteln aus dem Fleisch und der
+Der BGK fördert das Wohlbefinden und die Gesundheit von Kleinwiederkäuern
+sowie die Herstellung von einwandfreien Lebensmitteln aus dem Fleisch und der
 Milch dieser Tiere.
 Art. 7
 
@@ -196,9 +200,9 @@ Koordination
 1 Der BGK sorgt dafür, dass die Programme, Massnahmen und die Beratung in der
 
 ganzen Schweiz nach den gleichen fachlichen Grundsätzen durchgeführt werden.
-2 Er bestimmt die Untersuchungsstellen für die Diagnostik von Krankheiten, die Ge-
+2 Er bestimmt die Untersuchungsstellen für die Diagnostik von Krankheiten, die
 
-genstand eines Bekämpfungs- oder Überwachungsprogramms sind.
+Gegenstand eines Bekämpfungs- oder Überwachungsprogramms sind.
 3 Als Untersuchungsstellen kommen nur Laboratorien in Betracht, die nach Artikel
 
 312 der Tierseuchenverordnung vom 27. Juni 19955 anerkannt sind.
@@ -206,31 +210,34 @@ Art. 9
 
 Zusammenarbeit
 
-Der BGK arbeitet mit dem Bundesamt für Veterinärwesen (Bundesamt), dem Bundesamt für Landwirtschaft, den Kantonstierärzten, den praktizierenden Tierärzten,
-den Organisationen der Züchter, den veterinärmedizinischen Fakultäten, der ETH
-und den landwirtschaftlichen Beratungsstellen und Forschungsanstalten zusammen.
-5
+Der BGK arbeitet mit dem Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV)6, dem Bundesamt für Landwirtschaft, den Kantonstierärzten, den prakti5
+6
 
 SR 916.401
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 
 3
 
 916.405.4
 
-Art. 10
+Landwirtschaftliche Produktion
 
-Landwirtschaft
+zierenden Tierärzten, den Organisationen der Züchter, den veterinärmedizinischen
+Fakultäten, der ETH und den landwirtschaftlichen Beratungsstellen und Forschungsanstalten zusammen.
+Art. 10
 
 BGK-Reglement
 
-1 Der BGK legt in einem Reglement das minimale Beratungs- und Massnahmenan-
+1 Der BGK legt in einem Reglement das minimale Beratungs- und Massnahmen-
 
-gebot fest.
+angebot fest.
 2 Ausserdem legt er in diesem Reglement insbesondere fest:
 
 a.
 
-die hygienischen und betrieblichen Anforderungen, denen die dem BGK angeschlossenen Betriebe (BGK-Betriebe) genügen müssen;
+die hygienischen und betrieblichen Anforderungen, denen die dem BGK
+angeschlossenen Betriebe (BGK-Betriebe) genügen müssen;
 
 b.
 
@@ -255,9 +262,9 @@ f.
 
 den Umfang seiner Beratungstätigkeit.
 
-3 Das Reglement muss dem Bundesamt zur Kenntnis gebracht werden. Dieses kann
+3 Das Reglement muss dem BLV zur Kenntnis gebracht werden. Dieses kann vom
 
-vom BGK verlangen, dass er das Reglement neuen Bedürfnissen anpasst.
+BGK verlangen, dass er das Reglement neuen Bedürfnissen anpasst.
 Art. 11
 
 Anerkannte Betriebe
@@ -269,111 +276,72 @@ wird vom BGK registriert und gilt als «anerkannter BGK-Betrieb». Werden zusät
 
 oder der Gesundheitsstatus entzogen.
 
-5. Abschnitt: Aufsicht und BGK-Kommission
-Art. 12
-
-Aufsicht
-
-1 Der BGK untersteht der Aufsicht des Bundesamtes.
-2 Die Organe des BGK erteilen dem Bundesamt und dem Bundesamt für Landwirt-
-
-schaft (Bundesämter) sowie den Kantonen, die den BGK unterstützen, die erforderlichen Auskünfte. Die Auskünfte an das Bundesamt betreffen insbesondere fachtechnische Belange der Veterinärmedizin und des Tierschutzes sowie die Ausrichtung der Finanzhilfe, jene an das Bundesamt für Landwirtschaft Belange der landwirtschaftlichen Fachberatung.
-3 Die Bundesämter werden zu den Sitzungen und Versammlungen der Organe des
-
-BGK mit beratender Stimme eingeladen. Sie erhalten die Sitzungsunterlagen und
--protokolle.
 4
 
 Unterstützung des Beratungs- und Gesundheitsdienstes für Kleinwiederkäuer
 
 916.405.4
 
+5. Abschnitt: Aufsicht7
+Art. 12
+
+...8
+
+1 Der BGK untersteht der Aufsicht des BLV.
+2 Die Organe des BGK erteilen dem BLV und dem Bundesamt für Landwirtschaft
+
+(Bundesämter) sowie den Kantonen, die den BGK unterstützen, die erforderlichen
+Auskünfte. Die Auskünfte an das BLV betreffen insbesondere fachtechnische Belange der Veterinärmedizin und des Tierschutzes sowie die Ausrichtung der Finanzhilfe, jene an das Bundesamt für Landwirtschaft Belange der landwirtschaftlichen
+Fachberatung.
+3 Die Bundesämter werden zu den Sitzungen und Versammlungen der Organe des
+
+BGK mit beratender Stimme eingeladen. Sie erhalten die Sitzungsunterlagen und
+-protokolle.
 4 Den Bundesämtern und den Kantonen sind der Geschäftsbericht, die Jahresrech-
 
 nung, der Voranschlag, das BGK-Reglement und die Tarife zuzustellen.
-Art. 13
-
-BGK-Kommission
-
-1 Das Eidgenössische Volkswirtschaftsdepartement wählt auf Vorschlag des Bund-
-
-esamtes eine BGK-Kommission, die aus fünf Mitgliedern besteht. Es bestimmt den
-Präsidenten und den Sekretär aus dem Kreis der Kommissionsmitglieder.
-2 Die Bundesämter nehmen an den Sitzungen der Kommission teil.
-3 Die BGK-Kommission:
-
-a.
-
-überwacht die Einhaltung dieser Verordnung und des BGK-Reglementes;
-
-b.
-
-berät den BGK;
-
-c.
-
-beantragt dem Bundesamt gegebenenfalls die Verweigerung, Kürzung oder
-Rückforderung der Finanzhilfe des Bundes sowie aufsichtsrechtliche Massnahmen;
-
-d.
-
-erstattet dem Bundesamt jährlich Bericht über ihre Tätigkeiten und ihre
-Feststellungen.
-
-4 Die Mitglieder der Kommission werden vom Bund nach den Ansätzen der Verord-
-
-nung vom 12. Dezember 19966 über die Taggelder und Vergütungen der Mitglieder
-ausserparlamentarischer Kommissionen entschädigt.
+Art. 139
 
 6. Abschnitt: Schlussbestimmungen
 Art. 14
 
 Vollzug
 
-Das Bundesamt ist mit dem Vollzug beauftragt, soweit diese Verordnung nichts anderes bestimmt.
+Das BLV ist mit dem Vollzug beauftragt, soweit diese Verordnung nichts anderes
+bestimmt.
 Art. 15
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Die Verordnung vom 16. Oktober 19917 über die Unterstützung des Gesundheits-
+1 Die Verordnung vom 16. Oktober 199110 über die Unterstützung des Gesundheits-
 
 dienstes in der Ziegenhaltung wird aufgehoben.
-2 Die Verordnung vom 27. Juni 19848 über die Unterstützung des Beratungs- und
+2 ...11
 
-Gesundheitsdienstes in der Schweinehaltung wird wie folgt geändert:
-Ingress, erstes Alinea
-...
-
-6
-7
-8
-
-SR 172.311
-[AS 1991 2299]
-SR 916.314.1. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-5
-
-916.405.4
-
-Landwirtschaft
-
-Art. 6
-Aufgehoben
-Gliederungstitel vor Art. 15
-...
-Art. 15 Abs. 1 und 2
-...
-Art. 16 Abs. 3 Bst. c und d sowie Abs. 4
-...
-Art. 17
-Aufgehoben
-Art. 18
-...
 Art. 16
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Februar 1999 in Kraft.
+7
+
+8
+
+9
+
+10
+11
+
+Fassung gemäss Ziff. II 12 der V vom 12. Sept. 2007 über die Aufhebung und Anpassung von Verordnungen im Rahmen der Neuordnung der ausserparlamentarischen Kommissionen, in Kraft seit 1. Jan. 2008 (AS 2007 4525).
+Aufgehoben durch Ziff. II 12 der V vom 12. Sept. 2007 über die Aufhebung und Anpassung von Verordnungen im Rahmen der Neuordnung der ausserparlamentarischen Kommissionen, mit Wirkung seit 1. Jan. 2008 (AS 2007 4525).
+Aufgehoben durch Ziff. II 12 der V vom 12. Sept. 2007 über die Aufhebung und Anpassung von Verordnungen im Rahmen der Neuordnung der ausserparlamentarischen Kommissionen, mit Wirkung seit 1. Jan. 2008 (AS 2007 4525).
+[AS 1991 2299]
+Die Änd. kann unter AS 1999 611 konsultiert werden.
+
+5
+
+916.405.4
 
 6
+
+Landwirtschaftliche Produktion
