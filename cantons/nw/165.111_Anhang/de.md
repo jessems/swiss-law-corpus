@@ -3,98 +3,134 @@ jurisdiction: "NW"
 number: "165.111_Anhang"
 title: "Vollzugsverordnung zum Personalgesetz (Anhang: Kompetenzenregelung)"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/67860/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/67863/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13226"
 format: "pdf"
 ---
 
-165.111_Anhang
+Anhang 165.111
+
+Personalverodnung
+
 Kompetenzenregelung
 Personalkategorie
 
-Anstellungs- bzw.
+Anstellungsbzw.
+Entlassungs1, 2
+instanz
+Regierungsrat
 
-Festlegung des
-
-Entlassungsinstanz 1 ,
-2
-
-Anfangslohnes 1
+Festlegung
+des Anfangs1
+lohnes
 
 Personalgespräch
 
 Individuelle
 Lohnanpassung
 
-Chefbeamtinnen und Regierungsrat
-beamte beziehungsweise
-Amtsvorsteherinnen oder
-Amtsvorsteher
-
 Regierungsrat
 
 Direktionsvorsteherin
-oder -vorsteher
+oder
+-vorsteher
 
 Regierungsrat
 
-Stellvertreterin oder
-Stellvertreter
+Stellvertreterin
+oder Stellvertreter
 
 Direktionsvorsteherin
-oder -vorsteher
+oder
+-vorsteher
 
 Direktionsvorsteherin
-oder -vorsteher
-
-Amtsvorsteherin oder vorsteher
-
-direkte und indirekte
-vorgesetzte Person; auf
-jeden Fall hat auch die
-
-Abteilungsleiterin oder leiter
-
-Amtsvorsteherin oder vorsteher
-
-Amtsvorsteherin oder vorsteher
+oder
+-vorsteher
 
 Amtsvorsteherin oder
 -vorsteher
 
-Direktions- vorsteherin
-oder der
-Direktionsvorsteher den
+Abteilungsleiterin oder
+-leiter
 
-Mitarbeiterin, Mitarbeiter
+Amtsvorsteherin oder
+- vorsteher
+
+Amtsvorsteherin oder
+-vorsteher
+
+Amtsvorsteherin oder
+-vorsteher
+
+Mitarbeiterin,
+Mitarbeiter
 Ämter
 
-Amtsvorsteherin oder vorsteher
+Amtsvorsteherin oder
+-vorsteher
 
-Amtsvorsteherin oder vorsteher
+Amtsvorsteherin oder
+-vorsteher
 
-Amtsvorsteherin oder vorsteher
+Amtsvorsteherin oder
+-vorsteher
 
-Lohnvorschlag zu
-visieren
-
-Mitarbeiterin, Mitarbeiter
+Mitarbeiterin,
+Mitarbeiter
 Abteilungen
 
-Abteilungsleiterin oder leiter
+Abteilungsleiterin oder
+-leiter
 
-Abteilungsleiterin oder - Abteilungsleiterin oder leiter
-leiter
+Abteilungsleiterin oder
+-leiter
 
-Lehrtöchter und
-Lehrlinge
+Abteilungsleiterin oder
+-leiter
+
+direkte und
+indirekte
+vorgesetzte
+Person;
+auf jeden
+Fall hat
+auch die
+Direktionsvorsteherin
+oder der
+Direktionsvorsteher
+den
+Lohnvorschlag
+zu visieren
 
 Personalamt
 
 Personalamt
 
-Lehrmeisterin oder
-Lehrmeister
+Berufsbildnerin Personaloder
+amt
+3
+Berufsbildner
 
-Personalamt
+Chefbeamtinnen und
+-beamte beziehungsweise
+Amtsvorsteherinnen oder
+Amtsvorsteher
+
+Auszubildende
+
+3
+
+______________________
+1
+
+Alle Entscheide müssen in Zusammenarbeit mit dem Personalamt vorbereitet werden.
+Entlassungen bedürfen zu ihrer Gültigkeit der Zustimmung des Regierungsrates.
+3
+Fassung gemäss Regierungsratsbeschluss vom 13. November 2007; A 2007, 1866
+2
+
+Stand: 1. Januar 2008
+
+9
