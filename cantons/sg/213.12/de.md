@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "213.12"
 title: "Verordnung über den Volksschulunterricht"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/75725/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/75726/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15096"
 format: "pdf"
 ---
@@ -92,7 +92,7 @@ b) der Besuch einer Kleinklasse oder die Sonderschulung in Frage kommt.
 2 Abklärungsstelle sind die schulpsychologischen Dienste. Sie ziehen
 Fachpersonen ausserhalb der Schulpsychologie bei.
 3
-Das Erziehungsdepartement erteilt dem Schulpsychologischen Dienst des
+Das Bildungsdepartement erteilt dem Schulpsychologischen Dienst des
 Kantons St.Gallen einen Leistungsauftrag als Abklärungsstelle und bestimmt
 die Kosten der Abklärung.
 Einführungsklasse
@@ -128,37 +128,37 @@ oder eine Empfehlung des nationalen Verbandes besitzt und die
 Aufnahme- oder Promotionsbedingungen nach st.gallischem Recht für den
 Schultyp erfüllt, dem der besuchte Schultyp entspricht;
 b) die Schule ein Label oder eine Empfehlung von Swiss Olympic
-Association besitzt und vom Erziehungsdepartement im Rahmen der
+Association besitzt und vom Bildungsdepartement im Rahmen der
 Interkantonalen Vereinbarung für Schulen mit spezifisch-strukturierten
 Angeboten für Hochbegabte vom 20. Februar 200315 anerkannt ist.
 2
-Das Erziehungsdepartement kann eine Schule im Kanton St.Gallen
+Das Bildungsdepartement kann eine Schule im Kanton St.Gallen
 unabhängig von Label und Empfehlung anerkennen, wenn das sportliche
 Angebot gleichwertig ist.
 3 Die Schulgemeinde zahlt den vereinbarungsgemässen oder den vom
-Erziehungsdepartement im besonderen Fall festgesetzten Beitrag an das
+Bildungsdepartement im besonderen Fall festgesetzten Beitrag an das
 Schulgeld.
 b) Kunst
 
 Art. 11ter.16
 1 Der Schulrat gestattet den Besuch einer Kunstschule, wenn:
-a) der Schüler die Empfehlung einer vom Erziehungsdepartement
-bezeichneten Fachstelle besitzt und die Aufnahme- oder
-Promotionsbedingungen nach st.gallischem Recht für den Schultyp erfüllt,
-dem der besuchte Schultyp entspricht;
-b) die Schule vom Erziehungsdepartement im Rahmen der Interkantonalen
+a) der Schüler die Empfehlung einer vom Bildungsdepartement bezeichneten
+Fachstelle besitzt und die Aufnahme- oder Promotionsbedingungen nach
+st.gallischem Recht für den Schultyp erfüllt, dem der besuchte Schultyp
+entspricht;
+b) die Schule vom Bildungsdepartement im Rahmen der Interkantonalen
 Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für
 Hochbegabte vom 20. Februar 200317 anerkannt ist.
-2 Das Erziehungsdepartement kann ausnahmsweise eine Schule ausserhalb
-der Vereinbarung anerkennen.
+2 Das Bildungsdepartement kann ausnahmsweise eine Schule ausserhalb der
+Vereinbarung anerkennen.
 3
 Die Schulgemeinde zahlt den vereinbarungsgemässen oder den vom
-Erziehungsdepartement im besonderen Fall festgesetzten Beitrag an das
+Bildungsdepartement im besonderen Fall festgesetzten Beitrag an das
 Schulgeld.
 Besonderer Fall
 Art. 11quater.18
 1
-Das Erziehungsdepartement kann im besonderen Fall den Schulrat
+Das Bildungsdepartement kann im besonderen Fall den Schulrat
 ermächtigen oder verpflichten, einem Schüler den Besuch einer Schule für
 Hochbegabte, insbesondere im sportlichen oder künstlerischen Bereich, zu
 gestatten.
@@ -197,7 +197,7 @@ b bis) Ausschluss vom Unterricht bis drei Wochen. Er kann den Schüler
 sinnvoll beschäftigen lassen;
 c) Androhung des Ausschlusses von der Schule;
 d) Ausschluss von der Schule mit Benachrichtigung der
-Vormundschaftsbehörde und des Erziehungsdepartementes.
+Vormundschaftsbehörde und des Bildungsdepartementes.
 2
 An Stelle einer Disziplinarmassnahme kann er den Schüler einer
 Kleinklasse mit einer beschränkten Aufenthaltszeit22 zuweisen. Das
@@ -346,33 +346,34 @@ Art. 28.
 1
 Diese Verordnung wird ab 1. August 1996 angewendet.
 
-1 nGS 31-73. Im Amtsblatt veröffentlicht am 8. Juli 1996, ABl 1996, 1547;
-in Vollzug ab 1. August 1996. Geändert durch Nachtrag vom 20. November
-2001, nGS 37-4; Abschnitt II des II. Nachtrags zur VDL vom 28. September
-2004, nGS 39-105 (sGS 213.14); II. Nachtrag vom 1. März 2005, nGS 40-34;
-III. Nachtrag vom 23. Mai 2006, nGS 41-46; IV. Nachtrag vom 19. Dezember
-2006, nGS 42-7.
+1 nGS 31-73; nGS 40-35. Im Amtsblatt veröffentlicht am 8. Juli 1996, ABl
+1996, 1547; in Vollzug ab 1. August1996. Geändert durch Nachtrag vom
+20. November 2001, nGS 37-4; Abschnitt II des II. Nachtrags zur VDL vom
+28. September 2004, nGS 39-105 (sGS 213.14); II. Nachtrag vom 1. März
+2005, nGS 40-34; III. Nachtrag vom 23. Mai 2006, nGS 41-46; IV. Nachtrag
+vom 19. Dezember 2006, nGS 42-7; Abschnitt II Ziff. 7 des VI. Nachtrags
+zum GeschR vom 30. Oktober 2007, nGS 42-101 (sGS 141.3).
 2 sGS 213.1.
 3 Art. 28 Abs. 1 VSG, sGS 213.1.
 4 Art. 28 Abs. 1 VSG, sGS 213.1.
-5 Art. 29 Abs. 1 VSG, sGS 213.1.
 
+5 Art. 29 Abs. 1 VSG, sGS 213.1.
 6 Art. 12 lit. d zweiter Satz und Art. 13 lit. a zweiter Satz dieser V.
 7 Art. 30 Abs. 1 zweiter Satz VSG, sGS 213.1.
 8 Fassung gemäss III. Nachtrag.
 9 Fassung gemäss III. Nachtrag.
-10 Fassung gemäss III. Nachtrag.
+10 Geändert durch VI. Nachtrag zum GeschR.
 11 Fassung gemäss II. Nachtrag.
 12 Vgl. Art. 40 VSG, sGS 213.1.
 13 Eingefügt durch IV. Nachtrag.
-14 Eingefügt durch IV. Nachtrag.
+14 Geändert durch VI. Nachtrag zum GeschR.
 15 sGS 211.83.
-16 Eingefügt durch IV. Nachtrag.
+16 Geändert durch VI. Nachtrag zum GeschR.
 17 sGS 213.12.
-18 Eingefügt durch IV. Nachtraag.
+18 Geändert durch VI. Nachtrag zum GeschR.
 19 Fassung gemäss Nachtrag.
 20 Eingefügt durch Nachtrag.
-21 Fassung gemäss II. Nachtrag.
+21 Geändert durch VI. Nachtrag zum GeschR.
 22 Art. 10 Abs. 3 dieses Erlasses.
 23 sGS 213.1.
 24 Art. 36 VSG, sGS 213.1.
