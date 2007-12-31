@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "411.102"
 title: "Verordnung des Erziehungsrates über Zeugnisse und Beförderung der Schülerinnen und Schüler an den Primar- und den Orientierungsschulen"
 lang: "de"
-version: "2007-03-08"
-source: "https://www.lexfind.ch/tolv/73084/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/73087/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14458"
 format: "pdf"
 ---
@@ -27,8 +27,6 @@ Allgemeines und Beginn der Schulpflicht
 Geltungsbereich
 
 Diese Verordnung gilt für die Primar- und die Orientierungsschulen (Sekundar- und Realschulen).
-1/2007
-
 § 2 2)
 Beginn der Schulpflicht
 1 Kinder, die vor dem 1. Mai sechs Jahre alt sind, werden auf Beginn des neuen Schuljahres schulpflichtig (§ 3 Abs. 1 Schuldekret). Vor der
@@ -116,7 +114,6 @@ zu senden.
 Archivierung
 
 Alle Zeugnisdaten sind zu archivieren.
-1/2007
 
 III.
 
@@ -150,8 +147,8 @@ Schüler und Schülerinnen der 1. und 2. Primarklasse, die am Ende des Schuljahr
 erreichen, werden befördert. Andernfalls werden sie in die vorangehende Klasse zurückversetzt. Eine Repetition kann auf Wunsch der
 Erziehungsberechtigten auch in einer entsprechenden Sonderklasse (Kleinklasse) erfolgen.
 § 14
-
 Beförderung und Repetition in der 3. bis 6. Primarklasse
+
 1 Schüler und Schülerinnen der 3. bis 6. Primarklasse, die am Ende des Schuljahres in den massgebenden Fachbereichen einen
 
 Notendurchschnitt von 4 oder mehr erreichen, werden definitiv befördert.
@@ -190,8 +187,6 @@ Repetition einer Klasse
 
 Abklärung der Gründe des Schulversagens beim kantonalen schulpsychologischen Dienst anzumelden. Spätere Anmeldungen sind zu
 begründen.
-1/2007
-
 3 Abklärungen des kantonalen schulpsychologischen Dienstes dürfen im Zeugnis nicht erwähnt werden.
 
 B.
@@ -202,11 +197,26 @@ Orientierungsschule
 Promotionsfächer
 1 Massgebend für die Promotion sind die Noten folgender Fachbereiche:
 
-a) Deutsche Sprache;
-b) Fremdsprache(n) (Durchschnitt);
-c) Mathematik: Arithmetik/Algebra und Geometrie (Durchschnitt);
-d) Mensch und Mitwelt (Durchschnitt ohne Individuum, Gemeinschaft und Religion);
-e) Bildnerisches Gestalten, handwerkliches Gestalten, Musik, Sport (Durchschnitt).
+a)
+
+Deutsche Sprache;
+
+b)
+
+Fremdsprache(n) (Durchschnitt);
+
+c)
+
+Mathematik: Arithmetik/Algebra und Geometrie (Durchschnitt);
+
+d)
+
+Mensch und Mitwelt (Durchschnitt ohne Individuum, Gemeinschaft und Religion);
+
+e)
+
+Bildnerisches Gestalten, handwerkliches Gestalten, Musik, Sport (Durchschnitt).
+
 2 Wahlfächer zählen nicht für die Promotion.
 
 § 20
@@ -219,13 +229,14 @@ Provisorische Promotion
 
 Schüler oder Schülerinnen, die in den massgebenden Fachbereichen am Ende des Semesters einen Notendurchschnitt von 4 nicht erreichen,
 werden provisorisch befördert.
-
 § 22
 Repetition einer Klasse
+
 1 Schüler oder Schülerinnen, die in zwei aufeinanderfolgenden Semestern im Provisorium stehen, werden am Ende des Schuljahres nicht
 
 befördert bzw. nach dem ersten Semester eines Schuljahres in die vorangehende Klasse zurückversetzt.
-2 Eine Klasse kann höchstens einmal wiederholt werden.
+2 Nach dreimaligem ununterbrochenem Nichterreichen der geforderten Notensumme in der Sekundarschule erfolgt eine Versetzung in die
+Realschule. 7)
 
 § 23
 Sonderfälle
@@ -240,7 +251,7 @@ Erziehungsberechtigten aufgrund einer Empfehlung des Klassenlehrers bzw. der Kla
 
 IV.
 
-Übertritt in die Orientierungsschule
+Ordentlicher Übertritt in die Orientierungsschule 7)
 
 A.
 
@@ -269,11 +280,12 @@ Mitwelt sowie das Arbeitsverhalten des Kindes in allen Fachbereichen massgebend.
 § 27
 Übertrittskommission
 1 Der Erziehungsrat wählt eine Übertrittskommission.
-1/2008
-
 2 Die Übertrittskommission hat im Wesentlichen folgende Aufgaben:
 
-a) sie leitet und überwacht das Übertrittsverfahren;
+a)
+
+sie leitet und überwacht das Übertrittsverfahren;
+
 b)
 
 sie überprüft Zuteilungsentscheide der Kreisschulbehörde auf Rekurs der Erziehungsberechtigten hin. Als Grundlage dienen dabei die
@@ -281,20 +293,37 @@ Vorakten und eigene Abklärungen. Die Abklärungen können in Form von Eignungst
 
 3 Die Kommission setzt sich zusammen aus je einem Vertreter oder einer Vertreterin folgender Institutionen bzw. Gruppen:
 
-a) Inspektorat der Orientierungsschule (Vorsitz);
-b) Inspektorat der Primarschule;
-c) Primarschule;
-d) Realschule;
-e) Sekundarschule;
+a)
+
+Inspektorat der Orientierungsschule (Vorsitz);
+
+b)
+
+Inspektorat der Primarschule;
+
+c)
+
+Primarschule;
+
+d)
+
+Realschule;
+
+e)
+
+Sekundarschule;
+
 f)
 
 Berufsschulen;
 
-g) Erziehungsberechtigte.
+g)
+
+Erziehungsberechtigte.
+
 § 28
 Spezialfälle
 1 Ergebnisse von Zuweisungsverfahren aus öffentlichen Schulen anderer Kantone werden für alle Klassen der Orientierungsschule anerkannt.
-
 2 Zuweisungsempfehlungen für die Sekundarschule betreffend Schüler oder Schülerinnen aus Privatschulen oder aus dem Ausland werden durch
 die Übertrittskommission geprüft. In jedem Fall ist eine Probezeit von 12 Wochen zu bestehen. 5)
 3 Bei der Beurteilung von Schülern oder Schülerinnen, die im Verlaufe der 5. und 6. Primarklasse einen Klassen- oder Schulwechsel vollzogen
@@ -330,7 +359,6 @@ Realklasse bis spätestens 31. März ein Übertrittsgespräch mit den Erziehungs
 Einigungsgespräch
 1 Kann beim Übertrittsgespräch kein gemeinsamer Zuweisungsentscheid getroffen werden, findet ein Einigungsgespräch statt.
 2 An diesem Gespräch nimmt eine Vertretung der lokalen Schulbehörde in beratendem Sinne teil.
-1/2008
 
 § 33
 Zuweisungsentscheid bei Nichteinigung
@@ -368,6 +396,7 @@ Definitive Zuweisung in die Realschule
 2 Erreicht ein Schüler oder eine Schülerin in der Realschule nach dem ersten Semester keinen genügenden Notendurchschnitt (Note 4), so kann
 
 er bzw. sie dem kantonalen schulpsychologischen Dienst zur Abklärung zugewiesen werden. Es sind in jedem Fall geeignete Massnahmen zu
+
 ergreifen.
 3 Eine Rückweisung in die Primarschule ist nicht möglich.
 
@@ -382,36 +411,50 @@ Probezeit
 Probezeit ist den Erziehungsberechtigten ein Zwischenbericht zuzustellen. 4)
 3 Die Probezeit gilt als bestanden, wenn in folgenden Fachbereichen eine Notensumme von mindestens 16 Punkten erreicht wird: 4)
 
-a)
-
-deutsche Sprache;
-
-b)
-
-Französisch;
-
-c)
-
-Mathematik: Arithmetik/Algebra und Geometrie (Durchschnitt);
-
-d)
-
-Mensch und Mitwelt (Bereiche „Natur und Technik“ sowie „Räume und Zeiten“).
-
+a) deutsche Sprache;
+b) Französisch;
+c) Mathematik: Arithmetik/Algebra und Geometrie (Durchschnitt);
+d) Mensch und Mitwelt (Bereiche „Natur und Technik“ sowie „Räume und Zeiten“).
 4 Vor einer Versetzung in die Realschule ist der ehemalige Klassenlehrer bzw. die ehemalige Klassenlehrerin des Kindes anzuhören.
 5 Eine Rückweisung in die Primarschule ist nicht möglich.
 
 V.
 
-Beschwerde- und Rekurswesen
+Ausserordentlicher Übertritt innerhalb der Orientierungsschule 8)
+
+§ 37a 8)
+Grundsatz
+1 Ein Übertritt von der Realschule in die Sekundarschule ist nur möglich, wenn die Voraussetzungen zum erfolgreichen Besuch der
+
+anspruchsvolleren Klasse gegeben sind. Massgebend ist eine gesamtheitliche prognostische Beurteilung des Klassenlehrers bzw. der
+Klassenlehrerin.
+2 Der Übertritt erfolgt jeweils auf Beginn eines Schuljahres, und zwar entweder nach Abschluss der 2. Klasse der Realschule in die 2. Klasse der
+
+Sekundarschule oder nach Abschluss der 3. Klasse der Realschule in die 3. Klasse der Sekundarschule.
+§ 37b 8)
+Verfahren
+1 Schüler und Schülerinnen der 2. und 3. Klasse der Realschule können auf Antrag des Klassenlehrers bzw. der Klassenlehrerin in die
+
+Sekundarschule versetzt werden. Der Antrag ist bis spätestens 31. März an die Kreisschulbehörde zu richten.
+2 Vor und nach dem Übertritt in die Sekundarschule werden die Schüler bzw. Schülerinnen mit Fördermassnahmen unterstützt.
+
+§ 37c 8)
+Probezeit
+1 Nach dem Übertritt gilt eine Probezeit von einem Semester.
+2 Wird am Ende des Semesters in den gemäss § 19 Abs. 1 dieser Verordnung massgebenden Fachbereichen der erforderliche Notendurchschnitt
+
+von 4 nicht erreicht, erfolgt eine Rückversetzung in die Realschule.
+
+VI.
+
+Beschwerde- und Rekurswesen 7)
 
 § 38
 Instanzen, Fristen, Verfahren
 1 Gegen die Promotionsentscheide der Lehrperson kann bei der Schulbehörde Rekurs erhoben werden.
 2 Gegen Entscheide der Schulbehörde kann vorbehältlich von Abs. 3 beim Erziehungsrat Rekurs erhoben werden.
-3 Gegen Entscheide der Kreisschulbehörde betreffend die Zuweisung in die Orientierungsschule kann bei der Übertrittskommission Rekurs
-
-erhoben werden.
+3 Gegen Entscheide der Kreisschulbehörde betreffend die Zuweisung in die Orientierungsschule und den ausserordentlichen Übertritt innerhalb
+der Orientierungsschule kann bei der Übertrittskommission Rekurs erhoben werden. 7)
 4 Gegen Rekursentscheide der Übertrittskommission kann beim Erziehungsrat Rekurs erhoben werden.
 5 Die Rekursfrist beträgt 20 Tage, sofern nicht in besonders dringlichen Fällen die anordnende Behörde die Frist abkürzt.
 6 Das Verfahren richtet sich nach den Vorschriften des Gesetzes über den Rechtsschutz in Verwaltungssachen.
@@ -422,11 +465,10 @@ Eröffnung und Rechtsmittelbelehrung
 Sämtliche Entscheide über das Nichtbestehen der Probezeit, die Nichtbeförderung, die provisorische Beförderung, die Versetzung ins
 Provisorium sowie strittige Zuweisungsentscheide in die Orientierungsschule sind den Erziehungsberechtigten unter Bekanntgabe der Noten mit
 einer Rechtsmittelbelehrung zuzustellen.
-1/2008
 
-VI.
+VII.
 
-Übergangs- und Schlussbestimmungen
+Übergangs- und Schlussbestimmungen 7)
 
 § 40
 In-Kraft-Treten
@@ -456,3 +498,7 @@ Oktober 2004 (Amtsblatt 2004, S. 1387).
 November 2006 (Amtsblatt 2006, S. 1489).
 6) Fassung gemäss ERB vom 7. März 2006, in Kraft getreten am 8. März 2007
 (Amtsblatt 2007, S. 397).
+7) Fassung gemäss ERB vom 23. Januar 2008, in Kraft getreten am 1. Februar
+2008 (Amtsblatt 2008, S. 159).
+8) Eingefügt durch ERB vom 23. Januar 2008, in Kraft getreten am 1. Februar
+2008 (Amtsblatt 2008, S. 159).
