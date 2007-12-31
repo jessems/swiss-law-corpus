@@ -1,54 +1,57 @@
 ---
 jurisdiction: "SH"
 number: "661.101"
-title: "Verordnung über den Wehrpflichtersatz"
+title: "Verordnung über die Wehrpflichtersatzabgabe"
 lang: "de"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/72881/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/72884/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14421"
 format: "pdf"
 ---
 
+661.101
+
 Verordnung
-über den Wehrpflichtersatz
-vom 25. Februar 1997
+über die Wehrpflichtersatzabgabe
+vom 20. November 2007
 
 Der Regierungsrat des Kantons Schaffhausen,
-gestützt auf Art. 22 Abs. 4 des Bundesgesetzes vom 12. Juni 1959 über den Wehrpflichtersatz (WPEG),
+gestützt auf Art. 22 Abs. 4 und Art. 33 Abs. 2 des Bundesgesetzes
+über die Wehrpflichtersatzabgabe (WPEG) vom 12. Juni 1959 und
+§ 47 Abs. 2 der Verordnung über die Wehrpflichtersatzabgabe
+(WPEV) vom 30. August 1995,
 verordnet:
 §1
-Departement
-
-Das Finanzdepartement 2) übt die Aufsicht über das Wehrpflichtersatzwesen aus.
+1
+Die Ersatzabgabe wird durch das Amt für Militär und Zivilschutz Zuständigkeit
+erhoben.
+2
+Rekurskommission ist das Obergericht (Art. 36b VRG).
 §2
-Kantonale Wehrpflichtersatzverwaltung
-
-Zuständig für die Veranlagung und den Bezug des Wehrpflichtersatzes ist die kantonale Wehrpflichtersatzverwaltung, die als
-Ressort in das Amt für Militär und Zivilschutz integriert ist.
+Für die zweite Mahnung wird eine Gebühr von 50 Franken erho- Mahngebühren
+ben.
 §3
-Rekurskommission
-1 Rekurskommission im Sinne von Art. 22 Abs. 3 WPEG ist das Obergericht.
-2 Das Verfahren einschliesslich Kostenregelung richtet sich, soweit das Bundesrecht nichts anderes bestimmt, nach den
-
-Vorschriften des kantonalen Steuerrechts.
-§4
-Amtshilfe
-
-Die Amtshilfe richtet sich nach Art. 24 WPEG sowie den entsprechenden Ausführungsvorschriften.
-§5
-Stundung und Erlass
-
-Zuständig für den Entscheid über die allfällige Stundung und den Erlass von Ersatzabgaben und Kosten ist die kantonale
-Wehrpflichtersatzverwaltung.
-§6
+1
 Inkrafttreten
-1 Diese Verordnung tritt am 1. Juli 1997 in Kraft. Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale
-
-Gesetzessammlung aufzunehmen.
-2 Sie ersetzt die Verordnung vom 14. Juni 1988 betreffend den Vollzug des Bundesgesetzes vom 12. Juni 1959 über den
-Militärpflichtersatz.
+Diese Verordnung tritt am 1. Januar 2008 in Kraft.
+2
+Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
+3
+Die Verordnung vom 25. Februar 1997 über den Wehrpflichtersatz wird aufgehoben.
 Fussnoten:
-Amtsblatt 1997, S. 303
-1) Amtsblatt 1997, S. 303.
-2) Fassung gemäss V vom 14. Dezember 1999, in Kraft getreten am 1. Januar
-2000 (Amtsblatt 1999, S. 1833).
+1) Amtsblatt 2007, S. 1744.
+
+Amtsblatt 2007, S. 1744
+Schaffhauser Rechtsbuch 1997
+
+1/2008
+
+1
+
+661.101
+
+2
+
+Verordnung über die Wehrpflichtersatzabgabe
+
+Schaffhauser Rechtsbuch 1997
