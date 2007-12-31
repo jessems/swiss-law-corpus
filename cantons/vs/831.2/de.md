@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "831.2"
 title: "Gesetz welches die Anwendung des Bundesgesetzes über die Invalidenversicherung regelt"
 lang: "de"
-version: "1994-01-20"
-source: "https://www.lexfind.ch/tolv/98730/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/98734/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19332"
 format: "pdf"
 ---
@@ -16,6 +16,7 @@ Gesetz
 welches die Anwendung des Bundesgesetzes
 über die Invalidenversicherung regelt
 vom 9. November 1993
+_______________________________________________________________
 
 Der Grosse Rat des Kantons Wallis
 eingesehen das Bundesgesetz vom 22. März 1991, welches dasjenige vom
@@ -98,13 +99,11 @@ Aufsichtsrates mit beratender Stimme teil.
 Der Aufsichtsrat überprüft insbesondere das Geschäftsreglement der IVStelle, die Stellenbesetzungen und die Beförderungen des Personals, das Budget, die Abrechnung der Kostenaufstellung sowie den Geschäftsbericht.
 
 3. Finanzierung des Kantonsbeitrags an die IV
-Art. 8
-Der gestützt auf die Bundesgesetzgebung vom Kanton zu entrichtende Beitrag
-für die Finanzierung der Invalidenversicherung wird zwischen Kanton und
+Art. 81
+Aufgehoben
 
 831.2
--3Gemeinden gemäss dem kantonalen Dekret, welches die Anwendung des
-Bundesgesetzes vom 20. Dezember 1946 über die Alters- und Hinterlassenenversicherung regelt, aufgeteilt.
+-3-
 
 4. Weitere Bestimmungen
 Art. 9
@@ -147,13 +146,27 @@ Aufhebung und Inkrafttreten
 1
 Das vorliegende Gesetz hebt dasjenige vom 15. November 1961 sowie das
 Reglement vom 12. Januar 1960 betreffend die IV-Kommission auf.
+2
+Nach Genehmigung durch den Bund wird der Staatsrat das vorliegende Gesetz im Amtsblatt veröffentlichen und den Zeitpunkt der Inkraftsetzung bestimmen.
 
 831.2
--42
-
-Nach Genehmigung durch den Bund wird der Staatsrat das vorliegende Gesetz im Amtsblatt veröffentlichen und den Zeitpunkt der Inkraftsetzung bestimmen.
-So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den 9. November 1993.
+-4So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den 9. November 1993.
 Der Präsident des Grossen Rates: Maurice Puippe
 Die Schriftführer: Hermann Fux, Florian Boisset
 Genehmigt durch das eidgenössische Departement des Innern am 2. Januar
 1994.
+Titel und Änderungen
+Publikation
+G welches die Anwendung des BG über die
+Invalidenversicherung regelt vom 9. November
+1993
+GS/VS 1994, 10
+1
+Änderung vom 13. September 2007: a.: Art. 8
+(gültig bis 31.12.2010)
+Abl. Nr. 52/2007
+a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
+
+In Kraft
+1.1.1995
+1.1.2008
