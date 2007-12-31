@@ -4,8 +4,8 @@ sr: "191.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/1994_2039_2033"
 title: "Reglement des schweizerischen diplomatischen und konsularischen Dienstes vom 24. November 1967"
 lang: "de"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1994_2039_2033/20040701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1967-1994_2039_2033-20040701-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1994_2039_2033/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1967-1994_2039_2033-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ konsularischen Dienstes
 
 191.1
 
-vom 24. November 1967 (Stand am 22. Juni 2004)
+vom 24. November 1967 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 45bis und 102 Ziffer 8 der Bundesverfassung1,
@@ -90,7 +90,8 @@ Der Missionschef organisiert den Konsulardienst seiner Vertretung
 und teilt, sofern notwendig, dem Empfangsstaat die Namen der mit
 konsularischen Aufgaben betrauten Personen mit.
 Art. 5
-Honorarpostenchefs und Honorarpersonal
+Honorarpostenchefs und
+Honorarpersonal
 
 1 Zu Honorarpostenchefs können Schweizer Bürger, ausnahmsweise
 
@@ -104,11 +105,8 @@ kann Schweizer Bürger, ausnahmsweise auch ausländische Staatsangehörige, zu H
 3 Die
 
 Postenchefs können mit Zustimmung des Eidgenössischen
-Departementes
-für
-auswärtige
-Angelegenheiten
-HonorarKanzleipersonal schweizerischer oder ausländischer Staatsangehörigkeit ernennen.
+Departementes für auswärtige Angelegenheiten Honorar-Kanzleipersonal schweizerischer oder ausländischer Staatsangehörigkeit
+ernennen.
 
 4 Die Honorarpostenchefs und das Honorarpersonal üben ihre Tätig-
 
@@ -402,8 +400,8 @@ Inkasso ausnahmsweise selbst.
 
 6
 
-Aufgehoben durch Art. 99 Abs. 2 der Zivilstandsverordnung vom 28. April 2004, mit
-Wirkung seit 1. Juli 2004 (SR 211.112.2).
+Aufgehoben durch Art. 99 Abs. 2 der Zivilstandsverordnung vom 28. April 2004,
+mit Wirkung seit 1. Juli 2004 (SR 211.112.2).
 
 Reglement des schweizerischen diplomatischen und konsularischen Dienstes
 
@@ -435,7 +433,8 @@ Art. 20
 Schutzbriefe
 
 Bei Krieg, Kriegsgefahr, schweren Unruhen oder ernstlich drohender
-Gefahr solcher Unruhen können den Schweizer Bürgern und den juristischen Personen schweizerischen Charakters für ihre persönliche
+Gefahr solcher Unruhen können den Schweizer Bürgern und den
+juristischen Personen schweizerischen Charakters für ihre persönliche
 Sicherheit oder diejenige ihres Eigentums besondere Briefe ausgehändigt werden. Das Eidgenössische Departement für auswärtige
 Angelegenheiten erlässt die Weisungen über deren Ausstellung und
 Aushändigung.
@@ -527,8 +526,8 @@ Beglaubigungen
 sich entweder nur auf die Stempel oder die Unterschriften der ihnen
 vorgelegten Schriftstücke oder auf beides.
 
-Aufgehoben durch Art. 99 Abs. 2 der Zivilstandsverordnung vom 28. April 2004, mit
-Wirkung seit 1. Juli 2004 (SR 211.112.2).
+Aufgehoben durch Art. 99 Abs. 2 der Zivilstandsverordnung vom 28. April 2004,
+mit Wirkung seit 1. Juli 2004 (SR 211.112.2).
 
 Reglement des schweizerischen diplomatischen und konsularischen Dienstes
 
@@ -578,7 +577,9 @@ soll.
 
 Art. 30
 Bescheinigungen
-über schweizerisches Recht
+über
+schweizerisches
+Recht
 
 Sofern nicht Gesetze oder Gewohnheiten des Empfangsstaates entgegenstehen, sind die Vertretungen befugt, Bescheinigungen über
 schweizerisches Recht auszustellen. Ist das anwendbare Recht zweifelhaft, so
@@ -597,12 +598,8 @@ den übrigen Fällen.
 
 Diplomatische und konsularische Beziehungen
 
-Art. 31
-Gebühren
-
-Die Vertretungen erheben Gebühren nach den amtlichen Tarifen.
+Art. 3115
 Art. 32
-
 Eigentum der
 Eidgenossenschaft
 
@@ -623,11 +620,14 @@ Aufhebung der
 früheren Vorschriften
 
 15
+16
 
 10
 
 1 Dieses Reglement tritt am 1. Januar 1968 in Kraft.
-2 Das Konsularreglement vom 26. Oktober 192315 samt Änderungen
+2 Das Konsularreglement vom 26. Oktober 192316 samt Änderungen
 wird aufgehoben.
 
+Aufgehoben durch Ziff. IV 8 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 [BS 1 346; AS 1949 I 829, 1956 1139, 1957 311, 1963 706. AS 1965 157 Art. 107]

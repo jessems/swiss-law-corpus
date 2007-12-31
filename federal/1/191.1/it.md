@@ -4,8 +4,8 @@ sr: "191.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/1994_2039_2033"
 title: "Regolamento del servizio diplomatico e consolare svizzero, del 24 novembre 1967"
 lang: "it"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1994_2039_2033/20040701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1967-1994_2039_2033-20040701-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1994_2039_2033/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1967-1994_2039_2033-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ del servizio diplomatico e consolare svizzero
 
 191.1
 
-del 24 novembre 1967 (Stato 22 giugno 2004)
+del 24 novembre 1967 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visto gli articoli 45bis e 102 numero 8 della Costituzione federale1,
@@ -34,7 +34,8 @@ autorità svizzere: le autorità federali, cantonali e comunali.
 Art. 2
 
 Direzione del
-servizio diplomatico e
+servizio
+diplomatico e
 consolare
 
 Al Dipartimento federale degli affari esteri2 spetta la direzione del
@@ -389,7 +390,7 @@ alle riscossioni.
 
 6
 
-Abrogato dall'art. 99 cpv. 2 dell'O del 28 apr. 2004 sullo stato civile, con effetto dal
+Abrogato dall’art. 99 cpv. 2 dell’O del 28 apr. 2004 sullo stato civile, con effetto dal
 1° lug. 2004 (RS 211.112.2).
 
 Regolamento del servizio diplomatico e consolare svizzero
@@ -449,15 +450,16 @@ degli affari esteri dà le necessarie istruzioni alle missioni competenti.
 tutela degli interessi d’uno Stato straniero senza le istruzioni del Dipartimento federale degli affari esteri. Ove tuttavia il Dipartimento suddetto non possa essere consultato in tempo utile, il capomissione o il
 caposede può prendere, eccezionalmente e provvisoriamente, i provvedimenti idonei ad assicurare la tutela immediata di determinati
 interessi d’uno Stato, di cui la missione o la sede nello Stato accreditatario ha chiesto l’intervento. Sulle misure prese, il Dipartimento federale degli affari esteri dev’essere informato senza alcun indugio.
-3 Se lo Stato accreditatario non vi si oppone, il Dipartimento federale
 
-degli affari esteri può eccezionalmente incaricare una rappresentanza
 7
 
 191.1
 
 Relazioni diplomatiche e consolari
 
+3 Se lo Stato accreditatario non vi si oppone, il Dipartimento federale
+
+degli affari esteri può eccezionalmente incaricare una rappresentanza
 d’operare a favore di apolidi o di rifugiati, abitualmente residenti in
 Svizzera. In casi urgenti, la rappresentanza può agire di propria iniziativa.
 Art. 23 a 2514
@@ -510,25 +512,26 @@ Art. 28
 Legalizzazione
 di firme private
 
-1 Le rappresentanze sono autorizzate a legalizzare la firma dei cittadini
-
-svizzeri su documenti privati qualora:
-a.
-
 14
 
 8
 
-la firma sia apposta in presenza di un funzionario della rappresentanza e non sussista alcun dubbio circa l’identità del firmatario:
+1 Le rappresentanze sono autorizzate a legalizzare la firma dei cittadini
 
-Abrogati dall'art. 99 cpv. 2 dell'O del 28 apr. 2004 sullo stato civile, con effetto dal
+svizzeri su documenti privati qualora:
+
+Abrogati dall’art. 99 cpv. 2 dell’O del 28 apr. 2004 sullo stato civile, con effetto dal
 1° lug. 2004 (RS 211.112.2).
 
 Regolamento del servizio diplomatico e consolare svizzero
 
-b.
-
 191.1
+
+a.
+
+la firma sia apposta in presenza di un funzionario della rappresentanza e non sussista alcun dubbio circa l’identità del firmatario:
+
+b.
 
 la firma di un cittadino svizzero immatricolato presso di esse
 sia loro nota oppure l’autenticità della stessa sia certificata da
@@ -574,19 +577,20 @@ le missioni consultano la Divisione della giustizia del Dipartimento federale di
 competente e, negli altri casi, il Dipartimento federale degli
 affari esteri.
 
-Art. 31
-Tasse
-
-Le rappresentanze riscuotono le tasse secondo le tariffe ufficiali.
+Art. 3115
 Art. 32
-
 Proprietà delle
 Confederazione
+
+15
 
 Gli archivi, i documenti e gli oggetti destinati ad essere ufficialmente
 usati dalle rappresentanze e dagli agenti consolari appartengono alla
 Confederazione. Il Dipartimento federale degli affari esteri emana le
 istruzioni concernenti la loro conservazione.
+
+Abrogato dal n. IV 8 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 
 9
 
@@ -606,13 +610,13 @@ Entrata in vigore
 e abrogazione
 delle disposizioni anteriori
 
-15
+16
 
 10
 
 1 Il presente regolamento entra in vigore il 1° gennaio 1968.
 2 Alla stessa data è abrogato il regolamento consolare del 26 ottobre
 
-192315.
+192316.
 
 [CS 1 327; RU 1949 I 854, 1956 1229, 1957 323, 1963 726. RU 1965 157 art. 107].
