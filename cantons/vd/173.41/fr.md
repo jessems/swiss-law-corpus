@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "173.41"
 title: "LOI sur le Tribunal des assurances"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/104085/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/104106/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20004"
 format: "pdf"
 ---
 
-Adopté le 02.12.1959, entrée en vigueur le 01.01.1960 - Etat au 01.01.2007 (en vigueur)
+Adopté le 02.12.1959, entrée en vigueur le 01.01.1960 - Etat au 01.01.2008 (en vigueur)
 
 LOI
 sur le Tribunal des assurances
@@ -22,22 +22,22 @@ du 2 décembre 1959
 LE GRAND CONSEIL DU CANTON DE VAUD
 
 vu les articles 24, 25, 30, 30 bis, 71, 73, 120 et 121 de la loi fédérale, modifiée le 13 mars 1964, sur l'assurance en cas de
-maladie et d'accidents, du 13 juin 1911A
+maladie et d'accidents, du 13 juin 1911 A
 vu l'article 122 de l'arrêté fédéral concernant l'organisation du Tribunal fédéral des assurances et la procédure à suivre
-devant ce tribunal, du 28 mars 1917B
-vu les articles 84, 85 et 91 de la loi fédérale sur l'assurance-vieillesse et survivants, du 20 décembre 1946C
-vu les articles 81, 200 et 201 du règlement d'exécution de cette loi édicté par le Conseil fédéral le 31 octobre 1947D
+devant ce tribunal, du 28 mars 1917 B
+vu les articles 84, 85 et 91 de la loi fédérale sur l'assurance-vieillesse et survivants, du 20 décembre 1946 C
+vu les articles 81, 200 et 201 du règlement d'exécution de cette loi édicté par le Conseil fédéral le 31 octobre 1947 D
 vu l'article 3 de l'ordonnance du Conseil fédéral concernant l'organisation et la procédure du Tribunal fédéral des
-assurances dans les causes relatives à l'assurance-vieillesse, du 16 janvier 1953E
-vu les articles 14 et 15, alinéa 3, de la loi vaudoise concernant l'assurance-vieillesse et survivants, du 8 septembre 1948F
-vu les articles 55 à 57 de la loi fédérale sur l'assurance militaire, du 20 septembre 1949G
+assurances dans les causes relatives à l'assurance-vieillesse, du 16 janvier 1953 E
+vu les articles 14 et 15, alinéa 3, de la loi vaudoise concernant l'assurance-vieillesse et survivants, du 8 septembre 1948 F
+vu les articles 55 à 57 de la loi fédérale sur l'assurance militaire, du 20 septembre 1949 G
 vu l'article 8 de l'ordonnance du Conseil fédéral concernant l'organisation et la procédure du Tribunal fédéral des
-assurances en matière d'assurance militaire, du 22 décembre 1949H
+assurances en matière d'assurance militaire, du 22 décembre 1949 H
 vu l'article 22 de la loi fédérale fixant le régime des allocations familiales aux travailleurs agricoles et aux paysans de la
-montagne, du 20 juin 1952I
-vu l'article 24 de la loi fédérale sur les allocations aux militaires pour perte de gain, du 25 septembre 1952J
-vu l'article 69 de la loi fédérale sur l'assurance-invalidité, du 19 juin 1959K
-vu la loi d'organisation judiciaire, du 16 décembre 1947L
+montagne, du 20 juin 1952 I
+vu l'article 24 de la loi fédérale sur les allocations aux militaires pour perte de gain, du 25 septembre 1952 J
+vu l'article 69 de la loi fédérale sur l'assurance-invalidité, du 19 juin 1959 K
+vu la loi d'organisation judiciaire, du 16 décembre 1947 L
 vu le projet de loi présenté par le Conseil d'Etat
 décrète
 
@@ -51,16 +51,18 @@ Tribunal des assurances
 1
 
 Le Tribunal des assurances est l'autorité cantonale prévue par:
-a. l'article 30 bis de la loi fédérale sur l'assurance-maladie du 13 juin 1911 (LAMA)A;
-b. l'article 107 de la loi fédérale sur l'assurance-accidents du 20 mars 1981 (LAA)B;
-c. l'article 55 de la loi fédérale du 20 septembre 1949 sur l'assurance militaire (LAM)C;
-d. l'article 85 de la loi fédérale du 20 décembre 1946 sur l'assurance-vieillesse et survivants (LAVS)D;
-e. l'article 22 de la loi fédérale du 20 juin 1952 fixant le régime des allocations familiales aux travailleurs agricoles et aux
-paysans de la montagne (LFA)E;
-f. l'article 24 de la loi fédérale du 25 septembre 1952 sur les allocations aux militaires pour perte de gain (LAPG)F;
-g. l'article 69 de la loi fédérale du 19 juin 1959 sur l'assurance-invalidité (LAI)G;
-h. l'article 73 de la loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité du 25 juin 1982
-(LPP)H.
+a. l'article 30 bis de la loi fédérale sur l'assurance-maladie du 13 juin 1911 (LAMA) A;
+b. l'article 107 de la loi fédérale sur l'assurance-accidents du 20 mars 1981 (LAA) B;
+c. l'article 55 de la loi fédérale du 20 septembre 1949 sur l'assurance militaire (LAM) C;
+d. l'article 85 de la loi fédérale du 20 décembre 1946 sur l'assurance-vieillesse et survivants (LAVS) D;
+e. l'article 22 de la loi fédérale du 20 juin 1952 fixant le régime des allocations familiales aux travailleurs
+agricoles et aux paysans de la montagne (LFA) E;
+f. l'article 24 de la loi fédérale du 25 septembre 1952 sur les allocations aux militaires pour perte de gain (LAPG)
+F;
+g. l'article 69 de la loi fédérale du 19 juin 1959 sur l'assurance-invalidité (LAI) G;
+h. l'article 73 de la loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité du 25 juin
+1982 (LPP) H.
+
 2
 
 Il statue en outre dans les causes qui lui sont attribuées par d'autres lois.
@@ -73,7 +75,7 @@ des assurances et d'assesseurs.
 2
 
 Les juges des assurances et les assesseurs sont nommés par le Tribunal cantonal. Ils sont magistrats judiciaires au sens de
-la loi d'organisation judiciaireA.
+la loi d'organisation judiciaire A.
 3
 
 Le président assume la direction administrative du tribunal. En cas d'empêchement, il est remplacé par l'un des
@@ -87,13 +89,13 @@ Art. 3 1, 2, 5
 
 Les décisions dans la compétence du juge unique sont prises par le président, par l'un des deux vice-présidents ou par l'un
 des juges des assurances ou, exceptionnellement, par un assesseur désigné par le président.
-2
-
-Les décisions dans la compétence du tribunal sont prises par une cour composée de trois magistrats.
 
 173.41
+2
 
 L. Tribunal des assurances
+
+Les décisions dans la compétence du tribunal sont prises par une cour composée de trois magistrats.
 
 3
 
@@ -131,7 +133,7 @@ ayant contenu l'avis de la décision attaquée.
 
 Est tenu pour déposé à temps l'acte de recours envoyé dans le délai à une autorité judiciaire incompétente ou, lorsque la
 loi le permet, à l'office qui a statué. L'autorité ou l'office atteste la date de réception et joint l'enveloppe au recours, qui est
-transmis immédiatement au Tribunal des assurances. L'article 59, alinéa 4, LAM est réservéA.
+transmis immédiatement au Tribunal des assurances. L'article 59, alinéa 4, LAM est réservé A.
 Art. 8 3, 5
 1
 
@@ -213,7 +215,7 @@ Les parties peuvent indiquer les points qu'elles entendent prouver par expertise
 
 …
 
-Art. 13bis 1, 5
+Art. 13a 1, 5
 1
 
 D'office ou sur requête, le juge instructeur ordonne les mesures d'instruction qui lui paraissent nécessaires.
@@ -226,7 +228,7 @@ expertise.
 
 S'il l'estime utile, il convoque les parties à une audience d'instruction.
 
-Art. 13ter 1
+Art. 13b 1
 1
 
 S'il le juge nécessaire, le président convoque les parties à une audience d'instruction.
@@ -368,7 +370,7 @@ Art. 25
 Un délai peut être restitué lorsque la partie ou son mandataire justifie avoir été empêché, indépendamment de sa volonté,
 d'accomplir l'acte pour lequel il lui était imparti. La restitution doit être demandée dans les dix jours qui suivent celui où
 l'empêchement a cessé. L'omission doit être réparée dans le même délai.
-Art. 26 1, 3, 5
+Art. 26 1, 3, 5, 8
 1
 
 La procédure est gratuite sous réserve des alinéas 2 à 4.
@@ -377,6 +379,12 @@ La procédure est gratuite sous réserve des alinéas 2 à 4.
 
 Si le recours apparaît téméraire d'entrée de cause, une avance de frais de procédure peut être exigée.
 
+2bis
+
+Lorsqu’un recours pouvant donner lieu à des frais de justice au sens de l’article 69, alinéa 1bis LAI est déposé, le juge
+instructeur peut requérir une avance de frais d’un montant de CHF 250 et correspondant aux frais de justice présumés. Il
+impartit au recourant un délai pour fournir l’avance de frais et l’avertit qu’à défaut de paiement dans le délai, il déclarera le
+recours irrecevable
 3
 
 Les frais effectifs de procédure, ainsi qu'un émolument de 500 francs au maximum, peuvent être mis à la charge du
@@ -399,19 +407,17 @@ Art. 26ter 1
 
 Le recourant peut, à ses frais, se faire assister d'un conseil librement choisi parmi les avocats inscrits au tableau.
 
+173.41
+
+Tribunal des assurances
 2
 
-La loi sur l'assistance judiciaire gratuite en matière civileAest applicable; le Bureau de l'assistance judiciaire statue
+La loi sur l'assistance judiciaire gratuite en matière civile Aest applicable; le Bureau de l'assistance judiciaire statue
 toutefois en accord avec le président du tribunal.
 3
 
 Le conseil d'office, choisi parmi les avocats inscrits au tableau, est informé de sa nomination par le président dans le plus
 bref délai.
-
-173.41
-
-Tribunal des assurances
-
 Art. 26quater 1
 1
 
@@ -421,7 +427,7 @@ Art. 27 1
 1
 
 La révision des jugements peut être obtenue si des faits ou moyens de preuve nouveaux sont découverts après coup, ou si
-un crime ou un délit a influencé le jugement, ainsi que dans les cas prévus par le code de procédure civileA.
+un crime ou un délit a influencé le jugement, ainsi que dans les cas prévus par le code de procédure civile A.
 2
 
 Le tribunal est compétent pour statuer sur le principe de la révision.
@@ -551,8 +557,8 @@ Art. 45 1
 Art. 46 1
 1
 
-Dans le cas prévus à l'article 55, alinéa 5, LAMA, la nomination des experts est soumise aux dispositions spéciales de cette
-loi fédérale.
+Dans le cas prévus à l'article 55, alinéa 5, LAM A, la nomination des experts est soumise aux dispositions spéciales de
+cette loi fédérale.
 
 SECTION IV
 
@@ -594,7 +600,7 @@ Art. 52
 1
 
 Le président statue comme juge unique et sans appel sur les recours interjetés contre des prononcés d'amende rendus en
-vertu des articles 91 LAVSA, 25 LAPGB, 23 LFACet 70 LAID.
+vertu des articles 91 LAVS A, 25 LAPG B, 23 LFA Cet 70 LAI D.
 2
 
 Il prononce au vu du dossier, après avoir provoqué, le cas échéant, les explications complémentaires des parties.
@@ -607,7 +613,7 @@ Dommage causé par un employeur
 
 1, 5
 
-L'action d'une caisse tendant à la réparation du dommage causé par un employeur (art. 52 LAVSAet 81 RAVSB) est de la
+L'action d'une caisse tendant à la réparation du dommage causé par un employeur (art. 52 LAVS Aet 81 RAVS B) est de la
 compétence du tribunal dès que la valeur litigieuse dépasse 8000 francs.
 
 173.41
@@ -641,12 +647,12 @@ Sous-section I
 
 PRÉVOYANCE PROFESSIONNELLE, VIEILLESSE, SURVIVANTS ET INVALIDITÉ
 Contestations entre institutions de prévoyance, employeurs et ayants-droit; prétentions en
-matière de responsabilité6
+matière de responsabilité 6
 
 Art. 55a 4, 5
 1
 
-L'action fondée sur l'article 73 LPPAest de la compétence du juge instructeur lorsque la valeur litigieuse est inférieure à
+L'action fondée sur l'article 73 LPP Aest de la compétence du juge instructeur lorsque la valeur litigieuse est inférieure à
 8000 francs. Elle est de la compétence du tribunal lorsque la valeur litigieuse est de 8000 francs au moins ou si elle ne peut
 pas être déterminée ou encore si la contestation ne porte pas sur un droit de nature pécuniaire.
 2
@@ -673,14 +679,14 @@ L'article 55 est applicable à l'instruction de la cause.
 
 Sous-section II
 
-Partage des prestations de sortie après divorce6
+Partage des prestations de sortie après divorce 6
 
 Art. 55d 6, 7
 1
 
-Lorsque le juge instructeur est saisi en application de l'article 142, alinéa 2, du Code civilAou de l'article 33 de la loi
-fédérale sur le partenariatB, il fixe d'office aux institutions de prévoyance professionnelle concernées un délai pour produire
-un titre indiquant les avoirs déterminants à la date du divorce ou de la dissolution du partenariat enregistré.
+Lorsque le juge instructeur est saisi en application de l'article 142, alinéa 2, du Code civil Aou de l'article 33 de la loi
+fédérale sur le partenariat B, il fixe d'office aux institutions de prévoyance professionnelle concernées un délai pour
+produire un titre indiquant les avoirs déterminants à la date du divorce ou de la dissolution du partenariat enregistré.
 2
 
 Il transmet d'office ces titres aux ex-époux ou ex-partenaires, en leur fixant un délai pour produire leurs déterminations et
@@ -706,12 +712,12 @@ Tribunal arbitral des assurances
 
 SECTION I
 
-ASSURANCE-MALADIE ET ACCIDENTS (ART. 24, 25 LAMAAET 55 ET 57 LAAB)
+ASSURANCE-MALADIE ET ACCIDENTS (ART. 24, 25 LAMA AET 55 ET 57 LAA B)
 
 Art. 56 1, 3
 1
 
-Le Tribunal arbitral des assurances connaît des litiges prévus par les articles 25, al. 1, LAMAA, et 57, al. 1, LAAB.
+Le Tribunal arbitral des assurances connaît des litiges prévus par les articles 25, al. 1, LAMA A, et 57, al. 1, LAA B.
 
 2
 
@@ -728,18 +734,22 @@ L. Tribunal des assurances
 Art. 57 1, 3
 1
 
-Le Tribunal arbitral des assurances statue aussi sur les mesures d'exclusion prévues par les articles 24 LAMAAet 55
-LAAB.
+Le Tribunal arbitral des assurances statue aussi sur les mesures d'exclusion prévues par les articles 24 LAMA Aet 55 LAA
+.
+
+B
+
 Art. 58 1, 3, 4
 1
 
 Le Tribunal arbitral des assurances est composé:
 – du président ou d'un des vice-présidents du Tribunal des assurances,
 – d'arbitres désignés par le président, pour chaque affaire, en dehors du Tribunal cantonal.
+
 2
 
-Les arbitres sont, en nombre égal, des représentants de caisses ou des assureurs au sens de la LAAA, d'une part, et, selon le
-cas, des médecins, des pharmaciens, des dentistes, des chiropraticiens, des sages-femmes, du personnel paramédical, des
+Les arbitres sont, en nombre égal, des représentants de caisses ou des assureurs au sens de la LAA A, d'une part, et, selon
+le cas, des médecins, des pharmaciens, des dentistes, des chiropraticiens, des sages-femmes, du personnel paramédical, des
 laboratoires, des établissements hospitaliers ou des établissements de cure, d'autre part.
 3
 
@@ -782,7 +792,7 @@ Celle-ci peut en outre être condamnée aux dépens, arrêtés globalement dans 
 
 SECTION II
 
-ASSURANCE-INVALIDITÉ (ART. 26 LAIA)
+ASSURANCE-INVALIDITÉ (ART. 26 LAI A)
 
 Art. 65
 1
@@ -792,15 +802,20 @@ médicaments ou moyens auxiliaires.
 
 Chapitre V
 Art. 66
+1
 
 Dispositions finales
 
 3
 
-1
+Lorsqu'en vertu de l'article 47 LAA A, il y a lieu à une enquête par les autorités cantonales, celle-ci est faite par les soins
+du Département de la justice, de la police et des affaires militaires B. Dans les cas graves, ce département saisit le juge du
+for.
 
-Lorsqu'en vertu de l'article 47 LAAA, il y a lieu à une enquête par les autorités cantonales, celle-ci est faite par les soins du
-Département de la justice, de la police et des affaires militairesB. Dans les cas graves, ce département saisit le juge du for.
+Tribunal des assurances
+
+173.41
+
 2
 
 …
@@ -809,14 +824,10 @@ Art. 67
 1
 
 Sont abrogées:
-1. la loi du 17 mai 1915 concernant l'application, dans le canton de Vaud, de la loi fédérale du 13 juin 1911 sur l'assurance
-en cas de maladie et d'accidents et ses modifications des 18 novembre 1935 et 1er septembre 1947;
-2. la loi du 15 mai 1950 concernant l'application, dans le canton de Vaud, de la loi fédérale du 20 septembre 1949 sur
-l'assurance militaire.
-
-Tribunal des assurances
-
-173.41
+1. la loi du 17 mai 1915 concernant l'application, dans le canton de Vaud, de la loi fédérale du 13 juin 1911 sur
+l'assurance en cas de maladie et d'accidents et ses modifications des 18 novembre 1935 et 1er septembre 1947;
+2. la loi du 15 mai 1950 concernant l'application, dans le canton de Vaud, de la loi fédérale du 20 septembre 1949
+sur l'assurance militaire.
 
 Art. 68
 1
@@ -838,71 +849,56 @@ La loi d'organisation judiciaire, du 16 décembre 1947, est modifiée et complé
 délibèrent à huis clos.
 – Art. 52 bis. - L'organisation et les attributions du Tribunal des assurances sont fixées par une loi spéciale.
 – Art. 58, premier alinéa. - Abrogé.
+
 Art. 71
 1
 
 Le Conseil d'Etat est chargé de la publication et de l'exécution de la présente loi.
 
-Approbation du Conseil fédéral: 11.01.1960.
-Entrée en vigueur: 01.01.1960.
+Approbation du Conseil fédéral : 11.01.1960.
+Entrée en vigueur : 01.01.1960.
 
-Historique des modifications (LTAs)
+Tableau des modifications ( LTAs )
 
 173.41
 
 en vigueur
-Etat au 01.01.2007
-
-lien vers arborescence systématique
-actes liés
+Etat au 01.01.2008
 
 Loi sur le Tribunal des assurances (LTAs)
-lien vers acte en vigueur
-
 du 02.12.1959
 
 (RA/FAO 1959 387)
 
-(RA/FAO 1959 387)
-
-Entrée en vigueur le 01.01.1960
+ev le 01.01.1960
 
 EMPL :
-
-1er débat :
-
-2ème débat :
-
-3ème débat :
-
 01.12.1959 am 824
 
+1er débat :
 01.12.1959 am 857
 
+2ème débat :
 02.12.1959 pm 987
 
+3ème débat :
 02.12.1959 pm 990
 
 173.41-01
 
-modif. en bloc le 22.02.1965
+modif. en
 
 (RA/FAO 1965 18)
 
 ev le 01.05.1965
 
-(RA/FAO 1965 18)
-
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 15.02.1965 pm 646
 
+1er débat :
 15.02.1965 pm 663
 
+2ème débat :
 22.02.1965 pm 869
 
 Art.
@@ -941,6 +937,79 @@ Préambule
 40
 41
 42
+43
+44
+45
+46
+47
+49
+50
+51
+53
+56
+57
+58
+59
+60
+
+En vigueur le
+
+Etat
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Abrogation
+Introduction
+Introduction
+Modification
+Modification
+Modification
+Modification
+Abrogation
+Modification
+Abrogation
+Modification
+Modification
+Introduction
+Introduction
+Introduction
+Modification
+Modification
+Abrogation
+Abrogation
+Abrogation
+Modification
+Modification
+Abrogation
+Modification
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Modification
+Modification
+Abrogation
+Modification
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+
+(RA/FAO 1959 387)
+
+(RA/FAO 1965 18)
+
+bloc le 22.02.1965
 
 Alinéa(s)
 1
@@ -966,131 +1035,62 @@ Alinéa(s)
 
 1
 
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Introduction
-Introduction
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Abrogation
-Modification
-Modification
-Introduction
-Introduction
-Introduction
-Modification
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-Modification
-Abrogation
-Abrogation
-Abrogation
-Modification
-Modification
-Abrogation
-Modification
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
+2
 
 2
 
-43
-44
-45
-46
-47
-49
-50
-51
-53
-56
-57
-58
-59
-60
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
 
 173.41-02
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-Modification
-Modification
-Abrogation
-Modification
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-
-2
-
-modif. en bloc le 12.12.1979
+modif. en
 
 (RA/FAO 1979 596)
 
@@ -1098,16 +1098,15 @@ ev le 01.01.1981
 
 (RA/FAO 1979 596)
 
+bloc le 12.12.1979
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 05.12.1979 am 788
 
-05.12.79 pm 876, 906, 907, 10.12.79 pm 952,966,970
+1er débat :
+05.12.79 pm 876, 906, 907,
+10.12.79 pm 952,966,970
 
+2ème débat :
 12.12.1979 am 995
 
 Art.
@@ -1115,14 +1114,18 @@ Art.
 3
 4
 
-173.41-03
+En vigueur le
+
+Etat
+Modification
+Modification
+Modification
 
 Alinéa(s)
-Modification
-Modification
-Modification
 
-modif. en bloc le 09.05.1983
+173.41-03
+
+modif. en
 
 (RA/FAO 1983 144)
 
@@ -1134,16 +1137,14 @@ ev le 01.01.1984
 
 (RA/FAO 1983 144)
 
+bloc le 09.05.1983
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 04.05.1983 am 271
 
+1er débat :
 04.05.1983 am 289
 
+2ème débat :
 09.05.1983 pm 427
 
 Art.
@@ -1165,7 +1166,26 @@ Art.
 66
 66
 
-173.41-04
+En vigueur le
+
+Etat
+Modification
+Modification
+Modification
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Modification
+Abrogation
+Abrogation
+Abrogation
+Modification
+Abrogation
+Modification
+Modification
+Modification
+Abrogation
 
 Alinéa(s)
 1 a,abis
@@ -1174,25 +1194,6 @@ Alinéa(s)
 2
 2
 2
-
-Modification
-Modification
-Modification
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Modification
-Abrogation
-Abrogation
-Abrogation
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Abrogation
-
 1
 2
 
@@ -1202,9 +1203,38 @@ Abrogation
 1
 2
 
-modif. en bloc le 19.11.1984
-
 (RA/FAO 1984 393)
+
+173.41-04
+
+modif. en
+
+EMPL :
+13.11.1984 pm 147
+
+1er débat :
+13.11.1984 pm 159
+
+2ème débat :
+19.11.1984 pm 182
+
+Art.
+1
+2
+55a
+55b
+55c
+58
+
+En vigueur le
+
+Etat
+Introduction
+Modification
+Introduction
+Introduction
+Introduction
+Modification
 
 historique article
 historique article
@@ -1228,72 +1258,39 @@ ev le 01.01.1985
 
 (RA/FAO 1984 393)
 
-EMPL :
-
-1er débat :
-
-2ème débat :
-
-13.11.1984 pm 147
-
-13.11.1984 pm 159
-
-19.11.1984 pm 182
-
-Art.
-1
-
-Introduction
+bloc le 19.11.1984
 
 Alinéa(s)
 1g
-
-historique article
-
-2
-55a
-55b
-55c
-58
-
 1,4
 
-Modification
-
-historique article
-
 2
-
-Introduction
-Introduction
-Introduction
-Modification
-
-historique article
-historique article
-historique article
-historique article
 
 173.41-05
 
+modif. en
+
 (RA/FAO 1995 296)
 
-modif. en bloc le 11.09.1995
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
 
 ev le 16.11.1995
 
 (RA/FAO 1995 296)
 
+bloc le 11.09.1995
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 06.09.1995 pm 1956
 
+1er débat :
 06.09.1995 pm 1976, 1985
 
+2ème débat :
 11.09.1995 pm 2230
 
 Art.
@@ -1304,11 +1301,53 @@ Art.
 9
 9a
 10
+
+En vigueur le
+
+Etat
+Modification
+Abrogation
+Introduction
+Modification
+Modification
+Introduction
+Modification
+
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+
+Modification
+Modification
+Modification
+Modification
+Modification
+
+historique article
+historique article
+historique article
+historique article
+historique article
+
 11
 12
 13bis
 14
 15
+
+Alinéa(s)
+2
+3
+1bis
+2
+
+1
+1
+
 18
 19
 22
@@ -1323,15 +1362,21 @@ Art.
 55
 55a
 
-Alinéa(s)
-2
 3
-1bis
-2
 
-1
-1
-3
+Introduction
+Modification
+Modification
+Modification
+Introduction
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
 
 1
 2
@@ -1340,76 +1385,37 @@ Alinéa(s)
 
 173.41-06
 
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-Modification
-Abrogation
-Introduction
-Modification
-Modification
-Introduction
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Introduction
-Modification
-Modification
-Modification
-Introduction
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-
-modif. en bloc le 08.11.1999
+modif. en
 
 (RA/FAO 1999 645)
+
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
 
 ev le 01.01.2000
 
 (RA/FAO 1999 645)
 
+bloc le 08.11.1999
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 02.11.1999 am 4487
 
-02.11.1999 am 4636, pm 4680
+1er débat :
+02.11.1999 am 4636, pm
+4680
 
+2ème débat :
 08.11.1999 pm 4828, 4829
 
 Art.
@@ -1418,14 +1424,30 @@ C3, S5, Ss2
 55d
 55e
 
+En vigueur le
+
+Etat
+Introduction
+Introduction
+Introduction
+Introduction
+
 Alinéa(s)
 
 173.41-07
 
-modif. en bloc le 19.12.2006
+modif. en
 
-lien vers version 7
+(RA/FAO 29.12.2006)
 
+historique article
+historique article
+
+ev le 01.01.2007
+
+(RA/FAO 20.02.2007)
+
+bloc le 19.12.2006
 Art.
 55d
 55e
@@ -1434,74 +1456,68 @@ Alinéa(s)
 1,2
 1
 
-Introduction
-Introduction
-Introduction
-Introduction
-
-Modification
-Modification
-
-(RA/FAO 29.12.2006)
-
-lien vers article
-lien vers article
-
-historique article
-historique article
-
-ev le 01.01.2007
-
-(RA/FAO 20.02.2007)
-lien vers texte FAO
-
-historique article
-historique article
-
 173.41-08
-lien vers version 8
 
-modif. en bloc le 12.12.2007
+En vigueur le
 
-(RA/FAO )
+modif. en
 
-(RA/FAO )
+Etat
+Modification
+Modification
 
-Tant que la date d'entrée en vigueur n'est pas connue, la version future est la version actuelle.
+(RA/FAO 25.12.2007)
 
+historique article
+historique article
+
+ev le 01.01.2008
+
+(RA/FAO 22.02.2008)
+
+bloc le 12.12.2007
+Actes liés
 Art.
 26
 
 Alinéa(s)
 2bis
 
-Introduction
+En vigueur le
 
-lien vers article
+Etat
+Introduction
 
 historique article
 
+Tableau des commentaires (LTAs)
+
 173.41
 
-Tableau des commentaires (LTAs)
+en vigueur
 
 lien vers acte en vigueur
 
 Loi sur le Tribunal des assurances (LTAs)
 du 02.12.1959
 Préambule
-Comm. A :
-Comm. B :
-Comm. C :
-Comm. D :
-Comm. E :
-Comm. F :
-Comm. G :
-Comm. H :
-Comm. I :
-Comm. J :
-Comm. K :
-Comm. L :
+Comm. A : Actuellement loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+Comm. B : Actuellement loi fédérale du 17.06.2005 sur le Tribunal fédéral (RS 173.110) et loi fédérale du
+06.10.2000 sur la partie générale du droit des assurances sociales (RS 830.1)
+Comm. C : Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
+Comm. D : Règlement du 31.10.1947 sur l’assurance vieillesse et survivants (RS 831.101)
+Comm. E : Actuellement loi fédérale du 17.06.2005 sur le Tribunal fédéral (RS 173.110) et loi fédérale du
+06.10.2000 sur la partie générale du droit des assurances sociales (RS 830.1)
+Comm. F : Cette loi a été abrogée par la loi du 26.05.1965 sur l'organisation de la Caisse cantonale de
+compensation (RS 831.11)
+Comm. G : Actuellement loi fédérale du 19.06.1992 sur l’assurance militaire (RS 833.1)
+Comm. H : Actuellement loi fédérale du 17.06.2005 sur le Tribunal fédéral (RS 173.110) et loi fédérale du
+06.10.2000 sur la partie générale du droit des assurances sociales (RS 830.1)
+Comm. I : Loi fédérale du 20.06.1952 sur les allocations familiales dans l'agriculture (RS 836.1)
+Comm. J : Loi fédérale du 25.09.1952 sur le régime des allocations pour perte de gain en faveur des
+personnes servant dans l'armée, dans le service civil ou dans la protection civile (RS 834.1)
+Comm. K : Loi fédérale du 19.06.1959 sur l'assurance-invalidité (RS 831.20)
+Comm. L : Actuellement loi du 12.12.1979 d'organisation judiciaire ( RSV 173.01)
 
 C4, S1
 Comm. A :
@@ -1514,99 +1530,99 @@ Art. 1
 
 lien vers article
 
-Comm. A :
-Comm. B :
-Comm. C :
-Comm. D :
-Comm. E :
-Comm. F :
-Comm. G :
-Comm. H :
+Comm. A : Actuellement loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+Comm. B : Loi fédérale du 20.03.1981 sur l'assurance-accidents (RS 832.20)
+Comm. C : Actuellement loi fédérale du 19.06.1992 sur l'assurance militaire (RS 833.1)
+Comm. D : Loi fédérale du 20.12.1946 sur l'assurance-vieillesse et survivants (RS 831.10)
+Comm. E : Loi fédérale du 20.06.1952 sur les allocations familiales dans l'agriculture (RS 836.1)
+Comm. F : Loi fédérale du 25.09.1952 sur le régime des allocations pour perte de gain en faveur des
+personnes servant dans l'armée, dans le service civil ou dans la protection civile (RS 834.1)
+Comm. G : Loi fédérale du 19.06.1959 sur l'assurance-invalidité (RS 831.20)
+Comm. H : Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité
+(RS 831.40)
 
 Art. 2
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 12.12.1979 d'organisation judiciaire ( RSV 173.01)
 
 Art. 7
 
 lien vers article
 
-Comm. A :
+Comm. A : Actuellement loi fédérale du 19.06.1992 sur l’assurance militaire (RS 833.1)
 
-Art. 26ter
-
-lien vers article
-
-Comm. A :
+Art. 26ter lien vers article
+Comm. A : Actuellement loi du 24.11.1981 sur l'assistance judiciaire en matière civile ( RSV 173.81)
 
 Art. 27
 
 lien vers article
 
-en vigueur
-
-Comm. A :
+Comm. A : Code de procédure civile du 14.12.1966 ( RSV 270.11)
 
 Art. 46
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 19.06.1992 sur l'assurance militaire (RS 833.1)
 
 Art. 52
 
 lien vers article
 
-Comm. A :
-Comm. B :
-Comm. C :
-Comm. D :
+Comm. A : Loi fédérale du 20.12.1946 sur l'assurance-vieillesse et survivants (RS 831.10)
+Comm. B : Loi fédérale du 25.09.1952 sur le régime des allocations pour perte de gain en faveur des
+personnes servant dans l'armée, dans le service civil ou dans la protection civile (RS 834.1)
+Comm. C : Loi fédérale du 20.06.1952 sur les allocations familiales dans l'agriculture (RS 836.1)
+Comm. D : Loi fédérale du 19.06.1959 sur l'assurance-invalidité (RS 831.20)
 
 Art. 53
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Loi fédérale du 20.12.1946 sur l'assurance-vieillesse et survivants (RS 831.10)
+Comm. B : Règlement du 31.10.1947 sur l'assurance vieillesse et survivants (RS 831.101)
 
 Art. 55a
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité
+(RS 831.40)
 
 Art. 55d
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Code civil suisse du 10.12.1907 (RS 210)
+Comm. B : Loi fédérale du 18.06.2004 sur le partenariat enregistré entre personnes du même sexe (RS
+211.231)
 
 Art. 56
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Actuellement loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+Comm. B : Loi fédérale du 20.03.1981 sur l'assurance-accidents (RS 832.20)
 
 Art. 57
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Actuellement loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+Comm. B : Loi fédérale du 20.03.1981 sur l'assurance-accidents (RS 832.20)
 
 Art. 58
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 20.03.1981 sur l'assurance-accidents (RS 832.20)
 
 Art. 66
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Loi fédérale du 20.03.1981 sur l'assurance-accidents (RS 832.20)
+Comm. B : Actuellement Département de la sécurité et de l'environnement
