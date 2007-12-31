@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "551.38"
 title: "Verordnung über die Arbeitsmarktzulage für die Polizeibeamtinnen und -beamten"
 lang: "de"
-version: "2003-02-01"
-source: "https://www.lexfind.ch/tolv/25254/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/25257/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5607"
 format: "pdf"
 ---
@@ -13,8 +13,8 @@ format: "pdf"
 Verordnung
 vom 4. Februar 2003
 
-über die Arbeitsmarktzulage für die Polizeibeamtinnen
-und -beamten
+über die Arbeitsmarktzulage für die Polizeibeamtinnen und
+-beamten
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 17 des Gesetzes vom 17. Oktober 2001 über das
@@ -30,8 +30,8 @@ Kündigungen führt.
 Wenn man ausserdem die gegenwärtigen Gehälter insbesondere mit
 denjenigen in den Nachbarkantonen und beim Bund vergleicht, zeigt sich,
 dass sie nicht mehr wettbewerbsfähig sind.
-Die Neubewertung der Funktionen bei der Kantonspolizei sowie deren
-neue Organisation haben überdies eine tiefere monatliche pauschale
+Die Neubewertung der Funktionen bei der Kantonspolizei sowie deren neue
+Organisation haben überdies eine tiefere monatliche pauschale
 Dienstentschädigung zur Folge. Ohne Gehaltsergänzung würde dies für
 gewisse Beamtinnen und Beamten der Kantonspolizei zu einem tieferen
 Gesamtgehalt führen.
@@ -40,22 +40,26 @@ eine zeitlich befristete Arbeitsmarktzulage zu gewähren.
 Auf Antrag der Finanzdirektion und der Sicherheits- und Justizdirektion,
 
 beschliesst:
-
-1
-
-551.38
 Art. 1
 1
 Den Polizeibeamtinnen und -beamten wird eine monatliche
 Arbeitsmarktzulage im Betrag von 200 Franken (2600 Franken pro Jahr,
 einschliesslich der Zulage für das 13. Monatsgehalt) ausgerichtet.
-2 Diese Zulage wird ab dem 1. Januar 2003 während höchstens fünf Jahren
-ausgerichtet.
+1
+
+551.38
+2
+
+Diese Zulage wird ab dem 1. Januar 2008 während zwei Jahren
+ausgerichtet. Diese Dauer kann jedoch verlängert werden, solange die
+Massnahmen zur Verbesserung der Attraktivität des Polizeiberufs noch
+nicht die gewünschte Wirkung erzielt haben.
 3 Die Arbeitsmarktzulage kann vor Ablauf der fünf Jahre erhöht, gekürzt
-oder gestrichen werden, wenn sich die Voraussetzungen für die
-Gewährung massgeblich geändert haben oder nicht mehr erfüllt sind.
+oder gestrichen werden, wenn sich die Voraussetzungen für die Gewährung
+massgeblich geändert haben oder nicht mehr erfüllt sind.
 Art. 2
 1 Die Arbeitsmarktzulage wird der Teuerung angepasst. Ausserdem werden
+
 auf der Zulage die gesetzlichen Sozialversicherungsbeiträge erhoben,
 namentlich für die Pensionskasse des Staatspersonals und den
 Zusatzrenten-Fonds.
