@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 05"
 title: "Loi d'application de la législation fédérale sur la circulation routière"
 lang: "fr"
-version: "2007-01-27"
-source: "https://www.lexfind.ch/tolv/173901/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/173903/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31285"
 format: "pdf"
 ---
@@ -40,14 +40,18 @@ Section 2 Réglementation locale du trafic
 Art. 3 (2) Principe
 Le placement de signaux de prescription ou de priorité ou d'autres signaux ayant un caractère de prescription pour une durée supérieure à 8 jours fait l'objet d'une réglementation locale
 du trafic dans les cas prévus par le droit fédéral.
-Art. 4 (2) Enquête publique
+Art. 4 (15) Enquête publique
 Publication
 
-1 Toute réglementation locale du trafic non limitée dans le temps est précédée d'une enquête publique; une nouvelle enquête publique n'est toutefois pas nécessaire lorsque le
-département modifie, sur le même objet, une réglementation locale du trafic édictée depuis moins d'un an par une mesure d'un contenu et d'une portée similaires.
+1 Toute réglementation locale du trafic non limitée dans le temps est précédée d'une enquête publique. L'enquête publique est publiée dans la Feuille d'avis officielle :
+a) pour les voies publiques communales, par les communes ou le département sur demande de celles-ci ou de son propre chef;
+b) pour les voies publiques cantonales, par le département.
+Une nouvelle enquête publique n'est toutefois pas nécessaire lorsque la commune ou le département modifie, sur le même objet, une réglementation locale du trafic édictée depuis
+moins d'un an par une mesure d'un contenu et d'une portée similaires.
 Observations
 
-2 Pendant un délai de 30 jours à compter de la publication, chacun peut consulter le dossier et transmettre au département ses observations par une déclaration écrite.
+2 Pendant un délai de 30 jours à compter de la publication, chacun peut consulter le dossier et transmettre à l'autorité compétente selon l'alinéa 1 ci-dessus ses observations par une
+déclaration écrite.
 Art. 5 Préavis
 1 Les projets de réglementation locale du trafic sont soumis, à titre consultatif, au préavis des communes, des divers départements cantonaux et des organismes intéressés.
 2 En particulier, les interdictions ou restrictions importantes de circuler et de parquer dans des zones d'intense activité commerciale font l'objet d'un préavis du département de
@@ -90,10 +94,10 @@ Lorsqu'il apparaît vraisemblable qu'un conducteur est sous l'effet de l'alcool 
 par :
 a) le procureur général, les procureurs et les substituts; (1)
 b) les juges d'instruction;
+
 c) le conseiller d'Etat chargé du département des institutions; (13)
 d) le chef de la police;
 e) les officiers et commissaires de police.
-
 Art. 11 Enlèvement, saisie et mise en fourrière
 1 Tout véhicule parqué en lieu interdit ou gênant la circulation peut être enlevé.
 2 Les véhicules enlevés, saisis ou mis en fourrière sont restitués à leur détenteur après paiement des émoluments et frais de transport, de fourrière et de garage.
@@ -187,6 +191,7 @@ Entrée en vigueur
 29.08.2003
 28.02.2006
 17.11.2006
+30.11.2007
 
 16.05.1988
 25.01.1992
@@ -203,6 +208,7 @@ Entrée en vigueur
 25.10.2003
 28.02.2006
 27.01.2007
+01.01.2008
 
 Modifications et commentaire :
 a. ad 10 : (autre date d’entrée en vigueur)
@@ -220,5 +226,4 @@ a. ad 10 : (autre date d’entrée en vigueur)
 12. n.t. : section 2 du chapitre V, 15-16
 13. n.t. : rectification selon 7C/1, B 2 05 (2, 5, 9, 10, 12, 13)
 14. n.t. : 20/1
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+15. n.t. : 4
