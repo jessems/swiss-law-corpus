@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "822.201"
 title: "Règlement concernant les allocations familiales en faveur des travailleurs indépendants de l'agriculture"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/60907/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/60908/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11526"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ concernant les allocations familiales en faveur
 des travailleurs indépendants de l'agriculture
 
 Etat au
-24 mai 2006
+er
+1 janvier 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 32 à 35 de la loi sur la promotion de l'agriculture, du 25 juin
@@ -95,8 +96,8 @@ familiales.
 
 L'allocation pour enfant s'élève toutefois:
 
-– à 175 francs pour le premier enfant en région de plaine;
-– à 195 francs pour les deux premiers enfants en région de montagne.
+– à 190 francs pour le premier enfant en région de plaine;
+– à 210 francs pour les trois premiers enfants en région de montagne.
 Demande
 
 Art. 5 Les demandes d'allocations familiales doivent être présentées sur
@@ -146,8 +147,8 @@ Tribunal administratif.
 
 2
 
-Teneur selon A du 6 mars 2002 (FO 2002 N° 19), A du 10 décembre 2003 (FO 2003 N° 96)
-et A du 12 décembre 2005 (FO 2005 N° 97)
+Teneur selon A du 10 décembre 2003 (FO 2003 N° 96), A du 12 décembre 2005 (FO 2005
+N° 97) et A du 9 janvier 2008 avec effet rétroactif au 1er janvier 2008
 Teneur selon A du 25 août 1999 (FO 1999 N° 67) et A du 24 mai 2006 (FO 2006 N° 39)
 
 822.201
