@@ -4,18 +4,17 @@ sr: "974.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/25_25_25"
 title: "Verordnung vom 12. Dezember 1977 über die internationale Entwicklungszusammenarbeit und humanitäre Hilfe"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/25_25_25/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-25_25_25-20070101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/25_25_25/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-25_25_25-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Verordnung
-über die internationale
-Entwicklungszusammenarbeit und humanitäre Hilfe
+über die internationale Entwicklungszusammenarbeit und humanitäre Hilfe
 
 974.01
 
-vom 12. Dezember 1977 (Stand am 5. Dezember 2006)
+vom 12. Dezember 1977 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 15 des Bundesgesetzes vom 19. März 19761 über die
@@ -54,7 +53,8 @@ die Verwaltung der Rahmenkredite;
 
 c.
 
-die Vorbereitung und Verhandlung einzelner Massnahmen, die autonom oder mit Partnern und Vermittlern durchgeführt werden;
+die Vorbereitung und Verhandlung einzelner Massnahmen, die autonom
+oder mit Partnern und Vermittlern durchgeführt werden;
 
 d.
 
@@ -175,10 +175,12 @@ Bilaterale Finanzhilfe
 die bilaterale Finanzhilfe die Form von Mischkrediten oder ähnlichen
 Massnahmen an, so ist das SECO unter Mitwirkung der DEZA zuständig.
 
-3 Die DEZA und das SECO bestimmen gemeinsam für alle Massnahmen der bi-
+3 Die
 
-lateralen Finanzhilfe die begünstigten Länder, die auf sie entfallenden Beträge und
+DEZA und das SECO bestimmen gemeinsam für alle Massnahmen der
+bilateralen Finanzhilfe die begünstigten Länder, die auf sie entfallenden Beträge und
 die Bedingungen, unter denen die Massnahme durchgeführt wird.
+
 4 Die DEZA und das SECO führen die Verhandlungen über Massnahmen der bilate-
 
 ralen Finanzhilfe gemäss Absatz 1 gemeinsam, wenn diese mit Verhandlungen über
@@ -514,17 +516,10 @@ Kommissionen verlangt, einberufen.
 Sitzungen.
 Art. 2625
 
-Konsultativkomitee für Katastrophenhilfe
-
-1 Das Konsultativkomitee für Katastrophenhilfe (Konsultativkomitee) setzt sich aus
-
-Vertretern des Eidgenössischen Departements für auswärtige Angelegenheiten, des
-Eidgenössischen Departementes für Verteidigung, Bevölkerungsschutz und Sport26,
-des Eidgenössischen Justiz- und Polizeidepartementes, des Eidgenössischen Finanz22
+22
 23
 24
 25
-26
 
 8
 
@@ -534,39 +529,21 @@ Fassung gemäss Ziff. I der V vom vom 28. Jan. 1998, in Kraft seit 1. März 1998
 (AS 1998 873).
 Fassung gemäss Ziff. I der V vom vom 28. Jan. 1998, in Kraft seit 1. März 1998
 (AS 1998 873).
-Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juli 1988
-(AS 1988 959).
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
+Aufgehoben durch Ziff. II 14 der V vom 12. Sept. 2007 über die Aufhebung und Anpassung von Verordnungen im Rahmen der Neuordnung der ausserparlamentarischen Kommissionen, mit Wirkung seit 1. Jan. 2008 (AS 2007 4525).
 
 Internationale Entwicklungszusammenarbeit und humanitäre Hilfe – V
 
 974.01
-
-departementes sowie des Schweizerischen Roten Kreuzes zusammen. Es kann Vertreter weiterer Bundesstellen oder privater Hilfsorganisationen beiziehen.
-2 Dem Konsultativkomitee obliegen insbesondere:
-
-a.
-
-die Koordination der Bundesstellen und der Institutionen ausserhalb der
-Bundesverwaltung, die an der Katastrophenhilfe im Ausland direkt interessiert bzw. beteiligt sind;
-
-b.
-
-die Beratung der DEZA bezüglich grundsätzlicher Fragen und der praktischen Durchführung der Katastrophenhilfe.
-
-3 Der Delegierte für Katastrophenhilfe im Ausland präsidiert das Konsultativkomitee
-und führt das Sekretariat. Jede Stelle oder Institution, die im Konsultativkomitee
-vertreten ist, kann die Einberufung einer Sitzung verlangen.
 
 7. Abschnitt: Besondere Aufgaben
 Art. 27
 
 Information und Pflege der Beziehungen im Inland
 
-1 Die zuständigen Bundesämter informieren die Öffentlichkeit über die internationa-
+1 Die zuständigen Bundesämter informieren die Öffentlichkeit über die internatio-
 
-le Entwicklungszusammenarbeit und die humanitäre Hilfe im Allgemeinen sowie
-über den schweizerischen Beitrag.27
+nale Entwicklungszusammenarbeit und die humanitäre Hilfe im Allgemeinen sowie
+über den schweizerischen Beitrag.26
 2 Sie
 
 pflegen die Beziehungen zu den Kantonen, Gemeinden und Hochschulen
@@ -590,19 +567,7 @@ für die Entwicklungspolitik fördern.
 3 Zur Vorbereitung und Durchführung der Konferenz können ausserhalb der Bun-
 
 desverwaltung stehende Personen und Institutionen beigezogen werden.
-
-27
-
-Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juli 1988
-(AS 1988 959).
-
-9
-
-974.01
-
 Art. 29
-
-Wirtschaftliche und technische Zusammenarbeit
 
 Forschung und Unterricht
 
@@ -613,15 +578,30 @@ sche Ausbildung und allgemein den Unterricht im Bereich der Entwicklungszusammen
 
 erteilen.
 
-8. Abschnitt:28 ...
+8. Abschnitt:27 ...
 Art. 30
+
+26
+27
+
+Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juli 1988
+(AS 1988 959).
+Aufgehoben durch Ziff. II 111 der V vom 8. Nov. 2006 über die Anpassung von
+Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit
+1. Jan. 2007 (AS 2006 4705).
+
+9
+
+974.01
+
+Wirtschaftliche und technische Zusammenarbeit
 
 9. Abschnitt: Schlussbestimmungen
 Art. 31
 
 Aufhebung bisherigen Rechts
 
-Es wird insbesondere die Verordnung vom 13. September 197229 über die technische Zusammenarbeit mit Entwicklungsländern aufgehoben.
+Es wird insbesondere die Verordnung vom 13. September 197228 über die technische Zusammenarbeit mit Entwicklungsländern aufgehoben.
 Art. 32
 
 Inkrafttreten
@@ -630,18 +610,13 @@ Diese Verordnung tritt am 1. Januar 1978 in Kraft.
 
 28
 
-29
-
 10
 
-Aufgehoben durch Ziff. II 111 der V vom 8. Nov. 2006 über die Anpassung von
-Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit
-1. Jan. 2007 (AS 2006 4705).
 [AS 1972 2427]
 
 11
 
-30
+29
 
 DEZA
 
@@ -710,10 +685,11 @@ Bundesrat
 Finanzkompetenz Finanzkompetenz für
 Finanzkompetenz für
 Finanzkompetenz für
-für Massnahmen der Massnahmen der bilate- Massnahmen der bilate- Massnahmen der multitechnischen Zuralen Finanzhilfe, für
+für Massnahmen der Massnahmen der bilate- Massnahmen der bilate- Massnahmen der multitechnischen
+ralen Finanzhilfe, für
 ralen Finanzhilfe, für
 lateralen Finanzhilfe,
-sammenarbeit
+Zusammenarbeit
 die die DEZA zuständig die das SECO zuständig für welche die DEZA
 (Art. 6)
 ist (Art. 7 Abs. 1)
@@ -730,7 +706,7 @@ des Einsatzes privatwirt(Art. 8 Abs. 4)
 schaftlicher Mittel (Art. 9
 und 10)
 
-Anhang 130
+Anhang 129
 
 974.01
 
@@ -746,7 +722,7 @@ Internationale Entwicklungszusammenarbeit und humanitäre Hilfe – V
 
 Wirtschaftliche und technische Zusammenarbeit
 
-Anhang 231
+Anhang 230
 
 Finanzkompetenzen im Bereich der humanitären Hilfe
 (Art. 16)
@@ -768,7 +744,7 @@ bis 5 Mio Fr.
 
 DEZA
 
-31
+30
 
 12
 
