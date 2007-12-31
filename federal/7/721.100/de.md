@@ -4,8 +4,8 @@ sr: "721.100"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/234_234_234"
 title: "Bundesgesetz vom 21. Juni 1991 über den Wasserbau (Wasserbaugesetz, WBG)"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/234_234_234/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-234_234_234-20070101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/234_234_234/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-234_234_234-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Bundesgesetz
 
 721.100
 
-vom 21. Juni 1991 (Stand am 13. Juni 2006)
+vom 21. Juni 1991 (Stand am 1. Januar 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 24 und 24bis der Bundesverfassung1,
@@ -52,7 +52,8 @@ Zusammenwirken zu beurteilen.
 
 AS 1993 234
 1
-[BS 1 3; AS 1976 715]
+[BS 1 3; AS 1976 715]. Den genannten Bestimmungen entspricht heute Art. 76 der BV
+vom 18. April 1999 (SR 101).
 2
 BBl 1988 II 1333
 
@@ -100,17 +101,23 @@ verständigen sich über die Aufteilung der Kosten.
 teilung der Kosten nicht einigen, so entscheidet der Bundesrat.
 
 3. Abschnitt: Finanzielle Leistungen des Bundes
-Art. 6
+Art. 63
 
-Abgeltungen an wasserbauliche Massnahmen
+Abgeltungen an Massnahmen des Hochwasserschutzes
 
-1 Der Bund leistet im Rahmen der bewilligten Kredite Abgeltungen an die Kantone
+1 Der Bund fördert im Rahmen der bewilligten Kredite Massnahmen, die dazu die-
 
-mit mittlerer und schwacher Finanzkraft für Massnahmen des Hochwasserschutzes,
-namentlich für:3
+nen, Menschen und erhebliche Sachwerte vor den Gefahren des Wassers zu schützen.
+2 Er leistet Abgeltungen namentlich für:
+
+3
+
+2
+
 a.
 
-die Erstellung von Schutzbauten und Anlagen;
+die Erstellung, die Instandstellung und den Ersatz von Schutzbauten und
+-anlagen;
 
 b.
 
@@ -118,17 +125,8 @@ die Erstellung von Gefahrenkatastern und Gefahrenkarten, die Einrichtung
 und den Betrieb von Messstellen sowie den Aufbau von Frühwarndiensten
 zur Sicherung von Siedlungen und Verkehrswegen.
 
-2 Abgeltungen werden nur gewährt, wenn die vorgesehenen Massnahmen auf einer
-
-zweckmässigen Planung beruhen und die gesetzlichen Anforderungen erfüllen.
-3 An Unterhaltsmassnahmen werden keine Abgeltungen gewährt.
-
-3
-
-2
-
-Fassung gemäss Ziff. I 32 des BG vom 9. Okt. 1992 über den Abbau von Finanzhilfen und
-Abgeltungen, in Kraft seit 1. Jan. 1993 (AS 1993 325; BBl 1992 III 349).
+Fassung gemäss Ziff. II 14 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
 
 721.100
 
@@ -136,74 +134,62 @@ Wasserbau
 
 Art. 74
 
-Finanzhilfen an die Renaturalisierung von Gewässern
+Finanzhilfen an Renaturierungen
 
-Der Bund kann den Kantonen mit mittlerer und schwacher Finanzkraft Finanzhilfen
-für die Wiederherstellung naturnaher Verhältnisse bei wasserbaulich belasteten
-Gewässern leisten.
-Art. 8
+Der Bund kann im Rahmen der bewilligten Kredite Finanzhilfen zur Renaturierung
+von Gewässern leisten, die wasserbaulich belastet sind.
+Art. 85
 
-Abgeltungen an die Wiederherstellung von Bauten und Anlagen
+Form der Beiträge
 
-Der Bund leistet im Rahmen der bewilligten Kredite an die Kantone mit mittlerer
-und schwacher Finanzkraft Abgeltungen:5
-a.
+1 Der Bund gewährt den Kantonen die Finanzhilfen und Abgeltungen als globale
 
-für die Wiederherstellung wichtiger Bauten und Anlagen des Hochwasserschutzes, die trotz sorgsamen Unterhalts ihren Zweck nicht mehr erfüllen
-oder bei Naturereignissen zerstört würden;
+Beiträge auf der Grundlage von Programmvereinbarungen.
+2 Für besonders aufwändige Projekte können den Kantonen die Abgeltungen und
 
-b.
+Finanzhilfen einzeln gewährt werden.
+Art. 96
 
-für die Räumung und Wiederherstellung des Abflussprofiles nach Naturereignissen.
+Voraussetzungen der Beiträge
 
-Art. 9
+1 Beiträge werden nur gewährt für Massnahmen, die auf einer zweckmässigen Pla-
 
-Voraussetzungen und Höhe der Abgeltungen und Finanzhilfen
+nung beruhen, die gesetzlichen Anforderungen erfüllen und ein gutes KostenNutzen-Verhältnis aufweisen.
+2 Der Bundesrat regelt die Voraussetzungen im Einzelnen und erlässt Vorschriften
 
-1 Die
+namentlich über die Höhe der Beiträge und die anrechenbaren Kosten.
+Art. 107
 
-Abgeltungen und Finanzhilfen werden nach der Finanzkraft der Kantone
-abgestuft und betragen höchstens:
-a.6 70 Prozent der anrechenbaren Kosten in den Fällen von Artikel 6 Absatz 1
-Buchstabe b;
-b.
+Bereitstellung der Mittel
 
-45 Prozent in den übrigen Fällen.
+1 Die Bundesversammlung bewilligt mit einem einfachen Bundesbeschluss einen
 
-2 Abgeltungen und Finanzhilfen von weniger als 100 000 Franken werden in der
+Rahmenkredit für jeweils vier Jahre für die ordentlichen Fördermassnahmen.
+2 Die Mittel für Beiträge an ausserordentliche Hochwasserschutzmassnahmen, die
 
-Regel nicht zugesichert.7
-3 Wird
+nach Naturereignissen nötig werden, werden durch besondere Kreditbeschlüsse
+bereitgestellt.
+3 Verpflichtungskredite für Grossprojekte, die über einen längeren Zeitraum erheb-
 
-ein Kanton durch ausserordentliche Hochwasserschutzmassnahmen, beispielsweise nach Unwetterschäden, im Verhältnis zu seiner Finanzkraft erheblich
-belastet, so kann der Bund ausnahmsweise einen Zuschlag ausrichten. Dieser beträgt
-höchstens weitere 20 Prozent der anrechenbaren Kosten.
+liche Mittel beanspruchen, sind der Bundesversammlung mit separater Botschaft
+vorzulegen.
 
-4 Gesuche um Abgeltungen und Finanzhilfen müssen über den Kanton eingereicht
-
-werden.
-5 Der Bundesrat kann Vorschriften über die anrechenbaren Kosten und über die
-
-Voraussetzungen für die Abgeltungen und Finanzhilfen erlassen.
-Art. 10
-
-Zusicherungskredite
-
-Die Bundesversammlung setzt die Kredite für Abgeltungen und Finanzhilfen im
-Voranschlag fest.
 4
+
 5
+
 6
+
 7
 
-Fassung gemäss Ziff. I 32 des BG vom 9. Okt. 1992 über den Abbau von Finanzhilfen und
-Abgeltungen, in Kraft seit 1. Jan. 1993 (AS 1993 325; BBl 1992 III 349).
-Fassung gemäss Ziff. I 32 des BG vom 9. Okt. 1992 über den Abbau von Finanzhilfen und
-Abgeltungen, in Kraft seit 1. Jan. 1993 (AS 1993 325; BBl 1992 III 349).
-Fassung gemäss Ziff. I 7 des BG vom 18. März 1994 über die Sanierungsmassnahmen
-1993, in Kraft seit 1. Aug. 1994 (AS 1994 1634 1638; BBl 1993 IV 293).
-Fassung gemäss Ziff. I 7 des BG vom 18. März 1994 über die Sanierungsmassnahmen
-1993, in Kraft seit 1. Aug. 1994 (AS 1994 1634 1638; BBl 1993 IV 293).
+Fassung gemäss Ziff. II 14 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+Fassung gemäss Ziff. II 14 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+Fassung gemäss Ziff. II 14 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+Fassung gemäss Ziff. II 14 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
 
 3
 
@@ -264,9 +250,14 @@ Art. 15
 Aufteilung der Kosten
 
 Die Kosten für Erhebungen und Forschungsarbeiten, die sowohl im gesamtschweizerischen Interesse als auch im Interesse von Kantonen oder Dritten liegen, werden
-nach der Interessenlage aufgeteilt. Können sich die Beteiligten nicht einigen, so entscheidet das Eidgenössische Verkehrs- und Energiewirtschaftsdepartement (Departement).
+nach der Interessenlage aufgeteilt. Können sich die Beteiligten nicht einigen, so entscheidet das Eidgenössischen Departement für Umwelt, Verkehr, Energie und
+Kommunikation8 (Departement).
+8
 
 4
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 
 721.100
 
@@ -277,7 +268,7 @@ Art. 16
 
 Rechtsschutz
 
-Der Rechtsschutz richtet sich nach den allgemeinen Bestimmungen über die Bundesrechtspflege.8
+Der Rechtsschutz richtet sich nach den allgemeinen Bestimmungen über die Bundesrechtspflege.9
 Art. 17
 
 Enteignung
@@ -287,7 +278,7 @@ Enteignung
 digen Rechte enteignen oder diese Befugnis Dritten übertragen.
 2 Die Kantone können in ihren Ausführungsvorschriften das Enteignungsgesetz vom
 
-20. Juni 19309 als anwendbar erklären. Sie sehen vor, dass:
+20. Juni 193010 als anwendbar erklären. Sie sehen vor, dass:
 a.
 
 die Kantonsregierung über streitig gebliebene Einsprachen entscheidet;
@@ -308,7 +299,7 @@ Art. 18
 
 Aufhebung und Änderung bisherigen Rechts
 
-1. Die Artikel 1–3, 4–12 und 13 des Bundesgesetzes vom 22. Juni 187710
+1. Die Artikel 1–3, 4–12 und 13 des Bundesgesetzes vom 22. Juni 187711
 über die Wasserbaupolizei werden aufgehoben.
 2. Das Bundesgesetz vom 22. Juni 1877 über die Wasserbaupolizei
 wird wie folgt geändert:
@@ -321,12 +312,10 @@ Art. 19
 1 Ist das Gesuch vor dem Inkrafttreten dieses Gesetzes eingereicht worden, werden
 
 Abgeltungen nach dem bisherigen Recht zugesichert.
-2 Nach bisherigem Recht zugesicherte Abgeltungen werden nur noch ausbezahlt,
 
-wenn innerhalb von zwei Jahren nach Inkrafttreten dieses Gesetzes eine Bauabrechnung eingereicht oder mit dem Bauen begonnen wird.
-8
 9
 10
+11
 
 Fassung gemäss Anhang Ziff. 66 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 in Kraft seit 1. Jan. 2007 (SR 173.32).
@@ -336,18 +325,22 @@ SR 721.10. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 5
 
 721.100
-Art. 20
 
 Öffentliche Werke
+
+2 Nach bisherigem Recht zugesicherte Abgeltungen werden nur noch ausbezahlt,
+
+wenn innerhalb von zwei Jahren nach Inkrafttreten dieses Gesetzes eine Bauabrechnung eingereicht oder mit dem Bauen begonnen wird.
+Art. 20
 
 Referendum und Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 199311
+Datum des Inkrafttretens: 1. Januar 199312
 
-11
+12
 
 6
 
