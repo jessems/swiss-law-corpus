@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "725.1"
 title: "Gesetz über Strassen und Wege"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/86952/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/86954/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17656"
 format: "pdf"
 ---
@@ -43,6 +43,7 @@ Kanton und Gemeinden planen ihre Strassen und Wege. Sie stimmen
 diese aufeinander ab.
 2
 Inhalt, Verfahren und Wirkung der Planung richten sich nach dem Baugesetz 3) und dem Bundesgesetz über die Raumplanung 4).
+1)3 Für Erschliessungsstrassen und Wege bleiben Baulinien- und Gestaltungspläne vorbehalten.
 1
 
 Geltungsbereich
@@ -59,19 +60,17 @@ Planung
 3) Jetzt Planungs- und Baugesetz vom 16. August 1995; 700.
 4) SR 700
 
-2/2006
+1/2008
 
 1
 
 725.1
 
-Strassen und Wege - G
-
-1)3 Für Erschliessungsstrassen und Wege bleiben Baulinien- und Gestaltungspläne vorbehalten.
-
 Grundsätze für
 Planung, Bau
 und Unterhalt
+
+Strassen und Wege - G
 
 § 4
 Strassen und Wege sind entsprechend ihrem Zweck und ihrer Bedeutung,
@@ -88,6 +87,9 @@ Gemeindestrassen und
 Gemeindewege
 
 Eigentum
+
+Aufsicht,
+Verzeichnis
 
 § 5
 1
@@ -110,6 +112,9 @@ Die Gemeinde legt das Netz der Gemeindestrassen und -wege fest. Sie
 kann diese Befugnis ganz oder zum Teil der Gemeindebehörde übertragen.
 § 7
 Kantonsstrassen und -wege stehen im Eigentum des Kantons, Gemeindestrassen und -wege im Eigentum der Gemeinde. Abweichende Eigentumsverhältnisse bleiben vorbehalten.
+§ 8
+1
+Der Regierungsrat übt die Aufsicht über Kantonsstrassen und -wege aus.
 
 1) Fassung gemäss Planungs- und Baugesetz vom 16. August 1995 (700), in Kraft
 
@@ -117,19 +122,19 @@ gesetzt auf den 1. April 1996.
 
 2
 
-2/2006
+1/2008
 
 Strassen und Wege - G
 
-§ 8
-1
-Der Regierungsrat übt die Aufsicht über Kantonsstrassen und -wege aus.
-2
+725.1
+
 Die Gemeindebehörde übt die Aufsicht über die Gemeindestrassen und
 -wege aus, soweit nicht der Kanton zuständig ist.
 3
 Kanton und Gemeinden führen ein Verzeichnis über die Strassen und
 Wege, die unter ihrer Aufsicht stehen.
+2
+
 § 9
 Über die Aufnahme von bestehenden Strassen und Wegen in das Kantonsnetz sowie über die Aufhebung oder Abtretung von Kantonsstrassen
 und -wegen beschliesst der Grosse Rat.
@@ -156,11 +161,6 @@ Der Beschluss über die Aufhebung von Strassen oder Wegen ist öffentlich bekann
 Sind Fuss- oder Wanderwege gemäss Artikel 7 des Bundesgesetzes über
 Fuss- und Wanderwege 1) zu ersetzen, ist der Verursacher ersatzpflichtig.
 
-725.1
-
-Aufsicht,
-Verzeichnis
-
 Kantonsnetz
 
 Gemeindenetz
@@ -171,7 +171,7 @@ und Wegen
 
 1) SR 704
 
-2/2006
+1/2008
 
 3
 
@@ -220,7 +220,7 @@ Rat unter Vorbehalt von § 27 Absatz 3 mit dem Voranschlag abschliessend. Vorhab
 
 4
 
-2/2006
+1/2008
 
 Strassen und Wege - G
 
@@ -278,7 +278,7 @@ durch den Kanton
 
 gesetzt auf den 1. April 1996.
 
-2/2006
+1/2008
 
 5
 
@@ -336,7 +336,7 @@ gemäss G betreffend die Umsetzung des Projektes Brevi vom
 
 6
 
-2/2006
+1/2008
 
 725.1
 
@@ -394,7 +394,7 @@ Ausgaben
 
 gesetzt auf den 1. April 1996.
 
-2/2006
+1/2008
 
 7
 
@@ -406,10 +406,10 @@ V. Finanzierung
 A. Kantonsstrassen und Kantonswege
 Grundsätze
 
+Leistungsvereinbarungen
+
 Beiträge der
 Gemeinden
-
-Beiträge Dritter
 
 § 26
 1
@@ -419,83 +419,82 @@ und 3 sowie § 27.
 2
 Die Betriebskosten für Beleuchtung und Verkehrsregelungsanlagen
 innerorts gehen zu Lasten der Gemeinde.
+§ 26a 1)
+1
+Der Kanton schliesst mit den Gemeinden Leistungsvereinbarungen über
+die Umsetzung bundesrechtlich vorgeschriebener Lärmschutzmassnahmen
+an Gemeindestrassen oder ersatzweise an Gebäuden ab.
+2
+Im Rahmen dieser Leistungsvereinbarungen beteiligt sich der Kanton
+mit Beiträgen bis zu 20 Prozent an den Kosten der Gemeinde für die Umsetzung der Massnahmen.
 § 27
-1)1 Die Gemeinden haben sich an den Kosten für den Bau von Kantonsstrassen und -wegen mit Beiträgen bis zu 50 Prozent zu beteiligen, soweit
-es sich um Ortsumfahrungen oder Strecken innerorts handelt. Das
-Departement setzt die Höhe der Beiträge fest. Es berücksichtigt dabei:
-1. die finanzielle Lage der Gemeinde;
-2. die Länge ihres Staats- und Gemeindestrassennetzes;
-3. die Beziehung der Strasse zur Ortschaft;
-4. die Kosten des Bauwerkes im Verhältnis zur Finanzkraft der Gemeinde.
+1)1 Die Gemeinden haben sich an den Kosten für den Bau von Kantonsstrassen und -wegen mit Beiträgen bis zu 50 Prozent zu beteiligen,
+soweit es sich um Ortsumfahrungen oder Strecken innerorts handelt. Das
+Departement legt die Höhe der Beiträge fest. Es berücksichtigt dabei:
+1. die Bedeutung des Strassenabschnitts;
+2. die Beziehung des Baus zur Ortschaft;
+3. die Einwohnerzahl im Verhältnis zur Gemeindefläche;
+4. die Kosten des Baus pro Einwohner.
 2
 Den Beitrag für Ortsumfahrungen haben grundsätzlich jene Gemeinden
 zu bezahlen, die umfahren werden. Sind mehrere Gemeinden beteiligt,
 entscheidet das Departement über die Aufteilung des Gesamtbeitrags.
-3
-Bewilligt eine Gemeinde ihren Beitrag nicht, darf das beitragspflichtige
-Projekt nur realisiert werden, wenn ein erhebliches übergeordnetes Interesse besteht.Über diese Frage entscheidet der Grosse Rat auf Antrag des
-Regierungsrates. Hält der Grosse Rat am Bau fest, ist der Gemeindebeitrag zu leisten.
-§ 28
-Erfolgt der Ausbau oder die Korrektion einer Kantonsstrasse weitgehend
-im Interesse von Dritten, können ihnen durch Entscheid des Departementes Beiträge auferlegt werden.
 
-1) Fassung
+1) Fassung gemäss G über die Umsetzung der Neugestaltung des Finanzausgleichs
 
-gemäss G vom 4. Dezember 1996, in Kraft gesetzt auf den
-1. April 1997.
+und der Aufgabenteilung zwischen Bund und Kantonen vom 25. April 2007, in
+Kraft gesetzt auf den 1. Januar 2008.
 
 8
 
-2/2006
+1/2008
 
 Strassen und Wege - G
 
+725.1
+
+Bewilligt eine Gemeinde ihren Beitrag nicht, darf das beitragspflichtige
+Projekt nur realisiert werden, wenn ein erhebliches übergeordnetes Interesse besteht.Über diese Frage entscheidet der Grosse Rat auf Antrag des
+Regierungsrates. Hält der Grosse Rat am Bau fest, ist der Gemeindebeitrag zu leisten.
+
+3
+
+§ 28
+Erfolgt der Ausbau oder die Korrektion einer Kantonsstrasse weitgehend
+im Interesse von Dritten, können ihnen durch Entscheid des Departementes Beiträge auferlegt werden.
 § 29 1)
-1
-Der Kanton führt eine Spezialfinanzierung insbesondere für:
+2)1 Der Kanton führt eine Spezialfinanzierung insbesondere für:
 1. die Planung, den Bau und den Unterhalt von Kantonsstrassen und
--wegen sowie Nationalstrassen;
+-wegen;
 2. die Planung, den Bau und den Unterhalt kantonaler Werkhöfe;
 3. den Landerwerb gemäss den §§ 18 und 20;
 4. die Beiträge des Kantons an die Verbesserung von Objekten, die
 durch den Strassen- oder Wegbau beeinträchtigt worden sind;
-5. die Anlagen zur Verkehrsregelung sowie die Sicherungen von
-Niveauübergängen bei Kantonsstrassen und -wegen;
-6. die Beiträge an private Organisationen gemäss § 50 Absatz 1.
-2
-In die Spezialfinanzierung fliessen insbesondere:
+5. die Anlagen zur Verkehrsregelung sowie die Sicherungen von Niveauübergängen bei Kantonsstrassen und -wegen;
+6. die Beiträge des Kantons gemäss § 26a;
+7. die Deckung der Kosten für die Erfüllung der Verpflichtungen aus
+Verträgen oder Beteiligungen gemäss § 48a;
+8. die Beiträge an private Organisationen gemäss § 50 Absatz 1.
+2)2 In die Spezialfinanzierung fliessen insbesondere:
 1. der Nettoertrag der Verkehrsabgaben;
 2. die Beiträge und Abgeltungen des Bundes für die Planung, den Bau
-und den Unterhalt von Kantonsstrassen und -wegen sowie Nationalstrassen;
+und den Unterhalt von Kantonsstrassen und -wegen;
 3. Beiträge aus dem Kantonsanteil an der leistungsabhängigen Schwerverkehrsabgabe des Bundes;
 4. die Beiträge der Gemeinden gemäss § 27;
-5. die Beiträge Dritter gemäss § 28.
-3
-Der Grosse Rat kann über den Voranschlag allgemeine Mittel in die
-Spezialfinanzierung einlegen, wenn aufgrund unvorhergesehener Ereignisse die Einnahmen gemäss Absatz 2 den Aufwand mittelfristig nicht
-decken.
+5. die Beiträge Dritter gemäss § 28;
+6. die Einnahmen aus den Verträgen oder Beteiligungen gemäss § 48a.
 
-725.1
+Beiträge Dritter
 
 Spezialfinanzierung
 
-§ 30 1)
-
-B. Gemeindestrassen und Gemeindewege
-§ 31
-2)1 Die Gemeinden tragen unter Vorbehalt von § 52 des Planungs- und
-Baugesetzes 3) die Kosten für den Bau und Unterhalt der Gemeindestrassen und -wege.
-
-Kostenträger
-
 1) Fassung gemäss G vom 1. März 2006, in Kraft gesetzt auf den 1. Juli 2006.
-2) Fassung gemäss G betreffend die Umsetzung des Projektes Brevi vom
+2) Fassung gemäss G über die Umsetzung der Neugestaltung des Finanzausgleichs
 
-21. November 2001, in Kraft gesetzt auf den 1. April 2002.
+und der Aufgabenteilung zwischen Bund und Kantonen vom 25. April 2007, in
+Kraft gesetzt auf den 1. Januar 2008.
 
-3) 700
-
-2/2006
+1/2008
 
 9
 
@@ -503,23 +502,28 @@ Kostenträger
 
 Strassen und Wege - G
 
+Der Grosse Rat kann über den Voranschlag allgemeine Mittel in die
+Spezialfinanzierung einlegen, wenn aufgrund unvorhergesehener Ereignisse die Einnahmen gemäss Absatz 2 den Aufwand mittelfristig nicht
+decken.
+3
+
+§ 30 1)
+
+B. Gemeindestrassen und Gemeindewege
+Kostenträger
+
+§ 31
+2)1 Die Gemeinden tragen unter Vorbehalt von § 52 des Planungs- und
+Baugesetzes 3) die Kosten für den Bau und Unterhalt der Gemeindestrassen und -wege.
+2
 Erfolgen der Ausbau oder die Korrektion einer Gemeindestrasse weitgehend im Interesse Dritter, können ihnen durch Entscheid der Gemeindebehörde zusätzliche Beiträge auferlegt werden.
 3
 Werden Kantonsstrassen längere Zeit gesperrt und entstehen dadurch
 vermehrte Kosten für den Unterhalt an Gemeindestrassen, hat der Kanton
 einen angemessenen Beitrag an diese Mehrkosten zu leisten.
-2
 
 VI. Benützung der Strassen und Wege
 Gemeingebrauch
-
-Verkehrsbeschränkungen,
-Verkehrsanordnungen
-
-Gesteigerter
-Gemeingebrauch
-
-10
 
 § 32
 1
@@ -530,15 +534,29 @@ Der Gebrauch hat schonend zu erfolgen. Wer eine Strasse oder einen
 Weg übermässig beansprucht, kann zu einem Beitrag an den Unterhalt
 herangezogen werden. Verunreinigungen von Strassen sind durch den
 Verursacher auf eigene Kosten zu beseitigen.
+
+1) Fassung gemäss G vom 1. März 2006, in Kraft gesetzt auf den 1. Juli 2006.
+2) Fassung gemäss G betreffend die Umsetzung des Projektes Brevi vom
+
+21. November 2001, in Kraft gesetzt auf den 1. April 2002.
+
+3) 700
+
+10
+
+1/2008
+
+Strassen und Wege - G
+
 § 33
-1
 Beschränkungen oder Anordnungen zur Regelung des Verkehrs richten
 sich nach der Gesetzgebung über den Strassenverkehr.
 2
 Vorübergehende Anordnungen verfügt bei Kantonsstrassen und -wegen
 das Departement, bei Gemeindestrassen und -wegen die Gemeindebehörde.
-§ 34
 1
+
+§ 34
 Der gesteigerte Gemeingebrauch von Kantonsstrassen und -wegen bedarf der Bewilligung des Departementes, derjenige von Gemeindestrassen
 und -wegen einer Bewilligung der Gemeindebehörde.
 2
@@ -550,17 +568,10 @@ Baugerüsten oder ähnlichem;
 4. Kanalisation, Werkleitungen oder Kabel.
 3
 Für gesteigerten Gemeingebrauch können Gebühren erhoben werden.
-
-2/2006
-
-Strassen und Wege - G
-
-725.1
-
+4
 Die Gemeinden können das Parkieren von Fahrzeugen auf Strassen und
 Wegen einschliesslich solchen des Kantons durch Reglement als bewilligungs- oder gebührenpflichtig erklären.
-
-4
+1
 
 § 35
 Die Sondernutzung von Kantonsstrassen und -wegen bedarf einer Konzession des Regierungsrates, von Gemeindestrassen und -wegen einer
@@ -574,6 +585,33 @@ Eine Konzession kann erteilt werden, sofern dafür ein Bedürfnis ausgewiesen is
 4
 Für Sondernutzungen können Gebühren erhoben werden. Bei Kantonsstrassen und -wegen legt der Regierungsrat die Ansätze fest, bei Gemeindestrassen und -wegen die Gemeindebehörde.
 1
+
+1/2008
+
+725.1
+
+Verkehrsbeschränkungen,
+Verkehrsanordnungen
+
+Gesteigerter
+Gemeingebrauch
+
+Sondernutzung
+
+11
+
+725.1
+
+Erstellung
+und Unterhalt
+von Anlagen
+
+Entzug von
+Bewilligungen
+oder
+Konzessionen
+
+Strassen und Wege - G
 
 § 36
 Anlagen, für die eine Bewilligung oder eine Konzession erteilt wird, sind
@@ -592,25 +630,6 @@ Bewilligungen können entschädigungslos und Konzessionen nach den
 Grundsätzen des Enteignungsrechtes entzogen werden, wenn wichtige
 öffentliche oder private Interessen es erfordern.
 
-2/2006
-
-Sondernutzung
-
-Erstellung
-und Unterhalt
-von Anlagen
-
-Entzug von
-Bewilligungen
-oder
-Konzessionen
-
-11
-
-725.1
-
-Strassen und Wege - G
-
 VII. Anstossende Grundstücke
 Rechtsstellung
 der Anstösser
@@ -618,8 +637,7 @@ der Anstösser
 Duldungspflichten der
 Anstösser
 
-Zufahrten,
-Zugänge
+12
 
 § 38
 Anstösser an Strassen und Wegen stehen, soweit dieses Gesetz nichts
@@ -644,35 +662,29 @@ oder Wegen auf ihr Grundstück gelangt.
 5
 Anstösser haben an Strassen oder an Gebäuden Massnahmen nach der
 Gesetzgebung über den Umweltschutz zu dulden.
-6
-Anstösser haben bei Strassenbau- oder Unterhaltsarbeiten sowie bei
-Strassen- oder Wegunterbrechungen die vorübergehende Inanspruchnahme ihres Grundstückes zur Aufrechterhaltung des Verkehrs zu dulden.
-Sie haben Anspruch auf angemessene Berücksichtigung ihrer Wünsche.
-Entsteht dennoch ein Nachteil, ist eine Entschädigung auszurichten.
-§ 40
-1)1 Zufahrten und Zugänge zu öffentlichen Strassen, deren Erweiterung
-oder die Änderung der Nutzung bedürfen einer Bewilligung der Gemeindebehörde. Die Verkehrsübersicht muss dauernd gewährleistet sein. Bei
-Kantonsstrassen ist vorgängig die Genehmigung des Kantons einzuholen.
 
-1) Fassung gemäss Planungs- und Baugesetz vom 16. August 1995 (700), in Kraft
-
-gesetzt auf den 1. April 1996.
-
-12
-
-2/2006
+1/2008
 
 Strassen und Wege - G
 
 725.1
 
+Anstösser haben bei Strassenbau- oder Unterhaltsarbeiten sowie bei
+Strassen- oder Wegunterbrechungen die vorübergehende Inanspruchnahme ihres Grundstückes zur Aufrechterhaltung des Verkehrs zu dulden.
+Sie haben Anspruch auf angemessene Berücksichtigung ihrer Wünsche.
+Entsteht dennoch ein Nachteil, ist eine Entschädigung auszurichten.
+6
+
+§ 40
+1)1 Zufahrten und Zugänge zu öffentlichen Strassen, deren Erweiterung
+oder die Änderung der Nutzung bedürfen einer Bewilligung der Gemeindebehörde. Die Verkehrsübersicht muss dauernd gewährleistet sein. Bei
+Kantonsstrassen ist vorgängig die Genehmigung des Kantons einzuholen.
+2
 Ist die Übersicht bei Zufahrten oder Zugängen wegen Mauern, Einfriedungen, Bepflanzungen oder ähnlichem auf einem Nachbargrundstück
 nicht ausreichend, kann die Gemeindebehörde dessen Eigentümer verpflichten, die Übersichtlichkeit durch angemessene Vorkehren zu verbessern. Die Kosten hat der Bewilligungsnehmer zu tragen.
 3
 Der Regierungsrat regelt, wie Zufahrten oder Zugänge technisch zu
 gestalten sind.
-2
-
 § 41
 Im Sichtzonenbereich von Ausfahrten oder Strasseneinmündungen dürfen Mauern, Einfriedungen, Böschungen sowie Pflanzungen einschliesslich landwirtschaftlicher Kulturen höchstens 80 cm ab Strassenhöhe
 erreichen. Die Gemeinden haben die Einhaltung dieser Vorschrift bei allen
@@ -688,21 +700,11 @@ erforderlich.
 Bei Neupflanzungen müssen hochstämmige Bäume einen Stockabstand
 von 2 m, bei Waldungen längs Kantonsstrassen von 4 m zur Strassen- oder
 Weggrenze einhalten.
-2
-Überragende Äste sind im Fahrbahnbereich auf 4,5 m lichte Höhe, bei
-Wegen und Trottoirs auf 2,5 m lichte Höhe zu stutzen.
-3
-Lebhecken, Sträucher und ähnliche Pflanzen müssen unter Vorbehalt von
-§ 41 Absatz 1 und § 47 Absatz 2 einen Stockabstand von 60 cm zur
-Strassen- oder Weggrenze einhalten. Sie sind so unter Schnitt zu halten,
-dass sie nicht in den Strassen- oder Wegraum hineinragen.
-4
-Landwirtschaftliche Kulturen von über 60 cm Höhe haben zur Strassengrenze als Abstand die halbe Endhöhe, mindestens jedoch 90 cm einzuhalten. Bei der Bewirtschaftung darf der Verkehr nicht beeinträchtigt
-werden.
-5
-Entlang Aussichts- oder Uferwegen kann die Höhe oder die Dichte von
-Bepflanzungen beschränkt werden.
+
 1
+
+Zufahrten,
+Zugänge
 
 Einschränkungen
 bei Zufahrten
@@ -716,11 +718,28 @@ Grundstücken
 
 gesetzt auf den 1. April 1996.
 
-2/2006
+1/2008
 
 13
 
 725.1
+
+Strassen und Wege - G
+
+Überragende Äste sind im Fahrbahnbereich auf 4,5 m lichte Höhe, bei
+Wegen und Trottoirs auf 2,5 m lichte Höhe zu stutzen.
+3
+Lebhecken, Sträucher und ähnliche Pflanzen müssen unter Vorbehalt von
+§ 41 Absatz 1 und § 47 Absatz 2 einen Stockabstand von 60 cm zur
+Strassen- oder Weggrenze einhalten. Sie sind so unter Schnitt zu halten,
+dass sie nicht in den Strassen- oder Wegraum hineinragen.
+4
+Landwirtschaftliche Kulturen von über 60 cm Höhe haben zur Strassengrenze als Abstand die halbe Endhöhe, mindestens jedoch 90 cm einzuhalten. Bei der Bewirtschaftung darf der Verkehr nicht beeinträchtigt
+werden.
+5
+Entlang Aussichts- oder Uferwegen kann die Höhe oder die Dichte von
+Bepflanzungen beschränkt werden.
+2
 
 Einfriedungen,
 Mauern,
@@ -732,12 +751,8 @@ für Gebäude
 Kleinbauten,
 kleinere Anlagen
 
-Abstellplätze
-und Garagen
-
-Strassen und Wege - G
-
 § 43
+1
 Lichtdurchlässige, Durchsicht gewährende Einfriedungen bis 1,5 m
 Höhe dürfen an die Strassen- oder Weggrenze gestellt werden. Andere
 Einfriedungen, Mauern bis 1,5 m Höhe sowie Böschungen müssen einen
@@ -748,8 +763,6 @@ sein, dass die Verletzungsgefahr möglichst klein ist. Vorbehalten bleiben
 2
 Höhere Einfriedungen und Mauern müssen um das Mass ihrer Mehrhöhe
 zurückversetzt werden.
-1
-
 § 44
 1
 Der Abstand bei der Erstellung oder Erweiterung von Gebäuden oder
@@ -764,8 +777,22 @@ Unbewohnte Kleinbauten oder kleinere Anlagen dürfen mit Bewilligung
 der Gemeindebehörde bis an die Strassen- oder Weggrenze gestellt
 werden, soweit die Verkehrsübersicht nicht beeinträchtigt wird und keine
 anderen öffentlichen Interessen entgegenstehen.
-2)2 Vorbehalten bleiben § 40 Absatz 3 und § 46 sowie Bestimmungen der
+1) Fassung
+
+gemäss G betreffend die Umsetzung des Projektes Brevi vom
+21. November 2001, in Kraft gesetzt auf den 1. April 2002.
+
+14
+
+1/2008
+
+Strassen und Wege - G
+
+725.1
+
+1)2 Vorbehalten bleiben § 40 Absatz 3 und § 46 sowie Bestimmungen der
 Gemeinden über besondere Baulinien.
+
 § 46
 1
 Zu- und Wegfahrten bei Abstellplätzen für Motorfahrzeuge an öffentlichen Strassen und Wegen sind so zu gestalten, dass die Verkehrssicherheit dauernd gewährleistet ist.
@@ -773,19 +800,6 @@ Zu- und Wegfahrten bei Abstellplätzen für Motorfahrzeuge an öffentlichen Stra
 Sind die Einfahrtsöffnungen bei Einstellräumen gegen die Strasse gerichtet, muss der Abstand mindestens 5 m, für grössere Motorfahrzeuge
 und landwirtschaftliche Fahrzeuge mindestens 8 m von der Strassengrenze
 betragen.
-1) Fassung
-
-gemäss G betreffend die Umsetzung des Projektes Brevi vom
-21. November 2001, in Kraft gesetzt auf den 1. April 2002.
-2) Fassung gemäss Planungs- und Baugesetz vom 16. August 1995 (700), in Kraft
-gesetzt auf den 1. April 1996.
-
-14
-
-2/2006
-
-Strassen und Wege - G
-
 § 47 1)
 2)1 Wo keine öffentlichen Interessen entgegenstehen und die Sicherheit es
 zulässt, kann die Gemeindebehörde Ausnahmen von den Vorschriften
@@ -797,7 +811,8 @@ Kurven und bei Kreuzungen, kann bei Kantonsstrassen oder -wegen der
 Kanton oder bei Gemeindestrassen oder -wegen die Gemeindebehörde
 weitergehende Beschränkungen verfügen.
 
-725.1
+Abstellplätze
+und Garagen
 
 Ausnahmen,
 Sicherheit
@@ -810,31 +825,8 @@ werden.
 2
 Einmündungen in öffentliche Strassen sollen in der Regel mit einem
 Belag versehen werden.
-§ 49
-Die Kosten von Signalisationen und Wegweisern trägt das Gemeinwesen, an dessen Strasse oder Weg solche Einrichtungen angebracht
-werden. Vortrittssignale werden der übergeordneten Strasse zugerechnet.
-2
-Der Kanton trägt die Kosten für die Kennzeichnung der Wanderwege des
-Kantons.
-3
-Die Kosten von Betriebswegweisern gehen zu Lasten der betreffenden
-Privaten.
-1
-
-§ 50
-1
-Kanton und Gemeinden ziehen für die Planung, Anlage, Erhaltung oder
-Kennzeichnung von Fuss- und Wanderwegen private Fachorganisationen
-bei. Sie können solche Organisationen mit Beiträgen unterstützen.
 
 Verkehrsknoten
-
-Kosten von
-Signalisationen
-und Wegweisern
-
-Fuss- und
-Wanderwege
 
 1) Fassung gemäss Planungs- und Baugesetz vom 16. August 1995 (700), in Kraft
 
@@ -844,38 +836,77 @@ gemäss G betreffend die Umsetzung des Projektes Brevi vom
 
 2) Fassung
 
-2/2006
+1/2008
 
 15
 
 725.1
 
+Verträge,
+Beteiligungen
+
+Kosten von
+Signalisationen
+und Wegweisern
+
+Fuss- und
+Wanderwege
+
+Namen von
+Strassen und
+Wegen
+
 Strassen und Wege - G
 
+§ 48a 1)
+Der Kanton kann mit öffentlich-rechtlichen oder privat-rechtlichen
+Trägerschaften, die öffentliche Strassen oder Wege bauen oder unterhalten, Verträge über die Übernahme von Aufgaben beim Bau oder Unterhalt schliessen oder sich an solchen Trägerschaften beteiligen, soweit dies
+im Interesse des Kantons liegt.
+2
+Bei der Ausgestaltung der Verträge oder Beteiligungen ist in der Regel
+die volle Deckung der dem Kanton entstehenden Kosten anzustreben.
+1
+
+§ 49
+1
+Die Kosten von Signalisationen und Wegweisern trägt das Gemeinwesen, an dessen Strasse oder Weg solche Einrichtungen angebracht
+werden. Vortrittssignale werden der übergeordneten Strasse zugerechnet.
+2
+Der Kanton trägt die Kosten für die Kennzeichnung der Wanderwege des
+Kantons.
+3
+Die Kosten von Betriebswegweisern gehen zu Lasten der betreffenden
+Privaten.
+§ 50
+1
+Kanton und Gemeinden ziehen für die Planung, Anlage, Erhaltung oder
+Kennzeichnung von Fuss- und Wanderwegen private Fachorganisationen
+bei. Sie können solche Organisationen mit Beiträgen unterstützen.
+2
 Das Departement oder die Gemeindebehörde können privaten Fachorganisationen einzelne Aufgaben wie Unterhalt oder Kennzeichnung
 übertragen.
 3
 Kanton und Gemeinden sorgen in ihrem Bereich für den Vollzug von
 Artikel 6 und allfälligen Ersatz nach Artikel 7 des Bundesgesetzes über
-Fuss- und Wanderwege 1).
-2
-
-Namen von
-Strassen und
-Wegen
-Strassenreklamen
-
-Oberflächenwasser
-
-Fahrten
-ausserhalb
-von Strassen
-
+Fuss- und Wanderwege 2).
 § 51
 Das Benennen der Strassen und Wege ist Sache der Gemeindebehörde.
+
+1) Fassung gemäss G über die Umsetzung der Neugestaltung des Finanzausgleichs
+
+und der Aufgabenteilung zwischen Bund und Kantonen vom 25. April 2007, in
+Kraft gesetzt auf den 1. Januar 2008.
+2) SR 704
+
+16
+
+1/2008
+
+Strassen und Wege - G
+
 § 52
 Das Anbringen und Ändern von Strassenreklamen im Sinne von Artikel 6
-des Bundesgesetzes über den Strassenverkehr 2) bedarf der Bewilligung
+des Bundesgesetzes über den Strassenverkehr 1) bedarf der Bewilligung
 der Gemeindebehörde.
 § 53
 Kann gesammeltes Oberflächenwasser von Strassen oder Wegen des
@@ -895,20 +926,19 @@ Dient die regelmässige Verwendung von Motorfahrzeugen ausserhalb von
 Strassen oder Wegen nicht der Bewirtschaftung des Bodens, bedarf sie
 einer Bewilligung des Departementes.
 
-1) SR 704
-2) SR 741.01
-
-16
-
-2/2006
-
-Strassen und Wege - G
-
 725.1
 
+Strassenreklamen
+
+Oberflächenwasser
+
+Fahrten
+ausserhalb
+von Strassen
+
 IX. Schlussbestimmungen
-§ 55
-Mit Haft oder Busse wird bestraft, wer vorsätzlich
+§ 55 2)
+Mit Busse wird bestraft, wer vorsätzlich
 1. ohne Bewilligung oder Konzession Strassen oder Wege über den
 Gemeingebrauch hinaus benutzt,
 2. gegen Bestimmungen einer Bewilligung oder einer Konzession verstösst,
@@ -918,18 +948,33 @@ Gemeingebrauch hinaus benutzt,
 
 Strafbestimmungen
 
+1) SR 741.01
+2) Fassung gemäss G über die Umsetzung der Neugestaltung des Finanzausgleichs
+
+und der Aufgabenteilung zwischen Bund und Kantonen vom 25. April 2007, in
+Kraft gesetzt auf den 1. Januar 2008.
+
+1/2008
+
+17
+
+725.1
+
+Strassen und Wege - G
+
 §§ 56 – 57 1)
-§ 58
-Dieses Gesetz tritt auf einen vom Regierungsrat festzusetzenden Zeitpunkt in Kraft.
-
-1) Ergänzung
-
-Seite 1600.
-
-2/2006
 
 Inkrafttreten
 
+§ 58
+Dieses Gesetz tritt auf einen vom Regierungsrat festzusetzenden Zeitpunkt in Kraft.
+
+1) Ergänzung,
+
+Seite 1600.
+
+18
+
 Änderung und Aufhebung bisherigen Rechtes, ABl. 1992,
 
-17
+1/2008
