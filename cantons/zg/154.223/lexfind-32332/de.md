@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.223"
 title: "Reglement über die Nebenbezüge des Personals des Kantonsforstamtes und des Amtes für Fischerei und Jagd"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/184176/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/184177/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32332"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 154.223
 §3
@@ -60,10 +60,8 @@ Pikettbereitschaft
 1
 Zur Abgeltung der vom Kantonsforstamt angeordneten Pikettbereitschaft des Forstpersonals wird eine Zulage von Fr. 252.– pro Woche ausgerichtet.
 2
-Die im Alarmsystem der Kantonspolizei erfasste Pikettbereitschaft der
-Fischerei- und Jagdaufseher wird pro Nacht (20.00 Uhr bis 08.00 Uhr) und
-pro Wochenendtag (08.00 Uhr bis 20.00 Uhr) mit einer Zulage von Fr. 28.–
-entschädigt.
+Die im Alarmsystem der Polizei2) erfasste Pikettbereitschaft der Fischerei- und Jagdaufseher wird pro Nacht (20.00 Uhr bis 08.00 Uhr) und pro
+Wochenendtag (08.00 Uhr bis 20.00 Uhr) mit einer Zulage von Fr. 28.– entschädigt.
 §5
 Spezialbekleidung und Sicherheitsausrüstung
 Dem Personal werden je nach Funktion und Aufgabe Spezialkleider sowie
@@ -80,10 +78,12 @@ Die Entschädigung für die Benützung eigener Motorfahrzeuge richtet sich
 nach den Vorschriften der Personalverordnung. Die Direktion des Innern1)
 kann im Einvernehmen mit dem Personalamt Pauschalvergütungen festsetzen.
 1)
+2)
 
 2
 
 Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
+Fassung gemäss Änderung vom 11. Dez. 2007 (GS 29, 557); in Kraft am 1. Jan 2008.
 
 154.223
 §8
@@ -100,4 +100,4 @@ Dienstverhältnis des Strassenunterhalts- und Forstpersonals vom 7. Dezember 197
 GS 19, 787
 
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
