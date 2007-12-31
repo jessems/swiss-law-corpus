@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/485"
 title: "Verordnung des EFD vom 6. Dezember 2001 zur Bundespersonalverordnung (VBPV)"
 short: "VBPV"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-485-20060101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-485-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zur Bundespersonalverordnung
 172.220.111.31
 
 (VBPV)
-vom 6. Dezember 2001 (Stand am 17. Januar 2006)
+vom 6. Dezember 2001 (Stand am 1. Januar 2008)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf Artikel 116 Absatz 1 der Bundespersonalverordnung
@@ -823,10 +823,8 @@ a.
 
 bei eigener Hochzeit inkl. ziviler Trauung: 6 Arbeitstage;
 
-b.
-
-bei Geburt eines eigenen Kindes (Vater): 2 Arbeitstage;
-
+b.10 bei Geburt eines eigenen Kindes (Vaterschaftsurlaub): fünf Arbeitstage; diese sind in den ersten sechs Monaten nach der Geburt eines oder mehrerer
+Kinder einzeln oder zusammen zu beziehen;
 c.
 
 für die Pflege von unerwartet schwer erkrankten oder verunfallten Familienmitgliedern: die erforderliche Zeit, bis 2 Arbeitstage pro Ereignis;
@@ -860,6 +858,9 @@ net.
 5 Bei der Gewährung von Urlauben, insbesondere bei längeren unbezahlten Urlau-
 
 ben, wird die beurlaubte Person über die Beibehaltung der Sozialversicherung informiert und es werden mit ihr vereinbart:
+
+10
+
 a.
 
 die Bedingungen der Wiederaufnahme der Arbeit;
@@ -873,6 +874,14 @@ c.
 ob und wie die berufliche Vorsorge sowie insbesondere die Beitragspflicht
 weitergeführt wird.
 
+Fassung gemäss Ziff. I der V des EFD vom 4. Dez. 2007 (AS 2007 6629).
+
+13
+
+172.220.111.31
+
+Bundespersonal
+
 6. Abschnitt: Weitere Leistungen des Arbeitgebers
 Art. 41
 
@@ -885,12 +894,7 @@ chen Einsatzes ausserhalb des Arbeits- und Wohnortes entstehen, soweit nicht Dri
 oder eine andere Abrechnungsstelle des Bundes dafür aufkommen.
 2 Teilzeitbeschäftigte erhalten die gleichen Vergütungen wie Vollzeitbeschäftigte.
 
-13
-
-172.220.111.31
 Art. 42
-
-Bundespersonal
 
 Dienstreisen
 (Art. 72 Bst. a und b BPV)
@@ -942,7 +946,14 @@ kenkarten SBB erhalten.
 
 ab der 16. Lohnklasse können in öffentlichen Verkehrsmitteln die
 1. Klasse benützen.
+
+14
+
+Verordnung des EFD zur Bundespersonalverordnung
+
 Art. 46
+
+172.220.111.31
 
 Vergütung bei Benützung privater Motorfahrzeuge
 (Art. 72 Abs. 2 Bst. a BPV)
@@ -958,12 +969,6 @@ Flugreisen
 1 Für Flugreisen von der Schweiz ins Ausland, vom Ausland ins Ausland oder vom
 
 Ausland in die Schweiz gelten folgende Bedingungen:
-14
-
-Verordnung des EFD zur Bundespersonalverordnung
-
-172.220.111.31
-
 a.
 
 bis zu einer Reisedauer von 3 Stunden (ab Abflug bis zur Landung an der
@@ -979,7 +984,7 @@ einer IATA-Fluggesellschaft für alle Angestellten;
 c.
 
 eine höhere Klasse kann durch die zuständige Stelle bewilligt werden, wenn
-zwingende Gründe dies erfordern.10
+zwingende Gründe dies erfordern.11
 
 2 Mit Bewilligung des zuständigen Generalsekretariates können Angestellte anstelle
 
@@ -1004,17 +1009,26 @@ und Teilnahme an internationalen Konferenzen
 üblichen, vertretbaren Kosten.
 2 Vorbehalten bleiben die Kostenregelungen nach den Richtlinien des Bundesrates
 
-vom 24. November 199911 für die Entsendung von Delegationen an internationale
+vom 24. November 199912 für die Entsendung von Delegationen an internationale
 Konferenzen sowie für deren Vorbereitung und Folgearbeiten.
+
+11
+12
+
+Fassung gemäss Ziff. I der V des EFD vom 8. Dez. 2005 (AS 2006 17).
+BBl 2000 222
+
+15
+
+172.220.111.31
 Art. 49
+
+Bundespersonal
 
 Vergütung bei Umzug aus dienstlichen Gründen
 (Art. 72 Abs. 2 Bst. d BPV)
 
 1 Den Angestellten werden die Umzugskosten vergütet, wenn:
-
-10
-11
 
 a.
 
@@ -1023,15 +1037,6 @@ der Arbeitgeber einen neuen Arbeitsort zugewiesen hat; oder
 b.
 
 der Arbeitgeber den Bezug oder das Verlassen einer Dienstwohnung veranlasst.
-
-Fassung gemäss Ziff. I der V des EFD vom 8. Dez. 2005 (AS 2006 17).
-BBl 2000 222
-
-15
-
-172.220.111.31
-
-Bundespersonal
 
 2 Erfolgt der Auszug aus einer Dienstwohnung wegen Beendigung des Arbeitsver-
 
@@ -1085,6 +1090,13 @@ Treueprämie
 
 1 Die Treueprämie wird nach Vollendung der erforderlichen Anstellungsjahre fällig.
 2 Der bezahlte Urlaub ist ab Fälligkeit innerhalb von fünf Jahren zu beziehen.
+
+16
+
+Verordnung des EFD zur Bundespersonalverordnung
+
+172.220.111.31
+
 3 Der Barbetrag richtet sich nach dem Jahreslohn, der am Tag der Fälligkeit von der
 
 angestellten Person unter Einschluss der versicherten Zulagen bezogen wird.
@@ -1092,14 +1104,7 @@ angestellten Person unter Einschluss der versicherten Zulagen bezogen wird.
 
 Treueprämie entsprechend dem durchschnittlichen Beschäftigungsgrad der letzten
 fünf Jahre ausgerichtet. Basis für die Berechnung des Barbetrages ist der im Zeitpunkt der Fälligkeit auf 100 Prozent aufgerechnete Jahreslohn.
-
-16
-
-Verordnung des EFD zur Bundespersonalverordnung
-
 Art. 53
-
-172.220.111.31
 
 Generalabonnement und Halbtaxabonnement der SBB
 (Art. 76 BPV)
@@ -1147,6 +1152,12 @@ bereich.
 Einsparungen, den damit verbundenen Vorteilen, der Anwendungsmöglichkeit, dem
 Neuigkeitsgrad, der Ausführungsreife, der Nachhaltigkeit und dem Aufwand für ihre
 Umsetzung.
+17
+
+172.220.111.31
+
+Bundespersonal
+
 3 Das Prämiensystem soll transparent und nachvollziehbar sein und im Verhältnis
 
 zum steigenden Wert der Idee degressiv ausgestaltet werden.
@@ -1155,12 +1166,6 @@ zum steigenden Wert der Idee degressiv ausgestaltet werden.
 
 Förderung der Teamarbeit und wichtiger Innovationsbereiche kann der
 Höchstbetrag nach Absatz 4 maximal verdoppelt werden.
-
-17
-
-172.220.111.31
-
-Bundespersonal
 
 6 Die Prämien und Leistungen werden aus der Rubrik «Personalbezüge» bezahlt und
 
@@ -1221,23 +1226,19 @@ Anrechnung von Erwerbseinkommen
 
 satz 1 BPV zusammen mit dem Erwerbseinkommen, das eine Person nach dem Ausscheiden aus der Bundesverwaltung, aber vor Erreichen des 65. Altersjahres erzielt,
 den Lohn, den Ortszuschlag und die versicherten Zulagen einer vergleichbaren angestellten Person, so werden die Pensionskassenleistungen gekürzt.
-2 Das Erwerbseinkommen nach Absatz 1 wird um die Abzüge vermindert, die nach
-
-der Verordnung des EFD vom 10. Februar 199312 über den Abzug von Berufskosten
-der unselbstständigen Erwerbstätigkeit bei der direkten Bundessteuer zulässig sind.
-Eine Pauschalisierung, namentlich bei einer selbstständigen Erwerbstätigkeit, ist
-möglich.
-
-12
 
 18
-
-SR 642.118.1
 
 Verordnung des EFD zur Bundespersonalverordnung
 
 172.220.111.31
 
+2 Das Erwerbseinkommen nach Absatz 1 wird um die Abzüge vermindert, die nach
+
+der Verordnung des EFD vom 10. Februar 199313 über den Abzug von Berufskosten
+der unselbstständigen Erwerbstätigkeit bei der direkten Bundessteuer zulässig sind.
+Eine Pauschalisierung, namentlich bei einer selbstständigen Erwerbstätigkeit, ist
+möglich.
 3 Von einer Anrechnung kann ganz oder teilweise abgesehen werden, wenn sie eine
 
 soziale Härte darstellen würde oder aus andern Gründen als unbillig erscheint.
@@ -1283,7 +1284,19 @@ digen Stelle ein ärztliches Zeugnis ein. Bei wiederholten krankheitsbedingten A
 oder eine Ärztin zu bescheinigen, wie lange die Reiseunfähigkeit dauert.
 4 Wird ein Kur- oder Erholungsaufenthalt verordnet, so reicht die angestellte Person
 
-bei der zuständigen Stelle ein schriftliches Gesuch ein. Sie legt dem Gesuch in einem verschlossenen Briefumschlag ein entsprechendes Zeugnis zuhanden des ärztlichen Dienstes bei oder stellt es diesem direkt zu.
+bei der zuständigen Stelle ein schriftliches Gesuch ein. Sie legt dem Gesuch in ei-
+
+13
+
+SR 642.118.1
+
+19
+
+172.220.111.31
+
+Bundespersonal
+
+nem verschlossenen Briefumschlag ein entsprechendes Zeugnis zuhanden des ärztlichen Dienstes bei oder stellt es diesem direkt zu.
 Art. 62
 
 Meldepflicht
@@ -1291,12 +1304,6 @@ Meldepflicht
 1 Die angestellte Person macht ihrer Organisationseinheit wahrheitsgetreu die für die
 
 Festlegung und Ausrichtung von Leistungen des Arbeitgebers erforderlichen Angaben, namentlich den Wohnort, das Alter der Kinder und allfällige bezahlte Tätigkeiten zu Gunsten Dritter.
-19
-
-172.220.111.31
-
-Bundespersonal
-
 2 Ist die angestellte Person aus dem Arbeitsverhältnis ausgeschieden und bezieht sie
 
 Leistungen nach den Artikeln 33 Absatz 5, 34 Absatz 2, 63 und 79 Absatz 6 BPV, so
@@ -1342,77 +1349,68 @@ Art. 64
 Aufhebung bisherigen Rechts
 
 Die folgenden Erlasse werden aufgehoben:
+1.
 
-13
 14
-15
-16
 
 20
 
-1.
-
-Verordnung des EFD vom 5. Dezember 198613 über die Anrechnung von
+Verordnung des EFD vom 5. Dezember 198614 über die Anrechnung von
 Reisezeiten;
 
-2.
-
-Verordnung des EFD vom 18. Dezember 198714 über Ruhetage für das Personal der allgemeinen Bundesverwaltung;
-
-3.
-
-Verordnung des EFD vom 30. Juni 198715 über das anrechenbare Einkommen und die Ablieferung bei Nebenbeschäftigungen;
-
-4.
-
-Verordnung des EFD vom 21. Dezember 197216 über den Ortszuschlag des
-Beamtengesetzes;
-
 [AS 1987 25, 1995 5128]
-[AS 1988 387, 1995 5129]
-[AS 1987 988, 1995 5130]
-[AS 1973 263, 1978 2, 1984 259, 1989 1384, 1990 882, 1991 1409, 1994 9, 1995 5131]
 
 Verordnung des EFD zur Bundespersonalverordnung
 
 172.220.111.31
 
+2.
+
+Verordnung des EFD vom 18. Dezember 198715 über Ruhetage für das Personal der allgemeinen Bundesverwaltung;
+
+3.
+
+Verordnung des EFD vom 30. Juni 198716 über das anrechenbare Einkommen und die Ablieferung bei Nebenbeschäftigungen;
+
+4.
+
+Verordnung des EFD vom 21. Dezember 197217 über den Ortszuschlag des
+Beamtengesetzes;
+
 5.
 
-Verordnung des EFD vom 5. Mai 198917 für die begutachtende Kommission
+Verordnung des EFD vom 5. Mai 198918 für die begutachtende Kommission
 für Stellenbewertung in der allgemeinen Bundesverwaltung (V BeKo I);
 
 6.
 
-Verordnung des EFD vom 1. September 198918 der begutachtenden Kommission für die Bewertung höherer Stellen (V BeKo II);
+Verordnung des EFD vom 1. September 198919 der begutachtenden Kommission für die Bewertung höherer Stellen (V BeKo II);
 
 7.
 
-Verordnung des EFD vom 18. Dezember 198719 über die Vergütung von
+Verordnung des EFD vom 18. Dezember 198720 über die Vergütung von
 Sonntagsdienst an Feiertagen;
 
 8.
 
-Verordnung des EFD vom 4. November 199120 über den Pikettdienst in der
+Verordnung des EFD vom 4. November 199121 über den Pikettdienst in der
 allgemeinen Bundesverwaltung;
 
 9.
 
-Verordnung des EFD vom 30. Juni 198721 über das Dienstaltersgeschenk;
+Verordnung des EFD vom 30. Juni 198722 über das Dienstaltersgeschenk;
 
-10. Verordnung des EFD vom 18. Dezember 198722 über Ferien für das Personal der allgemeinen Bundesverwaltung;
-11. Geschäftsordnung des EFD vom 3. Februar 199723 der paritätischen Beschwerdeinstanz nach dem Beamtengesetz;
-12. Verordnung des EFD vom 13. September 199324 über die befristete Anstellung arbeitsloser Lehrabgänger und Lehrabgängerinnen;
-13. Verordnung des EFD vom 17. Februar 196025 über den ärztlichen Dienst der
+10. Verordnung des EFD vom 18. Dezember 198723 über Ferien für das Personal der allgemeinen Bundesverwaltung;
+11. Geschäftsordnung des EFD vom 3. Februar 199724 der paritätischen Beschwerdeinstanz nach dem Beamtengesetz;
+12. Verordnung des EFD vom 13. September 199325 über die befristete Anstellung arbeitsloser Lehrabgänger und Lehrabgängerinnen;
+13. Verordnung des EFD vom 17. Februar 196026 über den ärztlichen Dienst der
 allgemeinen Bundesverwaltung;
-14. Verordnung des EFD vom 14. November 198926 über die Arbeit an Bildschirmgeräten;
-15. Verordnung des EFD vom 5. Juni 199127 über die Reallohnerhöhung 1991;
-16. Verordnung des EFD vom 20. Dezember 199528 über die flexible Arbeitszeit
+14. Verordnung des EFD vom 14. November 198927 über die Arbeit an Bildschirmgeräten;
+15. Verordnung des EFD vom 5. Juni 199128 über die Reallohnerhöhung 1991;
+16. Verordnung des EFD vom 20. Dezember 199529 über die flexible Arbeitszeit
 in der allgemeinen Bundesverwaltung (FLAZV);
-17. Verordnung des EFD vom 18. April 199129 über die Spesenvergütung bei
-dienstlicher Abwesenheit;
-18. Verfügung des EFD vom 26. August 196830 betreffend massgebender Verdienst für die Berechnung der Fürsorgeleistungen des Bundes bei Betriebsunfällen.
-
+15
+16
 17
 18
 19
@@ -1426,8 +1424,10 @@ dienstlicher Abwesenheit;
 27
 28
 29
-30
 
+[AS 1988 387, 1995 5129]
+[AS 1987 988, 1995 5130]
+[AS 1973 263, 1978 2, 1984 259, 1989 1384, 1990 882, 1991 1409, 1994 9, 1995 5131]
 [AS 1990 927]
 [AS 1989 2344]
 [AS 1988 399, 1995 5137]
@@ -1440,15 +1440,17 @@ dienstlicher Abwesenheit;
 [AS 1989 2444]
 [AS 1991 1378]
 [AS 1996 643]
-[AS 1991 1091, 1995 5136]
-[AS 1968 1086]
 
 21
 
 172.220.111.31
-Art. 65
 
 Bundespersonal
+
+17. Verordnung des EFD vom 18. April 199130 über die Spesenvergütung bei
+dienstlicher Abwesenheit;
+18. Verfügung des EFD vom 26. August 196831 betreffend massgebender Verdienst für die Berechnung der Fürsorgeleistungen des Bundes bei Betriebsunfällen.
+Art. 65
 
 Übergangsbestimmung für die Funktionsbewertung
 (Art. 20 BPV)
@@ -1458,7 +1460,7 @@ Die Bewertung der Funktionen nach Artikel 52 Absatz 4 BPV richtet sich sinngemä
 Art. 66
 
 Übergangsbestimmung für die Auszahlung von Fürsorgeleistungen
-nach Artikel 62 der Beamtenordnung 1 vom 10. November 195931
+nach Artikel 62 der Beamtenordnung 1 vom 10. November 195932
 und von Leistungen des Arbeitgebers nach Artikel 63 BPV
 
 1 Bis zur Überführung der Angestellten in die Pensionskasse des Bundes PUBLICA
@@ -1489,10 +1491,14 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
+30
 31
+32
 
 22
 
+[AS 1991 1091, 1995 5136]
+[AS 1968 1086]
 [AS 1959 1103, 1962 279 1229, 1964 595, 1968 111 1655, 1971 70, 1973 133, 1974 1,
 1976 2699, 1977 1413, 1979 1287, 1982 938, 1984 394, 1986 193 2091, 1987 941, 1988
 7, 1989 8 1217, 1990 102 1736, 1991 1075 1078 1145 1380 1642, 1992 3, 1993 820 Anhang Ziff. 1 1565Art. 13 Abs. 1 2812, 1994 2 269 364, 1995 3 3867Anhang Ziff. 8 5067,
@@ -1507,7 +1513,7 @@ Anhang 1
 Ortszuschlag
 1. Grundsatz
 Die Einreihung der Arbeitsorte in die Stufen für den Zeitraum 1989–1993 gilt bis
-auf weiteres.
+auf Weiteres.
 2. Stufen und Beträge des Ortszuschlags
 Stufe 1
 Stufe 2

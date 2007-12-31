@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/485"
 title: "Ordinanza del DFF del 6 dicembre 2001 concernente l'ordinanza sul personale federale (O-OPers)"
 short: "O-OPers"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-485-20060101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-485-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 del DFF concernente l’ordinanza sul personale federale
 (O-OPers)
-del 6 dicembre 2001 (Stato 17 gennaio 2006)
+del 6 dicembre 2001 (Stato 1° gennaio 2008)
 
 Il Dipartimento federale delle finanze
 visto l’articolo 116 capoverso 1 dell’ordinanza del 3 luglio 20011 sul personale
@@ -511,7 +511,8 @@ b.
 
 per il coniuge superstite oppure per il convivente
 1. con diritto alle rendite per superstiti ai sensi della legge del 20 dicembre
-19466 su l’assicurazione per la vecchiaia e i superstiti (LAVS) e dell’INSAI con figli: 100 per cento del guadagno determinante ai sensi
+19466 su l’assicurazione per la vecchiaia e i superstiti (LAVS) e
+dell’INSAI con figli: 100 per cento del guadagno determinante ai sensi
 della lettera a;
 2. con diritto alle rendite per superstiti ai sensi della LAVS e dell’INSAI
 senza figli: 85 per cento del guadagno determinante ai sensi della lettera a;
@@ -827,10 +828,8 @@ a.
 
 matrimonio (compreso il matrimonio civile): 6 giorni lavorativi;
 
-b.
-
-nascita di un figlio proprio (padre): 2 giorni lavorativi;
-
+b.10 nascita di un figlio proprio (congedo paternità): 5 giorni lavorativi, da prendere di seguito o singolarmente, nei sei mesi successivi alla nascita di uno o
+più figli;
 c.
 
 cura di un membro della famiglia colpito improvvisamente da una malattia
@@ -865,6 +864,9 @@ brevi assenze per consultazione del medico o del dentista: il tempo necessario.
 5 In caso di concessione di congedi, in particolare di quelli di più lunga durata e non
 
 pagati, la persona interessata è informata sull’obbligo di mantenimento delle assicurazioni sociali e sono inoltre con essa concordati:
+
+10
+
 a.
 
 le condizioni della ripresa del lavoro;
@@ -876,6 +878,8 @@ il computo o meno del congedo sulla durata dell’impiego;
 c.
 
 la continuazione o meno della previdenza professionale nonché in particolare l’obbligo di versare i contributi.
+
+Nuovo testo giusta il n. I dell’O del DFF del 4 dic. 2007 (RU 2007 6629).
 
 13
 
@@ -983,7 +987,7 @@ di una compagnia aerea IATA;
 c.
 
 se lo esigono motivi impellenti, il servizio competente può autorizzare una
-classe più elevata.10
+classe più elevata.11
 
 2 Con l’autorizzazione del Segretariato generale competente gli impiegati possono
 scegliere per lo stesso percorso un pacchetto diverso da quello proposto dalla Centrale viaggi della Confederazione purché non ne risultino costi supplementari alla
@@ -1008,9 +1012,9 @@ e la partecipazione a conferenze internazionali
 
 ammissibili sul posto.
 
-10
+11
 
-Nuovo testo giusta il n. I dell'O del DFF dell'8 dic. 2005 (RU 2006 17).
+Nuovo testo giusta il n. I dell’O del DFF dell’8 dic. 2005 (RU 2006 17).
 
 15
 
@@ -1019,7 +1023,7 @@ Nuovo testo giusta il n. I dell'O del DFF dell'8 dic. 2005 (RU 2006 17).
 Personale federale
 
 2 È fatto salvo il disciplinamento delle spese ai sensi delle Direttive del Consiglio
-federale del 24 novembre 199911 concernenti l’invio di delegazioni a conferenze
+federale del 24 novembre 199912 concernenti l’invio di delegazioni a conferenze
 internazionali, nonché i relativi lavori preparatori e successivi.
 
 Art. 49
@@ -1069,7 +1073,7 @@ Rimborso di altre spese
 
 I Dipartimenti disciplinano nel proprio settore i rimborsi delle spese:
 
-11
+12
 
 16
 
@@ -1229,7 +1233,7 @@ Computo di redditi provenienti da un’attività lucrativa
 capoverso 1 OPers insieme al reddito da attività lucrativa che l’interessato percepisce dopo la sua uscita dall’Amministrazione federale, ma prima del raggiungimento del 65° anno di età, superano lo stipendio, l’indennità di residenza e gli assegni assicurati di un impiegato paragonabile, le prestazioni della Cassa pensioni sono
 ridotte.
 2 Il reddito da attività lucrativa ai sensi del capoverso 1 è ridotto dell’importo delle
-deduzioni ammesse in virtù dell’ordinanza del DFF del 10 febbraio 199312 sulla
+deduzioni ammesse in virtù dell’ordinanza del DFF del 10 febbraio 199313 sulla
 deduzione delle spese professionali delle persone esercitanti un’attività lucrativa
 dipendente ai fini dell’imposta federale diretta. È possibile rendere forfettario
 l’importo, specialmente in caso di attività lucrativa indipendente.
@@ -1266,7 +1270,7 @@ spese di ottenimento del reddito e i contributi alle assicurazioni sociali e all
 
 sile.
 
-12
+13
 
 RS 642.118.1
 
@@ -1354,25 +1358,24 @@ Art. 64
 Diritto previgente: abrogazione
 
 I seguenti atti legislativi sono abrogati:
-1. Ordinanza del DFF del 5 dicembre 198613 sul computo del tempo di viaggio;
-2. Ordinanza del DFF del 18 dicembre 198714 sui giorni di riposo del personale
+1. Ordinanza del DFF del 5 dicembre 198614 sul computo del tempo di viaggio;
+2. Ordinanza del DFF del 18 dicembre 198715 sui giorni di riposo del personale
 dell’Amministrazione generale della Confederazione;
-3. Ordinanza del DFF del 30 giugno 198715 concernente il reddito determinante e l’obbligo di cessione nel campo di occupazioni accessorie;
-4. Ordinanza del DFF del 21 dicembre 197216 concernente l’indennità di residenza prevista nella legge sull’ordinamento del funzionari federali;
-5. Ordinanza del DFF del 5 maggio 198917 concernente la Commissione peritale incaricata di valutare le funzioni nell’amministrazione generale della
+3. Ordinanza del DFF del 30 giugno 198716 concernente il reddito determinante e l’obbligo di cessione nel campo di occupazioni accessorie;
+4. Ordinanza del DFF del 21 dicembre 197217 concernente l’indennità di residenza prevista nella legge sull’ordinamento del funzionari federali;
+5. Ordinanza del DFF del 5 maggio 198918 concernente la Commissione peritale incaricata di valutare le funzioni nell’amministrazione generale della
 Confederazione (O Commissione I);
-6. Ordinanza del DFF del 1 settembre 198918 della Commissione peritale incaricata di valutare le funzioni superiori (O CFS II);
-7. Ordinanza del DFF del 18 dicembre 198719 sull’indennità per servizio domenicale nei giorni festivi;
-8. Ordinanza del DFF del 4 novembre 199120 concernente il servizio di picchetto nell’amministrazione generale della Confederazione
-9. Ordinanza del DFF del 30 giugno 198721 concernente la gratificazione per
+6. Ordinanza del DFF del 1 settembre 198919 della Commissione peritale incaricata di valutare le funzioni superiori (O CFS II);
+7. Ordinanza del DFF del 18 dicembre 198720 sull’indennità per servizio domenicale nei giorni festivi;
+8. Ordinanza del DFF del 4 novembre 199121 concernente il servizio di picchetto nell’amministrazione generale della Confederazione
+9. Ordinanza del DFF del 30 giugno 198722 concernente la gratificazione per
 anzianità di servizio;
-10. Ordinanza del DFF del 18 dicembre 198722 concernente le vacanze del personale dell’amministrazione generale della Confederazione
-11. Regolamento del DFF del 3 febbraio 199723 dell’istanza paritetica di ricorso
+10. Ordinanza del DFF del 18 dicembre 198723 concernente le vacanze del personale dell’amministrazione generale della Confederazione
+11. Regolamento del DFF del 3 febbraio 199724 dell’istanza paritetica di ricorso
 conformemente all’ordinamento dei funzionari;
-12. Ordinanza del DFF del 13 settembre 199324 sull’assunzione temporanea di
+12. Ordinanza del DFF del 13 settembre 199325 sull’assunzione temporanea di
 ex apprendisti;
 
-13
 14
 15
 16
@@ -1384,6 +1387,7 @@ ex apprendisti;
 22
 23
 24
+25
 
 [RU 1987 25, 1995 5128]
 [RU 1988 387, 1995 5129]
@@ -1405,17 +1409,17 @@ ex apprendisti;
 
 Personale federale
 
-13. Ordinanza del DFF del 17 febbraio 196025 concernente il servizio medico
+13. Ordinanza del DFF del 17 febbraio 196026 concernente il servizio medico
 dell’amministrazione generale della Confederazione;
-14. Ordinanza del DFF del 14 novembre 198926 sul lavoro allo schermo visualizzatore;
-15. Ordinanza del DFF del 5 giugno 199127 sull’aumento del salario reale del
+14. Ordinanza del DFF del 14 novembre 198927 sul lavoro allo schermo visualizzatore;
+15. Ordinanza del DFF del 5 giugno 199128 sull’aumento del salario reale del
 personale federale nel 1991;
-16. Ordinanza del DFF del 20 dicembre 199528 concernenti differenti forme di
+16. Ordinanza del DFF del 20 dicembre 199529 concernenti differenti forme di
 durata del lavoro nell’Amministrazione generale della Confederazione
 (OFDL);
-17. Ordinanza del DFF del 18 aprile 199129 concernente le indennità per assenze
+17. Ordinanza del DFF del 18 aprile 199130 concernente le indennità per assenze
 di servizio;
-18. Ordinanza del DFF del 26 agosto 196830 concernente il guadagno determinante per il calcolo delle prestazioni assistenziali della Confederazione in
+18. Ordinanza del DFF del 26 agosto 196831 concernente il guadagno determinante per il calcolo delle prestazioni assistenziali della Confederazione in
 caso d’infortunio di servizio.
 Art. 65
 
@@ -1428,7 +1432,7 @@ Art. 66
 
 Disposizioni transitorie per il pagamento delle misure di previdenza
 in virtù dell’articolo 62 del regolamento dei funzionari del
-10 novembre 195931 e delle prestazioni del datore di lavoro
+10 novembre 195932 e delle prestazioni del datore di lavoro
 in virtù dell’articolo 63 OPers
 
 1 Fino al momento del passaggio degli impiegati nella Cassa pensioni della Confede-
@@ -1438,13 +1442,13 @@ o i suoi superstiti hanno diritto in caso di infortunio professionale o di malat
 pensioni della Confederazione.
 2 Il datore di lavoro rimborsa alla Cassa Pensioni le prestazioni fornite.
 
-25
 26
 27
 28
 29
 30
 31
+32
 
 22
 
