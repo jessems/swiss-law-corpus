@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "143.23"
-title: "Regierungsbeschluss über die Besoldungsansätze für das Staatspersonal im Jahr 2007"
+title: "Regierungsbeschluss über die Besoldungsansätze für das Staatspersonal im Jahr 2008"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/78111/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/78115/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15676"
 format: "pdf"
 ---
@@ -12,9 +12,9 @@ format: "pdf"
 143.23
 
 Regierungsbeschluss über die Besoldungsansätze für das
-Staatspersonal im Jahr 2007
-vom 5. Dezember 2006 1
-Die Regierung des Kantons St.Gallen
+Staatspersonal im Jahr 2008
+vom 4. Dezember 2007 1
+Die Regierung des Kanstons St.Gallen
 erlässt
 in Anwendung von Art. 21 Abs. 2 der Besoldungsverordnung vom
 27. Februar 19962
@@ -23,32 +23,30 @@ als Beschluss:
 Art. 1.
 1 Die Jahresbesoldungen gemäss Besoldungsverordnung sowie
 Entschädigungen und Zulagen nach Art. 10 der Besoldungsverordnung
-werden um 1,7 Prozent erhöht.3
+werden um 1,6 Prozent erhöht.3
 Art. 2.
-1 Die Ansätze der Sozialzulagen (Kinder-, Geburts- und Familienzulage4) und
-der Inkonvenienzzulagen bleiben unverändert.
+1 Die Ansätze der Geburts- und Familienzulage bleiben unverändert. Die
+Kinder- und Ausbildungszulagen werden auf 1. Januar 2008 angepasst.
 Art. 3.
 1 Der Regierungsbeschluss über die Besoldungsansätze für das Staatspersonal
-im Jahr 2006 vom 6. Dezember 20055 wird aufgehoben.
+im Jahr 2007 vom 5. Dezember 20064 wird aufgehoben.
 Art. 4.
-1 Dieser Regierungsbeschluss wird ab 1. Januar 2007 angewendet.
+1 Dieser Regierungsbeschluss wird ab 1. Januar 2008 angewendet.
 Die Präsidentin der Regierung:
-Karin Keller-Sutter
+lic. phil. Kathrin Hilber
 Der Staatssekretär:
-lic.iur. Martin Gehrer
+lic. iur. Martin Gehrer
+Anhang
 
-Anhan
-Besoldungstabelle für das Jahr 2007
-nach Art. 2 ff. der Besoldungsverordnung6 sowie in Anwendung des
+Besoldungstabelle für das Jahr 2008
+nach Art. 2 ff. der Besoldungsverordnung5 sowie in Anwendung des
 Regierungsbeschlusses über die Besoldungsansätze für das Staatspersonal im
-Jahr 2007 vom 5. Dezember 2006.
+Jahr 2008 vom 4. Dezember 2007.
 
 1.Ansätze der Besoldungsklassen
-Klasse Grundbesoldung
+Grundbesoldung
 (ohne 13. Monatsgehalt)
-
-Jahresbesoldung
-(mit 13. Monatsgehalt)
+Klasse
 
 1
 2
@@ -70,111 +68,103 @@ Jahresbesoldung
 18
 19
 20
+
+Jahresbesoldung
+(mit 13. Monatsgehalt)
+
+Fr.
+
+28 957.20
+31 076.40
+33 200.40
+35 266.80
+37 336.80
+39 654.41 978.40
+44 302.80
+46 624.80
+49 246.80
+52 125.60
+54 748.80
+57 325.20
+59 410.80
+62 004.64 591.20
+67 693.20
+71 050.80
+74 421.60
+77 784.-
+
+bis 35 613.60
+bis 38 222.40
+bis 40 834.80
+bis 43 378.80
+bis 45 922.80
+bis 48 774.bis 51 634.80
+bis 54 493.20
+bis 57 343.20
+bis 60 573.60
+bis 64 112.40
+bis 67 342.80
+bis 70 509.60
+bis 73 075.20
+bis 76 262.40
+bis 79 446.bis 83 264.40
+bis 87 392.40
+bis 91 538.40
+bis 95 674.80
+
+Fr.
+
+31 370.30
+33 666.10
+35 967.10
+38 205.70
+40 448.20
+42 958.50
+45 476.60
+47 994.70
+50 510.20
+53 350.70
+56 469.40
+59 311.20
+62 102.30
+64 361.70
+67 171.69 973.80
+73 334.30
+76 971.70
+80 623.40
+84 266.-
+
+bis 38 581.40
+bis 41 407.60
+bis 44 237.70
+bis 46 993.70
+bis 49 749.70
+bis 52 838.50
+bis 55 937.70
+bis 59 034.30
+bis 62 121.80
+bis 65 621.40
+bis 69 455.10
+bis 72 954.70
+bi9s 76 385.40
+bis 79 164.80
+bis 82 617.60
+bis 86 066.50
+bis 90 203.10
+bis 94 675.10
+bis 99 166.60
+bis 103 647.70
+
 21
+
+81 403.20
+
+bis 100 125.60 88 186.80
+
+bis 108 469.40
+
 22
-
-30'875.00
-33'134.40
-35'399.00
-37'602.50
-39'809.90
-42'281.20
-44'759.00
-47'238.10
-49'713.30
-52'509.60
-55'578.90
-58'376.50
-61'123.40
-63'346.40
-66'111.50
-68'870.10
-72'178.60
-75'758.80
-79'352.00
-82'937.40
-86'797.10
-90'660.70
-
-28'500.00
-30'585.60
-32'676.00
-34'710.00
-36'747.60
-39'028.80
-41'316.00
-43'604.40
-45'889.20
-48'470.40
-51'303.60
-53'886.00
-56'421.60
-58'473.60
-61'026.00
-63'572.40
-66'626.40
-69'931.20
-73'248.00
-76'557.60
-80'120.40
-83'686.80
-
-bis 35'052.00
-bis 37'618.80
-bis 40'190.40
-bis 42'694.80
-bis 45'198.00
-bis 48'004.80
-bis 50'820.00
-bis 53'634.00
-bis 56'439.60
-bis 59'618.40
-bis 63'102.00
-bis 66'280.80
-bis 69'398.40
-bis 71'923.20
-bis 75'060.00
-bis 78'193.20
-bis 81'951.60
-bis 86'014.80
-bis 90'096.00
-bis 94'166.40
-bis 98'547.60
-bis 102'934.80
-
-bis 37'973.00
-bis 40'753.70
-bis 43'539.60
-bis 46'252.70
-bis 48'964.50
-bis 52'005.20
-bis 55'055.00
-bis 58'103.50
-bis 61'142.90
-bis 64'586.60
-bis 68'360.50
-bis 71'804.20
-bis 75'181.60
-bis 77'916.80
-bis 81'315.00
-bis 84'709.30
-bis 88'780.90
-bis 93'182.70
-bis 97'604.00
-bis 102'013.60
-bis 106'759.90
-bis 111'512.70
-
 23
-
-87'510.00
-
-bis 107'635.20
-
-94'802.50
-
-bis 116'604.80
-
 24
 25
 26
@@ -190,88 +180,94 @@ bis 116'604.80
 36
 37
 
-91'326.00
-95'148.00
-99'472.80
-104'062.80
-108'902.40
-113'733.60
-118'828.80
-123'922.80
-161'815.20
-171'210.00
-180'610.80
-190'005.60
-199'394.40
-208'796.40
+85 027.20
+88 911.60
+92 788.80
+96 672.101 065.20
+105 728.40
+110 646.115 554.120 730.80
+125 906.40
+164 404.80
+173 950.80
+183 501.60
+193 046.40
+202 586.40
+212 138.40
 
-bis 112'329.60
-bis 117'032.40
-bis 122'352.00
-bis 127'993.20
-bis 133'951.20
-bis 139'893.60
-bis 146'157.60
-bis 152'422.80
+bis 104 582.40
+bis 109 358.40
+bis 114 128.40
+bis 118 905.60
+bis 124 310.40
+bis 130 042.80
+bis 136 095.60
+bis 142 132.80
+bis 148 497.60
+bis 154 862.40
 
-98'936.50
-103'077.00
-107'762.20
-112'734.70
-117'977.60
-123'211.40
-128'731.20
-134'249.70
-175'299.80
-185'477.50
-195'661.70
-205'839.40
-216'010.60
-226'196.10
+bis 113 297.60
+bis 118 471.60
+bis 123 639.10
+bis 128 814.40
+bis 134 669.60
+bis 140 879.70
+bis 147 436.90
+bis 153 977.20
+bis 160 872.40
+bis 167 767.60
 
-bis 121'690.40
-bis 126'785.10
-bis 132'548.00
-bis 138'659.30
-bis 145'113.80
-bis 151'551.40
-bis 158'337.40
-bis 165'124.70
+92 112.80
+96 320.90
+100 521.20
+104 728.109 487.30
+114 539.10
+119 866.50
+125 183.50
+130 791.70
+136 398.60
+178 105.20
+188 446.70
+198 793.40
+209 133.60
+219 468.60
+229 816.60
 
 2.Sozialzulagen
 Fr.
 
-Jährliche Familienzulage
-Jährliche Kinder- und
-Ausbildungszulage
-für in der Schweiz wohnhafte Kinder7
+Jährliche Familienzulage (Härtefallregelung)
+Jährliche Kinderzulage für in der Schweiz wohnhafte Kinder6
 
-Geburtszulage
-
-2520.00
+2520.-
 
 für das erste und das zweite Kind je
+für das dritte und jedes weitere Kind je
+Jährliche Ausbildungszulage für in der Schweiz wohnhafte Kinder7
 
-2336.40
+2400.2816.40
 
-für das dritte und jedes weitere Kind
-je
+für jedes Kind je
+Geburtszulage
 
-2816.40
-1360.00
+3000.1360.-
 
-1 In Vollzug ab 1. Januar 2007.
+1 In Vollzug ab 1. Januar 2008.
 2 sGS 143.2.
-3 Ausgeglichener Indexstand 106,6 Punkte (Basis Mai 2000 = 100
+3 Ausgeglichener Indexstand 102,9 Punkte (Basis Dezember 2005 = 100
 Indexpunkte).
-4 Betrifft Härtefallfamilienzulage, vgl. VIII. Nachtrag zur
-Besoldungsverordnung (BesV) mit Vollzugsbeginn 1. Januar 2007.
-5 nGS 40-66 (sGS 143.23).
-6 sGS 143.2.
+4 nGS 41-67 (sGS 143.23).
+5 sGS 143.2.
+6 Sonderregelung für Kinderzulagen für Kinder im Ausland gemäss KZG;
+Ausbildungszulagen für Kinder mit Wohnsitz im Ausland werden
+ausgerichtet, wenn sie in einem Staat wohnen, der Mitglied der Europäischen
+Freihandelsassoziation ist, oder in einem Staat wohnen, für den das
+Abkommen der Schweizerischen Eidgenossenschaft einerseits und der
+Europäischen Gemeinschaft sowie ihren Mitgliedstaaten anderseits über die
+Freizügigkeit gilt.
 7 Sonderregelung für Kinderzulagen für Kinder im Ausland gemäss KZG;
 Ausbildungszulagen für Kinder mit Wohnsitz im Ausland werden
 ausgerichtet, wenn sie in einem Staat wohnen, der Mitglied der Europäischen
-Freihandelsassoziation ist oder in einem Staat wohnen, für den das
-Abkommen der Schweizerischen Eidge-nossenschaft einerseits und der
+Freihandelsassoziation ist, oder in einem Staat wohnen, für den das
+Abkommen der Schweizerischen Eidgenossenschaft einerseits und der
 Europäischen Gemeinschaft sowie ihren Mitgliedstaaten anderseits über die
 Freizügigkeit gilt.
