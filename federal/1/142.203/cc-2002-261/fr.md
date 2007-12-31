@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/261"
 title: "Ordonnance du 22 mai 2002 sur la libre circulation des personnes entre la Suisse et l'Union européenne et ses États membres, entre la Suisse et le Royaume-Uni, ainsi qu'entre les États membres de l'Association européenne de libre-échange (Ordonnance sur la libre circulation des personnes, OLCP)"
 short: "OLCP"
 lang: "fr"
-version: "2007-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20070601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20070601-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,18 +21,19 @@ ainsi qu’entre les Etats membres de l’Association européenne
 de libre-échange
 (Ordonnance sur l’introduction de la libre circulation des personnes,
 OLCP)
-du 22 mai 2002 (Etat le 1er juin 2007)
+du 22 mai 2002 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
-vu les art. 18, al. 4, et 25, al. 1, de la loi fédérale du 26 mars 1931 sur le séjour et
-l’établissement des étrangers (LSEE)1,
-en application de l’accord du 21 juin 1999 entre la Confédération suisse, d’une part,
-et la Communauté européenne et ses Etats membres, d’autre part, sur la libre
-circulation des personnes (accord sur la libre circulation des personnes)2,
+vu la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)1
+et en application de l’accord du 21 juin 1999 entre la Confédération suisse,
+d’une part, et la Communauté européenne et ses Etats membres, d’autre part,
+sur la libre circulation des personnes (accord sur la libre circulation des personnes)2,
 du protocole du 26 octobre 2004 relatif à l’extension de l’accord sur la libre
-circulation des personnes aux nouveaux Etats membres de la CE3,
-et de l’accord du 21 juin 2001 amendant la Convention du 4 janvier 1960 instituant
-l’Association européenne de libre-échange (Convention instituant l’AELE)4,5
+circulation des personnes aux nouveaux Etats membres de la Communauté
+européenne3,
+ainsi que de l’accord du 21 juin 20014 amendant la Convention du 4 janvier 1960
+instituant l’Association européenne de libre-échange (Convention instituant
+l’AELE)5,6
 arrête:
 
 Section 1
@@ -54,10 +55,12 @@ RS 0.142.112.681
 3
 RO 2006 995
 4
-RS 0.632.31
+RO 2003 2685
 5
-Nouvelle teneur selon le ch. I de l’O du 2 nov. 2005, en vigueur depuis le 1er avril 2006
-(RO 2006 923).
+RS 0.632.31
+6
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5533).
 
 1
 
@@ -70,9 +73,9 @@ Champ d’application
 
 1 La présente ordonnance s’applique aux ressortissants des Etats membres de la
 
-Communauté européenne (ressortissants de la CE)6 et aux ressortissants de la Norvège, de l’Islande et de la Principauté de Liechtenstein en tant que ressortissants des
+Communauté européenne (ressortissants de la CE)7 et aux ressortissants de la Norvège, de l’Islande et de la Principauté de Liechtenstein en tant que ressortissants des
 Etats membres de l’Association européenne de libre-échange (ressortissants de
-l’AELE)7.8
+l’AELE)8.9
 2 Elle s’applique aussi aux membres de leur famille qui, indépendamment de leur
 
 nationalité, ont, conformément aux dispositions sur le regroupement familial de
@@ -81,34 +84,36 @@ l’AELE, l’autorisation de séjourner en Suisse.
 3 Elle s’applique aux personnes qui, indépendamment de leur nationalité, sont déta-
 
 chées par des sociétés constituées conformément à la législation de l’un des Etats
-membres de la Communauté européenne (CE)9 ou de l’Association européenne de
+membres de la Communauté européenne (CE)10 ou de l’Association européenne de
 libre-échange (AELE) et ayant leur siège statutaire, leur administration centrale ou
 leur établissement principal sur le territoire de la CE ou de l’AELE en vue de fournir
 une prestation de services en Suisse et qui ont été intégrées auparavant dans le
-marché régulier du travail de l’un des Etats membres de la CE ou de l’AELE.10
-Art. 3
+marché régulier du travail de l’un des Etats membres de la CE ou de l’AELE.11
+Art. 312
 
 Exceptions au champ d’application
 
 1 La présente ordonnance ne s’applique ni aux ressortissants de la CE et de l’AELE
 
-ni aux membres de leur famille qui tombent sous le coup de la réglementation de
-l’art. 4, al. 1, let. a à d, et al. 2 et 3, de l’ordonnance du 6 octobre 1986 limitant le
-nombre des étrangers (OLE)11.
-2 ...12
-3 Les dispositions afférentes aux nombres maximums, à la priorité des travailleurs
+ni aux membres de leur famille qui entrent dans le champ d’application de l’art. 43,
+al. 1, let. a à d, 2 et 3 de l’ordonnance du 24 octobre 2007 relative à l’admission, au
+séjour et à l’exercice d’une activité lucrative (OASA)13.
+2 Les dispositions afférentes aux nombres maximums, à la priorité des travailleurs
 
 indigènes et au contrôle des conditions de salaire et de travail figurant dans le protocole du 26 octobre 2004 relatif à l’extension de l’accord sur la libre circulation des
-
-6
+personnes aux nouveaux Etats membres de la CE14 ne s’appliquent pas aux ressortissants de l’Estonie, de la Lettonie, de la Lituanie, de la Pologne, de la Slovénie, de
+la Hongrie, de la Slovaquie et de la République tchèque (nouveaux Etats membres
 
 7
+
 8
 9
-
 10
+
 11
 12
+13
+14
 
 2
 
@@ -123,16 +128,19 @@ Les 25 Etats membres au moment de la signature du prot. du 26 oct. 2004 relatif 
 l’extension de l’ac. sur la libre circulation des personnes aux nouveaux Etats
 membres de la CE, sauf indication contraire.
 Nouvelle teneur selon le ch. I de l’O du 2 mai 2007 (RO 2007 2231).
-RS 823.21
-Abrogé par le ch. I de l’O du 2 mai 2007 (RO 2007 2231).
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5533).
+RS 142.201
+Nouveaux Etats-membres au moment de la signature du protocole du 26 octobre 2004
+relatif à l’extension de l’accord sur la libre circulation des personnes aux nouveaux Etats
+membres de la CE, sans Malte et Chypre.
 
 Introduction de la libre circulation des personnes
 
 142.203
 
-personnes aux nouveaux Etats membres de la CE ne s’appliquent pas aux ressortissants d’Estonie, de Lettonie, de Lituanie, de Pologne, de Slovénie, de Hongrie, de
-Slovaquie et de la République tchèque (nouveaux Etats membres de la CE)13, qui
-tombent sous le coup de la réglementation de l’ art. 4, al. 1, let. e à g, OLE.14
+de la CE), qui tombent sous le coup de la réglementation de l’art. 43, al. 1, let. e à h,
+OASA.
 
 Section 2
 
@@ -169,9 +177,6 @@ ainsi que de l’AELE qui exercent une activité lucrative en Suisse dont la dur
 dépasse pas trois mois au total par année civile n’ont pas besoin d’une autorisation
 de séjour de courte durée CE/AELE.20
 
-13
-
-14
 15
 16
 17
@@ -179,11 +184,6 @@ de séjour de courte durée CE/AELE.20
 19
 20
 
-Nouveaux Etats membres au moment de la signature du prot. du 26 oct. 2004 relatif
-à l’extension de l’accord sur la libre circulation des personnes aux nouveaux Etats
-membres de la CE, sans Malte et Chypre.
-Introduit par le ch. I de l’O du 2 nov. 2005, en vigueur depuis le 1er avril 2006
-(RO 2006 923).
 Nouvelle teneur selon le ch. I de l’O du 2 mai 2007 (RO 2007 2231).
 Etats membres au moment de la signature de l’ac. du 21 juin 1999 sur la libre
 circulation des personnes.
@@ -197,7 +197,7 @@ ch. I de l’O du 2 nov. 2005, en vigueur depuis le 1er avril 2006 (RO 2006 923)
 3
 
 142.203
-Art. 5
+Art. 521
 
 Droit de cité. Etablissement. Séjour
 
@@ -205,8 +205,8 @@ Autorisation d’établissement CE/AELE
 
 Les ressortissants de la CE et de l’AELE ainsi que les membres de leur famille
 reçoivent une autorisation d’établissement CE/AELE de durée indéterminée sur la
-base des art. 6 LSEE et 11 du règlement d’exécution du 1er mars 1949 de la loi fédérale sur le séjour et l’établissement des étrangers (RSEE)21 ainsi qu’en conformité
-avec les conventions d’établissement conclues par la Suisse.
+base de l’art. 34 LEtr et des art. 60 à 63 OASA22 ainsi qu’en conformité avec les
+conventions d’établissement conclues par la Suisse.
 Art. 6
 
 Livrets
@@ -220,61 +220,75 @@ en vertu de l’accord sur la libre circulation des personnes ou de la Conventio
 à des fins de contrôle pour une période de cinq ans. Son détenteur le remettra à
 l’autorité compétente en vue de sa prolongation deux semaines avant l’échéance de
 ce délai.
-3 L’art. 13 RSEE22 est applicable.
+3 L’établissement et la présentation des livrets pour étrangers sont régis par les
+
+art. 71 et 72 OASA23.24
 
 Section 3
 
 Entrée, procédures de déclaration et d’autorisation
 
-Art. 7
+Art. 725
 
 Procédure de visas
-(art. 1 de l’annexe I de l’ac. sur la libre circulation des personnes et art. 1 de l’appendice 1 de
-l’annexe K de la conv. instituant l’AELE)
+(art. 1 de l’annexe I de l’ac. sur la libre circulation des personnes et art. 1 de l’annexe K
+de la Conv. instituant l’AELE)
 
 Les membres de la famille d’un ressortissant de la CE ou de l’AELE et les prestataires de services selon l’art. 2, al. 3, qui ne sont pas ressortissants d’un Etat membre
 de la CE ou de l’AELE, sont soumis aux dispositions relatives à l’obligation du visa
-visées aux art. 3 et 4 de l’ordonnance du 14 janvier 1998 concernant l’entrée et la
-déclaration d’arrivée des étrangers23. Le visa leur sera délivré si les conditions requises pour la délivrance d’une autorisation de séjour de courte durée ou de séjour
-CE/AELE selon l’accord sur la libre circulation des personnes ou selon la Convention instituant l’AELE sont remplies.
+prévues aux art. 4 et 5 de l’ordonnance du 24 octobre 2007 sur la procédure d’entrée
+et de visas26. Le visa leur sera délivré si les conditions requises pour la délivrance
+d’une autorisation de séjour de courte durée ou de séjour CE/AELE selon l’accord
+sur la libre circulation des personnes ou selon la Convention instituant l’AELE sont
+remplies.
 
 21
 22
 23
+24
+25
+26
 
 4
 
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5533).
 RS 142.201
 RS 142.201
-RS 142.211
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5533).
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5533).
+RS 142.204
 
 Introduction de la libre circulation des personnes
 
-Art. 824
+Art. 827
 
 142.203
 
-Assurance d’autorisation de séjour
-(art. 1, al. 1, et 27, al. 2, de l’annexe I, en relation avec l’art. 10, al. 2a, de l’ac. sur la libre
-circulation des personnes)
+Assurance d’autorisation
+(art. 1, al. 1 et art. 27, al. 2, de l’annexe I en relation avec l’art. 10, al. 2a,
+de l’ac. sur la libre circulation des personnes)
 
-Pour entrer en Suisse en vue d’y exercer une activité lucrative soumise à autorisation, les ressortissants des nouveaux Etats membres de la CE peuvent demander une
-assurance au sens des dispositions de l’ordonnance du 19 janvier 1965 concernant
-l’assurance d’autorisation de séjour pour prise d’emploi25.
+Pour entrer en Suisse en vue d’y exercer une activité lucrative soumise à autorisation
+CE/AELE, les ressortissants des nouveaux Etats membres de la CE peuvent demander une assurance d’autorisation (art. 5 OASA28).
 Art. 9
 
-Procédure de déclaration d’entrée et d’autorisation
+Procédure de déclaration d’arrivée et d’autorisation29
 (art. 2, al. 4, de l’annexe I de l’ac. sur la libre circulation des personnes et art. 2, al. 4,
 de l’appendice 1 de l’annexe K de la conv. instituant l’AELE)
 
-1 Les obligations et les délais prévus aux art. 2 et 3 LSEE, aux art. 1 et 2 RSEE26, à
+1 La procédure de déclaration d’arrivée et la procédure d’autorisation sont régies par
 
-l’art. 6 de la loi fédérale du 8 octobre 1999 sur les travailleurs détachés27 et à l’art. 6
-de l’ordonnance du 21 mai 2003 sur les travailleurs détachés en Suisse (Odét)28
-s’appliquent à la procédure de déclaration d’entrée et d’autorisation.29
-2 L’art. 5 de l’ordonnance SYMIC du 12 avril 200630 régit l’annonce des données
+les art. 10 à 13 et 15 LEtr ainsi que les art. 9, 10, 12, 13, 15 et 16 OASA30. En cas de
+prise d’emploi sur le territoire suisse ne dépassant pas trois mois par année civile ou
+de services fournis par un prestataire indépendant pendant 90 jours ouvrables au plus
+par année civile, la procédure de déclaration d’arrivée au sens de l’art. 6 de la loi
+fédérale du 8 octobre 1999 sur les travailleurs détachés31 et de l’art. 6 de l’ordonnance du 21 mai 2003 sur les travailleurs détachés en Suisse32 s’applique par analogie.33
+2 L’art. 5 de l’ordonnance SYMIC du 12 avril 200634 régit l’annonce des données
 
-personnelles par les cantons et les communes.31
+personnelles par les cantons et les communes.35
 3 Les frontaliers sont tenus d’annoncer tout changement d’emploi à l’autorité com-
 
 pétente de leur lieu de travail.
@@ -282,21 +296,6 @@ pétente de leur lieu de travail.
 
 à l’autorité compétente de leur lieu de résidence. L’al. 1 est applicable par analogie.
 
-Section 4
-Séjour avec exercice d’une activité lucrative
-(nouveaux Etats membres de la CE)32
-Art. 1033
-
-Imputation sur les nombres maximums
-(art. 10 de l’ac. sur la libre circulation des personnes
-
-Il n’y a pas imputation sur les nombres maximums fixés dans l’accord sur la libre
-circulation des personnes lorsque les ressortissants des nouveaux Etats membres de
-la CE:
-
-24
-25
-26
 27
 28
 29
@@ -304,19 +303,22 @@ la CE:
 31
 32
 33
+34
+35
 
-Nouvelle teneur selon le ch. I de l’O du 2 mai 2007 (RO 2007 2231).
-RS 142.261
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5533).
+RS 142.201
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5533).
 RS 142.201
 RS 823.20
 RS 823.201
-Nouvelle teneur selon le ch. I de l’O du 18 fév. 2004, en vigueur depuis le 1er juin 2004
-(RO 2004 1569).
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5533).
 RS 142.513
 Nouvelle teneur selon le ch. 2 de l’annexe 3 à l’O du 12 avril 2006 sur le système
 d’information central sur la migration, en vigueur depuis le 29 mai 2006 (RS 142.513).
-Nouvelle teneur selon le ch. I de l’O du 2 mai 2007 (RO 2007 2231).
-Nouvelle teneur selon le ch. I de l’O du 2 mai 2007 (RO 2007 2231).
 
 5
 
@@ -324,6 +326,17 @@ Nouvelle teneur selon le ch. I de l’O du 2 mai 2007 (RO 2007 2231).
 
 Droit de cité. Etablissement. Séjour
 
+Section 4
+Séjour avec exercice d’une activité lucrative
+(nouveaux Etats membres de la CE)36
+Art. 1037
+
+Imputation sur les nombres maximums
+(art. 10 de l’ac. sur la libre circulation des personnes
+
+Il n’y a pas imputation sur les nombres maximums fixés dans l’accord sur la libre
+circulation des personnes lorsque les ressortissants des nouveaux Etats membres de
+la CE:
 a.
 
 ne sont pas entrés en Suisse et ont renoncé à y travailler;
@@ -333,7 +346,7 @@ b.
 ont quitté la Suisse dans les 90 jours ouvrables qui ont suivi le début de
 l’activité lucrative.
 
-Art. 1134
+Art. 1138
 
 Nombres maximums
 
@@ -343,71 +356,75 @@ nouveaux Etats membres de la CE.
 Art. 12
 
 Exceptions aux nombres maximums
-(art. 10, al. 3a et 4a, et 13 de l’ac. sur la libre circulation des personnes)35
+(art. 10, al. 3a et 4a, et 13 de l’ac. sur la libre circulation des personnes)39
 
-1 Les exceptions sont régies par les art. 12, al. 2, et 13, OLE36.
+1 Les exceptions prévues dans la LEtr et dans l’OASA40 s’appliquent par analogie
+
+aux nombres maximums pour les ressortissants des nouveaux Etats membres de la
+CE.41
 2 Les autorisations de séjour CE/AELE qui sont délivrées aux ressortissants des
 
 nouveaux Etats membres de la CE en vertu de l’art. 27, al. 3, let. a, de l’annexe I de
 l’accord sur la libre circulation des personnes ne sont pas imputées sur les nombres
-maximums.37
+maximums.42
 3 Les ressortissants des nouveaux Etats membres de la CE qui, en tant que docto-
 
 rants ou post-doctorants, exercent une activité lucrative dans une université, une
-haute école ou une haute école spécialisée suisse ne sont pas imputés sur les nombres maximums même s’ils changent d’emploi ou de profession.38
-4 Les citoyens liechtensteinois ne sont pas imputés sur les nombres maximums.39
-5 Les ressortissants des nouveaux Etats membres de la CE peuvent être admis pour
-
-une durée maximale de quatre mois sans imputation sur les nombres maximums
-dans la mesure où ils remplissent les conditions en matière de qualification figurant
-à l’art. 8, al. 2 et 3, OLE. Si tel n’est pas le cas, ils peuvent être admis dans les
-limites du contingent40 réservé aux autorisations de courte durée.41
-
-34
-35
+haute école ou une haute école spécialisée suisse ne sont pas imputés sur les nombres maximums même s’ils changent d’emploi ou de profession.43
+4 Les citoyens liechtensteinois ne sont pas imputés sur les nombres maximums.44
 36
 37
 38
 39
 40
 41
+42
+43
+44
 
 6
 
 Nouvelle teneur selon le ch. I de l’O du 2 mai 2007 (RO 2007 2231).
 Nouvelle teneur selon le ch. I de l’O du 2 mai 2007 (RO 2007 2231).
-RS 823.21
+Nouvelle teneur selon le ch. I de l’O du 2 mai 2007 (RO 2007 2231).
+Nouvelle teneur selon le ch. I de l’O du 2 mai 2007 (RO 2007 2231).
+RS 142.201
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5533).
 Nouvelle teneur selon le ch. I de l’O du 2 mai 2007 (RO 2007 2231).
 Introduit par le ch. I de l’O du 18 fév. 2004 (RO 2004 1569). Nouvelle teneur selon le
 ch. I de l’O du 2 mai 2007 (RO 2007 2231).
 Introduit par le ch. II de l’O du 10 déc. 2004 (RO 2004 5397). Nouvelle teneur selon le
 ch. I de l’O du 2 mai 2007 (RO 2007 2231).
-Contingents selon l’art. 10 al. 3a et 4a de l’ac. du 21 juin 1999 sur la libre circulation des
-personnes.
-Introduit par le ch. I de l’O du 2 nov. 2005, en vigueur depuis le 1er avril 2006
-(RO 2006 923).
 
 Introduction de la libre circulation des personnes
+
+142.203
+
+5 Les ressortissants des nouveaux Etats membres de la CE peuvent être admis pour
+
+une durée maximale de quatre mois sans imputation sur les nombres maximums
+d’autorisations de courte durée dans la mesure où ils remplissent les conditions en
+matière de qualification figurant à l’art. 23 LEtr.45 Si tel n’est pas le cas, ils peuvent
+être admis dans les limites du contingent46 réservé aux autorisations de courte
+durée.47
 
 Section 5
 
 Prestations de services transfrontaliers
 
-Art. 1342
+Art. 1348
 
 Services fournis dans le cadre d’un accord sur les services
-
-142.203
-
 (art. 5 de l’ac. sur la libre circulation des personnes et art. 5 de l’annexe K
 de la conv. instituant l’AELE)
 
 Les personnes qui fournissent des services transfrontaliers dans le cadre d’un accord
-sur les services passé entre la Suisse et la CE43 ou entre les Etats membres de
+sur les services passé entre la Suisse et la CE49 ou entre les Etats membres de
 l’AELE n’ont pas besoin d’une autorisation de séjour de courte durée CE/AELE si
 leur séjour n’excède pas 90 jours ouvrables par année civile. Si la prestation de services dépasse 90 jours ouvrables, elles obtiennent une autorisation de séjour de
 courte durée ou de séjour CE/AELE pour la durée de la prestation de services.
-Art. 1444
+Art. 1450
 
 Prestations de services de 90 jours ouvrables au maximum
 
@@ -424,27 +441,35 @@ en vue de fournir une prestation de services en Suisse, ont besoin d’une autor
 de séjour de courte durée CE/AELE si ces prestations touchent les secteurs des
 services annexes à la culture et aménagement des paysages, de la construction et des
 branches qui y sont liées, de la surveillance et de la sécurité ou du nettoyage industriel. L’autorisation est octroyée si la priorité des travailleurs indigènes, le contrôle
-des conditions de salaire et de travail ainsi que les exigences en matière de qualification figurant à l’art. 8, al. 3, OLE45 sont respectés.
 
-42
-43
-44
 45
+46
+47
+48
+49
+50
 
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5533).
+Contingents selon l’art. 10 al. 3a et 4a de l’ac. du 21 juin 1999 sur la libre circulation des
+personnes.
+Introduit par le ch. I de l’O du 2 nov. 2005, en vigueur depuis le 1er avril 2006
+(RO 2006 923).
 Nouvelle teneur selon le ch. I de l’O du 18 fév. 2004, en vigueur depuis le 1er juin 2004
 (RO 2004 1569).
 Etats membres au moment de la signature de l’ac. du 21 juin 1999 sur la libre circulation
 des personnes.
 Nouvelle teneur selon le ch. I de l’O du 2 nov. 2005, en vigueur depuis le 1er avril 2006
 (RO 2006 923).
-RS 823.21
 
 7
 
 142.203
-Art. 15
 
 Droit de cité. Etablissement. Séjour
+
+des conditions de salaire et de travail ainsi que les exigences en matière de qualification figurant à l’art. 23 LEtr sont respectés.51
+Art. 15
 
 Prestations de services de plus de 90 jours ouvrables
 (art. 20 de l’annexe I de l’ac. sur la libre circulation des personnes et art. 19
@@ -454,7 +479,7 @@ de l’appendice 1 de l’annexe K de la conv. instituant l’AELE)
 de services dépasse 90 jours ouvrables, une autorisation de séjour de courte durée ou
 de séjour CE/AELE peut être accordée à des ressortissants de la CE et de l’AELE,
 au sens de l’art. 4, pour la durée de la prestation de services.
-2 L’admission est régie par les dispositions de la LSEE, du RSEE46 et de l’OLE47.48
+2 L’admission est régie par les dispositions de la LEtr et de l’OASA52.53
 
 Section 6
 
@@ -469,13 +494,13 @@ de l’appendice 1 de l’annexe K de la conv. instituant l’AELE)
 1 Les moyens financiers des ressortissants de la CE et de l’AELE ainsi que des
 membres de leur famille sont réputés suffisants s’ils dépassent les prestations
 d’assistance qui seraient allouées en fonction des directives «Aide sociale: concepts
-et normes de calcul» (directives CSIAS)49, à un ressortissant suisse, éventuellement
+et normes de calcul» (directives CSIAS)54, à un ressortissant suisse, éventuellement
 aux membres de sa famille, suite à la demande de l’intéressé et compte tenu de sa
 situation personnelle.
 2 Les moyens financiers d’un ayant droit à une rente, ressortissant de la CE ou de
 l’AELE ainsi que les membres de sa famille, sont réputés suffisants s’ils dépassent
 le montant donnant droit à un ressortissant suisse qui en fait la demande, éventuellement aux membres de sa famille, à des prestations complémentaires au sens de la loi
-fédérale du 19 mars 1965 sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité50.
+fédérale du 19 mars 1965 sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité55.
 
 Art. 17
 
@@ -487,18 +512,19 @@ En cas de séjour sans activité lucrative, les autorités compétentes peuvent,
 elles l’estiment nécessaire, demander la revalidation de l’autorisation de séjour
 CE/AELE au terme des deux premières années de séjour.
 
-46
-47
-48
-49
-50
+51
+52
+53
+54
+55
 
 8
 
+Nouvelle teneur de la phrase selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le
+1er janv. 2008 (RO 2007 5533).
 RS 142.201
-RS 823.21
-Nouvelle teneur selon le ch. I de l’O du 18 fév. 2004, en vigueur depuis le 1er juin 2004
-(RO 2004 1569).
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5533).
 Disponibles auprès de la Conférence suisse des institutions d’action sociale (CSIAS),
 Mühlenplatz 3, 3000 Berne 13.
 RS 831.30
@@ -544,19 +570,18 @@ l’accord sur la libre circulation des personnes ou au sens de la Convention in
 l’AELE, une autorisation de séjour CE/AELE peut être délivrée lorsque des motifs
 importants l’exigent.
 
-Section 751
+Section 756
 Exercice d’une activité lucrative par un membre de la famille
 Art. 21
-1 Les
+1 Les dispositions afférentes aux conditions de rémunération et de travail figurant à
 
-dispositions afférentes aux conditions de salaire et de travail figurant à
-l’art. 10, al. 2, de l’accord sur la libre circulation des personnes s’appliquent, en cas
-de prise d’emploi, aux membres de la famille d’un ressortissant d’un nouvel Etat
-membre de la CE.
-
+l’art. 10, al. 2a, de l’accord sur la libre circulation des personnes régissent l’accès à
+une activité lucrative des membres de la famille des ressortissants des nouveaux
+Etats membres de la CE titulaires d’une autorisation de séjour de courte durée.57
 2 Sont réputés comme membres de la famille:
 
-51
+56
+57
 
 a.
 
@@ -568,6 +593,8 @@ les enfants de moins de 21 ans ou à charge.
 
 Abrogée par le ch. I de l’O du 18 fév. 2004 (RO 2004 1569). Nouvelle teneur selon le
 ch. I de l’O du 2 nov. 2005, en vigueur depuis le 1er avril 2006 (RO 2006 923).
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5533).
 
 9
 
@@ -601,17 +628,17 @@ de l’appendice 1 de l’annexe K de la conv. instituant l’AELE)
 1 Les autorisations de séjour de courte durée, de séjour et frontalières CE/AELE
 peuvent être révoquées ou ne pas être prolongées, si les conditions requises pour leur
 délivrance ne sont plus remplies.
-2 L’art. 9, al. 4, LSEE est applicable lors de la délivrance d’une autorisation d’éta-
+2 L’art. 63 LEtr est applicable lors de la délivrance d’une autorisation d’établisse-
 
-blissement CE/AELE.
-Art. 24
+ment CE/AELE.58
+Art. 2459
 
 Mesures d’éloignement
-(art. 5 de l’annexe I de l’ac. sur la libre circulation des personnes et art. 5 de l’appendice 1 de
-l’annexe K de la conv. instituant l’AELE)
+(art. 5 de l’annexe I de l’accord sur la libre circulation des personnes et art. 5 de l’appendice 1
+de l’annexe K de la Convention instituant l’AELE)
 
-Les mesures d’éloignement arrêtées par les autorités compétentes en vertu des art. 9
-à 13 LSEE s’appliquent à l’ensemble du territoire suisse.
+Les mesures d’éloignement arrêtées par les autorités compétentes en vertu des
+art. 60 à 68 LEtr s’appliquent à l’ensemble du territoire suisse.
 Art. 25
 
 Compétence en cas de changement de canton
@@ -621,6 +648,18 @@ l’annexe K de la conv. instituant l’AELE)
 En cas de changement de canton, le nouveau canton est compétent en matière de
 mesures d’éloignement.
 
+58
+59
+
+10
+
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5533).
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5533).
+
+Introduction de la libre circulation des personnes
+
 Section 10
 
 Procédure et compétence
@@ -629,15 +668,10 @@ Art. 26
 
 Compétence
 
-Les autorités cantonales compétentes délivrent les autorisations visées par la présente ordonnance.
-
-10
-
-Introduction de la libre circulation des personnes
-
-Art. 2752
-
 142.203
+
+Les autorités cantonales compétentes délivrent les autorisations visées par la présente ordonnance.
+Art. 2760
 
 Décision préalable à l’octroi de l’autorisation
 
@@ -645,12 +679,13 @@ Avant que les autorités cantonales compétentes n’accordent à un ressortissa
 nouvel Etat membre de la CE une autorisation en vue de l’exercice d’une activité
 lucrative salariée, l’autorité cantonale du marché du travail rend une décision précisant que les conditions relatives au marché du travail sont remplies. La procédure est
 régie par le droit cantonal.
-Art. 28
+Art. 2861
 
 Contrôle des autorisations
 
 Le contrôle par l’ODM des autorisations octroyées à des ressortissants de la CE et
-de l’AELE est régi, par analogie, par l’art. 18 LSEE et par l’art. 47 OLE53.
+de l’AELE est régi, par analogie, par l’art. 99 LEtr ainsi que par les art. 83
+et 85 OASA62.
 Art. 29
 
 Compétence de l’ODM
@@ -670,40 +705,41 @@ c.
 
 contrôler les autorisations conformément à l’art. 28.
 
-Art. 3054
+Art. 3063
 
-Section 1155 ...
+Section 1164 ...
 Art. 31
 
-Section 12
-
-Sanctions administratives
-
-Art. 32
-Les sanctions administratives sont régies par l’art. 55 OLE56.
-
-52
-53
-54
-55
-
-56
+60
+61
+62
+63
+64
 
 Abrogé par le ch. I de l’O du 18 fév. 2004 (RO 2004 1569). Nouvelle teneur selon le
 ch. I de l’O du 2 nov. 2005, en vigueur depuis le 1er avril 2006 (RO 2006 923).
-RS 823.21
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5533).
+RS 142.201
 Abrogé par le ch. II de l’O du 20 nov. 2002 (RO 2002 3985)
-Abrogée par le ch. II 3 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
+Abrogée par le ch. II 3 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du
+Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
 (RO 2006 4705).
-RS 823.21
 
 11
 
 142.203
 
-Section 13
+Section 12
 
 Droit de cité. Etablissement. Séjour
+
+Sanctions administratives
+
+Art. 3265
+Les sanctions administratives sont régies par l’art. 122 LEtr.
+
+Section 13
 
 Exécution
 
@@ -715,7 +751,7 @@ Section 14
 Abrogation du droit en vigueur
 
 Art. 34
-L’ordonnance du 23 mai 2001 sur l’introduction de la libre circulation des personnes57 est abrogée.
+L’ordonnance du 23 mai 2001 sur l’introduction de la libre circulation des personnes66 est abrogée.
 
 Section 15
 
@@ -724,37 +760,39 @@ Modifications du droit en vigueur
 Art. 35
 Les actes législatifs mentionnés ci-après sont modifiés comme suit:
 1. Ordonnance du 19 janvier 1965 concernant l’assurance d’autorisation
-de séjour pour prise d’emploi58
+de séjour pour prise d’emploi67
 Art. 1, al. 2 et 3
 ...
 2. Règlement d’exécution du 1er mars 1949 de la loi fédérale sur le séjour et
-l’établissement des étrangers59
+l’établissement des étrangers68
 Art. 2, al. 6, 2e phrase
 ...
-3. Ordonnance du 23 novembre 1994 sur le Registre central des étrangers60
-Art. 2, al. 1, let. a
-...
-Art. 4, al. 1, let. e
-...
 
-57
-58
-59
-60
+65
+66
+67
+68
 
 12
 
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5533).
 [RO 2002 1729]
-RS 142.261. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 142.201. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-[RO 1994 2859, 1996 194, 1999 1240, 2001 3184, 2003 1380 art. 18 ch. 1, 2004 1569
-ch. II 3 4813 annexe ch. 4, 2005 1321. RO 2006 1945 art. 23].
+[RO 1965 62, 1996 2243 ch. I 34. RO 2007 5497 art. 91 ch. 4]
+[RO 1949 232, 1980 1730 art. 16, 1983 534, 1986 1791 art. 57 al. 2, 1987 1669 art. 13
+ch. 2, 1989 2234 art. 57 al. 2, 1996 2243 ch. I 31, 2006 965 annexe ch. 2 4705 ch. II 2.
+RO 2007 5497 art. 91 ch. 1]
 
 Introduction de la libre circulation des personnes
 
 142.203
 
-4. Ordonnance du 31 août 1983 sur l’assurance-chômage61
+3. Ordonnance du 23 novembre 1994 sur le Registre central des étrangers69
+Art. 2, al. 1, let. a
+...
+Art. 4, al. 1, let. e
+...
+4. Ordonnance du 31 août 1983 sur l’assurance-chômage70
 Art. 20a
 ...
 Art. 119, al. 1, let. f
@@ -779,45 +817,38 @@ Procédures
 
 Le nouveau droit s’applique aux procédures pendantes au moment de l’entrée en
 vigueur de la présente ordonnance.
+
+69
+70
+
+[RO 1994 2859, 1996 194, 1999 1240, 2001 3184, 2003 1380 art. 18 ch. 1, 2004 1569
+ch. II 3 4813 annexe ch. 4, 2005 1321. RO 2006 1945 art. 23]
+RS 837.02. Les modifications mentionnées ci-dessous sont insérées dans ladite
+ordonnance.
+
+13
+
+142.203
 Art. 38
+
+Droit de cité. Etablissement. Séjour
 
 Réglementation transitoire
 (art. 10 de l’ac. sur la libre circulation des personnes et 26 à 34 de l’annexe I de l’ac. sur la libre
-circulation des personnes)62
+circulation des personnes)71
 
-1 ...63
-2 ...64
+1 ...72
+2 ...73
 3 Les dispositions transitoires afférentes à la priorité des travailleurs indigènes, au
 
 contrôle des conditions de salaire et de travail, aux contingents progressifs, au
 renouvellement et à la transformation de l’autorisation, au droit de retour ainsi
 qu’aux zones frontalières figurant dans l’accord sur la libre circulation des personnes
 à l’égard des ressortissants des nouveaux Etats membres de la CE qui sont employés
-sur le territoire suisse s’appliquent jusqu’au 30 avril 2011 au plus tard.65
-
-61
-62
-63
-64
-65
-
-RS 837.02. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-Nouvelle teneur selon le ch. I de l’O du 2 mai 2007 (RO 2007 2231).
-Abrogé par le ch. I de l’O du 18 fév. 2004, avec effet au 1er juin 2004 (RO 2004 1569).
-Abrogé par le ch. I de l’O du 2 mai 2007 (RO 2007 2231).
-Introduit par le ch. I de l’O du 2 nov. 2005 (RO 2006 923). Nouvelle teneur selon le
-ch. I de l’O du 2 mai 2007 (RO 2007 2231).
-
-13
-
-142.203
-
-Droit de cité. Etablissement. Séjour
-
+sur le territoire suisse s’appliquent jusqu’au 30 avril 2011 au plus tard.74
 3bis Les dispositions transitoires afférentes aux zones frontalières figurant dans
 l’accord sur la libre circulation des personnes à l’égard des frontaliers ressortissants
-des nouveaux Etats membres de la CE qui exercent une activité lucrative indépendante sur le territoire suisse s’appliquent jusqu’au 30 avril 2011 au plus tard.66
+des nouveaux Etats membres de la CE qui exercent une activité lucrative indépendante sur le territoire suisse s’appliquent jusqu’au 30 avril 2011 au plus tard.75
 
 Section 17
 
@@ -826,8 +857,17 @@ Entrée en vigueur
 Art. 39
 La présente ordonnance entre en vigueur le 1er juin 2002.
 
-66
+71
+72
+73
+74
+75
 
 14
 
+Nouvelle teneur selon le ch. I de l’O du 2 mai 2007 (RO 2007 2231).
+Abrogé par le ch. I de l’O du 18 fév. 2004, avec effet au 1er juin 2004 (RO 2004 1569).
+Abrogé par le ch. I de l’O du 2 mai 2007 (RO 2007 2231).
+Introduit par le ch. I de l’O du 2 nov. 2005 (RO 2006 923). Nouvelle teneur selon le
+ch. I de l’O du 2 mai 2007 (RO 2007 2231).
 Introduit par le ch. I de l’O du 2 mai 2007 (RO 2007 2231).
