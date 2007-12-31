@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "850.19"
 title: "Kantonale Asylverordnung"
 lang: "de"
-version: "2006-04-01"
-source: "https://www.lexfind.ch/tolv/14218/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/14219/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3422"
 format: "pdf"
 ---
@@ -18,239 +18,320 @@ Kantonale Asylverordnung (kAV)
 850.19
 
 2
-ichtigt dabei angemessen die Interessen der Gemeinde.
 
-GS 34.0049
-
-§4
-Aufgaben des Kantons
-1
-Der Kanton sorgt für die Bereitstellung der Tagesstruktur-, Beschäftigungs- und
-Ausbildungsprogramme für die Asylsuchenden.
-2
-Er schliesst die obligatorische Krankenpflegeversicherung für die Asylsuchenden ab und trägt die Kosten.
+Verordnung.
 3
-Er kann Erstaufnahmeheime führen. Er betreut und unterstützt darin Asylsuchende bis zur Zuweisung an die Gemeinden.
+Sie melden dem Kanton innert zwei Wochen jede Gewährung, Änderung oder
+Beendigung einer Unterstützung.
+
+Vom 16. Oktober 2007
+§4
+Programme
+Der Kanton kann für die Personen gemäss § 1 Tagesstruktur- und
+Beschäftigungsprogram-me bereitstellen.
+2
+Die Gemeinden bieten Personen gemäss § 1 Buchstabe b zur Teilnahme an
+Programmen zur Förderung der beruflichen Eingliederung sowie der Deutschkenntnisse auf.
+
+1
+
+GS 36.0303
 
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der
-Kantonsverfassung 1 , beschliesst:
-
-B.
-
-Vom 20. Februar 2001
-
+Verfassung vom 17. Mai 19841 des Kantons Basel-Landschaft sowie auf die §§
+6 Absatz 3 und 32 Absatz 3 des Gesetzes vom 21. Juni 2001 2 über die Sozial-,
+die Jugend- und die Behindertenhilfe (Sozialhilfegesetz), beschliesst:
 A.
 
-Allgem eine Bestimmungen
+Allgemeine Bestimmungen
 
 §1
 Geltungsbereich
-1
-Diese Verordnung regelt den Vollzug der bundesrechtlichen Asylgesetzgebung
-im Bereich der Betreuung und Unterstützung von Asylsuchenden mit Ausweis N.
-2
-Sie gilt auch für vorläufig Aufgenommene mit Ausweis F sowie für Schutzbedürftige ohne Aufenthaltsbewilligung.
+Diese Verordnung gilt für:
+a. Asylsuchende mit Ausweis N;
+b. vorläufig Aufgenommene mit Ausweis F;
+c. Schutzbedürftige ohne Aufenthaltsbewilligung mit Ausweis S;
+d. Personen mit einer rechtskräftigen Wegweisungsverfügung;
+e. Personen, deren Asylverfahren mit einem rechtskräftigen Nichteintretensentscheid abgeschlossen worden ist.
 §2
 Zuweisung
 1
-Der Kanton weist die Asylsuchenden den Gemeinden zu. Er stellt dabei eine
-gleichmässige Verteilung im Verhältnis zur Einwohnerzahl sicher.
+Der Kanton weist die Personen gemäss § 1 den Gemeinden zu. Er unterstützt
+diese bei deren Zusammenarbeit.
 2
-Der Standortgemeinde eines Erstaufnahmeheimes ist ein Viertel der Anzahl
-Asylsuchender im Erstaufnahmeheim an deren Anzahl Asylsuchender anzurechnen.
-
-Unterstützungsleistungen
-
-I.1
-§ 52
-Höhe
-1
-Die Unterstützungsleistungen für Asylsuchende in Individualunterkünften
-betragen pro Haushalt und Monat bei
-a. einer Person
-578 Fr.
-b. zwei Personen
-943 Fr.
-c. drei Personen
-1'341 Fr.
-d. vier Personen
-1'703 Fr.
-e. fünf Personen
-2'022 Fr.
-f. sechs Personen
-2'280 Fr.
-g. sieben Personen
-2'469 Fr.
-h. acht Personen
-2'627 Fr.
-i. neun Personen
-2'791 Fr.
-k. zehn Personen
-2'888 Fr.
-
+Der Standortgemeinde eines kantonalen Erstaufnahmeheimes wird dessen
+Anzahl Plätze an der Anzahl Personen gemäss § 1 angerechnet.
 §3
-Aufgaben der Gemeinden
-Die Gemeinden betreuen die Asylsuchenden und unterstützen sie, soweit diese
-ihren Unterhalt nicht aus eigenen Mitteln bestreiten können.
+Betreuung, Unterkunft und Unterstützung
+Die Gemeinden betreuen die Personen gemäss § 1 und weisen ihnen eine
+Individual- oder eine Kollektivunterkunft zu.
 2
-Sie werden vom Kanton gemäss § 12 entschädigt.
+Sie unterstützen bedürftige Personen gemäss § 1 nach Massgabe dieser
 
+§5
+Zuständigkeiten
+Die Sozialhilfebehörden vollziehen die Gemeindeaufgaben dieser Verordnung.
 2
-
-§ 3a 2
-Individual- und Kollektivunterkünfte
-1
-Die Gemeinden bringen die Asylsuchenden in der Regel in Individualunterkünften und ausnahmsweise in Kollektivunterkünften unter.
-2
-Der Kanton entscheidet über die Ausnahmen gemäss Absatz 1. Er berücks-
-
-§§ 6 und 73
+Das Kantonale Sozialamt (kurz: Amt) vollzieht die Kantonsaufgaben dieser
+Verordnung. Es ist Kontaktstelle zum Bund und gibt ein Handbuch zum Vollzug
+der Asylgesetzgebung heraus.
 
 1
 
+§6
+Übertragung
+Der Regierungsrat ist zuständig für die Übertragung der Führung von Erstaufnahmeheimen an Dritte.
+2
+Die Gemeinden können die Betreuung der Personen gemäss § 1 sowie die
+Ausrichtung der Unterstützungen an diese Dritten übertragen.
+3
+Die Verfügungskompetenz ist nicht übertragbar.
+1
+
+B.
+
+Unterstützung
+
+§7
+Anrechnung von Einkünften und Vermögen
+Zur Festlegung der Unterstützung von Personen gemäss § 1 werden alle
+Einkünfte sowie alle Vermögen angerechnet. Vorbehalten bleibt Absatz 2.
+2
+Bei Personen gemäss § 1 Buchstaben a, b und c werden Erwerbseinkünfte von
+400 Fr. pro Person und Monat oder von 700 Fr. pro Haushalt und Monat anteilsmässig nicht angerechnet (freie Einkünfte). Der Anteil richtet sich nach dem
+Beschäftigungsgrad.
+
+1
+
+1
+
 1
 2
+
+§8
+Individualunterkünfte
+1
+Die Unterstützungen an bedürftige Personen gemäss § 1 Buchstaben a, b und
+c in Individualunterkünften betragen pro Haushalt und Monat bei
 
 GS 29.276, SGS 100
-Ergänzung vom 14. März 2006 (GS 35.907), in Kraft seit 1. April 2006.
+GS 34.143, SGS 850
 
-77 - 1.9.2006
+80 - 1.1.2008
+
+80 - 1.1.2008
+
+850.19
+
+3
+a. einer Person:
+b. zwei Personen:
+c. drei Personen:
+d. vier Personen:
+e. fünf Personen:
+f. sechs Personen:
+g. sieben Personen:
+h. acht Personen:
+i. neun Personen:
+k. zehn Personen:
+l. elf Personen:
+m. zwölf Personen:
+
+578 Fr.
+943 Fr.
+1'341 Fr.
+1'703 Fr.
+2'022 Fr.
+2'280 Fr.
+2'469 Fr.
+2'627 Fr.
+2'791 Fr.
+2'888 Fr.
+3'077 Fr.
+3'284 Fr.
+
+2
 
 Sie decken pauschal alle Aufwendungen ab, so insbesondere für Nahrung,
 Kleidung, persönliche Auslagen, Haushaltsverbrauchsmaterial, Post, Telefon,
-Radio- und Fernsehgebühren, Elektrizität, Gas, Kehrichtgebühren und Transportkosten.
-
-§ 7a4
+Radio- und Fernsehgebühren, Elektrizität, Gas, Kehrichtgebühren, Transportkosten sowie Prämien für Hausrat- und Haftpflichtversicherung.
+§9
+Kollektivunterkünfte
 1
-2
-3
-4
-
-Höhe
-
-Da der Untertitel mit der Änderung vom 14. März 2006 (GS 35.907) gegenstandslos: Aufgehoben.
-Fassung vom 14. März 2006 (GS 35.907), in Kraft seit 1. April 2006.
-Aufgehoben am 14. März 2006 (GS 35.907), mit Wirkung ab 1. April 2006.
-Ergänzung vom 14. März 2006 (GS 35.907), in Kraft seit 1. April 2006.
-
-850.19
-
-3
-1
-
-Die Unterstützungsleistung für Asylsuchende in Kollektivunterkünften beträgt
-pro Person und Monat 380 Fr.
+Die Unterstützung an bedürftige Personen gemäss § 1 Buchstaben a, b und c
+in Kollektivunterkünften beträgt pro Person und Monat 380 Fr., jedoch höchstens
+die Beträge gemäss § 8 Absatz 1.
 2
 Sie deckt pauschal alle Aufwendungen ab, so insbesondere für Nahrung,
-Kleidung, persönliche Auslagen und Transportkosten.
-II.1
-§§ 8 und 92
+Kleidung, persönliche Auslagen, Post, Telefon und Transportkosten.
+§ 10
+Übrige Personen
+Die Unterstützung an bedürftige Personen gemäss § 1 Buchstaben d und e
+beträgt pro Person und Tag 8 Fr.
+2
+Sie deckt pauschal alle Aufwendungen für den Lebensunterhalt ab und ist nach
+Möglichkeit in Form von Sachleistungen abzugeben.
+3
+Sie wird nur auf Verlangen hin abgegeben.
+
+4
 
 850.19
 
-4
+§ 12
+Aufwendungen für medizinische Behandlung und Pflege
+Der Kanton gewährt in Ausnahmefällen bedürftigen Personen gemäss § 1
+Unterstützungen an die Aufwendungen für absolut unerlässliche medizinische
+Behandlung und Pflege, die durch die obligatorische Kranken- und Unfallversicherung nicht gedeckt sind. Vorbehalten bleibt Absatz 2.
+2
+Bei bedürftigen Personen gemäss § 1 Buchstabe b, die länger als sieben Jahre
+seit der Einreise in der Schweiz sind, tragen die Gemeinden die Kosten gemäss
+Absatz 1.
+1
 
-einen Betrag von 3% zur Finanzierung von Kantonsaufgaben im Asylbereich ein.
+§ 13
+Verfahren
+1
+Gesuche um Unterstützung gemäss § 12 sind der Sozialhilfebehörde einzureichen. Diese prüft sie vor und leitet sie mit ihrem Bericht an das Amt weiter.
+2
+Das Amt kann von der gesuchstellenden Person eine Überprüfung durch einen
+Vertrauensarzt seiner Wahl verlangen.
+3
+Der Kanton trägt die Kosten der Überprüfung, sofern sie nicht von der Krankenund Unfallversicherung der gesuchstellenden Person übernommen werden.
 § 14
-Übertragung an private Organisationen
-Die Gemeinden können die Betreuung und Unterstützung Asylsuchender an
-private Organisationen übertragen.
+Zahnbehandlungen, Kostenvoranschlag
+1
+Die Gemeinden gewähren bedürftigen Personen gemäss § 1 Unterstützungen
+an die Aufwendungen für schmerzstillende Zahnbehandlungen.
 2
-Der Kanton kann die Betreuung und Unterstützung Asylsuchender in Erstaufnahmeheimen an private Organisationen übertragen. Die Finanz- und Kirchendirektion ist für die Übertragung zuständig.
+Sie gewähren bedürftigen Personen gemäss § 1 Buchstabe b Unterstützungen
+für einfache, wirtschaftliche und zweckmässige Zahnsanierungen im Rahmen
+des Sozialversicherungstarifs.
+3
+Die gesuchstellende Person hat einen Kostenvoranschlag einzureichen. Ausgenommen sind die Fälle notfallmässig vorzunehmender, schmerzstillender Zahnbehandlungen.
 
 1
-
-§ 151
-C.
-
-Vollzugsbestimmungen
-
-§ 10
-Betreuung
-1
-Die Gemeinden betreuen die Asylsuchenden und machen sie mit den Grundlagen unserer Lebensweise bekannt.
-2
-Der Kanton bietet den Asylsuchenden während den ersten sechs Monaten seit
-ihrer Einreise Deutschkurse in geeigneter Form an.
-
-§ 16
-Vollzug
-1
-Die Koordinationsstelle vollzieht diese Verordnung. Sie ist Koordinationsstelle
-zum Bund.
-2
-Das Kantonale Sozialamt 2 gibt ein Handbuch zum Vollzug der Asylgesetzgebung in den Gemeinden heraus.
-§ 16a 3
 
 § 11
-Mutationsmeldung
-Die Gemeinden melden jede Änderung oder Aufhebung einer Unterstützung einer
-oder eines Asylsuchenden innert zwei Wochen der Koordinationsstelle für Asylbewerber des Kantonalen Sozialamtes 3 (kurz: Koordinationsstelle).
-§ 12
-Entschädigung durch den Kanton
+Kranken- und Unfallversicherung
 1
-Der Kanton entschädigt die Gemeinden für die Kosten für die Unterstützung und
-Unterbringung von Asylsuchenden gemäss der bundesrechtlichen Asylgesetzgebung.
+Der Kanton schliesst für die Personen gemäss § 1 die obligatorische Krankenund Unfallversicherung ab und trägt bei deren Bedürftigkeit die Prämien, die
+Franchisen und die Selbstbehalte. Vorbehalten bleibt Absatz 2.
 2
-Er entrichtet die Entschädigung für die Unterbringung in Kollektivunterkünften
-effektiv und die übrigen Entschädigungen pauschal.
+Bei bedürftigen Personen gemäss § 1 Buchstabe b, die länger als sieben Jahre
+seit der Einreise in der Schweiz sind, tragen die Gemeinden die Kosten gemäss
+Absatz 1.
+
+80 - 1.1.2008
+
+§ 15
+Verfahren
+1
+Gesuche um Unterstützung gemäss § 14 sind der Sozialhilfebehörde einzureichen.
+2
+Die Sozialhilfebehörde entscheidet über die Gesuche bis 300 Fr. direkt. Höhere
+Gesuche leitet sie an das Amt weiter.
 3
-Er entschädigt den Gemeinden die Ausreisekosten gemäss der bundesrechtlichen Asylgesetzgebung.
+Das Amt unterbreitet die Gesuche dem kantonszahnärztlichen Dienst der
+Volkswirtschafts- und Sanitätsdirektion zur Plausibilitätsprüfung. Dieser erstattet
+dem Amt Bericht.
 4
-Er entrichtet den Gemeinden eine pauschale Vergütung für den Verwaltungsund Betreuungsaufwand. Er berücksichtigt zur Festsetzung des Betrages den
-durchschnittlichen Jahresbestand von Asylsuchenden in der Gemeinde.
-§ 13 4
-Einbehalt
-Der Kanton behält von den abgerechneten Bundesbeträgen für Asylsuchende
+Das Amt kann von der gesuchstellenden Person eine Überprüfung durch den
+Vertrauenszahnarzt seiner Wahl verlangen. Die Kosten der Überprüfung trägt der
+Kanton.
+5
+Das Amt leitet den Bericht des kantonszahnärztlichen Dienstes sowie gegebenenfalls des Vertrauenszahnarztes an die Sozialhilfebehörde zum Entscheid
+
+80 - 1.1.2008
+
+850.19
+
+5
+über das Gesuch weiter.
+
+§ 16
+Herabsetzung
+Die Unterstützung darf aufgrund schuldhafter Verletzung der Pflichten höchstens
+um einen Fünftel der Unterstützungen gemäss den §§ 8 - 10 herabgesetzt
+werden.
+§ 17
+Überprüfung von Arztzeugnissen durch den Vertrauensarzt
 1
+Die Sozialhilfebehörde kann von der unterstützten oder gesuchstellenden
+Person eine
+Überprüfung des vorgelegten Arztzeugnisses durch einen Vertrauensarzt ihrer
+Wahl verlangen.
 2
-3
-4
+Die Kosten der Überprüfung trägt die Gemeinde, sofern sie nicht von der Krankenversicherung der unterstützten oder gesuchstellenden Person übernommen
+werden.
 
-Da der Untertitel mit der Änderung vom 14. März 2006 (GS 35.907) gegenstandslos: Aufgehoben.
-Aufgehoben am 14. März 2006 (GS 35.907), mit Wirkung ab 1. April 2006.
-Fassung vom 25. September 2001 (GS 34.272), in Kraft seit 1. Januar 2002.
-Fassung vom 14. März 2006 (GS 35.907), in Kraft seit 1. April 2006.
+C.
 
-77 - 1.9.2006
+Entschädigungen
 
-Zuständigkeit für die Einschränkung von
-Unterstützungsleistungen
+§ 18
+Art und Höhe
+Der Kanton entschädigt die Gemeinden für die Kosten für die Betreuung,
+Unterbringung, Unterstützung und Verwaltung
+a. der bedürftigen Personen gemäss § 1 Buchstaben a, b und c pauschal mit
+35.50 Fr. pro Person und Tag,
+b. der bedürftigen Personen gemäss § 1 Buchstaben d und e pauschal mit
+29.50 Fr. pro Person und Tag.
+
 1
-Das Kantonale Sozialamt und die Gemeinde sind die zuständigen Stellen
-gemäss Artikel 83 des Asylgesetzes 4 für Einschränkungen der Unterstützungsleistungen.
-2
-Einschränkungsentscheide der Gemeinden bedürfen der Genehmigung des
-Kantonalen Sozialamts.
+
+850.19
+
+6
+
+a. für Personen gemäss § 1 Buchstabe a längstens bis zum Tag der Wegweisung,
+b. für Personen gemäss § 1 Buchstabe b diejenigen gemäss § 18 Absatz 1
+Buchstabe a und Absatz 3 Buchstaben b und c längstens während sieben
+Jahren seit Einreise in die Schweiz,
+c. für Personen gemäss § 1 Buchstabe b diejenige gemäss § 4 Absatz 2 längstens bis zur Erteilung einer kantonalen Aufenthaltsbewilligung,
+d. für Personen gemäss § 1 Buchstabe c längstens bis zur Erteilung einer
+kantonalen Aufenthaltsbewilligung und danach die Hälfte längstens bis zur
+Erteilung einer Niederlassungsbewilligung,
+e. für Personen gemäss § 1 Buchstaben d und e für die Dauer der erfolgten
+Unterstützung.
 
 D.
 
 Schlussbestimmungen
 
-§ 17
-
-Änderung der Verordnung über Art und Mass der
-Fürsorgeunterstützungen
-Die Verordnung vom 25. November 1997 5 über Art und Mass der Fürsorgeunterstützungen wird wie folgt geändert: ...6
-§ 18
+§ 20
+Änderung der Sozialhilfeverordnung
+Die Sozialhilfeverordnung (SHV) vom 25. September 2001 1 wird wie folgt geändert: ...2
+§ 21
+Aufhebung bisherigen Rechts
+Die Kantonale Asylverordnung (kAV) vom 20. Februar 2001 3 wird aufgehoben.
+§ 22
 Inkrafttreten
-Diese Verordnung tritt am 1. April 2001 in Kraft.
+Diese Verordnung tritt am 1. Januar 2008 in Kraft.
+
+2
+
+Von den Beträgen gemäss Absatz 1 werden die an die Unterstützung angerechneten Einkünfte abgezogen.
+3
+Der Kanton entschädigt die Gemeinden zudem für die Kosten, die diesen
+entstanden sind
+a. durch die Programme zur Förderung der beruflichen Eingliederung sowie der
+Deutschkenntnisse gemäss § 4 Absatz 2,
+b. durch die Unterstützungen an die Aufwendungen für Zahnbehandlungen
+gemäss § 14 Absätze 1 und 2,
+c. durch die Überprüfung von Arztzeugnissen gemäss § 17 Absatz 2,
+d. im Zusammenhang mit der Ausreise von Personen gemäss § 1.
+§ 19
+Dauer
+Der Kanton richtet die Entschädigungen wie folgt aus:
+80 - 1.1.2008
+
 1
 2
 3
-4
-5
-6
 
-Aufgehoben am 14. März 2006 (GS 35.907), mit Wirkung ab 1. April 2006.
-Fassung vom 25. September 2001 (GS 34.272), in Kraft seit 1. Januar 2002.
-Ergänzung vom 14. März 2006 (GS 35.907), in Kraft seit 1. April 2006.
-SR 142.31
-GS 32.950, SGS 851.12
-GS 34.52
+GS 34.262, SGS 850.11
+GS 36.308
+GS 34.49, SGS 850.19
 
-5
-
-77 - 1.9.2006
-
-850.19
+80 - 1.1.2008
