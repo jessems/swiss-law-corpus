@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259"
 title: "Loi fédérale du 21 juin 1991 sur la pêche (LFSP)"
 short: "LFSP"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2259_2259_2259-20070101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2259_2259_2259-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la pêche
 923.0
 
 (LFSP1)
-du 21 juin 1991 (Etat le 13 juin 2006)
+du 21 juin 1991 (Etat le 1er janvier 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 24sexies et 25 de la constitution2,3
@@ -388,24 +388,24 @@ c.
 l’information du public visant à développer la connaissance de la faune et de
 la flore aquatiques.
 
-2 Les aides financières de la Confédération représentent entre 25 et 40 % des frais
+2 Les aides financières de la Confédération sont fixées en fonction de l’importance
+des mesures au sens de l’al. 1, let. a à c, relatives à la protection et à l’exploitation
+des poissons et des écrevisses; elles représentent au maximum 40 % des frais.8
+3 ...9
 
-pris en compte en fonction de la capacité économique du bénéficiaire.
-3 En principe, la Confédération n’alloue une aide financière à des tiers que si le can-
-
-ton en accorde une lui-même, en fonction de sa capacité financière.
-Art. 13
-
-Formation et perfectionnement
-
-1 L’Office fédéral de l’environnement8 (office) soutient les autorités compétentes
-
-dans l’organisation des cours nécessaires à la formation spécifique des pêcheurs
-professionnels et des pisciculteurs.9
 7
+8
+
+9
 
 Nouvelle teneur selon le ch. 12 de l’annexe à la loi du 9 oct. 1992 sur la statistique
 fédérale, en vigueur depuis le 1er août 1993 (RS 431.01).
+Nouvelle teneur selon le ch. II 32 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
+vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+Abrogé par le ch. II 32 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière
+et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au
+1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
 
 5
 
@@ -413,6 +413,14 @@ fédérale, en vigueur depuis le 1er août 1993 (RS 431.01).
 
 Pêche
 
+Art. 13
+
+Formation et perfectionnement
+
+1 L’Office fédéral de l’environnement10 (office) soutient les autorités compétentes
+
+dans l’organisation des cours nécessaires à la formation spécifique des pêcheurs
+professionnels et des pisciculteurs.11
 2 Il peut organiser des cours de perfectionnement pour le personnel chargé de la sur-
 
 veillance de la pêche.
@@ -422,7 +430,7 @@ Allocations familiales versées aux pêcheurs professionnels
 
 Les pêcheurs professionnels qui exercent la pêche à titre principal ont droit à des
 allocations familiales conformément aux dispositions de la loi fédérale du 20 juin
-1952 sur les allocations familiales dans l’agriculture10.
+1952 sur les allocations familiales dans l’agriculture12.
 
 Section 6
 
@@ -439,7 +447,7 @@ utilisés le plus rapidement possible pour réparer le dommage.
 
 Section 7
 
-Dispositions pénales11
+Dispositions pénales13
 
 Art. 16
 
@@ -450,11 +458,11 @@ Délits
 tionnellement, aura nui aux peuplements de poissons ou d’écrevisses ou en aura
 compromis l’existence:
 
-8
-9
-
 10
 11
+
+12
+13
 
 6
 
@@ -466,12 +474,6 @@ b.
 
 en n’observant pas les conditions et les charges liées à une autorisation
 (art. 9, al. 1);
-
-c.
-
-en important ou en introduisant sans autorisation dans les eaux des espèces,
-des races ou des variétés de poissons et d’écrevisses étrangères au pays ou à
-la région (art. 6, al. 1);
 
 La désignation de l’unité administrative a été adaptée selon l’art. 16 al. 3 de l’O du
 17 nov. 2004 sur les publications officielles (RS 170.512.1).
@@ -486,6 +488,12 @@ de la LF du 13 déc. 2002 (RO 2006 3459).
 923.0
 
 Loi fédérale
+
+c.
+
+en important ou en introduisant sans autorisation dans les eaux des espèces,
+des races ou des variétés de poissons et d’écrevisses étrangères au pays ou à
+la région (art. 6, al. 1);
 
 d.
 
@@ -521,7 +529,7 @@ Art. 18
 
 Application du droit pénal administratif
 
-Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif12
+Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif14
 s’appliquent par analogie aux actes punissables en vertu de la présente loi.
 Art. 19
 
@@ -539,21 +547,10 @@ Art. 20
 Poursuite pénale
 
 1 La poursuite pénale et le jugement des infractions sont du ressort des cantons.
-2 L’Office vétérinaire fédéral poursuit et juge les infractions en rapport avec l’impor-
 
-tation. S’il y a simultanément infraction à la loi fédérale du 1er octobre 1925 sur les
-douanes13, l’enquête est menée par l’Administration fédérale des douanes, qui
-décerne aussi le mandat de répression.
-3 Si un acte constitue à la fois une infraction selon l’al. 2 et une infraction à la loi
-
-fédérale du 9 mars 1978 sur la protection des animaux14, à la loi fédérale du 18 mars
-2005 sur les douanes, à la loi fédérale du 8 décembre 1905 sur le commerce des den12
-13
 14
 
 RS 313
-RS 631.0
-RS 455
 
 7
 
@@ -561,9 +558,17 @@ RS 455
 
 Pêche
 
-rées alimentaires et de divers objets usuels15 ou à la loi du 1er juillet 1966 sur les épizooties16, qui doivent être poursuivies par les mêmes autorités administratives, la
-peine encourue est celle qui est prévue pour l’infraction la plus grave; cette peine
-peut être augmentée de façon appropriée.
+2 L’Office vétérinaire fédéral poursuit et juge les infractions en rapport avec l’impor-
+
+tation. S’il y a simultanément infraction à la loi fédérale du 1er octobre 1925 sur les
+douanes15, l’enquête est menée par l’Administration fédérale des douanes, qui
+décerne aussi le mandat de répression.
+3 Si un acte constitue à la fois une infraction selon l’al. 2 et une infraction à la loi
+
+fédérale du 9 mars 1978 sur la protection des animaux16, à la loi fédérale du
+1er octobre 1925 sur les douanes, à la loi fédérale du 8 décembre 1905 sur le commerce des denrées alimentaires et de divers objets usuels17 ou à la loi du 1er juillet
+1966 sur les épizooties18, qui doivent être poursuivies par les mêmes autorités administratives, la peine encourue est celle qui est prévue pour l’infraction la plus grave;
+cette peine peut être augmentée de façon appropriée.
 
 Section 8
 
@@ -583,29 +588,29 @@ cantonaux chargés de la surveillance de la pêche dans les eaux frontière suis
 dans l’accomplissement de cette tâche, responsable également de l’application de la
 loi sur la pêche. Avant de rendre sa décision, elle consulte les cantons concernés.
 L’office et les autres services fédéraux concernés collaborent à l’exécution conformément aux art. 62a et 62b de la loi fédérale du 21 mars 1997 sur l’organisation du
-gouvernement et de l’administration17.18
+gouvernement et de l’administration19.20
 5 Si la procédure définie à l’al. 4 n’est pas adaptée à certaines tâches, le Conseil
 
-fédéral réglemente l’exécution de celles-ci par les services fédéraux concernés.19
-Art. 22
-
-Cantons
-
-1 Les cantons exécutent la présente loi, dans la mesure où cette compétence n’in-
-
-combe pas à la Confédération.
-2 Ils édictent les dispositions nécessaires.
-
+fédéral réglemente l’exécution de celles-ci par les services fédéraux concernés.21
 15
 
 16
 17
-18
 
+18
 19
+20
+
+21
 
 8
 
+[RS 6 469; RO 1956 635, 1959 1397 art. 11 ch. III, 1973 644, 1974 1857 annexe ch. 7,
+1980 1793 ch. I 1, 1992 1670 ch. III, 1994 1634 ch. I 3, 1995 1816, 1996 3371 annexe 2
+ch. 2, 1997 2465 appendice ch. 13, 2000 1300 art. 92 1891 ch. VI 6, 2002 248 ch. I 1
+art. 41, 2004 4763 annexe ch. II 1, 2006 2197 annexe ch. 50. RO 2007 1411 art. 131
+al. 1]. Voir actuellement la loi du 18 mars 2005 sur les douanes (RS 631.0).
+RS 455
 [RS 4 475; RO 1979 1758, 1985 1992 ch. I 1, 1991 362 ch. II 404. RO 1995 1469
 art. 58 let. a]. Voir actuellement la loi du 9 oct. 1992 sur les denrées alimentaires
 (RS 817.0)
@@ -622,7 +627,16 @@ FF 1998 2221).
 
 Loi fédérale
 
-Art. 22a20
+Art. 22
+
+Cantons
+
+1 Les cantons exécutent la présente loi, dans la mesure où cette compétence n’in-
+
+combe pas à la Confédération.
+2 Ils édictent les dispositions nécessaires.
+
+Art. 22a22
 
 Information et conseils
 
@@ -684,8 +698,7 @@ les espèces et les races menacées (art. 5).
 2 Les actes législatifs dont la durée de validité n’excède pas trois mois ne sont pas
 
 soumis à l’approbation.
-
-20
+22
 
 Introduit par le ch. 3 de l’annexe à la LF du 21 déc. 1995, en vigueur depuis
 le 1er juillet 1997 (RO 1997 1155 1176; FF 1993 II 1337).
@@ -696,8 +709,8 @@ le 1er juillet 1997 (RO 1997 1155 1176; FF 1993 II 1337).
 
 Pêche
 
-Art. 26a21
-Art. 26b22
+Art. 26a23
+Art. 26b24
 
 Section 9
 
@@ -707,24 +720,24 @@ Art. 27
 
 Abrogation et modification de lois fédérales
 
-1. La loi fédérale du 14 décembre 1973 sur la pêche23 est abrogée.
-2. La loi fédérale du 19 avril 1978 sur la formation professionnelle24
+1. La loi fédérale du 14 décembre 1973 sur la pêche25 est abrogée.
+2. La loi fédérale du 19 avril 1978 sur la formation professionnelle26
 est modifiée comme il suit:
 Art. 1, al. 3
 ...
-3. La loi fédérale d’organisation judiciaire du 16 décembre 194325
+3. La loi fédérale d’organisation judiciaire du 16 décembre 194327
 est modifiée comme il suit:
 Art. 99, let. d
 ...
 
-21
-
-22
-
 23
+
 24
 
 25
+26
+
+27
 
 10
 
@@ -781,10 +794,10 @@ qui suit un délai de deux ans après l’acceptation de la loi par le peuple.
 3 L’art. 6 entre en vigueur après l’échéance du délai référendaire ou lorsque la loi a
 
 été acceptée par le peuple.
-Date de l’entrée en vigueur26: 1er janvier 1994
+Date de l’entrée en vigueur28: 1er janvier 1994
 Art. 6: 1er octobre 1991
 
-26
+28
 
 ACF du 1er oct. 1991 (RO 1991 2268)
 
