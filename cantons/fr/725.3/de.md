@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "725.3"
 title: "Gesetz über die Hundehaltung"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/30093/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/30095/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6275"
 format: "pdf"
 ---
@@ -161,7 +161,7 @@ Hundekontrolle
 1. Kennzeichnung und Registrierung
 Art. 16
 Kennzeichnung
-1 Jeder Hund muss mit einem Mikrochip gekennzeichnet werden. Dies
+Jeder Hund muss mit einem Mikrochip gekennzeichnet werden. Dies
 muss spätestens 3 Monate nach seiner Geburt geschehen, auf jeden Fall
 aber bevor er von der Halterin oder vom Halter, bei der oder dem er
 geboren wurde, weggegeben wird.
@@ -170,6 +170,8 @@ erhoben werden müssen, fest.
 3 Die Betreiberin oder der Betreiber der mit der Registrierung der Hunde
 beauftragten Datenbank gibt der ordentlichen Halterin oder dem
 ordentlichen Halter des Tieres den Hundeausweis ab.
+1
+
 Art. 17
 
 Registrierung
@@ -189,10 +191,12 @@ Hundehaltung – G
 
 Die Datenbank dient auch als Steuerregister für die Erhebung der
 kantonalen und der kommunalen Hundesteuer.
-
 Art. 18
+
 b) Inhalt der Daten und Registrierungsverfahren
+
 1 Die Direktion, die für den Staatshaushalt zuständige Direktion, das Amt,
+
 die Kantonspolizei, die Oberämter und die Gemeinden bearbeiten
 gemeinsam die in der Datenbank enthaltenen Daten.
 2 Im Ausführungsreglement legt der Staatsrat namentlich den Inhalt, das
@@ -203,8 +207,11 @@ müssen, fest.
 Registrierung der Hundedaten zuständigen Stelle melden.
 2. Haltungsbewilligung und -verbot
 Art. 19
+
 Haltungsbewilligung
+
 1 Wer einen Hund einer vom Staatsrat bezeichneten Rasse züchten, halten,
+
 verwenden oder einführen will, benötigt eine Bewilligung. Davon
 ausgenommen ist das vorübergehende Verbringen in das Kantonsgebiet für
 einen Aufenthalt von höchstens 30 Tagen, unter der Voraussetzung, dass
@@ -234,10 +241,12 @@ Hundehaltung – G
 6 Das Amt kann Abweichungen von Absatz 4 Bst. b genehmigen, wenn ein
 
 Hund im Rahmen einer Übersiedlung in den Kanton eingeführt wird.
-
 Art. 20
+
 Verbot bestimmter Hunde
+
 1 Das Züchten, Halten, Verwenden und Abgeben, das Weitergeben und das
+
 Verbringen von Hunden in das Kantonsgebiet sowie der Handel mit
 Hunden der folgenden Gruppen ist verboten:
 a) Hunde des Typs Pitbull;
@@ -335,8 +344,11 @@ c) Anzeichen eines überdurchschnittlichen Aggressionsverhaltens zeigt.
 2 Das Amt nimmt auch Klagen der Bevölkerung sowie von Personen
 entgegen, die Opfer von aggressiven Hunden geworden sind.
 Art. 26
+
 c) Untersuchung und Gutachten
+
 1 Erhält das Amt eine Meldung, so führt es eine Untersuchung durch. Es
+
 überprüft den Hund und die Bedingungen, in denen er gehalten wird, oder
 lässt den Hund und die Haltebedingungen überprüfen.
 2 Über jeden Hund, der einer Person eine Bissverletzung zugefügt hat, wird
@@ -348,8 +360,11 @@ Gutachten erstellt wird, Auskunft zu geben.
 4 In der Regel tragen die Hundehalterinnen und -halter die Kosten der
 Untersuchung oder des Gutachtens.
 Art. 27
+
 d) Massnahmen des Amts
+
 1 Das Amt ergreift den Umständen entsprechende Massnahmen. Es kann
+
 namentlich:
 a) auch während der Untersuchung die Beschlagnahmung eines
 gefährlichen Hundes und dessen Platzierung in einem Hundeheim
@@ -377,16 +392,18 @@ j) die Tötung des Hundes anordnen.
 zu Lasten der Hundehalterin oder des Hundehalters.
 Art. 28
 Liste gefährlicher Hunde
-1 Das Amt führt eine Liste von Hunden, für die eine Meldung nach
+Das Amt führt eine Liste von Hunden, für die eine Meldung nach
 Artikel 25 vorliegt.
 2 Die ordentliche Halterin oder der ordentliche Halter eines gefährlichen
 Hundes meldet dem Amt jeden Wurf dieses Hundes innert 10 Tagen.
 3 Der Staatsrat regelt den Zugriff auf die Daten dieser Liste und ihre
 Verwendung.
+1
+
 4. Vorbeugende Massnahmen
 Art. 29
 Sensibilisierung und Information
-1 Das Amt organisiert auf Anfrage der für die Erziehung zuständigen
+Das Amt organisiert auf Anfrage der für die Erziehung zuständigen
 Direktion 1) Sensibilisierungskurse in den Primarschulen zu folgenden
 Themen:
 a) Verhalten gegenüber einem Hund;
@@ -396,6 +413,8 @@ c) Aggressivität vorbeugen und Verhalten bei einem Angriff.
 3 Das Amt fördert ausserdem die Information der Hundehalterinnen und
 -halter sowie der Bevölkerung, insbesondere älterer Personen und Kinder,
 zu diesen Themen.
+1
+
 1) Heute: Direktion für Erziehung, Kultur und Sport.
 
 Art. 30
@@ -431,8 +450,11 @@ Haltungsbedingungen. Sie stellen sicher, dass die Käuferin oder der Käufer
 fähig ist, einen Hund zu halten. Gegebenenfalls müssen sie sich weigern,
 den Hund zu veräussern.
 Art. 32
+
 b) Zucht und Sozialisierung
+
 1 Die Selektion und die Aufzucht der Welpen sowie die Erziehung der
+
 Hunde sind darauf auszurichten, Hunde mit ausgeglichenem Charakter und
 guter Sozialisierbarkeit sowie geringer Aggressionsbereitschaft gegenüber
 Menschen und Tieren zu erhalten. Die Aggressionsbereitschaft darf bei
@@ -467,16 +489,22 @@ die Kriterien für die Anerkennung fest.
 2 Das Amt führt eine Liste der Ausbildnerinnen und Ausbildner.
 6. Pflichten von Halterinnen und Haltern
 Art. 35
+
 Im Allgemeinen
+
 1 Die Halterinnen und Halter sorgen dafür, dass sie den Bedürfnissen ihres
+
 Hundes nach den Vorschriften der Tierschutzgesetzgebung des Bundes
 gerecht zu werden. Sie unterstehen den Verpflichtungen nach Artikel 32.
 2 Die Halterinnen und Halter erziehen ihren Hund so, dass der Schutz der
 Personen, der Tiere und der Sachen gewährleistet ist. Sie müssen ihren
 Hund jederzeit unter Kontrolle haben.
 Art. 36
+
 Verbot bestimmter Praktiken
+
 1 Es ist verboten:
+
 a) aggressives Verhalten beim Hund zu provozieren;
 b) einem Hund beizubringen, sich mit dem Maul an einen Ast oder einen
 anderen Träger zu hängen;
@@ -489,8 +517,11 @@ Sicherheitsunternehmen verfügen, verwendet werden.
 3 Hunde, die nach Absatz 2 verwendet werden, dürfen ohne Bewilligung
 des Amtes nicht anderen Halterinnen oder Haltern übertragen werden.
 Art. 37
+
 Sauberkeit im öffentlichen Raum
+
 1 Hundehalterinnen und Hundehalter müssen verhindern, dass ihr Hund
+
 den öffentlichen Raum sowie Kulturen und Weiden verschmutzt. Sie
 müssen die Exkremente ihres Hundes entfernen.
 2 Die Gemeinden können zur Gewährleistung der Sauberkeit im
@@ -583,6 +614,7 @@ werden.
 Strafbestimmungen
 Art. 44
 1 Wer absichtlich gegen die Bestimmungen in den Artikeln 16, 19 Abs. 1,
+
 2 und 3, 20 Abs. 1 und 2, 21 Abs. 1, 25 Abs. 1, 26 Abs. 3, 31, 34 Abs. 1,
 35, 36 Abs. 1, 38 Abs. 1 und 39 verstösst, wird mit Busse bestraft.
 2 Übertretungen werden nach der Strafprozessordnung verfolgt und
@@ -616,19 +648,23 @@ entrichten, die vom Staatsrat festgelegt wird. Diese Steuer darf
 40 und 42 abgeschlossene Haftpflichtversicherung enthalten sein kann.
 Art. 46
 Händlerinnen und Händler
-1 Personen mit einem Hundehandelspatent entrichten eine einmalige
+Personen mit einem Hundehandelspatent entrichten eine einmalige
 kantonale Steuer pro Jahr, unabhängig von der Anzahl Hunde, die sie
 halten.
 2 Die Steuer wird nach den in der Interkantonalen Übereinkunft vom
 13. September 1943 über den Viehhandel festgelegten Modalitäten
 berechnet.
+1
+
 Art. 47
 Steuerbefreiung
-1 Hilfs-, Armee-, Polizei- und Lawinenhunde sowie die Hunde der
+Hilfs-, Armee-, Polizei- und Lawinenhunde sowie die Hunde der
 Wildhüter-Fischereiaufseher und die Hunde für die Nachsuche von
 verletzten oder toten Tieren sind von der Steuer befreit.
 2 Der Staatsrat kann weitere Fälle vorsehen, in denen eine Befreiung von
 der Hundesteuer durch das öffentliche Interesse gerechtfertigt ist.
+1
+
 Art. 48
 Kennzeichen oder Beleg
 Die Entrichtung der Steuer wird durch ein Kennzeichen oder einen Beleg
@@ -652,13 +688,19 @@ ordentlichen Hundehalterinnen und -haltern eine Hundesteuer zu erheben.
 2 Diese Steuer darf 200 Franken pro Tier und Jahr nicht übersteigen. Sie
 darf weder progressiv noch degressiv sein.
 Art. 51
+
 Händlerinnen und Händler
+
 1 Personen mit einem Hundehandelspatent entrichten einmal jährlich eine
+
 Gemeindesteuer, unabhängig von der Anzahl Hunde, die sie halten.
-2 Die Steuer wird nach den in der Interkantonalen Übereinkunft vom
+Die Steuer wird nach den in der Interkantonalen Übereinkunft vom
 13. September 1943 über den Viehhandel festgelegten Modalitäten
 berechnet. Im Übrigen legt der Staatsrat die Berechnungsmodalitäten der
 Steuer fest.
+
+2
+
 Art. 52
 Steuerbefreiung
 Die in Artikel 47 vorgesehenen Fälle der Steuerbefreiung gelten auch für
@@ -680,12 +722,13 @@ die
 Rechtsmittel
 Art. 54
 Im Allgemeinen
-1 Die in Anwendung dieses Gesetzes erlassenen Verfügungen können
+Die in Anwendung dieses Gesetzes erlassenen Verfügungen können
 gemäss dem Gesetz über die Verwaltungsrechtspflege mit Beschwerde
 angefochten werden.
 2 Eine Beschwerde gegen eine Massnahme, die in Anwendung von Artikel
 21 Abs. 3, 23 Abs. 1, 24, 26 Abs. 1 und 27 Abs. 1 Bst. a–h getroffen
 wurde, hat keine aufschiebende Wirkung.
+1
 
 15
 
@@ -698,16 +741,18 @@ Im Steuerbereich
 1 Gegen Verfügungen, die die kantonale Steuer festsetzen, kann innert
 30 Tagen bei der Behörde, die die angefochtene Verfügung getroffen hat,
 Einsprache erhoben werden.
-2
-Die Einspracheentscheide sind mit Beschwerde an das
-Verwaltungsgericht anfechtbar.
+2 Die Einspracheentscheide sind mit Beschwerde an das Kantonsgericht
+anfechtbar.
 3 Verfügungen, die die Gemeindesteuer festsetzen, können gemäss dem
 Gesetz über die Gemeindesteuer angefochten werden.
 9. KAPITEL
 Schlussbestimmungen
 Art. 56
+
 Übergangsrecht
+
 1 Halterinnen und Halter, die einen Hund nach Artikel 20 Abs. 1 Bst. a und
+
 b besitzen, melden ihren Hund innert 3 Monaten nach Inkrafttreten dieses
 Gesetzes dem Amt. Dieses ergreift innerhalb von 3 Monaten die in Artikel
 27 vorgesehenen Massnahmen. Solche Hunde müssen auf jeden Fall
