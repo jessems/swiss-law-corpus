@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "311.4"
 title: "Gesetz über die Ausbildungsbeiträge"
 lang: "de"
-version: "1995-04-30"
-source: "https://www.lexfind.ch/tolv/181242/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/181243/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32133"
 format: "pdf"
 ---
@@ -32,31 +32,44 @@ Lebenshaltungskosten nicht ausreicht; zu berücksichtigen sind auch Unterstützu
 
 Art. 2
 
-Gesuchsberechtigung
+Gesuchsberechtigung 4
 
-Um Gewährung von Ausbildungsbeiträgen können ein Gesuch stellen:
+Ein Gesuch um Gewährung von Ausbildungsbeiträgen können stellen:
 1.
 
-Personen mit schweizerischem Bürgerrecht;
+Schweizer Bürgerinnen und Bürger;
 
 2.
 
-Personen mit ausländischem Bürgerrecht, wenn sie die Niederlassungsbewilligung haben;
+Ausländerinnen und Ausländer mit Niederlassungsbewilligung in der Schweiz;
 
 3.
 
-von der Schweiz anerkannte Flüchtlinge und Staatenlose.
+in der Schweiz wohnhafte und von ihr anerkannte Flüchtlinge und Staatenlose;
+
+4.
+
+Bürgerinnen und Bürger von Mitgliedstaaten der Europäischen Union, soweit sie gemäss dem Abkommen vom 21.
+Juni 1999 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und
+ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) in der Fassung des Protokolls
+vom 26. Oktober 2004 über die Ausdehnung des Freizügigkeitsabkommens auf die neuen EG-Mitgliedstaaten in
+der Frage der Stipendien und Studiendarlehen den Schweizer Bürgerinnen und Bürgern gleich gestellt sind;
+
+5.
+
+Bürgerinnen und Bürger von Mitgliedstaaten der Europäischen Freihandelsassoziation (EFTA), soweit sie gemäss
+dem Abkommen vom 21. Juni 2001 zur Änderung des EFTA-Übereinkommens in der Frage der Stipendien und
+Studiendarlehen den Schweizer Bürgerinnen und Bürgern gleichgestellt sind.
 
 II.
 
 BEITRAGSBERECHTIGUNG
 
 Art. 3
-1
 
 Anspruch auf Ausbildungsbeiträge
 
-Anspruch auf Ausbildungsbeiträge hat, wer gesuchsberechtigt ist und nach erfüllter obligatorischer Schulzeit:
+1 Anspruch auf Ausbildungsbeiträge hat, wer gesuchsberechtigt ist und nach erfüllter obligatorischer Schulzeit:
 
 1.
 
@@ -81,8 +94,8 @@ bei Beginn der Ausbildung das 40. Altersjahr noch nicht erfüllt hat.
 2 In begründeten Fällen, wie zu beruflichem Wiedereinstieg und wirtschaftlicher Existenzsicherung, kann von der
 Altersbeschränkung abgewichen werden. In Härtefällen kann von der Voraussetzung der Erfüllung der obligatorischen
 Schulzeit abgesehen werden, wenn der Besuch einer öffentlichen Schule unzumutbare Kosten verursacht.
-3 Wird eine Ausbildung, die gleichwertig im Kanton möglich ist, ausserhalb des Kantons absolviert, sind höchstens
-die Kosten für den Besuch der Ausbildungsstätte im Kanton massgebend; vorbehalten bleibt der Besuch von
+3 Wird eine Ausbildung, die gleichwertig im Kanton möglich ist, ausserhalb des Kantons absolviert, sind höchstens die
+Kosten für den Besuch der Ausbildungsstätte im Kanton massgebend; vorbehalten bleibt der Besuch von
 ausserkantonalen Ausbildungsstätten, mit denen eine besondere Vereinbarung besteht. Beim Besuch ausländischer
 Hochschulen, Fachschulen und anderer anerkannter Ausbildungsgänge an Universitäten sind in der Regel die vollen
 Kosten zu berücksichtigen.
@@ -121,23 +134,30 @@ zumutbarer Eigen- und Fremdleistungen für die anerkannten Ausbildungs- und Lebe
 aufkommen kann.
 Art. 8
 
-Stipendienrechtlicher Wohnsitz
+Stipendienrechtlicher Wohnsitz 4
 
-1 Der stipendienrechtliche Wohnsitz einer gesuchstellenden Person befindet sich am zivilrechtlichen Wohnsitz ihrer
-Eltern oder am Sitz der zuletzt zuständigen Vormundschaftsbehörde.
-2 Eine Person, die das Nidwaldner Bürgerrecht besitzt, hat den stipendienrechtlichen Wohnsitz in Nidwalden, wenn
-kein Elternteil in der Schweiz Wohnsitz hat oder wenn sie elternlos ist, vor Beginn der Ausbildung ihren Wohnsitz im
-Ausland hatte und sich zur Ausbildung in der Schweiz befindet. Hat diese Person das Bürgerrecht mehrerer Kantone, ist
-sie im Kanton Nidwalden stipendienberechtigt, sofern sie das Nidwaldner Bürgerrecht zuletzt erworben hat.
-3 Für mündige, von der Schweiz anerkannte Flüchtlinge und Staatenlose, deren Eltern im Ausland Wohnsitz haben,
-ist der zivilrechtliche auch der stipendienrechtliche Wohnsitz.
-4 Mündige Gesuchsteller begründen in jenem Kanton einen eigenen stipendienrechtlichen Wohnsitz, in dem sie nach
-Abschluss einer Erstausbildung und vor Beginn der neuen Ausbildung während mindestens zwei Jahren niedergelassen
-und auf Grund eigener Erwerbstätigkeit finanziell unabhängig waren; der Erwerbstätigkeit wird die Führung eines
-Familienhaushaltes gleichgestellt.
-5
+1 Der stipendienrechtliche Wohnsitz ist:
 
-Ein einmal erworbener stipendienrechtlicher Wohnsitz bleibt bis zur Begründung eines neuen bestehen.
+1.
+
+der zivilrechtlichen Wohnsitz der Eltern oder der Sitz der zuletzt zuständigen Vormundschaftsbehörde;
+
+2.
+
+für Schweizer Bürgerinnen und Bürger, deren Eltern nicht in der Schweiz Wohnsitz haben oder die elternlos im
+Ausland wohnen (Auslandschweizerinnen und -schweizer) der Heimatkanton;
+
+3.
+
+für mündige, von der Schweiz anerkannte Flüchtlinge und Staatenlose, deren Eltern im Ausland Wohnsitz haben
+der zivilrechtliche Wohnsitz; für Flüchtlinge gilt diese Regel, wenn sie dem Kanton zur Betreuung zugewiesen sind;
+
+4.
+
+für mündige Personen, die nach Abschluss einer ersten Ausbildung und vor Beginn der Ausbildung, für die sie
+Stipendien oder Darlehen beanspruchen, während mindestens zwei Jahren in einem Kanton wohnhaft und dort auf
+Grund eigener Erwerbstätigkeit finanziell unabhängig waren: dieser Kanton.
+2 Ein einmal erworbener stipendienrechtlicher Wohnsitz bleibt bis zur Begründung eines neuen bestehen.
 
 Art. 9
 
@@ -153,17 +173,9 @@ Art. 10
 
 Beitragsarten
 
-1
-
-Ausbildungsbeiträge werden als Stipendien oder als Darlehen gewährt.
-
-2
-
-Stipendien sind Beiträge, die nicht zurückzuzahlen sind.
-
-3
-
-Darlehen sind Beiträge, die grundsätzlich zu verzinsen und zurückzuzahlen sind.
+1 Ausbildungsbeiträge werden als Stipendien oder als Darlehen gewährt.
+2 Stipendien sind Beiträge, die nicht zurückzuzahlen sind.
+3 Darlehen sind Beiträge, die grundsätzlich zu verzinsen und zurückzuzahlen sind.
 
 Art. 11
 
@@ -171,9 +183,7 @@ Form der Gewährung
 
 1 Für die Vorbildung und die Erstausbildung werden in der Regel Stipendien gewährt; sie können durch Darlehen
 ergänzt werden.
-2
-
-Für andere anerkannte Ausbildungen werden Stipendien, Darlehen oder beides gewährt.
+2 Für andere anerkannte Ausbildungen werden Stipendien, Darlehen oder beides gewährt.
 
 Art. 12
 
@@ -181,11 +191,10 @@ Ansätze
 
 Die Höchst- und Mindestansätze werden vom Regierungsrat festgelegt.
 Art. 13
-1
 
 Massgebende Verhältnisse
 
-Für die Zuerkennung und Bemessung von Ausbildungsbeiträgen sind massgebend:
+1 Für die Zuerkennung und Bemessung von Ausbildungsbeiträgen sind massgebend:
 
 1.
 
@@ -206,7 +215,6 @@ besondere persönliche Verhältnisse.
 
 2 Im Rahmen dieser Grundsätze sind Pauschalierungen zulässig; die Berechnung erfolgt nach einem Punktesystem,
 das in einem vom Regierungsrat zu erlassenden Reglement festgelegt wird.
-
 3 Die finanzielle Leistungsfähigkeit der Eltern wird nur teilweise berücksichtigt, wenn die gesuchstellende Person eine
 Erstausbildung abgeschlossen hat und entweder mindestens 25 Jahre alt ist oder vor Beginn der Ausbildung während
 mindestens zwei Jahren durch eigene Erwerbstätigkeit finanziell unabhängig war; der Erwerbstätigkeit wird die Führung
@@ -214,22 +222,18 @@ eines Familienhaushaltes gleichgestellt.
 4 Für die Berücksichtigung der finanziellen Verhältnisse der gesuchstellenden Person, der Eltern sowie anderer
 gesetzlich Verpflichteter wird auf die rechtskräftigen Steuerveranlagungen des Vorjahres abgestellt. Solange diese nicht
 vorliegen, können Ausbildungsbeiträge nur provisorisch ausgerichtet werden. Der Regierungsrat regelt die Einzelheiten
-in einer Vollzugsverordnung. 2
+in einer Vollzugsverordnung. 3
 
 Art. 14
-1
 
 Dauer der Beitragsleistung
 
-Ausbildungsbeiträge werden für die ordentliche Ausbildungsdauer gewährt.
-
+1 Ausbildungsbeiträge werden für die ordentliche Ausbildungsdauer gewährt.
 2 Für mehrjährige Ausbildungsgänge, namentlich für Hochschulstudien, werden die Beiträge bis zwei Semester über
 die ordentliche Studiendauer hinaus gewährt.
 3 Aus wichtigen Gründen können Ausbildungsbeiträge ausnahmsweise für eine längere Ausbildungsdauer gewährt
 werden.
-4
-
-Die rückwirkende Gewährung von Ausbildungsbeiträgen ist ausgeschlossen.
+4 Die rückwirkende Gewährung von Ausbildungsbeiträgen ist ausgeschlossen.
 
 Art. 15
 
@@ -237,9 +241,7 @@ Wechsel der Ausbildung
 
 1 Wird die Ausbildung aus wichtigen Gründen vor ihrem Abschluss gewechselt, werden auch für die neu gewählte
 Ausbildung Ausbildungsbeiträge gewährt; für die Dauer der Beitragsleistung ist Art. 14 anwendbar.
-2
-
-Bei einem Wechsel der Ausbildung können Auflagen und Einschränkungen verfügt werden.
+2 Bei einem Wechsel der Ausbildung können Auflagen und Einschränkungen verfügt werden.
 
 Art. 16
 
@@ -247,8 +249,10 @@ Verweigerung und Beschränkung
 
 Bei Zweitausbildungen und Weiterbildungen können Ausbildungsbeiträge zur Vermeidung von Missbräuchen verweigert,
 gekürzt oder mit besonderen Auflagen verbunden werden.
-IV. ANSPRUCHSVERWIRKUNG, RÜCKERSTATTUNG UND
-UMWANDLUNG VON AUSBILDUNGSBEITRÄGEN
+IV.
+
+ANSPRUCHSVERWIRKUNG, RÜCKERSTATTUNG UND UMWANDLUNG VON AUSBILDUNGSBEITRÄGEN
+
 Art. 17
 
 Anspruchsverwirkung
@@ -262,40 +266,36 @@ Rückerstattung von Stipendien
 
 1 Stipendien, die zweckwidrig verwendet oder trotz Verwirkung des Anspruchs bezogen wurden, sind
 zurückzuerstatten.
-2
-
-Auf die Rückerstattung kann in Härtefällen auf Gesuch hin ganz oder teilweise verzichtet werden.
-
+2 Auf die Rückerstattung kann in Härtefällen auf Gesuch hin ganz oder teilweise verzichtet werden.
 3 Der Anspruch auf Rückerstattung erlischt, wenn er nicht binnen einem Jahr nach erfolgter Kenntnisnahme von der
 zuständigen Behörde geltend gemacht wird, spätestens jedoch zehn Jahre seit der einzelnen Zahlung von Stipendien.
 
 Art. 19
-1
 
 Rückerstattung von Ausbildungsdarlehen
 
-Ausbildungsdarlehen sind gemäss den Bestimmungen des Darlehensvertrages zurückzuerstatten.
-
+1 Ausbildungsdarlehen sind gemäss den Bestimmungen des Darlehensvertrages zurückzuerstatten.
 2 Auf die Verzinsung und die Rückerstattung von Ausbildungsdarlehen kann in Härtefällen auf Gesuch hin ganz oder
 teilweise verzichtet werden.
+
+Art. 20
 
 Art. 20
 
 Umwandlung eines Ausbildungsdarlehens
 
 Bei unverschuldeter Notlage oder beim Tod des Darlehensempfängers kann ein Darlehen nachträglich in ein Stipendium
+
 umgewandelt werden.
 V.
 
 SCHLUSSBESTIMMUNGEN
 
 Art. 21
-1
 
 Vollzug
 
-Der Landrat erlässt die zum Vollzug dieses Gesetzes erforderliche Verordnung.
-
+1 Der Landrat erlässt die zum Vollzug dieses Gesetzes erforderliche Verordnung.
 2 Er ordnet insbesondere die Zuständigkeit der Behörden und Amtsstellen, das Verfahren sowie die Verzinsung und
 Rückzahlung der Ausbildungsdarlehen.
 
@@ -303,7 +303,24 @@ Art. 22
 
 Rechtskraft
 
-1 Dieses Gesetz tritt zusammen mit der zugehörigen Verordnung in Kraft; es ist im Amtsblatt zu veröffentlichen und
-in die Gesetzessammlung aufzunehmen.
+1 Dieses Gesetz tritt zusammen mit der zugehörigen Verordnung in Kraft; es ist im Amtsblatt zu veröffentlichen und in
+die Gesetzessammlung aufzunehmen.
 2 Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Gesetz vom 29. April
-1984 über die Ausbildungsbeiträge (Stipendiengesetz) 3 .
+
+1984 über die Ausbildungsbeiträge (Stipendiengesetz) 2 .
+Endnoten
+1
+
+A 1995, 573
+
+2
+
+A 1984, 542
+
+3
+
+Fassung gemäss Landratsbeschluss vom 22. März 2000, A 2000, 415, 890, 1623; in Kraft seit 1. Januar 2001
+
+4
+
+Fassung gemäss Landratsbeschluss vom 24. Oktober 2007, A 2007, 1734, A 2008, 92; in Kraft seit 1. Januar 2008
