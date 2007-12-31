@@ -1,166 +1,89 @@
 ---
 jurisdiction: "NE"
 number: "820.301"
-title: "Règlement d'exécution de la loi d'introduction de la loi fédérale sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité"
+title: "Règlement d'exécution de la loi d'introduction de la loi fédérale sur les prestations complémentaires à l'AVS et à l'AI"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/60979/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/60983/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11539"
 format: "pdf"
 ---
 
 820.301
-13
+10
 décembre
-2000
+2007
 
 Règlement d'exécution
-de la loi d'introduction de la loi fédérale
-sur les prestations complémentaires
-à l'assurance-vieillesse, survivants et invalidité (RLCPC)
-
-Etat au
-er
-1 janvier 2007
+de la loi d'introduction de la loi fédérale sur les
+prestations complémentaires à l'AVS et à l'AI (RLCPC)
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur les prestations complémentaires à l'assurance-vieillesse,
-survivants et invalidité (LPC), du 19 mars 19651), et ses dispositions
-d'exécution;
+vu la loi fédérale sur les prestations complémentaires à l'AVS et à l'AI (LPC),
+du 6 octobre 20061), et ses dispositions d'exécution;
 vu la loi d'introduction de la loi fédérale sur les prestations complémentaires à
-l'assurance-vieillesse, survivants et invalidité, du 10 novembre 19992);
-sur la proposition du conseiller d'Etat, chef du Département de l'économie
-publique,
+l'AVS et à l'AI, du 6 novembre 20072);
+sur la proposition du conseiller d'Etat, chef du Département de l'économie,
 arrête:
 
-Droit aux
-prestations
-complémentaires
+Montants
+reconnus
+a) établissements
+pour personnes
+âgées
 
-Article premier Aux conditions prévues par la loi fédérale sur les prestations
-complémentaires à l'assurance-vieillesse, survivants et invalidité (LPC), du 19
-mars 1965, les bénéficiaires de rentes de l'assurance-vieillesse (AVS), de
-rentes, d'allocations pour impotents ou d'indemnités journalières de
-l'assurance-invalidité
-(AI)
-peuvent
-prétendre
-à
-des
-prestations
-complémentaires lorsque:
-a) ils ont leur domicile dans le canton;
-b) leurs dépenses reconnues sont supérieures à leurs revenus déterminants.
+Article premier 1En application de l’article 4, alinéa 1, lettres a et b, LCPC, le
+Conseil d’Etat fixe, par arrêtés séparés, les taxes journalières et le montant
+des dépenses personnelles applicables aux personnes vivant en permanence
+ou pour une longue période dans les établissements spécialisés pour
+personnes âgées, autorisés au sens de la loi de santé (LS), du 6 février 19953).
+2
 
-Information
+Pour les personnes séjournant hors canton dans des institutions similaires à
+celles visées par l'alinéa 1, les taxes journalières fixées par le canton du lieu
+de séjour sont applicables. Pour ces personnes, le montant des dépenses
+personnelles est équivalent à celui fixé en vertu de l'alinéa 1.
+b) autres
+établissements
+spécialisés
 
-Art. 2 L’information est assurée de manière adéquate aux ayants droit
-potentiels:
-a) au moyen d’avis officiels publiés chaque année dans la Feuille officielle;
-b) ainsi que par l’envoi régulier, par le biais des caisses de compensation,
-d’une information à tous les rentiers.
+Art. 2 1En application de l’article 4, alinéa 1, lettres a et b, LCPC, le Conseil
+d’Etat fixe, par arrêté séparé, les taxes journalières et le montant des
+dépenses personnelles applicables aux personnes vivant en permanence ou
+pour une longue période dans les établissements spécialisés reconnus au
+sens de la loi sur l’aide financière aux établissements spécialisés pour enfants
+et adolescents du canton (LESEA), du 22 novembre 19674), ou de la loi sur les
+mesures en faveur des invalides, du 11 décembre 19725).
+2
 
-Montant destiné à
-la couverture des
-besoins vitaux
+Pour les personnes séjournant hors canton dans des institutions similaires à
+celles visées par l'alinéa 1 et reconnues par arrêté du Conseil d'Etat ou par la
+Convention intercantonale des institutions spécialisées (CIIS), le Conseil d'Etat
+fixe, par arrêté séparé, les taxes journalières applicables. Pour ces personnes,
+le montant des dépenses personnelles est équivalent à celui fixé en vertu de
+l'alinéa 1.
+Fortune
+Art. 3 Pour les bénéficiaires de rentes de vieillesse qui séjournent
+déterminante pour durablement dans un home ou un hôpital, un cinquième de la fortune nette,
+le calcul du revenu
 
-Art. 33) 1Le montant destiné à la couverture des besoins vitaux, par année,
-est fixé à:
-Fr.
-– pour les personnes seules ............................................................ 18.140.–
-– pour les couples et partenaires enregistrés selon LPart................ 27.210.–
-– pour les orphelins et les enfants donnant droit à une rente ..........
-9.480.–
+après déduction de la franchise prévue à l'article 11, alinéa 1, lettre c, LPC, est
+pris en compte pour le calcul des revenus déterminants.
+o
 
-FO 2000 No 97
+FO 2007 N 94
 1)
 RS 831.30
 2)
 RSN 820.30
 3)
-Teneur selon A du 17 novembre 2004 (FO 2004 N° 91), A du 12 décembre 2005 (FO 2005
-N° 97) et A du 13 décembre 2006 (FO 2006 N° 96)
+RSN 800.1
+4)
+RSN 832.10
+5)
+RSN 820.22
 
 1
-
-820.301
-2
-
-Ce dernier montant est entièrement pris en compte pour les deux premiers
-enfants, puis à raison des deux tiers pour deux autres enfants et d'un tiers
-pour chacun des enfants suivants.
-Loyer maximum
-reconnu
-
-Art. 44) 1Le loyer d'un appartement, avec les frais accessoires qui s'y
-rapportent, est reconnu, par année, jusqu'à concurrence de:
-Fr.
-– pour les personnes seules ............................................................ 13.200.–
-– pour les couples et partenaires enregistrés selon LPart et les
-personnes qui ont des enfants ayant ou donnant droit à une
-rente ..............................................................................................
-
-15.000.–
-
-2
-
-Si la location d’un appartement permettant la circulation d’une chaise roulante
-est nécessaire, le montant maximum des frais arrêté par le canton est majoré
-de 3600 francs.
-Argent de poche
-
-Art. 55) 1Le montant laissé à la disposition des pensionnaires des homes et
-des hôpitaux pour leurs dépenses personnelles est fixé selon le critère de
-l’autonomie sociale.
-2
-
-Le degré d’autonomie sociale est déterminé par du personnel médical, selon
-un système d’évaluation établi par le Département de l’économie.
-3
-
-Les informations nécessaires au calcul des prestations complémentaires
-doivent être transcrites sur l’attestation d’évaluation pour les dépenses
-personnelles reconnue par la Caisse cantonale neuchâteloise de
-compensation. Le personnel soignant des homes et autres institutions
-reconnues est compétent pour agir dans ce sens.
-4
-
-Les montants suivants sont pris en compte chaque mois pour les dépenses
-personnelles:
-Fr.
-– autonomie totale .............................................................................. 300.–
-– autonomie légèrement défaillante .................................................... 240.–
-– autonomie moyennement défaillante ............................................... 190.–
-– autonomie totalement défaillante ..................................................... 150.–
-5
-
-Le montant maximum est attribué aux bénéficiaires de prestations
-complémentaires placés au sein d’un établissement dépendant du service des
-établissements spécialisés.
-6
-
-Le personnel des homes et autres institutions reconnues est tenu de
-collaborer avec l’autorité compétente dans le cadre de la procédure de
-classification. A défaut d’information, le montant minimal sera retenu pour les
-dépenses personnelles.
-Fortune
-Art. 6 Pour les bénéficiaires de rentes de vieillesse qui séjournent
-déterminante pour
-durablement dans un home ou un hôpital, un cinquième de la fortune nette,
-le calcul du revenu
-
-après déduction de la franchise prévue à l'article 3c, alinéa 1, lettre c, LPC, est
-pris en compte pour le calcul des revenus déterminants.
-
-4)
-5)
-
-2
-
-Teneur selon A du 12 décembre 2005 (FO 2005 N° 97) et A du 13 décembre 2006 (FO 2006
-N° 96)
-Teneur selon A du 12 décembre 2005 (FO 2005 N° 97) et A du 13 décembre 2006 (FO 2006
-N° 96)
 
 820.301
 Assurance
@@ -168,57 +91,64 @@ obligatoire des
 soins
 a) primes
 
-Art. 7 Dans la mesure où, conformément à l'article 15 de la loi d'introduction
+Art. 4 Dans la mesure où, conformément à l'article 15 de la loi d'introduction
 de la loi fédérale sur l'assurance-maladie, du 4 octobre 1995, les primes pour
 l'assurance obligatoire des soins des personnes bénéficiaires de prestations
 complémentaires à l'assurance-vieillesse, survivants et invalidité sont
 intégralement subsidiées par le canton, sous réserve d'une limite maximale
-fixée par le Conseil d'Etat, le montant forfaitaire prévu à l'article 3b, alinéa 3,
+fixée par le Conseil d'Etat, le montant forfaitaire prévu à l'article 10, alinéa 3,
 lettre d, LPC n'est pas pris en compte dans le calcul des dépenses reconnues.
 
 b) frais médicaux
 
-Art. 8 Les personnes dont la part des revenus déterminants excédant les
+Art. 5 Les personnes dont la part des revenus déterminants excédant les
 dépenses reconnues est inférieure au montant forfaitaire annuel pour
-l'assurance obligatoire des soins, au sens de l'article 3b, alinéa 3, lettre d,
-LPC, sont en droit de se faire rembourser l'intégralité des frais médicaux
-reconnus par le droit fédéral.
+l'assurance obligatoire des soins, au sens de l'article 10, alinéa 3, lettre d,
+LPC, sont en droit de se faire rembourser les frais médicaux établis selon
+l’article 14 LPC.
 
-Cas de rigueur
+Information
 
-Art. 96) 1Dans les cas de rigueur, notamment en considération d'une charge
-de loyer ou de frais médicaux extraordinaires, des prestations particulières
-peuvent être accordées par le canton indépendamment des normes fédérales.
-2
+Art. 6 L'information est assurée de manière adéquate aux ayants droit
+potentiels:
+a) au moyen d'avis officiels publiés chaque année dans la Feuille officielle;
+b) ainsi que par l'envoi régulier, par le biais des caisses de compensation,
+d'une information à tous les rentiers.
 
-Ces prestations sont accordées par le Département de l'économie sur
-proposition de la Caisse cantonale de compensation.
-3
+Demande de
+prestations
+complémentaires
 
-Elles sont entièrement à la charge de l’Etat.
+Art. 7 La demande de prestations complémentaires est présentée auprès de
+l'agence communale AVS de la commune de domicile.
 
-Abrogation du droit Art. 10
-antérieur
-
-Sont abrogés:
-
-a) le règlement d'exécution de la loi sur les prestations complémentaires à
-l'assurance-vieillesse, survivants et invalidité, du 9 mars 19717);
-
-b) l’arrêté concernant l'adaptation du droit cantonal aux nouvelles normes
-fédérales en matière de prestations complémentaires à l'assurancevieillesse, survivants et invalidité, du 10 décembre 19978).
 Exécution
 
-Art. 11 La Caisse cantonale de compensation est chargée de l'application du
-présent règlement, qui entre en vigueur le 1er janvier 2001, sera publié dans la
-Feuille officielle et inséré au Recueil de la législation neuchâteloise.
+Art. 8 La Caisse cantonale neuchâteloise de compensation est chargée de
+l'exécution du présent règlement.
+
+Abrogation
+
+Art. 9 Le règlement d'exécution de la loi d'introduction de la loi fédérale sur
+les prestations complémentaires à l'assurance-vieillesse, survivants et
+invalidité (RLCPC), du 13 décembre 20006), est abrogé.
+
+Entrée en vigueur
+et publication
+
+Art. 10
+
+1
+
+Le présent règlement entre en vigueur le 1er janvier 2008.
+
+2
+
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
 
 6)
-7)
-8)
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-RLN IV 523
-FO 1997 No 96
+2
 
-3
+FO 2000 N° 97
