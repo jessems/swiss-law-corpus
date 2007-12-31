@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/443"
 title: "Verordnung vom 25. August 1999 über den Umgang mit Organismen in geschlossenen Systemen (Einschliessungsverordnung, ESV)"
 short: "ESV"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/443/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-443-20070101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/443/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-443-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Systemen
 814.912
 
 (Einschliessungsverordnung, ESV)
-vom 25. August 1999 (Stand am 5. Dezember 2006)
+vom 25. August 1999 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 29b Absätze 2 und 3, 29f, 38 Absatz 3, 39 Absatz 1, 41
@@ -488,7 +488,8 @@ Bundesamt für Gesundheit (BAG), dem BAFU, der Schweizerischen
 Unfallversicherungsanstalt (SUVA), der Eidgenössischen Fachkommission
 für biologische Sicherheit (EFBS), der vom Standortkanton bezeichneten
 Fachstelle sowie, auf dessen Wunsch, dem Staatssekretariat für Wirtschaft
-(SECO); für Tätigkeiten mit tier- oder pflanzenpathogenen Organismen übermittelt sie die Unterlagen zusätzlich dem Bundesamt für Veterinärwesen
+(SECO); für Tätigkeiten mit tier- oder pflanzenpathogenen Organismen
+übermittelt sie die Unterlagen zusätzlich dem Bundesamt für Veterinärwesen
 (BVET) und dem Bundesamt für Landwirtschaft (BLW), für Tätigkeiten mit
 Tieren und Pflanzen zusätzlich der Eidgenössischen Ethikkommission für
 die Gentechnik im ausserhumanen Bereich (EKAH) zur Stellungnahme;
@@ -540,7 +541,8 @@ Für die im Zusammenhang mit melde- oder bewilligungspflichtigen Tätigkeiten
 erforderlichen Entscheide zuständig ist:
 a.
 
-das BAG im Einvernehmen mit dem BAFU, wenn bei der Tätigkeit das Risiko für den Menschen im Vordergrund steht;
+das BAG im Einvernehmen mit dem BAFU, wenn bei der Tätigkeit das
+Risiko für den Menschen im Vordergrund steht;
 
 b.
 
@@ -630,7 +632,8 @@ b.
 
 die bei der Einreichung einer Meldung oder eines Bewilligungsgesuchs
 gemachten Angaben zu den verwendeten Organismen und zur Tätigkeit mit
-den tatsächlich verwendeten Organismen und der ausgeführten Tätigkeit übereinstimmen;
+den tatsächlich verwendeten Organismen und der ausgeführten Tätigkeit
+übereinstimmen;
 
 c.
 
@@ -883,38 +886,7 @@ Kapitel 3a:14 ...
 Art. 29a
 
 4. Kapitel: Schlussbestimmungen
-Art. 30
-
-Übergangsbestimmungen
-
-1 Melde- oder bewilligungspflichtige Tätigkeiten mit gentechnisch veränderten oder
-
-pathogenen Organismen dürfen noch bis zum 31. Oktober 2000 ohne Meldung oder
-Bewilligung durchgeführt werden.
-2 In Betrieben, die vor Inkrafttreten dieser Verordnung der Störfallverordnung vom
-
-27. Februar 199115 (Stand 31. Okt. 1999) unterstellt waren, dürfen Tätigkeiten mit
-gentechnisch veränderten oder pathogenen Mikroorganismen noch bis zum 31. Oktober 2002 durchgeführt werden, ohne dass:
-a.
-
-die nach Artikel 10 erforderlichen Sicherheitsmassnahmen ergriffen werden,
-sofern die Sicherheitsmassnahmen nach der Störfallverordnung (Stand
-31. Okt. 1999) ergriffen werden;
-
-b.
-
-die Haftpflicht sichergestellt ist.
-
-3 Tätigkeiten mit allen übrigen gentechnisch veränderten Organismen, die der Klas-
-
-se 1 oder 2 zugeordnet sind, dürfen noch bis zum 31. Oktober 2001 durchgeführt
-werden, ohne dass die nach Artikel 10 erforderlichen Sicherheitsmassnahmen ergriffen werden, sofern die Sicherheitsmassnahmen der Richtlinien vom 18. September
-199516 der Interdisziplinären Schweizerischen Kommission für Biologische Sicherheit in Forschung und Technik ergriffen werden.
-4 Tätigkeiten mit allen übrigen nicht gentechnisch veränderten, pathogenen Orga-
-
-nismen, die vor Inkrafttreten dieser Verordnung aufgenommen wurden und der
-Klasse 2 zugeordnet sind, dürfen noch bis zum 31. Oktober 2001 durchgeführt werden, ohne dass die nach Artikel 10 erforderlichen Sicherheitsmassnahmen ergriffen
-werden.
+Art. 3015
 Art. 31
 
 Inkrafttreten
@@ -924,14 +896,13 @@ Diese Verordnung tritt am 1. November 1999 in Kraft.
 14
 
 15
-16
 
 Eingefügt durch Ziff. I 3 der V vom 19. Nov. 2003 über die Änderung von Verordnungen
-im Zusammenhang mit dem Gentechnikgesetz (AS 2003 4793). Aufgehoben durch Ziff.
-II 82 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die
-Totalrevision der Bundesrechtspflege, mit Wirkung seit 1. Jan. 2007 (AS 2006 4705).
-SR 814.012
-Bezugsquelle: BAFU, 3003 Bern.
+im Zusammenhang mit dem Gentechnikgesetz (AS 2003 4793). Aufgehoben durch
+Ziff. II 82 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an
+die Totalrevision der Bundesrechtspflege, mit Wirkung seit 1. Jan. 2007 (AS 2006 4705).
+Aufgehoben durch Ziff. IV 35 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
 13
 
@@ -1182,7 +1153,7 @@ c.
 
 Tätigkeiten mit nicht gentechnisch veränderten Organismen, die pathogen
 sind für Pflanzen, Pilze oder Flechten, wenn sie die Kriterien von Anhang 2
-der Freisetzungsverordnung vom 25. August 199917 erfüllen.
+der Freisetzungsverordnung vom 25. August 199916 erfüllen.
 
 4 Analysen aus klinischem Material (medizinisch-mikrobiologische Diagnostik) sind
 in der Regel der Klasse 2 zuzuordnen. Werden pathogene Organismen der Gruppe 3
@@ -1196,7 +1167,7 @@ Klasse 4 zuzuordnen.
 
 Organismen verwendet, so ist das Risiko der Tätigkeit insbesondere auf Grund der
 folgenden Komponenten zu bewerten:
-17
+16
 
 SR 814.911
 
@@ -1451,7 +1422,7 @@ Einschliessungsverordnung
 Risikobewertung
 a.
 
-Nachvollziehbare Aufzeichnung der nach Artikel 8 verlangten Risikobewertung18;
+Nachvollziehbare Aufzeichnung der nach Artikel 8 verlangten Risikobewertung17;
 
 b.
 
@@ -1518,15 +1489,15 @@ voraussichtliche Dauer der Tätigkeit.
 
 24
 
+17
 18
-19
 
 814.912
 
 Risikobewertung
 a.
 
-Nachvollziehbare Aufzeichnung der nach Artikel 8 verlangten Risikobewertung19;
+Nachvollziehbare Aufzeichnung der nach Artikel 8 verlangten Risikobewertung18;
 
 b.
 
@@ -1706,7 +1677,7 @@ Personal;
 d.
 
 Einhaltung der Grundsätze der guten mikrobiologischen Praxis nach
-Anhang 3 Ziffer 1 Absatz 1 der Verordnung vom 25. August 199920 über
+Anhang 3 Ziffer 1 Absatz 1 der Verordnung vom 25. August 199919 über
 den Schutz der Arbeitnehmerinnen und Arbeitnehmer vor Gefährdung durch
 Mikroorganismen, einschliesslich der Bereitstellung von Wasch- und
 Dekontaminationseinrichtungen für das Personal;
@@ -1732,7 +1703,7 @@ eines Austretens von Organismen.
 2. Zusätzliche Sicherheitsmassnahmen
 1 Zusätzlich zu den allgemeinen Sicherheitsmassnahmen sind, je nach Art der Anlage und Klasse der Tätigkeit, Massnahmen der Sicherheitsstufen 1–4 zu ergreifen:
 
-20
+19
 
 24
 
@@ -1782,7 +1753,7 @@ Sicherheitsstufe
 Gebäude
 1
 
-Arbeitsbereich abgetrennt21
+Arbeitsbereich abgetrennt20
 
 –
 
@@ -1832,7 +1803,7 @@ Zugang zum Arbeitsbereich eingeschränkt
 5
 
 Zugang zum Arbeitsbereich über
-Schleuse23
+Schleuse22
 
 –
 
@@ -1872,31 +1843,32 @@ unmittelbaren Umgebung
 8
 
 Zu- und Abluft zum Arbeitsbereich
-HEPA-gefiltert24
+HEPA-gefiltert23
 
 –
 
 –
 
+20
 21
-22
 
 in abgetrenntem Gebäude oder im gleichen Gebäude abgetrennt von anderen Bereichen
 Diese Massnahmen können geändert, ersetzt oder weggelassen werden, wenn das
 zuständige Bundesamt (Art. 19) dies bewilligt.
 Schleuse = Der Zugang muss durch einen vom kontrollierten Laborbereich getrennten
 Raum erfolgen. Die saubere Seite der Schleuse muss von der anderen Seite durch
-Umkleide- oder Duscheinrichtungen und vorzugsweise durch abschliessbare Türen getrennt sein.
+Umkleide- oder Duscheinrichtungen und vorzugsweise durch abschliessbare Türen
+getrennt sein.
 HEPA = High Efficiency Particulate Air
 Wenn Viren eingesetzt werden, die nicht durch HEPA-Filter zurückgehalten werden, sind
 zusätzliche Massnahmen für die Abluft erforderlich.
 
-23
-
-24
-25
-
 22
+
+23
+24
+
+21
 
 17
 
@@ -1914,7 +1886,7 @@ Abluft)
 
 (für die
 Zu- und
-Abluft)25
+Abluft)24
 
 25
 
@@ -2007,7 +1979,7 @@ Duschmöglichkeiten
 
 +
 
-26
+25
 
 (Aerosole
 minimieren)
@@ -2042,7 +2014,7 @@ verhindern)
 +
 
 (im
-Labor)27
+Labor)26
 
 21
 
@@ -2080,7 +2052,7 @@ Inaktivierung der Mikroorganismen
 im Ausfluss von Abwaschbecken,
 Leitungen und Duschen
 
-26
+25
 
 Diese Massnahmen können geändert, ersetzt oder weggelassen werden, wenn das
 zuständige Bundesamt (Art. 19) dies bewilligt.
@@ -2089,9 +2061,9 @@ sicheren Transfer von kontaminiertem Material in einen Autoklav ausserhalb des L
 ermöglichen und ein entsprechendes Schutzniveau gewährleisten
 erforderlich, wenn sich Hautkontakt mit den Organismen nicht vermeiden lässt.
 
-27
+26
 
-28
+27
 
 26
 
@@ -2132,7 +2104,7 @@ Verlassen)
 
 +
 
-28
+27
 
 21
 
@@ -2209,7 +2181,7 @@ verriegelbaren Türen
 
 2
 
-Arbeitsbereich abgetrennt29
+Arbeitsbereich abgetrennt28
 
 –
 
@@ -2287,16 +2259,16 @@ zur Beobachtung des Arbeitsbereichs
 
 +
 
-29
+28
 
 in abgetrenntem Gebäude oder im gleichen Gebäude abgetrennt von den anderen
 Bereichen
 Diese Massnahmen können geändert, ersetzt oder weggelassen werden, wenn das
 zuständige Bundesamt (Art. 19) dies bewilligt.
 
-30
+29
 
-30
+29
 
 25
 
@@ -2316,14 +2288,15 @@ Sicherheitsstufe
 8
 
 atmosphärischer Unterdruck des
-Arbeitsbereichs gegenüber der unmittelbaren Umgebung
+Arbeitsbereichs gegenüber der
+unmittelbaren Umgebung
 
 –
 
 9
 
 Zu- und Abluft zum Arbeitsbereich
-HEPA-gefiltert31
+HEPA-gefiltert30
 
 –
 
@@ -2360,7 +2333,7 @@ Abluft)
 
 (für die
 Zu- und
-Abluft)32
+Abluft)31
 
 Ausrüstung
 10
@@ -2433,8 +2406,8 @@ Autoklav vorhanden
 
 Duschmöglichkeiten
 
+30
 31
-32
 
 HEPA = High Efficiency Particulate Air
 Wenn Viren eingesetzt werden, die nicht durch HEPA-Filter zurückgehalten werden, sind
@@ -2445,8 +2418,8 @@ oder ausserhalb des Labors im kontrollierten Bereich mit validierten Verfahren, 
 sicheren Transfer von kontaminiertem Material in einen Autoklav ausserhalb des Labors
 ermöglichen und ein entsprechendes Schutzniveau gewährleisten
 
+32
 33
-34
 
 28
 
@@ -2468,7 +2441,7 @@ Gebäude)
 
 –
 
-33
+32
 
 +
 
@@ -2486,7 +2459,7 @@ verhindern)
 
 +
 
-(im Lbor)34
+(im Lbor)33
 
 28
 
@@ -2592,7 +2565,7 @@ Verlassen)
 
 (minimieren)
 
-35
+34
 
 (minimieren)
 
@@ -2643,7 +2616,7 @@ verschiedenen Arbeitsbereichen
 Massnahmen gegen allfällige
 Schädlinge und Ungeziefer
 
-35
+34
 
 erforderlich, wenn sich Hautkontakt mit den Organismen nicht vermeiden lässt
 
@@ -2698,7 +2671,7 @@ Tieranlage abgetrennt
 
 2
 
-Tierhaltungsräume durch verriegelbare Türen abgetrennt36
+Tierhaltungsräume durch verriegelbare Türen abgetrennt35
 
 +
 
@@ -2760,7 +2733,7 @@ Zugang zum Arbeitsbereich eingeschränkt
 7
 
 Zugang zum Arbeitsbereich über
-Schleuse38
+Schleuse37
 
 –
 
@@ -2797,8 +2770,8 @@ unmittelbaren Umgebung
 
 +
 
+35
 36
-37
 
 Räume, in denen normalerweise Zucht- oder Versuchstiere gehalten werden
 Diese Massnahmen können geändert, ersetzt oder weggelassen werden, wenn das
@@ -2808,7 +2781,7 @@ Raum erfolgen. Die saubere Seite der Schleuse muss von der anderen Seite durch
 Umkleide- oder Duscheinrichtungen und vorzugsweise durch abschliessbare Türen
 getrennt sein.
 
-38
+37
 
 30
 
@@ -2822,7 +2795,7 @@ minimieren)
 
 (Boden und
 Wände)
-37
+36
 
 32
 
@@ -2847,7 +2820,7 @@ Sicherheitsstufe
 10
 
 Zu- und Abluft zum Arbeitsbereich
-HEPA-gefiltert39
+HEPA-gefiltert38
 
 –
 
@@ -2863,7 +2836,7 @@ HEPA-gefiltert39
 Organismen
 minimieren)
 
-40
+39
 (für die
 Abluft)
 
@@ -2873,7 +2846,7 @@ Abluft)
 
 (für die
 Zu- und
-Abluft)41
+Abluft)40
 
 Ausrüstung
 11
@@ -2951,7 +2924,7 @@ mit wasserundurchlässigem Material)
 
 +
 
-Filter an den Isolatoren42 oder
+Filter an den Isolatoren41 oder
 isolierter Raum
 
 –
@@ -2980,8 +2953,8 @@ Autoklav vorhanden
 
 Duschmöglichkeiten
 
+38
 39
-40
 
 HEPA = High Efficiency Particulate Air
 Diese Massnahmen können geändert, ersetzt oder weggelassen werden, wenn das
@@ -2994,9 +2967,9 @@ oder ausserhalb des Labors im kontrollierten Bereich mit validierten Verfahren, 
 sicheren Transfer von kontaminiertem Material in einen Autoklav ausserhalb des Labors
 ermöglichen und ein entsprechendes Schutzniveau gewährleisten
 
+40
 41
 42
-43
 
 +
 
@@ -3038,7 +3011,7 @@ verhindern)
 
 +
 
-(im Lbor)43
+(im Lbor)42
 
 35
 
@@ -3149,9 +3122,9 @@ Verlassen)
 (unschädliche
 Entsorgung)
 
-44
+43
 
-45
+44
 
 Tabelle 4
 Zusätzliche Sicherheitsmassnahmen für Tätigkeiten in Produktionsanlagen
@@ -3182,7 +3155,7 @@ Sicherheitsstufe
 Gebäude
 1
 
-Arbeitsbereich abgetrennt46
+Arbeitsbereich abgetrennt45
 
 –
 
@@ -3197,8 +3170,8 @@ Begasung möglich ist
 
 +
 
+43
 44
-45
 
 erforderlich, wenn sich Hautkontakt mit den Organismen nicht vermeiden lässt
 Diese Massnahmen können geändert, ersetzt oder weggelassen werden, wenn das
@@ -3207,12 +3180,12 @@ in abgetrenntem Gebäude oder im gleichen Gebäude abgetrennt von anderen Bereic
 Diese Massnahmen können geändert, ersetzt oder weggelassen werden, wenn das
 zuständige Bundesamt (Art. 19) dies bewilligt.
 
+45
 46
-47
 
 32
 
-47
+46
 
 42
 
@@ -3260,7 +3233,7 @@ Zugang zum Arbeitsbereich eingeschränkt
 5
 
 Zugang zum Arbeitsbereich über
-Schleuse48
+Schleuse47
 
 –
 
@@ -3300,7 +3273,7 @@ unmittelbaren Umgebung
 8
 
 Zu- und Abluft zum Arbeitsbereich
-HEPA-gefiltert49
+HEPA-gefiltert48
 
 –
 
@@ -3336,7 +3309,7 @@ Arbeitsbereich abtrennt.
 +
 (für die
 Ab- und
-Zuluft)50
+Zuluft)49
 
 +
 
@@ -3386,7 +3359,7 @@ primären geschlossenen System
 
 -
 
-48
+47
 
 Schleuse = Der Zugang muss durch einen vom kontrollierten Laborbereich getrennten
 Raum erfolgen. Die saubere Seite der Schleuse muss von der anderen Seite durch
@@ -3398,11 +3371,11 @@ zusätzliche Massnahmen für die Abluft erforderlich.
 Diese Massnahmen können geändert, ersetzt oder weggelassen werden, wenn das
 zuständige Bundesamt (Art. 19) dies bewilligt.
 
+48
 49
 50
-51
 
-51
+50
 
 (Entweichen von
 Organismen
@@ -3550,7 +3523,7 @@ verhindern)
 Gebäude)
 
 (im Labor)
-52
+51
 
 +
 
@@ -3597,7 +3570,7 @@ Arbeitsbereich
 Duschpflicht beim Verlassen des
 Arbeitsbereichs
 
-52
+51
 
 oder ausserhalb des Labors im kontrollierten Bereich mit validierten Verfahren, die einen
 sicheren Transfer von kontaminiertem Material in einen Autoklav ausserhalb des Labors
@@ -3605,7 +3578,7 @@ ermöglichen und ein entsprechendes Schutzniveau gewährleisten
 Diese Massnahmen können geändert, ersetzt oder weggelassen werden, wenn das
 zuständige Bundesamt (Art. 19) dies bewilligt.
 
-53
+52
 
 34
 
@@ -3632,7 +3605,7 @@ Verlassen)
 
 +
 
-53
+52
 
 814.912
 
@@ -3741,14 +3714,14 @@ vor der endgültigen Abgabe
 
 +
 
-54
+53
 
 erforderlich, wenn sich Hautkontakt mit den Organismen nicht vermeiden lässt
 
 (unschädliche
 Entsorgung)
 
-54
+53
 
 (Entweichen von
 Organismen
@@ -3767,13 +3740,13 @@ Schutz des ökologischen Gleichgewichts
 Anhang 5
 
 Änderung bisherigen Rechts
-1. Verordnung vom 19. Oktober 198855 über die
+1. Verordnung vom 19. Oktober 198854 über die
 Umweltverträglichkeitsprüfung
 Anhang
 Nr. 80.8
 ...
 
-2. Störfallverordnung vom 27. Februar 199156
+2. Störfallverordnung vom 27. Februar 199155
 Art. 1 Abs. 2 Bst. b sowie Abs. 3 und 5
 ...
 Art. 5 Abs. 1 Bst. c
@@ -3789,8 +3762,8 @@ Anhang 3.2 Einleitungssatz sowie Bst. e und f
 Anhang 4.2 Ziff. 1 Abs. 3 zweiter Satz
 ...
 
+54
 55
-56
 
 36
 
