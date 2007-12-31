@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1850_1850_1850"
 title: "Ordinanza del 10 giugno 1996 sui cavalli noleggiati per i servizi d'istruzione (OCIs)"
 short: "OCIs"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1850_1850_1850/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1850_1850_1850-20070101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1850_1850_1850/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1850_1850_1850-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui cavalli noleggiati per i servizi d’istruzione
 514.43
 
 (OCIs)
-del 10 giugno 1996 (Stato 5 dicembre 2006)
+del 10 giugno 1996 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 150 della legge militare del 3 febbraio 19951 (legge militare),
@@ -212,6 +212,7 @@ I cavalli devono essere presentati alla stima d’entrata provvisti di ferratura
 stato e adatta alla stagione. I ferri devono essere preparati con quattro fori per l’inserimento dei mordax/ramponi. Le ferrature difettose sono annotate, in occasione
 della stima, nel verbale di stima e nella lista di fornitura. Esse devono essere riparate
 dai maniscalchi della truppa, a spese del locatore.
+
 3
 
 514.43
@@ -648,9 +649,7 @@ Art. 42
 Decisioni
 
 1 L’UFTL decide le indennità di deprezzamento e di nolo.
-2 Le decisioni dell’UFTL sono impugnabili presso la Commissione di ricorso del
-
-DDPS5.
+2 ...5
 
 Sezione 10: Disposizioni finali
 Art. 43
@@ -683,8 +682,8 @@ Art. 168 cpv. 1 lett. hbis
 
 10
 
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
+Abrogato dal n. IV 13 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 [RU 1966 29, 1974 69, 1985 2, 1987 1614, 1988 2199, 1990 3 art. 9]
 RS 510.301. Le modifiche qui appresso sono inserite nell’O menzionata.
 

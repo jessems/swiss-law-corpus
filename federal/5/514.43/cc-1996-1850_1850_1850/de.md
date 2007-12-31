@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1850_1850_1850"
 title: "Verordnung vom 10. Juni 1996 über die Mietpferde in Ausbildungsdiensten (VMPAD)"
 short: "VMPAD"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1850_1850_1850/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1850_1850_1850-20070101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1850_1850_1850/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1850_1850_1850-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 514.43
 
 (VMPAD)
-vom 10. Juni 1996 (Stand am 5. Dezember 2006)
+vom 10. Juni 1996 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 150 des Militärgesetzes vom 3. Februar 19951,
@@ -57,9 +57,8 @@ bis zur vollzogenen Abschatzung sowie auf der Hin- und Rückreise zum Schatzungs
 bar schon vor der Einschatzung bestanden haben, besteht keine Haftung des Bundes,
 gleichgültig ob sie bei der Einschatzung in den Schatzungsverbalen vorgemerkt
 wurden oder nicht.
-3 Im
+3 Im Übrigen richtet sich die Haftung des Bundes nach dem Militärgesetz vom
 
-übrigen richtet sich die Haftung des Bundes nach dem Militärgesetz vom
 3. Februar 1995.
 
 AS 1996 1850
@@ -214,18 +213,17 @@ Kosten eines 1/2 Billetts 2. Klasse sowie jährlich ein Halbtaxabonnement vergü
 3 Für Pferde, die bei der Einschatzung als dienstuntauglich zurückgewiesen oder
 
 durch die Vermietenden während der Einschatzung zurückgezogen werden, übernimmt der Bund weder Transportkosten noch irgendwelche andere Entschädigungen.
-Art. 12
-
-Beschläge
-
-Die Pferde sollen mit guten, der Jahreszeit entsprechenden Beschlägen zur Einschatzung gestellt werden. Die Beschläge müssen vier ausgedornte Stollenlöcher
 
 3
 
 514.43
+Art. 12
 
 Ausrüstung
 
+Beschläge
+
+Die Pferde sollen mit guten, der Jahreszeit entsprechenden Beschlägen zur Einschatzung gestellt werden. Die Beschläge müssen vier ausgedornte Stollenlöcher
 aufweisen. Mangelhafte Beschläge werden bei der Einschatzung im Schatzungsverbal und in der Pferdelieferungsliste vermerkt. Sie sind auf Kosten der Vermietenden
 durch die Truppenhufschmiede instand zu stellen.
 Art. 13
@@ -290,20 +288,20 @@ Der Kommandant lässt bei Dienstbeginn den Gesundheitszustand sämtlicher Pferde
 überprüfen. Er ordnet innert fünf Tagen nach der Einschatzung die Revision des
 Bestandes durch den Veterinäroffizier an. Die dabei festgestellten, bei der Einschatzung übersehenen vordienstlichen Mängel und Krankheiten sind vom revidierenden
 Veterinäroffizier im Schatzungsverbal nachzutragen und dem AVET zu melden.
+
+4
+
+Mietpferde in Ausbildungsdiensten
+
 Art. 17
+
+514.43
 
 Rückweisung
 
 1 Dem Kommandanten steht das Recht zu, Pferde ohne Abschatzungsentschädigung
 
 unmittelbar nach der Revision an die Vermietenden zurückzuweisen, wenn:
-
-4
-
-Mietpferde in Ausbildungsdiensten
-
-514.43
-
 a.
 
 sich nachträglich Mängel und Krankheiten zeigen, die eine Einschatzung
@@ -434,7 +432,7 @@ die Vermietenden Anspruch auf Entschädigung:
 a.
 
 für innere Erkrankungen, von denen mit Wahrscheinlichkeit angenommen
-werden muss,dass sie eine Folge des Dienstes sind;
+werden muss, dass sie eine Folge des Dienstes sind;
 
 b.
 
@@ -558,19 +556,20 @@ Artikel 23 wird zulasten der Dienstkasse ausbezahlt.
 2 Die Eidgenössische Militärpferdeanstalt liefert ihnen auf Gesuch hin und soweit
 
 möglich Pferde aus ihrem Bestand.
+
+8
+
+Mietpferde in Ausbildungsdiensten
+
 Art. 35
+
+514.43
 
 Rekrutenschulen
 
 1 In Rekrutenschulen werden Offizieren, die nicht Eigentümer eines Reitpferdes
 
 sind, Pferde der Eidgenössischen Militärpferdeanstalt zugeteilt.
-8
-
-Mietpferde in Ausbildungsdiensten
-
-514.43
-
 2 Mit Bewilligung des zuständigen Schulkommandanten können Train- und Veteri-
 
 näroffiziere für die Rekrutenschulen, in die sie beritten aufgeboten sind, ein diensttaugliches Reitpferd stellen, sofern sie dessen Eigentümer sind. Das Mietgeld nach
@@ -614,6 +613,12 @@ weitere Entschädigungen nach dieser Verordnung.
 Arbeitsplatz entstehen, werden nach den Artikeln 135 ff. des Militärgesetzes vom
 3. Februar 1995 behandelt.
 
+9
+
+514.43
+
+Ausrüstung
+
 8. Abschnitt: Veterinärdienst
 Art. 39
 
@@ -623,15 +628,7 @@ Veterinäroffizier
 
 durch den in Schulen und Kursen vom AVET kommandierten Veterinäroffizier
 behandelt.
-
-9
-
-514.43
-
-Ausrüstung
-
 2 Stehen keine Veterinäroffiziere im Dienst, so erfolgt die Behandlung:
-
 a.
 
 auf Waffenplätzen durch die Waffenplatztierärztinnen und -tierärzte oder
@@ -671,9 +668,18 @@ Art. 42
 Verfügungen
 
 1 Das BALOG verfügt die Entschädigungen und Mietgelder.
-2 Die Verfügungen des BALOG unterliegen der Beschwerde an die Rekurskom-
+2 ...5
 
-mission EMD.
+5
+
+10
+
+Aufgehoben durch Ziff. IV 13 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+
+Mietpferde in Ausbildungsdiensten
+
+514.43
 
 10. Abschnitt: Schlussbestimmungen
 Art. 43
@@ -685,23 +691,13 @@ Art. 44
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 14. Januar 19665 über die Mietpferde im Instruktionsdienst
+Die Verordnung vom 14. Januar 19666 über die Mietpferde im Instruktionsdienst
 wird aufgehoben.
-5
-
-10
-
-[AS 1966 29, 1974 69, 1985 2 28, 1987 1614, 1988 2199, 1990 3 Art. 9]
-
-Mietpferde in Ausbildungsdiensten
-
 Art. 45
-
-514.43
 
 Änderung bisherigen Rechts
 
-Die Verordnung vom 29. November 19956 über die Verwaltung der Armee (VVA)
+Die Verordnung vom 29. November 19957 über die Verwaltung der Armee (VVA)
 wird wie folgt geändert:
 Art. 168 Abs. 1 Bst. cbis
 ...
@@ -716,7 +712,9 @@ Inkrafttreten
 Diese Verordnung tritt am 15. Juni 1996 in Kraft.
 
 6
+7
 
+[AS 1966 29, 1974 69, 1985 2 28, 1987 1614, 1988 2199, 1990 3 Art. 9]
 SR 510.301 . Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 
 11
