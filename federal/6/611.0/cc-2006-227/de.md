@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/227"
 title: "Bundesgesetz vom 7. Oktober 2005 über den eidgenössischen Finanzhaushalt (Finanzhaushaltgesetz, FHG)"
 short: "FHG"
 lang: "de"
-version: "2006-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/227/20060501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-227-20060501-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/227/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-227-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 611.0
 
 (Finanzhaushaltgesetz, FHG)
-vom 7. Oktober 2005 (Stand am 25. April 2006)
+vom 7. Oktober 2005 (Stand am 1. Januar 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 126 und 173 Absatz 2 der Bundesverfassung1 (BV),
@@ -71,8 +71,7 @@ die Gruppen und Ämter;
 
 f.
 
-die Verwaltungseinheiten der dezentralen Bundesverwaltung, die keine
-eigene Rechnung führen.
+die Verwaltungseinheiten der dezentralen Bundesverwaltung, die keine eigene Rechnung führen.
 
 AS 2006 1275
 1
@@ -97,8 +96,7 @@ das Vermögen vermindern (laufende Ausgaben);
 
 b.
 
-Vermögenswerte schaffen, die unmittelbar Verwaltungszwecken dienen
-(Investitionsausgaben).
+Vermögenswerte schaffen, die unmittelbar Verwaltungszwecken dienen (Investitionsausgaben).
 
 2 Einnahmen sind Zahlungen Dritter, die:
 
@@ -113,11 +111,9 @@ als Entgelt für die Veräusserung von Verwaltungsvermögen geleistet werden
 
 3 Als Aufwand gilt der gesamte Wertverzehr innerhalb einer bestimmten Periode.
 4 Als Ertrag gilt der gesamte Wertzuwachs innerhalb einer bestimmten Periode.
-5 Das
+5 Das Verwaltungsvermögen umfasst die Vermögenswerte, die unmittelbar der Er-
 
-Verwaltungsvermögen umfasst die Vermögenswerte, die unmittelbar der
-Erfüllung öffentlicher Aufgaben dienen.
-
+füllung öffentlicher Aufgaben dienen.
 6 Das Finanzvermögen umfasst alle übrigen Vermögenswerte.
 
 2. Kapitel: Staatsrechnung
@@ -222,8 +218,7 @@ nennt das auf die Rechnungslegung anzuwendende Regelwerk und begründet Abweichu
 
 b.
 
-fasst die Rechnungslegungsgrundsätze einschliesslich der wesentlichen
-Grundsätze für die Bilanzierung und Bewertung zusammen;
+fasst die Rechnungslegungsgrundsätze einschliesslich der wesentlichen Grundsätze für die Bilanzierung und Bewertung zusammen;
 
 c.
 
@@ -323,8 +318,7 @@ Höchstbetrag der Gesamtausgaben
 
 1 Der Höchstbetrag für die im Voranschlag zu bewilligenden Gesamtausgaben nach
 
-Artikel 126 Absatz 2 der Bundesverfassung entspricht dem Produkt aus den
-geschätzten Einnahmen und dem Konjunkturfaktor.
+Artikel 126 Absatz 2 der Bundesverfassung entspricht dem Produkt aus den geschätzten Einnahmen und dem Konjunkturfaktor.
 4
 
 611.0
@@ -449,11 +443,9 @@ Finanzplanung nicht vorgesehen sind, so legt er gleichzeitig dar, wie die Zusatz
 3 Der Bundesrat koordiniert soweit als möglich die Finanzplanung des Bundes mit
 
 derjenigen der Kantone.
-4 Inhalt
+4 Inhalt und Gliederung der Finanzplanung richten sich nach den Artikeln 143 Ab-
 
-und Gliederung der Finanzplanung richten sich nach den Artikeln 143
-Absatz 2 und 146 Absatz 5 des Parlamentsgesetzes vom 13. Dezember 20023.
-
+satz 2 und 146 Absatz 5 des Parlamentsgesetzes vom 13. Dezember 20023.
 Art. 20
 
 Zahlungsrahmen
@@ -670,11 +662,9 @@ Art. 32
 
 Bemessung der Kredite
 
-1 Die
+1 Die Kredite werden auf Grund sorgfältiger Schätzung des voraussichtlichen Be-
 
-Kredite werden auf Grund sorgfältiger Schätzung des voraussichtlichen
-Bedarfs festgesetzt.
-
+darfs festgesetzt.
 2 Für voraussehbare Aufwände oder Investitionsausgaben, denen bei der Aufstellung
 
 des Voranschlags die Rechtsgrundlage noch fehlt, werden die entsprechenden Kredite aufgenommen; diese bleiben gesperrt, bis die Rechtsgrundlage in Kraft tritt.
@@ -720,8 +710,7 @@ Dringliche Nachträge
 1 Ertragen Aufwände oder Investitionsausgaben, für die im Voranschlag kein oder
 
 kein ausreichender Kredit bewilligt ist, keinen Aufschub, so kann sie der Bundesrat
-vor der Bewilligung eines Nachtragskredites durch die Bundesversammlung
-beschliessen. Wo dies möglich ist, holt er vorgängig die Zustimmung der Finanzdelegation ein.
+vor der Bewilligung eines Nachtragskredites durch die Bundesversammlung beschliessen. Wo dies möglich ist, holt er vorgängig die Zustimmung der Finanzdelegation ein.
 2 Der Bundesrat unterbreitet die von ihm allein oder mit Zustimmung der Finanz-
 
 delegation beschlossenen dringlichen Aufwände und Investitionsausgaben der
@@ -774,6 +763,56 @@ Begrenzung der Nachträge
 Der Gesamtbetrag der Nachträge zum Voranschlag soll den Gesamtbetrag der voraussichtlich nicht beanspruchten Teile von Voranschlagskrediten nach Möglichkeit
 nicht überschreiten.
 
+6. Abschnitt:4 Sperrung und Freigabe von Krediten
+Art. 37a
+
+Sperrung
+
+Die Bundesversammlung kann im Bundesbeschluss über den Voranschlag teilweise
+sperren:
+a.
+
+Verpflichtungskredite;
+
+b.
+
+Zahlungsrahmen;
+
+c.
+
+Voranschlagskredite, soweit sie Ausgaben zur Folge haben.
+
+Art. 37b
+
+Freigabe
+
+1 Der Bundesrat ist befugt, die von der Bundesversammlung beschlossenen Kredit-
+
+sperren ganz oder teilweise aufzuheben, wenn:
+a.
+
+eine schwere Rezession dies erfordert; oder
+
+b.
+
+Zahlungen geleistet werden müssen, auf die ein gesetzlicher Anspruch besteht oder die verbindlich zugesichert worden sind.
+
+2 Die Kreditfreigabe wegen schwerer Rezession bedarf der Genehmigung durch die
+
+Bundesversammlung. Über andere Freigaben erstattet der Bundesrat der Bundesversammlung in den Botschaften über die Nachtragskreditbegehren oder mit der
+Staatsrechnung Bericht.
+
+4
+
+Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2008 321; BBl 2007 301).
+
+11
+
+611.0
+
+Finanzhaushalt
+
 4. Kapitel: Finanzielle Führung auf Verwaltungsebene
 1. Abschnitt: Allgemeine Bestimmungen
 Art. 38
@@ -818,12 +857,6 @@ und Leistungsrechnung.
 Betriebsführung und liefert Grundlagen für die Erarbeitung und Beurteilung von
 Voranschlag und Rechnungsablage. Sie stellt die Kostentransparenz im Interesse
 einer wirtschaftlichen Verwaltungstätigkeit sicher.
-11
-
-611.0
-
-Finanzhaushalt
-
 3 Sie richtet sich nach den Standards, die in den Ausführungsregelungen festzulegen
 
 sind.
@@ -837,6 +870,12 @@ Gewerbliche Tätigkeiten
 Verwaltungseinheiten dürfen Dritten gewerbliche Leistungen nur erbringen, soweit
 ein Gesetz sie hierzu ermächtigt.
 
+12
+
+611.0
+
+Bundesgesetz
+
 2. Abschnitt: Führen mit Leistungsauftrag und Globalbudget (FLAG)
 Art. 42
 
@@ -845,7 +884,7 @@ Zuständigkeit
 1 Die Bundesversammlung bewilligt mit dem jährlichen Voranschlag die Global-
 
 budgets der FLAG-Verwaltungseinheiten nach Artikel 44 des Regierungs- und
-Verwaltungsorganisationsgesetzes vom 21. März 19974.
+Verwaltungsorganisationsgesetzes vom 21. März 19975.
 2 Sie kann im Sinne einer Leistungssteuerung Planungsgrössen für die Kosten und
 
 Erlöse einzelner Produktgruppen festlegen.
@@ -885,17 +924,6 @@ und Beteiligungen werden ausserhalb des Globalbudgets budgetiert.
 2 Nicht budgetierte Mehraufwände oder Mehrausgaben unterliegen der ordentlichen
 
 Nachtragspflicht.
-
-4
-
-12
-
-SR 172.010
-
-611.0
-
-Bundesgesetz
-
 Art. 45
 
 Betriebliches Rechnungswesen
@@ -908,6 +936,8 @@ Reserven
 
 1 FLAG-Verwaltungseinheiten können Reserven bilden, wenn sie:
 
+5
+
 a.
 
 Kredite wegen projektbedingter Verzögerungen nicht oder nicht vollständig
@@ -916,9 +946,21 @@ beanspruchen (zweckgebundene Reserven);
 b.
 
 unter Einhaltung der Leistungsziele:
-1. durch die Erbringung zusätzlicher, nicht budgetierter Leistungen einen
+
+SR 172.010
+
+13
+
+611.0
+
+Finanzhaushalt
+
+1.
+2.
+
+durch die Erbringung zusätzlicher, nicht budgetierter Leistungen einen
 Nettomehrertrag erzielen (allgemeine Reserven), oder
-2. den budgetierten Aufwand unterschreiten (allgemeine Reserven).
+den budgetierten Aufwand unterschreiten (allgemeine Reserven).
 
 2 Die Bundesversammlung beschliesst auf Antrag des Bundesrates mit der Staats-
 
@@ -952,12 +994,6 @@ Bundes zu begründen.
 
 Kantonen und Gemeinden ein.
 
-13
-
-611.0
-
-Finanzhaushalt
-
 2. Abschnitt: Bilanzierung und Bewertung
 Art. 49
 
@@ -980,6 +1016,13 @@ ihre Erfüllung voraussichtlich zu einem Mittelabfluss führen wird.
 3 Rückstellungen werden gebildet für bestehende Verpflichtungen, bei denen der
 
 Zeitpunkt der Erfüllung oder die Höhe des künftigen Mittelabflusses mit Unsicherheiten behaftet sind.
+
+14
+
+611.0
+
+Bundesgesetz
+
 Art. 50
 
 Bewertungsgrundsätze
@@ -1006,8 +1049,7 @@ Abschreibungen und Wertberichtigungen
 
 a.
 
-planmässig: um Wertverminderungen zu berücksichtigen, die durch die
-ordentliche Nutzung verursacht werden;
+planmässig: um Wertverminderungen zu berücksichtigen, die durch die ordentliche Nutzung verursacht werden;
 
 b.
 
@@ -1030,12 +1072,6 @@ Spezialfonds
 
 ten Auflagen zugewendet wurden oder die auf Grund gesetzlicher Bestimmungen
 aus Voranschlagskrediten stammen.
-14
-
-611.0
-
-Bundesgesetz
-
 2 Der Bundesrat ordnet ihre Verwaltung im Rahmen der Auflagen oder der gesetz-
 
 lichen Bestimmungen.
@@ -1054,6 +1090,13 @@ der gesetzlichen Grundlage.
 
 dann als Aktiven in der Bilanz aufgeführt werden, wenn sie durch zweckgebundene
 Einnahmen gedeckt werden müssen.
+
+15
+
+611.0
+
+Finanzhaushalt
+
 Art. 54
 
 Drittmittel und Kofinanzierungen
@@ -1096,15 +1139,7 @@ Grundsätze der Rechnungslegung vorschreiben;
 
 b.
 
-weitere Organisationen in die Vollkonsolidierung einbeziehen, wenn sie
-öffentlich-rechtliche Aufgaben erfüllen und mit dem Bundeshaushalt eng
-verflochten sind.
-
-15
-
-611.0
-
-Finanzhaushalt
+weitere Organisationen in die Vollkonsolidierung einbeziehen, wenn sie öffentlich-rechtliche Aufgaben erfüllen und mit dem Bundeshaushalt eng verflochten sind.
 
 3 Die konsolidierte Rechnung vermittelt einen Überblick über die Vermögens-, die
 
@@ -1120,6 +1155,12 @@ Departemente und Bundeskanzlei
 und der Bundesversammlung die übergeordneten finanz- und haushaltpolitischen
 Ziele.
 2 Sie nehmen insbesondere folgende Aufgaben wahr:
+
+16
+
+611.0
+
+Bundesgesetz
 
 a.
 
@@ -1169,13 +1210,6 @@ Eidgenössisches Finanzdepartement
 2 Es entwirft zuhanden des Bundesrates den Voranschlag, dessen Nachträge, die
 
 Staatsrechnung und den Finanzplan; es prüft die Kreditbegehren und die Ertragsschätzungen.
-
-16
-
-611.0
-
-Bundesgesetz
-
 3 Es prüft zuhanden des Bundesrates alle Vorlagen mit finanziellen Auswirkungen
 
 auf ihre Wirtschaftlichkeit und Wirksamkeit sowie auf ihre finanzielle Tragbarkeit.
@@ -1191,6 +1225,12 @@ Eidgenössische Finanzverwaltung
 EFV ist, vorbehältlich besonderer Bestimmungen, verantwortlich für die
 einheitliche Organisation des Rechnungswesens und des Zahlungsverkehrs sowie
 der Verwaltung der Bilanzbestände in der Bundesverwaltung.
+
+17
+
+611.0
+
+Finanzhaushalt
 
 2 Sie ist befugt, die Eidgenossenschaft zur Eintreibung bestrittener oder zur Abwehr
 
@@ -1239,11 +1279,6 @@ Anlagezwecken erworben werden.
 3 Gelder von Spezialfonds, die durch einen Rechtserlass geschaffen worden sind,
 
 können nach den Bestimmungen über die berufliche Vorsorge angelegt werden.
-17
-
-611.0
-
-Finanzhaushalt
 
 7. Kapitel: Schlussbestimmungen
 Art. 63
@@ -1253,6 +1288,8 @@ Vollzug
 1 Der Bundesrat erlässt die Ausführungsbestimmungen.
 2 Er bestimmt insbesondere:
 
+18
+
 a.
 
 den Kontenrahmen;
@@ -1260,6 +1297,10 @@ den Kontenrahmen;
 b.
 
 die Kontierungsgrundsätze;
+
+611.0
+
+Bundesgesetz
 
 c.
 
@@ -1273,43 +1314,24 @@ Art. 64
 
 Aufhebung bisherigen Rechts
 
-Das Finanzhaushaltgesetz vom 6. Oktober 19895 wird aufgehoben.
+Das Finanzhaushaltgesetz vom 6. Oktober 19896 wird aufgehoben.
 Art. 65
 
 Änderung bisherigen Rechts
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-1. Parlamentsgesetz vom 13. Dezember 20026
+1. Parlamentsgesetz vom 13. Dezember 20027
 Art. 25 Abs. 1 erster Satz und 3
-...
+…
 Art. 142 Abs. 1 Bst. a und 4
-....
+…
 Art. 143 Abs. 2 und 3bis
-...
-2. Regierungs- und Verwaltungsorganisationsgesetz vom 21. März 19977
+…
+2. Regierungs- und Verwaltungsorganisationsgesetz vom 21. März 19978
 Art. 44
-...
+…
 Art. 65
 Aufgehoben
-
-5
-
-6
-7
-
-18
-
-[AS 1990 985, 1995 836 Ziff. II, 1996 3042, 1997 2022 Anhang Ziff. 2 2465 Anhang
-Ziff. 11, 1998 1202 Art. 7 Ziff. 3, 2847 Anhang Ziff. 5, 1999 3131, 2000 273 Anhang
-Ziff. 7, 2001 707 Art. 31 Ziff. 2, 2002 2471, 2003 535, 3543 Anhang Ziff. II 7 4265 5191,
-2004 1633 Ziff. I 6 1985 Anhang Ziff. II 3 2143]
-SR 171.10. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 172.010. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-
-611.0
-
-Bundesgesetz
-
 Art. 66
 
 Übergangsbestimmungen
@@ -1325,8 +1347,26 @@ um 2 Milliarden und im Rechnungsjahr 2006 um 1 Milliarde Franken.
 
 2004–2006 gutzuschreibenden Beträge die im gleichen Zeitraum vorzunehmenden
 Belastungen, so wird der Kontostand per Ende 2006 auf null zurückgesetzt.
+6
+
+7
+8
+
+[AS 1990 985, 1995 836 Ziff. II, 1996 3042, 1997 2022 Anhang Ziff. 2 2465 Anhang
+Ziff. 11, 1998 1202 Art. 7 Ziff. 3, 2847 Anhang Ziff. 5, 1999 3131, 2000 273 Anhang
+Ziff. 7, 2001 707 Art. 31 Ziff. 2, 2002 2471, 2003 535, 3543 Anhang Ziff. II 7 4265 5191,
+2004 1633 Ziff. I 6 1985 Anhang Ziff. II 3 2143]
+SR 171.10. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+SR 172.010. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+
+19
+
+611.0
+
+Finanzhaushalt
+
 2. Übergangsbestimmung zu Art. 64 (Aufhebung bisherigen Rechts)
-Das Finanzhaushaltgesetz vom 6. Oktober 19898 bleibt anwendbar auf:
+Das Finanzhaushaltgesetz vom 6. Oktober 19899 bleibt anwendbar auf:
 a.
 
 den Vollzug des letzten vor Inkrafttreten dieses Gesetzes beschlossenen
@@ -1344,23 +1384,17 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Mai 20069
+Datum des Inkrafttretens: 1. Mai 200610
 Das Inkrafttreten der Art. 41 und 55 wird zu einem späteren Zeitpunkt festgelegt.
 
-8
-
 9
+
+10
+
+20
 
 [AS 1990 985, 1995 836 Ziff. II, 1996 3042, 1997 2022 Anhang Ziff. 2 2465 Anhang
 Ziff. 11, 1998 1202 Art. 7 Ziff. 3, 2847 Anhang Ziff. 5, 1999 3131, 2000 273 Anhang
 Ziff. 7, 2001 707 Art. 31 Ziff. 2, 2002 2471, 2003 535, 3543 Anhang Ziff. II 7 4265 5191,
 2004 1633 Ziff. I 6 1985 Anhang Ziff. II 3 2143]
 BRB vom 5. April 2006 (AS 2006 1294).
-
-19
-
-611.0
-
-20
-
-Finanzhaushalt
