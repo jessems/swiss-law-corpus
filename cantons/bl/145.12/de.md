@@ -3,77 +3,33 @@ jurisdiction: "BL"
 number: "145.12"
 title: "Dienstordnung des Generalsekretariats der Justiz-, Polizei- und Militärdirektion"
 lang: "de"
-version: "2007-10-01"
-source: "https://www.lexfind.ch/tolv/12498/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/12499/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3113"
 format: "pdf"
 ---
 
-145.12
-
 1
+
+145.12
 
 Dienstordnung
 des Generalsekretariats der Justiz-, Polizei- und
 Militärdirektion1
 Vom 12. Dezember 2000
-
 GS 33.1454
 
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 8 des Verwaltungsorganisationsgesetzes vom 6. Juni 1983 2 und § 6 des Dekrets vom 6.
 Juni 1983 3 zum Verwaltungsorganisationsgesetz, beschliesst:
-
-2
-
-145.12
-
-a.
-
-Finanzen, Controlling und New Public Management (NPM), bestehend aus
-den Ressorts
-1. Controlling und NPM
-2. Rechnungswesen
-Rechtsetzung
-Datenschutz
-...1
-Inspektorat und Dienste, bestehend aus den Ressorts:
-1. Inspektorat der Bezirksschreibereien
-2. Fundbüro und Verwertungsdienst
-Bewilligungen, Freiheitsentzug und Soziales, bestehend aus den Ressorts
-1. Ausweisschriften für Schweizerbürgerinnen und -bürger
-2. Gastgewerbe und Alkoholverkauf, Lotteriewesen sowie Spielautomaten
-3. Reisendengewerbe
-4. Bewilligungswesen: Taxiwesen, öffentliche Sammlungen, gewerbsmässige Partnerschaftsvermittlungen vom und ins Ausland; Aufsicht
-über das Filmwesen
-5. Straf- und Massnahmenvollzug
-6. Bewährungshilfe
-7. kantonale Koordinationsstelle Strafregister
-8. Gefängniswesen
-9. Opferhilfe und Vollzug des Frauenhausgesetzes
-10. Vollzug zivil- und verwaltungsrechtlicher Entscheide
-Zentrale Dienste, bestehend aus den Ressorts
-1. Sekretariat
-2. Personal und Organisation
-3. Informatik
-4. Lotteriefonds
-Kommunikation
-Parlamentarische Vorstösse, häusliche Gewalt und andere Aufgaben
-Fachstelle für Familienfragen.
-
-b.
-c.
-d.
-e.2
-
-f.
-
 §1
 Unterstellung, Leitung
-1
 Das Generalsekretariat untersteht der Vorsteherin oder dem Vorsteher der
 Justiz-, Polizei- und Militärdirektion (kurz: Direktion).4
 2
-Es wird von der Generalsekretärin oder dem Generalsekretär5 geleitet.
+Es wird von der Generalsekretärin oder dem Generalsekretär 5 geleitet.
+
+1
+
 §2
 Aufgaben
 Das Generalsekretariat ist6
@@ -86,12 +42,13 @@ anderen Dienststelle der Direktion übertragen ist.
 1
 
 2
-Zur Koordination der Aufgaben des Generalsekretariats und zum Informationsaustausch finden unter der Leitung der Generalsekretärin oder des Generalsekretärs in der Regel wöchentlich Konferenzen der Abteilungsleiterinnen und Abteilungsleiter statt.7
 
+Zur Koordination der Aufgaben des Generalsekretariats und zum Informationsaustausch finden unter der Leitung der Generalsekretärin oder des Generalsekretärs in der Regel wöchentlich Konferenzen der Abteilungsleiterinnen und Abteilungsleiter statt.7
 § 38
 Organisation
 1
-Das Generalsekretariat umfasst folgende Abteilungen:9
+Das Generalsekretariat ist in folgende Einheiten gegliedert:9
+
 1
 2
 3
@@ -110,39 +67,70 @@ Fassung vom 30. Oktober 2001 (GS 34.313), in Kraft seit 1. Januar 2002.
 Fassung vom 9. Dezember 2002 (GS 34.741), in Kraft seit 1. Januar 2003.
 Fassung vom 23. Oktober 2007 (GS 36.333), rückwirkend in Kraft seit 1. Oktober 2007.
 Fassung vom 9. Dezember 2002 (GS 34.741), in Kraft seit 1. Januar 2003.
-Fassung vom 23. Oktober 2007 (GS 36.333), rückwirkend in Kraft seit 1. Oktober 2007.
+Fassung vom 18. Dezember 2007 (GS 36.496), in Kraft seit 1. Januar 2008.
 
 80 - 1.1.2008
 
-g.
+2
 
-h.3
-i.4
-j.5
+145.12
+
+a.1 Finanzen, Controlling und Qualitätssicherung, bestehend aus den Ressorts:
+1. Controlling und Qualitätssicherung
+2. Rechnungswesen
+b. Rechtsetzung
+c. Datenschutz
+d. ...2
+e.3 Inspektorat und Dienste, bestehend aus den Ressorts:
+1. Inspektorat der Bezirksschreibereien
+2. Fundbüro und Verwertungsdienst
+f. Bewilligungen, Freiheitsentzug und Soziales, bestehend aus den Ressorts
+1. Ausweisschriften für Schweizerbürgerinnen und -bürger
+2. Gastgewerbe und Alkoholverkauf, Lotteriewesen sowie Spielautomaten
+3. Reisendengewerbe
+4. Bewilligungswesen: Taxiwesen, öffentliche Sammlungen, gewerbsmässige Partnerschaftsvermittlungen vom und ins Ausland; Aufsicht
+über das Filmwesen
+5. Straf- und Massnahmenvollzug
+6. Bewährungshilfe
+7. kantonale Koordinationsstelle Strafregister
+8. Gefängniswesen
+9. Opferhilfe und Vollzug des Frauenhausgesetzes
+10. Vollzug zivil- und verwaltungsrechtlicher Entscheide
+g. Zentrale Dienste, bestehend aus den Ressorts
+1. Sekretariat
+2. Personal und Organisation
+3. Informatik
+4. Lotteriefonds
+h.4 Kommunikation
+i.5 Parlamentarische Vorstösse, häusliche Gewalt und andere Aufgaben
+j.6 Fachstelle für Familienfragen.
 2
 
 Die Direktionsvorsteherin oder der Direktionsvorsteher kann die Ressorts
 anders ordnen und zuweisen.
-
+§4
+Selbständige Aufgabenerledigung
+Dem Generalsekretariat werden die folgenden Aufgaben der Justiz-, Polizei- und
 1
 2
 3
 4
 5
+6
 
+Fassung vom 18. Dezember 2007 (GS 36.496), in Kraft seit 1. Januar 2008.
 Aufgehoben am 23. Oktober 2007 (GS 36.333), rückwirkend ab 1. Oktober 2007.
 Fassung vom 23. Oktober 2007 (GS 36.333), rückwirkend in Kraft seit 1. Oktober 2007.
 Ergänzung vom 23. Oktober 2007 (GS 36.333), rückwirkend in Kraft seit 1. Oktober 2007.
 Ergänzung vom 23. Oktober 2007 (GS 36.333), rückwirkend in Kraft seit 1. Oktober 2007.
 Ergänzung vom 23. Oktober 2007 (GS 36.333), rückwirkend in Kraft seit 1. Oktober 2007.
 
+3
+
 145.12
 
 4
 
-§4
-Selbständige Aufgabenerledigung
-Dem Generalsekretariat werden die folgenden Aufgaben der Justiz-, Polizei- und
 Militärdirektion zur selbständigen Erledigung übertragen:1
 a. ...2
 b. Abteilung Inspektorat und Dienste:3
@@ -152,7 +140,7 @@ b. Abteilung Inspektorat und Dienste:3
 bäuerliche Bodenrecht
 3. Verfügung über den Beschwerdeverzicht bei Bewilligungen betreffend
 Grundstückserwerb durch Personen im Ausland
-4. Weisungen über die Amtsführung der Bezirksschreibereien (Notariate,
+4. W eisungen über die Amtsführung der Bezirksschreibereien (Notariate,
 Grundbuchämter, Erbschaftsämter, Betreibungs- und Konkursämter)
 sowie der privaten Notariate
 5. - 7. ...4
@@ -167,16 +155,7 @@ und -bürger
 6. Verfügungen betreffend den Vollzug zivil- und verwaltungsrechtlicher
 Entscheide9
 
-2
-
 3
-
-145.12
-
-Die Dienstordnung der Justiz-, Polizei- und Militärdirektion vom 23. Oktober
-1984 1 wird wie folgt geändert: ...2
-3
-Diese Dienstordnung tritt am 1. Januar 2001 in Kraft.
 
 § 510
 §6
@@ -184,6 +163,9 @@ Schlussbestimmungen
 1
 Die Dienstordnung des Direktionssekretariates der Justiz-, Polizei- und Militärdirektion und des Rechtsdienstes des Regierungsrates vom 7. Januar 1986 11
 wird aufgehoben.
+2
+Die Dienstordnung der Justiz-, Polizei- und Militärdirektion vom 23. Oktober
+1984 12 wird wie folgt geändert: ...13
 1 Fassung vom 9. Dezember 2002 (GS 34.741), in Kraft seit 1. Januar 2003.
 2 Aufgehoben am 23. Oktober 2007 (GS 36.333), rückwirkend ab 1. Oktober 2007.
 3 Fassung vom 23. Oktober 2007 (GS 36.333), rückwirkend in Kraft seit 1. Oktober 2007.
@@ -195,11 +177,10 @@ wird aufgehoben.
 9 Ergänzung vom 9. Dezember 2002 (GS 34.741), in Kraft seit 1. Januar 2003.
 10 Aufgehoben am 9. Dezember 2002 (GS 34.741), mit Wirkung ab 1. Januar 2003.
 11 GS 29.186, SGS 145.12
+12 GS 28.710, SGS 145.11
+13 GS 33.1457
 
 80 - 1.1.2008
 
-1
-2
-
-GS 28.710, SGS 145.11
-GS 33.1457
+145.12
+Diese Dienstordnung tritt am 1. Januar 2001 in Kraft.
