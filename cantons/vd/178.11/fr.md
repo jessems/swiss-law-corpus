@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "178.11"
 title: "LOI sur le notariat"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/94161/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/94178/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18692"
 format: "pdf"
 ---
 
-Adopté le 29.06.2004, entrée en vigueur le 01.01.2005 - Etat au 01.01.2007 (en vigueur)
+Adopté le 29.06.2004, entrée en vigueur le 01.01.2005 - Etat au 01.01.2008 (en vigueur)
 
 LOI
 sur le notariat
@@ -137,11 +137,11 @@ Chaque notaire exerce sa fonction en toute indépendance, en son nom personnel e
 peut confier la gestion de son étude à une société anonyme, à responsabilité limitée, coopérative ou en commandite par
 actions.
 Art. 10
-Représentation des parties
+Représentation des parties 5
 1
 Le notaire représente ses clients sans procuration auprès des conservateurs du registre foncier, du préposé au registre du
 commerce, des justices de paix, des autorités administratives, notamment fiscales, ainsi que des tribunaux en matière non
-contentieuse et du Tribunal administratif.
+contentieuse et de la Cour de droit administratif et public.
 2
 
 La justification des pouvoirs conférés aux notaires est régie par la loi de procédure applicable.
@@ -224,10 +224,10 @@ L'obtention de la patente vaudoise de notaire est subordonnée :
 1. à l'exercice des droits civils;
 2. à la nationalité suisse;
 3. à la titularité de l'acte de capacité prévu à l'article 18;
-4. à la jouissance d'une bonne réputation, ainsi qu'à l'absence de condamnation pénale pour crime ou délit grave, ou encore
-pour des infractions commises contre le patrimoine ou constituant des faux;
-5. à l'absence de faillite ou d'acte de défaut de biens, aux conditions de l'article 27 de la loi fédérale sur la poursuite pour
-dettes et la faillite A;
+4. à la jouissance d'une bonne réputation, ainsi qu'à l'absence de condamnation pénale pour crime ou délit grave,
+ou encore pour des infractions commises contre le patrimoine ou constituant des faux;
+5. à l'absence de faillite ou d'acte de défaut de biens, aux conditions de l'article 27 de la loi fédérale sur la
+poursuite pour dettes et la faillite A;
 6. au dépôt de la garantie et de l'attestation d'assurance prévu aux articles 109 et suivants.
 Art. 18
 Délivrance de l'acte de capacité
@@ -267,10 +267,10 @@ Peut entrer en stage tout titulaire d'une licence en droit délivrée par une un
 suffisant dans les matières utiles à la profession, s'il justifie qu'il réunit en sa personne les conditions de l'article 17, qu'il
 produit la déclaration d'un notaire habilité à former des stagiaires certifiant son entrée en stage et qu'il satisfait en outre à
 l'une des conditions suivantes :
-1. production d'une pièce officielle établissant qu'il a soutenu ou obtenu l'autorisation de soutenir une thèse dans une
-faculté de droit suisse;
-2. exercice d'une activité juridique pendant deux ans dans les cinq ans précédant l'entrée en stage. Le département tient
-une liste des activités agréées.
+1. production d'une pièce officielle établissant qu'il a soutenu ou obtenu l'autorisation de soutenir une thèse dans
+une faculté de droit suisse;
+2. exercice d'une activité juridique pendant deux ans dans les cinq ans précédant l'entrée en stage. Le département
+tient une liste des activités agréées.
 2
 
 Le règlement Adétermine les matières utiles à la profession ainsi que le minimum d'enseignement de ces matières et son
@@ -368,10 +368,10 @@ Motifs de retrait 3
 1
 Indépendamment de toute procédure disciplinaire et même sans faute du notaire, le département peut retirer une patente
 par décision lorsque :
-1. la garantie ou l'assurance obligatoires ne paraissent plus suffisantes au regard des exigences légales, si le notaire ne les
-rétablit pas au terme d'un délai de sommation;
-2. le notaire est pourvu d'un suppléant depuis deux ans au moins en raison de maladie ou d'absence, ou lorsque de toute
-autre manière, il n'est manifestement plus en mesure de faire face à ses devoirs;
+1. la garantie ou l'assurance obligatoires ne paraissent plus suffisantes au regard des exigences légales, si le
+notaire ne les rétablit pas au terme d'un délai de sommation;
+2. le notaire est pourvu d'un suppléant depuis deux ans au moins en raison de maladie ou d'absence, ou lorsque de
+toute autre manière, il n'est manifestement plus en mesure de faire face à ses devoirs;
 3. le notaire a fait l'objet d'un acte de défaut de biens;
 4. le notaire a transgressé les articles 5, 9 ou 27 ou ne respecte pas les charges liées à la patente;
 5. le notaire a été condamné pénalement au sens de l'article 17, chiffre 4 depuis la délivrance de sa patente;
@@ -395,15 +395,17 @@ Suspension provisoire et suppléance
 1
 Lorsque la sauvegarde des intérêts du public l'exige, le département peut suspendre provisoirement la patente d'un notaire,
 indépendamment de toute faute de sa part lorsque :
-1. le notaire est inculpé d'un délit grave ou qu'une instruction pénale est dirigée contre lui à raison d'actes contraires à la
-probité ou à l'honneur. Cette suspension provisoire est rapportée de plein droit lorsque l'action pénale est définitivement
-éteinte contre le notaire, elle peut être maintenue jusqu'à décision rendue en application de l'article 29, chiffre 5;
-2. le notaire demande un sursis concordataire ou dépose son bilan, jusqu'à l'extinction de la patente conformément à
-l'article 28; l'homologation définitive du concordat met de plein droit un terme à la suspension;
+1. le notaire est inculpé d'un délit grave ou qu'une instruction pénale est dirigée contre lui à raison d'actes
+contraires à la probité ou à l'honneur. Cette suspension provisoire est rapportée de plein droit lorsque l'action
+pénale est définitivement éteinte contre le notaire, elle peut être maintenue jusqu'à décision rendue en
+application de l'article 29, chiffre 5;
+2. le notaire demande un sursis concordataire ou dépose son bilan, jusqu'à l'extinction de la patente conformément
+à l'article 28; l'homologation définitive du concordat met de plein droit un terme à la suspension;
 3. le notaire est l'objet d'une procédure disciplinaire, pendant la durée de cette procédure;
-4. le notaire est durablement absent de son étude, ou est atteint dans sa santé de sorte qu'il ne peut plus y pourvoir à
-satisfaction du public, cela jusqu'à survenance d'une cause légale d'extinction ou de retrait au sens des articles 28 et 29
-qui précèdent; la mesure est rapportée par le département en cas de rétablissement de la situation par le notaire.
+4. le notaire est durablement absent de son étude, ou est atteint dans sa santé de sorte qu'il ne peut plus y pourvoir
+à satisfaction du public, cela jusqu'à survenance d'une cause légale d'extinction ou de retrait au sens des articles
+28 et 29 qui précèdent; la mesure est rapportée par le département en cas de rétablissement de la situation par le
+notaire.
 2
 
 Le notaire suspendu est pourvu d'un suppléant.
@@ -434,8 +436,8 @@ Mission du notaire suppléant
 1
 La mission du notaire suppléant est ministérielle et conservatoire. Elle consiste notamment à :
 1. accomplir toutes les formalités nécessaires à la sauvegarde des intérêts du public;
-2. pourvoir à ce que les opérations en cours ne restent pas en souffrance, notamment accomplir les formalités consécutives
-à l'instrumentation des actes;
+2. pourvoir à ce que les opérations en cours ne restent pas en souffrance, notamment accomplir les formalités
+consécutives à l'instrumentation des actes;
 3. mettre à jour les minutes, les répertoires et le registre des dispositions à cause de mort;
 4. tenir à jour la comptabilité de l'étude;
 5. désigner les actes emportant perception d'un droit du fisc, lorsque la loi en donne la charge au notaire;
@@ -658,13 +660,13 @@ Art. 48
 Liste des actes notariés
 1
 Sont des actes notariés au sens de la présente loi :
-– les actes pour lesquels la législation fédérale ou cantonale prévoit la forme authentique, ou auxquels les parties veulent
-donner cette forme;
-– les légalisations, les visas, les actes de notoriété, vidimus (certifications qu'une copie collationnée est conforme à
-l'original), certificats et constats authentiques, ainsi que les protêts d'effets de change;
-– les actes qui doivent être authentifiés selon les formalités de la législation étrangère en application de l'article 11 de la
-loi fédérale sur le droit international privé A; la preuve des formalités à suivre de la loi étrangère incombe s'il y a doute
-aux parties.
+– les actes pour lesquels la législation fédérale ou cantonale prévoit la forme authentique, ou auxquels les parties
+veulent donner cette forme;
+– les légalisations, les visas, les actes de notoriété, vidimus (certifications qu'une copie collationnée est conforme
+à l'original), certificats et constats authentiques, ainsi que les protêts d'effets de change;
+– les actes qui doivent être authentifiés selon les formalités de la législation étrangère en application de l'article
+11 de la loi fédérale sur le droit international privé A; la preuve des formalités à suivre de la loi étrangère
+incombe s'il y a doute aux parties.
 Art. 49
 Compétence
 1
@@ -681,8 +683,8 @@ Art. 50
 Obligation d'instrumenter
 1
 Une fois requis par les parties de prêter son concours à l'instrumentation d'un acte, le notaire ne peut refuser que si :
-– il a l'obligation de décliner son concours pour cause d'incompétence (art. 49), d'inhabilité (art. 51) ou parce que l'acte à
-instrumenter apparaît d'emblée nul pour illicéité ou immoralité;
+– il a l'obligation de décliner son concours pour cause d'incompétence (art. 49), d'inhabilité (art. 51) ou parce que
+l'acte à instrumenter apparaît d'emblée nul pour illicéité ou immoralité;
 – il se présente des motifs objectivement importants qui imposent de l'exclure.
 2
 
@@ -698,25 +700,27 @@ Art. 51
 Inhabilité 4
 1
 Le notaire ne peut instrumenter valablement :
-1. l'acte notarié dans lequel il doit intervenir comme partie directement intéressée, représentant ou autorisant à un titre
-quelconque, ainsi que les actes où il est fiduciairement intéressé par une partie à l'acte;
-2. l'acte notarié qui contient des dispositions en sa faveur, à l'exception du mandat qui lui est confié pour des opérations
-consécutives à celui-ci ou de sa désignation comme exécuteur testamentaire;
-3. l'acte notarié qui intéresse personnellement ou dans lequel interviennent comme mandataire, administrateur, associé
-gérant ou à un titre quelconque :
-a. un de ses parents ou alliés en ligne directe ou collatérale, jusqu'au troisième degré inclusivement, ou une personne
-menant de fait une vie de couple avec lui;
-b. un allié de son conjoint ou de son partenaire enregistré en ligne directe ou collatérale jusqu'au deuxième degré
-inclusivement.
+1. l'acte notarié dans lequel il doit intervenir comme partie directement intéressée, représentant ou autorisant à un
+titre quelconque, ainsi que les actes où il est fiduciairement intéressé par une partie à l'acte;
+2. l'acte notarié qui contient des dispositions en sa faveur, à l'exception du mandat qui lui est confié pour des
+opérations consécutives à celui-ci ou de sa désignation comme exécuteur testamentaire;
+3. l'acte notarié qui intéresse personnellement ou dans lequel interviennent comme mandataire, administrateur,
+associé gérant ou à un titre quelconque :
+a. un de ses parents ou alliés en ligne directe ou collatérale, jusqu'au troisième degré inclusivement, ou une
+personne menant de fait une vie de couple avec lui;
+b. un allié de son conjoint ou de son partenaire enregistré en ligne directe ou collatérale jusqu'au deuxième
+degré inclusivement.
 4. l'acte notarié intéressant une société commerciale, une autre corporation de droit privé ou une fondation à
-l'administration de laquelle il collabore en qualité de directeur, fondé de pouvoir, administrateur, associé gérant ou
-membre de l'organe de direction.
+l'administration de laquelle il collabore en qualité de directeur, fondé de pouvoir, administrateur, associé gérant
+ou membre de l'organe de direction.
 2
 
 Moyennant une autorisation spéciale ou générale du département, le notaire peut recevoir un acte concernant :
-1. une commune dont lui-même ou l'un des parents ou alliés au sens du chiffre 3 ci-dessus est membre de la municipalité;
-2. un établissement de crédit dont lui-même ou un de ses parents ou alliés au sens du chiffre 3 ci-dessus est membre du
-conseil sans signature sociale, agent, gérant ou caissier.
+1. une commune dont lui-même ou l'un des parents ou alliés au sens du chiffre 3 ci-dessus est membre de la
+municipalité;
+2. un établissement de crédit dont lui-même ou un de ses parents ou alliés au sens du chiffre 3 ci-dessus est
+membre du conseil sans signature sociale, agent, gérant ou caissier.
+
 3
 
 Le notaire n'est inhabile à procéder à la légalisation d'une signature que dans les cas de l'alinéa 1, chiffres 1 et 2, ci-dessus.
@@ -775,11 +779,12 @@ Mentions obligatoires
 1
 Sous réserve des exigences du droit fédéral, l'acte notarié doit énoncer spécialement :
 1. le prénom usuel et le nom du notaire et le lieu de son étude;
-2. les prénoms et noms des personnes physiques parties à l'acte authentique, leur origine, leur domicile et leur adresse, leur
-date de naissance et leur état civil;
+2. les prénoms et noms des personnes physiques parties à l'acte authentique, leur origine, leur domicile et leur
+adresse, leur date de naissance et leur état civil;
 3. le nom et le siège des personnes morales parties à l'acte authentique;
-4. les procurations, autorisations, déclarations, copies de procès-verbaux et toutes autres pièces qui sont produites, ou
-auxquelles on se réfère avec l'indication de leur date et des personnes ou autorités dont ces documents émanent;
+4. les procurations, autorisations, déclarations, copies de procès-verbaux et toutes autres pièces qui sont produites,
+ou auxquelles on se réfère avec l'indication de leur date et des personnes ou autorités dont ces documents
+émanent;
 5. le prénom usuel et le nom des témoins ou interprètes, leur origine, leur domicile et leur adresse;
 6. les lieu, an, mois et jour de l'instrumentation de l'acte;
 7. en outre, l'heure dans les pactes successoraux et les testaments.
@@ -1026,13 +1031,14 @@ accompagnés d'une traduction certifiée conforme par le notaire ou un interprè
 2
 
 Les documents suivants ne sont toutefois pas annexés à la minute :
-1. les procurations générales qui doivent être restituées au mandataire, le notaire ayant à charge d'en lever une copie totale
-ou partielle qui restera annexée à l'acte;
-2. les procurations ou autorisations devant servir à plusieurs actes notariés, le premier notaire requis conservant alors
-l'original avec la minute et ayant ¿ charge de délivrer les expéditions nécessaires aux actes subséquents;
+1. les procurations générales qui doivent être restituées au mandataire, le notaire ayant à charge d'en lever une
+copie totale ou partielle qui restera annexée à l'acte;
+2. les procurations ou autorisations devant servir à plusieurs actes notariés, le premier notaire requis conservant
+alors l'original avec la minute et ayant ¿ charge de délivrer les expéditions nécessaires aux actes subséquents;
 3. les pièces d'état civil, les actes d'origine, les passeports, les pièces de légitimation, les plans spéciaux et les états
 descriptifs d'immeubles;
 4. les autorisations et documents administratifs prévus par le règlement A.
+
 d) Procédure en cas d'instrumentation par plusieurs notaires
 Art. 73
 1
@@ -1522,8 +1528,8 @@ Sûretés en général
 1
 Pour couvrir tout dommage causé dans l'exercice de ses activités ministérielles et professionnelles, le notaire ne peut être
 autorisé à pratiquer s'il n'a :
-– justifié de la conclusion d'une assurance de sa responsabilité civile au sens de la présente loi à concurrence d'un montant
-minimal fixé par le règlement A;
+– justifié de la conclusion d'une assurance de sa responsabilité civile au sens de la présente loi à concurrence d'un
+montant minimal fixé par le règlement A;
 – déposé une garantie en faveur de l'Etat, conforme aux dispositions de la présente loi et de son règlement.
 Art. 110
 Assurance de la responsabilité civile
@@ -1622,8 +1628,8 @@ Débiteur
 1
 Les parties répondent solidairement du paiement des honoraires et débours du notaire. Toutefois, sauf convention
 contraire, et sans préjudice à cette solidarité à l'égard du notaire, les frais d'actes sont à la charge :
-a. de l'acquéreur pour l'acte translatif de propriété, à l'exception de l'échange ou du partage, où ils sont dus par chacun au
-pro rata des parts et acquisitions;
+a. de l'acquéreur pour l'acte translatif de propriété, à l'exception de l'échange ou du partage, où ils sont dus par
+chacun au pro rata des parts et acquisitions;
 b. de l'exposant-vendeur pour les procès-verbaux de vente aux enchères;
 c. de l'adjudicataire pour les opérations relatives au transfert de propriété après enchères;
 d. du débiteur, pour tout acte constitutif ou modificatif de gage ou de cautionnement;
@@ -1649,7 +1655,7 @@ Art. 119
 Note
 1
 Le notaire est tenu de fournir à son client la note de ses honoraires et débours. La note indique séparément la liste des
-d¿bours et honoraires fixés par le tarif Aet le montant des autres honoraires.
+débours et honoraires fixés par le tarif Aet le montant des autres honoraires.
 Art. 120
 
 Procédure de modération
@@ -1729,76 +1735,78 @@ Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publier
 lettre a de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 Entrée en vigueur : 01.01.2005
 
-Historique des modifications (LNo)
+Tableau des modifications ( LNo )
 
 178.11
 
 en vigueur
-Etat au 01.01.2007
-
-lien vers arborescence systématique
-actes liés
+Etat au 01.01.2008
 
 Loi sur le notariat (LNo)
-lien vers acte en vigueur
-(RA/FAO 2004 437)
-
 du 29.06.2004
 
 (RA/FAO 2004 437)
 
-Entrée en vigueur le 01.01.2005
-
-lien vers version 0
-
 EMPL :
+18.05.2004 pm 423
 
 1er débat :
-
 2ème débat :
-
-18.05.2004 pm 423 18.5.04pm632 25.5.04am702, pm713, 1.6.04 pm826,848
-
-3ème débat :
-
-15.06.2004 pm 1478, 1497 26.06.2004 pm 2208
-
-Remplace la loi sur le notariat du 10.12.1956
+18.5.04pm632 25.5.04am702, 15.06.2004 pm 1478, 1497
+pm713, 1.6.04 pm826,848
 
 178.11-01
-lien vers version 1
 
-modif. en bloc le 21.12.2004
+modif. en
 
 (RA/FAO 2004 1013)
 
 ev le 01.01.2005
 
+(RA/FAO 2004 437)
+
+3ème débat :
+26.06.2004 pm 2208
+
+ev le 01.01.2005
+
 (RA/FAO 2004 1013)
 
+bloc le 21.12.2004
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 07.12.2004 pm 5337
 
-08.12.2004 pm 5946, 5964, 5969
+1er débat :
+08.12.2004 pm 5946, 5964,
+5969
 
+2ème débat :
 21.12.2004 pm 6667, 6689
 
 L'échéance du délai référendaire est au 02.02.2005 et la loi prévoit expressement l'entrée en vigueur le 01.01.2005
-
 Art.
+Alinéa(s)
+En vigueur le
+Etat
+4
+Introduction
 2
 
-Alinéa(s)
-4
-
 178.11-02
-lien vers version 2
 
+modif. en
+
+(RA/FAO 25.07.2006)
+
+ev le 01.01.2007
+
+historique article
+
+(RA/FAO 10.10.2006)
+
+bloc le 04.07.2006
+EMPL :
+20.06.2006 am 1349
 Art.
 16
 
@@ -1806,36 +1814,16 @@ Alinéa(s)
 2
 
 178.11-03
-lien vers version 3
 
-Art.
-14a
-29
+1er débat :
+2ème débat :
+20.06.2006 am 1349, 1629, 27.06.2006 pm 1922 04.07.2006 pm 2278
+En vigueur le
 
-1 ch.7
+modif. en
 
-lien vers version 4
-
-Alinéa(s)
-1 ch.3
-
-178.11-05
-lien vers version 5
-
-Art.
-10
-
-modif. en bloc le 04.07.2006
-
+Etat
 Modification
-
-modif. en bloc le 03.10.2006
-
-lien vers article
-
-(RA/FAO 25.07.2006)
-
-lien vers article
 
 (RA/FAO 10.11.2006)
 
@@ -1843,49 +1831,36 @@ historique article
 
 ev le 01.01.2007
 
-(RA/FAO 10.10.2006)
-
-historique article
-
-ev le 01.01.2007
-
 (RA/FAO 16.01.2007)
-lien vers texte FAO
+
+bloc le 03.10.2006
+EMPL :
+27.09.2006 am 4185
+
+1er débat :
+27.09.2006 am 4302
+
+2ème débat :
+03.10.2006 am 4424
+
+Art.
+14a
+29
+
+En vigueur le
+
+Etat
+Introduction
+Introduction
 
 Alinéa(s)
+1 ch.7
 
 178.11-04
 
-Art.
-51
-
-Introduction
-
-Alinéa(s)
-1
-
-Introduction
-Introduction
-
-modif. en bloc le 19.12.2006
-
-Modification
-
-modif. en bloc le 12.06.2007
-
-Modification
-
-lien vers article
-lien vers article
+modif. en
 
 (RA/FAO 29.12.2006)
-
-lien vers article
-
-(RA/FAO 29.06.2007)
-lien vers texte FAO
-
-lien vers article
 
 historique article
 historique article
@@ -1893,20 +1868,51 @@ historique article
 ev le 01.01.2007
 
 (RA/FAO 20.02.2007)
-lien vers texte FAO
+
+bloc le 19.12.2006
+Art.
+51
+
+Alinéa(s)
+1 ch.3
+
+178.11-05
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+
+(RA/FAO 29.06.2007)
 
 historique article
 
 ev le 01.01.2008
 
 (RA/FAO 21.08.2007)
-lien vers texte FAO
+
+bloc le 12.06.2007
+Actes liés
+Art.
+10
+
+Alinéa(s)
+1
+
+En vigueur le
+
+Etat
+Modification
 
 historique article
 
 178.11
 
 Tableau des commentaires (LNo)
+
+en vigueur
 
 lien vers acte en vigueur
 
@@ -1916,178 +1922,96 @@ Art. 2
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Code de procédure civile du 14.12.1966 ( RSV 270.11)
+Comm. B : Loi du 27.02.1963 concernant le droit de mutation sur les transferts immobiliers et l'impôt sur les
+successions et donations ( RSV 648.11)
 
-Art. 11
+Art. 11 lien vers article
+Comm. A : Code de procédure civile du 14.12.1966 ( RSV 270.11)
 
-lien vers article
+Art. 12 lien vers article
+Comm. A : Règlement du 16.12.2004 d'application de la loi du 29.06.2004 sur le notariat ( RSV 178.11.1)
 
-Comm. A :
+Art. 16 lien vers article
+Comm. A : Loi du 18.11.1969 sur les contraventions ( RSV 312.11)
 
-Art. 12
+Art. 17 lien vers article
+Comm. A : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
 
-lien vers article
+Art. 20 lien vers article
+Comm. A : Règlement du 16.12.2004 d'application de la loi du 29.06.2004 sur le notariat ( RSV 178.11.1)
 
-Comm. A :
+Art. 21 lien vers article
+Comm. A : Règlement du 16.12.2004 d'application de la loi du 29.06.2004 sur le notariat ( RSV 178.11.1)
 
-Art. 16
+Art. 24 lien vers article
+Comm. A : Règlement du 16.12.2004 d'application de la loi du 29.06.2004 sur le notariat ( RSV 178.11.1)
 
-lien vers article
+Art. 26 lien vers article
+Comm. A : Règlement du 16.12.2004 d'application de la loi du 29.06.2004 sur le notariat ( RSV 178.11.1)
 
-Comm. A :
+Art. 33 lien vers article
+Comm. A : Règlement du 16.12.2004 d'application de la loi du 29.06.2004 sur le notariat ( RSV 178.11.1)
 
-Art. 17
+Art. 35 lien vers article
+Comm. A : Règlement du 16.12.2004 d'application de la loi du 29.06.2004 sur le notariat ( RSV 178.11.1)
 
-lien vers article
+Art. 37 lien vers article
+Comm. A : Règlement du 16.12.2004 d'application de la loi du 29.06.2004 sur le notariat ( RSV 178.11.1)
 
-Comm. A :
+Art. 45 lien vers article
+Comm. A : Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+Comm. B : Règlement du 16.12.2004 d'application de la loi du 29.06.2004 sur le notariat ( RSV 178.11.1)
 
-Art. 20
+Art. 46 lien vers article
+Comm. A : Règlement du 16.12.2004 d'application de la loi du 29.06.2004 sur le notariat ( RSV 178.11.1)
 
-lien vers article
+Art. 48 lien vers article
+Comm. A : Loi fédérale du 18.12.1987 sur le droit international privé (RS 291)
 
-Comm. A :
+Art. 68 lien vers article
+Comm. A : Code civil suisse du 10.12.1907 (RS 210)
 
-Art. 21
+Art. 69 lien vers article
+Comm. A : Règlement du 16.12.2004 d'application de la loi du 29.06.2004 sur le notariat ( RSV 178.11.1)
+Comm. B : Loi fédérale du 18.12.1987 sur le droit international privé (RS 291)
 
-lien vers article
+Art. 72 lien vers article
+Comm. A : Règlement du 16.12.2004 d'application de la loi du 29.06.2004 sur le notariat ( RSV 178.11.1)
 
-Comm. A :
+Art. 75 lien vers article
+Comm. A : Loi du 30.11.1910 d'introduction dans le Canton de Vaud du Code civil suisse ( RSV 211.01)
 
-Art. 24
+Art. 91 lien vers article
+Comm. A : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
 
-lien vers article
+Art. 108 lien vers article
+Comm. A : Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+Comm. B : Loi du 16.05.1961 sur la responsabilité de l'Etat, des communes et de leurs agents ( RSV 170.11)
 
-Comm. A :
+Art. 109 lien vers article
+Comm. A : Règlement du 16.12.2004 d'application de la loi du 29.06.2004 sur le notariat ( RSV 178.11.1)
 
-Art. 26
+Art. 110 lien vers article
+Comm. A : Règlement du 16.12.2004 d'application de la loi du 29.06.2004 sur le notariat ( RSV 178.11.1)
 
-lien vers article
+Art. 111 lien vers article
+Comm. A : Règlement du 16.12.2004 d'application de la loi du 29.06.2004 sur le notariat ( RSV 178.11.1)
 
-Comm. A :
+Art. 112 lien vers article
+Comm. A : Règlement du 16.12.2004 d'application de la loi du 29.06.2004 sur le notariat ( RSV 178.11.1)
 
-Art. 33
+Art. 114 lien vers article
+Comm. A : Tarif du 11.12.1996 des honoraires dus aux notaires pour des opérations ministérielles ( RSV
+178.11.2)
 
-lien vers article
+Art. 118 lien vers article
+Comm. A : Tarif du 11.12.1996 des honoraires dus aux notaires pour des opérations ministérielles ( RSV
+178.11.2)
 
-Comm. A :
+Art. 119 lien vers article
+Comm. A : Tarif du 11.12.1996 des honoraires dus aux notaires pour des opérations ministérielles ( RSV
+178.11.2)
 
-Art. 35
-
-lien vers article
-
-Comm. A :
-
-Art. 37
-
-lien vers article
-
-Comm. A :
-
-en vigueur
-
-Art. 45
-
-lien vers article
-
-Comm. A :
-Comm. B :
-
-Art. 46
-
-lien vers article
-
-Comm. A :
-
-Art. 48
-
-lien vers article
-
-Comm. A :
-
-Art. 68
-
-lien vers article
-
-Comm. A :
-
-Art. 69
-
-lien vers article
-
-Comm. A :
-Comm. B :
-
-Art. 72
-
-lien vers article
-
-Comm. A :
-
-Art. 75
-
-lien vers article
-
-Comm. A :
-
-Art. 91
-
-lien vers article
-
-Comm. A :
-
-Art. 108
-
-lien vers article
-
-Comm. A :
-Comm. B :
-
-Art. 109
-
-lien vers article
-
-Comm. A :
-
-Art. 110
-
-lien vers article
-
-Comm. A :
-
-Art. 111
-
-lien vers article
-
-Comm. A :
-
-Art. 112
-
-lien vers article
-
-Comm. A :
-
-Art. 114
-
-lien vers article
-
-Comm. A :
-
-Art. 118
-
-lien vers article
-
-Comm. A :
-
-Art. 119
-
-lien vers article
-
-Comm. A :
-
-Art. 123
-
-lien vers article
-
-Comm. A :
+Art. 123 lien vers article
+Comm. A : Constitution du Canton de Vaud du 14.04.2003 ( RSV 101.01)
