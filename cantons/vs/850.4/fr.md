@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.4"
 title: "Jugendgesetz"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/95442/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/95445/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18878"
 format: "pdf"
 ---
@@ -520,18 +520,20 @@ d’une institution d’éducation spécialisée sont réglées par une ordonnan
 Conseil d’Etat.
 
 Chapitre 6: Prestations spécialisées
-Art. 48
+Art. 482
 Attributions du Département
 1
-Lorsque le développement psychosocial d’un enfant est perturbé ou en danger de l’être, le Département offre des prestations spécialisées ambulatoires
-sous forme de conseil éducatif, de psychologie scolaire ou de psychiatrie pour
-enfants et adolescents.
+Lorsque le développement psychosocial d'un enfant est perturbé ou en danger de l'être, le département offre, soit lui-même, soit par le biais
+d’organisations ou d’intervenants privés, semi-privés ou publics, des prestations spécialisées ambulatoires sous forme de conseil éducatif, de psychologie
+scolaire, de logopédie, de psychomotricité ou de psychiatrie pour enfants et
 
 850.4
-- 11 2
-
-Lorsque le développement précoce d’un enfant est entravé par un handicap
-ou susceptible de l'être, le Département offre des prestations d’éducation précoce spécialisée.
+- 11 adolescents. Ces tâches, dans les limites de ses compétences financières, sont
+fournies moyennant des mandats de prestations.
+2
+Lorsque le développement précoce d'un enfant est entravé par un handicap
+ou susceptible de l'être, le département offre, soit lui-même, soit par le biais
+d’organisations ou d’intervenants privés, semi-privés ou publics, des prestations d'éducation précoce spécialisée. Ces tâches, dans les limites de ses compétences financières, sont fournies moyennant des mandats de prestations.
 3
 Les prestations spécialisées s’adressent à l’enfant et/ou à son entourage, en
 collaboration étroite avec les parents.
@@ -593,12 +595,10 @@ développement est entravé par un handicap ou qui risque de l’être.
 3
 Ces mesures s'appliquent dès la naissance et jusqu’à l'entrée dans une structure scolaire appropriée. Elles comprennent également le conseil et le soutien
 aux parents ainsi qu’aux personnes qui encadrent ces enfants.
-Art. 52
+Art. 522
 Organisation
-Le Conseil d’Etat définit par voie d’ordonnance l’organisation de l’éducation
-précoce spécialisée dans le canton, notamment en fixant les conditions de sa
-pratique privée et de sa rétribution dans les cas qui ne sont pas couverts par
-une assurance sociale.
+Le Conseil d'Etat définit par voie d'ordonnance l'organisation de l'éducation
+précoce spécialisée dans le canton.
 
 Chapitre 7: Dispositions diverses
 Art. 53
@@ -693,10 +693,24 @@ Le Département peut percevoir des émoluments pour ses prestations. Un arrêté
 - 14 -
 
 Chapitre 8: Dispositions finales
-Art. 61
+Art. 612
 Dispositions transitoires
+1
 Les procédures en cours lors de l’entrée en vigueur de la présente loi sont
 poursuivies selon le nouveau droit.
+Sur la base de l'article 197, chiffre 2 de la Constitution fédérale (dispositions
+transitoires pour la RPT), le canton assume, dès l'entrée en vigueur de l'arrêté
+fédéral du 3 octobre 2003 concernant la RPT, les prestations actuelles de l'assurance-invalidité en matière de formation scolaire spéciale (y compris l'éducation pédago-thérapeutique précoce selon l'article 19 LAI) jusqu'à ce que la
+stratégie cantonale en faveur de la formation scolaire spéciale soit approuvée,
+après consultation des milieux professionnels concernés, mais au minimum
+pendant trois ans.
+3
+Cette disposition transitoire s'applique aux dispositions concrètes de la loi
+fédérale sur l'assurance-invalidité du 19 juin 1959, dans sa teneur en vigueur
+au 31 décembre 2007 (art. 19, 73 al. 1 et al. 2 lit. a LAI). Le droit à l'offre de
+base dans le domaine de la pédagogie spécialisée est garanti, pour ce qui relève des modalités, de la quantité et de la qualité des prestations, de manière
+analogue au droit fédéral qui a prévalu jusqu'à l'introduction de la présente
+disposition transitoire.
 Art. 62
 Dispositions d’exécution
 Le Conseil d’Etat édicte toutes dispositions utiles en vue de l’application uniforme de la présente loi.
@@ -716,13 +730,18 @@ Le Conseil d’Etat fixe la date de son entrée en vigueur.1
 Ainsi adopté en deuxième lecture au Grand Conseil, à Sion, le 11 mai 2000.
 Le président du Grand Conseil: Yves-Gérard Rebord
 Les secrétaires: Madeleine Mayor, Hans-Peter Constantin
-Intitulé et modifi cations
+
+850.4
+- 15 Intitulé et modifications
 
 Publication
 
 L en faveur de la jeunesse du 11 mai 2000
 1
 Modification du 14 septembre 2006: n. t.: préambule; art. 20
+2
+Modification du 13 septembre 2007: art. 48, 52,
+61 (valable jusqu’au 31.12.2010)
 a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
 
 RO/VS 2000, 1
@@ -731,6 +750,10 @@ Entrée en
 vigueur
 1.6.2001
 
-BO No 38/2006
+RO/VS 2006, 46
 
 1.1.2007
+
+BO No 52/2007
+
+1.1.2008
