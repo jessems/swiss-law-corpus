@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/108"
 title: "Ordonnance du 11 février 2004 sur la circulation militaire (OCM)"
 short: "OCM"
 lang: "fr"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/108/20070401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-108-20070401-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/108/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-108-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la circulation militaire
 510.710
 
 (OCM)
-du 11 février 2004 (Etat le 1er avril 2007)
+du 11 février 2004 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 2, 3, 8, 43, 57, 106 de la loi fédérale du 19 décembre 1958 sur la
@@ -281,14 +281,14 @@ RS 741.41
 3
 
 510.710
-Art. 8
+Art. 812
 
 Organisation et administration
 
 Consultation des autorités civiles
 
 Les organes qui prescrivent des mesures prennent au préalable l’avis des autorités
-civiles compétentes des cantons et des communes.
+civiles compétentes de la Confédération, des cantons et des communes.
 Art. 9
 
 Signalisation, signes et directives
@@ -331,6 +331,14 @@ DDPS.
 journaux officiels de la Confédération et du canton. Les dispositions concernant la
 sauvegarde du secret sont réservées.
 
+12
+
+4
+
+Nouvelle teneur selon le ch. II 3 de l'annexe 4 à l'O du 7 nov. 2007 sur les routes nationales, en vigueur depuis le 1er janv. 2008 (RS 725.111).
+
+Circulation militaire
+
 Section 2
 
 Mesures concernant la circulation militaire
@@ -339,17 +347,13 @@ Art. 13
 
 Dérogations aux mesures de circulation civiles
 
+510.710
+
 1 Des dérogations aux interdictions et restrictions civiles pour les utilisateurs militai-
 
 res de la route ne peuvent être ordonnées que lorsque des besoins militaires l’exigent
 et qu’ont été prises les mesures de sécurité nécessaires et les dispositions visant à
 préserver les intérêts des autres usagers de la route.
-4
-
-Circulation militaire
-
-510.710
-
 2 Le signal civil de prescription «Largeur maximale 2,3 m» ne s’applique pas aux
 
 véhicules militaires.
@@ -394,6 +398,13 @@ Consultation préalable
 que les propriétaires fonciers concernés, puis décrète les servitudes et les mesures de
 sécurité nécessaires. Si les circonstances ne le permettent pas, les officiers de la circulation et du transport ou les commandants de troupe peuvent renoncer à cette
 consultation préalable.
+
+5
+
+510.710
+
+Organisation et administration
+
 2 Lorsque
 
 l’OCRNA octroie des dérogations à l’interdiction pour les véhicules
@@ -405,12 +416,6 @@ Signalisation routière militaire
 
 La signalisation routière militaire (jaune – noir) s’adresse à tous les conducteurs de
 véhicules militaires. Elle a priorité sur la signalisation civile.
-
-5
-
-510.710
-
-Organisation et administration
 
 Chapitre 3
 Section 1
@@ -454,6 +459,8 @@ Catégories d’autorisations de conduire
 
 vantes:
 
+6
+
 Code
 
 a.
@@ -488,6 +495,11 @@ véhicules blindés à chenilles;
 
 950
 
+Circulation militaire
+
+510.710
+Code
+
 f.
 
 véhicules blindés à roues;
@@ -508,8 +520,6 @@ E
 
 2 L’OCRNA peut:
 
-6
-
 a.
 
 subdiviser les catégories principales;
@@ -519,11 +529,7 @@ b.
 étendre ou limiter les autorisations de conduire à certaines catégories ou
 types de véhicules.
 
-Circulation militaire
-
 Art. 20
-
-510.710
 
 Contrôle de l’instruction
 
@@ -540,7 +546,7 @@ du véhicule et les militaires transportés accomplissent un service de troupe s
 2 Les conducteurs de camion-grue à immatriculation militaire n’ont pas besoin d’un
 
 permis de conduire de grue de catégorie A au sens de l’ordonnance du 27 septembre
-1999 sur l’emploi de grues en toute sécurité12.
+1999 sur l’emploi de grues en toute sécurité13.
 Art. 22
 
 Transports par des civils en faveur de la troupe
@@ -560,6 +566,9 @@ Art. 23
 Conditions préalables
 
 Les militaires sont admis à l’instruction pour conducteurs de véhicules militaires:
+
+13
+
 a.
 
 lorsqu’un besoin militaire l’exige;
@@ -576,13 +585,19 @@ d.
 
 lorsqu’ils sont titulaires du permis de conduire approprié;
 
-e.
+RS 832.312.15
 
-lorsque le permis de conduire civil ne leur a jamais été retiré pour une durée
-de plus d’un mois.
+7
+
+510.710
+e.
 
 Art. 24
 
+Organisation et administration
+
+lorsque le permis de conduire civil ne leur a jamais été retiré pour une durée
+de plus d’un mois.
 Examen d’aptitude
 
 1 La conduite des motocycles et des véhicules dont le poids excède 7,5 t est soumise
@@ -592,16 +607,7 @@ voitures non tout-terrain d’un poids total n’excédant pas 3,5 t, est soumis
 l’examen d’aptitude B.
 2 La FOAP log 2 fixe les matières et les exigences de l’examen d’aptitude.
 
-12
-
-RS 832.312.15
-
-7
-
-510.710
 Art. 25
-
-Organisation et administration
 
 Permis de conduire civil
 
@@ -644,6 +650,12 @@ portant un L blanc sur fond bleu.
 nement, accompagnées ou non, sont considérées comme instruction à la conduite.
 Pour ces courses, le véhicule ne doit pas être muni d’une plaque portant un L blanc
 sur fond bleu.
+8
+
+Circulation militaire
+
+510.710
+
 3 Les transports de personnes sont interdits jusqu’à ce que le conducteur soit apte à
 
 passer l’examen. Lorsque le conducteur est apte à passer l’examen, un expert de la
@@ -656,13 +668,6 @@ Experts de la circulation militaire
 1 Toute personne qui procède aux examens militaires de conduite doit être détenteur
 
 du permis d’expert de la circulation militaire de la catégorie correspondante.
-
-8
-
-Circulation militaire
-
-510.710
-
 2 L’OCRNA édicte avec l’accord de l’OFROU, des directives pour l’instruction de
 
 base et le perfectionnement ainsi que pour les examens des experts de la circulation
@@ -684,7 +689,7 @@ Art. 31
 1 L’OCRNA arrête les exigences pour les examens théoriques et pratiques, en accord
 
 avec l’OFROU et sur la base de l’ordonnance du 27 octobre 1976 réglant
-l’admission des personnes et des véhicules à la circulation routière (OAC)13.
+l’admission des personnes et des véhicules à la circulation routière (OAC)14.
 2 Des experts de la circulation militaire font passer les examens de conduite.
 L’OCRNA nomme les experts après avoir consulté la FOAP log 2.
 3 Les officiers et les sous-officiers de carrière responsables de la circulation et du
@@ -696,6 +701,16 @@ l’obtention de l’autorisation de conduire de la sous-catégorie 921 (voiture
 mais après un délai de deux jours au moins. S’il échoue trois fois à l’examen pratique, il doit être transféré dans une autre fonction ou instruit à une autre catégorie.
 S’il échoue trois fois à l’examen théorique, il doit être transféré dans une autre fonction.
 
+14
+
+RS 741.51
+
+9
+
+510.710
+
+Organisation et administration
+
 Section 4
 Octroi de l’autorisation de conduire et contrôles subséquents
 Art. 32
@@ -704,17 +719,7 @@ Compétence
 
 L’OCRNA délivre l’autorisation de conduire et l’inscrit dans le registre civil des
 autorisations de conduire. Il ordonne les éventuelles conditions et restrictions militaires.
-
-13
-
-RS 741.51
-
-9
-
-510.710
 Art. 33
-
-Organisation et administration
 
 Validité; inscription
 
@@ -764,6 +769,12 @@ doit permettre de se familiariser avec le véhicule.
 2 La FOAP log 2 édicte les buts directeurs ainsi que les exigences requises.
 3 Les commandants de troupe sont responsables de l’exécution.
 
+10
+
+Circulation militaire
+
+510.710
+
 Section 5
 Retrait du permis de conduire civil et de l’autorisation de conduire
 militaire
@@ -774,12 +785,6 @@ Retrait du permis de conduire
 1 Toute personne dont le permis de conduire a été retiré est également privée de
 
 l’autorisation de conduire des véhicules durant le service militaire. Si le retrait du
-10
-
-Circulation militaire
-
-510.710
-
 permis a lieu pendant le service militaire, les conducteurs de véhicules doivent
 l’annoncer sans délai au commandant de troupe.
 2 Lorsqu’il y a motif à retirer un permis de conduire pendant le service militaire, le
@@ -824,6 +829,12 @@ clue.
 
 conduire.
 
+11
+
+510.710
+
+Organisation et administration
+
 Chapitre 4 Les véhicules
 Section 1
 Dérogations aux exigences techniques civiles pour véhicules à routiers
@@ -832,7 +843,7 @@ Art. 39
 Principe
 
 Dans certains cas justifiés, l’OCRNA peut, en accord avec l’OFROU, ordonner des
-dérogations à l’OETV14, ainsi qu’aux prescriptions relatives aux dimensions et au
+dérogations à l’OETV15, ainsi qu’aux prescriptions relatives aux dimensions et au
 poids des véhicules et de leur chargement.
 Art. 40
 
@@ -841,16 +852,6 @@ Véhicules à chenilles
 1 Il n’est pas nécessaire d’équiper les véhicules à chenilles d’enregistreurs de fin de
 
 parcours ni de tachygraphes.
-14
-
-RS 741.41
-
-11
-
-510.710
-
-Organisation et administration
-
 2 L’obligation de contrôle périodique est supprimée pour les véhicules à chenilles; le
 
 contrôle périodique est remplacé par des contrôles techniques réguliers dans le cadre
@@ -866,7 +867,7 @@ ainsi que pour la construction, l’équipement, les dimensions et le poids des 
 etc.) qui étaient en vigueur au moment de l’établissement de la réception par type du
 véhicule sont également applicables aux véhicules militaires du même type mis en
 circulation ultérieurement.
-2 Les prescriptions de l’ADR15 ainsi que du SDR16 qui concernent la construction et
+2 Les prescriptions de l’ADR16 ainsi que du SDR17 qui concernent la construction et
 
 l’équipement des véhicules ne sont pas applicables aux véhicules militaires pour le
 transport en colis qui ont été mis en circulation avant le 1er janvier 2000 et dont
@@ -876,7 +877,7 @@ figurent dans l’annexe 1.
 3 Les véhicules blindés à roues ou à chenilles pourvus d’un système d’extinction de
 
 bord ou d’un extincteur de 2,5 kg au moins sont exemptés de l’obligation d’être
-équipés d’extincteurs conformément à l’art. 114 de l’OETV17.
+équipés d’extincteurs conformément à l’art. 114 de l’OETV18.
 4 Les intervalles des contrôles périodiques pour les véhicules militaires sont fixés par
 
 l’OCRNA.
@@ -886,6 +887,19 @@ Réception par type
 
 La compétence pour la réception par type appartient à l’OCRNA, pour autant que le
 véhicule ne corresponde pas à une réception par type civile.
+15
+16
+17
+18
+
+12
+
+RS 741.41
+RS 0.741.621
+RS 741.621
+RS 741.41
+
+Circulation militaire
 
 Section 2
 
@@ -895,6 +909,8 @@ Art. 43
 
 Véhicules militaires
 
+510.710
+
 1 Les véhicules militaires circulent en règle générale avec des plaques de contrôle
 
 militaires. Lorsqu’ils sont utilisés par la troupe, ils doivent porter la plaque distinctive de la formation.
@@ -903,22 +919,7 @@ militaires. Lorsqu’ils sont utilisés par la troupe, ils doivent porter la pla
 immatriculation civile. Dans certains cas justifiés, l’OCRNA peut renoncer à une
 immatriculation avec des plaques de contrôle civiles pour une période de 30 jours au
 maximum.
-
-15
-16
-17
-
-12
-
-RS 0.741.621
-RS 741.621
-RS 741.41
-
-Circulation militaire
-
 Art. 44
-
-510.710
 
 Véhicules de réquisition
 
@@ -962,6 +963,12 @@ Courses privées; transports de personnes civiles
 2 Les civils ne sont pas autorisés à prendre place à bord de véhicules militaires. Font
 
 exception les personnes civiles qui:
+13
+
+510.710
+
+Organisation et administration
+
 a.
 
 participent à un exercice militaire, à une activité de service de la troupe ou à
@@ -983,15 +990,9 @@ doivent être transportées pour d’autres raisons inhérentes au service ou po
 des raisons d’ordre militaire.
 
 3 Les personnes civiles peuvent par ailleurs être transportées dans des véhicules militaires en cas d’urgence ou pour porter secours. Cette autorisation s’applique également aux transports dans le cadre d’engagements de la troupe autorisés en vertu de
-
-13
-
-510.710
-
-Organisation et administration
-
 l’ordonnance du 8 décembre 1997 réglant l’engagement de moyens militaires dans le
-cadre d’activités civiles et d’activités hors du service (OEMC)18.
+cadre d’activités civiles et d’activités hors du service (OEMC)19.
+
 Art. 48
 
 Utilisation de véhicules civils à des fins privées
@@ -1004,7 +1005,7 @@ Utilisation de véhicules civils à des fins de service
 
 1 Dans certains cas, l’utilisation temporaire de véhicules civils à des fins de service
 
-peut être autorisée. Les art. 144 ss de l’OAA19 sont applicables.
+peut être autorisée. Les art. 144 ss de l’OAA20 sont applicables.
 2 Les restrictions d’utilisation pour les véhicules de travail civils et les véhicules
 
 agricoles civils ne sont pas applicables lorsque ces véhicules sont utilisés par la
@@ -1028,6 +1029,18 @@ risé.
 5 Il est interdit de transporter des passagers sur la superstructure de véhicules blindés
 
 à roues ou à chenilles. Sur les autres véhicules spéciaux et de travail, les passagers
+19
+20
+
+14
+
+RS 510.212
+RS 510.301
+
+Circulation militaire
+
+510.710
+
 peuvent si nécessaire rester en dehors de la cabine pendant le déplacement. Il doivent pouvoir se tenir solidement.
 6 Sur les motocycles, les militaires portent le casque intégral militaire et l’équipe-
 
@@ -1039,18 +1052,6 @@ rouler des tuyaux de sapeurs-pompiers pour autant qu’ils puissent se tenir sol
 
 portant un masque de protection ou roulant avec des lucarnes fermées, avec des appareils de vision nocturnes ou des amplificateurs de lumière que si les prescriptions
 de sécurité sont respectées conformément à l’art. 67.
-18
-19
-
-14
-
-RS 510.212
-RS 510.301
-
-510.710
-
-Circulation militaire
-
 Art. 51
 
 Construction de lignes de troupe
@@ -1100,8 +1101,14 @@ l’arrière du véhicule.
 
 Avant le départ, le conducteur du véhicule explique aux skieurs remorqués le comportement à observer.
 
+15
+
+510.710
+
 Section 4
 Art. 54
+
+Organisation et administration
 
 Véhicules spéciaux et transports exceptionnels
 Autorisation
@@ -1119,11 +1126,6 @@ b.
 chargement en porte-à-faux de 3 m vers l’avant, mesuré à partir du centre du
 dispositif de direction ou de 5 m vers l’arrière, mesuré à partir du centre de
 l’essieu arrière ou du pivot des axes arrières;
-15
-
-510.710
-
-Organisation et administration
 
 c.
 
@@ -1183,8 +1185,13 @@ des places d’exercice sont en principe soumises à une autorisation de la poli
 2 Peuvent circuler sans autorisation, hormis sur les autoroutes et les semi-autoroutes:
 
 a.
+16
 
 les chars de dépannage pour porter secours;
+
+Circulation militaire
+
+510.710
 
 b.
 
@@ -1210,12 +1217,6 @@ places d’exercice doit être reconnu immédiatement avant le mouvement.
 2 La distance entre les véhicules à chenilles doit être d’au moins 50 m durant la
 
 course, sauf lors d’exercices tactiques dans le terrain.
-16
-
-510.710
-
-Circulation militaire
-
 3 L’équipage des véhicules à chenilles ne peut autoriser les autres usagers de la route
 
 à dépasser que si la manœuvre satisfait aux règles générales de la circulation. Pour
@@ -1257,9 +1258,15 @@ lorsqu’ils transportent des marchandises dangereuses. Ils suivent toutefois un
 
 transport de marchandises dangereuses sont délivrés par l’OCRNA.
 
+17
+
+510.710
+
 Chapitre 6
 Section 1
 Art. 60
+
+Organisation et administration
 
 Règles concernant la circulation des véhicules
 Aptitude à conduire
@@ -1273,13 +1280,7 @@ lorsqu’il contrevient aux prescriptions des art. 60 à 63.
 2 En principe, les supérieurs surveillent l’aptitude à conduire des conducteurs de vé-
 
 hicules.
-
-17
-
-510.710
 Art. 61
-
-Organisation et administration
 
 Temps de repos et temps passé au volant
 
@@ -1317,7 +1318,18 @@ d’une activité de service de la troupe ne doit consommer aucune boisson alcoo
 pendant les six heures qui précédent le début de la course.
 2 Le conducteur est réputé inapte à la conduite lorsqu’il a consommé des drogues ou
 
-d’autres substances définies par la LStup20.
+d’autres substances définies par la LStup21.
+
+21
+
+18
+
+RS 812.121 (art. 1, 3, 7, 8)
+
+Circulation militaire
+
+510.710
+
 3 Le conducteur de véhicule doit immédiatement annoncer au médecin de troupe
 
 toute consommation de médicaments ou d’autres substances susceptibles d’entraver
@@ -1338,16 +1350,6 @@ présente ordonnance ne prévoie pas de dérogations ou de compléments.
 2 Les exceptions aux règles de la circulation civile ne peuvent être appliquées que
 
 lorsque des besoins militaires l’exigent et que les mesures nécessaires ont été prises
-20
-
-18
-
-RS 812.121 (art. 1, 3, 7, 8)
-
-Circulation militaire
-
-510.710
-
 pour garantir la sécurité et pour préserver l’intérêt des autres usagers de la route. Ces
 exceptions ne peuvent en aucun cas être appliquées sur les autoroutes et les semiautoroutes.
 Art. 65
@@ -1395,6 +1397,13 @@ Formations de véhicules militaires
 1 La distance entre les véhicules militaires doit être de 50 m au moins en dehors des
 
 localités.
+
+19
+
+510.710
+
+Organisation et administration
+
 2 Les haltes de formations motorisées sur des routes principales et secondaires ne
 
 sont autorisées qu’à défaut d’autres possibilités et moyennant une régulation de la
@@ -1416,13 +1425,6 @@ Art. 68
 1 De jour, les véhicules militaires circulent avec les feux de croisement ou les feux
 
 de circulation diurne allumés.
-
-19
-
-510.710
-
-Organisation et administration
-
 2 De nuit, les véhicules militaires ne peuvent circuler sans éclairage que dans les en-
 
 droits interdits à la circulation civile et pour autant que toutes les mesures de sécurité
@@ -1460,6 +1462,13 @@ Signalisation des piétons
 
 les militaires qui se déplacent à pied sur des routes publiques pendant les heures de
 travail doivent porter des guêtres réfléchissantes.
+
+20
+
+Circulation militaire
+
+510.710
+
 2 De nuit et lorsque les conditions météorologiques l’exigent, les colonnes de piétons
 
 qui se déplacent sur des routes publiques doivent porter au minimum à l’avant et à
@@ -1480,13 +1489,6 @@ météorologiques l’exigent, le feu d’avertissement jaune doit être allumé
 2 Les militaires travaillant sur la route doivent au minimum porter une veste lumi-
 
 neuse rétro-réfléchissante et deux jambières réfléchissantes. Les personnes chargées
-
-20
-
-Circulation militaire
-
-510.710
-
 de la régulation de la circulation doivent en outre porter des gants blancs munis de
 manchettes et, de nuit, s’équiper d’une lampe-torche.
 Art. 74
@@ -1523,7 +1525,13 @@ surveillance de la circulation.
 5 Les organes de régulation de la circulation portent l’équipement de sécurité spé-
 
 cifique.
+
+21
+
+510.710
 Art. 76
+
+Organisation et administration
 
 Police militaire
 
@@ -1548,13 +1556,7 @@ l’art. 54 LCR.
 3 La police militaire n’intervient envers les usagers civils de la route que lorsque
 
 ceux-ci représentent un danger pour le trafic. Elle fait immédiatement appel à la police civile compétente.
-
-21
-
-510.710
 Art. 77
-
-Organisation et administration
 
 Annonces
 
@@ -1593,9 +1595,15 @@ l’accident avant tout enlèvement ou déplacement du véhicule.
 2 Ils doivent être immédiatement envoyés pour examen au Centre de dommages du
 
 DDPS.
-3 Il appartient à la troupe de monter un nouveau support de données dans le véhicule
+22
 
+Circulation militaire
+
+510.710
+
+3 Il appartient à la troupe de monter un nouveau support de données dans le véhicule
 avant toute nouvelle utilisation, mais au plus tard après 48 heures.
+
 Art. 80
 
 Recours au juge d’instruction militaire et à la police
@@ -1612,10 +1620,6 @@ lorsque les faits sont peu clairs ou contestés.
 
 mages pour la Confédération ou les tiers dépassent 5000 francs et lorsque des personnes sont blessées.
 
-22
-
-Circulation militaire
-
 Section 2
 
 Responsabilité
@@ -1623,8 +1627,6 @@ Responsabilité
 Art. 81
 
 Responsabilité de la Confédération, participation aux frais
-
-510.710
 
 1 La
 
@@ -1663,6 +1665,13 @@ Centre de dommages du DDPS.
 
 véhicules militaires et des véhicules civils utilisés pour les besoins du service lorsque les dommages sont estimés à plus de 1000 francs pour les véhicules à roues ou à
 plus de 2000 francs pour les véhicules à chenilles.
+
+23
+
+510.710
+
+Organisation et administration
+
 3 Ne doivent pas être déclaré les dommages causés à un véhicule militaire ou à un
 
 véhicule civil utilisé pour les besoins du service lorsque les frais de réparation
@@ -1686,12 +1695,7 @@ d.
 
 lorsqu’un dommage a été causé par un tiers.
 
-23
-
-510.710
 Art. 84
-
-Organisation et administration
 
 Déclaration d’accident et avis de sinistre
 
@@ -1736,7 +1740,14 @@ de service, le formulaire approprié doit être envoyé dans les cinq jours au C
 dommages du DDPS. L’accident ou le sinistre doit en outre être signalé à
 l’assurance en responsabilité civile du véhicule et le cas échéant à l’assurance de
 corps automobile partielle ou totale.
+
+24
+
+Circulation militaire
+
 Art. 87
+
+510.710
 
 Remise en état
 
@@ -1749,10 +1760,6 @@ même que les véhicules civils endommagés au sens de l’art. 85 peuvent être
 en état sans autres formalités après l’expiration du délai d’attente.
 3 En cas de doute, on consultera le Centre de dommages du DDPS.
 
-24
-
-Circulation militaire
-
 Chapitre 9
 
 Dispositions finales
@@ -1761,8 +1768,6 @@ Art. 88
 
 Exécution et application de la présente ordonnance
 
-510.710
-
 La BLA édicte les directives nécessaires à l’exécution de la présente ordonnance. Si
 ces directives ont des incidences sur le trafic civil, elle doit demander l’accord de
 l’OFROU.
@@ -1770,34 +1775,21 @@ Art. 89
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 17 août 1994 sur la circulation militaire (OCM)21 est abrogée.
+L’ordonnance du 17 août 1994 sur la circulation militaire (OCM)22 est abrogée.
 Art. 90
 
 Modification du droit en vigueur
 
 Les ordonnances suivantes sont modifiées comme suit.
-1. Ordonnance du 5 septembre 1979 sur la signalisation routière (OSR)22
+1. Ordonnance du 5 septembre 1979 sur la signalisation routière (OSR)23
 Art. 101, al. 8, 1re phrase
 ...
 2. Ordonnance du 27 octobre 1976 réglant l’admission des personnes
 et des véhicules à la circulation routière
-(Ordonnance réglant l’admission à la circulation routière, OAC)23
+(Ordonnance réglant l’admission à la circulation routière, OAC)24
 Art. 130, al. 1, 2e phrase
 ...
-Art. 91
 
-Dispositions transitoires
-
-1 Le permis de conduite militaire de couleur rouge conserve sa validité.
-2 Tous les véhicules blindés à roues de l’armée doivent être équipés d’un enregis-
-
-treur de fin de parcours ou d’un tachygraphe avant le 31 décembre 2010.
-3 Les véhicules militaires mis en circulation avant le 1er janvier 2000 ne nécessitent
-
-pas de certificat d’agrément selon l’ADR24, annexe B, chap. 9.1 pour les transports
-en colis de marchandises dangereuses.
-
-21
 22
 23
 24
@@ -1807,14 +1799,24 @@ RS 741.21. La modification mentionnée ci-dessous est insérée dans ladite
 ordonnance.
 RS 741.51. La modification mentionnée ci-dessous est insérée dans ladite
 ordonnance.
-RS 0.741.621
 
 25
 
 510.710
+Art. 91
 
 Organisation et administration
 
+Dispositions transitoires
+
+1 Le permis de conduite militaire de couleur rouge conserve sa validité.
+2 Tous les véhicules blindés à roues de l’armée doivent être équipés d’un enregis-
+
+treur de fin de parcours ou d’un tachygraphe avant le 31 décembre 2010.
+3 Les véhicules militaires mis en circulation avant le 1er janvier 2000 ne nécessitent
+
+pas de certificat d’agrément selon l’ADR25, annexe B, chap. 9.1 pour les transports
+en colis de marchandises dangereuses.
 4 Sauf spécification contraire dans le permis de circulation, les véhicules militaires
 
 munis d’un moteur à allumage par compression et d’un poids total excédant 3,5 tonnes, ainsi que les remorques pour le transport de choses des types 85 et 87 à bâche
@@ -1837,10 +1839,14 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mars 2004.
 
+25
+
 26
 
+RS 0.741.621
+
 510.710
-Annexe 125
+Annexe 126
 (art. 41, al. 2, 58)
 
 Les prescriptions des annexes 1 et 2 ne s’appliquent pas à des transports effectués par des prestataires civils ou dans le cadre des
@@ -1866,14 +1872,14 @@ véhicules à employer à cet effet ainsi que l’identification des colis, des 
 
 27
 
-Nouvelle teneur selon le ch. I de l'O du DDPS du 16 mars 2007 (RO 2007 1081).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 16 mars 2007 (RO 2007 1081).
 
 La classification et le transport de marchandises dangereuses sont en principe réglés dans l’ordonnance du 29 novembre 2002
 (RS 741.621) relative au transport de marchandises dangereuses par route (SDR).
 
 1101
 
-25
+26
 
 Champ d’application et applicabilité
 
@@ -2853,7 +2859,7 @@ Organisation et administration
 
 43
 
-26
+27
 
 Dans des emballages intérieurs et extérieurs non métalliques
 En emballage de 50 kg ou moins par colis
@@ -2870,7 +2876,7 @@ En récipients de 30 kg au plus
 En récipients de 250 l au plus
 Emballages vides non nettoyés: autorisé
 
-Nouvelle teneur selon le ch. I de l'O du DDPS du 16 mars 2007 (RO 2007 1081).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 16 mars 2007 (RO 2007 1081).
 
 2
 3
@@ -2892,7 +2898,7 @@ Les numéros figurant dans la colonne 12 du tableau correspondent aux prescripti
 Explications
 
 510.710
-Annexe 226
+Annexe 227
 (art. 58)
 
 Liste des marchandises dont le passage sur certains tronçons à proximité d’eaux protégées ou par certains
