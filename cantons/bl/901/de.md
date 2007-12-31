@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "901"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/14048/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/14050/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3393"
 format: "pdf"
 ---
@@ -106,7 +106,7 @@ In der Volksabstimmung vom 17. März 1974 angenommen.
 Fassung vom 22. November 2001 (GS 34.447), in Kraft seit 1. April 2002.
 Fassung vom 22. November 2001 (GS 34.447), in Kraft seit 1. April 2002.
 
-78 - 1.1.2007
+80 - 1.1.2008
 
 1
 2
@@ -178,7 +178,7 @@ Aufgehoben am 6. Juni 1983 (GS 28.445), mit Wirkung ab 1. Januar 1984.
 Aufgehoben am 22. November 2001 (GS 34.447), mit Wirkung ab 1. April 2002
 Fassung vom 19. September 1996 (GS 32.714), in Kraft seit 11. August 1997.
 
-78 - 1.1.2007
+80 - 1.1.2008
 
 901
 
@@ -347,7 +347,7 @@ Privatapotheke
 Fassung vom 2. November 2006 (GS 36.1), in Kraft seit 1. Januar 2007.
 Fassung vom 22. November 2001 (GS 34.447), in Kraft seit 1. April 2002.
 
-78 - 1.1.2007
+80 - 1.1.2008
 
 1
 
@@ -446,7 +446,7 @@ stossen, unverzüglich der Direktion1 zu melden.
 
 Aufgehoben am 23. Juni 1982 (GS 28.159) mit Wirkung ab 1. Januar 1983.
 
-78 - 1.1.2007
+80 - 1.1.2008
 
 E.
 
@@ -485,15 +485,6 @@ eine Person zu übernehmen, die die Voraussetzungen gemäss Absatz 1 erfüllt.
 3
 Besitzt der Inhaber einer Drogerie keinen Ausweis im Sinne des Absatzes 1, so
 muss die Drogerie von einem Leiter geführt werden, der diesen Ausweis erworben hat.
-§ 35
-Befugnis
-Die Abgrenzung der Befugnisse zwischen Apotheken und Drogerien richtet sich
-nach den Vorschriften über die Heilmittel (Abschnitt IX dieses Gesetzes).
-§ 36
-Räume und Einrichtungen
-Die Drogerien müssen zweckmässige Räume und Einrichtungen aufweisen.
-2
-Der Regierungsrat kann Ausführungsvorschriften erlassen.
 
 10
 
@@ -509,29 +500,53 @@ können diese Aufgabe geeigneten Institutionen übertragen.
 2
 Die Gemeinden ermöglichen Haus- oder Heimgeburten. Sie beteiligen sich an
 den durch die Krankenkassen oder andere Garanten nicht gedeckten Kosten.
-§ 43
-Krankenfürsorge
-Die Gemeinden sorgen dafür, dass bedürftige, hilflose oder vernachlässigte
-Kranke die notwendige Behandlung und Pflege erhalten.
-§ 44
-Transport von Kranken und Verunfallten
-Der Kanton organisiert den Transport von Kranken und Verunfallten.
 
-1
-
-§ 45
-Immissionen
-Der Regierungsrat erlässt zur Verhütung und Bekämpfung gesundheitsschädlicher Immissionen Vorschriften, soweit nicht bereits eidgenössische oder kantonale bestehen.
-
-VI. Nichtmedizinische Berufe
-VIII. Bekämpfung übertragbarer Krankheiten des Menschen 2
 § 37
 Körperpflege
 Berufe, die sich mit Körperpflege, Haarbehandlung und Kosmetik befassen,
 können besonderen Vorschriften hinsichtlich der hygienischen Anforderungen
 und verwendeten Mittel unterstellt werden.
 
+§ 432
+Spitex
+1
+Die Gemeinden stellen die Koordination und das Angebot der spitalexternen
+Haus- und Krankenpflege (Spitex) sicher. Sie tragen die daraus entstehenden
+Kosten nach Abzug der Beiträge Dritter und eines angemessenen Anteils der
+Leistungsbezüger.
+2
+Das Spitex-Angebot umfasst mindestens die Leistungen, welche durch die
+Sozialversiche-rungen als Pflichtleistungen vergütet werden, die erforderlichen
+Hauswirtschaftsleistungen, die Betreuungsangebote, die Mahlzeitendienste sowie
+die Tages- und Nachtangebote.
+3
+Der Regierungsrat erlässt unter Mitwirkung der Gemeinden die erforderlichen
+Standards für eine kantonsweit einheitliche Qualitätssicherung. Er kann diesbezüglich bereits bestehende Qualitätsstandards von Fachorganisationen verbindlich erklären.
+4
+Die Gemeinden vollziehen im Bereich der Spitex die Übergangsbestimmung zu
+Art. 101 bis gemäss Ziffer 24 des Bundesgesetzes vom 6. Oktober 2006 3 über die
+Schaffung und die Änderung von Erlassen zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) und tragen
+die daraus entstehenden Kosten.
+
 VII. Gesundheitliche Vor- und Fürsorge
+
+§ 44
+Transport von Kranken und Verunfallten
+Der Kanton organisiert den Transport von Kranken und Verunfallten.
+
+§ 35
+Befugnis
+Die Abgrenzung der Befugnisse zwischen Apotheken und Drogerien richtet sich
+nach den Vorschriften über die Heilmittel (Abschnitt IX dieses Gesetzes).
+§ 36
+Räume und Einrichtungen
+Die Drogerien müssen zweckmässige Räume und Einrichtungen aufweisen.
+2
+Der Regierungsrat kann Ausführungsvorschriften erlassen.
+1
+
+VI. Nichtmedizinische Berufe
+
 § 38
 Grundsatz
 Der Kanton und die Gemeinden fördern die gesundheitliche Vor- und Fürsorge.
@@ -545,9 +560,29 @@ Der Kanton kann an Institutionen, die sich auf kantonaler oder interkantonaler
 Aufgehoben am 19. September 1996 (GS 32.801), in Kraft seit 1. Januar 1998.
 Fassung vom 23. Juni 1982 (GS 28.159), in Kraft seit 1. Januar 1983.
 
-78 - 1.1.2007
+80 - 1.1.2008
 
-§ 463
+§ 45
+Immissionen
+Der Regierungsrat erlässt zur Verhütung und Bekämpfung gesundheitsschädlicher Immissionen Vorschriften, soweit nicht bereits eidgenössische oder kantonale bestehen.
+VIII. Bekämpfung übertragbarer Krankheiten des Menschen 4
+1
+2
+3
+4
+
+Fassung vom 23. Juni 1982 (GS 28.159), in Kraft seit 1. Januar 1983.
+Fassung vom 21. Juni 2007 (GS 36.272; Absatz 4 GS 36.267), in Kraft seit 1. Januar 2008.
+Bbl 2006 8341
+Fassung vom 23. Juni 1983 (GS 28.496), in Kraft seit 1. März 1984.
+
+901
+
+11
+
+1
+
+§ 46
 Bekämpfung der Tuberkulose
 1
 Private gemeinnützige Organisationen können im Rahmen der Bekämpfung der
@@ -556,35 +591,19 @@ erhalten einen jährlichen Beitrag.
 2
 Das Bewohnen von Räumen, die der Verbreitung der Tuberkulose Vorschub
 leisten, kann untersagt werden.
-§ 474
+§ 472
 Zwangsabsonderung
 Personen, die eine übertragbare Krankheit weiterverbreiten können, dürfen
 nötigenfalls gegen ihren Willen vom Kantonsarzt zur Absonderung in einer
-geeigneten Anstalt untergebracht oder zurückbehalten werden.5
+geeigneten Anstalt untergebracht oder zurückbehalten werden.3
 2
 Die Vorschriften über die gerichtliche Beurteilung und das Verfahren bei fürsorgerischer Freiheitsentziehung gelten sinngemäss, ausgenommen diejenigen
-1
-
-1
-2
-3
-4
-5
-
-Fassung vom 23. Juni 1982 (GS 28.159), in Kraft seit 1. Januar 1983.
-Fassung vom 23. Juni 1983 (GS 28.496), in Kraft seit 1. März 1984.
-Fassung vom 23. Juni 1983 (GS 28.496), in Kraft seit 1. März 1984.
-Fassung vom 7. Dezember 1981 (GS 28.1 00), in Kraft seit 1. Oktober 1982.
-Fassung vom 7. Februar 2002 (GS 34.512), in Kraft seit 1. Januar 2003.
-
-11
-
-901
-
 über die Begutachtung.
-§ 47a 1
-Massnahmekosten, Erwerbsausfall, Untersuchungskosten
+
 1
+
+§ 47a 4
+Massnahmekosten, Erwerbsausfall, Untersuchungskosten
 Erweist sich eine Kontaktperson oder eine auf Kontakt oder Ausscheidung
 verdächtige Person im Nachhinein als nicht ansteckend, so leistet der Kanton
 einen Beitrag an die Massnahmekosten.
@@ -593,21 +612,13 @@ Erleiden dieselben Personen durch Arbeitsunterbruch infolge angeordneter
 Massnahmen einen Erwerbsausfall, so kann ihnen der Kanton eine Entschädigung ausrichten.
 3
 Angeordnete mikrobiologische und serologische Untersuchungen gehen zulasten des Kantons, sofern es sich nicht um Pflichtleistungen der Krankenversicherung handelt.
-§ 47b2
-Impfungen
-1
-Der Regierungsrat kann freiwillige, der Landrat kann obligatorische Impfungen
-für die Bevölkerung anordnen. Vorbehalten bleiben die Bestimmungen des
-Epidemiengesetzes.
-2
-Die Kosten der angeordneten Impfungen werden vom Kanton übernommen.
-§ 47c 3
-Hygiene in den öffentlichen Schwimmbädern
-Der Kanton kontrolliert das Wasser der öffentlichen Schwimmbäder. Die Kosten
-der Kontrollen werden dem Eigentümer belastet.
-§ 47d4
+
+901
+
+12
+
+§ 47d 1
 Aufgaben der Gemeinden
-1
 Die Gemeinden unterstützen die Behörden und private gemeinnützige Organisationen bei der Durchführung der zur Bekämpfung der Epidemien angeordneten
 Massnahmen2
 Die Gemeinden beteiligen sich an den Kosten für die freiwilligen Schirmbildaufnahmen ihrer Einwohner.
@@ -615,23 +626,30 @@ Die Gemeinden beteiligen sich an den Kosten für die freiwilligen Schirmbildaufn
 Die Gemeinden sorgen dafür, dass zu ihren Lasten ausgebildete Desinfektoren
 zur Verfügung stehen. Mehrere Gemeinden können den gleichen Desinfektor
 ernennen. Sie haben ein Rückgriffsrecht auf die Verursacher oder deren Angehörige, Härtefälle ausgenommen.
-§ 47e 5
+1
+
+§ 47e 2
 Vollzug öffentlicher Aufgaben durch Private
-Die mit öffentlichen Aufgaben betrauten Privaten stehen unter staatlicher Auf-
-
-901
-
-12
-
-sicht. Für sie gelten hinsichtlich Amtsgeheimnis und Haftung die gleichen Bestimmungen wie für Beamte. Der Staat hat ihnen gegenüber ein Rückgriffsrecht.
+Die mit öffentlichen Aufgaben betrauten Privaten stehen unter staatlicher Aufsicht. Für sie gelten hinsichtlich Amtsgeheimnis und Haftung die gleichen Bestimmungen wie für Beamte. Der Staat hat ihnen gegenüber ein Rückgriffsrecht.
 Zur Deckung ihrer Haftung haben die Privaten eine Haftpflichtversicherung
 abzuschliessen.
 
-VIII. bis 1
+1
+
+§ 47b5
+Impfungen
+1
+Der Regierungsrat kann freiwillige, der Landrat kann obligatorische Impfungen
+für die Bevölkerung anordnen. Vorbehalten bleiben die Bestimmungen des
+Epidemiengesetzes.
+2
+Die Kosten der angeordneten Impfungen werden vom Kanton übernommen.
+
+VIII. bis 3
 
 Bekämpfung der Alkohol- und der Drogensucht
 
-§ 47f2
+§ 47f4
 Alkoholtherapien
 Der Kanton bietet ambulante Therapien für alkoholkranke Personen an. Dies
 umfasst Frühkontakte zu alkoholkranken oder -gefährdeten Personen sowie
@@ -643,7 +661,7 @@ Der Kanton kann diese Aufgaben aussenstehenden Fachstellen übertragen. Die
 Personen dieser Fachstellen unterstehen der Schweigepflicht gemäss § 16.
 1
 
-§ 47g3
+§ 47g5
 Drogentherapien
 Der Kanton bietet ambulante Therapien für drogenkranke Personen an.
 2
@@ -652,22 +670,25 @@ drogenkranker Personen aus. Die Einzelheiten richten sich nach der Sozialhilfege
 
 1
 
-IX.
-
-Heilmittel
-
-§ 48
-Umschreibung, Pharmakopöe
+§ 47c 6
+Hygiene in den öffentlichen Schwimmbädern
+Der Kanton kontrolliert das Wasser der öffentlichen Schwimmbäder. Die Kosten
+der Kontrollen werden dem Eigentümer belastet.
 1
-Heilmittel im Sinne dieses Gesetzes sind Arzneimittel, für den Publikumsgebrauch bestimmte Heilvorrichtungen sowie die von der Interkantonalen Kontrollstelle für Heilmittel (IKS) bezeichneten, für die Verabreichung eines Arzneimittels gebrauchten Hilfsmittel.
 2
-Die Bestimmungen der Schweizerischen Pharmakopöe sind für den gesamten
-Verkehr mit Arzneimitteln verbindlich.
-§ 49
-Bewilligung
-Wer gegen Entgelt serienmässig Arzneimittel herstellt oder im Grosshandel
+3
+4
+5
+6
 
-1
+Fassung vom 23. Juni 1983 (GS 28.496), in Kraft seit 1. März 1984.
+Fassung vom 7. Dezember 1981 (GS 28.1 00), in Kraft seit 1. Oktober 1982.
+Fassung vom 7. Februar 2002 (GS 34.512), in Kraft seit 1. Januar 2003.
+Ergänzung vom 23. Juni 1983 (GS 28.497), in Kraft seit 1. März 1984.
+Ergänzung vom 23. Juni 1983 (GS 28.497), in Kraft seit 1. März 1984.
+Ergänzung vom 23. Juni 1983 (GS 28.497), in Kraft seit 1. März 1984.
+
+80 - 1.1.2008
 
 1
 2
@@ -677,26 +698,43 @@ Wer gegen Entgelt serienmässig Arzneimittel herstellt oder im Grosshandel
 
 Ergänzung vom 23. Juni 1983 (GS 28.497), in Kraft seit 1. März 1984.
 Ergänzung vom 23. Juni 1983 (GS 28.497), in Kraft seit 1. März 1984.
-Ergänzung vom 23. Juni 1983 (GS 28.497), in Kraft seit 1. März 1984.
-Ergänzung vom 23. Juni 1983 (GS 28.497), in Kraft seit 1. März 1984.
-Ergänzung vom 23. Juni 1983 (GS 28.497), in Kraft seit 1. März 1984.
-
-78 - 1.1.2007
-
-1
-2
-3
-
 Fassung vom 21. Juni 2001 (GS 34.143), in Kraft seit 1. Januar 2002.
 Fassung vom 21. Juni 2001 (GS 34.143), in Kraft seit 1. Januar 2002.
 Fassung vom 21. Juni 2001 (GS 34.143), in Kraft seit 1. Januar 2002.
+
+901
+
+13
+IX.
+
+Heilmittel
 
 901
 
 14
 
-901
+§ 52
+Abgabe von Heilmitteln und Medizinalfutter
+Für Anpreisung und Abgabe von Heilmitteln sind die Listen und Gutachten der
+IKS massgebend. Die Direktion 1 kann in Ausnahmefällen Abweichungen verfügen.
+2
+Die Direktion2 kann über die Abgabe von Medizinalfutter besondere Vorschriften
+erlassen.
 
+1
+
+§ 48
+Umschreibung, Pharmakopöe
+Heilmittel im Sinne dieses Gesetzes sind Arzneimittel, für den Publikumsgebrauch bestimmte Heilvorrichtungen sowie die von der Interkantonalen Kontrollstelle für Heilmittel (IKS) bezeichneten, für die Verabreichung eines Arzneimittels gebrauchten Hilfsmittel.
+2
+Die Bestimmungen der Schweizerischen Pharmakopöe sind für den gesamten
+Verkehr mit Arzneimitteln verbindlich.
+
+1
+
+§ 49
+Bewilligung
+Wer gegen Entgelt serienmässig Arzneimittel herstellt oder im Grosshandel
 abgibt, bedarf einer Bewilligung der Direktion 1 .
 2
 Bei freiverkäuflichen Arzneimitteln ist eine Bewilligung nur zur Herstellung
@@ -708,27 +746,6 @@ beizuziehen.
 4
 Der Kanton kann mit der IKS und anderen Kantonen zusammen die Kontrolle
 gemeinsam organisieren und ausüben.
-
-a.
-
-Arzneimittelanpreisungen, die irreführend oder anstössig sind oder zu zweckwidrigem Gebrauch anregen
-an die Verbraucher gerichtete Anpreisungen für rezeptpflichtige Arzneimittel,
-die nur in Apotheken abgegeben werden dürfen, und für Mittel, die zur Abhängigkeit führen.
-
-13
-
-b.
-
-2
-
-Mündliche Anpreisungen von Heilmitteln sind ausserhalb der ständigen Geschäftsräume nur mit Bewilligung der Direktion1 zulässig.
-§ 54
-Einziehung
-Von der Direktion2 können eingezogen werden:
-a. vorschriftswidrige, fehlerhaft hergestellte, verdorbene, unrechtmässig angepriesene oder zur unrechtmässigen Abgabe bestimmte Arzneimittel sowie
-die dazugehörenden Packungen und Behälter
-b. die zur Herstellung solcher Arzneimittel dienenden Ausgangsstoffe und
-Einrichtungen.
 
 1
 
@@ -751,17 +768,36 @@ sofern diese keine stark wirkenden Stoffe enthalten.
 Gutachten der IKS
 Die von der IKS zu prüfenden Heilmittel dürfen erst in den Verkehr gebracht
 werden, nachdem sie von ihr als zulässig befunden und registriert worden sind.
-§ 52
-Abgabe von Heilmitteln und Medizinalfutter
+
 1
-Für Anpreisung und Abgabe von Heilmitteln sind die Listen und Gutachten der
-IKS massgebend. Die Direktion 3 kann in Ausnahmefällen Abweichungen verfügen.
 2
-Die Direktion4 kann über die Abgabe von Medizinalfutter besondere Vorschriften
-erlassen.
+
+Fassung vom 22. November 2001 (GS 34.447), in Kraft seit 1. April 2002.
+Fassung vom 22. November 2001 (GS 34.447), in Kraft seit 1. April 2002.
+
+80 - 1.1.2008
+
 § 53
 Anpreisung
 Verboten sind:
+a. Arzneimittelanpreisungen, die irreführend oder anstössig sind oder zu zweckwidrigem Gebrauch anregen
+b. an die Verbraucher gerichtete Anpreisungen für rezeptpflichtige Arzneimittel,
+die nur in Apotheken abgegeben werden dürfen, und für Mittel, die zur Abhängigkeit führen.
+
+1
+
+2
+
+Mündliche Anpreisungen von Heilmitteln sind ausserhalb der ständigen Geschäftsräume nur mit Bewilligung der Direktion3 zulässig.
+§ 54
+Einziehung
+Von der Direktion4 können eingezogen werden:
+a. vorschriftswidrige, fehlerhaft hergestellte, verdorbene, unrechtmässig angepriesene oder zur unrechtmässigen Abgabe bestimmte Arzneimittel sowie
+die dazugehörenden Packungen und Behälter
+b. die zur Herstellung solcher Arzneimittel dienenden Ausgangsstoffe und
+Einrichtungen.
+
+1
 
 2
 
@@ -771,38 +807,15 @@ X.
 
 Straf-, Beschwerde- und Schlussbestimmungen
 
-§ 553
+§ 555
 Strafen
 Wer diesem Gesetz oder den auf ihm beruhenden Erlassen zuwiderhandelt, wird
 mit Busse bestraft.
 § 56
 Beschwerde
-1
-Gegen Verfügungen der Direktion 4 kann innert 10 Tagen beim Regierungsrat
-Beschwerde erhoben werden 5
-2
-Gegen Verfügungen des Kantonsarztes, welche die Bekämpfung übertragbarer
-Krankheiten des Menschen betreffen, kann innert 10 Tagen beim Regierungsrat
-Beschwerde erhoben werden. Vorbehalten bleibt § 47 Absatz 2.6
-3
-Verfügungen und Entscheide, welche die Bekämpfung übertragbarer Krankheiten des Menschen betreffen, sind sofort vollstreckbar. Der Beschwerde gegen
-solche Verfügungen kommt keine aufschiebende Wirkung zu. Auf Gesuch hin
-kann die Beschwerdeinstanz bei Vorliegen besonderer Umstände den Vollzug
-der angefochtenen Verfügung aufschieben, wenn das Interesse der Seuchenbe-
+Gegen Verfügungen der Direktion6 kann innert 10 Tagen beim Regierungsrat
 
 1
-
-1
-2
-3
-4
-
-Fassung vom 22. November 2001 (GS 34.447), in Kraft seit 1. April 2002.
-Fassung vom 22. November 2001 (GS 34.447), in Kraft seit 1. April 2002.
-Fassung vom 22. November 2001 (GS 34.447), in Kraft seit 1. April 2002.
-Fassung vom 22. November 2001 (GS 34.447), in Kraft seit 1. April 2002.
-
-78 - 1.1.2007
 
 1
 2
@@ -813,36 +826,63 @@ Fassung vom 22. November 2001 (GS 34.447), in Kraft seit 1. April 2002.
 
 Fassung vom 22. November 2001 (GS 34.447), in Kraft seit 1. April 2002.
 Fassung vom 22. November 2001 (GS 34.447), in Kraft seit 1. April 2002.
+Fassung vom 22. November 2001 (GS 34.447), in Kraft seit 1. April 2002.
+Fassung vom 22. November 2001 (GS 34.447), in Kraft seit 1. April 2002.
 Fassung vom 21. April 2005 (GS 35.1090), in Kraft seit 1. Januar 2007.
 Fassung vom 22. November 2001 (GS 34.447), in Kraft seit 1. April 2002.
-Fassung vom 13. Juni 1989 (GS 29.697), in Kraft seit 1. Januar 1989.
-Fassung vom 7. Februar 2002 (GS 34.512), in Kraft seit 1. Januar 2003.
-
-15
 
 901
 
 16
 
-kämpfung nicht entgegensteht.1
+901
 
-Schulen wird wie folgt geändert: ...1
+Beschwerde erhoben werden 1
+2
+Gegen Verfügungen des Kantonsarztes, welche die Bekämpfung übertragbarer
+Krankheiten des Menschen betreffen, kann innert 10 Tagen beim Regierungsrat
+Beschwerde erhoben werden. Vorbehalten bleibt § 47 Absatz 2.2
+3
+Verfügungen und Entscheide, welche die Bekämpfung übertragbarer Krankheiten des Menschen betreffen, sind sofort vollstreckbar. Der Beschwerde gegen
+solche Verfügungen kommt keine aufschiebende Wirkung zu. Auf Gesuch hin
+kann die Beschwerdeinstanz bei Vorliegen besonderer Umstände den Vollzug
+der angefochtenen Verfügung aufschieben, wenn das Interesse der Seuchenbekämpfung nicht entgegensteht.3
 
-§ 572
+d.
 
-§ 62
-Inkrafttreten
-Der Landrat beschliesst das Inkrafttreten dieses Gesetzes.2
+das Gesetz vom 28. September 1908 10 betreffend das Hebammenwesen
+(vorbehältlich der Ansprüche auf ein Ruhegehalt für Hebammen, die am 1.
+Juli 1974 bereits im Ruhestand waren) 2
+alle Erlasse, die sich auf die in den Buchstaben a–d angeführten Gesetze
+stützen.
 
+15
+
+§ 574
 § 58
 Früher erteilte Bewilligung
 Personen, denen vor Inkrafttreten dieses Gesetzes die Bewilligung zur Ausübung
 ihres Berufes oder einer nunmehr gesetzlich geregelten Tätigkeit erteilt worden
 ist, bleiben im Genusse dieser Bewilligung.
-§ 593
+
+e.
+
+§ 61
+Ergänzung bisherigen Rechts
+1
+Das Gesetz vom 19. Oktober 1931 über das Begräbniswesen wird wie folgt
+ergänzt: ...3
+2
+Das Gesetz vom 12. Dezember 1955 über den gesundheitlichen Dienst in den
+Schulen wird wie folgt geändert: ...4
+§ 62
+Inkrafttreten
+Der Landrat beschliesst das Inkrafttreten dieses Gesetzes.5
+
+§ 595
 Gebühren
 1
-Für sämtliche Bewilligungen der Direktion 4 werden Gebühren bis 1000 Fr.
+Für sämtliche Bewilligungen der Direktion 6 werden Gebühren bis 1000 Fr.
 erhoben.
 2
 Für die Durchführung von Prüfungen werden Gebühren bis 2000 Fr. erhoben.
@@ -852,39 +892,41 @@ Der Regierungsrat erlässt einen Gebührentarif.
 Aufhebung bisherigen Rechts
 Durch dieses Gesetz werden sämtliche Bestimmungen früherer Erlasse, die zu
 ihm in Widerspruch stehen, aufgehoben, insbesondere:
-a. das Gesetz vom 20. Februar 1865 5 über das Sanitätswesen
-b. das Gesetz vom 11. September 1947 6 über die Abänderung des Sanitätsgesetzes vom 20. Februar 1865 in bezug auf die Ausübung der Heilkunde
-c. das Gesetz vom 16. Mai 19387 betreffend die Ausübung der Zahnheilkunde
-d. das Gesetz vom 28. September 1908 8 betreffend das Hebammenwesen
-(vorbehältlich der Ansprüche auf ein Ruhegehalt für Hebammen, die am 1.
-Juli 1974 bereits im Ruhestand waren) 9
-e. alle Erlasse, die sich auf die in den Buchstaben a–d angeführten Gesetze
-stützen.
-§ 61
-Ergänzung bisherigen Rechts
-1
-Das Gesetz vom 19. Oktober 1931 über das Begräbniswesen wird wie folgt
-ergänzt: ...10
-2
-Das Gesetz vom 12. Dezember 1955 über den gesundheitlichen Dienst in den
-1 Ergänzung vom 23. Juni 1983 (GS 28.497), in Kraft seit 1. März 1984.
-2 Aufgehoben am 13. Juni 1988 (GS 29.697), in Kraft seit 1. Januar 1989.
-3 Fassung vom 13. Juni 1988 (GS 29.697), in Kraft seit 1. Januar 1989.
-4 Fassung vom 22. November 2001 (GS 34.447), in Kraft seit 1. April 2002.
-5 GS 7.543
-6 GS 19.582
-7 GS 18.260
-8 GS 16.7
-9 Fassung vom 23. Juni 1982 (GS 28.159), in Kraft seit 1. Januar 1983.
-10 SGS 903: § 14bis
-
-78 - 1.1.2007
+a. das Gesetz vom 20. Februar 1865 7 über das Sanitätswesen
+b. das Gesetz vom 11. September 1947 8 über die Abänderung des Sanitätsgesetzes vom 20. Februar 1865 in bezug auf die Ausübung der Heilkunde
+c. das Gesetz vom 16. Mai 19389 betreffend die Ausübung der Zahnheilkunde
 
 1
 2
+3
+4
+5
+6
+7
+8
+9
 
+Fassung vom 13. Juni 1989 (GS 29.697), in Kraft seit 1. Januar 1989.
+Fassung vom 7. Februar 2002 (GS 34.512), in Kraft seit 1. Januar 2003.
+Ergänzung vom 23. Juni 1983 (GS 28.497), in Kraft seit 1. März 1984.
+Aufgehoben am 13. Juni 1988 (GS 29.697), in Kraft seit 1. Januar 1989.
+Fassung vom 13. Juni 1988 (GS 29.697), in Kraft seit 1. Januar 1989.
+Fassung vom 22. November 2001 (GS 34.447), in Kraft seit 1. April 2002.
+GS 7.543
+GS 19.582
+GS 18.260
+
+80 - 1.1.2008
+
+1
+2
+3
+4
+5
+
+GS 16.7
+Fassung vom 23. Juni 1982 (GS 28.159), in Kraft seit 1. Januar 1983.
+SGS 903: § 14bis
 6)
 SGS 902: §§ 1, 4,13,14 und 16
 Durch LRB vom 25. April 1974 auf den 1. Juli 1974 in Kraft gesetzt.
-
-901
