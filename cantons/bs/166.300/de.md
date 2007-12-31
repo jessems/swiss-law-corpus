@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "166.300"
 title: "Verordnung über die Wahl des ersten Verwaltungsrates der Pensionskasse Basel-Stadt"
 lang: "de"
-version: "2005-03-01"
-source: "https://www.lexfind.ch/tolv/14234/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/14235/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3425"
 format: "pdf"
 ---
@@ -49,15 +49,14 @@ Mit Wirksamkeit der vom Grossen Rat am 10. November 2004 beschlossenen Änderung
 Organisation der Wahlen
 § 3. Für die Organisation der Wahlen ist die Kassenverwaltung (Direktion) der PKBS zuständig. Diese kann für die Durchführung der
 Wahlen und Auszählung der Stimmen mit anderen Stellen zusammenarbeiten.
-
 1)
 
-SG 166.100.
+Dieses Gesetz ist aufgehoben. Massgebend ist jetzt das Gesetz betreffend die
+Pensionskasse Basel-Stadt (Pensionskassengesetz) vom 28. 6. 2007 (wirksam
+seit 1. 1. 2008, SG 166.100).
 
 1
-1. 5. 2005
-
-70
+1. 1. 2008 78
 
 166.300
 
@@ -148,9 +147,7 @@ Frist von drei Wochen seit der Zustellung an die auf dem Wahlcouvert
 bezeichnete Stelle ein.
 
 3
-1. 5. 2005
-
-70
+1. 1. 2008 78
 
 166.300
 
@@ -208,6 +205,4 @@ Wirksamkeit
 wirksam.
 
 5
-1. 5. 2005
-
-70
+1. 1. 2008 78
