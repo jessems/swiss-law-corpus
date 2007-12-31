@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "943.521"
 title: "Verordnung zum Bundesgesetz über explosionsgefährliche Stoffe"
 lang: "fr"
-version: "2005-03-01"
-source: "https://www.lexfind.ch/tolv/99395/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/99400/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19448"
 format: "pdf"
 ---
@@ -37,12 +37,12 @@ Demande
 1 Les demandes d’autorisation de vente (art. 35 ss OExpl [RS 941.411]), de permis d’acquisition pour
 
 matières explosives et de permis d’acquisition pour engins pyrotechniques (art. 12 LExpl [RS 941.41], art.
-45 et 47 OExpl) ou d’autorisation exceptionnelle (art. 15, al. 5 LExpl) sont adressées à l’autorité de police
-communale du lieu du siège commercial pour les personnes morales ou du domicile pour les personnes
-physiques, au moyen du formulaire prévu à cet effet.
-2 L’autorité de police communale procède à un premier examen des demandes et les transmet à la Police
+45 et 47 OExpl) ou d’autorisation exceptionnelle (art. 15, al. 5 LExpl) sont adressées à l’autorité
+communale compétente [Teneur du 17. 10. 2007] du lieu du siège commercial pour les personnes morales
+ou du domicile pour les personnes physiques, au moyen du formulaire prévu à cet effet.
+2 L’autorité communale compétente [Teneur du 17. 10. 2007] procède à un premier examen des demandes
 
-cantonale pour décision.
+et les transmet à la Police cantonale pour décision.
 3 Les demandes de permis d'acquisition pour matières explosives peuvent également être adressées
 
 directement à la Police cantonale.
@@ -54,8 +54,8 @@ pièces d’artifice déterminées.
 3. Permis de minage
 Art. 5
 L’attestation de police requise aux termes de l’article 55 OExpl [RS 941.411] pour les candidats à
-l’obtention d’un permis de minage est établie par l’autorité de police communale du domicile, qui la
-transmet à la Police cantonale pour la suite de la procédure.
+l’obtention d’un permis de minage est établie par l’autorité communale compétente [Teneur du 17. 10. 2007]
+du domicile, qui la transmet à la Police cantonale pour la suite de la procédure.
 4. Procédure
 
 Art. 6
@@ -70,6 +70,7 @@ Art. 7
 Emoluments
 Les émoluments d’autorisation et de contrôle sont fixés en application des articles 113 et suivants OExpl
 [RS 941.411].
+
 Art. 8
 Notification des jugements pénaux
 Les jugements pénaux rendus en application de la loi fédérale sur les explosifs seront communiqués sans
@@ -98,3 +99,6 @@ le chancelier: Nuspliger
 Appendice
 15.12.2004 O
 ROB 05–8; en vigueur dès le 1. 3. 2005
+Modification
+17.10.2007 O
+ROB 07–107 (art. 17); O sur la police (OPol); en vigueur dès le 1. 1. 2008
