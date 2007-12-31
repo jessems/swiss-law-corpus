@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "413.03"
 title: "LOI sur la Fondation pour la formation et le perfectionnement professionnels des métiers machines, électrotechnique et métallurgie"
 lang: "fr"
-version: "2004-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/97e755df-3728-4233-9e39-07affa6ec65f/html"
+version: "2008-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/2cc00138-ad9c-43b7-b71f-444a72f5ac28/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21273"
 format: "portal-html"
 ---
@@ -163,7 +163,7 @@ décrète
 
 <sup>3</sup> Les décisions du Conseil de fondation sont assimilées à un jugement exécutoire au sens de l'article 80, alinéa 2 de la loi fédérale sur la poursuite pour dettes et faillite.
 
-<sup>4</sup> Les décisions rendues en première instance par le Chef du département peuvent faire l'objet d'un recours auprès du Tribunal administratif, conformément aux dispositions de la loi sur la juridiction et la procédure administrative (LJPA).
+<sup>4</sup> Les décisions rendues en première instance par le Chef du département peuvent faire l'objet d'un recours auprès de la Cour de droit administratif et public, conformément aux dispositions de la loi sur la juridiction et la procédure administrative (LJPA).
 
 # Chapitre IV Soutien financier
 
