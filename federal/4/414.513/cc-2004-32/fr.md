@@ -4,8 +4,8 @@ sr: "414.513"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/32"
 title: "Ordonnance du 5 décembre 2003 relative aux subsides pour les participations suisses aux programmes d'éducation, de formation professionnelle et de jeunesse de l'UE et pour la Maison suisse à Paris"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/32/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-32-20040101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/32/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-32-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,15 +13,15 @@ Ordonnance
 
 414.513
 
-relative à l’octroi de subsides fédéraux pour les participations suisses
-aux programmes d’éducation, de formation professionnelle
-et de jeunesse de l’Union européenne
-du 5 décembre 2003 (Etat le 27 janvier 2004)
+relative aux subsides pour les participations suisses aux programmes
+d’éducation, de formation professionnelle et de jeunesse de l’UE et
+pour la Maison suisse à Paris1
+du 5 décembre 2003 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 3, al. 2, de la loi fédérale du 8 octobre 1999 relative à la coopération
 internationale en matière d’éducation, de formation professionnelle, de jeunesse
-et de mobilité1,
+et de mobilité2,
 arrête:
 
 Section 1
@@ -37,11 +37,13 @@ l’Union européenne (programmes).
 
 particuliers de participer aux programmes durant la phase de transition jusqu’à la
 participation intégrale de la Suisse.
+3 La présente ordonnance règle par ailleurs les subsides en faveur de la Maison
+suisse à la Cité internationale universitaire de Paris (CIUP) et les modalités de
+sélection des étudiants et des autres résidants de la Maison suisse.3
 
 Section 2
-
-Participations soutenues et conditions régissant le soutien
-
+Programmes: participations soutenues et conditions régissant le
+soutien4
 Art. 2
 
 Projets multilatéraux
@@ -52,22 +54,26 @@ a.
 
 si un contrat légal existe entre la Commission européenne ou l’agence nationale et le coordinateur du projet; et
 
-b.
-
-si le coordinateur du projet a approuvé par écrit la participation.
-
 RO 2004 447
+Nouvelle teneur selon le ch. I de l'O du 7 déc. 2007 (RO 2008 311).
 RS 414.51
+Introduit par le ch. I de l'O du 7 déc. 2007 (RO 2008 311).
+Nouvelle teneur selon le ch. I de l'O du 7 déc. 2007 (RO 2008 311).
 
 1
+2
+3
+4
 
 1
 
 414.513
+b.
 Art. 3
 
 Haute école
 
+si le coordinateur du projet a approuvé par écrit la participation.
 Projets et programmes d’échanges
 
 1 Les participations d’écoles suisses à des projets d’échange de classes du pro-
@@ -124,11 +130,11 @@ charge d’enseignement dans une institution d’éducation, de formation profes
 2
 
 Participations suisses aux programmes d’éducation, de formation professionnelle
-et de jeunesse de l'UE. Subsides fédéraux
+et de jeunesse de l'UE et Maison suisse à Paris. Subsides fédéraux
 
 Section 3
 
-Subsides
+Programmes: subsides5
 
 Art. 6
 
@@ -186,40 +192,46 @@ limite aux frais de voyage et de séjour.
 gramme SOCRATES/COMENIUS est de 2300 francs; le subside se limite aux frais
 de voyage et de séjour ainsi qu’aux taxes de cours et frais de matériel.
 3 Le subside maximal pour la participation à un cours de formation continue du programme JEUNESSE est de 75 francs par journée de cours pour les frais de séjour.
-Les frais de voyage sont remboursés séparément; le remboursement s’effectue sur la
-base des tarifs les plus avantageux des moyens de transport publics.
+
+5
+
+Nouvelle teneur selon le ch. I de l'O du 7 déc. 2007 (RO 2008 311).
 
 3
 
 414.513
-Art. 9
 
 Haute école
 
+Les frais de voyage sont remboursés séparément; le remboursement s’effectue sur la
+base des tarifs les plus avantageux des moyens de transport publics.
+Art. 9
+
 Charges d’enseignement
 
-Le subside pour charge d’enseignement dans une institution d’éducation, de formation professionnelle ou de jeunesse de l’Union européenne ne peut dépasser les barèmes de salaire habituels dans l’institution concernée.
+Le subside pour charge d’enseignement dans une institution d’éducation, de formation professionnelle ou de jeunesse de l’Union européenne ne peut dépasser les
+barèmes de salaire habituels dans l’institution concernée.
 
 Section 4
 
-Allocation des subsides et contrôle
+Programmes: allocation des subsides et contrôle6
 
 Art. 10
 
 Demande de subside et décision
 
-1 La demande de subside doit être présentée au moyen du formulaire prévu à cet ef-
+1 La demande de subside doit être présentée au moyen du formulaire prévu à cet
 
-fet à l’Office fédéral de l’éducation et de la science (office).
-2 Les subsides sont alloués par l’office.
+effet au Secrétariat d’Etat à l’éducation et à la recherche (Secrétariat d’Etat)7.
+2 Les subsides sont alloués par le Secrétariat d’Etat.
 
 Art. 11
 
 Allocation
 
-1 L’office alloue les subsides par contrat; les subsides pour les participations visées
+1 Le Secrétariat d’Etat alloue les subsides par contrat; les subsides pour les participa-
 
-aux art. 3, al. 1, et 4 sont alloués par voie de décision.
+tions visées aux art. 3, al. 1, et 4 sont alloués par voie de décision.
 2 Le contrat ou la décision fixe:
 
 a.
@@ -251,14 +263,129 @@ Art. 13
 
 Contrôle
 
-L’office contrôle l’utilisation des subsides.
+Le Secrétariat d’Etat contrôle l’utilisation des subsides.
 
-Section 5
-
-Entrée en vigueur et durée de validité
-
-Art. 14
-La présente ordonnance entre en vigueur le 1er janvier 2004 et a effet jusqu’au
-31 décembre 2007.
+6
+7
 
 4
+
+Nouvelle teneur selon le ch. I de l'O du 7 déc. 2007 (RO 2008 311).
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du
+17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette
+modification dans tout le présent texte.
+
+Participations suisses aux programmes d’éducation, de formation professionnelle
+et de jeunesse de l'UE et Maison suisse à Paris. Subsides fédéraux
+
+Section 58
+
+Maison suisse à la CIUP
+
+Art. 13a
+
+Principe
+
+414.513
+
+1 Dans la limite des crédits qui lui sont alloués, la Confédération octroie des aides
+
+financières à la Maison suisse à la CIUP.
+2 La Maison suisse accueille des étudiants avancés, des professeurs, des médecins,
+
+des savants et des artistes poursuivant des études ou des recherches dans une
+université, une école des beaux-arts ou une autre haute école en France.
+Art. 13b
+
+Contribution
+
+1 La
+
+contribution est utilisée pour l’entretien du bâtiment et les mesures de
+construction, l’administration de la Maison suisse y compris la rémunération du
+directeur, les relations publiques et les dépenses de la commission de sélection
+(art. 13c).
+
+2 Seules les mesures de construction fondées sur les recommandations de l’Office
+
+fédéral des constructions et de la logistique (OFCL) sont soutenues.
+Art. 13c
+
+Commission de sélection
+
+1 La commission de sélection évalue les demandes d’admission à la Maison suisse et
+
+émet des propositions à l’intention du Secrétariat d’Etat.
+2 Elle est composée des six membres suivants:
+
+a.
+
+deux représentants désignés par la Conférence des recteurs des universités
+suisses (CRUS);
+
+b.
+
+un représentant désigné par la Conférence des recteurs des hautes écoles
+spécialisées (KFH);
+
+c.
+
+un représentant désigné par la Conférence des recteurs des hautes écoles
+pédagogiques (COHEP);
+
+d.
+
+le directeur de la Maison suisse;
+
+e.
+
+un représentant des organisations d’étudiants.
+
+3 Un représentant de la CRUS préside la commission.
+4
+
+Le secrétariat général de la CRUS assure le secrétariat de la commission.
+
+Art. 13d
+
+Procédure d’admission
+
+1 Les personnes qui souhaitent séjourner à la Maison suisse adressent une requête au
+
+secrétariat de la commission de sélection auprès de la CRUS.
+2 Le Secrétariat d’Etat décide de l’admission sur proposition de la commission de
+
+sélection.
+8
+
+Introduite par le ch. I de l'O du 7 déc. 2007 (RO 2008 311).
+
+5
+
+414.513
+
+Haute école
+
+3 L’admission est limitée à une année.
+4 Le Secrétariat d’Etat peut prolonger l’admission d’un an sur proposition de la
+
+commission de sélection. A titre exceptionnel, il peut prolonger l’admission pour
+une deuxième fois un an au plus.
+
+Section 6
+
+Dispositions finales9
+
+Art. 14
+1 La présente ordonnance entre en vigueur le 1er janvier 2004 et a effet jusqu’au
+31 décembre 2007.
+2 Elle est prorogée pour une durée illimitée à partir du 1er janvier 2008.10
+
+9
+10
+
+6
+
+Nouvelle teneur selon le ch. I de l'O du 7 déc. 2007 (RO 2008 311).
+Introduit par le ch. I de l'O du 7 déc. 2007 (RO 2008 311).

@@ -4,23 +4,21 @@ sr: "414.513"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/32"
 title: "Verordnung vom 5. Dezember 2003 über die Beiträge für Schweizer Teilnahmen an den Bildungs-, Berufsbildungs- und Jugendprogrammen der EU sowie für das Schweizer Haus in Paris"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/32/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-32-20040101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/32/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-32-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Verordnung
-
 414.513
-
-über die Gewährung von Bundesbeiträgen für Schweizer Teilnahmen
-an den Bildungs-, Berufsbildungs- und Jugendprogrammen
-der Europäischen Union
-vom 5. Dezember 2003 (Stand am 27. Januar 2004)
+Verordnung
+über die Beiträge für Schweizer Teilnahmen an den
+Bildungs-, Berufsbildungs- und Jugendprogrammen
+der EU sowie für das Schweizer Haus in Paris1
+vom 5. Dezember 2003 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 3 Absatz 2 des Bundesgesetzes vom 8. Oktober 19991 über
-die internationale Zusammenarbeit im Bereich der Bildung, der Berufsbildung,
+gestützt auf Artikel 3 Absatz 2 des Bundesgesetzes vom 8. Oktober 19992
+über die internationale Zusammenarbeit im Bereich der Bildung, der Berufsbildung,
 der Jugend und der Mobilitätsförderung,
 verordnet:
 
@@ -32,13 +30,36 @@ nahmen an den Bildungs-, Berufsbildungs- und Jugendprogrammen der Europäischen 
 2 Die Beiträge ermöglichen Institutionen, Organisationen, Unternehmen und Einzel-
 
 personen die Teilnahme an den Programmen in der Übergangsphase bis zur Vollbeteiligung der Schweiz.
+3 Diese Verordnung regelt überdies die Beiträge zugunsten des Schweizer Hauses in
 
-2. Abschnitt: Unterstützte Teilnahmen und ihre Voraussetzungen
+der Cité internationale universitaire de Paris (CIUP) sowie das Verfahren für die
+Auswahl der Studierenden und weiterer Mieterinnen und Mieter des Schweizer
+Hauses.3
+
+2. Abschnitt:
+Unterstützte Programmteilnahmen und ihre Voraussetzungen4
 Art. 2
 
 Multilaterale Projekte
 
 Es können Teilnahmen von Schweizer Institutionen, Organisationen und Unternehmen an multilateralen Projekten unterstützt werden, sofern:
+
+AS 2004 447
+1
+Fassung gemäss Ziff. I der V vom 7. Dez. 2007 (AS 2008 311).
+2
+SR 414.51
+3
+Eingefügt durch Ziff. I der V vom 7. Dez. 2007 (AS 2008 311).
+4
+Fassung gemäss Ziff. I der V vom 7. Dez. 2007 (AS 2008 311).
+
+1
+
+414.513
+
+Hochschule
+
 a.
 
 ein rechtsgültiger Vertrag der Europäischen Kommission oder der nationalen
@@ -49,16 +70,7 @@ b.
 
 die Projektkoordinatorin oder der Projektkoordinator die Teilnahme schriftlich gutgeheissen hat.
 
-AS 2004 447
-1
-SR 414.51
-
-1
-
-414.513
 Art. 3
-
-Hochschule
 
 Austauschprogramme
 
@@ -118,17 +130,17 @@ Art. 5
 Lehraufträge
 
 Personen aus der Schweiz können für die Ausübung eines Lehrauftrages an einer
-Bildungs-, Berufsbildungs- oder Jugendinstitution der Europäischen Union unterstützt werden, sofern damit die europäische Kooperation und die Vernetzung der
-Schweiz in den Bereichen Bildung, Berufsbildung oder Jugend verstärkt wird.
-
-2
+Bildungs-, Berufsbildungs- oder Jugendinstitution der Europäischen Union unter2
 
 Gewährung von Bundesbeiträgen für Schweizer Teilnahmen an den Bildungs-,
 Berufsbildungs- und Jugendprogrammen der EU
 
 414.513
 
-3. Abschnitt: Beiträge
+stützt werden, sofern damit die europäische Kooperation und die Vernetzung der
+Schweiz in den Bereichen Bildung, Berufsbildung oder Jugend verstärkt wird.
+
+3. Abschnitt: Programmbeiträge5
 Art. 6
 
 Multilaterale Projekte
@@ -148,8 +160,7 @@ Austauschprojekte
 1 Für ein Klassenaustauschprojekt des Programms SOKRATES/COMENIUS beträgt
 
 der Beitrag für Projektaktivitäten vor Ort höchstens CHF 2300.–. Er beschränkt sich
-auf Reisekosten für Exkursionen der Schulklassen und Aufenthaltskosten der
-Begleitpersonen während des Besuchs sowie Kommunikations- und Materialkosten,
+auf Reisekosten für Exkursionen der Schulklassen und Aufenthaltskosten der Begleitpersonen während des Besuchs sowie Kommunikations- und Materialkosten,
 die sich unmittelbar und ausschliesslich aus der Projektteilnahme ergeben. Die
 Reisekosten für den gegenseitigen Besuch werden zusätzlich vergütet; massgebend
 sind die günstigsten Tarife der öffentlichen Verkehrsmittel.
@@ -178,11 +189,10 @@ Programmveranstaltungen
 1 Der Beitrag für einen vorbereitenden Besuch beträgt höchstens CHF 1500.–; er
 
 beschränkt sich auf Reise- und Aufenthaltskosten.
-2 Der
 
-Beitrag für die Teilnahme an einem Weiterbildungskurs des Programms
-SOKRATES/COMENIUS beträgt höchstens CHF 2300.–; er beschränkt sich auf
-Reise- und Aufenthaltskosten sowie Kursgebühren und -material.
+5
+
+Fassung gemäss Ziff. I der V vom 7. Dez. 2007 (AS 2008 311).
 
 3
 
@@ -190,11 +200,16 @@ Reise- und Aufenthaltskosten sowie Kursgebühren und -material.
 
 Hochschule
 
+2 Der
+
+Beitrag für die Teilnahme an einem Weiterbildungskurs des Programms
+SOKRATES/COMENIUS beträgt höchstens CHF 2300.–; er beschränkt sich auf
+Reise- und Aufenthaltskosten sowie Kursgebühren und -material.
+
 3 Der
 
 Beitrag für die Teilnahme an einem Weiterbildungskurs des Programms
-JUGEND beträgt höchstens CHF 75.– pro Kurstag für Aufenthaltskosten. Die
-Reisekosten werden zusätzlich vergütet; massgebend sind die günstigsten Tarife der
+JUGEND beträgt höchstens CHF 75.– pro Kurstag für Aufenthaltskosten. Die Reisekosten werden zusätzlich vergütet; massgebend sind die günstigsten Tarife der
 öffentlichen Verkehrsmittel.
 Art. 9
 
@@ -203,23 +218,23 @@ Lehraufträge
 Der Beitrag für die Ausübung eines Lehrauftrages an einer Bildungs-, Berufsbildungs- oder Jugendinstitution der Europäischen Union entspricht höchstens den in
 der betreffenden Institution üblichen Ansätzen.
 
-4. Abschnitt: Beitragszusprache und Überprüfung
+4. Abschnitt: Programmzusprachen und Überprüfung6
 Art. 10
 
 Beitragsgesuch und Entscheid
 
-1 Das Beitragsgesuch ist auf dem dafür bestimmten Formular beim Bundesamt für
+1 Das Beitragsgesuch ist auf dem dafür bestimmten Formular beim Staatssekretariat
 
-Bildung und Wissenschaft (Bundesamt) einzureichen.
-2 Das Bundesamt entscheidet über die Beiträge.
+für Bildung und Forschung (Staatssekretariat)7 einzureichen.
+2 Das Staatssekretariat entscheidet über die Beiträge.
 
 Art. 11
 
 Zusicherung
 
-1 Das Bundesamt sichert die Beiträge in einem Vertrag zu; für Teilnahmen nach den
+1 Das Staatssekretariat sichert die Beiträge in einem Vertrag zu; für Teilnahmen
 
-Artikeln 3 Absatz 1 und 4 sichert es sie mit Verfügungen zu.
+nach den Artikeln 3 Absatz 1 und 4 sichert es sie mit Verfügungen zu.
 2 In der Zusicherung wird festgehalten:
 
 a.
@@ -248,28 +263,125 @@ Beitragszahlung
 
 Die Beitragszahlung erfolgt auf Grund der effektiven Ausgaben; die Zahlung der
 Stipendien nach Artikel 7 Absätze 2 Buchstabe a und 3 erfolgt pauschal.
-Art. 13
 
-Überprüfung
-
-Das Bundesamt überprüft die Verwendung der Beiträge.
+6
+7
 
 4
+
+Fassung gemäss Ziff. I der V vom 7. Dez. 2007 (AS 2008 311).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
+wurde im ganzen Text vorgenommen.
 
 Gewährung von Bundesbeiträgen für Schweizer Teilnahmen an den Bildungs-,
 Berufsbildungs- und Jugendprogrammen der EU
 
+Art. 13
+
 414.513
 
-5. Abschnitt: Inkrafttreten und Geltungsdauer
-Art. 14
-Diese Verordnung tritt am 1. Januar 2004 in Kraft und gilt bis zum 31. Dezember
-2007.
+Überprüfung
+
+Das Staatssekretariat überprüft die Verwendung der Beiträge.
+
+5. Abschnitt:8 Schweizer Haus in der CIUP
+Art. 13a
+
+Grundsatz
+
+1 Die Eidgenossenschaft gewährt dem Schweizer Haus in der CIUP im Rahmen der
+
+bewilligten Kredite finanzielle Unterstützung.
+2 Das
+
+Schweizer Haus nimmt fortgeschrittene Studierende, Professorinnen und
+Professoren, Ärztinnen und Ärzte, Wissenschaftlerinnen und Wissenschaftler sowie
+Künstlerinnen und Künstler auf, die an einer Universität, einer Kunsthochschule
+oder einer anderen Hochschule in Frankreich Studien oder Forschungsarbeiten
+nachgehen.
+Art. 13b
+
+Beitrag
+
+1 Der Beitrag wird für den Unterhalt des Gebäudes und für bauliche Massnahmen
+
+daran, für die Administration des Schweizer Hauses inklusive den Lohn der Direktorin oder des Direktors, für die Öffentlichkeitsarbeit sowie für Aufwendungen der
+Auswahlkommission (Art. 13c) verwendet.
+2 Bauliche Massnahmen werden nur unterstützt, sofern sie sich auf die Empfehlun-
+
+gen des Bundesamts für Bauten und Logistik (BBL) stützen.
+Art. 13c
+
+Auswahlkommission
+
+1 Die Auswahlkommission begutachtet Gesuche um Aufnahme in das Schweizer
+
+Haus und stellt dem Staatssekretariat Antrag.
+2 Sie besteht aus folgenden sechs Mitgliedern:
+
+a.
+
+zwei Vertreterinnen oder Vertretern der Rektorenkonferenz der Schweizer
+Universitäten (CRUS);
+
+b.
+
+einer Vertreterin oder einem Vertreter der Rektorenkonferenz der Fachhochschulen der Schweiz (KFH);
+
+c.
+
+einer Vertreterin oder einem Vertreter der Schweizerischen Konferenz der
+Rektorinnen und Rektoren der Pädagogischen Hochschulen (COHEP);
+
+d.
+
+der Direktorin oder dem Direktor des Schweizer Hauses;
+
+e.
+
+einer Vertreterin oder einem Vertreter der schweizerischen Studierendenorganisationen.
+
+3 Eine Vertreterin oder ein Vertreter der CRUS präsidiert die Kommission.
+
+8
+
+Eingefügt durch Ziff. I der V vom 7. Dez. 2007 (AS 2008 311).
 
 5
 
 414.513
 
+Hochschule
+
+4 Das Generalsekretariat der CRUS führt das Sekretariat der Kommission.
+
+Art. 13d
+
+Aufnahmeverfahren
+
+1 Wer im Schweizer Haus wohnen möchte, muss ein Gesuch an das Sekretariat der
+
+Auswahlkommission bei der CRUS einreichen.
+2 Das Staatssekretariat entscheidet auf Antrag der Auswahlkommission über die
+
+Aufnahme.
+3 Die Aufnahme ist auf ein Jahr befristet.
+4 Das Staatssekretariat kann die Aufnahme auf Antrag der Auswahlkommission um
+ein weiteres Jahr verlängern. In Ausnahmefällen kann es die Aufnahme nochmals
+um ein weiteres Jahr verlängern.
+
+6. Abschnitt: Schlussbestimmungen9
+Art. 14
+1 Diese Verordnung tritt am 1. Januar 2004 in Kraft und gilt bis zum 31. Dezember
+
+2007.
+2 Diese Verordnung wird ab dem 1. Januar 2008 unbefristet weitergeführt.10
+
+9
+10
+
 6
 
-Hochschule
+Fassung gemäss Ziff. I der V vom 7. Dez. 2007 (AS 2008 311).
+Eingefügt durch Ziff. I der V vom 7. Dez. 2007 (AS 2008 311).
