@@ -4,8 +4,8 @@ sr: "173.710"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/685"
 title: "Règlement du 20 juin 2006 du Tribunal pénal fédéral"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/685/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-685-20070101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/685/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-685-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ du Tribunal pénal fédéral
 
 173.710
 
-du 20 juin 2006 (Etat le 21 novembre 2006)
+du 20 juin 2006 (Etat le 1er janvier 2008)
 
 Le Tribunal pénal fédéral,
 vu l’art. 15, al. 1, let. b, de la loi fédérale du 4 octobre 2002 sur le Tribunal pénal
@@ -236,7 +236,7 @@ que ni un juge, ni le greffier de la composition ne requière de délibération.
 3
 
 173.710
-Art. 10
+Art. 102
 
 Autorités judiciaires fédérales
 
@@ -244,14 +244,22 @@ Répartition des affaires et constitution des cours appelées à statuer
 
 1 Les présidents des cours répartissent les affaires entre les juges et constituent les
 
-cours appelées à statuer. Ils peuvent déléguer l’instruction de procédures et la présidence des débats à un membre de la cour. Dans ce cas, le juge désigné exerce également les fonctions présidentielles au sens de l’al. 2.
-2 Les fonctions attribuées par la loi fédérale du 15 juin 1934 sur la procédure pénale2
+cours appelées à statuer conformément à l’al. 4. Ils peuvent déléguer l’instruction de
+procédures et la présidence des débats à un membre de la cour. Dans ce cas, le juge
+désigné exerce également les fonctions présidentielles au sens de l’al. 2.
+2 Les fonctions attribuées par la loi fédérale du 15 juin 1934 sur la procédure pénale3
 
 au «président» ou au «président du Tribunal pénal fédéral» sont assumées par le
 président de la cour des affaires pénales.
 3 Le président de la cour des plaintes peut déléguer à un autre membre de la cour les
 
 attributions qui lui sont conférées par la loi.
+4 Lors de la répartition des affaires et de la constitution des cours appelées à statuer,
+
+les présidents des cours tiennent compte des critères suivants notamment: langue de
+l’affaire, taux d’occupation des juges et charge de travail occasionnée par leur participation à des organes du tribunal, ordre d’entrée des affaires, participation à de
+précédentes décisions dans le même domaine, connexité avec d’autres cas, absences
+dues notamment à la maladie ou vacances.
 Art. 11
 
 Greffiers
@@ -282,6 +290,20 @@ Art. 14
 
 d’instruction fédéraux (OJI). L’OJI, qui a son siège à Berne, peut constituer des
 antennes décentralisées.
+
+2
+3
+
+4
+
+Nouvelle teneur selon le ch. I de l'O du TPF du 27 nov. 2007, en vigueur depuis le
+1er janv. 2008 (RO 2008 2115).
+RS 312.0
+
+Règlement du Tribunal pénal fédéral
+
+173.710
+
 2 Dans l’exercice de leur activité judiciaire, les juges d’instruction fédéraux sont
 
 indépendants et ne sont soumis qu’à la loi. Ils sont soumis à la surveillance légale de
@@ -290,14 +312,6 @@ la cour des plaintes 1, conformément à l’art. 28, al. 2, LTPF.
 
 l’objet d’un règlement.
 
-2
-
-4
-
-RS 312.0
-
-Règlement du Tribunal pénal fédéral
-
 Chapitre 2
 
 Fonctionnement du tribunal
@@ -305,8 +319,6 @@ Fonctionnement du tribunal
 Art. 15
 
 Tenue vestimentaire
-
-173.710
 
 Les membres du tribunal, les greffiers et les représentants des parties portent une
 tenue vestimentaire sombre et décente lorsqu’ils participent aux audiences publiques
@@ -344,22 +356,13 @@ Publicité de l’administration de la justice
 
 1 Le secrétaire général peut autoriser l’accès à des documents relatifs à l’administra-
 
-tion de la justice, conformément à la loi du 17 décembre 2004 sur la transparence3.
+tion de la justice, conformément à la loi du 17 décembre 2004 sur la transparence4.
 Les requêtes doivent en principe être formées par écrit. L’accès autorisé fait l’objet
 d’une note à signer par le requérant.
-2 S’il entend limiter, différer ou refuser l’accès, le secrétaire général notifie au
 
-requérant une décision sujette à recours au sens de l’art. 5 de la loi fédérale du
-20 décembre 1968 sur la procédure administrative4. Il n’y a pas de procédure de
-conciliation. La possibilité de recourir s’apprécie selon les art. 82 ss de la loi fédérale du 17 juin 2005 sur le Tribunal fédéral5.
-
-3
 4
-5
 
 RS 152.3
-RS 172.021
-RS 173.110
 
 5
 
@@ -367,11 +370,16 @@ RS 173.110
 
 Autorités judiciaires fédérales
 
+2 S’il entend limiter, différer ou refuser l’accès, le secrétaire général notifie au
+
+requérant une décision sujette à recours au sens de l’art. 5 de la loi fédérale du
+20 décembre 1968 sur la procédure administrative5. Il n’y a pas de procédure de
+conciliation. La possibilité de recourir s’apprécie selon les art. 82 ss de la loi fédérale du 17 juin 2005 sur le Tribunal fédéral6.
 3 Les dispositions de l’ordonnance du 24 août 1994 sur les émoluments administra-
 
-tifs du Tribunal fédéral6 sont applicables. Pour les situations non prévues par cette
+tifs du Tribunal fédéral7 sont applicables. Pour les situations non prévues par cette
 ordonnance, les émoluments sont calculés selon le tarif annexe à l’ordonnance du
-24 mai 2006 sur la transparence7.
+24 mai 2006 sur la transparence8.
 4 Pour le surplus, l’ordonnance du 24 mai 2006 sur la transparence est applicable par
 
 analogie.
@@ -392,14 +400,19 @@ Art. 20
 Entrée en vigueur
 
 Le présent règlement entre en vigueur le 1er janvier 2007. Il annule et remplace le
-règlement du 11 février 20048.
+règlement du 11 février 20049.
 
+5
 6
 7
 8
+9
 
 6
 
-RS 173.118.2
+RS 172.021
+RS 173.110
+[RO 1994 2157, 1999 3009 art. 17 ch. 2. RO 2006 5669 art. 13 ch. 1]. Voir actuellement
+le R. du TF du 31 mars 2006 (RS 173.110.210.2).
 RS 152.31
 [RO 2004 1575]

@@ -4,8 +4,8 @@ sr: "173.710"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/685"
 title: "Reglement vom 20. Juni 2006 für das Bundesstrafgericht"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/685/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-685-20070101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/685/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-685-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ für das Bundesstrafgericht
 
 173.710
 
-vom 20. Juni 2006 (Stand am 21. November 2006)
+vom 20. Juni 2006 (Stand am 1. Januar 2008)
 
 Das Bundesstrafgericht,
 gestützt auf Artikel 15 Absatz 1 Buchstabe b des Strafgerichtsgesetzes
@@ -242,23 +242,28 @@ nach Artikel 28 Absatz 1 Buchstaben e und h SGG zugewiesen sind.
 
 Einstimmigkeit ergibt und weder ein Mitglied noch der Gerichtsschreiber oder die
 Gerichtsschreiberin des Spruchkörpers die Beratung verlangt.
-Art. 10
+Art. 102
 
 Geschäftsverteilung und Bildung der Spruchkörper
 
 1 Die Kammerpräsidenten und Kammerpräsidentinnen verteilen die Geschäfte unter
 
-den Mitgliedern ihrer Kammer und bestimmen die Spruchkörper. Sie können die
-Instruktion der Verfahren und den Vorsitz über einzelne Verhandlungen an ein
-Mitglied ihrer Kammer delegieren. In diesem Fall obliegen dem Kammermitglied
-auch die Präsidialfunktionen im Sinne von Absatz 2.
-2 Wo das Bundesgesetz vom 15. Juni 19342 über die Bundesstrafrechtspflege die
+den Mitgliedern ihrer Kammer und bestimmen die Spruchkörper nach Absatz 4. Sie
+können die Instruktion der Verfahren und den Vorsitz über einzelne Verhandlungen
+an ein Mitglied ihrer Kammer delegieren. In diesem Fall obliegen dem Kammermitglied auch die Präsidialfunktionen im Sinne von Absatz 2.
+2 Wo das Bundesgesetz vom 15. Juni 19343 über die Bundesstrafrechtspflege die
 
 Begriffe «Präsident» oder «Präsident des Bundesstrafgerichts» verwendet, obliegt
 die jeweilige Aufgabe dem Präsidenten oder der Präsidentin der Strafkammer.
 3 Die Kompetenzen, welche die Gesetzgebung dem Präsidenten oder der Präsidentin
 
 der Beschwerdekammer zuweist, können von ihm oder von ihr an ein anderes Mitglied der Kammer delegiert werden.
+4 Bei der Zuteilung der Geschäfte und der Bildung der Spruchkörper berücksichtigen
+
+die Kammerpräsidenten und Kammerpräsidentinnen namentlich die folgenden
+Kriterien: Sprache des Geschäfts, Beschäftigungsgrad der Richter und Richterinnen,
+Belastung durch die Mitarbeit in Gerichtsgremien, Reihenfolge der Geschäftseingänge, Mitwirkung an früheren Entscheiden im gleichen Sachgebiet, Bezug zu
+anderen Fällen sowie Abwesenheiten, insbesondere wegen Krankheit, Ferien.
 Art. 11
 
 Gerichtsschreiber und Gerichtsschreiberinnen
@@ -278,22 +283,26 @@ Aushilfe zwischen den Kammern
 Soweit nötig kann der Gerichtspräsident oder die Gerichtspräsidentin vorübergehend
 die Aushilfe durch Mitglieder und Gerichtsschreiber oder Gerichtsschreiberinnen
 einer andern Kammer anordnen.
+
+2
+3
+
+4
+
+Fassung gemäss Ziff. I des Beschlusses des BstGer vom 27. Nov. 2007, in Kraft seit 1.
+Jan. 2008 (AS 2008 2115).
+SR 312.0
+
+Reglement für das Bundesstrafgericht
+
 Art. 13
+
+173.710
 
 Geschäftskontrolle
 
 Der Generalsekretär oder die Generalsekretärin organisiert in Absprache mit den
 Kammerpräsidenten die Führung der Geschäftskontrolle durch die Kanzlei.
-
-2
-
-4
-
-SR 312.0
-
-Reglement für das Bundesstrafgericht
-
-173.710
 
 3. Abschnitt: Eidgenössisches Untersuchungsrichteramt
 Art. 14
@@ -338,18 +347,17 @@ körpers und der Gerichtsschreiber oder die Gerichtsschreiberin. Im Verhinderung
 
 ein allenfalls mitwirkender Gerichtsschreiber oder eine allenfalls mitwirkende
 Gerichtsschreiberin. Im Verhinderungsfalle unterzeichnet der Kammerpräsident oder
-die Kammerpräsidentin respektive ein von ihm oder ihr bezeichnetes Gerichtsmitglied; im Einzelrichterverfahren erfolgt die Vertretung des Gerichtsschreibers oder
-der Gerichtsschreiberin durch einen andern Gerichtsschreiber oder eine andere
-Gerichtsschreiberin.
-
-5
+die Kammerpräsidentin respektive ein von ihm oder ihr bezeichnetes Gerichtsmit5
 
 173.710
 
 Eidgenössische richterliche Behörden
 
-3. Kapitel:
-Öffentlichkeitsprinzip, Information und Schlussbestimmung
+glied; im Einzelrichterverfahren erfolgt die Vertretung des Gerichtsschreibers oder
+der Gerichtsschreiberin durch einen andern Gerichtsschreiber oder eine andere
+Gerichtsschreiberin.
+
+3. Kapitel: Öffentlichkeitsprinzip, Information und Schlussbestimmung
 Art. 18
 
 Öffentlichkeitsprinzip in Bezug auf die Justizverwaltung
@@ -357,20 +365,20 @@ Art. 18
 1 Der Generalsekretär oder die Generalsekretärin kann für ein Dokument aus dem
 
 Bereich der Justizverwaltung den Zugang nach dem Öffentlichkeitsgesetz vom
-17. Dezember 20043 gewähren. Gesuche sind in der Regel schriftlich zu stellen.
+17. Dezember 20044 gewähren. Gesuche sind in der Regel schriftlich zu stellen.
 Über den gewährten Zugang ist eine Aktennotiz zu erstellen, die von der ersuchenden Person zu unterzeichnen ist.
 2 Wird der Zugang beschränkt, aufgeschoben oder verweigert, teilt der Generalsek-
 
 retär oder die Generalsekretärin dies der ersuchenden Person in Form einer
-beschwerdefähigen Verfügung nach Artikel 5 des Bundesgesetzes vom 20. Dezember 19684 über das Verwaltungsverfahren mit. Es wird kein Schlichtungsverfahren
+beschwerdefähigen Verfügung nach Artikel 5 des Bundesgesetzes vom 20. Dezember 19685 über das Verwaltungsverfahren mit. Es wird kein Schlichtungsverfahren
 durchgeführt. Die Beschwerdemöglichkeit richtet sich nach den Artikeln 82 ff. des
-Bundesgesetzes vom 17. Juni 20055 über das Bundesgericht.
+Bundesgesetzes vom 17. Juni 20056 über das Bundesgericht.
 3 Für
 
 die Gebührenerhebung gelten die Bestimmungen der Verordnung vom
-24. August 19946 über die Verwaltungsgebühren des Bundesgerichts. Soweit diese
+24. August 19947 über die Verwaltungsgebühren des Bundesgerichts. Soweit diese
 keine Bestimmung enthält, richten sich die Gebühren nach dem Tarif im Anhang zur
-Öffentlichkeitsverordnung vom 24. Mai 20067.
+Öffentlichkeitsverordnung vom 24. Mai 20068.
 
 4 Im Übrigen wird die Öffentlichkeitsverordnung vom 24. Mai 2006 sinngemäss
 
@@ -387,18 +395,12 @@ oder sie nach Anweisung des Kammerpräsidenten oder der Kammerpräsidentin.
 
 die Gerichtsberichterstattung (Art. 25 Abs. 4 SGG) werden in einem separaten
 Reglement geregelt.
-Art. 20
 
-Inkrafttreten
-
-Dieses Reglement tritt am 1. Januar 2007 in Kraft. Es ersetzt das Reglement vom
-11. Februar 20048.
-
-3
 4
 5
 6
 7
+
 8
 
 6
@@ -406,6 +408,32 @@ Dieses Reglement tritt am 1. Januar 2007 in Kraft. Es ersetzt das Reglement vom
 SR 152.3
 SR 172.021
 SR 173.110
-SR 173.118.2
+
+[AS 1994 2157, 1999 3009 Art. 17 Ziff. 2. AS 2006 5669 Art. 13 Ziff. 1]. Siehe heute: das R
+
+vom 31. März 2006 über die Verwaltungsgebühren des Bundesgerichts (SR
+173.110.210.2]
 SR 152.31
+
+Reglement für das Bundesstrafgericht
+
+Art. 20
+
+173.710
+
+Inkrafttreten
+
+Dieses Reglement tritt am 1. Januar 2007 in Kraft. Es ersetzt das Reglement vom
+11. Februar 20049.
+
+9
+
 [AS 2004 1575]
+
+7
+
+173.710
+
+8
+
+Eidgenössische richterliche Behörden

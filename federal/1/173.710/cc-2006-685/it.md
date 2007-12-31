@@ -4,8 +4,8 @@ sr: "173.710"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/685"
 title: "Regolamento del 20 giugno 2006 del Tribunale penale federale"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/685/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-685-20070101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/685/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-685-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ del Tribunale penale federale
 
 173.710
 
-del 20 giugno 2006 (Stato 21 novembre 2006)
+del 20 giugno 2006 (Stato 1° gennaio 2008)
 
 Il Tribunale penale federale,
 visto l’articolo 15 capoverso 1 lettera b della legge del 4 ottobre 20021 sul Tribunale
@@ -225,7 +225,7 @@ nessun membro né il cancelliere del collegio giudicante chiede la discussione.
 3
 
 173.710
-Art. 10
+Art. 102
 
 Autorità giudiziarie federali
 
@@ -233,15 +233,21 @@ Ripartizione delle cause e composizione dei collegi giudicanti
 
 1 I presidenti delle corti ripartiscono le cause tra i membri delle proprie corti e stabi-
 
-liscono la composizione dei collegi giudicanti. Possono delegare l’istruzione delle
-procedure e la direzione di singole udienze a un membro della propria corte. In tal
-caso, al membro della corte competono anche le funzioni presidenziali ai sensi del
-capoverso 2.
-2 Laddove la legge federale del 15 giugno 19342 sulla procedura penale utilizza le
+liscono la composizione dei collegi giudicanti conformemente al capoverso 4. Possono delegare l’istruzione delle procedure e la direzione di singole udienze a un
+membro della propria corte. In tal caso, al membro della corte competono anche le
+funzioni presidenziali ai sensi del capoverso 2.
+2 Laddove la legge federale del 15 giugno 19343 sulla procedura penale utilizza le
 nozioni «presidente» o «presidente della Corte penale federale», il rispettivo compito spetta al presidente della Corte penale.
 3 Il presidente della Corte dei reclami penali può delegare a un altro membro della
 
 corte le competenze che la legislazione gli attribuisce.
+4 Per la ripartizione delle cause e la composizione dei collegi giudicanti i presidenti
+
+delle corti tengono conto segnatamente dei seguenti criteri: lingua della causa, grado
+d’occupazione dei giudici, mole di lavoro loro occasionata da compiti che sono
+chiamati a svolgere in seno ad organi del Tribunale, ordine d’entrata delle cause,
+collaborazione in precedenti decisioni concernenti il medesimo ambito specifico,
+connessione con altri casi così come assenze, in particolare malattie e vacanze.
 Art. 11
 
 Cancellieri
@@ -269,22 +275,25 @@ Art. 14
 
 dei giudici istruttori federali (UGI). L’UGI ha la sua sede a Berna e può gestire
 uffici esterni.
+2
+3
+
+4
+
+Nuovo testo giusta il n. I del D del TPF del 27 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2008 2115).
+RS 312.0
+
+Regolamento del Tribunale penale federale
+
+173.710
+
 2 Nell’esercizio delle loro attività giudiziarie, i giudici istruttori sono indipendenti e
 soggetti soltanto alla legge. Sottostanno alla vigilanza legale della Corte dei reclami
 penali 1 conformemente all’articolo 28 capoverso 2 LTPF.
 3 L’organizzazione dell’UGI e la vigilanza generale sono disciplinate in un regola-
 
 mento.
-
-2
-
-4
-
-RS 312.0
-
-Regolamento del Tribunale penale federale
-
-173.710
 
 Capitolo 2: Funzionamento del Tribunale
 Art. 15
@@ -325,23 +334,15 @@ della giustizia
 
 1 Il segretario generale può permettere l’accesso a un documento relativo all’am-
 
-ministrazione della giustizia conformemente alla legge del 17 dicembre 20043 sulla
+ministrazione della giustizia conformemente alla legge del 17 dicembre 20044 sulla
 trasparenza. Di regola, le richieste devono essere presentate per scritto. Il richiedente
 deve firmare una nota che attesta la concessione del permesso d’accesso.
 2 Se l’accesso è limitato, rinviato o rifiutato, il segretario generale ne informa il
 
 richiedente mediante decisione soggetta a ricorso ai sensi dell’articolo 5 della legge
-federale del 20 dicembre 19684 sulla procedura amministrativa. Non vi è nessuna
-procedura di conciliazione. La possibilità d’interporre ricorso è disciplinata dagli
-articoli 82 e seguenti della legge del 17 giugno 20055 sul Tribunale federale.
-
-3
 4
-5
 
 RS 152.3
-RS 172.021
-RS 173.110
 
 5
 
@@ -349,10 +350,13 @@ RS 173.110
 
 Autorità giudiziarie federali
 
+federale del 20 dicembre 19685 sulla procedura amministrativa. Non vi è nessuna
+procedura di conciliazione. La possibilità d’interporre ricorso è disciplinata dagli
+articoli 82 e seguenti della legge del 17 giugno 20056 sul Tribunale federale.
 3 Per la riscossione degli emolumenti sono applicabili le disposizioni dell’ordinanza
 
-del 24 agosto 19946 sulle tasse amministrative del Tribunale federale. Se quest’ultima non contiene nessuna disposizione, gli emolumenti sono stabiliti secondo il
-tariffario allegato all’ordinanza del 24 maggio 20067 sulla trasparenza.
+del 24 agosto 19947 sulle tasse amministrative del Tribunale federale. Se quest’ultima non contiene nessuna disposizione, gli emolumenti sono stabiliti secondo il
+tariffario allegato all’ordinanza del 24 maggio 20068 sulla trasparenza.
 4 Del resto, è applicabile l’ordinanza del 24 maggio 2006 sulla trasparenza.
 
 Art. 19
@@ -372,14 +376,19 @@ Art. 20
 
 Entrata in vigore
 
-Il presente regolamento entra in vigore il 1o gennaio 2007. Esso sostituisce il regolamento dell’11 febbraio 20048.
+Il presente regolamento entra in vigore il 1o gennaio 2007. Esso sostituisce il regolamento dell’11 febbraio 20049.
 
+5
 6
 7
 8
+9
 
 6
 
-RS 173.118.2
+RS 172.021
+RS 173.110
+[RU 1994 2157, 1999 3009 art. 17 n. 2. RU 2006 5669 art. 13 n. 1]. Vedi ora il R del TF
+del 31 mar. 2006 (RS 173.110.210.2).
 RS 152.31
 [RU 2004 1575]
