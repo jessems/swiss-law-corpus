@@ -1,23 +1,23 @@
 ---
 jurisdiction: "AI"
 number: "741.011"
-title: "Standeskommissionsbeschluss über die Höhe der Strassenverkehrsabgaben für das Jahr 2007"
+title: "Standeskommissionsbeschluss über die Höhe der Strassenverkehrsabgaben für das Jahr 2008"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/4130/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/4132/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1195"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 1
 
 741.011
 
 Standeskommissionsbeschluss
 über die Höhe der Strassenverkehrsabgaben
-für das Jahr 2007
-vom 19. Dezember 2006
+für das Jahr 2008
+vom 18. Dezember 2007
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 16 der Verordnung zum Einführungsgesetz zum Strassenverkehrsgesetz vom 22. Juni 1992 (VEG SVG),
@@ -59,7 +59,7 @@ Die Kosten für eine allfällig notwendige Polizeibegleitung sind in den Sonderb
 Sind zur Erteilung einer Sonderbewilligung besondere Abklärungen (z.B. Streckenführung, Transportbegleitung etc.) notwendig, werden diese nach Aufwand
 berechnet.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 741.011
 
@@ -184,7 +184,7 @@ Fr.
 20.—
 25.—
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 3
 
 741.011
@@ -308,7 +308,7 @@ Fr.
 150.—
 150.—
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 741.011
 
@@ -430,7 +430,7 @@ nach Zeitaufwand siehe Punkt. 7.18
 7.16 Zuschlag für Eiltermine
 100 %
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
 
 741.011
 
@@ -456,6 +456,10 @@ der Standeskommission
 9. Ausnahmebewilligungen
 Gemäss separatem Tarif
 
+10. Übrige Bewilligungen
+10.1 Jahresabgabe zur Selbstabnahme
+von typgeprüften Fahrzeugen
+
 Fr. 20.— bis Fr. 400.—
 Fr. 50.—
 Fr. 100.—
@@ -463,10 +467,6 @@ Fr. 100.—
 Fr. 50.— bis Fr.2500.—
 
 Fr. 30.— bis Fr.1000.—
-
-10. Übrige Bewilligungen
-10.1 Jahresabgabe zur Selbstabnahme
-von typgeprüften Fahrzeugen
 
 Personenwagen
 Motorräder
@@ -488,6 +488,21 @@ Fr. 20.— bis Fr. 60.—
 
 Alle in diesem Gebührentarif nicht aufgeführten Positionen werden von Fall zu Fall
 festgelegt.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2008
+
+741.011
+
+6
+
 III. Inkrafttreten
 Dieser Beschluss tritt nach Annahme durch die Standeskommission auf 1. Januar
-2007 in Kraft.
+2008 in Kraft.
+
+Appenzell, 18. Dezember 2007
+Namens Landammann und Standeskommission
+Der reg. Landammann:
+Der Ratschreiber:
+Bruno Koster
+
+Franz Breitenmoser
