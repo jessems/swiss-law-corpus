@@ -4,8 +4,8 @@ sr: "195.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/110"
 title: "Ordinanza del 26 febbraio 2003 concernente il sostegno finanziario alle istituzioni degli Svizzeri all'estero"
 lang: "it"
-version: "2003-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/110/20030401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-110-20030401-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/110/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-110-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,11 @@ alle istituzioni degli Svizzeri all’estero
 
 195.11
 
-del 26 febbraio 2003 (Stato 25 marzo 2003)
+del 26 febbraio 2003 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 40 capoverso 1 e 184 capoverso 3 della Costituzione federale1,
 ordina:
-
 Art. 1
 
 Oggetto
@@ -75,14 +74,21 @@ RS 101
 1
 
 195.11
-
 Art. 5
 
 Relazioni con gli Svizzeri all’estero
 
 Entrata in vigore
 
-La presente ordinanza entra in vigore il 1° aprile 2003 ed ha effetto sino al
+1 La
+
+presente ordinanza entra in vigore il 1° aprile 2003 ed ha effetto sino al
 31 dicembre 2007.
 
+2 La validità della presente ordinanza è prorogata fino al 31 dicembre 2011.2
+
 2
+
+2
+
+Introdotto dal n. I dell'O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 4981).
