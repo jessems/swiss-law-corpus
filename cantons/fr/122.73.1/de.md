@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.73.1"
 title: "Gesetz über die Pensionskasse des Staatspersonals"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/24020/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/24024/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5411"
 format: "pdf"
 ---
@@ -68,8 +68,11 @@ Vorsorgebedingungen der auswärtigen Institutionen fest.
 Staat, seine Anstalten und die auswärtigen Institutionen zu verstehen.
 4 Der Arbeitgeber ist verantwortlich für den Anschluss der Arbeitnehmer.
 Art. 4
+
 Nicht versicherte Arbeitnehmer
+
 1 Nicht versichert sind:
+
 a) Arbeitnehmer, deren Arbeitgeber gegenüber der AHV nicht
 beitragspflichtig ist;
 b) Arbeitnehmer mit einem befristeten Arbeitsvertrag von höchstens drei
@@ -86,7 +89,6 @@ d) Personen, die im Sinne der IV zu mindestens zwei Dritteln invalid ist.
 und im Ausland genügend versichert sind, werden nicht angeschlossen,
 wenn sie ein entsprechendes Gesuch an die Pensionskasse stellen.
 3 ...
-
 2
 
 Pensionskasse des Staatspersonals – G
@@ -165,8 +167,11 @@ Pensionskasse den gesetzlichen Vorschriften entsprechen.
 2 Sie erstellt zuhanden des Vorstandes einen schriftlichen Bericht über das
 Ergebnis ihrer Überprüfung.
 Art. 10
+
 Experte
+
 1 Der anerkannte Experte für berufliche Vorsorge überprüft periodisch, ob:
+
 a) die Pensionskasse jederzeit Sicherheit dafür bietet, dass sie ihre
 Verpflichtungen erfüllen kann;
 b) die versicherungstechnischen Bestimmungen über die Leistungen und
@@ -195,8 +200,11 @@ einzelnen.
 3. KAPITEL
 Rechnungsführung und finanzielles Gleichgewicht
 Art. 13
+
 Rechnungsführung
+
 1 Die jeweils auf den 31. Dezember abgeschlossene Rechnung und der
+
 Revisionsbericht der Kontrollstelle werden dem Staatsrat im Hinblick auf
 ihre Genehmigung durch den Grossen Rat unterbreitet.
 2 Die folgenden versicherungstechnischen Reserven werden in die
@@ -210,8 +218,11 @@ technische Reserve.
 Gebäude und eine Rückstellung für Kursdifferenzen auf Wertpapieren
 aufgeführt.
 Art. 14
+
 Versicherungstechnische Reserven
+
 1 Der versicherungstechnische Wert der laufenden Pensionen und derjenige
+
 der laufenden Renten werden auf der Basis des in Artikel 15 festgelegten
 technischen Zinssatzes und aufgrund der vom Vorstand genehmigten
 versicherungstechnischen Tabellen berechnet. Es wird jedoch keine
@@ -236,8 +247,11 @@ Der in Anwendung dieses Gesetzes zur Zinsberechnung dienende
 technische Zinssatz wird auf 4,5% festgelegt. Die Bestimmungen der
 BVG-Vorsorgeregelung über den Zinssatz bleiben vorbehalten.
 Art. 16
+
 Finanzielles Gleichgewicht
+
 1 Das finanzielle Gleichgewicht der Pensionskasse wird in Abweichung
+
 vom Grundsatz der Bilanzierung in geschlossener Kasse gewährleistet,
 indem die Aktiven die Passiven decken und die versicherungstechnischen
 Reserven für eine bestimmte Finanzierungsperiode gebildet werden
@@ -253,11 +267,16 @@ vorgängig den Vorstand an.
 4. KAPITEL
 Anlage des Vermögens
 Art. 17
+
 Grundsatz
+
 1 Die Anlage erfolgt nach dem Grundsatz der Sicherheit und des Ertrages.
+
 Dabei geht die Sicherheit dem Ertrag vor.
+
 2 Anlagen dürfen weder Personen noch Institutionen bevorzugen.
 3 Für die Wahl der Anlagen in den Grenzen des Artikels 18 und für deren
+
 Verwaltung ist der Vorstand zuständig.
 
 6
@@ -276,20 +295,22 @@ Gesetzgebung entsprechen.
 2 Liegenschaften sind unter Beachtung einer ausgewogenen geografischen
 Streuung wenn möglich im Kanton Freiburg zu erwerben.
 Art. 19
-
 Ertrag
-
 1 Die Forderung gegenüber dem Staat wird zum Kapitalmarktsatz verzinst.
 2 ...
 3 ...
 4 Die Pensionskasse muss einen dem Geld-, Kapital- und Immobilienmarkt
-
 entsprechenden Ertrag anstreben.
 Art. 20
+
 Bewertung in der Bilanz
+
 1 Anlagen, die auf einen festen Geldbetrag lauten, werden zum Nennwert
+
 bewertet.
+
 2 Aktien oder ähnliche Wertpapiere werden zum Kurswert bewertet. Ist das
+
 Wertpapier an der Börse nicht kotiert, so wird es zu seinem Substanzwert
 bewertet.
 3 Die Gebäude werden zum Erwerbswert, erhöht um den Wert allfälliger
@@ -331,9 +352,13 @@ verbunden sind, können vom Staatsrat ermächtigt werden, die zur
 Durchführung der Vorsorge notwendigen Daten direkt der Verwaltung der
 Pensionskasse zuzustellen.
 Art. 22
+
 b) Fälligkeit der Beiträge
+
 1 Der Arbeitgeber schuldet der Pensionskasse die gesamten Beiträge.
-2 Der Arbeitgeber zieht die Arbeitnehmerbeiträge (Beitrag und
+2
+
+Der Arbeitgeber zieht die Arbeitnehmerbeiträge (Beitrag und
 Einkaufsraten) direkt vom Lohn ab.
 3 Die Beiträge sind am Ende jedes Monats fällig. Bei verspäteter Zahlung
 ist Artikel 31 anwendbar.
@@ -367,13 +392,15 @@ gewährten Leistungen gelten jedoch nicht als verspätete Zahlungen, wenn
 die Verspätung nicht der Pensionskasse zuzuschreiben ist.
 Art. 26
 d) Anpassung an die Teuerung
-1 Die Pensionen und die Renten werden einmal im Jahr dem
+Die Pensionen und die Renten werden einmal im Jahr dem
 schweizerischen Index der Konsumentenpreise angepasst. Der Absatz 2
 bleibt vorbehalten.
 2 Die Pensionierten-Kinderpensionen und die Waisenpensionen der
 Pensions-Vorsorgeregelung werden der Entwicklung der maximalen
 einfachen AHV-Altersrente angepasst. Die obligatorische Indexierung
 gemäss BVG wird gewährleistet.
+1
+
 Art. 27
 e) Rückerstattung von nicht geschuldeten Beträgen
 Die Kasse kann unrechtmässig bezogene Leistungen zurückfordern. Sie
@@ -381,7 +408,7 @@ kann den Rückerstattungsbetrag um einen gemäss Artikel 31 berechneten
 Zins erhöhen.
 Art. 28
 f) Umwandlung in Kapital
-1 Die Pensionen und Renten können in eine Kapitalabfindung
+Die Pensionen und Renten können in eine Kapitalabfindung
 umgewandelt werden, wenn ihre Zahlung ungewiss ist oder wenn sie die
 im BVG festgelegten Grenzen nicht erreichen.
 2 ...
@@ -393,6 +420,7 @@ keine zukünftige Indexierung miteinberechnet.
 4 Die Auszahlung des Kapitals befreit die Pensionskasse im Rahmen der
 Kapitalabfindung von sämtlichen Verpflichtungen gegenüber dem
 Versicherten oder den Anspruchsberechtigten.
+1
 
 9
 
@@ -429,8 +457,11 @@ widersetzt, so kürzt die Pensionskasse ihre Leistungen in demselben
 Verhältnis. In diesem Fall ist Absatz 3 nicht anwendbar. Der Vorstand
 kann jedoch der Lage des Anspruchsberechtigten Rechnung tragen.
 Art. 30
+
 h) Leistungsvorschuss bei Unfall
+
 1 Bei Invalidität oder Tod infolge eines Unfalls kann die Pensionskasse
+
 nach diesem Gesetz berechnete Invaliden- oder Hinterlassenenpensionen
 oder -renten gewähren als Vorschuss auf Leistungen der obligatorischen
 Unfallversicherung, der eidgenössischen Militärversicherung, eines
@@ -502,7 +533,7 @@ Rechtsmittel
 1 Bei Streitigkeiten über die Anwendung der vorliegenden Gesetzgebung
 kann der Versicherte, der Arbeitgeber, die Pensionskasse oder jeder andere
 Anspruchsberechtigte innerhalb der in Artikel 35 vorgesehenen
-Verjährungsfristen beim Verwaltungsgericht Klage einreichen.
+Verjährungsfristen beim Kantonsgericht Klage einreichen.
 2 Bevor die Klage eingereicht wird, müssen gemäss Artikel 102 des
 Gesetzes über die Verwaltungsrechtspflege die Ansprüche, zusammen mit
 einer Begründung, der Pensionskasse mitgeteilt werden.
@@ -559,8 +590,11 @@ vorangegangenen Anschlussperiode erworben hatte, sofern die ihm
 ausbezahlte Freizügigkeitsleistung, einschliesslich der zum technischen
 Zinssatz berechneten Zinsen, der Pensionskasse zurückerstattet wird.
 Art. 42
+
 Obligatorischer Einkauf
+
 1 Der neu in die Pensions-Vorsorgeregelung aufgenommene Versicherte
+
 muss sich einkaufen, wenn die Alterspension bei erfülltem 60. Altersjahr
 voraussichtlich weniger als 20 % des koordinierten Lohnes beträgt.
 
@@ -607,12 +641,16 @@ wenn nötig über dessen Ursachen. Die Pensionskasse setzt den
 Versicherten mit eingeschriebenem Brief über die Auswirkungen des
 erhöhten Risikos auf die garantierten Leistungen in Kenntnis.
 Art. 45
+
 c) Kürzung der Leistungen
+
 1 Wenn der Versicherte innerhalb von fünf Jahren seit der Aufnahme in die
+
 Pensions-Vorsorgeregelung
 aufgrund
 eines
-vom Vertrauensarzt
+vom
+Vertrauensarzt
 festgestellten erhöhten Risikos invalid wird oder stirbt, werden die
 Leistungen entsprechend dem Verhältnis zwischen der Invaliditäts- oder
 14
@@ -668,15 +706,21 @@ Pensionskasse des Staatspersonals – G
 Der in Betracht gezogene massgebende AHV-Lohn wird bis zum
 Höchstbetrag der allgemeinen Gehaltsskala des Staates, erhöht um das
 dreizehnte Monatsgehalt, berücksichtigt.
-
 Art. 48
+
 b) Koordinationsbetrag
-1 Der Koordinationsbetrag entspricht 90 % der maximalen einfachen AHVAltersrente.
-2 Bei Teilzeitbeschäftigung im Dienste des Arbeitgebers wird der
+
+1 Der Koordinationsbetrag entspricht 90 % der maximalen einfachen AHV-
+
+Altersrente.
+Bei Teilzeitbeschäftigung im Dienste des Arbeitgebers wird der
 Koordinationsbetrag mit dem Tätigkeitsgrad multipliziert. Dieser
 Tätigkeitsgrad entspricht dem Verhältnis zwischen der tatsächlich
 geleisteten Arbeitsdauer und der im Gesetz über das Dienstverhältnis des
 Staatspersonals festgelegten wöchentlichen Arbeitszeit.
+
+2
+
 10. KAPITEL
 Beiträge und Einkäufe
 Art. 49
@@ -693,7 +737,7 @@ Auszahlung der Alterspension vorangeht oder in dem der Versicherte
 stirbt.
 Art. 51
 c) Arbeitsunfähigkeit
-1 Bei Arbeitsunfähigkeit infolge von Krankheit, Schwangerschaft oder
+Bei Arbeitsunfähigkeit infolge von Krankheit, Schwangerschaft oder
 Unfall wird der gesamte Betrag geschuldet, bis der Anspruch auf Lohn
 erschöpft ist.
 2 Dauert die Arbeitsunfähigkeit nach dem Ende des Anspruchs auf Lohn
@@ -703,6 +747,8 @@ der eidgenössischen IV ein Gesuch um Leistung eingereicht hat. Der
 Arbeitgeber informiert die Kasse über das Ende des Lohnanspruchs.
 3 Hat der Versicherte bei der eidgenössischen IV kein Gesuch um Leistung
 eingereicht, so dauert die Beitragsbefreiung längstens ein Jahr seit dem
+1
+
 16
 
 Pensionskasse des Staatspersonals – G
@@ -862,7 +908,6 @@ unterbrochen werden; die Einkaufsdauer kann jedoch verlängert oder
 verkürzt werden.
 Art. 58
 e) Vorübergehende Einkaufsmöglichkeit
-1
 Wer beim Inkrafttreten dieses Gesetzes in der PensionsVorsorgeregelung angeschlossen ist und nach Artikel 57 Abs. 3 einen
 guten Gesundheitszustand nachweist, kann sich zu den in einem
 Staatsratsbeschluss festgelegten besonderen Bedingungen einkaufen.
@@ -872,6 +917,8 @@ darf der im Alter von 60 Jahren erreichte Alterspensionsansatz von 60 %,
 berechnet aufgrund von 1,6 % pro Jahr und 0,133 % pro zusätzlichen
 Monat, nicht überschritten werden. Die Zuschläge für die vor dem 1. Juli
 1975 aufgenommenen Versicherten bleiben vorbehalten.
+1
+
 Art. 59
 
 f) Zusatzkapital
@@ -891,9 +938,12 @@ von der Pensionskasse geschuldeten Leistungen ausbezahlt. Das
 Zusatzkapital wird im gleichen Verhältnis wie die Leistungen der
 Pensionskasse auf die Anspruchsberechtigten aufgeteilt.
 Art. 59a g) Einkauf der Urlaubsdauer
-1 Der Versicherte, der während des unbezahlten Urlaubs für die
+Der Versicherte, der während des unbezahlten Urlaubs für die
 Altersleistungen keine Beitragszahlungen geleistet hat, kann sich für einen
 Teil oder für die Gesamtheit der koordinierten Löhne der Urlaubsdauer
+
+1
+
 20
 
 Pensionskasse des Staatspersonals – G
@@ -969,8 +1019,11 @@ c) die Löhne, auf denen der beurlaubte Versicherte Beiträge bezahlt hat;
 d) die Löhne, für die während einer Arbeitsunfähigkeit infolge Krankheit,
 Schwangerschaft oder Unfall keine Beiträge bezahlt werden mussten.
 Art. 65
+
 b) vor dem Inkrafttreten dieses Gesetzes
+
 1 Für die Versicherten, die am Ende des Monats vor dem Inkrafttreten
+
 dieses Gesetzes der Pensions-Vorsorgeregelung angeschlossen waren, wird
 die Summe der zu diesem Zeitpunkt koordinierten Löhne so festgelegt,
 dass die gemäss diesem Gesetz errechnete Alterspension der Pension
@@ -1021,8 +1074,11 @@ Wer eine Alterspension bezieht, hat Anspruch auf eine Zusatzpension für
 jedes seiner Kinder sowie für die Pflegekinder, für deren Unterhalt er
 aufkommt.
 Art. 68
+
 Beginn und Ende des Anspruchs
+
 1 Die Pensionierten-Kinderpension wird ausbezahlt, sobald der Versicherte
+
 eine ganze Alterspension bezieht, jedoch frühestens ab dem vollendeten
 65. Altersjahr.
 2 Der Anspruch auf die Pensionierten-Kinderpension erlischt, wenn das
@@ -1065,8 +1121,11 @@ Monate nach dem erfüllten 62. Altersjahr eingereicht werden. Der Antrag
 eines Versicherten, der älter ist als 64 Jahre und 6 Monate, kann nicht
 mehr berücksichtigt werden.
 Art. 71
+
 b) Beginn und Ende des Anspruchs
+
 1 Der Anspruch auf den AHV-Vorschuss beginnt mit dem Monat, der dem
+
 Antrag folgt, frühestens jedoch einen Monat nach Vollendung des 62.
 Altersjahrs. Der AHV-Vorschuss wird nicht rückwirkend ausbezahlt.
 2 Der AHV-Vorschuss wird bis zum Ende des Monats ausbezahlt, der dem
@@ -1103,10 +1162,8 @@ ausbezahlt wird.
 2 Die Rückforderung wird auf dem Anfangsbetrag des AHV-Vorschusses
 berechnet. Sie enthält keine zukünftige Indexierung; stirbt der
 Pensionierte, so hat der Arbeitgeber keinen Anspruch auf Rückzahlung.
-
 Art. 74
 b) Bei den Anspruchsberechtigten
-1
 Die
 andere
 Hälfte
@@ -1132,12 +1189,17 @@ festgelegt ist.
 4 Für die Rückforderung eines beim Inkrafttreten dieses Gesetzes bereits
 laufenden Vorschusses gelten die bei der Gewährung festgelegten
 Bedingungen.
+1
+
 12. KAPITEL
 Invalidität
 1. Invalidenpension
 Art. 75
+
 Anspruchsberechtigte
+
 1 Anspruch auf eine Invalidenpension haben Versicherte, die im Sinne der
+
 IV mindestens zu 40 % invalid sind und bei Eintritt der Arbeitsunfähigkeit,
 deren Ursache zur Invalidität geführt hat, bei der Kasse versichert waren.
 
@@ -1205,7 +1267,7 @@ Invaliditätsgrad.
 Artikel 76 Abs. 2 und 3 gilt sinngemäss.
 Art. 78
 Beginn und Ende des Anspruchs
-1 Der Anspruch auf Invalidenpension beginnt gleichzeitig mit dem
+Der Anspruch auf Invalidenpension beginnt gleichzeitig mit dem
 Anspruch auf die eidgenössische IV-Rente. Die Pension wird jedoch
 frühestens ab dem Monat bezahlt, der dem Ende des Anspruchs auf den
 vollen Lohn folgt, bzw. bei Krankheit oder Unfall, für die der Arbeitgeber
@@ -1223,6 +1285,8 @@ längstens zwei Jahren weiter ausbezahlt.
 3 Sobald der Invalide eine AHV-Altersrente bezieht, wird die
 Invalidenpension durch eine Alterspension ersetzt.
 4 ...
+1
+
 Art. 79
 Betrag
 1 Die volle Invalidenpension entspricht der Summe der BVGInvalidenrente, der BVG-Invaliden-Kinderrenten und einer Zusatzpension.
@@ -1251,17 +1315,18 @@ auf eine halbe Pension, wenn er mindestens zur Hälfte, und auf eine
 Viertelpension, wenn er mindestens zu 40 % invalid ist.
 Art. 80
 Eingliederung von Invaliden
-1 Stellt der Vertrauensarzt in seinen periodischen Berichten eine
+Stellt der Vertrauensarzt in seinen periodischen Berichten eine
 Verbesserung der verbleibenden Arbeitsfähigkeit der Invaliden fest, so
 fördert der Staat die Eingliederung der Versicherten in der PensionsVorsorgeregelung.
 2 Für die Invaliden der auswärtigen Institutionen nach Artikel 3 Abs. 2
 wird die Eingliederung in erster Linie von der Institution selber
 durchgeführt.
 3 Der Staatsrat regelt die Eingliederung der Invaliden in einem Beschluss.
+1
+
 2. Provisorische Pension und IV-Vorschuss
 Art. 81
 Provisorische Pension
-1
 Solange
 die
 eidgenössische
@@ -1281,6 +1346,7 @@ Arbeitsunfähigkeit.
 ausbezahlt, in der Regel jedoch längstens während einem Jahr. Der
 Vorstand kann die Zahlung verlängern, wenn die IV in diesem Zeitraum
 noch keinen Entscheid gefällt hat.
+1
 
 28
 
@@ -1353,8 +1419,11 @@ der Betrag der Pension um 1 % pro volles Jahr, das diesen
 Altersunterschied von 15 Jahren übersteigt, gekürzt.
 2. Todesfallkapital
 Art. 86
+
 Anspruchsberechtigte und Höhe des Kapitals
+
 1 Hinterlässt der Versicherte oder Anspruchsberechtigte bei seinem Tod
+
 keinen Ehepartner mit Anspruch auf eine Pension, so zahlt die
 Pensionskasse den in Absatz 2 aufgeführten Personen ein Todesfallkapital,
 das dem zehnfachen Betrag der zum Zeitpunkt des Todes geleisteten
@@ -1388,8 +1457,11 @@ Alterspension, so hat jedes seiner Kinder sowie jedes Pflegekind, für
 dessen Unterhalt der Verstorbene aufkam, Anspruch auf eine
 Waisenpension.
 Art. 88
+
 Beginn und Ende des Anspruchs
+
 1 Die Waisenpension wird ab dem Monat ausbezahlt, ab dem der Lohn, die
+
 vom Arbeitgeber abgeschlossene Lohnausfallentschädigung oder die
 Pension des Verstorbenen nicht mehr ausbezahlt wird.
 2 Der Anspruch auf die Pension erlischt, wenn die Waise stirbt oder das 18.
@@ -1398,7 +1470,7 @@ Altersjahr, wenn das Kind eine Lehre oder ein Studium absolviert oder
 mindestens zu zwei Dritteln invalid und daher arbeitsunfähig ist.
 Art. 89
 Betrag
-1 Die jährliche Waisenpension beträgt einheitlich pro Waise 40% der
+Die jährliche Waisenpension beträgt einheitlich pro Waise 40% der
 maximalen einfachen AHV-Altersrente.
 2 Vollwaisen haben Anspruch auf eine doppelte Pension. Der Anspruch
 besteht ebenfalls für Waisen, deren Vater oder Mutter, sei es als
@@ -1411,6 +1483,7 @@ Waisenrente, so hat sie nur Anspruch auf die Differenz zwischen der von
 der Pensionskasse gewährten Pension und der genannten Rente.
 3 Die beim Inkrafttreten dieses Gesetzes laufenden Waisenpensionen
 werden gemäss Artikel 26 Abs. 1 der Teuerung angepasst.
+1
 
 31
 
@@ -1448,8 +1521,7 @@ müssen den gesamten Beitrag bezahlen (Anteil des Versicherten und des
 Arbeitgebers). Ihre Vorsorge richtet sich nach diesem Gesetz. Der
 Vorstand erlässt die Anwendungsbestimmungen.
 Art. 90a Pflicht des Arbeitgebers
-1 Der
-Arbeitgeber teilt die Adresse des Versicherten, dessen
+Der Arbeitgeber teilt die Adresse des Versicherten, dessen
 Dienstverhältnis aufgelöst wird, unverzüglich der Kasse mit. Gleichzeitig
 teilt er ihr mit, ob die Auflösung des Dienstverhältnisses oder die
 Änderung des Beschäftigungsgrades aus gesundheitlichen Gründen erfolgt
@@ -1458,6 +1530,8 @@ ist.
 verheiratet haben. Die Kasse berechnet die Austrittsleistung zum Zeitpunkt
 der Verheiratung, um in der Lage zu sein, im Falle einer Scheidung dem
 Gericht den Betrag mitteilen zu können.
+1
+
 32
 
 Pensionskasse des Staatspersonals – G
@@ -1469,7 +1543,8 @@ Art. 91
 Austrittsleistung
 a) Betrag
 1 Die Austrittsleistung entspricht dem Barwert der erworbenen Leistungen
-zum Zeitpunkt des Austritts. Sie wird nach dem Leistungsprimat berechnet.
+zum Zeitpunkt des Austritts. Sie wird nach dem Leistungsprimat
+berechnet.
 2 Die erworbenen Leistungen entsprechen der jährlichen Alterspension.
 Diese beträgt 1,6 % der aufgewerteten Summe der koordinierten Löhne
 zum Zeitpunkt des Austritts; die geleisteten Einkäufe werden
@@ -1516,7 +1591,6 @@ Pensionskasse des Staatspersonals – G
 
 Beim Übertritt von der Pensions-Vorsorgeregelung zur BVGVorsorgeregelung wird der gemäss Artikel 91 geschuldete Betrag in die
 BVG-Vorsorgeregelung überwiesen.
-
 Art. 93
 
 2. Barzahlung
@@ -1530,6 +1604,7 @@ beruflichen Vorsorge nicht mehr untersteht;
 c) die Austrittsleistung weniger als sein Jahresbeitrag beträgt.
 2 An verheiratete Anspruchsberechtigte ist die Barauszahlung nur zulässig,
 wenn der Ehegatte schriftlich zustimmt.
+
 Art. 94
 3. Informationspflicht
 1 Im Freizügigkeitsfall muss die Kasse dem Versicherten eine Abrechnung
@@ -1592,7 +1667,6 @@ Koordinationsbetrags.
 5 Ist der massgebende AHV-Lohn höher als die dreifache untere
 Lohngrenze gemäss BVG, so beträgt der koordinierte Lohn das Doppelte
 des Koordinationsbetrags.
-
 Art. 99
 b) Bei Verminderung des Lohnes
 Sinkt der massgebende AHV-Lohn vorübergehend wegen Krankheit,
@@ -1617,8 +1691,8 @@ a) Höhe
 1 Der Beitrag wird in Prozenten des koordinierten Lohnes festgelegt. Er
 wird zu gleichen Teilen auf den Versicherten und den Arbeitgeber
 aufgeteilt.
-2 Der Beitrag umfasst einen Sparbeitrag und einen Beitrag zur Deckung der
-Risiken und Verwaltungskosten.
+2 Der Beitrag umfasst einen Sparbeitrag und einen Beitrag zur Deckung
+der Risiken und Verwaltungskosten.
 3 Der Sparbeitrag entspricht der massgebenden Altersgutschrift gemäss
 BVG.
 4 Der Risiko- und Verwaltungskostenbeitrag beträgt 2,4 % des
@@ -1698,7 +1772,6 @@ Arbeitgebers
 1,2
 
 1,2
-
 36
 
 122.73.1
@@ -1826,7 +1899,7 @@ Zinssatz wird vom Vorstand festgelegt; er kann indessen nicht niedriger
 sein als der im BVG vorgesehene Zinssatz.
 2. Rente des überlebenden Ehegatten
 Art. 109 Bedingungen und Betrag
-1 Hinterlässt der Bezüger einer Altersrente bei seinem Tod einen
+Hinterlässt der Bezüger einer Altersrente bei seinem Tod einen
 überlebenden Ehegatten, so hat dieser Anspruch auf eine Rente von 60%
 der Altersrente, sofern er für ein oder mehrere Kinder aufkommen muss
 oder wenn er das 45. Altersjahr zurückgelegt hat und die Ehe mindestens
@@ -1835,6 +1908,8 @@ fünf Jahre gedauert hat.
 Anspruch auf eine einmalige Abfindung in der Höhe von drei Jahresrenten.
 3 Für den geschiedenen Ehegatten, dessen ehemaliger Ehegatte stirbt, ist
 Artikel 83 Abs. 3 sinngemäss anwendbar.
+1
+
 3. Pensionierten-Kinderrente
 Art. 110 Anspruchsberechtigter
 Der Bezüger einer Altersrente hat Anspruch auf eine Zusatzrente für jedes
@@ -1872,7 +1947,6 @@ Abs. 1 sinngemäss.
 Der Anspruch auf die Invalidenrente erlischt mit dem Tod des
 Anspruchsberechtigten, mit dem Wegfall der Invalidität oder im Monat, in
 dem der Invalide eine AHV-Altersrente bezieht.
-
 2
 
 Art. 114 Betrag
@@ -1907,8 +1981,12 @@ Invalidenrente gekürzt.
 19. KAPITEL
 Todesfall
 1. Rente des überlebenden Ehegatten
-Art. 117 Anspruchsberechtigter
+Art. 117
+
+Anspruchsberechtigter
+
 1 Der überlebende Ehegatte eines zum Zeitpunkt des Todes erwerbstätigen
+
 oder invaliden Versicherten hat Anspruch auf eine Rente, sofern er für ein
 oder mehrere Kinder aufkommen muss oder wenn er das 45. Altersjahr
 zurückgelegt und die Ehe mindestens 5 Jahre gedauert hat.
@@ -1953,14 +2031,20 @@ Stirbt ein Versicherter oder ein Bezüger einer Invaliden- oder Altersrente,
 so hat jedes seiner Kinder sowie jedes Pflegekind, für dessen Unterhalt der
 Verstorbene aufkam, Anspruch auf eine Waisenrente.
 Art. 121 Betrag, Beginn und Ende des Anspruchs
-1 Die Waisenrente betragt 20 % der vollen Invalidenrente oder der
+Die Waisenrente betragt 20 % der vollen Invalidenrente oder der
 Altersrente.
 2 Für den Beginn und das Ende des Anspruchs gilt Artikel 88 sinngemäss.
 Der Artikel 89 Abs. 2 gilt sinngemäss für die doppelte Waisenrente.
+1
+
 20. KAPITEL
 Austritt
-Art. 122 Austretender
+Art. 122
+
+Austretender
+
 1 Wird das Dienstverhältnis vor dem Pensionierungs-Mindestalter im Sinne
+
 des Gesetzes über das Dienstverhältnis des Staatspersonals oder vor einem
 Invaliditäts- oder Todesfall aufgelöst, so tritt der Versicherte aus der
 Pensionskasse aus. Er hat Anspruch auf eine Austrittsleistung.
@@ -2010,7 +2094,6 @@ Art. 127
 dieses Gesetzes der Pensions-Vorsorgeregelung angeschlossen waren,
 bleiben in dieser Vorsorgeregelung, es sei denn, sie stellten ein
 schriftliches Gesuch um Übertritt in die BVG-Vorsorgeregelung.
-
 43
 
 Pensionskasse des Staatspersonals – G
@@ -2022,7 +2105,9 @@ Pensionskasse des Staatspersonals – G
 für die Bildung eines Zusatzkapitals nach Artikel 59 verwendet.
 3 Besondere Fälle bleiben vorbehalten.
 Art. 127a Forderungen gegenüber dem Staat
+
 1 Die Herabsetzung der Forderung gegenüber dem Staat gemäss Artikel 18
+
 Abs. 1 Bst. a erfolgt, mit Ausnahme des Saldos, in Form halbjährlicher
 Rückzahlungen von 50 Millionen Franken, erstmals am 1. Januar 1998.
 2 Der technische Zinssatz gemäss Artikel 15 dieses Gesetzes ist während
