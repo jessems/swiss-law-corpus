@@ -1,26 +1,27 @@
 ---
 jurisdiction: "VD"
 number: "900.05"
-title: "LOI sur la promotion économique"
+title: "LOI sur l'appui au développement économique"
 lang: "fr"
-version: "2001-01-19"
-source: "https://www.lexfind.ch/tolv/120059/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/120079/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21738"
 format: "pdf"
 ---
 
-Adopté le 15.09.1999, entrée en vigueur le 30.11.1999 - Etat au 01.04.2004 (en vigueur)
+Adopté le 12.06.2007, entrée en vigueur le 01.01.2008 - Etat au 01.01.2008 (en vigueur)
 
 LOI
-sur la promotion économique
-(LPrE)
+sur l'appui au développement économique
+(LADE)
 
 900.05
 
-du 15 septembre 1999
+du 12 juin 2007
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
+vu l'article 58 de la Constitution du Canton de Vaud du 14 avril 2003 A
 vu le projet de loi présenté par le Conseil d'Etat
 décrète
 
@@ -28,332 +29,694 @@ Chapitre I
 
 Dispositions générales
 
+SECTION I
+
+BUT, PRINCIPES ET MESURES
+
 Art. 1
-Buts
+But
 1
-La présente loi a pour but de soutenir le développement de l'activité économique dans le canton, afin de préserver et de
-créer des emplois.
-2
-
-A cet effet, l'Etat met en place des conditions cadres favorisant le développement du tissu économique en respectant les
-principes du développement durable.
+La présente loi a pour but de soutenir la promotion et le développement économique du canton et des régions propres à
+maintenir ou créer de la valeur ajoutée.
 Art. 2
-Principes
 1
-L'Etat peut encourager la réalisation de projets générateurs de richesses et les efforts d'innovation et de diversification de
-l'économie privée. Il veille à ne pas créer des distorsions de concurrence.
-2
+L’Etat :
+a.
+b.
+c.
+d.
+e.
+f.
+g.
 
-Il favorise la collaboration et l'échange d'expériences entre les milieux économiques, administratifs et scientifiques, ainsi
-qu'avec d'autres cantons et régions.
-3
-
-Il assume la responsabilité de la promotion de la place économique vaudoise et s'assure de la collaboration des partenaires
-actifs dans ce domaine.
-4
-
-Aucun droit subjectif à des prestations de l'Etat ne peut être déduit directement de la présente loi.
+Principes
+s’assure que les principes du développement durable sont respectés ;
+privilégie un développement économique équilibré en veillant à réduire les disparités ;
+contribue à renforcer la vitalité et la compétitivité économique ;
+favorise la diversité des activités, la préservation et la création d’emplois ;
+favorise la collaboration, la coordination et l’échange d’expérience entre les milieux privés et publics au niveau
+régional, cantonal et supracantonal ;
+respecte les principes de subsidiarité et de proportionnalité ;
+veille à ne pas créer de distorsion de concurrence.
 
 Art. 3
-Politique économique
+Définitions
 1
-Le Conseil d'Etat définit la politique économique qu'il entend suivre.
+Au sens de la présente loi, on entend par :
+Promotion :ensemble des actions destinées à faire connaître les activités économiques vaudoises, dans leur contexte
+cantonal et supracantonal, dans un secteur spécifique ou de manière générale, ainsi que celles visant à valoriser l’image du
+canton sur le plan touristique et économique, notamment à l’égard des entreprises suisses ou étrangères souhaitant s’y
+implanter.
+Développement économique : ensemble des mutations positives ayant un impact direct ou indirect sur la production
+marchande ou non marchande de produits et de services.
+Valeur ajoutée :valeur de la production diminuée de la valeur des produits consommés pour leur fabrication ; elle est
+employée pour appréhender le développement d’un secteur économique ou d’un territoire.
+Structure interdépartementale : structure créée par le Conseil d’Etat, où sont représentés plusieurs départements, par
+exemple le Département en charge de l’économie (ci-après : le département) et celui en charge de l’aménagement du
+territoire A.
+Art. 4
+Mesures
+1
+L’Etat prend des mesures visant à :
+a.
+b.
+c.
+
+SECTION II
+
+promouvoir le canton ;
+valoriser les potentiels humains, économiques et territoriaux du canton et des régions ;
+encourager l’innovation ou la diversification de l’économie privée.
+
+AUTORITÉS D'OCTROI ET BÉNÉFICIAIRES
+
+Art. 5
+Autorités d'octroi des subventions
+1
+Les subventions sont accordées par projet ou annuellement par bénéficiaire :
+a.
+b.
+
+par le département ou la structure interdépartementale si le Conseil d’Etat en a décidé ainsi, jusqu’à un million
+de francs, avec compétence de délégation ;
+par le Conseil d’Etat au-delà d’un million de francs.
+
+900.05
+Art. 6
+Bénéficiaires
+1
+Peuvent bénéficier de subventions des personnes physiques ou morales, de droit privé ou de droit public.
 2
 
-Régulièrement, il fait procéder, par un organisme indépendant, à l'évaluation des effets et de l'efficacité des mesures prises
-en application de la présente législation dans un rapport qu'il met à disposition du Grand Conseil.
+La présente loi ne confère aucun droit à l’octroi d’une subvention.
+
+SECTION III
+
+POLITIQUE D'APPUI AU DÉVELOPPEMENT ÉCONOMIQUE
+
+Art. 7
+Elaboration
+1
+Le département élabore le projet de politique d’appui au développement économique en collaboration avec les
+départements et les milieux concernés au niveau régional, cantonal, et supracantonal.
+Art. 8
+Adoption
+1
+Le Conseil d’Etat arrête la politique d’appui au développement économique.
+2
+
+Il fait procéder régulièrement, par un organisme indépendant, à l’évaluation des effets et de l’efficacité des mesures prises
+en application de la présente loi.
 3
 
-Pour appuyer le Conseil d'Etat dans cette tâche, une commission est instituée sous la dénomination « Conseil économique
-».
+Au moins une fois par législature, il présente un rapport sur cette politique au Grand Conseil qui en prend acte.
+
 4
 
-La composition, les missions et les modalités de fonctionnement du Conseil économique sont fixées par le Conseil
-d'EtatA.
-Art. 4
-Autorité compétente
+Ce rapport contient notamment les constats et les enjeux, les résultats des évaluations, les axes stratégiques de
+développement et un programme d’actions.
+Art. 9
+Conseil économique
 1
-Le Département de l'économie (ci-après : le département) est chargé de la mise en oeuvre des mesures prévues par la
-présente loi et de ses règlements d'applicationA.
-Art. 4a 1
+Pour l’appuyer, le Conseil d’Etat institue une commission sous la dénomination de "Conseil économique".
+Art. 10
+Cadre d'intervention
 1
-
-Le département peut, par convention soumise à la ratification du Conseil d'Etat, confier l'exécution de certaines tâches de
-promotion économique endogène ou exogène à des personnes privées, physiques ou morales.
+Les mesures d’appui au développement économique s’appliquent dans le cadre de la politique arrêtée par le Conseil
+d’Etat.
 
 Chapitre II
 
-Aides financières
+Promotion économique du canton
 
-Art. 5
-Bénéficiaires
+Art. 11
+Organisme de promotion économique
 1
-L'Etat peut soutenir financièrement des entreprises ou des institutions nouvelles ou existantes dans les secteurs retenus
-dans le cadre de sa politique économique.
-Art. 6
-Aides : Forme
+Par organisme de promotion économique (ci-après : organisme de promotion) on entend toute personne morale composée
+notamment d’acteurs économiques ou de collectivités publiques, dont le but est de faire connaître les activités
+économiques, dans un secteur spécifique ou de manière générale, et de valoriser l’image du canton.
+Art. 12
+Reconnaissance des organismes de promotion
 1
-L'aide financière que peut allouer l'Etat revêt les formes suivantes :
-a. subventions,
-b. cautionnement et arrière cautionnement,
-c. participation au service de l'intérêt des crédits.
+Le Conseil d’Etat reconnaît les organismes de promotion actifs à l’échelle cantonale ou supracantonale lorsque ceux-ci :
+a.
+b.
+c.
 
-900.05
-
-L. promotion économique
-
-a) Subventions
-Art. 7
+assument des tâches de promotion ;
+sont dotés d’une organisation et d’une représentativité adéquates ;
+disposent d’une stratégie, préalablement validée par le département, comprenant un positionnement, une
+analyse des forces et des faiblesses, des objectifs, des axes stratégiques, un programme d’actions, un schéma
+d’organisation.
+2
+Le Conseil d’Etat peut confier des tâches spécifiques à ces organismes pour atteindre les objectifs fixés à l’article 4.
+Art. 13
+Aides à fonds perdu pour le fonctionnement
 1
-L'Etat peut accorder des subventions :
-1. à des institutions ou à des entreprises pour la réalisation de projets dans les domaines du transfert de technologie, du
-savoir-faire commercial et de la collaboration entre les milieux économiques, scientifiques et technologiques ;
-2. aux organes régionaux et vaudois de promotion économique, aux organismes sectoriels et à la coopérative vaudoise de
-cautionnement pour leurs frais de promotion et de fonctionnement ;
-3. aux entreprises pour le perfectionnement professionnel de leurs employés résidants en Suisse lorsque des filières de
-formation pointues n'ont pas encore été mises en place et que cette formation est indispensable au démarrage de
-nouvelles activités ;
-4. aux entreprises et institutions, pour financer des études de faisabilité ou de rentabilité de projets jugés d'importance
-prioritaire pour le développement économique du canton ;
-5. aux entreprises et institutions pour encourager l'étude de l'aménagement et de l'équipement d'immeubles en vue de leur
-affectation à des activités économiques jugées d'importance prioritaire pour le canton ;
-6. aux institutions pour des programmes ou des actions organisées par la Confédération ou sur le plan intercantonal en
-matière de promotion économique.
+L’autorité d’octroi peut accorder, par décision ou convention, une aide à fonds perdu aux organismes de promotion
+reconnus pour financer leur budget de fonctionnement.
 2
 
-Le montant annuel total des subventions que peut allouer le département figure à son budget.
-
-b) Cautionnements
-Art. 8
-1
-L'Etat peut garantir par voie de cautionnement des crédits octroyés pour la mise en oeuvre, le maintien ou le
-développement d'activités économiques.
-2
-
-L'Etat peut se porter arrière-caution pour les crédits octroyés par la coopérative vaudoise de cautionnement.
+L’aide à fonds perdu est annuelle. Elle peut être renouvelée. Elle est réexaminée au plus tard tous les 5 ans.
 
 3
 
-Le total des engagement de l'Etat par voie de cautionnement ou en arrière-caution ne peut pas dépasser le montant de
-l'enveloppe globale décidée par voie de décret par le Grand Conseil.
-c) Service d'intérêts
-Art. 9
-1
-L'Etat peut contribuer au service de l'intérêt des crédits octroyés pour la mise en oeuvre, le maintien ou le développement
-d'activités économiques.
-Art. 10
-Critères d'octroi et règlements d'application
-1
-Les critères d'octroi des aides font notamment référence:
-a. à la politique économique arrêtée par le Conseil d'Etat en vertu de l'article 3,
-b. au potentiel de création d'emplois stables,
-c. au respect des principes du développement durable,
-d. au respect des conventions collectives existantes dans la branche d'activité considérée.
-2
+Son montant est forfaitaire et tient notamment compte du budget de l’organisme de promotion et des tâches menées.
 
-Le Conseil d'Etat fixe dans le détail les conditions et les modalités d'octroi des mesures prévues par la présente loi dans les
-règlements d'applicationA.
+Art. 14
+Aides à fonds perdu pour la réalisation d'actions de promotion
+1
+L’autorité d’octroi peut accorder, par décision, une aide à fonds perdu pour la réalisation d’actions ponctuelles de
+promotion, notamment :
+a. l’organisation de rencontres ou de manifestations nationales et internationales ;
+b. la représentation des intérêts économiques des entreprises vaudoises à des événements ;
+c. la réalisation d’études spécifiques dans le domaine de la promotion.
+2
+Les actions ponctuelles de promotion doivent être coordonnées avec les stratégies des organismes de promotion validées
+par le département.
+3
+
+L’aide à fonds perdu s’élève au maximum à 50 pour cent du coût engendré par l’accomplissement économe et efficace de
+l’action de promotion.
+
+Développement économique
 
 Chapitre III
 
-Mise en oeuvre
+Valorisation des potentiels économiques et territoriaux du canton et des régions
 
-Art. 11
-Procédure
-1
-Toute demande d'aide est adressée au département, service de l'économie et du tourisme. Ce service fonctionne comme
-interlocuteur pour les besoins de la promotion économique et les entreprises.
-2
+SECTION I
+Sous-section I
 
-La forme de la demande d'aide, son contenu et les délais dans lesquels il doit être répondu au requérant sont fixés dans les
-règlements d'applicationA.
-Art. 12
-Autorité d'octroi
-1
-Les aides sont accordées :
-1. par le chef du département jusqu'à un million de francs, avec compétence de délégation ;
-2. par le Conseil d'Etat au-delà d'un million de francs.
-2
-
-Les décisions des autorités d'octroi sont définitives.
-
-Art. 13
-Renseignements et suivi des dossiers
-1
-Le requérant est tenu de fournir au département tout renseignement et document relatif à l'aide sollicitée et d'autoriser ses
-mandataires à faire de même.
-2
-
-Cette obligation persiste pendant toute la durée de l'aide et après la durée de l'aide, de manière que l'autorité compétente
-puisse effectuer des contrôles ou élucider les cas de restitution.
-Art. 14
-Information
-1
-Sous réserve des données dignes de protection, notamment les secrets de commerce et les secrets de fabrique, les
-informations relatives à l'application de la présente loi sont accessibles aux membres des commissions des finances et de
-gestion du Grand Conseil.
-
-Développement économique en général
+DÉVELOPPEMENT ÉCONOMIQUE RÉGIONAL
+En général
 
 900.05
 
 Art. 15
-Violation de l'obligation de renseigner, informations fallacieuses
+Organisme de développement économique régional
 1
-Lorsque le requérant ou le bénéficiaire de l'aide, ne fournit pas les renseignements requis, dissimule des faits, fournit des
-informations inexactes ou incomplètes ou qu'il tente d'induire le département en erreur, l'autorité d'octroi peut :
-a. refuser l'aide,
-b. révoquer sa décision et exiger la restitution partielle ou totale des prestations qui ont été fournies, avec intérêts et frais.
-Elle peut renoncer à exiger la restitution de l'aide si le bénéficiaire a pris, au vu de la décision, des mesures qui ne
-sauraient être annulées sans entraîner des pertes difficilement supportables.
-2
-
-La poursuite des infractions tombant sous le coup de la loi pénale est réservée.
-
+Par organisme de développement économique régional (ci-après : organisme régional) on entend toute personne morale
+composée de communes et éventuellement de privés, dont le but est de valoriser le potentiel économique et territorial de la
+région concernée.
 Art. 16
-Procédure de restitution
+Reconnaissance des organismes régionaux
 1
-Le principe, le montant et les modalités de restitution de l'aide font l'objet d'une décision prise par l'autorité d'octroi. Cette
-décision peut faire l'objet d'un recours au Conseil d'Etat.
-2
+Le Conseil d’Etat reconnaît les organismes régionaux lorsque ceux-ci :
+a.
 
-La décision définitive et exécutoire vaut titre de mainlevée au sens de l'article 80 de la loi fédérale sur la poursuite pour
-dettes et failliteA.
+assument des tâches de développement économique régional à une échelle géographique ou économique
+pertinente et rationnelle ;
+b. sont dotés d’une organisation et d’un personnel adéquats ;
+c. disposent d’une stratégie, préalablement validée par le département, comprenant un positionnement, une
+analyse des forces et des faiblesses, des objectifs, des axes stratégiques, un programme d’actions, un schéma
+d’organisation.
+2
+Le Conseil d’Etat peut confier des tâches spécifiques à ces organismes pour atteindre les objectifs fixés à l’article 4.
+Art. 17
+Aides à fonds perdu pour le fonctionnement
+1
+L’autorité d’octroi peut accorder, par décision ou convention, une aide à fonds perdu aux organismes régionaux reconnus
+pour leurs frais de fonctionnement, notamment pour :
+a.
+b.
+
+la mise en œuvre de leurs stratégies de développement économique ;
+la coordination des politiques publiques au niveau de leur région, avec les régions voisines et les
+organismes actifs au niveau cantonal.
+2
+L’aide à fonds perdu est annuelle. Elle peut être renouvelée. Elle est réexaminée au plus tard tous les 5 ans.
 3
 
-La restitution des prestations versées à tort peut être demandée dans les 5 ans qui suivent le moment où le département a
-eu connaissance du fait ouvrant le droit à la restitution et dans tous les cas dans les 10 ans dès le versement de la prestation.
-Art. 17
-Disposition finale
-1
-Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 27, chiffre 2,
-de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
-Entrée en vigueur: 30.11.1999.
+Son montant est forfaitaire et tient notamment compte de la capacité et de l’effort financiers des membres qui composent
+l’organisme régional, de la force de travail dont il dispose et des tâches menées.
 
-Historique des modifications (LPrE)
+Sous-section II
+
+Aides indirectes pour les activités économiques nouvelles
+
+Art. 18
+Modalités
+1
+Les organismes régionaux reconnus peuvent bénéficier d’une aide à fonds perdu pour soutenir le financement d’activités
+économiques nouvelles pour la région.
+2
+
+Les organismes régionaux ne peuvent financer ces activités au moyen de l’aide de l’Etat que dans la mesure prévue aux
+articles 23 et 24.
+3
+
+L’aide à fonds perdu fait l’objet d’une décision annuelle. Elle peut être renouvelée. Elle est réexaminée au plus tard tous
+les 5 ans.
+4
+
+Son montant tient notamment compte du budget, de la capacité et de l’effort financiers de l’organisme régional.
+
+Art. 19
+Conditions d'octroi
+1
+Les organismes régionaux reconnus participent au financement des activités économiques au sens de l’article 18 pour un
+montant au moins équivalent à l’aide cantonale.
+2
+
+Les organismes régionaux mettent en place une procédure d’octroi, de suivi et de contrôle qui doit être validée par le
+département préalablement à l’engagement de l’aide cantonale.
+3
+
+Ils transmettent au département un rapport annuel concernant l’octroi, le suivi et le contrôle de l’aide cantonale.
+
+SECTION II
+Sous-section I
+
+PROJETS RÉGIONAUX
+En général
+
+Art. 20
+Projet régional
+1
+Par projet régional on entend des études, des mesures organisationnelles, des manifestations et des infrastructures, qui
+contribuent à la réalisation de la stratégie de l’organisme régional et qui visent au moins l’un des objectifs suivants :
+a.
+b.
+c.
+d.
+e.
+f.
+
+identifier ou exploiter les potentiels économiques et territoriaux des régions ;
+augmenter l’attractivité des régions ;
+favoriser les implantations et le développement d’activités économiques dans les régions ;
+mettre à disposition des équipements de qualité ;
+développer et mettre en œuvre de nouveaux produits, équipements et canaux de distribution et de
+communication ;
+améliorer la qualité de prestations existantes ;
+
+900.05
+g.
+
+créer des structures d’organisation plus efficaces.
+
+Art. 21
+Préavis
+1
+Le projet régional fait l’objet d’un préavis motivé des organismes régionaux concernés.
+2
+
+Pour élaborer leurs préavis, les organismes prennent notamment en compte les stratégies validées des organismes de
+promotion.
+
+Sous-section II
+
+Subventionnement
+
+Art. 22
+Etudes
+1
+Des aides à fonds perdu ponctuelles et uniques peuvent être allouées pour les études à raison de 80 pour cent au plus du
+coût engendré par l’accomplissement économe et efficace du projet.
+Art. 23
+Mesures organisationnelles ou manifestations
+1
+Des aides à fonds perdu ponctuelles et uniques peuvent être allouées pour des mesures organisationnelles ou des
+manifestations, à raison de 50 pour cent au plus du coût engendré par l’accomplissement économe et efficace du projet.
+Art. 24
+Infrastructures
+1
+Des subventions pour l’achat, la réalisation, la rénovation et la transformation d’infrastructures, à l’exclusion de
+l’entretien courant, peuvent être accordées sous les formes suivantes :
+a.
+
+des prêts, avec ou sans intérêts, d’une durée maximale de 25ans, à raison de 50 pour cent au plus du coût
+engendré par l’accomplissement économe et efficace du projet ;
+b. des cautionnements de prêts de la Confédération ou par des tiers, d’une durée maximale de 25 ans, à raison
+de 50 pour cent au plus du coût engendré par l’accomplissement économe et efficace du projet.
+2
+Exceptionnellement, compte tenu des possibilités financières du bénéficiaire et de l’importance du projet pour le
+développement économique, des aides à fonds perdu pourront être octroyées, à raison de 50 pour cent au plus du coût
+engendré par l’accomplissement économe et efficace du projet.
+3
+
+Le cumul des subventions cantonales et fédérales ne peut excéder le 80 pour cent du coût engendré par l’accomplissement
+économe et efficace du projet.
+Art. 25
+Modalité de calcul
+1
+Le montant de la subvention tient notamment compte :
+a.
+b.
+c.
+d.
+e.
+
+de l’appréciation qualitative et quantitative du projet et du requérant ;
+de la situation financières du requérant ;
+de la viabilité économique du projet ;
+de l’intégration du projet dans le développement de la région ;
+de l’effort local.
+
+Art. 26
+Renonciation au remboursement
+1
+Lorsque le bénéficiaire de prêts se trouve dans une situation financière difficile qui pourrait engendrer une cessation
+d’activité, le Conseil d’Etat peut, sur demande, renoncer au remboursement de tout ou partie du montant des prêts.
+
+Chapitre IV
+
+Encouragement de l'innovation et de la diversification de l'économie privée
+
+SECTION I
+
+PRESTATIONS DE SERVICES AUX ENTREPRISES
+
+Art. 27
+Prestataire de services aux entreprises
+1
+Par prestataire de services aux entreprises (ci-après : prestataire de services) on entend des personnes morales à but non
+lucratif, qui appuient des entreprises notamment pour la recherche de financement, le transfert de technologie et la
+collaboration avec les Hautes écoles, la recherche ou la mise à disposition d’infrastructures et de locaux, les conseils et
+appuis divers, le cautionnement d’entreprises.
+Art. 28
+Reconnaissance des prestataires de services
+1
+Le département reconnaît les prestataires de services lorsque ceux-ci :
+a.
+b.
+c.
+
+sont dotés d’une organisation adéquate ;
+offrent des services de qualité à des entreprises n’ayant pas les ressources financières pour accéder aux
+prestations offertes sur le marché ;
+agissent dans le cadre d’une stratégie d’appui aux entreprises préalablement validée par le département.
+
+Art. 29
+Aides à fonds perdu pour le fonctionnement
+1
+L’autorité d’octroi peut accorder, par décision ou convention, une aide à fonds perdu aux prestataires de services reconnus
+pour leurs frais de fonctionnement.
+
+Développement économique
+2
+
+L’aide à fonds perdu est annuelle. Elle peut être renouvelée. Elle est réexaminée au plus tard tous les 5 ans.
+
+3
+
+Son montant tient notamment compte du budget et des tâches menées.
+
+900.05
+
+Art. 30
+Aides indirectes pour les prestations de services
+1
+Les prestataires de services peuvent bénéficier d’une aide à fonds perdu forfaitaire pour des prestations ponctuelles de
+services à des entreprises.
+2
+
+L’aide à fonds perdu fait l’objet d’une décision annuelle. Elle peut être renouvelée. Elle est réexaminée au plus tard tous
+les 5 ans.
+3
+
+Les modalités de fixation de l’aide forfaitaire sont fixées dans un règlement A.
+
+4
+
+Les prestataires de services mettent en place une procédure d’octroi, de suivi et de contrôle qui doit être validée par le
+département préalablement à l’engagement de l’aide cantonale.
+5
+
+Ils transmettent au département un rapport annuel concernant l’octroi, le suivi et le contrôle de l’aide à fonds perdu.
+
+SECTION II
+
+PROJET D'ENTREPRISES
+
+Art. 31
+Projet d'entreprises
+1
+Par projet d’entreprise on entend des études, des mandats, des formations, des participations à des événements et des
+investissements, dans les branches et activités économiques retenues dans le cadre de la politique d’appui au
+développement économique, qui visent l’un des objectifs suivants :
+a.
+b.
+c.
+d.
+
+réaliser un transfert de technologie ;
+acquérir un savoir-faire commercial ou technologique ;
+accéder à des marchés internationaux ;
+développer des moyens et équipements de production.
+
+Art. 32
+Aides à fonds perdu pour les études, mandats, formations, participations à des événements
+1
+Une aide à fonds perdu ponctuelle et unique peut être allouée pour des études, des mandats, des formations, des
+participations à des événements à raison de 50 pour cent au plus du coût engendré par l’accomplissement économe et
+efficace du projet.
+2
+
+L’aide à fonds perdu fait l’objet d’une décision.
+
+Art. 33
+
+Subventions pour les investissements
+a) cautionnement ou arrière-cautionnement
+1
+Un cautionnement ou un arrière-cautionnement, d’une durée maximale de 10 ans, peut être alloué pour des
+investissements à raison de 50 pour cent au plus des crédits octroyés, mais représentant au maximum un tiers du coût
+engendré par l’accomplissement économe et efficace du projet.
+2
+
+Le cautionnement ou arrière-cautionnement fait l’objet d’une décision.
+
+b) participation au service de l'intérêt
+Art. 34
+1
+Une participation au service de l’intérêt des crédits, d’une durée maximale de 6 ans, peut être allouée pour des
+investissements.
+2
+
+Le montant sur lequel la participation au service de l’intérêt des crédits est accordée s’élève au maximum à un tiers du
+coût engendré par l’accomplissement économe et efficace du projet.
+3
+
+La participation au service de l’intérêt s’élève au maximum à la moitié du taux du crédit.
+
+4
+
+La participation au service de l’intérêt des crédits fait l’objet d’une décision.
+
+Chapitre V
+
+Procédure
+
+Art. 35
+Instruction des dossiers
+1
+Le Service en charge de l’appui au développement économique A (ci-après : le service) assure l’instruction des dossiers.
+2
+
+Lorsqu’une demande est manifestement irrecevable ou infondée, le service est compétent pour décider de ne pas la
+soumettre à l’autorité d’octroi.
+Art. 36
+Obligation de renseigner
+1
+Le bénéficiaire d’une aide directe ou indirecte est tenu de fournir à l’autorité d’octroi toute information nécessaire au
+traitement de sa demande et au suivi de la subvention après l’octroi, telle que bilan, compte de profits et pertes, budget,
+étude de faisabilité, plan des objectifs et des besoins financiers, stratégie et planification pluriannuelle et d’autoriser ses
+mandataires à faire de même.
+
+900.05
+Art. 37
+Charges et conditions
+1
+L’octroi d’une subvention directe ou indirecte peut être assorti de charges et conditions, telles que l’exigence de garanties
+financières, des mesures qui favorisent la viabilité économique du projet, la non-distribution de dividendes, des
+regroupements ou réorganisations de structures.
+2
+
+L’octroi d’une subvention directe ou indirecte est conditionné au respect des conventions collectives de travail en vigueur
+ou, à défaut, des usages locaux et de branche en matière de conditions de travail.
+3
+
+L’octroi d’une subvention directe ou indirecte peut être assorti de charges et conditions environnementales, telles qu’un
+plan de mesures dans le domaine de la mobilité, de la gestion des déchets ou de l’optimisation des ressources naturelles et
+énergétiques.
+Art. 38
+Contrôle et suivi
+1
+L’autorité d’octroi est chargée du contrôle et du suivi des subventions.
+2
+
+Elle analyse les informations reçues du bénéficiaire afin notamment de :
+a.
+b.
+c.
+
+vérifier l’utilisation de la subvention ;
+s’assurer du respect des charges et conditions ;
+identifier les risques financiers pour l’Etat et le cas échéant mettre en place une procédure de gestion des
+risques ;
+d. disposer des données nécessaires à l’examen périodique des subventions prévu par la loi sur les subventions.
+3
+Lorsque l’autorité d’octroi est le Conseil d’Etat, il peut déléguer le contrôle et le suivi aux départements.
+
+Chapitre VI
+
+Dispositions financières
+
+Art. 39
+Montant maximal des engagements
+1
+Le total des engagements de l’Etat par voie de cautionnements ne peut pas dépasser le montant de 80 millions de francs.
+2
+
+Le total des engagements de l’Etat sous forme de prêts ne peut pas dépasser le montant de 220 millions de francs.
+
+3
+
+Le total des engagements de l’Etat par voie d’arrière-cautionnements ne peut pas dépasser le montant de 10 millions de
+francs.
+4
+
+Le Conseil d’Etat peut contingenter ces engagements sur la base de critères tenant compte du but et des principes de la loi.
+
+Art. 40
+Budget de l'Etat
+1
+Le montant annuel total des aides à fonds perdu que peuvent allouer les autorités d’octroi figure au budget du service.
+Art. 41
+Planification financière
+1
+Les engagements de l’Etat prévus aux articles 39 et 40 sont intégrés à la planification financière arrêtée conformément à
+la loi sur les finances A.
+2
+
+Le Grand Conseil adopte chaque année le montant maximum des engagements annuels prévus à l’article 39.
+
+Chapitre VII
+
+Dispositions finales et transitoires
+
+Art. 42
+Associations régionales
+1
+Les associations régionales existantes à l’entrée en vigueur de la présente loi sont reconnues en tant
+qu’organisme régional pendant une période de transition d’au plus cinq ans après l’entrée en vigueur de la loi.
+Art. 43
+Abrogation
+1
+Sont abrogés dès l’entrée en vigueur de la présente loi :
+a.
+b.
+
+la loi du 15 septembre 1999 sur la promotion économique ;
+la loi du 5 février 2002 d’application dans le Canton de Vaud de la loi fédérale du 21 mars 1997 sur l’aide aux
+investissements dans les régions de montagne ;
+c. la loi du 20 mai 1985 sur le développement régional ;
+d. la loi du 11 février 1970 sur le tourisme ;
+e. le décret du 11 novembre 1996 relatif à un crédit d’engagement pour la mise en œuvre et la promotion des
+pôles de développement économique ;
+f. le décret du 1 erjuin 1983 instituant une aide financière à la diversification ;
+g. le décret du 24 septembre 1996 accordant une aide financière aux Coopératives vaudoises de cautionnement.
+2
+Les subventions octroyées sous l’égide des lois et décrets abrogés sont régies par la présente loi à l’exception des
+arrière-cautionnements en faveur des engagements de la Coopérative Vaudoise de Cautionnement Hypothécaire qui sont
+régis par la loi cantonale du 9 septembre 1975 sur le logement.
+
+Développement économique
+
+900.05
+
+Art. 44
+Dispositions finales
+1
+Le Conseil d’Etat est chargé de l’exécution de la présente loi. Il en publiera le texte conformément à l’article 84, alinéa 1,
+lettre a) de la Constitution cantonale et en fixera, par voie d’arrêté, la date d’entrée en vigueur.
+
+Tableau des modifications ( LADE )
 
 900.05
 
 en vigueur
-Etat au 01.04.2004
+Etat au 01.01.2008
 
-lien vers arborescence systématique
-actes liés
-
-Loi sur la promotion économique (LPrE)
-lien vers acte en vigueur
-(RA/FAO 1999 483)
-
-du 15.09.1999
-EMPL :
-
-(RA/FAO 1999 483)
-
-Entrée en vigueur le 30.11.1999
-
-1er débat :
-
-2ème débat :
-
-3ème débat :
-
-05.05.1999 pm 524 10.5.1999 pm741, 11.5 am759, 12.5 am783,pm 816,835 07.09.1999 pm 2509, 2531 15.09.1999 am 3729, 3730
-Abrogé le 01.01.2008 par la loi du 12.06.2007 sur l'appui au développement économique (RSV 900.04)
+Loi sur l'appui au développement économique (LADE)
 
 900.05-01
 
-modif. en bloc le 31.10.2000
-
-(RA/FAO 2000 705)
-
-ev le 19.01.2001
-
-(RA/FAO 2000 705)
-
-EMPL :
-
-1er débat :
-
-2ème débat :
-
-03.10.2000 am 3204
-
-03.10.2000 am 3280, 3281
-
-31.10.2000 pm 3610
-
-Art.
-4a
-
-Alinéa(s)
-
-900.05-99
-lien vers version 99
-
-Art.
-
-Introduction
-
-acte abrogé le 12.06.2007
-
-Alinéa(s)
+du 12.06.2007
 
 (RA/FAO 29.06.2007)
-lien vers texte FAO
-
-historique article
 
 ev le 01.01.2008
 
 (RA/FAO 21.08.2007)
-lien vers texte FAO
 
-Tableau des commentaires (LPrE)
+modif. en
+
+(RA/FAO 20.05.2008)
+
+ev le 01.01.2009
+
+(RA/FAO 12.09.2008)
+
+bloc le 06.05.2008
+Actes liés
+Art.
+5
+
+Alinéa(s)
+2-3
+
+En vigueur le
+
+Etat
+Introduction
+
+historique article
+
+Tableau des commentaires (LADE)
 
 900.05
-actes liés
 lien vers acte en vigueur
 
-Loi sur la promotion économique (LPrE)
-du 15.09.1999
+Loi sur l'appui au développement économique (LADE)
+du 12.06.2007
+Préambule
+Comm. A :
+
 Art. 3
 
 lien vers article
 
 Comm. A :
 
-Art. 4
+Art. 30
+
+Règlement du 02.03.2005 sur le Conseil économique ( RSV 900.05.1)
 
 lien vers article
 
 Comm. A :
 
-Art. 10
+Art. 41
 
-Règlement du 02.03.2005 sur le Conseil économique (RSV 900.05.1)
-
-lien vers article
-
-Comm. A :
-
-Art. 16
-
-Règlement du 02.03.2005 sur le Conseil économique (RSV 900.05.1)
+Actuellement Département de l'économie
 
 lien vers article
 
 Comm. A :
 
-Art. 11
+Art. 35
 
-Règlement du 02.03.2005 sur le Conseil économique (RSV 900.05.1)
+Constitution du 14.04.2003 du Canton de Vaud ( RSV 101.01)
 
-Règlement du 02.03.2005 sur le Conseil économique (RSV 900.05.1)
+Actuellement Service de l'économie, du logement et du tourisme
 
 lien vers article
 
 Comm. A :
 
-Loi fédérale du 11.04.1889 sur la poursuite pour dettes et faillite (RS 281.1)
+Loi du 20.09.2005 sur les finances ( RSV 610.11)
 
 en vigueur
