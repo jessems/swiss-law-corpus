@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.25"
 title: "Gesetz über die Entschädigung der nebenamtlichen Behördenmitglieder"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/113506/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/113510/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20961"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ BGS 154.21
 2)
 
 1
-2. A. – 1. 8. 2007 – 2
+2. A. – 10. 4. 2008 – 4
 
 154.25
 II. Entschädigungen für die einzelnen Tätigkeiten
@@ -63,27 +63,28 @@ das Präsidium
 Fr. 307.–
 die Mitglieder
 Fr. 184.–.
-
-§ 52)
+§ 53)
 Kantonsrätliche Kommissionen
 1
-Für Sitzungen von kantonsrätlichen Kommissionen beziehen pro Halbtag:
-das Präsidium
-Fr. 307.–
-die Mitglieder
-Fr. 184.–.
+Für Sitzungen und Visitationen von kantonsrätlichen Kommissionen
+werden folgende Entschädigungen ausbezahlt:
+a) die Präsidien und die Mitglieder für Sitzungen bis zu 2 Stunden
+beziehen Fr. 104.–, darüber hinaus Fr. 26.– pro halbe Stunde;
+b) Sitzungen vor und nach Kantonsratssitzungen werden pro halbe Stunde
+gemäss den Ansätzen von Bst. a) entschädigt.
 2
-Für die Ausarbeitung von Kommissionsberichten sowie für besondere
-Aufträge, soweit es sich nicht um amtliche Missionen handelt, werden pro
-Stunde Fr. 86.– vergütet.
-
+Für das Präsidium aller Kommissionen beträgt die Vergütung für Vorund Nachbereitung Fr. 43.– pro halbe Stunde nach effektivem Zeitaufwand.
+3
+Für die Mitglieder aller Kommissionen beträgt die Vergütung für Vorund Nachbereitung Fr. 26.– pro halbe Stunde nach Zeitaufwand. Das Kommissionspräsidium hat den Zeitaufwand zu genehmigen und gegebenenfalls
+zu kürzen.
+SR 171.21 und 171.211
+Fassung gemäss Änderung durch § 74 Abs. 2 lit. f) Personalgesetz vom 1. Sept. 1994 (GS 24, 535).
+3)
+Fassung gemäss Änderung vom 31. Jan. 2008 (GS 29, 691); in Kraft am 1. Jan. 2008.
 1)
 2)
 
 2
-
-SR 171.21 und 171.211
-Fassung gemäss Änderung durch § 74 Abs. 2 lit. f) Personalgesetz vom 1. Sept. 1994 (GS 24, 535).
 
 154.25
 C. Nebenamtliche Mitglieder der Gerichte
@@ -132,7 +133,7 @@ Die Entschädigungen basieren auf einem Landesindex der Konsumentenpreise von 10
 Fassung gemäss Änderung durch § 74 Abs. 2 lit. f) Personalgesetz vom 1. Sept. 1994 (GS 24, 535).
 
 3
-2. A. – 1. 8. 2007 – 2
+2. A. – 10. 4. 2008 – 4
 
 154.25
 2
@@ -213,7 +214,7 @@ Die Witwe eines ehemaligen, vor dem 1. Januar 1983 aus dem Amte ausgeschiedenen 
 a) im Falle des Todes eines amtierenden Regierungsrates die Hälfte desjenigen Ruhegehaltes, das der Verstorbene bei zurückgelegtem 20. Amtsjahr
 erhalten hätte;
 5
-2. A. – 1. 8. 2007 – 2
+2. A. – 10. 4. 2008 – 4
 
 154.25
 b) im Falle des Todes eines aus dem Amte ausgeschiedenen Regierungsrates
@@ -284,4 +285,4 @@ GS 23, 773
 2)
 
 7
-2. A. – 1. 8. 2007 – 2
+2. A. – 10. 4. 2008 – 4
