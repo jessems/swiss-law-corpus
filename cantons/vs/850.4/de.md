@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.4"
 title: "Jugendgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/95442/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/95445/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18878"
 format: "pdf"
 ---
@@ -95,8 +95,7 @@ a) die Bezeichnung der Bedürfnisse der Jugend, die Bestimmung von konkreten Zie
 Jugendpolitik;
 b) das Unterstützen von ausserschulischen Aktivitäten unter Förderung der
 Verantwortung, der Sozialisierung, der Autonomie und des Wohlbefindens;
-c) die Förderung des Dialogs zwischen der Jugend und den öffentlichen
-Gemeinschaften.
+c) die Förderung des Dialogs zwischen der Jugend und den öffentlichen Gemeinschaften.
 
 850.4
 -3Art. 8
@@ -509,15 +508,20 @@ Die Beteiligung des Kantons an den Betriebs- und Investitionskosten sowie
 die Aufteilung der Kosten für die Unterbringung von Kindern in sozialpädagogischen Einrichtungen werden mittels Verordnung des Staatsrates geregelt.
 
 6. Kapitel: Spezialisierte Leistungen
-Art. 48
+Art. 482
 Aufgaben des Departements
 1
 Wenn die psychosoziale Entwicklung eines Kindes gestört oder gefährdet ist,
-bietet das Departement ambulante spezialisierte Leistungen in Form von Erziehungsberatung, Schulpsychologie oder Kinder-/Jugendpsychiatrie an.
+bietet das Departement entweder selbst oder über private, halbprivate oder
+öffentliche Organisationen oder Leistungsträger ambulante spezialisierte Leistungen in Form von Erziehungsberatung, Schulpsychologie, Logopädie, Psychomotorik oder Kinder-/Jugendpsychiatrie an. Diese Aufgaben werden im
+Rahmen der Finanzkompetenzen des Departements mittels Leistungsaufträgen
+erfüllt.
 2
 Wenn die frühkindliche Entwicklung durch eine Behinderung beeinträchtigt
-ist oder die Gefahr dazu besteht, bietet das Departement heilpädagogische
-Leistungen im Rahmen der Frühberatung an.
+ist oder die Gefahr dazu besteht, bietet das Departement entweder selbst oder
+über private, halbprivate oder öffentliche Organisationen oder Leistungsträger
+heilpädagogische Leistungen im Rahmen der Frühberatung an. Diese Aufgaben werden im Rahmen der Finanzkompetenzen des Departements mittels
+Leistungsaufträgen erfüllt.
 3
 In enger Zusammenarbeit mit den Eltern richten sich diese Leistungen an die
 Kinder und / oder ihr Umfeld.
@@ -544,7 +548,10 @@ Der zuständige Dienst befasst sich mit der Erziehungsberatung, Schulpsychologie
 2
 Sein Auftrag beinhaltet Prävention, Abklärungen, Behandlungen und das
 Erstellen von Gutachten.
-3
+
+850.4
+- 12 3
+
 Er kann Leistungen auch über das Mündigkeitsalter hinaus erbringen, sofern
 die jungen Menschen noch in Ausbildung sind.
 4
@@ -552,9 +559,7 @@ Er erbringt zudem Leistungen:
 a) für die Eltern und Elternvereinigungen;
 b) für die Schulbehörden und die Lehrerschaft, sowohl auf kommunaler als
 auch auf kantonaler Ebene;
-
-850.4
-- 12 c) für die Gesundheitsfachleute;
+c) für die Gesundheitsfachleute;
 d) für die Gerichts- und Vormundschaftsbehörden;
 e) für private oder öffentliche spezialisierte Organisationen, Einrichtungen
 und Dienste.
@@ -576,13 +581,9 @@ Das zuständige Amt bietet heilpädagogische Früherziehung an. Darunter versteh
 erbracht werden, deren Entwicklung aufgrund einer Behinderung eingeschränkt oder gefährdet ist. Diese Massnahmen können von der Geburt bis zur
 Integration des Kindes in eine angemessene Schulstufe erfolgen. Die heilpädagogische Frühberatung beinhaltet ebenfalls die Beratung und Unterstützung
 der Eltern sowie anderer Erziehungsverantwortlicher, denen das Kind anvertraut wurde.
-Art. 52
-Organisation der heilpädagogischen Frühberatung
-Der Staatsrat legt mittels Verordnung die Organisation der heilpädagogischen
-Frühberatung im Kanton fest; namentlich nennt er die Voraussetzungen zur
-Ausübung der heilpädagogischen Frühberatung als private Tätigkeit und die
-Finanzierung von Behandlungsfällen, die nicht durch eine Sozialversicherung
-abgedeckt sind.
+Art. 522
+Organisation
+Der Staatsrat legt die Organisation der heilpädagogischen Frühberatung im Kanton auf dem Verordnungswege fest.
 
 7. Kapitel: Verschiedene Bestimmungen
 Art. 53
@@ -596,12 +597,12 @@ Meldepflicht
 Jede Person, die in Ausübung ihres Berufs, aufgrund eines Auftrags oder
 einer Funktion in Verbindung mit Kindern, sei es hauptberuflich, nebenberuflich oder aushilfsweise, Kenntnis hat von einer Situation, welche die Entwicklung eines Kindes gefährdet und nicht selber Abhilfe schaffen kann, muss
 ihren Vorgesetzten oder bei dessen Abwesenheit die Vormundschaftsbehörde
-benachrichtigen.
-2
-Falls eine Meldung beim Vorgesetzten erfolgt, ist dieser gehalten, unverzüglich zu handeln, insbesondere um die Gefahrensituation zu beenden, um alle
 
 850.4
-- 13 notwendigen Massnahmen im Interesse des Kindes zu treffen und um Beweise
+- 13 benachrichtigen.
+2
+Falls eine Meldung beim Vorgesetzten erfolgt, ist dieser gehalten, unverzüglich zu handeln, insbesondere um die Gefahrensituation zu beenden, um alle
+notwendigen Massnahmen im Interesse des Kindes zu treffen und um Beweise
 zu sichern.
 3
 Strafbare Handlungen, die von Amtes wegen geahndet werden, sind dem
@@ -646,15 +647,14 @@ und anderen Medienerzeugnissen festzulegen;
 c) die Koordination mit den Verfügungen anderer Kantone.
 2
 Der Staatsrat hält in einem Reglement die Befugnisse und die Funktionsweise dieser Kommission sowie die Durchführung der Kontrollen fest.
-Art. 58
+
+850.4
+- 14 Art. 58
 Mitwirkung der Behörde
 1
 Das zuständige Amt kann im Rahmen der Ausübung seiner Aufgaben, und
 wenn das Kindeswohl ernsthaft bedroht ist, die Unterstützung der Polizei anfordern.
-
-850.4
-- 14 2
-
+2
 Die kantonalen und kommunalen Verwaltungsdienste, die Schulbehörden
 sowie die Mitarbeiter der privaten und halbprivaten Einrichtungen, die sich
 um Kinder kümmern, sind ebenfalls gehalten, das zuständige Amt zu unterstützen.
@@ -672,14 +672,29 @@ Gebühren
 Das Departement kann für seine Leistungen Gebühren verlangen. Der Staatsrat legt in einem Beschluss die Beträge fest.
 
 8. Kapitel: Schlussbestimmungen
-Art. 61
+Art. 612
 Übergangsbestimmungen
-Die im Zeitpunkt der Inkrafttretung des vorliegenden Gesetzes hängigen Verfahren werden nach neuem Recht weitergeführt.
+1
+Die im Zeitpunkt der Inkrafttretung des vorliegenden Gesetzes hängigen
+Verfahren werden nach neuem Recht weitergeführt.
+2
+Auf der Grundlage von Artikel 197 Ziffer 2 der Bundesverfassung (Übergangsbestimmungen zur NFA) übernimmt der Kanton ab Inkrafttreten des
+Bundesbeschlusses vom 3. Oktober 2003 über die NFA die bisherigen Leistungen der Invalidenversicherung an die Sonderschulung (einschliesslich der heilpädagogischen Früherziehung gemäss Art. 19 IVG), bis das kantonale Sonderschulkonzept nach Anhörung der betroffenen Berufskreise genehmigt sein wird,
+mindestens jedoch während drei Jahren.
+3
+Diese Übergangsbestimmung ist anwendbar auf die konkreten Bestimmungen des Bundesgesetzes über die Invalidenversicherung vom 19. Juni 1959 in
+seiner am 31. Dezember 2007 in Kraft stehenden Fassung (Art. 19, 73 Abs. 1
+und 2 Bst. a IVG). Was die Modalitäten betrifft, ist der Anspruch auf das
+Grundangebot im Bereich der Spezialpädagogie in Bezug auf Quantität und
+Qualität der Leistungen analog zum Bundesrecht, das bis zur Einführung der
+vorliegenden Übergangsbestimmung galt, garantiert.
 Art. 62
 Vollstreckungsbestimmungen
 Der Staatsrat erlässt alle notwendigen Bestimmungen, um eine einheitliche
 Anwendung des vorliegenden Gesetzes zu gewährleisten.
-Art. 63
+
+850.4
+- 15 Art. 63
 Aufhebung und Änderung von Gesetzen
 Alle im Widerspruch zum vorliegenden Gesetz stehenden Bestimmungen sind
 aufgehoben, namentlich:
@@ -696,23 +711,22 @@ So angenommen in zweiter Lesung im Grossen Rate, zu Sitten, den 11. Mai
 2000.
 Der Präsident des Grossen Rates: Yves-Gérard Rebord
 Die Schriftführer: Hans-Peter Constantin, Madeleine Mayor
-
-850.4
-- 15 Titel und Än derungen
-
-Publikation
-
-In Kraft
-
+Titel und Änderungen
 Jugendgesetz vom 11. Mai 2000
 1
 Änderung vom 14. September 2006: n.W.: Präambel; Art. 20
+2
+Änderung vom 13. September 2007: n.W.: Art. 48,
+52, 61, (gültig bis 31.12.2010)
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
-GS/VS 2000, 1
-
-1.1.2001
-
-Abl. Nr. 38/2006
+Publikation
+In Kraft
+GS/VS 2000, 1 1.1.2001
+GS/VS 2006, 48
 
 1.1.2007
+
+Abl. Nr. 52/2007
+
+1.1.2008
