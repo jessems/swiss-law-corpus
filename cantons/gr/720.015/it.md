@@ -1,139 +1,111 @@
 ---
 jurisdiction: "GR"
 number: "720.015"
-title: "Ausführungsbestimmungen zum Steuergesetz für den Kanton Graubünden"
+title: "Ausführungsbestimmungen zur Steuergesetzgebung"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/43092/it"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/43100/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8081"
 format: "pdf"
 ---
 
-720.015 Disposizioni esecutive della legge sulle imposte per il Cantone dei Grigioni
-emanate dal Governo il 13 febbraio 2001
-in virtù dell'art. 72 cpv. 3 della legge federale sull'armonizzazione delle imposte dirette dei Cantoni e dei Comuni 1 ,
-dell'ordinanza del Consiglio federale sul computo globale d'imposta del 22 agosto 1967 2 , dell‘ordinanza del Consiglio
-federale concernente la convenzione svizzero-americana di doppia imposizione del 2 ottobre 1996 3 , dell'art. 22 cpv. 2,
-art. 32 lett. c, art. 35 cpv. 2, art. 71, art. 81 lett. d, art. 105e e art. 186 della legge sulle imposte per il Cantone dei
-Grigioni 4 nonché dell'art. 44 cpv. 2, art. 45 cpv. 2 art. 46 cpv. 3 dell'ordinanza d'esecuzione della legge sulle imposte
-per il Cantone dei Grigioni 5
+720.015 Disposizioni esecutive della legislazione sulle imposte (DELIG)
+emanate dal Governo il 27 novembre 2007
+visti l'art. 182 cpv. 4 della legge federale del 14 dicembre 1990 sull'imposta federale diretta (LIFD)1 , nonché l'art. 72 cpv.
+3 della legge federale del 14 dicembre 1990 sull'armonizzazione delle imposte dirette dei Cantoni e dei Comuni (LAID) 2 ,
+nonché l'art. 73 cpv. 1 della legge federale del 13 ottobre 1965 sull'imposta preventiva (LIP) 3 , nonché l'art. 15
+dell'ordinanza del Consiglio federale del 22 agosto 1967 sul computo globale d'imposta 4 , nonché l'ordinanza del
+Consiglio federale del 2 ottobre 1996 concernente la convenzione svizzero-americana di doppia imposizione 5 , nonché
+l'art. 45 cpv. 1 della Costituzione del Cantone dei Grigioni del 18 maggio 2003 / 14 settembre 2003 6
 I.
 
-Adeguamento alla legge sull'armonizzazione (LAID) 6
+Le imposte delle persone fisiche
 
 1.
 
-…7
+ASSOGGETTAMENTO
 
 Art.
 
-18
+1
 
+I. Fattori fiscali del figlio (art. 10 cpv. 6 LIG)
+
+In caso di contribuenti tassati separatamente con autorità parentale congiunta, i fattori fiscali del figlio ai sensi
+dell'articolo 10 capoverso 5 LIG 7 vengono assegnati al titolare dell'autorità parentale a cui viene concesso lo sgravio
+conformemente all'articolo 39 capoverso 3 LIG.
 Art.
 
-2 9
+2
+
+II. Unioni di persone
+
+Le unioni di persone senza personalità giuridica che secondo l'articolo 11 capoverso 2 LIG 8 vengono tassate come un
+tutto sono assoggettate all'obbligo fiscale nel luogo della sede, dell'amministrazione effettiva o dell'ultimo domicilio del
+testatore.
 
 2.
-
-… 10
-
 Art.
 
-3 11
+IMPOSTA SUL REDDITO
+3
 
+I. Sostanza commerciale
+1. Utili in capitale (art. 18 cpv. 2 LIG)
+
+1 In mancanza di libri contabili viene considerato valore dell'imposta sul reddito il prezzo di costo, dedotti gli
+
+ammortamenti presumibilmente considerati nelle precedenti tassazioni.
+2 Se il valore dell'imposta sul reddito è stato ridotto precedentemente in occasione di un risanamento, per calcolare l'utile
+
+in capitale esso può essere aumentato nella misura della precedente perdita subita dal contribuente e legata al
+risanamento.
 Art.
 
-4 12
+4
 
+2. Sostanza fissa necessaria all'azienda
+
+L'articolo 18 capoverso 3 LIG 9 si applica anche agli oggetti della sostanza commerciale, che al giorno del prelevamento
+privato servono all'investimento di capitale, ma che in una data antecedente servivano all'impresa quale sostanza fissa
+necessaria all'azienda.
 Art.
 
-5 13
+5
 
-Art.
-
-6 14
-
-Art.
-
-7 15
-
-Art.
-
-8 16
-
-Art.
-
-9 17
-
-3.
-Art.
-
-4.
-Art.
-
-5.
-Art.
-II.
-Art.
-
-… 18
-10 19
-
-… 20
-10a 21
-
-DISPOSIZIONI PENALI 22
-10b 23
-Autorità parentale in comune (art. 10 cpv. 6 LIG)
-11
-
-Autorità parentale in comune: contribuenti tassati separatamente
-
-1 La deduzione ai sensi dell'articolo 10 capoverso 2 (tariffa per coniugi) rispettivamente dell'articolo 10 capoverso 3
-
-(tariffa per concubini) della legge è concessa al contribuente cui spetta la deduzione per i figli giusta l'articolo 28 lettera
-d) della legge.
-2 I fattori fiscali del figlio ai sensi dell'articolo 10 capoverso 5 della legge sono aggiunti al genitore cui spetta la deduzione
-
-per i figli giusta l'articolo 38 lettera d) della legge.
-
-III.
-Art.
-
-Deduzione per sottoutilizzazione (art. 22 cpv. 2 LIG)
-12
-
-Concetto
+II. Deduzione per sottoutilizzazione (art. 22 cpv. 3 LIG)
+1. Definizione
 
 1 Il valore locativo proprio per un immobile palesemente sottoutilizzato viene ridotto proporzionalmente.
-2 La deduzione per sottoutilizzazione può essere concessa unicamente per l'immobile abitato in modo stabile dal
+2 La deduzione per sottoutilizzazione può essere concessa unicamente per l'immobile al domicilio abitato in modo
 
-contribuente stesso.
-3 Un immobile è palesemente sottoutilizzato soltanto se durante l'intero anno uno o più locali non vengono usufruiti né
+permanente dal contribuente stesso.
+3 Un immobile è palesemente sottoutilizzato se durante l'intero anno uno o più locali non vengono usufruiti né quale
 
-quale camera da letto, soggiorno, locale di lavoro, locale per i passatempi né quale camera per gli ospiti o in altro modo.
-4 Con la deduzione per sottoutilizzazione si tiene conto unicamente di una sottoutilizzazione spaziale ma non temporale.
+camera da letto, soggiorno, locale di lavoro, locale per i passatempi, né quale camera per gli ospiti o in altro modo.
+4 Con la deduzione per sottoutilizzazione si tiene conto unicamente di una sottoutilizzazione spaziale, ma non temporale.
 
 Art.
 
-13
+6
 
-Persone aventi diritto
+2. Persone aventi diritto
 
 1 La deduzione per sottoutilizzazione può essere concessa unicamente a quei contribuenti che dispongono
 
-involontariamente di un immobile troppo esteso.
-2 Chiunque acquista un immobile con una pluralità di locali e lo abita da solo o con il suo partner, non può avanzare la
+involontariamente di un immobile troppo grande.
+2 Chiunque acquista un immobile con una pluralità di locali e lo abita da solo o con il suo partner, non può far valere la
 
 pretesa di una deduzione per sottoutilizzazione.
+
 3 Non si può parlare di una palese sottoutilizzazione se un contribuente solo dispone di un'abitazione di quattro locali e
 
-una copia sola di un'abitazione di cinque locali.
+una coppia sola di un'abitazione di cinque locali.
 Art.
 
-14
+7
 
-Spese di conseguimento
+3. Spese di conseguimento
 
 1 La deduzione per sottoutilizzazione non porta a una riduzione degli interessi passivi detraibili.
 2 Le spese effettive per la manutenzione dell'immobile vengono ridotte proporzionalmente. Per il calcolo delle spese
@@ -141,254 +113,311 @@ Spese di conseguimento
 forfettarie per la manutenzione si parte dal rimanente valore locativo proprio.
 Art.
 
-15
+8
 
-Calcolo
+4. Calcolo
 
 1 Per il calcolo della deduzione per sottoutilizzazione va tenuta in considerazione la circostanza, per cui i locali accessori
 
-(cucina, bagno, WC, cantina, solaio ecc.) non fanno stato quali locali e di regola i locali minori non vengono più utilizzati.
+(cucina, bagno, WC, cantina, solaio, ecc.) non sono considerati locali e di regola i locali di dimensioni inferiori non
+vengono più utilizzati.
 2 La deduzione per sottoutilizzazione va calcolata sulla base del valore locativo dei locali d'abitazione senza il garage.
 3 La deduzione per sottoutilizzazione può essere concessa soltanto se il valore locativo proprio è effettivamente tassato.
 
 Qualora il valore locativo proprio sia neutralizzato tramite la deduzione di interessi passivi e di spese di manutenzione,
-non può essere avanzata la pretesa di una deduzione per sottoutilizzazione.
-4 Di regola la deduzione per sottoutilizzazione deve essere calcolata giusta la seguente formula:
+non può essere fatta valere la pretesa di una deduzione per sottoutilizzazione.
+4 Di regola la deduzione per sottoutilizzazione deve essere calcolata secondo la seguente formula:
 
-valore locativo senza il garage x numero dei locali inutilizzati
-–––––––––––––––––––––––––––––––––––––––––––––––––––––
+Deduzione =
+
+valore locativo senza garage x numero dei locali inutilizzati
+–––––––––––––––––––––––––––––––––––––––––––––––
 numero dei locali + 2 o 3 (locali accessori)
 
-deduzione =
-
-5 In linea di massima per appartamenti trova applicazione il fattore 2, per case monofamiliari il fattore 3.
-
+In linea di massima per appartamenti si applica il fattore 2, per case monofamiliari il fattore 3.
 Art.
 
-16
+9
 
-Onere della prova
+5. Onere della prova
 
-1 La sottoutilizzazione di un immobile costituisce un fatto che porta a riduzione dell'imposta, il quale deve essere provato
+1 La sottoutilizzazione di un immobile costituisce un fatto che porta a una riduzione dell'imposta, il quale deve essere
 
-dal contribuente.
+provato dal contribuente.
 2 Se l'autorità di tassazione rende impossibile la verifica della sottoutilizzazione, non può essere concessa una
 
 deduzione per sottoutilizzazione.
-IV.
 Art.
 
-Spese di conseguimento: gettoni di presenza (art. 31 cpv. 2 LIG)
-17 24
+10
 
-Gettoni di presenza
+III. Riduzione del valore locativo proprio (art. 22 cpv. 3 LIG)
 
-1 Per attività accessorie nell'interesse della collettività, a decorrere dal periodo fiscale 2006 fa stato la seguente
+Il valore locativo proprio ai sensi dell'articolo 22 capoverso 3 LIG 10 può ammontare al massimo al 30 percento delle
+entrate in contanti.
+Art.
 
-normativa:
+11
+
+IV. Gettoni di presenza (art. 31 cpv. 2 LIG)
+
+Per attività accessorie nell'interesse della collettività, a decorrere dal periodo fiscale 2008 fa stato la seguente normativa:
 a)
 
-i gettoni di presenza e le entrate analoghe di complessivamente 700 franchi per anno civile sono esenti da imposte;
+i gettoni di presenza e le entrate analoghe di complessivamente 1 000 franchi per anno civile sono esenti da
+imposte;
 
 b)
 
-per importi superiori il 50 percento, tuttavia al massimo 700 franchi, fa stato quale spesa di conseguimento
-forfettaria. Spese di conseguimento superiori devono essere complessivamente comprovate.
+per importi superiori fa stato il 50 percento, tuttavia al massimo 1 000 franchi quale spesa di conseguimento
+forfettaria. Spese di conseguimento superiori devono essere comprovate nell'insieme.
 
-V.
 Art.
 
-Riserve per spese di ricerca e di sviluppo (art. 32 lett. c ed art. 81 lett. d LIG)
-18
+12
 
-Possono essere costituite riserve per la ricerca e lo sviluppo soltanto se si riferiscono a progetti o prodotti concreti.
-L‘impresa deve dimostrare che i relativi esborsi avvengono in un arco di tempo di circa cinque anni.
+V. Riserve per spese di ricerca e di sviluppo
+1. Principio
+
+Possono essere costituite riserve per la ricerca e lo sviluppo ai sensi dell'articolo 32 capoverso 1 lettera c,
+rispettivamente dell'articolo 81 capoverso 1 lettera d LIG 11 soltanto se si riferiscono a progetti o prodotti concreti.
+L'impresa deve comprovare che i relativi esborsi avvengono in un arco di tempo di circa cinque anni.
 Art.
 
-19
+13
 
-Entità
+2. Entità
 
 Le riserve non devono superare annualmente il 10 percento dell'utile imponibile (prima della deduzione della riserva) e
 nel complesso l'importo di un milione di franchi.
 Art.
 
-20
+14
 
-Scioglimento
+3. Scioglimento
 
 1 Le riserve devono essere sciolte con ripercussioni sul conto economico, se entro il citato periodo di tempo non vengono
 
 sostenute spese per la ricerca e lo sviluppo.
-2 Le spese di ricerca e sviluppo per prodotti o progetti, per i quali è stata costituita una riserva, devono essere
+2 Le spese di ricerca e sviluppo per prodotti o progetti per i quali è stata costituita una riserva devono essere
 
-contabilizzate a carico della riserva e non devono andare a gravare il dispendio.
-VI.
-
-Manutenzione di immobili (art. 35 cpv. 2 LIG)
-
+contabilizzate a carico della riserva e non devono essere aggiunte al dispendio.
 Art.
 
-21
+15
 
-Deduzione globale (forfettaria)
+VI. Sostituzioni di beni
 
-Per la deduzione di spese di amministrazione e manutenzione di immobili privati sovraedificati la deduzione globale
+1 Su domanda motivata, il periodo di due anni per l'ammortamento del bene sostituito ai sensi dell'articolo 33 capoverso
+
+3, rispettivamente dell'articolo 84 capoverso 3 LIG 12 può essere esteso per un ulteriore anno. L'autorità di tassazione
+deve decidere in merito entro 60 giorni. Il risultato deve essere comunicato con una decisione, contro la quale si può
+presentare reclamo e ricorso.
+2 Le domande a cui non si può dare seguito non sospendono il decorso del periodo di due anni secondo l'articolo 33
+
+capoverso 3, rispettivamente l'articolo 84 capoverso 3 LIG.
+Art.
+
+16
+
+VII. Manutenzione di immobili (art. 35 cpv. 2 LIG)
+1. Deduzione forfettaria
+
+Per la deduzione di spese di amministrazione e di manutenzione di immobili privati sovraedificati la deduzione forfettaria
 ammonta:
 a)
 
-al 15 percento del reddito lordo della pigione rispettivamente del valore locativo proprio, se l'edificio risale al
-massimo a dieci anni prima oppure
+al 10 percento del reddito locativo lordo, rispettivamente del valore locativo proprio, se l'edificio risale al massimo a
+dieci anni prima oppure
 
 b)
 
-al 25 percento del reddito lordo della pigione rispettivamente del valore locativo proprio, se l'edificio ha più di dieci
-anni.
+al 20 percento del reddito locativo lordo, rispettivamente del valore locativo proprio, se l'edificio ha più di dieci anni.
+
+Art.
+
+17
+
+2. Sottoutilizzazione
+
+In caso di sottoutilizzazione l'importo forfettario per la manutenzione deve essere calcolato partendo dal valore locativo
+proprio decurtato della deduzione per sottoutilizzazione.
+Art.
+
+18
+
+VIII. Deduzione per i figli: concubinato (art. 38 cpv. 1 lett. d LIG)
+
+Nei rapporti di concubinato si presume che il concubino con il reddito netto maggiore provveda in misura principale al
+mantenimento dei figli.
+Art.
+
+19
+
+IX. Tariffa per coniugati
+
+Se il figlio vive alternamente nell'economia domestica della madre, rispettivamente del padre e nessun genitore può
+dedurre gli alimenti per figli, lo sgravio ai sensi dell'articolo 39 capoverso 3 LIG 13 viene di regola concesso al genitore
+con il reddito superiore.
+Art.
+
+20
+
+X. Legge contro il lavoro nero (art. 39a LIG)
+
+1 L'imposta alla fonte viene ripartita come segue:
+
+–
+
+Cantone e comuni ognuno il 45 percento;
+
+–
+
+Chiese di Stato il 10 percento.
+
+2 La ripartizione fra i comuni avviene conformemente all'articolo 105d capoverso 2 LIG 14 .
+3 Per la distribuzione degli introiti fiscali alle due Chiese di Stato viene applicata la stessa chiave utilizzata per la
+
+ripartizione dell'imposta di culto.
+
+3.
+Art.
+
+IMPOSTA SUGLI UTILI DA SOSTANZA IMMOBILIARE
+21
+
+Negozi giuridici misti (art. 43 lett. a LIG)
+
+1 In caso di negozi giuridici parzialmente rimunerati la tassazione viene dilazionata soltanto se il compenso non supera il
+
+valore d'investimento del proprietario precedente.
+2 Nel caso di dilazione fiscale, per l'acquirente viene applicato l'articolo 46 capoverso 2 LIG 15 . In caso contrario fa stato
+
+il compenso quale prezzo d'acquisto.
+3 La deduzione per durata di possesso è commisurata alla durata media del possesso in considerazione dei valori
+
+d'investimento.
+
+4.
+
+COMPUTO TEMPORALE
 
 Art.
 
 22
 
-Sottoutilizzazione
+Attività lucrativa indipendente (art. 66 LIG)
+1. Determinazione dell'aliquota
 
-In caso di sottoutilizzazione l'importo forfettario per la manutenzione deve essere calcolato partendo dal valore locativo
-proprio decurtato della deduzione per sottoutilizzazione.
-VII.
+1 In caso di assoggettamento annuale, per la determinazione dell'aliquota deve essere computato il risultato della
 
-Art.
+chiusura dei conti, senza conversione. Se l'assoggettamento e l'esercizio commerciale sono inferiori a un anno, gli utili
+ordinari sono calcolati su dodici mesi per la determinazione dell'aliquota; la conversione si basa sulla durata
+dell'assoggettamento. Se tuttavia, nel caso summenzionato, la durata dell'esercizio commerciale supera quella
+dell'assoggettamento, gli utili ordinari per la determinazione dell'aliquota possono essere riportati a dodici mesi solo in
+base alla durata dell'esercizio commerciale.
+2 Gli utili ordinari di un esercizio commerciale che comprende dodici mesi o più non sono convertiti per la determinazione
 
-Versamenti volontari (art. 36 lett. i e art. 81 cpv. 1 lett. g LIG) 25)
-
-22a 26
-
-Denaro e altri valori patrimoniali
-
-Quali versamenti volontari ai sensi dell'articolo 36 lettera i e dell'articolo 81 capoverso 1 lettera g della legge valgono
-oltre alle prestazioni di denaro anche le prestazioni di altri valori patrimoniali 27 .
-VIII.
-
-Imposta sul reddito: basi temporali 28
-
+dell'aliquota, nemmeno in caso di assoggettamento inferiore a un anno.
 Art.
 
 23
 
-Proventi straordinari: determinazione dell'aliquota d'imposta (art. 188d LIG)
+2. Spostamento della chiusura dei conti
 
-1 All'atto d'imporre i proventi straordinari ai sensi dell'articolo 188d della legge, per determinare l'aliquota d'imposta ci si
-
-basa sulla media del reddito imponibile conseguito negli anni di computo 1997/1998, aggiungendovi la metà dei proventi
-straordinari conseguiti negli anni 1999/2000.
-2 Il contribuente può richiedere che la media del reddito imponibile secondo il vecchio diritto e conseguito negli anni di
-
-computo 1999/2000 sia applicata quale reddito determinante l'aliquota d'imposta, senza tener conto delle spese
-straordinarie ai sensi dell'articolo 188d capoverso 5della legge. Il contribuente è tenuto ad esibire le relative comprove.
-3 Qualora la procedura giusta il capoverso 1 porti ad un esito palesemente errato, la competente autorità di tassazione
-
-può accertare da sé il reddito rilevante ai fini della determinazione dell'aliquota d'imposta giusta il capoverso 2. Il
-contribuente è tenuto a cooperare.
+La data della chiusura dei conti non deve essere spostata per motivi prevalentemente fiscali.
+II.
 Art.
 
+Le imposte delle persone giuridiche
 24
 
-Attività lucrativa indipendente
-1. Determinazione dell'aliquota d'imposta (art. 66 cpv. 3 LIG)
+Società con entrate passive
 
-1 In caso di assoggettamento annuale, per la determinazione dell'aliquota d'imposta deve essere computato il risultato
+1 Per entrate passive ai sensi dell'articolo 87 capoverso 3 LIG 16 si intendono in particolare i redditi di capitale, le tasse di
 
-alla chiusura dei conti, senza conversione. Se l'assoggettamento e l'esercizio commerciale sono inferiori a un anno, gli
-utili ordinari sono calcolati su dodici mesi per la determinazione dell'aliquota d'imposta; la conversione si basa sulla
-durata dell'assoggettamento. Se tuttavia, nel caso summenzionato, la durata dell'esercizio commerciale supera quella
-dell'assoggettamento, gli utili ordinari per la determinazione dell'aliquota d'imposta possono essere riportati a dodici mesi
-solo in base alla durata dell'esercizio commerciale.
+licenze e di patenti, i canoni d'affitto, nonché i premi di riassicurazione.
+2 La quota dei redditi esteri viene determinata dall'Amministrazione delle imposte secondo l'entità e l'importanza
 
-2 Gli utili ordinari di un esercizio commerciale che comprende dodici mesi o più non sono convertiti per il calcolo
+dell'attività amministrativa in Svizzera.
+III.
 
-dell'aliquota d'imposta, nemmeno in caso di assoggettamento inferiore a un anno.
+Imposte alla fonte (art. 105e LIG)
+
+1.
+
+PERSONE FISICHE CON DOMICILIO O DIMORA FISCALE IN SVIZZERA
+
 Art.
 
 25
 
-2. Spostamento della chiusura dei conti
+I. Tariffe
 
-La data della chiusura dei conti non deve essere spostata prevalentemente per motivi fiscali.
-IX.
-
-Imposte alla fonte (art. 98 – 105e LIG) 29
-
-1.
-
-PERSONE FISICHE CON DOMICILIO E DIMORA FISCALE IN SVIZZERA
-
-Art.
-
-26
-
-Tariffe
-
-1 L'imposta alla fonte viene riscossa secondo le tariffe diverse e corrispondenti alle condizioni personali dei contribuenti.
+1 L'imposta alla fonte viene riscossa secondo le tariffe diverse, corrispondenti alle condizioni personali dei contribuenti.
 
 Esistono tariffe per:
 a)
 
-contribuenti soli senza figli (tariffa A0) rispettivamente senza figli viventi in comunione domestica (tariffa A1) nonché
-per il partner del contribuente ai sensi della lettera e) (tariffa A0);
+contribuenti soli senza figli (tariffa A0), rispettivamente senza figli viventi in comunione domestica (tariffa A1),
+nonché per il concubino che non provvede in misura principale al mantenimento dei figli (tariffa A0);
 
 b)
 
-contribuenti coniugati e non separati, unici produttori di reddito nonché per contribuenti vedovi, separati, divorziati e
-nubili/celibi, che vivono da soli e con figli o persone a carico viventi in comunione domestica e per il cui
-mantenimento sostengono in gran parte le spese (tariffa B);
+contribuenti coniugati e non separati, unici produttori di reddito, nonché per contribuenti vedovi, separati, divorziati e
+nubili/celibi, che vivono con figli o persone a carico viventi in comunione domestica e per il cui mantenimento
+provvedono in misura principale (tariffa B);
 
 c)
 
-coniugi, ambedue esercitanti un'attività lucrativa a titolo di professione principale in Svizzera (tariffa C, C0);
+coniugi, ambedue esercitanti un'attività lucrativa a titolo principale in Svizzera (tariffa C, C0);
 
 d)
 
-contribuenti esercitanti un'attività lucrativa accessoria (tariffa D)
+contribuenti il cui coniuge è domiciliato all'estero (tariffa C, C0); è fatta salva la prova che il coniuge domiciliato
+all'estero non consegue alcun reddito da attività lucrativa (tariffa B).
 
 e)
 
-contribuenti, per i quali la tariffa B non trova applicazione, con figli viventi in comunione domestica e per il cui
-mantenimento sostengono in gran parte le spese (tariffa K).
+contribuenti esercitanti un'attività lucrativa accessoria (tariffa D);
 
-2 L'Amministrazione cantonale delle imposte calcola le tariffe mensili giusta il capoverso 1 lettere a) - c) nonché lettera e)
+2 L'Amministrazione cantonale delle imposte calcola le tariffe mensili secondo il capoverso 1 lettere a–d considerando o
 
-considerando o meno l'imposta di culto conformemente alle deduzioni e alle tariffe vigenti per la tassazione ordinaria.
+meno l'imposta di culto, conformemente alle deduzioni e alle tariffe vigenti per la tassazione ordinaria.
 3 Per la determinazione dell'aliquota i proventi ordinari vengono convertiti su un anno. Per l'accertamento dell'aliquota
 
 d'imposta, per la tariffa C si parte da una ripartizione del reddito tra marito e moglie nella proporzione di tre a due.
 Art.
 
-27
+26
 
-Accertamento della ritenuta dell'imposta
+II. Accertamento della deduzione fiscale
 
-1 Per la ritenuta dell'imposta sono determinanti le condizioni al momento del pagamento, del versamento,
+1 Per la deduzione fiscale sono determinanti le condizioni al momento del pagamento, del versamento,
 
 dell'accreditamento o della compensazione della prestazione imponibile.
-2 Per l'accertamento della ritenuta dell'imposta in caso di attività a titolo di professione principale vengono tenuti in
+2 Per l'accertamento della deduzione fiscale in caso di attività a titolo principale vengono tenuti in considerazione il
 
-considerazione il salario lordo effettivo per l'intero periodo di salario pari ad un mese (30 giorni) più altre prestazioni
-imponibili pagate, versate, accreditate o compensate durante il relativo periodo di salario. Periodi di salario incompleti
-(mesi di entrata o di uscita) vengono convertiti su base mensile per determinare l'aliquota.
+salario lordo effettivo per l'intero periodo di salario pari a un mese (30 giorni) più altre prestazioni imponibili pagate,
+versate, accreditate o compensate durante il relativo periodo di salario. Periodi di salario incompleti (mesi di entrata o di
+uscita) vengono convertiti su base mensile per la determinazione dell'aliquota.
 3 In caso di stipendio a ore, per il calcolo dell'aliquota d'imposta sono in linea di massima determinanti le ore
 
-effettivamente prestate in un mese. Se non è raggiunto un numero mensile di ore pari a 180 per i singoli periodi di
+effettivamente prestate in un mese. Se non viene raggiunto un numero mensile di ore pari a 180 per i singoli periodi di
+
 salario, segnatamente per i mesi di entrata o di uscita, la paga oraria per i rispettivi periodi di salario va di regola
 moltiplicata per 180.
-4 In caso di salario a cottimo l'aliquota d'imposta è di regola determinata sulla base del guadagno medio del contribuente
+4 In caso di salario a cottimo, l'aliquota d'imposta viene di regola determinata sulla base del guadagno medio del
 
-oppure secondo la 180esima aliquota della paga oraria usuale nel settore.
-5 In caso di entrate sostitutive che vengono pagate dal datore di lavoro direttamente ai contribuenti, per determinare la
+contribuente oppure secondo la 180esima aliquota della paga oraria usuale nel settore.
+5 In caso di proventi sostitutivi che vengono pagati dal datore di lavoro direttamente ai contribuenti, per determinare la
 
-ritenuta dell'imposta i proventi pagati retroattivamente devono essere suddivisi per il rispettivo numero di mesi.
+deduzione fiscale i proventi pagati retroattivamente devono essere ripartiti sui rispettivi mesi.
 Art.
 
-28
+27
 
-Tariffa per attività lucrativa accessoria
+III. Tariffa per attività lucrativa accessoria
 
 1 La tariffa per attività lucrativa accessoria è applicata:
 
@@ -400,136 +429,139 @@ proventi lordi mensili a meno di 2 000 franchi;
 b)
 
 a prestazioni che l'assicuratore non versa in ragione del guadagno assicurato oppure che vengono ad aggiungersi
-ad un eventuale reddito da attività lucrativa.
+a un eventuale reddito da attività lucrativa.
 
-2 Per il Cantone, il comune, la chiesa di Stato e la parrocchia l'attività lucrativa accessoria soggiace ad imposizione
+2 Per il Cantone, il comune e la Chiesa, l'attività lucrativa accessoria soggiace ad imposizione complessiva del nove
 
-complessiva del nove per cento. La suddivisione tra gli enti aventi diritto avviene in proporzione ai tassi fiscali applicabili.
+percento. L'imposta viene suddivisa come segue:
+–
+
+Cantone e comune ognuno il 45 percento;
+
+–
+
+Chiesa di Stato il 10 percento.
+
+Art.
+
+28
+
+IV. Tassazione ordinaria successiva
+
+Una tassazione ordinaria successiva ai sensi dell'articolo 105a LIG viene eseguita, se i proventi lordi durante un anno
+civile superano i 120 000 franchi.
 Art.
 
 29
 
-Tassazione ordinaria successiva
+V. Cambiamento tra imposta alla fonte e tassazione ordinaria
 
-Una tassazione ordinaria successiva ai sensi dell'articolo 105a LIG viene eseguita, se i proventi lordi durante un anno
-civile superano i 100 000 franchi.
+1 Se un contribuente solo, finora tassato alla fonte, ottiene un permesso di domicilio, dall'inizio del mese successivo
+
+viene tassato secondo la procedura ordinaria. Se è sposato, a partire dallo stesso momento viene tassato unitamente al
+coniuge.
+2 Se un contribuente finora tassato alla fonte sposa una persona di cittadinanza svizzera oppure titolare di un permesso
+
+di domicilio, dall'inizio del mese successivo viene tassato secondo la procedura ordinaria.
+3 Il divorzio, nonché la separazione di fatto o di diritto dal coniuge di cittadinanza svizzera o titolare di un permesso di
+
+domicilio comporta, per un lavoratore straniero sprovvisto di permesso di domicilio, il ritorno all'imposizione alla fonte
+dall'inizio del mese successivo.
 Art.
 
 30
 
-Cambiamento tra imposta alla fonte e tassazione ordinaria
-
-1 Se un contribuente solo finora assoggettato all'imposta alla fonte ottiene un permesso di domicilio, dall'inizio del mese
-
-successivo viene tassato secondo la procedura ordinaria. Se è sposato, a partire dallo stesso momento viene tassato
-unitamente al coniuge.
-2 Se un contribuente finora assoggettato all'imposta alla fonte sposa una persona di cittadinanza svizzera oppure titolare
-
-di un permesso di domicilio, dall'inizio del mese successivo viene tassato secondo la procedura ordinaria.
-3 Il divorzio nonché la separazione di fatto o di diritto dal coniuge di cittadinanza svizzera o titolare di un permesso di
-
-domicilio comporta, per una lavoratrice straniera o un lavoratore straniero sprovvista/o di permesso di domicilio, il ritorno
-all'imposizione alla fonte dall'inizio del mese successivo.
-Art.
-
-31
-
-Tassazione ordinaria in caso di prestazioni dall'estero
+VI. Tassazione ordinaria in caso di prestazioni dall'estero
 
 Se il contribuente riceve prestazioni da un debitore all'estero e queste non sono prese a carico da uno stabilimento
 d'impresa o da un istituto con sede fissa in Svizzera, è tassato secondo la procedura ordinaria.
 Art.
 
-32
+31
 
-Correzione della tariffa
+VII. Correzione della tariffa
 
 1 Lavoratori stranieri con domicilio o dimora fiscale possono, per quanto non sia applicata alcuna aliquota fissa
 
 d'imposta, inoltrare per iscritto all'Amministrazione cantonale delle imposte entro la fine di maggio dell'anno civile che
-segue la scadenza della prestazione una domanda di concessione delle deduzioni non considerate nella tariffa giusta
-l'articolo 36 lettere a), c) ed f) nonché l'articolo 38 lettera e) LIG.
+segue la scadenza della prestazione una domanda di concessione delle deduzioni ai sensi dell'articolo 36 lettere a, c, f,
+g e gbis LIG, non considerate nella tariffa.
 2 Non viene eseguita alcuna correzione della tariffa per contribuenti con una tassazione ordinaria successiva.
-3 Quanto al resto, per la procedura fa stato l'articolo 43 per analogia.
+3 Per il resto, per la procedura fa stato l'articolo 42 per analogia.
 
 2.
 Art.
 
 PERSONE FISICHE E GIURIDICHE SENZA DOMICILIO O DIMORA FISCALE IN SVIZZERA
-33
+32
 
-Definizione
+I. Definizione
 
 Sono considerati contribuenti residenti all'estero le persone fisiche senza domicilio o dimora fiscale in Svizzera e le
-persone giuridiche senza sede o effettiva amministrazione in Svizzera.
+persone giuridiche senza sede o amministrazione effettiva in Svizzera.
 Art.
 
-34
+33
 
-Valutazione di prestazioni in natura
+II. Valutazione di prestazioni in natura
 
 Le prestazioni in natura vengono valutate secondo le aliquote vigenti per l'assicurazione federale per la vecchiaia e per i
 superstiti.
 Art.
 
+34
+
+III. Artisti, ecc.
+
+1 Ai fini della determinazione dell'aliquota d'imposta, per i gruppi, la cui quota di ogni membro non è nota o è difficile da
+
+accertare, viene calcolato il reddito lordo medio pro capite.
+2 Per la deduzione delle spese di conseguimento è ammesso un importo forfettario del 20 percento dei proventi lordi. È
+
+fatta salva la comprova di spese più elevate.
+Art.
+
 35
 
-Artisti, ecc.
+IV. Rendite
 
-1 Per i gruppi, in cui la quota di ogni membro non è nota o è difficile da accertare, ai fini della determinazione dell'aliquota
-
-d'imposta è calcolato il reddito lordo medio pro capite.
-2 Per la deduzione dei costi di conseguimento è ammesso un importo forfettario del 20 percento delle entrate lorde. È
-
-fatta salva la possibilità di documentare spese più elevate.
+Se l'imposta alla fonte non viene riscossa perché l'imposizione spetta all'altro Stato contraente, il debitore della
+prestazione imponibile deve farsi confermare per iscritto che il domicilio del beneficiario è all'estero e verificare
+periodicamente questa situazione.
 Art.
 
 36
 
-Rendite
+V. Beneficiari di prestazioni in capitale
 
-1 Per quanto non sussistano disposizioni derogatorie di accordi internazionali, le rendite di cui all'articolo 103 LIG
+1 Indipendentemente dalle disposizioni di accordi internazionali, le prestazioni in capitale di cui all'articolo 103 LIG 17
 
-soggiacciono all'imposta alla fonte.
-2 Se l'imposta alla fonte non viene riscossa perché l'imposizione spetta all'altro stato contraente, il debitore della
-
-prestazione imponibile deve farsi confermare per scritto che il domicilio del beneficiario è all'estero e verificare
-periodicamente questa situazione.
-Art.
-
-37
-
-Beneficiari di prestazioni in capitale
-
-1 Nonostante disposizioni di accordi internazionali, le prestazioni in capitale di cui all'articolo 103 LIG soggiacciono
-
-sempre all'imposta alla fonte, se il beneficiario al momento del pagamento, del versamento, dell'accreditamento o della
-
-compensazione della prestazione imponibile non ha domicilio in Svizzera.
-2 L'imposta riscossa alla fonte è rimborsata dall'Amministrazione cantonale delle imposte, se il beneficiario della
+soggiacciono sempre all'imposta alla fonte, se il beneficiario al momento del pagamento, del versamento,
+dell'accreditamento o della compensazione della prestazione imponibile non ha domicilio in Svizzera.
+2 L'imposta alla fonte riscossa viene rimborsata dall'Amministrazione cantonale delle imposte, se il beneficiario della
 
 prestazione in capitale:
 a)
 
-presenta la relativa istanza entro tre anni dalla scadenza della prestazione e
+presenta una relativa istanza entro tre anni dalla scadenza della prestazione e
 
 b)
 
-allega all'istanza una conferma dell'autorità fiscale competente dell'altro stato contraente avente diritto, secondo cui
+allega all'istanza una conferma dell'autorità fiscale competente dello Stato contraente avente diritto, secondo cui
 essa è a conoscenza della prestazione in capitale.
 
 Art.
 
-38
+37
 
-Ammontare minimo di riscossione
+VI. Importi minimi di riscossione
 
-La ritenuta dell'imposta alla fonte decade, se i proventi imponibili ammontano a meno di:
+La deduzione dell'imposta alla fonte viene meno, se i proventi imponibili ammontano a meno di:
 a)
 
-un totale di 300 franchi per artisti ecc.;
+un totale di 300 franchi in caso di artisti, ecc.;
 
-b
+b)
 
 300 franchi in un anno civile in caso di membri di consigli d'amministrazione;
 
@@ -547,42 +579,43 @@ DISPOSIZIONI COMUNI
 
 Art.
 
+38
+
+I. Esigibilità dell'imposta
+
+L'imposta riscossa alla fonte diventa esigibile al momento del pagamento, del versamento, dell'accreditamento o della
+compensazione della prestazione imponibile. L'imposta deve essere riscossa senza tener conto di eventuali
+contestazioni (articolo 42).
+Art.
+
 39
 
-Scadenza dell'imposta
+II. Prestazioni a terzi
 
-L'imposta riscossa alla fonte scade al momento del pagamento, del versamento, dell'accreditamento o della
-compensazione della prestazione imponibile. La trattenuta va effettuata senza tener conto di eventuali contestazioni (art.
-43).
+All'imposta alla fonte soggiacciono anche prestazioni che non spettano al contribuente, bensì a terzi (articolo 8
+capoverso 2 LIG) 18 .
 Art.
 
 40
 
-Prestazioni a terzi
-
-All'imposta alla fonte soggiacciono anche prestazioni che non spettano al contribuente, bensì a terzi (art. 8 cpv. 2 LIG).
-Art.
-
-41
-
-Procedura
+III. Procedura
 1. Obblighi procedurali generali
 
 Il contribuente e il debitore della prestazione imponibile devono, su richiesta, informare la competente autorità di
 tassazione circa le condizioni determinanti per la riscossione dell'imposta alla fonte. Fanno stato per analogia l'articolo
-104 nonché gli articoli 127 – 132 LIG.
+104, nonché gli articoli 127–132 LIG 19 .
 Art.
 
-42
+41
 
 2. Obblighi procedurali particolari del debitore
 
-1 Il debitore della prestazione imponibile è responsabile per l'applicazione della giusta tariffa. Se il contribuente non si
+1 Il debitore della prestazione imponibile è responsabile per l'applicazione della giusta tariffa. Se il contribuente non
 
-dimostra affidabile circa la sua situazione personale, il debitore applica le seguenti tariffe:
+fornisce informazioni affidabili circa la sua situazione personale, il debitore applica le seguenti tariffe:
 a)
 
-la tariffa A0 per lavoratrici nubili rispettivamente lavoratori celibi nonché con stato civile indeterminato;
+la tariffa A0 per lavoratrici nubili, rispettivamente lavoratori celibi, nonché con stato civile indeterminato;
 
 b)
 
@@ -592,38 +625,38 @@ c)
 
 la tariffa C0 per lavoratori coniugati di sesso maschile.
 
-2 Al debitore della prestazione imponibile spetta esaminare, se la tariffa è applicabile con o senza l'imposta di culto. Se
+2 Al debitore della prestazione imponibile spetta esaminare, se la tariffa è applicabile con o senza imposta di culto. Se da
 
-da questo punto di vista il contribuente non si dimostra affidabile circa la sua situazione personale, la tariffa viene
+questo punto di vista il contribuente non fornisce informazioni affidabili circa la sua situazione personale, la tariffa viene
 applicata con l'imposta di culto.
-3 Il debitore della prestazione imponibile è tenuto a presentare all'autorità addetta alla riscossione ogni volta i conteggi
+3 Il debitore della prestazione imponibile è tenuto a inoltrare all'autorità di riscossione ogni volta i conteggi separati per
 
-separati per contribuenti con e senza imposta di culto nonché con imposte riscosse su attività lucrativa accessoria.
+contribuenti con e senza imposta di culto, nonché con imposte riscosse sull'attività lucrativa accessoria.
+Art.
+
+42
+
+3. Decisione circa l'assoggettamento
+
+Qualora il contribuente o il debitore della prestazione imponibile non siano d'accordo con la deduzione dell'imposta,
+possono chiedere all'Amministrazione cantonale delle imposte, entro la fine di maggio dell'anno civile che segue la
+scadenza della prestazione, una decisione circa la sussistenza e l'estensione dell'assoggettamento. Per il resto si
+applica l'articolo 133 LIG 20 .
 Art.
 
 43
 
-3. Decisione circa l'assoggettamento
-
-Qualora il contribuente o il debitore della prestazione imponibile non siano d'accordo con la ritenuta dell'imposta,
-possono richiedere dall'Amministrazione cantonale delle imposte entro la fine di maggio dell'anno civile che segue la
-scadenza della prestazione una decisione circa la sussistenza e l'estensione dell'assoggettamento. Quanto al resto trova
-applicazione l'articolo 133 LIG.
-Art.
-
-44
-
 4. Pagamento degli arretrati e restituzione
 
-1 Se il debitore della prestazione imponibile non ha operato oppure ha operato in misura insufficiente la ritenuta
+1 Se il debitore della prestazione imponibile non ha operato, oppure ha operato in misura insufficiente la deduzione
 
-dell'imposta, è tenuto al versamento dell'imposta non trattenuta oltre che all'interesse. Rimane salvo il regresso del
-debitore nei confronti del contribuente.
+dell'imposta, è tenuto al pagamento degli arretrati più interessi. È fatto salvo il regresso del debitore nei confronti del
+contribuente.
 2 Il diritto di far valere il pagamento degli arretrati si estingue dieci anni dopo il decorso dell'anno civile, nel quale la
 
-ritenuta dell'imposta avrebbe dovuto essere attuata. La procedura viene eseguita dall'Amministrazione cantonale delle
-imposte. Quanto al resto sono applicabili per analogia gli articoli 145 – 147 LIG.
-3 Se il debitore della prestazione imponibile ha operato una ritenuta dell'imposta troppo elevata, deve restituire la
+deduzione dell'imposta avrebbe dovuto essere attuata. La procedura viene eseguita dall'Amministrazione cantonale delle
+imposte. Per il resto si applicano per analogia gli articoli 145–147 LIG 21 .
+3 Se il debitore della prestazione imponibile ha operato una deduzione dell'imposta troppo elevata, deve restituire la
 
 differenza al contribuente. Qualora egli l'abbia già dichiarata nel suo rendiconto all'autorità di riscossione competente,
 questa può restituire la differenza direttamente al contribuente.
@@ -631,598 +664,518 @@ questa può restituire la differenza direttamente al contribuente.
 
 Art.
 
-45
+44
 
 5. Rimedi giuridici
 
-Contro una decisione concernente l'imposta alla fonte oltre al contribuente può presentare opposizione anche il debitore
-della prestazione imponibile giusta l'articolo 137 LIG.
+Contro una decisione concernente l'imposta alla fonte, oltre al contribuente, anche il debitore della prestazione
+imponibile può presentare reclamo ai sensi dell'articolo 137 LIG 22 .
+Art.
+
+45
+
+IV. Riscossione
+
+1 Il debitore della prestazione imponibile riscuote l'imposta alla fonte e la consegna all'autorità di riscossione competente.
+2 Le imposte alla fonte riscosse secondo gli articoli 98 e 100 LIG devono essere consegnate al comune che ne ha diritto
+
+(art. 105d LIG) 23 , le rimanenti imposte alla fonte all'Amministrazione cantonale delle imposte.
 Art.
 
 46
 
-Riscossione
+V. Istruzioni
 
-1 Il debitore della prestazione imponibile riscuote l'imposta alla fonte e la consegna all'autorità di riscossione competente.
-2 Le imposte alla fonte riscosse giusta gli articoli 98 e 100 LIG devono essere consegnate al comune che ne ha diritto
+L'Amministrazione cantonale delle imposte rilascia istruzioni complementari ai debitori della prestazione imponibile e ai
+comuni.
+IV.
 
-(art. 105d LIG), le rimanenti imposte alla fonte all'Amministrazione cantonale delle imposte.
+Diritto procedurale
+
+1.
+
+CRITERI PROCEDURALI GENERALI
+
 Art.
 
 47
 
-Istruzioni
+Posizione dei coniugi (art. 123a cpv. 2 LIG)
 
-L'Amministrazione cantonale delle imposte rilascia istruzioni complementari ai debitori della prestazione imponibile e ai
-comuni.
-X.
+Il termine per la sottoscrizione della dichiarazione d'imposta da parte del secondo coniuge viene di principio accordato al
+coniuge interessato con la pubblicazione nel Foglio ufficiale cantonale e solo in casi particolari con invito scritto.
+
+2.
 Art.
 
-Scadenze per i pagamenti (art. 153 LIG) 30
+PROCEDURA DI TASSAZIONE
 48
 
-Riscossione delle imposte
+Dichiarazione d'imposta (art. 127 cpv. 1 LIG)
 
-1 La prima rata dell'imposta sul reddito e dell'imposta sulla sostanza per il relativo anno fiscale deve essere pagata a fine
+La dichiarazione d'imposta deve essere inoltrata anche se una persona fisica o giuridica è imponibile nei Grigioni in
+misura solo limitata.
 
-febbraio dell'anno successivo all‘anno fiscale.
-2 La seconda rata dell'imposta sul reddito e dell'imposta sulla sostanza per il relativo anno fiscale deve essere pagata a
-
-fine aprile dell'anno successivo all‘anno fiscale.
-3 La scadenza media dell'imposta sul reddito e dell'imposta sulla sostanza del relativo anno fiscale è il 31 marzo
-
-dell'anno successivo all'anno fiscale.
-4 In caso di importi esigui l'Amministrazione delle imposte può rinunciare ad emettere un conteggio fiscale provvisorio.
-
-XI.
+3.
 Art.
 
-Tassazione zero (art. 156a LIG) 31
-48a 32
-
-Presupposti
-
-1 Per i beneficiari di rendite ai sensi dell'articolo 3 della legge concernente le prestazioni complementari cantonali
-
-all'assicurazione per la vecchiaia, i superstiti e l'invalidità 33 ) con prestazioni complementari mensili, nonché per i
-beneficiari di prestazioni assistenziali mensili ai sensi dell'articolo 1 della legge cantonale sull'assistenza alle persone
-nel bisogno 34 può essere emanata su richiesta una tassazione zero, se la sostanza determinante ammonta a meno di
-25 000 franchi (persone sole) rispettivamente 40 000 franchi (coniugati).
-2 La sostanza determinante si compone della sostanza netta più la differenza tra il valore fiscale degli immobili e del loro
-
-valore venale secondo l'ultima stima ufficiale.
-3 Con la richiesta secondo il capoverso 1 il contribuente rinuncia a far valere il suo diritto all'imposta preventiva.
-
-XII.
-
-Indennità dei comuni (art. 169 – 171 LIG) 35
-
-Art.
-
+RISCOSSIONE E GARANZIA
 49
 
-Controllo degli incartamenti in arrivo
+I. Riscossione delle imposte (art. 153 cpv. 1 lett. a LIG)
 
-1 Se è prescritta l'archiviazione elettronica, il controllo degli incartamenti in arrivo ha luogo unitamente all'archiviazione.
-2 36 Per il controllo degli incartamenti in arrivo il comune percepisce un'indennità di 7 franchi per ogni caso iscritto a
+1 La prima rata dell'imposta sul reddito e sulla sostanza per il rispettivo anno fiscale deve essere pagata a fine febbraio
 
-registro, tuttavia almeno 1 000 franchi.
-3 Per l'archiviazione elettronica il comune riceve in aggiunta 2 franchi per ogni caso iscritto a registro.
+dell'anno successivo all'anno fiscale.
+2 La seconda rata dell'imposta sul reddito e sulla sostanza per il rispettivo anno fiscale deve essere pagata a fine aprile
+
+dell'anno successivo all'anno fiscale.
+3 La scadenza media dell'imposta sul reddito e sulla sostanza del rispettivo anno fiscale è il 31 marzo dell'anno
+
+successivo all'anno fiscale.
+4 In caso di importi esigui l'Amministrazione delle imposte può rinunciare a emettere una fattura fiscale provvisoria.
 
 Art.
 
 50
 
-Registrazione preliminare
+II. Tasse di diffida e di esecuzione (art. 154a cpv. 2, 155 cpv. 1 LIG)
 
-1 I comuni che collaborano alla tassazione sono tenuti a registrare in via preliminare tutti i dati di tutte le dichiarazioni
-
-fiscali che pervengono loro. I comuni che non collaborano alla tassazione possono assumersi la registrazione
-preliminare, se sono allacciati al sistema di tassazione elettronico (EVA).
-2 Per la registrazione preliminare manuale il comune riceve 7 franchi per ogni caso. L'indennità non viene versata in
-
-aggiunta all'indennità per la tassazione.
-3 La registrazione preliminare effettuata tramite codici a barre o scanner non viene indennizzata.
+1 La tassa per la seconda diffida ammonta a 30 franchi.
+2 La tassa di esecuzione ammonta a 50 franchi.
 
 Art.
 
 51
 
-Tassazione
-1. Requisiti minimi
+III. Tassazione zero (art. 156a LIG)
 
-1 I comuni che tassano un numero minimo di casi e che dispongono di collaboratori debitamente formati possono
+1 Per i beneficiari di rendite ai sensi dell'articolo 3 della legge concernente le prestazioni complementari cantonali
 
-collaborare alla tassazione dell'imposta sul reddito e dell'imposta sulla sostanza.
-2 Il comune deve tassare almeno 500 casi.
-3 In casi motivati dalla presenza di competenza specialistica, l'Amministrazione delle imposte può autorizzare delle
+all'assicurazione per la vecchiaia, i superstiti e l'invalidità 24 con prestazioni complementari mensili, nonché per i
+beneficiari di prestazioni assistenziali mensili ai sensi dell'articolo 1 della legge cantonale sull'assistenza alle persone nel
+bisogno 25 può essere emanata su richiesta una tassazione zero, se la sostanza determinante ammonta a meno di
+25 000 franchi (persone sole), rispettivamente 40 000 franchi (coniugati).
+2 La sostanza determinante si compone dalla sostanza netta più la differenza tra il valore fiscale degli immobili e del loro
 
-deroghe.
+valore venale secondo l'ultima stima ufficiale.
+3 Con la richiesta secondo il capoverso 1, il contribuente rinuncia a far valere il suo diritto all'imposta preventiva.
+
+4.
 Art.
 
+AUTORITà
 52
 
-2. Possibilità di scelta
+Amministrazione cantonale delle imposte e uffici fiscali comunali (art. 104 cpv. 4 LIFD)
 
-1 Il comune può chiedere di tassare il 50, 60, 70 o l'80 percento dei casi. La scelta deve essere operata per la durata di
+1 All'Amministrazione cantonale delle imposte compete:
 
-tre anni. Nei primi tre anni è possibile una modifica attuabile per l‘anno fiscale successivo.
-2 In casi motivati dalla presenza di competenza specialistica, l'Amministrazione delle imposte può accordare una quota
+a)
 
-maggiore, purché non ne consegua una complicazione dei processi lavorativi.
+la riscossione delle imposte alla fonte secondo LIFD26 , nella misura in cui ciò non rientra nella sfera di competenze
+dei comuni;
+
+b)
+
+il condono dell'imposta federale diretta fino all'importo fissato dal Dipartimento federale delle finanze;
+
+c)
+
+il perseguimento in caso di sottrazioni d'imposta e di violazioni degli obblighi procedurali conformemente all'articolo
+182 capoverso 4 LIFD;
+
+2 Agli uffici fiscali comunali compete la riscossione delle imposte alla fonte secondo gli articoli 83, 91, 92 e 97 LIFD.
+
+5.
 Art.
 
+COLLABORAZIONE E INDENNITà DEI COMUNI
 53
 
-3. Ammontare dell'indennità
+I. Preparazione della tassazione (art. 169 cpv. 1 lett. a LIG)
 
-1 Il Comune percepisce, per ogni caso da esso stesso tassato, un'indennità di
+I comuni sono tenuti a:
+a)
 
-45 franchi
+pubblicare le comunicazioni e i solleciti prescritti;
 
-per il
+b)
 
-50%
+allestire il registro fiscale secondo le istruzioni dell'Amministrazione cantonale delle imposte;
 
-dei casi
+c)
 
-50 franchi
-
-per il
-
-60%
-
-dei casi
-
-55 franchi
-
-per il
-
-70%
-
-dei casi
-
-60 franchi
-
-per il
-
-80%
-
-dei casi
-
-65 franchi
-
-per il
-
-90%
-
-dei casi.
-
-2 La quota percentuale dev'essere calcolata deducendo dal totale dei contribuenti coloro che esercitano un'attività
-
-lucrativa indipendente.
-37 Qualora le indennità da versare secondo il capoverso 1 superino l'importo a disposizione secondo l'articolo 171
-capoverso 1 LIG, le aliquote ai sensi del capoverso 1 devono essere ridotte proporzionalmente.
-3
+conservare gli atti fiscali secondo le istruzioni dell'Amministrazione cantonale delle imposte. L'Amministrazione
+cantonale delle imposte può prescrivere un'archiviazione elettronica.
 
 Art.
 
 54
 
-Tassazione per mano del Cantone
+II. Requisiti minimi per la tassazione (art. 170 cpv. 1 LIG)
 
-1 Per la tassazione, effettuata dall'Amministrazione cantonale delle imposte, dell'imposta sul reddito e dell'imposta sulla
+1 I comuni che tassano un numero minimo di casi e che dispongono di collaboratori debitamente formati possono
 
-sostanza non si richiede ai comuni alcuna indennità.
-2 Per la tassazione delle persone fisiche tassate secondo il dispendio i comuni pagano 150 franchi per ogni caso.
-
-XIII.
-
-Riserve di crisi (art. 45 e 46 OELIG) 38
+collaborare alla tassazione dell'imposta sul reddito e sulla sostanza.
+2 Il comune deve tassare almeno 500 casi per collaboratore comunale.
+3 In casi fondati su motivi specifici, l'Amministrazione delle imposte può autorizzare delle deroghe.
 
 Art.
 
 55
 
-Numero minimo di lavoratori
+III. Possibilità di scelta (art. 170 cpv. 2 LIG)
 
-Il numero minimo di lavoratori per imprese aventi diritto a riserve di crisi beneficianti di sgravi fiscali è ridotto da 20 a 10.
+1 Il comune può chiedere di tassare il 50, 60, 70 o l'80 percento dei casi. La scelta deve essere operata per la durata di
+
+tre anni. Nei primi tre anni è possibile una modifica attuabile per l'anno fiscale successivo.
+2 In casi fondati su motivi specifici, l'Amministrazione delle imposte può accordare una quota maggiore, purché non ne
+
+consegua una complicazione dei processi lavorativi.
 Art.
 
 56
 
-Competenza del Governo
+IV. Collaborazione alla tassazione (art. 170 cpv. 1 LIG)
 
-Il Governo è competente per:
+Secondo le istruzioni dell'Amministrazione delle imposte, i comuni che collaborano alla tassazione devono:
 a)
 
-prese di posizione giusta l'articolo 8 capoverso 1 nonché articolo 12 capoverso 1 della legge federale sulla
-costituzione di riserve di crisi beneficianti di sgravi fiscali (LCRC) 39 ;
+accertare tutti i fatti rilevanti e archiviare tutta la documentazione per la tassazione, nonché verificare formalmente
+le indicazioni personali sui moduli principali e secondari in arrivo;
 
 b)
+
+tassare le persone esercitanti un'attività lucrativa dipendente, i contribuenti imponibili in misura limitata, nonché le
+persone che non esercitano attività lucrativa e verificare le basi per la tassazione delle persone esercitanti
+un'attività lucrativa indipendente;
+
+c)
+
+mettere a disposizione del commissario fiscale e dei suoi collaboratori locali di lavoro adatti dotati dell'infrastruttura
+informatica necessaria, nonché il personale qualificato necessario per il disbrigo dei lavori di segretariato.
+
 Art.
 
-la proposta di liberazione generale dei fondi di riserva sul territorio del Cantone giusta l'articolo 8 capoverso 2
-LCRC.
 57
 
-Competenza del Dipartimento dell'interno
+V. Indennità
+1. Controllo degli incartamenti in arrivo
 
-Il Dipartimento dell'interno e dell'economia pubblica è competente per la presa in consegna di domande, inoltrate dalle
-imprese e rivolte alla Confederazione, miranti a liberare i fondi di riserva esistenti ai sensi dell'articolo 9 capoverso 1
-LCRC 40 .
-XIV.
+1 Se è prescritta l'archiviazione elettronica, il controllo degli incartamenti in arrivo ha luogo unitamente all'archiviazione.
+2 Per il controllo degli incartamenti in arrivo il comune riceve un'indennità di 7 franchi per ogni caso iscritto a registro,
 
-Computo globale d‘imposta 41
-
+tuttavia almeno 1 000 franchi.
 Art.
 
 58
 
-Competenza
+2. Rilevamento preliminare
 
-In merito alle istanze presentate nel Cantone decide l‘Amministrazione cantonale delle imposte e precisamente la
-Divisione addetta all'imposta preventiva per persone fisiche e il Revisorato fiscale per persone giuridiche.
+1 I comuni che collaborano alla tassazione sono tenuti a rilevare in via preliminare tutti i dati di tutte le dichiarazioni fiscali
+
+che pervengono loro. I comuni che non collaborano alla tassazione possono assumersi il rilevamento preliminare, se
+sono allacciati al sistema di tassazione elettronico (EVA).
+2 Per il rilevamento preliminare manuale il comune riceve 7 franchi per ogni caso. L'indennità non viene versata in
+
+aggiunta all'indennità per la tassazione.
+3 Il rilevamento preliminare effettuato tramite codici a barre o scanner non viene indennizzato.
+
 Art.
 
 59
 
-Rimborso
+3. Tassazione da parte del comune (art. 171 cpv. 1 LIG)
 
-Gli importi computabili vengono versati al richiedente in contanti. Se speciali circostanze lo giustificano, l'autorità
-competente è legittimata a computare tali importi con le imposte cantonali e comunali in corso o precedentemente
-esigibili.
+1 Il comune riceve, per ogni caso da esso stesso tassato, un'indennità di
+
+45 franchi
+
+per il 50% dei casi
+
+50 franchi
+
+per il 60% dei casi
+
+55 franchi
+
+per il 70% dei casi
+
+60 franchi
+
+per l'80% dei casi
+
+65 franchi
+
+per il 90% dei casi
+
+2 La quota percentuale deve essere calcolata deducendo dal totale dei contribuenti coloro che esercitano un'attività
+
+lucrativa indipendente.
+3 Qualora le indennità da versare secondo il capoverso 1 superino l'importo a disposizione secondo l'articolo 171
+
+capoverso 1 LIG 27 le aliquote ai sensi del capoverso 1 devono essere ridotte proporzionalmente.
+
+6.
+
+INDENNIZZO DEL CANTONE
+
 Art.
 
 60
 
-Addebito al Cantone e ai comuni
+I. Imposte sul reddito e sulla sostanza
 
-1 42 La quota del computo globale d'imposta che non è a carico della Confederazione a norma dell'articolo 20 del decreto
+1 Per la tassazione, effettuata dall'Amministrazione cantonale delle imposte, dell'imposta sul reddito e sulla sostanza non
 
-del Consiglio federale 43 viene addebitata in parti uguali al Cantone e al comune di domicilio del richiedente. In casi
-particolari il Dipartimento delle finanze e dei comuni può ordinare una diversa ripartizione.
-2 I comuni devono versare all'Amministrazione delle finanze del Cantone dei Grigioni, entro un mese dalla presentazione
+si richiede ai comuni alcun indennizzo.
+2 Per la tassazione delle persone fisiche tassate secondo il dispendio i comuni pagano 150 franchi per ogni caso.
 
-del conto, le quote di rimborso a loro carico. In casi di inadempienza il Dipartimento delle finanze è autorizzato ad
-adottare provvedimenti adeguati.
 Art.
 
 61
 
-Organizzazione e procedura
+II. Imposta sugli utili da sostanza immobiliare (art. 30 cpv. 1 LImpCC)
 
-1 Le istanze di computo globale devono essere presentate all'Amministrazione cantonale delle imposte (Divisione
+1 I comuni indennizzano l'Amministrazione cantonale delle imposte per la tassazione e la riscossione dell'imposta sugli
 
-addetta all‘imposta preventiva per persone fisiche, Revisorato fiscale per persone giuridiche).
-2 Per il resto, all'organizzazione e alla procedura è applicabile per analogia l'ordinanza d'esecuzione, emanata dal Gran
+utili da sostanza immobiliare con una forfettaria per caso di 90 franchi.
+2 La forfettaria per caso deve essere pagata anche in caso di una tassazione zero e di una sostituzione di beni.
+3 Un pagamento degli arretrati ai sensi dell'articolo 52 capoverso 2 LIG 28 non da diritto a un indennizzo.
 
-Consiglio il 30 marzo 1999, della legge federale sull'imposta preventiva 44 .
-XV.
-
-Rimborso e computo della trattenuta supplementare d'imposta USA 45
-
+V. Imposta preventiva, computo globale d'imposta, rimborso e computo della trattenuta supplementare
+d'imposta USA 29
 Art.
 
 62
 
-Ufficio di computo
+I. Rimborso
+1. Domanda
 
-In merito al diritto al rimborso o al computo della trattenuta supplementare d'imposta USA decide l'Amministrazione
-cantonale delle imposte (Ufficio di computo).
+La domanda di rimborso sull'elenco dei titoli, rispettivamente sul rispettivo modulo deve essere inoltrata
+contemporaneamente alla dichiarazione d'imposta.
 Art.
 
 63
 
-Rimborso e computo
+2. Decisione
 
-La trattenuta supplementare d'imposta USA viene o rimborsata agli aventi diritto in contanti oppure, giusta l'articolo 7
-dell'ordinanza d'esecuzione della legge federale sull'imposta preventiva 46 , emanata dal Gran Consiglio il 30 marzo
-1999, computata con le imposte cantonali o comunali dovute.
+1 L'Amministrazione cantonale delle imposte esamina le domande di rimborso ad essa pervenute, analizza i fatti, adotta
+
+tutte le misure necessarie per il calcolo corretto del diritto di rimborso e prende una decisione.
+2 Nel caso dell'imposta preventiva, l'Amministrazione cantonale delle imposte può effettuare un rimborso provvisorio. La
+
+relativa decisione non deve essere motivata e non è impugnabile.
 Art.
 
 64
 
-Domanda di rimborso
+II. Rimborso o computo (art. 72 LIG)
 
-La domanda di rimborso o di computo deve essere inoltrata nella forma prescritta direttamente all'Amministrazione
-cantonale delle imposte (Ufficio di computo).
+Il rimborso degli importi computabili (computo globale d'imposta), nonché della trattenuta supplementare d'imposta USA
+avviene in base alla legge cantonale sulle imposte.
 Art.
 
 65
 
-Organizzazione
+III. Addebito al Cantone e ai comuni
 
-Quanto al resto, per l'organizzazione e la procedura sono applicate per analogia le disposizioni dell'ordinanza
-d'esecuzione, emanata dal Gran Consiglio il 30 marzo 1999, della legge federale sull'imposta preventiva 47 .
-XVI.
-
-Disposizioni finali 48
-
+La quota del computo globale d'imposta che non è a carico della Confederazione secondo l'articolo 20 dell'ordinanza del
+Consiglio federale sul computo globale d'imposta 30 viene addebitata in parti uguali al Cantone e al comune di domicilio
+del richiedente.
+VI.
 Art.
 
+Riserve di crisi (art. 186 cpv. 4 LIG) 31
 66
 
-Abrogazione del diritto previgente
+I. Numero minimo di lavoratori
 
-Con l'entrata in vigore delle presenti disposizioni esecutive sono abrogati:
-a)
-
-l'ordinanza sulla deduzione per sottoutilizzazione del 22 ottobre 1996 49 ;
-
-b)
-
-il decreto governativo concernente i gettoni di presenza e le entrate analoghe del 3 settembre 1996 50 ;
-
-c)
-
-l'ordinanza sulle riserve per future spese di ricerca e sviluppo del 12 novembre 1996 51 ;
-
-d)
-
-il decreto governativo concernente gli importi forfettari per spese di amministrazione e manutenzione dei fondi
-sovraedificati del 22 ottobre 1996 52 ;
-
-e)
-
-l'ordinanza d'esecuzione sull'imposta alla fonte del 3 dicembre 1996 53 ;
-
-f)
-
-il decreto governativo concernente le scadenze di pagamento del 2 dicembre 1997 54 ;
-
-g)
-
-le disposizioni di attuazione sulla costituzione di riserve di crisi fiscalmente agevolate del 3 ottobre 1988 55 ;
-
-h)
-
-l'ordinanza d'esecuzione sul computo globale d'imposta del 4 marzo 1968 56 ;
-
-i)
-
-l'ordinanza sul rimborso e sul conteggio della trattenuta supplementare d'imposta U.S.A. del 15 dicembre 1952 57 .
-
+Il numero minimo di lavoratori per imprese aventi diritto a riserve di crisi beneficianti di sgravi fiscali viene ridotto da 20 a
+10.
 Art.
 
 67
 
-Entrata in vigore
+II. Competenza del Governo
 
-1 Fatto salvo il capoverso 2, le presenti disposizioni esecutive entrano in vigore retroattivamente il 1° gennaio 2001.
-2 Gli articoli 3 – 9 entrano in vigore con la legge federale sul coordinamento e la semplificazione delle procedure di
+Il Governo è competente per:
+a)
 
-imposizione delle imposte dirette nei rapporti intercantonali 58 .
+prese di posizione in virtù dell'articolo 8 capoverso 1, nonché dell'articolo 12 capoverso 1 della legge federale sulla
+costituzione di riserve di crisi beneficianti di sgravi fiscali (LCRC) 32 ;
+
+b)
+
+la proposta di liberazione generale dei fondi di riserva sul territorio del Cantone secondo l'articolo 8 capoverso 2
+LCRC.
+
+Art.
+
+68
+
+III. Competenza del Dipartimento
+
+Il Dipartimento dell'economia pubblica e socialità è competente per la presa in consegna di domande di imprese e
+indirizzate alla Confederazione, per la liberazione dei fondi di riserva esistenti ai sensi dell'articolo 9 capoverso 1
+LCRC 33 .
+VII.
+
+Disposizioni finali
+
+Art.
+
+69
+
+I. Diritto transitorio
+
+Per i casi del periodo fiscale 2007, nonché dei periodi fiscali precedenti, si applicano le disposizioni di diritto sostanziale
+delle disposizioni esecutive della legge sulle imposte del 13 febbraio 2001.
+Art.
+
+70
+
+II. Entrata in vigore
+
+1 Le presenti disposizioni esecutive entrano in vigore il 1° gennaio 2008.
+2 Con l'entrata in vigore delle presenti disposizioni esecutive vengono abrogate le disposizioni esecutive del 13 febbraio
+
+2001 34 fatto salvo l'articolo 69.
 Note finali
 1
 
-RS 642.14
+RS 642.11
 
 2
 
-RS 672.201
+RS 642.14
 
 3
 
-RS 672.933.61
+RS 642.21
 
 4
 
-CSC 720.000
+RS 672.201
 
 5
 
-CSC 720.010
+RS 672.933.61
 
 6
 
-Legge federale sull’armonizzazione delle imposte dirette dei Cantoni e dei Comuni (LAID; RS 642.14)
+CSC 110.100
 
 7
 
-Abrogazione giusta DG del 6 dic. 2004; entrata in vigore il 1° gen. 2005
+CSC 720.000
 
 8
 
-Abrogazione giusta DG del 6 dic. 2004; entrata in vigore il 1° gen. 2005
+CSC 720.000
 
 9
 
-Abrogazione giusta DG del 6 dic. 2004; entrata in vigore il 1° gen. 2005
+CSC 720.000
 
 10
 
-Abrogazione giusta DG del 6 dic. 2004; entrata in vigore il 1° gen. 2005
+CSC 720.000
 
 11
 
-Abrogazione giusta DG del 6 dic. 2004; entrata in vigore il 1° gen. 2005
+CSC 720.000
 
 12
 
-Abrogazione giusta DG del 6 dic. 2004; entrata in vigore il 1° gen. 2005
+CSC 720.000
 
 13
 
-Abrogazione giusta DG del 6 dic. 2004; entrata in vigore il 1° gen. 2005
+CSC 720.000
 
 14
 
-Abrogazione giusta DG del 6 dic. 2004; entrata in vigore il 1° gen. 2005
+CSC 720.000
 
 15
 
-Abrogazione giusta DG del 6 dic. 2004; entrata in vigore il 1° gen. 2005
+CSC 720.000
 
 16
 
-Abrogazione giusta DG del 6 dic. 2004; entrata in vigore il 1° gen. 2005
+CSC 720.000
 
 17
 
-Abrogazione giusta DG del 6 dic. 2004; entrata in vigore il 1° gen. 2005
+CSC 720.000
 
 18
 
-Abrogazione giusta DG del 6 dic. 2004; entrata in vigore il 1° gen. 2005
+CSC 720.000
 
 19
 
-Abrogazione giusta DG del 6 dic. 2004; entrata in vigore il 1° gen. 2005
+CSC 720.000
 
 20
 
-Abrogazione giusta DG del 6 dic. 2004; entrata in vigore il 1° gen. 2005
+CSC 720.000
 
 21
 
-Abrogazione giusta DG del 6 dic. 2004; entrata in vigore il 1° gen. 2005
+CSC 720.000
 
 22
 
-Introduzione giusta DG del 6 dic. 2004; entrata in vigore il 1° gen. 2005
+CSC 720.000
 
 23
 
-Abrogazione giusta DG del 6 feb. 2007; entrata in vigore il 1° gen. 2007
+CSC 720.000
 
 24
 
-Testo giusta DG del 13 feb. 2006; entrato in vigore il 1° gen. 2006
+CSC 544.300
 
 25
 
-Introduzione giusta DG del 6 dic. 2004; entrata in vigore il 1° gen. 2005
+CSC 546.250
 
 26
 
-Introduzione giusta DG del 6 dic. 2004; entrata in vigore il 1° gen. 2005
+RS 642.11
 
 27
 
-La presente disposizione è una conseguenza delle modifiche nell'art. 9 cpv. 2 lett. i e nell'art. 25 cpv. 1 lett. c LAID.
+CSC 720.000
 
 28
 
-Nuova numerazione giusta DG del 6 dic. 2004; entrata in vigore il 1° gen. 2005
+CSC 720.000
 
 29
 
-Nuova numerazione giusta DG del 6 dic. 2004; entrata in vigore il 1° gen. 2005
+Cfr. art. 73 cpv. 1 LIP (RS 642.21), art. 15 e segg. dell'ordinanza sul computo globale d'imposta (RS 672.201), nonché
+art. 11 e segg. dell'ordinanza concernente la convenzione svizzero-americana di doppia imposizione (RS 672.933.61)
 
 30
 
-Nuova numerazione giusta DG del 6 dic. 2004; entrata in vigore il 1° gen. 2005
+RS 672.201
 
 31
 
-Introduzione giusta DG del 6 dic. 2004; entrata in vigore il 1° gen. 2005
+CSC 720.000
 
 32
 
-Introduzione giusta DG del 6 dic. 2004; entrata in vigore il 1° gen. 2005
+RS 823.33
 
 33
 
-CSC 544.300.
+RS 823.33
 
 34
 
-CSC 546.250.
-
-35
-
-Nuova numerazione giusta DG del 6 dic. 2004; entrata in vigore il 1° gen. 2005
-
-36
-
-Testo giusta DG del 6 dic. 2004; entrato in vigore il 1° gen. 2005
-
-37
-
-Introduzione giusta DG del 17 dic. 2002
-
-38
-
-Nuova numerazione giusta DG del 6 dic. 2004; entrata in vigore il 1° gen. 2005
-
-39
-
-RS 823.33
-
-40
-
-RS 823.33
-
-41
-
-Nuova numerazione giusta DG del 6 dic. 2004; entrata in vigore il 1° gen. 2005
-
-42
-
-Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4299; entrato in vigore il 1° gen. 2007
-
-43
-
-RS 672.201
-
-44
-
-CSC 720.430
-
-45
-
-Nuova numerazione giusta DG del 6 dic. 2004; entrata in vigore il 1° gen. 2005
-
-46
-
-CSC 720.430
-
-47
-
-CSC 720.430
-
-48
-
-Nuova numerazione giusta DG del 6 dic. 2004; entrata in vigore il 1° gen. 2005
-
-49
-
-CSC 720.030
-
-50
-
-DG prot. no. 2016
-
-51
-
-CSC 720.025
-
-52
-
-DG prot. no. 2340
-
-53
-
-CSC 720.040
-
-54
-
-DG prot. no. 2380
-
-55
-
-CSC 720.020
-
-56
-
-CSC 720.150
-
-57
-
-CSC 720.500
-
-58
-
-Suddetta legge federale entra in vigore, una volta decorso il termine di referendum (7 aprile 2001), retroattivamente il
-1° gen. 2001.
+AGS 2001 nel FUC 2001, 914 e modifiche giusta registro AGS
