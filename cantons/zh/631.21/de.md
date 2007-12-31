@@ -1,27 +1,36 @@
 ---
 jurisdiction: "ZH"
 number: "631.21"
-title: "Beschluss des Kantonsrates über die Festsetzung des Steuerfusses für die Jahre 2006 und 2007"
+title: "Beschluss des Kantonsrates über die Festsetzung des Steuerfusses für die Jahre 2008 und 2009"
 lang: "de"
-version: "2006-01-01"
-source: "https://zh.odat.ch/cc/631.21-051.html"
+version: "2008-01-01"
+source: "https://zh.odat.ch/cc/631.21-059.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22321"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Beschluss des Kantonsrates über die Festsetzung des Steuerfusses für die Jahre 2006 und 2007
+Beschluss des Kantonsrates über die Festsetzung des Steuerfusses für die Jahre 2008 und 2009
 
-(vom 12. Dezember 2005)[^1]
+(vom 11. Dezember 2007)[^1]
 
 Der Kantonsrat,
 
-nach Einsichtnahme in den Antrag des Regierungsrates vom 27. September 2005[^2] und den Antrag der Finanzkommission vom 24. November 2005,
+nach Einsichtnahme in den Antrag des Regierungsrates vom 12. September 2007[^2] und den Antrag der Finanzkommission vom 22. November 2007,
 
 beschliesst:
 
-- I. Der Steuerfuss für die Jahre 2006 und 2007 wird auf 100% der einfachen Staatssteuer festgelegt.
-- II. Veröffentlichung in der Gesetzessammlung.
+Der Steuerfuss für die Jahre 2008 und 2009 wird auf 100% der einfachen Staatssteuer festgesetzt.
 
-[^1]: OS 60, 567.
-[^2]: ABl 2005, 1080.
+# Frühere Steuerfüsse:
+
+| 2006 und 2007 | 100% | ( OS 60, 567 ) |
+|---|---|---|
+| 2003 bis 2005 | 100% | ( OS 57, 396 ) |
+| 2000 bis 2002 | 105% | ( OS 56, 75 ) |
+| 1997 bis 1999 | 108% | ( OS 54, 6 ) |
+| 1994 bis 1996 | 108% | ( OS 52, 577 ) |
+| 1991 bis 1993 | 108% | ( OS 51, 391 ) |
+
+[^1]: OS 62, 599.
+[^2]: ABl 2007, 1629.
