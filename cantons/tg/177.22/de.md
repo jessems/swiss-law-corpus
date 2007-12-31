@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "177.22"
 title: "Verordnung des Grossen Rates über die Besoldung des Staatspersonals"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/91359/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/91363/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18370"
 format: "pdf"
 ---
@@ -52,7 +52,7 @@ Regierungsrates
 
 2004.
 
-2/2007
+1/2009
 
 1
 
@@ -112,13 +112,13 @@ Die Besoldung des Staatspersonals besteht aus:
 
 2
 
-2/2007
+1/2009
 
 Besoldungsverordnung - GRV
 
 177.22
 
-2. Sozialzulagen (Familienzulage, Kinderzulage, Ausbildungszulage);
+2. Sozialzulagen (Familienzulage, Kinderzulage, Ausbildungszulage) 1);
 3. Zulagen gemäss § 2 dieser Verordnung.
 2
 Als Grundbesoldung gelten der Ansatz nach der Besoldungsklasse sowie
@@ -156,14 +156,16 @@ Der Regierungsrat regelt die individuelle positive oder negative Besoldungsentwi
 Er überprüft periodisch das staatliche Lohngefüge auf seine Marktkonformität und unterbreitet dem Grossen Rat Antrag auf Anpassung der
 Lohnkurve.
 
-2/2007
-
 Einreihungsplan
 
 Zuordnung
 der Stellen
 
 Besoldungsklassen
+
+1) Jetzt Familienzulagen; SR 836.2.
+
+1/2009
 
 3
 
@@ -220,7 +222,7 @@ höheren Prozentsatz.
 
 4
 
-2/2007
+1/2009
 
 Besoldungsverordnung - GRV
 
@@ -269,7 +271,7 @@ Leistungsprämien
 
 2) In Kraft gesetzt auf den 1. Januar 1999 gemäss RRB vom 8. Dezember 1998.
 
-2/2007
+1/2009
 
 5
 
@@ -321,15 +323,16 @@ Ausbildungszulage erhalten eine Familienzulage von Fr. 225.– pro Monat.
 2
 Der Regierungsrat regelt die Einzelheiten.
 
-1) 836.1
-2) Fassung
+1) Jetzt Gesetz über die Familienzulagen; 836.1.
+2) Fassung gemäss GRV vom 13. September
 
-gemäss GRV vom 13. September 2006, in Kraft gesetzt auf den
 1. Januar 2007.
 
 6
 
-2/2007
+2006, in Kraft gesetzt auf den
+
+1/2009
 
 Besoldungsverordnung - GRV
 
@@ -379,7 +382,7 @@ gemäss GRV vom 13. September 2006, in Kraft gesetzt auf den
 2) Fassung gemäss GRV vom 22. Oktober 2003, in Kraft gesetzt auf den 1. Januar
 2004.
 
-2/2007
+1/2009
 
 7
 
@@ -436,7 +439,7 @@ werden.
 
 8
 
-2/2007
+1/2009
 
 Besoldungsverordnung - GRV
 
@@ -490,7 +493,7 @@ abgezogen.
 
 1
 
-2/2007
+1/2009
 
 Auszahlung
 
@@ -552,7 +555,7 @@ betreffen, zur Vernehmlassung eingeladen.
 
 10
 
-2/2007
+1/2009
 
 Besoldungsverordnung - GRV
 
@@ -578,22 +581,23 @@ Rechenschaftsbericht ist aufzuführen, welchen Verwaltungsorganen die
 Mitglieder des Regierungsrates angehören. Die Einkünfte aus solchen
 Mandaten, abgesehen von ordentlichen Sitzungsgeldern und Spesenvergütungen, fallen in die Staatskasse.
 § 33 1)
-Es beziehen als Grundbesoldung in Prozenten des Maximums der obersten Besoldungsklasse:
-– die Präsidentin oder der Präsident des Obergerichtes
+Es beziehen als Grundbesoldung in Prozenten des Maximums der
+obersten Besoldungsklasse:
+die Präsidentin oder der Präsident des Obergerichtes
 115 %
-– die Vizepräsidentin oder der Vizepräsident des
+die Vizepräsidentin oder der Vizepräsident des
 Obergerichtes
 110 %
-– die übrigen vollamtlichen Mitglieder des Obergerichtes
+die übrigen vollamtlichen Mitglieder des Obergerichtes
 105 %
-– die nebenamtlichen Mitglieder des Obergerichtes
+die nebenamtlichen Mitglieder des Obergerichtes
 15 % bis 25 %
-– die Präsidentin oder der Präsident des Verwaltungsgerichtes
+die Präsidentin oder der Präsident des Verwaltungsgerichtes
 115 %
-– die Vizepräsidentin oder der Vizepräsident des
+die Vizepräsidentin oder der Vizepräsident des
 Verwaltungsgerichtes
-35 % bis 75 %
-– die übrigen Mitglieder des Verwaltungsgerichtes
+110 %
+die übrigen Mitglieder des Verwaltungsgerichtes
 35 % bis 60 %
 
 Regierung,
@@ -602,9 +606,11 @@ Staatskanzlei
 Kantonale
 Gerichte
 
-1) Fassung gemäss GRV vom 28. März 2001, in Kraft gesetzt auf den 1. Mai 2001.
+1) Fassung gemäss GRV vom 21. März 2007, in Kraft gesetzt auf den 1. Januar
 
-2/2007
+2008.
+
+1/2009
 
 11
 
@@ -660,7 +666,7 @@ werden mit Zustimmung des zuständigen Departementes festgelegt.
 
 12
 
-2/2007
+1/2009
 
 Besoldungsverordnung - GRV
 
@@ -715,7 +721,7 @@ der Besoldung richtet sich nach den Grundsätzen dieser Verordnung.
 
 2004; Änderung bisherigen Rechtes, ABl. 2003, Seite 2281.
 
-2/2007
+1/2009
 
 13
 
@@ -736,7 +742,7 @@ Diese Verordnung tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpun
 
 14
 
-2/2007
+1/2009
 
 177.22
 
@@ -818,7 +824,7 @@ Hauspersonal
 
 2004.
 
-2/2007
+1/2009
 
 15
 
@@ -909,7 +915,7 @@ Erziehungspersonal
 
 16
 
-2/2007
+1/2009
 
 177.22
 
@@ -969,7 +975,7 @@ Polizei-Beamter und Polizei-Beamtin
 
 Feste Besoldung (145 % des Minimums)
 
-2/2007
+1/2009
 
 17
 
@@ -1075,4 +1081,4 @@ sind, teilbar durch 13, auf ganze Franken gerundet.
 
 18
 
-2/2007
+1/2009
