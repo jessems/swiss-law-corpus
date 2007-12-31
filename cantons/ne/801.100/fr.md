@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "801.100"
 title: "Règlement concernant l'exercice des professions médicales et des autres professions de la santé"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/62789/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/62791/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11905"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ concernant l'exercice des professions médicales
 et des autres professions de la santé
 
 Etat au
-24 mai 2006
+er
+1 janvier 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 52 à 73 de la loi de santé, du 6 février 19951);
@@ -553,16 +554,18 @@ d'un autre titre jugé équivalent par le département.
 Section 9: Logopédiste-orthophoniste
 Activité autorisée
 
-Art. 41 1L'autorisation de pratiquer dans le canton en qualité de logopédisteorthophoniste confère à son titulaire le droit de s'occuper de la prévention, de
+Art. 415) 1L'autorisation de pratiquer dans le canton en qualité de logopédisteorthophoniste confère à son titulaire le droit de s'occuper de la prévention, de
 l'évaluation, de la correction et du traitement des troubles du langage et de la
 phonation consécutifs à des problèmes organiques ou fonctionnels chez
 l'adulte et chez l'enfant.
 2
 
 La logopédie et l'orthophonie s'exercent sous surveillance médicale lorsqu'il
-s'agit de défauts importants au sens des directives de l'Office fédéral des
-assurances sociales sur le traitement des graves difficultés d'élocution prises
-en charge par l'assurance-invalidité.
+s'agit de défauts importants pris en charge par le canton conformément au
+règlement transitoire d’exécution de la loi fédérale concernant l’adoption et la
+modification d’actes dans le cadre de la réforme de la péréquation financière et
+de la répartition des tâches entre la Confédération et les cantons (RPT) en
+matière de formation scolaire spéciale (REFOSCOS), du 19 décembre 20076).
 Titre requis
 
 Art. 42 L'autorisation de pratiquer en qualité de logopédiste-orthophoniste est
@@ -586,7 +589,15 @@ b) titre requis
 Art. 44 L'autorisation de pratiquer en qualité d'opticien est accordée aux
 personnes titulaires du certificat fédéral de capacité ou d'un autre titre jugé
 équivalent par le département.
+5)
+6)
 
+8
+
+Teneur selon R du 19 décembre 2007 (RSN 410.131.6; FO 2007 N° 97)
+RSN 410.131.6
+
+801.100
 Opticien diplômé
 ou optométriste
 a) activité
@@ -597,9 +608,6 @@ diplômé ou optométriste confère à son titulaire, outre les compétences
 reconnues à l'opticien, le droit de procéder aux examens subjectifs et objectifs
 sans cycloplégie de la vue et d'adapter les lentilles de contact.
 
-8
-
-801.100
 b) titre requis
 
 Art. 46 L'autorisation de pratiquer en qualité d'opticien diplômé ou
@@ -659,6 +667,10 @@ Art. 50 1L'autorisation de pratiquer dans le canton en qualité de
 physiothérapeute confère à son titulaire le droit de pratiquer des massages à
 but thérapeutique et d'administrer des traitements mettant en oeuvre des
 agents physiques, tels que le mouvement, la chaleur, l'eau, l'électricité ou les
+
+9
+
+801.100
 ondes électromagnétiques, destinés à améliorer, récupérer et entretenir la
 qualité et l'intégrité des principales fonctions du corps humain.
 2
@@ -670,9 +682,6 @@ Le physiothérapeute travaille en principe sur prescription médicale.
 Il peut toutefois dispenser, de manière autonome et dans les limites de ses
 compétences, des prestations d'entretien, d'hygiène, de confort et de
 prévention.
-9
-
-801.100
 Titre requis
 
 Art. 51 L'autorisation de pratiquer en qualité de physiothérapeute est
@@ -725,9 +734,13 @@ contrôle d'un psychologue-psychothérapeute ou d'un psychiatre FMH autorisé
 Commission
 spéciale
 
+10
+
 Art. 55 1Le département institue une commission spéciale présidée par le
 médecin cantonal et comprenant deux psychologues-psychothérapeutes et un
 médecin psychiatre FMH autorisés à pratiquer dans le canton.
+
+801.100
 2
 
 Cette commission donne son préavis sur toutes les demandes d'autorisation
@@ -738,9 +751,6 @@ candidats et se prononce sur les équivalences éventuelles.
 Elle fait appel à des spécialistes lorsque les demandes relèvent de méthodes
 psychothérapeutiques dont elle ne connaît pas les critères de formation.
 
-10
-
-801.100
 Section 14: Sage-femme
 Activité autorisée
 
@@ -796,6 +806,9 @@ Titre requis
 Art. 61 L'autorisation de pratiquer en qualité de technicien-dentiste est
 accordée aux personnes titulaires du diplôme fédéral de maître techniciendentiste ou d'un autre titre jugé équivalent par le département.
 
+11
+
+801.100
 Disposition
 transitoire
 
@@ -807,9 +820,6 @@ après l'entrée en vigueur du présent règlement.
 Leurs titulaires ne peuvent toutefois procéder à un travail dans la bouche du
 patient que sur la prescription d'un médecin-dentiste.
 
-11
-
-801.100
 CHAPITRE 3
 Dispositions finales
 Abrogation du droit Art. 63
@@ -818,16 +828,16 @@ antérieur
 Sont abrogés dès l'entrée en vigueur du présent règlement:
 
 a) l'arrêté concernant la réclame dans les professions médicales, médicales
-auxiliaires et paramédicales, du 9 juin 19615);
+auxiliaires et paramédicales, du 9 juin 19617);
 b) l'arrêté sur le service de garde dans les professions médicales, du 17 mars
-19866);
+19868);
 c) le règlement sur l'exercice de la chiropratique et des professions médicales
-auxiliaires, du 3 septembre 19527);
+auxiliaires, du 3 septembre 19529);
 d) le règlement concernant l'exercice de la profession de sage-femme, du 23
-juin 19618);
-e) le règlement concernant les techniciens dentistes, du 21 octobre 19529);
+juin 196110);
+e) le règlement concernant les techniciens dentistes, du 21 octobre 195211);
 f) les articles 7 à 9 du règlement provisoire d'exécution de la loi de santé, du
-31 janvier 199610).
+31 janvier 199612).
 Entrée en vigueur
 
 Art. 64
@@ -841,19 +851,19 @@ Le présent règlement entre immédiatement en vigueur.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-5)
+7)
 
 RLN III 40
 RLN XI 379
-7)
-RLN II 394
-8)
-RLN III 43
 9)
-RLN II 426
+RLN II 394
 10)
+RLN III 43
+11)
+RLN II 426
+12)
 RSN 800.100
-6)
+8)
 
 12
 
