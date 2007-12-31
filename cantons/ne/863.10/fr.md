@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "863.10"
 title: "Loi sur la préservation et l'assurance des bâtiments"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/59898/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/59899/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11342"
 format: "pdf"
 ---
@@ -16,6 +16,10 @@ avril
 
 Loi
 sur la préservation et l'assurance des bâtiments (LAB)
+
+Etat au
+er
+1 janvier 2008
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 5, alinéa 1, lettres b et j, et 55 de la Constitution de la
@@ -75,19 +79,18 @@ RSN 101
 1
 
 863.10
-Procédure et voies Art. 4
+Procédure et voies Art. 42)
 de recours
 
 1
 
 Les dispositions de la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19792), sont applicables aux décisions prises
+administratives (LPJA), du 27 juin 19793), sont applicables aux décisions prises
 en application de la présente loi.
 2
 
-Un recours contre les décisions de l'établissement peut être formé dans les
-vingt jours devant la Chambre d'assurance immobilière, puis contre la décision
-de cette dernière au Tribunal administratif.
+Les décisions de l'établissement peuvent faire l'objet d'un recours à la
+Chambre d'assurance immobilière, puis au Tribunal administratif.
 
 CHAPITRE 2
 Organisation
@@ -139,9 +142,11 @@ i) elle désigne l'organe de contrôle;
 j) elle désigne ses représentants au sein des organisations dans lesquels
 l'établissement a des intérêts.
 2)
+3)
 
 2
 
+Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
 RSN 152.130
 
 863.10
@@ -1121,7 +1126,7 @@ hypothécaires
 
 Art. 86 Si le bâtiment qui a été endommagé est hypothéqué, l'indemnité n'est
 payée au propriétaire que sur le consentement de tous les créanciers ayant un
-droit de gage sur l'immeuble (art. 804 et 822 CCS)3).
+droit de gage sur l'immeuble (art. 804 et 822 CCS)4).
 
 Restitution
 
@@ -1140,7 +1145,7 @@ subrogé aux droits du propriétaire à des dommages-intérêts contre tout tier
 qui est responsable du dommage.
 2
 
-Cette subrogation est régie par les dispositions du code des obligations4).
+Cette subrogation est régie par les dispositions du code des obligations5).
 
 3
 
@@ -1163,8 +1168,8 @@ b) a créé ou laissé créer un état de fait entraînant un changement de clas
 risques, si cet état de fait a contribué à provoquer ou à aggraver le
 dommage, sans l'annoncer et sans pouvoir justifier d'une excuse légitime;
 
-3)
 4)
+5)
 
 RS 210
 RS 220
@@ -1264,7 +1269,7 @@ demeurent jusqu'à une nouvelle estimation; elles font également règle pour
 établir la valeur à neuf.
 Abrogation
 
-Art. 99 La loi sur l'assurance des bâtiments, du 19 mai 19305), est abrogée.
+Art. 99 La loi sur l'assurance des bâtiments, du 19 mai 19306), est abrogée.
 
 Promulgation
 
@@ -1285,7 +1290,7 @@ Il fixe la date d'entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 26 juin 2003.
 L'entrée en vigueur est fixée avec effet au 1er janvier 2004.
 
-5)
+6)
 
 RLN I 596
 
