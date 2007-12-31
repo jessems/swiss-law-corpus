@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "800"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/59109/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/59112/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11186"
 format: "pdf"
 ---
@@ -78,7 +78,7 @@ die kantonale Gesetzgebung übertragen sind. Er oder sie berät das Gesundheits-
 
 Kantonstierarzt oder -tierärztin
 
-1 Der Kantonstierarzt oder die Kantonstierärztin leitet das Kantonale Veterinäramt.
+1 Der Kantonstierarzt oder die Kantonstierärztin leitet den Veterinärdienst 1a .
 
 2 Er oder sie erfüllt die Aufgaben, die ihm oder ihr durch die eidgenössische und die kantonale Gesetzgebung
 
@@ -87,9 +87,9 @@ Kantonstierarzt oder -tierärztin
 
 Kantonschemiker oder -chemikerin
 
-1 Der Kantonschemiker oder die Kantonschemikerin leitet das kantonale Amt für Lebensmittelkontrolle und
+1 Der Kantonschemiker oder die Kantonschemikerin leitet die Dienststelle Lebensmittelkontrolle und
 
-Verbraucherschutz.
+Verbraucherschutz 1b .
 
 2 Er oder sie erfüllt die Aufgaben, die ihm oder ihr durch die eidgenössische und die kantonale Gesetzgebung
 
@@ -573,9 +573,15 @@ Feststellung des Todes nicht mitgewirkt haben.
 3. Organisationen der Krankenpflege und der Hilfe zu Hause
 
 § 44
-1 Die Gemeinden sorgen für eine angemessene Krankenpflege und Hilfe zu Hause (Spitex).
+1 Die Gemeinden sorgen für eine angemessene Krankenpflege und Hilfe zu Hause (Spitex) sowie für einen
+
+angemessenen Mahlzeitendienst. 3a
 
 2 Sie können diese Aufgaben privaten oder öffentlich-rechtlichen Institutionen übertragen.
+
+3 Die Gemeinden regeln die Finanzierung und tragen die Kosten, soweit sie insbesondere nicht durch
+
+Vergütungen der betreuten Personen und der Versicherer gedeckt sind. 3a
 
 V. Prävention und Gesundheitsförderung
 § 45
@@ -600,19 +606,21 @@ Bereichen Bewegung, Ernährung und Sucht.
 
 2 Der Kanton kann im Rahmen der Voranschlagskredite an Institutionen, die sich auf dem Gebiet der
 
-Prävention und der Gesundheitsförderung betätigen, Beiträge ausrichten. Staatsbeiträge können an die
-Bedingung geknüpft werden, dass auch die Gemeinden entsprechende Beiträge leisten.
+Prävention und der Gesundheitsförderung betätigen, Beiträge ausrichten. 3b
 
-3 Das Gesundheits- und Sozialdepartement kann freiwillige medizinische Vorsorgeuntersuchungen
+3 Die gemeinsame Förderung von Institutionen gemäss Absatz 2 durch Kanton und Gemeinden erfolgt im
 
-durchführen und für die Betroffenen freiwillige vorbeugende Massnahmen ergreifen.
+Rahmen des Zweckverbandes gemäss § 24a des Sozialhilfegesetzes vom 24. Oktober 1989 3c . 3b
+
+4 Das Gesundheits- und Sozialdepartement kann freiwillige medizinische Vorsorgeuntersuchungen
+
+durchführen und für die Betroffenen freiwillige vorbeugende Massnahmen ergreifen. 3b
 § 47
 
 Rauchverbot
 
 Das Rauchen ist verboten in Innenräumen von Schulen, Verwaltungsgebäuden und Spitälern. Die Betreiber
 können Ausnahmebewilligungen für speziell bestimmte Zonen oder Räume erteilen.
-
 § 48
 
 Verkauf von Tabakwaren
@@ -735,6 +743,11 @@ klinischen Versuche mit Heilmitteln an Menschen sowie die Marktüberwachung und 
 Inspektionen gelten die Bestimmungen des Bundesgesetzes über Arzneimittel und Medizinprodukte
 (Heilmittelgesetz) vom 15. Dezember 2000 4 sowie der Pharmakopöe.
 
+3 Im Zusammenhang mit der Ein- und Ausfuhr von Betäubungsmitteln durch kranke Reisende darf der
+
+Kantonsarzt oder die Kantonsärztin besonders schützenswerte Personendaten bearbeiten, soweit dies
+aufgrund internationaler Abkommen notwendig ist. 4a
+
 2. Versand- und Detailhandel
 
 § 57
@@ -803,6 +816,7 @@ Verwertungserlös nach Abzug der Kosten.
 3 Vorbehalten bleiben das Kontrollrecht und die Einziehungsbefugnisse aufgrund der Heilmittelgesetzgebung
 
 des Bundes und der Strafbehörden.
+
 § 61
 
 Strafbestimmungen
@@ -888,9 +902,21 @@ Der Staatsschreiber: Viktor Baumeler
 
 * K 2005 2263 und G 2005 445
 1 GR 2005 1069
+1a Gemäss Änderung vom 5. Juni 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung
+der Departemente in Dienststellen, in Kraft seit dem 1. Januar 2008 (G 2007 177), wurde die Bezeichnung «Kantonales Veterinäramt»
+durch «Veterinärdienst» ersetzt.
+1b Gemäss Änderung vom 5. Juni 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung
+der Departemente in Dienststellen, in Kraft seit dem 1. Januar 2008 (G 2007 177), wurde die Bezeichnung «Kantonales Amt für
+Lebensmittelkontrolle und Verbraucherschutz» durch «Dienststelle Lebensmittelkontrolle und Verbraucherschutz» ersetzt.
 2 SR 311.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 3 SR 832.10
+3a Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurde Absatz 1 neu gefasst sowie Absatz 3
+eingefügt.
+3b Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurde Absatz 2 neu gefasst sowie ein neuer
+Absatz 3 eingefügt. Der bisherige Absatz 3 wurde zu Absatz 4.
+3c SRL Nr. 892
 4 SR 812.21. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+4a Eingefügt durch Änderung des Datenschutzgesetzes vom 18. Juni 2007 (G 2007 309), in Kraft seit dem 1. Januar 2008.
 5 G 1982 165 (SRL Nr. 800)
 6 G XIII 233 (SRL Nr. 546)
 7 SRL Nr. 305
@@ -904,3 +930,51 @@ ausgenommen sind die §§ 13, 48 Absatz 2, 51, 52, 62 Absatz 1b sowie 63 Unterab
 Ebenfalls am 1. Januar 2008 tritt die Aufhebung von § 13 des Gesetzes über das Gesundheitswesen (Gesundheitsgesetz) vom 29. Juni 1981
 in Kraft (K 2005 3109).
 14 Die Referendumsfrist lief am 16. November 2005 unbenützt ab (K 2005 2833).
+
+Tabelle der Änderungen des Gesundheitsgesetzes vom 13. September 2005 (G 2005 445)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+1.
+
+Datenschutzgesetz, 18. 6. 07
+Änderung
+Änderung
+10. 9. 07
+
+2.
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+K 2007 1743
+
+G 2007 309
+
+§ 56
+
+geändert
+
+K 2007 2468
+
+G 2007 342
+
+§§ 44, 46
+
+geändert
+
+1
