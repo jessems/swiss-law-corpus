@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "624"
 title: "Verordnung über die Quellensteuer"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/51744/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/51749/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9792"
 format: "pdf"
 ---
@@ -216,10 +216,9 @@ Das Amt für Migration hat der Dienststelle Steuern 15a neu zugezogene erwerbst�
 Personen zu melden. 16
 2
 
-Die Gemeindekanzleien haben der Dienststelle Steuern 15a An- und Abmeldung sowie
-Zivilstandsänderungen erwerbstätiger ausländischer Personen ohne Niederlassungsbewilligung zu melden. 16
-3
+3 Die Gemeinden haben der Steuerverwaltung An- und Abmeldung sowie Zivilstandsänderungen
 
+erwerbstätiger ausländischer Personen ohne Niederlassungsbewilligung zu melden. 16a
 § 15
 
 Veranlagungsbehörde
@@ -256,8 +255,8 @@ Erlass
 
 Die Dienststelle Steuern kann Schuldnern der steuerbaren Leistung, die den Steuerabzug gutgläubig nicht
 oder nicht richtig vorgenommen haben, die Nachzahlung der Steuer ganz oder teilweise erlassen, wenn deren
-
 Überwälzung auf die Steuerpflichtigen nicht mehr möglich ist.
+
 § 18 19
 
 Rückerstattung der Kirchensteuer
@@ -321,6 +320,7 @@ folgenden Richtlinien fest:
 
 1. Für die Ausscheidung der Gemeindesteueranteile ist die jeweilige Wohnsitzdauer des Arbeitnehmers
 massgebend.
+
 2. Vom Rohertrag werden vorab die Verwaltungskosten in Abzug gebracht.
 3. Vom Reinertrag wird vorerst der auf die volle Personalsteuer entfallende Betrag ausgesondert und nach
 den Vorschriften der §§ 230ff. StG verteilt.
@@ -335,7 +335,65 @@ Die Dienststelle Steuern des Kantons leistet quartalsweise provisorische Akontoz
 anspruchsberechtigten Gemeinwesen.
 2
 
-IV. Schlussbestimmungen
+IV. Vereinfachtes Abrechnungsverfahren 22a
+§ 22a 22b
+
+Anwendbares Recht
+
+Sofern sich aus den §§ 59a und 101 Absatz 1 StG sowie aus den §§ 22a–22e dieser Verordnung nichts
+anderes ergibt, gelten die Bestimmungen des Steuergesetzes über die Quellensteuer und die Bestimmungen
+dieser Verordnung sinngemäss auch für das vereinfachte Abrechnungsverfahren.
+§ 22b 22c
+
+Besteuerungsgrundlage
+
+Die Steuer wird auf der Grundlage des vom Arbeitgeber der AHV-Ausgleichskasse gemeldeten Bruttolohns
+erhoben.
+§ 22c 22d
+
+Ablieferung der Quellensteuer durch den Arbeitgeber
+
+1 Für die Abrechnung und die Ablieferung der Quellensteuer an die zuständige AHV-Ausgleichskasse gelten
+
+die Bestimmungen der Verordnung über die Alters- und Hinterlassenenversicherung vom 31. Oktober 1947
+22e
+über das vereinfachte Abrechnungsverfahren sinngemäss.
+
+2 Wird die Steuer auf die Mahnung der AHV-Ausgleichskasse hin nicht bezahlt, erstattet diese der
+
+Steuerbehörde des Kantons Meldung, in welchem der Arbeitgeber den Sitz oder Wohnsitz hat. Die
+Steuerbehörde bezieht die Steuer nach den Bestimmungen des Steuergesetzes.
+§ 22d 22f
+
+Ablieferung der Quellensteuer durch die AHV-Ausgleichskassen
+
+1 Die AHV-Ausgleichskassen haben die im vereinfachten Abrechnungsverfahren eingegangenen
+
+Quellensteuern an die Steuerbehörde des Kantons abzuliefern, in welchem die steuerpflichtige Person Ende
+Jahr der massgebenden Abrechnungsperiode ihren Wohnsitz hatte.
+
+2 Hat die steuerpflichtige Person Wohnsitz oder Aufenthalt im Ausland, haben die AHV-Ausgleichskassen
+
+die im vereinfachten Abrechnungsverfahren eingegangenen Quellensteuern an die Steuerbehörde des
+
+Kantons abzuliefern, in welchem die steuerpflichtige Person Ende Jahr der massgebenden
+Abrechnungsperiode ihren Arbeitsort hatte.
+
+3 Sind der AHV-Ausgleichskasse weder Wohnsitz noch Arbeitsort der steuerpflichtigen Person bekannt, sind
+
+die Quellensteuern mit der Steuerbehörde am Sitz oder Wohnsitz des Arbeitgebers abzurechnen und dieser
+abzuliefern.
+
+4 Die Quellensteuern sind jährlich bis spätestens Ende März des Folgejahres abzurechnen und abzuliefern.
+
+§ 22e 22g
+
+Bezugsprovision der AHV-Ausgleichskassen
+
+Den AHV-Ausgleichskassen wird eine Bezugsprovision von 10 Prozent der abgelieferten Quellensteuern
+gewährt.
+
+V. Schlussbestimmungen
 § 23
 
 Aufhebung eines Erlasses
@@ -376,12 +434,21 @@ Anhang zur Quellensteuerverordnung 24
 Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurden in den §§ 14–22 die Bezeichnungen
 «kantonale Steuerverwaltung» bzw. «Steuerverwaltung» durch «Dienststelle Steuern des Kantons» bzw. «Dienststelle Steuern» ersetzt.
 16 Fassung gemäss Änderung vom 8. September 2000, in Kraft seit dem 1. Januar 2001 (G 2000 297).
+16a Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 17 Fassung gemäss Änderung vom 8. September 2000, in Kraft seit dem 1. Januar 2001 (G 2000 297).
 18 Fassung gemäss Änderung vom 8. September 2000, in Kraft seit dem 1. Januar 2001 (G 2000 297).
 19 Fassung gemäss Änderung vom 8. September 2000, in Kraft seit dem 1. Januar 2001 (G 2000 297).
 20 Aufgehoben durch Änderung vom 28. September 1999, in Kraft seit dem 1. Januar 2000 (G 1999 289).
 21 Fassung gemäss Änderung vom 8. September 2000, in Kraft seit dem 1. Januar 2001 (G 2000 297).
 22 Fassung gemäss Änderung vom 8. September 2000, in Kraft seit dem 1. Januar 2001 (G 2000 297).
+22a Eingefügt durch Änderung vom 21. August 2007, in Kraft seit dem 1. Januar 2008 (G 2007 286).
+22b Eingefügt durch Änderung vom 21. August 2007, in Kraft seit dem 1. Januar 2008 (G 2007 286).
+
+22c Eingefügt durch Änderung vom 21. August 2007, in Kraft seit dem 1. Januar 2008 (G 2007 286).
+22d Eingefügt durch Änderung vom 21. August 2007, in Kraft seit dem 1. Januar 2008 (G 2007 286).
+22e SR 831.101; AS 2007 359
+22f Eingefügt durch Änderung vom 21. August 2007, in Kraft seit dem 1. Januar 2008 (G 2007 286).
+22g Eingefügt durch Änderung vom 21. August 2007, in Kraft seit dem 1. Januar 2008 (G 2007 286).
 23 V XV 363 (SRL Nr. 624)
 24 Aufgehoben durch Änderung vom 8. September 2000, in Kraft seit dem 1. Januar 2001 (G 2000 297).
 
@@ -427,28 +494,42 @@ G 1996 315
 G 1999 289
 G 2000 297
 
+geändert
+geändert
+aufgehoben
+geändert
+
+4.
+5.
+6.
+
+Änderung
+Änderung
+Änderung
+
+1. 12. 06
+21. 8. 07
+11. 12. 07
+
+—
+—
+—
+
+G 2006 377
+G 2007 286
+G 2007 445
+
 §§ 1, 2, Anhang
 §§ 5, 19
 Anhang
 Ingress, §§ 1–5, 7,
 12–16, 18, 20, 22
 §§ 1, 6, 7, 14
-
-geändert
-geändert
-aufgehoben
-
-4.
-
-Änderung
-
-1. 12. 06
-
-—
-
-G 2006 377
+Titel vor § 22a, § 22a–e
+§ 14
 
 1
 
 geändert
+eingefügt
 geändert
