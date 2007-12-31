@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "172.111"
 title: "Décret d'organisation du Gouvernement et de l'administration cantonale"
 lang: "fr"
-version: "2007-03-01"
-source: "https://www.lexfind.ch/tolv/48723/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/48728/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9197"
 format: "pdf"
 ---
@@ -514,8 +514,8 @@ Commissions
 
 Art. 41 Sont adjointes au Service des arts et métiers et du travail :
 a) la commission de l'assurance-chômage;
-b) la commission d'examens des armuriers et la commission des examens
-de courtiers en immeubles, sous réserve que ces commissions soient
+b) la commission d'examens des armuriers et la commission des examens de
+courtiers en immeubles, sous réserve que ces commissions soient
 instituées par la législation.
 SECTION 4 : …45)
 
@@ -574,13 +574,15 @@ SECTION 1 : Dispositions générales
 Attributions du
 Gouvernement
 
-Art. 50
-Dans le cadre du Département de l'Environnement et de
+Art. 5055) Dans le cadre du Département de l'Environnement et de
 l'Equipement, le Gouvernement a notamment les attributions suivantes :
-a) élaboration d'un plan d'aménagement du territoire;
-b) politique de protection de l'environnement;
-c) mise sous protection des réserves et curiosités naturelles;
-d) élaboration des plans cantonaux de lotissement.
+a) élaboration du plan directeur cantonal de l'aménagement du territoire et du
+plan directeur cantonal des forêts;
+b) adoption des plans spéciaux cantonaux;
+c) définition d'une politique de protection de l'environnement et d'une
+politique forestière;
+d) création de réserves et mise sous protection du patrimoine naturel et
+paysager d'importance régionale.
 
 Attributions
 du chef du
@@ -599,12 +601,19 @@ c) contrôle des projets importants relatifs aux routes et aux constructions;
 d) mesures visant au développement des transports publics;
 e) toute autre attribution conférée par la législation.
 
-a) le Service de l'aménagement du territoire;
-b) l'Office des eaux et de la protection de la nature;
-c) l'Office des forêts39);
-d) le Service des ponts et chaussées;
-e) le Service des constructions et des domaines;
-f) le Service des transports et de l'énergie.
+a)
+le Service de l'aménagement du territoire;
+55)
+l'Office l'environnement;
+b)
+c)
+…56)
+d)
+le Service des ponts et chaussées;
+e)
+le Service des constructions et des domaines;
+f)
+le Service des transports et de l'énergie.
 SECTION 2 : Service de l'aménagement du territoire
 Attributions
 
@@ -617,11 +626,10 @@ c) …26)
 d) …26)
 e) traitement des subventions en faveur de l'aménagement régional et local
 et en faveur de la viabilité de terrains à bâtir;
-f) organisation et surveillance de la tenue du cadastre;
-
 11
 
 172.111
+f) organisation et surveillance de la tenue du cadastre;
 g) collaboration avec le Service de l'économie rurale, le Service des
 constructions et des domaines, le Service des ponts et chaussées et le
 Service des transports et de l'énergie;
@@ -647,140 +655,105 @@ Commission
 
 Art. 54 La commission du plan d'aménagement est adjointe au Service de
 l'aménagement du territoire.
-SECTION 3 : Office des eaux et de la protection de la nature
+SECTION 3 : Office de l'environnement55)
 
 Attributions
 
-Art. 55 L'Office des eaux et de la protection de la nature a les attributions
-suivantes :
-a)
-b)
-c)29)
-d)
-e)
-f)
-g)
-h)
-i)
-j)
-k)
-l)
-m)
-
-élaboration, en collaboration avec le Service juridique, de la législation
-relative aux eaux et à la protection de la nature;
-mesures concernant l'alimentation en eau potable et en eau d'usage;
-exécution de la législation sur les produits toxiques, lutte contre les
-dangers dus aux hydrocarbures et élimination des ordures;
-surveillance des gravières et des carrières;
-études et propositions concernant l'économie énergétique et
-hydraulique;
-administration de la régale des mines;
-contrôle de l'eau;
-protection des réserves et curiosités naturelles, des espèces végétales
-et animales;
-mesures d'encouragement à la protection de la nature et politique
-d'information en la matière;
-lutte contre la pollution de l'air, du sol, de l'eau et lutte contre le bruit;
-gestion de l'installation piscicole de Saint-Ursanne;
-gestion de la régale de la chasse et de la pêche;
-direction et surveillance de la chasse et de la pêche;
+Art. 5555) L'Office de l'environnement a les attributions suivantes :
+a) élaboration, en collaboration avec le Service juridique, de la législation
+relative à la protection de l'environnement, des eaux, de la nature et du
+paysage, à l'approvisionnement en eau, à l'utilisation des eaux, aux cours
+d'eau, aux produits chimiques, à la forêt, à la chasse et à la pêche;
+b) exécution des tâches découlant de la législation fédérale et cantonale;
+c) examen des projets et des demandes de subventions dans les domaines
+précités;
+d) exercice et surveillance de la police dans les domaines relevant de sa
+compétence;
+e) exécution des mesures de protection des réserves naturelles et des objets
+d'importance nationale ou régionale;
+f) gestion et surveillance des forêts de l'Etat;
+g) surveillance technique et financière de la gestion des forêts appartenant à
+d'autres collectivités publiques et haute surveillance sur les forêts privées;
+h) surveillance des gravières et des carrières;
+i) administration de la régale des mines;
+j) toute autre attribution conférée par la législation.
 
 12
 
 172.111
-n) formation et perfectionnement du personnel de surveillance de la chasse
-et de la pêche;
-o) toute autre attribution conférée par la législation.
+
 Siège
 
-Art. 56 L'Office des eaux et de la protection de la nature a son siège à SaintUrsanne.
+Art. 5656)
 
 Commissions
 
-Art. 57 A l'Office des eaux et de la protection de la nature sont adjointes :
-a) la commission pour la protection de l'environnement;
+Art. 5755) A l'Office de l'environnement sont adjointes :
+a) la commission de la protection de la nature et du paysage;
 b) la commission de la faune;
-c) la commission de la pêche;
-d) la commission pour la lutte contre les dégâts dus aux hydrocarbures et la
-commission des mines, sous réserve qu'elles soient instituées par la
-législation.
-SECTION 4 : Office des forêts39)
+c) la commission de la pêche.
+SECTION 4 : …58)
 
 Attributions
 
-Art. 588) L'Office des forêts39) a les attributions suivantes :
+Art. 5856)
+
+Arrondissement
+forestier
+
+Art. 5930)
+forestier.55)
+2
+
+1
+
+L'Office de l'environnement comprend un arrondissement
+
+Ce dernier a les attributions suivantes55) :
+
 a)
 b)
 c)
+
+orientation de la sylviculture et suivi des opérations sylvicoles;
+conseils techniques et de gestion aux propriétaires de forêts publiques;
+collaboration à la planification et à la surveillance des travaux
+forestiers;
+cbis)57) collaboration à la surveillance des mesures subventionnées;
 d)
+participation à l'aménagement forestier;
+dbis)57) collaboration à l'exercice de la police forestière;
 e)
+surveillance des triages et coordination de leurs activités;
 f)
+encadrement technique des gardes forestiers de triage;
 g)
+application et contrôle des mesures phytosanitaires;
 h)
-i)
+vulgarisation forestière;
+i)55) contrôle et suivi de la gestion des forêts et des pâturages boisés dans
+le respect des principes du développement durable;
 j)
-k)40)
-l)44)
-m)
-n)
-
-o)
-Arrondissements
-forestiers
-
-élaboration, en collaboration avec le Service juridique, de la législation
-relative aux forêts;
-études et propositions en vue de la définition d'une politique forestière;
-gestion et surveillance des forêts de l'Etat;
-surveillance technique et financière de l'administration des forêts
-appartenant à d'autres collectivités publiques;
-haute surveillance sur les forêts privées;
-conduite de l'aménagement forestier et des inventaires;
-planification et surveillance générales des mesures subventionnées;
-coordination de l'activité des arrondissements forestiers;
-exercice et surveillance générale de la police forestière;
-direction des projets forestiers de l'Etat;
-observation et lutte contre les parasites et les maladies de la forêt;
-perfectionnement du personnel forestier;
-approvisionnement en matériel forestier de reproduction;
-collaboration avec les services de l'économie rurale, de l'aménagement
-du territoire, des constructions et des domaines, ainsi qu'avec l'Office
-des eaux et de la protection de la nature;
 toute autre attribution conférée par la législation.
 
-Art. 5930) 1 L'Office des forêts comprend quatre arrondissements forestiers.
-2
+Sièges
 
-Chaque arrondissement a les attributions suivantes :
+Art. 6040)55) L'Office de l'environnement et l'arrondissement forestier ont leur
+siège à Saint-Ursanne.
 
-a) orientation de la sylviculture et suivi des opérations sylvicoles;
 13
 
 172.111
-b) conseils techniques et de gestion aux propriétaires de forêts publiques;
-c) collaboration à la planification et à la surveillance des travaux forestiers;
-d) participation à l'aménagement forestier;
-e) surveillance des triages et coordination de leurs activités;
-f) encadrement technique des gardes forestiers de triage;
-g) application et contrôle des mesures phytosanitaires;
-h) vulgarisation forestière;
-i) tenue de statistiques et de registres;
-j) toute autre attribution conférée par la législation.
-Sièges
 
-Art. 6040) L'Office des forêts et les arrondissements forestiers ont leur siège à
-Saint-Ursanne.
 SECTION 5 : Service des ponts et chaussées
-
 Attributions
 
 Art. 61 Le Service des ponts et chaussées a les attributions suivantes :
 a) élaboration, en collaboration avec le Service juridique, de la législation
 relative aux ponts et chaussées;
-b) établissement d'un plan cantonal d'aménagement routier, d'entente avec
-le Service de l'aménagement du territoire, les communes et les
-associations intéressées;
+b) établissement d'un plan cantonal d'aménagement routier, d'entente avec le
+Service de l'aménagement du territoire, les communes et les associations
+intéressées;
 c) réalisation du projet routier "Transjurane";
 d) construction et entretien des routes cantonales;
 e) signalisation routière;
@@ -800,12 +773,8 @@ Organisation
 régionale
 
 Art. 62 Le service d'entretien des routes est organisé sur une base régionale.
-
-14
-
-172.111
-
 SECTION 6 : Service des constructions et des domaines
+
 Attributions
 
 Art. 63 Le Service des constructions et des domaines a les attributions
@@ -823,6 +792,10 @@ permis de
 construire
 
 Art. 6426)
+
+14
+
+172.111
 
 SECTION 7 : Service des transports et de l'énergie
 Attributions
@@ -851,22 +824,22 @@ du chef du
 Département
 
 Art. 67 Le chef du Département a les attributions suivantes :
+
+Unités
+administratives
+
+Art. 6844) Le Département comprend :
+
 a)44)
 mesures visant à assurer le droit à l'enseignement et à la formation;
 abis)46) coordination entre la scolarité obligatoire et la formation;
 ater)46) mesures d'encouragement du perfectionnement professionnel;
-15
-
-172.111
 b) soutien aux activités culturelles;
 c) conservation et mise en valeur du patrimoine;
 d) encouragement de l'éducation des adultes;
 e) encouragement de la pratique générale du sport;
 f) toute autre attribution conférée par la législation.
-Unités
-administratives
 
-Art. 6844) Le Département comprend :
 a) le Service de l'enseignement de la préscolarité et de la scolarité
 obligatoire;
 b) le Service de la formation des niveaux secondaire ll et tertiaire;
@@ -875,6 +848,10 @@ d) un office dénommé "Centre d'orientation scolaire et professionnelle et de
 psychologie scolaire";
 e) l'Office de la culture;
 f) l'Office des sports.
+
+15
+
+172.111
 
 Conseil scolaire
 
@@ -909,9 +886,6 @@ financiers et du budget de l’enseignement de la préscolarité et de la
 scolarité obligatoire et traitement des affaires financières y relatives;
 d) règlement des questions administratives concernant le corps enseignant,
 notamment le contrôle de son effectif;
-16
-
-172.111
 e) surveillance et conseil pédagogique des enseignants;
 f) surveillance, conseil et assistance administrative des directeurs et des
 autorités scolaires locales;
@@ -924,6 +898,11 @@ psychologie scolaire, le Service de la santé, le Bureau de l’égalité entre
 femmes et hommes ainsi que l’Office des sports;
 i) éducation et formation des handicapés;
 j) toute autre attribution conférée par la législation.
+
+16
+
+172.111
+
 Commissions
 
 Art. 7033)46) Sont subordonnées au Service de l'enseignement de la
@@ -958,12 +937,9 @@ Centre d'orientation scolaire et professionnelle et de psychologie scolaire,
 le Service de la santé, le Bureau de l'égalité entre femmes et hommes
 ainsi que l'Office des sports;
 g) traitement des dossiers concernant les hautes écoles;
-
-17
-
-172.111
 h) suivi du parcours de formation des étudiants jurassiens;
 i) toute autre attribution conférée par la législation.
+
 Section des
 bourses
 
@@ -975,6 +951,11 @@ Elle a les attributions suivantes :
 
 a) application de la législation sur les bourses et les prêts d'études;
 b) toute autre attribution conférée par la législation.
+
+17
+
+172.111
+
 Commissions
 
 Art. 72a44) Au Service de la formation des niveaux secondaire II et tertiaire
@@ -1238,7 +1219,7 @@ les successions et les donations, impôt sur les gains immobiliers, impôts
 supplémentaires, impôts municipaux (partages);
 d) évaluations officielles;
 e) lutte contre la fraude fiscale;
-toute autre attribution conférée par la législation.
+f) toute autre attribution conférée par la législation.
 22
 
 172.111
@@ -1606,36 +1587,34 @@ poursuites et faillites.
 
 La législation fixe les attributions du préposé et le fonctionnement des
 registres.
-SECTION 4 : Service de l'état civil et des habitants
+SECTION 4 : Service de la population59)
 
-Service de l'état
-civil et des
-habitants
+Service de la
+population
 
-Art. 119 Le Service de l'état civil et des habitants34) a notamment les
-attributions suivantes :
-a)
-b)
-c)35)
-d)
-e)
-f)
+Art. 11959)
+suivantes :
 
+Le Service de la population a notamment les attributions
+
+a) autorité inférieure de surveillance en matière d'état civil;
+b) surveillance administrative de l'Office de l'état civil du Jura;
+c) tâches confiées par le Confédération en lien avec le système informatisé
+de l'état civil;
+d) traitement des affaires de l'état civil conformément aux dispositions légales
+fédérales et cantonales;
+e) préparation des décisions relatives aux requêtes de changement de nom;
+f) préparation des décisions relatives aux demandes de naturalisation et de
+libération des liens du droit de cité;
+g) surveillance du contrôle des habitants des communes et des bourgeoisies;
+h) contrôle des étrangers (police des étrangers et asile);
+i) intégration des étrangers et lutte contre le racisme;
+j) toute autre attribution conférée par la législation.
 Office de l'état
-civil
+civil du Jura59)
 
-autorité inférieure de surveillance en matière d'état civil;
-traitement des affaires de l'état civil conformément aux dispositions
-légales fédérales et cantonales;
-préparation des décisions relatives aux requêtes de changement de
-nom, de naturalisation et de libération des liens du droit de cité;
-surveillance des contrôles des habitants des communes;
-contrôle des étrangers;
-toute autre attribution conférée par la législation.
-
-Art. 12036) 1 L'office de l'état civil est rattaché administrativement au Service
-de l'état civil et des habitants.
-
+Art. 12036) 1 L'Office de l'état civil du Jura est rattaché administrativement au
+Service de la population.59)
 29
 
 172.111
@@ -2187,8 +2166,8 @@ Nouvelle teneur selon le ch. III du décret du 20 mai 1992, en vigueur depuis le
 29)
 Nouvelle teneur selon le ch. l du décret du 16 mai 2001, en vigueur depuis le 1er juin 2002
 30)
-Nouvelle teneur selon le ch. l du décret du 16 mai 2001, en vigueur depuis le 1er
-septembre 2002
+Nouvelle teneur selon le ch. l du décret du 16 mai 2001, en vigueur depuis le 1er septembre
+2002
 31)
 Nouvelle teneur selon l'art. 158 de la loi scolaire du 20 décembre 1990, en vigueur depuis
 le 1er août 1991 (RSJU 410.11). Nouvelle teneur selon le ch. l du décret du 26 juin 2002,
@@ -2224,8 +2203,8 @@ Abrogé(e)s par l'article 26, alinéa 4, de la loi du 19 mai 2004 sur la formati
 professionnelle en agriculture et en économie familiale (RSJU 915.11), en vigueur depuis
 le 1er août 2004
 42)
-Nouvelle teneur selon le ch. l du décret du 4 décembre 2002, en vigueur depuis le 1er
-janvier 2005
+Nouvelle teneur selon le ch. l du décret du 4 décembre 2002, en vigueur depuis le
+1er janvier 2005
 43)
 Abrogé par le ch. l du décret du 4 décembre 2002, en vigueur depuis le 1er janvier 2005
 44)
@@ -2251,14 +2230,14 @@ Titre introduit par l'article 22 de la loi du 24 mai 2006 sur l'organisation de 
 et de la formation des niveaux secondaire ll et tertiaire, en vigueur depuis le 1er septembre
 2006 (RSJU 412.01)
 48)
-Nouvelle teneur selon le ch. l du décret du 22 novembre 2006, en vigueur depuis le 1er
-janvier 2007
+Nouvelle teneur selon le ch. l du décret du 22 novembre 2006, en vigueur depuis le
+1er janvier 2007
 49)
 Abrogé(e)s par le ch. l du décret du 22 novembre 2006, en vigueur depuis le 1er janvier
 2007
 50)
-Nouvelle teneur selon le ch. l du décret du 13 décembre 2006, en vigueur depuis le 1er
-janvier 2007
+Nouvelle teneur selon le ch. l du décret du 13 décembre 2006, en vigueur depuis le
+1e janvier 2007
 51)
 Abrogé(e) par le ch. l du décret du 13 décembre 2006, en vigueur depuis le 1er janvier
 2007
@@ -2271,6 +2250,18 @@ Nouvelle dénomination selon l'art. 78 de la loi du 15 décembre 2000 sur l'acti
 54)
 Abrogé(e) par le ch. ll, alinéa 2, de la loi du 13 décembre 2006, en vigueur depuis le
 1er mars 2007
+55)
+Nouvelle teneur selon le ch. I du décret du 20 juin 2007, en vigueur depuis le 1er janvier
+2008
+56)
+Abrogé(e) par le ch. I du décret du 20 juin 2007, en vigueur depuis le 1er janvier 2008
+57)
+Introduite par le ch. I du décret du 20 juin 2007, en vigueur depuis le 1er janvier 2008
+58)
+Titre abrogé par le ch. I du décret du 20 juin 2007, en vigueur depuis le 1er janvier 2008
+59)
+Nouvelle teneur selon le ch. I du décret du 21 novembre 2007, en vigueur depuis le
+1er janvier 2008
 
 40
 
@@ -2356,13 +2347,13 @@ SECTION 2 : Service de l'aménagement du territoire
 Attributions................................................................................................................... 53
 Section des permis de construire............................................................................... 53a
 Commission ................................................................................................................. 54
-SECTION 3 : Office des eaux et de la protection de la nature
+SECTION 3 : Office de l'environnement
 Attributions................................................................................................................... 55
-Siège ........................................................................................................................... 56
+(article 56 abrogé)
 Commissions ............................................................................................................... 57
-SECTION 4 : Office des forêts
-Attributions................................................................................................................... 58
-Arrondissements forestiers .......................................................................................... 59
+SECTION 4 : … (titre abrogé)
+(article 58 abrogé)
+Arrondissement forestier.............................................................................................. 59
 Sièges.......................................................................................................................... 60
 SECTION 5 : Service des ponts et chaussées
 Attributions................................................................................................................... 61
@@ -2473,8 +2464,8 @@ SECTION 3 : Office des poursuites et faillites
 Office des poursuites et faillites.................................................................................. 117
 Registre de l'engagement du bétail et des pactes de réserve de propriété................ 118
 SECTION 4 : Service de l'état civil et des habitants
-Service de l'état civil et des habitants ........................................................................ 119
-Office de l'état civil ..................................................................................................... 120
+Service de la population............................................................................................. 119
+Office de l'état civil du Jura ........................................................................................ 120
 
 46
 
