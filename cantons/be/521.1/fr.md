@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "521.1"
 title: "Kantonales Bevölkerungsschutz- und Zivilschutzgesetz"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/111994/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/111999/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20792"
 format: "pdf"
 ---
@@ -77,7 +77,7 @@ Organisations partenaires
 Les organisations partenaires suivantes collaborent au sein de la protection de la population:
 a
 
-la police,
+les organes de police du canton et des communes, [Teneur du 11. 3. 2007]
 
 b
 
@@ -391,7 +391,7 @@ l'administration communale,
 
 d
 
-la police communale,
+les organes de police des communes, [Teneur du 11. 3. 2007]
 
 e
 
@@ -420,12 +420,15 @@ en situation d'urgence dépassant le cadre de la commune ou de la région, sous 
 
 tâches de conduite et de coordination.
 2.4 Organisations partenaires
-2.4.1 Police
+2.4.1 Organe de police [Teneur du 11. 3. 2007]
 Art. 27
-1 La police assume les tâches qui lui incombent en cas de catastrophe et en situation d'urgence
+1 Les organes de police du canton et des communes assument les tâches qui leur [Teneur du 11. 3. 2007]
 
-conformément à la loi du 8 juin 1997 sur la police (LPol [RSB 551.1]).
-2 Les tâches de coordination initiales dans la région sinistrée incombent à la police.
+incombent en cas de catastrophe et en situation d'urgence conformément à la loi du 8 juin 1997 sur la
+police (LPol [RSB 551.1]).
+2 Les tâches de coordination initiales dans la région sinistrée incombent aux organes de police du canton
+
+et des communes [Teneur du 11. 3. 2007] .
 3 La Police cantonale
 
 a
@@ -469,7 +472,7 @@ conformément à la loi du 20 janvier 1994 sur la protection contre le feu et su
 2.4.3 Soins hospitaliers et sauvetage
 Art. 29
 Les soins hospitaliers et préhospitaliers en cas de catastrophe et en situation d'urgence sont régis par la
-loi du 5 juin 2006 sur les soins hospitaliers (LSH [RSB 812.11]).
+loi du 5 juin 2005 sur les soins hospitaliers (LSH) [RSB 812.11].
 2.4.4 Service sanitaire coordonné (SSC)
 Art. 30
 Mission
@@ -482,6 +485,7 @@ d'assister au mieux les patients et patientes en cas de catastrophe ou en situat
 sanitaire coordonné et ordonne les mesures requises. Les dispositions de l'article 31 sont réservées.
 Art. 31
 Compétence
+
 1 En cas de catastrophe ou en situation d'urgence, le Conseil-exécutif est habilité
 
 a
@@ -617,10 +621,10 @@ Communes
 1 Les communes désignent un organe compétent et en fixent l'organisation selon les prescriptions
 
 cantonales.
+
 2 Sur injonction de la Direction de la police et des affaires militaires, elles prennent les mesures qui
 
 s'imposent pour préparer l'approvisionnement économique.
-
 Art. 43
 Entreprises et organisations économiques
 Les entreprises et les organisations économiques sont tenues de renseigner les services cantonaux
@@ -675,9 +679,9 @@ Formations cantonales
 2 Les organisations de protection civile mettent à la disposition du canton les personnes astreintes dont il
 
 a besoin pour ces tâches.
+
 Art. 49
 Attribution, incorporation, réserve
-
 1 Lors du recrutement auquel elle procède, la Confédération incorpore toutes les personnes astreintes au
 
 service dans une fonction de base et les attribue à l'organisation de protection civile à laquelle leur
@@ -745,11 +749,11 @@ pour des interventions dans l'intérêt de la communauté.
 
 Art. 55
 Durée
+
 1 La durée des services au sens de l'article 54, lettre a n'est pas limitée.
 2 La durée des services au sens de l'article 54, lettre b est limitée à deux semaines par événement. Pour
 
 les services au sens de l'article 54, lettre c, la limite est d'une semaine par année.
-
 3 Pour les services au sens de l'article 54, lettres b et c, les cadres et spécialistes peuvent être convoqués
 
 pour des durées supplémentaires de quatre jours au plus.
@@ -813,9 +817,9 @@ d'organisation (art. 42, al. 2 LPPCi), les subventions cantonales ne doivent pas
 l'exception de celles qui ont servi à financer l'acquisition du terrain, pour autant que l'aliénation de celui-ci
 rapporte un bénéfice.
 3.5 Matériel
+
 Art. 62
 Matériel cantonal
-
 1 Le canton acquiert le matériel supplémentaire nécessaire pour ses formations.
 2 Il entretient le matériel de ses formations et le matériel standard fédéral dont il a décidé la conservation
 
@@ -934,9 +938,9 @@ mai 1989 sur la procédure et la juridiction administratives (LPJA [RSB 155.21])
 Art. 74
 Droit au remboursement
 Le canton et les communes peuvent demander que le ou la responsable rembourse les frais occasionnés
+
 par l'intervention, le déblaiement et la remise en état lorsque les conditions fondant sa responsabilité sont
 remplies.
-
 Art. 75
 Service sanitaire coordonné
 1 Le canton supporte les frais d'organisation, d'instruction et d'intervention des titulaires de fonctions du
@@ -989,8 +993,8 @@ Adaptations
 Les communes adaptent leur organisation dans les deux années qui suivent l'entrée en vigueur de la
 présente loi.
 Art. 82
-Modification d'actes législatifs
 
+Modification d'actes législatifs
 Les actes législatifs suivants sont modifiés
 1. Loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (Loi
 d'organisation, LOCA [RSB 152.01]):
@@ -1024,3 +1028,6 @@ Les articles 30, 63 et 65 LExtra sont abrogés le 1er janvier 2006.
 Appendice
 24.6.2004 L
 ROB 04–100; en vigueur dès le 1. 1. 2005
+Modification
+11.3.2007 L
+ROB 07–91 (II.); L sur la police (LPol); en vigueur dès le 1. 1. 2008
