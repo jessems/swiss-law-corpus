@@ -3,111 +3,138 @@ jurisdiction: "UR"
 number: "20.2205"
 title: "Pflegeheimliste für den Kanton Uri"
 lang: "de"
-version: "2003-10-01"
-source: "https://www.lexfind.ch/tolv/87897/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/87899/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17818"
 format: "pdf"
 ---
 
 20.2205
 Pflegeheimliste für den Kanton Uri
-(vom 25. Juni 2002 1 ; Stand am 1. Januar 2007)
+(vom 25. September 20071; Stand am 1. Januar 2008)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf Artikel 39 des Bundesgesetzes vom 18. März 1994 über die
-Krankenversicherung (KVG) 2 ,
+Krankenversicherung (KVG)2,
 beschliesst:
 Artikel 1
 
 Pflegeheimliste
 
-Folgende Einrichtungen werden zugelassen, Leistungen gemäss Krankenversicherungsgesetz 3 zu erbringen:
-a) Spezialisierte Einrichtungen der Langzeitpflege: 4
-Kantonsspital Uri, Altdorf,
-Geriatrieabteilung Pflegewohngruppe Höfli, Altdorf
-b) Pflegeheime:
-Alters- und Pflegeheim Rosenberg, Altdorf
-Betagten- und Pflegeheim Ursern, Andermatt
-Alters- und Pflegeheim Gosmergartä, Bürglen
-Urner Altersheim, Flüelen
-Betagten- und Pflegeheim Spannort, Erstfeld
-Betagten- und Pflegeheim, Wassen
-c) Altersheime mit Infrastruktur für Langzeitpflege:
+Folgende Einrichtungen werden zugelassen, Leistungen gemäss Bundesgesetz über die Krankenversicherung zu erbringen:
+Institution
+
+Leistungsauftrag
+
+maximale Anzahl
+Pflegebetten
+
+Alters- und Pflegeheim Gosmergartä,
+Bürglen
+
+alle Pflegestufen
+
+69
+
+Alters- und Pflegeheim Rosenberg,
+Altdorf
+
+alle Pflegestufen
+
+147
+
+Alters- und Pflegeheim Rüttigarten,
+Schattdorf
+
+alle Pflegestufen
+
+84
+
 Alterspension Seerose, Flüelen
-Betagtenheim, Schattdorf
-Artikel 2
 
-Leistungsauftrag, Anzahl Pflegeplätze
+alle Pflegestufen
 
-1 Die Einrichtungen nach Artikel 1 erbringen die Pflege und medizinische
+33
 
-Betreuung von Langzeitpatientinnen und -patienten gemäss Krankenversicherungsgesetz 5 .
-2 Dabei sind als Pflegeplätze (BESA-Pflegestufe 2 bis 4) anerkannt:
-a) 100 Prozent des Bettenbestandes der Einrichtung nach Artikel 1 Buchstabe a;
-b) 75 Prozent des Bettenbestandes der Einrichtungen nach Artikel 1 Buchstabe b;
+Betagten- und Pflegeheim Oberes
+Reusstal, Wassen
+
+alle Pflegestufen
+
+42
+
+"Spannort - Wohnen Begleiten
+Pflegen", Erstfeld
+
+alle Pflegestufen
+
+77
+
+Betagten- und Pflegeheim Ursern,
+Andermatt
+
+alle Pflegestufen
+
+22
+
+Kantonsspital Uri, Geriatrieabteilung,
+Altdorf
+
+alle Pflegestufen
+
+43
+
+Pflegewohngruppe Höfli, Altdorf
+
+alle Pflegestufen
+
+20
+
+Urner Altersheim, Flüelen
+
+alle Pflegestufen
+
+57
+
 ___________
 1
-
-AB vom 5. Juli 2002.
-SR 832.10
-SR 832.10
-4
-Fassung gemäss RRB vom 23. September 2003, in Kraft gesetzt auf den 1. Oktober
-2003 (AB vom 10. Oktober 2003).
-5
-SR 832.10
 2
-3
+
+AB vom 5. Oktober 2007
+SR 832.10
 
 1
 
 20.2205
-c) 50 Prozent des Bettenbestandes der Einrichtungen nach Artikel 1 Buchstabe c.
-Artikel 3
-
-Qualitätssicherung im stationären Pflegebereich,
-Bedarfsdeckung
-
-1 Die Gesundheits-, Sozial- und Umweltdirektion erlässt nach Rücksprache
-
-mit den Einrichtungen nach Artikel 1, den Krankenversicherern sowie dem
-Heimverband Schweiz, Sektion Uri, Qualitätsrichtlinien für die stationäre
-Langzeitpflege und überprüft deren Einhaltung.
-2 Die Einrichtungen nach Artikel 1 Buchstabe b und c können bei Bedarf
-dem Regierungsrat beantragen, die Zahl der nach Artikel 2 anerkannten
-Pflegeplätze zu erhöhen, sofern sie der Gesundheits-, Sozial- und Umweltdirektion den Nachweis erbringen, dass sie die Qualitätsrichtlinien auch für
-die zusätzlichen Pflegeplätze erfüllen.
-3 Unabhängig von der Qualitätsüberprüfung durch die Gesundheits-, Sozialund Umweltdirektion ist jede auf der Pflegeheimliste des Kantons Uri aufgeführte Einrichtung verpflichtet, die Qualität ihrer Leistungen laufend und systematisch zu überprüfen. Der Gesundheits-, Sozial- und Umweltdirektion ist
-auf Ersuchen Einblick in dieses selbst gewählte System der Qualitätssicherung zu gewähren.
-Artikel 4
+Artikel 2
 
 Rechtsmittelbelehrung
 
-Gegen diesen Beschluss kann nach Artikel 53 KVG 6 innert dreissig Tagen
-seit der Eröffnung Beschwerde an den Bundesrat erhoben werden.
-Artikel 5
+1 Gegen diesen Beschluss kann innert 30 Tagen seit der Eröffnung beim
+
+Bundesverwaltungsgericht Beschwerde erhoben werden (Art. 34 VGG3).
+2 Das Verfahren richtet sich nach dem Bundesgesetz über das Verwaltungsverfahren4.
+Artikel 3
 
 Aufhebung bisherigen Rechts
 
-Es werden aufgehoben:
-a) der Regierungsratsbeschluss vom 8. Januar 1996 über die nach Krankenversicherungsgesetz zugelassenen Pflegeheime 7 ;
-b) die Pflegeheimliste für den Kanton Uri vom 9. Dezember 1997 8 .
-Artikel 6
+Die Pflegeheimliste für den Kanton Uri vom 25. Juni 20025 wird aufgehoben.
+Artikel 4
 
 Inkrafttreten
 
-Dieser Beschluss tritt am 1. August 2002 in Kraft.
-
-Im Namen des Regierungsrates
-Frau Landammann: Dr. Gabi Huber
+Dieser Beschluss tritt am 1. Januar 2008 in Kraft.
+Im Namen des Regierungsrats
+Der Landammann: Dr. Markus Stadler
 Der Kanzleidirektor: Dr. Peter Huber
-___________
-6
-7
-8
 
-SR 832.10
+___________
+3
+4
+5
+
+SR 173.32
+SR 172.021
 RB 20.2205
-RB 20.3427
 
 2
