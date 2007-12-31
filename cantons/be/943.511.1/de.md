@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "943.511.1"
 title: "Verordnung über den Vollzug des eidgenössischen Waffenrechts"
 lang: "de"
-version: "2005-03-01"
-source: "https://www.lexfind.ch/tolv/99412/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/99418/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19452"
 format: "pdf"
 ---
@@ -21,9 +21,13 @@ gestützt auf Artikel 38 des Bundesgesetzes vom 20. Juni 1997 über Waffen, Waff
 auf Antrag der Polizei- und Militärdirektion,
 beschliesst:
 1. Zuständigkeiten
-Art. 1
+Art. 1 [Fassung vom 22. 8. 2007]
 Kantonspolizei
-Der Vollzug des Waffengesetzes und der dazugehörigen Verordnungen obliegt der Kantonspolizei.
+1 Der Vollzug des Waffengesetzes und der dazugehörigen Verordnungen obliegt der Kantonspolizei.
+2 Die Kantonspolizei ist die kantonale Meldestelle im Sinne von Artikel 31b des Waffengesetzes [SR
+
+514.54].
+
 Art. 2
 Gemeinden
 1 Gesuche um Erteilung eines Waffenerwerbsscheins (Art. 10 Abs. 1 der Verordnung über Waffen,
@@ -56,11 +60,11 @@ Verwaltungsbeschwerde erhoben werden.
 Art. 5
 Gebühren
 1 Es gelten die Gebührenansätze nach Artikel 35 WV [SR 514.541].
+
 2 Die Gemeinden erhalten für ihren Aufwand bei der Bearbeitung von Waf-fenerwerbsscheingesuchen
 
 einen Anteil der Kantonsgebühr in der Höhe von je 10 Franken bei Sprayprodukten zur Selbstverteidigung
 und Kaninchentötern sowie bei wesentlichen Waffenbestandteilen und je 15 Franken bei Hand- und
-
 Faustfeuerwaffen sowie anderen Waffen.
 4. Übergangs- und Schlussbestimmungen
 Art. 6
@@ -87,3 +91,6 @@ Der Staatsschreiber: Nuspliger
 Anhang
 15.12.2004 V
 BAG 05–7, in Kraft am 1. 3. 2005
+Änderungen
+22.8.2007 V
+BAG 07–82, in Kraft am 1. 1. 2008
