@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.41"
 title: "Gesetz über die Bernische Pensionskasse"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/125620/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/125632/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22499"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ Hinterlassenen- und Invalidenvorsorge [SR 831.40] (BVG) teil.
 2 Sie erbringt die Leistungen gemäss ihren Reglementen, in jedem Fall mindestens die Leistungen nach
 
 BVG.
-II. Vermögen, Finanzierung und Staatsgarantie
+II. Vermögen, finanzielles Gleichgewicht und Finanzierung [Titel Fassung vom 5. 6. 2007]
 Art. 4
 Vermögen
 1 Das Vermögen wird durch Beiträge der Mitglieder, des Kantons und der angeschlossenen
@@ -88,60 +88,47 @@ ein summenmässiger Koordinationsabzug, der in Anlehnung an die jeweils geltende
 3 Bei Teilzeitbeschäftigten richtet sich der summenmässige Koordinationsabzug nach dem
 
 Beschäftigungsgrad.
-Art. 6
-Arbeitgeberbeiträge
-Der Kanton und die angeschlossenen Organisationen entrichten
-a
+Art. 6 [Fassung vom 5. 6. 2007]
+Wiederkehrende Beiträge, Aufteilung der Beiträge
+1 Die Arbeitgeberinnen und Arbeitgeber sowie die Arbeitnehmerinnen und Arbeitnehmer entrichten
 
-einen ordentlichen Beitrag von zehn Prozent des versicherten Verdienstes;
+wiederkehrende Beiträge von insgesamt 18 bis 24 Prozent des versicherten Verdienstes.
+2 Die Arbeitgeberinnen und Arbeitgeber tragen mindestens 50 Prozent und höchstens 60 Prozent der
 
-b
+wiederkehrenden Beiträge zur Finanzierung der Leistungen.
+Art. 7 [Fassung vom 5. 6. 2007]
+Verdiensterhöhungsbeiträge
+1 Die Arbeitgeberinnen und Arbeitgeber entrichten einen Verdiensterhöhungsbeitrag von 180 Prozent
 
-einen Beitrag von zwei Promille [Gem. RRB 3105 vom 11. 12. 1996 ab 1. 1. 1997: 4 Promille] des
-versicherten Verdienstes für die Finanzierung von Überbrückungsrenten;
+jeder Erhöhung des versicherten Verdienstes bei gleichbleibendem Beschäftigungsgrad.
+2 Die Arbeitnehmerinnen und Arbeitnehmer entrichten von jeder Erhöhung des versicherten Verdienstes
 
-c
+bei gleichbleibendem Beschäftigungsgrad einen Verdiensterhöhungsbeitrag von
+Alter im Zeitpunkt der Erhöhung des versicherten Verdiensterhöhungsbeitrag in Prozenten der
+Verdienstes
+Erhöhung
+25 bis 44
 
-einen Verdiensterhöhungsbeitrag von 60 Prozent jeder individuellen Erhöhung des versicherten
-Verdienstes bei gleichbleibendem Beschäftigungsgrad. Ist das Mitglied im Zeitpunkt der
-individuellen Besoldungserhöhung noch nicht 25 Jahre alt, so entfällt dieser Beitrag. Für
-individuelle Lohnerhöhungen ab Alter 55, die das normale Mass deutlich übersteigen, kann die
-Verwaltungskommission von den angeschlossenen Organisationen höhere Ansätze verlangen
-und
+40
 
-d
+45 bis 49
 
-einen Verdiensterhöhungsbeitrag von 180 Prozent jeder generellen Erhöhung des versicherten
-Verdienstes.
+80
 
-Art. 7
-Arbeitnehmerbeiträge
-Die Mitglieder entrichten
-a
+50 bis 59
 
-einen ordentlichen Beitrag von acht Prozent des versicherten Verdienstes;
+100
 
-b
+3 Nach dem 60. Altersjahr betragen die Verdiensterhöhungsbeiträge insgesamt 500 Prozent jeder
 
-einen Beitrag von zwei Promille [Gem. RRB 3105 vom 11. 12. 1996 ab 1. 1. 1997: 4 Promille] des
-versicherten Verdienstes für die Finanzierung von Überbrückungsrenten;
-
-c
-
-einen Verdiensterhöhungsbeitrag von 40 Prozent jeder individuellen Erhöhung des versicherten
-Verdienstes bei gleichbleibendem Beschäftigungsgrad. Ist das Mitglied im Zeitpunkt der
-individuellen Besoldungserhöhung noch nicht 25 Jahre alt, so entfällt dieser Beitrag und
-
-d
-
-einen Verdiensterhöhungsbeitrag von 40 Prozent jeder generellen Erhöhung des versicherten
-Verdienstes.
-
+Erhöhung des versicherten Verdienstes bei gleichbleibendem Beschäftigungsgrad, wovon die
+Arbeitgeberinnen und Arbeitgeber 50 Prozent der zu entrichtenden Beiträge tragen.
 Art. 8
-Arbeitgeber- und Arbeitnehmerbeiträge in Sonderfällen
-1 Mitglieder des Polizeikorps entrichten für ihre Sonderregelung einen zusätzlichen ordentlichen Beitrag
+Beiträge in Sonderfällen [Fassung vom 5. 6. 2007]
+1 Der Kanton und die Mitglieder der Kantonspolizei entrichten für ihre Sonderregelung zusätzliche
 
-von 1,5 Prozent des versicherten Verdienstes. Der Kanton leistet denselben Zusatzbeitrag.
+wiederkehrende Beiträge von insgesamt drei bis sechs Prozent des versicherten Verdienstes. Davon trägt
+der Kanton mindestens 50 und höchstens 60 Prozent. [Fassung vom 5. 6. 2007]
 2 Für Mitglieder der Risikoversicherung, die ausschliesslich Hinterlassenen- und Invalidenleistungen nach
 
 den Mindestvorschriften gemäss BVG beanspruchen können, beträgt der Arbeitgeber- und
@@ -150,23 +137,25 @@ Arbeitnehmerbeitrag je ein Prozent des koordinierten Lohnes gemäss Artikel 8 BV
 
 Mindereinnahmen sowie den administrativen Mehraufwand zurückzuerstatten, die durch
 Sonderregelungen bei unverschuldeter Entlassung von Mitgliedern angeschlossener Betriebe sowie beim
-
 Ausscheiden eines Mitglieds des Regierungsrates aus dem Amt anfallen. [Fassung vom 16. 9. 2004]
 Art. 9
-Anpassung der Beiträge zur Finanzierung der Überbrückungsrenten
-Die Beiträge gemäss Artikel 6 Buchstabe b und Artikel 7 Buchstabe bwerden von der
-Verwaltungskommission der BPK periodisch überprüft. Eine allfällige Anpassung um höchstens zwei
-Promille hat der Regierungsrat zu genehmigen. Die Anpassung hat für Arbeitgeber und Arbeitnehmer im
-selben Ausmass zu erfolgen.
+... [Aufgehoben am 5. 6. 2007]
+
 Art. 10
-Vermögensanlage
-Das Vermögen der BPK ist im Rahmen der Bestimmungen des BVG so anzulegen, dass Sicherheit,
-marktkonformer Ertrag, eine angemessene Verteilung der Risiken und die Liquidität gewährleistet sind.
-Art. 11
-... [Aufgehoben am 13. 6. 2000]
+... [Aufgehoben am 5. 6. 2007]
+Art. 11 [Fassung vom 5. 6. 2007]
+Massnahmen bei erheblicher Unterdeckung
+1 Zur Behebung einer erheblichen Unterdeckung können von den Arbeitgeberinnen und Arbeitgebern
+
+sowie von den Arbeitnehmerinnen und Arbeitnehmern neben leistungsseitigen Massnahmen nach
+Reglement befristet Sanierungsbeiträge von insgesamt höchstens zehn Prozent des versicherten
+Verdienstes erhoben werden.
+2 Die Arbeitgeberinnen und Arbeitgeber tragen mindestens 50 und höchstens 60 Prozent der
+
+Sanierungsbeiträge.
 III. Delegation von Rechtsetzungsbefugnissen
 Art. 12
-Die BPK wird ermächtigt, Bestimmungen zu erlassen über
+Die BPK erlässt Bestimmungen über [Fassung vom 5. 6. 2007]
 a
 
 ihre Organisation,
@@ -177,7 +166,7 @@ die Mitgliedschaft und die Voraussetzungen der Aufnahme in die BPK,
 
 c
 
-ihre Leistungen,
+ihre Leistungen und Beiträge, [Fassung vom 5. 6. 2007]
 
 d
 
@@ -189,7 +178,7 @@ die zweckmässige Durchführung der beruflichen Vorsorge.
 
 IV. Kompetenzen des Regierungsrates
 Art. 13
-1 Der Regierungsrat genehmigt Freizügigkeitsabkommen und die Reglemente der BPK über die
+1 Der Regierungsrat genehmigt die Reglemente der BPK über die [Fassung vom 5. 6. 2007]
 
 a
 
@@ -202,7 +191,11 @@ Grundsätze zur Bestimmung des massgebenden Jahreslohnes gemäss Artikel 5 Absat
 
 c
 
-Grundsätze betreffend Leistungen.
+Grundsätze betreffend Leistungen und
+
+d
+
+Festsetzung der Beiträge. [Eingefügt am 5. 6. 2007]
 
 2 Er entscheidet, in welchen Fällen der Kanton einen angemessenen Anteil an der Einkaufssumme
 
@@ -224,7 +217,6 @@ unverschuldeter Entlassung sowie zur Sicherstellung der Anwendung der reglementa
 V. Organisation, Verwaltung
 Art. 14
 Organe
-
 Die Organe der BPK sind
 a
 
@@ -320,9 +312,9 @@ und die Landesteile sind angemessen zu berücksichtigen.
 2 Die Delegiertenversammlung der Versicherten regelt auf Antrag der Verwaltungskommission das
 
 Wahlverfahren, ihre Mitgliederzahl und ihre Organisation in einem Reglement.
-
 Art. 18
 Aufgaben und Kompetenzen
+
 1 Die Delegiertenversammlung der Versicherten nimmt Kenntnis vom Jahresbericht und von der
 
 Jahresrechnung sowie vom Bericht der Kontrollstelle und der anerkannten Expertin oder des anerkannten
@@ -382,9 +374,9 @@ erhalten.
 2 Die Leistungsgrundsätze der VKS sind samt den Sonderregelungen für den Regierungsrat und für das
 
 Polizeikorps unter Vorbehalt von Änderungen der Bundesgesetzgebung in die Reglemente der BPK zu
-
 übernehmen.
 Art. 24
+
 Personal
 1 Den Angestellten der VKS, die bisher im öffentlichrechtlichen Anstellungsverhältnis standen, wird der
 
@@ -436,9 +428,9 @@ Die Artikel 1 Absatz 2, 13 Absätze 1 und 4, 20 Absatz 1 und 22 Absatz 3 treten 
 Anhang
 30.6.1993 G
 GS 1993/454, in Kraft am 1. 12. 1993 bzw. am 1. 1. 1994
-
 Änderungen
 19.11.1998 G
+
 über das öffentliche Dienstrecht, BAG 99–35 (II.), in Kraft am 1. 7. 1999
 Übergangsbestimmungen
 1. Mitarbeiterinnen und Mitarbeitern, die vor dem 31. Dezember 2002 gegenüber der BPK einen
@@ -463,3 +455,5 @@ Schuldverpflichtung fest, namentlich die Fälligkeitstermine für die Rückzahlu
 Personalgesetz, BAG 05–45 (Art. 117), in Kraft am 1. 7. 2005
 14.12.2004 G
 über die Bernische Lehrerversicherungskasse, BAG 05–29 (Art. 56), in Kraft am 1. 1. 2007
+5.6.2007 G
+BAG 07–136, in Kraft am 1. 1. 2008
