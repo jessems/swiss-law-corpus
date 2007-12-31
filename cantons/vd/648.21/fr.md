@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "648.21"
 title: "LOI sur la dation en paiement d'impôts sur les successions et donations"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/117932/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/117953/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21436"
 format: "pdf"
 ---
 
-Adopté le 27.09.2005, entrée en vigueur le 01.01.2006 - Etat au 01.01.2006 (en vigueur)
+Adopté le 27.09.2005, entrée en vigueur le 01.01.2006 - Etat au 01.01.2008 (en vigueur)
 
 LOI
 sur la dation en paiement d'impôts sur les successions et donations
@@ -174,12 +174,12 @@ e) Rapport
 Art. 10
 1
 La Commission d'agrément établit un rapport comprenant en particulier :
-1. La référence exacte de la décision de taxation concernée par la dation et le montant d'impôt, ainsi que, le cas échéant,
-l'intérêt moratoire couru.
+1. La référence exacte de la décision de taxation concernée par la dation et le montant d'impôt, ainsi que, le cas
+échéant, l'intérêt moratoire couru.
 2. La désignation exacte du bien dont la dation est prévue.
 3. Le résultat de l'estimation.
-4. La proposition au Conseil d'Etat de l'inventaire auquel l'objet peut être porté et de l'institution publique bénéficiaire
-envisagée par la dation.
+4. La proposition au Conseil d'Etat de l'inventaire auquel l'objet peut être porté et de l'institution publique
+bénéficiaire envisagée par la dation.
 5. La proposition au Conseil d'Etat, dûment motivée, d'accepter ou de rejeter la dation en paiement.
 f) Transmission du rapport - Réponse du Conseil d'Etat
 Art. 11
@@ -222,7 +222,7 @@ Soulte
 1
 La dation en paiement ne donne pas lieu au versement d'une soulte de la part de l'Etat.
 Art. 14
-Frais
+Frais 1
 1
 Lorsque la dation en paiement aboutit, la Commission d'agrément répartit les frais par moitié entre l'Etat et le
 contribuable.
@@ -232,9 +232,9 @@ Dans les autres cas, les frais sont répartis par la Commission d'agrément comp
 notamment du fait que la proposition émanait du contribuable ou de l'Etat.
 3
 
-La décision de la Commission d'agrément relative aux frais est susceptible de recours au Tribunal administratif sans
-préjudice de la procédure de dation en paiement, dans les trente jours dès la notification du rapport de la Commission
-d'agrément au contribuable.
+La décision de la Commission d'agrément relative aux frais est susceptible de recours à la Cour de droit administratif et
+public sans préjudice de la procédure de dation en paiement, dans les trente jours dès la notification du rapport de la
+Commission d'agrément au contribuable.
 4
 
 L'Administration cantonale des impôts est compétente pour percevoir les frais selon la répartition effectuée par la
@@ -274,67 +274,79 @@ Art. 19
 Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1,
 lettre a de la Constitution cantonale et la mettra en vigueur, par voie d'arrêté, conformément à l'article 18 ci-dessus.
 
-Historique des modifications (LDSD)
+Tableau des modifications ( LDSD )
 
 648.21
 
 en vigueur
-Etat au 01.01.2006
+Etat au 01.01.2008
 
-lien vers arborescence systématique
-actes liés
-
-Loi sur la dation en paiement d'impôts sur les successions et donations (LDSD)
-lien vers acte en vigueur
-
+Loi sur la dation en paiement d'impôts sur les successions et
+donations (LDSD)
 du 27.09.2005
 
 (RA/FAO 21.10.2005)
 
-(RA/FAO 13.12.2005)
-
-Entrée en vigueur le 01.01.2006
-
-lien vers version 0
+ev le 01.01.2006
 
 EMPL :
-
-1er débat :
-
-2ème débat :
-
-3ème débat :
-
 20.09.2005 am 3720
 
-20.09.2005 am 3748 20.09.2005 pm 3764
+1er débat :
+20.09.2005 am 3748
+20.09.2005 pm 3764
 
+2ème débat :
 27.09.2005 am 4082
 
+3ème débat :
 27.09.2005 am 4082
 
 648.21-01
-lien vers version 1
 
+modif. en
+
+(RA/FAO 29.06.2007)
+
+ev le 01.01.2008
+
+(RA/FAO 13.12.2005)
+
+(RA/FAO 21.08.2007)
+
+bloc le 12.06.2007
 Art.
 14
 
 Alinéa(s)
 3
 
-modif. en bloc le 12.06.2007
+648.21-02
 
+En vigueur le
+
+modif. en
+
+Etat
 Modification
 
-(RA/FAO 29.06.2007)
-lien vers texte FAO
+historique article
 
-lien vers article
+(RA/FAO 11.11.2008)
 
-ev le 01.01.2008
+bloc le 28.10.2008
+Actes liés
+Art.
+14
 
-(RA/FAO 21.08.2007)
-lien vers texte FAO
+Alinéa(s)
+3
+
+En vigueur le
+Inconnue
+
+Etat
+Modification
 
 historique article
 
@@ -348,8 +360,6 @@ lien vers acte en vigueur
 
 Loi sur la dation en paiement d'impôts sur les successions et donations (LDSD)
 du 27.09.2005
-Art. 2
-
-lien vers article
-
-Comm. A :
+Art. 2 lien vers article
+Comm. A : Loi du 27.02.1963 concernant le droit de mutation sur les transferts immobiliers et l'impôt sur les
+successions et donations ( RSV 648.11)
