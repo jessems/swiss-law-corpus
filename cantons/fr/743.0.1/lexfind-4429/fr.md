@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "743.0.1"
 title: "Gesetz über den Wasserbau"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/19088/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/19089/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4429"
 format: "pdf"
 ---
@@ -35,10 +35,15 @@ eaux contre la pollution, de protection de la nature et du paysage, de
 navigation et de pêche ainsi que celle relative au domaine public est
 réservée.
 Art. 2
+
 Police des eaux
+
 1 Le Conseil d’Etat exerce la police des eaux sous réserve des attributions
+
 dévolues à la Confédération par la Constitution et la législation fédérales.
+
 2 Sauf les cas qui lui sont réservés par la loi, le Conseil d’Etat exerce ce
+
 pouvoir par la Direction en charge de l’aménagement des cours d’eau 1) (ciaprès : la Direction) et le Service des ponts et chaussées (ci-après : le
 Service) .
 1
@@ -130,8 +135,9 @@ par la présence d’ouvrages ou d’installations sur les lacs et cours d’eau
 incombe au propriétaire de ces ouvrages ou installations.
 Art. 10
 Compétence de la commune
-1 La commune peut se substituer aux propriétaires responsables de
+La commune peut se substituer aux propriétaires responsables de
 l’entretien, à ses frais ou aux frais de ceux-là.
+1
 
 3
 
@@ -156,18 +162,28 @@ exécution.
 sous réserve des principes propres à l’aménagement des eaux.
 Art. 11
 Réserve de convention
-1 La possibilité de recourir exceptionnellement à une convention pour
+La possibilité de recourir exceptionnellement à une convention pour
 régler l’exécution de travaux et la répartition des frais entre les intéressés
 est réservée.
 2 Une telle convention doit être approuvée par la Direction.
+1
+
 Art. 12
+
 Surveillance directe des cours d’eau
+
 1 La surveillance directe des cours d’eau qui font l’objet d’une entreprise
+
 d’endiguement incombe à celle-là.
+
 2 Pour les autres cours d’eau, cette surveillance incombe à la commune.
+
 Art. 13
+
 Carence des propriétaires
+
 1 Si des propriétaires mentionnés aux articles 7 et 9 négligent ou refusent
+
 d’exécuter leurs obligations, l’organe qui exerce la surveillance directe
 doit entreprendre les travaux nécessaires, à leurs frais, après les avoir mis
 en demeure.
@@ -177,9 +193,13 @@ inscrits.
 3 L’hypothèque légale grève les immeubles contigus au cours d’eau ayant
 fait l’objet des travaux et ceux qui les ont rendus nécessaires.
 Art. 14
+
 Mesures d’urgence
+
 1 En cas de danger immédiat, la commune prend les mesures de sécurité
+
 commandées par les circonstances
+
 4
 
 Aménagement des eaux – L
@@ -206,7 +226,7 @@ d’endiguement) est constituée lorsqu’il y a lieu de procéder à l’exécu
 des travaux prévus à l’article 8 al. 1 et 3.
 Art. 17
 Périmètre
-1 Le périmètre comprend, en règle générale, une région naturellement
+Le périmètre comprend, en règle générale, une région naturellement
 délimitée du bassin hydrographique.
 2 Il englobe tous les biens-fonds, ouvrages et installations qui retirent un
 avantage direct ou indirect des travaux à entreprendre, les rendent plus
@@ -216,9 +236,14 @@ régime d’écoulement qu’ils provoquent.
 naturellement délimitée, il est constitué un sous-périmètre.
 4 Le Conseil d’Etat peut ordonner l’extension d’un périmètre ou le
 groupement de plusieurs périmètres.
+1
+
 Art. 18
+
 Contributions de périmètre
+
 1 Les contributions de périmètre sont fixées :
+
 a) pour les biens-fonds, ouvrages et installations, en fonction de leur
 valeur et de l’avantage direct ou indirect qu’ils retirent des travaux ;
 b) pour les ouvrages et installations qui contribuent à rendre les travaux
@@ -233,13 +258,18 @@ Aménagement des eaux – L
 2 Dans ce dernier cas, la contribution de périmètre ne peut dépasser le
 
 surcroît de dépenses occasionnées par les ouvrages et installations.
-
 Art. 19
+
 Décision de constitution d’une entreprise d’endiguement
+
 1 La constitution d’une entreprise d’endiguement est décidée par le Conseil
+
 d’Etat, après que les communes ont été entendues.
-2 Les communes, les propriétaires et d’autres tiers intéressés peuvent
+Les communes, les propriétaires et d’autres tiers intéressés peuvent
 proposer au Conseil d’Etat la constitution d’une entreprise d’endiguement.
+
+2
+
 Art. 20
 Personnalité juridique
 La décision de constitution d’une entreprise d’endiguement lui confère la
@@ -258,19 +288,26 @@ administrative communale.
 4 La commission est chargée de l’exécution des tâches qui incombent à
 l’entreprise d’endiguement, sous réserve des compétences dévolues à la
 commission de classification.
-
 Art. 22
+
 b) Commission de classification
+
 1 Le Conseil d’Etat nomme une commission de classification de trois à
+
 cinq membres.
+
 2 La commission est chargée de déterminer le périmètre de l’entreprise, de
+
 définir les critères de répartition des frais et de fixer les taux de
 contributions des intéressés.
 3 Dès que le tableau des taux de contributions est devenu définitif, la
 commission est déchargée de son mandat.
 Art. 23
+
 B. Procédure
+
 1 La commission exécutive met à l’enquête publique, pendant trente jours,
+
 le périmètre et le tableau des taux de contributions ainsi qu’un rapport
 justificatif établis par la commission de classification.
 6
@@ -288,37 +325,50 @@ par une lettre recommandée.
 
 Art. 24
 Opposition
-1 Pendant le délai d’enquête, tout intéressé peut déposer, par lettre
+Pendant le délai d’enquête, tout intéressé peut déposer, par lettre
 recommandée adressée au conseil communal ou à la préfecture, une
 opposition motivée contre la détermination du périmètre et la fixation de
 son taux de contribution.
 2 Après avoir entendu les opposants, la commission de classification statue
-sur les oppositions, sous réserve de recours au Tribunal administratif (art.
-62).
+sur les oppositions, sous réserve de recours au Tribunal cantonal (art. 62).
 3 ...
+1
+
 Art. 25
+
 Paiement des contributions
+
 1 La commission exécutive établit les bordereaux de contributions sur la
+
 base des taux fixés et les notifie aux intéressés.
+
 2 Elle fixe l’échéance des contributions et les modalités de paiement ; elle
+
 peut demander des versements anticipés en fonction des nécessités de
 l’entreprise.
+
 Art. 26
 Hypothèque légale – Mention au registre foncier
-1 Le paiement des contributions de périmètre est garanti par une
+Le paiement des contributions de périmètre est garanti par une
 hypothèque légale, sans inscription au registre foncier, au sens de l’article
 324 LA CCS.
 2 Le périmètre définitif est communiqué au registre foncier. Les travaux
 sont indiqués, sans frais, par la mention « Correction de cours d’eau ».
+1
+
 Art. 27
+
 Division de fonds
+
 1 En cas de division d’un fonds, la contribution de périmètre y afférente est
+
 reportée sur l’ancien fonds et les fonds nouvellement constitués en
 fonction des critères de répartition.
 2 Ce report est effectué aux frais des propriétaires intéressés, par la
 commission de classification ou, après dissolution de celle-là, par la
 commission exécutive.
 3 ...
+
 7
 
 Aménagement des eaux – L
@@ -337,7 +387,7 @@ importantes survenues dans la nature ou l’affectation des biens-fonds,
 ouvrages et installations compris dans le périmètre de l’entreprise.
 Art. 29
 Répartition des frais de travaux ultérieurs
-1 Les frais de travaux de conservation et d’aménagement ultérieurs, à
+Les frais de travaux de conservation et d’aménagement ultérieurs, à
 exécuter dans le périmètre d’une entreprise existante, sont répartis par la
 commission exécutive sur la base du dernier tableau des taux de
 contributions.
@@ -345,14 +395,20 @@ contributions.
 vigueur de la présente loi sont maintenus, sous réserve de l’application de
 l’article 43.
 3 L’application des articles 11, 25, 26, 27 et 28 est réservée.
+1
+
 Art. 30
+
 Avant-projet et périmètre provisoire
+
 1 La décision d’établir un projet pour l’aménagement d’un cours d’eau est
+
 prise sur la base d’un avant-projet comprenant un devis et un périmètre
 provisoire, établi par le Service.
 2 Le Service agit de sa propre initiative ou sur la proposition de communes
 ou de propriétaires intéressés. Dans tous les cas, les communes sont
 entendues.
+
 Art. 31
 Frais de l’avant-projet
 1 Les frais de l’avant-projet sont à la charge de l’entreprise d’endiguement.
@@ -375,19 +431,27 @@ du degré d’urgence des travaux, de leur nécessité et des possibilités
 financières.
 2 ...
 Art. 33
+
 Projet d’exécution
+
 1 L’entreprise d’endiguement fait établir le projet d’exécution sur la base
+
 de la décision prise en vertu de l’article 32.
+
 2 Le mandat d’étude doit être confié à un ingénieur qualifié au sens de
+
 l’article 188 de la loi du 9 mai 1983 sur l’aménagement du territoire et les
 constructions.
 3 Dans la mesure de ses possibilités, le Service peut être chargé de l’étude.
 Art. 34
+
 Procédure d’approbation – Enquête publique
+
 1 Le projet d’exécution est soumis à l’examen préalable du Service.
 2 La procédure de permis de construire (art. 172ss LATeC) est applicable.
 3 ...
 4 ...
+
 Art. 35
 ...
 
@@ -429,12 +493,14 @@ travaux sur le fonds concerné, la réparation de leur dommage. A défaut
 d’entente, l’indemnité est fixée par le juge de l’expropriation.
 Art. 39
 Droit d’expropriation
-1 L’entreprise d’endiguement a le droit d’exproprier les immeubles et
+L’entreprise d’endiguement a le droit d’exproprier les immeubles et
 droits nécessaires à l’exécution de ses travaux.
 2 L’expropriation est régie :
 a) par la loi fédérale sur l’expropriation, dans les cas visés par la loi
 fédérale sur la police des eaux,
 b) par la loi cantonale sur l’expropriation, dans tous les autres cas.
+1
+
 Art. 39bis Acquisition de gré à gré
 1 Les actes authentiques relatifs aux transferts de propriété nécessaires à
 l’aménagement de cours d’eau peuvent être reçus par un géomètre officiel
@@ -458,7 +524,6 @@ Aménagement des eaux – L
 
 La mention est radiée d’office par le conservateur au moment de
 l’inscription du transfert de propriété.
-
 5. Coût des travaux
 Art. 40
 Charge des frais
@@ -481,7 +546,6 @@ maximal de 5 % du coût effectif des travaux.
 4 Le taux de la subvention complémentaire est fixé selon l’exposition aux
 forces de la nature, le caractère du cours d’eau et les difficultés de
 financement des travaux.
-
 Art. 41bis B. Autres travaux de conservation
 L’Etat peut subventionner au taux maximal de 20 % les autres travaux de
 conservation, pour autant que ceux-là soient exécutés selon un plan
@@ -495,8 +559,11 @@ montant en dessous duquel la subvention est accordée par le Conseil d'Etat.
 1
 
 Art. 43
+
 Participation de la commune
+
 1 Si le coût des travaux de conservation et d’aménagement dépasse les
+
 possibilités financières de certains propriétaires intéressés, les communes,
 11
 
@@ -526,7 +593,7 @@ des autres intérêts, en particulier de ceux de la protection des eaux, de la
 navigation, de la pêche et de la protection de la nature et du paysage.
 Art. 46
 Travaux et mesures soumis à autorisation
-1 L’établissement, la modification et la suppression de tout ouvrage et
+L’établissement, la modification et la suppression de tout ouvrage et
 installation, la mise sous tuyaux et le voûtage de cours d’eau, de même que
 toute autre mesure de nature à modifier l’état des lieux, l’écoulement de
 l’eau et son régime, la sécurité du lit et des rives, sont soumis au préavis du
@@ -539,6 +606,7 @@ augmentée si la nature du cours d’eau et de ses rives l’exige.
 constructions est réservée.
 4 Les prescriptions de la loi sur le domaine public concernant l’utilisation
 des eaux et des rives sont également réservées.
+1
 
 12
 
@@ -579,8 +647,11 @@ au bénéfice d’une subvention d’exécuter leurs travaux de façon
 sauvegarder les autres intérêts en cause.
 4 ...
 Art. 49
+
 Mesures d’intervention
+
 1 La Direction peut ordonner l’enlèvement, aux frais du contrevenant, de
+
 tout ouvrage, installation ou dépôt exécuté sans autorisation, ainsi que la
 remise des lieux en l’état antérieur.
 2 Elle peut ordonner, aux frais du propriétaire, la démolition ou la
@@ -597,7 +668,6 @@ Aménagement des eaux – L
 totales de cours d’eau qui ne sont plus utilisées à leurs fins, la remise en
 état des lieux et le rétablissement du cours d’eau, selon les nécessités, en
 son emplacement antérieur.
-
 CHAPITRE III
 Installations, ouvrages pour la navigation
 1. Obligation de construire et de conserver
@@ -655,8 +725,11 @@ Le coût des travaux est à la charge de la commune qui assume l’obligation
 de construction, de reconstruction et de conservation des ports et
 débarcadères prévus à l’article 50.
 Art. 57
+
 Subvention de l’Etat
+
 1 L’Etat peut subventionner le coût de ces travaux de construction et de
+
 reconstruction à un taux maximal de 50 % selon la classe de la commune
 et l’importance des travaux.
 2 Il peut subventionner, au même taux, les travaux importants de réfection
@@ -670,8 +743,11 @@ construction, de reconstruction et de réfections importantes. Ces
 participations sont fixées selon le degré d’intérêt. Pour les communes, il
 est en outre tenu compte de leur classe.
 Art. 59
+
 Autorité compétente
+
 1 La Direction désigne, après les avoir entendus, les communes et tiers
+
 intéressés qui sont appelés à participer aux frais et fixe la proportion dans
 laquelle chacun y contribue.
 15
@@ -705,14 +781,16 @@ administrative.
 commission de classification d’une entreprise d’endiguement, ainsi que
 celles du conseil communal lorsqu’une commune se substitue à une telle
 entreprise (art. 10 al. 2), peuvent faire l’objet d’un recours au Tribunal
-administratif.
+cantonal.
 Art. 63
 Contraventions
-1 Celui qui contrevient aux prescriptions de la présente loi ou à ses
+Celui qui contrevient aux prescriptions de la présente loi ou à ses
 dispositions d’exécution est passible d’une amende de 50 à 10 000 francs.
 2 L’instigateur et le complice sont également punissables.
 3…
 4 Toutes autres dispositions tant fédérales que cantonales sont réservées.
+1
+
 Art. 64
 Procédure
 1 L’amende est prononcée par le préfet conformément au code de
@@ -755,3 +833,9 @@ Approbation
 Cette loi a été approuvée par le Conseil fédéral le 13.2.1976.
 
 17
+
+Aménagement des eaux – L
+
+743.0.1
+
+18
