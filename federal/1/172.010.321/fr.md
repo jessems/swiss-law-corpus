@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2772_2772_2772"
 title: "Ordonnance du 30 septembre 1996 sur le statut du personnel de l'Institut Fédéral de la Propriété Intellectuelle (OPer-IPI)"
 short: "Oper-IPI"
 lang: "fr"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2772_2772_2772/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2772_2772_2772-20070501-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2772_2772_2772/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2772_2772_2772-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de la Propriété intellectuelle
 172.010.321
 
 (OPer-IPI)
-du 30 septembre 1996 (Etat le 1er mai 2007)
+du 30 septembre 1996 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 8, al. 1, de la loi fédérale du 24 mars 19951 sur le statut et les tâches de
@@ -98,12 +98,10 @@ i.
 
 les modalités de résiliation des rapports de service.
 
-2 L’Institut élabore un ou plusieurs contrats-cadres; il est possible d’y déroger dans
-
-des cas exceptionnels.
+2 ...2
 3 En l’absence de réglementation dans le contrat d’engagement ou dans la présente
 
-ordonnance, le code des obligations2 est réputé droit public de la Confédération.
+ordonnance, le code des obligations3 est réputé droit public de la Confédération.
 
 Section 2
 
@@ -131,7 +129,7 @@ un élément lié à la fonction.
 2 La somme des éléments du salaire au sens de l’al. 1 ne peut excéder 280 000 francs
 
 (état: janvier 2002). Ce montant est adapté au renchérissement retenu par l’Institut
-en vertu de l’art. 9, al. 2.3
+en vertu de l’art. 9, al. 2.4
 3 Le salaire de l’apprenti est fixé sur la base des recommandations des organisations
 
 professionnelles concernées et de la pratique régionale. L’Institut peut y déroger en
@@ -153,9 +151,12 @@ manière.
 
 2
 3
+4
 
 2
 
+Abrogé par le ch. IV 6 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 RS 220
 Nouvelle teneur selon le ch. I de l’O du 29 mai 2002, en vigueur depuis le 1er oct. 2002
 (RO 2002 1889).
@@ -184,7 +185,7 @@ Elément lié à la prestation
 
 1 L’élément lié à la prestation est fondé sur les prestations individuelles ou celles de
 
-l’unité d’organisation concernée ou les deux à la fois. Il est versé au cours du premier trimestre qui suit la clôture de l’exercice annuel.4
+l’unité d’organisation concernée ou les deux à la fois. Il est versé au cours du premier trimestre qui suit la clôture de l’exercice annuel.5
 2 La direction désigne la personne habilitée à fixer l’élément lié à la prestation dans
 
 chaque cas particulier. Elle veille à ce que les prestations équivalentes soient évaluées de la même manière, en tenant équitablement compte de tous les échelons.
@@ -214,7 +215,7 @@ Elément lié à la fonction
 
 1 Un élément lié à la fonction peut être convenu et versé à l’employé qui assume, à
 
-titre provisoire, des tâches supplémentaires.5
+titre provisoire, des tâches supplémentaires.6
 2 Son montant se fonde sur le profil objectif des exigences et les qualifications per-
 
 sonnelles de l’employé pour la fonction supplémentaire concernée.
@@ -222,8 +223,8 @@ sonnelles de l’employé pour la fonction supplémentaire concernée.
 
 chaque cas particulier. Elle veille à ce que les fonctions et qualifications équivalentes soient évaluées de la même manière.
 
-4
 5
+6
 
 Nouvelle teneur selon le ch. I de l’O du 29 mai 2002, en vigueur depuis le 1er oct. 2002
 (RO 2002 1889).
@@ -262,12 +263,12 @@ Assurances sociales
 
 Art. 10
 
-Prévoyance professionnelle6
+Prévoyance professionnelle7
 
 1 Le personnel de l’Institut est assuré auprès de la Caisse fédérale de pensions.
 2 Si les conditions d’activité de l’Institut l’exigent, la direction peut, avec l’approbation du Conseil fédéral et de la majorité des deux tiers des voix du personnel exprimées par scrutin écrit, rattacher l’Institut à une autre caisse de pension.
 
-Art. 10a7
+Art. 10a8
 
 Organe paritaire de la caisse de prévoyance
 
@@ -296,8 +297,8 @@ délai convenu ou par la résiliation volontaire, la retraite, la résiliation p
 d’invalidité ou le décès de l’employé.
 2 La résiliation doit être motivée par écrit.
 
-6
 7
+8
 
 4
 
@@ -474,13 +475,13 @@ année civile.
 20e année et dès l’année civile où il accomplit sa 50e année, le droit aux vacances est
 de cinq semaines; dès l’année civile où il accomplit sa 60e année, ce droit est de six
 semaines par année civile.
-Art. 21
+Art. 219
 
 Congé de maternité
 
-L’employée a droit à un congé payé de maternité de deux mois, ou de quatre mois
-dès le 3e année de service; la date de l’accouchement est déterminante. Le congé ne
-peut débuter qu’un mois au plus avant l’accouchement.
+L’employée a droit à un congé payé de maternité de 98 jours, ou de quatre mois dès
+la 3e année de service; la date de l’accouchement est déterminante. Le congé ne peut
+débuter qu’un mois au plus avant l’accouchement.
 
 Section 3
 
@@ -494,6 +495,8 @@ Résiliation abusive
 
 de celle qui a donné le congé, jusqu’à l’expiration du délai de résiliation.
 2 La résiliation est abusive notamment lorsqu’elle intervient:
+
+9
 
 a.
 
@@ -533,6 +536,9 @@ g.
 
 parce que l’autre partie fait valoir de bonne foi des prétentions résultant des
 rapports de service.
+
+Nouvelle teneur selon le ch. IV 6 de l’O du 22 août 2007 relative à la mise à jour formelle
+du droit fédéral, en vigueur depuis le 1er janv. 2008 (RO 2007 4477).
 
 7
 
@@ -633,23 +639,23 @@ Rapports vis-à-vis de la Confédération et des tiers;
 représentation du personnel
 Section 1
 Rapports des employés vis-à-vis de la Confédération et des tiers
-Art. 26
+Art. 2610
 
 Obligation de garder le secret et devoir de fidélité
 
 En vertu de son contrat d’engagement, l’employé est tenu de servir fidèlement la
-Confédération et de garder le secret professionnel, conformément aux art. 22 et 25 à
-28 du statut des fonctionnaires8.
+Confédération et de garder le secret professionnel, conformément aux art. 20, 21,
+al. 3, et 22 de la loi du 24 mars 2000 sur le personnel de la Confédération11.
 Art. 27
 
 Responsabilité civile et poursuite pénale
 
 1 La responsabilité civile et la poursuite pénale sont réglées par la loi du 14 mars
 
-1958 sur la responsabilité9.
+1958 sur la responsabilité12.
 2 Lorsque l’Institut est tenu de déposer une plainte pénale, il doit requérir l’autorisa-
 
-tion nécessaire auprès du Département fédéral de justice et police.
+tion nécessaire auprès du Département compétent.13
 
 Section 2
 
@@ -657,6 +663,24 @@ Rapport annuel de l’Institut
 
 Art. 28
 Le Rapport annuel prescrit à l’art. 5, al. 2, LIPI, contient un chapitre spécial consacré au personnel.
+
+10
+11
+12
+13
+
+Nouvelle teneur selon le ch. IV 6 de l’O du 22 août 2007 relative à la mise à jour formelle
+du droit fédéral, en vigueur depuis le 1er janv. 2008 (RO 2007 4477).
+RS 172.220.1
+RS 170.32
+Nouvelle teneur selon le ch. IV 6 de l’O du 22 août 2007 relative à la mise à jour formelle
+du droit fédéral, en vigueur depuis le 1er janv. 2008 (RO 2007 4477).
+
+9
+
+172.010.321
+
+Organisation de l’administration fédérale
 
 Section 3
 
@@ -669,29 +693,13 @@ Commission du personnel
 1 La commission du personnel défend les intérêts du personnel. Un règlement fixe sa
 
 composition et ses tâches.
-
-8
-9
-
-RS 172.221.10. Ces articles sont abrogés. Voir actuellement la loi du 24 mars 2000 sur le
-personnel de la Confédération (RS 172.220.1).
-RS 170.32
-
-9
-
-172.010.321
-
-Organisation de l’administration fédérale
-
 2 Le règlement est édicté par un conseil, qui se prononce à la majorité des deux tiers
 
 des personnes ayant droit de vote. Le conseil se compose de trois représentants désignés par le personnel et de trois représentants désignés par la direction; le conseil
 choisit un président en son sein.
-3 Jusqu’à l’entrée en vigueur du règlement, la commission du personnel est régie par
+3 Le règlement en vigueur est applicable jusqu’à l’entrée en vigueur d’un règlement
+révisé.14
 
-l’ordonnance du 3 septembre 197510 concernant les commissions du personnel dans
-l’administration générale de la Confédération; le règlement en vigueur est applicable
-jusqu’à l’entrée en vigueur d’un règlement révisé.
 Art. 30
 
 Organisations du personnel
@@ -702,9 +710,7 @@ vis-à-vis de l’Institut; ce dernier peut créer un organisme dans ce but.
 2 Les organisations du personnel sont habilitées à représenter leurs membres pour la
 
 défense des intérêts individuels.
-3 Les contrats-cadres au sens de l’art. 3, al. 2, sont soumis pour avis aux organisati-
-
-ons du personnel.
+3 ...15
 4 Les organisations du personnel doivent être consultées si, en raison de la marche
 
 des affaires ou pour d’autres raisons, l’élément de base ne peut être adapté au renchérissement.
@@ -720,49 +726,41 @@ une décision. La direction est compétente pour le personnel, le Conseil de l�
 pour les membres de la direction.
 2 La décision est sujette à recours conformément aux dispositions générales de la
 
-procédure fédérale.11
+procédure fédérale.16
 
-Chapitre 6
-
-Dispositions finales
-
-Art. 32
-
-Dispositions transitoires
-
-1 Les prétentions nées de l’ancien droit ne sont pas touchées par la soumission des
-
-rapports de service existants à la présente ordonnance, conformément à l’art. 18,
-al. 3, LIPI.
-
-10
-11
+14
+15
+16
 
 10
 
-[RO 1975 1695, 1984 334, 1993 2772. RO 2001 2197 annexe ch. I 25]
+Nouvelle teneur selon le ch. IV 6 de l’O du 22 août 2007 relative à la mise à jour formelle
+du droit fédéral, en vigueur depuis le 1er janv. 2008 (RO 2007 4477).
+Abrogé par le ch. IV 6 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 Nouvelle teneur selon le ch. II 9 de l’O du 8 nov. 2006 portant adaptation d’ordonnances
 du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
 1er janv. 2007 (RO 2006 4705).
 
 Statut du personnel de l’Institut fédéral de la Propriété intellectuelle
 
+Chapitre 6
+
 172.010.321
 
-2 Si la somme des éléments de salaire, au sens des art. 5 à 7, de l’employé qui était
+Dispositions finales
 
-occupé par l’Institut avant l’entrée en vigueur de la présente ordonnance est inférieure au salaire nominal de l’année 1996, la différence est compensée jusqu’à la
-quatrième année complète suivant l’entrée en vigueur de la présente ordonnance. La
-période de comparaison s’étend autant que possible sur douze mois; il est tenu
-compte des modifications affectant le degré d’occupation.
-3 La garantie de salaire au sens de l’al. 2 devient caduque en cas de changement de
-
-fonction après l’entrée en vigueur de la présente ordonnance.
+Art. 3217
 Art. 33
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1997.
+
+17
+
+Abrogé par le ch. IV 6 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
 11
 
