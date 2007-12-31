@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2379_2379_2379"
 title: "Ordinanza del 3 ottobre 1994 sulla promozione della proprietà d'abitazioni mediante i fondi della previdenza professionale (OPPA)"
 short: "OPPA"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2379_2379_2379/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2379_2379_2379-20070101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2379_2379_2379/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2379_2379_2379-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ mediante i fondi della previdenza professionale
 831.411
 
 (OPPA)
-del 3 ottobre 1994 (Stato 17 ottobre 2006)
+del 3 ottobre 1994 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 30c capoverso 7, 30f e 97 capoverso 1 della legge federale del
@@ -403,31 +403,32 @@ I costi dell’assicurazione complementare secondo l’articolo 30c capoverso 4 
 l’articolo 331e capoverso 4 CO sono a carico dell’assicurato.
 
 Capitolo 5: Disposizioni finali
-Art. 18
+Art. 1810
+Art. 19
 
-Analisi degli effetti
+Diritto previgente: abrogazione
 
-L’Ufficio federale delle assicurazioni sociali procede con le cerchie specializzate
-della previdenza professionale ad un’analisi degli effetti della promozione della proprietà d’abitazioni presso gli istituti di previdenza e gli assicurati.
+L’ordinanza del 7 maggio 198611 che promuove la proprietà di abitazioni per mezzo
+della previdenza professionale per la vecchiaia è abrogata.
+10
+11
 
 6
+
+Abrogato dal n. IV 47 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[RU 1986 864]
 
 Promozione della proprietà d’abitazioni mediante i fondi
 della previdenza professionale
 
-Art. 19
+Art. 20
 
 831.411
 
-Diritto previgente: abrogazione
-
-L’ordinanza del 7 maggio 198610 che promuove la proprietà di abitazioni per mezzo
-della previdenza professionale per la vecchiaia è abrogata.
-Art. 20
-
 Modificazione del diritto vigente
 
-L’ordinanza del 13 novembre 198511 sulla legittimazione alle deduzioni fiscali per i
+L’ordinanza del 13 novembre 198512 sulla legittimazione alle deduzioni fiscali per i
 contributi a forme di previdenza riconosciute (OPP 3) è modificata come segue:
 Art. 3 cpv. 3, 4 e 5
 ...
@@ -439,16 +440,14 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1995.
 
-Disposizione finale della modifica del 27 ottobre 200412
+Disposizione finale della modifica del 27 ottobre 200413
 Per quel che riguarda la limitazione o il rifiuto del versamento in caso di copertura
 insufficiente, le richieste di prelievo anticipato inoltrate prima del 1° gennaio 2005
 sottostanno alle disposizioni del diritto vigente.
 
-10
-11
 12
+13
 
-[RU 1986 864]
 RS 831.461.3. Le modifiche qui appresso sono state inserite nell’O menzionata.
 RU 2004 4643 all. 2
 

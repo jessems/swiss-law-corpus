@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2379_2379_2379"
 title: "Ordonnance du 3 octobre 1994 sur l'encouragement à la propriété du logement au moyen de la prévoyance professionnelle (OEPL)"
 short: "OEPL"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2379_2379_2379/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2379_2379_2379-20070101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2379_2379_2379/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2379_2379_2379-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ au moyen de la prévoyance professionnelle
 831.411
 
 (OEPL)
-du 3 octobre 1994 (Etat le 17 octobre 2006)
+du 3 octobre 1994 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 30c, al. 7, 30f et 97, al. 1, de la loi fédérale du 25 juin 1982
@@ -418,35 +418,29 @@ Frais de l’assurance complémentaire
 Les frais occasionnés par l’assurance complémentaire visée aux art. 30c, al. 4, LPP
 et 331e, al. 4, CO sont à la charge de la personne assurée.
 
-Chapitre 5
-
-Dispositions finales
-
-Art. 18
-
-Analyse des effets
-
-L’Office fédéral des assurances sociales procède, avec les milieux spécialisés de la
-prévoyance professionnelle, à une analyse des effets de l’encouragement à la propriété du logement auprès des institutions de prévoyance et des personnes assurées.
-
 6
 
 Encouragement à la propriété du logement – O
 
-Art. 19
+Chapitre 5
 
 831.411
+
+Dispositions finales
+
+Art. 1810
+Art. 19
 
 Abrogation du droit en vigueur
 
 L’ordonnance du 7 mai 1986 réglant l’encouragement de la propriété du logement
-au moyen de la prévoyance professionnelle vieillesse10 est abrogée.
+au moyen de la prévoyance professionnelle vieillesse11 est abrogée.
 Art. 20
 
 Modification du droit en vigueur
 
 L’ordonnance du 13 novembre 1985 sur les déductions admises fiscalement pour les
-cotisations versées à des formes reconnues de prévoyance (OPP 3)11 est modifiée
+cotisations versées à des formes reconnues de prévoyance (OPP 3)12 est modifiée
 comme il suit:
 Art. 3, al. 3 à 5
 ...
@@ -458,14 +452,17 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1995.
 
-Disposition finale de la modification du 27 octobre 200412
+Disposition finale de la modification du 27 octobre 200413
 Les demandes de versement anticipé déposées avant le 1er janvier 2005 sont soumises aux dispositions de l’ancien droit en ce qui concerne la limitation ou le refus
 du versement en cas de découvert.
 
 10
 11
 12
+13
 
+Abrogé par le ch. IV 47 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 [RO 1986 864]
 RS 831.461.3. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.

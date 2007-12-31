@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2379_2379_2379"
 title: "Verordnung vom 3. Oktober 1994 über die Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge (WEFV)"
 short: "WEFV"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2379_2379_2379/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2379_2379_2379-20070101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2379_2379_2379/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2379_2379_2379-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ mit Mitteln der beruflichen Vorsorge
 831.411
 
 (WEFV)
-vom 3. Oktober 1994 (Stand am 17. Oktober 2006)
+vom 3. Oktober 1994 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 30c Absatz 7, 30f und 97 Absatz 1 des Bundesgesetzes
@@ -403,12 +403,7 @@ Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge
 831.411
 
 5. Kapitel: Schlussbestimmungen
-Art. 18
-
-Wirkungsanalyse
-
-Das Bundesamt für Sozialversicherungen10 führt mit den Fachkreisen der beruflichen Vorsorge eine Analyse über die Wirkungen der Wohneigentumsförderung bei
-den Vorsorgeeinrichtungen und bei den Versicherten durch.
+Art. 1810
 Art. 19
 
 Aufhebung bisherigen Rechts
@@ -439,8 +434,8 @@ gelten bezüglich der Einschränkung oder Verweigerung der Auszahlung bei Unterd
 12
 13
 
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Aufgehoben durch Ziff. IV 47 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 [AS 1986 864]
 SR 831.461.3. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 AS 2004 4643 Anhang Ziff. 2
