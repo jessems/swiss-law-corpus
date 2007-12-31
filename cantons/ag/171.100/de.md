@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "171.100"
 title: "Gesetz über die Einwohnergemeinden"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/2420/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/2421/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/816"
 format: "pdf"
 ---
@@ -418,17 +418,17 @@ zu enthalten haben.
 Hat bei einem Verhandlungsgegenstand ein Stimmberechtigter ein
 unmittelbares und persönliches Interesse, weil er für ihn direkte und
 genau bestimmte, insbesondere finanzielle Folgen bewirkt, so haben er
-und sein Ehegatte bzw. eingetragener Partner, seine Eltern sowie seine
-Kinder mit ihren Ehegatten bzw. eingetragenen Partnern vor der
-Abstimmung das Versammlungslokal zu verlassen. 1)
+und sein Ehegatte beziehungsweise eingetragener Partner, seine Eltern
+sowie seine Kinder mit ihren Ehegatten beziehungsweise eingetragenen
+Partnern vor der Abstimmung das Versammlungslokal zu verlassen. 1)
 2
 Für die Mitglieder der Verwaltung und die Direktoren von Gesellschaften mit juristischer Persönlichkeit sowie für Mitglieder von Personengesellschaften gilt die gleiche Ausstandspflicht, wenn ein Verhandlungsgegenstand die Interessen der von ihnen vertretenen Gesellschaft unmittelbar berührt.
 
-1) Fassung
+1) Fassung gemäss Ziff. I. / 4.
 
-gemäss Ziffer 4 der Verordnung über den Vollzug des
-Partnerschaftsgesetzes vom 29. März 2006, in Kraft seit 1. Januar 2007 (AGS
-2006 S. 107).
+des Gesetzes über die Anpassungen der kantonalen
+Gesetze an das Partnerschaftsgesetz vom 20. März 2007, in Kraft seit 1. Januar
+2008 (AGS 2007 S. 318).
 
 8
 
