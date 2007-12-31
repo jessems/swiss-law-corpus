@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.12"
 title: "Vollzugsverordnung zum Gesetz über die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/80506/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/80508/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16290"
 format: "pdf"
 ---
@@ -12,9 +12,9 @@ format: "pdf"
 614.12
 Vollzugsverordnung zum Gesetz über
 die Staats- und Gemeindesteuern1)
-RRB vom 28. Januar 1986 (Stand 1. Januar 2006)
+RRB vom 28. Januar 1986 (Stand 1. Januar 2008)
 
-(Die Paragraphen in den Marginalen verweisen auf das Gesetz)
+(Die Paragraphen in den Sachüberschriften verweisen auf das Gesetz)
 Der Regierungsrat des Kantons Solothurn
 gestützt auf §§ 118 Absatz 2 und 264 Absatz 2 des Gesetzes über die
 2
@@ -85,13 +85,11 @@ Nutzungsrechte an solothurnischen Grundstücken gelten insbesondere
 2
 Grunddienstbarkeiten (Art. 730ff. ZGB )), Nutzniessung (Art. 745 ff. ZGB),
 Wohnrecht (Art. 776–778 ZGB) und Baurecht (Art. 779 ff. ZGB).
-bis 3
-
 bis
 
-§ 3 . ) Rückbelastung von übernommenen Verlusten § 11
-Die Nachsteuer auf Einkünften, die mit Aufwandüberschüssen auf ausserkantonalen Grundstücken verrechnet worden sind, wird nur erhoben,
-wenn es sich im andern Kanton um geschäftliche Liegenschaften handelt.
+3
+
+§ 3 . ... )
 4
 
 § 4. )
@@ -121,7 +119,10 @@ Erbschaft.
 § 7. ) Mithaftung der Ehegatten § 19 Abs. 1
 Die solidarische Haftung der Ehegatten für die Gesamtsteuer besteht für
 die Zeit der gemeinsamen Veranlagung.
-
+§ 8.
+Selbständige Erwerbstätigkeit; ordnungsgemässe Buchhaltung § 23
+1
+Als selbständige Erwerbstätigkeit gilt insbesondere auch der gewerbsmässige Handel mit Liegenschaften und Wertschriften. Besteht im Kanton
 ________________
 1
 
@@ -144,16 +145,13 @@ ________________
 § 3 Absatz 1 Satz 2 Fassung vom 23. September 1997.
 SR 210.
 bis
-§ 3 eingefügt am 23. September 2003.
+§ 3 aufgehoben am 29. Oktober 2007.
 § 4 Fassung vom 10. Januar 1995; GS 93, 449.
-§ 5 Marginalie Fassung vom 22. August 2000.
+§ 5 Sachüberschrift Fassung vom 22. August 2000.
 § 5 Absatz 1 aufgehoben am 22. August 2000.
 § 7 Fassung vom 10. Januar 1995.
 
 614.12
-§ 8.
-Selbständige Erwerbstätigkeit; ordnungsgemässe Buchhaltung § 23
-Als selbständige Erwerbstätigkeit gilt insbesondere auch der gewerbsmässige Handel mit Liegenschaften und Wertschriften. Besteht im Kanton
 lediglich eine Steuerpflicht nach § 9 Buchstabe c des Gesetzes, so unterliegen Gewinne aus dem Handel mit Grundstücken der Grundstückgewinnsteuer.
 2
 Eine Buchhaltung ist ordnungsgemäss geführt, wenn die Geschäftsvorfälle darin fortlaufend, lückenlos, übersichtlich und klar verzeichnet und
@@ -161,8 +159,6 @@ belegt sind. Im übrigen richtet sich die Art und Weise der Führung, der
 Aufbewahrung und der Edition nach den Bestimmungen des Obligatio1
 2
 nenrechts ) (Artikel 957 und 963 Absatz 2). )
-1
-
 § 9.
 Kapital- und Liquidationsgewinne § 24
 1
@@ -171,15 +167,16 @@ Kapital- und Liquidationsgewinne § 24
 2
 Die Verpachtung eines Geschäftsbetriebes gilt, sofern sie nicht vorübergehender Natur ist, als Überführung in das Privatvermögen.
 3
-Der Antrag auf Steuerstundung ist bei der Veranlagungsbehörde zu
-stellen; diese entscheidet über die Stundung und deren Widerruf.
-bis 4
+Der Antrag auf Steuerstundung ist bei der Bezugsbehörde zu stellen;
+4
+diese entscheidet über die Stundung und deren Widerruf. )
+bis 5
 
 § 9 . ) Gewillkürtes Geschäftsvermögen § 24 Abs. 5
 Beteiligungen im Sinne von § 24 Absatz 5 des Gesetzes können nur als
 Geschäftsvermögen erklärt werden, wenn sie nach dem 1. Januar 2001 und
 entgeltlich erworben werden. Das Wahlrecht besteht nicht bei der Umwandlung oder der Aufteilung einer Personenunternehmung.
-5
+6
 
 § 10. ) Umstrukturierungen § 25 und § 94
 1
@@ -210,12 +207,15 @@ ________________
 )
 5
 )
+6
+)
 2
 3
 
 SR 220.
 § 8 Absatz 2 Fassung vom 22. August 2000.
 § 9 Absatz 1 aufgehoben am 10. Januar 1995.
+§ 9 Absatz 3 Fassung vom 29. Oktober 2007.
 bis
 § 9 eingefügt am 22. August 2000.
 § 10 Fassung vom 20. September 2005.
@@ -463,7 +463,7 @@ ________________
 § 21 Absatz 1 aufgehoben am 10. Januar 1995; GS 93, 449.
 § 21 Absatz 2 Fassung vom 22. August 2000.
 § 22 aufgehoben am 23. September 2003.
-§ 23 Marginalie Fassung vom 22. August 2000.
+§ 23 Sachüberschrift Fassung vom 22. August 2000.
 § 23 Absatz 1 Fassung vom 10. Januar 1995.
 Betrag angepasst durch die Änderung vom 22. September 1992; GS 92, 581.
 § 23 Absatz 3 aufgehoben am 10. Januar 1995, GS 93, 449.
@@ -490,23 +490,23 @@ Reineinkommen 32’001 beziehungsweise 24’001 Franken übersteigt.
 Als mit dem Steuerpflichtigen zusammenlebend gelten Kinder, die im
 Haushalt des Steuerpflichtigen Wohnsitz haben.
 2
-§ 44 Absatz 1 des Gesetzes (Tarif A) wird auch auf verwitwete, getrennt
-lebende, geschiedene und ledige Steuerpflichtige angewendet, die mit
-volljährigen erwerbsunfähigen oder beschränkt erwerbsfähigen Kindern
 2
-zusammenleben. )
+... )
 § 27. Kapitalabfindungen und Kapitalleistungen § 46
 Ergibt sich bei Umrechnung einer Kapitalabfindung oder Kapitalleistung in
 eine Rente, nach Berücksichtigung der übrigen Einkünfte und der zulässigen Abzüge, kein steuerbares Einkommen, so bleibt die ganze Kapitalabfindung oder Kapitalleistung einkommenssteuerfrei.
-§ 28. Liquidationsgewinne mit Vorsorgecharakter § 47 Abs. 5
-Der Antrag auf Steuerstundung ist bei der Veranlagungsbehörde zu stellen; diese entscheidet über die Stundung und deren Widerruf.
+3
+
+§ 28. ) Liquidationsgewinne mit Vorsorgecharakter § 47 Abs. 5
+Der Antrag auf Steuerstundung ist bei der Bezugsbehörde zu stellen; diese
+entscheidet über die Stundung und deren Widerruf.
 § 29.
 
 Steuerbegründende Grundstückveräusserungen § 49 Abs. 2
 Buchstabe a
 Als Rechtsgeschäfte, die in bezug auf die Verfügungsgewalt über ein
 Grundstück wirtschaftlich wie eine Veräusserung wirken, gelten insbesondere die in § 206 des Gesetzes genannten steuerbaren Handänderungen.
-3
+4
 
 § 30. ) Veräusserung von mehreren Grundstücken § 53 Abs. 4
 Mehrere Grundstücke bilden insbesondere eine wirtschaftliche Einheit,
@@ -516,6 +516,9 @@ Veräusserung aufgeteilt worden ist.
 Als Beginn und Ende der Besitzesdauer gelten bei Versteigerung der
 Zeitpunkt des Zuschlags, bei aufschiebend bedingter Veräusserung der
 Zeitpunkt des Eintritts der Bedingung.
+2
+Der Zeitpunkt des Baues, der Erweiterung oder des Abbruchs von Gebäuden und Anlagen fällt für die Berechnung des Besitzesdauerabzuges nicht
+in Betracht.
 1
 
 ________________
@@ -524,21 +527,19 @@ ________________
 )
 )
 )
-
+4
+)
 2
 3
 
 § 25 Fassung vom 22. Oktober 2002.
-§ 26 Absatz 2 Fassung vom 10. Januar 1995.
+§ 26 Absatz 2 aufgehoben am 29. Oktober 2007.
+§ 28 Fassung vom 29. Oktober 2007.
 § 30 Fassung vom 23. September 2003.
 
 7
 
 614.12
-2
-
-Der Zeitpunkt des Baues, der Erweiterung oder des Abbruchs von Gebäuden und Anlagen fällt für die Berechnung des Besitzesdauerabzuges nicht
-in Betracht.
 § 32. Steuersatz der Grundstückgewinnsteuer § 58
 1
 1
@@ -581,14 +582,19 @@ wird.
 1
 Der Verkehrswert von Beteiligungsrechten (Aktien, Stammanteile von
 GmbH, Genossenschaftsanteile) ohne Kurswert wird in der Regel aufgrund
-der Wegleitung der Eidgenössischen Steuerverwaltung zur Bewertung von
+der Wegleitung der Schweizerischen Steuerkonferenz zur Bewertung von
 5
-Wertpapieren ohne Kurswert ) ermittelt.
+Wertpapieren ohne Kurswert ermittelt. )
 1bis
 Beteiligungsrechte ohne Kurswert werden in der Regel auf der Basis des
 Verkehrswertes zu Beginn der Steuerperiode veranlagt. Die steuerpflichtige Person kann schriftlich die Besteuerung zum Verkehrswert am Ende der
 Steuerperiode verlangen. An dieser Besteuerung wird in den Folgeperi6
 oden festgehalten. )
+1ter
+Bei grundlegender Veränderung der für die Bewertung massgebenden
+Verhältnisse wie Kapitalerhöhungen und –herabsetzungen, Änderungen
+der Kapitalstruktur, Neugründungen und Umstrukturierungen sowie Ver-
+
 ________________
 1
 
@@ -610,19 +616,14 @@ ________________
 § 32 Absatz 3 aufgehoben am 23. September 2003.
 § 32 Absatz 4 Fassung vom 23. November 1999.
 § 32 Absatz 6 aufgehoben am 10. Juli 1990; GS 91, 694.
-BGS 614.131.
+§ 34 Absatz 1 Fassung vom 29. Oktober 2007.
 bis
 § 34 Absatz 1 eingefügt am 23. September 2003.
 
 614.12
-1ter
-
-Bei grundlegender Veränderung der für die Bewertung massgebenden
-Verhältnisse wie Kapitalerhöhungen und –herabsetzungen, Änderungen
-der Kapitalstruktur, Neugründungen und Umstrukturierungen sowie Verkauf der Gesellschaft erfolgt die Besteuerung immer zum Verkehrswert
+kauf der Gesellschaft erfolgt die Besteuerung immer zum Verkehrswert
 1
 am Ende der Steuerperiode. )
-2
 Der Verkehrswert von Forderungen ist der Nominalwert, wenn die Verlustwahrscheinlichkeit nicht eine niedrigere Bewertung rechtfertigt.
 3
 Gefälligkeitsdarlehen und andere unverzinsliche Forderungen werden
@@ -633,14 +634,16 @@ einbezogen. )
 Für die Durchschnittsberechnung nach § 67 Absatz 3 des Gesetzes werden
 die Erträge mit dem gerundeten Zinssatz für Spareinlagen gemäss Monatsbericht der Schweizerischen Nationalbank vom Oktober der Steuerperiode kapitalisiert. Endet die Steuerpflicht früher, gilt der Kapitalisierungs3
 satz der vorhergehenden Steuerperiode. )
+2
+
 § 35. Ansprüche aus Versicherungen § 69
 Die nichtrückkaufsfähigen Lebensversicherungen, die nicht auf Versicherung beruhenden Leibrenten und die Pfrundrechte unterliegen der Vermögenssteuer nicht.
 4
 
 § 36. ) Sozialabzüge § 71 Abs. 2
-Ungenügend ist ein Reineinkommen dann, wenn es 30’000 Franken für die
-in § 71 Absatz 1 Buchstabe a genannten Steuerpflichtigen und 20’000
-Franken für die andern Steuerpflichtigen nicht übersteigt.
+Ungenügend ist ein Reineinkommen dann, wenn es 32‘000 Franken für die
+in § 71 Absatz 1 Buchstabe a des Gesetzes genannten Steuerpflichtigen
+und 24'000 Franken für die andern Steuerpflichtigen nicht übersteigt.
 § 37. Personalsteuer § 73
 Jeder in ungetrennter Ehe lebende Ehegatte entrichtet eine Personal5
 steuer. )
@@ -688,10 +691,10 @@ ter
 § 32 Absatz 1 eingefügt am 23. September 2003.
 § 34 Absatz 3 Fassung vom 10. Januar 1995; GS 93, 449.
 § 34 Absatz 4 eingefügt am 22. August 2000.
-§ 36 Fassung vom 22. August 2000.
+§ 36 Fassung vom 29. Oktober 2007.
 § 37 Absatz 1 Fassung vom 23. September 2003.
 § 37 Absatz 2 Fassung vom 22. August 2000.
-§ 38 Marginalie Fassung vom 22. August 2000.
+§ 38 Sachüberschrift Fassung vom 22. August 2000.
 § 38 Absatz 1 Fassung vom 10. Januar 1995; GS 93, 449.
 
 9
@@ -1092,7 +1095,7 @@ Zahlungserleichterungen bestehen in der Stundung des ganzen geschuldeten Betrage
 § 60. Löschung im Handelsregister § 185
 4
 Bevor das Kantonale Steueramt ) die Zustimmung zur Löschung erteilt,
-hört sie die beteiligten Einwohnergemeinden an.
+hört es die beteiligten Einwohnergemeinden an.
 § 61. Kostentragung § 187
 Die Kosten des Steuerverfahrens werden vom Staat bezahlt. Das Kanto3
 nale Steueramt ) stellt den Einwohnergemeinden für ihren Anteil Rechnung.
@@ -1177,8 +1180,8 @@ ________________
 
 16
 
-§ 61 Absatz 2 lit. b Fassung vom 22. August 2000.
-§ 61 Absatz 2 lit. f Fassung vom 10. Januar 1995.
+§ 61 Absatz 2 Buchstabe b Fassung vom 22. August 2000.
+§ 61 Absatz 2 Buchstabe f Fassung vom 10. Januar 1995.
 Verwaltungsbezeichnung Fassung vom 23. September 2003.
 neue Schreibweise ab 1. August 2000.
 § 61 Absatz 4 Fassung vom 10. Januar 1995.
@@ -1260,11 +1263,8 @@ Zugehörigkeit zur Kirchgemeinde, ist allein dieser Ehegatte steuerpflichtig. Be
 Steuerteilung.
 § 71. Steuerteilung § 250 Abs. 2 Buchst. c und d
 1
-Lehrerbesoldungen aus Stellvertretungen sowie Lehrerbesoldungen für
 1
-kleine Pensen, welche 15’000 Franken ) pro Jahr nicht erreichen, werden
-nicht ausgeschieden. Ausgeschieden werden jedoch Besoldungen von
-Lehrer-Verwesern.
+... )
 2
 2
 Vermögenswerte unter 100’000 Franken ) werden nur ausgeschieden,
@@ -1313,11 +1313,11 @@ ________________
 
 18
 
-Fassung vom 10. Januar 1995; GS 93, 449.
+§ 71 Absatz 1 aufgehoben am 29. Oktober 2007.
 Betrag angepasst durch die Änderung vom 10. Januar 1995.
 Fassung vom 10. Januar 1995.
 § 71 Absatz 3 eingefügt am 10. Januar 1995.
-§ 72 Marginalie Fassung vom 22. August 2000.
+§ 72 Sachüberschrift Fassung vom 22. August 2000.
 § 72 Absatz 1 aufgehoben am 22. August 2000.
 § 72 Absatz 2 Fassung vom 22. August 2000.
 
@@ -1565,4 +1565,5 @@ Inkrafttreten der Änderungen vom:
 - 22. August 2000 am 1. Januar 2001;
 - 23. September 2003 am 1. Januar 2004;
 - 11. Januar 2005 am 1. Januar 2006;
-- 20. September 2005 am 1. Januar 2006.
+- 20. September 2005 am 1. Januar 2006;
+- 29. Oktober 2007 am 1. Januar 2008.
