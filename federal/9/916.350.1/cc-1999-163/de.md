@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/163"
 title: "Verordnung vom 7. Dezember 1998 über die Kontingentierung der Milchproduktion (Milchkontingentierungsverordnung, MKV)"
 short: "MKV"
 lang: "de"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/163/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-163-20060401-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/163/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-163-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 916.350.1
 
 (Milchkontingentierungsverordnung, MKV)
-vom 7. Dezember 1998 (Stand am 21. März 2006)
+vom 7. Dezember 1998 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 30 Absatz 1, 32 Absätze 1 und 2, 36 Absatz 2 und 177
@@ -369,7 +369,10 @@ Art. 11
 1 Ein Zusatzkontingent wird Produzentinnen und Produzenten ausserhalb des Berg-
 
 gebietes, die für die Milchproduktion bestimmte weibliche Zuchttiere aus dem Berggebiet kaufen, zugeteilt.25 Die Tiere müssen die folgenden Anforderungen erfüllen:
-a.26 ...
+a.
+
+... 26
+
 b.27 Sie sind unmittelbar vor dem Kauf während mindestens 18 Monaten ununterbrochen im Berggebiet gehalten worden.
 c.
 
@@ -385,22 +388,19 @@ gekalbt.
 2 Gesuche sind zusammen mit der Zugangsmeldung nach Artikel 14 Absatz 1 Buch-
 
 stabe b der Tierseuchenverordnung vom 27. Juni 199528 innert der dort festgelegten
-Frist an den Betreiber der zentralen Datenbank (Tierverkehr-Datenbank, TVD) zu
-richten. Das Bundesamt prüft, ob die Anforderungen erfüllt sind und leitet das
-Ergebnis an die zuständige Administrationsstelle weiter. Massgebend sind dabei die
-Angaben in der TVD im Zeitpunkt der Gesuchstellung.29
+Frist, spätestens aber bis 31. Mai 2008, an den Betreiber der zentralen Datenbank
+(Tierverkehr-Datenbank, TVD) zu richten. Das Bundesamt prüft, ob die Anforderungen erfüllt sind und leitet das Ergebnis an die zuständige Administrationsstelle
+weiter. Massgebend sind dabei die Angaben in der TVD im Zeitpunkt der Gesuchstellung.29
 2bis Wird die Frist nach Absatz 2 nicht eingehalten, so kann das Gesuch innert
-60 Tagen nach Ablauf dieser Frist nachgereicht werden. Für den zusätzlichen Aufwand erhebt der Betreiber der TVD eine Bearbeitungsgebühr.30
+60 Tagen nach Ablauf dieser Frist, spätestens aber bis 31. Mai 2008, nachgereicht
+werden. Für den zusätzlichen Aufwand erhebt der Betreiber der TVD eine Bearbeitungsgebühr.30
 3 Das Zusatzkontingent beträgt pro gekauftes Tier 2000 kg.31
 4 Die
 
 Administrationsstelle teilt das Zusatzkontingent für das dem Datum der
-Gesuchstellung folgende Milchjahr zu.32
-
-5 Die Produzentinnen und die Produzenten, die ein Zusatzkontingent zugeteilt erhal-
-
-ten, müssen die Tiere aus dem Berggebiet nach dem Kauf mindestens sechs Monate
-auf ihrem Betrieb halten.33
+Gesuchstellung folgende Milchjahr zu. Wird ein Gesuch zwischen dem 1. und dem
+31. Mai 2008 gestellt, so teilt die Administrationsstelle das Zusatzkontingent für das
+Milchjahr 2008/09 zu.32
 
 25
 26
@@ -410,7 +410,6 @@ auf ihrem Betrieb halten.33
 30
 31
 32
-33
 
 6
 
@@ -419,18 +418,22 @@ Aufgehoben durch Ziff. I der V vom 10. Jan. 2001 (AS 2001 841).
 Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Mai 2005
 (AS 2004 5479).
 SR 916.401
-Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
-(AS 2006 891).
-Eingefügt durch Ziff. I der V vom 18. Dez. 2002 (AS 2003 152).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6431).
+Eingefügt durch Ziff. I der V vom 18. Dez. 2002 (AS 2003 152). Fassung gemäss Ziff. I
+der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6431).
 Fassung gemäss Ziff. I der V vom 16. Mai 2001 (AS 2001 1410).
-Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Mai 2005
-(AS 2004 5479).
-Fassung gemäss Ziff. I der V vom 10. Jan. 2001, in Kraft seit 1. Mai 2001
-(AS 2001 841).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6431).
 
 Milchkontingentierungsverordnung
 
 916.350.1
+
+5 Die Produzentinnen und die Produzenten, die ein Zusatzkontingent zugeteilt erhal-
+
+ten, müssen die Tiere aus dem Berggebiet nach dem Kauf mindestens sechs Monate
+auf ihrem Betrieb halten.33
 
 4. Abschnitt: Meldung von Daten
 Art. 12
@@ -480,22 +483,16 @@ Leistungsnachweis nach Artikel 16 der Direktzahlungsverordnung vom
 d.38 die Sömmerungsbetriebe jener Produzentinnen oder Produzenten, welche die
 Voraussetzungen nach Artikel 10 der Sömmerungsbeitragsverordnung vom
 29. März 200039 erfüllen;
-e.
-
-die Zugehörigkeit der Betriebe der Produzentinnen und Produzenten zum
-Tal- oder Berggebiet.
-
-2 Massgebend für die landwirtschaftliche Nutzfläche und den Kuhbestand sind die
-
-Daten am Stichtag des betreffenden Milchjahres nach Artikel 5 der landwirtschaftlichen Datenverordnung vom 7. Dezember 199840.
+33
 34
 35
 36
 37
 38
 39
-40
 
+Fassung gemäss Ziff. I der V vom 10. Jan. 2001, in Kraft seit 1. Mai 2001
+(AS 2001 841).
 Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
 (AS 2006 891).
 Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
@@ -506,13 +503,20 @@ SR 910.13
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Mai 2004
 (AS 2004 107).
 SR 910.133
-SR 919.117.71
 
 7
 
 916.350.1
+e.
 
 Landwirtschaft
+
+die Zugehörigkeit der Betriebe der Produzentinnen und Produzenten zum
+Tal- oder Berggebiet.
+
+2 Massgebend für die landwirtschaftliche Nutzfläche und den Kuhbestand sind die
+
+Daten am Stichtag des betreffenden Milchjahres nach Artikel 5 der landwirtschaftlichen Datenverordnung vom 7. Dezember 199840.
 
 5. Abschnitt: Abrechnung und Festlegung der Abgabe
 Art. 15
@@ -553,17 +557,15 @@ Produzentinnen oder Produzenten das Kontingent im Milchjahr
 3 Wechselt auf einem Betrieb am 1. Mai die Produzentin oder der Produzent, so darf
 
 die sich nach Absatz 1 ergebende Menge nur mit Einwilligung der neuen Produzentin oder des neuen Produzenten auf das neue Milchjahr übertragen werden.
-4 Hat eine Produzentin oder ein Produzent das Kontingent überschritten, weil das
 
-Nutzvieh wegen einer Tierseuche nicht verkauft werden durfte, so kann die zuständige Administrationsstelle der Produzentin oder dem Produzenten auf Gesuch hin
-gestatten, die Milch, die wegen der Verkaufssperre zuviel geliefert wurde, dem folgenden Milchjahr zuzurechnen, anstatt dafür die Abgabe zu bezahlen.
-
+40
 41
 42
 43
 
 8
 
+SR 919.117.71
 Zweiter Satz eingefügt durch Ziff. I der V vom 18. Dez. 2002 (AS 2003 152).
 Eingefügt durch Ziff. I der V vom 16. Okt. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3733).
@@ -572,9 +574,13 @@ Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Mai 2004
 
 Milchkontingentierungsverordnung
 
-Art. 17
-
 916.350.1
+
+4 Hat eine Produzentin oder ein Produzent das Kontingent überschritten, weil das
+
+Nutzvieh wegen einer Tierseuche nicht verkauft werden durfte, so kann die zuständige Administrationsstelle der Produzentin oder dem Produzenten auf Gesuch hin
+gestatten, die Milch, die wegen der Verkaufssperre zuviel geliefert wurde, dem folgenden Milchjahr zuzurechnen, anstatt dafür die Abgabe zu bezahlen.
+Art. 17
 
 Abgabe
 
@@ -613,6 +619,11 @@ Art. 18
 Anrechenbare Milch von Sömmerungsbetrieben
 
 Dem Kontingent von Sömmerungsbetrieben wird die gesamte während der Sömmerung produzierte Milch angerechnet, abzüglich der Milch, die:
+
+44
+45
+46
+
 a.
 
 auf dem Sömmerungsbetrieb verfüttert wurde;
@@ -625,19 +636,6 @@ c.
 
 der Selbstversorgung dient.
 
-Art. 19
-
-Selbstversorgung
-
-Stellen Produzentinnen oder Produzenten Milchprodukte im eigenen Betrieb oder
-Sömmerungsbetrieb her, so werden ihnen in einem Milchjahr je Person, welche
-ständig in ihrem Haushalt verpflegt wird, höchstens 40 kg Käse und 15 kg Butter als
-Selbstversorgung angerechnet.
-
-44
-45
-46
-
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Mai 2004
 (AS 2004 107).
 Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
@@ -648,9 +646,17 @@ der V vom 1. März 2006, in Kraft seit 1. April 2006 (AS 2006 891).
 9
 
 916.350.1
-Art. 20
+Art. 19
 
 Landwirtschaft
+
+Selbstversorgung
+
+Stellen Produzentinnen oder Produzenten Milchprodukte im eigenen Betrieb oder
+Sömmerungsbetrieb her, so werden ihnen in einem Milchjahr je Person, welche
+ständig in ihrem Haushalt verpflegt wird, höchstens 40 kg Käse und 15 kg Butter als
+Selbstversorgung angerechnet.
+Art. 20
 
 Kontingentsausgleich zwischen Betrieb und Sömmerungsbetrieb
 
@@ -702,10 +708,6 @@ des Bundes an die betreffenden Produzentinnen oder Produzenten.
 keine oder keine ausreichende Verrechnungsmöglichkeit, so zieht die
 Administrationsstelle die Abgabe ein und leitet sie an das Bundesamt weiter.
 
-4 Verfügungen und Entscheide im Zusammenhang mit dem Einzug der Abgabe sind
-
-den Kantonen mitzuteilen.
-
 47
 48
 49
@@ -723,6 +725,10 @@ Fassung gemäss Ziff. I der V vom 10. Juni 2005 (AS 2005 2541).
 Milchkontingentierungsverordnung
 
 916.350.1
+
+4 Verfügungen und Entscheide im Zusammenhang mit dem Einzug der Abgabe sind
+
+den Kantonen mitzuteilen.
 
 6. Abschnitt: Administrationsstellen
 Art. 23
