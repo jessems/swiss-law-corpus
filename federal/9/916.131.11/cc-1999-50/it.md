@@ -4,8 +4,8 @@ sr: "916.131.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/50"
 title: "Ordinanza del 7 dicembre 1998 concernente provvedimenti a favore del mercato della frutta e della verdura (Ordinanza sulla frutta e la verdura)"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/50/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-50-20060101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/50/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-50-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ della frutta e della verdura
 916.131.11
 
 (Ordinanza sulla frutta e la verdura)1
-del 7 dicembre 1998 (Stato 6 dicembre 2005)
+del 7 dicembre 1998 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 10, 177 capoverso 1 e 185 capoverso 3 della legge
@@ -123,7 +123,7 @@ massimo ai contributi all’esportazione di succo concentrato di mele o pere.9
 
 2
 
-Introdotto dal n. I dell'O del 23 nov. 2005 (RU 2005 5267).
+Introdotto dal n. I dell’O del 23 nov. 2005 (RU 2005 5267).
 Per. introdotto dal n. I dell’O del 10 giu. 2005, in vigore dal 1° ago. 2005
 (RU 2005 2539).
 
@@ -197,7 +197,7 @@ che chiedono i contributi all’esportazione.
 
 Nuovo testo giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° ago. 2005
 (RU 2005 2539).
-Introdotto dal n. I dell'O del 23 nov. 2005 (RU 2005 5267).
+Introdotto dal n. I dell’O del 23 nov. 2005 (RU 2005 5267).
 
 3
 
@@ -497,12 +497,6 @@ Agricoltura
 Sezione 6: Disposizioni finali
 Art. 1617
 Art. 16a18
-
-Disposizioni transitorie della modifica del 26 novembre 2003
-
-Le colture di frutta di cui all’articolo 9b capoverso 1 che vengono estirpate tra il raccolto del 2003 e l’inoltro della domanda, possono essere prese in considerazione
-nelle domande di contributi di riconversione qualora queste pervengano all’Ufficio
-federale entro il 30 aprile 2004.
 Art. 17
 
 Entrata in vigore
@@ -515,4 +509,6 @@ La presente ordinanza entra in vigore il 1° gennaio 1999.
 8
 
 Abrogato dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 4909).
-Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4909).
+Introdotto dal n. I dell’O del 26 nov. 2003 (RU 2003 4909). Abrogato dal n. IV 66 dell'O
+del 22 ago. 2007 concernente l'aggiornamento formale del diritto federale, con effetto dal
+1° gen. 2008 (RU 2007 4477).
