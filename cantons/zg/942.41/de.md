@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "942.41"
 title: "Gesetz über Lotterien und gewerbsmässige Wetten"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/108451/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/108456/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20436"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 10. 4. 2008 – 4
 
 942.41
 3. Gesuche um Durchführungsbewilligungen für interkantonal oder gesamtschweizerisch durchgeführte Lotterien und Wetten (Art. 15 der Interkantonalen Vereinbarung über die Aufsicht sowie die Bewilligung und
@@ -128,7 +128,7 @@ der Beanspruchung der Behörden bestimmt und beträgt Fr. 50.– bis 1000.–.
 Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 10. 4. 2008 – 4
 
 942.41
 3. Prämienanleihen
@@ -198,12 +198,12 @@ erhöht werden.
 Zuständig für die Erteilung einer Bewilligung ist der Gemeinderat jener
 Gemeinde, in welcher die Veranstaltung durchgeführt wird.2)
 2
-… 3)
+…3)
 3
 Das Gesuch um Bewilligung der Veranstaltung ist rechtzeitig vor dem
 Unterhaltungsanlass mit den erforderlichen Angaben der zuständigen Bewilligungsbehörde einzureichen.2)
 4
-Die Bewilligungsverfügungen der Gemeinderäte sind der Sicherheitsdirektion4) mitzuteilen.
+…4)
 § 17
 6. Verweigerungsgründe
 1
@@ -222,12 +222,12 @@ Fassung gemäss Änderung vom 6. April 1989 (GS 23, 307).
 3)
 Aufgehoben durch Änderung vom 6. April 1989 (GS 23, 307).
 4)
-Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
+Aufgehoben durch § 28 Ziff. 14 PolOrgG vom 30. Nov. 2006 (GS 29, 33); in Kraft am 1. Jan. 2008.
 1)
 2)
 
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 10. 4. 2008 – 4
 
 942.41
 § 18
@@ -299,11 +299,7 @@ Die Sicherheitsdirektion1) kann nach Abschluss der Veranstaltung einen
 Ausweis über Höhe und Verwendungszweck des Reinertrages verlangen.
 § 22
 11. Aufsicht und Überwachung
-1
-Die Aufsicht über das Lotteriewesen obliegt der Sicherheitsdirektion1).
-2
-Für die Überwachung der einzelnen Veranstaltung werden die Organe
-der Kantonspolizei und für das Gebiet der Stadt Zug die Organe der Stadtpolizei eingesetzt.
+Die Aufsicht über Lotterien des kantonalen Rechts übt die Bewilligungsbehörde aus.2)
 
 3. Abschnitt
 
@@ -317,11 +313,13 @@ und weiterer Glücksspiele bedarf einer Bewilligung der Sicherheitsdirektion1).
 2
 Die Bewilligung wird nur an Bewerber erteilt, die Gewähr für eine einwandfreie Durchführung der Wetten bieten.
 1)
+2)
 
 Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
+Fassung gemäss § 28 Ziff. 14 PolOrgG vom 26. Nov. 2006 (GS 29, 33); in Kraft am 1. Jan. 2008.
 
 7
-2. A. – 1. 1. 2007 – 0
+2. A. – 10. 4. 2008 – 4
 
 942.41
 § 24
@@ -358,8 +356,9 @@ Die Gebühr bemisst sich nach dem Verwaltungsgebührentarif1).
 Erträge der SWISSLOS Interkantonale Landeslotterie
 und der Sport-Toto-Gesellschaft
 § 27bis
-1
 Der Kanton Zug ist Mitglied der Genossenschaft SWISSLOS Interkantonale Landeslotterie und des Vereins Sport-Toto-Gesellschaft.
+1
+
 1)
 2)
 
@@ -409,7 +408,7 @@ BGS 417.1
 BGS 311.1; Fassung gemäss Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. Jan. 2007.
 
 9
-2. A. – 1. 1. 2007 – 0
+2. A. – 10. 4. 2008 – 4
 
 942.41
 § 31
