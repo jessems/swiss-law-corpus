@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.06"
 title: "Règlement d'organisation de la chancellerie d'Etat"
 lang: "fr"
-version: "2007-02-14"
-source: "https://www.lexfind.ch/tolv/52926/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/52927/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9953"
 format: "pdf"
 ---
@@ -16,6 +16,10 @@ février
 
 Règlement
 d'organisation de la chancellerie d'Etat
+
+Etat au
+er
+1 janvier 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l’organisation du Conseil d’Etat et de l’administration cantonale, du
@@ -81,7 +85,6 @@ aux
 
 – l’expédition des décisions et, le cas échéant, leur publication dans la Feuille
 officielle;
-
 FO 2007 No 14
 1)
 RSN 152.100
@@ -163,7 +166,7 @@ directives qui leur sont données.
 Service du Grand
 Conseil
 
-Art. 7
+Art. 75)
 
 1
 
@@ -179,8 +182,6 @@ Conseil et leur envoi aux députés;
 impression;
 – la préparation des budgets du Grand Conseil et du service;
 – la publication des lois et décrets dans la Feuille officielle;
-– la publication du Recueil systématique de la législation neuchâteloise;
-– la vente des tirés à part de la législation neuchâteloise;
 – l’indemnisation des député(e)s;
 – l’archivage des pièces du Grand Conseil.
 2
@@ -232,24 +233,29 @@ unités de l'Etat;
 paraétatiques;
 – la supervision des impressions effectuées à l'extérieur pour le compte de
 l'Etat.
-
-3
-
-152.100.06
 2
 
 Les responsabilités pédagogiques, financières et administratives pour le
 secteur du matériel scolaire relèvent du Département de l’éducation, de la
 culture et des sports.
+5)
+
+Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
+
+3
+
+152.100.06
 Abrogation
 
 Art. 9 Le règlement d’organisation de la chancellerie d’Etat, du 30 janvier
-20025), est abrogé.
+20026), est abrogé.
 
 Dispositions
 finales
 
 Art. 10
+
+1
 
 Le présent règlement entre immédiatement en vigueur.
 
@@ -258,10 +264,8 @@ Le présent règlement entre immédiatement en vigueur.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-5)
+6)
 
 4
-
-1
 
 FO 2002 N° 10
