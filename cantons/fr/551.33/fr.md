@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "551.33"
 title: "Reglement betreffend die Pensionierung der Beamten der Kantonspolizei"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/24532/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/24533/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5497"
 format: "pdf"
 ---
@@ -67,10 +67,15 @@ simple AI.
 5 En cas de versement rétroactif d’une rente AI, l’agent retraité est tenu de
 rembourser les rentes complémentaires pré-AVS reçues en trop.
 Art. 6
+
 c) Cotisations
+
 1 La rente complémentaire pré-AVS est financée par des cotisations dont la
+
 charge est répartie paritairement entre l’Etat et les agents de police.
+
 2 Le taux total des cotisations paritaires est de 1,9 % du traitement au sens
+
 de la législation sur l’AVS (0,95 % à la charge de l’Etat et 0,95 % à la
 charge de l’agent).
 3 Les cotisations sont dues dès l’entrée au service de l’Etat de l’aspirant ou
@@ -78,11 +83,17 @@ de l’agent, jusqu’à la cessation des rapports de service. Toutefois, aucune
 cotisation n’est due lorsque l’agent de police ne touche pas de traitement
 (notamment en cas de congé non payé).
 Art. 7
+
 d) Remboursement des cotisations personnelles
+
 1 L’agent de police qui quitte la Police cantonale avant l’âge de 60 ans a
+
 droit au remboursement de ses cotisations personnelles, sans intérêts.
-2 Le remboursement n’a pas lieu en cas de cessation des rapports de
+Le remboursement n’a pas lieu en cas de cessation des rapports de
 service pour cause d’invalidité ou de décès.
+
+2
+
 Art. 7a
 
 e) Rachat obligatoire
@@ -91,6 +102,7 @@ e) Rachat obligatoire
 
 années manquantes de cotisations.
 2 Le calcul du rachat se fait comme il suit :
+
 2
 
 Police cantonale, retraite des agents – R
@@ -155,8 +167,11 @@ Caisse de prévoyance.
 chaque année les comptes du fonds pré-AVS ainsi qu’un rapport de
 gestion.
 Art. 12
+
 bb) Comité du fonds pré-AVS
+
 1 Les comptes ainsi que le rapport de gestion sont soumis à l’approbation
+
 d’un organe de surveillance composé du conseiller d’Etat-Directeur des
 finances qui le préside, d’un représentant de la Direction de la sécurité et
 de la justice, d’un représentant du Service du personnel et d’organisation et
@@ -170,9 +185,12 @@ Les comptes du fonds pré-AVS sont révisés annuellement par l’Inspection
 des finances.
 Art. 14
 Recours
-1 Les contestations relatives aux prétentions fondées sur le présent
-règlement sont tranchées par le Tribunal administratif.
+Les contestations relatives aux prétentions fondées sur le présent
+règlement sont tranchées par le Tribunal cantonal.
 2 L’article 133 de la loi sur le personnel de l’Etat est applicable.
+
+1
+
 Art. 15
 
 Dispositions transitoires
@@ -221,9 +239,7 @@ c) l’arrêté du 8 février 1983 modifiant l’arrêté du 15 juillet 1975 rel
 l’âge de la retraite et à la rente complémentaire temporaire des agents
 de police.
 Art. 18
-
 Entrée en vigueur et publication
-
 1 Ce règlement entre en vigueur le 1er janvier 1984.
 2 Toutefois, les articles 2, 3, 6 et 7 entrent en vigueur rétroactivement au
 1er juillet 1983.
