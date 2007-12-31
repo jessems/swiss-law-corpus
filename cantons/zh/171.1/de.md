@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "171.1"
 title: "Kantonsratsgesetz"
 lang: "de"
-version: "2007-11-01"
-source: "https://www.lexfind.ch/tolv/122725/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/122729/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22118"
 format: "pdf"
 ---
@@ -158,8 +158,9 @@ Verhandlungsgegenstände
 
 § 12.19 Verhandlungsgegenstände des Kantonsrates sind:
 a. Wahlen, die ihm gemäss Verfassung und Gesetz zustehen,
-b. Berichte und Anträge des Regierungsrates, des Kassationsgerichts,
-des Obergerichts, des Sozialversicherungsgerichts, des Verwaltungsgerichts, des Landwirtschaftsgerichts, der Kirchen, der Ombudsperson sowie der Organe der antragsberechtigten selbstständigen Anstalten,
+b.33 Berichte und Anträge des Regierungsrates, des Kassationsgerichts,
+des Obergerichts, des Sozialversicherungsgerichts, des Verwaltungsgerichts, des Landwirtschaftsgerichts, der von der Verfassung anerkannten kantonalen kirchlichen Körperschaften, der
+von der Verfassung anerkannten jüdischen Gemeinden, der Ombudsperson sowie der Organe der antragsberechtigten selbstständigen Anstalten,
 c.25 Erwahrung des Ergebnisses der Kantonsratswahl,
 d. Volksinitiativen, Einzelinitiativen und Behördeninitiativen,
 e. Parlamentarische Vorstösse (Motionen und Postulate, Parlamentarische Initiativen und Interpellationen),
@@ -181,7 +182,6 @@ a. das Präsidium und die Vizepräsidien des Kantonsrates,
 b. die Mitglieder des Obergerichts, des Verwaltungsgerichts, des Sozialversicherungsgerichts und des Landwirtschaftsgerichts,
 c. die Präsidentin oder der Präsident, die Vizepräsidentinnen oder
 die Vizepräsidenten und die Mitglieder des Kassationsgerichts,
-
 4
 
 Kantonsratsgesetz (KRG)
@@ -1000,6 +1000,8 @@ Eingefügt durch G vom 29. Oktober 2001 (OS 57, 134). In Kraft seit 30. April
 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. Oktober 2007.
 32 Fassung gemäss G über Controlling und Rechnungslegung vom 9. Januar
 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. November 2007 (OS 62, 420).
+33 Fassung gemäss G über die anerkannten jüdischen Gemeinden vom 9. Juli
+2007 (OS 62, 476; ABl 2006, 634). In Kraft seit 1. Januar 2008.
 
 1. 1. 08 - 59
 
