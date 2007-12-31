@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "740.11"
 title: "Wasserbauverordnung"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/65359/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/65361/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12653"
 format: "pdf"
 ---
@@ -28,7 +28,6 @@ Massgebende Grundlagen
 Der Regierungsrat legt fest, welche Grundlagen für den Schutz vor
 Naturereignissen, wie Gefahrenkataster und Gefahrenkarten, massgebend
 sind. Er hört vorher die betroffenen Einwohner- bzw. Bezirksgemeinden an.
-
 2
 
 Die Beschaffung und Nachführung der Grundlagen obliegt dem
@@ -65,7 +64,6 @@ k. Prioritäten sowie Zeitplan,
 l. betroffene Schutzgebiete,
 m. allenfalls Bericht über die Umweltverträglichkeit,
 n. Angaben über die Vereinbarkeit mit der Richt- und Nutzungsplanung.
-
 2
 
 Das zuständige Departement kann weitere Unterlagen verlangen.
@@ -81,20 +79,21 @@ Genehmigung und Kantonsbeitrag
 1
 
 Das zuständige Departement prüft das Vorhaben, hört die Beteiligten sowie
-die betroffenen Stellen und Kreise an und stellt die Unterlagen dem
-zuständigen Bundesamt zu.
-
+die betroffenen Stellen und Kreise an und stellt soweit erforderlich die
+Unterlagen dem zuständigen Bundesamt zu.3
 2
-
 Gestützt auf die Abklärungen des zuständigen Departements stellt der
 Regierungsrat dem Kantonsrat Antrag.
-
 3
-
 Der Kantonsrat genehmigt das generelle Wasserbauprojekt und setzt den
-Kantonsbeitrag fest. Dieser beläuft sich in der Regel auf 15 bis 25 Prozent
-der tatsächlichen Kosten. Der Kantonsrat berücksichtigt die Finanzlage und
-Belastung der Gemeinde.
+Kantonsbeitrag fest. Dieser beläuft sich in der Regel auf 25 bis 50 Prozent
+der tatsächlichen Kosten. Der Kantonsrat berücksichtigt:
+a. die planerische Umsetzung der Gefahrengrundlagen in der Gemeinde,
+b. den Stand des Krisenmanagements der Gemeinde,
+c. die technische und ökologische Qualität des Projekts,
+d. die Qualität des Einbezugs von Betroffenen und Interessengruppen im
+Projekt.4
+
 C. Ausführungsprojekte
 Art. 5
 
@@ -112,13 +111,12 @@ d. die Beurteilung der Notwendigkeit der baulichen Massnahmen und deren
 Auswirkungen,
 e. den allfälligen Bericht über die Umweltverträglichkeit,
 f. Angaben über die Vereinbarkeit mit der Richt- und Nutzungsplanung.
-
 2
-
 Das zuständige Departement kann weitere Unterlagen, das Aufstellen
 eines Baugespanns und dergleichen verlangen sowie eine Planungszone
 verfügen. Es sorgt für die Koordination unter den zuständigen kantonalen
 und eidgenössischen Amtsstellen.
+
 Art. 6
 
 Bekanntmachung
@@ -129,10 +127,9 @@ Nach der Vorprüfung durch das zuständige Departement ist das
 Ausführungsprojekt in der betreffenden Gemeinde während zehn Tagen
 öffentlich aufzulegen und gleichzeitig im Amtsblatt unter Hinweis auf die
 Einsprachemöglichkeit bekannt zu machen.
-
 2
-
 Der Gemeinderat stellt die Einsprachen zusammen mit seiner Vernehmlassung umgehend dem zuständigen Departement zu.
+
 Art. 7
 
 Genehmigung
@@ -144,20 +141,21 @@ eidgenössischen Bewilligungen ein, hört vom Vorhaben betroffene
 Departemente oder Amtsstellen an, entscheidet über die Einsprachen,
 soweit diese nicht gütlich erledigt werden können, und genehmigt
 anschliessend das Ausführungsprojekt.
-
 2
 
 Nach erfolgter Genehmigung stellt das zuständige Departement beim
-zuständigen Bundesamt das Gesuch um die bundesrechtliche Genehmigung des Projektes und um Abgeltungen oder Finanzhilfen3. Liegt noch
-kein Beschluss über einen Kantonsbeitrag vor, so ist ein entsprechender
-Antrag zu unterbreiten.
+zuständigen Bundesamt das Gesuch um die bundesrechtliche
+Genehmigung des Projektes und um Abgeltungen oder Finanzhilfen5. Liegt
 
 Wasserbauverordnung
 
+740.11
+
+noch kein Beschluss über einen Kantonsbeitrag vor, so ist ein
+entsprechender Antrag zu unterbreiten. Vorbehalten bleibt die Regelung in
+einer Programmvereinbarung zwischen dem Bund und dem Kanton.6
 Art. 8
 1
-
-740.11
 
 Ausführung
 
@@ -168,7 +166,6 @@ Die Ausführungsprojekte sind nach den genehmigten Plänen zu erstellen.
 Jede Änderung bedarf der Bewilligung des zuständigen Departements. Bei
 wesentlichen Änderungen ist ein neues Auflage- und Einspracheverfahren
 durchzuführen.
-
 3
 
 Baubeginn und Vollendung der Ausführungsprojekte bzw. der einzelnen
@@ -189,15 +186,14 @@ von Wärme sowie die Nutzung zu Trink- und Gebrauchszwecken sind mit
 den Projektplänen sowie den weiteren für die Beurteilung notwendigen
 Unterlagen in der vorgeschriebenen Anzahl beim Einwohner- bzw.
 Bezirksgemeinderat einzureichen. Ausgenommen sind Gesuche für kleinere
-Anlagen im Sinne der Verordnung über die Schifffahrt4.
-
+Anlagen im Sinne der Verordnung über die Schifffahrt7.
 2
-
 Der Gemeinderat leitet das Gesuch mit seiner Stellungnahme an die
 kantonale Koordinationsstelle weiter. Diese kann weitere Unterlagen, das
 Aufstellen eines Baugespanns und dergleichen verlangen. Bei Bauten und
 Anlagen für die Schifffahrt wird die Stellungnahme des hiefür zuständigen
 Departementes eingeholt.
+
 Art. 10
 
 Bekanntmachung
@@ -208,12 +204,10 @@ Das zuständige Departement veranlasst nach der Vorprüfung die
 öffentliche Auflage während zehn Tagen in der betreffenden Gemeinde
 unter gleichzeitiger Bekanntmachung des Gesuchs im Amtsblatt; auf die
 Einsprachemöglichkeit ist hinzuweisen.
-
 2
 
 Bei unbedeutenden Vorhaben, welche keine wesentlichen öffentlichen
 Interessen berühren, findet keine öffentliche Auflage statt.
-
 3
 
 Der Gemeinderat stellt die Einsprachen zusammen mit seiner Stellungnahme umgehend dem zuständigen Departement zu.
@@ -222,36 +216,33 @@ Art. 11
 Bewilligung
 
 1
-
 Das zuständige Departement entscheidet über die Einsprachen, soweit
 diese nicht gütlich erledigt werden können, und leitet seine Bewilligung an
 den Gemeinderat weiter, der über eine allfällige Baubewilligung entscheidet
 und alle Bewilligungen gleichzeitig und gemeinsam eröffnet.
-
 2
 
 Mit einer Bewilligung verbundene Auflagen oder Bedingungen können als
 öffentlich-rechtliche Eigentumsbeschränkung im Grundbuch angemerkt
 werden.
+
+Wasserbauverordnung
+
 Art. 12
 
-1
+740.11
 
 Ausführung
+
+1
 
 Die Inanspruchnahme der öffentlichen Gewässer durch Bauten und
 Anlagen, die Materialentnahmen und die Nutzung zu Trink- und Gebrauchszwecken haben nach den bewilligten Plänen und gemäss den verfügten
 Auflagen und Bedingungen zu erfolgen.
-
-Wasserbauverordnung
-
-740.11
-
 2
 
 Jede Änderung bedarf der Bewilligung des zuständigen Departementes.
 Bei wesentlichen Änderungen ist ein neues Auflage- und Einspracheverfahren durchzuführen.
-
 3
 
 Beginn und Vollendung, auch bei Etappen, sind dem zuständigen
@@ -265,18 +256,15 @@ Konzessionsgesuch
 
 Wer eine Konzession zur Ausnützung der Wasserkraft erlangen will, hat
 dem Regierungsrat ein Gesuch einzureichen.
-
 2
 
 Dem Gesuch sind die Projektpläne, eine Beschreibung und eine
 Berechnung über die Ausnützung der Wasserkraft sowie gegebenenfalls der
 Bericht über die Umweltverträglichkeit beizulegen.
-
 3
 
 Das zuständige Departement kann weitere Unterlagen, das Aufstellen
 eines Baugespanns und dergleichen verlangen.
-
 4
 
 Der Gesuchsteller oder die Gesuchstellerin hat Gewähr für einen
@@ -291,7 +279,6 @@ Das Konzessionsgesuch wird in der betreffenden Gemeinde während
 30 Tagen öffentlich aufgelegt und gleichzeitig im Amtsblatt unter Hinweis auf
 die Einsprachemöglichkeit und den Bericht über die Umweltverträglichkeit
 bekannt gemacht.
-
 2
 
 Der Gemeinderat stellt die Einsprachen zusammen mit seiner Stellungnahme umgehend dem zuständigen Departement zu.
@@ -302,17 +289,15 @@ Prüfung und Einspracheverhandlung
 1
 
 Das zuständige Departement prüft das Konzessionsgesuch, die Stellungnahmen und die eingegangenen Einsprachen.
-
 2
 
 Es kann das Konzessionsgesuch nach Anhörung des Gesuchstellers oder
 der Gesuchstellerin auf deren Kosten von Sachverständigen begutachten
 lassen.
-
 3
-
 Es führt eine Einspracheverhandlung durch und versucht eine gütliche
 Einigung.
+
 Art. 16
 
 Konzessionserteilung
@@ -320,38 +305,35 @@ Konzessionserteilung
 Der Regierungsrat entscheidet im Rahmen der Konzessionserteilung über
 die Einsprachen, soweit diese nicht gütlich erledigt werden können.
 Art. 17
+1
 
 Ausführung
-
-1
 
 Die Bauten und Anlagen sind nach den genehmigten Plänen und den in
 der Konzessionsurkunde enthaltenen Bedingungen und Auflagen zu
 erstellen.
+
+Wasserbauverordnung
+
+740.11
 
 2
 
 Jede Änderung der genehmigten Pläne bedarf der Bewilligung des
 zuständigen Departementes. Bei wesentlichen Änderungen ist ein neues
 Auflage- und Einspracheverfahren durchzuführen.
-
 3
 
 Baubeginn und Vollendung der Anlage sind dem zuständigen Departement
 anzuzeigen. Es hat die vollendete Anlage zu prüfen und, sofern sie den
 Konzessionsbestimmungen entspricht, abzunehmen.
-
-Wasserbauverordnung
-
 Art. 18
-
-740.11
 
 Anmerkung im Grundbuch
 
 Die Konzession kann im Grundbuch angemerkt werden, sofern sie nicht als
 selbstständiges und dauerndes Recht nach Art. 59 des Bundesgesetzes
-über die Nutzbarmachung der Wasserkräfte5 begründet wird.
+über die Nutzbarmachung der Wasserkräfte8 begründet wird.
 Art. 19
 
 Unterhalt
@@ -388,30 +370,27 @@ nach dem öffentlichen Interesse, dem wirtschaftlichen Interesse des
 Nutzungsberechtigten, der Grösse der Anlage und der Belastung der
 Gewässer.
 Art. 21
+1
 
 Wasserzins
 
-1
-
 Der jährliche Wasserzins für die Ausnützung der Wasserkraft der
 öffentlichen Gewässer beträgt 100 Prozent des jeweils geltenden bundesrechtlichen Höchstansatzes.
+
+Wasserbauverordnung
+
+740.11
 
 2
 
 Der Wasserzins wird je hälftig zwischen dem Kanton und der Gemeinde
 aufgeteilt. Bei mehreren Gemeinden wird der Gemeindeanteil im Verhältnis
 der verliehenen Bruttokraft unter diesen aufgeteilt.
-
 3
 
 In besonderen Fällen kann der Regierungsrat eine von den vorstehenden
 Absätzen abweichende Regelung treffen.
-
-Wasserbauverordnung
-
 Art. 22
-
-740.11
 
 Entschädigungen
 
@@ -432,20 +411,20 @@ Art. 24
 Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieser Verordnung wird Art. 15 der Verordnung über
-die Schifffahrt vom 26. Februar 19826 aufgehoben.
+die Schifffahrt vom 26. Februar 19829 aufgehoben.
 Art. 25
 1
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.7
+Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.10
 
 2
-
 Artikel 11 Absatz 2 sowie Artikel 18 dieser Verordnung bedürfen der
-Genehmigung des Bundes.8
+Genehmigung des Bundes.11
 
 1
+
 2
 3
 4
@@ -453,10 +432,19 @@ Genehmigung des Bundes.8
 6
 7
 8
+9
+10
+11
 
-ABl 2001, Anhang (Abstimmungsvorlage vom 2. Dezember 2001, S. 32) und 1470
+ABl 2001, Anhang (Abstimmungsvorlage vom 2. Dezember 2001, S. 32) und 1470;
+geändert durch das Gesetz über die Umsetzung der Neuverteilung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) vom
+29. Juni 2007, in Kraft seit 1. Januar 2008 (ABl 2007, 1114)
 ABl 2001, Anhang (Abstimmungsvorlage vom 2. Dezember 2001, S. 12)
+Geändert durch das Gesetz über die Umsetzung der NFA (Ziff. IV. 3.a.)
+Fassung von Abs. 3 gemäss Gesetz über die Umsetzung der NFA (Ziff. IV. 3.a.)
 SR 721.100.1 (Art. 3)
+Geändert durch das Gesetz über die Umsetzung der NFA (Ziff. IV. 3.b.)
 GDB 774.11 (Art. 4a Abs. 2 Bst. k)
 SR 721.80
 LB XVIII, 94
