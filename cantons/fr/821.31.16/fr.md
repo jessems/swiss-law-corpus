@@ -1,113 +1,157 @@
 ---
 jurisdiction: "FR"
 number: "821.31.16"
-title: "Beschluss über die Gebühren der Fleischuntersuchung"
+title: "Verordnung über Gebühren und Auslagen für die Schlachttier- und Fleischuntersuchungen"
 lang: "fr"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/27151/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/27156/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5877"
 format: "pdf"
 ---
 
 821.31.16
-Arrêté
-du 23 mars 1999
+Ordonnance
+du 1er juillet 2008
 
-concernant les émoluments perçus pour le contrôle des
-viandes
+sur la fixation des émoluments et des débours pour le
+contrôle de l’abattage des animaux et des viandes
 
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi fédérale du 9 octobre 1992 sur les denrées alimentaires et les
-objets usuels (LDA) ;
-Vu l’ordonnance fédérale du 1er mars 1995 sur l’hygiène des viandes
-(OHyV), en particulier son article 58 ;
+objets usuels (LDAl) ;
+Vu l’ordonnance fédérale du 23 novembre 2005 concernant l’abattage
+d’animaux et le contrôle des viandes (OAbCV) ;
+Vu la loi du 13 juin 2007 sur la sécurité alimentaire ;
 Considérant :
-La modification de l’article 31 de l’ordonnance fédérale du 1er mars 1995
-sur l’hygiène des viandes (OHyV) édicte que tous les bovins âgés de plus
-de 6 mois ainsi que les moutons et les chèvres âgés de plus de 12 mois
-doivent être contrôlés avant l’abattage.
-Eu égard au surcroît de travail engendré par ces contrôles et à la couverture
-des frais en découlant, les émoluments doivent être adaptés.
-Sur la proposition de la Direction de l’intérieur et de l’agriculture,
+Les articles 63 et 64 de l’ordonnance fédérale du 23 novembre 2005
+concernant l’abattage d'animaux et le contrôle des viandes (OAbCV)
+laissent aux cantons la faculté, dans un cadre légal donné, de fixer les
+émoluments et les débours relatifs aux activités d’exécution cantonale
+imposées par ladite ordonnance.
+La présente ordonnance fixe les modalités de financement de ces
+prestations.
+Sur la proposition de la Direction des institutions, de l’agriculture et des
+forêts,
 
 Arrête :
 Art. 1
-L’émolument de contrôle, y compris l’inscription dans les registres, est
-fixé comme il suit :
-Fr.
-
-1. Taxe de base pour le contrôle avant et après l’abattage
-a) taxe de base
-b) visite urgente ou sur réquisition du contrôleur des
-viandes non vétérinaire (également à appliquer pour
-les abattages non annoncés et avant 6 heures du
-matin)
-
-16.–
-
-27.–
+Prestations assujetties
+Sont soumises à une mesure de financement les prestations suivantes :
+a) l’inspection des animaux avant et après l’abattage (art. 45 al. 2 let. a
+LDAl et art. 63 OAbCV) ;
+b) les contrôles des établissements de découpe (art. 45 al. 2 let. abis LDAl
+et art. 63 OAbCV) ;
+c) les contrôles ayant donné lieu à contestation (art. 45 al. 2 let. c LDAl) ;
+d) les prestations et contrôles spéciaux (art. 45 al. 2 let. d LDAl et art. 64
+al. 1 OAbCV) ;
 1
 
-Contrôle des viandes, émoluments – A
+Contrôle de l'abattage des animaux et des viandes, émoluments – O
 
 821.31.16
 
-2. Indemnité de déplacement
-(hors du lieu de domicile du contrôleur)
-
-1.60/km
-y compris le temps
-Si le contrôleur doit se déplacer dans un abattoir
-uniquement pour contrôler l’animal avant l’abattage
-dans le cadre de la lutte contre les épizooties,
-l’indemnité de déplacement de 1 fr. 60 par kilomètre est
-prise en charge par l’Etat.
-3. a) Contrôle par animal avant et après l’abattage
-– bovin de plus de 6 mois
-12.–
-– mouton de plus de 12 mois
-8.–
-– chèvre de plus de 12 mois
-8.–
-b) Contrôle par animal avant (par sondage) et après
-l’abattage
-– veau jusqu’à 6 mois
-6.–
-– mouton jusqu’à 12 mois
-6.–
-– chèvre jusqu’à 12 mois
-6.–
-– porc
-6.–
-– cheval
-10.–
-– sanglier (examen trichinoscopique exclu)
-12.–
-– gibier d’élevage à onglons
-8.–
-c) Les émoluments mentionnés ci-dessus sont des
-montants maximaux. Pour les grands abattoirs, le
-montant sera calculé en fonction du nombre et de la
-fréquence d’abattages ou selon les coûts effectifs du
-contrôle des viandes.
+e) les autorisations (art. 45 al. 2 let. e LDAl et art. 64 al. 1 OAbCV) ;
+f) la recherche de trichinelles (art. 63 al. 5 OAbCV).
 Art. 2
-Pour la délivrance d’un certificat particulier, il est perçu un émolument de
-7 francs.
+Financement selon le temps consacré
+1 Les émoluments pour les prestations énumérées ci-après sont fixés selon
+le temps qui leur est consacré :
+– les contrôles ayant donné lieu à contestation,
+– les prestations et les contrôles spéciaux,
+– les autorisations.
+2 Le tarif horaire est fixé à 150 francs l’heure. Il fait l’objet d’une
+adaptation périodique.
+3 Les débours sont facturés en plus.
 Art. 3
-L’arrêté du 19 décembre 1989 modifiant l’article 30 (tarifs d’émoluments)
-de l’arrêté du 11 mars 1960 concernant l’exécution de l’ordonnance
-fédérale du 11 octobre 1957 sur le contrôle des viandes est abrogé.
+
+Financement selon le système des émoluments
+a) Modalités de financement
+Les prestations relatives au contrôle des animaux avant l’abattage et des
+viandes et les contrôles des établissements de découpe font l’objet d’un
+émolument calculé en fonction du travail nécessaire au contrôle, selon les
+modalités et les tarifs fixés à l’article 63 OAbCV.
+Art. 4
+
+b) Budgétisation
+
+1
+
+Au plus tard à la fin juin, les établissements transmettent au Service
+vétérinaire (ci-après : le Service) le nombre des abattages d’animaux
+prévisibles pour l’année suivante en vue de leur inscription au budget
+annuel de l’Etat.
+2 Sur la base de ces données, le Service détermine le montant annuel des
+charges et des revenus selon l’article 3.
+3 En cas de divergence entre les établissements et le Service, la Direction
+des institutions, de l’agriculture et des forêts (DIAF) procède à un échange
+de vues et décide des montants à inscrire au projet de budget à l’intention
+du Conseil d’Etat.
+Art. 5
+
+c) Comptabilisation
+
+1 A la fin de chaque mois, les établissements d’abattage versent à l’Etat,
+
+sous la rubrique idoine du Service, un acompte correspondant au douzième
+du montant figurant au budget de l’année en cours.
+2 La DIAF peut fixer d’autres échéances pour les établissements d’abattage
+de faible capacité.
 
 2
 
-Contrôle des viandes, émoluments – A
+Contrôle de l'abattage des animaux et des viandes, émoluments – O
 
 821.31.16
 
-Art. 4
-1 Le présent arrêté entre en vigueur avec effet rétroactif au 1er janvier
-1999.
-2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
-imprimé en livrets.
+3
+
+A la fin de l’année, un décompte définitif est établi pour chaque
+établissement.
+Art. 6
+
+Circonstances extraordinaires
+
+1 Au cours de l’année comptable, les établissements annoncent sans délai
+
+au Service les événements particuliers susceptibles de modifier les données
+budgétaires arrêtées.
+2 Sur la proposition du Service, la DIAF prend à cet effet les mesures
+nécessaires.
+3 S’il s’avère en particulier que l’effectif d’abattage estimé ne peut être
+atteint et dans la mesure où les charges ne peuvent être portées à la baisse,
+le calcul des émoluments se fait sur la base des animaux annoncés.
+Art. 7
+
+Emolument de base
+
+En plus des émoluments, le Service prélève un émolument de base de 20
+francs par visite d’abattoir. Les abattoirs qui disposent de contrôleurs
+permanents sont dispensés de cet émolument.
+Art. 8
+Frais effectifs
+Les frais d’examen pour la recherche de trichinelles sont facturés au coût
+effectif.
+Art. 9
+
+Fournitures des entreprises
+
+1 Les fournitures des entreprises qui ne sont pas imposées par la législation,
+
+tels les habits ou les instruments de travail, sont portées en déduction des
+montants dus à l’Etat.
+2 Elles font l’objet d’un accord conclu entre l’Etat et chacun des
+établissements.
+Art. 10
+
+Abrogation
+
+L’arrêté du 23 mars 1999 concernant les émoluments perçus pour le
+contrôle des viandes (RSF 821.31.16) est abrogé.
+Art. 11
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur avec effet rétroactif au 1er janvier
+2008.
 
 3
