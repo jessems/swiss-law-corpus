@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/521"
 title: "Ordonnance du 17 octobre 2001 sur les essais cliniques de produits thérapeutiques (OClin)"
 short: "OClin"
 lang: "fr"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/521/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-521-20070701-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/521/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-521-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les essais cliniques de produits thérapeutiques
 812.214.2
 
 (OClin)
-du 17 octobre 2001 (Etat le 1er juillet 2007)
+du 17 octobre 2001 (Etat le 1er juillet 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 53 à 57 et 82 de la loi du 15 décembre 2000 sur les produits
@@ -602,8 +602,8 @@ Procédure d’autorisation
 
 1 Avant d’autoriser l’essai clinique, l’institut requiert l’avis de la Commission fédé-
 
-rale d’experts pour la sécurité biologique, de l’Office fédéral de l’environnement,
-des forêts et du paysage (OFEFP) et de l’OFSP.
+rale d’experts pour la sécurité biologique, de l’Office fédéral de l’environnement
+(OFEV)30 et de l’OFSP.
 2 Il octroie l’autorisation pour autant que:
 
 a.
@@ -623,7 +623,8 @@ biologique se soit prononcée dans ce sens;
 
 d.
 
-l’OFSP et l’OFEFP aient donné un avis favorable au sujet de l’essai clinique, sur la base de l’évaluation des données environnementales.
+l’OFSP et l’OFEV aient donné un avis favorable au sujet de l’essai clinique,
+sur la base de l’évaluation des données environnementales.
 
 3 Il
 
@@ -648,11 +649,15 @@ Art. 19
 
 Modification en cours d’essai clinique
 
-1 Le promoteur annonce à l’institut toute modification de la documentation.30
-1bis Le promoteur communique à l’institut toute modification essentielle du protocole intervenant après le début de l’essai; il indique en particulier les raisons et le
+1 Le promoteur annonce à l’institut toute modification de la documentation.31
 
 30
 
+31
+
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
+de cette modification dans tout le présent texte.
 Introduit par le ch. I 6 de l’O du 18 août 2004 (RO 2004 4037).
 
 9
@@ -661,7 +666,8 @@ Introduit par le ch. I 6 de l’O du 18 août 2004 (RO 2004 4037).
 
 Produits thérapeutiques
 
-contenu des modifications et confie à l’investigateur le soin d’obtenir l’avis favorable de la commission d’éthique compétente.31
+1bis Le promoteur communique à l’institut toute modification essentielle du protocole intervenant après le début de l’essai; il indique en particulier les raisons et le
+contenu des modifications et confie à l’investigateur le soin d’obtenir l’avis favorable de la commission d’éthique compétente.32
 2 Sont réputées essentielles en particulier les modifications qui:
 
 a.
@@ -682,7 +688,7 @@ influent sur les autres paramètres évalués par la commission d’éthique.
 proposition de modification.
 4 Si la commission d’éthique s’exprime en faveur de la modification et que l’institut
 
-ne formule aucune objection dans les 30 jours après réception de l’annonce de modification, le promoteur poursuit l’essai clinique selon le protocole modifié.32 A
+ne formule aucune objection dans les 30 jours après réception de l’annonce de modification, le promoteur poursuit l’essai clinique selon le protocole modifié.33 A
 défaut, le promoteur doit, soit tenir compte des objections et modifier le protocole en
 conséquence, soit retirer sa proposition de modification.
 5 Si le promoteur apporte au protocole des modifications mineures ne tombant pas
@@ -694,7 +700,7 @@ par l’investigateur.
 mises à autorisation. Le promoteur remet à l’institut une demande comportant les
 modifications approuvées ou non contestées par la commission d’éthique. Si ces
 modifications influent sur les données environnementales, l’institut requiert l’avis de
-l’OFSP et de l’OFEFP avant de procéder à l’évaluation.
+l’OFSP et de l’OFEV avant de procéder à l’évaluation.
 Art. 20
 
 Mesures de sécurité
@@ -718,9 +724,8 @@ l’essai.
 2 En cas d’arrêt, ce délai est réduit à quinze jours. Les raisons de l’arrêt doivent être
 
 clairement indiquées.
-
-31
 32
+33
 
 10
 
@@ -732,7 +737,7 @@ Essais cliniques de produits thérapeutiques
 812.214.2
 
 3 Le promoteur remet un rapport final à l’institut dans les six mois suivant l’arrêt ou
-l’achèvement de l’essai clinique.33
+l’achèvement de l’essai clinique.34
 
 Art. 22
 
@@ -774,7 +779,23 @@ recherche différents, le promoteur communique ces incidents à tous les investi
 indésirables de médicaments au sens des al. 1 et 2 est présentée une fois par année à
 l’institut par le promoteur, et à la commission d’éthique par l’investigateur; ils font
 état dans leur rapport de la sécurité des sujets de recherche.
+5 Les effets indésirables graves liés à l’emploi de produits radiopharmaceutiques
+
+seront de plus déclarés par le promoteur à l’OFSP dans le délai défini à l’al. 2.35
+
+34
+35
+
+Introduit par le ch. I 6 de l’O du 18 août 2004 (RO 2004 4037).
+Introduit par le ch. II 3 de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5651).
+
+11
+
+812.214.2
 Art. 24
+
+Produits thérapeutiques
 
 Annonce d’incidents graves liés à l’emploi de dispositifs médicaux
 
@@ -782,16 +803,6 @@ Annonce d’incidents graves liés à l’emploi de dispositifs médicaux
 
 cal ou à la modification de ses caractéristiques essentielles, à l’inadéquation de son
 étiquetage ou de son mode d’emploi, qui a entraîné ou aurait pu entraîner le décès ou
-33
-
-Introduit par le ch. I 6 de l’O du 18 août 2004 (RO 2004 4037).
-
-11
-
-812.214.2
-
-Produits thérapeutiques
-
 porter gravement atteinte à la santé de patients, d’utilisateurs ou de tiers doit être
 annoncé à l’institut et à la commission d’éthique compétente dans les dix jours suivant la constatation. Le promoteur informe l’institut et l’investigateur la commission
 d’éthique.
@@ -822,11 +833,11 @@ Directives sur le système d’autorisation et d’annonce
 d’annonce ainsi que sur la documentation; ce faisant, il tient compte des normes
 internationales harmonisées correspondantes.
 
-2 L’institut, l’OFSP et l’OFEFP édictent en commun des directives sur l’évaluation
-
+2 L’institut, l’OFSP et l’OFEV édictent en commun des directives sur l’évaluation
 des risques pour l’être humain et l’environnement dans le cadre d’essais cliniques au
 sens de l’art. 16.
-Art. 26a34
+
+Art. 26a36
 
 Traitement des données personnelles
 
@@ -834,6 +845,11 @@ Traitement des données personnelles
 
 personnelles dont ils ont besoin pour accomplir toutes les tâches que leur confère la
 présente ordonnance. Ils peuvent aussi traiter:
+
+36
+
+12
+
 a.
 
 les données relatives à la santé, qui sont reçues ou recueillies dans le cadre
@@ -844,21 +860,15 @@ b.
 les données relatives aux poursuites et sanctions administratives ou pénales,
 qui s’avèrent essentielles pour l’appréciation d’essais cliniques.
 
-2 Le traitement des données personnelles est soumis à la loi fédérale du 19 juin 1992
-
-sur la protection des données35.
-
-34
-35
-
-12
-
 Introduit par le ch. I 6 de l’O du 18 août 2004 (RO 2004 4037).
-RS 235.1
 
 Essais cliniques de produits thérapeutiques
 
 812.214.2
+
+2 Le traitement des données personnelles est soumis à la loi fédérale du 19 juin 1992
+
+sur la protection des données37.
 
 Section 7
 Inspections, mesures administratives et information des cantons
@@ -869,12 +879,12 @@ Inspections et mesures administratives
 1 L’institut peut en tout temps inspecter ou faire inspecter les promoteurs, les orga-
 
 nismes de recherche sous contrat ainsi que les sites de recherche, les installations et
-les laboratoires, et consulter l’ensemble de la documentation et des données concernant un essai clinique.36 Il en informe les autorités cantonales, qui peuvent prendre
+les laboratoires, et consulter l’ensemble de la documentation et des données concernant un essai clinique.38 Il en informe les autorités cantonales, qui peuvent prendre
 part à l’inspection.
 2 L’institut peut interrompre l’essai clinique, le soumettre à des charges et à des
 
 conditions ou l’interdire lorsque:
-a.37 des raisons donnent à penser que les exigences relatives à la réalisation de
+a.39 des raisons donnent à penser que les exigences relatives à la réalisation de
 l’essai clinique ne sont pas remplies ou que la documentation au sens de
 l’art. 14 a été modifiée sans annonce préalable, ou que l’essai n’est pas
 conduit conformément à la documentation;
@@ -906,8 +916,9 @@ Information des cantons
 
 L’institut communique aux cantons concernés les informations suivantes:
 
-36
 37
+38
+39
 
 a.
 
@@ -928,6 +939,15 @@ le site de recherche;
 e.
 
 l’investigateur responsable;
+RS 235.1
+Nouvelle teneur selon le ch. I 6 de l’O du 18 août 2004 (RO 2004 4037).
+Nouvelle teneur selon le ch. I 6 de l’O du 18 août 2004 (RO 2004 4037).
+
+13
+
+812.214.2
+
+Produits thérapeutiques
 
 f.
 
@@ -941,15 +961,6 @@ clinique si elle n’émane pas de la commission d’éthique;
 h.
 
 l’achèvement ou l’arrêt de l’essai clinique.
-
-Nouvelle teneur selon le ch. I 6 de l’O du 18 août 2004 (RO 2004 4037).
-Nouvelle teneur selon le ch. I 6 de l’O du 18 août 2004 (RO 2004 4037).
-
-13
-
-812.214.2
-
-Produits thérapeutiques
 
 Section 8
 
@@ -1000,21 +1011,16 @@ Les membres des commissions d’éthique doivent, selon leur qualification au se
 l’art. 30, satisfaire aux exigences suivantes:
 a.
 
-ils doivent disposer des connaissances spécialisées et connaître les conditions locales nécessaires pour évaluer l’aptitude de l’investigateur, les installations et le protocole, le choix des sujets de recherche et les mesures
-visant à garantir la confidentialité des données;
-
-abis.38 ils doivent suivre un cours d’introduction en vue des tâches de la commission d’éthique et se perfectionner en permanence en la matière;
-
-38
-
 14
 
-Introduite par le ch. I 6 de l’O du 18 août 2004 (RO 2004 4037).
+ils doivent disposer des connaissances spécialisées et connaître les conditions locales nécessaires pour évaluer l’aptitude de l’investigateur, les installations et le protocole, le choix des sujets de recherche et les mesures
+visant à garantir la confidentialité des données;
 
 Essais cliniques de produits thérapeutiques
 
 812.214.2
 
+abis.40 ils doivent suivre un cours d’introduction en vue des tâches de la commission d’éthique et se perfectionner en permanence en la matière;
 b.
 
 ils doivent être indépendants de l’investigateur et du promoteur;
@@ -1063,7 +1069,7 @@ Art. 35
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 26 juin 1996 sur les essais cliniques de produits immunologiques39
+L’ordonnance du 26 juin 1996 sur les essais cliniques de produits immunologiques41
 est abrogée.
 Art. 36
 
@@ -1076,19 +1082,21 @@ vigueur de la présente ordonnance.
 2 Les essais cliniques lancés avant l’entrée en vigueur de la présente ordonnance
 
 restent soumis à l’ancien droit.
-Art. 37
+40
+41
 
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 2002.
-39
-
+Introduite par le ch. I 6 de l’O du 18 août 2004 (RO 2004 4037).
 [RO 1996 2342]
 
 15
 
 812.214.2
-
-16
+Art. 37
 
 Produits thérapeutiques
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er janvier 2002.
+
+16
