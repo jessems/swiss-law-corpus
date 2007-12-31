@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "943.15"
 title: "Verordnung über die Errichtung und den Betrieb von Zeltplätzen"
 lang: "de"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/111542/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/111543/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20749"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ GS 18, 261
 BGS 111.1
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 943.15
 dem gut unterhaltbare, nachts beleuchtete und für die Geschlechter getrennte Abortanlagen bestehen. Für die Abfälle sind gedeckte Behälter bereitzustellen.
@@ -61,7 +61,7 @@ Ortspolizei zu melden.
 
 §5
 Der Bewilligungsinhaber oder der Platzwart hat ein Verzeichnis der
-Gäste zu führen. Er sorgt dafür, dass jeder Gast bei der Ankunft einen amtlichen Anmeldeschein ausfüllt, welcher der Kantonspolizei abzugeben ist.
+Gäste zu führen. Er sorgt dafür, dass jeder Gast bei der Ankunft einen amtlichen Anmeldeschein ausfüllt, welcher der Polizei abzugeben ist.2)
 2
 In Gemeinden, in denen eine Kurtaxe erhoben wird, zieht der Platzwart
 die angesetzte Kurtaxe ein und liefert sie der zuständigen Stelle ab.
@@ -77,7 +77,7 @@ Die Gemeinderäte beaufsichtigen die Zeltplätze und ihren Betrieb.
 Die kantonalen Aufsichtsbehörden und die Polizeiorgane haben das
 Recht, die Zeltplätze jederzeit zu kontrollieren. Bei offenkundigen Missständen sind sie befugt, einen Zeltplatz sofort zu sperren.
 3
-Das Oberaufsichtsrecht steht der Sicherheitsdirektion2) zu.
+Das Oberaufsichtsrecht steht der Sicherheitsdirektion3) zu.
 1
 
 §8
@@ -85,13 +85,14 @@ Wer sich als Zelt- oder Wohnwagenbenützer ausserhalb eines bewilligten
 Zeltplatzes aufhält, hat die allgemeinen Polizeivorschriften über Ordnung,
 Ruhe, Sitte, Anstand und Hygiene zu beachten. Die privaten Rechte der
 Grundeigentümer bleiben vorbehalten.
+Aufgehoben durch Änderung vom 30. April 1996 (GS 25, 225); in Kraft am 1. Juli 1996.
+Fassung gemäss Änderung vom 11. Dez. 2007 (GS 29, 557); in Kraft am 1. Jan. 2008.
+3)
+Fassung gemäss § 8 Bst. h DelV vom 23. Nov. 1999 (GS 26, 471); in Kraft am 1. Jan. 2000.
 1)
 2)
 
 2
-
-Aufgehoben durch Änderung vom 30. April 1996 (GS 25, 225); in Kraft am 1. Juli 1996.
-Fassung gemäss § 8 Bst. h DelV vom 23. Nov. 1999 (GS 26, 471); in Kraft am 1. Jan. 2000.
 
 943.15
 §9
@@ -108,4 +109,4 @@ Sie ist in die Gesetzessammlung aufzunehmen und im Amtsblatt zu veröffentlichen
 BGS 311.1
 
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
