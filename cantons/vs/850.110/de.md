@@ -1,64 +1,89 @@
 ---
 jurisdiction: "VS"
 number: "850.110"
-title: "Beschluss über die Betreuung der Asylbewerber, auf deren Asylgesuch rechtskräftig nicht eingetreten wurde"
+title: "Beschluss über die Betreuung von Personen aus dem Asylbereich im Kanton Wallis"
 lang: "de"
-version: "2004-04-01"
-source: "https://www.lexfind.ch/tolv/93600/de"
+version: "2008-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/850.110/versions/2162/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18608"
-format: "pdf"
+format: "lexwork"
 ---
 
 850.110
--1-
 
-Beschluss
-über die Betreuung der Asylbewerber, auf deren
-Asylgesuch rechtskräftig nicht eingetreten wurde
-vom 19. Mai 2004
+Beschluss<br>über die Betreuung von Personen aus dem Asylbereich im Kanton Wallis
+
+vom 05.03.2008 (Stand 01.01.2008)
 
 Der Staatsrat des Kantons Wallis
-eingesehen Artikel 12 der Bundesverfassung;
-eingesehen das Bundesgesetz vom 26. Juni 1998 über das Asyl (AsylG);
-eingesehen das Bundesgesetz vom 26. März 1931 über den Aufenthalt und die
-Niederlassung der Ausländer (ANAG);
-eingesehen das Bundesgesetz vom 24. Juni 1977 über die Zuständigkeit für
-die Unterstützung Bedürftiger (ZUG);
-eingesehen das Gesetz über die Eingliederung und die Sozialhilfe vom 29.
-März 1996 (GES) des Kantons Wallis und das dazugehörige Ausführungsreglement vom 9. Oktober 1996;
-eingesehen das Entlastungsprogramm 2004 des Bundes;
-auf Antrag des Departements für Gesundheit, Sozialwesen und Energie sowie
-des Departements für Volkswirtschaft, Institutionen und Sicherheit,
-beschliesst:
-Art. 1
-Zuständigkeit
-Die Dienststelle für Sozialwesen ist über das Amt für Sozialhilfe zuständig für
-die finanzielle und soziale Betreuung der Asylbewerber, auf deren Asylgesuch
-mit einem rechtskräftigen Entscheid nicht eingetreten wurde (nachstehend
-Personen mit NE).
-Art. 2
-Geldleistungen
-Die Empfehlungen der Schweizerischen Konferenz für Sozialhilfe (SKOS)
-über die Nothilfe gelten für die Personen mit NE und im Allgemeinen für alle
-Personen, die sich rechtswidrig im Kanton aufhalten.
-Art. 3
-Finanzielle Betreuung
-Aufgrund von Artikel 18 des Gesetzes über die Eingliederung und die Sozialhilfe ist der Staat für die Ausgaben für die Personen mit NE zuständig.
-Art. 4
-Zustellung und Vollzug von fremdenpolizeilichen Massnahmen
-Die Dienststelle für Zivilstandswesen und Fremdenkontrolle ist zuständig für
-die Zustellung und den Vollzug der Entscheide für diese Personenkategorie.
 
-850.110
--2Art. 5
-Eingreifen der Polizei
-Die Dienststelle für Zivilstandswesen und Fremdenkontrolle und das Amt für
-Sozialhilfe können für die Ausführung und den Vollzug von Massnahmen die
-Hilfe der Polizei anfordern.
-Art. 6
-Inkrafttreten
-Dieser Beschluss wird im Amtsblatt veröffentlicht und wird rückwirkend auf
-den 1. April 2004 in Kraft gesetzt.
-So beschlossen im Staatsrat zu Sitten, den 19. Mai 2004.
-Der Präsident des Staatsrates: Jean-René Fournier
-Der Staatskanzler: Henri v. Roten
+eingesehen den Artikel 12 der Bundesverfassung;
+
+eingesehen das Bundesgesetz über das Asyl vom 26. Juni 1998 (AsylG);
+
+eingesehen das Bundesgesetz über die Ausländerinnen und Ausländer vom 16. Dezember 2005 (AuG);
+
+eingesehen das Bundesgesetz über die Zuständigkeit für die Unterstützung Bedürftiger vom 24. Juni 1977 (ZUG);
+
+eingesehen das Gesetz über die Eingliederung und die Sozialhilfe des Kantons Wallis vom 29. März 1996 (GES) und das dazugehörige Ausführungsreglement vom 9. Oktober 1996;
+
+auf Antrag des Departements für Gesundheit, Sozialwesen und Energie,
+
+beschliesst:
+
+###### Art. 1 Zuständigkeit
+
+<sup>1</sup> Die Dienststelle für Sozialwesen ist über das Amt für die Koordination von Sozialleistungen zuständig für die finanzielle und soziale Betreuung der nachstehend aufgeführten Personengruppen, welche dem Bundesgesetz über das Asyl (AsylG) und dem Bundesgesetz über die Ausländerinnen und Ausländer (AuG) unterstehen:
+
+- a) Asylsuchende im laufenden Verfahren (AS);
+- b) Personen, die eine vorläufige Aufnahmebewilligung erhalten haben und nicht länger als 7 Jahre in der Schweiz leben (vA);
+- c) Personen, die eine vorläufige Aufnahmebewilligung erhalten haben und länger als 7 Jahre in der Schweiz leben (vA+7);
+- d) Asylsuchende, deren Asylantrag abgewiesen wurde und die einen rechtskräftigen abweisenden Asylbescheid mit der Wegweisung aus der Schweiz erhalten haben (aA);
+- e) Personen, in deren Asylgesuch gemäss einem rechtskräftigen Entscheid nicht eingetreten wurde (Personen mit einem NEE).
+
+###### Art. 2 Finanzielle Leistungen
+
+<sup>1</sup> Das Departement für Gesundheit, Sozialwesen und Energie legt die Regeln fest, die für alle in Artikel 1 genannten Personengruppen und im Allgemeinen für alle Personen gelten, die sich rechtswidrig im Kanton aufhalten.
+
+###### Art. 3 Finanzielle Betreuung
+
+<sup>1</sup> Die Finanzierung der Sozialhilfe sowie der Massnahmen zur sozialen und beruflichen Eingliederung zugunsten der in Artikel 1 genannten Personen, die nicht durch Pauschalzahlungen des Bundes abgedeckt sind, entfallen auf den Kanton. Die Kosten werden gemäss den Vorschriften des Gesetzes über die Harmonisierung der Finanzierung der Sozialsysteme sowie der Systeme für die soziale und berufliche Eingliederung aufgeteilt.
+
+###### Art. 4 Einmalzahlungen des Bundes
+
+<sup>1</sup> Sämtliche Einmalzahlungen des Bundes im März 2008 werden auf das Konto des Asylbereichs für die Jahre 2008 bis 2010 in Höhe von maximal 1/3 jährlich und auf folgende Art und Weise eingezahlt:
+
+- a) Einmalzahlungen für die Nothilfe:
+  -  maximal 1/3 des Einmalzahlungsbetrags für die Nothilfe wird zur Reduzierung der Nothilfekosten verwendet, die 2008 bewilligt werden und nicht durch den Bund abgedeckt sind,
+  -  der Rest, also 2/3, wird auf das Sonderfinanzierungskonto "Asylsuchende" eingezahlt, mit dem Risiken abgedeckt werden, die sich aus der Tätigkeit des Amtes für die Koordination von Sozialleistungen ergeben. Dieser Betrag wird 2009 beziehungsweise 2010 zur Reduzierung der Nothilfekosten eingesetzt, die nicht durch den Bund abgedeckt sind;
+- b) Einmalzahlungen für die Eingliederung:
+  -  maximal 1/3 des Einmalzahlungsbetrags für die Eingliederung wird zur Reduzierung der Ausgaben des Asylbereichs für die Organisation von Massnahmen zur sozialen und beruflichen Eingliederung verwendet,
+  -  der Rest, also 2/3, wird auf das Sonderfinanzierungskonto "Asylsuchende" überwiesen, mit dem Risiken abgedeckt werden, die sich aus der Tätigkeit des Amtes für die Koordination von Sozialleistungen ergeben. Dieser Betrag wird zur Reduzierung der Ausgaben eingesetzt, die 2009 beziehungsweise 2010 für die Organisation von Massnahmen zur sozialen und beruflichen Eingliederung entstehen und nicht durch den Bund abgedeckt sind.
+
+###### Art. 5 Zustellung und Vollzug von fremdenpolizeilichen Massnahmen
+
+<sup>1</sup> Die Dienststelle für Zivilstandswesen und Fremdenkontrolle ist zuständig für die Zustellung und den Vollzug der Entscheide für die aA und die Personen mit einem NEE.
+
+###### Art. 6 Eingreifen der Polizei
+
+<sup>1</sup> Die Dienststelle für Zivilstandswesen und Fremdenkontrolle sowie das Amt für die Koordination der Sozialleistungen kann zur Umsetzung und Durchführung dieser Massnahmen die Hilfe der Polizei in Anspruch nehmen.
+
+###### Art. 7 Inkrafttreten
+
+<sup>1</sup> Der vorliegende Beschluss ersetzt den Beschluss über die Betreuung der Asylbewerber, auf deren Asylgesuch rechtskräftig nicht eingetreten wurde vom 19. Mai 2004.
+
+<sup>2</sup> Dieser Beschluss wird im Amtsblatt veröffentlicht und tritt rückwirkend auf den 1. Januar 2008 in Kraft.
+
+CSW BO/Abl. 15/2008
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 05.03.2008 | 01.01.2008 | Erlass | Erstfassung | BO/Abl. 15/2008 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 05.03.2008 | 01.01.2008 | Erstfassung | BO/Abl. 15/2008 |
