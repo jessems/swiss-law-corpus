@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.31"
 title: "Lehrpersonalgesetz"
 lang: "de"
-version: "2007-08-20"
-source: "https://zh.odat.ch/cc/412.31-058.html"
+version: "2008-01-01"
+source: "https://zh.odat.ch/cc/412.31-059.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23168"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -38,17 +38,13 @@ Enthält dieses Gesetz keine ausdrückliche Regelung, richtet sich das Arbeitsve
 
 <sup>3</sup> Bei geänderten Verhältnissen kann die Anzahl der Vollzeiteinheiten während des Jahres auf Antrag oder nach Anhören der Gemeindeschulpflege angepasst werden.
 
-<sup>4</sup> Der Staatsbeitrag an die Entlöhnung der Lehrpersonen kann gekürzt oder verweigert werden, wenn die Gemeindeschulpflege die zugewiesenen Vollzeiteinheiten überschreitet.
+<sup>4</sup> ...[^6]
 
-###### § 4 Finanzierung der Löhne
+###### § 4[^6]
 
-<sup>1</sup> Der Staat übernimmt insgesamt einen Drittel der Entlöhnung, die Gemeinden übernehmen zwei Drittel. Im gleichen Verhältnis beteiligen sich die Gemeinden an den Aufwendungen für berufliche Vorsorge, Versicherungen, gesetzliche Zulagen und Abfindungen.
+###### § 5 Anstellungsverhältnis
 
-<sup>2</sup> Der Regierungsrat teilt die Gemeinden durch Verordnung[^6] nach ihrer finanziellen Leistungsfähigkeit in Beitragsklassen ein.
-
-###### § 5[^7] Anstellungsverhältnis
-
-<sup>1</sup> Die Lehrpersonen werden auf den Stellen gemäss Stellenplan grundsätzlich unbefristet angestellt.
+<sup>1</sup> Die Lehrpersonen werden grundsätzlich unbefristet angestellt.[^7]
 
 <sup>2</sup> Für die Stellvertretung von Lehrpersonen können Vikariate eingerichtet werden.
 
@@ -217,7 +213,7 @@ Die Ausübung einer Nebenbeschäftigung oder eines öffentlichen Amtes kann von 
 
 <sup>1</sup> Die Verordnung[^5] regelt die Entlöhnung der Vikarinnen und Vikare.
 
-<sup>2</sup> Staat und Gemeinde tragen die Kosten für ein Vikariat gemäss § 4, soweit diese von der für das Bildungswesen zuständigen Direktion nicht der vertretenen Lehrperson oder Dritten auferlegt werden.
+<sup>2</sup> Die Gemeinden tragen die Kosten für ein Vikariat, soweit diese von der für das Bildungswesen zuständigen Direktion nicht Dritten auferlegt werden.[^7]
 
 # IV. Schlussbestimmungen
 
@@ -227,7 +223,7 @@ Die Ausübung einer Nebenbeschäftigung oder eines öffentlichen Amtes kann von 
 
 <sup>2</sup> Bestimmungen in Ausführung von § 13 Abs. 1 bedürfen der Genehmigung durch den Kantonsrat.
 
-###### § 29[^7] Überführung ins Angestelltenverhältnis
+###### § 29[^14] Überführung ins Angestelltenverhältnis
 
 <sup>1</sup> Die bei Inkrafttreten des Gesetzes gewählten Lehrpersonen behalten den Wahlstatus bis zum Ablauf der Amtsperiode.
 
@@ -239,11 +235,11 @@ Die Ausübung einer Nebenbeschäftigung oder eines öffentlichen Amtes kann von 
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. das Wahlgesetz vom 4. September 1983: . . .[^7][^14]
-- b. das Unterrichtsgesetz vom 23. Dezember 1859: . . .[^7][^14]
-- c. das Volksschulgesetz vom 11. Juni 1899: . . .[^14]
-- d. das Schulleistungsgesetz vom 2. Februar 1919: . . .[^14]
-- e. das Lehrerbildungsgesetz vom 24. September 1978: . . .[^14]
+- a. das Wahlgesetz vom 4. September 1983: . . .[^14][^15]
+- b. das Unterrichtsgesetz vom 23. Dezember 1859: . . .[^14][^15]
+- c. das Volksschulgesetz vom 11. Juni 1899: . . .[^15]
+- d. das Schulleistungsgesetz vom 2. Februar 1919: . . .[^15]
+- e. das Lehrerbildungsgesetz vom 24. September 1978: . . .[^15]
 
 ###### § 31 Aufhebung bisherigen Rechts
 
@@ -251,15 +247,17 @@ Mit dem Inkrafttreten dieses Gesetzes wird das Lehrerbesoldungsgesetz vom 3. Jul
 
 [^1]: Fassung gemäss G vom 15. Januar 2007 (OS 62, 151; ABl 2006, 1117). In Kraft seit 20. August 2007.
 [^2]: OS 56, 34. In Kraft seit 1. Oktober 2000 (OS 56, 216).
-[^3]: Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 16. August 2007 (OS 61, 219; LS 412.100.1).
+[^3]: Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 16. August 2007 (OS 61, 219).
 [^4]: Fassung gemäss G vom 15. März 2004 (OS 59, 480). In Kraft seit 1. Januar 2005 (OS 59, 482).
 [^5]: LS 412.311.
-[^6]: LS 412.322.
-[^7]: In Kraft seit 1. Februar 2000 (OS 56, 53).
-[^8]: Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 16. August 2006 (OS 61, 219; LS 412.100.1).
+[^6]: Aufgehoben durch Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 1. Januar 2008 (OS 61, 219).
+[^7]: Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 1. Januar 2008 (OS 61, 219).
+[^8]: Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 16. August 2006 (OS 61, 219).
 [^9]: LS 177.10.
 [^10]: Eingefügt durch G vom 15. März 2004 (OS 59, 480). In Kraft seit 1. Januar 2005 (OS 59, 482).
-[^11]: Eingefügt durch Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 16. August 2006 (OS 61, 219; LS 412.100.1).
+[^11]: Eingefügt durch Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 16. August 2006 (OS 61, 219).
 [^12]: LS 412.100.
 [^13]: Eingefügt durch G vom 15. Januar 2007 (OS 62, 151; ABl 2006, 1117). In Kraft seit 20. August 2007.
-[^14]: Text siehe OS 56, 39.
+[^14]: In Kraft seit 1. Februar 2000 (OS 56, 53).
+[^15]: Text siehe OS 56, 39.
+[^16]: LS 412.322.
