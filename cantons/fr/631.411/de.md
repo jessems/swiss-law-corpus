@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "631.411"
 title: "Verordnung über den Abzug von Berufskosten bei unselbstständiger Erwerbstätigkeit"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/25412/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/25414/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5627"
 format: "pdf"
 ---
@@ -122,13 +122,14 @@ Wohn- und Arbeitsstätte oder wegen kurzer Essenspause eine
 Hauptmahlzeit nicht zu Hause einnehmen kann, so beträgt der Abzug
 15 Franken je auswärtiges Mittagessen oder bei regelmässiger
 auswärtiger Mittagsverpflegung 3200 Franken im Jahr.
-c) Nimmt die steuerpflichtige Person die Verpflegung in einer Kantine
-des Arbeitgebers ein oder wird die auswärtige Mahlzeit durch einen
-Beitrag des Arbeitgebers verbilligt, so beträgt der Abzug 7.50 Franken
-pro auswärtige Hauptmahlzeit oder 1600 Franken im Jahr, sofern sie
-diese Mahlzeit regelmässig auswärts einnimmt. Der halbe Abzug gilt
-ebenfalls für die steuerpflichtige Person, die infolge einer kurzen
-Essenspause mindestens eine Hauptmahlzeit pro Tag bei ihrem
+c) Nimmt die steuerpflichtige Person die Verpflegung in einer Kantine,
+einem Personalrestaurant oder einer Gaststätte des Arbeitgebers ein
+oder wird die auswärtige Mahlzeit vom Arbeitgeber anders als in bar
+verbilligt (Abgabe von Gutscheinen), so beträgt der Abzug 7.50
+Franken pro auswärtige Hauptmahlzeit oder 1600 Franken im Jahr,
+sofern sie diese Mahlzeit regelmässig auswärts einnimmt. Der halbe
+Abzug gilt ebenfalls für die steuerpflichtige Person, die infolge einer
+kurzen Essenspause mindestens eine Hauptmahlzeit pro Tag bei ihrem
 Arbeitgeber einnehmen muss. Die Einnahme weiterer Mahlzeiten beim
 Arbeitgeber gibt keinen Anspruch auf mehr als diesen halben Abzug.
 Andererseits wird kein Abzug zugelassen, wenn die Hauptmahlzeit für
@@ -137,7 +138,6 @@ Art. 5
 Auswärtiger Wochenaufenthalt
 1 Hält sich die steuerpflichtige Person während der Woche an ihrem
 Arbeitsort auf und kehrt sie regelmässig am Wochenende an den Wohnort
-
 3
 
 Abzug von Berufskosten bei unselbstständiger Erwerbstätigkeit – V
@@ -160,8 +160,12 @@ Mahlzeit. In diesem Fall beträgt der Abzug 22.50 Franken im Tag oder
 4 Als notwendige Mehrkosten der Unterkunft sind die ortsüblichen Mieten
 für ein Zimmer abziehbar.
 Art. 6
+
 Übrige Berufskosten
-1 Für die übrigen Berufskosten, wie Berufswerkzeuge (inkl. EDV-Hardund -Software), Fachliteratur, die Benützung eines privaten
+
+1 Für die übrigen Berufskosten, wie Berufswerkzeuge (inkl. EDV-Hard-
+
+und -Software), Fachliteratur, die Benützung eines privaten
 Arbeitszimmers, Berufskleider, besonderen Schuh- und Kleiderverschleiss,
 Schwerarbeit, kann die steuerpflichtige Person 3 % des Nettolohnes
 gemäss Lohnausweis, mindestens aber 1900 Franken und höchstens
@@ -178,13 +182,15 @@ ungeeignet, wird er ebenfalls anderweitig benutzt oder erfolgt die
 Benutzung nur gelegentlich, so kann kein Abzug gemacht werden.
 Art. 7
 Weiterbildungs- und Umschulungskosten
-1
 Abziehbar sind Weiterbildungskosten, die objektiv mit dem
 gegenwärtigen Beruf der steuerpflichtigen Person in einem unmittelbaren
 Zusammenhang stehen. Darunter fallen Auslagen, die der Festigung der
 Stellung innerhalb des angestammten Berufes dienen (z.B. Meisterprüfung,
 höhere Fachprüfung), aber auch Kosten zur Wahrung und Erweiterung
 nicht spezifischer Fachkenntnisse (z. B. Sprachkurs), sofern sie
+
+1
+
 4
 
 Abzug von Berufskosten bei unselbstständiger Erwerbstätigkeit – V
@@ -212,12 +218,15 @@ besonderer Berufskosten bei der direkten Bundessteuer von vorübergehend
 in der Schweiz tätigen leitenden Angestellten, Spezialisten und
 Spezialistinnen gilt für die direkte Kantonssteuer sinngemäss.
 Art. 9
-Gelegentliche Nebenerwerbstätigkeit
-1 Für die mit gelegentlichem Nebenerwerb verbundenen Berufskosten wird
+
+Nebenerwerb
+
+1 Für die mit einer Nebenerwerbstätigkeit verbundenen Berufskosten wird
+
 ein Pauschalabzug von 20 % des Nettoeinkommens aus dieser Tätigkeit
 gewährt, mindestens 800 Franken, höchstens aber 2400 Franken im Jahr
 für die gesamten Einnahmen. In diesem Abzug sind sämtliche mit der
-Ausübung dieser Tätigkeiten verbundenen Kosten enthalten. Der Nachweis
+Ausübung dieser Tätigkeit verbundenen Kosten enthalten. Der Nachweis
 höherer Kosten bleibt vorbehalten (Art. 2).
 2 Dieser Abzug kann auf Einkommen, die eine steuerpflichtige Person in
 ihrer Eigenschaft als Verwalter von juristischen Personen erzielt, nicht
