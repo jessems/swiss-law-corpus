@@ -1,107 +1,325 @@
 ---
 jurisdiction: "ZH"
 number: "831.31"
-title: "Einführungsverordnung zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
+title: "Zusatzleistungsverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/125673/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/125682/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22508"
 format: "pdf"
 ---
 
-Einführungsverordnung zum ELG
+Zusatzleistungsverordnung (ZLV)
 
 831.31
 
-Einführungsverordnung
-zum Bundesgesetz über Ergänzungsleistungen
-zur Alters-, Hinterlassenen- und Invalidenversicherung
-(vom 17. Dezember 1997)1
+Zusatzleistungsverordnung (ZLV)
+(vom 5. März 2008)1
 Der Regierungsrat,
-gestützt auf Art. 5 und Art. 6 Abs. 2 sowie lit. b und c der Übergangsbestimmungen zur Änderung vom 20. Juni 1997 des Bundesgesetzes
-über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)3 sowie auf § 42 des Gesetzes über die Zusatzleistungen zur eidgenössischen Alters-, Hinterlassenen- und Invalidenversicherung (ZLG)2,
+gestützt auf §§ 9 Abs. 3, 19 a Abs. 2 und 42 Abs. 2 des Zusatzleistungsgesetzes vom 7. Februar 1971 (ZLG)4,
 beschliesst:
-§ 1. 1 Bei Personen, die zu Hause wohnen, wird die jährliche Ergänzungsleistung zur AHV/IV auf Grund folgender Werte berechnet
-(Basis für Alleinstehende):
-a.8 Als anerkannte Ausgabe bzw. Einkommensgrenze im Sinne von § 9
-ZLG2 gilt der maximale bundesrechtliche Jahresbetrag für den allgemeinen Lebensbedarf.
-b.7
-c.6 Als anerkannte Ausgabe für die obligatorische Krankenversicherung gilt die kantonale Durchschnittsprämie gemäss Art. 3 b Abs.
-3 lit. d ELG3.
-2 Die Beträge gemäss Abs. 1 gelten auch für die Bedarfsrechnung
-bei Ausländern im Sinne von Art. 2 Abs. 2 lit. c ELG3.
-3 Bei Mehrpersonenhaushalten wird der rechnerische Anspruch
-auf Beihilfe um denjenigen Betrag gekürzt, um den die NettoErwerbseinkünfte nicht invalider Familienmitglieder in der Berechnung der Ergänzungsleistung herabgesetzt werden.5
-4 Eine Vergütung von Krankheits- und Behinderungskosten nach
-Art. 3 d ELG3 erfolgt nur im Rahmen der Ergänzungsleistungen.5
-§ 2.6 1 Bei Personen, die dauernd oder längere Zeit in einem
-Heim oder Spital leben, wird in Anwendung von Art. 3 a Abs. 3 ELG3
-und Art. 26 a ELV4 zum bundesrechtlichen Höchstbetrag der jährlichen Ergänzungsleistung der jährliche Pauschalbetrag für die obligatorische Krankenpflegeversicherung hinzugezählt.
 
-1. 1. 07 - 55
+A. Jährliche Ergänzungsleistung
+§ 1. Anerkannte Heime im Kanton Zürich im Sinne von Art. 25 a Anerkannte
+Abs. 1 der Verordnung über die Ergänzungsleistungen zur Alters-, Heime
+Hinterlassenen- und Invalidenversicherung vom 15. Januar 1971 (ELV)11
+sind:
+a. Einrichtungen, die auf der Spitalliste oder Pflegeheimliste nach
+§ 39 b des Gesundheitsgesetzes vom 4. November 19623 aufgeführt
+sind,
+b. Einrichtungen mit Betriebsbewilligung nach § 6 des Gesetzes über
+die Invalideneinrichtungen für erwachsene Personen vom 1. Oktober 20077,
+c. Schulheime mit Bewilligung gemäss § 36 Abs. 4 des Volksschulgesetzes vom 7. Februar 20052,
+d. Jugendheime oder heimähnliche Einrichtungen nach § 2 der Verordnung über die Jugendheime vom 4. Oktober 19625,
+e. Pflegefamilien mit Bewilligung gemäss § 5 der Verordnung über
+die Pflegekinderfürsorge vom 11. September 19696,
+f. weitere vom Kantonalen Sozialamt als anerkannte Heime bezeichnete Einrichtungen.
+§ 2. Der Betrag für persönliche Auslagen wird nach den persön- Betrag für
+lichen Bedürfnissen der anspruchsberechtigten Person bemessen und persönliche
+beträgt mindestens einen Drittel des Höchstbetrages nach § 11 Abs. 2 Auslagen
+ZLG4.
+
+1. 10. 08 - 62
 
 1
 
 831.31
 
-Einführungsverordnung zum ELG
+Zusatzleistungsverordnung (ZLV)
 
-2 Bei diesen Personen werden pro Jahr als Ausgaben im Sinne von
-Art. 3 b Abs. 2 lit. b und Abs. 3 lit. d ELG3 anerkannt:
-a.8 ein angemessener Betrag für persönliche Auslagen von höchstens
-Fr. 6000;
-b. die kantonale Durchschnittsprämie für die obligatorische Krankenpflegeversicherung.
-3 Bei Personen, die dauernd oder längere Zeit in einem Heim oder
-Spital leben, wird ein Fehlbetrag in der Bedarfsrechnung, welcher
-durch die jährliche Ergänzungsleistung nicht gedeckt ist, bis zum
-Höchstbetrag der Beihilfe gedeckt.
+B. Krankheits- und Behinderungskosten
+Allgemeines
+a. Verhältnis
+zu anderen
+Versicherungen
 
-§ 3.9 1 Prämienverbilligungen, die auf Versicherte mit Ergänzungsleistungen und Beihilfen entfallen, werden nach Massgabe des Krankenversicherungsrechts denjenigen Gemeinden vergütet, welche für
-diese Personen Zusatzleistungen erbringen.
-2 Die beitragsberechtigten Ausgaben gemäss § 35 des Zusatzleistungsgesetzes2 berechnen sich nach Abzug der Mittel für die Prämienverbilligung, die den Gemeinden nach Abs. 2 vergütet werden.
-§ 4. Für die Mietzinsausgaben gelten die in Art. 5 Abs. 1 lit. b
-ELG3 festgelegten Höchstwerte.
-§ 5.10
-§ 6. 1 Der anrechenbare Vermögensverzehr bei der Anspruchsberechnung für Altersrentnerinnen und -rentner in Heimen und Spitälern beträgt mit Wirkung ab 1. März 1998 einen Fünftel.
-2 Lebt von den Ehegatten oder von den Paaren in eingetragener
-Partnerschaft nur eine Person im Heim oder Spital, beträgt der Vermögensverzehr einen Zehntel.11
-§ 7. Die für die Fürsorge zuständige Direktion kann die anrechenbaren Kosten für Pensionäre und Langzeitpatienten in Heimen
-und Spitälern begrenzen. Dabei orientiert sie sich an der Taxordnung
-für die kantonalen Krankenhäuser.
-§ 8. Die Information über den möglichen Anspruch auf Zusatzleistungen zur AHV/IV erfolgt durch die Gemeinden, die Sozialversicherungsanstalt und durch Fachorgane.
+§ 3. 1 Anspruch auf Vergütung der Kosten besteht nur, soweit
+nicht andere Versicherungen für die Kosten aufkommen. Der Bezug
+einer Hilflosenentschädigung der AHV, der IV, der Unfall- oder der
+Militärversicherung wird nicht berücksichtigt.
+2 Erhöht sich der Betrag der Kostenvergütung nach Art. 14 Abs. 4
+des Ergänzungsleistungsgesetzes vom 6. Oktober 2006 (ELG)10 oder
+nach Art. 19 b ELV11, so wird die Hilflosenentschädigung der IV und der
+Unfallversicherung von den ausgewiesenen Pflege- und Betreuungskosten nach §§ 11–13 abgezogen. Der Höchstbetrag nach Art. 14
+Abs. 3 lit. a ELG10 darf jedoch nicht unterschritten werden.
+3 Hat die Krankenversicherung für ihre Vergütung von Pflege- und
+Betreuungskosten zu Hause die Hilflosenentschädigung der IV oder
+der Unfallversicherung angerechnet, so wird die Hilflosenentschädigung im Umfang der Anrechnung nicht von den ausgewiesenen Kosten abgezogen.
+4 Bei Anwendung von Art. 14 Abs. 5 ELG10 gelten Abs. 2 und 3
+sinngemäss.
 
+b. Im Ausland
+entstandene
+Kosten
+
+§ 4. Im Ausland entstandene Kosten werden vergütet, wenn
+a. sie während eines Auslandaufenthaltes notwendig geworden sind,
+b. medizinisch indizierte Massnahmen nur im Ausland durchgeführt
+werden können oder nachhaltig kostengünstiger als in der Schweiz
+sind.
+
+c. Massgebender
+Zeitpunkt
+
+§ 5. 1 Bei der Vergütung von Krankheits-, Behinderungs- und
+Hilfsmittelkosten wird auf das Datum der Behandlung oder des Kaufs
+abgestellt. Diese Regelung gilt sinngemäss auch für die Kosten eines
+vorübergehenden Heimaufenthaltes.
+2 Die Durchführungsorgane sind ermächtigt, auf das Datum der
+Rechnungstellung abzustellen. Nicht darauf abgestellt werden darf,
+wenn
+a. die jährliche Ergänzungsleistung für die berechtigte Person oder
+für einzelne Familienangehörige dahinfällt,
+b. die berechtigte Person aus dem Kanton wegzieht oder in den Kanton zuzieht und der andere Kanton auf das Datum der Behandlung
+oder des Kaufs abstellt.
+
+d. Vergütung
+nach dem Tod
+
+§ 6. Ist eine Person gestorben, die in die Berechnung der jährlichen Ergänzungsleistungen einbezogen war, werden die von ihr verursachten Krankheits- und Behinderungskosten sowie die Kosten für
+Hilfsmittel vergütet, wenn dies innert zwölf Monaten nach ihrem Tod
+verlangt wird.
 2
 
-Einführungsverordnung zum ELG
+Zusatzleistungsverordnung (ZLV)
 
 831.31
 
-§ 9. 1 Diese Verordnung tritt am 1. Januar 1998 in Kraft.
-2 Auf den gleichen Zeitpunkt wird die Verordnung zum Gesetz
-über die Zusatzleistungen zur eidgenössischen Alters-, Hinterlassenen- und Invalidenversicherung vom 17. September 1986 aufgehoben.
+§ 7. 1 Die Beteiligung der Versicherten nach Art. 64 des Bundes- Kosten
+gesetzes über die Krankenversicherung vom 18. März 1994 (KVG)12 an aus KVG
+Kosten für Leistungen, welche die obligatorische Krankenpflegeversicherung übernimmt, wird vergütet.
+2 Bei einem vorübergehenden Aufenthalt in einem Spital wird von
+der Kostenbeteiligung nach Abs. 1 ein angemessener Betrag für den
+Lebensunterhalt abgezogen.
+3 Wird eine Versicherung mit höherer Franchise nach Art. 93 der
+Verordnung über die Krankenversicherung vom 27. Juni 1995 (KVV)13
+gewählt, so wird eine Kostenbeteiligung von höchstens Fr. 1000 pro
+Jahr vergütet.
+§ 8. 1 Kosten für einfache, wirtschaftliche und zweckmässige Zahn- Zahnbehandlungen
+behandlungen werden vergütet.
+2 Die Höhe der Vergütung richtet sich nach dem Tarif der Unfall-,
+Militär- und Invalidenversicherung (UV/MV/IV-Tarif) über die Honorierung zahnärztlicher Leistungen und dem UV/MV/IV-Tarif für zahntechnische Arbeiten.
+3 Betragen die Kosten einer Zahnbehandlung einschliesslich Laborkosten voraussichtlich mehr als Fr. 3000, so ist der Durchführungsstelle
+vor der Behandlung ein Kostenvoranschlag einzureichen. Wurde eine
+Behandlung von über Fr. 3000 ohne genehmigten Kostenvoranschlag
+durchgeführt, werden höchstens Fr. 3000 vergütet.
+4 Die Kostenvoranschläge und Rechnungen sind entsprechend den
+Tarifpositionen nach UV/MV/IV-Tarif einzureichen.
+§ 9. Ausgewiesene Mehrkosten für ärztlich verordnete lebens- Diät
+notwendige Diät von Personen, die weder in einem Heim noch in
+einem Spital leben, werden mit einem jährlichen Pauschalbetrag von
+Fr. 2100 vergütet.
+§ 10. 1 Vergütet werden die Kosten für
+Erholungsund Badekuren
+a. ärztlich verordnete Erholungskuren in einem Heim oder Spital,
+b. ärztlich verordnete Badekuren, wenn die versicherte Person während des Kuraufenthalts unter ärztlicher Kontrolle stand.
+2 Von den Kosten wird ein angemessener Betrag für den Lebensunterhalt abgezogen.
+3 Die Kostenbegrenzung gemäss § 11 Abs. 1 ZLG4 gilt sinngemäss.
+§ 11. 1 Bedarf eine zu Hause lebende Person wegen Alter, Invali- Zu Hause
+dität, Unfall oder Krankheit der Hilfe, Pflege oder Betreuung, werden lebende
+die Kosten vergütet. Dies gilt auch, wenn die Leistungen in einem Personen
+a. Im AllgemeiTagesheim, Tagesspital oder Ambulatorium erbracht werden.
+nen
 
-1
-
-OS 54, 478.
-LS 831.3.
-3 SR 831.30.
-4 SR 831.301.
-5 Eingefügt durch RRB vom 28. Juli 1999 (OS 55, 344). In Kraft seit 1. Januar
-2000.
-6 Fassung gemäss RRB vom 28. Juli 1999 (OS 55, 344). In Kraft seit 1. Januar
-2000.
-7 Aufgehoben durch RRB vom 28. Juli 1999 (OS 55, 344). In Kraft seit 1. Januar
-2000.
-8 Fassung gemäss RRB vom 28. November 2001 (OS 57, 75). In Kraft seit
-1. Januar 2002.
-9 Fassung gemäss RRB vom 26. November 2003 (OS 58, 268). In Kraft seit
-1. Januar 2004.
-10 Aufgehoben durch RRB vom 26. November 2003 (OS 58, 268). In Kraft seit
-1. Januar 2004.
-11 Fassung gemäss RRB vom 29. November 2006 (OS 61, 495; ABl 2006, 1696).
-In Kraft seit 1. Januar 2007.
-2
-
-1. 1. 07 - 55
+1. 10. 08 - 62
 
 3
+
+831.31
+
+Zusatzleistungsverordnung (ZLV)
+
+2 Werden die Leistungen durch private Träger erbracht, werden die
+Kosten insoweit vergütet, als sie den Kosten für die Leistungserbringung durch öffentliche oder gemeinnützige Träger entsprechen.
+3 Sind die Tarife der Leistungserbringenden nach den Einkommens- oder Vermögensverhältnissen abgestuft, wird nur der tiefste
+Tarif angerechnet.
+4 Werden die Leistungen durch Personen erbracht, die weder im
+gleichen Haushalt leben noch von einer anerkannten Spitex-Organisation eingesetzt sind, so werden höchstens Fr. 25 pro Stunde, insgesamt
+aber nicht mehr als Fr. 4800 pro Kalenderjahr, vergütet.
+
+b. Leistungen
+durch Familienangehörige
+
+§ 12. 1 Werden die Leistungen durch Familienangehörige erbracht,
+werden höchstens die Kosten ihres Erwerbsausfalls vergütet.
+2 Die Kosten werden nur vergütet, wenn die betreffenden Familienangehörigen
+a. nicht in der Berechnung der Ergänzungsleistungen der bedürftigen
+Person eingeschlossen sind und
+b. durch die Pflege und Betreuung eine länger dauernde, wesentliche
+Erwerbseinbusse erleiden.
+
+c. Bei direkt
+angestelltem
+Pflegepersonal
+
+§ 13. 1 Werden die Leistungen durch direkt angestelltes Pflegeund Betreuungspersonal erbracht und bezieht die hilfsbedürftige Person eine Hilflosenentschädigung für schwere oder mittelschwere Hilflosigkeit, wird jener Teil der Pflege und Betreuung vergütet, der nicht
+durch eine anerkannte Spitex-Organisation im Sinne von Art. 51 KVV13
+erbracht werden kann.
+2 Das Kantonale Sozialamt legt gegenüber den Durchführungsorganen im Einzelfall den Bedarf an Pflege und Betreuung und das
+Anforderungsprofil der anzustellenden Personen fest. Es wird dabei
+von einem Fachgremium beraten. Wird das Kantonale Sozialamt nicht
+beigezogen oder werden seine Vorgaben nicht eingehalten, werden
+keine Kosten vergütet.
+3 Bei Personen ohne Zulassung nach Art. 39 oder Art. 45–49 KVV13
+werden höchstens Fr. 30 brutto pro Stunde, bei Personen mit Zulassung höchstens Fr. 45 brutto pro Stunde vergütet.
+
+Behinderte in
+Tagesstrukturen
+
+§ 14. 1 Kosten für Hilfe, Pflege und Betreuung von Behinderten
+in Tagesheimen, Beschäftigungsstätten und ähnlichen Tagesstrukturen
+werden vergütet, wenn
+a. sich die behinderte Person mindestens zwei Stunden pro Tag dort
+aufhält,
+
+4
+
+Zusatzleistungsverordnung (ZLV)
+
+831.31
+
+b. die Tagesstruktur von einem öffentlichen oder gemeinnützigen
+Träger betrieben wird und
+c. die Entlöhnung für eine Beschäftigung der behinderten Person in
+Geld höchstens Fr. 100 pro Monat beträgt.
+2 Bei einem Heimaufenthalt mit Berechnung der Ergänzungsleistungen nach Art. 10 Abs. 2 ELG10 werden keine Kosten vergütet.
+§ 15. 1 Vergütet werden die Kosten für
+Transporte
+a. Notfalltransporte und notwendige Verlegungen in der Schweiz,
+b. Transporte zum nächstgelegenen geeigneten medizinischen Behandlungsort,
+c. Transporte zu Einrichtungen, die Tagesstrukturen nach Art. 14
+Abs. 1 lit. b ELG10 und § 14 dieser Verordnung anbieten.
+2 In Fällen von Abs. 1 lit. b und c werden die Kosten vergütet, die
+den Preisen der öffentlichen Transportmittel für Fahrten auf dem
+direkten Weg entsprechen. Ist die Person wegen ihrer Behinderung auf
+die Benützung eines andern Transportmittels angewiesen, so werden
+diese Kosten vergütet.
+§ 16. 1 Die Anschaffungs- oder Mietkosten für Hilfsmittel werden Hilfsmittel
+vergütet, sofern deren Ausführung einfach und zweckmässig ist.
+a. Im Allgemei2 Stehen Hilfsmittel leihweise zur Verfügung, besteht in der Regel nen
+kein Anspruch auf ein neues Gerät.
+3 Vergütet werden:
+a. ein Drittel des Kostenbeitrages der AHV für Hilfsmittel gemäss
+der Verordnung über die Abgabe von Hilfsmitteln durch die Altersversicherung vom 28. August 1978 (HVA)8,
+b. die Kosten für weitere, vom Kantonalen Sozialamt bezeichnete
+Hilfsmittel, Pflegehilfs- und Behandlungsgeräte,
+c. die Kosten für Ersatzteile und Behelfe, die im Rahmen eines chirurgischen Eingriffes eingesetzt werden.
+4 Für die Vergütung der Reparatur-, Anpassungs- und Erneuerungskosten sowie der Kosten für das Gebrauchstraining gelten sinngemäss die Vorschriften der Invalidenversicherung.
+5 Wird ein Hilfsmittel im Ausland angeschafft, ist der in der
+Schweiz hiefür vorgesehene Preis massgebend, sofern er offensichtlich
+niedriger ist.
+§ 17. 1 Ist zweifelhaft, ob ein Hilfsmittel notwendig oder dessen b. Abklärung
+Ausführung einfach und zweckmässig ist, hat die oder der Versicherte
+eine entsprechende Bescheinigung einer Ärztin oder eines Arztes, einer
+Spezialstelle für Invalidenhilfe oder einer Beschäftigungstherapiestelle beizubringen.
+1. 10. 08 - 62
+
+5
+
+831.31
+
+Zusatzleistungsverordnung (ZLV)
+
+2 Bei Hörapparaten ist die Bescheinigung von einer Fachperson
+auszustellen, die von der Invalidenversicherung für die Begutachtung
+von Hörmitteln anerkannt ist.
+3 Die Kosten der Abklärung und Bescheinigung werden vergütet.
+
+C. Beihilfe
+Ehepaare und
+eingetragene
+Partnerschaften
+
+§ 18. 1 Die Berechnung der Beihilfe für Ehepaare und Paare in
+eingetragener Partnerschaft richtet sich nach §§ 13 ff. ZLG4.
+2 Bei Ehepaaren und Paaren in eingetragener Partnerschaft mit
+einem Ergänzungsleistungsanspruch nach Art. 1 oder Art. 1 a ELV11
+und Recht auf Beihilfe hat jede Person Anspruch auf Beihilfe für
+Alleinstehende.
+
+Haushalte
+mit mehreren
+Personen
+
+§ 19. Bei Mehrpersonenhaushalten wird der rechnerische Anspruch auf Beihilfe um denjenigen Betrag gekürzt, um den die NettoErwerbseinkünfte nicht invalider Familienmitglieder in der Berechnung der jährlichen Ergänzungsleistung herabgesetzt werden.
+
+D. Zuschüsse
+Anspruch
+
+§ 20. 1 Zuschüsse nach § 19 a ZLG4 werden an Personen ausgerichtet, welche die Anspruchsvoraussetzungen von Art. 4, 5 und 32
+ELG10 sowie von § 13 ZLG4 erfüllen und deren tatsächlicher Aufenthalt und zivilrechtlicher Wohnsitz sich im Kanton Zürich befinden.
+2 Das Kantonale Sozialamt kann Weisungen über Ausnahmen und
+zur Anrechenbarkeit von Kosten erlassen.
+3 Bei Zuschüssen an invalide Personen nach Art. 7 des Bundesgesetzes über die Institutionen zur Förderung der Eingliederung von
+invaliden Personen vom 6. Oktober 2006 (IFEG)9 sind die Karenzfristen von Art. 5 ELG10 und § 13 ZLG4 betreffend die Wohnsitzdauer in
+der Schweiz oder im Kanton Zürich und das Erfordernis des tatsächlichen Aufenthalts im Kanton Zürich nicht anwendbar.
+
+Verzicht auf
+Einkommen
+und Vermögen
+
+§ 21. Auf Einkommens- und Vermögensverzichte sind Art. 11
+Abs. 1 lit. g ELG10 und Art. 17 a ELV11 anwendbar.
+
+Rückerstattung
+
+§ 22. Die Rückerstattung von Zuschüssen richtet sich nach den
+Bestimmungen für die Beihilfen.
+
+6
+
+Zusatzleistungsverordnung (ZLV)
+
+831.31
+
+E. Finanzierung
+§ 23. 1 Die Gemeinden melden dem Kantonalen Sozialamt auf Festsetzung der
+den von ihm festgesetzten Zeitpunkt die zur Beitragsberechnung Kostenanteile
+erforderlichen Angaben.
+2 Das Kantonale Sozialamt setzt die Kostenanteile gemäss § 34
+Abs. 2 ZLG4 fest und richtet sie aus.
+
+F. Schlussbestimmung
+§ 24. Diese Verordnung tritt rückwirkend auf den 1. Januar 2008 Inkrafttreten
+in Kraft.
+
+1
+
+OS 63, 108; Begründung siehe ABl 2008, 424.
+LS 412.100.
+3 LS 810.1; heute § 41 des Gesundheitsgesetzes vom 2. April 2007.
+4 LS 831.3.
+5 LS 852.21.
+6 LS 852.22.
+7 LS 855.2.
+8 SR 831.135.1.
+9 SR 831.26.
+10 SR 831.30.
+11 SR 831.301.
+12 SR 832.10.
+13 SR 832.102.
+2
+
+1. 10. 08 - 62
+
+7
