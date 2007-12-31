@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "931.100"
 title: "Waldgesetz des Kantons Aargau"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/342/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/344/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/72"
 format: "pdf"
 ---
@@ -437,18 +437,19 @@ Durch Dekret des Grossen Rates können die Einwohnergemeinden zu
 Beiträgen an Leistungen gemäss § 25 verpflichtet werden. Diese dürfen
 insgesamt 50 % der gesamten Aufwendungen abzüglich Bundesbeiträge
 nicht überschreiten.
+§ 26a 1)
+Der Regierungsrat ist im Rahmen der bewilligten Globalkredite und Programmvereinmit dem
+beschlossenen Ziele endgültig zuständig für den Abschluss von Pro- barungen
+Bund
+grammvereinbarungen gemäss Art. 36–38 des Bundesgesetzes über den
+Wald (Waldgesetz, WaG) vom 4. Oktober 1991 2).
 
-E. Organisation und Verfahren
-I. Organisation
-§ 27
-1
-Die Waldeigentümerinnen und Waldeigentümer stellen die fachliche Forstbetriebe
-Betreuung und Bewirtschaftung ihres Waldes durch eine zweckmässige
-Betriebsorganisation sicher.
-2
-Sie können einen eigenen Forstbetrieb führen, sich an einem Forstbetrieb
-beteiligen oder ihren Wald von einem andern Forstbetrieb betreuen und
-bewirtschaften lassen.
+1) Eingefügt durch Ziff. I./10. des Gesetzes zur Umsetzung der Neugestaltung des
+
+Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen im
+Kanton Aargau (NFA-Gesetz Aargau, NFAG) vom 26. Juni 2007, in Kraft seit
+1. Januar 2008 (AGS 2007 S. 337).
+2) SR 921.0
 
 9
 
@@ -456,10 +457,10 @@ bewirtschaften lassen.
 
 Waldgesetz
 
-Die Eigentümerinnen und Eigentümer von mehr als 20 Hektaren Wald
-lassen den Betrieb durch eine diplomierte Försterin oder einen diplomierten Förster leiten. Der Regierungsrat kann Ausnahmen zulassen.
+E. Organisation und Verfahren
+I. Organisation
 
-3
+Forstbetriebe
 
 Forstreviere
 
@@ -469,6 +470,20 @@ Forstorganisation
 Waldareal
 des Kantons
 
+10
+
+§ 27
+1
+Die Waldeigentümerinnen und Waldeigentümer stellen die fachliche
+Betreuung und Bewirtschaftung ihres Waldes durch eine zweckmässige
+Betriebsorganisation sicher.
+2
+Sie können einen eigenen Forstbetrieb führen, sich an einem Forstbetrieb
+beteiligen oder ihren Wald von einem andern Forstbetrieb betreuen und
+bewirtschaften lassen.
+3
+Die Eigentümerinnen und Eigentümer von mehr als 20 Hektaren Wald
+lassen den Betrieb durch eine diplomierte Försterin oder einen diplomierten Förster leiten. Der Regierungsrat kann Ausnahmen zulassen.
 § 28
 Die Revierförsterinnen und Revierförster üben die zum Schutz des
 Waldes nötigen Aufsichts-, Vollzugs- und Kontrollaufgaben aus, soweit
@@ -489,43 +504,30 @@ Der Regierungsrat legt die kantonale Forstorganisation und die Kreiseinteilung f
 § 30
 Das im Eigentum des Kantons stehende Waldareal wird in zweckmässige Betriebseinheiten gegliedert, die selbstständig oder im Rahmen von
 Betriebsgemeinschaften durch den Kanton oder durch Dritte bewirtschaftet werden.
-2
-… 1)
-3
-… 2)
+
 1
-
-II. Verfahren
-
-Handlungsformen
-der Verwaltung
-
-§ 31
-1
-Kanton und Gemeinden üben ihre Zuständigkeiten durch Verfügung
-oder durch öffentlich-rechtlichen Vertrag aus.
-
-1) Aufgehoben
-
-durch § 39 lit. b des Gesetzes über die wirkungsorientierte
-Steuerung von Aufgaben und Finanzen (GAF) vom 11. Januar 2005, in Kraft
-seit 1. August 2005 (AGS 2005 S. 226).
-2) Aufgehoben durch § 39 lit. b des Gesetzes über die wirkungsorientierte
-Steuerung von Aufgaben und Finanzen (GAF) vom 11. Januar 2005, in Kraft
-seit 1. August 2005 (AGS 2005 S. 226).
-
-10
 
 Waldgesetz
 
+2
+3
+
 931.100
 
+… 1)
+… 2)
+
+II. Verfahren
+§ 31
+1
+Kanton und Gemeinden üben ihre Zuständigkeiten durch Verfügung Handlungsformen
+der Verwaltung
+oder durch öffentlich-rechtlichen Vertrag aus.
+2
 Vertragliche Regelungen im Dienste des Vollzugs von Gesetzes- oder
 Verordnungsvorschriften können wie eine rechtskräftige Verfügung vollstreckt werden.
 3
 Der Schutz der Rechte Dritter muss bei allen Handlungsformen gewährleistet bleiben.
-2
-
 § 32
 1
 Die kantonalen und kommunalen Behörden können Dritten Vollzugs- Zusammenarbeit
@@ -539,7 +541,7 @@ rechtsstaatlichen Kontrolle entzogen werden.
 1
 Für den Rechtsschutz bei Verfügungen und öffentlich-rechtlichen Ver- Rechtsschutz
 trägen gelten neben Art. 46 WaG die Bestimmungen der Gesetzgebung
-über die Verwaltungsrechtspflege 1).
+über die Verwaltungsrechtspflege 3).
 2
 Gegen letztinstanzliche Entscheide der Verwaltungsbehörden kann
 Verwaltungsgerichtsbeschwerde erhoben werden.
@@ -548,22 +550,16 @@ Verwaltungsgerichtsbeschwerde erhoben werden.
 Bei dringendem Handlungsbedarf ordnet die zuständige Behörde die Vorsorgliche
 Massnahmen
 notwendigen vorsorglichen Massnahmen an.
-2
-Beschwerden gegen vorsorgliche Verfügungen kommt keine aufschiebende Wirkung zu. Vorbehalten bleibt eine gegenteilige Anordnung der
-Beschwerdeinstanz im Einzelfall.
-3
-Vorsorgliche Massnahmen bleiben bis zum rechtskräftigen Entscheid im
-ordentlichen Verfahren, das innert 30 Tagen nach Erlass der Verfügung
-einzuleiten ist, in Kraft.
 
-F. Verwaltungszwang und Verwaltungsstrafe
-§ 35
-1
-Wird in Verletzung einer Vorschrift des Waldrechts des Bundes, des Verwaltungsvorliegenden Gesetzes oder eines zugehörigen Ausführungserlasses oder zwang
-in Missachtung einer auf eine solche Vorschrift gestützten Verfügung
-oder Entscheidung ein unrechtmässiger Zustand geschaffen, ordnet die
-zuständige Behörde dessen Beseitigung an.
-1) SAR 271.100
+1) Aufgehoben
+
+durch § 39 lit. b des Gesetzes über die wirkungsorientierte
+Steuerung von Aufgaben und Finanzen (GAF) vom 11. Januar 2005, in Kraft
+seit 1. August 2005 (AGS 2005 S. 226).
+2) Aufgehoben durch § 39 lit. b des Gesetzes über die wirkungsorientierte
+Steuerung von Aufgaben und Finanzen (GAF) vom 11. Januar 2005, in Kraft
+seit 1. August 2005 (AGS 2005 S. 226).
+3) SAR 271.100
 
 11
 
@@ -571,18 +567,30 @@ zuständige Behörde dessen Beseitigung an.
 
 Waldgesetz
 
-Die Vollstreckung von Verfügungen oder vertraglichen Massnahmen
-richtet sich nach den Bestimmungen der Gesetzgebung über die Verwaltungsrechtspflege 1).
-
+Beschwerden gegen vorsorgliche Verfügungen kommt keine aufschiebende Wirkung zu. Vorbehalten bleibt eine gegenteilige Anordnung der
+Beschwerdeinstanz im Einzelfall.
+3
+Vorsorgliche Massnahmen bleiben bis zum rechtskräftigen Entscheid im
+ordentlichen Verfahren, das innert 30 Tagen nach Erlass der Verfügung
+einzuleiten ist, in Kraft.
 2
+
+F. Verwaltungszwang und Verwaltungsstrafe
+
+Verwaltungszwang
 
 Verwaltungsstrafe
 
-Verhältnis zum
-Verwaltungszwang
-
-Strafverfahren
-
+§ 35
+1
+Wird in Verletzung einer Vorschrift des Waldrechts des Bundes, des
+vorliegenden Gesetzes oder eines zugehörigen Ausführungserlasses oder
+in Missachtung einer auf eine solche Vorschrift gestützten Verfügung
+oder Entscheidung ein unrechtmässiger Zustand geschaffen, ordnet die
+zuständige Behörde dessen Beseitigung an.
+2
+Die Vollstreckung von Verfügungen oder vertraglichen Massnahmen
+richtet sich nach den Bestimmungen der Gesetzgebung über die Verwaltungsrechtspflege 1).
 § 36
 1
 Unter Vorbehalt der Strafbestimmungen des Bundesrechts (Art. 42, Art.
@@ -598,29 +606,13 @@ Erfolgt die Widerhandlung aus Gewinnsucht, ist das Gericht nicht an den
 Höchstbetrag der Busse gebunden.
 4
 An Stelle einer juristischen Person oder einer Kollektiv- oder Kommanditgesellschaft sind die natürlichen Personen strafbar, die für sie gehandelt
-haben oder hätten handeln sollen. Können diese nicht ohne unverhältnismässigen Untersuchungsaufwand festgestellt werden, wird die
-juristische Person oder die Gesellschaft zur Bezahlung der Busse verurteilt.
-5
-Die Verfolgungsverjährung beträgt fünf Jahre.
-6
-Im Übrigen finden die allgemeinen Bestimmungen des Schweizerischen
-Strafgesetzbuches 3) Anwendung.
-§ 37
-Die Verwaltungsstrafe wird allein oder zusammen mit Massnahmen des
-Verwaltungszwanges ausgesprochen.
-§ 38
-Für Untersuchung und Beurteilung von Übertretungstatbeständen dieses
-Gesetzes sind die strafrichterlichen Behörden zuständig.
-
-1
 
 1) SAR 271.100
-2) Fassung des Einleitungssatzes gemäss Ziffer I./19. der Übergangsverordnung
+2) Fassung des Einleitungssatzes gemäss Ziff. I./19. der Übergangsverordnung
 
 über die Umsetzung der neuen Bundesgestzgebung im Strafrecht und
 Strafprozessrecht vom 22. November 2006, in Kraft seit 1. Januar 2007 (AGS
 2006 S. 332).
-3) SR 311.0
 
 12
 
@@ -628,12 +620,27 @@ Waldgesetz
 
 931.100
 
+haben oder hätten handeln sollen. Können diese nicht ohne unverhältnismässigen Untersuchungsaufwand festgestellt werden, wird die
+juristische Person oder die Gesellschaft zur Bezahlung der Busse verurteilt.
+5
+Die Verfolgungsverjährung beträgt fünf Jahre.
+6
+Im Übrigen finden die allgemeinen Bestimmungen des Schweizerischen
+Strafgesetzbuches 1) Anwendung.
+§ 37
+Die Verwaltungsstrafe wird allein oder zusammen mit Massnahmen des Verhältnis zum
+VerwaltungsVerwaltungszwanges ausgesprochen.
+zwang
+§ 38
+Für Untersuchung und Beurteilung von Übertretungstatbeständen dieses Strafverfahren
+Gesetzes sind die strafrichterlichen Behörden zuständig.
 2
-Der Gemeinderat kann Bussen bis zu Fr. 500.– durch Strafbefehl aussprechen. Für das Verfahren gelten die Vorschriften der Gemeindegesetzgebung 1). Kommt eine Busse von über Fr. 500.– oder eine Haftstrafe in
+Der Gemeinderat kann Bussen bis zu Fr. 500.– durch Strafbefehl aussprechen. Für das Verfahren gelten die Vorschriften der Gemeindegesetzgebung 2). Kommt eine Busse von über Fr. 500.– oder eine Haftstrafe in
 Frage, erstattet der Gemeinderat beim Bezirksamt Strafanzeige.
 3
 Kanton und Gemeinden haben im Strafverfahren die Rechte einer Partei
 und können sich durch ihre Organe vertreten lassen.
+1
 
 G. Schluss- und Übergangsbestimmungen
 § 39
@@ -648,30 +655,12 @@ interessierte Gemeinwesen und in den Fällen von Absatz 1 lit. b die
 Empfängerin oder der Empfänger der Rodungsbewilligung.
 3
 Der Regierungsrat kann auf dem Verordnungsweg unter Vorbehalt der
-Genehmigung durch den Bundesrat gemäss Art. 962 ZGB 2) weitere
+Genehmigung durch den Bundesrat gemäss Art. 962 ZGB 3) weitere
 Anmerkungen im Grundbuch vorsehen.
-§ 40
-Dieses Gesetz wird nach der Annahme durch das Volk vom Regierungsrat Inkrafttreten
-in Kraft gesetzt.
-§ 41
-Der Grosse Rat ist ermächtigt, Bestimmungen dieses Gesetzes zu ändern Ausführung von
-oder zu ergänzen, soweit dies zur Ausführung des Waldrechts des Bundes Bundesrecht
-erforderlich ist und dabei keine erhebliche Entscheidungsfreiheit besteht.
-Im Übrigen sorgt der Regierungsrat für den Vollzug des Bundesrechtes.
-§ 42
-Aufhebung und
-Durch dieses Gesetz werden aufgehoben:
-Anpassung
-a) das Forstgesetz vom 29. Februar 1860 3);
-bisherigen Rechts
-b) das Gesetz über Beiträge an ausserordentliche Massnahmen bei
-Waldschäden vom 14. Januar 1986 4).
-1
 
-1) SAR 171.100; SAR 171.200
-2) SR 210
-3) AGS Bd. 1 S. 192 (SAR 931.300)
-4) AGS Bd. 12 S. 30; 1995 S. 146 (SAR 931.700)
+1) SR 311.0
+2) SAR 171.100; SAR 171.200
+3) SR 210
 
 13
 
@@ -679,13 +668,35 @@ Waldschäden vom 14. Januar 1986 4).
 
 Waldgesetz
 
-Das Gesetz über Raumplanung, Umweltschutz und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993 1) wird wie folgt geändert:
+Inkrafttreten
 
+§ 40
+Dieses Gesetz wird nach der Annahme durch das Volk vom Regierungsrat
+in Kraft gesetzt.
+
+Ausführung von
+Bundesrecht
+
+Aufhebung und
+Anpassung
+bisherigen Rechts
+
+§ 41
+Der Grosse Rat ist ermächtigt, Bestimmungen dieses Gesetzes zu ändern
+oder zu ergänzen, soweit dies zur Ausführung des Waldrechts des Bundes
+erforderlich ist und dabei keine erhebliche Entscheidungsfreiheit besteht.
+Im Übrigen sorgt der Regierungsrat für den Vollzug des Bundesrechtes.
+§ 42
+1
+Durch dieses Gesetz werden aufgehoben:
+a) das Forstgesetz vom 29. Februar 1860 1);
+b) das Gesetz über Beiträge an ausserordentliche Massnahmen bei
+Waldschäden vom 14. Januar 1986 2).
 2
-
+Das Gesetz über Raumplanung, Umweltschutz und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993 3) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 3
-Das Gesetz über die Ortsbürgergemeinden vom 19. Dezember 1978 2)
+Das Gesetz über die Ortsbürgergemeinden vom 19. Dezember 1978 4)
 wird wie folgt geändert:
 
 Text im betreffenden Erlass eingefügt.
@@ -699,10 +710,17 @@ Anwendung des neuen Rechts weitergeführt.
 
 Angenommen in der Volksabstimmung vom 23. November 1997.
 Vom Bund genehmigt am 27. November 1997.
-Inkrafttreten: 1. März 1999 3)
-
-1) AGS Bd. 14 S. 309, 454, 566 (SAR 713.100)
-2) AGS Bd. 10 S. 209 (SAR 171.200)
-3) RRB vom 16. Dezember 1998 (AGS 1999 S. 15).
+Inkrafttreten: 1. März 1999 5)
+1) AGS Bd. 1 S. 192 (SAR 931.300)
+2) AGS Bd. 12 S. 30; 1995 S. 146 (SAR 931.700)
+3) AGS Bd. 14 S. 309, 454, 566 (SAR 713.100)
+4) AGS Bd. 10 S. 209 (SAR 171.200)
+5) RRB vom 16. Dezember 1998 (AGS 1999 S. 15).
 
 14
+
+Waldgesetz
+
+931.100
+
+15
