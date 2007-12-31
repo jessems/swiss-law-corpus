@@ -4,8 +4,8 @@ sr: "734.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1185_1185_1185"
 title: "Ordinanza del 30 marzo 1994 concernente gli impianti elettrici a corrente debole (Ordinanza sulla corrente debole)"
 lang: "it"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1185_1185_1185/20000301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1185_1185_1185-20000301-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1185_1185_1185/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1185_1185_1185-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,19 +15,19 @@ concernente gli impianti elettrici a corrente debole
 734.1
 
 (Ordinanza sulla corrente debole)
-del 30 marzo 1994 (Stato 28 marzo 2000)
+del 30 marzo 1994 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
-visto l’articolo 3 della legge del 24 giugno 19021 concernente gli impianti elettrici a
-corrente forte e a corrente debole (LIE),2
+visto l’articolo 3 della legge del 24 giugno 19021 concernente gli impianti elettrici
+a corrente forte e a corrente debole (LIE),2
 ordina:
 
 Sezione 1: Disposizioni generali
 Art. 1
 
-Campo d'applicazione
+Campo d’applicazione
 
-1 La presente ordinanza disciplina lo stabilimento, l'esercizio e la manutenzione di
+1 La presente ordinanza disciplina lo stabilimento, l’esercizio e la manutenzione di
 
 impianti elettrici a corrente debole.
 2 Le disposizioni relative allo stabilimento si applicano agli impianti esistenti che:
@@ -38,30 +38,22 @@ vengono trasformati in modo radicale;
 
 b.
 
-vengono modificati in misura rilevante, se l'applicazione delle disposizioni
+vengono modificati in misura rilevante, se l’applicazione delle disposizioni
 non richiede un dispendio eccessivo e non pregiudica considerevolmente la
 sicurezza;
 
 c.
 
-rappresentano un pericolo incombente per l'uomo e l'ambiente oppure disturbano in misura notevole altri apparecchi elettrici.
+rappresentano un pericolo incombente per l’uomo e l’ambiente oppure
+disturbano in misura notevole altri apparecchi elettrici.
 
 2bis Non si applicano agli impianti militari né agli impianti della protezione civile.3
-3 Il
+3 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunica-
 
-Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle
-comunicazioni4 o, in casi di minore importanza, l'istanza di controllo (art. 21 LIE)
-può, su richiesta motivata, autorizzare deroghe a singole disposizioni della presente
-ordinanza, che possono essere osservate solo con grande difficoltà oppure ostacolano
-lo sviluppo tecnico o la protezione dell'ambiente.
-Art. 2
-
-Altre prescrizioni
-
-Salvo disposizioni contrarie della presente ordinanza, sono applicabili:
-a.
-
-l'ordinanza del 30 marzo 19945 sugli impianti elettrici a corrente forte;
+zioni4 (Dipartimento) o, in casi di minore importanza, l’istanza di controllo (art. 21
+LIE) può, su richiesta motivata, autorizzare deroghe a singole disposizioni della
+presente ordinanza, che possono essere osservate solo con grande difficoltà oppure
+ostacolano lo sviluppo tecnico o la protezione dell’ambiente.
 
 RU 1994 1185
 1
@@ -71,15 +63,22 @@ Nuovo testo giusta il n. I dell’O dell’8 dic. 1997 (RU 1998 54).
 3
 Introdotto dal n. I dell’O dell’8 dic. 1997 (RU 1998 54).
 4
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
-5
-RS 734.2
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
 
 1
 
 734.1
+Art. 2
 
 Energia
+
+Altre prescrizioni
+
+Salvo disposizioni contrarie della presente ordinanza, sono applicabili:
+a.
+
+l’ordinanza del 30 marzo 19945 sugli impianti elettrici a corrente forte;
 
 b.
 
@@ -91,10 +90,10 @@ l’ordinanza del 7 luglio 19337 su l’impianto, l’esercizio e la manutenzion
 delle installazioni elettriche delle ferrovie;
 
 d.8 l’ordinanza del 9 aprile 19979 sui prodotti elettrici a bassa tensione (OPBT);
+e.
+
 l’ordinanza del 6 settembre 198910 concernente gli impianti elettrici a bassa
 tensione (OIBT);
-
-e.
 
 Art. 3
 
@@ -104,64 +103,69 @@ Definizioni
 2 Detentore d’impianto: il detentore responsabile (proprietario, affittuario, locatario
 ecc.) di un impianto elettrico.
 3 Messa a terra d’esercizio: la messa a terra necessaria per l’esercizio di un impianto
+
 elettrico a corrente debole.
 4 Corto circuito verso terra: collegamento, dovuto a un difetto o a un arco, fra una
 
 parte d’impianto attiva del circuito elettrico d’esercizio e la terra o una parte messa a
 terra.
-5 Messa a terra: l’insieme degli elettrodi di terra e delle linee di messa a terra colle-
-
-gati tra di loro, comprese le condutture metalliche dell’acqua, le armature di fondazioni, le guaine metalliche di cavi, i conduttori di terra e altre condutture metalliche.
+5 Messa a terra: l’insieme degli elettrodi di terra e delle linee di messa a terra collegati tra di loro, comprese le condutture metalliche dell’acqua, le armature di fondazioni, le guaine metalliche di cavi, i conduttori di terra e altre condutture metalliche.
 6 Linea di messa a terra: la linea che stabilisce il collegamento diretto o indiretto tra
 
 le parti degli impianti da mettere a terra e gli elettrodi di terra.
 7 Impianto ad alta tensione: impianto elettrico la cui tensione nominale è superiore a
 
 1000 V tensione alternata o a 1500 V tensione continua.
-8 Zona d’alta tensione: la zona costituita dalla zona dell'officina e dalla zona di transizione.
+8 Zona d’alta tensione: la zona costituita dalla zona dell’officina e dalla zona di tran-
+
+sizione.
 9 Impianto a bassa tensione: impianto elettrico la cui tensione nominale non supera i
 
 1000 V tensione alternata o i 1500 V tensione continua.
-10 Impianto elettrico a corrente debole: impianto elettrico che, secondo l’articolo 2
 
-capoverso 1 della LIE, normalmente non produce correnti pericolose per le persone
-o per le cose. I cavi a fibre ottiche con guaine conduttrici di elettricità sono
-considerati impianti elettrici a corrente debole.11
-11 Impianto elettrico a corrente forte: impianto elettrico per la produzione, la trasformazione, la conversione, il trasporto, la distribuzione e l'utilizzazione dell'elettricità che, secondo l'articolo 2 capoverso 2 della LIE, è alimentato da correnti o nel
-
+5
 6
 7
 8
 9
 10
-11
 
 2
 
+RS 734.2
 RS 734.31
-[CS 4 880; RU 1957 635, 1989 1834 art. 42 n. 3, 1994 1199 art. 85. RU 1995 1024 art.
-58]
+[CS 4 880; RU 1957 635, 1989 1834 art. 42 n. 3, 1994 1199 art. 85. RU 1995 1024
+art. 58]
 Nuovo testo giusta il n. 2 dell’all. all’O del 9 apr. 1997 sui prodotti elettrici a bassa
 tensione (RS 734.26).
 RS 734.26
-RS 734.27
-Nuovo testo giusta il n. I dell’O dell’8 dic. 1997 (RU 1998 54).
+[RU 1989 1834, 1992 2499 art. 15 n. 1, 1997 1008 all. n.3, 1998 54 all. n. 4,
+1999 704 n. II 20, 2000 762 n. I 4. RU 2002 128 art. 43]. Vedi ora l’O del 7 nov. 2001
+concernente gli impianti elettrici a bassa tensione (RS 734.27).
 
 734.1
 
 Corrente debole
 
+10 Impianto elettrico a corrente debole: impianto elettrico che, secondo l’articolo 2
+
+capoverso 1 della LIE, normalmente non produce correnti pericolose per le persone o
+per le cose. I cavi a fibre ottiche con guaine conduttrici di elettricità sono considerati
+impianti elettrici a corrente debole.11
+11 Impianto elettrico a corrente forte: impianto elettrico per la produzione, la trasformazione, la conversione, il trasporto, la distribuzione e l’utilizzazione dell’elettricità che, secondo l’articolo 2 capoverso 2 della LIE, è alimentato da correnti o nel
 quale si verificano, in caso di perturbazioni prevedibili, correnti che possono mettere
 in pericolo le persone o provocano danni alle cose.
+
 Art. 4
 
 Sicurezza
 
-1 Lo stabilimento, la modificazione, la manutenzione e il controllo degli impianti elettrici a
+1 Lo stabilimento, la modificazione, la manutenzione e il controllo degli impianti
 
-corrente debole e dei dispositivi elettrici ad essi allacciati devono essere effettuati
-conformemente alle prescrizioni della presente ordinanza. Nei casi in cui l’ordinanza non
-contiene disposizioni si applicano le regole riconosciute della tecnica.
+elettrici a corrente debole e dei dispositivi elettrici ad essi allacciati devono essere
+effettuati conformemente alle prescrizioni della presente ordinanza. Nei casi in cui
+l’ordinanza non contiene disposizioni si applicano le regole riconosciute della
+tecnica.
 2 Per regole riconosciute della tecnica si intendono in particolare le norme della
 
 CEI12 e del CENELEC13. In mancanza di norme armonizzate a livello internazionale
@@ -178,40 +182,29 @@ Protezione contro le perturbazioni
 devono disturbare in maniera inammissibile, in nessuna condizione d’esercizio, altri
 impianti e dispositivi elettrici utilizzati appropriatamente, se ciò non richiede un
 onere eccessivo.
-2 Gli impianti elettrici a corrente debole e i dispositivi elettrici ad essi allacciati uti-
-
-lizzati appropriatamente non devono essere disturbati in maniera inammissibile, in
-nessuna condizione d'esercizio, da altri impianti e dispositivi elettrici, se ciò non richiede un onere eccessivo.
+2 Gli impianti elettrici a corrente debole e i dispositivi elettrici ad essi allacciati utilizzati appropriatamente non devono essere disturbati in maniera inammissibile, in
+nessuna condizione d’esercizio, da altri impianti e dispositivi elettrici, se ciò non
+richiede un onere eccessivo.
 3 Chi intende stabilire, esercitare o modificare impianti elettrici a corrente debole che
 
 potrebbero perturbare o mettere in pericolo altri impianti elettrici deve informare per
 tempo e per iscritto i detentori degli altri impianti, affinché possano essere adottate le
 misure di protezione necessarie.
-4 Se, nonostante l'osservanza delle regole riconosciute della tecnica, si verificano
 
-perturbazioni inammissibili che si possono eliminare solo con un onere elevato, gli
-interessati cercano di accordarsi. Se non pervengono a un accordo, decide il Dipartimento federale dei trasporti, delle comunicazioni e delle energie. Esso consulta
-prima le istanze di controllo interessate.
-5 Per la compatibilità elettromagnetica vigono le disposizioni dell'ordinanza del 9
-aprile 199717 sulla compatibilità elettromagnetica.18
-
+11
 12
 13
 14
 15
 16
-17
-18
 
+Nuovo testo giusta il n. I dell’O dell’8 dic. 1997 (RU 1998 54).
 Commissione elettrotecnica internazionale.
 Comitato europeo di normalizzazione elettrotecnica.
 L’elenco dei titoli delle norme e i relativi testi possono essere richiesti al Centro
 informativo svizzero per norme tecniche (switec), Mühlebachstrasse 54, 8008 Zurigo.
 Nuovo testo giusta il n. I dell’O dell’8 dic. 1997 (RU 1998 54).
 Nuovo testo giusta il n. I dell’O dell’8 dic. 1997 (RU 1998 54).
-RS 734.5
-Introdotto dal n. 1 dell'all. all'O del 9 apr. 1997 sulla compatibilità elettromagnetica (RS
-734.5).
 
 3
 
@@ -219,13 +212,21 @@ Introdotto dal n. 1 dell'all. all'O del 9 apr. 1997 sulla compatibilità elettro
 
 Energia
 
+4 Se, nonostante l’osservanza delle regole riconosciute della tecnica, si verificano
+
+perturbazioni inammissibili che si possono eliminare solo con un onere elevato, gli
+interessati cercano di accordarsi. Se non pervengono a un accordo, decide il Dipartimento. Esso consulta prima le istanze di controllo interessate.
+5 Per
+
+la compatibilità elettromagnetica vigono le disposizioni dell’ordinanza del
+9 aprile 199717 sulla compatibilità elettromagnetica.18
+
 Art. 6
 
 Protezione contro gli incendi
 
-1 Lo
+1 Lo stabilimento, la modificazione, l’esercizio e la manutenzione degli impianti
 
-stabilimento, la modificazione, l’esercizio e la manutenzione degli impianti
 elettrici a corrente debole devono essere effettuati in modo che
 a.
 
@@ -262,11 +263,32 @@ Protezione del paesaggio e dell’ambiente
 elettrici a corrente debole si devono osservare le prescrizioni determinanti sulla
 protezione della natura e del paesaggio come pure sulla protezione delle acque,
 dell’ambiente e del paesaggio.
-2 Se i dispositivi elettrici contengono liquidi che possono inquinare le acque, si de-
+2 Se i dispositivi elettrici contengono liquidi che possono inquinare le acque, si
 
-vono osservare le regole della tecnica in particolare le raccomandazioni tecniche
-dell'Unione delle centrali svizzere di elettricità (UCS) sulla protezione delle acque
-durante la costruzione e l'esercizio di impianti elettrici21.
+devono osservare le regole della tecnica in particolare le raccomandazioni tecniche
+dell’Unione delle centrali svizzere di elettricità (UCS) sulla protezione delle acque
+durante la costruzione e l’esercizio di impianti elettrici21.
+
+17
+18
+19
+20
+21
+
+4
+
+RS 734.5
+Introdotto dal n. 1 dell’all. all’O del 9 apr. 1997 sulla compatibilità elettromagnetica
+(RS 734.5).
+Ottenibili presso: Associazione delle assicurazioni cantonali contro gli incendi,
+Bundesgasse 20, 3011 Berna.
+Introdotto dal n. I dell’O dell’8 dic. 1997 (RU 1998 54).
+Ottenibili presso: Unione delle centrali svizzere di elettricità (UCS), Zurigo
+
+734.1
+
+Corrente debole
+
 Art. 822
 
 Piani generali e obbligo di informazione
@@ -276,31 +298,10 @@ Piani generali e obbligo di informazione
 loro impianti e li aggiornano costantemente. Non sono richiesti piani generali per gli
 impianti elettrici a corrente debole situati in edifici, a meno che si trovino in zone
 con pericolo di esplosione.
-2 I piani generali devono permettere la valutazione globale di un impianto ed
-evidenziare in particolare gli incontri con altre linee e infrastrutture (prossimità,
-incroci e parallelismi).
-3 Devono essere esibiti all’istanza di controllo e resi accessibili a terzi che provano
-
-di avere un interesse motivato.
-
-19
-20
-21
-22
-
-4
-
-Ottenibili presso: Associazione delle assicurazioni cantonali contro gli incendi,
-Bundesgasse 20, 3011 Berna.
-Introdotto dal n. I dell’O dell’8 dic. 1997 (RU 1998 54).
-Ottenibili presso: Unione delle centrali svizzere di elettricità (UCS), Zurigo
-Nuovo testo giusta il n. I dell’O dell’8 dic. 1997 (RU 1998 54). Vedi anche le disp. fin. di
-detta modificazione alla fine del presente testo.
-
-734.1
-
-Corrente debole
-
+2 I piani generali devono permettere la valutazione globale di un impianto ed evidenziare in particolare gli incontri con altre linee e infrastrutture (prossimità, incroci e
+parallelismi).
+3 Devono essere esibiti all’istanza di controllo e resi accessibili a terzi che provano di
+avere un interesse motivato.
 4 I piani generali devono essere conservati sino alla rimozione dell’impianto. Questo
 
 vale anche per gli impianti che cessano l’esercizio.
@@ -310,9 +311,10 @@ Art. 8a23
 
 Obbligo d’approvazione
 
-1 Prima dello stabilimento dell’impianto, occorre sottoporre all’approvazione del-
+1 Prima
 
-l’istanza di controllo la documentazione relativa ai piani per:
+dello stabilimento dell’impianto, occorre sottoporre all’approvazione
+dell’istanza di controllo la documentazione relativa ai piani per:
 a.
 
 impianti elettrici a corrente debole, per i quali sono superate le tensioni
@@ -321,8 +323,7 @@ ammesse conformemente all’articolo 10;
 b.
 
 impianti elettrici a corrente debole in zone di linee elettriche a corrente forte
-con corrente unipolare di corto circuito verso terra >3 kA o di linee di
-contatto con correnti di trazione >1,6 kA per binario elettrificato;
+con corrente unipolare di corto circuito verso terra >3 kA o di linee di contatto con correnti di trazione >1,6 kA per binario elettrificato;
 
 c.
 
@@ -337,18 +338,40 @@ sia inferiore a 20 m rispettivamente 10 m;
 
 e.
 
-impianti elettrici a corrente debole stabiliti in zone con pericolo di
-esplosione;
+impianti elettrici a corrente debole stabiliti in zone con pericolo di esplosione;
 
 f.24 impianti elettrici a corrente debole, sempreché si tratti di impianti situati in
 zone potette secondo il diritto federale o cantonale.
 2 La procedura d’approvazione è retta dall’ordinanza del 26 giugno 199125 sulla
 procedura d’approvazione dei progetti d’impianti a corrente forte.
+
+22
+23
+24
+25
+
+Nuovo testo giusta il n. I dell’O dell’8 dic. 1997 (RU 1998 54). Vedi anche le disp. fin. di
+detta modificazione alla fine del presente testo.
+Introdotto dal n. I dell’O dell’8 dic. 1997 (RU 1998 54). Vedi anche le disp. fin. di detta
+modificazione alla fine del presente testo.
+Introdotta dall’art. 19 n. 1 dell’O del 2 feb. 2000 sulla procedura d’approvazione dei piani
+di impianti elettrici (RS 734.25).
+[RU 1991 1476, 1992 2499 art. 15 n. 2, 1997 1016 all. n. 4, 1998 54 all. n. 3,
+1999 704 II 19 754 all. n. 2. RU 2000 734 art. 18]. Vedi ora l’O del 2 feb. 2000
+(RS 734.25).
+
+5
+
+734.1
+
+Energia
+
 3 I detentori di impianti a corrente forte sono obbligati a mettere gratuitamente a
 
 disposizione le informazioni necessarie all’allestimento della documentazione dei
 piani.
 4 L’istanza di controllo designa i documenti da inoltrare per l’approvazione degli
+
 impianti.
 
 Sezione 2: Sicurezza delle persone e degli impianti
@@ -358,24 +381,6 @@ Misure di protezione particolari
 
 Al fine di evitare pericoli e danni si devono adottare misure speciali, in particolare se
 si tratta degli impianti seguenti:
-
-23
-24
-25
-
-Introdotto dal n. I dell’O dell’8 dic. 1997 (RU 1998 54). Vedi anche le disp. fin. di detta
-modificazione alla fine del presente testo.
-Introdotta dall'art. 19 n. 1 dell'O del 2 feb. 2000 sulla procedura d’approvazione dei piani
-di impianti elettrici (RS 734.25).
-[RU 1991 1476, 1992 2499 art. 15 n. 2, 1997 1016 all. n. 4, 1998 54 all. n. 3, 1999 704 II
-19 754 all. n. 2. RU 2000 734 art. 18]. Vedi ora l'O del 2 feb. 2000 (RS 734.25).
-
-5
-
-734.1
-
-Energia
-
 a.
 
 linee e parti d’impianto ad esse allacciate, contro le sovratensioni indotte da
@@ -390,14 +395,13 @@ limite secondo l’articolo 10;
 
 c.
 
-linee aeree e parti d’impianto ad esse allacciate, contro le sovratensioni atmosferiche e le sovraintensità di corrente;
+linee aeree e parti d’impianto ad esse allacciate, contro le sovratensioni
+atmosferiche e le sovraintensità di corrente;
 
 d.
 
-linee sotterranee e parti d'impianto ad esse allacciate se si trovano in regioni
-particolarmente esposte ai fulmini o se le condizioni geologiche sono
-sfavorevoli, contro le sovratensioni atmosferiche e le sovraintensità di
-corrente;
+linee sotterranee e parti d’impianto ad esse allacciate se si trovano in regioni
+particolarmente esposte ai fulmini o se le condizioni geologiche sono sfavorevoli, contro le sovratensioni atmosferiche e le sovraintensità di corrente;
 
 e.
 
@@ -406,8 +410,8 @@ delle scariche di fulmini;
 
 f.
 
-linee e parti d'impianto ad esse allacciate che si trovano, nelle zone in cui
-sussiste il pericolo d'esplosione e d'incendio.
+linee e parti d’impianto ad esse allacciate che si trovano, nelle zone in cui
+sussiste il pericolo d’esplosione e d’incendio.
 
 Art. 10
 
@@ -415,44 +419,38 @@ Tensioni perturbatrici ammesse
 
 1 Per le parti di un impianto elettrico a corrente debole esposte ai contatti, i valori
 
-limite per le tensioni secondo l'articolo 54 dell'ordinanza del 30 marzo 199426 sugli
+limite per le tensioni secondo l’articolo 54 dell’ordinanza del 30 marzo 199426 sugli
 impianti a corrente forte non devono essere superati.
 2 La tensione fra la terra e le parti di un impianto elettrico a corrente debole protette
 
-contro i contatti non deve superare 500 V effettivi in caso di corto circuito verso
-terra unipolare in un impianto ad alta tensione o su un elettrodo d'alta tensione.
+contro i contatti non deve superare 500 V effettivi in caso di corto circuito verso terra
+unipolare in un impianto ad alta tensione o su un elettrodo d’alta tensione.
 3 In caso di influsso prolungato, il valore limite ammesso per queste tensioni pertur-
 
 batrici è di 60 V effettivi.
-Art. 11
-
-Misure da adottare nella zona degli impianti a bassa tensione
-
-1 La
-
-rigidità dielettrica della protezione contro i contatti risp. la separazione
-galvanica fra gli impianti a bassa tensione e gli impianti elettrici a corrente debole
-deve corrispondere alle regole riconosciute della tecnica, ma almeno a 1, 3 volte la
-tensione massima possibile.
-
-2 Se gli impianti elettrici a corrente debole incontrano impianti elettrici a bassa
-tensione negli edifici, la sicurezza elettrica è disciplinata dalle prescrizioni tecniche
-di cui all’articolo 5 dell’ordinanza del 6 settembre 198927 concernente gli impianti
-elettrici a bassa tensione.28
 
 26
-27
-28
 
 6
 
 RS 734.2
-RS 734.27
-Introdotto dal n. I dell’O dell’8 dic. 1997 (RU 1998 54).
 
 734.1
 
 Corrente debole
+
+Art. 11
+
+Misure da adottare nella zona degli impianti a bassa tensione
+
+1 La rigidità dielettrica della protezione contro i contatti risp. la separazione galva-
+
+nica fra gli impianti a bassa tensione e gli impianti elettrici a corrente debole deve
+corrispondere alle regole riconosciute della tecnica, ma almeno a 1, 3 volte la tensione massima possibile.
+2 Se gli impianti elettrici a corrente debole incontrano impianti elettrici a bassa
+tensione negli edifici, la sicurezza elettrica è disciplinata dalle prescrizioni tecniche
+di cui all’articolo 5 dell’ordinanza del 6 settembre 198927 concernente gli impianti
+elettrici a bassa tensione.28
 
 Art. 12
 
@@ -460,55 +458,44 @@ Misure da adottare nella zona degli impianti ad alta tensione
 
 1 Se le tensioni perturbatrici di cui all’articolo 10 vengono superate, le parti esposte
 
-devono essere isolate dai loro dintorni per una tensione di prova equivalente a 1,3
-volte la tensione massima possibile.
+devono essere isolate dai loro dintorni per una tensione di prova equivalente a
+1,3 volte la tensione massima possibile.
 2 Se, a causa delle caratteristiche degli impianti elettrici a corrente debole (esten-
 
 sione, insufficiente chiarezza dell’insieme), si deve presupporre che la resistenza
-d'isolazione non può essere costantemente mantenuta si deve dotare l'impianto di una
-separazione galvanica con una rigidità dielettrica adeguata. La messa a terra
-d'esercizio dell'impianto elettrico a corrente debole deve essere allacciata alla messa
-a terra dell'impianto.
+d’isolazione non può essere costantemente mantenuta si deve dotare l’impianto di
+una separazione galvanica con una rigidità dielettrica adeguata. La messa a terra
+d’esercizio dell’impianto elettrico a corrente debole deve essere allacciata alla messa
+a terra dell’impianto.
 3 La guaina metallica di un cavo a corrente debole può essere collegata alla messa a
 
-terra dell'impianto, se i valori limite secondo l'articolo 10 non vengono superati.
+terra dell’impianto, se i valori limite secondo l’articolo 10 non vengono superati.
 4 Nella zona ad alta tensione le linee elettriche a corrente debole devono essere posa-
 
 te sotto terra.
-5 Le linee elettriche a corrente debole e i loro dispositivi di protezione contro le so-
+5 Le linee elettriche a corrente debole e i loro dispositivi di protezione contro le
 
-vratensioni possono essere messi a terra solo se i valori limite fissati nell'articolo 10
-non vengono superati o le parti da mettere a terra sono disposte dopo la separazione
-galvanica.
+sovratensioni possono essere messi a terra solo se i valori limite fissati nell’articolo 10 non vengono superati o le parti da mettere a terra sono disposte dopo la separazione galvanica.
 Art. 13
 
 Misure da adottare contro le sovratensioni atmosferiche
 
-1 La protezione delle linee e degli impianti elettrici a corrente debole contro gli in-
+1 La protezione delle linee e degli impianti elettrici a corrente debole contro gli
 
-flussi atmosferici secondo l'articolo 9 deve essere assicurata per mezzo di un collegamento equipotenziale con collegamenti galvanici fissi risp. elementi di protezione
+influssi atmosferici secondo l’articolo 9 deve essere assicurata per mezzo di un collegamento equipotenziale con collegamenti galvanici fissi risp. elementi di protezione
 contro le sovratensioni.
 2 I dispositivi di protezione devono essere costruiti o disposti in maniera tale da
 
-proteggere nel miglior modo possibile le persone e le cose e da non metterle in pericolo quando essi entrano in funzione. Essi devono essere montati in modo che i rischi d'incendio siano nei limiti del possibile esclusi.
+proteggere nel miglior modo possibile le persone e le cose e da non metterle in pericolo quando essi entrano in funzione. Essi devono essere montati in modo che i
+rischi d’incendio siano nei limiti del possibile esclusi.
+27
 
-Sezione 3: Prevenzione degli infortuni
-Art. 14
+28
 
-Principio
-
-Salvo disposizioni contrarie della presente sezione, è applicabile l'ordinanza del
-19 dicembre 198329 sulla prevenzione degli infortuni e delle malattie professionali.
-Art. 15
-
-Protezione contro i contatti
-
-I detentori di impianti elettrici a corrente debole provvedono affinché le parti sotto
-tensione degli impianti e dei dispositivi elettrici ad essi allacciati, che sono accessibili a persone non informate del pericolo, non possano essere toccate, nemmeno ac-
-
-29
-
-RS 832.30
+[RU 1989 1834, 1992 2499 art. 15 n. 1, 1997 1008 all. n.3, 1998 54 all. n. 4,
+1999 704 n. II 20, 2000 762 n. I 4. RU 2002 128 art. 43]. Vedi ora l’O del 7 nov. 2001
+concernente gli impianti elettrici a bassa tensione (RS 734.27).
+Introdotto dal n. I dell’O dell’8 dic. 1997 (RU 1998 54).
 
 7
 
@@ -516,7 +503,20 @@ RS 832.30
 
 Energia
 
-cidentalmente, in modo diretto o indiretto (p. es. con utensili e apparecchi di uso
+Sezione 3: Prevenzione degli infortuni
+Art. 14
+
+Principio
+
+Salvo disposizioni contrarie della presente sezione, è applicabile l’ordinanza del
+19 dicembre 198329 sulla prevenzione degli infortuni e delle malattie professionali.
+Art. 15
+
+Protezione contro i contatti
+
+I detentori di impianti elettrici a corrente debole provvedono affinché le parti sotto
+tensione degli impianti e dei dispositivi elettrici ad essi allacciati, che sono accessibili a persone non informate del pericolo, non possano essere toccate, nemmeno
+accidentalmente, in modo diretto o indiretto (p. es. con utensili e apparecchi di uso
 comune).
 
 Sezione 4: Messa a terra e collegamento equipotenziale
@@ -534,8 +534,8 @@ Collegamento equipotenziale
 
 devono essere connessi a bassa impedenza al collegamento equipotenziale dell’edificio.
 2 Se all’interno dell’edificio non vi sono collegamenti equipotenziali, la protezione
-delle persone deve essere assicurata mediante altre misure.
 
+delle persone deve essere assicurata mediante altre misure.
 Art. 18
 
 Messa a terra di dispositivi di protezione contro le sovratensioni
@@ -546,8 +546,19 @@ devono essere messi a terra per la via più breve e connessi al collegamento equ
 metalliche che si possono toccare.
 2 In caso di linee introdotte negli edifici per via aerea, la messa a terra avviene per
 
-mezzo di condutture metalliche dell'acqua o del riscaldamento. Quando queste mancano bisogna posare conduttori di terra speciali. Le linee e i conduttori di terra devono essere parte integrante del collegamento equipotenziale. Il conduttore di terra
+mezzo di condutture metalliche dell’acqua o del riscaldamento. Quando queste mancano bisogna posare conduttori di terra speciali. Le linee e i conduttori di terra devono essere parte integrante del collegamento equipotenziale. Il conduttore di terra
 deve avere almeno una sezione di 6 mm2 di un conduttore di rame.
+
+29
+
+8
+
+RS 832.30
+
+734.1
+
+Corrente debole
+
 3 In caso di passaggio da linee aeree a cavi sotterranei si devono intercalare fra i
 
 conduttori e le guaine metalliche dei cavi, mediante collegamenti per quanto possibile corti, dispositivi di protezione contro le sovratensioni. Se le guaine metalliche
@@ -559,16 +570,9 @@ elettrodi di terra. Il conduttore di terra sotterraneo deve avere almeno una sez
 zione contro le sovratensioni devono essere messi a terra in modo analogo al capoverso 3 mediante il collegamento equipotenziale e la guaina metallica dei cavi. Il
 conduttore di terra che porta al collegamento equipotenziale deve avere almeno una
 sezione di 2,5 mm2 di un conduttore di rame.
-5 Nelle zone in cui sussiste il pericolo d'esplosione, il conduttore di terra deve avere
+5 Nelle zone in cui sussiste il pericolo d’esplosione, il conduttore di terra deve avere
 
 almeno una sezione di 10 mm2 di un conduttore di rame.
-
-8
-
-734.1
-
-Corrente debole
-
 Art. 19
 
 Elettrodi di terra
@@ -582,24 +586,38 @@ filo tondo lungo da 10 a 15 m. Essi devono essere posati a una profondità di al
 70 cm e, per quanto possibile, in un terreno permanentemente umido; inoltre devono
 essere connessi a un collegamento equipotenziale. Per il resto sono applicabili le
 direttive ASE sugli impianti di parafulmini30.
-3 ... 31
+3 ...31
 
 Art. 20
 
-Messa a terra d'esercizio
+Messa a terra d’esercizio
 
-1 La messa a terra d'esercizio serve alla messa a terra e al funzionamento del co-
+1 La messa a terra d’esercizio serve alla messa a terra e al funzionamento del coman-
 
-mando di impianti elettrici a corrente debole.
-2 Il tracciato e le dimensioni della messa a terra d'esercizio devono essere stabiliti in
+do di impianti elettrici a corrente debole.
+2 Il tracciato e le dimensioni della messa a terra d’esercizio devono essere stabiliti in
 
-base alle esigenze d'esercizio e alle correnti di compensazione nell'edificio.
-3 La messa a terra d'esercizio deve essere connessa al collegamento equipotenziale
+base alle esigenze d’esercizio e alle correnti di compensazione nell’edificio.
+3 La messa a terra d’esercizio deve essere connessa al collegamento equipotenziale
 
-dell'edificio.
-4 La messa a terra d'esercizio non può essere allacciata alle discese dell'impianto
+dell’edificio.
+4 La messa a terra d’esercizio non può essere allacciata alle discese dell’impianto
 
-esterno di parafulmini. Essa può però essere allacciata ai conduttori (p. es. condutture dell'acqua e del riscaldamento) se questi sono connessi al collegamento equipotenziale dell'edificio.
+esterno di parafulmini. Essa può però essere allacciata ai conduttori (p. es. condutture
+dell’acqua e del riscaldamento) se questi sono connessi al collegamento equipotenziale dell’edificio.
+
+30
+31
+
+Ottenibili presso: Associazione svizzera degli elettricisti (ASE), 8320 Fehraltorf
+Abrogato dal n. I dell’O dell’8 dic. 1997 (RU 1998 54).
+
+9
+
+734.1
+
+Energia
+
 Art. 2132
 
 Sezione 5: Controllo e manutenzione
@@ -607,15 +625,11 @@ Art. 22
 
 Obbligo di controllo
 
-1 I detentori d'impianti devono assicurare costantemente la manutenzione e periodi-
+1 I detentori d’impianti devono assicurare costantemente la manutenzione e periodi-
 
 camente la pulizia e il controllo dei loro impianti elettrici a corrente debole oppure
 devono affidare questi lavori a terzi.
 2 In particolare si deve controllare se:
-
-30
-31
-32
 
 a.
 
@@ -627,22 +641,12 @@ i dispositivi di protezione sono efficienti;
 
 c.
 
-nella zona degli impianti presentano modificazioni che potrebbero
-pregiudicare la sicurezza;
-
-Ottenibili presso: Associazione svizzera degli elettricisti (ASE), 8320 Fehraltorf
-Abrogato dal n. I dell’O dell’8 dic. 1997 (RU 1998 54).
-Abrogato dal n. I dell’O dell’8 dic. 1997 (RU 1998 54).
-
-9
-
-734.1
-
-Energia
+nella zona degli impianti presentano modificazioni che potrebbero pregiudicare la sicurezza;
 
 d.
 
-gli schemi degli impianti, i contrassegni e le iscrizioni sono disponibili e aggiornati.
+gli schemi degli impianti, i contrassegni e le iscrizioni sono disponibili e
+aggiornati.
 
 3 I danni e i difetti devono essere eliminati conformemente alla situazione. In caso di
 
@@ -670,8 +674,7 @@ i piani generali siano aggiornati.
 
 a.
 
-l’Ufficio federale dei trasporti per gli impianti elettrici a corrente debole
-delle ferrovie e delle funicolari nonché degli impianti e veicoli filoviari;
+l’Ufficio federale dei trasporti per gli impianti elettrici a corrente debole delle ferrovie e delle funicolari nonché degli impianti e veicoli filoviari;
 
 b.
 
@@ -682,34 +685,37 @@ Art. 23
 
 Controlli periodici
 
-1 I detentori fissano la periodicità dei controlli per ogni parte dell'impianto. Essi ten-
+1 I detentori fissano la periodicità dei controlli per ogni parte dell’impianto. Essi ten-
 
-gono conto delle condizioni esterne, del tipo d'impianto e della sollecitazione elettrica.
+gono conto delle condizioni esterne, del tipo d’impianto e della sollecitazione elettrica.
+
+32
+33
+
+10
+
+Abrogato dal n. I dell’O dell’8 dic. 1997 (RU 1998 54).
+Introdotto dal n. I dell’O dell’8 dic. 1997 (RU 1998 54).
+
+734.1
+
+Corrente debole
+
 2 I controlli non devono essere effettuati a intervalli di oltre 10 anni. Gli uffici di
 
 controllo possono accordare eccezionalmente un periodo più lungo per singole parti
-dell'impianto se lo stato della tecnica lo permette e la sicurezza non viene pregiudicata.
+dell’impianto se lo stato della tecnica lo permette e la sicurezza non viene pregiudicata.
 Art. 24
 
 Rapporto di controllo
 
 1 I detentori di impianti allestiscono un rapporto per ogni controllo effettuato. Essi
 
-controllano l'impianto conformemente all'articolo 22 e stabiliscono come ed entro
+controllano l’impianto conformemente all’articolo 22 e stabiliscono come ed entro
 quale data i difetti devono essere eliminati.
 2 Si devono conservare i rapporti durante almeno due periodi di controlli e presen-
 
-tarli su richiesta all'ufficio di controllo.
-
-33
-
-10
-
-Introdotto dal n. I dell’O dell’8 dic. 1997 (RU 1998 54).
-
-734.1
-
-Corrente debole
+tarli su richiesta all’ufficio di controllo.
 
 Sezione 6:34 Emolumenti
 Art. 24a
@@ -718,38 +724,18 @@ Art. 24a
 istanze di controllo riscuotono emolumenti per l’approvazione di impianti
 elettrici a corrente debole nonché per le attività svolte nell’ambito del controllo degli
 impianti elettrici a corrente debole.
+
 2 Gli emolumenti sono fissati sulla base della sezione 2 dell’ordinanza del 7 dicem-
 
 bre 199235 sull’Ispettorato federale degli impianti a corrente forte e dell’ordinanza
 del 1° luglio 198736 sugli emolumenti dell’UFT.
 
-Sezione 7: 37 Disposizioni finali
+Sezione 7:37 Disposizioni finali
 Art. 25
 
 Abrogazione del diritto previgente
 
 Sono abrogate:
-a.
-
-l'ordinanza del 5 aprile 197838 sulla corrente debole;
-
-b.
-
-l'ordinanza del 1° maggio 197939 relativa alla protezione contro le perturbazioni elettromagnetiche.
-
-Art. 26
-
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° giugno 1994.
-
-Disposizioni finali della modificazione dell’8 dicembre 199740
-1 I piani generali di cui all’articolo 8 capoverso 1 devono essere allestiti entro due
-anni dall’entrata in vigore della presente modifica.
-2 Gli impianti elettrici a corrente debole di cui all’articolo 8a capoverso 1 che sono
-
-in costruzione al momento dell’entrata in vigore della presente modifica devono
-essere notificati senza indugio all’istanza di controllo.
 
 34
 35
@@ -757,21 +743,39 @@ essere notificati senza indugio all’istanza di controllo.
 37
 38
 39
-40
+
+a.
+
+l’ordinanza del 5 aprile 197838 sulla corrente debole;
+
+b.
+
+l’ordinanza del 1° maggio 197939 relativa alla protezione contro le perturbazioni elettromagnetiche.
 
 Introdotta dal n. I dell’O dell’8 dic. 1997 (RU 1998 54).
 RS 734.24
 [RU 1987 1052 1795, 1992 573 art. 25 cpv. 3, 1993 1375 art. 7 2599, 1996 146 I 3 470
-art. 55 cpv. 3. RU 1999 754 all. n. 1]. Vedi ora l'O del 25 nov. 1998 (RS 742.102).
+art. 55 cpv. 3. RU 1999 754 all. n. 1]. Vedi ora l’O del 25 nov. 1998 (RS 742.102).
 Originaria sez. 6
 [RU 1978 375 758, 1985 35, 1993 901 all. n. 12]
 [RU 1980 383]
-RU 1998 54
 
 11
 
 734.1
+Art. 26
+
+Energia
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° giugno 1994.
+
+Disposizioni finali della modificazione dell’8 dicembre 199740
+
+40
 
 12
 
-Energia
+RU 1998 54. Abrogate dal n. IV 22 dell’O del 22 ago. 2007 concernente l’aggiornamento
+formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
