@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "224.1"
 title: "Loi d'introduction des titres huitième et huitième bis du code des obligations (bail à loyer et bail à ferme)"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/62490/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/62491/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11812"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ et huitième bis du code des obligations
 
 Etat au
 er
-1 janvier 2007
+1 janvier 2008
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale du 15 décembre 19891) modifiant le code des obligations (bail
@@ -36,9 +36,9 @@ Autorité de conciliation
 Section 1: Organisation
 Constitution
 
-Article premier 1L'autorité de conciliation prévue par les dispositions du code
-des obligations en matière de bail à loyer et de bail à ferme est constituée sous
-la forme de deux autorités régionales ayant leur siège:
+Article premier3) 1L'autorité de conciliation prévue par les dispositions du
+code des obligations en matière de bail à loyer et de bail à ferme est
+constituée sous la forme de deux autorités régionales ayant leur siège:
 – l'une à Neuchâtel, pour les districts de Neuchâtel, de Boudry, du Val-deTravers et du Val-de-Ruz;
 – l'autre à La Chaux-de-Fonds, pour les districts de La Chaux-de-Fonds et du
 Locle.
@@ -48,16 +48,30 @@ Les deux autorités peuvent toutefois siéger en dehors de Neuchâtel et de La
 Chaux-de-Fonds.
 3
 
-Elles ont un président neutre commun, et comprennent en outre un
+Elles sont présidées par un président et comprennent en outre un
 représentant des bailleurs et un représentant des locataires.
-Président
+Présidents
 
-Art. 2 1Le président des autorités régionales de conciliation appartient au
-pouvoir judiciaire.
+Art. 24) 1Les présidents des autorités régionales de conciliation appartiennent
+au pouvoir judiciaire.
 2
 
-Il est élu par le Grand Conseil, avec son suppléant, conformément à la loi
-d'organisation judiciaire neuchâteloise (OJN), du 27 juin 19793).
+La présidence des autorités régionales de conciliation représente l'équivalent
+d'un poste et demi.
+
+FO 1993 No 51
+1)
+RS 220
+2)
+RS 213.11
+3)
+Teneur selon L du 30 janvier 2007 (FO 2007 N° 11) avec effet au 1er janvier 2008
+4)
+Teneur selon L du 30 janvier 2007 (FO 2007 N° 11) avec effet au 1er janvier 2008
+
+1
+
+224.1
 Représentants des Art. 3 1Le Conseil d'Etat nomme pour chaque
 bailleurs et des
 conciliation, après consultation des associations
@@ -67,17 +81,6 @@ autorité régionale de
 ou des groupements
 professionnels intéressés, les représentants des bailleurs et des locataires.
 
-FO 1993 No 51
-1)
-RS 220
-2)
-RS 213.11
-3)
-RSN 161.1
-
-1
-
-224.1
 2
 
 Il en détermine le nombre et tient compte d'une représentation équitable des
@@ -89,7 +92,7 @@ période de fonction judiciaire. Ils ont droit aux indemnités fixées par le Co
 d'Etat.
 Eligibilité
 
-Art. 3a4) Peuvent être nommées en qualité de représentants des bailleurs et
+Art. 3a5) Peuvent être nommées en qualité de représentants des bailleurs et
 des locataires les personnes:
 a) de nationalité suisse ou au bénéfice d'une autorisation d'établissement en
 vertu de la législation fédérale et qui sont domiciliées dans le canton depuis
@@ -140,21 +143,19 @@ La requête est adressée à l'autorité de conciliation.
 
 Elle est introductive d'instance.
 
-Citation
-
-Art. 85) 1Aussitôt qu'il est en possession de la requête, le président la notifie
-au défendeur, désigne le représentant des bailleurs et le représentant des
-locataires appelés à siéger avec lui et cite les parties à une audience. Il les
-invite à produire toutes les pièces dont elles entendent faire état.
-4)
 5)
 
 2
 
 Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
 
 224.1
+Citation
+
+Art. 86) 1Aussitôt qu'il est en possession de la requête, le président la notifie
+au défendeur, désigne le représentant des bailleurs et le représentant des
+locataires appelés à siéger avec lui et cite les parties à une audience. Il les
+invite à produire toutes les pièces dont elles entendent faire état.
 2
 
 Lorsqu'il résulte de la requête ou du dossier que les locaux loués servent de
@@ -235,17 +236,20 @@ Si aucun accord n'est trouvé, et que l'autorité de conciliation n'est pas appe
 à rendre une décision, la partie qui persiste dans sa demande doit saisir
 l'autorité judiciaire dans un délai de trente jours. A défaut, l'instance est
 réputée non introduite.
-5
+6)
 
-Le procès-verbal qui constate l'échec de la conciliation rappelle cette
-obligation à la partie qui doit saisir l'autorité judiciaire.
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
 
 3
 
 224.1
+5
+
+Le procès-verbal qui constate l'échec de la conciliation rappelle cette
+obligation à la partie qui doit saisir l'autorité judiciaire.
 Décision
 
-Art. 136)
+Art. 137)
 
 1
 
@@ -257,7 +261,7 @@ Sa décision est sommairement motivée.
 
 Voies de droit
 
-Art. 147) Toutes les décisions des autorités régionales de conciliation et de
+Art. 148) Toutes les décisions des autorités régionales de conciliation et de
 leur président-e rappellent aux parties qu'elles ont le droit de porter leur litige
 devant l'autorité judiciaire compétente dans un délai de trente jours.
 
@@ -312,6 +316,15 @@ en application de l'article 17.
 
 Les dispositions des articles 19 et 20 sont réservées.
 
+7)
+8)
+
+4
+
+Teneur selon L du 25 janvier 2005 (FO 2005 N° 10)
+Teneur selon L du 25 janvier 2005 (FO 2005 N° 10)
+
+224.1
 b) lorsque la
 valeur litigieuse
 permet un
@@ -320,20 +333,11 @@ réforme
 
 Art. 19 Lorsque la valeur litigieuse permet un recours en réforme au Tribunal
 fédéral:
-
-6)
-7)
-
-4
-
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10)
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10)
-
-224.1
 a) la procédure devant le Tribunal de district et la rédaction de ses jugements
 sont soumises aux exigences de l'article 51 de la loi fédérale d'organisation
-judiciaire, du 16 décembre 19438);
+judiciaire, du 16 décembre 19439);
 b) la cour de cassation civile statue avec plein pouvoir d'examen.
+
 c) expulsion en
 Art. 20 1Lorsque le congé à été donné en raison de la demeure du locataire,
 cas de demeure
@@ -375,7 +379,7 @@ consignation
 
 Art. 25 Est désigné comme office de consignation, au sens de l'article 259g
 du code des obligations, tout établissement soumis à la loi fédérale sur les
-banques et les caisses d'épargne, du 8 novembre 19349), ayant son siège ou
+banques et les caisses d'épargne, du 8 novembre 193410), ayant son siège ou
 une agence dans le canton.
 
 Formalités
@@ -388,12 +392,9 @@ c) l'identité et l'adresse du bailleur, éventuellement celles de son mandatair
 d) le montant du loyer convenu, sont échéance, ainsi que le lieu où il devrait
 normalement être payé;
 e) la part du loyer qu'il entend consigner.
-2
 
-La formule rappelle au locataire qu'il doit saisir l'autorité régionale de
-conciliation dans les trente jours dès l'échéance du loyer consigné.
-8)
 9)
+10)
 
 RS 173.110
 RS 952.0
@@ -401,6 +402,10 @@ RS 952.0
 5
 
 224.1
+2
+
+La formule rappelle au locataire qu'il doit saisir l'autorité régionale de
+conciliation dans les trente jours dès l'échéance du loyer consigné.
 3
 
 Elle est conservée par l'office de consignation, qui en délivre une copie au
@@ -515,7 +520,7 @@ instruites devant les tribunaux de district, quelle que soit la valeur litigieus
 
 Les montants consignés en application de l'article 14 de l'arrêté concernant
 l'exécution provisoire de la loi fédérale, du 15 décembre 1989, modifiant le
-code des obligations (bail à loyer et bail à ferme), du 4 juillet 199010), auprès
+code des obligations (bail à loyer et bail à ferme), du 4 juillet 199011), auprès
 d'autres établissements bancaires que la Banque cantonale neuchâteloise, ses
 succursales ou ses agences restent consignés auprès des établissements
 choisis.
@@ -523,32 +528,30 @@ Modification du
 droit antérieur
 
 Art. 35 1L'article 4 de la loi d'organisation judiciaire neuchâteloise (OJN), du
-27 juin 197911), est complété par la lettre e suivante:
-Art. 412)
+27 juin 197912), est complété par la lettre e suivante:
+Art. 413)
 2
 
 Le titre premier de la loi d'organisation judiciaire neuchâteloise (OJN), du 27
 juin 1979, est complété par le chapitre 5 suivant:
-CHAPITRE 513)
+CHAPITRE 514)
 3
 
 Les articles 25, alinéas 1 et 4, 26, alinéa 2, et 27, alinéa 1, de la loi
 d'organisation judiciaire neuchâteloise (OJN), du 27 juin 1979, sont abrogés et
 remplacés par les dispositions suivantes:
-Art. 2514)
-Art. 2615)
-Art. 2716)
+Art. 2515)
+Art. 2616)
+Art. 2717)
 Abrogation du droit Art. 36
 antérieur
 
 Sont abrogés dès l'entrée en vigueur de la présente loi:
 
-10)
+11)
 
 RLN XV 121
 RSN 161.1
-12)
-Texte inséré dans ladite L
 13)
 Texte inséré dans ladite L
 14)
@@ -557,16 +560,18 @@ Texte inséré dans ladite L
 Texte inséré dans ladite L
 16)
 Texte inséré dans ladite L
-11)
+17)
+Texte inséré dans ladite L
+12)
 
 7
 
 224.1
 a) le décret et l'arrêté concernant l'exécution provisoire de la loi fédérale, du 15
 décembre 1989, modifiant le code des obligations (bail à loyer et bail à
-ferme), du 26 juin17) et du 4 juillet 199018);
+ferme), du 26 juin18) et du 4 juillet 199019);
 b) la loi d'introduction de la loi fédérale modifiant le code des obligations
-(restriction du droit de résilier les baux), du 18 novembre 197019).
+(restriction du droit de résilier les baux), du 18 novembre 197020).
 Disposition finale
 
 Art. 37
@@ -583,13 +588,24 @@ fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 18 août 1993.
 L'entrée en vigueur est fixée avec effet au 1er novembre 1993.
 
-17)
+Dispositions transitoires de la modification du 30 janvier 200721)
+1
+
+L'organisation actuelle des autorités régionales de conciliation subsiste sans
+changement jusqu'aux prochaines élections précédant la période judiciaire.
+2
+
+Jusque-là, les magistrats sont remplacés selon la procédure de l'ancien droit.
+
+18)
 
 RLN XV 113
 RLN XV 116
-19)
+20)
 RLN IV 433
-18)
+21)
+FO 2007 N° 11
+19)
 
 8
 
@@ -608,7 +624,7 @@ Section 1
 
 Organisation
 Constitution ............................................................
-Président ................................................................
+Présidents ..............................................................
 Représentants des bailleurs et des locataires ........
 Eligibilité .................................................................
 Secrétariat ..............................................................
@@ -726,6 +742,8 @@ Dispositions transitoires .........................................
 Modification du droit antérieur ................................
 Abrogation du droit antérieur ..................................
 Disposition finale ....................................................
+Dispositions transitoires de la modification du
+30 janvier 2007
 
 10
 
