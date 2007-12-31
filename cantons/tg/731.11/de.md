@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "731.11"
 title: "Verordnung des Regierungsrates zum Gesetz über die Energienutzung"
 lang: "de"
-version: "2005-04-01"
-source: "https://www.lexfind.ch/tolv/87708/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/87709/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17788"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ Gemeinden
 1) SR 730.0
 2) 731.1
 
-2/2005
+1/2008
 
 1
 
@@ -61,6 +61,7 @@ Begriffe
 RRV zum Gesetz über die Energienutzung
 
 § 4
+1
 In dieser Verordnung bedeuten:
 1. Baute/Gebäude: Im Erdboden eingelassene oder darauf stehende,
 künstlich geschaffene, auf Dauer angelegte bauliche Einrichtung, die
@@ -75,10 +76,8 @@ Anlage stehen.
 4. vom Umbau betroffen: Ein Bauteil gilt als «vom Umbau betroffen»,
 wenn an ihm mehr als blosse Oberflächen-Auffrischungs- oder Reparaturarbeiten vorgenommen werden.
 5. von der Umnutzung betroffen: Ein Bauteil gilt als «von der Umnutzung betroffen», wenn daran durch die Umnutzung die Temperaturdifferenz aufgrund der Standardnutzung verändert wird.
-2
-Daneben gelten die Begriffsdefinitionen von Artikel 1 der Energieverordnung des Bundes 1) und von Ziffer 1 der SIA-Norm 380/1, Ausgabe
-2001, für die entsprechenden, in dieser Verordnung verwendeten Begriffe.
-1
+1)2 Daneben gelten die Begriffsdefinitionen von Artikel 1 der Energieverordnung des Bundes 2) und von Ziffer 1 der SIA-Norm 380/1, Ausgabe
+2007, für die entsprechenden, in dieser Verordnung verwendeten Begriffe.
 
 II. Fördermassnahmen
 Energieberatungsstellen
@@ -86,7 +85,7 @@ Energieberatungsstellen
 § 5
 1
 Der Betrieb von Energieberatungsstellen der Politischen Gemeinden im
-Sinne von § 4 Absatz 3 des Gesetzes 2) kann mit Kantonsbeiträgen unterstützt werden.
+Sinne von § 4 Absatz 3 des Gesetzes 3) kann mit Kantonsbeiträgen unterstützt werden.
 2
 Die Beitragsleistung setzt voraus, dass die Beiträge der Politischen
 Gemeinden mindestens zwei Drittel der Betriebskosten decken.
@@ -94,12 +93,16 @@ Gemeinden mindestens zwei Drittel der Betriebskosten decken.
 Die Ausrichtung von Beiträgen kann mit einer Leistungsvereinbarung
 verbunden werden. Deren Abschluss obliegt dem Departement.
 
-1) SR 730.01
-2) 731.1
+1) Fassung gemäss RRV vom 30. Oktober 2007, in Kraft gesetzt auf den 1. Januar
+
+2008.
+
+2) SR 730.01
+3) 731.1
 
 2
 
-2/2005
+1/2008
 
 RRV zum Gesetz über die Energienutzung
 
@@ -136,7 +139,7 @@ begonnen wird.
 Die Empfänger von Beiträgen sind zur Zusammenarbeit mit den kantonalen Vollzugsbehörden verpflichtet und haben insbesondere Einblick in
 den Stand und die Ergebnisse des Projektes zu gewähren.
 
-2/2005
+1/2008
 
 731.11
 
@@ -201,7 +204,7 @@ und vom Projektverfasser mit amtlichem Formular nachzuweisen:
 1. bei Neubauten sowie An- und Umbauten von Gebäuden mit Baukosten von mehr als 200 000 Franken;
 2. beim Ersatz oder Umbau wesentlicher Teile von haustechnischen Anlagen.
 
-2/2005
+1/2008
 
 RRV zum Gesetz über die Energienutzung
 
@@ -232,20 +235,17 @@ zu bestätigen, dass gemäss dem bewilligten Nachweis gebaut worden ist.
 § 16
 1
 Die vorgeschriebenen Energiesparmassnahmen sind nach dem anerkannten Stand der Technik zu planen und auszuführen.
-2
-Nach Anhören interessierter Kreise werden folgende Normen, Empfehlungen und Richtlinien von Fachorganisationen für verbindlich erklärt:
-– SIA-Norm 180 «Wärme- und Feuchteschutz im Hochbau», Ausgabe
+1)2 Nach Anhören interessierter Kreise werden folgende Normen,
+Empfehlungen und Richtlinien von Fachorganisationen für verbindlich
+erklärt:
+– SIA-Norm 180 «Wärme und Feuchteschutz im Hochbau», Ausgabe
 1999;
-– SIA-Norm 380/1 «Thermische Energie im Hochbau», Ausgabe 2001;
+– SIA-Norm 380/1 «Thermische Energie im Hochbau», Ausgabe 2007;
 – SIA-Norm 380/4 «Elektrische Energie im Hochbau», Ausgabe 1995;
 – SIA-Empfehlung V382/1 «Technische Anforderungen an lüftungstechnische Anlagen», Ausgabe 1992;
 – SIA-Empfehlung V382/3 «Bedarfsermittlung für lüftungstechnische
 Anlagen», Ausgabe 1992;
 – SIA-Norm 384/1 «Zentralheizungen», Ausgabe 1991;
-– SIA-Empfehlung 384.201 «Heizungsanlagen in Gebäuden - Verfahren zur Berechnung der Norm-Heizlast» (SNEN 12831.2003);
-– SWKI-Richtlinie 95-3 «Jährlicher Energiebedarf von lüftungstechnischen Anlagen», Ausgabe 1998.
-
-2/2005
 
 Kontrolle der
 Nachweise
@@ -254,9 +254,20 @@ Ausführungsbestätigung
 
 Stand der Technik
 
+1) Fassung gemäss RRV vom 30. Oktober 2007, in Kraft gesetzt auf den 1. Januar
+
+2008.
+
+1/2008
+
 5
 
 731.11
+
+RRV zum Gesetz über die Energienutzung
+
+–
+–
 
 Öffentliche
 Gebäude
@@ -270,16 +281,20 @@ Elektrizitätserzeugungsanlagen
 mit fossilen
 Brennstoffen
 
-RRV zum Gesetz über die Energienutzung
+SIA-Norm 384.201 «Heizungsanlagen in Gebäuden - Verfahren zur
+Berechnung der Norm-Heizlast» (SNEN 12831.2003);
+SIA-Merkblatt 2024 «Standard-Nutzungsbedingungen für die
+Energie- und Gebäudetechnik», Ausgabe 2006.
 
-§ 17
+§ 17 1)
 Zur Wahrung ihrer Vorbildfunktion streben Kanton, Politische Gemeinden
 sowie andere Körperschaften und Anstalten des öffentlichen Rechtes an,
 ihre öffentlichen Gebäude nach dem Minergie-Baustandard zu bauen und
 Umbauten an solchen Gebäuden so auszuführen, dass die betroffenen
 Bauteile beim Wärmeschutz die Zielwerte der SIA-Norm 380/1, Ausgabe
-2001, einhalten.
+2007, einhalten.
 § 18
+1
 Die Grenzwerte und das Berechnungsverfahren der Objektwerte für den
 flächenspezifischen Elektrizitätsbedarf für Beleuchtung, Lüftung und
 Kälte bei Gebäuden, welche Geschossflächen für Büro, Verkauf, Schulräume, Bettenzimmer, Hotelzimmer, Restaurants, Verkehr, Lager,
@@ -287,30 +302,35 @@ WC/Garderoben und Autoeinstellung enthalten, richten sich nach der
 SIA-Norm 380/4, Ausgabe 1995.
 2
 Die Einhaltung der Grenzwerte für den Elektrizitätsbedarf bei Neubauten mit mehr als insgesamt 2 000 m2 Geschossfläche ist nachzuweisen.
-1
-
 § 19
-Als Freiluftbäder im Sinne von § 12 des Gesetzes 1) gelten Wasserbecken
+Als Freiluftbäder im Sinne von § 12 des Gesetzes 2) gelten Wasserbecken
 mit einem Inhalt von mehr als 8 m³.
 § 20
+1
 Die Abwärmenutzung von Elektrizitätserzeugungsanlagen, welche mit
 fossilen Brennstoffen betrieben werden, ist dann fachgerecht und überwiegend, wenn der Gesamtwirkungsgrad bei Dieselmotoren und Mikroturbinen über 80 Prozent und bei Gasmotoren, Kombikraftwerken und
 Brennstoffzellen über 85 Prozent liegt.
 2
 Ausgenommen sind Anlagen, die nicht mehr als 50 Stunden pro Jahr in
 Betrieb sind.
-3
-Für Anlagen mit einer elektrischen Leistung von mehr als 300 kW
-obliegt der Vollzug dieser Bestimmung der Abteilung Energie.
-1
 
-1) 731.1
+1) Fassung gemäss RRV vom 30. Oktober 2007, in Kraft gesetzt auf den 1. Januar
+
+2008.
+
+2) 731.1
 
 6
 
-2/2005
+1/2008
 
 RRV zum Gesetz über die Energienutzung
+
+731.11
+
+Für Anlagen mit einer elektrischen Leistung von mehr als 300 kW
+obliegt der Vollzug dieser Bestimmung der Abteilung Energie.
+3
 
 § 21
 1
@@ -332,19 +352,33 @@ effizienten Energienutzung verpflichten, sind für die Dauer dieser Zielvereinba
 6. Anforderungen an lüftungstechnische Anlagen (§§ 35-36);
 7. Bedarfsnachweis für Kühlung und/oder Befeuchtung (§ 37).
 
-731.11
-
 Grossverbraucher
 
 2. Wärmeschutz
 § 22
-1
-Die Anforderungen an den Wärmeschutz von Gebäuden mit Ausnahme
+2)1 Die Anforderungen an den Wärmeschutz von Gebäuden mit Ausnahme
 von Kühlräumen und Gewächshäusern richten sich nach der SIA-Norm
-380/1, Ausgabe 2001. Massgebend sind die Grenzwerte.
+380/1, Ausgabe 2007. Massgebend sind die Grenzwerte.
 2
 Bei Umbauten und Umnutzungen gelten die Einzelanforderungen für
 alle vom Umbau oder von der Umnutzung betroffenen Bauteile.
+
+Anforderungen
+und Nachweis
+
+1) 731.1
+2) Fassung gemäss RRV vom 30. Oktober 2007, in Kraft gesetzt auf den 1. Januar
+
+2008.
+
+1/2008
+
+7
+
+731.11
+
+RRV zum Gesetz über die Energienutzung
+
 3
 Der Systemnachweis für Umbauten und Umnutzungen hat alle Räume
 zu umfassen, die vom Umbau oder von der Umnutzung betroffen werden.
@@ -355,17 +389,6 @@ Baubewilligungen direkt oder indirekt über Einzelanforderungen geforderten Gren
 Für den Systemnachweis sind im Berechnungsprogramm die Daten der
 Klimastation Kreuzlingen zu verwenden.
 
-Anforderungen
-und Nachweis
-
-1) 731.1
-
-2/2005
-
-7
-
-731.11
-
 Berechnungsregeln für
 Neubauten
 
@@ -375,15 +398,11 @@ Standardlösung
 Befreiung für
 Neubauten
 
-Befreiungen und
-Erleichterungen
-
-RRV zum Gesetz über die Energienutzung
-
 § 23
-Der Standard-Wärmebedarf für Neubauten und Erweiterungen von
-bestehenden Bauten ergibt sich aus dem Grenzwert für den Heizwärmebedarf und dem Wärmebedarf für Warmwasser entsprechend der
-Standardnutzung gemäss SIA-Norm 380/1, Ausgabe 2001.
+1)1 Der Standard-Wärmebedarf für Neubauten und Erweiterungen von
+bestehenden Bauten ergibt sich aus dem Grenzwert für den
+Heizwärmebedarf und dem Wärmebedarf für Warmwasser entsprechend
+der Standardnutzung gemäss SIA-Norm 380/1, Ausgabe 2007.
 2
 Die zu Heizzwecken benötigte Elektrizität wird mit dem Faktor 2
 gewichtet. Die für die Aufbereitung des Warmwassers benötigte Elektrizität wird nicht gewichtet und damit gleich berücksichtigt wie fossile
@@ -392,19 +411,29 @@ Brennstoffe.
 Bei Bauten mit mechanischen Lüftungsanlagen kann bei der Berechnung
 des Heizwärmebedarfs der effektive Energiebedarf für Lüftung inklusive
 Luftförderung eingesetzt werden. Der mittlere Luftwechsel muss mindestens dem Luftwechsel der Standardnutzung entsprechen.
-1
-
 § 24
 Die erweiterten Anforderungen für Neubauten und Erweiterungen von
-bestehenden Bauten gemäss § 8 des Gesetzes 1) gelten als erbracht, wenn
+bestehenden Bauten gemäss § 8 des Gesetzes 2) gelten als erbracht, wenn
 eine der in Anhang 1 genannten Standardlösungen fachgerecht ausgeführt
 wird.
 § 25
-Neubauten und Erweiterungen von bestehenden Bauten sind von den erweiterten Anforderungen gemäss § 8 des Gesetzes 1) befreit, wenn die neu
+Neubauten und Erweiterungen von bestehenden Bauten sind von den erweiterten Anforderungen gemäss § 8 des Gesetzes 2) befreit, wenn die neu
 geschaffene Energiebezugsfläche:
 1. weniger als 50 m2 beträgt oder
 2. maximal 20 Prozent der gesamten bisherigen Energiebezugsfläche
 des bestehenden Gebäudeteiles und nicht mehr als 1 000 m2 beträgt.
+1) Fassung gemäss RRV vom 30. Oktober 2007, in Kraft gesetzt auf den 1. Januar
+
+2008.
+
+2) 731.1
+
+8
+
+1/2008
+
+RRV zum Gesetz über die Energienutzung
+
 § 26
 1
 Von den Anforderungen an den Wärmeschutz sind insbesondere befreit:
@@ -414,16 +443,7 @@ Von den Anforderungen an den Wärmeschutz sind insbesondere befreit:
 (provisorische Bauten);
 4. Umnutzungen, wenn damit keine Erhöhung oder Absenkung der
 Raumlufttemperaturen verbunden ist und somit keine höhere Temperaturdifferenz am Wärmedämmperimeter entsteht.
-1) 731.1
-
-8
-
-2/2005
-
-RRV zum Gesetz über die Energienutzung
-
-731.11
-
+2
 Erleichterungen für den geforderten Wärmeschutz können unter anderem
 zugelassen werden bei:
 1. denkmalpflegerisch schützenswerten Gebäuden, falls das Erscheinungsbild beeinträchtigt würde;
@@ -433,8 +453,6 @@ nutzbare Abwärmemengen anfallen und die Einhaltung der Anforderungen zu einem s
 3
 Gesuche für Erleichterungen haben einen bauteilbezogenen Nachweis
 der Problemlage sowie einen objektbezogenen Vorschlag für kompensatorische Massnahmen zu enthalten.
-2
-
 § 27
 1
 Bei Kühl- und Tiefkühlräumen, die auf eine Temperatur unter 8 °C gekühlt werden, darf der mittlere Wärmezufluss durch die umschliessenden
@@ -449,33 +467,41 @@ Kühlraums einerseits und den folgenden Umgebungstemperaturen andererseits auszu
 Für Kühl- und Tiefkühlräume mit weniger als 30 m3 Nutzvolumen sind
 die Anforderungen auch erfüllt, wenn die umschliessenden Bauteile einen
 mittleren U-Wert von maximal 0,15 W/m2K einhalten.
+
+1/2008
+
+731.11
+
+Befreiungen und
+Erleichterungen
+
+Kühlräume
+
+9
+
+731.11
+
+Gewächshäuser
+
+RRV zum Gesetz über die Energienutzung
+
 § 28
 Für gewerbliche und landwirtschaftliche Gewächshäuser, in denen für die
 Aufzucht, Produktion oder Vermarktung von Pflanzen vorgegebene
 Wachstumsbedingungen aufrecht erhalten werden müssen, gelten die Anforderungen gemäss Empfehlung Nr. 5 «Gewächshäuser», Ausgabe 2003,
 der Energiefachstellenkonferenz.
 
-Kühlräume
-
-Gewächshäuser
-
 3. Haustechnische Anlagen
-§ 29
-1
-Wärmeerzeuger, Wassererwärmer sowie Warmwasser- und Wärmespeicher, für die nach Bundesrecht keine energetischen Anforderungen bestehen, müssen die Anforderungen gemäss Anhang 2 erfüllen.
-
-2/2005
-
 Wärmeerzeuger,
 Wassererwärmer
 und Wärmespeicher
 
-9
+Vorlauftemperaturen für Wärmeabgabe
 
-731.11
-
-RRV zum Gesetz über die Energienutzung
-
+§ 29
+1
+Wärmeerzeuger, Wassererwärmer sowie Warmwasser- und Wärmespeicher, für die nach Bundesrecht keine energetischen Anforderungen bestehen, müssen die Anforderungen gemäss Anhang 2 erfüllen.
+2
 Wassererwärmer sind für eine Betriebstemperatur von maximal 60 °C
 auszulegen. Ausgenommen sind Wassererwärmer, deren Temperatur aus
 betrieblichen oder hygienischen Gründen höher sein muss.
@@ -484,10 +510,6 @@ In Neubauten müssen Gas- und Ölfeuerungen für Raumwärme und
 Warmwasser mit einer Absicherungstemperatur bis maximal 110 °C die
 Kondensationswärme ausnützen können, soweit dies technisch möglich
 und wirtschaftlich zumutbar ist.
-2
-
-Vorlauftemperaturen für Wärmeabgabe
-
 § 30
 1
 Die Vorlauftemperaturen für neue oder ersetzte Wärmeabgabesysteme
@@ -500,14 +522,25 @@ Stand der Technik eine höhere Vorlauftemperatur benötigen.
 Wärmedämmung
 der Wärmeverteilung
 
-1
+10
+
 Folgende neue oder im Rahmen eines Umbaus neu erstellte Installationen inklusive Armaturen und Pumpen sind durchgehend mindestens
 mit den Dämmstärken gemäss Anhang 3 gegen Wärmeverluste zu
 dämmen:
 1. Verteilleitungen der Heizung in unbeheizten Räumen;
 2. Warmwasserleitungen in unbeheizten Räumen, ausgenommen Stichleitungen ohne Begleitheizungen zu einzelnen Zapfstellen;
 3. Warmwasserleitungen von Zirkulationssystemen oder Warmwasserleitungen mit Begleitheizungen in beheizten Räumen;
-4. Warmwasserleitungen vom Speicher bis zum Verteiler (inklusive Verteiler).
+1
+
+1/2008
+
+RRV zum Gesetz über die Energienutzung
+
+731.11
+
+4.
+
+Warmwasserleitungen vom Speicher bis zum Verteiler (inklusive Verteiler).
 2
 Beim Ersatz des Wärmeerzeugers sind frei zugängliche Leitungen den
 Anforderungen gemäss Absatz 1 anzupassen, soweit es die örtlichen
@@ -515,30 +548,20 @@ Platzverhältnisse zulassen.
 3
 Bei erdverlegten Leitungen dürfen die UR-Werte gemäss Anhang 4 nicht
 überschritten werden.
-
-Abweichungen
-von vorgegebenen Dämmstärken
-
-1
-
-10
-
 § 32
 Die Dämmstärken gemäss Anhang 3 gelten für Betriebstemperaturen bis
 90 °C. Bei höheren Betriebstemperaturen sind sie angemessen zu erhöhen.
 2
 In begründeten Fällen wie bei Kreuzungen, Wand- und Deckendurchbrüchen, bei maximalen Vorlauftemperaturen von 30 °C und bei Armaturen und Pumpen können die Dämmstärken reduziert werden.
-
-2/2005
-
-RRV zum Gesetz über die Energienutzung
+1
 
 § 33
-1
 In beheizten Räumen sind Einrichtungen zu installieren, die es ermöglichen, die Raumlufttemperatur einzeln einzustellen und selbsttätig zu
 regeln.
 2
 Ausgenommen sind Räume, die überwiegend mittels träger Flächenheizungen mit einer Vorlauftemperatur von höchstens 30 °C beheizt werden.
+1
+
 § 34
 Anfallende Abwärme, insbesondere jene aus Kälteerzeugung sowie aus
 gewerblichen und industriellen Prozessen, ist zu nutzen, soweit dies
@@ -555,6 +578,35 @@ Stunde und die Betriebsdauer mehr als 500 Stunden pro Jahr betragen.
 Bei lufttechnischen Anlagen für Räume oder Raumgruppen mit wesentlich abweichenden Nutzungen oder Betriebszeiten sind Einrichtungen zu
 installieren, die einen individuellen Betrieb ermöglichen.
 1
+
+1/2008
+
+Abweichungen
+von vorgegebenen Dämmstärken
+
+Steuerung und
+Regelung
+
+Abwärmenutzung
+
+Lüftungstechnische Anlagen
+
+11
+
+731.11
+
+Luftgeschwindigkeiten
+
+Bedarfsnachweis
+für Kühlung oder
+Befeuchtung
+
+Befreiung vom
+Bedarfsnachweis
+
+12
+
+RRV zum Gesetz über die Energienutzung
 
 § 36
 1
@@ -577,34 +629,8 @@ Grössere Luftgeschwindigkeiten sind zulässig:
 2. bei weniger als 1 000 Jahresbetriebsstunden;
 3. wenn sie wegen einzelner räumlicher Hindernisse nicht vermeidbar
 sind.
-
-2/2005
-
-731.11
-
-Steuerung und
-Regelung
-
-Abwärmenutzung
-
-Lüftungstechnische Anlagen
-
-Luftgeschwindigkeiten
-
-11
-
-731.11
-
-Bedarfsnachweis
-für Kühlung oder
-Befeuchtung
-
-Befreiung vom
-Bedarfsnachweis
-
-RRV zum Gesetz über die Energienutzung
-
 § 37
+1
 Der Bedarf für lüftungstechnische Anlagen mit Kühlung oder Befeuchtung ist nachzuweisen.
 2
 Der Bedarf für eine Kühlung oder Befeuchtung bestimmter Räume ist
@@ -614,8 +640,6 @@ Die baulichen Massnahmen richten sich nach Ziffer 5.1. der SIA-Norm
 180, Ausgabe 1999. Bei bestehenden Gebäuden sind sie zu realisieren,
 soweit sie technisch möglich, der Aufwand wirtschaftlich tragbar und
 keine überwiegenden Interessen des Denkmalschutzes entgegenstehen.
-1
-
 § 38
 Für lüftungstechnische Anlagen mit Kühlung oder Befeuchtung ist kein
 Bedarfsnachweis erforderlich für:
@@ -626,39 +650,32 @@ bereitgestellt wird;
 3. die Kühlung, wenn die spezifische elektrische Leistung für Kälteerzeugung und Medienförderung zusammen fünf Watt pro Quadratmeter gekühlter Nutzfläche nicht übersteigt;
 4. die Befeuchtung, wenn die dafür notwendige gesamte Heizleistung
 weniger als 20 kW beträgt;
-5. Bauten, die den Minergie-Standard erfüllen.
+
+1/2008
+
+RRV zum Gesetz über die Energienutzung
+
+5.
+
+731.11
+
+Bauten, die den Minergie-Standard erfüllen.
 
 4. Verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung
-Ausrüstungspflicht
-
 § 39
 Als ausrüstungspflichtige Neubauten und neue Gebäudegruppen im Sinne
 von § 9 des Gesetzes 1) gelten alle Bauten und Gebäudegruppen, für
 welche nach dem 1. Juli 1988 die Baubewilligung erteilt worden ist.
-
-Abrechnung
-
 § 40
 1
 Für die Abrechnungen dürfen nur Geräte verwendet werden, die vom
 Eidgenössischen Amt für Messwesen zugelassen sind.
-1) 731.1
-
-12
-
-2/2005
-
-RRV zum Gesetz über die Energienutzung
-
-731.11
-
+2
 Die Abrechnungen sind nach den Grundsätzen des Abrechnungsmodells
 des Bundesamtes für Energie vorzunehmen.
 3
 Bei Flächenheizungen ist für den beheizten Bauteil zwischen der
 Wärmeabgabe und der angrenzenden Nutzeinheit ein U-Wert von maximal 0,8 W/m2K einzuhalten.
-2
-
 § 41
 Von der Ausrüstungs- und Abrechnungspflicht befreit sind Bauten und
 Gebäudegruppen:
@@ -670,26 +687,15 @@ Energiebedarf für Heizung und Warmwasser;
 4. die zum überwiegenden Teil nicht dauernd bewohnt sind (Zweit- und
 Ferienwohnungen).
 
+Ausrüstungspflicht
+
+Abrechnung
+
 Befreiung
 
-IV. Schlussbestimmungen
-§ 42 1)
-§ 43
-Bewilligungspflichtige Vorhaben, für welche das Gesuch vor Inkrafttreten
-des Gesetzes und der Verordnung eingereicht worden ist, werden nach
-bisherigem Recht beurteilt.
+1) 731.1
 
-Übergangsbestimmung
-
-§ 44
-Das Gesetz über die Energienutzung vom 10. März 2004 und diese
-Verordnung treten auf den 1. April 2005 in Kraft.
-
-Inkrafttreten
-
-1) Aufhebung bisherigen Rechtes, ABl. 2005, Seite 412.
-
-2/2005
+1/2008
 
 13
 
@@ -697,12 +703,56 @@ Inkrafttreten
 
 RRV zum Gesetz über die Energienutzung
 
+IV. Schlussbestimmungen
+§ 42 1)
+
+Übergangsbestimmung
+
+§ 43
+Bewilligungspflichtige Vorhaben, für welche das Gesuch vor Inkrafttreten
+des Gesetzes und der Verordnung eingereicht worden ist, werden nach
+bisherigem Recht beurteilt.
+
+Inkrafttreten
+
+§ 44
+Das Gesetz über die Energienutzung vom 10. März 2004 und diese
+Verordnung treten auf den 1. April 2005 in Kraft.
+
 Anhang 1
+
+2)
 
 Standardlösungen für den Nachweis des Wärmeschutzes
 bei Neubauten
 a)
+
 b)
+
+Verbesserte Wärmedämmung der Gebäudehülle:
+– U-Werte der Einzelbauteile gegen unbeheizt und gegen Erdreich
+um 0,05 W/m2K besser als Anforderungen gemäss § 22 Absatz 1
+– Werte Fenster um 0,5 W/m2K besser als Anforderungen gemäss
+§ 22 Absatz 1
+Verbesserte Wärmedämmung der Gebäudehülle und erneuerbare
+Energien für Warmwasser bei Wohnbauten:
+– U-Werte der Einzelbauteile gegen unbeheizt und gegen Erdreich
+um 0,05 W/m2K besser als Anforderungen gemäss § 22 Absatz 1
+– U-Werte Fenster um 0,3 W/m2K besser als Anforderungen
+gemäss § 22 Absatz 1
+– Wahlweise Sonnenkollektoranlage mit einer verglasten Absorberfläche von mindestens 2 % der Energiebezugsfläche oder
+Wassererwärmung mit Wärmepumpe
+
+1) Aufhebung bisherigen Rechtes, ABl. 2005, Seite 412.
+2) Fassung gemäss RRV vom 30. Oktober 2007, in Kraft gesetzt auf den 1. Januar
+
+2008.
+
+14
+
+1/2008
+
+RRV zum Gesetz über die Energienutzung
 
 c)
 
@@ -713,26 +763,20 @@ f)
 
 g)
 
-14
+h)
 
-Verbesserte Wärmedämmung der Gebäudehülle:
-– Verbesserung aller U-Werte der Einzelbauteile um mindestens
-30 %
-Verbesserte Wärmedämmung der Gebäudehülle und erneuerbare
-Energien für Warmwasser bei Wohnbauten:
-– Verbesserung aller U-Werte der Einzelbauteile um mindestens
-20 %
-– Wahlweise Sonnenkollektoranlage mit einer verglasten Absorberfläche von mindestens 2 % der Energiebezugsfläche oder
-Wassererwärmung mit Wärmepumpe
+731.11
+
 Verbesserte Wärmedämmung der Gebäudehülle und mechanische
 Lüftung:
-– Verbesserung aller U-Werte der Einzelbauteile um mindestens
-20 %
-– Mechanische Lüftung mit Wärmerückgewinnung und einem
-mittleren Luftwechsel von mindestens dem Standardluftwechsel
-bis höchstens 0,6/h
+– U-Werte der Einzelbauteile gegen unbeheizt und gegen Erdreich
+um 0,05 W/m2K besser als Anforderungen gemäss § 22 Absatz 1
+– U-Werte Fenster um 0,3 W/m2K besser als Anforderungen
+gemäss § 22 Absatz 1
+– Mechanische Lüftung mit Wärmerückgewinnung. Der hygienisch notwendige Aussenluftvolumenstrom ist zu gewährleisten.
 Wärmepumpe:
-– Elektro-Wärmepumpe für mindestens 50 % des zulässigen Wärmebedarfes für Heizung und Warmwasser
+– Elektro-Wärmepumpe für mindestens 50 % des zulässigen
+Wärmebedarfes für Heizung und Warmwasser
 Holzfeuerung:
 – Einzelholzfeuerung für 100 % des Heizwärmebedarfes oder
 Holzheizkessel mit dazugehöriger Infrastruktur für mindestens
@@ -744,22 +788,215 @@ Heizungsunterstützung
 Abwärmenutzung:
 – Direkte Nutzung von Abwärme aus Kälteanlagen, industriellen
 oder gewerblichen Prozessen für mindestens 30 % des zulässigen Wärmebedarfes für Heizung und Warmwasser
+Fernwärme mit KVA- respektive ARA- Abwärme:
+– Anschluss an ein Fernwärmenetz mit Nutzung von Abwärme aus
+Kehrichtverbrennungs- respektive Abwasserreinigungsanlagen
 
-2/2005
+1/2008
+
+15
 
 731.11
 
 RRV zum Gesetz über die Energienutzung
 
-h)
+Tabelle über die Anforderungen an die U-Werte
+[W/m2K)] der Einzelbauteile
+Anforderungen
 
-Fernwärme mit KVA- respektive ARA- Abwärme:
-– Anschluss an ein Fernwärmenetz mit Nutzung von Abwärme aus
-Kehrichtverbrennungs-, respektive Abwasserreinigungsanlagen
+Separater
+Nachweis
+Wärmebrücken?
+
+Standardlösung
+1
+
+Standardlösungen
+2 und 3
+
+Standardlösungen
+4 bis 8
+(SIA-Norm 380/1,
+Ausgabe 2007)
+
+kein
+Nachweis
+
+mit
+Nachweis
+
+kein
+Nachweis
+
+mit
+Nachweis
+
+kein
+Nachweis
+
+mit
+Nachweis
+
+Wand, Dach,
+Boden gegen
+aussen
+
+0,20
+
+0,20
+
+0,20
+
+0,20
+
+0,20
+
+0,25
+
+Fenster gegen
+aussen
+(entspricht Glas)
+
+1,00
+(0,70)
+(N-0,5)
+
+1,00
+(0,70)
+(N-0,5)
+
+1,20
+(0,90)
+(N-0,3)
+
+1,20
+(0,90)
+(N-0,3)
+
+1,50
+(1,20)
+
+1,50
+(1,20)
+
+Wand, Dach,
+0,25
+0,30
+0,25
+0,30
+Boden gegen
+(N-0,05) (N-0,05) (N-0,05) (N-0,05)
+unbeheizt/Erdreich
+
+0,30
+
+0,35
+
+Wand, Dach,
+Boden gegen
+0,20
+0,25
+0,20
+0,25
+unbeheizt/Erdreich
+(N-0,05) (N-0,05) (N-0,05) (N-0,05)
+mit
+Flächenheizung
+
+0,25
+
+0,30
+
+Fenster gegen
+unbeheizt
+(entspricht Glas)
+
+1,20
+(0,90)
+(N-0,5)
+
+1,20
+(0,90)
+(N-0,5)
+
+1,40
+(1,10)
+(N-0,3)
+
+1,40
+(1,10)
+(N-0,3)
+
+1,70
+(1,40)
+
+1,70
+(1,40)
+
+Fenster mit
+Heizkörper
+(entspricht Glas)
+
+0,70
+(0,50)
+(N-0,5)
+
+0,70
+(0,50)
+(N-0,5)
+
+0,90
+(0,60)
+(N-0,3)
+
+0,90
+(0,60)
+(N-0,3)
+
+1,20
+(0,90)
+
+1,20
+(0,90)
+
+Tore (> 6 m2)
+
+1,55
+
+1,70
+
+1,55
+
+1,70
+
+1,55
+
+1,70
+
+Storenkasten
+
+0,50
+
+0,60
+
+0,50
+
+0,60
+
+0,50
+
+0,60
 
 Vorbehalt:
-Werden elektrische Widerstandsraumheizungen eingesetzt, sind diese
-Standardlösungen nicht anwendbar.
+Werden elektrische Widerstandsheizungen eingesetzt, sind diese Standardlösungen nicht anwendbar.
+
+16
+
+1/2008
+
+731.11
+
+RRV zum Gesetz über die Energienutzung
 
 Anhang 2
 
@@ -774,9 +1011,9 @@ betrieblichen Gründen nicht einhalten können oder die Einhaltung
 wirtschaftlich nicht tragbar ist, dürfen die Abgasverluste gemäss
 folgendem Diagramm nicht überschritten werden:
 
-2/2005
+1/2008
 
-15
+17
 
 731.11
 
@@ -820,9 +1057,9 @@ e
 
 °C.
 
-16
+18
 
-2/2005
+1/2008
 
 731.11
 
@@ -883,9 +1120,9 @@ bis 400
 
 120 mm
 
-2/2005
+1/2008
 
-17
+19
 
 731.11
 
@@ -990,9 +1227,10 @@ DN
 
 Für starre Rohre (W/mK)
 0,14 0,17 0,18 0,21 0,22 0,25 0,27 0,28 0,31 0,34 0,36 0,37
+
 Für flexible Rohre sowie Doppelrohre (W/mK)
 0,16 0,18 0,18 0,24 0,27 0,27 0,28 0,31 0,34 0,36 0,38 0,40
 
-18
+20
 
-2/2005
+1/2008
