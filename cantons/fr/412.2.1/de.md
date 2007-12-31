@@ -1,10 +1,10 @@
 ---
 jurisdiction: "FR"
 number: "412.2.1"
-title: "Gesetz über die Pädagogische Hochschule"
+title: "Gesetz über die Pädagogische Hochschule --> 433.1"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/28290/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/28293/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6023"
 format: "pdf"
 ---
@@ -24,8 +24,8 @@ beschliesst:
 Allgemeine Bestimmungen
 Art. 1
 Definition und Auftrag
-1 Die Pädagogische Hochschule (PH) ist eine Schule der Tertiärstufe für
-die Ausbildung zu pädagogischen Berufen.
+1 Die Pädagogische Hochschule (PH) ist eine Schule der Tertiärstufe für die
+Ausbildung zu pädagogischen Berufen.
 2 Die PH hat folgende Aufträge:
 a) Sie stellt die Grundausbildung der Lehrpersonen für die Vorschul- und
 die Primarschulstufe sicher und begleitet diese am Anfang ihrer
@@ -42,6 +42,7 @@ Tätigkeit und ihre Ausbildung nötigen Dokumentations- und
 technischen Hilfsmittel zur Verfügung.
 e) Sie fördert die Beherrschung der Partnersprache bei den Lehrpersonen
 und entwickelt die Zweisprachigkeit.
+
 1
 
 Pädagogische Hochschule – G
@@ -57,8 +58,7 @@ sozialen
 Verantwortungsbewusstseins
 der
 Lehrpersonen. Als höhere Fachschule trägt sie zur wissenschaftlichen,
-ethischen, kulturellen und künstlerischen Entwicklung der Gesellschaft
-bei.
+ethischen, kulturellen und künstlerischen Entwicklung der Gesellschaft bei.
 Art. 2
 Status
 Die PH ist eine öffentlich-rechtliche Anstalt ohne Rechtspersönlichkeit,
@@ -67,8 +67,11 @@ Berufsausbildung der Lehrpersonen zuständig ist 1) (die Direktion).
 1) Heute: Direktion für Erziehung, Kultur und Sport.
 
 Art. 3
+
 Unterrichtssprachen
+
 1 Die Ausbildung der Lehrpersonen und die Tätigkeiten im Bereich der
+
 pädagogischen Beratung und Entwicklung erfolgen in den beiden
 Amtssprachen des Kantons.
 2 Für einen Teil der Ausbildung bedient sich die PH der Zweisprachigkeit
@@ -88,22 +91,27 @@ wird der Universität anvertraut.
 Anerkennung der Diplome von der Universität verabschiedet und von der
 Direktion genehmigt.
 Art. 5
+
 Zusammenarbeit zwischen der PH und der Universität
+
 1 PH und Universität arbeiten bei der Erfüllung der Aufträge nach Artikel 1
+
 Abs. 2 eng zusammen.
 2 Sie sind gehalten, auf ihre schrittweise Annäherung hinzuwirken, so dass
 ein einziges Bildungs- und Kompetenzzentrum entsteht.
 3 Die beiden Einrichtungen sind durch eine Vereinbarung zur
 Zusammenarbeit eng miteinander verbunden. Diese wird dem Staatsrat zur
+Genehmigung unterbreitet und ist Gegenstand einer verbindlichen
+Leistungsvereinbarung zwischen Staat und Universität.
+
 2
 
 Pädagogische Hochschule – G
 
 412.2.1
 
-Genehmigung unterbreitet und ist Gegenstand einer verbindlichen
-Leistungsvereinbarung zwischen Staat und Universität.
 4 Die Vereinbarung zur Zusammenarbeit regelt namentlich:
+
 a) die Bedingungen, die mit dem Status der Studierenden verbunden sind;
 b) die Organisation der gemeinsamen beruflichen Grundausbildung der
 verschiedenen Kategorien von Lehrpersonen;
@@ -119,7 +127,9 @@ PH und der betroffenen universitären Departemente;
 g) die Einzelheiten zur Arbeit des mit der Einsetzung und Verwaltung der
 PH betrauten gemeinsamen Organs.
 Art. 6
+
 Zusammenarbeit mit andern Instanzen
+
 Die PH baut eine Zusammenarbeit auf mit anderen Hochschulen und
 Instanzen wie mit regionalen, nationalen und internationalen Lehrerinnenund Lehrerbildungsorganen.
 Art. 7
@@ -135,27 +145,33 @@ des
 Sonderschulunterrichtes wie der Schulen der Orientierungsstufe und der
 Mittelschulstufe wird eine pädagogische Bildungskonferenz geschaffen.
 2 Sie ist administrativ der Direktion angegliedert.
+
 Art. 8
+
 b) Befugnisse
+
 Die pädagogische Bildungskonferenz hat folgende Befugnisse:
 a) Sie erarbeitet zuhanden der Direktion Leitlinien und Vorschläge zur
 Grundausbildung und Weiterbildung der Lehrpersonen und zur
 gebundenen Forschung im Feld schulischer Erziehung.
-
-3
-
-Pädagogische Hochschule – G
-
-412.2.1
-
 b) Sie führt die Vereinbarung zur Zusammenarbeit zwischen der PH und
 der Universität aus und sorgt für die schrittweise Annäherung dieser
 Einrichtungen bei der Lehrerinnen- und Lehrerbildung.
 c) Sie prüft weitere Fragen von allgemeiner Bedeutung, die die
 Lehrerinnen- und Lehrerbildung betreffen.
+3
+
+Pädagogische Hochschule – G
+
 Art. 9
+
+412.2.1
+
 c) Zusammensetzung und Arbeitsweise
-1 Die pädagogische Bildungskonferenz setzt sich zusammen aus einer
+
+1
+
+Die pädagogische Bildungskonferenz setzt sich zusammen aus einer
 Präsidentin oder einem Präsidenten, einer Vizepräsidentin oder einem
 Vizepräsidenten, zehn bis dreizehn weiteren Mitgliedern und einer
 Sekretärin oder einem Sekretär; sie werden vom Staatsrat für vier Jahre
@@ -179,13 +195,6 @@ Auftrag hat, die Vereinbarung zur Zusammenarbeit zwischen den beiden
 Einrichtungen auszuführen. Sie legt die Zusammensetzung und die
 Befugnisse dieses Organs fest.
 5 Der Staatsrat erlässt Bestimmungen über deren Arbeitsweise.
-
-4
-
-Pädagogische Hochschule – G
-
-412.2.1
-
 2. KAPITEL
 Stellung der Studierenden und der Ausbildnerinnen und Ausbildner
 A. Studierende
@@ -193,21 +202,22 @@ Art. 10
 Aufnahme
 1 Wer in die PH aufgenommen werden will, muss einen eidgenössisch
 anerkannten gymnasialen Maturitätsausweis haben.
-2 Die
-Direktion entscheidet über die Gleichwertigkeit anderer
-Ausbildungen und legt die Zusatzbedingungen für die Kandidatinnen und
-Kandidaten
-fest,
-die
-keinen
-eidgenössischen
-gymnasialen
-Maturitätsausweis haben.
+2 Die Direktion entscheidet über die Gleichwertigkeit anderer Ausbildungen
+und legt die Zusatzbedingungen für die Kandidatinnen und Kandidaten fest,
+die keinen eidgenössischen gymnasialen Maturitätsausweis haben.
 3
 Alle Kandidatinnen und Kandidaten haben sich einem
 Aufnahmeverfahren zu unterziehen, dessen Modalitäten und Bedingungen
 im Reglement festgelegt werden.
-4 Die Zulassung kann ausnahmsweise beschränkt werden, wenn wegen
+4
+
+Pädagogische Hochschule – G
+
+412.2.1
+
+4 Die
+
+Zulassung kann ausnahmsweise beschränkt werden, wenn wegen
 nicht ausreichender Aufnahmekapazitäten der PH oder ungenügender
 Anzahl Praktikumsplätze die Qualität der Ausbildung nicht mehr
 gewährleistet werden kann.
@@ -215,37 +225,33 @@ gewährleistet werden kann.
 Massnahme von Jahr zu Jahr einzuführen. Die Auswahl der Kandidatinnen
 und Kandidaten erfolgt aufgrund einer Eignungsabklärung.
 Art. 11
+
 Verantwortungssinn
+
 Das Studium wird so organisiert, dass die Selbständigkeit der Studierenden
 und ihr Verantwortungs- und Solidaritätssinn gefördert wird. Besondere
 Aufmerksamkeit wird ihrer Fähigkeit zur Teamarbeit geschenkt.
 Art. 12
 Rechte und Pflichten
-1 Die Studierenden nehmen aktiv am Schulleben teil. Einzeln und
+Die Studierenden nehmen aktiv am Schulleben teil. Einzeln und
 gemeinsam haben sie das Recht, vom Direktionsrat über die sie
 betreffenden Fragen informiert zu werden und den Direktionsorganen
-Vorschläge zur Arbeitsweise der PH und ihrer Abteilungen zu
-unterbreiten.
+Vorschläge zur Arbeitsweise der PH und ihrer Abteilungen zu unterbreiten.
 2 Zur Ausübung ihres Mitwirkungsrechts, das ihnen vom Gesetz oder
 Reglement her zusteht, bilden sie eine Versammlung, der beide
 sprachlichen Abteilungen angehören.
-
-5
-
-Pädagogische Hochschule – G
-
-412.2.1
-
-3 Die
-
-Studierenden haben die Reglemente und die Weisungen der PH
+3 Die Studierenden haben die Reglemente und die Weisungen der PH
 einzuhalten.
+1
+
 Art. 13
+
 Schulgeld und andere Gebühren
+
 1 Für den Besuch der PH muss ein Schulgeld entrichtet werden.
-2 Für die besonderen Leistungen der PH können Gebühren erhoben
-werden.
+2 Für die besonderen Leistungen der PH können Gebühren erhoben werden.
 3 Die Schulgelder und die Gebühren werden vom Staatsrat festgelegt. Die
+
 PH-Verwaltung erhebt sie bei den Studierenden.
 4 Bei der Festlegung der Schulgelder kann der Staatsrat den
 ausserkantonalen
@@ -255,14 +261,25 @@ Studierenden
 berücksichtigen;
 interkantonale Vereinbarungen bleiben vorbehalten.
 Art. 14
+
 Disziplinarstrafen
-1 Gegen Studierende, die die Gesetzes- oder Reglementsvorschriften
+
+1
+
+Gegen Studierende, die die Gesetzes- oder Reglementsvorschriften
 schuldhaft übertreten oder das Berufsethos, das von einer angehenden
 Lehrperson erwartet wird, verletzen, können Disziplinarstrafen verhängt
 werden.
 2 Die höchste Strafe ist der Ausschluss. Er wird vom Direktionsrat
 ausgesprochen.
+5
+
+Pädagogische Hochschule – G
+
+412.2.1
+
 3 Das Reglement legt die Strafen und das Disziplinarverfahren fest.
+
 B. Ausbildnerinnen und Ausbildner
 Art. 15
 Zusammensetzung
@@ -278,18 +295,16 @@ Erziehungswesens erworben haben.
 oder ein Diplom der Tertiärstufe ihres Fachbereiches haben.
 4 Die Praxisausbildnerinnen und Praxisausbildner sind in erster Linie
 Klassenlehrerinnen und Klassenlehrer einer Klasse des Vorschulunterrichts
-6
-
-Pädagogische Hochschule – G
-
-412.2.1
-
 oder der Primarschule und werden berufen, teilzeitlich an der didaktischen
 Ausbildung der PH mitzuarbeiten. Diese sichert und übernimmt deren
 besondere Ausbildung.
 Art. 16
+
 Status
-1 Die Ausbildnerinnen und Ausbildner werden auf Antrag des
+
+1
+
+Die Ausbildnerinnen und Ausbildner werden auf Antrag des
 Direktionsrates der PH von der Direktion angestellt.
 2 Die Ausbildnerinnen und Ausbildner der PH unterstehen, unter Vorbehalt
 der besonderen Bestimmungen des Ausführungsreglementes, der
@@ -303,17 +318,28 @@ ihrer
 Berufsbildungstätigkeit unterstehen sie der Abteilungsleiterin oder dem
 Abteilungsleiter.
 Art. 17
+
 Mandat
+
 Die Ausbildnerinnen und Ausbildner sind mit dem Unterricht gemäss den
 verschiedenen Formen der Berufsbildung der Lehrpersonen beauftragt;
-ihnen können in Zusammenhang mit dem Auftrag der PH weitere
-Aufgaben oder Mandate übertragen werden. Sie können verpflichtet
-werden, an verschiedenen Institutionen zu arbeiten.
+ihnen können in Zusammenhang mit dem Auftrag der PH weitere Aufgaben
+oder Mandate übertragen werden. Sie können verpflichtet werden, an
+verschiedenen Institutionen zu arbeiten.
 Art. 18
+
 Mitwirkungsrecht
+
 1
+
 Die Ausbildnerinnen und Ausbildner sind berechtigt, den
 Direktionsorganen einzeln oder gemeinsam Vorschläge zur Tätigkeit, zu
+6
+
+Pädagogische Hochschule – G
+
+412.2.1
+
 den Ausbildungs- und Entwicklungsplänen sowie der Arbeitsweise der PH
 zu unterbreiten.
 2 Zur Ausübung ihres Mitwirkungsrechts, das ihnen vom Gesetz oder
@@ -324,21 +350,17 @@ Rücktritt
 Ausbildnerinnen und Ausbildner können unter Einhaltung einer
 sechsmonatigen Frist auf Ende eines Schuljahres von ihrer Funktion
 zurücktreten. Ein Rücktritt auf einen anderen Zeitpunkt kann eingereicht
-werden, wenn wichtige Gründe vorliegen oder die Parteien ihn
-vereinbaren.
+werden, wenn wichtige Gründe vorliegen oder die Parteien ihn vereinbaren.
 Art. 20
+
 Praktikumslehrerinnen und -lehrer
-1 Die PH beteiligt Praktikumslehrerinnen und -lehrer, welche die
+
+1
+
+Die PH beteiligt Praktikumslehrerinnen und -lehrer, welche die
 Studierenden zwecks Berufspraxis in ihrer Klasse aufnehmen und
 begleiten, an ihrem Grundausbildungsauftrag.
-7
-
-Pädagogische Hochschule – G
-
-412.2.1
-
 2
-
 Die
 Anstellungsbedingungen
 und
@@ -356,8 +378,11 @@ Im Rahmen ihrer Berufsbildungstätigkeit unterstehen die
 Praktikumslehrerinnen und -lehrer der Abteilungsleiterin oder dem
 Abteilungsleiter.
 Art. 21
+
 Temporäre oder gelegentliche Ausbildnerinnen und Ausbildner
+
 1 Die Abteilungsleiterinnen und -leiter können im Rahmen der Tätigkeiten
+
 und der Ausbildungsprogramme ihrer Abteilung Ausbildnerinnen und
 Ausbildner oder Referentinnen und Referenten für temporäre oder
 gelegentliche Mandate heranziehen.
@@ -366,6 +391,13 @@ nicht der Gesetzgebung für das Staatspersonal unterstellt. Ihre
 Anstellungsbedingungen und ihre Entlöhnung werden gemäss den
 Weisungen der Direktion für die Organisation der Lehrerweiterbildung
 festgelegt.
+
+7
+
+Pädagogische Hochschule – G
+
+412.2.1
+
 3. KAPITEL
 Grundausbildung – Pädagogische Beratung, Forschung und
 Entwicklung
@@ -377,23 +409,21 @@ b) Pädagogische Beratung, Forschung und Entwicklung.
 2 Jeder Bereich wird in zwei sprachlichen Abteilungen organisiert.
 A. Grundausbildung
 Art. 23
+
 Lehrpläne und Studienreglement
-1 Die Lehrpläne und das Studienreglement der Grundausbildung werden
-auf Antrag des Direktionsrates von der Direktion genehmigt.
-8
 
-Pädagogische Hochschule – G
+1 Die Lehrpläne und das Studienreglement der Grundausbildung werden auf
 
-412.2.1
-
-2 Die
-
-Lehrpläne entsprechen den interkantonalen Reglementen über die
+Antrag des Direktionsrates von der Direktion genehmigt.
+2 Die Lehrpläne entsprechen den interkantonalen Reglementen über die
 Anerkennung der Diplome.
-
 Art. 24
+
 Ausgestellte Ausweise
-1 Am Ende des Studiums stellt die Direktion den Kandidatinnen und
+
+1
+
+Am Ende des Studiums stellt die Direktion den Kandidatinnen und
 Kandidaten, die alle im Studienreglement festgelegten Bedingungen
 erfüllen, den Fähigkeitsausweis für den Unterricht an Kindergärten und
 Primarschulen aus. Auf der Grundlage von zusätzlichen im genannten
@@ -403,7 +433,9 @@ den Fähigkeitsausweis für den Unterricht ergänzen.
 entscheiden.
 B. Pädagogische Beratung, Forschung und Entwicklung
 Art. 25
+
 Auftrag
+
 Der Bereich der pädagogischen Beratung, Forschung und Entwicklung hat
 folgenden Auftrag:
 a) Forschung und Entwicklung im Bereich des Unterrichts und der
@@ -411,26 +443,30 @@ Ausbildung;
 b) Lehrerweiterbildung;
 c) Zurverfügungstellung von Dokumentations- und technischen
 Ressourcen.
+8
+
+Pädagogische Hochschule – G
+
 Art. 26
+
+412.2.1
+
 Zusammenarbeit zwischen PH und Universität
+
 1 Dieser Bereich setzt sich zusammen aus drei vernetzten Dienststellen:
+
 a) Dienststelle für Forschung im Bereich des Unterrichts und der
 Ausbildung;
 b) Dienststelle für Weiterbildung;
 c) Didaktisches Zentrum.
 2 Die Dienststelle für Forschung im Bereich des Unterrichts und der
 Ausbildung ist ein gemeinsames Organ von Universität und PH. Sie ist
-Gegenstand von besonderen Reglementen im Rahmen der Vereinbarung
-zur Zusammenarbeit zwischen den beiden Einrichtungen.
-
-9
-
-Pädagogische Hochschule – G
-
-412.2.1
-
+Gegenstand von besonderen Reglementen im Rahmen der Vereinbarung zur
+Zusammenarbeit zwischen den beiden Einrichtungen.
 Art. 27
+
 Befugnisse der Leiterinnen und Leiter
+
 Die Leiterinnen und Leiter der Dienststellen des Bereichs der
 pädagogischen Beratung, Forschung und Entwicklung haben folgende
 Befugnisse:
@@ -453,19 +489,24 @@ Reglemente übertragen werden.
 die Kompetenz, Ausführungsbestimmungen für besondere Bereiche zu
 erlassen, abtreten.
 Art. 29
-Direktion
-1 Die Direktion 1) ist für die Ausbildung der Lehrpersonen verantwortlich.
-2 Sie überwacht die Erfüllung der Aufträge der PH, die diese gemäss
-diesem Gesetz und den Reglementen auszuüben hat.
-3 Sie übt ausserdem jene Kompetenzen aus, welche das Gesetz oder das
-Reglement nicht ausdrücklich einer andern Behörde zusprechen.
-1) Heute: Direktion für Erziehung, Kultur und Sport.
 
-10
+Direktion
+
+1 Die Direktion 1) ist für die Ausbildung der Lehrpersonen verantwortlich.
+
+9
 
 Pädagogische Hochschule – G
 
 412.2.1
+
+2 Sie
+
+überwacht die Erfüllung der Aufträge der PH, die diese gemäss
+diesem Gesetz und den Reglementen auszuüben hat.
+3 Sie übt ausserdem jene Kompetenzen aus, welche das Gesetz oder das
+Reglement nicht ausdrücklich einer andern Behörde zusprechen.
+1) Heute: Direktion für Erziehung, Kultur und Sport.
 
 B. Organisation der PH
 Art. 30
@@ -489,7 +530,12 @@ b) Sie unterstützt die Tätigkeit und die Entwicklung der PH und
 unterbreitet dem Direktionsrat Empfehlungen zu allen Fragen von
 allgemeinem Interesse betreffend die PH.
 c) Sie stellt Antrag zuhanden der Direktion und des Staatsrates zur
-Mehrjahresplanung, zum Globalbudget, zum Budget, zur
+Mehrjahresplanung,
+zum
+Globalbudget,
+zum
+Budget,
+zur
 Jahresrechnung und zum Tätigkeitsbericht der PH.
 d) Sie stellt zuhanden der Direktion und des Staatsrates Antrag zur
 Auswahl der Abteilungsleiterinnen und Abteilungsleiter und der
@@ -497,22 +543,25 @@ Rektorin oder des Rektors.
 e) Sie stellt Antrag zu den Reglementen der PH.
 f) Sie unterzieht die Tätigkeit und den Betrieb der PH ganz oder teilweise
 einer regelmässigen Evaluation.
+
+10
+
+Pädagogische Hochschule – G
+
 Art. 33
+
+412.2.1
+
 c) Zusammensetzung und Arbeitsweise
-1 Die PH-Kommission setzt sich aus einer Präsidentin oder einem
+
+1
+
+Die PH-Kommission setzt sich aus einer Präsidentin oder einem
 Präsidenten, einer Vizepräsidentin oder einem Vizepräsidenten und neun
 Mitgliedern zusammen, die vom Staatsrat in dem Sinne ernannt werden,
 dass die beiden Sprachgemeinschaften vertreten sind. Das Mandat dauert
 vier Jahre und kann einmal erneuert werden.
-
-11
-
-Pädagogische Hochschule – G
-
-412.2.1
-
 2 Die Versammlung der PH-Ausbildnerinnen und PH-Ausbildner und die
-
 Versammlung der PH-Studierenden sind in der Kommission vertreten.
 3 Die Mitglieder des Direktionsrats nehmen mit beratender Stimme an den
 Sitzungen teil und führen deren Sekretariat.
@@ -530,7 +579,9 @@ amtet als Rektorin bzw. Rektor.
 auf Verlangen von mindestens zwei Abteilungsleiterinnen und -leitern
 einberufen werden.
 Art. 35
+
 b) Befugnisse
+
 Der Direktionsrat hat folgende Befugnisse:
 a) Er leitet die PH in pädagogischer und administrativer Hinsicht.
 b) Er stellt die Entwicklung der Schule sicher und sorgt für ihre Öffnung
@@ -545,18 +596,17 @@ das Globalbudget und den Entwurf des allgemeinen Budgets.
 f) Er beantragt bei der Direktion die Anstellung der Ausbildnerinnen und
 Ausbildner und der administrativen und technischen Mitarbeiterinnen
 und Mitarbeiter.
-g) Er stellt die Rechnungsführung der PH, die Personalverwaltung und
-eine zweckmässige Nutzung der Räumlichkeiten und Ausrüstungen der
-PH sicher.
-h) Er hört zu wichtigen Entscheiden die PH-Kommission an und
-behandelt deren Vorschläge.
-
-12
+11
 
 Pädagogische Hochschule – G
 
 412.2.1
 
+g) Er stellt die Rechnungsführung der PH, die Personalverwaltung und
+eine zweckmässige Nutzung der Räumlichkeiten und Ausrüstungen der
+PH sicher.
+h) Er hört zu wichtigen Entscheiden die PH-Kommission an und behandelt
+deren Vorschläge.
 i) Er übt die Kompetenzen aus, die das Gesetz oder die Reglemente nicht
 ausdrücklich einem anderen Organ vorbehalten.
 Art. 36
@@ -575,7 +625,9 @@ oder -leiter vollumfänglich bei. Während der Dauer des Mandats wird die
 Rektorin oder der Rektor ganz oder teilweise von Unterrichtsaufgaben
 befreit.
 Art. 37
+
 b) Befugnisse
+
 Die Person, die das Amt der Rektorin oder des Rektors der PH bekleidet,
 hat folgende Befugnisse:
 a) Sie leitet den Direktionsrat, führt den Vorsitz, vollzieht Entscheide des
@@ -591,21 +643,20 @@ Abteilungsleiterinnen und -leiter
 a) Bezeichnung
 1 Die Abteilungsleiterinnen und -leiter werden von der Direktion
 bezeichnet. Ihr Mandat dauert vier Jahre und ist zweimal erneuerbar. Für
-die amtierende Rektorin oder den amtierenden Rektor ist ein viertes
-Mandat zulässig.
-2 Die für die Grundausbildung verantwortlichen Abteilungsleiterinnen und
--leiter werden grundsätzlich unter den Dozentinnen und Dozenten
-ausgewählt.
+die amtierende Rektorin oder den amtierenden Rektor ist ein viertes Mandat
+zulässig.
 
-13
+12
 
 Pädagogische Hochschule – G
 
 412.2.1
 
-3 Die
+2 Die für die Grundausbildung verantwortlichen Abteilungsleiterinnen und
 
-Abteilungsleiterinnen und -leiter des Bereichs der pädagogischen
+-leiter werden grundsätzlich unter den Dozentinnen und Dozenten
+ausgewählt.
+3 Die Abteilungsleiterinnen und -leiter des Bereichs der pädagogischen
 Beratung, Forschung und Entwicklung werden grundsätzlich unter den
 Leiterinnen und Leitern der Dienststellen dieses Bereichs ausgewählt.
 Art. 39
@@ -626,8 +677,8 @@ Verwaltung des Personals und der Studierenden sicher.
 b) Sie erarbeiten in Zusammenarbeit mit den betroffenen Organen die
 Ausbildungs- und Tätigkeitsprogramme.
 c) Sie sorgen dafür, dass die erteilten Ausbildungen oder die erbrachten
-Leistungen den Anforderungen des Lehrberufs und dem Auftrag der
-PH entsprechen.
+Leistungen den Anforderungen des Lehrberufs und dem Auftrag der PH
+entsprechen.
 d) Sie vertreten ihre Abteilung in den ihrer Tätigkeit entsprechenden
 kantonalen und interkantonalen Kommissionen.
 e) ...
@@ -635,30 +686,30 @@ e) ...
 Teil ihrer Zeit dem Unterricht.
 Art. 40
 
-c) Befugnisse der Abteilungsleiterinnen und -leiter des
-Bereichs der pädagogischen Beratung, Forschung und
-Entwicklung
+c) Befugnisse der Abteilungsleiterinnen und -leiter des Bereichs
+der pädagogischen Beratung, Forschung und Entwicklung
 1 Die beiden Abteilungsleiterinnen und -leiter des Bereichs der
 pädagogischen Beratung, Forschung und Entwicklung haben innerhalb
 ihrer Abteilung folgende Befugnisse:
 a) Sie stellen die Koordination der Tätigkeiten und Leistungen der
 Dienststellen sicher.
 b) Sie sorgen dafür, dass die erteilten Ausbildungen oder die erbrachten
-Leistungen den Anforderungen des Lehrberufs und dem Auftrag der
-PH entsprechen.
+Leistungen den Anforderungen des Lehrberufs und dem Auftrag der PH
+entsprechen.
 c) ...
 2 Die Abteilungsleiterinnen und -leiter des Bereichs der pädagogischen
 Beratung, Forschung und Entwicklung bleiben vollumfänglich für eine der
 Dienststellen der Abteilung verantwortlich.
-
-14
+13
 
 Pädagogische Hochschule – G
 
+Art. 41
+
 412.2.1
 
-Art. 41
 Administratives und technisches Personal
+
 Die PH-Verwaltung verfügt über administratives und technisches Personal,
 das der Rektorin oder dem Rektor unterstellt ist und der Gesetzgebung für
 das Staatspersonal untersteht.
@@ -673,8 +724,11 @@ Schulgeldern, den Gebühren und den Beiträgen der Studierenden oder
 Dritter sichergestellt; die interkantonalen Vereinbarungen bleiben
 vorbehalten.
 Art. 43
+
 b) Globalbudget und Budget
+
 1 Nach Überprüfung der Mehrjahresplanung beschliesst der Staatsrat auf
+
 Antrag der Direktion das für den Betrieb und die Entwicklung der PH
 nötige Globalbudget.
 2
@@ -699,40 +753,37 @@ Rektors
 1 Gegen jeden Entscheid einer Ausbildnerin oder eines Ausbildners, einer
 Abteilungsleiterin oder eines Abteilungsleiters oder der Rektorin oder des
 Rektors, der die Stellung einer oder eines Studierenden beeinträchtigt oder
-
-15
-
-412.2.1
+zu beeinträchtigen vermag, kann innert zehn Tagen beim Direktionsrat der
+PH schriftlich Einsprache erhoben werden.
+14
 
 Pädagogische Hochschule – G
 
-zu beeinträchtigen vermag, kann innert zehn Tagen beim Direktionsrat der
-PH schriftlich Einsprache erhoben werden.
+412.2.1
+
 2 Der Direktionsrat entscheidet innert kurzer Frist.
 3 Der Staatsrat regelt das Einspracheverfahren.
+
 Art. 45
 b) Entscheide des Direktionsrats
 Gegen jeden Entscheid des Direktionsrates, der die Stellung einer oder
 eines Studierenden beeinträchtigt oder zu beeinträchtigen vermag, kann
 innert zehn Tagen bei der Direktion Beschwerde eingereicht werden.
 Art. 46
+
 Entscheide bezüglich Abschlussprüfungen
-1 Gegen jeden Entscheid zu den Abschlussprüfungen kann innert zehn
+
+1 Gegen
+
+jeden Entscheid zu den Abschlussprüfungen kann innert zehn
 Tagen bei der Behörde, die über die Ausstellung des Diploms entscheidet,
 Einsprache erhoben werden.
 2 Gegen den Einspracheentscheid kann innert zehn Tagen bei der Direktion
 Beschwerde eingereicht werden.
 Art. 47
 Entscheide der Direktion
-Gegen Entscheide der Direktion
-Beschwerde eingereicht werden.
-
-kann
-
-beim
-
-Verwaltungsgericht
-
+Gegen Entscheide der Direktion kann beim Kantonsgericht Beschwerde
+eingereicht werden.
 Art. 48
 Rechtsmittelbelehrung
 Jeder schriftliche Entscheid, der die Stellung von Studierenden
@@ -740,8 +791,11 @@ beeinträchtigt oder zu beeinträchtigen vermag, und jeder Entscheid zu den
 Abschlussprüfungen muss einen Hinweis auf das offenstehende
 Rechtsmittel und auf die Einsprache- und Beschwerdefrist enthalten.
 Art. 49
+
 Aufsichtsbeschwerde der Studierenden
+
 1 Sind die Rechtsmittel der Einsprache oder der Beschwerde nicht gegeben,
+
 so können die Studierenden Aufsichtsbeschwerde einreichen gegen
 Handlungen oder Unterlassungen einer Mitarbeiterin oder eines
 Mitarbeiters oder einer verantwortlichen Person der PH, die sie persönlich
@@ -750,15 +804,7 @@ oder der Reglemente verstossen.
 2 Die Beschwerdeinstanz beurteilt, ob die Beschwerde begründet ist, und
 informiert die Beschwerdeführerin oder den Beschwerdeführer über ihren
 Entscheid.
-
-16
-
-Pädagogische Hochschule – G
-
-412.2.1
-
 3
-
 Den
 Studierenden,
 die
@@ -770,7 +816,15 @@ werden.
 4 Die Beschwerdeführerin oder der Beschwerdeführer kann innert zehn
 Tagen gegen den Entscheid, der die Aufsichtsbeschwerde als unzulässig
 erklärt oder abweist oder Verfahrenskosten auferlegt, Beschwerde erheben.
-5 Der Staatsrat bezeichnet die Beschwerdebehörden und regelt das
+15
+
+Pädagogische Hochschule – G
+
+412.2.1
+
+5
+
+Der Staatsrat bezeichnet die Beschwerdebehörden und regelt das
 Verfahren.
 Art. 50
 
@@ -792,37 +846,44 @@ Kandidatinnen und Kandidaten anwendbar, die ihre Ausbildung am
 Kantonalen Lehrerseminar spätestens 1998 (fünfjährige Ausbildungen)
 oder 1999 (kürzere Ausbildungen) begonnen haben.
 2 Das gleiche gilt für die Inhaberinnen und Inhaber eines gymnasialen
-Maturitätsausweises oder eines als gleichwertig anerkannten Ausweises,
-die ihre Ausbildung am Kantonalen Lehrerseminar spätestens im Jahr 2000
+Maturitätsausweises oder eines als gleichwertig anerkannten Ausweises, die
+ihre Ausbildung am Kantonalen Lehrerseminar spätestens im Jahr 2000
 begonnen haben.
-3 Die Schülerinnen und Schüler des Kantonalen Lehrerseminars, welche
-die Abschlussprüfung im Juni 2003 nicht bestehen, können diese Prüfung
-nach den Bedingungen der vorgenannten Gesetzgebung wiederholen.
+3 Die Schülerinnen und Schüler des Kantonalen Lehrerseminars, welche die
+Abschlussprüfung im Juni 2003 nicht bestehen, können diese Prüfung nach
+den Bedingungen der vorgenannten Gesetzgebung wiederholen.
 4 Die vom Kantonalen Lehrerseminar bis zum Jahre 2003 ausgehändigten
 Diplome behalten ihre volle Gültigkeit. Bescheinigte Zusatzausbildungen,
 deren Modalitäten im Ausführungsreglement festgelegt werden, werden
 den Inhaberinnen und Inhabern dieser Diplome vorgeschlagen im Hinblick
 auf die Erlangung von zusätzlichen Kompetenzen, welche dem Lehrplan
-17
-
-Pädagogische Hochschule – G
-
-412.2.1
-
 der PH entsprechen. Diese Ausbildungen werden grundsätzlich im Rahmen
 der Weiterbildung angeboten.
 Art. 52
+
 Erstmalige Aufnahme
+
 Erstmals werden im Herbst 2002 Studierende aufgenommen.
+
+16
+
+Pädagogische Hochschule – G
+
 Art. 53
+
+412.2.1
+
 Änderung bisherigen Rechts
+
 Das Gesetz vom 11. April 1991 über den Mittelschulunterricht (SGF
 412.0.1) wird wie folgt geändert:
 ...
 Art. 54
+
 Vollzug und Inkrafttreten
+
 Der Staatsrat ist mit dem Vollzug dieses Gesetzes beauftragt; er legt das
 Datum seines Inkrafttretens fest. 1)
 1) Datum des Inkrafttretens: 1. Februar 2000 (StRB 25.1.2000).
 
-18
+17
