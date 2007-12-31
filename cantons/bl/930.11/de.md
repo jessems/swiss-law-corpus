@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "930.11"
 title: "Verordnung über die Taxen und Tarife der kantonalen Krankenhäuser"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/13746/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/13748/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3322"
 format: "pdf"
 ---
@@ -58,7 +58,7 @@ SR 832.10
 SR 832.20
 Die Verträge und Abkommen liegen - soweit sie in der Gesetzessammlung nicht publiziert sind - bei der Volkswirtschaftsund Sanitätsdirektion zur Einsicht auf.
 
-78 - 1.1.2007
+80 - 1.1.2008
 
 930.11
 
@@ -179,7 +179,7 @@ MTK; Medizinaltarif-Kommission UVG
 BAMV; Bundesamt für Militärversicherung
 BSV; Bundesamt für Sozialversicherung
 
-78 - 1.1.2007
+80 - 1.1.2008
 
 930.11
 
@@ -292,7 +292,7 @@ Angaben zu den Taxpunktwerten
 Taxpunktwerte für stationäre und ambulante Einzelleistungen
 Die Taxpunktwerte für stationäre und ambulante Einzelleistungen sind in Anhang
 4 festgehalten.
-78 - 1.1.2007
+80 - 1.1.2008
 
 1
 2
@@ -318,17 +318,17 @@ Kantonsspitäler Liestal und Bruderholz (KSL und KSB)
 1.1.11 In der Allgemeinen Abteilung des KSL und KSB beträgt die Tagesvollpauschale für:
 a. Personen mit Wohnsitz im Kanton
 aa. als Selbstzahlerinnen oder Selbstzahler sowie als Versicherte
-775 Fr.
+800 Fr.
 der Privatassekuranz
 ab. als Berechtigte der öffentlichen Fürsorge und als Schützlinge
 anerkannter, gemeinnütziger Institutionen: die Vertragstaxe der
 KVG-Versicherten
 b. Personen mit Wohnsitz in anderen Kantonen (inkl. KVG-41 Absatz 3-Fällen), im EG/EFTA-Ausland gemäss § 7 Buchstabe i
-dieser Verordnung sowie Auslandschweizerinnen und Ausland990 Fr.
+dieser Verordnung sowie Auslandschweizerinnen und Ausland- 1025 Fr.
 schweizer
-c. Personen mit Wohnsitz im Ausland (ausserhalb EG/EFTA-Raum) 1020 Fr.
+c. Personen mit Wohnsitz im Ausland (ausserhalb EG/EFTA-Raum) 1055 Fr.
 d. gesunde Säuglinge (nicht bei KVG-Versicherten)
-65 Fr.
+70 Fr.
 1.1.2
 
 1.1.3
@@ -350,10 +350,10 @@ in der 2. Pflegeklasse für:
 1. Personen mit Wohnsitz im Kanton
 2. Personen mit Wohnsitz in anderen Kantonen
 3. Personen mit Wohnsitz im Ausland
-Fassung vom 28. November 2006 (GS 35.1045), in Kraft seit 1. Januar 2007.
-Fassung vom 28. November 2006 (GS 35.1045), in Kraft seit 1. Januar 2007.
+Fassung vom 25. September 2007 (GS 36.296), in Kraft seit 1. Januar 2008.
+Fassung vom 25. September 2007 (GS 36.296), in Kraft seit 1. Januar 2008.
 
-78 - 1.1.2007
+80 - 1.1.2008
 
 930.11
 
@@ -369,11 +369,11 @@ in der 1. Pflegeklasse für:
 
 2.
 
-100 Fr.
-625 Fr.
-800 Fr.
-965 Fr.
 110 Fr.
+650 Fr.
+820 Fr.
+980 Fr.
+120 Fr.
 
 Versicherte der Allgemeinen Abteilung zahlen für ein gewünschtes, verfügbares und belegtes Einerzimmer oder Zweierzimmer einen Komfortzuschlag. Dasselbe gilt auch für Versicherte der 2. Pflegeklasse, die ein
 Einerzimmer wünschen. Die Höhe des Komfortzuschlages wird von der
@@ -395,19 +395,19 @@ dieser Verordnung sowie Auslandschweizerinnen und Auslandschweizer
 c. Personen mit Wohnsitz im Ausland (ausserhalb EG/EFTARaum)
 d. gesunde Säuglinge (nicht bei KVG-Versicherten)
 
-515 Fr.
-695 Fr.
-860 Fr.
+600 Fr.
+720 Fr.
+870 Fr.
 
 1
 
-Fassung vom 28. November 2006 (GS 35.1045), in Kraft seit 1. Januar 2007.
+Fassung vom 25. September 2007 (GS 36.296), in Kraft seit 1. Januar 2008.
 
-730 Fr.
+750 Fr.
 
-895 Fr.
-925 Fr.
-65 Fr.
+920 Fr.
+950 Fr.
+70 Fr.
 
 930.11
 
@@ -445,14 +445,14 @@ in der 1. Pflegeklasse für:
 
 1
 
-495 Fr.
-660 Fr.
-830 Fr.
-100 Fr.
-595 Fr.
-760 Fr.
-930 Fr.
+560 Fr.
+680 Fr.
+840 Fr.
 110 Fr.
+610 Fr.
+780 Fr.
+940 Fr.
+120 Fr.
 
 Versicherte der Allgemeinen Abteilung zahlen für ein gewünschtes, verfügbares und belegtes Einerzimmer oder Zweierzimmer einen Komfortzuschlag. Dasselbe gilt auch für Versicherte der 2. Pflegeklasse, die ein
 Einerzimmer wünschen. Die Höhe des Komfortzuschlages wird von der
@@ -467,7 +467,7 @@ Zimmer in einer Abteilung gewünscht und belegt, in der zusätzlich Leistungen z
 a.
 
 Personen mit Wohnsitz im Kanton
-1. als Selbstzahler oder Selbstzahlerinnen sowie Versicher- 580 / 450 Fr.
+1. als Selbstzahler oder Selbstzahlerinnen sowie Versicher- 600 / 465 Fr.
 te der Privatassekuranz
 2. als Berechtigte der öffentlichen Fürsorge und als Schützlinge anerkannter, gemeinnütziger Institutionen: die Vertragstaxe der KVG-Versicherten
 
@@ -484,10 +484,10 @@ d.
 
 3.1.2
 
-78 - 1.1.2007
+80 - 1.1.2008
 
-675 / 525 Fr.
-175 Fr.
+695 / 540 Fr.
+200 Fr.
 
 Die Spitalverwaltung darf Selbstzahlertaxen für Personen in bescheidenen wirtschaftlichen Verhältnissen und mit Wohnsitz im Kanton herabsetzen.
 
@@ -507,13 +507,13 @@ dem letzten Klinikaufenthalt 60 Tage Hochtaxe erreicht sind.
 
 Kantonale Psychiatrische Klinik (KPK)
 
-Fassung vom 28. November 2006 (GS 35.1045), in Kraft seit 1. Januar 2007.
+Fassung vom 25. September 2007 (GS 36.296), in Kraft seit 1. Januar 2008.
 
-655 / 505 Fr.
+675 / 520 Fr.
 
 1
 
-Fassung vom 28. November 2006 (GS 35.1045), in Kraft seit 1. Januar 2007.
+Fassung vom 25. September 2007 (GS 36.296), in Kraft seit 1. Januar 2008.
 
 930.11
 
@@ -552,9 +552,9 @@ b.
 
 1
 
-675 Fr.
-755 Fr.
-875 Fr.
+695 Fr.
+775 Fr.
+900 Fr.
 
 Versicherte der Allgemeinen Abteilung zahlen für ein gewünschtes, verfügbares und belegtes Einerzimmer oder Zweierzimmer einen Komfortzuschlag. Dasselbe gilt auch für Versicherte der 2. Pflegeklasse, die ein
 Einerzimmer wünschen. Die Höhe des Komfortzuschlages wird von der
@@ -569,9 +569,9 @@ verrechenbaren Einzelleistungen
 a.
 b.
 
-595 Fr.
-695 Fr.
-770 Fr.
+615 Fr.
+715 Fr.
+790 Fr.
 
 In der Tagesvollpauschale der Allgemeinen Abteilung sind alle Leistungen
 inbegriffen, die nicht in nachstehender Ziffer 4.2 ausdrücklich aufgeführt
@@ -579,9 +579,9 @@ sind. Es sind dies namentlich:
 ärztliche Behandlung und Krankenpflege;
 Unterkunft und Verpflegung;
 
-Fassung vom 28. November 2006 (GS 35.1045), in Kraft seit 1. Januar 2007.
+Fassung vom 25. September 2007 (GS 36.296), in Kraft seit 1. Januar 2008.
 
-78 - 1.1.2007
+80 - 1.1.2008
 
 930.11
 
@@ -688,7 +688,6 @@ Geburtskategorie
 einfache Geburt
 mittlere Geburt
 Geburt mit Komplikationen
-78 - 1.1.2007
 
 Arzthonorar in Taxpunkten
 bis 170
@@ -707,15 +706,10 @@ Bei längerem Spitalaufenthalt nach der Geburt auf der gleichen Klinik / Abteilu
 kann ab dem 21. Tag zusätzlich das Arzthonorar gemäss Ziffer 4.5.3 Buchstabe
 b verrechnet werden. Die Gebärsaal- und Anästhesietaxen richten sich nach den
 Ziffern 5.2/5.3 nachstehend.
-4.5.3
+4.5.31 Das Arzthonorar für die 2. Pflegeklasse für eine stationäre Behandlung
+ohne operativen Eingriff/Geburt beträgt:
 a.
 b.
-
-Das Arzthonorar für die 2. Pflegeklasse für eine stationäre Behandlung
-ohne operativen Eingriff/Geburt beträgt:
-
-für die erste Untersuchung: bis 50 Taxpunkte;
-für die tägliche Behandlung: bis 10 Taxpunkte.
 
 Bei Langzeitpatientinnen und -patienten ist das Arzthonorar im KSB, KSL und
 KSLa pro Klinik-Aufenthalt und pro 180 Tage auf 400 Taxpunkte beschränkt.
@@ -746,14 +740,28 @@ Anhang 4, Ziffer 1. Wo die Taxpunktangaben fehlen, werden die Leistungen mit
 Franken-Beträgen gemäss den effektiven Kosten belastet.
 5.1
 
+1
+
+80 - 1.1.2008
+
+für die erste Untersuchung: bis 50 Taxpunkte;
+für die tägliche Behandlung: bis 12 Taxpunkte.
+
 Konsilien werden separat gemäss Aufwand verrechnet.
 
-5.2 Anästhesie/Narkose: Bei stationären Privatpatienten (1. und 2. Pflegeklasse)
-werden nachstehende Tarifpositionen angewendet:
+Fassung vom 25. September 2007 (GS 36.296), in Kraft seit 1. Januar 2008.
 
 930.11
 
 15
+
+16
+
+5.2 1 Anästhesie/Narkose: Bei stationären Privatpatienten (1. und 2. Pflegeklasse)
+werden nachstehende Tarifpositionen angewendet:
+
+Intensivpflegestation Honorar ab 11. Tag
+
 Anästhesien (inkl. Material und Narkosemittel, exkl. Medikamente,
 Blutkonserven und Blutersatz sowie Blutaufbereitungskosten)
 Kleine Operation
@@ -764,16 +772,18 @@ Mittlere Geburt
 Schwere Geburt
 Sectio caesarea (mit und ohne Sterilisation)
 
-Taxpunkte
-45
-100
-175
-250
-95
-125
-220
+5.6 1 Aufwachraum:
 
-5.3 Operations- und Gebärsaalbenützung: Bei stationären Privatpatienten (1.
+Taxpunkte
+47
+105
+183
+260
+100
+130
+230
+
+5.3 2 Operations- und Gebärsaalbenützung: Bei stationären Privatpatienten (1.
 und 2. Pflegeklasse) werden nachstehende Tarifpositionen angewendet. In
 dieser Taxe ist der Operationsaufwand (Personal- und Sachkosten,
 Operations- und Gebärsaalbenützung, Materialverbrauch) inbegriffen. Nicht
@@ -791,64 +801,68 @@ Schwere Geburt
 Sectio caesarea (mit und ohne Sterilisation)
 
 Taxpunkte
-90
+94
+210
+366
+520
+70
+100
+140
 200
-350
-500
-65
-95
-130
-190
-440
+460
 
 5.4
 
 Fixationsverbände aus Gips oder Kunststoff: In den Leistungspositionen für
 das Anlegen der Fixationsverbände sind Saalbenützung gemäss Spitalleistungskatalog Position 3061.01 und Materialkosten eingeschlossen.
 
-5.5
+5.5 3
 
 Reanimation/Arzthonorar Intensivpflegestation:
 
 Reanimation ausserhalb der Intensivpflegestation
 Intensivpflegestation Honorar 1. - 10. Tag
-Intensivpflegestation Honorar ab 11. Tag
-5.6
+1
+2
+3
 
-Aufwachraum:
+Fassung vom 25. September 2007 (GS 36.296), in Kraft seit 1. Januar 2008.
+Fassung vom 25. September 2007 (GS 36.296), in Kraft seit 1. Januar 2008.
+Fassung vom 25. September 2007 (GS 36.296), in Kraft seit 1. Januar 2008.
 
-78 - 1.1.2007
-
-80 Fr./Viertelstunde
-180 Fr.
-50 Fr.
+80 - 1.1.2008
 
 930.11
-
-16
+55 Fr.
 
 Aufwachraum
 Taxpunkte
 Pauschale pro Benützung, länger als 1 Stunde bis max. 5 Stunden
-60
+62
 Pauschale pro Benützung, über 5 Stunden pro Stunde
 8
-5.7
-
-Hebammentaxe:
-
+5.7 2 Hebammentaxe:
 Hebammentaxe
 Normalgeburt
 Mehrlingsgeburt
 
 Taxpunkte
-70
-90
+75
+95
 
 5.8 Medikamente, Anästhesie- und Kontrastmittel, etc.: Die Medikamente werden
 zum SL-Preis bzw. wo kein solcher besteht zum Publikumspreis verrechnet.
 5.9 Bei Prothesen/Endoprothesen, Osteosynthese- und Implantationsmaterial,
 orthopädischen Hilfsmitteln und Pacemakern wird der Einstandspreis zuzüglich 10 % in Rechnung gestellt.
+
+80 Fr./Viertelstunde
+190 Fr.
+
+1
+2
+
+Fassung vom 25. September 2007 (GS 36.296), in Kraft seit 1. Januar 2008.
+Fassung vom 25. September 2007 (GS 36.296), in Kraft seit 1. Januar 2008.
 
 930.11
 
@@ -886,19 +900,18 @@ pro Tag Fr. 105.00
 - Einwohnerinnen und Einwohner anderer Kantone gemäss separater
 Vereinbarung
 Pflegekosten- und Betreuungskostenzuschlag (BESA-Punkte gemäss
-Heimvertrag 2004)
+geltendem Heimvertrag)
 - Stufe 1
-pro Tag 60 Fr.
+pro Tag 65 Fr.
 - Stufe 2
-pro Tag 110 Fr.
+pro Tag 115 Fr.
 - Stufe 3
-pro Tag 195 Fr.
-- Stufe 4
-pro Tag 245 Fr.
-Im KAL gilt in abweichung zu Ziffer 2.1 folgender
-Pflegekosten- und Betreuungskostenzuschlag
+pro Tag 205 Fr.
 - Stufe 4
 pro Tag 250 Fr.
+Im KAL gilt in abweichung zu Ziffer 2.1 folgender Pflegekosten- und Betreuungskostenzuschlag
+- Stufe 4
+pro Tag 257 Fr.
 - Reservationstaxe 1er-Zimmer
 pro Tag Fr. 105 Fr.
 - Reservationstaxe 2er-Zimmer
@@ -911,11 +924,11 @@ Tarifen und Preisen gemäss jeweils geltender Verträge bzw. gestützt auf
 diese Spitaltax- und Tarifverordnung.
 
 Fassung vom 29. November 2005 (GS 35.754), in Kraft seit 1. Januar 2006.
-Fassung vom 28. November 2006 (GS 35.1045), in Kraft seit 1. Januar 2007.
-Fassung vom 28. November 2006 (GS 35.1045), in Kraft seit 1. Januar 2007.
+Fassung vom 25. September 2007 (GS 36.296), in Kraft seit 1. Januar 2008.
+Fassung vom 25. September 2007 (GS 36.296), in Kraft seit 1. Januar 2008.
 Fassung vom 28. November 2006 (GS 35.1045), in Kraft seit 1. Januar 2007.
 
-78 - 1.1.2007
+80 - 1.1.2008
 
 18
 
@@ -948,46 +961,46 @@ Taxpunktwerte für stationäre und ambulante Einzelleistungen
 Es gelten - unter Vorbehalt der in Kapitel 1 genannten Verträge - folgende Taxpunktwerte:
 1. Leistungen des SLK-Tarifs:
 a. 4.95 Fr. für alle ambulanten grenzsanitarischen Untersuchungen,
-b. 6.70 Fr. für alle stationären Patientinnen und Patienten der 1. und 2.
+b. 7.30 Fr. für alle stationären Patientinnen und Patienten der 1. und 2.
 Pflegeklasse
 2 . TARMED-Leistungen:
 1.00 Fr. für alle ambulanten Patientinnen und -Patienten,
 3. Laborleistungen:
-a. 1.00 Fr. für alle ambulanten Patientinnen und Patienten,
-b. 1.35 Fr. für alle stationären Patientinnen und Patienten der 1. und 2.
+a. 0.90 Fr. für alle ambulanten Patientinnen und Patienten,
+b. 0.90 Fr. für alle stationären Patientinnen und Patienten der 1. und 2.
 Pflegeklasse
 4. Physikalische Therapie:
 a. 0.95 Fr. für alle ambulanten Patientinnen und -Patienten,
-b. 1.30 Fr. für alle stationären Patientinnen und Patienten der 1. und 2.
+b. 0.95 Fr. für alle stationären Patientinnen und Patienten der 1. und 2.
 Pflegeklasse
 5. Ergotherapie:
 a. 1.10 Fr. für alle ambulanten Patientinnen und Patienten,
-b. 1.50 für alle stationären Patientinnen und Patienten der 1. und 2. Pflegeklasse
+b. 1.10 für alle stationären Patientinnen und Patienten der 1. und 2. Pflegeklasse
 6. Logopädie:
 a. 1.00 Fr. für alle ambulanten Patientinnen und Patienten,
-b. 1.35 für alle stationären Patientinnen und Patienten der 1. und 2. Pflegeklasse
+b. 1.00 für alle stationären Patientinnen und Patienten der 1. und 2. Pflegeklasse
 7. Ernährungsberatung:
 a. 1.00 Fr. für alle ambulanten Patientinnen und Patienten,
-b. 1.35 für alle stationären Patientinnen und Patienten der 1. und 2. Pflegeklasse
+b. 1.00 für alle stationären Patientinnen und Patienten der 1. und 2. Pflegeklasse
 8. Diabetesberatung:
 a. 1.00 Fr. für alle ambulanten Patientinnen und Patienten,
-b. 1.35 für alle stationären Patientinnen und Patienten der 1. und 2. Pflegeklasse
+b. 1.00 für alle stationären Patientinnen und Patienten der 1. und 2. Pflegeklasse
 9. Besondere nicht-ärztliche Beratungs- und Pflegeleistungen:
 a. 1.00 Fr. für alle ambulanten Patientinnen und Patienten,
 1
 
-Fassung vom 29. November 2005 (GS 35.754), in Kraft seit 1. Januar 2006.
+Fassung vom 25. September 2007 (GS 36.296), in Kraft seit 1. Januar 2008.
 
-78 - 1.1.2007
+80 - 1.1.2008
 
 20
 
 930.11
 
-b. 1.35 für alle stationären Patientinnen und Patienten der 1. und 2. Pflegeklasse
+b. 1.00 für alle stationären Patientinnen und Patienten der 1. und 2. Pflegeklasse
 10. Neuropsychologische Leistungen:
 a. 1.00 Fr. für alle ambulanten Patientinnen und Patienten,
-b. 1.35 für alle stationären Patientinnen und Patienten der 1. und 2. Pflegeklasse
+b. 1.00 für alle stationären Patientinnen und Patienten der 1. und 2. Pflegeklasse
 11. Zahnärztliche Leistungen:
 a. 3.10 Fr. für alle ambulanten Patientinnen und Patienten,
-b. 4.20 für alle stationären Patientinnen und Patienten der 1. und 2. Pflegeklasse
+b. 4.35 für alle stationären Patientinnen und Patienten der 1. und 2. Pflegeklasse
