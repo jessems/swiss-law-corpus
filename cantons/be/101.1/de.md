@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "101.1"
 title: "Verfassung des Kantons Bern"
 lang: "de"
-version: "2006-06-01"
-source: "https://www.lexfind.ch/tolv/130191/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/130239/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23149"
 format: "pdf"
 ---
@@ -693,7 +693,8 @@ f
 
 weitere Sachbeschlüsse des Grossen Rates, wenn das Gesetz es vorschreibt sowie wenn der
 Grosse Rat oder 70 seiner Mitglieder es verlangen. Nicht referendumsfähig sind Wahlen,
-Justizgeschäfte, die Staatsrechnung und der Voranschlag. [Fassung vom 22. 9. 2002]
+Justizgeschäfte, der Geschäftsbericht [Fassung vom 24. 2. 2008] und der Voranschlag. [Fassung
+vom 22. 9. 2002]
 
 2 Das Referendum ist zustande gekommen, wenn innert drei Monaten seit Publikation der Vorlage 10 000
 
@@ -864,8 +865,8 @@ Regierungsrates fallen.
 
 Art. 75
 Planung
-Der Grosse Rat behandelt den Bericht über die Richtlinien der Regierungspolitik, den Finanzplan sowie
-weitere grundlegende Pläne in einzelnen Aufgabenbereichen.
+Der Grosse Rat behandelt den Bericht über die Richtlinien der Regierungspolitik, den Aufgaben- und
+Finanzplan [Fassung vom 24. 2. 2008] sowie weitere grundlegende Pläne in einzelnen Aufgabenbereichen.
 Art. 76
 Finanzbefugnisse
 Der Grosse Rat beschliesst über
@@ -875,7 +876,7 @@ den Voranschlag,
 
 b
 
-die Staatsrechnung,
+den Geschäftsbericht, [Fassung vom 24. 2. 2008]
 
 c
 
@@ -1060,9 +1061,9 @@ interkantonale Verträge, die entweder im Bereich seiner Verordnungskompetenzen 
 untergeordneter Bedeutung sind.
 Art. 89
 Finanzbefugnisse
-1 Der Regierungsrat erstellt den Finanzplan und verabschiedet den Voranschlag und die Staatsrechnung
+1 Der Regierungsrat erstellt den Aufgaben- und Finanzplan [Fassung vom 24. 2. 2008] und verabschiedet
 
-zuhanden des Grossen Rates.
+den Voranschlag und den Geschäftsbericht [Fassung vom 24. 2. 2008] zuhanden des Grossen Rates.
 2 Er beschliesst über
 
 a
@@ -1285,24 +1286,42 @@ Auswirkungen und deren Tragbarkeit zu überprüfen.
 Art. 101a [Eingefügt am 3. 3. 2002; Gewährleistung der Bundesversammlung durch Bundesbeschluss vom 12. 3.
 2003; BAG 03–57]
 
-Defizitbremse
+Schuldenbremse für die Laufende Rechnung [Fassung vom 24. 2. 2008]
 1 Der Voranschlag darf keinen Aufwandüberschuss ausweisen.
-2 Ein Aufwandüberschuss der Staatsrechnung wird dem Voranschlag des übernächsten Jahres belastet,
+2 Ein Aufwandüberschuss des Geschäftsberichts [Fassung vom 24. 2. 2008] wird dem Voranschlag des
 
-soweit er nicht durch Eigenkapital gedeckt ist.
+übernächsten Jahres belastet, soweit er nicht durch Eigenkapital gedeckt ist.
 3 Der Grosse Rat kann bei der Verabschiedung des Voranschlags von Absatz 1 abweichen, wenn
 
-mindestens drei Fünftel seiner Mitglieder es beschliessen. Bei der Genehmigung der Staatsrechnung ist
-Absatz 2 im Umfang des im Voranschlag beschlossenen Aufwandüberschusses nicht anwendbar. Der
-Fehlbetrag ist innert vier Jahren abzutragen.
+mindestens drei Fünftel seiner Mitglieder es beschliessen. Bei der Genehmigung des Geschäftsberichts
+[Fassung vom 24. 2. 2008] ist Absatz 2 im Umfang des im Voranschlag beschlossenen
+Aufwandüberschusses nicht anwendbar. Der Fehlbetrag ist innert vier Jahren abzutragen.
 
-4 Der Grosse Rat kann bei der Genehmigung der Staatsrechnung von Absatz 2 in einem festzulegenden
+4 Der Grosse Rat kann bei der Genehmigung des Geschäftsberichts [Fassung vom 24. 2. 2008] von Absatz
 
-Umfang abweichen, wenn mindestens drei Fünftel seiner Mitglieder es beschliessen. Ein Fehlbetrag ist
-innert vier Jahren abzutragen.
-Art. 101b [Eingefügt am 3. 3. 2002; Gewährleistung der Bundesversammlung durch Bundesbeschluss vom 12. 3.
-2003; BAG 03–57]
+2 in einem festzulegenden Umfang abweichen, wenn mindestens drei Fünftel seiner Mitglieder es
+beschliessen. Ein Fehlbetrag ist innert vier Jahren abzutragen.
+5 Buchgewinne und Abschreibungen auf Anlagen des Finanzvermögens werden für die Anwendung der
 
+Absätze 1 und 2 nicht berücksichtigt. [Eingefügt am 24. 2. 2008]
+Art. 101b [Fassung vom 24. 2. 2008]
+Schuldenbremse für die Investitionsrechnung
+1 Der Selbstfinanzierungsgrad der Nettoinvestitionen hat mittelfristig mindestens 100 Prozent zu betragen.
+2 Ein Selbstfinanzierungsgrad der Nettoinvestitionen unter 100 Prozent im Voranschlag ist im Aufgaben-
+
+und Finanzplan zu kompensieren.
+3 Ein Finanzierungsfehlbetrag im Geschäftsbericht ist im Voranschlag des übernächsten Jahres und der
+
+drei daran anschliessenden Jahre zu kompensieren.
+4 Der Grosse Rat kann die Frist für die Kompensation des Finanzierungsfehlbetrags auf acht Jahre
+
+verlängern oder auf die Kompensation ganz verzichten, wenn mindestens drei Fünftel seiner Mitglieder es
+beschliessen.
+5 Die Absätze 1 bis 4 gelangen zur Anwendung, wenn die Bruttoschuldenquote, definiert als Bruttoschuld
+
+relativ zum kantonalen Volkseinkommen, einen Wert von 12 Prozent übersteigt. Massgebend ist die Quote
+am Ende des vorausgegangenen Kalenderjahres.
+Art. 101c [Eingefügt am 24. 2. 2008]
 Steuererhöhungsbremse
 Jede Erhöhung der Steueranlage durch den Grossen Rat, die gesamthaft zu mehr Steuereinnahmen des
 Kantons führt, bedarf der Zustimmung der Mehrheit seiner Mitglieder.
@@ -1356,6 +1375,7 @@ geschont werden, der Leistungswille der einzelnen erhalten bleibt und die Selbst
 
 wird und die Sozialleistungen sowie die Anstrengungen zur Sicherung der Vollbeschäftigung berücksichtigt
 werden.
+
 4 Steuerhinterziehung und Steuerbetrug sind wirksam zu ahnden.
 
 Art. 105
@@ -1370,7 +1390,6 @@ Finanzaufsicht
 Leistungen empfangen.
 7. Gemeinden
 7.1 Allgemeine Bestimmungen
-
 Art. 107
 Allgemeines
 1 Die Gemeinden sind öffentlichrechtliche Körperschaften mit eigener Rechtspersönlichkeit.
@@ -1424,6 +1443,20 @@ anderen Organisationen zusammenschliessen. Das Gesetz kann sie dazu verpflichten
 4 Die Mitwirkungsrechte der Stimmberechtigten und der Behörden der einzelnen Gemeinden sind zu
 
 wahren.
+Art. 110a [Eingefügt am 17. 6. 2007]
+Regionale Zusammenarbeit
+1 Der Kanton sieht besondere gemeinderechtliche Körperschaften für die verbindliche regionale
+
+Zusammenarbeit der Gemeinden vor.
+2 Die Gesetzgebung legt die Aufgaben und das Gebiet der Körperschaften fest und regelt die
+
+Organisation und das Verfahren.
+3 Bildung und Auflösung einer Körperschaft bedürfen der Zustimmung der Mehrheit der Stimmenden und
+
+der Mehrheit der beteiligten Gemeinden.
+4 Die Stimmberechtigten äussern ihren Willen in regionalen Abstimmungen. Stimmberechtigt sind die im
+
+Gebiet der Körperschaft wohnhaften, in kantonalen Angelegenheiten stimmberechtigten Personen.
 Art. 111
 Organisation
 1 Der Kanton regelt die Grundzüge der Gemeindeorganisation, die Finanzordnung sowie die kantonale
@@ -1466,6 +1499,7 @@ Volksabstimmungen
 1 Das Organisationsreglement unterliegt obligatorisch der Volksabstimmung. Das Gesetz bestimmt,
 
 welche Gegenstände zwingend im Organisationsreglement zu regeln sind.
+
 2 Das Gesetz kann weitere grundlegende und wichtige Gegenstände bezeichnen, die den
 
 Stimmberechtigten obligatorisch zu unterbreiten sind. Gemeinden mit einem Gemeindeparlament können
@@ -1496,7 +1530,6 @@ diese nicht selber erfüllen.
 Art. 119
 Burgergemeinden
 1 Die Burgergemeinden setzen sich nach Massgabe ihrer Mittel zum Wohl der Allgemeinheit ein.
-
 2 Sie nehmen ihre angestammten Aufgaben wahr.
 
 Art. 120
@@ -1553,7 +1586,6 @@ Art. 126
 2 Weitere Religionsgemeinschaften können öffentlichrechtlich anerkannt werden. Das Gesetz regelt die
 
 Voraussetzungen, das Verfahren und die Wirkungen.
-
 9. Verfassungsrevisionen
 Art. 127
 Allgemeines
@@ -1581,6 +1613,7 @@ enthalten, über die vorgängig oder gleichzeitig gesondert abzustimmen ist.
 4 Lehnt das Volk die Vorlage ab, so erarbeitet der mit der Revision beauftragte Rat einen zweiten Entwurf.
 
 Wird auch dieser vom Volk abgelehnt, so fällt der Revisionsbeschluss dahin.
+
 10. Übergangs- und Schlussbestimmungen
 Art. 130
 Inkrafttreten
@@ -1660,10 +1693,20 @@ Artikel 101a Absatz 2 findet auf die Staatsrechnung 2002 keine Anwendung.
 Inkrafttreten
 Diese Änderung tritt am 1. Mai 2002 in Kraft. Sie gelangt erstmals für den Voranschlag 2003 zur
 Anwendung.
-Befristung
-Artikel 101b tritt nach dem Beschluss des Grossen Rates über die Steueranlage für das Steuerjahr 2009
-ohne weiteres ausser Kraft.
+Befristung [Aufgehoben am 24. 2. 2008]
+Artikel 101b... [Aufgehoben am 24. 2. 2008]
 22.9.2002 V
 BAG 04-9, in Kraft am 1. 1. 2006 bzw. am 1. 6. 2006 (Art. 61 und 62)
 25.9.2005 V
 BAG 05-115, in Kraft am 1. 6. 2006
+17.6.2007 V
+BAG 07-102, in Kraft am 1. 1. 2008
+Die eidgenössischen Räte haben der Verfassungsänderung am 12. Juni 2008 die Gewährleistung erteilt
+(BBl 2008, S. 5787). [BAG 09–37]
+24.2.2008 V
+BAG 08–58, in Kraft am 1. 1. 2008
+III.
+Diese Änderung tritt am 1. Januar 2008 in Kraft. Sie gelangt erstmals für den Voranschlag 2009 und den
+Aufgaben- und Finanzplan 2010–2012 sowie den Geschäftsbericht 2009 zur Anwendung.
+Die eidgenössischen Räte haben der Verfassungsänderung am 1. Dezember 2008 (Ständerat) und am 18.
+Dezember 2008 (Nationalrat) die Gewährleistung erteilt. [BAG 09–14]
