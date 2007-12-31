@@ -4,8 +4,8 @@ sr: "431.012.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100"
 title: "Verordnung vom 30. Juni 1993 über die Durchführung von statistischen Erhebungen des Bundes (Statistikerhebungsverordnung)"
 lang: "de"
-version: "2007-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20070801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20070801-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,12 @@ Erhebungen des Bundes
 
 431.012.1
 
-vom 30. Juni 1993 (Stand am 1. August 2007)
+vom 30. Juni 1993 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 5 Absatz 1 und 6 Absatz 1 des Bundesstatistikgesetzes
-vom 9. Oktober 19921,
+vom 9. Oktober 19921
+und Artikel 15 des Registerharmonisierungsgesetzes vom 23. Juni 20062,3
 verordnet:
 Art. 1
 
@@ -56,10 +57,14 @@ Zusatzerhebungen für Kantone und Gemeinden
 
 Interessierte Amtsstellen von Kantonen und Gemeinden können mit dem Einverständnis und nach den Anweisungen der Erhebungsorgane die Erhebungen erweitern
 oder zusätzliche statistische Erhebungen durchführen.
-
 AS 1993 2100
 1
 SR 431.01
+2
+SR 431.02
+3
+Zweites Lemma eingefügt durch Anhang Ziff. 5 der Registerharmonisierungsverordnung
+vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008 (SR 431.021).
 
 1
 
@@ -92,7 +97,7 @@ den Erhebungsorganen nach Beendigung des Auftrages alle Daten zurückzugeben und
 
 Organisationen die erforderlichen technischen und organisatorischen Massnahmen
 zur Bearbeitung dieser Daten gemäss der Datenschutzverordnung vom 14. Juni
-19932 über die Datenbearbeitung im Auftrag getroffen haben.
+19934 über die Datenbearbeitung im Auftrag getroffen haben.
 Art. 6
 
 Mitwirkung der Befragten
@@ -126,7 +131,7 @@ sind verpflichtet, die erhobenen Daten vertraulich zu behandeln.
 
 den.
 
-2
+4
 
 2
 
@@ -147,7 +152,7 @@ Verwendung der Angaben
 1 Die Angaben aus den Erhebungen dürfen nur für statistische Zwecke verwendet
 
 werden. Die Ausnahmen sind im Anhang aufgeführt.
-2 Angaben, die nach der Verordnung vom 30. Juni 19933 über das Betriebs- und
+2 Angaben, die nach der Verordnung vom 30. Juni 19935 über das Betriebs- und
 
 Unternehmensregister zur Nachführung dieses Registers notwendig sind, können
 Erhebungen bei Betrieben und Unternehmen entnommen werden, sofern diese vorgängig orientiert werden.
@@ -173,29 +178,29 @@ die nötigen Sicherheitsmassnahmen ergriffen werden.
 1bis Für
 
 die Bekanntgabe von Einzeldaten im Rahmen des Abkommens vom
-26. Oktober 20044 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Zusammenarbeit im Bereich der Statistik anwendbar
+26. Oktober 20046 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Zusammenarbeit im Bereich der Statistik anwendbar
 sind:
 
-3
-4
 5
-
 6
-
 7
+
+8
+
+9
 
 a.
 
 die Bestimmungen der Verordnung (EG) Nr. 322/97 des Rates vom
-17. Februar 19975 über die Gemeinschaftsstatistiken in der Fassung vom
+17. Februar 19977 über die Gemeinschaftsstatistiken in der Fassung vom
 31. Oktober 2003; und
 
 b.
 
 die Bestimmungen der Verordnung (EG) Nr. 831/2002 der Kommission vom
-17. Mai 20026 zur Durchführung der Verordnung (EG) Nr. 322/97 des Rates
+17. Mai 20028 zur Durchführung der Verordnung (EG) Nr. 322/97 des Rates
 über die Gemeinschaftsstatistiken – Regelung des Zugangs zu vertraulichen
-Daten für wissenschaftliche Zwecke in der Fassung vom 19. Juli 2006.7
+Daten für wissenschaftliche Zwecke in der Fassung vom 19. Juli 2006.9
 
 SR 431.903
 SR 0.431.026.81
@@ -250,7 +255,7 @@ Mitwirkung entstehenden Kosten.
 2 Die Kantone und Gemeinden tragen die Mehrkosten, die durch Zusatzerhebungen
 
 nach Artikel 4 entstehen. Davon abweichende Regelungen sind im Anhang aufgeführt.
-Art. 138
+Art. 1310
 
 Posttaxen für eidgenössische Zählungen
 
@@ -271,7 +276,7 @@ Gemeinden und den von ihnen ernannten Zählkommissionen und Zählern.
 
 gen dem BFS in Rechnung stellen.
 
-8
+10
 
 4
 
@@ -289,55 +294,52 @@ Aufhebung von anderen Erlassen
 Es werden aufgehoben:
 1.
 
-Verordnung vom 25. Juni 19869 über die Statistik der natürlichen Bevölkerungsbewegung;
+Verordnung vom 25. Juni 198611 über die Statistik der natürlichen Bevölkerungsbewegung;
 
 2.
 
-Verordnung vom 5. November 198010 über die eidgenössische Statistik des
+Verordnung vom 5. November 198012 über die eidgenössische Statistik des
 jährlichen Bevölkerungsstandes;
 
 3.
 
-Verordnung vom 27. November 198511 über Stichprobenerhebungen bei der
+Verordnung vom 27. November 198513 über Stichprobenerhebungen bei der
 Bevölkerung;
 
 4.
 
-Verordnung vom 12. März 199012 über die Schweizerische Arbeitskräfteerhebung;
+Verordnung vom 12. März 199014 über die Schweizerische Arbeitskräfteerhebung;
 
 5.
 
-Verordnung vom 18. April 198413 über die eidgenössische Betriebszählung
+Verordnung vom 18. April 198415 über die eidgenössische Betriebszählung
 1985;
 
 6.
 
-Verordnung Nr. 3 vom 21. November 189314 zum Bundesgesetz über
+Verordnung Nr. 3 vom 21. November 189316 zum Bundesgesetz über
 Schuldbetreibung und Konkurs (BRB betreffend die Betreibungs- und Konkursstatistik);
 
 7.
 
-die Artikel 5–12 und der Anhang der Verordnung vom 25. August 198215
+die Artikel 5–12 und der Anhang der Verordnung vom 25. August 198217
 über Konjunkturbeobachtung und Konjunkturerhebungen;
 
 8.
 
-Verordnung vom 28. Juni 198916 über die Verbrauchserhebung 1990;
+Verordnung vom 28. Juni 198918 über die Verbrauchserhebung 1990;
 
 9.
 
-Verordnung vom 5. Oktober 199217 über die eidgenössische Viehzählung
+Verordnung vom 5. Oktober 199219 über die eidgenössische Viehzählung
 1993;
 
-10. Verordnung vom 7. September 198818 über die eidgenössische Schweinezählung;
-11. Verordnung vom 11. März 199119 über die eidgenössische Obstbaumzählung;
-12. Verordnung vom 17. Oktober 193320 über die Durchführung einer schweizerischen Fremdenverkehrsstatistik;
-13. Verordnung vom 16. November 197821 über die Fremdenverkehrsstatistik in
+10. Verordnung vom 7. September 198820 über die eidgenössische Schweinezählung;
+11. Verordnung vom 11. März 199121 über die eidgenössische Obstbaumzählung;
+12. Verordnung vom 17. Oktober 193322 über die Durchführung einer schweizerischen Fremdenverkehrsstatistik;
+13. Verordnung vom 16. November 197823 über die Fremdenverkehrsstatistik in
 der Parahotellerie;
-14. Verordnung vom 17. Februar 198822 über die statistischen Erhebungen in der
-beruflichen Vorsorge;
-9
-10
+
 11
 12
 13
@@ -349,6 +351,8 @@ beruflichen Vorsorge;
 19
 20
 21
+22
+23
 
 [AS 1986 1362]
 [AS 1980 1699]
@@ -370,26 +374,26 @@ beruflichen Vorsorge;
 
 Statistik
 
-15. Verordnung vom 16. Oktober 199123 über die Schweizerische Gesundheitsbefragung;
-16. Verordnung vom 9. Juni 197524 über die Durchführung schulstatistischer
+14. Verordnung vom 17. Februar 198824 über die statistischen Erhebungen in der
+beruflichen Vorsorge;
+15. Verordnung vom 16. Oktober 199125 über die Schweizerische Gesundheitsbefragung;
+16. Verordnung vom 9. Juni 197526 über die Durchführung schulstatistischer
 Erhebungen;
-17. Verordnung vom 5. Oktober 199225 über die statistischen Erhebungen im
+17. Verordnung vom 5. Oktober 199227 über die statistischen Erhebungen im
 Hochschul- und Forschungsbereich;
-18. Verordnung vom 25. Mai 198826 über die Strafvollzugsstatistik;
-19. Verordnung vom 16. Oktober 199027 betreffend den Katalog über die Anstalten zum Vollzug von Strafen, Massnahmen und Untersuchungshaft;
-20. Verfügung des Eidgenössischen Departements des Innern über die Durchführung einer Rückfälligkeitsanalyse28;
-21. Verordnung vom 26. Juni 199129 über die Erhebung der Holzverarbeitung
+18. Verordnung vom 25. Mai 198828 über die Strafvollzugsstatistik;
+19. Verordnung vom 16. Oktober 199029 betreffend den Katalog über die Anstalten zum Vollzug von Strafen, Massnahmen und Untersuchungshaft;
+20. Verfügung des Eidgenössischen Departements des Innern über die Durchführung einer Rückfälligkeitsanalyse30;
+21. Verordnung vom 26. Juni 199131 über die Erhebung der Holzverarbeitung
 1991;
-22. Verordnung des EDI vom 1. März 198430 über die Statistiken der Unfallversicherung;
-23. Verordnung vom 19. Dezember 197931 über die Untersuchung der Auswirkungen des Gotthard-Strassentunnels auf den Güterverkehr.
+22. Verordnung des EDI vom 1. März 198432 über die Statistiken der Unfallversicherung;
+23. Verordnung vom 19. Dezember 197933 über die Untersuchung der Auswirkungen des Gotthard-Strassentunnels auf den Güterverkehr.
 Art. 15
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. August 1993 in Kraft.
 
-22
-23
 24
 25
 26
@@ -398,6 +402,8 @@ Diese Verordnung tritt am 1. August 1993 in Kraft.
 29
 30
 31
+32
+33
 
 6
 
@@ -415,7 +421,7 @@ In der AS nicht veröffentlicht.
 Durchführung von statistischen Erhebungen des Bundes
 
 431.012.1
-Anhang32
+Anhang34
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
@@ -438,7 +444,7 @@ Vollerhebung
 
 Befragte:
 
-Bundesamt für Migration33,
+Bundesamt für Migration35,
 Eidgenössisches Departement für
 auswärtige Angelegenheiten
 
@@ -462,9 +468,9 @@ Besondere Bestimmungen:
 
 Keine
 
-32
+34
 
-33
+35
 
 Bereinigt gemäss Ziff. I der V vom 29. Juni 1994 (AS 1994 1580), vom 27. Juni 1995
 (AS 1995 3490), vom 26. Juni 1996 (AS 1996 2258), Anhang Ziff. 2 der Mineralölsteuerverordnung vom 20. Nov. 1996 (SR 641.611), Ziff. I der V vom 16. Juni 1997
@@ -1372,14 +1378,14 @@ Mitwirkende bei der Durchführung:
 
 Arbeitslosenversicherung
 (AVAM/ASAL), Bundesamt für
-Sozialversicherungen34, Zentrale
+Sozialversicherungen36, Zentrale
 Ausgleichsstelle der AHV/IV
 
 Besondere Bestimmungen:
 
 –
 
-34
+36
 
 24
 
