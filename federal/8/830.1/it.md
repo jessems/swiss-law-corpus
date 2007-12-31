@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/510"
 title: "Legge federale del 6 ottobre 2000 sulla parte generale del diritto delle assicurazioni sociali (LPGA)"
 short: "LPGA"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/510/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-510-20070101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/510/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-510-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Legge federale
 sulla parte generale del diritto delle assicurazioni sociali
 (LPGA)
-del 6 ottobre 2000 (Stato 13 giugno 2006)
+del 6 ottobre 2000 (Stato 1° gennaio 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 112 capoverso 1, 114 capoverso 1 e 117 capoverso 1
@@ -115,15 +115,18 @@ Art. 710
 
 Incapacità al guadagno
 
-È considerata incapacità al guadagno la perdita, totale o parziale, della possibilità di
-guadagno sul mercato del lavoro equilibrato che entra in considerazione, provocata
-da un danno alla salute fisica, mentale o psichica e che perdura dopo aver sottoposto
-l’assicurato alle cure e alle misure d’integrazione ragionevolmente esigibili.
+1 È considerata incapacità al guadagno la perdita, totale o parziale, della possibilità
+
+di guadagno sul mercato del lavoro equilibrato che entra in considerazione, provocata da un danno alla salute fisica, mentale o psichica e che perdura dopo aver sottoposto l’assicurato alle cure e alle misure d’integrazione ragionevolmente esigibili.
+2 Per valutare la presenza di un’incapacità al guadagno sono considerate esclusiva-
+
+mente le conseguenze del danno alla salute. Inoltre, sussiste un’incapacità al guadagno soltanto se essa non è obiettivamente superabile.11
 
 7
 8
 9
 10
+11
 
 2
 
@@ -135,6 +138,8 @@ Nuovo testo giusta il n. 2 dell’all. LF del 21 mar. 2003 (4a revisione dell’
 dal 1° gen. 2004 (RU 2003 3837 3852; FF 2001 2851).
 Nuovo testo giusta il n. 2 dell’all. LF del 21 mar. 2003 (4a revisione dell’AI), in vigore
 dal 1° gen. 2004 (RU 2003 3837 3852; FF 2001 2851).
+Introdotto dal n. 2 dell’all. alla LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
+1° gen. 2008 (RU 2007 5129 5148; FF 2005 3989).
 
 Parte generale del diritto delle assicurazioni sociali
 
@@ -148,11 +153,12 @@ Invalidità
 
 permanente o di lunga durata.
 2 Gli assicurati minorenni senza attività lucrativa sono ritenuti invalidi se hanno un
-danno alla salute fisica, mentale o psichica che probabilmente provocherà un’incapacità al guadagno totale o parziale.11
+danno alla salute fisica, mentale o psichica che probabilmente provocherà un’incapacità al guadagno totale o parziale.12
 3 Gli assicurati maggiorenni che prima di subire un danno alla salute fisica, mentale
 
 o psichica non esercitavano un’attività lucrativa e dai quali non si può ragionevolmente esigere che l’esercitino sono considerati invalidi se tale danno impedisce loro
-di svolgere le proprie mansioni consuete.12
+di svolgere le proprie mansioni consuete. L’articolo 7 capoverso 2 si applica per
+analogia.13 14
 Art. 9
 
 Grande invalidità
@@ -187,29 +193,31 @@ Domicilio e dimora abituale
 
 1 Il domicilio di una persona è determinato secondo le disposizioni degli articoli 23–
 
-26 del Codice civile13.
-2 Una persona ha la propria dimora abituale nel luogo in cui vive14 per un periodo
+26 del Codice civile15.
 
-prolungato, anche se la durata del soggiorno è fin dall’inizio limitata.
-11
 12
 13
 14
+15
 
 Nuovo testo giusta il n. 2 dell’all. LF del 21 mar. 2003 (4a revisione dell’AI), in vigore
 dal 1° gen. 2004 (RU 2003 3837 3852; FF 2001 2851).
+Frase introdotta dal n. 2 dell’all. alla LF del 6 ott. 2006 (5a revisione dell’AI), in vigore
+dal 1° gen. 2008 (RU 2007 5129 5148; FF 2005 3989).
 Nuovo testo giusta il n. 2 dell’all. LF del 21 mar. 2003 (4a revisione dell’AI), in vigore
 dal 1° gen. 2004 (RU 2003 3837 3852; FF 2001 2851).
 RS 210
-Testo rettificato dalla Commissione di redazione dell’Assemblea federale [art. 33 LRC –
-RU 1974 1051].
 
 3
 
 830.1
-Art. 13a15
 
 Assicurazione sociale
+
+2 Una persona ha la propria dimora abituale nel luogo in cui vive16 per un periodo
+prolungato, anche se la durata del soggiorno è fin dall’inizio limitata.
+
+Art. 13a17
 
 Unione domestica registrata
 
@@ -243,7 +251,22 @@ Per valutare il grado d’invalidità, il reddito che l’assicurato invalido po
 conseguire esercitando l’attività ragionevolmente esigibile da lui dopo la cura medica e l’eventuale esecuzione di provvedimenti d’integrazione, tenuto conto di una
 situazione equilibrata del mercato del lavoro, è confrontato con il reddito che egli
 avrebbe potuto ottenere se non fosse diventato invalido.
+
+16
+17
+
+4
+
+Testo rettificato dalla Commissione di redazione dell’Assemblea federale [art. 33 LRC –
+RU 1974 1051].
+Introdotto dal n. 28 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata,
+in vigore dal 1° gen. 2007 (RS 211.231).
+
+Parte generale del diritto delle assicurazioni sociali
+
 Art. 17
+
+830.1
 
 Revisione della rendita d’invalidità e di altre prestazioni durevoli
 
@@ -251,18 +274,6 @@ Revisione della rendita d’invalidità e di altre prestazioni durevoli
 
 cazione, per il futuro la rendita è aumentata o ridotta proporzionalmente o soppressa,
 d’ufficio o su richiesta.
-
-15
-
-4
-
-Introdotto dal n. 28 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata,
-in vigore dal 1° gen. 2007 (RS 211.231).
-
-Parte generale del diritto delle assicurazioni sociali
-
-830.1
-
 2 Ogni altra prestazione durevole accordata in virtù di una disposizione formalmente
 
 passata in giudicato è, d’ufficio o su richiesta, aumentata, diminuita o soppressa se le
@@ -321,8 +332,8 @@ Art. 21
 1 Se l’assicurato ha provocato o aggravato l’evento assicurato intenzionalmente o
 
 commettendo intenzionalmente un crimine o un delitto, le prestazioni pecuniarie
-possono essergli16 temporaneamente o definitivamente ridotte oppure, in casi particolarmente gravi, rifiutate.
-2 Le prestazioni pecuniarie17 dovute ai congiunti o ai superstiti dell’assicurato sono
+possono essergli18 temporaneamente o definitivamente ridotte oppure, in casi particolarmente gravi, rifiutate.
+2 Le prestazioni pecuniarie19 dovute ai congiunti o ai superstiti dell’assicurato sono
 
 ridotte o rifiutate solo se essi hanno provocato l’evento assicurato intenzionalmente
 o commettendo intenzionalmente un crimine o un delitto.
@@ -355,8 +366,8 @@ cessione o costituzione in pegno è nulla.
 
 essere ceduti:
 
-16
-17
+18
+19
 
 6
 
@@ -440,6 +451,24 @@ dalla nascita del diritto, ma al più presto 12 mesi dopo che si è fatto valere
 
 Assicurazione sociale
 
+3 Se i ritardi sono causati da assicuratori esteri non sono dovuti interessi di mora.20
+4 Non hanno diritto a interessi di mora:
+
+a.
+
+la persona avente diritto alle prestazioni o i suoi eredi, se le prestazioni sono
+versate retroattivamente a terzi;
+
+b.
+
+i terzi che hanno versato anticipi o fornito prestazioni anticipate ai sensi
+dell’articolo 22 capoverso 2 e ai quali le prestazioni accordate retroattivamente sono state cedute;
+
+c.
+
+le altre assicurazioni sociali che hanno fornito prestazioni anticipate ai sensi
+dell’articolo 70.21
+
 Capitolo 4: Disposizioni generali di procedura
 Sezione 1:
 Informazione, assistenza amministrativa, obbligo del segreto
@@ -471,10 +500,27 @@ zione delle varie leggi d’assicurazione sociale.
 
 informazioni necessarie per accertare i suoi diritti e per stabilire le prestazioni
 assicurative.
-3 Chi pretende prestazioni assicurative deve autorizzare18 tutte le persone e i servizi,
+3 Chi pretende prestazioni assicurative deve autorizzare22 tutte le persone e i servizi,
 
 segnatamente il datore di lavoro, i medici, le assicurazioni e gli organi ufficiali a
-fornire nel singolo caso tutte le informazioni, sempre che siano necessarie per accertare il diritto a prestazioni. Queste persone e questi servizi sono tenuti a dare le
+fornire nel singolo caso tutte le informazioni, sempre che siano necessarie per accer20
+21
+22
+
+8
+
+Introdotto dal n. 2 dell’all. alla LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
+1° gen. 2008 (RU 2007 5129 5148; FF 2005 3989).
+Introdotto dal n. 2 dell’all. alla LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
+1° gen. 2008 (RU 2007 5129 5148; FF 2005 3989).
+Testo rettificato dalla Commissione di redazione dell’Assemblea federale
+[art. 33 LRC – RU 1974 1051].
+
+Parte generale del diritto delle assicurazioni sociali
+
+830.1
+
+tare il diritto a prestazioni. Queste persone e questi servizi sono tenuti a dare le
 informazioni.
 Art. 29
 
@@ -492,18 +538,7 @@ dal richiedente o dal suo datore di lavoro ed eventualmente dal medico curante.
 
 incompetente, per quanto riguarda l’osservanza dei termini e gli effetti giuridici collegati alla domanda è determinante la data in cui essa è stata consegnata alla posta o
 inoltrata a tale servizio.
-18
-
-8
-
-Testo rettificato dalla Commissione di redazione dell’Assemblea federale
-[art. 33 LRC – RU 1974 1051].
-
-Parte generale del diritto delle assicurazioni sociali
-
 Art. 30
-
-830.1
 
 Trasmissione obbligatoria
 
@@ -550,7 +585,13 @@ intraprendere azioni di regresso contro terzi responsabili.
 2 Alle stesse condizioni gli organi delle singole assicurazioni sociali si prestano
 
 reciprocamente assistenza.
+
+9
+
+830.1
 Art. 33
+
+Assicurazione sociale
 
 Obbligo del segreto
 
@@ -566,13 +607,7 @@ Sono considerate parti le persone i cui diritti o obblighi derivano dall’assic
 sociale nonché le persone, le organizzazioni o le autorità che dispongono di un
 rimedio giuridico contro la decisione di un assicuratore o di un organo esecutivo
 dello stesso livello.
-
-9
-
-830.1
 Art. 35
-
-Assicurazione sociale
 
 Competenza
 
@@ -618,33 +653,24 @@ Computo e sospensione dei termini
 1 Se il termine è computato in giorni o in mesi e deve essere notificato alle parti,
 
 inizia a decorrere il giorno dopo la notificazione.
+10
+
+Parte generale del diritto delle assicurazioni sociali
+
+830.1
+
 2 Se non deve essere notificato alle parti, esso inizia a decorrere il giorno dopo
 
 l’evento che lo ha provocato.
 2bis Una comunicazione consegnata soltanto contro firma del destinatario o di un’al-
 
 tra persona autorizzata a ritirarla è considerata avvenuta il più tardi il settimo giorno
-dopo il primo infruttuoso tentativo di recapito.19
+dopo il primo infruttuoso tentativo di recapito.23
 3 Se l’ultimo giorno del termine è un sabato, una domenica o un giorno festivo
 
 riconosciuto dal diritto federale o cantonale, il termine scade il primo giorno feriale
 seguente. È determinante il diritto del Cantone in cui ha domicilio o sede la parte o il
-suo rappresentante.20
-
-19
-20
-
-10
-
-Introdotto dal n. 106 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
-Nuovo testo giusta il n. 106 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
-
-Parte generale del diritto delle assicurazioni sociali
-
-830.1
-
+suo rappresentante.24
 4 I termini stabiliti dalla legge o dall’autorità in giorni o in mesi non decorrono:
 
 a.
@@ -656,10 +682,7 @@ b.
 
 dal 15 luglio al 15 agosto incluso;
 
-c.21
-
-dal 18 dicembre al 2 gennaio incluso.
-
+c.25 dal 18 dicembre al 2 gennaio incluso.
 Art. 39
 
 Osservanza dei termini
@@ -683,7 +706,24 @@ diverse da quelle comminate.
 3 Il termine stabilito dall’assicuratore può essere prorogato, purché sussistano motivi
 
 sufficienti, se la parte ne fa richiesta prima della scadenza.
-Art. 4122
+
+23
+24
+25
+
+Introdotto dal n. 106 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Nuovo testo giusta il n. 106 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Nuovo testo giusta il n. 106 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+
+11
+
+830.1
+Art. 4126
+
+Assicurazione sociale
 
 Restituzione in termini
 
@@ -704,21 +744,6 @@ Accertamento
 1 L’assicuratore esamina le domande, intraprende d’ufficio i necessari accertamenti
 
 e raccoglie le informazioni di cui ha bisogno. Le informazioni date oralmente devono essere messe per scritto.
-
-21
-22
-
-Nuovo testo giusta il n. 106 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
-Nuovo testo giusta il n. 106 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
-
-11
-
-830.1
-
-Assicurazione sociale
-
 2 Se sono necessari e ragionevolmente esigibili esami medici o specialistici per la
 
 valutazione del caso, l’assicurato deve sottoporvisi.
@@ -727,7 +752,7 @@ valutazione del caso, l’assicurato deve sottoporvisi.
 zione, rifiutano in modo ingiustificato di compiere il loro dovere d’informare o di
 collaborare, l’assicuratore può, dopo diffida scritta e avvertimento delle conseguenze
 giuridiche e dopo aver impartito un adeguato termine di riflessione, decidere in base
-agli atti o chiudere l’inchiesta e decidere di non entrare in materia23.
+agli atti o chiudere l’inchiesta e decidere di non entrare in materia27.
 Art. 44
 
 Perizia
@@ -749,7 +774,22 @@ zioni per le eventuali perdite di guadagno e spese.
 3 Le spese possono essere addossate alla parte che, nonostante un’ingiunzione, ha
 
 impedito in modo ingiustificato l’inchiesta oppure l’ha ostacolata.
+
+26
+27
+
+12
+
+Nuovo testo giusta il n. 106 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Testo rettificato dalla Commissione di redazione dell’Assemblea federale
+[art. 33 LRC – RU 1974 1051].
+
+Parte generale del diritto delle assicurazioni sociali
+
 Art. 46
+
+830.1
 
 Gestione degli atti
 
@@ -762,11 +802,6 @@ Consultazione degli atti
 1 Purché siano tutelati interessi privati preponderanti, hanno diritto di consultare gli
 
 atti:
-
-23
-
-12
-
 a.
 
 l’assicurato per i dati che lo riguardano;
@@ -778,17 +813,10 @@ obbligo conformemente a una legge d’assicurazione sociale oppure per far
 valere un rimedio giuridico contro una decisione emanata in base alla stessa
 legge;
 
-Testo rettificato dalla Commissione di redazione dell’Assemblea federale
-[art. 33 LRC – RU 1974 1051].
-
-Parte generale del diritto delle assicurazioni sociali
-
-830.1
-
 c.
 
 le autorità competenti per i ricorsi contro decisioni emanate in base a una
-legge d’assicurazione sociale24, per i dati necessari per adempiere tale
+legge d’assicurazione sociale28, per i dati necessari per adempiere tale
 compito;
 
 d.
@@ -823,6 +851,18 @@ richiedente fa valere un interesse degno di protezione.
 Devono essere motivate se non corrispondono interamente alle richieste delle parti.
 La notificazione irregolare di una decisione non deve provocare pregiudizi per
 l’interessato.
+
+28
+
+Testo rettificato dalla Commissione di redazione dell’Assemblea federale
+[art. 33 LRC – RU 1974 1051].
+
+13
+
+830.1
+
+Assicurazione sociale
+
 4 Se prende una decisione che concerne l’obbligo di un altro assicuratore di fornire
 prestazioni, l’assicuratore deve comunicare anche a lui la decisione. Quest’ultimo
 dispone dei medesimi rimedi giuridici dell’assicurato.
@@ -840,25 +880,14 @@ gnabile.
 3 I capoversi 1 e 2 sono applicabili per analogia alla procedura di opposizione e nella
 
 procedura di ricorso.
-
-24
-
-Testo rettificato dalla Commissione di redazione dell’Assemblea federale
-[art. 33 LRC – RU 1974 1051].
-
-13
-
-830.1
 Art. 51
-
-Assicurazione sociale
 
 Procedura semplificata
 
 1 Le prestazioni, i crediti e le ingiunzioni che non sono contemplati nell’articolo 49
 
 capoverso 1 possono essere sbrigati con una procedura semplificata.
-2 L’interessato può esigere che sia emanata una decisione.25
+2 L’interessato può esigere che sia emanata una decisione.29
 
 Art. 52
 
@@ -880,14 +909,28 @@ Revisione e riconsiderazione
 
 essere sottoposte a revisione se l’assicurato o l’assicuratore scoprono successivamente nuovi fatti rilevanti o nuovi mezzi di prova che non potevano essere
 prodotti in precedenza.
-2 L’assicuratore può tornare26 sulle decisioni o sulle decisioni su opposizione
+2 L’assicuratore può tornare30 sulle decisioni o sulle decisioni su opposizione
 formalmente passate in giudicato se è provato che erano manifestamente errate e se
 la loro rettifica ha una notevole importanza.
 3 L’assicuratore può riconsiderare una decisione o una decisione su opposizione,
 
 contro le quali è stato inoltrato ricorso, fino all’invio del suo preavviso all’autorità di
 ricorso.
+
+29
+30
+
+14
+
+RU 2005 1935
+Testo rettificato dalla Commissione di redazione dell’Assemblea federale
+[art. 33 LRC – RU 1974 1051].
+
+Parte generale del diritto delle assicurazioni sociali
+
 Art. 54
+
+830.1
 
 Esecuzione
 
@@ -904,39 +947,21 @@ effetto sospensivo;
 
 c.
 
-l’effetto sospensivo di un’opposizione o di un ricorso27 è stato revocato.
+l’effetto sospensivo di un’opposizione o di un ricorso31 è stato revocato.
 
 2 Le decisioni e le decisioni su opposizione esecutive che condannano al pagamento
 
 di una somma in contanti o a fornire una cauzione sono parificate alle sentenze
-esecutive giusta l’articolo 80 della legge federale dell’11 aprile 188928 sulla esecuzione e sul fallimento.
-25
-26
-27
-28
-
-14
-
-RU 2005 1935
-Testo rettificato dalla Commissione di redazione dell’Assemblea federale
-[art. 33 LRC – RU 1974 1051].
-Testo rettificato dalla Commissione di redazione dell’Assemblea federale
-[art. 33 LRC – RU 1974 1051].
-RS 281.1
-
-Parte generale del diritto delle assicurazioni sociali
-
+esecutive giusta l’articolo 80 della legge federale dell’11 aprile 188932 sulla esecuzione e sul fallimento.
 Art. 55
-
-830.1
 
 Regole particolari di procedura
 
 1 Le procedure che negli articoli 27–54 o nelle singole leggi non sono fissate in
 
-modo esaustivo sono disciplinate conformemente alla legge federale del 20 dicembre 196829 sulla procedura amministrativa.
+modo esaustivo sono disciplinate conformemente alla legge federale del 20 dicembre 196833 sulla procedura amministrativa.
 1bis Il Consiglio federale può prevedere che le disposizioni della legge federale del
-20 dicembre 1968 sulla procedura amministrativa concernenti le relazioni elettroniche con le autorità si applichino anche per le procedure secondo la presente legge.30
+20 dicembre 1968 sulla procedura amministrativa concernenti le relazioni elettroniche con le autorità si applichino anche per le procedure secondo la presente legge.34
 2 La procedura dinanzi a un’autorità federale è retta dalla legge federale del 20 di-
 
 cembre 1968 sulla procedura amministrativa, salvo se si tratta di prestazioni, crediti
@@ -959,6 +984,24 @@ Tribunale cantonale delle assicurazioni
 
 Ogni Cantone istituisce un tribunale delle assicurazioni per giudicare come istanza
 unica i ricorsi in materia di assicurazioni sociali.
+31
+32
+33
+34
+
+Testo rettificato dalla Commissione di redazione dell’Assemblea federale
+[art. 33 LRC – RU 1974 1051].
+RS 281.1
+RS 172.021
+Introdotto dal n. 106 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+
+15
+
+830.1
+
+Assicurazione sociale
+
 Art. 58
 
 Competenza
@@ -976,20 +1019,7 @@ l’organo d’esecuzione.
 
 che si considera incompetente trasmette senza indugio il ricorso al
 competente tribunale delle assicurazioni.
-
-29
-30
-
-RS 172.021
-Introdotto dal n. 106 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
-
-15
-
-830.1
 Art. 59
-
-Assicurazione sociale
 
 Legittimazione
 
@@ -1007,13 +1037,12 @@ Art. 61
 
 Regole di procedura
 
-1 Fatto salvo l’articolo 1 capoverso 3 della legge federale del 20 dicembre 196831
+1 Fatto salvo l’articolo 1 capoverso 3 della legge federale del 20 dicembre 196835
 
 sulla procedura amministrativa, la procedura dinanzi al tribunale cantonale delle
 assicurazioni è retta dal diritto cantonale. Essa deve soddisfare le seguenti esigenze:
 
-31
-32
+35
 
 16
 
@@ -1036,10 +1065,16 @@ il tribunale delle assicurazioni, con la collaborazione delle parti, stabilisce 
 fatti determinanti per la soluzione della controversia; raccoglie le necessarie
 prove e le valuta liberamente;
 
+RS 172.021
+
+Parte generale del diritto delle assicurazioni sociali
+
+830.1
+
 d.
 
 il tribunale delle assicurazioni non è legato alle conclusioni delle parti. Può
-cambiare una decisione o una decisione su opposizione a sfavore32 del ricorrente o accordargli più di quanto abbia chiesto; deve comunque dare alle
+cambiare una decisione o una decisione su opposizione a sfavore36 del ricorrente o accordargli più di quanto abbia chiesto; deve comunque dare alle
 parti la possibilità di esprimersi e di ritirare il ricorso;
 
 e.
@@ -1057,14 +1092,6 @@ quanto stabilito dal tribunale delle assicurazioni. L’importo è determinato
 senza tener conto del valore litigioso, ma secondo l’importanza della lite e la
 complessità del procedimento;
 
-RS 172.021
-Testo rettificato dalla Commissione di redazione dell’Assemblea federale
-[art. 33 LRC – RU 1974 1051].
-
-Parte generale del diritto delle assicurazioni sociali
-
-830.1
-
 h.
 
 le decisioni, accompagnate da una motivazione, dall’indicazione dei rimedi
@@ -1077,13 +1104,13 @@ le decisioni devono essere sottoposte a revisione se sono stati scoperti nuovi
 fatti o mezzi di prova oppure se il giudizio è stato influenzato da un crimine
 o da un delitto.
 
-Art. 6233
+Art. 6237
 
 Tribunale federale
 
 1 Contro le decisioni emanate dai tribunali cantonali delle assicurazioni è ammissi-
 
-bile il ricorso al Tribunale federale secondo la legge del 17 giugno 200534 sul Tribunale federale.
+bile il ricorso al Tribunale federale secondo la legge del 17 giugno 200538 sul Tribunale federale.
 1bis Il Consiglio federale disciplina il diritto degli organi d’esecuzione delle singole
 assicurazioni sociali di ricorrere al Tribunale federale.
 2 Per l’esecuzione delle decisioni su ricorso di prima istanza è applicabile per analo-
@@ -1102,6 +1129,22 @@ delle singole assicurazioni sociali.
 2 L’assicurazione per la vecchiaia e per i superstiti e l’assicurazione per l’invalidità
 
 sono considerate insieme come un’unica assicurazione sociale.
+36
+37
+38
+
+Testo rettificato dalla Commissione di redazione dell’Assemblea federale
+[art. 33 LRC – RU 1974 1051].
+Nuovo testo giusta il n. 106 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+RS 173.110
+
+17
+
+830.1
+
+Assicurazione sociale
+
 3 Il coordinamento delle prestazioni all’interno di un’assicurazione sociale è retto
 
 dalla singola legge interessata.
@@ -1115,10 +1158,6 @@ misura in cui le prestazioni sono prescritte dalla legge.
 2 Se le condizioni della singola legge sono soddisfatte, la cura medica, nei limiti
 
 legali e nel seguente ordine è a carico:
-
-33
-34
-
 a.
 
 dell’assicurazione militare;
@@ -1134,16 +1173,6 @@ dell’assicurazione per l’invalidità;
 d.
 
 dell’assicurazione contro le malattie.
-
-Nuovo testo giusta il n. 106 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
-RS 173.110
-
-17
-
-830.1
-
-Assicurazione sociale
 
 3 L’assicuratore sociale tenuto a versare prestazioni assume da solo e illimitatamente
 
@@ -1182,6 +1211,9 @@ bili, salvo nei casi di sovraindennizzo.
 2 Le rendite e le indennità in capitale sono fornite secondo le disposizioni della
 
 singola legge interessata e nel seguente ordine:
+
+18
+
 a.
 
 dall’assicurazione per la vecchiaia e per i superstiti o dall’assicurazione per
@@ -1191,10 +1223,14 @@ b.
 
 dall’assicurazione militare o dall’assicurazione contro gli infortuni;
 
+Parte generale del diritto delle assicurazioni sociali
+
 c.
 
+830.1
+
 dalla previdenza professionale per la vecchiaia, i superstiti e l’invalidità
-secondo la legge federale del 25 giugno 198235 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (LPP).
+secondo la legge federale del 25 giugno 198239 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (LPP).
 
 3 Gli assegni per grandi invalidi sono accordati, secondo le disposizioni della singola
 
@@ -1209,9 +1245,10 @@ dall’assicurazione per l’invalidità o dall’assicurazione per la vecchiaia
 i superstiti.
 
 Art. 67
-1 Se
 
 Cura medica e prestazioni pecuniarie
+
+1 Se
 
 il beneficiario d’indennità o di una rendita soggiorna in uno stabilimento
 ospedaliero a spese dell’assicurazione sociale, l’assicuratore tenuto ad assumere la
@@ -1219,20 +1256,10 @@ cura medica può, tenendo conto degli oneri familiari dell’assicurato, dedurre
 importo fisso per le spese di mantenimento nello stabilimento. Questa deduzione
 può essere effettuata sull’indennità o sulla rendita.
 
-35
-
-18
-
-RS 831.40
-
-Parte generale del diritto delle assicurazioni sociali
-
-830.1
-
 2 Se il beneficiario di un assegno per grandi invalidi soggiorna in uno stabilimento
 
-ospedaliero a spese dell’assicurazione sociale, durante questo periodo il diritto
-all’assegno è soppresso.
+ospedaliero a spese dell’assicurazione sociale, il diritto all’assegno è soppresso per
+ogni mese civile intero trascorso nello stabilimento.40
 Art. 68
 
 Indennità giornaliere e rendite
@@ -1261,7 +1288,20 @@ esenti da riduzioni le rendite dell’assicurazione per la vecchiaia e per i sup
 dell’assicurazione per l’invalidità nonché gli assegni per grandi invalidi e per
 menomazione dell’integrità. Per le prestazioni in capitale è tenuto conto del valore
 della corrispondente rendita.
+
+39
+40
+
+RS 831.40
+Nuovo testo giusta il n. 2 dell’all. alla LF del 6 ott. 2006 (5a revisione dell’AI), in vigore
+dal 1° gen. 2008 (RU 2007 5129 5148; FF 2005 3989).
+
+19
+
+830.1
 Art. 70
+
+Assicurazione sociale
 
 Prestazione anticipata
 
@@ -1293,21 +1333,16 @@ contro gli infortuni;
 d.
 
 per le rendite la cui assunzione da parte dell’assicurazione contro gli infortuni o dell’assicurazione militare o da parte della previdenza professionale
-19
-
-830.1
-
-Assicurazione sociale
-
-per la vecchiaia, i superstiti e l’invalidità secondo la LPP36 è contestata: la
+per la vecchiaia, i superstiti e l’invalidità secondo la LPP41 è contestata: la
 previdenza professionale per la vecchiaia, i superstiti e l’invalidità secondo
 la LPP.
+
 3 L’avente diritto deve annunciarsi presso le assicurazioni sociali che entrano in
 considerazione.
 
 Art. 71
 
-Rimborso degli anticipi37
+Rimborso degli anticipi42
 
 L’assicuratore tenuto a versare prestazioni anticipate eroga le prestazioni secondo le
 disposizioni che disciplinano la sua attività. Se il caso è assunto da un altro assicuratore, questi deve rimborsare gli anticipi entro i limiti del suo obbligo di versare
@@ -1322,6 +1357,20 @@ Principio
 
 delle prestazioni legali, nei diritti dell’assicurato e dei suoi superstiti contro i terzi
 responsabili.
+
+41
+42
+
+20
+
+RS 831.40
+Testo rettificato dalla Commissione di redazione dell’Assemblea federale
+[art. 33 LRC – RU 1974 1051].
+
+Parte generale del diritto delle assicurazioni sociali
+
+830.1
+
 2 Se vi sono più responsabili, questi rispondono in solido per le pretese di regresso
 
 dell’assicuratore.
@@ -1342,21 +1391,7 @@ non titolare di un’assicurazione di responsabilità civile, i diversi assicura
 partecipano al regresso facciano valere le loro pretese da un unico assicuratore. Il
 Consiglio federale disciplina la rappresentanza verso l’esterno nel caso in cui gli
 assicuratori interessati non giungano a un’intesa.
-
-36
-37
-
-20
-
-RS 831.40
-Testo rettificato dalla Commissione di redazione dell’Assemblea federale
-[art. 33 LRC – RU 1974 1051].
-
-Parte generale del diritto delle assicurazioni sociali
-
 Art. 73
-
-830.1
 
 Estensione
 
@@ -1398,6 +1433,12 @@ d.
 le prestazioni per grandi invalidi e il rimborso delle spese di cura e delle
 altre spese derivanti dalla grande invalidità;
 
+21
+
+830.1
+
+Assicurazione sociale
+
 e.
 
 l’indennità per menomazione dell’integrità e l’indennità per riparazione
@@ -1424,12 +1465,10 @@ l’evento assicurato intenzionalmente o per negligenza grave.
 
 sionale contro il datore di lavoro dell’assicurato nonché contro i suoi familiari e
 salariati.
+3 La limitazione del diritto di regresso dell’assicuratore vien meno se e per quanto la
 
-21
-
-830.1
-
-Assicurazione sociale
+persona contro cui è esercitato il regresso è assicurata obbligatoriamente per la
+responsabilità civile.43
 
 Capitolo 6: Disposizioni varie
 Art. 76
@@ -1460,11 +1499,22 @@ dono, in qualità di garanti dell’attività degli organi d’esecuzione delle 
 sociali, per i danni causati illecitamente a un assicurato o a terzi da parte degli organi
 d’esecuzione o dei loro funzionari.
 2 L’autorità competente emette una decisione sulle pretese di risarcimento.
+43
+
+22
+
+Introdotto dal n. 2 dell’all. alla LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
+1° gen. 2008 (RU 2007 5129 5148; FF 2005 3989).
+
+Parte generale del diritto delle assicurazioni sociali
+
+830.1
+
 3 La
 
 responsabilità sussidiaria della Confederazione per organizzazioni esterne
 all’amministrazione ordinaria della Confederazione è disciplinata conformemente
-all’articolo 19 della legge del 14 marzo 195838 sulla responsabilità.
+all’articolo 19 della legge del 14 marzo 195844 sulla responsabilità.
 
 4 Per le procedure di cui ai capoversi 1 e 3 si applicano le disposizioni della presente
 
@@ -1474,28 +1524,15 @@ capoverso 1, 21 e 23 della legge del 14 marzo 1958 sulla responsabilità sono ap
 
 un servizio di revisione o di controllo o alle quali sono affidati compiti nell’ambito
 delle singole leggi, sono sottoposte alla stessa responsabilità penale dei membri delle
-autorità e dei funzionari secondo le disposizioni del Codice penale39.
-
-38
-39
-
-22
-
-RS 170.32
-RS 311.0
-
-Parte generale del diritto delle assicurazioni sociali
-
+autorità e dei funzionari secondo le disposizioni del Codice penale45.
 Art. 79
-
-830.1
 
 Disposizioni penali
 
-1 Sono applicabili le disposizioni generali del Codice penale40 nonché l’articolo 6
+1 Sono applicabili le disposizioni generali del Codice penale46 nonché l’articolo 6
 
-della legge del 22 marzo 197441 sul diritto penale amministrativo e l’articolo 258
-della legge federale del 15 giugno 193442 sulla procedura penale federale.
+della legge del 22 marzo 197447 sul diritto penale amministrativo e l’articolo 258
+della legge federale del 15 giugno 193448 sulla procedura penale federale.
 2 L’azione penale spetta ai Cantoni.
 
 Art. 80
@@ -1519,7 +1556,25 @@ Esecuzione
 
 Il Consiglio federale è incaricato dell’esecuzione della presente legge. Emana le
 necessarie disposizioni.
+
+44
+45
+46
+47
+48
+
+RS 170.32
+RS 311.0
+RS 311.0
+RS 313.0
+RS 312.0
+
+23
+
+830.1
 Art. 82
+
+Assicurazione sociale
 
 Disposizioni transitorie
 
@@ -1532,21 +1587,7 @@ l’articolo 21 capoversi 1 e 2, al più presto a partire dall’entrata in vigo
 
 anni a partire dalla sua entrata in vigore. Fino a quel momento sono valide le
 prescrizioni cantonali in vigore precedentemente.
-
-40
-41
-42
-
-RS 311.0
-RS 313.0
-RS 312.0
-
-23
-
-830.1
 Art. 83
-
-Assicurazione sociale
 
 Modifica del diritto vigente
 
@@ -1565,10 +1606,10 @@ Referendum ed entrata in vigore
 
 scadenza del termine inutilizzato di referendum o accettato che sia in votazione
 popolare.
-Data dell’entrata in vigore:43 1° gennaio 2003
+Data dell’entrata in vigore:49 1° gennaio 2003
 art. 83 cpv. 2: 1° marzo 2001
 
-43
+49
 
 24
 
@@ -1577,18 +1618,18 @@ DCF dell’11 set. 2002 (RU 2002 3393)
 Parte generale del diritto delle assicurazioni sociali
 
 830.1
-Allegato44
+Allegato50
 
 Modifica del diritto vigente
 Gli atti legislativi seguenti sono modificati come segue:
 
-1. Legge del 23 marzo 196245 sui rapporti fra i Consigli (LRC)
+1. Legge del 23 marzo 196251 sui rapporti fra i Consigli (LRC)
 Ingresso
 ...
 Art. 43 cpv. 3 lett. g
 ...
 
-2. Legge federale del 20 dicembre 196846 sulla procedura
+2. Legge federale del 20 dicembre 196852 sulla procedura
 amministrativa (PA)
 Ingresso
 ...
@@ -1597,10 +1638,10 @@ Art. 1 cpv. 3 secondo periodo
 Art. 3 lett. dbis
 ...
 
-44
-45
+50
+51
 
-46
+52
 
 Aggiornato giusta il n. I delle O dell’Ass. fed. del 21 giu. 2002 e della LF del
 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3453 3472 3475; FF 2002 715).
@@ -1618,35 +1659,35 @@ RS 172.021. Le modifiche qui appresso sono state inserite nella LF menzionata.
 
 Assicurazione sociale
 
-3. Legge del 18 marzo 198347 sulla responsabilità civile in materia
+3. Legge del 18 marzo 198353 sulla responsabilità civile in materia
 nucleare (LRCN)
 Ingresso
 Art. 9 cpv. 1
 ...
 
-4. Legge federale del 19 dicembre 195848 sulla circolazione stradale
+4. Legge federale del 19 dicembre 195854 sulla circolazione stradale
 (LCStr)
 Ingresso
 ...
 Art. 80
 ...
 
-5. Legge federale del 21 dicembre 194849 sulla navigazione aerea (LNA)
+5. Legge federale del 21 dicembre 194855 sulla navigazione aerea (LNA)
 Ingresso
 ...
 Art. 77 cpv. 1
 ...
 
-6. Legge del 6 ottobre 199550 sul servizio civile (LSC)
+6. Legge del 6 ottobre 199556 sul servizio civile (LSC)
 Ingresso
 ...
 Art. 53 cpv. 2 lett. b
 Abrogata
 
-47
-48
-49
-50
+53
+54
+55
+56
 
 26
 
@@ -1659,7 +1700,7 @@ Parte generale del diritto delle assicurazioni sociali
 
 830.1
 
-7. Legge federale del 20 dicembre 194651 sull’assicurazione per la
+7. Legge federale del 20 dicembre 194657 sull’assicurazione per la
 vecchiaia e per i superstiti (LAVS)
 Ingresso
 ...
@@ -1696,7 +1737,7 @@ Art. 18 cpv. 1 secondo periodo e 2 primo periodo
 Art. 20 rubrica e cpv. 1
 ...
 
-51
+57
 
 RS 831.10. Le modifiche qui appresso sono state inserite nella LF menzionata.
 
@@ -1805,7 +1846,7 @@ Disposizioni finali della modifica del 24 giugno 1977 (9a revisione AVS)
 lett. e
 ...
 
-8. Legge federale del 19 giugno 195952 sull’assicurazione per l’invalidità
+8. Legge federale del 19 giugno 195958 sull’assicurazione per l’invalidità
 (LAI)
 Ingresso
 ...
@@ -1826,7 +1867,7 @@ Art. 5
 Art. 6 cpv. 2
 ...
 
-52
+58
 
 RS 831.20. Le modifiche qui appresso sono state inserite nella LF menzionata.
 
@@ -1941,7 +1982,7 @@ Disposizioni finali della modifica del 24 giugno 1977 (9a revisione AVS)
 lett. e
 ...
 
-9. Legge federale del 19 marzo 196553 sulle prestazioni complementari
+9. Legge federale del 19 marzo 196559 sulle prestazioni complementari
 all’assicurazione per la vecchiaia, i superstiti e l’invalidità (LPC)
 Ingresso
 ...
@@ -1958,7 +1999,7 @@ Art. 2 cpv. 1, 2 frase introduttiva e 4
 Art. 3 cpv. 2
 ...
 
-53
+59
 
 RS 831.30. Le modifiche qui appresso sono state inserite nella LF menzionata.
 
@@ -1996,7 +2037,7 @@ Parte generale del diritto delle assicurazioni sociali
 
 830.1
 
-10. Legge federale del 25 giugno 198254 sulla previdenza professionale
+10. Legge federale del 25 giugno 198260 sulla previdenza professionale
 per la vecchiaia, i superstiti e l’invalidità (LPP)
 Ingresso
 ...
@@ -2005,7 +2046,7 @@ Abrogato
 Art. 34a
 ...
 
-11. Legge federale del 18 marzo 199455 sull’assicurazione malattie
+11. Legge federale del 18 marzo 199461 sull’assicurazione malattie
 (LAMal)
 Ingresso
 ...
@@ -2021,8 +2062,8 @@ Art. 2
 Abrogato
 Art. 3 cpv. 3 e lett. a
 ...
-54
-55
+60
+61
 
 RS 831.40. Le modifiche qui appresso sono state inserite nella LF menzionata.
 RS 832.10. Le modifiche qui appresso sono state inserite nella LF menzionata.
@@ -2122,7 +2163,7 @@ Parte generale del diritto delle assicurazioni sociali
 
 830.1
 
-12. Legge federale del 20 marzo 198156 sull’assicurazione contro gli
+12. Legge federale del 20 marzo 198162 sull’assicurazione contro gli
 infortuni (LAINF)
 Ingresso
 ...
@@ -2148,7 +2189,7 @@ Art. 17 cpv. 1 primo periodo e 2
 1 ...
 2 abrogato
 
-56
+62
 
 RS 832.20. Le modifiche qui appresso sono state inserite nella LF menzionata.
 
@@ -2313,7 +2354,7 @@ Parte generale del diritto delle assicurazioni sociali
 
 830.1
 
-13. Legge federale del 19 giugno 199257 sull’assicurazione militare
+13. Legge federale del 19 giugno 199263 sull’assicurazione militare
 (LAM)
 Ingresso
 ...
@@ -2338,7 +2379,7 @@ Art. 11 rubrica, cpv. 1 e 3
 1 Abrogato
 3 ...
 
-57
+63
 
 RS 833.1. Le modifiche qui appresso sono state inserite nella LF menzionata.
 
@@ -2478,7 +2519,7 @@ Art. 112 cpv. 1
 
 Assicurazione sociale
 
-14. Legge federale del 25 settembre 195258 sulle indennità di perdita
+14. Legge federale del 25 settembre 195264 sulle indennità di perdita
 di guadagno in caso di servizio militare, servizio civile o servizio
 di protezione civile (LIPG)
 Ingresso
@@ -2500,7 +2541,7 @@ Art. 17 cpv. 2 secondo periodo
 Art. 18 cpv. 2
 ...
 
-58
+64
 
 52
 
@@ -2539,14 +2580,14 @@ Art. 29
 Art. 29a
 ...
 
-15. Legge federale del 20 giugno 195259 sugli assegni familiari
+15. Legge federale del 20 giugno 195265 sugli assegni familiari
 nell’agricoltura (LAF)
 Ingresso
 ...
 Titolo prima dell’art. 1
 ...
 
-59
+65
 
 RS 836.1. Le modifiche qui appresso sono state inserite nella LF menzionata.
 
@@ -2575,14 +2616,14 @@ Art. 22
 Art. 25
 ...
 
-16. Legge del 25 giugno 198260 sull’assicurazione contro la
+16. Legge del 25 giugno 198266 sull’assicurazione contro la
 disoccupazione (LADI)
 Ingresso
 ...
 Titolo prima dell’art. 1
 ...
 
-60
+66
 
 54
 
