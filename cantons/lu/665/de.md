@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "665"
 title: "Verordnung zum Bundesgesetz über die direkte Bundessteuer"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/51429/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/51431/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9757"
 format: "pdf"
 ---
@@ -59,18 +59,15 @@ Grundsatz
 Die kantonalen Behörden für die direkte Bundessteuer haben alle ihnen durch Vorschriften des Bundes und
 des Kantons übertragenen Aufgaben zu erfüllen.
 §6
-1
 
 Kantonale Verwaltung für die direkte Bundessteuer
 
-Die kantonale Verwaltung für die direkte Bundessteuer hat unter Aufsicht des Finanzdepartementes alle für
+1 Die kantonale Verwaltung für die direkte Bundessteuer hat unter Aufsicht des Finanzdepartementes alle für
 
 die Veranlagung und den Bezug der direkten Bundessteuer nötigen Anordnungen und Weisungen zu erlassen
 und deren Vollzug zu überwachen, soweit die Verordnung nichts anderes regelt.
 
-2
-
-Sie erfüllt diese Aufgaben, indem sie insbesondere
+2 Sie erfüllt diese Aufgaben, indem sie insbesondere
 
 a. den Vollzug und die einheitliche Anwendung des Bundesgesetzes über die direkte Bundessteuer
 unmittelbar leitet und überwacht (Art. 104 Abs. 1 DBG),
@@ -140,19 +137,16 @@ die Sonderveranlagung nach den Artikeln 38 und 48 DBG vorzunehmen 8 .
 
 Gemeinden
 
-Die Gemeinden haben durch ihre Kanzleien oder Steuerämter die für die Veranlagung der natürlichen
-Personen erforderlichen Vorarbeiten durchzuführen. Sie besorgen dies, indem sie
-1
+1 Die Gemeinden haben die für die Veranlagung der natürlichen Personen erforderlichen Vorarbeiten
 
+durchzuführen. Sie besorgen dies, indem sie 8a
 a. das provisorische Verzeichnis der mutmasslich Steuerpflichtigen erstellen und es fortlaufend ergänzen
 (Art. 122 DBG),
 b. alle für die Veranlagung dienlichen Unterlagen sammeln,
 c. die Steuererklärungen der natürlichen Personen mit Ausnahme der Kollektiv- und
 Kommanditgesellschafter zustellen und entgegennehmen.
 
-2
-
-Im weiteren obliegt den Gemeinden,
+2 Im weiteren obliegt den Gemeinden,
 
 a. in Fällen von Hinterziehung der direkten Bundessteuer, von denen sie amtliche Kenntnis erhalten,
 Anzeige zu erstatten,
@@ -213,6 +207,7 @@ der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), w
 6 Fassung gemäss Steuerverordnung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 430).
 7 SRL Nr. 620. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 8 Fassung gemäss Steuerverordnung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 430).
+8a Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 9 Eingefügt durch Steuerverordnung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 430).
 10 Fassung gemäss Steuerverordnung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 430).
 11 Aufgehoben durch Steuerverordnung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 430).
@@ -229,11 +224,10 @@ Nr. der
 
 Ändernder Erlass
 
-Datum
-
 1.
+2.
 
-Steuerverordnung 12. 12. 00
+Datum
 
 Kantonsblatt
 Jahrgang
@@ -243,19 +237,29 @@ Gesetzessammlung
 Jahrgang
 Seite
 
-—
-
-G 2000 430
-
 Geänderte Stellen
 
 Art der
 Änderung
 
+Steuerverordnung 12. 12. 00
+
+—
+
+G 2000 430
+
+Änderung
+
+—
+
+G 2007 445
+
 §§ 2, 4, 10, 12
+§§ 1, 6–9
+§8
 
 aufgehoben
-
-§§ 1, 6–9
-
 geändert
+geändert
+
+11. 12. 07
