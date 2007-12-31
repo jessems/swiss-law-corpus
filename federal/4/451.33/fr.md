@@ -4,8 +4,8 @@ sr: "451.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2092_2092_2092"
 title: "Ordonnance du 7 septembre 1994 sur la protection des bas-marais d'importance nationale (Ordonnance sur les bas-marais)"
 lang: "fr"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2092_2092_2092/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2092_2092_2092-20070701-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2092_2092_2092/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2092_2092_2092-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’importance nationale
 451.33
 
 (Ordonnance sur les bas-marais)
-du 7 septembre 1994 (Etat le 1er juillet 2007)
+du 7 septembre 1994 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 18a, al. 1 et 3, de la loi fédérale du 1er juillet 19661
@@ -240,10 +240,10 @@ Prestations de la Confédération
 1 La Confédération conseille et soutient les cantons dans l’accomplissement des
 
 tâches prévues par la présente ordonnance.
-2 Les indemnités de la Confédération pour les mesures prévues aux art. 3, 5 et 8 de
+2Les indemnités de la Confédération pour les mesures prévues aux art. 3, 5 et 8 de la
 
-la présente ordonnance sont régies par les art. 17 et 19 de l’ordonnance du 16 janvier
-199110 sur la protection de la nature et du paysage (OPN).11
+présente ordonnance sont régies par les art. 18 et 19 de l’ordonnance du 16 janvier
+1991 sur la protection de la nature et du paysage10.11
 Art. 1212
 Art. 13
 
@@ -257,6 +257,7 @@ l’art. 5, al. 2, let. f.
 modification de la LPN13 (selon message du 26 juin 199114).
 10
 11
+
 12
 13
 14
@@ -264,8 +265,9 @@ modification de la LPN13 (selon message du 26 juin 199114).
 4
 
 RS 451.1
-Nouvelle teneur selon le ch. II 4 de l’O du 18 déc. 1995, en vigueur depuis le
-1er fév. 1996 (RO 1996 225).
+Nouvelle teneur selon le ch. I 7 de l’O du 7 nov. 2007 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
+depuis le 1er janv. 2008 (RO 2007 5823).
 Abrogé par le ch. I de l’O du 25 fév. 2004, avec effet au 1er mai 2004 (RO 2004 1799).
 En vigueur depuis le 1er fév. 1996.
 FF 1991 III 1137
