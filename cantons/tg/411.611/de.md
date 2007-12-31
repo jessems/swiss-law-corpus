@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.611"
 title: "Verordnung des Regierungsrates zum Gesetz über Beitragsleistungen an die Kosten der Volksschule und des Kindergartens"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/88112/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/88115/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17853"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ Schulleitung
 
 RRV über die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Januar 2006.
 
-2/2006
+1/2008
 
 1
 
@@ -110,7 +110,7 @@ Besoldungsaufwand hinzugezählt:
 
 2
 
-2/2006
+1/2008
 
 Beitragsverordnung - RRV
 
@@ -159,7 +159,7 @@ gemäss RRV über die Rechtsstellung der Lehrkräfte an den
 Volksschulen und Kindergärten vom 25. Januar 2005, in Kraft gesetzt auf den
 1. August 2005.
 
-2/2006
+1/2008
 
 3
 
@@ -223,7 +223,7 @@ RRV über die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Janu
 
 4
 
-2/2006
+1/2008
 
 Beitragsverordnung - RRV
 
@@ -281,7 +281,7 @@ Jahr 2002
 
 RRV über die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Januar 2006.
 
-2/2006
+1/2008
 
 5
 
@@ -320,10 +320,9 @@ Kindergärten, Schul- und Sportanlagen, für grössere Reparaturen, soweit
 sie nicht auf Vernachlässigung der Unterhaltspflicht zurückzuführen sind,
 und für die erste Ausstattung anerkannt, im Maximum jedoch bis zu den
 vom Departement festgelegten Kostenlimiten.
-2
-Turnhallen werden nur anerkannt, wenn die zu erwartende Zahl der
-Kinder im Volksschulalter mindestens 110 Schülerinnen und Schüler im
-Durchschnitt dreier Jahre nach dem mutmasslichen Baubeginn beträgt.
+3)2 Turnhallen werden nur anerkannt, wenn die Zahl der Kinder im
+Primar- und Sekundarschulalter für die drei Jahre nach dem
+mutmasslichen Baubeginn mindestens 110 beträgt.
 3
 Aufwendungen für Bauteile, welche die Bedürfnisse der Schule übersteigen, können vom Departement ganz oder teilweise anerkannt werden,
 wenn diese das kulturelle Leben in der Schulgemeinde oder Region
@@ -334,23 +333,27 @@ Das Departement erlässt Richtlinien über die Anforderungen an die Schulbauten.
 1
 Das Departement erlässt einen Grundsatzentscheid über die Beitragsberechtigung neuer Bauten unter Berücksichtigung der Standortwahl, des
 Raumprogramms und des Bauprojektes.
-2
-Dem Departement sind vor der Projektierung das Raumprogramm und
-vor den Bauarbeiten das Bauprojekt zur Genehmigung einzureichen.
 
 1) Fassung gemäss RRV vom 22. Juni 2004, in Kraft gesetzt auf den 1. Januar
 
 2005.
 
 2) 411.61
+3) Fassung gemäss RRV über die Volksschule vom 11. Dezember 2007, in Kraft
+
+gesetzt auf den 1. Januar 2008.
 
 6
 
-2/2006
+1/2008
 
 Beitragsverordnung - RRV
 
 411.611
+
+Dem Departement sind vor der Projektierung das Raumprogramm und
+vor den Bauarbeiten das Bauprojekt zur Genehmigung einzureichen.
+2
 
 IV. Verfahrensvorschriften
 § 21
@@ -384,9 +387,6 @@ einzureichen. Die Gesuche sind zu begründen und zu belegen.
 2
 Auf Gesuche, die ohne wichtigen Grund verspätet eingereicht wurden,
 wird nicht eingetreten, und die Ansprüche sind verwirkt.
-3
-Für ungenügend begründete oder belegte Gesuche ist eine angemessene
-Nachfrist einzuräumen. § 23 Absätze 2 und 3 gelten sinngemäss.
 
 Schülerstatistik
 
@@ -403,11 +403,17 @@ Einzelgesuche
 
 RRV über die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Januar 2006.
 
-2/2006
+1/2008
 
 7
 
 411.611
+
+Beitragsverordnung - RRV
+
+3
+Für ungenügend begründete oder belegte Gesuche ist eine angemessene
+Nachfrist einzuräumen. § 23 Absätze 2 und 3 gelten sinngemäss.
 
 Festlegung
 der Beiträge
@@ -419,8 +425,6 @@ Verwaltungsvermögens
 Rechnungsstellung
 
 Rechtsmittel
-
-Beitragsverordnung - RRV
 
 § 24
 Die Höhe der Beitragsverpflichtung beziehungsweise der Beitragsberechtigung wird vom Amt festgelegt.
@@ -460,7 +464,7 @@ anerkannt.
 
 8
 
-2/2006
+1/2008
 
 Beitragsverordnung - RRV
 
@@ -509,7 +513,7 @@ durch RRV vom 8. August 2005, in Kraft gesetzt auf den 1. Januar 2006.
 
 3) Änderung bisherigen Rechtes, ABl. 2005, Seite 1776 und ABl. 2006, Seite 962.
 
-2/2006
+1/2008
 
 9
 
@@ -554,4 +558,4 @@ RRV vom 13. Dezember 2005 betreffend die Änderung der RRV über die Volksschule
 
 10
 
-2/2006
+1/2008
