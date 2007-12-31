@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "834.2.11"
 title: "Reglement über die Pflegeheime für Betagte"
 lang: "de"
-version: "2003-07-01"
-source: "https://www.lexfind.ch/tolv/23641/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/23644/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5359"
 format: "pdf"
 ---
@@ -39,17 +39,17 @@ Kantonsarztamt und die Kantonale Sozialversicherungsanstalt vertreten.
 Art. 3
 Verpflichtungen der Gemeinden (Art. 10 PflHG)
 1 Das Sozialvorsorgeamt führt ein Verzeichnis der Gemeinden, die allein
-oder innerhalb eines Gemeindeverbands Pflegeheime führen oder die durch
-eine Vereinbarung mit solchen Heimen verbunden sind.
+oder innerhalb eines Gemeindeverbands Pflegeheime führen oder die
+durch eine Vereinbarung mit solchen Heimen verbunden sind.
 2 Gemeinden, die mit keinem Pflegeheim rechtlich verbunden sind, werden
 an ihre Verpflichtungen erinnert. Die Interventionsmittel nach dem Gesetz
 über die Gemeinden sind vorbehalten.
 
 1
 
-834.2.11
-
 Pflegeheime für Betagte – R
+
+834.2.11
 
 2. KAPITEL
 Voraussetzungen für die Heime
@@ -86,28 +86,9 @@ sicherstellen.
 von Qualitätsstandards für die Unterbringungsleistungen, die Pflege und
 die Betreuung für verbindlich erklären.
 Art. 5
-
 Personalbestand (Art. 5 und 6 PflHG)
-
 1 Der erforderliche Personalbestand für die Pflege und die Betreuung wird
-
-für
-
-jedes
-
-Heim
-
-aufgrund
-
-der
-
-Beurteilung
-
-des
-
-Pflege-
-
-und
+für jedes Heim aufgrund der Beurteilung des Pflege- und
 2
 
 Pflegeheime für Betagte – R
@@ -116,18 +97,14 @@ Pflegeheime für Betagte – R
 
 Betreuungsbedarfs festgelegt; die Beurteilungsmethode wird mit einem
 Beschluss festgesetzt.
-2 Mindestens 25 % und höchstens 33 % des Personals (Jahresdurchschnitt)
-müssen diplomiert sein. Mindestens 25 % des Pflegepersonals müssen ein
-vom Schweizerischen Roten Kreuz anerkanntes Diplom haben
-(Krankenschwestern
-und
-Krankenpfleger
-Niveau
-I,
-II,
-Krankenpflegerinnen und Krankenpfleger FA SRK). Die restlichen 8 %
-können mit Betagtenbetreuerinnen oder Betagtenbetreuern besetzt werden.
-Die Direktion erstellt ein Verzeichnis der anerkannten Ausbildungen.
+2 Die Personaldotation muss umfassen:
+a) zwischen 15 und 25 % Personal mit einer Ausbildung auf Tertiärstufe;
+b) zwischen 10 und 20 % Personal mit einer Ausbildung auf
+Sekundarstufe II.
+Der Anteil des Personals mit Ausbildung auf Tertiärstufe und desjenigen
+mit Ausbildung auf Sekundarstufe II darf aber nicht mehr als 38 % der
+gesamten für die Pflege und die Betreuung vorgesehenen Personaldotation
+betragen.
 3 Um die Sicherheit der Heimbewohnerinnen und Heimbewohner
 bestmöglich zu gewährleisten, muss tagsüber von 7 Uhr bis 20 Uhr in jeder
 Pflegeabteilung (16–20 Heimbewohnerinnen und -bewohner) mindestens
@@ -181,11 +158,8 @@ Patientenrechte
 Für die Rechte und Pflichten der Heimbewohnerinnen und Heimbewohner
 gelten die Bestimmungen des Gesundheitsgesetzes.
 Art. 10
-
 Eintrittsalter (Art. 3 PflHG)
-
 1 Als betagt im Sinne des Gesetzes gilt jede Person ab dem Alter, in dem
-
 sie eine AHV-Rente beanspruchen kann.
 2 Die Kantonsärztin oder der Kantonsarzt ist zuständig, Ausnahmen nach
 Artikel 3 Abs. 2 des Gesetzes zu gewähren. Sie oder er prüft insbesondere,
@@ -237,7 +211,6 @@ j) Unterhalt und Reparaturen, unter Ausschluss der Kosten für den
 Gebäudeunterhalt, die eine Wertsteigerung beinhalten;
 k) an das Heim gebundene Versicherungen;
 l) Zinsen, ohne Gebäudezinsen;
-
 5
 
 Pflegeheime für Betagte – R
@@ -255,11 +228,8 @@ Heimbewohnerinnen und Heimbewohnern zusätzlich in Rechnung gestellt
 werden. Die Unterbringung in einem Einzelzimmer berechtigt nicht zu
 einer Erhöhung des maximalen Pensionspreises.
 Art. 14
-
 b) Höchstgrenze (Art. 20 PflHG)
-
 1 Der maximale Pensionspreis, der in der Berechnung des Anspruchs auf
-
 Ergänzungsleistungen zur AHV/IV und der Beteiligung an den
 Betreuungskosten berücksichtigt wird, wird im Ausführungsbeschluss zum
 Gesetz über Ergänzungsleistungen zur AHV/IV festgesetzt.
@@ -321,11 +291,8 @@ Beschwerdeführerin oder dem Beschwerdeführer überbunden werden.
 7. KAPITEL
 Betreuungskosten
 Art. 19
-
 Festsetzung des Tarifs (Art. 22 PflHG)
-
 1 Die Betreuungskosten umfassen die Löhne und Sozialleistungen des für
-
 die Betreuung nötigen Personals. Es gilt die Besoldungsskala des
 Staatspersonals.
 2 Bei der Festsetzung des Tarifs der Betreuungskosten erfolgt ein teilweiser
@@ -357,7 +324,7 @@ die Gesuchstellerin oder der Gesuchsteller vor dem Heimeintritt in einer
 Gemeinde des Kantons Freiburg wohnhaft sein.
 Art. 21
 b) Anspruch auf die Beteiligung (Art. 24 PflHG)
-1 Die AHV-Kasse berechnet den Anspruch auf die Beteiligung an den
+AHV-Kasse berechnet den Anspruch auf die Beteiligung an den
 Betreuungskosten. Das Gesuch um Ergänzungsleistungen gilt als Gesuch
 um eine Beteiligung an den Betreuungskosten. Das Gesuch um
 Ergänzungsleistungen muss auch gestellt werden, wenn die Person
@@ -378,12 +345,11 @@ Der Einkommensanteil, der den Heimbewohnerinnen und
 Heimbewohnern für ihren persönlichen Bedarf zur Verfügung steht, wird
 im Ausführungsbeschluss zum Gesetz über die Ergänzungsleistungen zur
 AHV/IV festgesetzt.
+1 Die
+
 Art. 22
-
 c) Berechnung des Anspruchs (Art. 24 PflHG)
-
 1 Die Beteiligung an den Betreuungskosten kann gewährt werden, wenn die
-
 Mittel
 der
 anspruchsberechtigten
@@ -413,27 +379,18 @@ Datum, ab dem er wirksam ist.
 2 Die Beteiligung wird vom Gesamtpreis, den das Heim der Bewohnerin
 oder dem Bewohner in Rechnung stellt, abgezogen.
 Art. 24
-
 Rechtsmittel (Art. 24 PflHG)
-
 1 Gegen die Entscheide über die Beteiligung an den Betreuungskosten kann
-
 innert 30 Tagen seit Mitteilung bei der AHV-Kasse Einsprache erhoben
 werden. Die Einsprache muss schriftlich erfolgen, eine kurze Begründung
 und die Begehren der Einsprecherin oder des Einsprechers enthalten. Sie
 kann auch in Form eines Protokolls erfolgen, das die Einsprecherin oder
 der Einsprecher bei einem persönlichen Gespräch unterschreiben muss.
-2
-Die
-Einspracheentscheide
-können
-mit
-Beschwerde
-beim
-Verwaltungsgericht angefochten werden.
+2 Die Einspracheentscheide können mit Beschwerde beim Kantonsgericht
+angefochten werden.
 Art. 25
 Ausrichtung der Beteiligung (Art. 24 PflHG)
-Beteiligung der öffentlichen Hand an den Betreuungskosten wird
+1 Die Beteiligung der öffentlichen Hand an den Betreuungskosten wird
 dem Heim am Ende jedes Quartals aufgrund einer Schlussabrechung oder
 als Vorschuss auf den mutmasslichen Betrag ausgerichtet.
 2 Die anspruchsberechtigte Person oder das Heim teilt der AHV-Kasse
@@ -443,14 +400,14 @@ Beteiligung haben können.
 Änderungen im Zusammenhang mit dem Pflege- und Betreuungsbedarf
 sowie die Eintritte, die Austritte, die Sterbefälle und die
 Spitaleinweisungen.
-1 Die
-
 Art. 26
 
 Modalitäten (Art. 24 PflHG)
 
 1 Die Beiträge werden vom Sozialvorsorgeamt ausgerichtet.
-2 Der Staat vergütet der AHV-Kasse die Verwaltungskosten aus der
+2
+
+Der Staat vergütet der AHV-Kasse die Verwaltungskosten aus der
 Ausführung der Aufgaben, die ihr im Rahmen des Gesetzes übertragen
 wurden. Die Verwaltungskosten werden in den Voranschlag der
 Sozialfürsorge eingetragen.
@@ -481,9 +438,11 @@ sein, so dass ein Heimeintritt vermieden oder hinausgezögert werden kann.
 Zu diesem Zweck bietet sie bedürfnisgerechte Leistungen an.
 Art. 29
 Finanzielle Hilfe (Art. 26 PflHG)
-1 Eine finanzielle Hilfe der öffentlichen Hand kann nicht mehr als 30 % des
-Budgets der Tagesstätte betragen. Sie wird dem Heim in Form von
-Pauschalen ausgerichtet.
+1 Eine finanzielle Hilfe der öffentlichen Hand kann dem Heim in Form von
+Pauschalen ausgerichtet werden. Sie setzt sich zusammen aus:
+a) einem Fixbetrag von 30 Franken je Tag und Person;
+b) einem proportionalen Betrag in der Höhe von höchstens 30 % des
+Budgets der Tagesstätte.
 2 Damit ein Beitrag an die Kosten der Aufnahme in eine Tagesstätte
 geleistet wird, muss das Heim der Direktion ein Konzept für den Betrieb
 der Tagesstätte und ein Betriebsbudget unterbreiten. Das Heim führt auch
@@ -499,8 +458,6 @@ Art. 30
 1 Altersheime, die in den Bedarfsdeckungsplänen nach dem Gesetz vom
 
 15. September 1983 über Alters- und Pflegeheime aufgeführt waren,
-bleiben für die nächsten fünf Jahre in die Berechnung der
-Finanzierungskosten nach den Artikeln 14ff. des Gesetzes eingeschlossen.
 
 10
 
@@ -508,8 +465,9 @@ Finanzierungskosten nach den Artikeln 14ff. des Gesetzes eingeschlossen.
 
 Pflegeheime für Betagte – R
 
+bleiben für die nächsten fünf Jahre in die Berechnung der
+Finanzierungskosten nach den Artikeln 14ff. des Gesetzes eingeschlossen.
 2 Der künftige Auftrag der Altersheime wird durch die Pflegeheimplanung
-
 bestimmt.
 Art. 31
 Aufhebung bisherigen Rechts

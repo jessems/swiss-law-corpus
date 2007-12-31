@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "834.2.11"
 title: "Reglement über die Pflegeheime für Betagte"
 lang: "fr"
-version: "2003-07-01"
-source: "https://www.lexfind.ch/tolv/23641/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/23644/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5359"
 format: "pdf"
 ---
@@ -81,25 +81,24 @@ d’exploitation non couvertes au sens de l’article 18 de la loi.
 des standards de qualité pour les prestations hôtelières, les soins et
 l’accompagnement, après consultation des milieux concernés.
 Art. 5
-
 Dotation en personnel (art. 5 et 6 LEMS)
-
 1 La dotation en personnel pour les soins et l’accompagnement est établie
-
 pour chaque établissement sur la base de l’évaluation des besoins en soins
 et en accompagnement ; la méthode d’évaluation est fixée par un arrêté.
-2 La dotation en personnel diplômé est de 25 % au minimum et de 33 % au
-maximum (moyenne annuelle). Elle doit comprendre au moins 25 % de
+2 La dotation doit comprendre :
+
 2
 
 Etablissements médico-sociaux pour personnes âgées – R
 
 834.2.11
 
-personnel infirmier diplômé Croix-Rouge (infirmier/ière I, II et
-infirmier/ière assistant-e). Les 8 % restants peuvent être occupés par des
-accompagnateurs ou accompagnatrices de personnes âgées. La Direction
-établit une liste des formations reconnues.
+a) entre 15 et 25 % de personnel au bénéfice d’une formation tertiaire ;
+b) entre 10 et 20 % de personnel au bénéfice d’une formation du
+secondaire II.
+Le taux cumulé du personnel de formation tertiaire et du personnel de
+formation secondaire II n’excédera toutefois pas 38 % de la dotation
+globale du personnel prévu pour les soins et l’accompagnement.
 3 Pour garantir au mieux la sécurité des résidants et résidantes, la présence
 d’au moins un infirmier ou une infirmière ou un infirmier assistant ou une
 infirmière assistante doit être assurée par unité de soins (16 à 20 résidants
@@ -126,12 +125,11 @@ résidantes ;
 g) de l’application des soins médicaux ordonnés.
 Art. 7
 Surveillance médicale (art. 7 LEMS)
-Service du médecin cantonal exerce la surveillance des activités
+1 Le Service du médecin cantonal exerce la surveillance des activités
 médicales et de soins.
 2 Il remet chaque année à la Direction un rapport sur la surveillance des
 soins (qualité et sécurité) dans les établissements. Les EMS sont informés
 sur le contenu qui les concerne directement.
-1 Le
 
 3
 
@@ -273,6 +271,7 @@ Etablissements médico-sociaux pour personnes âgées – R
 4 Le code de procédure et de juridiction administrative est pour le reste
 
 applicable.
+
 Art. 18
 c) Frais (art. 21 LEMS)
 1 La procédure est gratuite. Les deux Associations faîtières assurent
@@ -307,8 +306,8 @@ complémentaires AVS/AI auprès de la Caisse cantonale de compensation
 AVS (ci-après : Caisse AVS), le droit à la participation des pouvoirs
 publics aux frais d’accompagnement est examiné d’office.
 2 Pour bénéficier d’une participation des pouvoirs publics aux frais
-d’accompagnement, le requérant ou la requérante doit être domicilié-e dans
-une commune du canton de Fribourg avant son admission dans
+d’accompagnement, le requérant ou la requérante doit être domicilié-e
+dans une commune du canton de Fribourg avant son admission dans
 l’établissement.
 7
 
@@ -319,12 +318,12 @@ Etablissements médico-sociaux pour personnes âgées – R
 Art. 21
 b) Droit à la participation (art. 24 LEMS)
 1 La Caisse AVS calcule le droit à la participation pour les frais
-d’accompagnement. La demande de prestations complémentaires fait office
-de demande de participation pour les frais d’accompagnement. La demande
-de prestations complémentaires doit également être déposée lorsque les
-ressources de la personne lui permettent de prétendre à une participation
-pour les frais d’accompagnement, sans que la personne ait droit aux
-prestations complémentaires.
+d’accompagnement. La demande de prestations complémentaires fait
+office de demande de participation pour les frais d’accompagnement. La
+demande de prestations complémentaires doit également être déposée
+lorsque les ressources de la personne lui permettent de prétendre à une
+participation pour les frais d’accompagnement, sans que la personne ait
+droit aux prestations complémentaires.
 2 La demande d’allocation pour impotent, ou la décision d’octroi de cette
 allocation, doit être jointe à la demande de prestations complémentaires par
 toute personne dont le degré de dépendance est C ou D. La Direction émet
@@ -333,8 +332,11 @@ des directives.
 frais personnels est fixée dans l’arrêté d’exécution de la loi sur les
 prestations complémentaires à l’AVS/AI.
 Art. 22
+
 c) Calcul du droit (art. 24 LEMS)
+
 1 La participation aux frais d’accompagnement peut être allouée lorsque les
+
 ressources de l’ayant droit, y compris la part de fortune à prendre en
 compte conformément à la loi, ne suffisent pas à couvrir les dépenses
 reconnues au sens des dispositions applicables en matière de prestations
@@ -344,11 +346,8 @@ inférieur à 2 francs.
 3 La participation ne peut être supérieure au montant des frais
 d’accompagnement.
 Art. 23
-
 Communication de la décision (art. 24 LEMS)
-
 1 Le droit à la participation fait l’objet d’une décision communiquée au ou
-
 à la bénéficiaire par la Caisse AVS. L’établissement et le Service de la
 prévoyance sociale en reçoivent une copie. La décision indique la date à
 partir de laquelle elle déploie ses effets.
@@ -356,11 +355,9 @@ partir de laquelle elle déploie ses effets.
 l’établissement facture au résidant ou à la résidante.
 Art. 24
 Voies de droit (art. 24 LEMS)
-décisions relatives à la participation aux frais d’accompagnement
+1 Les décisions relatives à la participation aux frais d’accompagnement
 sont sujettes à réclamation auprès de la Caisse AVS, dans les trente jours
 dès leur communication. La réclamation est écrite ; elle est brièvement
-1 Les
-
 8
 
 Etablissements médico-sociaux pour personnes âgées – R
@@ -371,10 +368,13 @@ motivée et contient les conclusions du réclamant ou de la réclamante. La
 réclamation peut aussi être consignée dans un procès-verbal que le
 réclamant ou la réclamante doit signer lors d’un entretien personnel.
 2 Les décisions sur réclamation peuvent faire l’objet d’un recours au
-Tribunal administratif.
+Tribunal cantonal.
 Art. 25
+
 Versement de la participation (art. 24 LEMS)
+
 1 La participation des pouvoirs publics aux frais d’accompagnement est
+
 versée à l’établissement à la fin de chaque trimestre, sur la base d’un
 décompte final ou par une avance sur le montant présumé.
 2 L’ayant droit ou l’établissement communique immédiatement à la Caisse
@@ -383,13 +383,9 @@ AVS tout fait pouvant influencer le calcul de la participation.
 modifications relatives aux besoins de soins et d’accompagnement, ainsi
 que les entrées, les sorties, les décès et les hospitalisations.
 Art. 26
-
 Modalités (art. 24 LEMS)
-
 1 Les participations sont versées par le Service de la prévoyance sociale.
-2 L’Etat
-
-rembourse la Caisse AVS des frais administratifs résultant de
+2 L’Etat rembourse la Caisse AVS des frais administratifs résultant de
 l’exécution des tâches qui lui sont confiées dans le cadre de la loi. Les frais
 administratifs sont portés au budget des affaires sociales.
 Art. 27
@@ -419,9 +415,11 @@ Etablissements médico-sociaux pour personnes âgées – R
 
 Art. 29
 Aide financière (art. 26 LEMS)
-1 Une aide financière des pouvoirs publics ne peut dépasser 30 % du
-budget du foyer de jour ; elle est versée à l’établissement sous la forme de
-forfaits.
+1 Une aide financière des pouvoirs publics peut être versée à
+l’établissement sous la forme de forfaits. L'aide financière se compose :
+a) d'un montant fixe de 30 francs par journée et par personne ;
+b) d'un montant proportionnel qui ne peut dépasser 30 % du budget du
+foyer de jour.
 2 Pour obtenir une aide financière aux frais pour l’admission en foyer de
 jour, l’établissement soumet, à la Direction, un concept de fonctionnement
 du foyer et un budget de celui-ci. Il tient également un compte séparé des
@@ -431,8 +429,11 @@ Direction qui rend une décision motivée.
 CHAPITRE 9
 Dispositions finales
 Art. 30
+
 Dispositions transitoires pour homes simples
+
 1 Les homes simples qui ont fait partie des plans de couverture selon la loi
+
 du 15 septembre 1983 sur les établissements pour personnes âgées restent
 inclus dans le calcul des frais financiers pour les cinq prochaines années
 selon les articles 14 et suivants de la loi.
@@ -451,11 +452,6 @@ Modifications
 Le règlement du 22 août 2000 sur les subventions (RSF 616.11) est
 modifié comme il suit :
 ...
-Art. 33
-
-Entrée en vigueur et publication
-
-1 Le présent règlement entre en vigueur le 1er janvier 2002.
 
 10
 
@@ -463,6 +459,9 @@ Etablissements médico-sociaux pour personnes âgées – R
 
 834.2.11
 
+Art. 33
+Entrée en vigueur et publication
+1 Le présent règlement entre en vigueur le 1er janvier 2002.
 2 Il est publié dans la Feuille officielle et inséré dans le Bulletin des lois.
 
 11
