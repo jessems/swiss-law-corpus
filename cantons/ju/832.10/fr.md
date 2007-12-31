@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "832.10"
 title: "Loi portant introduction de la loi fédérale sur l'assurance-maladie"
 lang: "fr"
-version: "1997-01-01"
-source: "https://www.lexfind.ch/tolv/46263/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/46268/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8657"
 format: "pdf"
 ---
@@ -12,8 +12,7 @@ format: "pdf"
 832.10
 
 Loi
-portant introduction de la loi fédérale sur l’assurance-maladie
-(LiLAMal)
+portant introduction de la loi fédérale sur l’assurancemaladie (LiLAMal)
 du 20 décembre 1996
 
 Le Parlement de la République et Canton du Jura,
@@ -23,13 +22,14 @@ arrête :
 SECTION 1 : Dispositions générales
 But
 
-Article premier La présente loi édicte les dispositions d'application de la loi
-fédérale sur l'assurance-maladie (LAMal)1).
+Article premier La présente loi édicte les dispositions d'application de la
+loi fédérale sur l'assurance-maladie (LAMal)1).
 
 Terminologie
 
-Art. 2 Les termes qui désignent des personnes comprennent indifféremment
-des femmes et des hommes.
+Art. 2
+Les termes qui désignent des personnes comprennent
+indifféremment des femmes et des hommes.
 SECTION 2 : Contrôle de l’affiliation
 
 Obligation de
@@ -37,13 +37,13 @@ s’assurer
 (art. 3 LAMal)
 
 Art. 3 1 Toute personne domiciliée dans le Canton doit s'assurer pour les
-soins en cas de maladie, ou être assurée par son représentant légal, dans les
-trois mois qui suivent sa prise de domicile ou sa naissance en Suisse.
+soins en cas de maladie, ou être assurée par son représentant légal, dans
+les trois mois qui suivent sa prise de domicile ou sa naissance en Suisse.
 2
 
-Demeurent réservées les dispositions fédérales qui dérogent à l'obligation
-de s'assurer ou qui étendent cette obligation à des personnes domiciliées à
-l'étranger.
+Demeurent réservées les dispositions fédérales qui dérogent à
+l'obligation de s'assurer ou qui étendent cette obligation à des personnes
+domiciliées à l'étranger.
 Contrôle de
 l’affiliation
 (art. 6 LAMal)
@@ -53,8 +53,8 @@ incombe aux communes qui l'exercent dans le cadre du contrôle des
 habitants.
 2
 
-Le contrôle des habitants peut exiger une attestation d'assurance de la part
-de toute personne domiciliée dans la commune.
+Le contrôle des habitants peut exiger une attestation d'assurance de la
+part de toute personne domiciliée dans la commune.
 
 1
 
@@ -62,18 +62,18 @@ de toute personne domiciliée dans la commune.
 
 3
 
-La Caisse de compensation de la République et Canton du Jura donne les
-instructions nécessaires aux communes.
+La Caisse de compensation de la République et Canton du Jura donne
+les instructions nécessaires aux communes.
 Affiliation d’office
 
 Art. 5 1 La Caisse de compensation affilie d'office toute personne tenue de
-s'assurer qui n'a pas donné suite à cette obligation dans le délai imparti par la
-commune.
+s'assurer qui n'a pas donné suite à cette obligation dans le délai imparti
+par la commune.
 2
 
-Tout fournisseur de prestations peut signaler à la Caisse de compensation
-une personne tenue de s'assurer qui ne serait pas affiliée à l'assurance
-obligatoire.
+Tout fournisseur de prestations peut signaler à la Caisse de
+compensation une personne tenue de s'assurer qui ne serait pas affiliée à
+l'assurance obligatoire.
 3
 
 En principe, la Caisse de compensation choisit parmi les dix assureurs
@@ -94,8 +94,8 @@ Promotion
 (art. 19, al. 1,
 LAMal)
 
-Art. 7 Les activités cantonales de promotion de la santé sont régies par la loi
-sanitaire du 14 décembre 19902).
+Art. 7 Les activités cantonales de promotion de la santé sont régies par la
+loi sanitaire du 14 décembre 19902).
 
 Institution de
 promotion
@@ -103,8 +103,8 @@ promotion
 LAMal)
 
 Art. 8 Le Gouvernement est compétent pour adhérer à l'institution suisse
-chargée de stimuler, coordonner et évaluer des mesures de promotion de la
-santé et de prévention des maladies.
+chargée de stimuler, coordonner et évaluer des mesures de promotion de
+la santé et de prévention des maladies.
 SECTION 4 : Statistiques
 
 Statistiques
@@ -119,8 +119,9 @@ l'élaboration des statistiques d'assurance.
 832.10
 
 SECTION 5 : Fournisseurs de prestations, tarifs
-Vente de médicaments par les
-médecins
+Vente de
+médicaments par
+les médecins
 (art. 37 LAMal)
 
 Art. 10 Les conditions auxquelles les médecins autorisés à tenir une
@@ -131,8 +132,8 @@ Planification
 hospitalière
 (art. 39 LAMal)
 
-Art. 11 1 La planification hospitalière est régie par la loi du 22 juin 1994 sur
-les hôpitaux4).
+Art. 11 1 La planification hospitalière est régie par la loi du 22 juin 1994
+sur les hôpitaux4).
 
 Hospitalisation
 hors Canton
@@ -147,32 +148,38 @@ Elle est intégrée au plan sanitaire cantonal.
 Le Service de la santé tient la liste des établissements hospitaliers.
 
 Art. 12 1 Si, pour des raisons médicales, l'assuré recourt aux services d'un
-hôpital public ou subventionné par les pouvoirs publics situé hors du Canton,
-la différence entre les coûts facturés et les tarifs que cet établissement
-applique aux résidents du canton est prise en charge par le Service de la
-santé.
+hôpital public ou subventionné par les pouvoirs publics situé hors du
+Canton, la différence entre les coûts facturés et les tarifs que cet
+établissement applique aux résidents du canton est prise en charge par le
+Service de la santé.
 2
 
 Le Service de la santé exerce le droit de recours qui échoit au canton de
 résidence de l'assuré.
 3
 
-Le contrôle des hospitalisations hors Canton incombe au médecin cantonal
-selon les dispositions de la loi sur les hôpitaux5).
+Le contrôle des hospitalisations hors Canton incombe au médecin
+cantonal selon les dispositions de la loi sur les hôpitaux5).
 Récusation
 (art. 44 LAMal)
 
-Art. 13 1 Le fournisseur de prestations qui refuse de fournir des prestations
-conformément à la LAMal doit l'annoncer au Service de la santé.
+Art. 13 1 Le fournisseur de prestations qui refuse de fournir des
+prestations conformément à la LAMal doit l'annoncer au Service de la
+santé.
 2
 
-Le Service de la santé informe rapidement le Gouvernement lorsque, du fait
-de la récusation de fournisseurs de prestations, le traitement des assurés
-n'est pas garanti conformément à la LAMal.
+Le Service de la santé informe rapidement le Gouvernement lorsque, du
+fait de la récusation de fournisseurs de prestations, le traitement des
+assurés n'est pas garanti conformément à la LAMal.
 3
 
 Il lui propose, le cas échéant, les mesures de garantie du traitement
 conforme à la LAMal.
+
+3
+
+832.10
+
 Approbation des
 conventions
 tarifaires
@@ -181,18 +188,14 @@ tarifaires
 Art. 14 Le Service de la santé prépare les décisions d'approbation des
 conventions tarifaires relevant de la compétence du Gouvernement.
 
-3
-
-832.10
-
 Absence de
 convention
 tarifaire
 (art. 47 LAMal)
 
-Art. 15 1 En l'absence de convention tarifaire, le Gouvernement cantonal fixe
-le tarif sur la base de la proposition préparée par le Département de la Santé
-et des Affaires sociales (dénommé ci-après : "le Département").
+Art. 15 1 En l'absence de convention tarifaire, le Gouvernement cantonal
+fixe le tarif sur la base de la proposition préparée par le Département de la
+Santé et des Affaires sociales (dénommé ci-après : "le Département").
 2
 
 Le Département organise les consultations parmi les fournisseurs de
@@ -204,8 +207,8 @@ de médecins
 (art. 48 LAMal)
 
 Art. 16 Le Gouvernement fixe le tarif cadre proposé par le Département
-après consultation des parties à la convention, ou à la demande des parties
-lorsque d'emblée aucune convention tarifaire ne peut être conclue.
+après consultation des parties à la convention, ou à la demande des
+parties lorsque d'emblée aucune convention tarifaire ne peut être conclue.
 
 Comptabilité et
 statistique des
@@ -218,31 +221,30 @@ LAMal)
 Art. 17 1 Le Service de la santé veille à ce que les hôpitaux et les
 établissements médico-sociaux tiennent une comptabilité analytique et une
 statistique de leurs prestations.
+2
+
+Il fournit les données nécessaires en vue de la comparaison des frais
+d'exploitation entre hôpitaux et entre établissements médico-sociaux.
 
 Budget global
 (art. 51 LAMal)
 
-Art. 18 Le Parlement peut instituer l'instrument de gestion du budget global
-en adoptant une loi.
+Art. 18 Le Parlement peut instituer l'instrument de gestion du budget
+global en adoptant une loi.
 
-Mesures extraordinaires de
-maîtrise des
+Mesures
+extraordinaires
+de maîtrise des
 coûts
 (art. 54 et 55
 LAMal)
 
 Art. 19 1 Le Gouvernement arrête les mesures extraordinaires de maîtrise
 des coûts au plan cantonal.
-
 2
 
-Il fournit les données nécessaires en vue de la comparaison des frais
-d'exploitation entre hôpitaux et entre établissements médico-sociaux.
-
-2
-
-Le Département organise la consultation préalable des intéressés et prépare
-la décision du Gouvernement.
+Le Département organise la consultation préalable des intéressés et
+prépare la décision du Gouvernement.
 SECTION 6 : Réduction des primes
 
 Principes
@@ -250,26 +252,26 @@ Principes
 
 Art. 20 1 Les assurés de condition économique modeste bénéficient de
 réduction de primes.
-2
-
-La condition économique des assurés est définie, par leur revenu, leur
-fortune et leur situation familiale; elle est déterminée, en général, sur la base
-des taxations fiscales.
-3
-
-Le Gouvernement règle les détails par voie d'ordonnance. Il fixe les limites
-de revenu qui déterminent le droit à la réduction des primes.
 
 4
 
 832.10
+
+2
+
+La condition économique des assurés est définie, par leur revenu, leur
+fortune et leur situation familiale; elle est déterminée, en général, sur la
+base des taxations fiscales.
+3
+
+Le Gouvernement règle les détails par voie d'ordonnance. Il fixe les
+limites de revenu qui déterminent le droit à la réduction des primes.
 Répartition du
 subside cantonal
 
-Art. 21 L'Etat assume deux tiers du subside cantonal destiné à la réduction
-des primes, le tiers restant étant réparti entre les communes selon les critères
-appliqués en matière de participation communale à l'assurance-vieillesse et
-survivants (AVS).
+Art. 2112) Les montants versés à titre de subside cantonal destiné à la
+réduction des primes sont répartis entre l'Etat et les communes selon les
+dispositions de la loi concernant la péréquation financière13).
 
 Application de la
 réduction des
@@ -279,16 +281,16 @@ Art. 22 1 La Caisse de compensation est chargée de l'application de la
 réduction des primes.
 2
 
-Les assureurs accomplissent gratuitement les tâches qui leur sont dévolues
-en matière de réduction des primes.
+Les assureurs accomplissent gratuitement les tâches qui leur sont
+dévolues en matière de réduction des primes.
 SECTION 7 : Obligation de renseigner
 Obligation de
 renseigner
 
 Art. 23 1 Les autorités administratives et judiciaires du Canton et des
 communes, les assureurs et les employeurs fournissent gratuitement les
-renseignements et documents nécessaires qui leur sont demandés en vue de
-l'application de la présente loi.
+renseignements et documents nécessaires qui leur sont demandés en vue
+de l'application de la présente loi.
 2
 
 Le Service des contributions transmet gratuitement toutes les données
@@ -302,23 +304,24 @@ SECTION 8 : Couverture des frais administratifs
 Couverture
 des frais
 
-Art. 24
-L'Etat couvre les frais effectifs engagés par la Caisse de
-compensation en vue de l'accomplissement des tâches de contrôle d'affiliation
-et de gestion des subsides qui lui sont confiées en vertu de l'article 63, alinéa
-4, de la loi fédérale sur l'assurance-vieillesse et survivants6).
-
-Avances
-
-Art. 25 L'Etat verse les montants nécessaires à la Caisse de compensation
-afin de lui permettre d'accomplir ces tâches administratives et de payer les
-subsides aux assureurs.
+Art. 24 L'Etat couvre les frais effectifs engagés par la Caisse de
+compensation en vue de l'accomplissement des tâches de contrôle
+d'affiliation et de gestion des subsides qui lui sont confiées en vertu de
+l'article 63, alinéa 4, de la loi fédérale sur l'assurance-vieillesse et
+survivants6).
 
 5
 
 832.10
 
+Avances
+
+Art. 25
+L'Etat verse les montants nécessaires à la Caisse de
+compensation afin de lui permettre d'accomplir ces tâches administratives
+et de payer les subsides aux assureurs.
 SECTION 9 : Tribunal des assurances
+
 Organisation
 (art. 86 LAMal)
 
@@ -331,8 +334,8 @@ déterminées par la loi d'organisation judiciaire du 26 octobre 19787).
 Procédure
 (art. 87 LAMal)
 
-Art. 27 1 La procédure devant la Chambre des assurances est simple, rapide
-et gratuite.
+Art. 27 1 La procédure devant la Chambre des assurances est simple,
+rapide et gratuite.
 2
 
 Elle est soumise aux règles posées par l'article 87 LAMal et, à titre
@@ -342,8 +345,8 @@ en matière
 d’assurances
 complémentaires
 
-Art. 28 1 La Chambre des assurances connaît également des litiges liés aux
-assurances complémentaires.
+Art. 28 1 La Chambre des assurances connaît également des litiges liés
+aux assurances complémentaires.
 2
 
 La procédure est régie par la maxime d'office; elle est simple, rapide et
@@ -357,28 +360,29 @@ SECTION 10 : Tribunal arbitral
 Organisation
 (art. 89 LAMal)
 
-Art. 29 1 Les litiges entre assureurs et fournisseurs de prestations sont jugés
-par le tribunal arbitral.
+Art. 29 1 Les litiges entre assureurs et fournisseurs de prestations sont
+jugés par le tribunal arbitral.
 2
 
 Le tribunal arbitral se compose d'un président, d'un vice-président et d'un
 nombre égal de représentants des assureurs et des fournisseurs de
 prestations. Le président et le vice-président sont choisis parmi les juges
 permanents du Tribunal cantonal.
-3
-
-Le Gouvernement désigne le président et le vice-président du tribunal
-arbitral; il en nomme les membres sur proposition des associations des
-assureurs et des fournisseurs de prestations. Ils font la promesse solennelle
-devant le chef du Département de la Justice.
 
 6
 
 832.10
+
+3
+
+Le Gouvernement désigne le président et le vice-président du tribunal
+arbitral; il en nomme les membres sur proposition des associations des
+assureurs et des fournisseurs de prestations. Ils font la promesse
+solennelle devant le chef du Département de la Justice.
 Composition
 
-Art. 30 Le tribunal arbitral siège dans une composition de trois membres : le
-président ou le vice-président, un représentant des assureurs et un
+Art. 30 Le tribunal arbitral siège dans une composition de trois membres :
+le président ou le vice-président, un représentant des assureurs et un
 représentant des fournisseurs de prestations concernés.
 
 Procédure
@@ -386,8 +390,8 @@ Procédure
 Art. 31 1 La procédure devant le tribunal arbitral est simple et rapide.
 2
 
-Pour le surplus, la procédure est soumise aux règles posées par le Code de
-procédure administrative.
+Pour le surplus, la procédure est soumise aux règles posées par le Code
+de procédure administrative.
 SECTION 11 : Dispositions finales
 Modification
 
@@ -404,25 +408,24 @@ dispositions
 légales
 
 Art. 33 Les textes suivants sont abrogés :
-
-Entrée en vigueur
-
-Art. 34 La présente loi entre en vigueur le 1er janvier 1997.
-
-a) la loi du 26 octobre 1978 portant introduction de la loi fédérale du 13 juin
-1911 sur l'assurance-maladie;
+a) la loi du 26 octobre 1978 portant introduction de la loi fédérale du 13
+juin 1911 sur l'assurance-maladie;
 b) la loi du 9 novembre 1978 concernant l'assurance en cas de maladie;
 c) le décret du 6 décembre 1978 sur l'assurance-maladie.
 
+7
+
+832.10
+
+Entrée en
+vigueur
+
+Art. 34 La présente loi entre en vigueur le 1er janvier 1997.
 Delémont, le 20 décembre 1996
 AU NOM DU PARLEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
 Le président : Hubert Ackermann
 Le vice-chancelier : Jean-Claude Montavon
-
-7
-
-832.10
 
 1)
 
@@ -447,6 +450,11 @@ privées (RS 961.01)
 RSJU 831.30
 11)
 Texte inséré dans ladite loi
+12)
+Nouvelle teneur selon le ch. l de la loi du 26 septembre 2007, en vigueur depuis le
+1er janvier 2008
+13)
+RSJU 651
 2)
 
 8
