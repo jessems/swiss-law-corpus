@@ -3,669 +3,204 @@ jurisdiction: "VD"
 number: "173.01.1"
 title: "RÈGLEMENT sur les offices judiciaires"
 lang: "fr"
-version: "2004-03-10"
-source: "https://www.lexfind.ch/tolv/92880/fr"
+version: "2008-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/173.01.1?id=c67f0fe6-96f9-4f9c-a74e-5be9b38fd468"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18517"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 24.09.1986, entrée en vigueur le 24.09.1986 - Etat au 01.04.2004 (en vigueur)
-
 RÈGLEMENT
-sur les offices judiciaires
-(ROJ)
 
-173.01.1
+sur les offices judiciaires
+
+(ROJ)
 
 du 24 septembre 1986
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu les articles 9, 29, 52 et 111 de la loi du 12 décembre 1979 d'organisation judiciaire{A}
-vu l'article 2 de la loi du 2 décembre 1959 sur le Tribunal des assurances{B}
-vu l'article 4 de la loi du 26 novembre 1973 sur la juridiction pénale des mineurs{C}
-vu l'article 3 de la loi du 13 décembre 1981 sur le Tribunal des baux{D}
-vu les articles premier, 2, 4, 46, 47, 49 et 50 de la loi du 9 juin 1947 sur le statut général des fonctions publiques
-cantonales{E}
+vu les articles 9, 29, 52 et 111 de la loi du 12 décembre 1979 d'organisation judiciaire[^1]
+
+vu l'article 2 de la loi du 2 décembre 1959 sur le Tribunal des assurances
+
+vu l'article 4 de la loi du 26 novembre 1973 sur la juridiction pénale des mineurs[^2]
+
+vu l'article 3 de la loi du 13 décembre 1981 sur le Tribunal des baux[^3]
+
+vu les articles premier, 2, 4, 46, 47, 49 et 50 de la loi du 9 juin 1947 sur le statut général des fonctions publiques cantonales[^4]
+
 vu le préavis du Tribunal cantonal
-vu le préavis du Département de la justice, de la police et des affaires militaires{F}
+
+vu le préavis du Département de la justice, de la police et des affaires militaires[^5]
+
 arrête
 
-Chapitre I
+# Chapitre I Tribunal cantonal, Tribunal des assurances et Tribunal neutre
 
-Tribunal cantonal, Tribunal des assurances et Tribunal neutre
+###### Art. 1[^6]
 
-Art. 1
-1
+<sup>1</sup> Les juges suppléants, les assesseurs de la Cour de droit administratif et public du Tribunal cantonal, les membres du Tribunal neutre et les assesseurs du Tribunal des assurances reçoivent des indemnités fixées par décision du Conseil d'Etat.
 
-Les juges suppléants du Tribunal cantonal, les membres du Tribunal neutre et les assesseurs du Tribunal des assurances
-reçoivent des indemnités fixées par décision du Conseil d'Etat.
-Art. 2 4, 12
-1
+###### Art. 2[^7]
 
-Il y a quatre juges des assurances et au maximum vingt-cinq assesseurs A.
+<sup>1</sup> Il y a quatre juges des assurances et au maximum vingt-cinq assesseurs.
 
-Art. 3
-1
+###### Art. 3
 
-Le greffier du Tribunal neutre reçoit une indemnité équitable fixée par ce tribunal.
+<sup>1</sup> Le greffier du Tribunal neutre reçoit une indemnité équitable fixée par ce tribunal.
 
-2
+<sup>2</sup> Le Tribunal neutre peut désigner un huissier qui reçoit, s'il ne s'agit pas d'un fonctionnaire devant tout son temps à ses fonctions, une indemnité fixée par une décision du Conseil d'Etat.
 
-Le Tribunal neutre peut désigner un huissier qui reçoit, s'il ne s'agit pas d'un fonctionnaire devant tout son temps à ses
-fonctions, une indemnité fixée par une décision du Conseil d'Etat.
-Art. 4 10
-1
+###### Art. 4[^8]
 
-L'effectif du greffe du Tribunal cantonal est fixé par une décision du Conseil d'Etat, sur préavis du Tribunal cantonal.
+<sup>1</sup> L'effectif du greffe du Tribunal cantonal est fixé par une décision du Conseil d'Etat, sur préavis du Tribunal cantonal.
 
-2
+<sup>2</sup> L'organisation du greffe du Tribunal cantonal est réglée par le secrétaire général de l'ordre judiciaire après avoir pris l'avis du Service du personnel de l'Etat de Vaud; en cas de désaccord, le Tribunal cantonal règle l'organisation après avoir requis le préavis du chef du Département des institutions et des relations extérieures.
 
-L'organisation du greffe du Tribunal cantonal est réglée par le secrétaire général de l'ordre judiciaire après avoir pris l'avis
-du Service du personnel de l'Etat de Vaud; en cas de désaccord, le Tribunal cantonal règle l'organisation après avoir requis
-le préavis du chef du Département des institutions et des relations extérieures.
+# Chapitre II Tribunaux d'arrondissement, Tribunal des mineurs, Tribunal des baux et justices de paix
 
-Chapitre II
+###### Art. 5[^9]
 
-Tribunaux d'arrondissement, Tribunal des mineurs, Tribunal des baux et justices
-de paix
+<sup>1</sup> Il y a vingt-quatre présidents de tribunaux d'arrondissement.
 
-Art. 5 1, 2, 4, 6, 9, 10
-1
+<sup>2</sup> ...
 
-Il y a vingt-quatre présidents de tribunaux d'arrondissement.
+###### Art. 6[^10]
 
-2
+<sup>1</sup> Il y a 2,5 ETP de présidents du Tribunal des mineurs.
 
-…
+###### Art. 7[^11]
 
-Art. 6 7, 11
-1
+<sup>1</sup> Le Tribunal des baux est composé de deux présidents et de huitante juges-assesseurs au maximum.
 
-Il y a 2,5 ETP de présidents du Tribunal des mineurs.
+###### Art. 7a[^12]
 
-Art. 7 5, 12
-1
+<sup>1</sup> Il y a 20 postes ETP de juges de paix.
 
-Le Tribunal des baux est composé de deux présidents et de huitante juges-assesseurs au maximum A.
+###### Art. 8
 
-Art. 7a 12
-1
+<sup>1</sup> Les présidents reçoivent un traitement, arrêté par le Conseil d'Etat, dans les limites fixées par décret du Grand Conseil .
 
-Il y a 20 postes ETP de juges de paix.
+###### Art. 9[^13]
 
-173.01.1
+<sup>1</sup> Les vice-présidents, les juges des tribunaux d'arrondissement et du Tribunal des mineurs, les vice-présidents, les juges et les experts du Tribunal des baux et les assesseurs des justices de paix reçoivent des indemnités fixées par décision du Conseil d'Etat.
 
-R. offices judiciaires
+###### Art. 10
 
-Art. 8
-1
+<sup>1</sup> Les greffiers reçoivent des traitements entiers ou partiels selon qu'ils consacrent tout ou partie de leur temps à leurs fonctions.
 
-Les présidents reçoivent un traitement, arrêté par le Conseil d'Etat, dans les limites fixées par décret du Grand Conseil A.
+###### Art. 11 …[^14]
 
-Art. 9 10, 12
-1
+###### Art. 12
 
-Les vice-présidents, les juges des tribunaux d'arrondissement et du Tribunal des mineurs, les vice-présidents, les juges et
-les experts du Tribunal des baux et les assesseurs des justices de paix reçoivent des indemnités fixées par décision du
-Conseil d'Etat.
-Art. 10
-1
+<sup>1</sup> Lorsque le Tribunal cantonal autorise un président à faire appel à un greffier ad hoc, celui-ci reçoit une indemnité équitable fixée par le président.
 
-Les greffiers reçoivent des traitements entiers ou partiels selon qu'ils consacrent tout ou partie de leur temps à leurs
-fonctions.
-Art. 11 10
+###### Art. 13[^15]
 
-…
+<sup>1</sup> Les greffiers-substituts qui doivent tout leur temps à leurs fonctions reçoivent des traitements.
 
-Art. 12
-1
+<sup>2</sup> …
 
-Lorsque le Tribunal cantonal autorise un président à faire appel à un greffier ad hoc, celui-ci reçoit une indemnité
-équitable fixée par le président.
-Art. 13 10
-1
+###### Art. 14
 
-Les greffiers-substituts qui doivent tout leur temps à leurs fonctions reçoivent des traitements.
+<sup>1</sup> Le Tribunal cantonal peut charger un fonctionnaire de greffe, rétribué par traitement, d'exercer en outre la fonction de greffier-substitut. Une indemnité annuelle, fixée par le Conseil d'Etat, peut lui être allouée.
 
-2
+###### Art. 15
 
-…
+<sup>1</sup> Les huissiers permanents reçoivent des traitements.
 
-Art. 14
-1
+###### Art. 16
 
-Le Tribunal cantonal peut charger un fonctionnaire de greffe, rétribué par traitement, d'exercer en outre la fonction de
-greffier-substitut. Une indemnité annuelle, fixée par le Conseil d'Etat, peut lui être allouée.
-Art. 15
-1
+<sup>1</sup> Les autres huissiers, y compris les huissiers ad hoc, reçoivent des indemnités fixées par décision du Conseil d'Etat.
 
-Les huissiers permanents reçoivent des traitements.
+###### Art. 17[^16]
 
-Art. 16
-1
+<sup>1</sup> L'effectif des greffes permanents des tribunaux d'arrondissement, du greffe du Tribunal des mineurs et du greffe du Tribunal des baux est fixé par une décision du Conseil d'Etat, sur préavis du Tribunal cantonal.
 
-Les autres huissiers, y compris les huissiers ad hoc, reçoivent des indemnités fixées par décision du Conseil d'Etat.
+<sup>2</sup> L'organisation de ces offices est réglée par le secrétaire général de l'ordre judiciaire après avoir pris l'avis du Service du personnel de l'Etat de Vaud; en cas de désaccord, le Tribunal cantonal règle l'organisation après avoir requis le préavis du chef du Département des institutions et des relations extérieures.
 
-Art. 17 10
-1
+###### Art. 18 …[^17]
 
-L'effectif des greffes permanents des tribunaux d'arrondissement, du greffe du Tribunal des mineurs et du greffe du
-Tribunal des baux est fixé par une décision du Conseil d'Etat, sur préavis du Tribunal cantonal.
-2
+# Chapitre III Juge d'instruction cantonal, juges d'instruction et leurs offices
 
-L'organisation de ces offices est réglée par le secrétaire général de l'ordre judiciaire après avoir pris l'avis du Service du
-personnel de l'Etat de Vaud; en cas de désaccord, le Tribunal cantonal règle l'organisation après avoir requis le préavis du
-chef du Département des institutions et des relations extérieures.
-Art. 18 10
+###### Art. 19[^18]
 
-…
+<sup>1</sup> Il y a 3 postes ETP de substituts du juge d'instruction et 24 postes ETP de juges d'instruction.
 
-Chapitre III
-Art. 19
-1
+###### Art. 20[^19]
 
-Juge d'instruction cantonal, juges d'instruction et leurs offices
+<sup>1</sup> Les substituts du juge d'instruction cantonal et les juges d'instruction doivent tout leur temps à leur charge et reçoivent un traitement arrêté par le Conseil d'Etat.
 
-1, 3, 7, 8, 12, 13
+###### Art. 21
 
-Il y a 3 postes ETP de substituts du juge d'instruction et 24 postes ETP de juges d'instruction.
+<sup>1</sup> Les remplaçants des juges instructeurs, désignés ad hoc selon l'article 41, alinéa 1, CPP[^20] , reçoivent, sauf décision spéciale, les mêmes indemnités que les juges suppléants.
 
-Art. 20 10
-1
+###### Art. 22
 
-Les substituts du juge d'instruction cantonal et les juges d'instruction doivent tout leur temps à leur charge et reçoivent un
-traitement arrêté par le Conseil d'Etat.
-Art. 21
-1
+<sup>1</sup> Les juges suppléants reçoivent des indemnités fixées par décision du Conseil d'Etat.
 
-Les remplaçants des juges instructeurs, désignés ad hoc selon l'article 41, alinéa 1, CPP A, reçoivent, sauf décision
-spéciale, les mêmes indemnités que les juges suppléants.
-Art. 22
-1
+###### Art. 23 …[^21]
 
-Les juges suppléants reçoivent des indemnités fixées par décision du Conseil d'Etat.
+###### Art. 24[^22]
 
-173.01.1
+<sup>1</sup> L'effectif des offices du juge d'instruction cantonal et des juges d'instruction est fixé par une décision du Conseil d'Etat, sur préavis du Tribunal cantonal.
 
-Organisation judiciaire
+<sup>2</sup> L'organisation de ces offices est réglée par le secrétaire général de l'ordre judiciaire après avoir pris l'avis du Service du personnel de l'Etat de Vaud; en cas de désaccord, le Tribunal cantonal règle l'organisation après avoir requis le préavis du chef du Département des institutions et des relations extérieures.
 
-Art. 23 10
+# Chapitre IV ...[^23]
 
-…
+###### Art. 25 …[^24]
 
-Art. 24 10
-1
+# Chapitre V Comptabilité
 
-L'effectif des offices du juge d'instruction cantonal et des juges d'instruction est fixé par une décision du Conseil d'Etat,
-sur préavis du Tribunal cantonal.
-2
+###### Art. 26[^25]
 
-L'organisation de ces offices est réglée par le secrétaire général de l'ordre judiciaire après avoir pris l'avis du Service du
-personnel de l'Etat de Vaud; en cas de désaccord, le Tribunal cantonal règle l'organisation après avoir requis le préavis du
-chef du Département des institutions et des relations extérieures.
+<sup>1</sup> Les greffiers des offices judiciaires soumis au présent règlement tiennent à jour une comptabilité en partie double.
 
-Chapitre IV
-Art. 25 12
+<sup>2</sup> Ils envoient au Secrétariat général de l'ordre judiciaire, dans les cinq jours dès l'échéance de chaque trimestre, un décompte des recettes et des dépenses du trimestre précédent.
 
-... 12
+<sup>3</sup> Ils conservent toutes les pièces justificatives.
 
-…
+###### Art. 27 …[^26]
 
-Chapitre V
+# Chapitre VI Dispositions finales
 
-Comptabilité
+###### Art. 28
 
-Art. 26 2
-1
+<sup>1</sup> Le présent règlement abroge:
 
-Les greffiers des offices judiciaires soumis au présent règlement tiennent à jour une comptabilité en partie double.
+- a. l'arrêté du 14 juillet 1982 sur le même objet;
+- b. l'arrêté du 14 septembre 1962 appliquant l'article 118 de la loi du 16 décembre 1947 sur l'organisation judiciaire (art. 111 de la nouvelle loi).
 
-2
+###### Art. 29[^27]
 
-Ils envoient au Secrétariat général de l'ordre judiciaire, dans les cinq jours dès l'échéance de chaque trimestre, un
-décompte des recettes et des dépenses du trimestre précédent.
-3
+<sup>1</sup> Le Département des institutions et des relations extérieures est chargé de l'exécution du présent règlement qui entre immédiatement en vigueur.
 
-Ils conservent toutes les pièces justificatives.
-
-Art. 27 10
-
-…
-
-Chapitre VI
-
-Dispositions finales
-
-Art. 28
-1
-
-Le présent règlement abroge:
-a. l'arrêté du 14 juillet 1982 sur le même objet;
-b. l'arrêté du 14 septembre 1962 appliquant l'article 118 de la loi du 16 décembre 1947 sur l'organisation judiciaire (art.
-111 de la nouvelle loi).
-Art. 29 10
-1
-
-Le Département des institutions et des relations extérieures est chargé de l'exécution du présent règlement qui entre
-immédiatement en vigueur.
-
-Retour
-
-Table des matières > Aucun résultat
-
-Aucun résultat
-
-Tableau des modifications (ROJ)
-
-173.01.1
-
-en vigueur
-Etat au 10.03.2004
-
-lien vers actes liés
-
-Règlement sur les offices judiciaires (ROJ)
-lien vers acte en vigueur
-(RA/FAO 1986 375)
-
-du 24.09.1986
-
-173.01.1-01
-Art.
-5
-19
-
-modif. en bloc le 09.03.1987
-
-Alinéa(s)
-
-173.01.1-02
-Art.
-5
-26
-
-modif. en bloc le 06.01.1988
-
-Alinéa(s)
-
-173.01.1-03
-Art.
-19
-
-Art.
-2
-5
-
-Art.
-7
-
-Art.
-5
-
-Art.
-6
-19
-
-En vigueur le
-
-modif. en bloc le 26.11.1993
-
-Alinéa(s)
-1
-
-173.01.1-07
-
-En vigueur le
-
-modif. en bloc le 10.07.1992
-
-Alinéa(s)
-
-173.01.1-06
-
-En vigueur le
-
-modif. en bloc le 12.05.1989
-
-Alinéa(s)
-
-173.01.1-05
-
-En vigueur le
-
-modif. en bloc le 04.01.1989
-
-Alinéa(s)
-
-173.01.1-04
-
-En vigueur le
-
-En vigueur le
-
-modif. en bloc le 17.05.1995
-
-Alinéa(s)
-
-En vigueur le
-
-(RA/FAO 1986 375)
-
-Entrée en vigueur le 24.09.1986
-
-(RA/FAO 1987 81)
-
-Etat
-Modification
-Modification
-
-(RA/FAO 1988 6)
-
-Etat
-Modification
-Modification
-
-(RA/FAO 1989 5)
-
-Etat
-Modification
-
-(RA/FAO 1989 162)
-
-Etat
-Modification
-Modification
-
-(RA/FAO 1992 287)
-
-Etat
-Modification
-
-(RA/FAO 1993 459)
-
-Etat
-Modification
-
-(RA/FAO 1995 164)
-
-Etat
-Modification
-Modification
-
-ev le 09.03.1987
-
-(RA/FAO 1987 81)
-
-historique article
-historique article
-
-ev le 06.01.1988
-
-(RA/FAO 1988 6)
-
-historique article
-historique article
-
-ev le 04.01.1989
-
-(RA/FAO 1989 5)
-
-historique article
-
-ev le 12.05.1989
-
-(RA/FAO 1989 162)
-
-historique article
-historique article
-
-ev le 10.07.1992
-
-(RA/FAO 1992 287)
-
-historique article
-
-ev le 26.11.1993
-
-(RA/FAO 1993 459)
-
-historique article
-
-ev le 17.05.1995
-
-(RA/FAO 1995 164)
-
-historique article
-historique article
-
-173.01.1-08
-Art.
-19
-
-Alinéa(s)
-
-173.01.1-09
-Art.
-5
-
-En vigueur le
-
-modif. en bloc le 14.08.2000
-
-Alinéa(s)
-2
-1
-2
-
-En vigueur le
-
-2
-
-173.01.1-11
-Art.
-6
-
-En vigueur le
-
-modif. en bloc le 01.12.1999
-
-Alinéa(s)
-1
-
-173.01.1-10
-Art.
-4
-5
-5
-9
-11
-13
-17
-18
-20
-23
-24
-27
-29
-
-modif. en bloc le 04.03.1998
-
-modif. en bloc le 05.02.2001
-
-Alinéa(s)
-
-173.01.1-12
-
-En vigueur le
-
-modif. diff. le 29.01.2003
-
-(RA/FAO 1998 153)
-
-Etat
-Modification
-
-(RA/FAO 1999 727)
-
-Etat
-Modification
-
-(RA/FAO 2000 479)
-
-Etat
-Modification
-Modification
-Abrogation
-Modification
-Abrogation
-Abrogation
-Modification
-Abrogation
-Modification
-Abrogation
-Modification
-Abrogation
-Modification
-
-(RA/FAO 2001 104)
-
-Etat
-Modification
-
-(RA/FAO 2003 64)
-
-ev le 04.03.1998
-
-(RA/FAO 1998 153)
-
-historique article
-
-ev le 01.12.1999
-
-(RA/FAO 1999 727)
-
-historique article
-
-ev le 01.10.2000
-
-(RA/FAO 2000 479)
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-
-ev le 05.02.2001
-
-(RA/FAO 2001 104)
-
-historique article
-
-ev le 29.01.2003
-
-(RA/FAO 2003 64)
-
-Art. Alinéa(s) En
-Etat
-vigueur le
-01.10.2004 Abrogation
-C4
-Modification En application de l'article 2 du règlement du 29.01.2003 (R 2003 64),
-2
-le Tribunal des baux est composé de trois présidents et de huitante
-juges-assesseurs au maximum du 01.01.2002 au 31.12.2006
-Modification
-7
-7a
-
-01.10.2004 Introduction
-
-9
-
-Modification
-
-19
-
-Modification
-
-25
-
-01.10.2004 Abrogation
-
-173.01.1-13
-Art.
-19
-
-modif. en bloc le 10.03.2004
-
-Alinéa(s)
-
-En vigueur le
-
-(RA/FAO 2004 211)
-
-Etat
-Modification
-
-ev le 10.03.2004
-
-historique
-article
-historique
-article
-historique
-article
-historique
-article
-historique
-article
-historique
-article
-
-(RA/FAO 2004 211)
-
-historique article
-
-173.01.1
-
-Tableau des commentaires (ROJ)
-
-lien vers acte en vigueur
-
-Règlement sur les offices judiciaires (ROJ)
-du 24.09.1986
-Art. 2
-
-lien vers article
-
-Comm. A :
-
-Art. 7
-
-lien vers article
-
-Comm. A :
-
-Art. 8
-
-lien vers article
-
-Comm. A :
-
-Art. 21
-
-lien vers article
-
-Comm. A :
-
-en vigueur
+[^1]: Loi du 12.12.1979 d'organisation judiciaire (BLV 173.01)
+[^2]: Loi du 02.02.2010 d'introduction de la loi fédérale du 20.03.2009 sur la procédure applicable aux mineurs (BLV 312.05)
+[^3]: Loi du 16.12.2009 sur la juridiction en matière de bail (BLV 173.655)
+[^4]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+[^5]: Voir l'organigramme de l'Etat de Vaud
+[^6]: Historique: Modif. 14 du 13.08.2008 (Modification Al. 1; entrée en vigueur au 01.01.2008)
+[^7]: Historique: Modif. 4 du 12.05.1989 (Modification Art. 2; entrée en vigueur au 12.05.1989) / Modif. 12 du 29.01.2003 (Modification Art. 2; entrée en vigueur au 29.01.2003)
+[^8]: Historique: Modif. 10 du 14.08.2000 (Modification Al. 2; entrée en vigueur au 01.10.2000)
+[^9]: Historique: Modif. 1 du 09.03.1987 (Modification Art. 5; entrée en vigueur au 09.03.1987) / Modif. 2 du 06.01.1988 (Modification Art. 5; entrée en vigueur au 06.01.1988) / Modif. 4 du 12.05.1989 (Modification Art. 5; entrée en vigueur au 12.05.1989) / Modif. 6 du 26.11.1993 (Modification Al. 1; entrée en vigueur au 26.11.1993) / Modif. 9 du 01.12.1999 (Modification Al. 1; entrée en vigueur au 01.12.1999) / Modif. 10 du 14.08.2000 (Modification Al. 1; entrée en vigueur au 01.10.2000; Abrogation Al. 2; entrée en vigueur au 01.10.2000)
+[^10]: Historique: Modif. 7 du 17.05.1995 (Modification Art. 6; entrée en vigueur au 17.05.1995) / Modif. 11 du 05.02.2001 (Modification Art. 6; entrée en vigueur au 05.02.2001)
+[^11]: Historique: Modif. 5 du 10.07.1992 (Modification Art. 7; entrée en vigueur au 10.07.1992) / Modif. 12 du 29.01.2003 (Modification Art. 7; entrée en vigueur au 29.01.2003)
+[^12]: Historique: Modif. 12 du 29.01.2003 (Introduction Art. 7a; entrée en vigueur au 01.10.2004)
+[^13]: Historique: Modif. 10 du 14.08.2000 (Modification Art. 9; entrée en vigueur au 01.10.2000) / Modif. 12 du 29.01.2003 (Modification Art. 9; entrée en vigueur au 29.01.2003)
+[^14]: Historique: Modif. 10 du 14.08.2000 (Abrogation Art. 11; entrée en vigueur au 01.10.2000)
+[^15]: Historique: Modif. 10 du 14.08.2000 (Abrogation Al. 2; entrée en vigueur au 01.10.2000)
+[^16]: Historique: Modif. 10 du 14.08.2000 (Modification Art. 17; entrée en vigueur au 01.10.2000)
+[^17]: Historique: Modif. 10 du 14.08.2000 (Abrogation Art. 18; entrée en vigueur au 01.10.2000)
+[^18]: Historique: Modif. 1 du 09.03.1987 (Modification Art. 19; entrée en vigueur au 09.03.1987) / Modif. 3 du 04.01.1989 (Modification Art. 19; entrée en vigueur au 04.01.1989) / Modif. 7 du 17.05.1995 (Modification Art. 19; entrée en vigueur au 17.05.1995) / Modif. 8 du 04.03.1998 (Modification Art. 19; entrée en vigueur au 04.03.1998) / Modif. 12 du 29.01.2003 (Modification Art. 19; entrée en vigueur au 29.01.2003) / Modif. 13 du 10.03.2004 (Modification Art. 19; entrée en vigueur au 10.03.2004)
+[^19]: Historique: Modif. 10 du 14.08.2000 (Modification Art. 20; entrée en vigueur au 01.10.2000)
+[^20]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
+[^21]: Historique: Modif. 10 du 14.08.2000 (Abrogation Art. 23; entrée en vigueur au 01.10.2000)
+[^22]: Historique: Modif. 10 du 14.08.2000 (Modification Art. 24; entrée en vigueur au 01.10.2000)
+[^23]: Historique: Modif. 12 du 29.01.2003 (Abrogation ; entrée en vigueur au 01.10.2004)
+[^24]: Historique: Modif. 12 du 29.01.2003 (Abrogation Art. 25; entrée en vigueur au 01.10.2004)
+[^25]: Historique: Modif. 2 du 06.01.1988 (Modification Art. 26; entrée en vigueur au 06.01.1988)
+[^26]: Historique: Modif. 10 du 14.08.2000 (Abrogation Art. 27; entrée en vigueur au 01.10.2000)
+[^27]: Historique: Modif. 10 du 14.08.2000 (Modification Art. 29; entrée en vigueur au 01.10.2000)
+[^28]: Loi du 02.12.1959 sur le Tribunal des assurances (BLV 173.41)
