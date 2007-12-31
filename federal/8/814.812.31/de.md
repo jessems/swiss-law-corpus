@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/498"
 title: "Verordnung des EDI vom 28. Juni 2005 über die Fachbewilligung für die Desinfektion des Badewassers in Gemeinschaftsbädern (VFB-DB)"
 short: "VFB-DB"
 lang: "de"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/498/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-498-20050801-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/498/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-498-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des Badewassers in Gemeinschaftsbädern
 814.812.31
 
 (VFB-DB)
-vom 28. Juni 2005 (Stand am 26. Juli 2005)
+vom 28. Juni 2005 (Stand am 1. Januar 2008)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 7 Absatz 3, 8 Absätze 3 und 4, 12 Absätze 3 und 4
@@ -51,7 +51,7 @@ Freibäder;
 
 c.
 
-Schul- / Lernschwimmbäder;
+Schul-/Lernschwimmbäder;
 
 d.
 
@@ -131,21 +131,19 @@ Gleichgestellte Fachbewilligungen
 
 Fachbewilligungen aus Mitgliedstaaten der Europäischen Union (EU) und der Europäischen Freihandelsassoziation (EFTA) sind schweizerischen Fachbewilligungen
 gleichgestellt.
+Art. 7
+1 Eine
+
+Hinreichende Berufserfahrung
+
+Berufserfahrung gilt als hinreichend, wenn sie die Anforderungen nach
+Anhang 3 erfüllt.
 
 2
 
 Fachbewilligung für die Desinfektion des Badewassers in Gemeinschaftsbädern
 
-Art. 7
-
 814.812.31
-
-Hinreichende Berufserfahrung
-
-1 Eine
-
-Berufserfahrung gilt als hinreichend, wenn sie die Anforderungen nach
-Anhang 3 erfüllt.
 
 2 Das BAG bestätigt einer Person auf Gesuch die hinreichende Berufserfahrung,
 
@@ -187,9 +185,6 @@ Art. 9
 Prüfungsstellen
 
 Die Prüfungsstellen haben folgende Aufgaben:
-
-3
-
 a.
 
 Sie führen die Fachprüfungen durch.
@@ -212,18 +207,14 @@ e.
 
 Sie führen ein nicht öffentliches Verzeichnis über die von ihnen ausgestellten Fachbewilligungen.
 
-SR 813.12
-
-3
-
-814.812.31
 Art. 10
-
-Schutz des ökologischen Gleichgewichts
 
 BAG
 
 Das BAG hat folgende Aufgaben und Befugnisse:
+
+3
+
 a.
 
 Es übt die Aufsicht über die Trägerschaft aus.
@@ -231,6 +222,14 @@ Es übt die Aufsicht über die Trägerschaft aus.
 b.
 
 Es führt ein Verzeichnis der von der Trägerschaft bezeichneten Prüfungsstellen.
+
+SR 813.12
+
+3
+
+814.812.31
+
+Schutz des ökologischen Gleichgewichts
 
 c.
 
@@ -273,22 +272,26 @@ Art. 12
 
 liengebührenverordnung vom 18. Mai 20055.
 
+6. Abschnitt:6
+
+...
+
+Art. 13
+
 4
 5
+6
 
 4
 
 SR 813.12
 SR 813.153.1
+Aufgehoben durch Ziff. V 11 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
 Fachbewilligung für die Desinfektion des Badewassers in Gemeinschaftsbädern
 
 814.812.31
-
-6. Abschnitt: Beschwerden
-Art. 13
-Gegen Verfügungen nach dieser Verordnung kann bei der Rekurskommission für
-Chemikalien Beschwerde erhoben werden.
 
 7. Abschnitt: Schlussbestimmungen
 Art. 14
@@ -369,15 +372,17 @@ können.
 
 Keime
 
-Die wichtigsten Mikroorganismen nennen können, die in Gemeinschaftsbädern bekämpft werden müssen.
+Die wichtigsten Mikroorganismen nennen
+können, die in Gemeinschaftsbädern bekämpft
+werden müssen.
 
 6
 
 Fachbewilligung für die Desinfektion des Badewassers in Gemeinschaftsbädern
 
-814.812.31
-
 2
+
+814.812.31
 
 Gesetzgebung über Umwelt-, Gesundheits- und
 Arbeitnehmerschutz
@@ -387,11 +392,11 @@ Arbeitnehmerschutz
 Gesetze
 
 Die Ziele und wesentlichen Inhalte der Gesetze,
-Verordnungen und Richtlinien, die zum sachgemässen und sicheren Umgang mit Desinfektionsmitteln berücksichtigt werden müssen, aufzählen
-und erläutern können (insbesondere die entsprechenden Erlasse in den Gesetzgebungen über
-Chemikalien, Gesundheit und Sicherheit bei der
-Arbeit, Umweltschutz und Transport gefährlicher
-Güter).
+Verordnungen und Richtlinien, die zum sachgemässen und sicheren Umgang mit Desinfektionsmitteln berücksichtigt werden müssen,
+aufzählen und erläutern können (insbesondere die
+entsprechenden Erlasse in den Gesetzgebungen
+über Chemikalien, Gesundheit und Sicherheit bei
+der Arbeit, Umweltschutz und Transport gefährlicher Güter).
 
 2.2
 
@@ -410,9 +415,9 @@ Sicherheitsdatenblättern nennen können.
 
 Wirkstoffe
 
-Für das Wasser in Gemeinschaftsbädern zugelassene Wirkstoffe zur Desinfektion aufzählen und
-deren Anwendungseinschränkungen nennen
-können.
+Für das Wasser in Gemeinschaftsbädern
+zugelassene Wirkstoffe zur Desinfektion aufzählen und deren Anwendungseinschränkungen
+nennen können.
 
 2.5
 
@@ -428,7 +433,8 @@ Massnahmen zum Schutz der Umwelt und der Gesundheit
 
 3.1
 
-Kennzeichnung gefährlicher Eigenschaften
+Kennzeichnung
+gefährlicher Eigenschaften
 
 Das Kennzeichnungssystem, die Gefahrenmerkmale und -symbole sowie die Bedeutung der
 R- und S-Sätze erläutern können.
@@ -484,17 +490,17 @@ können.
 
 Störfälle
 
-Mögliche Auswirkungen einer Chlorgasfreisetzung auf Betroffene und die Umgebung erläutern
-können.
+Mögliche Auswirkungen einer Chlorgasfreisetzung auf Betroffene und die Umgebung
+erläutern können.
 
 3.8
 
 Notfallplan und Notfallmeldung
 
 Alarm- und Einsatzpläne verstehen und anwenden
-können; die Notfallstellen und wichtigen Angaben für eine Notfallmeldung nennen können (z.B.
-Schweiz. Toxikologisches Informationszentrum
-[STIZ]).
+können; die Notfallstellen und wichtigen
+Angaben für eine Notfallmeldung nennen können
+(z.B. Schweiz. Toxikologisches Informationszentrum [STIZ]).
 
 3.9
 
@@ -507,13 +513,15 @@ und erläutern können.
 3.10 Parameter
 
 Zu überwachende Parameter (z.B. Grenzwerte)
-und deren Zusammenhänge nennen und anwenden können.
+und deren Zusammenhänge nennen und
+anwenden können.
 
 3.11 Erste-Hilfe
 
 Erste-Hilfe-Massnahmen nach Vergiftungen oder
 Verätzungen mit Desinfektionsmitteln aufzählen
-und im Notfall situationsgerecht umsetzen können.
+und im Notfall situationsgerecht umsetzen
+können.
 
 4
 
@@ -525,7 +533,8 @@ Desinfektion
 
 Eingesetzte Desinfektionsmittel aufzählen und
 deren Wirkungsweisen erläutern können sowie
-die entsprechenden Desinfektionsverfahren kennen und anwenden können.
+die entsprechenden Desinfektionsverfahren
+kennen und anwenden können.
 
 4.2
 
@@ -551,8 +560,10 @@ Beurteilungskriterien
 und Methoden zur Bestimmung von Desinfektionsmitteln im Beckenwasser nennen
 können (freies Chlor, gebundenes Chlor,
 Ozon).
-4.3.2 Die Parameter und Methoden zur Bestimmung von Desinfektionsmitteln in der
-Hallenluft nennen können (Chlor, Ozon).
+4.3.2 Die Parameter und Methoden zur
+Bestimmung von Desinfektionsmitteln in
+der Hallenluft nennen können (Chlor,
+Ozon).
 4.3.3 Die Parameter und Methoden zur
 Bestimmung von Mikroorganismen im
 Badwasser nennen können.
@@ -594,7 +605,9 @@ Begleitmassnahmen kennen.
 
 Dokumentation
 
-Die zum Führen einer Dokumentation erforderlichen Kontrollparameter aufzählen können.
+Die zum Führen einer Dokumentation
+erforderlichen Kontrollparameter aufzählen
+können.
 
 5
 
@@ -667,20 +680,19 @@ der Prüfung zu bezahlen.
 der Anmeldefrist mitgeteilt, ob die Prüfung durchgeführt wird. Zusammen mit dieser
 Mitteilung wird ihnen das Reglement über die Fachprüfungen zugestellt.
 
+10
+
+Fachbewilligung für die Desinfektion des Badewassers in Gemeinschaftsbädern
+
 6
+
+814.812.31
 
 Gebühr
 
 1 Die Gebühr für die Prüfung darf höchstens kostendeckend sein. Dabei muss die
 
 Gebühr in einem vernünftigen Verhältnis zum Prüfungsangebot stehen.
-
-10
-
-Fachbewilligung für die Desinfektion des Badewassers in Gemeinschaftsbädern
-
-814.812.31
-
 2 In begründeten Fällen kann die Gebühr ganz oder teilweise zurückerstattet werden.
 
 7
@@ -774,12 +786,12 @@ Hinreichende Berufserfahrung
 1. Wer eine Bestätigung des BAG, gestützt auf die Berufserfahrung in der Schweiz
 oder in einem EU- oder EFTA Mitgliedstaat, beantragt, muss die Anforderungen
 erfüllen, die festgelegt sind in Artikel 3 der Richtlinie 74/556/EWG des Rates vom
-4. Juni 19746 über die Einzelheiten der Übergangsmassnahmen auf dem Gebiet der
+4. Juni 19747 über die Einzelheiten der Übergangsmassnahmen auf dem Gebiet der
 Tätigkeiten des Handels mit und der Verteilung von Giftstoffen und der Tätigkeiten,
 die die berufliche Verwendung dieser Stoffe umfassen, einschliesslich der Vermittlertätigkeiten.
 2. Als hinreichende Berufserfahrung gilt:
 
-6
+7
 
 a.
 
@@ -812,8 +824,9 @@ eine ununterbrochene fünfjährige Tätigkeit als Arbeitnehmerin bzw. Arbeitnehm
 vorherige Ausbildung nachweist, die durch ein staatlich anerkanntes Zeugnis
 bestätigt ist oder von einem zuständigen Berufsverband als vollwertig angesehen wird.
 
-ABl. L 307 vom 18.11.1974, S. 1. Die Texte der in dieser Verordnung erwähnten Rechtsakte der EU können bei der Anmeldestelle für Chemikalien, 3003 Bern, gegen Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse www.cheminfo.ch
-abgerufen werden.
+ABl. L 307 vom 18.11.1974, S. 1. Die Texte der in dieser Verordnung erwähnten Rechtsakte der EU können bei der Anmeldestelle für Chemikalien, 3003 Bern, gegen
+Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse
+www.cheminfo.ch abgerufen werden.
 
 13
 
