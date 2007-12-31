@@ -4,8 +4,8 @@ sr: "910.124"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/350"
 title: "Ordonnance du DEFR du 11 juin 1999 sur les exigences minimales relatives au contrôle des appellations d'origine et des indications géographiques protégées (Ordonnance sur le contrôle des AOP et des IGP)"
 lang: "fr"
-version: "1999-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/350/19990701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-350-19990701-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/350/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-350-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ géographiques protégées
 910.124
 
 (Ordonnance sur le contrôle des AOP et des IGP)
-du 11 juin 1999 (Etat le 14 septembre 1999)
+du 11 juin 1999 (Etat le 1er janvier 2008)
 
 Le Département fédéral de l’économie,
 vu l’art. 18, al. 2, de l’ordonnance du 28 mai 1997 sur les AOP et les IGP1,
@@ -59,18 +59,21 @@ initial de chaque entreprise.
 
 processus est effectué au minimum tous les deux ans dans les entreprises de transformation et d’élaboration. Dans les entreprises de production, il est effectué sur un
 échantillon représentatif des entreprises.
-3 Le test du produit final est effectué chaque année sur un échantillon représentatif des
+3 Le test du produit final est effectué chaque année sur un échantillon représentatif
 
-entreprises pour les indications géographiques protégées (IGP). Pour les appellations
-d’origine protégées (AOP), il a lieu au minimum une fois par année dans chaque
-entreprise de production, de transformation ou d’élaboration mettant le produit final
-sur le marché.
+des entreprises pour les indications géographiques protégées (IGP). Pour les appellations d’origine protégées (AOP), il a lieu au minimum une fois par année dans
+chaque entreprise de production, de transformation ou d’élaboration mettant le
+produit final sur le marché. Lorsqu’une entreprise met sur le marché la production de
+plusieurs opérateurs, le test du produit final doit être effectué sur un échantillon des
+lots de chaque opérateur.2
 4 Si une irrégularité est constatée, l’entreprise est recontrôlée systématiquement.
 
 RO 1999 2214
-RS 910.12
-
 1
+RS 910.12
+2
+Nouvelle teneur selon le ch. I de l'O du DFE du 16 nov. 2007, en vigueur depuis le
+1er janv. 2008 (RO 2007 6115).
 
 1
 
@@ -88,7 +91,7 @@ les conditions liées aux installations techniques (conditions structurelles);
 
 b.
 
-les conditions liées au processus de production, de transformation ou d'élaboration (conditions liées au processus).
+les conditions liées au processus de production, de transformation ou d’élaboration (conditions liées au processus).
 
 Art. 4
 
@@ -105,10 +108,10 @@ Test du produit final
 1 Le test du produit final est composé d’un examen physique et chimique et d’un
 
 examen organoleptique.
-2 L’examen organoleptique vise à vérifier la description sensorielle qui figure dans le
+2 L’examen organoleptique vise à vérifier la conformité des produits à la description
 
-cahier des charges.
-3 Il est obligatoire pour les AOP.
+sensorielle qui figure dans le cahier des charges.3
+3 ...4
 4 Le prélèvement des échantillons est réalisé sous la responsabilité de l’organisme de
 
 certification. L’examen organoleptique est effectué par le groupement demandeur
@@ -119,6 +122,12 @@ Rapport
 
 L’organisme de certification fournit annuellement à l’Office fédéral de l’agriculture
 un rapport par dénomination protégée, qui contient:
+
+3
+4
+
+2
+
 a.
 
 la liste des entreprises contrôlées, réparties dans les catégories «production»,
@@ -133,14 +142,20 @@ c.
 le nombre et le type des actions correctives et des retraits de certification par
 dénomination protégée.
 
+Nouvelle teneur selon le ch. I de l'O du DFE du 16 nov. 2007, en vigueur depuis le
+1er janv. 2008 (RO 2007 6115).
+Abrogé par le ch. I de l'O du DFE du 16 nov. 2007, avec effet au 1er janv. 2008
+(RO 2007 6115).
+
+Contrôle des AOP et des IGP
+
 Art. 7
+
+910.124
 
 Accès aux entreprises et aux documents
 
 L’organisme de certification doit s’assurer:
-
-2
-
 a.
 
 qu’il a accès en tout temps aux entreprises;
@@ -149,11 +164,7 @@ b.
 
 qu’il peut consulter tous les documents utiles à la certification.
 
-Contrôle des AOP et des IGP
-
 Art. 8
-
-910.124
 
 Manuel de contrôle
 
