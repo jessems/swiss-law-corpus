@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "812.112"
 title: "Spitalversorgungsverordnung"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/105352/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/105359/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20136"
 format: "pdf"
 ---
@@ -940,7 +940,7 @@ Services de sauvetage régionaux et autres prestataires
 1 Les services de sauvetage régionaux assurent les soins préhospitaliers en faveur de la population de la
 
 zone d’intervention qui leur est attribuée par le Conseil-exécutif.
-2 En suivant les directives de l’Office du médecin cantonal, les ser-vices de sauvetage régionaux et les
+2 En suivant les directives de l’Office du médecin cantonal, les services de sauvetage régionaux et les
 
 autres prestataires selon l’article 57 LSH
 a
