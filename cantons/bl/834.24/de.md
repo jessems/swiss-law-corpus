@@ -3,64 +3,70 @@ jurisdiction: "BL"
 number: "834.24"
 title: "Verordnung über den Teuerungsausgleich auf BVK-Renten"
 lang: "de"
-version: "1997-01-01"
-source: "https://www.lexfind.ch/tolv/14555/de"
+version: "2008-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/834.24/versions/460/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3480"
-format: "pdf"
+format: "lexwork"
 ---
 
-1
-
 834.24
 
-Verordnung
-über den Teuerungsausgleich auf BVK-Renten1
+Verordnung<br>über den Teuerungsausgleich auf BVK-Renten \*
 
-2
+Vom 13.08.1979 (Stand 01.01.2008)
 
-834.24
-
-§4
-1
-Die Beamtenversicherungskasse hat den öffentlich-rechtlichen Körperschaften
-für die Teuerungszulagen auf den Renten direkt Rechnung zu stellen.
-2
-...1
-
-Vom 13. August 1979
-§5
-Diese Verordnung tritt rückwirkend auf den 1. Juli 1979 in Kraft.
-GS 27.142
 Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
-§1
-Die Teuerungszulagen auf den Renten gemäss § 14 Absatz 4 der Statuten der
-Beamtenversicherungskasse vom 20. Oktober 1994 sind vom letzten Arbeitgeber
-der Rentner zu entrichten, nämlich:2
-a. für die Pfarrer der Kirchgemeinden durch die Kirchgemeinden,
-b. für die Primar- und Sekundarlehrer, Hauswirtschafts- und Arbeitslehrerinnen
-durch die Einwohnergemeinden,
-c. für die Lehrer der Kaufmännischen Berufsschule Baselland durch diese,
-d. für die Mitarbeiter der privaten, staatlich anerkannten Kinder- und Erziehungsheime durch diese,
-e. für die Mitarbeiter der übrigen der Kasse angeschlossenen Arbeitgeber durch
-diese.
-§2
-1
-Sofern bei Primar- und Sekundarlehrern sowie Hauswirtschafts- und Arbeitslehrerinnen ein mehrfaches Arbeitgeberverhältnis bestand, ist die Teuerungszulage auf den Renten durch jene Einwohnergemeinde zu entrichten, in der die
-Lehrkraft bei ihrem Übertritt in den Ruhestand das grösste Arbeitspensum erfüllte.
-2
-Über die Weiterverrechnung verständigen sich die Einwohnergemeinden.
-§3
-Bei Lehrkräften der Einwohnergemeinden, die bei ihrem Übertritt in den Ruhestand auch an kantonalen Schulen Unterricht erteilten, ist die Teuerungszulage
-auf den Renten durch die Einwohnergemeinde zu entrichten unter anteilmässiger
-Verrechnung gegenüber dem Kanton.
-1
-2
 
-Fassung vom 26. November 1996 (GS 32.682), in Kraft seit 1. Januar 1997.
-Fassung vom 26. November 1996 (GS 32.682), in Kraft seit 1. Januar 1997.
+###### § 1
 
-58 - 1.1.1997
+<sup>1</sup> Die Teuerungszulagen auf den Renten gemäss § 14 Absatz 4 der Statuten der Beamtenversicherungskasse vom 20. Oktober 1994 sind vom letzten Arbeitgeber der Rentner zu entrichten, nämlich: \*
 
-1
+- a. für die Pfarrer der Kirchgemeinden durch die Kirchgemeinden,
+- b. für die Primar- und Sekundarlehrer, Hauswirtschafts- und Arbeitslehrerinnen durch die Einwohnergemeinden,
+- c. für die Lehrer der Kaufmännischen Berufsschule Baselland durch diese,
+- d. für die Mitarbeiter der privaten, staatlich anerkannten Kinder- und Erziehungsheime durch diese,
+- e. für die Mitarbeiter der übrigen der Kasse angeschlossenen Arbeitgeber durch diese.
 
-Aufgehoben am 26. November 1996 (GS 32.682), mit Wirkung ab 1. Januar 1997.
+<sup>2</sup> Die Teuerungszulagen auf den Renten für Realschullehrkräfte, die vor dem 1. August 2003 pensioniert worden sind, sind vom Kanton zu entrichten. \*
+
+###### § 2
+
+<sup>1</sup> Sofern bei Primar- und Sekundarlehrern sowie Hauswirtschafts- und Arbeitslehrerinnen ein mehrfaches Arbeitgeberverhältnis bestand, ist die Teuerungszulage auf den Renten durch jene Einwohnergemeinde zu entrichten, in der die Lehrkraft bei ihrem Übertritt in den Ruhestand das grösste Arbeitspensum erfüllte.
+
+<sup>2</sup> Über die Weiterverrechnung verständigen sich die Einwohnergemeinden.
+
+###### § 3
+
+<sup>1</sup> Bei Lehrkräften der Einwohnergemeinden, die bei ihrem Übertritt in den Ruhestand auch an kantonalen Schulen Unterricht erteilten, ist die Teuerungszulage auf den Renten durch die Einwohnergemeinde zu entrichten unter anteilmässiger Verrechnung gegenüber dem Kanton.
+
+###### § 4
+
+<sup>1</sup> Die Beamtenversicherungskasse hat den öffentlich-rechtlichen Körperschaften für die Teuerungszulagen auf den Renten direkt Rechnung zu stellen.
+
+<sup>2</sup> ... \*
+
+###### § 5
+
+<sup>1</sup> Diese Verordnung tritt rückwirkend auf den 1. Juli 1979 in Kraft.
+
+GS 27.142
+
+# Änderungstabelle - Nach Beschlussdatum
+
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 13.08.1979 | 01.07.1979 | Erlass | Erstfassung | GS 27.142 |
+| 26.11.1996 | 01.01.1997 | Erlasstitel | geändert | GS 32.682 |
+| 26.11.1996 | 01.01.1997 | § 1 Abs. 1 | geändert | GS 32.682 |
+| 26.11.1996 | 01.01.1997 | § 4 Abs. 2 | aufgehoben | GS 32.682 |
+| 11.12.2007 | 01.01.2008 | § 1 Abs. 2 | eingefügt | GS 36.424 |
+
+# Änderungstabelle - Nach Paragraf
+
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 13.08.1979 | 01.07.1979 | Erstfassung | GS 27.142 |
+| Erlasstitel | 26.11.1996 | 01.01.1997 | geändert | GS 32.682 |
+| § 1 Abs. 1 | 26.11.1996 | 01.01.1997 | geändert | GS 32.682 |
+| § 1 Abs. 2 | 11.12.2007 | 01.01.2008 | eingefügt | GS 36.424 |
+| § 4 Abs. 2 | 26.11.1996 | 01.01.1997 | aufgehoben | GS 32.682 |
