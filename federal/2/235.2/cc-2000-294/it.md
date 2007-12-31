@@ -4,8 +4,8 @@ sr: "235.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/294"
 title: "Legge federale del 24 marzo 2000 sul trattamento di dati personali in seno al Dipartimento federale degli affari esteri"
 lang: "it"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/294/20050701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-294-20050701-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/294/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-294-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ in seno al Dipartimento federale degli affari esteri
 
 235.2
 
-del 24 marzo 2000 (Stato 12 luglio 2005)
+del 24 marzo 2000 (Stato 1° gennaio 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 164 capoverso 1 lettere e, g della Costituzione federale1;
@@ -106,6 +106,9 @@ b.
 le persone e i loro congiunti per i quali la Svizzera assume funzioni di tutela
 o che beneficiano della tutela di interessi stranieri.
 
+2bis I dati sulle persone di cui al capoverso 2 lettera a contengono il numero di assicurato conformemente all’articolo 50c della legge federale del 20 dicembre 19464
+sull’assicurazione per la vecchiaia e per i superstiti ai fini dello scambio elettronico
+di dati tra i registri ufficiali di persone.5
 3 Le collezioni di dati possono contenere:
 
 a.
@@ -122,7 +125,21 @@ sociale e a perseguimenti e sanzioni amministrativi e penali.
 
 dati di cui al capoverso 3 in forma elettronica, per quanto necessario per adempiere i
 loro compiti.
+
+4
+5
+
+2
+
+RS 831.10
+Introdotto dal n. 3 dell'all. alla L del 23 giu. 2006 sull'armonizzazione dei registri, in
+vigore dal 1° gen. 2008 (RS 431.02).
+
+Trattamento di dati personali in seno al DFAE
+
 Art. 5
+
+235.2
 
 Obblighi di diritto internazionale della Svizzera
 
@@ -130,9 +147,6 @@ Obblighi di diritto internazionale della Svizzera
 
 Stato e la missione permanente della Svizzera presso le organizzazioni internazionali
 a Ginevra gestiscono collezioni elettroniche di dati concernenti:
-
-2
-
 a.
 
 i membri delle rappresentanze diplomatiche e consolari in Svizzera;
@@ -141,10 +155,6 @@ b.
 
 i membri delle missioni permanenti presso le organizzazioni internazionali
 in Svizzera;
-
-Trattamento di dati personali in seno al DFAE
-
-235.2
 
 c.
 
@@ -196,7 +206,24 @@ le carte di legittimazione.
 autorità giudiziarie e amministrative federali o cantonali, se queste ne hanno bisogno
 per adempiere i propri compiti o se i dati contribuiscono a comporre controversie in
 cui sono coinvolte persone, organizzazioni o istituzioni secondo il capoverso 1.
+6 Il numero di assicurato conformemente all’articolo 50c della legge federale del
+
+20 dicembre 19466 sull’assicurazione per la vecchiaia e per i superstiti serve ai fini
+dello scambio elettronico di dati tra i registri ufficiali di persone.7
+
+6
+7
+
+RS 831.10
+Introdotto dal n. 3 dell'all. alla L del 23 giu. 2006 sull'armonizzazione dei registri, in
+vigore dal 1° gen. 2008 (RS 431.02).
+
+3
+
+235.2
 Art. 6
+
+Protezione dei dati
 
 Disposizioni esecutive
 
@@ -225,26 +252,21 @@ f.
 
 l’archiviazione e la distruzione dei dati.
 
-3
-
-235.2
 Art. 7
-
-Protezione dei dati
 
 Referendum ed entrata in vigore
 
 1 La presente legge sottostà al referendum facoltativo.
 2 Entra
 
-in vigore contemporaneamente alla legge federale del 24 marzo 20004
+in vigore contemporaneamente alla legge federale del 24 marzo 20008
 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati
 personali.
 
-Data dell’entrata in vigore: il 1° settembre 20005
+Data dell’entrata in vigore: il 1° settembre 20009
 
-4
-5
+8
+9
 
 4
 
@@ -257,33 +279,34 @@ Trattamento di dati personali in seno al DFAE
 Allegato
 
 Modifica del diritto vigente
-1. Legge federale del 19 marzo 19766 sulla cooperazione allo sviluppo e l’aiuto
+1. Legge federale del 19 marzo 197610 sulla cooperazione allo sviluppo e l’aiuto
 umanitario internazionali.
 Ingresso
 ...
 Art. 13a
 ...
 
-2. Legge federale del 21 marzo 19737 su prestazioni assistenziali agli Svizzeri
+2. Legge federale del 21 marzo 197311 su prestazioni assistenziali agli Svizzeri
 all’estero.
 Ingresso
 ...
 Art. 17a
 ...
-3. Decreto federale del 24 marzo 19958 concernente la cooperazione con gli Stati
-dell’Europa dell’Est.
+3. Decreto federale del 24 marzo 199512 concernente la cooperazione con gli
+Stati dell’Europa dell’Est.
 Ingresso
 ...
 Art. 15a
 ...
 
-6
-7
-8
+10
+11
+12
 
-RS 974.0. Le modificazioni qui appresso sono inserite nella L menzionata.
-RS 852.1. Le modificazioni qui appresso sono inserite nella L menzionata.
-RS 974.1. Le modificazioni qui appresso sono inserite nella L menzionata.
+RS 974.0. Le modifiche qui appresso sono inserite nella L menzionata.
+RS 852.1. Le modifiche qui appresso sono inserite nella L menzionata.
+[RU 1998 868, 2000 1915 all. n. 3. RU 2006 2387 art. 20]. Vedi ora la LF del 24 mar.
+2006 sulla cooperazione con gli Stati dell’Europa dell’Est (RS 974.1).
 
 5
 
