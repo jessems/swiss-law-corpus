@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/619"
 title: "Bundesgesetz vom 23. Juni 2006 über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister (Registerharmonisierungsgesetz, RHG)"
 short: "RHG"
 lang: "de"
-version: "2006-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/619/20061101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-619-20061101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/619/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-619-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und anderer amtlicher Personenregister
 431.02
 
 (Registerharmonisierungsgesetz, RHG)
-vom 23. Juni 2006 (Stand am 24. Oktober 2006)
+vom 23. Juni 2006 (Stand am 1. Januar 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 38 Absatz 1, 39 Absatz 1, 40 Absatz 2, 65 Absatz 2,
@@ -235,7 +235,7 @@ f.
 
 alle Vornamen in der richtigen Reihenfolge;
 SR 210
-SR 831.10; BBl 2006 5777
+SR 831.10
 
 3
 
@@ -461,7 +461,7 @@ unentgeltlich zur Verfügung.
 
 6
 
-SR 831.10; BBl 2006 5777
+SR 831.10
 SR 943.03
 
 Registerharmonisierungsgesetz
@@ -561,15 +561,17 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:8
-Art. 1–5, 6 Bst. b–u, 7–12, 13 Abs. 2 und 3, Art. 14–23 sowie Ziff. 4 des Anhangs: 1. Nov. 2006
-Art. 6 Bst. a, 13 Abs. 1 und Ziff. 1–3 des Anhangs: zu einem späteren Zeitpunkt
+Datum des Inkrafttretens:
+Art. 1–5, 6 Bst. b–u, 7–12, 13 Abs. 2 und 3, Art. 14–23 sowie Ziff. 4 des Anhangs: 1. Nov. 20068
+Art. 6 Bst. a, 13 Abs. 1 und Ziff. 1–3 des Anhangs: 1. Januar 20089
 
 8
+9
 
 8
 
 BRB vom 18. Okt. 2006 (AS 2006 4173)
+V vom 21. Nov. 2007 (AS 2007 6717)
 
 431.02
 
@@ -581,79 +583,41 @@ Anhang
 Änderung bisherigen Rechts
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-1. Bundesgesetz vom 20. Juni 20039 über das Informationssystem
+1. Bundesgesetz vom 20. Juni 200310 über das Informationssystem
 für den Ausländer- und den Asylbereich
 Art. 3 Abs. 5
-5 Die Versichertennummer nach Artikel 50c des Bundesgesetzes vom 20. Dezember
-
-1946 10 über die Alters- und Hinterlassenenversicherung dient dem elektronischen
-Datenaustausch zwischen amtlichen Personenregistern.
+...
 
 2. Zivilgesetzbuch11
 Art. 48 Abs. 2
-2 Er regelt namentlich:
 
-9
+3. Bundesgesetz vom 24. März 200012 über die Bearbeitung
+von Personendaten im Eidgenössischen Departement für auswärtige
+Angelegenheiten
+Art. 4 Abs. 2bis
+...
+Art. 5 Abs. 6
+...
+
+4. Bundesstatistikgesetz vom 9. Oktober 199213
+Art. 14a
+...
+Art. 15 Abs. 4
+...
 10
 11
 12
+13
 
-1.
-
-die zu führenden Register und die einzutragenden Angaben;
-
-2.
-
-die Verwendung der Versichertennummer nach Artikel 50c des
-Bundesgesetzes vom 20. Dezember 194612 über die Alters- und
-Hinterlassenenversicherung zum Zweck des elektronischen
-Datenaustauschs zwischen amtlichen Personenregistern;
-
-3.
-
-die Registerführung;
-
-4.
-
-die Aufsicht.
-
-SR 142.51
-SR 831.10; BBl 2006 5777
-SR 210
-SR 831.10; BBl 2006 5777
+SR 142.51. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
+SR 210. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
+SR 235.2. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
+SR 431.01. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
 9
 
 431.02
 
-Statistik
-
-3. Bundesgesetz vom 24. März 200013 über die Bearbeitung
-von Personendaten im Eidgenössischen Departement für auswärtige
-Angelegenheiten
-Art. 4 Abs. 2bis
-2bis Die Daten über die Personen nach Absatz 2 Buchstabe a enthalten die Versichertennummer nach Artikel 50c des Bundesgesetzes vom 20. Dezember 194614 über
-die Alters- und Hinterlassenenversicherung zum Zweck des elektronischen Datenaustauschs zwischen amtlichen Personenregistern.
-
-Art. 5 Abs. 6
-6 Die Versichertennummer nach Artikel 50c des Bundesgesetzes vom 20. Dezember
-
-194615 über die Alters- und Hinterlassenenversicherung dient dem Zweck des elektronischen Datenaustauschs zwischen amtlichen Personenregistern.
-
-4. Bundesstatistikgesetz vom 9. Oktober 199216
-Art. 14a
-...
-Art. 15 Abs. 4
-...
-
-13
-14
-15
-16
-
 10
 
-SR 235.2
-SR 831.10; BBl 2006 5777
-SR 831.10; BBl 2006 5777
-SR 431.01. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
+Statistik
