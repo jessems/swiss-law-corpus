@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "461.10"
 title: "Loi sur la protection de la nature"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/60718/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/60720/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11491"
 format: "pdf"
 ---
@@ -15,15 +15,15 @@ juin
 1994
 
 Loi
-sur la protection de la nature
+sur la protection de la nature (LCPN)
 
 Etat au
 er
-1 janvier 2007
+1 janvier 2008
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-vu la loi fédérale sur la protection de la nature et du paysage, du 1er juillet
-19661);
+vu la loi fédérale sur la protection de la nature et du paysage (LPN), du 1er
+juillet 19661);
 sur la proposition du Conseil d'Etat, du 16 mai 1994,
 décrète:
 
@@ -235,7 +235,7 @@ sont d'importance nationale ou régionale. Il en assure la protection, la
 surveillance et, au besoin, l'entretien.
 Département
 
-Art. 14 1Le département désigné par le Conseil d'Etat (ci-après: le
+Art. 142) 1Le département désigné par le Conseil d'Etat (ci-après: le
 département) propose, coordonne et met en oeuvre les mesures nécessaires
 pour assurer la protection de la nature dans le canton.
 2
@@ -245,14 +245,14 @@ fédéraux et cantonaux, ainsi que des conventions et des concordats.
 3
 
 Pour l'accomplissement de ses tâches, le département dispose notamment
-d'un office chargé de la protection de la nature rattaché à un service. Il
+d'un service chargé de la protection de la nature (ci-après: le service). Celui-ci
 collabore avec les communes et les autres services concernés de
 l'administration cantonale, et consulte au besoin les personnes et
 organisations intéressées.
-Office
+Service
 
-Art. 15 1L'office chargé de la protection de la nature (ci-après: l'office) est
-l'organe cantonal d'exécution en matière de protection de la nature.
+Art. 153) 1Le service est l'organe cantonal d'exécution en matière de
+protection de la nature.
 2
 
 Son organisation, ses tâches et ses compétences sont fixées par le Conseil
@@ -275,15 +275,15 @@ cantonale pour la
 protection de la
 nature
 
-Art. 17 1Le Conseil d'Etat nomme au début de chaque période administrative
-une commission cantonale pour la protection de la nature de quinze membres
-choisis dans les différentes régions du canton et comprenant des
-représentants des communes, ainsi que des milieux et des organisations
+Art. 174) 1Le Conseil d'Etat nomme au début de chaque période
+administrative une commission cantonale pour la protection de la nature de
+quinze membres choisis dans les différentes régions du canton et comprenant
+des représentants des communes, ainsi que des milieux et des organisations
 intéressés.
 2
 
 La commission est présidée par le conseiller d'Etat, chef du département. Son
-secrétariat est assumé par l'office. Les chefs des services concernés de
+secrétariat est assumé par le service. Les chefs des services concernés de
 l'administration cantonale participent à ses travaux en fonction des besoins.
 3
 
@@ -291,6 +291,18 @@ La commission est un organe consultatif. Elle est consultée sur la conception
 directrice de la politique cantonale de la protection de la nature et sur les
 mesures destinées à la mettre en oeuvre. Elle préavise les projets de lois et de
 règlements.
+
+2)
+3)
+4)
+
+4
+
+Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
+Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
+Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
+
+461.10
 4
 
 Dans la règle, elle se prononce sur tout projet entraînant une atteinte à un
@@ -300,9 +312,6 @@ une autre atteinte majeure au paysage.
 
 Elle propose les mesures qui lui paraissent nécessaires.
 
-4
-
-461.10
 Section 2
 Surveillance
 Agents chargés de Art. 18 Le Conseil d'Etat désigne les titulaires de fonctions publiques,
@@ -370,6 +379,9 @@ préalable
 Art. 22 1Les communes dressent l'inventaire de tous les biotopes, objets
 géologiques et sites naturels qui se trouvent sur leur territoire et sont
 susceptibles de protection.
+5
+
+461.10
 2
 
 Cet inventaire préalable est communiqué au département.
@@ -380,9 +392,6 @@ cantonal
 Art. 23 1Le département dresse et tient à jour l'inventaire des biotopes, objets
 géologiques et sites naturels d'importance régionale qu'il entend mettre sous
 protection.
-5
-
-461.10
 2
 
 Il prend en considération les inventaires préalables dressés par les
@@ -394,7 +403,7 @@ nationale désignés par le Conseil fédéral.
 4
 
 Il est intégré au plan directeur cantonal prévu par la loi cantonale sur
-l'aménagement du territoire (LCAT), du 2 octobre 19912).
+l'aménagement du territoire (LCAT), du 2 octobre 19915).
 c) inventaire
 communal
 
@@ -458,19 +467,20 @@ d'importance locale.
 
 L'octroi de contributions agricoles, au sens de l'article 43, lettres a et b, est
 toutefois toujours du ressort du département.
-Protection par voie Art. 28
-d'autorité
 
-Si aucune convention ne peut être conclue, ou si la nature du bienfonds ou de l'objet à protéger l'exige, la mise sous protection s'opère
-conformément aux dispositions qui suivent.
-
-2)
+5)
 
 6
 
 RSN 701.0
 
 461.10
+Protection par voie Art. 28
+d'autorité
+
+Si aucune convention ne peut être conclue, ou si la nature du bienfonds ou de l'objet à protéger l'exige, la mise sous protection s'opère
+conformément aux dispositions qui suivent.
+
 a) protection
 communale
 aa) en vertu du
@@ -546,16 +556,14 @@ réserves naturelles dont il arrête les limites et le statut.
 Il fixe les conditions d'accès et de circulation dans la réserve et prend toute
 mesure utile pour maintenir l'intégrité du milieu naturel et la qualité du
 paysage.
-Art. 34a3) Le département et les communes peuvent faire inscrire sous forme
-de mention au registre foncier les mesures de protection instaurées en vertu
-des dispositions ci-devant.
-3)
-
-Introduit par L du 10 novembre 1999 (FO 1999 N° 89)
 
 7
 
 461.10
+Art. 34a6) Le département et les communes peuvent faire inscrire sous forme
+de mention au registre foncier les mesures de protection instaurées en vertu
+des dispositions ci-devant.
+
 Section 4
 Dérogations et réparations des dommages
 Dérogations aux
@@ -573,7 +581,7 @@ public prépondérant.
 b) autorités
 compétentes
 
-Art. 364) Les dérogations sont accordées:
+Art. 367) Les dérogations sont accordées:
 a) par le département, s'il s'agit d'un bien-fonds ou d'un objet protégé
 d'importance nationale ou régionale;
 b) par le Conseil communal, s'il s'agit d'un bien-fonds ou d'un objet protégé
@@ -619,19 +627,20 @@ réparation
 Art. 40 1La réparation s'exécute en principe en nature, par la remise en état,
 la reconstitution ou, à défaut, le remplacement adéquat du bien-fonds ou de
 l'objet touché.
+6)
+7)
+
+8
+
+Introduit par L du 10 novembre 1999 (FO 1999 N° 89)
+Teneur selon L du 25 mars 1996 (RSN 720.0)
+
+461.10
 2
 
 La charge des travaux incombe à l'auteur du dommage. S'il se soustrait à son
 obligation, le département ou la commune peut, après sommation, faire
 exécuter les travaux à ses frais.
-
-4)
-
-8
-
-Teneur selon L du 25 mars 1996 (RSN 720.0)
-
-461.10
 3
 
 Si la réparation en nature se révèle impossible, elle est remplacée par le
@@ -646,37 +655,85 @@ Art. 41 Les entraves et autres atteintes aux mesures de protection prises en
 application de la présente loi donnent également lieu à réparation.
 
 Section 5
-Contributions et indemnités
+Dispositions financières8)
 Principe
 
 Art. 42 Avec le concours de la Confédération, l'Etat et, le cas échéant, les
 communes encouragent les mesures qui concourent à la protection de la
 nature et du paysage, selon la conception directrice cantonale.
 
-Contributions
-agricoles
-a) champ
-d'application
+Subventions pour
+des prestations de
+caractère
+écologique
+accompagnant
+une mise sous
+protection
 
-Art. 43 L'Etat peut encourager, par le versement de contributions financières:
-a) les prestations de caractère écologique dans l'agriculture prévues par le
-droit fédéral, lorsque l'aide de la Confédération est subordonnée à une
-participation du canton;
-b) d'autres prestations de caractère écologique ne donnant pas droit à des
-contributions fédérales.
+Art. 439) L'Etat peut encourager par le versement d'indemnités les prestations
+de caractère écologique accomplies:
 
-b) conditions
-d'octroi
+Autres
+subventions
 
-Art. 44 Peut prétendre à une contribution celui qui exploite un bien-fonds
-agricole présentant une valeur écologique ou paysagère et qui a conclu pour
-lui une convention de protection.
+Art. 4410) 1L'Etat et les communes peuvent en outre encourager, par le
+versement d'aides financières ou d'une autre manière, les initiatives privées,
+individuelles ou collectives, qui visent à protéger la nature et le paysage, et
+dont ils reconnaissent le bien-fondé.
 
-c) durée des
-conventions
+a) dans des biotopes, objets géologiques et sites naturels mis sous protection
+en application de la présente loi;
+b) pour favoriser des espèces végétales et animales protégées, menacées ou
+rares selon la législation fédérale ou cantonale sur la protection de la
+nature.
 
-Art. 45 1Les conventions de protection sont conclues pour une durée
-déterminée, en principe pour six ans.
+2
+
+Peuvent être reconnues bien fondées, notamment, les initiatives qui
+contribuent de manière concrète, et dans une mesure appréciable, à la
+conservation ou à la revitalisation des biotopes, objets géologiques et sites
+naturels méritant d'être protégés.
+Conditions d'octroi
+des subventions
+
+Art. 4511) Les prestations subventionnées avec le concours de la
+Confédération doivent correspondre aux objectifs et priorités des conventionsprogrammes conclues avec la Confédération pour la durée de réalisation
+concernée.
+
+Forme des
+subventions et
+limites
+a) principes
+
+Art. 4612) 1Les subventions sont versées à fonds perdus, dans les limites des
+crédits budgétaires.
+2
+
+Elles peuvent être allouées:
+
+8)
+
+Teneur selon L du 6 novembre 2007 (FO 2007 N° 86)
+Teneur selon L du 6 novembre 2007 (FO 2007 N° 86)
+10)
+Teneur selon L du 6 novembre 2007 (FO 2007 N° 86)
+11)
+Teneur selon L du 6 novembre 2007 (FO 2007 N° 86)
+12)
+Teneur selon L du 6 novembre 2007 (FO 2007 N° 86)
+9)
+
+9
+
+461.10
+a) pour des projets particuliers, sur la base de conventions conclues avec les
+propriétaires ou les exploitants des biens-fonds concernés;
+b) pour des programmes, sous forme de subventions globales assorties d'un
+accord de prestations.
+b) convention
+
+Art. 4713) 1Les conventions sont conclues pour une durée déterminée, en
+principe pour six ans.
 2
 
 Les parties peuvent convenir que, sauf dénonciation signifiée six mois à
@@ -684,115 +741,104 @@ l'avance, la convention sera reconduite tacitement pour une nouvelle durée de
 six ans.
 3
 
-Lorsque le bien-fonds protégé est affermé à l'exploitant, la durée de la
-convention ne peut excéder celle du bail sans l'accord du propriétaire.
-d) montant de la
-contribution
+Lorsque le bien-fonds est affermé à l'exploitant, la durée de la convention ne
+peut excéder celle du bail sans l'accord du propriétaire.
+Décision
 
-Art. 46 1La contribution est fixée par le département en fonction de la surface
-et de la nature du bien-fonds protégé, de la perte potentielle de rendement et
-des frais d'exploitation, selon un barème arrêté par le Conseil d'Etat.
-2
-
-Elle est en principe annuelle.
-
-e) décision
-
-Art. 47 1Si, lors de la discussion d'une convention de protection, le montant
-de la contribution demeure seul litigieux, l'exploitant peut demander qu'il soit
-fixé dans une décision susceptible de recours.
+Art. 4814) 1Si, lors de la discussion d'une convention, le montant de la
+contribution demeure seul litigieux, le propriétaire ou l'exploitant peuvent
+demander qu'il soit fixé dans une décision susceptible de recours.
 2
 
 La convention est alors réputée conclue. L'exploitant est notamment lié par
 les charges et les restrictions d'exploitation convenues.
+Accords de
+prestations
 
-9
+Art. 4915) Le Conseil d'Etat fixe le contenu et les modalités des accords de
+prestations.
 
-461.10
-Autres
-contributions
-a) champ
-d'application
+Montant des
+subventions pour
+des projets
+particuliers
+a) pour les
+prestations de
+caractère
+écologique
+dans
+l'agriculture
+b) pour les autres
+subventions
 
-Art. 48 1L'Etat et les communes peuvent en outre encourager, par le
-versement de contributions financières ou d'une autre manière, les initiatives
-privées, individuelles ou collectives, qui visent à protéger la nature et le
-paysage, et dont ils reconnaissent le bien-fondé.
+Art. 5016) 1Le montant des subventions est fixé par le département en fonction
+de la surface et de la nature du bien-fonds concerné, de la perte potentielle de
+rendement et des frais d'exploitation, selon un barème fixé par le Conseil
+d'Etat.
 2
 
-Peuvent être reconnues bien fondées, notamment, les initiatives qui
-contribuent de manière concrète, et dans une mesure appréciable, à la
-conservation ou à la revitalisation des biotopes, objets géologiques et sites
-naturels méritant d'être protégés.
-b) montant de la
-contribution
+Les subventions sont versées annuellement.
 
-Art. 49 1La contribution est fixée par le département ou le Conseil communal
-en fonction de la valeur écologique ou paysagère du bien-fonds protégé, de
-l'importance des mesures prises, des pertes et des frais que ces mesures
-engendrent.
+Art. 5117) 1Le montant des autres subventions est fixé par le département ou
+le Conseil communal en fonction de la valeur écologique ou paysagère du
+bien-fonds concerné, de l'importance des mesures prises, des pertes et des
+frais que ces mesures engendrent.
 2
 
-Elle est unique ou annuelle.
+Les subventions peuvent être uniques ou annuelles.
 
-3
+Prestations
+subventionnées
+avec le concours
+de la
+Confédération
 
-Elle peut faire l'objet d'une convention de protection.
-
-Surveillance et
-remboursement
-
-Art. 50 1L'Etat et les communes veillent à l'exécution et au respect des
-conventions de protection.
-2
-
-Ils peuvent dénoncer les conventions qu'ils ont conclues:
-
-a) lorsque le bénéficiaire n'en respecte pas les dispositions;
-b) lorsque les conditions pour le versement d'une contribution ne sont plus
-remplies.
-3
-
-Ils exigent le remboursement des contributions indûment perçues.
+Art. 51a18) Le Conseil d'Etat est compétent pour conclure avec la
+Confédération les conventions-programmes exigées pour les prestations qui
+font l'objet d'une participation financière fédérale selon la LPN.
 
 Autres indemnités
 
-Art. 51 1Pour le surplus, les atteintes à la propriété résultant de l'application
-de la présente loi ne sont indemnisées que si elles réalisent les conditions
-d'une expropriation matérielle.
+Art. 51b19) 1Pour le surplus, les atteintes à la propriété résultant de
+l'application de la présente loi ne sont indemnisées que si elles réalisent les
+conditions d'une expropriation matérielle.
+13)
+
+Teneur selon L du 6 novembre 2007 (FO 2007 N° 86)
+Teneur selon L du 6 novembre 2007 (FO 2007 N° 86)
+15)
+Teneur selon L du 6 novembre 2007 (FO 2007 N° 86)
+16)
+Teneur selon L du 6 novembre 2007 (FO 2007 N° 86)
+17)
+Teneur selon L du 6 novembre 2007 (FO 2007 N° 86)
+18)
+Introduit par L du 6 novembre 2007 (FO 2007 N° 86)
+19)
+Introduit par L du 6 novembre 2007 (FO 2007 N° 86)
+14)
+
+10
+
+461.10
 2
 
 Les dispositions de la loi sur l'expropriation pour cause d'utilité publique
-(LEXUP), du 26 janvier 19875), sont applicables.
+(LEXUP), du 26 janvier 198720), sont applicables.
 
 CHAPITRE 4
 Fonds cantonal pour la protection de la nature
-Art. 526)
-Art. 537)
-Art. 548)
+Art. 5221)
+Art. 5322)
+Art. 5423)
 
 CHAPITRE 5
 Dispositions pénales
 Contraventions
 cantonales
 
-Art. 559) 1A moins qu'elles ne soient visées par les dispositions pénales de la
+Art. 5524) 1A moins qu'elles ne soient visées par les dispositions pénales de la
 loi fédérale sur la protection de la nature et du paysage, les infractions à la
-5)
-6)
-7)
-8)
-9)
-
-10
-
-RSN 710
-Abrogé par L du 22 mai 1996 (FO 1996 No 39) avec effet au 1er janvier 1996
-Abrogé par L du 22 mai 1996 (FO 1996 No 39) avec effet au 1er janvier 1996
-Abrogé par L du 22 mai 1996 (FO 1996 No 39) avec effet au 1er janvier 1996
-Teneur selon L du 31 octobre 2006 (FO 2006 No 85)
-
-461.10
 présente loi et à ses dispositions d'exécution sont passibles de l'amende
 jusqu'à 40.000 francs.
 2
@@ -839,6 +885,22 @@ la présente loi.
 
 Il désigne les autorités compétentes pour donner les autorisations
 nécessaires, selon la loi fédérale sur la protection de la nature et du paysage.
+
+20)
+
+RSN 710
+Abrogé par L du 22 mai 1996 (FO 1996 No 39) avec effet au 1er janvier 1996
+22)
+Abrogé par L du 22 mai 1996 (FO 1996 No 39) avec effet au 1er janvier 1996
+23)
+Abrogé par L du 22 mai 1996 (FO 1996 No 39) avec effet au 1er janvier 1996
+24)
+Teneur selon L du 31 octobre 2006 (FO 2006 No 85)
+21)
+
+11
+
+461.10
 Collaboration
 
 Art. 59 1Les autorités cantonales et communales chargées de la protection
@@ -852,11 +914,11 @@ Procédure
 
 Art. 60 Sauf disposition contraire de la présente loi, la procédure est régie par
 la loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-197910).
+197925).
 
 Recours
 
-Art. 6111) Les décisions des communes peuvent faire l'objet d'un recours au
+Art. 6126) Les décisions des communes peuvent faire l'objet d'un recours au
 département, celles du département auprès du Tribunal administratif.
 
 Voies de droit des
@@ -870,21 +932,13 @@ de même que les associations d'importance cantonale reconnues par le
 Conseil d'Etat, qui, aux termes de leurs statuts, se vouent à la protection de la
 nature et du paysage ou à des tâches semblables par pur idéal ont qualité
 pour:
-10)
-11)
-
-RSN 152.130
-Teneur selon L du 25 mars 1996 (RSN 720.0)
-
-11
-
-461.10
 a) faire opposition aux plans d'affectation destinés à assurer la protection de
 biotopes, d'objets géologiques ou de sites naturels;
 b) recourir contre les arrêtés de classement (art. 30), les décisions prises en
 matière de dérogation (art. 35 à 38) et de réparation (art. 39 à 41), ainsi que
 toutes les décisions prises en application de la loi fédérale sur la protection
 de la nature et du paysage.
+
 Voies de droit des
 communes et des
 autres
@@ -923,6 +977,15 @@ qui se trouvent sur leur territoire et sont susceptibles de protection (art. 22)
 
 Il arrête les dispositions d'exécution nécessaires, notamment en ce qui
 concerne la forme et le contenu de l'inventaire.
+25)
+26)
+
+12
+
+RSN 152.130
+Teneur selon L du 25 mars 1996 (RSN 720.0)
+
+461.10
 Fonds cantonal
 pour la promotion
 de l'environnement naturel
@@ -939,54 +1002,36 @@ des sites
 
 Art. 68 Les articles premier, alinéa 1, 2, 10, 11, alinéa 1, et 13, alinéa 2, ainsi
 que le titre du chapitre 3 de la loi sur la protection des monuments et des sites,
-du 26 octobre 196412), sont abrogés et remplacés par les dispositions
+du 26 octobre 196427), sont abrogés et remplacés par les dispositions
 suivantes:
 
-2
-
-Ses biens sont transférés au fonds cantonal pour la protection de la nature.
-
-Article premier13)
-Art. 214)
-Art. 1015)
-Art. 1116)
-Art. 1317)
-
-12)
-
-Abrogée; actuellement L du 27 mars 1995 (RSN 461.30)
-Texte inséré dans ladite loi
-14)
-Texte inséré dans ladite loi
-15)
-Texte inséré dans ladite loi
-16)
-Texte inséré dans ladite loi
-17)
-Texte inséré dans ladite loi
-13)
-
-12
-
-461.10
 b) loi sur les
 améliorations
 foncières
 
 Art. 69 L'article 5 de la loi sur les améliorations foncières, du 17 décembre
-198018), est abrogé et remplacé par la disposition suivante:
-Art. 519)
+198033), est abrogé et remplacé par la disposition suivante:
 
+2
+
+Ses biens sont transférés au fonds cantonal pour la protection de la nature.
+
+Article premier28)
+Art. 229)
+Art. 1030)
+Art. 1131)
+Art. 1332)
+
+Art. 534)
 Abrogation du droit Art. 70
 antérieur
 
 Sont abrogées dès l'entrée en vigueur de la présente loi:
 
 a) la loi concernant la protection de la faune et de la flore, du 24 février
-196420);
-
+196435);
 b) la loi instituant un fonds cantonal pour la promotion de l'environnement
-naturel, du 11 février 199221).
+naturel, du 11 février 199236).
 Référendum
 
 Art. 71 La présente loi est soumise au référendum facultatif.
@@ -1002,15 +1047,27 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 31 août 1994.
 L'entrée en vigueur est fixée avec effet au 1er janvier 1995.
 
-18)
+27)
 
+Abrogée; actuellement L du 27 mars 1995 (RSN 461.30)
+Texte inséré dans ladite loi
+29)
+Texte inséré dans ladite loi
+30)
+Texte inséré dans ladite loi
+31)
+Texte inséré dans ladite loi
+32)
+Texte inséré dans ladite loi
+33)
 RLN VII 983; actuellement L du 10 novembre 1999 (RSN 913.1)
+34)
 Texte inséré dan ladite loi
-20)
+35)
 RLN III 400
-21)
+36)
 RLN XVI 424
-19)
+28)
 
 13
 
@@ -1063,7 +1120,7 @@ Section 1
 Autorités
 Conseil d'Etat ..........................................................................................
 Département ............................................................................................
-Office .......................................................................................................
+Service .....................................................................................................
 Communes ..............................................................................................
 Commission cantonale pour la protection de la nature ...........................
 
@@ -1149,32 +1206,35 @@ Entraves aux mesures de protection .............................................
 41
 
 Section 5
-Contributions et indemnités
+Dispositions financières
 Principe ...................................................................................................
-Contributions agricoles ............................................................................
-a) champ d'application ............................................................................
-b) conditions d'octroi ...............................................................................
-c) durée des conventions ........................................................................
-d) montant de la contribution ..................................................................
-e) décision ...............................................................................................
-Autres contributions .................................................................................
-a) champ d'application ............................................................................
-b) montant de la contribution ..................................................................
-Surveillance et remboursement ...............................................................
+Subventions pour des prestations de caractère écologique
+accompagnant une mise sous protection .................................................
+Autres subventions ..................................................................................
+Conditions d'octroi des subventions ........................................................
+Formes des subventions et limites
+a) principes .............................................................................................
+b) convention ..........................................................................................
+Décision ...................................................................................................
+Accords de prestations ............................................................................
+Montant des subventions pour des projets particuliers
+a) pour les prestations de caractère écologique dans l'agriculture .........
+b) pour les autres subventions ................................................................
+Prestations subventionnes avec le concours de la Confédération ..........
 Autres indemnités ....................................................................................
 
 42
-43
 43
 44
 45
 46
 47
 48
-48
 49
 50
 51
+51a
+51b
 
 CHAPITRE 4
 Fonds cantonal pour la protection de la nature
@@ -1193,22 +1253,23 @@ Communication des décisions ...................................................
 CHAPITRE 6
 Exécution
 Dispositions d'exécution ..........................................................................
-Collaboration ...........................................................................................
-Procédure ................................................................................................
-Recours ...................................................................................................
 
 58
-59
-60
-61
+
 15
 
 461.10
+Collaboration ...........................................................................................
+Procédure ................................................................................................
+Recours ...................................................................................................
 Voies de droit des associations pour la protection de la nature et du
 paysage ...................................................................................................
 Voies de droit des communes et des autres associations ......................
 Publication des décisions ........................................................................
 
+59
+60
+61
 62
 63
 64
