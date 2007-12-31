@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/361"
 title: "Verordnung des WBF vom 4. Juli 2000 über den nachträglichen Erwerb des Fachhochschultitels (VNEF)"
 short: "VNEF"
 lang: "de"
-version: "2005-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/361/20051005/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-361-20051005-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/361/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-361-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ des Fachhochschultitels1
 
 414.711.5
 
-vom 4. Juli 2000 (Stand am 4. Oktober 2005)
+vom 4. Juli 2000 (Stand am 1. Januar 2008)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf die Übergangsbestimmung B Absatz 1 Buchstabe c zur Änderung vom
@@ -115,13 +115,7 @@ berufliche Tätigkeit oder den Besuch eines Nachdiplomkurses nachweisen.12
 3 Das Bundesamt kann nötigenfalls weitere Unterlagen oder zusätzliche Informatio-
 
 nen verlangen.
-Art. 5
 
-Prüfung der Gesuche und Entscheid
-
-1 Zur Prüfung der Gesuche holt das Bundesamt die Stellungnahme der beratenden
-
-Kommission (Art. 6) ein.
 8
 9
 10
@@ -146,33 +140,19 @@ Fassung gemäss Ziff. I der V des EVD vom 2. Sept. 2005, in Kraft seit 5. Okt. 2
 
 Nachträglicher Erwerb des Fachhochschultitels
 
+Art. 513
+
 414.711.5
 
-2 Die Kommission kann die gesuchstellende Person zur Klärung von Zweifeln im
+Prüfung der Gesuche und Entscheid
 
-Zusammenhang mit der nachgewiesenen Berufspraxis zu einem Fachgespräch einladen.
-3 Das Bundesamt entscheidet über die Vergabe des Fachhochschultitels.
+1 Das Bundesamt kann die Gesuch stellende Person zur Klärung von Zweifeln im
 
-Art. 6
+Zusammenhang mit der nachgewiesenen Berufspraxis zu einem Fachgespräch
+einladen.
+2 Es entscheidet über die Vergabe des Fachhochschultitels.
 
-Beratende Kommission
-
-1 Das Departement bestellt eine Kommission von sieben Mitgliedern, die das Bun-
-
-desamt bei der Beurteilung von Gesuchen berät (Art. 5 Abs. 1). Es bestimmt deren
-Präsidentin oder deren Präsidenten.
-2 In der Kommission soll jeder der sechs Bereiche Technik, Wirtschaft, Design,
-
-Gesundheit, soziale Arbeit und Kunst mit mindestens einer ausgewiesenen Fachperson vertreten sein.13
-3 Die Mitglieder sind für eine Amtsdauer von vier Jahren gewählt.
-4 Die Kommission gibt sich ein Reglement, das der Genehmigung durch das Depar-
-
-tement unterliegt.
-5 Im Übrigen gelten die Bestimmungen der Kommissionenverordnung vom 3. Juni
-
-199614 über ausserparlamentarische Kommissionen sowie Leitungsorgane und Vertretungen des Bundes.
-6 Das Bundesamt führt das Sekretariat der Kommission.
-
+Art. 614
 Art. 7
 
 Titel
@@ -180,11 +160,11 @@ Titel
 1 Der gesuchstellenden Person wird die Bewilligung zum Tragen des entsprechenden
 
 Fachhochschultitels nach der Übergangsbestimmung A zur Änderung vom
-14. September 200515 der FHSV erteilt.16
+14. September 2005 der FHSV erteilt.15
 2 Mit der Bewilligung zum Tragen des Fachhochschultitels darf dessen Inhaberin
 
 oder dessen Inhaber die bisherigen Titel der entsprechenden Diplome nach Artikel 1
-Absatz 1 Buchstabe a nicht mehr führen.17
+Absatz 1 Buchstabe a nicht mehr führen.16
 3 Das Bundesamt führt ein Verzeichnis der Personen, die einen Fachhochschultitel
 
 aufgrund dieser Verordnung tragen.
@@ -195,17 +175,36 @@ Diplomurkunde
 1 Die gesuchstellende Person kann eine Diplomurkunde für ihren Fachhochschultitel
 
 verlangen.
+2 Sie hat das Begehren zusammen mit dem Gesuch um den Fachhochschultitel zu
+
+stellen.
+3 Sie trägt die Kosten der Ausstellung der Urkunde.
+
+Art. 917
+
+Übergangsbestimmung
+
+Personen, die ihr Studium im Studienjahr 1996/1997 begonnen haben, müssen in
+Abweichung von Artikel 3 einen Nachdiplomkurs von mindestens 100 Lektionen
+oder 5 Kreditpunkte nachweisen. Diese Bestimmung gilt nicht für Inhaberinnen oder
+Inhaber eines Diploms nach Artikel 1 Absatz 2.
 
 13
+
 14
+
 15
 16
 17
 
+Fassung gemäss Ziff. II 2 der V vom 12. Sept. 2007 über die Aufhebung und Anpassung
+von Verordnungen im Rahmen der Neuordnung der ausserparlamentarischen
+Kommissionen, in Kraft seit 1. Jan. 2008 (AS 2007 4525).
+Aufgehoben durch Ziff. II 2 der V vom 12. Sept. 2007 über die Aufhebung und
+Anpassung von Verordnungen im Rahmen der Neuordnung der ausserparlamentarischen
+Kommissionen, mit Wirkung seit 1. Jan. 2008 (AS 2007 4525).
 Fassung gemäss Ziff. I der V des EVD vom 2. Sept. 2005, in Kraft seit 5. Okt. 2005
 (AS 2005 4655)
-SR 172.31
-SR 414.71 in fine
 Fassung gemäss Ziff. I der V des EVD vom 2. Sept. 2005, in Kraft seit 5. Okt. 2005
 (AS 2005 4655)
 Fassung gemäss Ziff. I der V des EVD vom 2. Sept. 2005, in Kraft seit 5. Okt. 2005
@@ -214,31 +213,12 @@ Fassung gemäss Ziff. I der V des EVD vom 2. Sept. 2005, in Kraft seit 5. Okt. 2
 3
 
 414.711.5
+Art. 10
 
 Hochschule
-
-2 Sie hat das Begehren zusammen mit dem Gesuch um den Fachhochschultitel zu
-
-stellen.
-3 Sie trägt die Kosten der Ausstellung der Urkunde.
-
-Art. 918
-
-Übergangsbestimmung
-
-Personen, die ihr Studium im Studienjahr 1996/1997 begonnen haben, müssen in
-Abweichung von Artikel 3 einen Nachdiplomkurs von mindestens 100 Lektionen
-oder 5 Kreditpunkte nachweisen. Diese Bestimmung gilt nicht für Inhaberinnen oder
-Inhaber eines Diploms nach Artikel 1 Absatz 2.
-Art. 10
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 2000 in Kraft.
 
-18
-
 4
-
-Fassung gemäss Ziff. I der V des EVD vom 2. Sept. 2005, in Kraft seit 5. Okt. 2005
-(AS 2005 4655)
