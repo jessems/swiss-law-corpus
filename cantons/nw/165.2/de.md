@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "165.2"
 title: "Gesetz über die kantonale Pensionskasse"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/67479/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/67481/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13155"
 format: "pdf"
 ---
@@ -320,7 +320,7 @@ Vorbezüge 1
 
 1 Für den Vorbezug von Leistungen der Pensionskasse zur Finanzierung von Wohneigentum gelten die
 
-bundesrechtlichen Bestimmungen über die Wohneigentumsförderung (Art. 30c - Art. 30f BVG 3 und Art. 331e OR 7 ).
+bundesrechtlichen Bestimmungen über die Wohneigentumsförderung (Art. 30c–Art. 30f BVG 3 und Art. 331e OR 7 ).
 2 Der Vorbezug von Leistungen bei Ehescheidung richtet sich nach den bundesrechtlichen Vorschriften.
 
 Art. 18
@@ -332,7 +332,7 @@ der Zulagen für Nacht- und Ruhetagsarbeit, für Bereitschaftsdienst sowie für 
 übersteigen, der dem Maximum des Funktions- und Leistungslohnes des obersten Leistungslohnbandes entspricht.
 2 Der für die Berechnung der Beiträge massgebende Lohn (versicherter Lohn) entspricht dem um 7/8 der maximalen
 einfachen AHV-Altersrente (Koordinationsabzug) verminderten anrechenbaren Lohn. Dieser Koordinationsabzug beträgt
-mindestens Fr. 25'320.-. 15
+mindestens Fr. 25'320.–. 15
 3 Bei Teilzeitbeschäftigten beziehungsweise Teilinvaliden wird der Koordinationsabzug entsprechend dem
 Beschäftigungsgrad beziehungsweise Invaliditätsgrad festgesetzt.
 4 Wird der individuelle Lohn wegen Verminderung des Beschäftigungsgrades oder veränderter beruflicher
@@ -344,10 +344,10 @@ auch die der Arbeitgeberin oder des Arbeitgebers übernehmen.
 setzt die Pensionskasse den anrechenbaren und versicherten Lohn sinngemäss nach den vorstehenden Bestimmungen
 
 fest.
-Art. 19
-
 Erträge 15
 1. allgemein
+
+Art. 19
 
 1 Die Erträge der Pensionskasse bestehen aus:
 
@@ -359,9 +359,9 @@ eingebrachten Freizügigkeitsleistungen;
 
 freiwilligen Einkaufszahlungen und Einlagen;
 
-3.
+3. 17
 
-wiederkehrenden Beiträgen gemäss Art. 19a Abs. 3 und 4;
+wiederkehrenden Beiträgen gemäss Art. 19a Abs. 3 bis 5;
 
 4.
 
@@ -384,11 +384,10 @@ Art. 19a
 
 2. freiwillige Einlagen und wiederkehrende Beiträge 15
 
-1 Aktive versicherte Personen können einmal je Kalenderjahr höchstens den Betrag der jährlichen maximalen AHVEinzel-Altersrente, mindestens jedoch Fr. 1500.- je Einzahlung, als freiwillige Einlage leisten.
+1 Aktive versicherte Personen können einmal je Kalenderjahr höchstens den Betrag der jährlichen maximalen AHVEinzel-Altersrente, mindestens jedoch Fr. 1500.– je Einzahlung, als freiwillige Einlage leisten.
 2 Die Arbeitgeberinnen und Arbeitgeber können freiwillige Einlagen in unbegrenzter Höhe leisten.
 3 Die wiederkehrenden Beiträge der aktiven Versicherten sowie der Arbeitgeberinnen und Arbeitgeber betragen in
 Prozenten des versicherten Lohnes:
-4
 
 BVG-Alter
 
@@ -405,54 +404,56 @@ Arbeitgeber
 
 25-29
 
-6.5
-
-11.5
-
-30-34
-
 7.5
-
-11.5
-
-35-39
-
-8.0
-
-11.5
-
-40-44
-
-9.0
-
-11.5
-
-45-49
-
-9.5
-
-11.5
-
-50-54
-
-10.0
-
-11.5
-
-55-59
 
 10.5
 
-11.5
+30-34
 
-60-65
+8.5
+
+10.5
+
+35-39
+
+9.0
+
+10.5
+
+40-44
+
+10.0
+
+10.5
+
+45-49
+
+10.5
+
+10.5
+
+50-54
 
 11.0
 
+10.5
+
+55-59
+
 11.5
 
-5 In den Beiträgen gemäss Abs. 3 ist ab dem 25. Altersjahr je 0.5 Prozent als Beitrag für die Teuerungsanpassung
+10.5
+
+60-65
+
+12.0
+
+10.5 17
+
+4 In den Beiträgen gemäss Abs. 3 ist ab dem 25. Altersjahr je 0.5 Prozent als Beitrag für die Teuerungsanpassung
 inbegriffen.
+5 Jede Arbeitgeberin beziehungsweise jeder Arbeitgeber hat mindestens die Summe aller Beiträge seiner aktiven
+Versicherten gemäss Art. 19 Abs. 3 als Arbeitgeberbeitrag zu leisten. 17
 
 Art. 19b
 
@@ -464,9 +465,9 @@ Prozent zu erhöhen, wenn die Beiträge mittelfristig nicht ausreichen. Beträgt
 gemäss der versicherungstechnischen Bilanz des Vorjahres weniger als 90 Prozent, hat die Pensionskassenkommission
 zur Beseitigung der Unterdeckung während 5 Jahren eine Erhöhung der Beiträge der aktiven Versicherten sowie der
 Arbeitgeberinnen und Arbeitgeber zu beschliessen.
+
 2 Weist die versicherungstechnische Bilanz der Pensionskasse keinen Fehlbetrag mehr auf, ist die
 Pensionskassenkommission ermächtigt, die Beiträge gemäss Art. 19a Abs. 3 um höchstens je ein Prozent
-
 herabzusetzen. Weist der Teuerungsausgleichsfonds eine Überdeckung aus, ist die Pensionskassenkommission
 ermächtigt, die Beiträge für die Teuerungsanpassung zu reduzieren.
 3 Die Anpassung der Beiträge hat für die betroffenen aktiven Versicherten sowie die Arbeitgeberinnen und Arbeitgeber
@@ -563,8 +564,8 @@ Hypothekardarlehen an versicherte Personen 4
 
 1 Die Pensionskasse kann ihren versicherten Personen für die Finanzierung von selbstbewohntem Wohneigentum
 grundpfandgesicherte Darlehen gewähren.
-2 Sie darf für diesen Zweck höchsten einen Fünftel der ausgewiesenen Summe der Aktiven einsetzen.
 
+2 Sie darf für diesen Zweck höchsten einen Fünftel der ausgewiesenen Summe der Aktiven einsetzen.
 3 Die Pensionskassenkommission ordnet in einem Reglement insbesondere die Anspruchsvoraussetzungen, die
 Darlehensbegrenzung, die Laufzeit, den Zinssatz, die Abwicklung über eine Bank und das Verfahren.
 
@@ -772,7 +773,75 @@ Jahre
 
 20 %
 
+Art. 28b
+
+5. wiederkehrende Beiträge 17
+
+1 Die wiederkehrenden Beiträge gemäss Art. 19a gelten erstmals für das Jahr 2009.
+2 Für das Jahr 2008 betragen die Beiträge der aktiv Versicherten und der Arbeitgeberinnen und Arbeitgeber:
+
+BVG-Alter
+
+aktive Versicherte
+
+Arbeitgeberinnen und
+Arbeitgeber
+
+17-24
+
+1.0
+
+1.0
+
+25-29
+
+7.0
+
+11.0
+
+30-34
+
+8.0
+
+11.0
+
+35-39
+
+8.5
+
+11.0
+
+40-44
+
+9.5
+
+11.0
+
+45-49
+
+10.0
+
+11.0
+
+50-54
+
+10.5
+
+11.0
+
+55-59
+
+11.0
+
+11.0
+
+60-65
+
+11.5
+
 Art. 29
+
+11.0
 
 Rechtskraft
 
@@ -835,7 +904,7 @@ A 1975, 1357; 1976, 25; 1986, 1621; 1987, 257
 
 13
 
-Fassung gemäss Landratsbeschluss vom 22. Oktober 2003, A 2004, 1375, A 2004, 56; in Kraft seit 1. Januar 2004
+Fassung gemäss Landratsbeschluss vom 22. Oktober 2003, A 2003, 1375, A 2004, 56; in Kraft seit 1. Januar 2004
 
 14
 
@@ -849,3 +918,7 @@ Fassung gemäss Landratsbeschluss vom 20. Oktober 2004, A 2004, 1753, A 2005 117
 
 NG 165.212: Anpassung des Umwandlungssatzes mit Beschluss vom 25. August 2004 der paritätischen
 Pensionskassenkommission
+
+17
+
+Fassung gemäss Landratsbeschluss vom 19. September 2007, A 2007, 1541, 1971; in Kraft seit 1. Januar 2008
