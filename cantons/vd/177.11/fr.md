@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "177.11"
 title: "LOI sur la profession d'avocat"
 lang: "fr"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/121980/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/122022/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22025"
 format: "pdf"
 ---
 
-Adopté le 24.09.2002, entrée en vigueur le 01.01.2003 - Etat au 01.09.2007 (en vigueur)
+Adopté le 24.09.2002, entrée en vigueur le 01.01.2003 - Etat au 01.01.2008 (en vigueur)
 
 LOI
 sur la profession d'avocat
@@ -92,17 +92,22 @@ Art. 8
 Contraventions 2
 1
 Toute personne qui commet une contravention à l'article précédent est punissable de l'amende.
+2
+
+…
+
 3
-4
 
 La poursuite est exercée conformément aux dispositions de la loi sur les contraventions A.
-
-Si l'intérêt public l'exige, la publication du jugement dans un ou plusieurs journaux, aux frais du condamné, peut être
-ordonnée.
 
 177.11
 
 L. profession d'avocat
+
+4
+
+Si l'intérêt public l'exige, la publication du jugement dans un ou plusieurs journaux, aux frais du condamné, peut être
+ordonnée.
 
 Chapitre II
 
@@ -113,7 +118,7 @@ SECTION I
 CHAMBRE DES AVOCATS
 
 Art. 9
-Autorité de surveillance 1, 3
+Autorité de surveillance 1
 1
 La Chambre des avocats (ci-après : la Chambre) est l'autorité cantonale chargée de la surveillance des avocats.
 2
@@ -212,7 +217,7 @@ SECTION I
 DES STAGIAIRES
 
 Art. 17
-Conditions d'admission au stage 3
+Conditions d'admission au stage
 1
 Tout titulaire d’une licence ou d'un bachelor universitaire en droit suisse délivré par une université suisse ou tout titulaire
 d'un diplôme équivalent, délivré par une université de l'un des Etats qui ont conclu avec la Suisse un accord de
@@ -221,7 +226,7 @@ prescrites à l'article 8, alinéa 1 de la loi fédérale du 23 juin 2000 sur la
 A
 et s'il produit la déclaration d'un avocat habilité à former des stagiaires, certifiant son entrée en stage.
 Art. 18
-Avocats habilités à former des stagiaires 3
+Avocats habilités à former des stagiaires
 1
 Sont habilités à former des stagiaires les avocats inscrits au registre cantonal qui ont au moins cinq ans de pratique dans le
 canton et qui n'ont pas fait l'objet d'une mesure disciplinaire d’interdiction temporaire de pratiquer au cours des cinq
@@ -240,8 +245,8 @@ Serment
 1
 Avant de procéder à l'inscription au tableau des stagiaires, le Tribunal cantonal fait solenniser la promesse suivante aux
 stagiaires :
-– « Je promets, comme avocat, d'exercer ma fonction avec dignité, conscience, indépendance, probité et humanité et de
-respecter les obligations professionnelles prévues par la loi ».
+– « Je promets, comme avocat, d'exercer ma fonction avec dignité, conscience, indépendance, probité et
+humanité et de respecter les obligations professionnelles prévues par la loi ».
 Art. 21
 Durée du stage
 1
@@ -281,15 +286,17 @@ SECTION II
 DES EXAMENS D'AVOCAT
 
 Art. 26
-Conditions d'admission aux examens 3
+Conditions d'admission aux examens
 1
 Pour être admis aux examens d'avocat, le stagiaire doit :
-a. être titulaire soit d'un bachelor universitaire en droit suisse et d’un master universitaire en droit suisse ou d'un master en
-droit jugé équivalent selon l'article 7 LLCA A, soit d’une licence en droit suisse ;
-b. avoir été inscrit au tableau des avocats stagiaires et exercé le barreau deux ans au moins sous la direction d'un avocat
-habilité à former des stagiaires et produire une attestation de sa part certifiant ce qui précède. L’article 21, alinéa 2 est
-réservé ;
-c. produire des déclarations attestant de la manière dont le candidat a procédé devant les tribunaux d'arrondissement.
+a.
+
+être titulaire soit d'un bachelor universitaire en droit suisse et d’un master universitaire en droit suisse ou d'un
+master en droit jugé équivalent selon l'article 7 LLCA, soit d’une licence en droit suisse ;
+b. avoir été inscrit au tableau des avocats stagiaires et exercé le barreau deux ans au moins sous la direction d'un
+avocat habilité à former des stagiaires et produire une attestation de sa part certifiant ce qui précède.
+L’article 21, alinéa 2 est réservé ;
+c. produire trois attestations de plaidoirie jugée suffisante délivrées par les autorités juridictionnelles du canton.
 2
 Les conditions de l'article 8, alinéa 1 de la loi fédérale doivent être remplies.
 
@@ -310,28 +317,28 @@ Le candidat adresse au Tribunal cantonal une demande d'admission, en produisant 
 Après consultation de la Chambre des avocats, le Tribunal cantonal détermine quels sont les bachelors et les masters
 universitaires ouvrant l’accès respectivement au stage d’avocat et aux examens d’avocat.
 Art. 27
-Commission d'examens{3}
+Commission d'examens
 1
 La commission d'examens est nommée pour deux ans par le Tribunal cantonal.
 2
 
 Elle est composée d'un juge au Tribunal cantonal, président, d'un second juge au Tribunal cantonal ou d'un président de
-tribunal d'arrondissement, d'un juge au Tribunal administratif, d'un professeur à la Faculté de droit de l'Université de
-Lausanne proposé par le conseil de cette faculté et de deux avocats inscrits au registre cantonal. En cas d'égalité, le
-président a voix prépondérante.
+tribunal d'arrondissement, d'un juge à la Cour de droit administratif et public, d'un professeur à la Faculté de droit de
+l'Université de Lausanne proposé par le conseil de cette faculté et de deux avocats inscrits au registre cantonal. En cas
+d'égalité, le président a voix prépondérante.
 3
 
 En lieu et place d'un professeur, le conseil de la Faculté de droit de l'Université de Lausanne peut proposer un maître
 d'enseignement, un privat-docent ou un chargé de cours de la Faculté.
 4
 
-Chaque membre a un suppléant.
+Chaque membre a deux suppléants.
 
 Art. 28
-Contenu des examens 3
+Contenu des examens
 1
-Les examens comprennent quatre épreuves écrites qui portent sur la rédaction d'actes de procédure ou de consultations
-juridiques et un examen oral, qui porte sur l'exposé d'un cas pratique, ainsi qu'une plaidoirie.
+Les examens comprennent quatre épreuves écrites qui portent sur la rédaction d’actes de procédure ou de consultations
+juridiques et un examen oral, qui porte sur l’exposé d’un cas pratique.
 2
 
 Un règlement Adétermine l'organisation, le contenu, le mode d'appréciation des examens ainsi que la finance d'inscription.
@@ -368,7 +375,7 @@ Tenue du registre
 La Chambre des avocats dresse et tient à jour le registre cantonal des avocats. Elle peut déléguer cette compétence à son
 président.
 Art. 31
-Conditions 3
+Conditions
 1
 Tout avocat titulaire d'un brevet d'avocat qui veut requérir son inscription au registre cantonal des avocats doit satisfaire
 aux conditions des articles 7, alinéas 1 et 2, et 8 de la loi fédérale A.
@@ -818,77 +825,89 @@ Art. 68
 Entrée en vigueur
 1
 Le chapitre IV, sections 3 et 4 de la présente loi n'entre en vigueur que si les dispositions correspondantes de la loi
-fédérale entrent en vigueur.
+fédérale entrent en vigueur A.
 2
 
 Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 27, chiffre 2,
 de la Constitution cantonale et la mettra en vigueur par voie d'arrêté.
 Entrée en vigueur : 01.01.2003
 
-Historique des modifications (LPAv)
+Tableau des modifications ( LPAv )
 
 177.11
 
 en vigueur
-Etat au 01.09.2007
-
-lien vers arborescence systématique
-actes liés
+Etat au 01.01.2008
 
 Loi sur la profession d'avocat (LPAv)
-lien vers acte en vigueur
-
 du 24.09.2002
-EMPL :
 
 (RA/FAO 2002 420)
+
+ev le 01.01.2003
+
+EMPL :
+03.09.2002 am 2511
 
 1er débat :
+03.09.2002 am 2546, 2555,
+pm 2596, 2612
 
 2ème débat :
+18.09.2002 pm 3169, 3186,
+3196
 
-03.09.2002 am 2511 03.09.2002 am 2546, 2555, pm 2596, 2612
+3ème débat :
+24.09.2002 am 3400, 3407
 
 177.11-01
-lien vers version 1
 
-(RA/FAO 2002 420)
-
-Entrée en vigueur le 01.01.2003
+modif. en
 
 (RA/FAO 21.04.2006)
 
-modif. en bloc le 21.03.2006
-
-3ème débat :
-
-18.09.2002 pm 3169, 3186, 3196 24.09.2002 am 3400, 3407
-
 ev le 01.07.2006
+
+(RA/FAO 2002 420)
 
 (RA/FAO 16.06.2006)
 
+bloc le 21.03.2006
 EMPL :
+07.03.2006 pm 8432
 
 1er débat :
+07.03.2006 pm 8432
 
 2ème débat :
-
-07.03.2006 pm 8432
-
-07.03.2006 pm 8432
-
 21.03.2006 pm 9271
 
 Art.
 9
 
+En vigueur le
+
+Etat
+Modification
+
 Alinéa(s)
 3
 
 177.11-02
-lien vers version 2
 
+modif. en
+
+(RA/FAO 25.07.2006)
+
+historique article
+
+ev le 01.01.2007
+
+(RA/FAO 10.10.2006)
+
+bloc le 04.07.2006
+EMPL :
+20.06.2006 am 1349
 Art.
 8
 8
@@ -898,14 +917,56 @@ Alinéa(s)
 2
 
 177.11-03
-lien vers version 3
+
+1er débat :
+2ème débat :
+20.06.2006 am 1349, 1629, 27.06.2006 pm 1922 04.07.2006 pm 2278
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+Abrogation
+
+(RA/FAO 29.06.2007)
+
+historique article
+historique article
+
+ev le 01.01.2008
+
+(RA/FAO 21.08.2007)
+
+bloc le 12.06.2007
+Actes liés
+Art.
+27
+
+Alinéa(s)
+2
+
+En vigueur le
+
+Etat
+Modification
+
+modif. diff. le 19.06.2007 (RA/FAO 03.07.2007)
+
+177.11-04
+
+historique article
+
+ev le 01.09.2007
+
+(RA/FAO 21.08.2007)
+Actes liés
 
 Art.
 9
 17
 18
 19
-26
 26
 26
 27
@@ -917,265 +978,239 @@ Alinéa(s)
 1
 1
 2
-1 a-b,2
+1 a-c,2
 2bis,4
-1c
 4
 1
 1
 
-177.11-04
-lien vers version 4
+177.11-05
 
+En vigueur le
+
+01.01.2008
+01.01.2008
+
+modif. en
+
+Etat
+Introduction
+Modification
+Modification
+Modification
+Modification
+Introduction
+Modification
+Modification
+Modification
+
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+historique article
+
+(RA/FAO 11.11.2008)
+
+bloc le 28.10.2008
+Actes liés
 Art.
-27
+15
+29
+51
 
 Alinéa(s)
-2
+1
+3
+1
 
-Modification
+En vigueur le
+Inconnue
+Inconnue
+Inconnue
 
-modif. en bloc le 04.07.2006
-
-Modification
-Abrogation
-
-intr. diff. le 19.06.2007
-
-Introduction
-Modification
-Modification
-Modification
-Modification
-Introduction
-Modification
+Etat
 Modification
 Modification
 Modification
 
-modif. en bloc le 12.06.2007
-
-Modification
-
-lien vers article
-
-(RA/FAO 25.07.2006)
-
-lien vers article
-lien vers article
-
-(RA/FAO 03.07.2007)
-lien vers texte FAO
-
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-
-(RA/FAO 29.06.2007)
-lien vers texte FAO
-
-lien vers article
-
-historique article
-
-ev le 01.01.2007
-
-(RA/FAO 10.10.2006)
-
-historique article
-historique article
-
-ev le 01.09.2007
-
-(RA/FAO 21.08.2007)
-lien vers texte FAO
-
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
-historique article
 historique article
 historique article
 historique article
 
-ev le 01.01.2008
-
-(RA/FAO 21.08.2007)
-
-historique article
+Tableau des commentaires (LPAv)
 
 177.11
 
-Tableau des commentaires (LPAv)
+en vigueur
 
 lien vers acte en vigueur
 
 Loi sur la profession d'avocat (LPAv)
 du 24.09.2002
 Préambule
-Comm. A :
+Comm. A : Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
 
 Art. 2
 
 lien vers article
 
-Comm. A :
-Comm. B :
-Comm. C :
-Comm. D :
-Comm. E :
-Comm. F :
-Comm. G :
+Comm. A : Loi du 25.11.1974 sur l'expropriation ( RSV 710.01)
+Comm. B : Loi du 05.09.1944 sur la représentation des parties ( RSV 176.11)
+Comm. C : Loi du 20.05.1957 sur la profession d'agent d'affaires breveté ( RSV 179.11)
+Comm. D : Loi du 29.06.2004 sur le notariat ( RSV 178.11)
+Comm. E : Loi du 13.12.1981 sur le Tribunal des baux ( RSV 173.655)
+Comm. F : Loi du 17.05.1999 sur la juridiction du travail ( RSV 173.61)
+Comm. G : Loi du 18.12.1989 sur la juridiction et la procédure administratives ( RSV 173.36)
 
 Art. 3
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Loi du 12.12.1979 d'organisation judiciaire ( RSV 173.01)
+Comm. B : Code de procédure civile du 14.12.1966 ( RSV 270.11)
 
 Art. 4
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 04.10.1991 sur l'aide aux victimes d'infractions (RS 312.5)
 
 Art. 8
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 18.11.1969 sur les contraventions ( RSV 312.11)
 
 Art. 9
 
 lien vers article
 
-Comm. A :
+Comm. A : Règlement du 19.02.2008 sur les émoluments perçus par la Chambre des avocats ou son
+président, par délégation (RSV 177.11.4)
 
 Art. 15
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 18.12.1989 sur la juridiction et la procédure administratives ( RSV 173.36)
 
 Art. 17
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
 
 Art. 22
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 04.10.1991 sur l'aide aux victimes d'infractions (RS 312.5)
 
 Art. 26
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
 
 Art. 28
 
 lien vers article
 
-en vigueur
-
-Comm. A :
+Comm. A : Règlement du 03.12.2002 pour les examens d'avocat ( RSV 177.11.2)
 
 Art. 29
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 18.12.1989 sur la juridiction et la procédure administratives ( RSV 173.36)
 
 Art. 31
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
+Comm. B : Actuellement Département des finances et des relations extérieures
 
 Art. 34
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
 
 Art. 35
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
 
 Art. 37
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
 
 Art. 39
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 04.10.1991 sur l'aide aux victimes d'infractions (RS 312.5)
 
 Art. 41
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
 
 Art. 43
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
 
 Art. 44
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
 
 Art. 45
 
 lien vers article
 
-Comm. A :
+Comm. A : Tarif du 17.06.1986 des honoraires d'avocat dus à titre de dépens ( RSV 177.11.3)
 
 Art. 48
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
 
 Art. 51
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Loi du 12.12.1979 d'organisation judiciaire ( RSV 173.01)
+Comm. B : Loi du 18.12.1989 sur la juridiction et la procédure administratives ( RSV 173.36)
 
 Art. 56
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
 
 Art. 63
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
+
+Art. 68
+
+lien vers article
+
+Comm. A : Celles-ci sont entré en vigueur au 01.01.2007 (RO 2006 438)
