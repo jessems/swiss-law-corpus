@@ -1,75 +1,70 @@
 ---
 jurisdiction: "TG"
 number: "823.20"
-title: "Verordnung des Regierungsrates zur Bundesgesetzgebung über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer"
+title: "Verordnung des Regierungsrates zur Bundesgesetzgebung über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer sowie zur Bundesgesetzgebung gegen die Schwarzarbeit"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/90055/de"
+version: "2008-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/823.20/versions/2271/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18153"
-format: "pdf"
+format: "lexwork"
 ---
 
 823.20
 
-Verordnung des Regierungsrates zur Bundesgesetzgebung über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer 1)
-vom 18. November 2003
+Verordnung des Regierungsrates zur Bundesgesetzgebung über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer sowie zur Bundesgesetzgebung gegen die Schwarzarbeit
 
-§ 1
-Der Vollzug obliegt dem Amt für Wirtschaft und Arbeit, soweit nachfolgend nichts anderes bestimmt ist. Es ist insbesondere die zuständige
-Behörde gemäss Artikel 7 Absatz 1 Buchstabe d des Bundesgesetzes über
-die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer 1).
-§ 2
-Das Departement für Inneres und Volkswirtschaft entscheidet über
-Streitigkeiten nach Artikel 360b Absatz 5 des Obligationenrechts 2).
-§ 3
-Die tripartite Kommission gemäss § 25 des Gesetzes über Massnahmen
-gegen die Arbeitslosigkeit 3) nimmt zusätzlich die Aufgaben wahr, welche
-sich aus folgenden Gesetzesbestimmungen ergeben:
-1. Artikel 360a und 360b des Obligationenrechts 2);
-2. Artikel 1a des Bundesgesetzes über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen 4);
-3. Artikel 7 Absatz 1 Buchstabe b des Bundesgesetzes über die in die
-Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer 1).
-§ 4
-Das Departement erlässt ein Reglement, das die Arbeitsweise und das
-Abstimmungsverfahren der tripartiten Kommission regelt.
+vom 20.11.2007 (Stand 01.01.2008)
 
-Amt für Wirtschaft und Arbeit
+###### § 1 Zuständigkeit
 
-Departement
+<sup>1</sup> Der Vollzug obliegt dem Amt für Wirtschaft und Arbeit, soweit nachfolgend nichts anderes bestimmt ist.
 
-Tripartite
-Kommission
+<sup>2</sup> Es ist insbesondere die zuständige Behörde gemäss Art. 7 Abs. 1 lit. d des Bundesgesetzes über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer[^1] sowie Art. 4 Abs. 1 und Art. 13 des Bundesgesetzes gegen die Schwarzarbeit.
 
-Reglement
+###### § 2 Tripartite Kommission
 
-1) SR 823.20
-2) SR 220
-3) 837.1
-4) SR 221.215.311
+<sup>1</sup> Die tripartite Kommission gemäss § 25 des Gesetzes über Massnahmen gegen die Arbeitslosigkeit und zur Standortförderung[^2] nimmt zusätzlich die Aufgaben wahr, welche sich aus folgenden Gesetzesbestimmungen ergeben:
 
-1/2004
+- 1. Art. 360a und Art. 360b des Obligationenrechts[^3];
+- 2. Art. 1a des Bundesgesetzes über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen[^4];
+- 3. Art. 7 Abs. 1 lit. b des Bundesgesetzes über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer.
 
-1
+<sup>2</sup> Die Kommission berät das Amt bei seiner Kontrolltätigkeit im Rahmen des Bundesgesetzes gegen die Schwarzarbeit.
 
-823.20
+###### § 3 Departement
 
-Beizug von
-Expertinnen und
-Experten
+<sup>1</sup> Das Departement für Inneres und Volkswirtschaft entscheidet über Streitigkeiten nach Art. 360b Abs. 5 des Obligationenrechts.
 
-Inkrafttreten
+<sup>2</sup> Das Departement erlässt ein Reglement, das die Arbeitsweise und das Abstimmungsverfahren der tripartiten Kommission regelt.
 
-In die Schweiz entsandte Arbeitnehmerinnen und Arbeitnehmer - RRV
+###### § 4 Beizug von Expertinnen und Experten
 
-§ 5
-Die Kommission und das Amt können Expertinnen und Experten
-beiziehen. Deren Rechte und Pflichten richten sich nach § 12 des Gesetzes
-über die Verwaltungsrechtspflege 1).
-§ 6
-Diese Verordnung tritt am 1. Januar 2004 in Kraft.
+<sup>1</sup> Die Kommission und das Amt können Expertinnen und Experten beiziehen. Deren Rechte und Pflichten richten sich nach § 12 des Gesetzes über die Verwaltungsrechtspflege[^5].
 
-1) 170.1
+###### § 5 Information
 
-2
+<sup>1</sup> Die Kommission und das Amt tauschen die für den Vollzug der Bundesgesetze notwendigen Informationen aus.
 
-1/2004
+<sup>2</sup> Die durch Gesamtarbeitsverträge eingesetzten paritätischen Organe informieren das Amt über Feststellungen, die sie im Rahmen ihrer Tätigkeit machen und die auf Schwarzarbeit hindeuten.
+
+###### § 6 Aufhebung bisherigen Rechtes
+
+<sup>1</sup> Die Verordnung des Regierungsrates zur Bundesgesetzgebung über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer vom 18. November 2003 wird aufgehoben.
+
+###### § 7 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2008 in Kraft.
+
+47/2007
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 20.11.2007 | 01.01.2008 | Erstfassung | 47/2007 |
+
+[^1]: SR 823.20
+[^2]: RB 837.1
+[^3]: SR 220
+[^4]: SR 221.215.311
+[^5]: RB 170.1
