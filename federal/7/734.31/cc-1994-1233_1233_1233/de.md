@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1233_1233_1233"
 title: "Verordnung vom 30. März 1994 über elektrische Leitungen (Leitungsverordnung, LeV)"
 short: "LeV"
 lang: "de"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1233_1233_1233/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1233_1233_1233-20070501-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1233_1233_1233/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1233_1233_1233-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 734.31
 
 (Leitungsverordnung, LeV)
-vom 30. März 1994 (Stand am 1. Mai 2007)
+vom 30. März 1994 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 3 des Bundesgesetzes vom 24. Juni 19021
@@ -1370,7 +1370,8 @@ Netzkabel
 
 1 Die Abstände zwischen Netzkabelleitungen und anderen – elektrischen oder nich-
 
-telektrischen – Leitungen sind so zu bemessen, dass keine unzulässigen gegenseitigen Beeinflussungen möglich sind und dass Arbeiten an der einen Leitung ohne grosse Beeinträchtigung der anderen ausgeführt werden können.
+telektrischen – Leitungen sind so zu bemessen, dass keine unzulässigen gegenseitigen Beeinflussungen möglich sind und dass Arbeiten an der einen Leitung ohne
+grosse Beeinträchtigung der anderen ausgeführt werden können.
 
 15
 16
@@ -1882,9 +1883,9 @@ ist.
 
 muss beim grössten Leiterdurchhang mindestens 3 m plus 0,01 m pro kV der höchsten Nennspannung plus 0,02 m pro Meter Abstand zwischen der Kreuzungsstelle und
 dem näher liegenden Überführungstragwerk betragen (Anhang 18).
-3 Bei Normalspurbahnen mit Wechselstrombetrieb ist in jedem Fall für die überge-
+3 Bei Normalspurbahnen mit Wechselstrombetrieb ist in jedem Fall für die über-
 
-führten Leiter eine Höhe von mindestens 14 m über der Schienenoberkante einzuhalten.
+geführten Leiter eine Höhe von mindestens 14 m über der Schienenoberkante einzuhalten.
 4 Der Abstand zwischen übergeführten Leitern und Fahrleitungen von Fahrzeugen,
 
 deren Stromabnehmer sich leicht von der Fahrleitung lösen können, (z. B. Stangenstromabnehmer von Trolleybussen) bestimmt sich nach Anhang 6 Ziffer 2.1.2, muss
@@ -2206,7 +2207,8 @@ Art. 117
 
 Erdungen
 
-Metallene Zäune, durchgehende Leitplanken oder Leitungsanlagen von Nationalstrassen sind im Einflussbereich von Tragwerkserdungen so zu verlegen, elektrisch aufzutrennen oder zu isolieren, dass weder gefährliche Berührungsspannungen noch
+Metallene Zäune, durchgehende Leitplanken oder Leitungsanlagen von Nationalstrassen sind im Einflussbereich von Tragwerkserdungen so zu verlegen, elektrisch
+aufzutrennen oder zu isolieren, dass weder gefährliche Berührungsspannungen noch
 Spannungsverschleppungen auftreten können.
 Art. 118
 
@@ -2614,24 +2616,19 @@ dem Betriebspersonal beider Anlagen jederzeit zugänglich sein.
 die bei einer Bergung zu treffen sind, instruieren.
 
 4. Titel: Schlussbestimmungen
-Art. 143
-
-Rechtsschutz
-
-1 Gegen Entscheide und Verfügungen, die von den Kontrollstellen gestützt auf diese
-
-Verordnung erlassen werden, kann Beschwerde beim Departement erhoben werden.
-2 Das Verfahren richtet sich nach den allgemeinen Bestimmungen über die Bundes-
-
-rechtspflege.
+Art. 14324
 Art. 144
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 7. Juli 193324 über die Parallelführungen und Kreuzungen
+Die Verordnung vom 7. Juli 193325 über die Parallelführungen und Kreuzungen
 elektrischer Leitungen unter sich und mit Eisenbahnen wird aufgehoben.
-24
 
+24
+25
+
+Aufgehoben durch Ziff. IV 25 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 [BS 4 848]
 
 39
@@ -2643,7 +2640,7 @@ Energie
 
 Änderung bisherigen Rechts
 
-Die Seilbahnverordnung vom 10. März 198625 wird wie folgt geändert:
+Die Seilbahnverordnung vom 10. März 198626 wird wie folgt geändert:
 Art. 5 Abs. 2
 ...
 Art. 146
@@ -2660,7 +2657,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juni 1994 in Kraft.
 
-25
+26
 
 [AS 1986 632, 1991 1476 Art. 34 Ziff. 4, 1997 1008 Anhang Ziff. 6, 1999 754 Anhang
 
@@ -3378,7 +3375,7 @@ Betriebsspannung
 
 *)
 
-26
+27
 
 Medianwert der mit Rahmenantenne gemessenen Störfeldstärke, bezogen auf
 eine Distanz von 20 m vom nächsten Leiter.
@@ -3392,7 +3389,7 @@ zu vereinbaren.
 
 3.
 
-Messanordnungen und Messmethoden richten sich nach der CISPR26-Publikation 16, Ziffer 21.
+Messanordnungen und Messmethoden richten sich nach der CISPR27-Publikation 16, Ziffer 21.
 
 Comité International Spécial des Perturbations Radioélectriques.
 
@@ -3420,8 +3417,8 @@ z = C1
 
 1.2
 
-Bei Nennspannungen über 1 kV sind jedoch in jedem Fall mindestens 0,10
-m Abstand einzuhalten.
+Bei Nennspannungen über 1 kV sind jedoch in jedem Fall mindestens
+0,10 m Abstand einzuhalten.
 
 2
 
@@ -3548,6 +3545,13 @@ oder gegenüber einem anderen Stromkreis handelt.
 Sonderfälle
 
 Für Gegenden mit besonderen klimatischen Bedingungen sind die Abstände entsprechend zu vergrössern.
+
+53
+
+734.31
+
+Energie
+
 Tabelle 2.4.1
 
 Spannungsunabhängige Direktabstände
@@ -3581,54 +3585,6 @@ Ph–Ph
 0,05
 
 0,09
-
-0,06
-
-Abstände bei kurzzeitiger Annäherung
-(z. B. bei Windauslenkung)
-C3
-
-40
-46
-60
-
-[kV]
-
-Massgebende Innerhalb
-desselben
-50-HzPrüfspannung Systems
-Ph–Ph
-Ph–E
-[m]
-[kVeff
-
-< 1
-3
-
-0,05
-0,06
-
-6
-
-0,09
-
-C4
-Zwischen
-verschiedenen
-Systemen
-Ph–Ph
-[m]
-
-0,05
-0,06
-
-53
-
-734.31
-
-Energie
-
-0,09
 0,12
 0,16
 0,22
@@ -3643,6 +3599,8 @@ Energie
 2,64
 2,90
 
+0,06
+0,09
 0,12
 0,17
 0,26
@@ -3656,6 +3614,13 @@ Energie
 3,37
 3,64
 
+Abstände bei kurzzeitiger Annäherung
+(z. B. bei Windauslenkung)
+C3
+
+40
+46
+60
 70
 75
 85
@@ -3683,7 +3648,26 @@ Energie
 1425
 1675
 
+[kV]
+
+Massgebende Innerhalb
+desselben
+50-HzPrüfspannung Systems
+Ph–Ph
+Ph–E
+[m]
+[kVeff
+
+< 1
+3
+
+0,05
+0,06
+
+6
+
 0,09
+
 10
 
 0,12
@@ -3738,6 +3722,16 @@ und
 2,09
 2,33
 
+C4
+Zwischen
+verschiedenen
+Systemen
+Ph–Ph
+[m]
+
+0,05
+0,06
+0,09
 0,12
 0,16
 0,18
@@ -3754,15 +3748,14 @@ und
 Die in Tabelle 2.4.1 angegebenen Abstände gelten für Höhen bis 1000 m über Meer,
 in grösseren Höhen sind sie linear um 14 Prozent pro 1000 m Höhenzunahme zu vergrössern.
 
-Faktor k bei einem Winddruck von 500 N/m2
-Diagramm 2.4.2
-
 54
 
 734.31
 
 Leitungsverordnung
 
+Faktor k bei einem Winddruck von 500 N/m2
+Diagramm 2.4.2
 Faktor k
 1
 0,95
@@ -3836,15 +3829,14 @@ Al, Ad
 
 : A < 185 mm2
 
-Faktor k bei einem Winddruck von 650 N/m2
-Diagramm 2.4.3
-
 55
 
 734.31
 
 Energie
 
+Faktor k bei einem Winddruck von 650 N/m2
+Diagramm 2.4.3
 Faktor k
 1
 0,95
@@ -3868,10 +3860,6 @@ Faktor k
 50
 
 60
-
-70
-
-80
 
 Systemwinkel β [°]
 –––––––
@@ -3918,19 +3906,23 @@ Al, Ad
 
 : A < 240 mm2
 
-Legende zu den Diagrammen 2.4.2 und 2.4.3 zur Bestimmung des Faktors k als
-Funktion des Systemwinkels β und des Ausschwingwinkels ϕ unter Windeinwirkung
-– Systemwinkel β:
-
 56
 
-Winkel eines Leiters zur Vertikalen durch den benachbarten Leiter
+70
+
+80
 
 90
 
 734.31
 
 Leitungsverordnung
+
+Legende zu den Diagrammen 2.4.2 und 2.4.3 zur Bestimmung des Faktors k als
+Funktion des Systemwinkels β und des Ausschwingwinkels ϕ unter Windeinwirkung
+– Systemwinkel β:
+
+Winkel eines Leiters zur Vertikalen durch den benachbarten Leiter
 
 β1
 
@@ -6776,7 +6768,7 @@ Abstand vom näher liegenden Überführungstragwerk
 
 Energie
 
-Anhang 1927
+Anhang 1928
 (Art. 124 und 133)
 
 Rohrleitungsanlagen
@@ -6882,7 +6874,7 @@ mit einer Rohrleitung
 Weist die Kabelleitung eine zusätzliche Isolation auf, so kann der Abstand auf 0,5 m
 Erdschicht reduziert werden. Vorbehalten bleibt Artikel 11 RLSV.
 
-27
+28
 
 84
 
