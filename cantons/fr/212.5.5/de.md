@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "212.5.5"
 title: "Gesetz über die fürsorgerische Freiheitsentziehung"
 lang: "de"
-version: "2003-07-01"
-source: "https://www.lexfind.ch/tolv/23792/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/23796/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5379"
 format: "pdf"
 ---
@@ -37,26 +37,30 @@ Massnahmen ohne Freiheitsentziehung
 1 Bevor die für Einweisungen in eine Anstalt oder die Zurückbehaltung in
 einer Anstalt zuständige Behörde (Einweisungsbehörde) einer Person die
 Freiheit entzieht oder ihr gegenüber eine andere Massnahme anordnet, hält
-sie sie dazu an, sich freiwillig der notwendigen Behandlung zu
-unterziehen.
+sie sie dazu an, sich freiwillig der notwendigen Behandlung zu unterziehen.
 2 Rechtfertigt
 das Bedürfnis nach persönlicher Fürsorge keine
 Freiheitsentziehung, so kann die Einweisungsbehörde je nach Umständen
 die betroffene Person verwarnen oder sie verpflichten, sich anderen
 Massnahmen, z.B. Verhaltensregeln oder ambulanten Behandlungen, zu
+unterziehen. Die Massnahme kann nur durch die Behörde, die sie
+angeordnet hat, wieder aufgehoben werden.
+
 1
 
 Fürsorgerische Freiheitsentziehung – G
 
 212.5.5
 
-unterziehen. Die Massnahme kann nur durch die Behörde, die sie
-angeordnet hat, wieder aufgehoben werden.
 3 Die vormundschaftlichen Massnahmen, die Sozialhilfemassnahmen sowie
+
 die Massnahmen nach der Gesetzgebung über den Kampf gegen Alkoholund Betäubungsmittelmissbrauch bleiben vorbehalten.
 Art. 3
+
 Persönliche Verbeiständung
+
 1 Die betroffene Person kann sich im Verfahren durch eine Person ihrer
+
 Wahl Beistand leisten lassen.
 2 Ab dem gerichtlichen Beurteilungsverfahren ist das Recht zur
 Beistandsleistung jedoch den zur Ausübung des Anwaltsberufes
@@ -66,7 +70,7 @@ handelt, ihr Präsident weist wenn nötig der betroffenen Person einen
 Anwalt als amtlichen Rechtsbeistand zu.
 Art. 4
 Unentgeltliche Rechtspflege
-1 Ist die betroffene Person mittellos, so entschädigt der Staat den frei
+die betroffene Person mittellos, so entschädigt der Staat den frei
 gewählten oder den amtlich bestellten Rechtsbeistand.
 2 Die unentgeltliche Rechtspflege wird, von Amtes wegen oder auf Gesuch
 hin, durch die Entscheidbehörde oder, wenn es sich um eine
@@ -76,6 +80,8 @@ Tagen ab Mitteilung des Entscheides mit Beschwerde bei der
 Vormundschaftskammer des Kantonsgerichts angefochten werden. Die
 Kammer kann ohne Verhandlung entscheiden.
 4 Der Staatsrat erlässt die notwendigen Ausführungsbestimmungen.
+1 Ist
+
 Art. 5
 
 Kosten
@@ -85,6 +91,16 @@ jedoch kein Kostenvorschuss verlangt werden.
 2 Ist die betroffene Person mittellos, so werden diese Kosten ganz oder
 teilweise vom Staat übernommen.
 3 Der Staatsrat erlässt die notwendigen Ausführungsbestimmungen.
+Art. 6
+
+b) der Einweisung
+
+1 Die
+
+Kosten der Einweisung und der anderen Massnahmen gehen zu
+Lasten der betroffenen Person.
+2 Ist die Person mittellos, so werden diese Kosten gemäss dem
+Sozialhilfegesetz vom Staat übernommen.
 
 2
 
@@ -92,12 +108,6 @@ Fürsorgerische Freiheitsentziehung – G
 
 212.5.5
 
-Art. 6
-b) der Einweisung
-1 Die Kosten der Einweisung und der anderen Massnahmen gehen zu
-Lasten der betroffenen Person.
-2 Ist die Person mittellos, so werden diese Kosten gemäss dem
-Sozialhilfegesetz vom Staat übernommen.
 2. KAPITEL
 Erstinstanzliche Behörde
 Art. 7
@@ -113,7 +123,9 @@ Arztes getroffen werden; einer der Ärzte muss Psychiater sein. Am
 Entscheid darf auch ein Arzt mitwirken, der in der Anstalt, in welche die
 Einweisung erfolgt, tätig ist.
 Art. 8
+
 b) Bei Gefahr im Verzug
+
 Liegt Gefahr im Verzug, so sind neben den Behörden nach Artikel 7
 folgende Behörden zuständig für die Anordnung der Einweisung :
 a) der Oberamtmann am Wohnsitz oder am Aufenthaltsort der betroffenen
@@ -121,16 +133,28 @@ Person;
 b) bei psychisch Kranken ein Arzt, der seinen Beruf in der Schweiz
 ausüben darf. Dieser Arzt darf nicht in der Anstalt, in welche die
 Einweisung erfolgt, tätig sein.
-
 Art. 9
+
 Vorbehalt der Zuständigkeit
+
 Vorbehalten bleibt die Zuständigkeit :
-a) der Aufsichtskommission im Bereich der fürsorgerischen
+a) der Aufsichtskommission
+im Bereich
+der fürsorgerischen
 Freiheitsentziehung (Aufsichtskommission) in den Fällen, in denen
 diese von Amtes wegen tätig wird;
 b) des Scheidungsrichters in den Fällen nach Artikel 315a ZGB;
 c) des Vormundes in den Fällen nach den Artikeln 405a Abs. 1 und 406
 Abs. 2 ZGB.
+Art. 10
+
+Für die Entlassung zuständige Behörden
+
+Ist die Einweisung in eine Anstalt oder die Zurückbehaltung in einer
+Anstalt durch das Friedensgericht oder die Aufsichtskommission
+angeordnet worden, so können nur diese Behörden über die Entlassung
+befinden. In den übrigen Fällen entscheidet die Anstaltsdirektion nach
+Anhören der Einweisungsbehörde über die Entlassung.
 
 3
 
@@ -138,13 +162,6 @@ Fürsorgerische Freiheitsentziehung – G
 
 212.5.5
 
-Art. 10
-Für die Entlassung zuständige Behörden
-Ist die Einweisung in eine Anstalt oder die Zurückbehaltung in einer
-Anstalt durch das Friedensgericht oder die Aufsichtskommission
-angeordnet worden, so können nur diese Behörden über die Entlassung
-befinden. In den übrigen Fällen entscheidet die Anstaltsdirektion nach
-Anhören der Einweisungsbehörde über die Entlassung.
 3. KAPITEL
 Erstinstanzliches Verfahren
 Art. 11
@@ -162,11 +179,8 @@ anhören und ein medizinisches Gutachten anordnen; es kann diese Person
 nach Einholen einer ärztlichen Stellungnahme für das Erstellen des
 Gutachtens in eine Anstalt einweisen.
 Art. 12
-
 b) Entscheid
-
 1 Bevor die zuständige Behörde entscheidet, hört sie die betroffene Person
-
 mündlich an, soweit es deren Gesundheitszustand erlaubt. Erlaubt es der
 Gesundheitszustand nicht, so wird die Person angehört, die der betroffenen
 Person Beistand leistet oder sie vertritt.
@@ -176,40 +190,38 @@ Entscheid sofort oder, ausnahmsweise, innert fünf Tagen.
 des Richters enthält, wird der betroffenen Person innert zehn Tagen
 schriftlich zugestellt. Der in den Fällen nach Artikel 7 Abs. 2 von Ärzten
 getroffene Entscheid wird durch den verfahrensleitenden Arzt zugestellt.
-Nötigenfalls erläutert die Behörde mündlich die Gründe für ihren
-Entscheid und teilt diesen einer der betroffenen Person nahestehenden
-Person mit.
-4 Der Entscheid über die Einweisung oder Zurückbehaltung in einer
-Anstalt sowie der Entscheid über die Entlassung oder die Abweisung eines
-4
-
-212.5.5
-
-Fürsorgerische Freiheitsentziehung – G
-
-Entlassungsgesuchs
+Nötigenfalls erläutert die Behörde mündlich die Gründe für ihren Entscheid
+und teilt diesen einer der betroffenen Person nahestehenden Person mit.
+4 Der Entscheid über die Einweisung oder Zurückbehaltung in einer Anstalt
+sowie der Entscheid über die Entlassung oder die Abweisung eines
+Entlassungsgesuchs werden unverzüglich der Aufsichtskommission
 mitgeteilt.
-
-werden
-
-unverzüglich
-
-der
-
-Aufsichtskommission
-
 Art. 13
+
 c) Hilfe der Polizeigewalt
-1 Kann ein Entscheid zur Freiheitsentziehung nur unter Anwendung
+
+1
+
+Kann ein Entscheid zur Freiheitsentziehung nur unter Anwendung
 körperlichen Zwangs vollstreckt werden, so kann die Einweisungsbehörde
 oder, wenn es sich um eine Kollegialbehörde handelt, ihr Präsident den
 Polizeieinsatz anfordern. Der Friedensrichter, der Vormund und der Arzt
 fordern diese Hilfe jedoch über den Oberamtmann an.
-2 Die Behörde, die die Polizei angefordert hat, muss beim Einsatz
-anwesend sein, sofern nicht ausserordentliche Umstände vorliegen.
+4
+
+Fürsorgerische Freiheitsentziehung – G
+
+212.5.5
+
+2 Die Behörde, die die Polizei angefordert hat, muss beim Einsatz anwesend
+
+sein, sofern nicht ausserordentliche Umstände vorliegen.
 Art. 14
+
 Bei Gefahr im Verzug
+
 1 Liegt Gefahr im Verzug, so wendet die zuständige Behörde die Artikel
+
 11–13 sinngemäss an. Sie eröffnet jedoch ihren Entscheid unverzüglich
 schriftlich, unter Hinweis auf das Recht zur Anrufung des Richters. Wenn
 die Umstände es verlangen, kann sie ihren Entscheid mündlich mitteilen;
@@ -218,12 +230,14 @@ dieser ist jedoch innert 24 Stunden schriftlich zu bestätigen.
 höchstens fünfzehn Tagen gültig. Nach dieser Dauer muss der Betroffene
 entlassen werden, es sei denn, er habe schriftlich einer freiwilligen
 Weiterbehandlung zugestimmt, ein ordentliches Verfahren sei eingeleitet
-worden oder einem eingereichten Begehren um gerichtliche Beurteilung
-sei die aufschiebende Wirkung nicht erteilt worden.
+worden oder einem eingereichten Begehren um gerichtliche Beurteilung sei
+die aufschiebende Wirkung nicht erteilt worden.
 3 Entscheide über dringliche Einweisungen müssen unverzüglich dem
 Friedensgericht und der Aufsichtskommission mitgeteilt werden.
 Art. 15
+
 Andere Massnahmen
+
 Für die Massnahmen nach den Artikeln 2 Abs. 2, 24 Abs. 4 und 26 sowie
 für die Anordnung eines medizinischen Gutachtens und die Einweisung in
 eine Anstalt für das Erstellen eines solchen Gutachtens ist das gleiche
@@ -231,39 +245,45 @@ Verfahren wie für die Freiheitsentziehung anwendbar.
 4. KAPITEL
 Aufsicht und gerichtliche Beurteilung
 Art. 16
+
 Grundsätze
-1 Die Aufsichtskommission übt die Aufsicht aus und nimmt die
-gerichtliche Beurteilung in erster Instanz vor. Der Artikel 85bis des
+
+1 Die Aufsichtskommission übt die Aufsicht aus und nimmt die gerichtliche
+
+Beurteilung in erster Instanz vor. Der Artikel 85bis des Einführungsgesetzes
+vom 22. November 1911 zum Schweizerischen Zivilgesetzbuch für den
+Kanton Freiburg bleibt vorbehalten.
+2 Die gerichtliche Beurteilung in zweiter Instanz wird durch die
+Vormundschaftskammer des Kantonsgerichts vorgenommen.
+Art. 17
+Aufsichtskommission
+1 Die Aufsichtskommission setzt sich zusammen aus einem Präsidenten, der
+Richter sein muss, und vier Beisitzern. Ein Beisitzer muss von Beruf
+Psychiater, einer Sozialarbeiter, einer Arzt mit Erfahrung in der
+Behandlung von alkoholkranken oder drogenabhängigen Personen und
+einer Vertreter einer Vereinigung zur Wahrung der Patientenrechte sein.
 5
 
 Fürsorgerische Freiheitsentziehung – G
 
 212.5.5
 
-Einführungsgesetzes vom 22. November 1911 zum Schweizerischen
-Zivilgesetzbuch für den Kanton Freiburg bleibt vorbehalten.
-2 Die gerichtliche Beurteilung in zweiter Instanz wird durch die
-Vormundschaftskammer des Kantonsgerichts vorgenommen.
-Art. 17
-Aufsichtskommission
-1 Die Aufsichtskommission setzt sich zusammen aus einem Präsidenten,
-der Richter sein muss, und vier Beisitzern. Ein Beisitzer muss von Beruf
-Psychiater, einer Sozialarbeiter, einer Arzt mit Erfahrung in der
-Behandlung von alkoholkranken oder drogenabhängigen Personen und
-einer Vertreter einer Vereinigung zur Wahrung der Patientenrechte sein.
 Die Mitglieder der Kommission haben einen, der Präsident hat zwei
 Stellvertreter.
 2 Die Aufsichtskommission tagt in der Regel zu dritt. Der Präsident
-entscheidet über die Zusammensetzung der Kommission je nach der Art
-des anstehenden Falles.
-3 Die Mitglieder der Aufsichtskommission werden vom Wahlkollegium
-einzeln für fünf Jahre ernannt. Ihre Auswahl ist so zu treffen, dass die
-Kommission Fälle in den beiden Amtssprachen behandeln kann.
+entscheidet über die Zusammensetzung der Kommission je nach der Art des
+anstehenden Falles.
+3 Die Mitglieder der Aufsichtskommission werden so ausgewählt, dass die
+Kommission Fälle in beiden Amtssprachen behandeln kann.
 4 Die Kommission hat ihren Sitz in Freiburg; ihr steht die
 Gerichtsschreiberei des Bezirksgerichts Saane zur Verfügung.
 Art. 18
+
 Aufsicht über Einweisungen und Massnahmen
-1 Die Aufsichtskommission übt die allgemeine Aufsicht über die
+
+1
+
+Die Aufsichtskommission übt die allgemeine Aufsicht über die
 angeordneten Einweisungen und Massnahmen aus. Zu diesem Zweck hat
 sie namentlich folgende Befugnisse :
 a) Sie erlässt von Amtes wegen oder auf Begehren zuhanden der
@@ -278,16 +298,7 @@ d) Sie kann jederzeit die Anstalten besuchen und dort Kontrollen
 durchführen. Falls erforderlich, informiert sie die Kommission für die
 Aufsicht über die Berufe des Gesundheitswesens und die Wahrung der
 Patientenrechte über ihre Feststellungen .
-
-6
-
-Fürsorgerische Freiheitsentziehung – G
-
-212.5.5
-
-2
-
-Wenn sie es für nötig erachtet, kann sie die Einweisung, die
+2 Wenn sie es für nötig erachtet, kann sie die Einweisung, die
 Zurückbehaltung, den Ortswechsel oder die Entlassung einer Person nach
 den Bestimmungen über die fürsorgerische Freiheitsentziehung anordnen.
 Art. 19
@@ -301,6 +312,13 @@ Gegenstand eines Begehrens um gerichtliche Beurteilung durch die
 Aufsichtskommission sein.
 2 Die Massnahmen nach den Artikeln 2 Abs. 2, 24 Abs. 4 und 26 sowie die
 Anordnung eines medizinischen Gutachtens und die Einweisung in eine
+
+6
+
+Fürsorgerische Freiheitsentziehung – G
+
+212.5.5
+
 Anstalt für das Erstellen eines solchen Gutachtens können ebenfalls
 Gegenstand einer Beurteilung sein.
 3 Hat die Aufsichtskommission in einem konkreten Fall einer Behörde
@@ -314,34 +332,35 @@ Art. 20
 
 b) Verfahren
 1. Devolutiveffekt und aufschiebende Wirkung
-1 Wird ein Begehren um gerichtliche Beurteilung eingereicht, so werden
-die Akten sofort der Aufsichtskommission übermittelt.
+1 Wird ein Begehren um gerichtliche Beurteilung eingereicht, so werden die
+Akten sofort der Aufsichtskommission übermittelt.
 2 Die Einweisungsbehörde oder, wenn es sich um eine Kollegialbehörde
 handelt, ihr Präsident sowie der Präsident der richterlichen Behörde sind
 zuständig, um dem Begehren um gerichtliche Beurteilung aufschiebende
 Wirkung zu erteilen.
 Art. 21
+
 2. Beweisverfahren
+
 1 Die Aufsichtskommission hört die betroffene Person mündlich an und
+
 ordnet die Erhebung der ihr notwendig erscheinenden Beweise an.
-2 Die Aufsichtskommission oder ihr Präsident kann ein medizinisches
+Die Aufsichtskommission oder ihr Präsident kann ein medizinisches
 Gutachten anordnen und die betroffene Person zum Zwecke der Erstellung
 des Gutachtens in eine Anstalt einweisen. Gegen einen solchen Entscheid
 kann bei der Vormundschaftskammer des Kantonsgerichts innert zehn
-
-7
-
-Fürsorgerische Freiheitsentziehung – G
-
-212.5.5
-
 Tagen ab Zustellung des Entscheides gesondert Beschwerde eingereicht
 werden.
 3 Die betroffene Person sowie diejenige Person, die die gerichtliche
 Beurteilung verlangt hat, können ihre Gründe mündlich vortragen.
+2
+
 Art. 22
+
 3. Entscheid
+
 1
+
 Die Aufsichtskommission trifft ihren Entscheid sofort oder,
 ausnahmsweise, innert fünf Tagen. Der Artikel 12 Abs. 3, 1. Satz, und 4
 gilt sinngemäss.
@@ -354,6 +373,12 @@ c) Beschwerde
 1 Die Entscheide der Aufsichtskommission können mit Beschwerde bei der
 
 Vormundschaftskammer des Kantonsgerichts angefochten werden.
+7
+
+Fürsorgerische Freiheitsentziehung – G
+
+212.5.5
+
 2 Die Beschwerde ist innert zehn Tagen ab Zustellung des Entscheides bei
 
 der Vormundschaftskammer des Kantonsgerichts einzureichen. Das
@@ -364,54 +389,66 @@ durch die Behörde erster Instanz ausgeführt.
 5. KAPITEL
 Entlassung aus der Anstalt oder Aufhebung der Massnahme
 Art. 24
+
 Grundsätze
-Die Einweisungsbehörde und die Anstaltsdirektion überprüfen
-periodisch, ob aufgrund des Zustands der Person deren Verbleib in der
-Anstalt oder die angeordnete Massnahme weiterhin notwendig ist. Die in
-Artikel 14 Abs. 2, 2. Satz, vorgesehene Entlassung von Amtes wegen
-bleibt vorbehalten.
+
+1 Die Einweisungsbehörde und die Anstaltsdirektion überprüfen periodisch,
+
+ob aufgrund des Zustands der Person deren Verbleib in der Anstalt oder die
+angeordnete Massnahme weiterhin notwendig ist. Die in Artikel 14 Abs. 2,
+2. Satz, vorgesehene Entlassung von Amtes wegen bleibt vorbehalten.
 2 Kann die Einweisungsbehörde oder die Anstaltsdirektion die Entlassung
 nicht selber anordnen, so richtet sie einen entsprechenden Vorschlag an die
 für die Entlassung zuständige Behörde.
 3 Die Entlassung aus der Anstalt oder die Aufhebung der angeordneten
 Massnahme kann von der betroffenen Person oder von einer ihr
 nahestehenden Person beantragt werden.
-1
-
-8
-
-Fürsorgerische Freiheitsentziehung – G
-
-212.5.5
-
 4 Die für die Entlassung zuständige Behörde kann die bedingte Entlassung
-
 anordnen, indem sie diese von der Befolgung medizinischer Massnahmen,
 von Verhaltensvorschriften oder einer Spital-Nachkontrolle abhängig
 macht.
 Art. 25
+
 Berichte
-1 Die Anstaltsdirektion erstattet der Einweisungsbehörde periodisch
+
+1
+
+Die Anstaltsdirektion erstattet der Einweisungsbehörde periodisch
 Bericht; diese bestimmt, in welchen zeitlichen Abständen die Berichte zu
 erfolgen haben.
 2 Die Anstaltsdirektion informiert die Einweisungsbehörde unverzüglich
 über jede namhafte Änderung aus medizinischer Sicht, über die besonderen
 Vorkommnisse wie auch über die Entlassung der betroffenen Person.
 Art. 26
+
 Urlaub
+
 Erlaubt es der Zustand der eingewiesenen Person, so kann die
 Anstaltsdirektion ihr Urlaub gewähren; sie setzt dessen Dauer und
 Modalitäten in Zusammenarbeit mit den der betroffenen Person nahe
 stehenden Personen fest.
+
+8
+
+Fürsorgerische Freiheitsentziehung – G
+
 Art. 27
+
+212.5.5
+
 Medizinische Behandlung
+
 Die medizinische Behandlung der eingewiesenen Person wird durch die
 Bestimmungen der entsprechenden kantonalen Gesetzgebung geregelt.
 6. KAPITEL
 Schlussbestimmungen
 Art. 28
+
 Übergangsbestimmungen
-1 Die bei Inkrafttreten dieses Gesetzes vor der Vormundschaftskammer
+
+1 Die
+
+bei Inkrafttreten dieses Gesetzes vor der Vormundschaftskammer
 eines Bezirksgerichts hängigen Begehren um gerichtliche Beurteilung
 bleiben in deren Zuständigkeit.
 2 Die in dringlichen Fällen durch die Friedensrichter eröffneten und bei
@@ -424,12 +461,6 @@ a) Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 Das Einführungsgesetz vom 22. November 1911 zum Schweizerischen
 Zivilgesetzbuch für den Kanton Freiburg (SGF 210.1) wird wie folgt
 geändert:
-9
-
-Fürsorgerische Freiheitsentziehung – G
-
-212.5.5
-
 ...
 Art. 30
 b) Organisation des Vormundschaftswesens
@@ -451,18 +482,31 @@ d) Spitäler
 Das Spitalgesetz vom 23. Februar 1984 (SGF 822.0.1) wird wie folgt
 geändert:
 ...
+
+9
+
+Fürsorgerische Freiheitsentziehung – G
+
 Art. 33
+
+212.5.5
+
 e) Kantonsspital
+
 Das Organisationsgesetz des Kantonsspitals vom 16. Mai 1929 (SGF
 822.1.1) wird wie folgt geändert :
 ...
 Art. 34
+
 f) Psychiatrisches Spital Marsens
+
 Das Organisationsgesetz vom 6. Mai 1965 des psychiatrischen Spitals
 Marsens (SGF 822.2.1) wird wie folgt geändert:
 ...
 Art. 35
+
 Vollzug und Inkrafttreten
+
 Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er
 bestimmt den Zeitpunkt des Inkrafttretens. 1)
 1) Datum des Inkrafttretens: 1. Januar 2000 (StRB 23.3.1999).
@@ -472,10 +516,5 @@ bestimmt den Zeitpunkt des Inkrafttretens. 1)
 Genehmigung
 Dieses Gesetz ist am 1.3.1999 vom Eidgenössischen Justiz- und
 Polizeidepartement genehmigt worden.
+
 10
-
-Fürsorgerische Freiheitsentziehung – G
-
-212.5.5
-
-11
