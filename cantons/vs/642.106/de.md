@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "642.106"
 title: "Beschluss über den ratenweisen Bezug der Kantons- und Gemeindesteuern"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/95369/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/95370/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18870"
 format: "pdf"
 ---
@@ -16,6 +16,7 @@ Beschluss
 über den ratenweisen Bezug der Kantons- und
 Gemeindesteuern
 vom 26. August 1992
+______________________________________________________________
 
 Der Staatsrat des Kantons Wallis
 eingesehen die Artikel 161, 163 und 164 des Steuergesetzes vom 10. März
@@ -79,12 +80,16 @@ Art. 8
 Zuviel einverlangte Beträge werden, nach Eröffnung der Schlussabrechnung,
 mit einem ab Zahlungsdatum berechneten Vergütungszins zurückerstattet. Der
 Zinssatz entspricht demjenigen des Verzugszinses.
-Art. 91
+Art. 91,3
 1
-Die Verrechnungssteuer des Vorjahres wird auf die erste Rate und ein allfälliger Überschuss auf die nachfolgenden Raten übertragen.
+Auf den Raten der Kantonssteuer der natürlichen Personen wird eine Verrechnungssteuer angenommen, die mit der erste Rate und ein allfälliger Überschuss mit den nachfolgenden Raten verrechnet wird.
 2
-Berechnungsgrundlage bilden 80 Prozent der zurückerstatteten Verrechnungssteuer, unter Ausschluss der ausserordentlichen Einkünfte belastenden
-Steuer. Es wird auf die vorangehenden 100 Franken abgerundet.
+Die ermittelte Verrechnungssteuer wird auf 80 Prozent der letzten, zurückerstatteten Verrechnungssteuer festgesetzt, unter Ausschluss der ausserordentlichen Einkünfte belastenden Steuer.
+3
+Die definitive Anrechnung der Verrechnungssteuer erfolgt bei der Schlussabrechnung.
+4
+Ergibt sich nach Anrechnung der Kantonssteuer und der Rückstände ein
+Überschuss der Verrechnungssteuer, wird dieser zurückerstattet.
 Art. 10
 Der Gemeinderat kann über den Bezug der Steuern in Raten entscheiden.
 
@@ -95,22 +100,29 @@ So beschlossen im Staatsrat zu Sitten, den 26. August 1992.
 Der Präsident des Staatsrates: Hans Wyer
 Der Staatskanzler: Henri v. Roten
 Titel und Änderungen
+B über den ratenweisen Bezug der Kantons- und
+Gemeindesteuern vom 26. August 1992
+1
+Änderung vom 18. Dezember 2002: n.W .: Art. 5,
+9
+2
+Änderung vom 15. Januar 2003: n.W.: Art. 2
+3
+Änderung vom 20. Februar 2008: n.W.: Art. 9
+a.: aufgehoben; n.: neu; n. W.: neuer Wortlaut
 
 Publikation
 
-B über den ratenweisen Bezug der Kantons- und
-Gemeindesteuern vom 26. August 1992
-GS/VS 1992, 375
-1
-Änderung vom 18. Dezember 2002: n.W.: Art. 5,
-9
-Abl. Nr. 2/2003
-2
-Änderung vom 15. Januar 2003: n.W.: Art. 2
-Abl. Nr. 5/2003
-a.: aufgehoben; n.: neu; n. W.: neuer Wortlaut
-
 In Kraft
+
+GS/VS 1992, 375
+
 1.1.1993
+
+GS/VS 2003, 239
+GS/VS 2003, 247
+Abl. Nr. 22/2008
+
 1.1.2003
 1.1.2003
+1.1.2008
