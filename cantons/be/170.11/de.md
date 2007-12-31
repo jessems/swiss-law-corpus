@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.11"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/122810/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/122830/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22123"
 format: "pdf"
 ---
@@ -56,16 +56,20 @@ die Gemeindeverbände,
 
 h
 
-die Unterabteilungen und
+die Unterabteilungen,
 
 i
 
-die Schwellenkorporationen.
+die Schwellenkorporationen und
 
-2 Sie sind öffentlichrechtliche Körperschaften mit eigener Rechtspersönlichkeit.
+k
+
+die Regionalkonferenzen. [Eingefügt am 17. 6. 2007]
+
+2 Sie sind öffentlich-rechtliche Körperschaften mit eigener Rechtspersönlichkeit. [Fassung vom 17. 6. 2007]
 3 Die allgemeinen Bestimmungen dieses Gesetzes gelten unter Vorbehalt besonderer Vorschriften
 
-sinngemäss für alle gemeinderechtlichen Körperschaften.
+sinngemäss für die in Absatz 1 Buchstaben a bis i aufgeführten Körperschaften. [Fassung vom 17. 6. 2007]
 Art. 3
 Autonomie
 1 Die Autonomie der Gemeinden ist gewährleistet. Ihr Umfang wird durch das kantonale und
@@ -84,7 +88,6 @@ Gemeinden sind anzuhören. [Fassung vom 23. 6. 2004]
 4 Der Kanton fördert die Zusammenlegung von Gemeinden. Er kann dazu insbesondere finanzielle Mittel
 
 einsetzen.
-
 2. Zusammenarbeit der Gemeinden
 Art. 5
 Grundsatz der Freiwilligkeit
@@ -130,7 +133,7 @@ Vertragsverhältnis,
 
 c
 
-öffentlichrechtliches Unternehmen (Anstalt) oder
+öffentlich-rechtliches [Fassung vom 17. 6. 2007] Unternehmen (Anstalt) oder
 
 d
 
@@ -165,8 +168,8 @@ die Grundzüge der Organisation sowie die Art und den Umfang der eingesetzten Mi
 3. Organe
 3.1 Begriff und Zuständigkeiten
 Art. 9
-Organisationshoheit
 
+Organisationshoheit
 Im Rahmen des übergeordneten Rechts steht den Gemeinden die Organisationshoheit zu.
 Art. 10
 Organe
@@ -237,6 +240,7 @@ Initiative
 
 mit einer Initiative den Erlass, die Änderung oder die Aufhebung von Reglementen oder Beschlüssen
 verlangen, die in der Zuständigkeit der Stimmberechtigten oder des Gemeindeparlamentes liegen.
+
 2 Das Organisationsreglement kann bestimmt umschriebene weitere Gegenstände, welche in die
 
 Zuständigkeit eines andern als in Absatz 1 genannten Organs fallen, dem Initiativrecht unterstellen.
@@ -1395,7 +1399,7 @@ Art. 123
 Begriff
 1 Unterabteilungen sind innerhalb einer Einwohnergemeinde oder einer gemischten Gemeinde
 
-bestehende öffentlichrechtliche Gebietskörperschaften.
+bestehende öffentlich-rechtliche [Fassung vom 17. 6. 2007] Gebietskörperschaften.
 2 Sie sind im Organisationsreglement der Gesamtgemeinde als solche anerkannt und abgegrenzt.
 3 Das Organisationsreglement überträgt den Unterabteilungen bestimmte dauernde Gemeindeaufgaben
 
@@ -1471,8 +1475,8 @@ Schuldenüberschuss.
 6. Gemeindeverbände
 Art. 130
 Begriff
-Gemeindeverbände sind aus zwei oder mehreren Gemeinden bestehende öffentlichrechtliche
-Körperschaften zur Erfüllung einer oder mehrerer Gemeinde- oder Regionalaufgaben.
+Gemeindeverbände sind aus zwei oder mehreren Gemeinden bestehende öffentlich-rechtliche [Fassung
+vom 17. 6. 2007] Körperschaften zur Erfüllung einer oder mehrerer Gemeinde- oder Regionalaufgaben.
 Art. 131
 Rechtliche Stellung
 1 Die Gemeindeverbände übernehmen im Umfang der ihnen übertragenen Aufgaben die Rechte und
@@ -1545,8 +1549,432 @@ unterstehen diesem Gesetz, soweit nicht die Wasserbaugesetzgebung abweichende Vo
 2 Die zuständige kantonale Stelle führt namentlich die Aufsicht über Organisation und Finanzverwaltung
 
 der Schwellenkorporationen.
-8. Übergangs- und Schlussbestimmungen
-Art. 137
+8. Regionalkonferenzen [Eingefügt am 17. 6. 2007]
+Art. 137 [Fassung vom 17. 6. 2007]
+Zweck, Aufgaben, Beschlüsse
+1 Regionalkonferenzen dienen der wirkungsvollen Erfüllung der Aufgaben der beteiligten Gemeinden.
+2 Sie nehmen die ihnen vom Kanton und von den Gemeinden übertragenen Aufgaben wahr.
+3 Die Beschlüsse der Regionalkonferenzen sind verbindlich.
+
+Art. 138 [Fassung vom 17. 6. 2007]
+Bildung und Auflösung
+
+1 Eine Regionalkonferenz entsteht durch Beschluss der Gemeinden und der Stimmberechtigten.
+2 Der Regierungsrat ordnet eine regionale Volksabstimmung über die Bildung einer Regionalkonferenz
+
+an, wenn mehrere Gemeinden es verlangen. Er entscheidet endgültig über die Durchführung der
+Abstimmung.
+3 Über ihre Auflösung befindet die Regionalkonferenz in einer von ihr angeordneten regionalen
+
+Volksabstimmung.
+4 Bildung und Auflösung einer Regionalkonferenz bedürfen der Zustimmung der Mehrheit der
+
+Stimmenden und der Mehrheit der Gemeinden.
+5 Auf das Abstimmungsverfahren finden die Bestimmungen der Gesetzgebung über die politischen
+
+Rechte sinngemäss Anwendung. Stimmberechtigt sind die im betreffenden Gebiet wohnhaften, in
+kantonalen Angelegenheiten stimmberechtigten Personen.
+Art. 139 [Fassung vom 17. 6. 2007]
+Gebiet
+1 Der Regierungsrat legt durch Verordnung das jeweilige Gebiet der Regionalkonferenzen fest. Er hört die
+
+Gemeinden vorher an.
+2 Eine Regionalkonferenz umfasst alle Gemeinden des betreffenden Gebiets. Vorbehalten bleiben
+
+abweichende Regelungen in der besonderen Gesetzgebung.
+3 Der Regierungsrat bezeichnet die Gemeinden, die gleichzeitig zwei benachbarten Regionalkonferenzen
+
+als Mitglied angehören können (Doppelmitgliedschaft).
+Art. 140 [Fassung vom 17. 6. 2007]
+Grenzüberschreitende Zusammenarbeit und Beizug Dritter
+1 Der Regierungsrat regelt die Mitgliedschaft von ausserkantonalen Gemeinden in den bernischen
+
+Regionalkonferenzen und die Mitgliedschaft von bernischen Gemeinden in entsprechenden
+ausserkantonalen Organisationen durch Vertrag mit den betreffenden Kantonen.
+2 Für die Behandlung von überregionalen Angelegenheiten können die Regionalkonferenzen die
+
+benachbarten Regionalkonferenzen oder einzelne Nachbargemeinden beiziehen oder konsultieren. Die
+Beigezogenen oder Konsultierten haben kein Stimmrecht.
+Art. 141 [Fassung vom 17. 6. 2007]
+Aufgaben
+1. Obligatorische Aufgaben
+1 Die Regionalkonferenzen nehmen nach Massgabe der besonderen Gesetzgebung insbesondere die
+
+folgenden obligatorischen Aufgaben wahr:
+a
+
+die regionale Richt-, Gesamtverkehrs- und Siedlungsplanung sowie deren gegenseitige
+Abstimmung,
+
+b
+
+die regionale Kulturförderung und
+
+c
+
+die Erfüllung der regionalen Aufgaben nach den Vorgaben der Gesetzgebung über die
+Regionalpolitik.
+
+2 Durch Gesetz können den Regionalkonferenzen weitere obligatorische Aufgaben übertragen werden.
+
+Art. 142 [Fassung vom 17. 6. 2007]
+2. Weitere Aufgaben
+1 Die Gemeinden können den Regionalkonferenzen weitere Aufgaben aus ihrem Zuständigkeitsbereich
+
+übertragen.
+2 Die Regionalkonferenzen regeln die Voraussetzungen für die Aufgabenübertragung, die Erfüllung dieser
+
+Aufgaben, den Beitritt weiterer Gemeinden sowie den Austritt von Gemeinden durch Reglement.
+3 Die Übertragung von Aufgaben durch die Gemeinden erfolgt mit deren Zustimmung zum
+
+entsprechenden Reglement. Sie verpflichtet ausschliesslich die zustimmenden Gemeinden.
+4 Das Reglement bezeichnet die Gegenstände, die der fakultativen Volksabstimmung unterliegen.
+
+Art. 143 [Eingefügt am 17. 6. 2007]
+
+Teilkonferenzen
+1 Innerhalb einer Regionalkonferenz können Teilkonferenzen gebildet werden.
+2 Die besondere Gesetzgebung kann bestimmen, dass einer Teilkonferenz Gemeinden aus dem
+
+benachbarten Gebiet angehören (erweiterte Teilkonferenz).
+3 Sofern es die besondere Gesetzgebung vorsieht, können einer Teilkonferenz im Geschäftsreglement
+
+obligatorische Aufgaben zur Erfüllung zugewiesen werden.
+4 Einer Teilkonferenz gehören die Gemeinden an, die der Übertragung der betreffenden Aufgaben
+
+zugestimmt haben oder die zur Erfüllung der betreffenden obligatorischen Aufgaben verpflichtet sind.
+5 Die Bestimmungen für die Regionalkonferenzen gelten für Teilkonferenzen sinngemäss.
+
+Art. 144 [Eingefügt am 17. 6. 2007]
+Organisation
+1 Die Organe einer Regionalkonferenz sind
+
+a
+
+die Stimmberechtigten,
+
+b
+
+die Gemeinden,
+
+c
+
+die Regionalversammlung,
+
+d
+
+die Geschäftsleitung,
+
+e
+
+die Geschäftsstelle,
+
+f
+
+das Kontrollorgan und
+
+g
+
+die Kommissionen, soweit sie entscheidbefugt sind.
+
+2 Die Regionalversammlung bezeichnet eine Präsidentin oder einen Präsidenten. Die übrigen Mitglieder
+
+der Geschäftsleitung werden aus der Mitte der Regionalversammlung bestellt.
+3 In der Regionalkonferenz Biel/Bienne-Seeland-Jura bernois werden die Verhandlungen auf Deutsch
+
+(Mundart oder Standardsprache) und auf Französisch geführt und in die jeweils andere Sprache übersetzt.
+Die Verhandlungsunterlagen sind in beiden Sprachen vorzulegen.
+4 Der Regierungsrat erlässt ein Geschäftsreglement durch Verordnung. Die Regionalkonferenzen können
+
+davon abweichende Regelungen erlassen, soweit die Verordnung dafür Raum lässt. Die Regelungen der
+Regionalkonferenzen unterliegen der Genehmigung durch die zuständige kantonale Stelle.
+Art. 145 [Eingefügt am 17. 6. 2007]
+Regionalversammlung
+1. Zusammensetzung, Weisungsrecht
+1 In der Regionalversammlung nehmen die Gemeinderatspräsidentinnen und die
+
+Gemeinderatspräsidenten Einsitz. Im Verhinderungsfall werden sie durch ein anderes dafür auf Dauer
+bezeichnetes Mitglied des Gemeinderats vertreten.
+2 Der Gemeinderat kann der Gemeindevertreterin oder dem Gemeindevertreter in der
+
+Regionalversammlung verbindliche Weisungen erteilen.
+Art. 146 [Eingefügt am 17. 6. 2007]
+2. Zuständigkeiten
+1 Die Regionalversammlung ist abschliessend zuständig für
+
+a
+
+die in der besonderen Gesetzgebung bezeichneten Gegenstände,
+
+b
+
+die Genehmigung des Voranschlags, der Jahresrechnung und der Verpflichtungskredite,
+
+c
+
+die Wahl der Geschäftsleitung, der Kommissionen und des Kontrollorgans,
+
+d
+
+die Einsetzung der Geschäftsstelle, sofern das Geschäftsreglement keine abweichende
+Regelung enthält.
+
+2 Sie ist unter Vorbehalt der fakultativen Volksabstimmung (Art. 150) zuständig für
+
+a
+
+die in der besonderen Gesetzgebung bezeichneten Gegenstände,
+
+b
+
+die Änderung und die Aufhebung der Reglemente zur Erfüllung von weiteren Aufgaben der
+Regionalkonferenz, sofern die betreffenden Reglemente diese Zuständigkeit nicht der
+obligatorischen Abstimmung unterstellen, und
+
+c
+
+den Erlass und die Änderung des Geschäftsreglements (Art. 144 Abs. 4).
+
+3 Die Regionalversammlung beschliesst, soweit nach den Vorschriften des Bundes, des Kantons oder der
+
+Regionalkonferenz nicht ein anderes Organ zuständig ist.
+Art. 147 [Eingefügt am 17. 6. 2007]
+Kommissionen
+1 Die Regionalversammlung kann Kommissionen einsetzen.
+2 Sie bestimmt Aufgaben, Zuständigkeit, Organisation und Zusammensetzung der Kommissionen.
+
+Vorbehalten bleiben die Bestimmungen der besonderen Gesetzgebung.
+3 Die Übertragung von Entscheidbefugnissen an die Kommissionen bedarf einer Grundlage im
+
+Geschäftsreglement.
+4 Kommissionen können bei Bedarf Ausschüsse (Subkommissionen) einsetzen und Dritte (Vertretungen
+
+des Kantons und der Nachbarregionen, Sachverständige usw.) beiziehen. Die Beigezogenen haben kein
+Stimmrecht.
+Art. 148 [Eingefügt am 17. 6. 2007]
+Beschlussfassung und Stimmkraft
+1 Die Regionalversammlung ist beschlussfähig, wenn die Mehrheit der Stimmen vertreten ist.
+2 Bei Abstimmungen entscheidet die Mehrheit der vertretenen Stimmen. Vorbehalten bleibt Absatz 4. Das
+
+Verfahren bei Wahlen wird im Geschäftsreglement geregelt.
+3 Die Stimmkraft der Gemeinden bei Wahlen und Abstimmungen wird wie folgt festgelegt:
+
+Gemeindegrösse (Anzahl Einwohnerinnen und
+Einwohner)
+
+Stimmkraft
+
+bis 1000 Einwohnerinnen und Einwohner
+
+1 Stimme
+
+pro weitere 3000 Einwohnerinnen und Einwohner 1 Stimme
+oder einen Bruchteil davon zusätzlich
+4 Für die Beschlussfassung in der Regionalversammlung der Regionalkonferenz Biel/Bienne-Seeland-
+
+Jura bernois gilt Folgendes:
+a
+
+Vereinigen Beschlüsse der Regionalversammlung über Angelegenheiten, die den Berner Jura
+hauptsächlich betreffen, nicht die Mehrheit der abgegebenen Stimmen der Gemeinden des
+Berner Juras auf sich, kann verlangt werden, dass eine andere Lösung zur Abstimmung gebracht
+wird.
+
+b
+
+Um von diesem Mitwirkungsrecht Gebrauch zu machen, müssen mindestens zehn Gemeinden
+des Berner Juras vor der Abstimmung eine gesonderte Auszählung der Stimmen verlangen.
+
+c
+
+Bei der erneuten Abstimmung entscheidet die Mehrheit der vertretenen Stimmen.
+
+Art. 149 [Eingefügt am 17. 6. 2007]
+Regionale Volksabstimmung
+1 Gegenstand einer regionalen Volksabstimmung sind
+
+a
+
+die Bildung und die Auflösung einer Regionalkonferenz,
+
+b
+
+Referendumsbegehren und
+
+c
+
+Initiativen.
+
+2 Bei Abstimmungen nach Absatz 1 entscheidet die Mehrheit der Stimmenden und die Mehrheit der
+
+beteiligten Gemeinden.
+Art. 150 [Eingefügt am 17. 6. 2007]
+Volksreferendum und Behördenreferendum
+
+1 Zwei Prozent der Stimmberechtigten oder zehn Prozent der Gemeinden im betreffenden Gebiet können
+
+innert 90 Tagen seit der Bekanntmachung eine regionale Abstimmung verlangen zu einem Beschluss der
+Regionalversammlung über
+a
+
+die in der besonderen Gesetzgebung bezeichneten Gegenstände,
+
+b
+
+die Änderung und die Aufhebung der Reglemente zur Erfüllung von weiteren Aufgaben der
+Regionalkonferenz und
+
+c
+
+den Erlass und die Änderung des Geschäftsreglements.
+
+2 Soweit die Gemeinden die Zuständigkeit für Behördenreferenden nicht anders regeln, ist der
+
+Gemeinderat zuständig.
+Art. 151 [Eingefügt am 17. 6. 2007]
+Volksinitiative und Behördeninitiative
+1 Fünf Prozent der Stimmberechtigten oder zwanzig Prozent der Gemeinden können mit einer Initiative
+
+verlangen
+a
+
+den Beschluss über einen in der besonderen Gesetzgebung bezeichneten Gegenstand,
+
+b
+
+den Erlass, die Änderung und die Aufhebung eines Reglements zur Erfüllung von weiteren
+Aufgaben,
+
+c
+
+den Erlass und die Änderung des Geschäftsreglements und
+
+d
+
+die Auflösung der Regionalkonferenz.
+
+2 Soweit die Gemeinden die Zuständigkeit für Behördeninitiativen nicht anders regeln, ist der Gemeinderat
+
+zuständig.
+3 Initiativen können die Form einer einfachen Anregung oder eines ausgearbeiteten Entwurfs haben,
+
+dürfen nicht mehr als einen Gegenstand betreffen und müssen eine vorbehaltslose Rückzugsklausel
+sowie die Namen der Rückzugsberechtigten enthalten.
+4 Initiativen sind innert sechs Monaten ab Beginn der Unterschriftensammlung bei der Geschäftsstelle
+
+einzureichen.
+5 Die Geschäftsleitung erklärt rechtswidrige oder undurchführbare Initiativen nach Anhörung des
+
+Initiativkomitees ungültig.
+6 Gültige Initiativen werden den Stimmberechtigten unterbreitet, wenn sie die Auflösung einer
+
+Regionalkonferenz zum Gegenstand haben oder wenn die Regionalversammlung das Begehren ablehnt.
+Art. 152 [Eingefügt am 17. 6. 2007]
+Gemeinsame Bestimmung
+1 Die Regionalversammlung behandelt zustande gekommene Referendumsbegehren und Initiativen. Sie
+
+kann eine Abstimmungsempfehlung zuhanden der Stimmberechtigten abgeben.
+2 Zu Referendumsbegehren und Initiativen ordnet die Geschäftsleitung innert sechs Monaten seit der
+
+Einreichung eine regionale Volksabstimmung an. Stimmberechtigt sind die im Gebiet der
+Regionalkonferenz wohnhaften, in kantonalen Angelegenheiten stimmberechtigten Personen.
+3 Referendumsbegehren und Initiativen bedürfen zu ihrer Annahme der Zustimmung der Mehrheit der
+
+Stimmenden und der Mehrheit der Gemeinden.
+4 Auf das Abstimmungsverfahren finden die Bestimmungen der Gesetzgebung über die politischen
+
+Rechte sinngemäss Anwendung.
+Art. 153 [Eingefügt am 17. 6. 2007]
+Geschäftsbericht, Informations- und Konsultationsrechte
+1 Die Regionalkonferenzen legen in Geschäftsberichten jährlich Rechenschaft ab über ihre Tätigkeiten.
+
+Wo Gemeindeparlamente bestehen, werden ihnen die Geschäftsberichte direkt unterbreitet.
+2 Die Regionalkonferenzen orientieren die Öffentlichkeit regelmässig über ihre Tätigkeiten und informieren
+
+frühzeitig und umfassend über geplante Vorhaben von regionaler Bedeutung.
+3 Zu wichtigen Vorhaben konsultieren sie vorgängig die zuständigen kantonalen Stellen, die Gemeinden
+
+und soweit nötig die übrigen kommunalen Körperschaften, die regional organisierten politischen Parteien
+und bei Bedarf die weiteren interessierten Kreise. Wo Gemeindeparlamente bestehen, werden diese
+
+ebenfalls konsultiert.
+Art. 154 [Eingefügt am 17. 6. 2007]
+Finanzhaushalt
+1 Die Regionalkonferenzen führen ihren Finanzhaushalt nach den für die Gemeinden geltenden
+
+Bestimmungen.
+2 Die Geschäftsleitung ist verantwortlich für die Führung des Finanzhaushalts.
+3 Die Rechnungsprüfung erfolgt durch ein unabhängiges Kontrollorgan.
+
+Art. 155 [Eingefügt am 17. 6. 2007]
+Finanzierung, Kostenverteilung
+1 Die mit der Geschäftsführung einer Regionalkonferenz zusammenhängenden Verwaltungskosten
+
+werden auf die Gemeinden nach Massgabe ihrer Einwohnerzahl verteilt.
+2 Die massgebliche Einwohnerzahl wird nach Artikel 7 des Gesetzes vom 27. November 2000 über den
+
+Finanz- und Lastenausgleich (FILAG [BSG 631.1]) ermittelt.
+3 Der Kanton gewährt angemessene Beiträge an die Verwaltungskosten der Regionalkonferenzen in
+
+Form von Grundbeiträgen und zusätzlichen Pro-Kopf-Beiträgen. Die Übersetzungskosten der
+Regionalkonferenz Biel/Bienne-Seeland-Jura bernois werden durch erhöhte Beiträge entschädigt.
+4 Die besondere Gesetzgebung regelt die Kostenverteilung und die Ausrichtung von Staatsbeiträgen an
+
+Vorhaben im Bereich der obligatorischen Aufgaben.
+5 Das Reglement legt die Finanzierung und Kostenverteilung im Bereich der von den Gemeinden
+
+übertragenen weiteren Aufgaben fest.
+Art. 156 [Eingefügt am 17. 6. 2007]
+Rechtspflege
+1 Gegen Verfügungen von Organen einer Regionalkonferenz kann nach den Bestimmungen des
+
+Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG [BSG 155.21])
+Verwaltungsbeschwerde geführt werden.
+2 Gemeindebeschwerde kann geführt werden gegen
+
+a
+
+Erlasse einer Regionalkonferenz,
+
+b
+
+Wahlen, Abstimmungen, Beschlüsse und Verfügungen der Organe einer Regionalkonferenz in
+Wahl- und Abstimmungssachen und
+
+c
+
+weitere Beschlüsse von Organen einer Regionalkonferenz, wenn dagegen kein anderes
+Rechtsmittel möglich ist.
+
+3 Über Gemeindebeschwerden entscheidet die Regierungsstatthalterin oder der Regierungsstatthalter
+
+desjenigen Verwaltungskreises, in dem das Einwohnerschwergewicht liegt.
+4 Im Übrigen gelten die Artikel 92 ff. sinngemäss.
+
+Art. 157 [Eingefügt am 17. 6. 2007]
+Haftung
+1 Für Verbindlichkeiten der Regionalkonferenz haftet deren Vermögen. Die vermögensrechtliche
+
+Verantwortlichkeit richtet sich nach Artikel 84.
+2 Bei der Auflösung einer Regionalkonferenz haften die ihr angehörenden Gemeinden für die zur Zeit der
+
+Auflösung bestehenden Schulden solidarisch.
+3 Die Liquidation obliegt der Geschäftsleitung.
+4 Ein Vermögens- oder Schuldenüberschuss wird den Gemeinden im Verhältnis ihrer Beiträge (Art. 155
+
+Abs. 1) während der zwei vorangehenden Jahre zugewiesen.
+Art. 158 [Eingefügt am 17. 6. 2007]
+Aufsicht
+1 Die Regionalkonferenzen unterstehen der kantonalen Aufsicht.
+
+2 Die zuständige Regierungsstatthalterin oder der zuständige Regierungsstatthalter nach Artikel 156
+
+Absatz 3 nimmt die kantonale Aufsicht über die Regionalkonferenzen wahr, soweit besondere Vorschriften
+nicht andere kantonale Stellen damit beauftragen.
+3 Die Artikel 85 ff. gelten sinngemäss.
+
+9. Übergangs- und Schlussbestimmungen [Titel Fassung vom 17. 6. 2007]
+Art. 159 [Die Artikel 159 bis 164 entsprechen den bisherigen Artikeln 137 bis 142]
 Finanzhaushaltsgleichgewicht
 1 Die Frist zur Abschreibung des Bilanzfehlbetrages gemäss Artikel 74 beginnt mit dem Inkrafttreten
 
@@ -1555,8 +1983,7 @@ dieses Gesetzes.
 
 Regierungsrat zusammen mit der betroffenen Gemeinde innerhalb eines Jahres einen verbindlichen
 Sanierungsplan fest.
-Art. 138
-
+Art. 160 [Die Artikel 159 bis 164 entsprechen den bisherigen Artikeln 137 bis 142]
 Anpassung von Gemeindevorschriften
 1 Die Gemeinden passen ihre Vorschriften innert fünf Jahren diesem Gesetz an.
 2 Die Regelung betreffend die Unzulässigkeit der Einschränkung der Wählbarkeit durch
@@ -1564,7 +1991,7 @@ Anpassung von Gemeindevorschriften
 Höchstaltersgrenzen (Art. 35 Abs. 4) gilt ab dem Zeitpunkt des Inkrafttretens. Für Gemeinderatsmandate
 im Hauptamt oder im Nebenamt mit einer vergleichbaren Belastung besteht jedoch eine Übergangsfrist
 von drei Jahren zur Anpassung der Vorschriften. [Eingefügt am 23. 6. 2004]
-Art. 139
+Art. 161 [Die Artikel 159 bis 164 entsprechen den bisherigen Artikeln 137 bis 142]
 Vorschriften des Regierungsrates
 1 Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes nötigen Vorschriften.
 2 Er erlässt namentlich Vorschriften über
@@ -1605,7 +2032,7 @@ die Aufbewahrung wichtiger Akten.
 3 Er kann die Rechtsetzungsbefugnis gemäss Absatz 2 Buchstabe c ganz oder teilweise an die Justiz-,
 
 Gemeinde- und Kirchendirektion übertragen. [Eingefügt am 23. 6. 2004]
-Art. 140
+Art. 162 [Die Artikel 159 bis 164 entsprechen den bisherigen Artikeln 137 bis 142]
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
 1. Gesetz vom 5. Mai 1980 über die politischen Rechte [BSG 141.1]
@@ -1614,13 +2041,15 @@ Folgende Erlasse werden geändert:
 4. Gesetz vom 9. September 1975 über die Erhaltung von Wohnraum [BSG 853.1]
 5. Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Alters- und
 Hinterlassenenversicherung [BSG 841.11]
-6. Gesetz vom 16. November 1989 über die Ergänzungsleistungen zur Alters-,
-Hinterlassenen- und Invalidenversicherung (ELGK) [BSG 841.31]
+6. Gesetz vom 16. November 1989 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und
+Invalidenversicherung (ELGK) [BSG 841.31]
+
 7. Gesetz vom 1. Dezember 1996 über die Ruhe an öffentlichen Feiertagen [BSG 555.1]
 8. Gesetz vom 17. April 1966 über die Vorführung von Filmen [Aufgehoben durch BAG 03–121]
-9. Gesetz vom 2. November 1993 über die Information der Bevölkerung (Informationsgesetz;
-IG) [BSG 107.1]
-Art. 141
+9. Gesetz vom 2. November 1993 über die Information der Bevölkerung (Informationsgesetz; IG)
+[BSG 107.1]
+
+Art. 163 [Die Artikel 159 bis 164 entsprechen den bisherigen Artikeln 137 bis 142]
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 a
@@ -1648,7 +2077,7 @@ f
 
 Dekret vom 9. Januar 1919 über das Busseneröffnungsverfahren in den Gemeinden.
 
-Art. 142
+Art. 164 [Die Artikel 159 bis 164 entsprechen den bisherigen Artikeln 137 bis 142]
 Inkrafttreten
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 Bern, 16. März 1998
@@ -1667,3 +2096,12 @@ BAG 05–14, in Kraft am 1. 5. 2005
 Personalgesetz, BAG 05–45 (Art. 117), in Kraft am 1. 7. 2005
 8.9.2005 G
 BAG 06–39, in Kraft am 1. 1. 2007
+17.6.2007 G
+BAG 07–103, in Kraft am 1. 1. 2008
+RRB Nr. 1764 vom 24. Oktober 2007:
+2. Artikel 141 Absatz 1 Buchstabe c GG und Artikel 5a des kantonalen Gesetzes vom 16. Juni 1997
+über Investitionshilfen für Berggebiete (KIHG; BSG 902.1) werden zu einem späteren Zeitpunkt
+mit separatem Regierungsratsbeschluss in Kraft gesetzt.
+3. Der Regierungsrat kann Artikel 141 Absatz 1 Buchstabe c GG und Artikel 5a KIHG für eine
+bestimmte Regionalkonferenz schon zu einem früheren Zeitpunkt mit separatem
+Regierungsratsbeschluss für anwendbar erklären.
