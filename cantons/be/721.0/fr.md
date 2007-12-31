@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "721.0"
 title: "Baugesetz"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/107888/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/107925/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20386"
 format: "pdf"
 ---
@@ -1196,19 +1196,19 @@ Art. 53
 
 canton. Il doit en outre favoriser la coopération dans l'accomplissement des tâches ayant des incidences
 sur l'organisation du territoire.
-2 Les communes, les régions d'aménagement [Teneur du 25. 11. 2004] et le canton élaborent les plans
+2 Les communes, les régions d'aménagement ou les conférences régionales [Teneur du 17. 6. 2007] et le
 
-nécessaires à l'accomplissement des tâches ayant des incidences sur l'organisation du territoire et les font
-concorder, ainsi qu'avec ceux des cantons voisins.
+canton élaborent les plans nécessaires à l'accomplissement des tâches ayant des incidences sur
+l'organisation du territoire et les font concorder, ainsi qu'avec ceux des cantons voisins.
 3 Ils tiennent compte des exigences majeures de l'aménagement du territoire dans toutes leurs autres
 
 activités.
 Art. 54
 2. Principes
-1 Les communes, les régions d'aménagement [Teneur du 25. 11. 2004] et le canton veillent à assurer une
+1 Les communes, les régions d'aménagement ou les conférences régionales [Teneur du 17. 6. 2007] et le
 
-utilisation mesurée du sol. Ils tiennent compte des données naturelles ainsi que des besoins de la
-population et de l'économie.
+canton veillent à assurer une utilisation mesurée du sol. Ils tiennent compte des données naturelles ainsi
+que des besoins de la population et de l'économie.
 2 A cet effet, ils doivent notamment
 
 a
@@ -1265,9 +1265,10 @@ territoire que dans la mesure où l'intérêt général le commande.
 Art. 55
 3. Niveaux de l'aménagement; compétences
 1 L'aménagement local consiste à organiser le territoire communal. Il incombe aux communes.
-2 Au niveau régional, l'aménagement porte sur un territoire plus important, comprenant plusieurs
+2 La région d'aménagement ou la conférence régionale (art. 97 ss) se charge de l'aménagement sur un
 
-communes et constituant une unité économique et géographique cohérente.
+territoire plus important, comprenant plusieurs communes et constituant une unité économique et
+géographique cohérente. [Teneur du 17. 6. 2007]
 3 Le canton assure l'aménagement du territoire aux niveaux suprarégional et cantonal. Il peut assumer la
 
 protection d'intérêts régionaux et communaux lorsque des plans d'aménagement satisfaisants font défaut
@@ -1287,19 +1288,18 @@ projets.
 3 Les entreprises d'économie mixte, de même que les entreprises publiques et les particuliers doivent
 
 informer suffisamment tôt les organes chargés de l'aménagement et les services publics (PTT, entreprises
-
 de transports publics, services industriels, voirie) des projets de construction d'une certaine ampleur.
 Art. 57
 5. Plans
-1 Les plans directeurs des communes, des régions d'aménagement et du canton, le plan directeur au
+1 Les plans directeurs des communes, des régions d'aménagement ou des conférences régionales
 
-sens de la loi fédérale du 22 juin 1979 sur l'aménagement du territoire (LAT) [RS 700] ainsi que les
-conceptions et les plans sectoriels cantonaux ont force obligatoire pour les autorités. [Teneur du 25. 11.
-2004]
+[Teneur du 17. 6. 2007] et du canton, le plan directeur au sens de la loi fédérale du 22 juin 1979 sur
+l'aménagement du territoire (LAT) [RS 700] ainsi que les conceptions et les plans sectoriels cantonaux ont
+force obligatoire pour les autorités. [Teneur du 25. 11. 2004]
 2 La réglementation fondamentale en matière de construction, les plans de quartier des communes, des
 
-régions d'aménagement [Teneur du 25. 11. 2004] et du canton sont des plans d'affectation. Ils ont force
-obligatoire pour chacun.
+régions d'aménagement ou des conférences régionales [Teneur du 17. 6. 2007] et du canton sont des plans
+d'affectation. Ils ont force obligatoire pour chacun.
 1.2 Procédure pour l'élaboration de plans et de prescriptions
 Art. 58
 1. Information et participation de la population
@@ -1333,10 +1333,11 @@ la procédure d'opposition au sens de l'article 60.
 
 être portées à la connaissance des autorités chargées de la décision et de l'approbation sous la forme
 d'un procès-verbal d'assemblée ou d'un rapport récapitulatif de la procédure de participation. Le procèsverbal ou le rapport sont publics. [Ancien alinéa 3]
-5 Les communes et les régions d'aménagement [Teneur du 25. 11. 2004] peuvent organiser une procédure
+5 Les communes et les régions d'aménagement ou les conférences régionales [Teneur du 17. 6. 2007]
 
-de participation plus étendue. Les autorités communales peuvent notamment consulter la population d'un
-quartier pour résoudre les problèmes relatifs à l'aménagement de ce quartier. [Ancien alinéa 4]
+peuvent organiser une procédure de participation plus étendue. Les autorités communales peuvent
+notamment consulter la population d'un quartier pour résoudre les problèmes relatifs à l'aménagement de
+ce quartier. [Ancien alinéa 4]
 Art. 59
 2. Examen préalable
 1 Les projets de plans directeurs et de plans d'affectation (art. 57) sont soumis au service compétent de la
@@ -1345,8 +1346,8 @@ Direction de la justice, des affaires communales et des affaires ecclésiastique
 pour examen préalable. [Teneur du 18. 6. 1997]
 2 Le Conseil-exécutif règle la collaboration entre les services cantonaux d'une part, et les régions
 
-d'aménagement [Teneur du 25. 11. 2004] et les communes d'autre part; il garantit en outre une procédure
-rapide d'examen préalable. [Teneur du 18. 6. 1997]
+d'aménagement ou les conférences régionales [Teneur du 17. 6. 2007] et les communes d'autre part; il
+garantit en outre une procédure rapide d'examen préalable. [Teneur du 18. 6. 1997]
 3 ... [Abrogé le 18. 6. 1997]
 4 Si l'examen préalable dure plus de trois mois, la commune doit en être informée, motifs à l'appui.
 
@@ -1357,7 +1358,6 @@ Art. 60
 1 Les projets qui concernent la réglementation fondamentale en matière de construction ou un plan de
 
 quartier doivent faire l'objet d'un dépôt public pendant au moins 30 jours.
-
 2 Pendant la durée du dépôt, une opposition écrite et motivée peut être formée. L'article 35, alinéas 2 à 4
 
 et 35a sont applicables par analogie. Des pourparlers de conciliation doivent être tenus avant la décision
@@ -1383,20 +1383,22 @@ d'aménagement liés au plan de quartier, sur les frais d'acquisition de terrain
 et sur la participation financière prévue des propriétaires fonciers.
 Art. 61
 5. Approbation [Teneur du 22. 3. 1994]
-1 Les plans et prescriptions des communes et des régions d'aménagement [Teneur du 25. 11. 2004]
+1 Les plans et prescriptions des communes et des régions d'aménagement ou des conférences régionales
 
-requièrent l'approbation du service compétent de la Direction de la justice, des affaires communales et des
-affaires ecclésiastiques [Teneur du 29. 10. 1997] . Celui-ci en vérifie la compatibilité avec la loi et les plans
-supérieurs. Il statue sur les oppositions avec un plein pouvoir d'examen. [Teneur du 18. 6. 1997]
-2 Après avoir entendu le conseil communal et les personnes concernées, le service compétent de la
+[Teneur du 17. 6. 2007] requièrent l'approbation du service compétent de la Direction de la justice, des
+affaires communales et des affaires ecclésiastiques [Teneur du 29. 10. 1997] . Celui-ci en vérifie la
+compatibilité avec la loi et les plans supérieurs. Il statue sur les oppositions avec un plein pouvoir
+d'examen. [Teneur du 18. 6. 1997]
+2 Après avoir entendu le conseil communal, la région d'aménagement ou la conférence régionale ainsi
 
-Direction de la justice, des affaires communales et des affaires ecclésiastiques [Teneur du 29. 10. 1997]
-peut modifier dans sa décision les plans et prescriptions qui ne remplissent pas les conditions
-d'approbation. L'article 65, 1er alinéa est réservé. [Teneur du 18. 6. 1997]
+que les personnes concernées, le service compétent de la Direction de la justice, des affaires communales
+et des affaires ecclésiastiques peut modifier dans sa décision les plans et prescriptions qui ne remplissent
+pas les conditions d'approbation. L'article 65, alinéa 1 est réservé. [Teneur du 17. 6. 2007]
 3 Si le service compétent de la Direction de la justice, des affaires communales et des affaires
 
-ecclésiastiques [Teneur du 29. 10. 1997] a besoin de plus de trois mois pour mener la procédure
-d'approbation, il en informe la commune en lui indiquant les motifs. [Teneur du 23. 6. 1993]
+ecclésiastiques a besoin de plus de trois mois pour mener la procédure d'approbation, il en informe la
+commune, la région d'aménagement ou la conférence régionale en lui indiquant les motifs. [Teneur du 17.
+6. 2007]
 4 Un émolument est perçu pour le traitement des oppositions téméraires [Teneur du 25. 11. 2004]
 5 ... [Abrogé le 23. 6. 1993]
 
@@ -1414,7 +1416,8 @@ les opposants dans le cadre des griefs qu'ils avaient invoqués dans leur opposi
 
 b
 
-les communes et les régions d'aménagement s'agissant de leurs plans et prescriptions;
+les communes et les régions d'aménagement ou les conférences régionales [Teneur du 17. 6.
+2007] s'agissant de leurs plans et prescriptions;
 
 c
 
@@ -1595,7 +1598,6 @@ par substitution. [Teneur du 23. 6. 1993]
 3 L'article 61a s'applique par analogie à la contestation de décisions concernant l'exécution par
 
 substitution selon le 2e alinéa, lettre c. [Introduit le 23. 6. 1993]
-
 Art. 66
 3. Organisation, compétences
 1 Le conseil communal est l'autorité chargée de l'aménagement. Il remplit toutes les fonctions qui ne sont
@@ -1682,7 +1684,6 @@ commune, les autorités chargées de l'approbation peuvent étendre la portée d
 aux organes régionaux, aux autorités cantonales et aux organismes responsables de l'équipement.
 2.3 Réglementation fondamentale en matière de construction
 Art. 69
-
 1. Règlement de construction
 1 Le règlement de construction contient les prescriptions générales de la commune en matière de
 
@@ -1800,7 +1801,6 @@ public.
 
 ne le traitent que de façon lacunaire, le règlement-norme sur les constructions s'applique en tant que droit
 complémentaire s'il contient des dispositions appropriées à la situation de la commune en question.
-
 Art. 71
 3. Plan de zones
 1 Le plan de zones délimite la zone à bâtir et ses subdivisions, la zone agricole, la zone de fermes, la
@@ -1859,6 +1859,7 @@ affectées à la construction que si leur raccordement à un moyen de transports
 
 Art. 75
 4.4 Liberté de conception lors de projets communs
+
 1 En cas d'élaboration en commun de projets en vue de la construction de plusieurs bâtiments sur un
 
 terrain, les distances à la limite et aux autres bâtiments, l'ordre de construction et la longueur et la largeur
@@ -1952,13 +1953,13 @@ ces moyens de transport.
 2 La réglementation fondamentale détermine la destination et les principes généraux de construction et de
 
 l'aménagement de la zone affectée à des besoins publics.
+
 3 La collectivité compétente décide quels sont les bâtiments et installations qui, dans l'intérêt public,
 
 doivent être construits sur les espaces d'utilité publique qu'elle a délimités en fonction de ses propres
 besoins.
 Art. 78
 7. Zones destinées aux installations de sport et de loisirs
-
 1 Des espaces destinés à l'aménagement de terrains de sport et de jeux, de jardins familiaux et à d'autres
 
 activités de loisirs peuvent être déclarés zones destinées aux installations de sport et de loisirs.
@@ -2033,7 +2034,6 @@ d
 lorsqu'elle est contraire aux inventaires de la Confédération ou du canton.
 
 Art. 80c [Introduit le 4. 4. 2001]
-
 9.4 Coûts de l'infrastructure
 La commune n'est pas tenue d'assumer les coûts engendrés par la construction, l'exploitation et
 l'entretien d'installations d'équipement supplémentaires destinées à des constructions et à des installations
@@ -2096,6 +2096,7 @@ cantonale. [Teneur du 25. 11. 2004]
 4 Les décisions dérogatoires peuvent être attaquées en même temps que la décision en matière de
 
 construction par le biais d'un recours adressé à la Direction des travaux publics, des transports et de
+
 l'énergie; l'article 40 est applicable.
 Art. 85
 13. Zones de fermes
@@ -2104,7 +2105,6 @@ Art. 85
 logements liés à une entreprise agricole, ainsi que l'espace environnant nécessaire à l'exploitation,
 peuvent être déclarés zone de fermes pour autant que l'existence durable de l'entreprise ne soit pas
 contraire à l'aménagement local.
-
 2 En principe, les prescriptions régissant l'affectation de la zone agricole sont applicables à la zone de
 
 fermes. Les bâtiments d'exploitation ne sont cependant autorisés que s'ils sont nécessaires à une
@@ -2248,6 +2248,7 @@ suisse [RS 210].
 3 S'il s'avère utile lors de la construction ou de l'aménagement d'une installation de communication, de
 
 déplacer ou d'élargir l'espace réservé à la voie publique, il n'est pas nécessaire de modifier le plan de
+
 quartier, à condition que l'alignement de part et d'autre ne soit pas dépassé. Il faut dans la mesure du
 possible tenir compte des intérêts des riverains.
 4 L'alignement qui définit également la distance par rapport aux forêts (distance à la forêt) ne peut fixer
@@ -2256,7 +2257,6 @@ une distance inférieure à la distance réglementaire par rapport à la forêt 
 éléments de construction (2e al.) qu'avec l'accord de la Direction de l'économie publique [Teneur du 24. 3.
 1993].
 Art. 91
-
 3.2 Alignements spéciaux
 1 Un alignement architectural peut prescrire la construction à la limite, déterminer l'emplacement et la
 
@@ -2317,6 +2317,7 @@ construire selon un plan de quartier.
 
 projetée s'intègre judicieusement dans l'aménagement général de cette même zone.
 Art. 94 [Teneur du 22. 3. 1994]
+
 3. Procédure [Teneur du 22. 3. 1994]
 1 Le conseil communal introduit la procédure relative au plan de quartier à la demande écrite des
 
@@ -2366,7 +2367,7 @@ zone à aménager (équipement technique, installations collectives, adaptations
 l'obligation de prêter leur concours en temps utile.
 3. Aménagement régional
 Art. 97
-1. Organisation
+1. Région d'aménagement [Teneur du 17. 6. 2007]
 1 Les communes se regroupent en associations de droit public ou de droit privé, appelées régions
 
 d'aménagement, pour accomplir conjointement des tâches relatives à l'aménagement du territoire. [Teneur
@@ -2382,14 +2383,30 @@ la justice, des affaires communales et des affaires ecclésiastiques, le Conseil
 territoire d'une commune à une région d'aménagement existante en vue de la planification directrice
 régionale. La commune concernée et les régions d'aménagement entrant en ligne de compte sont
 entendues au préalable. [Introduit le 25. 11. 2004]
+
 4 La commune dont le territoire a été rattaché à une région d'aménagement est tenue de s'acquitter de la
 
 part des frais de la planification directrice régionale qu'elle occasionne. [Introduit le 25. 11. 2004]
-Art. 98
-2. Tâches
-1 Les régions d'aménagement définissent leur développement territorial dans les limites de la loi. Elles
+Art. 97a [Introduit le 17. 6. 2007]
+2. Conférence régionale
+1 Le cas échéant, la conférence régionale instituée en application des dispositions de la loi sur les
 
-associent les communes affiliées au processus de décision. [Teneur du 25. 11. 2004]
+communes se substitue aux régions d'aménagement existantes au sens de l'article 97, alinéa 1 pour
+harmoniser l'urbanisation et les transports.
+2 La conférence régionale est en outre compétente pour élaborer le plan directeur régional. Si la
+
+planification directrice régionale ne concerne qu'une partie de son périmètre, la conférence régionale peut
+déléguer cette tâche à une sous-conférence dans son règlement d'organisation.
+3 Pendant trois ans au plus à compter de l'introduction de la conférence régionale, le canton peut
+
+continuer de subventionner les régions d'aménagement existantes dans la même mesure que
+précédemment, en application de l'article 139, alinéa 1, lettre a.
+Art. 98
+3. Tâches [Teneur du 17. 6. 2007]
+1 Les régions d'aménagement ou les conférences régionales définissent leur développement territorial
+
+dans les limites de la loi. Elles associent les communes affiliées au processus de décision. [Teneur du 17.
+6. 2007]
 2 Elles élaborent: [Teneur du 25. 11. 2004]
 
 a
@@ -2411,14 +2428,49 @@ ou partiels, conceptions régionales, plans sectoriels, etc.) dans les domaines 
 de l'environnement, du paysage, du milieu bâti, des transports ainsi que de l'approvisionnement et de
 l'élimination. Les plans directeurs régionaux ont force obligatoire (art. 57, al. 1) pour les communes affiliées
 et pour celles dont le territoire a été rattaché à une région d'aménagement (art. 97, al. 3). Sur demande de
-la région d'aménagement, l'autorité chargée de l'approbation peut rendre les plans obligatoires pour les
-autorités cantonales qui ont donné leur accord. [Teneur du 25. 11. 2004]
+la région d'aménagement ou de la conférence régionale [Teneur du 17. 6. 2007] , l'autorité chargée de
+l'approbation peut rendre les plans obligatoires pour les autorités cantonales qui ont donné leur accord.
+[Teneur du 25. 11. 2004]
 4 Les communes membres peuvent, conformément au règlement d'organisation ou aux statuts, conférer à
 
 la région d'aménagement [Teneur du 25. 11. 2004] l'accomplissement d'autres tâches.
 5 Lorsque l'économie d'une commune se trouve particulièrement grevée par une mesure adoptée dans
 
 l'intérêt régional, une répartition des charges au niveau régional peut avoir lieu.
+Art. 98a [Introduit le 17. 6. 2007]
+4. Conception régionale des transports et de l'urbanisation
+1 La conception régionale des transports et de l'urbanisation (CRTU) porte sur la planification coordonnée
+
+des transports et l'urbanisation, ainsi que sur leur harmonisation mutuelle.
+2 La CRTU contient le projet d'agglomération au sens du droit fédéral.
+3 Après avoir entendu les conférences régionales, le Conseil-exécutif fixe le calendrier de l'élaboration
+
+des CRTU et édicte des consignes relatives à leur contenu. Il se fonde en particulier sur le plan directeur
+cantonal. Les consignes portent notamment sur les principes et les grandes lignes du développement de la
+démographie, du milieu bâti et des transports, les projets générant un trafic important et la qualité de la
+desserte par les transports publics.
+4 Le Conseil-exécutif harmonise les CRTU entre elles et avec les plans cantonaux. Chaque conférence
+
+régionale arrête ensuite les mesures de sa CRTU, le cas échéant après les avoir remaniées, sous forme
+de plan directeur régional partiel qu'elle soumet pour approbation au service cantonal compétent en
+application de l'article 61.
+5 Dans les régions non dotées d'une conférence régionale, le Conseil-exécutif veille à l'élaboration des
+
+CRTU en collaboration avec les conférences régionales des transports et les régions d'aménagement
+
+concernées.
+6 Le Conseil-exécutif édicte la CRTU si elle n'a pas été élaborée dans les délais ou qu'elle ne respecte
+
+pas les consignes au sens de l'alinéa 3.
+Art. 98b [Introduit le 17. 6. 2007]
+5. Plan de quartier régional
+1 Afin de sauvegarder des intérêts régionaux, la conférence régionale peut édicter des plans de quartier
+
+régionaux.
+2 Un plan de quartier régional déploie les mêmes effets juridiques que les plans de quartier communaux.
+3 Les articles 58 ss s'appliquent par analogie à la procédure. La votation populaire facultative est réservée
+
+(art. 150 et 152 LCo [RSB 170.11]).
 4. Aménagement cantonal
 Art. 99
 1. Organisation et tâches
@@ -2439,8 +2491,9 @@ cantonales liées à l'aménagement du territoire
 a
 
 en élaborant le plan directeur conformément à la loi fédérale sur l'aménagement du territoire [RS
-700] et en représentant les intérêts des communes, des régions d'aménagement [Teneur du 25.
-11. 2004] et du canton lors de la procédure de conciliation menée avec la Confédération;
+700] et en représentant les intérêts des communes, des régions d'aménagement ou des
+conférences régionales [Teneur du 17. 6. 2007] et du canton lors de la procédure de conciliation
+menée avec la Confédération;
 
 b
 
@@ -2470,11 +2523,27 @@ des mesures envisagés.
 3 Le Conseil-exécutif peut, en présentant le rapport, soumettre à l'examen du Grand Conseil des
 
 questions de principe touchant à l'aménagement du territoire cantonal.
-
 4 Le rapport sur l'aménagement du territoire doit être publié dans la forme appropriée.
 
-Art. 101
-... [Abrogé le 25. 11. 2004]
+Art. 101 [Teneur du 28. 11. 2006]
+3. Cofinancement d’infrastructures de transport par la Confédération; organisme responsable
+1 Le canton est l’organisme responsable ayant droit à des contributions pour les infrastructures de
+
+transport des agglomérations cofinancées par la Confédération en application des articles 17a à 17d de la
+loi fédérale du 22 mars 1985 concernant l’utilisation de l’impôt sur les huiles minérales à affectation
+obligatoire (LUMin) [RS 725.116.2].
+2 Le Conseil-exécutif conclut les conventions sur le cofinancement avec la Confédération.
+3 Avant la conclusion de telles conventions, le Conseil-exécutif entend les communes et les autres
+
+organismes responsables des projets d'agglomération régionaux au sens de l'article 98a. [Teneur du 17. 6.
+2007]
+4 Si les prestations prévues dans les conventions sont fournies par les communes, le canton leur
+
+rembourse les frais engagés, au moins à hauteur de la part correspondant au rapport entre les
+contributions fédérales et les frais totaux.
+5 La législation spéciale régit la planification, le financement et la prise de décisions ainsi que les
+
+compétences en vue de la réalisation des différents projets d’infrastructures de transport.
 Art. 102
 4. Plan de quartier cantonal
 1 Afin de sauvegarder des intérêts cantonaux ou, s'ils sont menacés, des intérêts régionaux, la Direction
@@ -2518,27 +2587,27 @@ recours devant le Tribunal administratif dans les cas prévus à l'article 61a, 
 du 25. 11. 2004]
 4 Ont qualité pour recourir les opposants dans le cadre des griefs qu'ils avaient invoqués dans leur
 
-opposition ainsi que les communes et les régions d'aménagement concernées (art. 97, al. 1). [Teneur du
-25. 11. 2004]
-
+opposition ainsi que les communes et les régions d'aménagement ou les conférences régionales [Teneur
+du 17. 6. 2007] concernées (art. 97, al. 1). [Teneur du 25. 11. 2004]
 5. Plan directeur au sens de la loi sur l'aménagement du territoire
 Art. 103 [Teneur du 25. 11. 2004]
 1. Utilité [Teneur du 25. 11. 2004]
 Dans le plan directeur au sens de la loi sur l'aménagement du territoire, les communes, les régions
-d'aménagement, le canton et la Confédération font concorder leurs plans et coordonnent leurs autres
-activités qui ont des effets sur l'organisation du territoire, compte tenu du développement auquel ils
-entendent parvenir.
+d'aménagement ou les conférences régionales [Teneur du 17. 6. 2007] , le canton et la Confédération font
+concorder leurs plans et coordonnent leurs autres activités qui ont des effets sur l'organisation du territoire,
+compte tenu du développement auquel ils entendent parvenir.
 Art. 104
 2. Procédure
 1 La Direction de la justice, des affaires communales et des affaires ecclésiastiques établit, remanie et
 
-gère le plan directeur d'entente avec les régions d'aménagement et les Directions cantonales concernées.
-Ce faisant, elle veille à ce que les prescriptions et les plans sectoriels de la Confédération ainsi que les
-principes de l'aménagement du territoire cantonal soient respectés et à ce que les conceptions et les plans
-sectoriels cantonaux soient pris en considération. [Teneur du 25. 11. 2004]
-2 Elle organise en collaboration avec les régions d'aménagement la procédure de participation (art. 58)
+gère le plan directeur d'entente avec les régions d'aménagement ou les conférences régionales [Teneur
+du 17. 6. 2007] et les Directions cantonales concernées. Ce faisant, elle veille à ce que les prescriptions et
+les plans sectoriels de la Confédération ainsi que les principes de l'aménagement du territoire cantonal
+soient respectés et à ce que les conceptions et les plans sectoriels cantonaux soient pris en considération.
+[Teneur du 25. 11. 2004]
+2 Elle organise en collaboration avec les régions d'aménagement ou les conférences régionales [Teneur
 
-relative au plan directeur. [Teneur du 25. 11. 2004]
+du 17. 6. 2007] la procédure de participation (art. 58) relative au plan directeur. [Teneur du 25. 11. 2004]
 3 Le Conseil-exécutif adopte le plan directeur et ses modifications sur proposition de la Direction de la
 
 justice, des affaires communales et des affaires ecclésiastiques. [Teneur du 25. 11. 2004]
@@ -2617,6 +2686,7 @@ d'organes particuliers responsables de l'équipement technique ou si la mise en 
 2 La zone à bâtir doit être équipée dans les 15 ans qui suivent la date de son entrée en vigueur. [Teneur
 
 du 22. 3. 1994]
+
 3 Le conseil communal établit un programme d'équipement indiquant le mode, le moment et les coûts
 
 totaux de l'équipement, de son extension ou de son remplacement au cours des diverses étapes. [Teneur
@@ -2630,7 +2700,6 @@ l'article 108a. [Introduit le 22. 3. 1994]
 d'équipement, la commune peut entreprendre elle-même la construction de l'installation aux frais de
 l'organe responsable, après une sommation infructueuse. Les décisions rendues en matière d'exécution
 par substitution sont susceptibles de recours administratif à la Direction spécialisée compétente. Les
-
 décisions sur recours de cette dernière peuvent être attaquées devant le Tribunal administratif. [Ancien
 alinéa 3]
 
@@ -2701,6 +2770,7 @@ déneigement, du déglacement des trottoirs, des escaliers et des voies de commu
 incomberait à un organe particulier chargé de l'équipement technique. Cet organe agit en accord avec la
 commune.
 Art. 110
+
 5.2 Frais [Teneur du 22. 3. 1994]
 1 Les propriétaires qui construisent sont tenus d'avancer les montants nécessaires pour couvrir la totalité
 
@@ -2785,6 +2855,7 @@ propriétaires fonciers (art. 112, 1er al.). [Teneur du 22. 3. 1994]
 
 préfet par voie de plainte en matière communale. La qualification de la route (équipement général ou
 équipement de détail) sur laquelle est fondée la décision peut être contestée par voie de plainte dans la
+
 mesure où elle ne fait pas encore l'objet d'une décision exécutoire.
 3 La décision sur plainte peut faire l'objet d'un recours devant le Conseil-exécutif; ce dernier statue
 
@@ -2794,7 +2865,6 @@ souverainement.
 attaquée dans le cadre de la procédure prévue à l'article 114. [Teneur du 22. 3. 1994]
 Art. 114
 7.2.2 Fixation des contributions [Teneur du 22. 3. 1994]
-
 1 La participation financière de chaque propriétaire foncier (art. 112, 2e al.) est fixée par la commune dans
 
 un plan des contributions et notifiée aux propriétaires, un délai d'opposition de 30 jours étant imparti. Le
@@ -2855,18 +2925,18 @@ Art. 117
 1 En collaboration avec la Direction de la justice, des affaires communales et des affaires ecclésiastiques
 
 [Teneur du 10. 11. 1993] , les services cantonaux compétents et les communes, la région d'aménagement
-[Teneur du 25. 11. 2004] élabore les conceptions et les plans sectoriels nécessaires à l'équipement et à la
+ou la conférence régionale [Teneur du 17. 6. 2007] élabore les conceptions et les plans sectoriels
 
-mise en valeur des zones réservées à la détente.
+nécessaires à l'équipement et à la mise en valeur des zones réservées à la détente.
 2 Les propriétaires fonciers, les organisations se consacrant à la protection de la nature et du patrimoine,
 
 au tourisme pédestre ou cycliste, à la défense des intérêts des handicapés et, le cas échéant, d'autres
 organisations intéressées doivent être entendus.
-3 L'équipement et la mise en valeur des zones réservées à la détente sont réglés dans la réglementation
+3 L'équipement et la mise en valeur des zones réservées à la détente sont prévus dans la réglementation
 
-fondamentale en matière de construction et dans les plans de quartier adoptés par les communes.
+fondamentale en matière de construction des communes ainsi que dans les plans de quartier adoptés par
+les communes, les régions ou le canton. [Teneur du 17. 6. 2007]
 Art. 118
-
 3. Exécution; entretien
 1 Les communes veillent à la réalisation conforme aux plans des installations et mesures prévues, y
 
@@ -2927,6 +2997,7 @@ gré à gré.
 Art. 121
 1.3 Remaniement de gré à gré
 Si tous les intéressés ont donné leur accord au remaniement prévu, ils peuvent procéder à un
+
 remaniement de gré à gré, conformément aux dispositions du décret, sans qu'il soit nécessaire de
 constituer un syndicat de remaniement.
 Art. 122
@@ -2993,6 +3064,7 @@ par voie de recours devant la Direction des travaux publics, des transports et d
 4 Lorsque la décision est définitive, le transfert des droits de propriété s'opère de plein droit. Il doit être
 
 porté au registre foncier.
+
 Art. 126
 3. Libération de servitudes
 1 En application par analogie de la loi sur l'expropriation [RSB 711.0] , les servitudes suivantes peuvent
@@ -3069,6 +3141,7 @@ Art. 130
 
 affectée à des besoins publics, dans une zone de verdure ou dans une zone à protéger confèrent au
 propriétaire foncier le droit à une indemnité lorsque, par leur effet, ces restrictions équivalent à une
+
 expropriation.
 2 L'indemnité est due
 
@@ -3148,6 +3221,7 @@ est assimilée à une dépense liée de la collectivité débitrice. Il en est d
 nouveau par le juge sur demande de l'ayant droit (2e al., lit. d).
 Art. 134
 5. Prescription du droit à l'indemnité
+
 1 Le droit à l'indemnité au titre de l'expropriation se prescrit par 10 ans à compter de la date où le titulaire
 
 en a eu ou pouvait en avoir connaissance, dans tous les cas par 20 ans à compter de la naissance de ce
@@ -3222,29 +3296,29 @@ Art. 138
 découlant (art. 64).
 2 Les dépenses engagées pour l'aménagement régional sont prises en charge par les régions
 
-d'aménagement [Teneur du 25. 11. 2004] et les communes membres.
+d'aménagement ou les conférences régionales [Teneur du 17. 6. 2007] et les communes membres.
 3 Le canton [Teneur du 25. 11. 2004] assume les dépenses engagées pour l'aménagement cantonal, y
 
-compris les frais des régions d'aménagement [Teneur du 25. 11. 2004] pour leur collaboration à
-l'élaboration du plan directeur au sens de la loi sur l'aménagement du territoire.
+compris les frais des régions d'aménagement ou des conférences régionales [Teneur du 17. 6. 2007] pour
+
+leur collaboration à l'élaboration du plan directeur au sens de la loi sur l'aménagement du territoire.
 4 Les modalités de détail sont réglées par voie d'ordonnance. [Teneur du 18. 6. 1997]
 
 Art. 139 [Teneur du 18. 6. 1997]
 2. Subventions cantonales
 2.1 Bénéficiaires et objets [Teneur du 18. 6. 1997]
-
 1 Le canton peut subventionner
 
 a
 
-les régions d'aménagement [Teneur du 25. 11. 2004] et leurs plans;
+les régions d'aménagement ou les conférences régionales [Teneur du 17. 6. 2007] et leurs plans;
 
 b
 
 les projets (études de base, plans ou mesures) de l'aménagement du territoire de communes, de
-régions d'aménagement [Teneur du 25. 11. 2004] ou de particuliers qui revêtent de l'importance
-du point de vue de l'écologie ou de l'économie, dans la mesure où ils présentent pour lui un
-intérêt particulier;
+régions d'aménagement, de conférences régionales [Teneur du 17. 6. 2007] ou de particuliers qui
+revêtent de l'importance du point de vue de l'écologie ou de l'économie, dans la mesure où ils
+présentent pour lui un intérêt particulier;
 
 c
 
@@ -3273,8 +3347,9 @@ alinéa, lettre c;
 c
 
 les critères déterminant les frais à prendre en compte; à cet égard, les frais de secrétariat des
-régions d'aménagement [Teneur du 25. 11. 2004] ainsi que l'importance des projets du point de
-vue cantonal seront pris en considération de manière appropriée;
+régions d'aménagement ou des conférences régionales [Teneur du 17. 6. 2007] ainsi que
+l'importance des projets du point de vue cantonal seront pris en considération de manière
+appropriée;
 
 d
 
@@ -3284,9 +3359,10 @@ e
 
 la surveillance.
 
-2 Le Conseil-exécutif entend les régions d'aménagement [Teneur du 25. 11. 2004] et les organisations
+2 Le Conseil-exécutif entend les régions d'aménagement ou les conférences régionales [Teneur du 17. 6.
 
-concernées avant d'édicter, de modifier ou d'abroger son ordonnance.
+2007] et les organisations concernées avant d'édicter, de modifier ou d'abroger son ordonnance.
+
 Art. 141
 3. Contributions des propriétaires fonciers
 1 Les propriétaires fonciers paient des contributions d'équipement au sens de l'article 111 ss.
@@ -3301,9 +3377,10 @@ Art. 142
 Les avantages résultant de mesures d'aménagement sont régis par la législation fiscale. En outre, les
 propriétaires fonciers qui profitent d'avantages supplémentaires résultant de mesures d'aménagement,
 notamment en cas d'autorisation de bâtiments et d'installations particuliers ou de constructions
-importantes, peuvent s'engager par voie contractuelle à mettre une part convenable de la plusvalue
+importantes, peuvent s'engager par voie contractuelle à mettre une part convenable de la plus-value
 résultant de l'aménagement à disposition pour certains buts d'intérêt public.
 IV. Dispositions transitoires et finales
+
 1. Exécution
 Art. 143
 1. Décrets
@@ -3405,26 +3482,25 @@ c
 
 la Commission de protection des sites et du paysage (CPS), la Commission pour la sauvegarde
 des intérêts des handicapés dans le domaine de la construction (CHC), la Commission de
-l'aménagement du territoire.
+l'aménagement du territoire;
 
 d
 
 prestations cantonales au sens de l'article 139. [Introduite le 18. 6. 1997]
 
 2. Entrée en vigueur; abrogation et adaptation de dispositions légales
+
 Art. 145
 1. Entrée en vigueur; abrogation de dispositions légales
 1 Le Conseil-exécutif fixe la date de l'entrée en vigueur [1. 1. 1986] de la présente loi.
 2 L'entrée en vigueur entraîne l'abrogation de la loi du 7 juin 1970 sur les constructions.
 
 Art. 146
+2. Adaptation de plans et de prescriptions communaux et régionaux [Teneur du 17. 6. 2007]
+1 Les plans et prescriptions des communes et des régions d'aménagement ou des conférences régionales
 
-2. Adaptation de plans et prescriptions des communes et des régions d'aménagement [Teneur du 25. 11.
-2004]
-1 Les plans et prescriptions des communes et des régions d'aménagement [Teneur du 25. 11. 2004]
-
-doivent au besoin être adaptés à la première occasion aux dispositions de la loi sur l'aménagement du
-territoire [RS 700] et à celles de la présente loi.
+[Teneur du 17. 6. 2007] doivent au besoin être adaptés à la première occasion aux dispositions de la loi sur
+l'aménagement du territoire [RS 700] et à celles de la présente loi.
 2 Leur adaptation rédactionnelle peut suivre une procédure simplifiée. Les règles suivantes s'appliquent
 
 dans ce cas:
@@ -3441,16 +3517,16 @@ selon leur nature et leur contenu.
 b
 
 La modification matérielle des plans et prescriptions qui relèvent de la libre décision de la
-commune ou de la région d'aménagement [Teneur du 25. 11. 2004] ne constitue pas une
-adaptation rédactionnelle.
+commune, de la région d'aménagement ou la conférence régionales [Teneur du 17. 6. 2007] ne
+constitue pas une adaptation rédactionnelle.
 
 c
 
-L'organe compétent est le conseil communal ou le comité directeur de la région d'aménagement
-[Teneur du 25. 11. 2004] . La procédure d'opposition, l'approbation et les recours contre l'arrêté
-d'approbation sont soumis aux articles 60, 61 et 61a. Les oppositions et les recours ne peuvent
-toutefois avoir pour objet que l'étendue ou la nature de l'adaptation prévue. [Teneur du 18. 6.
-1997]
+L'organe compétent est le conseil communal, le comité directeur de la région d'aménagement ou
+le directoire de la conférence régionale. La procédure d'opposition, l'approbation et les recours
+contre l'arrêté d'approbation sont régis par les articles 60 ss. Les oppositions et les recours ne
+peuvent toutefois avoir pour objet que l'étendue ou la nature de l'adaptation prévue. [Teneur du
+17. 6. 2007]
 
 Art. 147
 ... [Abrogé le 5. 12. 1986]
@@ -3471,10 +3547,10 @@ Art. 149
 2.1 Généralités
 1 Les plans et prescriptions des communes (notamment les plans-masse, les prescriptions spéciales en
 
-matière de construction, les plans de viabilité) et des régions d'aménagement [Teneur du 25. 11. 2004] , qui
-ont été adoptés en vertu de l'ancien droit, restent en vigueur pour autant qu'ils ne soient pas en
-contradiction avec les prescriptions impératives du droit de rang supérieur. Les restrictions ci-après
-s'appliquent toutefois dans ce domaine:
+matière de construction, les plans de viabilité) et des régions d'aménagement ou des conférences
+régionales [Teneur du 17. 6. 2007] , qui ont été adoptés en vertu de l'ancien droit, restent en vigueur pour
+autant qu'ils ne soient pas en contradiction avec les prescriptions impératives du droit de rang supérieur.
+Les restrictions ci-après s'appliquent toutefois dans ce domaine:
 a
 
 le droit nouveau n'entraîne pas l'extension de la portée juridique des plans et prescriptions en
@@ -3490,7 +3566,6 @@ vigueur.
 
 nouveau relatives à la procédure et aux compétences. Les procédures en cours sont terminées sous le
 régime de l'ancien droit.
-
 Art. 150
 2.2 Zones régies par des prescriptions spéciales [Teneur du 18. 6. 1997]
 1 Lorsque la construction d'une zone présuppose l'édiction d'un plan de quartier selon la loi du 7 juin 1970
@@ -3552,13 +3627,13 @@ par la commune.
 par des plans ou des prescriptions (art. 64a), ils sont déterminés dans le cadre de la procédure d'octroi du
 permis de construire; pour les monuments sis en zone à bâtir, cette disposition ne vaut que pendant le
 délai de transition conformément au 1er alinéa.
+
 3 Le Conseil-exécutif règle la procédure de reconnaissance des listes et inventaires existants à titre de
 
 recensements architecturaux selon l'article 10d ainsi que des plans et prescriptions communaux désignant
 les monuments historiques (art. 64a).
 Art. 153 [Introduit le 22. 3. 1994]
 5. Obligation de la viabilisation; programme d'équipement
-
 1 Les zones à bâtir existantes doivent être viabilisées dans les 15 ans qui suivent l'entrée en vigueur de la
 
 présente disposition.
@@ -3588,7 +3663,6 @@ BL 1993/714; en vigueur dès le 1. 1. 1994
 ROB 94–76; en vigueur dès le 1. 1. 1995 [ACE no 2619 du 24. 8. 1994]
 18.6.1997 L
 ROB 97–130; en vigueur dès le 1. 1. 1998
-II.
 1. L'octroi de subventions en application des articles 139 et 140 est régi par le droit en vigueur au
 moment du dépôt de la demande.
 2. Les promesses de subvention accordées sur la base de l'ancien droit restent valables.
@@ -3604,8 +3678,13 @@ ROB 01–65; en vigueur dès le 1. 11. 2001
 ROB 02–67 (II.); L sur la protection contre le feu et sur les sapeurs-pompiers (LPFSP); en vigueur dès le 1.
 1. 2003
 25.11.2004 L
+
 ROB 05–49; en vigueur dès le 1. 8. 2005
 14.12.2004 L
 ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
 22.11.2005 L
 ROB 06–40 (art. 63); L sur le notariat (LN); en vigueur dès le 1. 7. 2006
+28.11.2006 L
+ROB 07–87; en vigueur dès le 1. 1. 2008
+17.6.2007 L
+ROB 07–103 (II.); L sur les communes (LCo); en vigueur dès le 1. 1. 2008
