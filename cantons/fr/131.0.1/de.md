@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "131.0.1"
 title: "Gesetz über die Gerichtsorganisation"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/28504/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/28506/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6055"
 format: "pdf"
 ---
@@ -41,24 +41,17 @@ i) ...
 j) der Jugendstrafkammer;
 1
 
-131.0.1
-
 Gerichtsorganisation – G
+
+131.0.1
 
 k) der vom Gesetz vorgesehenen Spezialgerichte.
 Art. 2
 
 II. Verschiedene Gerichtsbehörden
 1. Kantonsgericht
-Das Kantonsgericht besteht aus sieben
-Ersatzrichtern.
 
-Richtern
-
-und
-
-vierzehn
-
+…
 Art. 3
 2. Wirtschaftsstrafgericht
 Das Wirtschaftsstrafgericht ist in den Artikeln 161 ff. dieses Gesetzes
@@ -67,36 +60,42 @@ Art. 4
 3. Bezirksgericht und Präsident
 1 Das Bezirksgericht besteht aus einem Präsidenten, vier Richtern und acht
 Ersatzrichtern.
-2 Das Wahlkollegium ist befugt, selbst im Verlauf einer Amtsperiode, den
-gleichen Richter mit den Funktionen eines Gerichtspräsidenten in zwei
-Gerichtskreisen zu betrauen, oder für jeden Gerichtskreis wieder einen
-Gerichtspräsidenten zu ernennen. Es kann desgleichen den gleichen
-Richter zu dem Amt des Präsidenten eines Bezirksgerichtes und des
-Vizepräsidenten eines andern Bezirksgerichtes ernennen oder, umgekehrt,
-wieder zwei verschiedene Richter ernennen.
-3 Das Wahlkollegium ist befugt, mehrere Präsidenten und Vizepräsidenten
-zu ernennen und die Zahl der Richter und der Ersatzrichter eines
-Bezirksgerichtes zu erhöhen . Dieses kann in zwei oder mehrere Kammern
-eingeteilt werden. In diesem Falle setzt das Kantonsgericht die Befugnisse
-der Präsidenten und der Vizepräsidenten und die Organisation der
-Kammern durch ein Reglement fest.
+2 Der Justizrat ist befugt, den gleichen Richter mit den Funktionen eines
+Gerichtspräsidenten in zwei Gerichtskreisen zu betrauen. Es kann
+desgleichen den gleichen Richter zu dem Amt des Präsidenten eines
+Bezirksgerichtes und des Vizepräsidenten eines andern Bezirksgerichtes
+ernennen oder, umgekehrt, wieder zwei verschiedene Richter ernennen.
+3 Der Grosse Rat ist befugt, auf Antrag des Justizrats mehrere Präsidenten
+und Vizepräsidenten zu ernennen und die Zahl der nicht ständigen
+Magistratspersonen und der Ersatzrichter eines Bezirksgerichtes zu
+erhöhen. Dieses kann in zwei oder mehrere Kammern eingeteilt werden. In
+diesem Falle setzt das Kantonsgericht die Befugnisse der Präsidenten und
+der Vizepräsidenten und die Organisation der Kammern durch ein
+Reglement fest.
+4 Ausnahmsweise kann der Justizrat in dringenden Fällen einen
+Präsidenten für höchstens sechs Monate ernennen. Er teilt dies
+unverzüglich der Justizkommission mit.
 Art. 5
 4. Friedensgericht
 1 Das Friedensgericht besteht aus dem Friedensrichter, zwei Beisitzern und
-zwei Ersatzbeisitzern.
+sechs Ersatzbeisitzern.
 2 Es wird vom Friedensrichter präsidiert.
-Art. 6
-5. Jugendstrafkammer, Staatsanwaltschaft
-Die Jugendstrafkammer und die Staatsanwaltschaft
-Spezialgesetzen.
-
-unterliegen
+3 Der Grosse Rat ist befugt, auf Antrag des Justizrats mehrere
+Friedensrichter zu wählen und die Zahl der Beisitzer und der
+Ersatzbeisitzer zu erhöhen.
 
 2
 
 Gerichtsorganisation – G
 
+Art. 6
+5. Jugendstrafkammer, Staatsanwaltschaft
+Die Jugendstrafkammer und die Staatsanwaltschaft
+Spezialgesetzen.
+
 131.0.1
+
+unterliegen
 
 Art. 7
 
@@ -120,33 +119,35 @@ Wirtschaftsstrafgerichts, die sich auf das gesamte Kantonsgebiet
 erstrecken, bleiben vorbehalten.
 Art. 10
 4. Friedensgerichtskreise
-Das Gesetz bestimmt die Anzahl und die Abgrenzung
-Friedensgerichtskreise. Der Staatsrat bezeichnet deren Hauptorte.
-
-der
-
+1 Es bestehen sieben Friedensgerichtskreise.
+2 Die Einteilung der Friedensgerichtskreise ist die gleiche wie jene der
+Verwaltungsbezirke.
+3 Die Hauptorte der Verwaltungsbezirke sind gleichzeitig die Hauptorte
+der Friedensgerichtskreise.
 II. KAPITEL
-Wählbarkeit, Ernennungen, Dauer der Beamtungen, Eid
+Wählbarkeit, Ernennungen, Funktionsdauer, Eid
 Art. 11
 
-I. Wählbarkeit
-1. Allgemeine Bedingungen
-Wählbar zu den Stellen der richterlichen Gewalt sind die Aktivbürger,
-welche das fünfundzwanzigste Altersjahr vollendet haben.
+I. Wahl der Richter
+1. Allgemeine Voraussetzungen
+Die Wahl der Richter wird in einem Spezialgesetz geregelt.
 Art. 12
+
 2. Verwandtschaft
+
 1 Es können nicht gleichzeitig derselben Gerichtsbehörde angehören:
-a) Verwandte in direkter Linie und Adoptiveltern und -kinder;
-b) Ehegatten und die eingetragenen Partner;
-c) Verschwägerte ersten Grades (Schwiegervater oder -mutter und
-Schwiegersohn oder -tochter);
-d) voll- und halbbürtige Brüder und Schwestern;
+
 3
 
 Gerichtsorganisation – G
 
 131.0.1
 
+a) Verwandte in direkter Linie und Adoptiveltern und -kinder;
+b) Ehegatten und die eingetragenen Partner;
+c) Verschwägerte ersten Grades (Schwiegervater oder -mutter und
+Schwiegersohn oder -tochter);
+d) voll- und halbbürtige Brüder und Schwestern;
 e) Verwandte und Verschwägerte dritten Grades (Onkel, Tante, Neffe und
 Nichte);
 f) Geschwisterkinder;
@@ -159,90 +160,84 @@ Gerichtsschreiber anwendbar.
 3 Wird eine Schwägerschaft in einem der obgenannten Grade gebildet, so
 verzichtet derjenige, welcher sie begründet hat, damit auf sein Amt.
 Art. 13
+…
+
 3. Bezirksgerichtspräsident
-Der Bezirksgerichtspräsident muss:
-a) im Besitz eines Befähigungsausweises als Anwalt oder Notar sein
-oder
-b) Lizentiat der Rechte sein und sich über genügende praktische
-Kenntnisse zur Ausübung des Amtes ausgewiesen haben.
+
 Art. 14
 ...
 
 4. Präsidenten, Beisitzer, Ersatzmänner der Schwurgerichtshöfe
 
 Art. 15
-5. Kantonsgerichts- und Bezirksgerichtsschreiber
-Die Gerichtsschreiber und die Redaktionssekretäre des Kantonsgerichtes
-und die Bezirksgerichtsschreiber müssen Lizentiaten oder Doktoren der
-Rechte sein.
+5. Bezirksgerichts- und Friedensgerichtsschreiber
+Die Gerichtsschreiber der Bezirksgerichte und der Friedensgerichte
+müssen Inhaber eines Lizentiats oder Masters der Rechte sein.
 Art. 16
 
 II. Ernennungen und Dauer der Beamtungen
 1. Kantonsgericht
-1 Die Richter und Ersatzrichter des Kantonsgerichtes werden einzeln vom
-Grossen Rat auf fünf Jahre ernannt.
-2 Mindestens zwei Richter müssen deutscher Sprache sein.
+1 Die Richter und Ersatzrichter des Kantonsgerichtes werden vom Grossen
+Rat gewählt.
+2…
 Art. 17
 2. Präsident des Kantonsgerichtes
 1 Der Präsident des Kantonsgerichtes wird vom Grossen Rat für ein Jahr
-ernannt.
-2 Er kann nicht unmittelbar wieder gewählt werden.
+gewählt.
+
 4
 
 Gerichtsorganisation – G
 
 131.0.1
 
+2 Er kann nicht unmittelbar wieder gewählt werden.
+
 Art. 18
 
-3. Präsidenten, Richter, Ersatzrichter der Bezirksgerichte;
+3. Präsidenten, Richter, Ersatzrichter der Bezirksgerichte,
 Friedensrichter, Beisitzer, Ersatzbeisitzer der Friedensgerichte
-1 Die Präsidenten, Richter und Ersatzrichter der Bezirksgerichte, die
-Friedensrichter, die Beisitzer und die Ersatzrichter der Friedensgerichte
-werden vom Wahlkollegium, das aus dem Staatsrat und dem
-Kantonsgericht gebildet ist, einzeln auf fünf Jahre ernannt.
-2 Das Wahlkollegium setzt seine Organisation in einem Reglement fest; es
-wird vom Präsidenten des Staatsrates präsidiert; es tritt jedes Mal
-zusammen, wenn sein Präsident es für nötig erachtet oder wenn drei
-Mitglieder es durch ein begründetes, unterzeichnetes und dem Präsidenten
-eingereichtes Gesuch verlangen.
+Die Präsidenten, die Richter und die Ersatzrichter der Bezirksgerichte, die
+Friedensrichter, die Beisitzer und die Ersatzbeisitzer der Friedensgerichte
+werden vom Grossen Rat gewählt.
 Art. 19
 
 4. Gerichtsschreiber und weitere Mitarbeiter der
 Kantonsgerichtsschreiberei
-Die
-Gerichtsschreiber
-und
-die
-übrigen
-Mitarbeiter
-Kantonsgerichtsschreiberei werden vom Kantonsgericht angestellt.
 
-der
-
+…
 Art. 20
 
 5. Gerichtsschreiber und weitere Mitarbeiter der
 Bezirksgerichts- und Friedensgerichtsschreibereien
 1 Die Gerichtsschreiber und die übrigen Mitarbeiter der Bezirksgerichtsund der Friedensgerichtsschreibereien werden nach der Gesetzgebung über
 das Staatspersonal angestellt.
-2 Die nebenamtlichen Friedensgerichtsschreiber werden jedoch vom
-Staatsrat auf vier Jahre ernannt.
-
+2…
 Art. 20bis IIbis. Altersgrenze
 Die Richter, die ihr Amt hauptberuflich ausüben, scheiden am Ende des
 Kalenderjahres, in welchem sie das 65. Altersjahr vollendet haben, aus
 ihrem Amte aus, jene, die ihr Amt nebenberuflich ausüben, am Ende des
 Kalenderjahres, in welchem sie das 70. Altersjahr vollendet haben.
 Art. 21
+…
+
 III. Vakanzen und Ablauf der Amtsdauer
-1 Wird im Kantonsgericht eine Beamtung frei oder ist die Amtsdauer eines
-Richters oder eines Ersatzrichters des Kantonsgerichtes abgelaufen, so
-nimmt der Grosse Rat in seiner nächsten ordentlichen oder
-ausserordentlichen Session die nötigen Ernennungen vor.
-2 Für die übrigen Gerichtsbeamtungen nimmt die zuständige Behörde die
-nötigen Ernennungen innert drei Monaten seit der Vakanz oder dem
-Ablauf der Amtsdauer vor.
+
+Art. 22
+
+IV. Eid
+1. Im Allgemeinen
+
+…
+Art. 23
+…
+
+2. Richter und Ersatzrichter des Kantonsgerichtes
+
+Art. 24
+…
+
+3. Andere Richter
 
 5
 
@@ -250,22 +245,6 @@ Gerichtsorganisation – G
 
 131.0.1
 
-Art. 22
-
-IV. Eid
-1. Im Allgemeinen
-Die Richter und Mitarbeiter des Gerichtswesens werden vor ihrem
-Amtsantritt auf getreue Pflichterfüllung beeidigt.
-Art. 23
-2. Richter und Ersatzrichter des Kantonsgerichtes
-Die Richter und die Ersatzrichter des Kantonsgerichts leisten den Eid vor
-dem Grossen Rat.
-Art. 24
-3. Andere Richter
-1 Die Bezirksgerichtspräsidenten leisten den Eid vor dem Staatsrat.
-2 Die Richter und die Ersatzrichter der Bezirksgerichte, die Friedensrichter
-sowie die Beisitzer und die Ersatzbeisitzer der Friedensgerichte leisten den
-Eid vor dem Oberamtmann.
 Art. 25
 
 4. Gerichtsschreiber, Mitarbeiter der Gerichtsschreibereien und
@@ -289,33 +268,57 @@ c) die Bezirksrichter;
 d) die Friedensrichter und die Beisitzer der Friedensgerichte;
 e) die Schreiber und Mitarbeiter des Kantonsgerichts
 Bezirksgerichte;
-
-und
-
-der
-
-6
-
-131.0.1
-
-Gerichtsorganisation – G
-
 f) die Friedensgerichtsschreiber.
 Art. 48
 2. Verwaltungsbeamtung
 Es können keine Verwaltungsbeamtung versehen:
 a) die Kantonsrichter;
 b) die Bezirksgerichtspräsidenten;
+bbis)die Friedensrichter;
 c) die Schreiber und Mitarbeiter des Kantonsgerichts
-Bezirksgerichte.
+Bezirksgerichte;
+d) die Friedensgerichtsschreiber.
+
+und
+
+der
+
+und
+
+der
+
 Art. 49
 3. Anwaltsberuf
 Den Anwaltsberuf können nicht ausüben:
-a) die Kantonsrichter;
-b) die Bezirksgerichtspräsidenten;
-c) die Bezirksrichter;
-d) die Friedensrichter und die Beisitzer der Friedensgerichte;
-e) die Schreiber und Mitarbeiter des Kantonsgerichts
+6
+
+Gerichtsorganisation – G
+
+131.0.1
+
+a)
+b)
+c)
+d)
+e)
+
+und
+
+der
+
+und
+
+der
+
+und
+
+der
+
+die Kantonsrichter;
+die Bezirksgerichtspräsidenten;
+die Bezirksrichter;
+die Friedensrichter und die Beisitzer der Friedensgerichte;
+die Schreiber und Mitarbeiter des Kantonsgerichts
 Bezirksgerichte;
 f) die Friedensgerichtsschreiber.
 Art. 50
@@ -325,7 +328,8 @@ a) die Kantonsrichter;
 b) die Bezirksgerichtspräsidenten;
 c) die Friedensrichter;
 d) die Schreiber und Mitarbeiter des
-Bezirksgerichte.
+Bezirksgerichte;
+e) die Friedensgerichtsschreiber.
 
 Kantonsgerichts
 
@@ -334,44 +338,29 @@ Art. 51
 Es können keine andere entgeltliche Beschäftigung ausüben:
 a) die Kantonsrichter;
 b) die Bezirksgerichtspräsidenten;
+bbis)die Friedensrichter;
 c) die Schreiber und Mitarbeiter des Kantonsgerichts
-Bezirksgerichte.
+Bezirksgerichte;
+d) die Friedensgerichtsschreiber.
 
-und
-
-der
-
-und
-
-der
-
-und
-
-der
-
-und
-
-der
-
+Art. 51a 5bis. Weitere Berufsrichter
+Die Unvereinbarkeiten gemäss diesem Kapitel sind auch auf Berufsrichter
+anwendbar, die in den Artikeln 47–50 nicht genannt werden.
+Art. 52
+6. Ausnahmen
+1 Die Bestimmungen der Artikel 47 bis 51 sind auf die Ersatzrichter und
+die Ersatzbeisitzer nicht anwendbar.
+2
+Der Justizrat kann ausnahmsweise bei den Mitgliedern des
+Kantonsgerichtes oder bei anderen Richtern oder Mitarbeitern des
 7
 
 Gerichtsorganisation – G
 
 131.0.1
 
-Art. 52
-6. Ausnahmen
-1 Die Bestimmungen der Artikel 47 bis 51 sind auf die Ersatzrichter und
-die Ersatzbeisitzer nicht anwendbar.
-2 Das Kantonsgericht kann bezüglich seiner Mitglieder oder anderer
-Richter
-oder
-Mitarbeiter
-des
-Gerichtswesens
-ausnahmsweise
-Abweichungen von den Bestimmungen der Artikel 47, 48 und 51 gestatten,
-sofern dadurch der Verwaltung des Gerichtswesens kein Nachteil entsteht.
+Gerichtswesens Abweichungen von den Artikeln 47–51a gestatten, sofern
+dadurch der Verwaltung des Gerichtswesens kein Nachteil entsteht.
 3 Die Vorschriften dieses Gesetzes oder anderer Gesetze, die von den
 Bestimmungen der Artikel 47 bis 51 abweichen, bleiben vorbehalten.
 Art. 53
@@ -402,13 +391,6 @@ Verwalter, Revisor oder Liquidator die Partei ist;
 e) wenn er mit dem Bevollmächtigten einer Partei in direkter Linie
 verwandt oder verschwägert ist, oder wenn er dessen Ehegatte oder
 eingetragener Partner ist oder war.
-
-8
-
-Gerichtsorganisation – G
-
-131.0.1
-
 Art. 54
 2. Ablehnungsgründe
 Ein Richter oder Mitarbeiter des Gerichtswesens kann von einer Partei
@@ -420,6 +402,13 @@ ein
 besonderes
 Pflichtoder
 Abhängigkeitsverhältnis besteht;
+
+8
+
+Gerichtsorganisation – G
+
+131.0.1
+
 b) wenn er mit dem Anwalt oder Bevollmächtigten einer Partei in der
 Seitenlinie bis zum zweiten Grad verwandt oder verschwägert ist;
 c) wenn andere ernsthafte Gründe seine Unparteilichkeit bezweifeln
@@ -439,18 +428,29 @@ Ablehnung zu begehren. Im letzteren Fall ist den Parteien zur
 Geltendmachung der Ablehnung eine kurze Frist anzusetzen.
 Art. 56
 4. Ausstandsbegehren
-1 Will eine Partei den Ausstand einer Gerichtsperson (Art. 53 und 54)
+Will eine Partei den Ausstand einer Gerichtsperson (Art. 53 und 54)
 verlangen, so hat sie dies sofort nach Bekanntwerden des
 Ausstandsgrundes vor der zuständigen Behörde zu erklären, bei Ablehnung
 unter Strafe der Verwirkung.
 2 Das Begehren hat die Tatsachen, welche den Ausstand begründen, sowie
 die Beweismittel zu enthalten.
+1
+
 Art. 57
+
 5. Zuständigkeit
+
 1 Im Streitfall entscheidet über den Ausstand:
+
 a) wenn es sich um ein Mitglied eines Gerichtes handelt, das Gericht,
 nach Ersetzung des Betroffenen durch einen Ersatzrichter oder einen
 Ersatzbeisitzer;
+b) wenn es sich um einen Mitarbeiter handelt, die Behörde, welcher er
+unterstellt ist;
+c) wenn es sich um die Mehrheit eines Gerichtes, Ersatzrichter und
+Ersatzbeisitzer inbegriffen, handelt, das Kantonsgericht;
+d) wenn es sich um einen Einzelrichter oder um den Präsidenten des
+Untersuchungsrichteramtes handelt, dessen Stellvertreter;
 
 9
 
@@ -458,12 +458,6 @@ Gerichtsorganisation – G
 
 131.0.1
 
-b) wenn es sich um einen Mitarbeiter handelt, die Behörde, welcher er
-unterstellt ist;
-c) wenn es sich um die Mehrheit eines Gerichtes, Ersatzrichter und
-Ersatzbeisitzer inbegriffen, handelt, das Kantonsgericht;
-d) wenn es sich um einen Einzelrichter oder um den Präsidenten des
-Untersuchungsrichteramtes handelt, dessen Stellvertreter;
 dbis) wenn es sich um einen Untersuchungsrichter handelt, der Präsident
 des Untersuchungsrichteramtes;
 e) wenn es sich um den Staatsanwalt handelt, die Strafkammer;
@@ -496,19 +490,18 @@ Bst. g vorgesehene Gericht mit der Hauptsache befasst.
 4 Im Falle des Ausstandes der Mehrheit des Kantonsgerichtes, Ersatzrichter
 inbegriffen, bleibt das in Artikel 57 Bst. h vorgesehene Sondergericht mit
 der Hauptsache befasst.
+5 Im Falle des Ausstandes der Mehrheit des Sondergerichtes von fünf
+Bezirksgerichtspräsidenten bleibt das in Artikel 57 Bst. i vorgesehene
+Sondergericht mit der Hauptsache befasst.
+6 Sind der Staatsanwalt und sein Substitut beide im Ausstand, so
+bezeichnet der Staatsrat einen Staatsanwalt ad hoc.
+
 10
 
 Gerichtsorganisation – G
 
 131.0.1
 
-5
-
-Im Falle des Ausstandes der Mehrheit des Sondergerichtes von fünf
-Bezirksgerichtspräsidenten bleibt das in Artikel 57 Bst. i vorgesehene
-Sondergericht mit der Hauptsache befasst.
-6 Sind der Staatsanwalt und sein Substitut beide im Ausstand, so
-bezeichnet der Staatsrat einen Staatsanwalt ad hoc.
 Art. 59
 7. Verfahren
 Die Prozessordnungen regeln das Ausstandsverfahren.
@@ -522,44 +515,16 @@ werden.
 vorgenommenen Amtshandlungen als nichtig erklärt werden.
 IV. KAPITEL
 Interne Organisation der Gerichtsbehörden
-Art. 61
+Art. 61–65
+…
 
 I. Kantonsgericht
-1. Sitz
-1 Der Sitz des Kantonsgerichtes befindet sich in Freiburg.
-2 Die Richter und Mitarbeiter des Kantonsgerichtes müssen in dieser Stadt
-oder in deren Umgebung wohnen.
 
-Art. 62
-2. Vizepräsident
-Das Kantonsgericht ernennt seinen Vizepräsidenten auf ein Jahr aus dem
-Kreise seiner Richter.
-Art. 63
-3. Gerichtshöfe und Kammern
-Das Kantonsgericht bezeichnet auf ein Jahr die Präsidenten, Mitglieder
-und Ersatzrichter seiner verschiedenen Gerichtshöfe und Kammern.
-Art. 64
-4. Gerichtsschreiberei
-1 Das Kantonsgericht besitzt einen Gerichtsschreiber und einen Adjunkten.
-Es kann je nach Bedürfnis einen oder mehrere Redaktionssekretäre
-ernennen.
-11
-
-Gerichtsorganisation – G
-
-131.0.1
-
-2
-
-Das Kantonsgericht setzt die Anzahl der andern Mitarbeiter der
-Gerichtsschreiberei fest.
-
-Art. 65
-5. Weibel
-Das Kantonsgericht besitzt einen oder mehrere Weibel, welche es selbst
-auf vier Jahre ernennt.
-Art. 66–68 II. Schwurgericht
+Art. 66–68
 ...
+
+II. Schwurgericht
+
 Art. 69
 
 III. Bezirksgericht
@@ -567,17 +532,23 @@ III. Bezirksgericht
 1 Der Sitz des Bezirksgerichtes befindet sich am Bezirkshauptort.
 2 Der Gerichtspräsident und der Gerichtsschreiber müssen im Bezirk
 wohnen.
-3 Der Staatsrat kann Abweichungen von der Regel des Absatzes 2
+3 Der Justizrat kann Abweichungen von der Regel des Absatzes 2
 gestatten, sofern dadurch der Verwaltung des Gerichtswesens kein
 Nachteil entsteht; in diesem Fall bezeichnet er den Ort, an dem der
 betreffende Präsident oder Gerichtsschreiber zu wohnen hat.
 4 Die Richter und die Ersatzrichter müssen im Bezirk wohnen.
 Art. 70
 2. Vizepräsident
-1 Der Vizepräsident des Bezirksgerichts wird vom Wahlkollegium auf fünf
-Jahre ernannt.
+1 Der Vizepräsident des Bezirksgerichts wird vom Grossen Rat gewählt.
 2 Er vertritt den Präsidenten sowohl im Vorsitz des Gerichts als auch in
 seinem Amt als Richter.
+
+11
+
+Gerichtsorganisation – G
+
+131.0.1
+
 Art. 70bis 3. Zivilgericht
 Das Bezirksgericht bezeichnet auf ein Jahr zwei Richter für das
 Zivilgericht.
@@ -593,15 +564,8 @@ Gerichtsschreiberadjunkten ernennen.
 3
 Der Staatsrat setzt die Anzahl der andern Mitarbeiter der
 Gerichtsschreiberei fest.
-
-12
-
-Gerichtsorganisation – G
-
 Art. 72
 ...
-
-131.0.1
 
 5. Weibel
 
@@ -616,26 +580,35 @@ Friedensgerichtssitzungen an einem anderen Ort bewilligen.
 müssen in der Regel im Kreise wohnen.
 Art. 74
 2. Stellvertreter des Friedensrichters
-Der erste Beisitzer des Friedensgerichts oder im Falle seiner Verhinderung
-der zweite Beisitzer vertreten den Friedensrichter sowohl im Vorsitz des
-Friedensgerichts als auch im Amt als Versöhnungsrichter.
+1 Der Stellvertreter des Friedensrichters wird unter den übrigen
+Friedensrichtern ausgewählt.
+2 Er vertritt den Friedensrichter sowohl im Vorsitz des Friedensgerichts als
+auch in seinen übrigen Aufgaben.
 Art. 75
+
 3. Gerichtsschreiberei
+
 1 Jedes Friedensgericht hat einen Gerichtsschreiber.
-2 Der Staatsrat ist befugt, selbst im Verlauf einer Amtsperiode, dem
-gleichen Mitarbeiter das Amt des Friedensgerichtsschreibers in zwei oder
-mehreren Kreisen zu überbinden, oder umgekehrt wieder einen
-Gerichtsschreiber in jedem Kreise zu ernennen.
+2
+
+Der Staatsrat kann je nach Bedürfnis einen oder mehrere
+Gerichtsschreiberadjunkten ernennen.
+3 Die Anzahl der übrigen Mitarbeiter der Gerichtsschreiberei wird vom
+Staatsrat bestimmt.
+
+12
+
+Gerichtsorganisation – G
+
+131.0.1
+
 Art. 76
 
 V. Sondergericht
 1. Sondergericht von fünf Bezirksgerichtspräsidenten
 A. Auslosung
-Die Auslosung der fünf Bezirksgerichtspräsidenten, welche
-Sondergericht bilden sollen, erfolgt durch den Staatsratspräsidenten.
-
-das
-
+Die Auslosung der fünf Bezirksgerichtspräsidenten, welche das
+Sondergericht bilden sollen, erfolgt durch den Präsidenten des Justizrates.
 Art. 77
 B. Vorsitz
 Das Sondergericht ernennt seinen Präsidenten und seinen Vizepräsidenten
@@ -644,24 +617,9 @@ Art. 78
 C. Ersatzrichter
 1 Die Bezirksgerichtspräsidenten, welche nicht als Mitglieder des
 Sondergerichts ausgelost wurden, sind Ersatzrichter.
-
-13
-
-131.0.1
-
-Gerichtsorganisation – G
-
 2 Im Falle der Verhinderung aller Ersatzrichter beruft der Präsident des
-
-Sondergerichtes einen ausserordentlichen
+Sondergerichtes einen ausserordentlichen Ersatzrichter unter den
 Vizepräsidenten der Bezirksgerichte.
-
-Ersatzrichter
-
-unter
-
-den
-
 Art. 79
 D. Gerichtsschreiberei
 Der Präsident des Sondergerichtes bezeichnet einen Schreiber unter den
@@ -671,10 +629,12 @@ E. Sitz
 Das Sondergericht tagt in Freiburg.
 Art. 81
 2. Vom Grossen Rat ernanntes Sondergericht
-1 Die Artikel 77, 79 und 80 sind auf das vom Grossen Rat ernannte
+Die Artikel 77, 79 und 80 sind auf das vom Grossen Rat ernannte
 Sondergericht anwendbar.
 2 Bei der Ernennung der Mitglieder des Sondergerichtes ernennt der
 Grosse Rat ausserdem noch vier Ersatzrichter.
+1
+
 Art. 82
 
 VI. Allgemeine Bestimmungen
@@ -684,7 +644,15 @@ A. Befugnisse
 2 Er bestimmt die Sitzungen und erlässt die Vorladungen.
 3 Er bereitet die Verhandlungen vor, leitet sie und übt die Sitzungspolizei
 aus.
+
+13
+
+Gerichtsorganisation – G
+
+131.0.1
+
 4 Er wacht über die Aufrechterhaltung der Ordnung und des Anstandes
+
 während der Verhandlungen und ruft die Personen, welche davon
 abweichen, zur Ordnung.
 5 Er kann die Personen, welche sich seinen Befehlen widersetzen, aus dem
@@ -697,18 +665,8 @@ Personen, welche zur Verhandlung erscheinen, das Wort.
 8 Er leitet die Beratungen des Gerichtes.
 9 Er beruft das Gericht nötigenfalls zu einer ausserordentlichen Sitzung
 ein.
-
-14
-
-Gerichtsorganisation – G
-
-131.0.1
-
-10
-
-Er unterzeichnet alle Akten und Ausfertigungen, die vom Gericht
+10 Er unterzeichnet alle Akten und Ausfertigungen, die vom Gericht
 ausgehen.
-
 Art 83
 B. Verhinderung des Präsidenten
 Im Falle der Verhinderung des Gerichtspräsidenten wird er durch den
@@ -732,6 +690,13 @@ andern Akten, welche von der Behörde ausgehen, der er unterstellt ist, und
 unterzeichnet sie.
 3 Er untersteht der Behörde, welcher er zugeteilt ist, und deren Präsidenten
 und hat ihre Weisungen zu befolgen.
+
+14
+
+Gerichtsorganisation – G
+
+131.0.1
+
 Art. 86
 B. Verhinderung des Gerichtsschreibers
 Im Falle der Verhinderung des Gerichtsschreibers und seines Vertreters
@@ -745,6 +710,47 @@ welche ihm von Gesetzes wegen zustehen.
 2 Er untersteht der Aufsicht des Gerichtspräsidenten.
 3 Der Weibel kann auf der Gerichtsschreiberei der Behörde, welcher er
 unterstellt ist, zu Büroarbeiten angehalten werden.
+Art. 88
+
+5. Öffentlichkeit der Verhandlungen
+
+1 Soweit das Gesetz es nicht anders vorschreibt, sind die Verhandlungen
+
+vor Gericht öffentlich.
+
+2 Das Gericht ordnet im Interesse des Staates, der öffentlichen Ordnung
+
+oder guten Sitten oder wenn es das gerechtfertigte Interesse einer Partei
+oder einer beteiligten Person dringend gebietet, den vollständigen oder
+teilweisen Ausschluss der Öffentlichkeit an.
+Art. 89
+
+6. Zusammensetzung der Gerichte
+
+1 Die Gerichte müssen aus einer ungeraden Anzahl von Richtern bestehen.
+2
+
+Sie können tagen und Entscheide fällen, nur wenn sie gesetzmässig
+bestellt sind.
+Art. 90
+
+7. Abstimmung
+
+1 Die Gerichte fällen ihre Urteile, fassen ihre Beschlüsse und nehmen die
+
+Ernennungen vor mit der absoluten Mehrheit der Stimmen.
+
+2 Jeder Richter hat die Pflicht, sich zu äussern.
+
+Art. 91
+8. Ferien und Urlaub
+Die Ferien der Zivilgerichte beginnen am 1. Juli und enden am 31.
+August.
+2 Während der Ferien sitzen die Zivilgerichte nur in Dringlichkeitsfällen.
+3 Das Kantonsgericht kann im Einvernehmen mit dem Staatsrat seinen
+Mitgliedern und andern Richtern und Mitarbeitern des Gerichtswesens auf
+begründetes Gesuch hin Urlaub gewähren.
+1
 
 15
 
@@ -752,41 +758,41 @@ Gerichtsorganisation – G
 
 131.0.1
 
-Art. 88
-5. Öffentlichkeit der Verhandlungen
-1 Soweit das Gesetz es nicht anders vorschreibt, sind die Verhandlungen
-vor Gericht öffentlich.
-2 Das Gericht ordnet im Interesse des Staates, der öffentlichen Ordnung
-oder guten Sitten oder wenn es das gerechtfertigte Interesse einer Partei
-oder einer beteiligten Person dringend gebietet, den vollständigen oder
-teilweisen Ausschluss der Öffentlichkeit an.
-Art. 89
-6. Zusammensetzung der Gerichte
-1 Die Gerichte müssen aus einer ungeraden Anzahl von Richtern bestehen.
-2 Sie können tagen und Entscheide fällen, nur wenn sie gesetzmässig
-bestellt sind.
-Art. 90
-7. Abstimmung
-1 Die Gerichte fällen ihre Urteile, fassen ihre Beschlüsse und nehmen die
-Ernennungen vor mit der absoluten Mehrheit der Stimmen.
-2 Jeder Richter hat die Pflicht, sich zu äussern.
-Art. 91
-8. Ferien und Urlaub
-1 Die Ferien der Zivilgerichte beginnen am 1. Juli und enden am 31.
-August.
-2 Während der Ferien sitzen die Zivilgerichte nur in Dringlichkeitsfällen.
-3 Das Kantonsgericht kann im Einvernehmen mit dem Staatsrat seinen
-Mitgliedern und andern Richtern und Mitarbeitern des Gerichtswesens auf
-begründetes Gesuch hin Urlaub gewähren.
 Art. 92
 9. Verordnungsrecht des Kantonsgerichts
-1 Soweit nicht im Gesetz geregelt, bestimmt das Kantonsgericht auf dem
+Soweit nicht im Gesetz geregelt, bestimmt das Kantonsgericht auf dem
 Reglementsweg:
-a) seine interne Organisation und die Art, wie es seine Beschlüsse fasst;
-b) die Organisation der Bezirksgerichte;
-c) die Organisation der Friedensgerichte.
-2 Die Entscheide des Kantonsgerichts können durch fünf Richter gefasst
-werden, wenn sie einstimmig sind.
+a) die Organisation der Bezirksgerichte;
+b) die Organisation der Friedensgerichte.
+V. KAPITEL
+Tätigkeit, Aufsicht und Verantwortlichkeit
+Art. 93
+I. Unabhängigkeit der Gerichte
+Die Gerichte sind unabhängig und in der Ausübung ihrer Rechtsprechung
+nur den Bestimmungen des Rechtes unterworfen.
+Art. 94
+II. Aufgaben des Kantonsgerichts
+Das Kantonsgericht sorgt für eine zweckmässige Organisation und
+Geschäftsführung der Gerichtsbehörden.
+2 Es erlässt zu diesem Zweck entsprechende Reglemente und Weisungen,
+erteilt Instruktionen und trifft alle notwendigen Massnahmen.
+3 Es kann von den Gerichtsbehörden alle zur Ausübung seiner Tätigkeit
+notwendigen Informationen verlangen und Kontrollen vornehmen.
+4 Es informiert den Justizrat über Zustände und Vorkommnisse, die ein
+Eingreifen dieser Behörde oder des Grossen Rates erfordern könnten. Es
+erstattet ihm jährlich Bericht.
+1
+
+Art. 95
+IIbis. Aufsicht
+1 Die Gerichtsbehörden unterstehen der Aufsicht des Justizrats; die
+Einzelheiten werden in der Spezialgesetzgebung geregelt.
+2 Sie erstatten dieser Behörde einen jährlichen Tätigkeitsbericht und liefern
+ihr alle zur Ausübung ihrer Tätigkeit notwendigen Informationen.
+Art. 96
+IIter. Befugnisse des Staatsrates
+Der Staatsrat übt gegenüber den Gerichtsbehörden die Befugnisse aus, die
+das Gesetz in seine Zuständigkeit legt, namentlich im Bereich der Finanzund der Personalverwaltung.
 
 16
 
@@ -794,58 +800,12 @@ Gerichtsorganisation – G
 
 131.0.1
 
-V. KAPITEL
-Aufsicht, Disziplin, Verantwortlichkeit
-Art. 93
-I. Unabhängigkeit der Gerichte
-Die Gerichte sind unabhängig und in der Ausübung ihrer Rechtsprechung
-nur den Bestimmungen des Rechtes unterworfen.
-Art. 94
-
-II. Aufsicht
-1. Rechenschaftsbericht an den Grossen Rat
-Das Kantonsgericht legt dem Grossen Rat jedes Jahr einen allgemeinen,
-ausführlichen Bericht über alle Zweige der Gerichtsverwaltung vor.
-Art. 95
-2. Durch das Kantonsgericht
-1 Unter Vorbehalt der Unabhängigkeit der Urteile übt das Kantonsgericht
-die unmittelbare Aufsicht über die Gerichtsverwaltung aus.
-2 Es überwacht seine Mitglieder sowie die übrigen Behörden, Richter und
-Mitarbeiter des Gerichtswesens in ihrer Amtsausübung.
-3 Es gibt den Behörden, Richtern und Mitarbeitern des Gerichtswesens von
-Amtes wegen oder auf Gesuch hin die nötigen Weisungen.
-4 Es kann von den Behörden, Richtern und Mitarbeitern des
-Gerichtswesens jederzeit Auskunft über die Gerichtsverwaltung verlangen.
-5 Die Bezirksgerichtspräsidenten und die Oberamtmänner legen dem
-Kantonsgericht jedes Jahr einen ausführlichen Bericht über die
-Gerichtsverwaltung in ihrem Bezirk vor . Ebenso erstattet der Präsident des
-Untersuchungsrichteramtes
-Bericht
-über
-die
-Tätigkeit
-der
-Untersuchungsrichter.
-Art. 96
-3. Durch den Staatsrat
-1 Der Staatsrat überwacht allgemein die Gerichtsverwaltung.
-2 Er übermittelt seine Beobachtungen dem Kantonsgericht und kann
-schwere Fälle vor den Grossen Rat bringen.
 Art. 97
-4. Aufsicht und Kontrolle der Gerichtsschreibereien
+IIquater. Aufsicht und Kontrolle der Gerichtsschreibereien
 1 Der Gerichtspräsident übt die Aufsicht über die Gerichtsschreiberei aus,
 erteilt die nötigen Weisungen und überwacht die regelmässige Erledigung
 der Geschäfte.
-2 Das Kantonsgericht inspiziert wenigstens einmal im Jahr die Kanzleien
-der Bezirksgerichte, des Untersuchungsrichteramtes und der Oberämter .
-17
-
-Gerichtsorganisation – G
-
-131.0.1
-
-Es inspiziert die Friedensgerichtsschreibereien, so oft es dies für nötig hält
-.
+2…
 3 Die Finanzkontrolle über die Kanzleien des Kantonsgerichts, der
 Bezirksgerichte, des Untersuchungsrichteramtes, der Friedensgerichte und
 der Oberämter wird vom Finanzinspektorat ausgeübt.
@@ -857,101 +817,8 @@ Mitarbeiter des Gerichtswesens wird durch das Gesetz über die Haftung
 der Gemeinwesen und ihrer Amtsträger geregelt.
 Art. 99–108
 ...
-Art. 109
-
-IV. Disziplinarische Verantwortlichkeit
-1. Fälle
-Die Richter und Mitarbeiter des Gerichtswesens unterliegen in folgenden
-Fällen Disziplinarmassnahmen:
-a) wenn sie sich in der Ausübung ihres Amtes, sei es absichtlich, sei es
-fahrlässig, einer Pflichtverletzung schuldig gemacht haben;
-b) wenn ihr Verhalten mit der Würde ihrer Beamtung unvereinbar ist;
-c) wenn sie unvereinbare Beamtungen oder Berufe ausüben.
-Art. 110 2. Massnahmen
-1 Gegen die Richter und Mitarbeiter des Gerichtswesens können, je nach
-der Schwere der Schuld, folgende Disziplinarmassnahmen ergriffen
-werden:
-a) Ordnungsruf;
-b) Rüge in Abwesenheit oder in Gegenwart der Gerichtsbehörde;
-c) Busse bis zu 1000 Franken;
-d) Einstellung im Amt mit Verlust des Gehaltes für höchstens sechs
-Monate;
-e) Versetzung in das provisorische Dienstverhältnis;
-f) Widerruf.
-2 Die Versetzung in das provisorische Dienstverhältnis findet auf die
-Richter keine Anwendung.
-18
-
-Gerichtsorganisation – G
-
-131.0.1
-
-3 Es können einzig die in Absatz 1 aufgeführten Disziplinarmassnahmen
-
-verhängt werden. Jede Massnahme kann jedoch mit der Androhung des
-Widerrufs verbunden werden.
-4
-Ausnahmsweise können verschiedene Disziplinarmassnahmen
-gleichzeitig verhängt werden.
-Art. 111 3. Verjährung
-1 Es kann keine Disziplinarmassnahme mehr verhängt werden, wenn zwei
-Jahre verflossen sind seit dem Tag, an dem die Handlung begangen wurde,
-welche die Massnahme gerechtfertigt hätte.
-2 Handelt es sich jedoch um eine strafbare Handlung, welche die
-Strafgesetze einer längeren Verjährungsfrist unterwerfen, so findet diese
-Verjährungsfrist auf die Disziplinarmassnahmen Anwendung.
-Art. 112 4. Garantien im Verfahren
-Disziplinarmassnahmen können nur nach Durchführung einer
-Untersuchung verhängt werden.
-2 Die dem Richter oder Mitarbeiter vorgeworfenen Handlungen werden
-ihm von Amtes wegen zur Kenntnis gebracht. Er hat das Recht, die Akten
-einzusehen, sich auszusprechen, eine Ergänzung der Untersuchung zu
-verlangen und sich zu verteidigen. Er kann einen Rechtsbeistand beiziehen.
-3 Von den Disziplinarmassnahmen, welche ausführlich zu begründen sind,
-ist der betroffene Richter oder Mitarbeiter schriftlich in Kenntnis zu
-setzen.
-1
-
-Art. 113 5. Kantonsrichter
-1 Befindet sich ein Kantonsrichter in einem der in Artikel 109
-vorgesehenen Fälle, so muss die Beschwerde oder die Anzeige an den
-Präsidenten des Grossen Rates gerichtet werden, welcher sofort das Büro
-einberuft.
-2 Das Büro des Grossen Rates ernennt eine Kommission von fünf
-Mitgliedern, welche den betroffenen Richter einvernimmt und alle
-sachdienlichen Auskünfte einholt.
-3 Die Akten werden darauf dem Staatsrat und dem Kantonsgericht zur
-Einsichtnahme überwiesen.
-4 Der Grosse Rat stimmt in seiner nächsten Session nach Anhörung des
-Berichtes der Kommission geheim ab.
-5 Beschliesst er, der Beschwerde oder Anzeige Folge zu geben, so kann der
-Grosse Rat selbst einen Ordnungsruf oder Tadel aussprechen oder den Fall
-19
-
-Gerichtsorganisation – G
-
-131.0.1
-
-einem Sondergericht von fünf durch das Los bestimmten
-Bezirksgerichtspräsidenten überweisen, das die Massnahme verhängt.
-6 Der Grosse Rat handelt nötigenfalls von Amtes wegen.
-Art. 114 6. Andere Richter und Mitarbeiter
-1 Befindet sich ein anderer Richter oder Mitarbeiter als die in Artikel 113
-genannten in einem der in Artikel 109 vorgesehenen Fälle, so muss die
-Beschwerde oder die Anzeige an das Kantonsgericht gerichtet werden, das
-die Massnahme verhängt.
-2 Das Kantonsgericht handelt nötigenfalls von Amtes wegen.
-Art. 114bis 7. Vorprüfung
-1
-Die Grossratskommission oder das Kantonsgericht kann bei
-Einstimmigkeit beschliessen, auf offensichtlich unzulässige Beschwerden
-oder Anzeigen nicht einzutreten, oder solche, die von vornherein
-unbegründet erscheinen, abzuweisen.
-2 In diesem Fall gilt die Angelegenheit als erledigt.
-Art. 114ter 8. Information der Anzeige erstattenden Person
-Die Anzeige erstattende Person hat keine Verfahrensrechte. Die Behörde
-teilt ihr jedoch mit, ob sie aufgrund der Anzeige etwas veranlasst hat oder
-nicht.
+Art. 109–114ter IV. Disziplinarische Verantwortlichkeit
+…
 Art. 115 V. Strafrechtliche Verantwortlichkeit
 Die strafrechtliche Verantwortlichkeit der Richter und Mitarbeiter des
 Gerichtswesens ist den Bestimmungen der Strafgesetze unterstellt.
@@ -964,16 +831,15 @@ I. Amtshandlungen der Behörden des Kantons
 1. Im Innern des Kantons
 Die Gerichtsbehörden des Kantons haben das Recht, ihre Amtshandlungen
 auf dem ganzen Gebiet des Kantons vorzunehmen.
-
-20
+Art. 117 2. Auf dem Gebiet eines andern Kantons
+1 In Zivilsachen können die Gerichtsbehörden des Kantons ihre
+Amtshandlungen auf dem Gebiet eines andern Kantons nur mit
+17
 
 Gerichtsorganisation – G
 
 131.0.1
 
-Art. 117 2. Auf dem Gebiet eines andern Kantons
-1 In Zivilsachen können die Gerichtsbehörden des Kantons ihre
-Amtshandlungen auf dem Gebiet eines andern Kantons nur mit
 Bewilligung der zuständigen Behörde dieses Kantons vornehmen. Die
 Bestimmungen der interkantonalen Konkordate bleiben vorbehalten .
 2 In Strafsachen gilt Artikel 355 des Schweizerischen Strafgesetzbuches,
@@ -1006,15 +872,10 @@ Gerichtsbehörden fremder Staaten
 1 Haben die Gerichtsbehörden des Kantons an Behörden fremder Staaten
 Mitteilungen oder Gesuche zu richten, so wenden sie sich an das Amt für
 Justiz, das die nötigen Massnahmen trifft.
-2 Die Bestimmungen der internationalen Abkommen und der Gesetzgebung
-über internationale Rechtshilfe in Strafsachen sind vorbehalten.
-
-21
-
-Gerichtsorganisation – G
-
-131.0.1
-
+2
+Die Bestimmungen der internationalen Abkommen und der
+Gesetzgebung über internationale Rechtshilfe in Strafsachen sind
+vorbehalten.
 Art. 121
 
 V. Beziehungen der Gerichtsbehörden des Kantons zum
@@ -1023,6 +884,13 @@ Staaten
 Der Verkehr zwischen den Gerichtsbehörden des Kantons und dem
 Bundesrat und den Regierungen anderer Kantone oder fremder Staaten
 findet durch Vermittlung des Staatsrates statt.
+
+18
+
+Gerichtsorganisation – G
+
+131.0.1
+
 VII. KAPITEL
 Verhandlungssäle, Archive, Bedarfsmaterial, Gefängnisse
 Art. 122
@@ -1046,8 +914,9 @@ Art. 123
 
 2. Andere Gerichtsbehörden
 A. Räumlichkeiten
-1 Die Gemeinden der Hauptorte der Gerichtsbezirke haben auf Kosten des
-Kantons zur Verfügung zu stellen und zu unterhalten:
+1 Die Gemeinden der Hauptorte der Gerichtsbezirke und die Gemeinden
+der Hauptorte der Friedensgerichtskreise haben auf Kosten des Kantons
+zur Verfügung zu stellen und zu unterhalten:
 a) die nötigen Säle und andern Räumlichkeiten für die verschiedenen am
 Bezirkshauptort tagenden Behörden;
 b) zweckmässig ausgestattete Räumlichkeiten für das Bezirksarchiv.
@@ -1057,35 +926,35 @@ Räume nicht den Bedürfnissen entsprechen.
 1ter Der den Gemeinden geschuldete Mietzins wird vertraglich, wenn nötig
 nach Einholen eines Gutachtens, festgelegt. Kommt keine Einigung
 zustande, so entscheidet die Enteignungskommission.
-2 Die Gemeinden der Hauptorte der Friedensgerichtskreise haben die von
-den Friedensrichtern und den Friedensgerichten benötigten Säle und
-Räumlichkeiten zur Verfügung zu stellen und zu unterhalten. Die aus
-dieser Verpflichtung sich ergebenden Kosten sind von den Gemeinden des
-22
+2…
+Art. 124
+…
+
+B. Mobiliar, Heizung, Beleuchtung
+
+Art. 125 II. Bedarfsmaterial
+1 Der Staat liefert den Gerichten, den Friedensgerichten sowie den
+Richtern und Mitarbeitern des Gerichtswesens die Register und das
+Büromaterial, deren sie bedürfen.
+2…
+19
 
 Gerichtsorganisation – G
 
 131.0.1
 
-Kreises zu tragen, entsprechend dem Verhältnis ihrer Bevölkerungszahl.
-Im Falle von Streitigkeit über den Umfang dieser Kosten entscheidet der
-Oberamtmann.
-Art. 124 B. Mobiliar, Heizung, Beleuchtung
-Die Kosten für das Mobiliar, die Heizung und die Beleuchtung der nötigen
-Säle und anderen Räumlichkeiten für die Behörden, welche am Hauptort
-des Friedensgerichtskreises tagen, gehen zu Lasten der Gemeinden des
-Kreises im Verhältnis zu ihrer Einwohnerzahl.
-Art. 125 II. Bedarfsmaterial
-1 Der Staat liefert den Gerichten sowie den Richtern und Mitarbeitern des
-Gerichtswesens die Register und das Büromaterial, deren sie bedürfen.
-2 Die Materialkosten der Friedensgerichte, einschliesslich der Kosten für
-die Bibliothek, gehen zu Lasten der Gemeinden des Kreises im Verhältnis
-zu ihrer Einwohnerzahl.
 3 Die Kosten des übrigen Bedarfsmaterials gehen zu Lasten des Staates.
-Art. 126 III. Gefängnisse
+
+Art. 126
+
+III. Gefängnisse
+
 1 Der Staat errichtet und unterhält eine genügende Anzahl Gefängnisse im
+
 Kanton.
+
 2 Der Staatsrat bestimmt die Anzahl, die Standorte, die Organisation und
+
 den Betrieb der Gefängnisse.
 Art. 127–128
 ...
@@ -1101,25 +970,30 @@ Der Staatsrat erlässt in einem Reglement die für die Verhandlungssäle und
 andern Räumlichkeiten, die Archive, das Bedarfsmaterial, die Gefängnisse
 nötigen Vorschriften, soweit das Gesetz keine diesbezüglichen
 Bestimmungen enthält.
+VIII. KAPITEL
+Besoldungen, Entschädigungen und Kosten
+Art. 131
 
-23
+I. Besoldungen der Richter und Mitarbeiter des Gerichtswesens
+
+1 Die Besoldungen der Kantonsrichter, der Bezirksgerichtspräsidenten, der
+
+Friedensrichter und der Mitarbeiter des Gerichtswesens werden durch die
+Spezialgesetzgebung festgesetzt.
+2 Die Entlöhnung der übrigen Mitglieder der Gerichte wird vom Staatsrat
+festgesetzt.
+
+Art. 132 II. Entschädigungen
+Der Staatsrat setzt auf Grund eines offiziellen Distanzanzeigers in einem
+Tarif die Reiseentschädigungen für die Mitglieder der Gerichte und die
+Anwälte fest.
+
+20
 
 Gerichtsorganisation – G
 
 131.0.1
 
-VIII. KAPITEL
-Besoldungen, Entschädigungen und Kosten
-Art. 131 I. Besoldungen der Richter und Mitarbeiter des Gerichtswesens
-1 Die Besoldungen der Kantonsrichter, der Bezirksgerichtspräsidenten und
-der Mitarbeiter des Gerichtswesens werden durch die Spezialgesetzgebung
-festgesetzt.
-2 Die Entlöhnung der übrigen Mitglieder der Gerichte wird vom Staatsrat
-festgesetzt.
-Art. 132 II. Entschädigungen
-Der Staatsrat setzt auf Grund eines offiziellen Distanzanzeigers in einem
-Tarif die Reiseentschädigungen für die Mitglieder der Gerichte und die
-Anwälte fest.
 Art. 133 III. Gerichtskosten
 Der Staatsrat setzt in einem Tarif die Gerichtskosten fest.
 ZWEITER TITEL
@@ -1139,13 +1013,6 @@ Art. 136 III. Andere Befugnisse
 Der Friedensrichter besorgt ausserdem die Geschäfte, trifft die
 Massnahmen und fasst die Beschlüsse, welche das Gesetz in seine
 Zuständigkeit legt.
-
-24
-
-Gerichtsorganisation – G
-
-131.0.1
-
 Art. 137 IV. Verhinderung des Friedensrichters und seiner Stellvertreter
 Im Falle der Verhinderung des Friedensrichters und seiner Stellvertreter
 bezeichnet das Kantonsgericht einen ausserordentlichen Stellvertreter.
@@ -1156,6 +1023,13 @@ Art. 138 Zuständigkeit
 seine Zuständigkeit legt.
 2 Es besorgt ausserdem die Geschäfte, trifft die Massnahmen und fasst die
 Beschlüsse, welche das Gesetz in seine Zuständigkeit legt.
+
+21
+
+Gerichtsorganisation – G
+
+131.0.1
+
 III. KAPITEL
 Bezirksgerichtspräsident
 Art. 139 I.Vermögensrechtliche Sachen
@@ -1175,14 +1049,7 @@ Bezirksgericht
 Art. 142 I. Zusammensetzung
 1 Das Bezirksgericht besteht als Zivilgericht aus dem Präsidenten und zwei
 Richtern.
-25
-
-Gerichtsorganisation – G
-
-131.0.1
-
 2 Bei Entscheiden über Beschwerden muss das Bezirksgericht von einem
-
 Berufsrichter im Sinne von Artikel 13 präsidiert werden.
 Art. 143
 
@@ -1196,6 +1063,12 @@ Art. 144 2. Nichtvermögensrechtliche Sachen
 Das Bezirkszivilgericht erkennt unter Vorbehalt der Appellation über nicht
 vermögensrechtliche Streitsachen, die das Gesetz nicht in die
 Zuständigkeit einer andern Behörde legt.
+22
+
+Gerichtsorganisation – G
+
+131.0.1
+
 Art. 145 3. Andere Befugnisse
 Das Bezirkszivilgericht erkennt ausserdem über Streitsachen, besorgt die
 Geschäfte, trifft die Massnahmen und fasst die Beschlüsse, welche das
@@ -1203,26 +1076,15 @@ Gesetz in seine Zuständigkeit legt.
 V. KAPITEL
 Kantonsgericht
 Art. 146 I. Gerichtshöfe
-1 Für
-die Zivilrechtspflege bildet das Kantonsgericht folgende
+1 Für die Zivilrechtspflege bildet das Kantonsgericht namentlich folgende
 Gerichtshöfe:
-a) zwei oder mehr Appellationshöfe mit je drei Richtern;
-b) ...
-c) ...
-d) einen Moderationshof von drei Richtern.
+a) zwei oder mehr Appellationshöfe;
+b) einen Moderationshof.
 2 Das Reglement für das Kantonsgericht legt die Zuständigkeit der
 verschiedenen Appellationshöfe fest.
-3 Auf Antrag eines seiner Mitglieder tagt der zuständige Appellationshof
-zu fünft, unter Zuzug von zwei anderen Richtern oder Ersatzrichtern.
+3…
 4 Das Kantonsgericht bezeichnet unter seinen Mitgliedern oder den
 Ersatzrichtern für jeden Gerichtshof zwei Ersatzrichter.
-
-26
-
-Gerichtsorganisation – G
-
-131.0.1
-
 Art. 147
 
 II. Appellationshof
@@ -1234,8 +1096,12 @@ Art. 148
 
 2. Zivilkassationshof
 
-Art. 149 3. Als einzige Instanz
+Art. 149
+
+3. Als einzige Instanz
+
 1 Ein Appellationshof erkennt als einzige kantonale Instanz über appellable
+
 Zivilsachen, mit Ausnahme der Standesklagen, der Unterhaltsklage des
 Kindes, der Auslagenersatzklage der unverheirateten Mutter und der
 Unterhaltsklage eines Verwandten, wenn die Parteien übereingekommen
@@ -1245,6 +1111,12 @@ Zivilgerichtshof zu bringen.
 Streitwert, über vermögensrechtliche Zivilsachen betreffend den Gebrauch
 einer Geschäftsfirma, den Schutz der Fabrik- und Handelsmarken, der
 Herkunftsbezeichnung von Waren, der gewerblichen Auszeichnungen und
+23
+
+Gerichtsorganisation – G
+
+131.0.1
+
 der gewerblichen Muster und Modelle sowie über die Erfindungspatente
 und das Urheberrecht an Werken der Literatur und Kunst.
 3
@@ -1262,13 +1134,6 @@ die aus anderen Gesetzesbestimmungen abgeleitet werden, so erkennt der
 Appellationshof über den gesamten Rechtsstreit.
 Art. 150
 ...
-
-27
-
-Gerichtsorganisation – G
-
-131.0.1
-
 Art. 150bis 4. Moderationshof
 Der Moderationshof erkennt über Streitsachen, die das Gesetz in seine
 Zuständigkeit legt.
@@ -1287,6 +1152,12 @@ Die Verfolgung der Straftaten ist Aufgabe:
 a) der Kantonspolizei;
 b) des Untersuchungsrichters;
 c) der Strafkammer;
+24
+
+Gerichtsorganisation – G
+
+131.0.1
+
 d) der übrigen gesetzlich dazu ermächtigten Behörden.
 Art. 153 2. Beurteilung
 Die Beurteilung der Straftaten fällt in die Zuständigkeit:
@@ -1300,13 +1171,6 @@ g) der übrigen gesetzlich dazu ermächtigten Behörden.
 Art. 154 3. Befugnisse
 Die Befugnisse der Behörden der Strafrechtspflege werden durch die
 Strafprozessordnung und die Spezialgesetze festgelegt.
-
-28
-
-Gerichtsorganisation – G
-
-131.0.1
-
 Art. 155
 
 II. Untersuchungsrichteramt
@@ -1325,10 +1189,19 @@ die Mitarbeiter der Bezirksgerichtsschreibereien.
 5 Die Untersuchungsrichter können für Sitzungen die Räumlichkeiten der
 anderen Gerichtsbehörden benutzen.
 Art. 156 2. Präsident
-1 Neben seiner Aufgabe als Untersuchungsrichter hat der Präsident des
+Neben seiner Aufgabe als Untersuchungsrichter hat der Präsident des
 Amtes folgende Befugnisse:
 a) Er leitet die administrativen Angelegenheiten und vertritt das Amt
 gegenüber Dritten.
+
+1
+
+25
+
+Gerichtsorganisation – G
+
+131.0.1
+
 b) Er entscheidet über die Verteilung der Angelegenheiten auf die
 Untersuchungsrichter. Solange kein Untersuchungsrichter mit der
 Sache befasst ist, leitet und beaufsichtigt er die Gerichtspolizei.
@@ -1339,27 +1212,24 @@ d) Er nimmt die übrigen Befugnisse wahr, die das Gesetz ihm überträgt.
 2 Für sein Präsidentenamt hat er Anspruch auf eine Entschädigung, die
 vom Staatsrat festgesetzt wird.
 Art. 157 3. Reglement des Amtes
-1 Das Amt legt in einem Reglement seine Organisation und seine
+Das Amt legt in einem Reglement seine Organisation und seine
 Arbeitsweise fest, soweit sie nicht im Gesetz geregelt sind.
 2 Dieses Reglement bedarf der Genehmigung durch das Kantonsgericht
 und ist in den für die Rechtsetzung vorgesehenen Formen zu
 veröffentlichen.
-
-29
-
-Gerichtsorganisation – G
-
-131.0.1
+1
 
 Art. 158 4. Ausserordentlicher Untersuchungsrichter
 Die Strafkammer kann in allen Fällen, in denen sie es für nötig erachtet,
 einen ausserordentlichen Untersuchungsrichter mit der Durchführung einer
 oder mehrerer Strafuntersuchungen beauftragen.
 Art. 159 III. Polizeirichter
-1 Der Bezirksgerichtspräsident übt als Einzelrichter das Amt des
+Der Bezirksgerichtspräsident übt als Einzelrichter das Amt des
 Polizeirichters aus.
 2 Bei Verhinderung des Präsidenten und des Vizepräsidenten bezeichnet
 das Kantonsgericht einen Stellvertreter.
+1
+
 Art. 160 IV. Bezirksstrafgericht
 Das Bezirksgericht besteht als Strafgericht aus einem Präsidenten und vier
 Richtern.
@@ -1372,6 +1242,12 @@ Gerichtsbarkeit sich auf das ganze Kantonsgebiet erstreckt. Der Sitz seiner
 Verwaltung befindet sich in Freiburg.
 2 Das Wirtschaftsstrafgericht besteht aus einem Präsidenten, einem
 Vizepräsidenten und zwölf Richtern, von denen mindestens sechs die
+26
+
+Gerichtsorganisation – G
+
+131.0.1
+
 nötigen Fachkenntnisse für die Behandlung der dem Gericht übertragenen
 Fälle besitzen müssen.
 3 Der Präsident und der Vizepräsident haben die gleiche Stellung wie die
@@ -1379,9 +1255,8 @@ Gerichtspräsidenten. Sie bedürfen einer angemessenen Ausbildung im
 Wirtschafts- und Finanzwesen. Sie können daneben das Amt eines
 Untersuchungsrichters oder eines Gerichtspräsidenten in Angelegenheiten
 ausüben, für die nicht das Wirtschaftsstrafgericht zuständig ist.
-
 Art. 162 2. Arbeitsweise
-1 Das Wirtschaftsstrafgericht tagt mit dem Präsidenten und vier Richtern
+Das Wirtschaftsstrafgericht tagt mit dem Präsidenten und vier Richtern
 als Beisitzer; mindestens zwei der Beisitzer verfügen über Fachkenntnisse.
 2 Das Wirtschaftsstrafgericht tagt in der Regel am Gerichtsstand der
 Strafverfolgung.
@@ -1395,23 +1270,28 @@ Gerichtsbehörden benutzen.
 3 Das Wirtschaftsstrafgericht wählt seinen Gerichtsschreiber aus denen der
 ordentlichen Behörden aus oder stellt jemand zu diesem Zweck für die
 Dauer der betreffenden Verfahren an.
-30
-
-Gerichtsorganisation – G
-
-131.0.1
+1
 
 Art. 163 3. Ergänzendes Recht
 Soweit nichts anderes bestimmt ist, gelten für das Wirtschaftsstrafgericht
 im Übrigen sinngemäss die Vorschriften über die Zusammensetzung und
 die Arbeitsweise der Bezirksgerichte.
 Art. 164 VI. Strafkammer und Strafappellationshof
-1 Die Strafkammer und der Strafappellationshof sind Abteilungen des
+Die Strafkammer und der Strafappellationshof sind Gerichtshöfe des
 Kantonsgerichts und bestehen aus drei Richtern.
 2 Das Kantonsgericht bezeichnet unter seinen Mitgliedern oder den
 Ersatzrichtern für jede Abteilung zwei Ersatzrichter.
+1
+
 Art. 165–168
 ...
+
+27
+
+Gerichtsorganisation – G
+
+131.0.1
+
 VIERTER TITEL
 Schluss- und Übergangsbestimmungen
 Art. 169
@@ -1436,13 +1316,6 @@ Die Strafprozessordnung für den Kanton Freiburg vom 11. Mai 1927,
 abgeändert durch das Einführungsgesetz zum Schweizerischen
 Strafgesetzbuch für den Kanton Freiburg vom 7. Februar 1940 und durch
 das Gesetz vom 9. Mai 1944 zur Teilrevision der Strafprozessordnung und
-
-31
-
-Gerichtsorganisation – G
-
-131.0.1
-
 des Einführungsgesetzes zum Schweizerischen Strafgesetzbuch, wird mit
 dem Inkrafttreten dieses Gesetzes wie folgt abgeändert:
 ...
@@ -1456,6 +1329,13 @@ Inkrafttreten dieses Gesetzes wie folgt abgeändert:
 Art. 173 5. Einführungsgesetz zum SchKG
 Das Gesetz vom 11. Mai 1891 für die Einführung des Bundesgesetzes über
 Schuldbetreibung und Konkurs, abgeändert durch das Gesetz vom 17.
+
+28
+
+Gerichtsorganisation – G
+
+131.0.1
+
 November 1916, wird mit dem Inkrafttreten dieses Gesetzes wie folgt
 abgeändert:
 ...
@@ -1472,20 +1352,13 @@ namentlich:
 1. das Gesetz vom 26. Mai 1848 über die Organisation der Rechtspflege;
 2. das Gesetz vom 29. Mai 1869 betreffend die Organisation der
 Rechtspflege und die Befugnisse der Gerichtsbehörden in Strafsachen;
-3. das Gesetz vom 24. November 1879 betreffend Abänderung der Artikel
-38, 39, 42 und 128 des Gesetzes vom 29. Mai 1848 über die
+3. das Gesetz vom 24. November 1879 betreffend Abänderung der
+Artikel 38, 39, 42 und 128 des Gesetzes vom 29. Mai 1848 über die
 Organisation der Rechtspflege;
 4. das Gesetz vom 26. Februar 1885 betreffend Reorganisation der
 Kantonsgerichtsschreiberei;
 5. das Gesetz vom 5. Oktober 1889 betreffend Aufhebung des Gesetzes
 vom 15. November 1869 über die Zeit und Dauer der Gerichtsferien;
-
-32
-
-Gerichtsorganisation – G
-
-131.0.1
-
 6. das Gesetz vom 26. November 1892 in Abänderung der Artikel 138
 Bst. a und 141 Bst. b des Gesetzes betreffend die Einrichtung der
 Rechtspflege vom 26. Mai 1848;
@@ -1505,6 +1378,12 @@ Streitigkeiten bezüglich des Schutzes der gewerblichen Muster und
 Modelle;
 11. das Gesetz vom 3. Mai 1933 über die zivilrechtlichen Streitigkeiten
 betreffend das Urheberrecht.
+29
+
+Gerichtsorganisation – G
+
+131.0.1
+
 Art. 178–179ter VI. Übergangsbestimmungen
 ...
 Art. 180 VII. Inkrafttreten
@@ -1512,4 +1391,4 @@ Der Staatsrat ist mit der Veröffentlichung dieses Gesetzes beauftragt. Er
 bestimmt den Zeitpunkt des Inkrafttretens. 1)
 1) Datum des Inkrafttretens: 15. September 1950 (StRB: 25.7.1950).
 
-33
+30
