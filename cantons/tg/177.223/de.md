@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "177.223"
 title: "Verordnung des Regierungsrates zur Besoldungsverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/90941/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/90942/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18323"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ Zuordnung
 1) Fassung gemäss RRV vom 5. Dezember 2000.
 2) Fassung gemäss RRV vom 25. Mai 2004.
 
-1/2007
+1/2008
 
 1
 
@@ -106,7 +106,7 @@ Die Umschreibungen der Richtpositionen befinden sich im Anhang.
 
 2
 
-1/2007
+1/2008
 
 Besoldungsverordnung - RRV
 
@@ -162,7 +162,7 @@ Lohnerhöhungen
 
 1) 177.22
 
-1/2007
+1/2008
 
 3
 
@@ -219,7 +219,7 @@ Verwaltungsgericht in der Regel innert 20 Tagen.
 
 4
 
-1/2007
+1/2008
 
 Besoldungsverordnung - RRV
 
@@ -271,7 +271,7 @@ Leistungsprämien
 
 1) Fassung gemäss RRV vom 25. Mai 2004.
 
-1/2007
+1/2008
 
 5
 
@@ -331,7 +331,7 @@ Das Gesuch kann abgelehnt werden, wenn dienstliche Gründe entgegenstehen.
 
 6
 
-1/2007
+1/2008
 
 Besoldungsverordnung - RRV
 
@@ -392,7 +392,7 @@ Sozialzulagen
 
 2006.
 
-1/2007
+1/2008
 
 7
 
@@ -451,7 +451,7 @@ gemäss RRV vom 28. November 2006, in Kraft gesetzt auf den
 
 8
 
-1/2007
+1/2008
 
 Besoldungsverordnung - RRV
 
@@ -506,7 +506,7 @@ Bereitschaftsdienst
 1) Fassung gemäss RRV vom 5. Dezember 2000.
 2) Indexstand 101.8 Punkte (Basis: 1993)
 
-1/2007
+1/2008
 
 9
 
@@ -550,31 +550,31 @@ und überprüft diese Anordnung jährlich.
 
 Anspruch
 
+Höhe
+
 § 29
 1
 Anspruch auf Zulagen für Überstunden besteht nur für die vom
 Regierungsrat bestimmten Verwaltungseinheiten oder Personalkategorien.
 2)2 Die Ausgestaltung des Anspruches in den zulagenberechtigten Verwaltungseinheiten ist durch deren Leitung zu regeln.
-
+§ 30
+1
+Die Zulage für Überstunden beträgt 25 % der auf eine Stunde umgerechneten Besoldung.
 1) Indexstand 101.8 Punkte (Basis: 1993)
 2) Fassung gemäss RRV vom 5. Dezember 2000.
 
 10
 
-1/2007
+1/2008
 
 Besoldungsverordnung - RRV
 
-§ 30
-1
-Die Zulage für Überstunden beträgt 25 % der auf eine Stunde umgerechneten Besoldung.
-2
+177.223
+
 Für Überstunden während der Nacht sowie an Samstagen und öffentlichen Ruhetagen wird nur die Zulage oder der Zeitzuschlag gemäss § 26
 ausgerichtet.
 
-177.223
-
-Höhe
+2
 
 III. Besoldung unter besonderen Umständen
 1. Allgemein
@@ -605,13 +605,16 @@ Dauert die Dienstaussetzung wegen Krankheit oder Unfall länger als
 zwölf Monate, ist der Grad der Arbeitsunfähigkeit der anspruchsberechtigten Person monatlich dem Lohnbüro zu melden; die aufgrund einer
 teilweisen Arbeitsfähigkeit auszubezahlende Besoldung, welche 80 % der
 bisherigen Besoldung übersteigt, wird im Folgemonat ausbezahlt.
+3
+Die im zweiten Jahr zu leistenden Pensionskassenbeiträge werden durch
+das Reglement der Pensionskasse geregelt.
 
 Anspruch im
 zweiten Jahr
 
 1) 177.22
 
-1/2007
+1/2008
 
 11
 
@@ -619,13 +622,10 @@ zweiten Jahr
 
 Besoldungsverordnung - RRV
 
-Die im zweiten Jahr zu leistenden Pensionskassenbeiträge werden durch
-das Reglement der Pensionskasse geregelt.
 4
 Die Kürzung gemäss § 21 Absatz 1 der Besoldungsverordnung des
 Grossen Rates 1) berücksichtigt die im zweiten Jahr erfolgende Reduktion
 der Leistungen auf 80 % der bisherigen Besoldung.
-3
 
 Arztzeugnis,
 Vertrauensarzt
@@ -670,7 +670,7 @@ zu erteilen und Unterlagen zur Verfügung zu stellen.
 
 12
 
-1/2007
+1/2008
 
 Besoldungsverordnung - RRV
 
@@ -722,7 +722,7 @@ oder Unfall
 1) Fassung gemäss RRV vom 28. Juni 2005.
 2) 177.22
 
-1/2007
+1/2008
 
 13
 
@@ -781,7 +781,7 @@ unbezahlter Urlaub gewährt.
 
 14
 
-1/2007
+1/2008
 
 Besoldungsverordnung - RRV
 
@@ -833,7 +833,7 @@ Kündigung
 2) SR 834.1
 3) 177.22
 
-1/2007
+1/2008
 
 15
 
@@ -887,7 +887,7 @@ Der 13. Monatslohn ist in sämtlichen Jahresgrundbesoldungen inbegriffen.
 
 16
 
-1/2007
+1/2008
 
 Besoldungsverordnung - RRV
 
@@ -902,17 +902,12 @@ darauffolgenden Monat entschädigt.
 3
 Für den ersten Monat kann eine Akontozahlung in der Höhe des monatlichen Besoldungsanspruches ausbezahlt werden.
 § 47
-Ausgehend von einer Normalarbeitszeit von 42 Stunden pro Woche
-betragen die Sollstunden zu 100 % beziehungsweise der Stundenteiler:
-1. bei 4 Wochen Ferien:
-1936 Stunden;
-2. bei 5 Wochen Ferien:
-1894 Stunden;
-3. bei 6 Wochen Ferien:
-1852 Stunden.
-1)2 Zur Berechnung des Stundenansatzes bei Auszahlung von Überstunden
+1)1 Ausgehend von einer Normalarbeitszeit von 42 Stunden pro Woche betragen die Sollstunden zu 100% beziehungsweise der Stundenteiler:
+1. bei 23 Arbeitstagen Ferien: 1910 Stunden;
+2. bei 27 Arbeitstagen Ferien: 1877 Stunden;
+3. bei 30 Arbeitstagen Ferien: 1852 Stunden.
+2)2 Zur Berechnung des Stundenansatzes bei Auszahlung von Überstunden
 oder eines positiven Arbeitszeitsaldos ist bei Personen mit einem Beschäftigungsgrad ab 100 % der Teiler von 2184 zu berücksichtigen
-1
 
 177.223
 
@@ -925,23 +920,21 @@ V. Spezielle Besoldungen
 Inhaberinnen oder Inhaber einzelner Nebenämter
 § 48
 1
-Die Vorschriften der Besoldungsverordnung des Grossen Rates 2) gelten
+Die Vorschriften der Besoldungsverordnung des Grossen Rates 3) gelten
 auch für die Kommissionsmitglieder, Expertinnen, Experten, Inhaberinnen und Inhaber einzelner Nebenämter, soweit die folgenden Bestimmungen keine Abweichungen vorsehen.
-2
-Es besteht kein Anspruch auf Sozialzulagen, Dienstaltersgeschenke
-sowie Besoldung bei Arbeitsverhinderung infolge von Krankheit, Nichtberufsunfällen, Schwangerschaft und Niederkunft, Erfüllung gesetzlicher
-Pflichten oder Ausübung eines öffentlichen Amtes.
 
 Geltung der
 Besoldungsverordnung
 
-1) Fassung gemäss RRV vom 16. Januar 2006, in Kraft gesetzt auf den 1. Januar
+1) Fassung gemäss Verordnung vom 27. November 2007 betreffend die Änderung
 
+der RRV über die Rechtsstellung des Staatspersonals, in Kraft gesetzt auf den 1.
+Januar 2008.
+2) Fassung gemäss RRV vom 16. Januar 2006, in Kraft gesetzt auf den 1. Januar
 2006.
+3) 177.22
 
-2) 177.22
-
-1/2007
+1/2008
 
 17
 
@@ -949,19 +942,21 @@ Besoldungsverordnung
 
 Besoldungsverordnung - RRV
 
+2
+Es besteht kein Anspruch auf Sozialzulagen, Dienstaltersgeschenke
+sowie Besoldung bei Arbeitsverhinderung infolge von Krankheit, Nichtberufsunfällen, Schwangerschaft und Niederkunft, Erfüllung gesetzlicher
+Pflichten oder Ausübung eines öffentlichen Amtes.
+3
 Die voll- oder hauptamtlich vom Kanton beschäftigten Magistratspersonen, Mitarbeiterinnen und Mitarbeiter haben keinen Anspruch auf
 zusätzliche Entschädigung für derartige Einsätze. Soweit ihr Einsatz zu
 Überstunden führt, können diese durch Freizeit kompensiert werden.
 4
 Das Personalamt führt eine Liste der Kommissionen, Expertinnen,
 Experten, Inhaber und Inhaberinnen einzelner Nebenämter.
-3
 
 Besoldung
 
 Stundenansätze
-
-Sektionschefinnen und -chefs
 
 § 49
 1
@@ -980,37 +975,25 @@ Entschädigung.
 § 50
 1
 Kommissionsmitglieder, Expertinnen, Experten, Inhaberinnen und Inhaber einzelner Nebenämter werden in der Regel pro Stunde entschädigt.
-1)2 Die Berechnung der Stundenansätze erfolgt aufgrund eines einheitlichen Teilers von 1936 Stunden.
+1)2 Die Berechnung der Stundenansätze erfolgt aufgrund eines einheitlichen Teilers von 1910 Stunden.
 3
 Im Falle von Kommissionen ist für gleiche Arbeiten der Mitglieder ein
 einheitlicher Zeitaufwand in Rechnung zu stellen.
-§ 51
-1
-Die Entschädigung der Sektionschefinnen und -chefs richtet sich nach
-dem Beschäftigungsgrad.
-2
-Dieser bestimmt sich nach der Zahl der Wehr- und Ersatzpflichtigen,
-welche an Hand des Stammkontroll- beziehungsweise Wehrpflichtersatzregisters am Ende des Vorjahres ermittelt und für das folgende Kalenderjahr als Grundlage genommen wird.
 
-1) Fassung gemäss RRV vom 16. Januar 2006, in Kraft gesetzt auf den 1. Januar
+1) Fassung gemäss Verordnung vom 27. November 2007 betreffend die Änderung
 
-2006.
+der RRV über die Rechtsstellung des Staatspersonals, in Kraft gesetzt auf den 1.
+Januar 2008.
 
 18
 
-1/2007
+1/2008
 
 Besoldungsverordnung - RRV
 
 177.223
 
-1)3 Die Entschädigung beträgt für die ersten 480 Wehrpflichtigen je
-0,03 % und für jeden weiteren Wehrpflichtigen 0,01 % sowie für die
-ersten 400 Ersatzpflichtigen 0,05 % und jeden weiteren Ersatzpflichtigen
-0,04 % von 106 % der Besoldungsklasse 17.
-4
-Dienstaltersgeschenke und die Besoldung unter besonderen Umständen
-werden gemäss den Vorschriften für das übrige Staatspersonal ausgerichtet.
+§ 51 1)
 
 2. Betriebspersonal der Staatsforstverwaltung
 § 52
@@ -1033,22 +1016,29 @@ gemäss den Vorgaben für unbefristet Angestellte.
 Krankheit, Unfall oder obligatorischen Militär-, Schutz- oder Zivildienstes
 an der Arbeitsleistung verhindert, haben sie Anspruch auf Besoldung
 während längstens drei Wochen, wenn das Dienstverhältnis für mindestens drei Monate eingegangen worden ist oder wenn der Endzeitpunkt der
-Anstellung nicht im Voraus festgelegt werden kann..
+Anstellung nicht im Voraus festgelegt werden kann.
 2
 Der Besoldungsanspruch verlängert sich für jeden zusätzlichen, tatsächlich geleisteten Dienstmonat um eine Woche.
+3
+Er richtet sich unter Vorbehalt von Absatz 4 nach den Bestimmungen für
+die unbefristet angestellten Mitarbeiterinnen und Mitarbeiter, wenn das
+Dienstverhältnis ohne Unterbruch über ein Jahr gedauert hat.
 
 Besoldung
 
 Besoldung bei
 Arbeitsverhinderung
 
-1) Fassung gemäss RRV vom 9. November 1999.
+1) Fassung gemäss RRV vom 8. Januar 2008, in Kraft gesetzt auf den 1. Januar
+
+2008.
+
 2) Fassung gemäss RRV vom 25. Mai 2004.
 3) Fassung gemäss RRV vom 16. Januar 2006, in Kraft gesetzt auf den 1. Januar
 
 2006.
 
-1/2007
+1/2008
 
 19
 
@@ -1056,10 +1046,6 @@ Arbeitsverhinderung
 
 Besoldungsverordnung - RRV
 
-3
-Er richtet sich unter Vorbehalt von Absatz 4 nach den Bestimmungen für
-die unbefristet angestellten Mitarbeiterinnen und Mitarbeiter, wenn das
-Dienstverhältnis ohne Unterbruch über ein Jahr gedauert hat.
 4
 Der Anspruch auf Lohnfortzahlung für befristet angestellte Mitarbeiterinnen und Mitarbeiter nach der Vollendung des 63. Altersjahres beträgt
 höchstens drei Wochen.
@@ -1098,11 +1084,12 @@ Funktion und ohne Berufserfahrung,
 § 57
 Die Besoldung der Polizeiaspirantinnen und -aspiranten wird vom Departement für Justiz und Sicherheit im Rahmen der Besoldungsklasse 12
 festgelegt.
+
 1) Fassung gemäss RRV vom 28. Juni 2005.
 
 20
 
-1/2007
+1/2008
 
 Besoldungsverordnung - RRV
 
@@ -1151,7 +1138,7 @@ Fahrtkosten
 1) Fassung gemäss RRV vom 25. Mai 2004.
 2) Fassung gemäss RRV vom 28. November 2006.
 
-1/2007
+1/2008
 
 21
 
@@ -1202,7 +1189,7 @@ Dienstort.
 
 22
 
-1/2007
+1/2008
 
 Besoldungsverordnung - RRV
 
@@ -1267,7 +1254,7 @@ Arbeitseinrichtungen
 
 2) Fassung gemäss RRV vom 25. Mai 2004.
 
-1/2007
+1/2008
 
 23
 
@@ -1312,7 +1299,7 @@ festgelegt.
 
 24
 
-1/2007
+1/2008
 
 Besoldungsverordnung - RRV
 
@@ -1369,7 +1356,7 @@ Beschäftigungsgrad
 
 1) Fassung gemäss RRV vom 10. Dezember 2002.
 
-1/2007
+1/2008
 
 25
 
@@ -1425,7 +1412,7 @@ Vizestatthalterinnen und -halter, welche nicht vollamtlich im Dienste des
 Bezirksamtes stehen, werden für die Stellvertretung der Statthalterin oder
 des Statthalters und für Einsätze während des Pikettdienstes der tatsächlichen Beanspruchung entsprechend besoldet.
 
-1/2007
+1/2008
 
 Besoldungsverordnung - RRV
 
@@ -1475,7 +1462,7 @@ Betreibungsamt
 1) 177.22
 2) 173.11
 
-1/2007
+1/2008
 
 27
 
@@ -1535,7 +1522,7 @@ Betreibungsämter vom Konkursamt vorgenommen.
 
 28
 
-1/2007
+1/2008
 
 177.223
 
@@ -1577,6 +1564,6 @@ Seite 2025 f., ABl. 2005, Seite
 1377 f.; wieder eingefügt durch RRV vom 28. November 2006.
 3) Fassung gemäss RRV vom 28. Juni 2005.
 
-1/2007
+1/2008
 
 29
