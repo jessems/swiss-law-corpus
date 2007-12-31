@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "171.1"
 title: "Gesetz über die Organisation und die Verwaltung der Gemeinden"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/113719/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/113722/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20976"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ GS 22, 95. Angenommen in der Volksabstimmung vom 30. Nov. 1980 (GS 22, 137).
 BGS 111.1
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 171.1
 §3
@@ -126,7 +126,7 @@ BGS 111.1
 BGS 131.1
 
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 171.1
 3. Abschnitt: Grundsätze der Geschäftsführung
@@ -209,7 +209,7 @@ Gegenwart der bisherigen Amtsinhaber von einem Beauftragten des Gemeinderates in
 2
 Über die Amtsübergabe ist ein Protokoll zu erstellen.
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 171.1
 § 16
@@ -293,7 +293,7 @@ Genehmigung.
 Fassung gemäss § 54 FHG vom 31. Aug. 2006 (GS 28, 819); in Kraft am 1. Jan. 2007.
 
 7
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 171.1
 § 231)
@@ -372,7 +372,7 @@ Untersuchung zu äussern.
 Fassung gemäss § 3 Bst. b DelV vom 23. Nov. 1999 (GS 26, 471); in Kraft am 1. Jan. 2000.
 
 9
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 171.1
 § 39
@@ -450,7 +450,7 @@ Gemeinden und durch Genehmigung der Verbandsordnung begründet.
 Die Vereinbarung und die Verbandsordnung bedürfen der Genehmigung
 des Regierungsrates.
 11
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 171.1
 § 46
@@ -535,7 +535,7 @@ Die Liquidation obliegt den Verbandsorganen.
 BGS 162.1
 
 13
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 171.1
 C. Übrige Formen der Zusammenarbeit
@@ -622,11 +622,12 @@ BGS 111.1
 Eingefügt durch Änderung EG ZGB vom 30. Aug. 2001 (GS 27, 203); in Kraft am 17. Nov. 2001.
 
 15
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 171.1
 3. die Aufrechterhaltung von Ruhe und Ordnung sowie die Gewährleistung
-der öffentlichen Sicherheit;
+der öffentlichen Sicherheit. Vorbehalten bleiben Regelungen in andern
+Erlassen, insbesondere im Polizeirecht;1)
 4. das Volksschulwesen;
 5. das Sozial- und Vormundschaftswesen;
 6. die Förderung des kulturellen Lebens und der Volksgesundheit;
@@ -652,7 +653,6 @@ Die Einwohnergemeinde kann die Erfüllung einzelner Aufgaben durch
 Vertrag einer gemischtwirtschaftlichen oder privaten Unternehmung oder Organisation übertragen.
 2
 Die Aufsicht über die übertragene Tätigkeit führt der Gemeinderat.
-
 2. Abschnitt: Organisation
 A. Geltungsbereich
 § 62
@@ -662,6 +662,10 @@ Die Bestimmungen dieses Abschnittes gelten für alle Einwohnergemeinden, die nic
 2
 Für Einwohnergemeinden mit Grossem Gemeinderat gelten die Bestimmungen dieses Abschnittes unter dem Vorbehalt der Vorschriften des dritten
 Abschnittes.
+1)
+
+Fassung gemäss § 28 Ziff. 7 PolOrgG vom 30. Nov. 2006 (GS 29, 33); in Kraft am 1. Jan. 2008.
+
 16
 
 171.1
@@ -705,7 +709,7 @@ BGS 111.1
 Fassung gemäss § 70 Ziff. 1 WAG vom 28. Sept. 2006 (GS 28, 904); in Kraft am 16. Dez. 2006.
 
 17
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 171.1
 2. wenn in der Gemeindeversammlung spätestens unmittelbar nach der
@@ -800,7 +804,7 @@ Vorlagen
 1
 Der Gemeinderat bereitet die Geschäfte der Gemeindeversammlung vor.
 Er erstattet zu jedem Geschäft einen Bericht und stellt einen Antrag. Der Be19
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 171.1
 richt hat insbesondere über die finanziellen Auswirkungen des Antrages Aufschluss zu geben.
@@ -833,8 +837,7 @@ auch Personen ohne Stimmrecht erteilt werden.
 § 75
 Verhandlungsordnung
 1
-Der Gemeindepräsident eröffnet die freie Beratung und erteilt jedem
-Anwesenden das Wort in der Reihenfolge, in der es verlangt wird.
+Der Gemeindepräsident eröffnet die freie Beratung und erteilt jedem Anwesenden das Wort in der Reihenfolge, in der es verlangt wird.
 2
 Sind zahlreiche Wortbegehren gestellt, kann der Präsident die Redezeit
 beschränken. Eine Beschränkung der Redezeit gilt nicht für die Berichterstatter des Gemeinderates.
@@ -889,7 +892,7 @@ dazwischen eine Beratung durchgeführt wird.
 Ergibt auch die Wiederholung Stimmengleichheit, ist der Beschluss
 nicht zustandegekommen.
 21
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 171.1
 § 80
@@ -978,7 +981,7 @@ Gemeindeversammlung. Diese erstreckt sich auch auf allfällige Rechtsmittel.
 Fassung gemäss § 70 Ziff. 1 WAG vom 28. Sept. 2006 (GS 28, 904); in Kraft am 16. Dez. 2006.
 
 23
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 171.1
 § 86
@@ -1050,7 +1053,7 @@ an der nächsten Sitzung über die getroffenen Massnahmen.
 Stellvertretung
 Der Gemeinderat bestimmt den Vizepräsidenten. Ist auch dieser verhindert, vertritt das amtsälteste Mitglied den Gemeindepräsidenten.
 25
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 171.1
 F. Gemeindeschreiber
@@ -1121,7 +1124,7 @@ Grundsatz
 Die Rechte und Pflichten der Gemeindebeamten und Angestellten richten sich nach dem Gesetz und nach dem Dienst- und Besoldungsreglement
 der Gemeinde.
 27
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 171.1
 2
@@ -1193,7 +1196,7 @@ Grosse Gemeinderat eine ständige Geschäftsprüfungskommission sowie besondere 
 Sofern der Grosse Gemeinderat eine ständige Geschäftsprüfungskommission eingesetzt hat, prüft diese die Geschäftsführung des Gemeinderates
 und an Stelle der Rechnungsprüfungskommission den Voranschlag.
 29
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 171.1
 3
@@ -1270,7 +1273,7 @@ Fassung gemäss Änderung vom 26. Nov. 1992 (GS 24, 211).
 Fassung gemäss § 70 Ziff. 1 WAG vom 28. Sept. 2006 (GS 28, 904); in Kraft am 16. Dez. 2006.
 
 31
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 171.1
 nur dann der Urnenabstimmung zu unterstellen, wenn es vom Grossen Gemeinderat beschlossen wird. In diesem Falle ist § 114 Abs. 2 und 3 anwendbar.
@@ -1341,7 +1344,7 @@ Die Bürgergemeinde kann einzelne Aufgaben der Einwohnergemeinde
 BGS 111.1
 
 33
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 171.1
 § 126
@@ -1379,8 +1382,7 @@ Die evangelisch-reformierte Kirchgemeinde organisiert zudem ihre
 kirchliche Tätigkeit.
 § 130
 Steuerhoheit
-Die Kirchgemeinde kann zur Erfüllung ihrer Aufgaben Kirchensteuern
-erheben.
+Die Kirchgemeinde kann zur Erfüllung ihrer Aufgaben Kirchensteuern erheben.
 34
 
 171.1
@@ -1424,12 +1426,11 @@ BGS 111.1
 Fassung gemäss § 70 Ziff. 1 WAG vom 28. Sept. 2006 (GS 28, 905); in Kraft am 16. Dez. 2006.
 
 35
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 171.1
 2
-Die Satzungen der Korporationen bestimmen, wer Anteilhaber des Korporationsgutes ist und wer als neuer Korporationsgenosse aufgenommen
-werden kann.
+Die Satzungen der Korporationen bestimmen, wer Anteilhaber des Korporationsgutes ist und wer als neuer Korporationsgenosse aufgenommen werden kann.
 3
 In einer Gemeinde können gleichzeitig mehrere Korporationsgemeinden
 bestehen.
@@ -1507,7 +1508,7 @@ BGS 632.1
 Die Änderungen sind im Beurkundungsgesetz eingebaut (vgl. BGS 223.1).
 
 37
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 171.1
 2. Abschnitt: Aufgehobene Erlasse
@@ -1577,8 +1578,4 @@ Der Regierungsrat beschliesst den Zeitpunkt des Inkrafttretens1).
 In Kraft seit 1. Jan. 1982 (GS 22, 137).
 
 39
-2. A. – 1. 1. 2007 – 0
-
-171.1
-
-40
+2. A. – 1. 1. 2008 – 3
