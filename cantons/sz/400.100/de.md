@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "400.100"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/83549/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/83551/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16917"
 format: "pdf-layout"
 ---
@@ -118,7 +118,7 @@ beschliesst:
 
 <sup>3</sup> Planungszonen werden mit der öffentlichen Auflage für jedermann verbindlich. Die Auflage ist den Grundeigentümern schriftlich mitzuteilen, wenn ihre Adressen bekannt sind.
 
-<sup>4</sup> Im übrigen richten sich Verfahren und Rechtsmittel nach § 11 Abs. 2 bis 4.
+<sup>4</sup> Im Übrigen richten sich Verfahren und Rechtsmittel nach § 11 Abs. 2 bis 4.
 
 ## C. Planung der Gemeinden
 
@@ -156,7 +156,7 @@ beschliesst:
 
 <sup>3</sup> Das Departement gewährt dem zuständigen Gemeinderat das rechtliche Gehör.
 
-###### § 17[^7] 4. Zonenplan – a) Inhalt im allgemeinen
+###### § 17[^7] 4. Zonenplan – a) Inhalt im Allgemeinen
 
 <sup>1</sup> Die Gemeinde scheidet im Zonenplan die erforderlichen Bau-, Landwirtschafts- und Schutzzonen aus.
 
@@ -551,7 +551,7 @@ Bauten und Anlagen dürfen nur auf gemäss § 37 Abs. 1 erschlossenen Grundstüc
 
 Bei Einhaltung des Gebäudeabstandes können die Grenzabstände durch einen Dienstbarkeitsvertrag unter den Grundeigentümern ungleich verteilt werden. Die Dienstbarkeit ist im Grundbuch einzutragen; sie kann nur mit Zustimmung der Bewilligungsbehörde gelöscht werden.
 
-###### § 63 2. Gebäudeabstand – a) Im allgemeinen
+###### § 63 2. Gebäudeabstand – a) Im Allgemeinen
 
 <sup>1</sup> Der Gebäudeabstand ist die kürzeste Entfernung zwischen zwei Fassaden; er entspricht der Summe der Grenzabstände gemäss § 59 ff.
 
@@ -773,7 +773,9 @@ Der Kantonsrat ist ermächtigt, unter Vorbehalt des fakultativen Referendums Vor
 
 - a) die Berechnung der Grundeigentümerbeiträge an Verkehrsanlagen;
 - b) die Landumlegung und die Grenzbereinigung;
-- c) Massnahmen zur sparsamen und rationellen Energieverwendung.
+- c) Massnahmen zur sparsamen und rationellen Energieverwendung;
+- d) ….
+- e) die Förderung, Koordination und Finanzierung der vom Bund mitfinanzierten Verkehrsinfrastrukturen in Agglomerationen.
 
 ###### § 91 2. Vollzug
 
@@ -855,8 +857,8 @@ Der Regierungsrat ist mit dem Vollzug beauftragt. Er erlässt die erforderlichen
 
 <sup>4</sup> Die beim Inkrafttreten dieser Änderung bei den zuständigen Departementen hängigen Genehmigungsverfahren für Ausnahmen von kantonalen Bauvorschriften sind durch die Departemente zu Ende zu führen.
 
-[^1]: GS 17-685 mit Änderungen vom 26. Oktober 1994 (GS 19-10); vom 6. März 1996 (Verordnung über die amtliche Vermessung, GS 19-115); vom 8. Mai 1996 (GS 19-120), vom 16. September 1998 (Geschäftsordnung KR, GS 19-324), vom 15. September 1999 (Strassenverordnung, GS 19-434) und vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61k).
-[^2]: Angenommen in der Volksabstimmung vom 6. Dezember 1987 mit 18 900 Ja gegen 15 113 Nein (Abl 1987 1193); Änderung vom 8. Mai 1996 in der Volksabstimmung vom 1. Dezember 1996 mit 20 121 Ja gegen 10 108 Nein (Abl 1996 1671).
+[^1]: GS 17-685 mit Änderungen vom 26. Oktober 1994 (GS 19-10); vom 6. März 1996 (Verordnung über die amtliche Vermessung, GS 19-115); vom 8. Mai 1996 (GS 19-120), vom 16. September 1998 (Geschäftsordnung KR, GS 19-324), vom 15. September 1999 (Strassenverordnung, GS 19-434), vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61k) und vom 28. März 2007 (Umsetzung NFA, GS 21-121b).
+[^2]: Angenommen in der Volksabstimmung vom 6. Dezember 1987 mit 18 900 Ja gegen 15 113 Nein (Abl 1987 1193); Änderungen vom 8. Mai 1996 in der Volksabstimmung vom 1. Dezember 1996 mit 20 121 Ja gegen 10 108 Nein (Abl 1996 1671) und vom 28. März 2007 in der Volksabstimmung vom 17. Juni 2007 mit 22 723 Ja gegen 7282 Nein (Abl 2007 1085).
 [^3]: Abs. 1 in der Fassung vom 8. Mai 1996.
 [^4]: Abs. 3 in der Fassung vom 16. September 1998.
 [^5]: Abs. 2 in der Fassung vom 8. Mai 1996.
@@ -894,7 +896,7 @@ Der Regierungsrat ist mit dem Vollzug beauftragt. Er erlässt die erforderlichen
 [^37]: Randtitel, Abs. 1 und 2 (neu) in der Fassung vom 8. Mai 1996.
 [^38]: Abs. 1 und 2 in der Fassung vom 8. Mai 1996.
 [^39]: SRSZ 173.111.
-[^40]: Bisherige Bst. a und b am 8. Mai 1996 aufgehoben; Bst. c, d und e wurden zu a, b und c.
+[^40]: Bst. e neu eingefügt am 28. März 2007.
 [^41]: Abs. 2 (neu) und 3 (neu) in der Fassung vom 8. Mai 1996 sowie Abs. 1 in der Fassung vom 15. Februar 2006.
 [^42]: Abs. 1 und 2 in der Fassung vom 8. Mai 1996.
 [^43]: GS 16-59.
@@ -903,4 +905,4 @@ Der Regierungsrat ist mit dem Vollzug beauftragt. Er erlässt die erforderlichen
 [^46]: SRSZ 761.110.
 [^47]: SRSZ 454.110.
 [^48]: SRSZ 442.110.
-[^49]: Am 1. September 1988 in Kraft getreten (GS 17-706); Änderungen vom 26. Oktober 1994 am 1. November 1995 (Abl 1995 1525), vom 6. März 1996 am 1. Juni 1996 (Abl 1996 730), vom 8. Mai 1996 am 1. Januar 1997 (Abl 1996 1738), vom 16. September 1998 am 1. Dezember 1998 (Abl 1998 1332), vom 15. September 1999 am 1. Januar 2000 (Abl 2000 76) und vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090)..
+[^49]: Am 1. September 1988 in Kraft getreten (GS 17-706); Änderungen vom 26. Oktober 1994 am 1. November 1995 (Abl 1995 1525), vom 6. März 1996 am 1. Juni 1996 (Abl 1996 730), vom 8. Mai 1996 am 1. Januar 1997 (Abl 1996 1738), vom 16. September 1998 am 1. Dezember 1998 (Abl 1998 1332), vom 15. September 1999 am 1. Januar 2000 (Abl 2000 76), vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090) und vom 28. März 2007 am 1. Januar 1008 (Abl 2007 2398).
