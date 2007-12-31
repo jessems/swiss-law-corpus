@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "834.2.1"
 title: "Gesetz über Pflegeheime für Betagte"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/27764/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/27765/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5947"
 format: "pdf"
 ---
@@ -42,8 +42,10 @@ Définition
 1 L’EMS est l’institution destinée à accueillir des personnes âgées dont
 
 l’état de santé exige des soins infirmiers et une surveillance continue.
-2 A titre exceptionnel, il peut accueillir des personnes qui, n’étant pas
+titre exceptionnel, il peut accueillir des personnes qui, n’étant pas
 encore en âge AVS mais au bénéfice d’une rente de l’assurance-invalidité,
+
+2 A
 
 1
 
@@ -82,11 +84,12 @@ fixe également les conditions minimales de reconnaissance. L’autorisation
 d’exploitation au sens de la loi sur la santé demeure réservée.
 Art. 6
 b) Conditions relatives à la sécurité des résidants
-1 La présence de personnel qualifié pour prodiguer des soins doit être
+présence de personnel qualifié pour prodiguer des soins doit être
 garantie 24 heures sur 24.
 2 Sur demande motivée de l’établissement, des dérogations peuvent être
 accordées. Le règlement d’exécution fixe les conditions auxquelles ces
 dérogations sont accordées.
+1 La
 
 2
 
@@ -122,7 +125,6 @@ a) Devoirs
 l’accueil des personnes âgées qui ne peuvent plus mener une existence
 indépendante.
 2 A cet effet, elles appliquent la planification des EMS.
-
 Art. 10
 b) Collaboration
 1 Pour remplir leurs obligations, les communes qui ne sont pas
@@ -183,8 +185,8 @@ Etablissements médico-sociaux pour personnes âgées – L
 
 Art. 15
 Prise en compte des frais financiers
-1 Les frais financiers d’un établissement ne peuvent être mis à la charge des
-résidants.
+1 Les frais financiers d’un établissement ne peuvent être mis à la charge
+des résidants.
 2 Pour les résidants séjournant dans un EMS en dehors de leur district de
 domicile, les frais financiers sont facturés à la commune de domicile ou, le
 cas échéant, au pot commun constitué à cet effet, jusqu’à concurrence de la
@@ -209,8 +211,11 @@ participation aux frais financiers.
 CHAPITRE 3
 Charges d’exploitation
 Art. 18
+
 En général
+
 1 Les charges d’exploitation des EMS, après déduction des frais financiers,
+
 sont couvertes principalement par :
 a) les ressources propres des résidants ;
 b) la prise en charge par les assureurs-maladie des frais de soins ;
@@ -250,6 +255,7 @@ Prix de pension
 1 Le prix de pension sert à couvrir les équipements et les frais hôteliers et
 
 administratifs de l’établissement.
+
 2 Le règlement d’exécution peut fixer le prix de pension maximal pris en
 
 compte dans le calcul des prestations complémentaires à l’AVS/AI.
@@ -267,7 +273,7 @@ soins, après avoir consulté les milieux concernés.
 3 La décision fixant le niveau des soins peut faire l’objet d’un recours
 auprès de la commission d’experts cantonale, nommée par le Conseil
 d’Etat. La décision de cette commission est sujette à recours auprès du
-Tribunal administratif.
+Tribunal cantonal.
 2 Le
 
 6
@@ -302,7 +308,7 @@ comme soins au sens de la LAMal.
 compte des niveaux de soins des résidants.
 Art. 23
 b) Conditions de subventionnement
-Les pouvoirs publics participent à titre subsidiaire aux frais de
+1 Les pouvoirs publics participent à titre subsidiaire aux frais de
 l’accompagnement selon les dispositions applicables en matière de calcul
 des prestations complémentaires et si la personne remplit les conditions
 suivantes :
@@ -317,7 +323,6 @@ exceptionnellement, sur l’AI pour le droit à une rente ;
 e) elle est au bénéfice d’une prestation complémentaire maximale.
 2 Les résidants doivent fournir tous les renseignements relatifs à leur
 revenu et à leur fortune.
-1
 
 7
 
@@ -334,7 +339,7 @@ domiciliées dans le canton depuis deux ans au moins avant le dépôt d’une
 demande pour cette participation.
 Art. 24
 c) Procédure de subventionnement
-1 La participation fait l’objet d’une décision de la Caisse cantonale de
+participation fait l’objet d’une décision de la Caisse cantonale de
 compensation AVS. Elle est allouée pour chaque journée de présence dans
 l’EMS.
 2 La participation est versée à l’établissement dans lequel séjourne la
@@ -347,12 +352,11 @@ sur l’assurance-vieillesse et survivants sont applicables par analogie à la
 restitution et à la libération de l’obligation de restituer.
 5 Le règlement d’exécution fixe la procédure de la demande de
 participation.
+1 La
+
 Art. 25
-
 d) Part de l’Etat et des communes
-
 1 Les participations des pouvoirs publics sont prises en charge à raison de
-
 45 % par l’Etat et 55 % par l’ensemble des communes.
 2 La répartition entre les communes s’opère pour 50 % au prorata de leur
 population dite légale, sur la base des derniers chiffres arrêtés par le
@@ -420,6 +424,7 @@ Etablissements médico-sociaux pour personnes âgées – L
 2 Le montant à rembourser est celui de la subvention, réduit chaque année
 
 d’un amortissement de 4 %.
+
 Art. 30
 Abrogation
 Sont abrogées :
