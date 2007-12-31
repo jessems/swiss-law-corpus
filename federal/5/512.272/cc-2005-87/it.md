@@ -4,8 +4,8 @@ sr: "512.272"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/87"
 title: "Ordinanza del 26 gennaio 2005 sulla Commissione di vigilanza per l'istruzione aeronautica dei candidati all'attività di pilota militare, pilota di professione, istruttore di volo ed esploratore paracadutista"
 lang: "it"
-version: "2006-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/87/20060301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-87-20060301-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/87/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-87-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza
 sulla Commissione di vigilanza per l’istruzione aeronautica
 dei candidati all’attività di pilota militare, pilota di professione,
 istruttore di volo ed esploratore paracadutista
-del 26 gennaio 2005 (Stato 14 febbraio 2006)
+del 26 gennaio 2005 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 103a capoverso 4 della legge federale del 21 dicembre 19481
@@ -87,10 +87,8 @@ e l’esecuzione di corsi e di provvedimenti particolari a favore dell’istruzi
 3 Giudica in prima istanza in merito a pretese contestate di diritto amministrativo o di
 carattere pecuniario della Confederazione o nei confronti della Confederazione in
 relazione con la selezione dei candidati.
-4 Contro tali decisioni della Commissione può essere interposto ricorso alla Com-
-
-missione di ricorso del DDPS.
-5 La procedura si fonda sulla legge federale del 20 dicembre 19685 sulla procedura
+4 ...5
+5 La procedura si fonda sulla legge federale del 20 dicembre 19686 sulla procedura
 
 amministrativa.
 Art. 4
@@ -121,7 +119,7 @@ Indennità
 
 Le indennità giornaliere per le sedute della Commissione, il rimborso delle spese di
 viaggio e altre indennità, nonché le indennità per gli esperti, sono disciplinate
-dall’ordinanza del 3 giugno 19966 sulle commissioni.
+dall’ordinanza del 3 giugno 19967 sulle commissioni.
 Art. 7
 
 Rapporti
@@ -131,9 +129,12 @@ scritto sulla sua attività.
 
 5
 6
+7
 
 2
 
+Abrogato dal n. IV 12 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 RS 172.021
 RS 172.31
 
@@ -155,12 +156,12 @@ Segreto d’ufficio
 cui vengono a conoscenza nel corso della loro attività al servizio della Commissione.
 2 La Commissione è considerata autorità superiore competente per sciogliere dal
 
-segreto d’ufficio ai sensi dell’articolo 320 numero 2 del Codice penale7.
+segreto d’ufficio ai sensi dell’articolo 320 numero 2 del Codice penale8.
 Art. 10
 
 Diritto previgente: abrogazione
 
-Il regolamento dell’8 dicembre 1980 8 concernente la Commissione di vigilanza
+Il regolamento dell’8 dicembre 1980 9 concernente la Commissione di vigilanza
 sull’istruzione aeronautica preparatoria è abrogato.
 Art. 11
 
@@ -168,8 +169,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 15 febbraio 2005.
 
-7
 8
+9
 
 RS 311.0
 Non è pubblicato nella RU.
