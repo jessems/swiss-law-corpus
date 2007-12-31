@@ -4,8 +4,8 @@ sr: "916.205.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/176"
 title: "Verordnung des WBF vom 15. April 2002 über die verbotenen Pflanzen"
 lang: "de"
-version: "2002-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/176/20020501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-176-20020501-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/176/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-176-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,26 +14,19 @@ Verordnung des EVD
 
 916.205.1
 
-vom 15. April 2002 (Stand am 21. Mai 2002)
+vom 15. April 2002 (Stand am 1. Januar 2008)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf Artikel 26 Absatz 4 der Pflanzenschutzverordnung vom 28. Februar
 20011,
 verordnet:
-
 Art. 1
 
 Verbot
 
 Die Produktion und das Inverkehrbringen der im Anhang aufgelisteten Pflanzen sind
 verboten.
-Art. 2
-
-Übergangsbestimmung
-
-Das Inverkehrbringen von zum Zeitpunkt des Inkrafttretens dieser Verordnung
-bereits produzierten oder in Produktion stehenden Pflanzen von Cotoneaster Ehrh.
-und Stranvaesia Lindl. ist bis zum 31. Dezember 2002 gestattet, sofern sie den Anforderungen entsprechen, die vor der Änderung vom 15. April 20022 der Pflanzenschutzverordnung vom 28. Februar 2001 gültig waren.
+Art. 22
 Art. 3
 
 Inkrafttreten
@@ -44,7 +37,8 @@ AS 2002 1098
 1
 SR 916.20
 2
-AS 2002 945
+Aufgehoben durch Ziff. V 19 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
 1
 
