@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.12"
 title: "Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/18736/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/18738/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4371"
 format: "pdf"
 ---
@@ -105,7 +105,8 @@ j) die Landwirtschaft und den Rebbau;
 k) den beruflichen Unterricht auf dem Gebiet der Landwirtschaft, der
 Lebensmitteltechnologie, der Forstwirtschaft und der Hauswirtschaft;
 l) die Bodenverbesserungen;
-m) das Veterinärwesen;
+m) das Veterinärwesen, die Lebensmittelkontrolle und die Kontrolle
+gefährlicher Stoffe und Zubereitungen;
 n) die Nutztierversicherung;
 o) den Tierschutz;
 p) den Wald, die Schutzmassnahmen gegen Naturkatastrophen und das
@@ -116,19 +117,20 @@ Art. 5
 Volkswirtschaftsdirektion
 Der Zuständigkeitsbereich der Volkswirtschaftsdirektion umfasst:
 a) die Wirtschaftsförderung;
-b) die Beschäftigungspolitik und die Bekämpfung der Arbeitslosigkeit;
 3
 
 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
 
 122.0.12
 
+b)
 c)
 d)
 e)
 f)
 g)
 
+die Beschäftigungspolitik und die Bekämpfung der Arbeitslosigkeit;
 die Arbeitsbeziehungen;
 den Arbeitnehmerschutz;
 das Handelsregister;
@@ -157,17 +159,17 @@ d) die Berufe des Gesundheitswesens;
 e) die Gesundheitspolizei;
 f) die Schulzahnpflege;
 g) die Schwangerschaftsberatung und die Sexualinformation;
-h) die Lebensmittel-, Gift- und Heilmittelkontrolle;
+h) die nicht veterinärmedizinische Heilmittelkontrolle;
 i) die Sozialhilfe;
 j) die Sozialversicherungen;
 k) das Wohl betagter Personen;
-l) die Integration behinderter Personen;
 4
 
 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
 
 122.0.12
 
+l) die Integration behinderter Personen;
 m) die Unterhaltsbeiträge;
 n) den Jugendschutz und die Einrichtungen zur Betreuung von Kindern
 im Vorschulalter;
@@ -202,16 +204,17 @@ den
 Postund
 Telekommunikationsunternehmen,
 und die weiteren Aufgaben, die ihr zugewiesen werden.
-Art. 8
-Raumplanungs-, Umwelt- und Baudirektion
-Der Zuständigkeitsbereich der Raumplanungs-, Umwelt- und Baudirektion
-umfasst:
+
 5
 
 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
 
 122.0.12
 
+Art. 8
+Raumplanungs-, Umwelt- und Baudirektion
+Der Zuständigkeitsbereich der Raumplanungs-, Umwelt- und Baudirektion
+umfasst:
 a) die Raumplanung;
 b) den Umweltschutz;
 c) den Gewässerschutz;
@@ -242,15 +245,14 @@ g) die Materialbeschaffung und die Drucksachen;
 h) die Wahlen und Abstimmungen;
 i) die Beglaubigungen;
 j) das Protokoll und die Organisation von offiziellen Veranstaltungen;
-k) den Weibeldienst und den internen Postdienst,
-und die weiteren Aufgaben, die ihr zugewiesen werden.
-
 6
 
 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
 
 122.0.12
 
+k) den Weibeldienst und den internen Postdienst,
+und die weiteren Aufgaben, die ihr zugewiesen werden.
 3. Schlussbestimmungen
 Art. 10
 Aufhebung bisherigen Rechts
