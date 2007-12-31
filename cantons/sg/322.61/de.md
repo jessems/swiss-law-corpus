@@ -3,18 +3,18 @@ jurisdiction: "SG"
 number: "322.61"
 title: "Tarif der Wohnheime für geistig und psychisch Behinderte der Heimstätten Wil"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/70762/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/70763/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14016"
 format: "pdf"
 ---
 
-322.61
+322-61
 
 Tarif
 der Wohnheime für geistig und psychisch Behinderte der
 Heimstätten Wil
-vom 30. Januar 2007 1
+vom 5. Februar 2008 1
 Die Regierung des Kantons St.Gallen
 erlässt
 in Anwendung von Art. 36 Abs. 2 des Gesundheitsgesetzes vom 28. Juni
@@ -22,8 +22,6 @@ in Anwendung von Art. 36 Abs. 2 des Gesundheitsgesetzes vom 28. Juni
 als Tarif:
 I.
 Nr.
-
-Fr.
 
 1
 Wohnheim für geistig Behinderte (je Tag)
@@ -49,7 +47,9 @@ Stunde)
 5.2 Zuschlag für Krankeneinlagen (je Monat)
 5.3 Persönliche Auslagen
 
-235.114.25.9.221.553.884.-
+Fr.
+
+240.120.25.9.221.553.884.-
 
 7.40
 18.50
@@ -58,15 +58,15 @@ Stunde)
 
 II.
 Der Tarif der Wohnheime für geistig und psychisch Behinderte der
-Heimstätten Wil vom 31. Januar 20063 wird aufgehoben.
+Heimstätten Wil vom 30. Januar 20073 wird aufgehoben.
 III.
-Dieser Erlass wird ab 1. Januar 2007 angewendet.
+Dieser Erlass wird ab 1. Januar 2008 angewendet.
 Die Präsidentin der Regierung:
-Karin Keller-Sutter
+lic. phil. Kathrin Hilber
 Der Staatssekretär:
 lic. iur. Martin Gehrer
 
-1 Im Amtsblatt veröffentlicht am 5. Februar 2007, ABl 2007, 529; in
-Vollzug ab 1. Januar 2007.
+1 Im Amtsblatt veröffentlicht am 11. Februar 2008, ABl 2008, 599; in
+Vollzug ab 1. Januar 2008.
 2 sGS 311.1.
-3 nGS 41-42 (sGS 322.61).
+3 nGS 42-41 (sGS 322.61).
