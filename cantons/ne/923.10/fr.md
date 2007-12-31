@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "923.10"
 title: "Loi sur la faune aquatique"
 lang: "fr"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/55590/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/55594/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10475"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ août
 1996
 
 Loi
-sur la faune aquatique
+sur la faune aquatique (FLAq)
 
 Etat au
 er
-1 septembre 2007
+1 janvier 2008
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la pêche, du 21 juin 19911);
@@ -69,9 +69,7 @@ L'exercice de la pêche et la protection de la faune aquatique sont en outre
 régis par:
 a) le concordat intercantonal sur la pêche, du 24 avril 19682);
 b) le concordat sur la pêche dans le lac de Neuchâtel, du 21 mars 19803);
-c) la Convention entre les cantons de Berne et de Neuchâtel concernant
-l'exercice de la pêche dans les eaux frontières du canal de la Thielle, du 25
-septembre 19954);
+
 FO 1996 No 66
 1)
 RS 923.0
@@ -83,6 +81,9 @@ RSN 923.520; actuellement C du 18 septembre 2003 (FO 2003 N° 75)
 1
 
 923.10
+c) la Convention entre les cantons de Berne et de Neuchâtel concernant
+l'exercice de la pêche dans les eaux frontières du canal de la Thielle, du 25
+septembre 19954);
 d) l'Accord entre le Conseil fédéral suisse et le Gouvernement de la
 République française concernant l'exercice de la pêche et la protection des
 milieux aquatiques dans la partie du Doubs formant frontière entre les deux
@@ -152,13 +153,6 @@ aquatique.
 
 La pêche de poissons et d'écrevisses appartenant à des espèces menacées,
 selon la liste établie par le Conseil d'Etat, est interdite.
-3
-
-Le Conseil d'Etat prend en outre les mesures nécessaires pour assurer la
-protection, l'amélioration et, si possible, la reconstitution de leurs biotopes.
-4
-
-ll peut autoriser des élevages en pisciculture des espèces menacées.
 
 4)
 
@@ -167,6 +161,14 @@ ll peut autoriser des élevages en pisciculture des espèces menacées.
 RSN 923.512
 
 923.10
+3
+
+Le Conseil d'Etat prend en outre les mesures nécessaires pour assurer la
+protection, l'amélioration et, si possible, la reconstitution de leurs biotopes.
+4
+
+ll peut autoriser des élevages en pisciculture des espèces menacées.
+
 Périodes de
 protection
 
@@ -243,22 +245,21 @@ conservatoires
 
 Art. 13
 
+5)
+
 1
 
 Le Conseil d'Etat prend les mesures nécessaires pour:
-
-a) assurer la préservation des ruisseaux, des rives naturelles et de la
-végétation aquatique servant de frayères aux poissons ou d'habitat à leur
-progéniture, ainsi que de la végétation riveraine;
-b) faciliter le frai naturel dans les affluents des principales rivières du canton.
-
-5)
 
 RS 923.01
 
 3
 
 923.10
+a) assurer la préservation des ruisseaux, des rives naturelles et de la
+végétation aquatique servant de frayères aux poissons ou d'habitat à leur
+progéniture, ainsi que de la végétation riveraine;
+b) faciliter le frai naturel dans les affluents des principales rivières du canton.
 2
 
 Il encourage également les mesures propres à améliorer les conditions de vie
@@ -672,18 +673,19 @@ Surveillance
 Agents chargés de Art. 4111) Ont qualité d'agents chargés de la police de la pêche:
 la police de la
 pêche
-a) le chef du service chargé de la conservation de la faune et les gardes-faune
+a) le chef de l’unité administrative responsable de la faune et les gardes-faune
 a) en général
 permanents;
 
-b) les gardes-faune auxiliaires;
 11)
 
 8
 
-Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1er septembre 2007
+Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1er septembre 2007 et L du
+7 novembre 2007 (FO 2007 N° 86)
 
 923.10
+b) les gardes-faune auxiliaires;
 c) les agents de la police neuchâteloise et les employés chargés de tâches de
 police communale;
 d) les gardes-frontière fédéraux, dans la mesure prévue par la législation
@@ -691,7 +693,7 @@ fédérale.
 b) sur le lac de
 Neuchâtel
 
-Art. 4212) Le chef du service chargé de la conservation de la faune, les
+Art. 4212) Le chef de l’unité administrative responsable de la faune, les
 gardes-faune permanents et les agents de la police neuchâteloise ont en outre
 qualité d'agents chargés de la surveillance de la pêche dans le lac, au sens de
 l'article 41 du concordat sur la pêche dans le lac de Neuchâtel13).
@@ -755,13 +757,14 @@ Si celle-ci en fait la demande, le dossier doit lui être soumis.
 
 12)
 
-Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1er septembre 2007
+Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1er septembre 2007 et L du
+7 novembre 2007 (FO 2007 N° 86
+13)
 RSN 923.520
 14)
 RSN 922.10
 15)
 Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
-13)
 
 9
 
