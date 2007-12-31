@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "836.200"
 title: "Ausführungsreglement zum Gesetz über die Familienzulagen an die Arbeitnehmer und über den kantonalen Familienfonds"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/95263/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/95264/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18852"
 format: "pdf"
 ---
@@ -16,6 +16,7 @@ Règlement d'exécution
 de la loi sur les allocations familiales aux salariés
 et sur le fonds cantonal pour la famille
 du 8 novembre 1949
+______________________________________________________________
 
 Le Conseil d’Etat du canton du Valais
 vu la loi sur les allocations familiales du 20 mai 1949;
@@ -40,7 +41,7 @@ Art. 35
 Exemptions
 Alinéa 1: abrogé.
 Le Conseil d'Etat est autorisé à exonérer du paiement de la contribution les
-institut ions de bienfaisance qui n'exercent aucune activité économique susceptible de faire concurrence aux employeurs soumis à contribution.
+institutions de bienfaisance qui n'exercent aucune activité économique susceptible de faire concurrence aux employeurs soumis à contribution.
 Le Département dont relève la Caisse cantonale de compensation pourra, d'entente avec les caisses privées, exempter de l'affiliation à une caisse les personnes qui occupent occasionnellement des salariés pour une durée de moins de
 quinze jours.
 L'affiliation à une caisse reconnue n'est pas obligatoire pour les employeurs de
@@ -131,10 +132,10 @@ chaque année un tableau indiquant par pays le taux d'allocation en fonction du
 montant des allocations prévues dans la loi.
 Les Caisses d'allocations familiales ou les employeurs demandent à l'allocataire une attestation de domicile de ses enfants et une attestation des montants
 d'allocations versés dans le pays de résidence des enfants.
-Art. 10bis5,7 Allocations aux personnes sans activité lucrative
+Art. 10bis5,7,11 Allocations aux personnes sans activité lucrative
 a) Revenu global
-Les limites de revenu au sens de l'article 4, alinéa 4, de la loi sont celles appliquées par la loi fédérale sur les allocations familiales dans l'agriculture pour le
-droit à l'allocation entière.
+Les limites de revenu au sens de l'article 4 alinéa 4 de la loi sont celles appliquées par la loi fédérale sur les allocations familiales dans l'agriculture dans sa
+version valable en 2007 pour le droit à l'allocation entière.
 On entend par revenu global l'ensemble des revenus des parents de l'enfant
 provenant d'une activité lucrative, du rendement de la fortune mobilière et
 immobilière, ainsi que de toute autre source de revenus.
@@ -577,6 +578,11 @@ RO/VS 2002, 198
 10
 modification du 16 novembre 2005: n.t.: art. 9,
 13
-BO No 52/2005
+RO/VS 2005, 253
 1.1.2006
+11
+modification du 14 novembre 2007: n.t.: art.
+10bis
+BO No 48/2007
+1.1.2008
 a.: abrogé; n.: nouveau; n.t: nouvelle t eneur
