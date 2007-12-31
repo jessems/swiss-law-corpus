@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.100"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/543/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/545/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/121"
 format: "pdf"
 ---
@@ -221,7 +221,7 @@ weitere Aufgaben zuweisen.
 durch § 3 Ziff. 8 des Gesetzes I zur Aufgabenteilung zwischen
 Kanton und Gemeinden (GAT I) vom 2. Juli 2002, in Kraft seit 1. Januar 2003
 (AGS 2002 S. 388).
-5) Heute: Amt für Verbraucherschutz
+5) Heute: Kantonaler Veterinärdienst
 6) Heute: Departement Gesundheit und Soziales
 7) Heute: Departement Gesundheit und Soziales
 
@@ -908,13 +908,13 @@ Die Gemeinden und der Kanton fördern im Zusammenwirken mit privaten Organisatio
 den Gesundheitsschutz nach Massgabe der Gesetzgebung.
 § 46
 1
-Die Gemeinden haben für die Gemeindekrankenpflege, die Hauspflege
-sowie die Beratung von Schwangeren und Müttern zu sorgen.
+Die Gemeinden haben für die Beratung von Schwangeren und Müttern
+zu sorgen. 1)
 2
-… 1)
+… 2)
 2bis
 Die Gemeinden bieten eine Kontrolle von Pilzen an, die nicht
-gewerbsmässig gesammelt und verwendet werden. 2)
+gewerbsmässig gesammelt und verwendet werden. 3)
 3
 Sie können diese Aufgaben privaten Institutionen übertragen oder im
 Rahmen einer vertraglich geregelten Zusammenarbeit oder eines Gemeindeverbandes erfüllen.
@@ -923,21 +923,23 @@ Der Kanton trifft Massnahmen der Gesundheitsvorsorge. Diese dienen
 insbesondere der Gesundheitsförderung und Gesundheitserziehung, der
 Aufklärung und Beratung zur Verhütung von Suchtkrankheiten und des
 Arznei- und Betäubungsmittelmissbrauchs, der Eindämmung von Suchtmitteln und Suchtmittelreklamen, der Verhütung von Krankheiten und
-Unfällen sowie der Früherkennung von Krankheiten und Gesundheitsgefährdungen durch Umwelteinflüsse. Er kann Aufgaben mittels Leistungsvereinbarung privaten Institutionen übertragen. 3)
+Unfällen sowie der Früherkennung von Krankheiten und Gesundheitsgefährdungen durch Umwelteinflüsse. Er kann Aufgaben mittels Leistungsvereinbarung privaten Institutionen übertragen. 4)
 2
 Der Kanton organisiert periodisch Schutzimpfungen gegen übertragbare
 Krankheiten. Die Teilnahme an den öffentlichen Reihenimpfungen ist
-freiwillig. Der Regierungsrat kann die Unentgeltlichkeit der Impfungen
 1
 
-1) Aufgehoben durch Ziffer 3 des Gesetzes III zur Aufgabenteilung zwischen
+1) Fassung gemäss Ziff. II. / 1. des Pflegegesetzes (PflG) vom 26. Juni 2007, in
+
+Kraft seit 1. Januar 2008 (AGS 2007 S. 355).
+2) Aufgehoben durch Ziffer 3 des Gesetzes III zur Aufgabenteilung zwischen
 
 Kanton und Gemeinden (GAT III) vom 22. Februar 2005, in Kraft seit 1. Januar
 2006 (AGS 2005 S. 566).
-2) Eingefügt durch § 3 Ziff. 8 des Gesetzes I zur Aufgabenteilung zwischen
+3) Eingefügt durch § 3 Ziff. 8 des Gesetzes I zur Aufgabenteilung zwischen
 Kanton und Gemeinden (GAT I) vom 2. Juli 2002, in Kraft seit 1. Januar 2003
 (AGS 2002 S. 388).
-3) Fassung gemäss Ziffer 3 des Gesetzes III zur Aufgabenteilung zwischen Kanton
+4) Fassung gemäss Ziffer 3 des Gesetzes III zur Aufgabenteilung zwischen Kanton
 und Gemeinden (GAT III) vom 22. Februar 2005, in Kraft seit 1. Januar 2006
 (AGS 2005 S. 566).
 
@@ -947,15 +949,13 @@ Gesundheitsgesetz
 
 301.100
 
+freiwillig. Der Regierungsrat kann die Unentgeltlichkeit der Impfungen
 anordnen und bei Epidemiengefahr bestimmte Impfungen für obligatorisch erklären.
 3
-Der Kanton beteiligt sich an den Kosten der spitalexternen Krankenpflege. Er kann die Organisationen der spitalexternen Krankenpflege
-unterstützen. Der Regierungsrat ordnet Umfang und Vollzug. 1)
+… 1)
 4
-Der Kanton fördert die Aus- und Weiterbildung von Personal für die
-Gemeindekrankenpflege und Hauspflege.
+… 2)
 § 48
-1
 Der Regierungsrat erlässt die erforderlichen Bestimmungen und trifft Verordnungen
 Massnahmen
 Massnahmen zur Verhütung und Bekämpfung von übertragbaren Krank- und
@@ -966,14 +966,16 @@ nössischen und kantonalen Gesetzgebung.
 Anlagen und Betriebe mit Publikumsverkehr haben den Anforderungen
 der Hygiene zu entsprechen. Der Regierungsrat kann nähere Vorschriften
 erlassen, soweit es die Wahrung der öffentlichen Gesundheit erfordert.
+1
 
 G. Rechte und Pflichten der Patienten
 § 49
 1
-Die Spitäler, Krankenheime, Heilstätten und Heilbäder haben die per- Rechte und
+Spitäler sowie stationäre und ambulante Leistungserbringer der Lang- Rechte und
 der
-sönliche Freiheit und die Persönlichkeitsrechte ihrer Patienten zu wahren. Pflichten
+zeitpflege haben die persönliche Freiheit und die Persönlichkeitsrechte Pflichten
 Patienten
+ihrer Patienten zu wahren. 3)
 2
 Der Grosse Rat erlässt ein Dekret über die Rechte und Pflichten der Patienten. Es enthält Bestimmungen über Aufnahme und Entlassung, Information und Mitbestimmung bezüglich Untersuchung, Behandlung, Pflege,
 Durchführung von Operationen, Risiko, Unterricht und Forschung sowie
@@ -986,14 +988,16 @@ Eine Frau kann sich künstlich befruchten lassen, wenn sie verheiratet ist Küns
 und die schriftliche Zustimmung beider Ehegatten vorliegt, sofern eine Befruchtung
 natürliche Zeugung nicht möglich ist. Die Durchführung der künstlichen
 Befruchtung ist dem Arzt vorbehalten.
-2
-Die künstliche Befruchtung innerhalb des Körpers ist mit fremden
-Samen zulässig, wenn die Befruchtung mit dem Samen des Ehemannes
 
-1) Fassung gemäss § 35 Abs. 2 des Einführungsgesetzes zum Bundesgesetz über
+1) Aufgehoben durch Ziff. II. / 1. des Pflegegesetzes (PflG) vom 26. Juni 2007, in
 
-die Krankenversicherung (EG KVG) vom 5. September 1995, in Kraft seit 1.
-Februar 1996 (AGS 1996 S. 44).
+Kraft seit 1. Januar 2008 (AGS 2007 S. 355).
+2) Aufgehoben durch Ziff. II. / 1. des Pflegegesetzes (PflG) vom 26. Juni 2007, in
+
+Kraft seit 1. Januar 2008 (AGS 2007 S. 355).
+3) Fassung gemäss Ziff. II. / 1. des Pflegegesetzes (PflG) vom 26. Juni 2007, in
+
+Kraft seit 1. Januar 2008 (AGS 2007 S. 355).
 
 19
 
@@ -1001,6 +1005,8 @@ Februar 1996 (AGS 1996 S. 44).
 
 Gesundheitsgesetz
 
+Die künstliche Befruchtung innerhalb des Körpers ist mit fremden
+Samen zulässig, wenn die Befruchtung mit dem Samen des Ehemannes
 erfolglos oder nicht möglich ist oder wenn dadurch Erbkrankheiten vermieden werden können.
 3
 Die Befruchtung ausserhalb des Körpers ist nur erlaubt, wenn alle
@@ -1019,6 +1025,7 @@ Vermeidung schwerer Krankheiten, soweit sie das Erbgut nicht verändern.
 Gewerbliche Samenbanken, die Befruchtung mit dem Samen und den
 Eizellen Verstorbener, Leihmutterverhältnisse, Eispenden sowie die
 Übertragung von Embryonen auf Dritte sind nicht zulässig.
+2
 
 Sterilisation,
 Kastration
@@ -1051,8 +1058,6 @@ Empfängers.
 2
 Einem Verstorbenen können Gewebeteile oder Organe zur Verpflanzung
 entnommen werden, wenn es zur Lebensrettung oder zur lebenswichtigen
-Behandlung von Patienten notwendig ist. Die Entnahme hat zu
-
 1) Heute: Departement Gesundheit und Soziales
 
 20
@@ -1061,6 +1066,7 @@ Gesundheitsgesetz
 
 301.100
 
+Behandlung von Patienten notwendig ist. Die Entnahme hat zu
 unterbleiben, wenn der Verstorbene selbst, sein gesetzlicher Vertreter
 oder seine nächsten Angehörigen sich dagegen ausgesprochen haben.
 3
@@ -1104,9 +1110,6 @@ zumutbare Verlängerung des Leidens bedeutet und
 b) wenn das Grundleiden mit aussichtsloser Prognose einen irreversiblen Verlauf angenommen hat und
 c) wenn der Verzicht auf eine Behandlung dem mutmasslichen Willen
 des Patienten entspricht.
-3
-Der gesetzliche Vertreter und die nächsten Angehörigen sind vom Arzt
-vor seinem Entscheid anzuhören. Ist der Patient unmündig oder entmün-
 
 21
 
@@ -1114,13 +1117,15 @@ vor seinem Entscheid anzuhören. Ist der Patient unmündig oder entmün-
 
 Gesundheitsgesetz
 
-digt, so darf die Behandlung nicht gegen den Willen der Eltern oder des
+Der gesetzliche Vertreter und die nächsten Angehörigen sind vom Arzt
+vor seinem Entscheid anzuhören. Ist der Patient unmündig oder entmündigt, so darf die Behandlung nicht gegen den Willen der Eltern oder des
 Vormundes eingeschränkt oder abgebrochen werden.
+
+3
 
 Obduktion
 
 § 55
-1
 An verstorbenen Patienten kann aus wissenschaftlichen Gründen eine
 Obduktion durchgeführt werden.
 2
@@ -1131,54 +1136,67 @@ Eine Obduktion kann dennoch vorgenommen werden, wenn sie zur
 näheren Abklärung der Todesursache zwingend notwendig ist.
 4
 Die Gesetzgebung über die Strafrechtspflege bleibt vorbehalten.
+1
 
-H. Spitäler, Krankenheime, Heilstätten, Heilbäder
+H. Spitäler 1)
 § 56
 Grundsatz
 
-... 1)
-2
-Den Krankenhäusern können mit Bewilligung des Regierungsrates
-Schulen für Spital- und Gesundheitsberufe angegliedert werden. Der
-Grosse Rat regelt deren Organisation und Benützung.
 1
+2
 
-§ 57 2)
+... 2)
+... 3)
+
+§ 57 4)
 
 Bewilligungspflicht, Aufsicht
 
 § 58
-Eröffnung und Betrieb privater sowie vom Kanton unterstützter Spitäler,
-Krankenheime, Heilstätten und Heilbäder bedürfen der Bewilligung des
-Regierungsrates. Das Gesundheitsdepartement 3) übt die Aufsicht aus.
+Eröffnung und Betrieb von Spitälern im Sinne des Spitalgesetzes (SpiG)
+vom 25. Februar 2003 5) bedürfen der Bewilligung des Regierungsrats.
+Das Departement Gesundheit und Soziales übt die Aufsicht aus. 6)
 2
 Die Bewilligung wird erteilt, wenn
 a) die medizinische und pflegerische Betreuung der Patienten sichergestellt ist;
-b) die baulichen Verhältnisse der vorgesehenen Verwendung entsprechen;
-c) die Mitarbeit am Notfalldienst im Rahmen des kantonalen Spitalnetzes gewährleistet ist;
 1
 
-1) Aufgehoben durch § 27 Abs. 1 des Spitalgesetzes (SpiG) vom 25. Februar 2003,
+1) Fassung gemäss Ziff. II. / 1. des Pflegegesetzes (PflG) vom 26. Juni 2007, in
 
-in Kraft seit 1. Januar 2004 (AGS 2003 S. 285).
+Kraft seit 1. Januar 2008 (AGS 2007 S. 355).
 2) Aufgehoben durch § 27 Abs. 1 des Spitalgesetzes (SpiG) vom 25. Februar 2003,
 
 in Kraft seit 1. Januar 2004 (AGS 2003 S. 285).
-3) Heute: Departement Gesundheit und Soziales
+3) Aufgehoben durch Ziff. II. / 1. des Gesetzes über die Berufs- und Weiterbildung
+
+(GBW) vom 6. März 2007, in Kraft seit 1. Januar 2008 (AGS 2007 S. 310).
+4) Aufgehoben durch § 27 Abs. 1 des Spitalgesetzes (SpiG) vom 25. Februar 2003,
+
+in Kraft seit 1. Januar 2004 (AGS 2003 S. 285).
+5) SAR 331.200
+6) Fassung gemäss Ziff. II. / 1. des Pflegegesetzes (PflG) vom 26. Juni 2007, in
+
+Kraft seit 1. Januar 2008 (AGS 2007 S. 356).
 
 22
 
 Gesundheitsgesetz
 
-301.100
-
+b)
+c)
 d)
 
+301.100
+
+die baulichen Verhältnisse der vorgesehenen Verwendung entsprechen;
+die Mitarbeit am Notfalldienst im Rahmen des kantonalen Spitalnetzes gewährleistet ist;
 Ausbildungsmöglichkeiten im medizinischen und pflegerischen
 Bereich vorhanden sind;
-e) ... 1)
+... 1)
+
+e)
 3
-Als Heilbäder dürfen nur Bäder mit ortsgebundenen natürlichen Heilwässern bezeichnet werden, die vom Regierungsrat auf Grund wissenschaftlicher Gutachten anerkannt sind.
+… 2)
 
 J. Bestattungswesen
 § 59
@@ -1203,23 +1221,28 @@ der Einwohnergemeinde.
 Die Kosten der Legalinspektionen, Legalobduktionen und behördlich
 angeordneten Exhumationen trägt der Kanton. Vorbehalten bleibt der
 Kostenentscheid in einem Strafverfahren.
-§ 61
-Der Regierungsrat erlässt nähere Bestimmungen über die Leichenschau, Verordnungen
-die Einsargung, Zeitpunkt, Art und Form der Bestattung, die Durchfüh- des
-Regierungsrates
-rung von Legalinspektionen, Legalobduktionen und Exhumationen sowie
-über die Anlage von Friedhöfen und Gräbern.
 
 1) Aufgehoben durch Ziff. II des Einführungsgesetzes zum Bundesgesetz über die
 
 Krankenversicherung (EG KVG) vom 31. August 1999, in Kraft seit 1. Januar
 2000 (AGS 1999 S. 393).
+2) Aufgehoben durch Ziff. II. / 1. des Pflegegesetzes (PflG) vom 26. Juni 2007, in
+Kraft seit 1. Januar 2008 (AGS 2007 S. 356).
 
 23
 
 301.100
 
 Gesundheitsgesetz
+
+Verordnungen
+des
+Regierungsrates
+
+§ 61
+Der Regierungsrat erlässt nähere Bestimmungen über die Leichenschau,
+die Einsargung, Zeitpunkt, Art und Form der Bestattung, die Durchführung von Legalinspektionen, Legalobduktionen und Exhumationen sowie
+über die Anlage von Friedhöfen und Gräbern.
 
 K. Veterinärwesen
 
@@ -1253,23 +1276,14 @@ L. Schluss- und Übergangsbestimmungen
 § 64
 Rechtsmittel
 
-Behördliche
-Zwangsmittel
-
 1
 Verfügungen und Entscheide des Gesundheitsdepartementes 1), des Kantonsarztes und des Kantonstierarztes können mit Verwaltungsbeschwerde
 an den Regierungsrat weitergezogen werden.
 2
 Verfügungen und Entscheide der Gemeindebehörden, der Bezirksärzte
-und Bezirkstierärzte können mit Verwaltungsbeschwerde an das Gesundheitsdepartement 2) weitergezogen werden.
-3
-Im Übrigen gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege.
+und Bezirkstierärzte können mit Verwaltungsbeschwerde an das Gesundheitsdepartement 1) weitergezogen werden.
 
-§ 65
-Für die Anwendung behördlicher Zwangsmittel gelten die Bestimmungen
-des Gesetzes über die Verwaltungsrechtspflege.
 1) Heute: Departement Gesundheit und Soziales
-2) Heute: Departement Gesundheit und Soziales
 
 24
 
@@ -1277,10 +1291,17 @@ Gesundheitsgesetz
 
 301.100
 
+3
+Im Übrigen gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege.
+
+§ 65
+Für die Anwendung behördlicher Zwangsmittel gelten die Bestimmungen Behördliche
+Zwangsmittel
+des Gesetzes über die Verwaltungsrechtspflege.
 § 66
 1
 Vorsätzliche oder fahrlässige Übertretungen dieses Gesetzes oder seiner StrafVollzugserlasse und der gestützt darauf ergangenen Verfügungen werden bestimmungen
-mit Busse bestraft. 1)
+mit Busse bestraft. 2)
 2
 Als Übertretungen gelten insbesondere:
 a) die Ausübung eines medizinischen oder anderen Berufes der
@@ -1291,9 +1312,9 @@ c) die Missachtung gesundheitlicher Vorschriften.
 3
 Besondere Strafbestimmungen bleiben vorbehalten.
 4
-Für geringfügige Übertretungen kann das Gesundheitsdepartement 2)
+Für geringfügige Übertretungen kann das Gesundheitsdepartement 3)
 Verwarnungen oder Geldbussen bis zu Fr. 500.– aussprechen. Die Hälfte
-der Busse fällt an die anzeigende Gemeinde. 3)
+der Busse fällt an die anzeigende Gemeinde. 4)
 § 67
 Die vor Inkrafttreten dieses Gesetzes erteilten Bewilligungen bleiben Gültigkeit
 erteilter
@@ -1310,41 +1331,41 @@ Für die Ausübung der bewilligten Tätigkeit gelten die Bestimmungen
 dieses Gesetzes.
 1
 
-§ 67a 4)
-1
-Bereits bestehende Organisationen und Betriebe im Sinne von § 40a, Übergangs§ 40b und § 40d haben innert 2 Jahren nach Inkrafttreten dieser Änderung bestimmungen
-für die §§ 39a
-und 40a–40d
-1) Fassung gemäss Ziffer I./7. der Übergangsverordnung über die Umsetzung der
+1) Heute: Departement Gesundheit und Soziales
+2) Fassung gemäss Ziffer I./7. der Übergangsverordnung über die Umsetzung der
 
 neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
 November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 329).
-2) Heute: Departement Gesundheit und Soziales
-3) Fassung gemäss § 3 Ziff. 8 des Gesetzes I zur Aufgabenteilung zwischen
+3) Heute: Departement Gesundheit und Soziales
+4) Fassung gemäss § 3 Ziff. 8 des Gesetzes I zur Aufgabenteilung zwischen
 Kanton und Gemeinden (GAT I) vom 2. Juli 2002, in Kraft seit 1. Januar 2003
 (AGS 2002 S. 388).
-4) Eingefügt durch Ziff. II des Einführungsgesetzes zum Bundesgesetz über die
-Krankenversicherung (EG KVG) vom 31. August 1999, in Kraft seit 1. Januar
-2000 (AGS 1999 S. 393).
 
 25
 
 301.100
 
+Übergangsbestimmungen
+für die §§ 39a
+und 40a–40d
+
+Änderung
+bisherigen Rechts
+
 Gesundheitsgesetz
 
+§ 67a 1)
+1
+Bereits bestehende Organisationen und Betriebe im Sinne von § 40a,
+§ 40b und § 40d haben innert 2 Jahren nach Inkrafttreten dieser Änderung
 dafür zu sorgen, dass sie die Voraussetzungen der Bewilligungserteilung
 erfüllen.
 2
 Die gestützt auf den aufgehobenen § 37 lit. f an Leiter von Laboratorien
 erteilten Bewilligungen bleiben gültig und werden neu auf das Laboratorium ausgestellt.
-
-Änderung
-bisherigen Rechts
-
 § 68
 Das Gesetz über den Bau, Ausbau und Betrieb sowie die Finanzierung der
-Spitäler und Krankenheime (Spitalgesetz) vom 19. Oktober 1971 1) wird
+Spitäler und Krankenheime (Spitalgesetz) vom 19. Oktober 1971 2) wird
 wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 
@@ -1357,8 +1378,8 @@ bisherigen Rechts
 Dieses Gesetz wird nach der Annahme durch das Volk vom Regierungsrat in Kraft gesetzt. Es ist in der Gesetzessammlung zu publizieren.
 2
 Das Gesetz über das öffentliche Gesundheitswesen vom 28. November
-1919 2) und dessen Vollziehungsverordnung vom 26. Februar 1946 3)
-sowie die Verordnung über das Medizinalpersonal vom 23. Mai 1931 4)
+1919 3) und dessen Vollziehungsverordnung vom 26. Februar 1946 4)
+sowie die Verordnung über das Medizinalpersonal vom 23. Mai 1931 5)
 sind aufgehoben.
 3
 Die im Zeitpunkt des Inkrafttretens dieses Gesetzes geltenden Verordnungen des Regierungsrates auf dem Gebiete des Gesundheitswesens
@@ -1367,13 +1388,17 @@ sind Bestimmungen, die zu diesem Gesetz oder zur Bundesgesetzgebung
 in Widerspruch stehen.
 Angenommen in der Volksabstimmung vom 6. März 1988,
 26. November 1995, 28. November 1999.
-Inkrafttreten: 1. Mai 1988 5)
+Inkrafttreten: 1. Mai 1988 6)
 
-1) SAR 331.100
-2) AGS Bd. 2 S. 203
-3) AGS Bd. 3 S. 434
-4) AGS Bd. 2 S. 444
-5) RRB vom 18. April 1988 (AGS Bd. 12 S. 577).
+1) Eingefügt durch Ziff. II des Einführungsgesetzes zum Bundesgesetz über die
+
+Krankenversicherung (EG KVG) vom 31. August 1999, in Kraft seit 1. Januar
+2000 (AGS 1999 S. 393).
+2) SAR 331.100
+3) AGS Bd. 2 S. 203
+4) AGS Bd. 3 S. 434
+5) AGS Bd. 2 S. 444
+6) RRB vom 18. April 1988 (AGS Bd. 12 S. 577).
 
 26
 
