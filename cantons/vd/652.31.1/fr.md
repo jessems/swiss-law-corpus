@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "652.31.1"
 title: "RÈGLEMENT concernant la perception de l'impôt cantonal sur les chiens"
 lang: "fr"
-version: "2005-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/21f0f3ff-30a2-472a-808c-59b5727e967d/html"
+version: "2008-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/c5e57112-5761-4466-a387-190f93f382b8/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19058"
 format: "portal-html"
 ---
@@ -78,11 +78,11 @@ arrête
 
 ###### Art. 8 Moyens d'identification[^4]
 
-<sup>1</sup> Chaque chien doit porter un collier indiquant le nom et le domicile du propriétaire de l'animal.
+<sup>1</sup> L'identification des chiens est fixée dans le règlement du 14 novembre 2007 d'application de la loi du 31 octobre 2006 sur la police des chiens[^5] .
 
-<sup>2</sup> En outre, chaque chien doit être identifié au moyen d'une puce électronique mise en place par un vétérinaire, qui transmet les données recueillies à la banque de données désignée par le Service vétérinaire.
+<sup>2</sup> …
 
-<sup>3</sup> Tout chien trouvé sans collier ou non identifié au moyen d'une puce électronique est saisi et mis en fourrière officielle, conformément au règlement du 14 mai 1997 sur le séquestre et la mise en fourrière d'animaux.
+<sup>3</sup> …
 
 ###### Art. 9 Recensement
 
@@ -102,13 +102,13 @@ arrête
 
 ###### Art. 12
 
-<sup>1</sup> Les amendes prévues à l'article 11 sont prononcées par le préfet, sur dénonciation de la Recette, conformément à la loi du 18 novembre 1969 sur les contraventions[^5] . Leur produit revient à l'Etat.
+<sup>1</sup> Les amendes prévues à l'article 11 sont prononcées par le préfet, sur dénonciation de la Recette, conformément à la loi du 18 novembre 1969 sur les contraventions[^6] . Leur produit revient à l'Etat.
 
 ###### Art. 13 Application du règlement
 
 <sup>1</sup> Les organes de la Police cantonale et des polices communales sont chargés de veiller à l'application du présent règlement.
 
-###### Art. 14 Voie de recours[^6]
+###### Art. 14 Voie de recours[^7]
 
 <sup>1</sup> Le contribuable peut recourir au Département des finances contre les décisions prises en application du présent règlement.
 
@@ -132,7 +132,7 @@ arrête
 [^2]: Historique: Modif. 3 du 19.12.2011 (Modification Al. 1; entrée en vigueur au 01.01.2012)
 [^3]: Historique: Modif. 4 du 02.12.2020 (Modification Al. 1, a; entrée en vigueur au 01.01.2021)
 [^4]: Historique: Modif. 1 du 14.11.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008; Abrogation Al. 2-3; entrée en vigueur au 01.01.2008)
-[^5]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^6]: Historique: Modif. 2 du 19.01.2011 (Modification Al. t,1,2; entrée en vigueur au 01.01.2011; Abrogation Al. 3; entrée en vigueur au 01.01.2011)
-[^7]: Règlement du 09.04.2014 d'application de la loi du 31.10.2006 sur la police des chiens (BLV 133.75.1)
+[^5]: Règlement du 09.04.2014 d'application de la loi du 31.10.2006 sur la police des chiens (BLV 133.75.1)
+[^6]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^7]: Historique: Modif. 2 du 19.01.2011 (Modification Al. t,1,2; entrée en vigueur au 01.01.2011; Abrogation Al. 3; entrée en vigueur au 01.01.2011)
 [^8]: Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
