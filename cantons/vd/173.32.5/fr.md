@@ -1,193 +1,55 @@
 ---
 jurisdiction: "VD"
 number: "173.32.5"
-title: "RÈGLEMENT sur les émoluments et les frais perçus par la Cour constitutionnelle"
+title: "TARIF des frais judiciaires perçus par la Cour constitutionnelle"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/111095/fr"
+version: "2008-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/173.32.5?id=92124094-4333-48cd-add9-6fd49c75ed29"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20698"
-format: "pdf"
+format: "portal-html"
 ---
 
-'+  .
+TARIF
 
-../0   12  . . .. $   . . .. # 12&
+des frais judiciaires perçus par la Cour constitutionnelle
 
- 
-          ! "
-#$%!&
-  
+(TCCstelle)
 
-
+du 11 décembre 2007
 
- 
+LE TRIBUNAL CANTONAL DU CANTON DE VAUD
 
- 
+vu l'article 8, alinéa 4 de la loi du 12 décembre 1979 d'organisation judiciaire[^1]
 
- 
+arrête
 
- 
+###### Art. 1 Principes
 
-   
+<sup>1</sup> L'instruction et le jugement des requêtes à la Cour constitutionnelle donnent lieu à la perception d'un émolument de 500 à 5000 francs, ainsi qu'au recouvrement des frais qu'ils ont occasionnés.
 
-           
+<sup>2</sup> Il en va de même des recours formés auprès de la Cour à l'encontre des décisions relatives à la validité d'une initiative populaire ou en cas d'application de l'article 121a, alinéa 2 LEDP[^2] .
 
-       
+<sup>3</sup> Les arrêts de la Cour statuant sur un conflit de compétence ne donnent pas lieu à émolument, sauf en cas de saisine téméraire de la Cour par une partie.
 
-         
+<sup>4</sup> L'émolument couvre les opérations accomplies par la Cour.
 
-         
+<sup>5</sup> Les frais (ou débours) consistent dans les montants versés par celle-ci à des tiers pour l'accomplissement de certaines opérations.
 
-
+<sup>6</sup> Le montant de l'émolument et des frais est fixé par l'arrêt ou par la décision du juge instructeur mettant fin à la procédure.
 
-'
+###### Art. 2 Fixation de l'émolument
 
-("
+<sup>1</sup> Le montant de l'émolument est fixé en tenant compte des difficultés et de l'ampleur des opérations requises, ainsi que des intérêts des parties à la cause.
 
-    
-    !  "  #           "  $  $   
- %      
-   %    &
+<sup>2</sup> L'émolument peut être majoré, au-delà du maximum prévu à l'article 1, alinéa 1, en présence de difficultés particulières ; il peut au contraire être réduit, en dessous du montant minimum prévu par la même disposition, dans des affaires particulièrement simples ou encore si l'équité l'exige.
 
-
+<sup>3</sup> L'émolument est également réduit lorsque la cause est liquidée avant jugement.
 
-   "
+###### Art. 3 Disposition finale
 
-
+<sup>1</sup> Le présent tarif abroge le règlement du 30 novembre 2004 sur les émoluments et les frais perçus par la Cour constitutionnelle.
 
-'   
-!
-     %   $(   #  "         ) #      "  
+<sup>2</sup> Il entre en vigueur le 1er janvier 2008.
 
-  $ $    $$       *+, &
-
-
-  !   #      %  
-    #  $  $ &
-
-
-
-
-
-
-  % -  
-$ &
-
-.      
-
-0
-
-
-
-
-
-      $  
-
-  
-
-' 
-
-$      $   " 
-
-
-
- %    
-
-$  $  # &
-
-
- $   / "     $  
-
-    %  %1 $ !  $       
-
-$
-
-    
-
- % "  $  &
-
-)* + ,
-
-      %1    
-!   $  "   &
-
-$   %%    $    $        
-
-
-
-   $  !   / "  1  $  "       $   %% $( 2
- $     !      
-   $  $  !
-$      %% 
-$(
-  $         1 &
-
-
-
-
-' 
-
-
-
-  
-
-      
-
-     
-
-- 
-
- $  (
-
- 
-
-         &
-
-&
-
-173.32.5
-
-Historique des modifications (RE-LJC)
-
-en vigueur
-Etat au 01.01.2005
-
-lien vers arborescence systématique
-actes liés
-
-Règlement sur les émoluments et les frais perçus par la Cour
-constitutionnelle (RE-LJC)
-lien vers acte en vigueur
-
-du 30.11.2004
-lien vers version 0
-
-(RA/FAO 2004 898)
-
-Entrée en vigueur le 01.01.2005
-
-(RA/FAO 2004 898)
-
-Tableau des commentaires (RE-LJC)
-
-173.32.5
-actes liés
-lien vers acte en vigueur
-
-Règlement sur les émoluments et les frais perçus par la Cour
-constitutionnelle (RE-LJC)
-du 30.11.2004
-Préambule
-Comm. A :
-
-Art. 1
-
-Loi du 05.10.2004 sur la juridiction constitutionnelle (RSV 173.32)
-
-lien vers article
-
-Comm. A :
-
-Loi du 16.05.1989 sur l'exercice des droits politiques (RSV 160.01)
-
-en vigueur
+[^1]: Loi du 12.12.1979 d’organisation judiciaire (BLV 173.01)
+[^2]: Loi du 05.10.2021 sur l'exercice des droits politiques (BLV 160.01)
