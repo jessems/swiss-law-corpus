@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "834.2.1"
 title: "Gesetz über Pflegeheime für Betagte"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/27764/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/27765/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5947"
 format: "pdf"
 ---
@@ -91,7 +91,6 @@ Uhr gewährleistet sein.
 2 Auf begründetes Gesuch des Heims können Abweichungen von dieser
 Vorschrift bewilligt werden. Das Ausführungsreglement nennt die
 Voraussetzungen, unter denen solche Abweichungen erlaubt werden.
-
 2
 
 Pflegeheime für Betagte – G
@@ -187,7 +186,7 @@ Berücksichtigung der Finanzierungskosten
 1 Die Finanzierungskosten eines Heims können den Heimbewohnerinnen
 
 und -bewohnern nicht in Rechnung gestellt werden.
-Heimbewohnerinnen und Heimbewohner mit Aufenthalt in einem
+2 Für Heimbewohnerinnen und Heimbewohner mit Aufenthalt in einem
 Pflegeheim
 ausserhalb
 ihres
@@ -196,9 +195,6 @@ werden
 die
 Finanzierungskosten bis zur Höhe des kantonalen Durchschnitts pro
 Heimbewohner der Wohnsitzgemeinde oder gegebenenfalls dem zu diesem
-
-2 Für
-
 4
 
 Pflegeheime für Betagte – G
@@ -267,18 +263,16 @@ Verfügung bleibt. Die jährliche Belastung des Vermögens als Eigenmittel
 darf 10 % nicht übersteigen.
 Art. 20
 Pensionspreis
-Der Pensionspreis ist für die Deckung der Ausstattung sowie der
+1 Der Pensionspreis ist für die Deckung der Ausstattung sowie der
 Beherbergungs- und der Verwaltungskosten des Heims bestimmt.
 2 Das Ausführungsreglement kann den Höchstbetrag des Pensionspreises
 festsetzen, der für die Bemessung der Ergänzungsleistungen AHV/IV
 berücksichtigt wird.
 3 Das Ausführungsreglement bestimmt die Kosten, die vom Pensionspreis
 gedeckt werden.
-1
-
 Art. 21
 Pflegekosten
-Die Pflegekosten gehen gemäss der Bundesgesetzgebung über die
+1 Die Pflegekosten gehen gemäss der Bundesgesetzgebung über die
 Krankenversicherung vollständig zu Lasten der Krankenversicherer.
 2 Der Staatsrat bezeichnet mit Beschluss die Methode für die Beurteilung
 der Pflegebedürftigkeit, nachdem er die betroffenen Kreise angehört hat.
@@ -291,11 +285,10 @@ Staatsrat
 ernannten
 kantonalen
 Expertenkommission angefochten werden. Der Entscheid dieser
-Kommission unterliegt der Beschwerde an das Verwaltungsgericht.
+Kommission unterliegt der Beschwerde an das Kantonsgericht.
 4 Die Dachverbände der Pflegeheime und Krankenversicherer sind in
 dieser Kommission vertreten. Das Ausführungsreglement bestimmt deren
 Zusammensetzung und Arbeitsweise.
-1
 
 6
 
@@ -346,7 +339,6 @@ ihr Einkommen und ihr Vermögen erteilen.
 3 Die Beteiligung kann nur Personen gewährt werden, die in einem Heim
 wohnen, das in der Liste der nach Artikel 5 anerkannten Pflegeheime
 aufgeführt ist.
-
 7
 
 Pflegeheime für Betagte – G
@@ -359,8 +351,12 @@ Die Beteiligung kann nur für Personen gewährt werden, die seit
 mindestens zwei Jahren vor der Einreichung eines Gesuchs um diese
 Beteilung im Kanton wohnhaft sind.
 Art. 24
+
 c) Subventionierungsverfahren
-1 Die Beteiligung ist Gegenstand eines Entscheids der kantonalen AHVAusgleichskasse. Sie wird für jeden Tag gewährt, an dem die begünstigte
+
+1 Die Beteiligung ist Gegenstand eines Entscheids der kantonalen AHV-
+
+Ausgleichskasse. Sie wird für jeden Tag gewährt, an dem die begünstigte
 Person im Pflegeheim anwesend ist.
 2 Sie wird dem Heim ausgerichtet, in dem die begünstigte Person wohnt.
 3 Anstelle der Person kann das Heim für die untergebrachten Personen das
@@ -385,7 +381,6 @@ d) Anteil des Kantons und der Gemeinden
 
 55 % von der Gesamtheit der Gemeinden übernommen.
 2 Die Aufteilung unter den Gemeinden erfolgt zu 50 % im Verhältnis zu
-
 ihrer zivilrechtlichen Bevölkerungszahl nach den letzten vom Staatsrat
 beschlossenen Zahlen und zu 50 % im Verhältnis zu ihrer durch den
 Finanzkraftindex gewichteten zivilrechtlichen Bevölkerungszahl.
@@ -431,22 +426,17 @@ ausrichtet. Die Bedingungen werden im Ausführungsreglement geregelt.
 Rechtsmittel
 Art. 28
 Verfahren und Rechtsmittel
-Die Entscheide in Anwendung dieses Gesetzes werden nach den
+1 Die Entscheide in Anwendung dieses Gesetzes werden nach den
 Vorschriften des Gesetzes über die Verwaltungsrechtspflege gefällt. Sie
 können nach diesem Gesetz mit Beschwerde angefochten werden.
 2
 Vorbehalten sind die nach dem Bundesgesetz über die
 Krankenversicherung geregelten Verfahren.
-1
-
 6. KAPITEL
 Schlussbestimmungen
 Art. 29
-
 Rückerstattung der Subvention
-
 1 Die Investitionsbeiträge, die nach dem Gesetz vom 15. September 1983
-
 über Alters- und Pflegeheime vom Staat ausgerichtet wurden, müssen vom
 Eigentümer des Heimes zurückerstattet werden, wenn das Gebäude innert
 25 Jahren nach ihrer Gewährung einer anderen Verwendung zugeführt
