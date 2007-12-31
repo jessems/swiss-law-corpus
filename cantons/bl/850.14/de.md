@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "850.14"
 title: "Verordnung über die Bewilligung und Beaufsichtigung von Heimen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/14289/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/14290/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3433"
 format: "pdf"
 ---
@@ -116,7 +116,7 @@ GS 29.376, SGS 100
 SR 211.222.338
 GS 34.143, SGS 850
 
-78 - 1.1.2007
+80 - 1.1.2008
 
 Heime für Kinder und Jugendliche
 
@@ -168,30 +168,6 @@ im Besitze einer Bewilligung sind.
 
 I.
 
-Bewilligungsvoraussetzungen
-
-§9
-Fachliche Anforderungen (§ 26 Abs. 2 SHG)
-1
-Die fachlichen Anforderungen zur Führung eines Heimes für Erwachsene
-umfassen ein Heimkonzept sowie die fachliche und persönliche Eignung der
-heimleitenden Person oder Personen.
-1
-2
-3
-4
-5
-
-SR 211.222.338
-Fassung vom 19. August 2003 (GS 34.1152), rückwirkend in Kraft seit 1. Juli 2003.
-Aufgehoben am 19. August 2003 (GS 34.1152), rückwirkend ab 1. Juli 2003.
-Fassung vom 5. September 2006 (GS 35.980), in Kraft seit 1. Januar 2007.
-Ergänzung vom 5. September 2006 (GS 35.980), in Kraft seit 1. Januar 2007.
-
-78 - 1.1.2007
-
-850.14
-
 Das Heimkonzept bezeichnet
 a. Art und Umfang der aufzunehmenden Personengruppen,
 b. das Pflege- und Betreuungsangebot,
@@ -225,23 +201,54 @@ Raumeinrichtung, die Sicherheitseinrichtungen sowie die Umgebung. Diese
 müssen den Bedürfnissen der aufzunehmenden Personen entsprechen und dem
 Heimzweck dienen.
 4
-In Heimen für behinderte Erwachsene ist das Richtraumprogramm für Bauten
-der eidgenössischen Invalidenversicherung einzuhalten. In Altbauten darf bei
-besonderen Gründen davon abgewichen werden.
+In Heimen für behinderte Erwachsene sind die Rahmenrichtlinien zu den Qualitätsanforderungen der Interkantonalen Vereinbarung vom 13. Dezember 2002 1
+für soziale Einrichtungen (IVSE) in Bezug auf die Räumlichkeiten einzuhalten. In
+Altbauten darf bei besonderen Gründen davon abgewichen werden.2
+
+Bewilligungsvoraussetzungen
+
+§9
+Fachliche Anforderungen (§ 26 Abs. 2 SHG)
+1
+Die fachlichen Anforderungen zur Führung eines Heimes für Erwachsene
+umfassen ein Heimkonzept sowie die fachliche und persönliche Eignung der
+heimleitenden Person oder Personen.
+1
+2
+3
+4
+5
+
+850.14
+
+SR 211.222.338
+Fassung vom 19. August 2003 (GS 34.1152), rückwirkend in Kraft seit 1. Juli 2003.
+Aufgehoben am 19. August 2003 (GS 34.1152), rückwirkend ab 1. Juli 2003.
+Fassung vom 5. September 2006 (GS 35.980), in Kraft seit 1. Januar 2007.
+Ergänzung vom 5. September 2006 (GS 35.980), in Kraft seit 1. Januar 2007.
+
+80 - 1.1.2008
+
 § 11
 Bauliche Anforderungen (§ 26 Abs. 2 SHG)
 Die baulichen Anforderungen zur Führung eines Heimes für Erwachsene umfassen die Einhaltung der Vorschriften der Baugesetzgebung sowie der Feuerschutzgesetzgebung.
 § 12
-Meldung von Änderungen
 1
-Die heimleitende Person hat beabsichtige Änderungen, die eine Bewilligungsvoraussetzung betreffen können, unverzüglich der Bewilligungsbehörde zu
-melden.
+2
+
+Meldung von Änderungen
+
+GS 35.726 SGS 855.2
+Fassung vom 20. November 2007 (GS 36.383), in Kraft seit 1. Januar 2008.
 
 850.14
 
 5
-2
+1
 
+Die heimleitende Person hat beabsichtige Änderungen, die eine Bewilligungsvoraussetzung betreffen können, unverzüglich der Bewilligungsbehörde zu
+melden.
+2
 Meldepflichtig sind insbesondere:
 a. Änderung des Heimkonzepts,
 b. Änderung der Art oder des Umfangs der aufzunehmenden Personengruppen,
@@ -249,32 +256,10 @@ c. Wechsel des Bewilligungsinhabers oder der heimleitenden Person oder
 Personen,
 d. massgebliche Änderungen bei den Räumlichkeiten.
 
-850.14
-
-6
-
-§ 171
-Bewilligungsbehörden
-1
-Bewilligungsbehörde ist
-a. die Fachstelle für diejenigen Heime, in denen überwiegend Personen mit
-einer Behinderung im Sinne der eidgenössischen Invalidenversicherung
-betreut werden;
-b. der kantonsärztliche Dienst für diejenigen Heime, in denen überwiegend
-alkohol- und drogenkranke Personen betreut werden;
-c. das kantonale Sozialamt für die übrigen Heime.
-2
-
 II. Betriebsführung
-
-Die Bewilligungsbehörden koordinieren ihre Tätigkeiten.
-
 § 13
 Verzeichnis der aufgenommenen Personen
 Die aufgenommenen Personen sind laufend in einem Verzeichnis zu erfassen.
-
-D.
-
 § 14
 Beanstandungen
 Jede aufgenommene Person hat das Recht, unangemessene Behandlung bei
@@ -290,12 +275,36 @@ angezeigt erachtet.
 
 1
 
+850.14
+
+6
+
+gestellt worden sind.
+Sie verfügt die sofortige Schliessung des Heimes, wenn für die aufgenommen
+Personen eine ernste Gefahr besteht.
+
+2
+
+§ 171
+Bewilligungsbehörden
+1
+Bewilligungsbehörde ist
+a.2 die Fachstelle für diejenigen Heime, die überwiegend Personen mit einer
+Behinderung betreuen, gemäss den Definitionen der Institutionen des Bundesgesetzes 3 über die Institutionen zur Förderung der Eingliederung von
+invaliden Personen (IFEG);
+4
+b. der kantonsärztliche Dienst für diejenigen Heime, in denen eine stationäre
+Therapie oder Rehabilitation für alkohol- oder drogenkranke Personen angeboten wird;
+c. das kantonale Sozialamt für die übrigen Heime.
+2
+
+Die Bewilligungsbehörden koordinieren ihre Tätigkeiten.
+
+D.
+
 Schlussbestimmungen
 
-§ 18
-Einführung des neuen Rechts
-Bestehende Heime, für die bisher keine Bewilligungspflicht bestand, haben innert
-sechs Monaten seit Inkrafttreten dieser Verordnung um die Bewilligung nachzusuchen und die erforderlichen Unterlagen einzureichen.
+§ 185
 § 19
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
@@ -313,18 +322,22 @@ Sie können Berichte einholen und Kontrollen durch Fachleute anordnen.
 § 16
 Bewilligungsentzug
 1
-Die Bewilligungsbehörde entzieht die Bewilligung, wenn deren Voraussetzungen nicht mehr erfüllt oder nicht innert einer angesetzten Frist wiederhergestellt worden sind.
-2
-Sie verfügt die sofortige Schliessung des Heimes, wenn für die aufgenommen
-Personen eine ernste Gefahr besteht.
-1
+Die Bewilligungsbehörde entzieht die Bewilligung, wenn deren Voraussetzungen nicht mehr erfüllt oder nicht innert einer angesetzten Frist wiederher1
 2
 
 Fassung vom 19. August 2003 (GS 34.1152), rückwirkend in Kraft seit 1. Juli 2003.
 Fassung vom 19. August 2003 (GS 34.1152), rückwirkend in Kraft seit 1. Juli 2003.
 
-78 - 1.1.2007
+80 - 1.1.2008
 
 1
+2
+3
+4
+5
 
 Fassung vom 19. August 2003 (GS 34.1152), rückwirkend in Kraft seit 1. Juli 2003.
+Fassung vom 20. November 2007 (GS 36.383), in Kraft seit 1. Januar 2008.
+Bbl 2005 6029
+Fassung vom 20. November 2007 (GS 36.383), in Kraft seit 1. Januar 2008.
+Aufgehoben am 20. November 2007 (GS 36.383), mit Wirkung ab 1. Januar 2008.
