@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "211.9"
 title: "Schulbautenverordnung"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/70437/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/70439/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13930"
 format: "pdf"
 ---
@@ -31,121 +31,126 @@ Raumprogramm gelten für alle Schulgemeinden.
 2 Dem Neubau gleichgestellt sind Erweiterungs- und Umbauten sowie
 grössere wertvermehrende Renovationen.
 Ausnahmen
-Art. 2.
-1 Das Erziehungsdepartement kann auf Antrag des Baudepartementes
+Art. 2.5
+1 Das Bildungsdepartement kann auf Antrag des Baudepartementes
 Schulgemeinden mit geeigneten Fachorganen von einzelnen Pflichten nach
 Art. 7 bis 14 dieser Verordnung ausnehmen.
 Beratung
-Art. 3.
-1 Erziehungsdepartement und Baudepartement beraten die Schulgemeinden
-bei Erstellung und Unterhalt von Bauten und Anlagen.
+Art. 3.6
+1 Bildungsdepartement und Baudepartement beraten die Schulgemeinden bei
+Erstellung und Unterhalt von Bauten und Anlagen.
 
 II. Planung und Projektierung
 Baugrundstück
 Art. 4.
-1
-Die Schulgemeinde stellt die für Bauten und Anlagen benötigte Bodenfläche
+1 Die Schulgemeinde stellt die für Bauten und Anlagen benötigte Bodenfläche
 sicher.
 Anmeldung von Bauvorhaben
-Art. 5.
-1
-Der Schulrat meldet Bauvorhaben vor Beginn der Projektierungsarbeiten
-dem Erziehungsdepartement an.
+Art. 5.7
+1 Der Schulrat meldet Bauvorhaben vor Beginn der Projektierungsarbeiten
+dem Bildungsdepartement an.
 2 Die Anmeldung enthält den Bedürfnisnachweis mit Angaben über das
 Raumprogramm.
 Raumprogramm
-Art. 6.
-1
-Das Raumprogramm bedarf der Genehmigung des
-Erziehungsdepartementes.
+Art. 6.8
+1 Das Raumprogramm bedarf der Genehmigung des Bildungsdepartementes.
 Projektwettbewerb
-Art. 7.
+Art. 7.9
 1 Der Schulrat führt für Neubauten und bedeutende Erweiterungsbauten in der
 Regel einen Projektwettbewerb durch.
-2
-Das Wettbewerbsprogramm bedarf der Genehmigung des
-Erziehungsdepartementes.
-Art. 8.5
+2 Das Wettbewerbsprogramm bedarf der Genehmigung des
+Bildungsdepartementes.
+Art. 8.10
 Vorprojekt
-Art. 9.
+Art. 9.11
 1 Der Schulrat lässt in der Regel ein Vorprojekt ausarbeiten. Das
-Erziehungsdepartement wird zur Stellungnahme eingeladen.
+Bildungsdepartement wird zur Stellungnahme eingeladen.
 
 Bauprojekt
-Art. 10.
-1 Der Schulrat reicht das Bauprojekt dem Erziehungsdepartement zur
+Art. 10.12
+1 Der Schulrat reicht das Bauprojekt dem Bildungsdepartement zur
 Genehmigung ein.
-2
-Das Erziehungsdepartement legt in Richtlinien nach Art. 17 dieser
-Verordnung die einzureichenden Unterlagen fest.
+2 Das Bildungsdepartement legt in Richtlinien nach Art. 17 dieser Verordnung
+die einzureichenden Unterlagen fest.
 Bauliche Beurteilung
-Art. 11.
+Art. 11.13
 1 Das Baudepartement beurteilt das Bauprojekt in baulicher Hinsicht
-zuhanden des Erziehungsdepartementes.
+zuhanden des Bildungsdepartementes.
 Projektgenehmigung
-Art. 12.
+Art. 12.14
 1
-Das Erziehungsdepartement genehmigt das Bauprojekt nach Gutheissung
-der Gemeinde.
-2 Das Baubewilligungsverfahren6 bleibt vorbehalten.
+Das Bildungsdepartement genehmigt das Bauprojekt nach Gutheissung der
+Gemeinde.
+2 Das Baubewilligungsverfahren15 bleibt vorbehalten.
 
 III. Ausführung
 Ausführung
-Art. 13.
+Art. 13.16
 1
 Das genehmigte Bauprojekt ist für die Ausführung massgebend.
-2 Wesentliche Projektänderungen bedürfen der vorgängigen Genehmigung
-des Erziehungsdepartementes.
+2
+Wesentliche Projektänderungen bedürfen der vorgängigen Genehmigung
+des Bildungsdepartementes.
 Abnahme
 Art. 14.
-1 Das Baudepartement nimmt in der Regel eine Schlussabnahme vor.
+1
+Das Baudepartement nimmt in der Regel eine Schlussabnahme vor.
 
 IV. Betrieb
 Zuständigkeit
 Art. 15.
-1 Verwaltung und Bauten von Anlagen sowie Sorge für sachgemässen
+1
+Verwaltung und Bauten von Anlagen sowie Sorge für sachgemässen
 Unterhalt sind Sache des Schulrates.
 Aufsicht
-Art. 16.
-1 Der Bezirksschulrat überprüft den Zustand von Bauten und Anlagen in
-betrieblicher Hinsicht und setzt den Schulrat von Mängeln in Kenntnis.
+Art. 16.17
+1 Die regionale Schulaufsicht überprüft den Zustand von Bauten und Anlagen
+in betrieblicher Hinsicht und setzt den Schulrat von Mängeln in Kenntnis.
 
 V. Schlussbestimmungen
 Richtlinien
-Art. 17.
-1 Erziehungsdepartement und Baudepartement erlassen ergänzende
-Richtlinien.
+Art. 17.18
+1 Bildungsdepartement und Baudepartement erlassen ergänzende Richtlinien.
 Staatsbeiträge
 Art. 18.
 1
 Die Ausrichtung von Staatsbeiträgen richtet sich nach der Gesetzgebung
-über den Finanzausgleich7.
+über den Finanzausgleich19.
 Aufhebung bisherigen Rechts
 Art. 19.
 1
 Es werden aufgehoben:
 a) das Regulativ betreffend Erstellung, Unterhalt und Benützung von
-Schulhausbauten vom 12. Juni 19508;
+Schulhausbauten vom 12. Juni 195020;
 b) die Verordnung über die Ausrichtung von Staatsbeiträgen für
-Schulhausbauten und Schulmobiliar vom 14. November 19479.
+Schulhausbauten und Schulmobiliar vom 14. November 194721.
 Vollzugsbeginn
 Art. 20.
 1
 Diese Verordnung wird ab Beginn des Schuljahres 1986/87 angewendet.
-Der Landammann:
-Dr. Willi Geiger
-Im Namen des Regierungsrates,
-Der Staatsschreiber:
 
-Dr. Dieter J. Niedermann
+1 nGS 21-4. In Vollzug ab 16. April 1986. Geändert durch Abschnitt II,
+Ziff. 1 des Nachtrags zur VöB vom 8. Oktober 2002, nGS 37-99 (sGS
+841.11); Abschnitt II Ziff. 6 des VI. Nachtrags zum GeschR vom 30. Oktober
 
-1 In Vollzug ab 16. April 1986. Geändert durch Abschnitt II, Ziff. 1 des
-Nachtrags zur VöB vom 8. Oktober 2002, nGS 37-99 (sGS 841.11).
+2007, nGS 42-101 (sGS 141.3).
 2 sGS 213.1.
 3 sGS 212.1.
 4 Art. 12 ff. FAG, sGS 813.1, und Art. 5 ff. VV zum FAG, sGS 813.11.
-5 Aufgehoben durch Nachtrag zur VöB.
-6 Art. 78 ff. BauG, sGS 731.1.
-7 FAG, sGS 813.1, und VV dazu, sGS 813.11.
-8 bGS 1, 448 (sGS 213.17).
-9 bGS 1, 457 (sGS 213.911).
+5 Geändert durch VI. Nachtrag zum GeschR.
+6 Geändert durch VI. Nachtrag zum GeschR.
+7 Geändert durch VI. Nachtrag zum GeschR.
+8 Geändert durch VI. Nachtrag zum GeschR.
+9 Geändert durch VI. Nachtrag zum GeschR.
+10 Aufgehoben durch Nachtrag zur VöB.
+11 Geändert durch VI. Nachtrag zum GeschR.
+12 Geändert durch VI. Nachtrag zum GeschR.
+13 Geändert durch VI. Nachtrag zum GeschR.
+14 Geändert durch VI. Nachtrag zum GeschR.
+15 Art. 78 ff. BauG, sGS 731.1.
+16 Geändert durch VI. Nachtrag zum GeschR.
+17 Geändert durch VI. Nachtrag zum GeschR.
+18 Geändert durch VI. Nachtrag zum GeschR.
+19 FAG, sGS 813.1, und VV dazu, sGS 813.11.
+20 bGS 1, 448 (sGS 213.17).
+21 bGS 1, 457 (sGS 213.911).
