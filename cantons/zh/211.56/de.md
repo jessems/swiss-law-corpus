@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "211.56"
 title: "Verordnung über den Vollzug der Zwangsmassnahmen im Ausländerrecht"
 lang: "de"
-version: "2007-01-01"
-source: "https://zh.odat.ch/cc/211.56-055.html"
+version: "2008-01-01"
+source: "https://zh.odat.ch/cc/211.56-060.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21727"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -16,27 +16,32 @@ Verordnung über den Vollzug der Zwangsmassnahmen im Ausländerrecht[^1]
 
 # A. Behörden
 
-###### § 1 Kantonale Behörde
+###### § 1[^3] Zuständige kantonale Behörde
 
-Das Migrationsamt ist die für den Vollzug der Zwangsmassnahmen gemäss Bundesgesetz über Aufenthalt und Niederlassung der Ausländer vom 26. März 1931 (ANAG)[^3] zuständige kantonale Behörde.[^1]
+<sup>1</sup> Für den Vollzug der Zwangsmassnahmen im Ausländerrecht gemäss Bundesgesetz über die Ausländerinnen und Ausländer vom 16. Dezember 2005 (AuG)[^4] sind zuständig
 
-<sup>2</sup> Die Polizeiorgane wirken beim Vollzug mit.
+- a. die Kantonspolizei bei Personen ausländischer Nationalität, denen am Flughafen Zürich die Einreise in die Schweiz nicht gestattet wird,
+- b. das Migrationsamt in den übrigen Fällen.
 
-###### § 2[^1] Richterliche Behörde
+<sup>2</sup> Die Kantonspolizei ist ausserhalb der Präsenzzeiten des Migrationsamts befugt, stellvertretend für dieses zu handeln. Das Migrationsamt bestätigt solche Anordnungen der Kantonspolizei am nächsten Arbeitstag oder ersetzt sie durch eigene Anordnungen.
 
-Der Haftrichter des Bezirksgerichts Zürich ist die richterliche Behörde im Sinne des ANAG[^3].
+<sup>3</sup> Die Polizeiorgane wirken beim Vollzug mit.
+
+###### § 2[^3] Richterliche Behörde
+
+Der Haftrichter des Bezirksgerichts Zürich ist die richterliche Behörde im Sinne des AuG[^4].
 
 # B. Verfahren
 
 ## I. Allgemeine Bestimmungen
 
-###### § 3[^1] Anwendbares Recht
+###### § 3[^3] Anwendbares Recht
 
-Das Verfahren richtet sich nach dem ANAG[^3] und dem Verwaltungsrechtspflegegesetz[^4].
+Das Verfahren richtet sich nach dem AuG[^4] und dem Verwaltungsrechtspflegegesetz[^5].
 
-###### § 4 Rechtliches Gehör
+###### § 4[^3] Rechtliches Gehör
 
-Der Person ausländischer Nationalität wird das rechtliche Gehör gewährt, insbesondere vor der Anordnung von Haft, vor einem Antrag auf Haftverlängerung oder vor Anordnungen gemäss Art. 13 e ANAG[^3].
+Der Person ausländischer Nationalität wird das rechtliche Gehör gewährt, insbesondere vor der Anordnung von Haft, vor einem Antrag auf Haftverlängerung oder vor Anordnungen gemäss Art. 74 AuG[^4].
 
 ###### § 5 Orientierung einer Vertrauensperson
 
@@ -56,42 +61,42 @@ Auf Begehren der in Haft genommenen Person ausländischer Nationalität wird ein
 
 Die Person ausländischer Nationalität wird auf ihre Rechte, insbesondere die Verfahrensrechte gemäss den §§ 5 und 6, aufmerksam gemacht.
 
-###### § 8 Minderjährige
+###### § 8[^3] Minderjährige
 
-Richtet sich ein Verfahren gegen Minderjährige, welche das 15. Altersjahr noch nicht zurückgelegt haben, und kann keine Person mit elterlicher Gewalt oder eine anderweitige gesetzliche Vertretung umgehend erreicht werden, wird die Vormundschaftsbehörde benachrichtigt.
+Richtet sich ein Verfahren gegen Minderjährige und kann keine Person mit elterlicher Sorge oder eine anderweitige gesetzliche Vertretung umgehend erreicht werden, wird die Vormundschaftsbehörde benachrichtigt.
 
 ## II. Ausländerrechtliche Haft[^1]
 
-###### § 9 Haftanordnung
+###### § 9[^3] Haftanordnung
 
-<sup>1</sup> Das Migrationsamt[^5] ordnet die erforderlichen Massnahmen an zur Sicherstellung
+<sup>1</sup> Die zuständige kantonale Behörde ordnet die erforderlichen Massnahmen an zur Sicherstellung
 
 - a. der Durchführung des Wegweisungsverfahrens,
 - b. des Vollzugs eines Weg- oder Ausweisungsentscheides, sobald dieser erstinstanzlich eröffnet worden ist.
 
-<sup>2</sup> Fällt eine mildere Massnahme nicht in Betracht, wird ausländerrechtliche Haft gemäss ANAG[^3] angeordnet.[^1]
+<sup>2</sup> Fällt eine mildere Massnahme nicht in Betracht, wird ausländerrechtliche Haft gemäss AuG[^4] angeordnet.
 
-###### § 10[^1] Haftüberprüfung
+###### § 10 Haftüberprüfung
 
-<sup>1</sup> Das Migrationsamt überweist die Haftanordnung samt Akten zur Überprüfung an die richterliche Behörde, sofern das ANAG[^3] die Haftüberprüfung zwingend vorsieht.
+<sup>1</sup> Die zuständige kantonale Behörde überweist die Haftanordnung samt Akten zur Überprüfung an die richterliche Behörde, sofern das AuG[^4] die Haftüberprüfung zwingend vorsieht.[^3]
 
 <sup>2</sup> Die Haftüberprüfung erfolgt bis spätestens 96 Stunden nach der polizeilichen Festnahme, der Ablösung einer vorangehenden strafrechtlichen durch eine ausländerrechtliche Haft oder dem Wechsel zwischen zwei verschiedenen ausländerrechtlichen Haftarten.
 
-###### § 11 Haftverlängerung
+###### § 11[^3] Haftverlängerung
 
-Sind die Voraussetzungen für eine Verlängerung über die richterlich bestätigte Haftdauer hinaus gegeben, überweist das Migrationsamt[^5] den Antrag auf Zustimmung zur Haftverlängerung samt Akten, in der Regel bis spätestens acht Kalendertage vor Fristablauf, an die richterliche Behörde.
+Sind die Voraussetzungen für eine Verlängerung über die richterlich bestätigte Haftdauer hinaus gegeben, überweist die zuständige kantonale Behörde den Antrag auf Zustimmung zur Haftverlängerung samt Akten, in der Regel bis spätestens acht Kalendertage vor Fristablauf, an die richterliche Behörde.
 
 ###### § 12 Haftentlassungsgesuch
 
 <sup>1</sup> Unter Vorbehalt der bundesrechtlichen Sperrfristen kann die Person ausländischer Nationalität jederzeit ein Haftentlassungsgesuch stellen.
 
-<sup>2</sup> Das Migrationsamt[^5] prüft das Gesuch und überweist es zusammen mit ihrer Stellungnahme und den Akten umgehend an die richterliche Behörde zum Entscheid.
+<sup>2</sup> Die zuständige kantonale Behörde prüft das Gesuch und überweist es zusammen mit ihrer Stellungnahme und den Akten umgehend an die richterliche Behörde zum Entscheid.[^3]
 
 ## III. Durchsuchung von Räumlichkeiten
 
-###### § 13 Durchsuchung von Räumlichkeiten
+###### § 13[^3] Durchsuchung von Räumlichkeiten
 
-Das Migrationsamt[^5] ist antragstellende Behörde im Sinne von Art. 14 Abs. 4 ANAG[^3].
+Die zuständige kantonale Behörde ist antragstellende Behörde im Sinne von Art. 70 Abs. 2 AuG[^4].
 
 # C. Inkrafttreten
 
@@ -101,6 +106,6 @@ Diese Verordnung tritt am 1. Januar 1997 in Kraft.
 
 [^1]: Fassung gemäss RRB vom 29. November 2006 (OS 61, 466; ABl 2006, 1667). In Kraft seit 1. Januar 2007.
 [^2]: OS 54, 3.
-[^3]: SR 142.20.
-[^4]: LS 175.2.
-[^5]: Fassung gemäss RRB vom 25. Juli 2001 (OS 56, 620). In Kraft seit 1. September 2001.
+[^3]: Fassung gemäss RRB vom 19. Dezember 2007 (OS 63, 8; ABl 2007, 2394). In Kraft seit 1. Januar 2008.
+[^4]: SR 142.20.
+[^5]: LS 175.2.
