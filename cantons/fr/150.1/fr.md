@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "150.1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/27371/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/27373/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5897"
 format: "pdf"
 ---
@@ -53,7 +53,7 @@ d) les particuliers et les organes d’institutions privées, lorsqu’ils
 accomplissent des tâches de droit public.
 Art. 3
 Autorités de la juridiction administrative
-1 Le Tribunal administratif est l’autorité ordinaire de la juridiction
+1 Le Tribunal cantonal est l’autorité ordinaire de la juridiction
 administrative.
 2 Sont des autorités spéciales de la juridiction administrative :
 a) le Conseil d’Etat et les autres autorités administratives, lorsqu’ils
@@ -62,8 +62,11 @@ b) les commissions de recours instituées par la loi ;
 c) la Commission d’expropriation et les tribunaux arbitraux en matière
 d’assurances sociales.
 Art. 4
+
 Décisions
+
 1 Sont des décisions les mesures de caractère obligatoire prises dans un cas
+
 d’espèce en application du droit public et qui ont pour objet :
 a) de créer, de modifier ou d’annuler des droits ou des obligations ;
 b) de constater l’existence, l’inexistence ou le contenu de droits ou
@@ -158,9 +161,13 @@ L’autorité exerce son pouvoir d’appréciation en se fondant sur des critèr
 objectifs et raisonnables. Elle choisit la mesure la plus appropriée aux
 circonstances.
 Art. 10
+
 Application du droit
+
 1 L’autorité applique le droit d’office.
-2 Elle contrôle, d’office ou sur requête, la validité des dispositions
+2
+
+Elle contrôle, d’office ou sur requête, la validité des dispositions
 applicables au cas d’espèce.
 3 Elle n’applique pas les dispositions contraires au droit fédéral, à la
 Constitution cantonale ou à un acte législatif cantonal de rang supérieur.
@@ -170,7 +177,9 @@ celle-ci ne soit manifestement irrégulière.
 CHAPITRE 3
 Parties et mandataires
 Art. 11
+
 Qualité de partie
+
 1 Ont qualité de parties :
 
 4
@@ -186,8 +195,11 @@ reconnaît la qualité de partie.
 2 Dans une procédure de recours, l’autorité qui a pris la décision attaquée a
 aussi qualité de partie.
 Art. 12
+
 Capacité d’agir en procédure
+
 1 Toute partie qui, à teneur du droit civil ou du droit public, peut agir par
+
 elle-même, avec le consentement de son représentant légal ou
 l’autorisation d’une autorité, est capable, aux mêmes conditions, d’ester en
 procédure administrative.
@@ -213,7 +225,7 @@ Art. 14
 b) Cas particuliers
 1 Seules les personnes autorisées à exercer la profession d’avocat peuvent
 agir comme mandataires dans les affaires portées devant le Tribunal
-administratif ou devant la Commission d’expropriation.
+cantonal ou devant la Commission d’expropriation.
 2 Toutefois, en matière d’assurances sociales et en matière fiscale, la
 représentation et l’assistance sont régies par l’article 13.
 
@@ -234,12 +246,18 @@ Principe
 2 Elle ne peut pas être créée ou modifiée par accord entre l’autorité et les
 parties.
 Art. 16
+
 Examen de la compétence
+
 1 L’autorité examine d’office si elle est compétente.
 2 Si elle tient une autre autorité pour compétente, elle lui transmet aussitôt
+
 le dossier et en avise les parties.
+
 3 L’autorité qui a des doutes sur sa compétence procède à un échange de
+
 vues avec l’autorité qu’elle estime être compétente.
+
 Art. 17
 Contestation par une partie
 Lorsqu’une partie conteste la compétence ou l’incompétence de l’autorité,
@@ -271,15 +289,16 @@ ou contestation au sujet de l’autorité supérieure, le conflit est tranché p
 Conseil d’Etat.
 Art. 20
 c) entre autorités d’un ordre différent
-1 Lorsqu’un conflit de compétence oppose des autorités placées
+Lorsqu’un conflit de compétence oppose des autorités placées
 respectivement sous le pouvoir hiérarchique ou de surveillance du Conseil
-d’Etat, du Tribunal administratif ou du Tribunal cantonal, le conflit est
-tranché d’entente entre les autorités supérieures concernées. Il en va de
-même lorsque le conflit oppose l’une de ces autorités supérieures à une
-autorité inférieure d’un autre ordre.
+d’Etat ou du Tribunal cantonal, le conflit est tranché d’entente entre les
+autorités supérieures concernées. Il en va de même lorsque le conflit
+oppose l’une de ces autorités supérieures à une autorité inférieure d’un
+autre ordre.
 2 A défaut d’entente ou lorsque le conflit oppose directement le Conseil
-d’Etat, le Tribunal administratif ou le Tribunal cantonal, le conflit est
-tranché par le Grand Conseil.
+d’Etat et le Tribunal cantonal, le conflit est tranché par le Grand Conseil.
+1
+
 2. Récusation
 Art. 21
 Motifs
@@ -298,27 +317,35 @@ d) si elle est le mandataire d’une partie ou le parent, l’allié en ligne
 directe, le conjoint ou le partenaire enregistré du mandataire ;
 e) si elle se trouve avec une partie dans un rapport d’amitié étroite ou
 d’inimitié personnelle, d’obligation ou de dépendance particulière ;
-
+f) si d’autres motifs sérieux sont de nature à faire douter de son
+impartialité.
 7
 
 Code de procédure et de juridiction administrative (CPJA)
 
 150.1
 
-f) si d’autres motifs sérieux sont de nature à faire douter de son
-impartialité.
 2 La dissolution du mariage ou du partenariat ne fait point cesser le motif
+
 de récusation pour cause d’alliance.
+
 3 Les membres du Conseil d’Etat ou de l’organe exécutif d’une corporation
+
 de droit public n’ont pas à se récuser dans les affaires non contentieuses
 concernant des institutions à l’administration desquelles ils appartiennent
 en leur qualité officielle.
 Art. 22
+
 Délais
+
 1 La personne qui se trouve dans un cas de récusation doit se récuser sans
+
 retard.
+
 2 La partie qui entend demander la récusation doit formuler sa requête dès
+
 qu’elle a connaissance du cas de récusation.
+
 Art. 23
 Avis
 1 La personne qui se récuse est tenue d’en aviser aussitôt l’autorité
@@ -328,7 +355,7 @@ et de lui en indiquer le motif.
 avise aussi la partie lorsque celle-ci a demandé la récusation.
 Art. 24
 Contestation
-1 Si la personne dont la récusation est demandée conteste le motif de
+Si la personne dont la récusation est demandée conteste le motif de
 récusation, elle transmet la requête, pour décision, à l’autorité hiérarchique
 dont elle dépend ou à l’autorité collégiale dont elle est membre ; s’agissant
 d’un expert, à l’autorité qui l’a désigné.
@@ -338,23 +365,28 @@ sont plus en nombre suffisant pour statuer, la décision sur la récusation est
 prise par l’autorité de surveillance.
 3 Les contestations sur la récusation sont tranchées par une décision
 incidente.
+1
+
 Art. 25
+
 Conséquences
+
 1 La personne récusée est remplacée par son suppléant.
-2 A défaut d’un suppléant ou d’un nombre suffisant de suppléants,
+2
+
+A défaut d’un suppléant ou d’un nombre suffisant de suppléants,
 l’autorité hiérarchique ou, s’agissant d’une autorité collégiale, l’autorité de
 nomination désigne un ou des suppléants extraordinaires.
+3 L’autorité de récusation au sens de l’article 24 décide si les actes
+accomplis par la personne récusée doivent être répétés.
 8
 
 Code de procédure et de juridiction administrative (CPJA)
 
 150.1
 
-3
-
-L’autorité de récusation au sens de l’article 24 décide si les actes
-accomplis par la personne récusée doivent être répétés.
 4 Dans le cas d’une décision du Conseil d’Etat, les conséquences de la
+
 récusation sont déterminées par la loi régissant l’organisation de cette
 autorité.
 Art. 26
@@ -363,16 +395,24 @@ La récusation des membres des autorités communales et de leurs agents est
 réglée par la législation sur les communes.
 3. Délais
 Art. 27
+
 Computation
+
 1 Les délais fixés en jours commencent à courir le lendemain du jour de
+
 leur communication ou de l’événement qui les déclenche.
-2 Lorsqu’il échoit un samedi, un dimanche ou un autre jour férié ou
+Lorsqu’il échoit un samedi, un dimanche ou un autre jour férié ou
 assimilé à un jour férié, le délai est reporté au premier jour utile qui suit.
 3 Pour le surplus, les articles 76 et 77 du code des obligations s’appliquent
 par analogie.
+2
+
 Art. 28
+
 Observation
+
 1 Le délai est réputé observé lorsque l’écrit est remis à l’autorité ou, à son
+
 adresse, à un bureau de poste suisse ou à une représentation diplomatique
 ou consulaire suisse, le dernier jour du délai au plus tard.
 2 Lorsque la partie s’adresse en temps utile à une autorité incompétente, le
@@ -393,6 +433,7 @@ suffisants si la partie en fait la demande avant l’expiration. Il ne peut pas
 3 Lorsque l’autorité refuse de prolonger un délai, le requérant dispose d’un
 délai de trois jours dès la communication du refus pour procéder à l’acte
 requis.
+
 9
 
 Code de procédure et de juridiction administrative (CPJA)
@@ -405,14 +446,11 @@ Suspension
 pas :
 a) du Jeudi-Saint au dimanche après Pâques inclusivement ;
 b) du 24 décembre au 5 janvier inclusivement.
-2 Dans les affaires relevant du Tribunal administratif, les délais ne courent
-pas non plus du 15 juillet au 15 août inclusivement.
+2 Dans les affaires relevant du Tribunal cantonal, les délais ne courent pas
+non plus du 15 juillet au 15 août inclusivement.
 Art. 31
-
 Restitution
-
 1 Un délai inobservé peut être restitué si la partie ou son représentant a été
-
 empêché, sans faute de sa part, d’agir dans le délai fixé.
 2 La demande de restitution doit indiquer le motif invoqué et être présentée
 dans les dix jours à compter de celui où l’empêchement a cessé ; en outre,
@@ -423,15 +461,17 @@ Principes
 1 La procédure est écrite. Au besoin, l’autorité peut aussi procéder
 oralement.
 2 Les délibérations de l’autorité ne sont pas publiques. Le Tribunal
-administratif peut toutefois prévoir, dans son règlement, des cas où ses
+cantonal peut toutefois prévoir, dans son règlement, des cas où ses
 délibérations sont publiques.
 Art. 33
 Convocation
-1 L’autorité convoque les personnes dont la comparution se révèle
+L’autorité convoque les personnes dont la comparution se révèle
 nécessaire, par écrit, dix jours au plus tard avant la date fixée. Sont
 réservés les cas d’urgence et les ententes contraires.
 2 La convocation est signée et mentionne l’objet de la comparution et les
 conséquences éventuelles d’un défaut.
+1
+
 Art. 34
 
 Communications
@@ -467,8 +507,11 @@ situé.
 3 Dans les relations avec leurs usagers, les établissements cantonaux
 procèdent en français ou en allemand suivant la langue de la partie.
 Art. 37
+
 b) Autres procédures
+
 1 En cas de recours, la procédure se déroule dans la langue de la décision
+
 contestée. Il en va de même en cas de réclamation, de reconsidération, de
 révision, d’interprétation et de rectification.
 2 En cas d’action, la procédure se déroule dans la langue officielle de la
@@ -482,8 +525,11 @@ Si les circonstances le justifient, notamment en cas de procédure devant
 une autorité cantonale, il peut être dérogé, partiellement ou totalement, aux
 règles énoncées aux articles 36 et 37 al. 1.
 Art. 39
+
 d) Traduction
+
 1 Dans les cas où elle n’accorde pas une dérogation, l’autorité retourne les
+
 écrits d’une partie qui ne sont pas rédigés dans la langue de la procédure,
 en invitant leur auteur à procéder dans cette langue et en l’avertissant que,
 s’il ne le fait pas dans le délai fixé, elle n’entrera pas en matière.
@@ -508,7 +554,7 @@ décision incidente.
 
 Art. 41
 Mesures provisionnelles et sûretés
-1 L’autorité peut prendre, d’office ou sur requête, les mesures
+L’autorité peut prendre, d’office ou sur requête, les mesures
 provisionnelles nécessaires à la conservation d’un état de droit ou de fait,
 notamment de moyens de preuve, ou à la sauvegarde d’intérêts menacés.
 2 Si les mesures provisionnelles sont de nature à causer un dommage
@@ -516,9 +562,14 @@ important, la partie requérante peut être préalablement astreinte à fournir
 des sûretés dans un délai convenable. A défaut, ces mesures peuvent être
 refusées. L’Etat et les autres personnes morales de droit public sont
 dispensés de l’obligation de fournir des sûretés.
+1
+
 Art. 42
+
 Suspension, jonction, disjonction
+
 1 L’autorité peut, pour de justes motifs :
+
 a) suspendre une procédure, notamment lorsque la décision à prendre
 dépend de l’issue d’une autre procédure ou pourrait s’en trouver
 influencée d’une manière déterminante ;
@@ -531,10 +582,12 @@ différentes.
 un retard inadmissible.
 Art. 43
 Renvoi des écrits
-1 Les écrits illisibles, inconvenants ou prolixes sont renvoyés à leur
+Les écrits illisibles, inconvenants ou prolixes sont renvoyés à leur
 expéditeur, qui est invité à les refaire.
 2 L’écrit qui n’est pas refait dans le délai fixé par l’autorité est tenu pour
 retiré.
+1
+
 12
 
 Code de procédure et de juridiction administrative (CPJA)
@@ -561,13 +614,22 @@ des parties.
 2 Elle apprécie les allégués des parties et les preuves selon sa libre
 conviction.
 Art. 46
+
 Moyens de preuve
+
 1 L’autorité peut recourir aux moyens de preuve suivants :
-a) documents et renseignements des parties, des autorités et de tiers ;
-b) rapports officiels ;
-c) audition des parties ;
-d) inspection par l’autorité ;
-e) expertises.
+
+a)
+b)
+c)
+d)
+e)
+
+documents et renseignements des parties, des autorités et de tiers ;
+rapports officiels ;
+audition des parties ;
+inspection par l’autorité ;
+expertises.
 2 L’autorité peut également recourir à l’audition de témoins, mais
 seulement si les faits ne peuvent pas être suffisamment élucidés à l’aide
 des autres moyens de preuve.
@@ -598,13 +660,18 @@ c) de tolérer l’inspection d’une chose ou de lieux ou de se soumettre à un
 expertise.
 Art. 49
 c) Refus
-1 Lorsqu’une partie ne prête pas le concours qu’on peut exiger d’elle,
+Lorsqu’une partie ne prête pas le concours qu’on peut exiger d’elle,
 l’autorité peut déclarer ses conclusions irrecevables ou statuer sur la base
 du dossier.
 2 Les parties sont informées des conséquences possibles de leur attitude.
+1
+
 Art. 50
+
 Coopération des autorités
+
 1 Les autorités peuvent requérir auprès des autorités administratives les
+
 documents, renseignements et rapports nécessaires à l’établissement des
 faits.
 2 L’autorité requise est tenue de prêter assistance, sauf :
@@ -616,8 +683,11 @@ Le refus doit être motivé.
 3 Les litiges entre autorités se règlent conformément aux voies prévues
 pour la résolution des conflits de compétence.
 Art. 51
+
 Coopération des tiers
+
 1 L’autorité peut recueillir des renseignements auprès de personnes non
+
 parties à la procédure, ainsi que leur demander de produire les documents
 utiles qu’elles détiennent et de tolérer l’inspection d’une chose ou de lieux.
 2 Les tiers peuvent refuser de participer à l’administration de moyens de
@@ -643,7 +713,7 @@ Art. 53
 Audition de témoins
 a) Autorités compétentes
 1 Les autorités suivantes sont habilitées à ordonner l’audition d’un témoin :
-a) le Tribunal administratif ;
+a) le Tribunal cantonal ;
 b) les commissions de recours, la Commission d’expropriation et les
 tribunaux arbitraux en matière d’assurances sociales ;
 c) le Conseil d’Etat, ses Directions et les préfets.
@@ -651,10 +721,15 @@ c) le Conseil d’Etat, ses Directions et les préfets.
 peuvent en charger un membre ou un fonctionnaire suffisamment qualifié
 pour cette tâche.
 Art. 54
+
 b) Obligation de témoigner et exceptions
+
 1 Toute personne qui n’est pas partie à la procédure est tenue de témoigner
+
 lorsqu’elle en est requise.
+
 2 Peuvent refuser de témoigner :
+
 a) les conjoints ou les partenaires enregistrés des parties et leurs parents et
 alliés en ligne directe et en ligne collatérale jusqu’au quatrième degré
 inclusivement ;
@@ -681,7 +756,6 @@ Code de procédure et de juridiction administrative (CPJA)
 4 L’article 44 s’applique par analogie à la personne qui refuse, sans motif
 
 légitime, de témoigner.
-
 Art. 55
 
 c) Cas particuliers
@@ -704,10 +778,15 @@ En cas de besoin, les dispositions du code de procédure civile relatives à la
 procédure probatoire sont au surplus applicables par analogie.
 6. Droit d’être entendu
 Art. 57
+
 Principe
+
 1 Les parties ont le droit d’être entendues avant qu’une décision ne soit
+
 prise.
+
 2 Sauf prescription contraire, elles n’ont pas droit à une audition verbale.
+
 Art. 58
 Exceptions
 L’autorité n’est pas tenue d’entendre une partie avant de prendre :
@@ -749,8 +828,11 @@ connaissance des expertises ;
 c) de participer à l’audition des témoins et des experts et de poser des
 questions complémentaires.
 Art. 61
+
 b) Exceptions
+
 1 Lorsque la sauvegarde d’un intérêt public ou privé prépondérant l’exige,
+
 l’autorité peut entendre les témoins et les experts en l’absence des parties
 et refuser à celles-ci l’accès aux procès-verbaux d’audition.
 2 L’autorité peut aussi procéder à l’inspection d’une chose ou de lieux en
@@ -783,12 +865,16 @@ mandataires des parties.
 également percevoir un émolument pour la consultation des pièces d’une
 affaire liquidée.
 Art. 64
+
 b) Exceptions
+
 1 L’autorité ne peut refuser la consultation des pièces du dossier que si un
+
 intérêt public ou privé prépondérant ou l’intérêt d’une enquête officielle en
 cours l’exige.
 2 Le refus d’autoriser la consultation ne peut s’étendre qu’aux pièces qu’il
 y a lieu de garder secrètes.
+
 Art. 65
 c) Prise en considération des pièces tenues secrètes
 Une pièce dont la consultation a été refusée à la partie ne peut être utilisée
@@ -831,12 +917,18 @@ prévus par les articles 34 et 35.
 de parties (art. 35 let. b), la décision est aussi notifiée personnellement aux
 parties qui ont pris part à la procédure.
 Art. 69
+
 b) verbale
+
 1 Si la nature de la décision ou les circonstances l’exigent, la décision est
+
 notifiée verbalement. Elle est confirmée par écrit dans les meilleurs délais.
+
 2 Le délai pour utiliser une voie de droit ne commence à courir qu’à partir
+
 de la communication de la confirmation écrite.
 8. Exécution
+
 Art. 70
 Décisions exécutoires
 Une décision est exécutoire :
@@ -864,12 +956,14 @@ qui est désignée à cet effet par l’autorité juridictionnelle.
 
 Art. 72
 Décisions pécuniaires
-1 Les décisions portant obligation de payer une somme d’argent ou de
+Les décisions portant obligation de payer une somme d’argent ou de
 fournir des sûretés sont exécutées par la voie de la poursuite. Elles sont
 assimilées, une fois passées en force, aux jugements exécutoires au sens de
 l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite.
 2 Les dispositions du concordat sur l’entraide judiciaire pour l’exécution
 des prétentions de droit public sont en outre applicables.
+1
+
 Art. 73
 
 Décisions non pécuniaires
@@ -897,8 +991,11 @@ suisse.
 2
 
 Art. 75
+
 Procédure
+
 1 Avant de recourir à un moyen de contrainte, l’autorité en menace l’obligé
+
 et lui impartit un délai approprié pour s’exécuter ; elle attire son attention
 sur les sanctions qu’il peut encourir. L’avertissement peut être signifié
 dans la décision elle-même ou dans un acte postérieur.
@@ -941,7 +1038,7 @@ b) Inopportunité
 
 peut aussi être formé pour inopportunité, à moins qu’une loi n’exclue ce
 grief.
-2 Devant le Tribunal administratif, l’inopportunité peut être invoquée
+2 Devant le Tribunal cantonal, l’inopportunité peut être invoquée
 seulement :
 a) si l’affaire concerne le domaine des contributions publiques ou des
 assurances sociales, ou
@@ -949,8 +1046,11 @@ b) si l’affaire est susceptible d’un recours auprès d’une autorité féd�
 habilitée à revoir ce grief, ou
 c) si une loi prévoit expressément ce motif.
 Art. 79
+
 Délais
+
 1 Le délai de recours est de trente jours.
+
 21
 
 Code de procédure et de juridiction administrative (CPJA)
@@ -962,8 +1062,11 @@ Code de procédure et de juridiction administrative (CPJA)
 
 2. Mémoire de recours
 Art. 80
+
 Dépôt
+
 1 Le mémoire de recours est adressé ou remis à l’autorité de recours en
+
 deux exemplaires.
 2 Si le deuxième exemplaire manque ou si, en raison du nombre de parties
 à la procédure, des exemplaires supplémentaires sont nécessaires, l’autorité
@@ -971,7 +1074,7 @@ peut exiger du recourant la remise des exemplaires manquants ou établir
 des copies aux frais de celui-ci.
 Art. 81
 Contenu
-1 Le mémoire contient, sous peine d’irrecevabilité, les conclusions du
+Le mémoire contient, sous peine d’irrecevabilité, les conclusions du
 recourant et ses motifs.
 2 Il indique également les moyens de preuve, est accompagné de la
 décision attaquée et des pièces utiles en possession du recourant et est
@@ -980,12 +1083,11 @@ signé par le recourant ou son représentant.
 sortent du cadre des questions qui ont été l’objet de la procédure
 antérieure. Il peut en revanche faire valoir des faits et moyens de preuve
 qui n’ont pas été invoqués dans cette procédure.
+1
+
 Art. 82
-
 Réparation des informalités
-
 1 Si le mémoire ne satisfait pas aux exigences de l’article 81 al. 2 ou si les
-
 conclusions ou les motifs ne sont pas exprimés avec une clarté suffisante,
 l’autorité impartit au recourant un bref délai pour remédier aux
 informalités constatées, à moins que le recours ne soit manifestement
@@ -1017,10 +1119,15 @@ dépôt du recours.
 l’autorité inférieure l’avait retiré ; la demande de restitution est traitée sans
 délai.
 Art. 85
+
 Effet dévolutif
+
 1 Dès le dépôt du recours, le pouvoir de traiter l’affaire qui en est l’objet
+
 passe à l’autorité de recours.
+
 2 Toutefois, l’autorité inférieure peut, jusqu’à l’envoi de ses observations
+
 au mémoire de recours, modifier ou annuler la décision attaquée. Elle
 notifie sans délai sa nouvelle décision aux parties et en donne connaissance
 à l’autorité de recours.
@@ -1057,8 +1164,11 @@ par le conseiller d’Etat-suppléant ; lorsqu’il est dirigé contre la décis
 d’une autre autorité, il est présenté par le chef de la Direction à laquelle
 ressortit l’objet du recours.
 Art. 88
+
 c) Attributions de l’autorité déléguée
+
 1 L’autorité déléguée à l’instruction (art. 86 al. 2 et 87 al. 1) prend toutes
+
 les décisions procédurales utiles, sauf celles en matière d’effet suspensif et
 de mesures provisionnelles.
 2 Ses décisions ne peuvent pas faire l’objet d’un recours auprès de
@@ -1075,20 +1185,29 @@ même temps l’autorité inférieure à produire son dossier.
 2 L’autorité porte les observations à la connaissance du recourant. Si les
 besoins de l’instruction ou d’autres circonstances le justifient, elle lui
 donne la possibilité de présenter des contre-observations.
-
 Art. 90
+
 b) Règles particulières
+
 1 L’autorité d’instruction peut renoncer à un échange d’écritures lorsque le
+
 recours est manifestement irrecevable.
+
 2 Elle peut limiter l’échange d’écritures à des questions déterminantes pour
+
 l’issue de la procédure.
+
 3 Elle peut, à n’importe quel stade de la procédure, inviter les parties à un
+
 nouvel échange d’écritures.
 Art. 91
+
 Débats
+
 1 Si les parties le demandent ou si le règlement de l’affaire le requiert, le
-Tribunal administratif et les commissions de recours qui statuent en
-dernière instance cantonale ordonnent des débats.
+
+Tribunal cantonal et les commissions de recours qui statuent en dernière
+instance cantonale ordonnent des débats.
 
 24
 
@@ -1122,17 +1241,19 @@ Art. 95
 
 Pouvoir de décision
 a) Etendue
-1 Le Tribunal administratif ne peut pas aller au-delà des conclusions des
+1 Le Tribunal cantonal ne peut pas aller au-delà des conclusions des
 parties, à l’avantage ou au détriment de celles-ci, sauf en matière de
 contributions publiques et d’assurances sociales.
 2 Une autorité spéciale de la juridiction administrative peut modifier la
 décision attaquée à l’avantage ou au détriment d’une partie, sans égard à
 ses conclusions.
 3 L’autorité n’est en aucun cas liée par les motifs invoqués par les parties.
-
 Art. 96
+
 b) Réforme au détriment d’une partie
+
 1 Dans les cas où elle y est habilitée, l’autorité de recours peut modifier la
+
 décision attaquée au détriment d’une partie lorsque cette décision viole le
 droit ou repose sur une constatation inexacte ou incomplète des faits ; pour
 inopportunité, cette aggravation ne peut être ordonnée que si elle est
@@ -1149,12 +1270,16 @@ Code de procédure et de juridiction administrative (CPJA)
 
 partie, elle doit l’en informer préalablement, lui indiquer les raisons qui
 peuvent justifier une aggravation et lui impartir un délai pour s’exprimer.
-
 Art. 97
+
 Incompatibilité
+
 1 Une personne ne peut pas prendre part au jugement d’un recours formé
+
 contre une décision au prononcé de laquelle elle a participé.
+
 2 Elle a cependant voix consultative lors de la délibération de l’affaire
+
 lorsque le recours est tranché par une autorité administrative collégiale
 dont elle est membre.
 Art. 98
@@ -1171,8 +1296,12 @@ Décision sommaire
 L’autorité de recours peut motiver sommairement une décision par laquelle
 elle rejette un recours manifestement mal fondé ou admet un recours
 manifestement bien fondé.
-Art. 100 Prononcé présidentiel
+Art. 100
+
+Prononcé présidentiel
+
 1 Le président d’une autorité collégiale de recours est compétent pour :
+
 a) écarter un recours manifestement irrecevable ;
 b) prononcer le classement des procédures devenues sans objet par suite
 de retrait ou d’accord entre parties ou pour toute autre raison ;
@@ -1181,7 +1310,7 @@ c) trancher d’autres affaires, lorsque la loi le prévoit.
 CHAPITRE 3
 Procédure de l’action
 Art. 101 Principe
-La procédure de l’action devant le Tribunal administratif est régie par
+La procédure de l’action devant le Tribunal cantonal est régie par
 l’application analogique du code de procédure civile, sous réserve des
 
 26
@@ -1204,14 +1333,20 @@ procédure et de l’indemnité de partie.
 4 Il n’y a pas de tentative préalable de conciliation devant le juge de paix.
 CHAPITRE 4
 Procédures particulières
-Art. 103 Réclamation
+Art. 103
+
+Réclamation
+
 1 Une décision est sujette à réclamation lorsqu’une disposition légale le
+
 prévoit.
-2 L’autorité et la procédure de réclamation sont déterminées par la
+L’autorité et la procédure de réclamation sont déterminées par la
 législation spéciale.
 3 A défaut de règles, les dispositions du code relatives à la procédure de
 recours s’appliquent par analogie. Toutefois, un échange d’écritures n’a
 lieu que si l’instruction de la réclamation le requiert.
+2
+
 Art. 104 Demande de reconsidération
 1 Une partie peut, en tout temps, demander à l’autorité administrative de
 reconsidérer sa décision.
@@ -1261,11 +1396,13 @@ dans les dix ans dès la notification de la décision. Ce dernier délai ne
 s’applique pas lorsque la révision est demandée pour un motif prévu à
 l’article 105 al. 2.
 Art. 107 c) Procédure
-1 La requête doit indiquer le motif de révision invoqué et contenir les
+La requête doit indiquer le motif de révision invoqué et contenir les
 conclusions prises pour le cas où une nouvelle décision serait rendue sur le
 fond.
 2 La requête ne suspend pas l’exécution de la décision contestée, sauf
 décision contraire de l’autorité saisie.
+1
+
 28
 
 Code de procédure et de juridiction administrative (CPJA)
@@ -1281,30 +1418,30 @@ contestée et statue à nouveau.
 analogie à la procédure de révision.
 
 Art. 108 Interprétation
-1 Sur requête d’une partie, l’autorité interprète sa décision lorsqu’elle
+Sur requête d’une partie, l’autorité interprète sa décision lorsqu’elle
 contient des obscurités ou des contradictions dans le dispositif ou entre le
 dispositif et les motifs.
 2 Si l’autorité admet la requête, un nouveau délai de recours contre la
 décision commence à courir dès l’interprétation.
+1
+
 Art. 109 Rectification
 L’autorité peut, d’office ou sur requête, rectifier en tout temps les erreurs
 de rédaction, fautes de calcul ou autres inadvertances analogues qui n’ont
 pas d’influence sur le dispositif de la décision ni sur le contenu essentiel de
 la motivation.
 Art. 110 Procédure de constatation
-1 L’autorité administrative compétente peut constater par une décision
+L’autorité administrative compétente peut constater par une décision
 l’existence, l’inexistence ou l’étendue de droits ou d’obligations fondés sur
 le droit public.
 2 Elle donne suite à une demande de constatation si le requérant prouve
 qu’il a un intérêt digne de protection à la constatation.
 3 Aucun désavantage ne peut résulter pour la partie du fait qu’elle a agi en
 se fondant de bonne foi sur une décision de constatation.
-Art. 111
+1
 
-Défaut de décision
-
+Art. 111 Défaut de décision
 1 Une partie peut recourir en tout temps auprès de l’autorité hiérarchique
-
 ou de surveillance lorsqu’une autorité inférieure refuse de statuer ou tarde
 à se prononcer.
 2 Si elle admet le bien-fondé du recours, l’autorité supérieure statue sur le
@@ -1323,11 +1460,14 @@ Code de procédure et de juridiction administrative (CPJA)
 
 4 Les alinéas 1 à 3 ne s’appliquent pas lorsque l’autorité qui refuse de
 
-statuer ou tarde à se prononcer est le Conseil d’Etat, le Tribunal
-administratif ou le Tribunal cantonal.
+statuer ou tarde à se prononcer est le Conseil d’Etat ou le Tribunal
+cantonal.
+Art. 112
 
-Art. 112 Dénonciation ou plainte
+Dénonciation ou plainte
+
 1 Chacun peut dénoncer en tout temps à l’autorité supérieure les faits qui
+
 appellent dans l’intérêt public une intervention contre une autorité soumise
 à son pouvoir hiérarchique ou de surveillance.
 2 Le dénonciateur n’a aucun des droits reconnus à la partie. L’autorité lui
@@ -1338,12 +1478,17 @@ TITRE III
 Juridiction administrative
 CHAPITRE PREMIER
 Recours
+
 Art. 113 Principe
 Les décisions sont sujettes à recours, à l’exception des mesures relatives à
 l’exécution et des décisions définitives en vertu du code ou d’une autre loi.
-Art. 114 Tribunal administratif
-1 Le Tribunal administratif connaît en dernière instance cantonale, à moins
-que la loi ne place l’affaire dans la compétence d’une autre autorité, des
+Art. 114
+
+Tribunal cantonal
+
+1 Le Tribunal cantonal connaît en dernière instance cantonale, à moins que
+
+la loi ne place l’affaire dans la compétence d’une autre autorité, des
 recours contre les décisions prises par :
 a) le Conseil d’Etat, ses Directions et la Chancellerie d’Etat, ainsi que les
 commissions administratives qui leur sont rattachées ;
@@ -1362,13 +1507,13 @@ Code de procédure et de juridiction administrative (CPJA)
 150.1
 
 f) les organes des institutions privées chargées de tâches de droit public.
-2 Le Tribunal administratif connaît des recours dans les cas non visés à
-l’alinéa 1 :
+2 Le Tribunal cantonal connaît des recours dans les cas non visés à l’alinéa
+1:
 a) si une loi le prévoit ;
 b) ou si le contrôle juridictionnel exigé par le droit fédéral ou
 international n’est pas déjà assuré par une autre autorité ; le Tribunal
-administratif est alors compétent même si la loi déclare que la décision
-est définitive.
+cantonal est alors compétent même si la loi déclare que la décision est
+définitive.
 Art. 115 Conseil d’Etat
 Le Conseil d’Etat ne connaît des recours que si une loi le prévoit.
 Art. 116 Directions et préfets
@@ -1388,8 +1533,12 @@ parcellaires.
 Art. 118 Epuisement des voies préalables
 Le recours auprès d’une autorité supérieure n’est recevable qu’après
 épuisement des voies préalables de réclamation ou de recours.
-Art. 119 Recours direct à l’autorité supérieure
+Art. 119
+
+Recours direct à l’autorité supérieure
+
 1 Lorsqu’une autorité qui, si elle était saisie d’un recours, ne statuerait pas
+
 définitivement, a prescrit, dans un cas d’espèce, à une autorité inférieure
 de prendre une décision déterminée ou lui a donné des instructions sur le
 contenu d’une décision, le recours doit être interjeté auprès de l’autorité de
@@ -1408,7 +1557,7 @@ pouvoir d’examen que l’autorité inférieure non saisie.
 statue sur l’affaire et la renvoie à l’autorité inférieure ne sont pas
 assimilées à des instructions au sens de l’alinéa 1.
 Art. 120 Recours contre les décisions incidentes
-1 Les décisions incidentes sont susceptibles d’un recours séparé
+Les décisions incidentes sont susceptibles d’un recours séparé
 lorsqu’elles concernent la compétence, la récusation, la langue de la
 procédure, l’effet suspensif et l’assistance judiciaire gratuite.
 2 Dans les autres cas, les décisions incidentes ne sont susceptibles d’un
@@ -1416,14 +1565,12 @@ recours séparé que si elles sont de nature à causer un préjudice irréparabl
 à une partie.
 3 Une décision incidente n’est en aucun cas sujette à recours, si la décision
 au fond ne l’est pas en elle-même. L’article 88 al. 2, 2e phr., est réservé.
+1
+
 CHAPITRE 2
 Action de droit administratif
-Art. 121
-
-Cas
-
+Art. 121 Cas
 1 L’action de droit administratif est ouverte dans les cas de contestations
-
 relatives à des prétentions de droit public au sujet desquelles l’autorité
 administrative n’a pas la compétence de prendre une décision.
 2 Ces prétentions peuvent concerner en particulier :
@@ -1433,8 +1580,12 @@ b) des prestations découlant de contrats de droit public ou de clauses
 contractuelles d’une concession ;
 c) des affaires à régler par l’action de droit administratif en vertu d’autres
 lois.
-Art. 122 Parties
+Art. 122
+
+Parties
+
 1 L’action de droit administratif est susceptible d’opposer :
+
 a) une personne physique ou morale de droit privé à une corporation ou
 une autre personne morale de droit public cantonal ;
 32
@@ -1447,10 +1598,10 @@ b) les corporations et autres personnes morales de droit public cantonal
 entre elles.
 2 Les particuliers et les institutions privées chargés de tâches de droit
 public sont assimilés à des personnes de droit public.
-Art. 123 Compétence du Tribunal administratif
-Le Tribunal administratif connaît en instance cantonale unique de toutes
-les actions de droit administratif dont le jugement n’est pas attribué par la
-loi à une autre autorité.
+Art. 123 Compétence du Tribunal cantonal
+Le Tribunal cantonal connaît en instance cantonale unique de toutes les
+actions de droit administratif dont le jugement n’est pas attribué par la loi à
+une autre autorité.
 Art. 124 Subsidiarité
 Lorsqu’une autorité administrative est habilitée à rendre une décision au
 sujet d’une prétention de droit public, seule la voie du recours est ouverte.
@@ -1459,8 +1610,12 @@ Juridictions particulières
 Art. 125 Commission d’expropriation
 La Commission d’expropriation exerce les compétences qui lui sont
 dévolues par la loi sur l’expropriation ou d’autres lois cantonales.
-Art. 126 Tribunaux arbitraux en matière d’assurances sociales
+Art. 126
+
+Tribunaux arbitraux en matière d’assurances sociales
+
 1 Les tribunaux arbitraux en matière d’assurances sociales tranchent les
+
 contestations qui sont placées dans leur compétence par les lois fédérales
 sur l’assurance-maladie, sur l’assurance-accidents et sur l’assuranceinvalidité.
 2 Leurs décisions ne sont pas susceptibles d’un recours cantonal.
@@ -1484,10 +1639,10 @@ Art. 128 b) Avance de frais
 peuvent exiger une avance de frais que si la partie est domiciliée à
 l’étranger ou n’a pas de résidence fixe. Il en va de même pour les autorités
 de la juridiction administrative visées à l’article 3 al. 2 let. a.
-2 Dans les affaires portées devant le Tribunal administratif, la partie est
-tenue de fournir une avance de frais fixée par l’autorité en garantie du
-paiement des frais de procédure présumés. Il en va de même pour les
-autorités visées à l’article 3 al. 2 let. b et c.
+2 Dans les affaires portées devant le Tribunal cantonal, la partie est tenue
+de fournir une avance de frais fixée par l’autorité en garantie du paiement
+des frais de procédure présumés. Il en va de même pour les autorités visées
+à l’article 3 al. 2 let. b et c.
 3 L’autorité impartit à la partie un délai convenable pour déposer l’avance
 et l’avertit que, à ce défaut, sa requête sera déclarée irrecevable.
 4 La partie est libérée de l’avance si elle ne dispose pas des ressources
@@ -1528,18 +1683,24 @@ l’affaire (art. 98 al. 2), elle statue aussi sur les frais de procédure affé
 à la décision attaquée.
 
 Art. 132 b) Répartition
-1 Lorsque plusieurs parties à la procédure succombent, les frais sont
+Lorsque plusieurs parties à la procédure succombent, les frais sont
 répartis entre elles, compte tenu de leur intérêt à la procédure et du sort fait
 à leurs conclusions.
 2 Toutefois, les parties qui sont liées entre elles par des droits et obligations
 communs répondent solidairement des frais mis à leur charge.
+1
+
 Art. 133 c) Collectivités publiques
 Des frais de procédure ne peuvent pas être exigés de la Confédération, de
 l’Etat, des communes et d’autres personnes morales de droit public, ainsi
 que des particuliers et des institutions privées chargés de tâches de droit
 public, à moins que leurs intérêts patrimoniaux ne soient en cause.
-Art. 134 Procédures particulières
+Art. 134
+
+Procédures particulières
+
 1 Les procédures de réclamation, de rectification et de dénonciation sont
+
 gratuites. Des frais peuvent cependant être mis à la charge du requérant s’il
 les a occasionnés par sa faute ou en cas de procédure téméraire, abusive ou
 introduite à la légère.
@@ -1547,10 +1708,16 @@ introduite à la légère.
 fixés conformément aux articles 131 à 133, applicables par analogie.
 3 Les frais relatifs à une décision rendue à la suite d’une procédure de
 constatation sont fixés conformément à l’article 130.
-Art. 135 Procédures devenues sans objet
+Art. 135
+
+Procédures devenues sans objet
+
 1 Lorsqu’une procédure devient sans objet par suite de retrait ou pour toute
+
 autre raison, seuls les frais déjà engagés peuvent être pris en considération.
+
 2 Lorsqu’un recours devient sans objet parce que l’autorité de première
+
 instance a pris une nouvelle décision (art. 85 al. 2), aucun frais n’est mis à
 la charge du recourant, sauf si la nouvelle décision repose sur des faits ou
 des moyens de preuve que le recourant aurait déjà pu invoquer dans la
@@ -1576,11 +1743,18 @@ cause une indemnité pour les frais nécessaires qu’elle a engagés pour la
 défense de ses intérêts.
 2 La requête d’indemnité doit être présentée avant le prononcé de la
 décision.
-Art. 138 Exclusion et réduction
+Art. 138
+
+Exclusion et réduction
+
 1 La partie qui, par sa faute, n’a pas obtenu satisfaction dans la procédure
+
 antérieure n’a pas droit à une indemnité de partie.
+
 2 Lorsqu’une partie n’obtient que partiellement gain de cause, l’indemnité
+
 est réduite en proportion.
+
 Art. 139 Collectivités publiques
 Aucune indemnité de partie n’est allouée aux collectivités publiques visées
 à l’article 133, sauf dans les cas où leurs intérêts patrimoniaux sont en
@@ -1604,13 +1778,13 @@ Code de procédure et de juridiction administrative (CPJA)
 
 Les frais de représentation et d’assistance des avocats sont dus
 directement à ceux-ci par la partie condamnée à les supporter.
-
 CHAPITRE 3
 Assistance judiciaire gratuite
 Art. 142 Principe
 L’octroi de l’assistance judiciaire est réglé par une loi spéciale.
 Art. 143 à 145
 ...
+
 CHAPITRE 4
 Dispositions communes
 Art. 146 Fixation des montants
@@ -1618,16 +1792,24 @@ Art. 146 Fixation des montants
 l’indemnité allouée au défenseur désigné sont fixés dans les limites des
 tarifs édictés en la matière.
 2 Ils sont indiqués dans le dispositif de la décision.
-Art. 147 Tarifs
-1 Le Conseil d’Etat édicte, après consultation du Tribunal administratif :
+Art. 147
+
+Tarifs
+
+1 Le Conseil d’Etat édicte, après consultation du Tribunal cantonal :
+
 a) le tarif des frais de procédure devant les autorités de la juridiction
 administrative ;
 b) le tarif des indemnités de partie ;
 c) le tarif des indemnités allouées aux défenseurs désignés.
 2 Les tarifs des frais de procédure en première instance sont édictés
 conformément à la législation spéciale.
-Art. 148 Voie de droit
+Art. 148
+
+Voie de droit
+
 1 La fixation du montant des frais de procédure, de l’indemnité de partie ou
+
 de l’indemnité allouée au défenseur désigné peut faire l’objet d’une
 réclamation auprès de l’autorité qui a statué, lorsque seule cette partie de la
 décision est contestée.
@@ -1642,15 +1824,17 @@ Code de procédure et de juridiction administrative (CPJA)
 
 pas en dernière instance cantonale, elle peut être attaquée auprès de
 l’autorité de recours compétente sur le fond.
-
 TITRE V
 Dispositions finales
+
 Art. 149 Adaptation de la législation
-1 Les abrogations et modifications de la législation cantonale rendues
+Les abrogations et modifications de la législation cantonale rendues
 nécessaires par l’entrée en vigueur du présent code sont opérées par une loi
 et un arrêté d’adaptation.
 2 Le droit transitoire nécessaire est également réglé par la loi et l’arrêté
 d’adaptation.
+1
+
 Art. 150 Entrée en vigueur
 Le Conseil d’Etat est chargé de l’exécution du présent code, qui entre en
 vigueur à la même date que la loi d’organisation du tribunal administratif
