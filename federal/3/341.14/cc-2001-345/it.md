@@ -4,8 +4,8 @@ sr: "341.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/345"
 title: "Ordinanza del DFGP del 24 settembre 2001 sulle prestazioni della Confederazione nel campo dell'esecuzione delle pene e delle misure"
 lang: "it"
-version: "2001-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/345/20011001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-345-20011001-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/345/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-345-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,29 +15,35 @@ nel campo dell’esecuzione delle pene e delle misure
 
 341.14
 
-del 24 settembre 2001 (Stato 9 ottobre 2001)
+del 24 settembre 2001 (Stato 1° gennaio 2008)
 
 Il Dipartimento federale di giustizia e polizia,
 visto l’articolo 7b capoverso 1 dell’ordinanza del 29 ottobre 19861 sulle prestazioni
 della Confederazione nel campo dell’esecuzione delle pene e delle misure,
 ordina:
 
-Art. 1
+Sezione 1: Sussidi di costruzione a favore degli stabilimenti per adulti2
+Art. 13
 
 Settori, superfici determinanti e prezzo di settore secondo
 lo stabilimento tipo
 
 I settori, le superfici determinanti per singolo posto e i prezzi di settore per m2 sono
-fissati come segue in funzione dello stabilimento tipo:
-a. Stabilimento tipo chiuso
+fissati come segue in funzione dei tre stabilimenti tipo:
+a.
+
+Stabilimento tipo chiuso
 Settore
 
-Superficie determinante
-per singolo posto
+Superficie
+determinante per
+singolo posto
 (in m2)
 
 Prezzo di settore
 per m2
+(stato dell’indice
+1° aprile 1995)
 
 1 Sicurezza
 2 Amministrazione
@@ -66,29 +72,45 @@ per m2
 3200
 6000
 
-Superficie totale per singolo posto
+Superficie totale per singolo
+posto
 
 61,3
 
 RU 2001 2398
 1
-RS 341.1
+[RU 1986 1941, 1989 1857, 1995 217, 1996 2243 I 37, 1999 2387 I 1, 2001 2393, 2004
+1419. RU 2007 6685 art. 34].Vedi ora l’O del 21 nov. 2007 (RS 341.1).
+2
+Introdotto dal n. I dell’O del DFGP del 28 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6699).
+3
+Nuovo testo giusta il n. I dell’O del DFGP del 28 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6699).
 
 1
 
 341.14
+b.
+
+c.
+
+Art. 2
 
 Esecuzione delle pene
 
-b. Stabilimento tipo semiaperto
+Stabilimento tipo aperto
 Settore
 
-Superficie determinante
-per singolo posto
+Superficie
+determinante per
+singolo posto
 (in m2)
 
 Prezzo di settore
 per m2
+(stato dell’indice
+1° aprile 1995)
 
 1 Sicurezza
 2 Amministrazione
@@ -117,19 +139,23 @@ per m2
 3200
 6000
 
-Superficie totale per singolo posto
+Superficie totale per singolo
+posto
 
 63,3
 
-c. Stabilimento tipo carcere distrettuale
+Stabilimento tipo carcere distrettuale
 Settore
 
-Superficie determinante
-per singolo posto
+Superficie
+determinante per
+singolo posto
 (in m2)
 
 Prezzo di settore
 per m2
+(stato dell’indice
+1° aprile 1995)
 
 1 Sicurezza
 2 Amministrazione
@@ -158,11 +184,10 @@ per m2
 3200
 6000
 
-Superficie totale per singolo posto
+Superficie totale per singolo
+posto
 
 29,9
-
-Art. 2
 
 Supplemento per i laboratori di produzione
 
@@ -177,39 +202,39 @@ Il supplemento per la sicurezza ammonta a 35 000 franchi per singolo posto.
 
 2
 
-Prestazioni della Confederazione nel campo dell’esecuzione delle pene
-e delle misure - O del DFGP
+Prestazioni della Confederazione - O del DFGP
 
-Art. 4
+Art. 44
 
 341.14
 
-Supplemento per le sistemazioni esterne (CCC2 4) in caso
-di costruzione di un nuovo stabilimento
+Supplemento per le sistemazioni esterne (CCC5 4)
+in caso di costruzione di un nuovo stabilimento
 
-In caso di costruzione di un nuovo stabilimento, il supplemento per le spese relative
-alle sistemazioni esterne ammonta all’8,8 per cento dell’insieme delle spese per singolo posto determinante, compreso l’eventuale supplemento per la sicurezza.
-Art. 5
+In caso di costruzione di un nuovo stabilimento, il supplemento per i costi relativi
+alle sistemazioni esterne ammonta all’8,8 per cento dei costi sussidiabili di CCC 1–3
+e 5 per singolo posto, compreso l’eventuale supplemento per la sicurezza.
+Art. 56
 
 Supplemento per l’arredamento (CCC 9) in caso di costruzione
 di un nuovo stabilimento
 
-In caso di costruzione di un nuovo stabilimento, il supplemento per le spese relative
-alle attrezzature mobili ammonta al 5,3 per cento dell’insieme delle spese per singolo posto determinante, compreso l’eventuale supplemento per la sicurezza.
+In caso di costruzione di un nuovo stabilimento, il supplemento per i costi relativi
+alle attrezzature mobili ammonta al 5,3 per cento dei costi sussidiabili di CCC 1–3
+e 5 per singolo posto, compreso l’eventuale supplemento per la sicurezza.
 Art. 6
 
 Finanziamento delle spese relative alle sistemazioni esterne
 e all’arredamento (CCC 4 e 9) in caso di trasformazione
 di uno stabilimento
 
-In caso di trasformazione di uno stabilimento, le spese effettive relative alle sistemazioni esterne e alle attrezzature mobili sono sovvenzionate secondo il metodo tradizionale (art. 4 cpv. 1 e 2 della legge federale del 5 ottobre 19843 sulle prestazioni
-della Confederazione nel campo dell’esecuzione delle pene e delle misure).
-Art. 7
+In caso di trasformazione di uno stabilimento, le spese effettive relative alle sistemazioni esterne e alle attrezzature mobili sono sovvenzionate secondo il metodo tradizionale (art. 4 cpv. 1 e 2 della LF del 5 ott. 19847 sulle prestazioni della Confederazione nel campo dell’esecuzione delle pene e delle misure).
+Art. 78
 
-Formula di calcolo dei contributi forfettari per singolo posto in caso
-di costruzione di un nuovo stabilimento
+Formula di calcolo dei sussidi forfetari per singolo posto in caso di
+costruzione di un nuovo stabilimento
 
-Base:
+La formula di calcolo dei sussidi forfetari per singolo posto di un nuovo stabilimento è:
 Superficie in m2 dei settori dello stabilimento tipo × prezzo di settore
 (se due terzi sono destinati alla produzione: settore 7 × coefficiente 1,7)
 –
@@ -229,28 +254,35 @@ più 8,8 per cento del TI per le sistemazioni esterne (CCC 4)
 
 più 5,3 per cento del TI per l’arredamento (CCC 9)
 
-Totale delle spese riconosciute = contributo forfettario per singolo posto in caso di
+Totale delle spese riconosciute = sussidio forfetario per singolo posto in caso di
 costruzione di un nuovo stabilimento
 di cui 35 per cento sussidio federale.
+4
+5
+6
+7
+8
 
-2
-3
-
-CCC = Codice dei costi di costruzione.
+Nuovo testo giusta il n. I dell’O del DFGP del 28 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6699).
+CCC = Codice dei costi di costruzione
+Nuovo testo giusta il n. I dell’O del DFGP del 28 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6699).
 RS 341
+Nuovo testo giusta il n. I dell’O del DFGP del 28 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6699).
 
 3
 
 341.14
+Art. 89
 
 Esecuzione delle pene
 
-Art. 8
-
-Formula di calcolo dei contributi forfettari per singolo posto in caso
+Formula di calcolo dei sussidi forfetari per singolo posto in caso
 di trasformazione di uno stabilimento
 
-Base:
+La formula di calcolo dei sussidi forfetari per singolo posto in caso di trasformazione di uno stabilimento è:
 Superficie in m2 dei settori dello stabilimento tipo × prezzo di settore
 (se due terzi sono destinati alla produzione: settore 7 × coefficiente 1,7)
 –
@@ -259,17 +291,17 @@ più supplemento di sicurezza in caso di stabilimento chiuso
 
 –
 
-più doppio supplemento in caso di posti di alta sicurezza
+più doppio supplemento di sicurezza in caso di posti di alta sicurezza
 
-Totale delle spese riconosciute = base del contributo forfettario per singolo posto in
+Totale delle spese riconosciute = base del sussidio forfetario per singolo posto in
 caso di trasformazione di uno stabilimento
 –
 
-moltiplicato per il coefficiente di correzione superfici di settore
+moltiplicato per il grado d’intervento
 
 –
 
-moltiplicato per coefficiente grado di rinnovamento
+moltiplicato per la quota di rinnovamento
 
 –
 
@@ -277,7 +309,7 @@ più sussidio per CCC 4, calcolato secondo il metodo tradizionale
 
 –
 
-più sussidio per CCC 9, calcolato secondo il metodo tradizionale
+più sussidio CCC 9, calcolato secondo il metodo tradizionale
 
 di cui 35 per cento sussidio federale.
 Art. 9
@@ -295,18 +327,308 @@ superficie determinante.
 
 abitativo) e 4 (detenuti), segnatamente la superficie mancante del settore 6 può essere compensata da un aumento di superficie nel settore 4. In questo contesto, le
 spese determinanti per il settore 4 possono essere aumentate al massimo del coefficiente di correzione 1,15.
+
+Sezione 2:10 Sussidi di costruzione a istituti d’educazione
 Art. 10
+
+Settori, superfici determinanti e prezzo di settore
+
+I settori, le superfici determinanti per singolo posto e i prezzi di settore per m2 sono
+fissati come segue:
+
+9
+10
+
+4
+
+Nuovo testo giusta il n. I dell’O del DFGP del 28 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6699).
+Introdotta dal n. I dell’O del DFGP del 28 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6699).
+
+341.14
+
+Prestazioni della Confederazione - O del DFGP
+
+Settore
+
+Superficie
+determinante
+per singolo posto
+(in m2)
+
+Prezzo di settore
+per m2
+(stato dell’indice
+1° aprile 1995)
+
+2
+3
+4
+
+4,4
+2,2
+
+3700
+3700
+
+10,4
+1,9
+29,6
+14,8
+9,5
+
+3700
+3700
+3700
+3100
+3700
+
+5
+6
+7
+8
+
+Amministrazione
+Personale
+Assistenza, visita, spazi comuni, tempo libero,
+sport
+Entrata e uscita
+Spazio abitativo
+Formazione e occupazione
+Economia domestica, smaltimento, autorimesse
+
+Superficie totale per singolo posto
+Art. 11
+
+72,8
+
+Supplemento per alloggi del personale indispensabili all’esercizio
+dell’istituto
+
+Il supplemento per un alloggio del personale indispensabile all’esercizio dell’istituto
+ammonta a 300 000 franchi.
+Art. 12
+
+Supplemento per la costruzione di una palestra
+
+Il supplemento per una palestra ammonta a 800 000 franchi.
+Art. 13
+
+Supplemento per la costruzione di un impianto scolastico
+
+Il supplemento per la costruzione di un impianto scolastico ammonta al 25 per cento
+del CCC 1–3 e 5 del settore 7.
+Art. 14
+
+Supplementi per i laboratori di produzione
+
+Per la superficie supplementare necessaria a un laboratorio di produzione è concesso
+un supplemento. Per una superficie supplementare a partire da 25,1 fino a 55 m2 è
+computato un supplemento pari al 100 per cento del valore forfetario del settore 7,
+per una superficie superiore a 55 m2 invece un supplemento pari al 200 per cento.
+Art. 15
+
+Supplemento per istituti di piccole dimensioni
+
+Il supplemento per istituti di piccole dimensioni con un numero di posti pari o inferiore a 15 ammonta al 10 per cento del CCC 1–3 e 5.
+Art. 16
+
+Supplemento per le sistemazioni esterne (CCC 4) in caso
+di costruzione di un nuovo istituto
+
+In caso di costruzione di un nuovo istituto, il supplemento per i costi relativi alle
+sistemazioni esterne ammonta al 6,2 per cento delle spese sussidiabili del CCC 1–3
+e 5 per singolo posto.
+
+5
+
+341.14
+
+Esecuzione delle pene
+
+Art. 17
+
+Supplemento per i costi relativi all’arredamento (CCC 9) in caso
+di costruzione di un nuovo istituto
+
+In caso di costruzione di un nuovo istituto, il supplemento per i costi relativi alle
+attrezzature mobili ammonta al 6,2 per cento delle spese sussidiabili per singolo
+posto del CCC 1–3 e 5.
+Art. 18
+
+Finanziamento dei costi relativi alle sistemazioni esterne e
+dell’arredamento (CCC 4 e 9) in caso di trasformazione di un istituto
+
+In caso di trasformazione di un istituto, i costi effettivi relativi alle sistemazioni
+esterne e alle attrezzature mobili sono sovvenzionati secondo il metodo tradizionale
+(art. 4 cpv. 1 e 2 della L del 5 ott. 198411 sulle prestazioni della Confederazione nel
+campo dell’esecuzione delle pene e delle misure).
+Art. 19
+
+Supplemento per la sicurezza in caso di istituti di tipo chiuso
+
+Il supplemento per la sicurezza in caso di istituti di tipo chiuso ammonta a 45 000
+franchi per singolo posto.
+Art. 20
+
+Formula di calcolo dei sussidi forfetari per singolo posto in caso
+di costruzione di un nuovo istituto
+
+La formula di calcolo dei sussidi forfetari per singolo posto in caso di costruzione di
+un nuovo istituto è:
+Superficie in m2 dei settori dell’istituto tipo × prezzo di settore
+–
+
+più supplemento per gli alloggi del personale, se indispensabili all’esercizio
+dell’istituto
+
+–
+
+più supplemento per la palestra, se indispensabile all’esercizio dell’istituto
+
+–
+
+più supplemento per l’impianto scolastico, se una scuola interna è riconosciuta
+
+–
+
+più supplemento per il laboratorio di produzione, 100 per cento dell’importo
+forfetario del settore 7 se più grande di 25 m2
+
+–
+
+più supplemento per il laboratorio di produzione, 200 per cento dell’importo
+forfetario del settore 7 se più grande di 55 m2
+
+–
+
+più supplemento per istituto di piccole dimensioni, se il numero dei posti è
+pari o inferiore a 15
+
+–
+
+più supplemento per la sicurezza, se si tratta di posti di tipo chiuso
+
+Totale intermedio (TI)
+
+11
+
+6
+
+–
+
+più 6,2 per cento del TI per le sistemazioni esterne (CCC 4)
+
+–
+
+più 6,2 per cento del TI per l’arredamento (CCC 9)
+
+RS 341
+
+Prestazioni della Confederazione - O del DFGP
+
+341.14
+
+Totale delle spese riconosciute = sussidio forfetario per singolo posto in caso di
+costruzione di nuovi istituti
+di cui 35 per cento sussidio federale.
+Art. 21
+
+Formula di calcolo dei sussidi forfetari per singolo posto in caso
+di trasformazione di un istituto
+
+La formula di calcolo dei sussidi forfetari per singolo posto in caso di trasformazioni è:
+Superficie in m2 dei settori dell’istituto tipo × prezzo di settore
+–
+
+più supplemento per gli alloggi del personale, se indispensabili per l’esercizio dell’istituto
+
+–
+
+più supplemento per la palestra, se indispensabile per l’esercizio dell’istituto
+
+–
+
+più supplemento per l’impianto scolastico, se la scuola interna è riconosciuta
+
+–
+
+più supplemento per il laboratorio di produzione, 100 per cento dell’importo
+forfetario del settore 7 se più grande di 25 m2
+
+–
+
+più supplemento per il laboratorio di produzione, 200 per cento dell’importo
+forfetario del settore 7 se più grande di 55 m2
+
+–
+
+più supplemento per istituto di piccole dimensioni, se il numero di posti è
+pari o inferiore a 15
+
+–
+
+più supplemento di sicurezza in caso di posti chiusi
+
+Totale delle spese riconosciute = base del sussidio forfetario per singolo posto in
+caso di trasformazione di un istituto
+–
+
+moltiplicato per il grado d’intervento
+
+–
+
+moltiplicato per la quota di rinnovamento
+
+–
+
+più sussidio per CCC 4, calcolato secondo il metodo tradizionale
+
+–
+
+più sussidio per CCC 9, calcolato secondo il metodo tradizionale
+
+di cui il 35 per cento sussidio federale.
+Art. 22
+
+Adeguamento delle spese riconosciute in caso di trasformazione di
+un istituto quando non sono state raggiunte le superfici minime
+
+1 Se nel quadro dei lavori di trasformazione, un istituto non raggiunge le superfici di
+settore stabilite per l’istituto tipo determinante, le spese riconosciute per settore sono
+ridotte proporzionalmente alla superficie mancante in rapporto alla superficie determinante.
+2 Una compensazione di superfici di settore è possibile soltanto tra i settori 6 e 4,
+
+segnatamente la superficie mancante del settore 6 può essere compensata da un
+aumento di superficie nel settore 4. In questo contesto, le spese determinanti per il
+settore 4 possono essere aumentate al massimo del coefficiente di correzione 1,15.
+
+7
+
+341.14
+
+Esecuzione delle pene
+
+Sezione 3: Disposizioni finali12
+Art. 2313
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 2001.
 
-4
+12
+13
+
+8
+
+Introdotto dal n. I dell’O del DFGP del 28 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6699).
+Originario art. 10.
 
 341.14
 
-Prestazioni della Confederazione nel campo dell’esecuzione delle pene
-e delle misure - O del DFGP
+Prestazioni della Confederazione - O del DFGP
 
 Allegato
 (art. 1)
@@ -330,8 +652,8 @@ Totale prezzo
 di settore1
 
 Totale prezzo di
-settore con fattore
-di produzione1
+settore con fattore di
+produzione1
 (Lavoro x 1,7)
 
 1 Sicurezza
@@ -379,11 +701,7 @@ di produzione1
 114 784
 33 600
 
-Superficie totale per singolo posto
-
-61,3
-
-Totale in fr. settori 1-8
+Totale in fr. settori 1–8
 + supplemento sicurezza
 
 285 060
@@ -420,9 +738,12 @@ nuovo stabilimento
 
 146 691
 
+Superficie totale per singo- 61,3
+lo posto
+
 1 Stato dell’indice 1° aprile 1995 (115,5 punti)
 
-5
+9
 
 341.14
 
@@ -431,10 +752,10 @@ Esecuzione delle pene
 b. Stabilimento tipo semiaperto
 Settore
 
-Superficie
 Prezzo di settore
-determinante
+Superficie
 per m2 in fr.
+determinante
 per singolo posto
 (in m2)
 
@@ -442,8 +763,8 @@ Totale prezzo
 di settore1
 
 Totale prezzo di
-settore con fattore
-di produzione
+settore con fattore di
+produzione
 (Lavoro x 1,7)1
 
 1 Sicurezza
@@ -515,7 +836,7 @@ nuovo stabilimento
 
 1 Stato dell’indice 1° aprile 1995 (115,5 punti)
 
-6
+10
 
 4600
 4600
@@ -528,14 +849,14 @@ nuovo stabilimento
 
 341.14
 
-Prestazioni della Confederazione nel campo dell’esecuzione delle pene
-e delle misure - O del DFGP
+Prestazioni della Confederazione - O del DFGP
 
 c. Stabilimento tipo carcere distrettuale
 Settore
 
 Superficie
-determinante per singolo posto
+determinante per
+singolo posto
 (in m2)
 
 Prezzo di settore
@@ -585,7 +906,7 @@ per singolo posto
 
 29,9
 
-Totale in fr. settori 1-8
+Totale in fr. settori 1–8
 + supplemento di sicurezza
 
 155 320
@@ -599,7 +920,8 @@ Totale intermedio (TI)
 16 748
 10 087
 
-Totale delle spese riconosciute = contributo forfettario per singolo posto
+Totale delle spese riconosciute = contributo forfettario
+per singolo posto
 
 217 155
 
@@ -611,7 +933,7 @@ nuovo stabilimento
 
 1 Stato dell’indice 1° aprile 1995 (115,5 punti)
 
-7
+11
 
 341.14
 
@@ -635,8 +957,8 @@ Totale prezzo
 di settore1
 
 Totale prezzo di
-settore con fattore
-di produzione1
+settore con fattore di
+produzione1
 (Lavoro x 1,7)
 
 1 Sicurezza
@@ -684,11 +1006,7 @@ di produzione1
 114 784
 33 600
 
-Superficie totale per singolo posto
-
-61,3
-
-Totale prezzo settori 1-8
+Totale prezzo settori 1–8
 + supplemento di sicurezza
 
 285 060
@@ -707,13 +1025,22 @@ caso di trasformazione
 
 moltiplicato per il coefficiente di correzione superfici di settore
 
-secondo cal- secondo calcolo
-colo
+secondo
+calcolo
+
+secondo
+calcolo
 
 moltiplicato per il coefficiente grado di rinnovamento
 
-secondo cal- secondo calcolo
-colo
+secondo
+calcolo
+
+secondo
+calcolo
+
+Superficie totale per singo- 61,3
+lo posto
 
 + sussidio per CCC 4
 
@@ -727,17 +1054,19 @@ sciute
 
 Sussidio federale: 35 %
 
-secondo cal- secondo calcolo
-colo
+secondo
+calcolo
 
 1 Stato dell’indice 1° aprile 1995 (115,5 punti)
 
-8
+12
 
-Prestazioni della Confederazione nel campo dell’esecuzione delle pene
-e delle misure - O del DFGP
+secondo
+calcolo
 
 341.14
+
+Prestazioni della Confederazione - O del DFGP
 
 b. Stabilimento tipo semiaperto
 Settore
@@ -755,8 +1084,8 @@ Totale prezzo
 di settore1
 
 Totale prezzo di
-settore con fattore
-di produzione1
+settore con fattore di
+produzione1
 (Lavoro x 1,7)
 
 1 Sicurezza
@@ -804,24 +1133,26 @@ di produzione1
 93 568
 34 800
 
-Superficie totale per singolo posto
-
-63,3
 302 520
 
 341 048
 
-Totale spese riconosciute =
-base del contributo forfettario in caso di trasformazione
-moltiplicato per coefficiente di correzione superfici di settore
+moltiplicato per coefficiente di correzione superfici di
+settore
 
-secondo cal- secondo calcolo
-colo
+secondo
+calcolo
+
+secondo
+calcolo
 
 moltiplicato per coefficiente grado di rinnovamento
 
-secondo cal- secondo calcolo
-colo
+secondo
+calcolo
+
+secondo
+calcolo
 
 + sussidio per CCC 4
 
@@ -835,12 +1166,20 @@ sciute
 
 Sussidio federale: 35 %
 
-secondo cal- secondo calcolo
-colo
+secondo
+calcolo
+
+Superficie totale per singo- 63,3
+lo posto
+Totale spese riconosciute =
+base del contributo forfettario in caso di trasformazione
+
+secondo
+calcolo
 
 1 Stato dell’indice 1° aprile 1995 (115,5 punti)
 
-9
+13
 
 341.14
 
@@ -850,7 +1189,8 @@ c. Stabilimento tipo carcere distrettuale
 Settore
 
 Superficie
-determinante per singolo posto
+determinante per
+singolo posto
 (in m2)
 
 Prezzo di settore
@@ -900,14 +1240,15 @@ per singolo posto
 
 29,9
 
-Prezzo totale settori 1-8
+Prezzo totale settori 1–8
 + supplemento di sicurezza
 
 155 320
 35 000
 
 Totale spese riconosciute =
-base del contributo forfettario in caso di trasformazione
+base del contributo forfettario
+in caso di trasformazione
 
 190 320
 
@@ -936,4 +1277,4 @@ secondo calcolo
 
 1 Stato dell’indice 1° aprile 1995 (115,5 punti)
 
-10
+14
