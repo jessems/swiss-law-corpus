@@ -5,708 +5,290 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4856_4856_4856"
 title: "Verordnung vom 25. Oktober 1995 über die Abgeltung von Einbussen bei der Wasserkraftnutzung (VAEW)"
 short: "VAEW"
 lang: "de"
-version: "2000-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4856_4856_4856/20000715/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4856_4856_4856-20000715-de-pdf-a.pdf"
-format: "pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4856_4856_4856/20080101/de/xml/fedlex-data-admin-ch-eli-cc-1995-4856_4856_4856-20080101-de-xml-7.xml"
+format: "akn"
 ---
 
-Verordnung
-über die Abgeltung von Einbussen
-bei der Wasserkraftnutzung
-
 721.821
+
+Verordnung <br>über die Abgeltung von Einbussen bei der Wasserkraftnutzung
 
 (VAEW)
-vom 25. Oktober 1995 (Stand am 11. Juli 2000)
+
+vom 25. Oktober 1995 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 22 Absätze 3–5 des Bundesgesetzes vom 22. Dezember 19161
-über die Nutzbarmachung der Wasserkräfte (WRG),
+
+gestützt auf Artikel 22 Absätze 3–5 des Bundesgesetzes vom 22. Dezember 1916[^1] über die Nutzbarmachung der Wasserkräfte (WRG),
+
 verordnet:
 
-1. Abschnitt: Zweck
-Art. 1
-Diese Verordnung regelt die Ausrichtung von Ausgleichsbeiträgen zur Abgeltung
-erheblicher Einbussen der Wasserkraftnutzung, die ein Gemeinwesen infolge Erhaltung und Unterschutzstellung einer schützenswerten Landschaft von nationaler Bedeutung erleidet.
+# 1. Abschnitt: Zweck
 
-2. Abschnitt:
-Voraussetzungen für den Anspruch auf Ausgleichsbeiträge
-Art. 2
+###### Art. 1
 
-Anspruchsberechtigtes Gemeinwesen
+Diese Verordnung regelt die Ausrichtung von Ausgleichsbeiträgen zur Abgeltung erheblicher Einbussen der Wasserkraftnutzung, die ein Gemeinwesen infolge Erhaltung und Unterschutzstellung einer schützenswerten Landschaft von nationaler Bedeutung erleidet.
+
+# 2. Abschnitt: Voraussetzungen für den Anspruch auf Ausgleichsbeiträge
+
+###### Art. 2 Anspruchsberechtigtes Gemeinwesen
 
 Anspruch auf Ausgleichsbeiträge hat das Gemeinwesen, das Einbussen an Wasserzinsen erleidet.
-Art. 3
 
-Schützenswerte Landschaft
+###### Art. 3 Schützenswerte Landschaft
 
-1 Als
+<sup>1</sup> Als schützenswert gilt eine Landschaft, der nationale Bedeutung im Sinne des Bundesgesetzes vom 1. Juli 1966[^2] über den Natur- und Heimatschutz (NHG) zukommt.
 
-schützenswert gilt eine Landschaft, der nationale Bedeutung im Sinne des
-Bundesgesetzes vom 1. Juli 19662 über den Natur- und Heimatschutz (NHG) zukommt.
+<sup>2</sup> Dabei ist nicht erforderlich, dass die Landschaft bereits in ein Bundesinventar aufgenommen ist.
 
-2 Dabei ist nicht erforderlich, dass die Landschaft bereits in ein Bundesinventar auf-
+###### Art. 4 Realisierbarkeit der Wasserkraftnutzung
 
-genommen ist.
+<sup>1</sup> Das anspruchsberechtigte Gemeinwesen muss glaubhaft machen, dass die Nutzung der Wasserkraft in technischer, wirtschaftlicher und rechtlicher Hinsicht möglich wäre.
 
-AS 1995 4856
-1
-SR 721.80
-2
-SR 451
+<sup>2</sup> Die Restwassermengen werden nach Artikel 31 Absatz 1 des Gewässerschutzgesetzes vom 24. Januar 1991[^3] bestimmt.
 
-1
+<sup>3</sup> Die Realisierbarkeit der Nutzung wird nach den Verhältnissen bei Gesuchseinreichung beurteilt.
 
-721.821
+<sup>4</sup> Der Schutz von Biotopen und Landschaften nationaler Bedeutung nach NHG[^4] schliesst Ausgleichsbeiträge nicht aus, sofern er nicht länger als fünf Jahre vor der Einreichung des Gesuchs rechtswirksam wurde.
 
-Art. 4
+###### Art. 5 Unterschutzstellung
 
-Öffentliche Werke
+<sup>1</sup> Das anspruchsberechtigte Gemeinwesen sorgt dafür, dass die schützenswerte Landschaft unter Schutz gestellt wird.
 
-Realisierbarkeit der Wasserkraftnutzung
+<sup>2</sup> Die Unterschutzstellung muss in einer vom Naturschutz-, Landschaftsschutz- oder Raumplanungsrecht vorgesehenen grundeigentümerverbindlichen Form auf unbestimmte Zeit erfolgen und sämtliche Eingriffe verbieten, die den Wert der Landschaft beeinträchtigen könnten.
 
-1 Das anspruchsberechtigte Gemeinwesen muss glaubhaft machen, dass die Nutzung
+# 3. Abschnitt: Bemessung und Festsetzung der Ausgleichsbeiträge
 
-der Wasserkraft in technischer, wirtschaftlicher und rechtlicher Hinsicht möglich
-wäre.
-2 Die Restwassermengen werden nach Artikel 31 Absatz 1 des Gewässerschutzge-
+###### Art. 6 Ermittlung der Einbusse
 
-setzes vom 24. Januar 19913 bestimmt.
-3 Die Realisierbarkeit der Nutzung wird nach den Verhältnissen bei Gesuchseinrei-
+<sup>1</sup>
 
-chung beurteilt.
-Schutz von Biotopen und Landschaften nationaler Bedeutung nach NHG4
-schliesst Ausgleichsbeiträge nicht aus, sofern er nicht länger als fünf Jahre vor der
-Einreichung des Gesuchs rechtswirksam wurde.
-4 Der
+Zur Ermittlung der Einbusse werden berücksichtigt:
 
-Art. 5
+- a. der entgangene Wasserzins;
+- b.[^5] eine Pauschale für weitere Ausfälle in der Höhe von 25 Prozent des entgangenen Wasserzinses;
+- c. die wirtschaftliche Realisierungswahrscheinlichkeit der Anlage.
 
-Unterschutzstellung
+<sup>2</sup> Massgebend für die Ermittlung ist der Anhang.
 
-1 Das anspruchsberechtigte Gemeinwesen sorgt dafür, dass die schützenswerte Land-
+###### Art. 7 Bemessung der Ausgleichsbeiträge
 
-schaft unter Schutz gestellt wird.
-2 Die Unterschutzstellung muss in einer vom Naturschutz-, Landschaftsschutz- oder
+<sup>1</sup> Die Höhe der Ausgleichsbeiträge beträgt 50 Prozent der ermittelten Einbusse.[^6]
 
-Raumplanungsrecht vorgesehenen grundeigentümerverbindlichen Form auf unbestimmte Zeit erfolgen und sämtliche Eingriffe verbieten, die den Wert der Landschaft
-beeinträchtigen könnten.
+<sup>2 und <sup>3</sup></sup> …[^7]
 
-3. Abschnitt:
-Bemessung und Festsetzung der Ausgleichsbeiträge
-Art. 6
+<sup>4</sup> Beiträge an die schützenswerte Landschaft nach NHG7 werden angemessen berücksichtigt.
 
-Ermittlung der Einbusse
+<sup>5</sup> Erleiden mehrere Gemeinwesen Einbussen, so wird die Höhe der Ausgleichsbeiträge entsprechend ihrem Anteil an der Wasserkraft berechnet.[^8]
 
-1 Zur Ermittlung der Einbusse werden berücksichtigt:
+###### Art. 8 Erheblichkeit der Einbusse
 
-a.
+<sup>1</sup> Erreichen die nach den Artikeln 6 und 7 errechneten Ausgleichsbeiträge nicht mindestens 20 Prozent des entgangenen Wasserzinses, 30 000 Franken und 0,1 Promille der Totaleinnahmen der Rechnung des anspruchsberechtigten Gemeinwesens, so wird die Einbusse nicht abgegolten. Bei Verwendung des Rechnungsmodells für Kantone und Gemeinden ist vom Gesamtertrag der laufenden Rechnung auszugehen.
 
-der entgangene Wasserzins;
+<sup>2</sup> Erleiden mehrere Gemeinden oder Bezirke Einbussen, so wird die Erheblichkeit nach Absatz 1 nicht einzeln für jede Gemeinde oder jeden Bezirk, sondern für alle gemeinsam ermittelt.[^9]
 
-b.5 eine Pauschale für weitere Ausfälle in der Höhe von 25 Prozent des entgangenen Wasserzinses;
-c.
+###### Art. 9 Festsetzung der Ausgleichsbeiträge
 
-die wirtschaftliche Realisierungswahrscheinlichkeit der Anlage.
+<sup>1</sup> Die Höhe der Ausgleichsbeiträge wird nach den Verhältnissen bei Gesuchseinreichung endgültig festgesetzt.
 
-2 Massgebend für die Ermittlung ist der Anhang.
+<sup>2</sup> Einzig Änderungen des bundesrechtlichen Höchstansatzes für den Wasserzins ziehen entsprechende Anpassungen der Ausgleichsbeiträge nach sich. Vorbehalten bleibt Artikel 18.
 
-Art. 7
+# 4. Abschnitt: Zuständigkeit und Verfahren
 
-Bemessung der Ausgleichsbeiträge
+###### Art. 10 Gesuch
 
-1 Die Höhe der Ausgleichsbeiträge richtet sich nach der Finanzkraft des anspruchs-
+<sup>1</sup> Das anspruchsberechtigte Gemeinwesen muss das Gesuch um Ausgleichsbeiträge beim Bundesamt für Energie[^10] (Bundesamt) einreichen.[^11]
 
-berechtigten Gemeinwesens.
-2 Sie liegt bei Kantonen zwischen 20 und 60 Prozent der ermittelten Einbusse. Die
+<sup>2</sup> Ist nicht der Kanton Gesuchsteller, so muss das Gesuch beim Kanton eingereicht werden; dieser leitet es mit einer Stellungnahme an das Bundesamt weiter.
 
-Bemessung der Ausgleichsbeiträge zwischen diesen Ansätzen erfolgt gemäss Ver3
-4
-5
+<sup>3</sup>
 
-2
+Das Gesuch hat insbesondere zu enthalten:
 
-SR 814.20
-SR 451
-Fassung gemäss Ziff. I der V vom 19. Juni 2000 (AS 2000 1753).
+- a. eine Projektstudie mit den technischen Hauptdaten, einschliesslich eines Übersichtsplans und eines Übersichtslängenprofils;
+- b. Unterlagen über die hydrologischen Verhältnisse (Einzugsgebiet, monatliche Abflussmengen, Restwassermenge, Speichermöglichkeiten);
+- c. Angaben über die Energieerzeugung sowie bei einer Pumpspeicherung über deren Energiebedarf;
+- d. die Investitions- und Jahreskosten;
+- e. Angaben über die rechtliche Zulässigkeit der Nutzung, wobei deren Vereinbarkeit mit den Vorschriften über den Schutz der Umwelt bei über 3 MW Leistung anhand einer Voruntersuchung im Sinne der Artikel 3 und 8 der Verordnung vom 19. Oktober 1988[^12] über die Umweltverträglichkeitsprüfung dargelegt werden muss;
+- f. Angaben über die für das betreffende Gebiet bestehenden Planungen;
+- g. eine Dokumentation über Zustand und Nutzung der Landschaft im Zeitpunkt der Gesuchseinreichung sowie eine Begründung für deren nationale Bedeutung;
+- h. Angaben über die vorgenommene oder vorgesehene Unterschutzstellung;
+- i. Unterlagen über den Finanzhaushalt und die Finanzkraft des gesuchstellenden Gemeinwesens.
 
-Abgeltung von Einbussen bei der Wasserkraftnutzung
+<sup>4</sup> Das Bundesamt kann verlangen, dass diese Angaben und Unterlagen ergänzt werden, wenn dies für die Prüfung der Anspruchsvoraussetzungen erforderlich ist.
 
-721.821
+###### Art. 11 Entscheid
 
-ordnung vom 21. Dezember 19736 über die Abstufung der Bundesbeiträge nach der
-Finanzkraft der Kantone.
-3 Die Ausgleichsbeiträge für Bezirke und Gemeinden bemessen sich nach dem An-
+<sup>1</sup> Das Bundesamt entscheidet über das Gesuch.
 
-satz der Kantone. Zur Berücksichtigung innerkantonaler Finanzkraftunterschiede
-werden sie um maximal 10 Prozent erhöht oder herabgesetzt.
-4 Beiträge an die schützenswerte Landschaft nach NHG7 werden angemessen berücksichtigt.
-5 Erleiden mehrere Gemeinwesen Einbussen, so wird die Höhe der Ausgleichsbei-
+<sup>2</sup> Es hört die mitinteressierten Bundesstellen an.
 
-träge entsprechend ihrem Anteil an der Wasserkraft berechnet.8
-Art. 8
+<sup>3</sup> Ist unklar, ob einer Landschaft nationale Bedeutung zukommt, so erstattet die Eidgenössische Natur- und Heimatschutzkommission ein Gutachten.
 
-Erheblichkeit der Einbusse
+###### Art. 12 Gewährung der Ausgleichsbeiträge
 
-1 Erreichen die nach den Artikeln 6 und 7 errechneten Ausgleichsbeiträge nicht min-
+<sup>1</sup> Die Ausgleichsbeiträge werden durch öffentlichrechtlichen Vertrag nach den Bestimmungen des Subventionsgesetzes vom 5. Oktober 1990[^13] gewährt.
 
-destens 20 Prozent des entgangenen Wasserzinses, 30 000 Franken und 0,1 Promille
-der Totaleinnahmen der Rechnung des anspruchsberechtigten Gemeinwesens, so
-wird die Einbusse nicht abgegolten. Bei Verwendung des Rechnungsmodells für
-Kantone und Gemeinden ist vom Gesamtertrag der laufenden Rechnung auszugehen.
-2 Erleiden mehrere Gemeinden oder Bezirke Einbussen, so wird die Erheblichkeit
+<sup>2</sup> Das anspruchsberechtigte Gemeinwesen verpflichtet sich im Vertrag, den Schutz nach Artikel 5 während 40 Jahren zu gewährleisten und den Vollzug der Schutzbestimmungen sicherzustellen.
 
-nach Absatz 1 nicht einzeln für jede Gemeinde oder jeden Bezirk, sondern für alle
-gemeinsam ermittelt.9
-Art. 9
+<sup>3</sup> Der Vertrag hält fest, dass die Verpflichtungen der Parteien unter dem Vorbehalt von Artikel 18 stehen.
 
-Festsetzung der Ausgleichsbeiträge
+###### Art. 13 Vollzug
 
-1 Die Höhe der Ausgleichsbeiträge wird nach den Verhältnissen bei Gesuchseinrei-
+<sup>1</sup> Das Bundesamt vollzieht diese Verordnung.
 
-chung endgültig festgesetzt.
-2 Einzig Änderungen des bundesrechtlichen Höchstansatzes für den Wasserzins zie-
+<sup>2</sup> Die Kantone teilen dem Bundesamt die kantonalen und kommunalen Erlasse, Pläne und Verfügungen mit, welche sich auf die schützenswerte Landschaft beziehen. Mitzuteilen sind auch faktische Vorgänge, die geeignet sind, den Wert der Landschaft zu beeinträchtigen. Das Bundesamt setzt das Bundesamt für Umwelt (BAFU)[^14] hierüber in Kenntnis.
 
-hen entsprechende Anpassungen der Ausgleichsbeiträge nach sich. Vorbehalten
-bleibt Artikel 18.
+<sup>3</sup> Um die Einhaltung der vertraglichen Schutzverpflichtungen durchzusetzen, können das Bundesamt sowie das BAFU nötigenfalls Klage erheben.
 
-4. Abschnitt: Zuständigkeit und Verfahren
-Art. 10
+###### Art. 14 Rechtsschutz
 
-Gesuch
+<sup>1</sup> Über Streitigkeiten aus Verträgen nach Artikel 12 entscheidet das Bundesverwaltungsgericht.[^15]
 
-1 Das anspruchsberechtigte Gemeinwesen muss das Gesuch um Ausgleichsbeiträge
+<sup>2</sup> Im Übrigen gelten die allgemeinen Bestimmungen über die Bundesrechtspflege.
 
-beim Bundesamt für Wasser und Geologie (Bundesamt) einreichen.10
-2 Ist nicht der Kanton Gesuchsteller, so muss das Gesuch beim Kanton eingereicht
+# 5. Abschnitt: Ausrichtung der Ausgleichsbeiträge
 
-werden; dieser leitet es mit einer Stellungnahme an das Bundesamt weiter.
-3 Das Gesuch hat insbesondere zu enthalten:
+###### Art. 15 Ausrichtung der Ausgleichsbeiträge
 
-6
-7
-8
-9
-10
+<sup>1</sup> Der Anspruch auf Ausgleichsbeiträge dauert 40 Jahre und beginnt mit der Unterschutzstellung nach Artikel 5, frühestens jedoch mit der Einreichung des Gesuchs.
 
-SR 613.12
-SR 451
-Fassung gemäss Ziff. I der V vom 19. Juni 2000 (AS 2000 1753).
-Eingefügt durch Ziff. I der V vom 19. Juni 2000 (AS 2000 1753).
-Fassung gemäss Ziff. I der V vom 19. Juni 2000 (AS 2000 1753).
+<sup>2</sup> Die Ausgleichsbeiträge werden jährlich ausgerichtet, erstmals nach Abschluss des Vertrages nach Artikel 12.
 
-3
+###### Art. 16 Rückforderung
 
-721.821
+Wird der Schutz nach Artikel 5 nicht gehörig vollzogen, so kann die Ausrichtung der Ausgleichsbeiträge eingestellt und eine teilweise oder vollständige Rückerstattung bereits geleisteter Zahlungen angeordnet werden. Die rechtliche Durchsetzung des Schutzes bleibt vorbehalten.
 
-Öffentliche Werke
+###### Art. 17 Beendigung der Schutzverpflichtung
 
-a.
+<sup>1</sup> Der Vertrag nach Artikel 12 kann einvernehmlich zwischen den Parteien aufgehoben werden. In diesem Fall entfällt der Anspruch auf Ausgleichsbeiträge vom Zeitpunkt der Aufhebung an.
 
-eine Projektstudie mit den technischen Hauptdaten, einschliesslich eines
-Übersichtsplans und eines Übersichtslängenprofils;
+<sup>2</sup> Das Bundesamt hört vorgängig das BAFU an.
 
-b.
+###### Art. 18[^16] Revision
 
-Unterlagen über die hydrologischen Verhältnisse (Einzugsgebiet, monatliche
-Abflussmengen, Restwassermenge, Speichermöglichkeiten);
+Müssen Bestimmungen dieser Verordnung über die Voraussetzungen oder die Bemessung der Ausgleichsbeiträge infolge einer Revision der gesetzlichen Grundlage geändert werden, so sind bereits zugesicherte Ausgleichsbeiträge anzupassen. Erklärt das anspruchsberechtigte Gemeinwesen nicht binnen eines Jahres nach einer Herabsetzung den Verzicht auf Ausgleichsbeiträge, so gilt die Schutzverpflichtung nach Artikel 12 unverändert weiter.
 
-c.
+# 6. Abschnitt: Schlussbestimmungen
 
-Angaben über die Energieerzeugung sowie bei einer Pumpspeicherung über
-deren Energiebedarf;
+###### Art. 19 Übergangsbestimmung
 
-d.
+Der Schutz von Biotopen und Landschaften nationaler Bedeutung nach NHG[^17], der zwischen dem 1. Januar 1987 und dem Inkrafttreten dieser Verordnung rechtswirksam wurde, schliesst Ausgleichsbeiträge nicht aus, sofern das Gesuch binnen zwei Jahren nach dem Inkrafttreten der Verordnung eingereicht wurde.
 
-die Investitions- und Jahreskosten;
-
-e.
-
-Angaben über die rechtliche Zulässigkeit der Nutzung, wobei deren Vereinbarkeit mit den Vorschriften über den Schutz der Umwelt bei über 3 MW
-Leistung anhand einer Voruntersuchung im Sinne der Artikel 3 und 8 der
-Verordnung vom 19. Oktober 198811 über die Umweltverträglichkeitsprüfung dargelegt werden muss;
-
-f.
-
-Angaben über die für das betreffende Gebiet bestehenden Planungen;
-
-g.
-
-eine Dokumentation über Zustand und Nutzung der Landschaft im Zeitpunkt
-der Gesuchseinreichung sowie eine Begründung für deren nationale Bedeutung;
-
-h.
-
-Angaben über die vorgenommene oder vorgesehene Unterschutzstellung;
-
-i.
-
-Unterlagen über den Finanzhaushalt und die Finanzkraft des gesuchstellenden Gemeinwesens.
-
-4 Das Bundesamt kann verlangen, dass diese Angaben und Unterlagen ergänzt wer-
-
-den, wenn dies für die Prüfung der Anspruchsvoraussetzungen erforderlich ist.
-Art. 11
-
-Entscheid
-
-1 Das Bundesamt entscheidet über das Gesuch.
-2 Es hört die mitinteressierten Bundesstellen an.
-3 Ist unklar, ob einer Landschaft nationale Bedeutung zukommt, so erstattet die Eid-
-
-genössische Natur- und Heimatschutzkommission ein Gutachten.
-Art. 12
-
-Gewährung der Ausgleichsbeiträge
-
-1 Die Ausgleichsbeiträge werden durch öffentlichrechtlichen Vertrag nach den Be-
-
-stimmungen des Subventionsgesetzes vom 5. Oktober 199012 gewährt.
-2 Das anspruchsberechtigte Gemeinwesen verpflichtet sich im Vertrag, den Schutz
-
-nach Artikel 5 während 40 Jahren zu gewährleisten und den Vollzug der Schutzbestimmungen sicherzustellen.
-3 Der Vertrag hält fest, dass die Verpflichtungen der Parteien unter dem Vorbehalt
-
-von Artikel 18 stehen.
-
-11
-12
-
-4
-
-SR 814.011
-SR 616.1
-
-Abgeltung von Einbussen bei der Wasserkraftnutzung
-
-Art. 13
-
-721.821
-
-Vollzug
-
-1 Das Bundesamt vollzieht diese Verordnung.
-2 Die Kantone teilen dem Bundesamt die kantonalen und kommunalen Erlasse, Pläne
-
-und Verfügungen mit, welche sich auf die schützenswerte Landschaft beziehen. Mitzuteilen sind auch faktische Vorgänge, die geeignet sind, den Wert der Landschaft
-zu beeinträchtigen. Das Bundesamt setzt das Bundesamt für Umwelt, Wald und
-Landschaft (BUWAL) hierüber in Kenntnis.
-3 Um die Einhaltung der vertraglichen Schutzverpflichtungen durchzusetzen, können
-
-das Bundesamt sowie das BUWAL nötigenfalls Klage erheben.
-Art. 14
-
-Rechtsschutz
-
-1 Über Streitigkeiten aus Verträgen nach Artikel 12 entscheidet die Rekurskommis-
-
-sion UVEK als Schiedskommission.13
-2 Im übrigen gelten die allgemeinen Bestimmungen über die Bundesrechtspflege.
-
-5. Abschnitt: Ausrichtung der Ausgleichsbeiträge
-Art. 15
-
-Ausrichtung der Ausgleichsbeiträge
-
-1 Der Anspruch auf Ausgleichsbeiträge dauert 40 Jahre und beginnt mit der Unter-
-
-schutzstellung nach Artikel 5, frühestens jedoch mit der Einreichung des Gesuchs.
-2 Die Ausgleichsbeiträge werden jährlich ausgerichtet, erstmals nach Abschluss des
-
-Vertrages nach Artikel 12.
-Art. 16
-
-Rückforderung
-
-Wird der Schutz nach Artikel 5 nicht gehörig vollzogen, so kann die Ausrichtung der
-Ausgleichsbeiträge eingestellt und eine teilweise oder vollständige Rückerstattung
-bereits geleisteter Zahlungen angeordnet werden. Die rechtliche Durchsetzung des
-Schutzes bleibt vorbehalten.
-Art. 17
-
-Beendigung der Schutzverpflichtung
-
-1 Der Vertrag nach Artikel 12 kann einvernehmlich zwischen den Parteien aufgeho-
-
-ben werden. In diesem Fall entfällt der Anspruch auf Ausgleichsbeiträge vom Zeitpunkt der Aufhebung an.
-2 Das Bundesamt hört vorgängig das BUWAL an.
-
-Art. 18
-
-Revision
-
-Müssen Bestimmungen dieser Verordnung über die Voraussetzungen oder die Bemessung der Ausgleichsbeiträge infolge einer Revision der gesetzlichen Grundlage
-13
-
-Fassung gemäss Ziff. I der V vom 19. Juni 2000 (AS 2000 1753).
-
-5
-
-721.821
-
-Öffentliche Werke
-
-geändert werden, so sind bereits zugesicherte Ausgleichsbeiträge anzupassen. Erklärt
-das anspruchsberechtigte Gemeinwesen nicht binnen eines Jahres nach einer Herabsetzung den Verzicht auf Ausgleichsbeiträge, so gilt die Schutzverpflichtung nach
-Artikel 12 unverändert weiter.
-
-6. Abschnitt: Schlussbestimmungen
-Art. 19
-
-Übergangsbestimmung
-
-Der Schutz von Biotopen und Landschaften nationaler Bedeutung nach NHG14, der
-zwischen dem 1. Januar 1987 und dem Inkrafttreten dieser Verordnung rechtswirksam wurde, schliesst Ausgleichsbeiträge nicht aus, sofern das Gesuch binnen zwei
-Jahren nach dem Inkrafttreten der Verordnung eingereicht wurde.
-Art. 20
-
-Inkrafttreten
+###### Art. 20 Inkrafttreten
 
 Diese Verordnung tritt am 15. November 1995 in Kraft.
 
-Schlussbestimmungen der Änderung vom 19. Juni 200015
-1 Gesuche, die im Zeitpunkt des Inkrafttretens dieser Änderung noch nicht entschieden sind, werden nach neuem Recht beurteilt. Dabei wird ein Preis für
-unqualifizierte Energie von 8 Rp/kWh festgelegt und die wirtschaftliche
-Realisierungswahrscheinlichkeit nach der bisherigen Formel wie folgt berechnet:
+# Übergangsbestimmungen zur Änderung vom 19. Juni 2000[^18]
 
-wRW =
+<sup>1</sup> Gesuche, die im Zeitpunkt des Inkrafttretens dieser Änderung noch nicht entschieden sind, werden nach neuem Recht beurteilt. Dabei wird ein Preis für unqualifizierte Energie von 8 Rp/kWh festgelegt und die wirtschaftliche Realisierungswahrscheinlichkeit nach der bisherigen Formel wie folgt berechnet:
 
-1 – 9 (1 – w)2
+[Bild]
 
-2 Verfahren, bei denen eine Abgeltung durch Publikation der Vertragsentwürfe förm-
+<sup>2</sup> Verfahren, bei denen eine Abgeltung durch Publikation der Vertragsentwürfe förmlich zugesichert wurde, werden nach altem Recht beurteilt.
 
-lich zugesichert wurde, werden nach altem Recht beurteilt.
-3 Werden einzelne Gesuche auf Grund dieser Änderung abgewiesen, so sind die be-
+<sup>3</sup> Werden einzelne Gesuche auf Grund dieser Änderung abgewiesen, so sind die betroffenen Gemeinwesen für die Aufwendungen, die sie im Zusammenhang mit der Einleitung und Behandlung ihres Gesuchs gehabt haben, angemessen zu entschädigen. Das Bundesamt legt die Entschädigung fest.
 
-troffenen Gemeinwesen für die Aufwendungen, die sie im Zusammenhang mit der
-Einleitung und Behandlung ihres Gesuchs gehabt haben, angemessen zu entschädigen. Das Bundesamt legt die Entschädigung fest.
+# Übergangsbestimmung zur Änderung vom 7. November 2007[^19]
 
-14
-15
+Ausgleichsbeiträge, die im Zeitpunkt des Inkrafttretens der Änderung vom 7. November 2007 dieser Verordnung zugesichert sind, werden nach bisherigem Recht ausgerichtet. Artikel 18 findet keine Anwendung.
 
-6
+Anhang
 
-SR 451
-AS 2000 1753
-
-Abgeltung von Einbussen bei der Wasserkraftnutzung
-
-721.821
-
-Anhang16
 (Art. 6)
 
-Berechnung der Einbussen bei der Wasserkraftnutzung
+# Berechnung der Einbussen bei der Wasserkraftnutzung
+
 (Art. 6 Abs. 1)
+
 Die Berechnung der Höhe der Einbussen erfolgt nach der Formel:
-EB = 1,25 0WZ 0wRW
-Legende:
-EB
-= Einbusse (in Franken)
-1,25 = Konstante zur Abgeltung aller Vergünstigungen, die einem Gemeinwesen über den
-Wasserzins hinaus für die Verleihung einer Wasserkraftnutzung zukommen
-WZ
-= entgangener Wasserzins (in Franken)
-wRW = Die wirtschaftliche Realisierungswahrscheinlichkeit der Anlage, basierend auf deren Wirtschaftlichkeit. Diese wird durch das Verhältnis zwischen dem Wert der erzeugbaren Energie und deren Gestehungskosten dargestellt.
 
-Berechnung des entgangenen Wasserzinses
+EB = 1,25 SONDZEICHENSymbol0WZ SONDZEICHENSymbol0wRW
+
+Legende:
+
+- EB = Einbusse (in Franken)
+- 1,25 = Konstante zur Abgeltung aller Vergünstigungen, die einem Gemeinwesen über den Wasserzins hinaus für die Verleihung einer Wasserkraftnutzung zukommen
+- WZ = entgangener Wasserzins (in Franken)
+- wRW = Die wirtschaftliche Realisierungswahrscheinlichkeit der Anlage, basierend aufderen Wirtschaftlichkeit. Diese wird durch das Verhältnis zwischen dem Wert der erzeugbaren Energie und deren Gestehungskosten dargestellt.
+
+# Berechnung des entgangenen Wasserzinses
+
 (Art. 6 Abs. 1 Bst. a)
+
 Die Berechnung des Wasserzinses erfolgt nach der Formel:
+
 WZ = MB WZA
+
 Legende:
-WZ
-=
-MB
-=
-WZA =
 
-16
+- WZ = Wasserzins (in Franken)
+- MB = Mittlere Bruttoleistung (in Kilowatt) nach Angabe des Gesuchstellers
+- WZA = Ansatz des Wasserzinses pro Kilowatt Bruttoleistung (in Franken)
 
-Wasserzins (in Franken)
-Mittlere Bruttoleistung (in Kilowatt) nach Angabe des Gesuchstellers
-Ansatz des Wasserzinses pro Kilowatt Bruttoleistung (in Franken)
+# Berechnung der wirtschaftlichen Realisierungswahrscheinlichkeit
 
-Fassung gemäss Ziff. II der V vom 19. Juni 2000 (AS 2000 1753).
-
-7
-
-721.821
-
-Öffentliche Werke
-
-Berechnung der wirtschaftlichen Realisierungswahrscheinlichkeit
 (Art. 6 Abs. 1 Bst. c)
+
 Für die Berechnung gelten folgende Formeln:
-wRW
 
-=
-
-1 - (1 - w) ∗ 3
-
-w
-
-=
-
-H∗ f ∗ J
-e
-
-J
-
-=
-
-Index Januar Referenzjahr
-101 .6
-
-f
-
-=
-
-1 + Q1+ Q2 + Q3 + Q4
-
-e
-
-=
-
-G ∗ 100
-C
+| wRW | = | [Bild] |
+|---|---|---|
+| w | = | [Bild] |
+| J | = | [Bild] |
+| f | = | 1 + Q<sub>1</sub>+ Q<sub>2</sub> + Q<sub>3</sub> + Q<sub>4</sub> |
+| e | = | [Bild] |
 
 Einschränkungen:
-Wenn w kleiner als oder gleich 2/3, dann gilt
 
-wRW = 0
-
-Wenn w gleich oder grösser als 1, dann gilt
-
-wRW = 1,0
-
-Legende:
-Angaben des Gesuchstellers:
-C
-= mittlere Produktionserwartung im Jahr (in Mio. kWh)
-G
-= Jahreskosten für Betrieb, Unterhalt, Amortisation, Verzinsung, Steuern, Wasserrechtsabgaben, Verwaltung und allfällige Pumpenergiebeschaffung (in Mio. Fr.)
-Hilfsgrössen:
-H
-= Preis für unqualifizierte Energie; für das Basisjahr 2000 (Januar) wurden
-6 Rp/kWh festgelegt.
-J
-= Teuerungsfaktor (Basis des Produzentenpreisindexes der elektrischen Energie für
-Gewerbe, Industrie und Dienstleistungen vom Januar 2000 mit einem Index von
-101,6).
-Berechnungsgrössen:
-e
-= Gestehungskosten der produzierten Energie pro kWh (in Rappen pro Kilowattstunde)
-f
-= Faktor für die Energiequalität
-Q1
-= Qualitätszuschlag für Winterproduktionsanteil
-Q2
-= Qualitätszuschlag für Angebotsverbesserung in Starklastzeiten
-Q3
-= Qualitätszuschlag für Leistungsspitzen-Abdeckung im Winter
-Q4
-= Qualitätszuschlag für Leistungsspitzen-Abdeckung im Sommer
-w
-= Wirtschaftlichkeitsquotient
-wRW = wirtschaftliche Realisierungswahrscheinlichkeit
-
-8
-
-9
-
-wenn c kleiner als oder gleich
-800 Stunden:
-
-Q3: Qualitätszuschlag für
-LeistungsspitzenAbdeckung im Winter
-
-1
-(c − 200) ∗ 3
-∗ sin
-2
-20
-
-Q3 kommt zur Anwendung, wenn c grösser als 800 Stunden:
-wenn Q2 grösser als 0 ist,
-1
-(1500 − c) ∗ 9
-d. h. wenn die Anlage über Q3 = ∗ sin
-2
-70
-einen Kurzzeitspeicher
-verfügt
-
-Q3 =
-
-Q2 =
-
-Q2: Qualitätszuschlag für
-Angebotsverbesserung
-in Starklastzeiten
-
-b−3
-160
-
-Q1 =
-
-1,454 ∗ d
-− 0,364
-100
-
-Berechnungsformel
-
-Q1: Qualitätszuschlag für
-Winterproduktionsanteil
-
-Qualitätszuschlag
-
-Berechnung der Qualitätszuschläge
-
-Abgeltung von Einbussen bei der Wasserkraftnutzung
-
-B ∗ 100
-C
-C: Mittlere Produktionserwartung im Jahr (in Mio.
-Kilowattstunden)
-
-B: Mittlere Produktionserwartung im Winterhalbjahr
-(in Mio. Kilowattstunden)
-
-Angaben des Gesuchstellers
-
-F
-A
-
-c =
-
-B ∗ 1000
-A
-
-c: Virtuelle Betriebsstunden
-im Winter
-
-b =
-
-wenn d kleiner als
-oder gleich 25 Prozent
-
-A: Maximale Betriebsleistung
-ab Generator (in Megawatt)
-
-B: Mittlere
-Produktionserwartung im
-Winterhalbjahr
-(in Mio. Kilowattstunden)
-
-Q3 = 0
-
-Q3 = 0
-
-wenn c gleich oder
-grösser als
-1500 Stunden
-
-wenn c kleiner als
-oder gleich
-200 Stunden
-
-A: Maximale Betriebsleistung Q2 = 0,3 wenn b gleich oder
-ab Generator (in Megawatt)
-grösser als
-51 Stunden
-
-wenn b kleiner als
-oder gleich 3 Stunden
-
-Q1 = 0,8 wenn d gleich oder
-grösser als
-80 Prozent
-
-Q1 = 0
-
-Einschränkungen
-
-Q2 = 0
-b: Auf die maximale
-F: Bewirtschaftbarer Inhalt
-Betriebsleistung bezogenes
-der (des) Speicherbecken(s)
-(in Megawattstunden)
-Speichervermögen
-
-d =
-
-d: Winterproduktionsanteil
-in Prozent)
-
-Hilfsgrösse
-
-721.821
-
-10
-
-Q4 kommt zur Anwendung,
-wenn Q2 grösser als 0 ist,
-d. h.wenn die Anlage über
-einen Kurzzeitspeicher
-verfügt
-
-Q4: Qualitätszuschlag für
-LeistungsspitzenAbdeckung im Sommer
-
-Qualitätszuschlag
-
-Öffentliche Werke
-
-Q4 =
-
-2400 − a
-4500
-
-Berechnungsformel
-
-a =
-
-E ∗ 1000
-A
-
-a: Virtuelle Betriebsstunden
-im Sommer
-
-Hilfsgrösse
-
-A: Maximale Betriebsleistung
-ab Generator (in Megawatt)
-
-E: Mittlere
-Produktionserwartung im
-Sommerhalbjahr
-(in Mio. Kilowattstunden)
-
-Angaben des Gesuchstellers
-
-Q4 = 0
-
-wenn a gleich oder
-grösser als
-2400 Stunden
-
-Q4 = 0,4 wenn a kleiner als
-oder gleich
-600 Stunden
-
-Einschränkungen
-
-721.821
-
-Abgeltung von Einbussen bei der Wasserkraftnutzung
-
-11
-
-721.821
-
-Öffentliche Werke
-
-12
-
-721.821
+| Wenn w kleiner als oder gleich 2/3, dann gilt | wRW = 0 |
+|---|---|
+| Wenn w gleich oder grösser als 1, dann gilt | wRW = 1,0 |
+
+| Legende: |  |  |
+|---|---|---|
+| Angaben des Gesuchstellers: |  |  |
+| C | = | mittlere Produktionserwartung im Jahr (in Mio. kWh) |
+| G | = | Jahreskosten für Betrieb, Unterhalt, Amortisation, Verzinsung, Steuern, Wasserrechtsabgaben, Verwaltung und allfällige Pumpenergiebeschaffung (in Mio. Fr.) |
+| Hilfsgrössen: |  |  |
+| H | = | Preis für unqualifizierte Energie; für das Basisjahr 2000 (Januar) wurden 6 Rp/kWh festgelegt. |
+| J | = | Teuerungsfaktor (Basis des Produzentenpreisindexes der elektrischen Energie für Gewerbe, Industrie und Dienstleistungen vom Januar 2000 mit einem Index von 101,6). |
+| Berechnungsgrössen: |  |  |
+| e | = | Gestehungskosten der produzierten Energie pro kWh (in Rappen pro Kilowattstunde) |
+| f | = | Faktor für die Energiequalität |
+| Q<sub>1</sub> | = | Qualitätszuschlag für Winterproduktionsanteil |
+| Q<sub>2</sub> | = | Qualitätszuschlag für Angebotsverbesserung in Starklastzeiten |
+| Q<sub>3</sub> | = | Qualitätszuschlag für Leistungsspitzen-Abdeckung im Winter |
+| Q<sub>4</sub> | = | Qualitätszuschlag für Leistungsspitzen-Abdeckung im Sommer |
+| w | = | Wirtschaftlichkeitsquotient |
+| wRW | = | wirtschaftliche Realisierungswahrscheinlichkeit |
+
+# Berechnung der Qualitätszuschläge
+
+| Qualitätszuschlag | Berechnungsformel | Hilfsgrösse | Angaben des Gesuchstellers | Einschränkungen |  |  |
+|---|---|---|---|---|---|---|
+| Q<sub>1</sub>: | Qualitätszuschlag für Winterproduktionsanteil | [Bild] | d: Winterproduktionsanteil in Prozent) [Bild] | B: Mittlere Produktionserwartung im Winterhalbjahr (in Mio. Kilowattstunden)C: Mittlere Produktionserwartung im Jahr (in Mio. Kilowattstunden) | Q<sub>1</sub> = 0 Q<sub>1</sub> = 0,8 | wenn d kleiner als oder gleich 25 Prozent wenn d gleich oder grösser als 80 Prozent |
+| Q<sub>2</sub>: | Qualitätszuschlag für Angebotsverbesserung in Starklastzeiten | [Bild] | b: Auf die maximale Betriebsleistung bezogenes Speichervermögen [Bild] | F: Bewirtschaftbarer Inhalt der (des) Speicherbecken(s) (in Megawattstunden)A: Maximale Betriebsleistung ab Generator (in Megawatt) | Q<sub>2</sub> = 0 Q<sub>2</sub> = 0,3 | wenn b kleiner als oder gleich 3 Stunden wenn b gleich oder grösser als 51 Stunden |
+| Q<sub>3</sub>: | Qualitätszuschlag für Leistungsspitzen-Abdeckung im Winter Q3 kommt zur Anwendung, wenn Q2 grösser als 0 ist, d. h. wenn die Anlage über einen Kurzzeitspeicher verfügt | wenn c kleiner als oder gleich 800 Stunden: [Bild] wenn c grösser als 800 Stunden: [Bild] | c: Virtuelle Betriebsstunden im Winter [Bild] | B: Mittlere Produktionserwartung im Winterhalbjahr <br>(in Mio. Kilowattstunden)A: Maximale Betriebsleistung ab Generator (in Megawatt) | Q<sub>3</sub> = 0 Q3 = 0 | wenn c kleiner als oder gleich 200 Stunden wenn c gleich oder grösser als 1500 Stunden |
+| Q<sub>4</sub>: | Qualitätszuschlag für Leistungsspitzen-Abdeckung im Sommer Q4 kommt zur Anwendung, wenn Q2 grösser als 0 ist, d. h. wenn die Anlage über einen Kurzzeitspeicher verfügt | [Bild] | a: Virtuelle Betriebsstunden im Sommer [Bild] | E: Mittlere Produktionserwartung im Sommerhalbjahr (in Mio. Kilowattstunden)A: Maximale Betriebsleistung ab Generator (in Megawatt) | Q<sub>4</sub> = 0,4 Q<sub>4</sub> = 0 | wenn a kleiner als oder gleich 600 Stunden wenn a gleich oder grösser als 2400 Stunden |
+
+[^1]: SR 721.80
+[^2]: SR 451
+[^3]: SR 814.20
+[^4]: SR 451
+[^5]: Fassung gemäss Ziff. I der V vom 19. Juni 2000 (AS 2000 1753).
+[^6]: Fassung gemäss Ziff. I 10 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
+[^7]: Aufgehoben durch Ziff. I 10 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
+[^8]: Fassung gemäss Ziff. I der V vom 19. Juni 2000 (AS 2000 1753).
+[^9]: Eingefügt durch Ziff. I der V vom 19. Juni 2000 (AS 2000 1753).
+[^10]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+[^11]: Fassung gemäss Ziff. I der V vom 19. Juni 2000 (AS 2000 1753).
+[^12]: SR 814.011
+[^13]: SR 616.1
+[^14]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^15]: Fassung gemäss Ziff. IV 18 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, in Kraft seit 1. Jan. 2008 (AS 2007 4477).
+[^16]: Siehe jedoch die UeB Änd. 7.11.2007 am Ende dieses Textes.
+[^17]: SR 451
+[^18]: AS 2000 1753
+[^19]: AS 2007 5823
