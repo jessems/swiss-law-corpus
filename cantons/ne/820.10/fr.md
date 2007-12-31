@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "820.10"
 title: "Loi d'application de la loi fédérale sur l'assurance-vieillesse et survivants et de la loi fédérale sur l'assurance-invalidité"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/58024/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/58025/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10979"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ et de la loi fédérale sur l'assurance-invalidité
 
 Etat au
 er
-1 janvier 2003
+1 janvier 2008
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-vieillesse et survivants (LAVS), du 20
@@ -232,23 +232,24 @@ coordination des activités des deux organismes.
 
 Voies de droit
 
-Art. 184) 1Les décisions peuvent, dans les trente jours dès leur notification,
-faire l'objet d'une opposition auprès de la Caisse de compensation ou de
-l’office AI.
+Art. 184) 1Les décisions de la Caisse de compensation peuvent, dans les
+trente jours dès leur notification, faire l'objet d'une opposition auprès de celleci.
 2
 
-Les décisions sur opposition et celles contre lesquelles la voie de l’opposition
-n’est pas ouverte peuvent faire l'objet d'un recours, dans les trente jours dès
-leur notification, auprès du Tribunal administratif.
+Les décisions sur opposition et les décisions contre lesquelles la voie de
+l'opposition n'est pas ouverte, rendues par la Caisse de compensation, ainsi
+que les décisions rendues par l'office AI, peuvent faire l'objet d'un recours dans
+les trente jours dès leur notification auprès du Tribunal administratif; il en est
+de même pour les décisions incidentes.
 3
 
-Les articles 84 à 86 LAVS, 61 LPGA et 69 LAI, ainsi que les compétences du
-tribunal arbitral prévu à l’article 14, demeurent réservés.
+Les articles 84 et 85bis LAVS, 69 LAI, ainsi que les compétences du tribunal
+arbitral prévu à l’article 14, demeurent réservés.
 
 4)
 
 Teneur selon L du 2 septembre 2003 (FO 2003 N° 69) avec effet rétroactif au 1er janvier
-2003
+2003 et L du 7 novembre 2007 (FO 2007 N° 86)
 
 3
 
