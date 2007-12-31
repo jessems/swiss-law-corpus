@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/585"
 title: "Ordinanza dell'Assemblea federale del 4 ottobre 2002 sull'organizzazione dell'esercito (Organizzazione dell'esercito, OEs)"
 short: "OEs"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/585/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-585-20050101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/585/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-585-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’organizzazione dell’esercito
 513.1
 
 (Organizzazione dell’esercito, OEs)
-del 4 ottobre 2002 (Stato 28 dicembre 2004)
+del 4 ottobre 2002 (Stato 1° gennaio 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 93 e 149 della legge militare del 3 febbraio 19951 (LM);
@@ -28,11 +28,12 @@ Principio
 
 L’organizzazione dell’esercito deve, a tutti i livelli, conformarsi alla missione del
 medesimo.
-Art. 2
+Art. 23
 
 Composizione dell’esercito
 
-L’esercito consta dell’esercito attivo e della riserva.
+L’esercito consta dell’esercito attivo e della riserva. Nel suo insieme adempie il
+mandato assegnatogli dalla Costituzione federale4 e dalla LM.
 Art. 3
 
 Esercito attivo
@@ -62,22 +63,26 @@ persone soggette all’obbligo di prestare servizio militare.
 2 L’esercito attivo dispone di un effettivo massimo di 140 000 persone soggette
 
 all’obbligo di prestare servizio militare.
-3 La riserva dispone di un effettivo massimo di 80 000 persone. Essa è articolata in
-
-formazioni (stati maggiori o unità di truppa).
-
 RU 2003 4027
 1
 RS 510.10
 2
 FF 2002 768
+3
+Nuovo testo giusta il n. I dell’O dell’AF del del 22 giu. 2007, in vigore dal 1° gen. 2008
+(RU 2007 2971; FF 2006 5899).
+4
+RS 101
 
 1
 
 513.1
 
-Organizzazione dell'esercito
+Organizzazione dell’esercito
 
+3 La riserva dispone di un effettivo massimo di 80 000 persone. Essa è articolata in
+
+formazioni (stati maggiori o unità di truppa).
 4 L’effettivo dell’esercito non comprende le persone soggette all’obbligo di prestare
 
 servizio militare incorporate negli stati maggiori del Consiglio federale o che non
@@ -88,46 +93,66 @@ Struttura
 
 1 Nella sua struttura di base l’esercito si articola in:
 
-a.
-
-Stato maggiore di pianificazione, stato maggiore di condotta dell’esercito e
-frazioni dello stato maggiore dell’esercito;
-
+a.5 Stato maggiore del capo dell’esercito, Stato maggiore di pianificazione
+del’esercito, Stato maggiore di condotta dell’esercito e frazioni dello stato
+maggiore dell’esercito;
 b.
 
 il comando dell’istruzione superiore dei quadri;
 
-c.
+c.6
 
-organizzazioni d’istruzione delle Forze terrestri e delle Forze aeree: formazioni d’addestramento, scuole, corsi di formazione, corsi e centri di competenza;
+organizzazioni d’istruzione dell’esercito: formazioni d’addestramento, scuole, corsi di formazione, corsi, centri di competenza;
 
-d.
-
-stato maggiore d’impiego delle Forze terrestri;
-
-e.
-
-stato maggiore d’impiego delle Forze aeree;
-
+d.7 Stato maggiore delle Forze terrestri;
+e.8 Stato maggiore delle Forze aeree;
 f.
 
 base logistica dell’esercito;
 
-fbis.3 base d’aiuto alla condotta;
+fbis.9 base d’aiuto alla condotta;
+
+5
+6
+7
+8
+9
+10
+
+2
+
 g.
 
 quattro stati maggiori delle regioni territoriali;
 
-h.
+h.10
 
-le brigate:
-1. quattro brigate di fanteria,
-2. tre brigate di fanteria di montagna,
-3. due brigate blindate,
-4. una brigata logistica,
-5. una brigata d’aiuto alla condotta;
+brigate:
+1. due brigate blindate,
+2. due brigate di fanteria,
+3. due brigate di fanteria di montagna,
+4. una brigata di fanteria della riserva,
+5. una brigata di fanteria di montagna della riserva,
+6. una brigata logistica,
+7. una brigata d’aiuto alla condotta.
 
-hbis.4 la Sicurezza militare;
+Nuovo testo giusta il n. I dell’O dell’AF del del 22 giu. 2007, in vigore dal 1° gen. 2008
+(RU 2007 2971; FF 2006 5899).
+Nuovo testo giusta il n. I dell’O dell’AF del del 22 giu. 2007, in vigore dal 1° gen. 2008
+(RU 2007 2971; FF 2006 5899).
+Nuovo testo giusta il n. I dell’O dell’AF del del 22 giu. 2007, in vigore dal 1° gen. 2008
+(RU 2007 2971; FF 2006 5899).
+Nuovo testo giusta il n. I dell’O dell’AF del del 22 giu. 2007, in vigore dal 1° gen. 2008
+(RU 2007 2971; FF 2006 5899).
+Introdotta dal n. II 2 dell’O del 10 dic. 2004 (RU 2004 5257).
+Nuovo testo giusta il n. I dell’O dell’AF del del 22 giu. 2007, in vigore dal 1° gen. 2008
+(RU 2007 2971; FF 2006 5899).
+
+513.1
+
+O dell’AF
+
+hbis.11 la Sicurezza militare;
 i.
 
 i corpi di truppa: battaglioni, gruppi, comando dei granatieri, comandi
@@ -141,25 +166,16 @@ le unità di truppa: compagnie, batterie, squadriglie, colonne.
 
 truppa alle brigate o alle formazioni d’addestramento. Esso tiene conto delle affinità
 regionali.
-3 Le brigate di fanteria, di fanteria di montagna e quelle blindate sono istruite dallo
+3 Le brigate delle Forze terrestri sono istruite in collaborazione con il comando
 
-stato maggiore d’impiego delle Forze terrestri. Nel servizio d’istruzione i corpi di
-truppa possono essere assegnati agli stati maggiori delle regioni territoriali.
-4 Per l’allestimento della prontezza d’impiego e nell’impiego, le brigate, i corpi di
-truppa e le unità di truppa sono subordinati agli stati maggiori delle regioni territoriali oppure allo stato maggiore di condotta dell’esercito, agli stati maggiori
-d’impiego delle Forze terrestri e delle Forze aeree.
-3
-4
+dell’istruzione superiore dei quadri dell’esercito. Nel servizio d’istruzione i corpi di
+truppa possono essere assegnati agli stati maggiori delle regioni territoriali.12
+4 Ai fini della prontezza d’impiego e nell’impiego medesimo, i corpi di truppa e le
 
-2
-
-Introdotta dal n. II 2 dell’O del 10 dic. 2004 (RU 2004 5257).
-Introdotta dal n. III dell’O del 3 dic. 2004 (RU 2004 5047).
-
-513.1
-
-O dell'AF
-
+unità di truppa sono subordinati allo Stato maggiore di condotta dell’esercito, allo
+Stato maggiore delle Forze terrestri, agli stati maggiori delle regioni territoriali, alle
+brigate, al comando della Sicurezza militare o al comando dell’impiego delle Forze
+aeree.13
 Art. 7
 
 Armi, formazioni di professionisti e servizi ausiliari
@@ -170,6 +186,10 @@ reclute. Per i servizi ausiliari non sono organizzate scuole reclute.
 2 L’esercito comprende:
 
 a.
+
+11
+12
+13
 
 le Armi:
 1. la fanteria,
@@ -186,6 +206,18 @@ le Armi:
 12. le truppe della sicurezza militare,
 13. le truppe di difesa ABC;
 
+Introdotta dal n. III dell’O del 3 dic. 2004 (RU 2004 5047).
+Nuovo testo giusta il n. I dell’O dell’AF del del 22 giu. 2007, in vigore dal 1° gen. 2008
+(RU 2007 2971; FF 2006 5899).
+Nuovo testo giusta il n. I dell’O dell’AF del del 22 giu. 2007, in vigore dal 1° gen. 2008
+(RU 2007 2971; FF 2006 5899).
+
+3
+
+513.1
+
+Organizzazione dell’esercito
+
 b.
 
 le formazioni di professionisti:
@@ -201,7 +233,7 @@ i servizi ausiliari:
 2. il servizio informazioni militare,
 3. la giustizia militare,
 4. l’assistenza spirituale dell’esercito,
-5. il servizio dell’informazione alla truppa,
+5. ...14
 6. il servizio territoriale,
 7. il servizio di prontezza.
 
@@ -216,12 +248,6 @@ dell’esercito.
 2 Il Consiglio federale disciplina i compiti, l’organizzazione, l’istruzione e la chia-
 
 mata in servizio dei suoi stati maggiori.
-3
-
-513.1
-
-Organizzazione dell'esercito
-
 3 I membri degli stati maggiori del Consiglio federale hanno i medesimi diritti e
 
 obblighi di tutti gli altri militari.
@@ -248,6 +274,18 @@ Costituzione dei corpi di truppa e delle formazioni
 1 Il Dipartimento presta attenzione affinché i corpi di truppa e le formazioni siano
 
 costituiti, se possibile, di militari provenienti dalla medesima regione.
+
+14
+
+4
+
+Abrogato dal n. I dell’O dell’AF del del 22 giu. 2007, con effetto dal 1° gen. 2008
+(RU 2007 2971; FF 2006 5899).
+
+513.1
+
+O dell’AF
+
 2 Esso provvede affinché per le persone soggette all’obbligo di leva vi siano ade-
 
 guate possibilità di scelta tra le Armi e i servizi ausiliari.
@@ -278,46 +316,57 @@ Numero, periodicità e durata dei corsi di ripetizione
 2 I corsi di ripetizione si svolgono ogni anno e durano 19 giorni. Il Consiglio fede-
 
 rale stabilisce le eccezioni.
-Art. 13
+Art. 1315
 
-Disposizioni d’esecuzione
+Disposizioni di attuazione
 
-1 Il Consiglio federale emana le disposizioni d’esecuzione ed è incaricato dell’esecu-
+Il Consiglio federale emana le disposizioni di attuazione della presente ordinanza ed
+è incaricato dell’esecuzione.
+Art. 13a16
 
-zione della presente ordinanza. Definisce le disposizioni transitorie entro i limiti
-dell’articolo 151 LM.
+Disposizioni transitorie della modifica del 22 giugno 2007
 
-4
+Dopo l’entrata in vigore della modifica del 22 giugno 2007 della presente ordinanza,
+il Consiglio federale introduce gradualmente il nuovo ordinamento dell’esercito. Per
+un periodo transitorio massimo di cinque anni disciplina in particolare:
+a.
 
-513.1
+il passaggio delle singole formazioni di truppa nella nuova organizzazione
+dell’esercito;
 
-O dell'AF
+b.
 
-2 Sottopone all’Assemblea federale entro due anni dall’entrata in vigore della pre-
+le mutazioni e le nuove incorporazioni necessarie per il passaggio.
 
-sente ordinanza un rapporto sulle strutture di condotta e sui rapporti di subordinazione (art. 6).
 Art. 14
 
 Diritto previgente: abrogazione
 
-Il decreto federale del 3 febbraio 19955 sull’organizzazione dell’esercito è abrogato.
-Art. 15
+Il decreto federale del 3 febbraio 199517 sull’organizzazione dell’esercito è abrogato.
+15
+16
 
-Entrata in vigore
-
-Il Consiglio federale determina l’entrata in vigore.
-Data dell’entrata in vigore: 1° gennaio 20046
-
-5
-6
-
-[RU 1995 5341]
-DCF del 22 ott. 2003 (RU 2003 4031).
+Nuovo testo giusta il n. I dell’O dell’AF del del 22 giu. 2007, in vigore dal 1° gen. 2008
+(RU 2007 2971; FF 2006 5899).
+Introdotto dal n. I dell’O dell’AF del del 22 giu. 2007, in vigore dal 1° gen. 2008
+(RU 2007 2971; FF 2006 5899).
 
 5
 
 513.1
+Art. 15
+
+Organizzazione dell’esercito
+
+Entrata in vigore
+
+Il Consiglio federale determina l’entrata in vigore.
+Data dell’entrata in vigore: 1° gennaio 200418
+
+17
+18
 
 6
 
-Organizzazione dell'esercito
+[RU 1995 5341]
+DCF del 22 ott. 2003 (RU 2003 4031).
