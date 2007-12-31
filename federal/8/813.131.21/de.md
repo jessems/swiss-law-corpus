@@ -4,8 +4,8 @@ sr: "813.131.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/496"
 title: "Verordnung des EDI vom 28. Juni 2005 über die erforderliche Sachkenntnis zur Abgabe bestimmter gefährlicher Stoffe und Zubereitungen"
 lang: "de"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/496/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-496-20050801-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/496/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-496-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ besonders gefährlicher Stoffe und Zubereitungen
 
 813.131.21
 
-vom 28. Juni 2005 (Stand am 26. Juli 2005)
+vom 28. Juni 2005 (Stand am 1. Januar 2008)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf Artikel 81 der Chemikalienverordnung vom 18. Mai 20051 (ChemV),
@@ -155,15 +155,17 @@ Erlangung des Grundwissens und Prüfung
 1 Für Personen, die das erforderliche Grundwissen nicht gemäss den Artikeln 4 oder
 
 5 nachweisen können, stellt das BAG sicher, dass:
-a.
-2
 
-Kurse für die Erlangung des Grundwissens durchgeführt werden;
+2
 
 Erforderliche Sachkenntnis zur Abgabe
 besonders gefährlicher Stoffe und Zubereitungen
 
 813.131.21
+
+a.
+
+Kurse für die Erlangung des Grundwissens durchgeführt werden;
 
 b.
 
@@ -232,12 +234,7 @@ nach Anhang 3 Ziffer 5.
 2 Die Gebühren beim übrigen Vollzug dieser Verordnung bemessen sich nach der
 
 Chemikaliengebührenverordnung vom 18. Mai 20052.
-Art. 9
 
-Beschwerden
-
-Gegen Verfügungen nach dieser Verordnung kann bei der Rekurskommission für
-Chemikalien Beschwerde erhoben werden.
 2
 
 SR 813.153.1
@@ -245,9 +242,11 @@ SR 813.153.1
 3
 
 813.131.21
-Art. 10
 
 Chemikalien
+
+Art. 93
+Art. 10
 
 Übergangsbestimmungen
 
@@ -277,7 +276,12 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. August 2005 in Kraft.
 
+3
+
 4
+
+Aufgehoben durch Ziff. V 8 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
 813.131.21
 
@@ -311,8 +315,8 @@ Chemikalien erläutern.
 
 1.4
 
-Besondere Pflichten bei der Abgabe nach der ChemV, der ChemikalienRisikoreduktions-Verordnung vom 18. Mai 20053, der Biozidprodukteverordnung vom 18. Mai 20054 und der Pflanzenschutzmittelverordnung
-vom 18. Mai 20055 aufzählen.
+Besondere Pflichten bei der Abgabe nach der ChemV, der ChemikalienRisikoreduktions-Verordnung vom 18. Mai 20054, der Biozidprodukteverordnung vom 18. Mai 20055 und der Pflanzenschutzmittelverordnung
+vom 18. Mai 20056 aufzählen.
 
 1.5
 
@@ -324,7 +328,8 @@ Pflichten gegenüber den Vollzugsbehörden aufzählen.
 
 2
 
-Kennzeichnung von gefährlichen Stoffen und Zubereitungen
+Kennzeichnung von gefährlichen Stoffen und
+Zubereitungen
 
 2.1
 
@@ -339,9 +344,9 @@ interpretieren.
 
 Zusätzlichen Anforderungen an die Kennzeichnung von Pflanzenschutzmitteln und Biozidprodukten nennen und erklären.
 
-3
 4
 5
+6
 
 SR 814.81
 SR 813.12
@@ -392,7 +397,7 @@ Anhang 2
 Hinreichende Berufserfahrung
 1. Wer Grundwissen gestützt auf die Berufserfahrung in der Schweiz oder in einem
 EU- oder EFTA-Mitgliedstaat geltend macht, muss die Anforderungen erfüllen, die
-aufgestellt sind in Artikel 2 der Richtlinie 74/556/EWG des Rates vom 4. Juni 19746
+aufgestellt sind in Artikel 2 der Richtlinie 74/556/EWG des Rates vom 4. Juni 19747
 über die Einzelheiten der Übergangsmassnahmen auf dem Gebiet der Tätigkeiten
 des Handels mit und der Verteilung von Giftstoffen und der Tätigkeiten, die die
 berufliche Verwendung dieser Stoffe umfassen, einschliesslich der Vermittlertätigkeiten erfüllen.
@@ -430,10 +435,11 @@ bestätigt ist oder von einem zuständigen Berufsverband als vollwertig angesehe
 3. Eine Tätigkeit in leitender Stellung in einem Unternehmen übt aus, wer in einem
 Industriebetrieb oder Handelsunternehmen des entsprechenden Berufszweigs tätig
 war:
-6
+7
 
 ABl. L 307 vom 18.11.1974, S.1. Der Text dieser Richtlinie kann bei der Anmeldestelle
-für Chemikalien, 3003 Bern, gegen Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse www.cheminfo.ch abgerufen werden.
+für Chemikalien, 3003 Bern, gegen Verrechnung bezogen, kostenlos eingesehen oder
+unter der Internetadresse www.cheminfo.ch abgerufen werden.
 
 7
 
@@ -533,11 +539,6 @@ täuschen versuchen, von der Prüfung aus.
 1 Nach Bestehen der Prüfung wird der geprüften Person ein Zertifikat ausgestellt.
 2 Die Zertifikate müssen fälschungssicher und dauerhaft sein.
 
-12. Recht auf Einsicht
-1 Bei Nichtbestehen der Prüfung hat die geprüfte Person Anrecht, innerhalb von
-
-20 Tagen nach Eröffnung des Entscheids bei der Prüfungsstelle in die Bewertung
-Einsicht zu nehmen.
 10
 
 Erforderliche Sachkenntnis zur Abgabe
@@ -545,6 +546,11 @@ besonders gefährlicher Stoffe und Zubereitungen
 
 813.131.21
 
+12. Recht auf Einsicht
+1 Bei Nichtbestehen der Prüfung hat die geprüfte Person Anrecht, innerhalb von
+
+20 Tagen nach Eröffnung des Entscheids bei der Prüfungsstelle in die Bewertung
+Einsicht zu nehmen.
 2 Der Zeitpunkt der Einsichtnahme wird von der Prüfungsstelle festgelegt; sie hat
 
 der Verfügbarkeit der geprüften Person Rechnung zu tragen.
