@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601.60"
 title: "Arrêté concernant les relocalisations et l'aménagement des locaux des unités de l'administration cantonale"
 lang: "fr"
-version: "2006-03-08"
-source: "https://www.lexfind.ch/tolv/59000/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/59002/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11173"
 format: "pdf"
 ---
@@ -17,6 +17,9 @@ mars
 Arrêté
 concernant les relocalisations et l'aménagement
 des locaux des unités de l'administration cantonale
+
+Etat au
+1er janvier 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale
@@ -56,7 +59,7 @@ A la demande des départements, cet arrêté peut s'appliquer à d'autres entit�
 
 CHAPITRE 2
 Organisation
-Art. 3 1Il est créé une commission du logement de l'administration (ci-après:
+Art. 33) 1Il est créé une commission du logement de l'administration (ci-après:
 la commission).
 2
 
@@ -73,6 +76,8 @@ FO 2006 No 19
 RSN 151.10
 2)
 RSN 601
+3)
+Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
 
 1
 
@@ -82,7 +87,7 @@ collaborateurs-trices;
 – de la ou du chef-fe du service technique de la gérance des immeubles de
 l'Etat;
 – de la ou du responsable des télécommunications (administrateur système)
-du service du traitement de l'information.
+du service informatique de l'Entité neuchâteloise.
 4
 
 L'office d'organisation assume le secrétariat de la commission ainsi que la
@@ -157,9 +162,9 @@ générant des coûts supérieurs à 100.000 francs sont inscrites au compte des
 investissements.
 Travaux
 
-Art. 8 Les travaux sont exécutés sous la direction et la surveillance du
+Art. 84) Les travaux sont exécutés sous la direction et la surveillance du
 service des bâtiments de l'Etat, de la gérance des immeubles de l'Etat ou du
-service du traitement de l'information en collaboration avec le service
+service informatique de l'Entité neuchâteloise en collaboration avec le service
 concerné.
 
 Surfaces louées
@@ -181,7 +186,7 @@ Abrogation
 
 Art. 10 Le présent arrêté abroge l'arrêté concernant les demandes de
 location et d'ameublement des services de l'administration cantonale, du
-28 juin 20003).
+28 juin 20005).
 
 Exécution, entrée
 en vigueur et
@@ -198,8 +203,10 @@ Le présent arrêté entre immédiatement en vigueur.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-3)
+4)
+5)
 
+Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
 FO 2000 N° 50
 
 3
