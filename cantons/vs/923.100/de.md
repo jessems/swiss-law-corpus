@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "923.100"
 title: "Verordnung über die Fischerei"
 lang: "de"
-version: "2003-09-01"
-source: "https://www.lexfind.ch/tolv/96847/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/96849/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19070"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Verordnung
 über die Fischerei
 vom 16. Dezember 1998
-
+______________________________________________________________
 Der Staatsrat des Kantons Wallis
 eingesehen das Bundesgesetz über die Fischerei vom 21. Juni 1991;
 eingesehen die Artikel 32, Absatz 1 und 69 des kantonalen Fischereigesetzes
@@ -308,11 +308,11 @@ von 8 bis 17 Uhr
 2
 Im Falle der Aufhebung der Sommerzeit werden die Zeiten von April bis
 Oktober um eine Stunde vorverschoben.
-Art. 21
+Art. 213
 Vorübergehende Schutzmassnahmen
 Folgende Fischarten sind vorübergehend geschützt:
 a) die Äsche
-vom 1. März - 31. Mai;
+das ganze Jahr;
 b) der Hecht
 vom 1. April - 31. Mai;
 c) der Barsch
@@ -327,6 +327,11 @@ So beschlossen im Staatsrat zu Sitten, den 16. Dezember 1998.
 Der Präsident des Staatsrates: Serge Sierro
 Der Staatskanzler: Henri v. Roten
 Titel und Änderungen
+
+Publikation
+
+In Kraft
+
 V über die Fischerei vom 16. Dezember
 1998
 1
@@ -335,18 +340,24 @@ Art. 9, 17, 18
 2
 Änderung vom 26. November 2003: n.W.:
 Art. 6, 8-12, 17, 18
+3
+Änderung vom 5. Dezember 2007: n.W.:
+Art. 21
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
-Publikation
 GS/VS 1998, 298
 
-In Kraft
 1.1.1999
 
 GS/VS 2002, 225
 
 1.1.2003
 
-Abl. Nr. 49/2003
+GS/VS 2003, 181
+Abl. Nr. 50/2007
 
 1.9.2003
+1.1.2008
+
+923.100
+-7-

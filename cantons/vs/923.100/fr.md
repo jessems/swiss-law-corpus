@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "923.100"
 title: "Verordnung über die Fischerei"
 lang: "fr"
-version: "2003-09-01"
-source: "https://www.lexfind.ch/tolv/96847/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/96849/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19070"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Ordonnance
 sur l’exercice de la pêche
 du 16 décembre 1998
-
+______________________________________________________________
 Le Conseil d’Etat du canton du Valais
 vu la loi fédérale sur la pêche du 21 juin 1991;
 vu les articles 32, al. 1 et 69 de la loi cantonale sur la pêche du 15 novembre
@@ -288,10 +288,11 @@ de 8 h. à 17 h.
 2
 En cas de suppression de l’heure d’été, les horaires fixés pour les mois d’avril
 à octobre sont avancés d’une heure.
-Art. 21 Protection temporaire
+Art. 213
+Protection temporaire
 Les espèces suivantes sont temporairement protégées:
 a) l'ombre:
-du 1er mars au 31 mai;
+toute l’année;
 b) le brochet:
 du 1er avril au 31 mai;
 c) la perche:
@@ -312,6 +313,9 @@ art. 9, 17, 18
 2
 modification du 26 novembre 2003: n.t.:
 art. 6, 8-12, 17, 18
+3
+modification du 5 décembre 2007: n.t.: art.
+21
 a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
 
 Publication
@@ -323,10 +327,12 @@ RO/VS 1998, 271
 
 1.1.1999
 
-BO No 51/2002
+RO/VS 2002, 129
 
 1.1.2003
 
-BO No 49/2003
+RO/VS 2003, 173
+BO No 50/2007
 
 1.9.2003
+1.1.2008
