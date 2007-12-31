@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "941.112"
 title: "Verordnung über die Schlichtungsstellen für Miet- und Pachtverhältnisse"
 lang: "de"
-version: "2003-07-01"
-source: "https://www.lexfind.ch/tolv/80616/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/80617/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16317"
 format: "pdf"
 ---
@@ -34,67 +34,61 @@ sowie je eine Stellvertretung;
 3. eine Pächterin oder ein Pächter und eine Verpächterin oder ein Verpächter
 sowie je eine Stellvertretung.
 b) Wahl
-Art. 2.
+Art. 2.4
 1 Die Schlichtungsstelle wird vom neu gewählten Kreisgericht vor Beginn der
 Amtsdauer gewählt.
-2 Das Kreisgericht hört vor der Wahl der Fachleute 4 die entsprechenden
+2 Das Kreisgericht hört vor der Wahl der Fachleute 5 die entsprechenden
 Organisationen an.
 3 Das Kreisgericht teilt Wahl und Ersatzwahlen dem Kantonsgericht sowie
-dem Justiz- und Polizeidepartement mit.
+dem Sicherheits- und Justizdepartement mit.
 c) ausserordentliche Stellvertretung
 Art. 3.
 1 Die Mitglieder der Schlichtungsstelle sind ausserordentliche
 Stellvertreterinnen und Stellvertreter in den benachbarten Gerichtskreisen.
 d) Amtssitz, Sekretariat
-Art. 4.
-1
-Die Schlichtungsstelle hat ihren Amtssitz in der politischen Gemeinde im
+Art. 4.6
+1 Die Schlichtungsstelle hat ihren Amtssitz in der politischen Gemeinde im
 Gerichtskreis, in der das Sekretariat geführt wird.
-2
-Das Kreisgericht bezeichnet als Sekretariat in der Regel eine Dienststelle
+2 Das Kreisgericht bezeichnet als Sekretariat in der Regel eine Dienststelle
 einer politischen Gemeinde. Es teilt den Beschluss dem Kantonsgericht sowie
-dem Justiz- und Polizeidepartement mit.
-3 Der Staat entrichtet für das Sekretariat eine angemessene Entschädigung.
+dem Sicherheits- und Justizdepartement mit.
+3 Der Kanton entrichtet für das Sekretariat eine angemessene Entschädigung.
 Bericht über die Geschäftstätigkeit
-Art. 5.
+Art. 5.7
 1
-Die Schlichtungsstelle erstattet dem Justiz- und Polizeidepartement
+Die Schlichtungsstelle erstattet dem Sicherheits- und Justizdepartement
 zuhanden des Eidgenössischen Volkswirtschaftsdepartementes halbjährlich
 Bericht über die Geschäftstätigkeit.
 Formulare
-Art. 6.
-1 Das Justiz- und Polizeidepartement genehmigt Formulare zur Mitteilung
+Art. 6.8
+1
+Das Sicherheits- und Justizdepartement genehmigt Formulare zur Mitteilung
 von:
 a) Miet- und Pachtzinserhöhungen und anderen einseitigen
 Vertragsänderungen;
 b) Kündigungen.
-2 Die Staatskanzlei gibt den politischen Gemeinden zuhanden der
+2
+Die Staatskanzlei gibt den politischen Gemeinden zuhanden der
 Vermieterinnen und Vermieter sowie der Verpächterinnen und Verpächter die
 Formulare zum Selbstkostenpreis ab.
 Aufhebung bisherigen Rechts
+
 Art. 7.
-
 1 Die Verordnung über die Schlichtungsstellen für Miet- und
-
-Pachtverhältnisse vom 14. März 19885 wird aufgehoben.
-
+Pachtverhältnisse vom 14. März 19889 wird aufgehoben.
 Vollzugsbeginn
 Art. 8.
 1
 Diese Verordnung wird ab 1. Juli 2003 angewendet.
-Der Präsident der Regierung:
-lic. iur. Peter Schönenberger
-Der Staatssekretär:
-lic. iur. Martin Gehrer
 
-1
-2
-3
-4
-5
-
-In Vollzug ab 1. Juli 2003.
-sGS 941.1.
-SR 220.
-Art. 9 Abs. 1 GerG, sGS 941.1.
-nGS 26-68 (sGS 941.112).
+1 nGS 38-58. In Vollzug ab 1. Juli 2003. Geändert durch Abschnitt II
+Ziff. 70 des VI. Nachtrags zum GeschR vom 30. Oktober 2007, nGS 42-101
+(sGS 141.3).
+2 sGS 941.1.
+3 SR 220.
+4 Geändert durch VI. Nachtrag zum GeschR.
+5 Art. 9 Abs. 1 GerG, sGS 941.1.
+6 Geändert durch VI. Nachtrag zum GeschR.
+7 Geändert durch VI. Nachtrag zum GeschR.
+8 Geändert durch VI. Nachtrag zum GeschR.
+9 nGS 26-68 (sGS 941.112).
