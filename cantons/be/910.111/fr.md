@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "910.111"
 title: "Verordnung über Produktion und Vermarktung in der Landwirtschaft"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/101202/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/101211/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19740"
 format: "pdf"
 ---
@@ -183,59 +183,16 @@ liées aux animaux de rente; l'élevage du bétail n'est pas concerné par cette
 les frais des contrôles liés aux animaux de rente.
 3 Les contrôles doivent dans la mesure du possible être coordonnés.
 
-Art. 15a [Introduit le 27. 1. 1999]
-Encouragement de l'élevage
-1 Le canton peut aider les organisations agréées d'élevage de menu bétail, de bovins et de chevaux avec
-
-des subventions de 80 à 100 pour cent des subventions fédérales qui présupposent une subvention
-cantonale conformément à l'ordonnance fédérale du 7 décembre 1998 sur l'élevage (OE) [RS 916.310].
-2 ... [Abrogé le 19. 5. 2004]
-3 Le canton peut en outre accorder un soutien dont le total ne dépasse pas la moitié des subventions
-
-cantonales totales versées selon le 1er alinéa, aux syndicats d'élevage ainsi qu'aux sections régionales ou
-cantonales des organisations d'élevage agréées, pour des prestations de services présentant un intérêt
-particulier pour l'agriculture bernoise.
-4 ... [Abrogé le 19. 5. 2004]
-
-Art. 15b [Introduit le 28. 6. 2000]
-Encouragement de la vente du bétail issu de la région de montagne [Teneur du 19. 5. 2004]
-1 Sur demande, le canton peut accorder une subvention de 150 francs au plus par bête aux producteurs
-
-ou aux productrices sis en dehors de la région de montagne qui achètent des animaux d’élevage ou de
-rente femelles de l’espèce bovine issus de la région de montagne du canton de Berne et destinés à la
-production laitière. [Teneur du 19. 5. 2004]
-2 L’octroi des subventions au sens de l’alinéa 1 est assujetti aux conditions suivantes: [Teneur du 19. 5.
-
-2004]
-
-a
-
-les animaux doivent satisfaire aux conditions requises pour l'attribution d'un contingent
-supplémentaire conformément à l'ordonnance fédérale du 7 décembre 1998 concernant le
-contingentement de la production laitière (ordonnance sur le contingentement laitier, OCL) [RS
-916.350.101];
-
-b
-
-... [Abrogée le 19. 5. 2004]
-
-c
-
-les requérants ou les requérantes doivent gérer dans le canton de Berne une exploitation pour
-leur compte et à leurs risques et périls au sens de l’article 6 de l’ordonnance fédérale du 7
-décembre 1998 sur la terminologie agricole et la reconnaissance des formes d’exploitation
-(ordonnance sur la terminologie agricole, OTerm) [RS 910.91]. [Teneur du 19. 5. 2004]
-
-3 ... [Abrogé le 19. 5. 2004]
-
+Art. 15a
+... [Abrogé le 22. 8. 2007]
+Art. 15b
+... [Abrogé le 22. 8. 2007]
 Art. 16 [Teneur du 19. 5. 2004]
-Encouragement des marchés de bétail officiellement surveillés
+Subventions à l’encouragement de la commercialisation [Teneur du 22. 8. 2007]
+1 Les producteurs et les productrices de bétail de boucherie des espèces bovine, ovine et caprine ou
 
-1. Subventions à l’encouragement de la commercialisation
-1 Les producteurs et les productrices de bétail de boucherie des espèces bovine et ovine ou d’animaux
-
-destinés à l’engraissement donnant droit à subvention peuvent recevoir des subventions sous forme de
-subventions de base ou de subventions de transport.
+d’animaux destinés à l’engraissement donnant droit à subvention peuvent recevoir des subventions sous
+forme de subventions de base ou de subventions de transport. [Teneur du 22. 8. 2007]
 2 Ces subventions ne sont versées que pour les animaux
 
 a
@@ -247,8 +204,8 @@ lettre b OBB, ou
 
 b
 
-qui ont été abattus dans un abattoir agréé par l’OAN et situé dans un secteur de la région de
-montagne au sens de l’article 8, alinéa 2 OBB dont ils étaient issus.
+qui proviennent de la zone de montagne ou de la zone des collines, ont été abattus dans un
+abattoir agréé par l’OAN et ont été directement commercialisés. [Teneur du 22. 8. 2007]
 
 3 Les animaux doivent en outre
 
@@ -262,16 +219,21 @@ b
 
 avoir été détenus au moins trois mois avant la vente.
 
-4 La subvention de base se monte à 120 francs par tête au plus. La subvention de transport se monte à
+4 En ce qui concerne les moutons et les chèvres, les subventions au sens de l’alinéa 1 ne sont en outre
 
-50 francs par tête au plus.
-5 Après avoir consulté des organisations cantonales représentatives de producteurs ou de branches telles
+allouées que si quatre animaux au moins sont commercialisés par année et par exploitation. [Teneur du
+22. 8. 2007]
+5 La subvention de base se monte à 120 francs par tête au plus. La subvention de transport se monte à
 
-que l’Organisation agricole bernoise et des régions limitrophes (LOBAG), l’OAN édicte des directives sur
+50 francs par tête au plus. [Ancien alinéa 4]
+6 Après avoir consulté des organisations cantonales représentatives de producteurs ou de branches,
+
+l’OAN édicte des directives internes à l’administration sur [Alinéa 6 selon teneur du 22. 8. 2007]
+
 a
 
 la détermination de la subvention de base selon la catégorie d’animaux, la zone du cadastre de
-production, l’âge et la qualité des animaux,
+production, la forme de production, l’âge et la qualité des animaux,
 
 b
 
@@ -280,14 +242,14 @@ provenance de l’animal et la place de marché agréée,
 
 c
 
-la détermination des subventions aux frais d’exploitation au sens de l’article 17, alinéa 2,
+la détermination des subventions aux frais d’exploitation au sens de l’article 17, alinéas 2 et 4,
 
 d
 
 les procès-verbaux officiels d’admission ou de décompte.
 
 Art. 17 [Teneur du 19. 5. 2004]
-2. Subventions aux frais d’exploitation
+Subventions aux frais d’exploitation [Teneur du 22. 8. 2007]
 1 Des subventions peuvent être allouées aux organismes responsables de places de marché agréées au
 
 sens de l’article 6, alinéa 2 OBB [RS 916.341].
@@ -311,30 +273,59 @@ pour les marchés de moutons, à trois francs par mouton au plus.
 au tiers des dépenses à prendre en compte - à des foires et des marchés de bétail d’élevage ou de rente
 organisés dans le canton de Berne et d’importance régionale ou suprarégionale, lorsqu’ils contribuent à
 encourager la vente de bétail.
-4 L’OAN peut au besoin conclure avec des organisations représentatives de producteurs ou de branches
+4 Une subvention aux frais d’exploitation liés à l’organisation d’expositions d’animaux peut être allouée
+
+aux organisations locales reconnues; la subvention s’élève à cinq francs au plus par animal exposé.
+[Teneur du 22. 8. 2007]
+5 L’OAN peut au besoin conclure avec des organisations représentatives de producteurs ou de branches
 
 telles que la LOBAG ou PROVIANDE des contrats de prestations pour l’organisation de marchés sur des
 places de marché publiques locales agréées au sens de l’article 6, alinéa 2 OBB [RS 916.341] ainsi que
 pour la prise en charge de services d’intérêt public. Les frais de prestations qui ont déjà été compensés
-par d’autres sources ne sont pas indemnisés.
+par d’autres sources ne sont pas indemnisés. [Ancien alinéa 4]
+Art. 17a [Introduit le 22. 8. 2007]
+Subventions au dressage
+1 Une subvention de 300 francs au plus par animal peut être allouée pour le dressage de jeunes chevaux
+
+suisses.
+2 Les subventions sont versées sur la base du nombre de jours de dressage ou d’un examen de
+
+dressage.
+3 Après avoir consulté la Fédération bernoise d’élevage chevalin, l’OAN édicte des directives internes à
+
+l’administration sur
+a
+
+la détermination de la subvention au dressage;
+
+b
+
+les exigences auxquelles doivent satisfaire le dressage et les examens;
+
+c
+
+les demandes de subvention et les décomptes.
+
 Art. 18 [Teneur du 19. 5. 2004]
 Exécution
 1 L’exécution incombe à l’OAN, pour autant qu’elle n’est pas confiée à des tiers au moyen de contrats de
 
 prestations.
+2 Les demandes de subventions au sens de l’article 16, alinéa 2, lettre a doivent être présentées le jour
 
-2 Les demandes de subventions au sens des articles 15a et 17, alinéa 3 doivent être présentées à l’OAN
+du marché au bureau chargé des décomptes de la place de marché. [Teneur du 22. 8. 2007]
+3 Les demandes de subventions au sens de l’article 16, alinéa 2, lettre b doivent être présentées à l’OAN
 
-30 jours au plus tard avant le début de l’année de la subvention ou le début de la manifestation. Les
-demandes au sens de l’article 17, alinéa 3 doivent contenir un budget ainsi qu’un décompte détaillé faisant
-état des dépenses.
-3 Les demandes de subvention au sens des articles 15b et 16, alinéa 2, lettre b doivent être présentées à
+au plus tard 30 jours après le jour de l’abattage pour les animaux de l’espèce bovine et au plus tard un an
+après l’abattage pour les animaux des espèces ovine et caprine; l’OAN peut écourter le délai d’un an pour
+certaines catégories d’animaux. [Teneur du 22. 8. 2007]
 
-l’OAN 60 jours au plus tard après l’expiration du délai de garde selon l’article 11, alinéa 1, lettre b OCL ou
-30 jours au plus tard après le jour de l’abattage.
-4 Les demandes de subvention au sens des articles 16, alinéa 2, lettre a et 17, alinéas 1 et 2 doivent être
+4 Les demandes de subventions au sens de l’article 17, alinéas 3 et 4 doivent être présentées à l’OAN au
 
-présentées le jour du marché au bureau chargé des décomptes de la place de marché.
+plus tard 30 jours avant le début de l’année de subvention ou le début de la manifestation. Les demandes
+au sens de l’article 17, alinéa 3 doivent contenir un budget faisant état des dépenses. [Teneur du 22. 8.
+2007]
+
 5. Production végétale, paiements directs complémentaires
 Art. 19
 Subventions fédérales
@@ -386,11 +377,11 @@ Art. 22
 2. Limitation
 Les aides financières accordées sur la base de l'article 21 ne doivent pas dépasser la somme totale de
 500 000 francs par année.
-
 Art. 23 [Teneur du 19. 5. 2004]
 Commission spécialisée des cultures fruitières [Teneur du 19. 5. 2004]
 L’OAN désigne une commission spécialisée des cultures fruitières de sept membres au plus en tant
 qu’organe consultatif.
+
 5. Paiements directs et contributions écologiques [Introduit le 12. 9. 2001]
 Art. 23a
 ... [Abrogé le 19. 5. 2004]
@@ -449,10 +440,10 @@ aux résiliations ultérieures, sauf disposition contraire des statuts.
 2 L'OAN [Teneur du 19. 5. 2004] contrôle à la demande de la direction ou d'un membre de la caisse
 
 d'assurance la comptabilité des caisses régies par le droit public.
-
 Art. 28
 Abrogation d'actes législatifs
 Les actes législatifs suivants sont abrogés:
+
 1. ordonnance du 17 novembre 1993 instituant le versement de paiements directs dans
 l'agriculture,
 2. règlement du 23 avril 1954 sur la Station cantonale d'arboriculture,
@@ -498,10 +489,10 @@ ECO, OO ECO); en vigueur dès le 1. 5. 2003
 ROB 03–97; O sur la mise en uvre des mesures découlant de l'Examen stratégique des prestations
 publiques dans les domaines de compétence de la Direction de l'économie publique; en vigueur dès le 1.
 1. 2004
-
 19.5.2004 O
 ROB 04–41; en vigueur dès le 1. 8. 2004
 25.10.2006 O
+
 ROB 06–117; en vigueur dès le 1. 1. 2007
 Dispositions transitoires
 1. D’ici à la fin de l’année 2009, la part du canton selon l’article 6a, alinéa 2 pourra atteindre jusqu’à
@@ -514,3 +505,5 @@ organisations succédant au SICL mandatées par la Confédération.
 seront transmises, en vue de la consultation pour la production et la transformation laitières, aux
 organisations succédant au SICL mandatées par l’économie laitière. Les intéressés doivent avoir
 l’opportunité d’exiger la destruction des données les concernant avant le transfert.
+22.8.2007 O
+ROB 07–83; en vigueur dès le 1. 1. 2008
