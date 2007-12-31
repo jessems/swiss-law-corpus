@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538"
 title: "Verordnung vom 30. November 1992 über den Wald (Waldverordnung, WaV)"
 short: "WaV"
 lang: "de"
-version: "2006-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538/20061001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2538_2538_2538-20061001-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2538_2538_2538-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 921.01
 
 (Waldverordnung, WaV)
-vom 30. November 1992 (Stand am 26. September 2006)
+vom 30. November 1992 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 49 des Waldgesetzes vom 4. Oktober 19911 (WaG)
@@ -373,6 +373,8 @@ Forstwesen
 3 Die Kantone berücksichtigen die Grundlagen bei allen raumwirksamen Tätigkei-
 
 ten, insbesondere in der Richt- und Nutzungsplanung.
+4 Sie stellen die Grundlagen dem Bundesamt auf Verlangen zur Verfügung.15
+
 Art. 16
 
 Frühwarndienste
@@ -384,6 +386,9 @@ dazugehörigen Messstellen und Informationssysteme.
 2 Bei der Errichtung und beim Betrieb der Frühwarndienste berücksichtigen sie die
 
 von den Fachstellen des Bundes durchgeführten Arbeiten und aufgestellten technischen Richtlinien.
+3 Sie sorgen dafür, dass die Daten der Messstellen und Informationssysteme dem
+
+Bundesamt auf Verlangen zur Verfügung gestellt werden.16
 Art. 17
 
 Sicherung von Gefahrengebieten
@@ -425,6 +430,21 @@ Massnahmen zu kombinieren.
 die Interessen der Bewirtschaftung des Waldes, des Natur- und Landschaftsschutzes,
 des Wasserbaus, der Landwirtschaft und der Raumplanung.
 
+15
+
+16
+
+6
+
+Eingefügt durch Ziff. I 21 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
+1. Jan. 2008 (AS 2007 5823).
+Eingefügt durch Ziff. I 21 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
+1. Jan. 2008 (AS 2007 5823).
+
+921.01
+
+Waldverordnung
+
 4. Kapitel: Pflege und Nutzung des Waldes
 1. Abschnitt: Bewirtschaftung des Waldes
 Art. 18
@@ -435,13 +455,6 @@ Forstliche Planung
 1 Die Kantone erlassen Vorschriften für die Planung der Waldbewirtschaftung. Darin
 
 halten sie insbesondere fest:
-
-6
-
-921.01
-
-Waldverordnung
-
 a.
 
 die Planarten und deren Inhalt;
@@ -524,18 +537,17 @@ b.
 
 die Holznutzung und -bringung.
 
-4 Massnahmen der minimalen Pflege zur Erhaltung der Schutzfunktion sind Pflege-
-
-eingriffe, die sich auf die nachhaltige Sicherung der Stabilität des Bestandes
-beschränken; anfallendes Holz wird an Ort und Stelle verbaut oder bleibt liegen,
-sofern davon keine Gefährdung ausgeht.
-
 7
 
 921.01
 
 Forstwesen
 
+4 Massnahmen der minimalen Pflege zur Erhaltung der Schutzfunktion sind Pflege-
+
+eingriffe, die sich auf die nachhaltige Sicherung der Stabilität des Bestandes
+beschränken; anfallendes Holz wird an Ort und Stelle verbaut oder bleibt liegen,
+sofern davon keine Gefährdung ausgeht.
 Art. 20
 
 Kahlschlag
@@ -590,27 +602,27 @@ Ein- und Ausfuhr
 desamtes.
 2 Die Bewilligung wird erteilt, wenn:
 
-8
-
 a.
+
+8
 
 das forstliche Vermehrungsgut sich zum Anbau eignet und die Herkunft
 durch ein amtliches Zeugnis bestätigt ist; oder
-
-b.
-
-die Importeurin oder der Importeur schriftlich erklärt, dass das Vermehrungsgut ausschliesslich ausserhalb des Waldes Verwendung findet.
 
 921.01
 
 Waldverordnung
 
+b.
+
+die Importeurin oder der Importeur schriftlich erklärt, dass das Vermehrungsgut ausschliesslich ausserhalb des Waldes Verwendung findet.
+
 2bis Für die Bewilligung der Einfuhr von gentechnisch verändertem forstlichem
-Vermehrungsgut ist die Freisetzungsverordnung vom 25. August 199915 anwendbar;
-dabei sind auch die Vorgaben dieser Verordnung zu berücksichtigen.16
+Vermehrungsgut ist die Freisetzungsverordnung vom 25. August 199917 anwendbar;
+dabei sind auch die Vorgaben dieser Verordnung zu berücksichtigen.18
 3 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunika-
 
-tion17 (Departement) erlässt Vorschriften über das Ausstellen von Ausfuhrdokumenten für forstliches Vermehrungsgut.
+tion19 (Departement) erlässt Vorschriften über das Ausstellen von Ausfuhrdokumenten für forstliches Vermehrungsgut.
 Art. 23
 
 Betriebsführung
@@ -636,16 +648,16 @@ dieses Abschnittes.
 eingeführt und verwendet werden darf, dessen Eignung und Herkunft nicht nachgewiesen sind.
 
 3. Abschnitt: Verwendung umweltgefährdender Stoffe
-Art. 2518
+Art. 2520
 Die ausnahmsweise Verwendung von umweltgefährdenden Stoffen im Wald richtet
-sich nach der Chemikalien-Risikoreduktions-Verordnung vom 18. Mai 200519.
+sich nach der Chemikalien-Risikoreduktions-Verordnung vom 18. Mai 200521.
 
-15
-16
 17
 18
-
 19
+20
+
+21
 
 SR 814.911
 Eingefügt durch Art. 51 Ziff. 3 der Pflanzenschutzverordnung vom 28. Febr. 2001,
@@ -663,7 +675,7 @@ SR 814.81
 
 Forstwesen
 
-Art. 26-2720
+Art. 26-2722
 
 4. Abschnitt: Verhütung und Behebung von Waldschäden
 Art. 28
@@ -702,16 +714,16 @@ a.
 
 das Aufrüsten und wenn nötig die Bringung geschädigter Bäume;
 
-b.21 das Entrinden oder das Behandeln von Holz, von dem eine besondere Gefahr
+b.23 das Entrinden oder das Behandeln von Holz, von dem eine besondere Gefahr
 der Ausbreitung von Schädlingen oder Krankheiten ausgeht, mit Pflanzenschutzmitteln im Sinne der Pflanzenschutzmittelverordnung vom 18. Mai
-200522 am Schlagort, wenn es ausnahmsweise nicht auf geeignete Plätze
+200524 am Schlagort, wenn es ausnahmsweise nicht auf geeignete Plätze
 geführt werden kann;
 
-20
-
-21
-
 22
+
+23
+
+24
 
 10
 
@@ -745,7 +757,7 @@ Koordination, Information und Beratung
 1 Das
 
 Bundesamt koordiniert die Massnahmen der Kantone zur Verhütung und
-Behebung von Waldschäden in Schutzwäldern und bei Waldkatastrophen.23
+Behebung von Waldschäden in Schutzwäldern und bei Waldkatastrophen.25
 
 2 Die Eidgenössische Forschungsanstalt für Wald, Schnee und Landschaft (WSL)
 
@@ -768,7 +780,7 @@ sie berät die kantonalen Forstdienste in Forstschutzfragen.
 4 Ausserdem
 
 gelten die Bestimmungen der Pflanzenschutzverordnung vom
-28. Februar 200124.25
+28. Februar 200126.27
 
 5. Abschnitt: Wildschäden
 (Art. 27 Abs. 2)
@@ -794,9 +806,9 @@ Forstingenieurinnen und Forstingenieure
 auf der Grundausbildung für Forstingenieurinnen und Forstingenieure aufbauen und
 zu neuen Abschlüssen führen (Weiterbildung).
 
-23
-24
 25
+26
+27
 
 Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 3447).
@@ -815,7 +827,7 @@ Forstwesen
 Organisationen, Institutionen und Berufsverbänden für die Aufrechterhaltung der im
 Studium erworbenen Kenntnisse und Fähigkeiten sowie für die Einführung von
 theoretischen und praktischen Neuerungen (Fortbildung).
-Art. 3326
+Art. 3328
 
 Forstpersonal
 (Art. 29 Abs. 4 und 51 Abs. 2)
@@ -835,7 +847,7 @@ berufsorientierte Weiterbildung des Forstpersonals.
 2 Vor dem Erlass beziehungsweise der Genehmigung von Vorschriften im Bereich
 
 der forstlichen Ausbildung nach den Artikeln 19 Absatz 1, 28 Absatz 2 und 29
-Absatz 3 des Berufsbildungsgesetzes vom 13. Dezember 200227 (BBG) wird das
+Absatz 3 des Berufsbildungsgesetzes vom 13. Dezember 200229 (BBG) wird das
 Bundesamt angehört.
 Art. 34
 
@@ -858,8 +870,8 @@ Reglement.
 
 Koordinations- und Dokumentationsstelle.
 
-26
-27
+28
+29
 
 12
 
@@ -880,7 +892,7 @@ Voraussetzungen
 
 Als Leiterin oder Leiter eines Kreisforstamtes oder eines anderen höheren Amtes im
 Forstdienst von Bund und Kantonen kann gewählt werden, wer sich ausweist über:
-a.28 den Besitz eines Diploms einer schweizerischen Hochschule im forstlichen
+a.30 den Besitz eines Diploms einer schweizerischen Hochschule im forstlichen
 Bereich oder eines als gleichwertig anerkannten ausländischen Diploms;
 b.
 Art. 37
@@ -911,32 +923,31 @@ die Ausbildung und die Aufgaben der Lehrkräfte.
 
 und sorgen für eine angemessene Entschädigung der Praktikantinnen und Praktikanten.
 
-6. Kapitel: Finanzhilfen (ohne Investitionskredite) und Abgeltungen
-1. Abschnitt: Allgemeine Bestimmungen
+6. Kapitel:31 Finanzhilfen (ohne Investitionskredite) und Abgeltungen
+1. Abschnitt: Allgemeine Bestimmung
+(Art. 35)
+
 Art. 38
 
 Allgemeine Voraussetzung der Bundeshilfe
 (Art. 35 Abs. 2)
 
-1 Abgeltungen und Finanzhilfen des Bundes werden nur ausgerichtet, wenn sich der
+Finanzhilfen und Abgeltungen des Bundes werden nur gewährt, wenn:
 
-Kanton daran beteiligt.
-2 Die Beteiligung des Kantons ist jedoch nicht Voraussetzung für die Ausrichtung
-
-von Finanzhilfen an:
-
-28
+30
+31
 
 a.
 
-befristete Massnahmen für Werbung und Absatzförderung, welche die Waldund die Holzwirtschaft bei aussergewöhnlichem Holzanfall gemeinsam
-durchführen;
+die Massnahmen der forstlichen Planung entsprechen;
 
 b.
 
-die Schaffung von Lehrmitteln für das Forstpersonal;
+die Massnahmen notwendig und zweckmässig sind;
 
 Fassung gemäss Ziff. I der V vom 13. Sept. 2006 (AS 2006 3865).
+Fassung gemäss Ziff. I 21 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
+1. Jan. 2008 (AS 2007 5823).
 
 13
 
@@ -946,321 +957,161 @@ Forstwesen
 
 c.
 
-Vereinigungen von gesamtschweizerischer Bedeutung;
+die Massnahmen den technischen, wirtschaftlichen und ökologischen Anforderungen genügen;
 
 d.
 
-die Forschung und Entwicklung.
+die übrigen Voraussetzungen des Bundesrechts erfüllt sind;
 
-Art. 39
+e.
 
-Besondere Voraussetzungen
-(Art. 35 Abs. 2)
+die Koordination mit den öffentlichen Interessen aus anderen Sachbereichen
+sichergestellt ist;
 
-1 Bundesbeiträge werden nur ausgerichtet, wenn:
-
-a.
-
-die Massnahmen der forstlichen Planung entsprechen, notwendig und
-zweckmässig sind, den technischen, wirtschaftlichen und ökologischen
-Anforderungen genügen und die übrigen Voraussetzungen des Bundesrechts
-und des kantonalen Rechts erfüllen;
-
-b.
+f.
 
 der weitere Unterhalt gesichert ist.
 
-2 Abgeltungen werden nur geleistet, wenn die Massnahmen vom Kanton angeordnet
+2. Abschnitt: Massnahmen
+Art. 39
 
-wurden und das Bundesamt vorgängig einer Beteiligung des Bundes zugestimmt hat.
-3 Das Bundesamt erlässt Richtlinien über die technische, wirtschaftliche und ökolo-
+Schutz vor Naturereignissen
+(Art. 36)
 
-gischen Anforderungen an Projekte und Massnahmen.29
-Art. 40
+1 Abgeltungen an Massnahmen ohne besonderen Aufwand und die Erstellung von
 
-Bemessung der Beiträge
-(Art. 35)
-
-1 Der Bundesbeitrag bemisst sich nach der Finanzkraft des Kantons und nach dessen
-
-Beitrag. Er wird nach den Tabellen 1 und 2 des Anhangs ermittelt.
-2 Die Kantone stufen ihre Beiträge ab. Sie berücksichtigen dabei insbesondere:
-
+Gefahrengrundlagen werden global gewährt. Die Höhe der globalen Abgeltungen
+wird zwischen dem Bundesamt und dem betroffenen Kanton ausgehandelt und
+richtet sich nach:
 a.
 
-die regionalen Besonderheiten;
+dem Gefahren- und Schadenpotenzial;
 
 b.
 
-besondere Schwierigkeiten, die Massnahmen durchzuführen;
+dem Umfang und der Qualität der Massnahmen sowie von deren Planung.
+
+2 Abgeltungen an aufwendige Projekte, deren Kosten mehr als eine Million Franken
+
+betragen, werden einzeln gewährt. Der Beitrag an die Kosten der Massnahmen
+beträgt zwischen 35 und 45 Prozent und richtet sich nach:
+a.
+
+dem Gefahren- und Schadenpotenzial;
+
+b.
+
+der Umsetzung einer umfassenden Risikobetrachtung;
 
 c.
 
-die wirtschaftliche Leistungsfähigkeit der Empfängerin oder des Empfängers
-des Beitrags;
+dem Umfang und der Qualität der Massnahmen sowie von deren Planung.
 
-d.
+3 Wird ein Kanton durch ausserordentliche Schutzmassnahmen, namentlich nach
 
-das Gewicht des öffentlichen Interesses an der Massnahme.
+Unwetterschäden, erheblich belastet, so kann der Beitrag nach Absatz 2 ausnahmsweise auf höchstens 65 Prozent der Kosten der Massnahmen erhöht werden.
+4 Keine Abgeltungen werden gewährt an:
 
-3 Der tiefste Beitragssatz des Kantons darf nicht höher sein als 60 Prozent des für
+a.
 
-den Kanton geltenden Referenzwertes.
-Art. 41
+Massnahmen, die zum Schutz von Neubauten und -anlagen in erheblich
+gefährdeten Gebieten erforderlich sind;
 
-Anerkannte Kosten
+b.
 
-1 Das Departement bestimmt in einer Verordnung, welche Kosten für die Berech-
+Massnahmen zum Schutz touristischer Bauten und Anlagen, wie Seilbahnen,
+Skilifte, Skipisten oder Wanderwege, die sich ausserhalb des Siedlungsgebietes befinden.
 
-nung der Finanzhilfen und Abgeltungen berücksichtigt werden.
-2 Die Gesamtkosten waldbaulicher Massnahmen nach den Artikeln 17 Absatz 1
+Art. 40
 
-Buchstabe a, 19 und 29 umfassen:
+Schutzwald
+(Art. 37)
 
-29
+1 Die Höhe der globalen Abgeltungen an Massnahmen, die für die Erfüllung der
+
+Funktion des Schutzwaldes notwendig sind, richtet sich nach:
 
 14
 
-Fassung gemäss Ziff. I 27 der V vom 26. Juni 1996 über die Neuzuordnung von
-Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996
-(AS 1996 2243).
+a.
+
+dem Gefahren- und Schadenpotenzial;
+
+b.
+
+der Anzahl Hektaren des zu pflegenden Schutzwaldes;
 
 921.01
 
 Waldverordnung
-
-a.
-
-die direkt anfallenden Kosten (direkte Kosten);
-
-b.
-
-die buchhalterisch umzulagernden Kosten oder bei Kleinbetrieben und privaten Waldeigentümern ohne Buchhaltung einen prozentualen Pauschalzuschlag zu den direkten Kosten (umgelagerte Kosten).
-
-2. Abschnitt: Massnahmen
-Art. 42
-
-Schutz vor Naturereignissen
-(Art. 36 Bst. a und b)
-
-1 Massnahmen zur Sicherung von Gefahrengebieten nach Artikel 17 Absatz 1 wer-
-
-den nach Tabelle 1 des Anhangs abgegolten. Die Abgeltung wird zugesichert, wenn:
-a.
-
-aus einem Gefahrenkataster, einer Gefahrenkarte oder einer Gefahrenzone
-hervorgeht, dass im betreffenden Gebiet Menschen oder erhebliche Sachwerte gefährdet sind;
-
-b.
-
-ein vom Kanton genehmigtes Projekt mit Kostenvoranschlag und Finanzierungsausweis vorliegt.
-
-2 Von den waldbaulichen Massnahmen nach Artikel 17 Absatz 1 Buchstabe a wird
-
-nur die Schaffung von Wald oder die entsprechende Jungwaldpflege auf Hängen
-berücksichtigt, von denen eine direkte Lawinen-, Rutsch-, Erosions-, Übermurungsoder Steinschlaggefahr für Menschen oder erhebliche Sachwerte ausgeht (Wald mit
-besonderer Schutzfunktion).
-3 Die Abgeltung an die Erstellung von Galerien zum Schutz von nichtforstlichen
-
-Verkehrsanlagen richtet sich unter den Voraussetzungen von Absatz 1 nach Tabelle 2 des Anhangs.
-4 Keine Abgeltung wird geleistet an:
-
-a.
-
-Massnahmen zum Schutz von Bauten und Anlagen, die in ausgeschiedenen
-Gefahrenzonen oder bekannten Gefahrengebieten erstellt wurden, ohne
-zwingend an diesen Standort gebunden zu sein;
-
-b.
-
-Massnahmen zum Schutz von touristischen Anlagen wie Bahnen, Skilifte,
-Skipisten und Loipen.
-
-Art. 43
-
-Gefahrenkarten, Messstellen, Frühwarndienste
-(Art. 36 Bst. c)
-
-1 Die Erstellung von Gefahrenkatastern und Gefahrenkarten, die Einrichtung und der
-
-Betrieb von Messstellen sowie der Aufbau von Frühwarnsystemen wird nach Tabelle 1 des Anhangs abgegolten.
-2 Der Kanton sorgt dafür, dass die Gefahrenkataster und -karten sowie die Daten der
-
-Messstellen und Informationssysteme dem Bundesamt auf Verlangen zur Verfügung
-gestellt werden.
-
-15
-
-921.01
-
-Forstwesen
-
-Art. 44
-
-Verhütung von Waldschäden
-(Art. 37 Bst. a)
-
-1 Massnahmen zur Verhütung von ausserordentlichen Waldschäden nach Artikel 28
-
-Buchstaben a–c, die der Erhaltung von Schutzwäldern dienen, werden nach Tabelle 2 des Anhangs abgegolten.30
-2 Die Abgeltung an die Erstellung dauerhafter technischer Anlagen zur Feuerverhü-
-
-tung wird zugesichert, wenn ein vom Kanton genehmigtes Projekt mit Kostenvoranschlag und Finanzierungsausweis vorliegt.
-3 Die Bundesbeiträge werden dem Kanton gestützt auf die jährlich ausgewiesenen
-
-Kosten ausgerichtet.
-Art. 45
-
-Behebung von Waldschäden und Zwangsnutzungen
-(Art. 37 Bst. b)
-
-1 Die Behebung von flächenhaft auftretenden Waldschäden nach Artikel 29 und die
-
-damit verbundenen Zwangsnutzungen, die der Erhaltung von Schutzwäldern dienen,
-werden nach Tabelle 2 des Anhangs abgegolten.31
-2 Die Abgeltung wird nach den Gesamtkosten (Art. 41 Abs. 2) berechnet. Ein markt-
-
-gerechter Holzpreis ist davon abzuziehen.
-Art. 4632
-
-Erarbeitung forstlicher Planungsgrundlagen
-(Art. 38 Abs. 2 Bst. a)
-
-An die Erarbeitung der kantonalen und regionalen forstlichen Planung aufgrund
-genehmigter kantonaler Vorschriften wird Finanzhilfe nach Tabelle 2 des Anhangs
-geleistet.
-Art. 47
-
-Waldbauliche Massnahmen
-(Art. 38 Abs. 1 und 2 Bst. b)
-
-1 An die waldbaulichen Pflege-, Durchforstungs- und Verjüngungsmassnahmen nach
-
-den Artikeln 17 Absatz 1 Buchstabe a und 19 werden Finanzhilfen und Abgeltungen
-geleistet, wenn:
-a.33 die Massnahmen für eine Dauer von fünf Jahren mit Kostenvoranschlag und
-Finanzierungsausweis zusammengefasst und umgrenzt sind;
-b.
-
-30
-31
-32
-33
-
-16
-
-ein marktgerechter Holzpreis sowie Leistungen Dritter die Gesamtkosten
-(Art. 41 Abs. 2) der Massnahmen nicht decken.
-
-Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 3447).
-Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 3447).
-Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 3447).
-Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 3447).
-
-921.01
-
-Waldverordnung
-
-2 An befristete waldbauliche Massnahmen nach Artikel 19 Absätze 2 und 3 wird
-
-Finanzhilfe nach Tabelle 2 des Anhangs geleistet. Die Finanzhilfe setzt voraus, dass:
-a.
-
-die Empfängerin oder der Empfänger sich zu einer Beteiligung an Selbsthilfemassnahmen der Wald- und Holzwirtschaft verpflichtet hat;
-
-b.
-
-die Massnahmen nach Artikel 19 Absatz 3 wegen des Schutzes der biologischen Vielfalt besonders aufwändig sind.34
-
-3 Abgeltung nach Tabelle 1 des Anhangs wird geleistet:
-
-a.35 an Massnahmen der minimalen Pflege nach Artikel 19 Absatz 4, die zur
-Erhaltung und Förderung der Stabilität von Schutzwäldern erforderlich sind;
-b.
-
-an waldbauliche Massnahmen nach den Artikeln 17 Absatz 1 Buchstabe a
-und 19 Absätze 2 und 3, die zur Erhaltung von Wald mit besonderer Schutzfunktion (Art. 42 Abs. 2) erforderlich sind.
-
-4 An Erschliessungen wird nur Finanzhilfe nach Artikel 48 geleistet.
-
-Art. 48
-
-Erschliessungsanlagen, Verbesserung der
-Bewirtschaftungsbedingungen
-(Art. 38 Abs. 2 Bst. d, dbis und e)36
-
-1 An die folgenden Massnahmen wird Finanzhilfe nach Tabelle 2 geleistet:
-
-a.37 die Erstellung von ortsfesten Erschliessungsanlagen und Holzlagermöglichkeiten der Waldwirtschaft für Wälder mit besonderer Schutzfunktion;
-abis.38 die Beschaffung von mobilen Erschliessungsanlagen, die Anpassung von
-Erschliessungsanlagen an zeitgemässe Holzernteverfahren und die Wiederinstandstellung dieser Anlagen;
-b.
-
-die Erstellung von Werkhöfen;
 
 c.
 
-die Verbesserung der Eigentumsstruktur, die Schaffung von Bewirtschaftungsgemeinschaften sowie andere Massnahmen zur Verbesserung der
-Bewirtschaftungsbedingungen;
+dem Umfang und der Planung der für die Schutzwaldpflege erforderlichen
+Infrastruktur;
 
 d.
 
-die Regelung des Weidganges.
+der Qualität der Leistungserbringung.
 
-2 Die Finanzhilfe setzt voraus, dass sich die Empfängerin oder der Empfänger zu
+2 Sie wird zwischen dem Bundesamt und dem betroffenen Kanton ausgehandelt.
 
-einer Beteiligung an Selbsthilfemassnahmen der Wald- und Holzwirtschaft verpflichtet hat.
+Art. 41
 
-34
-35
-36
-37
-38
+Biologische Vielfalt des Waldes
+(Art. 38 Abs. 1 Bst. a–d)
 
-Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 3447).
-Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 3447).
-Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 3447).
-Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 3447).
-Eingefügt durch Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 3447).
+1 Die Höhe der globalen Finanzhilfen an Massnahmen, die zur Erhaltung und Ver-
 
-17
+besserung der biologischen Vielfalt des Waldes beitragen, richtet sich nach:
+a.
 
-921.01
+der Anzahl Hektaren der auszuscheidenden und zu pflegenden Waldreservate;
 
-Forstwesen
+b.
 
-3 Die Finanzhilfe wird zugesichert, wenn ein vom Kanton genehmigtes Projekt mit
+der Anzahl Hektaren des zu pflegenden Jungwaldes;
 
-Kostenvoranschlag und Finanzierungsausweis vorliegt.
-Art. 49
+c.
 
-Waldreservate
-(Art. 38 Abs. 3)
+der Anzahl Hektaren der zu pflegenden Lebensräume, insbesondere der
+Waldränder, die der Vernetzung dienen;
 
-1 An Massnahmen zum Schutz und Unterhalt von Waldreservaten, die durch Nut-
+d.
 
-zungsplanung und Vertrag dauernd gesichert sind, wird Finanzhilfe nach Tabelle 2
-des Anhangs geleistet.
-2 Für waldbauliche Massnahmen gelten die Bestimmungen von Artikel 47 Absatz 2.
+dem Umfang und der Qualität der Massnahmen zur Förderung von Tier- und
+Pflanzenarten, die für die biologische Vielfalt prioritär zu erhalten sind;
 
-Art. 50
+e.
+
+der Anzahl Hektaren der auszuscheidenden Fläche mit hohen Anteilen an
+Alt- und Totholz ausserhalb von Waldreservaten;
+
+f.
+
+der Anzahl Hektaren der zu pflegenden Kulturformen der Waldbewirtschaftung wie Wytweiden, Mittel- und Niederwälder sowie Selven;
+
+g.
+
+der Qualität der Leistungserbringung.
+
+2 Sie wird zwischen dem Bundesamt und dem betroffenen Kanton ausgehandelt.
+3 Die Finanzhilfen dürfen nur gewährt werden, wenn der Schutz der ökologischen
+
+Flächen nach Absatz 1 Buchstaben a und c–f vertraglich oder auf andere geeignete
+Weise gesichert ist.
+4 Die Finanzhilfen für die Jungwaldpflege dürfen nur gewährt werden, wenn die
+
+Massnahmen dem naturnahen Waldbau Rechnung tragen.
+Art. 42
 
 Gewinnung von forstlichem Vermehrungsgut
-(Art. 38 Abs. 2 Bst. c)
+(Art. 38 Abs. 1 Bst. e)
 
-1 An die Gewinnung von forstlichem Vermehrungsgut und an die Erhaltung der
+1 An die Gewinnung von forstlichem Vermehrungsgut gewährt der Bund Finanz-
 
-genetischen Vielfalt wird Finanzhilfe nach Tabelle 2 des Anhangs geleistet.
-2 Die Finanzhilfe wird geleistet an:
+hilfen im Einzelfall von 30 bis 50 Prozent der Kosten der Massnahmen.
+2 Die Finanzhilfe wird gewährt an:
 
 a.
 
@@ -1274,198 +1125,278 @@ Gewinnung und Verarbeitung von Saatgut dienen;
 c.
 
 den Betrieb von Samenplantagen und Saatgutvermittlungsstellen, die der
-Versorgung mit kontrolliertem Saatgut dienen;
+Versorgung mit kontrolliertem Saatgut dienen.
 
-d.
+15
 
-die besondere Bewirtschaftung von Genreservaten, die in der forstlichen Planung als solche bezeichnet und Teil des Konzepts des Bundes zur Erhaltung
-der genetischen Vielfalt forstlicher Pflanzen sind.
+921.01
+
+Forstwesen
 
 3 Sie
 
 wird zugesichert, wenn ein vom Kanton genehmigtes Bauprojekt oder
 Betriebskonzept mit Kostenvoranschlag und Finanzierungsausweis vorliegt.
-Art. 51
+Art. 43
+
+Waldwirtschaft
+(Art. 38a)
+
+1 Die Höhe der globalen Finanzhilfen an Massnahmen, welche die Wirtschaftlichkeit
+der Waldbewirtschaftung verbessern, richtet sich:
+
+a.
+
+für überbetriebliche Planungsgrundlagen: nach der Grösse der kantonalen
+Waldfläche;
+
+b.
+
+für die Verbesserung der Bewirtschaftungsbedingungen der Betriebe der
+Waldwirtschaft: nach dem Ausmass der im Rahmen einer Kooperation oder
+einer Zusammenlegung von Betrieben geplanten gemeinsamen Holznutzung
+und -vermittlung;
+
+c.
+
+für die Lagerung von Holz bei aussergewöhnlichem Holzanfall: nach der
+Holzmenge, die der Markt vorübergehend nicht aufnehmen kann;
+
+d.
+
+nach der Qualität der Leistungserbringung.
+
+2 Sie wird zwischen dem Bundesamt und dem betroffenen Kanton ausgehandelt.
+3 Globale Finanzhilfen für die Verbesserung der Bewirtschaftungsbedingungen der
+
+Betriebe der Waldwirtschaft werden nur gewährt, wenn:
+a.
+
+eine Kooperation oder eine Zusammenlegung von Betrieben vorliegt, die auf
+Dauer ausgerichtet ist;
+
+b.
+
+eine wirtschaftlich bedeutende Holzmenge gemeinsam genutzt bzw. vermittelt wird; und
+
+c.
+
+eine kaufmännische Buchführung erfolgt.
+
+Art. 44
 
 Förderung der Ausbildung
 (Art. 39)
 
 1 An die Ausbildung der Lehrkräfte für das forstliche Praktikum nach Artikel 37 und
 
-an deren Entschädigung sowie an die praktikumsbegleitenden Kurse wird Finanzhilfe nach Tabelle 2 des Anhangs geleistet.
-2 ...39
-3 Als Ausgleich für die berufsspezifischen Kosten der ortsgebundenen praktischen
+an deren Entschädigung sowie an die praktikumsbegleitenden Kurse gewährt der
+Bund Finanzhilfen im Einzelfall bis zu 50 Prozent der anerkannten Kosten.
+2 Als Ausgleich für die berufsspezifischen Kosten der ortsgebundenen praktischen
 
-Ausbildung des Forstpersonals leistet der Bund eine Finanzhilfe in Form einer
-Pauschale von 10 Prozent der Ausbildungskosten der Försterschulen und Kurse.40
-4 An die Schaffung von Lehrmitteln für das Forstpersonal leistet der Bund Finanz-
+Ausbildung des Forstpersonals gewährt der Bund Finanzhilfen im Einzelfall in Form
+einer Pauschale von 10 Prozent der Ausbildungskosten der Försterschulen und der
+Kurse.
+3 An die Schaffung von Lehrmitteln für das Forstpersonal gewährt der Bund Finanz-
 
-hilfe bis zu 50 Prozent der anerkannten Kosten.
-39
-40
+hilfen im Einzelfall bis zu 50 Prozent der anerkannten Kosten.
+4 An die Durchführung von Kursen, das Kursmaterial und den Einsatz von mobilen
 
-18
+Ausbildungseinheiten für die Ausbildung der Waldarbeiterinnen und Waldarbeiter
+gewährt der Bund Finanzhilfen im Einzelfall bis zu 50 Prozent der anerkannten
+Kosten.
 
-Aufgehoben durch Anhang Ziff. II 2 der Berufsbildungsverordnung vom 19. Nov. 2003,
-mit Wirkung seit 1. Jan. 2004 (SR 412.101).
-Fassung gemäss Anhang Ziff. II 2 der Berufsbildungsverordnung vom 19. Nov. 2003,
-in Kraft seit 1. Jan. 2004 (SR 412.101).
+16
 
 921.01
 
 Waldverordnung
 
-5 An die Durchführung von Kursen, das Kursmaterial und den Einsatz von mobilen
-
-Ausbildungseinheiten für die Ausbildung der Waldarbeiterinnen und Waldarbeiter
-leistet der Bund Finanzhilfe nach Tabelle 2 des Anhangs.
-Art. 52
+Art. 45
 
 Forschung und Entwicklung
 (Art. 31)
 
 1 Der Bund kann an Forschungs- und Entwicklungsprojekte, die er nicht selbst in
 
-Auftrag gibt, Finanzhilfen im Umfang von höchstens 50 Prozent der Projektkosten
-leisten.
+Auftrag gibt, Finanzhilfen im Einzelfall im Umfang von höchstens 50 Prozent der
+Projektkosten gewähren.
 2 Er kann an Einrichtungen zur Förderung und Koordination der Forschung und Ent-
 
-wicklung Finanzhilfen bis zum Umfang der von Dritten aufgebrachten Mittel leisten,
-sofern ihm ein angemessenes Mitspracherecht in diesen Einrichtungen eingeräumt
-wird.
+wicklung Finanzhilfen im Einzelfall bis zum Umfang der von Dritten aufgebrachten
+Mittel gewähren, sofern ihm ein angemessenes Mitspracherecht in diesen Einrichtungen eingeräumt wird.
 
-3. Abschnitt: Verfahren
-Art. 53
+3. Abschnitt:
+Verfahren bei der Gewährung globaler Abgeltungen oder Finanzhilfen
+Art. 46
 
-Gesuche
-(Art. 35)
+Gesuch
 
-1 Gesuche um Finanzhilfen ohne Kantonsbeteiligung (Art. 38 Abs. 2) sind dem
+1 Der Kanton reicht das Gesuch um globale Abgeltungen oder Finanzhilfen beim
 
-Bundesamt, alle andern Gesuche dem Kanton einzureichen.
-2 Der Kanton prüft die Gesuchsunterlagen, die Anspruchsberechtigung und die Aus-
+Bundesamt ein.
+2 Das Gesuch enthält Angaben über:
 
-schöpfung der übrigen Finanzierungsmöglichkeiten.
-3 Er leitet die Gesuche unter Vorbehalt von Artikel 59 Absatz 4 mit einem begrün-
+a.
 
-deten Antrag, den bereits vorliegenden kantonalen Bewilligungen und dem kantonalen Beitragsbeschluss an das Bundesamt weiter.
-Art. 54
+die zu erreichenden Programmziele;
 
-Festlegung und Ausrichtung der Bundesbeiträge
+b.
 
-1 Finanzhilfen und Abgeltungen werden nach Aufwand festgelegt.
-2 Bestimmen die Kantone für die Bemessung der Kosten Pauschalansätze, so sind
+die zur Zielerreichung voraussichtlich notwendigen Massnahmen und deren
+Durchführung;
 
-diese, sofern sie vom Bundesamt genehmigt sind, auch für die Festlegung der Bundesbeiträge verbindlich.
-3 Grundlage für die Ausrichtung von Finanzhilfen oder Abgeltungen mit Kantons-
+c.
 
-beteiligung ist eine vom Kanton genehmigte Abrechnung.
-4 Würde der Gesamtbeitrag von Bund und Kanton die anerkannten Kosten überstei-
+die Wirksamkeit der Massnahmen.
 
-gen, so wird der Bundesanteil entsprechend gekürzt.
-5 Bundesbeiträge unter 10 Prozent der anerkannten Kosten werden nicht ausgerich-
+3 Bei
 
-tet.
+Massnahmen mit kantonsübergreifender Wirkung stellen die Kantone die
+Koordination der Gesuche mit den betroffenen Kantonen sicher.
+Art. 47
 
-19
+Programmvereinbarung
+
+1 Das Bundesamt schliesst die Programmvereinbarung mit der zuständigen kantona-
+
+len Behörde ab.
+2 Gegenstand der Programmvereinbarung sind insbesondere:
+
+a.
+
+die gemeinsam zu erreichenden strategischen Programmziele;
+
+b.
+
+die Leistung des Kantons;
+
+c.
+
+die Beitragsleistung des Bundes;
+
+d.
+
+das Controlling.
+
+3 Die Dauer der Programmvereinbarung beträgt höchstens vier Jahre.
+4 Das Bundesamt erlässt Richtlinien über das Vorgehen bei Programmvereinbarun-
+
+gen sowie über die Angaben und Unterlagen zu den Gegenständen der Programmvereinbarung.
+
+17
 
 921.01
 
 Forstwesen
 
-Art. 5541
+Art. 48
 
-Kompetenz zur Beitragsbewilligung
+Auszahlung
 
-Abgeltungen und Finanzhilfen werden im Einzelfall zugesprochen und ausbezahlt:
+Globale Abgeltungen oder Finanzhilfen werden in Tranchen ausbezahlt.
+Art. 49
+
+Berichterstattung und Kontrolle
+
+1 Der Kanton erstattet dem Bundesamt jährlich Bericht über die Verwendung der
+
+globalen Beiträge.
+2 Das Bundesamt kontrolliert stichprobenweise:
+
 a.
 
-bis zu 3 Millionen Franken vom Bundesamt;
+die Ausführung einzelner Massnahmen gemäss den Programmzielen;
 
 b.
 
-über 3 Millionen Franken vom Bundesamt im Einvernehmen mit der Eidgenössischen Finanzverwaltung.
+die Verwendung der ausgerichteten Beiträge.
 
-Art. 56
+Art. 50
 
-Aufgaben der Kantone
-(Art. 35 Abs. 2)
+Mangelhafte Erfüllung und Zweckentfremdung
 
-1 Die Kantone sorgen dafür, dass die Massnahmen, an die sie Beiträge leisten, wirt-
+1 Das Bundesamt hält die Tranchenzahlungen während der Programmdauer ganz
 
-schaftlich, fachkundig, umweltschonend und entsprechend den Subventionsbestimmungen durchgeführt werden.
-2 Sie stellen fest, in welchem Umfang die Massnahmen durchgeführt worden sind
+oder teilweise zurück, wenn der Kanton:
+a.
 
-und kontrollieren und genehmigen die Abrechnungen.
-3 Sie sorgen dafür, dass sämtliche Belege und Abrechnungsunterlagen während der
+seiner Berichterstattungspflicht (Art. 49 Abs. 1) nicht nachkommt;
 
-Projektausführung und den fünf auf die Schlussabrechnung folgenden Jahren von
-den Bundesbehörden eingesehen werden können.
-Art. 57
+b.
 
-Kontrolle durch den Bund
-(Art. 35)
+eine erhebliche Störung seiner Leistung schuldhaft verursacht.
 
-Das Bundesamt kontrolliert stichprobenweise die Ausführung der Massnahmen und
-die Verwendung der ausgerichteten Bundesmittel.
-Art. 58
+2 Stellt sich nach der Programmdauer heraus, dass die Leistung mangelhaft ist, so
 
-Mangelhafte Erfüllung oder Nichterfüllung von Aufgaben;
-Zweckentfremdung
-(Art. 35)
+verlangt das Bundesamt vom Kanton Nachbesserung; es setzt ihm dafür eine angemessene Frist.
+3 Werden Anlagen oder Einrichtungen, an die Finanzhilfen oder Abgeltungen geleis-
 
-1 Bei Finanzhilfen richten sich die Folgen einer mangelhaften Erfüllung oder Nicht-
+tet wurden, ihrem Zweck entfremdet, so kann das Bundesamt vom Kanton verlangen, dass er innerhalb einer angemessenen Frist die Unterlassung oder Rückgängigmachung der Zweckentfremdung erwirkt.
+4 Werden die Mängel nicht behoben oder wird die Zweckentfremdung nicht unter-
 
-erfüllung von Aufgaben oder einer Zweckentfremdung durch die Empfängerin oder
-den Empfänger nach dem Subventionsgesetz vom 5. Oktober 199042.
-2 Werden
+lassen oder nicht rückgängig gemacht, so richtet sich die Rückforderung nach den
+Artikeln 28 und 29 des Subventionsgesetzes vom 5. Oktober 199032 (SuG).
 
-Massnahmen, an die Abgeltung geleistet wird, nicht oder mangelhaft
-durchgeführt, so kann das Bundesamt unter Ansetzung einer Frist vom Kanton deren
-fachgerechte Durchführung verlangen.
+4. Abschnitt:
+Verfahren bei der Gewährung von Abgeltungen oder Finanzhilfen
+im Einzelfall
+Art. 51
 
-3 Werden Anlagen oder Einrichtungen, an die Abgeltung geleistet wurde, ihrem
+Gesuche
 
-Zweck entfremdet, so kann das Bundesamt von Kanton verlangen, dass er die Unterlassung oder Rückgängigmachung der Zweckentfremdung verfügt.
-4 Die Rückforderung des Abgeltungsbetrages richtet sich nach den für die Finanzhil-
+1 Gesuche um Abgeltungen oder Finanzhilfen im Einzelfall ohne Kantonsbeteiligung
 
-fen geltenden Bestimmungen.
+sind dem Bundesamt, alle andern Gesuche dem Kanton einzureichen.
+2 Der Kanton prüft die bei ihm eingereichten Gesuche und leitet sie mit einem be-
 
-41
+gründeten Antrag, den bereits vorliegenden kantonalen Bewilligungen und dem
+kantonalen Beitragsbeschluss an das Bundesamt weiter.
+3 Das Bundesamt erlässt Richtlinien über die Angaben und Unterlagen zum Gesuch.
 
-42
+32
 
-20
+18
 
-Fassung gemäss Ziff. I 27 der V vom 26. Juni 1996 über die Neuzuordnung von
-Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996
-(AS 1996 2243).
 SR 616.1
 
 921.01
 
 Waldverordnung
 
-Art. 59
+Art. 52
 
-Besondere Bestimmungen für die Festlegung und Ausrichtung
-globaler Bundesbeiträge an die Kantone
+Gewährung und Auszahlung der Beiträge
 
-1 Die Kantone melden dem Bundesamt jährlich die geplanten Massnahmen nach den
-Artikeln 43, 46 und 49 und den voraussichtlichen Finanzbedarf.
-2 Das Bundesamt legt nach Anhören der Kantone fest, wie die Mittel auf die Kanto-
+1 Das Bundesamt legt die Höhe der Abgeltung oder der Finanzhilfe mittels Verfü-
 
-ne aufgeteilt werden. Es berücksichtigt dabei insbesondere die Fläche, die Standortverhältnisse und die Bedeutung des Waldes, eingetretene Naturereignisse von regionaler und überregionaler Bedeutung, raumplanerische Grundlagen und die Finanzkraft des Kantons.
-3 Es sichert jedem Kanton jährlich die auf ihn entfallen Mittel in Form einer Verfü-
+gung fest oder schliesst dazu mit dem Beitragsempfänger einen Vertrag ab.
+2 Es richtet die Beiträge nach Fortschritt der Massnahmen aus.
 
-gung zu.
-4 Gegenüber Dritten verfügen die Kantone gleichzeitig mit ihrem Beitrag den Bun-
+Art. 53
 
-desbeitrag.
-5 Die Kantone melden dem Bundesamt jährlich die Massnahmen, die im laufenden
+Mangelhafte Erfüllung und Zweckentfremdung
 
-Jahr abgeschlossen werden oder sich in Ausführung befinden, und berichten über die
-Verwendung der Mittel und ihre Beteiligung an den Kosten der Massnahmen.
+1 Erfüllt der Empfänger von zugesicherten Abgeltungen oder Finanzhilfen die Mass-
+
+nahmen trotz Mahnung nicht oder mangelhaft, so werden die Abgeltungen oder
+Finanzhilfen nicht ausbezahlt oder gekürzt.
+2 Sind Abgeltungen oder Finanzhilfen ausbezahlt worden und erfüllt der Empfänger
+
+trotz Mahnung die Massnahmen nicht oder mangelhaft, so richtet sich die Rückforderung nach Artikel 28 SuG33.
+3 Werden Anlagen oder Einrichtungen, an die Abgeltungen oder Finanzhilfen geleis-
+
+tet wurden, ihrem Zweck entfremdet, so kann das Bundesamt vom Kanton verlangen, dass er innerhalb einer angemessenen Frist die Unterlassung oder Rückgängigmachung der Zweckentfremdung erwirkt.
+4 Wird die Zweckentfremdung nicht unterlassen oder nicht rückgängig gemacht, so
+
+richtet sich die Rückforderung nach Artikel 29 SuG.
+Art. 54
+
+Berichterstattung und Kontrolle
+
+Für die Berichterstattung und die Kontrolle gilt Artikel 49 sinngemäss.
+Art. 55–59
+Aufgehoben
 
 7. Kapitel: Investitionskredite
 Art. 60
@@ -1489,29 +1420,26 @@ teller tragbar sein.
 3 Die Gesuchstellerin oder der Gesuchsteller hat die eigenen finanziellen Möglich-
 
 keiten auszuschöpfen und von Dritten erhältliche Beiträge geltend zu machen.
+
+33
+
+SR 616.1
+
+19
+
+921.01
+
+Forstwesen
+
 4 Investitionskredite
 
 dürfen nicht mit Krediten nach dem Bundesgesetz vom
-23. März 196243 über Investitionskredite und Betriebshilfen in der Landwirtschaft
-oder nach dem Bundesgesetz vom 28. Juni 197444 über Investitionshilfe für Berggebiete kumuliert werden.
+23. März 196234 über Investitionskredite und Betriebshilfen in der Landwirtschaft
+oder nach dem Bundesgesetz vom 28. Juni 197435 über Investitionshilfe für Berggebiete kumuliert werden.
 5 Für ihre eigenen Investitionen erhalten die Kantone keine Kredite.
-6 Die Artikel 39 Absatz 3 und 41 Absatz 1 sind anwendbar.
+6 ...36
 
-43
-44
-
-[AS 1962 1273, 1972 2699, 1977 2249 Ziff. I 961, 1991 362 Ziff. II 52 857
-Anhang Ziff. 27, 1992 288 Anhang Ziff. 47 2104. AS 1998 3033 Anhang Bst. f]]
-[AS 1975 392, 1980 1798, 1985 387, 1991 857 Anhang Ziff. 24, 1992 288
-Anhang Ziff. 43. AS 1997 2995 Art. 25]. Siehe heute das BG vom 21. März 1997
-(SR 901.1).
-
-21
-
-921.01
 Art. 61
-
-Forstwesen
 
 Bundeskredite
 
@@ -1521,9 +1449,8 @@ globale Darlehen. Diese sind unverzinslich und auf 20 Jahre befristet.
 2 Der Kanton meldet dem Bundesamt jährlich seinen voraussichtlichen Darlehens-
 
 bedarf für das kommende Jahr.
-3 Die Aufteilung der verfügbaren Mittel auf die Kantone richtet sich nach dem
+3 Die Aufteilung der verfügbaren Mittel richtet sich nach dem Bedarf.37
 
-Bedarf und nach Artikel 59.
 Art. 62
 
 Gesuche
@@ -1556,13 +1483,33 @@ Höhe und Verzinsung
 
 a.
 
+34
+35
+
+36
+
+37
+
+20
+
 als Baukredite bis zu 80 Prozent der Baukosten;
 
-b.
+[AS 1962 1273, 1972 2699, 1977 2249 Ziff. I 961, 1991 362 Ziff. II 52 857
+Anhang Ziff. 27, 1992 288 Anhang Ziff. 47 2104. AS 1998 3033 Anhang Bst. f]]
+[AS 1975 392, 1980 1798, 1985 387, 1991 857 Anhang Ziff. 24, 1992 288
+Anhang Ziff. 43. AS 1997 2995 Art. 25]. Siehe heute das BG vom 21. März 1997
+(SR 901.1).
+Aufgehoben durch Ziff. I 21 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit
+1. Jan. 2008 (AS 2007 5823).
+Fassung gemäss Ziff. I 21 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan.
+2008 (AS 2007 5823).
 
-zur Finanzierung der Restkosten von Massnahmen nach den Artikeln 42, 43,
-47 Absatz 3 und 48;
+921.01
 
+Waldverordnung
+
+b.38 zur Finanzierung der Restkosten von Massnahmen gemäss den Artikeln 39,
+40 und 43;
 c.
 
 zur Anschaffung forstlicher Fahrzeuge, Maschinen und Geräte bis zu 80 Prozent der Kosten;
@@ -1586,13 +1533,6 @@ Dauer, Rückzahlung, Rückforderung
 2 Die Rückzahlungsraten sind nach der Art der Massnahme und nach den wirt-
 
 schaftlichen Möglichkeiten der Kreditnehmerin oder des Kreditnehmers festzulegen.
-
-22
-
-921.01
-
-Waldverordnung
-
 3 Die Rückzahlung beginnt:
 
 a.
@@ -1610,10 +1550,7 @@ für die übrigen Investitionen in dem auf die Auszahlung folgenden Kalenderjahr
 Kreditnehmerin oder der Kreditnehmer kann den Kredit ohne Kündigung
 jederzeit ganz oder teilweise zurückzahlen.
 
-5 Eine vorzeitige Rückforderung richtet sich nach Artikel 58. Der Kanton kann das
-
-Darlehen zudem kündigen, wenn sich die finanzielle Lage der Kreditnehmerin oder
-des Kreditnehmers so verbessert hat, dass die Rückzahlung zumutbar ist. Die Kündigungsfrist beträgt drei Monate.
+5 ...39
 6 Zur Rückzahlung fällige Kredite oder Rückzahlungsraten, die ausstehen, sind zu
 
 5 Prozent zu verzinsen.
@@ -1628,11 +1565,26 @@ Vollzug durch den Bund
 1 Das Departement wird zur selbständigen Erledigung der Geschäfte aus dem Voll-
 
 zug des WaG ermächtigt.
+38
+
+39
+
+Fassung gemäss Ziff. I 21 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan.
+2008 (AS 2007 5823).
+Aufgehoben durch Ziff. I 21 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit
+1. Jan. 2008 (AS 2007 5823).
+
+21
+
+921.01
+
+Forstwesen
+
 2 Wenden
 
 Bundesbehörden andere Bundesgesetze oder völkerrechtliche Vereinbarungen oder Beschlüsse an, die Gegenstände dieser Verordnung betreffen, so vollziehen sie dabei auch diese Verordnung. Für die Mitwirkung des Bundesamtes und
 der Kantone gilt Artikel 49 Absatz 2 WaG; gesetzliche Geheimhaltungspflichten
-bleiben vorbehalten.45
+bleiben vorbehalten.40
 
 Art. 66
 
@@ -1642,21 +1594,7 @@ Vollzug durch die Kantone
 1 Die Kantone erlassen die Ausführungsbestimmungen zum WaG und zu dieser Ver-
 
 ordnung innert fünf Jahren nach Inkrafttreten des Gesetzes.
-2 Sie teilen dem Bundesamt Verfügungen und Entscheide über Rodungen mit.46
-
-45
-46
-
-Eingefügt durch Ziff. II 17 der V vom 2. Febr. 2000 zum BG über die Koordination und
-Vereinfachung von Entscheidverfahren (AS 2000 703).
-Eingefügt durch Ziff. II 17 der V vom 2. Febr. 2000 zum BG über die Koordination und
-Vereinfachung von Entscheidverfahren (AS 2000 703).
-
-23
-
-921.01
-
-Forstwesen
+2 Sie teilen dem Bundesamt Verfügungen und Entscheide über Rodungen mit.41
 
 2. Abschnitt: Aufhebung und Änderung bisherigen Rechts
 Art. 67
@@ -1664,58 +1602,47 @@ Art. 67
 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
+
+40
+41
+42
+43
+44
+45
+46
+47
+
+22
+
 a.
 
-die Verordnung vom 1. Oktober 196547 betreffend die eidgenössische Oberaufsicht über die Forstpolizei;
+die Verordnung vom 1. Oktober 196542 betreffend die eidgenössische Oberaufsicht über die Forstpolizei;
 
 b.
 
-die Verordnung vom 23. Mai 197348 über die Wählbarkeit höherer Forstbeamter;
+die Verordnung vom 23. Mai 197343 über die Wählbarkeit höherer Forstbeamter;
 
 c.
 
-die Verordnung vom 28. November 198849 über ausserordentliche Massnahmen zur Walderhaltung;
+die Verordnung vom 28. November 198844 über ausserordentliche Massnahmen zur Walderhaltung;
 
 d.
 
-die Artikel 2–5 der Verordnung vom 16. Oktober 195650 über den forstlichen Pflanzenschutz;
+die Artikel 2–5 der Verordnung vom 16. Oktober 195645 über den forstlichen Pflanzenschutz;
 
 e.
 
-den Bundesratsbeschluss vom 16. Oktober 195651 betreffend Herkunft und
+den Bundesratsbeschluss vom 16. Oktober 195646 betreffend Herkunft und
 Verwendung von forstlichem Saatgut und Forstpflanzen;
 
 f.
 
-die Verordnung vom 22. Juni 197052 über Investitionskredite für die Forstwirtschaft im Berggebiet.
+die Verordnung vom 22. Juni 197047 über Investitionskredite für die Forstwirtschaft im Berggebiet.
 
-Art. 68
-
-Änderung bisherigen Rechts
-
-1. Die Delegationsverordnung vom 28. März 199053 wird wie folgt geändert:
-Art. 5 Bst. A
-Aufgehoben
-2. Die Mitteilungsverordnung vom 1. November 198954 wird wie folgt geändert:
-Art. 3 Ziff. 24
-...
-3. Die Verordnung vom 19. Oktober 198855 über die Umweltverträglichkeitsprüfung
-wird wie folgt geändert:
-Art. 21 Abs. 1 Bst. a
-...
-47
-48
-49
-50
-51
-52
-53
-
-54
-55
-
-24
-
+Eingefügt durch Ziff. II 17 der V vom 2. Febr. 2000 zum BG über die Koordination und
+Vereinfachung von Entscheidverfahren (AS 2000 703).
+Eingefügt durch Ziff. II 17 der V vom 2. Febr. 2000 zum BG über die Koordination und
+Vereinfachung von Entscheidverfahren (AS 2000 703).
 [AS 1965 861, 1971 1192, 1977 2273 Ziff. I 18.1, 1985 670 Ziff. I 3 685 Ziff. I 6 2022]
 [AS 1973 964, 1987 608 Art. 16 Abs. 1 Bst. e]
 [AS 1988 2057, 1990 874]
@@ -1723,17 +1650,26 @@ Art. 21 Abs. 1 Bst. a
 1989 1124 Art. 2 Ziff. 2, 1992 1749 Ziff. II 4. AS 1993 104 Art. 42 Bst. a]
 [AS 1956 1227, 1959 1628, 1975 402 Ziff. I 15, 1987 2531]
 [AS 1970 765, 1978 1819]
-[AS 1990 606, 1996 2239, 1998 660, 1999 913 2179 Art. 17 Abs. 3, 2000 243 Anhang
-Ziff. 4 291 Anhang Ziff. II 3 1239 Art. 12 Ziff. 2 1837 Art. 19 Ziff. 2. AS 2001 267
-Art. 32 Bst. c]
-[AS 1989 2328, 1990 574 Art. 5 Abs. 2, 1992 23 Art. 16, 1993 2045 Art. 9]
-SR 814.011. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-
-Waldverordnung
 
 921.01
 
-4. Die Stoffverordnung vom 9. Juni 198656 wird wie folgt geändert:
+Waldverordnung
+
+Art. 68
+
+Änderung bisherigen Rechts
+
+1. Die Delegationsverordnung vom 28. März 199048 wird wie folgt geändert:
+Art. 5 Bst. A
+Aufgehoben
+2. Die Mitteilungsverordnung vom 1. November 198949 wird wie folgt geändert:
+Art. 3 Ziff. 24
+...
+3. Die Verordnung vom 19. Oktober 198850 über die Umweltverträglichkeitsprüfung
+wird wie folgt geändert:
+Art. 21 Abs. 1 Bst. a
+...
+4. Die Stoffverordnung vom 9. Juni 198651 wird wie folgt geändert:
 Anhang 4.3, Ziff. 3, Abs. 3
 ...
 Anhang 4.5, Ziff. 33, Abs. 3
@@ -1746,147 +1682,52 @@ Art. 69
 1. Januar 1993 in Kraft.
 2 Die Artikel 60–64 und 67 Buchstabe f treten am 1. Januar 1994 in Kraft.
 
-Schlussbestimmung der Änderung vom 2. Februar 200057
-Rodungsgesuche für Werke in kantonaler Zuständigkeit, die am 1. Januar 2000 hängig sind, werden nach altem Recht beurteilt.
+48
 
-56
+49
+50
+51
 
-57
-
+[AS 1990 606, 1996 2239, 1998 660, 1999 913 2179 Art. 17 Abs. 3, 2000 243 Anhang
+Ziff. 4 291 Anhang Ziff. II 3 1239 Art. 12 Ziff. 2 1837 Art. 19 Ziff. 2. AS 2001 267
+Art. 32 Bst. c]
+[AS 1989 2328, 1990 574 Art. 5 Abs. 2, 1992 23 Art. 16, 1993 2045 Art. 9]
+SR 814.011. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 [AS 1986 1254, 1988 911, 1989 270 1214 2420, 1991 1981 2106, 1992 1749, 1994 678,
 1995 1491 Art. 440 Ziff. 2 4425 Anhang 1 Ziff. II 14 5505, 1997 697, 1998 2009 2863
 Anhang 5 Ziff. 3, 1999 39 1362 2045 Anhang 2 Ziff. 3, 2000 703 Ziff. II 9 1949 Art. 22
 Abs. 2, 2001 522 Anhang Ziff. 2 1758 3294 Ziff. II 6, 2003 940 1345 5421 Ziff. II 2,
 2004 3209 4037 Ziff. I 7. AS 2005 2695 Ziff. I 1]
-AS 2000 703
 
-25
+23
 
 921.01
 
 Forstwesen
 
-Anhang
+Schlussbestimmung der Änderung vom 2. Februar 200052
+Rodungsgesuche für Werke in kantonaler Zuständigkeit, die am 1. Januar 2000 hängig sind, werden nach altem Recht beurteilt.
 
-Abstufung der Abgeltung bis zu 70 Prozent
-der Massnahmekosten nach der Finanzkraft der Kantone
-Tabelle 1
-Finanzkraft
+52
 
-stark
->120
+24
 
-mittel
-120 ... Index
+AS 2000 703
 
-Bund
+Waldverordnung
 
-Kanton
+921.01
+Anhang53
 
-Referenzwert 30 %
+53
 
-50 %
+Aufgehoben durch Ziff. I 21 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit
+1. Jan. 2008 (AS 2007 5823).
 
-60 % – Wert
+25
 
-30 %
-
-18 %
-
-... 60
-
-Referenzwert =
-120 - Index Kt
-UR +
-× (OR–UR)
-60
-
-schwach
-<60
-Bund
-
-Kanton
-
-70 %
-
-10 %
-
-42 %
-
-6%
-
-UR = Referenzwert Bund bei Finanzkraft 120
-OR = Referenzwert Bund bei Finanzkraft 60
-
-Abstufung der Finanzhilfe und Abgeltung bis zu 50 Prozent
-der Massnahmekosten nach der Finanzkraft der Kantone
-Tabelle 2
-Finanzkraft
-
-stark
->120
-
-mittel
-120 ... Index
-
-Bund
-
-Kanton
-
-Referenzwert 20 %
-
-50 %
-
-60 % – Wert
-
-30 %
-
-12 %
-
-... 60
-
-Referenzwert =
-120 - Index Kt
-× (OR–UR)
-UR +
-60
-
-schwach
-<60
-Bund
-
-Kanton
-
-50 %
-
-20 %58
-
-30 %
-
-12 %59
-
-UR = Referenzwert Bund bei Finanzkraft 120
-OR = Referenzwert Bund bei Finanzkraft 60
-
-Hinweis zu den Tabellen 1–2
-Diese Tabellen sind Grundlage für die Berechnung der Beitragssätze des Bundes bei
-gegebener Finanzkraft des Kantons.
-Die in den Tabellen angegebenen Referenzwerte bedeuten:
-
-58
-59
+921.01
 
 26
 
-a.
-
-beim Bund: den höchsten Beitragssatz, der in einem Kanton mit gegebener
-Finanzkraft ausgerichtet wird.
-
-b.
-
-beim Kanton: den Beitragssatz, mit dem bei gegebener Finanzkraft beim
-Bund der höchste Beitragssatz ausgelöst wird.
-
-AS 1994 292
-AS 1994 292
+Forstwesen
