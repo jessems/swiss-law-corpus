@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "32.4"
 title: "Ausführungsgesetz zur Bundesgesetzgebung über die Hilfe an Opfer von Straftaten"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/23928/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/23929/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5395"
 format: "pdf"
 ---
@@ -103,8 +103,11 @@ a) Délégation de tâches
 L’Etat délègue, autant que possible, à des institutions privées la fonction
 de centres de consultation ou d’autres tâches incombant au canton.
 Art. 6
+
 b) Contributions de l’Etat
+
 1 L’Etat prend en charge les frais de mise en place et de fonctionnement
+
 des institutions auxquelles il délègue des tâches.
 2 Il rembourse à ces institutions les frais des prestations qu’elles ont pris en
 charge conformément à l’article 3 al. 4 LAVI.
@@ -127,7 +130,6 @@ d) le cas échéant, une demande de provision au sens de l’article 15 LAVI.
 éléments nécessaires au calcul du revenu conformément à l’article 12 al. 1
 LAVI.
 4 Les demandes de provision doivent être traitées à bref délai.
-
 3
 
 Aide aux victimes d'infractions – L
@@ -150,7 +152,7 @@ appelés à coopérer.
 CHAPITRE III
 Financement
 Art. 9
-1 Les frais de mise en place et de fonctionnement des centres de
+Les frais de mise en place et de fonctionnement des centres de
 consultation ainsi que les frais d’indemnisation et de réparation morale
 sont pris en charge par l’Etat.
 2 Les frais de l’aide immédiate et de l’aide à plus long terme fournies aux
@@ -158,18 +160,22 @@ victimes sont pris en charge à raison de 45 % par l’Etat et de 55 % par les
 communes. La répartition des frais entre les communes s’effectue
 annuellement selon leur indice de capacité financière arrêté par le Conseil
 d’Etat.
+1
+
 CHAPITRE IV
 Voies de droit et répression pénale
 Art. 10
 Voies de droit
-1 Les décisions prises en application de la présente loi sont sujettes à
+Les décisions prises en application de la présente loi sont sujettes à
 recours conformément au code de procédure et de juridiction
 administrative, sous réserve des dispositions suivantes.
 2 Les décisions en matière d’indemnisation et/ou de réparation morale sont
-sujettes à un recours direct au Tribunal administratif. Le motif
-d’inopportunité peut être invoqué.
+sujettes à un recours direct au Tribunal cantonal. Le motif d’inopportunité
+peut être invoqué.
 3 Les décisions concernant le remboursement des frais de l’aide fournie par
 des avocats au sens de l’article 3 al. 4 LAVI et les décisions relatives à la
+1
+
 4
 
 Aide aux victimes d'infractions – L
