@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1958/335_341_347"
 title: "Loi fédérale du 20 décembre 1957 sur les chemins de fer (LCdF)"
 short: "LCdF"
 lang: "fr"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/335_341_347/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1958-335_341_347-20070501-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/335_341_347/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1958-335_341_347-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les chemins de fer
 742.101
 
 (LCdF1)
-du 20 décembre 1957 (Etat le 1er mai 2007)
+du 20 décembre 1957 (Etat le 1er janvier 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 23, 24ter, 26, 34, al. 2, 36 et 64 de la constitution2,3
@@ -1782,7 +1782,7 @@ indemnité équitable.
 
 Abrogé par l’art. 53 ch. 4 de la LF du 4 oct. 1985 sur les transports publics (RS 742.40).
 Abrogé par le ch. I de la LF du 20 mars 1998 (RO 1998 2835; FF 1997 I 853).
-Abrogé par le ch. 15 de l'annexe à la loi du 18 mars 2005 sur les douanes, avec effet au
+Abrogé par le ch. 15 de l’annexe à la loi du 18 mars 2005 sur les douanes, avec effet au
 1er mai 2007 (RS 631.0).
 
 742.101
@@ -1912,20 +1912,11 @@ Art. 52100
 IV. Réduction de
 l’indemnité
 
+99
+
 Après avoir entendu les cantons intéressés, la Confédération peut
 réduire l’indemnité demandée lors de la procédure de commande par
 l’entreprise, si sa gestion n’est pas rationnelle.
-Art. 53
-
-V. Répartition
-financière
-
-99
-
-1 Les parts de la Confédération et des cantons à l’indemnité sont fixées
-par le Conseil fédéral, après consultation des cantons. Leur capacité
-financière et leurs conditions structurelles sont notamment prises en
-compte.
 
 Phrase abrogée par le ch. 75 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
 administratif fédéral, avec effet au 1er janv. 2007 (RS 173.32).
@@ -1934,13 +1925,24 @@ administratif fédéral, avec effet au 1er janv. 2007 (RS 173.32).
 
 28
 
-742.101
-
 Loi fédérale
 
-2 La part de la Confédération est de 36 % au moins et de 94 % au
+742.101
 
-plus.101
+V. Répartition
+financière
+
+1 La part de la Confédération à l’indemnité globale destinée aux offres
+
+Art. 53
+de trafic régional commandées conjointement par la Confédération et
+les cantons s’élève à 50 %.101
+2 Le Conseil fédéral fixe, au moins tous les quatre ans, les parts de la
+
+Confédération et des cantons à l’indemnité. Il consulte au préalable les
+cantons et prend en compte leurs conditions structurelles.102
+2bis Il fixe les écarts maximaux admis dans l’intervalle pour la part de
+la Confédération visée à l’al. 1.103
 3 Si plusieurs cantons participent à une ligne, leurs parts se calculent,
 
 sauf accord contraire, d’après la desserte des stations et la longueur du
@@ -1960,11 +1962,29 @@ compte lors de la détermination de la valeur commerciale d’une entreprise de 
 Art. 55
 Abrogé
 
+101
+
+Nouvelle teneur selon le ch. II 19 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
+vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+102 Nouvelle teneur selon le ch. II 19 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
+vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+103 Introduit par le ch. II 19 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière
+et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur
+depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+
+29
+
+742.101
+
+Chemins de fer
+
 Chapitre VII
 
-Prêts et aides financières102
+Prêts et aides financières104
 
-Art. 56103
+Art. 56105
 I. Améliorations
 techniques
 
@@ -1985,22 +2005,6 @@ ports routiers doublant ou remplaçant des chemins de fer, si par ce
 moyen le trafic est assuré d’une manière plus économique. Le service
 de transport, considéré dans son ensemble, doit rester assuré comme
 auparavant ou offrir des avantages équivalents.
-
-101
-
-Nouvelle teneur selon le ch. I 8 de la LF du 19 mars 1999 sur le programme de
-stabilisation 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 2374 2385; FF 1999 3).
-102 Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
-1er janv. 1996 (RO 1995 3680; FF 1994 I 485).
-103 Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
-1er janv. 1996 (RO 1995 3680; FF 1994 I 485).
-
-29
-
-742.101
-
-Chemins de fer
-
 2 Les agents du chemin de fer qui ont les aptitudes voulues doivent être
 
 rengagés dans le service de remplacement. Les conditions mises à
@@ -2020,42 +2024,12 @@ maintenir en activité les institutions de prévoyance créées par celui-ci
 et à leur verser les contributions prescrites par le règlement ou les statuts de ces institutions; après avoir consulté les intéressés, elle peut
 aussi ordonner l’affiliation du personnel à une autre institution de prévoyance offrant toutes garanties et obliger lesdits intéressés à lui verser
 leurs contributions.
-Art. 58104
-Art. 59105
-III. Dommages
-causés par les
-forces naturelles
-
-En cas de graves dommages causés par les forces naturelles, la Confédération peut accorder aux entreprises des aides financières pour la
-remise en état ou le remplacement d’installations et de véhicules
-endommagés ou démolis, ainsi que pour les travaux de déblaiement.
-Art. 60106
-
-IV. Participation
-des cantons
-
-Les prestations de la Confédération selon les art. 56 et 57 présupposent
-la participation des cantons dans la mesure où il ne s’agit pas
-d’investissements destinés à satisfaire des offres selon l’art. 49, al. 3.
-Art. 61107
-
-V. Répartition
-financière
 
 104
-105
 
-1 La part de la Confédération aux prestations au titre des améliorations
-
-techniques (art. 56) est comprise entre 5 et 50 %. Par ailleurs, les
-dispositions de l’art. 53, al. 1, 3 à 5, sont applicables.
-
-Abrogé par le ch. I de la LF du 24 mars 1995 (RO 1995 3680; FF 1994 I 485).
 Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
 1er janv. 1996 (RO 1995 3680; FF 1994 I 485).
-106 Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
-1er janv. 1996 (RO 1995 3680; FF 1994 I 485).
-107 Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
+105 Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
 1er janv. 1996 (RO 1995 3680; FF 1994 I 485).
 
 30
@@ -2064,23 +2038,78 @@ Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
 
 Loi fédérale
 
+Art. 58106
+Art. 59107
+III. Dommages
+causés par les
+forces naturelles
+
+En cas de graves dommages causés par les forces naturelles, la Confédération peut accorder aux entreprises des aides financières pour la
+remise en état ou le remplacement d’installations et de véhicules
+endommagés ou démolis, ainsi que pour les travaux de déblaiement.
+Art. 60108
+
+IV. Participation
+des cantons
+
+Les prestations de la Confédération selon les art. 56 et 57 présupposent
+la participation des cantons dans la mesure où il ne s’agit pas
+d’investissements destinés à satisfaire des offres selon l’art. 49, al. 3.
+Art. 61109
+
+V. Répartition
+financière
+
+1 La part de la Confédération aux prestations au titre des améliorations
+
+techniques (art. 56) est comprise entre 5 et 50 %. Par ailleurs, l’art. 53,
+al. 2 à 5, est applicable.110
 2 Dans des cas exceptionnels, le Conseil fédéral peut augmenter la part
 
 de la Confédération à 85 % pour les cantons dont les charges financières sont particulièrement lourdes.
 3 La part fédérale aux prestations au titre de l’adoption d’un autre
 
 mode de transport (art. 57) est calculée selon l’art. 53.
-Art. 61a108 109
+Art. 61a111 112
 VI. Crédit
 d’engagement
 pluriannuel
 
+106
+107
+108
+109
+110
+
+111
+112
+
 L’Assemblée fédérale vote un crédit d’engagement pluriannuel destiné
 à assurer le financement de l’aide prévue aux art. 56, 57 et 59.
 
+Abrogé par le ch. I de la LF du 24 mars 1995 (RO 1995 3680; FF 1994 I 485).
+Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
+1er janv. 1996 (RO 1995 3680; FF 1994 I 485).
+Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
+1er janv. 1996 (RO 1995 3680; FF 1994 I 485).
+Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
+1er janv. 1996 (RO 1995 3680; FF 1994 I 485).
+Nouvelle teneur selon le ch. II 19 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
+vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+Anciennement art. 60a.
+Introduit par le ch. 16 de l’annexe à la loi du 5 oct. 1990 sur les subventions, en vigueur
+depuis le 1er avril 1991 (RS 616.1).
+
+31
+
+742.101
+
+Chemins de fer
+
 Chapitre VIII
-Séparation des transports et de l’infrastructure110
-Art. 62111
+Séparation des transports et de l’infrastructure113
+Art. 62114
 1 L’exploitation de l’infrastructure doit être séparée des autres activités
 
 dans les comptes de l’entreprise.
@@ -2100,26 +2129,8 @@ gares de triage peuvent également être rattachés à l’infrastructure, mais
 ils ne relèvent pas de l’accès au réseau. Ils ne doivent pas entraîner de
 frais non couverts dans le compte d’infrastructure.
 
-108
-109
-
-Anciennement art. 60a.
-Introduit par le ch. 16 de l’annexe à la loi du 5 oct. 1990 sur les subventions, en vigueur
-depuis le 1er avril 1991 (RS 616.1).
-110 Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
-1er janv. 1999 (RO 1998 2835 2844; FF 1997 I 853).
-111 Abrogé par l’art. 9 de l’A du 5 juin 1959 sur le rapprochement tarifaire [RO 1959 830].
-Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
-1er janv. 1999 (RO 1998 2835 2844; FF 1997 I 853).
-
-31
-
-742.101
-
-Chemins de fer
-
 Chapitre IX Régime des comptes
-Art. 63112
+Art. 63115
 I. Principes
 
 1 Après consultation du Département fédéral des finances et des can-
@@ -2127,13 +2138,32 @@ I. Principes
 tons, le département règle, par voie d’ordonnance, la présentation des
 comptes des entreprises de transport concessionnaires. Lorsqu’il
 n’édicte pas de dispositions particulières, les prescriptions du code des
-obligations113 concernant la comptabilité commerciale, le compte de
+obligations116 concernant la comptabilité commerciale, le compte de
 résultats et le bilan des sociétés anonymes sont applicables.
 2 Le département peut notamment édicter d’autres prescriptions sur la
 
 comptabilisation, l’inscription au bilan et les amortissements, ainsi que
-des dispositions sur les réserves, le compte de construction, la subdivision en secteurs, le compte de résultats par ligne et l’obligation de renseigner la Confédération et les cantons.
-Art. 64114
+des dispositions sur les réserves, le compte de construction, la subdivi-
+
+113
+
+Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
+1er janv. 1999 (RO 1998 2835 2844; FF 1997 I 853).
+114 Abrogé par l’art. 9 de l’A du 5 juin 1959 sur le rapprochement tarifaire [RO 1959 830].
+Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
+1er janv. 1999 (RO 1998 2835 2844; FF 1997 I 853).
+115 Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
+1er janv. 1996 (RO 1995 3680; FF 1994 I 485).
+116 RS 220
+
+32
+
+742.101
+
+Loi fédérale
+
+sion en secteurs, le compte de résultats par ligne et l’obligation de renseigner la Confédération et les cantons.
+Art. 64117
 II. Présentation
 du résultat de
 l’entreprise
@@ -2148,43 +2178,22 @@ déficit au compte du nouvel exercice.
 les prestations financières fournies par la Confédération et les cantons
 dépassent ses dépenses globales. Dans la mesure où cet excédent provient de secteurs donnant droit à l’indemnité, elle le met en réserve
 pour couvrir les futurs déficits.
-Art. 65115
+Art. 65118
 III. Réserve
 
 5 % du gain annuel sont attribués à la réserve générale jusqu’à ce que
 celle-ci atteigne 20 % du capital social déjà versé. La réserve générale
 ne peut être utilisée que pour couvrir les pertes.
-Art. 66 à 69116
+Art. 66 à 69119
 
 IV. à VI ...
-
-112
-113
-114
-115
-116
-
-32
-
-Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
-1er janv. 1996 (RO 1995 3680; FF 1994 I 485).
-RS 220
-Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
-1er janv. 1996 (RO 1995 3680; FF 1994 I 485).
-Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
-1er janv. 1996 (RO 1995 3680; FF 1994 I 485).
-Abrogés par le ch. I de la LF du 24 mars 1995 (RO 1995 3680; FF 1994 I 485).
-
-742.101
-
-Loi fédérale
 
 Art. 70
 VII. Surveillance 1 Les entreprises de transports qui sont au bénéfice d’aides ou de prêts
 
 en vertu des art. 49, 56 et 57 arrêtent les comptes et les bilans à la fin
 de l’exercice et les soumettent à l’examen et à l’approbation de l’office
-avec les justificatifs correspondants.117 Celle-ci peut exiger en outre
+avec les justificatifs correspondants.120 Celle-ci peut exiger en outre
 des justifications spéciales du produit net et des immobilisations pour
 certaines lignes qui, d’après leurs concessions, peuvent être rachetées
 séparément.
@@ -2192,7 +2201,29 @@ séparément.
 
 la législation ferroviaire et aux conventions de subsides ou de prêts
 que l’entreprise de transport passe en vertu de celles-ci avec des corporations de droit public. Elle a un droit de regard sur l’ensemble de la
-gestion de l’entreprise.118
+gestion de l’entreprise.121
+117
+118
+119
+120
+121
+
+Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
+1er janv. 1996 (RO 1995 3680; FF 1994 I 485).
+Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
+1er janv. 1996 (RO 1995 3680; FF 1994 I 485).
+Abrogés par le ch. I de la LF du 24 mars 1995 (RO 1995 3680; FF 1994 I 485).
+Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
+1er janv. 1999 (RO 1998 2835 2844; FF 1997 I 853).
+Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
+1er janv. 1999 (RO 1998 2835 2844; FF 1997 I 853).
+
+33
+
+742.101
+
+Chemins de fer
+
 Art. 71
 VIII. Contestations
 
@@ -2203,7 +2234,7 @@ après avoir consulté l’administration du chemin de fer.
 2 Si l’approbation est refusée en raison de contestations portant sur
 
 l’affectation du bénéfice net, le montant litigieux ne deviendra disponible qu’après décision définitive.
-3 ...119
+3 ...122
 
 Art. 72
 IX. Contrôle
@@ -2211,41 +2242,16 @@ IX. Contrôle
 1 Sous réserve des prescriptions qui suivent, l’élection et les attribu-
 
 tions des contrôleurs sont réglées par les dispositions du code des
-obligations120 sur la révision121 dans les sociétés anonymes.
+obligations123 sur la révision124 dans les sociétés anonymes.
 2 A moins qu’une société fiduciaire ou un syndicat de revision ne soit
 
 chargé de la vérification des comptes, l’un des contrôleurs au moins
 devra être expert en comptabilité; il sera désigné comme chef de la
-révision122.
+révision125.
 3 Dans leur rapport, les contrôleurs mentionneront si les comptes ont
 
 été approuvés par l’office, le cas échéant, sous quelles réserves.
-117
-118
-119
-120
-121
-122
-
-Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
-1er janv. 1999 (RO 1998 2835 2844; FF 1997 I 853).
-Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
-1er janv. 1999 (RO 1998 2835 2844; FF 1997 I 853).
-Abrogé par le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la simplification des
-procédures de décision (RO 1999 3071; FF 1998 2221).
-RS 220
-Nouveau terme selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
-1er janv. 1996 (RO 1995 3680; FF 1994 I 485).
-Nouveau terme selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
-1er janv. 1996 (RO 1995 3680; FF 1994 I 485).
-
-33
-
-742.101
-
-Chemins de fer
-
-Art. 73123
+Art. 73126
 X. ...
 
 Art. 74
@@ -2254,8 +2260,33 @@ revision en cas
 de réduction du
 capital social
 
-Le rapport de revision spécial requis à l’art. 732 du code des obligations124 en cas de réduction du capital social125 peut être établi, pour
+122
+123
+124
+125
+126
+127
+128
+
+34
+
+Le rapport de revision spécial requis à l’art. 732 du code des obligations127 en cas de réduction du capital social128 peut être établi, pour
 les sociétés anonymes soumises à la présente loi, par l’office.
+
+Abrogé par le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la simplification des
+procédures de décision (RO 1999 3071; FF 1998 2221).
+RS 220
+Nouveau terme selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
+1er janv. 1996 (RO 1995 3680; FF 1994 I 485).
+Nouveau terme selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
+1er janv. 1996 (RO 1995 3680; FF 1994 I 485).
+Abrogé par le ch. I de la LF du 24 mars 1995 (RO 1995 3680; FF 1994 I 485).
+RS 220
+Actuellement «capital-actions».
+
+742.101
+
+Loi fédérale
 
 Chapitre X Rachat
 Art. 75
@@ -2297,21 +2328,6 @@ la valeur des installations ferroviaires au bilan.
 
 pour l’acquéreur, compte tenu de tous les avantages et désavantages
 qui résulteront pour lui de l’opération.
-
-123
-124
-125
-
-34
-
-Abrogé par le ch. I de la LF du 24 mars 1995 (RO 1995 3680; FF 1994 I 485).
-RS 220
-Actuellement «capital-actions».
-
-742.101
-
-Loi fédérale
-
 3 La valeur de rendement s’obtient en multipliant par vingt-cinq la dif-
 
 férence escomptée entre les produits d’exploitation annuels, d’une
@@ -2322,35 +2338,28 @@ des installations qui y est exprimée n’a pas été compensée par de nouveaux
 
 valeur au bilan se fonde sur les frais de construction ou d’acquisition
 des installations, déduction faite de l’état des amortissements prescrits.
-Art. 78
-2. Imputation
-
-Sont réservés les droits à l’imputation des subsides et des prêts sur le
-prix d’achat si ces droits sont stipulés en faveur de la Confédération,
-des cantons et des autres corporations de droit public par des conventions passées avec l’entreprise de chemin de fer.
-Art. 79126
-
-IV. Contestations
-
-L’office statue sur les contestations relatives à la détermination du prix
-d’achat.
-
-Chapitre XI127 ...
-Art. 80 à 87
-
-126
-
-Nouvelle teneur selon le ch. 15 de l’annexe à l’O du 3 fév. 1993 sur les autorités dont les
-décisions peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances,
-en vigueur depuis le 1er janv. 1994 [RO 1993 901].
-127 Abrogé par le ch. I 8 de la LF du 24 mars 1995 sur les mesures d’assainissement 1994
-(RO 1995 3517; FF 1995 I 85).
 
 35
 
 742.101
 
 Chemins de fer
+
+Art. 78
+2. Imputation
+
+Sont réservés les droits à l’imputation des subsides et des prêts sur le
+prix d’achat si ces droits sont stipulés en faveur de la Confédération,
+des cantons et des autres corporations de droit public par des conventions passées avec l’entreprise de chemin de fer.
+Art. 79129
+
+IV. Contestations
+
+L’office statue sur les contestations relatives à la détermination du prix
+d’achat.
+
+Chapitre XI130 ...
+Art. 80 à 87
 
 Chapitre XII
 Dispositions pénales et mesures administratives
@@ -2361,14 +2370,29 @@ prescriptions de la loi sur les chemins de fer, à d’autres lois réglant
 cette matière, aux dispositions d’exécution, à des conventions internationales y relatives, à la concession ou aux décisions prises en vertu
 de ces dispositions par l’office, sera puni, sur dénonciation de celle-ci,
 d’une amende de 50 à 10 000 francs.
+
+129
+
+Nouvelle teneur selon le ch. 15 de l’annexe à l’O du 3 fév. 1993 sur les autorités dont les
+décisions peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances,
+en vigueur depuis le 1er janv. 1994 [RO 1993 901].
+130 Abrogé par le ch. I 8 de la LF du 24 mars 1995 sur les mesures d’assainissement 1994
+(RO 1995 3517; FF 1995 I 85).
+
+36
+
+742.101
+
+Loi fédérale
+
 2 Si des actes punissables ont été commis dans la gestion d’une per-
 
 sonne morale de droit public ou privé ou d’une société commerciale,
 les dispositions pénales sont applicables aux personnes qui ont agi ou
 auraient dû agir pour elle, la personne morale ou la société commerciale répondant solidairement de l’amende et des frais.
-3 Sont réservées les dispositions du code pénal suisse128 ainsi que
+3 Sont réservées les dispositions du code pénal suisse131 ainsi que
 celles de la loi fédérale du 18 février 1878 concernant la police des
-chemins de fer129.
+chemins de fer132.
 4 La poursuite et le jugement des contraventions incombent aux can-
 
 tons. Les jugements et les ordonnances de non-lieu doivent être communiqués sans délai et sans frais au Ministère public de la Confédération, à l’intention du Conseil fédéral, sous forme d’expédition complète.
@@ -2387,21 +2411,7 @@ temporairement ou à titre permanent.
 un délai raisonnable en dépit d’une mise en demeure, cette autorité
 peut exécuter ou faire exécuter la décision par des tiers aux frais du défaillant, indépendamment de l’introduction et de l’issue des poursuites
 pénales.
-Art. 90130
-
-128
-129
-130
-
-36
-
-RS 311.0
-RS 742.147.1
-Abrogé par le ch. I de la LF du 20 mars 1998 (RO 1998 2835; FF 1997 I 853).
-
-742.101
-
-Loi fédérale
+Art. 90133
 
 Chapitre XIII Dispositions transitoires et finales
 Art. 91
@@ -2418,7 +2428,21 @@ réduction ou le relèvement des taxes suivant le bénéfice net.
 2 Les dispositions des concessions, qui se rapportent au rachat, restent
 
 en vigueur jusqu’à l’expiration de la durée desdites concessions.
-Art. 92131
+131
+132
+133
+
+RS 311.0
+RS 742.147.1
+Abrogé par le ch. I de la LF du 20 mars 1998 (RO 1998 2835; FF 1997 I 853).
+
+37
+
+742.101
+
+Chemins de fer
+
+Art. 92134
 II. ...
 
 Art. 93
@@ -2432,25 +2456,44 @@ la concession
 
 dation forcée de l’entreprise de chemin de fer s’opère en conformité
 des dispositions de la loi fédérale du 11 avril 1889 sur la poursuite
-pour dettes et la faillite132. En revanche, les biens constitués en gage
+pour dettes et la faillite135. En revanche, les biens constitués en gage
 conformément à l’art. 9 de la loi fédérale du 25 septembre 1917 concernant la constitution de gages sur les entreprises de chemins de fer et
-de navigation et la liquidation forcée de ces entreprises133 sont réalisés
+de navigation et la liquidation forcée de ces entreprises136 sont réalisés
 et répartis d’après cette dernière loi. L’art. 15 de cette loi est également
 applicable.
 2 Il en est de même pour le concordat. Est applicable l’art. 52, ch. 1 et
 
 3 à 7, de la loi fédérale du 25 septembre 1917 concernant la constitution de gages sur les entreprises de chemins de fer et de navigation et
 la liquidation forcée de ces entreprises.
-Art. 94134
+Art. 94137
 IV. Emoluments
-
-131
-132
-133
-134
 
 Le département fixe les émoluments à percevoir pour l’application de
 la présente loi.
+Art. 95
+
+V. Application
+de la législation
+sur les chemins
+de fer à d’autres
+entreprises
+
+1 Les art. 3, 7 à 9,138 15, 21, 22, 39 à 44, 46 à 48, 88, 89 et 94 ainsi que
+
+les chap. III, VI, VII, et IX de la présente loi s’appliquent par analogie
+aux entreprises de navigation titulaires d’une concession fédérale et à
+la navette entre Romanshorn et Friedrichshafen, co-exploitée par les
+CFF.139
+2 Les chap. VI, VII et IX de la présente loi s’appliquent également aux
+
+lignes d’automobiles et de trolleybus concessionnaires, dans la mesure
+où elle ne servent pas exclusivement au trafic local ou au trafic
+d’excursion.140
+
+134
+135
+136
+137
 
 Abrogé par le ch. I de la LF du 20 mars 1998 (RO 1998 2835; FF 1997 I 853).
 RS 281.1
@@ -2458,38 +2501,27 @@ RS 742.211
 Nouvelle teneur selon le ch. II 5 de l’annexe à la LF du 22 mars 2002 sur l’adaptation des
 dispositions du droit fédéral en matière d’organisation, en vigueur depuis le 1er fév. 2003
 (RO 2003 187 188; FF 2001 3657).
+138 Nouvelle teneur du membre de phrase selon le ch. 18 de l’annexe à la loi du 24 mars 2000
+sur les fors, en vigueur depuis le 1er janv. 2001 (RS 272).
+139 Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
+1er janv. 1999 (RO 1998 2835 2844; FF 1997 I 853).
+140 Nouvelle teneur selon le ch. I 8 disp. fin. de la LF du 24 mars 1995 sur les mesures
+d’assainissement 1994, en vigueur depuis le 1er janv. 1996 (RO 1995 3517 5365;
+FF 1995 I 85).
 
-37
+38
 
 742.101
 
-Chemins de fer
+Loi fédérale
 
-Art. 95
-V. Application
-de la législation
-sur les chemins
-de fer à d’autres
-entreprises
-
-1 Les art. 3, 7 à 9,135 15, 21, 22, 39 à 44, 46 à 48, 88, 89 et 94 ainsi que
-
-les chap. III, VI, VII, et IX de la présente loi s’appliquent par analogie
-aux entreprises de navigation titulaires d’une concession fédérale et à
-la navette entre Romanshorn et Friedrichshafen, co-exploitée par les
-CFF.136
-2 Les chap. VI, VII et IX de la présente loi s’appliquent également aux
-
-lignes d’automobiles et de trolleybus concessionnaires, dans la mesure
-où elle ne servent pas exclusivement au trafic local ou au trafic
-d’excursion.137
 2bis Le chap. VI s’applique aussi aux téléphériques et au Service postal
-des voyageurs; le chap. VII s’applique aussi aux téléphériques.138
+des voyageurs; le chap. VII s’applique aussi aux téléphériques.141
 3 Les art. 88, 89 et 94 s’appliquent aux entreprises de trolleybus.
 4 Les art. 15, 88, 89 et 94 s’appliquent par analogie aux entreprises de
 
 téléphériques, de téléphériques à sièges, d’ascenseurs et de traîneaux à
-neige qui sont au bénéfice d’une concession fédérale.139
+neige qui sont au bénéfice d’une concession fédérale.142
 5 S’il apparaît opportun d’unifier le droit applicable aux différentes
 
 entreprises de transport, le Conseil fédéral est autorisé à étendre l’application des dispositions de la présente loi ou d’autres lois relatives aux
@@ -2499,95 +2531,7 @@ Art. 96
 VI. Clause
 abrogatoire
 
-135
-136
-137
-
-138
-139
-140
 141
-
-38
-
-1 Sont abrogées toutes les dispositions qui sont contraires à la présente
-
-loi, notamment:
-1.
-
-La loi fédérale du 23 décembre 1872 concernant l’établissement et l’exploitation des chemins de fer sur le territoire de la
-Confédération suisse140;
-
-2.
-
-La loi fédérale du 28 juin 1889 concernant les caisses de secours des compagnies de chemins de fer et de bateaux à vapeur141;
-
-Nouvelle teneur du membre de phrase selon le ch. 18 de l’annexe à la loi du 24 mars 2000
-sur les fors, en vigueur depuis le 1er janv. 2001 (RS 272).
-Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
-1er janv. 1999 (RO 1998 2835 2844; FF 1997 I 853).
-Nouvelle teneur selon le ch. I 8 disp. fin. de la LF du 24 mars 1995 sur les mesures
-d’assainissement 1994, en vigueur depuis le 1er janv. 1996 (RO 1995 3517 5365;
-FF 1995 I 85).
-Introduit par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 3680; FF 1994 I 485).
-Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
-1er janv. 1999 (RO 1998 2835 2844; FF 1997 I 853).
-[RS 7 3; RO 1949 I 569 art. 55 let. b]
-[RS 8 597]
-
-742.101
-
-Loi fédérale
-
-3.
-
-La loi fédérale du 28 juin 1895 concernant le droit de vote des
-actionnaires des compagnies de chemins de fer et la participation de l’Etat à l’administration de ces dernières142;
-
-4.
-
-La loi fédérale du 27 mars 1896 sur la comptabilité des chemins de fer143;
-
-5.
-
-La loi fédérale du 21 décembre 1899 concernant l’établissement et l’exploitation des chemins de fer secondaires144,
-sous réserve de l’art. 92 de la présente loi;
-
-6.
-
-La loi fédérale du 18 juin 1914 concernant les émoluments à
-payer pour les concessions d’entreprises de transport145;
-
-7.
-
-L’art. 111, let. c à e de la loi fédérale d’organisation judiciaire
-du 16 décembre 1943146;
-
-8.
-
-L’art. 9 et la dernière phrase de l’art. 11 de la loi fédérale du
-18 février 1878 concernant la police des chemins de fer147;
-
-9.
-
-L’art. 17, al. 1, de la loi fédérale du 29 mars 1950 sur les entreprises de trolleybus148;
-
-10. L’arrêté fédéral du 23 décembre 1904 donnant pouvoir au
-Conseil fédéral d’autoriser les modifications du système d’exploitation des chemins de fer149;
-11. L’arrêté fédéral du 14 décembre 1921 concernant le calcul du
-produit net des chemins de fer privés150, sous réserve de
-l’art. 92 de la présente loi;
-12. L’arrêté fédéral du 21 juin 1907 appliquant aux entreprises de
-navigation concédées la législation fédérale en matière
-d’expropriation pour cause d’utilité publique151.
-2 Sont abrogés les actes législatifs suivants, sous réserve des droits et
-
-créances qui en découlent pour la Confédération, les cantons, les
-communes et les particuliers:
-13. La loi fédérale du 2 octobre 1919152 concernant l’appui financier à accorder aux chemins de fer et entreprises de navigation
-privés désireux d’introduire la traction électrique;
-
 142
 143
 144
@@ -2595,23 +2539,49 @@ privés désireux d’introduire la traction électrique;
 146
 147
 148
-149
-150
-151
-152
 
+1 Sont abrogées toutes les dispositions qui sont contraires à la présente
+
+loi, notamment:
+1.
+
+La loi fédérale du 23 décembre 1872 concernant l’établissement et l’exploitation des chemins de fer sur le territoire de la
+Confédération suisse143;
+
+2.
+
+La loi fédérale du 28 juin 1889 concernant les caisses de secours des compagnies de chemins de fer et de bateaux à vapeur144;
+
+3.
+
+La loi fédérale du 28 juin 1895 concernant le droit de vote des
+actionnaires des compagnies de chemins de fer et la participation de l’Etat à l’administration de ces dernières145;
+
+4.
+
+La loi fédérale du 27 mars 1896 sur la comptabilité des chemins de fer146;
+
+5.
+
+La loi fédérale du 21 décembre 1899 concernant l’établissement et l’exploitation des chemins de fer secondaires147,
+sous réserve de l’art. 92 de la présente loi;
+
+6.
+
+La loi fédérale du 18 juin 1914 concernant les émoluments à
+payer pour les concessions d’entreprises de transport148;
+
+Introduit par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 3680; FF 1994 I 485).
+Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
+1er janv. 1999 (RO 1998 2835 2844; FF 1997 I 853).
+[RS 7 3; RO 1949 I 569 art. 55 let. b]
+[RS 8 597]
 [RS 7 219]
 [RS 7 222]
 [RS 7 118; RO 1949 500 art. 55 let. c 1997 2465 appendice ch. 17. RO 1998 2835
 ch. II al. 1]
 [RS 7 987]
-[RS 3 521]
-RS 742.147.1
-RS 744.21
-[RS 7 31]
-[RS 7 236; RO 1958 341 art. 96 al. 1 ch. 11. RO 2003 210 ch. I 13]
-[RS 7 393]
-[RS 7 243]
 
 39
 
@@ -2619,29 +2589,47 @@ RS 744.21
 
 Chemins de fer
 
-14. La loi fédérale du 6 avril 1939153 sur l’aide aux entreprises privées de chemins de fer et de navigation;
-15. La loi fédérale du 21 décembre 1949154 complétant la loi sur
+7.
+
+L’art. 111, let. c à e de la loi fédérale d’organisation judiciaire
+du 16 décembre 1943149;
+
+8.
+
+L’art. 9 et la dernière phrase de l’art. 11 de la loi fédérale du
+18 février 1878 concernant la police des chemins de fer150;
+
+9.
+
+L’art. 17, al. 1, de la loi fédérale du 29 mars 1950 sur les entreprises de trolleybus151;
+
+10. L’arrêté fédéral du 23 décembre 1904 donnant pouvoir au
+Conseil fédéral d’autoriser les modifications du système d’exploitation des chemins de fer152;
+11. L’arrêté fédéral du 14 décembre 1921 concernant le calcul du
+produit net des chemins de fer privés153, sous réserve de
+l’art. 92 de la présente loi;
+12. L’arrêté fédéral du 21 juin 1907 appliquant aux entreprises de
+navigation concédées la législation fédérale en matière
+d’expropriation pour cause d’utilité publique154.
+2 Sont abrogés les actes législatifs suivants, sous réserve des droits et
+
+créances qui en découlent pour la Confédération, les cantons, les
+communes et les particuliers:
+13. La loi fédérale du 2 octobre 1919155 concernant l’appui financier à accorder aux chemins de fer et entreprises de navigation
+privés désireux d’introduire la traction électrique;
+14. La loi fédérale du 6 avril 1939156 sur l’aide aux entreprises privées de chemins de fer et de navigation;
+15. La loi fédérale du 21 décembre 1949157 complétant la loi sur
 l’aide aux entreprises privées de chemins de fer et de navigation;
-16. L’arrêté fédéral du 18 juin 1907155 accordant une subvention
+16. L’arrêté fédéral du 18 juin 1907158 accordant une subvention
 de cinq millions de francs au canton des Grisons pour la construction de lignes de chemin de fer de Bevers à Schuls et
 d’Ilanz à Disentis;
 17. L’arrêté fédéral du 18 décembre 1918 concernant le secours
-aux entreprises de transport en souffrance156;
-18. L’arrêté fédéral du 22 octobre 1937 instituant une aide en faveur des entreprises privées de chemin de fer et de navigation
-dont l’exploitation est compromise par la crise157.
-3 L’art. 8 de la loi fédérale du 18 février 1878 concernant la police des
+aux entreprises de transport en souffrance159;
 
-chemins de fer158 reçoit la teneur suivante:
-...
-Art. 97
-Entrée en
-vigueur et
-exécution
-
-Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi
-et arrête les prescriptions d’exécution. Les cantons édictent les dispositions d’exécution requises pour les tâches que la loi leur attribue.159
-Date de l’entrée en vigueur: 1er juillet 1958160
-
+149
+150
+151
+152
 153
 154
 155
@@ -2650,35 +2638,70 @@ Date de l’entrée en vigueur: 1er juillet 1958160
 158
 159
 
+40
+
+[RS 3 521]
+RS 742.147.1
+RS 744.21
+[RS 7 31]
+[RS 7 236; RO 1958 341 art. 96 al. 1 ch. 11. RO 2003 210 ch. I 13]
+[RS 7 393]
+[RS 7 243]
 [RS 7 248; RO 1950 I 367 art. 1 et 2]
 [RO 1950 I 367]
 [RS 7 242]
 [RS 7 246]
-[RS 7 247]
-RS 742.147.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
-Phrase introduite par le ch. I de la LF du 24 mars 1995, en vigueur depuis le
-1er janv. 1996 (RO 1995 3680; FF 1994 I 485).
-160 ACF du 24 juin 1958 (RO 1958 370)
-
-40
 
 742.101
 
 Loi fédérale
 
+18. L’arrêté fédéral du 22 octobre 1937 instituant une aide en faveur des entreprises privées de chemin de fer et de navigation
+dont l’exploitation est compromise par la crise160.
+3 L’art. 8 de la loi fédérale du 18 février 1878 concernant la police des
+
+chemins de fer161 reçoit la teneur suivante:
+...
+Art. 97
+Entrée en
+vigueur et
+exécution
+
+Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi
+et arrête les prescriptions d’exécution. Les cantons édictent les dispositions d’exécution requises pour les tâches que la loi leur attribue.162
+Date de l’entrée en vigueur: 1er juillet 1958163
+
 Dispositions transitoires de la modification
-du 24 mars 1995161
+du 24 mars 1995164
 1 Les dispositions de la présente loi seront appliquées la première fois
 
 au cours de l’exercice 1996. Le département peut accorder aux entreprises un délai transitoire de deux ans au maximum pour leur permettre d’introduire la répartition sectorielle. Pendant cette période, l’indemnité est calculée sur la base d’un compte prévisionnel pour l’ensemble de l’entreprise.
 2 Jusqu’en 1998 au plus tard, les parts calculées sur la base des comp-
 
 tes des entreprises en 1992, modifiées en fonction du montant prévu
-par les mesures d’assainissement 1992 des finances fédérales162, seront
+par les mesures d’assainissement 1992 des finances fédérales165, seront
 valables pour les parts cantonales (pourcentage).
 3 Jusqu’à une réglementation conventionnelle de l’offre des prestations
 
 et de l’indemnisation y afférente, sont déterminantes les prestations
+160
+161
+162
+
+[RS 7 247]
+RS 742.147.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
+Phrase introduite par le ch. I de la LF du 24 mars 1995, en vigueur depuis le
+1er janv. 1996 (RO 1995 3680; FF 1994 I 485).
+163 ACF du 24 juin 1958 (RO 1958 370)
+164 RO 1995 3680; FF 1994 I 485
+165 FF 1992 III 341
+
+41
+
+742.101
+
+Chemins de fer
+
 conformes à l’offre en vigueur au moment de l’entrée en vigueur de la
 loi révisée, mais au plus tard jusqu’au changement d’horaire de 1999.
 4 Aussi longtemps que le droit cantonal ne désigne pas d’autres autori-
@@ -2687,35 +2710,19 @@ tés, les gouvernements cantonaux sont habilités, d’ici au 31 décembre
 1998, à conclure des conventions aux termes de l’art. 51, dans les
 limites des prestations assurées jusqu’ici.
 
-Dispositions finales de la modification du 20 mars 1998163
+Dispositions finales de la modification du 20 mars 1998166
 1 Les concessions existantes demeurent valables. Sauf disposition con-
 
 traire, elles s’appliquent jusqu’à leur échéance tant à la construction et
-à l’exploitation de l’infrastructure qu’au transport régulier des voyageurs au sens de l’art. 4 de la loi fédérale du 18 juin 1993 sur le transport de voyageurs et les entreprises de transport par route164.
+à l’exploitation de l’infrastructure qu’au transport régulier des voyageurs au sens de l’art. 4 de la loi fédérale du 18 juin 1993 sur le transport de voyageurs et les entreprises de transport par route167.
 2 L’autorité de surveillance statue sur les litiges liés à l’accès au réseau
 
 jusqu’à ce que le Conseil fédéral institue la commission d’arbitrage.
 
-161
-162
-163
-164
-
-RO 1995 3680; FF 1994 I 485
-FF 1992 III 341
-RO 1998 2835; FF 1997 I 853
-RS 744.10
-
-41
-
-742.101
-
-Chemins de fer
-
-Dispositions finales de la modification du 18 juin 1999165
+Dispositions finales de la modification du 18 juin 1999168
 1 L’arrêté fédéral du 21 juin 1991 sur la procédure d’approbation des
 
-plans pour les grands projets de chemin de fer166 est abrogé.
+plans pour les grands projets de chemin de fer169 est abrogé.
 2 Les demandes d’approbation des plans en cours d’examen lors de
 
 l’entrée en vigueur de la présente modification sont régies par les nouvelles règles de procédure.
@@ -2723,11 +2730,15 @@ l’entrée en vigueur de la présente modification sont régies par les nouvell
 
 dure.
 
-165
 166
+167
+168
+169
 
 42
 
+RO 1998 2835; FF 1997 I 853
+RS 744.10
 RO 1999 3071; FF 1998 2221
 [RO 1991 1319]
 
@@ -2735,7 +2746,7 @@ RO 1999 3071; FF 1998 2221
 
 Loi fédérale
 
-Annexe167
+Annexe170
 (art. 18, al. 2, let. b)
 
 1. Projets des Chemins de fer fédéraux suisses
@@ -2788,14 +2799,14 @@ Coire–Arosa dans la gare de Coire
 Introduction souterraine du BD à Dietikon
 
 3. Projets mis à l’enquête conformément à l’art. 12 de l’arrêté
-du 4 octobre 1991 sur le transit alpin168
+du 4 octobre 1991 sur le transit alpin171
 
-167
+170
 
 Introduite par le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la simplification des
 procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
 FF 1998 2221).
-168 RS 742.104
+171 RS 742.104
 
 43
 

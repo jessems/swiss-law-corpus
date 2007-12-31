@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1958/335_341_347"
 title: "Eisenbahngesetz vom 20. Dezember 1957 (EBG)"
 short: "EBG"
 lang: "de"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/335_341_347/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1958-335_341_347-20070501-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/335_341_347/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1958-335_341_347-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Eisenbahngesetz
 742.101
 
 (EBG)1
-vom 20. Dezember 1957 (Stand am 1. Mai 2007)
+vom 20. Dezember 1957 (Stand am 1. Januar 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 23, 24ter, 26, 34 Absatz 2, 36 und 64 der Bundesverfassung2,3
@@ -429,8 +429,7 @@ Im Übrigen gilt das Bundesstrafrechtspflegegesetz vom 15. Juni
 Bund trägt die Untersuchungskosten. Er greift auf Personen
 zurück, die einen Unfall vorsätzlich oder grobfahrlässig verursacht
 haben. Er kann auch andere Verfahrensbeteiligte zur Kostentragung
-heranziehen, soweit sie das Verfahren verursacht oder wesentlich
-ausgeweitet haben.17
+heranziehen, soweit sie das Verfahren verursacht oder wesentlich ausgeweitet haben.17
 
 Art. 16
 5. Geschäftsbericht, Statistik
@@ -1802,24 +1801,28 @@ Art. 53
 V. Finanzielle
 Aufteilung
 
-1 Die Anteile von Bund und Kantonen an der Abgeltung werden durch
+1 Der Anteil des Bundes an der gesamten Abgeltung der durch Bund
 
-den Bundesrat festgelegt, nachdem er dazu die Kantone angehört hat.
-Berücksichtigt werden insbesondere die Finanzkraft sowie die strukturellen Voraussetzungen der Kantone.
-2 Der Anteil des Bundes beträgt mindestens 36 und höchstens 94 Pro-
+und Kantone gemeinsam bestellten Angebote im Regionalverkehr
+beträgt 50 Prozent.98
+2 Der Bundesrat legt mindestens alle vier Jahre die Anteile des Bundes
 
-zent.98
-
+und der einzelnen Kantone an der Abgeltung fest. Er hört vorher die
+Kantone an und berücksichtigt ihre strukturellen Voraussetzungen.99
 96
 97
 98
+
+99
 
 Satz aufgehoben durch Anhang Ziff. 75 des Verwaltungsgerichtsgesetzes vom
 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (SR 173.32).
 Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Jan. 1999
 (AS 1998 2835 2844; BBl 1997 I 909).
-Fassung gemäss Ziff. I 8 des BG vom 19. März 1999 über das Stabilisierungsprogramm
-1998, in Kraft seit 1. Jan. 2000 (AS 1999 2374 2385; BBl 1999 4).
+Fassung gemäss Ziff. II 19 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+Fassung gemäss Ziff. II 19 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
 
 27
 
@@ -1827,6 +1830,7 @@ Fassung gemäss Ziff. I 8 des BG vom 19. März 1999 über das Stabilisierungspro
 
 Eisenbahnen
 
+2bis Er regelt die maximale zwischenzeitliche Abweichung vom Bundesanteil nach Absatz 1.100
 3 Sind an einer Linie mehrere Kantone beteiligt, so bemessen sich ihre
 
 Anteile, soweit keine andere Übereinkunft getroffen wird, nach der
@@ -1847,8 +1851,8 @@ Ermittlung des kommerziellen Wertes einer Transportunternehmung
 Art. 55
 Aufgehoben
 
-Siebenter Abschnitt: Darlehen und Finanzhilfen99
-Art. 56100
+Siebenter Abschnitt: Darlehen und Finanzhilfen101
+Art. 56102
 I. Technische
 Verbesserungen
 
@@ -1860,23 +1864,19 @@ Art. 57
 II. Umstellung
 des Betriebes
 
+100
+
 1 Der
 
 Bund kann die Einführung von Strassentransportdiensten als
 Ergänzung oder an Stelle der Bahn fördern, wenn dadurch der Verkehr
 wirtschaftlicher bedient werden kann. Die bisherige Bedienung des
-Verkehrs soll, im Ganzen betrachtet, gewährleistet bleiben oder durch
-entsprechende Vorteile aufgewogen werden.
 
-2 Bahnbedienstete, die sich dazu eignen, sind in den Ersatzbetrieb zu
-
-übernehmen. Die Bedingungen für den Erwerb des Führerausweises
-für Motor- und Trolleybusfahrzeuge sind ihnen zu erleichtern.
-99
-
-Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Jan. 1996
+Eingefügt durch Ziff. II 19 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+101 Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Jan. 1996
 (AS 1995 3680; BBl 1994 I 497).
-100 Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Jan. 1996
+102 Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Jan. 1996
 (AS 1995 3680; BBl 1994 I 497).
 
 28
@@ -1885,6 +1885,12 @@ Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Jan. 1996
 
 Bundesgesetz
 
+Verkehrs soll, im Ganzen betrachtet, gewährleistet bleiben oder durch
+entsprechende Vorteile aufgewogen werden.
+2 Bahnbedienstete, die sich dazu eignen, sind in den Ersatzbetrieb zu
+
+übernehmen. Die Bedingungen für den Erwerb des Führerausweises
+für Motor- und Trolleybusfahrzeuge sind ihnen zu erleichtern.
 3 Bahnbedienstete, die mangels Eignung nicht übernommen werden
 
 können, haben gegenüber ihrem bisherigen Arbeitgeber Anspruch auf
@@ -1896,14 +1902,14 @@ verpflichten, die Personalfürsorgeeinrichtungen der Bahnunternehmung weiterzuf�
 Kasse vorgeschriebenen Beiträge zu entrichten. Nach Anhörung der
 Beteiligten kann das Bundesamt den Anschluss des Personals an eine
 andere Gewähr bietende Fürsorgeeinrichtung anordnen und die Beteiligten verpflichten, ihre Beiträge an diese zu leisten.
-Art. 58101
-Art. 59102
+Art. 58103
+Art. 59104
 III. Naturschäden
 
 Der Bund kann den von grossen Naturschäden betroffenen Transportunternehmungen Finanzhilfen an die Kosten der Wiederherstellung
 oder des Ersatzes beschädigter oder zerstörter Anlagen und Fahrzeuge
 sowie an die Kosten der Räumungsarbeiten gewähren.
-Art. 60103
+Art. 60105
 
 IV. Mitwirkung
 der Kantone
@@ -1911,29 +1917,14 @@ der Kantone
 Die Leistungen des Bundes nach den Artikeln 56 und 57 setzen die
 Mitwirkung der Kantone voraus, soweit es sich nicht um Investitionen
 handelt, die Angeboten nach Artikel 49 Absatz 3 dienen.
-Art. 61104
 
-V. Finanzielle
-Aufteilung
-
-1 Der Anteil des Bundes an den Leistungen für technische Verbesse-
-
-rungen (Art. 56) beträgt mindestens 5 und höchstens 50 Prozent. Im
-Übrigen gelten die Bestimmungen von Artikel 53 Absätze 1, 3, 4 und
-5.
-2 Der Bundesrat kann in Ausnahmefällen bei finanziell besonders stark
-
-belasteten Kantonen seinen Anteil auf 85 Prozent erhöhen.
-
-101
-102
+103
+104
 
 Aufgehoben durch Ziff. I des BG vom 24. März 1995 (AS 1995 3680; BBl 1994 I 497).
 Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Jan. 1996
 (AS 1995 3680; BBl 1994 I 497).
-103 Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Jan. 1996
-(AS 1995 3680; BBl 1994 I 497).
-104 Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Jan. 1996
+105 Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Jan. 1996
 (AS 1995 3680; BBl 1994 I 497).
 
 29
@@ -1942,10 +1933,21 @@ Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Jan. 1996
 
 Eisenbahnen
 
+Art. 61106
+V. Finanzielle
+Aufteilung
+
+1 Der Anteil des Bundes an den Leistungen für technische Verbesse-
+
+rungen (Art. 56) beträgt mindestens 5 und höchstens 50 Prozent. Im
+Übrigen gilt Artikel 53 Absätze 2–5.107
+2 Der Bundesrat kann in Ausnahmefällen bei finanziell besonders stark
+
+belasteten Kantonen seinen Anteil auf 85 Prozent erhöhen.
 3 Der Anteil des Bundes an den Leistungen für die Umstellung des
 
 Betriebes (Art. 57) bemisst sich nach Artikel 53.
-Art. 61a105 106
+Art. 61a108 109
 VI. Mehrjähriger
 Verpflichtungskredit
 
@@ -1954,8 +1956,8 @@ den Artikeln 56, 57 und 59 vorgesehene Hilfe mit einem mehrjährigen
 Verpflichtungskredit.
 
 Achter Abschnitt:
-Trennung von Verkehr und Infrastruktur107
-Art. 62108
+Trennung von Verkehr und Infrastruktur110
+Art. 62111
 1 Der Betrieb der Infrastruktur ist in der Rechnung der Unternehmung
 
 von anderen Tätigkeiten zu trennen.
@@ -1969,44 +1971,53 @@ kleinere Bahnunternehmungen von dieser Pflicht befreien.
 Rahmen des Netzzugangs gemeinsam benützt werden müssen, insbesondere der Fahrweg, die Stromversorgungsanlagen einschliesslich
 Unterwerke, die Sicherungsanlagen, die Publikumsanlagen, die öffentlichen Verladeanlagen und die Rangierbahnhöfe. Die Stromlieferung
 wird ebenfalls zur Infrastruktur gezählt. Anlagen und Einrichtungen
-für den Unterhalt des Rollmaterials, Kraftwerke und Übertragungsleitungen, Verkaufsanlagen und Verkaufspersonal sowie Rangierleistungen ausserhalb von Rangierbahnhöfen können ebenfalls der
-Infrastruktur zugeordnet werden, sind aber nicht Gegenstand des Netzzugangs. Sie dürfen in der Infrastrukturrechnung keine ungedeckten
-Kosten verursachen.
-
-105
 106
+107
 
+108
+109
+110
+111
+
+30
+
+Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 3680; BBl 1994 I 497).
+Fassung gemäss Ziff. II 19 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
 Ursprünglich Art. 60a.
 Eingefügt durch Anhang Ziff. 16 des BG vom 5. Okt. 1990 über Finanzhilfen und
 Abgeltungen, in Kraft seit 1. April 1991 (SR 616.1).
-107 Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Jan. 1999
+Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Jan. 1999
 (AS 1998 2835 2844; BBl 1997 I 909).
-108 Aufgehoben durch Art. 9 des BB vom 5. Juni 1959 über Annäherung von Tarifen
+Aufgehoben durch Art. 9 des BB vom 5. Juni 1959 über Annäherung von Tarifen
 konzessionierter Bahnunternehmungen an jene der Schweizerischen Bundesbahnen
 [AS 1959 801]. Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit
 1. Jan. 1999 (AS 1998 2835 2844; BBl 1997 I 909).
-
-30
 
 742.101
 
 Bundesgesetz
 
+für den Unterhalt des Rollmaterials, Kraftwerke und Übertragungsleitungen, Verkaufsanlagen und Verkaufspersonal sowie Rangierleistungen ausserhalb von Rangierbahnhöfen können ebenfalls der
+Infrastruktur zugeordnet werden, sind aber nicht Gegenstand des Netzzugangs. Sie dürfen in der Infrastrukturrechnung keine ungedeckten
+Kosten verursachen.
+
 Neunter Abschnitt: Rechnungswesen
-Art. 63109
+Art. 63112
 I. Grundsätze
 
 1 Das Departement regelt durch Verordnung nach Konsultation des
 
 Eidgenössischen Finanzdepartementes und der Kantone die Rechnungslegung der konzessionierten Transportunternehmungen. Wo es
 keine besonderen Bestimmungen erlässt, gelten die Vorschriften des
-Obligationenrechtes110 über die kaufmännische Buchführung sowie
+Obligationenrechtes113 über die kaufmännische Buchführung sowie
 über die Erfolgsrechnung und die Bilanz der Aktiengesellschaften.
 2 Das Departement kann insbesondere weitere Buchungs-, Bilanzie-
 
 rungs- und Abschreibungsvorschriften sowie Bestimmungen über die
 Rückstellungen, die Baurechnung, die Spartengliederung, die Linienerfolgsrechnung und die Auskunftspflicht gegenüber Bund und Kantonen erlassen.
-Art. 64111
+Art. 64114
 II. Ausweis des
 Unternehmungserfolgs
 
@@ -2017,21 +2028,13 @@ diesen auf die neue Rechnung vor.
 2 Übersteigen die Erträge und die von Bund und Kantonen erbrachten
 
 finanziellen Leistungen die Gesamtaufwendungen, so bleibt den Unternehmungen ein Ertragsüberschuss zur Verfügung. Sie stellen diesen, soweit er aus abgeltungsberechtigten Sparten stammt, zur Deckung künftiger Fehlbeträge zurück.
-Art. 65112
-III. Reserve
 
-5 Prozent des Jahresgewinnes sind der allgemeinen Reserve zuzuweisen, bis diese 20 Prozent des einbezahlten Aktienkapitals erreicht. Die
-allgemeine Reserve darf nur zur Deckung von Verlusten verwendet
-werden.
-
-109
+112
 
 Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Jan. 1996
 (AS 1995 3680; BBl 1994 I 497).
-110 SR 220
-111 Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Jan. 1996
-(AS 1995 3680; BBl 1994 I 497).
-112 Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Jan. 1996
+113 SR 220
+114 Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Jan. 1996
 (AS 1995 3680; BBl 1994 I 497).
 
 31
@@ -2040,25 +2043,31 @@ Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Jan. 1996
 
 Eisenbahnen
 
+Art. 65115
+III. Reserve
+
+5 Prozent des Jahresgewinnes sind der allgemeinen Reserve zuzuweisen, bis diese 20 Prozent des einbezahlten Aktienkapitals erreicht. Die
+allgemeine Reserve darf nur zur Deckung von Verlusten verwendet
+werden.
+Art. 66–69116
+
 IV. - VI. ...
 
-Art. 66–69113
-
+Art. 70
 VII. Rechnungsprüfung
 
 1 Die Rechnungen und Bilanzen sind auf Ende des Geschäftsjahres
 
-Art. 70
 abzuschliessen und von den Transportunternehmungen, die Beiträge
 oder Darlehen nach den Artikeln 49, 56 und 57 erhalten, mit den dazu
-gehörenden Nachweisen dem Bundesamt zur Prüfung und Genehmigung einzureichen.114 Vorbehalten bleibt die Einholung besonderer
+gehörenden Nachweisen dem Bundesamt zur Prüfung und Genehmigung einzureichen.117 Vorbehalten bleibt die Einholung besonderer
 Nachweise über den Reinertrag und das Anlagenvermögen einzelner
 Linien, die nach der Konzession besondere Rückkaufsobjekte bilden.
 2 Das Bundesamt prüft, ob die Rechnungen mit den Vorschriften der
 
 Eisenbahngesetzgebung und den darauf basierenden Vereinbarungen
-öffentlicher Körperschaften mit der Transportunternehmung über Beiträge und Darlehen übereinstimmen.115 Das Bundesamt ist befugt, in
-die gesamte Geschäftsführung der Transportunternehmung116 Einsicht
+öffentlicher Körperschaften mit der Transportunternehmung über Beiträge und Darlehen übereinstimmen.118 Das Bundesamt ist befugt, in
+die gesamte Geschäftsführung der Transportunternehmung119 Einsicht
 zu nehmen.
 Art. 71
 VIII. Streitigkeiten
@@ -2066,22 +2075,24 @@ VIII. Streitigkeiten
 1 Entsprechen die Rechnungen und Ausweise nicht den in den Arti-
 
 keln 63 und 70 genannten Vorschriften, so trifft das Bundesamt nach
-Anhörung der Transportunternehmung117 die nötigen Verfügungen.
+Anhörung der Transportunternehmung120 die nötigen Verfügungen.
 2 Wird die Genehmigung wegen Anständen über die Verwendung des
 
 Reingewinnes versagt, so darf über den strittigen Betrag erst verfügt
 werden, wenn die Sache rechtskräftig entschieden ist.
-3 ...118
-
-113
-114
+3 ...121
 115
 116
 117
 118
+119
+120
+121
 
 32
 
+Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 3680; BBl 1994 I 497).
 Aufgehoben durch Ziff. I des BG vom 24. März 1995 (AS 1995 3680; BBl 1994 I 497).
 Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Jan. 1999
 (AS 1998 2835 2844; BBl 1997 I 909).
@@ -2099,30 +2110,30 @@ Vereinfachung von Entscheidverfahren (AS 1999 3071; BBl 1998 2591).
 Bundesgesetz
 
 Art. 72
-IX. Revisionsstelle119
+IX. Revisionsstelle122
 
-1 Wahl und Obliegenheiten der Revisionsstelle120 richten sich unter
+1 Wahl und Obliegenheiten der Revisionsstelle123 richten sich unter
 Vorbehalt der nachfolgenden Bestimmungen nach den Vorschriften
-des Obligationenrechtes121 über die Revisionsstelle122 der Aktiengesellschaften.
-2 Wird als Revisionsstelle123 nicht eine Treuhandgesellschaft oder ein
+des Obligationenrechtes124 über die Revisionsstelle125 der Aktiengesellschaften.
+2 Wird als Revisionsstelle126 nicht eine Treuhandgesellschaft oder ein
 
 Revisionsverband bestellt, so muss wenigstens eines ihrer Mitglieder
 ein Büchersachverständiger sein; er ist als Obmann zu bezeichnen.
 3 Die
 
-Revisionsstelle124 hat in ihrem Bericht festzustellen, ob die
+Revisionsstelle127 hat in ihrem Bericht festzustellen, ob die
 Rechnungen durch das Bundesamt genehmigt und welche Vorbehalte
 von ihm angebracht worden sind.
+Art. 73128
 
 X. ...
 
-Art. 73125
 Art. 74
 XI. Revisionsbericht bei
 Herabsetzung
 des Grundkapitals
 
-Der bei Herabsetzung des Grundkapitals126 in Artikel 732 des Obligationenrechtes127 vorgeschriebene besondere Revisionsbericht kann für
+Der bei Herabsetzung des Grundkapitals129 in Artikel 732 des Obligationenrechtes130 vorgeschriebene besondere Revisionsbericht kann für
 die diesem Gesetz unterstellten Aktiengesellschaften auch durch das
 Bundesamt erstattet werden.
 
@@ -2137,17 +2148,17 @@ jede konzessionierte Bahn gegen eine nach den Vorschriften dieses
 Gesetzes zu entrichtende Entschädigung erwerben.
 2 Das Recht des Rückkaufes steht auch den nach der Konzession dazu
 
-berechtigten Kantonen und Gemeinden zu. Haben Kantone oder Gemeinden eine Bahn erworben, so kann der Bund verlangen, dass sie
-ihm zu den in diesem Gesetz genannten Bedingungen abgetreten wird.
-119
-120
-121
+berechtigten Kantonen und Gemeinden zu. Haben Kantone oder Ge-
+
 122
 123
 124
 125
 126
 127
+128
+129
+130
 
 Wort gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Jan. 1996 (AS 1995 3680;
 BBl 1994 I 497).
@@ -2170,6 +2181,8 @@ SR 220
 
 Eisenbahnen
 
+meinden eine Bahn erworben, so kann der Bund verlangen, dass sie
+ihm zu den in diesem Gesetz genannten Bedingungen abgetreten wird.
 3 Der Erwerb ist der Bahnunternehmung in jedem Fall drei Jahre vor
 
 dem Zeitpunkt anzukündigen, in welchem sie ins Eigentum des Erwerbers übergehen soll.
@@ -2218,12 +2231,12 @@ Darlehen an den Erwerbspreis.
 
 Bundesgesetz
 
-Art. 79128
+Art. 79131
 IV. Streitigkeiten
 
 Ist die Festsetzung des Erwerbspreises streitig, so erlässt das Bundesamt eine Verfügung.
 
-Elfter Abschnitt:129 ...
+Elfter Abschnitt:132 ...
 Art. 80–87
 
 Zwölfter Abschnitt:
@@ -2242,28 +2255,22 @@ von 50 bis 10 000 Franken bestraft.
 Person des öffentlichen oder privaten Rechtes oder einer Handelsgesellschaft begangen, so finden die Strafbestimmungen auf die Personen Anwendung, welche für sie gehandelt haben oder hätten handeln
 sollen, unter solidarischer Mithaftung der juristischen Person oder
 Handelsgesellschaft für Busse und Kosten.
-3 Die Bestimmungen des Strafgesetzbuches130 sowie des Bundesgesetzes vom 18. Februar 1878131 betreffend Handhabung der Bahnpolizei
+3 Die Bestimmungen des Strafgesetzbuches133 sowie des Bundesgesetzes vom 18. Februar 1878134 betreffend Handhabung der Bahnpolizei
 bleiben vorbehalten.
 4 Die Verfolgung und Beurteilung der Zuwiderhandlungen liegt den
 
 Kantonen ob. Urteile und Einstellungsbeschlüsse sind nach ihrem
 Erlass ohne Verzug in vollständiger Ausfertigung der Bundesanwaltschaft zuhanden des Bundesrates unentgeltlich mitzuteilen.
-Art. 89
-II. Verwaltungsmassnahmen
 
-1 Beamte, Angestellte oder andere Bedienstete einer konzessionierten
-
-Unternehmung, die in der Ausübung ihrer Funktionen wiederholt zu
-
-128
+131
 
 Fassung gemäss Anhang Ziff. 15 der V vom 3. Febr. 1993 über Vorinstanzen des
 Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit 1. Jan. 1994
 [AS 1993 901].
-129 Aufgehoben durch Ziff. I 8 des BG vom 24. März 1995 über die Sanierungsmassnahmen
+132 Aufgehoben durch Ziff. I 8 des BG vom 24. März 1995 über die Sanierungsmassnahmen
 1994 (AS 1995 3517; BBl 1995 I 89).
-130 SR 311.0
-131 SR 742.147.1
+133 SR 311.0
+134 SR 742.147.1
 
 35
 
@@ -2271,6 +2278,12 @@ Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit 1. 
 
 Eisenbahnen
 
+Art. 89
+II. Verwaltungsmassnahmen
+
+1 Beamte, Angestellte oder andere Bedienstete einer konzessionierten
+
+Unternehmung, die in der Ausübung ihrer Funktionen wiederholt zu
 begründeten Klagen Anlass geben, sind auf Begehren des Bundesamtes von diesen Funktionen zu entheben. Das gleiche gilt für Mitglieder von Organen der Bahnunternehmung, welche vorübergehend
 oder dauernd solche Funktionen ausüben.
 2 Wird eine rechtskräftige Verfügung des Bundesamtes nach vorausge-
@@ -2279,7 +2292,7 @@ gangener Mahnung nicht innert angemessener Frist befolgt, so kann
 das Bundesamt sie, unbeschadet der Einleitung oder des Ausganges
 eines Strafverfahrens, auf Kosten des Säumigen durchführen oder
 durchführen lassen.
-Art. 90132
+Art. 90135
 
 Dreizehnter Abschnitt:
 Übergangs- und Schlussbestimmungen
@@ -2296,8 +2309,7 @@ Reingewinn abhängige Herabsetzung oder Erhöhung der Taxen.
 2 Die Bestimmungen der Konzessionen über den Rückkauf bleiben bis
 
 zum Ablauf ihrer Geltungsdauer in Kraft.
-Art. 92133
-
+Art. 92136
 II. ...
 
 Art. 93
@@ -2306,24 +2318,18 @@ Nachlassvertrag
 nach Aufhebung
 der Konzession
 
-1 Ist die Konzession nach Artikel 8 oder 90 dieses Gesetzes aufgeho-
-
-ben, so richtet sich die Zwangsliquidation der Bahnunternehmung
-nach den Bestimmungen des Schuldbetreibungs- und Konkursgesetzes
-vom 11. April 1889134. Dagegen wird das gemäss Artikel 9 des Bundesgesetzes vom 25. September 1917135 über Verpfändung und
-Zwangsliquidation von Eisenbahn- und Schifffahrtsunternehmungen
-verpfändete Vermögen nach den Bestimmungen des letztgenannten
-Gesetzes verwertet und verteilt. Im Übrigen findet dessen Artikel 15
-Anwendung.
-2 Das gleiche gilt für den Nachlassvertrag. Artikel 52 Ziffern 1, 3–7
-
-des Bundesgesetzes vom 25. September 1917 über die Verpfändung
-132
-133
-134
 135
+136
+137
+138
 
 36
+
+1 Ist die Konzession nach Artikel 8 oder 90 dieses Gesetzes aufgeho-
+
+ben, so richtet sich die Zwangsliquidation der Bahnunternehmung nach
+den Bestimmungen des Schuldbetreibungs- und Konkursgesetzes vom
+11. April 1889137. Dagegen wird das gemäss Artikel 9 des Bundesgesetzes vom 25. September 1917138 über Verpfändung und Zwangsliquidation von Eisenbahn- und Schifffahrtsunternehmungen verpfändete Vermögen nach den Bestimmungen des letztgenannten Gesetzes
 
 Aufgehoben durch Ziff. I des BG vom 20. März 1998 (AS 1998 2835; BBl 1997 I 909).
 Aufgehoben durch Ziff. I des BG vom 20. März 1998 (AS 1998 2835; BBl 1997 I 909).
@@ -2334,14 +2340,18 @@ SR 742.211
 
 Bundesgesetz
 
+verwertet und verteilt. Im Übrigen findet dessen Artikel 15 Anwendung.
+2 Das gleiche gilt für den Nachlassvertrag. Artikel 52 Ziffern 1, 3–7
+
+des Bundesgesetzes vom 25. September 1917 über die Verpfändung
 und Zwangsliquidation von Eisenbahn- und Schifffahrtsunternehmungen finden Anwendung.
-Art. 94136
+Art. 94139
 IV. Gebühren
 
 Das Departement setzt die für den Vollzug dieses Gesetzes zu erhebenden Gebühren fest.
 Art. 95
 
-1 Die Artikel 3, 7–9,137 15, 21, 22, 39–44, 46–48, 88, 89 und 94 sowie
+1 Die Artikel 3, 7–9,140 15, 21, 22, 39–44, 46–48, 88, 89 und 94 sowie
 V. Anwendung
 der Eisenbahnder
 dritte, sechste, siebente und neunte Abschnitt dieses Gesetzes gelgesetzgebung
@@ -2350,34 +2360,31 @@ ten
 sinngemäss
 für die vom Bund konzessionierten SchifffahrtsunterUnternehmungen
 
-nehmungen und die von den Schweizerischen Bundesbahnen mitbetriebene Fähre Romanshorn–Friedrichshafen.138
+nehmungen und die von den Schweizerischen Bundesbahnen mitbetriebene Fähre Romanshorn–Friedrichshafen.141
 2 Der sechste, der siebente und der neunte Abschnitt dieses Gesetzes
 
 gelten auch für die konzessionierten Automobil- und Trolleybuslinien,
-soweit sie nicht ausschliesslich dem Orts- oder Ausflugsverkehr dienen.139
-2bis Der sechste Abschnitt gilt auch für Luftseilbahnen und den Postautodienst, der siebente auch für Luftseilbahnen.140
+soweit sie nicht ausschliesslich dem Orts- oder Ausflugsverkehr dienen.142
+2bis Der sechste Abschnitt gilt auch für Luftseilbahnen und den Postautodienst, der siebente auch für Luftseilbahnen.143
 3 Die Artikel 88, 89 und 94 finden auf Trolleybusunternehmungen
 
 Anwendung.
 4 Die Artikel 15, 88, 89 und 94 gelten sinngemäss für die vom Bund
 
 konzessionierten Luftseil- und Sesselbahnunternehmungen, Aufzüge
-und Schlittenseilbahnen.141
+und Schlittenseilbahnen.144
 5 Soweit es zur Erzielung einheitlicher Rechtsgrundlagen für verschie-
 
 dene Arten von Verkehrsbetrieben zweckmässig erscheint, ist der
 Bundesrat befugt, die Anwendung von Bestimmungen dieses und
 anderer Gesetze über Eisenbahnen auf Transportdienste auszudehnen,
-welche in Ergänzung oder an Stelle der Bahn von ihr oder andern
-Unternehmungen betrieben werden.
-
-136
-
-137
-138
 139
+
 140
 141
+142
+143
+144
 
 Fassung gemäss Anh. Ziff. II 5 des BG vom 22. März 2002 über die Anpassung von
 Organisationsbestimmungen des Bundesrechts, in Kraft seit 1. Febr. 2003
@@ -2398,6 +2405,8 @@ Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Jan. 1999
 
 Eisenbahnen
 
+welche in Ergänzung oder an Stelle der Bahn von ihr oder andern
+Unternehmungen betrieben werden.
 Art. 96
 VI. Änderung
 und Aufhebung
@@ -2408,53 +2417,48 @@ früherer Erlasse
 ben, namentlich:
 1.
 
-das Bundesgesetz vom 23. Dezember 1872142 über den Bau
+das Bundesgesetz vom 23. Dezember 1872145 über den Bau
 und Betrieb der Eisenbahnen auf dem Gebiet der Schweizerischen Eidgenossenschaft;
 
 2.
 
-das Bundesgesetz vom 28. Juni 1889143 betreffend die Hilfskassen der Eisenbahn- und Dampfschiffgesellschaften;
+das Bundesgesetz vom 28. Juni 1889146 betreffend die Hilfskassen der Eisenbahn- und Dampfschiffgesellschaften;
 
 3.
 
-das Bundesgesetz vom 28. Juni 1895144 betreffend das Stimmrecht der Aktionäre von Eisenbahngesellschaften und die Beteiligung des Staates bei deren Verwaltung;
+das Bundesgesetz vom 28. Juni 1895147 betreffend das Stimmrecht der Aktionäre von Eisenbahngesellschaften und die Beteiligung des Staates bei deren Verwaltung;
 
 4.
 
-das Bundesgesetz vom 27. März 1896145 über das Rechnungswesen der Eisenbahnen;
+das Bundesgesetz vom 27. März 1896148 über das Rechnungswesen der Eisenbahnen;
 
 5.
 
-das Bundesgesetz vom 21. Dezember 1899146 über Bau und
+das Bundesgesetz vom 21. Dezember 1899149 über Bau und
 Betrieb der schweizerischen Nebenbahnen, unter Vorbehalt
 von Artikel 92 dieses Gesetzes;
 
 6.
 
-das Bundesgesetz vom 18. Juni 1914147 betreffend die Gebühren für Konzessionen von Transportanstalten;
+das Bundesgesetz vom 18. Juni 1914150 betreffend die Gebühren für Konzessionen von Transportanstalten;
 
 7.
 
-Artikel 111 Buchstaben c-e des Bundesgesetzes vom 16. Dezember 1943148 über die Organisation der Bundesrechtspflege;
+Artikel 111 Buchstaben c-e des Bundesgesetzes vom 16. Dezember 1943151 über die Organisation der Bundesrechtspflege;
 
 8.
 
-Artikel 9 und der letzte Satz des Artikels 11 des Bundesgesetzes vom 18. Februar 1878149 betreffend Handhabung der
+Artikel 9 und der letzte Satz des Artikels 11 des Bundesgesetzes vom 18. Februar 1878152 betreffend Handhabung der
 Bahnpolizei;
 
 9.
 
-Artikel 17 Absatz 1 des Bundesgesetzes vom 29. März 1950150
+Artikel 17 Absatz 1 des Bundesgesetzes vom 29. März 1950153
 über die Trolleybusunternehmungen;
 
-10. der Bundesbeschluss vom 23. Dezember 1904151 betreffend
+10. der Bundesbeschluss vom 23. Dezember 1904154 betreffend
 Ermächtigung des Bundesrates zur Bewilligung von Änderungen des Betriebssystems bei Eisenbahnen;
-11. der Bundesbeschluss vom 14. Dezember 1921152 betreffend
-die Berechnung des Reinertrages der Privatbahnen, unter Vorbehalt von Artikel 92 dieses Gesetzes;
 
-142
-143
-144
 145
 146
 147
@@ -2463,6 +2467,8 @@ die Berechnung des Reinertrages der Privatbahnen, unter Vorbehalt von Artikel 92
 150
 151
 152
+153
+154
 
 38
 
@@ -2477,40 +2483,43 @@ Ziff. II 1]
 SR 742.147.1
 SR 744.21
 [BS 7 30]
-[BS 7 234; AS 1958 335 Art. 96 Abs. 1 Ziff. 11. AS 2003 210 Ziff. I 13]
 
 742.101
 
 Bundesgesetz
 
-12. der Bundesbeschluss vom 21. Juni 1907153 betreffend Unterstellung der konzessionierten Schifffahrtsunternehmungen unter die Bundesgesetzgebung über die Verpflichtung zur Abtretung von Privatrechten.
+11. der Bundesbeschluss vom 14. Dezember 1921155 betreffend
+die Berechnung des Reinertrages der Privatbahnen, unter Vorbehalt von Artikel 92 dieses Gesetzes;
+12. der Bundesbeschluss vom 21. Juni 1907156 betreffend Unterstellung der konzessionierten Schifffahrtsunternehmungen unter die Bundesgesetzgebung über die Verpflichtung zur Abtretung von Privatrechten.
 2 Unter Vorbehalt der gestützt darauf begründeten Rechte und Forde-
 
 rungen von Bund, Kantonen, Gemeinden und Privaten sind aufgehoben:
-13. das Bundesgesetz vom 2. Oktober 1919154 über die Unterstützung von privaten Eisenbahn- und Dampfschiffsunternehmungen zum Zwecke der Einführung des elektrischen Betriebes;
-14. das Bundesgesetz vom 6. April 1939155 über die Hilfeleistung
+13. das Bundesgesetz vom 2. Oktober 1919157 über die Unterstützung von privaten Eisenbahn- und Dampfschiffsunternehmungen zum Zwecke der Einführung des elektrischen Betriebes;
+14. das Bundesgesetz vom 6. April 1939158 über die Hilfeleistung
 an private Eisenbahn- und Schifffahrtsunternehmungen;
-15. das Bundesgesetz vom 21. Dezember 1949156 über die Ergänzung des Bundesgesetzes über die Hilfeleistung an private Eisenbahn- und Schifffahrtsunternehmungen;
-16. der Bundesbeschluss vom 18. Juni 1907157 betreffend die Bewilligung einer Subvention von 5 Millionen Franken an den
+15. das Bundesgesetz vom 21. Dezember 1949159 über die Ergänzung des Bundesgesetzes über die Hilfeleistung an private Eisenbahn- und Schifffahrtsunternehmungen;
+16. der Bundesbeschluss vom 18. Juni 1907160 betreffend die Bewilligung einer Subvention von 5 Millionen Franken an den
 Kanton Graubünden für den Bau einer Bahn von Bevers nach
 Schuls und von Ilanz nach Disentis;
-17. der Bundesbeschluss vom 18. Dezember 1918158 über Hilfeleistung an Not leidende Transportunternehmungen;
-18. der Bundesbeschluss vom 22. Oktober 1937159 über Krisenhilfe zur Aufrechterhaltung des Betriebes privater Eisenbahnen
+17. der Bundesbeschluss vom 18. Dezember 1918161 über Hilfeleistung an Not leidende Transportunternehmungen;
+18. der Bundesbeschluss vom 22. Oktober 1937162 über Krisenhilfe zur Aufrechterhaltung des Betriebes privater Eisenbahnen
 und Schiffsunternehmungen.
-3 Artikel 8 des Bundesgesetzes vom 18. Februar 1878160 betreffend die
+3 Artikel 8 des Bundesgesetzes vom 18. Februar 1878163 betreffend die
 Handhabung der Bahnpolizei erhält folgenden Wortlaut:
 
 ...
 
-153
-154
 155
 156
 157
 158
 159
 160
+161
+162
+163
 
+[BS 7 234; AS 1958 335 Art. 96 Abs. 1 Ziff. 11. AS 2003 210 Ziff. I 13]
 [BS 7 393]
 [BS 7 242]
 [BS 7 248; AS 1950 I 351 Art. 1 und 2]
@@ -2531,11 +2540,11 @@ Inkrafttreten
 und Vollzug
 
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens und erlässt
-die Vollzugsvorschriften. Soweit dieses Gesetz Aufgaben den Kantonen zuweist, erlassen diese die notwendigen Vollzugsvorschriften.161
-Datum des Inkrafttretens: 1. Juli 1958162
+die Vollzugsvorschriften. Soweit dieses Gesetz Aufgaben den Kantonen zuweist, erlassen diese die notwendigen Vollzugsvorschriften.164
+Datum des Inkrafttretens: 1. Juli 1958165
 
 Übergangsbestimmungen der Änderung
-vom 24. März 1995163
+vom 24. März 1995166
 1 Die Bestimmungen dieses Gesetzes werden erstmals für das Rech-
 
 nungsjahr 1996 angewendet. Das Eidgenössische Departement für
@@ -2544,9 +2553,8 @@ der Spartengliederung gewähren. Während dieser Frist erfolgt die
 Abgeltung aufgrund einer Planrechnung für die gesamte Unternehmung.
 2 Für die Kantonsanteile (Prozentsätze) gelten bis längstens 1998 die
 
-aufgrund der Unternehmensrechnungen 1992 ermittelten Anteile,
-berichtigt um den Betrag, der mit den Sanierungsmassnahmen 1992
-für den Bundeshaushalt164 vorgesehen wurde.
+aufgrund der Unternehmensrechnungen 1992 ermittelten Anteile, berichtigt um den Betrag, der mit den Sanierungsmassnahmen 1992 für
+den Bundeshaushalt167 vorgesehen wurde.
 3 Bis zum Vorliegen einer vertraglichen Neuregelung des Leistungsan-
 
 gebots und der entsprechenden Abgeltung, längstens jedoch bis zum
@@ -2556,13 +2564,13 @@ Fahrplanwechsel 1999, sind die Leistungen gemäss dem beim Inkrafttreten des rev
 sind die Kantonsregierungen bis längstens am 31. Dezember 1998 zum
 Abschluss von Vereinbarungen nach Artikel 51 im Rahmen des bisherigen Leistungsumfanges ermächtigt.
 
-161
+164
 
 Zweiter Satz eingefügt durch Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Jan. 1996
 (AS 1995 3680; BBl 1994 I 497).
-162 BRB vom 24. Juni 1958 (AS 1958 362)
-163 AS 1995 3680; BBl 1994 I 497
-164 BBl 1992 III 349
+165 BRB vom 24. Juni 1958 (AS 1958 362)
+166 AS 1995 3680; BBl 1994 I 497
+167 BBl 1992 III 349
 
 40
 
@@ -2571,30 +2579,30 @@ Zweiter Satz eingefügt durch Ziff. I des BG vom 24. März 1995, in Kraft seit 1
 Bundesgesetz
 
 Übergangsbestimmungen der Änderung
-vom 20. März 1998165
+vom 20. März 1998168
 1 Bestehende
 
 Konzessionen bleiben in Kraft. Sofern die bisherige
 Konzession nichts anderes bestimmt, gilt sie bis zu ihrem Ablauf
 sowohl als Konzession für Bau und Betrieb der Infrastruktur wie auch
 als Konzession für die regelmässige Personenbeförderung im Sinne
-von Artikel 4 des Personenbeförderungsgesetzes vom 18. Juni 1993166.
+von Artikel 4 des Personenbeförderungsgesetzes vom 18. Juni 1993169.
 
 2 Bis zur Einsetzung der Schiedskommission durch den Bundesrat ent-
 
 scheidet die Aufsichtsbehörde über die Streitigkeiten im Zusammenhang mit dem Netzzugang.
 
-Schlussbestimmungen zur Änderung vom 18. Juni 1999167
-1 Der Bundesbeschluss vom 21. Juni 1991168 über das Plangenehmigungsverfahren für Eisenbahn-Grossprojekte wird aufgehoben.
+Schlussbestimmungen zur Änderung vom 18. Juni 1999170
+1 Der Bundesbeschluss vom 21. Juni 1991171 über das Plangenehmigungsverfahren für Eisenbahn-Grossprojekte wird aufgehoben.
 2 Gesuche, die im Zeitpunkt des Inkrafttretens dieser Änderung hängig
 
 sind, werden nach neuem Verfahrensrecht beurteilt.
 3 Auf hängige Beschwerden ist das alte Verfahrensrecht anwendbar.
 
-165
-166
-167
 168
+169
+170
+171
 
 AS 1998 2835; BBl 1997 I 909
 SR 744.10
@@ -2607,7 +2615,7 @@ AS 1999 3071; BBl 1998 2591
 
 Eisenbahnen
 
-Anhang169
+Anhang172
 (Art. 18 Abs. 2 Bst. b)
 
 1. Projekte der Schweizerischen Bundesbahnen
@@ -2666,13 +2674,13 @@ in Dietikon
 Bremgarten–Dietikon
 
 3. Auflageprojekte nach Artikel 12 des Alpentransit-Beschlusses
-vom 4. Oktober 1991170
+vom 4. Oktober 1991173
 
-169
+172
 
 Eingefügt durch Ziff. I 9 des BG vom 18. Juni 1999 über die Koordination und
 Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
 BBl 1998 2591).
-170 SR 742.104
+173 SR 742.104
 
 42
