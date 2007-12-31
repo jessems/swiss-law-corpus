@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "722.211"
 title: "Verordnung zum Gesetz über den Feuerschutz"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/112614/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/112619/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20864"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ Zu beziehen bei der Vereinigung Kantonaler Feuerversicherungen – http://bsvonl
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 722.211
 2. Abschnitt
@@ -109,7 +109,7 @@ Feuerschutz zu melden.
 3
 Das Amt für Feuerschutz kontrolliert alle zehn Jahre die Blitzschutzanlagen.
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 722.211
 5. Abschnitt
@@ -195,7 +195,7 @@ Fassung gemäss Änderung vom 9. Dez. 1998 (GS 26, 161); in Kraft am 1. Jan. 199
 Fassung gemäss Änderung vom 12. Dez. 2000 (GS 26, 893); in Kraft am 1. Jan. 2001.
 
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 722.211
 § 15
@@ -276,7 +276,7 @@ bzw. 40 % ausrichtet:
 Fassung gemäss Änderung vom 12. Dez. 2000 (GS 26, 893); in Kraft am 1. Jan. 2001.
 
 7
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 722.211
 Grössenklasse Gemeinde
@@ -393,9 +393,18 @@ Pikettfahrzeug
 
 722.211
 § 221)
-Beitragsberechtigtes Material, Beitragssätze
-An die Beschaffungskosten von Schlauchpflegeanlagen sowie von allgemeinem Feuerwehrmaterial, namentlich von Rettungs-, Lösch- und Beleuchtungsmaterial, von Atemschutz- und Funkgeräten sowie an die Beschaffungskosten der persönlichen Ausrüstung leistet die Gebäudeversicherung
-einen Beitrag von 20 %.
+Beitragsberechtigtes Material; Beitragssatz
+1
+An das gemäss den Weisungen des Amtes für Feuerschutz als beitragsberechtigt festgelegte Material und die von ihm bezeichneten Ausrüstungsgegenstände leistet die Gebäudeversicherung Pauschalbeiträge.
+2
+Der Pauschalbeitrag besteht aus
+a) einem Sockelbeitrag von Fr. 7500.– pro gemeindliche Feuerwehr zuzüglich Fr. 7500.– für die Stützpunktfeuerwehr und
+b) einem Beitrag von Fr. 2.50 je Million Franken des gesamten Gebäudeversicherungswertes in der betreffenden Gemeinde.
+3
+Für Betriebsfeuerwehren legt das Amt für Feuerschutz die Beiträge im
+Einzelfall fest.
+4
+Es kann die Beiträge kürzen, wenn den Weisungen des Amtes für Feuerschutz nicht oder nur teilweise entsprochen wird.
 § 23
 Beitragsberechtigte Bauten und Einrichtungen
 An Feuerwehr-Depots, die Eigentum der Gemeinde oder des Betriebes
@@ -416,24 +425,25 @@ a) 20 Jahren für Spezialfahrzeuge wie Autodrehleiter, schweres kombiniertes Lö
 b) 15 Jahren für Tanklösch-, Pikett-, Pionier- und ähnliche Fahrzeuge;
 c) 10 Jahren für Klein- und Occasionsfahrzeuge.
 2
-Für Bauten, Einrichtungen und Anlagen sowie für beitragsberechtigtes
-Feuerwehrmaterial gilt die übliche Haltedauer.
+Für Bauten, Einrichtungen und Anlagen gilt die übliche Haltedauer.1)
+1)
+
+Fassung gemäss Änderung vom 11. Dez. 2007 (GS 29, 553); in Kraft am 1. Jan. 2008.
+
+9
+2. A. – 1. 1. 2008 – 3
+
+722.211
 3
 Wird ein Fahrzeug vor Ablauf der Fristen nach Abs. 1 aus dem Verkehr gezogen oder werden Bauten, Einrichtungen, Anlagen und Feuerwehrmaterial vor
 Ablauf der üblichen Haltedauer nach Abs. 2 aufgegeben, ist der Beitrag für die
 nicht genutzten Jahre der Gebäudeversicherung zurückzuerstatten.1)
 4
-Feuerwehrmaterial wird ohne Beitragskürzung ersetzt, wenn es im Einsatz oder bei einer Übung derart beschädigt wird, dass eine Reparatur nicht
-mehr in Frage kommt oder unwirtschaftlich wäre. Unter den gleichen Voraussetzungen werden Feuerwehrfahrzeuge nach Ablauf der vorgeschriebenen
-Versicherung ohne Beitragskürzung ersetzt.
-1)
+Nach Ablauf der vorgeschriebenen Versicherungsdauer wird der Beitrag
+an Feuerwehrfahrzeuge ohne Kürzung ausgerichtet, wenn sie im Einsatz oder
+bei einer Übung derart beschädigt wurden, dass eine Reparatur nicht mehr in
+Frage kommt oder unwirtschaftlich wäre.2)
 
-Fassung gemäss Änderung vom 12. Dez. 2000 (GS 26, 893); in Kraft am 1. Jan. 2001.
-
-9
-2. A. – 1. 1. 2007 – 0
-
-722.211
 § 25
 Fahrzeugbestand der Stützpunktöl- und -chemiewehr
 Der Stützpunktöl- und -chemiewehr stehen folgende Fahrzeuge zur Verfügung:
@@ -457,6 +467,15 @@ Gebührenbezug
 Die Gebäudeversicherung stellt die Gebühren in Rechnung und besorgt
 das Inkasso.
 
+1)
+2)
+
+Fassung gemäss Änderung vom 12. Dez. 2000 (GS 26, 893); in Kraft am 1. Jan. 2001.
+Fassung gemäss Änderung vom 11. Dez. 2007 (GS 29, 553); in Kraft am 1. Jan. 2008.
+
+10
+
+722.211
 IV. Schlussbestimmungen
 § 28
 Aufhebung bisherigen Rechts
@@ -465,37 +484,28 @@ Mit dem Inkrafttreten dieser Vollziehungsverordnung werden alle widersprechenden
 Änderung vom 25. April 19892), die Verordnung über die Beiträge an das Feuerlöschwesen und den vorbeugenden Brandschutz vom 19. November 19743)
 mit der Änderung vom 30. November 19874) sowie die Verordnung über die
 Betriebsfeuerwehren vom 28. November 19665).
-GS 22, 551
-GS 23, 301
-3)
-GS 20, 459
-1)
-
-4)
-
-2)
-
-5)
-
-10
-
-GS 23, 55
-GS 19, 207
-
-722.211
-2
-Die Verordnung zum Feuerpolizeigesetz (Vorschriften über das Kaminfegerwesen) vom 22. Januar 19741) mit der Änderung vom 8. März 19822) wird
+Die Verordnung zum Feuerpolizeigesetz (Vorschriften über das Kaminfegerwesen) vom 22. Januar 19746) mit der Änderung vom 8. März 19827) wird
 auf den 31. Dezember 1995 aufgehoben.
+2
 
 § 29
 Inkrafttreten
 Diese Verordnung tritt am 1. April 1995 in Kraft.
 
+GS 22, 551
+GS 23, 301
+3)
+GS 20, 459
+4)
+GS 23, 55
+5)
+GS 19, 207
+6)
+GS 20, 347
+7)
+GS 22, 205
 1)
 2)
 
-GS 20, 347
-GS 22, 205
-
 11
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
