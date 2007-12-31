@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "585.100"
 title: "Brandschutzgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/4252/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/4254/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1219"
 format: "pdf"
 ---
@@ -143,12 +143,13 @@ und
 schutzes ist von einer Prüfung der brandschutztechnischen Qualität durch Einrichtungen
 eine anerkannte Prüfstelle abhängig.
 2
-Das Aargauische Versicherungsamt kann Ausnahmen zulassen.
+Das Aargauische Versicherungsamt 2) kann Ausnahmen zulassen.
 
 1) Fassung gemäss Ziff. II des Gesetzes über die Gebäudeversicherung (Gebäude-
 
 versicherungsgesetz, GebVG) vom 18. Juni 1996, in Kraft seit 1. Januar 1997
 (AGS 1996 S. 335).
+2) Heute: Aargauische Gebäudeversicherung
 
 3
 
@@ -171,11 +172,8 @@ Aufsicht
 
 Gemeinderat
 
-Aargauisches
-Versicherungsam
-t
-
-4
+Aargauische
+Gebäudeversicherung
 
 § 11
 Der Brandschutz steht unter der Aufsicht des Regierungsrates.
@@ -195,30 +193,39 @@ Der Gemeinderat unterstützt die kantonale Brandschutzbehörde bei der
 Erfüllung ihrer Aufgaben, insbesondere durch die Meldung von Bauten,
 Anlagen und Einrichtungen, die einer kantonalen Brandschutzbewilligung
 bedürfen.
-§ 13
-Das Aargauische Versicherungsamt sorgt für die Sicherstellung des
+§ 13 1)
+1
+Die Aargauische Gebäudeversicherung sorgt für die Sicherstellung des
 Brandschutzes im Kantonsgebiet, namentlich durch
 a) Überwachung des Vollzugs der Brandschutzvorschriften und Erlass
-der erforderlichen Weisungen;
-b) Erteilung der in seine Zuständigkeit fallenden Brandschutzbewilligungen und Durchführung der Abnahmekontrollen;
-c) periodische Kontrollen der in seine Bewilligungspflicht fallenden
-Gebäude, Anlagen und Einrichtungen; in begründeten Fällen können
-Sachverständige beigezogen oder Kontrollen den Gemeinden übertragen werden;
-1
+der erforderlichen Weisungen,
+b) Erteilung der in ihre Zuständigkeit fallenden Brandschutzbewilligungen und Durchführung der Abnahmekontrollen,
+
+1) Fassung
+
+gemäss Ziff. II. 3. des Gesetzes über die Gebäudeversicherung
+(Gebäudeversicherungsgesetz, GebVG) vom 19. September 2006, in Kraft seit
+1. Januar 2008 (AGS 2007 S. 173).
+
+4
 
 Brandschutzgesetz
 
 585.100
 
-d)
+c)
 
-Durchführung von Instruktions- und Weiterbildungskursen für die
+periodische Kontrollen der in ihre Bewilligungspflicht fallenden
+Gebäude, Anlagen und Einrichtungen; in begründeten Fällen können
+Sachverständige beigezogen oder Kontrollen den Gemeinden übertragen werden,
+d) Durchführung von Instruktions- und Weiterbildungskursen für die
 kantonalen und kommunalen Brandschutzbehörden sowie die
-Kaminfeger;
+Kaminfeger,
 e) Beratung von Behörden und Privaten in Brandschutzfragen sowie
 Aufklärung der Öffentlichkeit über die Brandverhütung.
 2
-Die Verwaltungskosten trägt die Aargauische Gebäudeversicherungsanstalt, der die gestützt auf § 24 Abs. 2 eingehenden Gebühren zufallen.
+Die Verwaltungskosten trägt die Aargauische Gebäudeversicherung, der
+die gestützt auf § 24 Abs. 2 eingehenden Gebühren zufallen.
 § 14
 Der Regierungsrat kann bestimmte Brandschutzaufgaben anerkannten Übertragung
 Aufgaben
@@ -352,12 +359,17 @@ Tarif im Rahmen des Dekretes über die durch den Staat zu beziehenden
 Gebühren 1).
 
 F. Rechtsschutz
-§ 25
+§ 25 2)
 1
 Gegen Verfügungen des Gemeinderates auf dem Gebiet des Brand- Beschwerderecht
-schutzes kann innert 20 Tagen seit Zustellung beim Aargauischen Versicherungsamt Beschwerde geführt werden. Die Beschwerde gegen feuerpolizeiliche Verfügungen im Rahmen des Baubewilligungsverfahrens
-richtet sich nach dem Baugesetz.
+schutzes kann innert 20 Tagen seit Zustellung bei der Aargauischen
+
 1) SAR 661.110
+2) Fassung
+
+gemäss Ziff. II. 3. des Gesetzes über die Gebäudeversicherung
+(Gebäudeversicherungsgesetz, GebVG) vom 19. September 2006, in Kraft seit
+1. Januar 2008 (AGS 2007 S. 173).
 
 7
 
@@ -365,11 +377,14 @@ richtet sich nach dem Baugesetz.
 
 Brandschutzgesetz
 
-Verfügungen und Entscheide des Aargauischen Versicherungsamtes
+Gebäudeversicherung Beschwerde geführt werden. Die Beschwerde
+gegen feuerpolizeiliche Verfügungen im Rahmen des Baubewilligungsverfahrens richtet sich nach dem Baugesetz.
+2
+Verfügungen und Entscheide der Aargauischen Gebäudeversicherung
 können innert der gleichen Frist beim Regierungsrat angefochten werden.
 3
-Im Übrigen richtet sich das Verfahren nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege 1).
-2
+Im übrigen richtet sich das Verfahren nach den Vorschriften des
+Gesetzes über die Verwaltungsrechtspflege 1).
 
 G. Strafbestimmungen
 
@@ -392,10 +407,6 @@ H. Übergangs- und Schlussbestimmungen
 
 Übergangsbestimmungen
 
-Aufhebung
-bisherigen
-Rechts
-
 § 27
 1
 Bestehende Bauten, Anlagen und Einrichtungen, die im Zeitpunkt des
@@ -405,8 +416,6 @@ Sachen keine unmittelbare Gefahr bilden.
 2
 Werden bestehende Bauten, Anlagen oder Einrichtungen wesentlich
 geändert oder einem anderen Zweck zugeführt, sind sie den neuen Vorschriften anzupassen.
-§ 28
-Durch dieses Gesetz sind die §§ 61–64 des Gesetzes über die Gebäudeund Fahrnisversicherung vom 15. Januar 1934 4) aufgehoben.
 
 1) SAR 271.100
 2) Fassung gemäss Ziffer I./10. der Übergangsverordnung über die Umsetzung der
@@ -414,7 +423,6 @@ Durch dieses Gesetz sind die §§ 61–64 des Gesetzes über die Gebäudeund Fah
 neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
 November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 329).
 3) SR 311.0
-4) SAR 673.100
 
 8
 
@@ -422,13 +430,19 @@ Brandschutzgesetz
 
 585.100
 
+§ 28
+Durch dieses Gesetz sind die §§ 61–64 des Gesetzes über die Gebäude- Aufhebung
+bisherigen
+und Fahrnisversicherung vom 15. Januar 1934 1) aufgehoben.
+Rechts
 § 29
 Dieses Gesetz wird nach der Annahme durch das Volk vom Regierungsrat Inkraftsetzung,
 Publikation
 in Kraft gesetzt. Es ist in der Gesetzessammlung zu publizieren.
 Angenommen in der Volksabstimmung vom 4. Juni 1989.
-Inkrafttreten: 1. Januar 1992 1)
+Inkrafttreten: 1. Januar 1992 2)
 
-1) RRB vom 7. Januar 1991 (AGS Bd. 13 S. 438).
+1) SAR 673.100
+2) RRB vom 7. Januar 1991 (AGS Bd. 13 S. 438).
 
 9
