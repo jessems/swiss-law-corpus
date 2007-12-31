@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "142.21"
 title: "LOI sur l'aide aux requérants d'asile et à certaines catégories d'étrangers"
 lang: "fr"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/133548/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/133572/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23805"
 format: "pdf"
 ---
 
-Adopté le 07.03.2006, entrée en vigueur le 01.09.2006 - Etat au 01.09.2006 (en vigueur)
+Adopté le 07.03.2006, entrée en vigueur le 01.09.2006 - Etat au 01.01.2008 (en vigueur)
 
 LOI
 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers
@@ -35,8 +35,8 @@ Objet
 1
 La présente loi règle
 – les compétences cantonales en matière d'exécution de la loi fédérale sur l'asile (LAsi) A;
-– l'octroi de l'aide aux personnes visées à l'article 2, de manière à satisfaire leurs besoins indispensables pour mener une
-existence conforme à la dignité humaine;
+– l'octroi de l'aide aux personnes visées à l'article 2, de manière à satisfaire leurs besoins indispensables pour
+mener une existence conforme à la dignité humaine;
 – la création et le financement de l'organisme chargé d'octroyer cette aide;
 – la transmission de données entre les autorités et organismes d'application de la LAsi.
 Art. 2
@@ -57,13 +57,13 @@ Définitions
 1
 Au sens de la présente loi, on entend par :
 – Demandeurs d'asile : les personnes désignées à l'article 2, chiffres 1 à 3 de la présente loi;
-– Mineur non accompagné : demandeur d'asile n'ayant pas atteint l'âge de la majorité et dont le représentant légal ne se
-trouve pas sur territoire suisse;
+– Mineur non accompagné : demandeur d'asile n'ayant pas atteint l'âge de la majorité et dont le représentant légal
+ne se trouve pas sur territoire suisse;
 – Assistance : aide ordinaire prodiguée conformément à l'article 80 LAsi Aet aux dispositions de la présente loi;
-– Normes d'assistance : Principes de base sur lesquels se fonde l'octroi de l'assistance aux personnes qui y ont droit en
-vertu de la LAsi et de la présente loi;
-– Aide d'urgence : aide minimale au sens des articles 12 de la Constitution fédérale B, 33 et 34 de la Constitution du 14
-avril 2003 C, dont le contenu est défini par la loi sur l'action sociale vaudoise D.
+– Normes d'assistance : Principes de base sur lesquels se fonde l'octroi de l'assistance aux personnes qui y ont
+droit en vertu de la LAsi et de la présente loi;
+– Aide d'urgence : aide minimale au sens des articles 12 de la Constitution fédérale B, 33 et 34 de la Constitution
+du 14 avril 2003 C, dont le contenu est défini par la loi sur l'action sociale vaudoise D.
 
 TITRE II
 
@@ -96,11 +96,12 @@ Département en charge de l'asile
 1
 Le département en charge de l'asile (ci-après : le département) est l'autorité cantonale compétente pour la procédure. A ce
 titre, il exerce notamment les tâches suivantes :
-– instruction de la procédure, en particulier audition des requérants et préavis sur des situations de détresse personnelle;
+– instruction de la procédure, en particulier audition des requérants et préavis sur des situations de détresse
+personnelle;
 – exécution des renvois des requérants déboutés;
 – aide et conseil en vue du retour;
-– établissement et renouvellement des autorisations de prise d'emploi et des pièces de légitimation pour les demandeurs
-d'asile.
+– établissement et renouvellement des autorisations de prise d'emploi et des pièces de légitimation pour les
+demandeurs d'asile.
 2
 
 Le département assume les tâches du bureau de coordination au sens de l'article 4 de l'ordonnance 2 sur l'asile relative au
@@ -476,16 +477,11 @@ Principe
 L'établissement assure l'accompagnement social des demandeurs d'asile.
 2
 
-–
-–
-–
-–
-
 A ce titre, il offre notamment les prestations suivantes :
-information sur les droits et devoirs des demandeurs d'asile dès leur arrivée dans le canton;
-assistance à l'intégration;
-aide et conseils dans la résolution de problèmes particuliers;
-assistance dans la recherche d'emplois.
+– information sur les droits et devoirs des demandeurs d'asile dès leur arrivée dans le canton;
+– assistance à l'intégration;
+– aide et conseils dans la résolution de problèmes particuliers;
+– assistance dans la recherche d'emplois.
 
 Art. 39
 Programmes d'occupation et de formation
@@ -654,7 +650,8 @@ Objet de la subvention
 1
 La subvention couvre :
 – les prestations financières fournies par l'établissement aux personnes qui lui sont confiées;
-– les frais liés à l'hébergement et à l'encadrement en lien direct avec l'octroi des prestations fournies par l'établissement;
+– les frais liés à l'hébergement et à l'encadrement en lien direct avec l'octroi des prestations fournies par
+l'établissement;
 – les frais de fonctionnement de l'établissement.
 Art. 57
 Forme
@@ -769,6 +766,7 @@ l'utilisation de la subvention.
 Dans ce cadre, il présente notamment :
 – un état de l'adaptation de ses structures aux variations du nombre de personnes qui lui sont confiées;
 – un état de l'utilisation du budget de l'établissement et de la subvention octroyée à une date donnée.
+
 3
 
 La convention de subventionnement règle les modalités et la périodicité de remise du rapport. Elle fait l'objet d'une
@@ -861,10 +859,10 @@ Les décisions sur opposition rendues par le directeur de l'établissement peuve
 Le recours doit être formé par écrit dans les vingt jours dès notification de la décision sur opposition. Il doit être motivé.
 
 Art. 74
-Recours de droit administratif
+Recours de droit administratif 1
 1
 Les décisions rendues par le département en application de la présente loi, en première instance ou sur recours, peuvent
-faire l'objet d'un recours au Tribunal administratif.
+faire l'objet d'un recours à la Cour de droit administratif et public.
 
 TITRE XI
 
@@ -896,254 +894,246 @@ Entrée en vigueur
 1
 Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte, conformément à l'article 84, alinéa 1,
 lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
-Entrée en vigueur : 01.09.2006, à l'exception des articles 6 al.3, 25, 32, 49, 50 al.1, 67 al.1, qui entrent en vigueur
-le 01.11.2006
+Entrée en vigueur : 01.09.2006, à l'exception des articles 6, alinéa 3, 25, 32, 49, 50, alinéa 1 et 67, alinéa 1, qui entrent en
+vigueur le 01.11.2006. L'article 26 a été annulé par arrêt du 14.09.2006 de la Cour constitutionnelle.
 
-Historique des modifications (LARA)
+Tableau des modifications ( LARA )
 
 142.21
 
-en vigueur
-Etat au 01.09.2006
-
-lien vers arborescence systématique
-actes liés
-
 Loi sur l'aide aux requérants d'asile et à certaines catégories
 d'étrangers (LARA)
-lien vers acte en vigueur
-
 du 07.03.2006
-
-(RA/FAO 24.03.2006)
-
-(RA/FAO 15.08.2006)
-
-Entrée en vigueur le 01.09.2006
-
-lien vers version 0
-
-EMPL :
-
-1er débat :
-
-2ème débat : 3ème débat :
-
-31.01.2006 pm 31.01.2006 pm 7935, 07.02.2006 am 8042, 07.02.2006 pm 8074, 14.02.2006 am 21.02.2006 pm 07.03.2006 pm
-7745
-8142, 14 .02.2006 pm 8181
-8311
-8379
-Le Conseil d'Etat, dans son arrêté du 15 août 2006 a ﬁxé l'entrée en vigueur de la loi au 1er septembre 2006, à l'exception des art.
-6, al. 3, 25, 26, 32, 49, 50, al. 1 et 67, al. 1, dont l'entrée en vigueur a été ﬁxée au 1er novembre 2006 (FAO 31.10.2006), l'art 26
-ayant été annulé par arrêté du 14 septembre 2006 (FAO 19.09.2006).Cette loi a fait l'objet en date du 12 avril 2006 d'une requête
-auprès de la Cour constitutionnelle (FAO 21.04.2006) , qui l'a partiellement admise dans un arrêt du 14 septembre 2006
-(annulation de l'art. 26)) (FAO 19.09.2006).
-
-142.21-00
-lien vers version 0
-
-intr. diff. le 07.03.2006
 
 (RA/FAO 24.03.2006)
 
 ev le 01.09.2006
 
-Art. Alinéa(s)
-Introduction
-6 3
+en vigueur
+Etat au 01.01.2008
+Actes liés
+
+(RA/FAO 15.08.2006)
+
+EMPL :
+1er débat :
+2ème débat :
+3ème dé
+31.01.2006 pm 7745 31.01.2006 pm 7935, 07.02.2006 am 8042, 07.02.2006 pm 8074, 14.02.2006 am 8142, 14 .02.2006 pm 8181 21.02.2006 pm 8311 07.03.20
+
+142.21-00
+Art.
+6
 25
-
-Introduction
-
 26
+
 32
-
-Introduction Cet article a été annulé par arrêt du 14.09.2006 de la Cour
-constitutionnelle (FAO 19.09.2006)
-Introduction
-
 49
-
-Introduction
-
 50
+67
 
+Alinéa(s)
+3
+
+intr. diff. le 07.03.2006
+
+(RA/FAO 24.03.2006)
+
+En vigueur le
+
+Etat
+Introduction
+Introduction
 Introduction
 
-67 1
+30.11.0002
+
+Cet article a été annulé par
+arrêt du 14.09.2006 de la
+Cour constitutionnelle (FAO
+19.09.2006)
 
 Introduction
+Introduction
+Introduction
+Introduction
+
+1
 
 142.21-01
-lien vers version 1
 
+ev le 01.11.2006
+
+modif. en
+
+(RA/FAO 29.06.2007)
+
+(RA/FAO 31.10.2006)
+
+historique article
+historique article
+historique article
+
+historique article
+historique article
+historique article
+historique article
+
+ev le 01.01.2008
+
+(RA/FAO 21.08.2007)
+
+bloc le 12.06.2007
+Actes liés
 Art.
 74
 
 Alinéa(s)
 1
 
-modif. en bloc le 12.06.2007
+142.21-02
 
+En vigueur le
+
+modif. en
+
+Etat
 Modification
-
-(RA/FAO 29.06.2007)
-lien vers texte FAO
-
-lien vers article
-
-ev le 01.01.2008
-
-(RA/FAO 15.08.2006)
-
-lien vers
-article
-lien vers
-article
-lien vers
-article
-
-historique
-article
-historique
-article
-historique
-article
-
-lien vers
-article
-lien vers
-article
-lien vers
-article
-lien vers
-article
-
-historique
-article
-historique
-article
-historique
-article
-historique
-article
-
-(RA/FAO 21.08.2007)
-lien vers texte FAO
 
 historique article
 
-142.21
+(RA/FAO 11.11.2008)
+
+bloc le 28.10.2008
+Actes liés
+Art.
+73
+74
+
+Alinéa(s)
+2
+
+En vigueur le
+Inconnue
+Inconnue
+
+Etat
+Abrogation
+Modification
+
+historique article
+historique article
 
 Tableau des commentaires (LARA)
 
+142.21
 lien vers acte en vigueur
 
 Loi sur l'aide aux requérants d'asile et à certaines catégories
 d'étrangers (LARA)
 du 07.03.2006
 Préambule
-Comm. A :
-Comm. B :
+Comm. A : Loi sur l'asile du 26.06.1998 (RS 142.31)
+Comm. B : Loi fédérale du 16.12.2005 sur les étrangers (RS 142.20)
 
 Art. 1
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi sur l'asile du 26.06.1998 (RS 142.31)
 
 Art. 3
 
 lien vers article
 
-Comm. A :
-Comm. B :
-Comm. C :
-Comm. D :
+Comm. A : Loi sur l'asile du 26.06.1998 (RS 142.31)
+Comm. B : Constitution fédérale de la Confédération suisse du 18.04.1999 (RS 101)
+Comm. C : Constitution du canton de Vaud du 14.03.2003 ( RSV 101.01)
+Comm. D : Loi du 02.12.2003 sur l'action sociale vaudoise ( RSV 850.051)
 
 Art. 6
 
 lien vers article
 
-Comm. A :
+Comm. A : Ordonnance 2 du 11.08.1999 sur l'asile relative au financement (RS 142.312)
 
 Art. 16
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
 
 Art. 19
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi sur l'asile du 26.06.1998 (RS 142.31)
 
 Art. 24
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
 
 Art. 26
 
 lien vers article
 
-Comm. A :
+Comm. A : L'art. 26 a été annulé par arrêté du 14.09.2006 (FAO 19.09.2006)
 
 Art. 32
 
 lien vers article
 
-Comm. A :
+Comm. A : Voir l'ensemble de la section 700
 
 Art. 34
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+
+en vigueur
 
 Art. 48
 
 lien vers article
 
-Comm. A :
-
-en vigueur
+Comm. A : Loi du 04.05.2004 sur la protection des mineurs ( RSV 850.41)
 
 Art. 54
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi sur l'asile du 26.06.1998 (RS 142.31)
 
 Art. 63
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale ( RSV 850.01)
 
 Art. 66
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 22.02.2005 sur les subventions ( RSV 610.15)
 
 Art. 68
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 25.05.1981 sur les ﬁchiers informatiques et la protection des données personnelles (
+RSV 172.65)
 
 Art. 69
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi sur l'asile du 26.06.1998 (RS 142.31)
 
 Art. 71
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 18.11.1969 sur les contraventions ( RSV 312.11)
