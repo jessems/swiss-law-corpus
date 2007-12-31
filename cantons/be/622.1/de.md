@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "622.1"
 title: "Gesetz über die Finanzkontrolle"
 lang: "de"
-version: "2004-09-01"
-source: "https://www.lexfind.ch/tolv/110620/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/110643/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20654"
 format: "pdf"
 ---
@@ -21,13 +21,14 @@ beschliesst:
 1. Grundsätzliches
 Art. 1
 Gegenstand
-Dieses Gesetz regelt die Finanzaufsicht durch die Finanzkontrolle.
+Dieses Gesetz regelt die Finanzaufsicht durch die Finanzkontrolle, insbesondere deren Organisation,
+Aufgaben und Kompetenzen. [Fassung vom 4. 6. 2007]
 Art. 2
 Zweck
 Die Finanzkontrolle gewährleistet die unabhängige Prüfung der Haushalts- und Rechnungsführung der
 Behörden, der Verwaltung und der Anstalten des Kantons.
 Art. 3
-Grundsatz
+Finanzaufsicht [Fassung vom 4. 6. 2007]
 1 Die Finanzkontrolle übt ihre Tätigkeit nach den Bestimmungen dieses Gesetzes und nach anerkannten
 
 Revisionsgrundsätzen aus.
@@ -38,13 +39,14 @@ Haushaltsführung.
 3 Sie darf nicht mit Vollzugsaufgaben beauftragt werden.
 
 2. Organisation
-Art. 4
-Selbstständiges Amt
-1 Die Finanzkontrolle bildet ein selbstständiges Amt innerhalb der kantonalen Verwaltung.
-2 Sie ist fachlich unabhängig. Sie ist in ihrer Tätigkeit nur der Verfassung und dem Gesetz verpflichtet.
-3 Die Finanzkontrolle ist das oberste Fachorgan der Finanzaufsicht. Sie unterstützt gleichermassen den
+Art. 4 [Fassung vom 4. 6. 2007]
+Stellung der Finanzkontrolle
+1 Die Finanzkontrolle ist das oberste Fachorgan der Finanzaufsicht. Sie unterstützt gleichermassen den
 
 Grossen Rat und den Regierungsrat.
+2 Sie ist fachlich unabhängig und in ihrer Tätigkeit nur der Verfassung und dem Gesetz verpflichtet.
+3 Sie bildet eine selbstständige Organisationseinheit innerhalb der Verwaltung.
+
 Art. 5
 Leitung
 1 Der Regierungsrat ernennt nach Anhören der Steuerungskommission [Fassung vom 9. 2. 2004] des
@@ -52,16 +54,22 @@ Leitung
 Grossen Rates eine Person mit Revisionsfachkenntnissen als Vorsteherin oder Vorsteher der
 Finanzkontrolle auf eine Amtsdauer von vier Jahren. Die Ernennung bedarf der Bestätigung durch den
 Grossen Rat.
-2 Die Bestimmungen des Gesetzes vom 5. November 1992 über das öffentliche Dienstrecht [Aufgehoben
+2 Die Bestimmungen des Personalgesetzes vom 16. September 2004 (PG [BSG 153.01]) über das
 
-durch Personalgesetz vom 16. 9. 2004, BSG 153.01] (Personalgesetz, PG) über die Beamtinnen und Beamten
-
-(Art. 17 bis 20a PG) finden sinngemäss Anwendung.
-Art. 6
+Arbeitsverhältnis der hauptamtlichen Behördenmitglieder (Art. 37 ff.) [Fassung vom 4. 6. 2007] finden
+sinngemäss Anwendung.
+Art. 6 [Fassung vom 4. 6. 2007]
 Personal
-Das Personal der Finanzkontrolle wird nach den Bestimmungen des kantonalen Personalrechts durch die
 
-Vorsteherin oder den Vorsteher angestellt.
+1 Die Vorsteherin oder der Vorsteher der Finanzkontrolle stellt das Personal der Finanzkontrolle nach den
+
+Bestimmungen der kantonalen Personalgesetzgebung an.
+2 Ernennungen und Beförderungen sind im Rahmen des vom Grossen Rat genehmigten Voranschlags
+
+möglich.
+3 Die Vorsteherin oder der Vorsteher der Finanzkontrolle hat die personalrechtliche Stellung einer
+
+Direktionsvorsteherin oder eines Direktionsvorstehers.
 Art. 7
 Revisionsstelle
 1 Im Einvernehmen mit dem Regierungsrat bestimmt die Steuerungskommission [Fassung vom 9. 2. 2004]
@@ -77,29 +85,31 @@ Regierungsrat über die Ergebnisse.
 3. Planung und Finanzierung
 Art. 8
 Haushaltsführung
-1 Für die Haushaltsführung der Finanzkontrolle gilt die Finanzhaushaltsgesetzgebung, soweit dieses
+1 Für die Haushaltsführung der Finanzkontrolle gilt die Gesetzgebung über die Steuerung von Finanzen
 
-Gesetz keine besonderen Vorschriften enthält.
+und Leistungen [Fassung vom 4. 6. 2007] , soweit dieses Gesetz keine besonderen Vorschriften enthält.
 2 Die Finanzkontrolle bewilligt die laufenden Betriebsausgaben im Rahmen des Voranschlags und der
 
 Leistungsvereinbarung abschliessend. Für Investitionen gelten die ordentlichen Ausgabenbefugnisse.
 3 Sie führt eine Besondere Rechnung.
 
 Art. 9
-Voranschlag und Finanzplan
-Die Finanzkontrolle erstellt den jährlichen Voranschlag und den Finanzplan. Der Regierungsrat übernimmt
-diese unverändert in den Voranschlag und den Finanzplan des Kantons.
+Voranschlag, Aufgaben- und Finanzplan [Fassung vom 4. 6. 2007]
+Die Finanzkontrolle erstellt den jährlichen Voranschlag und den Aufgaben- und Finanzplan [Fassung vom
+4. 6. 2007]. Der Regierungsrat übernimmt diese unverändert in den Voranschlag und den Aufgaben- und
+Finanzplan [Fassung vom 4. 6. 2007] des Kantons.
 Art. 10
 Leistungsvereinbarung
-1 In einer Leistungsvereinbarung werden die Produktegruppen "Kernaufgaben", "Sonderprüfungen" und
+1 In einer Leistungsvereinbarung werden die Produktgruppe «Finanzaufsicht», bestehend aus den
 
-"Beratungsdienstleistungen", die Leistungsstandards, die Leistungsindikatoren und die Verteilung der für
-die Erfüllung des Leistungsauftrags nötigen finanziellen Mittel festgelegt.
-2 Die finanziellen Mittel sind so bereitzustellen, dass die Kernaufgaben nach den definierten
+Produkten «Kernaufgaben», «Spezialprüfungen», «Sonderprüfungen» und «Beratung», sowie die
+Leistungsstandards, die Leistungsindikatoren und die für die Erfüllung der Leistungsvereinbarung nötigen
+finanziellen Mittel festgelegt. [Fassung vom 4. 6. 2007]
+2 Die finanziellen Mittel werden so festgelegt, dass die Kernaufgaben und die Spezialprüfungen vorweg
 
-Leistungsstandards vorweg sichergestellt sind und dass die Steuerungskommission, die
-Oberaufsichtskommission [Fassung vom 9. 2. 2004] und der Regierungsrat Sonderprüfungen in Auftrag
-geben und Beratungsdienstleistungen beanspruchen können.
+sichergestellt sind und dass die in Artikel 16a Absatz 2 genannten Behörden und Organisationseinheiten
+bei der Finanzkontrolle Sonderprüfungen in Auftrag geben und Beratungsdienstleistungen beanspruchen
+können. [Fassung vom 4. 6. 2007]
 3 Der Grosse Rat beschliesst die Leistungsvereinbarung auf Antrag des Regierungsrates und der
 
 Steuerungskommission [Fassung vom 9. 2. 2004] .
@@ -108,18 +118,13 @@ Gebühren
 Die Finanzkontrolle erhebt für die Prüfung kantonaler Anstalten (Art. 15 Abs. 1 Bst. e) sowie bei
 Organisationen gemäss Artikel 16 Buchstabe b Gebühren nach marktüblichen Ansätzen.
 4. Zusammenarbeit
-Art. 12
-Beizug von Sachverständigen und Revisionsgesellschaften
-1 Die Finanzkontrolle kann Sachverständige oder Revisionsgesellschaften beiziehen, sofern die
+Art. 12 [Fassung vom 4. 6. 2007]
+Beizug von Sachverständigen und Wirtschaftsprüfungsgesellschaften
 
+Die Finanzkontrolle kann Sachverständige oder Wirtschaftsprüfungsgesellschaften beiziehen, sofern die
 Durchführung ihrer Aufgaben besondere Fachkenntnisse erfordert oder mit ihrem ordentlichen
 Personalbestand nicht gewährleistet werden kann.
-2 Sie kann bei der Prüfung der Jahresrechnung kantonaler Anstalten (Art. 15 Abs. 1 Bst. e) spezialisierte
-
-Revisionsgesellschaften mit der Revision beauftragen, bleibt jedoch verantwortlich für die
-Berichterstattung.
 Art. 13
-
 Zusammenarbeit mit Dritten
 1 Der Kanton kann zur gemeinsamen Lösung von Aufgaben der Finanzkontrolle mit privaten oder
 
@@ -158,11 +163,12 @@ Kernaufgaben
 
 a
 
-Prüfung der Staatsrechnung,
+Prüfung der Jahresrechnung, [Fassung vom 4. 6. 2007]
 
 b
 
-Prüfung der Haushaltsführung der Organisationseinheiten (Dienststellenrevision),
+Prüfung der Rechnungsführung und Rechnungslegung sowie der Haushaltsführung der
+Organisationseinheiten (Dienststellenrevision), [Fassung vom 4. 6. 2007]
 
 c
 
@@ -171,7 +177,7 @@ Prüfung von Planungs- und Bauleistungen im Zusammenhang mit der kantonalen Baut
 
 d
 
-Sicherstellung der Revisionstauglichkeit von Informatikprojekten,
+Prüfung der finanzrelevanten Informatiksysteme, [Fassung vom 4. 6. 2007]
 
 e
 
@@ -186,12 +192,12 @@ g
 laufende Information und fachtechnische Beratung des Regierungsrates und der
 Steuerungskommission [Fassung vom 9. 2. 2004] .
 
-2 Die Finanzkontrolle kann Aufträge für Sonderprüfungen (Art. 16) und für Beratungen (Art. 17) ablehnen,
+2 Die Finanzkontrolle kann Aufträge für Sonderprüfungen (Art. 16a Abs. 2) [Fassung vom 4. 6. 2007] und
 
-wenn diese die Erfüllung der Kernaufgaben gefährden.
-Art. 16
-Sonderprüfungen
-Die Finanzkontrolle nimmt folgende Sonderprüfungen vor:
+für Beratungen (Art. 17) ablehnen, wenn diese die Erfüllung der Kernaufgaben gefährden.
+Art. 16 [Fassung vom 4. 6. 2007]
+Spezialprüfungen
+Die Finanzkontrolle nimmt folgende Spezialprüfungen vor:
 a
 
 Prüfung der Verwendung von Staatsbeiträgen,
@@ -199,18 +205,26 @@ Prüfung der Verwendung von Staatsbeiträgen,
 b
 
 Prüfungen als Revisionsstelle bei Organisationen, soweit ein überwiegendes öffentliches
-Interesse besteht,
+Interesse besteht.
 
-c
+Art. 16a [Eingefügt am 4. 6. 2007]
+Sonderprüfungen
+1 Sonderprüfungen erfolgen durch die Finanzkontrolle oder Dritte.
+2 Sonderprüfungen erfolgen
 
-Sonderprüfungen auf Anordnung der Steuerungskommission, der Oberaufsichtskommission
-[Fassung vom 9. 2. 2004] oder des Regierungsrates,
+a
 
-d
+auf Anordnung der Steuerungskommission, der Oberaufsichtskommission oder des
+Regierungsrates,
 
-Sonderprüfungen auf Antrag einer Direktion, der Staatskanzlei oder der obersten
-Gerichtsbehörden.
+b
 
+auf Antrag einer Direktion, der Staatskanzlei oder der obersten Gerichtsbehörden.
+
+3 Sonderprüfungsaufträge an Dritte erteilt die Steuerungskommission, die Oberaufsichtskommission oder
+
+der Regierungsrat. Dritte sind vertraglich auf Verfassung und Gesetz zu verpflichten, insbesondere auf die
+Geheimhaltung der gewonnenen Informationen und Erkenntnisse.
 Art. 17
 Beratung
 1 Die Steuerungskommission, die Oberaufsichtskommission [Fassung vom 9. 2. 2004] und der
@@ -229,11 +243,23 @@ Mitwirkungspflicht
 
 erteilen, in die Akten Einsicht zu geben und überhaupt jede Unterstützung bei der Wahrnehmung der
 Kontrolle zu gewähren. Sie können sich nicht auf gesetzliche Geheimhaltungspflichten berufen.
-2 Soweit die Vorsteherin oder der Vorsteher sowie das Personal der Finanzkontrolle Kenntnis von
+2 Soweit die Finanzkontrolle Kenntnis von Tatsachen erhält, die gesetzlichen
 
-Tatsachen erhalten, die gesetzlichen Geheimhaltungsbestimmungen unterliegen, sind sie ihrerseits daran
-gebunden. Diese Geheimhaltungspflicht gilt auch für beigezogene Sachverständige oder
-Revisionsgesellschaften (Art. 12).
+Geheimhaltungsbestimmungen unterliegen, ist sie ihrerseits daran gebunden. Diese
+Geheimhaltungspflicht gilt auch für beigezogene Sachverständige oder Wirtschaftsprüfungsgesellschaften
+(Art. 12). [Fassung vom 4. 6. 2007]
+Art. 19a [Eingefügt am 4. 6. 2007]
+Rechtliches Gehör
+Wem bei einer Prüfung ein pflichtwidriges Verhalten vorgeworfen wird, kann
+a
+
+in die sie oder ihn betreffenden Akten Einsicht nehmen, soweit nicht überwiegende öffentliche
+oder private Interessen entgegenstehen, und
+
+b
+
+sich vor Abschluss der Prüfung zu den sie oder ihn betreffenden Punkten äussern.
+
 Art. 20
 Dokumentation
 Die Staatskanzlei stellt der Finanzkontrolle alle Beschlüsse des Volkes, des Grossen Rates und des
@@ -251,8 +277,20 @@ Oberaufsichtskommission.
 2 Sie verkehrt nach Orientierung der Steuerungskommission direkt mit weiteren Organen des Grossen
 
 Rates.
+
 3 Die Steuerungskommission lädt die Vorsteherin oder den Vorsteher periodisch zu einer Aussprache ein.
 
+Art. 22a [Eingefügt am 4. 6. 2007]
+Finanzkontrollgremium
+1 Der Geschäftsverkehr der Finanzkontrolle in eigener Sache mit dem Regierungsrat und dem Grossen
+
+Rat erfolgt über das Finanzkontrollgremium.
+2 Ihm gehören drei Mitglieder des Regierungsrates und drei bis fünf Mitglieder der Steuerungskommission
+
+an.
+3 Die Finanzkontrolle führt das Sekretariat. Sie koordiniert die Geschäfte und führt eine
+
+Geschäftskontrolle.
 Art. 23
 Tätigkeitsbericht
 Die Finanzkontrolle erstattet dem Grossen Rat und dem Regierungsrat jährlich einen Bericht über ihre
@@ -267,30 +305,32 @@ kantonalen Anstalt die Ergebnisse ihrer Prüfung schriftlich mit.
 2 Bei der Prüfung von Organisationen und Personen ausserhalb der kantonalen Verwaltung werden die
 
 Ergebnisse der Prüfung zusätzlich auch dem zuständigen Amt mitgeteilt.
-3 Die Ergebnisse der Prüfung der Staatsrechnung werden der Steuerungskommission [Fassung vom 9. 2.
+3 Die Ergebnisse der Prüfung der Jahresrechnung teilt die Finanzkontrolle der Steuerungskommission,
 
-2004] und dem Regierungsrat mitgeteilt.
-4 Die Ergebnisse der Prüfung der Jahresrechnung kantonaler Anstalten werden der Anstalt, der
+der Oberaufsichtskommission sowie dem Regierungsrat, den Direktionen und der Staatskanzlei mit.
+[Fassung vom 4. 6. 2007]
+4 Die Ergebnisse der Prüfung der Jahresrechnung kantonaler Anstalten teilt sie der Anstalt, der
 
-Steuerungskommission [Fassung vom 9. 2. 2004] , dem Regierungsrat und der zuständigen Direktion
+Steuerungskommission, der Oberaufsichtskommission, dem Regierungsrat und der zuständigen Direktion
+mit. [Fassung vom 4. 6. 2007]
+5 Die Ergebnisse von Spezialprüfungen gemäss Artikel 16 Buchstabe a teilt sie der geprüften Stelle sowie
 
-mitgeteilt.
-5 Die Ergebnisse von Sonderprüfungen gemäss Art. 16 Buchstaben a und b werden der geprüften Stelle,
+im Rahmen ihrer Quartalsberichte der Steuerungskommission, der Oberaufsichtskommission und dem
+Regierungsrat mit. [Fassung vom 4. 6. 2007]
+6 Die Ergebnisse von Sonderprüfungen teilt sie der geprüften und der auftraggebenden Stelle mit.
 
-der Steuerungskommission [Fassung vom 9. 2. 2004] und dem Regierungsrat mitgeteilt.
-6 Die Ergebnisse von Sonderprüfungen gemäss Art. 16 Buchstaben c und d werden der geprüften und der
+[Fassung vom 4. 6. 2007]
+7 Die wesentlichsten Ergebnisse der Prüfungen teilt sie im Rahmen ihrer Quartalsberichte der
 
-auftraggebenden Stelle mitgeteilt.
-7 Vierteljährlich erstattet die Finanzkontrolle der Steuerungskommission [Fassung vom 9. 2. 2004] und dem
+Steuerungskommission, der Oberaufsichtskommission sowie dem Regierungsrat mit. [Fassung vom 4. 6.
+2007]
+8 Bestehen Hinweise auf strafbare Handlungen, meldet die Finanzkontrolle diese der zuständigen
 
-Regierungsrat Bericht über die wesentlichsten Ergebnisse der Prüfungen.
-8 Stellt die Finanzkontrolle bei ihren Prüfungen strafbare Handlungen fest, meldet sie diese der
-
-zuständigen Direktion und der Justiz-, Gemeinde- und Kirchendirektion. Die zuständige Direktion trifft nach
-Absprache mit der Justiz-, Gemeinde- und Kirchendirektion unverzüglich die gebotenen Massnahmen.
-Besteht Gefahr im Verzug oder wird die zuständige Direktion nicht innert angemessener Frist tätig, kann
-die Finanzkontrolle direkt an die zuständige Gerichtsbehörde gelangen. Sie informiert darüber den
-Regierungsrat und die Steuerungskommission [Fassung vom 9. 2. 2004] .
+Direktion und der Justiz-, Gemeinde- und Kirchendirektion. [Fassung vom 4. 6. 2007] Die zuständige
+Direktion trifft nach Absprache mit der Justiz-, Gemeinde- und Kirchendirektion unverzüglich die
+gebotenen Massnahmen. Besteht Gefahr im Verzug oder wird die zuständige Direktion nicht innert
+angemessener Frist tätig, kann die Finanzkontrolle direkt an die zuständige Gerichtsbehörde gelangen.
+Sie informiert darüber den Regierungsrat und die Steuerungskommission [Fassung vom 9. 2. 2004] .
 7.2 Verfahren bei Beanstandungen
 Art. 25
 Geringfügige Beanstandungen
@@ -299,6 +339,7 @@ können, sind innert einer von der Finanzkontrolle anzusetzenden Frist zu behebe
 meldet den Vollzug der Finanzkontrolle schriftlich vor Ablauf dieser Frist.
 Art. 26
 Wesentliche Beanstandungen
+
 Bei Beanstandungen von wesentlicher Bedeutung weist die Finanzkontrolle die geprüfte Stelle an, innert
 angemessener Frist auf dem Dienstweg schriftlich Stellung zu nehmen und Auskunft über die getroffenen
 Massnahmen zu erteilen.
@@ -309,10 +350,15 @@ Unerledigte Beanstandungen
 innert der angesetzten Frist nicht behoben, so entscheidet der Regierungsrat auf Antrag der
 Finanzkontrolle über die notwendigen Massnahmen. Der Entscheid des Regierungsrates wird der
 geprüften Stelle und der Finanzkontrolle mitgeteilt.
-2 Ist die Finanzkontrolle mit der Erledigung durch den Regierungsrat nicht einverstanden, unterbreitet sie
+2 Das Verfahren vor dem Regierungsrat wird von der Justiz-, Gemeinde- und Kirchendirektion instruiert.
 
-dessen Entscheid mit ihrer Stellungnahme und einem Antrag der Steuerungskommission [Fassung vom 9.
-2. 2004].
+Betrifft die Beanstandung die Justiz-, Gemeinde- und Kirchendirektion, erfolgt die Instruktion durch die
+Staatskanzlei. Das Verfahren richtet sich sinngemäss nach den Vorschriften des Gesetzes vom 23. Mai
+1989 über die Verwaltungsrechtspflege (VRPG [BSG 155.21]). [Fassung vom 4. 6. 2007]
+3 Ist die Finanzkontrolle mit der Erledigung durch den Regierungsrat nicht einverstanden, unterbreitet sie
+
+dessen Entscheid mit ihrer Stellungnahme und ihrem Antrag der Steuerungskommission oder der
+Oberaufsichtskommission, wenn diese eine Sonderprüfung angeordnet hat. [Eingefügt am 4. 6. 2007]
 7.3 Öffentlichkeit
 Art. 28
 Akteneinsicht
@@ -323,11 +369,12 @@ Beanstandungen sind nicht öffentlich.
 
 a
 
-die Zusammenfassung über das Ergebnis der Prüfung der Staatsrechnung,
+die Zusammenfassung über das Ergebnis der Prüfung der Jahresrechnung [Fassung vom 4. 6.
+2007],
 
 b
 
-die Zusammenfassung über das Ergebnis der Prüfung der Jahresrechnung kantonaler Anstalten,
+... [Aufgehoben am 4. 6. 2007]
 
 c
 
@@ -342,7 +389,6 @@ der jährliche Geschäftsbericht.
 Art. 29
 Information
 In besonderen Fällen, die von grundsätzlicher Bedeutung und von erheblichem öffentlichen Interesse
-
 sind, kann die Vorsteherin oder der Vorsteher der Finanzkontrolle nach vorgängiger Konsultation der
 Steuerungskommission [Fassung vom 9. 2. 2004] und des Regierungsrates die Öffentlichkeit direkt
 informieren.
@@ -360,6 +406,7 @@ Folgende Erlasse werden geändert:
 Hinterlassenenversicherung (EG AHVG) [BSG 841.11]
 5. Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Invalidenversicherung (EG
 IVG) [BSG 841.21]
+
 6. Lotteriegesetz vom 4. Mai 1993 [BSG 935.52]
 Art. 31
 Inkrafttreten
@@ -396,10 +443,11 @@ Bestimmungen alle noch nicht in Kraft gesetzten Artikel des KFKG in Kraft gesetz
 3. Nicht in Kraft gesetzt wird die nachfolgende Bestimmung: Artikel 30, Ziffer 5. Änderung des
 Einführungsgesetzes vom 23. Juni 1993 zum Bundesgesetz über die Invalidenversicherung,
 Artikel 7 Absatz 4.
-
 Anhang
 1.12.1999 G
 BAG 00–29, in Kraft am 1. 6. 2000 bzw. 1. 1. 2001 und 1. 1. 2002
-Änderung
+Änderungen
 9.2.2004 G
 über den Grossen Rat, BAG 04–48 (II.), in Kraft am 1. 9. 2004
+4.6.2007 G
+BAG 07–137, in Kraft am 1. 1. 2008
