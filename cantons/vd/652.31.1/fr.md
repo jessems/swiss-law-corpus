@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "652.31.1"
 title: "RÈGLEMENT concernant la perception de l'impôt cantonal sur les chiens"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/96738/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/96754/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19058"
 format: "pdf"
 ---
 
-Adopté le 06.07.2005, entrée en vigueur le 01.01.2005 - Etat au 01.01.2005 (en vigueur)
+Adopté le 06.07.2005, entrée en vigueur le 01.01.2005 - Etat au 01.01.2008 (en vigueur)
 
 RÈGLEMENT
 concernant la perception de l'impôt cantonal sur les chiens
@@ -38,7 +38,9 @@ L'impôt cantonal est perçu annuellement.
 Il est réduit de moitié lorsqu'il concerne :
 a. les chiens nés après le 30 juin de l'année de perception;
 b. les chiens qui ont péri ou qui ont été abattus, vendus ou donnés hors du canton avant le 1er juillet;
-c. des chiens autres que les chiens de chasse acquis dès le 1er juillet et pour lesquels l'impôt n'était pas dû avant cette date.
+c. des chiens autres que les chiens de chasse acquis dès le 1er juillet et pour lesquels l'impôt n'était pas dû avant
+cette date.
+
 3
 
 Dans les cas prévus sous lettres a et b, la réduction de l'impôt intervient sur production d'une attestation de l'autorité
@@ -48,7 +50,8 @@ Exonérations
 1
 Sont exonérés de l'impôt cantonal les propriétaires :
 a. de chiens de moins de trois mois révolus à la fin de l'année;
-b. de chiens qui ne sont pas utilisés pour la chasse, si lesdits propriétaires séjournent moins de trois mois dans le canton.
+b. de chiens qui ne sont pas utilisés pour la chasse, si lesdits propriétaires séjournent moins de trois mois dans le
+canton.
 Art. 4
 1
 
@@ -60,15 +63,18 @@ Art. 5
 Sont exonérés sur décision du Département des finances les propriétaires :
 a. de chiens d'aveugles;
 b. de chiens d'avalanches ou de dressage mis au service d'une autorité civile ou militaire.
+
 2
 
 De même, l'impôt sur les chiens n'est pas perçu, sur décision du Département des finances, pour les chiens appartenant :
 a. à l'armée ou à un corps de police;
-b. aux chefs de mission et aux membres de la haute direction des organisations internationales (carte de légitimation B),
-aux agents diplomatiques et aux hauts fonctionnaires des organisations internationales (carte de légitimation de type C),
-aux membres du personnel administratif et technique des missions permanentes et aux fonctionnaires de la catégorie
-professionnelle (carte de légitimation D), aux chefs de poste et aux fonctionnaires consulaires de carrière (carte de
-légitimation K de couleur rose) et aux employés consulaires de carrière (carte de légitimation K de couleur bleue).
+b. aux chefs de mission et aux membres de la haute direction des organisations internationales (carte de
+légitimation B), aux agents diplomatiques et aux hauts fonctionnaires des organisations internationales (carte de
+légitimation de type C), aux membres du personnel administratif et technique des missions permanentes et aux
+fonctionnaires de la catégorie professionnelle (carte de légitimation D), aux chefs de poste et aux fonctionnaires
+consulaires de carrière (carte de légitimation K de couleur rose) et aux employés consulaires de carrière (carte
+de légitimation K de couleur bleue).
+
 3
 
 Sur préavis de la commune de domicile, le Département des finances peut accorder d'autres exonérations.
@@ -83,28 +89,29 @@ Eleveurs professionnels
 Les éleveurs professionnels sont assujettis à l'impôt cantonal pour un montant équivalant à deux chiens, quel que soit
 l'effectif du chenil. Le Département des finances n'accordera toutefois cet allégement que sur la base d'une autorisation
 d'exploitation communale.
-Art. 7
-Permis de chasse
-1
-Les personnes habitant hors du canton ne peuvent obtenir de permis de chasse qu'après paiement de la moitié de l'impôt
-cantonal annuel.
 
 652.31.1
 
 R. impôt sur les chiens
 
-Art. 8
-Moyens d'identification
+Art. 7
+Permis de chasse
 1
-Chaque chien doit porter un collier indiquant le nom et le domicile du propriétaire de l'animal.
+Les personnes habitant hors du canton ne peuvent obtenir de permis de chasse qu'après paiement de la moitié de l'impôt
+cantonal annuel.
+Art. 8
+Moyens d'identification 1
+1
+L'identification des chiens est fixée dans le règlement du 14 novembre 2007 d'application de la loi du 31 octobre 2006 sur
+la police des chiens A.
 2
 
-En outre, chaque chien doit être identifié au moyen d'une puce électronique mise en place par un vétérinaire, qui transmet
-les données recueillies à la banque de données désignée par le Service vétérinaire.
+…
+
 3
 
-Tout chien trouvé sans collier ou non identifié au moyen d'une puce électronique est saisi et mis en fourrière officielle,
-conformément au règlement du 14 mai 1997 sur le séquestre et la mise en fourrière d'animaux {A}.
+…
+
 Art. 9
 Recensement
 1
@@ -113,9 +120,9 @@ communiquent la liste à la Recette de district jusqu'à fin février. Ce recens
 les chiens bénéficiant d'une exonération partielle ou totale.
 2
 
-Toute acquisition en cours d'année d'un chien soumis à l'impôt en vertu du présent règlement doit être annoncée dans les
-15 jours à l'autorité communale par le propriétaire ou le détenteur. Cette autorité regroupe ces cas dans un tableau
-complémentaire qu'elle adresse, jusqu'au 15 décembre, ¿ la Recette de district.
+Toute acquisition en cours d'année d'un chien soumis à l'impôt en vertu du présent règlement doit être annoncée dans
+les 15 jours à l'autorité communale par le propriétaire ou le détenteur. Cette autorité regroupe ces cas dans un tableau
+complémentaire qu'elle adresse, jusqu'au 15 décembre, à la Recette de district.
 Art. 10
 Perception
 1
@@ -165,32 +172,36 @@ Entrée en vigueur
 1
 Le Département des finances est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2005.
 
-Historique des modifications (RICC)
+Tableau des modifications ( RICC )
 
 652.31.1
 
 en vigueur
-Etat au 01.01.2005
+Etat au 01.01.2008
 
-lien vers arborescence systématique
-actes liés
+Règlement concernant la perception de l'impôt cantonal sur les
+chiens (RICC)
 
-Règlement concernant la perception de l'impôt cantonal sur les chiens (RICC)
-lien vers acte en vigueur
+652.31.1-01
 
 du 06.07.2005
 
 (RA/FAO 15.07.2005)
 
+ev le 01.01.2005
+
 (RA/FAO 15.07.2005)
 
-Entrée en vigueur le 01.01.2005
+modif. en
 
-lien vers version 0
+(RA/FAO 27.11.2007)
 
-652.31.1-01
-lien vers version 1
+ev le 01.01.2008
 
+(RA/FAO 27.11.2007)
+
+bloc le 14.11.2007
+Actes liés
 Art.
 8
 8
@@ -199,23 +210,14 @@ Alinéa(s)
 1
 2-3
 
-modif. en bloc le 14.11.2007
+En vigueur le
 
+Etat
 Modification
 Abrogation
 
-(RA/FAO 27.11.2007)
-lien vers texte FAO
-
-lien vers article
-lien vers article
-
-ev le 01.01.2008
-
-(RA/FAO 27.11.2007)
-
-historique article
-historique article
+historique
+historique
 
 652.31.1
 
@@ -228,10 +230,17 @@ lien vers acte en vigueur
 Règlement concernant la perception de l'impôt cantonal sur les chiens (RICC)
 du 06.07.2005
 Préambule
-Comm. A :
+Comm. A : Loi du 30.10.2007 sur l'impôt 2008 (RI 642.00.301007.1)
+
+Art. 8
+
+lien vers article
+
+Comm. A : Règlement du 14.11.2007 d'application de la loi du 31.10.2006 sur la police des chiens (
+RSV 133.75.1)
 
 Art. 12
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 18.11.1969 sur les contraventions ( RSV 312.11)
