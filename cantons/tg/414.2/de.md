@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "414.2"
 title: "Gesetz über die tertiäre Bildung"
 lang: "de"
-version: "2007-03-17"
-source: "https://www.lexfind.ch/tolv/88050/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/88051/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17844"
 format: "pdf"
 ---
@@ -58,7 +58,7 @@ Titelschutz
 
 1) In Kraft gesetzt auf den 1. März 2002 (§ 21 auf den 1. August 2003).
 
-2/2007
+1/2008
 
 1
 
@@ -112,7 +112,7 @@ Aufsicht
 § 10
 Die Pädagogische Hochschule untersteht der Aufsicht des Regierungsrates. Der Grosse Rat genehmigt den jährlichen Geschäftsbericht.
 
-2/2007
+1/2008
 
 Tertiärbildungsgesetz
 
@@ -160,7 +160,7 @@ Die Schulleitung sorgt insbesondere für die Erfüllung des Leistungsauftrages u
 3
 Die Schulleitung ist dem Schulrat gegenüber verantwortlich.
 
-2/2007
+1/2008
 
 Stellung und
 Aufgaben des
@@ -175,11 +175,16 @@ Schulleitung
 
 414.2
 
+Tertiärbildungsgesetz
+
+Rauchverbot
+
+§ 15a 1)
+In Schulgebäuden gilt ein generelles Rauchverbot.
+
 Finanzierung
 
 Rechnungsrevision
-
-Tertiärbildungsgesetz
 
 § 16
 Die Finanzierung wird sichergestellt durch:
@@ -197,38 +202,43 @@ Zulassung
 Spezielle
 Zulassung
 
-Zulassung
-weiterer
-Ausbildungsabschlüsse
-
 § 18
-1)1 Wer über eine gymnasiale Matura verfügt, wird zum Studium zugelassen.
-1)2 Zur Ausbildung für die Lehrtätigkeit auf der Vorschulstufe wird auch
+2)1 Wer über eine gymnasiale Matura verfügt, wird zum Studium zugelassen.
+2)2 Zur Ausbildung für die Lehrtätigkeit auf der Vorschulstufe wird auch
 zugelassen, wer über ein Diplom einer dreijährigen Diplom- oder Fachmittelschule verfügt.
 3
 Der Regierungsrat entscheidet über weitere generelle Zulassungsvoraussetzungen.
 § 19
-1)1 Wer über eine der folgenden Vorbildungen verfügt, wird zu einem
+2)1 Wer über eine der folgenden Vorbildungen verfügt, wird zu einem
 Aufnahmeverfahren zugelassen:
 1. Diplom einer dreijährigen Diplom-, Fach- oder Handelsmittelschule;
 2. Berufsmatura;
 3. mindestens dreijährige Berufslehre und mehrjährige Berufserfahrung.
 2
 Die Aufnahme kann an Bedingungen und Auflagen geknüpft werden.
-§ 19a 1)
-Der Regierungsrat kann Inhaberinnen und Inhaber weiterer Ausbildungsabschlüsse zum Studium zulassen, wenn die gesamtschweizerische Anerkennung des Diploms der Pädagogischen Hochschule sichergestellt ist.
 
-1) Fassung gemäss G vom 22. November 2006, in Kraft gesetzt auf den 17. März
+1) Fassung gemäss G über die Berufsbildung und die Mittelschulen (Sekundarstufe
+
+II) vom 29. August 2007, in Kraft gesetzt auf den 1. Januar 2008.
+
+2) Fassung gemäss G vom 22. November 2006, in Kraft gesetzt auf den 17. März
 
 2007.
 
 4
 
-2/2007
+1/2008
 
 Tertiärbildungsgesetz
 
+§ 19a 1)
+Der Regierungsrat kann Inhaberinnen und Inhaber weiterer Ausbildungsabschlüsse zum Studium zulassen, wenn die gesamtschweizerische Anerkennung des Diploms der Pädagogischen Hochschule sichergestellt ist.
+
 414.2
+
+Zulassung
+weiterer
+Ausbildungsabschlüsse
 
 D. Rechtsmittel
 § 20
@@ -240,21 +250,25 @@ Rekursentscheide des Departementes betreffend Aufnahme, Beförderung
 oder Versetzung von Studentinnen oder Studenten sind endgültig.
 3
 Der Weiterzug von Entscheiden des Schulrates richtet sich nach § 54 und
-§ 55 des Gesetzes über die Verwaltungsrechtspflege 1).
+§ 55 des Gesetzes über die Verwaltungsrechtspflege 2).
 
 Rechtsmittel
 
 III. Schlussbestimmungen
-§ 21 2)
+§ 21 3)
 § 22
 Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden
 Zeitpunkt in Kraft.
 
 Inkrafttreten
 
-1) 170.1
-2) Änderung bisherigen Rechtes, ABl. 2001, Seite 2302 f.
+1) Fassung gemäss G vom 22. November 2006, in Kraft gesetzt auf den 17. März
 
-2/2007
+2007.
+
+2) 170.1
+3) Änderung bisherigen Rechtes, ABl. 2001, Seite 2302 f.
+
+1/2008
 
 5
