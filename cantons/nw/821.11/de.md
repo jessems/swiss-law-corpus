@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "821.11"
 title: "Vollzugsverordnung zum Landwirtschaftsgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/180863/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/180864/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32106"
 format: "pdf"
 ---
@@ -12,9 +12,9 @@ format: "pdf"
 821.11 Vollzugsverordnung zum Landwirtschaftsgesetz (Landwirtschaftsverordnung)
 vom 19. Februar 2002 1
 Der Regierungsrat von Nidwalden,
-gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 3, 5, 7, 14, 17, 18, 20 und 30 des
+gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 3, 3a 5, 7, 13, 17, 18 und 30 des
 Einführungsgesetzes vom 24. Oktober 2001 zum Bundesgesetz über die Landwirtschaft (Kantonales
-Landwirtschaftsgesetz) 2 ,
+Landwirtschaftsgesetz) 2 , 21
 beschliesst:
 I.
 
@@ -26,100 +26,70 @@ Bewirtschaftungsmethoden
 
 1.
 
-Umstellung auf biologischen Landbau
+Hochstammbäume 21
 
 § 1
 
-Grundsatz
+Grundsatz 21
 
-Der Kanton fördert die Umstellung auf biologischen Landbau mit flächenbezogenen Beiträgen.
+Der Kanton entrichtet für die Neu- oder Ersatzpflanzung eines Hochstammbaumes einen Beitrag von Fr. 250.–, sofern
+mindestens drei Hochstammbäume im Zeitraum eines Beitragsjahres gepflanzt werden.
 § 2
 
-Voraussetzungen
+Beitragsberechtigte Bäume 21
 
-1 Bewirtschafterinnen und Bewirtschafter erhalten Umstellungsbeiträge unter den Voraussetzungen, dass sie:
+1 Beitragsberechtigt ist die Pflanzung von Kern- und Steinobstbäumen sowie von Kastanien- und Nussbäumen.
+2 Die Stammhöhe muss bei Steinobstbäumen mindestens 1.2 m und bei den übrigen Bäumen mindestens 1.6 m
+betragen.
+3 Die einzelnen Bäume müssen in einer Distanz angepflanzt sein, die eine normale Entwicklung und Ertragsfähigkeit
+der Bäume gewährleistet. Je Hektare dürfen höchstens 100 Bäume stehen.
+4 Von der Beitragsberechtigung ausgenommen sind:
 
 1.
 
-Anspruch auf Direktzahlungen nach der Verordnung über die Direktzahlungen an die Landwirtschaft
-(Direktzahlungsverordnung, DZV) 3 haben;
+Pflanzungen in Obstanlagen gemäss der Landwirtschaftlichen Begriffsverordnung (LBV) 22 ;
 
 2.
 
-die Bewirtschaftungsbedingungen von Art. 57 Abs. 1 DZV 3 erfüllen.
-
-2 Der Betrieb ist künftig so zu bewirtschaften, dass die Voraussetzungen während mindestens sechs Jahren nach der
-Umstellung erfüllt werden.
-3 Die Rückerstattungspflicht der Beiträge gemäss Art. 23 des Landwirtschaftsgesetzes 2 entfällt, wenn die biologische
-
-Bewirtschaftung vor Ablauf dieser Frist nicht weitergeführt wird, da ein Bewirtschafterwechsel erfolgte durch:
-1.
-
-Kündigung der Pacht durch die Verpächterin oder den Verpächter;
-
-2.
-
-Erreichen des 65. Altersjahres;
-
-3.
-
-Tod oder durch einen anderen, nicht von der Bewirtschafterin oder dem Bewirtschafter verursachten Grund.
+Spindelhochstamm-Feldobstbäume.
 
 § 3
 
-Umstellungsbeiträge
+Auflagen 21
 
-1 Die Umstellungsbeiträge betragen je Hektare landwirtschaftlicher Nutzfläche und Jahr:
-
-1.
-
-für Spezialkulturen
-
-Fr.
-
-550.–
-
-2.
-
-für die übrige offene Ackerfläche
-
-Fr.
-
-450.–
-
-3.
-
-für die übrige landwirtschaftliche Nutzfläche
-
-Fr.
-
-350.–
-
-2 Die Beiträge werden je Betrieb einmal und für höchstens zwei aufeinanderfolgende Umstellungsjahre gewährt.
+1 Es dürfen keine Herbizide eingesetzt werden, um den Stamm frei zu halten, ausgenommen in den ersten fünf Jahren
+nach der Pflanzung.
+2 Die Bäume sind fachgerecht zu schneiden. Absterbende Bäume sind zu ersetzen.
+3 Die Bäume müssen während mindestens sechs Jahren bestehen bleiben.
 
 § 4
 
-Kontrollen
+Verfahren 21
 
-Das Landwirtschaftsamt stützt sich zur Kontrolle auf die Berichte der akkreditierten Zertifizierungsstellen nach Art. 28
-oder 29 der Verordnung über die biologische Landwirtschaft und die Kennzeichnung biologisch produzierter Erzeugnisse
-und Lebensmittel (Bio-Verordnung) 4 . Es kann weitergehende Kontrollen durchführen.
+1 Die Gesuche sind jeweils bis spätestens 30. Juni einzureichen.
+2 Dem Gesuch sind insbesondere beizulegen:
+
+1.
+
+die Kaufbelege für das Pflanzgut;
+
+2.
+
+ein Situationsplan, auf dem die Pflanzstandorte eingetragen sind.
+3 Das Amt für Landwirtschaft kontrolliert die Einhaltung der Bedingungen und Auflagen.
+4 Die Beiträge werden einmalig je Beitragsjahr ausbezahlt. Dieses dauert von Juli bis Juni.
+
 § 5
-
-Verfahren
-
-1 Das Gesuch um Umstellungsbeiträge ist dem Landwirtschaftsamt, zusammen mit jenem für die allgemeinen
-Direktzahlungen und Ökobeiträge des Bundes, jeweils bis am 15. Mai einzureichen.
-2 Die Umstellungsbeiträge werden bis zum 31. Dezember des Beitragsjahres ausbezahlt.
-
 2.
 § 6
 
+.... 21
 Schutz von Fliessgewässern und Seen
 Grundsatz
 
 1 Der Kanton fördert zum Schutz von Fliessgewässern und Seen die Bewirtschaftung von ungedüngten Pufferstreifen
 als besonders umwelt- und standortgerechte Bewirtschaftungsmethode mit Beiträgen.
+
 2 Von der Beitragsberechtigung ausgeschlossen sind Flächen:
 
 1.
@@ -134,10 +104,9 @@ auf Dauerweiden;
 3.
 
 ausserhalb der landwirtschaftlichen Nutzfläche.
-
 3 Als Fliessgewässer gelten oberirdische Gewässer mit ständiger Wasserführung gemäss Art. 4 des Bundesgesetzes
-über den Schutz der Gewässer 5 .
 
+über den Schutz der Gewässer 5 .
 § 7
 
 Voraussetzungen
@@ -253,7 +222,6 @@ regionale Förderung der Qualität und der Vernetzung von ökologischen Ausgleic
 Biologische Qualität
 
 1 Die Mindestanforderungen des Bundes nach Art. 3 und 20 sowie Anhang I ÖQV 6 an die biologische Qualität gelten
-
 als kantonale Anforderungen. Die für Natur- und Landschaftschutz zuständige Direktion kann die Liste der IndikatorPflanzenarten in den technischen Ausführungsbestimmungen zum Anhang I der ÖQV zur Abstimmung auf die
 kantonalen Gegebenheiten anpassen.
 2 Zurechnungsflächen dürfen höchstens 50 m von beitragsberechtigten Hochstammobstgärten entfernt liegen.
@@ -285,8 +253,8 @@ Höhe der Beiträge
 Die Beiträge betragen:
 1.
 
-je Hektare ökologischer Ausgleichsfläche und
-Jahr für die biologische Qualität
+je Hektare ökologischer Ausgleichsfläche und Jahr für die
+biologische Qualität
 
 Fr.
 
@@ -294,8 +262,8 @@ Fr.
 
 2.
 
-je Hektare ökologischer Ausgleichsfläche und
-Jahr für die Vernetzung
+je Hektare ökologischer Ausgleichsfläche und Jahr für die
+Vernetzung
 
 Fr.
 
@@ -303,23 +271,21 @@ Fr.
 
 3.
 
-je Hochstamm-Feldobstbaum und Jahr für die
-biologische Qualität
+je Hochstamm-Feldobstbaum und Jahr für die biologische
+Qualität
 
 Fr.
 
 20.–
 
 B.
-
-Steillagenbeiträge
-
 § 16
 
-Beitragsberechtigung
+Steillagenbeiträge
+Beitragsberechtigung 21
 
-Bewirtschafterinnen und Bewirtschafter erhalten Beiträge, wenn sie Anspruch auf Direktzahlungen nach der
-Direktzahlungsverordnung 3 haben.
+Beitragsberechtigt sind Flächen, welche die Bedingungen für Steillagenbeiträge des Bundes nach der
+Direktzahlungsverordnung 5 erfüllen und von einem direktzahlungsberechtigten Betrieb bewirtschaftet werden.
 § 17
 
 Beitragshöhe
@@ -330,10 +296,12 @@ Landwirtschaftsgesetz 2 beträgt Fr. 160.– je Hektare landwirtschaftlicher Nut
 
 Beitragsausschluss
 
-Kein Beitrag wird ausgerichtet für:
-1.
+1 Kein Beitrag wird ausgerichtet für:
 
-Flächen, auf denen stickstoffhaltige Handelsdünger eingesetzt werden;
+1. 21
+
+Flächen, auf denen stickstoffhaltige Handelsdünger eingesetzt oder Flächenbehandlungen mit
+Pflanzenschutzmitteln vorgenommen werden;
 
 2.
 
@@ -343,6 +311,7 @@ Peterli, Quecken, Borstenhirse, usw.);
 3.
 
 Flächen, die durch unsachgemässe Bewirtschaftung in ihrer Qualität beeinträchtigt werden.
+2 Bei einem Beitragsausschluss gemäss Abs. 1 Ziff. 1 oder 3 werden für vier Jahre keine Beiträge ausgerichtet. 21
 
 § 19
 
@@ -372,9 +341,9 @@ Nutztierhaltung.
 
 Bedingungen und Auflagen
 
-1 Die Trägerschaft des Projektes oder der Massnahme hat mindestens einen Drittel der Kosten zu tragen. Dabei
-werden nur jene Kosten angerechnet, die einen unmittelbaren Zusammenhang mit der Massnahme oder dem Projekt
-haben.
+1 Die Trägerschaft der Massnahme oder des Projektes hat mindestens einen Drittel der Kosten zu tragen,
+ausgenommen bei Vorabklärungen. Dabei werden nur jene Kosten angerechnet, die einen unmittelbaren
+Zusammenhang mit der Massnahme oder dem Projekt haben. 21
 2 Die Trägerschaft hat mit dem begründeten Gesuch insbesondere eine Projektbeschreibung, ein Budget sowie einen
 Finanzierungsplan einzureichen.
 3 Über die Verwendung der Mittel hat die Trägerschaft Rechenschaft abzulegen.
@@ -398,10 +367,8 @@ Sicherung der Milchqualität 20
 1 Die Kantonstierärztin oder der Kantonstierarzt ist zuständig für die Kontrolle der Tierhaltungen und der Tiere gemäss
 
 Art. 12 der Milchqualitätsverordnung (MQV) 16 und verfügt die Milchliefersperre gemäss Art. 14 MQV 16 .
+2 Das Landwirtschaftsamt ist zuständig für die Durchführung der Kontrollen insbesondere gemäss Art. 2-5 und Art. 1125 der Verordnung des EVD über die Hygiene bei der Milchproduktion (VhyMP) 17 .
 
-2 Das Landwirtschaftsamt ist zuständig für die Durchführung der Kontrollen insbesondere gemäss Art. 2-5 und Art. 11-
-
-25 der Verordnung des EVD über die Hygiene bei der Milchproduktion (VhyMP) 17 .
 II.
 
 SOZIALE BEGLEITMASSNAHMEN
@@ -412,116 +379,39 @@ Betriebshilfe
 
 Für die Beurteilung der wirtschaftlichen Tragbarkeit sowie für die Auflagen sind die Bestimmungen von § 32-34
 anwendbar.
+Betriebsumstellungen, Betriebsaufgaben 21
+1. Grundsatz
+
 § 25
 
-Umschulung
-1. Betriebsaufgabe
-
-1 Eine Betriebsaufgabe im Sinne des Gesetzes liegt vor, wenn:
-
-1.
-
-die Produktion landwirtschaftlicher Erzeugnisse eingestellt wird;
-
-2.
-
-die im Eigentum stehenden Betriebsflächen um mindestens drei Viertel der landwirtschaftlichen Nutzfläche und auf
-einen Bestand von höchstens zwei Hektaren landwirtschaftlicher Nutzfläche veräussert oder verpachtet werden;
-
-3.
-
-sämtliche zugepachteten oder anderweitig bewirtschafteten landwirtschaftlichen Nutzflächen freigegeben werden.
-2 Die aufgegebenen Flächen sollen der strukturellen Verbesserung benachbarter Haupterwerbsbetriebe dienen.
-3 Die Zuweisung von Flächen in eine Bauzone gilt nicht als Betriebsaufgabe.
+Der Kanton leistet im Rahmen von Art. 13 des kantonalen Landwirtschaftsgesetzes 2 Beiträge an die Erarbeitung von
+Entscheidungsgrundlagen für Betriebsumstellungen oder Betriebsaufgaben.
+2. Voraussetzungen 21
 
 § 26
 
-2. Art der Beiträge
+1 Die Betriebsleitung hat im schriftlichen Gesuch insbesondere ihre Erwartungen an die Entwicklungspfade und ihre
+Bereitschaft, sich aktiv an der Erarbeitung der Entscheidungsgrundlage zu beteiligen, darzulegen.
+2 Über den Umsetzungsplan des erarbeiteten Entwicklungspfades beziehungsweise Betriebskonzeptes haben die
+Beteiligten schriftlich Rechenschaft abzulegen.
 
-Die Beiträge werden als Lebenskostenbeiträge sowie als Beiträge an die Umschulungskosten gewährt.
+3. Kosten, Beiträge 21
+
 § 27
 
-3. Lebenskostenbeiträge
+1 Anrechenbar sind nur jene Kosten, die einen unmittelbaren Zusammenhang mit der Massnahme haben.
+2 Die Betriebsleitung hat mindestens 50 Prozent der Kosten zu tragen.
+3 Je Betrieb werden innerhalb von fünf Jahren Beiträge von insgesamt höchstens Fr. 5'000.– ausbezahlt.
 
-1 Die Tagesansätze der Lebenskostenbeiträge betragen bei einer Betriebsaufgabe vor Beginn der Umschulung:
-
-1.
-
-Grundbeitrag
-
-Fr.
-
-80.–
-
-2.
-
-Zulage für das erste Kind
-
-Fr.
-
-40.–
-
-3.
-
-Zulage für jedes weitere Kind
-
-Fr.
-
-10.–
-
-2 Erfolgt die Betriebsaufgabe erst nach Abschluss der Umschulung, ermittelt das Landwirtschaftsamt den tatsächlichen
-Einkommensausfall gestützt auf die Betriebsdaten. Die Anrechnung von Kosten für Aushilfen erfolgt unter
-Berücksichtigung der erforderlichen Standard-Arbeitskräfte. Die Tagesansätze werden im Einzelfall angemessen
-festgelegt.
-3 Bei einer Vollzeitausbildung werden je Monat 30 Tagesansätze angerechnet. Bei einer Teilzeitausbildung wird die
-Anzahl Tagesansätze entsprechend dem Pensum festgelegt.
-
-§ 28
-
-4. Herabsetzung der Lebenskostenbeiträge
-
-1 Können für die Ausbildung Beiträge und Darlehen aufgrund der Stipendiengesetzgebung 7 oder der Gesetzgebung
-
-über die Arbeitslosenversicherung 8 geltend gemacht werden, sind die Lebenskostenbeiträge um diese Beträge
-herabzusetzen.
-2 Erfolgt die Ausbildung berufsbegleitend oder wird während der Ausbildung ein Lohn ausbezahlt, welcher die
-Lebenshaltungskosten teilweise deckt, sind die Tagesansätze im Einzelfall angemessen herabzusetzen.
-
-§ 29
-
-5. Dauer und Höchstbeitrag
-
-1 Lebenskostenbeiträge werden längstens während vier Jahren ausbezahlt.
-2 Für eine Umschulung werden Grundbeiträge an die Lebenshaltungskosten von insgesamt höchstens Fr. 86'400.–
-gewährt.
-
-§ 30
-
-6. Kosten der Umschulung
-
-Als Kosten der Umschulung werden angerechnet, soweit sie ausgewiesen sind:
-1.
-
-Schulgelder, Studien- und Prüfungsgebühren;
-
-2.
-
-übrige Schulkosten wie Lehr- und Unterrichtsmittel und Exkursionen;
-
-3.
-
-Kosten für die Benützung öffentlicher Verkehrsmittel.
-
-§ 31
-
-7. Rückerstattung
-
-Die Beiträge sind zurückzuerstatten, wenn das verpachtete Land wieder selber bewirtschaftet wird. Die
-Rückerstattungspflicht entfällt bei einer Betriebsaufnahme nach 15 Jahren seit der Betriebsaufgabe.
+§ 28 -31
 III.
-§ 32
+
+... 21
 
 STRUKTURVERBESSERUNGEN
+
+§ 32
+
 Einzelbetriebliche Massnahmen
 1. Betriebsführung
 
@@ -548,12 +438,17 @@ Tragbarkeit gegeben wäre.
 folgenden Kalenderjahr eine Buchhaltung nach betriebswirtschaftlichen Grundsätzen zu führen.
 2 Die Buchhaltung hat mindestens Auskunft zu geben über den Betriebserfolg (Erfolgsrechnung und Bilanz), die
 Resultate der Betriebszweige, die Strukturkosten, den Privatverbrauch sowie den Geldfluss.
-3 Dem Landwirtschaftsamt ist jährlich bis Ende Juni unaufgefordert ein schriftlicher Kurzbericht zur wirtschaftlichen
-Situation im abgelaufenen Geschäftsjahr vorzulegen.
+3 ... 21
 4 Diese Auflagen gelten auch für allfällige Rechtsnachfolgerinnen oder Rechtsnachfolger und sind während maximal 20
 Jahren bei der Gewährung von Beiträgen oder für die Dauer der Rückzahlung bei der Gewährung von
-Investitionskrediten einzuhalten.
 
+Investitionskrediten einzuhalten.
+§ 34a
+
+4. Betrieb der Milchwirtschaft 21
+
+Betriebe mit mehr als 15'000 kg vermarkteter Verkehrsmilch gelten als Betriebe der Milchwirtschaft im Sinne von Art. 15
+Abs. 2 des kantonalen Landwirtschaftsgesetzes 2 .
 § 35
 
 Veröffentlichung der Projekte
@@ -595,21 +490,103 @@ Verteilung der Kosten;
 6.
 
 Anmeldung des neuen Bestandes im Grundbuch.
-
 3 Der Vertrag bedarf der Genehmigung der zuständigen Direktion.
 4 Der neue Bestand tritt mit der Eintragung ins Grundbuch aufgrund des genehmigten Vertrages in Kraft.
 
 IV.
+§ 37
 
-BERUFSBILDUNG UND BERATUNG
+WOHNBAUSANIERUNG 21
+Beitragsberechtigte Kosten 21
 
-§ 37 -39
+1 Bei Wohnbausanierungen sind folgende Kosten beitragsberechtigt:
 
-... 19
+1.
 
-... 20
+Baukosten einschliesslich mögliche Eigenleistungen und Materiallieferungen;
+
+2.
+
+Kosten für Projektierung und Bauleitung.
+2 Nicht beitragsberechtigt sind insbesondere:
+
+1.
+
+Kosten für die Behebung versicherbarer Gebäudeschäden;
+
+2.
+
+Kosten von nicht projekt- oder fachgemäss ausgeführten Arbeiten sowie Mehrkosten infolge offensichtlich
+unsorgfältiger Projektierung, mangelhafter Bauleitung oder nicht bewilligter Projektänderungen;
+
+3.
+
+Entschädigungen für Durchleitungs- und Quellrechte, Wegrechte und Ähnliches;
+
+4.
+
+Aufwendungen für die Anschaffung von beweglichem Inventar;
+
+5.
+
+Verwaltungskosten, Sitzungsgelder, Zinsen, Versicherungsprämien, Gebühren und Ähnliches;
+
+6.
+
+Kosten für Betrieb und Unterhalt.
+
+3 Für die Beitragsbemessung bei Umbauten und Sanierungen gemäss Art. 20b Abs. 2 des kantonalen
+Landwirtschaftsgesetzes 2 werden die zu vergleichenden Kosten eines Neubaus wie folgt festgelegt:
+
+1.
+
+Fr. 200'000.– in der Hügelzone und in den Bergzonen I und II;
+
+2.
+
+Fr. 240'000.– in den Bergzonen III und IV.
+
+Beitragsbemessung 21
+
+§ 38
+
+1 Der Beitrag für Umbauten und Sanierungen entspricht höchstens dem pauschalen Beitrag für einen Neubau.
+2 Der Beitrag wird auf Grund eines Kostenvoranschlages zugesichert.
+3 Die endgültige Höhe des Beitrages wird nach Vorliegen der auf Grund von Belegen erstellten Schlussabrechnung
+festgelegt. Sie entspricht höchstens der Höhe des zugesicherten Beitrages.
+
+Anspruch bei Betriebsgemeinschaften 21
+
+§ 39
+
+1 Bei Betriebsgemeinschaften ist jeder beteiligte Betrieb einzeln beitragsberechtigt.
+2 Für die Beitragsberechtigung des einzelnen Betriebes ist die Anzahl Standardarbeitskräfte im Zeitpunkt der
+Gründung der Betriebsgemeinschaft massgebend.
+3 Veränderungen der Standardarbeitkräfte seit der Gründung der Betriebsgemeinschaft werden durch die Anzahl
+Betriebe geteilt und berücksichtigt.
+
+Auflagen 21
 
 § 40
+
+Die Beiträge sind insbesondere zurück zu erstatten, wenn:
+1.
+
+der Betrieb parzellenweise verpachtet oder gewinnbringend verkauft wird;
+
+2.
+
+die Anforderung gemäss Art. 20 Abs. 2 des Landwirtschaftsgesetzes nicht mehr erfüllt ist.
+
+§ 40a
+
+Rückerstattung 21
+
+1 Die Rückerstattungspflicht gemäss Art. 23 des kantonalen Landwirtschaftsgesetzes 2 endet 20 Jahre nach der
+Schlusszahlung.
+2 Massgebend für die Höhe der Rückerstattung ist das Verhältnis der tatsächlichen Nutzungsdauer zur Dauer der
+Rückerstattungspflicht.
+
 V.
 
 ORGANISATION UND VERFAHREN
@@ -640,11 +617,21 @@ VI.
 
 SCHLUSSBESTIMMUNGEN
 
+§ 43a
+
+Übergangsbestimmung zur Aufhebung der Beiträge für die Umstellung auf biologischen Landbau 21
+
+1 Betriebe, die im Jahr 2007 auf biologischen Landbau umgestellt haben, erhalten die zugesprochenen Beiträge nach
+den bisherigen Bestimmungen bis Ende 2008.
+2 Für Betriebe, welche Beiträge an die Umstellung auf biologischen Landbau erhalten haben, gelten die Paragrafen 1-5
+in der Fassung vom 19. Februar 2002 1 weiterhin.
+
 § 44
 
 Aufhebung bisherigen Rechts
 
 Folgende Erlasse werden aufgehoben:
+
 1.
 
 Weisungen vom 16. Januar 1995 über die Förderung des Absatzes von Mastremonten und Schlachtvieh sowie von
@@ -745,3 +732,11 @@ Fassung gemäss Regierungsratsbeschluss vom 11. Juli 2006, A 2006, 1220; in Kraf
 20
 
 Fassung gemäss Regierungsratsbeschluss vom 11. Juli 2006, A 2006, 1218; in Kraft seit 1. Januar 2007
+
+21
+
+Fassung gemäss Regierungsratsbeschluss vom 11. Dezember 2007, A 2007, 2044; in Kraft seit 1. Januar 2008
+
+22
+
+SR 910.91
