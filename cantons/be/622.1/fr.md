@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "622.1"
 title: "Gesetz über die Finanzkontrolle"
 lang: "fr"
-version: "2004-09-01"
-source: "https://www.lexfind.ch/tolv/110620/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/110643/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20654"
 format: "pdf"
 ---
@@ -18,15 +18,16 @@ Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
 arrête:
 1. Dispositions générales
-Article premier
+Art. 1 [Teneur du 4. 6. 2007]
 Objet
-La présente loi règle la surveillance des finances par le Contrôle des finances.
+La présente loi règle la surveillance des finances par le Contrôle des finances, en particulier son
+organisation, ses tâches et ses compétences.
 Art. 2
 But
 Le Contrôle des finances assure la vérification indépendante de la gestion financière et de la comptabilité
 des autorités, de l'administration et des établissements du canton.
 Art. 3
-Principe
+Surveillance des finances [Teneur du 4. 6. 2007]
 1 Le Contrôle des finances exerce son activité selon les dispositions de la présente loi et dans le respect
 
 des principes reconnus de la révision.
@@ -37,29 +38,35 @@ moyens et la rentabilité, l'opportunité ainsi que l'efficacité de la gestion 
 
 2. Organisation
 Art. 4
-Office indépendant
-1 Le Contrôle des finances constitue un office indépendant au sein de l'administration cantonale.
+Statut du Contrôle des finances [Teneur du 4. 6. 2007]
+1 Le Contrôle des finances est l’organe spécialisé suprême chargé de la surveillance des finances. Il
+
+seconde tant le Grand Conseil que le Conseil-exécutif. [Teneur du 4. 6. 2007]
 2 Il est autonome dans l'accomplissement de ses fonctions. Il est soumis uniquement à la Constitution et à
 
 la loi.
-3 Le Contrôle des finances est l'organe spécialisé suprême chargé de la surveillance des finances. Il
+3 Il constitue une unité administrative indépendante au sein de l’administration. [Teneur du 4. 6. 2007]
 
-seconde tant le Grand Conseil que le Conseil-exécutif.
 Art. 5
 Direction
 1 Le Conseil-exécutif nomme un ou une spécialiste de la révision en tant que chef ou cheffe du Contrôle
 
 des finances pour une période de fonction de quatre ans, après avoir entendu la Commission de pilotage
 [Teneur du 9. 2. 2004] du Grand Conseil. La nomination doit être confirmée par le Grand Conseil.
-2 Les dispositions de la loi du 5 novembre 1992 sur le statut général de la fonction publique (loi sur le
+2 Les dispositions de la loi du 16 septembre 2004 sur le personnel (LPers) [RSB 153.01] relatives aux
 
-personnel, LPers) [Abrogée par L du 16. 9. 2004 sur le personnel (LPers); RSB 153.01] relatives aux
-fonctionnaires (art. 17 à 20a LPers) sont applicables par analogie.
-Art. 6
+rapports de travail des membres d’autorité à titre principal (art. 37 ss) [Teneur du 4. 6. 2007] sont
+applicables par analogie.
+Art. 6 [Teneur du 4. 6. 2007]
 Personnel
-Le personnel du Contrôle des finances est engagé par le chef ou la cheffe de celui-ci selon les
-dispositions de la législation sur la fonction publique du canton.
+1 Le chef ou la cheffe du Contrôle des finances engage le personnel du Contrôle des finances selon les
 
+dispositions de la législation cantonale sur le personnel.
+
+2 Les nominations et les promotions sont possibles, dans les limites du budget voté par le Grand Conseil.
+3 En droit du personnel, le statut du chef ou de la cheffe du Contrôle des finances est celui d’un chef ou
+
+d’une cheffe de Direction.
 Art. 7
 Service de révision
 1 La Commission de pilotage [Teneur du 9. 2. 2004] désigne un service de révision externe et lui attribue
@@ -74,9 +81,9 @@ des résultats de ses activités.
 3. Planification et financement
 Art. 8
 Gestion financière
-1 La gestion financière du Contrôle des finances est régie par la législation sur les finances, sauf
+1 La gestion financière du Contrôle des finances est régie par la législation sur le pilotage des finances et
 
-disposition contraire de la présente loi.
+des prestations [Teneur du 4. 6. 2007] , sauf disposition contraire de la présente loi.
 2 Le Contrôle des finances est seul compétent pour arrêter les dépenses de fonctionnement dans le cadre
 
 du budget et de la convention de prestations. Les compétences ordinaires en matière d'autorisation de
@@ -84,21 +91,22 @@ dépenses s'appliquent aux investissements.
 3 Il gère un compte spécial.
 
 Art. 9
-Budget et plan financier
-Le Contrôle des finances établit son budget annuel et son plan financier. Le Conseil-exécutif les reprend
-sans modification dans le budget et dans le plan financier du canton.
+Budget, plan intégré «mission-financement» [Teneur du 4. 6. 2007]
+Le Contrôle des finances établit son budget annuel et son plan intégré «mission-financement» [Teneur du
+4. 6. 2007]. Le Conseil-exécutif les reprend sans modification dans le budget et dans le plan intégré
+«mission-financement» [Teneur du 4. 6. 2007] du canton.
 Art. 10
 Convention de prestations
-1 Les groupes de produits «tâches essentielles», «mandats de contrôle spéciaux» et «prestations de
+1 Le groupe de produits «surveillance des finances», composé des produits «tâches essentielles»,
 
-conseil», les normes et les indicateurs de prestations ainsi que la répartition des ressources financières
-nécessaires à l'exécution du mandat de prestations sont définis dans une convention de prestations.
-2 Des ressources financières suffisantes sont mises à la disposition du Contrôle des finances afin que
+«mandats de contrôle spécial», «mandats de contrôle extraordinaire» et «conseil», ainsi que les normes et
+les indicateurs de prestations sont définis dans la convention de prestations, de même que les ressources
+financières nécessaires à son exécution. [Teneur du 4. 6. 2007]
+2 Les ressources financières sont fixées de telle sorte que le Contrôle des finances soit toujours en
 
-celui-ci soit toujours en mesure d'assumer ses tâches essentielles conformément aux normes de
-prestations et que la Commission de pilotage, la Commission de haute surveillance [Teneur du 9. 2. 2004]
-et le Conseil-exécutif puissent tous deux lui attribuer des mandats de contrôle spéciaux ou recourir à ses
-conseils.
+mesure d’assumer les tâches essentielles et les mandats de contrôle spécial, et que les autorités et unités
+administratives citées à l’article 16a, alinéa 2 puissent lui attribuer des mandats de contrôle extraordinaire
+ou recourir à ses conseils. [Teneur du 4. 6. 2007]
 3 Le Grand Conseil arrête la convention de prestations sur proposition du Conseil-exécutif et de la
 
 Commission de pilotage [Teneur du 9. 2. 2004] .
@@ -108,16 +116,11 @@ Le Contrôle des finances perçoit des émoluments conformes aux tarifs du march
 comptes des établissements cantonaux (art. 15, 1er al., lit. e) et pour les révisions effectuées auprès des
 organisations au sens de l'article 16, lettre b.
 4. Collaboration
-Art. 12
-Recours à des experts, des expertes ou à des sociétés de révision
-1 Le Contrôle des finances peut recourir à des experts, des expertes ou à des sociétés de révision si
-
-l'exécution de ses tâches requiert des connaissances particulières ou qu'il ne puisse pas les assumer avec
-l'effectif ordinaire de son personnel.
-2 Il peut mandater des sociétés de révision spécialisées pour effectuer la révision des comptes annuels
-
-des établissements cantonaux (art. 15, 1er al., lit. e); il lui incombe cependant d'établir les rapports de
-révision.
+Art. 12 [Teneur du 4. 6. 2008]
+Recours à des experts, des expertes ou à des sociétés d’audit [Teneur du 4. 6. 2008]
+Le Contrôle des finances peut recourir à des experts, des expertes ou à des sociétés d’audit si l’exécution
+de ses tâches requiert des connaissances particulières ou qu’il ne puisse pas les assumer avec l’effectif
+ordinaire de son personnel.
 
 Art. 13
 Collaboration avec des tiers
@@ -158,12 +161,12 @@ Tâches essentielles
 
 a
 
-de procéder à la révision du compte d'Etat;
+de procéder à la révision des comptes annuels [Teneur du 4. 6. 2007] ;
 
 b
 
-de contrôler la gestion financière et la reddition des comptes des unités administratives (révision
-des services);
+de contrôler la comptabilité et la reddition des comptes ainsi que la gestion financière des unités
+administratives (révision des services); [Teneur du 4. 6. 2007]
 
 c
 
@@ -172,7 +175,7 @@ construction du canton (révision des constructions);
 
 d
 
-de garantir la révisibilité des projets informatiques;
+de contrôler les systèmes informatiques qui touchent aux finances; [Teneur du 4. 6. 2007]
 
 e
 
@@ -187,31 +190,41 @@ g
 d'assurer l'information courante du Conseil-exécutif et de la Commission de pilotage [Teneur du
 9. 2. 2004] et de leur fournir des conseils spécialisés.
 
-2 Le Contrôle des finances peut refuser les mandats de contrôle spéciaux (art. 16) et les demandes de
+2 Le Contrôle des finances peut refuser les mandats de contrôle extraordinaire (art. 16a, al. 2) [Teneur du
 
-conseil (art. 17) qui compromettraient l'accomplissement des tâches essentielles.
-Art. 16
-Mandats de contrôle spéciaux
-Le Contrôle des finances assume les mandats de contrôle spéciaux suivants:
+4. 6. 2007] et les demandes de conseil (art. 17) qui compromettraient l'accomplissement des tâches
+
+essentielles.
+Art. 16 [Teneur du 4. 6. 2007]
+Mandats de contrôle spécial [Teneur du 4. 6. 2007]
+Le Contrôle des finances assume les mandats de contrôle spécial suivants:
 a
 
-contrôle de l'utilisation des subventions cantonales;
+contrôle de l’utilisation des subventions cantonales,
 
 b
 
-révisions en tant que service de révision auprès d'organisations pour autant qu'un intérêt public
-prépondérant les justifie;
+contrôles en tant que service de révision auprès d’organisations pour autant qu’un intérêt public
+prépondérant les justifie.
 
-c
+Art. 16a [Introduit le 4. 6. 2007]
+Mandats de contrôle extraordinaire
+1 Les mandats de contrôle extraordinaire sont menés par le Contrôle des finances ou par des tiers.
+2 Les mandats de contrôle extraordinaire sont menés
 
-contrôles spéciaux sur ordre de la Commission de pilotage, de la Commission de haute
-surveillance [Teneur du 9. 2. 2004] ou du Conseil-exécutif;
+a
 
-d
+sur ordre de la Commission de pilotage, de la Commission de haute surveillance ou du Conseilexécutif,
 
-contrôles spéciaux sur demande d'une Direction, de la Chancellerie d'Etat ou d'une autorité
-judiciaire suprême.
+b
 
+sur demande d’une Direction, de la Chancellerie d’Etat ou d’une autorité judiciaire suprême.
+
+3 La Commission de pilotage, la Commission de haute surveillance ou le Conseil-exécutif sont
+
+compétents pour attribuer des mandats de contrôle extraordinaire à des tiers. Ces derniers seront aussi
+liés par contrat à la Constitution et à la loi, notamment à l’obligation de garder le secret sur les informations
+obtenues et les conclusions dégagées.
 Art. 17
 Activités de conseil
 1 La Commission de pilotage, la Commission de haute surveillance [Teneur du 9. 2. 2004] et le Conseil-
@@ -231,10 +244,22 @@ Obligation de collaborer
 
 renseigner, de lui permettre de consulter des documents et plus généralement de l'assister dans
 l'accomplissement de ses tâches. Elles ne peuvent invoquer aucune obligation légale de garder le secret.
-2 Le chef ou la cheffe ainsi que les membres du personnel du Contrôle des finances qui ont connaissance
+2 Si le Contrôle des finances a connaissance de faits soumis au secret, il est lui-même tenu au secret.
 
-de faits soumis au secret sont eux-mêmes tenus au secret. Cette obligation vaut également pour les
-experts ou expertes et les sociétés de révision (art. 12) auxquels recourt le Contrôle des finances.
+Cette obligation vaut également pour les experts ou les expertes et les sociétés d’audit auxquels recourt le
+Contrôle des finances (art. 12). [Teneur du 4. 6. 2007]
+Art. 19a [Introduit le 4. 6. 2007]
+Droit d’être entendu
+Toute personne à qui, lors d’un contrôle, il est fait grief d’avoir failli à ses obligations a le droit
+a
+
+de consulter les dossiers la concernant, pour autant qu’aucun intérêt public ou privé
+prépondérant ne s’y oppose, et
+
+b
+
+de se prononcer sur les points la concernant avant la fin du contrôle.
+
 Art. 20
 Documentation
 La Chancellerie d'Etat remet au Contrôle des finances tous les arrêtés populaires, arrêtés du Grand
@@ -250,12 +275,23 @@ Relations avec le Grand Conseil
 1 Le Contrôle des finances traite directement avec la Commission de pilotage et avec la Commission de
 
 haute surveillance.
+
 2 Il traite directement avec les autres organes du Grand Conseil après en avoir informé la Commission de
 
 pilotage.
 3 La Commission de pilotage invite périodiquement le chef ou la cheffe du Contrôle des finances à un
 
 échange de vues.
+Art. 22a [Introduit le 4. 6. 2007]
+Comité Contrôle des finances
+1 Dans les affaires le concernant, le Contrôle des finances traite avec le Conseil-exécutif et le Grand
+
+Conseil par l’intermédiaire du Comité Contrôle des finances.
+2 Le Comité Contrôle des finances est composé de trois membres du Conseil-exécutif et de trois à cinq
+
+membres de la Commission de pilotage.
+3 Le Contrôle des finances assure le secrétariat. Il coordonne les affaires et assure leur gestion.
+
 Art. 23
 Rapport d'activité
 Le Contrôle des finances fournit chaque année au Grand Conseil et au Conseil-exécutif un rapport sur ses
@@ -270,37 +306,39 @@ la Chancellerie d'Etat, les autorités judiciaires suprêmes ou les établisseme
 2 Lorsque la révision concerne une organisation ou une personne externes à l'administration cantonale,
 
 les résultats sont aussi communiqués à l'office compétent.
+3 Le Contrôle des finances communique les résultats de la révision des comptes annuels à la Commission
 
-3 Les résultats de la révision du compte d'Etat sont communiqués à la Commission de pilotage [Teneur du
+de pilotage, à la Commission de haute surveillance, ainsi qu’au Conseil-exécutif, aux Directions et à la
+Chancellerie d’Etat. [Teneur du 4. 6. 2007]
+4 Il communique les résultats de la révision des comptes annuels des établissements cantonaux aux
 
-9. 2. 2004] ainsi qu'au Conseil-exécutif.
-4 Les résultats de la révision des comptes annuels des établissements cantonaux sont communiqués aux
+établissements concernés, à la Commission de pilotage, à la Commission de haute surveillance, au
+Conseil-exécutif et à la Direction compétente. [Teneur du 4. 6. 2007]
+5 Il communique les résultats des mandats de contrôle spécial selon l’article 16, lettre a, aux services
 
-établissements concernés, à la Commission de pilotage [Teneur du 9. 2. 2004] , au Conseil-exécutif ainsi
-qu'à la Direction compétente.
-5 Les résultats d'un mandat de contrôle spécial au sens de l'article 16, lettres a et b sont communiqués au
+concernés ainsi que, lors de son rapport trimestriel, à la Commission de pilotage, à la Commission de
+haute surveillance et au Conseil-exécutif. [Teneur du 4. 6. 2007]
+6 Il communique les résultats des mandats de contrôle extraordinaire aux services concernés ainsi qu’aux
 
-service concerné, à la Commission de pilotage [Teneur du 9. 2. 2004] ainsi qu'au Conseil-exécutif.
-6 Les résultats d'un mandat de contrôle spécial au sens de l'article 16, lettres c et d sont communiqués au
+mandants ou aux mandantes. [Teneur du 4. 6. 2007]
+7 Lors de son rapport trimestriel, il communique les résultats les plus importants des contrôles à la
 
-service concerné ainsi qu'au mandant ou à la mandante.
-7 Chaque trimestre, le Contrôle des finances informe la Commission de pilotage [Teneur du 9. 2. 2004] et
+Commission de pilotage, à la Commission de haute surveillance et au Conseil-exécutif. [Teneur du 4. 6.
+2007]
+8 En cas de soupçon d’actes punissables, le Contrôle des finances informe la Direction compétente et la
 
-le Conseil-exécutif sur les résultats les plus importants de ses révisions.
-8 Le Contrôle des finances porte à la connaissance de la Direction compétente et de la Direction de la
-
-justice, des affaires communales et des affaires ecclésiastiques les actes punissables qu'il a constatés lors
-de ses contrôles. La Direction compétente prend immédiatement les mesures requises, après en avoir
-référé à la Direction de la justice, des affaires communales et des affaires ecclésiastiques. S'il y a péril en
-la demeure ou si la Direction compétente n'agit pas dans un délai raisonnable, le Contrôle des finances
-peut s'adresser directement à l'autorité judiciaire compétente. Il en informe le Conseil-exécutif et la
-Commission de pilotage [Teneur du 9. 2. 2004] .
+Direction de la justice, des affaires communales et des affaires ecclésiastiques. La Direction compétente
+prend immédiatement les mesures requises, après en avoir référé à la Direction de la justice, des affaires
+communales et des affaires ecclésiastiques. S’il y a péril en la demeure ou si la Direction compétente
+n’agit pas dans un délai raisonnable, le Contrôle des finances peut s’adresser directement à l’autorité
+judiciaire compétente. Il en informe le Conseil-exécutif et la Commission de pilotage. [Teneur du 4. 6. 2007]
 7.2 Procédure en cas de contestations
 Art. 25
 Contestations de peu d'importance
 Les irrégularités ou les erreurs de peu d'importance qui n'ont pas pu être éliminées lors de la révision
 doivent l'être dans le délai fixé par le Contrôle des finances. Le service contrôlé annonce par écrit au
 Contrôle des finances qu'il a exécuté les mesures requises avant l'expiration de ce délai.
+
 Art. 26
 Contestations d'une importance considérable
 Lorsque les irrégularités constatées sont d'une importance considérable, le Contrôle des finances impartit
@@ -313,10 +351,16 @@ Règlement des contestations
 n'élimine pas dans le délai imparti les irrégularités constatées, le Conseil-exécutif statue sur les mesures à
 prendre, sur proposition du Contrôle des finances. La décision du Conseil-exécutif est communiquée au
 service concerné et au Contrôle des finances.
-2 Lorsqu'il n'est pas d'accord avec les mesures arrêtées par le Conseil-exécutif, le Contrôle des finances
+2 La Direction de la justice, des affaires communales et des affaires ecclésiastiques instruit la procédure
 
-soumet la décision gouvernementale accompagnée de son propre avis et d'une proposition à la
-Commission de pilotage [Teneur du 9. 2. 2004] .
+devant le Conseil-exécutif. Lorsque la contestation la concerne, l’instruction est menée par la Chancellerie
+d’Etat. Les dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA)
+[RSB 155.21] sont applicables par analogie à la procédure. [Teneur du 4. 6. 2007]
+3 S’il n’est pas d’accord avec les mesures arrêtées par le Conseil-exécutif, le Contrôle des finances
+
+soumet la décision gouvernementale accompagnée de son propre avis et d’une proposition à la
+Commission de pilotage ou à la Commission de haute surveillance, lorsque celle-ci a ordonné un mandat
+de contrôle extraordinaire. [Introduit le 4. 6. 2007]
 7.3 Publicité
 Art. 28
 Consultation des documents
@@ -327,11 +371,11 @@ en cas de contestations ne sont pas publics.
 
 a
 
-le résumé des résultats de la révision du compte d'Etat,
+le résumé des résultats de la révision des comptes annuels [Teneur du 4. 6. 2007] ,
 
 b
 
-le résumé des résultats de la révision des comptes annuels des établissements cantonaux,
+... [Abrogée le 4. 6. 2007]
 
 c
 
@@ -360,6 +404,7 @@ finances et des prestations (LFP); RSB 620.0]
 
 4. Loi du 23 juin 1993 portant introduction de la loi fédérale sur l'assurance-vieillesse et survivants
 (LiLAVS): [RSB 841.11]
+
 5. Loi du 23 juin 1993 portant introduction de la loi fédérale sur l'assurance-invalidité (LiLAI): [RSB
 841.21]
 
@@ -392,13 +437,14 @@ ACE no 3358 du 1er novembre 2000:
 vu ce qui précède et vu l'article 31, alinéa 1 LCCF, le Conseil-exécutif arrête:
 1. Toutes les dispositions de la LCCF qui ne sont pas encore entrées en vigueur entreront en
 vigueur le 1er janvier 2001, à l'exception des articles mentionnés sous chiffres 2 et 3 ci-après.
-
 2. L'article 8, alinéa 3 LCCF entre en vigueur le 1er janvier 2002.
 3. L'article 30, chiffre 5, modification de la loi du 23 juin 1993 portant introduction de la loi fédérale
 sur l'assurance-invalidité, article 7, alinéa 4, n'entre pas en vigueur.
 Appendice
 1.12.1999 L
 ROB 00–29; en vigueur dès le 1. 6. 2000, le 1. 1. 2001 et le 1. 1. 2002
-Modification
+Modifications
 9.2.2004 L
 ROB 04–48 (II.); L sur le Grand Conseil (LGC); en vigueur dès le 1. 9. 2004
+4.6.2007 L
+ROB 07–137; en vigueur dès le 1. 1. 2008
