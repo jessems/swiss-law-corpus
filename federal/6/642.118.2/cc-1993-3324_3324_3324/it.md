@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324"
 title: "Ordinanza del DFF del 19 ottobre 1993 sull'imposta alla fonte nel quadro dell'imposta federale diretta (Ordinanza sull'imposta alla fonte, OIFo)"
 short: "OIFo"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3324_3324_3324-20070101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3324_3324_3324-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dell’imposta federale diretta
 642.118.2
 
 (Ordinanza sull’imposta alla fonte, OIFo1)
-del 19 ottobre 1993 (Stato 7 novembre 2006)
+del 19 ottobre 1993 (Stato 1° gennaio 2008)
 
 Il Dipartimento federale delle finanze,
 visti gli articoli 88 capoverso 4, 90 capoverso 2, 92 capoverso 5,
@@ -41,7 +41,8 @@ contribuenti soli;
 
 b.
 
-contribuenti coniugati e persone ad essi parificate secondo l’articolo 214 capoverso 2 LIFD;
+contribuenti coniugati e persone ad essi parificate secondo l’articolo 214
+capoverso 2 LIFD;
 
 c.
 
@@ -98,7 +99,8 @@ lucrativa (art. 86 cpv. 2 LIFD).
 
 d.
 
-il modo di procedere per la tredicesima mensilità, le gratifiche, il reddito derivante da un’attività a tempo parziale o accessoria, il lavoro a domicilio
+il modo di procedere per la tredicesima mensilità, le gratifiche, il reddito
+derivante da un’attività a tempo parziale o accessoria, il lavoro a domicilio
 ecc., con possibilità di fissare aliquote proporzionali in deroga all’articolo 1
 capoverso 3;
 
@@ -152,12 +154,14 @@ Tassazione ordinaria ulteriore
 
 1 Se nel corso di un anno civile i proventi lordi superano l’ammontare stabilito nel
 
-numero 2 dell’appendice vengono effettuate, per lo stesso anno e per gli anni seguenti fino al termine dell’assoggettamento all’imposta alla fonte, tassazioni ulteriori, secondo la procedura ordinaria conformemente all’articolo 90 capoverso 2
+numero 2 dell’appendice vengono effettuate, per lo stesso anno e per gli anni
+seguenti fino al termine dell’assoggettamento all’imposta alla fonte, tassazioni ulteriori, secondo la procedura ordinaria conformemente all’articolo 90 capoverso 2
 LIFD. Le imposte riscosse alla fonte vengono computate senza interessi. La tassazione ordinaria è mantenuta anche quando detto limite diminuisce temporaneamente
 o durevolmente.
 2 La tassazione ordinaria ulteriore è disciplinata dal sistema d’imposizione in vigore
 
-nel Cantone di domicilio. L’articolo 218 LIFD non è applicabile alla tassazione ordinaria ulteriore.
+nel Cantone di domicilio. L’articolo 218 LIFD non è applicabile alla tassazione
+ordinaria ulteriore.
 Art. 55
 
 Passaggio dall’imposizione alla fonte alla tassazione ordinaria
@@ -214,7 +218,8 @@ dedotti i costi di conseguimento causati direttamente dalla manifestazione (cpv.
 divise per il numero dei giorni di rappresentazione e di prova.
 2 Per i gruppi dove la quota di ogni membro non è nota o è difficile da stabilire, ai
 
-fini della determinazione dell’aliquota d’imposta è calcolato il reddito medio pro capite giornaliero.
+fini della determinazione dell’aliquota d’imposta è calcolato il reddito medio pro
+capite giornaliero.
 3 Per la deduzione dei costi di conseguimento è ammesso un importo forfettario del
 
 20 per cento delle entrate lorde. È fatta salva la possibilità di documentare spese più
@@ -305,12 +310,6 @@ spetta a tale Cantone, questi la trasferisce al Cantone competente.
 
 nibile può riscuotere, d’intesa con i Cantoni interessati, l’imposta secondo la tariffa
 del Cantone competente e versarla direttamente a questo Cantone.
-Art. 15
-
-Scadenza dell’imposta
-
-L’imposta riscossa alla fonte scade al momento del pagamento, del versamento,
-dell’accreditamento o della compensazione della prestazione imponibile. La tratte-
 
 6
 
@@ -319,10 +318,15 @@ Introdotto dal n. I dell’O del DFF del 13 mag. 2002 (RU 2002 1621).
 5
 
 642.118.2
+Art. 15
 
 Imposte
 
-nuta va effettuata senza tener conto di eventuali contestazioni (art. 137 LIFD) o pignoramenti di salario.
+Scadenza dell’imposta
+
+L’imposta riscossa alla fonte scade al momento del pagamento, del versamento,
+dell’accreditamento o della compensazione della prestazione imponibile. La trattenuta va effettuata senza tener conto di eventuali contestazioni (art. 137 LIFD) o
+pignoramenti di salario.
 Art. 16
 
 Restituzione
@@ -344,6 +348,53 @@ d’intesa con il Cantone, fondandosi su criteri di calcolo uniformi.
 
 somme riscosse nel corso di un mese entro la fine del mese successivo.
 
+Sezione 3a:7
+Procedura di conteggio semplificata secondo l’articolo 37a LIFD
+Art. 17a
+
+Diritto applicabile
+
+Se l’articolo 37a LIFD e le disposizioni della presente sezione non prevedono altrimenti, le disposizioni della LIFD sull’imposta alla fonte e quelle della presente
+ordinanza si applicano per analogia alla procedura di conteggio semplificata.
+Art. 17b
+
+Base per l’imposizione
+
+L’imposta è riscossa sulla base del salario lordo dichiarato dal datore di lavoro alla
+cassa di compensazione AVS.
+Art. 17c
+
+Versamento dell’imposta alla fonte da parte del datore di lavoro
+
+1 Le disposizioni dell’ordinanza del 31 ottobre 19478 sull’assicurazione per la vec-
+
+chiaia e per i superstiti relative alla procedura di conteggio semplificata si applicano
+per analogia al conteggio e al versamento dell’imposta alla fonte alla competente
+cassa di compensazione AVS.
+7
+8
+
+6
+
+Introdotta dal n. 1 dell’all. all’O del 6 set. 2006 contro il lavoro nero, in vigore dal
+1° gen. 2008 (RS 822.411).
+RS 831.101
+
+Imposta alla fonte
+
+642.118.2
+
+2 Se l’imposta non è versata nonostante diffida della cassa di compensazione AVS,
+
+quest’ultima ne informa l’autorità fiscale del Cantone in cui ha sede o domicilio il
+datore di lavoro. L’autorità fiscale riscuote l’imposta conformemente alle prescrizioni della legislazione fiscale.
+Art. 17d
+
+Versamento dell’imposta alla fonte alle autorità fiscali
+
+La cassa di compensazione AVS versa le imposte incassate, dopo aver dedotto la
+provvigione cui ha diritto, all’autorità fiscale del Cantone in cui il lavoratore assoggettato all’imposta ha il proprio domicilio.
+
 Sezione 4: Disposizioni finali
 Art. 18
 
@@ -359,13 +410,13 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1995.
 
-6
+7
 
 642.118.2
 
-Imposta alla fonte
+Imposte
 
-Appendice7
+Appendice9
 1.
 
 L’imposta alla fonte sui proventi sostitutivi di cui all’articolo 3 capoverso 3
@@ -373,7 +424,8 @@ OIFo ammonta all’1 per cento delle prestazioni lorde.
 
 2.
 
-La tassazione ordinaria ulteriore di cui all’articolo 4 capoverso 1 OIFo è effettuata quando in un anno civile le entrate lorde superano 120 000 franchi.
+La tassazione ordinaria ulteriore di cui all’articolo 4 capoverso 1 OIFo è
+effettuata quando in un anno civile le entrate lorde superano 120 000 franchi.
 
 3.
 
@@ -412,7 +464,9 @@ Sulle prestazioni in capitale superiori a 775 000 franchi l’imposta alla fonte
 ammonta uniformemente al 2,30 per cento dell’ammontare lordo.
 4.
 
-7
+9
+
+8
 
 Conformemente all’articolo 12 OIFo l’imposta alla fonte non è riscossa se le
 entrate lorde imponibili sono inferiori a:
@@ -440,11 +494,3 @@ per anno civile.
 Introdotta dal n. I dell’O del DFF del 2 ago. 1994, in vigore dal 1° gen. 1995
 (RU 1994 1788). Aggiornata dal n. I dell’O del DFF del 10 lug. 2006,
 in vigore dal 1° gen. 2007 (RU 2006 4277).
-
-7
-
-642.118.2
-
-8
-
-Imposte
