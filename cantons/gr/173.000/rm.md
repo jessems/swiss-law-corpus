@@ -1,268 +1,1211 @@
 ---
 jurisdiction: "GR"
 number: "173.000"
-title: "Gesetz über die Gehälter und die berufliche Vorsorge der Mitglieder der kantonalen Gerichte"
+title: "Gerichtsorganisationsgesetz"
 lang: "rm"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/51192/rm"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/51204/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9702"
 format: "pdf"
 ---
 
-173.000 Lescha davart ils salaris e davart la prevenziun professiunala da las commembras e dals commembers
-da las dretgiras chantunalas (LSPD)
-dals 19 d'october 2006
-Il cussegl grond dal chantun Grischun 1 ,
-sa basond sin l'art. 31 da la constituziun chantunala 2 ,
-suenter avair gì invista da la missiva da la regenza dals 4 da fanadur 2006 3 ,
-concluda:
+173.000 Lescha davart l'organisaziun giudiziala (LOG)
+dals 31 d'avust 2006
+Il cussegl grond dal chantun Grischun,
+sa basond sin l'art. 31 da la constituziun chantunala 1 ,
+suenter avair gì invista da la missiva da la regenza dals 30 da matg 2006 2 ,
+concluda 3 :
 I.
 Art.
 
-Commembras e commembers da la dretgira en uffizi cumplain
+Introducziun
 1
 
-Salari annual
+Champ d'applicaziun
 
-1 Il salari annual da la presidenta u dal president da la dretgira chantunala e da la dretgira administrativa importa 107
+1 Questa lescha regla l'organisaziun da las autoritads giudizialas e cuntegna prescripziuns generalas davart la procedura
 
-pertschient, quel da las vicepresidentas u dals vicepresidents 102 pertschient dal maximum respectiv da la classa da
-salari la pli auta inclusiv il 13avel salari mensil tenor la lescha chantunala dal persunal.
-2 Il salari annual vegn pajà en 12 ratas mensilas da la medema grondezza.
+giudiziala.
+2 Las cumpetenzas da las dretgiras, las proceduras e las prescripziuns cumplementaras tar questa lescha èn chaussa
 
+da la legislaziun davart la giurisdicziun civila, penala ed administrativa.
 Art.
 
 2
 
-Supplements socials, prestaziuns en cas da mort
+Conflicts da cumpetenza
 
-La regulaziun dal supplement social spezial, dals supplements per uffants e da las prestaziuns en cas da mort sa drizza
-tenor la legislaziun chantunala dal persunal.
+1 L'autoritad da conflicts decida conflicts da cumpetenza tranter organs da la giurisdicziun, per ils quals la lescha na
+
+prevesa nagina autra regulaziun da soluziun.
+2 Ella sa cumpona:
+
+a)
+
+da la scheffa u dal schef dal departament ch'è cumpetent per la giustia (presidi); e
+
+b)
+
+da las presidentas e dals presidents da la dretgira chantunala e da la dretgira administrativa.
+
+3 Ella vegn appellada d'in organ da la giurisdicziun, sch'igl exista unitad davart il conflict da cumpetenza.
+
 Art.
 
 3
 
-Salari en cas d'impediment da la prestaziun da lavur
+Capacitad da processar e represchentanza legala
 
-Il salari en cas d'impediment da la prestaziun da lavur, spezialmain en cas da malsogna, en cas d'accident durant la
-lavur u ordaifer la lavur sco er durant la gravidanza e suenter la naschientscha, sa drizza tenor las disposiziuns da la
-legislaziun chantunala dal persunal.
+La capacitad da processar e la represchentanza legala sa drizzan tenor las disposiziuns da la lescha chantunala davart
+las advocatas ed ils advocats.
+II.
+
+Autoritads giudizialas
+
+1.
+
+DISPOSIZIUNS GENERALAS
+
 Art.
 
 4
 
-Indemnisaziun da las expensas
+Sedia
 
-Expensas che resultan cun exequir l'activitad sco derschadra u sco derschader, vegnan indemnisadas tenor las
-disposiziuns da la legislaziun chantunala dal persunal.
+La dretgira chantunala e la dretgira administrativa han lur sedia a Cuira, las dretgiras districtualas ed ils uffizis cirquitals
+en il lieu principal dal district ed en il lieu principal dal circul.
 Art.
 
 5
 
-Prevenziun professiunala
+Constituziun
 
-1 Per la prevenziun professiunala vegnan las commembras ed ils commembers da la dretgira en uffizi cumplain
+1 Cun resalva da las cumpetenzas da l'organ electoral sa constitueschan las dretgiras sezzas.
+2 Ellas attribueschan spezialmain las derschadras ed ils derschaders a las singulas chombras e designeschan lur
 
-assicurads tar la cassa da pensiun chantunala dal Grischun (CP).
-2 Il mument dal pensiunament vegnan ils dabuns da spargn augmentads per 25 pertschient sin donn e cust dal chantun.
-3 En cas d'ina extrada or da la CP vegn augmentada la prestaziun d'extrada. L'augment importa 2,5 pertschient per
-
-mintga onn da vegliadetgna cumplenì a partir d'ina vegliadetgna da 50 onns, totalmain dentant maximalmain 25
-pertschient. L'augment va sin donn e cust dal chantun.
+parsuras.
 Art.
 
 6
 
-Disposiziuns transitoricas
+Sarament ed empermischun solenna
 
-1 Las prestaziuns ch'èn resultadas tenor il dretg vegl na vegnan betg midadas. Sch'ils chapitals da spargn individuals
+1 Avant ch'entrar en uffizi fan las derschadras ed ils derschaders sco er las actuaras ed ils actuars in sarament u
 
-ch'èn vegnids accumulads na bastan betg per finanziar questas prestaziuns, surpiglia il chantun lur finanziaziun en la
-procedura da repartiziun.
-2 Ils chapitals da spargn individuals ch'èn vegnids accumulads fin ussa en la prevenziun professiunala da las
+in'empermischun solenna ch'ellas u ch'els adempleschian conscienziusamain lur obligaziuns.
+2 Il sarament u l'empermischun solenna fan:
 
-commembras e dals commembers da las dretgiras en uffizi cumplain vegnan transferids a la CP a favur da mintga
-commembra e da mintga commember sco prestaziun da libra circulaziun. Il possess actual areguard l'import da lur
-rentas da vegliadetgna vegn garantì. Ils augments dal dabun da spargn ch'èn necessaris per garantir il possess actual
-van sin donn e cust dal chantun.
-II.
+a)
+
+las presidentas ed ils presidents da la dretgira chantunala e da la dretgira administrativa davant il cussegl grond;
+
+b)
+
+las commembras ed ils commembers da la dretgira chantunala e da la dretgira administrativa davant la presidenta
+u davant il president da la dretgira;
+
+c)
+
+las presidentas ed ils presidents da las dretgiras districtualas davant la dretgira chantunala (dretgira cumplessiva);
+
+d)
+
+las commembras ed ils commembers da la dretgira districtuala davant la presidenta u davant il president da la
+dretgira districtuala;
+
+e)
+
+las presidentas cirquitalas ed ils presidents cirquitals sco er lur substitutas e lur substituts davant la radunanza
+electorala u davant il cussegl cirquital;
+
+f)
+
+las actuaras ed ils actuars davant la presidenta u davant il president da la dretgira.
+
+3 Il sarament e l'empermischun solenna han la suandanta formulaziun:
+
+"Vus sco presidenta elegida / president elegì (derschadra elegida / derschader elegì, actuara / actuar) da la dretgira
+chantunala (administrativa, districtuala u cirquitala) engirais davant Dieu (empermettais) d'ademplir tut las obligaziuns da
+Voss uffizi tenor meglier savair e pudair."
+"Jau engir (empermet)."
 Art.
 
-Commembras e commembers da la dretgira en uffizi accessoric
 7
 
-Indemnisaziun da lavur
+Destituziun
+da l'uffizi
 
-1 Per sesidas, per inspecziuns al lieu e per il studi d'actas survegnan las derschaders ed ils derschaders da la dretgira
+1 L'autoritad da surveglianza po destituir ina derschadra u in derschader da l'uffizi avant la fin da la perioda d'uffizi,
 
-chantunala e da la dretgira administrativa en uffizi accessoric ina schurnada da 300 francs. Derschadras e derschaders
-che impundan passa 20 dis ad onn per sesidas, per inspecziuns al lieu e per il studi d'actas, han ultra da quai il dretg sin
-ina indemnisaziun da la perdita da gudogn che importa 300 francs per di a partir dal 21avel di. La cumissiun ch'è
+sch'ella u sch'el:
+a)
 
-cumpetenta per la giustia po adattar periodicamain questas tariffas a la chareschia.
-2 Sch'il temp impundì inclusiv il temp da viadi n'importa betg dapli che 4 uras per di, vegnan pajadas mo ina mesa
+ha violà grevamain las obligaziuns d'uffizi, e quai sapientivamain u per greva negligientscha;
 
-schurnada ed ina mesa indemnisaziun da la perdita da gudogn.
-3 Derschadras e derschaders che han surpassà la limita da vegliadetgna tenor la lescha federala davart l'assicuranza
+b)
 
-per vegls e survivents (LAVS) 4 n'han nagin dretg sin ina indemnisaziun da la perdita da gudogn.
-4 L'indemnisaziun da la perdita da gudogn vegn da princip pajada a la derschadra u al derschader. Sche las patrunas u
+ha pers per pli ditg la qualificaziun per ademplir ses uffizi; u
 
-sch'ils patruns pajan il salari durant l'activitad sco derschadra u sco derschader, survegnan quellas u quels
-l'indemnisaziun da la perdita da gudogn, uschenavant ch'ella na surpassa betg l'indemnisaziun da lavur tenor l'alinea 1.
+c)
+
+è vegnì sentenzià en moda legalmain valaivla pervia d'in crim.
+
+2 Il cussegl grond decida cun ina maioritad da trais quarts da las commembras e dals commembers.
+3 La procedura sa drizza confurm al senn tenor las disposiziuns davart la destituziun da l'uffizi da commembras e da
+
+commembers dal cussegl grond u da la regenza.
 Art.
 
 8
 
-Cas spezials da l'indemnisaziun da lavur
+Gestiun
 
-1 Sche la derschadra u sch'il derschader na po betg pli cuntanscher ses domicil suenter la finiziun da la sesida, perquai
+1 La presidenta u il president maina la dretgira, surveglia l'entira activitad da gestiun e represchenta la dretgira vers
 
-ch'ella u perquai ch'el è en viadi cun ils meds da transport publics, vegn pajà ad ella u ad el in terz da la schurnada. Il
-medem vala, sch'ina derschader u sch'in derschader che dovra ils meds da transport publics na po betg arrivar la
-damaun a temp ad ina sesida e sto perquai partir il di avant da ses domicil.
-2 En cas da dis da sesida che han lieu directamain in suenter l'auter vegn l'alinea 1 applitgà mo per l'emprim e per l'ultim
-
-di da sesida.
-3 Sch'i vegnan pajadas schurnadas tenor l'artitgel 8, n'exista nagin dretg sin ina indemnisaziun da la perdita da gudogn.
+anora.
+2 La chanzlia fa las controllas da gestiun e procura per las lavurs generalas da chanzlia.
 
 Art.
 
 9
 
-Indemnisaziun da lavur tenor il temp impundì
+Direcziun da
+la procedura
 
-Il studi d'actas, la redacziun da decisiuns, da rapports e.u.v. vegnan indemnisads tenor il temp impundì. La tariffa per ura
-correspunda a l'otgavla part da la schurnada e da l'indemnisaziun da la perdita da gudogn.
+1 Las parsuras ed ils parsuras ubain las derschadras ed ils derschaders ch'ellas e ch'els han designà mainan la
+
+procedura sco derschadras u sco derschaders d'instrucziun fin a la decisiun e relaschan, sche necessari, disposiziuns
+preventivas.
+2 Ellas ed els stritgan la procedura sco liquidada, sche l'interess giuridicamain relevant vi da la decisiun scada durant la
+
+procedura spezialmain pervia da retratga, pervia da renconuschientscha u pervia d'enclegientscha.
+3 Ellas ed els suttascrivan ils exemplars cun las sentenzias e cun ils conclus.
+
 Art.
 
 10
 
-Indemnisaziun da las expensas
-1. spesas da viadi
+Actuariat
 
-1 L'indemnisaziun da las spesas da viadi e l'utilisaziun da vehichels a motor privats per viadis da servetsch sa drizzan da
+1 Las actuaras ed ils actuars fan il protocol da las tractativas da la dretgira, redigian las sentenzias e suttascrivan ils
 
-princip tenor las disposiziuns da la legislaziun chantunala dal persunal.
-2 Sch'il domicil da dretg civil na sa chatta betg a Cuira, vegn indemnisà il viadi a la lavur.
+exemplars cun las sentenzias.
+2 Per incumbensa da la parsura u dal parsura pon ellas ed els cooperar a la preparaziun dals cas ed en proceduras da
+
+derschadra singula u da derschader singul sco er avair ina vusch consultativa en las tractativas da la dretgira.
+3 La dretgira po delegar ulteriuras incumbensas ad ellas ed ad els.
+
+2.
+
+DRETGIRA CHANTUNALA E DRETGIRA ADMINISTRATIVA
+
+A.
+
+Organisaziun generala
 
 Art.
 
 11
 
-2. spesas d'alimentaziun
+Chombras
 
-1 Derschadras e derschaders cun domicil a Cuira na survegnan naginas spesas d'alimentaziun.
-2 A derschadras ed a derschaders che dovran ils meds da transport publics, ma che na ston betg partir dal domicil avant
+1 Mintgamai per ina perioda d'uffizi nominescha la dretgira cumplessiva las chombras e communitgescha publicamain lur
 
-las 07.30 per pudair arrivar a temp a la sesida e che pon dentant puspè cuntanscher lur domicil fin las 19.30 suenter la
-finiziun da la sesida, vegn indemnisà in past principal.
-3 Sche la partenza en il senn da l'alinea 2 sto succeder avant las 07.30 e sch'il domicil po pir puspè vegnir cuntanschì
+cumposiziun.
+2 Per motivs impurtants po la cumposiziun d'ina chombra vegnir midada avant la finiziun da la perioda d'uffizi. La midada
 
-suenter las 19.30, vegnan indemnisads dus pasts principals.
-4 Las tariffas da las spesas per l'alimentaziun sa drizzan tenor las disposiziuns da la legislaziun chantunala dal persunal.
+sto vegnir communitgada publicamain.
+3 Tar la repartiziun da las chombras sto vegnir resguardà che la lavur vegnia repartida uschè egualmain sco pussaivel.
 
 Art.
 
 12
 
-3. cas spezials da spesas d'alimentaziun
+Cumposiziun
 
-1 Per in'activitad d'ordaifer che n'è betg suttamessa a l'artitgel 11 vegn indemnisà in past principal en cas d'ina absenza
+1 4 Las chombras decidan per regla en ina cumposiziun da trais derschadras e derschaders.
+2 5 Davart dumondas giuridicas d'ina impurtanza fundamentala u sin ordinaziun da la parsura u dal parsura decidan ellas
 
-dal domicil d'almain 5 uras inclusiv il temp da viadi; en cas d'ina absenza d'almain 12 uras vegnan indemnisads dus
-pasts principals.
-2 Sch'igl èn avant maun las premissas tenor l'artitgel 8 alinea 1, vegn indemnisà – ultra da la pernottaziun – anc in past
+ed els en ina cumposiziun da tschintg derschadras e derschaders.
+3 Sch'in med legal è evidentamain inadmissibel u evidentamain motivà u nunmotivà, decida la parsura responsabla en
 
-principal, en cas ch'i vegnan duvrads ils meds da transport publics, en cas che la partenza dal domicil sto succeder il di
-avant la sesida avant las 18.00 ed en cas ch'il domicil po pir puspè vegnir cuntanschì il di suenter la sesida suenter las
-12.00.
+cumpetenza da derschadra singula u il parsura responsabel en cumpetenza da derschader singul.
+4 En tscherts secturs po la lescha prevair ina cumposiziun da tschintg ubain ina cumpetenza da derschadra singula u da
+
+derschader singul.
 Art.
 
 13
 
-4. spesas da pernottaziun
+Substituziun
 
-Las spesas da pernottaziun sa drizzan tenor las disposiziuns da la legislaziun chantunala dal persunal.
+1 Las derschadras ed ils derschaders èn obligads da far substituziun en autras chombras.
+2 Sche la dretgira chantunala u sche la dretgira administrativa na po betg vegnir occupada cumplettamain tras las atgnas
+
+derschadras u tras ils agens derschaders pervia da motivs d'impediment u da recusaziun, vegnan clamads las
+commembras ed ils commembers da l'autra dretgira.
+3 Sin il conclus da la cumissiun dal cussegl grond ch'è cumpetenta per la giustia pon – sche necessari – vegnir
+
+incumbensads las presidentas ed ils presidents da la dretgira districtuala sco derschadras suppleantas e sco
+derschaders suppleants.
 Art.
 
 14
 
-Incumpatibilitads
+Dretgira cumplessiva
 
-Commembras e commembers da la dretgira en uffizi accessoric na dastgan betg esser engaschads a medem temp tar
-l'administraziun chantunala u tar ils instituts chantunals autonoms. Exceptads da quai èn engaschaments cun in grad
-d'occupaziun total da maximalmain 40 pertschient.
+1 La dretgira cumplessiva sa raduna sut il presidi da la presidenta u dal president.
+2 Sias incumbensas:
 
+a)
+
+relaschar ordinaziuns giudizialas;
+
+b)
+
+6 reglar ils detagls da l'organisaziun e da l'administraziun giudiziala;
+
+c)
+
+7 nominar las chombras;
+
+d)
+
+8 nominar las parsuras ed ils parsuras da las chombras e reglar la substituziun;
+
+e)
+
+9 engaschar e relaschar il persunal en plazza fixa;
+
+f)
+
+10 decider davart la destituziun da l'uffizi e davart la suspensiun da l'uffizi;
+
+g)
+
+11 ulteriuras incumbensas che vegnan delegadas ad ella tras lescha u tras ordinaziun.
+
+3 Ella votescha ed elegia en moda averta. Sch'ina commembra u sch'in commember da la dretgira pretenda dentant da
+
+votar u d'eleger cun scrutini, sto quest giavisch vegnir correspundì.
+B.
+Art.
+
+Derschadras e derschaders
+15 12
+
+Cumposiziun e grad d'occupaziun
+
+1 La dretgira chantunala e la dretgira administrativa consistan da mintgamai tschintg derschadras e derschaders en uffizi
+
+cumplain.
+2 En enclegientscha cun las titularas e cun ils titulars da las plazzas po la dretgira midar il grad d'occupaziun durant la
+
+perioda d'uffizi.
+Art.
+
+16
+
+Procedura electorala
+
+1 La cumissiun dal cussegl grond ch'è cumpetenta per la giustia publitgescha uffizialmain las plazzas che vegnan libras.
+2 Ella examinescha las candidatas ed ils candidats areguard lur qualificaziun professiunala e persunala. Per far quai po
+
+ella consultar la dretgira respectiva u auters organs. Ella fa ina recumandaziun per mauns dal cussegl grond.
+3 En scrutinis separads elegia il cussegl grond la presidenta u il president, la vicepresidenta u il vicepresident sco er las
+
+ulteriuras commembras ed ils ulteriurs commembers da la dretgira respectiva.
+Art.
+
+17
+
+Premissas d'elegibladad
+
+1 Derschadras e derschaders han la qualificaziun persunala e professiunala necessaria e possedan per regla ina patenta
+
+d'advocata u d'advocat.
+2 Il pli tard cur ch'ellas e ch'els entran en uffizi, prendan ellas ed els domicil en il chantun.
+
+Art.
+
+18
+
+Salarisaziun
+e prevenziun professiunala
+
+La salarisaziun e la prevenziun professiunala sa drizzan tenor la legislaziun speziala 13 .
+Art.
+
+19 14
+
+Occupaziuns accessoricas
+
+Derschadras e derschaders na dastgan exequir naginas occupaziuns accessoricas. En cas da dubi decida la cumissiun
+dal cussegl grond ch'è cumpetenta per la giustia, sch'ina occupaziun accessorica è avant maun.
+Art.
+
+20
+
+Extrada da l'uffizi
+
+1 Derschadras e derschaders ston communitgar lur demissiun almain 6 mais ordavant a la cumissiun dal cussegl grond
+
+ch'è cumpetenta per la giustia.
+2 Ellas ed els sortan da lur uffizi il pli tard la fin da quel onn ch'ellas e ch'els cumpleneschan lur 68avel onn da
+
+vegliadetgna.
+Art.
+
+21
+
+Nunreelecziun
+
+1 Sche la cumissiun dal cussegl grond ch'è cumpetenta per la giustia na vul betg proponer ina derschadra u in
+
+derschader per la reelecziun, sto ella communitgar quai a temp a la persuna pertutgada avant la scadenza da la perioda
+d'uffizi e dar ad ella sco er a la dretgira pertutgada la pussaivladad da prender posiziun.
+2 La cumissiun trametta las posiziuns al cussegl grond per laschar prender enconuschientscha.
+
+C.
+
+Actuariat
+
+Art.
+
+22
+
+Cumposiziun e premissas d'engaschament
+
+1 La dretgira engascha il dumber necessari d'actuaras e d'actuars tenor las disposiziuns dal dretg chantunal da persunal.
+
+Ella fixescha il grad d'occupaziun.
+2 Sco actuara u sco actuar po vegnir engaschada quella persuna che ha terminà ina scolaziun da giurisprudenza e che
+
+posseda per regla ina patenta d'advocata u d'advocat.
+Art.
+
+23
+
+Engaschament e prevenziun professiunala
+
+Las relaziuns d'engaschament sco er la prevenziun professiunala sa drizzan tenor il dretg chantunal da persunal
+respectivamain tenor il dretg chantunal davart la cassa da pensiun. Resalvadas restan disposiziuns divergentas en
+questa lescha.
+Art.
+
+24
+
+Occupaziuns accessoricas
+
+1 Actuaras ed actuars na dastgan exequir naginas occupaziuns accessoricas che pudessan disfavurisar l'execuziun da
+
+l'uffizi u l'independenza e la reputaziun da la dretgira.
+2 Igl è spezialmain scumandà:
+
+a)
+
+da represchentar partidas en proceduras dispitaivlas davant la dretgira respectiva;
+
+b)
+
+da lavurar en il medem champ specific da l'administraziun, per il qual la dretgira respectiva è cumpetenta;
+
+c)
+
+per actuaras e per actuars da la dretgira administrativa da lavurar en in uffizi d'ina autoritad chantunala u
+communala, sche la dretgira administrativa giuditgescha lur decisiuns en cas da dispita.
+
+3 Activitads da gudogn independentas e dependentas basegnan ina permissiun da la dretgira respectiva.
+4 Occupaziuns accessoricas gratuitas ston vegnir annunziadas a la dretgira respectiva.
+
+Art.
+
+25
+
+Actuaras ed actuars ad hoc
+
+1 La presidenta u il president e las parsuras ed ils parsuras da las chombras decidan, sch'i duajan vegnir incumbensads
+
+actuaras ed actuars ad hoc.
+2 Sche lur grad d'occupaziun a la dretgira importa passa 40 pertschient da plazzas, valan per ellas e per els las
+
+medemas disposiziuns areguard las occupaziuns accessoricas sco per las actuaras e per ils actuars en uffizi cumplain e
+principal.
+D.
+Art.
+
+Chanzlia da la dretgira
+26
+
+Cumposiziun
+e posiziun
+
+1 La chanzlia sa cumpona d'ina scheffa u d'in schef da chanzlia e da l'ulteriur persunal necessari.
+2 Las relaziuns d'engaschament sco er la prevenziun professiunala sa drizzan tenor il dretg chantunal da persunal
+
+respectivamain tenor il dretg chantunal davart la cassa da pensiun. Resalvadas restan disposiziuns divergentas en
+questa lescha.
+
+3.
+Art.
+
+DRETGIRAS DISTRICTUALAS
+27
+
+District
+
+Il district ha la capacitad giuridica e l'abilitad d'agir en il sectur da sias cumpetenzas da giurisdicziun e da las
+incumbensas ch'èn vegnidas surdadas ad el tras la lescha.
+Art.
+
+28
+
+Cumposiziun
+
+1 Las dretgiras districtualas sa cumponan d'ina presidenta u d'in president en uffizi cumplain e dad otg derschadras e
+
+derschaders en uffizi accessoric.
+2 Las dretgiras districtualas da l'Alvra e da l'En sa cumponan mintgamai d'ina presidenta u d'in president en uffizi
+
+principal e dad otg derschadras e derschaders en uffizi accessoric.
+3 La dretgira districtuala dal Bernina sa cumpona d'ina presidenta u d'in president en uffizi accessoric e dad otg
+
+derschadras u derschaders en uffizi accessoric.
+4 La dretgira districtuala da la Plessur sa cumpona d'ina presidenta u d'in president e d'ina vicepresidenta u d'in
+
+vicepresident en uffizi cumplain sco er dad otg derschadras e derschaders en uffizi accessoric.
+5 Per mintga dretgira fixescha la dretgira chantunala il grad d'occupaziun da la presidenta u dal president e da la
+
+vicepresidenta u dal vicepresident, sche quels na lavuran betg en uffizi cumplain.
+Art.
+
+29
+
+Elecziun
+
+1 En scrutinis separads elegian las votantas ed ils votants:
+
+a)
+
+la presidenta u il president;
+
+b)
+
+la vicepresidenta u il vicepresident en uffizi cumplain;
+
+c)
+
+las ulteriuras derschadras ed ils ulteriurs derschaders.
+
+2 Las vicepresidentas ed ils vicepresidents en uffizi accessoric vegnan elegids tras las dretgiras districtualas or dal ravugl
+
+da las derschadras e dals derschaders en uffizi accessoric.
+Art.
+
+30
+
+Occupaziuns accessoricas
+
+Per commembras e per commembers da las dretgiras districtualas en uffizi cumplain vegnan applitgadas las
+disposiziuns davart las occupaziuns accessoricas per derschadras e per derschaders da la dretgira chantunala e da la
+dretgira administrativa.
+Art.
+
+31
+
+Chombras
+
+1 La giurisdicziun vegn exequida tras dretgiras colleghialas en ina cumposiziun da tschintg (dretgira districtuala) u da
+
+trais (giunta da la dretgira districtuala) derschadras e derschaders ubain tras la derschadra singula u tras il derschader
+singul.
+
+2 Mintga dretgira districtuala nominescha ina chombra civila ed ina chombra penala.
+
+Art.
+
+32
+
+Substituziun
+
+1 Las derschadras ed ils derschaders èn obligads da far substituziun en l'autra chombra u en la giunta. La dretgira regla
+
+la substituziun.
+2 Sch'i n'è betg pussaivel d'occupar ina dretgira districtuala cun sias atgnas derschadras e cun ses agens derschaders,
+
+po la dretgira chantunala la cumplettar cun derschadras e cun derschaders d'ina dretgira vischina u declerar in'autra
+dretgira sco cumpetenta.
+Art.
+
+33
+
+Incumbensas presidialas
+
+La presidenta u il president maina tut las sesidas, uschenavant ch'il presidi en ina chombra n'è betg vegnì surdà a la
+vicepresidenta u al vicepresident ubain ad in'autra derschadra u ad in auter derschader.
+Art.
+
+34
+
+Administraziun giudiziala
+
+1 Mintga dretgira districtuala nominescha ina cumissiun administrativa che consista da tschintg commembras e
+
+commembers e ch'è – cun resalva da disposiziuns divergentas – cumpetenta per elecziuns, per dumondas dal dretg da
+persunal e per ulteriuras fatschentas da l'administraziun giudiziala.
+2 Cunter decisiuns dal dretg da persunal po vegnir fatg recurs tar la dretgira chantunala.
+
+Art.
+
+35
+
+Actuariat
+
+1 Per actuaras e per actuars èsi scumandà dad esser derschadras u derschaders en uffizi accessoric a la dretgira
+
+respectiva.
+2 Sche lur grad d'occupaziun a la dretgira importa passa 40 pertschient da plazzas, valan per ellas e per els las
+
+medemas disposiziuns areguard las occupaziuns accessoricas sco per las actuaras e per ils actuars da la dretgira
+chantunala e da la dretgira administrativa en uffizi cumplain e principal.
+3 La presidenta u il president decida, sch'i duajan vegnir incumbensads actuaras ed actuars ad hoc.
+
+Art.
+
+36
+
+Posiziun e salarisaziun
+
+1 La salarisaziun da las presidentas e dals presidents sco er da las vicepresidentas e dals vicepresidents en uffizi
+
+cumplain sa drizza tenor il dretg chantunal da persunal. Areguard la relaziun d'engaschament valan las medemas
+disposiziuns sco per las derschadras e per ils derschaders da la dretgira chantunala e da la dretgira administrativa.
+2 Las dretgiras districtualas fixeschan las indemnisaziuns da las vicepresidentas e dals vicepresidents en uffizi
+
+accessoric, da las ulteriuras derschadras e dals ulteriurs derschaders sco er da las actuaras e dals actuars en uffizi
+accessoric.
+3 Las relaziuns da salarisaziun e d'engaschament da las actuaras e dals actuars en uffizi cumplain e principal sco er dal
+
+persunal da chanzlia sa drizzan tenor il dretg chantunal da persunal.
+4 Sin basa da propostas correspundentas da l'uffizi chantunal da persunal e d'organisaziun e suenter avair tadlà las
+
+dretgiras districtualas classifitgescha la dretgira chantunala las plazzas en las classas da salari tenor il dretg chantunal
+da persunal. En in'ordinaziun regla ella las cumpetenzas, la procedura sco er ulteriurs detagls.
+5 La prevenziun professiunala da las commembras e dals commembers en uffizi cumplain e principal sco er da tut las
+
+collavuraturas e da tut ils collavuraturs sa drizza tenor il dretg da la cassa da pensiun chantunala.
+
+4.
+Art.
+
+PRESIDENTAS CIRQUITALAS E PRESIDENTS CIRQUITALS
+37
+
+Elecziun e cumpetenzas giudizialas
+
+1 L'elecziun da las presidentas cirquitalas e dals presidents cirquitals sco er da lur substitutas e da lur substituts sa drizza
+
+tenor il dretg chantunal e cirquital.
+2 Las cumpetenzas giudizialas resultan dal dretg chantunal.
+
+Art.
+
+38
+
+Substituziun
+
+Sche la presidenta cirquitala u sch'il president cirquital na po betg vegnir remplazzà tras la substituta u tras il substitut,
+designescha la dretgira chantunala ina substituziun extraordinaria.
+
+Art.
+
+39
+
+Salarisaziun
+
+L'indemnisaziun da las presidentas cirquitalas e dals presidents cirquitals è chaussa dals circuls. La dretgira chantunala
+po fixar directivas unifitgadas per quest intent.
 III.
+
+Disposiziuns generalas da procedura
+
+1.
+
+ABILITAD DA DECIDER E RECUSAZIUN
+
+Art.
+
+40
+
+Abilitad da decider
+
+1 Per far ina tractativa valaivla e per prender conclus valaivels ston las dretgiras esser occupadas cumplettamain.
+2 Mo en cas d'absenza u da retratga imprevisa da singulas derschadras e da singuls derschaders po, premess ch'ina
+
+partida na pretendia betg la cumplettaziun, vegnir tractà valaivlamain davant dretgiras da tschintg, sche almain trais –
+davant dretgiras da trais, sche almain duas derschadras u dus derschaders – èn preschents.
+Art.
+
+41
+
+Motivs d'exclusiun
+
+1 Conjugalas e conjugals, partenarias e partenaris registrads, persunas che vivan facticamain en ina communitad da vita,
+
+spusas e spus sco er parentas, parents, quinadas e quinads fin al segund grad na dastgan betg prender part il medem
+mument ad ina sesida da la dretgira sco derschadra u sco derschader ubain sco actuara u sco actuar.
+2 Per la precedenza è decisiva la successiun ch'è vegnida fixada tras l'elecziun.
+
+Art.
+
+42
+
+Motivs da recusaziun
+
+Derschadras e derschaders sco er actuaras ed actuars (persunas giudizialas) ston prender recusaziun en tut las
+chaussas, en las qualas:
+a)
+
+ellas sezzas u els sezs, lur conjugalas e lur conjugals, lur partenarias e lur partenaris registrads, persunas, cun las
+qualas ellas ed els mainan facticamain ina communitad da vita, lur spusas e lur spus sco er lur parentas e lur
+parents, lur quinadas e lur quinads fin al terz grad u las persunas sut lur protecziun èn cumpigliads, donnegiads
+tras in act chastiabel che sto vegnir giuditgà u han uschiglio in interess direct vi dal resultat da la procedura;
+
+b)
+
+ellas èn amias u inimias spezialas ed els èn amis u inimis spezials d'ina partida, d'ina persuna participada u d'ina
+persuna ch'è uschiglio participada a la procedura;
+
+c)
+
+ellas ed els stattan en ina relaziun speziala d'obligaziun u da dependenza cun ina partida, cun ina persuna
+participada u cun ina persuna ch'è uschiglio participada a la procedura;
+
+d)
+
+ellas ed els han cusseglià ina partida, ina persuna donnegiada u ina persuna ch'è uschiglio participada a la
+procedura en la medema chaussa;
+
+e)
+
+ellas ed els han cooperà ad ina decisiun d'instanzas subordinadas u han gì l'uffizi da mediatura u da mediatur;
+
+f)
+
+ellas ed els èn vegnids interrogads sco perditgas u sco expertas e sco experts;
+
+g)
+
+ellas ed els paran dad esser implitgads pervia d'autras circumstanzas.
+
+Art.
+
+43
+
+Obligaziun d'annunzia
+
+1 Sch'igl è avant maun in motiv da recusaziun tar ina persuna giudiziala, annunzia ella quai a la parsura u al parsura.
+2 Sch'il motiv da recusaziun concerna la parsura u il parsura, succeda l'execuziun da l'ulteriura procedura tras la
+
+substituta u tras il substitut.
+Art.
+
+44
+
+Dumonda da recusaziun
+
+1 Las partidas pon far valair in motiv da recusaziun tar la parsura u tar il parsura, e quai entaifer 10 dis suenter ch'ellas
+
+han survegnì enconuschientscha da tal.
+2 Sch'il motiv recusaziun è vegnì enconuschent pir cur u suenter che la sentenzia è vegnida tratga, sto el vegnir fatgs
+
+valair sin la via dals meds legals.
+Art.
+
+45
+
+Procedura
+
+1 Tar dumondas da recusaziun dispitaivlas sto la parsura u il parsura tadlar la persuna giudiziala pertutgada.
+
+2 La parsura u il parsura po er tadlar las autras partidas ch'èn participadas a la procedura e fa, sche necessari, ina
+
+procedura da cumprova summarica.
+Art.
+
+46
+
+Decisiun
+
+1 Davart dumondas da recusaziun dispitaivlas decida la dretgira ch'è cumpetenta en la chaussa principala en absenza da
+
+las persunas giudizialas contestadas.
+2 Sch'i na restan en ina dretgira da tschintg betg almain trais, en ina dretgira da trais betg almain duas derschadras u dus
+
+derschaders, vegnan convocads las substitutas necessarias ed ils substituts necessaris.
+3 Dumondas da recusaziun dispitaivlas che pertutgan presidentas cirquitalas e presidents cirquitals u lur substituziun
+
+vegnan decididas da la dretgira chantunala.
+4 Cunter decisiuns da las dretgiras civilas e penalas da l'emprima instanza davart dumondas da recusaziun dispitaivlas
+
+po vegnir fatg recurs entaifer 10 dis tar la dretgira chantunala.
+Art.
+
+47
+
+Effect d'in motiv da recusaziun posteriur
+
+1 Sch'in motiv da recusaziun è entrà pir posteriuramain, na pon acts processuals gia relaschads betg vegnir revocads
+
+pervia da quai.
+2 Sch'in motiv da recusaziun gia existent vegn enconuschent pir posteriuramain, decida l'autoritad – che decida davart la
+
+recusaziun – a medem temp, tge acts processuals che ston vegnir repetids.
+
+2.
+Art.
+
+TRACTATIVA GIUDIZIALA
+48
+
+Votaziun
+
+1 Cur ch'i sa tracta da trair la sentenzia, è mintga derschadra e mintga derschader obligà da votar.
+2 La dretgira votescha en moda averta.
+3 En cas da paritad da las vuschs quinta la vusch da la parsura u dal parsura duas giadas.
+
+Art.
+
+49
+
+Linguas uffizialas
+
+La determinaziun da las linguas uffizialas sa drizza tenor la lescha da linguas dal chantun Grischun 15 .
+Art.
+
+50
+
+Secret d'uffizi
+
+1 Las derschadras ed ils derschaders, las actuaras ed ils actuars sco er il persunal da chanzlia èn obligads a la
+
+discreziun.
+2 Il secret d'uffizi vala er per expertas e per experts, per interpretas e per interprets sco er per ulteriuras persunas
+
+participadas. La parsura u il parsura sto far attents ellas ed els a l'obligaziun da discreziun sco er a las consequenzas
+penalas en cas ch'ellas e ch'els violeschan questa obligaziun.
+3 La dretgira chantunala respectivamain la dretgira administrativa decidan davart la liberaziun dal secret d'uffizi per la
+
+perditga davant dretgira e per l'ediziun d'actas.
+
+3.
+Art.
+
+PUBLICITAD
+51
+
+Publicitad da las tractativas
+
+1 Las tractativas giudizialas èn publicas, cun excepziun da las tractativas da sentenzia. Prescripziuns legalas divergentas
+
+restan resalvadas.
+2 Per motivs impurtants po la parsura u il parsura excluder la publicitad, spezialmain sche quai è necessari per proteger
+
+l'urden public e la morala publica u ils dretgs persunals da las persunas pertutgadas.
+3 Registraziuns visualas e sonoras da las tractativas giudizialas èn scumandadas.
+
+Art.
+
+52
+
+Publicitad da las decisiuns
+
+1 En ina furma adequata renda la dretgira accessiblas sias decisiuns a la publicitad, sche quai è previs tras il dretg
+
+surordinà u sch'igl è avant maun in interess public giustifitgà.
+
+2 La dretgira chantunala e la dretgira administrativa publitgeschan sentenzias impurtantas.
+
+IV.
+
+Surveglianza ed assistenza giudiziala
+
+1.
+
+SURVEGLIANZA E SURVEGLIANZA SUPREMA
+
+A.
+
+Disposiziuns generalas
+
+Art.
+
+53
+
+Princip
+
+1 La surveglianza e la surveglianza suprema da las dretgiras pertutgan sulettamain la gestiun e l'administraziun
+
+giudiziala.
+2 En dumondas da la giurisdicziun na dastgan ni las instanzas da dretgiras surordinadas ni autoritads administrativas far
+
+prescripziuns u dar instrucziuns a las dretgiras. Exceptadas da quai èn decisiuns da refusa en ina procedura da meds
+legals.
+Art.
+
+54
+
+Cumpetenzas
+
+1 Cunter stadis cuntraris a l'urden intervegna l'autoritad da surveglianza cumpetenta d'uffizi u sin basa d'in recurs.
+2 Ella po spezialmain:
+
+a)
+
+intimar las autoritads falliblas – sche necessari cun fixar in termin – d'ademplir lur obligaziuns;
+
+b)
+
+incumbensar in'autra commembra u in auter commember da la dretgira u in'autra autoritad giudiziala d'ademplir las
+obligaziuns, en cas che las obligaziuns vegnan violadas repetidamain u en cas da renitenza;
+
+c)
+
+ordinar mesiras disciplinaras envers ils organs responsabels, en cas che las obligaziuns vegnan violadas per culpa.
+
+Art.
+
+55
+
+Mesiras disciplinaras
+
+1 Suenter avair fatg l'inquisiziun e suenter avair tadlà la persuna pertutgada po l'autoritad da surveglianza cumpetenta
+
+pronunziar las suandantas mesiras disciplinaras – tut tenor la grevezza da la culpa:
+a)
+
+reprimanda;
+
+b)
+
+multa fin a 10 000 francs;
+
+c)
+
+suspensiun da l'uffizi fin a 6 mais;
+
+d)
+
+destituziun da l'uffizi.
+
+2 La responsabladad civila e penala resta resalvada.
+
+B.
+
+Surveglianza da la dretgira chantunala
+
+Art.
+
+56
+
+Princip
+
+1 La dretgira chantunala sa lascha rapportar annualmain davart l'activitad da tut las partiziuns da la giurisdicziun civila e
+
+penala.
+2 Ella surveglia l'andament da lur fatschentas en moda adattada e po dar instrucziuns generalas ad ellas.
+
+Art.
+
+57
+
+Recurs da surveglianza
+
+1 Recurs da surveglianza cunter ina dretgira districtuala, cunter ina presidenta cirquitala u cunter in president cirquital
+
+ston vegnir inoltrads a la dretgira chantunala.
+2 Per la procedura da recurs valan dal rest las disposiziuns da la lescha davart la giurisdicziun administrativa 16 .
+
+Art.
+
+58
+
+Cumpetenza
+
+1 La dretgira cumplessiva è cumpetenta per conclus, cun ils quals derschadras e derschaders dals districts e dals circuls
+
+vegnan suspendids temporarmain u destituids da lur uffizi.
+2 Las ulteriuras fatschentas da la surveglianza giudiziala po la dretgira delegar tras in'ordinaziun ad in auter gremi
+
+entaifer la dretgira.
+C.
+
+Surveglianza e surveglianza suprema dal cussegl grond
+
+Art.
+
+59
+
+Princip
+
+1 Il cussegl grond ha la surveglianza da la dretgira chantunala e da la dretgira administrativa sco er la surveglianza
+
+suprema da las ulteriuras partiziuns da la giurisdicziun.
+2 La dretgira chantunala e la dretgira administrativa al rapportan annualmain davart lur activitad da gestiun.
+3 Il rapport da gestiun da la dretgira chantunala cumpiglia er las activitads dals ulteriurs organs da la giurisdicziun ch'èn
+
+suttamess a sia surveglianza.
+4 Ils dretgs spezials d'infurmaziun sa drizzan tenor la legislaziun davart il cussegl grond.
+
+Art.
+
+60
+
+Cumpetenza
+
+1 Il cussegl grond è cumpetent per mesiras disciplinaras, cun las qualas derschadras e derschaders chantunals vegnan
+
+suspendids temporarmain u destituids da lur uffizi.
+2 Las ulteriuras mesiras disciplinaras pon vegnir pronunziadas da la cumissiun dal cussegl grond ch'è cumpetenta per la
+
+giustia.
+Art.
+
+61
+
+Recurs da surveglianza
+
+Recurs da surveglianza cunter la dretgira chantunala u cunter la dretgira administrativa ston vegnir inoltrads al cussegl
+grond.
+
+2.
+Art.
+
+ASSISTENZA GIUDIZIALA
+62
+
+Assistenza giudiziala intrachantunala, interchantunala ed internaziunala
+
+1 Las dretgiras èn obligadas a l'assistenza giudiziala vicendaivla. La cumpetenza da las autoritads ch'èn obligadas a
+
+l'assistenza giudiziala sa drizza tenor il dretg chantunal.
+2 L'assistenza giudiziala envers autoritads d'inquisiziun ed envers autoritads giudizialas d'auters chantuns sa drizza tenor
+
+las disposiziuns dal dretg chantunal e dal dretg surordinà.
+3 L'assistenza giudiziala sto er vegnir purschida a dretgiras ed ad uffizis da l'exteriur, sche quai è previs tras contracts
+
+internaziunals u tras il dretg federal.
+V.
+Art.
+
+Contabilitad
+63
+
+Finanzas e contabilitad
+
+1 Mintga dretgira maina las finanzas e la contabilitad tenor ils princips dal dretg chantunal da finanzas.
+2 Suenter l'examinaziun tras la controlla chantunala da finanzas e sin proposta da quella approvescha la dretgira
+
+chantunala il preventiv ed il quint da las dretgiras districtualas.
+3 Ella regla ils detagls davart las finanzas e la contabilitad da las dretgiras districtualas en in'ordinaziun. L'emprim ston
+
+vegnir tadlads il departament ch'è cumpetent per las finanzas, la controlla da finanzas e las dretgiras districtualas.
+Art.
+
+64
+
+Custs da dretgira
+
+1 Per lur activitad incasseschan las dretgiras da las partidas custs da dretgira tenor las prescripziuns da procedura
+
+respectivas e tenor ils urdens da tariffas respectivs.
+2 Davart l'adossament dals custs sto vegnir decidì en las sentenzias ed en ils conclus.
+3 Ils chastis pecuniars che vegnan pronunziads da las autoritads giudizialas crodan en la cassa da la dretgira
+
+cumpetenta en emprima instanza.
+Art.
+
+65
+
+Adossament
+dals custs
+
+1 Uschenavant ch'ils custs da la giurisdicziun na vegnan betg cuvrids tras ils custs da dretgira, tras chastis pecuniars,
+
+tras multas e tras eventualas autras entradas, van els:
+a)
+
+en cas da la dretgira chantunala e da la dretgira administrativa a donn e cust dal chantun;
+
+b)
+
+en cas da las dretgiras districtualas mintgamai per la mesadad a donn e cust dal chantun e da las vischnancas dal
+
+district.
+2 Las parts dals custs da las vischnancas sa drizzan tenor il dumber d'abitantas e d'abitants segund la dumbraziun
+
+federala dal pievel.
+VI.
 
 Disposiziuns finalas
 
 Art.
 
-15
+66
 
-Il medem mument sco l'entrada en vigur da l'artitgel 15 da la lescha davart l'organisaziun giudiziala (LOG; DG
-310.000) 5 entran en vigur las suandantas midadas da la lescha qua avant maun:
-Titel dal chapitel avant l'art. 1
-abolì
-Art. 1
-1 Il salari annual inclusiv il 13avel salari mensil tenor la lescha chantunala dal persunal importa:
+Aboliziun
+da relaschs
+
+1 Cun l'entrada en vigur da questa lescha vegnan abolids ils suandants relaschs:
 
 a)
 
-per la presidenta u per il president 107 pertschient,
+lescha constituziunala da las dretgiras dals 24 da settember 1978 17 (DG 310.000);
 
 b)
 
-per la vicepresidenta u per il vicepresident 105 pertschient,
+lescha davart l'incumpatibilitad d'uffizis en il chantun Grischun dals 3 da mars 1968 18 (DG 170.010).
 
-c)
+2 Sche relaschs vertents renvieschan a disposiziuns che vegnan abolidas tras questa lescha, vegnan applitgadas las
 
-per la derschadra u per il derschader 102 pertschient
-
-dal maximum da la classa da salari la pli auta.
-Art. 5 al. 1
-Per la prevenziun professiunala vegnan las commembras ed ils commembers da la dretgira assicurads tar la cassa
-da pensiun chantunala dal Grischun (CP).
-Titel dal chapitel avant l'art. 7 sco er art. 7 – 14
-abolì
-Titel dal chapitel avant l'art. 15
-abolì
+disposiziuns correspundentas da questa lescha.
 Art.
 
-16
+67
+
+Midada da relaschs
+
+1 La midada da leschas vegn reglada en l'agiunta 19 .
+2 Sche ordinaziuns dal cussegl grond na correspundan betg a las directivas da l'artitgel 32 alinea 1 da la constituziun
+
+chantunala e cuntrafan a la regulaziun da questa lescha davart la cumposiziun da la dretgira, las po il cussegl grond
+adattar a questa lescha tras in'ordinaziun 20 .
+Art.
+
+68
+
+Coordinaziun cun la revisiun parziala da la procedura penala dals 24 d'avrigl 2006
+
+Sche disposiziuns da la lescha davart la procedura penala vegnan midadas tras la revisiun parziala dals 24 d'avrigl 2006
+e tras la lescha qua avant maun e sche la revisiun parziala entra en vigur a medem temp sco la lescha qua avant maun
+u suenter quella, sa drizza il text da questas disposiziuns tenor la cifra 8 da l'agiunta tar questa lescha.
+Art.
+
+69
 
 Referendum ed entrada en vigur
 
-1 Questa lescha è suttamessa al referendum facultativ 6 .
-2 La regenza fixescha il termin da l'entrada en vigur 7 .
+1 Questa lescha è suttamessa al referendum facultativ.
+2 La regenza fixescha il termin da l'entrada en vigur 21 .
+3 L'artitgel 15 entra en vigur per la proxima perioda d'uffizi 2009 – 2012.
+4 L'artitgel 7, l'artitgel 14 alinea 2 litera a ed f, l'artitgel 17 alinea 2, l'artitgel 36 alinea 4 frasa 2, l'artitgel 39 frasa 2,
+
+l'artitgel 55 alinea 1 litera c e d, l'artitgel 58, l'artitgel 60 e l'artitgel 63 alinea 3 da questa lescha sco er l'artitgel 21 alinea
+2 da la lescha davart las finanzas dal chantun Grischun tenor la cifra 11 da l'agiunta tar questa lescha entran en vigur
+mo, sche la revisiun parziala da la constituziun chantunala dals 31 d'avust 2006 è vegnida acceptada.
+5 Sche la revisiun parziala da la constituziun chantunala dals 31 d'avust 2006 vegn refusada, adatta la cumissiun da
+
+redacziun dal cussegl grond la numeraziun dals artitgels e dals alineas; e las disposiziuns qua sutvart survegnan la
+suandanta formulaziun:
+a)
+
+artitgel 36 alinea 4 frasa 2: Il cussegl grond regla las cumpetenzas, la procedura sco er ulteriurs detagls en
+in'ordinaziun;
+
+b)
+
+artitgel 39 frasa 2: Il cussegl grond po fixar directivas unifitgadas persuenter.
+
+c)
+
+artitgel 60: La cumissiun dal cussegl grond ch'è cumpetenta per la giustia è cumpetenta per mesiras disciplinaras;
+
+d)
+
+artitgel 63 alinea 3: Il cussegl grond regla ils detagls davart la contabilitad da las dretgiras districtualas en
+in'ordinaziun.
 
 annotaziun finala
 1
 
-PCG 2006/2007, 400
+DG 110.100
 
 2
 
-DG 110.100
+pagina 457
 
 3
 
-pagina 1079
+PCG 2006/2007, 208
 
 4
 
-CS 831.10
+tenor CR dals 20 da mars 2007 entra l'al. 1 en vigur il 1. da schaner 2009
 
 5
 
-la LOG n'è betg anc vegnida messa en vigur
+tenor CR dals 20 da mars 2007 entra l'al. 2 en vigur il 1. da schaner 2009
 
 6
 
-il termin da referendum è scadì ils 24 da schaner 2007 senza esser vegnì duvrà
+tenor CR dals 20 da mars 2007 entra l'al. 2 lit. b en vigur il 1. da schaner 2009
 
 7
 
-mess en vigur retroactivamain cun CR dals 30 da schaner 2007 per il 1. da schaner 2007
+tenor CR dals 20 da mars 2007 entra l'al. 2 lit. c en vigur il 1. da schaner 2009
+
+8
+
+tenor CR dals 20 da mars 2007 entra l'al. 2 lit. d en vigur il 1. da schaner 2009
+
+9
+
+tenor CR dals 20 da mars 2007 entra l'al. 2 lit. e en vigur il 1. da schaner 2009
+
+10
+
+tenor CR dals 20 da mars 2007 entra l'al. 2 lit. f en vigur il 1. da schaner 2009
+
+11
+
+tenor CR dals 20 da mars 2007 entra l'al. 2 lit. g en vigur il 1. da schaner 2009
+
+12
+
+tenor CR dals 20 da mars 2007 entra l'art. 15 en vigur il 1. da schaner 2009
+
+13
+
+DG 173.050
+
+14
+
+tenor CR dals 20 da mars 2007 entra l'art. 19 en vigur il 1. da schaner 2009
+
+15
+
+DG 492.100
+
+16
+
+DG 370.100
+
+17
+
+CUL 1978, 344 e CUL 2006, FUC 3564
+
+18
+
+CUL 1968, 21
+
+19
+
+l'agiunta n'è betg cuntegnida en il DG; cf. CUL 2006, FUC 4571
+
+20
+
+CUL 2007, FUC 1042
+
+21
+
+messa en vigur cun CR dals 20 da mars 2007 per il 1. da schaner 2008
