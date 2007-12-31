@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "616.1"
 title: "Subventionsgesetz"
 lang: "de"
-version: "1996-05-01"
-source: "https://www.lexfind.ch/tolv/94269/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/94276/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18712"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 
 Subventionsgesetz
 vom 13. November 1995
-
+______________________________________________________________
 Der Grosse Rat des Kantons Wallis
 auf Antrag des Staatsrates,
 verordnet:
@@ -48,10 +48,10 @@ a) die als Entlöhnungen oder Spesenentschädigungen an natürliche Personen
 ausbezahlten Beträge;
 b) die Entschädigungen zur Wiedergutmachung von Vermögensnachteilen,
 die vom Staat verursacht wurden;
+c) die unter dem Titel Rechtsbeistand ausbezahlten Beträge, die Parteientschädigungen sowie die Entschädigungen bei Verfahrenseinstellungen;
 
 616.1
--2c) die unter dem Titel Rechtsbeistand ausbezahlten Beträge, die Parteientschädigungen sowie die Entschädigungen bei Verfahrenseinstellungen;
-d) die Anteile der Gemeinden an Steuern, Gebühren und Bussen;
+-2d) die Anteile der Gemeinden an Steuern, Gebühren und Bussen;
 e) Steuererlass und Zahlungserleichterungen für Steuern;
 f) Steuerbefreiungen und andere Steuerprivilegien;
 g) die durch Bundesrecht zwingend vorgeschriebenen Subventionen;
@@ -92,13 +92,13 @@ Beachtung der Grundsätze
 Der Staatsrat und die Kantonsverwaltung beachten bei der Vorbereitung, dem
 Erlass und der Änderung von rechtsetzenden Subventionsbestimmungen die
 Grundsätze des vorliegenden Kapitels.
-
-616.1
--3Art. 9
+Art. 9
 Voraussetzungen: a) Gesetzliche Grundlage
 Subventionen bedürfen einer gesetzlichen Grundlage. Zweck, Art und Rahmen von bedeutenden kantonalen Subventionen sind in der Form des Gesetzes
 festzulegen.
-Art. 10
+
+616.1
+-3Art. 10
 b) Andere Voraussetzungen
 1
 Bestimmungen über Subventionen können erlassen werden, wenn:
@@ -111,7 +111,8 @@ a) es darf kein überwiegendes persönliches Interesse jener bestehen, denen
 die Aufgabe obliegt;
 b) die finanzielle Belastung kann von den Verpflichteten selbst nicht getragen
 werden;
-c) die sich aus der Erfüllung ergebenden Vorteile dürfen die finanzielle Belastung nicht ausgleichen.
+c) die sich aus der Erfüllung ergebenden Vorteile dürfen die finanzielle
+Belastung nicht ausgleichen.
 3
 Bestimmungen über Finanzhilfen können erlassen werden wenn:
 a) der Kanton ein Interesse an der Erfüllung der Aufgabe hat;
@@ -141,10 +142,11 @@ Verzeichnis
 Das Finanzdepartement erstellt ein Subventionsverzeichnis, das laufend
 nachgeführt wird und für jede Subvention namentlich folgende Merkmale
 enthält: Bezeichnung, Kategorie, Form, Art, Gesetzesgrundlage, Empfänger,
+zuständige Behörde, Dauer, Betrag, Budgetrubrik, Subventionsansatz, Berechnungsart, Verwendungszweck, Mitfinanzierung durch Gemeinden, Mitfinanzierung durch Dritte, Bemerkungen.
 
 616.1
--4zuständige Behörde, Dauer, Betrag, Budgetrubrik, Subventionsansatz, Berechnungsart, Verwendungszweck, Mitfinanzierung durch Gemeinden, Mitfinanzierung durch Dritte, Bemerkungen.
-2
+-42
+
 Auf der Basis dieses Verzeichnisses erarbeitet der Staatsrat für alle Interessierten ein Handbuch, namentlich mit Angabe der gesetzlichen Grundlage,
 den möglichen Subventionsempfängern und dem Subventionssatz.
 Art. 13
@@ -169,26 +171,33 @@ damit die zuständige Behörde die notwendigen Kontrollen durchführen und
 Rückforderungsansprüche abklären kann.
 5
 Der Empfänger von Subventionen hat auf Verlangen der zuständigen Behörde bei der periodischen Überprüfung mitzuwirken.
-Art. 15
+Art. 151
 Rechtsform
 1
-Subventionen werden in der Regel durch Verfügung (Art. 5 VVRG) oder
-Beschluss (Art. 42 Abs. 4 KV) gewährt.
+Subventionen werden durch Verfügung (Art. 5 VVRG und 42 Abs. 4 der
+Kantonsverfassung), durch öffentlichrechtlichen Vertrag oder durch Leistungsauftrag gewährt.
 2
 Sie können durch schriftlichen öffentlichrechtlichen Vertrag gewährt werden, wenn das Gesetz ihn zulässt und damit die Aufgabenerfüllung sichergestellt wird. Solche Verträge müssen eine Kündigungsklausel enthalten. Spätere Gesetzesänderungen gehen diesen Verträgen immer vor.
 3
-Die Ablehnung von Gesuchen erfolgt durch Verfügung oder Beschluss.
+Subventionen an Institutionen mit öffentlichen Aufgaben werden grundsätzlich
+im Rahmen von Leistungsaufträgen zwischen dem Kanton und den vorerwähnten
+Institutionen beschlossen und beziehen sich auf mehrere Jahre.
+4
+Auch die an Gemeinden ausbezahlten Subventionen können auf einer mehrjährigen Basis festgelegt werden.
+5
+Die Ablehnung von Gesuchen erfolgt in Form einer Verfügung.
 Art. 16 Inhalt der Verfügung, des Beschlusses
 oder des öffentlichrechtlichen Vertrages
 1
 Die zuständige Behörde bezeichnet in der Verfügung, im Beschluss oder im
 öffentlichrechtlichen Vertrag insbesondere die Rechtsgrundlage, die Kategorie, die Form, die Art und den Betrag der Subvention.
-2
-Sie legt den Zeitpunkt fest, in welchem die Auszahlung der Subvention fällig
-wird und bestimmt, wie lange ein Objekt an den Zweck gebunden ist, für welchen die Subvention ausgerichtet wird. Hat die zuständige Behörde eine Subvention dem Empfänger nicht innert 60 Tagen nach deren Fälligkeit bezahlt,
 
 616.1
--5so schuldet sie ihm von diesem Zeitpunkt an einen Verzugszins, welcher auf
+-52
+
+Sie legt den Zeitpunkt fest, in welchem die Auszahlung der Subvention fällig
+wird und bestimmt, wie lange ein Objekt an den Zweck gebunden ist, für welchen die Subvention ausgerichtet wird. Hat die zuständige Behörde eine Subvention dem Empfänger nicht innert 60 Tagen nach deren Fälligkeit bezahlt,
+so schuldet sie ihm von diesem Zeitpunkt an einen Verzugszins, welcher auf
 dem Verordnungswege festgelegt wird.
 3
 Erlässt die Behörde eine Verfügung oder einen Beschluss, bevor der Empfänger seine Aufgabe erfüllt hat, muss sie in der Verfügung oder im Beschluss
@@ -198,6 +207,16 @@ Aufgabe und den Zeitraum bestimmen, in welchem die Aufgabe erfüllt werden muss.
 Die zuständige Behörde legt ausserdem Auflagen und Bedingungen fest, um
 sicherzustellen, dass die Leistung zweckentsprechend verwendet wird und die
 Aufgabe kostengünstig und zeitgerecht erfüllt wird.
+Art. 16bis1 Inhalt der Leistungsaufträge
+Zusätzlich zu den in Artikel 16 enthaltenen Elementen müssen die Leistungsaufträge grundsätzlich Bestimmungen über die folgenden zusätzlichen Punkte
+enthalten:
+- Zielsetzungen;
+- Modalitäten zum Controlling und zur Beurteilung der Zielerreichung;
+- Konsequenzen bei Nichtausführung oder nicht korrekter Ausführung des
+Auftrags;
+- Anpassungsmodalitäten;
+- Verfahren zur Beilegung von Streitigkeiten und zur Mediation;
+- Finanzaufsicht.
 Art. 17
 Wirtschaftliche Lage des Gesuchstellers
 1
@@ -217,8 +236,11 @@ Wirksamkeit und Wirtschaftlichkeit überprüft. Dieser Überprüfung unterliegen
 Das kantonale Finanzinspektorat führt in Zusammenarbeit mit dem jeweiligen betroffenen Departement die periodische Überprüfung durch und unterbreitet dem Staatsrat einen Bericht über die Ergebnisse der Überprüfung.
 3
 Der Staatsrat unterbreitet dem Grossen Rat mindestens alle vier Jahre zusammen mit den Regierungsrichtlinien und dem Finanzplan einen Bericht
-über das Ergebnis der Überprüfung (Subventionsbericht). Er schlägt dem Grossen Rat die Änderung oder Aufhebung von Subventionen vor, welche den
-Anforderungen gemäss Absatz 1 nicht mehr genügen.
+über das Ergebnis der Überprüfung (Subventionsbericht). Er schlägt dem Gro-
+
+616.1
+-6Grossen Rat die Änderung oder Aufhebung von Subventionen vor, welche
+den Anforderungen gemäss Absatz 1 nicht mehr genügen.
 Art. 19
 Dringliche Massnahmen
 1
@@ -231,25 +253,32 @@ legt die Höhe der Kürzung fest.
 3
 Eine Subventionskürzung ist in einem Zeitraum von zehn Jahren auf gesamthaft vier Jahre begrenzt.
 
-4. Kapitel: Subventionen an die Betriebskosten
-Art. 20
-Leistungsorientierte Pauschalsubventionen
-Der Staat richtet anstelle von Subventionen, die aufgrund der entstandenen
-Kosten berechnet werden, Pauschalsubventionen aus, die sich an der zu er-
-
-616.1
--6bringenden Leistung orientieren, sofern sich diese Form als wirksamer und
-wirtschaftlicher erweist.
-Art. 21
-Subventionen aufgrund der vorhersehbaren Kosten
-Subventionen an die Betriebskosten können auf der Grundlage der anerkannten vorhersehbaren Kosten im voraus festgelegt werden.
-
-5. Kapitel: Subventionen an Investitionen
-Art. 22
+4. Kapitel: Subventionsarten
+Art. 201
+Global- oder Pauschalsubventionen
+1
+Der Staat kann sowohl bei Subventionen an die Betriebskosten als auch bei
+Subventionen an Investitionen leistungsorientierte Global- oder Pauschalsubventionen ausrichten.
+2
+In den Leistungsaufträgen sind grundsätzlich diese Subventionsarten vorzusehen.
+3
+Die Globalsubventionen werden vorgängig aufgrund der voraussehbaren
+anerkannten Kosten einer Leistung oder Realisierung beziehungsweise einer
+grossen Zahl von Einzelleistungen festgelegt.
+4
+Die Pauschalsubventionen werden vorgängig aufgrund der Leistungseinheiten
+oder der definierten Normen festgelegt.
+5
+Die Global- oder Pauschalsubventionen können Infrastrukturkosten enthalten.
+Art. 211
+Kostenabhängige Subventionen
+Kostenabhängige Subventionen im Verhältnis zu den Kosten einer Leistung
+oder einer Realisierung werden ausnahmsweise gewährt, wenn Global- oder
+Pauschalsubventionen nicht geeignet sind.
+Art. 221
 Subventionen aufgrund von Normkosten
 1
-Der Staat kann Subventionen an Investitionen aufgrund der Normkosten
-ausrichten.
+Aufgehoben.
 2
 Die Höhe der Normkostenbeiträge wird durch die zuständige Behörde vor
 der Realisierung des Projektes festgelegt.
@@ -263,7 +292,10 @@ Art. 23
 Prioritätenordnung
 1
 Subventionen an Investitionen dürfen nur im Rahmen der bewilligten Kredite ausbezahlt werden.
-2
+
+616.1
+-72
+
 Reichen die vorhandenen Kredite nicht aus, so erstellt die zuständige Behörde, nach Anhören der Interessierten eine Prioritätenordnung, nach der die Gesuche beurteilt, zugesichert und ausbezahlt werden.
 3
 Gesuche um Abgeltungen, die aufgrund der Prioritätenordnung einstweilen
@@ -277,14 +309,12 @@ einer angemessenen Frist von grundsätzlich höchstens vier Jahren berücksichti
 Die Prioritätenordnung muss mit dem vierjährigen Finanzplan abgestimmt
 werden.
 
-6. Kapitel: Sicherung des Beitragszwecks
+5. Kapitel: Sicherung des Beitragszwecks
 Art. 24
 Zweckbindung
 Die Subventionen müssen ihrem Zweck entsprechend und unter Einhaltung
 der Bedingungen und Auflagen verwendet werden.
-
-616.1
--7Art. 25
+Art. 25
 
 Nichterfüllung oder mangelhafte Erfüllung bei Finanzhilfe
 und Widerruf
@@ -299,7 +329,6 @@ Art. 26
 
 Rückerstattung im Fall von Zweckentfremdung
 und Veräusserung
-1
 Wird ein Objekt (Grundstück, Baute, Werk, bewegliche Sache) seinem
 Zweck entfremdet oder veräussert, so fordert die zuständige Behörde die Subvention samt Zins seit der Entstehung des Rückforderungsanspruches zurück.
 2
@@ -316,8 +345,12 @@ Subvention erfüllt und sämtliche Verpflichtungen des Empfängers übernimmt.
 5
 Zweckentfremdung und Veräusserungen sind vom Subventionsempfänger
 unverzüglich der zuständigen Behörde schriftlich zu melden.
+1
 
-7. Kapitel: Rechtsschutz und Strafbestimmungen
+616.1
+-8-
+
+6. Kapitel: Rechtsschutz und Strafbesti mmungen
 Art. 27
 Rechtsschutz
 Die im Rahmen dieses Gesetzes erlassenen Verfügungen können nach den
@@ -338,9 +371,7 @@ Anspruches auf Rückerstattung.
 4
 Wird der Anspruch aus einer strafbaren Handlung hergeleitet, für die das
 Strafrecht eine längere Verjährungsfrist vorsieht, so gilt diese.
-
-616.1
--8Art. 29
+Art. 29
 Unterbrechung der Verjährung
 Die Verjährung wird durch jede schriftliche Zahlungsaufforderung unterbrochen. Die Verjährungsfrist ruht, solange der Schuldner in der Schweiz nicht
 betrieben werden kann.
@@ -359,7 +390,7 @@ Fahrlässiges Handeln ist nicht strafbar.
 5
 Anstiftung und Gehilfenschaft sind strafbar.
 
-8. Kapitel: Übergangs- und Schlussbestimmungen
+7. Kapitel: Übergangs- und Schlussbestimmungen
 Art. 31
 
 Verhältnis zur Spezialgesetzgebung und Änderung
@@ -369,7 +400,10 @@ Dieses Gesetz ist mit Inkrafttreten auf alle kantonalen Subventionen anwendbar. 
 soweit sie nicht den Bestimmungen dieses Gesetzes widersprechen.
 2
 Die entsprechenden Änderungen der geltenden kantonalen Gesetze und Dekrete finden sich im Anhang I, der Bestandteil dieses Gesetzes bildet.
-3
+
+616.1
+-93
+
 Der Staatsrat wird beauftragt, die übrigen Bestimmungen untergeordneten
 kantonalen Rechts entsprechend abzuändern.
 Art. 32
@@ -389,9 +423,7 @@ dies erlauben.
 Die Bestimmungen des vorliegenden Gesetzes gelten auch für frühere Subventionsverträge, soweit diese über das Inkrafttreten dieses Gesetzes hinaus
 gültig sind und dieses Gesetz für den Subventionsempfänger nicht ungünstiger
 ist als das bisherige Recht.
-
-616.1
--9Art. 33
+Art. 33
 Ausführungs- und Anwendungsbestimmungen
 1
 Der Staatsrat erlässt eine Verordnung mit den notwendigen Bestimmungen
@@ -404,10 +436,21 @@ Fakultatives Referendum und Inkrafttreten
 1
 Das vorliegende Gesetz untersteht dem fakultativen Referendum.
 2
-Der Staatsrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes 1 .
+Der Staatsrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 So angenommen in zweiter Lesung im Grossen Rat zu Sitten, den 13. November 1995.
 Der Präsident des Grossen Rates: Jean-René Fournier
 Die Schriftführer: Herbert Marty, Florian Boisset
+Titel und Änderungen
+Publikation
+Subventionsgesetz vom 13. November 1996
+GS/VS 1996, 55
 1
+Änderung vom 13. September 2007: n.: Art.
+16bis; n.W.: Art. 15, 20 bis 22 (gültig bis
+31.12.2010)
+Abl. Nr. 52/2007
+a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
-Inkrafttreten am 1. Mai 1996.
+In Kraft
+1.5.1996
+1.1.2008
