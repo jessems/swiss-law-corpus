@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "213.221.1"
 title: "Arrêté concernant le recouvrement et l'avance des contributions d'entretien"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/62502/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/62504/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11815"
 format: "pdf"
 ---
@@ -20,11 +20,11 @@ des contributions d'entretien (ARACE)
 
 Etat au
 er
-1 janvier 2007
+1 janvier 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur le recouvrement et l'avance des contributions d'entretien, du 19
-juin 19781);
+vu la loi sur le recouvrement et l'avance des contributions d'entretien (LRACE),
+du 19 juin 19781);
 sur la proposition du conseiller d'Etat, chef du Département des finances et
 des affaires sociales,
 arrête:
@@ -78,6 +78,7 @@ renseigner
 
 Art. 4 1Le requérant est tenu de fournir toutes pièces utiles, notamment son
 dernier bordereau d'impôt direct ou un certificat de salaire.
+
 FO 1998 No 43
 1)
 RSN 213.221
@@ -93,77 +94,95 @@ interventions auprès du débiteur.
 
 Les avances peuvent être refusées ou supprimées si le requérant tait des faits
 importants ou dissimule des pièces utiles.
-Art. 5 Les avances sont en principe accordées pour les contributions
+Début du droit aux
+avances
+
+Art. 52) Les avances sont en principe accordées pour les contributions
 d'entretien dues dès le mois au cours duquel la demande est déposée.
-Limites de revenus Art. 62)
-et de fortune
 
-1
+Limites de revenus Art. 63) 1Le montant des avances correspond à la somme fixée par la
+et montant des
+décision judiciaire, mais au maximum à 450 francs par mois et par contribution,
+avances
 
-Des avances ne peuvent être accordées que si:
+lorsque:
 
-a) le revenu annuel effectif du requérant, tel qu’il ressort du chiffre 6.8
+a) le revenu annuel effectif du requérant, tel qu’il ressort du chiffre 6.13
 (colonne revenu) de la déclaration fiscale courante, ne dépasse pas s’il est
-seul 29.400 francs, ce montant étant augmenté de 7200 francs par enfant à
+seul 30.800 francs, ce montant étant augmenté de 7500 francs par enfant à
 charge;
-b) le revenu annuel effectif, tel qu’il ressort du chiffre 6.8 (colonne revenu) de
+b) le revenu annuel effectif, tel qu’il ressort du chiffre 6.13 (colonne revenu) de
 la déclaration fiscale courante, cumulé à celui de la personne avec laquelle
-il fait ménage commun, ne dépasse pas 43.700 francs, ce montant étant
-augmenté de 7200 francs par enfant à charge;
+il fait ménage commun, ne dépasse pas 45.700 francs, ce montant étant
+augmenté de 7500 francs par enfant à charge.
+2
 
-c) la fortune effective du requérant, telle qu'elle ressort du chiffre 6.8. (colonne
-fortune) de la déclaration fiscale courante ne dépasse pas 50.000 francs.
+Le montant des avances correspond à la somme fixée par la décision
+judiciaire, mais au maximum à 200 francs par mois et par contribution, lorsque:
+a) le revenu annuel effectif du requérant, tel qu’il ressort du chiffre 6.13
+(colonne revenu) de la déclaration fiscale courante, ne dépasse pas s’il est
+seul 35.800 francs, ce montant étant augmenté de 7500 francs par enfant à
+charge;
+b) le revenu annuel effectif, tel qu’il ressort du chiffre 6.13 (colonne revenu) de
+la déclaration fiscale courante, cumulé à celui de la personne avec laquelle
+il fait ménage commun, ne dépasse pas 50.700 francs, ce montant étant
+augmenté de 7500 francs par enfant à charge.
+3
+
+Le revenu effectif comprend, dans leur intégralité, toutes les rentes issues des
+assurances sociales que perçoit le requérant. Les cotisations à fin de
+prévoyance et les primes, au sens des chiffres 6.1 et 6.8 de la déclaration
+fiscale, ne sont pas déduites du revenu effectif du requérant.
+4
+
+Du revenu effectif, déduction est faite des pensions alimentaires payées ou
+reçues, cas échéant, des avances versées.
+5
+
+Le requérant dont la situation financière s'est durablement détériorée par
+rapport à sa taxation de référence peut demander la reconsidération de son
+droit aux avances sur la base de sa situation réelle.
+6
+
+Dans le cadre des mesures provisionnelles, le montant de l'avance représente
+l'équivalent d'une rente simple d'orphelin minimale complète.
+Limites de fortune
+
+Art. 74) Des avances ne sont accordées que lorsque:
+
+2)
+3)
+
+4)
+
+2
+
+Teneur selon A du 28 novembre 2007 (FO 2007 N° 91)
+Teneur selon A du 12 août 1998 (FO 1998 N° 62), A du 28 novembre 2007 (FO 2007 N° 91)
+et A du 19 décembre 2007 (FO 2007 N° 97)
+Teneur selon A du 13 décembre 2006 (FO 2006 N° 96), A du 28 novembre 2007 (FO 2007
+N° 91) et A du 19 décembre 2007 (FO 2007 N° 97)
+
+213.221.1
+a) la fortune effective du requérant, telle qu'elle ressort du chiffre 6.13 (colonne
+fortune) de la déclaration fiscale courante, ne dépasse pas 52.300 francs.
 Ce montant est doublé lorsque la fortune est représentée en tout ou partie
 par des biens immobiliers habités par le requérant ou des biens
 commerciaux exploités par lui et constituant une source de ses revenus;
-d) la fortune effective du requérant, telle qu'elle ressort du chiffre 6.8. (colonne
+b) la fortune effective du requérant, telle qu'elle ressort du chiffre 6.13 (colonne
 fortune) de la déclaration fiscale courante, cumulée à celle de la personne
-avec laquelle il fait ménage commun, ne dépasse pas 80.000 francs. Ce
+avec laquelle il fait ménage commun, ne dépasse pas 83.700 francs. Ce
 montant est doublé lorsque la fortune est représentée en tout ou partie par
 des biens immobiliers habités par le requérant et la personne avec laquelle
 il fait ménage commun ou des biens commerciaux exploités par lui ou la
 personne avec laquelle il fait ménage commun et constituant une source de
 revenus.
-2
-
-Le revenu effectif comprend, dans leur intégralité, toutes les rentes issues des
-assurances sociales que perçoit le requérant.
-3
-
-Du revenu effectif, déduction est faite des pensions alimentaires payées ou
-reçues, cas échéant, des avances versées.
-4
-
-Le requérant dont la situation financière s'est durablement détériorée par
-rapport à sa taxation de référence peut demander la reconsidération de son
-droit aux avances sur la base de sa situation réelle.
-Montant des
-avances
-
-Art. 73) 1Le montant des avances correspond, en règle générale, à la somme
-fixée par la décision judiciaire, mais ne peut dépasser 400 francs par mois et
-par contribution.
-2
-
-Dans le cadre des mesures provisionnelles, le montant de l'avance représente
-l'équivalent d'une rente simple d'orphelin minimale complète.
-
-2)
-3)
-
-2
-
-Teneur selon A du 12 août 1998 (FO 1998 N° 62)
-Teneur selon A du 11 janvier 2006 (FO 2006 N° 4) avec effet rétroactif au 1er janvier 2006 et
-A du 13 décembre 2006 (FO 2006 N° 96)
-
-213.221.1
 Octroi,
 renouvellement et
 suppression des
 avances
 
-Art. 84) 1Les avances sont en principe accordées une première fois pour une
+Art. 85) 1Les avances sont en principe accordées une première fois pour une
 période de douze mois.
 2
 
@@ -185,8 +204,16 @@ les enfants bénéficiaires résident effectivement en Suisse.
 
 Restitution
 
-Art. 10 Le créancier est tenu de restituer les avances indûment perçues.
+Art. 106)
 
+1
+
+Le créancier est tenu de restituer les avances indûment perçues.
+
+2
+
+Sauf cas de rigueur manifeste, l'office peut imputer les avances indûment
+perçues sur les avances auxquelles le requérant peut encore prétendre.
 Affectation des
 montants
 recouvrés
@@ -203,31 +230,45 @@ réciprocité, à l'encontre d'un débiteur domicilié dans le canton.
 Dispositions
 transitoires
 
-Art. 13 1Les demandes en cours lors de l'entrée en vigueur du présent arrêté
+Art. 137) 1Les avances en cours lors de l'entrée en vigueur du présent arrêté
 sont soumises au nouveau droit.
 2
 
 Les décisions d'avances rendues en application de l'ancien droit restent en
 vigueur jusqu'à leur échéance.
+3
+
+L'octroi d'avances en application du nouveau droit n'est examiné que sur
+demande expresse.
+
+5)
+6)
+7)
+
+Teneur selon A du 8 mars 1999 (FO 1999 N° 20)
+Teneur selon A du 28 novembre 2007 (FO 2007 N° 91)
+Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
+
+3
+
+213.221.1
 Abrogation
 
 Art. 14 L'arrêté concernant le recouvrement et l'avance des contributions
-d'entretien, du 11 décembre 19965), est abrogé.
+d'entretien, du 11 décembre 19968), est abrogé.
 
 Exécution,
 publication, entrée
 en vigueur
 
-Art. 156) Le Département de la santé et des affaires sociales est chargé de
+Art. 159) Le Département de la santé et des affaires sociales est chargé de
 l'exécution du présent arrêté, qui entre en vigueur le 1er juillet 1998, sera publié
 dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-4)
-5)
-6)
+8)
+9)
 
-Teneur selon A du 8 mars 1999 (FO 1999 N° 20)
+4
+
 FO 1996 No 95
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-
-3
