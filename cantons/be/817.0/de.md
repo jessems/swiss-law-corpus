@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "817.0"
 title: "Einführungsverordnung zum eidgenössischen Lebensmittelgesetz"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/104977/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/104985/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20096"
 format: "pdf"
 ---
@@ -41,7 +41,9 @@ Kantonales Laboratorium
 1 Das Kantonale Laboratorium vollzieht diese Verordnung unter Aufsicht der Gesundheits- und
 
 Fürsorgedirektion.
-2 Es kann kantonale Lebensmittelkontrolleurinnen und Lebensmittelkontrolleure ernennen und einsetzen.
+2 Es ernennt die kantonalen Lebensmittelinspektorinnen und -inspektoren sowie die kantonalen
+
+Lebensmittelkontrolleurinnen und -kontrolleure. [Fassung vom 21. 3. 2007]
 3 Die Kantonschemikerin oder der Kantonschemiker leitet das Kantonale Laboratorium und koordiniert die
 
 Tätigkeit der unterstellten Laboratorien, Lebensmittelinspektorinnen und Lebensmittelinspektoren sowie
@@ -79,6 +81,7 @@ Koordination
 1 Das Kantonale Laboratorium, das Amt für Landwirtschaft und Natur [Fassung vom 22. 10. 2003]
 
 (Veterinärdienst) und das Kantonsarztamt koordinieren ihre Vollzugstätigkeit.
+
 2 Für Zerlegebetriebe, die einer Schlachtanlage angegliedert sind, ist das Amt für Landwirtschaft und
 
 Natur [Fassung vom 22. 10. 2003] (Veterinärdienst) zuständig.
@@ -91,72 +94,16 @@ beiziehen.
 aus dem Bereich Mast, Schlachtung, Verarbeitung und Produktion in Schlacht- und Zerlegebetrieben
 durch, soweit es dazu in der Lage ist.
 
-Art. 4
-Kontrollorgane der Gemeinden
-1. Allgemeines [Fassung vom 5. 9. 2001]
-1 Die Gemeinden ernennen Lebensmittelkontrolleurinnen oder Lebensmittelkontrolleure. Diese können
-
-auch für mehrere Gemeinden tätig sein. [Fassung vom 5. 9. 2001]
-2 Die Anzahl und der Beschäftigungsgrad der Lebensmittelkontrolleurinnen und Lebensmittelkontrolleure
-
-richten sich nach der Art und Anzahl der zu kontrollierenden Betriebe.
-3 Die Gemeinden können Pilzkontrolleurinnen und Pilzkontrolleure für die amtliche Pilzkontrolle ernennen.
-4 Die Gemeinden entschädigen ihre Kontrollorgane für ihre Tätigkeit angemessen.
-
-Art. 5
-2. Aufhebung der Ernennung
-1 Die Gemeinden orientieren das Kantonale Laboratorium über die Ernennung ihrer Kontrollorgane.
-2 Die Gesundheits- und Fürsorgedirektion kann auf Antrag des Kantonalen Laboratoriums die Ernennung
-
-von Kontrollorganen der Gemeinden [Fassung vom 5. 9. 2001] aufheben, falls die ernannte Person die
-bundesrechtlich vorgeschriebenen Voraussetzungen nicht erfüllt oder wenn die Kontrollperson
-schwerwiegende Amtspflichtverletzungen begangen hat.
-Art. 6
-3. Aufgaben
-1 Die Kontrollorgane der Gemeinden [Fassung vom 5. 9. 2001] sind dem Kantonalen Laboratorium fachlich
-
-unterstellt und erstatten diesem jährlich einen Tätigkeitsbericht.
-2 Sie führen im zugeordneten Gebiet in jedem der Lebensmittelkontrolle unterstellten Betrieb jährlich
-
-mindestens eine Inspektion gemäss Artikel 24 LMG [SR 817.0] durch. Das Kantonale Laboratorium kann
-Ausnahmen anordnen.
-3 Sie vollziehen Artikel 24 und 27 bis 31 LMG unter Vorbehalt von Artikel 11 Absatz 2 dieser Verordnung
-
-im Auftrag und nach den Weisungen des Kantonalen Laboratoriums.
-4 Sie vollziehen die LDV im Auftrag und nach den Weisungen des Kantonalen Laboratoriums. [Eingefügt
-
-am 5. 9. 2001]
-
-Art. 7
-4. Trinkwasserkontrolle
-1 Die Lebensmittelkontrolleurinnen und Lebensmittelkontrolleure kontrollieren die
-
-Trinkwasserversorgungen und erheben Trinkwasserproben nach den Weisungen des Kantonalen
-Laboratoriums.
-2 Die Gemeinden orientieren die Wasserbezügerinnen und Wasserbezüger jährlich mindestens einmal
-
-umfassend über die Qualität des auf dem Gemeindegebiet abgegebenen Trinkwassers.
-Art. 8
-Regierungsstatthalterin oder Regierungsstatthalter
-Die Regierungsstatthalterin oder der Regierungsstatthalter unterstützen die Kontrollbehörden bei ihrer
-Tätigkeit und stellen ihnen nötigenfalls administrative und polizeiliche Hilfe zur Verfügung.
-III. Gebühren und Rechtspflege
+Art. 4 bis 8
+... [Aufgehoben am 21. 3. 2007]
+III. Rechtspflege [Titel Fassung vom 21. 3. 2007]
 Art. 9
-Gebühren
-
-1 ... [Aufgehoben am 22. 2. 1995]
-2 ... [Aufgehoben am 22. 2. 1995]
-3 Die Gemeinden sind berechtigt, Gebühren gemäss den Ansätzen der Verordnung über die Gebühren
-
-der Kantonsverwaltung [BSG 154.21] zu erheben. [Fassung vom 22. 2. 1995]
+... [Aufgehoben am 21. 3. 2007]
 Art. 10
 Rechtsschutz
-1 Verfügungen der Kontrollorgane können nach den Vorschriften des LMG sowie der Verordnung vom 5.
+1 Verfügungen über Massnahmen im Rahmen der Lebensmittelkontrolle können nach den Vorschriften
 
-November 1997 über die Produktion und Vermarktung in der Landwirtschaft (PVLV [BSG 910.111]) und
-der Verordnung des Bundesrats vom 7. Dezember 1998 über die Qualitätssicherung und Qualitätskontrolle
-in der Milchwirtschaft (Milchqualitätsverordnung, MQV [SR 916.351.0]) mit Einsprache angefochten
-werden. [Fassung vom 5. 9. 2001]
+des LMG mit Einsprache angefochten werden. [Fassung vom 21. 3. 2007]
 2 Das Beschwerdeverfahren richtet sich unter Vorbehalt der Spezialgesetzgebung nach dem Gesetz vom
 
 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG [BSG 155.21]). [Fassung vom 5. 9. 2001]
@@ -164,11 +111,11 @@ werden. [Fassung vom 5. 9. 2001]
 
 Art. 11
 Strafverfolgung
-1 Die für die Lebensmittelkontrolle zuständigen Organe des Kantonalen Laboratoriums sowie die
+1 Die für die Lebensmittelkontrolle zuständigen Organe des Kantonalen Laboratoriums üben im Bereich
 
-Kontrollorgane der Gemeinden [Fassung vom 5. 9. 2001] üben im Bereich der Lebensmittelgesetzgebung
-die Befugnisse von Organen der gerichtlichen Polizei im Sinne von Artikel 66 Ziffer 2 des Gesetzes über
-das Strafverfahren [Aufgehoben; jetzt Gesetz über das Strafverfahren vom 15. 3. 1995; Art. 26; BSG 321.1] aus.
+der Lebensmittelgesetzgebung die Befugnisse von Organen der gerichtlichen Polizei im Sinne von Artikel
+26 des Gesetzes vom 15. März 1995 über das Strafverfahren (StrV [ BSG 321.1] ) aus. [Fassung vom 21. 3.
+2007]
 2 Das Kantonale Laboratorium zeigt Widerhandlungen gegen Vorschriften des Lebensmittelrechts der
 
 Strafverfolgungsbehörde an. In besonders leichten Fällen können die Kontrollorgane die Verantwortlichen
@@ -190,6 +137,7 @@ Schädlingsbekämpfungsmitteln, insbesondere von persistenten chlorierten Kohlen
 3. Verordnung vom 1. Dezember 1982 über den Handel mit Wein.
 Art. 14
 Inkrafttreten
+
 Diese Verordnung tritt zusammen mit dem Bundesgesetz vom 9. Oktober 1992 über Lebensmittel und
 Gebrauchsgegenstände in Kraft. [1. 7. 1995]
 Bern, 21. September 1994
@@ -197,7 +145,6 @@ Im Namen des Regierungsrates
 Der Präsident: Annoni
 Der Staatsschreiber: Nuspliger
 Anhang
-
 21.9.1994 EV
 BAG 94–96, in Kraft am 1. 7. 1995
 Änderungen
@@ -213,3 +160,5 @@ BAG 01–67, in Kraft am 1. 1. 2002
 BAG 03–97, in Kraft am 1. 1. 2004
 26.10.2005 V
 über die beruflichen Tätigkeiten im Gesundheitswesen, BAG 05–124 (II.), in Kraft am 1. 1. 2006
+21.3.2007 EV
+BAG 07–40, in Kraft am 1. 1. 2008
