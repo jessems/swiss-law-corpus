@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.116"
 title: "Verordnung des Regierungsrates über pädagogisch-therapeutische Massnahmen für Kinder im Vorschul- und Schulalter"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/89717/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/89719/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18100"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ RRV über die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Janu
 
 4) 411.111
 
-2/2006
+1/2008
 
 1
 
@@ -112,7 +112,7 @@ anerkannten Ausbildung
 
 2
 
-2/2006
+1/2008
 
 411.116
 
@@ -148,12 +148,11 @@ Pensum
 
 § 6b 1)
 § 7 2)
-Fachberatung und Aufsicht obliegen dem Pädagogisch-Psychologischen
-Dienst.
+Fachberatung und Aufsicht obliegen dem Amt.
 § 8
 Die Schulgemeinde trägt die Kosten.
 
-Fachberatung,
+Fachberatung und
 Aufsicht
 
 Kostentragung
@@ -162,9 +161,11 @@ Kostentragung
 
 2006.
 
-2) Fassung gemäss RRV vom 14. Dezember 1999.
+2) Fassung gemäss RRV über die Sonderschulung vom 4. Dezember 2007, in Kraft
 
-2/2006
+gesetzt auf den 1. Januar 2008.
+
+1/2008
 
 3
 
@@ -173,18 +174,9 @@ Kostentragung
 Pädagogisch-therapeutische Massnahmen - RRV
 
 § 9 1)
-
-Verträge mit der
-Eidgenössischen
-Invalidenversicherung
-
-§ 10
-Das Departement für Erziehung und Kultur kann mit der Eidgenössischen
-Invalidenversicherung und anderen Sozialversicherungsträgern Verträge
-über die Finanzierung der durch diese Verordnung erfassten Therapien
-abschliessen.
-§ 11 2)
-§ 11a 3)
+§ 10 2)
+§ 11 3)
+§ 11a 4)
 
 Inkrafttreten
 
@@ -195,16 +187,14 @@ Diese Verordnung tritt am 1. Januar 1998 in Kraft.
 
 schule und des Kindergartens vom 6. Juli 2001 (Beitragsverordnung), in Kraft
 gesetzt auf den 1. Januar 2002.
-
-2) Fassung gemäss RRV vom 16. Januar 2006, in Kraft gesetzt auf den 1. August
-
+2) Fassung gemäss RRV über die Sonderschulung vom 4. Dezember 2007, in Kraft
+gesetzt auf den 1. Januar 2008.
+3) Fassung gemäss RRV vom 16. Januar 2006, in Kraft gesetzt auf den 1. August
 2006.
-
-3) Fassung gemäss RRV vom 9. Dezember 2003, in Kraft gesetzt auf den 1. Januar
-
+4) Fassung gemäss RRV vom 9. Dezember 2003, in Kraft gesetzt auf den 1. Januar
 2004; Änderung und Aufhebung bisherigen Rechtes, ABl. 2003, Seiten 2644
 und 2645.
 
 4
 
-2/2006
+1/2008
