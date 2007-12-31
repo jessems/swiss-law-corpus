@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "814.04"
 title: "Gesetz über die Abfallbewirtschaftung"
 lang: "de"
-version: "2002-04-01"
-source: "https://www.lexfind.ch/tolv/85776/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/85779/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17442"
 format: "pdf"
 ---
@@ -13,29 +13,34 @@ format: "pdf"
 
 Gesetz über die Abfallbewirtschaftung
 (Abfallgesetz)
-vom 10. Februar 1993 1)
+vom 4. Juli 2007 1)
 
 I. Allgemeine Bestimmungen
 § 1
-Dieses Gesetz regelt die Bewirtschaftung aller Abfälle, soweit nicht
-Bestimmungen des Bundes oder besondere Bestimmungen des Kantons
+Dieses Gesetz regelt die Bewirtschaftung aller Abfälle, soweit nicht Bestimmungen des Bundes oder besondere Bestimmungen des Kantons
 gelten.
 § 2
-1 Das Entstehen von Abfällen ist nach Möglichkeit zu vermeiden.
-2 Kanton und Gemeinden treffen und fördern Massnahmen zur Vermeidung von Abfällen, zur Verminderung der Abfallmenge sowie zur
-sinnvollen Wiederverwendung und Verwertung von Abfällen.
+1
+Wer öffentliche Aufgaben wahrnimmt, berücksichtigt dabei die Grundsätze der Abfallbewirtschaftung gemäss Artikel 30 des Bundesgesetzes
+über den Umweltschutz (USG) 2).
+2
+Kanton und Gemeinden treffen und fördern Massnahmen zur Vermeidung von Abfällen, zur Verminderung der Abfallmenge sowie zur
+sinnvollen Verwertung von Abfällen. Sie informieren sachgerecht.
 § 3
-1 Abfälle sind Sachen, derer sich der Inhaber entledigt hat oder deren Verwertung, Unschädlichmachung oder Beseitigung im öffentlichen Interesse
-geboten ist. Der Regierungsrat definiert einzelne Arten von Abfällen.
-2 Abfallbewirtschaftung ist das Erfassen, Sammeln, Sortieren, Befördern,
-Behandeln, Verwerten, Lagern oder Deponieren von Abfällen.
-3 Abfallanlagen sind Anlagen, in denen Abfälle sortiert, abgelagert,
-zwischengelagert oder mit biologischen, chemischen oder physikalischen
-Methoden behandelt werden.
-4 Altlasten sind Anreicherungen von Stoffen in Boden oder Untergrund,
-die von früheren Ablagerungen, Unfällen, Betriebsstätten oder Tätigkeiten
-herrühren und von denen schädliche oder lästige Einwirkungen auf Menschen, Tiere oder Pflanzen, deren Lebensgemeinschaften oder Lebensräume sowie auf die Fruchtbarkeit des Bodens ausgehen oder ausgehen
-können.
+Abfallbewirtschaftung umfasst die Verwertung und Ablagerung von
+Abfällen sowie die Vorstufen Sammlung, Beförderung, Zwischenlagerung
+und Behandlung im Sinne des Bundesrechtes.
+2
+Abfallanlagen sind Anlagen, in denen Abfälle sortiert, abgelagert,
+zwischengelagert oder behandelt werden.
+1
+
+§ 4
+1
+Der Regierungsrat erstellt eine Abfallplanung im Sinne des Bundesrechtes.
+2
+In der Abfallplanung ist zusätzlich festzuhalten:
+1.
 
 Geltungsbereich
 
@@ -43,213 +48,239 @@ Grundsätze
 
 Begriffe
 
-1) Vom Bund genehmigt am 20. April 1993, in Kraft gesetzt auf den 1. September
+Abfallplanung
 
-1994.
+der Stand der Abfallbewirtschaftung einschliesslich eines allfälligen
+Handlungsbedarfs zur Zielerreichung;
 
-2/2002
+1) In Kraft gesetzt auf den 1. Januar 2008.
+2) SR 814.01
+
+2/2011
 
 1
 
 814.04
 
-Planung
+Abfallbewirtschaftung - G
 
-Abfallgesetz
+2.
 
-§ 4
-1 Der Regierungsrat erarbeitet nach Anhörung der Gemeinden und der
-Anlagenbetreiber eine Abfallplanung. Diese hält den jeweiligen Stand der
-Abfallbewirtschaftung einschliesslich ihrer Mängel und Lücken fest. Sie
-legt insbesondere dar,
-1. wie die Ziele dieses Gesetzes erreicht werden sollen,
-2. welche Deponien aufgehoben oder saniert werden sollen,
-3. wie die Koordination mit der Raumplanung erfolgt.
-2 Die Planung enthält Grundsätze und Vorschläge für die Abfallbewirtschaftung, ermittelt den Bedarf an Abfallanlagen und bezeichnet mögliche
-Standorte. Sie ist periodisch veränderten Verhältnissen und dem Stand der
-Abfalltechnik anzupassen.
-3 Die Standorte der Abfallanlagen von kantonaler Bedeutung sind in den
+wie die Koordination mit der Abfallplanung der Nachbarkantone
+sowie der Raumplanung erfolgt.
+3
+Die Standorte der Abfallanlagen von kantonaler Bedeutung sind in den
 kantonalen Richtplan aufzunehmen.
 
 II. Pflichten und Aufgaben
-
-Verursacher
+Inhaber oder
+Inhaberinnen von
+Abfällen
 
 Gemeinden
 
-2
-
 § 5
-1 Der Verursacher von Abfällen ist verpflichtet, diese auf seine Kosten zu
-bewirtschaften, soweit bestimmte Aufgaben nicht den Gemeinden, dem
-Kanton oder Dritten übertragen werden.
-2 Er haftet für die Kosten einer allfälligen Ersatzvornahme durch das
-Gemeinwesen.
+1
+Der Inhaber oder die Inhaberin von Abfällen ist verpflichtet, diese auf
+eigene Kosten zu bewirtschaften, soweit das Bundesrecht oder dieses
+Gesetz keine abweichenden Vorschriften enthält.
+2
+Abfälle dürfen nur an Abfallanlagen abgegeben werden, die zur
+Entgegennahme dieser Abfälle berechtigt sind.
+3
+Abfälle dürfen insbesondere nicht ausserhalb von Abfallanlagen oder
+Sammelstellen zurückgelassen, weggeworfen, abgelagert oder verbrannt
+werden.
 § 6
-1 Die Gemeinden sind zuständig für:
-1. die Bewirtschaftung von Siedlungsabfällen sowie den Bau und den
-Betrieb der notwendigen Abfallanlagen;
-2. die Sammlung und nötigenfalls die Zwischenlagerung von Sonderabfall und weiterer problematischer Abfälle in kleinen Mengen aus
-Haushalt und Gewerbe;
-3. die Bewirtschaftung von Abfällen, deren Verursacher nicht ermittelt
-werden kann oder die Pflicht nach § 5 nicht erfüllt.
-2 Zur Erfüllung ihrer Aufgaben können sich die Gemeinden zu Zweckverbänden zusammenschliessen, privatrechtliche Körperschaften bilden
-oder Verträge mit Dritten abschliessen.
-3 Die Gemeinden erlassen ein Reglement über die Abfallbewirtschaftung.
-Das Reglement bedarf der Genehmigung durch das zuständige Departement des Regierungsrates.
+1
+Die Gemeinden sind zuständig für:
+1.
 
-2/2002
-
-Abfallgesetz
-
-§ 7
-1 Der Kanton sorgt für die Bewirtschaftung der Sonderabfälle und der
-weiteren problematischen Abfälle aus den Sammlungen oder Zwischenlagerungen der Gemeinden nach § 6 Absatz 1 Ziffer 2.
-2 Er kann diese Aufgabe oder einzelne Teilbereiche geeigneten öffentlichrechtlichen Körperschaften oder Privaten übertragen, sofern diese Gewähr
-für eine vorschriftsgemässe Durchführung bieten.
-3 Der Kanton kann sich an Abfallanlagen beteiligen oder selber solche
-errichten oder betreiben.
-
-814.04
+die Bewirtschaftung von Siedlungsabfällen sowie den Bau und den
+Betrieb der dazu erforderlichen Abfallanlagen;
+2. die Bewirtschaftung von Abfällen aus dem Unterhalt der von ihnen
+unterhaltenen Strassen und Wege sowie aus ihren Abwasserreinigungsanlagen;
+3. die Sammlung und Zwischenlagerung von Sonderabfällen in kleinen
+Mengen aus Haushalt und Gewerbe;
+4. die Bewirtschaftung von Abfällen, deren Inhaber oder Inhaberin nicht
+ermittelt werden kann oder die Pflicht nach § 5 nicht erfüllt. Für die
+Kosten der Bewirtschaftung bleibt der Rückgriff auf die Pflichtigen
+vorbehalten.
+2
+Die Gemeinden erlassen ein Reglement über die Abfallbewirtschaftung,
+welches der Genehmigung durch das zuständige Departement des Regierungsrates bedarf.
 
 Kanton
 
+2
+
+§ 7
+1
+Der Kanton ist zuständig für:
+1. die Bewirtschaftung der Sonderabfälle aus den Sammlungen oder
+Zwischenlagerungen der Gemeinden nach § 6 Absatz 1 Ziffer 3;
+
+2/2011
+
+Abfallbewirtschaftung - G
+
+814.04
+
+2.
+
+die Bewirtschaftung von Abfällen aus dem Unterhalt der von ihm
+unterhaltenen Strassen und Wege.
+2
+Er kann diese Aufgaben oder einzelne Teilbereiche geeigneten Organisationen des öffentlichen oder privaten Rechts übertragen, sofern
+diese Gewähr für eine vorschriftsgemässe Ausführung bieten.
+3
+Er kann sich an Abfallanlagen beteiligen oder selber solche errichten
+oder betreiben.
+
 III. Abfallanlagen
 § 8
-1 Die Errichtung von Abfallanlagen bedarf einer Bewilligung des Kantons.
-Der Regierungsrat kann einzelne Arten von Abfallanlagen von der
-Bewilligungspflicht ausnehmen.
-2 Die Bewilligung wird erteilt, sofern die Anlage der Planung nach § 4
+1
+Die Errichtung von Abfallanlagen bedarf einer Bewilligung des Kantons.
+Der Regierungsrat kann einzelne Arten von Abfallanlagen von der Bewilligungspflicht ausnehmen.
+2
+Die Bewilligung wird erteilt, sofern die Anlage der Planung nach § 4
 dieses Gesetzes nicht zuwiderläuft und in technischer sowie betrieblicher
-Hinsicht Gewähr für vorschriftsgemässe Abfallbewirtschaftung bietet.
-3 Die Bewilligung kann mit Auflagen oder Bedingungen verknüpft werden, insbesondere mit dem Nachweis genügender Deckung für allfällige
-von der Anlage oder deren Betrieb ausgehende Schäden.
+Hinsicht Gewähr für eine vorschriftsgemässe Abfallbewirtschaftung
+bietet.
 § 9
-1 Der Regierungsrat bezeichnet jene Abfallanlagen, die zusätzlich einer
-Betriebsbewilligung bedürfen.
-2 In der Betriebsbewilligung werden die zulässigen Abfälle und deren Behandlung, die Eingangs- und die Betriebskontrolle sowie das Pflichtenheft
-und die Ausbildung des Personals geregelt.
-3 Die Betriebsbewilligung ist befristet. Bei erneuter Erteilung kann
-verlangt werden, dass die Anlage innert angemessener Frist dem Stand der
+Der Regierungsrat bezeichnet jene Abfallanlagen, für deren Betrieb eine
+Bewilligung des Kantons erforderlich ist.
+2
+In der Bewilligung werden soweit erforderlich die zulässigen Abfälle
+und deren Behandlung, die Eingangs- und Betriebskontrolle sowie das
+Pflichtenheft und die Ausbildung des Personals geregelt.
+3
+Die Betriebsbewilligung ist befristet. Bei erneuter Erteilung kann verlangt werden, dass die Anlage innert angemessener Frist dem Stand der
 Technik angepasst wird, sofern dadurch die Umweltbelastung reduziert
 wird und die Anpassung wirtschaftlich tragbar ist.
-§ 10
-Der Regierungsrat kann für öffentliche oder private Abfallanlagen
-Einzugsgebiete festlegen. Die Gemeinden und die Betreiber von Abfallanlagen sind anzuhören.
+1
 
-2/2002
+§ 10
+Die Bewilligungen nach den §§ 8 und 9 können mit Auflagen oder Bedingungen verknüpft werden. Insbesondere können Sicherheitsleistungen
+verlangt werden zur Deckung der Kosten
+1. allfälliger von der Anlage oder deren Betrieb ausgehender Schäden,
+2. für die Nachsorge oder
+3. die Wiederherstellung des ursprünglichen Zustandes.
+
+2/2011
 
 Errichtungsbewilligung
 
 Betriebsbewilligung
 
-Einzugsgebiete
+Auflagen,
+Bedingungen
 
 3
 
 814.04
 
+Abfallbewirtschaftung - G
+
+Einzugsgebiete
+
+§ 11
+Der Regierungsrat legt die nach Bundesrecht erforderlichen Einzugsgebiete für Abfallanlagen fest.
+
 Annahmepflicht
 
 Abgabepflicht
 
-Zuweisung
-im Einzelfall
-
-Abfallgesetz
-
-§ 11
-1 Innerhalb festgelegter Einzugsgebiete sind die Betreiber verpflichtet,
-jene Abfälle anzunehmen, für welche die Anlage bewilligt wurde.
-2 Aus triftigen Gründen, namentlich wenn eine vorschriftsgemässe Bewirtschaftung sonst nicht möglich ist, kann der Kanton die Betreiber
-verpflichten, auch geeignete Abfälle anzunehmen, die nicht aus ihrem
-Einzugsgebiet stammen.
 § 12
-1 Abfälle dürfen nur an Abfallanlagen abgegeben werden, in denen sie
-vorschriftsgemäss bewirtschaftet werden können.
-2 Innerhalb eines Einzugsgebietes sind die Inhaber von Abfällen verpflichtet, diese an die entsprechenden Sammeldienste oder an die für die
-geeignete Abfallbewirtschaftung bestimmte Anlage abzugeben.
-3 Soweit
-ein Gesuchsteller nachweist, dass die vorschriftsgemässe
-Bewirtschaftung der entsprechenden Abfälle gewährleistet ist, kann der
-Kanton nach Anhörung des Anlagebetreibers Ausnahmen von Absatz 2
-bewilligen.
+Innerhalb festgelegter Einzugsgebiete sind die Betreiber oder Betreiberinnen verpflichtet, jene Abfälle anzunehmen, für welche das Einzugsgebiet festgelegt wurde.
+2
+Aus triftigen Gründen, namentlich wenn eine vorschriftsgemässe Bewirtschaftung sonst nicht möglich ist, kann der Kanton die Betreiber oder
+Betreiberinnen verpflichten, auch geeignete Abfälle anzunehmen, die
+nicht aus ihrem Einzugsgebiet stammen.
+1
+
 § 13
-In besonderen Fällen oder wo keine Einzugsgebiete festgelegt sind, kann
-der Kanton die Inhaber von Abfällen im Einzelfall verpflichten, ihre
-Abfälle bestimmten Anlagen zuzuführen.
+1
+Innerhalb eines Einzugsgebietes sind die Inhaber und Inhaberinnen von
+Abfällen verpflichtet, diese an die entsprechenden Sammeldienste oder an
+die für die geeignete Abfallbewirtschaftung bestimmte Anlage abzugeben.
+2
+Soweit ein Gesuchsteller oder eine Gesuchstellerin nachweist, dass die
+vorschriftsgemässe Bewirtschaftung der entsprechenden Abfälle gewährleistet ist, kann der Kanton nach Anhörung der Anlagebetreiberin
+oder des Anlagebetreibers Ausnahmen von Absatz 1 bewilligen.
 
-IV. Altlasten
-
+IV. Belastete Standorte
 Kataster
 
-Bewilligung
-für Eingriffe
+Publikation,
+Anmerkung im
+Grundbuch
 
 4
 
 § 14
-1 Der Kanton führt einen öffentlichen Kataster über nachgewiesene oder
-mögliche Altlasten.
-2 Die Aufnahme eines Grundstückes in den Kataster ist unter Hinweis auf
-die Bewilligungspflicht für Eingriffe gemäss § 15 dem Eigentümer
-schriftlich mitzuteilen und in der Gemeinde öffentlich bekanntzumachen.
-3 Die Aufnahme von Grundstücken in den Kataster ist im Grundbuch
-anzumerken.
+Der Kanton führt den öffentlichen Kataster der mit Schadstoffen oder
+Abfällen belasteten Standorte gemäss Bundesrecht.
 § 15
-1 Eingriffe in Grundstücke, die im Altlastenkataster aufgeführt sind,
-bedürfen einer Bewilligung des Kantons. Diese wird erteilt, wenn der
-Gesuchsteller nachweist, dass durch den Eingriff die von der Altlast
-ausgehende Umweltgefährdung nicht erhöht und eine mögliche Sanierung
-nicht erschwert wird.
-2/2002
+1
+Die Aufnahme eines Grundstücks in den Kataster ist unter Hinweis auf
+die Bewilligungspflicht nach § 16 dem Eigentümer oder der Eigentümerin
+schriftlich mitzuteilen und in der Gemeinde öffentlich bekannt zu machen.
+Es werden in der Regel keine Verfahrensgebühren erhoben.
+2
+Die Aufnahme von Grundstücken in den Kataster ist im Grundbuch anzumerken. Die Anmerkung ist kostenlos.
 
-Abfallgesetz
+2/2011
+
+Abfallbewirtschaftung - G
+
+§ 16
+1
+Eingriffe in Grundstücke oder die Aufteilung von Grundstücken, die im
+Kataster aufgeführt sind, bedürfen einer Bewilligung des Kantons.
+2
+Die Bewilligung für Eingriffe wird erteilt, wenn der Gesuchsteller oder
+die Gesuchstellerin nachweist, dass sich durch den Eingriff die vom
+Standort ausgehende Umweltgefährdung nicht erhöht, eine mögliche Sanierung nicht erschwert wird und der Eingriff verhältnismässig ist. Vom
+Bewilligungsnehmer oder von der Bewilligungsnehmerin kann eine
+Sicherheitsleistung für die Deckung allfälliger durch den Eingriff verursachter Schäden verlangt werden.
+3
+Erhalten Behörden oder Amtsstellen Kenntnis von bevorstehenden oder
+erfolgten Eingriffen, benachrichtigen sie unverzüglich die zuständige
+Stelle des Kantons.
+4
+Die Aufteilung von Grundstücken wird bewilligt, wenn
+1. die Sanierbarkeit des Standortes nicht erschwert wird und
+2. eine von der Bewilligungsbehörde vorgängig verlangte Sicherheit für
+die Kosten einer allfälligen Sanierung geleistet wurde.
+5
+Die Bewilligungspflicht wird vorläufig rechtswirksam mit der Publikation gemäss § 15 Absatz 1.
+§ 17
+Grundeigentümer oder Grundeigentümerinnen, andere dinglich Berechtigte sowie Besitzer oder Besitzerinnen haben Kontroll- oder Sanierungsmassnahmen zu dulden. Kanton oder Gemeinde haben sie vorgängig zu informieren.
 
 814.04
 
-Erhalten Behörden oder Amtsstellen Kenntnis von bevorstehenden oder
-erfolgten Eingriffen, benachrichtigen sie unverzüglich das zuständige
-Departement.
-3 Das Eingriffsverbot wird vorläufig rechtswirksam mit der Publikation
-gemäss § 14 Absatz 2.
-2
-
-§ 16
-1 Ist eine Altlast nachgewiesen und sind zum Schutz von Mensch und
-Umwelt Massnahmen angezeigt, hat der Verursacher aufgrund von Untersuchungen Sanierungsvorschläge zu unterbreiten. Der Kanton ordnet die
-notwendigen Massnahmen zur Sanierung, insbesondere durch Beseitigung
-oder Sicherung der Altlasten, an.
-2 In dringenden Fällen kann der Kanton notwendige Massnahmen gemäss
-Absatz 1 direkt anordnen.
-3 Als Verursacher einer Altlast gilt, wer durch Tun oder pflichtwidriges
-Unterlassen zu ihrer Entstehung oder Vergrösserung beigetragen oder
-daraus Vorteile erzielt hat.
-§ 17
-Grundeigentümer und andere dinglich Berechtigte haben Kontroll- oder
-Sanierungsmassnahmen zu dulden. Kanton oder Gemeinde haben sie
-vorgängig zu informieren.
-
-Sanierung
+Bewilligungspflicht für
+Eingriffe und
+Abparzellierungen
 
 Duldungspflicht
 
 V. Besondere Bestimmungen
 § 18
-1 Der Regierungsrat bezeichnet die Abfälle, die der Bewirtschaftung getrennt zu übergeben sind. Er kann über ihre Bewirtschaftung besondere
-Vorschriften erlassen.
-2 Die Gemeinden können weitergehende Vorschriften erlassen.
-§ 19
-1 Der Kanton kann die Betreiber von öffentlichen oder privaten Abfallanlagen verpflichten, für einen Bahntransport zu sorgen und jene Anlagen
-zu erstellen und zu betreiben, die für die Anlieferung geeigneter Abfälle
-mit der Bahn erforderlich sind.
-2 Zum Ausgleich der Transportkosten sind die Mehrkosten über die Tarife
+1
+Der Kanton kann die Betreiber oder Betreiberinnen von öffentlichen
+oder privaten Abfallanlagen verpflichten, für einen Bahntransport zu
+sorgen und jene Anlagen zu erstellen und zu betreiben, die für die Anlieferung geeigneter Abfälle mit der Bahn erforderlich sind.
+2
+Zum Ausgleich der Transportkosten sind die Mehrkosten über die Tarife
 auf alle Anlieferer abzuwälzen.
+3
+Der Kanton kann die Inhaber oder Inhaberinnen von Abfällen verpflichten, bestimmte Abfälle mit der Bahn den entsprechenden Anlagen
+zuzuführen, sofern die nötigen technischen Einrichtungen zur Verfügung
+stehen.
 
-2/2002
-
-Trennung
-der Abfälle
+2/2011
 
 Bahntransport
 
@@ -257,141 +288,126 @@ Bahntransport
 
 814.04
 
-Abfallgesetz
+Abfallbewirtschaftung - G
 
-Der Kanton kann die Inhaber von Abfällen verpflichten, bestimmte
-Abfälle mit der Bahn den entsprechenden Anlagen zuzuführen, sofern die
-nötigen technischen Einrichtungen zur Verfügung stehen.
-4 Der Aufwand für die Massnahmen gemäss den Absätzen 1 und 3 soll in
+4
+Der Aufwand für die Massnahmen gemäss den Absätzen 1 und 3 soll in
 einem angemessenen Verhältnis zum erzielbaren Nutzen stehen.
-3
+
+Bewirtschaftungsvorschriften
 
 Verbrennungsverbot
 
+§ 19
+1
+Der Regierungsrat kann Abfälle bezeichnen, die getrennt der Bewirtschaftung zu übergeben sind. Er kann besondere Vorschriften über
+ihre Bewirtschaftung erlassen.
+2
+In besonderen Fällen kann der Kanton einzelne Inhaber oder Inhaberinnen von Abfällen verpflichten, ihre Abfälle in bestimmter Weise zu
+bewirtschaften oder bestimmten Anlagen zuzuführen.
 § 20
-1 Das Verbrennen von Abfällen im Freien oder in ungeeigneten Feuerungsanlagen sowie das Abbrennen von Gebäuden oder Gebäudeteilen
-sind verboten. In Einzelfällen kann der Kanton Ausnahmen bewilligen,
-insbesondere zu Übungszwecken für Feuerwehr, Polizei, Zivilschutz oder
-Armee.
-2 Das Verbrennen von pflanzlichen Abfällen aus Garten, Feld oder Forst
-ist zulässig, sofern keine übermässigen Immissionen entstehen.
+1
+Das Abbrennen von Gebäuden oder Gebäudeteilen ist verboten. In Einzelfällen kann der Kanton Ausnahmen bewilligen, insbesondere zu
+Übungszwecken für Feuerwehr, Polizei, Zivilschutz oder Armee.
+2
+Das Verbrennen von trockenen natürlichen Wald-, Feld- und Gartenabfällen im Freien ist unter Vorbehalt von Absatz 3 zulässig, wenn nur
+wenig Rauch entsteht.
+3
+Das Departement kann für bestimmte Gebiete das Verbrennen im Freien
+einschränken oder verbieten, wenn übermässige Immissionen auftreten
+oder zu erwarten sind. Solche Anordnungen werden mit der Publikation
+im Amtsblatt vorläufig rechtswirksam.
 
 VI. Finanzierung
-
 Gemeinden
-
-Bemessung,
-Verursacherprinzip,
-Kostendeckungsprinzip
-
-Ausnahmen
-
-6
-
-§ 21
-Zur Erfüllung ihrer Aufgaben nach § 6 erheben die Gemeinden Gebühren.
-§ 22
-1 Über die Art der Erhebung und die Höhe der Gebühren erlassen die
-Gemeinden ein Reglement. Dieses bedarf der Genehmigung durch das
-Departement.
-2 Die Art der Erhebung soll die Weiterverrechnung der Kosten nach dem
-Verursacherprinzip ermöglichen.
-3 Die Gebühren sollen die Kosten der Bewirtschaftung decken. Dazu
-gehören auch Verzinsung und Abschreibung des Anlagekapitals, angemessene Rückstellungen für den Störfall und die Nachsorge sowie
-Aufwendungen für Massnahmen gemäss § 2 Absatz 2.
-§ 23
-1 Die Gemeinden können durch das Reglement für einzelne Dienstleistungen vom Verursacher- oder Kostendeckungsprinzip abweichen
-oder auf die Erhebung von Gebühren verzichten, soweit
-1. dadurch eine sinnvolle Wiederverwendung oder Verwertung der
-Abfälle gefördert werden kann oder
-2. die Weiterverrechnung der Kosten unverhältnismässig wäre.
-
-2/2002
-
-Abfallgesetz
-
-814.04
-
-2 Die Kosten der Gemeinden für die Erfüllung ihrer Aufgabe nach § 6
-Absatz 1 Ziffer 2 sowie die Beiträge nach § 24 können durch Pauschalgebühr finanziert oder aus allgemeinen Mitteln beglichen werden.
-
-§ 24
-1 Die Kosten aus der Erfüllung seiner Aufgaben gemäss § 7 Absätze 1 und
-2 deckt der Kanton durch Beiträge der Gemeinden. Die Beiträge werden
-nach Massgabe der Einwohnerzahl berechnet. Der Regierungsrat regelt
-die Art der Erhebung.
-2 Errichtet oder betreibt der Kanton Anlagen nach § 7 Absatz 3, erhebt er
-kostendeckende Gebühren.
-§ 25
-Private Betreiber bewilligter Abfallanlagen können den Aufwand, der für
-eine wirtschaftliche Betriebsführung erforderlich ist, den Anlieferern in
-Rechnung stellen. Die Tarife bedürfen der Genehmigung durch den
-Regierungsrat.
-§ 26
-1 Wer Abklärungen, Massnahmen, Kontrollen oder Überwachungen zur
-Vermeidung, Eindämmung oder Behebung von Umweltschäden verursacht, trägt die Kosten. Wer im Sinne von § 16 Absatz 3 dieses Gesetzes
-als Verursacher einer Altlast nur deshalb gilt, weil er einen Vorteil erzielt
-hat, ist nur bis zur Höhe des erzielten Vorteils kostenpflichtig.
-2 Mitverursacher können nach ihren Anteilen, Interessierte entsprechend
-ihrem Interesse zur Kostentragung verpflichtet werden.
-3 Bei mehreren Beteiligten kann die Kostentragung vertraglich geregelt
-werden.
-§ 27
-1 Kann der Verursacher einer Altlast nicht ermittelt werden oder ist er
-zahlungsunfähig, werden die Kosten vom Kanton getragen. Die betroffenen Gemeinden haben sich nach Massgabe ihrer Finanzkraft mit 20 bis 60
-Prozent zu beteiligen. Der Regierungsrat legt den Kostenanteil der
-Gemeinden im Einzelfall fest. In Härtefällen kann der Mindestansatz
-unterschritten oder bei Mitverschulden der Gemeinde der Höchstansatz
-überschritten werden.
-2 Der Rückgriff auf die Pflichtigen gemäss § 26 bleibt vorbehalten.
-
-2/2002
 
 Kanton
 
-Private Betreiber
+§ 21
+1
+Zur Erfüllung ihrer Aufgaben nach diesem Gesetz erheben die
+Gemeinden Gebühren nach den Grundsätzen von Artikel 32a USG 1).
+2
+Sie erlassen ein Gebührenreglement, das der Genehmigung des Departementes bedarf. Die Kompetenz zur Festlegung der Tarife für wiederkehrende Gebühren kann an die Gemeindebehörde delegiert werden.
+§ 22
+1
+Die Kosten für die Beseitigung der Sonderabfälle aus den Sammlungen
+der Gemeinden gemäss § 7 Absätze 1 und 2 deckt der Kanton durch
+Beiträge der Gemeinden. Die Beiträge werden nach Massgabe der
+Einwohnerzahl berechnet. Der Regierungsrat regelt die Art der Erhebung.
+1) SR 814.01
 
-Kostentragung
-durch
-Verursacher
+6
 
+2/2011
+
+Abfallbewirtschaftung - G
+
+814.04
+
+Errichtet oder betreibt der Kanton Anlagen nach § 7 Absatz 3, erhebt er
+Gebühren nach den Grundsätzen von Artikel 32a USG 1).
+2
+
+§ 23
+1
+Legt der Kanton für Abfallanlagen, die von Privaten betrieben werden,
+Einzugsgebiete fest, bedürfen die entsprechenden Tarife der Genehmigung des Departementes.
+2
+Die Tarife werden genehmigt, wenn sie den für eine wirtschaftliche
+Betriebsführung erforderlichen Aufwand decken und verhältnismässig
+sind.
+§ 24
+1
+Kann der Verursacher oder die Verursacherin nach Artikel 32d USG 1)
+nicht ermittelt werden, ist er oder sie zahlungsunfähig oder auf Grund
+gesetzlicher Bestimmungen von der Kostentragung befreit, werden die
+Kosten unter Vorbehalt von Absatz 2 vom Kanton getragen.
+2
+Die betroffenen Gemeinden haben sich mit 50 Prozent zu beteiligen. In
+Härtefällen kann der Regierungsrat den Gemeindeanteil reduzieren.
+3
+Der Rückgriff auf den Verursacher oder die Verursacherin bleibt vorbehalten.
+§ 25
+1
+Für Abfallanlagen kann der Kanton die für die Gewährung von
+Bundesbeiträgen erforderlichen Mindestbeiträge an die Projektierung und
+die Erstellung der Anlagen oder Einrichtungen leisten.
+2
+Bei schwierigen Verhältnissen sowie für die Sanierung von belasteten
+Standorten kann der Kanton unabhängig von Leistungen des Bundes
+Beiträge oder Darlehen gewähren oder Bürgschaften übernehmen.
+3
+Beiträge können mit Bedingungen oder Auflagen verbunden werden.
+§ 26
+Der Kanton kann sich an der Finanzierung von Untersuchungen auf dem
+Gebiet der Abfallbewirtschaftung oder von Anlagen zur Erprobung neuer
+Verfahren der Abfalltechnik beteiligen. Er kann eigene Forschungsprojekte in Auftrag geben.
+
+Private
+
+Subsidiäre
 Kostentragung
-durch den Kanton
+
+Beiträge,
+Darlehen und
+Bürgschaften des
+Kantons
+
+Forschungs- oder
+Entwicklungsbeiträge
+
+1) SR 814.01
+
+2/2011
 
 7
 
 814.04
 
-Beiträge,
-Darlehen und
-Bürgschaften
-des Kantons
-
-Forschungs- oder
-Entwicklungsbeiträge
-
-Abfallgesetz
-
-§ 28
-1 Für bewilligte Abfallanlagen kann der Kanton die für die Gewährung
-von Bundesbeiträgen erforderlichen Mindestbeiträge an die Projektierung
-und die Erstellung von Anlagen oder Einrichtungen leisten.
-2 Bei schwierigen Verhältnissen sowie für die Sanierung von Altlasten
-können unabhängig von Leistungen des Bundes Beiträge oder Darlehen
-gewährt oder Bürgschaften übernommen werden.
-3 Soweit die Kosten für die Erfüllung der Aufgabe nach § 6 Absatz 1
-Ziffer 3 im Einzelfall die finanziellen Möglichkeiten einer Gemeinde
-übersteigen, gewährt der Kanton zinslose Darlehen. In Härtefällen leistet
-der Kanton Beiträge. Leistungen des Verursachers stehen dem Kanton bis
-zur Höhe seiner Beiträge zu.
-4 Beiträge können mit Bedingungen oder Auflagen verbunden werden.
-§ 29
-Der Kanton kann sich an der Finanzierung von Untersuchungen auf dem
-Gebiet der Abfallbewirtschaftung oder von Anlagen zur Erprobung neuer
-Verfahren der Abfalltechnik beteiligen. Er kann eigene Forschungsprojekte in Auftrag geben.
+Abfallbewirtschaftung - G
 
 VII. Vollzug
-
 Oberaufsicht
 
 Aufsicht
@@ -399,85 +415,93 @@ Aufsicht
 Säumnis der
 Gemeinden
 
-8
-
-§ 30
-Der Kanton führt die Oberaufsicht über die Abfallbewirtschaftung. Er
-überwacht Bau und Betrieb von Abfallanlagen, die einer Bewilligung
-nach § 8 bedürfen.
-§ 31
+§ 27
+1
+Der Kanton führt die Oberaufsicht über die Abfallbewirtschaftung.
+2
+Er überwacht Bau und Betrieb von Abfallanlagen, die einer Bewilligung
+nach den §§ 8 oder 9 bedürfen.
+3
+Der Kanton kann die Aufgabe gemäss Absatz 2 geeigneten Organisationen des öffentlichen oder privaten Rechts übertragen.
+§ 28
 Die Gemeinden führen die unmittelbare Aufsicht über die Abfallbewirtschaftung in ihrem Gebiet, soweit das kantonale Recht bestimmte
 Aufgaben nicht anderen Stellen überträgt. Sie treffen die erforderlichen
 Massnahmen.
-§ 32
-1 Vernachlässigen Gemeinden ihre Pflichten und werden dadurch öffentliche Interessen gefährdet, trifft der Regierungsrat nach erfolgloser
+§ 29
+1
+Vernachlässigen Gemeinden ihre Pflichten und werden dadurch
+öffentliche Interessen gefährdet, trifft der Regierungsrat nach erfolgloser
 Mahnung die erforderlichen Massnahmen. Ordnet er die Ersatzvornahme
 an, haften die säumigen Gemeinden für die Kosten.
-
-2/2002
-
-Abfallgesetz
-
-814.04
-
-In dringenden Fällen kann der Regierungsrat die notwendigen Massnahmen sogleich anordnen.
-3 Ordnet der Regierungsrat den Bau oder den Betrieb von Abfallanlagen
-an, regelt er auch die Kostentragung.
 2
+In dringenden Fällen kann der Regierungsrat die notwendigen Massnahmen sogleich anordnen.
+3
+Ordnet der Regierungsrat den Bau oder den Betrieb von Abfallanlagen
+an, regelt er auch die Kostentragung.
 
-VIII. Übergangs- und Schlussbestimmungen
-§ 33
-1 Wer vorsätzlich oder fahrlässig
-1. seine Pflichten nach den §§ 5, 11 oder 12 Absätze 1 oder 2 verletzt,
-2. ohne Bewilligung bewilligungspflichtige Abfallanlagen erstellt oder
-betreibt,
-3. ohne Bewilligung Eingriffe in Grundstücke, die im Altlastenkataster
-aufgeführt sind, vornimmt,
-4. ohne Bewilligung Gebäude oder Gebäudeteile abbrennt oder Abfälle
-im Freien oder in ungeeigneten Feuerungsanlagen verbrennt,
-5. Vorschriften des Regierungsrates oder der Gemeinden über die
-getrennte Abgabe und Bewirtschaftung von Abfällen verletzt,
-wird mit Haft oder Busse bis 50 000 Franken, bei Gewinnsucht mit Busse
-in unbeschränkter Höhe bestraft.
-1)2 § 104 des Planungs- und Baugesetzes 2) ist anwendbar.
-§ 34
-Die Betreiber bestehender, bisher nicht bewilligungspflichtiger Abfallanlagen haben auf Aufforderung durch den Kanton eine Bewilligung nach
-§ 9 einzuholen.
-§ 35
-Die Gemeinden erlassen innert zwei Jahren nach Inkrafttreten dieses
-Gesetzes die zum Vollzug notwendigen Vorschriften. Bestehende Vorschriften sind innert dieser Frist anzupassen.
-
+VIII. Straf- und Schlussbestimmungen
 Strafbestimmung
 
-Nachträgliche
-Betriebsbewilligung
+§ 30
+1
+Mit Busse bis 50 000 Franken wird bestraft, wer vorsätzlich oder
+fahrlässig
+1.
+2.
+3.
 
-Erlasse der
-Gemeinden
+8
 
-1) Fassung gemäss G betreffend die Umsetzung des Projektes Brevi vom 21. No-
+seine Pflichten nach § 5 verletzt, insbesondere Abfälle ausserhalb von
+Abfallanlagen oder Sammelstellen zurücklässt, wegwirft, ablagert
+oder verbrennt,
+durch das Verbrennen von Wald-, Feld- und Gartenabfällen im Sinne
+von § 20 Absatz 2 zu viel Rauch verursacht oder Anordnungen des
+Departementes nach § 20 Absatz 3 zuwiderhandelt,
+ohne Bewilligung bewilligungspflichtige Abfallanlagen erstellt oder
+betreibt,
 
-vember 2001, in Kraft gesetzt auf den 1. April 2002.
-2) 700
+2/2011
 
-2/2002
-
-9
+Abfallbewirtschaftung - G
 
 814.04
 
-Abfallgesetz
+4.
+5.
 
-§§ 36 – 37 1)
+seine Pflichten nach den §§ 12 Absatz 1 oder 13 Absatz 1 verletzt,
+ohne Bewilligung nach § 16 Eingriffe in Grundstücke, die im Kataster der mit Abfällen belasteten Standorte aufgeführt sind, vornimmt,
+6. Vorschriften des Regierungsrates über die getrennte Abgabe und
+Bewirtschaftung von Abfällen verletzt,
+7. ohne Bewilligung Gebäude oder Gebäudeteile abbrennt.
+2
+Handelt der Täter aus Gewinnsucht, ist die urteilende Behörde nicht an
+den Höchstbetrag der Busse gemäss Absatz 1 gebunden.
+3
+Für geringfügige Übertretungen gemäss Absatz 1 Ziffern 1 und 2 kann
+der Regierungsrat Ordnungsbussen zwischen 50 und 300 Franken festlegen. Die §§ 193 und 194 des Gesetzes über die Strafrechtspflege 1) sind
+anwendbar.
+4
+§ 104 des Planungs- und Baugesetzes 2) ist anwendbar.
+§ 31 3)
+§ 32
+Das Gesetz über die Abfallbewirtschaftung vom 10. Februar 1993 wird
+aufgehoben.
+§ 33
+Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden
+Zeitpunkt in Kraft.
+
+Aufhebung
+bisherigen
+Rechtes
 
 Inkrafttreten
 
-§ 38
-Dieses Gesetz tritt nach Genehmigung durch den Bundesrat auf einen vom
-Regierungsrat zu bestimmenden Zeitpunkt in Kraft.
+1) vom 30. Juni 1970 / 5. November 1991; aufgehoben; jetzt § 51 ZSRG, 271.1.
+2) 700
+3) Änderung bisherigen Rechtes, ABl. 2007, Seite 1482.
 
-1) Änderung und Aufhebung bisherigen Rechtes, ABl. 1993, Seiten 278 und 279.
+2/2011
 
-10
-
-2/2002
+9
