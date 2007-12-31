@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "212.511"
 title: "Verordnung des Obergerichts über die Organisation und Geschäftsführung der Obergerichtskanzlei"
 lang: "de"
-version: "2006-01-01"
-source: "https://zh.odat.ch/cc/212.511-051.html"
+version: "2008-01-01"
+source: "https://zh.odat.ch/cc/212.511-059.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23219"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -26,14 +26,14 @@ Die Organisation der Obergerichtskanzlei im Rahmen dieser Verordnung und die Auf
 
 ###### § 3 Generalsekretariat
 
-Das Generalsekretariat behandelt alle Geschäfte, die nicht in den Bereich der Kanzlei einer Kammer, eines angegliederten Gerichts oder einer Kommission gehören.
+<sup>1</sup> Das Generalsekretariat behandelt alle Geschäfte, die nicht in den Bereich der Kanzlei einer Kammer, eines angegliederten Gerichts oder einer Kommission gehören.
 
-Der Generalsekretär oder die Generalsekretärin führt das Generalsekretariat und ist gleichzeitig Hausvorstand.
+<sup>2</sup> Der Generalsekretär oder die Generalsekretärin führt das Generalsekretariat und ist gleichzeitig Hausvorstand.
 
-Er oder sie wird unterstützt und vertreten:
+<sup>3</sup> Er oder sie wird unterstützt und vertreten:[^2]
 
 - durch den Stellvertreter oder die Stellvertreterin in allen Funktionen,
-- durch die Chefs oder die Chefinnen der Abteilungen Informatik, Logistik, Personal und Organisation, Rechnungswesen und Zentrale Dienste.
+- durch die Chefs oder die Chefinnen der Abteilungen Informatik, Logistik, Finanzen und Controlling sowie Zentrale Dienste.
 
 ###### § 4 Gerichtsvorstände
 
@@ -47,11 +47,11 @@ In den Kanzleien der angegliederten Gerichte amten deren Gerichtsschreiber oder 
 
 ###### § 6 Unterzeichnung
 
-Verordnungen, Beschlüsse und Verfügungen allgemeiner Natur, welche öffentlich bekannt gemacht werden, sowie Kreisschreiben und Verträge werden vom Präsidenten oder der Präsidentin und dem oder der das Protokoll führenden juristischen Angestellten unterzeichnet.
+<sup>1</sup> Verordnungen, Beschlüsse und Verfügungen allgemeiner Natur, welche öffentlich bekannt gemacht werden, sowie Kreisschreiben und Verträge werden vom Präsidenten oder der Präsidentin und dem oder der das Protokoll führenden juristischen Angestellten unterzeichnet.
 
-Schreiben an übergeordnete und an gleichgestellte Behörden werden vom Präsidenten oder von diesem und dem oder der das Protokoll führenden juristischen Angestellten unterzeichnet.
+<sup>2</sup> Schreiben an übergeordnete und an gleichgestellte Behörden werden vom Präsidenten oder von diesem und dem oder der das Protokoll führenden juristischen Angestellten unterzeichnet.
 
-Für Schreiben an andere Behörden und an Private bedarf es nur der Unterschrift des oder der juristischen Angestellten. Der Gerichtsvorstand kann die Unterzeichnung durch nichtjuristische Angestellte gestatten.
+<sup>3</sup> Für Schreiben an andere Behörden und an Private bedarf es nur der Unterschrift des oder der juristischen Angestellten. Der Gerichtsvorstand kann die Unterzeichnung durch nichtjuristische Angestellte gestatten.
 
 ###### § 7 Protokolle
 
@@ -75,8 +75,9 @@ Die Visumsberechtigung und die Visumspflicht bestimmen sich nach dem Reglement d
 
 # III. Schlussbestimmung
 
-Diese Verordnung tritt gleichzeitig mit der Verordnung über die Organisation des Obergerichts vom 22. Juni 2005[^2] in Kraft[^3]. Sie ersetzt die Verordnung über die Organisation und Geschäftsführung der Obergerichtskanzlei vom 8. Dezember 1999.
+Diese Verordnung tritt gleichzeitig mit der Verordnung über die Organisation des Obergerichts vom 22. Juni 2005[^3] in Kraft[^4]. Sie ersetzt die Verordnung über die Organisation und Geschäftsführung der Obergerichtskanzlei vom 8. Dezember 1999.
 
 [^1]: OS 60, 542.
-[^2]: 212.51.
-[^3]: In Kraft seit 1. Januar 2006 (OS 60, 541).
+[^2]: Fassung gemäss B des Obergerichts vom 17. Oktober 2007 (OS 62, 540). In Kraft seit 1. Januar 2008.
+[^3]: LS 212.51.
+[^4]: In Kraft seit 1. Januar 2006 (OS 60, 541).
