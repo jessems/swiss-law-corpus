@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "834"
 title: "Vollziehungsverordnung zum Bundesgesetz über den Verkehr mit Giften"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/58738/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/58739/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11105"
 format: "pdf"
 ---
@@ -39,49 +39,43 @@ Dienststelle Wirtschaft und Arbeit 5 in Zusammenarbeit mit dem Kantonsapotheker 
 
 Allgemeine Bewilligungen, Giftbücher, Giftscheine
 
-Der Kantonsapotheker erteilt die allgemeinen Bewilligungen zum Verkehr mit Giften (Bewilligungen A–D)
-und die Sonderbewilligungen zur Schädlingsbekämpfung mit hochgiftigen Gasen oder Nebeln. Er stellt die
-Giftbücher und die Giftscheine aus.
-1
+1 Der Kantonsapotheker erteilt die allgemeinen Bewilligungen zum Verkehr mit Giften (Bewilligungen A–
 
-Giftscheine für Gifte der Klasse 2 im Sinne der Bundesgesetzgebung können auch vom zuständigen
-Mitglied des Gemeinderates oder von einer von diesem bezeichneten Amtsstelle der Gemeinde ausgestellt
-werden. 6
-2
+D) und die Sonderbewilligungen zur Schädlingsbekämpfung mit hochgiftigen Gasen oder Nebeln. Er stellt
+die Giftbücher und die Giftscheine aus.
 
-Der Kantonsapotheker kann sich vorbehalten, Giftscheine für bestimmte Gifte der Klasse 2 ausschliesslich
+2 Giftscheine für Gifte der Klasse 2 im Sinne der Bundesgesetzgebung können auch von der Gemeinde
+
+ausgestellt werden. 6
+
+3 Der Kantonsapotheker kann sich vorbehalten, Giftscheine für bestimmte Gifte der Klasse 2 ausschliesslich
+
 selbst auszustellen.
-3
 
 II. Schutzmassnahmen
 §4
-1
 
 Unschädlichmachung
 
-Die Unschädlichmachung von Giften obliegt grundsätzlich dem Besitzer.
+1 Die Unschädlichmachung von Giften obliegt grundsätzlich dem Besitzer.
 
-2
+2 Im Kleinverkauf bezogene Gifte sind dem Abgeber zurückzugeben.
 
-Im Kleinverkauf bezogene Gifte sind dem Abgeber zurückzugeben.
+3 Der Kantonsapotheker bezeichnet Annahmestellen für Gifte, zu deren Unschädlichmachung der Besitzer
 
-Der Kantonsapotheker bezeichnet Annahmestellen für Gifte, zu deren Unschädlichmachung der Besitzer
 nicht imstande ist, und sorgt in Zusammenarbeit mit der Dienststelle Umwelt und Energie 7 für die
 Unschädlichmachung der Gifte.
-3
 
 III. Gebühren
 §5
 
 Gebühren
 
-Der Kantonsapotheker und die Gemeinden erheben im Rahmen des eidgenössischen Gebührenreglementes
+1 Der Kantonsapotheker und die Gemeinden erheben im Rahmen des eidgenössischen Gebührenreglementes
+
 zum Giftgesetz für ihre Tätigkeit Gebühren.
-1
 
-2
-
-Für die Unschädlichmachung von Giften kann der Kantonsapotheker kostendeckende Gebühren erheben.
+2 Für die Unschädlichmachung von Giften kann der Kantonsapotheker kostendeckende Gebühren erheben.
 
 IV. Schlussbestimmungen
 §6
@@ -121,7 +115,7 @@ ersetzt.
 5 Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die
 Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde die Bezeichnung «kantonales Amt für
 Industrie, Gewerbe und Handel» durch «Dienststelle Wirtschaft und Arbeit» ersetzt.
-6 Fassung gemäss Änderung vom 14. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 608).
+6 Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 7 Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die
 Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde die Bezeichnung «Gewässerschutzamt»
 durch «Dienststelle Umwelt und Energie» ersetzt.
@@ -154,22 +148,29 @@ Art der
 
 1.
 2.
+3.
 
+Änderung
 Änderung
 Änderung
 
 16. 6. 98
 14. 12. 04
+11. 12. 07
 
+—
 —
 —
 
 G 1998 154
 G 2004 608
+G 2007 445
 
 §§ 1–5
 §3
+§3
 
+geändert
 geändert
 geändert
 
