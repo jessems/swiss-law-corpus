@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.520"
 title: "Lotterieverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/99546/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/99554/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19471"
 format: "pdf"
 ---
@@ -192,11 +192,11 @@ Art. 15
 Verfahren
 1 Das Gesuch um Bewilligung einer Tombola oder eines Lottos ist rechtzeitig, mindestens aber zwei
 
-Monate vor dem Anlass auf dem amtlichen Formular bei der Gemeindepolizeibehörde des
-Veranstaltungsorts einzureichen.
-2 Die Gemeindepolizeibehörde überweist das Gesuch mit ihrem Mitbericht dem Regierungsstatthalteramt
+Monate vor dem Anlass auf dem amtlichen Formular bei der zuständigen Gemeindebehörde [Fassung vom
+17. 10. 2007] des Veranstaltungsorts einzureichen.
+2 Die zuständige Gemeindebehörde [Fassung vom 17. 10. 2007] überweist das Gesuch mit ihrem
 
-zum Entscheid.
+Mitbericht dem Regierungsstatthalteramt zum Entscheid.
 3 Die Bewilligung wird durch die Bewilligungsbehörde eröffnet. Diese setzt gleichzeitig die Gebühr für ihre
 
 Verrichtungen fest und bezieht die Abgabe des Kantons und der Gemeinde.
@@ -271,8 +271,8 @@ der Ausgabe der Gewinne vorschreiben.
 Art. 22
 Übersättigung an Lottoveranstaltungen
 Für Gemeinden, in denen eine Übersättigung an Lottoveranstaltungen zu befürchten ist, kann die
-Bewilligungsbehörde auf Antrag der Gemeindepolizeibehörde einen Turnus für die Erteilung von
-Lottobewilligungen festsetzen.
+Bewilligungsbehörde auf Antrag der zuständigen Gemeindebehörde [Fassung vom 17. 10. 2007] einen
+Turnus für die Erteilung von Lottobewilligungen festsetzen.
 Art. 23
 Gesuch
 Das Gesuch um Bewilligung einer Lottoveranstaltung hat insbesondere zu enthalten
@@ -582,3 +582,5 @@ Sonderstatutsverordnung, BAG 05–130 (Art. 23), in Kraft am 1. 1. 2006
 BAG 06–9, in Kraft am 1. 1. 2007
 26.4.2006 V
 BAG 06–54, in Kraft am 1. 1. 2007
+17.10.2007 V
+Polizeiverordnung, BAG 07–107 (Art. 17), in Kraft am 1. 1. 2008
