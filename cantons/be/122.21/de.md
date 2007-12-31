@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "122.21"
 title: "Verordnung über Aufenthalt und Niederlassung der Ausländer"
 lang: "de"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/129430/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/129435/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23037"
 format: "pdf"
 ---
@@ -15,12 +15,11 @@ format: "pdf"
 Verordnung
 über Aufenthalt und Niederlassung der Ausländer
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 25 Absatz 3 des Bundesgesetzes vom 26. März 1931/8. Oktober 1948 über Aufenthalt
-und Niederlassung der Ausländer [SR 142.20], Artikel 69 Absatz 1 des Einführungsgesetzes zum
-Schweizerischen Strafgesetzbuch vom 6. Oktober 1940 [BSG 311], Bundesratsbeschluss vom 20. Januar
-1971 über die Meldung wegziehender Ausländer [SR 142.212] und Artikel 12 des Dekretes vom 3. Februar
-1971 über die Organisation der Polizeidirektion [Aufgehoben, jetzt G vom 20. 6.1995 über die Organisation
-des Regierungsrates und der Verwaltung; BSG 152.01],
+gestützt auf Artikel 124 Absatz 2 des Bundesgesetzes vom 16. Dezember 2005 über die Ausländerinnen
+und Ausländer (AuG [SR 142.20]), Artikel 69 Absatz 1 des Gesetzes betreffend die Einführung des
+Schweizerischen Strafgesetzbuches vom 6. Oktober 1940 (EG StGB [BSG 311.1]), [Ingress Fassung vom
+24. 10. 2007]
+
 auf Antrag der Polizeidirektion,
 beschliesst:
 I. Behördenorganisation und Zuständigkeit
@@ -28,7 +27,7 @@ Art. 1 [Fassung vom 31. 3. 1993]
 Kantonale Fremdenpolizei
 1 Das Amt für Migration und Personenstand [Fassung vom 20. 12. 2000] ist für alle fremdenpolizeilichen
 
-Obliegenheiten, eingeschlossen die Ausweisungen, zuständig. [Fassung vom 29. 10. 1997]
+Obliegenheiten zuständig. [Fassung vom 24. 10. 2007]
 2 Es übt die Aufsicht über die Fremdenkontrollen der Gemeinden aus.
 3 Es erlässt die notwendigen Weisungen.
 
@@ -38,8 +37,7 @@ Art. 2 [Fassung vom 10. 6. 1992]
 Kompetenzdelegation
 1 Die zuständigen Fremdenpolizeibehörden der Städte Bern, Biel und Thun entscheiden selbständig über
 
-die Bewilligung von Aufenthalt und Niederlassung. Für Entscheide betreffend Ausweisung bleibt das Amt
-für Migration und Personenstand [Fassung vom 20. 12. 2000] zuständig.
+die Bewilligung von Aufenthalt und Niederlassung. [Fassung vom 24. 10. 2007]
 2 Das Amt für Migration und Personenstand [Fassung vom 20. 12. 2000] kann die Fremdenkontrollen der
 
 Gemeinden auch ermächtigen, ausländischen Arbeitskräften die erste Aufenthaltsbewilligung zu erteilen,
@@ -61,7 +59,6 @@ nicht andere als wirtschaftliche Erwägungen einen davon abweichenden Entscheid 
 
 Art. 5
 Aufgaben der Gemeinden
-
 1 Die Gemeinden haben folgende Aufgaben:
 
 a
@@ -136,40 +133,20 @@ Dienstweg
 Ausländern erfolgt in der Regel über die zuständigen Gemeindestellen.
 2 ... [Aufgehoben am 10. 6. 1992]
 
-Art. 8
+Art. 8 [Fassung vom 24. 10. 2007]
 Behördliche Mitteilungspflicht
-1 Die Gemeindebehörden sind verpflichtet, dem Amt für Migration und Personenstand [Fassung vom 20.
-
-12. 2000] von Tatsachen Kenntnis zu geben, welche die Anwesenheit eines Ausländers als unerwünscht
-
-oder den fremdenpolizeilichen Vorschriften zuwiderlaufend erscheinen lassen.
-2 Die Strafgerichte melden dem Amt für Migration und Personenstand [Fassung vom 20. 12. 2000] :
-
-–
-
-alle Strafurteile und Massnahmen, die ausländische Staatsangehörige betreffen;
-
-–
-
-Strafurteile gegen Schweizer Bürger wegen Zuwiderhandlungen gegen fremdenpolizeiliche
-Vorschriften und Verfügungen.
-
-3 Die Administrativbehörden melden dem Amt für Migration und Personenstand [Fassung vom 20. 12.
-
-2000] alle gegenüber Ausländern auf Grund der Bestimmungen über die fürsorgerische
-
-Freiheitsentziehung oder gestützt auf andere Bestimmungen des Zivilgesetzbuches [SR 210] oder gestützt
-auf das Strafgesetzbuch [SR 311.0] erlassenen Massnahmen sowie auch bedingte Entlassungen, Stellung
-unter Schutzaufsicht usw. [Fassung vom 10. 6. 1992]
+Die Gemeindebehörden sind verpflichtet, dem Amt für Migration und Personenstand von Tatsachen
+Kenntnis zu geben, welche die Anwesenheit eines Ausländers als unerwünscht oder den
+fremdenpolizeilichen Vorschriften zuwiderlaufend erscheinen lassen.
 Art. 9
-Die Zivilstandsämter sind gehalten, der Fremdenkontrolle der Gemeinde innerhalb acht Tagen sämtliche
-Zivilstandsänderungen eines Ausländers zu melden.
+... [Aufgehoben am 24. 10. 2007]
 Art. 10
 Schulbesuch
 1 Die örtliche Fremdenkontrolle ist berechtigt, von den Schulbehörden periodisch ein Verzeichnis der ihre
 
 Schulen besuchenden ausländischen Kinder zu verlangen und fordert jeweils auf Beginn eines
 Schulsemesters ein solches an. Kinder, deren Aufenthaltsverhältnis nicht geregelt ist, meldet sie
+
 unverzüglich dem Amt für Migration und Personenstand [Fassung vom 20. 12. 2000] .
 2 Die Fremdenkontrolle meldet zudem fortlaufend alle zur Anmeldung gelangenden ausländischen
 
@@ -211,7 +188,6 @@ Elektronische Abrufverfahren der Kantonspolizei
 Für den Zugriff der Kantonspolizei mit elektronischen Abrufverfahren auf Daten der Einwohnerkontrollen
 der Gemeinden gilt Artikel 3a der Verordnung über Aufenthalt und Niederlassung der Schweizer.
 Art. 14b [Eingefügt am 27. 10. 1999]
-
 Haushalts- und Wohnungsnummern
 1 Die Gemeinden können den in der örtlichen Fremdenkontrolle erfassten Personen die ihnen
 
@@ -224,6 +200,7 @@ III. Besondere Bestimmungen
 Art. 15
 ... [Aufgehoben am 10. 6. 1992]
 Art. 16
+
 Gewerbe- und gesundheitspolizeiliche Bewilligungen
 1 Die fremdenpolizeiliche Bewilligung zur Anwesenheit mit Erwerbstätigkeit kann nicht durch eine
 
@@ -236,10 +213,7 @@ Bewilligung zu erteilen. Dieser Vorbehalt gilt auch in bezug auf die Genehmigung
 Einvernehmen mit den für die Erteilung der obgenannten Bewilligung zuständigen Stellen und dem
 kantonalen Arbeitsamt.
 Art. 17
-Grenzgänger
-Grenzgänger sind Ausländer, welche ihren ausländischen Wohnsitz beibehalten, regelmässig täglich
-dorthin zurückkehren und in dem zur Grenzzone gehörenden Kantonsgebiet einer Erwerbstätigkeit
-nachgehen. Für die Ausübung dieser Tätigkeit benötigen sie eine Grenzgängerbewilligung.
+... [Aufgehoben am 24. 10. 2007]
 Art. 18
 Vorladung
 Zur Auskunftserteilung können die Fremdenpolizeibehörden Ausländer und allenfalls mitinteressierte
@@ -259,7 +233,7 @@ Zuständige richterliche Behörde gemäss Artikel 3a Absatz 5, Artikel 13b Absat
 3 und 4 sowie Artikel 13g Absätze 2 und 4 des Bundesgesetzes vom 26. März 1931 über Aufenthalt und
 Niederlassung (ANAG [SR 142.20]) ist das Haftgericht der Untersuchungsregion Bern-Mittelland. [Fassung
 vom 24. 1. 2007] Das Haftgericht entscheidet endgültig.
-Art. 18 c [Eingefügt am 21. 12. 1994]
+Art. 18c [Eingefügt am 21. 12. 1994]
 2. Eingrenzung und Ausgrenzung, Beschwerdeinstanz
 1 Zuständige kantonale richterliche Behörde gemäss Artikel 13e Absatz 3 ANAG [SR 142.20] ist das
 
@@ -268,7 +242,7 @@ Verwaltungsgericht des Kantons Bern.
 
 155.21].
 
-Art. 18 d [Fassung vom 23. 10. 1996]
+Art. 18d [Fassung vom 23. 10. 1996]
 3. Durchsuchung von Wohnungen und anderer Räume
 Zuständige richterliche Behörde gemäss Artikel 14 Absatz 4 ANAG [SR 142.20] ist das Haftgericht der
 Untersuchungsregion, in welcher sich die zu durchsuchende Wohnung oder die zu durchsuchenden
@@ -283,13 +257,14 @@ Polizei- und Militärdirektion angefochten werden.
 Ausschaffung, Vorbereitungs- oder Ausschaffungshaft (Art. 13a und 13b Abs. 1 ANAG) [SR 142.20] und
 der Festnahme gemäss Artikel 47 Absatz 2bis des Asylgesetzes vom 5. Oktober 1979 [SR 142.31] sowie
 Verlängerung der Ausschaffungshaft (Art. 13b Abs. 2 ANAG).
+
 3 Beschwerdeentscheide der Polizei- und Militärdirektion können gemäss den Bestimmungen des
 
 Verwaltungsrechtspflegegesetzes angefochten werden.
 4 Wird eine gestützt auf Artikel 2 erlassene Verfügung angefochten, so ist das Amt für Migration und
 
 Personenstand [Fassung vom 20. 12. 2000] im erstinstanzlichen Beschwerdeverfahren anzuhören.
-Art. 19 a
+Art. 19a
 ... [Aufgehoben am 21. 12. 1994]
 Art. 20
 ... [Aufgehoben am 4. 11. 1998]
@@ -306,7 +281,7 @@ Art. 22
 ... [Aufgehoben am 10. 6. 1992]
 Art. 23
 ... [Aufgehoben am 10. 6. 1992]
-Art. 23 a
+Art. 23a
 ... [Aufgehoben am 21. 12. 1994]
 V. Strafbestimmungen
 Art. 24 [Fassung vom 26. 4. 2006]
@@ -319,7 +294,6 @@ Ungehorsams gegen amtliche Verfügungen gemäss Artikel 292 des Schweizerischen 
 [SR 311.0].
 Art. 25
 Verzeigung
-
 Die Fremdenpolizeibehörden haben die Ausländer und Schweizer, welche sich eine Übertretung oder ein
 Vergehen gegen die fremdenpolizeilichen Vorschriften zuschulden kommen lassen, dem Richter zu
 verzeigen. Wenn gegen die Ausländer besondere fremdenpolizeiliche Massnahmen ergriffen werden, kann
@@ -333,6 +307,7 @@ Bern, 19. Juli 1972
 Im Namen des Regierungsrates
 Der Präsident: Kohler
 Der Staatsschreiber: Josi
+
 Vom Bundesrat genehmigt am 3. August 1972
 Anhang
 19.7.1972 V
@@ -368,7 +343,6 @@ BAG 98–79, in Kraft am 1. 1. 1999
 16.12.1998 V
 BAG 99–6, in Kraft am 1. 1. 1999
 16.12.1998 V
-
 Gemeindeverordnung, BAG 99–7 (Art. 50), in Kraft am 1. 1. 1999
 27.10.1999 EV
 zum BG über die eidgenössische Volkszählung, BAG 99–93 (Art. 4), in Kraft am 1. 1. 2000
@@ -378,3 +352,5 @@ BAG 01–9, in Kraft am 1. 1. 2001
 BAG 06–48, in Kraft am 1. 1. 2007
 24.1.2007 V
 BAG 07–27, in Kraft am 1. 4. 2007
+24.10.2007 V
+BAG 07–122, in Kraft am 1. 1. 2008
