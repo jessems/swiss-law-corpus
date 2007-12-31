@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.11"
 title: "Schulgesetz"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/110178/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/110188/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20621"
 format: "pdf"
 ---
@@ -22,11 +22,9 @@ Allgemeine Bestimmungen
 §1
 Geltungsbereich
 1
-2
-
 Dieses Gesetz regelt das Schul- und Bildungswesen.
+2
 Vorbehalten bleiben die Spezialgesetze.
-
 §2
 Männliche bzw. weibliche Bezeichnungen
 Wo dieses Gesetz für Personen und Funktionsträger männliche bzw. weibliche Bezeichnungen verwendet, gelten diese für beide Geschlechter.
@@ -35,6 +33,7 @@ Bildungs- und Erziehungsauftrag
 1
 Die Schule dient, in Zusammenarbeit mit den Erziehungsberechtigten
 und den Kirchen, der Bildung und Erziehung der Kinder.
+
 1)
 2)
 
@@ -42,7 +41,7 @@ GS 23, 693
 BGS 111.1
 
 1
-2. A. – 1. 8. 2007 – 2
+2. A. – 10. 4. 2008 – 4
 
 412.11
 2
@@ -80,7 +79,7 @@ Schuleintritt
 Kinder, die bis Ende Februar das fünfte Altersjahr erfüllen, haben auf
 Beginn des folgenden Schuljahres den obligatorischen Kindergarten zu besuchen. Erfüllen sie bis Ende Mai das fünfte Altersjahr, sind sie zum Eintritt in
 den obligatorischen Kindergarten berechtigt.
-2)
+1)
 
 2
 
@@ -124,7 +123,7 @@ Fassung gemäss Änderung vom 3. Mai 2007 (GS 29, 255); in Kraft am 1. Aug. 2007
 2)
 
 3
-2. A. – 1. 8. 2007 – 2
+2. A. – 10. 4. 2008 – 4
 
 412.11
 § 91)
@@ -135,9 +134,9 @@ Schulort ist die Wohnsitzgemeinde der Erziehungsberechtigten.
 Liegen besondere Gründe vor, kann der Rektor den Besuch der öffentlichen Schule einer anderen Gemeinde und damit die Übernahme des Schulgeldes zu Lasten der Gemeinde bewilligen. Sofern sich die beteiligten Gemeinden über die Zuweisung und die Höhe des Schulgeldes nicht einigen
 können, entscheidet die Direktion für Bildung und Kultur endgültig.
 3
-Wenn eine der beiden Gemeinden ausserhalb des Kantons Zug liegt, bedarf eine vertragliche Abmachung der Zustimmung des Regierungsrates. Dieser entscheidet auch über einen Kantonsbeitrag an allfällige Aufwendungen
-der Gemeinde.
-
+Wenn eine der beiden Gemeinden ausserhalb des Kantons Zug liegt, bedarf eine vertragliche Abmachung der Zustimmung des Regierungsrates. Der
+Kanton gewährt der Gemeinde pro Schüler einen Beitrag in der Höhe der
+Normpauschale gemäss Lehrpersonalgesetz2).3)
 § 101)
 Schuljahr
 1
@@ -148,7 +147,6 @@ Der Bildungsrat legt für alle öffentlich-rechtlichen Schulen die Schulferien f
 3
 Die Schulkommissionen sind berechtigt, für lokale Veranstaltungen,
 lokale Feiertage und schulinterne Weiterbildungsveranstaltungen pro Schuljahr maximal acht schul- oder unterrichtsfreie Halbtage anzuordnen.
-
 § 111)
 Unterrichtszeit
 1
@@ -164,10 +162,14 @@ Rektorates zusammenzustellen ist. Auf der Vorschul- und Primarstufe sind
 gemäss den Richtlinien des Bildungsrates Blockzeiten festzulegen.
 
 1)
+2)
+3)
 
 4
 
 Fassung gemäss Änderung vom 3. Mai 2007 (GS 29, 255); in Kraft am 1. Aug. 2007.
+BGS 412.31
+Fassung gemäss Finanz- und Aufgabenreform vom 30. Aug. 2007 (GS 29, 370); in Kraft am 1. Jan. 2008.
 
 412.11
 § 12
@@ -232,7 +234,7 @@ Der Bildungsrat erlässt die Lehrpläne mit den Stundentafeln der gemeindlichen 
 Fassung gemäss Änderung vom 3. Mai 2007 (GS 29, 255); in Kraft am 1. Aug. 2007.
 
 5
-2. A. – 1. 8. 2007 – 2
+2. A. – 10. 4. 2008 – 4
 
 412.11
 2
@@ -258,7 +260,7 @@ Ein Verzicht auf den Besuch des Religions- und Bibelunterrichts ist dem
 Rektor vorher schriftlich mitzuteilen. Diese Mitteilung erfolgt durch die
 Erziehungsberechtigten, nach erfülltem 16. Altersjahr der Jugendlichen durch
 diese selber (Art. 15 der Bundesverfassung).
-§ 151)
+§ 152)
 Schulversuche
 1
 Die Direktion für Bildung und Kultur kann auf Antrag des Bildungsrates
@@ -274,16 +276,23 @@ Lehrmittel
 Die Direktion für Bildung und Kultur beschliesst, welche Lehrmittel und
 zugehörigen Unterrichtshilfen während der obligatorischen Schulzeit verwendet werden müssen.
 2
-Der Kanton gibt diese unentgeltlich ab.
-3
-Die Anschaffung von ergänzenden Lehrmitteln und zusätzlichen Unterrichtshilfen ist Sache der Gemeinden.
+Der Kanton sorgt für den Einkauf und die Verteilung dieser Lehrmittel
+an die Gemeinden; diese übernehmen 50 % der Anschaffungskosten der von
+ihnen bezogenen Lehrmittel.3)
 1)
+2)
+3)
 
 6
 
 Fassung gemäss Änderung vom 3. Mai 2007 (GS 29, 255); in Kraft am 1. Aug. 2007.
+Fassung gemäss § 5 DelV vom 23. Nov. 1999 (GS 26, 471).
+Fassung gemäss Finanz- und Aufgabenreform vom 30. Aug. 2007 (GS 29, 370); in Kraft am 1. Jan. 2008.
 
 412.11
+3
+Die Anschaffung von ergänzenden Lehrmitteln und zusätzlichen Unterrichtshilfen ist Sache der Gemeinden.
+
 § 17
 Schülerbeurteilung und Promotion
 1
@@ -320,15 +329,15 @@ ihres Kindes und unter Berücksichtigung seiner Neigungen den Ausbildungsgang zu
 Sie haben insbesondere Anspruch darauf,
 a) von der Schule alle Informationen zu erhalten, die zur Erfüllung ihrer
 elterlichen Rechte und Pflichten notwendig sind;
-b) nach Absprache mit dem Lehrer Einzelgespräche zu führen und Schulbesuche zu machen;
 1)
 
 Fassung gemäss Änderung vom 3. Mai 2007 (GS 29, 255); in Kraft am 1. Aug. 2007.
 
 7
-2. A. – 1. 8. 2007 – 2
+2. A. – 10. 4. 2008 – 4
 
 412.11
+b) nach Absprache mit dem Lehrer Einzelgespräche zu führen und Schulbesuche zu machen;
 c) über Anordnungen, die ihr Kind betreffen, von der zuständigen Instanz
 benachrichtigt zu werden;
 d) in die bewerteten Leistungen des eigenen Kindes Einsicht zu nehmen;
@@ -354,7 +363,6 @@ a) mit der Schule und den Schuldiensten zusammenzuarbeiten;
 b) Einsicht in die Zeugnisse zu nehmen und diese zu unterschreiben;
 c) für voraussehbare Absenzen um Bewilligung nachzusuchen und für eine
 sonstige Abwesenheit den Grund mitzuteilen.
-
 § 221)
 Rechte der Schüler
 1
@@ -416,7 +424,7 @@ Fassung gemäss Änderung vom 3. Mai 2007 (GS 29, 255); in Kraft am 1. Aug. 2007
 Aufgehoben durch Änderung vom 3. Mai 2007.
 
 9
-2. A. – 1. 8. 2007 – 2
+2. A. – 10. 4. 2008 – 4
 
 412.11
 B. Primarstufe
@@ -482,13 +490,6 @@ Klassen sind mit Niveaukursen entsprechend der kooperativen Oberstufe
 oder mit leistungsdifferenziertem Unterricht im Klassenverband sowie mit
 heilpädagogischer Förderung zu führen.
 § 32bis 3)
-Förderung in Sportklassen
-1
-Die Gemeinden können sportlich begabten Jugendlichen bewilligen, zur
-Vorbereitung auf den Spitzensport Schulen mit angepassten schulorganisatorischen Rahmenbedingungen zu besuchen, und Schulgeldbeiträge gewähren.
-2
-Das von der Gemeinde mit der Schule vereinbarte Schulgeld wird vom
-Kanton mit 50 % subventioniert.
 
 D. Besondere Förderung und Sonderschulung
 § 33
@@ -499,17 +500,6 @@ gefördert werden.
 2
 Die besondere Förderung ist in erster Linie innerhalb der Regelklasse
 sowie klassen- und stufenübergreifend anzubieten. Es können auch Kleinklassen geführt werden.
-Fassung gemäss Änderung vom 17. Dez. 1998 (GS 26, 305); in Kraft am 1. Aug. 2000.
-Fassung gemäss Änderung vom 3. Mai 2007 (GS 29, 255); in Kraft am 1. Aug. 2007.
-3)
-Eingefügt durch SportG vom 29. Aug. 2002 (GS 27, 547); in Kraft am 1. Jan. 2003.
-1)
-2)
-
-11
-2. A. – 1. 8. 2007 – 2
-
-412.11
 3
 In Einzelfällen können auch Kinder mit einer Behinderung im Sinne der
 Invalidenversicherungsgesetzgebung in der Regelklasse geschult werden.
@@ -517,6 +507,19 @@ Invalidenversicherungsgesetzgebung in der Regelklasse geschult werden.
 Bei der besonderen Förderung lernbehinderter oder verhaltensauffälliger
 Kinder innerhalb der Regelklasse unterstützt ein Schulischer Heilpädagoge
 den Unterricht.
+
+Fassung gemäss Änderung vom 17. Dez. 1998 (GS 26, 305); in Kraft am 1. Aug. 2000.
+Fassung gemäss Änderung vom 3. Mai 2007 (GS 29, 255); in Kraft am 1. Aug. 2007.
+3)
+Eingefügt durch SportG vom 29. Aug. 2002 (GS 27, 547), aufgehoben durch Finanz- und Aufgabenreform
+(2. Paket) vom 30. Aug. 2007 (GS 29, 370).
+1)
+2)
+
+11
+2. A. – 10. 4. 2008 – 4
+
+412.11
 5
 Über die besondere Förderung entscheidet der Rektor nach Anhören der
 Erziehungsberechtigten, des Klassenlehrers und des Schulischen Heilpädagogen. Dauert die Förderung länger als ein Jahr oder soll eine Zuweisung in
@@ -525,57 +528,84 @@ Schulpsychologischen Dienstes.
 6
 Der Bildungsrat erlässt Ausführungsbestimmungen.
 
-§ 34
-Sonderschulen, Aufgabe
-1
-Die Sonderschulen sind für Kinder bestimmt, die in den gemeindlichen
-Schulen nicht angemessen gefördert werden können.
-2
-Das Rektorat entscheidet über die Einweisung auf Gesuch und nach Anhören der Erziehungsberechtigten und des Klassenlehrers, nach Kenntnisnahme einer Verfügung der zuständigen Invalidenversicherungskommission
-sowie auf Antrag des Schulpsychologen und allenfalls des Schularztes.
-3
-Die Sonderschulung dauert längstens bis zum 20. Altersjahr.
-
-§ 35
-Sonderschulen im Kanton Zug
+§ 341)
+Sonderschulen
 1
 Der Regierungsrat erlässt auf Antrag des Bildungsrates ein kantonales
 Sonderschulkonzept.
 2
-Der Bildungsrat anerkennt die einzelnen Sonderschulen in Anwendung
-dieses Konzepts sowie des Bundesgesetzes über die Invalidenversicherung1).
+Die Gemeinden sorgen dafür, dass Kinder, die aus intellektuellen, sozialen,
+psychischen, physischen Gründen in den gemeindlichen Schulen nicht angemessen gefördert werden können, eine entsprechende Sonderschulung erhalten.
 3
-Der Kanton übernimmt nach Abzug der Bundessubvention 50 Prozent
-der Betriebskosten von gemeindlichen Sonderschulen.
+Der kantonale Schulpsychologe trifft, allenfalls unter Beizug weiterer
+Fachpersonen, die notwendigen Abklärungen. Er bezieht alle Beteiligten, insbesondere den Rektor und die Erziehungsberechtigten, in eine Gesamtbeurteilung mit ein und stellt der Direktion für Bildung und Kultur Antrag für eine
+Kostengutsprache.
 4
-Bei Privatschulen richten sich die Beiträge der öffentlichen Hand nach
-den Bestimmungen der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE)2). Die Eltern leisten einen Beitrag an die Verpflegungskosten.
-
+Die Direktion für Bildung und Kultur entscheidet über die Mitfinanzierung.
+5
+Der Rektor entscheidet über die Zuweisung in Kenntnis des Antrags des
+kantonalen Schulpsychologen und des Finanzierungsentscheids der Direktion für Bildung und Kultur.
+6
+Die Gemeinden sorgen zudem dafür, dass besonders begabte Jugendliche zur Vorbereitung auf den Spitzensport oder auf eine Karriere im musischen Bereich im Sinne der entsprechenden interkantonalen Vereinbarung
+Schulen mit angepassten schulorganisatorischen Rahmenbedingungen besuchen können. Über die Zuweisung entscheidet der Rektor.
+§ 351)
+Sonderschulen im Kanton Zug
+1
+Der Bildungsrat anerkennt die einzelnen Sonderschulen in Anwendung
+des kantonalen Sonderschulkonzeptes und der entsprechenden interkantonalen Vereinbarung.
+2
+Der Regierungsrat schliesst mit den Trägern der Sonderschulen Leistungsvereinbarungen ab, die insbesondere den Auftrag der Schulen und die
+finanzielle Abgeltung durch den Kanton regeln.
 1)
-2)
 
-SR 831.20
-BGS 861.52
+Fassung gemäss Finanz- und Aufgabenreform vom 30. Aug. 2007 (GS 29, 370); in Kraft am 1. Jan. 2008.
 
 12
 
 412.11
-§ 36
+3
+Die Wohnsitzgemeinde des entsprechenden Kindes trägt 50 % der Kosten, die der Kanton für die Schüler aus der betreffenden Gemeinde gemäss
+Leistungsvereinbarung aufzuwenden hat. Lehnt die Direktion für Bildung
+und Kultur gestützt auf § 34 Abs. 4 dieses Gesetzes eine Kostengutsprache ab,
+so hat die Gemeinde 100 % der Kosten zu tragen.
+4
+Werden Schüler aus sozialen Gründen einer Privatschule zugewiesen,
+die nicht als Sonderschule im Sinne der entsprechenden interkantonalen
+Vereinbarung anerkannt ist, regelt die Gemeinde mit der Schule die Leistungsabgeltung im Sinne von § 36 dieses Gesetzes.
+
+§ 361)
 Ausserkantonale Sonderschulen
-Sofern ein Kind in eine ausserkantonale Sonderschule eingewiesen werden muss, haben der Kanton und die zuständige Gemeinde die Kosten nach
-den Bestimmungen der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE)1) je zur Hälfte zu tragen.
-§ 37
-Früherfassung
 1
-Der Regierungsrat beauftragt eine Institution mit der Beratung von
-Eltern, deren Kinder körperlich, geistig oder sozial beeinträchtigt sind.
+Wird ein Kind in eine ausserkantonale Sonderschule zugewiesen, übernimmt der Kanton die Leistungsabgeltung zugunsten dieses Kindes gemäss
+der entsprechenden interkantonalen Vereinbarung.
 2
-Die Ausführungsbestimmungen legen die vorschulische Früherfassung
-und die Förderung im heilpädagogischen Kindergarten sowie deren finanzielle Unterstützung fest.
+Handelt es sich um eine Zuweisung im Sinne von § 34 dieses Gesetzes
+an eine Schule, die keiner Vereinbarung untersteht, regelt und übernimmt die
+Gemeinde die Leistungsabgeltung mit der Schule.
+3
+Die Wohnsitzgemeinde des entsprechenden Kindes trägt 50 % der Abgeltung, sofern die Direktion für Bildung und Kultur für die Sonderschulung
+eine Kostengutsprache erteilt, andernfalls 100 %.
+§ 371)
+Heilpädagogische Früherziehung
+1
+Der Regierungsrat beauftragt im Rahmen einer Leistungsvereinbarung
+eine Institution mit der heilpädagogischen Früherziehung.
+2
+Sie umfasst die Förderung von körperlich, geistig oder sozial beeinträchtigten Kindern sowie die Beratung von Eltern.
 
 3. Abschnitt
 §§ 38 – 412)
 
+1)
+2)
+
+Fassung gemäss Finanz- und Aufgabenreform vom 30. Aug. 2007 (GS 29, 370); in Kraft am 1. Jan. 2008.
+Aufgehoben durch Änderung vom 3. Mai 2007 (GS 29, 255); in Kraft am 1. Aug. 2007.
+
+13
+2. A. – 10. 4. 2008 – 4
+
+412.11
 4. Abschnitt
 Schuldienste
 § 42
@@ -590,17 +620,6 @@ Die Gemeinden können einen Schuldienst gemeinsam führen und auch
 Private damit beauftragen.
 4
 Soweit in diesem Gesetz keine besondere Regelung vorgesehen ist, haben die Träger für die Kosten aufzukommen.
-
-1)
-2)
-
-BGS 861.52
-Aufgehoben durch Änderung vom 3. Mai 2007 (GS 29, 255); in Kraft am 1. Aug. 2007.
-
-13
-2. A. – 1. 8. 2007 – 2
-
-412.11
 § 431)
 Gemeindliche Schuldienste
 1
@@ -611,10 +630,8 @@ c) Schulzahnarzt-Dienst;
 d) Logopädietherapie;
 e) psychomotorische Therapie.
 2
-Der Kanton gewährt Beiträge an:
-a) …
-b) die Personalaufwendungen für die Schuldienste gemäss Abs. 1 Bst. d) und
-e) nach Ansätzen des Lehrerbesoldungsgesetzes.2)
+Die Personalaufwendungen für die Logopädietherapie und die psychomotorische Therapie werden vom Kanton mit der Normpauschale gemäss § 3
+Abs. 1 des Gesetzes über das Dienstverhältnis und die Besoldung der Lehrpersonen an den gemeindlichen Schulen (Lehrpersonalgesetz)2) abgegolten.3)
 3
 Für die Berechnung des Gemeindebeitrages an die Kosten der zahnärztlichen Behandlung können die dazu notwendigen Steuerdaten zum Reineinkommen und -vermögen oder zum steuerbaren Einkommen und Vermögen
 der Eltern verwendet werden.
@@ -625,25 +642,24 @@ a) Schulpsychologischer und Schultherapeutischer Dienst sowie Erziehungsberatung
 b) Berufsberatung gemäss Berufsbildungsgesetz;
 c) Verkehrsinstruktion;
 d) Didaktisches Zentrum.
-
-5. Abschnitt
-Lehrer
-§ 453)
-Lehrberechtigung
-1
-Zum Unterrichten berechtigt ist, wer im Besitz
-a) eines vom Konkordatsrat der Pädagogischen Hochschule Zentralschweiz
-ausgestellten Diploms oder Zertifikates ist (Art. 11 Abs. 4 PHZ-Konkordat);
 Fassung gemäss Änderung vom 2. Juni 2005 (GS 28, 409); in Kraft am 1. Jan. 2006.
 BGS 412.31
 3)
-Fassung gemäss Änderung vom 3. Mai 2007 (GS 29, 255); in Kraft am 1. Aug. 2007.
+Fassung gemäss Finanz- und Aufgabenreform vom 30. Aug. 2007 (GS 29, 370); in Kraft am 1. Jan. 2008.
 1)
 2)
 
 14
 
 412.11
+5. Abschnitt
+Lehrer
+§ 451)
+Lehrberechtigung
+1
+Zum Unterrichten berechtigt ist, wer im Besitz
+a) eines vom Konkordatsrat der Pädagogischen Hochschule Zentralschweiz
+ausgestellten Diploms oder Zertifikates ist (Art. 11 Abs. 4 PHZ-Konkordat);
 b) eines von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren anerkannten kantonalen oder ausländischen Lehrdiploms ist;
 c) einer von der Direktion für Bildung und Kultur erteilten befristeten Lehrbewilligung ist.
 2
@@ -653,7 +669,7 @@ Anstellung
 1
 Der Unterricht wird von Hauptlehrern, Lehrbeauftragten und Stellvertretern erteilt.
 2
-Im Übrigen gelten die Bestimmungen über die Anstellung in den entsprechenden Spezialerlassen des Kantons, insbesondere des Lehrerbesoldungsgesetzes.
+Im Übrigen gelten die Bestimmungen über die Anstellung in den entsprechenden Spezialerlassen des Kantons, insbesondere des Lehrpersonalgesetzes2).3)
 § 471)
 Auftrag
 1
@@ -667,6 +683,17 @@ c) Zusammenarbeit mit Erziehungsberechtigten, Schuldiensten, Schulischen
 Heilpädagogen und weiteren Fachpersonen;
 d) Mitwirkung bei der Gestaltung des Schullebens und bei der Erfüllung
 organisatorischer Aufgaben der Schule, Zusammenarbeit im Lehrerkollegium und mit Schulbehörden;
+Fassung gemäss Änderung vom 3. Mai 2007 (GS 29, 255); in Kraft am 1. Aug. 2007.
+BGS 412.31
+3)
+Fassung gemäss Finanz- und Aufgabenreform vom 30. Aug. 2007 (GS 29, 370); in Kraft am 1. Jan. 2008.
+1)
+2)
+
+15
+2. A. – 10. 4. 2008 – 4
+
+412.11
 e) Mitwirkung an der Qualitätsentwicklung der Schule;
 f) regelmässige fachliche, methodisch-didaktische, pädagogische und psychologische Weiterbildung.
 3
@@ -677,14 +704,6 @@ Er erfüllt seinen Auftrag nach bestem Wissen und Gewissen unter Beachtung der g
 diesem Rahmen ist die Methodenfreiheit gewährleistet.
 5
 Er erteilt Hausaufgaben gemäss den Richtlinien des Bildungsrates.
-3)
-
-Fassung gemäss Änderung vom 3. Mai 2007 (GS 29, 255); in Kraft am 1. Aug. 2007.
-
-15
-2. A. – 1. 8. 2007 – 2
-
-412.11
 § 48
 Lehrerberatung
 1
@@ -713,15 +732,6 @@ Kultur durchzuführenden unentgeltlichen Fortbildungskurse.
 Diese finden in der Regel ausserhalb der Unterrichtszeit statt.
 § 512)
 § 523)
-§ 53
-Mitverantwortung
-1
-Die Lehrer tragen Mitverantwortung für das Schulwesen, indem sie sich
-insbesondere in Konferenzen organisieren, in Kommissionen mitarbeiten und
-einen Vertreter in die Schulkommission vorschlagen.
-2
-Der Bildungsrat erlässt Bestimmungen über die Konferenzen, denen die
-Lehrer obligatorisch angehören.
 Fassung gemäss Änderung vom 3. Mai 2007 (GS 29, 255); in Kraft am 1. Aug. 2007.
 Aufgehoben durch Änderung vom 3. Mai 2007 (GS 29, 255); in Kraft am 1. Aug. 2007.
 3)
@@ -733,10 +743,18 @@ Aufgehoben durch Ziff. II Änderung Lehrerbesoldungsgesetz vom 27. März 2003 (G
 16
 
 412.11
+§ 53
+Mitverantwortung
+1
+Die Lehrer tragen Mitverantwortung für das Schulwesen, indem sie sich
+insbesondere in Konferenzen organisieren, in Kommissionen mitarbeiten und
+einen Vertreter in die Schulkommission vorschlagen.
+2
+Der Bildungsrat erlässt Bestimmungen über die Konferenzen, denen die
+Lehrer obligatorisch angehören.
 3
 Er kann den Konferenzen bewilligen, Anlässe ausnahmsweise während
 der Unterrichtszeit durchzuführen.
-
 § 541)
 Beurteilung des beruflichen Auftrages
 1
@@ -745,10 +763,8 @@ periodisch beurteilt.
 2
 Die Beurteilung erfolgt im Rahmen von Mitarbeitergesprächen durch
 ein Mitglied der Schulleitung.
-
 § 552)
 Disziplinarrecht
-
 § 56
 Lehrerausbildung
 1
@@ -761,7 +777,6 @@ des Konkordats, soweit diese nicht rechtsetzenden Charakter haben.3)
 
 § 574)
 § 585)
-
 Fassung gemäss Änderung vom 3. Mai 2007 (GS 29, 255); in Kraft am 1. Aug. 2007.
 Aufgehoben durch § 74 Abs. 2 lit. d Personalgesetz vom 1. Sept. 1994 (GS 24, 535).
 3)
@@ -774,7 +789,7 @@ Aufgehoben durch Änderung vom 3. Mai 2007 (GS 29, 255); in Kraft am 1. Aug. 200
 2)
 
 17
-2. A. – 1. 8. 2007 – 2
+2. A. – 10. 4. 2008 – 4
 
 412.11
 6. Abschnitt
@@ -863,7 +878,7 @@ f) bewilligt Gesuche für die Intensivweiterbildung.
 Fassung gemäss Änderung vom 3. Mai 2007 (GS 29, 255); in Kraft am 1. Aug. 2007.
 
 19
-2. A. – 1. 8. 2007 – 2
+2. A. – 10. 4. 2008 – 4
 
 412.11
 5
@@ -938,10 +953,10 @@ Sie kann zur Begutachtung von Spezialfragen Kommissionen einsetzen.
 § 67
 Schulinspektorat
 1
-Die hauptamtlichen Schulinspektoren werden auf Antrag des Erziehungsrates vom Regierungsrat gewählt.
+Die hauptamtlichen Schulinspektoren werden auf Antrag des Bildungsrates vom Regierungsrat gewählt.
 2
 Die nebenamtlichen Inspektoren für die gemeindlichen Schulen werden
-vom Erziehungsrat ernannt.
+vom Bildungsrat ernannt.
 3
 Die Inspektoren haben folgende Aufgaben:
 a) Besuch der gemeindlichen Schulen und der Privatschulen im Bereich der
@@ -954,11 +969,11 @@ d) Kontrolle des Zustandes der Schulräumlichkeiten;
 Fassung gemäss Änderung vom 3. Mai 2007 (GS 29, 255); in Kraft am 1. Aug. 2007.
 
 21
-2. A. – 1. 8. 2007 – 2
+2. A. – 10. 4. 2008 – 4
 
 412.11
 e) Antragstellung an die gemeindlichen Schulbehörden betreffend notwendige Massnahmen für einzelne Lehrer;
-f) Berichterstattung an den Erziehungsrat, die Schulkommissionen und die
+f) Berichterstattung an den Bildungsrat, die Schulkommissionen und die
 inspizierten Lehrer.
 § 68
 Schulkommission und Schulleitung
@@ -970,36 +985,7 @@ Schulanlagen und Schulmobiliar
 Zuständigkeit
 Die Schulträger sind verpflichtet, die notwendigen Unterrichtsräume und
 Anlagen sowie das erforderliche Schulmobiliar zur Verfügung zu stellen.
-§ 70
-Genehmigungsverfahren
-1
-Der Bau gemeindlicher Schulanlagen wie auch deren Umbau oder Erweiterung sind von den kantonalen Schulbehörden zu genehmigen. Die Direktion für Bildung und Kultur genehmigt die Schlussabrechnung und die
-Auszahlung des Restbetrages, sofern die Schlussabrechnung einen Kantonsbeitrag bis zu einem Betrag von Fr. 200 000.– vorsieht oder den vom Regierungsrat zugesicherten Betrag nicht um mehr als 10 % übersteigt.1)
-2
-Vor Beginn der definitiven Planung sind dem Erziehungsrat Standort
-und Raumprogramm zur Genehmigung vorzulegen.
-3
-Die Direktion für Bildung und Kultur genehmigt nach Vorlage der detaillierten Pläne das Bauprojekt und sichert die in diesem Gesetz vorgesehenen Kantonsbeiträge bis zu einem Betrag von Fr. 200 000.– zu.1)
-§ 71
-Kantonsbeiträge
-1
-Den Gemeinden wird an die Errichtung von Schulanlagen, Erweiterungs- und Umbauten, Umgebungs- und Erschliessungsarbeiten sowie an die
-Erstausstattung ein einmaliger Beitrag von 30 Prozent gewährt.
-2
-Nicht subventionsberechtigt sind Aufwendungen für überdimensionierte und luxuriöse Ausgestaltung sowie für den Unterhalt.
-1)
-
-Fassung gemäss § 5 Bst. d DelV vom 23. Nov. 1999 (GS 26, 471); in Kraft am 1. Jan. 2000.
-
-22
-
-412.11
-3
-Der Regierungsrat kann den Subventionssatz kürzen, wenn die gemeindlichen Schulbehörden die Vorschriften über das Genehmigungsverfahren nicht einhalten.
-4
-Der Beitrag an den notwendigen Landerwerb wird im Zeitpunkt der
-Genehmigung des Bauprojekts durch den Regierungsrat fällig. Für die übrigen Aufwendungen der Gemeinde können entsprechend dem Baufortschritt
-aufgrund eines Gesuchs der Gemeinde Teilzahlungen gewährt werden.
+§§ 70 und 711)
 
 3. TITEL
 
@@ -1012,10 +998,20 @@ oder eine Fachschule besuchen, Beiträge gewähren.
 2
 Beitragsberechtigt sind die Absolventen von Lehranstalten, die einen
 mehrsemestrigen Lehrgang anbieten, der mit einem anerkannten Diplom abschliesst oder nach der obligatorischen Schulzeit auf eine weiterführende
-Schule oder eine Berufslehre vorbereitet.1)
+Schule oder eine Berufslehre vorbereitet.2)
 3
 Sofern der Kanton oder eine von ihm unterstützte Institution eine gleichwertige Ausbildung anbietet, werden keine Beiträge gewährt. In besonderen
 Fällen und im Rahmen von interkantonalen Schulgeldabkommen sind Ausnahmen möglich.
+
+1)
+2)
+
+Aufgehoben durch Finanz- und Aufgabenreform vom 30. Aug. 2007 (GS 29, 370); in Kraft am 1. Jan. 2008.
+Fassung gemäss Änderung vom 1. Juli 1993 (GS 24, 269).
+
+22
+
+412.11
 4
 Die Höhe des Beitrages ist in der Regel so anzusetzen, dass die Studierenden aus dem Kanton Zug jenen des Standortkantons in Bezug auf das
 Schulgeld gleichgestellt sind.
@@ -1023,23 +1019,15 @@ Schulgeld gleichgestellt sind.
 Der Regierungsrat kann zudem mit Dritten über die Ausbildung von Zuger Studierenden an weiterführenden Schulen und die Leistungen an die Betriebskosten Vereinbarungen abschliessen. In diesen Vereinbarungen können
 entsprechend der Anzahl Zuger Schüler Betriebs-, nicht aber Baubeiträge
 festgelegt werden.
+
 § 73
 Hochschulen
 1
 Der Kanton schafft die Voraussetzungen für den Zugang von Zuger Studenten zu den Hochschulen.
 2
 Zu diesem Zweck beteiligt er sich an der Interkantonalen Vereinbarung
-über Hochschulbeiträge2).
-1)
-2)
+über Hochschulbeiträge1).
 
-Fassung gemäss Änderung vom 1. Juli 1993 (GS 24, 269).
-SR 414.23
-
-23
-2. A. – 1. 8. 2007 – 2
-
-412.11
 4. TITEL
 
 Privatschulen
@@ -1049,15 +1037,26 @@ Zulassung
 Die Errichtung von Privatschulen ist gewährleistet.
 2
 Privatschulen bedürfen der Anerkennung durch die Direktion für Bildung und Kultur, wenn sie den Unterricht im Bereich der obligatorischen
-Schulzeit übernehmen wollen.1)
+Schulzeit übernehmen wollen.2)
 3
 Für die Anerkennung von privaten IV-Sonderschulen gelten zusätzlich
-die Voraussetzungen des Bundesgesetzes über die Invalidenversicherung2).
-§ 751)
+die Voraussetzungen des Bundesgesetzes über die Invalidenversicherung3).
+§ 752)
 Kindergarten, Primarstufe und Sekundarstufe I
 1
 Die Direktion für Bildung und Kultur kann Privatschulen im Bereich des
 obligatorischen Kindergartens, der Primar- und der Sekundarstufe I anerkennen, wenn sie einen Unterricht gewährleisten, der den Anforderungen der öffentlich-rechtlichen Schule gerecht wird. Der Bildungsrat legt die entsprechenden Voraussetzungen fest.
+SR 414.23
+Fassung gemäss Änderung vom 3. Mai 2007 (GS 29, 255); in Kraft am 1. Aug. 2007.
+3)
+SR 831.20
+1)
+2)
+
+23
+2. A. – 10. 4. 2008 – 4
+
+412.11
 2
 Die Privatschulen prüfen und beurteilen periodisch in eigener Verantwortung auf der Basis von Standards ihre Qualität und legen Rechenschaft
 über ihre Zielerreichung ab (interne Evaluation).
@@ -1074,15 +1073,6 @@ Die Privatschulen haben zu Beginn des Schuljahres und bei einem Neueintritt dem 
 Privatschulen für ausländische Kinder kann die Bewilligung auch erteilt
 werden, wenn sie nach den Lehrplänen des Herkunftslandes unterrichten.
 
-1)
-2)
-
-Fassung gemäss Änderung vom 3. Mai 2007 (GS 29, 255); in Kraft am 1. Aug. 2007.
-SR 831.20
-
-24
-
-412.11
 § 761)
 Andere Schulen
 1
@@ -1105,52 +1095,65 @@ d) der Unterricht aus andern Gründen gefährdet ist.
 2
 Sofern die Missstände nicht behoben werden, entzieht die Direktion für
 Bildung und Kultur die Anerkennung.
+
+1)
+
+Fassung gemäss Änderung vom 3. Mai 2007 (GS 29, 255); in Kraft am 1. Aug. 2007.
+
+24
+
+412.11
 § 78
 Kantonsbeiträge
 1
 Wenn eine Gemeinde Kinder zur Erfüllung der Schulpflicht einer Privatschule zuweist, gewährt der Kanton einen vom Regierungsrat festzulegenden Beitrag an die Kosten.
 2
-Der Kanton kann anerkannten Privatschulen, die im Kanton Zug den
-Unterricht der obligatorischen Schulzeit anbieten, Beiträge gewähren, um die
-Schulgeldbeiträge der Zuger Schüler zu reduzieren. Der Kantonsbeitrag pro
-Kind darf nicht höher sein als ein Viertel der Besoldungskosten, die ein Kind
-an der entsprechenden öffentlichen Schule verursacht.
+Der Regierungsrat kann anerkannten Privatschulen, die im Kanton Zug
+den Unterricht der obligatorischen Schulzeit anbieten, Beiträge gewähren,
+um die Schulgeldbeiträge der Zuger Schüler zu reduzieren. Der Kantonsbeitrag pro Schüler entspricht der Hälfte der Norm-Pauschale pro Schulkind gemäss § 3 Abs. 1 des Gesetzes über das Dienstverhältnis und die Besoldung der
+Lehrpersonen an den gemeindlichen Schulen (Lehrpersonalgesetz)1).2)
 3
-Diese Schulen können auch die obligatorischen kantonalen Lehrmittel
-für die Zuger Schüler kostenlos beziehen.
+Diese Schulen können die obligatorischen kantonalen Lehrmittel für die
+Zuger Schüler zu den gleichen Bedingungen beziehen wie die gemeindlichen
+Schulen.2)
 § 79
 Auslandschweizerschulen
 1
 Der Kanton kann im Sinne des Bundesgesetzes über die Förderung der
-Auslandschweizerschulen2) das Patronat über eine Auslandschweizerschule
+Auslandschweizerschulen3) das Patronat über eine Auslandschweizerschule
 übernehmen.
-1)
-2)
-
-Fassung gemäss Änderung vom 3. Mai 2007 (GS 29, 255); in Kraft am 1. Aug. 2007.
-SR 418.0
-
-25
-2. A. – 1. 8. 2007 – 2
-
-412.11
 2
-Die Direktion für Bildung und Kultur prüft periodisch durch eine fachliche Aussensicht die Qualität der Schule und schlägt Massnahmen zur Qualitätsentwicklung vor (externe Evaluation).1)
+Die Direktion für Bildung und Kultur prüft periodisch durch eine fachliche Aussensicht die Qualität der Schule und schlägt Massnahmen zur Qualitätsentwicklung vor (externe Evaluation).4)
 3
-Der Regierungsrat kann ihr finanzielle Hilfe gewähren.1)
+Der Regierungsrat kann ihr finanzielle Hilfe gewähren.4)
 
 5. TITEL
 
-Allgemeine Weiterbildung2)
-§ 802)
+Allgemeine Weiterbildung5)
+§ 805)
 Grundsatz
 Die Allgemeine Weiterbildung bietet Gelegenheit, ausserhalb der schulischen und beruflichen Grundausbildung Kenntnisse und Fähigkeiten zu
 erwerben oder zu vermehren.
-§ 812)
+BGS 412.31
+Fassung gemäss Finanz- und Aufgabenreform vom 30. Aug. 2007 (GS 29, 370); in Kraft am 1. Jan. 2008.
+SR 418.0
+4)
+Fassung gemäss Änderung vom 3. Mai 2007 (GS 29, 255); in Kraft am 1. Aug. 2007.
+5)
+Fassung gemäss Änderung vom 2. Juni 2005 (GS 28, 409); in Kraft am 1. Jan. 2006.
+1)
+2)
+3)
+
+25
+2. A. – 10. 4. 2008 – 4
+
+412.11
+§ 811)
 Zuständigkeit
 Die Allgemeine Weiterbildung ist in erster Linie Aufgabe von privaten
 Organisationen.
-§ 822)
+§ 821)
 Aufgaben von Kanton und Gemeinden
 1
 Eine allfällige finanzielle Unterstützung von Weiterbildungsangeboten
@@ -1165,32 +1168,33 @@ Anlagen gemeinnützigen Organisationen zur Verfügung.
 Die Direktion für Bildung und Kultur setzt eine Kommission ein, die
 sich mit der Allgemeinen Weiterbildung befasst.
 
-1)
-2)
-
-Fassung gemäss Änderung vom 3. Mai 2007 (GS 29, 255); in Kraft am 1. Aug. 2007.
-Fassung gemäss Änderung vom 2. Juni 2005 (GS 28, 409); in Kraft am 1. Jan. 2006.
-
-26
-
-412.11
 6. TITEL
 
 Rechtspflege
 § 83
 Grundsatz
 Die Rechtspflege richtet sich nach den Bestimmungen des Gesetzes über
-den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz)1),
+den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz)2),
 soweit dieses Gesetz nicht ausdrücklich eine Ausnahme vorsieht.
-§ 842)
+§ 843)
 Einsprache
 Einsprache gemäss § 34 des Gesetzes über die Verwaltungsrechtspflege
 kann innert 10 Tagen seit der Mitteilung erhoben werden gegen
 a) einzelne Noten im Semesterzeugnis oder die Nichtpromovierung in eine
 höhere Klasse beim Rektor. Der Entscheid ist endgültig, wenn die angefochtene Note keinen Einfluss auf die Promotion hat.
+Fassung gemäss Änderung vom 2. Juni 2005 (GS 28, 409); in Kraft am 1. Jan. 2006.
+BGS 162.1
+3)
+Fassung gemäss Änderung vom 3. Mai 2007 (GS 29, 255); in Kraft am 1. Aug. 2007.
+1)
+2)
+
+26
+
+412.11
 b) einzelne Noten oder die Verweigerung des Diploms bei Mittelschulabschlussprüfungen bei der zuständigen Prüfungskommission. Der Entscheid ist endgültig, wenn die angefochtene Note keinen Einfluss auf die
 Abschlussprüfung hat.
-§ 852)
+§ 851)
 Verwaltungsbeschwerde
 1
 In folgenden Fällen kann in Abweichung von § 83 dieses Gesetzes innert
@@ -1204,24 +1208,12 @@ a) bei der zuständigen Direktion betreffend
 b) beim Regierungsrat betreffend
 – Zuweisung in eine Schulart der Sekundarstufe I im Rahmen des Übertrittsverfahrens;
 – Einspracheentscheide gemäss § 84 Abs. 1 Bst. b dieses Gesetzes.
-1)
-2)
-
-BGS 162.1
-Fassung gemäss Änderung vom 3. Mai 2007 (GS 29, 255); in Kraft am 1. Aug. 2007.
-
-27
-2. A. – 1. 8. 2007 – 2
-
-412.11
 2
 Die Schülerbeurteilung wird nur in Bezug auf Verfahrensfehler und Willkür überprüft.
-
 § 861)
 Verwaltungsgerichtsbeschwerde
 Beschwerden gegen Entscheide der zuständigen Direktion gemäss § 85
 Abs. 1 Bst. a. sind in Abweichung von § 83 dieses Gesetzes beim Verwaltungsgericht einzureichen. Die Beschwerdefrist beträgt 30 Tage.
-
 7. TITEL
 
 Straf-, Übergangs- und Schlussbestimmungen
@@ -1230,6 +1222,16 @@ Strafbestimmungen
 1
 Soweit nicht Strafbestimmungen des Bundesrechts Anwendung finden,
 wird mit Busse gemäss § 8 des Polizeistrafgesetzes2) bestraft:
+1)
+2)
+
+Fassung gemäss Änderung vom 3. Mai 2007 (GS 29, 255); in Kraft am 1. Aug. 2007.
+BGS 311.1
+
+27
+2. A. – 10. 4. 2008 – 4
+
+412.11
 a) wer ein Kind an der Erfüllung der Schulpflicht hindert;
 b) wer als gesetzlicher Vertreter ein Kind vorsätzlich oder fahrlässig nicht
 zum Schulbesuch oder zur Befolgung von Anordnungen der Schulbehörden anhält;
@@ -1240,33 +1242,41 @@ Präsidenten der Schulkommission. In leichten Fällen kann dieser auf eine Anzei
 § 88
 Aufgehobene Erlasse
 Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes werden folgende Erlasse aufgehoben:
-a) das Schulgesetz für den Kanton Zug vom 31. Oktober 19683);
+a) das Schulgesetz für den Kanton Zug vom 31. Oktober 19682);
+b) das Gesetz betreffend Förderung freiwilliger Hauswirtschaftskurse vom
+17. Dezember 19812);
+c) der Kantonsratsbeschluss über die Genehmigung der mit den zugerischen
+Seminaren und dem Evangelischen Lehrerseminar Zürich abgeschlossenen Verträge vom 17. September 19703);
+d) der Kantonsratsbeschluss über die Ausbildung von Zuger Lehramtskandidaten am Lehrerseminar St. Michael, Zug, vom 5. Juli 19734);
+e) der Kantonsratsbeschluss über die Ausbildung von Zuger Lehramtskandidaten an den Lehrerseminaren Bernarda Menzingen und Heiligkreuz
+Cham vom 28. November 19855);
+f) der Kantonsratsbeschluss über die Erhöhung der Studienbeiträge an die
+Lehramtskandidaten der Lehrerinnenseminare Bernarda Menzingen und
+Heiligkreuz Cham sowie des Evangelischen Lehrerseminars Zürich vom
+5. Juli 19736);
+g) der Kantonsratsbeschluss betreffend Beiträge an ausserkantonale höhere
+Schulen vom 23. Februar 19787).
 
-Fassung gemäss Änderung vom 3. Mai 2007 (GS 29, 255); in Kraft am 1. Aug. 2007.
-BGS 311.1
-3)
 GS 19, 481
+GS 22, 197
+3)
+GS 19, 775
+4)
+GS 20, 319
+5)
+GS 22, 719
+6)
+GS 20, 321
+7)
+GS 21, 115
 1)
 2)
 
 28
 
 412.11
-b) das Gesetz betreffend Förderung freiwilliger Hauswirtschaftskurse vom
-17. Dezember 19811);
-c) der Kantonsratsbeschluss über die Genehmigung der mit den zugerischen
-Seminaren und dem Evangelischen Lehrerseminar Zürich abgeschlossenen Verträge vom 17. September 19702);
-d) der Kantonsratsbeschluss über die Ausbildung von Zuger Lehramtskandidaten am Lehrerseminar St. Michael, Zug, vom 5. Juli 19733);
-e) der Kantonsratsbeschluss über die Ausbildung von Zuger Lehramtskandidaten an den Lehrerseminaren Bernarda Menzingen und Heiligkreuz
-Cham vom 28. November 19854);
-f) der Kantonsratsbeschluss über die Erhöhung der Studienbeiträge an die
-Lehramtskandidaten der Lehrerinnenseminare Bernarda Menzingen und
-Heiligkreuz Cham sowie des Evangelischen Lehrerseminars Zürich vom
-5. Juli 19735);
-g) der Kantonsratsbeschluss betreffend Beiträge an ausserkantonale höhere
-Schulen vom 23. Februar 19786).
 § 89
-Übergangsbestimmungen 7)
+Übergangsbestimmungen 1)
 1
 Änderung vom 17. Dezember 1998:
 a) Diese Änderung tritt am 1. August 2000 in Kraft;
@@ -1279,24 +1289,34 @@ am Projekt beteiligten Lehrpersonen bewilligen.
 Pädagogische Hochschule Zentralschweiz vom 27. September 2001:
 Die Aufhebung von § 56 Abs. 3, § 57 und § 65 Abs. 3 Bst. e) tritt am
 1. August 2006 in Kraft.
-
-GS 22, 197
-GS 19, 775
-3)
-GS 20, 319
-4)
-GS 22, 719
-5)
-GS 20, 321
-6)
-GS 21, 115
-7)
+§ 89bis 2)
+Übergangsbestimmungen zum 2. Paket Zuger Finanz- und Aufgabenreform
+(ZFA)
+1
+Kantonsbeiträge an den Bau, Umbau oder die Erweiterung von gemeindlichen Schulanlagen und deren Erstausstattung werden nur noch für
+jene Bauvorhaben gewährt,
+a) für welche das vollständige Gesuch um Projektgenehmigung und Beitragszusicherung vor Inkrafttreten der Gesetzesänderung im Zusammenhang mit dem 2. Paket der ZFA bei der zuständigen Behörde eingereicht
+wurde und
+b) sofern innert eines Jahres seit der rechtskräftigen Zusicherung mit der
+Ausführung begonnen wird.
+In diesen Fällen gelten die Bestimmungen über das Genehmigungsverfahren
+und die Höhe der Beiträge des bisherigen Rechts3) weiter.
+2
+Der Kanton übernimmt gemäss Art. 197 Ziffer 2 Bundesverfassung4) für
+die Zeit vom 1. Januar 2008 bis 31. Dezember 2010 die bisherigen Aufwendungen der eidgenössischen Invalidenversicherung an die Kosten der Sonderschulen entsprechend der Anzahl Zuger Kinder. 50 % dieser zusätzlichen
+Aufwendungen, exklusive heilpädagogische Früherziehung gemäss § 37, sind
+von den Einwohnergemeinden entsprechend der Anzahl ihrer Sonderschulkinder dem Kanton zurückzuvergüten.
 Fassung gemäss Änderung vom 27. Sept. 2001 (GS 27, 251); in Kraft am 8. Dez. 2001.
+Fassung gemäss Finanz- und Aufgabenreform vom 30. Aug. 2007 (GS 29, 370); in Kraft am 1. Jan. 2008.
+3)
+GS 23, 693
+4)
+SR 101
 1)
 2)
 
 29
-2. A. – 1. 8. 2007 – 2
+2. A. – 10. 4. 2008 – 4
 
 412.11
 § 90
