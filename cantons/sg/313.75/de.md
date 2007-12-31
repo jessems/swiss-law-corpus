@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "313.75"
 title: "Bäderverordnung"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/77026/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/77027/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15447"
 format: "pdf"
 ---
@@ -66,10 +66,9 @@ Organisation, eine Gefahrenanalyse, Weisungen für das Personal sowie das
 Protokollieren von Tätigkeiten und besonderen Ereignissen.
 
 IV. Aufsicht
-Amt für Lebensmittelkontrolle
-Art. 7.
-1
-Das Amt für Lebensmittelkontrolle:
+Amt für Gesundheits- und Verbraucherschutz
+Art. 7.5
+1 Das Amt für Gesundheits- und Verbraucherschutz:
 
 a) inspiziert Bäder;
 b) entnimmt Proben für Laboruntersuchungen;
@@ -89,13 +88,13 @@ Art. 8.
 Nachkontrollen wird der effektive Aufwand berechnet.
 2
 Die Kosten richten sich nach Art. 3 der Verordnung über die
-Lebensmittelkontrolle vom 29. Mai 19965.
+Lebensmittelkontrolle vom 29. Mai 19966.
 
 V. Schlussbestimmungen
 Aufhebung bisherigen Rechts
 Art. 9.
 1
-Die Bäderverordnung vom 19. September 1989 6 wird aufgehoben.
+Die Bäderverordnung vom 19. September 1989 7 wird aufgehoben.
 Übergangsbestimmung
 Art. 10.
 1
@@ -176,9 +175,9 @@ Toleranzwert
 
 Grenzwert
 
-7
-
 8
+
+9
 
 KBE = koloniebildende Einheiten
 
@@ -190,13 +189,13 @@ Mikrobiologische
 Beurteilungskriterien
 Aerobe mesophile Keime
 Escherichia coli
-Pseudomonas aeruginosa9
+Pseudomonas aeruginosa10
 
 1000 KBE/ml
 nicht nachweisbar in 100 ml
 nicht nachweisbar in 100 ml
 
-Legionella pneumophila10, 11
+Legionella pneumophila11, 12
 
 nicht nachweisbar in 100 ml
 
@@ -206,7 +205,7 @@ a) Desinfektionsmittel im
 Beckenwasser
 Freies Chlor
 Gebundenes Chlor
-Ozon12
+Ozon13
 
 höchstens 0,8 mg/l
 höchstens 0,3 mg/l
@@ -236,25 +235,27 @@ einwandfreie Sicht über den
 ganzen Beckenboden
 
 1 Im Amtsblatt veröffentlicht am 11. Dezember 2000, ABl 2000, 2749; in
-Vollzug ab 1. Januar 2001.
+Vollzug ab 1. Januar 2001. Geändert durch Abschnitt II Ziff. 18 des VI.
+Nachtrags zur GeschR vom 30. Oktober 2007, nGS 42-101 (sGS 141.3).
 2 sGS 311.1.
 3 SIA-Norm 385/1 «Wasser und Wasseraufbereitungsanlagen in
 Gemeinschaftsbädern».
 4 Bulletin des Bundesamtes für Gesundheit 1986, Nr. 38, S. 316.
-5 sGS 315.11.
-6 nGS 24-50 (sGS 313.75).
-7 Wert, bei dessen Überschreiten eine Beanstandung erfolgt und Massnahmen
+5 Geändert durch VI. Nachtrag zum GeschR.
+6 sGS 315.11.
+7 nGS 24-50 (sGS 313.75).
+8 Wert, bei dessen Überschreiten eine Beanstandung erfolgt und Massnahmen
 zu ergreifen sind.
-8 Wert, bei dessen Überschreiten mit einer gesundheitlichen Gefährdung des
+9 Wert, bei dessen Überschreiten mit einer gesundheitlichen Gefährdung des
 Badegastes gerechnet werden muss. Beim Überschreiten eines Grenzwertes ist
 der Badebetrieb unverzüglich einzustellen. Die Wiederaufnahme des Betriebes
 darf erst nach Behebung der Störung und Unterschreiten des Grenzwertes
 erfolgen.
-9 Kontrolluntersuchungen im Reinwasser, nur wenn die
-Badewasseruntersuchungen Störungen in der Aufbereitung vermuten lassen.
 10 Kontrolluntersuchungen im Reinwasser, nur wenn die
 Badewasseruntersuchungen Störungen in der Aufbereitung vermuten lassen.
-11 Für Warmsprudelbecken und Becken mit aerosolbildenden Kreisläufen
+11 Kontrolluntersuchungen im Reinwasser, nur wenn die
+Badewasseruntersuchungen Störungen in der Aufbereitung vermuten lassen.
+12 Für Warmsprudelbecken und Becken mit aerosolbildenden Kreisläufen
 über 30 °C.
-12 Nur in Ausnahmefällen, z. B. Solebäder oder gewisse Mineralbäder, mit
+13 Nur in Ausnahmefällen, z. B. Solebäder oder gewisse Mineralbäder, mit
 Überwachung der Hallenluft.
