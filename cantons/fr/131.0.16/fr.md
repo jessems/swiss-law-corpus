@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "131.0.16"
 title: "Beschluss betreffend die Festsetzung der Entschädigungen der Mitglieder der Gerichtsbehörden"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/19338/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/19340/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4485"
 format: "pdf"
 ---
@@ -39,7 +39,6 @@ Art. 1
 1 Sont membres non permanents des autorités judiciaires, au sens du
 présent arrêté :
 a) les juges suppléants du Tribunal cantonal ;
-
 1
 
 Autorités judiciaires, indemnités des membres – A
@@ -53,15 +52,16 @@ compris des chambres des tutelles, en tant qu’ils ne sont pas magistrats
 ou collaborateurs à plein temps ;
 d) les assesseurs du Tribunal pénal économique ;
 e) les assesseurs et les suppléants de la Chambre pénale des mineurs ;
+ebis)les assesseurs et les suppléants des justices de paix ;
 f) les juges des tribunaux spéciaux prévus par la loi, soit ceux des
 chambres des prud’hommes et ceux des tribunaux spéciaux prévus aux
 articles 57 et 58 LOJ, en tant qu’ils ne sont pas magistrats ou
-collaborateurs à plein temps.
+collaborateurs à plein temps ;
 g) les assesseurs et les suppléants de la Commission de surveillance en
 matière de privation de liberté à des fins d’assistance.
 2 Les arrêtés spéciaux sont réservés.
 Art. 2
-1 Les membres non permanents des autorités judiciaires touchent une
+Les membres non permanents des autorités judiciaires touchent une
 indemnité de séance de 188 francs par journée et de 122 francs par demijournée.
 2 Lorsque la séance dure moins de six heures dans le premier cas et moins
 de trois heures dans le second, l’indemnité est réduite de 29 francs par
@@ -70,6 +70,8 @@ heure en moins.
 juridiction des prud’hommes, ou après le repas du soir dans les autres cas,
 est indemnisée selon les mêmes modalités que pour une séance d’une
 demi-journée.
+1
+
 Art. 2bis
 Pour les personnes visées à l’article premier let. a et b, l’indemnité pour la
 préparation des séances et la rédaction de rapports est fixée conformément
@@ -77,9 +79,6 @@ au tarif prévu par l’arrêté du 28 décembre 1984 fixant la rémunération
 horaire pour les travaux hors séance des membres de certaines
 commissions de l’Etat et les travaux de personnes chargées d’exécuter un
 mandat.
-Art. 3
-Les membres non permanents des autorités judiciaires ont droit à la même
-indemnité lorsqu’ils remplacent le président dans ses diverses attributions.
 
 2
 
@@ -87,6 +86,9 @@ Autorités judiciaires, indemnités des membres – A
 
 131.0.16
 
+Art. 3
+Les membres non permanents des autorités judiciaires ont droit à la même
+indemnité lorsqu’ils remplacent le président dans ses diverses attributions.
 Art. 4
 1 Les membres non permanents des autorités judiciaires ont droit, pour se
 rendre aux séances ou en inspections légales des justices de paix, à une
@@ -110,16 +112,14 @@ fonction à plein temps, en qualité de président, vice-président, juge,
 représentant du Ministère public, greffier ou huissier d’une autorité
 judiciaire.
 Art. 7
-1 Les membres permanents des autorités judiciaires n’ont droit à une
+Les membres permanents des autorités judiciaires n’ont droit à une
 indemnité de séance que pour les séances fixées le soir dans les affaires
 relevant de la juridiction des prud’hommes, ou fixées après le repas du soir
 dans les autres cas.
 2 La participation à ces séances donne droit, pour autant que la séance ait
 duré trois heures, à une indemnité de 122 francs, qui est réduite de 29
 francs par heure en moins.
-Art. 8
-1 Les indemnités de déplacement et de subsistance des membres
-permanents des autorités judiciaires sont calculées selon les articles 99 et
+1
 
 3
 
@@ -127,8 +127,10 @@ Autorités judiciaires, indemnités des membres – A
 
 131.0.16
 
-suivants de l’arrêté relatif à l’exécution de la loi sur le statut du personnel
-de l’Etat.
+Art. 8
+1 Les indemnités de déplacement et de subsistance des membres
+permanents des autorités judiciaires sont calculées conformément à la
+législation sur le personnel de l’Etat.
 2 ...
 3 Toutefois, les déplacements faits en cours de procédures civile, pénale ou
 de juridiction administrative sont indemnisés conformément aux tarifs des
@@ -140,8 +142,10 @@ CHAPITRE III
 Dispositions communes et finales
 Art. 9
 1 Les indemnités dues en vertu du présent arrêté sont versées aux intéressés
-par les greffes des tribunaux respectifs, qui adressent un décompte
-trimestriel au Service de la justice pour en obtenir le remboursement.
+
+par les greffes des tribunaux et des justices de paix respectifs, qui adressent
+un décompte trimestriel au Service de la justice pour en obtenir le
+remboursement.
 2 La Direction de la sécurité et de la justice est chargée d’adapter
 périodiquement à l’évolution du coût de la vie les montants fixés aux
 articles 2 al. 1 et 2, 5 al. 1 et 7 al. 2 du présent arrêté.
@@ -155,6 +159,13 @@ autorités judiciaires.
 Art. 11
 1 Le présent arrêté entre en vigueur le 1er janvier 1978.
 2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
+
 imprimé en livrets.
 
 4
+
+Autorités judiciaires, indemnités des membres – A
+
+131.0.16
+
+5
