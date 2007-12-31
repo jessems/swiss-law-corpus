@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/244"
 title: "Verordnung 2 vom 10. Mai 2000 zum Arbeitsgesetz (ArGV 2) (Sonderbestimmungen für bestimmte Gruppen von Betrieben oder Arbeitnehmern und Arbeitnehmerinnen)"
 short: "ArGV 2"
 lang: "de"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/244/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-244-20060401-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/244/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-244-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ zum Arbeitsgesetz
 (ArGV 2)
 (Sonderbestimmungen für bestimmte Gruppen von Betrieben
 oder Arbeitnehmern und Arbeitnehmerinnen)
-vom 10. Mai 2000 (Stand am 28. März 2006)
+vom 10. Mai 2000 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 27 des Arbeitsgesetzes vom 13. März 19641 (Gesetz),
@@ -928,22 +928,7 @@ Aufhebung bisherigen Rechts
 
 Die Verordnung 2 zum Arbeitsgesetz (Sonderbestimmungen für bestimmte Gruppen
 von Betrieben oder Arbeitnehmern) vom 14. Januar 196630 wird aufgehoben.
-Art. 54
-
-Übergangsbestimmung
-
-1 Betriebe, die für die Einführung der Änderung vom 20. März 199831 des Gesetzes
-
-und dieser Verordnung umfangreiche organisatorische oder vertragliche Anpassungen vornehmen müssen wie namentlich von Gesamtarbeitsverträgen, Betriebshandbüchern oder –reglementen, ISO-Zertifizierungen, Stunden- und Schichtplänen,
-haben ab Inkrafttreten der Änderung vom 20. März 1998 des Gesetzes und dieser
-Verordnung bis zum 31. Januar 2001 Zeit für die betriebliche Umsetzung, sofern
-sich die Anpassung nicht auf den Zeitpunkt des Inkrafttretens hin verwirklichen
-lässt.
-2 Auf den Umsetzungszeitpunkt hin können die Änderungen vom 20. März 1998 des
-
-Gesetzes und dieser Verordnung nur als Ganzes in den Betrieben eingeführt werden.
-3 Während der Übergangsfrist gilt das bisherige Recht weiter.
-
+Art. 5431
 Art. 55
 
 Inkrafttreten
@@ -960,7 +945,8 @@ Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
 Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004
 (AS 2004 3045).
 [AS 1966 119]
-AS 2000 1569
+Aufgehoben durch Ziff. IV 38 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
 15
 
