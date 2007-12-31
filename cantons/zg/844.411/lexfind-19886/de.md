@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "844.411"
 title: "Vollziehungsverordnung zum Gesetz über die Kinderzulagen"
 lang: "de"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/102839/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/102843/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19886"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ SR 831.10
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 844.411
 2. Abschnitt
@@ -83,14 +83,15 @@ Eingefügt durch Änderung vom 8. Nov. 1988 (GS 23, 201).
 
 844.411
 2
-Für im Ausland lebende verheiratete Kinder besteht kein Anspruch auf
-die Zulage.
+Für im Ausland lebende verheiratete oder in eingetragener Partnerschaft
+lebende Kinder besteht kein Anspruch auf die Zulage.1)
+
 §5
 Selbstständigerwerbende
 1
 Für die Ermittlung des Einkommens gemäss § 6 des Gesetzes sind die
 einschlägigen Bestimmungen des Bundesgesetzes über die Familienzulagen
-in der Landwirtschaft (FLG)1) sinngemäss anzuwenden.
+in der Landwirtschaft (FLG)2) sinngemäss anzuwenden.
 2
 Die Bezugsperiode deckt sich mit der Beitragsperiode für die persönlichen AHV-Beiträge der Selbstständigerwerbenden.
 3
@@ -98,12 +99,11 @@ Wird während der Bezugsperiode ein Kind neu anspruchsberechtigt, so
 erfolgt ab dem ersten Tag des Anspruchsmonates eine Neuveranlagung. Bei
 Wegfall der Anspruchsberechtigung für ein Kind während der Bezugsperiode
 erfolgt die Neuveranlagung ab Beginn des folgenden Monates.
-
 §6
 Begriff des Pflegekindes
 Als Pflegekind im Sinne von § 7 des Gesetzes gilt ein Kind in der Regel
-dann, wenn die Pflegeeltern eine Bewilligung der zuständigen Behörde vorweisen können (Verordnung des Bundesrates über die Aufnahme von Pflegekindern2)).
-§ 73)
+dann, wenn die Pflegeeltern eine Bewilligung der zuständigen Behörde vorweisen können (Verordnung des Bundesrates über die Aufnahme von Pflegekindern3)).
+§ 74)
 Begriff der Ausbildung
 1
 Als Ausbildung im Sinne von § 12 Abs. 2 des Gesetzes gelten:
@@ -114,20 +114,22 @@ Normen gleichwertig sein;
 c) der Besuch einer Schule mit mindestens 20 Stunden Unterricht oder Studium pro Woche während einer Mindestdauer von sechs Monaten.
 2
 Der Anspruch auf die Zulage entfällt jedoch für alle Kinder in Ausbildung, sofern deren eigenes Erwerbseinkommen das Maximum der ordentlichen einfachen AHV-Altersrente übersteigt.
-3
-Der Gesuchsteller hat die Ausbildung und das Erwerbseinkommen zu
-belegen.
+Fassung gemäss Änderung vom 2. Okt. 2007 (GS 29, 349); in Kraft am 1. Jan. 2008.
 SR 836.1
-SR 211.222.338
 3)
+SR 211.222.338
+4)
 Fassung gemäss Änderung vom 8. Nov. 1988 (GS 23, 201).
 1)
 2)
 
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 844.411
+3
+Der Gesuchsteller hat die Ausbildung und das Erwerbseinkommen zu
+belegen.
 4
 Während einer zusammenhängenden Militärdienstzeit von mehr als 25
 Tagen besteht kein Anspruch auf die Zulage. Die zusammenhängende Militärdienstzeit gilt als unterbrochen, wenn der Unterbruch mindestens 30 Tage
@@ -200,7 +202,7 @@ oder ändert sie den Beitragsansatz, so hat sie dies der kantonalen Familienausg
 Fassung gemäss § 6 Bst. g DelV vom 23. Nov. 1999 (GS 26, 471); in Kraft am 1. Jan. 2000.
 
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 844.411
 § 14
@@ -278,4 +280,4 @@ GS 17, 360
 2)
 
 7
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
