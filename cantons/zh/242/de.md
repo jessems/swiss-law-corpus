@@ -1,53 +1,55 @@
 ---
 jurisdiction: "ZH"
 number: "242"
-title: "Gesetz über das Notariatswesen"
+title: "Notariatsgesetz"
 lang: "de"
-version: "1999-07-01"
-source: "https://zh.odat.ch/cc/242-025.html"
+version: "2008-01-01"
+source: "https://zh.odat.ch/cc/242-059.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22438"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Gesetz über das Notariatswesen (Notariatsgesetz)
+Notariatsgesetz (NotG)[^1]
 
-(vom 9. Juni 1985)[^1]
+(vom 9. Juni 1985)[^2]
 
 # I. Amt, Aufgaben und Zuständigkeit
 
 ###### § 1 Amt, Aufgaben
 
-Dem Notariat obliegen:
+<sup>1</sup> Dem Notariat obliegen:
 
-- a) die notariellen Aufgaben, wie
+- a. die notariellen Aufgaben, wie
   - 1. die Errichtung öffentlicher Urkunden über Willenserklärungen, für welche diese Form nach Gesetz erforderlich ist oder von den Parteien gewünscht wird, über Tatbestände und Vorgänge sowie über rechtliche Verhältnisse, soweit diese Aufgabe nicht in die ausschliessliche Zuständigkeit einer andern Amtsstelle fällt;
   - 2. die Beglaubigungen;
   - 3. die Aufbewahrung der zu diesem Zweck übergebenen Verfügungen von Todes wegen;
   - 4. die Mitwirkung in erbrechtlichen Sachen im Auftrag des Richters;
-- b) die Aufgaben des Grundbuchamtes, insbesondere die Anlegung und die Führung des Grundbuchs, der kantonalen übergangsrechtlichen Grundbucheinrichtungen und des Verzeichnisses über die Korporationsteilrechte sowie die Durchführung des Sühneverfahrens in Streitigkeiten, die sich bei der Anlegung des Grundbuchs über dingliche Rechte ergeben;
-- c) die Aufgaben des Konkursamtes;
-- d) weitere Aufgaben, die das Gesetz oder eine vom Gesetz ermächtigte Behörde den Notariaten überträgt. Aufgaben, welche die Gesetzgebung dem Notar, Grundbuchverwalter oder Konkursbeamten zuweist, obliegen dem Notariat.
+- b. die Aufgaben des Grundbuchamtes, insbesondere die Anlegung und die Führung des Grundbuchs, der kantonalen übergangsrechtlichen Grundbucheinrichtungen und des Verzeichnisses über die Korporationsteilrechte sowie die Durchführung des Sühneverfahrens in Streitigkeiten, die sich bei der Anlegung des Grundbuchs über dingliche Rechte ergeben;
+- c. die Aufgaben des Konkursamtes;
+- d. weitere Aufgaben, die das Gesetz oder eine vom Gesetz ermächtigte Behörde den Notariaten überträgt.
+
+<sup>2</sup> Aufgaben, welche die Gesetzgebung dem Notar, Grundbuchverwalter oder Konkursbeamten zuweist, obliegen dem Notariat.
 
 ###### § 2 Notariatskreise
 
-Der Kanton wird in Notariatskreise eingeteilt.
+<sup>1</sup> Der Kanton wird in Notariatskreise eingeteilt.
 
-Ein Notariatskreis umfasst in der Regel mehrere, nach Möglichkeit im gleichen Bezirk liegende Gemeinden.
+<sup>2</sup> Ein Notariatskreis umfasst in der Regel mehrere, nach Möglichkeit im gleichen Bezirk liegende Gemeinden.
 
-Für die Städte Zürich und Winterthur können mehrere Notariatskreise gebildet werden. Die Einteilung erfolgt nach Stadtquartieren. Diesen Kreisen können auch andere Gemeinden zugewiesen werden.
+<sup>3</sup> Für die Städte Zürich und Winterthur können mehrere Notariatskreise gebildet werden. Die Einteilung erfolgt nach Stadtquartieren. Diesen Kreisen können auch andere Gemeinden zugewiesen werden.
 
 ###### § 3 Stellvertretung
 
-Das Obergericht bezeichnet für jedes Notariat ein benachbartes Notariat als stellvertretendes Amt.
+<sup>1</sup> Das Obergericht bezeichnet für jedes Notariat ein benachbartes Notariat als stellvertretendes Amt.
 
-Das Obergericht kann die Stellvertretung anders ordnen, insbesondere bei längerdauernder Verhinderung oder bei Tod eines Notars sowie bei vorübergehender Überlastung eines Notariats.
+<sup>2</sup> Das Obergericht kann die Stellvertretung anders ordnen, insbesondere bei längerdauernder Verhinderung oder bei Tod eines Notars sowie bei vorübergehender Überlastung eines Notariats.
 
 ###### § 4 Örtliche Zuständigkeit
 
-Die örtliche Zuständigkeit der Notariate richtet sich nach den für die Erfüllung der betreffenden Aufgabe massgebenden Bestimmungen.
+<sup>1</sup> Die örtliche Zuständigkeit der Notariate richtet sich nach den für die Erfüllung der betreffenden Aufgabe massgebenden Bestimmungen.
 
-Der Kantonsrat regelt die Zuständigkeit, wenn sie nicht nach Abs. 1 bestimmt ist.
+<sup>2</sup> Der Kantonsrat regelt die Zuständigkeit, wenn sie nicht nach Abs. 1 bestimmt ist.
 
 ###### § 5 Besondere Zuständigkeit
 
@@ -59,23 +61,26 @@ Durch eidgenössisches oder kantonales Recht können besondere Aufgaben bestimmt
 
 ###### § 6 Ausbildung
 
-Die Ausbildung zum Notar erfolgt über eine Lehre oder Mittelschule oder über ein Studium.
+<sup>1</sup> Die Ausbildung zum Notar erfolgt über eine Lehre oder Mittelschule oder über ein Studium.
 
-Die Ausbildung über Lehre oder Mittelschule umfasst:
+<sup>2</sup> Die Ausbildung über Lehre oder Mittelschule umfasst:
 
-- a) eine erfolgreich abgeschlossene kaufmännische Lehre oder Mittelschule;
-- b) eine mehrjährige praktische Tätigkeit nach Lehr- oder Mittelschulabschluss auf einem zürcherischen Notariat;
-- c) ein auf die Prüfungsfächer bezogenes Teilstudium an einer schweizerischen Hochschule. Die Ausbildung über ein Studium umfasst:
-- a) ein erfolgreich abgeschlossenes Studium der Rechtswissenschaft an einer schweizerischen Hochschule;
-- b) eine praktische Tätigkeit auf einem zürcherischen Notariat, deren Dauer jener gemäss Abs. 2 lit. b entspricht.
+- a. eine erfolgreich abgeschlossene kaufmännische Lehre oder Mittelschule;
+- b. eine mehrjährige praktische Tätigkeit nach Lehr- oder Mittelschulabschluss auf einem zürcherischen Notariat;
+- c. ein auf die Prüfungsfächer bezogenes Teilstudium an einer schweizerischen Hochschule.
+
+<sup>3</sup> Die Ausbildung über ein Studium umfasst:
+
+- a. ein erfolgreich abgeschlossenes Studium der Rechtswissenschaft an einer schweizerischen Hochschule;
+- b. eine praktische Tätigkeit auf einem zürcherischen Notariat, deren Dauer jener gemäss Abs. 2 lit. b entspricht.
 
 ###### § 7 Fähigkeitsprüfung; Ausweis für Notar-Stellvertreter
 
-Nach der Ausbildung werden handlungsfähige, vertrauenswürdige Schweizer Bürger auf Gesuch zur Fähigkeitsprüfung zugelassen.
+<sup>1</sup> Nach der Ausbildung werden handlungsfähige, vertrauenswürdige Schweizer Bürger auf Gesuch zur Fähigkeitsprüfung zugelassen.
 
-Die Fähigkeitsprüfung wird unter Aufsicht des Obergerichtes durch eine von ihm gewählte Prüfungskommission abgenommen. Sie erstreckt sich auf die zur Erfüllung der Aufgaben des Notars erforderlichen Kenntnisse und Fähigkeiten.
+<sup>2</sup> Die Fähigkeitsprüfung wird unter Aufsicht des Obergerichtes durch eine von ihm gewählte Prüfungskommission abgenommen. Sie erstreckt sich auf die zur Erfüllung der Aufgaben des Notars erforderlichen Kenntnisse und Fähigkeiten.
 
-Nach bestandener Prüfung erhält der Bewerber einen Fähigkeitsausweis, der ihn berechtigt, für eine bestimmte Zeit auf einem zürcherischen Notariat als Notar-Stellvertreter tätig zu sein.
+<sup>3</sup> Nach bestandener Prüfung erhält der Bewerber einen Fähigkeitsausweis, der ihn berechtigt, für eine bestimmte Zeit auf einem zürcherischen Notariat als Notar-Stellvertreter tätig zu sein.
 
 ###### § 8 Wahlfähigkeitszeugnis
 
@@ -93,43 +98,43 @@ Der Notar wird von den Stimmberechtigten des Notariatskreises aus den Bewerbern 
 
 ###### § 11 Aufgaben
 
-Der Notar leitet das Notariat.
+<sup>1</sup> Der Notar leitet das Notariat.
 
-Er nimmt die Amtshandlungen vor, soweit er sie nicht einem Mitarbeiter überträgt.
+<sup>2</sup> Er nimmt die Amtshandlungen vor, soweit er sie nicht einem Mitarbeiter überträgt.
 
-Der Notar ist für eine zweckmässige Arbeitsorganisation besorgt, beaufsichtigt seine Mitarbeiter und erteilt ihnen die für eine geordnete Amtsführung erforderlichen Anweisungen. Er vertritt das Notariat gegenüber den vorgesetzten Behörden und nach aussen.
+<sup>3</sup> Der Notar ist für eine zweckmässige Arbeitsorganisation besorgt, beaufsichtigt seine Mitarbeiter und erteilt ihnen die für eine geordnete Amtsführung erforderlichen Anweisungen. Er vertritt das Notariat gegenüber den vorgesetzten Behörden und nach aussen.
 
 ## 3. Mitarbeiter
 
 ###### § 12 Notar-Stellvertreter
 
-Das Obergericht bewilligt den Notariaten die erforderlichen Notar-Stellvertreter.
+<sup>1</sup> Das Obergericht bewilligt den Notariaten die erforderlichen Notar-Stellvertreter.
 
-Als Notar-Stellvertreter kann angestellt werden, wer das Wahlfähigkeitszeugnis besitzt oder einen Fähigkeitsausweis, der zur Ausübung dieser Funktion berechtigt.[^2]
+<sup>2</sup> Als Notar-Stellvertreter kann angestellt werden, wer das Wahlfähigkeitszeugnis besitzt oder einen Fähigkeitsausweis, der zur Ausübung dieser Funktion berechtigt.[^3]
 
-Der Notar-Stellvertreter ist befugt, alle einem Notar obliegenden Amtshandlungen vorzunehmen. Seine Verfügungen sind solchen des Notars gleichgestellt.
+<sup>3</sup> Der Notar-Stellvertreter ist befugt, alle einem Notar obliegenden Amtshandlungen vorzunehmen. Seine Verfügungen sind solchen des Notars gleichgestellt.
 
-###### § 13 Beamte und Angestellte mit erweiterten Befugnissen – a) im Beurkundungswesen
+###### § 13 Beamte und Angestellte mit erweiterten Befugnissen – a. Im Beurkundungswesen
 
-Das Obergericht kann Angestellte[^2] ermächtigen
+Das Obergericht kann Angestellte[^3] ermächtigen
 
-- a) zur Aufnahme von Wechselprotesten;
-- b) zur Beurkundung von Rechtsgeschäften über dingliche und vormerkbare Rechte an Grundstücken;
-- c) zu Beglaubigungen.
+- a. zur Aufnahme von Wechselprotesten;
+- b. zur Beurkundung von Rechtsgeschäften über dingliche und vormerkbare Rechte an Grundstücken;
+- c. zu Beglaubigungen.
 
-###### § 14 b) im Grundbuchwesen
+###### § 14 b. Im Grundbuchwesen
 
-Das Obergericht kann Angestellte[^2] zur Anlegung und Führung des Grundbuchs sowie der kantonalen übergangsrechtlichen Grundbucheinrichtungen und des Verzeichnisses über die Korporationsteilrechte ermächtigen.
+<sup>1</sup> Das Obergericht kann Angestellte[^3] zur Anlegung und Führung des Grundbuchs sowie der kantonalen übergangsrechtlichen Grundbucheinrichtungen und des Verzeichnisses über die Korporationsteilrechte ermächtigen.
 
-Die Abweisung von Grundbuchanmeldungen und die Unterzeichnung von Schuldbriefen sind den Notaren und den Notar-Stellvertretern vorbehalten.
+<sup>2</sup> Die Abweisung von Grundbuchanmeldungen und die Unterzeichnung von Schuldbriefen sind den Notaren und den Notar-Stellvertretern vorbehalten.
 
-###### § 15 c) im Konkurswesen
+###### § 15 c. Im Konkurswesen
 
-Das Obergericht kann Angestellte[^2] ermächtigen, Konkursinventare aufzunehmen und Zwangsversteigerungen durchzuführen.
+<sup>1</sup> Das Obergericht kann Angestellte[^3] ermächtigen, Konkursinventare aufzunehmen und Zwangsversteigerungen durchzuführen.
 
-Die Zwangsversteigerung von Grundstücken bleibt den Notaren und Notar-Stellvertretern vorbehalten.
+<sup>2</sup> Die Zwangsversteigerung von Grundstücken bleibt den Notaren und Notar-Stellvertretern vorbehalten.
 
-###### § 16 d) Anforderungen
+###### § 16 d. Anforderungen
 
 Die Erteilung erweiterter Befugnisse setzt ausreichende Ausbildung und Erfahrung voraus. Sie kann vom erfolgreichen Besuch von Fachkursen oder vom Bestehen einer Fachprüfung abhängig gemacht werden.
 
@@ -143,82 +148,88 @@ Die Notariate bilden Lehrlinge zu kaufmännischen Angestellten mit entsprechende
 
 Die Notare und ihre Mitarbeiter unterstehen dem kantonalen Personalrecht.
 
-###### § 19[^2] Anstellungsbehörde
+###### § 19[^3] Anstellungsbehörde
 
 Die Anstellung der Notar-Stellvertreter und der übrigen Mitarbeiter erfolgt auf Antrag des Notars durch das Obergericht.
 
 ###### § 20 Ausstand
 
-Der Notar darf keine Amtshandlung vornehmen, wenn von der Sache betroffen sind:
+<sup>1</sup> Der Notar darf keine Amtshandlung vornehmen, wenn von der Sache betroffen sind:
 
-- a) er selbst;
-- b) Ehegatte, Verlobte, bis zum dritten Grad Verwandte und Verschwägerte;
-- c) mit ihm im gemeinsamen Haushalt lebende Personen;
-- d) eine von ihm vertretene Person;
-- e) eine Personenverbindung ohne Rechtspersönlichkeit, an welcher er beteiligt ist;
-- f) eine juristische Person, sofern er einem ihrer Organe angehört oder an ihr finanziell massgeblich beteiligt ist. Die gleichen Ausstandsgründe gelten für seine Mitarbeiter. In allen Fällen, in denen der Notar im Ausstand ist, dürfen auch seine Mitarbeiter nicht tätig sein.
+- a. er selbst;
+- b. [^1] Ehegatte; Verlobte; eingetragener Partner; eine Person, mit der er in faktischer Lebensgemeinschaft lebt; bis zum dritten Grad Verwandte und Verschwägerte;
+- c. mit ihm im gemeinsamen Haushalt lebende Personen;
+- d. eine von ihm vertretene Person;
+- e. eine Personenverbindung ohne Rechtspersönlichkeit, an welcher er beteiligt ist;
+- f. eine juristische Person, sofern er einem ihrer Organe angehört oder an ihr finanziell massgeblich beteiligt ist.
+
+<sup>2</sup> Die gleichen Ausstandsgründe gelten für seine Mitarbeiter.
+
+<sup>3</sup> In allen Fällen, in denen der Notar im Ausstand ist, dürfen auch seine Mitarbeiter nicht tätig sein.
 
 ###### § 21 Unerlaubte Tätigkeiten
 
 Dem Notar und seinen Mitarbeitern sind der Handel mit Grundstücken und Schuldbriefen sowie die Vermittlung von Grundstücken verboten.
 
-###### § 22[^2] Ordnungsstrafen
+###### § 22[^3] Ordnungsstrafen
 
-Ordnungsstrafen gemäss Art. 14 Abs. 2 SchKG[^3] und Art. 957 Abs. 2 ZGB[^4], die über Rüge, Verweis und Busse hinausgehen, können nur durch das Obergericht angeordnet werden.
+Ordnungsstrafen gemäss Art. 14 Abs. 2 SchKG[^4] und Art. 957 Abs. 2 ZGB[^5], die über Rüge, Verweis und Busse hinausgehen, können nur durch das Obergericht angeordnet werden.
 
 # III. Haftung
 
-###### § 23[^5]
+###### § 23[^6]
 
 # IV. Gebühren
 
 ###### § 24 Grundsatz
 
-Die Notariate erheben für ihre Amtshandlungen Gebühren. Die Gebühren fallen in die Staatskasse.
+<sup>1</sup> Die Notariate erheben für ihre Amtshandlungen Gebühren.
+
+<sup>2</sup> Die Gebühren fallen in die Staatskasse.
 
 ###### § 25 Handänderungen und Pfandrechte
 
-Bei Eigentumsänderungen und Errichtung oder Erhöhung von Grundpfandrechten werden für die Beurkundung eine Gebühr von 1‰ und für den Grundbucheintrag eine Gebühr von 2 <sup>1</sup>⁄<sub>2</sub> ‰ des Verkehrswerts oder der Pfandsumme erhoben.
+<sup>1</sup> Bei Eigentumsänderungen und Errichtung oder Erhöhung von Grundpfandrechten werden für die Beurkundung eine Gebühr von 1‰ und für den Grundbucheintrag eine Gebühr von 2 <sup>1</sup>⁄<sub>2</sub> ‰ des Verkehrswerts oder der Pfandsumme erhoben.
 
-Der Kantonsrat setzt Mindestansätze fest.
+<sup>2</sup> Der Kantonsrat setzt Mindestansätze fest.
 
-Für Errichtung und Erhöhung von Grundpfandrechten bei gleichzeitiger Löschung oder Teillöschung solcher Rechte zu Lasten des gleichen Pfandes setzt der Kantonsrat ermässigte Gebühren fest.
+<sup>3</sup> Für Errichtung und Erhöhung von Grundpfandrechten bei gleichzeitiger Löschung oder Teillöschung solcher Rechte zu Lasten des gleichen Pfandes setzt der Kantonsrat ermässigte Gebühren fest.
 
-Für die Eintragung der Erbfolge wird eine Kanzleigebühr erhoben.
+<sup>4</sup> Für die Eintragung der Erbfolge wird eine Kanzleigebühr erhoben.
 
 ###### § 26 Gesellschaftsrecht
 
-Für die öffentliche Beurkundung der Gründung einer Handelsgesellschaft oder der Erhöhung ihres Kapitals sowie der Abtretung von Anteilsrechten an einer solchen Gesellschaft wird eine Gebühr von 1‰ des Kapitals, des Erhöhungs- oder des abgetretenen Anteilsbetrages erhoben. Ist bei Abtretungen die Gegenleistung höher, wird die Gebühr darauf berechnet.
+<sup>1</sup> Für die öffentliche Beurkundung der Gründung einer Handelsgesellschaft oder der Erhöhung ihres Kapitals sowie der Abtretung von Anteilsrechten an einer solchen Gesellschaft wird eine Gebühr von 1‰ des Kapitals, des Erhöhungs- oder des abgetretenen Anteilsbetrages erhoben. Ist bei Abtretungen die Gegenleistung höher, wird die Gebühr darauf berechnet.
 
-Der Kantonsrat setzt Mindest- und Höchstansätze fest.
+<sup>2</sup> Der Kantonsrat setzt Mindest- und Höchstansätze fest.
 
 ###### § 27 Übrige Amtshandlungen
 
-Für die übrigen Amtshandlungen setzt der Kantonsrat die Gebühren durch Verordnung[^6] fest. Sie sollen dem Zeitaufwand und der Bedeutung des Geschäftes angepasst sein. Für Beurkundungen und Grundbucheinträge können sie, vorbehältlich höherer Mindestansätze, bis zu 1‰ des betroffenen Kapitals oder des Werts des betreffenden Rechts betragen.
+Für die übrigen Amtshandlungen setzt der Kantonsrat die Gebühren durch Verordnung[^7] fest. Sie sollen dem Zeitaufwand und der Bedeutung des Geschäftes angepasst sein. Für Beurkundungen und Grundbucheinträge können sie, vorbehältlich höherer Mindestansätze, bis zu 1‰ des betroffenen Kapitals oder des Werts des betreffenden Rechts betragen.
 
 ###### § 28 Verfahren, Gebührenfreiheit und Erlass
 
-Der Kantonsrat regelt durch Verordnung[^6] das Verfahren der Gebührenerhebung, die Gebührenfreiheit und den Gebührenerlass.
+Der Kantonsrat regelt durch Verordnung[^7] das Verfahren der Gebührenerhebung, die Gebührenfreiheit und den Gebührenerlass.
 
 ###### § 29 Gebührenschuldner
 
-Die Gebühren werden von der Person geschuldet, welche die Amtshandlung verlangt hat. Bei Eigentumsänderungen werden sie von beiden Parteien zu gleichen Teilen geschuldet.
+<sup>1</sup> Die Gebühren werden von der Person geschuldet, welche die Amtshandlung verlangt hat. Bei Eigentumsänderungen werden sie von beiden Parteien zu gleichen Teilen geschuldet.
 
-Geht das Begehren von mehreren Personen aus, haften sie solidarisch. Bei Eigentumsänderungen an Grundstücken und Errichtung oder Erhöhung von Grundpfandrechten gilt die Solidarhaftung auch für Grundstückerwerber und Pfandrechtsgläubiger.
+<sup>2</sup> Geht das Begehren von mehreren Personen aus, haften sie solidarisch. Bei Eigentumsänderungen an Grundstücken und Errichtung oder Erhöhung von Grundpfandrechten gilt die Solidarhaftung auch für Grundstückerwerber und Pfandrechtsgläubiger.
 
-Unter den Parteien bleiben Rückgriffsansprüche und abweichende Vereinbarungen vorbehalten.
+<sup>3</sup> Unter den Parteien bleiben Rückgriffsansprüche und abweichende Vereinbarungen vorbehalten.
 
 ###### § 30 Überwachung der Gebührenerhebung
 
-Die Finanzdirektion lässt die Gebührenerhebung durch das Notariatsinspektorat überwachen.
+<sup>1</sup> Die Finanzdirektion lässt die Gebührenerhebung durch das Notariatsinspektorat überwachen.
 
-Bei unrichtiger Festsetzung der Gebühren durch das Notariat kann das Notariatsinspektorat die Rückerstattung oder den Nachbezug anordnen. Das Nachforderungsrecht erlischt zwei Jahre nach der unrichtigen Rechnungstellung.
+<sup>2</sup> Bei unrichtiger Festsetzung der Gebühren durch das Notariat kann das Notariatsinspektorat die Rückerstattung oder den Nachbezug anordnen. Das Nachforderungsrecht erlischt zwei Jahre nach der unrichtigen Rechnungstellung.
 
 ###### § 31 Rechtsmittel
 
-Gegen Verfügungen, die sich auf die Notariats- und Grundbuchgebühren beziehen, kann gemäss Verwaltungsrechtspflegegesetz[^7] bei der Finanzdirektion Rekurs erhoben werden.
+<sup>1</sup> Gegen Verfügungen, die sich auf die Notariats- und Grundbuchgebühren beziehen, kann gemäss Verwaltungsrechtspflegegesetz[^8] bei der Finanzdirektion Rekurs erhoben werden.
 
-Gegen Rekursentscheide der Finanzdirektion kann beim Verwaltungsgericht Beschwerde erhoben werden.
+<sup>2</sup> Gegen Rekursentscheide der Finanzdirektion kann beim Verwaltungsgericht Beschwerde erhoben werden.
 
 # V. Notariatsverwaltung und Aufsicht
 
@@ -226,83 +237,78 @@ Gegen Rekursentscheide der Finanzdirektion kann beim Verwaltungsgericht Beschwer
 
 Die Notariatsverwaltung obliegt dem Obergericht.
 
-###### § 33 Aufsicht – a) Bezirksgericht
+###### § 33 Aufsicht – a. Bezirksgericht
 
-Untere Aufsichtsbehörde ist das Bezirksgericht. Vorbehalten bleibt § 218 Abs. 1 ZPO[^8].
+<sup>1</sup> Untere Aufsichtsbehörde ist das Bezirksgericht. Vorbehalten bleibt § 218 Abs. 1 ZPO[^9].
 
-Gegen Verfügungen der Notariate, die sich nicht auf die Notariats- und Grundbuchgebühren beziehen, sowie wegen Verweigerung oder Verzögerung einer Amtshandlung oder wegen anderen Verletzungen von Amtspflichten kann beim Bezirksgericht Beschwerde erhoben werden. §§ 108 und 109 GVG[^9] sind sinngemäss anwendbar.
+<sup>2</sup> Gegen Verfügungen der Notariate, die sich nicht auf die Notariats- und Grundbuchgebühren beziehen, sowie wegen Verweigerung oder Verzögerung einer Amtshandlung oder wegen anderen Verletzungen von Amtspflichten kann beim Bezirksgericht Beschwerde erhoben werden. §§ 108 und 109 GVG[^10] sind sinngemäss anwendbar.
 
-###### § 34 b) Obergericht
+###### § 34 b. Obergericht
 
-Obere Aufsichtsbehörde ist das Obergericht.
+<sup>1</sup> Obere Aufsichtsbehörde ist das Obergericht.
 
-Gegen Beschwerdeentscheide gemäss § 33 Abs. 2 kann beim Obergericht Rekurs erhoben werden. § 110 GVG[^9] ist anwendbar.
+<sup>2</sup> Gegen Beschwerdeentscheide gemäss § 33 Abs. 2 kann beim Obergericht Rekurs erhoben werden. § 110 GVG[^10] ist anwendbar.
 
 ###### § 35 Notariatsinspektorat
 
-Dem Obergericht ist das Notariatsinspektorat angegliedert. Das Notariatsinspektorat übt die unmittelbare Aufsicht über die Amtsführung der Notariate aus, insbesondere durch regelmässige Besuche, und kontrolliert das Rechnungswesen.
+<sup>1</sup> Dem Obergericht ist das Notariatsinspektorat angegliedert.
 
-Das Obergericht kann dem Notariatsinspektorat weitere Aufgaben übertragen.
+<sup>2</sup> Das Notariatsinspektorat übt die unmittelbare Aufsicht über die Amtsführung der Notariate aus, insbesondere durch regelmässige Besuche, und kontrolliert das Rechnungswesen.
 
-Das Obergericht stellt die Notariatsinspektoren und ihre Adjunkte an.[^2]
+<sup>3</sup> Das Obergericht kann dem Notariatsinspektorat weitere Aufgaben übertragen.
 
-§ 21 ist auch auf sie anwendbar.
+<sup>4</sup> Das Obergericht stellt die Notariatsinspektoren und ihre Adjunkte an.[^3] § 21 ist auch auf sie anwendbar.
 
 # VI. Schlussbestimmungen
 
 ###### § 36 Erlasse des Kantonsrates
 
-Der Kantonsrat erlässt eine Verordnung über die Notariats- und Grundbuchgebühren[^6].
+<sup>1</sup> Der Kantonsrat erlässt eine Verordnung über die Notariats- und Grundbuchgebühren[^7].
 
-Er beschliesst über die Einteilung des Kantons in Notariatskreise, deren Benennung und den Sitz der Notariate[^10].
+<sup>2</sup> Er beschliesst über die Einteilung des Kantons in Notariatskreise, deren Benennung und den Sitz der Notariate[^11].
 
 ###### § 37 Verordnungen des Obergerichtes
 
 Das Obergericht regelt durch Verordnung:
 
-- a) die Ausbildung und Wahlfähigkeit der Notare gemäss §§ 6–9 dieses Gesetzes;
-- b) die Voraussetzungen der Erteilung der erweiterten Befugnisse an Angestellte[^2] sowie die Durchführung der Fachprüfung;
-- c) die Amtsführung der Notariate;
-- d) die Notariatsverwaltung.
+- a. die Ausbildung und Wahlfähigkeit der Notare gemäss §§ 6–9 dieses Gesetzes;
+- b. die Voraussetzungen der Erteilung der erweiterten Befugnisse an Angestellte[^3] sowie die Durchführung der Fachprüfung;
+- c. die Amtsführung der Notariate;
+- d. die Notariatsverwaltung.
 
 ###### § 38 Aufhebung bisherigen Rechts
 
 Die nachstehenden Gesetze werden aufgehoben:
 
-- a) das Gesetz betreffend die Einteilung des Kantons in Notariatskreise, die Amtsstellung der Notare und die Notariatsgebühren vom 14. Dezember 1873;
-- b) das Gesetz betreffend die Organisation der Notariatskanzleien vom 28. Juli 1907.
+- a. das Gesetz betreffend die Einteilung des Kantons in Notariatskreise, die Amtsstellung der Notare und die Notariatsgebühren vom 14. Dezember 1873;
+- b. das Gesetz betreffend die Organisation der Notariatskanzleien vom 28. Juli 1907.
 
 ###### § 39 Änderung bisherigen Rechts
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a) das Gerichtsverfassungsgesetz vom 13. Juni 1976: . . .[^11]
-- b) das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch (EG zum ZGB) vom 2. April 1911: . . .[^11]
-- c) das Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 27. Mai 1913: . . .[^12]
+- a. das Gerichtsverfassungsgesetz vom 13. Juni 1976: . . .[^12]
+- b. das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch (EG zum ZGB) vom 2. April 1911: . . .[^12]
+- c. das Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 27. Mai 1913: . . .[^13]
 
 ###### § 40 Inkrafttreten
 
-Dieses Gesetz untersteht der Volksabstimmung.
+<sup>1</sup> Dieses Gesetz untersteht der Volksabstimmung.
 
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^13].
+<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^14].
 
-<sup>243</sup>
-
-<sup>271</sup>
-
-<sup>312</sup>
-
-[^1]: OS 49, 423.
-[^2]: Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
-[^3]: SR 281.1.
-[^4]: SR 210.0.
-[^5]: Aufgehoben durch Haftungsgesetz (Änderung vom 2. Dezember 1990; OS 51, 355). In Kraft seit 1. Juli 1991 (OS 51, 358).
-[^6]: .
-[^7]: 175.2.
-[^8]: .
-[^9]: 211.1.
-[^10]: 242.5.
-[^11]: Text siehe OS 49, 430.
-[^12]: Text siehe OS 49, 431.
-[^13]: In Kraft seit 1. Januar 1989 (OS 50, 530).
-[^14]: .
+[^1]: Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In Kraft seit 1. Januar 2008.
+[^2]: OS 49, 423.
+[^3]: Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
+[^4]: SR 281.1.
+[^5]: SR 210.0.
+[^6]: Aufgehoben durch Haftungsgesetz (Änderung vom 2. Dezember 1990; OS 51, 355). In Kraft seit 1. Juli 1991 (OS 51, 358).
+[^7]: LS 243.
+[^8]: LS 175.2.
+[^9]: LS 271.
+[^10]: LS 211.1.
+[^11]: LS 242.5.
+[^12]: Text siehe OS 49, 430.
+[^13]: Text siehe OS 49, 431.
+[^14]: In Kraft seit 1. Januar 1989 (OS 50, 530).
+[^15]: LS 312.
