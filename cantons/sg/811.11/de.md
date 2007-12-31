@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "811.11"
 title: "Steuerverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/80310/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/80311/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16243"
 format: "pdf"
 ---
@@ -365,11 +365,11 @@ Als Verwaltungskosten abziehbar sind auch die notwendigen tatsächlichen
 Auslagen des Steuerpflichtigen, soweit sie nicht Entschädigung für eigene
 Arbeit darstellen.
 b) Pauschalabzug (Art. 44 Abs. 4 StG)
-Art. 29.
+Art. 29.24
 1
 Für vorwiegend Wohnzwecken dienende Liegenschaften kann anstelle der
-tatsächlichen Kosten ein Pauschalabzug von 20 Prozent des
-Bruttomietertrages oder des angerechneten Eigenmietwertes geltend gemacht
+tatsächlichen Kosten ein Pauschalabzug von 20 Prozent des Bruttomietertrags
+ohne Nebenkosten oder des angerechneten Eigenmietwerts geltend gemacht
 
 werden.
 2
@@ -377,9 +377,9 @@ Der Steuerpflichtige kann für jede Veranlagungsperiode und für jede
 Liegenschaft zwischen dem Abzug der tatsächlichen Kosten und dem
 Pauschalabzug wählen.
 
-Art. 29bis.24
-Art. 29ter.25
-Art. 29quater.26
+Art. 29bis.25
+Art. 29ter.26
+Art. 29quater.27
 Sozialabzüge beim Einkommen (Art. 48 Abs. 1 lit. a und Art. 290 Abs. 1 lit. b
 StG)
 Art. 30.
@@ -387,17 +387,17 @@ Art. 30.
 Als Kinder gelten die leiblichen Kinder sowie die Adoptiv-, Stief- und
 Pflegekinder.
 Anteile an Anlagefonds (Art. 53 Abs. 3 StG)
-Art. 30a.27
+Art. 30a.28
 1 Den Anlagefonds sind die kollektiven Kapitalanlagen nach dem
-eidgenössischen Kollektivanlagengesetz vom 23. Juni 200628 gleichgestellt.
+eidgenössischen Kollektivanlagengesetz vom 23. Juni 200629 gleichgestellt.
 Verkehrs- und Ertragswert (Art. 57 Abs. 1 und Art. 58 StG)
-Art. 30bis.29
+Art. 30bis.30
 1 Der Verkehrswert und der Ertragswert nach Art. 57 Abs. 1 und Art. 58 des
-Steuergesetzes vom 9. April 199830 werden im Verfahren nach dem Gesetz
-über die Durchführung der Grundstückschätzung vom 9. November 200031
+Steuergesetzes vom 9. April 199831 werden im Verfahren nach dem Gesetz
+über die Durchführung der Grundstückschätzung vom 9. November 200032
 ermittelt. Sie werden ohne Neubeurteilung der Schätzung im Sinn des
 Gesetzes über die Durchführung der Grundstückschätzung vom 9. November
-200032 an die Entwicklung der Marktpreise angepasst, wenn sich diese im
+200033 an die Entwicklung der Marktpreise angepasst, wenn sich diese im
 Vergleich zum Stand der letzten Wertermittlung um mehr als 10 Prozent
 verändert haben.
 2 Bei Neu-, Um- und Anbauten, für die noch keine Schätzung gemäss Abs. 1
@@ -423,7 +423,7 @@ Art. 32.
 steuerfreien Beträge abgezogen.
 Bemessung des Einkommens bei selbständiger Erwerbstätigkeit
 (Art. 67 Abs. 2 StG)
-Art. 32bis.33
+Art. 32bis.34
 1
 Die ordentlichen Gewinne werden nur bei unterjähriger Steuerpflicht und
 zugleich unterjährigem Geschäftsjahr für die Satzbestimmung auf Grund der
@@ -433,7 +433,7 @@ die ordentlichen Gewinne für die Satzbestimmung nur auf Grund der Dauer
 des Geschäftsjahres auf zwölf Monate umgerechnet.
 Bemessung des Vermögens bei Vermögensanfall von Todes wegen
 (Art. 68 Abs. 4 StG)
-Art. 32ter.34
+Art. 32ter.35
 1
 Erbt der Steuerpflichtige während der Steuerperiode Vermögen, wird die
 Veranlagung des Vermögens nur angepasst, wenn der Vermögensanfall
@@ -442,12 +442,12 @@ mindestens Fr. 50 000.- beträgt.
 
 Anlagefonds mit direktem Grundbesitz und Investmentgesellschaften (Art. 70
 Abs. 2 StG)
-Art. 32quater.35
+Art. 32quater.36
 1 Den Anlagefonds mit direktem Grundbesitz sind die kollektiven
 Kapitalanlagen mit direktem Grundbesitz nach Art. 58 des eidgenössischen
-Kollektivanlagengesetzes vom 23. Juni 200636 gleichgestellt.
+Kollektivanlagengesetzes vom 23. Juni 200637 gleichgestellt.
 2 Die Investmentgesellschaften mit festem Kapital nach Art. 110 des
-Kollektivanlagengesetzes vom 23. Juni 2006 37 werden wie
+Kollektivanlagengesetzes vom 23. Juni 2006 38 werden wie
 Kapitalgesellschaften nach Art. 70 Abs. 1 Bst. a des Steuergesetzes besteuert.
 
 Zweiter Abschnitt: Gewinn- und Kapitalsteuern
@@ -467,9 +467,9 @@ Personen persönlich zuzurechnen sind.
 Wirtschaftliche Zugehörigkeit (Art. 72 Abs. 3 StG)
 Art. 34.
 1 Die Vorschrift der Einkommenssteuer über die Qualifikation als
-Betriebsstätte 38 wird sachgemäss angewendet.
+Betriebsstätte 39 wird sachgemäss angewendet.
 Umfang der Steuerpflicht (Art. 73 Abs. 1 zweiter Satz StG)
-Art. 35.39
+Art. 35.40
 1 Die Voraussetzungen für das Vorliegen einer ausländischen Betriebsstätte
 werden nach den Bruttoumsätzen bestimmt. Sie müssen für jede
 Steuerperiode erfüllt sein, für die eine Steuerausscheidung geltend gemacht
@@ -499,7 +499,7 @@ zum Zwecke der Steuerumgehung erfolgt, namentlich bei der Übernahme
 wirtschaftlich liquidierter oder nur noch aus einem Aktienmantel bestehender
 Gesellschaften.
 Ausnahmen von der Steuerpflicht (Art. 80 StG)
-Art. 38.40
+Art. 38.41
 1
 Juristische Personen, deren Gewinn und Kapital auf die Dauer teilweise
 ausschliesslich öffentlichen oder gemeinnützigen Zwecken dienen, können
@@ -513,7 +513,7 @@ Wasserversorgung.
 3
 Von der Steuerpflicht sind ausserdem die kollektiven Kapitalanlagen mit
 direktem Grundbesitz nach dem eidgenössischen Kollektivanlagengesetz vom
-23. Juni 200641 befreit, sofern deren Anleger ausschliesslich steuerbefreite
+23. Juni 200642 befreit, sofern deren Anleger ausschliesslich steuerbefreite
 Einrichtungen der beruflichen Vorsorge nach Art. 80 Abs. 1 Bst. e des
 Steuergesetzes oder steuerbefreite inländische Sozialversicherungs- und
 Ausgleichskassen nach Art. 80 Abs. 1 Bst. f des Steuergesetzes sind. Sie
@@ -532,22 +532,22 @@ jeweiligen Endverkaufspreis abzüglich einer angemessenen Gewinnmarge.
 Den beteiligten Personen steht der Nachweis der Richtigkeit einer anderen
 Bewertung aufgrund besonderer Umstände offen.
 b) Anlagefonds mit direktem Grundbesitz (Art. 82 Abs. 3 StG)
-Art. 40.42
+Art. 40.43
 1
 Den Anlagefonds sind die kollektiven Kapitalanlagen nach dem
-eidgenössischen Kollektivanlagengesetz vom 23. Juni 200643 gleichgestellt.
+eidgenössischen Kollektivanlagengesetz vom 23. Juni 200644 gleichgestellt.
 Zu ihrem steuerbaren Gewinn gehören auch die Gewinne aus der
 Veräusserung von direktem Grundbesitz.
 c) Freiwillige Zuwendungen
 (Art. 84 Abs. 2 Bst. c StG)
-Art. 41.44
+Art. 41.45
 1
 Freiwillige Zuwendungen sind nicht geschäftsmässig begründet, soweit sie
 vorwiegend im Interesse von Personen geleistet werden, die der zuwendenden
 juristischen Person nahestehen.
 d) Abschreibungen, Wertberichtigungen, Rückstellungen und
 Ersatzbeschaffungen (Art. 85 und 87 StG)
-Art. 42.45
+Art. 42.46
 1 Die Vorschriften der Einkommenssteuer über die Abschreibungen,
 Wertberichtigungen, Rückstellungen und Ersatzbeschaffungen werden
 sachgemäss angewendet.
@@ -561,11 +561,11 @@ Art. 43.
 1 Als Unterbilanz gilt der Betrag, der zur Deckung des Grundkapitals und der
 gesetzlichen Reserven fehlt.
 2
-Ein qualifizierter Fehlbetrag nach Art. 670 OR 46 ist nicht Voraussetzung für
+Ein qualifizierter Fehlbetrag nach Art. 670 OR 47 ist nicht Voraussetzung für
 die Verrechnung von Verlusten mit Sanierungsleistungen.
 1. Grundsatz und Anwendungsfälle
-Art. 44.47
-Art. 45.48
+Art. 44.48
+Art. 45.49
 3. Buchgewinne oder -verluste
 Art. 46.
 1
@@ -577,7 +577,7 @@ Beteiligungsrechte handelsrechtlich hätten abgeschrieben werden müssen
 (echter Fusionsverlust).
 2 Ein Fusionsgewinn gilt als Beteiligungsertrag, soweit die Gestehungskosten
 den Gewinnsteuerwert nicht übersteigen.
-Art. 47.49
+Art. 47.50
 
 5. Festhalten von stillen Reserven (Art. 88 Abs. 2 StG)
 Art. 48.
@@ -587,7 +587,7 @@ Domizilgesellschaft werden die stillen Reserven im Zeitpunkt des Übergangs
 festgehalten. Eine allfällige spätere Besteuerung beschränkt sich auf diesen
 Bestand an stillen Reserven, soweit sie im Zeitpunkt der Realisierung noch
 vorhanden sind.
-Art. 49.50
+Art. 49.51
 b) Ermässigungen für gemischte Beteiligungsgesellschaften
 (Art. 90 und Art. 284 StG)
 Art. 50.
@@ -636,10 +636,10 @@ Fabrikation, der Handel, die Erbringung von Dienstleistungen, die Ausübung
 von Treuhandfunktionen, die Akquisition, die Werbung und die Vermittlung
 von Geschäften.
 Anlagefonds (Art. 95, Art. 98 und Art. 99 StG)
-Art. 52bis.51
+Art. 52bis.52
 1
 Den Anlagefonds sind die kollektiven Kapitalanlagen nach dem
-eidgenössischen Kollektivanlagengesetz vom 23. Juni 200652 gleichgestellt.
+eidgenössischen Kollektivanlagengesetz vom 23. Juni 200653 gleichgestellt.
 Steuerperiode (Art. 102 Abs. 3 StG)
 Art. 53.
 1 Der Zeitpunkt des Geschäftsabschlusses kann mit Bewilligung des
@@ -657,6 +657,11 @@ Dritter Abschnitt: Quellensteuern für natürliche und juristische Personen
 A. Natürliche Personen mit steuerrechtlichem Wohnsitz oder Aufenthalt im
 Kanton
 
+Ausnahmen von der Quellensteuerpflicht (Art. 105 StG)
+Art. 53bis.54
+1 Von der Quellensteuerpflicht nach Art. 105 ff. des Steuergesetzes
+ausgenommen sind Einkünfte, die der Besteuerung nach Art. 61bis dieser
+Verordnung unterliegen.
 Steuerbare Leistungen (Art. 106 StG)
 Art. 54.
 1 Trinkgelder und Naturalleistungen werden in der Regel nach den für die
@@ -664,7 +669,7 @@ eidgenössische Alters- und Hinterlassenenversicherung geltenden Ansätzen
 bewertet.
 Steuerabzug
 a) Tarifarten (Art. 107 StG)
-Art. 55.53
+Art. 55.55
 1
 Der Steuerabzug an der Quelle wird nach Tarifen bemessen für:
 a) ledige, getrennt lebende, geschiedene oder verwitwete Steuerpflichtige;
@@ -687,7 +692,7 @@ b) Ausgestaltung (Art. 108 Abs. 1 und 2 StG)
 Art. 56.
 1
 Die Tarife werden für jede Steuerperiode nach den geltenden Steuersätzen,
-Abzügen und Sozialabzügen erstellt.54
+Abzügen und Sozialabzügen erstellt.56
 2
 Die Höhe des Staatssteueranteils bestimmt sich nach dem Steuerfuss der
 Steuerperiode. Für die Ermittlung der Gemeindesteueranteile wird auf das
@@ -695,9 +700,9 @@ mutmassliche gewogene Mittel der Gemeindesteuern der Vorperiode
 abgestellt.
 3
 Der Steuerabzug nach den Tarifen nach Art. 55 Abs. 1 lit. a bis c dieser
-Verordnung umfasst auch die Feuerwehrabgabe55 Deren Höhe wird nach dem
+Verordnung umfasst auch die Feuerwehrabgabe57 Deren Höhe wird nach dem
 Anhang 2 der Vollzugsverordnung zum Gesetz über den Feuerschutz
-bestimmt. 56.
+bestimmt. 58.
 c) Nachträgliche Gewährung von Abzügen (Art. 108 Abs. 3 StG)
 Art. 57.
 1 Ausländische Arbeitnehmer mit steuerrechtlichem Wohnsitz oder
@@ -706,28 +711,28 @@ Leistung folgenden Kalenderjahres beim kantonalen Steueramt schriftlich ein
 Begehren um nachträgliche Gewährung von Abzügen, die nicht in den Tarifen
 berücksichtigt sind, einreichen. Zuviel bezahlte Steuern werden zinslos
 zurückbezahlt.
-2
-Art. 186 des Steuergesetzes wird sachgemäss angewendet.
+2 Art. 186 des Steuergesetzes wird sachgemäss angewendet.
 Ergänzende ordentliche Veranlagung (Art. 111 StG)
 Art. 58.
-1 Bei der Ermittlung der ergänzenden ordentlichen Veranlagung werden
+1
+Bei der Ermittlung der ergänzenden ordentlichen Veranlagung werden
 allgemeine Abzüge und Sozialabzüge nur abgerechnet, soweit sie nicht im
 Quellensteuertarif berücksichtigt oder auf Begehren nachträglich gewährt
 werden.
+
 Nachträgliche ordentliche Veranlagung (Art. 112 StG)
 Art. 59.
 1
 Die nachträgliche ordentliche Veranlagung nach Art. 112 Abs. 1 des
 Steuergesetzes wird durchgeführt, wenn die Bruttoeinkünfte in einem
 Kalenderjahr Fr. 120 000.- übersteigen.
-2 In Fällen, in denen eine nachträgliche ordentliche Veranlagung durchgeführt
-
+2
+In Fällen, in denen eine nachträgliche ordentliche Veranlagung durchgeführt
 wird, kann auf die Erhebung der Quellensteuer verzichtet werden, wenn der
 Arbeitgeber hinreichende Sicherheit leistet.
-
 Wechsel zwischen Quellensteuerabzug und ordentlicher Veranlagung
 (Art. 113 StG)
-Art. 59bis.57
+Art. 59bis.59
 1 Bei Erhalt der Niederlassungsbewilligung oder bei Heirat mit einer Person,
 die das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt,
 unterliegen bisher der Quellensteuer unterworfene Personen ab Beginn des
@@ -745,11 +750,11 @@ Art. 60.
 1
 Als Tageseinkünfte gelten die steuerbaren Einkünfte, aufgeteilt auf die
 Auftritts- und Probetage.
-2
-Ist bei Gruppen der Anteil des einzelnen Mitglieds nicht bekannt oder
+2 Ist bei Gruppen der Anteil des einzelnen Mitglieds nicht bekannt oder
 schwer zu ermitteln, wird für die Bestimmung des Steuersatzes das
 durchschnittliche Tageseinkommen je Kopf berechnet.
-3 Der Pauschalabzug für Gewinnungskosten beträgt 20 Prozent der
+3
+Der Pauschalabzug für Gewinnungskosten beträgt 20 Prozent der
 Bruttoeinkünfte.
 4 Naturalleistungen werden in der Regel nach den für die eidgenössische
 Alters- und Hinterlassenenversicherung geltenden Ansätzen bewertet.
@@ -761,6 +766,29 @@ a) Fr. 300.- insgesamt bei Künstlern, Sportlern und Referenten;
 b) Fr. 300.- im Kalenderjahr bei Organen juristischer Personen und
 Hypothekargläubigern;
 c) Fr. 1000.- im Kalenderjahr bei Empfängern von Vorsorgeleistungen.
+Bbis. Natürliche Personen mit kleinen Arbeitsentgelten aus unselbständiger
+Erwerbstätigkeit60
+
+Der Quellensteuerpflicht unterliegende Personen
+Art. 61bis.61
+1 Arbeitnehmer unterliegen für kleine Arbeitsentgelte aus unselbständiger
+Erwerbstätigkeit einem Steuerabzug an der Quelle.
+2 Voraussetzung ist, dass der Arbeitgeber die Steuer im Rahmen des
+vereinfachten Abrechnungsverfahrens nach Art. 2 und 3 des Bundesgesetzes
+gegen die Schwarzarbeit vom 17. Juni 200562 entrichtet.
+Steuerbare Leistungen
+Art. 61ter.63
+1 Die Quellensteuer wird auf der Grundlage des vom Arbeitgeber der AHVAusgleichskasse gemeldeten Bruttolohnes ohne Berücksichtigung der übrigen
+Einkünfte, allfälliger Berufskosten und Sozialabzüge erhoben.
+Steuerabzug
+Art. 61quater.64
+1 Der Steuerabzug umfasst die Einkommenssteuern des Staates und der
+Gemeinden sowie die direkte Bundessteuer.
+2 Der Steuersatz für die Einkommenssteuern des Staates und der Gemeinden
+beträgt insgesamt 4,5 Prozent.
+3 Der Steuerabzug tritt an die Stelle der im ordentlichen Verfahren zu
+veranlagenden Steuern.
+
 C. Gemeinsame Bestimmungen
 
 Abrechnungsperiode (Art. 123 und Art. 187 Abs. 1 StG)
@@ -773,9 +801,13 @@ c) ein Kalenderjahr für juristische Personen bezüglich der Leistungen, die
 deren Organen ausgerichtet werden.
 2 In den übrigen Fällen gilt der Kalendermonat als Abrechnungsperiode.
 Bezugsprovision (Art. 124 StG)
-Art. 63.
+Art. 63.65
 1 Der Schuldner der steuerbaren Leistung erhält für seine Mitwirkung eine
-Bezugsprovision von 4 Prozent des abgelieferten Steuerbetrages.
+Bezugsprovision von 4 Prozent des abgelieferten Steuerbetrags.
+2 Die zuständige AHV-Ausgleichskasse erhält für den Bezug der
+Quellensteuer auf kleinen Arbeitsentgelten aus unselbständiger
+Erwerbstätigkeit66 eine Bezugsprovision, deren Höhe das Bundesrecht67
+festlegt.
 Internationale Verhältnisse (Art. 128 StG)
 a) Rückerstattung
 Art. 64.
@@ -790,8 +822,8 @@ b) nachweist, dass der Zufluss der Kapitalleistung der zuständigen
 Steuerbehörde seines Wohnsitzstaates bekannt ist.
 b) Verzicht auf Steuerabzug
 Art. 65.
-1 Weist ein Abkommen des Bundes zur Vermeidung einer
-
+1
+Weist ein Abkommen des Bundes zur Vermeidung einer
 Doppelbesteuerung das Besteuerungsrecht an einer Rente aus einer
 Einrichtung der beruflichen Vorsorge oder einer anerkannten Form der
 gebundenen Selbstvorsorge dem Wohnsitzstaat zu, wird von einem
@@ -799,6 +831,11 @@ Steuerabzug abgesehen.
 2 Der Schuldner der steuerbaren Leistung ist verpflichtet, sich den
 ausländischen Wohnsitz des Steuerpflichtigen schriftlich bestätigen zu lassen
 und diesen periodisch zu überprüfen.
+Gemeindeanteile (Art. 129 StG)
+Art. 65bis.68
+1 Die Gemeindeanteile an den Steuern auf kleinen Arbeitsentgelten aus
+unselbständiger Erwerbstätigkeit69 werden nach dem Mittel der
+Gemeindesteuern im Kanton berechnet.
 
 Vierter Abschnitt: Grundstückgewinnsteuer
 Ersatzbeschaffung (Art. 132 Abs. 1 lit. d, e und f StG)
@@ -820,7 +857,9 @@ verbundenen Kosten für Anpassungsarbeiten, Betriebsverlegung, Umzug
 sowie allfällige Erwerbsausfälle.
 3
 Minderwerte verbleibender Grundstücke können nicht als Inkonvenienz
+
 geltend gemacht werden.
+
 Minderwertentschädigung (Art. 138 StG)
 Art. 68.
 1 Als Leistungen Dritter, die von den Anlagekosten abgerechnet werden,
@@ -832,7 +871,7 @@ Grundsätze der Steuerberechnung (Art. 154 StG)
 Art. 69.
 1
 Die Steuer wird nach den Quoten berechnet, auf die der Erbe oder Bedachte
-nach den Bestimmungen des Erbrechtes58 oder aufgrund einer Verfügung von
+nach den Bestimmungen des Erbrechtes70 oder aufgrund einer Verfügung von
 Todes wegen Anspruch hat.
 
 Sechster Abschnitt: Organisation und Verfahren
@@ -847,10 +886,10 @@ a) Vorbereitung und Vollzug von Veranlagungen
 Art. 71.
 1 Die Veranlagungen der Einkommens- und Vermögenssteuern werden
 vorbereitet und vollzogen:
-a) für die im Kanton unbeschränkt Steuerpflichtigen 59 durch das Steueramt
+a) für die im Kanton unbeschränkt Steuerpflichtigen 71 durch das Steueramt
 der Gemeinde, in der die Steuerpflicht kraft persönlicher Zugehörigkeit
 besteht;
-b) für die in einer Gemeinde beschränkt Steuerpflichtigen 60 durch das
+b) für die in einer Gemeinde beschränkt Steuerpflichtigen 72 durch das
 Steueramt der Gemeinde, in der die Steuerpflicht kraft wirtschaftlicher
 Zugehörigkeit besteht;
 c) für die in mehreren Gemeinden beschränkt Steuerpflichtigen durch das
@@ -860,7 +899,6 @@ d) für die Steuerpflichtigen, die der ergänzenden ordentlichen Veranlagung
 nach Art. 111 des Steuergesetzes unterliegen, durch das kantonale
 Steueramt.
 2 In Streitfällen entscheidet das kantonale Steueramt.
-
 b) Ausarbeitung von Veranlagungsvorschlägen
 Art. 72.
 1 Das kantonale Steueramt bezeichnet die Fälle, für welche die
@@ -883,9 +921,10 @@ Gemeindesteueramt hiezu ermächtigt.
 von Organen der Rechtspflege holt das Gemeindesteueramt durch
 Vermittlung des kantonalen Steueramts ein.
 e) Entschädigung
-Art. 75.61
+Art. 75.73
 1 Die politische Gemeinde erhält für jede Steuerperiode:
 a) eine Grundaufwandentschädigung von Fr. 40.- je allein stehenden
+
 Steuerpflichtigen und je gemeinsam steuerpflichtige Ehegatten, für die
 eine Veranlagung vorzunehmen ist oder ein Steuerbezug erfolgt;
 b) eine Veranlagungsentschädigung von Fr. 25.- je allein stehenden
@@ -907,6 +946,7 @@ Steuergesetzes durch das kantonale Steueramt erwachsen.
 oder die Steuern nicht vorschriftsgemäss bezogen, kann das
 Finanzdepartement nach Anhören des Gemeinderates die Veranlagungs- oder
 Grundaufwandentschädigung herabsetzen.
+
 Mitteilung rechtskräftiger Steuerfaktoren (Art. 162 Abs. 2 StG)
 a) Mitteilung an Dritte
 Art. 76.
@@ -926,11 +966,8 @@ nachweist;
 b) Datum und Inhalt der Mitteilung.
 Meldepflicht
 (Art. 163 Abs. 3 StG)
-Art. 78.62
-
-1
-
-Insbesondere haben unverzüglich zu melden:
+Art. 78.74
+1 Insbesondere haben unverzüglich zu melden:
 a) die Einwohnerämter alle Veränderungen in den Personendaten an das
 Gemeindesteueramt und, soweit für den Bezug der Quellensteuern
 notwendig, an das kantonale Steueramt;
@@ -940,7 +977,7 @@ c) die Grundbuchämter jede Handänderung von Grundstücken unter Beilage
 des Kauf- oder Übernahmevertrages an das kantonale Steueramt und das
 Gemeindesteueramt sowie alle Tatsachen, die für eine Schätzung nach den
 Bestimmungen des Gesetzes über die Durchführung der
-Grundstückschätzung63 massgebend sind, an das kantonale Steueramt;
+Grundstückschätzung75 massgebend sind, an das kantonale Steueramt;
 d) das Handelsregisteramt jede Eintragung und Löschung im Handelsregister
 an das kantonale Steueramt;
 e) das Ausländeramt und das Amt für Arbeit alle Bewilligungen, die
@@ -956,30 +993,46 @@ Steueramt;
 h) alle Amtsstellen von Staat und Gemeinden Tatsachen, die Anlass für die
 Einleitung eines Nachsteuerverfahrens sein können, an das kantonale
 Steueramt.
-
 Zustellungsempfänger (Art. 167 Abs. 2 StG)
+
 Art. 79.
 1 Als Zustellungsempfänger gilt eine natürliche oder eine juristische Person
 mit Wohnsitz oder Sitz in der Schweiz, die zum Empfang aller Mitteilungen,
 Verfügungen und Entscheide in Steuersachen ermächtigt ist.
-2 Bezeichnet der Steuerpflichtige trotz Aufforderung keinen
+2
+Bezeichnet der Steuerpflichtige trotz Aufforderung keinen
 Zustellungsempfänger in der Schweiz, werden die Mitteilungen sowie der
-Rechtsspruch von Verfügungen und Entscheiden im kantonalen Amtsblatt64
+Rechtsspruch von Verfügungen und Entscheiden im kantonalen Amtsblatt76
 veröffentlicht.
 Pflichten der Anlagefonds (Art. 175 StG)
-Art. 79a.65
-1
-Den Anlagefonds sind die kollektiven Kapitalanlagen nach dem
-eidgenössischen Kollektivanlagengesetz vom 23. Juni 200666 gleichgestellt.
+Art. 79a.77
+1 Den Anlagefonds sind die kollektiven Kapitalanlagen nach dem
+eidgenössischen Kollektivanlagengesetz vom 23. Juni 200678 gleichgestellt.
 Besondere Verfügung über die Grundstückwerte
-Art. 79bis.67
+Art. 79bis.79
 1 Die besondere Verfügung über die Grundstückwerte weist die für die
 nachfolgende Veranlagung massgebenden Grundstückwerte aus. Sie enthält
 die Grundlagen, die zu deren Ermittlung geführt haben.
-2
-Die Ermittlung und die Verfügung der Grundstückwerte sind kostenfrei.
+2 Die Ermittlung und die Verfügung der Grundstückwerte sind kostenfrei.
 Art. 12 des Gesetzes über die Durchführung der Grundstückschätzung vom
-9. November 200068 bleibt vorbehalten.
+9. November 200080 bleibt vorbehalten.
+Pflichten des Schuldners der steuerbaren Leistung (Art. 184 StG)
+Art. 79ter.81
+1
+Der Schuldner der steuerbaren Leistung hat bei Quellensteuern auf kleinen
+Arbeitsentgelten aus unselbständiger Erwerbstätigkeit82 der zuständigen
+AHV-Ausgleichskasse die Steuer fristgerecht abzuliefern und mit ihr darüber
+periodisch abzurechnen.
+Pflichten der AHV-Ausgleichskasse bei Quellensteuern auf kleinen
+Arbeitsentgelten aus unselbständiger Erwerbstätigkeit83
+Art. 79quater.84
+1
+Die AHV-Ausgleichskasse:
+a) stellt dem Steuerpflichtigen eine Aufstellung oder Bestätigung über die
+Höhe des Steuerabzugs aus;
+b) überweist die einkassierten Steuerzahlungen nach Abzug der ihr
+zustehenden Bezugsprovision der Steuerbehörde des Kantons, in dem der
+steuerpflichtige Arbeitnehmer wohnt.
 Verfahrenspflichten der Erben (Art. 192 StG)
 Art. 80.
 1 Die Erben müssen das Erbeninventar als Steuererklärung sowie die
@@ -988,38 +1041,42 @@ Erbschaftssteuerpflicht besteht.
 Nachsteuern
 a) Zins
 (Art. 199 Abs. 1 StG)
-Art. 80bis.69
+Art. 80bis.85
 1 Auf der Nachsteuer werden ab dem Verfalltag der nicht erhobenen Steuer
-Ausgleichszinsen70 geschuldet.
+Ausgleichszinsen86 geschuldet.
 b) Einleitung des Verfahrens
 (Art. 201 Abs. 1 StG)
-Art. 81.71
+Art. 81.87
 1 Das kantonale Steueramt leitet das Nachsteuerverfahren ein, wenn
 begründeter Verdacht besteht, dass die Voraussetzungen für ein
 entsprechendes Verfahren nach Art. 199 des Steuergesetzes erfüllt sind.
-
 c) Steuerberechnung
 (Art. 201 Abs. 3 StG)
-Art. 82.72
-1 Das kantonale Steueramt berechnet und veranlagt die Nachsteuern:
+Art. 82.88
+1
+Das kantonale Steueramt berechnet und veranlagt die Nachsteuern:
 a) des Staates;
 b) der Gemeinden, wenn die Erhebung auf Grund der Veranlagung zur
 Staatssteuer erfolgt.
 Inventar
 a) Inventaraufnahme (Art. 204 StG)
 Art. 83.
+
 1 Das kantonale Steueramt entscheidet als Inventarbehörde nach dem Tod
+
 eines Steuerpflichtigen über:
 a) die Aufnahme eines amtlichen Inventars;
 b) die Einreichung eines Erbeninventars;
 c) den Verzicht auf Inventaraufnahme.
+
 b) Dem Inventar gleichgestellte Abrechnung (Art. 204 StG)
 Art. 84.
-1 Für steuerliche Zwecke können dem Inventar gleichgestellt werden:
+1
+Für steuerliche Zwecke können dem Inventar gleichgestellt werden:
 a) die Schlussrechnung, die der Vormund nach dem Tod einer
-bevormundeten Person erstellt73;
+bevormundeten Person erstellt89;
 b) das Sicherungsinventar oder das öffentliche Inventar, das nach dem Tod
-eines Steuerpflichtigen aufgenommen wurde74.
+eines Steuerpflichtigen aufgenommen wurde90.
 2 Die Inventarbehörde ergänzt im Bedarfsfall diese Zusammenstellungen.
 c) Entschädigung (Art. 209 Abs. 3 StG)
 Art. 85.
@@ -1030,7 +1087,7 @@ Siebter Abschnitt: Steuerbezug
 Verfalltag
 (Art. 212 Abs. 2 StG)
 a) Für Gewinn- und Kapitalsteuern
-Art. 86.75
+Art. 86.91
 1 Für die Gewinnsteuern und die an deren Stelle geschuldeten Minimalsteuern
 auf Grundstücken gilt als Verfalltag der 270. Tag nach Ende des
 Geschäftsjahres, für die Kapitalsteuern der 270. Tag nach Beginn des
@@ -1043,83 +1100,84 @@ b) bei Konkurseröffnung über die steuerpflichtige juristische Person;
 c) bei erfolgter Anmeldung zur Löschung der juristischen Person im
 Handelsregister.
 b) Für Einkommens- und Vermögenssteuern
-Art. 86bis.76
+Art. 86bis.92
 1 Für die Einkommens- und Vermögenssteuern gilt der 31. Juli in der
 Steuerperiode als Verfalltag.
 2 Besteht die Steuerpflicht weniger als acht Monate in der Steuerperiode, gilt
 der mittlere Tag der Dauer der Steuerpflicht als Verfalltag.
 Ratenzahlung und Rückerstattung ohne Schlussrechnung (Art. 214 StG)
-Art. 87.77
+Art. 87.93
 1 Periodische Einkommens- und Vermögenssteuern mit Verfalltag am 31. Juli
 können in der Steuerperiode in Raten bezahlt werden.
-2
-Wird keine Veranlagung und Schlussrechnung vorgenommen, werden die
+2 Wird keine Veranlagung und Schlussrechnung vorgenommen, werden die
 aufgrund einer vorläufigen Steuerrechnung bezahlten Beträge mit Zins
 zurückerstattet, soweit keine Verrechnung erfolgt.
 Verzicht wegen Geringfügigkeit
 (Art. 215 StG)
-Art. 88.78
+Art. 88.94
 1 Einkommens- und Vermögenssteuern werden nicht in Rechnung gestellt,
 wenn sie, gemessen an der einfachen Steuer, gesamthaft nicht mehr als
 Fr. 20.- betragen.
-2 Steuerbeträge einschliesslich Ausgleichszinsen auf Grund einer
-
+2
+Steuerbeträge einschliesslich Ausgleichszinsen auf Grund einer
 Schlussrechnung sowie Verzugszinsen werden nicht bezogen, wenn sie nicht
 mehr als Fr. 50.- betragen.
-
 Zahlung
 (Art. 212 Abs. 1 lit. a StG)
-Art. 88bis.79
-1 Als Zahlung gilt auch die Verrechnungsanzeige der Steuerbehörde und die
+Art. 88bis.95
+1
+Als Zahlung gilt auch die Verrechnungsanzeige der Steuerbehörde und die
 Überweisung eines andern Kantons.
 
 DRITTER TEIL: GEMEINDESTEUERN
+
 Steuerausscheidung für Einkommens- und Vermögenssteuern
 (Art. 234 und 235 StG)
 a) Ausscheidungsregeln
-Art. 89.80
+Art. 89.96
 1 Die Steuerausscheidung der Einkommens- und Vermögenssteuern zwischen
 den politischen Gemeinden und den Kirchgemeinden richtet sich, unter
 Vorbehalt von Abs. 2 dieser Bestimmung, nach den Grundsätzen der
-Bundesgesetzgebung über die Steuerharmonisierung81 und der
-bundesgerichtlichen Rechtsprechung zum Doppelbesteuerungsverbot82. Sie
+Bundesgesetzgebung über die Steuerharmonisierung97 und der
+bundesgerichtlichen Rechtsprechung zum Doppelbesteuerungsverbot98. Sie
 gilt sachgemäss auch für Nachsteuern.
 2 Inhaber von Einzelunternehmen und in der Geschäftsführung mitwirkende
 Gesellschafter von Kollektiv- und Kommanditgesellschaften sowie von
 einfachen Gesellschaften versteuern in der Gemeinde, in der sie kraft
-persönlicher Zugehörigkeit unbeschränkt steuerpflichtig83 sind, die Hälfte der
+persönlicher Zugehörigkeit unbeschränkt steuerpflichtig99 sind, die Hälfte der
 Einkünfte aus selbständiger Erwerbstätigkeit.
 b) Ausscheidungsmethode
 Art. 90.
-1 Die Steuerausscheidung wird durch Aufteilung der einfachen Steuer zu 100
+1
+Die Steuerausscheidung wird durch Aufteilung der einfachen Steuer zu 100
 Prozent zwischen den beteiligten Gemeinden vorgenommen.
-2
-Die Gemeinden erheben gemäss den ihnen zugeschiedenen Anteilen den
+2 Die Gemeinden erheben gemäss den ihnen zugeschiedenen Anteilen den
 ihrem Gesamtsteuerfuss entsprechenden Steuerbetrag.
 3 Eine Ausscheidung unterbleibt, wenn der Gemeindeanteil weniger als Fr.
 100.- einfache Steuer beträgt.
 c) Ausscheidungsvereinbarungen
 Art. 91.
-1 Die beteiligten Gemeinden können im Einverständnis mit dem
+1
+Die beteiligten Gemeinden können im Einverständnis mit dem
 Steuerpflichtigen und unter Wahrung der öffentlichen Interessen
 Ausscheidungsvereinbarungen treffen.
 2 Die Ausscheidungsvereinbarungen erfolgen schriftlich und bedürfen der
 Zustimmung des kantonalen Steueramts.
 Entschädigung für Steuerbezug
 (Art. 236 StG)
-Art. 92.84
-1 In Streitfällen über die Höhe der Entschädigungen für den Steuerbezug
-entscheidet das Verwaltungsgericht im Klageverfahren85.
+Art. 92.100
+1
+In Streitfällen über die Höhe der Entschädigungen für den Steuerbezug
+entscheidet das Verwaltungsgericht im Klageverfahren101.
 
 VIERTER TEIL: STEUERSTRAFRECHT
 Verfahren, Steuerberechnung (Art. 255 ff. und 274 StG)
 Art. 93.
-1
-Für die Steuerstrafen werden Art. 81 und 82 dieser Verordnung sachgemäss
+1 Für die Steuerstrafen werden Art. 81 und 82 dieser Verordnung sachgemäss
 angewendet.
-2 Besteht ein begründeter Verdacht, dass ein Steuervergehen 86 begangen
+2 Besteht ein begründeter Verdacht, dass ein Steuervergehen 102 begangen
 wurde, erhebt das kantonale Steueramt bei der zuständigen
-Strafuntersuchungsbehörde87 Strafklage.
+Strafuntersuchungsbehörde103 Strafklage.
 
 FÜNFTER TEIL: SCHLUSSBESTIMMUNGEN
 Änderung bisherigen Rechts
@@ -1127,7 +1185,7 @@ a) Verordnung zum Bundesgesetz über die direkte Bundessteuer (Art. 318
 Abs. 2 StG)
 Art. 94.
 Die Verordnung zum Bundesgesetz über die direkte Bundessteuer vom 8.
-November 199488 wird wie folgt geändert:
+November 1994104 wird wie folgt geändert:
 
 In Art. 1 Abs. 1, Art. 2 Ingress, Art. 3 lit. b und c, Art. 6 Abs. 2,
 Art. 9 Abs. 2 und 3, Art. 12, Art. 13 sowie Art. 14 Abs. 1 und 2
@@ -1136,50 +1194,48 @@ Text durch «kantonales Steueramt» ersetzt.
 b) Einführungsverordnung zum Schweizerischen Zivilgesetzbuch
 Art. 95.
 Die Einführungsverordnung zum Schweizerischen Zivilgesetzbuch vom 14.
-Dezember 194589 wird wie folgt geändert:
+Dezember 1945105 wird wie folgt geändert:
+
 11. Gesetzliches Pfandrecht
 
 Art. 65bis (neu).
-1
-Der Urkundsbeamte macht die Parteien bei der
+1 Der Urkundsbeamte macht die Parteien bei der
 Grundstückübertragung auf die gesetzlichen Pfandrechte
 aufmerksam und hält die entsprechenden Hinweise in der
 Urkunde fest.
 Aufhebung bisherigen Rechts
 Art. 96.
-1 Die Vollzugsverordnung zum Steuergesetz vom 10. November 1970 90 wird
+1 Die Vollzugsverordnung zum Steuergesetz vom 10. November 1970 106 wird
 aufgehoben.
 Übergangsbestimmungen
 a) altrechtliche Steuerforderungen
 1. Verfalltag und Ausgleichszins
 Art. 97.
-1
-Für Reinertrags- und Eigenkapitalsteuern, die nach Art. 134 Abs. 2 des
-Steuergesetzes vom 23. Juni 1970 91 lediglich vorläufig in Rechnung gestellt
+1 Für Reinertrags- und Eigenkapitalsteuern, die nach Art. 134 Abs. 2 des
+Steuergesetzes vom 23. Juni 1970 107 lediglich vorläufig in Rechnung gestellt
 wurden, gilt als Verfalltag der 1. Januar 1999. Auf Zahlungen, die vor diesem
 Verfalltag aufgrund einer vorläufigen Rechnungstellung geleistet wurden,
 werden ab dem Verfalltag Ausgleichszinsen zugunsten des Steuerpflichtigen
 nach Art. 212 Abs. 1 lit. a des Steuergesetzes berechnet.
 2. Verzugszinsen
-Art. 98.92
-1
-Auf den nach Art. 134 Abs. 1 des Steuergesetzes vom 23. Juni 197093 und
+Art. 98.108
+1 Auf den nach Art. 134 Abs. 1 des Steuergesetzes vom 23. Juni 1970109 und
 nach Art. 285 bis 299 des Steuergesetzes in Rechnung gestellten
 Steuerbeträgen sind nach Ablauf der Zahlungsfrist Verzugszinsen nach
 Art. 214 Abs. 2 des Steuergesetzes geschuldet. Art. 216 und 299 des
 Steuergesetzes wird sachgemäss angewendet.
 b) altrechtliche Schätzungswerte
-Art. 98bis.94
+Art. 98bis.110
 1 Als Mietwert, Verkehrswert und Ertragswert nach Art. 34 Abs. 1 lit. b,
 Art. 57 Abs. 1, Art. 58 und Art. 100 Abs. 1 des Steuergesetzes vom 9. April
-199895 gelten, solange diese Werte noch nicht im Verfahren nach dem Gesetz
-über die Durchführung der Grundstückschätzung vom 9. November 200096
-ermittelt wurden, in der Regel die letztmals nach den Bestimmungen der
-Verordnung über die amtlichen Grundstückschätzungen vom 19. Februar
-196297 ermittelten Werte. Art. 14 Abs. 1 zweiter Satz und Art. 30bis Abs. 1
+1998111 gelten, solange diese Werte noch nicht im Verfahren nach dem
+Gesetz über die Durchführung der Grundstückschätzung vom 9. November
+2000112 ermittelt wurden, in der Regel die letztmals nach den Bestimmungen
+der Verordnung über die amtlichen Grundstückschätzungen vom 19. Februar
+1962113 ermittelten Werte. Art. 14 Abs. 1 zweiter Satz und Art. 30bis Abs. 1
 zweiter Satz dieser Verordnung werden sachgemäss angewendet.
 c) Entschädigung der politischen Gemeinden für das Jahr 2001
-Art. 98ter.98
+Art. 98ter.114
 1 Die politische Gemeinde erhält für die Erfüllung der Aufgaben des
 Gemeindesteueramtes für den Staat im Jahr 2001 eine einmalige
 Entschädigung von 2 Prozent der von ihr im Jahr 2000 bezogenen
@@ -1190,8 +1246,9 @@ Einkommens- und Vermögenssteuern und bei der Feststellung des
 Anspruches auf Rückerstattung der Verrechnungssteuer nach den Weisungen
 des kantonalen Steueramtes pauschal abgegolten.
 Vollzugsbeginn
-Art. 99.99
-1 Diese Verordnung wird ab 1. Januar 1999 angewendet.
+Art. 99.115
+1
+Diese Verordnung wird ab 1. Januar 1999 angewendet.
 
 1 nGS 33-117; nGS 36-92. In Vollzug ab 1. Januar 1999. Geändert durch
 Nachtrag vom 12. Dezember 2000, nGS 36-20; Art. 20 VGS vom
@@ -1199,11 +1256,12 @@ Nachtrag vom 12. Dezember 2000, nGS 36-20; Art. 20 VGS vom
 2001, nGS 37-13; III. Nachtrag vom 2. Dezember 2003, nGS 39-24;
 IV. Nachtrag vom 21. Dezember 2004, nGS 40-16; V. Nachtrag vom
 6. Dezember 2005, nGS 41-17; VI. Nachtrag vom 12. Dezember 2006, nGS
-42-23.
+42-23; VII. Nachtrag vom 4. Dezember 2007, nGS 43-45.
 2 sGS 811.1.
 3 Fassung gemäss Nachtrag.
 4 BG über die Harmonisierung der direkten Steuern der Kantone und
 Gemeinden vom 14. Dezember 1990, SR 642.14.
+
 5 Vgl. Art. 127 Abs. 3 der Bundesverfassung der Schweizerischen
 Eidgenossenschaft vom 18. April 1999, SR 101.
 6 sGS 213.352.6.
@@ -1237,86 +1295,103 @@ Februar 1993, SR 642.118.1.
 23 Vgl. Art. 662 ff., 764 Abs. 2, Art. 805 und 858 Abs. 2 sowie Art. 960 des
 BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs (Fünfter
 Teil: Obligationenrecht) vom 30. März 1911, SR 220.
-24 Aufgehoben durch VI. Nachtrag.
+24 Fassung gemäss VII. Nachtrag.
 25 Aufgehoben durch VI. Nachtrag.
 26 Aufgehoben durch VI. Nachtrag.
-27 Eingefügt durch VI. Nachtrag.
-28 Bundesgesetz über die kollektiven Kapitalanlagen, SR 951.31.
-29 Eingefügt durch VGS.
-30 sGS 811.1.
-31 sGS 814.1.
+27 Aufgehoben durch VI. Nachtrag.
+28 Eingefügt durch VI. Nachtrag.
+29 Bundesgesetz über die kollektiven Kapitalanlagen, SR 951.31.
+30 Eingefügt durch VGS.
+31 sGS 811.1.
 32 sGS 814.1.
-33 Eingefügt durch Nachtrag.
+33 sGS 814.1.
 34 Eingefügt durch Nachtrag.
-35 Eingefügt durch VI. Nachtrag.
-36 Bundesgesetz über die kollektiven Kapitalanlagen, SR 951.31.
+35 Eingefügt durch Nachtrag.
+36 Eingefügt durch VI. Nachtrag.
 37 Bundesgesetz über die kollektiven Kapitalanlagen, SR 951.31.
-38 Siehe Art. 7 dieser V.
-39 Fassung gemäss VI. Nachtrag.
+38 Bundesgesetz über die kollektiven Kapitalanlagen, SR 951.31.
+39 Siehe Art. 7 dieser V.
 40 Fassung gemäss VI. Nachtrag.
-41 Bundesgesetz über die kollektiven Kapitalanlagen, SR 951.31.
-42 Fassung gemäss VI. Nachtrag.
-43 Bundesgesetz über die kollektiven Kapitalanlagen, SR 951.31.
-44 Fassung gemäss VI. Nachtrag.
+41 Fassung gemäss VI. Nachtrag.
+42 Bundesgesetz über die kollektiven Kapitalanlagen, SR 951.31.
+43 Fassung gemäss VI. Nachtrag.
+44 Bundesgesetz über die kollektiven Kapitalanlagen, SR 951.31.
 45 Fassung gemäss VI. Nachtrag.
-46 BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs
+46 Fassung gemäss VI. Nachtrag.
+47 BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs
 (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
-47 Aufgehoben durch VI. Nachtrag.
 48 Aufgehoben durch VI. Nachtrag.
 49 Aufgehoben durch VI. Nachtrag.
 50 Aufgehoben durch VI. Nachtrag.
+51 Aufgehoben durch VI. Nachtrag.
+52 Eingefügt durch VI. Nachtrag.
+53 Bundesgesetz über die kollektiven Kapitalanlagen, SR 951.31.
+54 Eingefügt durch VII. Nachtrag.
+55 Fassung gemäss V. Nachtrag.
+56 RRB über Tarife der Quellensteuer, sGS 811.15, und Anhänge dazu.
+57 Vgl. Art. 37 Abs. 3 FSG, sGS 871.1.
+58 sGS 871.11.
+59 Eingefügt durch Nachtrag.
+60 Eingefügt durch VII. Nachtrag.
+61 Eingefügt durch VII. Nachtrag.
 
-51 Eingefügt durch VI. Nachtrag.
-52 Bundesgesetz über die kollektiven Kapitalanlagen, SR 951.31.
-53 Fassung gemäss V. Nachtrag.
-54 RRB über Tarife der Quellensteuer, sGS 811.15, und Anhänge dazu.
-55 Vgl. Art. 37 Abs. 3 FSG, sGS 871.1.
-56 sGS 871.11.
-57 Eingefügt durch Nachtrag.
-58 Vgl. Art. 602 ff. des Schweizerischen Zivilgesetzbuchs vom
+62 SR 822.41.
+63 Eingefügt durch VII. Nachtrag.
+64 Eingefügt durch VII. Nachtrag.
+65 Fassung gemäss VII. Nachtrag.
+66 BG gegen die Schwarzarbeit vom 17. Juni 2005, SR 822.41.
+67 Art. 1 Abs. 5 der eidgV über Massnahmen zur Bekämpfung der
+Schwarzarbeit, SR 822.411.
+68 Eingefügt durch VII. Nachtrag.
+69 BG gegen die Schwarzarbeit vom 17. Juni 2005, SR 822.41.
+70 Vgl. Art. 602 ff. des Schweizerischen Zivilgesetzbuchs vom
 10. Dezember 1907, SR 210.
-59 Vgl. Art. 15 Abs. 1 StG.
-60 Vgl. Art. 15 Abs. 2 StG.
-61 Fassung gemäss Nachtrag.
-62 Fassung gemäss III. Nachtrag.
-63 sGS 814.1.
-64 Vgl. Art. 7 Abs. 1 GGA, sGS 0.1.
-65 Eingefügt durch VI. Nachtrag.
-66 Bundesgesetz über die kollektiven Kapitalanlagen, SR 951.31.
-67 Eingefügt durch VGS.
-68 sGS 814.1.
-69 Eingefügt durch Nachtrag.
-70 Vgl. Art. 212 StG, sGS 811.1.
-71 Fassung gemäss Nachtrag.
-72 Fassung gemäss Nachtrag.
-73 Art. 451 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907,
+71 Vgl. Art. 15 Abs. 1 StG.
+72 Vgl. Art. 15 Abs. 2 StG.
+73 Fassung gemäss Nachtrag.
+74 Fassung gemäss III. Nachtrag.
+75 sGS 814.1.
+76 Vgl. Art. 7 Abs. 1 GGA, sGS 0.1.
+77 Eingefügt durch VI. Nachtrag.
+78 Bundesgesetz über die kollektiven Kapitalanlagen, SR 951.31.
+79 Eingefügt durch VGS.
+80 sGS 814.1.
+81 Eingefügt durch VII. Nachtrag.
+82 BG gegen die Schwarzarbeit vom 17. Juni 2005, SR 822.41.
+83 BG gegen die Schwarzarbeit vom 17. Juni 2005, SR 822.41.
+84 Eingefügt durch VII. Nachtrag.
+85 Eingefügt durch Nachtrag.
+86 Vgl. Art. 212 StG, sGS 811.1.
+87 Fassung gemäss Nachtrag.
+88 Fassung gemäss Nachtrag.
+89 Art. 451 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907,
 SR 210.
-74 Art. 553 und 580 ff. des Schweizerischen Zivilgesetzbuchs vom 10.
+90 Art. 553 und 580 ff. des Schweizerischen Zivilgesetzbuchs vom 10.
 Dezember 1907, SR 210.
-75 Fassung gemäss Nachtrag.
-76 Eingefügt durch Nachtrag.
-77 Fassung gemäss VI. Nachtrag.
-78 Fassung gemäss Nachtrag.
-79 Eingefügt durch Nachtrag.
-80 Fassung gemäss V. Nachtrag.
-81 BG über die Harmonisierung der direkten Steuern der Kantone und
+91 Fassung gemäss Nachtrag.
+92 Eingefügt durch Nachtrag.
+93 Fassung gemäss VI. Nachtrag.
+94 Fassung gemäss Nachtrag.
+95 Eingefügt durch Nachtrag.
+96 Fassung gemäss V. Nachtrag.
+97 BG über die Harmonisierung der direkten Steuern der Kantone und
 Gemeinden vom 14. Dezember 1990, SR 642.14.
-82 Vgl. Art. 127 Abs. 3 der Bundesverfassung der Schweizerischen
+98 Vgl. Art. 127 Abs. 3 der Bundesverfassung der Schweizerischen
 Eidgenossenschaft vom 18. April 1999, SR 101.
-83 Vgl. Art. 15 Abs. 1 StG, sGS 811.1.
-84 Fassung gemäss Nachtrag.
-85 Vgl. Art. 79 ff. VRP, sGS 951.1.
-86 Vgl. Art. 272 f. StG.
-87 Vgl. Art. 5 ff. StP, sGS 962.1.
-88 sGS 815.1.
-89 sGS 911.11.
-90 nGS 29-72 (sGS 811.11).
-91 nGS 29-70 (sGS 811.1).
-92 Fassung gemäss Nachtrag.
-93 nGS 29-70 (sGS 811.1).
-94 Eingefügt durch VGS.
-95 sGS 811.1.
-96 sGS 814.1.
-97 nGS 19-11 (sGS 814.1).
-98 Eingefügt durch Nachtrag.
-99 Fassung gemäss Nachtrag.
+99 Vgl. Art. 15 Abs. 1 StG, sGS 811.1.
+100 Fassung gemäss Nachtrag.
+101 Vgl. Art. 79 ff. VRP, sGS 951.1.
+102 Vgl. Art. 272 f. StG.
+103 Vgl. Art. 5 ff. StP, sGS 962.1.
+104 sGS 815.1.
+105 sGS 911.11.
+106 nGS 29-72 (sGS 811.11).
+107 nGS 29-70 (sGS 811.1).
+108 Fassung gemäss Nachtrag.
+109 nGS 29-70 (sGS 811.1).
+110 Eingefügt durch VGS.
+111 sGS 811.1.
+112 sGS 814.1.
+113 nGS 19-11 (sGS 814.1).
+114 Eingefügt durch Nachtrag.
+115 Fassung gemäss Nachtrag.
