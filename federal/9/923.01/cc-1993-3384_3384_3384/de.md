@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384"
 title: "Verordnung vom 24. November 1993 zum Bundesgesetz über die Fischerei (VBGF)"
 short: "VBGF"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3384_3384_3384-20070101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3384_3384_3384-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ format: "pdf"
 Verordnung
 zum Bundesgesetz über die Fischerei
 (VBGF)
-vom 24. November 1993 (Stand am 3. Oktober 2006)
+vom 24. November 1993 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 4 Absätze 1 und 2, 5 Absatz 1, 6 Absatz 3 und
@@ -464,17 +464,75 @@ Richtlinien über Markierungsmethoden, die nicht der Melde- und Bewilligungspfli
 
 die für die Erhebungen eingesetzt werden, dürfen nur mit
 Gleich- oder Impulsstrom betrieben werden.
-Art. 12
+Art. 1227
 
 Finanzhilfen
 
-1 Die Gesuche um Bundesbeiträge nach Artikel 12 des Gesetzes müssen der kanto-
+1 Bundesbeiträge werden gewährt an:
 
-nalen Behörde mit begründetem Antrag eingereicht werden. Diese leitet sie mit ihrer
-Stellungnahme an das Bundesamt weiter.
-2 Das Bundesamt sichert die Finanzhilfen zu.
+a.
 
-4. Abschnitt:27 Internationale Gewässer
+lokale Verbesserungen der Lebensräume von Fischen und Krebsen;
+
+b.
+
+Projekte zur Förderung von gefährdeten Fisch- und Krebsarten;
+
+c.
+
+Untersuchungen über die Artenvielfalt, den Bestand und die Lebensräume
+von Fischen und Krebsen;
+
+d.
+
+die Information der gesamten Bevölkerung oder einer ganzen Sprachregion.
+
+2 Die Beitragssätze betragen höchstens:
+
+a.
+
+40 Prozent bei der Erfüllung von völkerrechtlichen Fischereiverträgen;
+
+b.
+
+40 Prozent für Projekte, die Fisch- und Krebsarten mit Gefährdungsstatus 0
+bis 2 betreffen, der Lebensraumverbesserung dienen oder Pilotcharakter aufweisen;
+
+c.
+
+25 Prozent für Projekte, die Fisch- und Krebsarten mit Gefährdungsstatus 3
+und 4 betreffen oder der Information der Bevölkerung dienen.
+
+3 Der Bund gewährt keine Beiträge:
+
+a.
+
+für Projekte, die vorwiegend der fischereilichen Nutzung dienen;
+
+b.
+
+soweit ein Verursacher die Kosten zu tragen hat.
+
+4 Gesuche müssen dem Bundesamt mit begründetem Antrag, insbesondere mit den
+
+Informationen betreffend die Art des Projekts, die beabsichtigte Wirkung, die veranschlagten Gesamtkosten, die Kostenverteilung und den Ausführungszeitpunkt eingereicht werden. Bei Gesuchen von Dritten ist überdies eine Stellungnahme der kantonalen Fischereifachstelle beizulegen.
+5 Das Bundesamt gewährt die Finanzhilfen.
+
+26
+27
+
+SR 455
+Fassung gemäss Ziff. I 24 der V vom 7. Nov. 2007 über die Neugestaltung des
+Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
+1. Jan. 2008 (AS 2007 5823).
+
+7
+
+923.01
+
+Fischerei
+
+4. Abschnitt:28 Internationale Gewässer
 Art. 13
 
 Vertretung der Schweiz in internationalen Organen
@@ -483,24 +541,37 @@ Vertretung der Schweiz in internationalen Organen
 
 Fischerei in den schweizerischen Grenzgewässern nach Artikel 25 des Gesetzes
 (Fischereiabkommen) vorsehen, wie folgt vertreten:
-a. Genfersee28:
+a. Genfersee29:
 in der Beratenden Kommission durch eine vom Bund und je eine von den
 Kantonen Waadt, Wallis und Genf ernannte Person;
-b. Doubs29:
+b. Doubs30:
 in der Gemischten Kommission durch eine vom Bund und je eine von den
 Kantonen Neuenburg und Jura ernannte Person;
-c. Bodensee-Obersee30:
+c. Bodensee-Obersee31:
 in der Internationalen Bevollmächtigtenkonferenz durch eine vom Bund und
 je eine von den Kantonen St. Gallen und Thurgau ernannte Person;
-
-26
-27
+d. Untersee und Seerhein32:
+1. durch eine vom Bund ernannte Person,
+2. in der Fischereikommission durch eine vom Kanton Thurgau ernannte,
+für die kantonale Fischereiaufsicht zuständige Person sowie durch die
+weiteren Personen nach § 33 des Vertrages33;
+e. Hochrhein34:
+1. durch eine vom Bund ernannte Person,
+2. in der Fischereikommission für den Hochrhein durch eine vom Bund
+und je eine von den Kantonen Zürich, Basel-Stadt, Basel-Land, Aargau,
+Schaffhausen und Thurgau ernannte Person,
 28
 29
-
 30
 
-SR 455
+31
+
+32
+33
+34
+
+8
+
 Eingefügt durch Ziff. I der V vom 10. Sept. 1997, in Kraft seit 15. Nov. 1997
 (AS 1997 2278).
 Abk. vom 20. Nov. 1980 zwischen dem Schweizerischen Bundesrat und der Regierung
@@ -512,57 +583,6 @@ Lebensraumes im Grenzabschnitt des Doubs (SR 0.923.22)
 Regierungen von Baden, Bayern, Liechtenstein, Österreich-Ungarn und Württemberg
 betreffend die Anwendung gleichartiger Bestimmungen für die Fischerei im Bodensee
 (Bregenzer Übereinkunft, SR 0.923.31)
-
-7
-
-923.01
-d.
-
-e.
-
-f.
-
-Fischerei
-
-Untersee und Seerhein31:
-1. durch eine vom Bund ernannte Person,
-2. in der Fischereikommission durch eine vom Kanton Thurgau ernannte,
-für die kantonale Fischereiaufsicht zuständige Person sowie durch die
-weiteren Personen nach § 33 des Vertrages32;
-Hochrhein33:
-1. durch eine vom Bund ernannte Person,
-2. in der Fischereikommission für den Hochrhein durch eine vom Bund
-und je eine von den Kantonen Zürich, Basel-Stadt, Basel-Land, Aargau,
-Schaffhausen und Thurgau ernannte Person,
-3. im Bewirtschaftungsausschuss über die Fischerei in den Stauhaltungen
-bei Rheinau durch je eine von den Kantonen Zürich und Schaffhausen
-ernannte Person;
-Langensee, Luganersee und Tresa34:
-1. in der Schweizerisch-italienischen Fischereikommission durch eine vom
-Bund ernannte Person und zwei vom Kanton Tessin ernannte Personen,
-2. in der Unterkommission durch die Personen, welche die den Bund vertretende Person ernennt.
-
-2 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunika-
-
-tion35 (Departement) ernennt die den Bund vertretende Person und teilt die Ernennung den Vertragsparteien mit. Die den Bund vertretende Person teilt den Vertragsparteien die von den Kantonen ernannten Personen mit.
-3 Die den Bund vertretende Person ist verhandlungsbevollmächtigt und leitet die
-
-schweizerische Delegation.
-4 Betrifft ein Beschluss eines internationalen Organs einen Bereich, der nach dem
-
-Gesetz in die Regelungskompetenz der Kantone fällt, so ist die den Bund vertretende
-Person bei der Stimmabgabe an eine einvernehmliche Haltung der die Kantone vertretenden Personen gebunden. Können sich diese nicht einigen und bestehen wich-
-
-31
-32
-33
-
-34
-
-35
-
-8
-
 Vertrag vom 2. Nov. 1977 zwischen der Schweizerischen Eidgenossenschaft und dem
 Land Baden-Württemberg über die Fischerei im Untersee und Seerhein (SR 0.923.411)
 Vertrag vom 2. Nov. 1977 zwischen der Schweizerischen Eidgenossenschaft und dem
@@ -575,17 +595,33 @@ Zuflüssen einschliesslich des Bodensees (Luzerner Übereinkunft, SR 0.923.412);
 (SR 0.923.413); Staatsvertrag vom 30. Juni 1885 zwischen der Schweiz, Deutschland und
 den Niederlanden betreffend Regelung der Lachsfischerei im Stromgebiet des Rheins
 (SR 0.923.414)
-Abk. vom 19. März 1986 zwischen der Schweizerischen Eidgenossenschaft und der
-Italienischen Republik über die Fischerei in den schweizerisch-italienischen Gewässern
-(SR 0.923.51)
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 
 923.01
 
 Verordnung
 
-tige Gründe, so kann die den Bund vertretende Person über die Stimmabgabe entscheiden.
+3.
+
+im Bewirtschaftungsausschuss über die Fischerei in den Stauhaltungen
+bei Rheinau durch je eine von den Kantonen Zürich und Schaffhausen
+ernannte Person;
+Langensee, Luganersee und Tresa35:
+1. in der Schweizerisch-italienischen Fischereikommission durch eine vom
+Bund ernannte Person und zwei vom Kanton Tessin ernannte Personen,
+2. in der Unterkommission durch die Personen, welche die den Bund vertretende Person ernennt.
+
+f.
+
+2 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunika-
+
+tion36 (Departement) ernennt die den Bund vertretende Person und teilt die Ernennung den Vertragsparteien mit. Die den Bund vertretende Person teilt den Vertragsparteien die von den Kantonen ernannten Personen mit.
+3 Die den Bund vertretende Person ist verhandlungsbevollmächtigt und leitet die
+
+schweizerische Delegation.
+4 Betrifft ein Beschluss eines internationalen Organs einen Bereich, der nach dem
+
+Gesetz in die Regelungskompetenz der Kantone fällt, so ist die den Bund vertretende
+Person bei der Stimmabgabe an eine einvernehmliche Haltung der die Kantone vertretenden Personen gebunden. Können sich diese nicht einigen und bestehen wichtige Gründe, so kann die den Bund vertretende Person über die Stimmabgabe entscheiden.
 Art. 14
 
 Genehmigung und Erlass von Bestimmungen
@@ -609,12 +645,28 @@ dung der nach Absatz 1 genehmigten Bestimmungen.
 5 Soweit die Fischereiabkommen den Erlass strengerer oder ergänzender Vorschrif-
 
 ten durch die Vertragsstaaten zulassen, sind dafür die Kantone zuständig.
+
+35
+
+36
+
+Abk. vom 19. März 1986 zwischen der Schweizerischen Eidgenossenschaft und der
+Italienischen Republik über die Fischerei in den schweizerisch-italienischen Gewässern
+(SR 0.923.51)
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+
+9
+
+923.01
 Art. 15
+
+Fischerei
 
 Anwendung von Bundesrecht
 
 Das Gesetz und diese Verordnung sind anwendbar, soweit sie den Fischereiabkommen und ihren Ausführungsbestimmungen nicht widersprechen.
-Art. 1636
+Art. 1637
 Art. 17
 
 Strafbestimmungen
@@ -625,18 +677,7 @@ rungsbestimmungen sowie gegen Vorschriften des Departements und der Kantone
 nach Artikel 14 Absätze 3–5 werden nach den Artikeln 16–19 des Gesetzes geahndet.
 2 Die Strafverfolgung ist Sache der Kantone.
 
-36
-
-Aufgehoben durch Ziff. II 22 der V vom 2. Febr. 2000 zum Bundesgesetz über
-die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
-
-9
-
-923.01
-
-Fischerei
-
-4a. Abschnitt:37 Vollzug
+4a. Abschnitt:38 Vollzug
 Art. 17a
 1 Die Kantone vollziehen diese Verordnung und die Fischereiabkommen, soweit
 
@@ -656,8 +697,22 @@ und Massnahmen, soweit dadurch die Erfüllung der Aufgaben des Bundes nicht veru
 sungen, welche die Fischerei betreffen, so hören sie das Bundesamt an.
 5 Das Departement beaufsichtigt den Vollzug der Fischereiabkommen.
 
-5. Abschnitt:38 Schlussbestimmungen
-Art. 1839
+37
+38
+
+10
+
+Aufgehoben durch Ziff. II 22 der V vom 2. Febr. 2000 zum Bundesgesetz über
+die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+Eingefügt durch Ziff. II 22 der V vom 2. Febr. 2000 zum Bundesgesetz über
+die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+
+923.01
+
+Verordnung
+
+5. Abschnitt:39 Schlussbestimmungen
+Art. 1840
 
 Aufhebung und Änderung bisherigen Rechts
 
@@ -665,55 +720,44 @@ Aufhebung und Änderung bisherigen Rechts
 
 a.
 
-die Verordnung vom 8. Dezember 197540 zum Bundesgesetz über die
+die Verordnung vom 8. Dezember 197541 zum Bundesgesetz über die
 Fischerei;
 
 b.
 
-die Verordnung vom 27. September 197641 über das Einsetzen von pflanzenfressenden Fischen in schweizerische Gewässer;
+die Verordnung vom 27. September 197642 über das Einsetzen von pflanzenfressenden Fischen in schweizerische Gewässer;
 
 c.
 
-die Verordnung des EDI vom 11. November 197642 über die Weiterbildung
+die Verordnung des EDI vom 11. November 197643 über die Weiterbildung
 von Berufsfischern;
 
 d.
 
-die Verordnung des EDI vom 7. November 197743 über die Elektrofischerei.
+die Verordnung des EDI vom 7. November 197744 über die Elektrofischerei.
 
 2 Änderungen des geltenden Bundesrechts finden sich in Anhang 4.
 
-37
-38
+Art. 1945
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Januar 1994 in Kraft.
+
 39
 40
 41
 42
 43
+44
+45
 
-10
-
-Eingefügt durch Ziff. II 22 der V vom 2. Febr. 2000 zum Bundesgesetz über
-die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
 Ursprünglich 4. Abschn.
 Ursprünglich Art. 13.
 [AS 1975 2361, 1980 691, 1985 670 Ziff. I 10]
 [AS 1976 1988]
 [AS 1976 2558]
 [AS 1977 1974, 1980 1010]
-
-923.01
-
-Verordnung
-
-Art. 1944
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Januar 1994 in Kraft.
-
-44
-
 Ursprünglich Art. 14.
 
 11
@@ -722,7 +766,7 @@ Ursprünglich Art. 14.
 
 Fischerei
 
-Anhang 145
+Anhang 146
 (Art. 2a, 5, 5b, 6–8)
 
 Einheimische Arten von Fischen und Krebsen
@@ -768,7 +812,7 @@ Moderlieschen
 Alet
 Hasel
 
-45
+46
 
 12
 
@@ -1117,7 +1161,7 @@ Berner Konvention, S = europäisch stark geschützt nach Berner Konvention.
 
 Verordnung
 
-Anhang 246
+Anhang 247
 (Art. 7 und 8)
 
 Fische, für welche die Bewilligungspflicht für das Einsetzen
@@ -1170,7 +1214,7 @@ Goldorfe
 Cyprinus carpio
 (Zuchtformen)
 
-46
+47
 
 Salvelinus fontinalis
 
@@ -1192,7 +1236,7 @@ Fassung gemäss Ziff. II der V vom 30. Aug. 2006, in Kraft seit 1. Jan. 2007
 
 Fischerei
 
-Anhang 347
+Anhang 348
 (Art. 7 und 8)
 
 Arten, Rassen und Varietäten von Fischen und Krebsen, deren
@@ -1225,7 +1269,7 @@ Micropterus salmoides
 Micropterus dolomieu
 Reptantia ohne Astacus astacus, Austropotamobius pallipes, Austropotamobius torrentium
 
-47
+48
 
 16
 
@@ -1235,12 +1279,12 @@ Fassung gemäss Ziff. II der V vom 30. Aug. 2006, in Kraft seit 1. Jan. 2007
 Verordnung
 
 923.01
-Anhang 448
+Anhang 449
 (Art. 18)
 
 Änderung anderer Erlasse
 1.–5. ...
-6. Verordnung vom 20. April 198849 über die Ein-, Durch- und Ausfuhr
+6. Verordnung vom 20. April 198850 über die Ein-, Durch- und Ausfuhr
 von Tieren und Tierprodukten
 Art. 1 Ziff. 1 Bst. n
 ...
@@ -1249,12 +1293,16 @@ Art. 25 Abs. 1 Bst. c und 3 Bst. e
 Art. 50 Abs. 2 Bst. c
 ...
 
-48
 49
+50
 
 Bereinigt gemäss Ziff. II der V vom 10. Sept. 1997, in Kraft seit 15. Nov. 1997
 (AS 1997 2278).
-SR 916.443.11. Die nachstehend aufgeführten Änd. sind in der genannten V eingefügt.
+[AS 1988 800, 1990 1357, 1993 920 Art. 29 Ziff. 5 3384 Anhang 4 Ziff. 6, 1995 2050
+Ziff. III 3716 Art. 314 Ziff. 2, 1997 1121 Ziff. III 2, 1998 1575 Anhang Ziff. 3, 1999 303
+Ziff. I 19, 2001 1337 Anhang Ziff. 5 3294 Ziff. II 16, 2002 1411 4065 Ziff. III 2, 2003
+1598, 2004 3113, 2005 5493 Anhang Ziff. II 4, 2006 3951 Ziff. III 4705 Ziff. II 104, 2007
+1469 Anhang 4 Ziff. 60 1847 Art. 53 Abs. 3. AS 2007 1847 Art. 50].
 
 17
 

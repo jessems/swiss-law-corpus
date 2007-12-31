@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384"
 title: "Ordonnance du 24 novembre 1993 relative à la loi fédérale sur la pêche (OLFP)"
 short: "OLFP"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3384_3384_3384-20070101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3384_3384_3384-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ format: "pdf"
 Ordonnance
 relative à la loi fédérale sur la pêche
 (OLFP1)
-du 24 novembre 1993 (Etat le 3 octobre 2006)
+du 24 novembre 1993 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 4, al. 1 et 2, 5, al. 1, 6, al. 3, et 21, al. 1, de la loi fédérale du 21 juin 1991
@@ -488,17 +488,79 @@ la protection des animaux.
 3 Les appareils électriques employés pour les relevés ne doivent être utilisés qu’avec
 
 du courant continu ou à impulsions.
-Art. 12
+Art. 1228
 
 Aides financières
 
-1 Les demandes de subventions fédérales au sens de l’art. 12 de la loi doivent être
+1 La Confédération alloue des aides financières:
 
-dûment motivées et adressées à l’autorité cantonale. Cette dernière les transmet à
-l’Office fédéral avec son préavis.
-2 Les aides financières sont octroyées par l’Office fédéral.
+a.
 
-Section 428
+aux mesures locales d’amélioration des biotopes des poissons et des écrevisses;
+
+b.
+
+aux projets de conservation des espèces menacées de poissons et d’écrevisses;
+
+c.
+
+aux études portant sur la diversité et l’abondance des espèces de poissons et
+d’écrevisses ainsi que sur leurs biotopes;
+
+d.
+
+à l’information destinée à l’ensemble de la population ou à la population
+d’une région linguistique.
+
+2 Les taux de subventionnement se montent au plus à:
+
+27
+28
+
+a.
+
+40 % pour la mise en œuvre d’accords internationaux sur la pêche;
+
+b.
+
+40 % pour les projets qui concernent les espèces de poissons et d’écrevisses
+ayant un statut de menace de 0 à 2, qui servent à améliorer leurs biotopes ou
+qui ont un caractère de projet-pilote;
+
+c.
+
+25 % pour les projets qui concernent les espèces de poissons et d’écrevisses
+ayant un statut de menace de 3 à 4 ou qui servent à informer la population.
+
+RS 455
+Nouvelle teneur selon le ch. I 24 de l'O du 7 nov. 2007 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
+depuis le 1er janv. 2008 (RO 2007 5823).
+
+7
+
+923.01
+
+Pêche
+
+3 La Confédération ne verse aucune indemnité:
+
+a.
+
+aux projets destinés principalement à l’utilisation à des fins de pêche;
+
+b.
+
+dans la mesure où l’auteur d’un dommage doit payer les frais.
+
+4 Les demandes doivent être transmises à l’Office fédéral; elles doivent notamment
+
+contenir des indications sur le type de projet, les effets visés, les coûts totaux prévus,
+la répartition des coûts et la date de réalisation. Pour les demandes soumises par des
+tiers, il convient de joindre aussi l’avis du service cantonal de la pêche.
+5 Les aides financières sont octroyées par l’office.
+
+Section 429
 
 Eaux internationales
 
@@ -509,72 +571,42 @@ Représentation de la Suisse dans les organes internationaux
 1 La Suisse est représentée comme suit dans les organes internationaux prévus par
 
 les accords sur la pêche dans les eaux frontière suisses, selon l’art. 25 de la loi fédérale sur la pêche (accords sur la pêche):
-
-27
-28
-29
-
 a.
 
-Lac Léman29:
+Lac Léman30:
 
 b.
 
 dans la Commission consultative, par une personne nommée par la Confédération et par une personne nommée par chacun des cantons de Vaud, du
 Valais et de Genève;
-Doubs30:
-
-RS 455
-Introduit par le ch. I de l’O du 10 sept. 1997, en vigueur depuis le 15 nov. 1997
-(RO 1997 2278).
-Ac. du 20 nov. 1980 entre le Conseil fédéral suisse et le Gouvernement
-de la République française concernant la pêche dans le lac Léman (RS 0.923.21).
-
-7
-
-923.01
+Doubs31:
 
 c.
-
-Pêche
 
 dans la Commission mixte, par une personne nommée par la Confédération
 et par une personne nommée par chacun des cantons de Neuchâtel et du
 Jura;
-Lac Supérieur de Constance31:
+Lac Supérieur de Constance32:
 
-dans la Conférence plénipotentiaire internationale, par une personne nommée par la Confédération et par une personne nommée par chacun des cantons de Saint-Gall et Thurgovie;
-d. Lac Inférieur de Constance et Rhin lacustre32:
-1. par une personne nommée par la Confédération,
-2. dans la Commission de pêche, par une personne compétente en matière
-de surveillance de la pêche et nommée par le canton de Thurgovie, ainsi
-que par les autres personnes selon le paragraphe 33 de l’accord33;
-34
-e. Haut Rhin35;
-1. par une personne nommée par la Confédération,
-2. dans la Commission de pêche pour le Haut-Rhin, par une personne
-représentant la Confédération et par une personne nommée par chacun
-des cantons de Zurich, Bâle-Ville, Bâle-Campagne, Argovie, Schaffhouse et Thurgovie,
-3. dans le Comité de contingentement de la pêche dans les retenues près
-de l’usine de Rheinau, par une personne nommée par chacun des cantons de Zurich et Schaffhouse;
-f. Lac Majeur, lac de Lugano et Tresa36:
-1. dans la Commission de pêche italo-suisse, par une personne nommée
-par la Confédération et par deux personnes représentant le canton du
-Tessin,
-2. dans la sous-commission, par les personnes nommées par la personne
-représentant la Confédération.
+d.
+
+29
 30
-
 31
+
 32
 33
-34
-35
-
-36
 
 8
 
+dans la Conférence plénipotentiaire internationale, par une personne nommée par la Confédération et par une personne nommée par chacun des cantons de Saint-Gall et Thurgovie;
+Lac Inférieur de Constance et Rhin lacustre33:
+1. par une personne nommée par la Confédération,
+
+Introduit par le ch. I de l’O du 10 sept. 1997, en vigueur depuis le 15 nov. 1997
+(RO 1997 2278).
+Ac. du 20 nov. 1980 entre le Conseil fédéral suisse et le Gouvernement
+de la République française concernant la pêche dans le lac Léman (RS 0.923.21).
 Ac. du 29 juillet 1991 entre le Conseil fédéral suisse et le Gouvernement
 de la République française concernant l’exercice de la pêche et la protection des milieux
 aquatiques dans la partie du Doubs formant frontière entre les deux Etats (RS 0.923.22).
@@ -582,6 +614,51 @@ Conv. du 5 juillet 1893 arrêtant des dispositions uniformes sur la pêche dans 
 de Constance (RS 0.923.31).
 Ac. du 2 nov. 1977 entre la Confédération suisse et le Pays de Bade-Wurtemberg sur la
 pêche dans le lac Inférieur de Constance et le Rhin lacustre (RS 0.923.411).
+
+Ordonnance
+
+923.01
+
+2.
+
+dans la Commission de pêche, par une personne compétente en matière
+de surveillance de la pêche et nommée par le canton de Thurgovie, ainsi
+que par les autres personnes selon le paragraphe 33 de l’accord34;
+35
+e. Haut Rhin36;
+1. par une personne nommée par la Confédération,
+2. dans la Commission de pêche pour le Haut-Rhin, par une personne
+représentant la Confédération et par une personne nommée par chacun
+des cantons de Zurich, Bâle-Ville, Bâle-Campagne, Argovie, Schaffhouse et Thurgovie,
+3. dans le Comité de contingentement de la pêche dans les retenues près
+de l’usine de Rheinau, par une personne nommée par chacun des cantons de Zurich et Schaffhouse;
+f. Lac Majeur, lac de Lugano et Tresa37:
+1. dans la Commission de pêche italo-suisse, par une personne nommée
+par la Confédération et par deux personnes représentant le canton du
+Tessin,
+2. dans la sous-commission, par les personnes nommées par la personne
+représentant la Confédération.
+2 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
+
+communication38 (Département) nomme la personne représentant la Confédération
+et communique son nom aux parties. La personne qui représente la Confédération
+communique aux parties les noms des personnes nommées par les cantons.
+3 La personne qui représente la Confédération a pleins pouvoirs en matière de négo-
+
+ciations et dirige la délégation suisse.
+4 Si une décision d’un organe international relève d’un domaine qui est, selon la loi,
+
+de la compétence réglementaire des cantons, la personne qui représente la Confédération est liée, lors du vote, par la position unanime des personnes représentant les
+cantons. Si ces dernières ne peuvent se mettre d’accord et s’il existe des raisons
+importantes, la personne qui représente la Confédération tranche.
+
+34
+35
+36
+
+37
+38
+
 Ac. du 2 nov. 1977 entre la Confédération suisse et le Pays de Bade-Wurtemberg
 sur la pêche dans le lac Inférieur de Constance et le Rhin lacustre (RS 0.923.411).
 Nouvelle teneur selon le ch. I de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
@@ -595,25 +672,15 @@ de Bade-Wurtemberg sur la pêche dans les retenues du Rhin près de l’usine de
 régulariser la pêche du saumon dans le bassin du Rhin (RS 0.923.414).
 Conv. du 19 mars 1986 entre la Confédération suisse et la République italienne
 sur la pêche dans les eaux italo-suisses (RS 0.923.51).
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+
+9
 
 923.01
-
-Ordonnance
-
-2 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
-
-communication37 (Département) nomme la personne représentant la Confédération
-et communique son nom aux parties. La personne qui représente la Confédération
-communique aux parties les noms des personnes nommées par les cantons.
-3 La personne qui représente la Confédération a pleins pouvoirs en matière de négo-
-
-ciations et dirige la délégation suisse.
-4 Si une décision d’un organe international relève d’un domaine qui est, selon la loi,
-
-de la compétence réglementaire des cantons, la personne qui représente la Confédération est liée, lors du vote, par la position unanime des personnes représentant les
-cantons. Si ces dernières ne peuvent se mettre d’accord et s’il existe des raisons
-importantes, la personne qui représente la Confédération tranche.
 Art. 14
+
+Pêche
 
 Approbation et adoption de dispositions
 
@@ -641,19 +708,7 @@ Application du droit fédéral
 
 La loi et la présente ordonnance sont applicables pour autant qu’elles n’entrent pas
 en contradiction avec les accords sur la pêche et leurs dispositions d’application.
-
-37
-
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-
-9
-
-923.01
-
-Pêche
-
-Art. 1638
+Art. 1639
 Art. 17
 
 Dispositions pénales
@@ -664,11 +719,26 @@ d’exécution ainsi qu’aux prescriptions du Département et des cantons selon
 al. 3 à 5, sont régies par les art. 16 à 19 de la loi.
 2 La poursuite pénale incombe aux cantons.
 
-Section 4a39 Exécution
+Section 4a40 Exécution
 Art. 17a
 1 Les cantons exécutent la présente ordonnance et les accords sur la pêche, à moins
 
 que la présente ordonnance ne confie l’exécution à la Confédération.
+
+39
+40
+
+10
+
+Abrogé par le ch. II 22 de l’O du 2 fév. 2000 relative à la loi fédérale sur la coordination
+et la simplification des procédures de décision (RO 2000 703).
+Introduite par le ch. II 22 de l’O du 2 fév. 2000 relative à la loi fédérale
+sur la coordination et la simplification des procédures de décision (RO 2000 703).
+
+923.01
+
+Ordonnance
+
 2 Lorsque les autorités fédérales appliquent d’autres lois fédérales, des accords inter-
 
 nationaux ou des décisions internationales qui touchent des objets relevant de la présente ordonnance ou des accords sur la pêche, elles exécutent également la présente
@@ -688,25 +758,11 @@ fédéral.
 
 pêche.
 
-38
-39
-
-10
-
-Abrogé par le ch. II 22 de l’O du 2 fév. 2000 relative à la loi fédérale sur la coordination
-et la simplification des procédures de décision (RO 2000 703).
-Introduite par le ch. II 22 de l’O du 2 fév. 2000 relative à la loi fédérale
-sur la coordination et la simplification des procédures de décision (RO 2000 703).
-
-923.01
-
-Ordonnance
-
-Section 540
+Section 541
 
 Dispositions finales
 
-Art. 1841
+Art. 1842
 
 Abrogation et modification du droit en vigueur
 
@@ -714,38 +770,38 @@ Abrogation et modification du droit en vigueur
 
 a.
 
-l’ordonnance du 8 décembre 197542 relative à la loi fédérale sur la pêche;
+l’ordonnance du 8 décembre 197543 relative à la loi fédérale sur la pêche;
 
 b.
 
-l’ordonnance du 27 septembre 197643 réglant l’immersion de poissons herbivores dans les eaux suisses;
+l’ordonnance du 27 septembre 197644 réglant l’immersion de poissons herbivores dans les eaux suisses;
 
 c.
 
-l’ordonnance du DFI du 11 novembre 197644 concernant l’amélioration de la
+l’ordonnance du DFI du 11 novembre 197645 concernant l’amélioration de la
 formation des pêcheurs professionnels;
 
 d.
 
-l’ordonnance du DFI du 7 novembre 197745 sur la pêche au moyen
+l’ordonnance du DFI du 7 novembre 197746 sur la pêche au moyen
 d’appareils électriques.
 
 2 Les modifications du droit fédéral en vigueur sont mentionnées à l’annexe 4 de la
 
 présente ordonnance.
-Art. 1946
+Art. 1947
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1994.
 
-40
 41
 42
 43
 44
 45
 46
+47
 
 Anciennement Section 4.
 Anciennement art. 13.
@@ -761,7 +817,7 @@ Anciennement art. 14.
 
 Pêche
 
-Annexe 147
+Annexe 148
 (art. 2a, 5, 5b, 6 à 8)
 
 Espèces indigènes de poissons et d’écrevisses
@@ -939,7 +995,7 @@ Loche d’étang
 Cottidae:
 Chabot
 
-47
+48
 
 12
 
@@ -1160,7 +1216,7 @@ selon la Convention de Berne.
 
 Ordonnance
 
-Annexe 248
+Annexe 249
 (art. 7 et 8)
 
 Poissons pour lesquels l’obligation de requérir une autorisation
@@ -1210,7 +1266,7 @@ Ide dorée
 Cyprinus carpio
 (formes d’élevage)
 
-48
+49
 
 Salvelinus fontinalis
 
@@ -1244,7 +1300,7 @@ Nouvelle teneur selon le ch. II de l’O du 30 août 2006, en vigueur depuis le 
 
 Pêche
 
-Annexe 349
+Annexe 350
 (art. 7 et 8)
 
 Espèces, races et variétés de poissons et d’écrevisses
@@ -1278,7 +1334,7 @@ Micropterus salmoides
 Micropterus dolomieu
 Reptantia sauf Astacus astacus, Austropotamobius pallipes et Austropotamobius torrentium
 
-49
+50
 
 16
 
@@ -1288,12 +1344,12 @@ Nouvelle teneur selon le ch. II de l’O du 30 août 2006, en vigueur depuis le 
 Ordonnance
 
 923.01
-Annexe 450
+Annexe 451
 (art. 18)
 
 Modification d’autres prescriptions
 1. à 5. ...
-6. Ordonnance du 20 avril 198851 concernant l’importation,
+6. Ordonnance du 20 avril 198852 concernant l’importation,
 le transit et l’exportation d’animaux et de produits animaux
 Art. 1, ch. 1, let. n
 ...
@@ -1302,13 +1358,15 @@ Art. 25, al. 1, let. c, et al. 3, let. e
 Art. 50, al. 2, let. c
 ...
 
-50
 51
+52
 
 Mise à jour selon le ch. II de l’O du 10 sept. 1997, en vigueur depuis le 15 nov. 1997
 (RO 1997 2278).
-RS 916.443.11. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
+[RO 1988 800, 1990 1357, 1993 920 art. 29 ch. 5, 1995 2050 ch. III 3716 art. 314 ch. 2,
+1997 1121 ch. III 2, 1998 1575 annexe ch. 3, 1999 303 ch. I 19, 2001 1337 annexe ch. 5
+3294 ch. II 16, 2002 1411 4065 ch. III 2, 2003 1598, 2004 3113, 2005 5493 ch. II 4, 2006
+3951 ch. III 4705 ch. II 104, 2007 1469 annexe 4 ch. 60. RO 2007 1847 art. 50].
 
 17
 
