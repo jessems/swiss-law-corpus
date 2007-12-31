@@ -3,13 +3,13 @@ jurisdiction: "NW"
 number: "511.1"
 title: "Gesetz über den Finanzhaushalt des Kantons"
 lang: "de"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/65680/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/65683/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12720"
 format: "pdf"
 ---
 
-511.1 Gesetz über den Finanzhaushalt des Kantons (Finanzhaushaltsgesetz)
+511.1 Gesetz über den Finanzhaushalt des Kantons (Finanzhaushaltgesetz)
 vom 29. April 1979 1
 Die Landsgemeinde,
 gestützt auf Art. 52 der Kantonsverfassung,
@@ -208,13 +208,13 @@ Bewertungsgrundsätze
 
 1 Die Aktiven werden zu ihrem Beschaffungs- oder Herstellungswert unter Berücksichtigung der den Umständen
 angemessenen Wertberichtigungen bilanziert.
-2 Bei Übertragungen vom Finanz- ins Verwaltungsvermögen wird diesem neben dem Beschaffungs- oder
-Herstellungswert eine angemessene Verzinsung belastet; der Übertragungswert darf jedoch den Verkehrswert nicht
-übersteigen.
+2 Vermögenswerte, die für die öffentliche Aufgabenerfüllung benötigt werden, sind zum Verkehrswert vom
+Finanzvermögen ins Verwaltungsvermögen zu übertragen. 5
 3 Die Verluste beziehungsweise Veräusserungsgewinne aus dem vorsorglichen Landerwerb für Spezialfonds sind
 diesen zu belasten beziehungsweise gutzuschreiben.
 4 Vermögenswerte, die für die öffentliche Aufgabenerfüllung nicht mehr benötigt werden, sind vom Regierungsrat zum
-Restbuchwert vom Verwaltungsvermögen ins Finanzvermögen zu übertragen.
+
+Verkehrswert vom Verwaltungsvermögen ins Finanzvermögen zu übertragen. 5
 5 Die Veräusserung von Vermögenswerten an Dritte erfolgt, soweit damit keine öffentlichen Interessen verbunden sind,
 zum Verkehrswert.
 
@@ -246,75 +246,70 @@ Die Laufende Rechnung enthält den Aufwand und den Ertrag einer Rechnungsperiode
 beziehungsweise den Bilanzfehlbetrag.
 Art. 27
 
-Abschreibungen auf dem Verwaltungsvermögen 3
+Abschreibungen auf dem Verwaltungsvermögen 5
+1. Grundsatz
 
-1 Das Verwaltungsvermögen wird hinsichtlich einer finanz- und volkswirtschaftlich erforderlichen Selbstfinanzierung der
-Investitionsausgaben auf dem Buchwert zu Beginn des Rechnungsjahres abgeschrieben.
-2 Die Abschreibungen betragen jährlich:
-
-1.
-
-100 Prozent der Nettoaufwendungen des Kantons für Neuanlage und Ausbau der Kantonsstrassen und
-Gemeindestrassen gemäss Art. 75 Abs. 1 des Strassengesetzes;
-
-2.
-
-10 Prozent bei übrigen Sachgütern (Hoch- und Tiefbauten, Mobilien);
-
-3.
-
-100 Prozent bei regelmässig wiederkehrenden Investitionsbeiträgen;
-
-4.
-
-20 Prozent bei übrigen Investitionsbeiträgen.
-3 Auf Darlehen und Beteiligungen sind Abschreibungen nach kaufmännischen Grundsätzen vorzunehmen.
-
+Das Verwaltungsvermögen wird nach dem Grundsatz einer finanz- und volkswirtschaftlich angemessenen
+Selbstfinanzierung der Investitionsausgaben abgeschrieben.
 Art. 27a
 
-Abschreibungen auf dem Finanzvermögen 3
+2. planmässige Abschreibungen 5
 
-1 Abschreibungen auf dem Finanzvermögen sind vorzunehmen, wenn nachweisbare Wertminderungen oder Verluste
-eingetreten sind.
-2 Abgeschrieben werden:
+1 Sachgüter sowie Investitionsbeiträge an öffentliche Institutionen oder an private Organisationen mit einem
+Leistungsauftrag werden planmässig auf der Basis der Nutzungsdauer linear, in der Regel ab Beginn der
+Inbetriebnahme, abgeschrieben.
+2 Sachgüter mit unbestimmtem Inbetriebnahmedatum werden ab dem der Investition folgenden Kalenderjahr auf der
+Basis der Nutzungsdauer abgeschrieben.
+3 Investitionsbeiträge an private Organisationen ohne Leistungsauftrag werden im entsprechenden Kalenderjahr
+vollumfänglich abgeschrieben.
+4 Darlehen und Beteiligungen werden nach kaufmännischen Grundsätzen abgeschrieben.
+5 Die Anlagebuchhaltung bildet die Basis der Berechnung der nutzungsorientierten Abschreibungen.
 
-1.
+Art. 27b
 
-Wertschriften auf den Verkehrswert, wenn dieser um mindestens 20 Prozent unter den bisherigen Buchwert
-gefallen ist;
+3. ausserplanmässige Abschreibungen 5
 
-2.
+Ausserplanmässige Abschreibungen erfolgen aufgrund eines unvorhergesehenen Ereignisses.
+Art. 27c
 
-Verluste von Steuer-, Kontokorrent- und anderen Debitorenguthaben;
+4. zusätzliche planmässige Abschreibungen aufgrund vorgegebener Selbstfinanzierung 5
 
-3.
-
-bei Liegenschaften des Finanzvermögens nach baulichen Veränderungen: die nicht wertvermehrenden
-Umbaukosten. Ist die ganze Abschreibung im Rechnungsjahr nicht tragbar, sind mindestens 10 Prozent der nicht
-wertvermehrenden Umbaukosten abzuschreiben;
-
-4.
-
-25 Prozent bei Mobilien;
-
-5.
-
-die tatsächlichen Wertverminderungen bei Vorräten.
+1 Zur Erreichung einer finanz- und volkswirtschaftlich erforderlichen Selbstfinanzierung von mindestens 85 Prozent der
+gesamten Nettoinvestition sind neben den nutzungsorientierten Abschreibungen zusätzliche, planmässige
+Abschreibungen vorzunehmen.
+2 Bei der Berechnung der erforderlichen Selbstfinanzierung werden Darlehen und Beteiligungen sowie
+ausserordentliche Investitionen gemäss Art. 40b Abs. 2 nicht berücksichtigt.
+3 Die zusätzlichen planmässigen Abschreibungen werden in der Anlagebuchhaltung nicht der einzelnen Anlage
+zugeordnet, sondern als zusätzliche Abschreibungen auf den Sachgütern beziehungsweise auf den Investitionsbeiträgen
+gesondert ausgewiesen.
+4 Sie werden als ausserordentlicher Aufwand verbucht.
 
 Art. 28
 
-Zusätzliche Abschreibungen auf dem Verwaltungsvermögen
+Wertberichtigungen auf dem Finanzvermögen 5
 
-1 Im Voranschlag können zusätzliche Abschreibungen eingestellt werden.
-2 Soweit es die Finanz- und Konjunkturlage erlaubt, sind zusätzlich Abschreibungen vorzunehmen; sie sind nach
-Möglichkeit für die Schuldenrückzahlung zu verwenden.
+1 Das Finanzvermögen ist periodisch neu zu bewerten. Die Neubewertung von Grundstücken, Gebäuden und Mobilien
+erfolgt in der Regel nach jeweils fünf Jahren, für die übrigen Vermögenswerte jährlich.
+2 Die Wertberichtigungen zum aktuellen Verkehrswert sind erfolgswirksam zu verbuchen.
+
+Art. 28a
+
+Zusätzliche Abschreibungen im Rahmen der Jahresrechnung 5
+
+1 Ergibt sich nach Vornahme der Abschreibungen gemäss Art. 27a – 27c ein Ertragsüberschuss, können zusätzliche
+Abschreibungen vorgenommen werden.
+2 Die zusätzlichen Abschreibungen werden in der Anlagebuchhaltung nicht der einzelnen Anlage zugeordnet, sondern
+als zusätzliche Abschreibungen auf den Sachgütern beziehungsweise auf den Investitionsbeiträgen gesondert
+ausgewiesen.
+3 Sie werden als ausserordentlicher Aufwand verbucht.
 
 Art. 29
 
-Abschreibung des Bilanzfehlbetrages 3
+Abschreibung des Bilanzfehlbetrages 5
 
-Aufwandüberschüsse sind zu aktivieren und zu Lasten des übernächsten Rechnungsjahres vollumfänglich
-abzuschreiben.
+1 Ist kein oder nicht genügend Eigenkapital vorhanden, sind Aufwandüberschüsse als Bilanzfehlbetrag zu aktivieren.
+2 Dieser Bilanzfehlbetrag ist zulasten des übernächsten Rechnungsjahres vollumfänglich abzuschreiben.
+
 Art. 30
 
 Interne Verrechnungen
@@ -330,9 +325,9 @@ Investitionsrechnung
 
 1 Die Investitionsrechnung enthält jene Finanzvorfälle, die bedeutende eigene oder subventionierte Vermögenswerte
 mit mehrjähriger Nutzungsdauer schaffen.
-2 Einzelne Investitionen bis zum Betrag von Fr. 100'000.- sind der Laufenden Rechnung zu belasten;
-Investitionsbeiträge sind stets der Investitionsrechnung zu belasten. 3
+2 Einzelne Investitionen bis zum Betrag von Fr. 100'000.– sind der Laufenden Rechnung zu belasten;
 
+Investitionsbeiträge sind stets der Investitionsrechnung zu belasten. 3
 III.
 
 KREDITARTEN
@@ -344,7 +339,6 @@ Verpflichtungskredit
 1 Der Verpflichtungskredit ist eine Ermächtigung, bis zur festgelegten Summe für einen bestimmten Zweck finanzielle
 Verpflichtungen einzugehen; er ist insbesondere für Ausgaben anzufordern, deren Abwicklung sich über mehrere Jahre
 erstreckt.
-
 2 Der Verpflichtungskredit ist einzuholen für Investitionen, Betriebs- und Investitionsbeiträge sowie
 Eventualverpflichtungen.
 3 Die Verpflichtungskredite werden in der Form von Objekt-, Rahmen- und Zusatzkrediten bewilligt.
@@ -398,6 +392,7 @@ Nachtragskredit
 
 Reicht ein Voranschlagskredit nicht aus, um die vorgesehene Aufgabe zu erfüllen, ist ein Nachtragskredit einzuholen;
 vorbehalten bleibt Art. 38.
+
 Art. 38
 
 Kreditüberschreitung
@@ -456,6 +451,46 @@ Genehmigung mit Vorbehalten vorschlagen.
 4 Im Falle der Nichtgenehmigung des Voranschlages durch den Landrat ist der Regierungsrat ermächtigt, die für die
 Verwaltungstätigkeit unerlässlichen Ausgaben zu tätigen.
 
+Art. 40a
+
+Kantonssteuerfuss 5
+
+1 Der Landrat setzt den Kantonssteuerfuss für jeweils mindestens drei Jahre fest. Dieser Beschluss ist auf der
+Grundlage des Voranschlages der Laufenden Rechnung für das erste Jahr und des Finanzplanes für die beiden
+folgenden Jahre zu fassen.
+2 Während dieser Steuerfussperiode können beschlossen werden:
+
+1.
+
+eine ausserordentliche Erhöhung des Steuerfusses zur Deckung eines Bilanzfehlbetrages;
+
+2.
+
+eine ausserordentliche Reduktion bei Vorliegen eines veranschlagten Ertragsüberschusses.
+
+3 Der Landratsbeschluss über die Festsetzung des Kantonssteuerfusses untersteht gemäss Art. 52a Abs. 1 Ziff. 3 der
+Kantonsverfassung dem fakultativen Referendum; er muss vor Beginn des betreffenden Steuerjahres im Amtsblatt
+veröffentlicht werden.
+
+Art. 40b
+
+Ausgaben- und Schuldenbremse 5
+
+1 Ergeben der vorgelegte Voranschlag und der Finanzplan der beiden folgenden Jahre unter Berücksichtigung der
+Abschreibungen gemäss Art. 27a – 27c einen durchschnittlichen Aufwandüberschuss von mehr als 0.10 Einheiten des
+geschätzten durchschnittlichen Nettoertrages der Kantonssteuer, hat der Landrat entweder den Aufwandüberschuss
+derart zu reduzieren, dass der Durchschnitt unter diesem Grenzbetrag liegt oder an derselben Sitzung den
+Kantonssteuerfuss mindestens in dem Umfang zu erhöhen, dass diese Limite nicht überschritten wird.
+
+2 Die Staatsverschuldung darf aufgrund des Voranschlages den Kantonssteuerertrag im Ausmass von 0.75 Einheiten
+des letzten Rechnungsjahres nicht übersteigen. Darlehen und Beteiligungen sowie ausserordentliche Investitionen
+werden nicht berücksichtigt. Als ausserordentliche Investitionen gelten nur Grossinvestitionen für den Spitalbereich und
+für die Bewältigung von Naturkatastrophen, wenn dies im Kreditbeschluss ausdrücklich bestimmt wird.
+3 Sofern zu Beginn des laufenden Jahres ein Eigenkapital von mehr als der Hälfte des Nettoertrages einer
+Steuereinheit vorhanden ist, kann der durchschnittliche Aufwandüberschuss mehr als 0.10 Einheiten betragen. Diese
+Abweichung darf in der ganzen Periode von drei Jahren das verfügbare Eigenkapital, nach Abzug des Anteils von 50
+Prozent des Nettoertrages einer Steuereinheit, nicht übersteigen.
+
 Art. 41
 
 Jahresrechnung
@@ -463,9 +498,9 @@ Jahresrechnung
 1 Die Verwaltungsrechnung hat den gleichen Aufbau wie der Voranschlag und ist den gleichen Grundsätzen unterstellt.
 2 Die Verwaltungsrechnung ist zu vervollständigen durch:
 
-1.
+1. 5
 
-die Bilanz mit dem Vermögens- und Schuldenausweis;
+die Bilanz mit dem Vermögens- und Schuldenausweis sowie die Anlagebuchhaltung;
 
 2.
 
@@ -491,34 +526,20 @@ Entlastung.
 V.
 
 ORGANE UND KOMPETENZEN
+Landrat 5
 
 Art. 42
 
-Landrat
+Der Landrat ist zuständig für die Festsetzung des Voranschlages, die Bewilligung von Nachtragskrediten, die
+Genehmigung der Staatsrechnung sowie für die Genehmigung beziehungsweise Kenntnisnahme des Finanzplanes.
+Art. 42a
 
-1 Der Landrat ist zuständig für die Festsetzung des Voranschlages, die Bewilligung von Nachtragskrediten, die
+Programmvereinbarungen 6
 
-Genehmigung der Staatsrechnung sowie für die Genehmigung beziehungsweise Kenntnisnahme des Finanzplanes. 4
-2 Der Landrat setzt den Kantonssteuerfuss für jeweils mindestens drei Jahre fest. Dieser Beschluss ist auf der
-Grundlage des Voranschlages der Laufenden Rechnung für das erste Jahr und des Finanzplanes für die beiden anderen
-Jahre zu fassen. Während dieser Steuerfussperiode können beantragt werden:
-
-1.
-
-ausserordentliche Erhöhungen des Steuerfusses zur Deckung eines Bilanzfehlbetrages;
-
-2.
-
-eine ausserordentliche Reduktion bei Vorliegen eines veranschlagten Ertragsüberschusses. 3
-
-3 Ergeben der vorgelegte Voranschlag und der Finanzplan einen durchschnittlichen Aufwandüberschuss von mehr als
-0,10 Einheiten des geschätzten durchschnittlichen Nettoertrages der Kantonssteuer, hat der Landrat entweder den
-Aufwandüberschuss derart zu reduzieren, dass der Durchschnitt unter diesem Grenzbetrag liegt oder an derselben
-
-Sitzung den Kantonssteuerfuss mindestens in dem Umfang zu erhöhen, dass diese Limite nicht überschritten wird. 3
-4 Der Landratsbeschluss über die Festsetzung des Kantonssteuerfusses untersteht gemäss Art. 52a Abs. 1 Ziff. 3 der
-Kantonsverfassung dem fakultativen Referendum; er muss vor Beginn des betreffenden Steuerjahres im Amtsblatt
-veröffentlicht werden. 3
+1 Der Regierungsrat ist zuständig, mit dem Bund Programmvereinbarungen mit ein- oder mehrjährigen
+Leistungsaufträgen abzuschliessen. Die Beschlussfassung der erforderlichen Rahmenkredite bleibt vorbehalten.
+2 Der Landrat ist zuständig, die erforderlichen Rahmenkredite zu bewilligen. Er ist dabei nicht an seine
+verfassungsmässigen Finanzkompetenzen gebunden.
 
 Art. 43
 
@@ -676,17 +697,7 @@ VI.
 
 ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
 
-Art. 50a
-
-Abschreibung des Bilanzfehlbetrages per Ende 2000 3
-
-Der Bilanzfehlbetrag per Ende 2000 ist jährlich mit 10 Prozent abzuschreiben.
-Art. 50b
-
-Bestandesrechnung 3
-
-Die in der Bestandesrechnung des Kantons per Ende 2000 unter dem Titel "Sonderaufgaben" ausgewiesenen
-Spezialfinanzierungen sind mit Wirkungen ab 1.1.2001 in die ordentlichen Aktivkonten zu übertragen.
+Art. 50a und 50b ... 5
 Art. 51
 
 Gesetz über die Festsetzung des Landsteueransatzes
@@ -726,3 +737,11 @@ Fassung gemäss Landratsbeschluss vom 22. März 2000, A 2000, 409, 1714; in Kraf
 4
 
 Fassung gemäss Landratsbeschluss vom 22. Oktober 2003, A 2003, 1461, A 2004, 56; in Kraft seit 1. Juli 2004
+
+5
+
+Fassung gemäss Landratsbeschluss vom 7. Februar 2007, A 2007, 274, 595; in Kraft seit 1. Januar 2008
+
+6
+
+Fassung gemäss Landratsbeschluss vom 24. Oktober 2007, A 2007, 1734, A 2008, 92; in Kraft seit 1. Januar 2008
