@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "551.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2006-10-07"
-source: "https://www.lexfind.ch/tolv/92229/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/92233/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18456"
 format: "pdf"
 ---
@@ -52,9 +52,9 @@ Hilfeleistung
 Gemeindepolizei
 
 1) In Kraft gesetzt auf den 1. Januar 1981.
-2) 312.1
+2) vom 30. Juni 1970 / 5. November 1991; aufgehoben; jetzt SR 312.0.
 
-1/2007
+2/2011
 
 1
 
@@ -92,43 +92,33 @@ Der Grosse Rat setzt den Sollbestand der Kantonspolizei fest.
 1
 Die Kantonspolizei ist dem vom Regierungsrat bestimmten Departement
 unterstellt.
-2
-Das Departement bestimmt nach Anhören des Polizeikommandos und
-der Bezirksämter die Standorte und das Einsatzdispositiv der Kantonspolizei.
-3
-Die Bezirksämter verfügen im Rahmen ihrer Aufgaben über die Organe
-der Kantonspolizei.
+2)2 Das Departement bestimmt nach Anhörung des Polizeikommandos die
+Standorte und das Einsatzdispositiv der Kantonspolizei.
+2)3 ...
 § 8
-Der Regierungsrat regelt Organisation und Dienstbetrieb der Kantonspolizei. Er erlässt ein Dienstreglement 2).
+Der Regierungsrat regelt Organisation und Dienstbetrieb der Kantonspolizei. Er erlässt ein Dienstreglement 3).
 § 9
-Das Dienstreglement 2) enthält insbesondere Bestimmungen über:
+Das Dienstreglement 3) enthält insbesondere Bestimmungen über:
 1. die Aufgaben des Polizeikommandos;
 2. die Aufgaben der Abteilungen;
-3. die Aufgaben der Polizeibeamten;
+3. 2) die Aufgaben der Polizistinnen und Polizisten;
 4. die Aufnahmebedingungen und das Aufnahmeverfahren;
 5. die Uniformierung, Ausrüstung und Bewaffnung;
-
+6. die Anwendung der polizeilichen Mittel;
+7. das Beschwerdewesen.
 1) 553.1
-2) 551.21
+2) Fassung gemäss G vom 21. März 2007, in Kraft gesetzt auf den 1. Januar 2008.
+3) 551.21
 
 2
 
-1/2007
+2/2011
 
 Polizeigesetz
 
-6.
-7.
-
-551.1
-
-die Anwendung der polizeilichen Mittel;
-das Beschwerdewesen.
-
 § 10
-1
-Aufnahme und Beförderung der Polizeibeamten werden auf Antrag des
-Departementes durch den Regierungsrat vorgenommen.
+1)1 Aufnahme und Beförderung der Polizistinnen und Polizisten werden
+auf Antrag des Polizeikommandos durch das Departement vorgenommen.
 2
 Die Aufnahme in die Kantonspolizei erfolgt nach bestandener Ausbildung in einer Polizeischule.
 § 11
@@ -142,10 +132,12 @@ Steuerdifferenz durch den Kanton ausgeglichen.
 1
 Die Ordnung der Pensionsversicherung obliegt dem Regierungsrat.
 2
-Die Korpsangehörigen sind verpflichtet, der zuständigen Pensionskasse 1) beizutreten. Der Regierungsrat kann Ausnahmen von der Beitrittspflicht verfügen.
+Die Korpsangehörigen sind verpflichtet, der zuständigen Pensionskasse 2) beizutreten. Der Regierungsrat kann Ausnahmen von der Beitrittspflicht verfügen.
 § 14
 Der Regierungsrat sorgt für ausreichenden Versicherungsschutz der
 Korpsangehörigen.
+
+551.1
 
 Aufnahme,
 Beförderung
@@ -170,9 +162,10 @@ oder wenn der Verdacht besteht, dass die Angaben unrichtig sind.
 
 Personenkontrolle
 
-1) 177.42
+1) Fassung gemäss G vom 21. März 2007, in Kraft gesetzt auf den 1. Januar 2008.
+2) 177.42
 
-1/2007
+2/2011
 
 3
 
@@ -185,9 +178,8 @@ Gewahrsam
 
 Vollzug
 
-Zwangsmittel
-
-Waffengebrauch
+Häusliche Gewalt
+a) Massnahmen
 
 Polizeigesetz
 
@@ -195,49 +187,136 @@ Polizeigesetz
 Die Polizei kann angehaltene Personen im Rahmen fahndungspolizeilicher Massnahmen verpflichten, mitgeführte Sachen vorzuzeigen oder
 Behältnisse zu öffnen.
 § 17
-1
-Die Polizei kann eine Person vorübergehend in Gewahrsam nehmen,
-wenn diese die öffentliche Ordnung schwerwiegend und unmittelbar stört
-oder wenn sie sich selbst oder andere ernsthaft gefährdet, sofern die
-Störung oder Gefährdung nicht auf andere Weise beseitigt werden kann.
+1)1 Die Polizei kann eine Person vorübergehend in Gewahrsam nehmen,
+wenn
+1. diese die öffentliche Ordnung schwerwiegend und unmittelbar stört
+oder sich selbst oder andere ernsthaft gefährdet, sofern die Störung
+oder Gefährdung nicht auf andere Weise beseitigt werden kann oder
+2. dies zur Sicherung des Vollzuges einer polizeilichen Anordnung gemäss § 18a Ziffer 1 notwendig ist.
 2
 Das Bezirksamt ist unverzüglich zu orientieren.
 § 18
 1
 Der polizeiliche Gewahrsam darf nicht länger als unbedingt notwendig
 dauern.
-1)2 Dauert der Gewahrsam länger als 24 Stunden, finden die Bestimmungen des Gesetzes über die Strafrechtspflege (Strafprozessordnung) 2)
+2)2 Dauert der Gewahrsam länger als 24 Stunden, finden die Bestimmungen des Gesetzes über die Strafrechtspflege (Strafprozessordnung) 3)
 betreffend die Untersuchungs- und Sicherheitshaft Anwendung.
 3
 Sobald die in Gewahrsam genommene Person ansprechbar ist, muss sie
 über die Massnahmen orientiert und über ihre Rechte aufgeklärt werden.
 Ihre Stellungnahme ist festzuhalten.
 4
-Die Bestimmungen der Strafprozessordnung 2) über die Untersuchungsund Sicherheitshaft bleiben vorbehalten.
+Die Bestimmungen der Strafprozessordnung 3) über die Untersuchungsund Sicherheitshaft bleiben vorbehalten.
+§ 18a 1)
+1
+Die Polizei kann eine Person, die innerhalb einer bestehenden oder in
+aufgelöster familiärer oder partnerschaftlicher Beziehung eine andere Person ernsthaft und unmittelbar gefährdet oder bedroht, aus der Wohnung
+oder aus dem Haus und der unmittelbaren Umgebung wegweisen und ihr
+die Rückkehr dorthin verbieten.
+2
+Ausserdem kann sie ihr verbieten, mit bestimmten Personen Kontakt
+aufzunehmen.
+
+1) Fassung gemäss G vom 21. März 2007, in Kraft gesetzt auf den 1. Januar 2008.
+2) Fassung gemäss G vom 21. Juni 2006, in Kraft gesetzt auf den 7. Oktober 2006.
+3) vom 30. Juni 1970 / 5. November 1991; aufgehoben; jetzt SR 312.0.
+
+4
+
+2/2011
+
+Polizeigesetz
+
+§ 18b 1)
+1
+Die Polizei ermittelt den Sachverhalt und trifft umgehend die zum
+Schutz der gefährdeten Person notwendigen Anordnungen, namentlich:
+1. Aushändigung der Verfügung betreffend Wegweisung, Rückkehrverbot oder Kontaktsperre, unter Strafandrohung nach Artikel 292
+des Schweizerischen Strafgesetzbuches 2) samt Hinweis auf § 18d und
+§ 18e;
+2. Abnahme der Wohnungsschlüssel der weggewiesenen Person;
+3. Orientierung der gefährdeten Person über die Zuständigkeit zur Anordnung von zivilrechtlichen Massnahmen;
+4. Orientierung der Beteiligten über Beratungsstellen und bei Einverständnis Weiterleitung von Name und Adresse an diese.
+2
+Eine nach § 18a weggewiesene Person hat eine Zustelladresse zu bezeichnen. Unterlässt sie dies, können behördliche Zustellungen während
+der Dauer der Wegweisung durch Hinterlegung bei der Polizei erfolgen.
+§ 18c 1)
+1
+Kommen Kindesschutzmassnahmen oder vormundschaftliche Massnahmen für Erwachsene in Betracht, meldet die Polizei ihre Anordnungen
+unverzüglich der zuständigen Vormundschaftsbehörde.
+2
+Im Notfall ist die Polizei berechtigt, gefährdete Kinder bis zum Entscheid der Vormundschaftsbehörde zu platzieren. Die Gemeinde trägt die
+damit verbundenen Kosten, unter Vorbehalt eines Rückgriffs auf die
+Eltern oder andere Kostenträger.
+§ 18d 1)
+1
+Die polizeilichen Anordnungen gelten für die Dauer von vierzehn Tagen.
+2
+Beantragt die gefährdete Person innert zehn Tagen seit Erlass der
+polizeilichen Anordnungen zivilrechtliche Massnahmen, verlängert sich
+die Dauer der polizeilichen Anordnungen bis zur rechtskräftigen Erledigung des zivilrechtlichen Verfahrens. Das Bezirksgerichtspräsidium
+orientiert die Parteien und die Polizei über den Eingang des Begehrens
+und die Verlängerung.
+
+551.1
+
+b) Vorgehen
+
+c) Zusammenarbeit mit der
+Vormundschaftsbehörde
+
+d) Dauer
+
+1) Fassung gemäss G vom 21. März 2007, in Kraft gesetzt auf den 1. Januar 2008.
+2) SR 311.0
+
+2/2011
+
+5
+
+551.1
+
+e) Richterliche
+Überprüfung
+
+f) Fachstelle
+Häusliche
+Gewalt, Therapieund
+Beratungsstellen
+
+Zwangsmittel
+
+Waffengebrauch
+
+Polizeigesetz
+
+§ 18e 1)
+1
+Während der Gültigkeitsdauer kann die betroffene Person die polizeilichen Anordnungen beim Bezirksgerichtspräsidium auf ihre Rechtmässigkeit überprüfen lassen. Einem solchen Gesuch kommt keine aufschiebende Wirkung zu.
+2
+Das Bezirksgerichtspräsidium entscheidet im summarischen Verfahren
+gemäss dem Gesetz über die Zivil- und Strafrechtspflege (ZSRG) 2). Der
+innerhalb von drei Arbeitstagen zu eröffnende Entscheid ist endgültig.
+§ 18f 1)
+1
+Die Fachstelle Häusliche Gewalt koordiniert und fördert die Zusammenarbeit und Weiterbildung der mit häuslicher Gewalt befassten
+Behörden, Beratungs- und Fachstellen. Sie sorgt für Öffentlichkeitsarbeit
+und Gewaltprävention.
+2
+Das Departement schliesst mit auf häusliche Gewalt spezialisierten Therapie- und Beratungsstellen Leistungsvereinbarungen ab.
 § 19
 1
 Die Polizei kann gegen Personen, die sich polizeilichen Anordnungen
 widersetzen, zu Zwangsmitteln greifen, sofern weniger schwerwiegende
 Massnahmen ungeeignet sind.
-1)2 Die Bestimmungen der Strafprozessordnung 2) über die verbotenen
+3)2 Die Bestimmungen der Strafprozessordnung 4) über die verbotenen
 Einvernahmemethoden und über den Vollzug der Untersuchungs- und
 Sicherheitshaft bleiben vorbehalten.
 § 20
 1
 Die Polizei hat in Ausübung ihrer Dienstpflicht von der Waffe als
 letztem Mittel Gebrauch zu machen.
-
-1) Fassung gemäss G vom 21. Juni 2006, in Kraft gesetzt auf den 7. Oktober 2006.
-2) 312.1
-
-4
-
-1/2007
-
-Polizeigesetz
-
-551.1
-
+2
 Jeder Waffengebrauch muss den Umständen angemessen sein und darf
 nicht weiter gehen als erforderlich.
 3
@@ -245,7 +324,17 @@ Soweit es die Umstände zulassen, hat dem Waffengebrauch eine
 unmissverständliche Warnung vorauszugehen.
 4
 Die Polizei hat einem durch Waffengebrauch Verletzten Hilfe und Beistand zu leisten.
-2
+
+1) Fassung gemäss G vom 21. März 2007, in Kraft gesetzt auf den 1. Januar 2008.
+2) 271.1
+3) Fassung gemäss G vom 21. Juni 2006, in Kraft gesetzt auf den 7. Oktober 2006.
+4) vom 30. Juni 1970 / 5. November 1991; aufgehoben; jetzt SR 312.0.
+
+6
+
+2/2011
+
+Polizeigesetz
 
 § 21
 Die Polizei führt die zur Erfüllung ihrer Aufgaben erforderlichen
@@ -262,33 +351,39 @@ Die elektronische Datenverarbeitung dient ausschliesslich
 3. der Ermittlung von Spuren und Beweismitteln;
 4. der Fahndung nach vermissten Personen;
 5. der Kontrolle des Strassen- und Schiffsverkehrs.
-3
-Dem Betroffenen ist auf Antrag Auskunft über die gespeicherten Daten
-zu erteilen, welche sich auf seine Person beziehen, soweit nicht wichtige
-öffentliche Interessen entgegenstehen.
-4
-Erweisen sich die elektronisch gespeicherten Daten als unrichtig oder
-unnötig, hat der Betroffene Anspruch auf Berichtigung oder Löschung.
-1)5 Gegen Entscheide der zuständigen Amtsstelle kann beim Departement
+1)3 Der betroffenen Person ist auf Antrag Auskunft über die gespeicherten
+Daten zu erteilen, welche sich auf ihre Person beziehen, soweit nicht
+wichtige öffentliche Interessen entgegenstehen.
+1)4 Erweisen sich die elektronisch gespeicherten Daten als unrichtig oder
+unnötig, hat die betroffene Person Anspruch auf Berichtigung oder Löschung.
+2)5 Gegen Entscheide der zuständigen Amtsstelle kann beim Departement
 innert 20 Tagen Rekurs erhoben werden. Der Entscheid des Departementes unterliegt der Beschwerde an das Verwaltungsgericht.
-§ 23
+§ 23 1)
+1
 Wer polizeiliche Massnahmen leichtfertig verursacht oder besondere
 polizeiliche Leistungen beansprucht, kann zum Ersatz der Kosten verpflichtet werden.
+2
+Für Entscheide der Polizei, insbesondere für Anordnungen nach § 18a,
+können Gebühren auferlegt werden.
+
+551.1
 
 Registraturen
 
 Elektronische
 Datenverarbeitung
 
-Kostenersatz
+Kostenersatz,
+Gebühren
 
-1) Fassung gemäss G über die Verwaltungsrechtspflege vom 23. Februar 1981, in
+1) Fassung gemäss G vom 21. März 2007, in Kraft gesetzt auf den 1. Januar 2008.
+2) Fassung gemäss G über die Verwaltungsrechtspflege vom 23. Februar 1981, in
 
 Kraft gesetzt auf den 1. Juni 1984.
 
-1/2007
+2/2011
 
-5
+7
 
 551.1
 
@@ -299,16 +394,20 @@ Aufhebung
 bisherigen
 Rechtes
 
-Inkrafttreten
-
-6
-
 § 24
 Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden
 Bestimmungen aufgehoben, insbesondere das Gesetz betreffend die
 Organisation des Polizeikorps vom 10. November 1872.
+§ 24a 1)
+
+Inkrafttreten
+
 § 25
 Dieses Gesetz tritt nach Annahme durch das Volk auf einen vom
 Regierungsrat festzusetzenden Zeitpunkt in Kraft.
 
-1/2007
+1) Änderung bisherigen Rechtes, ABl. 2007, Seite 689.
+
+8
+
+2/2011
