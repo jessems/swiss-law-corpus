@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "854.2"
 title: "Taxtarif für die Fischerei"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/70592/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/70594/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13983"
 format: "pdf"
 ---
@@ -53,7 +53,7 @@ Uferpatent:
 
 90.-45.-30.-20.-10.--
 
-Bootpatent:
+Bootspatent:
 
 112
 
@@ -105,190 +105,191 @@ Patent für dreissig Tage
 
 3 17
 
-St.Gallischer Teil des Zürichsees
+Zürichsee und Obersee
 
 122 11
 
 80.-40.--
 
-3118
+31
+
+311
+
+312
 
 Angelfischereipatente
 
-311 19
+Uferpatente:
+.1 Jugendpatent-SG, nur SG-Seeteile
+
+je
+20.Kalenderjahr
+.2 Jugend-Uferpatent Zürichsee+ (10- bis 16-Jährige, Ufer im je
+70.ganzen Zürichsee und Obersee)
+Kalenderjahr
+.3 Uferpatent-SG, nur SG-Seeteile
+je
+80.Kalenderjahr
+.4 Uferpatent Zürichsee+ (Ufer im ganzen Zürich- und
+je
+140.Obersee)
+Kalenderjahr
+Bootspatente:
+.1 Jugend-Bootspatent Zürichsee+ (vom Ufer und Boot im
+je
+150.ganzen Zürichsee und Obersee)
+Kalenderjahr
+.2 Boostspatent-SG, nur SG-Seeteile
+je
+180.Kalenderjahr
+.3 Bootspatent Obersee
+je
+230.Kalenderjahr
+.4 Bootspatent Zürichsee+ (vom Ufer und Boot im ganzen
+je
+300.Zürichsee und Obersee)
+Kalenderjahr
+.5 Wochenpatent Boot und Ufer, nur SG-Seeteile
+40..6 Gästepatent
+je
+50.Kalenderjahr
+
+32
+
+Gewerbepatente
+
+321
+
+Berufsfischerpatent
+
+322
+
+Land- und Klusgarn
+
+323
+
+Gehilfenpatent
+
+4 18
+
+St.Gallischer Teil des Walensees
+
+4119
+
+Angelfischereipatente
+
+411 20
 
 Uferpatent für Jugendliche
 
-312 20
+412 21
 
 10.--
 
 Uferpatent:
 
-312
-312
+412
+412
 
 .1 für ein Kalenderjahr
 .2 für dreissig Tage
 
-313 21
+413 22
+413
 
-kleines Bootpatent zur Angel- und Hegenefischerei vom stehenden Boot
-aus:
+kleines Bootpatent zur Angel- und Hegenefischerei vom
+stehenden Boot aus:
 .1 für ein Kalenderjahr
-140..2 für dreissig Tage
-70.--
 
-313
-313
+413
 
-55.-30.--
+.2 für dreissig Tage
 
-314 22
+414 23
 
-grosses Bootpatent zur Angel-, Hegene- und Schleppangelfischerei
-(Schleike), Verwendung eines Bootes oder (ausgenommen Hegene) vom
-Ufer aus:
-314 .1 für ein Kalenderjahr
-250.314 .2 für dreissig Tage
-125.315 23 grosses Bootpatent zur Angel-, Hegene- und Schleppangelfischerei
-300.(Schleike), Verwendung eines Boots oder (ausgenommen Hegene) vom
-Ufer aus, für ein Kalenderjahr sowie für den st.gallischen Teil des
-Zürichsees und den Schwyzer Teil des Zürich-Obersees (nur für
-Personen mit Wohnsitz im Kanton St.Gallen)
-32
+414
+
+grosses Bootpatent zur Angel-, Hegene- und
+Schleppangelfischerei (Schleike), Verwendung eines
+Bootes oder (ausgenommen Hegene) vom Ufer aus:
+.1 für ein Kalenderjahr
+
+414
+
+.2 für dreissig Tage
+
+4224
+
+je
+700.Kalenderjahr
+je
+300.Kalenderjahr
+je
+40.-Kalenderjahr
+
+50.-25.--
+
+120.60.--
+
+220.110.-
 
 Gewerbepatente für nachstehende Fanggeräte
 (einschliesslich allfälliger Förderungsabgaben)
 
-321 24
+421 25
 
-Grundnetz- und Treibnetzsatz, Schwebnetzsatz oder zwei Ankersätze
-
-700.-
-
-322 25
-
-Landgarn
-
-300.-
-
-323 26
-
-Klusgarn
-
-250.-
-
-4 27
-
-St.Gallischer Teil des Walensees
-
-4128
-
-Angelfischereipatente
-
-411 29
-
-Uferpatent für Jugendliche
-
-412 30
-
-10.--
-
-Uferpatent:
-
-412
-412
-
-.1 für ein Kalenderjahr
-.2 für dreissig Tage
-
-413 31
-
-kleines Bootpatent zur Angel- und Hegenefischerei vom stehenden Boot
-aus:
-.1 für ein Kalenderjahr
-120..2 für dreissig Tage
-60.--
-
-413
-413
-414 32
-
-414
-414
-
-4233
-
-50.-25.--
-
-grosses Bootpatent zur Angel-, Hegene- und Schleppangelfischerei
-(Schleike), Verwendung eines Bootes oder (ausgenommen Hegene) vom
-Ufer aus:
-.1 für ein Kalenderjahr
-220..2 für dreissig Tage
-110.-
-
-Gewerbepatente für nachstehende Fanggeräte (einschliesslich
-allfälliger Förderungsabgaben)
-
-421 34
-
-Grundnetz- und Treibnetzsatz, Schwebnetzsatz oder zwei Ankersätze
+Grundnetz- und Treibnetzsatz, Schwebnetzsatz oder zwei
+Ankersätze
 
 580.-
 
-422 35
+422 26
 
 Landgarn
 
 260.-
 
-423 36
+423 27
 
 Klusgarn
 
-200.-
-
-5 37
+5 28
 
 Jugendgewässer
 
-5138
+5129
 
 Jugendpatent
 
+200.-
+
 10.--
 
-5239
-6 40
+5230
+6 31
 
 Zuschläge
-Personen mit Wohnsitz in einem anderen Kanton bezahlen die doppelte
-Taxe. Hält ihr Wohnsitzkanton Gegenrecht, so bezahlen sie die einfache
-Taxe. Personen mit Wohnsitz im Ausland bezahlen die dreifache Taxe.
+Personen mit Wohnsitz in einem anderen Kanton bezahlen
+die doppelte Taxe. Hält ihr Wohnsitzkanton Gegenrecht,
+so bezahlen sie die einfache Taxe. Personen mit Wohnsitz
+im Ausland bezahlen die dreifache Taxe.
 
 II.
 1. Es werden aufgehoben:
 a) Art. 6 Abs. 1, Art. 7 Abs. 1 und die Ansätze gemäss Art. 16 Abs. 1 der
-Verordnung über die Fischerei vom 29. Dezember 1952 41;
+Verordnung über die Fischerei vom 29. Dezember 1952 32;
 b) Art. 15 und Art. 19bis Abs. 1 der Verordnung über die Fischerei im
-Bodensee vom 15. November 195542.
+Bodensee vom 15. November 195533.
 2. Dieser Taxtarif wird ab 1. Januar 1978 angewendet.
 
-Schlussbestimmungen des Nachtrages vom 29. November 198343
-II.
-Art. 14 der Fischereiverordnung vom 11. November 198044 wird aufgehoben.
-
-1 nGS 12-73; nGS 21-32; nGS 26-144. In Vollzug ab 1.Januar 1978.
-Geändert durch Nachtrag vom 29. November 1983, nGS 19-13; Art. 24 der V
-über die Fischerei im Bodensee-Obersee vom 27. März 1984, nGS 19-48
-(sGS 854.312); II. Nachtrag vom 10. Dezember 1985, nGS 21-31; III.
+1 nGS 12-73; nGS 21-32; nGS 26-144; nGS 30-102. In Vollzug ab 1. Januar
+1978. Geändert durch Nachtrag vom 29. November 1983, nGS 19-13; Art. 24
+der V über die Fischerei im Bodensee-Obersee vom 27. März 1984, nGS 1948 (sGS 854.312); II. Nachtrag vom 10. Dezember 1985, nGS 21-31; III.
 Nachtrag vom 18. November 1986, nGS 21-148; IV. Nachtrag vom 5.
 November 1991, nGS 26-143; Abschnitt II Ziff. 3 des IV. Nachtrags zur FV
 vom 29. August 1995, nGS 30-100 (sGS 854.11); V. Nachtrag vom
-4. Dezember 2001, nGS 37-16; VI. Nachtrag vom 12. August 2003, nGS 38112.
-2 (Aufgehoben), nunmehr BG über die Fischerei vom 21. Juni 1991, SR
+4. Dezember 2001, nGS 37-16; VI. Nachtrag vom 12. August 2003, nGS 38112; VII. Nachtrag vom 11. Dezember 2007, nGS 43-41.
+2 Aufgehoben, nunmehr BG über die Fischerei vom 21. Juni 1991, SR
 923.0.
 3 sGS 854.1.
 4 sGS 854.351.
@@ -304,33 +305,22 @@ vom 29. August 1995, nGS 30-100 (sGS 854.11); V. Nachtrag vom
 14 Eingefügt durch Nachtrag; Fassung gemäss II. Nachtrag.
 15 Fassung gemäss IV. Nachtrag.
 16 Fassung gemäss V. Nachtrag.
-17 Geändert durch IV. Nachtrag zur FV.
+17 Geändert durch VII. Nachtrag.
 18 Geändert durch IV. Nachtrag zur FV.
-
 19 Geändert durch IV. Nachtrag zur FV.
 20 Geändert durch IV. Nachtrag zur FV.
 21 Geändert durch IV. Nachtrag zur FV.
 22 Geändert durch IV. Nachtrag zur FV.
-23 Fassung gemäss VI. Nachtrag.
-24 Geändert durch IV. Nachtrag zur FV.
-25 Geändert durch IV. Nachtrag zur FV.
-26 Geändert durch IV. Nachtrag zur FV.
-27 Geändert durch IV. Nachtrag zur FV.
-28 Geändert durch IV. Nachtrag zur FV.
-29 Geändert durch IV. Nachtrag zur FV.
-30 Geändert durch IV. Nachtrag zur FV.
-31 Geändert durch IV. Nachtrag zur FV.
-32 Eingefügt durch IV. Nachtrag zur FV.
-33 Eingefügt durch IV. Nachtrag zur FV.
-34 Eingefügt durch IV. Nachtrag zur FV.
-35 Eingefügt durch IV. Nachtrag zur FV.
-36 Eingefügt durch IV. Nachtrag zur FV.
-37 Eingefügt durch II. Nachtrag.
-38 Eingefügt durch II. Nachtrag.
-39 Aufgehoben durch IV. Nachtrag zur FV.
-40 Als Nr. 5 eingefügt durch Nachtrag; zu Nr. 6 geworden durch II.
+23 Eingefügt durch IV. Nachtrag zur FV.
+24 Eingefügt durch IV. Nachtrag zur FV.
+25 Eingefügt durch IV. Nachtrag zur FV.
+26 Eingefügt durch IV. Nachtrag zur FV.
+27 Eingefügt durch IV. Nachtrag zur FV.
+28 Eingefügt durch II. Nachtrag.
+29 Eingefügt durch II. Nachtrag.
+30 Aufgehoben durch IV. Nachtrag zur FV.
+31 Als Nr. 5 eingefügt durch Nachtrag; zu Nr. 6 geworden durch II.
 Nachtrag.
-41 nGS 6, 145 (aufgehoben).
-42 bGS 4, 380; nGS 1, 199 und 256; nGS 3, 566 (aufgehoben).
-43 nGS 19-13.
-44 nGS 15-78 (sGS 854.11).
+
+32 nGS 6, 145 (aufgehoben).
+33 bGS 4, 380; nGS 1, 199 und 256; nGS 3, 566 (aufgehoben).
