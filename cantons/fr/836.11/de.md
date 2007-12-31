@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "836.11"
 title: "Ausführungsreglement zum Gesetz vom 26. September 1990 über die Familienzulagen"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/23510/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/23511/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5336"
 format: "pdf"
 ---
@@ -38,9 +38,12 @@ Bundesgesetz vom 20. Juni 1952 ein Anspruch auf Familienzulagen
 besteht, bleiben vorbehalten.
 Art. 3
 Mehrseitige Anspruchsmöglichkeit (Art. 8 Abs. 2 FZG)
-1 Kann eine Person nach Artikel 8 Abs. 2 des Gesetzes, die einen
+Kann eine Person nach Artikel 8 Abs. 2 des Gesetzes, die einen
 vorrangigen Anspruch hat, wegen ihrem Beschäftigungsgrad nicht selbst
 die ganze Zulage gleicher Art beanspruchen, so geht der Anspruch auf den
+
+1
+
 1
 
 Familienzulagen – R
@@ -78,8 +81,11 @@ Die nichterwerbstätige Person in bescheidenen Verhältnissen richtet ihr
 Gesuch samt den erforderlichen Beweisstücken an die kantonale
 Ausgleichskasse für Familienzulagen (die kantonale Kasse).
 Art. 6
+
 Ausrichtung der Zulagen (Art. 11 und 27 FZG)
+
 1 Die periodischen Zulagen werden dem Anspruchsberechtigten an jedem
+
 Monatsende durch die zuständige Ausgleichskasse oder den mit dieser
 Aufgabe betrauten Arbeitgeber ausgerichtet. Die einmaligen Zulagen
 werden stets durch die zuständige Ausgleichskasse direkt ausgerichtet.
@@ -142,9 +148,12 @@ verfügen.
 gestellt haben.
 Art. 9
 Kinder- und Ausbildungszulagen (Art. 16 und 17 FZG)
-1 Stirbt ein Kind, bevor es die für den Leistungsanspruch vorgesehene
+Stirbt ein Kind, bevor es die für den Leistungsanspruch vorgesehene
 Altersgrenze erreicht hat, so wird die Kinder- und Ausbildungszulage bis
 zum Ende des Monats, in dem der Hinschied erfolgte, ausgerichtet.
+
+1
+
 3
 
 Familienzulagen – R
@@ -157,18 +166,21 @@ vor Erreichen der für den Leistungsanspruch vorgesehenen Altersgrenze
 wird die Zulage bis am Ende des Monats ausgerichtet, in dessen Verlauf
 die definitive Aufgabe oder Unterbrechung erfolgte.
 Art. 10
+
 Ausbildungszulage (Art. 17 FZG)
+
 1 Als berufliche Ausbildung gelten:
+
 a) jede der Gesetzgebung über die Berufsbildung unterstellte Lehre;
 b) jeder Besuch von Schulen oder Kursen während des Tages nach einem
 Programm, das wöchentlich mindestens 20 Unterrichtsstunden umfasst
 oder andernfalls von der Schule oder Lehranstalt als regelmässiges
 Programm bestätigt wird;
 c) jede systematische Vorbereitung auf eine zukünftige berufliche
-Tätigkeit, während der das Kind mit Rücksicht darauf, dass es sich dem
-Charakter der ausgeübten Tätigkeit nach vor allem um eine Ausbildung
-handelt, ein bedeutend geringeres Einkommen erzielt, als ein
-ausgebildeter Arbeitnehmer unter gleichen Verhältnissen oder im
+Tätigkeit, während der das Kind mit Rücksicht darauf, dass es sich
+dem Charakter der ausgeübten Tätigkeit nach vor allem um eine
+Ausbildung handelt, ein bedeutend geringeres Einkommen erzielt, als
+ein ausgebildeter Arbeitnehmer unter gleichen Verhältnissen oder im
 gleichen Berufszweig erzielen würde.
 2 Das Kind, das seine berufliche Ausbildung nach dem vollendeten 15.
 Altersjahr fortsetzt, hat Anspruch auf die Zulage, wenn sein Lohn oder
@@ -244,8 +256,11 @@ Familienzulagen – R
 
 836.11
 
-2 Unter Gesamteinkommen ist die Gesamtheit der Einkünfte der Eltern und
+1bis Die Einkommensgrenzen nach Absatz 1 sind diejenigen, die nach dem
 
+FLG in der 2007 geltenden Fassung für den Anspruch auf die ganze
+Zulage angewendet werden.
+2 Unter Gesamteinkommen ist die Gesamtheit der Einkünfte der Eltern und
 des Kindes zu verstehen, unabhängig davon, ob sie nun aus einer Tätigkeit,
 vom Ertrag des beweglichen und unbeweglichen Vermögens oder aus
 irgendeiner anderen Einkommensquelle stammen.
@@ -271,10 +286,12 @@ Antrag
 der
 Verwaltungskommission der Kantonalen Sozialversicherungsanstalt
 festgesetzt.
-
 Art. 15
+
 b) Verjährung
+
 1 Das Recht einer Ausgleichskasse, Beiträge nachzufordern, verjährt fünf
+
 Jahre nach der Entstehung der Forderung. Wenn sich das Recht,
 unbezahlte Beiträge nachzufordern, aus einer strafbaren Handlung ergibt,
 für die das Strafgesetz eine längere Verjährungsfrist vorsieht, so ist diese
@@ -284,20 +301,23 @@ Jahr, nachdem der beitragspflichtige Arbeitgeber vom Sachverhalt
 Kenntnis erhalten hat, in jedem Fall jedoch nach fünf Jahren seit Ende des
 Kalenderjahres, in dem die nicht geschuldete Zahlung erfolgt ist.
 Art. 16
+
 Erlass von nachgeforderten Beiträgen
+
 1 Dem Arbeitgeber, der guten Glaubens annehmen konnte, die verlangten
+
 Beiträge nicht zu schulden, werden diese ganz oder teilweise erlassen,
 sofern deren Bezahlung für ihn eine grosse finanzielle Härte bedeuten
 würde.
-2 Der Erlass wird von der Ausgleichskasse auf schriftliches Gesuch des
-Arbeitgebers hin gewährt, der die nachgeforderten Beiträge schuldet. Das
-
 6
 
 Familienzulagen – R
 
 836.11
 
+2 Der Erlass wird von der Ausgleichskasse auf schriftliches Gesuch des
+
+Arbeitgebers hin gewährt, der die nachgeforderten Beiträge schuldet. Das
 Gesuch ist zu begründen und muss innert dreissig Tagen seit der Eröffnung
 der Nachzahlungsverfügung eingereicht werden.
 3 Wenn die in Absatz 1 gestellten Bedingungen offensichtlich erfüllt sind,
