@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "410.800"
 title: "Ordnung des Instituts für Unterrichtsfragen und Lehrkräftefortbildung des Kantons Basel-Stadt (ULEF)"
 lang: "de"
-version: "2000-07-01"
-source: "https://www.lexfind.ch/tolv/15911/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/15914/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3712"
 format: "pdf"
 ---
@@ -38,43 +38,36 @@ Institutionen gedeckt werden können, dort anhängig zu machen.
 Leitung
 § 2. Die Leitung der Geschäfte gemäss § 1 obliegt der Vorsteherin
 oder dem Vorsteher des ULEF.
-Begleitender Ausschuss, Aufgaben und Kompetenzen
-§ 3. Der begleitende Ausschuss des ULEF hat die Aufgabe, die Leitung des ULEF in ihren Bemühungen zu unterstützen und zu beraten.
-Er berichtet dem Erziehungsdepartement.
-2
-Er bestimmt das Konzept für die Tätigkeit des ULEF zuhanden des
-Erziehungsdepartementes.
-3
-Er legt die Richtlinien für die Verteilung der finanziellen Mittel fest.
-4
-Er beurteilt in jährlichen Besprechungen die Arbeit der Leitung des
-ULEF.
+Begleitender Ausschuss, Aufgabe2)
+§ 3.2) Der begleitende Ausschuss des ULEF hat die Aufgabe, die Leitung des ULEF in ihren Aufgaben zu unterstützen und zu beraten.
 
 1)
+2)
 
 SG 410.100.
+§ 3 samt Titel in der Fassung des ERB vom 20. 8. 2007 (wirksam seit 1. 1. 2008).
 
 1
-1. 9. 2000 56
+1. 1. 2008 78
 
 410.800
 
 Schulen
 
 Begleitender Ausschuss, Zusammensetzung
-§ 4. Der begleitende Ausschuss des ULEF besteht aus folgenden Personen:
-a) der Direktorin oder dem Direktor des Pädagogischen Instituts
-(Vorsitz);
+§ 4.3) Der begleitende Ausschuss des ULEF besteht aus folgenden
+Personen:
+a) der Vorsteherin oder dem Vorsteher des ULEF (Vorsitz);
 b) je einer Vertretung der Schulleitungskonferenzen KG, KRPS,
 KRMS, KROS und KDBS, zu bestimmen von den entsprechenden
-Schulleitungen oder Schulleitungskonferenzen;2)
+Schulleitungen oder Schulleitungskonferenzen;
 c) je einer Vertretung der entsprechenden Lehrkräftekategorien, zu
 bestimmen von der Staatlichen Schulsynode;
 d) einer Vertretung des Kantons Basel-Landschaft, zu bestimmen
-durch die Erziehungs- und Kulturdirektion des Kantons BaselLandschaft.
+durch die Erziehungs- und Kulturdirektion des Kantons BaselLandschaft, sowie der Leiterin oder des Leiters des Instituts Weiterbildung und Beratung der Pädagogischen Hochschule der Fachhochschule Nordwestschweiz.
 2
-Die Vorsteherin oder der Vorsteher des ULEF nimmt an den Sitzungen teil.
 3
+
 Die Amtsdauer des begleitenden Ausschusses stimmt mit jener des
 Regierungsrates überein.
 Forum
@@ -94,12 +87,14 @@ Schlussbestimmung
 § 6. Durch diese Ordnung wird die Ordnung für das Institut für Unterrichtsfragen und Lehrerfortbildung des Kantons Basel-Stadt vom
 14. Februar 1968 aufgehoben.
 2
-Diese Ordnung ist zu publizieren; sie wird sofort wirksam.3)
+Diese Ordnung ist zu publizieren; sie wird sofort wirksam.4)
 
-2)
 3)
 
-2
-
-§ 4 Abs. 1 lit. b geändert durch ERB vom 27. 3. 2000 (wirksam seit 1. 7. 2000).
+§ 4: Abs. 1 lit a und d in der Fassung des ERB vom 20. 8. 2007 (wirksam seit 1. 1.
+2008); Abs. 1 lit. b geändert durch ERB vom 27. 3. 2000 (wirksam seit 1. 7.
+2000); Abs. 2 aufgehoben durch den erstgenannten ERB vom 20. 8. 2007.
+4)
 Wirksam seit 7. 12. 1995.
+
+2
