@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "836.200"
 title: "Ausführungsreglement zum Gesetz über die Familienzulagen an die Arbeitnehmer und über den kantonalen Familienfonds"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/95263/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/95264/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18852"
 format: "pdf"
 ---
@@ -17,6 +17,7 @@ zum Gesetz über die Familienzulagen an die
 Arbeitnehmer und über den kantonalen
 Familienfonds
 vom 8. November 1949
+______________________________________________________________
 
 Der Staatsrat des Kantons Wallis
 eingesehen das Gesetz über die Familienzulagen vom 20. Mai 1949;
@@ -125,12 +126,11 @@ Tabelle erstellen, mit Angabe des Zulagenansatzes für jedes Land aufgrund
 -4des im Gesetz vorgesehenen Zulagenbetrages.
 Die Familienzulagekassen oder die Arbeitgeber verlangen vom Bezüger eine
 Wohnsitzbestätigung für seine Kinder und eine Bestätigung über die im Aufenthaltsland des Kindes ausbezahlten Zulagenbeträge.
-Art. 10bis5,7
-
-Zulagen an die nichterwerbstätigen Personen
+Art. 10bis5,7,11 Zulagen an die nichterwerbstätigen Personen
 a) Globaleinkommen
-Die Einkommensgrenzen im Sinne von Artikel 4, Absatz 4 des Gesetzes sind
-diejenigen, die das Bundesgesetz über die Familienzulagen in der Landwirtschaft für den Anspruch auf eine ganze Zulage anwendet.
+Die Einkommensgrenzen im Sinne von Artikel 4 Absatz 4 des Gesetzes sind
+diejenigen anwendbar, die gemäss dem Bundesgesetz über die Familienzulagen in der Landwirtschaft für Kleinbauern in der Fassung 2007 Anspruch auf
+eine ganze Zulage anwendet.
 Unter Globaleinkommen versteht man die Gesamtheit der Einkünfte der Eltern des Kindes aus einer Erwerbstätigkeit, dem Ertrag des beweglichen und
 unbeweglichen Vermögens sowie jeder andern Einkommensquelle.
 Nicht Bestandteil des massgebenden Einkommen bilden die Leistungen der
@@ -142,7 +142,7 @@ Schuldzinsen wie auch die Unterhaltskosten von Liegenschaften abgezogen.
 Art. 10ter7 b) Unbedeutende und zeitlich begrenzte Beschäftigung
 Bei vorübergehender reduzierter Teilzeitbeschäftigung im Sinne von Artikel
 4, Absatz 4 des Gesetzes wird die Zulage, nach Abzug des von den Familienzulagekassen geschuldeten Betrages, entrichtet.
-Der Anspruch auf die Zulage erlischt, sobald die Teilzeitbeschäftigung mindestens 50 Prozent während sechs Monaten gedauert hat, oder das Globaleinkommen die durch das FLG festgesetzten Grenzen übersteigt .
+Der Anspruch auf die Zulage erlischt, sobald die Teilzeitbeschäftigung mindestens 50 Prozent während sechs Monaten gedauert hat, oder das Globaleinkommen die durch das FLG festgesetzten Grenzen übersteigt.
 Art. 112,3,5,7,8 Zulagen bei Krankheit oder Unfall
 Bei Arbeitsunterbrechung ohne Verschulden des Arbeitnehmers besteht der
 Anspruch auf die Familienzulage während 720 Tagen, wenn der Arbeitnehmer
@@ -155,11 +155,10 @@ Während den vom Arbeitnehmer unverschuldeten Arbeitsunterbrüchen werden die ih
 versichert ist (Kranken-, Unfall-, Militär-, Arbeitslosen-, EO-Versicherung)
 ausgerichteten Entschädigungen vom Betrag der Familienzulagen abgezogen.
 Absatz 4 Aufgehoben.
-Art. 122,5 Beginn und Ende des Anspruchs
-Der Anspruch auf Kinderzulagen entsteht in der Regel am ersten Tag des Mo-
 
 836.200
--5nats, in welchem das Kind geboren oder aufgenommen wurde. Er erlischt
+-5Art. 122,5 Beginn und Ende des Anspruchs
+Der Anspruch auf Kinderzulagen entsteht in der Regel am ersten Tag des Monats, in welchem das Kind geboren oder aufgenommen wurde. Er erlischt
 Ende des Monats, in welchem das Kind das in Artikel 7, Absatz 2 FZAG vorgesehene Alter erreicht. Bei Ableben des Kindes wird die Zulage für den laufenden Monat ausgerichtet. Den Kassen steht es jedoch frei, den Anspruch auf
 den Tag genau festzulegen.
 Es obliegt dem Arbeitnehmer, den Anspruch auf Kinderzulagen nachzuweisen
@@ -193,10 +192,10 @@ Anspruchsberechtigte
 In der Regel ist die Familienzulage dem Familienvater auszubezahlen. Wenn
 jedoch keine Sicherheit dafür besteht, dass der Anspruchsberechtigte die Familienzulage für den Unterhalt des Kindes verwendet, so können die Kassen
 die Auszahlung an eine andere Person (Mutter, Vormund usw.) oder an eine
-Behörde anordnen.
 
 836.200
--6Art. 15
+-6Behörde anordnen.
+Art. 15
 Zahlung der Familienzulage
 Die Kassen besorgen die Zahlung der Familienzulagen entweder direkt selber
 oder durch den Arbeitgeber.
@@ -227,14 +226,13 @@ Berufsorganisationen, welche die Arbeitgeber und zutreffendenfalls die Arbeitneh
 Art. 185
 Berufliche und zwischenberufliche Kassen
 Die beruflichen Kassen werden durch die Berufsorganisationen und die zwischenberuflichen Kassen durch die zwischenberuflichen Organisationen errichtet.
-In Anwendung von Artikel 15, Absatz 2, des Gesetzes sind die
-zwischenberuflichen Kassen allein zuständig für den Beitritt von
-Arbeitgebern, die einen fachlich nicht organisierten Beruf oder ein nicht
-organisiertes Handwerk ausüben, oder die aus triftigen Gründen einer
-geeigneten beruflichen Kasse nicht beitreten können.
+In Anwendung von Artikel 15, Absatz 2, des Gesetzes sind die zwischenberuflichen Kassen allein zuständig für den Beitritt von Arbeitgebern, die einen
+fachlich nicht organisierten Beruf oder ein nicht organisiertes Handwerk aus-
 
 836.200
--7Arbeitgeber, die in mehreren Berufen tätig sind, können für die gesamten Tätigkeiten einer einzigen, geeigneten Familienzulagekasse beitreten.
+-7üben, oder die aus triftigen Gründen einer geeigneten beruflichen Kasse nicht
+beitreten können.
+Arbeitgeber, die in mehreren Berufen tätig sind, können für die gesamten Tätigkeiten einer einzigen, geeigneten Familienzulagekasse beitreten.
 
 B. Anerkennung der Kassen
 Art. 19
@@ -267,10 +265,10 @@ Die beruflichen und zwischenberuflichen Kassen, die ihren Sitz ausserhalb
 des Kantons haben, werden anerkannt, wenn sie die Vorschriften des Gesetzes
 und des Ausführungsreglementes beachten und sofern für den betreffenden
 Beruf oder das betreffende Handwerk nicht schon im Kanton eine geeignete
-Kasse vorhanden ist.
 
 836.200
--8Falls eine Kasse in Anwendung ihrer Statuten Familienzulagen bezahlt die
+-8Kasse vorhanden ist.
+Falls eine Kasse in Anwendung ihrer Statuten Familienzulagen bezahlt die
 den gesetzlichen Mindestbetrag nicht erreichen, so hat sie sich zu verpflichten,
 den in unserem Kanton tätigen Arbeitnehmern Familienzulagen zuzusichern,
 die wenigstens dem gesetzlichen Mindestbetrag gleich kommen.
@@ -307,14 +305,16 @@ je drei aufeinanderfolgenden Jahren nicht an mindestens 200 im Wallis wohnhafte 
 Art. 26
 Haftung der Organe
 Die den Kassenorganen obliegende Haftung wird durch die Kassenstatuten
-oder die Kassenreglemente festgesetzt. Das Departement, dem die kantonale
+oder die Kassenreglemente festgesetzt. Das Dep artement, dem die kantonale
 Ausgleichskasse unterstellt ist, kann von den Kassenorganen verlangen, dass
 sie Sicherheiten leisten in Form von Geldhinterlagen, Wertpapieren oder Bürgerschaftsleistungen. In Ermangelung dieser Sicherheit kann die Anerkennung
 verweigert oder zurückgezogen werden.
 
 836.200
 -9Art. 275
+
 Verfahren
+
 Die Kassen, die anerkannt zu werden wünschen, haben beim Departement,
 dem die kantonale Ausgleichskasse unterstellt ist, ein Gesuch einzureichen.
 Zwecks Anerkennung haben die Kassen ihre Statuten und Reglemente oder
@@ -355,7 +355,9 @@ des Staatsrats beim kantonalen Versicherungsgericht Beschwerde einreichen.
 
 D. Vertretung und paritätische Verwaltung
 Art. 32
+
 Vertretung
+
 Die Statuten bezeichnen die Verwaltungsorgane der im Kanton errichteten
 Kassen. Die Arbeitgeber und die Arbeitnehmer sollen darin vertreten sein.
 Die Arbeitnehmer haben Anspruch auf einen Sitz von dreien, auf zwei von
@@ -363,7 +365,9 @@ fünfen, und in allen Fällen auf einen Drittel der Sitze.
 Sollte keine Einigung erzielt werden, so wird der Staatsrat von Amtes wegen
 die Vertreter der Arbeitnehmer bezeichnen.
 Art. 339
+
 Paritätische Verwaltung
+
 Die im Kanton errichteten beruflichen Kassen, bei denen die Arbeitnehmerseite organisiert ist, sind von einem Organ zu verwalten, das eine gleiche Anzahl
 Arbeitgeber und Arbeitnehmer umfasst. Die Statuten und die Reglemente der
 Kassen bezeichnen dieses Organ und regeln dessen Zusammensetzung.
@@ -476,13 +480,17 @@ des Gesetzes und des vorliegenden Reglementes anwenden. Zu diesem Zwecke kann er
 Die Kassen müssen die Liste der ihnen angeschlossenen Arbeitgeber ständig
 nachführen. Sie sind verpflichtet, ihre Belege den Kontrollorganen zur Verfügung zu stellen.
 Art. 46
+
 Pflichten der Gemeinden
+
 Die Gemeindeverwaltungen sind verpflichtet, den Kassen alle für die Anwendung des Gesetzes und des vorliegenden Reglements verlangten Auskünfte
 und Bestätigungen zu erteilen.
 Über diesbezüglich etwa sich ergebende Streitigkeiten zwischen den Kassen
 und den Gemeindeverwaltungen entscheidet das Departement, dem die kantonale Ausgleichskasse unterstellt ist.
 Art. 47
+
 Inkrafttreten
+
 Der Anspruch auf Familienzulagen, die in Anwendung des Gesetzes zu zahlen
 sind, entsteht, sobald die Kassen anerkannt sind, spätestens jedoch sechs Monate nach dem Inkrafttreten des Gesetzes.
 In den in Artikel 27 dieses Regl ementes vorgesehenen Fällen kann diese Frist
@@ -529,6 +537,9 @@ n.W.: Art. 21, 29, 30, 31, 33, 43
 10
 Änderung vom 16. November 2005: n.W.: Art. 9,
 13
+11
+Änderung vom 14. November 2007: n.W.: Art.
+10bis
 a.: aufgehoben; n .: neu; n.W.: neuer Wortlaut
 
 Publikation
@@ -570,6 +581,10 @@ GS/VS 2002, 166
 
 1.9.2002
 
-Abl. Nr. 52/2005
+GS/VS 2005, 260
 
 1.1.2006
+
+Abl. Nr. 48/2007
+
+1.1.2008
