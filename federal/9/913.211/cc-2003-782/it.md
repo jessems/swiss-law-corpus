@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/782"
 title: "Ordinanza dell'UFAG del 26 novembre 2003 concernente gli aiuti agli investimenti e le misure sociali collaterali nell'agricoltura (OIMSC)"
 short: "OIMSC"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/782/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-782-20040101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/782/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-782-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza dell’UFAG
 concernente gli aiuti agli investimenti e le misure sociali
 collaterali nell’agricoltura
 (OIMSC)
-del 26 novembre 2003 (Stato 30 dicembre 2003)
+del 26 novembre 2003 (Stato 1° gennaio 2008)
 
 L’Ufficio federale dell’agricoltura,
 visti gli articoli 3 capoverso 2, 3a capoverso 2, 16a capoverso 3, 19 capoverso 4,
@@ -85,9 +85,9 @@ Art. 4
 
 Valutazione dell’ubicazione della superficie agricola utile
 
-Se la superficie agricola utile computabile di un’azienda, assicurata a lungo termine,
-è ubicata in diverse zone, per il calcolo degli aiuti agli investimenti sono presi in
-considerazione:
+Se, nel quadro di provvedimenti individuali, la superficie agricola utile computabile,
+assicurata a lungo termine, è ubicata in diverse zone, per il calcolo degli aiuti agli
+investimenti sono presi in considerazione:3
 a. la zona che comprende più di due terzi della superficie agricola utile;
 b. il valore medio delle aliquote delle zone maggiormente interessate, se nessuna delle zone comprende più di due terzi della superficie agricola utile.
 Art. 5
@@ -97,41 +97,33 @@ Graduazione degli aiuti agli investimenti
 La graduazione degli aiuti agli investimenti forfettari per l’aiuto iniziale, gli edifici
 d’abitazione, gli edifici di economia rurale per animali che consumano foraggio
 grezzo, gli edifici alpestri nonché i porcili ed i pollai è fissata nell’allegato 4.
-Art. 6
+Art. 64
 
-Importo massimo degli aiuti agli investimenti per edifici di
-economia rurale
+Importo massimo degli aiuti agli investimenti per edifici
+di economia rurale
 
-1 L’importo massimo degli aiuti agli investimenti per gli edifici di economia rurale è
+1 Il contributo massimo per azienda per gli edifici di economia rurale è fissato
 
-limitato, per azienda, a:
-a.
+nell’allegato 4 cifra III.
+2 Per gli aiuti agli investimenti si applica l’importo massimo secondo l’articolo 47
 
-40 unità di bestiame grosso (UBG) per i contributi;
+capoverso 1 OMSt.
+3 Per gli edifici collettivi (comunità aziendali, comunità aziendali settoriali e comu-
 
-b.
+nità analoghe) si applica la somma degli importi massimi di cui ai capoversi 1 e 2
+per ogni azienda partecipante alla comunità, calcolando le UBG computabili e
+l’importo massimo degli aiuti agli investimenti proporzionalmente alle quote di
+partecipazione.
 
-60 UBG per i crediti d’investimento, laddove per tutte le UBG viene applicata l’aliquota di cui all’articolo 4.
-
-2 Per gli edifici collettivi (comunità aziendali, comunità aziendali settoriali e comu-
-
-nità analoghe) il numero di UBG giusta il capoverso 1 può essere raddoppiato.
-3 Per gli edifici collettivi con oltre 120 UBG, le UBG computabili in via suppletiva
-
-sono sostenute finanziariamente in tutte le zone con crediti d’investimento:
+3
+4
 
 2
 
-a.
-
-gli animali che consumano foraggio grezzo nella misura della metà degli
-importi forfettari per la regione di pianura senza zona collinare giusta
-l’allegato 4 III punto 2;
-
-b.
-
-i suini e il pollame nella misura della metà degli importi forfettari giusta
-l’allegato 4 V.
+Nuovo testo giusta il n. I dell'O dell'UFAG del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6201).
+Nuovo testo giusta il n. I dell'O dell'UFAG del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6201).
 
 Aiuti agli investimenti e misure sociali collaterali nell’agricoltura
 
@@ -141,39 +133,39 @@ Art. 7
 
 Edifici di economia rurale collettivi
 
-1 Duo
+1 Due o più aziende che costruiscono un edificio di economia rurale collettivo ven-
 
-o più aziende che costruiscono un edificio di economia rurale collettivo
-vengono sostenute finanziariamente se:
+gono sostenute finanziariamente se:
 a.
 
 la comunità è riconosciuta dal competente servizio cantonale;
 
 b.
 
-la comunità dispone di un volume di lavoro minimo di 1,2 USM;
+la comunità dispone di un volume di lavoro minimo espresso in USM secondo l’articolo 3 OMSt;
 
 c.
 
-ciascun socio gestisce un’azienda con almeno 0,25 USM;
+ciascun socio gestisce un’azienda avente diritto ai contributi secondo il capitolo 2 dell’ordinanza del 7 dicembre 19985 sui pagamenti diretti;
 
 d.
 
-viene concluso un contratto di collaborazione, la cui durata corrisponde almeno a quella del credito d’investimento;
+viene concluso un contratto di collaborazione la cui durata minima corrisponde a 20 anni in caso di sostegno mediante contributi e alla durata del
+credito d’investimento in caso di sostegno unicamente mediante crediti
+d’investimento;
 
 e.
 
-in caso di dimissioni da parte di un socio prima della scadenza del termine
-giusta la lettera d, la superficie e le possibilità di produzione prese in considerazione nel programma delle disposizioni computabile giusta l’articolo
-10 OMSt sono cedute ai soci restanti.
+in caso di dimissioni da parte di un socio prima della scadenza del termine di
+cui alla lettera d, la superficie e le possibilità di produzione prese in considerazione nel programma delle disposizioni computabile secondo l’articolo 10
+OMSt sono cedute ai soci restanti.6
 
 2 La cessione della superficie e delle possibilità di produzione richiesta al capover-
 
 so 1 lettera e decade se:
 a.
 
-la superficie restante è superiore a quella presa in considerazione nel
-programma delle disposizioni computabile;
+la superficie restante è superiore a quella presa in considerazione nel programma delle disposizioni computabile;
 
 b.
 
@@ -184,16 +176,32 @@ c.
 
 gli aiuti agli investimenti sono rimborsati proporzionalmente.
 
-3 Se, giusta l’articolo 6 capoverso 2 o 3, sono stati erogati aiuti agli investimenti
+3 Se, in virtù dell’articolo 6 capoverso 2, sono stati erogati aiuti agli investimenti
 
-maggiorati ed è stato superato il sostegno individuale giusta l’articolo 6 capoverso 1,
-in caso di dimissioni anticipate da parte di un socio, gli aiuti agli investimenti vanno
-rimborsati proporzionalmente.
+maggiorati ed è stato superato il sostegno individuale secondo l’articolo 6 capoverso
+1, in caso di dimissioni anticipate da parte di un socio, gli aiuti agli investimenti
+vanno rimborsati proporzionalmente.7
 
 Sezione 4: Rimborso in caso di alienazione con utile
 Art. 8
 Se non sono comprovati costi di acquisizione maggiori, sono determinanti i valori
 per il computo dell’utile giusta l’allegato 5.
+
+5
+6
+7
+
+RS 910.13
+Nuovo testo giusta il n. I dell'O dell'UFAG del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6201).
+Nuovo testo giusta il n. I dell'O dell'UFAG del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6201).
+
+3
+
+913.211
+
+Agricoltura
 
 Sezione 5:
 Condizioni per aliquote maggiorate nel caso di crediti d’investimento
@@ -204,14 +212,7 @@ Condizioni per progetti particolarmente innovativi
 I progetti particolarmente innovativi di cui all’articolo 51 capoverso 2 OMSt adempiono in particolare le seguenti condizioni:
 a.
 
-Nell’area interessata è la prima volta che si adotta una simile soluzione
-(progetto pilota).
-
-3
-
-913.211
-
-Agricoltura
+Nell’area interessata è la prima volta che si adotta una simile soluzione (progetto pilota).
 
 b.
 
@@ -270,7 +271,7 @@ Art. 12
 
 Diritto previgente: abrogazione
 
-L’ordinanza dell’UFAG del 7 dicembre 19983 concernente la graduazione delle
+L’ordinanza dell’UFAG del 7 dicembre 19988 concernente la graduazione delle
 aliquote forfettarie per gli aiuti agli investimenti è abrogata.
 Art. 13
 
@@ -278,7 +279,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-3
+8
 
 [RU 1998 3114, 2000 238, 2001 3545]
 
@@ -288,8 +289,8 @@ La presente ordinanza entra in vigore il 1° gennaio 2004.
 
 Agricoltura
 
-Allegato 1
-(art.1)
+Allegato 19
+(art. 1)
 
 Supplementi e coefficienti supplementari per il calcolo delle unità
 standard di manodopera (USM)
@@ -300,10 +301,13 @@ Unità
 USM per unità
 
 Supplemento: patate
-Supplemento: bacche, piante medicinali e aromatiche
-Supplemento: viticoltura con torchiatura in
-proprio
+Supplemento: bacche, piante medicinali
+e aromatiche
+Supplemento: viticoltura con torchiatura
+in proprio
 Supplemento: colture di alberi di Natale
+Supplemento: serre con fondamenta fisse
+Supplemento: tunnel o letti di forzatura
 Bosco di proprietà dell’azienda
 Vacche da latte nell’azienda d’estivazione
 Animali da reddito nell’azienda d’estivazione
@@ -320,10 +324,14 @@ ha
 
 ha
 ha
+ha
+ha
 carico normale (CN)
 carico normale (CN)
 
 0,045
+0,900
+0,450
 0,012
 0,015
 0,010
@@ -331,8 +339,14 @@ carico normale (CN)
 Nelle aziende d’estivazione, gli animali propri o di terzi possono essere computati
 unicamente se l’azienda d’estivazione appartenente all’azienda agricola è gestita a
 proprio rischio e pericolo.
+Nel caso dell’orticoltura professionale i valori USM sono applicabili per analogia.
+
+9
 
 6
+
+Nuovo testo giusta il n. II dell'O dell'UFAG del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6201).
 
 913.211
 
@@ -346,168 +360,39 @@ Criterio
 
 Unità
 
-Capacità finanziaria del Comune
+Capacità
+finanziaria del
+Comune
+
+Difficoltà Difficoltà Difficoltà
+contenuta moderata
+elevata
+> 70
+60–70
+< 60
+1
+2
+3
 
 Quota pro capite
 dell’imposta
 federale diretta in
 % CH-∅
-Percentuale degli
+Calo demografi- Percentuale degli < 2
+co nel Comune
 ultimi 10 anni
-
-Calo demografico nel Comune
-
+1
 Dimensione della Numero di
+> 1 000
 località, in cui
 abitanti
 l’azienda viene
+1
 classificata
-
-Difficoltà
-contenuta
-
-Difficoltà
-moderata
-
-Difficoltà
-elevata
-
-> 70
-
-60 – 70
-
-< 60
-
-1
-
-2
-
-3
-
-<2
-
-2–5
-
->5
-
-1
-
-2
-
-3
-
-> 1 000
-
-500–
-1 000
-
-< 500
-
-1
-
-2
-
-3
-
-Frequenza dei
-collegamenti
-giornalieri
-
->12
-
-6 – 12
-
-<6
-
-1
-
-2
-
-3
-
-Accesso traffico
-privato
-
-Qualità delle
-strade (su tutto
-l’arco dell’anno):
-accesso ad auto e
-mezzi pesanti
-km
-
-nessun
-problema
-
-possibile
-
-limitato
-
-1
-
-2
-
-3
-
-<3
-
-3–6
-
->6
-
-1
-
-2
-
-3
-
-<5
-
-5 – 10
-
-> 10
-
-1
-
-2
-
-3
-
-< 15
-
-15 – 20
-
-> 20
-
-1
-
-2
-
-3
-
-1
-
-2
-
-3
-
-km
-
-km
-
-Peculiarità della
-regione:
-........................
-
-Punti
-
-1
-
-2
-
-1
-
 Collegamenti
 traffico pubblico
+Accesso traffico
+privato
 
 Distanza di
 percorso per la
@@ -519,16 +404,107 @@ necessità
 Distanza di
 percorso per il
 centro più vicino
+Peculiarità della
+regione:
+........................
+
+Frequenza dei
+collegamenti
+giornalieri
+Qualità delle
+strade (su tutto
+l’arco dell’anno):
+accesso ad auto e
+mezzi pesanti
+km
+
+km
+
+km
 
 Peso
 
 1
 
+2–5
 2
+500–
+1 000
+2
+
+>5
+3
+< 500
+
+>12
+1
+
+6–12
+2
+
+<6
+3
+
+nessun
+problema
+1
+
+possibile
+
+limitato
+
+2
+
+3
+
+<3
+1
+
+3–6
+2
+
+>6
+3
+
+1
+
+<5
+1
+
+5–10
+2
+
+> 10
+3
+
+2
+
+< 15
+1
+
+15–20
+2
+
+> 20
+3
+
+1
 
 1
 
 2
+
+3
+
+2
+
+3
+
+Punti
+
+2
+
+1
 
 1
 
@@ -546,7 +522,7 @@ articoli 80 capoverso 2 e 89 capoverso 2 LAgr (RS 910.1)
 
 Agricoltura
 
-Allegato 3
+Allegato 310
 (art. 3)
 
 Costi aventi diritto ai contributi per il ripristino periodico di
@@ -565,13 +541,11 @@ contenuto
 moderato
 elevato
 
-22 000
-35 000
-45 000
+25 000
+40 000
+50 000
 
 Prosciugamento
-
-…
 
 4 000
 
@@ -579,11 +553,11 @@ Di norma, per le strade si applica l’aliquota per le difficoltà tecniche cont
 Le difficoltà sono moderate se sono dati almeno due dei criteri indicati di seguito:
 –
 
-portanza del sottosuolo media (indice CBR medio <5%), tuttavia prevalentemente stabile;
+portanza del sottosuolo media (indice CBR medio <10 %), tuttavia prevalentemente stabile;
 
 –
 
-terreno declive (pendenza media >20%);
+terreno declive (pendenza media >20 %);
 
 –
 
@@ -597,11 +571,13 @@ materiale idoneo per lo strato portante e/o di usura non disponibile in prossimi
 
 Le difficoltà sono elevate se sono dati almeno tre dei criteri indicati di seguito:
 
+10
+
 8
 
 –
 
-portanza del sottosuolo esigua (indice CBR medio <2,5%);
+portanza del sottosuolo esigua (indice CBR medio <5 %);
 
 –
 
@@ -610,7 +586,7 @@ gran parte del sottosuolo è soggetta a scoscendimenti o assestamenti
 
 –
 
-terreno ripido (pendenza media >40%);
+terreno ripido (pendenza media >40 %);
 
 –
 
@@ -622,76 +598,73 @@ drenaggio, evacuazione delle acque oltre il profilo impossibile, indispensabili 
 materiale idoneo per lo strato portante e/o di usura disponibile unicamente al
 di fuori della regione con conseguenti costi di trasporto elevati.
 
-913.211
+Nuovo testo giusta il n. II dell'O dell'UFAG del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6201).
 
 Aiuti agli investimenti e misure sociali collaterali nell’agricoltura
 
-Allegato 4
+913.211
+Allegato 411
 (art. 5)
 
 Graduazione delle aliquote forfettarie per gli aiuti agli
 investimenti
-I Crediti d’investimento per l’aiuto iniziale
-Categorie
+I. Crediti d’investimento per l’aiuto iniziale
+Unità standard di manodopera (USM)
 
-Unità standard di manodopera
-(USM)
+Importo forfettario in franchi
 
-Importo forfettario in
-franchi
-
-Categoria 1
-Categoria 2
-Categoria 3
-Categoria 4
-
-0,75–1,19
-1,20–1,99
-2,00–2,79
-≥ 2,80
+0,75–0,99
+1,00–1,24
+1,25–1,49
+1,50–1,74
+1,75–1,99
+2,00–2,24
+2,25–2,49
+2,50–2,74
+2,75–2,99
+3,00–3,24
+3,25–3,49
+3,50–3,74
+3,75–3,99
+4,00–4,24
+4,25–4,49
+4,50–4,74
+4,75–4,99
+≥5,00
 
 90 000
+100 000
+110 000
 120 000
+130 000
+140 000
 150 000
+160 000
+170 000
 180 000
+190 000
+200 000
+210 000
+220 000
+230 000
+240 000
+250 000
+260 000
 
 Le USM vengono calcolate in virtù dell’articolo 3 dell’ordinanza del 7 dicembre
-19984 sulla terminologia agricola nonché dell’allegato 1.
-L’aiuto iniziale della categoria 1 è accordato unicamente nelle regioni di cui
+199812 sulla terminologia agricola, nonché dell’allegato 1.
+Un aiuto iniziale al di sotto di 1,25 USM è accordato unicamente nelle regioni di cui
 all’articolo 3a capoverso 1 OMSt.
+In caso di ripresa di un’azienda nel quadro di una comunità aziendale o comunità
+aziendale settoriale riconosciuta, l’aiuto iniziale è calcolato proporzionalmente alla
+quota di partecipazione dell’azienda alla comunità.
 
-II Crediti d’investimento per gli edifici d’abitazione
-Elemento
+11
+12
 
-Cubatura massima
-(Norma SIA)
-
-Abitazione del capoazienda con alloggio 1200 m3
-per anziani
-Abitazione del capoazienda
-950 m3
-Alloggio per anziani
-700 m3
-
-Importo forfettario in
-franchi
-
-180 000
-150 000
-120 000
-
-I limiti si applicano all’abitazione del capoazienda e all’alloggio per anziani. Non
-sono calcolati gli spazi abitativi e altri spazi utilizzati per una diversificazione ai
-sensi dell’articolo 44 capoverso 1 lettera d OMSt (p. es. «ferie in fattoria»).
-Per il calcolo della cubatura massima si applica la Norma SIA 416 «Superfici e
-volumi di edifici» del 1° ottobre 2003. Il volume dell’edificio è calcolato in base alla
-figura 8 giusta l’allegato della Norma 416, partendo dal presupposto che la soletta ha
-uno spessore uniforme di 0,20 m.
-Nella cubatura massima rientra un garage di 50 m3. Se non viene costruito alcun
-garage, l’aliquota si riduce di 50 m3.
-
-4
-
+Nuovo testo giusta il n. II dell'O dell'UFAG del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6201).
 RS 910.91
 
 9
@@ -700,156 +673,158 @@ RS 910.91
 
 Agricoltura
 
-III Aiuti agli investimenti per edifici di economia rurale per animali che
-consumano foraggio grezzo
-1 Contributi
-Contributo federale e cantonale in franchi per unità
-di cui contributo federale in funzione della capacità finanziaria del Cantone
+II. Crediti d’investimento per gli edifici d’abitazione
 Elemento
 
-Unità
+Importo forfettario in franchi
 
-Regione di
-Zona collinare
-pianura, senza e zona di montagna I
-zona collinare
+Abitazione del capoazienda con alloggio per anziani
+Abitazione del capoazienda
+Alloggio per anziani
 
-Zone di montagna
-II–IV
+200 000
+160 000
+120 000
 
-Nuovo edificio di economia rurale o trasformazione equivalente
-Nuovo edificio
-
-Importo 0
-forfettario
-di base
-
-di cui contributo federale
-
-15 000
-
-20 000
-
-7 500–8 830
-
-10 000–11 800
-
-Nuovo edificio
-UBG
-di cui contributo federale
-
-0
-
-3 700
-1 850–2 180
-
-6 500
-3 250–3 830
-
-Nuovo edificio SSRA
-UBG
-di cui contributo federale
-
-0
-
-4 200
-2 100–2 470
-
-7 300
-3 650–4 300
-
-10 000
-
-14 000
-
-5 000–5 900
-
-7 000–8 240
-
-Costruzione di singoli elementi
-Stalla
-
-Importo 0
-forfettario
-di base
-
-di cui contributo federale
-Stalla
-UBG
-di cui contributo federale
-
-0
-
-2 500
-1 250–1 470
-
-4 000
-2 000–2 360
-
-Stalla SSRA
-UBG
-di cui contributo federale
-
-0
-
-3 000
-1 500–1 770
-
-4 800
-2 400–2 830
-
-Fienile/silo
-m3
-di cui contributo federale
-
-0
-
-30
-15.00–18.00
-
-40
-20.00–24.00
-
-Impianto per il deposito di m3
-concimi aziendali
-di cui contributo federale
-
-0
-
-Rimessa
-m2
-di cui contributo federale
-
-0
+Il sostegno finanziario è limitato a due abitazioni per azienda (abitazione del capoazienda e alloggio per anziani).
+Per il risanamento di abitazioni l’importo forfettario ammonta al massimo al 50 per
+cento dei costi di costruzione in base alle offerte, ma al massimo all’importo forfettario per la costruzione di un nuovo edificio.
+Se il risanamento avviene a tappe, il credito totale d’investimento per le abitazioni
+(saldo di precedenti risanamenti e nuovo credito d’investimento) non può superare
+l’importo forfettario massimo per azienda riportato nella tabella.
 
 10
-
-45
-
-60
-
-22.50–26.50
-
-30.00–35.50
-
-50
-25.00–29.50
-
-70
-35.00–41.50
 
 913.211
 
 Aiuti agli investimenti e misure sociali collaterali nell’agricoltura
 
-2 Crediti d’investimento
-Credito d’investimento in franchi
+III. Aiuti agli investimenti per edifici di economia rurale per animali
+che consumano foraggio grezzo
+1. Contributi
+Elemento
+
+Contributo federale in franchi per unità
+Unità
+
+Zona collinare
+e zona
+di montagna I
+
+Zone di montagna
+II–IV
+
+Contributo massimo per azienda per la costruzione di edifici di economia rurale e
+singoli elementi:
+Edificio di economia rurale
+senza stalla SSRA
+
+Azienda
+
+118 500
+
+172 500
+
+Edificio di economia rurale
+con stalla SSRA
+
+Azienda
+
+133 500
+
+192 500
+
+Nuovo edificio di economia rurale o trasformazione equivalente
+Nuovo edificio
+
+Importo di base
+
+7 500
+
+10 000
+
+Nuovo edificio senza stalla SSRA
+
+UBG
+
+1 850
+
+3 250
+
+Nuovo edificio con stalla SSRA
+
+UBG
+
+2 100
+
+3 650
+
+Costruzione di singoli elementi
+Stalla
+
+Importo di base
+
+5 000
+
+7 000
+
+Stalla senza SSRA
+
+UBG
+
+1 250
+
+2 000
+
+Stalla con SSRA
+
+UBG
+
+1 500
+
+2 400
+
+Fienile/silo
+
+m3
+
+15,00
+
+20,00
+
+Impianto per il deposito di concimi
+aziendali
+
+m3
+
+22,50
+
+30,00
+
+Rimessa
+
+m2
+
+25,00
+
+35,00
+
+11
+
+913.211
+
+Agricoltura
+
+2. Crediti d’investimento
 Elemento
 
 Unità
 
-Regione di pianura, Zona collinare e
-senza zona collinare zona di montagna I
+Credito d’investimento in franchi
+Regione di pianura
+
+Zona collinare e
+zona di montagna I
 
 Zone di montagna
 II–IV
@@ -861,42 +836,42 @@ Nuovo edificio SSRA
 UBG
 UBG
 
-7000
-7900
+8 000
+9 000
 
-4500
-5100
+5 000
+5 660
 
-4500
-5100
+5 000
+5 660
 
 UBG
 UBG
 m3
 m3
 
-4500
-5400
-80
-100
+5 000
+6 000
+90
+110
 
-3000
-3600
-45
-65
+3 300
+3 960
+50
+75
 
-3000
-3600
-45
-65
+3 300
+3 960
+50
+75
 
 m2
 
-170
+190
 
-100
+115
 
-100
+115
 
 Costruzione di singoli elementi
 Stalla
@@ -906,7 +881,10 @@ Impianto per il deposito di
 concimi aziendali
 Rimessa
 
-3 Disposizioni comuni per i contributi e i crediti d’investimento:
+3. Disposizioni comuni per i contributi e i crediti d’investimento:
+
+12
+
 a.
 
 In caso di costruzione di singoli elementi e di trasformazioni, la somma dei
@@ -915,102 +893,147 @@ nuovo edificio di economia rurale.
 
 b.
 
-L’importo forfettario di base viene erogato soltanto per nuovi edifici di
-economia rurale nonché per la costruzione di stalle.
+L’importo di base viene erogato soltanto per nuovi edifici di economia rurale
+o per la costruzione dell’elemento stalla.
 
 c.
 
-Per gli ovili, ad eccezione di quelli destinati alle pecore da latte, le aliquote
-per nuovi edifici e per la costruzione di stalle sono ridotte del 40 per cento.
+Per gli animali non munti o non appartenenti alla specie bovina, il sostegno
+finanziario viene calcolato in base alla costruzione di singoli elementi.
 
 d.
 
 Sono sostenute finanziariamente anche le rimesse in aziende senza animali
 che consumano foraggio grezzo.
 
-11
+e.
 
-913.211
-
-Agricoltura
-
-IV Aiuti agli investimenti per edifici alpestri
-Elemento, parte dell’edificio, unità
-
-Contributo federale e cantonale Credito
-in franchi
-d’investimento
-in franchi
-di cui contributo federale
-secondo la capacità finanziaria
-del Cantone
-
-Capanna alpestre (parte abitativa);
-bestiame giovane e fino a 59 vacche
-di cui contributo federale
-
-40 000
-
-Capanna alpestre (parte abitativa);
-a partire da 60 vacche
-di cui contributo federale
-
-60 000
-
-Locali e impianti per la fabbricazione e lo
-stoccaggio del formaggio, per vacca da latte
-di cui contributo federale
-
-1 200
-
-Stalla, compreso l’impianto per il deposito di
-concimi aziendali per UBG
-di cui contributo federale
-
-1 000
-
-Porcile, compreso l’impianto per il deposito di
-concimi aziendali per posta di suini da ingrasso (PSI)
-di cui contributo federale
-
-350
-
-50 000
-
-20 000–23 530
-75 000
-
-30 000–35 300
-1 600
-
-600–710
-1 500
-
-500–590
-400
-
-175–210
-
-Disposizioni comuni per contributi e crediti d’investimento:
-a. Per sostenere finanziariamente locali ed impianti per la fabbricazione e lo
-stoccaggio del formaggio deve essere garantito a lungo termine un contingente minimo di 800 kg per vacca da latte.
-b. Per vacca da latte viene sostenuta finanziariamente al massimo una posta di
-suini da ingrasso.
-c. Se anziché stalle vengono costruite soltanto aree di mungitura e se queste
-ultime sono attrezzate con uno stand mobile di mungitura, per la prima area
-di mungitura, per vacca da latte, viene concesso un contributo di 400 franchi
-al massimo (Confederazione e Cantone) e un credito d’investimento di
-600 franchi. Per le altre aree di mungitura necessarie viene concesso un
-importo forfettario di 100 franchi (contributo) e 150 franchi (credito
-d’investimento) per vacca da latte e area di mungitura.
-
-12
+Per il rinnovo del sostegno a edifici o elementi va applicata una deduzione in
+base al patrimonio edilizio ancora utilizzabile (art. 19 cpv. 5 e 46 cpv. 6
+OMSt). Dall’aiuto massimo agli investimenti vanno dedotti almeno il resto
+del credito d’investimento per questi provvedimenti e il contributo federale
+pro rata temporis secondo l’articolo 37 capoverso 6 lettera b OMSt .
 
 913.211
 
 Aiuti agli investimenti e misure sociali collaterali nell’agricoltura
 
-V Crediti d’investimento per edifici di economia rurale per suini e
+IV. Aiuti agli investimenti per edifici alpestri
+Elemento, parte dell’edificio, unità
+
+Contributo federale in franchi
+
+Credito
+d’investimento
+in franchi
+
+Azienda
+d’estivazione
+con 50 carichi
+normali al
+massimo
+
+Azienda
+d’estivazione
+con oltre 50
+carichi normali
+
+Importo massimo per UBG (somma
+degli elementi)
+
+2 600
+
+2 600
+
+5 000
+
+Capanna alpestre (parte abitativa);
+bestiame giovane e fino a 59 vacche
+
+20 000
+
+21 100
+
+55 000
+
+Capanna alpestre (parte abitativa);
+a partire da 60 vacche
+
+30 000
+
+31 650
+
+80 000
+
+Locali e impianti per la fabbricazione
+e lo stoccaggio del formaggio, per
+vacca da latte
+
+600
+
+640
+
+1 750
+
+Stalla, compreso l’impianto per il
+deposito di concimi aziendali
+per UBG
+
+600
+
+640
+
+2 000
+
+Porcile, compreso l’impianto per il
+deposito di concimi aziendali per
+posta di suini da ingrasso (PSI)
+
+180
+
+190
+
+450
+
+Prima posta di mungitura e stand di
+mungitura mobile anziché nuova
+stalla, per vacca da latte
+
+220
+
+240
+
+800
+
+A partire dalla seconda posta di
+mungitura anziché nuova stalla, per
+vacca da latte
+
+60
+
+70
+
+200
+
+Disposizioni comuni per contributi e crediti d’investimento:
+a.
+
+Per sostenere finanziariamente locali ed impianti per la fabbricazione e lo
+stoccaggio del formaggio deve essere garantito a lungo termine un diritto di
+fornitura per almeno 900 kg di latte per vacca da latte.
+
+b.
+
+Per vacca da latte viene sostenuta finanziariamente al massimo una posta di
+suini da ingrasso.
+
+13
+
+913.211
+
+Agricoltura
+
+V. Crediti d’investimento per edifici di economia rurale per suini e
 pollame
 Nuovi edifici compresi il deposito di foraggi e l’impianto per il deposito di
 concimi aziendali
@@ -1026,43 +1049,45 @@ per unità, compreso il
 supplemento SSRA in
 franchi
 
-Suini riproduttori, discendenti Posta
-e quota di verri compresi
+Suini riproduttori, discendenti
+e verri compresi
 
-2200
+UBG
 
-2600
+5 600
+
+6 600
 
 Suini da ingrasso
 
-400
+UBG
 
-470
+2 700
 
-Posta
+3 200
 
 Galline ovaiole
 
-100 poste
+UBG
 
-3550
+4 050
 
-4200
+4 800
 
 Pollame da allevamento e da
-ingrasso
+ingrasso, tacchini compresi
 
-100 poste
+UBG
 
-1700
+4 800
 
-2000
+5 700
 
-13
+14
 
 913.211
 
-Agricoltura
+Aiuti agli investimenti e misure sociali collaterali nell’agricoltura
 
 Allegato 5
 (art. 8)
@@ -1086,7 +1111,8 @@ aiuti agli investimenti
 Edifici agricoli (nuovi) sostenuti
 mediante aiuti agli investimenti
 
-costi di realizzazione meno il contributo federale e cantonale
+costi di realizzazione meno il
+contributo federale e cantonale
 
 Edifici agricoli (trasformazione)
 parzialmente sostenuti mediante aiuti
@@ -1106,11 +1132,12 @@ l’art. 7 OMSt)
 
 Per le aziende agricole intere si applica lo stesso calcolo degli edifici agricoli.
 
-14
-
-Aiuti agli investimenti e misure sociali collaterali nell’agricoltura
+15
 
 913.211
+
+Agricoltura
+
 Allegato 6
 (art. 10)
 
@@ -1126,7 +1153,8 @@ Campo d’applicazione, unità di misura
 ha
 
 provvedimenti collettivi di ampia portata: comprensorio;
-provvedimenti individuali e collettivi per aziende campicole: SAU degli agricoltori interessati.
+provvedimenti individuali e collettivi per aziende
+campicole: SAU degli agricoltori interessati.
 
 4 500
 
@@ -1153,10 +1181,4 @@ approvvigionamento idrico ed elettrico nella regione di
 montagna: numero di allacciamenti determinante per il
 dimensionamento.
 
-15
-
-913.211
-
 16
-
-Agricoltura
