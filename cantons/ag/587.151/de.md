@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "587.151"
 title: "Kantonaler Höchsttarif für Kaminfegerarbeiten"
 lang: "de"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/642/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/643/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/147"
 format: "pdf"
 ---
@@ -31,11 +31,12 @@ und
 dem
 Schweizerischen
 Kaminfegermeisterverband geschaffene Arbeitsrapport zu verwenden.
-§ 2
-Das Aargauische Versicherungsamt stellt den Gemeinden den kantonalen
-Höchsttarif für Kaminfegerarbeiten zu. Er kann in den Gemeinden eingesehen werden.
+§ 2 5)
+Die Aargauische Gebäudeversicherung stellt den Gemeinden den
+kantonalen Höchsttarif für Kaminfegerarbeiten zu. Er kann in den
+Gemeinden eingesehen werden.
 § 3
-Der kantonale Höchsttarif für Kaminfegerarbeiten vom 7. Januar 1991 5)
+Der kantonale Höchsttarif für Kaminfegerarbeiten vom 7. Januar 1991 6)
 sowie der Regierungsratsbeschluss über die Gewährung eines Teue-
 
 1) SAR 585.100
@@ -46,9 +47,10 @@ sowie der Regierungsratsbeschluss über die Gewährung eines Teue-
 4) Fassung gemäss Änderung vom 27. Juni
 
 2007, in Kraft seit 1. September 2007
-
 (AGS 2007 S. 140).
-5) AGS Bd. 13 S. 456 (SAR 587.151)
+5) Fassung gemäss Änderung vom 2. Mai 2007, in Kraft seit 1. Januar 2008 (AGS
+2007 S. 217).
+6) AGS Bd. 13 S. 456 (SAR 587.151)
 
 1
 
@@ -153,12 +155,12 @@ Geräte, Fahrzeuge, Werkzeuge und Maschinen, Abrechnung, Arbeitspausen und pers�
 Die Grundtaxe darf nur ein Mal pro selbstständigen Haushalt verrechnet
 werden. Bei Mehrfamilienhäusern mit Einzelfeuerungen, die im gleichen
 Arbeitsgang gereinigt werden, beträgt die Grundtaxe 4 Minuten pro
-Wohnung, mindestens aber 15 Minuten pro Haus. 1)
+Wohnung, mindestens aber 17 Minuten pro Haus. 1)
 1
 
-1) Fassung gemäss Änderung vom 16. Dezember 1998, in Kraft seit 1. Februar
+1) Fassung gemäss Änderung vom 27. Juni 2007, in Kraft seit 1. September 2007
 
-1999 (AGS 1999 S. 33).
+(AGS 2007 S. 141).
 
 4
 
@@ -478,7 +480,7 @@ nach Aufwand
 
 12. Grundtaxe 1)
 
-15
+17
 
 13. Reinigung mit alkalischen Hilfsmitteln
 Die Mehrkosten dürfen etwa 50 % der Kosten der mechanischen Reinigung ohne Grundtaxe betragen. In den Kosten sind der zeitliche Mehraufwand, das Material und die Entsorgungskosten eingeschlossen.
@@ -490,9 +492,9 @@ Lehrlinge
 Fr. 73.80
 Fr. 24.30
 
-1) Fassung gemäss Änderung vom 16. Dezember 1998, in Kraft seit 1. Februar
+1) Fassung gemäss Änderung vom 27. Juni 2007, in Kraft seit 1. September 2007
 
-1999 (AGS 1999 S. 33).
+(AGS 2007 S. 141).
 2) Fassung gemäss Änderung vom 29. Juni 2005, in Kraft seit 1. September 2005
 
 (AGS 2005 S. 320).
