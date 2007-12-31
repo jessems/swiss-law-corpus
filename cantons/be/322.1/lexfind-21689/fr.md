@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "322.1"
 title: "Jugendrechtspflegegesetz"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/119698/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/119718/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21689"
 format: "pdf"
 ---
@@ -262,9 +262,10 @@ Citation et mandat d'amener, communications
 1 La citation à comparaître peut, avec l'accord de la personne intéressée, être informelle. Elle sera
 
 mentionnée au dossier.
-2 Les mineurs sont amenés par la police. Les détenteurs de l’autorité parentale seront prévenus sans
+2 Les mineurs sont amenés par des agents de la Police cantonale [Teneur du 11. 3. 2007] . Les détenteurs
 
-délai, à moins que le but du mandat d’amener ne s’y oppose. [Teneur du 8. 9. 2005]
+de l’autorité parentale seront prévenus sans délai, à moins que le but du mandat d’amener ne s’y oppose.
+[Teneur du 8. 9. 2005]
 3 Lorsque la loi prévoit des communications aux parties, celles-ci seront faites dans une forme
 
 juridiquement satisfaisante. Il en sera fait mention au dossier avec indication de leur contenu, de leur
@@ -274,10 +275,10 @@ forme et de leur date.
 [Introduit le 8. 9. 2005]
 
 Art. 19 [Teneur du 8. 9. 2005]
-Personnel auxiliaire [Teneur du 8. 9. 2005]
+Personnel auxiliaire, Police cantonale [Teneur du 11. 3. 2007]
 Dans la mesure du possible, il sera fait appel aux organes du régime applicable aux mineurs délinquants
-pour entreprendre des démarches officielles en rapport avec le mineur et sa famille.
 
+pour entreprendre des démarches officielles en rapport avec le mineur et sa famille.
 Art. 20
 Forme des débats judiciaires
 1 Les dispositions du Code de procédure pénale [RSB 321.1] sont applicables par analogie. [Teneur du 15.
@@ -343,10 +344,10 @@ indemnité au mineur [Teneur du 8. 9. 2005] sont remplies.
 charge du mineur s’il a justifié par son comportement l’ouverture de la procédure pénale. La personne
 tenue d’assumer les frais doit être entendue préalablement. Si la question des frais a été liquidée par
 transaction, le jugement mentionnera la suite convenue. [Teneur du 8. 9. 2005]
+
 6 Le Grand Conseil fixe dans un décret les émoluments à percevoir dans les procédures pénales à
 
 l'encontre de mineurs. [Teneur du 24. 3. 1994]
-
 5. Mesures de protection provisionnelles [Teneur du 8. 9. 2005]
 Art. 24 [Teneur du 8. 9. 2005]
 1 A tous les stades de la procédure, le président ou la présidente du tribunal des mineurs peut ordonner
@@ -471,7 +472,7 @@ c
 de diriger la procédure des débats ni de rendre des décisions ultérieures en rapport avec celle-ci.
 
 II. Partie spéciale
-1. Compétences de la police
+1. Compétences des organes de police du canton et des communes [Teneur du 11. 3. 2007]
 Art. 27
 Recherches de police
 1 Les enquêtes policières au sens des articles 204 ss CPP [RSB 321.1] qui concernent des mineurs
@@ -485,18 +486,19 @@ tribunal des mineurs en est informé sans tarder.
 15. 3. 1995].
 
 Art. 28
-Liquidation de l'affaire par la police
-1 La police est habilitée à encaisser une amende d’ordre auprès d’un mineur âgé de 15 ans révolus
+Liquidation de l'affaire [Teneur du 11. 3. 2007]
+1 Les organes de police du canton et des communes sont habilités [Teneur du 11. 3. 2007] à encaisser une
 
-conformément à l’article 221 CPP [RSB 321.1]. [Teneur du 8. 9. 2005]
-2 Elle est habilitée à convoquer à un cours d’instruction routière le mineur âgé de 10 à 15 ans révolus qui
+amende d’ordre auprès d’un mineur âgé de 15 ans révolus conformément à l’article 221 CPP [RSB 321.1].
+[Teneur du 8. 9. 2005]
+2 La Police cantonale [Teneur du 11. 3. 2007] est habilitée à convoquer à un cours d’instruction routière le
 
-a commis une infraction à la législation sur la circulation routière passible d’une amende d’ordre. [Teneur
-du 8. 9. 2005]
+mineur âgé de 10 à 15 ans révolus qui a commis une infraction à la législation sur la circulation routière
+passible d’une amende d’ordre. [Teneur du 8. 9. 2005]
 3 Les articles 2 et 10 de la loi fédérale sur les amendes d'ordre infligées aux usagers de la route, ainsi que
 
 les articles 2 et 3 de l'ordonnance du Conseil fédéral y relative s'appliquent par analogie en cas de
-convocation par la police à un cours d'instruction routière.
+convocation par la Police cantonale [Teneur du 11. 3. 2007] à un cours d'instruction routière.
 4 Il ne peut être réclamé de frais pour la fréquentation d'un cours d'instruction routière.
 
 2. Introduction de la procédure et ouverture de l'action publique
@@ -520,7 +522,7 @@ Non-entrée en matière, refus d’ouvrir l’action publique [Teneur du 8. 9. 2
 que des recherches au sens de l’article 199, alinéa 3 CPP [RSB 321.1] ont été entreprises, que l’acte
 faisant l’objet de la dénonciation n’est pas punissable, que les conditions légales de la poursuite pénale ne
 sont pas réunies, que la dénonciation est manifestement infondée ou qu’il s’agit d’un cas prévu à l’article
-21 DPMin [RS 311.1] ou à l’article 4 CPP, il ou elle adresse au procureur ouà la procureure des mineurs
+21 DPMin [RS 311.1] ou à l’article 4 CPP, il ou elle adresse au procureur ou à la procureure des mineurs
 une proposition brièvement motivée de ne pas donner suite à la dénonciation. [Teneur du 8. 9. 2005]
 2 Lorsqu’il résulte de la procédure d’enquête ordonnée conformément à l’article 224 CPP ou de toutes
 
@@ -573,9 +575,9 @@ Opposition
 1 Il peut être formé opposition par écrit auprès du tribunal des mineurs contre une décision écrite dans les
 
 dix jours suivant sa notification. Le mineur et ses représentants légaux ont qualité pour former opposition.
+
 [Teneur du 8. 9. 2005]
 2 En cas d'opposition, il est procédé conformément aux dispositions concernant la procédure orale.
-
 3 Le retrait d'une opposition n'entraîne pas de frais de procédure supplémentaires.
 4 L'opposition est considérée comme retirée lorsque l'opposant ou l'opposante ne donne pas suite à la
 
@@ -630,10 +632,10 @@ le but de l’instruction ne s’y oppose.
 4 Le président ou la présidente du tribunal des mineurs est notamment habilitée à recourir aux offices,
 
 publics et privés, de consultation et aux services d’aide sociale et à solliciter des rapports de la part
+
 d’autorités, d’ecclésiastiques, du corps enseignant et du corps médical. Les collaborateurs ou
 collaboratrices de ces offices et de ces services ont l’obligation de fournir des rapports et de faire des
 dépositions utiles en la cause.
-
 5 Les personnes détentrices d’un secret professionnel sont autorisées à donner des renseignements si
 
 une telle information s’impose d’urgence pour établir la situation personnelle et sociale et sert l’intérêt du
@@ -696,10 +698,10 @@ tribunaux des mineurs. Si ceux-ci ne peuvent pas s’entendre, c’est le procur
 mineurs qui statue. [Introduit le 8. 9. 2005]
 Art. 43 [Teneur du 8. 9. 2005]
 Détention avant jugement, procédure
+
 1 Le président ou la présidente du tribunal des mineurs auditionne le mineur au plus tard dans les 24
 
 heures après que celui-ci a été appréhendé ou amené devant les organes de la police du canton de
-
 Berne. Le président ou la présidente du tribunal des mineurs décide au plus tard dans les 24 heures
 suivantes de la libération ou de l’arrestation ou fixe les mesures de substitution qui s’imposent. [Teneur du
 8. 9. 2005]
@@ -761,10 +763,10 @@ est prévu, il est possible de renoncer à la communication écrite au sens de l
 adhésion de sa part et si les deux magistrats ne peuvent s'entendre, la chambre pénale compétente
 [Teneur du 8. 9. 2005] tranche.
 3 Le procureur ou la procureure des mineurs peut renvoyer le dossier pour complément d'instruction.
+
 4 L’ordonnance de non-lieu statue sur le sort des objets mis en sûreté ou saisis, sur l’indemnité due à la
 
 personne inculpée et sur les frais de procédure. [Introduit le 8. 9. 2005]
-
 Art. 45a [Introduit le 8. 9. 2005]
 Classement
 1 Le président ou la présidente du tribunal des mineurs classe l'affaire
@@ -921,13 +923,13 @@ représentants légaux, sauf renonciation de leur part consignée au procès-ver
 Art. 49
 Opposition
 1 Il peut être formé opposition dans un délai de dix jours contre un jugement prononcé sans débats.
+
 2 Le délai pour former opposition court dès la notification du jugement. S’il est renoncé à celle-ci, le délai
 
 d’opposition court dès le prononcé oral du jugement. [Teneur du 8. 9. 2005]
 3 L'opposition oblige le président ou la présidente du tribunal des mineurs à poursuivre la procédure
 
 conformément à l'article 45, 1er alinéa ou à l'article 46, 1er alinéa.
-
 4 Les jugements non frappés d’opposition sont notifiés sans délai, avec le dossier, au procureur ou à la
 
 procureure des mineurs, qui peut également faire opposition dans un délai de dix jours. [Teneur du 8. 9.
@@ -1044,13 +1046,13 @@ des preuves n'est nécessaire qu'à titre complémentaire ou en vue de lever des
 le dossier.
 Art. 58 [Teneur du 8. 9. 2005]
 Teneur du jugement
+
 1 Tout jugement comporte l’acquittement ou constate l’acte punissable avec ou sans conséquences de
 
 droit.
 2 Lorsque les conditions de la poursuite pénale font défaut au moment du jugement ou qu’il est renoncé à
 
 l’action publique conformément à l’article 4 CPP [RSB 321.1], le dispositif énonce qu’il n’est pas donné
-
 d’autre suite à l’affaire.
 3 Si une procédure de médiation a été menée avec succès, le jugement ordonne le classement de l’affaire
 
@@ -1116,11 +1118,11 @@ débats, le dossier peut lui être envoyé, accompagné du seul dispositif du ju
 dernier est urgente. [Ancien alinéa 3]
 5. Décision ultérieure de l'autorité de jugement ou d'exécution
 5.1 ... [Abrogé le 8. 9. 2005]
+
 Art. 60a [Introduit le 8. 9. 2005]
 Domaine d'application
 Les règles de procédure suivantes s’appliquent à toutes les décisions découlant d’un jugement qui, selon
 le DPMin, relève de l’autorité de jugement ainsi qu’aux décisions suivantes qui, selon le DPMin, relèvent
-
 de l’autorité d’exécution:
 a
 
@@ -1202,10 +1204,10 @@ S’il y a lieu d’examiner la révocation du sursis à l’exécution d’une 
 réintégration impliquant l’exécution de la privation de liberté pour un crime ou un délit commis pendant le
 délai d’épreuve, l’article 317 CPP [RSB 321.1] s’applique alors par analogie.
 Art. 61c [Introduit le 8. 9. 2005]
+
 2. dans les autres cas
 Dans les autres cas, le tribunal des mineurs procède en application de l’article 61a.
 Art. 62
-
 Non-lieu
 1 Si les motifs qui avaient dicté l'introduction de la procédure disparaissent par la suite, le président ou la
 
@@ -1250,10 +1252,10 @@ du cas d’espèce donnent à penser que la défense des intérêts de celui-ci 
 légaux n’est pas suffisante (art. 16, al. 1, lit. c) et [Teneur du 8. 9. 2005]
 4. le procureur ou la procureure des mineurs.
 Art. 70
+
 Procédure accélérée
 La chambre pénale compétente traite hors rôle les affaires concernant les mineurs.
 6.2 Appel
-
 Art. 71 [Teneur du 8. 9. 2005]
 Principe [Teneur du 8. 9. 2005]
 Les dispositions sur la procédure des débats s’appliquent par analogie, pour autant que la présente loi
@@ -1308,11 +1310,11 @@ chambre pénale compétente procède conformément à l'article 360 CPP [RSB 321
 
 6.3 ... [Abrogé le 15. 3. 1995]
 6.4 Révision [Titre selon teneur du 15. 3. 1995]
+
 Art. 78
 1 Les dispositions des articles 385 CPS [RS 311.0] et 368ss CPP [RSB 321.1] sont applicables à la
 
 procédure dirigée contre des mineurs. [Teneur du 8. 9. 2005]
-
 2 Les faits et moyens de preuve nouveaux qui n'ont d'importance que pour le choix des mesures ne
 
 peuvent être invoqués à l'appui d'une demande en révision.
@@ -1372,6 +1374,7 @@ possible, et il convient de préparer le début ou la poursuite de l’exécutio
 3 Lorsque les conditions prévues au 1er alinéa sont remplies, le président ou la présidente du tribunal des
 
 mineurs peut mettre le mineur [Teneur du 8. 9. 2005] aux arrêts pour dix jours au maximum si aucune
+
 mesure moins rigoureuse ne suffit à garantir l'exécution de la mesure. La personne concernée est
 préalablement entendue par le président ou la présidente ou par un collaborateur ou une collaboratrice du
 tribunal des mineurs. [Teneur du 27. 1. 1998]
@@ -1440,7 +1443,6 @@ au sens des articles 276ss CCS [RS 210]. La prestation d’entretien est évalu�
 3 Si le mineur dispose d’un revenu régulier de par son travail ou d’une fortune, il peut être astreint à
 
 fournir une contribution appropriée aux frais d’exécution. [Teneur du 8. 9. 2005]
-
 4 Le président ou la présidente du tribunal des mineurs conclut un contrat d’entretien avec les débiteurs
 
 des prestations d’entretien. Ce contrat est soumis, accompagné des pièces nécessaires, à l’approbation
@@ -1511,11 +1513,11 @@ III. Dispositions finales
 Art. 91
 Modification de textes législatifs
 Les textes suivants sont modifiés:
+
 1. Loi du 31 janvier 1909 sur l'organisation judiciaire [Abrogé par L du 14. 3. 1995 sur l'organisation
 des juridictions civile et pénale; RSB 161.1]:
 2. Loi du 6 octobre 1940 sur l'introduction du Code pénal suisse [RSB 311.1]:
 Art. 92
-
 Abrogation d'un texte législatif
 La loi du 24 septembre 1972 sur le régime applicable aux mineurs délinquants est abrogée.
 Art. 93
@@ -1547,3 +1549,5 @@ ROB 01–84 (art. 88); L sur l' aide sociale (LASoc); en vigueur dès le 1. 1. 2
 ROB 07–17; en vigueur dès le 1. 1. 2007
 28.3.2006 L
 ROB 06–94 (art. 47); L sur les avocats et les avocates (LA); en vigueur dès le 1. 1. 2007
+11.3.2007 L
+ROB 07–91 (II.); L sur la police (LPol); en vigueur dès le 1. 1. 2008
