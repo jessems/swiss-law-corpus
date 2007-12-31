@@ -1,28 +1,29 @@
 ---
 jurisdiction: "GE"
 number: "D 3 05.30"
-title: "Arrêté approuvant le nombre des centimes additionnels à percevoir pour l'année 2007 par les communes du canton de Genève à l'exception de la commune de Carouge"
+title: "Arrêté approuvant le nombre des centimes additionnels à percevoir pour l'année 2008 par les communes du canton de Genève à l'exception de la commune de Carouge"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/171289/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/171292/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31022"
 format: "pdf"
 ---
 
 Arrêté approuvant le nombre de centimes
-additionnels à percevoir pour l'année 2007 par les
+additionnels à percevoir pour l’année 2008 par les
 communes du canton de Genève
+(ArCA-2008)
 
 D 3 05.30
 
 Tableau historique
-du 17 janvier 2007
-(Entrée en vigueur : 1 er janvier 2007)
+du 23 janvier 2008
+(Entrée en vigueur : 1 er janvier 2008)
 
-Le CONSEIL D'ETAT de la République et canton de Genève,
-vu l'article 74 de la loi sur l'administration des communes, du 13 avril 1984,
+Le CONSEIL D’ETAT de la République et canton de Genève,
+vu l’article 74 de la loi sur l’administration des communes, du 13 avril 1984,
 arrête :
-Les délibérations des conseils municipaux des communes du canton de Genève indiquées ci-dessous, fixant comme suit le taux des centimes additionnels pour l'année 2007, sont
+Les délibérations des conseils municipaux des communes du canton de Genève indiquées ci-dessous, fixant comme suit le taux des centimes additionnels pour l’année 2008, sont
 approuvées :
 Communes
 
@@ -50,7 +51,7 @@ Avusy
 
 Bardonnex
 
-42
+41
 
 Bellevue
 
@@ -66,7 +67,7 @@ Carouge
 
 Cartigny
 
-43
+41
 
 Céligny
 
@@ -78,7 +79,7 @@ Chancy
 
 Chêne-Bougeries
 
-34(1)
+34
 
 Chêne-Bourg
 
@@ -103,7 +104,7 @@ Confignon
 
 Corsier
 
-35
+35(1)
 
 Dardagny
 
@@ -111,7 +112,7 @@ Dardagny
 
 Genthod
 
-30
+25
 
 Grand-Saconnex
 
@@ -151,7 +152,7 @@ Onex
 
 Perly-Certoux
 
-43(1)
+43
 
 Plan-les-Ouates
 
@@ -160,7 +161,7 @@ Plan-les-Ouates
 Pregny-Chambésy 32
 Presinge
 
-41
+39
 
 Puplinge
 
@@ -200,7 +201,7 @@ Versoix
 
 Veyrier
 
-40
+39
 
 RSG
 
@@ -210,19 +211,16 @@ Date d'adoption Entrée en vigueur
 
 D 3 05.30
 
-ACE approuvant le nombre de centimes additionnels à percevoir pour l’année 2007 par les communes
+ACE approuvant le nombre de centimes additionnels à percevoir pour l’année 2008 par les communes
 du canton de Genève
 
-17.01.200755
+23.01.200859
 
-01.01.2007
+01.01.2008
 
-07.02.2007
+27.02.2008
 
-01.01.2007
+01.01.2008
 
 Modifications et arrêté ultérieur :
-1. Ville de Genève, Chêne-Bougeries,
-Perly-Certoux
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+1. Ville de Genève, Corsier
