@@ -3,19 +3,19 @@ jurisdiction: "UR"
 number: "2.4213"
 title: "PERSONALREGLEMENT"
 lang: "de"
-version: "2007-02-01"
-source: "https://www.lexfind.ch/tolv/88868/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/88869/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17969"
 format: "pdf"
 ---
 
 2.4213
 PERSONALREGLEMENT
-(vom 24. Oktober 20001; Stand am 1. Februar 2007)
+(vom 24. Oktober 2000 1 ; Stand am 1. Januar 2008)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf Artikel 74 der Personalverordnung vom 15. Dezember 1999
-(PV)2,
+(PV) 2 ,
 beschliesst:
 1. Kapitel:
 
@@ -28,6 +28,7 @@ Artikel 1
 bleiben besondere Bestimmungen für einzelne Angestellte,
 Personalkategorien oder Sachbereiche, insbesondere für das Personal des
 Polizeikorps, des Amtes für Tiefbau und die kantonale Lehrerschaft.
+
 2. Kapitel:
 
 ARBEITSVERHÄLTNIS
@@ -78,7 +79,7 @@ e) den Vertragsbeginn;
 f) die Vertragsdauer und
 g) den Hinweis auf das Personalrecht als Bestandteil des Arbeitsvertrages.
 3 Das Amt für Personal stellt Musterverträge zur Verfügung.
-4 Für Lehrverträge gelten die Bestimmungen des Obligationenrechts3 über
+4 Für Lehrverträge gelten die Bestimmungen des Obligationenrechts 3 über
 den Lehrvertrag und des Bundesrechts über die Berufsbildung.
 Artikel 5
 
@@ -108,7 +109,7 @@ a) Der Ehegatte oder die Ehegattin, der eingetragene Partner oder die
 eingetragene Partnerin, Blutsverwandte in auf- oder absteigender Linie,
 Adoptiveltern und Adoptivkinder, Stiefeltern und Stiefkinder sowie
 Personen, die mit der verstorbenen Person durch ein Pflegeverhältnis
-verbunden waren;4
+verbunden waren; 4
 b) Konkubinatspartner, sofern das Zusammenleben mit der verstorbenen
 Person mindestens fünf Jahre gedauert hat, die Unterstützung durch die
 verstorbene Person regelmässig erfolgt ist, die verstorbene Person mehr
@@ -245,7 +246,6 @@ Jahresarbeitszeit
 1 Im Rahmen dieses Reglements können die Angestellten mit der vorge-
 
 setzten Person eine Jahresarbeitszeit vereinbaren.
-
 2 Die Verteilung der zu leistenden Arbeitszeit muss zum Voraus vereinbart
 
 werden. Die vereinbarte Jahresarbeitszeit muss innerhalb eines Kalenderjahres geleistet werden. Die Direktion kann bei Bedarf ein anderes geeignetes Datum für den Saldoübertrag bestimmen.
@@ -272,6 +272,7 @@ Artikel 19
 es der Dienstbetrieb zulässt, können Vollzeitbeschäftigte mit
 Einwilligung der vorgesetzten Person die ihnen zusagende Variante des folgenden Bandbreitenmodells wählen:
 Variante
+
 1
 2
 3
@@ -298,9 +299,6 @@ in Stunden
 8,0
 7,8
 7,8
-
-5 Ausgleichstage
-1 Wochenarbeitsstunde
 
 Wöchentliche
 Normalarbeitszeit
@@ -346,14 +344,18 @@ Ferientage
 0
 5
 
+5 Ausgleichstage
 = 2.0 % Lohnreduktion
+1 Wochenarbeitsstunde
 = 2.4 % Lohnreduktion
-
 2 Angestellte, die nach einer Variante 2 bis 11 arbeiten möchten, haben das
-
 ihrer vorgesetzten Person zum Voraus schriftlich zu beantragen. Der Entscheid ist dem Amt für Personal schriftlich mitzuteilen. Eine vereinbarte
 Variante gilt in der Regel während eines Jahres; sie kann im gleichen
 Verfahren verlängert oder geändert werden.
+
+6
+
+2.4213
 2. Abschnitt:
 
 Überstundenarbeit
@@ -365,12 +367,7 @@ Grundsatz
 1 Als Überstundenarbeit gelten die vom Direktionsvorsteher oder von der Di-
 
 rektionsvorsteherin angeordneten Arbeitsstunden, welche die vereinbarte
-
-6
-
-2.4213
-Arbeitszeit übersteigen. Gleichzeitig ist die angeordnete Überstundenarbeit
-dem Amt für Personal zu melden.5
+Arbeitszeit übersteigen. 5
 2 Die Überstundenarbeit wird bei der Zeiterfassung separat und unabhängig
 vom Gleitzeitsaldo ausgewiesen.
 Artikel 21
@@ -381,8 +378,12 @@ Abgeltung
 
 setzten Person mit Freizeit kompensiert. Der Ausgleich hat grundsätzlich
 binnen eines Kalenderjahres zu erfolgen.
-2 Ist ein Zeitausgleich aus betrieblichen Gründen nicht möglich, vergütet der
-Regierungsrat die Überstundenarbeit bar, sofern und soweit die Überstundenarbeit zum Voraus angeordnet worden ist.6
+2 Ist ein Zeitausgleich aus betrieblichen Gründen nicht möglich, lässt der
+Direktionsvorsteher oder die Direktionsvorsteherin die Überstundenarbeit
+bar vergüten, sofern und soweit er oder sie die Überstundenarbeit zum
+Voraus angeordnet hat. 6
+3 Das Amt für Personal erstellt jährlich eine Übersicht der ausbezahlten
+Überstunden zuhanden des Regierungsrats. 7
 3. Abschnitt:
 
 Absenzen
@@ -395,7 +396,6 @@ a) Grundsatz
 1 Alle voraussehbaren Absenzen sind bewilligungspflichtig. Die Bewilligung
 
 wird erteilt, wenn es der Dienstbetrieb zulässt.
-
 2 Bei unvorhersehbaren zwingenden Absenzen hat die angestellte Person
 
 den Vorgesetzten oder die Vorgesetzte sofort nach der Absenz zu benachrichtigen.
@@ -407,6 +407,21 @@ b) Kurzabsenzen
 
 der persönlicher Angelegenheiten während der Normalarbeitszeit.
 
+___________
+5
+
+Fassung gemäss RRB vom 8. Januar 2008, in Kraft gesetzt auf den 1. Januar 2008
+(AB vom 22. Februar 2008).
+6
+Fassung gemäss RRB vom 8. Januar 2008, in Kraft gesetzt auf den 1. Januar 2008
+(AB vom 22. Februar 2008).
+7
+Eingefügt durch RRB vom 8. Januar 2008, in Kraft gesetzt auf den 1. Januar 2008
+(AB vom 22. Februar 2008).
+
+7
+
+2.4213
 2 Kurzabsenzen sind wenn möglich ausserhalb der Blockzeiten anzusetzen.
 
 Sie gelten nicht als Arbeitszeit. Die ausfallende Arbeitszeit muss erfasst und
@@ -419,31 +434,16 @@ Bezahlte Absenzen
 
 senz:
 a) eigene Vermählung oder Eintragung der eigenen Partnerschaft
-einschliesslich Ab- und Anmeldung bei Amtsstellen: 5 Tage;7
-___________
-5
-
-Fassung gemäss RRB vom 10. Januar 2006, in Kraft gesetzt auf den 1. Januar 2006
-(AB vom 27. Januar 2006).
-6
-Fassung gemäss RRB vom 10. Januar 2006, in Kraft gesetzt auf den 1. Januar 2006
-(AB vom 27. Januar 2006).
-7
-Fassung gemäss RRB vom 9. Januar 2007, in Kraft gesetzt auf den 1. Februar 2007
-(AB vom 19. Januar 2007).
-
-7
-
-2.4213
-b) Geburt eigener Kinder: 2 Tage; für Frauen bleibt der Schwangerschaftsurlaub nach Artikel 59 der Personalverordnung vorbehalten.
+einschliesslich Ab- und Anmeldung bei Amtsstellen: 5 Tage; 8
+b) Geburt eigener Kinder: 4 Tage. Für Frauen bleibt der bezahlte Mutterschaftsurlaub nach Artikel 59 der Personalverordnung vorbehalten. 9
 Fällt diese bezahlte Absenz in die Ferien oder auf Feiertage (ausgenommen
 Sonntage und Samstage), kann sie nachbezogen werden.
 2 Die angestellte Person hat in folgenden Fällen Anspruch auf bezahlte Absenz, sofern diese unvermeidlicherweise in die Arbeitszeit fällt:
 a) Vermählung der Eltern, Geschwister oder Kinder oder Eintragung der
-Partnerschaft eines Elternteils, Geschwisters oder Kindes: 1 Tag;8
+Partnerschaft eines Elternteils, Geschwisters oder Kindes: 1 Tag; 10
 b) Todesfall des Ehegatten oder der Ehegattin, des eingetragenen Partners
 oder der eingetragenen Partnerin, eigener Kinder oder Eltern:
-bis 3 Tage;9
+bis 3 Tage; 11
 c) Todesfall der Schwiegereltern, Grosseltern oder Geschwister: 1 Tag;
 d) Beerdigung von Mitarbeiterinnen oder Mitarbeitern: ½ Tag;
 e) zwingende Teilnahme an einer Beerdigung: ½ Tag;
@@ -458,6 +458,24 @@ oder Inspektionen: bis 5 Tage pro Jahr;
 m) Mitwirkung in öffentlichen Ämtern: bis höchstens 15 Arbeitstage pro Jahr;
 n) bei Krankheit von eigenen Kindern oder Abwesenheit der Pflegeperson:
 bis 2 Tage pro Jahr;
+___________
+8
+
+Fassung gemäss RRB vom 9. Januar 2007, in Kraft gesetzt auf den 1. Februar 2007
+(AB vom 19. Januar 2007).
+9
+Fassung gemäss RRB vom 4. Dezember 2007, in Kraft gesetzt auf den 1. Januar 2008
+(AB vom 14. Dezember 2007).
+10
+Fassung gemäss RRB vom 9. Januar 2007, in Kraft gesetzt auf den 1. Februar 2007
+(AB vom 19. Januar 2007).
+11
+Fassung gemäss RRB vom 9. Januar 2007, in Kraft gesetzt auf den 1. Februar 2007
+(AB vom 19. Januar 2007).
+
+8
+
+2.4213
 o) Arzt- und Zahnarztbesuch.
 3 Die bezahlten Absenzen nach Absatz 2 dürfen nur bezogen werden,
 soweit sie erforderlich sind, um die entsprechenden Tätigkeiten auszuüben.
@@ -472,23 +490,9 @@ a) der Direktionssekretär oder die Direktionssekretärin bzw. der Amtsvorsteher
 b) der Direktionsvorsteher oder die Direktionsvorsteherin: 10 Arbeitstage
 pro Jahr;
 c) der Regierungsrat: in allen anderen Fällen.
-___________
-8
-
-Fassung gemäss RRB vom 9. Januar 2007, in Kraft gesetzt auf den 1. Februar 2007
-(AB vom 19. Januar 2007).
-9
-Fassung gemäss RRB vom 9. Januar 2007, in Kraft gesetzt auf den 1. Februar 2007
-(AB vom 19. Januar 2007).
-
-8
-
-2.4213
 2 Für unbezahlte Absenzen kann die Anstellungsbehörde bis 60 Arbeitstage
-
 bewilligen.
-
-Artikel 2610
+Artikel 26 12
 4. Kapitel:
 
 RECHTE DER ANGESTELLTEN
@@ -514,6 +518,16 @@ b) Einreihung im Einzelfall
 
 Im Rahmen des Einreihungsplanes unterbreitet die Anstellungsbehörde
 ihren Vorschlag zur Einreihung der Stelle dem Amt für Personal.
+
+___________
+12
+
+Fassung gemäss RRB vom 9. Januar 2007, in Kraft gesetzt auf den 1. Februar 2007
+(AB vom 19. Januar 2007).
+
+9
+
+2.4213
 Artikel 29
 
 Neubewertung
@@ -526,16 +540,6 @@ die neu zutreffenden Lohnklassen.
 3 Die Direktion hat die wesentlichen Veränderungen des Schwierigkeitsgrades zu begründen sowie die allenfalls geänderten Unterlagen, wie Organigramme, Pflichtenhefte und Anforderungsprofile, einzureichen.
 4 Gesuche um eine Neubewertung aus nicht organisatorischen Gründen
 sind dem Amt für Personal jeweils bis zum 31. März einzureichen.
-
-___________
-10
-
-Fassung gemäss RRB vom 9. Januar 2007, in Kraft gesetzt auf den 1. Februar 2007
-(AB vom 19. Januar 2007).
-
-9
-
-2.4213
 Artikel 30
 
 Ausserordentliche Zuwendungen
@@ -569,6 +573,10 @@ Lohn bei Krankheit befristet beschäftigter Angestellter
 Die Regelung nach Artikel 54 Absatz 1 und 2 der Personalverordnung gilt
 auch für Angestellte, die in einem befristeten Anstellungsverhältnis zum
 Kanton stehen.
+
+10
+
+2.4213
 2. Abschnitt:
 
 Zulagen, Dienstaltersgeschenk
@@ -583,10 +591,6 @@ Dienstaltersgeschenk
 
 Der Anspruch auf ein Dienstaltersgeschenk besteht nur, wenn die entsprechenden Dienstjahre voll erfüllt sind. Er wird bei 25 und 40 Dienstjahren
 durch einen Regierungsratsbeschluss und bei den übrigen durch einen Direktionsbeschluss festgelegt.
-
-10
-
-2.4213
 Artikel 34
 
 Stellvertretung
@@ -625,6 +629,10 @@ wenn und soweit tatsächlich Auslagen entstanden sind.
 3 Sofern die Vergütung die tatsächlichen Auslagen der angestellten Person
 nicht deckt, hat sie Anspruch auf Ersatz der tatsächlichen Auslagen, wenn
 der Mehraufwand ausgewiesen und begründet ist.
+
+11
+
+2.4213
 Artikel 36
 
 Reisespesen
@@ -641,9 +649,6 @@ b) Angestellte, die eine in der ersten Klasse reisende Person dienstlich begleit
 4 Die Angestellten haben Anspruch auf die Vergütung der Taxispesen,
 sofern besondere Umstände die Benützung dieses Transportmittels
 erfordern.
-11
-
-2.4213
 Artikel 37
 
 Private Motorfahrzeuge
@@ -666,16 +671,18 @@ Wohnsitz an diesen Ort.
 3 Mit dem Spesenersatz sind sämtliche Ansprüche für die Benützung des
 Privatfahrzeuges abgegolten.
 Artikel 39
+1 Für
 
 c) besondere Verhältnisse
-
-1 Für
 
 die Benützung des Privatfahrzeuges zu Dienstfahrten, die jährlich
 12'000 km übersteigen, trifft die Direktion mit der angestellten Person eine
 Sonderregelung, die der Finanzkontrolle und dem Amt für Personal mitzuteilen ist.
 2 Angestellten, die ihr Motorfahrzeug regelmässig und vorwiegend unter besonders schwierigen Verhältnissen auf Dienstfahrten einsetzen oder deren
-Fahrzeug ausserordentlich beansprucht wird, kann die Direktion im Einvernehmen mit dem Amt für Personal einen Zuschlag bis zehn Rappen pro Kilometer bewilligen.
+Fahrzeug ausserordentlich beansprucht wird, kann die Direktion im Einver12
+
+2.4213
+nehmen mit dem Amt für Personal einen Zuschlag bis zehn Rappen pro Kilometer bewilligen.
 Artikel 40
 
 Reisen ins Ausland
@@ -687,10 +694,6 @@ Abrechnung
 
 Spesenvergütungen sind in der Regel monatlich, spätestens quartalsweise
 geltend zu machen.
-
-12
-
-2.4213
 3. Unterabschnitt:
 
 Sitzungen
@@ -699,11 +702,10 @@ Artikel 42
 1 Nimmt die angestellte Person an Sitzungen und Delegationen teil, die zum
 
 grössten Teil ausserhalb der normalen Arbeitszeit oder an dienstfreien Tagen stattfinden, kann sie die gleiche Entschädigung beanspruchen wie die
-beauftragten Personen nach der Nebenamtsverordnung11.
+beauftragten Personen nach der Nebenamtsverordnung 13 .
 2 Bei solchen Sitzungen enthält die Zeitausweiskarte als Arbeitsende den
 Eintrag 19.00 Uhr. Der Anspruch auf Überzeitentschädigung oder Kompensation entfällt.
-3 Die Bezugsberechtigung für ein Sitzgeld an Arbeitstagen erfordert
-folgende zeitliche Beanspruchung:
+3 Die Bezugsberechtigung für ein Sitzgeld an Arbeitstagen erfordert folgende zeitliche Beanspruchung:
 a) länger als 19.30 Uhr, halbtägiges Sitzgeld;
 b) länger als 20.30 Uhr, ganztägiges Sitzgeld;
 c) Beginn ab 19.30 Uhr, ganztägiges Sitzgeld.
@@ -722,6 +724,14 @@ tagen sowie an eidgenössischen und kantonalen Feiertagen Anspruch auf
 eine Vergütung.
 2 Die Vergütung beträgt 25 Prozent des massgebenden Stundenlohnansatzes.
 3 Sitzungen und Delegationen gelten nicht als Sonntagsdienst.
+___________
+13
+
+RB 2.2251
+
+13
+
+2.4213
 Artikel 44
 
 Nachtdienst
@@ -734,14 +744,6 @@ Fr. 5.— pro Arbeitsstunde.
 ist.
 3 Beträgt die zusammenhängend geleistete Nachtarbeit vier und mehr Stunden, wird der angestellten Person eine Verpflegungsentschädigung von
 Fr. 15.— ausgerichtet.
-___________
-11
-
-RB 2.2251
-
-13
-
-2.4213
 Artikel 45
 
 Pikettdienst
@@ -776,6 +778,10 @@ Berechnung im Eintritts- und Austrittsjahr
 Im Eintritts- und Austrittsjahr werden die Ferien im Verhältnis zur Dauer des
 Arbeitsverhältnisses im betreffenden Kalenderjahr gewährt. Der Anspruch
 wird auf halbe Tage aufgerundet. Für zu viel bezogene Ferientage im Austrittsjahr bleibt eine Lohnrückforderung vorbehalten.
+
+14
+
+2.4213
 Artikel 48
 
 Nachbezug
@@ -791,9 +797,6 @@ Nachgewährung
 
 Arbeitsfreie Tage, die in die Ferien fallen, werden nachgewährt, sofern es
 sich nicht um Samstage oder Sonntage handelt.
-14
-
-2.4213
 Artikel 50
 
 Entschädigung
@@ -801,7 +804,6 @@ Entschädigung
 1 Für nicht bezogene Ferien wird grundsätzlich keine finanzielle Entschädi-
 
 gung ausgerichtet.
-
 2 Wenn die Ferien vor der Versetzung in den Ruhestand oder vor Ablauf der
 
 Kündigungsfrist aus dienstlichen Gründen nicht mehr bezogen werden können, so ist eine Entschädigung für den Ferienanspruch im Austrittsjahr auszurichten.
@@ -834,6 +836,10 @@ Ferien bei Stundenlohn
 
 Bei kurzfristigen Arbeitsverhältnissen mit stark wechselnder Beschäftigung
 wird der Ferienanspruch durch den entsprechenden Lohnzuschlag abgegolten.
+
+15
+
+2.4213
 5. Kapitel:
 
 WEITERBILDUNG
@@ -847,10 +853,6 @@ Weiterbildungsprogramm
 men innerhalb der Verwaltung. Es orientiert über die Weiterbildungsmöglichkeiten und legt dem Regierungsrat jährlich ein Weiterbildungsprogramm zur
 Genehmigung vor.
 2 Die Fachausbildung ist Sache der Direktionen.
-
-15
-
-2.4213
 Artikel 55
 
 Weiterbildungsurlaub und Kostenbeiträge
@@ -895,7 +897,10 @@ Kommission für Personalfragen
 
 zur Hälfte vom Regierungsrat und von den Personalverbänden bestimmt
 werden. Den Vorsitz für je ein Jahr übernimmt abwechselnd ein Mitglied aus
-der Delegation des Regierungsrates und eines aus jener der Personalverbände. Das Amt für Personal führt das Sekretariat. Im Übrigen
+der Delegation des Regierungsrates und eines aus jener der Personal16
+
+2.4213
+verbände. Das Amt für Personal führt das Sekretariat. Im Übrigen
 konstituiert sich die Kommission selbstständig.
 2 Die Kommission:
 a) ist Gesprächspartnerin und beratendes Organ des Regierungsrates für
@@ -903,9 +908,6 @@ alle wichtigen, allgemeinen Personalangelegenheiten;
 b) erörtert Grundsätze und Entscheidungsgrundlagen für die Personalpolitik
 der kantonalen Verwaltung;
 c) prüft wichtige, allgemeine Personal- und Organisationsgeschäfte und unterbreitet dazu Vorschläge.
-16
-
-2.4213
 Artikel 57
 
 Finanzdirektion
@@ -918,13 +920,12 @@ Amt für Personal
 1 Die Direktionen arbeiten im Personalbereich mit dem Amt für Personal zu-
 
 sammen.
-
 2 Wo die Personalverordnung oder dieses Reglement im Einzelfall das Ein-
 
 vernehmen mit dem Amt für Personal vorsieht, wird das Geschäft diesem
 vorgängig zur Stellungnahme vorgelegt. Bei Uneinigkeit entscheidet der Regierungsrat.
 3 Die Aufgaben richten sich nach der Personalverordnung und nach dem
-Organisationsreglement12.
+Organisationsreglement 14 .
 7. Kapitel:
 
 SCHLUSSBESTIMMUNGEN
@@ -933,19 +934,19 @@ Artikel 59
 
 Aufhebung bisherigen Rechts
 
-Das Reglement vom 2. Dezember 1985 zur Dienst- und Besoldungsverordnung für die Mitarbeiter der kantonalen Verwaltung (DBR)13 wird aufgehoben.
+Das Reglement vom 2. Dezember 1985 zur Dienst- und Besoldungsverordnung für die Mitarbeiter der kantonalen Verwaltung (DBR) 15 wird aufgehoben.
 Artikel 60
 
 Inkrafttreten
 
 Dieses Reglement tritt am 1. Januar 2001 in Kraft.
+
 Im Namen des Regierungsrates
 Der Landammann: Martin Furrer
 Der Kanzleidirektor: Dr. Peter Huber
-
 ___________
-12
-13
+14
+15
 
 RB 2.3322
 RB 2.4213
