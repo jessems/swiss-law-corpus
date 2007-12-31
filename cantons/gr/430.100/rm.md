@@ -1,294 +1,413 @@
 ---
 jurisdiction: "GR"
 number: "430.100"
-title: "Verordnung über die Organisation der Berufsberatung"
+title: "Verordnung über die Berufsbildung und weiterführende Bildungsangebote"
 lang: "rm"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/46685/rm"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/46688/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8767"
 format: "pdf"
 ---
 
-430.100 Ordinaziun davart l'organisaziun da la cussegliaziun professiunala
-sa basond sin l'art. 9 da la lescha chantunala davart la furmaziun professiunala 1 e sin l'art. 18 da l'ordinaziun executiva
-tar la lescha chantunala davart la furmaziun professiunala 2) 3
-relaschada da la regenza ils 29 da november 1982
-Organisaziun da la cussegliaziun professiunala 4
-
+430.100 Ordinaziun davart la furmaziun professiunala e davart purschidas da furmaziun cuntinuanta (OFurm)
+sa basond sin l'art. 45 da la constituziun chantunala 1
+relaschada da la regenza ils 5 da favrer 2008
 I.
 Art.
 
+Disposiziuns generalas
 1
 
-Divisiun
+Object
 
-1 ... 5
+Questa ordinaziun regla l'execuziun da la lescha davart la furmaziun professiunala e davart purschidas da furmaziun
+cuntinuanta 2 .
+Art.
+
 2
 
-6 La determinaziun e la cunfinaziun da las regiuns da cussegliaziun professiunala sco er la determinaziun locala dals
+Cumpetenzas, incumbensas
+1. regenza
 
-posts da cussegliaziun professiunala vegnan fatgas dal departament.
-Cumissiun per la cussegliaziun professiunala 7
-
-II.
-Art.
-
-2 8
-
-Art.
-
-3 9
-
-Cumposiziun
-
-1 La cumissiun per la cussegliaziun professiunala sa cumpona da tschintg fin set commembras e commembers.
-2 La scheffa respectivamain il schef da l'uffizi è la presidenta respectivamain il president da la cumissiun.
-
-Art.
-
-4
-
-Incumbensas
-
-10 En spezial ha la cumissiun las suandantas incumbensas:
-
+La regenza surveglia la furmaziun professiunala e las purschidas da furmaziun cuntinuanta ed è cumpetenta per las
+suandantas incumbensas:
 a)
 
-... 11
+fixar las cundiziuns per la renconuschientscha sin basa dal dretg da survegnir contribuziuns en il rom d'incaricas da
+prestaziun;
 
 b)
 
-giuditgar relaschs legislativs dal sectur da la furmaziun professiunala;
-
-c) 12
-
-cussegliar l'uffizi ed il departament en dumondas da la cussegliaziun professiunala;
-
-d) 13
-
-ulteriuras incaricas per incumbensa dal departament u da l'uffizi.
-
-Art.
-
-5
-
-1
-
-Sesidas
-
-14 Tenor basegn convochescha la presidenta respectivamain il president la cumissiun a sesidas.
-
-2 ... 15
-3
-
-16 Davart las tractativas da la cumissiun vegn fatg in protocol.
-
-III.
-
-Post central per la cussegliaziun professiunala
-
-Art.
-
-6 17
-
-Art.
-
-7
-
-Incumbensas
-
-Il post central per la cussegliaziun professiunala ha spezialmain las suandantas incumbensas:
-a)
-b) 18
-
-promover la cussegliaziun professiunala e l'infurmaziun professiunala en il sectur da la cussegliaziun professiunala
-generala e da la cussegliaziun professiunala academica;
-coordinar las activitads da las singulas regiuns da cussegliaziun professiunala;
+far contracts da basa cun instituziuns ch'èn responsablas per purschidas transitoricas, per scolas professiunalas
+spezialisadas, per instituziuns da la furmaziun supplementara e per scolas professiunalas superiuras;
 
 c)
 
-... 19
+renconuscher scolaziuns chantunalas da la furmaziun fundamentala professiunala;
 
 d)
 
-... 20
-
-e)
-
-... 21
-
-f) 22
-
-represchentar la cussegliaziun professiunala vers anora e collavurar cun las scolas, cun l'economia e cun las
-federaziuns.
-
-7a 23
+fixar las indemnisaziuns da cumissiuns, da schefexpertas e da schefexperts sco er d'expertas e d'experts en
+proceduras da qualificaziun da la furmaziun fundamentala professiunala.
 
 Art.
-IV.
-
-Realisaziun da la cussegliaziun professiunala
-
-Art.
-
-8 24
-
-Art.
-
-9
-
-Scola e cussegliaziun professiunala
-
-1
-
-25 Las persunas d'instrucziun han da sustegnair la cussegliaziun professiunala en sia lavur.
-
-2
-
-26 En spezial han las cussegliadras professiunalas ed ils cussegliaders professiunals la pussaivladad da manar tras
-
-orientaziuns professiunalas generalas durant il temp d'instrucziun regular e da cussegliar persunalmain las scolaras ed
-ils scolars.
-3 ... 27
-
-9a 28
-
-Art.
-
-Participaziun da la clientella als custs
-
-1 Per sedutas da cussegliaziun en il rom da la cussegliaziun professiunala, da carriera e da studi incassescha l'uffizi ina
-
-pauschala da 150 francs sco participaziun als custs, e quai da persunas che han cumplenì il 20avel onn da vegliadetgna
-e che han terminà lur scolaziun professiunala primara u ina scola media.
-2 La participaziun als custs cumpiglia maximalmain trais sedutas da cussegliaziun durant in onn.
-3 La pauschala sto vegnir pajada cun l'emprima seduta da cussegliaziun. En cas d'ina situaziun finanziala d'urgenza
-
-cumprovada po l'uffizi renunziar – sin ina dumonda en scrit e motivada – ad ina participaziun als custs.
-V.
-
-Entrada en vigur
-
-Art.
-
-10
-
-Entrada en vigur
-
-Questa ordinaziun entra en vigur il 1. da schaner 1983 e remplazza las disposiziuns executivas dals 5 da mars 1962. 29
-annotaziun finala
-1
-
-DG 430.000
-
-2
-
-DG 430.010
 
 3
 
-versiun tenor CR dals 19 da december 2000
+2. departament
+
+Il departament è cumpetent per:
+a)
+
+eleger la cumissiun per la furmaziun professiunala per ina perioda d'uffizi da 4 onns;
+
+b)
+
+far contracts annuals cun instituziuns ch'èn renconuschidas – sin basa dal dretg da survegnir contribuziuns – da la
+regenza tras contracts da basa;
+
+c)
+
+conceder incaricas da prestaziun per purschidas da furmaziun supplementara;
+
+d)
+
+conceder incaricas da prestaziun per realisar purschidas da scolaziun per furmaturas e per furmaturs da la
+professiun en la pratica professiunala;
+
+e)
+
+fixar las metodas per garantir e per sviluppar la qualitad;
+
+f)
+
+relaschar directivas davart las proceduras da qualificaziun;
+
+g)
+
+eleger la presidenta u il president sco er las ulteriuras commembras ed ils ulteriurs commembers da la cumissiuns
+d'examen per ina perioda d'uffizi da 4 onns e fixar il champ da cumpetenza;
+
+h)
+
+surdar la direcziun da tscherts examens a l'uffizi per la furmaziun professiunala u ad ina cumissiuns d'examen;
+
+i)
+
+surdar la realisaziun d'examens ad organisaziuns dal mund da lavur;
+
+j)
+
+survegliar las scolaziuns da maturitad professiunala;
+
+k)
+
+suttascriver ils certificats da maturitad professiunala.
+
+Art.
 
 4
 
-versiun tenor CR dals 19 da december 2000
+3. uffizi per la furmaziun professiunala
+
+1 L'uffizi per la furmaziun professiunala è responsabel per las suandantas prestaziuns en la cussegliaziun da professiun,
+
+da studi e da carriera:
+a)
+
+l'infurmaziun e la documentaziun generala davart la tscherna da professiun, da scola e da studi;
+
+b)
+
+la gestiun da centers d'infurmaziun professiunala;
+
+c)
+
+la cussegliaziun da giuvenils, d'emprendistas e d'emprendists sco er da persunas creschidas davart las
+pussaivladads da scolaziun e da furmaziun supplementara.
+
+2 L'uffizi ha las incumbensas che n'èn vegnidas attribuidas a naginas autras instanzas, uschia en spezial:
+
+a)
+
+la surveglianza da la furmaziun fundamentala professiunala sco er la coordinaziun e la direcziun en dumondas da
+la legislaziun, da las incaricas da prestaziun, da la finanziaziun, da la planisaziun da la purschida, da la garanzia
+da qualitad, da la collavuraziun, da la promoziun da la permeabilitad, dal barat d'infurmaziuns e dal marketing da
+furmaziun;
+
+b)
+
+la collavuraziun cun la confederaziun, cun las instituziuns da la furmaziun professiunala, cun organisaziuns
+chantunalas e regiunalas dal mund da lavur sco er cun las vischnancas, cun auters chantuns e cun l'exteriur;
+
+c)
+
+la promoziun da la collavuraziun tranter ils trais lieus d'emprender;
+
+d)
+
+la regulaziun da la cumpetenza per la furmaziun supplementara professiunala cun l'uffizi per la furmaziun mediasuperiura;
+
+e)
+
+la preparaziun da contracts da basa e da contracts annuals;
+
+f)
+
+la controlla, sche las instituziuns da la furmaziun professiunala observan las disposiziuns da la confederaziun e dal
+chantun;
+
+g)
+
+la controlla, sche las incaricas da prestaziun e sche las calculaziuns da las contribuziuns èn vegnidas ademplidas;
+
+h)
+
+la decisiun davart l'admissiun a proceduras da qualificaziun;
+
+i)
+
+la suttascripziun d'attestats e da diploms per furmaturas e per furmaturs da la professiun en la pratica professiunala,
+d'attestats federals da qualificaziun e d'attests professiunals.
+
+3 L'uffizi maina l'atelier d'emprendissadi per la creaziun da vestgadira.
+
+Art.
 
 5
 
-abolì tenor CR dals 27 d'october 1998
+4. uffizi per la furmaziun media-superiura
+
+En il sectur da las purschidas da furmaziun cuntinuanta ha l'uffizi per la furmaziun media-superiura en spezial las
+suandantas incumbensas:
+a)
+
+coordinar e diriger il champ da furmaziun terziar en dumondas da la legislaziun, da las incaricas da prestaziun, da
+la finanziaziun, da la planisaziun da la purschida, da la garanzia da qualitad, da la collavuraziun, da la promoziun
+da la permeabilitad, dal barat d'infurmaziuns e dal marketing da furmaziun;
+
+b)
+
+collavurar cun la confederaziun, cun las instituziuns da la furmaziun professiunala, cun organisaziuns chantunalas e
+regiunalas dal mund da lavur sco er cun chantuns interessads e cun l'exteriur en dumondas da la furmaziun
+professiunala superiura e da la scolaziun professiunala supplementara;
+
+c)
+
+promover la collavuraziun tranter las differentas partenarias e tranter ils differents partenaris;
+
+d)
+
+prender posiziun per mauns da la confederaziun davart dumondas da renconuscher curs da furmaziun e studis da
+diplom supplementar a scolas autas professiunalas;
+
+e)
+
+preparar ils contracts da basa ed ils contracts annuals da las instituziuns da la furmaziun supplementara
+professiunala, da las scolas professiunalas superiuras, da las scolas autas e dals instituts da perscrutaziun;
+
+f)
+
+controllar en collavuraziun cun las instanzas da la confederaziun, sche las premissas da renconuschientscha
+vegnan observadas da las scolas professiunalas superiuras;
+
+g)
+
+controllar, sche las incaricas da prestaziun e sche las calculaziuns da las contribuziuns èn vegnidas ademplidas tar
+las instituziuns da la furmaziun supplementara professiunala, tar las scolas professiunalas superiuras, tar las
+scolas autas e tar ils instituts da perscrutaziun;
+
+h)
+
+calcular las contribuziuns sin il stgalim secundar II en enclegientscha cun l'uffizi per la furmaziun professiunala.
+
+II.
+
+Furmaziun fundamentala professiunala
+
+Art.
 
 6
 
-versiun tenor CR dals 19 da december 2000
+Permissiun da scolaziun
+
+1 In manaschi d'emprendissadi che vul scolar per l'emprima giada emprendistas ed emprendists en ina professiun u che
+
+n'ha scolà pli naginas emprendistas e pli nagins emprendists dapi passa 5 onns suenter che l'ultima relaziun
+d'emprendissadi è vegnida terminada, sto dumandar ina permissiun da scolaziun tar l'uffizi per la furmaziun
+professiunala, avant che far il contract d'emprendissadi.
+2 L'uffizi examinescha las premissas persunalas e las premissas dal manaschi. Per far quests scleriments po el consultar
+
+expertas ed experts. Sia decisiun communitgescha el en scrit.
+
+Art.
 
 7
 
-versiun tenor CR dals 19 da december 2000
+Contract d'emprendissadi
+
+1 Contracts d'emprendissadi e contracts da praticum ston vegnir inoltrads en trais exemplars a l'uffizi per l'approvaziun, e
+
+quai avant ch'i vegnia cumenzà cun la scolaziun. Sche quests contracts vegnan midads, sto er quai vegnir approvà.
+2 En cas da relaziuns da scolaziun cun plirs lieus da scolaziun ston las cumpetenzas e las responsabladads vegnir
+
+regladas en il contract da scolaziun u en ina cunvegna supplementara.
+3 Il cumenzament da la furmaziun fundamentala professiunala sto vegnir fixà per regla sin il 1. d'avust.
+
+Art.
 
 8
 
-abolì tenor CR dals 27 d'october 1998
+Scolaziun e furmaziun supplementara da furmaturas e da furmaturs da la professiun
+
+1 L'uffizi procura per ina purschida correspundenta, per che las furmaturas ed ils furmaturs da la professiun cuntanschian
+
+la qualificaziun pedagogica ch'è giavischada en manaschis d'emprendissadi. En cas da basegn u sin dumonda da las
+organisaziuns dal mund da lavur vegnan organisads curs obligatorics u facultativs da furmaziun supplementara specifics
+per la professiun e dietas obligatoricas u facultativas per manaschis d'emprendissadi, en spezial, sch'i dat midadas tar
+las ordinaziuns da furmaziun e tar ils plans da furmaziun.
+2 Per instituziuns che porschan la furmaziun en la pratica professiunala per persunas cun basegns spezials en quai che
+
+concerna la furmaziun po l'uffizi organisar e realisar curs facultativs da furmaziun supplementara.
+Art.
 
 9
 
-versiun tenor CR dals 19 da december 2000
+Attribuziun da las emprendistas e dals emprendists a las scolas professiunalas spezialisadas
+
+1 Approvond il contract d'emprendissadi attribuescha l'uffizi las emprendistas ed ils emprendists a las scolas
+
+professiunalas spezialisadas en l'intschess dals manaschis d'emprendissadi. Sin dumonda da las emprendistas e dals
+emprendists pon ellas ed els – en enclegientscha cun il manaschi d'emprendissadi e suenter avar tadlà las scolas
+professiunalas spezialisadas pertutgadas – vegnir attribuids ad in'autra scola professiunala spezialisada.
+2 Per optimar la grondezza da las classas po l'uffizi – suenter avair tadlà las emprendistas ed ils emprendists, ils
+
+manaschis d'emprendissadi e las scolas professiunalas spezialisadas pertutgadas – attribuir las emprendistas ed ils
+emprendists ad in'autra classa.
+Art.
 
 10
 
-versiun tenor CR dals 19 da december 2000
+Promoziun da la sanadad
+
+Las scolas professiunalas spezialisadas integreschan en lur plans d'instrucziun finamiras da furmaziun davart il tema da
+la promoziun da la sanadad e da la prevenziun.
+Art.
 
 11
 
-abolì tenor CR dals 27 d'october 1998
+Scolas da maturitad professiunala
 
+1 La premissa per ch'ina scolaziun da maturitad professiunala possia vegnir renconuschida definitivamain dal chantun è
+
+sia renconuschientscha definitiva tras l'uffizi federal cumpetent. Cun introducir la procedura da renconuschientscha tras
+l'uffizi federal vala ina scolaziun da maturitad professiunala sco renconuschida provisoricamain dal chantun.
+2 Emprendistas ed emprendists che han absolvì cun success l'examen final survegnan l'attestat da maturitad
+
+professiunala, premess ch'ellas e ch'els hajan er absolvì cun success la procedura da qualificaziun per l'attestat federal
+da qualificaziun.
+3 Fin che la renconuschientscha definitiva d'ina scolaziun da maturitad professiunala tras l'uffizi federal è avant maun,
+
+consegnan las scolas da maturitad professiunala attestats provisorics ch'èn suttascrits da la scheffa u dal schef dal
+departament. Quests attestats ston vegnir barattads da la scola, uschespert che la renconuschientscha tras l'uffizi
+federal è avant maun.
+III.
+Art.
+
+Furmaziun professiunala superiura e furmaziun supplementara
 12
 
-versiun tenor CR dals 19 da december 2000
+Dumondas da renconuschientscha
 
+Dumondas per renconuscher – sin basa dal dretg da survegnir contribuziuns – las scolas professiunalas superiuras u las
+instituziuns che porschan la furmaziun supplementara professiunala sco part essenziala da lur activitad, ston vegnir
+inoltradas a l'uffizi per la furmaziun media-superiura.
+IV.
+Art.
+
+Scolas autas
 13
 
-versiun tenor CR dals 19 da december 2000
+Permissiun da manaschi e dumondas da renconuschientscha
+
+Dumondas per ina permissiun da manaschi u dumondas per renconuscher – sin basa dal dretg da survegnir
+contribuziuns – ina scola auta u ina instituziun cun caracter d'ina scola auta, ston vegnir inoltradas a l'uffizi per la
+furmaziun media-superiura.
+V.
+
+Disposiziuns finalas
+
+Art.
 
 14
 
-versiun tenor CR dals 19 da december 2000
+Aboliziun dal dretg vertent
+
+Ils relaschs qua sutvart vegnan abolids:
+1.
+
+ordinaziun davart la maturitad professiunala dals 27 da zercladur 1995 (DG 430.015) 3 ;
+
+2.
+
+ordinaziun davart la cumissiun chantunala per la furmaziun professiunala dals 15 da november 1982
+(DG 430.050) 4 ;
+
+3.
+
+ordinaziun davart l'organisaziun da la cussegliaziun professiunala dals 29 da november 1982 (DG 430.100) 5 ;
+
+4.
+
+reglament per ils examens finals d'emprendissadi per professiuns da mastergn e d'industria dals 3 da november
+1982 (DG 430.150) 6 ;
+
+5.
+
+conclus da la regenza concernent la contribuziun a participantas ed a participants da curs per patrunas e patruns
+d'emprendistas e d'emprendists dals 19 da december 1995 (DG 430.470) 7 ;
+
+6.
+
+conclus da la regenza concernent la contribuziun a participantas da curs per patrunas d'economia da chasa dals 19
+da december 1995 (DG 430.475) 8 .
+
+Art.
 
 15
 
-abolì tenor CR dals 19 da december 2000
+Entrada en vigur
 
-16
+Questa ordinaziun entra en vigur retroactivamain per il 1. da schaner 2008.
+annotaziun finala
+1
 
-versiun tenor CR dals 19 da december 2000
+DG 110.100
 
-17
+2
 
-abolì tenor CR dals 19 da december 2000
+DG 430.000
 
-18
+3
 
-versiun tenor CR dals 19 da december 2000
+CUL 1995, 3340; CUL 1998, 4201 e CUL 2004, 2778
 
-19
+4
 
-abolì tenor CR dals 27 d'october 1998
+CUL 1982, 1052 e CUL 2004, FUC 2244
 
-20
+5
 
-abolì tenor CR dals 27 d'october 1998
+CUL 1982, 1053; CUL 1990, 2266; CUL 1998, 4205; CUL 2000, 4871 e CUL 2004, FUC 4293
 
-21
+6
 
-abolì tenor CR dals 27 d'october 1998
+CUL 1982, 1043; CUL 1995, 3533; CUL 1998, 4209; CUL 2000, 4873 e CUL 2004, FUC 2779
 
-22
+7
 
-versiun tenor CR dals 19 da december 2000
+CUL 1982, 1061, CUL 1989, 2192 e CUL 1993, 2913
 
-23
+8
 
-abolì tenor CR dals 19 da december 2000
-
-24
-
-abolì tenor CR dals 27 d'october 1998
-
-25
-
-versiun tenor CR dals 27 d'october 1998
-
-26
-
-versiun tenor CR dals 27 d'october 1998
-
-27
-
-abolì tenor CR dals 27 d'october 1998
-
-28
-
-integraziun tenor CR dals 6 da december 2004; entra en vigur il 1. da schaner 2005
-
-29
-
-CUL 1962, 69
+CUL 1983, 1187 e CUL 1993, 2913
