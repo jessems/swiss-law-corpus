@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "76.1"
 title: "Gesetz über die Enteignung"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/23405/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/23406/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5324"
 format: "pdf"
 ---
@@ -37,9 +37,11 @@ im Falle einer Beschränkung des Eigentums, die einer Enteignung
 gleichkommt (materielle Enteignung).
 Art. 2
 II. Verfassungsrechtliche Erfordernisse
-1 Das Enteignungsrecht kann nur in den durch ein Gesetz bestimmten
+Das Enteignungsrecht kann nur in den durch ein Gesetz bestimmten
 Fällen öffentlichen Nutzens und soweit die Verwirklichung des Werkes
 einem öffentlichen Interesse entspricht geltend gemacht werden.
+
+1
 
 1
 
@@ -56,14 +58,13 @@ Art. 3
 
 III. Enteignungskommission
 1. Zusammensetzung
-1 Es wird eine Enteignungskommission (nachstehend: die Kommission)
-gebildet, die sich aus einem Präsidenten, zwei Vizepräsidenten und
-fünfzehn Beisitzern zusammensetzt, die vom Staatsrat und vom
-Verwaltungsgericht in gemeinsamer Sitzung auf fünf Jahre ernannt
-werden.
+1 Es wird eine Enteignungskommission (die Kommission) gebildet, die sich
+aus einem Präsidenten, zwei Vizepräsidenten und fünfzehn Beisitzern
+zusammensetzt. Die Wahl ihrer Mitglieder wird in einem Spezialgesetz
+geregelt.
 2 Die Kommission verfügt über zwei Sekretäre, die auf Vorschlag des
-Präsidenten und der Vizepräsidenten vom Staatsrat für die gleiche Periode
-ernannt werden.
+Präsidenten und der Vizepräsidenten für fünf Jahre vom Staatsrat ernannt
+werden.
 3 Der Präsident, die Vizepräsidenten und die Sekretäre müssen Juristen
 sein. Die Beisitzer müssen die für die Schätzung notwendigen
 Fachkenntnisse besitzen. Keiner der Vorgenannten darf der Verwaltung
@@ -74,28 +75,14 @@ zusammen.
 Art. 3a
 1bis. Unabhängigkeit und Aufsicht
 1 Die Kommission ist in der Ausübung ihrer Befugnisse unabhängig.
-2 Sie steht unter der Aufsicht des Verwaltungsgerichts. Sie legt ihm
-alljährlich einen Bericht über ihre Tätigkeit vor.
+2 Sie untersteht der Aufsicht des Justizrates und erstattet dieser Behörde
+jährlich Bericht gemäss der Spezialgesetzgebung.
 Art. 4
 
 2. Organisation und Tätigkeit
 a) Im Allgemeinen
-1 Folgende Bestimmungen des Gesetzes über die Organisation des
-Verwaltungsgerichts sind sinngemäss auf die Mitglieder und Sekretäre der
-Kommission anwendbar:
-a) Artikel 7 in Bezug auf die Wählbarkeitsvoraussetzungen der
-Mitglieder;
-b) Artikel 10 in Bezug auf den Eid und das feierliche Gelübde, die jedoch
-vor dem Staatsrat abzulegen sind;
-c) Artikel 11 Abs. 2 in Bezug auf die Altersgrenze;
-d) Artikel 14 Abs. 3 in Bezug auf die disziplinarische Verantwortlichkeit.
 
-2
-
-Enteignung – G
-
-76.1
-
+1…
 2
 
 Die Kommission verfügt für ihre Sitzungen über die den anderen
@@ -105,16 +92,26 @@ zur Verfügung stellen.
 3 Die Kosten der Kommission werden vom Staat getragen. Die Mitglieder
 und die Sekretäre erhalten Entschädigungen, die nach Artikel 149 Abs. 2
 festgesetzt werden.
+
+2
+
+Enteignung – G
+
+76.1
+
 Art. 5
 b) Kommissionsreglement
 1 Die Kommission kann über ihre interne Organisation und ihre
 Geschäftsführung ergänzende Bestimmungen erlassen.
-2 Diese Bestimmungen sind dem Verwaltungsgericht zur Genehmigung zu
+2 Diese Bestimmungen sind dem Kantonsgericht zur Genehmigung zu
 unterbreiten und in der für allgemein verbindliche Erlasse
 vorgeschriebenen Form zu veröffentlichen.
 Art. 6
+
 3. Zuständigkeit
+
 1 Die Kommission entscheidet über alle Schätzungsfragen, die durch das
+
 vorliegende Gesetz nicht in die Kompetenz einer anderen Behörde gelegt
 werden, sowie über Entschädigungsbegehren wegen materieller
 Enteignung.
@@ -127,13 +124,6 @@ Art. 7
 4. Aufgaben des Präsidenten
 Der Präsident der Kommission leitet das Enteignungsverfahren und übt die
 übrigen Kompetenzen aus, die ihm das vorliegende Gesetz überträgt.
-
-3
-
-Enteignung – G
-
-76.1
-
 ZWEITER TEIL
 Formelle Enteignung
 ERSTER TITEL
@@ -148,6 +138,13 @@ I. Enteignungsberechtigte
 vorliegenden Gesetzes zur Enteignung berechtigt.
 2 Andere Personen des öffentlichen Rechtes sind dazu berechtigt, soweit
 ein Gesetz dies vorsieht.
+
+3
+
+76.1
+
+Enteignung – G
+
 Art. 9
 2. Übertragene Berechtigung
 1 Die im Artikel 8 Abs. 1 genannten Gemeinwesen, die einen Dritten mit
@@ -171,12 +168,6 @@ nur zu sehr erschwerenden Bedingungen erhältlich sind;
 d) Grundstücke, die für die Vorkehren benötigt werden, die zum Ersatz
 enteigneter Rechte oder zur Wahrung der öffentlichen Interessen
 erforderlich sind (Art. 14 bis 16).
-4
-
-Enteignung – G
-
-76.1
-
 Art. 11
 
 III. Gegenstand
@@ -192,10 +183,29 @@ Rechte an Grundstücken, die einem öffentlichen Zweck dienen, enteignet
 werden.
 Art. 12
 2. Vorübergehende Enteignung
-1
-Die vorübergehende Enteignung ist auf fünf Jahre ab der
+Die vorübergehende Enteignung ist
 Besitzergreifung beschränkt.
+
+1
+
+auf
+
+fünf
+
+Jahre
+
+ab
+
+der
+
+4
+
+Enteignung – G
+
+76.1
+
 2 Sie endigt von Rechts wegen drei Monate nach Vollendung des Werkes,
+
 ausser wenn sie im Hinblick auf eine künftige Erweiterung desselben
 ausgesprochen wurde.
 3 Anderslautende gesetzliche oder vertragliche Bestimmungen bleiben
@@ -220,12 +230,6 @@ IV. Beschränkung
 Werden Sachen, die einem öffentlichen Zweck dienen, durch die
 Ausführung oder den Betrieb des Unternehmens des Enteigners in
 Mitleidenschaft gezogen, so hat er alle Vorkehren zu treffen, um deren
-5
-
-Enteignung – G
-
-76.1
-
 Fortbenützung sicherzustellen, soweit dies durch das öffentliche Interesse
 gefordert wird.
 Art. 15
@@ -241,6 +245,13 @@ Rechte an Brunnen, Quellen und anderen Wasserläufen, die für ein
 Grundstück, eine Wasserversorgung oder eine dem allgemeinen Wohl
 dienende wasserbauliche Anlage unentbehrlich sind, können nur enteignet
 werden, wenn der Enteigner genügend Ersatz an Wasser leistet.
+
+5
+
+Enteignung – G
+
+76.1
+
 Art. 17
 
 V. Ausdehnung
@@ -261,22 +272,17 @@ Enteigneten seinen Hauptwert, so kann er die endgültige Enteignung
 verlangen.
 Art. 18
 2. Begehren
-1 Der Enteignete hat sein Begehren in der Form einer Forderung
+Der Enteignete hat sein Begehren in der Form einer Forderung
 einzureichen (Art. 49 und 50).
 2 Das Begehren des Enteigners um Vornahme einer doppelten Schätzung
 (Art. 75 Abs. 2) ist bis zum Abschluss der Verhandlungen der Kommission
 oder, falls es wegen unverschuldeter Hindernisse nicht früher möglich war,
 spätestens in der Beschwerdeschrift anzubringen.
-
-6
-
-Enteignung – G
-
-76.1
+1
 
 Art. 19
 3. Verzicht
-1 Auf die Ausdehnung der Enteignung kann innert 30 Tagen nach
+Auf die Ausdehnung der Enteignung kann innert 30 Tagen nach
 rechtskräftiger Festsetzung der Entschädigung verzichtet werden.
 2 Die Verzichterklärung ist der anderen Partei durch eingeschriebenen
 Brief, mit Doppel an den Präsidenten der zuletzt angerufenen
@@ -286,13 +292,26 @@ gegebenenfalls
 dem
 zuständigen
 Grundbuchverwalter zuzustellen.
+1
+
 Art. 20
+
 VI. Verzicht auf die Enteignung
+
 1 Innert 30 Tagen nach der definitiven Festsetzung der Entschädigung oder
+
 nach der Festsetzung einer vorläufigen Zahlung (Art. 64) kann der
 Enteigner, sofern er den Gegenstand der Enteignung noch nicht in Besitz
 genommen hat, auf die Enteignung verzichten.
+
+6
+
+Enteignung – G
+
+76.1
+
 2 Die Verzichterklärung hat in der in Artikel 19 Abs. 2 vorgesehenen Form
+
 zu erfolgen und muss die Bestimmungen des nachfolgenden Absatzes 3
 anführen.
 3 Der Enteigner haftet für den aus seinem Verzicht entstandenen Schaden;
@@ -316,15 +335,7 @@ treten, insbesondere dann, wenn infolge der Enteignung ein
 landwirtschaftliches oder industrielles Gewerbe nicht mehr fortgeführt
 werden kann, ferner bei Enteignung von Wasserrechten oder bei Störung
 von Wegverbindungen oder Leitungen.
-
-7
-
-Enteignung – G
-
-76.1
-
 2 Auferlegt werden darf eine Sachleistung nur, wenn die Interessen des
-
 Enteigneten ausreichend gewahrt bleiben und die betreffende Leistung
 vom Enteigner vernünftigerweise verlangt werden kann.
 3 Besteht die Sachleistung in der Zuweisung eines Ersatzgrundstückes, so
@@ -338,6 +349,13 @@ II. Bestandteile der Entschädigung
 decken, der dem Enteigneten aus der Entziehung oder Beschränkung seiner
 Rechte erwächst. Demnach sind zu vergüten:
 a) der Verkehrswert des enteigneten Rechtes;
+
+7
+
+Enteignung – G
+
+76.1
+
 b) wenn von einem Grundstück oder von mehreren wirtschaftlich
 zusammenhängenden Grundstücken nur ein Teil enteignet wird, auch
 der Betrag, um den der Verkehrswert des verbleibenden Teils sich
@@ -365,16 +383,9 @@ erlauben würde.
 befreit wird, ist deren Wert abzuziehen.
 4 Ausser Betracht fallen die durch das Unternehmen des Enteigners
 entstehenden Werterhöhungen oder Wertverminderungen.
-
-8
-
-Enteignung – G
-
-76.1
-
 Art. 25
 b) Belastungen
-1 Bei der Schätzung des Verkehrswertes von Grundstücken sind die
+Bei der Schätzung des Verkehrswertes von Grundstücken sind die
 Dienstbarkeiten, mit Ausnahme der Nutzniessung, und die im Grundbuch
 vorgemerkten Miet- und Pachtrechte mit in Anschlag zu bringen.
 2 Sind andere persönliche Rechte im Grundbuch vorgemerkt, so ist der
@@ -392,6 +403,14 @@ den
 Schätzungsverhandlungen verlangen, dass bei der Ermittlung des
 Verkehrswertes die ohne ihre Zustimmung eingetragenen oder
 vorgemerkten Rechte nicht berücksichtigt werden.
+1
+
+8
+
+Enteignung – G
+
+76.1
+
 Art. 26
 3. Teilenteignung
 1 Der Enteigner hat den Schaden zu ersetzen, der aus dem Entzug
@@ -414,11 +433,26 @@ im Range vorgehenden Grundpfand- und Grundlastberechtigten zu decken
 2 Mieter und Pächter können, auch wenn ihre Rechte im Grundbuch nicht
 vorgemerkt sind, Ersatz des Schadens verlangen, der ihnen aus der
 vorzeitigen Auflösung der Miet- und Pachtverträge entsteht.
-
 Art. 28
+
 2. Grundpfandrechte, Grundlasten und Nutzniessungen
+
 1 Den Grundpfand-, Grundlast- und Nutzniessungsberechtigten haftet an
+
 Stelle der enteigneten Sache die dafür geleistete Entschädigung.
+Sie haben das Recht zur selbständigen Antragstellung, soweit eine
+Benachteiligung ihrer Rechte in Frage kommen kann.
+3 Die Nutzniessungsberechtigten können ausserdem selbständig Ersatz für
+den Schaden verlangen, der ihnen aus dem Entzug des
+Nutzniessungsgegenstandes erwächst.
+2
+
+Art. 29
+IV. Ausschluss der Entschädigung
+Soweit Ansprüche durch widerrechtliche oder missbräuchliche
+Handlungen begründet wurden, ist kein Ersatz zu leisten. Dasselbe gilt für
+Handlungen, die im Hinblick auf eine mögliche Enteignung ausgeführt
+wurden und offensichtlich dazu dienten, den Schaden zu vergrössern.
 
 9
 
@@ -426,19 +460,6 @@ Enteignung – G
 
 76.1
 
-2
-
-Sie haben das Recht zur selbständigen Antragstellung, soweit eine
-Benachteiligung ihrer Rechte in Frage kommen kann.
-3 Die Nutzniessungsberechtigten können ausserdem selbständig Ersatz für
-den Schaden verlangen, der ihnen aus dem Entzug des
-Nutzniessungsgegenstandes erwächst.
-Art. 29
-IV. Ausschluss der Entschädigung
-Soweit Ansprüche durch widerrechtliche oder missbräuchliche
-Handlungen begründet wurden, ist kein Ersatz zu leisten. Dasselbe gilt für
-Handlungen, die im Hinblick auf eine mögliche Enteignung ausgeführt
-wurden und offensichtlich dazu dienten, den Schaden zu vergrössern.
 Art. 30
 V. Eigentum und Unterhalt der Anlagen
 1 Wenn nicht anderes vereinbart wurde, untersteht das Eigentum und der
@@ -458,25 +479,31 @@ I. KAPITEL
 Ausübung des Enteignungsrechtes
 Art. 31
 I. Ursprüngliches Enteignungsrecht
-1 Bestehen keine besonderen Bestimmungen, so übt der Enteigner sein
+Bestehen keine besonderen Bestimmungen, so übt der Enteigner sein
 Recht aufgrund eines Entscheides seines Exekutivorganes aus.
 2 Gemeinden und Gemeindeverbände bedürfen zur Vornahme einer
 Enteignung auf dem Gebiet einer Drittgemeinde der Bewilligung des
 Staatsrates. Vorbehalten bleibt das im Gesetz über die Gemeinden
 geregelte Verfahren bei Änderungen von Gemeindegrenzen.
+1
+
+Art. 32
+
+II. Übertragenes Enteignungsrecht
+
+1 Derjenige, dem das Enteignungsrecht übertragen wurde, kann dieses nur
+
+für den Zweck, im Umfang und für die Dauer ausüben, die im
+Übertragungsakt festgelegt sind.
+2 Das übertragende Gemeinwesen wacht über den rechtmässigen Gebrauch
+des übertragenen Rechtes.
+
 10
 
 Enteignung – G
 
 76.1
 
-Art. 32
-II. Übertragenes Enteignungsrecht
-1 Derjenige, dem das Enteignungsrecht übertragen wurde, kann dieses nur
-für den Zweck, im Umfang und für die Dauer ausüben, die im
-Übertragungsakt festgelegt sind.
-2 Das übertragende Gemeinwesen wacht über den rechtmässigen Gebrauch
-des übertragenen Rechtes.
 II. KAPITEL
 Vorbereitende Handlungen
 Art. 33
@@ -501,13 +528,6 @@ betreffenden Grundstück vorgenommenen Handlungen Schadenersatz,
 insbesondere die Wiederherstellung des ursprünglichen Zustandes,
 verlangen.
 2 Der Präsident der Kommission entscheidet darüber.
-
-11
-
-Enteignung – G
-
-76.1
-
 III. KAPITEL
 Eröffnung des Verfahrens
 Art. 35
@@ -520,6 +540,13 @@ Interessen vorgesehenen Vorkehrungen ersichtlich sind;
 b) einen Enteignungsplan, in dem die zu enteignenden Grundstücke mit
 Angabe ihrer Eigentümer und des zu enteignenden Flächenmasses
 verzeichnet sind;
+
+11
+
+Enteignung – G
+
+76.1
+
 c) eine Grunderwerbstabelle, in der die Rechte an den zu enteignenden
 Grundstücken, die aus dem Grundbuchamt oder dem Kataster
 ersichtlich sind, und das verlangte Ausmass der Enteignung angegeben
@@ -530,8 +557,11 @@ genügen der Enteignungsplan und die Grunderwerbstabelle.
 Grunderwerbstabelle anzugeben, für welche Zeitdauer die Rechte
 beansprucht werden.
 Art. 36
+
 II. Aussteckung und Profile
+
 1 Vor der öffentlichen Auflage der Pläne sind die durch das zu erstellende
+
 Werk bedingten Veränderungen im Gelände durch Aussteckungen zu
 markieren.
 2 Überdies sind, wenn die Einwirkungen des Werkes auf die nicht
@@ -541,23 +571,18 @@ können, Profile aufzustellen.
 3 Im abgekürzten Verfahren (Art. 41) und im besonderen Verfahren
 (Art. 51) sind Aussteckungen und Profile nur obligatorisch, wenn sie vom
 Präsidenten der Kommission angeordnet werden.
+
 Art. 37
 III. Prüfung durch den Präsidenten
-1 Die Pläne und Tabellen sind dem Präsidenten der Kommission
+Die Pläne und Tabellen sind dem Präsidenten der Kommission
 einzureichen. Er prüft, ob sie den Vorschriften der Artikel 35 und 36
 entsprechen, und ordnet nötigenfalls die erforderlichen Vorkehrungen an.
-
-12
-
-Enteignung – G
-
-76.1
-
 2 Hat der Präsident der Kommission festgestellt, dass die obenerwähnten
-
 Vorschriften eingehalten wurden, so leitet er die Pläne und Tabellen an die
 betroffenen Gemeinden weiter. Er erteilt gegebenenfalls die Bewilligung
 zur Durchführung des abgekürzten Verfahrens.
+1
+
 Art. 38
 
 IV. Anzeigen
@@ -568,15 +593,26 @@ Gemeindeschreiberei zur Einsicht aufliegen und dass innert dieser Frist die
 Einsprachen (Art. 48) und Forderungen (Art. 49 und 50) schriftlich und
 mit Begründung bei ihr einzureichen sind, ansonsten tritt die Verwirkung
 ein.
+
+12
+
+Enteignung – G
+
+76.1
+
 2 In der öffentlichen Bekanntmachung ist auf die Vorschriften der Artikel
+
 40, 45 bis 47 und 52 bis 55 ausdrücklich aufmerksam zu machen.
 3
 Im besonderen Verfahren (Art. 51) enthält die öffentliche
 Bekanntmachung den Hinweis, dass keine Einsprachen gemacht werden
 können.
 Art. 39
+
 2. Persönliche
+
 1 Der Enteigner hat jeder ihm bekannten, von der Enteignung betroffenen
+
 Person gleichzeitig mit der öffentlichen Bekanntmachung eine persönliche
 Anzeige zuzustellen.
 2 Diese Anzeige soll enthalten:
@@ -594,15 +630,7 @@ g) die Aufforderung zur Benachrichtigung der Mieter und Pächter
 h) die Bestimmungen über den Enteignungsbann (Art. 45 bis 47);
 i) gegebenenfalls den Vorbehalt, die Einigungsverhandlung nur auf dem
 Wege der öffentlichen Bekanntmachung einzuberufen (Art. 57 Abs. 2).
-13
-
-Enteignung – G
-
-76.1
-
-3
-
-Erhält der Betroffene die persönliche Anzeige nach der öffentlichen
+3 Erhält der Betroffene die persönliche Anzeige nach der öffentlichen
 Bekanntmachung, so läuft für ihn die Eingabefrist vom Empfang der
 persönlichen Anzeige an.
 Art. 40
@@ -613,6 +641,13 @@ Verpächter davon ihren Mietern und Pächtern sofort nach Empfang der
 Anzeige Mitteilung zu machen. Sie sind persönlich dafür verantwortlich,
 dass die Mieter und Pächter über die Eröffnung des Verfahrens und über
 die Eingabefrist ihrer Forderungen unterrichtet werden (Art. 50).
+
+13
+
+Enteignung – G
+
+76.1
+
 Art. 41
 V. Abgekürztes Verfahren
 1 Sofern die von der Enteignung Betroffenen genau bestimmt werden
@@ -641,13 +676,6 @@ rechtsgenügender Weise eröffnet worden ist, kann eine nachträgliche
 Eröffnung eines solchen Verfahrens verlangen.
 2 Dieses Recht verjährt fünf Jahre nach dem Zeitpunkt, zu welchem die
 Beeinträchtigung objektiv festgestellt werden kann.
-
-14
-
-Enteignung – G
-
-76.1
-
 Art. 43
 
 2. Gesuch
@@ -659,6 +687,13 @@ sowie die Bezeichnung der als Enteigner betrachteten Person zu enthalten.
 2 Sofern das Gesuch nicht offensichtlich unbegründet ist, macht der
 Präsident der Kommission der betroffenen Person davon Mitteilung und
 fordert sie auf, gemäss Artikel 44 vorzugehen.
+
+14
+
+Enteignung – G
+
+76.1
+
 Art. 44
 b) Folgen
 1 Der Betroffene hat innert drei Monaten seit der Mitteilung des Gesuches
@@ -683,7 +718,7 @@ Enteignung erschwerenden rechtlichen oder tatsächlichen Verfügungen
 mehr treffen.
 Art. 46
 2. Anmerkung
-1 Der Enteigner kann gegen Vorweisung einer Bescheinigung des
+Der Enteigner kann gegen Vorweisung einer Bescheinigung des
 Gemeinderates
 über
 die
@@ -692,18 +727,14 @@ im
 Grundbuch
 eine
 Verfügungsbeschränkung anmerken lassen.
-2 Im abgekürzten Verfahren genügt der Ausweis über die Benachrichtigung
-des Enteigneten.
-
-15
-
-Enteignung – G
-
-76.1
+2
+Im abgekürzten Verfahren genügt der Ausweis über die
+Benachrichtigung des Enteigneten.
+1
 
 Art. 47
 3. Schadenersatzpflicht
-1 Der Enteigner hat für den aus dem Enteignungsbann entstehenden
+Der Enteigner hat für den aus dem Enteignungsbann entstehenden
 Schaden vollen Ersatz zu leisten.
 2 Die Kommission setzt Bestand und Höhe dieses Schadens gleichzeitig
 mit den anderen Bestandteilen der Enteignungsentschädigung fest.
@@ -712,6 +743,14 @@ vergangen, ohne dass es zu einer Einigung oder zu einer Verhandlung über
 die Festsetzung der anderen Bestandteile der Entschädigung gekommen ist,
 so kann der Enteignete eine vorgängige und unabhängige Festsetzung des
 Schadens verlangen.
+1
+
+15
+
+Enteignung – G
+
+76.1
+
 IV. KAPITEL
 Eingaben
 Art. 48
@@ -735,10 +774,23 @@ in Geld beansprucht wird und, in letzterem Fall, welcher Betrag
 verlangt wird;
 b) die Begehren um Ausdehnung der Enteignung.
 Art. 50
+
 b) anderer Berechtigter
+
 1 Mieter und Pächter sowie Dienstbarkeitsberechtigte und Gläubiger aus
+
 vorgemerkten persönlichen Rechten (Art. 27 und 28 Abs. 3) sind ebenfalls
 zur Anmeldung ihrer Forderungen verpflichtet.
+2
+Grundpfandrechte und Grundlasten sind nicht anzumelden,
+Nutzniessungsrechte nur soweit behauptet wird, aus dem Entzug des
+Nutzniessungsgegenstandes entstehe Schaden (Art. 28 Abs. 3).
+Art. 51
+3. Besonderes Verfahren
+Wurde in Anwendung der Spezialgesetzgebung der Ausführungsplan eines
+Werkes im Anschluss an ein öffentliches Auflage- und
+Einspracheverfahren endgültig genehmigt, so können nur noch
+Forderungen eingegeben werden.
 
 16
 
@@ -746,18 +798,6 @@ Enteignung – G
 
 76.1
 
-2
-
-Grundpfandrechte und Grundlasten sind nicht anzumelden,
-Nutzniessungsrechte nur soweit behauptet wird, aus dem Entzug des
-Nutzniessungsgegenstandes entstehe Schaden (Art. 28 Abs. 3).
-Art. 51
-3. Besonderes Verfahren
-Wurde in Anwendung der Spezialgesetzgebung der Ausführungsplan eines
-Werkes im Anschluss an
-ein öffentliches Auflage- und
-Einspracheverfahren endgültig genehmigt, so können nur noch
-Forderungen eingegeben werden.
 Art. 52
 
 II. Nachträgliche Eingaben
@@ -776,10 +816,9 @@ Konnte der Enteignete ein Begehren, das sich auf die Artikel 14 bis 16
 stützt, wegen unverschuldeter Hindernisse innert der Eingabefrist nicht
 geltend machen, so kann er dies noch bis zum Schlusse der
 Einigungsverhandlung tun.
-
 Art. 54
 2. Forderungen
-1 Forderungen können auch nach Ablauf der Eingabefrist und nach
+Forderungen können auch nach Ablauf der Eingabefrist und nach
 Durchführung des Schätzungsverfahrens noch geltend gemacht werden,
 wenn:
 a) einem Berechtigten die Geltendmachung seiner Ansprüche wegen
@@ -790,13 +829,6 @@ Grunderwerbstabelle oder der persönlichen Anzeige ein Recht in
 Anspruch genommen oder geschmälert wird;
 c) eine im Zeitpunkt der Planauflage oder der persönlichen Anzeige nicht
 oder nicht nach ihrem Umfang vorherzusehende Schädigung des
-
-17
-
-Enteignung – G
-
-76.1
-
 Enteigneten sich erst beim Bau oder nach Erstellung des Werkes oder
 als Folge seines Gebrauchs einstellt.
 2 Die nachträglichen Forderungen gelten als verwirkt, wenn sie nicht
@@ -806,12 +838,23 @@ a) der hindernde Grund weggefallen ist oder der Betroffene vom Bestand
 seines Rechtes Kenntnis erlangt hat (Abs. 1 Bst. a);
 b) der Betroffene von dem Begehren des Enteigners oder von der
 Beeinträchtigung seines Rechtes Kenntnis erlangt hat (Abs. 1 Bst. b);
+1
+
+17
+
+Enteignung – G
+
+76.1
+
 c) der Betroffene vom erlittenen Schaden Kenntnis erlangt hat (Abs. 1
 Bst. c).
 3 Der Artikel 76 Abs. 2 bleibt vorbehalten.
 Art. 55
+
 3. Verfahren
+
 1 Die nachträglichen Eingaben sind dem Präsidenten der Kommission zu
+
 übergeben. Ihr Urheber hat darzulegen, dass die gesetzlichen
 Voraussetzungen erfüllt sind.
 2 Der Präsident entscheidet über die Zulässigkeit der nachträglichen
@@ -834,6 +877,20 @@ die in der Regel an Ort und Stelle stattfinden soll.
 3 Zu dieser Verhandlung lädt der Präsident den Enteigner, die Enteigneten,
 die anderen Urheber von Eingaben sowie die Grundpfand-, Grundlast- und
 Nutzniessungsberechtigten ein.
+Art. 57
+
+2. Form
+
+1 Die Vorladung geschieht durch Bekanntmachung und verweist auf die in
+
+Artikel 60 Abs. 2 vorgesehenen Säumnisfolgen.
+
+2 Der Enteigner, die Enteigneten und die anderen Urheber von Eingaben
+
+werden zudem durch eine persönliche Anzeige benachrichtigt; sind sie
+jedoch sehr zahlreich, so kann von einer persönlichen Anzeige abgesehen
+werden, wenn die in Artikel 39 vorgeschriebene Anzeige diese
+Möglichkeit vorbehalten hat.
 
 18
 
@@ -841,31 +898,29 @@ Enteignung – G
 
 76.1
 
-Art. 57
-2. Form
-1 Die Vorladung geschieht durch Bekanntmachung und verweist auf die in
-Artikel 60 Abs. 2 vorgesehenen Säumnisfolgen.
-2 Der Enteigner, die Enteigneten und die anderen Urheber von Eingaben
-werden zudem durch eine persönliche Anzeige benachrichtigt; sind sie
-jedoch sehr zahlreich, so kann von einer persönlichen Anzeige abgesehen
-werden, wenn die in Artikel 39 vorgeschriebene Anzeige diese
-Möglichkeit vorbehalten hat.
 3 Im abgekürzten Verfahren (Art. 41) oder bei nachträglichen Forderungen
+
 (Art. 54) genügen persönliche Anzeigen; die Grundpfand-, Grundlast- und
 Nutzniessungsberechtigten sind alsdann durch eine persönliche Anzeige
 auf die Säumnisfolgen des Artikels 60 Abs. 2 aufmerksam zu machen.
+
 Art. 58
 II. Befugnisse des Präsidenten
-1 Der Präsident der Kommission versucht eine Verständigung der
+Der Präsident der Kommission versucht eine Verständigung der
 Vorgeladenen über die Einsprachen und Forderungen herbeizuführen.
 2 Er kann alle zu diesem Zweck notwendigen Massnahmen anordnen. Er
 kann insbesondere die Einigungsverhandlung verschieben oder eine neue
 ansetzen, nötigenfalls schon vor der Verhandlung Beweise erheben lassen,
 das Verfahren ganz oder teilweise aussetzen oder eine neue Auflage der
 Pläne und der Grunderwerbstabelle anordnen.
+1
+
 Art. 59
+
 III. Protokoll
+
 1 Über die Verhandlungen wird ein Protokoll geführt, das enthalten muss:
+
 a) die Namen der erschienenen Beteiligten;
 b) die Vereinbarungen und Erklärungen über Anerkennung, Verzicht und
 Vorbehalt von Rechten, unterzeichnet von ihren Urhebern und all
@@ -880,23 +935,26 @@ IV. Einigung über die Forderungen
 einigen können, kommt dem Verhandlungsprotokoll die Wirkung eines
 rechtskräftigen Urteils der Kommission zu.
 2 Führt die Einigung zu einem Verlust für die Grundpfand-, Grundlastoder Nutzniessungsberechtigten, so ist die Vereinbarung ihnen gegenüber
+nur wirksam, wenn sie sich ihr angeschlossen oder der ordnungsgemässen
+Vorladung zur Verhandlung nicht Folge geleistet haben.
+Art. 61
 
+2. ausserhalb der Verhandlung
+
+1 Einer nach Eröffnung des Enteignungsverfahrens, aber ausserhalb der
+
+Einigungsverhandlung zustande gekommenen Einigung über die
+Forderungen kommt die Wirkung eines rechtskräftigen Urteils der
+Kommission zu, wenn sie schriftlich abgefasst und vom Präsidenten der
+Kommission genehmigt wurde.
 19
 
 Enteignung – G
 
 76.1
 
-nur wirksam, wenn sie sich ihr angeschlossen oder der ordnungsgemässen
-Vorladung zur Verhandlung nicht Folge geleistet haben.
-Art. 61
-2. ausserhalb der Verhandlung
-1 Einer nach Eröffnung des Enteignungsverfahrens, aber ausserhalb der
-Einigungsverhandlung zustande gekommenen Einigung über die
-Forderungen kommt die Wirkung eines rechtskräftigen Urteils der
-Kommission zu, wenn sie schriftlich abgefasst und vom Präsidenten der
-Kommission genehmigt wurde.
 2 Die Einigung ist für die dadurch zu Verlust kommenden Grundpfand-,
+
 Grundlast- und Nutzniessungsberechtigten nur verbindlich, wenn ihnen der
 Abschluss der Vereinbarung durch Anzeige des Präsidenten der
 Kommission persönlich zur Kenntnis gebracht worden ist und sie nicht
@@ -905,8 +963,11 @@ verlangt haben.
 VI. KAPITEL
 Entscheid über die Einsprachen
 Art. 62
+
 I. Weiterleitung der Einsprachen
+
 1 Der Präsident der Kommission leitet die streitig gebliebenen Einsprachen
+
 an die für die Raumplanung zuständige Direktion 1) (die Direktion) weiter.
 2 Im besonderen Verfahren (Art. 51) ist jedoch der Kommissionspräsident
 zur Unzulässigerklärung der Einsprachen zuständig.
@@ -916,10 +977,22 @@ Art. 63
 II. Entscheid und Beschwerde
 1 Die Direktion entscheidet über die Einsprachen; sie prüft insbesondere in
 jedem Fall, ob die Anforderungen von Artikel 2 Abs. 1 erfüllt sind.
-2 Der Entscheid der Direktion kann beim Verwaltungsgericht mit
-Beschwerde angefochten werden.
+2 Der Entscheid der Direktion kann beim Kantonsgericht mit Beschwerde
+angefochten werden.
 3 Der rechtskräftige Entscheid wird zusammen mit den Akten der
 Kommission übermittelt.
+VII. KAPITEL
+Vorzeitiger Erwerb und vorzeitige Besitzeinweisung
+Art. 64
+
+I. Erwerb
+
+1 Nach Erledigung der Einsprachen kann der Enteignete verlangen, dass
+
+der Enteigner den Gegenstand der Enteignung gegen provisorische
+Zahlung seines wahrscheinlichen Verkehrswertes erwirbt.
+2 Die Kommission entscheidet innert kurzer Frist; ihr Entscheid ist
+endgültig.
 
 20
 
@@ -927,15 +1000,6 @@ Enteignung – G
 
 76.1
 
-VII. KAPITEL
-Vorzeitiger Erwerb und vorzeitige Besitzeinweisung
-Art. 64
-I. Erwerb
-1 Nach Erledigung der Einsprachen kann der Enteignete verlangen, dass
-der Enteigner den Gegenstand der Enteignung gegen provisorische
-Zahlung seines wahrscheinlichen Verkehrswertes erwirbt.
-2 Die Kommission entscheidet innert kurzer Frist; ihr Entscheid ist
-endgültig.
 Art. 65
 
 II. Besitzeinweisung
@@ -957,13 +1021,22 @@ c) sofern die Schätzung möglich bleibt.
 2 Der Entscheid kann mit Auflagen verbunden werden.
 Art. 67
 b) Verfahren
-1 Über das Gesuch des Enteigners entscheidet der Präsident der
+Über das Gesuch des Enteigners entscheidet der Präsident der
 Kommission.
 2 Der Präsident hört den Enteigneten an und lässt nötigenfalls weitere
 Beweise erheben. Er ordnet die zur Ermöglichung der Schätzung
 geeigneten Sicherungsvorkehrungen an.
 3 Der Entscheid weist auf das Recht hin, eine nachträgliche Forderung für
 aus vorzeitiger Besitzeinweisung entstandenen Schaden anzubringen.
+1
+
+Art. 68
+3. Abschlagszahlungen und Sicherstellung
+Der Enteignete kann vom Enteigner Abschlagszahlungen und, unter
+Vorbehalt des Artikels 126, Sicherstellung verlangen.
+2 Die Kommission entscheidet über die Begehren; ihr Entscheid ist
+endgültig.
+1
 
 21
 
@@ -971,12 +1044,6 @@ Enteignung – G
 
 76.1
 
-Art. 68
-3. Abschlagszahlungen und Sicherstellung
-1 Der Enteignete kann vom Enteigner Abschlagszahlungen und, unter
-Vorbehalt des Artikels 126, Sicherstellung verlangen.
-2 Die Kommission entscheidet über die Begehren; ihr Entscheid ist
-endgültig.
 VIII. KAPITEL
 Schätzung
 Art. 69
@@ -1005,40 +1072,48 @@ Festsetzung der Entschädigung ein nachweisliches Interesse haben, auch
 Anträge stellen (Art. 25 Abs. 3 und 28 Abs. 2).
 Art. 71
 2. Schriftenwechsel
-1 Der Präsident der Kommission kann vor oder nach der Verhandlung
+Der Präsident der Kommission kann vor oder nach der Verhandlung
 einen Schriftenwechsel anordnen, bei dem die Beweismittel anzugeben
 sind.
 2 Je nach Schwierigkeit des Falles kann er einen weiteren Schriftenwechsel
 anordnen.
+1
+
+Art. 72
+
+3. Feststellung der Tatsachen
+
+1 Die Kommission stellt von Amtes wegen alle für die Festsetzung der
+
+Entschädigung erheblichen Tatsachen fest.
+2 Die Kommission schreitet zur Einvernahme der Erscheinenden und
+nimmt in der Regel einen Augenschein vor; sie kann ausserdem dem
+Enteigner und den Entschädigungsberechtigten Beweise auferlegen,
 22
 
 Enteignung – G
 
 76.1
 
-Art. 72
-3. Feststellung der Tatsachen
-1 Die Kommission stellt von Amtes wegen alle für die Festsetzung der
-Entschädigung erheblichen Tatsachen fest.
-2 Die Kommission schreitet zur Einvernahme der Erscheinenden und
-nimmt in der Regel einen Augenschein vor; sie kann ausserdem dem
-Enteigner und den Entschädigungsberechtigten Beweise auferlegen,
 Sachverständige beiziehen, in die öffentlichen Bücher Einsicht nehmen
 und Zeugen anhören.
 3 Der Präsident der Kommission ordnet die nötigen Beweiserhebungen
 soweit möglich schon vor der Schätzungsverhandlung an.
 Art. 73
 4. Protokoll
-1
 Der Sekretär führt ein unmittelbar während der
 niederzuschreibendes Verhandlungsprotokoll.
 2 Artikel 13 der Zivilprozessordnung ist sinngemäss anwendbar.
+1
+
+Art. 74
 
 Sitzung
 
-Art. 74
 5. Bestrittene Rechte
+
 1 Bestreitet der Enteigner den Bestand oder den Umfang eines Rechtes, auf
+
 das sich eine Forderung stützt, oder bestreitet er, dass ein solches Recht
 demjenigen zusteht, der es geltend macht, so setzt ihm der Präsident der
 Kommission eine Frist zur Klageerhebung beim ordentlichen Zivilrichter
@@ -1052,25 +1127,34 @@ Vorschriften der Zivilprozessordnung.
 unterbrochen oder ob eine vorläufige Schätzung des bestrittenen Rechtes
 vorgenommen werden soll.
 Art. 75
+
 6. Doppelte Schätzung
+
 1 Wenn ein Gesuch gemäss Artikel 25 Abs. 3 gestellt wurde, so schätzt die
+
 Kommission das Grundstück ein erstes Mal unter Berücksichtigung der
 den Rechten der Gesuchsteller nachgehenden Rechte und ein zweites Mal
 ohne Berücksichtigung dieser Rechte.
 2 Liegt ein Begehren um Ausdehnung der Enteignung vor, so setzt die
 Kommission sowohl die bei Teilenteignung als auch die bei Enteignung
 des Ganzen zu bezahlende Entschädigung fest.
+Art. 76
+
+III. Entscheidungsbefugnis
+
+1 Die Kommission ist bei der Festsetzung der Entschädigung nicht an die
+
+Anträge der Parteien gebunden.
+
 23
 
 Enteignung – G
 
 76.1
 
-Art. 76
-III. Entscheidungsbefugnis
-1 Die Kommission ist bei der Festsetzung der Entschädigung nicht an die
-Anträge der Parteien gebunden.
-2 Sie schätzt von Amtes wegen die in der Grunderwerbstabelle
+2
+
+Sie schätzt von Amtes wegen die in der Grunderwerbstabelle
 aufgeführten oder sonst offenkundigen Rechte, auch wenn sie im
 Eingabeverfahren nicht geltend gemacht wurden.
 Art. 77
@@ -1093,11 +1177,13 @@ Anwartschaft auf Rückforderung im Grundbuch anmerken zu lassen
 (Art. 93).
 Art. 78
 2. Mitteilung
-1 Der Entscheid ist in der Regel innert 30 Tagen nach Schluss der
+Der Entscheid ist in der Regel innert 30 Tagen nach Schluss der
 Verhandlung dem Enteigner, dem Enteigneten und denjenigen, die im
 Verfahren Anträge gestellt haben, mitzuteilen.
 2 Entscheide über zusammenhängende Fälle sind soweit als möglich
 gleichzeitig zuzustellen.
+1
+
 Art. 79
 3. Rechtskraft
 Soweit der Entscheid nicht angefochten wird, tritt er nach Ablauf der
@@ -1114,12 +1200,12 @@ Beschwerde
 Art. 80
 I. Grundsätze
 1 Gegen die Entscheide der Kommission und diejenigen ihres Präsidenten
-ist die Beschwerde an das Verwaltungsgericht zulässig.
+ist die Beschwerde an das Kantonsgericht zulässig.
 2 Das Verfahren richtet sich unter Vorbehalt der folgenden Bestimmungen
 nach dem Gesetz über die Verwaltungsrechtspflege.
 Art. 81
 II. Anschlussbeschwerde
-1 Innert dreissig Tagen seit Zustellung der Beschwerdeschrift kann die
+Innert dreissig Tagen seit Zustellung der Beschwerdeschrift kann die
 Partei, die nicht Beschwerde erhoben hat, sich der Beschwerde
 anschliessen, um die Abänderung des Entscheides zum Nachteil des
 Hauptbeschwerdeführers zu beantragen.
@@ -1133,6 +1219,8 @@ dem
 Hauptbeschwerdeführer zur Einreichung seiner Bemerkungen zugestellt.
 3 Die Anschlussbeschwerde wird hinfällig, wenn die Hauptbeschwerde
 zurückgezogen oder nicht darauf eingetreten wird.
+1
+
 Art. 82
 III. Beschwerdebefugnis
 Zur Beschwerde sind berechtigt:
@@ -1148,10 +1236,13 @@ Enteignung, so kann die Instruktionsbehörde die Sache zur Vornahme
 einer ergänzenden Schätzung an die Kommission zurückweisen.
 Art. 84
 V. Vorläufige Vollstreckung
-1 Die Instruktionsbehörde kann auf Verlangen des Enteigneten die
+Die Instruktionsbehörde kann auf Verlangen des Enteigneten die
 sofortige Bezahlung der nicht mehr streitigen Teile der Entschädigung
 anordnen, wenn sich der Enteigner einverstanden erklärt, auf das ihm in
 Artikel 20 Abs. 1 zugestandene Recht zu verzichten.
+
+1
+
 25
 
 Enteignung – G
@@ -1166,7 +1257,7 @@ Artikel 126, die Sicherheitsleistungen für den noch streitigen Betrag
 erbracht worden sind.
 Art. 85
 VI. Urteil
-Das Urteil des Verwaltungsgerichts muss die in Artikel 77 aufgeführten
+Das Urteil des Kantonsgerichts muss die in Artikel 77 aufgeführten
 Angaben enthalten.
 X. KAPITEL
 Vollzug
@@ -1186,8 +1277,11 @@ Prozent der Entschädigung, berechnet nach den im Enteignungsplan
 angegebenen Massen, auszuzahlen. Vorbehalten bleibt eine spätere Nachoder Rückforderung.
 4 Die Geldleistungen sind ab ihrer Fälligkeit zu verzinsen.
 Art. 87
+
 b) Sachleistung
+
 1 Bei Säumnis mit Sachleistungen setzt der Präsident der Kommission dem
+
 Enteigner auf Begehren des Berechtigten eine angemessene Frist zur
 Erfüllung an, mit der Androhung, dass der Berechtigte nach Ablauf dieser
 Frist ermächtigt sei, die Leistung selbst zu erbringen oder sie von einem
@@ -1283,14 +1377,20 @@ Zustimmung der betroffenen Grundpfand- und Grundlastberechtigten oder
 auf Grund eines Verteilungsplanes an den Eigentümer des herrschenden
 Grundstückes ausbezahlt werden.
 Art. 96
+
 b) Erledigung durch Vereinbarung
+
 1 Auf Vorschlag des Enteigneten hin kann die Verteilung auf Grund einer
+
 für alle Berechtigten verbindlichen Vereinbarung vorgenommen werden.
-2 Zu diesem Zweck hat der Enteignete innert zehn Tagen nach der in
+Zu diesem Zweck hat der Enteignete innert zehn Tagen nach der in
 Artikel 89 vorgeschriebenen oder im Anschluss an die Erledigung
 allfälliger Einsprachen vorgenommenen Anzeige zu verlangen, dass ihm
 der Grundbuchverwalter eine angemessene Frist für die Eingabe einer
 Vereinbarung ansetze.
+
+2
+
 28
 
 Enteignung – G
@@ -1320,7 +1420,7 @@ von der Verteilung insoweit ausgeschlossen werden, als ihre Rechte nicht
 aus dem Grundbuch ersichtlich sind.
 Art. 98
 bb) Verteilungsplan
-1 Nach Ablauf der im Artikel 97 festgelegten Eingabefrist entwirft der
+Nach Ablauf der im Artikel 97 festgelegten Eingabefrist entwirft der
 Grundbuchverwalter, gestützt auf die Einträge im Grundbuch oder im
 Kataster sowie auf die sie ergänzenden oder berichtigenden Anmeldungen,
 einen Verteilungsplan.
@@ -1330,9 +1430,14 @@ während 30 Tagen zur Einsicht aufgelegt.
 3 Den Berechtigten wird die Auflage des Verteilungsplanes durch eine
 persönliche Anzeige, in der auf die Bestimmungen des Artikels 99 Abs. 1
 hinzuweisen ist, mitgeteilt.
+1
+
 Art. 99
+
 cc) Abänderungsklage
+
 1 Während der Dauer der Auflage kann der Verteilungsplan von jedem
+
 Betroffenen durch Klage beim Gerichtspräsidenten jenes Bezirkes, wo das
 enteignete Grundstück liegt, angefochten werden.
 2 Die Klage richtet sich gegen jene, zu deren Ungunsten der
@@ -1407,17 +1512,20 @@ bewilligt ist.
 nur ausgeübt werden, wenn die Voraussetzungen für das Ganze zutreffen,
 und es kann sich nur auf das Ganze erstrecken.
 Art. 104 II. Berechtigte
-1 Das Rückforderungsrecht kann nur vom Enteigneten selbst oder von
+Das Rückforderungsrecht kann nur vom Enteigneten selbst oder von
 seinen Erben geltend gemacht werden.
 2 Wurde nur ein Teil eines Grundstückes oder eine Grunddienstbarkeit
 enteignet, so sind der Enteignete und seine Erben zur Rückforderung nur
 berechtigt, wenn sie noch Eigentümer des Restgrundstückes oder des
 früheren herrschenden Grundstückes sind.
+1
+
 Art. 105 III. Anzeige
-1 Im Falle des Artikels 103 Abs. 1 Bst. c hat der Enteigner den
+Im Falle des Artikels 103 Abs. 1 Bst. c hat der Enteigner den
 Berechtigten über sein Vorhaben in Kenntnis zu setzen.
 2 Er schuldet dem Berechtigten Ersatz für den Schaden, der ihm durch die
 Unterlassung oder Verspätung der Anzeige entstanden ist.
+1
 
 31
 
@@ -1435,10 +1543,16 @@ Enteigner erhalten hat oder, wenn sie unterblieb, seitdem er von der
 Veräusserung oder anderen Verwendung Kenntnis hatte, jedenfalls aber
 mit Ablauf von fünf Jahren seit der Veräusserung oder anderweitigen
 Verwendung.
-Art. 107 V. Wiederherstellung des Rechtes
+Art. 107
+
+V. Wiederherstellung des Rechtes
+
 1 Das enteignete Recht ist in dem Zustand zurückzugeben, in dem es sich
+
 bei der Rückforderung befindet.
+
 2 Der Enteigner kann jedoch von ihm angebrachte Einrichtungen entfernen,
+
 soweit dies ohne Nachteil für das zurückzugebende Recht möglich ist.
 Art. 108
 
@@ -1451,13 +1565,14 @@ Teil der Entschädigung und, wo die Umstände es rechtfertigen, auch die
 wiederhergestellt werden, so ist dem Mehrwert oder dem Minderwert, der
 durch vom Enteigner veranlasste Veränderungen entstanden ist,
 angemessen Rechnung zu tragen.
-
 Art. 109 2. Frist und Wirkung
-1 Das Rückforderungsrecht erlischt, wenn der Berechtigte seiner
+Das Rückforderungsrecht erlischt, wenn der Berechtigte seiner
 Leistungspflicht gegenüber dem Enteigner nicht innert sechs Monaten seit
 ihrer rechtskräftigen Feststellung nachkommt.
 2 Durch die Entrichtung seiner Leistungen erwirbt der Berechtigte das
 enteignete Recht zurück.
+1
+
 Art. 110 VII. Vereinbarung
 Der Enteigner und der Berechtigte können durch schriftliche
 Vereinbarung, die der Genehmigung des Präsidenten der Kommission
@@ -1491,7 +1606,7 @@ Art. 113 und 114
 II. Fristen
 
 Art. 115 III. Zustellungen und Bekanntmachungen
-1 Die Zustellung der amtlichen Mitteilungen und der persönlichen
+Die Zustellung der amtlichen Mitteilungen und der persönlichen
 Anzeigen
 erfolgt
 durch
@@ -1510,6 +1625,7 @@ Veröffentlichung im Amtsblatt des Kantons Freiburg. Für die Berechnung
 der Fristen ist die erste Veröffentlichung massgebend. Je nach Umständen
 kann der Präsident der Kommission anordnen, dass die Veröffentlichung
 auch in anderen Zeitungen erfolge.
+1
 
 33
 
@@ -1589,7 +1705,7 @@ verlangen.
 Frist geleistet, so wird die verlangte Handlung nicht vorgenommen und der
 Fall gegebenenfalls abgeschrieben.
 Art. 121 bb) Fristen
-1 Zur Einzahlung des Kostenvorschusses setzt der Präsident der
+Zur Einzahlung des Kostenvorschusses setzt der Präsident der
 angerufenen Behörde dem Schuldner eine Frist von höchstens dreissig
 Tagen an.
 2 Diese Frist kann aus berechtigten Gründen um zwanzig Tage erstreckt
@@ -1597,8 +1713,14 @@ werden.
 3 Wurde die Fristverlängerung verweigert, so setzt der Präsident der
 angerufenen Behörde dem Schuldner eine dreitägige Nachfrist zur
 Leistung des Vorschusses an.
-Art. 122 b) Parteikosten
+1
+
+Art. 122
+
+b) Parteikosten
+
 1 Sind mehr als zwei Jahre seit der Einigungsverhandlung verstrichen, so
+
 kann der Enteignete die Leistung eines Vorschusses an seine Parteikosten
 verlangen, ausser in den in Artikel 118 Abs. 2 und 119 umschriebenen
 Fällen.
@@ -1608,9 +1730,9 @@ Behörde innert kurzer Frist. Sein Entscheid ist endgültig.
 Umstände es rechtfertigen.
 35
 
-Enteignung – G
-
 76.1
+
+Enteignung – G
 
 Art. 122a c) Im Beschwerdeverfahren
 Im Beschwerdeverfahren übt die Instruktionsbehörde die Befugnisse aus,
@@ -1622,8 +1744,7 @@ Wenn jedoch gegen einen Zwischenentscheid Beschwerde möglich ist, so
 ist schon in diesem Entscheid über die damit zusammenhängenden
 Verfahrens- und Parteikosten zu befinden.
 2 Der Kostenentscheid der Kommission oder ihres Präsidenten kann
-selbständig mit Beschwerde an das Verwaltungsgericht angefochten
-werden.
+selbständig mit Beschwerde an das Kantonsgericht angefochten werden.
 Art. 124 5. Festsetzung
 1 Die Höhe der Verfahrenskosten und die Parteikostenliste werden vom
 Präsidenten der Kommission oder, bei Beschwerdesachen, von der
@@ -1631,7 +1752,7 @@ Beschwerdeinstanz festgesetzt.
 2 Gegen die Festsetzungsverfügung kann innert dreissig Tagen bei der
 Behörde, die sie erlassen hat, Einsprache erhoben werden.
 3 Hat der Präsident der Kommission den Einspracheentscheid getroffen, so
-kann dagegen beim Verwaltungsgericht Beschwerde geführt werden.
+kann dagegen beim Kantonsgericht Beschwerde geführt werden.
 Art. 125
 ...
 
@@ -1645,9 +1766,26 @@ Art. 127 VIII. Zinsfuss
 Die Leistungen des Enteigners sind zu dem von der Freiburger
 Kantonalbank für neu aufgenommene erste Hypotheken verlangten
 Zinssatz, diejenigen des Enteigneten zu fünf Prozent pro Jahr zu verzinsen.
-Art. 128 IX. Strafbestimmung
+Art. 128
+
+IX. Strafbestimmung
+
 1 Wer unbefugterweise Signale, Pfähle oder andere Zeichen, die bei einer
-Vermessung, Aussteckung oder Profilierung zum Zwecke einer
+
+Vermessung,
+
+Aussteckung
+
+oder
+
+Profilierung
+
+zum
+
+Zwecke
+
+einer
+
 36
 
 Enteignung – G
@@ -1661,24 +1799,31 @@ wird mit Busse bis zu 500 Franken bestraft.
 ausgesprochen.
 DRITTER TEIL
 Materielle Enteignung
-Art. 129 I. Eröffnung des Verfahrens
+Art. 129
+
+I. Eröffnung des Verfahrens
+
 1 Wer eine Entschädigung wegen materieller Enteignung beansprucht, hat
+
 sein Begehren an die Kommission zu richten.
+
 2 Der Präsident der Kommission leitet eine Kopie des Begehrens an das
+
 belangte Gemeinwesen weiter und lädt die Parteien zu einer
 Einigungsverhandlung vor.
 3 Bleibt die Einigungsverhandlung erfolglos, so ordnet der Präsident der
 Kommission einen Schriftenwechsel an.
 Art. 130 II. Beklagter
-1
 Die Klage ist gegen den Staat zu richten, wenn die
 Eigentumsbeschränkung sich aus einem kantonalen Gesetz, Reglement
 oder Plan ergibt.
 2 Sie richtet sich gegen die Gemeinde, wenn die Beschränkung sich aus
 einem Gemeindereglement, einem Gemeindeplan oder aus ersatzweise
 angewendetem kantonalem Recht ergibt.
+1
+
 Art. 131 III. Streitverkündung
-1 Das Gemeinwesen, das im Hinblick auf die Geltendmachung eines
+Das Gemeinwesen, das im Hinblick auf die Geltendmachung eines
 Rückgriffsrechts (Art. 140) einem Dritten den Streit verkünden will, hat
 ein kurz begründetes Gesuch an den Präsidenten der Kommission zu
 richten. Dieser benachrichtigt den Dritten und den Kläger.
@@ -1686,6 +1831,7 @@ richten. Dieser benachrichtigt den Dritten und den Kläger.
 teilnehmen und eigene Anträge stellen; es können ihm die durch seine
 Intervention verursachten Verfahrens- und Parteikosten überbunden
 werden.
+1
 
 37
 
@@ -1703,13 +1849,15 @@ gemacht, dann erlischt es. In der Aufforderung ist auf diese Rechtsfolge
 hinzuweisen.
 3 Die Aufforderung unterbricht die Verjährung.
 Art. 133 V. Beschränkung des Verfahrens
-1 Von Amtes wegen oder auf Gesuch hin kann die Kommission das
+Von Amtes wegen oder auf Gesuch hin kann die Kommission das
 Verfahren auf Fragen beschränken, deren Beurteilung eine Beendigung des
 Verfahrens erwarten lässt, insbesondere auf die Frage, ob die
 Beschränkung des Eigentums einer Enteignung gleichkommt.
 2 Gegen den über eine solche Frage ergangenen Entscheid kann, auch
-wenn es sich nicht um einen Endentscheid handelt, beim
-Verwaltungsgericht Beschwerde erhoben werden.
+wenn es sich nicht um einen Endentscheid handelt, beim Kantonsgericht
+Beschwerde erhoben werden.
+1
+
 Art. 134 VI. Übertragung des Rechts
 1 Der Inhaber des durch die Eigentumsbeschränkung betroffenen Rechtes
 kann vom Gemeinwesen die Übernahme desselben verlangen, wenn die
@@ -1751,16 +1899,18 @@ Sobald der Stand des Verfahrens es erlaubt, fordert der Präsident der
 Kommission den Enteigner auf, einen Finanzierungsplan aufzustellen oder
 den bestehenden zu ergänzen.
 Art. 138 X. Verfahrens- und Parteikosten
-1 Die Bestimmungen über die Verfahrens- und Parteikosten bei der
+Die Bestimmungen über die Verfahrens- und Parteikosten bei der
 formellen Enteignung finden Anwendung. Jedoch ist Artikel 119 auch
 dann anwendbar, wenn auf die Klage nicht eingetreten wird oder das
 Vorliegen einer materiellen Enteignung verneint wird.
 2 Ferner bleibt Artikel 131 Abs. 2 vorbehalten.
+1
+
 Art. 139 XI. Anmerkung im Grundbuch
 Das Gemeinwesen kann, sobald es die Entschädigung bezahlt hat, eine
 entsprechende Anmerkung im Grundbuch eintragen lassen.
 Art. 140 XII. Rückgriffsrecht
-1 Das Gemeinwesen, das die Entschädigung bezahlt hat, kann von
+Das Gemeinwesen, das die Entschädigung bezahlt hat, kann von
 demjenigen, das ein gewichtiges Interesse an der Eigentumsbeschränkung
 hat,
 eine
@@ -1775,6 +1925,7 @@ Einreichung des Entschädigungsbegehrens rechtzeitig anzuzeigen.
 3 Für die Wirkungen der Anzeige, ihre Unterlassung und die Weigerung,
 ihr Folge zu leisten, gelten die sinngemäss anzuwendenden Bestimmungen
 der Artikel 193 und 194 des Obligationenrechts.
+1
 
 39
 
@@ -1785,8 +1936,9 @@ Enteignung – G
 4
 
 Streitigkeiten zwischen dem Staat und Gemeinden werden vom
-Verwaltungsgericht entschieden; für Streitigkeiten unter Gemeinden gilt
-das im Gesetz über die Gemeinden vorgesehene Verfahren.
+Kantonsgericht entschieden; für Streitigkeiten unter Gemeinden gilt das im
+Gesetz über die Gemeinden vorgesehene Verfahren.
+
 Art. 141 XIII. Rückerstattung der Entschädigung
 1 Wird die Eigentumsbeschränkung, für die Entschädigung geleistet
 worden ist, aufgehoben oder gemildert, so kann das Gemeinwesen, das die
@@ -1818,7 +1970,6 @@ Kohlenwasserstoffen wird wie folgt geändert:
 Art. 145 2. Gesetz über das Verfahren bei Verwaltungsbeschwerden
 Das Gesetz vom 24. Mai 1961 über das Verfahren bei
 Verwaltungsbeschwerden wird wie folgt geändert:
-
 40
 
 Enteignung – G

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "76.1"
 title: "Gesetz über die Enteignung"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/23405/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/23406/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5324"
 format: "pdf"
 ---
@@ -36,11 +36,12 @@ restriction de la propriété équivalant à une expropriation (expropriation
 matérielle).
 Art. 2
 II. Exigences constitutionnelles
-1 L’expropriation n’est admissible que dans les cas d’utilité publique
+L’expropriation n’est admissible que dans les cas d’utilité publique
 déterminés par une loi et dans la mesure où la réalisation de l’ouvrage
 correspond à un intérêt public.
 2 En cas d’expropriation ou de restriction de la propriété équivalant à une
 expropriation, une juste et complète indemnité est due.
+1
 
 1
 
@@ -52,12 +53,11 @@ Art. 3
 
 III. Commission d’expropriation
 1. Composition
-1 Une commission d’expropriation (ci-après : la Commission) est instituée,
+1 Une Commission d’expropriation (ci-après : la Commission) est instituée,
 qui se compose d’un président, de deux vice-présidents et de quinze
-assesseurs nommés pour cinq ans par le Conseil d’Etat et le Tribunal
-administratif réunis.
-2 La Commission dispose de deux secrétaires nommés pour la même
-période par le Conseil d’Etat, sur proposition des président et viceprésidents.
+assesseurs. L’élection de ses membres est régie par une loi spéciale.
+2 La Commission dispose de deux secrétaires nommés pour cinq ans par le
+Conseil d’Etat, sur la proposition des président et vice-présidents.
 3 Le président, les vice-présidents et les secrétaires doivent être juristes.
 Les assesseurs doivent posséder les connaissances nécessaires en matière
 d’estimation. Tous doivent être choisis hors de l’administration.
@@ -65,26 +65,33 @@ d’estimation. Tous doivent être choisis hors de l’administration.
 Art. 3a
 1bis. Indépendance et surveillance
 1 La Commission est indépendante dans l’exercice de ses attributions.
-2 Elle est placée sous la surveillance du Tribunal administratif. Elle lui
-soumet chaque année un rapport sur son activité.
+2 Elle est placée sous la surveillance du Conseil de la magistrature et fait
+chaque année rapport à cette autorité, conformément à la législation
+spéciale.
 Art. 4
 
 2. Organisation et fonctionnement
 a) En général
-1 Les dispositions suivantes de la loi d’organisation du Tribunal
-administratif sont applicables par analogie aux membres et aux secrétaires
-de la Commission :
-a) l’article 7, pour les conditions d’éligibilité des membres ;
-b) l’article 10, pour le serment et la promesse solennelle, lesquels sont
-toutefois prononcés devant le Conseil d’Etat ;
-c) l’article 11 al. 2, pour la limite d’âge ;
-d) l’article 14 al. 3, pour la responsabilité disciplinaire.
+
+1…
 2 La Commission dispose pour ses séances des locaux attribués aux autres
+
 autorités judiciaires ; au besoin, elle peut aussi exiger que les communes
 mettent, gratuitement, des locaux à sa disposition.
 3 Les frais de la Commission sont supportés par l’Etat. Les membres et les
 secrétaires reçoivent des indemnités fixées conformément à l’article 149
 al. 2.
+Art. 5
+
+b) Règlement de la Commission
+
+1 La Commission peut édicter des dispositions complémentaires relatives à
+
+son organisation interne et à son fonctionnement.
+
+2 Ces dispositions sont soumises pour approbation au Tribunal cantonal et
+
+publiées dans les formes prescrites pour les actes législatifs.
 
 2
 
@@ -92,13 +99,6 @@ Expropriation – L
 
 76.1
 
-Art. 5
-b) Règlement de la Commission
-1 La Commission peut édicter des dispositions complémentaires relatives à
-son organisation interne et à son fonctionnement.
-2 Ces dispositions sont soumises pour approbation au Tribunal
-administratif et publiées dans les formes prescrites pour les actes
-législatifs.
 Art. 6
 3. Attributions
 1 La Commission connaît de toutes les questions d’estimation que la
@@ -127,22 +127,26 @@ I. Titulaire
 droit d’exproprier de par la présente loi.
 2 Les autres personnes de droit public le sont dans la mesure où la loi le
 prévoit.
+Art. 9
 
+2. Délégataire
+
+1 Les collectivités publiques citées à l’article 8 alinéa 1, qui chargent un
+
+tiers de la réalisation d’un but d’utilité publique, peuvent lui déléguer leur
+droit d’exproprier.
+2 La délégation par les autres personnes de droit public de leur droit
+d’exproprier est régie par la législation spéciale.
 3
 
 Expropriation – L
 
 76.1
 
-Art. 9
-2. Délégataire
-1 Les collectivités publiques citées à l’article 8 alinéa 1, qui chargent un
-tiers de la réalisation d’un but d’utilité publique, peuvent lui déléguer leur
-droit d’exproprier.
-2 La délégation par les autres personnes de droit public de leur droit
-d’exproprier est régie par la législation spéciale.
 3 Le tiers ne peut pas agir en qualité d’expropriant tant que la décision de
+
 délégation n’est pas définitive.
+
 Art. 10
 II. Etendue
 L’expropriation peut viser :
@@ -172,18 +176,19 @@ affectés à un but d’utilité publique peuvent aussi faire l’objet d’une
 expropriation.
 Art. 12
 2. Expropriation temporaire
-1 L’expropriation temporaire est limitée à cinq ans dès la prise de
+L’expropriation temporaire est limitée à cinq ans dès la prise de
 possession.
+2 Elle prend fin de plein droit trois mois après l’achèvement de l’ouvrage,
+sauf si elle a été prononcée en vue de l’extension future de celui-ci.
+3 Les dispositions légales ou conventionnelles contraires sont réservées.
+1
+
 4
 
 Expropriation – L
 
 76.1
 
-2 Elle prend fin de plein droit trois mois après l’achèvement de l’ouvrage,
-
-sauf si elle a été prononcée en vue de l’extension future de celui-ci.
-3 Les dispositions légales ou conventionnelles contraires sont réservées.
 Art. 13
 3. Séparation des accessoires et des parties intégrantes
 1 Sont exceptés de l’expropriation les accessoires et les parties intégrantes
@@ -222,39 +227,52 @@ V. Extension
 1 En cas d’expropriation partielle d’un immeuble ou d’un groupe
 d’immeubles dépendant économiquement les uns des autres, l’exproprié
 peut exiger l’expropriation du tout si l’emprise est de nature à empêcher ou
+à gêner d’une manière excessive l’utilisation de la partie restante selon sa
+destination.
+2 Dans les cas mentionnés à l’alinéa premier, l’expropriant peut exiger
+l’expropriation du tout si l’élément de l’indemnité à payer pour la
 5
 
 Expropriation – L
 
 76.1
 
-à gêner d’une manière excessive l’utilisation de la partie restante selon sa
-destination.
-2 Dans les cas mentionnés à l’alinéa premier, l’expropriant peut exiger
-l’expropriation du tout si l’élément de l’indemnité à payer pour la
 dépréciation de la partie restante représente la moitié au moins de la valeur
 de cette partie et que celle-ci n’est plus utilisable séparément.
 3 En cas d’expropriation temporaire, l’exproprié dont le droit perd ainsi
 pour lui l’essentiel de sa valeur peut en exiger l’expropriation définitive.
 Art. 18
+
 2. Requête
+
 1 L’exproprié présente sa requête en la forme d’une prétention (art. 49 et
+
 50).
+
 2 L’expropriant dépose des conclusions tendant à une double estimation
+
 (art. 75 al. 2) jusqu’à la clôture des débats devant la Commission ou, s’il a
 été sans sa faute empêché de le faire antérieurement, au plus tard dans son
 mémoire de recours.
 Art. 19
+
 3. Renonciation
+
 1 Celui qui a obtenu l’extension de l’expropriation peut y renoncer trente
+
 jours au plus après la fixation définitive de l’indemnité.
+
 2 La déclaration de renonciation est adressée par lettre recommandée à
+
 l’autre partie, avec copie au président de la dernière autorité
 d’expropriation saisie et, le cas échéant, au conservateur du registre foncier
 concerné.
 Art. 20
+
 VI. Renonciation à l’expropriation
+
 1 Trente jours au plus après la fixation définitive de l’indemnité ou après la
+
 fixation d’un paiement provisoire (art. 64), l’expropriant qui n’a pas
 encore pris possession de l’objet de l’expropriation a la faculté de renoncer
 à celle-ci.
@@ -312,7 +330,6 @@ Ces éléments doivent être calculés séparément.
 2 Lorsque l’expropriant a été astreint à faire des paiements provisoires ou à
 payer des acomptes, un intérêt compensatoire est dû sur le solde, de
 l’échéance de ces paiements à celle de l’indemnité définitive.
-
 7
 
 Expropriation – L
@@ -333,8 +350,11 @@ en déduction.
 4 Il n’est pas tenu compte des augmentations ou diminutions de valeur
 résultant de l’entreprise de l’expropriant.
 Art. 25
+
 b) Droits grevant l’immeuble
+
 1 L’estimation de la valeur vénale des immeubles doit tenir compte des
+
 servitudes, usufruits exceptés, ainsi que des baux annotés au registre
 foncier.
 2 Si d’autres droits personnels sont annotés au registre foncier, l’indemnité
@@ -345,8 +365,11 @@ alinéas 1 et 2 peuvent exiger, au plus tard lors des débats sur l’estimation
 que la valeur vénale soit fixée sans tenir compte des droits inscrits ou
 annotés sans leur consentement.
 Art. 26
+
 3. Expropriation partielle
+
 1 L’expropriant doit réparer le dommage dû à la perte d’avantages de fait
+
 lorsque, selon toute vraisemblance, la partie restante en aurait profité de
 manière durable sans l’expropriation.
 2 L’expropriant est en droit d’opposer en compensation à la créance en
@@ -374,7 +397,7 @@ annotés au registre foncier, exiger la réparation du dommage résultant pour
 eux de l’extinction du bail avant terme.
 Art. 28
 2. Droits de gage immobilier, charges foncières et usufruits
-1 Les titulaires de droits de gage immobilier, de charges foncières ou
+Les titulaires de droits de gage immobilier, de charges foncières ou
 d’usufruits constitués sur la chose visée par l’expropriation exercent leurs
 droits sur l’indemnité qui la remplace.
 2 Ils sont autorisés à formuler des conclusions de leur propre chef s’ils
@@ -382,6 +405,8 @@ risquent d’être lésés dans leurs droits.
 3 Les usufruitiers peuvent, en outre, demander de leur propre chef la
 réparation du dommage résultant pour eux de la privation de la chose
 soumise à l’usufruit.
+1
+
 Art. 29
 IV. Exclusion de l’indemnité
 Il n’est dû aucune indemnité pour les prétentions résultant d’actes illicites
@@ -389,7 +414,7 @@ ou abusifs ou d’actes exécutés alors que l’expropriation était prévisibl
 qu’ils étaient manifestement de nature à augmenter le dommage.
 Art. 30
 V. Propriété et entretien des installations
-1 A défaut de convention, la propriété et l’entretien des installations
+A défaut de convention, la propriété et l’entretien des installations
 exécutées en application des articles 14 et 15 sont régis par les dispositions
 suivantes.
 2 Les nouvelles installations deviennent propriété de celui à qui
@@ -399,6 +424,7 @@ sont rendus disponibles par les nouvelles installations.
 3 L’expropriant répond des frais supplémentaires d’entretien qui ne sont
 pas compensés par des avantages résultant de l’expropriation.
 4 En cas de contestation, la Commission statue.
+1
 
 9
 
@@ -426,8 +452,11 @@ durée fixés dans l’acte de délégation.
 CHAPITRE II
 Opérations préparatoires
 Art. 33
+
 I. Principe
+
 1 L’expropriant est autorisé à pénétrer sur le fonds d’autrui pour procéder
+
 aux opérations nécessaires à la préparation des plans (passages, piquetages,
 levés de plans, mesurages, etc.).
 2 Il doit aviser le propriétaire, sous pli recommandé, cinq jours au moins
@@ -454,8 +483,11 @@ réparation de leur dommage, en particulier la remise en état des lieux.
 CHAPITRE III
 Ouverture de la procédure
 Art. 35
+
 I. Plans et tableau
+
 1 L’expropriant établit, pour chaque commune dont le territoire est touché
+
 par l’expropriation :
 a) un plan d’ouvrage, permettant de se rendre compte du genre, de
 l’étendue et de l’emplacement de l’ouvrage, des zones de sécurité
@@ -475,12 +507,13 @@ durée dans le plan d’expropriation et dans le tableau des droits à
 exproprier.
 Art. 36
 II. Piquetages et profils
-1 Les modifications de l’état des lieux nécessitées par l’ouvrage sont
+Les modifications de l’état des lieux nécessitées par l’ouvrage sont
 marquées sur le terrain, avant le dépôt public des plans, par des piquetages.
 2 Des profils sont en outre établis lorsqu’il est difficile de se rendre compte
 autrement des conséquences qui résulteront de l’ouvrage pour les parcelles
 non expropriées et les immeubles voisins, ainsi que pour les voies de
 communication et autres biens affectés à des fins d’utilité publique.
+1
 
 11
 
@@ -493,8 +526,11 @@ Expropriation – L
 les piquetages et les profils ne sont obligatoires que si le président de la
 Commission les ordonne.
 Art. 37
+
 III. Examen par le président
+
 1 Les plans et tableaux sont remis au président de la Commission, qui
+
 examine si les exigences des articles 35 et 36 sont respectées ; au besoin, il
 ordonne les mesures nécessaires.
 2 Dès qu’il a constaté le respect des règles susmentionnées, le président de
@@ -514,14 +550,24 @@ péremption.
 3 En cas de procédure spéciale (art. 51), l’avis mentionne qu’il ne peut être
 produit d’oppositions.
 Art. 39
+
 2. Personnels
+
 1 Simultanément à l’avis public, l’expropriant adresse à chaque exproprié
+
 qui lui est connu un avis personnel.
+
 2 L’avis indique :
-a) le but et l’étendue de l’expropriation ;
-b) le genre et l’emplacement de l’ouvrage à exécuter ;
-c) le droit dont la cession ou la constitution est requise ;
-d) si le plan de l’ouvrage n’est pas annexé, le lieu où ce plan peut être
+
+a)
+b)
+c)
+d)
+
+le but et l’étendue de l’expropriation ;
+le genre et l’emplacement de l’ouvrage à exécuter ;
+le droit dont la cession ou la constitution est requise ;
+si le plan de l’ouvrage n’est pas annexé, le lieu où ce plan peut être
 consulté durant le délai de production ;
 e) la sommation de produire les oppositions et prétentions (art. 48 à 50),
 l’article 38 al. 3 étant réservé ;
@@ -547,8 +593,11 @@ l’avis et sous leur responsabilité personnelle, d’informer les locataires e
 les fermiers de l’ouverture de la procédure et du délai pour produire leurs
 prétentions (art. 50).
 Art. 41
+
 V. Procédure abrégée
+
 1 Le président de la Commission peut autoriser l’expropriant à n’envoyer
+
 que des avis personnels, si les personnes atteintes par l’expropriation sont
 déterminées exactement et que :
 a) l’expropriation n’est opérée qu’à titre temporaire ou ne concerne qu’un
@@ -592,10 +641,15 @@ prétendu expropriant.
 Commission la communique à la personne concernée et invite celle-ci à
 procéder conformément à l’article 44.
 Art. 44
+
 b) Conséquences
+
 1 La personne concernée doit, dans les trois mois dès la communication de
+
 la requête, engager la procédure d’expropriation.
+
 2 Elle peut toutefois, dans le même délai :
+
 a) soit exciper de la prescription ; le président de la Commission statue ;
 b) soit contester les droits allégués, par une action devant le juge
 ordinaire.
@@ -612,14 +666,20 @@ remise de l’avis personnel à l’exproprié, il n’est plus permis à celui-
 faire, sans le consentement de l’expropriant, des actes de disposition, de
 droit ou de fait, susceptibles de rendre l’expropriation plus onéreuse.
 Art. 46
+
 2. Mention
+
 1 Moyennant production d’une attestation du conseil communal constatant
+
 que les plans ont été déposés, l’expropriant peut faire mentionner au
 registre foncier une restriction du droit de disposer.
 2 Dans la procédure abrégée, l’attestation que l’exproprié a été avisé suffit.
 Art. 47
+
 3. Réparation du dommage
+
 1 L’expropriant doit réparer intégralement le dommage résultant du ban
+
 d’expropriation.
 
 14
@@ -657,8 +717,11 @@ chaque demande indique si la réparation est requise en nature ou en
 argent et, dans ce cas-ci, le montant demandé ;
 b) les demandes d’extension de l’expropriation.
 Art. 50
+
 b) d’autres ayants droit
+
 1 Sont de même astreints à produire leurs prétentions les locataires et les
+
 fermiers, ainsi que les bénéficiaires de droits de servitude ou de droits
 personnels annotés (art. 27 et 28 al. 3).
 2 Ne sont pas assujettis à la production les titulaires de droits de gage
@@ -695,7 +758,7 @@ demande fondée sur les articles 14 à 16, il est autorisé à la faire encore
 jusqu’à la clôture de la procédure de conciliation.
 Art. 54
 2. Prétentions
-1 Les prétentions peuvent encore être produites postérieurement à
+Les prétentions peuvent encore être produites postérieurement à
 l’expiration du délai de production et à la procédure d’estimation lorsque :
 a) sans sa faute, l’intéressé a été empêché de faire valoir sa prétention ou
 n’a eu connaissance qu’ultérieurement de l’existence de son droit ;
@@ -713,6 +776,8 @@ l’existence de son droit (al. 1 let. a) ;
 b) la connaissance par l’intéressé de la requête de l’expropriant ou de
 l’atteinte portée à son droit (al. 1 let. b) ;
 
+1
+
 16
 
 Expropriation – L
@@ -721,14 +786,17 @@ Expropriation – L
 
 c) la connaissance par l’intéressé du dommage qu’il subit (al. 1 let. c).
 3 L’article 76 al. 2 est réservé.
+
 Art. 55
 3. Procédure
-1 Les productions tardives sont faites en main du président de la
+Les productions tardives sont faites en main du président de la
 Commission. Leur auteur doit établir que les conditions légales en sont
 réunies.
 2 Le président statue sur la recevabilité des productions tardives.
 3 Il fixe l’audience de conciliation dès que la production est admise ; au
 besoin, il peut le faire plus tôt.
+1
+
 CHAPITRE V
 Conciliation
 Art. 56
@@ -746,7 +814,7 @@ productions, ainsi que les titulaires de droits de gage immobilier, de
 charges foncières ou d’usufruits.
 Art. 57
 2. Forme
-1 La citation a lieu par publication ; elle rappelle les conséquences du
+La citation a lieu par publication ; elle rappelle les conséquences du
 défaut prévues à l’article 60 al. 2.
 2 L’expropriant, les expropriés et les autres auteurs de productions
 reçoivent en outre un avis personnel ; lorsqu’ils sont très nombreux, l’avis
@@ -756,6 +824,7 @@ réservé cette possibilité.
 des avis personnels suffisent ; les titulaires de droits de gage immobilier,
 de charges foncières ou d’usufruits reçoivent alors un avis personnel qui
 rappelle les conséquences du défaut prévues à l’article 60 al. 2.
+1
 
 17
 
@@ -773,8 +842,11 @@ besoin avant l’audience, administrer des preuves ; suspendre la procédure,
 en tout ou en partie, ou ordonner un nouveau dépôt des plans et tableau
 d’expropriation.
 Art. 59
+
 III. Procès-verbal
+
 1 Il est dressé un procès-verbal de l’audience, qui contient au moins :
+
 a) le nom des comparants ;
 b) les accords et les déclarations portant reconnaissance, renonciation ou
 réserve de droits, signés de leurs auteurs et de tous ceux qui y ont
@@ -793,8 +865,11 @@ immobilier, de charges foncières ou d’usufruits, ceux-ci ne sont liés que
 s’ils ont adhéré à l’entente ou fait défaut à l’audience malgré une citation
 régulière.
 Art. 61
+
 2. hors l’audience
+
 1 Après l’ouverture de la procédure d’expropriation, une entente sur les
+
 prétentions conclue hors l’audience a la valeur d’une décision définitive de
 la Commission si elle a été passée en la forme écrite et approuvée par le
 président de la Commission.
@@ -821,21 +896,24 @@ demeurent litigieuses.
 Commission est compétent pour déclarer les oppositions irrecevables.
 1) Actuellement :
 
-Direction de l’aménagement, de l’environnement et des
-
 constructions.
+
+Direction de l’aménagement, de l’environnement et des
 
 Art. 63
 II. Décision et recours
 1 La Direction statue sur les oppositions ; en particulier, elle examine dans
 chaque cas si les exigences de l’article 2 al. 1 sont respectées.
-2 La décision de la Direction est sujette à recours au Tribunal administratif.
+2 La décision de la Direction est sujette à recours au Tribunal cantonal.
 3 Le prononcé définitif est transmis avec le dossier à la Commission.
 CHAPITRE VII
 Acquisition et envoi en possession anticipé
 Art. 64
+
 I. Acquisition
+
 1 Après que les oppositions ont été levées, l’exproprié peut exiger que
+
 l’expropriant acquière l’objet de l’expropriation contre paiement provisoire
 de la valeur vénale probable de celui-ci.
 2 La Commission statue à bref délai ; sa décision est sans recours.
@@ -863,22 +941,32 @@ b) les oppositions relatives à cet objet ont été levées, et que
 c) l’estimation reste possible.
 2 La décision peut être grevée de charges.
 Art. 67
+
 b) Procédure
+
 1 Le président de la Commission statue sur la requête de l’expropriant.
 2 Il entend l’exproprié et fait, au besoin, administrer d’autres preuves. Il
+
 ordonne les mesures propres à assurer la possibilité d’estimation.
+
 3 La décision rappelle le droit de présenter une prétention tardive pour le
+
 dommage résultant de l’envoi en possession anticipé.
 Art. 68
+
 3. Acomptes et sûretés
+
 1 L’exproprié peut exiger que l’expropriant lui paie des acomptes et, sous
+
 réserve de l’article 126, fournisse des sûretés.
+
 2 La Commission statue sans recours.
+
 CHAPITRE VIII
 Estimation
 Art. 69
 I. Ouverture de la procédure
-1 A défaut d’entente sur les prétentions, la procédure d’estimation est
+A défaut d’entente sur les prétentions, la procédure d’estimation est
 ouverte.
 2 Toutefois, le président de la Commission peut suspendre la procédure
 jusqu’à droit connu sur les oppositions, y compris en cas de recours de
@@ -886,6 +974,8 @@ droit public auprès du Tribunal fédéral.
 3 D’office ou sur requête de l’exproprié ou de l’expropriant, le président de
 la Commission peut ajourner l’estimation jusqu’à l’achèvement de
 l’ouvrage.
+1
+
 Art. 70
 
 II. Débats
@@ -912,22 +1002,30 @@ moyens de preuve.
 2 Selon la difficulté de l’affaire, il peut ordonner un nouvel échange
 d’écritures.
 Art. 72
+
 3. Constatation des faits
+
 1 La Commission constate d’office les faits pertinents pour la fixation de
+
 l’indemnité.
+
 2 Elle procède à l’audition des comparants et, en principe, à une inspection
+
 des lieux ; elle peut, en outre, exiger de l’expropriant et des ayants droit à
 l’indemnité la production de moyens de preuves, consulter des experts,
 prendre connaissance des registres publics et entendre des témoins.
 3 Le président de la Commission ordonne l’administration des preuves
 nécessaires autant que possible avant les débats sur l’estimation.
 Art. 73
+
 4. Procès-verbal
+
 1 Un procès-verbal des débats est rédigé séance tenante par le secrétaire.
 2 L’article 13 du code de procédure civile est applicable par analogie.
+
 Art. 74
 5. Droits contestés
-1 Le président de la Commission fixe à l’expropriant qui conteste
+Le président de la Commission fixe à l’expropriant qui conteste
 l’existence, l’étendue ou la titularité d’un droit fondant une prétention, un
 délai pour saisir le juge civil ordinaire ; à défaut de litispendance dans ce
 délai, le droit est considéré comme valable.
@@ -937,6 +1035,7 @@ dans les formes de la procédure civile.
 3 Le président de la Commission décide s’il y a lieu de suspendre la
 procédure d’estimation ou de procéder à une estimation provisoire du droit
 contesté.
+1
 
 21
 
@@ -954,10 +1053,15 @@ compte.
 l’indemnité à payer tant pour l’expropriation partielle que pour
 l’expropriation totale.
 Art. 76
+
 III. Pouvoir de décision
+
 1 La Commission n’est pas liée par les conclusions relatives à la fixation de
+
 l’indemnité.
+
 2 Elle estime d’office les droits constatés au tableau des droits à exproprier
+
 ou notoires de quelque autre façon, même s’ils n’ont pas fait l’objet de
 productions.
 Art. 77
@@ -977,12 +1081,16 @@ i) les voies de droit ordinaires.
 2 La décision rappelle le droit de l’exproprié de faire mentionner au
 registre foncier son expectative de rétrocession (art. 93).
 Art. 78
+
 2. Communication
+
 1 La décision est communiquée, en règle générale dans les trente jours dès
+
 la clôture des débats, à l’expropriant, à l’exproprié et à ceux qui ont pris
 des conclusions dans la procédure.
 2 Les décisions se rapportant à des cas connexes sont, autant que possible,
 communiquées simultanément.
+
 22
 
 Expropriation – L
@@ -998,12 +1106,15 @@ Recours
 Art. 80
 I. Principes
 1 Les décisions de la Commission et celles de son président sont sujettes à
-recours au Tribunal administratif.
+recours au Tribunal cantonal.
 2 La procédure est régie par le code de procédure et de juridiction
 administrative, sous réserve des dispositions suivantes.
 Art. 81
+
 II. Recours joint
+
 1 Dans les trente jours dès la communication du mémoire de recours, la
+
 partie qui n’a pas recouru peut se joindre au recours pour demander la
 modification de la décision au détriment du recourant principal.
 2 Le recours joint est présenté dans les formes du recours principal. Un
@@ -1011,6 +1122,7 @@ exemplaire est communiqué immédiatement au recourant principal pour
 observations.
 3 Le recours joint devient caduc si le recours principal est retiré ou déclaré
 irrecevable.
+
 Art. 82
 III. Qualité pour recourir
 Ont qualité pour recourir :
@@ -1043,7 +1155,7 @@ l’expropriant, que l’expropriation produira ses effets dès le paiement des
 fourniture des sûretés pour le montant encore litigieux.
 Art. 85
 VI. Jugement
-Le jugement du Tribunal administratif doit contenir les éléments prévus à
+Le jugement du Tribunal cantonal doit contenir les éléments prévus à
 l’article 77.
 CHAPITRE X
 Exécution
@@ -1065,11 +1177,13 @@ restitution partielle.
 4 Les prestations portent intérêt dès leur échéance.
 Art. 87
 b) Prestations en nature
-1 Lorsque l’expropriant tarde à s’acquitter de prestations en nature, le
+Lorsque l’expropriant tarde à s’acquitter de prestations en nature, le
 président de la Commission lui fixe, à la requête de l’ayant droit, un délai
 convenable pour s’exécuter, en lui notifiant qu’à l’expiration de ce délai,
-l’ayant droit sera légitimé à exécuter ces prestations lui-même ou à les faire
-exécuter par un tiers aux frais de l’expropriant.
+l’ayant droit sera légitimé à exécuter ces prestations lui-même ou à les
+faire exécuter par un tiers aux frais de l’expropriant.
+
+1
 
 24
 
@@ -1080,6 +1194,7 @@ Expropriation – L
 2 En cas de litige, la Commission fixe les montants dus pour l’exécution
 
 des prestations et pour la réparation du dommage résultant de la demeure.
+
 Art. 88
 2. Lieu
 L’expropriant paie les indemnités en argent, pour le compte de leur ayant
@@ -1095,13 +1210,15 @@ dispose d’un délai de dix jours pour élever des contestations ou, le cas
 échéant, pour proposer une liquidation conventionnelle.
 Art. 90
 4. Contestations
-1 L’exproprié peut contester, par mémoire adressé au conservateur du
+L’exproprié peut contester, par mémoire adressé au conservateur du
 registre foncier dans les dix jours dès la réception de l’avis prescrit à
 l’article 89, la conformité du paiement à la décision fixant définitivement
 l’indemnité.
 2 Le conservateur du registre foncier adresse les contestations et les pièces
 y relatives au président de la Commission pour décision ; la procédure de
 répartition est suspendue jusqu’à droit connu.
+1
+
 Art. 91
 
 5. Effets
@@ -1112,12 +1229,14 @@ ou le droit que l’expropriation constitue en sa faveur sur l’immeuble.
 2 Sauf convention contraire, les droits réels limités, ainsi que les droits
 personnels annotés au registre foncier qui grèvent l’immeuble exproprié
 s’éteignent, alors même qu’ils n’ont pas été produits ni estimés par la
-Commission. Le droit de produire des prétentions tardives (art. 54) subsiste
-cependant.
-
+Commission. Le droit de produire des prétentions tardives (art. 54)
+subsiste cependant.
 Art. 92
+
 b) Disposition du droit
+
 1 Dès qu’il a acquis la propriété de l’immeuble exproprié, l’expropriant
+
 peut exiger l’inscription de son droit au registre foncier.
 
 25
@@ -1130,6 +1249,7 @@ Expropriation – L
 
 que s’il a obtenu l’autorisation du président de la Commission ; celle-ci est
 accordée si l’expropriant justifie d’un intérêt suffisant.
+
 Art. 93
 c) Mention de l’expectative de rétrocession
 L’exproprié peut faire mentionner au registre foncier son expectative de
@@ -1155,10 +1275,12 @@ les ayants droit connus ou qu’en vertu d’un tableau de répartition.
 au propriétaire du fonds dominant que du consentement des titulaires de
 droits de gage immobilier ou de charges foncières grevant ce fonds ou
 qu’en vertu d’un tableau de répartition.
-
 Art. 96
+
 b) Liquidation conventionnelle
+
 1 L’exproprié peut proposer que la répartition se fasse sur la base d’une
+
 convention liant tous les ayants droit.
 2 A cet effet, il requiert, dans les dix jours dès l’avis prescrit à l’article 89
 ou dès un nouvel avis consécutif à la liquidation d’éventuelles
@@ -1196,8 +1318,11 @@ foncier pendant trente jours.
 3 Les ayants droit sont informés du dépôt du tableau par un avis personnel
 rappelant les dispositions de l’article 99 al. 1.
 Art. 99
+
 cc) Action en modification
+
 1 Tout intéressé peut, pendant la durée du dépôt, attaquer le tableau de
+
 répartition devant le président du tribunal de l’arrondissement où est situé
 l’immeuble exproprié.
 2 L’action est ouverte contre ceux au détriment desquels le tableau de
@@ -1206,8 +1331,12 @@ répartition serait modifié en cas d’admission de l’action.
 supérieure à cinq mille francs.
 4 Le juge avise le conservateur du registre foncier de l’ouverture et de
 l’issue du procès.
-Art. 100 dd) Versement
+Art. 100
+
+dd) Versement
+
 1 Le conservateur du registre foncier ordonne le versement aux titulaires de
+
 droits de gage immobilier, de charges foncières ou d’usufruits des
 montants qui leur sont attribués aussitôt que leur collocation est devenue
 définitive et qu’ils ont produit leurs titres.
@@ -1225,8 +1354,12 @@ Expropriation – L
 une perte, il lui en est donné acte par une attestation qui vaut
 reconnaissance de dette au sens de l’article 82 de la loi fédérale du 11 avril
 1889 sur la poursuite pour dettes et la faillite.
-Art. 101 3. Mise à jour du registre foncier
+Art. 101
+
+3. Mise à jour du registre foncier
+
 1 Après avoir procédé à la répartition, le conservateur du registre foncier
+
 pourvoit aux inscriptions et radiations nécessaires au registre foncier, ainsi
 qu’à la rectification ou à la cancellation des titres de gage.
 2 Si le titre de gage n’a pas été produit, les inscriptions et radiations sont
@@ -1242,8 +1375,12 @@ La responsabilité pour les actes du conservateur du registre foncier est
 réglée conformément à l’article 955 du code civil suisse.
 CHAPITRE XI
 Rétrocession
-Art. 103 I. Conditions
+Art. 103
+
+I. Conditions
+
 1 La rétrocession du droit exproprié peut, à moins de renonciation expresse
+
 par écrit, être exigée, moyennant restitution des prestations par l’ayant
 droit (art. 108) :
 a) lorsque la réalisation de l’ouvrage, en vue duquel l’expropriation avait
@@ -1267,26 +1404,43 @@ pour laquelle l’expropriation n’est pas accordée.
 2 En cas d’extension de l’expropriation, le droit d’exiger la rétrocession
 n’existe que si les conditions sont remplies à l’égard de l’objet exproprié
 en son entier et il ne peut être exercé que pour le tout.
-Art. 104 II. Ayants droit
+Art. 104
+
+II. Ayants droit
+
 1 Seuls l’exproprié ou ses héritiers peuvent exiger la rétrocession.
 2 Lorsque l’expropriation a eu pour objet une partie d’un immeuble ou une
+
 servitude foncière, l’ayant droit doit encore être propriétaire de la partie
 restante de l’immeuble ou de l’ancien fonds dominant.
-Art. 105 III. Avis
+Art. 105
+
+III. Avis
+
 1 Dans le cas prévu à l’article 103 al. 1 let. c, l’expropriant doit aviser
+
 l’ayant droit de ses intentions.
+
 2 Il est responsable du dommage résultant pour l’ayant droit de l’omission
+
 ou de la tardiveté de l’avis.
+
 Art. 106 IV. Prescription
-1 Le droit d’exiger la rétrocession à raison de l’inutilisation du droit
+Le droit d’exiger la rétrocession à raison de l’inutilisation du droit
 exproprié se prescrit par un an dès l’expiration des délais prévus à l’article
 103 al. 1 let. a et b.
 2 Le droit d’exiger la rétrocession dans le cas de l’article 103 al. 1 let. c se
 prescrit par un an dès le jour où l’ayant droit a reçu l’avis de l’expropriant
 ou, si cet avis n’a pas été donné, du jour où il a connu l’aliénation ou la
 nouvelle affectation, en tout cas par cinq ans dès le fait accompli.
-Art. 107 V. Restitution du droit
+1
+
+Art. 107
+
+V. Restitution du droit
+
 1 Le droit exproprié est rétrocédé dans son état au moment où la demande
+
 de rétrocession est présentée.
 2 Toutefois, l’expropriant peut enlever les installations qu’il a faites en tant
 que cette suppression ne porte pas préjudice au droit à restituer.
@@ -1307,8 +1461,12 @@ Expropriation – L
 
 équitablement tenu compte de la plus-value ou de la dépréciation qui
 résulte des modifications apportées par l’expropriant.
-Art. 109 2. Délai et effet
+Art. 109
+
+2. Délai et effet
+
 1 Le droit à la rétrocession s’éteint si l’ayant droit ne s’acquitte pas de ses
+
 prestations, en mains de l’expropriant, dans les six mois dès le jour où elles
 ont été définitivement fixées.
 2 Par l’effet du paiement de ses prestations, l’ayant droit réacquiert le droit
@@ -1322,8 +1480,12 @@ Les contestations sur le droit d’exiger la rétrocession et sur les indemnité
 qui s’y rattachent relèvent de la Commission.
 CHAPITRE XII
 Dispositions diverses
-Art. 112 I. Langue
+Art. 112
+
+I. Langue
+
 1 La procédure a lieu en langue française ou allemande selon la commune
+
 où l’expropriation est requise ; dans les communes bilingues, elle a lieu en
 langue française ou allemande selon la langue de l’exproprié.
 2 Si les circonstances le justifient, le président de la Commission peut
@@ -1414,14 +1576,24 @@ faite sous forme de sûretés facilement réalisables.
 l’avance.
 4 A défaut d’avance dans le délai fixé conformément à l’article 121, il n’est
 pas procédé à l’acte requis et, le cas échéant, la cause est rayée du rôle.
-Art. 121 bb) Délais
+Art. 121
+
+bb) Délais
+
 1 Le président de l’autorité saisie fixe au débiteur de l’avance un délai de
+
 versement de trente jours au maximum.
+
 2 Le délai peut être prorogé de vingt jours pour de justes motifs.
 3 Lorsque la prolongation du délai a été refusée, le président de l’autorité
+
 saisie fixe un délai complémentaire de trois jours pour faire l’avance.
-Art. 122 b) Dépens
+Art. 122
+
+b) Dépens
+
 1 Si plus de deux ans se sont écoulés depuis la séance de conciliation,
+
 l’exproprié peut obtenir le versement d’une provision sur ses dépens, sauf
 dans les cas visés aux articles 118 al. 2 et 119.
 32
@@ -1433,24 +1605,38 @@ Expropriation – L
 2 Après avoir entendu l’expropriant, le président de l’autorité saisie statue
 
 à bref délai. Sa décision est sans recours.
+
 3 Une nouvelle provision ne peut être octroyée que si des circonstances
+
 spéciales le justifient.
+
 Art. 122a c) En cas de recours
 En cas de recours, l’autorité d’instruction exerce les compétences dévolues
 au président de l’autorité saisie par les articles 120 à 122.
 Art. 123 4. Attribution
-1 Les frais et dépens sont attribués par la décision finale ; toutefois,
+Les frais et dépens sont attribués par la décision finale ; toutefois,
 lorsqu’une décision préjudicielle est susceptible de recours, elle comprend
 l’attribution des frais et dépens relatifs à cette décision.
 2 L’attribution des frais et dépens par la Commission ou son président peut
-faire séparément l’objet d’un recours au Tribunal administratif.
-Art. 124 5. Fixation
+faire séparément l’objet d’un recours au Tribunal cantonal.
+1
+
+Art. 124
+
+5. Fixation
+
 1 Le montant des frais de procédure et la liste des dépens sont fixés par le
+
 président de la Commission ou, en cas de recours, par l’autorité de recours.
+
 2 L’ordonnance de fixation peut, dans les trente jours, faire l’objet d’une
+
 réclamation auprès de l’autorité qui l’a rendue.
-3 Lorsque la décision sur réclamation émane du président de la
-Commission, elle est susceptible de recours au Tribunal administratif.
+Lorsque la décision sur réclamation émane du président de la
+Commission, elle est susceptible de recours au Tribunal cantonal.
+
+3
+
 Art. 125
 ...
 
@@ -1483,21 +1669,33 @@ procédure pénale.
 LIVRE TROISIÈME
 Expropriation matérielle
 Art. 129 I. Ouverture de la procédure
-1 Celui qui entend réclamer une indemnité pour cause d’expropriation
+Celui qui entend réclamer une indemnité pour cause d’expropriation
 matérielle adresse sa demande à la Commission.
 2 Le président de la Commission transmet une copie de la demande à la
 collectivité publique recherchée et convoque les parties à une audience de
 conciliation.
 3 En cas d’échec de la tentative de conciliation, le président de la
 Commission ordonne, le cas échéant, un échange d’écritures.
-Art. 130 II. Défendeur
+1
+
+Art. 130
+
+II. Défendeur
+
 1 L’action est dirigée contre l’Etat lorsque la restriction découle d’une loi,
+
 d’un règlement ou d’un plan cantonaux.
+
 2 Elle est dirigée contre la commune lorsque la restriction découle d’un
+
 règlement ou d’un plan communaux ou du droit cantonal appliqué à titre
 supplétif.
-Art. 131 III. Dénonciation d’instance
+Art. 131
+
+III. Dénonciation d’instance
+
 1 La collectivité publique qui entend dénoncer l’instance en vue de faire
+
 valoir une prétention récursoire (art. 140) adresse une requête brièvement
 motivée au président de la Commission. Celui-ci en avise le dénoncé et le
 demandeur.
@@ -1520,14 +1718,20 @@ mois.
 La sommation rappelle cette conséquence.
 3 La sommation interrompt la prescription.
 Art. 133 V. Limitation de la procédure
-1 D’office ou sur requête, la Commission peut limiter la procédure à
+D’office ou sur requête, la Commission peut limiter la procédure à
 l’examen de questions dont la solution serait de nature à mettre fin au
 litige, notamment à la question de savoir si la restriction de la propriété en
 cause équivaut à une expropriation.
 2 Même lorsqu’elle n’est pas finale, la décision rendue sur l’une de ces
-questions est susceptible de recours au Tribunal administratif.
-Art. 134 VI. Transfert du droit
+questions est susceptible de recours au Tribunal cantonal.
+1
+
+Art. 134
+
+VI. Transfert du droit
+
 1 Le titulaire du droit atteint par la restriction peut en exiger l’acquisition
+
 par la collectivité publique si l’indemnité due pour cause d’expropriation
 matérielle représente les deux tiers au moins de celle qui aurait été versée
 en cas d’expropriation formelle.
@@ -1542,8 +1746,12 @@ Art. 135 VII. Prescription
 Le droit à indemnité se prescrit par cinq ans dès l’entrée en vigueur de la
 restriction, mais, le cas échéant, par un an au plus dès la levée de cette
 restriction.
-Art. 136 VIII. Moment déterminant
+Art. 136
+
+VIII. Moment déterminant
+
 1 Le jour où la restriction est entrée en vigueur est déterminant pour juger
+
 s’il y a expropriation matérielle et pour calculer l’indemnité.
 
 35
@@ -1563,16 +1771,22 @@ Art. 137 IX. Plan de financement
 Dès que l’avance de la procédure le permet, le président de la Commission
 invite l’expropriant à établir ou à compléter son plan de financement.
 Art. 138 X. Frais et dépens
-1 Les frais et dépens sont régis par les dispositions applicables à
+Les frais et dépens sont régis par les dispositions applicables à
 l’expropriation formelle ; toutefois, l’article 119 s’applique aussi lorsque la
 demande est déclarée irrecevable ou que l’expropriation matérielle n’est
 pas admise.
 2 L’article 131 al. 2 est en outre réservé.
+1
+
 Art. 139 XI. Mention
 Dès le paiement de l’indemnité, la collectivité publique peut en exiger la
 mention au registre foncier.
-Art. 140 XII. Prétentions récursoires
+Art. 140
+
+XII. Prétentions récursoires
+
 1 La collectivité publique qui a payé l’indemnité peut exiger de celle qui a
+
 un intérêt important à la restriction qu’elle la défraie dans la mesure de cet
 intérêt.
 2 Il lui incombe d’avertir à temps de la demande d’indemnité la collectivité
@@ -1580,7 +1794,7 @@ publique qu’elle entend rechercher.
 3 Les effets de l’avertissement, du refus d’y donner suite et de son
 omission sont régis par l’application analogique des articles 193 et 194 du
 code des obligations.
-4 Le Tribunal administratif connaît des différends qui divisent l’Etat des
+4 Le Tribunal cantonal connaît des différends qui divisent l’Etat des
 communes ; les différends intercommunaux sont réglés selon la procédure
 prévue par la loi sur les communes.
 Art. 141 XIII. Restitution de l’indemnité
