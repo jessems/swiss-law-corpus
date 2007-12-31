@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "772.421.1"
 title: "Übereinkunft zwischen den Kantonen Zürich, Schwyz, Glarus und St. Gallen über die Fischerei im Zürichsee, Linthkanal und Walensee"
 lang: "de"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/81977/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/81979/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16633"
 format: "pdf-layout"
 ---
@@ -56,15 +56,15 @@ Die Kantone üben die Fischereiaufsicht allein oder gemeinsam mit andern Kantone
 
 # II. Fischereiberechtigung
 
-###### § 6
+###### § 6[^2]
 
-Im Zürichsee und im Walensee darf jedermann den Fischfang mit der Angelrute mit einer fliegenden Schnur und einer einzigen einfachen Angel vom Ufer aus ohne Patent betreiben. Die Verwendung von natürlichen (lebenden oder toten) oder künstlichen Lockfischen sowie von Löffeln und Spinnern jeder Art oder der Boule d’eau ist dabei verboten. Die Kantone regeln das Betretungsrecht.
+Im Zürichsee und im Walensee darf jedermann den Fischfang vom Ufer aus ohne Patent betreiben. Die Ausführungsbestimmungen nennen die zulässigen Fanggeräte. Die Kantone regeln das Betretungsrecht.
 
-###### § 7
+###### § 7[^3]
 
-<sup>1</sup> Die Bewilligung zum Fischfang im Zürichsee und Walensee wird durch die zuständige Behörde desjenigen Kantons erteilt, in welchem der Bewerber die Fischerei betreiben will. Die Bewilligung gilt nur für das Gebiet des Ausgabekantons. Privatrechte und Staatsverträge bleiben vorbehalten.
+<sup>1</sup> Die Bewilligung zum Fischfang im Zürichsee (einschliesslich Obersee) und im Walensee gilt für das Gebiet des Ausgabekantons.
 
-<sup>2</sup> Die Kantone bestimmen selbständig die Art der Patente und Pachten nach Massgabe der für den Fischfang erlaubten Geräte sowie die Höhe der Patent- und Pachtgebühren.
+<sup>2</sup> Die Kantone bestimmen selbstständig die Art der Patente und Pachten nach Massgabe der für den Fischfang erlaubten Geräte sowie die Höhe der Patent- und Pachtgebühren. Die Ausführungsbestimmungen können kantonsübergreifende Patente vorsehen. Die Ausgabemodalitäten werden in gegenseitiger Absprache festgelegt.
 
 ###### § 8
 
@@ -138,21 +138,23 @@ Widerhandlungen gegen diese Übereinkunft oder die aufgrund dieser Übereinkunft
 
 # VI. Ausführungs- und Übergangsbestimmungen
 
-###### § 20
+###### § 20[^4]
 
-<sup>1</sup> Die Fischereikommission erlässt die erforderlichen Ausführungsbestimmungen zu dieser Übereinkunft.
-
-<sup>2</sup> Die Ausführungsbestimmungen über die Fischerei im Zürichsee und Obersee vom 14. Dezember 1989, über die Fischerei im Walensee vom 14. Dezember 1989 und über die Fischerei im Linthkanal vom 14. Dezember 1989 behalten, gestützt auf Abs. 1, ihre Gültigkeit.
+Die Fischereikommission erlässt die erforderlichen Ausführungsbestimmungen zu dieser Übereinkunft.
 
 ###### § 21
 
-<sup>1</sup> Diese Übereinkunft tritt nach erfolgter Genehmigung für die annehmenden beteiligten Kantone am 1. Januar 1994 für den Rest der Amtsdauer von vier Jahren in Kraft. Sie gilt jeweils für weitere vier Jahre, sofern sie nicht ein Jahr vor Ablauf der Vertragsdauer durch einen Kanton gekündigt wird.
+<sup>1</sup> Diese Übereinkunft tritt nach erfolgter Genehmigung für die annehmenden beteiligten Kantone am 1. Januar 1994 für den Rest der Amtsdauer von vier Jahren in Kraft.[^5] Sie gilt jeweils für weitere vier Jahre, sofern sie nicht ein Jahr vor Ablauf der Vertragsdauer durch einen Kanton gekündigt wird.
 
 <sup>2</sup> Liegt die Genehmigung eines Kantons bis 1. Januar 1994 nicht vor, gelten mit Bezug auf diesen Kanton weiterhin die Bestimmungen der bisherigen Übereinkunft. Nach Vorliegen der Genehmigung werden die Vorschriften der neuen Übereinkunft rückwirkend auf 1. Januar 1994 angewandt.
 
-<sup>3</sup> Die Genehmigung des Bundesrates wird nach dem Vorliegen der Zustimmung aller Kantone eingeholt[^2]. Die Übereinkunft zwischen den Kantonen Zürich, Schwyz, Glarus und St. Gallen über die Fischerei im Zürichsee, Linthkanal und Walensee vom 27. Dezember 1944[^3] wird nach Vorliegen der Zustimmung aller Kantone[^4] zur neuen Übereinkunft aufgehoben.
+<sup>3</sup> Die Genehmigung des Bundesrates wird nach dem Vorliegen der Zustimmung aller Kantone eingeholt[^6]. Die Übereinkunft zwischen den Kantonen Zürich, Schwyz, Glarus und St. Gallen über die Fischerei im Zürichsee, Linthkanal und Walensee vom 27. Dezember 1944[^7] wird nach Vorliegen der Zustimmung aller Kantone[^8] zur neuen Übereinkunft aufgehoben.
 
-[^1]: Abl 1995 93.
-[^2]: Vom Eidgenössischen Departement des Innern am 12. Dezember 1994 genehmigt.
-[^3]: GS 12-401.
-[^4]: Von den Kantonsregierungen unterzeichnet: Zürich, am 21. Oktober 1994; Schwyz, am 25. Oktober 1994; St. Gallen, am 31. Oktober 1994 und Glarus am 3. November 1994.
+[^1]: GS 19-1 mit Änderung vom 13. Juli 2007 (GS 21-173).
+[^2]: Fassung vom 13. Juli 2007.
+[^3]: Fassung vom 13. Juli 2007.
+[^4]: Abs. 2 aufgehoben am 13. Juli 2007.
+[^5]: Änderung vom 13. Juli 2007 ist am 1. Januar 2008 in Kraft getreten (Abl 2008 258).
+[^6]: Vom Eidgenössischen Departement des Innern am 12. Dezember 1994 genehmigt.
+[^7]: GS 12-401.
+[^8]: Von den Kantonsregierungen unterzeichnet: Zürich, am 21. Oktober 1994; Schwyz, am 25. Oktober 1994; St. Gallen, am 31. Oktober 1994 und Glarus am 3. November 1994. Die Änderung vom 13. Juli 2007 ist von den Kantonsregierungen wie folgt genehmigt worden: Schwyz am 27. November 2007, St. Gallen und Glarus am 11. Dezember 2007 und Zürich am 12. Dezember 2007.
