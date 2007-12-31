@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "142.110"
 title: "Geschäftsordnung des Kantonsrates"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/84459/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/84460/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17102"
 format: "pdf"
 ---
@@ -105,8 +105,8 @@ Genehmigung der Wahlen
 
 Der Rat entscheidet auf Grund eines Berichtes der Rechts- und Justizkommission über die Gültigkeit der Wahl seiner Mitglieder.
 2
-Personen, deren Wahl bestritten ist, begeben sich während der Behandlung
-der Wahlbeschwerden in Ausstand.
+Personen, deren Wahl bestritten ist, begeben sich während der Behandlung der
+Wahlbeschwerden in Ausstand.
 §6
 
 Gottesdienst und Vereidigung
@@ -157,10 +157,8 @@ Mitglied einer solchen Kommission mehr dem Kantonsrat an, so erstattet die
 Kommission ihren Bericht schriftlich.
 III. Organe des Kantonsrates
 
-1. Präsident
+1. Präsident 7
 §9
-
-7
 
 8
 
@@ -183,12 +181,10 @@ Er vertritt den Kantonsrat nach aussen und unterzeichnet mit dem Protokollführe
 6
 Er bezeichnet nötigenfalls Ersatzstimmenzähler.
 
-1a. Ratsleitung
+1a. Ratsleitung 9
 § 10
 
 10
-
-9
 
 Zusammensetzung und Wahl
 
@@ -207,9 +203,10 @@ Beschlussfähigkeit
 
 1
 
-Die Ratsleitung ist beschlussfähig, wenn mindestens die Hälfte ihrer Mitglieder anwesend ist. Der Präsident nimmt an den Abstimmungen und Wahlen teil
-und trifft bei Stimmengleichheit den Stichentscheid. Im Übrigen gelten die für
-die Kommissionen festgelegten Verfahrensvorschriften.
+Die Ratsleitung ist beschlussfähig, wenn mindestens die Hälfte ihrer Mitglieder
+anwesend ist. Der Präsident nimmt an den Abstimmungen und Wahlen teil und
+trifft bei Stimmengleichheit den Stichentscheid. Im Übrigen gelten die für die
+Kommissionen festgelegten Verfahrensvorschriften.
 2
 Die Fraktionspräsidenten können sich an den Sitzungen der Ratsleitung durch
 ein Mitglied ihrer Fraktion vertreten lassen.
@@ -226,9 +223,7 @@ SRSZ 1.2.2008
 3
 
 142.110
-b) Sie schlägt dem Rat die Einsetzung von Spezialkommissionen und von
-ständigen Kommissionen im Sinne von § 12 Abs. 2 sowie die Mitgliederzahl
-dieser Kommissionen vor.
+b) Sie schlägt dem Rat die Einsetzung von Spezialkommissionen und von ständigen Kommissionen im Sinne von § 12 Abs. 2 sowie die Mitgliederzahl dieser Kommissionen vor.
 c) Sie wirkt bei der Wahl des Protokollführers mit.
 d) Sie legt in Absprache mit dem Regierungsrat die Sitzungstermine und das
 Geschäftsverzeichnis fest.
@@ -368,13 +363,11 @@ Einberufung
 
 1
 
-Die Vorsitzenden legen die Sitzungstermine so fest, dass den Mitgliedern
-genügend Zeit für die Vorbereitung zur Verfügung steht.
+Die Vorsitzenden legen die Sitzungstermine so fest, dass den Mitgliedern genügend Zeit für die Vorbereitung zur Verfügung steht.
 2
 Sie sorgen für eine beförderliche Behandlung der Geschäfte. Die Arbeiten sind
 so rechtzeitig abzuschliessen, dass den Mitgliedern und den Fraktionen des
-Kantonsrates vor einer Sitzung mindestens zwanzig Tage zum Studium der
-Berichte und Anträge zur Verfügung stehen.
+Kantonsrates vor einer Sitzung mindestens zwanzig Tage zum Studium der Berichte und Anträge zur Verfügung stehen.
 § 15
 
 Bekanntgabe der Berichte und Anträge
@@ -394,12 +387,11 @@ Informationsmittel
 1
 
 Die Kommissionen sind berechtigt, in sämtliche Akten des Beratungsgegenstandes Einsicht zu nehmen, vom Regierungsrat Berichte und Unterlagen zu
-verlangen, Mitglieder des Regierungsrates, Mitarbeiter der Verwaltung, Sachverständige und Vertreter interessierter Kreise anzuhören und im Einverständnis
-mit der Ratsleitung schriftliche Gutachten einzuholen.
+verlangen, Mitglieder des Regierungsrates, Mitarbeiter der Verwaltung, Sachverständige und Vertreter interessierter Kreise anzuhören und im Einverständnis mit
+der Ratsleitung schriftliche Gutachten einzuholen.
 2
-Der Departementsvorsteher ist berechtigt, der Anhörung von Mitarbeitern
-seines Departements, von Sachverständigen und von Vertretern interessierter
-Kreise beizuwohnen, Fragen zu stellen und ergänzende Auskünfte zu erteilen.
+Der Departementsvorsteher ist berechtigt, der Anhörung von Mitarbeitern seines Departements, von Sachverständigen und von Vertretern interessierter Kreise
+beizuwohnen, Fragen zu stellen und ergänzende Auskünfte zu erteilen.
 § 16a
 1
 
@@ -411,10 +403,9 @@ Die Kommissionen, welche die Oberaufsicht über den Regierungsrat und die
 kantonale Verwaltung, die Gerichte und Justizbehörden sowie über die Kantonalbank ausüben, haben auf Mängel und Missbräuche aufmerksam zu machen
 und die verantwortlichen Organe zur Abhilfe aufzufordern.
 2
-Sie erstatten dem Kantonsrat periodisch Bericht. Wollen sie die für Mängel
-und Missbräuche Verantwortlichen in ihrem Bericht bezeichnen, haben sie den
-entsprechenden Organen und Personen die Möglichkeit zur Stellungnahme
-einzuräumen.
+Sie erstatten dem Kantonsrat periodisch Bericht. Wollen sie die für Mängel und
+Missbräuche Verantwortlichen in ihrem Bericht bezeichnen, haben sie den entsprechenden Organen und Personen die Möglichkeit zur Stellungnahme einzuräumen.
+
 6
 
 142.110
@@ -435,7 +426,8 @@ dem Departementsvorsteher zu. Vorbehalten bleibt § 10b Bst. I.
 Der Departementsvorsteher darf die Entbindung vom Amtsgeheimnis nur verweigern, wenn und soweit die Geheimhaltung zur Wahrung überwiegender öffentlicher Interessen, zum Schutze der Persönlichkeit oder aus Rücksicht auf
 ein hängiges Verfahren geboten ist.
 3
-Besteht über Wahrnehmungen von Verwaltungsangelegenheiten eine besondere gesetzliche Pflicht zur Verschwiegenheit, so unterliegen auch die Kommissionsmitglieder dieser Pflicht.
+Besteht über Wahrnehmungen von Verwaltungsangelegenheiten eine besondere
+gesetzliche Pflicht zur Verschwiegenheit, so unterliegen auch die Kommissionsmitglieder dieser Pflicht.
 § 17
 
 22
@@ -521,12 +513,10 @@ Abs. 2 bei der Bestellung fest.
 4
 Die Ratsleitung kann die Aufgabenerfüllung in Pflichtenheften näher regeln.
 
-2a. Verfassungskommission
+2a. Verfassungskommission 26
 § 22
 
 27
-
-26
 
 Wahl und Zusammensetzung
 
@@ -555,7 +545,6 @@ des Kantonsrates.
 Werden sie als Vorsitzende der Verfassungskommission oder von Ausschüssen
 gewählt, steht ihnen bei der Beratung des Verfassungsentwurfs im Kantonsrat
 das Rede- und Antragsrecht, nicht jedoch das Stimmrecht zu.
-
 8
 
 142.110
@@ -631,7 +620,6 @@ Aufgaben
 
 Die Fraktionen umfassen die Mitglieder des Kantonsrates gleicher Parteizugehörigkeit. Die Angehörigen mehrerer Parteien können zusammen eine Fraktion
 bilden. Ein Ratsmitglied kann nicht mehr als einer Fraktion angehören.
-
 SRSZ 1.2.2008
 
 9
@@ -671,8 +659,8 @@ Der Regierungsrat bestimmt im Einvernehmen mit der Ratsleitung aus den
 Mitarbeitern der Staatskanzlei einen Protokollführer für die Verhandlungen des
 Kantonsrates.
 4
-Bei Verhinderung wird der Sekretär vom Stellvertreter des Staatsschreibers,
-der Protokollführer von einem durch den Regierungsrat zu bezeichnenden Mitarbeiter vertreten.
+Bei Verhinderung wird der Sekretär vom Stellvertreter des Staatsschreibers, der
+Protokollführer von einem durch den Regierungsrat zu bezeichnenden Mitarbeiter vertreten.
 2
 
 IIIa. Entschädigung des Kantonsrates
@@ -693,6 +681,7 @@ den halben Tag.
 Der Kantonsratspräsident, die Kommissionspräsidenten und die Leiter von
 Ausschüssen ständiger Kommissionen werden für Sitzungen, die sie leiten, mit
 dem doppelten Sitzungsgeld entschädigt.
+
 10
 
 142.110
@@ -736,8 +725,8 @@ ferner so oft der Präsident oder der Regierungsrat es für nötig findet, oder 
 2
 In der Regel findet jeden Monat (ausgenommen Januar, Juli und August) an
 einem Mittwoch eine Sitzung des Kantonsrates statt. Die Ratsleitung legt in
-Absprache mit dem Regierungsrat die Termine für ein Kalenderjahr fest und
-gibt sie den Mitgliedern sowie der Öffentlichkeit bekannt.
+Absprache mit dem Regierungsrat die Termine für ein Kalenderjahr fest und gibt
+sie den Mitgliedern sowie der Öffentlichkeit bekannt.
 3
 Die Sitzungen dauern in der Regel einen Tag.
 § 31
@@ -775,7 +764,7 @@ SRSZ 1.2.2008
 2
 
 Geschäfte, die in der Einladung nicht aufgeführt sind, können nur behandelt
-werden, wenn sie zu Sitzungsbeginn durch Ratsbeschluss als dringlich bezeichnet werden. Mit der Dringlicherkärung kann auch die Behandlung am nächstfolgenden Sitzungstag beschlossen werden.
+werden, wenn sie zu Sitzungsbeginn durch Ratsbeschluss als dringlich bezeichnet werden. Mit der Dringlicherklärung kann auch die Behandlung am nächstfolgenden Sitzungstag beschlossen werden.
 § 33
 
 43
@@ -808,6 +797,8 @@ im Druck dreissig Tage vor der Sommersitzung, der Voranschlag dreissig Tage
 vor der Wintersitzung zuzustellen.
 § 35
 
+45
+
 Berichte
 
 1
@@ -815,8 +806,8 @@ Berichte
 Die Vorlagen des Regierungsrates sind mit einem erläuternden Bericht zu
 versehen, der alle wesentlichen Erwägungen und die notwendigen Unterlagen
 (Pläne, Statistiken usw.) enthält. Die sich daraus ergebenden finanziellen und
-personellen Auswirkungen sind offenzulegen. Vom Regierungsrat erwogene
-Alternativlösungen sind kurz aufzuführen.
+personellen Folgen sowie die Auswirkungen auf Wirtschaft, Gesellschaft, Umwelt, Bezirke und Gemeinden sind offenzulegen, soweit dazu substanzielle Angaben möglich sind. Vom Regierungsrat erwogene Alternativlösungen sind kurz
+aufzuführen.
 2
 Den Kommissionsmitgliedern und den Fraktionspräsidenten ist ausserdem ein
 Verzeichnis jener Unterlagen vorzulegen, die zur Vorbereitung der Vorlage beigezogen wurden und in die Einsicht genommen werden kann.
@@ -849,7 +840,7 @@ Ist der Rat nicht mehr beschlussfähig, so ist die Sitzung aufzuheben.
 1
 2
 
-45
+46
 
 Öffentlichkeit der Verhandlungen
 
@@ -861,8 +852,7 @@ Ausnahmen können nur in öffentlicher Sitzung beschlossen werden.
 Immunität
 
 Gegen die Mitglieder des Kantonsrates und des Regierungsrates ist gemäss § 4
-der Strafprozessordnung die Strafverfolgung wegen Äusserungen in den Verhandlungen des Kantonsrates nur zulässig, wenn dieser dazu die Ermächtigung
-erteilt.
+der Strafprozessordnung die Strafverfolgung wegen Äusserungen in den Verhandlungen des Kantonsrates nur zulässig, wenn dieser dazu die Ermächtigung erteilt.
 § 40
 
 Protokoll: Inhalt
@@ -906,7 +896,7 @@ SRSZ 1.2.2008
 142.110
 § 43
 
-46
+47
 
 Genehmigung und Einsicht
 
@@ -914,14 +904,14 @@ Genehmigung und Einsicht
 
 Das Protokoll wird von der Ratsleitung genehmigt und hernach vom Präsidenten und vom Protokollführer unterzeichnet.
 2
-Das genehmigte Protokoll steht den Mitgliedern des Rates jederzeit zur Einsicht offen. Es wird jeweils an der nächsten Sitzung auf dem Kanzleitisch aufgelegt. Begehren um Berichtigung des Protokolls sind spätestens während
-dieser Sitzung anzubringen.
+Das genehmigte Protokoll steht den Mitgliedern des Rates jederzeit zur Einsicht offen. Es wird jeweils an der nächsten Sitzung auf dem Kanzleitisch aufgelegt. Begehren um Berichtigung des Protokolls sind spätestens während dieser
+Sitzung anzubringen.
 3
 Ist die Ratsleitung nicht bereit, einem Berichtigungsbegehren zu entsprechen,
 so entscheidet der Rat.
 § 44
 
-47
+48
 
 Summarisches Protokoll, Tonband
 
@@ -929,11 +919,11 @@ Summarisches Protokoll, Tonband
 
 Die Texte der gefassten Beschlüsse werden vom Sekretär oder vom Protokollführer sofort nach jeder Sitzung in einem summarischen Protokoll zusammengestellt und den Mitgliedern des Kantonsrates und des Regierungsrates mitgeteilt.
 2
-Die Tonbänder dürfen nur mit Bewilligung der Ratsleitung des Kantonsrates
-vor Dritten abgespielt werden.
+Die Tonbänder dürfen nur mit Bewilligung der Ratsleitung des Kantonsrates vor
+Dritten abgespielt werden.
 § 45
 
-48
+49
 
 Redaktionelle Bereinigung
 
@@ -951,12 +941,12 @@ Stimme beiziehen.
 
 Veröffentlichung
 
-Die Beschlüsse des Kantonsrates werden im Amtsblatt veröffentlicht und, soweit es sich um Verfassungs-, Gesetzes- und Verordnungserlasse oder um
-Staatsverträge handelt, nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+Die Beschlüsse des Kantonsrates werden im Amtsblatt veröffentlicht und, soweit
+es sich um Verfassungs-, Gesetzes- und Verordnungserlasse oder um Staatsverträge handelt, nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 § 47
 1
 
-49
+50
 
 Berichte an die Stimmberechtigten
 
@@ -975,15 +965,15 @@ Bericht zu verfassen.
 142.110
 § 48
 
-50
+51
 
 Presse, Radio und Fernsehen
 
 1
 
 Den Vertretern der Presse wird im Ratssaal ein geeigneter Platz eingeräumt.
-Die Staatskanzlei stellt jenen Pressevertretern, die sich darum bewerben,
-sämtliche für den Kantonsrat bestimmten Vorlagen zu, soweit sie nicht in geheimer Beratung zu behandeln sind.
+Die Staatskanzlei stellt jenen Pressevertretern, die sich darum bewerben, sämtliche für den Kantonsrat bestimmten Vorlagen zu, soweit sie nicht in geheimer
+Beratung zu behandeln sind.
 3
 Radio- und Fernsehaufnahmen der Ratsverhandlungen können nur mit Bewilligung der Ratsleitung durchgeführt werden.
 2
@@ -991,7 +981,7 @@ Radio- und Fernsehaufnahmen der Ratsverhandlungen können nur mit Bewilligung de
 V. Beratungsgegenstände
 § 49
 
-51
+52
 
 Aufzählung
 
@@ -1010,7 +1000,7 @@ f) mündliche Fragen von Ratsmitgliedern gemäss § 58.
 
 § 50
 
-52
+53
 
 Berichte und Planungen
 
@@ -1019,13 +1009,12 @@ Berichte und Planungen
 Der Regierungsrat unterbreitet dem Kantonsrat die gesetzlich vorgesehenen
 Berichte und Planungen sowie entsprechende Gesetzgebungsprogramme.
 2
-Der Regierungsrat kann dem Kantonsrat weitere Berichte und Planungen
-vorlegen. Der Kantonsrat kann ihn durch Motion hierzu verhalten.
+Der Regierungsrat kann dem Kantonsrat weitere Berichte und Planungen vorlegen. Der Kantonsrat kann ihn durch Motion hierzu verhalten.
 3
 Der Kantonsrat nimmt hievon mit oder ohne Zustimmung Kenntnis; über Gesetzgebungsprogramme fasst er Beschluss.
 § 51
 
-53
+54
 
 Einzelinitiative
 
@@ -1035,9 +1024,8 @@ Will ein Ratsmitglied eine Anregung im Sinne von § 33 der Kantonsverfassung
 vorbringen (Einzelinitiative), so hat es diese durch einen formulierten Text oder
 eine allgemeine Anregung mit einer kurzen Begründung dem Sekretariat zuhanden des Präsidenten schriftlich einzureichen.
 2
-Die Einzelinitiative wird einer Kommission überwiesen. Diese holt die Stellungnahme des Regierungsrates ein und unterbreitet dem Kantonsrat Bericht
-und Antrag.
-
+Die Einzelinitiative wird einer Kommission überwiesen. Diese holt die Stellungnahme des Regierungsrates ein und unterbreitet dem Kantonsrat Bericht und
+Antrag.
 SRSZ 1.2.2008
 
 15
@@ -1045,13 +1033,11 @@ SRSZ 1.2.2008
 142.110
 3
 
-Der Kantonsrat entscheidet über die Erheblichkeit. Beschliesst er sie, so
-beauftragt er die Kommission oder den Regierungsrat, ihm einen bereinigten
-Text vorzulegen, sofern er nicht einen bereits formulierten Text unverändert
-genehmigt hat.
+Der Kantonsrat entscheidet über die Erheblichkeit. Beschliesst er sie, so beauftragt er die Kommission oder den Regierungsrat, ihm einen bereinigten Text
+vorzulegen, sofern er nicht einen bereits formulierten Text unverändert genehmigt hat.
 § 52
 
-54
+55
 
 Motion
 
@@ -1066,42 +1052,43 @@ Die Motion ist für den Regierungsrat verbindlich, wenn sie der Kantonsrat
 erheblich erklärt hat.
 § 53
 
-55
+56
 
 Postulat
 
 1
 
-Mit dem Postulat wird der Regierungsrat aufgefordert, zu prüfen, ob über
-einen bestimmten Gegenstand dem Kantonsrat eine Vorlage zu unterbreiten
-oder ob eine andere Massnahme zu treffen ist.
+Mit dem Postulat wird der Regierungsrat aufgefordert, zu prüfen, ob über einen
+bestimmten Gegenstand dem Kantonsrat eine Vorlage zu unterbreiten oder ob
+eine andere Massnahme zu treffen ist.
 2
 Der Regierungsrat antwortet dem Kantonsrat vor der Sitzung schriftlich, ob er
-die Frage für prüfenswert hält und stellt Antrag, ob das Postulat erheblich erklärt werden soll. Eine Diskussion findet statt, wenn ein Mitglied sie verlangt.
+die Frage für prüfenswert hält und stellt Antrag, ob das Postulat erheblich erklärt
+werden soll. Eine Diskussion findet statt, wenn ein Mitglied sie verlangt.
 3
 Das Postulat ist erledigt, wenn der Kantonsrat es nicht erheblich erklärt hat,
 oder wenn der Regierungsrat dem Kantonsrat eine Vorlage zugeleitet oder einen
 Bericht erstattet hat.
 § 54
 
-56
+57
 
 Interpellation
 
 1
 
-Mit der Interpellation kann vom Regierungsrat über jede in seiner Zuständigkeit liegende Angelegenheit der Staatsverwaltung und der allgemeinen Volkswohlfahrt Auskunft verlangt werden.
+Mit der Interpellation kann vom Regierungsrat über jede in seiner Zuständigkeit
+liegende Angelegenheit der Staatsverwaltung und der allgemeinen Volkswohlfahrt Auskunft verlangt werden.
 2
-Der Regierungsrat stellt dem Kantonsrat vor der Sitzung eine schriftliche
-Antwort zu.
+Der Regierungsrat stellt dem Kantonsrat vor der Sitzung eine schriftliche Antwort zu.
 3
-Nach der Antwort des Regierungsrates kann der Interpellant erklären, ob er
-von der Antwort befriedigt ist oder nicht. Eine Diskussion findet statt, wenn ein
+Nach der Antwort des Regierungsrates kann der Interpellant erklären, ob er von
+der Antwort befriedigt ist oder nicht. Eine Diskussion findet statt, wenn ein
 Ratsmitglied sie verlangt.
 § 55
 1
 
-57
+58
 
 Eingabe und Begründung
 
@@ -1110,25 +1097,27 @@ begründen.
 2
 Stehen Motionen und Postulate mit einem beim Kantonsrat anhängigen Beratungsgegenstand im Zusammenhang, so sind sie in der Regel mit diesem zu
 erledigen und gleich gewöhnlichen Anträgen zu behandeln.
+
 16
 
 142.110
 § 56
 
-58
+59
 
 Beantwortung
 
 1
 
-Einzelinitiativen müssen spätestens ein Jahr, Motionen, Postulate und Interpellationen spätestens sechs Monate nach ihrer Einreichung schriftlich beantwortet werden, soweit nicht der Vorstoss eine längere Frist vorgibt oder die
-Dringlichkeit gemäss § 32 Abs. 2 beschlossen wird.
+Einzelinitiativen müssen spätestens ein Jahr, Motionen, Postulate und Interpellationen spätestens sechs Monate nach ihrer Einreichung schriftlich beantwortet
+werden, soweit nicht der Vorstoss eine längere Frist vorgibt oder die Dringlichkeit
+gemäss § 32 Abs. 2 beschlossen wird.
 2
 Der Regierungsrat orientiert im Rechenschaftsbericht über den Stand der
 Erledigung erheblich erklärter und über die geplante Behandlung nicht fristgerecht beantworteter parlamentarischer Vorstösse.
 § 56a
 
-59
+60
 
 Vollzug von Einzelinitiativen, Motionen und Postulaten
 
@@ -1141,7 +1130,7 @@ Der Kantonsrat kann die Frist auf begründeten Antrag hin verlängern. Der
 Antrag ist drei Monate vor Fristablauf zu stellen.
 § 57
 
-60
+61
 
 Kleine Anfrage
 
@@ -1170,7 +1159,7 @@ nahe, einen parlamentarischen Vorstoss zu unternehmen.
 Eine Diskussion findet nicht statt.
 § 59
 
-61
+62
 
 Petition
 
@@ -1198,26 +1187,26 @@ Die Rechts- und Justizkommission kann betroffene Behörden zur Stellungnahme ein
 Die Rechts- und Justizkommission erstattet dem Kantonsrat Bericht und Antrag:
 a) auf Kenntnisnahme;
 b) auf Kenntnisnahme mit unverbindlicher Empfehlung an eine Behörde;
-c) auf Kenntnisnahme und Eingabe der Petition an den Regierungsrat als
-Motion oder Postulat.
+c) auf Kenntnisnahme und Eingabe der Petition an den Regierungsrat als Motion oder Postulat.
 VI. Verfahren
 
 1. Beratung
 § 60
 
-62
+63
 
 Eröffnung, Präsenzkontrolle
 
 1
 
-Die Verhandlungen des Kantonsrates beginnen mit der Verrichtung eines stillen Gebetes, worauf der Präsident die Sitzung eröffnet.
+Die Verhandlungen des Kantonsrates beginnen mit der Verrichtung eines stillen
+Gebetes, worauf der Präsident die Sitzung eröffnet.
 2
 Die Ratsmitglieder bescheinigen ihre Anwesenheit durch Unterzeichnung von
 Präsenzlisten, die während der Sitzung in Umlauf gesetzt werden.
 § 61
 
-63
+64
 
 Reihenfolge der Behandlung
 
@@ -1236,7 +1225,8 @@ Referenten
 
 1
 
-Referent ist der Berichterstatter der Kommission oder, wenn keine Kommission das Geschäft behandelt hat, der zuständige Departementsvorsteher.
+Referent ist der Berichterstatter der Kommission oder, wenn keine Kommission
+das Geschäft behandelt hat, der zuständige Departementsvorsteher.
 2
 Zu Beginn der Beratung über die Staatsrechnung und den Voranschlag hält der
 Vorsteher des Finanzdepartements ein Eintretensreferat. Im Übrigen referieren
@@ -1244,7 +1234,7 @@ die Berichterstatter der Staatswirtschaftskommission.
 § 63
 1
 
-64
+65
 
 Beratung der Vorlagen
 
@@ -1255,6 +1245,7 @@ nicht unterbleiben darf, namentlich bei Volksbegehren, Voranschlägen, Nachkredi
 Wird Eintreten beschlossen, so kann die Detailberatung abschnitts- oder paragraphenweise stattfinden.
 3
 Über jede bereinigte Vorlage wird eine Schlussabstimmung durchgeführt.
+
 18
 
 142.110
@@ -1283,7 +1274,7 @@ Am Ende der Beratung kann der Rat eine zweite Lesung der Vorlage beschliessen. D
 Verfassungsvorlagen sind immer ein zweites Mal zu lesen.
 § 66
 
-65
+66
 
 Wortbegehren, Redezeit
 
@@ -1317,7 +1308,7 @@ wenn alle vorher angemeldeten Redner gesprochen oder auf das Wort verzichtet
 haben.
 § 68
 
-66
+67
 
 Form der Meinungsäusserung, Ordnungsruf, Wortentzug
 
@@ -1400,7 +1391,7 @@ Ein Wiedererwägungsbeschluss bedarf einer Zweidrittelsmehrheit der Stimmenden.
 142.110
 § 74
 
-67
+68
 
 Form der Abstimmungen
 
@@ -1410,8 +1401,7 @@ Die Mitglieder des Kantonsrates stimmen nach Anordnung des Präsidenten
 durch Aufheben der Hand oder durch Erheben von den Sitzen.
 2
 20 Mitglieder können eine geheime Abstimmung oder eine Abstimmung durch
-Namensaufruf verlangen. Werden sowohl geheime Abstimmung als auch Abstimmung durch Namensaufruf von je 20 Mitgliedern verlangt, so wird die
-Abstimmung in der Form durchgeführt, die mehr Stimmen auf sich vereinigt.
+Namensaufruf verlangen. Werden sowohl geheime Abstimmung als auch Abstimmung durch Namensaufruf von je 20 Mitgliedern verlangt, so wird die Abstimmung in der Form durchgeführt, die mehr Stimmen auf sich vereinigt.
 3
 Über Ordnungsanträge kann nur durch Handmehr oder Erheben von den Sitzen
 abgestimmt werden.
@@ -1419,7 +1409,7 @@ abgestimmt werden.
 Für geheime Sachabstimmungen gilt § 80 sinngemäss.
 § 75
 
-68
+69
 
 Feststellung und Eröffnung der Abstimmungsergebnisse
 
@@ -1466,13 +1456,13 @@ Geheime Wahlen
 Durch geheime Wahlen werden gewählt:
 a) der Landammann und der Landesstatthalter;
 b) die Präsidenten und die Mitglieder des Kantonsgerichtes, des Verwaltungsgerichtes und des kantonalen Strafgerichtes;
+
 SRSZ 1.2.2008
 
 21
 
 142.110
-c) der Bankrat, die Bankkommission nebst zwei Ersatzmännern sowie der
-Präsident des Bankrates und der Bankkommission;
+c) der Bankrat, die Bankkommission nebst zwei Ersatzmännern sowie der Präsident des Bankrates und der Bankkommission;
 d) die Mitglieder des Erziehungsrates;
 e) der Staatsschreiber und der Staatsanwalt.
 § 78
@@ -1482,7 +1472,7 @@ Offene Wahlen
 Durch offenes Handmehr oder Erheben von den Sitzen werden alle Kommissionen bestellt und alle übrigen Wahlen vorgenommen.
 § 79
 
-69
+70
 
 § 80
 
@@ -1515,14 +1505,14 @@ durch den Standesweibel zu vernichten.
 VII. Schlussbestimmungen
 § 82
 
-70
+71
 
 Änderung bisherigen Rechts
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 a) Gesetz über die Wahlen und Abstimmungen vom 15. Oktober 1970:
 
-71
+72
 
 § 53 Abs.2
 Der Regierungsrat übermittelt sie an die zuständige Kommission, die dem Kantonsrat Bericht und Antrag erstattet.
@@ -1530,7 +1520,7 @@ Der Regierungsrat übermittelt sie an die zuständige Kommission, die dem Kanton
 
 142.110
 b) Verordnung über die Organisation des Regierungsrates und der kantonalen
-72
+73
 Verwaltung vom 27. November 1986:
 
 § 3 Abs. 3 (neu)
@@ -1538,21 +1528,21 @@ Der Regierungsrat informiert den Kantonsrat periodisch, mindestens einmal pro
 Legislaturperiode, über seine Beurteilung der Entwicklung und die wesentlichen
 Ziele und Mittel des staatlichen Handelns.
 c) Verordnungen über die Besoldung der Behörden und das Dienstverhältnis des
-73
+74
 Staatspersonals vom 20. November 1968:
 
 § 16
 wird aufgehoben.
-d) Verordnung über den Strafprozess im Kanton Schwyz vom 28. August
-74
-1974:
+d) Verordnung über den Strafprozess im Kanton Schwyz vom 28. August 1974:
+
+75
 
 § 172 Bst. b
 (Das Recht der Begnadigung wird ausgeübt:)
 b) in den übrigen Fällen von der zuständigen Kommission des Kantonsrates.
 e) Planungs- und Baugesetz vom 14. Mai 1987:
 
-75
+76
 
 § 8 Abs. 3
 Die zuständige Kommission des Kantonsrates begleitet die Richtplanung, gibt
@@ -1565,8 +1555,7 @@ b) §§ 16 Abs. 2 sowie 29 Abs. 3 und 4 werden die Begriffe ”Beamter” und
 ”Angestellter” durch ”Mitarbeiter”;
 c) §§ 9 Abs. 1, 29 Abs. 2 und 3, 43 Abs. 1 und 3, 44 Abs. 2, 45 Abs. 1 und
 2, und 48 Abs. 3 wird der Begriff ”Büro” durch ”Ratsleitung”;
-d) § 59 Abs. 1, 3 und 4 wird der Begriff ”Petitionskommission” durch
-”Rechts- und Justizkommission”
+d) § 59 Abs. 1, 3 und 4 wird der Begriff ”Petitionskommission” durch ”Rechtsund Justizkommission”
 ersetzt.
 § 83
 
@@ -1579,7 +1568,7 @@ dem fakultativen Referendum unterstellt.
 2
 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-76
+77
 Das Büro des Kantonsrates bezeichnet den Zeitpunkt des lnkrafttretens.
 
 SRSZ 1.2.2008
@@ -1602,7 +1591,7 @@ Interkantonalen Geschäftsprüfungskommissionen bleiben bis zu einem allfällige
 
 Anhang:
 
-77
+78
 
 Aufgabenbereiche der ständigen Kommissionen des Kantonsrates
 
@@ -1658,16 +1647,13 @@ Vorberatung von Vorlagen, welche die Bereiche Gesundheit, Heime und
 Spitäler, Sozialhilfe und Sozialversicherung sowie Lebensmittel- und Seuchenpolizei betreffen
 Vorberatung von Bürgerrechtsvorlagen
 
-Konkordatskommission
+Konkordatskommission 79
 -
-
-78
 
 Information über Aufnahme, Gegenstand und Verlauf von Konkordatsverhandlungen
 Abgabe von Stellungnahmen und Empfehlungen zu wichtigen Entscheidungen und zu Verhandlungen
 Vorberatung von Vorlagen über den Beitritt zu neuen oder geänderten Konkordaten und über den Austritt aus Konkordaten
-Unterbreitung von Wahlvorschlägen für die Mitglieder Interkantonaler
-Geschäftsprüfungskommissionen
+Unterbreitung von Wahlvorschlägen für die Mitglieder Interkantonaler Geschäftsprüfungskommissionen
 Regelung der Berichterstattung über die Tätigkeit Interkantonaler Geschäftsprüfungskommissionen in Absprache mit der Staatswirtschaftskommission.
 
 Aufsichtskommission für die Kantonalbank
@@ -1675,28 +1661,26 @@ Aufsichtskommission für die Kantonalbank
 
 vgl. § 16 des Gesetzes über die Schwyzer Kantonalbank
 
-79
+80
 
 1
 
 GS 16-841 mit Änderungen vom 27. Januar 1988 (GS 17-738), vom 27. Januar 1993 (GS 18325), vom 16. September 1998 (GS 19-317), vom 26. Juni 2003 (GS 20-416), vom 25. Mai
-2005 (GS 21-26), vom 15. Februar 2006 (GS 21-60) und vom 28. März 2007 (GS 21-117c).
+2005 (GS 21-26), vom 15. Februar 2006 (GS 21-60), vom 28. März 2007 (GS 21-117c) und
+vom 25. April 2007 (GS 21-126).
 2
 Neu eingefügt am 16. September 1998.
 3
-4
-5
-6
-7
-
 Neu eingefügt am 16. September 1998.
+4
 Fassung vom 16. September 1998.
+5
 Abs. 1 in der Fassung vom 16. September 1998.
+6
 Abs. 1 in der Fassung vom 16. September 1998.
+7
 Fassung vom 16. September 1998.
-
 8
-
 Die früheren Abs. 2-4 wurden in der Fassung vom 27. Januar 1988 zu Abs. 3-5; Abs. 1, 2, 5
 und 6 sowie Randtitel in der Fassung vom 16. September 1998.
 9
@@ -1712,13 +1696,10 @@ Abs. 1 und 2 sowie Randtitel in der Fassung vom 16. September 1998 (Abs. 3 und 4
 11
 Neu eingefügt am 16. September 1998.
 12
-13
-
 Neu eingefügt am 16. September 1998.
+13
 Abs. 2, 3 und 4 in der Fassung vom 16. September 1998.
-
 14
-
 Abs. 1 Bst. f in der Fassung vom 15. Februar 2006, dabei wird der bisherige Bst. f zu Bst. g;
 Abs. 3 (neu) in der Fassung vom 16. September 1998.
 15
@@ -1730,154 +1711,146 @@ der Fassung vom 16. September 1998.
 17
 Fassung vom 15. Februar 2006.
 18
-
 Abs. 1 in der Fassung vom 27. Januar 1988 und Abs. 2 in der Fassung vom 16. September
 1998.
 19
 Fassung vom 16. September 1998.
 20
+Neu eingefügt am 16. September 1998.
 21
-22
-23
-24
-25
-26
-27
-28
-29
-30
-31
-32
-33
-34
-35
-36
-37
-38
-39
-40
-41
-42
-43
-44
-45
-46
-47
-48
-49
-50
-51
-52
-
-Neu eingefügt am 16. September 1998.
 Bisheriger § 16a wird zu § 16b sowie Abs. 1 in der Fassung vom 16. September 1998.
+22
 Fassung vom 16. September 1998.
-Abs. 3 in der Fassung vom 16. September 1998 und Abs. 4 in der Fassung vom 26. Juni 2003.
+23
+Abs. 3 in der Fassung vom 16. September 1998 und Abs. 4 in der Fassung vom 26. Juni
+2003.
+24
 Neu eingefügt am 16. September 1998.
+25
 Abs. 1-3 sowie Randtitel in der Fassung vom 16. September 1998; Abs. 4 aufgehoben.
+26
 Neu eingefügt am 15. Mai 2005.
+27
 Neu eingefügt am 15. Mai 2005.
+28
 Neu eingefügt am 15. Mai 2005.
+29
 Neu eingefügt am 15. Mai 2005.
+30
 Neu eingefügt am 15. Mai 2005.
+31
 Neu eingefügt am 15. Mai 2005.
+32
 Neu eingefügt am 15. Mai 2005.
+33
 Aufgehoben am 16. September 1998.
+34
 Abs. 3 neu eingefügt am 27. Januar 1988.
+35
 Abs. 2, 3 und 4 in der Fassung vom 16. September 1998.
+36
 Neu eingefügt am 16. September 1998.
+37
 Fassung vom 28. März 2007.
+38
 Fassung vom 28. März 2007.
+39
 Fassung vom 28. März 2007.
+40
 Abs. 1-3 sowie Randtitel in der Fassung vom 16. September 1998.
+41
 Fassung vom 16. September 1998.
+42
 Fassung vom 16. September 1998.
+43
 Abs. 2 in der Fassung vom 16. September 1998.
+44
 Abs. 3 in der Fassung vom 16. September 1998.
+45
+Abs. 1 in der Fassung vom 25. April 2007.
+46
 Abs. 3 am 27. Januar 1988 aufgehoben.
+47
 Fassung vom 16. September 1998.
+48
 Fassung vom 16. September 1998.
+49
 Fassung vom 16. September 1998.
+50
 Abs. 2 und 3 in der Fassung vom 16. September 1998.
+51
 Abs. 3 in der Fassung vom 16. September 1998.
+52
 Abs. 2 Bst. c in der Fassung vom 16. September 1998.
-Abs. 1-3 sowie Randtitel in der Fassung vom 16. September 1998.
-
 26
 
 142.110
 53
-54
-55
-56
 
+Abs. 1-3 sowie Randtitel in der Fassung vom 16. September 1998.
 Abs. 1 in der Fassung vom 16. September 1998.
+55
 Abs. 2 und 3 (neu) in der Fassung vom 27. Januar 1988.
+56
 Abs. 2 in der Fassung vom 16. September 1998.
-Abs. 2 Fassung vom 16. September 1998 und Abs. 3 (neu) Fassung vom 27. Januar 1988.
-
 57
-
+Abs. 2 Fassung vom 16. September 1998 und Abs. 3 (neu) Fassung vom 27. Januar 1988.
+58
 Abs. 2 Fassung vom 27. Januar 1988 und Abs. 3 aufgehoben; Abs. 1 in der Fassung vom 16.
 September 1998.
-58
-Abs. 1 in der Fassung vom 26. Juni 2003 und Abs. 2 in der Fassung vom 27. Januar 1988.
 59
+Abs. 1 in der Fassung vom 26. Juni 2003 und Abs. 2 in der Fassung vom 27. Januar 1988.
 60
-61
-62
-63
-64
-65
-
 Neu eingefügt am 26. Juni 2003.
+61
 Abs. 2 in der Fassung vom 27. Januar 1993.
+62
 Abs. 1, 3 und 4 in der Fassung vom 16. September 1998.
+63
 Abs. 1 in der Fassung vom 16. September 1998.
+64
 Fassung vom 16. September 1998.
+65
 Abs. 1 in der Fassung vom 27. Januar 1988.
-Abs. 1 in der Fassung vom 26. Juni 2003.
-
 66
-
+Abs. 1 in der Fassung vom 26. Juni 2003.
+67
 Abs. 1 in der Fassung vom und Abs. 2 neu eingefügt am 26. Juni 2003. Die bisherigen Abs. 2
 bis 5 werden zu Abs. 3 bis 6.
-67
-Abs. 2 und 4 in der Fassung vom 27. Januar 1988.
 68
-
-Abs. 1 und 3 in der Fassung vom 27. Januar 1988, wo die früheren Abs. 2 und 3 zu Abs. 4 und
-5 wurden; Abs. 2 in der Fassung vom 16. September 1998.
+Abs. 2 und 4 in der Fassung vom 27. Januar 1988.
 69
-Aufgehoben am 16. September 1998.
+Abs. 1 und 3 in der Fassung vom 27. Januar 1988, wo die früheren Abs. 2 und 3 zu Abs. 4
+und 5 wurden; Abs. 2 in der Fassung vom 16. September 1998.
 70
+Aufgehoben am 16. September 1998.
 71
-72
-73
-74
-75
-
 Fassung vom 16. September 1998.
+72
 SRSZ 120.100.
+73
 SRSZ 143.110.
+74
 SRSZ 140.510.
+75
 SRSZ 233.110.
-SRSZ 400.100.
-
 76
-
-Auf den 1. August 1977 in Kraft getreten (GS 16-856); Änderungen vom 27. Januar 1988 sind
-am 1. Juni 1988 (GS 17-742), vom 27. Januar 1993 am 1. Juni 1993 (GS 18-326), vom 16.
-September 1998 am 1. Dezember 1998 (§§ 29a bis 29c am 1. Januar 1999, Abl 1998 1332),
-vom 26. Juni 2003 am 1. September 2003 (Abl 2003 1284), vom 25. Mai 2005 am 18. November 2005 (Abl 2005 1850), vom 15. Februar 2006 am 1. April 2006 (Abl 2006 548) und vom
-28. März 2007 am 1. Januar 2007 (Abl 2007 925) in Kraft getreten.
+SRSZ 400.100.
 77
-Neu angefügt am 16. September 1998.
+Auf den 1. August 1977 in Kraft getreten (GS 16-856); Änderungen vom 27. Januar 1988
+sind am 1. Juni 1988 (GS 17-742), vom 27. Januar 1993 am 1. Juni 1993 (GS 18-326), vom
+16. September 1998 am 1. Dezember 1998 (§§ 29a bis 29c am 1. Januar 1999, Abl 1998
+1332), vom 26. Juni 2003 am 1. September 2003 (Abl 2003 1284), vom 25. Mai 2005 am 18.
+November 2005 (Abl 2005 1850), vom 15. Februar 2006 am 1. April 2006 (Abl 2006 548),
+vom 28. März 2007 am 1. Januar 2007 (Abl 2007 925) und vom 25. April 2007 am 1. Januar
+2008 (Abl 2007 2001) in Kraft getreten.
 78
+Neu angefügt am 16. September 1998.
 79
-
 Neu eingefügt am 15. Februar 2006.
+80
 SRSZ 321.100.
+54
 
 SRSZ 1.2.2008
 
