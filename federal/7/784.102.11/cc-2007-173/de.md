@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/173"
 title: "Verordnung des BAKOM vom 9. März 2007 über Frequenzmanagement und Funkkonzessionen (VFKV)"
 short: "VFKV"
 lang: "de"
-version: "2007-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/173/20071001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-173-20071001-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/173/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-173-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 des Bundesamtes für Kommunikation
 über Frequenzmanagement und Funkkonzessionen
-vom 9. März 2007 (Stand am 1. Oktober 2007)
+vom 9. März 2007 (Stand am 1. Januar 2008)
 
 Das Bundesamt für Kommunikation (BAKOM),
 gestützt auf die Artikel 8 Absatz 2, 10 Absatz 4, 12, 16 Absatz 1, 32 und 56
@@ -31,37 +31,7 @@ Ausnahmen von der Konzessionspflicht
 
 Ausnahmen von der Konzessionspflicht nach Artikel 8 Absatz 1 Buchstaben a–d FKV sind in Anhang 1 dieser Verordnung geregelt.
 
-2 Frequenznutzungen nach Artikel 8 Absatz 1 Buchstabe e FKV sind Frequenznut-
-
-zungen mit Funkempfangsanlagen, die ausschliesslich benützt werden für den Empfang von:
-a.
-
-Navigationsfunkfeuern und Signalen von Navigationsfunksatelliten;
-
-b.
-
-Flugfunksendungen auf Frequenzen zwischen 108 und 137 MHz sowie auf
-der Frequenz 1090 MHz;
-
-c.
-
-Amateurfunksendungen;
-
-d.
-
-Jedermannsfunksendungen;
-
-e.
-
-Wettermeldungen;
-
-f.
-
-Erderkundungsdiensten;
-
-g.
-
-Normalfrequenz- und Zeitzeichen.
+2 …2
 
 Art. 2
 
@@ -78,16 +48,6 @@ b.
 die Benützung im Einverständnis mit der Führerin oder dem Führer des
 Luftfahrzeuges erfolgt.
 
-AS 2007 1023
-1
-SR 784.102.1
-
-1
-
-784.102.11
-
-Fernmeldeverkehr
-
 2 Die Benützung nicht konzessionspflichtiger Funkanlagen unterliegt keiner weite-
 
 ren Einschränkung.
@@ -102,6 +62,19 @@ Kennzeichnung der Sende- und Empfangsstellen
 
 Konzessionärin muss das in der Konzession festgelegte Ruf- oder Kennzeichen für jede am Funkverkehr teilnehmende Sende- oder Empfangsstelle mit
 einer Nummer oder einem anderen Zusatz ergänzen.
+
+AS 2007 1023
+1
+SR 784.102.1
+2
+Aufgehoben durch Ziff. I der V des BAKOM vom 30. Nov. 2007, mit Wirkung seit 1.
+Jan. 2008 (AS 2007 7087).
+
+1
+
+784.102.11
+
+Fernmeldeverkehr
 
 2 Sie muss das Ruf- oder Kennzeichen bei der Verbindungsaufnahme und anschlies-
 
@@ -137,14 +110,7 @@ Art. 6
 Frequenzbänder
 
 Für die Teilnahme am Amateurfunk stehen die folgenden Frequenzbänder zur Verfügung:
-
-2
-
-Frequenzmanagement und Funkkonzessionen - V des BAKOM
-
 a.
-
-784.102.11
 
 Inhaberinnen und Inhabern einer Amateurfunkkonzession CEPT oder einer
 Amateurfunkkonzession 1 oder 2:
@@ -159,6 +125,45 @@ Frequenzband
 7000,000 – 7100,000 kHz
 7100,000 – 7200,000 kHz
 10100,000 – 10150,000 kHz
+2
+
+Status für
+terrestrische
+Verbindungen
+
+Status für Verbindungen Maximale Senderüber Amateurfunkleistunga
+Satelliten
+
+sekundärb
+primär
+sekundärb
+sekundärb
+primär
+sekundärb
+sekundärb
+
+nicht zulässig
+nicht zulässig
+nicht zulässig
+nicht zulässig
+primär
+sekundärb
+nicht zulässig
+
+1 W ERPe
+1000 W
+1000 W
+1000 W
+1000 W
+100 W ERPe
+1000 W
+
+784.102.11
+
+Frequenzmanagement und Funkkonzessionen - V des BAKOM
+
+Frequenzband
+
 14000,000 – 14250,000 kHz
 14250,000 – 14350,000 kHz
 18068,000 – 18168,000 kHz
@@ -215,13 +220,6 @@ Verbindungen
 Status für Verbindungen Maximale Senderüber Amateurfunkleistunga
 Satelliten
 
-sekundärb
-primär
-sekundärb
-sekundärb
-primär
-sekundärb
-sekundärb
 primär
 primär
 primär
@@ -257,13 +255,6 @@ sekundärb
 sekundärb
 primär
 
-nicht zulässig
-nicht zulässig
-nicht zulässig
-nicht zulässig
-primär
-sekundärb
-nicht zulässig
 primär
 nicht zulässig
 primär
@@ -299,13 +290,6 @@ sekundärb
 sekundärb
 primär
 
-1 W ERPe
-1000 W
-1000 W
-1000 W
-1000 W
-100 W ERPe
-1000 W
 1000 W
 1000 W
 1000 W
@@ -341,32 +325,15 @@ primär
 10 W
 10 W
 
-3
-
-784.102.11
-b.
-
-Fernmeldeverkehr
-
-Inhaberinnen und Inhabern einer Amateurfunkkonzession 3:
-
+b. 3 Inhaberinnen und Inhabern einer Amateurfunkkonzession 3:
 Frequenzband
 
-144,000 –
-430,000 –
-435,000 –
-438,000 –
-a
+1810,000 –
+1850,000 –
+3
 
-b
-c
-d
-e
-
-146,000 MHz
-435,000 MHz
-438,000 MHz
-440,000 MHz
+1850,000 kHz
+2000,000 kHz
 
 Status für
 terrestrische
@@ -378,18 +345,53 @@ Satelliten
 
 primär
 sekundärb
-primär
-sekundärb
 
-primär
 nicht zulässig
-sekundärb
 nicht zulässig
 
-50 W
-50 W
-50 W
-50 W
+100 W
+100 W
+
+Fassung gemäss Ziff. I der V des BAKOM vom 30. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 7087).
+
+3
+
+784.102.11
+
+Fernmeldeverkehr
+
+Frequenzband
+
+3500,000 – 3800,000 kHz
+21000,000 – 21450,000 kHz
+28000,000 – 29700,000 kHz
+a
+
+b
+c
+d
+e
+
+Status für
+terrestrische
+Verbindungen
+
+Status für Verbindun- Maximale
+gen über Amateurfunk- Senderleistunga
+Satelliten
+
+sekundärb
+primär
+primär
+
+nicht zulässig
+primär
+primär
+
+100 W
+100 W
+100 W
 
 Die Spitzenleistung beim Senderausgang ist die Durchschnittsleistung, die ein Sender
 während einer Periode der Hochfrequenzschwingung bei der höchsten Spitze der
@@ -443,12 +445,6 @@ muss sie ihrem Rufzeichen den Zusatz «HBØ/» (HB Null Schrägstrich) voranstel
 im Fürstentum Liechtenstein, so muss sie ihrem Rufzeichen den Zusatz «HBØY/»
 (HB Null Yankee Schrägstrich) voranstellen.
 
-4
-
-Frequenzmanagement und Funkkonzessionen - V des BAKOM
-
-784.102.11
-
 3. Kapitel: Prüfungen der Funkerinnen und Funker
 Art. 8
 
@@ -458,6 +454,13 @@ Prüfungsanmeldung
 
 Anmeldung sind die Kopie eines amtlichen persönlichen Ausweises sowie für einen
 Fähigkeitsausweis nach Artikel 56 Absatz 1 Buchstaben a–c FKV ein Passfoto beizulegen.
+
+4
+
+Frequenzmanagement und Funkkonzessionen - V des BAKOM
+
+784.102.11
+
 2 Dem Antrag auf teilweisen Erlass von Prüfungen sind die erforderlichen Ausweise
 
 beizulegen.
@@ -507,13 +510,7 @@ Prüfungsvorschriften
 
 Anhang 2 regelt die Prüfungen zum Erwerb der Ausweise nach Artikel 56 Absatz 1
 FKV im Einzelnen.
-
-5
-
-784.102.11
 Art. 14
-
-Fernmeldeverkehr
 
 Nachprüfung
 
@@ -523,7 +520,13 @@ fung ablegen. Geprüft werden die Fächer, in denen das Resultat ungenügend war
 2 Wer die Nachprüfung nicht bestanden hat, kann die Prüfung erneut ablegen. Es
 
 werden alle Fächer geprüft.
+
+5
+
+784.102.11
 Art. 15
+
+Fernmeldeverkehr
 
 Fähigkeitsausweis
 
@@ -534,7 +537,7 @@ Gebührenerhebung
 
 1 Die Gebühren nach den Artikeln 6–9 der Verordnung des Bundesamtes für Kom-
 
-munikation vom 22. Dezember 19972 über Gebühren im Fernmeldebereich sind
+munikation vom 22. Dezember 19974 über Gebühren im Fernmeldebereich sind
 spätestens acht Tage vor der Prüfung einzuzahlen.
 2 Kandidatinnen und Kandidaten, die der Prüfung fernbleiben, müssen die Grund-
 
@@ -548,7 +551,7 @@ Art. 17
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des Bundesamtes für Kommunikation vom 9. Dezember 19973 über
+Die Verordnung des Bundesamtes für Kommunikation vom 9. Dezember 19975 über
 Frequenzmanagement und Funkkonzessionen wird aufgehoben.
 Art. 18
 
@@ -556,19 +559,21 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. April 2007 in Kraft.
 
-2
-3
+4
+5
 
 6
 
-SR 784.106.11
+[AS 1998 514, 1999 385, 2000 1099 3034, 2002 2128, 2003 4779, 2005 5147, 2006 4671,
+2007 1051. AS 2007 7101 Art. 32 Bst. b]
 [AS 1998 494, 1999 602, 2000 1090 3021, 2001 3392, 2002 2122, 2003 5197,
 2005 687 4629 5143, 2006 2917 4667]
 
 7
 
-4
-5
+7
+
+6
 
 59,750
 
@@ -580,9 +585,13 @@ kHz
 
 kHz
 
+135,000
+
 140,000
 
 148,500
+
+119,000 –
 
 135,000 –
 
@@ -590,11 +599,6 @@ kHz
 
 148,500 – 5000,000
 
-315,000 –
-
-kHz
-
-kHz
 dBµA/m (10m)
 
 dBµA/m (10m); Absenkung
@@ -615,10 +619,7 @@ dBµA/m (10m)
 
 dBµA/m (10m)
 
-–5
-
 –15
-dBµA/m (10m)
 
 dBµA/m (10m)
 
@@ -645,16 +646,66 @@ dBµA/m (10m)
 Maximale Leistung maximale Dichte
 oder maximale Feldstärke
 
-Fassung gemäss Ziff. I der V des BAKOM vom 17. Sept. 2007 (AS 2007 4429).
-Siehe SR 784.101.21 Anhang 2
+Induktive Anwendungen
 
-600,000
+Induktive Anwendungen
+
+Induktive Anwendungen
+
+Induktive Anwendungen
+
+Induktive Anwendungen
+
+Induktive Anwendungen
+
+Induktive Anwendungen
+
+Induktive Anwendungen
+
+Induktive Anwendungen (unmoduliert)
+
+Medizinal-Implantate
+
+Induktive Anwendungen
+
+Anwendung
+
+1005-09
+
+1005-08
+
+1005-07
+
+1005-01
+
+1005-01
+
+1005-01
+
+1005-01
+
+1005-01
+
+1005-06
+
+1006-01
+
+1005-01
+
+RIR7
+
+Anhang 16
+(Art. 1 Abs. 1)
+
+784.102.11
+
+Fassung gemäss Ziff. I der V des BAKOM vom 17. Sept. 2007 (AS 2007 4429). Bereinigt gemäss Ziff. II der V des BAKOM vom 30. Nov. 2007, in Kraft seit
+1. Jan. 2008 (AS 2007 7087).
+Siehe SR 784.101.21 Anhang 2
 
 kHz
 
-135,000
-
-119,000 –
+kHz
 
 kHz
 
@@ -693,72 +744,12 @@ kHz
 Frequenzbereich
 (Sammelfrequenzen)
 
-Medizinal-Implantate
-
-Induktive Anwendungen
-
-Induktive Anwendungen
-
-Induktive Anwendungen
-
-Induktive Anwendungen
-
-Induktive Anwendungen
-
-Induktive Anwendungen
-
-Induktive Anwendungen
-
-Induktive Anwendungen
-
-Induktive Anwendungen (unmoduliert)
-
-Medizinal-Implantate
-
-Induktive Anwendungen
-
-Anwendung
-
 Liste der Ausnahmen von der Konzessionspflicht nach Artikel 8 Absatz 1 Buchstaben a–d FKV
 
 Frequenzmanagement und Funkkonzessionen - V des BAKOM
 
-1006-03
-
-1005-09
-
-1005-08
-
-1005-07
-
-1005-01
-
-1005-01
-
-1005-01
-
-1005-01
-
-1005-01
-
-1005-06
-
-1006-01
-
-1005-01
-
-RIR5
-
-Anhang 14
-(Art. 1 Abs. 1)
-
-784.102.11
-
 8
 
-42
-9
-
 kHz
 
 kHz
@@ -792,8 +783,6 @@ kHz
 kHz
 
 kHz
-
-1500,000 – 7000,000
 
 1600,000 – 6700,000
 
@@ -827,11 +816,13 @@ kHz
 
 26990,000 – 27200,000
 
-dBµA/m (10m)
-
 dBµA/m (10m) @ 4234 kHz
 
 dBµA/m (10m) @ 4516 kHz
+
+dBµA/m (10m)
+
+dBµA/m (10m)
 
 dBµA/m (10m)
 
@@ -854,6 +845,10 @@ dBµA/m (10m)
 –7
 
 9
+
+9
+
+42
 
 42
 
@@ -895,22 +890,31 @@ dBµA/m (10m)
 
 7
 
-–8
-
 kHz
 
 457,200
+
+456,800 –
+
+–5
+
+1500,000 – 7000,000
+
+kHz
+–8
+
+600,000
+
+400,000 –
+
+Maximale Leistung maximale Dichte
+oder maximale Feldstärke
 
 kHz
 
 600,000
 
-456,800 –
-
-Maximale Leistung maximale Dichte
-oder maximale Feldstärke
-
-400,000 –
+315,000 –
 
 Frequenzbereich
 (Sammelfrequenzen)
@@ -955,6 +959,8 @@ Lawinenverschütteten-Suchgeräte
 
 Induktive Anwendungen (RFID et EAS)
 
+Medizinal-Implantate
+
 Anwendung
 
 1007-01
@@ -994,6 +1000,8 @@ Anwendung
 1003-01
 
 1005-14
+
+1006-03
 
 RIR
 
@@ -1422,6 +1430,7 @@ Maximale Leistung maximale Dichte
 oder maximale Feldstärke
 
 Allgemeiner Kurzstreckenfunk
+(DSSS/Sprache und Audio ausgeschlossen)
 
 Allgemeiner Kurzstreckenfunk
 (FHSS/Sprache und Audio ausgeschlossen)
@@ -1497,57 +1506,57 @@ RIR
 
 11
 
-868,100
-
-865,000
-
 868,000
 
-868,000
+868,600
 
-868,000
+868,600
 
-868,000
+868,000 –
 
-868,000
-
-870,000
-
-867,500
+868,000 –
 
 867,600
 
+865,600 –
+
+865,600 –
+
+867,500
+
 868,000
-
-868,600
-
-868,600
-
-864,100 –
-
-864,800 –
-
-865,000 –
-
-865,000 –
-
-865,000 –
-
-865,000 –
-
-865,000 –
 
 865,000 –
 
 865,500 –
 
-865,600 –
+868,000
 
-865,600 –
+865,000 –
 
-868,000 –
+868,000
 
-868,000 –
+868,000
+
+865,000 –
+
+870,000
+
+868,000
+
+865,000 –
+
+865,000 –
+
+865,000
+
+864,800 –
+
+865,000 –
+
+868,100
+
+864,100 –
 
 Frequenzbereich
 (Sammelfrequenzen)
@@ -1667,8 +1676,6 @@ Drahtlose Audioanlagen
 
 Drahtlose Telefone (CT2)
 
-(DSSS/Sprache und Audio ausgeschlossen)
-
 Anwendung
 
 1008-17
@@ -1707,7 +1714,13 @@ MHz
 
 MHz
 
+MHz
+
 1785,000 – 1800,000
+
+1795,000 – 1800,000
+
+10
 
 50
 
@@ -1807,6 +1820,8 @@ mW EIRP
 
 mW EIRP
 
+mW EIRP
+
 dBm/MHz EIRP (average)
 dBm/50MHz (peak)
 
@@ -1847,6 +1862,8 @@ Frequenzbereich
 
 Fernmeldeverkehr
 
+Drahtlose Audioanlagen
+
 Auf dem Körper getragene
 drahtlose Mikrofonanlagen
 
@@ -1882,6 +1899,8 @@ Allgemeiner Kurzstreckenfunk
 Alarmanlagen
 
 Anwendung
+
+1013-18
 
 1009-09
 
@@ -1919,21 +1938,43 @@ RIR
 
 MHz
 
+MHz
+
+MHz
+
+MHz
+
+MHz
+
+MHz
+
+MHz
+
+MHz
+
+MHz
+
+MHz
+
+MHz
+
+MHz
+
+MHz
+
+MHz
+
+1880,000 – 1900,000
+
+2200,000 – 2500,000
+
 2400,000 – 2483,500
 
-MHz
+2400,000 – 2483,500
 
-MHz
+2400,000 – 2483,500
 
-MHz
-
-MHz
-
-MHz
-
-MHz
-
-MHz
+2400,000 – 2483,500
 
 2446,000 – 2454,000
 
@@ -1949,32 +1990,13 @@ MHz
 
 2700,000 – 3400,000
 
-MHz
-
-MHz
-
-2400,000 – 2483,500
-
-MHz
-
-MHz
-
-2200,000 – 2500,000
-
-2400,000 – 2483,500
-
-MHz
-
-1880,000 – 1900,000
-
-2400,000 – 2483,500
-
-MHz
-
-1795,000 – 1800,000
+2700,000 – 3400,000
 
 Frequenzbereich
 (Sammelfrequenzen)
+
+–70
+–36
 
 –70
 –36
@@ -2007,7 +2029,8 @@ Frequenzbereich
 
 250
 
-10
+dBm/MHz EIRP (average)
+dBm/50MHz (peak)
 
 dBm/MHz EIRP (average)
 dBm/50MHz (peak)
@@ -2040,12 +2063,13 @@ dBM/MHz (peak)
 
 mW peak EIRP
 
-mW EIRP
-
 Maximale Leistung maximale Dichte
 oder maximale Feldstärke
 
 Frequenzmanagement und Funkkonzessionen - V des BAKOM
+
+Ultra-Breitband-Anwendungen (UWB)
+im Innern von Strassenfahrzeugen und Zügen
 
 Ultra-Breitband-Anwendungen (UWB)
 im Innern von Gebäuden
@@ -2075,9 +2099,9 @@ Baumaterialanalysen (BMA) mittels UltraBreitband (UWB)
 
 Drahtlose Telefone (DECT)
 
-Drahtlose Audioanlagen
-
 Anwendung
+
+1023-03
 
 1023-02
 
@@ -2104,8 +2128,6 @@ Anwendung
 1023-05
 
 0503-01
-
-1013-18
 
 RIR
 
@@ -2139,8 +2161,6 @@ MHz
 
 2700,000 – 3400,000
 
-2700,000 – 3400,000
-
 3400,000 – 3800,000
 
 3400,000 – 3800,000
@@ -2152,6 +2172,8 @@ MHz
 3800,000 – 4200,000
 
 3800,000 – 4200,000
+
+4200,000 – 4800,000
 
 4200,000 – 4800,000
 
@@ -2181,10 +2203,11 @@ dBm/MHz EIRP (average)
 dBm/50MHz (peak)
 
 dBm/MHz EIRP (average)
-dBm/50MHz (peak)
-
-dBm/MHz EIRP (average)
 dBm/50MHz EIRP (peak)
+
+–41,3 dBm/MHz EIRP (average)
+0
+dBm/50MHz (peak)
 
 –53,3 dBm/MHz EIRP (average)
 –12
@@ -2219,11 +2242,12 @@ dBm/50MHz EIRP (peak)
 –82
 –42
 
-–70
-–36
-
 Maximale Leistung maximale Dichte
 oder maximale Feldstärke
+
+Ultra-Breitband-Anwendungen (UWB) im
+Innern von Strassenfahrzeugen und Zügen
+mit TPC (Transmit Power Control)
 
 Ultra-Breitband-Anwendungen (UWB) im
 Innern von Strassenfahrzeugen und Zügen
@@ -2252,10 +2276,9 @@ Baumaterialanalysen (BMA) mittels UltraBreitband (UWB) mit LBT (Listen before Ta
 
 Baumaterialanalysen (BMA) mittels UltraBreitband (UWB)
 
-Ultra-Breitband-Anwendungen (UWB)
-im Innern von Strassenfahrzeugen und Zügen
-
 Anwendung
+
+1023-03
 
 1023-03
 
@@ -2277,8 +2300,6 @@ Anwendung
 
 1023-05
 
-1023-03
-
 RIR
 
 784.102.11
@@ -2289,53 +2310,53 @@ MHz
 
 MHz
 
-6000,000 – 8500,000
-
 MHz
-
-5250,000 – 5350,000
 
 MHz
 
 MHz
 
-5150,000 – 5250,000
-
-6000,000 – 8500,000
-
 MHz
 
-5000,000 – 8000,000
-
-5795,000 – 5805,000
-
 MHz
-
-4800,000 – 6000,000
 
 MHz
 
 MHz
 
-4800,000 – 6000,000
-
 MHz
 
 MHz
 
-4800,000 – 5000,000
-
-5725,000 – 5875,000
+MHz
 
 MHz
 
 4500,000 – 7000,000
 
+4800,000 – 5000,000
+
+4800,000 – 6000,000
+
+4800,000 – 6000,000
+
+5000,000 – 8000,000
+
+5150,000 – 5250,000
+
+5250,000 – 5350,000
+
 5470,000 – 5725,000
 
-MHz
+5725,000 – 5875,000
 
-4200,000 – 4800,000
+5795,000 – 5805,000
+
+6000,000 – 8500,000
+
+6000,000 – 8500,000
+
+6000,000 – 8500,000
 
 Frequenzbereich
 (Sammelfrequenzen)
@@ -2361,6 +2382,10 @@ dBm/50MHz (peak)
 
 dBm/MHz EIRP (average)
 dBM/50MHz (peak)
+
+–41,3 dBm/MHz EIRP (average)
+0
+dBm/50MHz EIRP (peak)
 
 –53,3 dBm/MHz EIRP (average)
 –12
@@ -2394,10 +2419,6 @@ dBm/50MHz EIRP (peak)
 
 –41,3 dBm EIRP/MHz
 
-–41,3 dBm/MHz EIRP (average)
-0
-dBm/50MHz (peak)
-
 Maximale Leistung maximale Dichte
 oder maximale Feldstärke
 
@@ -2413,9 +2434,11 @@ Frequenzmanagement und Funkkonzessionen - V des BAKOM
 
 1004-09
 
-1023-03
-
 RIR
+
+Ultra-Breitband-Anwendungen (UWB) im
+Innern von Strassenfahrzeugen und Zügen
+mit TPC (Transmit Power Control)
 
 Ultra-Breitband-Anwendungen (UWB) im
 Innern von Strassenfahrzeugen und Zügen
@@ -2430,6 +2453,8 @@ Allgemeiner Kurzstreckenfunk
 Drahtlose lokale Netze
 
 Drahtlose lokale Netze
+
+1023-03
 
 1023-03
 
@@ -2457,21 +2482,11 @@ Baumaterialanalysen (BMA) mittels UltraBreitband (UWB)
 
 Tank mit drahtloser Füllstandsmessung
 
-Ultra-Breitband-Anwendungen (UWB) im
-Innern von Strassenfahrzeugen und Zügen
-mit TPC (Transmit Power Control)
-
 Anwendung
 
 784.102.11
 
 16
-
-14,000
-
-17,300
-
-26,650
 
 24,250
 
@@ -2485,11 +2500,9 @@ Anwendung
 
 64,000
 
-13,400 –
+63,000
 
-17,100 –
-
-21,650 –
+61,500
 
 24,000 –
 
@@ -2503,37 +2516,59 @@ Anwendung
 
 57,000 –
 
+59,000 –
+
+61,000 –
+
+17,300
+
+26,650
+
+21,650 –
+
+14,000
+
+17,100 –
+
+10,600
+
+13,400 –
+
 MHz
 
 9500,000 – 9975,000
 
-GHz
-
-GHz
-
-GHz
-
-GHz
-
-GHz
-
-GHz
-
-GHz
-
-GHz
-
-GHz
-
-GHz
-
-GHz
+10,500 –
 
 MHz
 
 9200,000 – 9500,000
 
-10,600
+GHz
+
+GHz
+
+GHz
+
+GHz
+
+GHz
+
+GHz
+
+GHz
+
+GHz
+
+GHz
+
+GHz
+
+GHz
+
+GHz
+
+GHz
 
 MHz
 
@@ -2545,17 +2580,11 @@ MHz
 
 8500,000 – 10600,000
 
-10,500 –
-
-MHz
-
-8500,000 – 10600,000
-
 10,450 –
 
 MHz
 
-6000,000 – 8500,000
+8500,000 – 10600,000
 
 Frequenzbereich
 (Sammelfrequenzen)
@@ -2590,6 +2619,13 @@ mW EIRP
 
 mW EIRP
 
+100
+
+25
+mW EIRP
+
+dBW EIRP
+
 –41,3 dBm EIRP/MHz
 
 500
@@ -2623,13 +2659,13 @@ mW EIRP
 
 –65
 –25
-
-–41,3 dBm/MHz EIRP (average)
-0
-dBm/50MHz EIRP (peak)
 
 Maximale Leistung maximale Dichte
 oder maximale Feldstärke
+
+Allgemeiner Kurzstreckenfunk
+
+Punkt-zu-Punkt-Richtfunkanlagen
 
 Tank mit drahtloser Füllstandsmessung
 
@@ -2665,11 +2701,11 @@ Innern von Strassenfahrzeugen und Zügen
 Ultra-Breitband-Anwendungen (UWB) im
 Innern von Gebäuden
 
-Ultra-Breitband-Anwendungen (UWB) im
-Innern von Strassenfahrzeugen und Zügen
-mit TPC (Transmit Power Control)
-
 Anwendung
+
+1008-14
+
+0302-47
 
 1004-12
 
@@ -2703,54 +2739,44 @@ Anwendung
 
 1023-02
 
-1023-03
-
 RIR
 
 784.102.11
 
 17
 
-61,500
+246,000
 
-85,000
+244,000 –
 
-77,000
+GHz
+
+GHz
+
+GHz
 
 81,000
 
 123,000
 
-246,000
-
-61,000 –
-
-75,000 –
-
-76,000 –
-
 77,000 –
 
 122,000 –
 
-244,000 –
+GHz
+
+77,000
+
+76,000 –
+
+GHz
+
+85,000
+
+75,000 –
 
 Frequenzbereich
 (Sammelfrequenzen)
-
-GHz
-
-GHz
-
-GHz
-
-GHz
-
-GHz
-
-GHz
-
-mW EIRP
 
 100
 
@@ -2770,8 +2796,6 @@ W peak EIRP
 
 –41,3 dBm EIRP/MHz
 
-100
-
 Maximale Leistung maximale Dichte
 oder maximale Feldstärke
 
@@ -2787,8 +2811,6 @@ Strassentransport und Verkehrstelematik
 
 Tank mit drahtloser Füllstandsmessung
 
-Allgemeiner Kurzstreckenfunk
-
 Anwendung
 
 1008-16
@@ -2801,8 +2823,6 @@ Anwendung
 
 1004-13
 
-1008-14
-
 RIR
 
 784.102.11
@@ -2814,7 +2834,7 @@ Fernmeldeverkehr
 Anhang 2
 (Art. 13)
 
-Liste der Prüfungsvorschriften6
+Liste der Prüfungsvorschriften8
 Nr.
 
 Titel Prüfungsvorschriften
@@ -2832,7 +2852,7 @@ Einsteigerausweis für Funkamateurinnen und Funkamateure
 03
 04
 
-6
+8
 
 18
 
