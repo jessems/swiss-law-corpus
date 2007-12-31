@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.111.2"
 title: "Statut der Universität Bern"
 lang: "de"
-version: "2007-02-01"
-source: "https://www.lexfind.ch/tolv/114066/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/114077/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21025"
 format: "pdf"
 ---
@@ -264,8 +264,8 @@ Zuständigkeiten
 1 Verantwortlich für die Entwicklung und Auswahl der Evaluationsmethoden, für die Begleitung und
 
 Auswertung der Evaluationen sowie für die Durchführung von Evaluationen auf gesamtuniversitärer Ebene
-ist die Universitätsleitung. Ihr steht die Evaluationskommission (Ständige Kommission) als beratendes
-Organ zur Seite.
+ist die Universitätsleitung. Ihr steht die Kommission für Qualitätssicherung und Qualitätsentwicklung
+[Fassung vom 24. 10. 2007] (Ständige Kommission) als beratendes Organ zur Seite.
 2 Die Fakultäten und andere, diesen entsprechende Organisationseinheiten sind für die Durchführung der
 
 Evaluationen auf ihrer Ebene verantwortlich. Sie können, neben den vorgeschriebenen, zusätzlich eigene
@@ -358,10 +358,11 @@ Art. 30
 2 Sie schliesst mit der Stadt- und Universitätsbibliothek eine Leistungsvereinbarung ab.
 
 Art. 31
-Collegium generale und Akademische Kommission
+Collegium generale und Forum für Universität und Gesellschaft [Fassung vom 24. 10. 2007]
 1 Zur Förderung des fächerübergreifenden Dialogs und der Zusammenarbeit zwischen Universität und
 
-Gesellschaft verfügt die Universität über das Collegium generale und die Akademische Kommission:
+Gesellschaft verfügt die Universität über das Collegium generale und das Forum für Universität und
+Gesellschaft an der Universität Bern: [Fassung vom 24. 10. 2007]
 a
 
 Das Collegium generale führt fächerübergreifende und allgemeinbildende Veranstaltungen für die
@@ -369,25 +370,29 @@ Angehörigen der Universität und für eine breitere Öffentlichkeit durch.
 
 b
 
-Die Akademische Kommission nimmt aktuelle Fragen und Probleme der Gesellschaft auf und
-führt sie einer fächerübergreifenden Bearbeitung in Forschung und Lehre zu.
+Das Forum für Universität und Gesellschaft ist eine der Universität angegliederte eigenständige
+Einheit mit besonderem Auftrag gemäss Artikel 49 UniG. Es pflegt im Auftrag der Universität
+Bern den Dialog zwischen Universität und Gesellschaft. Das Forum für Universität und
+Gesellschaft stellt sich wissenschaftlichen und gesellschaftlichen Fragen mit dem Ziel eines
+wechselseitigen Austausches und der Verbesserung des gegenseitigen Verständnisses von
+Gesellschaft und Universität. Es führt zu diesem Zweck fächerübergreifende Projekte durch. Das
+Weitere regelt ein Reglement des Senats. [Fassung vom 24. 10. 2007]
 
-Die beiden Kommissionen stimmen ihre Tätigkeiten aufeinander ab.
+Das Collegium generale und das Forum für Universität und Gesellschaft [Fassung vom 24. 10. 2007]
+stimmen ihre Tätigkeiten aufeinander ab.
 2 ... [Aufgehoben am 12. 12. 2001]
 3 Die Fakultäten und die weiteren Organisationseinheiten sind gehalten, bei der Planung und
 
-Durchführung von Veranstaltungen und Projekten des Collegium generale und der Akademischen
-Kommission mitzuwirken.
+Durchführung von Veranstaltungen und Projekten des Collegium generale und des Forums für Universität
+und Gesellschaft [Fassung vom 24. 10. 2007] mitzuwirken.
 Art. 32
+
 Seniorenuniversität
 Die Universität unterstützt die Tätigkeit der Stiftung Seniorenuniversität und arbeitet mit dieser zusammen.
 Art. 33
 Universitäre Öffentlichkeitsarbeit
 1. Durch die Informationsstelle
-
-1 Die Universität unterhält eine Informationsstelle. Diese ist der Informationskommission (Ständige
-
-Kommission) zugeordnet.
+1 Die Universität unterhält eine Informationsstelle. [Fassung vom 24. 10. 2007]
 2 Die Informationsstelle informiert die Universitätsangehörigen und die Öffentlichkeit regelmässig in
 
 geeigneter Form über die wesentlichen Aspekte des universitären Lebens und steht interessierten
@@ -451,6 +456,7 @@ Erfüllung ihrer Aufgaben notwendigen Informationen zur Verfügung. Eine Vertret
 Abteilung kann in allen gesamtuniversitären und fakultären Gremien mitwirken, die personelle oder andere,
 die Gleichstellung von Frau und Mann betreffende Entscheidungen vorbereiten oder treffen.
 2. Vereinigung der Studierenden (SUB)
+
 Art. 37
 Zugehörigkeit und Organisation
 1 Die immatrikulierten Studierenden bilden die Vereinigung der Studierenden an der Universität Bern
@@ -591,6 +597,7 @@ weiteren Voraussetzungen zum Ablegen von Zwischenprüfungen und zur Einreichung 
 Arbeiten berechtigt.
 Art. 49
 Exmatrikulation
+
 1 Die Exmatrikulation erfolgt auf eigenes Begehren oder von Amtes wegen.
 2 Von Amtes wegen wird exmatrikuliert,
 
@@ -676,7 +683,6 @@ liegenden Massnahmen treffen. Die Strafverfolgung bleibt vorbehalten.
 3 Das Disziplinarrecht der Mitarbeiterinnen und Mitarbeiter richtet sich nach den Vorschriften der
 
 kantonalen Personalgesetzgebung.
-
 IV. Mitwirkung und Mitbestimmung
 1. Allgemeines
 Art. 53
@@ -737,7 +743,6 @@ Bestimmungen der Statuten der Vereinigung der Studierenden.
 
 Vereinigungen der Dozentinnen und Dozenten gemäss Artikel 21 Absatz 1 Buchstaben b bis f UniG, der
 Assistentinnen und Assistenten sowie der Studierenden ab.
-
 Art. 58
 Vereinigung der Dozentinnen und Dozenten gemäss Artikel 21 Absatz 1 Buchstaben b bis f UniG und der
 Assistentinnen und Assistenten
@@ -793,6 +798,7 @@ und der Studierenden an den Instituten und Kliniken vorsehen (Institutskonferenz
 
 Art. 63
 Interfakultäre und gesamtuniversitäre Einheiten
+
 1 Das für die Einheiten jeweils zuständige Organ kann die Mitwirkung und Mitbestimmung an den
 
 interfakultären und gesamtuniversitären Einheiten vorsehen. Es erlässt die notwendigen
@@ -891,11 +897,11 @@ i
 wählt die Delegierten in wissenschafts- und hochschulpolitische Gremien.
 
 2 Er erfüllt die weiteren Aufgaben, die ihm durch die Universitätsgesetzgebung übertragen sind.
+
 3 Der Senat kann der Universitätsleitung Aufträge erteilen.
 4 Der Senat kann Ausschüsse bilden.
 
 Art. 66
-
 Arbeitsweise
 1 Der Senat tritt mindestens einmal im Semester zusammen. Die Rektorin oder der Rektor, jede Fakultät,
 
@@ -1078,6 +1084,7 @@ Verwaltungsdirektor leiten die akademische Direktion bzw. die Verwaltungsdirekti
 durch die Geschäftsordnung oder die Rektorin oder den Rektor zugewiesenen Aufgaben.
 1.3 Kommissionen
 1.3.1 Ständige Kommissionen
+
 Art. 72
 Arten
 1 Es bestehen die folgenden Ständigen Kommissionen:
@@ -1085,7 +1092,7 @@ Arten
 a
 
 Kommissionen mit gesamtuniversitären Aufgaben:
-1. Akademische Kommission,
+1. ... [Aufgehoben am 24. 10. 2007]
 2. Collegium generale.
 
 b
@@ -1093,7 +1100,7 @@ b
 Fachkommissionen der Universitätsleitung:
 1. Finanz- und Planungskommission, [Fassung vom 29. 6. 2005]
 2. ... [Aufgehoben am 29. 6. 2005]
-3. Kommission für Berichterstattung und Evaluation,
+3. Kommission für Qualitätssicherung und Qualitätsentwicklung, [Fassung vom 24. 10. 2007]
 4. Kommission für die Förderung des wissenschaftlichen Nachwuchses.
 
 c
@@ -1108,7 +1115,7 @@ Kommissionen der Zentralen Dienste:
 3. Kommission für Internationale Beziehungen,
 4. Kommission für die Gleichstellung von Frauen und Männern an der Universität Bern,
 5. Kommission für Informatikdienste,
-6. Kommission für Information,
+6. ... [Aufgehoben am 24. 10. 2007]
 7. Zentrale Bibliothekskommission der Universität (ZEBU).
 
 2 Die Sitzungen der Ständigen Kommissionen sind nicht öffentlich.
@@ -1160,7 +1167,6 @@ und der Universitätsleitung gegebenenfalls als Anträge der Kommissionsminderhe
 3 Das Weitere regeln die Kommissionsreglemente.
 
 Art. 75
-
 2. Insbesondere der Finanz- und Planungskommission [Fassung vom 29. 6. 2005]
 1 Die Universitätsleitung orientiert die Finanz- und Planungskommission [Fassung vom 29. 6. 2005]
 
@@ -1329,13 +1335,13 @@ die Anforderungen für die Verleihung von Diplomen, Lizentiaten und der Promotio
 Regelstudienzeiten für Vollzeitstudierende vor.
 Art. 83
 Studienpläne
+
 1 Die Fakultäten erlassen Studienpläne. Diese sind so aufeinander abzustimmen, dass
 
 Überschneidungen vermieden werden.
 2 Die Fakultäten stimmen ihr Lehrangebot auch mit demjenigen anderer Fakultäten und weiterer, diesen
 
 entsprechenden Organisationseinheiten ab, soweit interfakultäre Studiengänge vorgesehen sind.
-
 Art. 84
 Studienzeitbeschränkung
 1 Die Studienreglemente können die Dauer der einzelnen Studiengänge und Studienabschnitte
@@ -1391,12 +1397,12 @@ zugeordnet sind.
 2 Eine wissenschaftlich tätige gesamtuniversitäre Einheit wird einer Ständigen Kommission zugeordnet.
 
 Diese Kommission und ihre Vorsitzende oder ihr Vorsitzender sind Organe der Universität.
+
 3 Die wissenschaftlich tätige gesamtuniversitäre Einheit ist dem Institut gleichgestellt.
 4 Eine nicht wissenschaftlich tätige gesamtuniversitäre Einheit untersteht der Universitätsleitung. Sie kann
 
 einer Ständigen Kommission zugeordnet werden, welche die Einheit bei der Erfüllung ihrer Aufgaben
 unterstützt.
-
 Art. 89
 Konferenz der gesamtuniversitären Einheiten
 1 Der Konferenz der gesamtuniversitären Einheiten gehören die Direktorinnen und Direktoren der
@@ -1476,10 +1482,10 @@ der Professur der Koordinationsstelle.
 3 Der Senat regelt das Weitere mit einem Reglement.
 
 Art. 92
+
 ... [Aufgehoben am 29. 6. 2005]
 4. Die Kantonale Konferenz der Lehrerinnen- und Lehrerbildung
 Art. 93
-
 Die Beziehung zwischen der Universität und der Kantonalen Konferenz der Lehrerinnen- und
 Lehrerbildung richtet sich nach der Gesetzgebung über die Universität und die Lehrerinnen- und
 Lehrerbildung.
@@ -1532,12 +1538,12 @@ zuständigen Organe erlassen Gebührentarife, die der Genehmigung durch die Zent
 Bibliothekskommission der Universität (ZEBU) unterliegen.
 VII. Rechtspflege
 Art. 97
+
 Regelung von Rechtsverhältnissen
 1 Die Regelung von Rechtsverhältnissen richtet sich nach den Vorschriften der kantonalen Gesetzgebung.
 2 Insbesondere sind die Ergebnisse von Vor-, Zwischen- und Schlussprüfungen in der Form der
 
 Verfügung zu eröffnen und mit einer Rechtsmittelbelehrung zu versehen.
-
 Art. 98
 Verfahren
 1 Gegen Verfügungen der Organe der Universität mit Ausnahme von Verfügungen des Senats und der
@@ -1583,11 +1589,11 @@ Immatrikulationsverfahren und die Rekurskommission treten am 1. September 1998 i
 Bern, 26. November 1997
 Im Namen des Senats
 Der Rektor: Schäublin
+
 Vom Regierungsrat genehmigt am 17. 12. 1997
 Anhang
 17.12.1997 St
 BAG 98–11, in Kraft am 1. 3. 1998 bzw. 1. 9. 1998
-
 Änderungen
 31.5.2000 St
 BAG 00–62, in Kraft am 1. 9. 2000
@@ -1608,3 +1614,5 @@ BAG 05–68, in Kraft am 1. 9 2005
 BAG 06–35, in Kraft am 1. 5. 2006
 22.11.2006 St
 BAG 07–14, in Kraft am 1. 2. 2007
+24.10.2007 St
+BAG 07–125, in Kraft am 1. 1. 2008
