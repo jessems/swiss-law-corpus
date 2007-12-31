@@ -4,13 +4,12 @@ sr: "0.747.341.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1639_1639_1639"
 title: "Convention internationale de 1978 sur les normes de formation des gens de mer, de délivrance des brevets et de veille, du 7 juillet 1978 (avec annexe)"
 lang: "fr"
-version: "2004-10-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1639_1639_1639/20041028/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1639_1639_1639-20041028-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1639_1639_1639/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1639_1639_1639-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.747.341.2
-
 Texte original
 
 Convention internationale de 1978
@@ -21,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 9 mars 19871
 Instrument de ratification déposé par la Suisse le 15 décembre 1987
 Entrée en vigueur pour la Suisse le 15 mars 1988
 
-(Etat le 15 mars 2005)
+(Etat le 1er janvier 2008)
 
 Les Parties à la présente Convention,
 désireuses d’améliorer la sauvegarde de la vie humaine et des biens en mer et la
@@ -34,7 +33,8 @@ Art. I
 Obligations générales découlant de la Convention
 
 1. Les Parties s’engagent à donner effet aux dispositions de la Convention et de son
-Annexe2, qui fait partie intégrante de la Convention. Toute référence à la Convention constitue en même temps une référence à l’Annexe.
+Annexe, qui fait partie intégrante de la Convention. Toute référence à la Convention
+constitue en même temps une référence à l’Annexe.
 2. Les Parties s’engagent à promulguer toutes lois et tous décrets, ordres et règlements et à prendre toutes autres mesures nécessaires pour donner à la Convention
 son plein et entier effet, afin de garantir que, du point de vue de la sauvegarde de la
 vie humaine et des biens en mer ainsi que de la protection du milieu marin, les gens
@@ -52,15 +52,12 @@ en vigueur;
 
 b)
 
-le terme «Administration» désigne le Gouvernement de la Partie dont le navire est autorisé à battre le pavillon;
+le terme «Administration» désigne le Gouvernement de la Partie dont le
+navire est autorisé à battre le pavillon;
 
 RO 1988 1639; FF 1986 II 741
 1
 Art. 1 al. 1 let. b de l’AF du 9 mars 1987 (RO 1988 1240).
-2
-N’étant pas publiée au RO, cette annexe ne figure pas dans le présent recueil.
-Des tirés à part peuvent être obtenus auprès de l’OFCL, Vente des publications fédérales,
-3003 Berne.
 
 1
 
@@ -81,7 +78,7 @@ le terme «breveté» signifie ayant obtenu un brevet dans les conditions requis
 e)
 
 le terme «Organisation» désigne l’Organisation intergouvernementale
-consultative de la navigation maritime3 (OMCI);
+consultative de la navigation maritime2 (OMCI);
 
 f)
 
@@ -89,7 +86,8 @@ l’expression «Secrétaire général» désigne le Secrétaire général de l�
 
 g)
 
-l’expression «navire de mer» désigne un navire autre que les navires qui naviguent exclusivement dans les eaux intérieures ou dans des eaux situées à
+l’expression «navire de mer» désigne un navire autre que les navires qui
+naviguent exclusivement dans les eaux intérieures ou dans des eaux situées à
 l’intérieur ou au proche voisinage d’eaux abritées ou de zones où s’appliquent les règlements portuaires,
 
 h)
@@ -112,7 +110,7 @@ La Convention s’applique aux gens de mer servant à bord des navires de mer qu
 sont autorisés à battre le pavillon d’une Partie, à l’exception de ceux qui servent à
 bord:
 
-3
+2
 
 2
 
@@ -120,8 +118,9 @@ a)
 
 des navires de guerre, navires de guerre auxiliaires ou autres navires appartenant à un Etat ou exploités par cet Etat tant que celui-ci les utilise exclusivement à des fins gouvernementales et non commerciales; toutefois, chaque
 Partie doit s’assurer, en prenant des mesures appropriées qui ne compromettent pas les opérations ou la capacité opérationnelle des navires de ce type lui
-appartenant ou exploités par elle, que les personnes servant à bord de ces navires répondent aux prescriptions de la Convention, pour autant que cela soit
-raisonnable dans la pratique;
+appartenant ou exploités par elle, que les personnes servant à bord de ces
+navires répondent aux prescriptions de la Convention, pour autant que cela
+soit raisonnable dans la pratique;
 
 b)
 
@@ -156,7 +155,8 @@ Convention;
 b)
 
 tous les détails, le cas échéant, sur le programme et la durée des études, ainsi
-que sur les examens et autres conditions qu’elles prévoient à l’échelon national pour la délivrance de chaque brevet conformément à la Convention;
+que sur les examens et autres conditions qu’elles prévoient à l’échelon
+national pour la délivrance de chaque brevet conformément à la Convention;
 
 c)
 
@@ -235,9 +235,13 @@ Convention à son égard, délivrer une attestation de service aux gens de mer q
 possèdent pas un brevet approprié en vertu de la Convention, ni un brevet d’aptitude
 délivré en vertu de la législation de ladite Partie avant l’entrée en vigueur de la
 Convention à l’égard de cette Partie, mais qui:
+
+4
+
 a)
 
-ont occupé les fonctions pour lesquelles ils cherchent à obtenir une attestation de service pendant au moins trois années en mer au cours des sept années précédant l’entrée en vigueur de la Convention à l’égard de cette Partie;
+ont occupé les fonctions pour lesquelles ils cherchent à obtenir une attestation de service pendant au moins trois années en mer au cours des sept
+années précédant l’entrée en vigueur de la Convention à l’égard de cette Partie;
 
 b)
 
@@ -250,16 +254,13 @@ ont prouvé à l’Administration leur aptitude physique, notamment en ce qui
 concerne leur acuité visuelle et auditive, compte tenu de leur âge au moment
 où ils présentent leur demande.
 
-Aux fins de la Convention, une attestation de service délivrée en application du
-présent paragraphe est considérée comme l’équivalent d’un brevet délivré conformément aux dispositions de la Convention.
-
-4
-
 Formation des gens de mer, délivrance des brevets et veille
 
-Art. VIII
-
 0.747.341.2
+
+Aux fins de la Convention, une attestation de service délivrée en application du
+présent paragraphe est considérée comme l’équivalent d’un brevet délivré conformément aux dispositions de la Convention.
+Art. VIII
 
 Dispenses
 
@@ -278,8 +279,9 @@ poste au-dessous, aucun brevet n’est requis au titre de la Convention, une dis
 peut être accordée à une personne dont les qualifications et l’expérience sont, de
 l’avis de l’Administration, d’un niveau équivalant nettement à celui qui est requis
 pour le poste à pourvoir, à condition que cette personne soit invitée, si elle ne détient
-pas de brevet approprié, à passer un test accepté par l’Administration pour démontrer qu’une telle dispense peut lui être accordée en toute sécurité. En outre, les Administrations doivent s’assurer que le poste en question sera occupé dès que possible
-par le titulaire d’un brevet approprié.
+pas de brevet approprié, à passer un test accepté par l’Administration pour démontrer qu’une telle dispense peut lui être accordée en toute sécurité. En outre, les
+Administrations doivent s’assurer que le poste en question sera occupé dès que
+possible par le titulaire d’un brevet approprié.
 3. Les Parties envoient au Secrétaire général, dès que possible après le 1er janvier de
 chaque année, un rapport donnant des renseignements sur le nombre total de dispenses délivrées pendant l’année à des navires de mer au titre de chacune des fonctions pour lesquelles un brevet est requis, ainsi que des renseignements sur le nombre de ces navires ayant une jauge brute supérieure et inférieure à 1600 tonneaux.
 Art. IX
@@ -306,7 +308,7 @@ Navigation
 
 Contrôle
 
-1. Les navires, à l’exception des navires exclus par l’article III, sont soumis dans les
+1. Les navires, à l’exception des navires exclus par l’art. III, sont soumis dans les
 ports d’une Partie à des contrôles effectués par des fonctionnaires dûment autorisés
 par cette Partie, afin de vérifier que tous les gens de mer servant à bord qui sont
 tenus d’être titulaires d’un brevet au titre de la Convention sont détenteurs dudit
@@ -390,16 +392,19 @@ les Parties et au Directeur général du Bureau international du travail six
 mois au moins avant son examen;
 ii) tout amendement ainsi proposé et diffusé est soumis au Comité de la
 sécurité maritime de l’Organisation pour examen;
-iii) les Parties, qu’elles soient ou non Membres de l’Organisation, sont autorisées à participer aux délibérations du Comité de la sécurité maritime
-aux fins de l’examen et de l’adoption des amendements;
+iii) les Parties, qu’elles soient ou non Membres de l’Organisation, sont
+autorisées à participer aux délibérations du Comité de la sécurité maritime aux fins de l’examen et de l’adoption des amendements;
 iv) les amendements sont adoptés à la majorité des deux tiers des Parties
 présentes et votantes au sein du Comité de la sécurité maritime élargi
 conformément à l’al. a) iii) (ci-après dénommé «Comité de la sécurité
 maritime élargi»), à condition qu’un tiers au moins des Parties soit présent au moment du vote;
-v) les amendements ainsi adoptés sont communiqués par le Secrétaire général à toutes les Parties, aux fins d’acceptation;
-vi) un amendement à un article est réputé avoir été accepté à la date à laquelle il a été accepté par les deux tiers des Parties;
+v) les amendements ainsi adoptés sont communiqués par le Secrétaire
+général à toutes les Parties, aux fins d’acceptation;
+vi) un amendement à un article est réputé avoir été accepté à la date à
+laquelle il a été accepté par les deux tiers des Parties;
 vii) un amendement à l’Annexe est réputé avoir été accepté:
-1. à l’expiration d’une période de deux ans à compter de la date à laquelle il est communiqué aux Parties pour acceptation; ou
+1. à l’expiration d’une période de deux ans à compter de la date à
+laquelle il est communiqué aux Parties pour acceptation; ou
 2. à l’expiration de toute autre période, qui ne pourra toutefois être
 inférieure à un an, s’il en est décidé ainsi au moment de son adoption par une majorité des deux tiers des Parties présentes et votantes au sein du Comité de la sécurité maritime élargi;
 toutefois, l’amendement est réputé ne pas avoir été accepté si, pendant
@@ -414,11 +419,12 @@ brute égale ou supérieure à 100 tonneaux, notifient au Secrétaire général 
 Navigation
 
 viii) un amendement à un article entre en vigueur, à l’égard des Parties qui
-l’ont accepté, six mois après la date à laquelle il est réputé avoir été accepté, et il entre en vigueur, à l’égard de chaque Partie qui l’accepte
+l’ont accepté, six mois après la date à laquelle il est réputé avoir été
+accepté, et il entre en vigueur, à l’égard de chaque Partie qui l’accepte
 après cette date, six mois après son acceptation par cette Partie;
 ix) un amendement à l’Annexe entre en vigueur à l’égard de toutes les Parties, à l’exception de celles qui ont élevé une objection contre ledit
-amendement conformément à l’al. a) vii) et qui n’ont pas retiré cette objection, six mois après la date à laquelle il est réputé avoir été accepté.
-Avant la date fixée pour l’entrée en vigueur d’un amendement, toute
+amendement conformément à l’al. a) vii) et qui n’ont pas retiré cette
+objection, six mois après la date à laquelle il est réputé avoir été accepté. Avant la date fixée pour l’entrée en vigueur d’un amendement, toute
 Partie peut notifier au Secrétaire général qu’elle se dispense de donner
 effet à l’amendement pendant une période qui ne dépasse pas un an à
 compter de la date de son entrée en vigueur, ou pendant une période
@@ -428,12 +434,14 @@ b)
 
 amendement par une conférence:
 i) à la demande d’une Partie appuyée par un tiers au moins des Parties,
-l’Organisation convoque, en association ou en consultation avec le Directeur général du Bureau international du travail, une conférence des
+l’Organisation convoque, en association ou en consultation avec le
+Directeur général du Bureau international du travail, une conférence des
 Parties pour examiner les amendements à la Convention;
 ii) tout amendement adopté par cette conférence à la majorité des deux
 tiers des Parties présentes et votantes est communiqué par le Secrétaire
 général à toutes les Parties aux fins d’acceptation;
-iii) à moins que la conférence n’en décide autrement, l’amendement est réputé avoir été accepté et entre en vigueur selon les procédures prévues
+iii) à moins que la conférence n’en décide autrement, l’amendement est
+réputé avoir été accepté et entre en vigueur selon les procédures prévues
 respectivement aux al. a) vi) et a) viii) ou aux al. a) vii) et a) ix), à
 condition que les références au Comité de la sécurité maritime élargi
 contenues dans ces alinéas soient considérées comme des références à
@@ -504,8 +512,9 @@ Art. XV
 
 Dénonciation
 
-1. La Convention peut être dénoncée par l’une quelconque des Parties à tout moment après l’expiration d’une période de cinq ans à compter de la date à laquelle la
-Convention est entrée en vigueur pour cette Partie.
+1. La Convention peut être dénoncée par l’une quelconque des Parties à tout
+moment après l’expiration d’une période de cinq ans à compter de la date à laquelle
+la Convention est entrée en vigueur pour cette Partie.
 2. La dénonciation s’effectue au moyen d’une notification écrite adressée au Secrétaire général, qui communique la teneur et la date de réception de cette notification
 ainsi que la date à laquelle la dénonciation prend effet à toutes les autres Parties et au
 Directeur général du Bureau international du travail.
@@ -527,7 +536,7 @@ Dépôt et enregistrement
 copies certifiées conformes à tous les Etats qui ont signé la Convention ou qui y
 adhérent.
 2. Dès l’entrée en vigueur de la Convention, son texte est transmis par le Secrétaire
-général au Secrétaire général de l’Organisation des Nations Unies pour être enregistré et publié conformément à l’art. 102 de la Charte des Nations Unies4.
+général au Secrétaire général de l’Organisation des Nations Unies pour être enregistré et publié conformément à l’art. 102 de la Charte des Nations Unies3.
 Art. XVII
 
 Langues
@@ -541,7 +550,7 @@ respectifs, ont apposé leur signature à la Convention.
 Fait à Londres ce sept juillet mil neuf cent soixante-dix-huit.
 (Suivent les signatures)
 
-4
+3
 
 10
 
@@ -550,8 +559,22 @@ RS 0.120
 Formation des gens de mer, délivrance des brevets et veille
 
 0.747.341.2
+Annexe4
 
-Champ d’application de la convention le 28 octobre 2004
+4
+
+Le texte de cette annexe et des amendements cités n’est pas publié au RO. Voir
+RO 1993 2512, 2008 187. On peut en obtenir des exemplaires tirés à part auprès de
+l’Office fédéral de la construction et de la logistique, 3003 Berne ou à son site internet:
+www.bundespublikationen.admin.ch.
+
+11
+
+0.747.341.2
+
+Navigation
+
+Champ d’application le 3 octobre 20075
 Etats parties
 
 Ratification
@@ -596,8 +619,6 @@ Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Nord)
-Corée (Sud)
-Côte d’Ivoire
 
 27 juillet
 20 mars
@@ -634,8 +655,10 @@ Côte d’Ivoire
 7 août
 4 avril
 1er mai
-4 avril
-5 octobre
+
+5
+
+12
 
 Entrée en vigueur
 
@@ -674,8 +697,6 @@ Entrée en vigueur
 2002 A
 1995 A
 1985 A
-1985 A
-1987 A
 
 28 avril
 20 juin
@@ -712,8 +733,6 @@ Entrée en vigueur
 7 novembre
 4 juillet
 1er août
-4 juillet
-5 janvier
 
 1984
 2002
@@ -750,14 +769,11 @@ Entrée en vigueur
 2002
 1995
 1985
-1985
-1988
 
-11
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
-0.747.341.2
-
-Navigation
+Formation des gens de mer, délivrance des brevets et veille
 
 Etats parties
 
@@ -768,9 +784,11 @@ succession (S)
 Signature sans réserve
 de ratification (Si)
 
+Corée (Sud)
+Côte d’Ivoire
 Croatie
 Cuba
-Danemark*
+Danemark*b
 Iles Féroé
 Dominique
 Egypte
@@ -805,9 +823,9 @@ Iran
 Iraq
 Irlande
 Islande
-Israël
-Italie
 
+4 avril
+5 octobre
 27 juillet
 5 décembre
 20 janvier
@@ -845,13 +863,13 @@ Italie
 10 décembre
 11 septembre
 21 mars
-16 janvier
-26 août
 
-12
+0.747.341.2
 
 Entrée en vigueur
 
+1985 A
+1987 A
 1992 S
 1989 A
 1981
@@ -889,9 +907,9 @@ Entrée en vigueur
 2001 A
 1984
 1995 A
-1986 A
-1987 A
 
+4 juillet
+5 janvier
 8 octobre
 5 mars
 28 avril
@@ -929,9 +947,9 @@ Entrée en vigueur
 10 mars
 11 décembre
 21 juin
-16 avril
-26 novembre
 
+1985
+1988
 1991
 1990
 1984
@@ -969,10 +987,12 @@ Entrée en vigueur
 2002
 1984
 1995
-1986
-1987
 
-Formation des gens de mer, délivrance des brevets et veille
+13
+
+0.747.341.2
+
+Navigation
 
 Etats parties
 
@@ -983,6 +1003,8 @@ succession (S)
 Signature sans réserve
 de ratification (Si)
 
+Israël
+Italie
 Jamaïque
 Japon
 Jordanie
@@ -1006,23 +1028,23 @@ Maurice
 Mauritanie
 Mexique
 Micronésie
+Moldova
 Mongolie
 Mozambique
 Myanmar
 Nigéria
+Namibie
 Norvège
-Nouvelle-Zélande*
+Nouvelle-Zélande*c
 Iles Cook
 Nioué
 Oman
 Pakistan
 Panama
 Papouasie-Nouvelle-Guinée
-Pays-Bas
-Antilles néerlandaises
-Aruba
-Pérou
 
+16 janvier
+26 août
 19 février
 27 mai
 17 mai
@@ -1046,10 +1068,12 @@ Pérou
 17 novembre
 2 février
 14 juillet
+11 octobre
 26 juin
 15 novembre
 4 mai
 13 novembre
+24 janvier
 18 janvier
 30 juillet
 30 juillet
@@ -1058,15 +1082,13 @@ Pérou
 10 avril
 29 juin
 28 octobre
-26 juillet
-26 juillet
-24 décembre
-16 juillet
 
-0.747.341.2
+14
 
 Entrée en vigueur
 
+1986 A
+1987 A
 1987 A
 1982 A
 2000 A
@@ -1090,10 +1112,12 @@ Entrée en vigueur
 1995 A
 1982 A
 1998 A
+2005 A
 2002 A
 1985 A
 1988 A
 1984 A
+2005 A
 1982
 1986 A
 1986
@@ -1102,11 +1126,9 @@ Entrée en vigueur
 1985 A
 1992 A
 1991 A
-1985 A
-1985
-1985
-1982 A
 
+16 avril
+26 novembre
 19 mai
 28 avril
 17 août
@@ -1130,10 +1152,12 @@ Entrée en vigueur
 17 février
 28 avril
 14 octobre
+11 janvier
 26 septembre
 15 février
 4 août
 13 février
+24 avril
 28 avril
 30 octobre
 30 octobre
@@ -1142,11 +1166,9 @@ Entrée en vigueur
 10 juillet
 29 septembre
 28 janvier
-26 octobre
-26 octobre
-1er janvier
-28 avril
 
+1986
+1987
 1987
 1984
 2000
@@ -1170,10 +1192,12 @@ Entrée en vigueur
 1996
 1984
 1998
+2006
 2002
 1986
 1988
 1985
+2005
 1984
 1986
 1986
@@ -1182,18 +1206,12 @@ Entrée en vigueur
 1985
 1992
 1992
-1985
-1985
-1986
-1984
 
-13
+Formation des gens de mer, délivrance des brevets et veille
 
 0.747.341.2
 
 Etats parties
-
-Navigation
 
 Ratification
 Adhésion (A)
@@ -1202,88 +1220,71 @@ succession (S)
 Signature sans réserve
 de ratification (Si)
 
-Philippines
-22 février
-Pologne
-27 avril
-Portugal
-30 octobre
-Qatar
-29 mai
-République tchèque
-19 octobre
-Roumanie
-11 janvier
-Royaume-Uni
-28 novembre
-Bermudes
-30 décembre
-Gibraltar
-27 septembre
-Ile de Man
-9 avril
-Iles Cayman
-5 avril
-Russie
-9 octobre
-Sainte-Lucie
-20 mai
-Saint-Kitts-et-Nevis
-11 juin
-Saint-Vincent-et-les Grenadines28 juin
-Samoa
-24 mai
-Sao Tomé-et-Principe
-29 octobre
-Sénégal
-16 janvier
-Serbie-et-Monténégro
-27 avril
-Seychelles
-22 août
-Sierra Leone
-13 août
-Singapour
-1er mai
-Slovaquie
-30 janvier
-Slovénie
-12 novembre
-Soudan
-26 février
-Sri Lanka
-22 janvier
-Suède
-8 janvier
-Suisse
-15 décembre
-Syrie
-20 juillet
-Tanzanie
-27 octobre
-Thaïlande
-19 juin
-Togo
-19 juillet
-Tonga
-7 février
-Trinité-et-Tobago
-3 février
-Tunisie
-8 février
-Turquie
-28 juillet
-Tuvalu
-22 août
-Ukraine
-7 janvier
-Uruguay
-3 août
-
-14
-
 Entrée en vigueur
 
+Pays-Bas
+Antilles néerlandaises
+Aruba
+Pérou
+Philippines
+Pologne
+Portugal
+Qatar
+République tchèque
+Roumanie
+Royaume-Uni
+Bermudes
+Gibraltar
+Ile de Man
+Iles Cayman
+Russie
+Sainte-Lucie
+Saint-Kitts-et-Nevis
+Saint-Vincent-et-les
+Grenadines
+Samoa
+Sao Tomé-et-Principe
+Sénégal
+Serbie-et-Monténégro
+Seychelles
+Sierra Leone
+Singapour
+Slovaquie
+Slovénie
+Soudan
+Sri Lanka
+Suède
+Suisse
+Syrie
+Tanzanie
+Thaïlande
+Togo
+Tonga
+Trinité-et-Tobago
+
+26 juillet
+26 juillet
+24 décembre
+16 juillet
+22 février
+27 avril
+30 octobre
+29 mai
+19 octobre
+11 janvier
+28 novembre
+30 décembre
+27 septembre
+9 avril
+5 avril
+9 octobre
+20 mai
+11 juin
+
+1985 A
+1985
+1985
+1982 A
 1984 A
 1983
 1985 A
@@ -1298,6 +1299,66 @@ Entrée en vigueur
 1979 Si
 2004 A
 2004 A
+
+26 octobre
+26 octobre
+1er janvier
+28 avril
+22 mai
+28 avril
+30 janvier
+29 août
+1er janvier
+11 avril
+28 avril
+1er janvier
+27 septembre
+1er juillet
+1er avril
+28 avril
+20 avril
+11 juin
+
+1985
+1985
+1986
+1984
+1984
+1984
+1986
+2002
+1993
+1993
+1984
+1989
+1995
+1985
+1991
+1984
+2004
+2004
+
+28 juin
+24 mai
+29 octobre
+16 janvier
+27 avril
+22 août
+13 août
+1er mai
+30 janvier
+12 novembre
+26 février
+22 janvier
+8 janvier
+15 décembre
+20 juillet
+27 octobre
+19 juin
+19 juillet
+7 février
+3 février
+
 1995 A
 1993 A
 1998 A
@@ -1318,26 +1379,7 @@ Entrée en vigueur
 1989 A
 1995 A
 1989 A
-1995 A
-1992 A
-1985 A
-1997 A
-1993 A
 
-22 mai
-28 avril
-30 janvier
-29 août
-1er janvier
-11 avril
-28 avril
-1er janvier
-27 septembre
-1er juillet
-1er avril
-28 avril
-20 avril
-11 juin
 28 septembre
 24 août
 29 janvier
@@ -1358,26 +1400,7 @@ Entrée en vigueur
 19 octobre
 7 mai
 3 mai
-8 mai
-28 octobre
-22 novembre
-7 avril
-3 novembre
 
-1984
-1984
-1986
-2002
-1993
-1993
-1984
-1989
-1995
-1985
-1991
-1984
-2004
-2004
 1995
 1993
 1999
@@ -1398,15 +1421,12 @@ Entrée en vigueur
 1989
 1995
 1989
-1995
-1992
-1985
-1997
-1993
+
+15
 
 0.747.341.2
 
-Formation des gens de mer, délivrance des brevets et veille
+Navigation
 
 Etats parties
 
@@ -1417,31 +1437,66 @@ succession (S)
 Signature sans réserve
 de ratification (Si)
 
+Tunisie
+Turquie
+Tuvalu
+Ukraine
+Uruguay
 Vanuatu
 Venezuela
 Vietnam
+Yémen
 
+8 février
+28 juillet
+22 août
+7 janvier
+3 août
 22 avril
 13 octobre
 18 décembre
+14 février
 
 *
 
 a
 
+b
+c
+
+16
+
 Entrée en vigueur
 
+1995 A
+1992 A
+1985 A
+1997 A
+1993 A
 1991 A
 1987 A
 1990 A
+2005 A
 
+8 mai
+28 octobre
+22 novembre
+7 avril
+3 novembre
 22 juillet
 13 janvier
 18 mars
+14 mai
 
+1995
+1992
+1985
+1997
+1993
 1991
 1988
 1991
+2005
 
 Réserves et déclarations.
 Les réserves, déclarations ne sont pas publiées au RO. Les textes en anglais pourront être
@@ -1453,11 +1508,5 @@ déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 
 Kong est devenue une Région administrative spéciale (RAS) de la République populaire
 de Chine. En vertu de la déclaration chinoise du 5 juin 1997, la conv. est également
 applicable à la RAS Hong Kong à partir du 1er juillet 1997.
-
-15
-
-0.747.341.2
-
-16
-
-Navigation
+La Convention ne s'applique pas au Groënland.
+La Convention ne s'applique pas à Tokelau.
