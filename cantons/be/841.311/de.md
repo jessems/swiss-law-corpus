@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "841.311"
-title: "Verordnung über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
+title: "Einführungsverordnung zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/103487/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/103501/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19943"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ zum Bundesgesetz über Ergänzungsleistungen zur Alters-,
 Hinterlassenen- und Invalidenversicherung (EV ELG)
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 2 Absatz 2, 10 Absatz 2, 14 und 21 des Bundesgesetzes vom 6. Oktober 2006 über
-Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG [SR 831.30) und
+Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG [SR 831.30]) und
 Artikel 88 Absatz 3 der Kantonsverfassung [BSG 101.1],
 auf Antrag der Justiz-, Gemeinde- und Kirchendirektion,
 beschliesst:
@@ -85,7 +85,7 @@ Pflegestufe
 
 145.50
 
-145.50
+149.50
 
 c
 
@@ -276,6 +276,7 @@ Für Personen, die dauernd oder längere Zeit in einem Heim ausserhalb des Kanto
 täglicher Höchstbetrag 115 Franken anerkannt. Die Krankenkassenleistungen und eine allfällige
 Hilflosenentschädigung stehen vollumfänglich zur Deckung der Pflegekosten zur Verfügung.
 Art. 6
+Persönliche Auslagen
 Für Personen, die dauernd oder längere Zeit in einem Heim gemäss Artikel 3, 4 oder 5 leben, werden
 monatlich folgende Beträge für persönliche Auslagen anerkannt:
 CHF
@@ -298,8 +299,8 @@ Pflegestufe
 Art. 7
 Vermögensverzehr
 Altersrentnerinnen und Altersrentnern, die in einem Heim leben, wird ein Fünftel des Reinvermögens als
-Einnahme angerechnet.
 
+Einnahme angerechnet.
 3. Organisation und Verfahren
 Art. 8
 Zuständigkeit und Anmeldung
@@ -351,9 +352,9 @@ Aufhebung eines Erlasses
 Die Verordnung vom 20. Dezember 1989 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und
 Invalidenversicherung (ELVK [BSG 841.311]) wird aufgehoben.
 Art. 15
+
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 2008 in Kraft und gilt längstens bis zum 31. Dezember 2012.
-
 Bern, 20. Juni 2007
 Im Namen des Regierungsrates
 Der Präsident: Gasche

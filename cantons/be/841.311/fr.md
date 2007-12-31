@@ -1,286 +1,417 @@
 ---
 jurisdiction: "BE"
 number: "841.311"
-title: "Verordnung über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
+title: "Einführungsverordnung zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/103487/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/103501/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19943"
 format: "pdf"
 ---
 
 841.311
-20 décembre 1989
+20 juin 2007
 
 Ordonnance
-sur les prestations complémentaires à l'assurance-vieillesse,
-survivants et invalidité (OPCC)
+portant introduction de la loi fédérale sur les prestations
+complémentaires à l’AVS et à l’AI (Oi LPC)
 Le Conseil-exécutif du canton de Berne,
-vu les articles 2 et 7 de la loi du 16 novembre 1989 sur les prestations complémentaires à l'assurancevieillesse, survivants et invalidité (LPCC) [RSB 841.31],
-sur proposition de la Direction de l'économie publique,
+vu les articles 2, alinéa 2, 10 alinéa 2, 14 et 21 de la loi fédérale du 6 octobre 2006 sur les prestations
+complémentaires à l’AVS et à l’AI (loi sur les prestations complémentaires, LPC) [RS 831.30] et l’article 88,
+alinéa 3 de la Constitution cantonale [RSB 101.1],
+sur proposition de la Direction de la justice, des affaires communales et des affaires ecclésiastiques,
 arrête:
-I. Bases de calcul cantonales
-Art. 1 [Teneur du 25. 10. 2006]
-Besoins vitaux [Teneur du 29. 10. 1997]
-Le montant annuel usuellement destiné à la couverture des besoins vitaux est le suivant:
-CHF
-a
-
-pour les personnes seules
-
-18 140.–
-
-b
-
-pour les couples
-
-27 210.–
-
-c
-
-pour les orphelins et les enfants
-donnant droit à une rente pour
-enfant de l'AVS ou de l'AI
-
-9 480.–
-
+1. Objet
+Art. 1
+La présente ordonnance réglemente l’exécution par le canton des dispositions fédérales relatives aux
+prestations complémentaires à l’assurance-vieillesse et survivants ainsi qu’à l’assurance-invalidité.
+2. Prestations complémentaires annuelles
 Art. 2
-... [Abrogé le 29. 10. 1997]
-Art. 3 [Teneur du 25. 10. 2000]
-Frais de logement [Teneur du 29. 10. 1997]
-Le loyer annuel d'un appartement et les frais accessoires y relatifs admissibles se montent au maximum
+Séjour dans un home du canton de Berne
+1. Principe
+1 Des degrés sont attribués aux personnes qui séjournent en permanence ou pour une longue durée dans
+
+un home du canton de Berne, en fonction des soins et de l’encadrement requis, selon un système
+d’évaluation reconnu dans le canton de Berne.
+2 Les systèmes d’évaluation reconnus dans le canton de Berne sont le BESA (Bewohnerinnen-
+
+Einstufungs- und Abrechnungssystem [Système de classification en degrés de soins et de décompte des
+prestations concernant les résidents]), le RAI/RUG (Resident Assessment Instrument/Resource Utilization
+Group) et le ROES (Ressourcenorientiertes Einschätzungssystem für die Betreuungs- und
+Pflegebedürftigkeit von erwachsenen Behinderten im Wohnbereich [Système d’évaluation axé sur les
+ressources portant sur les besoins en matière de soins et d’encadrement des handicapés adultes en
+résidence]).
+3 La version 2.0 des systèmes d’évaluation BESA et RAI/RUG est autorisée.
+4 Le résultat de l’examen des soins et de l’encadrement requis permet, au moyen du tableau de l’annexe,
+
+de fixer le degré de soins selon le système central. Celui-ci est déterminant pour le calcul des prestations
+complémentaires.
+5 Les informations nécessaires au calcul des prestations complémentaires doivent être transcrites sur
+
+l’attestation de tarif reconnue par la Caisse de compensation du canton de Berne (CCB). Elles doivent être
+confirmées sur l’attestation de tarif par un membre du corps médical ainsi que par la direction du home.
+Art. 3
+2. Frais de séjour maximaux pour les homes de la liste des hôpitaux et des établissements médico-sociaux
+Pour les personnes séjournant en permanence ou pour une longue durée dans un home qui figure sur la
+liste des hôpitaux et des établissements médico-sociaux (art. 39 de la loi fédérale du 18 mars 1994 sur
+l’assurance-maladie [LAMal] [RS 832.10] et art. 8 de la loi portant introduction des lois fédérales sur
+l’assurance-maladie, sur l’assurance-accidents et sur l’assurance militaire [LiLAMAM] [RS 842.11]), les
+montants journaliers maximaux reconnus au titre de dépenses sont les suivants:
+Dans les homes qui
+ont conclu un contrat
+de forfaits partiels
+avec les assureursmaladie
+CHF
+
+Dans les homes qui
+ont conclu un contrat
+de forfaits complets
+avec les assureursmaladie
+CHF
+
 a
+
+Degré de soins
+
+0
+
+115.–
+
+115.–
+
 b
 
-fr.
-pour les personnes seules à
-13 200.–
-pour les couples et les personnes qui ont des enfants 15 000.–
-ayant ou donnant droit à une rente à
+Degré de soins
 
-Art. 4 [Teneur du 26. 10. 1994]
-Fortune prise en compte comme revenu
-Pour les bénéficiaires de rentes de vieillesse dans des homes et des établissements hospitaliers, le
-montant de fortune pris en compte comme revenu s'élève à un cinquième.
-Art. 5 [Teneur du 23. 10. 2002]
-Degrés de soins déterminants et coûts [Teneur du 23. 10. 2002]
-1 Des degrés sont attribués aux personnes qui séjournent durablement dans un home ou un
+1
 
-établissement hospitalier en fonction des soins et de l'encadrement requis, selon un système d'évaluation
-reconnu dans le canton de Berne.
-2 Le résultat de l'examen des soins et de l'encadrement requis permet, par le biais du tableau de l'annexe
+145.50
 
-I, de fixer le degré de soins déterminant pour le calcul des prestations complémentaires (système central).
-3 Les informations nécessaires au calcul des prestations complémentaires doivent être transcrites sur
-
-l'attestation de tarif reconnue par la Caisse de compensation du canton de Berne (CCB) et confirmées par
-un ou une membre du corps médical ainsi que par la direction du home.
-
-Art. 5a [Teneur du 25. 10. 2006]
-Frais de soins maximaux
-Les différents degrés de soins du système central prennent en compte les montants journaliers maximaux
-suivants:
-jusqu'à CHF
-a
-
-Degré de soins 0
-
-109.–
-
-b
-
-Degré de soins 1
-
-138.–
+149.50
 
 c
 
-Degré de soins 2
+Degré de soins
 
-167.–
+2
+
+176.–
+
+184.–
 
 d
 
-Degré de soins 3
+Degré de soins
 
-196.–
+3
+
+206.50
+
+218.50
 
 e
 
-Degré de soins 4
+Degré de soins
 
-225.–
+4
+
+237.–
+
+253.–
 
 f
 
-Degré de soins 5
+Degré de soins
 
-254.–
+5
+
+267.50
+
+287.50
 
 g
 
-Degré de soins 6
+Degré de soins
 
-283.–
+6
+
+298.–
+
+322.–
 
 h
 
-Degré de soins 7
+Degré de soins
 
-312.–
+7
+
+328.50
+
+356.50
 
 i
 
-Degré de soins 8
+Degré de soins
 
-341.–
+8
+
+359.–
+
+391.–
 
 k
 
-Degré de soins 9
+Degré de soins
 
-370.–
+9
+
+389.50
+
+425.50
 
 l
 
-Degré de soins 10
+Degré de soins
 
-399.–
+10
 
-Art. 5b [Teneur du 25. 10. 2006]
-Dépenses personnelles
-Pour les personnes qui séjournent durablement dans un home ou un établissement hospitalier, les
-montants suivants sont pris en compte chaque mois pour les dépenses personnelles:
+420.–
+
+460.–
+
+Art. 4
+3. Frais de séjour maximaux pour les autres homes
+Pour les personnes séjournant en permanence ou pour une longue durée dans un autre home, les
+montants journaliers maximaux reconnus au titre de dépenses sont les suivants:
 CHF
 a
 
-Degré de soins 0
+Degré de soins
 
-419.–
+0
+
+115.–
 
 b
 
-Degré de soins 1 à 4
+Degré de soins
 
-356.–
+1
+
+120.–
 
 c
 
-Degré de soins 5 à 7
+Degré de soins
 
-283.–
+2
+
+125.–
 
 d
 
-Degré de soins 8 à 10
+Degré de soins
 
-220.–
+3
 
-II. Organisation et procédure
-Art. 6 [Teneur du 25. 10. 2000]
-Requête
-1 Toute personne requérante doit faire valoir son droit aux prestations complémentaires, verbalement ou
+130.–
 
-par écrit, auprès de l'agence AVS de son lieu de domicile.
-2 La personne requérante est en droit de se faire représenter si elle ne peut faire valoir elle-même ses
+e
+
+Degré de soins
+
+4
+
+135.–
+
+f
+
+Degré de soins
+
+5
+
+140.–
+
+g
+
+Degré de soins
+
+6
+
+145.–
+
+h
+
+Degré de soins
+
+7
+
+150.–
+
+i
+
+Degré de soins
+
+8
+
+155.–
+
+k
+
+Degré de soins
+
+9
+
+160.–
+
+l
+
+Degré de soins
+
+10
+
+165.–
+
+Art. 5
+Séjour dans un home situé à l’extérieur du canton de Berne
+Les personnes séjournant en permanence ou pour une longue durée dans un home situé à l’extérieur du
+canton de Berne se voient accorder un montant maximal journalier de 115 francs. Les prestations des
+caisses-maladie et, le cas échéant, une allocation pour impotent peuvent être intégralement affectées à la
+couverture des frais de soins.
+Art. 6
+Dépenses personnelles
+Pour les personnes séjournant en permanence ou pour une longue durée dans un home au sens des
+articles 3, 4 ou 5, les sommes mensuelles suivantes sont reconnues au titre de dépenses personnelles:
+CHF
+a
+
+Degrés de soins
+
+0à4
+
+356.–
+
+b
+
+Degrés de soins
+
+5 à 10
+
+287.–
+
+Art. 7
+
+Fortune prise en compte comme revenu
+Pour les bénéficiaires de rentes de vieillesse qui séjournent dans un home, le montant de la fortune nette
+pris en compte comme revenu s’élève à un cinquième de celle-ci.
+3. Organisation et procédure
+Art. 8
+Compétence et requête
+1 La Caisse de compensation du canton de Berne (CCB) est compétente pour fixer et verser les
+
+prestations complémentaires.
+2 Toute personne requérante doit faire valoir son droit aux prestations complémentaires par écrit auprès
+
+de l’agence AVS de son lieu de domicile.
+3 La personne requérante est en droit de se faire représenter si elle ne peut faire valoir elle-même ses
 
 intérêts.
-3 L'agence AVS attire l'attention de la personne requérante sur les conséquences d'une violation de
-
-l'obligation de renseigner et de communiquer tout changement survenu dans les conditions ayant donné
-droit aux prestations.
-Art. 7 [Teneur du 25. 10. 2000]
-Obligation de renseigner, vérification des données [Teneur du 25. 10. 2000]
-1 La personne requérante est tenue de renseigner sur sa situation personnelle et financière ainsi que de
-
-produire tous les documents nécessaires à la détermination de son droit.
-2 L'agence AVS vérifie si les données sont complètes et exactes, procède en règle générale à une
-
+Art. 9
+Vérification des données
+L’agence AVS vérifie si les données sont complètes et exactes, procède en règle générale à une
 première estimation du droit et transmet le dossier accompagné de sa proposition à la CCB.
-Art. 8 [Teneur du 25. 10. 2000]
+Art. 10
 Décision et paiement
-
-1 La CCB examine la proposition de l'agence AVS et notifie sa décision par écrit à la personne
+1 La CCB examine la proposition de l’agence AVS et notifie sa décision par écrit à la personne
 
 requérante.
 2 Elle vire en principe les prestations complémentaires sur un compte bancaire ou postal. Dans certains
 
-cas, elle peut charger la poste ou l'agence AVS de les verser en espèces et assortir le versement de
+cas, elle peut charger la poste ou l’agence AVS de les verser en espèces et assortir le versement de
 charges.
-3 Si les circonstances le justifient, les prestations complémentaires peuvent être versées en espèces à la
+3 Si les circonstances le justifient, les prestations complémentaires peuvent également être versées en
 
-demande de la personne bénéficiaire.
-Art. 8a [Introduit le 25. 10. 2000]
+espèces à la demande de la personne bénéficiaire.
+Art. 11
 Imputation
-Le remboursement de réductions de primes versées sur la base de l'ordonnance cantonale du 25 octobre
-2000 sur l'assurance-maladie (OCAMal) [RSB 842.111.1] peut être imputé sur des prestations
+Le remboursement de réductions de primes versées sur la base de l’ordonnance cantonale du 25 octobre
+2000 sur l’assurance-maladie (OCAMal) [RSB 842.111.1] peut être imputé sur des prestations
 complémentaires échues.
-III. Dispositions finales
-Art. 9
-Abrogation d'un texte législatif
-L'ordonnance du 3 mai 1966 portant exécution de la loi sur les prestations complémentaires à
-l'assurance-vieillesse, survivants et invalidité est abrogée.
-Art. 10
+4. Dispositions transitoires et dispositions finales
+Art. 12
+Dispositions transitoires
+Le remboursement des frais de maladie et d’invalidité au sens de l’article 14, alinéa 1 LPC est régi,
+jusqu’au 31 décembre 2010 au plus tard, par les articles 3 à 18 de l’ordonnance fédérale du 29 décembre
+1997 relative au remboursement des frais de maladie et des frais résultant de l’invalidité en matière de
+prestations complémentaires (OMPC) [RS 831.301.1].
+Art. 13
+Droit caduc
+Les articles 1, alinéa 1, 3, alinéa 1 et 4 de la loi du 16 novembre 1989 sur les prestations
+complémentaires à l’assurance-vieillesse, survivants et invalidité (LPCC) [RSB 841.31] ne sont plus
+applicables.
+Art. 14
+Abrogation d’un acte législatif
+L’ordonnance du 20 décembre 1989 sur les prestations complémentaires à l’assurance-vieillesse,
+survivants et invalidité (OPCC) [RSB 841.311] est abrogée.
+Art. 15
+
 Entrée en vigueur
-La présente ordonnance entrera en vigueur le 1er juillet 1990.
-Berne, 20 décembre 1989
+La présente ordonnance entre en vigueur le 1er janvier 2008; sa validité est limitée au 31 décembre 2012
+au plus tard.
+Berne, le 20 juin 2007
 Au nom du Conseil-exécutif,
-le président: Augsburger
+le président: Gasche
 le chancelier: Nuspliger
-Approuvée par le Département fédéral de l'intérieur le 13 février 1990
-Annexe I [Teneur du 29. 10. 2003]
-à l'article 5
+Approuvée par le Département fédéral de l’intérieur le ...
+Annexe
+à l'article 2
 Degrés de soins
 du système
-central (art. 5)
+central
+(art. 2)
 
 Points BESA
 (forfaits partiels et
 complets)
 
-Points ROES
-(forfaits partiels et
-complets)
-
-Groupes RAI/RUG Groupes RAI/RUG
+Groupes RAI/RUG Groupes RAI/RUG Points ROES
 (forfaits partiels)
-(forfaits complets)
+(forfaits complets) (forfaits partiels et
+complets)
 
 0
 
 0–05
 
+PA0
+
+PA0
+
 1–3
-
-PA0
-
-PA0
 
 1
 
 6–15
 
+PA1
+
+PA1
+
 4–6
-
-PA1
-
-PA1
 
 2
 
 16–26
 
-7–9
-
 PA2, BA1
 
 PA2
 
+7–9
+
 3
 
 27–36
-
-10–12
 
 IA1, BA2, PB1,
 RUA, PB2
@@ -288,11 +419,11 @@ RUA, PB2
 BA1, IA1, BA2,
 PB1
 
+10–12
+
 4
 
 37–47
-
-13–16
 
 BB1, IB1, BB2,
 CA1, PC1, RMA,
@@ -302,11 +433,11 @@ RHA
 PB2, BB1, IB1,
 BB2, CA1, PC1
 
+13–16
+
 5
 
 48–58
-
-17–20
 
 PC2, RMB, CA2,
 CB1, PD1, PD2,
@@ -317,11 +448,11 @@ RMA, RLA, PC2,
 CA2, CB1, PD1,
 PD2, IA2, IB2
 
+17–20
+
 6
 
 59–68
-
-21–24
 
 CC1, SSA, PE2,
 RLB, CC2, SSB,
@@ -332,11 +463,11 @@ RMB, CB2, PE1,
 CC1, SSA, PE2,
 SSB
 
+21–24
+
 7
 
 69–79
-
-25–28
 
 RUC, SSC, RMC,
 RHC
@@ -345,117 +476,38 @@ RUB, RVB, RHB,
 RLB, CC2, SE1,
 SSC
 
+25–28
+
 8
 
 80–90
-
-29–32
 
 SE2
 
 RVC, RMC, RHC
 
+29–32
+
 9
 
 91–101
-
-33–36
 
 SE3
 
 SE2
 
+33–36
+
 10
 
 plus de 101
-
-37–40
 
 –
 
 RUC, SE3
 
-La version 2.0 des systèmes BESA et RAI/RUG est autorisée. Un changement de version doit être
-approuvé par la Direction de la santé publique et de la prévoyance sociale (SAP).
+37–40
+
 Appendice
-20.12.1989 O
-BL 1989/485; en vigueur dès le 1. 7. 1990
-Modifications
-14.11.1990 O
-BL 1990/487; en vigueur dès le 1. 1. 1991
-30.10.1991 O
-BL 1991/255; en vigueur dès le 1. 1. 1992
-11.11.1992 O
-BL 1992/445; en vigueur dès le 1. 1. 1993
-26.10.1994 O
-ROB 94–130; en vigueur dès le 1. 1. 1995
-23.10.1996 O
-ROB 96–108 (II); O sur la mise en uvre du régime de l'assurance obligatoire et la réduction des primes
-dans l'assurance-maladie obligatoire; en vigueur dès le 1. 1. 1997
-Disposition transitoire
-La prime d'assurance obligatoire des soins des adultes ayant droit à une réduction au 31 décembre 1996
-est majorée de 30 francs par mois pour la durée de la prétention en 1996, pour autant qu'elle n'ait pas été
-entièrement couverte. 23. 10. 1996 O ROB 96-109; en vigueur dès le 1. 1. 1997
-23.10.1996 O
-ROB 96–109; en vigueur dès le 1. 1. 1997
-29.10.1997 O
-ROB 97-91; en vigueur dès le 1. 1. 1998
-Dispositions transitoires
-1. Sont reconnus comme frais de logement jusqu'au 31 décembre 1998:
-a
-
-le loyer net;
-
-b
-
-les frais accessoires, d'un montant forfaitaire annuel de 600 francs pour les personnes
-seules et de 800 francs pour les autres catégories d'ayants droit.
-
-2. Le loyer net et le montant forfaitaire pour les frais accessoires ne seront cependant reconnus à
-titre de frais de logement que pour autant qu'ils ne dépassent pas le montant prévu à l'article 3.
-21.10.1998 O
-ROB 98–76 (II.); O sur la mise en uvre du régime de l'assurance obligatoire et la réduction des primes
-dans l'assurance-maladie obligatoire; en vigueur dès le 1. 1. 1999
-28.10.1998 O
-ROB 98–78; en vigueur dès le 1. 1. 1999
-25.10.2000 O
-ROB 00–109; en vigueur dès le 1. 1. 2001
-23.10.2002 O
-ROB 02–81; en vigueur dès le 1. 1. 2003
-Dispositions transitoires
-
-1. Lors du passage au système central au 1er janvier 2003, les degrés de soins PC sont convertis
-comme suit, sans nouvel examen des soins requis:
-Degrés de soins PC actuels
-
-Nouveaux degrés de soins PC
-(art. 5 et 5a)
-
-Grande nécessité de soins
-
-6
-
-Nécessité de soins moyenne
-
-3
-
-Faible nécessité de soins
-
-1
-
-Nécessité de soins minime
-
-0
-
-2. Dès que le degré de soins aura été déterminé pour chaque personne en fonction du nouveau
-système d'évaluation, les prestations complémentaires seront adaptées en conséquence.
-29.10.2003 O
-ROB 03–104; en vigueur dès le 1. 1.2004
-Disposition transitoire
-La présente modification ne s'applique aux prestations complémentaires courantes que lorsqu'il est
-nécessaire de procéder à une nouvelle fixation en raison d'un changement condisérable des conditions qui
-les régissent.
-27.10.2004 O
-ROB 04–94; en vigueur dès le 1. 1. 2005
-25.10.2006 O
-ROB 06–123; en vigueur dès le 1. 1. 2007
+20.6.2007 Oi
+ROB 07–76; en vigueur dès le 1. 1. 2008
