@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "962.14"
 title: "Verordnung über die Gefängnisse und Vollzugsanstalten"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/77902/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/77903/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15654"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ Hausordnung Gelegenheit für soziale Kontakte und gemeinschaftliche
 Aktivitäten. Im Übrigen werden die Vorschriften dieser Verordnung
 sachgemäss angewendet.
 3 Die Zellenplätze in den Gefängnissen werden von der Kantonspolizei nach
-Weisung des Justiz- und Polizeidepartementes verwaltet.
+Weisung des Amtes für Justizvollzug verwaltet.
 b) Strafanstalt Saxerriet und Massnahmenzentrum Bitzi
 Art. 3.5
 1 Die Strafanstalt Saxerriet dient der Unterbringung von erwachsenen
@@ -78,9 +78,9 @@ II. Organisation
 Gefängnisse
 a) Unterstellung und Leitung
 Art. 5.6
-1 Das Regionalgefängnis Altstätten untersteht der Dienststelle Straf- und
-Massnahmenvollzug des Justiz- und Polizeidepartementes. Die übrigen
-Gefängnisse unterstehen dem Polizeikommando.
+1 Das Regionalgefängnis Altstätten untersteht dem Amt für Justizvollzug des
+Sicherheits- und Justizdepartementes. Die übrigen Gefängnisse unterstehen
+dem Polizeikommando.
 2
 Die Gefängnisleitung sorgt dafür, dass die Menschenwürde des Gefangenen
 geachtet und seine Rechte nur so weit beschränkt werden, als der
@@ -92,19 +92,14 @@ Gefängnisbetrieb verantwortlich.
 b) Aufsicht
 Art. 6.7
 1
-Das Justiz- und Polizeidepartement übt die Aufsicht über die Gefängnisse
-aus.
+Das Sicherheits- und Justizdepartement übt die Aufsicht über die
+Gefängnisse aus.
 Anstalten
 a) Unterstellung
 Art. 7.8
 1
 Die Strafanstalt Saxerriet, das Massnahmenzentrum Bitzi und das
-Jugendheim Platanenhof unterstehen dem Justiz- und Polizeidepartement.
-2
-Für jede Anstalt besteht eine Aufsichtskommission von fünf bis sieben
-Mitgliedern, die das Justiz- und Polizeidepartement berät. Die Mitglieder der
-Aufsichtskommissionen werden von der Regierung gewählt. Der Vorsteher
-des Justiz- und Polizeidepartementes ist von Amtes wegen Präsident.
+Jugendheim Platanenhof unterstehen dem Amt für Justizvollzug.
 b) Leitung
 1. Strafanstalt Saxerriet
 Art. 8.9
@@ -116,19 +111,19 @@ Pflichtenhefte;
 b) die Sicherheit und einen geordneten Anstaltsbetrieb;
 c) die Führung der Anstaltsbetriebe unter Berücksichtigung von
 wirtschaftlichen und ökologischen Grundsätzen.
-2 Die Anstalt gliedert sich in die Abteilungen:
+2
+Die Anstalt gliedert sich in die Abteilungen:
 1. Vollzug;
 2. Anstaltsverwaltung;
 3. Betreuung und Sicherheit;
 4. Industrie und Gewerbe;
 5. Landwirtschaft.
-3
-Die Abteilungsleiter unterstützen den Direktor in der Leitung der Anstalt.
-Das Justiz- und Polizeidepartement bezeichnet den Stellvertreter des
-Direktors.
+3 Die Abteilungsleiter unterstützen den Direktor in der Leitung der Anstalt.
+Das Amt für Justizvollzug bezeichnet den Stellvertreter des Direktors.
 2. Massnahmenzentrum Bitzi
 Art. 9.10
-1 Der Direktor leitet das Massnahmenzentrum und vertritt es nach aussen. Er
+1
+Der Direktor leitet das Massnahmenzentrum und vertritt es nach aussen. Er
 sorgt für:
 a) den gesetzmässigen Vollzug unter Berücksichtigung der Erkenntnisse der
 forensischen Psychiatrie und der Sozialpädagogik. Er erstellt die
@@ -136,28 +131,29 @@ erforderlichen Pflichtenhefte;
 b) die Sicherheit und einen geordneten Zentrumsbetrieb;
 c) die Führung der Gewerbe- und Gutsbetriebe unter Berücksichtigung von
 wirtschaftlichen und ökologischen Grundsätzen.
-2
-Das Massnahmenzentrum gliedert sich in die Abteilungen soziale und
+2 Das Massnahmenzentrum gliedert sich in die Abteilungen soziale und
 berufliche Integration sowie Sicherheit. Für die forensische Therapie werden
 Fachkräfte beigezogen.
-3 Die Abteilungsleiter und die Bereichsleitung forensische Therapie
-unterstützen den Direktor in der Leitung des Massnahmenzentrums. Das
-Justiz- und Polizeidepartement bezeichnet den Stellvertreter des Direktors.
+3
+Die Abteilungsleiter und die Bereichsleitung forensische Therapie
+unterstützen den Direktor in der Leitung des Massnahmenzentrums. Das Amt
+für Justizvollzug bezeichnet den Stellvertreter des Direktors.
 3. Jugendheim Platanenhof
-
 Art. 10.
-1 Der Heimleiter vertritt das Heim nach aussen und ist verantwortlich für eine
+1
+Der Heimleiter vertritt das Heim nach aussen und ist verantwortlich für eine
 den Erkenntnissen der Sozialpädagogik entsprechende und betrieblich
 abgestützte Erziehung, Ausbildung und Beschäftigung der Jugendlichen. Er
 sorgt dafür, dass im Rahmen des Vollzugsauftrags nach wirtschaftlichen und
+
 ökologischen Grundsätzen gearbeitet wird.
-2
-Das Heim gliedert sich in offene und geschlossene Wohngruppen, denen ein
+2 Das Heim gliedert sich in offene und geschlossene Wohngruppen, denen ein
 Erziehungsleiter vorsteht.
+
 c) Anstaltsvorschriften
 Art. 11.11
 1
-Das Justiz- und Polizeidepartement erlässt unter Berücksichtigung der
+Das Sicherheits- und Justizdepartement erlässt unter Berücksichtigung der
 Richtlinien der Ostschweizerischen Strafvollzugskommission nach Anhören
 der Leitungen für die Strafanstalt Saxerriet und das Massnahmenzentrum
 Bitzi je eine Hausordnung. Diese enthält Vorschriften insbesondere über:
@@ -174,8 +170,7 @@ g) die Freizeitgestaltung;
 g bis) besondere Rechte und Pflichten der Insassen;
 g ter) besondere Vollzugsformen;
 h) die Entlassungsvorbereitung.
-2
-Es erlässt nach Anhören der Heimleitung für das Jugendheim Platanenhof
+2 Es erlässt nach Anhören der Heimleitung für das Jugendheim Platanenhof
 nähere Vorschriften, insbesondere über:
 1. die Organisation des Heims;
 2. die Aufnahmevoraussetzungen;
@@ -184,8 +179,7 @@ nähere Vorschriften, insbesondere über:
 Ausgang und Urlaub;
 5. die Entlöhnung der Arbeit und die Verwendung des Lehrlingslohns extern
 Beschäftigter.
-3
-Es erlässt nähere Vorschriften über die Unterstützungskassen der Anstalten
+3 Es erlässt nähere Vorschriften über die Unterstützungskassen der Anstalten
 für besondere Zwecke, insbesondere für die Hilfeleistung an mittellose
 Insassen und ihre Angehörigen sowie die Förderung von Bemühungen zur
 Wiedereingliederung und zur Versöhnung der Insassen mit ihren Opfern.
@@ -196,8 +190,8 @@ Art. 12.12
 1
 Die einweisende Stelle bezahlt dem Gefängnis oder der Anstalt die
 Vollzugskosten. Die Höhe des Kostgeldes, die Nebenkosten und der
-Zahlungsmodus werden durch das Justiz- und Polizeidepartement aufgrund
-der Beschlüsse der Ostschweizerischen Strafvollzugskommission festgelegt.
+Zahlungsmodus werden durch das Amt für Justizvollzug aufgrund der
+Beschlüsse der Ostschweizerischen Strafvollzugskommission festgelegt.
 2
 Die einweisende Stelle sorgt für die Weiterverrechnung von Kosten, soweit
 andere Kostenträger vorhanden sind. Das Gefängnis oder die Anstalt klärt ab,
@@ -211,21 +205,23 @@ Art. 13.14
 Die Einweisung des Gefangenen erfolgt aufgrund eines Festnahmebefehls
 des Untersuchungsrichters, einer Verfügung des Ausländeramtes oder des
 Haftrichters oder eines Vollzugsauftrags.
-2 Die einweisende Stelle übermittelt dem Gefängnis so bald als möglich eine
+2
+Die einweisende Stelle übermittelt dem Gefängnis so bald als möglich eine
 Abschrift des Einweisungsdokuments und wenn vorhanden den
 Festnahmerapport der Polizei.
-3
-Soweit möglich informiert sie das Gefängnis schriftlich über:
+3 Soweit möglich informiert sie das Gefängnis schriftlich über:
 a) besondere Gefahren wie Flucht- oder Kollusionsgefahr oder
 Gemeingefährlichkeit;
 b) gesundheitliche Einschränkungen.
-
 Personenverzeichnis
 Art. 14.15
-1 Das Gefängnis führt ein Personenverzeichnis. Dieses enthält wenigstens die
+1
+Das Gefängnis führt ein Personenverzeichnis. Dieses enthält wenigstens die
 Personalien des Gefangenen, die einweisende Stelle, den Einweisungsgrund,
+
 Anordnungen des Gefängnisarztes sowie Tag und Stunde des Ein- und
 Austritts.
+
 Durchsuchung der Gefangenen
 Art. 15.
 1
@@ -259,10 +255,10 @@ Der Gefangene hat die Rückgabe der Gegenstände unterschriftlich zu
 bestätigen.
 Einführung
 Art. 18.
-1
-Der Gefangenenbetreuer weist dem Gefangenen die Zelle zu und orientiert
+1 Der Gefangenenbetreuer weist dem Gefangenen die Zelle zu und orientiert
 ihn über den Tagesablauf.
-2 Er macht auf die Gefängnisordnung und besondere Anordnungen der
+2
+Er macht auf die Gefängnisordnung und besondere Anordnungen der
 einweisenden Stelle oder des Gefängnisarztes aufmerksam. Auf Wunsch
 händigt er dem Gefangenen diese Verordnung und das Merkblatt der
 Bewährungshilfe aus.
@@ -280,7 +276,8 @@ seinen Verzicht zu begründen. Der Gefangenenbetreuer leitet das Gesuch mit
 seinem Führungsbericht an die einweisende Stelle weiter.
 Vollzugsausweis
 Art. 20.
-1 Der Gefangenenbetreuer bescheinigt der einweisenden Stelle und auf
+1
+Der Gefangenenbetreuer bescheinigt der einweisenden Stelle und auf
 Wunsch dem Gefangenen Datum und Zeitpunkt des Ein- und Austritts.
 
 II. Ausrüstung des Gefangenen
@@ -293,23 +290,22 @@ Der Gefangenenbetreuer gibt dem Gefangenen die Möglichkeit, seine
 Kleider waschen zu lassen.
 Wäsche
 Art. 22.
-1
-Der Gefangene erhält beim Eintritt Bettwäsche und Waschzeug.
+1 Der Gefangene erhält beim Eintritt Bettwäsche und Waschzeug.
 2
 Die Bettwäsche wird wenigstens alle zwei Wochen, das Waschzeug
-
 mindestens einmal wöchentlich ersetzt.
-
 Ton- und Bildwiedergabegeräte
 Art. 23.
 1
 Die Mitnahme eigener Ton- und Bildwiedergabegeräte wie Radio, Tonband,
+
 Fernseher, Video oder Computer ist verboten.
 2
 Dem Gefangenen wird nach einer Woche Aufenthalt auf Wunsch ein
 plombiertes Fernsehgerät mietweise zur Verfügung gestellt.
 3
 Der Gefangene schiesst die Kosten für Miete und Transport vor.
+
 Lesestoff
 Art. 24.
 1
@@ -332,8 +328,7 @@ Der Gefangene hat die Zelle und deren Einrichtung sowie die überlassenen
 Gegenstände sorgfältig zu behandeln.
 2
 Er haftet für schuldhafte Beschädigungen.
-3
-Bei Verdacht auf vorsätzliche Sachbeschädigung kann der
+3 Bei Verdacht auf vorsätzliche Sachbeschädigung kann der
 Gefangenenbetreuer Strafantrag einreichen.
 
 III. Tagesablauf
@@ -351,8 +346,7 @@ Arbeit verschafft.
 Der Gefangene kann sich selber Arbeit beschaffen. Arbeiten, welche die
 Sicherheit des Gefängnisses gefährden oder den Gefängnisbetrieb stören,
 werden nicht zugelassen.
-3
-Strafgefangene sind zur Arbeit verpflichtet, die ihnen zugewiesen wird.
+3 Strafgefangene sind zur Arbeit verpflichtet, die ihnen zugewiesen wird.
 Entschädigung
 Art. 28.18
 1
@@ -368,25 +362,24 @@ Verfahrenskosten oder der Kosten der Heimschaffung verwendet.
 Strafgefangenen und mittellosen Gefangenen in Untersuchungs-,
 Auslieferungs- und ausländerrechtlicher Haft wird bei unverschuldeter
 Beschäftigungslosigkeit oder unverschuldeter Arbeitsunfähigkeit ein Betrag
-nach Weisung des Justiz- und Polizeidepartementes zum persönlichen
-Verbrauch gutgeschrieben.
+nach Weisung des Amtes für Justizvollzug zum persönlichen Verbrauch
+gutgeschrieben.
 Spazieren
 Art. 29.
 1
 Der Gefangene kann täglich wenigstens eine halbe Stunde, nach einem
 Monat wenigstens eine Stunde unter Aufsicht spazieren.
-2 Ist die Gewährung des Spaziergangs aus betrieblichen Gründen nicht
+2
+Ist die Gewährung des Spaziergangs aus betrieblichen Gründen nicht
 möglich, wird der Gefangene auf sein Gesuch hin sobald als möglich versetzt.
 Körperpflege
 Art. 30.
-
-1
-
-Der Gefangene kann wöchentlich wenigstens einmal duschen. Er erhält
+1 Der Gefangene kann wöchentlich wenigstens einmal duschen. Er erhält
 Gelegenheit, die Haare auf eigene Kosten schneiden zu lassen.
 
 IV. Verpflegung, Einkauf, Geschenke
 Mahlzeiten
+
 Art. 31.
 1
 Der Gefangene erhält täglich drei Mahlzeiten.
@@ -429,8 +422,9 @@ V. Medizinische und soziale Betreuung
 Gefängnisarzt
 Art. 35.20
 1
-Gefängnisarzt ist der vom Gesundheitsdepartement auf Antrag des Justizund Polizeidepartementes bezeichnete Amtsarzt. Er sorgt für die ärztliche
-Betreuung der Gefangenen.
+Gefängnisarzt ist der vom Gesundheitsdepartement auf Antrag des Amtes
+für Justizvollzug bezeichnete Amtsarzt. Er sorgt für die ärztliche Betreuung
+der Gefangenen.
 2
 Die einweisende Stelle ordnet den Beizug eines anderen Arztes an, wenn
 das Vertrauensverhältnis zwischen Gefängnisarzt und Gefangenem derart
@@ -454,10 +448,8 @@ Art. 37.
 1 Die seelsorgerische Betreuung von Angehörigen der öffentlich-rechtlich
 anerkannten Kirchen obliegt den von diesen Kirchen bezeichneten
 Seelsorgern. Der Beizug eines anderen Seelsorgers bedarf der Zustimmung
-
 der einweisenden Stelle.
-2
-Der Gefangene kann beim Gefangenenbetreuer den Besuch eines
+2 Der Gefangene kann beim Gefangenenbetreuer den Besuch eines
 Seelsorgers verlangen.
 3 Der Seelsorger leitet keine Mitteilungen und Gaben von Dritten für den
 Gefangenen oder vom Gefangenen weiter.
@@ -468,8 +460,7 @@ Art. 38.21
 erwachsenen Gefangenen. Sie hilft bei der Lösung persönlicher Probleme im
 Zusammenhang mit dem Gefängnisaufenthalt, bei Abklärungen im Hinblick
 auf eine Massnahme oder bei der Vorbereitung der Entlassung.
-2
-Der Gefangene kann beim Gefangenenbetreuer den Besuch eines
+2 Der Gefangene kann beim Gefangenenbetreuer den Besuch eines
 Mitarbeiters der Bewährungshilfe St.Gallen verlangen. Bei
 Untersuchungsgefangenen ist der Besuch mit dem Untersuchungsrichter
 abzusprechen.
@@ -481,8 +472,7 @@ Art. 39.22
 Auslieferungshaft unterliegt der Kontrolle durch die einweisende Stelle. Der
 Postverkehr der Strafgefangenen wird durch den Gefangenenbetreuer
 kontrolliert.
-2
-Der Postverkehr mit Amtsstellen und dem Verteidiger wird inhaltlich nicht
+2 Der Postverkehr mit Amtsstellen und dem Verteidiger wird inhaltlich nicht
 überprüft. Art. 149 Abs. 2 und 3 des Strafprozessgesetzes vom 1. Juli 199923
 bleibt vorbehalten.
 3
@@ -516,8 +506,7 @@ verbunden werden.
 Nach einer Woche kann der Gefangene wöchentlich einen Besuch von einer
 halben Stunde Dauer empfangen, nach einem Monat beträgt die wöchentliche
 Besuchszeit wenigstens eine Stunde.
-3
-Besprechungen mit dem Verteidiger, Gefängnisarzt, Seelsorger, Mitarbeiter
+3 Besprechungen mit dem Verteidiger, Gefängnisarzt, Seelsorger, Mitarbeiter
 der Bewährungshilfe, Vormund, Behördenvertreter oder konsularischen
 Vertreter des Heimatstaates werden nicht angerechnet. Sie können von der
 einweisenden Stelle nur bei Missbrauch oder Gefährdung der Sicherheit
@@ -529,18 +518,18 @@ Art. 42.25
 rechtzeitig mit dem Gefängnis abzusprechen. Der Gefangenenbetreuer
 bestimmt die Anzahl Besucher, die zusammen zugelassen werden.
 2 Der Besucher weist sich auf Verlangen aus. Er darf dem Gefangenen nichts
-
 direkt übergeben oder von ihm entgegennehmen.
-3 Besuche werden grundsätzlich in Räumen mit Trennscheibe durchgeführt.
+3
+Besuche werden grundsätzlich in Räumen mit Trennscheibe durchgeführt.
 Vorbehalten bleiben Besuche durch die in Art. 41 Abs. 3 dieser Verordnung
 genannten Personen und besondere Regelungen für Personen in
 ausländerrechtlicher Haft. Die Gefängnisleitung kann bei längeren
 Gefängnisaufenthalten oder in besonderen Fällen Ausnahmen gestatten. Sie
+
 kann die Zulassung von Besuchen in Räumen ohne Trennscheibe davon
 abhängig machen, dass sich die Besucher einer Durchsuchung der Kleider
 und der mitgebrachten Gegenstände unterziehen.
-4
-Die einweisende Stelle kann in begründeten Fällen die Überwachung des
+4 Die einweisende Stelle kann in begründeten Fällen die Überwachung des
 Besuchs anordnen. Sie stellt für die Überwachung eine mit dem Verfahren
 vertraute Person oder instruiert den Gefangenenbetreuer. Gespräche, die
 überwacht werden, sind verständlich zu führen. Beziehen sie sich auf ein
@@ -548,7 +537,8 @@ hängiges Strafverfahren, kann der Besuch sofort abgebrochen werden.
 
 Urlaub
 Art. 43.26
-1 Die einweisende Stelle kann dem Strafgefangenen im Rahmen der
+1
+Die einweisende Stelle kann dem Strafgefangenen im Rahmen der
 Richtlinien der Ostschweizerischen Strafvollzugskommission Urlaube
 gewähren.
 2 Urlaubsgesuche sind der Gefängnisleitung schriftlich unter Angabe des
@@ -558,26 +548,26 @@ einweisende Stelle weiter.
 VII. Halbgefangenschaft
 Tagesablauf
 Art. 44.27
-1
-Der Halbgefangene kann das Gefängnis an Arbeitstagen zur
+1 Der Halbgefangene kann das Gefängnis an Arbeitstagen zur
 Arbeitsaufnahme frühestens um 7.00 Uhr verlassen und hat spätestens um
 19.00 Uhr zurückzukehren. Die einweisende Stelle kann nach Absprache mit
 der Gefängnisleitung andere Zeiten festlegen, wenn es die Arbeitszeiten des
 Gefangenen oder der Gefängnisbetrieb erfordern.
-2 An Arbeitstagen werden keine Mahlzeiten abgegeben.
+2
+An Arbeitstagen werden keine Mahlzeiten abgegeben.
 
 Dritter Teil: Sicherungs- und Disziplinarmassnahmen
 Besondere Sicherungsmassnahmen
 a) Voraussetzungen
 Art. 45.28
-1
-Besondere Sicherungsmassnahmen können getroffen werden bei:
+1 Besondere Sicherungsmassnahmen können getroffen werden bei:
 a) erhöhter Fluchtgefahr;
 b) Gefahr von Gewaltanwendung gegenüber Dritten, sich selbst oder Sachen;
 c) Gefahr einer anderweitigen, schweren Störung der Gefängnis-, Anstaltsoder Heimordnung.
 b) Massnahmen
 Art. 46.29
-1 Als besondere Sicherungsmassnahmen können insbesondere angeordnet
+1
+Als besondere Sicherungsmassnahmen können insbesondere angeordnet
 werden:
 a) der Entzug von Gegenständen, deren missbräuchliche Verwendung zu
 befürchten ist;
@@ -587,32 +577,27 @@ Besuchsrechts und des Postverkehrs;
 d) die Unterbringung in einer besonderen Zelle.
 c) Zuständigkeit
 Art. 47.30
-1
-Besondere Sicherungsmassnahmen ordnen an:
+1 Besondere Sicherungsmassnahmen ordnen an:
 a) der Leiter im Regionalgefängnis Altstätten;
 b) das Polizeikommando in den übrigen Gefängnissen;
 c) ...
 d) der Direktor in der Strafanstalt Saxerriet und im Massnahmenzentrum
 Bitzi;
 e) der Heimleiter im Jugendheim Platanenhof.
-2
-Die einweisende Stelle wird orientiert.
+2 Die einweisende Stelle wird orientiert.
 3 In dringenden Fällen kann auch der Gefangenenbetreuer oder ein
 Anstaltsmitarbeiter besondere Sicherungsmassnahmen anordnen. Er orientiert
 den Leiter, das Polizeikommando, den Anstaltsdirektor oder den Heimleiter
 sofort. Diese entscheiden unverzüglich über die Aufrechterhaltung oder
-
 Aufhebung der Massnahme.
-
 Disziplinarrecht
 a) Disziplinarfehler
 Art. 47bis.31
-1
-Disziplinarfehler sind vorsätzliche oder grobfahrlässige Verletzungen der
+1 Disziplinarfehler sind vorsätzliche oder grobfahrlässige Verletzungen der
+
 Vollzugsvorschriften, der Hausordnung oder anderer Regelungen der
 Vollzugseinrichtung sowie Verstösse gegen den Vollzugsplan.
-2
-Als Disziplinarfehler gelten insbesondere:
+2 Als Disziplinarfehler gelten insbesondere:
 a) Flucht, Fluchtversuch und Fluchthilfe;
 b) Tätlichkeit oder Drohung gegen Anstaltspersonal, Mitinsassen oder
 Drittpersonen;
@@ -632,6 +617,7 @@ i) ungebührliches Verhalten gegenüber dem Anstaltspersonal, Mitinsassen
 oder Drittpersonen;
 j) Missachtung von ausdrücklichen Anordnungen.
 3 Die Anstiftung gilt als Disziplinarfehler.
+
 Disziplinarmassnahmen
 a) allgemein
 Art. 48.32
@@ -669,7 +655,8 @@ Bei schweren oder wiederholten Disziplinarfehlern kann der Insasse in den
 Arrest in einer besonderen Zelle eingewiesen werden. Die Zelle darf nur für
 das Spazieren verlassen werden. Die ärztliche und soziale Betreuung sind
 gewährleistet.
-2 Der Insasse bleibt von Arbeit, Freizeitmöglichkeiten, Veranstaltungen,
+2
+Der Insasse bleibt von Arbeit, Freizeitmöglichkeiten, Veranstaltungen,
 Einkauf und Aussenkontakten ausgeschlossen. Vorbehalten bleibt der
 Verkehr mit Behörden und dem Rechtsvertreter.
 3
@@ -677,13 +664,12 @@ Besteht in der Vollzugseinrichtung keine Möglichkeit für den Vollzug des
 Arrests, kann der Insasse von der einweisenden Stelle auf Antrag der Leitung
 in eine andere Vollzugseinrichtung versetzt werden. In dringenden Fällen
 kann die Disziplinarbehörde die Versetzung anordnen. Die einweisende Stelle
-
 wird so bald als möglich orientiert.
-
 3. Leichter Fall und bedingter Vollzug
 Art. 48ter.34
 1 In leichten Fällen kann von Disziplinarmassnahmen abgesehen werden,
 wenn der Disziplinarfehler auf andere Weise erledigt werden kann. Das
+
 Disziplinarverfahren wird schriftlich eingestellt und allfällige Vereinbarungen
 mit dem Insassen werden festgehalten.
 2 Wenn das bisherige Verhalten des Insassen es rechtfertigt, kann der Vollzug
@@ -691,6 +677,7 @@ der Disziplinarmassnahme unter Ansetzung einer Probezeit bis zu drei
 Monaten bedingt aufgeschoben werden. Begeht der Insasse während der
 Probezeit einen neuen Disziplinarfehler oder hält er besondere
 Vereinbarungen nicht ein, wird die Disziplinarmassnahme vollzogen.
+
 Disziplinarbehörde
 Art. 49.35
 1
@@ -712,13 +699,11 @@ Art. 49bis.36
 1 Richtet sich der Disziplinarfehler gegen den Inhaber der Disziplinargewalt,
 tritt er in den Ausstand.
 2 Der Inhaber der Disziplinargewalt sorgt für die Abklärung des Sachverhalts.
-3
-Der Insasse erhält vor Erlass der Disziplinarverfügung Gelegenheit zur
+3 Der Insasse erhält vor Erlass der Disziplinarverfügung Gelegenheit zur
 Stellungnahme.
 b) Vorsorgliche Massnahmen und Sicherstellung
 Art. 49ter.37
-1
-Der Inhaber der Disziplinargewalt kann zur Sicherung der Ordnung in der
+1 Der Inhaber der Disziplinargewalt kann zur Sicherung der Ordnung in der
 Vollzugseinrichtung vorsorgliche Massnahmen treffen. Diese dauern
 längstens bis zum Erlass des Disziplinarentscheids.
 2 Gegenstände, die bei der Begehung von Disziplinarverstössen verwendet
@@ -743,16 +728,16 @@ Verfügung mündlich eröffnet und so bald als möglich schriftlich bestätigt. 
 einweisende Stelle erhält eine Abschrift der Verfügung.
 Verjährung
 Art. 50bis.38
-1 Die Verfolgung eines Disziplinarfehlers verjährt sechs Monate nach der
+1
+Die Verfolgung eines Disziplinarfehlers verjährt sechs Monate nach der
 Begehung. Die Verjährung ruht während einer Entweichung. Ist vor Ablauf
 der Verjährung eine Disziplinarverfügung erlassen worden, tritt die
 Verjährung nicht mehr ein.
-
 2 Eine Disziplinarmassnahme verjährt sechs Monate nach Vollstreckbarkeit
-
 der Disziplinarverfügung.
 
 Vierter Teil: Schlussbestimmungen
+
 Änderung bisherigen Rechts
 Art. 51.
 Die Polizeiverordnung vom 2. Dezember 1980 39 wird wie folgt geändert:
@@ -772,29 +757,31 @@ Schlussbestimmungen des Nachtrags vom 12. März 200241
 2. Die Bestimmungen über das Regionalgefängnis Altstätten werden ab
 Inbetriebnahme dieses Gefängnisses angewendet.
 
-1 Im Amtsblatt veröffentlicht am 26. Juni 2000, ABl 2000, 1640; in Vollzug
-ab 1. Juli 2000. Geändert durch Nachtrag vom 12. März 2002, nGS 37-34;
-Abschnitt II Ziff. 5 des V. Nachtrags zur VEnAe vom 6. Dezember 2005,
-nGS 41-6 (sGS 311.5.); II. Nachtrag vom 12. Dezember 2006, nGS 42-33.
+1 nGS 35-46. Im Amtsblatt veröffentlicht am 26. Juni 2000, ABl 2000,
+1640; in Vollzug ab 1. Juli 2000. Geändert durch Nachtrag vom 12. März
+2002, nGS 37-34; Abschnitt II Ziff. 5 des V. Nachtrags zur VEnAe vom
+6. Dezember 2005, nGS 41-6 (sGS 311.5.); II. Nachtrag vom 12. Dezember
+2006, nGS 42-33; Abschnitt II Ziff. 75 des VI. Nachtrags zum GeschR vom
+30. Oktober 2007, nGS 42-101 (sGS 141.3).
 2 sGS 962.1.
 3 Fassung gemäss II Nachtrag.
-4 Fassung gemäss II Nachtrag.
+4 Geändert durch VI. Nachtrag zum GeschR.
 5 Fassung gemäss II. Nachtrag.
-6 Fassung gemäss II. Nachtrag.
-7 Fassung gemäss Nachtrag.
-8 Fassung gemäss II. Nachtrag.
-9 Fassung gemäss Nachtrag.
-10 Fassung gemäss II. Nachtrag.
-11 Fassung gemäss II. Nachtrag.
-12 Fassung gemäss II. Nachtrag.
+6 Geändert durch VI. Nachtrag zum GeschR.
+7 Geändert durch VI. Nachtrag zum GeschR.
+8 Geändert durch VI. Nachtrag zum GeschR.
+9 Geändert durch VI. Nachtrag zum GeschR.
+10 Geändert durch VI. Nachtrag zum GeschR.
+11 Geändert durch VI. Nachtrag zum GeschR.
+12 Geändert durch VI. Nachtrag zum GeschR.
 13 Fassung gemäss II. Nachtrag.
 14 Fassung gemäss II. Nachtrag.
 15 Fassung gemäss II. Nachtrag.
 16 Fassung gemäss II. Nachtrag.
 17 Art. 13 des eidg Ausweisgesetzes, SR 143.1.
-18 Fassung gemäss II. Nachtrag.
+18 Geändert durch VI. Nachtrag zum GeschR.
 19 Fassung gemäss II. Nachtrag.
-20 Fassung gemäss II. Nachtrag.
+20 Geändert durch VI. Nachtrag zum GeschR.
 21 Fassung gemäss II. Nachtrag.
 22 Fassung gemäss II. Nachtrag.
 23 sGS 962.1.
@@ -813,7 +800,6 @@ nGS 41-6 (sGS 311.5.); II. Nachtrag vom 12. Dezember 2006, nGS 42-33.
 36 Eingefügt durch II. Nachtrag.
 37 Eingefügt durch II. Nachtrag.
 38 Eingefügt durch II. Nachtrag.
-
 39 sGS 451.11.
 40 sGS 962.14.
 41 nGS 37-34.
