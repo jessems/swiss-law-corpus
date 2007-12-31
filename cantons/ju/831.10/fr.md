@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "831.10"
 title: "Loi portant introduction de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/45333/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/45335/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8451"
 format: "pdf"
 ---
@@ -330,14 +330,8 @@ Art. 21 La cotisation prévue à l'article 11, alinéa 2, de la loi fédérale e
 Art. 22 Les demandes de remise selon l'article 11, alinéa 2, de la loi
 fédérale sont soumises pour avis au conseil communal du domicile civil
 de l'assuré.
-SECTION 5 : Répartition des frais entre l'Etat et les communes
-
-Principe
-
-Art. 239) La contribution du Canton à l'assurance-vieillesse et survivants
-d'après les articles 103 et suivants de la loi fédérale est répartie entre
-l'Etat et les communes selon les dispositions de la loi concernant la
-péréquation financière10).
+SECTION 5 : …11)
+Art. 239)
 Art. 248)
 SECTION 6 : Dispositions finales et transitoires
 
@@ -346,6 +340,15 @@ Application
 Art. 25
 Le Gouvernement adopte, par voie d'ordonnance, les
 dispositions d'application nécessaires.
+
+Disposition
+transitoire
+
+Art. 25a12) La contribution du Canton à l'assurance-vieillesse et
+survivants d'après les articles 103 et suivants de la loi fédérale relative
+aux années antérieures à 2008 est répartie entre l'Etat et les communes
+selon les dispositions de la loi concernant la péréquation financière10). La
+part communale est facturée en 2008.
 
 Entrée en
 vigueur
@@ -389,9 +392,16 @@ concernant la péréquation financière (RSJU 651), en vigueur depuis le 1er jan
 2005
 9)
 Nouvelle teneur selon l'article 43, alinéa 9, de la loi du 20 octobre 2004 concernant la
-péréquation financière (RSJU 651), en vigueur depuis le 1er janvier 2005
+péréquation financière (RSJU 651), en vigueur depuis le 1er janvier 2005. Abrogé par
+le ch. l de la loi du 26 septembre 2007, en vigueur depuis le 1er janvier 2008
 10)
 RSJU 651
+11)
+Titre abrogé par le ch. l de la loi du 26 septembre 2007, en vigueur depuis le
+1er janvier 2008
+12)
+Introduit par le ch. l de la loi du 26 septembre 2007, en vigueur depuis le 1er janvier
+2008
 2)
 
 7
