@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "841.110"
 title: "Regolamento di applicazione della Legge cantonale sul lavoro"
 lang: "it"
-version: "2004-12-10"
-source: "https://www.lexfind.ch/tolv/118663/it"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/118664/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21524"
 format: "pdf"
 ---
@@ -51,7 +51,8 @@ Lavoro notturno
 a) nelle farmacie di turno
 Art. 3
 Il Dipartimento, uditi i Comuni interessati, fissa i turni di notte e nei giorni festivi nelle farmacie.
-b) nelle stazioni di vendita di carburanti lubrificanti e affini
+b) nelle stazioni di vendita di carburanti
+lubrificanti e affini
 Art. 4
 I turni di servizio notturno delle stazioni di vendita di carburanti, lubrificanti e affini, devono essere
 preventivamente autorizzati dal Dipartimento.
@@ -70,15 +71,13 @@ supplementi: fr. 20.-- per ogni gruppo o frazione di gruppo di cinque lavoratori
 domenica aggiunta, fino ad un massimo di fr. 200.--;
 b)
 permesso di lavoro domenicale combinato con un’autorizzazione di deroga agli orari d’apertura dei
-negozi;
+negozi:
 supplemento: fr.100.--, per un massimo di fr. 300.--;
 c)
 autorizzazione di deroga agli orari d’apertura dei negozi senza necessità di permesso per
 l’occupazione di personale:
+
 fr. 100.-- più un supplemento di fr. 20.-- per ogni giorno supplementare, per un massimo di fr. 200.--;
-
-d)
-
 approvazione piani di costruzione, sistemazione o trasformazione (art. 7 della Legge federale sul
 lavoro):
 fr. 100.-- per progetti con al massimo dieci lavoratori occupati in attività senza pericoli particolari
@@ -88,7 +87,9 @@ particolare rilevato, fino ad un massimo di fr.1000.--;
 e) permessi d’esercizio (inizio attività):
 metà della tassa percepita per l’approvazione dei piani. Minimo fr.100.--;
 f) permessi per caldaie a vapore:
-fr. 75.-- più fr. 25.-- per ogni oggetto supplementare, fino ad un massimo di fr. 200.--.
+fr. 75.-- più fr. 25.-- per ogni oggetto supplementare, fino ad un massimo di fr. 200.--;
+g) modifiche non sostanziali di decisioni per permessi o autorizzazioni di cui alle lettere a), b) e c):
+30% della tassa emessa per la loro emissione, ritenuta in ogni caso una tassa minima di fr. 25.--.
 2
 I controlli aziendali sono soggetti al pagamento di una tassa di cancelleria nella misura in cui comportano
 l’emanazione di misure o ordini supplementari: fr. 100.-- per un tempo d’ispezione ﬁno ad un quarto di
@@ -97,8 +98,10 @@ ogni misura o ordine supplementare, fr. 50.-- per ogni ulteriore quarto di giorn
 ogni gruppo o frazione di gruppo di dieci lavoratori, per un massimo di fr. 500.--.
 3
 Per i corsi di formazione proposti dall’Uﬃcio dell’ispettorato del lavoro è percepita una tassa di cancelleria
-proporzionata alla durata, pari a fr. 25.-- la mezza giornata e per partecipante. Per corsi di postformazione,
+proporzionata alla durata, pari a fr. 50.-- la mezza giornata e per partecipante. Per corsi di postformazione,
 tariffa oraria/lezione di fr. 140.-- e spese amministrative e di logistica a carico dell’organizzatore.
+d)
+
 Art. 6
 
 ...5)
@@ -141,9 +144,9 @@ Borgnone, Brissago, Caviano, Indemini, Monteggio, Ponte Tresa, Mendrisio, Coldre
 Balerna, Castel San Pietro, Chiasso, Morbio Inferiore, Caneggio, Cabbio, Vacallo, Sagno, Morbio
 Superiore, Bruzella, Muggio, Stabio, Novazzano, Ligornetto, Riva San Vitale, Meride, Arzo, Besazio,
 Tremona, Rancate, Capolago, Arogno, Brusino Arsizio e Lugano.
+
 b) prolungamento di orario
 Art. 1011) Nelle zone di conﬁne, in deroga a quanto stabilito dagli articoli 20 e 21 della legge cantonale,
-
 sono ammessi i seguenti prolungamenti d’orari:
 a) negozi di tabacchi, edicole di giornali e stazioni di vendita di carburanti, lubrificati e affini:
 apertura ammessa ﬁno alle ore 22.00 nei primi 5 giorni della settimana e ﬁno alle ore 23.00 al sabato,
@@ -207,17 +210,13 @@ I membri della Commissione ricevono le diarie e le trasferte previste dal DE 28 
 con modiﬁcazione del 6 agosto 1968, che stabilisce le indennità delle Commissioni nominate dal Consiglio
 di Stato.
 CAPITOLO IV
+
 Norme finali
 Norme abrogative
 Art. 18
 Sono abrogati:
-
-a)
-b)
-
-il decreto esecutivo in applicazione della legge sul lavoro dell’11 maggio 1953, del 21 dicembre 1953;
-il regolamento sull’organizzazione della Commissione cantonale del lavoro, del 30 luglio 1969.
-
+a) il decreto esecutivo in applicazione della legge sul lavoro dell’11 maggio 1953, del 21 dicembre 1953;
+b) il regolamento sull’organizzazione della Commissione cantonale del lavoro, del 30 luglio 1969.
 Entrata in vigore
 Art. 19
 Il presente regolamento entra in vigore 14)con la pubblicazione nel Bollettino uﬃciale delle leggi e
@@ -237,8 +236,8 @@ Cpv. introdotto dal R 15.6.2004; in vigore dal 18.6.2004 - BU 2004, 261.
 Art. abrogato dal R 16.6.1999; in vigore dal 18.6.1999 - BU 1999, 150; precedente modiﬁca: BU
 1982, 266.
 4)
-Art. modiﬁcato dal R 7.12.2004; in vigore dal 10.12.2004 - BU 2004, 443; precedenti modiﬁche:
-BU 1982, 266; BU 1994, 198.
+Art. modiﬁcato dal R 30.1.2008; in vigore dal 1.1.2008 - BU 2008, 99; precedenti modiﬁche: BU
+1982, 266; BU 1994, 198; BU 2004, 443.
 5)
 
 Art. abrogato dal DE 7.2.1984; in vigore dal 10.2.1984 - BU 1984, 57.
@@ -271,8 +270,8 @@ Lett. modiﬁcata dal R 3.4.1996; in vigore dal 5.4.1996 - BU 1996, 85; successi
 1996, 459; BU 1997, 467; BU 1998, 417; BU 1999, 349; BU 2000, 376; BU 2001, 389; BU 2002, 395; BU
 2003, 419; BU 2004, 443.
 13)
-Ora R conc. le indennità ai dipendenti dello Stato e agli altri rappresentanti in organi cantonali
-del 5 febbraio 1997 - BU 1997, 113.
+Ora R concernente le indennità ai dipendenti dello Stato e agli altri rappresentanti in organi
+cantonali del 5 febbraio 1997 - BU 1997, 113.
 14)
 
 Entrata in vigore: 3 febbraio 1970 - BU 1970, 27.
