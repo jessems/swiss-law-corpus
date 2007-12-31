@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.100"
 title: "Allgemeine Ausführungsverordnung zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/97856/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/97858/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19201"
 format: "pdf"
 ---
@@ -455,11 +455,8 @@ a) das garantierte Mindest- sowie das Höchsteinkommen des Vorstehers;
 b) das System der Entlohnung des Vorstehers und des Stellvertreters, die einzelnen Positionen und die Führung der Betriebsbuchhaltung;
 c) den Maximallohn des Personals des Amtes.
 Art. 30
-
 Lokale - Material
-
 1
-
 Die Kosten für die Beschaffung der für die Ämter notwendigen Lokale sowie
 die EDV-Ausstattung, die Register, die Karteien, die Formulare, das Briefpapier und die Briefumschläge, werden der Betriebsbuchhaltung belastet.
 2
@@ -469,10 +466,8 @@ Nebenkosten werden der Betriebsbuchhaltung des Amtes belastet.
 3
 Die Wahl der Lokale untersteht der Genehmigung der kantonalen Aufsichtsbehörde.
 Art. 31
-1
-
 Finanzielle Kontrolle
-
+1
 Die finanzielle Geschäftsführung der Ämter wird entsprechend den Bestimmungen des Gesetzes über die Geschäftsführung und den Finanzhaushalt und
 deren Kontrolle geprüft.
 2
@@ -483,35 +478,17 @@ fest und bestimmt die anzubringenden Korrekturmassnahmen.
 Die Entscheide des kantonalen Finanzinspektorates sind vollstreckbar, sofern
 sie nicht innert 30 Tagen seit ihrer Eröffnung mit Beschwerde an den Staatsrat
 angefochten werden.
-
-211.100
-- 11 Art. 32
+Art. 323
 Kantonale Aufsichtsbehörde
 1
-Das Departement für Sicherheit und Institutionen ist die für die Aufsicht
-über das Handelsregister im ganzen Kanton zuständige Behörde.
-2
-Es führt alle der kantonalen Aufsichtsbehörde übertragenen Aufgaben aus,
-insbesondere:
-a) entscheidet es über die gegen die Entscheide des Vorstehers gerichteten
-Beschwerden;
-b) behandelt es Anzeigen wegen Rechtsverweigerung;
-c) bewilligt es die Eintragung im Falle einer unvollständigen Anmeldung;
-d) entscheidet es im Falle eines Einspruchs gegen eine Aufforderung des Vorstehers in einem Verfahren über eine neue Eintragung, die Änderung oder
-die Löschung einer Eintragung;
-e) bewilligt es die Löschung von Personengesellschaften oder juristischen
-Personen von Amtes wegen, wenn das durch den Artikel 60 der eidgenössischen Verordnung über das Handelsregister vorgeschriebene Aufforderungsverfahren nicht angewendet werden kann;
-f) bewilligt es die Wiedereintragung einer gelöschten Personengesellschaft
-oder juristischen Person und bestimmt einen Liquidator;
-g) beaufsichtigt es jedes Jahr die Geschäftsführung der Ämter und erstattet
-der zuständigen eidgenössischen Behörde Bericht;
-h) verhängt es die Ordnungsbussen.
-3
-Es prüft im Weiteren die jährliche Gebührenabrechnung der im Schweizerischen Handelsamtsblatt (SHAB) veröffentlichten Eintragungen, welche durch
-die Ämter erstellt und spätestens bis zum 31. Januar vorgelegt werden und
-überweist, in Anwendung der Gebührenverordnung über das Handelsregister,
-dem Bund den ihm zustehenden Teil.
-Art. 33
+Das für die Sicherheit zuständige Departement ist die für die Aufsicht über
+das Handelsregister im ganzen Kanton zuständige Behörde.
+
+211.100
+- 11 2
+
+Es führt alle durch das Bundesgesetz der kantonalen Aufsichtsbehörde übertragenen Aufgaben aus.
+Art. 333
 Verfahren
 1
 Das Verfahren vor der kantonalen Aufsichtsbehörde wird durch das Gesetz
@@ -519,7 +496,13 @@ Das Verfahren vor der kantonalen Aufsichtsbehörde wird durch das Gesetz
 Bestimmungen des summarischen Verfahrens im Verwaltungsstrafrecht sind
 auf Entscheide über Ordnungsbussen nicht anwendbar.
 2
-Die Entscheide der kantonalen Aufsichtsbehörde können mit Verwaltungsgerichtsbeschwerde beim Kantonsgericht angefochten werden.
+Die Entscheide der kantonalen Aufsichtsbehörde können bei einem Richter
+des Kantonsgerichtes angefochten werden.
+Art. 33a3 Beschwerde gegen Entscheide des Handelsregisteramtes
+1
+Ein Richter des Kantonsgerichtes entscheidet über Beschwerden gegen Entscheide des Handelsregisteramtes.
+2
+Er entscheidet im summarischen Verfahren.
 Art. 34
 Veröffentlichung im Amtsblatt
 1
@@ -534,9 +517,6 @@ Der Vorsteher führt ein Verzeichnis der Beibehaltungs- oder Unterstellungserkl�
 2
 Im Rahmen des Einsichtsrechts können gegen Entrichtung einer Gebühr von
 100 Franken Auszüge verlangt werden.
-
-211.100
-- 12 -
 
 7. Abschnitt: Andere Bestimmungen
 Art. 36
@@ -556,7 +536,9 @@ Der Vorsteher erhebt eine Gebühr:
 a) für die Eintragungen, Zustellungen, Erstellung der Schriftstücke, Mitteilungen, Auskünfte, öffentliche Bekanntmachungen, Wegentschädigungen
 und Auslagen, in sinngemässer Anwendung der Artikel 7, 9 bis 15 und 42
 der Gebührenverordnung zum Bundesgesetz über Schuldbetreibung und
-Konkurs;
+
+211.100
+- 12 Konkurs;
 b) für die Erteilung von Bewilligungen gemäss dem Gesetz betreffend den
 Tarif der Kosten und Entschädigungen vor Gerichts- oder Verwaltungsbehörden.
 3
@@ -581,9 +563,7 @@ Alle nach dem Inkrafttreten der vorliegenden Verordnung widersprechenden
 Bestimmungen sind aufgehoben, namentlich:
 a) die Verordnung über das Zivilstandswesen vom 20. Juni 1972;
 b) der Beschluss vom 30. Mai 1990 über die von der Abteilung Zivilstandswesen erhobenen Gebühren und Kosten;
-
-211.100
-- 13 c) der Beschluss vom 16. Mai 1990 über den Gebührentarif im Zivilstandswesen;
+c) der Beschluss vom 16. Mai 1990 über den Gebührentarif im Zivilstandswesen;
 d) die Artikel 1 Buchstabe a, 2 Buchstabe d, 3 Absatz 1, 4 bis 12 und 17 bis
 19 des Dekretes betreffend die Aufsicht über die Stiftungen und die Einrichtungen der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge
 vom 14. November 1988;
@@ -596,7 +576,9 @@ Die Artikel 1 Buchstaben b und c, 2 Buchstaben a bis c, 3 Absatz 2, 13 bis 16
 und 20 bis 23 des Dekretes betreffend die Aufsicht über die Stiftungen und die
 Einrichtungen der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge
 vom 14. November 1988 bestehen in folgender Form weiter:
-Neuer Titel:
+
+211.100
+- 13 Neuer Titel:
 Einführungsgesetz zum Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom 14. November 1988
 Neue Einleitung:
 Eingesehen das Bundesgesetz über die berufliche Alters-, Hinterlassenen- und
@@ -614,14 +596,15 @@ Der Staatskanzler: Henri v. Roten
 Genehmigt durch das Eidgenössische Justiz- und Polizeidepartement am
 27. Oktober 2000.
 Die Änderungen vom 13. April 2005 wurden am 6. Mai 2005 genehmigt.
-
-211.100
-- 14 Titel und Änderungen
+Titel und Änderungen
 Allgemeine Ausführungsverordnung zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 4. Oktober 2000
 1
 Änderung vom 13. April 2005: n.W.: Art. 4, 15
 2
 Änderung vom 11. Oktober 2006: n.W.: Art. 22
+3
+Änderung vom 24. Oktober 2007: n.: Art. 33a;
+n.W.: Art. 32, 33
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
 Publikation
@@ -629,9 +612,13 @@ Publikation
 In Kraft
 
 GS/VS 2000, 179
-GS/VS2005, 180
-Abl. Nr. 43/2006
+GS/VS 2005, 180
+GS/VS 2006, 66
 
 1.1.2001
 1.1.2006
 1.1.2007
+
+Abl. Nr. 44/2007
+
+1.1.2008
