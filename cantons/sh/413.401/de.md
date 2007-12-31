@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "413.401"
 title: "Verordnung des Erziehungsrates über Aufnahme, Zeugnisse und Promotion der Schülerinnen und Schüler der Fachmittelschule sowie über den Abschluss mit Fachmittelschulausweis oder mit Fachmaturität"
 lang: "de"
-version: "2007-03-01"
-source: "https://www.lexfind.ch/tolv/73526/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/73527/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14552"
 format: "pdf"
 ---
@@ -30,7 +30,7 @@ A.
 Allgemeine Bestimmungen
 
 §1
-Aufnahmeprüfung
+Aufnahme-prüfung
 
 Die Aufnahme der Schülerinnen und Schüler erfolgt nur auf Beginn eines neuen Schuljahres. Alle angemeldeten Schülerinnen und Schüler
 müssen eine Aufnahmeprüfung absolvieren. Vorbehalten bleiben Aufnahmen gemäss § 5 und § 19.
@@ -49,13 +49,13 @@ Alter
 Schülerinnen und Schüler, die mehr als zwei Jahre älter sind als diejenigen des entsprechenden Schülerjahrganges, werden nur mit Zustimmung
 der Schulleitung zur Aufnahmeprüfung zugelassen. Sie müssen ihrer Anmeldung ein begründetes Gesuch beilegen.
 §4
-Aufnahmeprüfungskonferenz
+Aufnahme-prüfungs-konferenz
 1 Alle prüfenden Lehrkräfte bilden die Aufnahmeprüfungskonferenz. Diese entscheidet über die Aufnahme.
 2 Jede Kandidatin bzw. jeder Kandidat muss durch eine Lehrkraft der bisherigen Schule (wenn möglich durch den Klassenlehrer oder die
 
 Klassenlehrerin) vertreten sein. Sie nimmt mit beratender Stimme und Antragsrecht an den Verhandlungen teil.
 §5
-Übertritt aus anderen Fachmittelschulen
+Übertritt aus anderen Fachmittel-schulen
 1 Schülerinnen und Schüler aus von der Erziehungsdirektorenkonferenz anerkannten Fachmittelschulen können prüfungsfrei eintreten. Sie
 
 werden in dem Promotionsstatus übernommen, welchen sie an der früheren Schule inne hatten.
@@ -73,7 +73,7 @@ B.
 Aufnahme in die erste Klasse
 
 §7
-Voraussetzungen
+Voraus-setzungen
 
 Voraussetzung für den Eintritt in die erste Klasse ist die erfolgreiche Absolvierung der 3. Klasse der Sekundarschule oder eine gleichwertige
 Schulbildung.
@@ -88,18 +88,23 @@ Prüfungsstoff
 2 Die genaue Abgrenzung des Prüfungsstoffes legt die Kantonsschule in Absprache mit der Sekundarschule fest.
 
 § 10
-Vorbereitung und Durchführung
+Vorbereitung und Durch-führung
 
 Die Prüfung wird von der Kantonsschule durchgeführt. Zur Vorbereitung der Prüfungsaufgaben werden Lehrkräfte der Sekundarschule
 beigezogen.
 § 11
 Aufnahme
 1 Provisorische Aufnahme erfolgt, wenn die Notensumme der Prüfungsfächer mindestens 12 beträgt.
-2 Bei Prüfungsversagen erfolgt die provisorische Aufnahme durch Beschluss der Aufnahmeprüfungskonferenz auf Antrag der Klassenlehrerin
+2 Bei Nichterreichen dieser Notensumme erfolgt die provisorische Aufnahme durch Beschluss der Aufnahmeprüfungskonferenz auf Antrag der
 
-oder des Klassenlehrers. Das Antragsrecht besteht nur, wenn die Schülerin oder der Schüler auf dem Anmeldeblatt empfohlen oder mit
-zureichender Begründung als nicht beurteilbar qualifiziert worden ist. Auf dem Anmeldeblatt empfohlen werden sollen nur Schülerinnen und
-Schüler, welche der Klassenlehrer oder die Klassenlehrerin aufgrund ihrer bisherigen Leistungen für die Fachmittelschule geeignet hält.
+Klassenlehrerin oder des Klassenlehrers. Das Antragsrecht besteht nur, wenn die Schülerin oder der Schüler auf dem Anmeldeblatt empfohlen
+oder mit zureichender Begründung als nicht beurteilbar qualifiziert worden ist. Auf dem Anmeldeblatt empfohlen werden sollen nur
+Schülerinnen und Schüler, welche der Klassenlehrer oder die Klassenlehrerin aufgrund ihrer bisherigen Leistungen für die Fachmittelschule
+geeignet hält. Stellt der Klassenlehrer oder die Klassenlehrerin keinen Antrag auf provisorische Aufnahme, obwohl die Schülerin oder der
+Schüler auf dem Anmeldeblatt empfohlen worden ist, so hat er oder sie dies an der Prüfungskonferenz zu begründen. 2)
+3 Die Aspekte der Mündlichkeit können im Fach Französisch im Antrag des Klassenlehrers oder der Klassenlehrerin erwähnt werden und sind
+angemessen zu berücksichtigen. 3)
+
 § 12
 Probezeit
 1 Die Probezeit dauert ein Semester. Die Promotionskonferenz entscheidet über die definitive Aufnahme oder Abweisung nach den
@@ -115,7 +120,7 @@ C.
 Aufnahme in die zweite Klasse
 
 § 13
-Voraussetzungen
+Voraus-setzungen
 
 Bei entsprechender Vorbildung kann eine Aufnahmeprüfung in die 2. Klasse der Fachmittelschule abgelegt werden. Die Prüfung findet zur
 gleichen Zeit statt wie die Aufnahmeprüfung in die 1. Klasse.
@@ -131,6 +136,7 @@ kann schriftlich oder mündlich geprüft werden.
 Vorbereitung und Durchführung
 
 Die Prüfung wird von Lehrkräften der Kantonsschule vorbereitet und durchgeführt.
+
 § 16
 Aufnahme
 1 Provisorische Aufnahme erfolgt, wenn die Durchschnittsnote in den Prüfungsfächern mindestens 4 beträgt. Bei Prüfungsversagen kann die
@@ -150,7 +156,8 @@ II.
 Übertritt innerhalb der Kantonsschule
 
 § 18
-Übertritt aus der Maturitätsschule
+Übertritt aus der
+Maturitätsschule
 1 Der Übertritt aus der Maturitätsabteilung an die Fachmittelschule muss bis spätestens zu Beginn der 3. Klasse erfolgen.
 2 Die Schulleitung legt die Übertrittsbedingungen fest und entscheidet über den Übertritt.
 
@@ -183,16 +190,14 @@ werden konnten, erhalten auch nach dem 1. Semester der 2. Klasse ein Zeugnis.
 
 ungenügende Leistungen.
 § 22
-Promotionsfächer
+Promotions-fächer
 
 Die Promotionsfächer sind:
 1.
+2.
 
 in der 1. Klasse: Deutsch, Französisch, Englisch, Geschichte, Geographie, Wirtschaft und Recht, Mathematik, Biologie, Chemie, Physik,
 Bildnerisches Gestalten, Musik, Sport inkl. Gymnastik und Tanz.
-
-2.
-
 in der 2. Klasse:
 a)
 
@@ -211,6 +216,7 @@ d) Berufsfeld Soziales: Chemie oder Physik, Bildnerisches Gestalten oder Musik, 
 in der 3. Klasse:
 a) unabhängig vom Berufsfeld: Deutsch, Französisch, Englisch, Mathematik, Sport inkl. Gymnastik und Tanz;
 b) Berufsfeld Gesundheit/Naturwissenschaften: Geschichte oder Geographie oder Rechtskunde, Philosophie und Ethik, zwei Fächer aus
+
 Biologie, Chemie und Physik, Bildnerisches Gestalten oder Musik;
 c)
 
@@ -220,8 +226,7 @@ Bildnerisches Gestalten, Musik und Instrument (Instrument nur bei Schwerpunkt Mu
 d) Berufsfeld Soziales: Geschichte oder Geographie, Biologie oder Chemie oder Physik, Bildnerisches Gestalten oder Musik, Wirtschaft
 und Recht, Philosophie und Ethik.
 § 23
-
-Promotionsbedingungen
+Promotions-bedingungen
 
 Eine Schülerin oder ein Schüler der Fachmittelschule wird definitiv promoviert, wenn
 a) in den Promotionsfächern die Durchschnittsnote 4 erreicht und
@@ -286,6 +291,7 @@ Projekte
 
 Projekte werden mit der näheren Bezeichnung (Fachbereich bzw. Kurztitel) ins Zeugnis eingetragen.
 § 31
+
 Selbstständige Arbeit
 1 Die selbstständige Arbeit wird mit der näheren Bezeichnung (Fachbereich bzw. Titel) und deren Schlussnote in den Fachmittelschulausweis
 
@@ -311,14 +317,14 @@ Zulassung
 Zur Abschlussprüfung sind diejenigen Schülerinnen und Schüler zugelassen, welche das letzte Jahr vor der Prüfung an der Fachmittelschule
 Schaffhausen absolviert haben. Über Ausnahmefälle entscheidet die Schulleitung.
 § 35
-Prüfungskommission
+Prüfungs-kommission
 1 Die Abschlussprüfung steht unter Aufsicht der Prüfungskommission, welche vom Erziehungsrat gewählt wird.
 2 Dieser Kommission gehören an: Ein Mitglied des Erziehungsrates als Präsidentin bzw. Präsident, ein Mitglied der Aufsichtskommission, die
 
 Schulleiterin bzw. der Schulleiter der Fachmittelschule sowie zwei weitere Mitglieder der Schulleitung der Kantonsschule. Der Erziehungsrat
 bestimmt bei der Wahl auch Ersatzkommissionsmitglieder für allfällige Stellvertretungen gewählter Mitglieder.
 § 36
-Fachmittelschulausweis
+Fachmittel-schulausweis
 1 Der Fachmittelschulausweis umfasst für alle Berufsfelder die sieben Fächer Deutsch, eine zweite Landessprache, eine zweite Fremdsprache,
 
 Mathematik, Pädagogik/Psychologie, Sport inkl. Gymnastik und Tanz sowie die selbstständige Arbeit.
@@ -383,6 +389,7 @@ Bildnerisches Gestalten oder Musik: mündlich und praktisch.
 
 im Berufsfeld Pädagogik/Kommunikation:
 a) Deutsch: schriftlich und mündlich;
+
 b)
 
 Eine Fremdsprache: schriftlich und mündlich;
@@ -403,7 +410,6 @@ f)
 Biologie oder Physik oder Chemie: mündlich und praktisch.
 
 im Berufsfeld Soziales:
-
 a) Deutsch: schriftlich und mündlich;
 b)
 
@@ -423,7 +429,7 @@ f)
 Bildnerisches Gestalten oder Musik: mündlich und praktisch.
 
 § 38
-Vorbereitung und Durchführung
+Vorbereitung und Durch-führung
 
 Die Prüfung wird in der Regel von der Lehrkraft vorbereitet und abgenommen, die im letzten Schuljahr das betreffende Fach unterrichtet hat.
 Die Fachlehrerin oder der Fachlehrer und eine Expertin oder ein Experte beurteilen die Leistungen der Kandidatinnen und Kandidaten
@@ -454,7 +460,7 @@ stehen für ungenügende Leistungen.
 
 beantragt die Fachlehrerin oder der Fachlehrer die Schlussnote und die Prüfungskommission entscheidet darüber.
 § 42
-Bestehensnormen
+Bestehens-normen
 
 Die Abschlussprüfung ist bestanden, wenn
 a) als Durchschnitt sämtlicher Schlussnoten mindestens die Note 4 erreicht und
@@ -476,7 +482,7 @@ Wiederholung der Prüfung
 Zur Erlangung des Fachmittelschulausweises sind zwei Versuche zulässig. Das letzte Jahr vor der Prüfung muss wiederholt werden. Die
 selbstständige Arbeit muss ebenfalls wiederholt werden.
 § 45
-Fachmitteschulausweis
+Fachmittel-schulausweis
 
 Der Fachmittelschulausweis enthält:
 a)
@@ -567,7 +573,7 @@ Anforderungen an die Fachmaturitätsarbeit.
 7 Die Fachmaturität ist spätestens zwei Jahre nach Erlangen des Fachmittelschulausweises abzulegen.
 
 § 48
-Fachmaturitätszeugnis
+Fachmaturitäts-zeugnis
 
 Das Fachmaturitätszeugnis enthält:
 a)
@@ -637,7 +643,7 @@ Instanzen, Fristen, Verfahren
 4 Das Verfahren richtet sich nach den Vorschriften des Gesetzes über den Rechtsschutz in Verwaltungssachen.
 
 § 51
-Eröffnung und Rechtsmittelbelehrung
+Eröffnung und Rechtsmittel-belehrung
 
 Sämtliche Entscheide über die Nichtzulassung zur Aufnahmeprüfung, das Nichtbestehen der Aufnahmeprüfung oder der Probezeit, die
 Versetzung ins Provisorium, die Remotion, die Rückweisung von der Abschlussprüfung wegen Unredlichkeit oder das Nichtbestehen der
@@ -665,3 +671,9 @@ Zeugnisse und Promotion sowie die Diplomprüfung der Schüler der Diplommittelsc
 Fussnoten:
 Amtsblatt 2007, S. 21
 1) Amtsblatt 2007, S. 211.
+2) Fassung gemäss ERB vom 12. Dezember 2007, in Kraft getreten am
+
+1. Januar 2008 (Amtsblatt 2008, S. 31).
+3) Eingefügt durch ERB vom 12. Dezember 2007, in Kraft getreten am
+
+1. Januar 2008 (Amtsblatt 2008, S. 31).
