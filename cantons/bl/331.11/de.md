@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "331.11"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/9921/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/9923/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2748"
 format: "pdf"
 ---
@@ -106,7 +106,7 @@ Ramlinsburg
 GS 25.427, SGS 331
 Fassung vom 28. November 2006 (GS 35.1043), in Kraft seit 1. Januar 2007.
 
-78 - 1.1.2007
+80 - 1.1.2008
 
 331.11
 
@@ -175,7 +175,7 @@ Rothenfluh
 Rümlingen
 Rünenberg
 Schönenbuch
-Seltisgerg
+Seltisberg
 Sissach
 Tecknau
 Tenniken
@@ -232,7 +232,7 @@ mehrere Zimmer während des ganzen Jahres weder als Schlaf-, Wohn-, Arbeits-,
 Bastel- noch als Gästezimmer oder auf andere Weise genutzt werden. Eine
 erhebliche Unternutzung kann dann entstehen, wenn eine alleinstehende steuerpflichtige Person über mehr als 4 Zimmer oder ein Ehepaar bzw. zwei in einge-
 
-78 - 1.1.2007
+80 - 1.1.2008
 
 331.11
 
@@ -243,9 +243,7 @@ Kinder über mehr als 5 Zimmer verfügen.1 Für halbe Räume gibt es keinen
 Abzug. Der Unternutzungsabzug kann nur denjenigen Steuerpflichtigen gewährt
 werden, die ungewollt über eine zu grosse Liegenschaft verfügen.
 4
-Ein Unternutzungsabzug kann nur dann berücksichtigt werden, wenn der
-Eigenmietwert auch effektiv der Besteuerung unterliegt. Dies ist dann der Fall,
-wenn der Eigenmietwert die Hypothekarzinsen und Kosten für den Liegenschaftsunterhalt übersteigt.
+...2
 5
 Der Unternutzungsabzug berechnet sich nach der Formel:
 Eigenmietwert des Gebäudes x Anzahl nicht genutzter Räume
@@ -274,50 +272,58 @@ täglichen Zeitaufwand von mehr als 21/2 Stunden), so ist pro Fahrkilometer ein 
 bis zu 65 Rp. für Autos zulässig (der Nachweis höherer Kosten bleibt
 vorbehalten). Für die Hin- und Rückfahrt über Mittag können aber höchstens die Kosten für auswärtige Verpflegung gemäss Buchstabe b (14 Fr.
 pro Tag, jedoch höchstens 3000 Fr. pro Jahr) geltend gemacht werden.
+3
 b. Die Mehrkosten für auswärtige Verpflegung:
 
 1
+2
+3
 
 Fassung vom 19. Dezember 2006 (GS 35.1105), in Kraft seit 1. Januar 2007.
+Aufgehoben am 25. September 2007 (GS 36.292), mit Wirkung ab 1. Januar 2008.
+Fassung vom 25. September 2007 (GS 36.292), in Kraft seit 1 Januar 2008.
 
-78 - 1.1.2007
+80 - 1.1.2008
 
 331.11
 
 4
 
 Steuerpflichtige, die mit Angehörigen, für die sie sorgen, in gemeinsamem
-Haushalt leben, 14 Fr. für jede auswärtige Hauptmahlzeit (in der Regel nur für
-das Mittagessen), bei ständiger auswärtiger Verpflegung 3000 Fr pro Jahr.
+Haushalt leben, 15 Fr. für jede auswärtige Hauptmahlzeit (in der Regel nur für
+das Mittagessen), bei ständiger auswärtiger Verpflegung 3200 Fr. pro Jahr.
 Wird die Hauptmahlzeit durch den Arbeitgeber verbilligt (Kantine, Personalrestaurant, Kostenbeitrag in bar, Abgabe von Mahlzeitengutscheinen), so
 wird für diese Mahlzeit der halbe Abzug gewährt. Wer wegen kurzer Essenspausen gezwungen ist, mindestens einmal pro Tag eine Hauptmahlzeit beim
 Arbeitgeber einzunehmen (wie z.B. beim Gastgewerbe), kann pro Tag (allenfalls pro Jahr) einen halben Abzug vornehmen; die Einnahme weiterer Mahlzeiten beim Arbeitgeber gibt keinen Anspruch auf mehr als diesen halben
-Abzug. Kein Abzug ist mangels Mehrkosten zulässig, wenn die Hauptmahlzeiten den Steuerpflichtigen auf weniger als 9 Fr. zu stehen kommen bzw.
+Abzug. Kein Abzug ist mangels Mehrkosten zulässig, wenn die Hauptmahlzeiten den Steuerpflichtigen auf weniger als 10 Fr. zu stehen kommen bzw.
 wenn der Arbeitgeber bei der Bewertung allfälliger Naturalbezüge folgende
-Werte unterschreitet: Mittagessen 9 Fr., Abendessen 7 Fr. oder 20 Fr. pro
-Tag für Morgen-, Mittag- und Abendessen.
+Werte unterschreitet: Mittagessen 10 Fr., Abendessen 8 Fr. oder 21.50 Fr.
+pro Tag für Morgen-, Mittag- und Abendessen.
 c. Die Mehrkosten bei auswärtigem Wochenaufenthalt:
 Steuerpflichtige, die sich während der Woche am Arbeitsort aufhalten, jedoch
 regelmässig über das Wochenende nach Hause zurückkehren und daher
 steuerpflichtig bleiben:
-1. Für Mehrkosten der auswärtigen Verpflegung: Verheiratete und in eingetragener Partnerschaft lebende Personen sowie verwitwete, getrennt
-lebende, geschiedene, in aufgelöster Partnerschaft sich befindende oder
-ledige Steuerpflichtige, die mit Angehörigen, für die sie sorgen, in gemeinsamem Hauhalt leben, 14 Fr. pro Hauptmahlzeit, somit 28 Fr. pro Tag, bei
-ganzjährigem Wochenaufenthalt 6000 Fr. im Jahr.1 Wenn das Mittagessen
-durch den Arbeitgeber verbilligt wird (Kantine, Kostenbeitrag, Naturalleistung des Arbeitgebers), so wird für diese Mahlzeit nur der halbe Abzug (7
-Fr.) gewährt, somit gesamthaft 21 Fr. und 4500 Fr. pro Jahr. Kein Abzug
-ist mangels Mehrkosten zulässig, wenn die Hauptmahlzeiten den Steuerpflichtigen auf weniger als 9 Fr. zu stehen kommen.
+1. 1 Für Mehrkosten der auswärtigen Verpflegung: Verheiratete sowie verwitwete, getrennt lebende, geschiedene oder ledige Steuerpflichtige, die mit
+Angehörigen, für die sie sorgen, in gemeinsamem Hauhalt leben, 15 Fr.
+pro Hauptmahlzeit, somit 30 Fr. pro Tag, bei ganzjährigem Wochenaufenthalt 6400 Fr. im Jahr. Wenn das Mittagessen durch den Arbeitgeber
+verbilligt wird (Kantine, Kostenbeitrag, Naturalleistung des Arbeitgebers),
+so wird für diese Mahlzeit nur der halbe Abzug (7.50 Fr.) gewährt, somit
+gesamthaft 22.50 Fr. und 4800 Fr. pro Jahr. Kein Abzug ist mangels
+Mehrkosten zulässig, wenn die Hauptmahlzeiten den Steuerpflichtigen auf
+weniger als 10 Fr. zu stehen kommen.
 2. Für die Mehrkosten der auswärtigen Unterkunft: ortsübliche Auslagen für
 ein Zimmer.
 3. Für die Kosten der wöchentlichen Heimkehr: die notwendigen Fahrkosten,
 in der Regel die Kosten des öffentlichen Verkehrsmittels.
-d. Die Mehrkosten bei Schicht- oder Nachtarbeit:
+d.2 Die Mehrkosten bei Schicht- oder Nachtarbeit:
 
 1
+2
 
-Fassung vom 19. Dezember 2006 (GS 35.1105), in Kraft seit 1. Januar 2007.
+Fassung vom 25. September 2007 (GS 36.292), in Kraft seit 1 Januar 2008.
+Fassung vom 25. September 2007 (GS 36.292), in Kraft seit 1 Januar 2008.
 
-78 - 1.1.2007
+80 - 1.1.2008
 
 331.11
 
@@ -326,7 +332,7 @@ Fassung vom 19. Dezember 2006 (GS 35.1105), in Kraft seit 1. Januar 2007.
 331.11
 
 Für jeden ausgewiesenen Tag mit durchgehender, mindestens achtstündiger
-Schicht- oder Nachtarbeit für die Mehrkosten gegenüber der normalen Verpflegung zu Hause 14 Fr., bei ganzjähriger Schicht- oder Nachtarbeit 3000 Fr.
+Schicht- oder Nachtarbeit für die Mehrkosten gegenüber der normalen Verpflegung zu Hause 15 Fr., bei ganzjähriger Schicht- oder Nachtarbeit 3200 Fr.
 pro Jahr. Der Schichtarbeit wird die gestaffelte (unregelmässige) Arbeitszeit
 gleichgestellt, sofern beide Hauptmahlzeiten nicht zur üblichen Zeit zu Hause
 eingenommen werden können. Der Abzug für Schicht- oder Nachtarbeit kann
@@ -376,26 +382,21 @@ i.
 
 k.
 
-78 - 1.1.2007
-
 2
 
 Die in Absatz 1 erwähnten Abzüge sind angemessen zu kürzen, wenn die
 unselbständige Erwerbstätigkeit bloss während eines Teils des Jahres oder im
 Nebenberuf ausgeübt wird. Kein Abzug ist zulässig für Kosten, die der Arbeitgeber übernommen hat.
 3
-Für die mit gelegentlicher Nebenerwerbstätigkeit verbundenen Kosten wird ein
-Pauschalabzug von 20% der Nettoeinkünfte aus dieser Tätigkeit, mindestens 700
-Fr., gesamthaft aber höchstens 2200 Fr. pro Jahr gewährt. Belaufen sich die
-Einkünfte auf weniger als 700 Fr. pro Jahr, so kann nur dieser niedrigere Betrag
+Für die mit einer Nebenerwerbstätigkeit verbundenen Kosten wird ein Pauschalabzug von 20% der Nettoeinkünfte aus dieser Tätigkeit, mindestens 800 Fr.,
+gesamthaft aber höchstens 2400 Fr. pro Jahr gewährt. Belaufen sich die Einkünfte auf weniger als 800 Fr. pro Jahr, so kann nur dieser niedrigere Betrag
 abgezogen werden. Der Nachweis höherer Kosten bleibt vorbehalten. Nicht
 zulässig ist der Pauschalabzug für Einkommen aus einer regelmässig im Nebenberuf (z.B. halbtageweise) ausgeübten Erwerbstätigkeit. Handelt es sich hierbei
 um eine selbständige Tätigkeit, so kommt der Abzug der tatsächlichen Kosten in
 Betracht; bei unselbständiger Tätigkeit dagegen sind die angemessen gekürzten
-Abzüge gemäss Absatz 1 anzuwenden. Der Pauschalabzug für gelegentlichen
-Nebenerwerb gilt auch nicht für Einkommen aus der Tätigkeit im Verwaltungsrat
-einer Kapitalgesellschaft oder Genossenschaft, da die damit verbundenen
-Unkosten in der Regel gesondert vergütet werden.
+Abzüge gemäss Absatz 1 anzuwenden. Der Pauschalabzug für einen Nebenerwerb gilt auch nicht für Einkommen aus der Tätigkeit im Verwaltungsrat einer
+Kapitalgesellschaft oder Genossenschaft, da die damit verbundenen Unkosten in
+der Regel gesondert vergütet werden.1
 4
 Ist ein Steuerpflichtiger sowohl selbständig als auch unselbständig erwerbstätig,
 so kann er den Betrag von 500 Fr. (Pauschalabzug für weitere Berufsauslagen)
@@ -417,14 +418,21 @@ Rücklagen für Forschung sind zulässig, wenn tatsächlich Forschungsarbeiten
 (Grundlagenforschung und angewandte Forschung) betrieben werden. Im einzelnen Geschäftsjahr können Forschungsrücklagen bis höchstens 20% des
 steuerbaren Geschäftseinkommens bzw. Reingewinns (ohne Bildung von Rücklagen und Verluste aus den Vorjahren) gebildet werden. Die Forschungsrücklagen dürfen insgesamt 1/5 des Forschungsaufwandes der letzten 5 Jahre nicht
 übersteigen.
-4
-Die Höhe der steuerfreien Rücklagen für Betriebsumstellungen und Betriebs78 - 1.1.2007
+1
+
+80 - 1.1.2008
+
+Fassung vom 25. September 2007 (GS 36.292), in Kraft seit 1 Januar 2008.
+
+80 - 1.1.2008
 
 7
 
 331.11
 
-umstrukturierungen richtet sich nach den vorgesehenen notwendigen Massnahmen sowie nach der Ertragslage. Rücklagen für ein bestimmtes Vorhaben
+4
+
+Die Höhe der steuerfreien Rücklagen für Betriebsumstellungen und Betriebsumstrukturierungen richtet sich nach den vorgesehenen notwendigen Massnahmen sowie nach der Ertragslage. Rücklagen für ein bestimmtes Vorhaben
 dürfen während höchstens 5 Jahren gebildet werden.
 5
 Die steuerfrei gebildeten Rücklagen für Forschung sind aufzulösen und zu
@@ -463,7 +471,7 @@ Ertragswert von Gebäuden, Kapitalisierungssätze (§ 43 StG)
 Der Ertragswert von Gebäuden, die weder landwirtschaftlichen oder forstwirtschaftlichen noch gewerblichen oder industriellen Zwecken dienen, ist nach
 folgenden Kapitalisierungssätzen zu bestimmen:
 
-78 - 1.1.2007
+80 - 1.1.2008
 
 331.11
 
@@ -537,7 +545,7 @@ und Schulden gegenüber den Aktionären;
 
 1
 
-78 - 1.1.2007
+80 - 1.1.2008
 
 9
 
@@ -584,14 +592,12 @@ unterbreiten ist;
 c. deren Veranlagung wegen besonderer Fragen auf Gesuch des Steuerpflichtigen regelmässig von der kantonalen Steuerverwaltung bearbeitet wird (gemäss Weisung der kantonalen Steuerverwaltung);
 d. die als Haupt- oder Mehrheitsaktionäre von Aktiengesellschaften bzw. Hauptoder Mehrheitsbeteiligte von Gesellschaften mit beschränkter Haftung regelmässig verdeckte Gewinnausschüttungen erhalten;
 
-78 - 1.1.2007
-
 10
 
-331.11
-
 e. die aufgrund eines begründeten Gesuches einer selbstveranlagenden Gemeinde der kantonalen Steuerverwaltung zugewiesen werden;
-f. die mit den Steuerveranlagungsarbeiten beauftragt sind oder dem Gemeinderat angehören.
+f.1 die mit den Steuerveranlagungsarbeiten beauftragt sind oder dem Gemeinderat angehören;
+g.2 die über erhebliches Einkommen oder Vermögen verfügen (gemäss Weisung
+der Steuerverwaltung).
 3
 
 Die Nichterwerbstätigen sind als Unselbständigerwerbende und die Unselbständigerwerbenden mit einem selbständigen Nebenerwerb von 5000 Fr. und
@@ -623,46 +629,41 @@ zusätzlich folgende Regelungen:
 a. Strittige interkantonale und internationale Doppelbesteuerungsfälle sind von
 der Steuerverwaltung zu behandeln.
 b. Bei Härtefällen im Sinne von § 183 des Steuergesetzes sind die Steuererklärungen mit den Vorakten und einer kurzen Stellungnahme der kantonalen Taxationskommission zum Entscheid zu übergeben.
-c. Schenkungen, die den Gemeinden mit der Steuererklärung oder auf andere
-Weise zur Kenntnis gelangen, sind der kantonalen Steuerverwaltung zu
-melden.
 
 1
 
+1
+2
+
+80 - 1.1.2008
+
+331.11
+
+Fassung vom 25. September 2007 (GS 36.292), in Kraft seit 1 Januar 2008.
+Ergänzung vom 25. September 2007 (GS 36.292), in Kraft seit 1 Januar 2008.
+
+80 - 1.1.2008
+
+331.11
+
+11
+
+c. Schenkungen, die den Gemeinden mit der Steuererklärung oder auf andere
+Weise zur Kenntnis gelangen, sind der kantonalen Steuerverwaltung zu
+melden.
 2
 
 Für die selbstveranlagenden Gemeinden nimmt die kantonale Steuerverwaltung
 folgende Aufgaben wahr:
-78 - 1.1.2007
-
-11
-
-331.11
-
-12
-
-a.
-b.
-c.
-d.
-
-Sicherstellung einer einheitlichen Veranlagungspraxis.
-Überwachung der Einhaltung der qualitativen und quantitativen Zielvorgaben.
-Aus- und Weiterbildung des Veranlagungspersonals.
-Bearbeitung von Einsprachen unter Anhörung des Veranlagungspersonals.
-
-a.
-
-b.
-§ 14
+a. Sicherstellung einer einheitlichen Veranlagungspraxis.
+b. Überwachung der Einhaltung der qualitativen und quantitativen Zielvorgaben.
+c. Aus- und Weiterbildung des Veranlagungspersonals.
+d. Bearbeitung von Einsprachen unter Anhörung des Veranlagungspersonals.
+§ 141
 Vergütung für Veranlagung (§ 107a StG)
 Die Vergütung gemäss § 107a des Steuergesetzes für die Einschätzung der
 Unselbständigerwerbenden und Nichterwerbstätigen beträgt 30 Fr. pro veranlagten Steuerpflichtigen und Veranlagungsperiode und gilt für die Bearbeitung
-der Steuererklärungen der Steuerperioden 2005 und 2006.
-
-c.
-
-d.
+der Steuererklärungen der Steuerperioden 2007 und 2008.
 § 15
 
 Katasterschätzung, Zonenkategorien, Ertragswertlimiten (§ 121
@@ -685,23 +686,29 @@ Zeglingen.
 2
 
 In den genannten Zonen gelten folgende Ertragswertlimiten:
+Land im
+Dorfgebiet
+
+1
+
+Parzellierter
+entfernter Besitz
+
+Hofgebiet
+
+Weiden
 
 Zone 1
 Zone 2
 Zone 3
 
-Land im
-Dorfgebiet
 Rp.
 
-Parzellierter
-entfernter Besitz
 Rp.
 
-Hofgebiet
 Rp.
 
-Weiden
+Rp.
 
 60–75
 55
@@ -719,39 +726,29 @@ Weiden
 10–15
 5–10
 
-Rp.
-
-e.
-
-f.
-
-331.11
-6
-
-/7 Verkehrswert und 1 /7 Ertragswert
+§ 16
+Katasterschätzung, Wertschriften (§ 121 Abs. 4 StG)
+Verkehrswert und Ertragswert von Grund und Boden sind wie folgt zu gewichten:
+a. 6 /7 Verkehrswert und 1 /7 Ertragswert
 Sehr gut verwertbares, vollständig erschlossenes Land an bevorzugter Lage,
 sehr hohe Nutzungsintensität bei Vorhandensein gewerblicher oder industrieller Bauten.
-5
-/7 Verkehrswert und 2 /7 Ertragswert
+b. 5 /7 Verkehrswert und 2 /7 Ertragswert
 Gut verwertbares, vollständig erschlossenes Land an guter Lage, hohe
 Nutzungsintensität bei Vorhandensein gewerblicher oder industrieller Bauten.
 4
-/7 Verkehrswert und 3 /7 Ertragswert
+c. /7 Verkehrswert und 3 /7 Ertragswert
 Teilweise erschlossenes Land an guter Lage, durchschnittliche Ertragsintensität bei Vorhandensein gewerblicher oder industrieller Bauten.
-3
-/7 Verkehrswert und 4 /7 Ertragswert
+d. 3 /7 Verkehrswert und 4 /7 Ertragswert
 Unerschlossenes Land im Baugebiet, schlechte Ertragsintensität bei Vorhandensein gewerblicher oder industrieller Bauten (Fabrikation sperriger Güter,
 grosse Deponieflächen und dergleichen).
 2
-/7 Verkehrswert und 5 /7 Ertragswert
+e. /7 Verkehrswert und 5 /7 Ertragswert
 Unerschlossenes Land ausserhalb des engeren Baugebietes, aber innerhalb
 des generellen Kanalisationsprojektes, gewerblichen oder industriellen Zwecken dienendes Land mit sehr schlechter Ertragsintensität wie z. B. Reserveland.
-1
-/7 Verkehrswert und 6 /7 Ertragswert
+f. 1 /7 Verkehrswert und 6 /7 Ertragswert
 Unerschlossenes Land ausserhalb des generellen Kanalisationsprojektes, mit
 Bauverbot belegtes Land, Sonderfälle gewerblich oder industriell genutzten
 Landes mit extrem niedriger Ertragsintensität.
-
 § 17
 
 Katasterschätzung; Limiten der gewerblich oder industriell
@@ -763,28 +760,31 @@ Sodann ist folgenden Faktoren, soweit sie für den Betrieb, welchem das Schätzu
 Abzüge von höchstens je 15% Rechnung zu tragen:
 a. Bauzustand;
 b. Betriebsbedingter Abnützungsgrad;
+
+Fassung vom 13. November 2007 (GS 36.382), in Kraft seit 1. Januar 2008.
+
+80 - 1.1.2008
+
+331.11
+
+12
+
+80 - 1.1.2008
+
+331.11
+
+13
 c. Verwertungsmöglichkeit;
 d. Lage;
 e. Nutzungsintensität des Schätzungsobjektes.
 2
 
-§ 16
-Katasterschätzung, Wertschriften (§ 121 Abs. 4 StG)
-Verkehrswert und Ertragswert von Grund und Boden sind wie folgt zu gewichten:
-
 Dies ergibt eine Spanne von 150-300% des Brandlagers.
 Bei gewerblichen und industriellen Bauten mit Wohnungen ist ein diesen Umstand in angemessener Weise berücksichtigender Zuschlag zum ordentlichen
 Mittelwert hinzuzurechnen.
 
-78 - 1.1.2007
-
-78 - 1.1.2007
-
 3
 
-331.11
-
-13
 § 18
 
 Mittelwert nichtgewerblicher oder nichtindustrieller Gebäude
@@ -859,6 +859,11 @@ Kraftstationen, öffentlichen Zwecken dienende Gebäude
 
 14
 
+Absatz 4 StG)
+Bei einer Trennung oder Scheidung oder Auflösung der eingetragenen Partnerschaft kann jeder Ehegatte bzw. jeder eingetragene Partner oder jede eingetragene Partnerin verlangen, dass Teilzahlungen, die für das Trennungs-,
+Scheidungs- oder Auflösungsjahr oder für noch nicht vollständig beglichene
+Steuerforderungen vergangener, gemeinsam veranlagter Steuerjahre geleistet
+wurden, auf die Ehegatten bzw. auf die eingetragenen Partner oder eingetragenen Partnerinnen aufgeteilt werden. Können sich die Ehegatten bzw. die eingetragenen Partner oder eingetragenen Partnerinnen nicht über eine Aufteilung
 einigen, so wird die Aufteilung von Amtes wegen je zur Hälfte vorgenommen.
 § 21
 Vergütung für Bezug (§ 138 Abs. 2 StG)
@@ -875,30 +880,28 @@ Inkrafttreten
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
 2
-
 Für die nach dem 1. Januar 1983 erstellten Neubauten gelten in allen Gemeinden die Höchstsätze.
+
 § 191
 Vergütungs- und Verzugszins (§§ 135a und 135b StG)
-1
-Der Vergütungszins für das Kalenderjahr 2007 beträgt 1.0%.
+Der Vergütungszins für das Kalenderjahr 2008 beträgt 1.5%.
 2
-Der Verzugszins für das Kalenderjahr 2007 beträgt 5.0%.
+Der Verzugszins für das Kalenderjahr 2008 beträgt 5.0%.
+
+1
+
 § 202
+
+1
+2
 
 Aufteilung von Steuerzahlungen bei Trennung, Scheidung und
 Auflösung der eingetragenen Partnerschaft (§§ 137 und 141
-Absatz 4 StG)
-Bei einer Trennung oder Scheidung oder Auflösung der eingetragenen Partnerschaft kann jeder Ehegatte bzw. jeder eingetragene Partner oder jede eingetragene Partnerin verlangen, dass Teilzahlungen, die für das Trennungs-,
-Scheidungs- oder Auflösungsjahr oder für noch nicht vollständig beglichene
-Steuerforderungen vergangener, gemeinsam veranlagter Steuerjahre geleistet
-wurden, auf die Ehegatten bzw. auf die eingetragenen Partner oder eingetragenen Partnerinnen aufgeteilt werden. Können sich die Ehegatten bzw. die eingetragenen Partner oder eingetragenen Partnerinnen nicht über eine Aufteilung
-1
-2
 
-Fassung vom 21. November 2006 (GS 35.1024), in Kraft seit 1. Januar 2007.
+Fassung vom 13. November 2007 (GS 36.382), in Kraft seit 1. Januar 2008.
 Fassung vom 19. Dezember 2006 (GS 35.1105), in Kraft seit 1. Januar 2007.
 
-78 - 1.1.2007
+80 - 1.1.2008
 
 331.11
 
@@ -906,4 +909,4 @@ Fassung vom 19. Dezember 2006 (GS 35.1105), in Kraft seit 1. Januar 2007.
 
 GS 25.585, SGS 331.11
 
-78 - 1.1.2007
+80 - 1.1.2008
