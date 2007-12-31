@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "132.2"
 title: "Gesetz über die Mietgerichtsbarkeit"
 lang: "fr"
-version: "2003-07-01"
-source: "https://www.lexfind.ch/tolv/25659/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/25661/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5661"
 format: "pdf"
 ---
@@ -66,29 +66,29 @@ Art. 4
 Greffe
 Un greffier de tribunal d’arrondissement fonctionne comme greffier du
 tribunal.
-II. Eligibilité, nomination, incompatibilités et récusations
+II. Eligibilité, incompatibilités et récusation
 Art. 5
 
-Eligibilité et nomination
-a) Conditions générales
-Les articles 11 et 12 de la loi d’organisation judiciaire sont applicables aux
-suppléants des présidents, aux assesseurs et aux assesseurs suppléants.
+Eligibilité
+a) En général
+L’élection des suppléants des présidents, des assesseurs et des assesseurs
+suppléants est régie par une loi spéciale.
 Art. 6
 b) Suppléant du président
-1 Le suppléant du président doit être licencié ou docteur en droit.
-2 Il est nommé pour cinq ans par le collège électoral.
+Le suppléant du président doit être titulaire d’une licence ou d’un master
+en droit.
 Art. 7
 c) Assesseurs et assesseurs suppléants
 1 Pour chaque tribunal, l’un des assesseurs et deux suppléants sont choisis
 parmi les organisations représentatives des propriétaires ; l’autre assesseur
 et deux autres assesseurs suppléants le sont parmi les organisations
 représentatives des locataires.
-2 Ils sont nommés pour cinq ans par le collège électoral.
+2…
 Art. 8
+…
+
 Serment
-S’ils ne remplissent pas déjà une fonction judiciaire pour laquelle ils ont
-été assermentés, les suppléants des présidents, les assesseurs et les
-assesseurs suppléants prêtent serment devant le préfet.
+
 2
 
 Tribunal des baux – L
@@ -97,9 +97,9 @@ Tribunal des baux – L
 
 Art. 9
 Incompatibilités
-1 Les incompatibilités prévues par la loi d’organisation judiciaire ne sont
-pas applicables aux suppléants des présidents, aux assesseurs et aux
-assesseurs suppléants.
+1 Les incompatibilités liées à l’exercice de fonctions ou de professions
+prévues par la loi d’organisation judiciaire ne sont pas applicables aux
+suppléants des présidents, aux assesseurs et aux assesseurs suppléants.
 2 Les articles 47 à 52 de la loi d’organisation judiciaire sont réservés en ce
 qui concerne les magistrats et les fonctionnaires judiciaires siégeant dans
 les tribunaux des baux.
@@ -169,16 +169,15 @@ l’organisation interne des autorités judiciaires sont applicables (art. 85 à
 2 Toutefois, il n’y a pas de vacances judiciaires pour les tribunaux des baux
 à loyer.
 Art. 17
-
-Surveillance, discipline, responsabilité
-a) En général
-Les dispositions de la loi d’organisation judiciaire sur l’indépendance des
-tribunaux (art. 93), la surveillance (art. 95 al. 1 et 4, 96 et 97), la
-responsabilité (art. 98 à 115) sont applicables.
+Surveillance et responsabilité
+Les dispositions de la loi d’organisation judiciaire concernant le
+fonctionnement et la surveillance des tribunaux sont applicables. La
+surveillance des juges est régie par une loi spéciale.
 Art. 18
-b) Rapport au Tribunal cantonal
-Le président adresse chaque année au Tribunal cantonal un rapport
-d’activité.
+…
+
+Rapport au Tribunal cantonal
+
 Art. 19
 Lieu des séances
 Le président et le tribunal tiennent séance, en règle générale, dans les
@@ -266,8 +265,8 @@ Les causes jugées en vertu de la présente loi sont susceptibles de recours
 en appel au Tribunal cantonal.
 Art. 33a Communication aux autorités fédérales
 Les autorités judiciaires du canton transmettent au Département fédéral de
-l’économie publique une copie des jugements qu’elles rendent en matière
-de loyers contestés ou d’autres prétentions du bailleur.
+l’économie une copie des jugements qu’elles rendent en matière de loyers
+contestés ou d’autres prétentions du bailleur.
 
 6
 
