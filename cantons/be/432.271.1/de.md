@@ -1,187 +1,532 @@
 ---
 jurisdiction: "BE"
 number: "432.271.1"
-title: "Verordnung über die besonderen Klassen und den Spezialunterricht der Volksschule"
+title: "Verordnung über die besonderen Massnahmen in der Volksschule"
 lang: "de"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/115458/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/115475/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21151"
 format: "pdf"
 ---
 
 432.271.1
-28. März 1973
+19. September 2007
 
 Verordnung
-über die besonderen Klassen und den Spezialunterricht der
-Volksschule [Titel Fassung vom 4. 8. 1993]
+über die besonderen Massnahmen im Kindergarten und in der
+Volksschule (BMV)
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 20 des Dekrets vom 21. September 1971 über die besonderen Klassen und den
-Spezialunterricht der Volksschule [BSG 432.271] ,
+gestützt auf Artikel 17 Absatz 3 des Volksschulgesetzes vom 19. März 1992 [BSG 432.210] sowie Artikel
+17 des Kindergartengesetzes vom 23. November 1983 [BSG 432.11],
 auf Antrag der Erziehungsdirektion,
 beschliesst:
-I. Allgemeine Bestimmungen
+1. Allgemeines
 Art. 1
-[Fassung vom 4. 8. 1993] Diese Verordnung gilt für die Kleinklassen und den Spezialunterricht gemäss den
+Gegenstand
+1 Diese Verordnung regelt die besonderen Massnahmen im Kindergarten und in der Volksschule, die
 
-Bestimmungen des Dekrets über die besonderen Klassen und den Spezialunterricht der Volksschule.
+Schülerinnen und Schülern den Besuch der ordentlichen Bildungsgänge ermöglichen sollen, die
+Zuweisungsverfahren und die Finanzierung.
+2 Die Angebote der Sonderschulung sowie die heilpädagogische Früherziehung sind nicht Gegenstand
+
+dieser Verordnung.
 Art. 2
-Die Errichtung der in Artikel 1 genannten Klassen sowie die Einführung des Spezialunterrichtes und deren
-Aufhebung bedürfen der Zustimmung des Amtes für Kindergarten, Volks- und Mittelschule [Fassung vom
-29. 10. 1997] .
+Besondere Massnahmen
+1 Besondere Massnahmen sind Massnahmen zur besonderen Förderung von Schülerinnen und Schülern,
+
+Spezialunterricht und besondere Klassen.
+2 Sie berücksichtigen die schulischen, persönlichen und familiären Verhältnisse sowie die individuellen
+
+Möglichkeiten und Besonderheiten der Schülerinnen und Schüler.
+3 Sie sind individuell angepasst, gendergerecht, zeitlich definiert, koordiniert und in verschiedenen Lehr-
+
+und Lernformen einzusetzen.
+4 Sie gehören zum schulischen Grundangebot einer Gemeinde.
+
 Art. 3
-... [Aufgehoben am 4. 8. 1993]
+Integration
+1 Schülerinnen und Schüler, die besonderer Massnahmen bedürfen, besuchen in der Regel die
+
+Regelklasse.
+2 Schülerinnen und Schüler, die nicht in Regelklassen geschult werden, besuchen ganz oder teilweise
+
+eine besondere Klasse.
 Art. 4
-... [Aufgehoben am 21. 12. 1994]
+Modell, Konzept
+1 Die besonderen Massnahmen können mit oder ohne Führen besonderer Klassen gemäss den beiden
+
+Modellen in Anhang 1 umgesetzt werden.
+2 Die Gemeinden bestimmen mit Erlass das Modell und das Konzept.
+
+2. Besondere Massnahmen
+2.1 Massnahmen zur besonderen Förderung
 Art. 5
-... [Aufgehoben am 4. 8. 1993]
-II. Kleinklassen A
+1 Massnahmen zur besonderen Förderung unterstützen die individualisierende und differenzierende
+
+Schulung.
+
+2 Massnahmen zur besonderen Förderung sind:
+
+a
+
+Anordnen oder Vereinbaren erweiterter oder reduzierter individueller Lernziele,
+
+b
+
+Unterstützung des vollständigen oder teilweisen Besuchs der Regelklasse durch Schülerinnen
+und Schüler mit einer Behinderung,
+
+c
+
+Angebote für Schülerinnen und Schüler mit Problemen bei der sprachlichen oder kulturellen
+Integration (Integration Fremdsprachiger),
+
+d
+
+zweijährige Einschulung in der Regelklasse für Schülerinnen und Schüler mit deutlicher partieller
+Entwicklungsverzögerung (zweijährige Einschulung),
+
+e
+
+Angebote zur Förderung von ausserordentlich begabten Schülerinnen und Schülern
+(Begabtenförderung),
+
+f
+
+Rhythmik als fakultatives Gruppenangebot.
+
+3 Die Erziehungsdirektion regelt das Nähere durch Verordnung.
+4 Das Absolvieren einer zweijährigen Einschulung in der Regelklasse gilt für die Erfüllung der Schulpflicht
+
+als ein Schuljahr.
+2.2 Spezialunterricht
 Art. 6
-1 ... [Aufgehoben am 4. 8. 1993]
-2 Diese Kleinklassen sollen mindestens als zweiteilige (Unter-, Oberstufe), in der Regel als dreiteilige
+Begriff
+1 Der Spezialunterricht umfasst neben der Förderung und Schulung von Schülerinnen und Schülern mit
 
-(Unter-, Mittel-, Oberstufe) Mischklassen geführt werden.
-3 Wo es die örtlichen Verhältnisse erlauben, können eigentliche Werkklassen gebildet werden. In diesen
+besonderem Förderbedarf auch die Prävention von Lernstörungen, die Beratung von Lehrkräften, Eltern
+und Behörden sowie Kurzinterventionen.
+2 Der Spezialunterricht ergänzt den ordentlichen Unterricht, wird mit ihm koordiniert und erfolgt in enger
 
-wird das Hauptgewicht auf die praktisch-handwerkliche Schulung gelegt.
-Art. 7
-Für Kleinklassen A, eingeschlossen die Werkklassen, erlässt die Erziehungsdirektion einen
-Rahmenlehrplan.
-Art. 8
-Schüler, die trotz einer Leistungsschwäche aus wichtigen Gründen keine Kleinklasse A besuchen können
-(z. B. wegen eines unzumutbaren Schulweges), sind in der allgemeinen Volksschule [Fassung vom 4. 8.
-1993] zu unterrichten. Sie werden soweit möglich entsprechend ihren Fähigkeiten in der Normalklasse
-gefördert.
-Art. 9
-... [Aufgehoben am 4. 8. 1993]
+Zusammenarbeit zwischen den Lehrkräften.
+3 Er umfasst folgende Fachbereiche:
 
-Art. 10
-... [Aufgehoben am 4. 8. 1993]
-III. Kleinklassen B
-Art. 11
-1 Kleinklassen B können als einteilige Klassen oder als Mischklassen auf allen Stufen der Volksschule
+a
 
-geführt werden. [Fassung vom 4. 8. 1993]
-2 Ziel dieser Klassen ist es, durch besondere Betreuung die individuellen Schul- und
+Integrative Förderung,
 
-Verhaltensschwierigkeiten abzubauen, um den Schüler zum Besuch der Normalklasse zu befähigen.
-Soweit möglich sind Schüler, die einer gleichartigen Betreuung bedürfen, in einer Klasse
-zusammenzufassen.
-Art. 12
-Grundsätzlich richtet sich der Unterricht für Kleinklassen B nach dem Lehrplan für die Primarschulen des
-Kantons Bern.
-Art. 13
-Kinder mit erheblichen Verwahrlosungserscheinungen oder schweren Verhaltensstörungen sowie
-schwererziehbare Kinder dürfen nicht einer Kleinklasse B zugewiesen werden; allenfalls ist nach Artikel 18
-des Volksschulgesetzes vom 19. März 1992 (VSG) [BSG 432.210] vorzugehen.
-IV. Kleinklassen C
-Art. 14
-Kleinklassen C werden als einteilige Klassen oder Mischklassen geführt. In der Regel sind Kinder mit
-gleichartiger Behinderung in einer Klasse zusammenzufassen. [Fassung vom 4. 8. 1993]
-Art. 15
-Grundsätzlich richtet sich der Unterricht an Kleinklassen C nach dem Lehrplan für die Volksschule des
-Kantons Bern [Fassung vom 4. 8. 1993] .
-V. Kleinklassen D
-Art. 16
-1 Kleinklassen D für normalbegabte Kinder mit verzögerter Entwicklung können als einteilige Klassen oder
-
-als Doppelklassen geführt werden.
-2 Der Besuch einer solchen Klasse über zwei Jahre gilt als ein Schuljahr in bezug auf die Erfüllung der
-
-obligatorischen Schulpflicht; erfolgt der Übertritt in eine Normalklasse vorzeitig, gilt für die Anrechnung der
-Schulzeit die von der Normalklasse bereits erfüllte Schulpflicht.
-Art. 17
-Schüler mit verzögerter Entwicklung, die aus wichtigen Gründen (z. B. wegen eines unzumutbaren
-Schulweges) keine Kleinklasse D besuchen können, sind in der allgemeinen Primarschule zu unterrichten,
-wobei für sie das Pensum des ersten Schuljahres auf zwei Jahre verteilt wird. Im übrigen gelten für diese
-Schüler die Bestimmungen nach Artikel 16 Absatz 2 und Artikel 18 dieser Verordnung.
-Art. 18
-Für Kleinklassen D gilt das Pensum für das erste Schuljahr des Lehrplanes für die Primarschulen des
-Kantons Bern, wobei die im Lehrplan für die Primarschulen vorgesehene wöchentliche Lektionenzahl in
-jedem Jahr voll erreicht werden muss.
-VI. Spezialunterricht
-Art. 19
-1 Schülerinnen und Schüler mit Störungen und Behinderungen können ambulant betreut werden. Die
-
-besondere Förderung erfolgt als partieller Spezialunterricht nach Möglichkeit im Rahmen des allgemeinen
-Unterrichts. Die Kinder werden in der Regel während der ordentlichen Unterrichtszeit ausserhalb ihrer
-
-Klasse geschult. Kann der Spezialunterricht nicht während der ordentlichen Unterrichtszeit erteilt werden,
-sind die Schüler, sofern die vorgeschriebene maximale wöchentliche Lektionenzahl überschritten würde,
-vom ordentlichen Unterricht entsprechend zu entlasten. [Fassung vom 4. 8. 1993]
-2 Soweit der Spezialunterricht dies erlaubt, sind die Kinder in Gruppen zu schulen.
-3 Als Spezialunterricht kann insbesondere erteilt werden: [Fassung vom 4. 8. 1993]
-
--
+b
 
 Logopädie,
-Psychomotorik,
-Legasthenie.
 
+c
+
+Psychomotorik.
+
+4 Kurzinterventionen sind
+
+a
+
+die kurzfristige Unterstützung von Schülerinnen, Schülern und Lehrkräften in schwierigen
+Situationen,
+
+b
+
+Unterrichtssequenzen zur Beobachtung und Beurteilung von Schülerinnen und Schülern im
+Hinblick auf deren weitere Förderung.
+
+5 Kurzinterventionen erfolgen einmalig und während einer Dauer von maximal zwölf Wochen.
+
+Art. 7
+Durchführung
+Spezialunterricht nach Artikel 6 Absatz 3 wird in der Regel innerhalb der Klasse oder als
+Gruppenunterricht in der Regel während der ordentlichen Unterrichtszeit und in begründeten
+Ausnahmefällen als Einzelunterricht erteilt.
+2.3 Besondere Klassen
+Art. 8
+Formen, Organisation und Definition von besonderen Klassen
+1 Besondere Klassen sind
+
+a
+
+Klassen zur besonderen Förderung,
+
+b
+
+Einschulungsklassen.
+
+2 Sie sind in Bezug auf die Regelklassen kooperativ und durchlässig zu organisieren.
+
+3 Eine besondere Klasse gilt für die Berechtigung des Bezugs der Klassenlehrerlektion und für die
+
+Berechnung des Lastenausgleichs dann als Klasse, wenn Schülerinnen und Schüler in dieser
+durchschnittlich mindestens 16 Wochenlektionen belegen.
+4 Bei der Durchschnittsberechnung nach Absatz 3 werden Schülerinnen und Schüler mit weniger als acht
+
+Wochenlektionen nicht berücksichtigt.
+Art. 9
+Klassen zur besonderen Förderung
+Klassen zur besonderen Förderung dienen der Förderung von Schülerinnen und Schülern mit Lern- oder
+Leistungsstörungen, Behinderungen oder Verhaltensauffälligkeiten, die nicht in einer Regelklasse geschult
+werden.
+Art. 10
+Einschulungsklassen
+1 Schülerinnen und Schüler mit deutlicher partieller Entwicklungsverzögerung können in
+
+Einschulungsklassen unterrichtet werden.
+2 Eine Zuweisung darf nur dann erfolgen, wenn dadurch die soziale Eingliederung am Aufenthaltsort nicht
+
+beeinträchtigt wird.
+3 In Einschulungsklassen wird das Pensum des ersten Schuljahres auf zwei Jahre verteilt.
+4 Der Besuch einer Einschulungsklasse wird als ein Schuljahr an die obligatorische Schulzeit
+
+angerechnet, sofern der anschliessende Übertritt nicht in eine Klasse zur besonderen Förderung erfolgt.
+3. Zuweisung
+Art. 11
+Zuständigkeit
+1 Die Schulkommission verfügt im Einverständnis mit der gesetzlichen Vertretung der Schülerin oder des
+
+Schülers
+a
+
+auf Antrag der Klassenlehrkraft individuelle Lernziele in höchstens zwei Fächern,
+
+b
+
+gestützt auf einen Bericht mit Antrag der kantonalen Erziehungsberatung oder des Kinder- und
+Jugendpsychiatrischen Dienstes individuelle Lernziele in mehr als zwei Fächern.
+
+2 Die Schulkommission verfügt auf Antrag der Schulleitung die Integration Fremdsprachiger und die
+
+Rhythmik (Art. 5 Abs. 2 Bst. c und f).
+3 Die Schulkommission verfügt auf Antrag der kantonalen Erziehungsberatung oder des Kinder- und
+
+Jugendpsychiatrischen Dienstes und auf Bericht einer Abklärungsstelle hin
+a
+
+die zweijährige Einschulung (Art. 5 Abs. 2 Bst. d),
+
+b
+
+die Begabtenförderung (Art. 5 Abs. 2 Bst. e),
+
+c
+
+die Zuweisung zum Spezialunterricht nach Artikel 6 Absatz 3,
+
+d
+
+die Zuweisung zu besonderen Klassen und die Rückführung in die Regelklassen.
+
+4 Die Erziehungsdirektion bezeichnet die Abklärungsstellen.
+5 Das Schulinspektorat verfügt gestützt auf einen Bericht mit Antrag der kantonalen Erziehungsberatung
+
+oder des Kinder- und Jugendpsychiatrischen Dienstes, im Einverständnis mit der zuständigen
+Schulkommission und unter Zustimmung des Alters- und Behindertenamts Massnahmen zur Integration
+von Schülerinnen und Schülern mit einer Behinderung nach Artikel 5 Absatz 2 Buchstabe b.
+Art. 12
+Weigerung der gesetzlichen Vertretung
+Liegt kein Einverständnis der gesetzlichen Vertretung für eine Beurteilung der Schülerin oder des
+Schülers durch die kantonale Erziehungsberatung, den Kinder- und Jugendpsychiatrischen Dienst oder
+einer Abklärungsstelle vor, kann die Schulkommission, gestützt auf einen Bericht der Schulleitung,
+besondere Massnahmen anordnen.
+4. Finanzierung
+
+Art. 13
+Unentgeltlichkeit
+Die besonderen Massnahmen sind für die Schülerinnen und Schüler unentgeltlich.
+Art. 14
+Lektionenpool
+1 Das Amt für Kindergarten, Volksschule und Beratung teilt den Gemeinden, die Träger der Volksschule
+
+sind (Art. 5 Abs. 3 VSG), die finanziellen Mittel für die besonderen Massnahmen in Form eines
+Lektionenpools zu
+a
+
+für die Begabtenförderung (Art. 5 Abs. 2 Bst. e),
+
+b
+
+für die übrigen besonderen Massnahmen (Art. 5 Abs. 2 Bst. a sowie c bis f [c, d und f], Art. 6 und
+Art. 8).
+
+2 Die Berechnung des Lektionenpools erfolgt nach den Formeln A und D in Anhang 2.
+3 Mit dem Lektionenpool sind die Aufgaben gemäss Artikel 5 bis 10, ausgenommen Artikel 5 Absatz 2
+
+Buchstabe b, zu erfüllen.
+4 Das Amt für Kindergarten, Volksschule und Beratung überprüft die Höhe der zugeteilten Mittel in
+
+Abständen von drei Jahren und nimmt die erforderlichen Anpassungen vor.
+Art. 15
+Lektionenpool für die Begabtenförderung
+1 Massgebend für die Berechnung des Lektionenpools für die Begabtenförderung (Art. 14 Abs. 1 Bst. a)
+
+sind
+a
+
+die im Voranschlag zur Verfügung gestellten Mittel,
+
+b
+
+die Anzahl aller Kinder und aller Schülerinnen und Schüler, die den öffentlichen Kindergarten
+oder die öffentliche Schule besuchen.
+
+2 Die Berechnung erfolgt nach der Formel B in Anhang 2.
+
+Art. 16
+Lektionenpool für die übrigen besonderen Massnahmen
+1 Massgebend für die Berechnung des Lektionenpools für die übrigen besonderen Massnahmen (Art. 14
+
+Abs. 1 Bst. b) sind
+a
+
+die im Voranschlag zur Verfügung gestellten Mittel,
+
+b
+
+die Anzahl aller Kinder und Schülerinnen und Schüler, die den öffentlichen Kindergarten oder die
+öffentliche Schule besuchen,
+
+c
+
+der die soziale Struktur wiedergebende Sozialindex,
+
+d
+
+der Faktor Klassengrösse.
+
+2 Der Sozialindex wird gemäss dem in Anhang 3 beschriebenen 4-Indikatoren-Modell berechnet.
+3 Der Faktor Klassengrösse wird mittels der in Anhang 2 wiedergegebenen Formel C1 berechnet.
+4 Die Berechnung des Lektionenpools für die übrigen besonderen Massnahmen erfolgt gemäss der in
+
+Anhang 2 wiedergegebenen Formel C.
+5 Das Amt für Kindergarten, Volksschule und Beratung kann in begründeten Ausnahmefällen zusätzliche
+
+Lektionen bewilligen.
+Art. 17
+Verwendung der zugeteilten Mittel
+Die Erziehungsdirektion regelt das Nähere zur Verwendung des gemäss den Artikeln 14 bis 16
+zugeteilten Lektionenpools durch Verordnung.
+Art. 18
+
+Lektionen für die Integration von Schülerinnen und Schülern mit einer Behinderung
+1 Die Zuteilung der Lektionen für die Unterstützung der Integration von Schülerinnen und Schülern mit
+
+einer Behinderung (Art. 5 Abs. 2 Bst. b) erfolgt
+a
+
+im Rahmen der im Voranschlag zur Verfügung gestellten Mittel,
+
+b
+
+individuell für die unterstützten Schülerinnen und Schüler.
+
+2 Das Amt für Kindergarten, Volksschule und Beratung verwaltet die Lektionen zentral.
+
+Art. 19
+Statistik
+Das Amt für Kindergarten, Volksschule und Beratung führt eine jährliche Statistik über
+steuerungsrelevante Daten.
+5. Übergangs- und Schlussbestimmungen
 Art. 20
-1 Der zeitliche Umfang des Spezialunterrichts beträgt wöchentlich eine bis zwei Lektionen zu 45 Minuten.
-
-Er kann auch in andere Einheiten aufgeteilt werden. [Fassung vom 4. 8. 1993]
-2 Über den erteilten Spezialunterricht ist die entsprechende Unterrichtskontrolle zu führen.
-
+Umsetzung in den Gemeinden
+Die Gemeinden haben die Bestimmungen dieser Verordnung bis spätestens 1. August 2011 umzusetzen
+und ein Leistungsangebot gemäss den Artikeln 5, 6 und 8 zur Verfügung zu stellen.
 Art. 21
-Die bei der Zuweisung zum Spezialunterricht Antrag stellende Fachinstanz befindet über Dauer und
-Abschluss dieses Unterrichtes.
-VII. Zuweisung und Übertritt
+Zur Verfügung stehende Lektionen für die übrigen besonderen Massnahmen bis am 31. Juli 2009
+1 Die Anzahl der Lektionen, die den Gemeinden bis am 31. Juli 2009 für die übrigen besonderen
+
+Massnahmen (Art. 14 Abs. 1 Bst. b) höchstens zur Verfügung steht, richtet sich nach dem bisherigen
+Recht. Vorbehalten bleibt Absatz 2.
+2 Das Amt für Kindergarten, Volksschule und Beratung kann Gemeinden, die im Rahmen von Schul- oder
+
+Unterrichtsentwicklungsprojekten integrativ ausgerichtete Schulformen realisieren, bereits ab Inkrafttreten
+dieser Verordnung eine Erhöhung der zugewiesenen Lektionen bis zum Erreichen des Sollwerts gemäss
+Artikel 23 Buchstabe a bewilligen.
 Art. 22
-1 Die Lehrerschaft ist verpflichtet, Schüler, deren Verhalten oder deren Leistungsschwäche eine
+Reduktion der bis anhin zur Verfügung stehenden Lektionen für die übrigen besonderen Massnahmen
+Die Gemeinden, deren Anzahl Lektionen für die übrigen besonderen Massnahmen (Art. 14 Abs. 1 Bst. b)
+den Sollwert gemäss Artikel 16 überschreitet, haben ihren Lektionenbedarf
+a
 
-psychologisch-pädagogische oder eine medizinische Abklärung als angezeigt erscheinen lassen, bei der
-zuständigen Fachinstanz (Erziehungsberatungsstelle, Jugendpsychiatrischer Dienst, Schularzt) zur
-Untersuchung anzumelden.
-2 Vor der Anmeldung hat der Lehrer das Einverständnis der Eltern oder des gesetzlichen Vertreters zur
+bis am 1. August 2009 auf ein Mass zu reduzieren, das höchstens 122 Prozent des Sollwerts
+gemäss Artikel 16 beträgt,
 
-Untersuchung des Kindes einzuholen. Wird das Einverständnis nicht erteilt, meldet der Lehrer dies der
-Schulkommission.
-3 Die Inhaber der elterlichen Gewalt sind berechtigt, von sich aus eine unentgeltliche Untersuchung ihres
+b
 
-Kindes durch eine der in Absatz 1 genannten Fachinstanzen vornehmen zu lassen.
+bis am 1. August 2012 auf ein Mass zu reduzieren, das höchstens 110 Prozent des Sollwerts
+gemäss Artikel 16 beträgt,
+
+c
+
+bis am 1. August 2015 auf den Sollwert gemäss Artikel 16 zu reduzieren.
+
 Art. 23
-Die wegen einer Untersuchung gemäss Artikel 22 versäumten Schulstunden gelten als Unterrichtszeit.
+Erhöhung der bis anhin zur Verfügung stehenden Lektionen für die übrigen besonderen Massnahmen
+Die Gemeinden, deren Anzahl Lektionen für die übrigen besonderen Massnahmen (Art. 14 Abs. 1 Bst. b)
+den Sollwert gemäss Artikel 16 nicht erreicht, können ihren Lektionenbedarf
+a
+
+bis am 1. August 2009 auf ein Mass erhöhen, das höchstens 92 Prozent des Sollwerts gemäss
+Artikel 16 beträgt,
+
+b
+
+bis am 1. August 2012 auf ein Mass erhöhen, das höchstens 95 Prozent des Sollwerts gemäss
+Artikel 16 beträgt,
+
+c
+
+bis am 1. August 2015 auf den Sollwert gemäss Artikel 16 erhöhen.
+
 Art. 24
-1 Die Anträge der Untersuchungsinstanz sind für die Schulkommissionen [Fassung vom 4. 8. 1993]
+Schülerinnen und Schüler in Kleinklassen
+1 Schülerinnen und Schüler können längstens bis am 31. Juli 2009
 
-grundsätzlich verbindlich.
-2 Die Berichte haben die Stellungnahme der Eltern zum Antrag festzuhalten.
+a
 
+eine Kleinklasse nach dem Dekret vom 21. September 1971 über die besonderen Klassen und
+den Spezialunterricht der Volksschule besuchen,
+
+b
+
+den Spezialunterricht im Fachbereich Legasthenie nach der Verordnung vom 28. März 1973 über
+die besonderen Klassen und den Spezialunterricht der Volksschule besuchen.
+
+2 Die Schulkommission hat rechtzeitig zu verfügen, wie diese Schülerinnen und Schüler ab dem 1. August
+
+2009 geschult werden.
 Art. 25
-Das Zuweisungsverfahren in eine besondere Klasse oder zum Spezialunterricht sowie die Überprüfung
-der Zuweisung und der Übertritt von einer besonderen Klasse in die allgemeine Primarschule richtet sich
-nach den Bestimmungen der Artikel 5-8 des Dekretes über die besonderen Klassen [BSG 432.271] .
-VIII. Besoldungen
+Änderung eines Erlasses
+Die Verordnung vom 28. März 2007 über die Anstellung der Lehrkräfte (LAV; BSG 430.251.0) wird
+folgendermassen geändert:
 Art. 26
-... [Aufgehoben am 4. 8. 1993]
-IX. Schlussbestimmungen
+Aufhebung eines Erlasses
+Die Verordnung vom 28. März 1973 über die besonderen Klassen und den Spezialunterricht der
+Volksschule (BSG 432.271.1) wird aufgehoben.
 Art. 27
-Die Erziehungsdirektion erlässt, soweit notwendig, Weisungen, so insbesondere über:
--
-
-die Anwendung der Lehrpläne (Art. 7, 12, 15 und 18);
-den Spezialunterricht (Art. 2, 19 und 20);
-
--
-
-das Zuweisungs- und Übertrittsverfahren (Art. 22-25);
-die Besoldungen nach Artikel 15 Absatz 3 des Dekretes über die besonderen Klassen der
-Primarschule [BSG 432.271] .
-
-Art. 28
-Diese Verordnung tritt gleichzeitig mit dem Dekret vom 21. September 1971 über die besonderen Klassen
-der Primarschule in Kraft [1. 4. 1973] . Die Bestimmung VII (Besondere Zeugnisse) der Verordnung vom 2.
-Februar 1965 über die Ausstellung von Schulzeugnissen [Aufgehoben durch Volksschulverordnung vom 4. 8.
-1993; BSG 432.211.1] wird aufgehoben.
-Bern, 28. März 1973
+Inkrafttreten
+Diese Verordnung tritt am 1. Januar 2008 in Kraft.
+Bern, 19. September 2007
 Im Namen des Regierungsrates
-Der Präsident: Kohler
-Der Staatsschreiber: Josi
-Anhang
-28. 3. 1973 V GS 1973/127, in Kraft am 1. 4. 1973
-Änderungen
-4. 8. 1993 V Volksschulverordnung, GS 1993/511 (Art. 29), in Kraft am 1. 8. 1994
-21. 12. 1994 V über die Anstellung der Lehrkräfte, BAG 95-18 (Art. 74), in Kraft am 1. 8. 1995
-29. 10. 1997 V BAG 97-99, in Kraft am 1. 1. 1998
+Der Präsident: Gasche
+Der Staatsschreiber: Nuspliger
+Anhang 1
+(zu Art. 4)
+1. Modelle zur Umsetzung der besonderen Massnahmen nach Zielgruppen
+Im Konzept gemäss Abs. 2 ist die Umsetzung der besonderen Massnahmen zu definieren, insbesondere
+a. die Angebots-, Organisations- und Leitungsstrukturen
+b. die Zuweisungsabläufe
+c.
+
+die Standorte allfälliger besonderer Klassen
+
+d. die Verwendung der zugeteilten Ressourcen für die einzelnen besonderen pädagogischen
+Massnahmen
+
+2. Umsetzung der besonderen Massnahmen im Rahmen eines Gemeindeverbandes oder einer
+interkommunalen Vereinbarung
+Bei interkommunaler Umsetzung der besonderen Massnahmen sind in einem Gesamtkonzept
+zusätzlich zu den oben dargestellten Aspekten noch insbesondere die folgenden zu definieren:
+a) die zusammenarbeitenden Gemeinden
+b) die Organe und deren Zuständigkeiten
+c) die Schulgeldfragen
+Bei der Umsetzung der besonderen Massnahmen durch interkommunale Zusammenarbeitsformen ist
+zu beachten, dass Schülerinnen und Schüler mit deutlicher partieller Entwicklungsverzögerung nur
+einer zentral geführten EK zugewiesen werden dürfen, wenn deren soziale Integration am
+Aufenthaltsort dadurch nicht beeinträchtigt wird.
+
+BK: Besondere Klasse (wobei KbF = Klasse für besondere Förderung, EK = Einschulungsklasse), EB:
+Kantonale Erziehungsberatung, lLZ: Individuelle Lernziele, KJPD: Kinder- und Jugendpsychiatrischer
+Dienst
+Anhang 2
+(zu Art. 14 bis 18)
+Berechnung des Lektionenpools
+A Lektionenpool
+L = LB + LÜ
+Wobei:
+L
+
+=
+Lektionenpool (Total aller zugeteilten Lektionen)
+
+LB =
+Lektionenpool in Lektionen pro Woche je Gemeinde [Gemeint sind Gemeinden, die Träger der
+Volksschule sind (Art. 5 Abs. 3 VSG).] für die Begabtenförderung (Artikel 5 Absatz 2 Buchstabe e)
+LÜ =
+Lektionenpool in Lektionen pro Woche je Gemeinde [Gemeint sind Gemeinden, die Träger der
+Volksschule sind (Art. 5 Abs. 3 VSG).] für die übrigen besonderen pädagogischen Massnahmen mit
+Ausnahme der Integration von Schülerinnen und Schülern mit einer Behinderung (Artikel 5
+Absatz 2 Buchstabe b)
+B Lektionenpool für die Begabtenförderung
+LB = Q • (AG/AK)
+Wobei:
+Q
+
+=
+Quotient der Mittel für die Begabtenförderung durch die durchschnittlichen Kosten pro Lektion
+(ergibt die Anzahl gesamthaft zur Verfügung stehender Lektionen)
+
+AG =
+Anzahl Schülerinnen und Schüler (inkl. Kindergarten) der Gemeinde [Gemeint sind Gemeinden,
+die Träger der Volksschule sind (Art. 5 Abs. 3 VSG).]
+
+AK =
+Anzahl Schülerinnen und Schüler (inkl. Kindergarten) im Kanton Bern
+C Lektionenpool für die übrigen besonderen Massnahmen
+LÜ = B • AG/100 • S • K
+Wobei:
+B
+
+=
+Basiswert (variable Lektionenzahl in Abhängigkeit zu den zur Verfügung gestellten Mitteln)
+
+AG =
+Anzahl Schülerinnen und Schüler (inkl. Kindergarten) der Gemeinde [Gemeint sind Gemeinden,
+die Träger der Volksschule sind (Art. 5 Abs. 3 VSG).]
+
+S
+
+=
+Sozialindex (4-Indikatoren-Modell gemäss Anhang 3, wobei gilt: 1 ≤ S ≤ 1.7)
+
+K
+
+=
+Faktor Klassengrösse
+
+C1 Faktor Klassengrösse
+K = 1 - (KK - KG) • 0.03
+Vergrösserung bzw. Verkleinerung des Lektionenpools für die übrigen besonderen Massnahmen (LÜ) um
+3 % pro ganzzahlige Abweichung der durchschnittlichen Klassengrösse in der Gemeinde [Gemeint sind
+Gemeinden, die Träger der Volksschule sind (Art. 5 Abs. 3 VSG).] von der durchschnittlichen Klassengrösse im
+
+Kanton. Zwischenwerte werden linear gerechnet.
+Wobei:
+KK =
+Durchschnittliche Klassengrösse im Kanton
+KG =
+Durchschnittliche Klassengrösse in der Gemeinde [Gemeint sind Gemeinden, die Träger der
+Volksschule sind (Art. 5 Abs. 3 VSG).], wobei KG ≥ 15
+D Gesamtformel
+Setzt man alle Teilformeln zu einer einzigen Formel zusammen, ergibt sich für die Berechnung des
+Lektionenpools:
+L = (Q • AG/AK) + [B • AG /100 • S • {1 - (KK - KG) • 0.03}]
+Anhang 3
+(zu Art. 16 Abs. 2)
+Sozialindex
+Der Sozialindex wird für die Gemeinden mit Schulstandort mittels Faktorenanalyse aus den folgenden vier
+Faktoren berechnet:
+1. Anteil Nicht-Schweizer Schülerinnen und Schüler
+(Quelle: Jährliche, kantonale schulstatistische Erhebung)
+2. Anteil Arbeitslose (>15-jährig)
+(Quelle: BECO)
+3. Anteil Gebäude mit niedriger Wohnnutzung
+(Quelle: Bundesamt für Statistik)
+4. Sesshaftigkeit (Anteil Einwohner mit > 5 Jahren gleiche Wohnadresse)
+(Quelle: Bundesamt für Statistik)
+Der Wertbereich des Sozialindexes beträgt 1.00 bis 1.70.
+Der Sozialindex wird alle drei Jahre neu berechnet und elektronisch publiziert.
+Anhang 4
+19.9.2007 V
+BAG 07–99, in Kraft am 1. 1. 2008
