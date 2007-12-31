@@ -4,18 +4,18 @@ sr: "611.032"
 eli: "https://fedlex.data.admin.ch/eli/cc/1949/72_76_76"
 title: "Règlement de la Fondation Gleyre (Legs Strohl-Fern) du 25 janvier 1949"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1949/72_76_76/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1949-72_76_76-20030101-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1949/72_76_76/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1949-72_76_76-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Règlement
 de la Fondation Gleyre
 
-442.12
+611.032
 
 (Legs Strohl-Fern)
-du 25 janvier 1949 (Etat le 24 décembre 2002)
+du 25 janvier 1949 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse
 arrête:
@@ -26,12 +26,12 @@ Les sommes léguées à la Confédération par feu M. Alfred Guillaume Strohl-Fe
 artiste peintre, de Sainte-Marie-aux-Mines (Alsace), décédé à Rome en 1927, constituent un fonds spécial de la Confédération, lequel, suivant la volonté du testateur,
 porte le nom de «Fondation Gleyre».
 Art. 2
-1 Le capital de ce fonds, qui est depuis 1931 de 500 000 francs, est administré par le
+1 Le capital du fonds, qui est de 500 000 francs depuis 1931, est administré par
 
-Département fédéral des finances et des douanes. En vue des buts fixés par les art. 3
-et 5 du présent règlement, ses intérêts sont mis à la disposition de la «Commission de
-la fondation Gleyre» placée sous la surveillance du Conseil fédéral (Département
-fédéral de l’intérieur).
+l’Office fédéral de la culture. En vue des buts fixés par les art. 3 et 5 du présent
+règlement, ses intérêts sont mis à la disposition de la «Commission de la fondation
+Gleyre», placée sous la surveillance du Conseil fédéral (Département fédéral de
+l’intérieur).1
 2 Le capital de 500 000 francs est inaliénable.
 
 Art. 3
@@ -41,40 +41,45 @@ de contribuer au maintien des grandes traditions classiques en matière d’art 
 professa durant toute sa vie une admiration fervente pour Charles Gleyre, son ancien
 maître, dont l’enseignement fut précisément inspiré par ces traditions.
 2 Dans ce sens et conformément aux voeux exprimés oralement par le testateur, les
-revenus du fonds seront employés
 
+revenus du fonds seront employés
 a.
 
 D’une manière générale à encourager et développer les beaux-arts en Suisse;
 
 b.
 
-Et plus particulièrement à soutenir l’effort d’artistes suisses de notoriété reconnue.
+Et plus particulièrement à soutenir l’effort d’artistes suisses de notoriété
+reconnue.
 
 RO 1949 I 76
+1
+Nouvelle teneur selon le ch. IV 11 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, en vigueur depuis le 1er janv. 2008 (RO 2007 4477).
 
 1
 
-442.12
+611.032
 
-Langues. Arts. Culture
+Gestion financière
 
 II. Commission administrative de la fondation
-Art. 41
+Art. 42
 1 La Commission de la fondation Gleyre est formée des membres du Conseil de fon-
 
 dation de la fondation Pro Arte. Celui-ci se compose de trois membres représentant
 respectivement la littérature, la musique et les arts plastiques.
 2 Le président de la fondation Pro Arte préside également la commission.
-3 Si nécessaire, la commission peut s’adjoindre des experts externes en vue de
+3 Si
+
+nécessaire, la commission peut s’adjoindre des experts externes en vue de
 l’évaluation des demandes.
+
 4 Le secrétariat est confié à un collaborateur de l’Office fédéral de la culture (section
+
 Art et design).
-
-Art. 52
-1 Conformément à la volonté du testateur, la commission dispose librement des reve-
-
-nus du capital. Elle soutient notamment des artistes faisant preuve de capacités remarquables et dont le domicile est en Suisse.
+Art. 53
+1 Conformément à la volonté du testateur, la commission dispose librement des revenus du capital. Elle soutient notamment des artistes faisant preuve de capacités
+remarquables et dont le domicile est en Suisse.
 2 Le soutien se réalise par l’octroi de contributions pour des œuvres ou des projets.
 3 A qualité égale, les subsides vont en priorité aux artistes qui ne disposent que de
 
@@ -82,39 +87,42 @@ revenus modestes ou qui se trouvent dans le besoin.
 4 Une seule et même personne ne peut bénéficier d’une contribution que trois fois en
 
 tout.
-Art. 63
+Art. 64
 La commission se réunit en règle générale deux fois par an, mais au moins une fois
 chaque année. Le président désigne le lieu et la date des séances.
 Art. 7
 1 La convocation, ainsi que l’ordre du jour de la séance, doivent être envoyés au
 
 moins deux semaines d’avance aux membres de la commission.
-2 Les propositions individuelles des membres sont inscrites à l’ordre du jour même si
-
-elles arrivent après l’envoi de la convocation.
+2 …5
 3 En cas de nécessité ou d’urgence, des affaires peuvent être réglées entre les séan-
 
 ces, par voie de circulation, mais en règle générale seulement quand elles ont été
 préparées ou discutées au préalable au sein de la commission.
-
-1
 2
 3
+4
+5
 
 2
 
-Nouvelle teneur selon le ch. I de l'O du 9 déc. 2002 (RO 2002 4188).
-Nouvelle teneur selon le ch. I de l'O du 9 déc. 2002 (RO 2002 4188).
-Nouvelle teneur selon le ch. I de l'O du 9 déc. 2002 (RO 2002 4188).
+Nouvelle teneur selon le ch. I de l’O du 9 déc. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 4188).
+Nouvelle teneur selon le ch. I de l’O du 9 déc. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 4188).
+Nouvelle teneur selon le ch. I de l’O du 9 déc. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 4188).
+Abrogé par le ch. IV 11 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
-Fondation Gleyre
+Legs Strohl-Fern
 
-442.12
+611.032
 
-Art. 84
+Art. 86
 La commission ne peut délibérer valablement que lorsque tous ses membres sont
 présents.
-Art. 95
+Art. 97
 Le président:
 a.
 
@@ -132,7 +140,7 @@ d.
 
 surveille la gestion du secrétariat.
 
-Art. 106
+Art. 108
 Le secrétaire:
 a.
 
@@ -147,54 +155,41 @@ c.
 
 pourvoit à la correspondance, à la tenue des registres et contrôles et au versement des subsides.
 
-Art. 117
+Art. 119
 Les membres de la commission ainsi que les experts externes sont indemnisés pour
 leurs voyages et pour les séances conformément aux dispositions en vigueur pour les
 membres des commissions fédérales.
 
 III. Demandes de subsides
-Art. 128
+Art. 1210
 Les demandes de subsides au sens de l’art. 5 peuvent être adressées au secrétariat
 par:
-
-4
-5
+a.
 6
 7
 8
-
-a.
+9
+10
 
 l’artiste intéressé;
-
-b.
-
-l’une des grandes sociétés d’artistes suisses;
-
-c.
-
-les gouvernements cantonaux;
-
-d.
-
-les administrations communales et paroissiales;
-
-Nouvelle teneur selon le ch. I de l'O du 9 déc. 2002 (RO 2002 4188).
-Nouvelle teneur selon le ch. I de l'O du 9 déc. 2002 (RO 2002 4188).
-Nouvelle teneur selon le ch. I de l'O du 9 déc. 2002 (RO 2002 4188).
-Nouvelle teneur selon le ch. I de l'O du 9 déc. 2002 (RO 2002 4188).
-Nouvelle teneur selon le ch. I de l'O du 9 déc. 2002 (RO 2002 4188).
+Nouvelle teneur selon le ch. I de l’O du 9 déc. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 4188).
+Nouvelle teneur selon le ch. I de l’O du 9 déc. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 4188).
+Nouvelle teneur selon le ch. I de l’O du 9 déc. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 4188).
+Nouvelle teneur selon le ch. I de l’O du 9 déc. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 4188).
+Nouvelle teneur selon le ch. I de l’O du 9 déc. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 4188).
 
 3
 
-442.12
+611.032
 
-e.
+Gestion financière
 
-Langues. Arts. Culture
-
-d’autres collectivités ou associations de droit public ou privé.
-
+b. à e.11 …
 Art. 13
 La fondation n’alloue pas de subsides pour l’exécution d’une œuvre commandée par
 un particulier.
@@ -214,57 +209,63 @@ le matériel, etc.;
 b.
 
 Des photographies, un plan de situation, éventuellement des plans et façades
-qui donnent une vue exacte du bâtiment auquel l’oeuvre en question est destinée;
+qui donnent une vue exacte du bâtiment auquel l’œuvre en question est destinée;
 
 c.
 
-Un ou plusieurs projets de l’oeuvre à exécuter (échelle réduite);
+Un ou plusieurs projets de l’œuvre à exécuter (échelle réduite);
 
 d.
 
 Au moins un détail en grandeur d’exécution.
 
 Art. 16
-Les paiements des subsides peuvent être échelonnés en versements partiels, le dernier de ceux-ci n’étant effectué qu’après reconnaissance de l’oeuvre achevée.
+Les paiements des subsides peuvent être échelonnés en versements partiels, le dernier de ceux-ci n’étant effectué qu’après reconnaissance de l’œuvre achevée.
 Art. 17
 1 En règle générale, la commission envoie sur place une délégation d’un ou deux
 
-membres pour reconnaître l’oeuvre subventionnée après son achèvement. La délégation fait rapport au président par écrit.
-2 Les bénéficiaires d’un subside sont tenus de remettre à la fondation, pour ses archives, des photographies de l’oeuvre exécutée, et, quand il s’agit de publications, au
-moins un exemplaire de l’œuvre.
+membres pour reconnaître l’œuvre subventionnée après son achèvement. La délégation fait rapport au président par écrit.
+2 …12
+
+11
+12
 
 4
 
-Fondation Gleyre
+Abrogées par le ch. IV 11 de l’O du 22 août 2007 relative à la mise à jour formelle du
+droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+Abrogé par le ch. IV 11 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
-442.12
+Legs Strohl-Fern
+
+611.032
 
 Art. 18
-1 Quand une oeuvre d’art pour laquelle un subside a été accordé n’est pas exécutée
+1 Quand une œuvre d’art pour laquelle un subside a été accordé n’est pas exécutée au
 
-au bout de cinq ans, à partir de la date de l’engagement pris par la commission, cet
+bout de cinq ans, à partir de la date de l’engagement pris par la commission, cet
 engagement sera annulé. Le subside ou le solde à verser ne seront plus payés.
-2 Cette clause de prescription sera portée à la connaissance des bénéficiaires dans la
-
-lettre d’engagement.
-3 Des demandes de prorogation de ce délai doivent être présentées à la commission
-
-au moins six mois avant son expiration; de telles demandes ne peuvent être prises en
-considération qu’exceptionnellement, et en raison de circonstances particulières.
+2 et 3 …13
 
 IV. Dispositions finales
 Art. 19
 1 Le présent règlement a effet au 1er janvier 1949.
-2 Il abroge toutes les dispositions antérieures qui lui sont contraires et remplace notamment le règlement de la Fondation Gleyre du 17 décembre 19289.
+2 Il abroge toutes les dispositions antérieures qui lui sont contraires et remplace
 
-9
+notamment le règlement de la Fondation Gleyre du 17 décembre 192814.
 
+13
+14
+
+Abrogés par le ch. IV 11 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 Non publié au RO.
 
 5
 
-442.12
+611.032
 
 6
 
-Langues. Arts. Culture
+Gestion financière
