@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "351"
 title: "Verordnung über die Luzerner Polizei"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/54435/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/54440/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10233"
 format: "pdf"
 ---
@@ -14,19 +14,27 @@ zum Gesetz über die Kantonspolizei
 vom 6. April 2004 *
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf die §§ 1 Absatz 3, 23 Absätze 2a und 3, 24, 27 Absatz 2, 29 und 30 Absatz 2 des Gesetzes über
-die Kantonspolizei vom 27. Januar 1998 1 sowie auf § 81 des Personalgesetzes vom 26. Juni 2001 2 ,
+gestützt auf die §§ 1 Absatz 3, 24, 27 Absatz 2, 29 und 30 Absatz 2 des Gesetzes über die Kantonspolizei
+vom 27. Januar 1998 1 , auf § 81 des Personalgesetzes vom 26. Juni 2001 2 und auf Artikel 3 des Konkordats
+über die polizeiliche Zusammenarbeit in der Zentralschweiz vom 25. August 1978 3 , 4
 auf Antrag des Justiz- und Sicherheitsdepartementes,
 
 beschliesst:
 
 I. Allgemeines
-§1
+§15
 
-Zuständiges Departement
+Zuständigkeit
 
-Zuständiges Departement gemäss dem Gesetz über die Kantonspolizei vom 27. Januar 1998 3 ist das Justizund Sicherheitsdepartement.
-§24
+1 Zuständiges Departement gemäss dem Gesetz über die Kantonspolizei vom
+
+27. Januar 1998 6 ist das Justiz- und Sicherheitsdepartement.
+
+2 Dieses ist auch für Begehren im Rahmen von Hilfeleistungen im Gebiet des Konkordats über die
+
+polizeiliche Zusammenarbeit in der Zentralschweiz vom 25. August 1978 7 zuständig. Bei Dringlichkeit
+trifft die Kantonspolizei die unaufschiebbaren Massnahmen.
+§28
 
 Zusätzliche Aufgaben
 
@@ -36,9 +44,9 @@ die Aufgaben der Umweltschutz-, der Gewässerschutz- und der Veterinärpolizei w
 1
 
 Die Kantonspolizei ist weiter zuständig für Massnahmen nach dem Bundesgesetz über Massnahmen zur
-Wahrung der inneren Sicherheit vom 21. März 1997 5 . Sie erstattet dem Bundesamt die verlangten
+Wahrung der inneren Sicherheit vom 21. März 1997 9 . Sie erstattet dem Bundesamt die verlangten
 Meldungen. Alle in Anwendung dieses Gesetzes erlassenen Verfügungen können nach den Vorschriften des
-Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 6 angefochten werden. 7
+Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 10 angefochten werden. 11
 2
 
 §3
@@ -49,9 +57,10 @@ Der Regierungsrat kann Weisungen über die Informationsbefugnisse der Kantonspol
 
 II. Dienstrechtliche Vorschriften
 §4
-1
 
 Aufnahmebedingungen Polizeikorps
+
+1
 
 In das Korps der Kantonspolizei kann aufgenommen werden, wer
 
@@ -59,7 +68,7 @@ a.
 
 das Schweizer Bürgerrecht besitzt und
 
-b. in der Regel die Zentralschweizer Polizeischule mit Erfolg absolviert hat.
+b. in der Regel die Interkantonale Polizeischule Hitzkirch mit Erfolg absolviert hat 12 .
 
 Wer keine polizeiliche Ausbildung absolviert hat, ist nicht befugt, polizeiliche Vollzugsmassnahmen
 anzuordnen oder auszuführen.
@@ -69,23 +78,22 @@ anzuordnen oder auszuführen.
 
 Rekrutierung von Polizeianwärterinnen und -anwärtern
 
-Für die polizeiliche Grundausbildung an der Zentralschweizer Polizeischule kann angemeldet werden, wer
+Für die polizeiliche Grundausbildung an der Interkantonalen Polizeischule Hitzkirch kann angemeldet
+werden, wer 13
 a.
 
 das Schweizer Bürgerrecht besitzt,
 
-b. zwischen 22 und 32 Jahre alt ist,
+b. zwischen 22 und 35 Jahre alt ist, 13
 c.
 
 eine abgeschlossene Berufslehre oder eine gleichwertige Ausbildung vorweisen kann,
 
 d. nach Möglichkeit militärdiensttauglich ist und
 e.
-
-die erforderlichen charakterlichen, geistigen und körperlichen Voraussetzungen mitbringt.
-
 §6
 
+die erforderlichen charakterlichen, geistigen und körperlichen Voraussetzungen mitbringt.
 Ausrüstung
 
 Der Kanton gibt den Angehörigen der Polizei die Uniform und die gesamte Ausrüstung leihweise ab.
@@ -94,7 +102,7 @@ Der Kanton gibt den Angehörigen der Polizei die Uniform und die gesamte Ausrüs
 Besoldung
 
 Die Besoldung richtet sich nach den Bestimmungen der Besoldungsverordnung für das Staatspersonal vom
-24. September 2002 8 .
+24. September 2002 14 .
 
 III. Organisation
 §8
@@ -114,7 +122,7 @@ c.
 Sicherheitspolizei.
 
 Daneben umfasst die Kantonspolizei die Abteilung Gastgewerbe und Gewerbepolizei sowie verschiedene
-Stabsstellen und Kompetenzzentren. 9
+Stabsstellen und Kompetenzzentren. 15
 2
 
 §9
@@ -123,6 +131,7 @@ Polizeiregionen und Postenkreise
 
 Das Kantonsgebiet wird in Bezug auf die Sicherheitspolizei in folgende Polizeiregionen und Postenkreise
 aufgeteilt:
+
 a.
 
 Polizeiregion Luzern Ost mit folgenden Postenkreisen und zugeteilten Gemeinden:
@@ -221,16 +230,15 @@ Römerswil
 Eschenbach
 
 Eschenbach
+
 Ballwil
 Inwil
-
 –
 
 Hitzkirch
 
 Hitzkirch
 Aesch
-
 Altwis
 Ermensee
 Gelfingen
@@ -238,7 +246,8 @@ Hämikon
 Mosen
 Müswangen
 Schongau
-Sulz 10
+Sulz 16
+
 e.
 
 Polizeiregion Sursee mit folgenden Postenkreisen und zugeteilten Gemeinden:
@@ -278,23 +287,23 @@ Neuenkirch
 Triengen
 
 Triengen
+
 Büron
 Schlierbach
 Winikon
-
 –
 
 Dagmersellen
 
 Dagmersellen
-
 Altishofen
+
 –
 
 Reiden
 
 Reiden
-Wikon 11
+Wikon 17
 
 f.
 
@@ -345,19 +354,18 @@ Ruswil
 
 Ruswil
 Buttisholz
-Grosswangen
 
+Grosswangen
 –
 
 Wolhusen
 
 Wolhusen
-Werthenstein 11
+Werthenstein 17
 
 g.
 
 Polizeiregion Entlebuch mit folgenden Postenkreisen und zugeteilten Gemeinden:
-
 –
 
 Schüpfheim
@@ -518,12 +526,8 @@ Leistungserwartung in eine tiefere Funktion eingereiht, kann deren Dienstgrad de
 werden.
 2
 
-V. Vergütungen der Gemeinden
-§ 13
-Als Entschädigung gemäss § 23 Absatz 2b des Gesetzes über die Kantonspolizei haben die Gemeinden dem
-Kanton jährlich einen Betrag von Fr. 8.35 je Einwohnerin und Einwohner zu vergüten; massgebend ist die
-
-Einwohnerzahl am Ende des Vorjahres.
+Zwischentitel 18
+§ 13 18
 
 VI. Gewerbsmässige Gefahrenabwehr
 § 14
@@ -543,10 +547,10 @@ Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 a.
 
-Verordnung zum Gesetz über die Kantonspolizei vom 3. Juli 1998 12 ,
+Verordnung zum Gesetz über die Kantonspolizei vom 3. Juli 1998 19 ,
 
 b. Verordnung über die Gemeindebeiträge gemäss § 23 Absatz 2b des Gesetzes über die Kantonspolizei
-vom 16. Dezember 2003 13 .
+vom 16. Dezember 2003 20 .
 § 16
 
 Inkrafttreten
@@ -562,19 +566,27 @@ Der Staatsschreiber: Viktor Baumeler
 * G 2004 293
 1 SRL Nr. 350
 2 SRL Nr. 51
-3 SRL Nr. 350. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-4 Fassung gemäss Änderung der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der
+3 SRL Nr. 357
+4 Fassung des Ingresses gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 404).
+5 Fassung gemäss Änderung vom 20. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 378).
+6 SRL Nr. 350. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+7 SRL Nr. 357
+8 Fassung gemäss Änderung der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der
 Departemente in Dienststellen vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 331).
-5 SR 120
-6 SRL Nr. 40
-7 Eingefügt durch Änderung vom 16. Januar 2007, in Kraft seit dem 1. Januar 2007 (G 2007 1).
-8 SRL Nr. 73a
-9 Fassung gemäss Änderung der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der
+9 SR 120
+10 SRL Nr. 40
+11 Eingefügt durch Änderung vom 16. Januar 2007, in Kraft seit dem 1. Januar 2007 (G 2007 1).
+12 Fassung gemäss Änderung vom 20. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 378).
+13 Fassung gemäss Änderung vom 20. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 378).
+14 SRL Nr. 73a
+15 Fassung gemäss Änderung der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der
 Departemente in Dienststellen vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 331).
-10 Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 404).
-11 Fassung gemäss Änderung vom 13. Dezember 2005, in Kraft seit dem 1. Januar 2006 (G 2005 501).
-12 G 1998 244 (SRL Nr. 351)
-13 G 2003 410 (SRL Nr. 352)
+16 Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 404).
+17 Fassung gemäss Änderung vom 13. Dezember 2005, in Kraft seit dem 1. Januar 2006 (G 2005 501).
+18 Gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 404), wurden der Zwischentitel «V. Vergütungen
+der Gemeinden» sowie § 13 aufgehoben.
+19 G 1998 244 (SRL Nr. 351)
+20 G 2003 410 (SRL Nr. 352)
 
 Tabelle der Änderungen der Verordnung zum Gesetz über die Kantonspolizei vom 6. April 2004 (G
 2004 293)
@@ -606,12 +618,20 @@ der Departemente in Dienststellen,
 Änderung
 16. 1. 07
 K 2007 112
+Änderung
+20. 11. 07
+—
+Änderung
+30. 11. 07
+—
 
 2.
 3.
 4.
 5.
 6.
+7.
+8.
 
 Datum
 
@@ -641,15 +661,23 @@ G 2004 641
 G 2005 501
 G 2006 404
 G 2007 1
+G 2007 378
+G 2007 404
 
 §9
 §9
 §9
 §9
 §2
+Ingress, §§ 1, 4, 5
+Titel vor § 13, § 13
+Ingress
 
 geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+aufgehoben
 geändert
