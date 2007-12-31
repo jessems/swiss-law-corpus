@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "915.116"
 title: "Décret concernant le financement de la formation professionnelle en agriculture et en économie familiale"
 lang: "fr"
-version: "2004-08-01"
-source: "https://www.lexfind.ch/tolv/49044/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/49046/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9259"
 format: "pdf"
 ---
@@ -26,6 +26,10 @@ Champ
 d'application
 
 Article premier Le présent décret règle le financement :
+a) de la formation professionnelle de base, du perfectionnement et de la
+vulgarisation en agriculture et en économie familiale;
+b) des cours donnés dans d'autres domaines;
+c) des stations de recherches et de renseignements.
 
 Demande de
 subvention,
@@ -36,12 +40,6 @@ associations professionnelles ou d'autres personnes pour des cours ou d'autres
 mesures relevant de la formation professionnelle en agriculture ou en économie
 familiale doivent être accompagnées d'un budget présenté conformément aux
 directives du Canton ou de la Confédération.
-
-a) de la formation professionnelle de base, du perfectionnement et de la
-vulgarisation en agriculture et en économie familiale;
-b) des cours donnés dans d'autres domaines;
-c) des stations de recherches et de renseignements.
-
 2
 
 La demande accompagnée du budget doit être adressée au Service de
@@ -110,6 +108,7 @@ ménagère.
 Il en va de même de la formation de base dans les professions en rapport
 avec la terre ou l'environnement ou dans les professions assurant des
 services.
+
 Perfectionnement
 
 Art. 8 L'Etat participe à raison de 35 % aux dépenses déterminantes telles que
@@ -186,9 +185,8 @@ CHAPITRE IV : Vulgarisation et stations de recherches
 Vulgarisation
 
 Art. 13 1 Dans la mesure où il n'assume pas lui-même des tâches en matière
-de vulgarisation, l'Etat verse une participation pouvant aller jusqu'à 50 % des
-dépenses déterminantes aux organismes avec lesquels il collabore en cette
-matière.
+de vulgarisation, l'Etat verse une participation aux organismes avec lesquels il
+collabore en cette matière.8)
 2
 
 La participation financière de l'Etat peut également s'effectuer sur d'autres
@@ -219,12 +217,14 @@ bénéficiaire.
 Lorsque les prestations sont effectuées dans un but d'intérêt public
 prédominant, tel que la prévention des accidents, aucune contribution n'est
 exigée.
+
 3
 
 Demeurent réservées les prestations offertes en raison de l'adhésion du
 bénéficiaire à un organisme relevant de la vulgarisation ou d'une station de
 recherches et couvertes par le paiement des cotisations ou par d'autres
 ressources.
+
 CHAPITRE V : Dispositions finales
 Abrogation
 
@@ -253,6 +253,7 @@ Le vice-chancelier : Jean-Claude Montavon
 5)
 6)
 7)
+8)
 
 RSJU 915.11
 RSJU 611
@@ -261,5 +262,7 @@ RSJU 416.31
 RSJU 413.11
 RSJU 176.21
 1er août 2004
+Nouvelle teneur selon le ch. l du décret du 26 septembre 2007, en vigueur depuis le
+1er janvier 2008
 
 5
