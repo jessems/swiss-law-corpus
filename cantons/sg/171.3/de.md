@@ -1,56 +1,78 @@
 ---
 jurisdiction: "SG"
 number: "171.3"
-title: "Grossratsbeschluss betreffend Anerkennung der christkatholischen Genossenschaft in St.Gallen als öffentlich-rechtliche kirchliche Korporation"
+title: "Kantonsratsbeschluss über die christkatholische Kirchgemeinde St.Gallen"
 lang: "de"
-version: "1981-01-01"
-source: "https://www.lexfind.ch/tolv/73801/de"
+version: "2008-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/171.3/versions/775/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14607"
-format: "pdf"
+format: "lexwork"
 ---
 
 171.3
 
-Grossratsbeschluss
-betreffend Anerkennung der christkatholischen Genossenschaft in
-St.Gallen als öffentlich-rechtliche kirchliche Korporation
-vom 17. Mai 1899 1
+Kantonsratsbeschluss<br>über die christkatholische Kirchgemeinde St.Gallen\*
+
+vom 17.05.1899 (Stand 20.11.2007)
+
 Der Grosse Rat des Kantons St.Gallen,
-nach Kenntnisnahme der Botschaft des Regierungsrates vom 5. Mai 1899 2, in
-Ausführung des Urteiles des schweizerischen Bundesgerichtes vom 10.
-November 18983 und in analoger Anwendung des Gesetzes betreffend die
-Organisation der Verwaltungsbehörden der Gemeinden und Bezirke vom 9.
-Mai 18674,
-beschliesst:
 
-Art. 1.
-1 Die christkatholische Genossenschaft in St.Gallen wird als eine öffentlichrechtliche kirchliche Korporation mit den einer solchen zustehenden Rechten
-und Pflichten anerkannt.
-Art. 2.
-1 In diesem Sinne wird der von der genannten Genossenschaft unterm 12.
-Februar 1899 angenommenen Organisation, unter Vorbehalt der
-verfassungsmässigen und gesetzlichen Rechte des Staates die Sanktion erteilt.
-Art. 3.5
-1 Für die Organisation gelten die von der christkatholischen Genossenschaft
-erlassenen Vorschriften. Diese haben sich nach der staatlichen Gesetzgebung
-über die Spezialgemeinden6 zu richten, soweit nicht besondere Verhältnisse
-eine Abweichung rechtfertigen.
-2 Die Vorschriften des Gesetzes über die Besorgung der Angelegenheiten des
-katholischen und des evangelischen Konfessionsteiles7 werden sachgemäss
-angewendet.
-Art. 4.
-1 Der Bezirksammann von St.Gallen beeidigt 8 die Mitglieder des
-Verwaltungsrates und hat jeweils während einer Amtsdauer über das
-Verwaltungs- und Rechnungswesen der Genossenschaft und ihrer
-Verwaltungsbehörde eine einlässliche Prüfung (Kommunaluntersuchung)
-vorzunehmen.
+nach Kenntnisnahme der Botschaft des Regierungsrates vom 5. Mai 1899[^1], in Ausführung des Urteiles des schweizerischen Bundesgerichtes vom 10. November 1898[^2] und in analoger Anwendung des Gesetzes betreffend die Organisation der Verwaltungsbehörden der Gemeinden und Bezirke vom 9. Mai 1867[^3],
 
-1 GS 8, 21; bGS 1, 260. In Vollzug ab 17. Mai 1899. Geändert durch Art.
-252 GG, sGS 151.2.
-2 ABl 1899 I, 473.
-3 BGE 24 I 632.
-4 aGS 1, 139.
-5 Fassung gemäss Art. 252 GG.
-6 Siehe namentlich GG, sGS 151.2.
-7 sGS 171.1.
-8 Vgl. V über den Pflichteid von Behörden und Beamten, sGS 161.5.
+beschliesst:[^4]
+
+###### Art. 1\*
+
+<sup>1</sup> Die christkatholische Kirchgemeinde St.Gallen wird als eine öffentlich-rechtliche kirchliche Korporation mit den einer solchen zustehenden Rechten und Pflichten anerkannt.
+
+###### Art. 2\*
+
+<sup>1</sup> In diesem Sinn wird der von der genannten Kirchgemeinde am 12. Februar 1899 angenommenen Organisation, unter Vorbehalt der verfassungsmässigen und gesetzlichen Rechte des Staates, die Sanktion erteilt.
+
+###### Art. 2<sup>bis</sup>\*
+
+<sup>1</sup> Der christkatholischen Kirchgemeinde gehört an, wer durch Taufe oder spätere Entscheidung christkatholischen Glaubens ist und im Kanton St.Gallen wohnt.
+
+<sup>2</sup> Einwohnerinnen und Einwohner christkatholischen Glaubens der Kantone Glarus, Appenzell Ausserrhoden, Appenzell Innerrhoden, Thurgau und Graubünden können der christkatholischen Kirchgemeinde beitreten, wenn diese Kantone eine Mitgliedschaft nicht ausschliessen.
+
+###### Art. 3\*
+
+<sup>1</sup> Für die Organisation gelten die von der christkatholischen Kirchgemeinde erlassenen Vorschriften. Diese haben sich nach der staatlichen Gesetzgebung über die Spezialgemeinden zu richten, soweit nicht besondere Verhältnisse eine Abweichung rechtfertigen.
+
+<sup>2</sup> Die Vorschriften des Gesetzes über die Besorgung der Angelegenheiten des katholischen und des evangelischen Konfessionsteils[^5] werden sachgemäss angewendet.
+
+<sup>3</sup> Eine Minderheit der Mitglieder des Kirchenrates, ausgenommen der oder die Vorsitzende, kann in den Kantonen Glarus, Appenzell Ausserrhoden, Appenzell Innerrhoden, Thurgau oder Graubünden wohnen.
+
+###### Art. 4\* …
+
+nGS 43–51
+
+# \* Änderungstabelle - Nach Bestimmung
+
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 43–51 | 17.05.1899 | 17.05.1899 |
+| Erlasstitel | geändert | 43-4 | 20.11.2007 | *keine Angabe* |
+| Art. 1 | geändert | 43-4 | 20.11.2007 | *keine Angabe* |
+| Art. 2 | geändert | 43-4 | 20.11.2007 | *keine Angabe* |
+| Art. 2<sup>bis</sup> | eingefügt | 43-4 | 20.11.2007 | *keine Angabe* |
+| Art. 3 | geändert | 43-4 | 20.11.2007 | *keine Angabe* |
+| Art. 4 | aufgehoben | 43-4 | 20.11.2007 | *keine Angabe* |
+
+# \* Änderungstabelle - Nach Erlassdatum
+
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 17.05.1899 | 17.05.1899 | Erlass | Grunderlass | 43–51 |
+| 20.11.2007 | *keine Angabe* | Erlasstitel | geändert | 43-4 |
+| 20.11.2007 | *keine Angabe* | Art. 1 | geändert | 43-4 |
+| 20.11.2007 | *keine Angabe* | Art. 2 | geändert | 43-4 |
+| 20.11.2007 | *keine Angabe* | Art. 2<sup>bis</sup> | eingefügt | 43-4 |
+| 20.11.2007 | *keine Angabe* | Art. 3 | geändert | 43-4 |
+| 20.11.2007 | *keine Angabe* | Art. 4 | aufgehoben | 43-4 |
+
+[^1]: ABl 1899 I, 473.
+[^2]: BGE 24 I 632.
+[^3]: aGS 1, 139.
+[^4]: GS8, 21; bGS 1, 260; nGS 19–56; nGS 43–5. In Vollzug ab 17. Mai 1899.
+[^5]: sGS 171.1.
