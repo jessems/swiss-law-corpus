@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "521.11"
 title: "Vollzugsverordnung zum Gesetz über die Steuern des Kantons und der Gemeinden"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/181020/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/181022/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32117"
 format: "pdf"
 ---
@@ -120,7 +120,7 @@ B.
 § 7
 
 Einkommenssteuer
-Bewertung der Naturaleinkünfte von Unselbstständig-erwerbenden
+Bewertung der Naturaleinkünfte von Unselbstständigerwerbenden
 
 1 Die Naturaleinkünfte von Arbeitnehmerinnen und Arbeitnehmern werden zum Marktwert bemessen. Sie werden in
 der Regel nach den für die eidgenössischen Alters- und Hinterlassenenversicherung geltenden Ansätzen bewertet.
@@ -756,7 +756,8 @@ im Zeitpunkt der Realisierung noch vorhanden sind.
 
 Abschreibungen, Wertberichtigungen, Rückstellungen und Ersatzbeschaffungen
 
-In Bezug auf Abschreibungen, Wertberichtigungen, Rückstellungen und Ersatzbeschaffungen finden die Paragrafen 2325 und 27 sinngemäss Anwendung.
+In Bezug auf Abschreibungen, Wertberichtigungen, Rückstellungen und Ersatzbeschaffungen finden die Paragrafen 23–
+25 und 27 sinngemäss Anwendung.
 § 56
 
 Verluste
@@ -818,7 +819,7 @@ doppelverdienende verheiratete Personen (Tarif C);
 4.
 
 steuerpflichtige Personen mit Nebenerwerb (Tarif D).
-2 Die Steuersätze gemäss Abs. 1 Ziff. 1-3 werden im Anhang festgesetzt.
+2 Die Steuersätze gemäss Abs. 1 Ziff. 1–3 werden im Anhang festgesetzt.
 
 3 Der Steuersatz gemäss Abs. 1 Ziff. 4 beträgt pauschal 10 Prozent, einschliesslich des Anteils an der direkten
 Bundessteuer.
@@ -921,6 +922,20 @@ einer Einrichtung der beruflichen Vorsorge oder einer anerkannten Form der gebun
 Wohnsitzstaat zu, wird kein Steuerabzug an der Quelle vorgenommen, sofern die Schuldnerin oder der Schuldner der
 steuerbaren Leistung nachweist, dass sie sich den ausländischen Wohnsitz der steuerpflichtigen Person schriftlich
 bestätigen liess.
+D.
+
+Vereinfachtes Abrechnungsverfahren gemäss Art. 42a des Steuergesetzes 20
+
+§ 67a
+
+Anwendbares Recht 20
+
+1 Sofern sich aus Art. 42a des Steuergesetzes sowie aus Abs. 2 nichts anderes ergibt, gelten die Bestimmungen des
+Steuergesetzes und der Steuerverordnung über die Quellensteuer sinngemäss auch im Verfahren der vereinfachten
+Abrechnung.
+2 Im Übrigen richtet sich das Verfahren sinngemäss nach Art. 17b–d der Verordnung über die Quellensteuer bei der
+direkten Bundessteuer (Quellensteuerverordnung) 21 .
+
 IV.
 § 68
 
@@ -972,14 +987,23 @@ Ziff. 4 des Steuergesetzes).
 2 Unter der Voraussetzung, dass die Widmung eines Vermögens beziehungsweise die Zuwendung an eine Stiftung
 ausschliesslich und unwiderruflich zugunsten einer genau umschriebenen Personengruppe erfolgt, kann bei der
 Festlegung des Steuersatzes auf das Verhältnis zwischen Destinatärin oder Destinatär und Stifterin oder Stifter
-abgestellt werden. Sind verschiedene Verhältnisse im Sinne von Art. 164 Abs. 1 Ziff. 1-4 des Steuergesetzes gegeben,
+abgestellt werden. Sind verschiedene Verhältnisse im Sinne von Art. 164 Abs. 1 Ziff. 1–4 des Steuergesetzes gegeben,
 erfolgt die Besteuerung zum höchstmöglichen Steuersatz.
+
 3 Bei späteren Anpassungen des Stiftungszweckes, welche eine Änderung des Destinatärkreises zur Folge haben, die
 bei der Errichtung der Stiftung zu einem höheren Steuersatz geführt hätte, wird eine entsprechende Nachsteuer
 erhoben.
 4 Die Schenkungssteuer beziehungsweise Erbschaftssteuer wird auf den Tag des Eigentumsübergangs bemessen.
 5 Die spätere Zuwendung von Stiftungsmitteln an die Destinatärinnen und Destinatäre ist steuerfrei.
 
+§ 72a
+
+Ermässigung bei Unternehmensnachfolge 20
+
+Beträgt die zugewendete beziehungsweise zugewiesene Beteiligung weniger als 20 Prozent und hält die Empfängerin
+oder der Empfänger nach der Zuwendung beziehungsweise Zuweisung mindestens 20 Prozent des einbezahlten
+Kapitals oder bestimmt die Empfängerin oder der Empfänger nach der Zuwendung beziehungsweise Zuweisung nach
+den Stimmrechtsverhältnissen über mindestens 20 Prozent des Kapitals, so wird die Ermässigung ebenfalls gewährt.
 VI.
 
 VERFAHRENSRECHT
@@ -1008,13 +1032,14 @@ beziehungsweise seine Stellvertreterin oder seinen Stellvertreter wahrgenommen.
 Zusätzliche Schätzerinnen und Schätzer 19
 
 Die vom Regierungsrat als Schätzerinnen und Schätzer zusätzlich ernannten Personen sind für die Schatzungen
-gemäss Art. 172 Abs. 2 Ziff. 1-5 des Steuergesetzes zuständig. Sie führen auch den für die amtliche Güterschatzung in
+gemäss Art. 172 Abs. 2 Ziff. 1–5 des Steuergesetzes zuständig. Sie führen auch den für die amtliche Güterschatzung in
 der Regel erforderlichen vorgängigen Augenschein durch.
 § 75
 
 Verwaltungskosten
 
 1 Die Verwaltungskosten für die Steuererhebung werden unter Einbezug der erhobenen Gebühren und Bussen dem
+
 Gesamtsteuerertrag des Kantons und der Gemeinden belastet. 19
 2 Die Verwaltungskosten beinhalten:
 
@@ -1081,15 +1106,16 @@ Feststellung des Steuerdomizils
 Der Erlass von Verfügungen zur Feststellung des Steuerdomizils obliegt denjenigen Personen oder Instanzen, die für die
 allfällige Steuerveranlagung zuständig sind.
 C.
-§ 78
 
 Veranlagung der Einkommens- und Vermögenssteuern beziehungsweise der Gewinn- und Kapitalsteuern
+
+§ 78
+
 Steuererklärung bei unbeschränkter Steuerpflicht
 
 Steuerpflichtige Personen mit unbeschränkter Steuerpflicht im Kanton haben in ihrer Steuererklärung neben den
 Einkommens- und Vermögensteilen, für die sie im Kanton steuerpflichtig sind, auch die Einkommens- und
 Vermögensteile anzugeben, die sie in andern Kantonen oder im Ausland erzielt haben beziehungsweise besitzen.
-
 § 79
 
 Steuererklärung bei beschränkter Steuerpflicht
@@ -1133,8 +1159,8 @@ D.
 Schatzungsverfahren
 Revisionsschatzung
 
-1 Eine wesentliche Änderung des Landwertes oder des Zeitwertes liegt vor, wenn sich der Wert der letzten allgemeinen
-oder teilweisen Neuschatzung um mehr als 20 Prozent verändert.
+1 Eine wesentliche Änderung des Landwertes oder des Zeitwertes liegt vor, wenn sich der Wert der letzten
+allgemeinen oder teilweisen Neuschatzung um mehr als 20 Prozent verändert.
 2 Bei mehreren kleineren Veränderungen ist eine Revisionsschatzung vorzunehmen, wenn die Summe aller
 Veränderungen die 20 Prozentmarke erreicht hat.
 
@@ -1255,6 +1281,7 @@ die Straflast beziehungsweise Strafempfindlichkeit.
 2. Verletzungen von Verfahrenspflichten
 
 Bussen aufgrund von Verletzungen von Verfahrenspflichten sind grundsätzlich wie folgt festzulegen:
+
 1.
 
 erste Verletzung von Verfahrenspflichten: 5 Prozent des mutmasslichen Steuerbetrages;
@@ -1273,9 +1300,11 @@ bei jeder weiteren Verletzung von Verfahrenspflichten ist das Strafmass angemess
 Höchstbetrag von Fr. 10 000.– erreicht ist.
 
 VIII.
-§ 89
 
 ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
+
+§ 89
+
 Beteiligungen im gewillkürten Geschäftsvermögen
 
 Beteiligungsrechte im Privatvermögen, die vor dem Inkrafttreten dieser Verordnung erworben wurden, können nicht zum
@@ -1392,3 +1421,11 @@ Fassung gemäss Regierungsratsbeschluss vom 6. Dezember 2005, A 2005, 1909; in K
 19
 
 Fassung gemäss Regierungsratsbeschluss vom 31. Oktober 2006, A 2006, 1894; in Kraft seit 1. Januar 2007
+
+20
+
+Fassung gemäss Regierungsratsbeschluss vom 17. Dezember 2007, A 2008, 7; in Kraft seit 1. Januar 2008
+
+21
+
+SR 642.118.2
