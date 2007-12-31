@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "442.111"
 title: "Vollzugsverordnung zur Strassenverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/82247/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/82249/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16686"
 format: "pdf-layout"
 ---
@@ -247,28 +247,44 @@ Die Verursacher und die Kostenverteilung für bauliche Massnahmen nach § 51 der
 
 <sup>4</sup> Der Verkehrswert wird auf Grund einer Schätzung der kantonalen Güterschatzungskommission festgelegt.
 
+# IXa. Programmvereinbarungen[^9]
+
+###### § 28a[^10] Lärmschutzmassnahmen der Bezirke und Gemeinden
+
+<sup>1</sup> Die Bezirke und Gemeinden reichen dem Tiefbauamt zusammen mit dem Beitragsgesuch die erforderlichen Angaben und Unterlagen für die an ihren Strassen geplanten Lärmschutzmassnahmen ein, die in die Programmvereinbarungen aufgenommen werden sollen.
+
+<sup>2</sup> Das Tiefbauamt leitet die Bundesbeiträge, die im Rahmen der Programmvereinbarungen für Lärmschutzmassnahmen von Bezirken und Gemeinden ausgerichtet werden, an diese weiter.
+
+###### § 28b[^11] Aufgaben des Tiefbauamtes
+
+<sup>1</sup> Das Tiefbauamt führt die Verhandlungen mit dem Bundesamt über den Inhalt der Programmvereinbarungen.
+
+<sup>2</sup> Es ist verantwortlich für das Controlling beim Vollzug des Lärmschutzes an Bezirks- und Gemeindestrassen, soweit die auszuführenden Massnahmen Bestandteil der Programmvereinbarungen sind.
+
 # X. Übergangsbestimmungen
 
 ###### § 29 Aufhebung
 
-Mit Inkrafttreten dieser Verordnung wird der Regierungsratsbeschluss über den Vollzug der Strassengesetzgebung vom 26. Mai 1965[^9] aufgehoben.
+Mit Inkrafttreten dieser Verordnung wird der Regierungsratsbeschluss über den Vollzug der Strassengesetzgebung vom 26. Mai 1965[^12] aufgehoben.
 
 ###### § 30 Änderung bisherigen Rechts
 
-Der Anhang zur Vollzugsverordnung zur Verordnung über die Umweltverträglichkeitsprüfung[^10] wird wie folgt geändert:
+Der Anhang zur Vollzugsverordnung zur Verordnung über die Umweltverträglichkeitsprüfung[^13] wird wie folgt geändert:
 
-| Nr. Anlagetyp Massgebliches Verfahren | Zuständige Behörde |
+| Nr. Anlagetyp | Massgebliches Verfahren Zuständige Behörde |
 |---|---|
 | 1 Verkehr: |  |
 | 11 Strassenverkehr |  |
-| 11.2 Hauptstrassen (§ 5 StrV): Projektgenehmigungs- | Regierungsrat |
-| verfahren (§§ 14, 15 ff. StrV) | (§ 18 StrV) |
-| 11.3 Verbindungsstras- Projektgenehmigungs- | Gemeinde-/Bezirksrat |
-| sen (§ 6 StrV) verfahren (§§ 14, 15 ff. StrV) | (§ 21 StrV) |
+| 11.2 Hauptstrassen (§ 5 StrV): | Projektgenehmigungs-Regierungsrat verfahren (§ 18 StrV) (§§ 14, 15 ff. StrV) |
+
+- 11.3 Verbindungsstras- Projektgenehmigungs- Gemeinde-/Bezirksrat
+
+| sen (§ 6 StrV) | verfahren (§§ 14, 15 ff. StrV) | (§ 21 StrV) |
+|---|---|---|
 
 ###### § 31 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 2000 in Kraft.[^11]
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2000 in Kraft.[^14]
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
@@ -276,9 +292,9 @@ Der Anhang zur Vollzugsverordnung zur Verordnung über die Umweltverträglichkei
 
 | Anfangspunkt: Endpunkt: | Länge in m[^1]: |
 |---|---|
-| Bezirk Schwyz Hauptplatz Schwyz (Ver-Schmiedgasse Herrengasse bindungsstück der | 36 |
-| Hauptstrasse Nr. 8) Steinerstrasse Hauptstrasse Nr. 8 Hauptstrasse Nr. 371 (Schutt, | 8770 |
-| (Eglismatt, Schwyz) Goldau) Pragelstrasse Hauptstrasse Nr. 387 Einmündung Bisisthaler- | 224 |
+| Bezirk Schwyz Hauptplatz Schwyz Schmiedgasse Herrengasse (Verbindungsstück der | 36 |
+| Hauptstrasse Nr. 8) Steinerstrasse Hauptstrasse Nr. 8 Hauptstrasse Nr. 371 | 8770 |
+| (Eglismatt, Schwyz) (Schutt, Goldau) Pragelstrasse Hauptstrasse Nr. 387 Einmündung Bisisthaler- | 224 |
 | (Hinterthal) strasse (Stützli) Morschacherstrasse Axenstrasse (Wolfs-Katastergrenze Gemeinde- | 1661 |
 | sprung) strasse Morschach | 10 691 |
 
@@ -292,25 +308,31 @@ Der Anhang zur Vollzugsverordnung zur Verordnung über die Umweltverträglichkei
 | Bezirk Einsiedeln Bennauer-/Burgern-/ SOB-Übergang Bi- | Hauptstrasse Nr. 386.1 | 3651 |
 | Schnabelsbergstrasse berbrugg | (Einsiedeln) |  |
 | Langrüti-/Trachslauer-/ Dorfplatz Einsiedeln | Gemeindegrenze Alpthal | 4765 |
-| Alpthalerstrasse Bahnhofplatz/Eisenbahn-Hauptstrasse Nr. 386.1 | Grosser Herrgott | 666 |
+| Alpthalerstrasse Bahnhofplatz/Eisenbahn- Hauptstrasse Nr. 386.1 | Grosser Herrgott | 666 |
 | strasse (Bahnhof Einsiedeln) Birchlistrasse Grosser Herrgott | Verkehrsknoten Birchli | 996 |
 | Etzelstrasse Grosser Herrgott | Hühnermattdamm (exklusiv) | 1485 |
 | Alte Etzelstrasse Hauptstrasse Nr. 386 (Horgenberg) | Etzelstrasse 405 |  |
 | Staumauer-/Rabennest-Staumauer (exklusiv) | Hauptstrasse Nr. 386 (Hor- | 2774 |
 | strasse | genberg) |  |
-| Staumauer-/Sulzelstrasse Staumauer (exklusiv) | Viaduktstrasse (Willerzell) | 3369 |
-| Seestrasse Kirche Willerzell Hauptstrasse Nr. 386 (Stein- | bachviadukt) | 3332 |
-| Eggerstrasse Verkehrsknoten Langrüti Kirche Egg |  | 1574 |
-| Studenstrasse Hauptstrasse Nr. 386 (Höhbort) | Gemeindegrenze Unteriberg | 2094 25 111 |
 
-| Bezirk Küssnacht Bahnhof-/Haltikerstrasse | Hauptstrasse Nr. 2 Kantonsgrenze SZ/LU 3044 |
-|---|---|
-| Verbindung Vollanschluss | Verkehrskreisel Bahnhof- Einmündung Gsteigstrasse 83 |
-| Baer | strasse |
-| Eichlistrasse | Hauptstrasse Nr. 2 (Post) Dorfplatz Immensee 545 3672 |
+Staumauer-/Sulzelstrasse Staumauer (exklusiv) Viaduktstrasse (Willerzell) 3369
+
+| Seestrasse | Kirche Willerzell | Hauptstrasse Nr. 386 (Steinbachviadukt) | 3332 |
+|---|---|---|---|
+
+Eggerstrasse Verkehrsknoten Langrüti Kirche Egg 1574
+
+| Studenstrasse | Hauptstrasse Nr. 386 Gemeindegrenze Unteriberg (Höhbort) | 2094 25 111 |
+|---|---|---|
+| Bezirk Küssnacht Bahnhof-/Haltikerstrasse | Hauptstrasse Nr. 2 Kantonsgrenze SZ/LU | 3044 |
+| Verbindung Vollanschluss | Verkehrskreisel Bahnhof- Einmündung Gsteigstrasse | 83 |
+| Baer | strasse |  |
+| Eichlistrasse | Hauptstrasse Nr. 2 (Post) Dorfplatz Immensee | 545 3672 |
+
 | Gemeinde Schwyz Bienenheimstrasse | Hauptstrasse Nr. 2 Steinerstrasse 548 (Seewen) |
+|---|---|
 
-| Gemeinde Muotathal[^12] Bisisthalerstrasse Stützli | Gasthaus Schönenboden 6118 |
+| Gemeinde Muotathal[^15] Bisisthalerstrasse Stützli | Gasthaus Schönenboden 6118 |
 |---|---|
 
 | Gemeinde Steinen Rossbergstrasse Dorfplatz | Gemeindegrenze Sattel 2873 |
@@ -319,18 +341,12 @@ Der Anhang zur Vollzugsverordnung zur Verordnung über die Umweltverträglichkei
 | Gemeinde Sattel Steinerstrasse | Hauptstrasse Nr. 371 (Ecce Homo) | Gemeindegrenze Steinen | 202 |
 |---|---|---|---|
 
-| Gemeinde Unteriberg[^13] Studenstrasse Bezirksgrenze Einsiedeln | Sihlbrücke Studen (inklusive) | 85 |
-|---|---|---|
-| Waagtalstrasse Hauptstrasse Nr. 386 | Weglosen | 4449 4534 |
-
-| Gemeinde Morschach Morschacherstrasse Katastergrenze Bezirksstrasse | Post Morschach | 331 |
-|---|---|---|
-
-| Gemeinde Alpthal Alpthalerstrasse Bezirksgrenze Einsiedeln Brunni | 5725 |
+| Gemeinde Unteriberg[^16] Studenstrasse Bezirksgrenze Einsiedeln Sihlbrücke Studen (inklusive) | 85 |
 |---|---|
-
-| Gemeinde Illgau Illgauerstrasse | Hauptstrasse Nr. 387 | Schulhaus Illgau | 3426 |
-|---|---|---|---|
+| Waagtalstrasse Hauptstrasse Nr. 386 Weglosen | 4449 4534 |
+| Gemeinde Morschach Morschacherstrasse Katastergrenze Bezirks- Post Morschach strasse | 331 |
+| Gemeinde Alpthal Alpthalerstrasse Bezirksgrenze Einsiedeln Brunni | 5725 |
+| Gemeinde Illgau Illgauerstrasse Hauptstrasse Nr. 387 Schulhaus Illgau | 3426 |
 
 | Gemeinde Riemenstalden Riemenstaldenstrasse | Kantonsgrenze UR/SZ | Kirche Riemenstalden | 5147 |
 |---|---|---|---|
@@ -340,21 +356,23 @@ Der Anhang zur Vollzugsverordnung zur Verordnung über die Umweltverträglichkei
 
 | Gemeinde Wollerau Bächerstrasse Hauptstrasse Nr. 389 Hauptstrasse Nr. 3 (Bäch) 1430 Roosstrasse Hauptstrasse Nr. 389 A3-Zubringer 421 (Dorfplatz) Samstagernstrasse Hauptstrasse Nr. 389 Kantonsgrenze SZ/ZH 1756 (Fürti) Verenastrasse A3-Zubringer Roosstrasse 222 Wilenstrasse Hauptstrasse Nr. 389 Gemeindegrenze Freienbach 152 (Weingarten) 3981 |
 |---|
-| Gemeinde Freienbach Wilenstrasse Hauptstrasse Nr. 3 Gemeindegrenze Wollerau 2823 (Freienbach) |
+
+| Gemeinde Freienbach Wilenstrasse | Hauptstrasse Nr. 3 (Freienbach) | Gemeindegrenze Wollerau | 2823 |
+|---|---|---|---|
 
 | Gemeinde Feusisberg Brandstrasse | Hauptstrasse Nr. 8 (Verkehrskreisel Chrüzstrasse) | Kirche Feusisberg | 1735 |
 |---|---|---|---|
 
-Oberallmeindkorporation Schwyz[^14]
+Oberallmeindkorporation Schwyz[^17]
 
-Genossame Muotathal[^15]
+Genossame Muotathal[^18]
 
-Elektrizitätswerk des Bezirkes Schwyz[^16]
+Elektrizitätswerk des Bezirkes Schwyz[^19]
 
-Etzelwerk AG, Altendorf[^17]
+Etzelwerk AG, Altendorf[^20] Strassenkonsortium Studen-Ochsenboden
 
-| Strassenkonsortium Studen-Ochsenboden Studenstrasse | Sihlbrücke (exklusiv) | Dorfeingang Studen | 253 |
-|---|---|---|---|
+| Studenstrasse Sihlbrücke (exklusiv) Dorfeingang Studen | 253 |
+|---|---|
 
 | Schweizerische Südostbahn, Wädenswil SOB-Übergang Radschuh in Steinen (Rossbergstrasse) | 30 |
 |---|---|
@@ -363,7 +381,7 @@ Etzelwerk AG, Altendorf[^17]
 | SOB-Übergang in Wilen (Wilenstrasse) | 25 81 |
 | Total Länge | 90 847 |
 
-[^1]: GS 19-482 mit Änderungen vom 7. Januar 2002 (mit VV Aufgaben und Gliederung der Departemente, GS 20-196), vom 29. November 2005 (GS 21-43) und vom 24. Oktober 2006 (GS 21-90).
+[^1]: GS 19-482 mit Änderungen vom 7. Januar 2002 (mit VV Aufgaben und Gliederung der Departemente, GS 20-196), vom 29. November 2005 (GS 21-43), vom 24. Oktober 2006 (GS 21-90) und vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159a).
 [^2]: SRSZ 442.110.
 [^3]: SRSZ 400.100.
 [^4]: Fassung vom 7. Januar 2002.
@@ -371,12 +389,15 @@ Etzelwerk AG, Altendorf[^17]
 [^6]: SRSZ 470.100.
 [^7]: SR 742.01.
 [^8]: Bezugsadresse: Schweizer Licht Gesellschaft, Postgasse 17, 3008 Bern.
-[^9]: GS 15-110.
-[^10]: SRSZ 711.114.
-[^11]: Änderungen vom 7. Januar 2002 sind am 1. Januar 2002 (Abl 2002 54); vom 29. November 2005 am 29. November 2005 (Abl 2005 1971); vom 24. Oktober 2006 am 1. Januar 2007 (Abl 2006 1902) in Kraft getreten.
-[^12]: Fassung vom 29. November 2005.
-[^13]: Fassung vom 24. Oktober 2006.
-[^14]: Aufgehoben am 29. November 2005.
-[^15]: Aufgehoben am 29. November 2005.
-[^16]: Aufgehoben am 29. November 2005.
-[^17]: Aufgehoben am 24. Oktober 2006.
+[^9]: Neu eingefügt am 11. Dezember 2007.
+[^10]: Neu eingefügt am 11. Dezember 2007.
+[^11]: Neu eingefügt am 11. Dezember 2007.
+[^12]: GS 15-110.
+[^13]: SRSZ 711.114.
+[^14]: Änderungen vom 7. Januar 2002 sind am 1. Januar 2002 (Abl 2002 54); vom 29. November 2005 am 29. November 2005 (Abl 2005 1971); vom 24. Oktober 2006 am 1. Januar 2007 (Abl 2006 1902) und vom 11. Dezember 2007 am 1. Januar 2008 (Abl 2007 2402) in Kraft getreten.
+[^15]: Fassung vom 29. November 2005.
+[^16]: Fassung vom 24. Oktober 2006.
+[^17]: Aufgehoben am 29. November 2005.
+[^18]: Aufgehoben am 29. November 2005.
+[^19]: Aufgehoben am 29. November 2005.
+[^20]: Aufgehoben am 24. Oktober 2006.
