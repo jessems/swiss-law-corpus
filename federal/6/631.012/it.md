@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2007-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20071101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20071101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° novembre 2007)
+del 4 aprile 2007 (Stato 1° gennaio 2008)
 
 Il Dipartimento federale delle finanze,
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -94,14 +94,14 @@ Aliquote di dazio ridotte
 
 L’allegato 1 stabilisce le merci che possono essere trasportate nel territorio doganale
 alle aliquote di dazio ridotte, l’impiego previsto e le aliquote di dazio.
-Art. 4
+Art. 44
 
 Franchigia doganale
 
-Le merci secondo l’allegato all’ordinanza del 7 dicembre 19984 sull’importazione di
-cereali e di alimenti per animali sono ammesse in franchigia doganale se dalle analisi effettuate dalla Stazione federale di ricerche per la produzione animale e lattiera
-risulta un contenuto energetico inferiore allo 0,5 per cento del fabbisogno alimentare
-giornaliero di un animale.
+Le merci secondo l’allegato 4a cifra 2 all’ordinanza del 7 dicembre 19985 sulle
+importazioni agricole sono ammesse in franchigia doganale se dalle analisi effettuate
+dalla Stazione federale di ricerche per la produzione animale e lattiera risulta un
+contenuto energetico inferiore allo 0,5 per cento del fabbisogno alimentare giornaliero di un animale.
 Art. 5
 
 Domanda di riduzione delle aliquote di dazio per determinati
@@ -113,6 +113,7 @@ l’articolo 14 capoverso 1 LD deve essere inoltrata alla DGD.
 2 La domanda deve contenere i seguenti documenti e dati:
 
 4
+5
 
 2
 
@@ -143,7 +144,8 @@ f.
 valore franco confine della merce non tassata, per 100 chilogrammi massa
 netta;
 
-RS 916.112.211
+Nuovo testo giusta il n. I dell'O del DFF del 17 dic. 2007 (RU 2008 3).
+RS 916.01
 
 Ordinanza sulle agevolazioni doganali
 
@@ -277,22 +279,21 @@ Merci ammesse in franchigia doganale
 
 1 Sono ammesse in franchigia doganale le merci secondo:
 
-5
+a.6 l’allegato 4a cifra 2 all’ordinanza del 7 dicembre 19987 sulle importazioni
+agricole, se sono state tassate alle aliquote di dazio delle linee tariffali «per
+l’alimentazione di animali»;
+b.
+
 6
+7
+8
 
 4
 
-a.
+l’allegato 2 all’ordinanza del DFE del 7 dicembre 19988 concernente le agevolazioni doganali applicabili agli alimenti per animali e ai semi oleosi, se
 
-l’allegato all’ordinanza del 7 dicembre 19985 sull’importazione di cereali e
-di alimenti per animali, se sono state tassate alle aliquote di dazio delle linee
-tariffali «per l’alimentazione di animali»;
-
-b.
-
-l’allegato 2 all’ordinanza del DFE del 7 dicembre 19986 concernente le agevolazioni doganali applicabili agli alimenti per animali e ai semi oleosi, se
-
-RS 916.112.211
+Nuovo testo giusta il n. I dell'O del DFF del 17 dic. 2007 (RU 2008 3).
+RS 916.01
 RS 916.112.231
 
 Ordinanza sulle agevolazioni doganali
@@ -628,11 +629,11 @@ Diritto previgente: abrogazione
 Le seguenti ordinanze sono abrogate:
 1.
 
-Ordinanza del 20 settembre 19997 sulle agevolazioni doganali;
+Ordinanza del 20 settembre 19999 sulle agevolazioni doganali;
 
 2.
 
-Ordinanza del 20 maggio 19968 concernente la restituzione di dazi riscossi
+Ordinanza del 20 maggio 199610 concernente la restituzione di dazi riscossi
 sugli alimenti per animali di giardini zoologici, di laboratorio e altri.
 
 Art. 29
@@ -641,9 +642,9 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2007.
 
-7
+9
 
-8
+10
 
 [RU 1999 2474, 2001 129, 2004 81 453 1841 2351 2965 3381 4127 4349 4563 4969,
 2005 501 727 1247 1827 2125 2509 4237 4567 4729 4955 5731 5733, 2006 75 217 1073
@@ -657,11 +658,11 @@ La presente ordinanza entra in vigore il 1° maggio 2007.
 
 Ordinamento generale
 
-Allegato 19
+Allegato 111
 (art. 3)
 
 Agevolazioni doganali in base allo scopo d’impiego
-Voce di tariffa10 Designazione della merce
+Voce di tariffa12 Designazione della merce
 
 Impiego
 
@@ -701,9 +702,9 @@ Carni e frattaglie commestibili di
 
 0208.
 
-9
+11
 
-10
+12
 
 10
 
@@ -767,8 +768,8 @@ e il pollame domestico)
 Aggiornato dai n. I delle O del DFF del 29 mag. 2007 (RU 2007 2691), della DGD dei
 6 giu. 2007 (RU 2007 2883), 29 giu. 2007 (RU 2007 3413), 30 giu. 2007 (RU 2007
 3415), 24 lug. 2007 (RU 2007 3721), del 31 ago. 2007 (RU 2007 4311), del DFF del
-27 set. 2007 (RU 2007 4643), della DGG del 28 set. 2007 (RU 2007 4645) e del 31 ott.
-2007 (RU 2007 5257).
+27 set. 2007 (RU 2007 4643), della DGD del 28 set. 2007 (RU 2007 4645), del 31 ott.
+2007 (RU 2007 5257) e del DFF del 17 dic. 2007 (RU 2008 3).
 RS 632.10, All.
 
 631.012
@@ -1552,10 +1553,16 @@ Amidi
 
 1201.
 
+1205.
+
 1206.
 
 00 23
 00 24
+10 53
+10 54
+90 53
+90 54
 00 23
 00 24
 00 53
@@ -1566,6 +1573,8 @@ Amidi
 – fecola di manioca
 – altri amidi
 Fave di soia
+
+Semi di colza
 
 Semi di girasole
 
@@ -1595,14 +1604,6 @@ Grasso di maiale (incluso lo strutto)
 00 19
 00 28
 00 29
-1502.
-Grassi di animali della specie bovina,
-00 91 ovina o caprina, greggi o fusi, anche
-00 99 pressati
-1502.
-Grassi di animali della specie bovina,
-00 91 ovina o caprina, greggi o fusi, anche
-00 99 pressati
 
 Impiego
 
@@ -1619,21 +1620,10 @@ per l’estrazione di oli
 e la fabbricazione di
 prodotti della voce di
 tariffa 2103.9000
-per l’estrazione di oli
-e la fabbricazione di
+per l’estrazione di oli e
+la fabbricazione di
 prodotti della voce di
 tariffa 2103.9000
-per lettiera nelle stalle
-o per la fabbricazione
-di lettiera
-per la filatura,
-fabbricazione di carta,
-preparazione di materie
-esplosive, cotonecollodio, celluloide,
-acetato di cellulosa e
-viscosa
-per la fabbricazione di
-grassi commestibili
 
 Dazio di
 favore
@@ -1649,29 +1639,38 @@ peso lordo
 1.—
 —.10
 
+––.10
+
+per l’estrazione di oli
+e la fabbricazione di
+prodotti della voce di
+tariffa 2103.9000
+
 —.10
 
-3.—
-3.—
+per lettiera nelle stalle
+o per la fabbricazione
+di lettiera
+per la filatura,
+fabbricazione di carta,
+preparazione di materie
+esplosive, cotonecollodio, celluloide,
+acetato di cellulosa e
+viscosa
+per la fabbricazione di
+grassi commestibili
 
-20.—
+3.—
 
 come mezzo ausiliario
 nella fabbricazione del
 prosciutto
 per usi tecnici
 
+3.—
+
 20.—
-
-per la fabbricazione di
-grassi commestibili
-
-15.—
-
-per usi tecnici
-
-1.—
-
+20.—
 1.––
 
 17
@@ -1680,12 +1679,20 @@ per usi tecnici
 
 Voce di tariffa
 
-1503.
+1502.
 
 Ordinamento generale
 
 Designazione della merce
 
+Grassi di animali della specie bovina,
+00 91 ovina o caprina, greggi o fusi, anche
+00 99 pressati
+1502.
+Grassi di animali della specie bovina,
+00 91 ovina o caprina, greggi o fusi, anche
+00 99 pressati
+1503.
 Stearina solare, olio di strutto, oleostea00 91 rina, oleomargarina e olio di sevo, non
 00 99 emulsionati, non mescolati né altrimenti
 preparati
@@ -1717,6 +1724,15 @@ Olio di soia e sue frazioni, anche
 chimicamente
 
 Impiego
+
+per la fabbricazione di
+grassi commestibili
+
+15.—
+
+per usi tecnici
+
+1.—
 
 per usi tecnici
 
@@ -2500,7 +2516,7 @@ Merci nel traffico con la Comunità
 economica europea, con l’Associazione
 europea di libero scambio e con paesi
 che beneficiano di agevolazioni secondo
-l’ordinanza del 25 giugno 199511 sulle
+l’ordinanza del 25 giugno 199513 sulle
 aliquote di dazio per le merci nel traffico
 con gli Stati con cui esistono accordi di
 libero scambio: fr. 4.80.
@@ -2535,7 +2551,7 @@ Legumi da granella, sgranati, precotti o
 Peperoncini (capsicum annuum L.),
 99 11 in recipienti eccedenti 50 kg
 
-11
+13
 
 26
 
@@ -3504,31 +3520,53 @@ Calzature
 Sacchi filtranti (tasche) di fliselina di
 90 90 fibre di poliestere con strati intermedi
 di fibre di vetro
-7204.
-Autoveicoli, usati, di ferro o di acciaio
-49 00
-7217.
-Fili di ferro o di acciai non legati
-10 10
-7225.
-Lamiere dette «magnetiche«, di acciaio
-11 11/ al silicio, in lastre o in nastri, senza
-19 90 riguardo alla larghezza
-7226.
-11 11/
-19 90
-7601.
-Alluminio greggio
-20 00
-7605.
-Fili di alluminio
+7106.
+Argento, altro
+92 90
+7108.
+7110.
+7110.
+
+13 00
+11 00
 21 00
-8408.
+29 00
+
+Oro, semilavorato
+Platino, greggio o in polvere
+Palladio
+
+7113.
+
+Minuterie e oggetti di gioielleria e loro
+19 00 parti, di altri metalli preziosi
+
+7114.
+
+Oggetti di oreficeria e loro parti, di altri
+19 90 metalli preziosi
+
+7115.
+7204.
+7217.
+7225.
+7226.
 
 34
 
-Motori a pistone, con accensione per
-20 10 compressione (motori diesel)
+90 20
+49 00
+10 10
+
+Altri lavori di oro o di platino
+Autoveicoli, usati, di ferro o di acciaio
+Fili di ferro o di acciai non legati
+
+Lamiere dette «magnetiche«, di acciaio
+11 11/ al silicio, in lastre o in nastri, senza
+19 90 riguardo alla larghezza
+11 11/
+19 90
 
 Impiego
 
@@ -3561,6 +3599,27 @@ filtri
 
 48.—
 
+per la fusione e per il
+recupero dei metalli
+preziosi
+per la fusione e per il
+recupero dei metalli
+preziosi
+per la fusione e per il
+recupero dei metalli
+preziosi
+per la fusione e per il
+recupero dei metalli
+preziosi
+per la fusione e per il
+recupero dei metalli
+preziosi
+per la fusione e per il
+recupero dei metalli
+preziosi
+per la fusione e per il
+recupero dei metalli
+preziosi
 per la frantumazione
 (shredder)
 per la fabbricazione di
@@ -3569,7 +3628,33 @@ costruzione di parti
 elettriche di macchine
 ed apparecchi
 
+8.––
+
+27.—
+
+8.––
+8.––
+8.––
+8.––
+8.––
+8.––
 esenti
+––.10
+—.20
+
+631.012
+
+Ordinanza sulle agevolazioni doganali
+
+Voce di tariffa
+
+Designazione della merce
+
+Impiego
+
+7601.
+
+Alluminio greggio
 
 per la pressione, laminazione o trafilatura
 per la trafilatura e
@@ -3580,26 +3665,38 @@ carrelli a motore per
 l’agricoltura della voce
 di tariffa 8704
 
+7605.
+8408.
+
+20 00
+21 00
+
+Fili di alluminio
+
+Motori a pistone, con accensione per
+20 10 compressione (motori diesel)
+
+Dazio di
+favore
+Fr. / 100 kg
+peso lordo
+
 10.—
-
-27.—
-
-––.10
-—.20
-
 —.60
 21.––
 
+35
+
 631.012
 
-Ordinanza sulle agevolazioni doganali
+Ordinamento generale
 
 Allegato 2
 (art. 8 cpv. 1 e 17 cpv. 3)
 
 Testo della riserva d’impiego (art. 8 cpv. 1)
 La merce fornita è stata importata a un’aliquota di dazio ridotta. Essa può essere
-utilizzata solo per [12]. Un’eventuale modifica dello scopo d’impiego deve essere
+utilizzata solo per [14]. Un’eventuale modifica dello scopo d’impiego deve essere
 previamente notificata alla Direzione generale delle dogane e la differenza dei tributi
 d’entrata deve essere pagata a posteriori (art. 14 e 26 LD).
 
@@ -3614,14 +3711,8 @@ devono essere pagati a posteriori (art. 14 e 26 LD).
 Per animali da reddito nell’agricoltura s’intendono gli animali delle specie equina,
 bovina, ovina, caprina e suina nonché i conigli e il pollame domestico.
 
-12
-
-Inserire lo scopo d’impiego per il quale la merce è stata tassata.
-
-35
-
-631.012
+14
 
 36
 
-Ordinamento generale
+Inserire lo scopo d’impiego per il quale la merce è stata tassata.
