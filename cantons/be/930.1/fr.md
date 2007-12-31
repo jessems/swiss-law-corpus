@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "930.1"
 title: "Gesetz über Handel und Gewerbe"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/100031/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/100040/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19534"
 format: "pdf"
 ---
@@ -528,3 +528,5 @@ L’article 17 de la présente loi entre en vigueur trois ans après l’entrée
 modification [1. 1. 2010].
 2. Les modifications des articles 9 à 14b entrent en vigueur avec le contrat-type de travail pour le
 commerce de détail et la vente [1. 1. 2007].
+11.3.2007 L
+ROB 07–91 (II.); L sur la police (LPol); en vigueur dès le 1. 1. 2008
