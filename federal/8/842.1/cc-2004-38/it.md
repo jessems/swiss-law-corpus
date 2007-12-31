@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/38"
 title: "Ordinanza del 26 novembre 2003 concernente la promozione di alloggi a pigioni e prezzi moderati (Ordinanza sulla promozione dell'alloggio, OPrA)"
 short: "OPrA"
 lang: "it"
-version: "2004-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/38/20040201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-38-20040201-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/38/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-38-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e prezzi moderati
 842.1
 
 (Ordinanza sulla promozione dell’alloggio, OPrA)
-del 26 novembre 2003 (Stato 27 gennaio 2004)
+del 26 novembre 2003 (Stato 1° gennaio 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 46 capoverso 1 della legge federale del 21 marzo 20031 che
@@ -84,8 +84,7 @@ Art. 4
 
 Promozione nel caso di diritto di superficie
 
-In caso di diritto di superficie, l’aiuto federale è accordato soltanto se, a lungo
-termine, l’onere sostenuto non supera quello previsto in caso di acquisto del terreno.
+In caso di diritto di superficie, l’aiuto federale è accordato soltanto se, a lungo termine, l’onere sostenuto non supera quello previsto in caso di acquisto del terreno.
 
 Sezione 2: Alloggi in locazione a pigioni moderate
 Art. 5
@@ -205,8 +204,7 @@ di un immobile non deve superare il totale delle pigioni massime autorizzate.
 Condizioni d'abitazione
 
 3 La determinazione e il controllo delle pigioni si applicano a tutti gli alloggi e locali
-annessi dell’immobile. Sono eccettuati gli alloggi di tipo particolare e i locali
-commerciali o altri locali che non sono oggetto dell’aiuto federale.
+annessi dell’immobile. Sono eccettuati gli alloggi di tipo particolare e i locali commerciali o altri locali che non sono oggetto dell’aiuto federale.
 
 Art. 11
 
@@ -308,8 +306,7 @@ Limiti di sostanza
 
 1 La riduzione dell’interesse sul mutuo è accordata se l’alloggio è occupato da una o
 
-due persone maggiorenni, la cui sostanza totale, previa deduzione dei debiti
-comprovati, non supera 144 000 franchi.
+due persone maggiorenni, la cui sostanza totale, previa deduzione dei debiti comprovati, non supera 144 000 franchi.
 2 Per le economie domestiche con più di due persone maggiorenni, il limite di
 
 sostanza è aumentato di 40 000 franchi per persona supplementare.
@@ -467,8 +464,7 @@ il bisogno locale di appartamenti in locazione è coperto;
 
 b.
 
-i locatari stessi acquisiscono in proprietà gli alloggi o hanno disdetto il
-contratto di locazione; e
+i locatari stessi acquisiscono in proprietà gli alloggi o hanno disdetto il contratto di locazione; e
 
 c.
 
@@ -500,8 +496,7 @@ Art. 28
 
 Inizio della riduzione di interessi
 
-Il proprietario di un alloggio acquisito per uso proprio ha diritto alla riduzione
-dell’interesse a decorrere dal versamento del mutuo.
+Il proprietario di un alloggio acquisito per uso proprio ha diritto alla riduzione dell’interesse a decorrere dal versamento del mutuo.
 Art. 29
 
 Limiti di reddito e di sostanza
@@ -623,11 +618,6 @@ c.
 
 vieta il versamento di tantièmes;
 
-d.
-
-in caso di liquidazione della società, della cooperativa o della fondazione,
-assegna allo scopo menzionato nella lettera a la parte restante del patrimo-
-
 RS 281.1
 RS 641.10
 
@@ -637,8 +627,12 @@ RS 641.10
 
 Condizioni d'abitazione
 
-nio; il capitale della società, della cooperativa o della fondazione deve essere
+d.
+
+in caso di liquidazione della società, della cooperativa o della fondazione,
+assegna allo scopo menzionato nella lettera a la parte restante del patrimonio; il capitale della società, della cooperativa o della fondazione deve essere
 rimborsato al massimo a concorrenza del valore nominale.
+
 2 Gli statuti e le modifiche di statuti devono essere sottoposti al servizio competente
 
 per controllo.
@@ -660,16 +654,47 @@ tano un rapporto di attività annuale conformemente ai principi previsti negli a
 2 L’Ufficio federale può imporre altre esigenze per quanto concerne la presentazione
 
 dei conti.
-Art. 40
+Art. 4010
 
-Controlli
+Obbligo di revisione
 
-1 Le organizzazioni di utilità pubblica attive nella costruzione di abitazioni sono
+1 L’obbligo di revisione è disciplinato dal CO11.
+2 Le organizzazioni mantello e le centrali di emissione sono tenute a far eseguire in
 
-tenute a istituire un organo di controllo indipendente i cui requisiti professionali
-siano riconosciuti.
-2 Le organizzazioni mantello, gli istituti di fideiussione ipotecaria e le centrali di
-emissione sono inoltre tenuti a:
+ogni caso una revisione ordinaria ai sensi dell’articolo 727 CO.
+3 L’Ufficio federale esige una revisione limitata di organizzazioni di utilità pubblica
+
+attive nella costruzione di abitazioni, che nell’ambito dell’articolo 727a CO hanno
+rinunciato a una revisione. La revisione deve essere effettuata da una persona indipendente munita di un’omologazione dell’Autorità federale di sorveglianza dei
+revisori.
+4 Se un’organizzazione ai sensi del capoverso 3 dispone al massimo di 30 alloggi
+
+che beneficiano dell’aiuto federale, l’Ufficio federale può autorizzare un controllo
+sommario del conto annuale conformemente alle disposizioni dell’Ufficio stesso, se
+la persona esaminante dispone delle conoscenze necessarie.
+Art. 40a12
+
+Controllo
+
+1 Le organizzazioni mantello, gli istituti di fideiussione ipotecaria e le centrali di
+
+emissione sono tenuti a:
+9
+10
+11
+12
+
+10
+
+RS 220
+Nuovo testo giusto il n. I dell' O del 28 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 7125).
+RS 220
+Introdotto dal n. I dell' O del 28 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 7125).
+
+Ordinanza sulla promozione dell’alloggio
+
+842.1
 
 a.
 
@@ -688,43 +713,25 @@ rapporto di revisione;
 
 d.
 
-incaricare revisori che rispondono alle esigenze previste dall’ordinanza del
-15 giugno 199210 sui requisiti professionali dei revisori particolarmente
-qualificati;
-
-e.
-
 permettere all’Ufficio federale, in ogni momento, di esaminare in modo più
 approfondito le loro attività.
 
-3 Nell’ambito di mandati di prestazioni, l’Ufficio federale può segnatamente obbli-
+2 Nell’ambito di mandati di prestazioni, l’Ufficio federale può segnatamente obbli-
 
 gare le organizzazioni mantello, gli istituti di fideiussione ipotecaria e le centrali di
 emissione a osservare i piani contabili imposti.
-9
-10
-
-10
-
-RS 220
-RS 221.302
-
-Ordinanza sulla promozione dell’alloggio
-
 Art. 41
-
-842.1
 
 Fideiussione per le obbligazioni emesse dalle centrali di emissione
 
-La fideiussione al regresso dell’Ufficio federale è accordata sotto forma di fideiussione solidale conformemente all’articolo 496 CO11.
+La fideiussione al regresso dell’Ufficio federale è accordata sotto forma di fideiussione solidale conformemente all’articolo 496 CO13.
 Art. 42
 
 Fideiussione al regresso
 
 1 La fideiussione al regresso dell’Ufficio federale è accordata sotto forma di fideius-
 
-sione solidale conformemente all’articolo 496 CO12.
+sione solidale conformemente all’articolo 496 CO14.
 2 La fideiussione al regresso garantisce almeno il 70 per cento del diritto di regresso
 
 degli istituti di fideiussione ipotecaria nei confronti del debitore principale.
@@ -749,6 +756,19 @@ finanziari devono essere investiti tramite un istituto bancario e fruttare inter
 essere investiti in obbligazioni a debole rischio. Eccezionalmente, investimenti a
 breve termine garantiti da un pegno immobiliare sono permessi presso committenti
 della costruzione di utilità pubblica.
+
+13
+14
+
+RS 220
+RS 220
+
+11
+
+842.1
+
+Condizioni d'abitazione
+
 4 L’Ufficio
 
 federale e le organizzazioni mantello disciplinano nell’ambito di
@@ -757,7 +777,7 @@ delle organizzazioni mantello, nonché le modalità da rispettare per i mutui da
 
 5 Il fondo della Fondazione svizzera per la promozione della proprietà d’abitazioni è
 
-mantenuto conformemente alle disposizioni della legge federale del 4 ottobre 197413
+mantenuto conformemente alle disposizioni della legge federale del 4 ottobre 197415
 che promuove la costruzione di abitazioni e l’accesso alla loro proprietà (LCAP).
 Art. 44
 
@@ -766,26 +786,11 @@ Partecipazioni al capitale
 La partecipazione della Confederazione al capitale delle organizzazioni di utilità
 pubblica non deve, di massima, superare il 50 per cento del capitale della società,
 della cooperativa o della fondazione.
-
-11
-12
-13
-
-RS 220
-RS 220
-RS 843
-
-11
-
-842.1
 Art. 45
-
-Condizioni d'abitazione
 
 Fine straordinaria della promozione
 
-È posta anticipatamente fine alla collaborazione con organizzazioni di utilità
-pubblica:
+È posta anticipatamente fine alla collaborazione con organizzazioni di utilità pubblica:
 a.
 
 in caso di mancato rispetto del contratto;
@@ -820,6 +825,16 @@ Messa a disposizione e pubblicazione dei risultati della ricerca
 1 L’Ufficio federale provvede affinché i risultati della ricerca siano accessibili a tutti.
 2 Esso decide circa la pubblicazione dei risultati della ricerca.
 
+15
+
+12
+
+RS 843
+
+Ordinanza sulla promozione dell’alloggio
+
+842.1
+
 Sezione 6:Protezione dei dati
 Art. 49
 1 L’Ufficio può raccogliere presso i richiedenti e i beneficiari ed elaborare tutti i dati
@@ -846,16 +861,9 @@ l’occupazione degli alloggi.
 3 L’Ufficio federale prende tutte le misure tecniche e organizzative necessarie per
 
 proteggere contro gli abusi i dati raccolti.
-
-12
-
-Ordinanza sulla promozione dell’alloggio
-
-842.1
-
 4 Senza l’accordo scritto delle persone interessate, l’Ufficio federale può comunicare
-i dati personali a terzi (art. 50 cpv. 2 LPrA) soltanto se:
 
+i dati personali a terzi (art. 50 cpv. 2 LPrA) soltanto se:
 a.
 
 i destinatari si impegnano a renderli anonimi nella misura in cui lo scopo
@@ -897,7 +905,12 @@ Se è domandato l’aiuto federale per l’acquisto di alloggi, l’iscrizione a
 fondiario può essere effettuata soltanto quando l’ufficio competente lo ha accordato.
 Eccezionalmente, l’iscrizione può essere anticipata quando il servizio competente
 l’autorizza per scritto.
+13
+
+842.1
 Art. 51
+
+Condizioni d'abitazione
 
 Calcolo dei costi
 
@@ -918,13 +931,6 @@ Spese supplementari
 
 beneficiari dell’aiuto federale sono tenuti ad annunciare immediatamente al
 servizio competente le spese supplementari.
-
-13
-
-842.1
-
-Condizioni d'abitazione
-
 2 Le spese supplementari possono essere prese in considerazione soltanto se sono
 
 imputabili a modifiche autorizzate del progetto, a un rincaro comprovato o ad altre
@@ -963,10 +969,16 @@ versato il 70 per cento al massimo del mutuo assegnato, appena i lavori sono ter
 garantito il loro ammontare. Il 30 per cento restante è versato quando il conteggio è
 stato approvato. Il credito di costruzione deve in seguito essere immediatamente
 consolidato.
-4 Per
 
-la costruzione, l’acquisizione o il rinnovo di alloggi in proprietà per uso
-proprio, il mutuo è versato quando il conteggio è approvato.
+14
+
+Ordinanza sulla promozione dell’alloggio
+
+842.1
+
+4 Per la costruzione, l’acquisizione o il rinnovo di alloggi in proprietà per uso pro-
+
+prio, il mutuo è versato quando il conteggio è approvato.
 Art. 56
 
 Domanda di riduzione di interessi
@@ -981,13 +993,6 @@ di sostanza sono rispettate.
 
 locazione o dall’entrata in vigore del nuovo contratto di locazione in caso di rinnovo. Se la domanda è presentata più tardi, la riduzione è accordata a partire dal primo
 giorno del mese durante il quale la domanda è stata presentata.
-
-14
-
-Ordinanza sulla promozione dell’alloggio
-
-842.1
-
 4 I proprietari di abitazioni in proprietà per uso proprio devono presentare la doman-
 
 da prima dell’assegnazione dell’aiuto federale.
@@ -1021,7 +1026,14 @@ Art. 60
 1 Il Dipartimento emana disposizioni per quanto concerne le cooperative di costru-
 
 zione di alloggi che hanno beneficiato di mutui conformemente al decreto federale
-del 7 ottobre 194714 inteso a promuovere la costruzione di alloggi per il personale
+
+15
+
+842.1
+
+Condizioni d'abitazione
+
+del 7 ottobre 194716 inteso a promuovere la costruzione di alloggi per il personale
 della Confederazione. Disciplina segnatamente la determinazione e il controllo delle
 pigioni.
 2 Per mantenere la destinazione dei terreni oggetto dell’aiuto federale, il divieto di
@@ -1035,15 +1047,6 @@ risultante deve essere destinato alla Confederazione.
 
 razione (PUBLICA) la gestione dei mutui ipotecari accordati alle cooperative di
 costruzione di alloggi della Confederazione con fondi della cassa federale d’assicurazione (CFA), attualmente denominata PUBLICA.
-14
-
-[RS 10 964; RU 1958 113. FF 1994 III 884 n. I 1].
-
-15
-
-842.1
-
-Condizioni d'abitazione
 
 Sezione 9: Disposizioni finali
 Art. 61
@@ -1053,32 +1056,30 @@ Diritto previgente: abrogazione
 I seguenti atti legislativi sono abrogati:
 1.
 
-Ordinanza (1) del 22 febbraio 196615 concernente l’aiuto federale per
-promuovere la costruzione di abitazioni;
+Ordinanza (1) del 22 febbraio 196617 concernente l’aiuto federale per promuovere la costruzione di abitazioni;
 
 2.
 
-Ordinanza (2) del 22 febbraio 196616 concernente l’aiuto federale per
-promuovere la costruzione di abitazioni;
+Ordinanza (2) del 22 febbraio 196618 concernente l’aiuto federale per promuovere la costruzione di abitazioni;
 
 3.
 
-Ordinanza del 24 gennaio 199217 concernente i limiti di reddito e di sostanza
+Ordinanza del 24 gennaio 199219 concernente i limiti di reddito e di sostanza
 per abitazioni a pigioni ridotte;
 
 4.
 
-Ordinanza del 18 febbraio 197618 concernente i limiti del costo lordo per la
+Ordinanza del 18 febbraio 197620 concernente i limiti del costo lordo per la
 riduzione delle pigioni;
 
 5.
 
-Ordinanza del 20 novembre 199119 concernente la determinazione della
+Ordinanza del 20 novembre 199121 concernente la determinazione della
 pigione di abitazioni oggetto dell’aiuto federale;
 
 6.
 
-Ordinanza d’esecuzione III del 16 settembre 197020 della legge federale per
+Ordinanza d’esecuzione III del 16 settembre 197022 della legge federale per
 promuovere la costruzione di abitazioni (Aiuto per l’urbanizzazione).
 
 Art. 62
@@ -1086,16 +1087,17 @@ Art. 62
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° febbraio 2004.
-
-15
 16
 17
 18
 19
 20
+21
+22
 
 16
 
+[RS 10 964; RU 1958 113. FF 1994 III 884 n. I 1].
 [RU 1966 460, 1968 795, 1973 1118]
 [RU 1966 473, 1967 1285, 1970 895, 1972 2697, 1975 1929 1996, 1977 2273 n. I 11.2,
 1979 790]

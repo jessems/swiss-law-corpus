@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/38"
 title: "Ordonnance du 26 novembre 2003 encourageant le logement à loyer ou à prix modérés (Ordonnance sur le logement, OLOG)"
 short: "OLOG"
 lang: "fr"
-version: "2004-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/38/20040201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-38-20040201-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/38/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-38-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ encourageant le logement à loyer ou à prix modérés
 842.1
 
 (Ordonnance sur le logement, OLOG)
-du 26 novembre 2003 (Etat le 27 janvier 2004)
+du 26 novembre 2003 (Etat le 1er janvier 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 46, al. 1, de la loi du 21 mars 2003 sur le logement (LOG)1,
@@ -194,13 +194,16 @@ Art. 10
 Fixation des loyers
 
 1 L’office fixe le loyer maximum autorisé.
-2 Avec l’autorisation de l’office, le bailleur peut demander des suppléments ou ac-
+2 Avec
 
-corder des réductions selon les particularités des logements. Le montant total des
+l’autorisation de l’office, le bailleur peut demander des suppléments ou
+accorder des réductions selon les particularités des logements. Le montant total des
 loyers d’un immeuble ne doit pas dépasser le total des loyers maxima autorisés.
-3 La fixation et le contrôle des loyers s’appliquent à tous les logements et locaux an-
 
-nexes de l’immeuble. Sont exceptés les logements de type particulier et les ateliers ou autres locaux qui ne font pas l’objet de l’aide fédérale.
+3 La fixation et le contrôle des loyers s’appliquent à tous les logements et locaux
+annexes de l’immeuble. Sont exceptés les logements de type particulier et les
+ateliers ou autres locaux qui ne font pas l’objet de l’aide fédérale.
+
 3
 
 842.1
@@ -374,12 +377,15 @@ de fortune;
 
 c.
 
-si le nombre de pièces dépasse de plus de deux le nombre d’occupants du logement.
+si le nombre de pièces dépasse de plus de deux le nombre d’occupants du
+logement.
 
-2 Si la réduction d’intérêts prend fin, le propriétaire ou le titulaire du droit de su-
+2 Si la réduction d’intérêts prend fin, le propriétaire ou
 
-perficie doit payer des intérêts sur le prêt dès le début de l’année suivante. Il peut
+le titulaire du droit de
+superficie doit payer des intérêts sur le prêt dès le début de l’année suivante. Il peut
 adapter le loyer en conséquence.
+
 3 La réduction d’intérêts prend fin pour les logements qui restent vacants plus de
 
 trois mois, cas de rigueur exceptés.
@@ -481,9 +487,9 @@ Capital propre requis
 1 Le propriétaire ou le titulaire du droit de superficie doit financer au moins 10 %
 
 du coût de revient par des fonds propres.
-2 Pour les rénovations, 10 % de l’ensemble des frais de rénovation doivent, en rè-
+2 Pour les rénovations, 10 % de l’ensemble des frais de rénovation doivent, en
 
-gle générale, être financés par des fonds propres.
+règle générale, être financés par des fonds propres.
 Art. 28
 
 Début de la réduction d’intérêts
@@ -515,8 +521,9 @@ Art. 30
 Intérêts sur les prêts, contrôle du droit à bénéficier de l’aide fédérale,
 et fin de la réduction d’intérêts
 
-S’agissant des intérêts sur les prêts, du contrôle du droit à bénéficier de l’aide fédérale et de la fin de la réduction d’intérêts, les art. 14, 15, 20 et 21, al. 1, let. a et b,
-et 2 s’appliquent par analogie.
+S’agissant des intérêts sur les prêts, du contrôle du droit à bénéficier de l’aide
+fédérale et de la fin de la réduction d’intérêts, les art. 14, 15, 20 et 21, al. 1, let. a
+et b, et 2 s’appliquent par analogie.
 Art. 31
 
 Arrière-cautionnement
@@ -632,7 +639,8 @@ Art. 38
 Organisations faîtières
 
 Sont reconnues organisations faîtières d’utilité publique les organisations d’utilité
-publique qui sont actives au niveau supra régional et qui réunissent un nombre important de maîtres d’ouvrage d’utilité publique.
+publique qui sont actives au niveau supra régional et qui réunissent un nombre
+important de maîtres d’ouvrage d’utilité publique.
 
 7
 8
@@ -656,19 +664,33 @@ organisations d’utilité publique présentent un rapport d’activité annuel
 conformément aux principes prévus dans les art. 662 à 670 CO9.
 2 L’office peut leur imposer d’autres exigences quant à la présentation des comptes.
 
-Art. 40
+Art. 4010
+
+Obligation de révision
+
+1 L’obligation de révision est régie par le CO11.
+2 Les organisations faîtières et les centrales d’émission doivent dans tous les cas
+
+faire procéder à un contrôle ordinaire au sens de l’art. 727 CO.
+3 L’office exige un contrôle restreint de la part des organisations d’utilité publique
+
+qui ont décidé de ne pas se soumettre à une révision en application de
+l’art. 727a CO. Le contrôle doit être fait par une personne indépendante agréée par
+l’Autorité fédérale de surveillance en matière de révision.
+4 Pour les organisations visées à l’al. 3 qui disposent d’un parc maximal de 30 appar-
+
+tements bénéficiant de l’aide fédérale, l’office peut autoriser un contrôle des comptes annuels selon ses directives, pour autant que la personne chargée du contrôle
+possède les capacités requises.
+Art. 40a12
 
 Contrôles
 
-1 Les organisations d’utilité publique sont tenues de recourir à un organe de contrôle
-
-indépendant dont les qualifications professionnelles sont reconnues.
-2 Les organisations faîtières, les établissements de cautionnement hypothécaire et les
+1 Les organisations faîtières, les établissements de cautionnement hypothécaire et les
 
 centrales d’émission sont tenus:
 a.
 
-de soumettre à l’office, pour approbation, les règlements qui règlent les
+de soumettre à l’office, pour approbation, les règlements qui régissent les
 questions relatives à l’exécution de la LOG;
 
 b.
@@ -684,33 +706,12 @@ révision;
 
 d.
 
-de mandater des réviseurs qui répondent aux exigences conformément à
-l’ordonnance du 15 juin 1992 sur les qualifications professionnelles des
-réviseurs particulièrement qualifiés10; et
-
-e.
-
 de permettre à l’office, à tout moment, d’examiner leurs activités de façon
 plus approfondie.
 
-3 L’office peut en particulier obliger les organisations faîtières, les établissements de
+2 L’office peut en particulier obliger les organisations faîtières, les établissements de
 
-cautionnement hypothécaire et les centrales d’émission dans le cadre d’un mandat
-de prestations à observer des plans comptables déterminés.
-Art. 41
-
-Cautionnement des emprunts par obligations émis par les centrales
-d’émission
-
-Le cautionnement de l’office est accordé sous la forme du cautionnement solidaire,
-conformément à l’art. 496 CO11.
-Art. 42
-
-Arrière-cautionnement
-
-1 L’arrière-cautionnement de l’office est accordé sous la forme du cautionnement
-
-solidaire, conformément à l’art. 496 CO12.
+cautionnement hypothécaire et les centrales d’émission, par des mandats de prestations, à observer des plans comptables déterminés.
 
 9
 10
@@ -720,14 +721,30 @@ solidaire, conformément à l’art. 496 CO12.
 10
 
 RS 220
-RS 221.302
+Nouvelle teneur selon le ch. I de l’O du 28 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 7125).
 RS 220
-RS 220
+Introduit par le ch. I de l’O du 28 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 7125).
 
 Ordonnance sur le logement
 
+Art. 41
+
 842.1
 
+Cautionnement des emprunts par obligations émis par les centrales
+d’émission
+
+Le cautionnement de l’office est accordé sous la forme du cautionnement solidaire,
+conformément à l’art. 496 CO13.
+Art. 42
+
+Arrière-cautionnement
+
+1 L’arrière-cautionnement de l’office est accordé sous la forme du cautionnement
+
+solidaire, conformément à l’art. 496 CO14.
 2 L’arrière-cautionnement permet de couvrir au moins 70 % du droit de recours des
 
 établissements de cautionnement hypothécaire à l’encontre du débiteur principal.
@@ -754,7 +771,7 @@ ainsi que les modalités à respecter pour les prêts accordés sont réglés da
 de contrats de droit public conclus entre l’office et les organisations faîtières.
 5 Le fonds de la Fondation suisse pour la promotion de l’accession à la propriété
 du logement sera maintenu conformément aux dispositions de la loi fédérale du
-4 octobre 1974 encourageant la construction et l’accession à la propriété de logements (LCAP)13.
+4 octobre 1974 encourageant la construction et l’accession à la propriété de logements (LCAP)15.
 
 Art. 44
 
@@ -762,14 +779,26 @@ Participations au capital
 
 La participation de la Confédération au capital des organisations d’utilité publique
 ne doit pas, en règle générale, dépasser 50 % du capital de la société, de la coopérative ou de la fondation.
+
+13
+14
+15
+
+RS 220
+RS 220
+RS 843
+
+11
+
+842.1
+
+Habitat
+
 Art. 45
 
 Suspension extraordinaire de l’encouragement
 
 La coopération avec les organisations d’utilité publique peut être suspendue prématurément:
-
-13
-
 a.
 
 pour non-respect du contrat;
@@ -781,14 +810,6 @@ pour infraction aux prescriptions sur la présentation des comptes;
 c.
 
 pour infraction aux prescriptions des statuts.
-
-RS 843
-
-11
-
-842.1
-
-Habitat
 
 Section 5
 
@@ -832,6 +853,8 @@ les données qu’il lui faut pour vérifier s’ils ont droit à l’aide féd�
 recherche.
 2 Il peut notamment recueillir et traiter des données concernant:
 
+12
+
 a.
 
 le revenu et la fortune;
@@ -844,7 +867,11 @@ c.
 
 les prestations d’aide sociale;
 
+Ordonnance sur le logement
+
 d.
+
+842.1
 
 l’occupation du logement.
 
@@ -854,9 +881,6 @@ saires pour protéger les données recueillies contre tout abus.
 4 Sans l’accord écrit des personnes concernées (art. 50, al. 2, LOG), l’office ne
 
 peut communiquer des données personnelles à des tiers que:
-
-12
-
 a.
 
 si les destinataires s’engagent à les rendre anonymes pour autant que le but
@@ -866,10 +890,6 @@ b.
 
 si les destinataires s’engagent à ne pas communiquer ces données à des tiers
 et à les renvoyer à l’office ou à les détruire après les avoir utilisées;
-
-Ordonnance sur le logement
-
-842.1
 
 c.
 
@@ -891,9 +911,9 @@ moyen d’une procédure d’appel.
 6 L’office ne doit transmettre les données personnelles particulièrement sensibles à
 
 des tiers qu’avec l’accord des personnes concernées.
-7 Les données personnelles recueillies seront détruites au plus tard lorsque l’aide fé-
+7 Les données personnelles recueillies seront détruites au plus tard lorsque l’aide
 
-dérale aura pris fin, sous réserve d’une obligation légale d’archivage.
+fédérale aura pris fin, sous réserve d’une obligation légale d’archivage.
 
 Section 7
 
@@ -917,7 +937,13 @@ Changement dans les projets et les travaux déjà effectués
 
 Les bénéficiaires de l’aide fédérale ne doivent entreprendre aucun changement
 important ou occasionnant des frais supplémentaires dans les projets et les constructions terminées sans l’autorisation du service compétent.
+
+13
+
+842.1
 Art. 53
+
+Habitat
 
 Frais supplémentaires
 
@@ -928,13 +954,7 @@ supplémentaires au service compétent.
 
 à des changements de projet autorisés, à un renchérissement prouvé ou à d’autres
 causes sur lesquelles on ne peut agir.
-
-13
-
-842.1
 Art. 54
-
-Habitat
 
 Décompte
 
@@ -980,6 +1000,13 @@ l’autorité fiscale qui établira que les prescriptions en matière de revenu 
 du bail ou l’entrée en vigueur du nouveau bail en cas de rénovation. Si la
 demande est déposée plus tard, la réduction est accordée à partir du premier jour
 du mois où la demande a été déposée.
+
+14
+
+Ordonnance sur le logement
+
+842.1
+
 4 Les propriétaires du logement qu’ils habitent doivent déposer la demande avant la
 promesse de l’aide fédérale.
 
@@ -990,14 +1017,7 @@ Information du locataire
 Le bailleur est tenu d’informer le locataire sur l’octroi de l’aide fédérale, sur le
 montant de la réduction du loyer, sur l’application de la LOG et sur les conditions
 qui y sont liées.
-
-14
-
-Ordonnance sur le logement
-
 Art. 58
-
-842.1
 
 Loyers provisoires
 
@@ -1021,11 +1041,12 @@ Art. 60
 
 logements qui ont bénéficié de prêts conformément à l’arrêté fédéral du 7 octobre
 1947 tendant à encourager la construction de logements pour le personnel de la
-Confédération14. Il règle notamment la fixation et le contrôle des loyers.
+Confédération16. Il règle notamment la fixation et le contrôle des loyers.
 2 Afin de garantir le maintien de l’affectation pour les terrains faisant l’objet de
 
 l’aide fédérale, l’interdiction du changement d’affectation et la restriction du droit
-d’aliénation seront mentionnées au registre foncier comme restrictions de droit public à la propriété.
+d’aliénation seront mentionnées au registre foncier comme restrictions de droit
+public à la propriété.
 3 En cas de liquidation de la coopérative de construction de logements ou de vente
 
 d’un immeuble faisant l’objet de l’aide fédérale, le produit de la liquidation devra
@@ -1035,7 +1056,7 @@ d’un immeuble faisant l’objet de l’aide fédérale, le produit de la liqui
 ration (PUBLICA) la gestion des prêts hypothécaires accordés aux coopératives de
 construction de logements de la Confédération à partir des fonds de la Caisse fédérale d’assurance (CFA), aujourd’hui PUBLICA.
 
-14
+16
 
 [RS 10 936; RO 1958 93. FF 1994 III 884 ch. I 1].
 
@@ -1056,30 +1077,31 @@ Abrogation du droit en vigueur
 Sont abrogées:
 1.
 
-l’ordonnance (1) du 22 février 1966 concernant l’aide fédérale visant à encourager la construction de logements15;
+l’ordonnance (1) du 22 février 1966 concernant l’aide fédérale visant à
+encourager la construction de logements17;
 
 2.
 
 l’ordonnance (2) du 22 février 1966 concernant l’aide fédérale destinée à
-encourager la construction de logements16;
+encourager la construction de logements18;
 
 3.
 
-l’ordonnance du 24 janvier 1992 concernant les limites de revenu et de fortune autorisées pour l’abaissement des loyers17.
+l’ordonnance du 24 janvier 1992 concernant les limites de revenu et de fortune autorisées pour l’abaissement des loyers19.
 
 4.
 
 l’ordonnance du 18 février 1976 concernant les limites du coût de revient
-autorisées pour l’abaissement des loyers18;
+autorisées pour l’abaissement des loyers20;
 
 5.
 
 l’ordonnance du 20 novembre 1991 concernant la fixation des loyers de
-logements objets de l’aide fédérale19;
+logements objets de l’aide fédérale21;
 
 6.
 
-l’ordonnance d’exécution III du 16 septembre 1970 de la loi fédérale concernant l’encouragement à la construction de logements (aide pour l’équipement)20;
+l’ordonnance d’exécution III du 16 septembre 1970 de la loi fédérale concernant l’encouragement à la construction de logements (aide pour l’équipement)22;
 
 Art. 62
 
@@ -1087,12 +1109,12 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er février 2004.
 
-15
-16
 17
 18
 19
 20
+21
+22
 
 16
 
