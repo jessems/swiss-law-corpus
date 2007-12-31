@@ -3,386 +3,223 @@ jurisdiction: "OW"
 number: "772.1"
 title: "Gesetz über die Förderung des öffentlichen Verkehrs"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/67882/de"
+version: "2008-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/772.1/versions/209/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13232"
-format: "pdf"
+format: "lexwork"
 ---
 
 772.1
-Gesetz
-über die Förderung des öffentlichen Verkehrs
-vom 28. November 20021
+
+Gesetz<br>über die Förderung des öffentlichen Verkehrs
+
+vom 28.11.2002 (Stand 01.01.2008)
 
 Der Kantonsrat des Kantons Obwalden,
-in Ausführung des Eisenbahngesetzes (EBG) vom 20. Dezember 19572,
-gestützt auf Artikel 35 Absatz 3 der Kantonsverfassung vom 19. Mai 19683,
+
+in Ausführung des Eisenbahngesetzes (EBG) vom 20. Dezember 1957[^1],
+
+gestützt auf Artikel 35 Absatz 3 der Kantonsverfassung vom 19. Mai 1968[^2],
+
 beschliesst:
 
-I. Allgemeine Bestimmungen
-Art. 1
+# 1. Allgemeine Bestimmungen
 
-Geltungsbereich
+###### Art. 1 Geltungsbereich
 
-Dieses Gesetz regelt die Förderung des öffentlichen Verkehrs durch den
-Kanton und die Einwohnergemeinden.
-Art. 2
+<sup>1</sup> Dieses Gesetz regelt die Förderung des öffentlichen Verkehrs durch den Kanton und die Einwohnergemeinden.
 
-Zweck und Ziele
+###### Art. 2 Zweck und Ziele
 
-1
+<sup>1</sup> Das Gesetz bezweckt die Förderung des öffentlichen Verkehrs im Rahmen einer Gesamtverkehrspolitik, die den Kriterien der Nachhaltigkeit entspricht und auf die Ziele der Raumplanung abgestimmt ist.
 
-Das Gesetz bezweckt die Förderung des öffentlichen Verkehrs im Rahmen
-einer Gesamtverkehrspolitik, die den Kriterien der Nachhaltigkeit entspricht
-und auf die Ziele der Raumplanung abgestimmt ist.
+<sup>2</sup> Die Förderung verfolgt namentlich folgende Zielsetzungen:
 
-2
+- a. den Anschluss des Kantonsgebietes an das nationale Netz des öffentlichen Verkehrs zu gewährleisten;
+- b. alle Ortschaften gemäss Art. 5 Abs. 3 bis 5 der Abgeltungsverordnung (ADFV)[^3] an das Netz des öffentlichen Verkehrs anzuschliessen und die Grundversorgung für diese Ortschaften bereitzustellen;
+- c. Anreize zur vermehrten Benützung der öffentlichen Verkehrsmittel zu schaffen;
+- d. den Anteil des öffentlichen Verkehrs am Gesamtverkehr in jenen Bereichen zu erhöhen, in denen die eingesetzten Mittel eine möglichst grosse Entlastung der Strassenkapazitäten und der Umweltbelastungen bewirken;
+- e. die Transportketten attraktiver zu gestalten und zu optimieren.
 
-Die Förderung verfolgt namentlich folgende Zielsetzungen:
-a. den Anschluss des Kantonsgebietes an das nationale Netz des
-öffentlichen Verkehrs zu gewährleisten;
-b. alle Ortschaften gemäss Art. 5 Abs. 3 bis 5 der Abgeltungsverordnung
-(ADFV)4 an das Netz des öffentlichen Verkehrs anzuschliessen und die
-Grundversorgung für diese Ortschaften bereitzustellen;
-c. Anreize zur vermehrten Benützung der öffentlichen Verkehrsmittel zu
-schaffen;
-d. den Anteil des öffentlichen Verkehrs am Gesamtverkehr in jenen
-Bereichen zu erhöhen, in denen die eingesetzten Mittel eine möglichst
-grosse Entlastung der Strassenkapazitäten und der Umweltbelastungen
-bewirken;
-e. die Transportketten attraktiver zu gestalten und zu optimieren.
-Art. 3
+###### Art. 3 Förderungsmassnahmen
 
-Förderungsmassnahmen
+<sup>1</sup> Die Massnahmen zur Förderung des öffentlichen Verkehrs sind:
 
-Die Massnahmen zur Förderung des öffentlichen Verkehrs sind:
-a. Investitionsbeiträge mit Bundeshilfe für Massnahmen gemäss Art. 56, 57
-und 95 Abs. 1 und 2 EBG5,
-b. Investitionsbeiträge ohne Bundeshilfe,
-c. Abgeltungen mit Bundeshilfe für ungedeckte Kosten des Verkehrsangebotes im Regionalverkehr gemäss Art. 49 Abs. 1 und Art. 53 EBG6,
-d. Beiträge an die Aufhebung oder Sicherung von Niveauübergängen,
-e. Beteiligungen an Tarif- und Verkehrsverbunden und Beiträge an
-dieselben,
-f. weitere Förderungsmassnahmen, insbesondere beim Ausflugs- und Ortsverkehr,
-g. Beteiligungen an Transportunternehmungen des öffentlichen Verkehrs.
+- a. Investitionsbeiträge mit Bundeshilfe für Massnahmen gemäss Art. 56, 57 und 95 Abs. 1 und 2 EBG[^4];
+- b. Investitionsbeiträge ohne Bundeshilfe;
+- c. Abgeltungen mit Bundeshilfe für ungedeckte Kosten des Verkehrsangebotes im Regionalverkehr gemäss Art. 49 Abs. 1 und Art. 53 EBG[^5];
+- d. Beiträge an die Aufhebung oder Sicherung von Niveauübergängen;
+- e. Beteiligungen an Tarif- und Verkehrsverbunden und Beiträge an dieselben;
+- f. weitere Förderungsmassnahmen, insbesondere beim Ausflugs- und Ortsverkehr;
+- g. Beteiligungen an Transportunternehmungen des öffentlichen Verkehrs.
 
-G über die Förderung des öffentlichen Verkehrs
+# 2. Investitionsbeiträge
 
-772.1
+###### Art. 4 Investitionsbeiträge mit Bundeshilfe
 
-II. Investitionsbeiträge
-Art. 4
+<sup>1</sup> Der Kanton kann einer Transportunternehmung Investitionsbeiträge für Massnahmen gemäss Art. 56 (technische Verbesserungen), Art. 57 (Umstellung des Betriebes) und Art. 95 Abs. 1 und 2 EBG[^6] sowie Art. 23 des Behindertengleichstellungsgesetzes[^7] leisten. \*
 
-Investitionsbeiträge mit Bundeshilfe
+<sup>2</sup> Die Investitionsbeiträge werden als Kantonsbeiträge, Darlehen oder Kapitalbeteiligungen geleistet. Sie können mit Bedingungen und Auflagen verknüpft werden.
 
-1
+<sup>3</sup> Bringt die Investition der Transportunternehmung einer Einwohnergemeinde einen Nutzen, so hat sie dem Kanton 15 Prozent seiner Leistungen gemäss Absatz 1 zu vergüten.
 
-Der Kanton kann einer Transportunternehmung Investitionsbeiträge für
-Massnahmen gemäss Art. 56 (technische Verbesserungen), Art. 57 (Umstellung des Betriebes) und Art. 95 Abs. 1 und 2 EBG7 leisten.
+<sup>4</sup> Bringt die Investition der Transportunternehmung mehreren Einwohnergemeinden oder der gesamten Linie einen Nutzen, so richtet sich die Höhe der von den Einwohnergemeinden dem Kanton zu vergütenden Leistung von 15 Prozent nach Art. 6 dieses Gesetzes.
 
-2
+###### Art. 5 Investitionsbeiträge ohne Bundeshilfe
 
-Die Investitionsbeiträge werden als Kantonsbeiträge, Darlehen oder
-Kapitalbeteiligungen geleistet. Sie können mit Bedingungen und Auflagen
-verknüpft werden.
+<sup>1</sup> Der Kanton und die Einwohnergemeinden können einer Transportunternehmung auch ohne Bundeshilfe Investitionsbeiträge leisten, wenn die vorgesehene Investition der Transportunternehmung für den Kanton oder die Region von erheblicher Bedeutung ist.
 
-3
+<sup>2</sup> Im Übrigen gelten die Bestimmungen von Art. 4 dieses Gesetzes sachgemäss.
 
-Bringt die Investition der Transportunternehmung einer Einwohnergemeinde einen Nutzen, so hat sie dem Kanton 15 Prozent seiner Leistungen
-gemäss Absatz 1 zu vergüten.
+###### Art. 6 Beteiligung mehrerer Einwohnergemeinden
 
-4
+<sup>1</sup> Wenn die Investition mehreren Einwohnergemeinden einen Nutzen bringt, so wird die dem Kanton zu vergütende Leistung von ihnen nach folgendem Schlüssel getragen:
 
-Bringt die Investition der Transportunternehmung mehreren Einwohnergemeinden oder der gesamten Linie einen Nutzen, so richtet sich die Höhe
-der von den Einwohnergemeinden dem Kanton zu vergütenden Leistung
-von 15 Prozent nach Art. 6 dieses Gesetzes.
-Art. 5
+- a. 75 Prozent auf Grund der Wohnbevölkerung gemäss dem Stand der Einwohnerkontrolle am 31. Dezember des Jahres vor dem Beitragsbeschluss;
+- b. 25 Prozent auf Grund der Haltestellenabfahrten auf dem Gemeindegebiet im Umfang der zukünftigen Angebotsvorstellungen; die beiden Haltestellen der Brünigbahn auf dem Gebiet der Einwohnergemeinde Lungern werden bei der Berechnung der Haltestellenabfahrten als eine Haltestelle gewertet.
 
-Investitionsbeiträge ohne Bundeshilfe
+<sup>2</sup> Die mittelbar nutzniessende Einwohnergemeinde Kerns beteiligt sich an jenem Investitionsbeitrag an die Brünigbahn, der auf Grund der Wohnbevölkerung nach Absatz 1 Buchstabe a zu leisten ist.
 
-1
+###### Art. 7 Beteiligung mehrerer Kantone
 
-Der Kanton und die Einwohnergemeinden können einer Transportunternehmung auch ohne Bundeshilfe Investitionsbeiträge leisten, wenn die
-vorgesehene Investition der Transportunternehmung für den Kanton oder
-die Region von erheblicher Bedeutung ist.
+<sup>1</sup> Bedient eine Transportunternehmung nicht nur das Gebiet des Kantons Obwalden, so erbringen der Kanton und die von der Linie unmittelbar oder mittelbar bedienten Einwohnergemeinden ihre Leistungen unter der Voraussetzung, dass sich die andern von der Transportunternehmung bedienten Kantone anteilmässig beteiligen.
 
-2
+<sup>2</sup> Über die Notwendigkeit solcher Verkehrsverbindungen entscheidet der Regierungsrat nach Anhörung der von der Linie unmittelbar oder mittelbar bedienten Einwohnergemeinden.
 
-Im Übrigen gelten die Bestimmungen von Art. 4 dieses Gesetzes
-sachgemäss.
-Art. 6
+###### Art. 8 Zuständigkeit
 
-Beteiligung mehrerer Einwohnergemeinden
+<sup>1</sup> Die Investitionsbeiträge des Kantons werden im Rahmen der Ausgabenbefugnis von der nach der Kantonsverfassung zuständigen Behörde festgelegt.
 
-1
+<sup>2</sup> Die beteiligten Gemeinden werden vor dem Entscheid des Kantons angehört.
 
-Wenn die Investition mehreren Einwohnergemeinden einen Nutzen bringt,
-so wird die dem Kanton zu vergütende Leistung von ihnen nach folgendem
-Schlüssel getragen:
-a. 75 Prozent auf Grund der Wohnbevölkerung gemäss dem Stand der
-Einwohnerkontrolle am 31. Dezember des Jahres vor dem Beitragsbeschluss;
-b. 25 Prozent auf Grund der Haltestellenabfahrten auf dem Gemeindegebiet im Umfang der zukünftigen Angebotsvorstellungen; die beiden
-Haltestellen der Brünigbahn auf dem Gebiet der Einwohnergemeinde
-Lungern werden bei der Berechnung der Haltestellenabfahrten als eine
-Haltestelle gewertet.
+# 3. Abgeltungen und Festlegung des Verkehrsangebots
 
-2
+###### Art. 9 Abgeltungen
 
-Die mittelbar nutzniessende Einwohnergemeinde Kerns beteiligt sich an
-jenem Investitionsbeitrag an die Brünigbahn, der auf Grund der Wohnbevölkerung nach Absatz 1 Buchstabe a zu leisten ist.
-Art. 7
+<sup>1</sup> Der Kanton gilt den Transportunternehmungen den laut Planrechnung ungedeckten Kostenanteil des bestellten Verkehrsangebotes im Regionalverkehr gemäss Art. 49 Abs. 1 und Art. 53 EBG[^8] ab.
 
-Beteiligung mehrerer Kantone
+<sup>2</sup> Die von der Linie einer Transportunternehmung unmittelbar bediente Einwohnergemeinde hat dem Kanton 10 Prozent seiner Leistungen gemäss Absatz 1 zu vergüten. \*
 
-1
+<sup>3</sup> Werden mehrere Einwohnergemeinden von der Linie einer Transportunternehmung unmittelbar bedient, so wird die dem Kanton zu vergütende Leistung von 10 Prozent von ihnen nach folgendem Schlüssel getragen: \*
 
-Bedient eine Transportunternehmung nicht nur das Gebiet des Kantons
-Obwalden, so erbringen der Kanton und die von der Linie unmittelbar oder
-mittelbar bedienten Einwohnergemeinden ihre Leistungen unter der
-Voraussetzung, dass sich die andern von der Transportunternehmung
-bedienten Kantone anteilmässig beteiligen.
+- a. 75 Prozent auf Grund der Wohnbevölkerung gemäss dem Stand der Einwohnerkontrolle am 31. Dezember des zweiten Jahres vor der Beitragsperiode;
+- b. 25 Prozent auf Grund der Haltestellenabfahrten auf dem Gemeindegebiet während der Beitragsperiode; die beiden Haltestellen der Brünigbahn auf dem Gebiet der Einwohnergemeinde Lungern werden bei der Berechnung der Haltestellenabfahrten als eine Haltestelle gewertet.
 
-2
+<sup>4</sup> Die mittelbar bediente Einwohnergemeinde Kerns beteiligt sich an jenem Abgeltungsbeitrag an die Brünigbahn, der auf Grund der Wohnbevölkerung nach Absatz 3 Buchstabe a zu leisten ist.
 
-Über die Notwendigkeit solcher Verkehrsverbindungen entscheidet der
-Regierungsrat nach Anhörung der von der Linie unmittelbar oder mittelbar
-bedienten Einwohnergemeinden.
+###### Art. 10 Kriterien für das Verkehrsangebot
 
-G über die Förderung des öffentlichen Verkehrs
+<sup>1</sup> Der Kanton sorgt für die Grundversorgung der einzelnen Ortschaften in den Einwohnergemeinden.
 
-Art. 8
+<sup>2</sup> Bei der Festlegung des Verkehrsangebots berücksichtigt er die folgenden Kriterien:
 
-772.1
+- a. die Funktion der Linie;
+- b. das Erschliessungspotenzial;
+- c. die Siedlungsstruktur;
+- d. die tatsächliche Benutzung der Linie;
+- e. die Wirtschaftlichkeit;
+- f. die Wirkung auf die Umweltbelastungen.
 
-Zuständigkeit
+###### Art. 11 Zuständigkeit und Verfahren
 
-1
+<sup>1</sup> Der Regierungsrat:
 
-Die Investitionsbeiträge des Kantons werden im Rahmen der Ausgabenbefugnis von der nach der Kantonsverfassung zuständigen Behörde
-festgelegt.
+- a. legt das Verkehrsangebot fest;
+- b. beschliesst den Anteil des Kantons an den Abgeltungen gemäss der Verordnung über die Anteile der Kantone an die Abgeltungen und Finanzhilfen im Regionalverkehr (KAV)[^9];
+- c. schliesst mit den beteiligten Transportunternehmungen für jedes Fahrplanjahr Angebotsvereinbarungen über das festgelegte Verkehrsangebot und die Abgeltungen ab.
 
-2
+<sup>2</sup> Im Rahmen des Bestellverfahrens bei den Transportunternehmungen sind die Einwohnergemeinden anzuhören.
 
-Die beteiligten Gemeinden werden vor dem Entscheid des Kantons
-angehört.
+<sup>3</sup> Der Regierungsrat kann Verkehrsangebote, die nicht nur von einer bestimmten Transportunternehmung erbracht werden können, periodisch zur freien Konkurrenz ausschreiben.
 
-III. Abgeltungen und Festlegung des Verkehrsangebots
-Art. 9
+# 4. Beiträge an die Aufhebung oder Sicherung von Niveauübergängen
 
-Abgeltungen
+###### Art. 12 \* Kantonsbeiträge
 
-1
+<sup>1</sup> Der Kanton kann Beiträge an die Aufhebung oder Sicherung von Niveauübergängen ausrichten.
 
-Der Kanton gilt den Transportunternehmungen den laut Planrechnung
-ungedeckten Kostenanteil des bestellten Verkehrsangebotes im Regionalverkehr gemäss Art. 49 Abs. 1 und Art. 53 EBG8 ab.
+<sup>2</sup> Der Kantonsbeitrag beträgt in der Regel bis zu 50 Prozent der anrechenbaren Bau- und Unterhaltskosten. Die Restkosten nach Abzug des Kantonsbeitrags werden nach Art. 25 bis 29 und Art. 32 EBG[^10] aufgeteilt.
 
-2
+<sup>3</sup> Die Höhe des Kantonsbeitrags richtet sich nach der Strassenklasse und dem öffentlichen oder privaten Charakter der Wegrechte.
 
-Die von der Linie einer Transportunternehmung unmittelbar bediente
-Einwohnergemeinde hat dem Kanton 30 Prozent seiner Leistungen gemäss
-Absatz 1 zu vergüten.
+<sup>4</sup> Die Beiträge des Kantons werden im Rahmen der Ausgabenbefugnis von der nach der Kantonsverfassung zuständigen Behörde festgelegt.
 
-3
+# 5. Beteiligungen und weitere Förderungsmassnahmen
 
-Werden mehrere Einwohnergemeinden von der Linie einer Transportunternehmung unmittelbar bedient, so wird die dem Kanton zu vergütende
-Leistung von 30 Prozent von ihnen nach folgendem Schlüssel getragen:
-a. 75 Prozent auf Grund der Wohnbevölkerung gemäss dem Stand der
-Einwohnerkontrolle am 31. Dezember des zweiten Jahres vor der
-Beitragsperiode;
-b. 25 Prozent auf Grund der Haltestellenabfahrten auf dem Gemeindegebiet während der Beitragsperiode; die beiden Haltestellen der Brünigbahn auf dem Gebiet der Einwohnergemeinde Lungern werden bei der
-Berechnung der Haltestellenabfahrten als eine Haltestelle gewertet.
+###### Art. 13 Tarif- und Verkehrsverbunde
 
-4
+<sup>1</sup> Der Kanton kann sich an Tarif- und Verkehrsverbunden beteiligen und ihnen Beiträge ausrichten. Dazu schliesst der Regierungsrat Vereinbarungen ab, die der abschliessenden Genehmigung durch den Kantonsrat bedürfen.
 
-Die mittelbar bediente Einwohnergemeinde Kerns beteiligt sich an jenem
-Abgeltungsbeitrag an die Brünigbahn, der auf Grund der Wohnbevölkerung
-nach Absatz 3 Buchstabe a zu leisten ist.
-Art. 10
+<sup>2</sup> Der Regierungsrat kann Transportunternehmungen, die auf Grund dieses Gesetzes Abgeltungen von Kanton und Einwohnergemeinden erhalten, zur Zusammenarbeit in Form eines Tarif- oder Verkehrsverbundes verpflichten.
 
-Kriterien für das Verkehrsangebot
+<sup>3</sup> Die Einwohnergemeinden haben dem Kanton 10 Prozent seiner Leistungen auf Grund von Vereinbarungen gemäss Absatz 1 zu vergüten. \*
 
-1
+<sup>4</sup> Die Aufteilung der Beiträge auf die Einwohnergemeinden richtet sich nach der Wohnbevölkerung gemäss Art. 6 Abs. 1 Bst. a dieses Gesetzes.
 
-Der Kanton sorgt für die Grundversorgung der einzelnen Ortschaften in den
-Einwohnergemeinden.
+###### Art. 14 Weitere Förderungsmassnahmen
 
-2
+<sup>1</sup> Der Regierungsrat kann auf Vorschlag der beteiligten Einwohnergemeinden mit einer Transportunternehmung Vereinbarungen über weitere Massnahmen zur Förderung des öffentlichen Verkehrs, insbesondere über Massnahmen zu Gunsten des Ausflugs- und Ortsverkehrs, abschliessen.
 
-Bei der Festlegung des Verkehrsangebots berücksichtigt er die folgenden
-Kriterien:
-a. die Funktion der Linie,
-b. das Erschliessungspotenzial,
-c. die Siedlungsstruktur,
-d. die tatsächliche Benutzung der Linie,
-e. die Wirtschaftlichkeit,
-f. die Wirkung auf die Umweltbelastungen.
-Art. 11
+<sup>2</sup> Die Kosten für solche Massnahmen werden zu 40 Prozent vom Kanton und zu 60 Prozent von der Einwohnergemeinde getragen, die von der Linie der Transportunternehmung bedient wird. Handelt es sich um mehrere Einwohnergemeinden, so werden die Kosten unter diesen nach Art. 9 Abs. 3 und 4 dieses Gesetzes aufgeteilt.
 
-1
+<sup>3</sup> Die Vereinbarungen bedürfen der abschliessenden Genehmigung durch den Kantonsrat.
 
-Zuständigkeit und Verfahren
+###### Art. 15 Beteiligung an Transportunternehmungen des öffentlichen Verkehrs
 
-Der Regierungsrat:
-a. legt das Verkehrsangebot fest;
-b. beschliesst den Anteil des Kantons an den Abgeltungen gemäss der
-Verordnung über die Anteile der Kantone an die Abgeltungen und
-Finanzhilfen im Regionalverkehr (KAV)9;
-c. schliesst mit den beteiligten Transportunternehmungen für jedes
-Fahrplanjahr Angebotsvereinbarungen über das festgelegte Verkehrsangebot und die Abgeltungen ab.
+<sup>1</sup> Der Kanton kann sich ausnahmsweise an Transportunternehmungen des öffentlichen Regionalverkehrs beteiligen.
 
-G über die Förderung des öffentlichen Verkehrs
+<sup>2</sup> Die Beschlussfassung obliegt, unter dem Vorbehalt des Finanzreferendums, dem Kantonsrat.
 
-772.1
+# 6. Schlussbestimmungen
 
-2
+###### Art. 16 Aufhebung bisherigen Rechts
 
-Im Rahmen des Bestellverfahrens bei den Transportunternehmungen sind
-die Einwohnergemeinden anzuhören.
+<sup>1</sup> Das Einführungsgesetz zum eidgenössischen Eisenbahngesetz vom 28. September 1986[^11] wird aufgehoben.
 
-3
+###### Art. 17 Inkrafttreten
 
-Der Regierungsrat kann Verkehrsangebote, die nicht nur von einer
-bestimmten Transportunternehmung erbracht werden können, periodisch
-zur freien Konkurrenz ausschreiben.
+<sup>1</sup> Dieses Gesetz tritt am 1. Januar 2003 in Kraft. Es unterliegt dem fakultativen Referendum.
 
-IV. Beiträge an die Aufhebung oder Sicherung von Niveauübergängen
-Art. 12
+**Informationen zum Erlass**
 
-Kantonsbeiträge
+Ursprüngliche Fundstelle: OGS 2002, 62, OGS, OGS 2003, 1
 
-1
+geändert durch
 
-Wenn die Mittel aus den mehrjährigen Investitionsprogrammen des Bundes
-nach der Verkehrstrennungsverordnung10 nicht ausreichen oder ganz
-entfallen, so richtet der Kanton subsidiär Beiträge an die Aufhebung oder
-Sicherung von Niveauübergängen aus.
-2
+- das Gesetz über die Umsetzung der Neuverteilung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) vom 29. Juni 2007, in Kraft seit 1. Januar 2008 (OGS 2007, 38 und 50)
 
-Der Kantonsbeitrag beträgt in der Regel höchstens zwei Drittel des vom
-Bund gemäss Verkehrstrennungsverordnung zu leistenden Anteils.
+OGS 2002, 62
 
-3
+# Änderungstabelle - Nach Beschluss
 
-Verminderte oder pauschale Beiträge des Bundes werden angerechnet.
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 28.11.2002 | 01.01.2003 | Erlass | Erstfassung | OGS 2002, 62 |
+| 29.06.2007 | 01.01.2008 | Art. 4 Abs. 1 | geändert | OGS 2007, 38 |
+| 29.06.2007 | 01.01.2008 | Art. 9 Abs. 2 | geändert | OGS 2007, 38 |
+| 29.06.2007 | 01.01.2008 | Art. 9 Abs. 3 | geändert | OGS 2007, 38 |
+| 29.06.2007 | 01.01.2008 | Art. 12 | totalrevidiert | OGS 2007, 38 |
+| 29.06.2007 | 01.01.2008 | Art. 13 Abs. 3 | geändert | OGS 2007, 38 |
 
-4
+# Änderungstabelle - Nach Artikel
 
-Die Beiträge des Kantons werden im Rahmen der Ausgabenbefugnis von
-der nach der Kantonsverfassung zuständigen Behörde festgelegt.
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 28.11.2002 | 01.01.2003 | Erstfassung | OGS 2002, 62 |
+| Art. 4 Abs. 1 | 29.06.2007 | 01.01.2008 | geändert | OGS 2007, 38 |
+| Art. 9 Abs. 2 | 29.06.2007 | 01.01.2008 | geändert | OGS 2007, 38 |
+| Art. 9 Abs. 3 | 29.06.2007 | 01.01.2008 | geändert | OGS 2007, 38 |
+| Art. 12 | 29.06.2007 | 01.01.2008 | totalrevidiert | OGS 2007, 38 |
+| Art. 13 Abs. 3 | 29.06.2007 | 01.01.2008 | geändert | OGS 2007, 38 |
 
-V. Beteiligungen und weitere Förderungsmassnahmen
-Art. 13
-
-Tarif- und Verkehrsverbunde
-
-1
-
-Der Kanton kann sich an Tarif- und Verkehrsverbunden beteiligen und
-ihnen Beiträge ausrichten. Dazu schliesst der Regierungsrat Vereinbarungen ab, die der abschliessenden Genehmigung durch den Kantonsrat
-bedürfen.
-
-2
-
-Der Regierungsrat kann Transportunternehmungen, die auf Grund dieses
-Gesetzes Abgeltungen von Kanton und Einwohnergemeinden erhalten, zur
-Zusammenarbeit in Form eines Tarif- oder Verkehrsverbundes verpflichten.
-
-3
-
-Die Einwohnergemeinden haben dem Kanton 30 Prozent seiner Leistungen auf Grund von Vereinbarungen gemäss Absatz 1 zu vergüten.
-
-4
-
-Die Aufteilung der Beiträge auf die Einwohnergemeinden richtet sich nach
-der Wohnbevölkerung gemäss Art. 6 Abs. 1 Bst. a dieses Gesetzes.
-Art. 14
-
-Weitere Förderungsmassnahmen
-
-1
-
-Der Regierungsrat kann auf Vorschlag der beteiligten Einwohnergemeinden mit einer Transportunternehmung Vereinbarungen über weitere
-Massnahmen zur Förderung des öffentlichen Verkehrs, insbesondere über
-Massnahmen zu Gunsten des Ausflugs- und Ortsverkehrs, abschliessen.
-
-2
-
-Die Kosten für solche Massnahmen werden zu 40 Prozent vom Kanton und
-zu 60 Prozent von der Einwohnergemeinde getragen, die von der Linie der
-Transportunternehmung bedient wird. Handelt es sich um mehrere Einwohnergemeinden, so werden die Kosten unter diesen nach Art. 9 Abs. 3
-und 4 dieses Gesetzes aufgeteilt.
-
-3
-
-Die Vereinbarungen bedürfen der abschliessenden Genehmigung durch
-den Kantonsrat.
-Art. 15
-
-1
-
-Beteiligung an Transportunternehmungen des
-öffentlichen Verkehrs
-
-Der Kanton kann sich ausnahmsweise an Transportunternehmungen des
-öffentlichen Regionalverkehrs beteiligen.
-
-G über die Förderung des öffentlichen Verkehrs
-
-2
-
-Die Beschlussfassung obliegt,
-referendums, dem Kantonsrat.
-
-unter
-
-dem
-
-772.1
-
-Vorbehalt
-
-des
-
-Finanz-
-
-VI. Schlussbestimmungen
-Art. 16
-
-Aufhebung bisherigen Rechts
-
-Das Einführungsgesetz zum eidgenössischen
-28. September 198611 wird aufgehoben.
-Art. 17
-
-Eisenbahngesetz
-
-vom
-
-Inkrafttreten
-
-Dieses Gesetz tritt am 1. Januar 2003 in Kraft. Es unterliegt dem fakultativen
-Referendum.
-
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-
-ABl 2002, 1486, und ABl 2003, 2
-SR 742.101
-GDB 101
-SR 742.101.1
-SR 742.101
-SR 742.101
-SR 742.101
-SR 742.101
-SR 742.101.2
-SR 725.121
-LB XIX, 383
+[^1]: SR 742.101
+[^2]: GDB 101.0
+[^3]: SR 742.101.1
+[^4]: SR 742.101
+[^5]: SR 742.101
+[^6]: SR 742.101
+[^7]: SR 151.1
+[^8]: SR 742.101
+[^9]: SR 742.101.2
+[^10]: SR 742.101
+[^11]: OGS 1986, 130
