@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "222.4.3"
 title: "Ausführungsgesetz zum Bundesgesetz über die landwirtschaftliche Pacht"
 lang: "fr"
-version: "2007-03-01"
-source: "https://www.lexfind.ch/tolv/28466/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/28470/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6050"
 format: "pdf"
 ---
@@ -37,9 +37,12 @@ analogue à l’affermage, pour autant que l’aliénateur n’ait pas effectué
 d’avances de cultures (LBFA art. 1er al. 3).
 3 L’article 2 al. 1 et 3 de la loi fédérale est en outre applicable.
 Art. 3
+
 Principes
+
 1 Les contrats de bail à ferme sont, en principe, conclus de gré à gré.
 2 La mise aux enchères ou en soumission n’est autorisée que si le montant
+
 maximal des offres a été préalablement fixé par l’autorité compétente au
 
 1
@@ -157,7 +160,7 @@ son exploitation agricole, ou lorsque les alpages et pâturages forment avec
 des immeubles, même situés en plaine, une entreprise agricole.
 Art. 14
 Publication
-1 L’offre d’affermage des alpages et pâturages présentée par les
+L’offre d’affermage des alpages et pâturages présentée par les
 communes, les paroisses et les autres collectivités publiques, ainsi que les
 conditions du contrat, sont publiées jusqu’au 31 juillet de l’année qui
 précède l’entrée en jouissance.
@@ -166,9 +169,14 @@ situé l’objet du bail et dans la Feuille officielle.
 3 Cette publication n’a pas lieu si, avant l’échéance du délai prévu à
 l’alinéa 1, un contrat de bail à ferme a été conclu conformément à l’article
 13 al. 2.
+1
+
 Art. 15
+
 Exercice
+
 1 Le titulaire du droit préférentiel fait valoir ce droit par avis écrit adressé
+
 au bailleur, dans les trente jours à partir de la connaissance de la possibilité
 d’affermer ou à partir du dernier jour du délai prévu à l’article 14 al. 1.
 2 Le bailleur désigne le titulaire du droit avec lequel il entend conclure le
@@ -204,10 +212,15 @@ Autorités et procédure
 SECTION I
 Litiges de nature civile
 Art. 19
+
 Juridiction ordinaire
+
 1 Les litiges de nature civile relatifs au bail à ferme sont portés devant la
+
 juridiction civile ordinaire, sous réserve de l’article 20.
+
 2 ...
+
 Art. 20
 Prolongation judiciaire du bail à ferme
 1 Le président du tribunal d’arrondissement est compétent pour statuer sur
@@ -278,8 +291,11 @@ durée du bail, l’affermage par parcelles, l’affermage complémentaire ou le
 montant du fermage peuvent être approuvés.
 2 La décision peut être demandée avant que le bail ne soit conclu.
 Art. 26
+
 Procédure
+
 1 Toute requête d’approbation, demande d’autorisation ou opposition doit
+
 être adressée par écrit à l’Autorité foncière cantonale. Elle est
 sommairement motivée.
 2 La requête adressée à l’Autorité foncière cantonale doit être
@@ -288,20 +304,27 @@ forme écrite.
 3 L’Autorité foncière cantonale établit d’office les faits.
 Art. 27
 Emoluments
-1 Le Conseil d’Etat fixe le tarif des émoluments perçus par l’Autorité
+Le Conseil d’Etat fixe le tarif des émoluments perçus par l’Autorité
 foncière cantonale.
 2 Pour le calcul de l’émolument, il n’est tenu compte ni de la durée du bail,
 ni du fait qu’il s’agit d’une reconduction.
 3 Les frais de chancellerie, d’expertise et d’instruction sont ajoutés aux
 émoluments.
 4 Une avance de frais peut être exigée.
+1
+
 Art. 28
+
 Recours
+
 1 Les décisions de l’Autorité foncière cantonale sont sujettes à recours au
-Tribunal administratif.
-2 Les décisions du conseil communal quant à l’attribution des terres
+
+Tribunal cantonal.
+Les décisions du conseil communal quant à l’attribution des terres
 communales sous forme d’affermage sont sujettes à recours conformément
 à l’article 153 de la loi du 25 septembre 1980 sur les communes.
+
+2
 
 7
 
@@ -325,7 +348,9 @@ Abrogation
 La loi du 21 septembre 1982 d’application de la loi fédérale du 21
 décembre 1960 sur le contrôle des fermages agricoles est abrogée.
 Art. 31
+
 Exécution et entrée en vigueur
+
 1 Le Conseil d’Etat est chargé de l’exécution de cette loi.
 2 Il fixe la date de son entrée en vigueur. 1)
 1) Date d'entrée en vigueur : 1er juillet 1987 (ACE 16.6.1987).
