@@ -3,753 +3,732 @@ jurisdiction: "GR"
 number: "613.140"
 title: "Berechnungsansätze für die Kosten der Dienstleistungen der Kantonspolizei"
 lang: "rm"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/44023/rm"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/44029/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8183"
 format: "pdf"
 ---
 
-613.140 Tariffas per calcular ils custs da las prestaziuns da la polizia chantunala
-relaschadas da la regenza ils 8 da december 2003
-1.
+613.140
 
-1.1.
+Tariffas per calcular ils custs da las prestaziuns da
+la polizia chantunala
+relaschadas da la regenza ils 8 da december 2003
+
+1.
 
 Custs generals per tut las acziuns da la polizia
 
+1.1.
+
+1)
+
 ACZIUNS DA LA POLIZIA
-–
 
-autos d'acziun da la polizia da traffic en cas
-d'accidents
-
-fr. 100.–
-
-acziun d'autos da patruglia u da vehichels dals
-posts da polizia en cas d'accidents da traffic
-
-fr. 90.–
-
-–
-
-ulteriuras acziuns da la polizia
-
-fr. 60.–
-
-–
-
-denunzias tenor LTV 1
-
-–
-
+- acziun da la polizia en cas
+d'accidents da traffic sin la
+A13
+- acziun da la polizia en cas
+d'accidents da traffic sin l'ulteriura rait da vias
+- ulteriuras acziuns da la polizia
+- denunzias tenor la LTV 2)
 (rapport grond)
-–
-
-–
+- denunzias tenor la LTV
+(rapport pitschen)
+- acziuns spezialas da la polizia pon vegnir calculadas
+cun
+- acziuns da la IKAPOL e da
+la ostpol.ch sa drizzan tenor
+las disposiziuns confurm a la
+cunvegna
 
 1.2.
 
-fr. 60.–
+fr. 100.–
+fr.
 
-denunzias tenor LTV
-(rapport pitschen)
+90.–
 
-fr. 40.–
+fr.
 
-acziuns spezialas da la polizia pon vegnir
-calculadas cun
+60.–
 
-fr. 80.–
-per um ed ura
+fr. 100.–
+fr.
+
+60.–
+
+fr.
+
+80.– per um/dunna ed ura
+
+fr.
+fr.
+
+1.80 per km
+60.– per acziun
+
+fr.
+fr.
+
+1.80 per km
+60.– per acziun
 
 SPESAS DA VIADI
-–
 
-autos d'acziun da la polizia da traffic en cas
-d'accidents
+3)
 
-fr. 1.60
-per km
-fr. 60.–
-almain per acziun
+- autos d'acziun da la polizia
+da traffic en cas d'accidents
+almain
+- autos da furniziun, autos da
+squadra, minibus
+almain
 
-–
+1) versiun tenor CR dals 18 da december 2007; entrà en vigur il 1. da schaner 2008
+2) CS 741.01
+3) versiun tenor CR dals 18 da december 2007; entrà en vigur il 1. da schaner 2008
 
-autos da furniziun, autos da squadra, minibus
+1-1-2008
 
-fr. 1.60
-per km
-fr. 60.–
-almain per acziun
+1
 
-–
+613.140
 
-autos per praschuniers
-
-fr. 1.60
-per km
-fr. 60.–
-almain per acziun
-
-–
-
-autos da patruglia, vehichels dals posts da
-polizia u autos privats
-
-fr. 1.30
-per km
-fr. 40.–
-almain per acziun
+Tariffas per calcular ils custs da las prestaziuns da la polizia chantunala
 
 1.3.
 
-–
+1.4.
 
-taxis ed autos a fit
+- autos per praschunieras e per
+praschuniers
+almain
+- autos da patruglia, vehichels
+dals posts da polizia u autos
+privats
+almain
+- taxis ed autos a tschains
 
-fr. 15.–
-plus il pretsch custant
+fr.
+fr.
 
-–
+1.80 per km
+60.– per acziun
 
-viadis cun tren
+fr.
+fr.
+fr.
 
-fr. 10.–
-plus ils custs dal bigliet
+- viadis cun tren
+
+fr.
+
+1.30 per km
+40.– per acziun
+15.– plus il pretsch custant
+10.– plus ils custs dal
+bigliet
 
 TELECOM E TAXAS POSTALAS
-–
 
-telefon
+1)
 
-fr. 5.–
-plus la taxa per il
+- telefon
+
+fr.
+
+- telefax
+
+fr.
+fr.
+
+- e-mail
+- taxas postalas
+
+fr.
+fr.
+
+- consegna per express
+- spediziun cunter rembursament
+- taxa per rembursaments
+
+fr.
+
+5.– plus la taxa per il
 discurs
-
-–
-
-telefax
-
-fr. 15.–
-plus
-fr. 1.–
-per mintga ulteriura
+15.– plus
+1.– per mintga ulteriura
 pagina A4
+15.–
+5.– plus las spesas da
+porto
+30.–
 
-1.4.
+fr.
+fr.
+
+20.–
+20.–
+
+fr.
+
+30.– plus ils custs da la
+fotografa u dal fotograf
+
+fr.
+
+12.– per toc
+
+fr.
+
+20.–
+
+fr.
+
+70.– plus
+
+MATERIAL FOTOGRAFIC
+- lavurs da fotografas e da fotografs privats
+- fotografias dal servetsch per
+la tecnica criminala (STC)
+- fotografias da las controllas
+da la sveltezza
 
 1.5.
 
-–
-
-e-mail
-
-fr. 15.–
-
-–
-
-taxas postalas
-
-fr. 5.–
-plus las spesas da
-porto
-
-–
-
-consegna per express
-
-fr. 30.–
-
-–
-
-spediziun cunter rembursament
-
-fr. 20.–
-
-–
-
-taxa per rembursaments
-
-fr. 10.–
-
-MATERIAL DA FOTOGRAFAR
-–
-
-lavurs da fotografs privats
-
-fr. 30.–
-plus ils custs dal
-fotograf
-
-–
-
-fotografias dal servetsch per la tecnica
-criminala (STC)
-
-fr. 12.–
-per toc
-
-–
-
-fotografias da la mesiraziun da la spertadad
-
-fr. 20.–
-
 PLANS E SKIZZAS
-–
 
-da situaziuns d'accidents / dal lieu dal delict (er fr. 70.–
-en il rapport d'accident)
-plus
-fr. 20.–
-er fegl A4
+2)
 
-–
+- da situaziuns d'accidents /
+dal lieu dal delict (er en il
+rapport d'accidents)
+
+1) versiun tenor CR dals 18 da december 2007; entrà en vigur il 1. da schaner 2008
+2) versiun tenor CR dals 18 da december 2007; entrà en vigur il 1. da schaner 2008
+
+2
+
+1-1-2008
+
+Tariffas per calcular ils custs da las prestaziuns da la polizia chantunala
+fr.
+- registraziuns fotogrammetricas, cun autograf, almain
+registraziuns evaluadas
+- registraziuns d'Elcovision
+cun evaluaziun externa
 
 1.6.
 
-fr. 15.–
-per fegl A4,
+613.140
 
-almain
+20.– per fegl A4
 
-fr. 150.–
-per plan
+fr. 15.– per fegl A4
+fr. 150.– per plan
+fr. 100.– plus ils custs da
+l'evaluaziun externa
 
-CONSTATAR IL STADI D'ALCOHOLISAZIUN / IL CONSUM DA DROGAS / LA DNA
-–
+CONSTATAR IL STADI D'ALCOHOLISAZIUN / CONSUM DA DROGAS / DNA
+1)
+
+Il suandant vegn mess a quint mo en cas d'in resultat positiv:
+- acziun da bavrolas e d'apparats per examinar l'alcohol
+ed il flad
+fr. 20.–
+- drugwipe
+fr. 35.–
+- test da l'urin
+fr. 20.–
+- test svelt sin drogas
+fr. 80.–
+- prelevaziun da sang / analisa
+da l'urin tras la media u tras
+fr. 40.– plus ils custs da la
+il medi
+media u dal medi e
+da l'institut da medischina legala e.u.v.
+- analisa dal DNA
+fr. 700.–
 
 1.7.
 
-registraziuns fotogrammetricas, cun autograf
-evaluadas
-
-acziun da bavrolas e d'apparats per examinar
-l'alcohol ed il flad
-
-fr. 20.–
-
-–
-
-prelevaziun da sang / analisa da l'urin tras il
-medi
-
-fr. 40.–
-plus ils custs dal medi
-e da l'institut da
-medischina legala etc.
-
-–
-
-analisa da la DNA
-
-fr. 700.–
-
 ULTERIURAS EXPENSAS EN DANER BLUT
-quints per prestaziun da terzas persunas
-
-fr. 10.–
-plus ils custs effectivs
+quints per prestaziuns da terzas
+persunas
+fr.
 
 1.8.
 
 TSCHERTGA DA VEHICHELS
-
-contribuziun a las spesas per vehichels appurtads
+contribuziun a las spesas per
+vehichels appurtads
+- velos e velos a motor
+- motos
+- autos
 
 1.9.
 
-–
+10.– plus ils custs effectivs
 
-velos e velos a motor
+fr.
+fr.
+fr.
 
-fr. 20.–
-
-–
-
-motos
-
-fr. 40.–
-
-–
-
-autos
-
-fr. 80.–
+20.–
+40.–
+80.–
 
 PUBLICAZIUNS / RETSCHERTGAS CUN EED
+- publitgar in vehichel
+- publitgar ina persuna
 
-1.10.
+fr.
+fr.
 
-–
+30.–
+30.–
 
-publitgar in vehichel
+1) versiun tenor CR dals 18 da december 2007; entrà en vigur il 1. da schaner 2008
 
-fr. 30.–
+1-1-2008
 
-–
+3
 
-publitgar ina persuna
+613.140
 
-fr. 30.–
-
-–
-
-ina retschertga per in vehichel
+Tariffas per calcular ils custs da las prestaziuns da la polizia chantunala
+- ina retschertga per in vehichel
 
 fr. 600.–
 
-CUSTS DA MATERIAL
-–
+1.10. CUSTS DA MATERIAL
+- acziun dal stizzafieu
 
-acziun dal stizzafieu
+fr.
 
-fr. 30.–
-plus ils custs per
+- satg da bara
+material da signalisaziun, surdada ad emprest ad interprendidras u ad interprendiders privats ed organisaziuns privatas
+e.u.v.
+- taxa da basa
+- tavlas da signal da tut las
+grondezzas
+- pes per signals
+- lampas (cun battarias setgas)
+- lampas (cun colliaziun a la
+rait electrica)
+- triopans da tut las grondezzas
+- giatters da forsch (metal)
+
+fr.
+
+30.– plus ils custs per
 emplenir
+60.–
 
-–
-
-satg da bara
-
-fr. 60.–
-
-material da signalisaziun, surdada ad
-emprest ad interprendiders privats
-ed organisaziuns privatas etc.
 per 24 uras
+fr. 25.–
+fr.
+fr.
+fr.
+
+4.–
+4.–
+10.–
+
+fr.
+
+5.–
+
+fr.
+fr.
+
+4.–
+10.–
 
 2.
 
-–
-
-taxa da basa
-
-fr. 25.–
-
-–
-
-tavlas da signal
-
-fr. 4.–
-
-–
-
-pe per signals
-
-fr. 4.–
-
-–
-
-lampas (cun battarias setgas)
-
-fr. 10.–
-
-–
-
-lampas (cun colliaziun a la rait electrica)
-
-fr. 5.–
-
-–
-
-triopan da tut las grondezzas
-
-fr. 4.–
-
-–
-
-giatter da forsch (metal)
-
-fr. 10.–
-
-Polizia da traffic
+Polizia da regiuns e da traffic 1)
 
 2.1.
-2.1.1.
 
-TARIFFAS DA CUSTS PER PRESTAZIUNS DA LA POLIZIA DA TRAFFIC
-accumpagnament da transports
-pesants e da transports da vitgira
-privlusa
+TARIFFAS DA CUSTS PER PRESTAZIUNS
+DA LA POLIZIA DA REGIUNS E DA TRAFFIC
+2)
 
-fr. 1.80
-per km
-fr. 100.–
-per ura e per polizista/polizist en acziun,
-quai cun quintar mintga quart d'ura
-cumenzà
-fr. 120.–
-almain per acziun
+2.1.1. accumpagnament da transports
+pesants e da transports da vitgira privlusa
+fr.
+1.80 per km
+fr. 100.– per ura e per polizista u per polizist en
+acziun, quai cun
+quintar mintga quart
+d'ura cumenzà
+almain
+fr. 120.– per acziun
+2.1.2. taxas per pasar en cas ch'igl è
+vegnì constatà in surpais (stadairas da camiuns e stadairas
+1) versiun tenor CR dals 18 da december 2007; entrà en vigur il 1. da schaner 2008
+2) versiun tenor CR dals 18 da december 2007; entrà en vigur il 1. da schaner 2008
 
-2.1.2.
+4
 
-taxas per pasar en cas ch'igl è vegnì
-constatà in surpais (stadairas da
-camiuns e stadairas da via
-transportablas dal chantun)
+1-1-2008
 
-–
-
-–
-
-2.2.1.
-
-fr. 30.–
-
-vehichels a motor levs cun char annex,
-camiuns a sella levs
-
-fr. 35.–
-
-–
-
-vehichels a motor grevs / cun dus ischigls
-
-fr. 40.–
-
-–
-
-vehichels a motor grevs cun dapli che dus
-ischigls
-
-fr. 50.–
-
-–
+Tariffas per calcular ils custs da las prestaziuns da la polizia chantunala
+da via transportablas dal chantun)
+- vehichels a motor levs fin ad
+in pais total da 3,5 t
+- vehichels a motor levs cun
+char annex, camiuns a sella
+levs
+- vehichels a motor grevs /
+cun dus ischigls
+- vehichels a motor grevs cun
+dapli che dus ischigls
+- camiuns a sella e camiuns
+cun chars annexs
+2.1.3. 1)protocol da l'emprova dals
+frains dal center per controllas
+dal traffic pesant
+charret da plunar dal center per
+controllas dal traffic pesant,
+sur 30 minutas
 
 2.2.
 
-vehichels a motor levs fin ad in pais total da
-3,5 t
+fr.
 
-camiuns a sella e camiuns cun chars annexs fr. 60.–
+30.–
+
+fr.
+
+35.–
+
+fr.
+
+40.–
+
+fr.
+
+50.–
+
+fr.
+
+60.–
+
+fr.
+
+60.– fin 80.–
+
+fr.
+
+50.–
+
+613.140
 
 OCCURRENZAS DA SPORT
-taxa da permissiun
 
-fr. 200.– fin 1'000.–
+2.2.1. taxa da permissiun
+fr. 200.– fin 1 000.–
+per manar tras occurrenzas da
+sport en il sectur da la polizia
+da traffic, tenor l'art. 15 da
+l'ordinaziun executiva tar la lescha federala davart il traffic
+sin via (OECG tar la LTV)
+relaschada dal cussegl grond
+ils 27 da settember 1977 2)
+2.2.2. custs per in'acziun da la polizia
+tar occurrenzas da sport (per
+las qualas i sto vegnir dumandada ina permissiun sco er per
+tut las autras occurrenzas)
+- custs da la polizia tenor las
+tariffas per calcular ils custs
+(spesas da viadi, taxas, expensas en daner blut, custs
+da material etc., senza ils
+1) integraziun tenor CR dals 18 da december 2007; entrà en vigur il 1. da schaner
 
-per manar tras occurrenzas da sport
-en il sectur da la polizia da traffic,
-tenor l'art. 15 da l'ordinaziun
-executiva tar la lescha federala
-davart il traffic sin via (OECG tar la
-LTV) relaschada dal cussegl grond
-ils 27-9-1977 2
-2.2.2.
+2008
+2) DG 870.100
+
+1-1-2008
+
+5
+
+613.140
+
+Tariffas per calcular ils custs da las prestaziuns da la polizia chantunala
+custs d'acziun tenor la cifra
+1.1.)
+- spesas effectivas tenor l'art.
+23 DERtOP 1 )
+- supplements da notg e da
+dumengia tenor il reglament
+chantunal
 
 2.3.
-2.3.1.
-
-custs per in'acziun da la polizia tar
-occurrenzas da sport (per las qualas
-sto vegnir dumandada ina
-permissiun sco er per tut las autras)
-–
-
-custs da la polizia tenor las tariffas per
-calcular ils custs (spesas da viadi, taxas,
-expensas en daner blut, custs da material
-etc., senza ils custs d'acziun tenor cifra 1.1.)
-
-–
-
-spesas effectivas tenor l'art. 23 DERtOP 3
-
-–
-
-supplements da notg e da dumengia tenor
-reglament chantunal
 
 PERMISSIUNS DA LA POLIZIA DA TRAFFIC
-permissiuns spezialas tenor la OLR
-–
 
-emprima permissiun
-
-fr. 30.–
-
-–
-
-prolungaziuns
-
-fr. 20.–
-
-en cas da denunzia sto vegnir messa
-a quint la lavur supplementara da la fr. 80.–
-polizia cun
-per ura
-2.3.2.
-
-permissiuns excepziunalas da la
-polizia da traffic tenor l'art. 2
-OERtLTV 4
-–
-
-permissiun per in viadi singul
-
-fr. 60.–
-
-–
-
-permissiun per plirs viadis, valaivla 14 dis
-
-fr. 80.–
-
-–
-
-permissiun permanenta
+2.3.1. permissiuns spezialas tenor la
+OLR
+- emprimas permissiuns
+- prolungaziuns
+en cas da denunzia sto vegnir
+messa a quint la lavur supplementara da la polizia cun
+2.3.2. permissiuns excepziunalas da
+la polizia da traffic tenor l'art.
+2 OERtLTV 2)
+- permissiun per in viadi
+singul
+- permissiun per plirs viadis,
+valaivla 14 dis
+- permissiun permanenta
 per 1 mais
+- permissiun permanenta
+per 3 mais
+- permissiun permanenta
+per 6 mais
+- 3)permissiun permanenta
+per 9 mais
+- permissiun permanenta
+per 12 mais
+- permissiun per in onn per
+trajects curts determinads
+- permissiun cun valaivladad
+illimitada
 
-–
+fr.
+fr.
 
-permissiun permanenta
+30.–
+20.–
+
+fr.
+
+80.– per ura
+
+fr.
+
+60.–
+
+fr.
+
+80.–
 
 fr. 100.–
-
-per 3 mais
-–
-
 fr. 130.–
-
-permissiun permanenta
-per 6 mais
-
-–
-
-–
-–
-2.3.3.
-
 fr. 170.–
-
-permissiun permanenta
-per 12 mais
-
+fr. 200.–
 fr. 230.–
-
-permissiun per in onn per trajects curts
-fixads
-
 fr. 150.–
-
-permissiun cun valaivladad illimitada
-
 fr. 200.– fin 600.–
 
-permissiun per viadis da dumengia e
-da notg (art. 92 ORT 5 )
-–
+1) DG 170.410
+2) DG 870.110
+3) integraziun tenor CR dals 18 da december 2007; entrà en vigur il 1. da schaner
 
-permissiun per in viadi singul
+2008
 
-fr. 70.–
+6
 
-–
+1-1-2008
 
-permissiun per viadis curts (raiun dal lieu)
-
-fr. 60.–
-
-–
-
-permissiun per plirs viadis
-valaivla:
-
-2.3.4.
-
+Tariffas per calcular ils custs da las prestaziuns da la polizia chantunala
+1)permissiun per viadis da
+dumengia e da notg (art. 92
+ORT 2))
+- permissiun per in viadi singul
+- permissiun per viadis curts
+(raiun dal lieu)
+- permissiun per plirs viadis
+valaivla: 14 dis
 1 mais
-
-fr. 120.–
-
 3 mais
-
-fr. 150.–
-
 6 mais
-
-fr. 220.–
-
+9 mais
 12 mais
-
-fr. 350.–
-
-permissiuns excepziunalas per
+2.3.4. permissiuns excepziunalas per
 tunnels
-
-fr. 50.–
-
-2.3.5.
-
-taxa d'urgenza per permissiuns che
-ston vegnir emessas immediatamain fr. 20.–
-
-2.3.6.
-
-taxa d'elavuraziun, taxa da
+2.3.5. taxa d'urgenza per permissiuns
+che ston vegnir emessas immediatamain
+2.3.6. taxa d'elavuraziun, taxa da
 transcripziun
+
+613.140
+
+2.3.3.
 
 2.4.
 
+fr.
+
+70.–
+
+fr.
+
+60.–
+
+fr.
+fr.
+fr.
+fr.
+fr.
+fr.
+
+100.–
+120.–
+150.–
+220.–
+290.–
+350.–
+
+fr.
+
+50.–
+
+fr.
+
+20.–
+
+fr.
+
+30.–
+
+fr.
+
+80.– per mofa
+plus spesas da viadi
+
 CONTROLLA DA MOFAS
-–
+- controlla da mofas
 
 3.
 
-3.1.
-
-controlla per mofa
-
-fr. 80.–
-plus spesas da viadi
-
 Servetsch per la tecnica criminala
 
+3.1.
+
 ACZIUN D'INDRIZS D'ALARM MOBILS
-–
+- montascha e demontascha
+almain
 
 3.2.
 
-fr. 30.–
+fr. 80.– per ura
+fr. 400.– per indriz
 
-montascha e demontascha
+RETSCHERTGAS E.U.V.
+- retschertgas da la tecnica criminala, giudicats, expertisas
+fr.
+e.u.v.
 
-fr. 80.–
-per ura,
+80.– per ura
+plus custs da material e custs per foto-
+
+1) versiun tenor CR dals 18 da december 2007; entrà en vigur il 1. da schaner 2008
+2) CS 741.11
+
+1-1-2008
+
+7
+
+613.140
+
+Tariffas per calcular ils custs da las prestaziuns da la polizia chantunala
 
 almain
-
-fr. 400.–
-per indriz
-
-RETSCHERTGAS ETC.
-–
-
-retschertgas da la tecnica criminala, giudicats,
-expertisas etc.
-
-fr. 80.–
-per ura, plus custs da
-material e custs per
-fotografias tenor 1.4.
 
 3.3.
 
-4.1.
-
-5.
-
-5.1.
-
-5.2.
-
-fr. 250.–
-per cas
-
-taxa da basa
-
-fr. 120.–
+grafias tenor la cifra
+1.4.
+fr. 250.– per mintga cas
 
 SIGILLAR
-–
+- taxa da basa
+
+fr. 120.–
 
 4.
 
-almain
-
 Servetschs spezials
 
-ACZIUN DA SPEZIALISTS DA LA TECNOLOGIA D'INFURMAZIUN
-–
+4.1.
 
-segirada da datas tras spezialists
+ACZIUN DA SPEZIALISTAS E DA SPEZIALISTS DA
+LA TECNOLOGIA D'INFURMAZIUN
+- segirada da datas tras spezialistas e tras spezialists
+fr. 540.– per um/dunna e di
+- ulteriura acziun da spezialistas e da spezialists
+fr. 120.– per ura
 
-fr. 540.–
-per um e di
-
-–
-
-ulteriura acziun da spezialists
-
-fr. 120.–
-per ura
+5.
 
 Gruppas d'acziun
 
-ACZIUNS DA GRENADIERS
-–
+5.1.
 
-acziun per um ed ura
+1)
 
-–
+ACZIUNS DA GRENADIERAS E DA GRENADIERS
 
-material tenor expensas
+- acziun per um/dunna ed ura
+- material tenor expensas
 
-GRUPPA DA SFUNSADERS
-–
+5.2.
 
-acziun da la bartga a motor
+GRUPPA DA SFUNSADRAS E DA SFUNSADERS
 
-–
+2)
 
-acziun da sfunsaders (lavur en l'aua)
-fin ad ina profunditad da 20 meters
-
-–
+- acziun
+- acziun da gidantras e da gidanters
+- acziun da la bartga a motor
+- material tenor expensas
 
 5.3.
 
+fr. 140.–
+
+fr. 140.– per um/dunna ed ura
+fr. 80.– per um/dunna ed ura
+fr. 120.– per ura
+
+MANADRAS E MANADERS DA CHAUNS DA POLIZIA
+3)
+
+- acziun cun il chaun
+- ulteriuras acziuns
+(pauschala)
+- material tenor expensas
+
+fr. 150.– per um/dunna ed ura
+fr. 600.–
+
+1) versiun tenor CR dals 18 da december 2007; entrà en vigur il 1. da schaner 2008
+2) versiun tenor CR dals 18 da december 2007; entrà en vigur il 1. da schaner 2008
+3) versiun tenor CR dals 18 da december 2007; entrà en vigur il 1. da schaner 2008
+
+8
+
+1-1-2008
+
+Tariffas per calcular ils custs da las prestaziuns da la polizia chantunala
+
 5.4.
 
-fr. 120.–
-
-fr. 120.–
-per ura
-
-fr. 100.–
-per um ed ura
-
-acziun da sfunsaders (lavur en l'aua)
-a partir d'ina profunditad da 20 meters e dapli,
-u en aua furiusa (ristga)
-
-fr. 120.–
-per um ed ura
-
-–
-
-acziun da gidanters
-
-fr. 80.–
-per um ed ura
-
-–
-
-material tenor expensas
-
-MANADERS DA CHAUNS DA POLIZIA
-–
-
-acziun per um cun chaun
-
-–
-
-material tenor expensas
-
-fr. 140.–
-per ura
+613.140
 
 CADER ALPIN
-–
 
-acziun per um
+1)
 
-–
+- acziun
+- material tenor expensas
 
-material tenor expensas
-
-fr. 120.–
-per ura
+fr. 140.– per um/dunna ed ura
 
 6.
 
@@ -759,24 +738,20 @@ Armas
 
 PERMISSIUNS, ATTESTS D'ACQUIST
 
-6.1.1.
-6.1.2.
+6.1.1. taxa d'incassament per lavur
+supplementara en cas da permissiuns betg retratgas
+fr.
+6.1.2. per ulteriuras prestaziuns, attestaziuns etc. che n'èn betg enumeradas en l'ordinaziun federala davart las armas 2)
+fr.
+dal rest valan las taxas tenor
+l'ordinaziun federala davart las
+armas, ils accessoris d'armas e
+la muniziun 3)
 
-taxa d'incassament per lavur supplementar en cas da
-permissiuns betg retratgas
+80.–
 
-fr. 80.–
+20.– per mintga cas
 
-per ulteriuras prestaziuns, attestaziuns etc. che n'èn
-betg enumeradas en l'ordinaziun federala davart las
-armas 6
-
-fr. 20.–
-per cas
-
-Dal rest valan las taxas tenor l'ordinaziun federala
-davart las armas, ils accessoris d'armas e la
-muniziun 7 .
 7.
 
 Materias explosivas
@@ -785,177 +760,158 @@ Materias explosivas
 
 PERMISSIUNS, ATTESTS D'ACQUIST
 
-7.1.1.
-
-7.1.2.
-7.1.3.
-
-7.1.4.
-
-permissiun da vendita per materias
-explosivas ed objects pirotecnics
-tenor l'art. 17 da la lescha federala
-davart las materias explosivas 8
-
+7.1.1. permissiun da vendita per materias explosivas e per objects
+pirotecnics tenor l'art. 17 da la
+lescha federala davart las
+materias explosivas 4)
 fr. 250.–
-
-permissiun da vendita per objects
-pirotecnics per intents commerzials
-
+7.1.2. permissiun da vendita per
+objects pirotecnics per intents
+commerzials
 fr. 150.–
+7.1.3. permissiun da vendita per vender objects pirotecnics per intents da divertiment (fieus artifizials) en il commerzi en detagl
+- cat I: manaschis pitschens
+fr. 50.– per onn
 
-permissiun da vendita per vender
-objects pirotecnics per intents da
-divertiment (fieus artifizials) en il
-commerzi en detagl
-–
+1) versiun tenor CR dals 18 da december 2007; entrà en vigur il 1. da schaner 2008
+2) CS 514.541
+3) CS 514.541
+4) CS 941.41
 
-cat I manaschis pitschens
+1-1-2008
 
-fr. 50.–
-per onn
+9
 
-–
+613.140
 
-cat II manaschis da grondezza mesauna en
-lieus pli gronds
+Tariffas per calcular ils custs da las prestaziuns da la polizia chantunala
+- cat II: manaschis da
+grondezza mesauna en lieus
+pli gronds
+- cat III: manaschis gronds
+(gronds negozis, centers da
+cumpra e.u.v.)
+7.1.4. attests d'acquist per materias
+explosivas e per meds d'envidar
+- per attest d'acquist
+7.1.5. permissiun chantunala da deposit per materias explosivas
+- per consumentas e per consuments gronds
+exclusiv ils custs
+- per consumentas e per consuments pitschens
 
-fr. 150.–
-per onn
+fr. 150.– per onn
+fr. 300.– per onn
 
-–
+fr.
 
-cat III manaschis gronds (gronds negozis,
-centers da cumpra etc.)
+50.–
 
-fr. 300.–
-per onn
+fr. 100.–
+fr.
 
-attests d'acquist per materias explosivas ed indrizs d'envidar
-–
-
-7.1.5.
-
-–
-
-8.1.
-
-fr. 50.–
-
-permissiun chantunala da deposit per materias explosivas
-–
+50.–
 
 8.
 
-per attest d'acquist
-
-per consuments gronds
-exclusiv ils custs
-
-fr. 100.–
-
-per consuments pitschens
-
-fr. 50.–
-
 Manaschi da sistems per signalisar privels
 
+8.1.
+
 TAXAS DA COLLIAZIUN
-–
-
-taxa unica tenor custs effectivs
-
-fr. 150.– fin 500.–
-
-–
-
-midada dal dossier d'alarm (p.ex. tar midadas
-da construcziun)
-
-fr. 100.– fin 200.–
+- taxa unica tenor custs effectivs
+- midada dal dossier d'alarm
+(p.ex. tar midadas da construcziun)
 
 8.2.
 
+fr. 100.– fin 200.–
+
 TAXAS D'ABUNAMENT
+- abunament mensil cun in
+criteri d'alarm
+- mintga ulteriur criteri
+d'alarm per mais
+- detecturs d'incendi cun in
+criteri d'alarm
 
 8.3.
 
-–
+fr. 150.– fin 500.–
 
-l'abunament mensil cun in criteri d'alarm
+fr.
 
-fr. 50.–
+50.–
 
-–
+fr.
 
-mintga ulteriur criteri d'alarm per mais
+5.–
 
-fr. 5.–
+fr.
 
-–
+20.–
 
-detecturs d'incendi cun in criteri d'alarm
+TAXAS D'INTERVENZIUN EN CAS DA FAUSS
+ALARMS
+Sche la polizia chantunala sto
+intervegnir pervia d'in fauss
+alarm, vegnan messas a quint
+las suandantas taxas
 
-fr. 20.–
+10
 
-TAXAS D'INTERVENZIUN EN CAS DA FAUSS ALARMS
+1-1-2008
 
-Sche la polizia chantunala sto intervegnir pervi d'in fauss alarm, vegnan messas a quint las suandantas taxas
-d'intervenziun al possessur da l'indriz:
-–
+Tariffas per calcular ils custs da las prestaziuns da la polizia chantunala
+d'intervenziun a la possessura
+u al possessur da l'indriz:
+- per l'emprim fauss alarm da
+l'onn chalendar
+- per il segund fauss alarm da
+l'onn chalendar
+- per il terz fin e cun il tschintgavel fauss alarm da l'onn
+chalendar mintgamai
+- per mintga ulteriur fauss
+alarm en l'onn chalendar
+mintgamai
+Per intervenziuns en cas da
+fauss alarms d'indrizs d'alarm
+che n'èn betg colliads cun la
+polizia chantunala, s'augmenta
+la summa mintgamai per 10
+pertschient.
 
-per l'emprim fauss alarm en l'onn chalendar
+1-1-2008
+
+613.140
 
 fr. 150.–
-
-–
-
-per il segund fauss alarm en l'onn chalendar
-
 fr. 200.–
-
-–
-
-per il terz fin e cun il tschintgavel fauss alarm
-en l'onn chalendar mintgamai
-
 fr. 300.–
-
-per mintga ulteriur fauss alarm en l'onn
-chalendar mintgamai
-
 fr. 400.–
 
-–
+11
 
-Per intervenziuns en cas da fauss alarms d'indrizs d'alarm che n'èn betg colliads cun la polizia chantunala,
-s'augmenta la summa mintgamai per 10 pertschient.
+613.140
+
+Tariffas per calcular ils custs da las prestaziuns da la polizia chantunala
 
 8.4.
 
 CLAMADAS D'ALARM, SURVEGLIANZAS
 
-8.4.1.
-
-clamadas d'alarm tras la centrala d'alarm e d'acziuns en cas da disturbis vi da la lingia da gas natiral da la
-EBRAG
-–
-
-8.4.2.
-
-fr. 5'000.–
-
-surveglianzas e controllas da stabiliments ed indrizs tecnics periclitads, tras la polizia chantunala
-–
+8.4.1. clamadas d'alarm tras la centrala d'alarm e d'acziuns en cas
+da disturbis vi da la lingia da
+gas natiral da la EBRAG
+- pauschala per onn
+fr. 5 000.–
+8.4.2. surveglianzas e controllas da
+stabiliments e d'indrizs tecnics
+periclitads, tras la polizia
+chantunala
+- pauschalas per onn
+tenor cunvegnas e tenor contracts separads
 
 9.
-
-pauschala per onn
-
-pauschalas per onn
-
-tenor cunvegnas e
-contracts separads
 
 Transports da persunas / consegnas a la polizia
 
@@ -963,120 +919,71 @@ Transports da persunas / consegnas a la polizia
 
 TRANSPORTS DA PERSUNAS
 
-9.1.1.
-
-acziun da la polizia e spesas da viadi
-
-tenor cifra 1.1. e cifra
-1.2. plus ulteriurs custs
-ch'èn eventualmain
-resultads
-
-9.1.2.
-
-nettegiar il vehichel (a l'interiur)
-
-fr. 80.–
-per ura
+9.1.1. acziun da la polizia
+e spesas da viadi
+9.1.2. nettegiar il vehichel
+(a l'interiur)
 
 10.
 
-10.1.
+tenor las cifras 1.1. ed 1.2.
+plus ulteriurs custs ch'èn eventualmain resultads
+fr.
+
+80.– per ura
 
 Tschaler da tir
 
-DIEVER DAL TSCHALER DA TIR TRAS TIRADURS CHE N'èN BETG DA LA POLIZIA
-–
-
-taxa da basa
-
-fr. 60.–
-
-–
-
-supplementarmain per tiradur ed ura
-
-fr. 5.–
+10.1. DIEVER DAL TSCHALER DA TIR TRAS TIRADURAS
+E TRAS TIRADURS CHE N'ÈN BETG DA LA POLIZIA
+- taxa da basa
+- supplementarmain per tiradura u per tiradur ed ura
 
 11.
 
+fr.
+
+60.–
+
+fr.
+
+5.–
+
+fr.
+
+20.–
+
 Consegna d'actas
 
-11.1.
+11.1. CONSEGNA D'ACTAS
+11.1.1. copias da rapports
+- rapports cun in fegl A4
+- per mintga ulteriura pagina,
+inclusiv interrogaziuns e.u.v.
+11.1.2. material fotografic
+11.1.3. plans e skizzas
+12
 
-CONSEGNA D'ACTAS
+fr.
+3.– per fegl A4
+tenor la cifra 1.4.
+tenor la cifra 1.5.
+1-1-2008
 
-11.1.1.
+Tariffas per calcular ils custs da las prestaziuns da la polizia chantunala
+11.1.4. 1)registraziuns d'Elcovision
+cun evaluaziun externa
 
-copias da rapports
-–
+613.140
 
-rapports cun in fegl A4
+tenor la cifra 1.5.
 
-fr. 20.–
+Questas tariffas per calcular ils custs entran en vigur il 1. da schaner 2004
+e remplazzan quellas dal 1. da fanadur 1997 2).
 
-–
+1) versiun tenor CR dals 18 da december 2007; entrà en vigur il 1. da schaner 2008
+2) CUL 1997, 3899
 
-per mintga ulteriura pagina, inclusiv interrogaziuns
-etc.
+1-1-2008
 
-fr. 3.–
-per fegl A4
-
-11.1.2.
-
-material da fotografar
-
-tenor cifra 1.4.
-
-11.1.3.
-
-plans e skizzas
-
-tenor cifra 1.5.
-
-11.1.4.
-
-registraziuns fotogrammetricas,
-evaluadas cun autograf
-
-tenor cifra 1.5.
-
-Questas tariffas per calcular ils custs entran en vigur il 1. da schaner 2004 e remplazzan quellas dal 1. da fanadur
-1997 9 .
-annotaziun finala
-1
-
-CS 741.01
-
-2
-
-DG 870.100
-
-3
-
-DG 170.410
-
-4
-
-DG 870.110
-
-5
-
-CS 741.11
-
-6
-
-CS 514.541
-
-7
-
-CS 514.541
-
-8
-
-CS 941.41
-
-9
-
-CUL 1997, 3899
+13
