@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "600"
 title: "Finanzhaushaltgesetz"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/52056/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/52060/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9820"
 format: "pdf"
 ---
@@ -20,51 +20,46 @@ beschliesst:
 
 I. Allgemeine Bestimmungen
 §1
-1
 
 Geltungsbereich
 
-Das Gesetz gilt für den Finanzhaushalt des Kantons.
+1 Das Gesetz gilt für den Finanzhaushalt des Kantons.
 
-Für den Finanzhaushalt der vermögensfähigen Verwaltungseinheiten des Kantons gilt das Gesetz
+2 Für den Finanzhaushalt der vermögensfähigen Verwaltungseinheiten des Kantons gilt das Gesetz
+
 sinngemäss unter Vorbehalt abweichender Vorschriften.
-2
 
-Die Ausgleichskasse des Kantons Luzern, die Familienausgleichskasse des Kantons Luzern, die Luzerner
-Familienausgleichskasse für Selbständigerwerbende, die Gebäudeversicherung und die Arbeitslosenkasse des
-Kantons Luzern sind dem Gesetz nicht unterstellt. 4
-3
+3 Das Luzerner Kantonsspital, die Luzerner Psychiatrie, die Ausgleichskasse Luzern, die
 
+Familienausgleichskasse des Kantons Luzern, die Luzerner Familienausgleichskasse für
+Selbständigerwerbende, die Gebäudeversicherung und die Arbeitslosenkasse des Kantons Luzern sind dem
+Gesetz nicht unterstellt. 4
 §2
 
 Grundsätze
 
-Der Grosse Rat, der Regierungsrat und die Verwaltung führen den Finanzhaushalt des Kantons nach den
+1 Der Grosse Rat, der Regierungsrat und die Verwaltung führen den Finanzhaushalt des Kantons nach den
+
 Grundsätzen der Gesetzmässigkeit, Dringlichkeit, Sparsamkeit, Wirtschaftlichkeit, Wirksamkeit und
 Vorteilsabgeltung (Verursacherprinzip), nach anerkannten Buchführungsprinzipien und nach dem Grundsatz
 des Haushaltausgleichs im Sinn von § 52 bis der Staatsverfassung. 5
-1
 
-Unter Beachtung von Artikel 100 der Bundesverfassung 6 ist bei der Einnahmen- und Ausgabenpolitik die
+2 Unter Beachtung von Artikel 100 der Bundesverfassung 6 ist bei der Einnahmen- und Ausgabenpolitik die
+
 Konjunkturlage zu berücksichtigen. 7
-2
 
-Die Verschuldung ist zu begrenzen, damit deren Verzinsung und Abschreibung eine tragbare Belastung des
+3 Die Verschuldung ist zu begrenzen, damit deren Verzinsung und Abschreibung eine tragbare Belastung des
+
 Staatshaushaltes nicht übersteigen. In das Legislaturprogramm und den Integrierten Finanz- und
 Aufgabenplan sind jeweils entsprechende Richtlinien aufzunehmen. 5
-3
 
-4
-
-Rechnungsjahr ist das Kalenderjahr. 8
+4 Rechnungsjahr ist das Kalenderjahr. 8
 
 §39
 
 Gliederung der Staatsrechnung
 
-1
-
-Die Staatsrechnung ist wie folgt gegliedert:
+1 Die Staatsrechnung ist wie folgt gegliedert:
 
 a.
 
@@ -73,96 +68,82 @@ Verwaltungsrechnung,
 b. Bestandesrechnung,
 c.
 
-2
-
 Rechenschaftsablage über die Erfüllung der Leistungsvorgaben gemäss Voranschlag (Jahresbericht) 10 .
 
-Die Verwaltungsrechnung ist unterteilt in eine Laufende Rechnung und eine Investitionsrechnung.
+2 Die Verwaltungsrechnung ist unterteilt in eine Laufende Rechnung und eine Investitionsrechnung.
 
-Spezialfinanzierungen betreffen besondere Aufgabenbereiche, deren Aufwand und Ausgaben vollständig
+3 Spezialfinanzierungen betreffen besondere Aufgabenbereiche, deren Aufwand und Ausgaben vollständig
+
 durch zweckgebundene Erträge und Einnahmen finanziert werden.
-3
 
-Spezialfinanzierungen sind Bestandteile der Verwaltungsrechnung und der Bestandesrechnung. Vorschüsse
+4 Spezialfinanzierungen sind Bestandteile der Verwaltungsrechnung und der Bestandesrechnung. Vorschüsse
+
 oder Verpflichtungen für Spezialfinanzierungen sind in der Regel zu verzinsen.
-4
-
 §4
 
 Verwaltungs- und Finanzvermögen
 
-Zum Verwaltungsvermögen gehören jene Vermögenswerte, die unmittelbar der Erfüllung öffentlicher
+1 Zum Verwaltungsvermögen gehören jene Vermögenswerte, die unmittelbar der Erfüllung öffentlicher
+
 Aufgaben dienen und die, ohne diese zu beeinträchtigen, nicht veräussert werden können.
-1
 
-Zum Finanzvermögen gehören jene Vermögenswerte, die nicht unmittelbar der Erfüllung öffentlicher
+2 Zum Finanzvermögen gehören jene Vermögenswerte, die nicht unmittelbar der Erfüllung öffentlicher
+
 Aufgaben dienen und die, ohne diese zu beeinträchtigen, veräussert werden können.
-2
-
 § 5 11
 
 Laufende Rechnung und Investitionsrechnung
 
-Die Laufende Rechnung enthält den Aufwand und den Ertrag einer Rechnungsperiode, welche das
+1 Die Laufende Rechnung enthält den Aufwand und den Ertrag einer Rechnungsperiode, welche das
+
 Vermögen verändern. Der Aufwand der Laufenden Rechnung setzt sich zusammen aus der Verwendung von
 Finanzvermögen für die öffentliche Aufgabenerfüllung (Ausgaben) sowie sonstigen
 Vermögensverminderungen. Der Ertrag der Laufenden Rechnung setzt sich zusammen aus der Vermehrung
 des Finanzvermögens durch von Dritten zu leistende Zahlungen (Einnahmen) sowie sonstigen
 Vermögensvermehrungen.
-1
 
-Die Investitionsrechnung enthält die Ausgaben und Einnahmen einer Rechnungsperiode für jene
+2 Die Investitionsrechnung enthält die Ausgaben und Einnahmen einer Rechnungsperiode für jene
+
 Finanzvorfälle, mit denen bedeutende eigene oder subventionierte fremde Werte des Verwaltungsvermögens
 mit mehrjähriger Nutzungsdauer geschaffen werden.
-2
-
 § 6 12
 
 Freibestimmbarer und gebundener Aufwand, freibestimmbare und gebundene Ausgaben
 
-Ein Aufwand und eine Ausgabe sind freibestimmbar, wenn der entscheidenden Behörde für den Umfang
+1 Ein Aufwand und eine Ausgabe sind freibestimmbar, wenn der entscheidenden Behörde für den Umfang
+
 des Aufwandes oder der Ausgabe, den Zeitpunkt ihrer Vornahme oder andere Modalitäten eine
 verhältnismässig grosse Handlungsfreiheit zusteht.
-1
 
-2
-
-Ein Aufwand und eine Ausgabe sind gebunden, wenn sie nicht freibestimmbar im Sinn von Absatz 1 sind.
+2 Ein Aufwand und eine Ausgabe sind gebunden, wenn sie nicht freibestimmbar im Sinn von Absatz 1 sind.
 
 § 7 13
 
 Kredite
 
-Kredit bedeutet Bewilligung eines Aufwandes oder einer Ausgabe. Jeder Aufwand und jede Ausgabe
+1 Kredit bedeutet Bewilligung eines Aufwandes oder einer Ausgabe. Jeder Aufwand und jede Ausgabe
+
 bedürfen eines Kredites.
-1
 
-Alle Kredite erfordern eine Rechtsgrundlage. Sie sind aufgrund sorgfältiger Ermittlung des
+2 Alle Kredite erfordern eine Rechtsgrundlage. Sie sind aufgrund sorgfältiger Ermittlung des
+
 voraussichtlichen Finanzbedarfs festzusetzen.
-2
 
-3
+3 Kredite sind für jenen Zweck zu verwenden, für den sie bewilligt wurden.
 
-Kredite sind für jenen Zweck zu verwenden, für den sie bewilligt wurden.
+4 Nicht beanspruchte Kredite verfallen. Vorbehalten bleibt § 11 letzter Satz.
 
-4
-
-Nicht beanspruchte Kredite verfallen. Vorbehalten bleibt § 11 letzter Satz.
-
-5
-
-Kredite werden als Voranschlags-, Nachtrags-, Sonder- oder Zusatzkredite gesprochen.
+5 Kredite werden als Voranschlags-, Nachtrags-, Sonder- oder Zusatzkredite gesprochen.
 
 II. Finanzordnung
 
 1. Voranschlag und Nachtragskredite
 
 § 7a 14
-1
 
 Bestandteile des Voranschlags
 
-Der Voranschlag umfasst
+1 Der Voranschlag umfasst
 
 a. für jede Dienststelle und jedes Gericht die Globalbudgets je Leistungsgruppe, die Staatsbeiträge und die
 Investitionen, 15
@@ -176,44 +157,38 @@ d. Informationen zu den gewerblichen Leistungen und
 e. eine zusammengefasste Aufstellung des Aufwands und des Ertrags der Laufenden Rechnung sowie der
 Investitionsrechnung der Verwaltung und der gerichtlichen Behörden.
 
-Für Gerichte und die ihrer Aufsicht unterstehenden Dienststellen sowie für die Strafverfolgungsbehörden
-kann der Voranschlag gerichts- und dienststellenübergreifend erstellt werden. 15
-2
+2 Für Gerichte und die ihrer Aufsicht unterstehenden Dienststellen sowie für die Strafverfolgungsbehörden
 
+kann der Voranschlag gerichts- und dienststellenübergreifend erstellt werden. 15
 §8
 
 Grundsätze für den Voranschlag
 
-Der Regierungsrat unterbreitet dem Grossen Rat jährlich den Voranschlag. Er übernimmt darin die vom
+1 Der Regierungsrat unterbreitet dem Grossen Rat jährlich den Voranschlag. Er übernimmt darin die vom
+
 Obergericht und vom Verwaltungsgericht zuhanden des Grossen Rates beschlossenen Globalbudgets. 16
-1
 
-2
-
-Der Voranschlag ist nach den Grundsätzen der Vollständigkeit, Klarheit, Wahrheit, Genauigkeit,
+2 Der Voranschlag ist nach den Grundsätzen der Vollständigkeit, Klarheit, Wahrheit, Genauigkeit,
 
 Spezifikation und Sollverbuchung aufzustellen. 17
 
-Der Voranschlag wird nach dem organisatorischen Aufbau der Verwaltung eingeteilt. Für die Gerichte und
+3 Der Voranschlag wird nach dem organisatorischen Aufbau der Verwaltung eingeteilt. Für die Gerichte und
+
 die ihrer Aufsicht unterstehenden Dienststellen sowie für die Strafverfolgungsbehörden kann er nach
 Leistungsgruppen gegliedert werden. Der Regierungsrat legt den Kontenplan fest. 16
-3
-
 § 8a 18
 
 Globalbudget
 
-Das Globalbudget ist der ausgewiesene Saldo zwischen Aufwand und Ertrag je Leistungsgruppe und muss
+1 Das Globalbudget ist der ausgewiesene Saldo zwischen Aufwand und Ertrag je Leistungsgruppe und muss
+
 verbindlich eingehalten werden.
-1
 
-Die Globalbudgets sind Teil des Leistungsauftrags der Dienststellen, der Gerichte sowie der gerichts- und
+2 Die Globalbudgets sind Teil des Leistungsauftrags der Dienststellen, der Gerichte sowie der gerichts- und
+
 dienststellenübergreifenden Leistungsgruppen. 19
-2
 
-3
-
-In besonderen Fällen können auch bewilligte Investitionen im Sinn eines Globalbudgets behandelt werden.
+3 In besonderen Fällen können auch bewilligte Investitionen im Sinn eines Globalbudgets behandelt werden.
 
 § 9 20
 
@@ -221,33 +196,31 @@ Haushaltziele 21
 
 Absatz 1 21
 
-Der Aufwandüberschuss im Voranschlag der Laufenden Rechnung darf höchstens 4 Prozent des
+2 Der Aufwandüberschuss im Voranschlag der Laufenden Rechnung darf höchstens 4 Prozent des
+
 Bruttoertrags einer Einheit der Staatssteuern betragen. 22
-2
 
-Der Voranschlag der Investitionsrechnung ist so festzusetzen, dass sich für die Laufende Rechnung aus der
+3 Der Voranschlag der Investitionsrechnung ist so festzusetzen, dass sich für die Laufende Rechnung aus der
+
 Verzinsung und Abschreibung der Nettoinvestitionen eine tragbare Belastung ergibt.
-3
-
 § 9a 23
 
 Selbstfinanzierungsgrad
 
-Im Sinn von § 9 Absätze 2 und 3 hat der Voranschlag für das Rechnungsjahr 1996 einen
+1 Im Sinn von § 9 Absätze 2 und 3 hat der Voranschlag für das Rechnungsjahr 1996 einen
+
 Selbstfinanzierungsgrad von mindestens 60 Prozent auszuweisen. Der Selbstfinanzierungsgrad ist in den
 folgenden Jahren um mindestens 5 Prozentpunkte pro Rechnungsjahr zu erhöhen und muss in jedem
 Voranschlag ab dem Jahr 2000 mindestens 80 Prozent betragen.
-1
 
-Weist die Staatsrechnung einen tieferen Selbstfinanzierungsgrad aus, als für den entsprechenden
+2 Weist die Staatsrechnung einen tieferen Selbstfinanzierungsgrad aus, als für den entsprechenden
+
 Voranschlag vorgeschrieben war, ist der Selbstfinanzierungsgrad im Voranschlag für das übernächste
 Rechnungsjahr um die fehlenden Prozentpunkte zu erhöhen.
-2
 
-Der Selbstfinanzierungsgrad entspricht der Selbstfinanzierung in Prozenten der Nettoinvestitionen ohne
+3 Der Selbstfinanzierungsgrad entspricht der Selbstfinanzierung in Prozenten der Nettoinvestitionen ohne
+
 Darlehen des Verwaltungsvermögens.
-3
-
 Die Selbstfinanzierung setzt sich zusammen aus:
 a.
 
@@ -259,23 +232,21 @@ c.
 den Abschreibungen auf dem Verwaltungsvermögen und auf dem Bilanzfehlbetrag.
 
 § 10 24
-1
 
 Interne Verrechnungen
 
-Interne Verrechnungen sind Gutschriften und Belastungen zwischen Dienststellen, Gerichten und Anstalten.
+1 Interne Verrechnungen sind Gutschriften und Belastungen zwischen Dienststellen, Gerichten und
 
-25
+Anstalten. 25
 
-Interne Verrechnungen sind vorzunehmen, wenn sie für die Kostentransparenz, für die genaue
+2 Interne Verrechnungen sind vorzunehmen, wenn sie für die Kostentransparenz, für die genaue
+
 Rechnungsstellung gegenüber Dritten, für Spezialfinanzierungen, für die Sicherstellung einer
 wirtschaftlichen Aufgabenerfüllung oder für die Vergleichbarkeit von Rechnungen erforderlich sind. 26
-2
 
-Der Regierungsrat regelt das Nähere durch Verordnung. Er kann insbesondere zur Vermeidung von
+3 Der Regierungsrat regelt das Nähere durch Verordnung. Er kann insbesondere zur Vermeidung von
+
 unverhältnismässigem Aufwand Pauschalbeträge festlegen, die zu verrechnen sind. 26
-3
-
 § 11 27
 
 Voranschlagskredite
@@ -290,36 +261,30 @@ Kreditübertragungen gemacht werden.
 
 Sonstige Voranschlagsposten
 
-Voraussehbarer Aufwand und voraussehbare Ausgaben sind in den Voranschlag aufzunehmen, auch wenn
+1 Voraussehbarer Aufwand und voraussehbare Ausgaben sind in den Voranschlag aufzunehmen, auch wenn
+
 die Rechtsgrundlage fehlt.
-1
 
-2
+2 Sie bleiben gesperrt bis zum Erlass der erforderlichen Rechtsgrundlage. 29
 
-Sie bleiben gesperrt bis zum Erlass der erforderlichen Rechtsgrundlage. 29
-
-3
-
-Rechtsgrundlage sind Gesetze und Dekrete.
+3 Rechtsgrundlage sind Gesetze und Dekrete.
 
 § 12 30
 
 Nachtragskredite
 
-Reichen die Voranschlagskredite gemäss § 11 nicht aus, ist dem Grossen Rat unter Vorbehalt von § 13
+1 Reichen die Voranschlagskredite gemäss § 11 nicht aus, ist dem Grossen Rat unter Vorbehalt von § 13
+
 rechtzeitig ein Nachtragskredit zu beantragen.
-1
 
-Bei Nachtragskrediten für Globalbudgets ist der Antrag zu begründen und wenn notwendig der
+2 Bei Nachtragskrediten für Globalbudgets ist der Antrag zu begründen und wenn notwendig der
+
 Leistungsauftrag pro Leistungsgruppe anzupassen.
-2
-
 § 13 31
-1
 
 Ausnahmen
 
-Nachtragskredite brauchen nicht verlangt zu werden:
+1 Nachtragskredite brauchen nicht verlangt zu werden:
 
 a.
 
@@ -333,17 +298,17 @@ Prozent des Ertrages einer Einheit der Staatssteuer nicht übersteigen,
 d. für freibestimmbaren Aufwand und freibestimmbare Ausgaben, denen im Rechnungsjahr für denselben
 Zweck bestimmte Einnahmen in mindestens gleicher Höhe gegenüberstehen.
 
-Der im Voranschlag für das laufende Rechnungsjahr eingesetzte Steuerertrag dient als Grundlage für die
+2 Der im Voranschlag für das laufende Rechnungsjahr eingesetzte Steuerertrag dient als Grundlage für die
+
 Bestimmung der Zuständigkeit nach Absatz 1c.
-2
 
-Für Aufwand und Ausgaben gemäss Absatz 1 haben der Regierungsrat, das Obergericht und das
+3 Für Aufwand und Ausgaben gemäss Absatz 1 haben der Regierungsrat, das Obergericht und das
+
 Verwaltungsgericht den Grossen Rat bei der Rechnungsablage um Entlastung zu ersuchen. 32
-3
 
-Der Regierungsrat kann Ausgabenbefugnisse, für die er gemäss § 13 Absatz 1c keine Nachtragskredite
+4 Der Regierungsrat kann Ausgabenbefugnisse, für die er gemäss § 13 Absatz 1c keine Nachtragskredite
+
 einholen muss, in bestimmtem Ausmass an die Departemente übertragen. 33
-4
 
 2. Staatsrechnung
 
@@ -351,13 +316,11 @@ einholen muss, in bestimmtem Ausmass an die Departemente übertragen. 33
 
 Rechnungsablage
 
-Der Regierungsrat legt dem Grossen Rat jährlich die Staatsrechnung zur Genehmigung vor. Die Laufende
+1 Der Regierungsrat legt dem Grossen Rat jährlich die Staatsrechnung zur Genehmigung vor. Die Laufende
+
 Rechnung und die Investitionsrechnung sind gleich darzustellen wie im Voranschlag.
-1
 
-2
-
-Die Staatsrechnung enthält namentlich:
+2 Die Staatsrechnung enthält namentlich:
 
 a. für jede Dienststelle und jedes Gericht die Globalrechnung je Leistungsgruppe, die Staatsbeiträge und
 die Investitionen, 35
@@ -368,6 +331,7 @@ c.
 Informationen zur Finanzierung,
 
 d. Informationen zu den gewerblichen Leistungen,
+
 e. eine zusammengefasste Aufstellung des Aufwands und des Ertrags der Laufenden Rechnung sowie der
 Investitionsrechnung der Verwaltung und der gerichtlichen Behörden,
 f.
@@ -383,12 +347,16 @@ i.
 
 eine Übersicht über die zugesicherten Staatsbeiträge,
 
+j.
+
+eine Übersicht über die mit dem Bund abgeschlossenen Programmvereinbarungen, 35a
+
 k. finanzstatistische Angaben. 36
 
-Die Aktiven und Passiven, insbesondere die Grundstücke, die Wertschriften, das Fremdkapital und die
+3 Die Aktiven und Passiven, insbesondere die Grundstücke, die Wertschriften, das Fremdkapital und die
+
 Rückstellungen, sind in Form besonderer Übersichten zu belegen, soweit sich deren Zusammensetzung nicht
 bereits aus der Bestandesrechnung ergibt.
-3
 
 4 Für Gerichte und die ihrer Aufsicht unterstehenden Dienststellen sowie für die Strafverfolgungsbehörden
 
@@ -409,47 +377,46 @@ Spezialfinanzierungen und einem allfälligen Eigenkapital.
 
 Bewertung und Abschreibung der Aktiven
 
-Das Finanzvermögen ist höchstens zum Beschaffungs- oder Herstellungswert zu bilanzieren, zum
-Verkehrswert dann, wenn er tiefer ist. Buchmässige Aufwertungen von Finanzvermögen sind unzulässig.
-1
+1 Das Finanzvermögen ist höchstens zum Beschaffungs- oder Herstellungswert zu bilanzieren, zum
 
-Das Verwaltungsvermögen ist im Sinn einer volkswirtschaftlich angemessenen Selbstfinanzierung mit
+Verkehrswert dann, wenn er tiefer ist. Buchmässige Aufwertungen von Finanzvermögen sind unzulässig.
+
+2 Das Verwaltungsvermögen ist im Sinn einer volkswirtschaftlich angemessenen Selbstfinanzierung mit
+
 jährlichen Raten von mindestens 10 Prozent des Restbuchwertes zulasten der Laufenden Rechnung
 abzuschreiben. Ausgenommen sind Darlehen und Beteiligungen, die nach Massgabe der Vorschriften für das
 Finanzvermögen zu bewerten sind. 40
-2
 
-Verwaltungsvermögen von Anstalten und eigenwirtschaftlich geführten Dienststellen sowie
+3 Verwaltungsvermögen von Anstalten und eigenwirtschaftlich geführten Dienststellen sowie
+
 spezialfinanziertes Verwaltungsvermögen können in Abweichung von Absatz 2 abgeschrieben werden, wenn
 es bundesrechtliche Regelungen oder Bestimmungen in Spezialgesetzen vorsehen oder wenn es sachlich
 angezeigt ist.
-3
-
 § 18 41
 
 Rechnungsüberschüsse
 
-Sofern ein Aufwandüberschuss im Rechnungsabschluss nicht einem allfälligen Eigenkapital belastet werden
-kann, ist er zu aktivieren und längstens innert vier Jahren mittels linearer Abschreibungen von 25 Prozent pro
-Jahr zu tilgen. Bei schlechter Konjunkturlage beträgt die Abschreibungsdauer längstens acht Jahre und die
-lineare Abschreibung mindestens 12,5 Prozent pro Jahr.
-1
+1 Sofern ein Aufwandüberschuss im Rechnungsabschluss nicht einem allfälligen Eigenkapital belastet
 
-Die Konjunkturlage gemäss Absatz 1 wird am realen Wachstum des Bruttoinlandproduktes im
+werden kann, ist er zu aktivieren und längstens innert vier Jahren mittels linearer Abschreibungen von 25
+Prozent pro Jahr zu tilgen. Bei schlechter Konjunkturlage beträgt die Abschreibungsdauer längstens acht
+Jahre und die lineare Abschreibung mindestens 12,5 Prozent pro Jahr.
+
+2 Die Konjunkturlage gemäss Absatz 1 wird am realen Wachstum des Bruttoinlandproduktes im
+
 entsprechenden Rechnungsjahr gemessen. Eine schlechte Konjunkturlage liegt vor, wenn das reale
 Wachstum des Bruttoinlandproduktes des entsprechenden Rechnungsjahres weniger als 0,5 Prozent betrug.
-2
 
-Ertragsüberschüsse sind zur Abtragung des Bilanzfehlbetrages zu verwenden. Ist kein solcher vorhanden, ist
-Verwaltungsvermögen zusätzlich abzuschreiben oder freiverfügbares Eigenkapital zu bilden. Für eine
+3 Ertragsüberschüsse sind zur Abtragung des Bilanzfehlbetrages zu verwenden. Ist kein solcher vorhanden,
+
+ist Verwaltungsvermögen zusätzlich abzuschreiben oder freiverfügbares Eigenkapital zu bilden. Für eine
 anderweitige Verwendung von Ertragsüberschüssen gelten sinngemäss die Vorschriften über den
 Sonderkredit.
-3
 
-Die Beschlussfassung über die Deckung von Aufwandüberschüssen gemäss den Absätzen 1 und 2 und über
+4 Die Beschlussfassung über die Deckung von Aufwandüberschüssen gemäss den Absätzen 1 und 2 und über
+
 die Verwendung von Ertragsüberschüssen gemäss Absatz 3 obliegt dem Grossen Rat. Der Regierungsrat
 stellt Antrag.
-4
 
 3. Integrierter Finanz- und Aufgabenplan 42
 
@@ -462,12 +429,11 @@ Der Regierungsrat unterbreitet dem Grossen Rat gleichzeitig mit dem Voranschlag 
 
 Inhalt
 
-Der Integrierte Finanz- und Aufgabenplan gibt namentlich Aufschluss über die voraussichtliche Aufgabenund Finanzentwicklung in den nächsten vier Jahren.
-1
+1 Der Integrierte Finanz- und Aufgabenplan gibt namentlich Aufschluss über die voraussichtliche Aufgaben-
 
-2
+und Finanzentwicklung in den nächsten vier Jahren.
 
-Der Integrierte Finanz- und Aufgabenplan
+2 Der Integrierte Finanz- und Aufgabenplan
 
 a.
 
@@ -476,11 +442,11 @@ ist nach Hauptaufgaben und innerhalb derselben nach Aufgabenbereichen gegliedert
 b. gibt eine Übersicht über die Aufwendungen (inklusive Investitionen) sowie die Erträge,
 c.
 
-3
+enthält Angaben über die Programmvereinbarungen mit dem Bund, 44a
 
-enthält Finanzkennzahlen und Aussagen zur Entwicklung des Steuerfusses.
+d. enthält Finanzkennzahlen und Aussagen zur Entwicklung des Steuerfusses 44a .
 
-Die Angaben über das erste Jahr der Planungsperiode entsprechen dem Voranschlag.
+3 Die Angaben über das erste Jahr der Planungsperiode entsprechen dem Voranschlag.
 
 4. Sonderkredite
 
@@ -488,30 +454,22 @@ Die Angaben über das erste Jahr der Planungsperiode entsprechen dem Voranschlag
 
 Form und Voraussetzung
 
-1
+1 Sonderkredite werden durch Dekrete oder durch Grossratsbeschlüsse erteilt. 45
 
-Sonderkredite werden durch Dekrete oder durch Grossratsbeschlüsse erteilt. 45
-
-2
-
-Sie sind erforderlich für freibestimmbaren Aufwand und freibestimmbare Ausgaben, die
+2 Sie sind erforderlich für freibestimmbaren Aufwand und freibestimmbare Ausgaben, die
 
 a.
 
 den Betrag von 3 Millionen Franken übersteigen,
 
 b. weniger als 3 Millionen Franken betragen, nicht im Voranschlag oder als Nachtragskredit bewilligt sind
-und für die der Regierungsrat von der Ausgabenbefugnis nach § 13 Absatz 1c nicht Gebrauch gemacht hat.
-46
+und für die der Regierungsrat von der Ausgabenbefugnis nach § 13 Absatz 1c nicht Gebrauch gemacht hat. 46
 
-3
+3 Der Zahlungsbedarf ist jeweils in den jährlichen Voranschlag einzustellen.
 
-Der Zahlungsbedarf ist jeweils in den jährlichen Voranschlag einzustellen.
+4 Bei Vorhaben von erheblicher finanzieller Bedeutung sind, gestützt auf Wirtschaftlichkeitsuntersuchungen,
 
-Bei Vorhaben von erheblicher finanzieller Bedeutung sind, gestützt auf Wirtschaftlichkeitsuntersuchungen,
 in der Botschaft an den Grossen Rat die Folgekosten und deren Finanzierung auszuweisen.
-4
-
 § 22
 
 Zusatzkredit
@@ -519,11 +477,10 @@ Zusatzkredit
 Reicht ein Sonderkredit nicht aus, so ist unter Vorbehalt von § 23 beim Grossen Rat ein Zusatzkredit
 anzufordern.
 § 23 47
-1
 
 Ausnahmen
 
-Zusatzkredite brauchen nicht verlangt zu werden:
+1 Zusatzkredite brauchen nicht verlangt zu werden:
 
 a.
 
@@ -534,28 +491,25 @@ c. für freibestimmbaren nicht voraussehbaren Aufwand und freibestimmbare nicht 
 in Überschreitung eines Sonderkredites je bis zu 10 Prozent der bewilligten Kreditsumme, höchstens jedoch
 1 Million Franken 48 .
 
-Für Aufwand und Ausgaben gemäss Absatz 1 hat der Regierungsrat den Grossen Rat bei der
-Rechnungsablage um Entlastung zu ersuchen.
-2
+2 Für Aufwand und Ausgaben gemäss Absatz 1 hat der Regierungsrat den Grossen Rat bei der
 
+Rechnungsablage um Entlastung zu ersuchen.
 § 24
 
 Kontrolle, Abrechnung und Verfall
 
-Über die Beanspruchung der Sonder- und Zusatzkredite hat die mit der Durchführung des Vorhabens
+1 Über die Beanspruchung der Sonder- und Zusatzkredite hat die mit der Durchführung des Vorhabens
+
 betraute Dienststelle eine Kontrolle zu führen, aus welcher der Stand der eingegangenen und zur Vollendung
 des Vorhabens voraussichtlich noch erforderlichen Verpflichtungen sowie die geleisteten Zahlungen
 jederzeit ersichtlich sind.
-1
 
-Die Abrechnung über die Beanspruchung von Sonder- und Zusatzkrediten ist dem Grossen Rat innert drei
+2 Die Abrechnung über die Beanspruchung von Sonder- und Zusatzkrediten ist dem Grossen Rat innert drei
+
 Jahren nach Inbetriebnahme des Werkes zur Genehmigung vorzulegen. Wird der Kredit bei der Bewilligung
 in seiner Höhe definitiv und abschliessend festgelegt, ist keine Abrechnung vorzulegen. 49
-2
 
-3
-
-Ein nicht beanspruchter Sonderkredit verfällt.
+3 Ein nicht beanspruchter Sonderkredit verfällt.
 
 5. Finanz-, Grundstück- und Raumbeschaffungsgeschäfte 50
 
@@ -566,76 +520,85 @@ Anleihen und Darlehen
 Der Regierungsrat beschliesst die Aufnahme von Anleihen und Darlehen durch den Staat gestützt auf die
 Ermächtigung des Grossen Rates.
 § 26
-1
 
 Bürgschaftsverpflichtungen
 
-Über Bürgschaftsverpflichtungen des Staates beschliesst der Regierungsrat.
+1 Über Bürgschaftsverpflichtungen des Staates beschliesst der Regierungsrat.
 
-Wenn die vom Staat zu übernehmenden Verpflichtungen den Betrag von einer Million Franken übersteigen,
-ist die Genehmigung des Grossen Rates erforderlich.
-2
+2 Wenn die vom Staat zu übernehmenden Verpflichtungen den Betrag von einer Million Franken
 
+übersteigen, ist die Genehmigung des Grossen Rates erforderlich.
 § 27
 
 Genehmigung von Grundstückgeschäften
 
-Rechtsgeschäfte über den entgeltlichen Erwerb und über die Veräusserung von Grundstücken durch den
-Staat bedürfen der Genehmigung des Grossen Rates, wenn der Vertragswert 3 Millionen Franken übersteigt.
-1
+1 Rechtsgeschäfte über den entgeltlichen Erwerb und über die Veräusserung von Grundstücken durch den
 
+Staat bedürfen der Genehmigung des Grossen Rates, wenn der Vertragswert 3 Millionen Franken übersteigt.
 51
 
-Der Veräusserung sind Rechtsgeschäfte gleichgestellt, durch die der Wert des Grundstückes ganz oder
+2 Der Veräusserung sind Rechtsgeschäfte gleichgestellt, durch die der Wert des Grundstückes ganz oder
+
 teilweise umgesetzt wird, wie insbesondere die Begründung eines Baurechts (Art. 779 ZGB) 52 .
-2
 
-Der Vertragswert entspricht dem Wert der Leistungen des Erwerbers, mindestens jedoch dem Katasterwert
+3 Der Vertragswert entspricht dem Wert der Leistungen des Erwerbers, mindestens jedoch dem Katasterwert
+
 des Grundstücks, das der Staat erwirbt, veräussert oder belastet.
-3
-
 § 28 53
 
 Ermächtigung zum Grundstückerwerb und zur Büroraumbeschaffung
 
-Der Grosse Rat kann den Regierungsrat mit Dekret ermächtigen, für den Staat bis zu einem bestimmten
+1 Der Grosse Rat kann den Regierungsrat mit Dekret ermächtigen, für den Staat bis zu einem bestimmten
+
 Gesamtbetrag, jedoch für höchstens 10 Millionen Franken im Jahr, Rechtsgeschäfte über den Erwerb von
 Grundstücken oder zur Beschaffung von Büroraum für die kantonale Verwaltung mit einem Vertragswert
 von mehr als 3 Millionen Franken abzuschliessen.
-1
 
-Aufgrund dieser Ermächtigung getätigte Rechtsgeschäfte bedürfen keiner Genehmigung des Grossen Rates.
+2 Aufgrund dieser Ermächtigung getätigte Rechtsgeschäfte bedürfen keiner Genehmigung des Grossen Rates.
+
 Der Regierungsrat hat jedoch Rechtsgeschäfte über den Erwerb von Grundstücken der Aufsichts- und
 Kontrollkommission zu melden. 54
-2
-
 § 29
 
 Übrige Finanzgeschäfte
 
-Sofern dieses Gesetz nichts anderes bestimmt, beschliesst der Regierungsrat über die Anlage des
-Finanzvermögens.
-1
+1 Sofern dieses Gesetz nichts anderes bestimmt, beschliesst der Regierungsrat über die Anlage des
 
-Die kreditrechtliche Befugnis zum Abschluss von Rechtsgeschäften über die Beteiligungen an
+Finanzvermögens.
+
+2 Die kreditrechtliche Befugnis zum Abschluss von Rechtsgeschäften über die Beteiligungen an
+
 Unternehmungen mit öffentlichen Aufgaben richtet sich unter Vorbehalt von Absatz 3 nach den Vorschriften
 über den Sonderkredit.
-2
 
-Über die Erhöhung bestehender Beteiligungen durch Ausübung von Bezugsrechten entscheidet der
+3 Über die Erhöhung bestehender Beteiligungen durch Ausübung von Bezugsrechten entscheidet der
+
 Regierungsrat.
-3
 
-6. Staatsbeiträge
+6. Staatsbeiträge und Programmvereinbarungen 54a
 
 § 30 55
 
-Staatsbeiträge an Bauvorhaben
+Bewilligung und Ausrichtung von Staatsbeiträgen
 
-Für die Ausrichtung von Staatsbeiträgen gelten die Vorschriften des Staatsbeitragsgesetzes vom 17.
-September 1996.
+1 Der Grosse Rat stellt im Voranschlag jährlich Mittel für die Staatsbeiträge bereit. Er kann diese Mittel für
 
-§§ 31–33 56
+einzelne Sachbereiche in Sammelrubriken bewilligen. Die Zusicherung von Staatsbeiträgen ab 3 Millionen
+Franken bedarf nach Massgabe der Staatsverfassung eines Dekrets.
+
+2 Für die Ausrichtung der Staatsbeiträge sind die Vorschriften des Staatsbeitragsgesetzes vom 17. September
+
+1996 55a massgeblich, soweit nicht besondere eidgenössische, interkantonale oder kantonale Vorschriften
+bestehen.
+§ 31 55b
+
+Programmvereinbarungen mit dem Bund
+
+1 Programmvereinbarungen mit dem Bund schliesst der Regierungsrat ab.
+
+2 Der Grosse Rat bewilligt die dafür erforderlichen Mittel, soweit nötig, mit Grossratsbeschluss.
+
+§§ 32 und 33 56
 
 III. Organisation und Verfahren
 
@@ -645,13 +608,9 @@ III. Organisation und Verfahren
 
 Finanzdepartement
 
-1
+1 Das Finanzdepartement leitet unter Aufsicht des Regierungsrates den Finanzhaushalt des Staates.
 
-Das Finanzdepartement leitet unter Aufsicht des Regierungsrates den Finanzhaushalt des Staates.
-
-2
-
-Es hat namentlich folgende Aufgaben und Befugnisse:
+2 Es hat namentlich folgende Aufgaben und Befugnisse:
 
 a.
 
@@ -659,6 +618,7 @@ Erlass von Weisungen an die Dienststellen über die Finanzverwaltung,
 
 b. Entwurf von Voranschlag und Nachtragskreditbegehren, Staatsrechnung und Integriertem Finanz- und
 Aufgabenplan zuhanden des Regierungsrates, 57
+
 c.
 
 Mitbericht an den Regierungsrat zu Vorlagen mit finanziellen Auswirkungen, 57
@@ -677,29 +637,26 @@ kurzfristige Anlage verfügbarer Mittel unter besonderer Berücksichtigung der S
 
 Dienststellen
 
-Jede Dienststelle ist verantwortlich für die sorgfältige, wirtschaftliche, wirksame und sparsame Verwendung
-der ihr anvertrauten Kredite und Vermögenswerte. Die Dienststelle ist verpflichtet, eine Kostenrechnung und
-eine Anlagebuchhaltung zu führen. Sie führt hierüber Kontrolle und hat Rechenschaft abzulegen. 59
-1
+1 Jede Dienststelle ist verantwortlich für die sorgfältige, wirtschaftliche, wirksame und sparsame
 
-Die Kredite dürfen nur für die bewilligten Zwecke und im Rahmen des unerlässlichen Bedarfs verwendet
+Verwendung der ihr anvertrauten Kredite und Vermögenswerte. Die Dienststelle ist verpflichtet, eine
+Kostenrechnung und eine Anlagebuchhaltung zu führen. Sie führt hierüber Kontrolle und hat Rechenschaft
+abzulegen. 59
+
+2 Die Kredite dürfen nur für die bewilligten Zwecke und im Rahmen des unerlässlichen Bedarfs verwendet
+
 werden.
-2
 
-Verwaltet eine Dienststelle Kredite, die den Bedürfnissen anderer Dienststellen dienen, so prüft sie deren
+3 Verwaltet eine Dienststelle Kredite, die den Bedürfnissen anderer Dienststellen dienen, so prüft sie deren
+
 Begehren auf ihre Notwendigkeit. Die den Kredit anfordernde Dienststelle trägt die Verantwortung für die
 Krediteinhaltung.
-3
 
-4
-
-Der Regierungsrat bestimmt, bis zu welchem Betrag Dienststellen über Kredite verfügen können. 60
+4 Der Regierungsrat bestimmt, bis zu welchem Betrag Dienststellen über Kredite verfügen können. 60
 
 Absatz 5 59
 
-6
-
-Diese Vorschriften gelten auch für die Gerichte. 61
+6 Diese Vorschriften gelten auch für die Gerichte. 61
 
 Zwischentitel 62
 §§ 37–42 62
@@ -715,6 +672,7 @@ a.
 das Finanzgesetz vom 9. März 1859, 63
 
 b. das Dekret über die Einführung der Finanzkontrolle vom 4. Februar 1947, 64
+
 c.
 
 das Reglement über die Finanzkontrolle des Kantons Luzern vom 13. Juni 1947, 65
@@ -748,7 +706,7 @@ Der Staatsschreiber: Franz Schwegler
 1 SRL Nr. 1
 2 Fassung des Ingresses gemäss Änderung vom 3. Juli 2000, in Kraft seit dem 1. Januar 2001 (G 2000 359).
 3 GR 1977 34
-4 Fassung gemäss Umwandlungsgesetz vom 8. Mai 2000, in Kraft seit dem 9. März 2001 (G 2000 305).
+4 Fassung gemäss Spitalgesetz vom 11. September 2006, in Kraft seit dem 1. Januar 2008 (G 2007 95).
 5 Fassung gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125).
 6 SR 101
 7 Fassung gemäss Änderung vom 3. Juli 2000, in Kraft seit dem 1. Januar 2001 (G 2000 359).
@@ -786,6 +744,7 @@ gefasst und Absatz 3 eingefügt.
 34 Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 205).
 35 Gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205), wurden die Unterabsätze a und b neu gefasst und
 Absatz 4 wurde eingefügt.
+35a Eingefügt durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 36 Gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125), wurde Absatz 2 neu
 gefasst und Absatz 4 aufgehoben.
 37 Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 205).
@@ -796,6 +755,8 @@ gefasst und Absatz 4 aufgehoben.
 42 Fassung gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125).
 43 Fassung gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125).
 44 Fassung gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125).
+44a Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurde ein neuer Unterabsatz c eingefügt
+und der bisherige Unterabsatz c wurde zu Unterabsatz d.
 45 Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 205).
 46 Fassung gemäss Organisationsgesetz vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263).
 47 Fassung gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 205).
@@ -803,11 +764,15 @@ gefasst und Absatz 4 aufgehoben.
 49 Gemäss Änderung vom 22. Juni 1987, in Kraft seit dem 1. Januar 1988 (G 1987 205), wurde in Absatz 2 ein zweiter Satz eingefügt.
 50 Fassung gemäss Organisationsgesetz vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263).
 51 Fassung gemäss Organisationsgesetz vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263).
+
 52 SR 210
 53 Fassung gemäss Organisationsgesetz vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263).
-
 54 Fassung gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125).
-55 Fassung gemäss Staatsbeitragsgesetz vom 17. September 1996, in Kraft seit dem 1. Januar 1997 (G 1996 275).
+54a Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+55 Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+55a SRL Nr. 601
+55b Eingefügt durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). Der ursprüngliche § 31 wurde
+durch das Staatsbeitragsgesetz vom 17. September 1996 aufgehoben.
 56 Aufgehoben durch Staatsbeitragsgesetz vom 17. September 1996, in Kraft seit dem 1. Januar 1997 (G 1996 275).
 57 Fassung gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125).
 58 Aufgehoben durch Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125).
@@ -877,25 +842,6 @@ geändert
 
 2.
 
-3.
-
-4.
-5.
-6.
-7.
-
-8.
-9.
-
-10.
-11.
-
-G über die
-Arbeitslosenversicherung
-und die
-Arbeitslosenhilfe
-Organisationsgesetz
-
 15. 3. 88
 
 K 1988 362
@@ -955,14 +901,49 @@ K 2004 716
 
 G 2004 308
 
+11.
+
+Finanzkontrollgesetz
+Änderung
+
 2. 5. 05
 
 K 2005 1104
 
 G 2005 205
 
-Finanzkontrollgesetz
+12.
+13.
+
+Spitalgesetz
 Änderung
+
+11. 9. 06
+10. 9. 07
+
+K 2006 2129
+K 2007 2468
+
+G 2007 95
+G 2007 342
+
+3.
+
+4.
+5.
+6.
+7.
+
+8.
+9.
+
+10.
+
+G über die
+Arbeitslosenversicherung
+und die
+Arbeitslosenhilfe
+Organisationsgesetz
 
 1
 
@@ -979,6 +960,10 @@ Zwischentitel vor § 37;
 §§ 37–42
 §§ 7a, 8, 8a, 10, 11, 13,
 14, 36
+§1
+§§ 14, 20, Zwischentitel
+vor § 30, § 30
+§ 31
 
 eingefügt
 geändert
@@ -995,3 +980,6 @@ geändert
 eingefügt
 aufgehoben
 geändert
+geändert
+geändert
+eingefügt
