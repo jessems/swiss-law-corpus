@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "387.21"
 title: "Verordnung zur Interkantonalen Vereinbarung für soziale Einrichtungen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/70406/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/70408/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13916"
 format: "pdf"
 ---
@@ -28,7 +28,7 @@ anerkannt werden:
 a) Kinder- und Jugendheime, die von politischen Gemeinden geführt werden;
 b) private Kinder- und Jugendheime sowie heilpädagogische Gross- und
 Pflegefamilien mit einer kantonalen Betriebsbewilligung;
-c) ...
+c) Sonderschulen, die vom Kanton anerkannt sind;
 d) Einrichtungen für erwachsene Personen mit Behinderungen, die vom
 Kanton geführt werden oder über eine kantonale Betriebsbewilligung
 verfügen.
@@ -240,11 +240,12 @@ Diese Verordnung wird ab 1. März 1989 angewendet.
 2 nGS 24-11. In Vollzug ab 1. März 1989. Geändert durch Nachtrag vom
 23. Januar 1996, nGS 31-11; Abschnitt II des Nachtrags zur V über die
 privaten Alters- und Pflegeheime vom 26. Mai 1999, nGS 34-65 (sGS
-381.18); II. Nachtrag vom 19. Dezember 2006, nGS 42-16.
+381.18); II. Nachtrag vom 19. Dezember 2006, nGS 42-16; Abschnitt II des
+IV. Nachtrags zur Sonderschulverordnung vom 11. Dezember 2007, nGS 436 (sGS 213.951).
 3 sGS 381.1.
 4 Ingress geändert durch Nachtrag zur V über die privaten Alters- und
 Pflegeheime.
-5 Fassung gemäss II. Nachtrag.
+5 Geändert durch IV. Nachtrag zur Sonderschulverordnung.
 6 sGS 381.31.
 7 Fassung gemäss II. Nachtrag.
 8 sGS 381.31.
@@ -276,14 +277,16 @@ Pflegeheime.
 31 Fassung gemäss II. Nachtrag.
 32 SR 851.1.
 33 sGS 381.1.
-34 sGS 962.1.
-35 Fassung gemäss II. Nachtrag.
 
+34
+35
 36
 37
 38
 39
 
+sGS 962.1.
+Fassung gemäss II. Nachtrag.
 sGS 143.2.
 Fassung gemäss II. Nachtrag.
 Fassung gemäss II. Nachtrag.
