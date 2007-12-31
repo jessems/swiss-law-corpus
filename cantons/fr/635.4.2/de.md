@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.4.2"
 title: "Gesetz betreffend die Besteuerung der Schiffe"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/19217/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/19219/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4459"
 format: "pdf"
 ---
@@ -41,8 +41,11 @@ Anpassung um wenigstens einen Zehntel rechtfertigt.
 Referenzindexes vom Monat Januar 1991, nämlich 125,7 Punkte
 (Dezember 1982 = 100 Punkte).
 Art. 2
+
 Steuersubjekt
+
 1 Die Steuer ist von jedem Schiffshalter zu entrichten.
+
 1
 
 Besteuerung der Schiffe – G
@@ -66,22 +69,33 @@ für jedes Schiff zu entrichtenden Steuer zuständig.
 2 Es ist auch mit dem Steuerbezug beauftragt.
 Art. 5
 Zahlungsart
-1 Die gesamte Steuer für die Schiffe ist am 1. April oder bei der
+Die gesamte Steuer für die Schiffe ist am 1. April oder bei der
 Aushändigung der Betriebsbewilligung und der Kontrollnummer zu
 bezahlen.
 2 Sie wird nicht zurückerstattet.
+1
+
 Art. 6
+
 Nichtbezahlung der Steuer
+
 1 Bei Nichtbezahlung der Steuer wird die Kontrollnummer annulliert.
 2 Die Betriebsbewilligung wird entzogen.
+
 Art. 7
+
 Verjährung der Besteuerung und der Steuerforderung
+
 1 Das Recht zur Besteuerung eines im Kanton angelegten Schiffes erlischt
+
 fünf Jahre nach Ablauf der Steuerperiode.
+
 2 Die Steuerforderung des Kantons gegenüber dem Schiffshalter und dem
+
 Eigentümer, ebenso wie die Rückerstattungsforderung des Halters für
 zuviel bezahlte Steuern, verjährt fünf Jahre nach Ablauf des Jahres, in
 welchem die Steuer- oder Rückerstattungsforderung entstanden ist.
+
 Art. 8
 Wohnsitzwechsel
 Die Schiffshalter sind verpflichtet, dem Amt für Strassenverkehr und
@@ -103,15 +117,20 @@ Rechtsmittel
 1 Gegen Verfügungen, welche die Steuer festsetzen, kann innert dreissig
 Tagen bei der Behörde, welche die angefochtene Verfügung getroffen hat,
 Einsprache erhoben werden.
-2
-Die Einspracheentscheide sind mit Beschwerde an das
-Verwaltungsgericht anfechtbar.
+2 Die Einspracheentscheide sind mit Beschwerde an das Kantonsgericht
+anfechtbar.
 Art. 10
+
 Strafbestimmungen
+
 1 Wer den Bestimmungen dieses Gesetzes zuwiderhandelt, wird mit einer
+
 Busse von 50 bis 200 Franken bestraft.
-2 Die Busse wird vom Oberamtmann gemäss der Strafprozessordnung
+Die Busse wird vom Oberamtmann gemäss der Strafprozessordnung
 ausgesprochen.
+
+2
+
 Art. 11
 Schlussbestimmung
 Der Staatsrat ist mit dem Vollzug dieses Gesetzes beauftragt. Er bestimmt

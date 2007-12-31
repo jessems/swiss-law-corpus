@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.4.2"
 title: "Gesetz betreffend die Besteuerung der Schiffe"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/19217/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/19219/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4459"
 format: "pdf"
 ---
@@ -41,7 +41,9 @@ justifier une adaptation d’un dixième au moins.
 l’indice de référence du mois de janvier 1991, soit 125,7 points (décembre
 1982 = 100 points).
 Art. 2
+
 Sujet de l’impôt
+
 1 L’impôt est dû par tout détenteur de bateau.
 
 1
@@ -60,24 +62,42 @@ Période d’imposition
 L’impôt est prélevé chaque année pour la période du 1er avril au 31 mars
 de l’année suivante.
 Art. 4
+
 Taxation
+
 1 L’Office de la circulation et de la navigation est compétent pour fixer
+
 l’impôt dû pour chaque bateau.
+
 2 Il est également chargé de la perception des impôts.
+
 Art. 5
+
 Mode de paiement
+
 1 L’impôt dû pour les bateaux est payé en une fois le 1er avril ou lors de la
+
 délivrance du permis de navigation et du numéro de matricule.
+
 2 Il n’est pas remboursable.
+
 Art. 6
+
 Non-paiement de l’impôt
+
 1 Le numéro de matricule est annulé en cas de non-paiement de l’impôt.
 2 Le permis de navigation est retiré.
+
 Art. 7
+
 Péremption et prescription
+
 1 Le droit d’imposer un bateau stationné dans le canton s’éteint cinq ans
+
 après la fin de la période d’imposition.
+
 2 La créance d’impôt de l’Etat contre le détenteur et le propriétaire, de
+
 même que la créance du détenteur au remboursement des impôts payés en
 trop, se prescrit par cinq ans dès la fin de l’année au cours de laquelle est
 née la créance fiscale ou la créance en remboursement.
@@ -103,13 +123,15 @@ Voies de droit
 1 Les décisions fixant l’impôt peuvent, dans les trente jours, faire l’objet
 d’une réclamation auprès de l’autorité qui a pris la décision attaquée.
 2 Les décisions sur réclamation sont sujettes à recours au Tribunal
-administratif.
+cantonal.
 Art. 10
 Dispositions pénales
-1 Celui qui contrevient aux dispositions de la présente loi est passible
+Celui qui contrevient aux dispositions de la présente loi est passible
 d’une amende de 50 à 200 francs.
 2 L’amende est prononcée par le préfet conformément au code de
 procédure pénale.
+1
+
 Art. 11
 Disposition finale
 Le Conseil d’Etat est chargé de l’exécution de la présente loi et en fixe la
