@@ -4,8 +4,8 @@ sr: "161.51"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/2391_2391_2391"
 title: "Ordonnance du 16 octobre 1991 sur les droits politiques des Suisses de l'étranger"
 lang: "fr"
-version: "2002-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2391_2391_2391/20020801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2391_2391_2391-20020801-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2391_2391_2391/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2391_2391_2391-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -69,8 +69,9 @@ de vote) et canton dont cette commune fait partie.
 communes d’origine ou de domicile antérieur. Si le droit cantonal prévoit un registre
 central, la commune municipale dans laquelle se trouve ce registre est considérée
 comme commune de vote.
-4 La commune de vote ne peut être changée tant que le Suisse de l’étranger est immatriculé auprès de la même représentation.
+4 La commune de vote ne peut être changée tant que le Suisse de l’étranger est
 
+immatriculé auprès de la même représentation.
 Art. 2
 
 Transmission de l’inscription
@@ -85,7 +86,6 @@ RS 161.5
 1
 
 161.51
-
 Art. 3
 
 Droits politiques
@@ -94,21 +94,22 @@ Renouvellement de l’inscription
 
 1 Les Suisses de l’étranger qui désirent continuer à exercer leurs droits politiques
 
-renouvellent leur inscription soit par écrit soit en se présentant personnellement
-avant l’échéance d’un délai de quatre ans directement auprès de leur commune de
-vote.
+renouvellent leur inscription soit par écrit soit en se présentant personnellement avant
+l’échéance d’un délai de quatre ans directement auprès de leur commune de vote.
 1bis L’inscription peut aussi être renouvelée au moyen d’une carte préimprimée. Une
 fois par année au moins, la commune de vote en joint une au matériel de vote adressé
 aux Suisses de l’étranger ayant le droit de vote. La carte doit être renvoyée signée et
 datée.2
-2 Si ce renouvellement n’a pas lieu, la commune de vote le communique à la représentation suisse et aux autres communes d’origine concernées.
+2 Si ce renouvellement n’a pas lieu, la commune de vote le communique à la repré-
 
+sentation suisse et aux autres communes d’origine concernées.
 Art. 4
 
 Inscription au registre des électeurs
 
 Dès réception de la demande d’inscription, la commune de vote enregistre le Suisse
-de l’étranger dans son registre des électeurs, pour autant qu’il ne soit pas déjà enregistré dans le registre d’une autre commune.
+de l’étranger dans son registre des électeurs, pour autant qu’il ne soit pas déjà
+enregistré dans le registre d’une autre commune.
 Art. 5
 
 Confirmation de l’inscription
@@ -118,15 +119,15 @@ Confirmation de l’inscription
 spéciale, leur inscription au registre des électeurs ainsi que le renouvellement de leur
 inscription prévu à l’art. 3.
 2 La commune de vote communique un éventuel refus d’inscription dûment motivé à
-la personne, à la représentation suisse ainsi qu’aux autres communes d’origine concernées.
 
+la personne, à la représentation suisse ainsi qu’aux autres communes d’origine concernées.
 Art. 6
 
 Départs et radiation d’office
 
 La représentation suisse signale à la commune de vote ainsi qu’aux communes
-d’origine les personnes qui ont quitté l’arrondissement consulaire ainsi que celles
-qui ont été radiées d’office du registre consulaire.
+d’origine les personnes qui ont quitté l’arrondissement consulaire ainsi que celles qui
+ont été radiées d’office du registre consulaire.
 Art. 7
 
 Changement de domicile à l’intérieur de l’arrondissement consulaire
@@ -145,7 +146,7 @@ renouvellement de l’inscription au sens de l’art. 3.
 Introduit par le ch. I de l’O du 14 juin 2002, en vigueur depuis le 1er août 2002
 (RO 2002 1758).
 
-Suisses de l'étranger – O
+Suisses de l’étranger – O
 
 Art. 8
 
@@ -198,8 +199,8 @@ Envoi du matériel de vote
 
 seil fédéral, directement au domicile du Suisse de l’étranger.
 2 L’envoi du matériel est effectué par voie aérienne. Sur le continent européen, le
-matériel peut être envoyé par voie de terre pour autant que la participation aux
-votations et élections ne soit pas compromise.
+
+matériel peut être envoyé par voie de terre pour autant que la participation aux votations et élections ne soit pas compromise.
 3 Si l’électeur reçoit trop tard un matériel de vote qui a quitté la Suisse à temps ou si
 
 son bulletin de vote arrive trop tard dans la commune de vote, il ne peut faire valoir
@@ -219,7 +220,6 @@ RS 161.5
 3
 
 161.51
-
 Art. 12
 
 Droits politiques
@@ -248,10 +248,12 @@ Vote en Suisse
 
 ques le notifient à leur commune de vote soit par écrit, soit en s’y présentant.
 2 La commune de vote n’envoie pas le matériel de vote à l’étranger si la notification
-au sens de l'al. 1 lui est parvenue au moins six semaines avant les votations ou élections.
-3 Les Suisses de l’étranger retirent leur matériel de vote personnellement pendant les
-heures de bureau auprès du bureau du registre des électeurs de la commune de vote.
 
+au sens de l’al. 1 lui est parvenue au moins six semaines avant les votations ou
+élections.
+3 Les Suisses de l’étranger retirent leur matériel de vote personnellement pendant les
+
+heures de bureau auprès du bureau du registre des électeurs de la commune de vote.
 Art. 15
 
 Vote par procuration
@@ -272,13 +274,15 @@ Référendums et initiatives
 demandes de référendum en matière fédérale indiquent sur la liste des signatures leur
 commune de vote et le canton correspondant.
 2 Comme domicile, ils indiquent leur adresse à l’étranger (en précisant le pays et la
+
 commune).
 3 L’attestation de la qualité d’électeur par la commune de vote est considérée comme
+
 renouvellement de l’inscription au sens de l’art. 3.
 
 4
 
-Suisses de l'étranger – O
+Suisses de l’étranger – O
 
 Section 4
 
