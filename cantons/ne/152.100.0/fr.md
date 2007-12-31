@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.0"
 title: "Arrêté fixant les attributions et l'organisation des départements et de la chancellerie d'Etat"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/60431/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/60433/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11437"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ fixant les attributions et l'organisation des départements
 et de la chancellerie d'Etat
 
 Etat au
-1er janvier 2006
+1er janvier 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
@@ -76,26 +76,28 @@ rattachés.
 
 Les services peuvent se subdiviser en offices ou autres unités administratives.
 
-Tâches générales Art. 4 Le Département de la justice, de la sécurité et des finances (DJSF)
+Tâches générales Art. 42) Le Département de la justice, de la sécurité et des finances (DJSF)
 des départements
 assume les tâches dévolues à l'Etat dans les domaines de la justice, de la
 1. Département de
 la justice, de la police, de la sécurité civile et militaire, de l'exécution des peines, des finances,
 sécurité et des des contributions publiques, des services juridiques, de la gestion du
 finances
-personnel, de l'organisation, du traitement de l'information, de la politique
+personnel, de l'organisation, de l'informatique, de la politique familiale et de
 
-familiale et de l'égalité, ainsi qu'en matière de communes, de caisse de
-pensions et de relations entre les Eglises et l'Etat.
+l'égalité, ainsi qu'en matière de communes, de caisse de pensions et de
+relations entre les Eglises et l'Etat.
 
 FO 2005 No 40
 1)
 RSN 152.100
+2)
+Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
 
 1
 
 152.100.0
-2. Département de Art. 52) Le Département de la santé et des affaires sociales (DSAS) assume
+2. Département de Art. 53) Le Département de la santé et des affaires sociales (DSAS) assume
 la santé et des
 les tâches dévolues à l'Etat dans les domaines de la santé publique, de l'action
 affaires sociales
@@ -114,7 +116,7 @@ de l'environnement, de la nature, des forêts, de la faune ainsi que dans ceux
 relatifs au cadastre, au registre foncier, aux automobiles, à la navigation, aux
 bâtiments et au logement.
 
-4. Département de Art. 73)
+4. Département de Art. 74)
 l'économie
 
 Le Département de l'économie (DEC) assume les tâches dévolues à
@@ -161,7 +163,7 @@ l'objet d'une annexe au présent arrêté.
 Abrogation
 
 Art. 12 L'arrêté fixant les attributions et l'organisation des départements et de
-la chancellerie, du 13 mai 19974), est abrogé.
+la chancellerie, du 13 mai 19975), est abrogé.
 
 Entrée en vigueur
 
@@ -176,9 +178,9 @@ Le présent arrêté entre en vigueur le 31 mai 2005.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-2)
 3)
 4)
+5)
 
 2
 
@@ -189,7 +191,7 @@ FO 1997 N° 36
 152.100.0
 ANNEXE
 NOUVELLE STRUCTURE DE L'ADMINISTRATION CANTONALE
-DÈS LE 31 MAI 20055)
+DÈS LE 31 MAI 20056)
 (loi portant révision de la loi sur l'organisation du Conseil d'Etat
 et de l'administration cantonale, du 25 janvier 2005)
 Composition des départements et de la chancellerie
@@ -229,16 +231,16 @@ Office de l'impôt à la source
 Service juridique
 Service des ressources humaines
 Office de la formation continue
-Service du traitement de l'information
+Service informatique de l'Entité neuchâteloise
 Bureau de gestion des bases de données
 Administration de la Caisse de pensions de l'Etat de Neuchâtel
 Service de la gérance des immeubles
 Service des communes
-5)
+6)
 
-Teneur selon A du 6 juin 2005 (FO 2005 N° 43) et A du 21 septembre 2005 (FO 2005 N° 74)
+Teneur selon A du 6 juin 2005 (FO 2005 N° 43), A du 21 septembre 2005 (FO 2005 N° 74)
 er
-avec effet au 1 janvier 2006
+avec effet au 1 janvier 2006 et A du 10 décembre 2007 (FO 2007 N° 94)
 
 3
 
