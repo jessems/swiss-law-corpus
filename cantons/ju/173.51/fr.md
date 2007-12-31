@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "173.51"
 title: "Décret sur la Caisse de pensions de la République et Canton du Jura"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/50016/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/50023/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9453"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ du 12 février 1981
 
 Le Parlement de la République et Canton du Jura,
 vu l'article 38 de la loi du 26 octobre 1978 sur le statut des magistrats et
-fonctionnaires de la République et Canton du Jura1) ,
+fonctionnaires de la République et Canton du Jura1),
 arrête :
 
 CHAPITRE PREMIER : Dispositions générales
@@ -76,15 +76,24 @@ public est soumis aux mêmes dispositions.
 
 Ne sont pas assurés à la Caisse :
 
-a) les personnes qui dépassent l'âge fixé pour l'obtention de la retraite;
-b) les personnes engagées pour une durée limitée ne dépassant pas trois
-mois;
-c) les apprentis;
-d) les stagiaires;
-e) les personnes autorisées par le conseil à rester membres d'une autre
+a)
+les personnes qui dépassent l'âge fixé pour l'obtention de la retraite;
+35)
+les personnes engagées pour une durée limitée ne dépassant pas trois
+b)
+mois; en cas de prolongation des rapports de travail au-delà de trois
+mois, l'affiliation à la Caisse prend effet au moment où la prolongation a
+été convenue;
+c)
+les apprentis;
+d)
+les stagiaires;
+e)
+les personnes autorisées par le conseil à rester membres d'une autre
 caisse, si les dispositions réglementaires de celle-ci le permettent et si
 l'ancien employeur y consent;
-f) en principe, les personnes qui n'exercent pas leur activité principale au
+f)
+en principe, les personnes qui n'exercent pas leur activité principale au
 service de l'Etat, de l'enseignement ou des institutions affiliées.2)
 4
 
@@ -101,9 +110,34 @@ risques d'invalidité et de décès.7)
 B. Date
 d'affiliation
 
-Art. 5 L'affiliation à la Caisse intervient le jour de l'entrée en service.
+Art. 535) Sous réserve de l'article 4, alinéa 3, lettre b, l'affiliation à la Caisse
+intervient le jour de l'entrée en service, mais au plus tôt le 1er janvier qui suit la
+date du 17ème anniversaire.
 
-C. Déclaration de
+C. Congé non
+payé
+
+Art. 5a36) 1 L'assuré au bénéfice d'un congé non payé reste affilié à la Caisse
+si la durée du congé ne dépasse pas deux ans.
+
+2
+
+173.51
+
+2
+
+Pendant la durée du congé non payé, l'assuré doit au moins s'acquitter de la
+cotisation risque égale à 3 % de son dernier traitement assuré.
+3
+
+En outre, l'assuré a la possibilité de maintenir sa couverture d'assurance en
+cas de retraite, de décès et d'invalidité en s'acquittant de la cotisation
+ordinaire totale (part de l'assuré et part de l'employeur).
+4
+
+Si l'assuré décide de ne pas s'acquitter de la cotisation ordinaire totale
+conformément à l'alinéa 3, la durée d'assurance est réduite en conséquence.
+D. Déclaration de
 santé
 1. Principe
 
@@ -115,17 +149,13 @@ la Caisse.2)
 Au vu de la déclaration de santé et sur l'avis du médecin-conseil, la Caisse
 peut exiger que le nouvel affilié se soumette à l'examen d'un médecin désigné
 par la Caisse ou agréé par elle, et aux frais d'icelle.
-
-2
-
-173.51
 2. Réserve
 médicale
 
 Art. 78) 1 Selon le résultat de l'examen médical, des réserves peuvent être
 imposées pour l'assurance-invalidité et l'assurance-décès; la décision est
-communiquée à l'intéressé par écrit, au plus tard dans les soixante jours qui
-suivent l'examen médical.
+communiquée à l'intéressé par écrit, au plus tard dans les nonante jours qui
+suivent l'examen médical.35)
 2
 
 Les réserves éventuelles sont limitées à cinq ans; la durée et l'objet desdites
@@ -138,6 +168,10 @@ causes de l'invalidité ou du décès sont les mêmes que celles qui ont motivé
 un examen médical ou l'imposition des réserves, la Caisse verse à l'assuré ou
 à ses survivants les prestations calculées selon la LPP, ou, s'il n'y a pas droit,
 la créance de libre passage.
+3bis
+
+La réduction des prestations au minimum LPP prévue à l'alinéa 3 est
+viagère.36)
 4
 
 Si les causes de l'invalidité ou du décès sont étrangères à l'imposition des
@@ -146,13 +180,30 @@ réserves, ces dernières sont sans effet.
 
 La réserve médicale est sans effet sur les prestations découlant d'un libre
 passage et/ou d'un rachat.
+
+3
+
+173.51
+
 3. Réticence
 
-Art. 7a9) 1 Si, lors de son entrée, un assuré a répondu de façon inexacte à
-des questions se rapportant à son état de santé ou a dissimulé une maladie
-ou une infirmité et que l'invalidité ou le décès est en relation avec cette
-réticence, la Caisse verse les prestations selon la LPP ou, s'il n'y a pas droit,
-la créance de libre passage.
+Art. 7a9) 1 Si, lors de son entrée, un assuré a répondu de façon inexacte ou
+incomplète à des questions posées par écrit se rapportant à son état de santé
+et que l'invalidité ou le décès est en relation avec cette réticence, la Caisse
+verse les prestations minimales selon la LPP ou, s'il n'y a pas droit, la créance
+de libre passage.35)
+1bis
+
+La réduction des prestations au minimum LPP prévue à l'alinéa 1 est
+viagère.36)
+
+1ter
+
+La Caisse doit notifier la réduction des prestations dans un délai de 180
+jours à compter de la connaissance des faits fondant la réticence. Le droit
+d'invoquer la réticence se prescrit dans tous les cas par dix ans à compter de
+la date d'affiliation.36)
+
 2
 
 La réticence est sans effet sur les prestations découlant d'un libre passage
@@ -170,9 +221,6 @@ L'âge terme correspond à celui fixé par la loi fédérale sur l'assuranceviei
 Pour le corps enseignant, l'âge terme est la fin du semestre scolaire la plus
 proche de l'âge prévu à l'alinéa 2.
 
-3
-
-173.51
 4
 
 La pension de retraite est servie même si le pensionné exerce une activité
@@ -190,6 +238,11 @@ quinze jours comptant pour un mois.
 Les années et fractions d'année durant lesquelles l'assuré est au bénéfice
 de la pension d'invalidité versée par la Caisse comptent également comme
 années d'affiliation.
+
+4
+
+173.51
+
 3
 
 Les années et fractions d'année durant lesquelles l'assuré est au bénéfice
@@ -206,16 +259,34 @@ partie des années manquantes.
 Le coût du rachat découle d'un tarif actuariel édicté par le conseil, compte
 tenu de l'âge de l'assuré et du traitement assuré au jour de la décision de
 rachat; il est entièrement à charge de l'assuré.
-
 3
 
 La prestation de libre passage transférée à la Caisse est affectée
 intégralement au rachat d'années d'assurance.
-
 4
 
 Le solde éventuel est utilisé pour la constitution d'une police de libre
-passage ou d'un dépôt d'épargne.
+passage ou d'un compte de libre passage.35)
+5
+
+Pour l'assuré arrivé de l'étranger après le 1er janvier 2006 et qui n'a jamais
+été affilié à une institution de prévoyance en Suisse, le montant annuel du
+rachat ne doit pas dépasser, pendant les années qui suivent son entrée dans
+une institution de prévoyance suisse, 20 % du traitement assuré. Passé ce
+délai, l'assuré peut racheter la totalité des années manquantes.36)
+6
+
+Un rachat au sens de l'alinéa 1 n'est possible que si tous les versements
+anticipés dans le cadre de l'encouragement à la propriété du logement ont été
+remboursés. Demeurent réservés les cas où le remboursement des
+versements anticipés n'est plus autorisé et les cas de rachat ensuite de
+divorce.36)
+7
+
+Les prestations résultant d'un rachat effectué après le 1er janvier 2006 ne
+peuvent être versées sous forme de capital avant l'échéance d'un délai de
+trois ans à compter de la date du rachat correspondant, les cas de rachat
+ensuite de divorce demeurant réservés.36)
 C. Traitement
 assuré
 
@@ -226,6 +297,10 @@ prestations assurées et des cotisations.
 Il est égal aux 85 %13) du traitement annuel réduits d'un montant de
 coordination correspondant aux 2/3 de la rente simple maximale AVS/AI; il est
 arrondi au franc supérieur.
+
+5
+
+173.51
 3
 
 Le traitement annuel pris en considération est celui que reçoit l'assuré le jour
@@ -235,15 +310,14 @@ suppléments occasionnels de traitement et autres indemnités sont exclus.
 
 4
 
-173.51
-4
-
 Le montant de coordination AVS/AI est réduit proportionnellement au degré
 d'occupation pour les assurés travaillant selon un horaire partiel.
+
 5
 
 Le traitement assuré ne peut excéder celui calculé à partir de la classe
 maximum de l'échelle de traitement des fonctionnaires, augmentée de 25 %.3)
+
 D. Modification
 du traitement
 assuré
@@ -268,14 +342,41 @@ Les prestations assurées sont calculées compte tenu du degré moyen
 d'occupation.
 3
 
-…29)
+En cas de diminution de traitement due à une rétrogradation, au sens de
+l'alinéa 1, lettre e, l'assuré peut décider de rester affilié sur la base de son
+traitement assuré précédent. Dans ce cas, il doit s'acquitter des cotisations
+ordinaires totales (part de l'assuré et part de l'employeur) sur la différence de
+traitement assuré.29)36)
+
+4
+
+Si l'assuré ne s'acquitte pas des cotisations prévues à l'alinéa 3, les
+prestations assurées sont déterminées sur la base du nouveau traitement
+assuré. Le montant de la créance de libre passage demeure toutefois garanti
+en francs.36)
+
+5
+
+Si, lors d'un cas de prévoyance (retraite, invalidité ou décès), la créance de
+libre passage déterminée à ce moment est inférieure à la créance de libre
+passage garantie conformément à l'alinéa 4, la différence est convertie en
+rente viagère, laquelle est versée en complément de la pension.36)
+6
+
+173.51
 
 CHAPITRE IV : Prestations de la Caisse
 SECTION 1 : Généralités
 A. Prestations
 assurées
 
-Art. 13 La Caisse assure, aux conditions énoncées par les dispositions ciaprès :
+Art. 13
+après :
+
+1
+
+La Caisse assure, aux conditions énoncées par les dispositions ci-
+
 a) une pension de retraite;
 b) une pension d'invalidité;
 c) une pension de veuve;
@@ -284,17 +385,41 @@ e) une pension d'enfant;
 f) un capital-décès;
 g) une pension au conjoint divorcé;3)
 h) une aide à l'accession à la propriété.3)
+2
 
+Le bénéficiaire d'une pension de retraite peut demander qu'une part de 25 %
+au maximum de sa créance de libre passage lui soit versée sous forme de
+capital. La demande doit être adressée à la Caisse par écrit au moins 6 mois
+avant l'ouverture du droit à la pension. Si la date de la retraite est fixée suite à
+des sollicitations de l'employeur, l'assuré peut déposer sa demande écrite en
+respectant un préavis de 3 mois.36)
+3
+
+Si le bénéficiaire de la pension est marié ou lié par un partenariat enregistré,
+le versement du capital selon l'alinéa 2 ne peut intervenir qu'avec le
+consentement écrit du conjoint ou du partenaire enregistré.36)
+4
+
+En dérogation à l'alinéa 1, la Caisse verse un capital en lieu et place de la
+pension lorsque celle-ci est inférieure à 10 % de la rente annuelle complète
+minimale de l'AVS, dans le cas d'une pension de retraite ou d'invalidité, à 7 %
+dans le cas d'une pension de conjoint survivant ou de partenaire enregistré
+survivant ou à 2 % dans le cas d'une pension d'enfant.36)
 5
 
-173.51
-
+Le versement d'un capital entraîne une réduction de la pension à due
+concurrence et l'extinction, pour la part de pension réduite, de tous droits à
+d'autres prestations de la Caisse.36)
 B. Paiement
 
 Art. 14 1 Les prestations de la Caisse sont payables :
 a) les pensions : mensuellement, à terme échu;
 b) les capitaux : dans les soixante jours qui suivent leur échéance, mais au
 plus tôt dès que les ayants droit au capital sont connus de façon certaine.
+
+7
+
+173.51
 2
 
 Les prestations sont payables au siège de la Caisse.
@@ -333,12 +458,27 @@ militaire fédérale, ainsi que de toute autre institution d'assurance au
 financement de laquelle les employeurs affiliés ont participé en tout ou partie,
 excède 95 % du traitement de la fonction qu'occupait l'assuré avant le jour de
 l'ouverture du droit à prestations, la Caisse réduit ses prestations à due
-concurrence et toutes dans la même proportion.
+concurrence et toutes dans la même proportion. Sont également pris en
+compte le revenu provenant d'une activité lucrative exercée par un assuré
+invalide ou le revenu de remplacement ainsi que le revenu ou le revenu de
+remplacement que celui-ci pourrait encore raisonnablement réaliser.35)
+1bis
+
+La Caisse ne compense pas le refus ou la réduction de prestations de
+l’assurance-accidents ou de l’assurance militaire lorsque ces assurances ont
+réduit ou refusé des prestations en se fondant notamment sur les articles 21
+de la loi fédérale sur la partie générale du droit des assurances sociales
+(LPGA), 37 et 39 de la loi fédérale sur l’assurance-accidents (LAA) ou 65 et
+66 de la loi fédérale sur l’assurance militaire (LAM).36)
 2
 
 Si une institution d'assurance visée à l'alinéa 1 verse un capital, ce dernier
 est transformé, pour la détermination du cumul, en rentes calculées selon les
 bases techniques de la Caisse.
+
+8
+
+173.51
 
 3
 
@@ -346,10 +486,6 @@ Dans le cas d'une retraite anticipée, les revenus provenant de
 l'augmentation d'une ancienne activité lucrative accessoire ou de toute
 nouvelle activité lucrative sont pris en compte dans le calcul du cumul des
 prestations et ce, jusqu'à l'âge terme.
-
-6
-
-173.51
 4
 
 Le montant de la réduction sera revu en fonction de l'évolution des
@@ -374,12 +510,65 @@ conformément à l'article 39b.2)
 La Caisse peut prendre toutes mesures juridiquement justifiées en vue de
 garantir que les prestations seront employées conformément à l'alinéa 1 cidessus.
 E. Subrogation
+a) Pour les
+prestations
+selon la LPP
+(prestations
+obligatoires)
 
-Art. 17 Lorsqu'un tiers est responsable de l'invalidité, de l'aggravation de
-l'invalidité ou du décès de l'assuré, ce dernier ou ses survivants n'ont droit à
-une pension ou un capital que s'ils autorisent la Caisse à se subroger, pour la
-valeur des prestations qui lui incombent, à leurs droits contre le tiers
-responsable du dommage.
+Art. 1735) 1 Dès la survenance d’un cas de prévoyance, la Caisse est
+subrogée aux droits de l’assuré, du pensionné ou de leurs ayants droit,
+jusqu’à concurrence des prestations dues en vertu de la LPP, contre tout tiers
+responsable.
+
+b) Pour les
+prestations
+surobligatoires
+
+2
+
+Pour les prestations relevant de la prévoyance surobligatoire, la Caisse
+exige une cession des droits.
+3
+
+La Caisse est en droit de suspendre ses prestations aussi longtemps que la
+cession exigée selon l’alinéa 2 n’est pas accordée.
+F. Faute du
+bénéficiaire
+
+Art. 17a36) 1 Si l'AVS ou l’AI réduit, retire ou refuse une prestation parce que
+l'invalidité ou le décès de l'assuré a été provoqué par une faute grave du
+bénéficiaire, les prestations de la Caisse sont réduites dans la même
+proportion.
+2
+
+Il en va de même lorsque l’assuré s’oppose à des mesures de réadaptation
+de l’AI.
+9
+
+173.51
+
+G. Information
+des assurés et
+des pensionnés
+
+Art. 17b36) 1 Une fois par année, la Caisse renseigne les assurés de manière
+adéquate sur :
+a) leurs droits à la pension, le traitement assuré, le taux de cotisation et la
+créance de libre passage;
+b) l’organisation et le financement;
+c) les membres de l’organe paritaire selon l’article 48 du présent décret.
+2
+
+Les assurés peuvent demander la remise des comptes annuels et du rapport
+annuel.
+
+3
+
+Ils peuvent également demander des informations sur la performance de la
+fortune, l’évolution du risque actuariel, les frais d’administration, les principes
+de calcul du capital de couverture, les provisions supplémentaires et le degré
+de couverture.
 SECTION 2 : Pension de retraite
 
 A. Droit à la
@@ -392,6 +581,7 @@ terme et s'éteint à la fin du mois au cours duquel l'assuré décède.
 La pension de retraite n'est pas servie entre l'âge terme au sens de l'article 8
 et l'âge terme AVS (tel que défini à l'art. 21 LAVS) si l'assuré poursuit son
 activité lucrative.14)
+
 B. Montant de la
 pension
 
@@ -399,17 +589,16 @@ Art. 1912) Le montant annuel de la retraite est égal à 1,5 % du dernier
 traitement assuré par année d'assurance possible, mais au maximum à 60 %
 du dernier traitement assuré.
 
-7
-
-173.51
-
 C. Retraite
 anticipée
 1. Droit
 
 Art. 202) 1 L'assuré peut demander à bénéficier d'une retraite anticipée :
-a) dès l'âge de 62 ans révolus;
-b) dès l'âge de 57 ans, pour autant qu'il compte vingt-cinq années d'assurance au moins.12)
+a)
+dès l'âge de 62 ans révolus;
+35)
+b)
+dès l'âge de 58 ans, pour autant qu'il compte vingt-cinq années d'assurance au moins.12)
 2
 
 2. Montant
@@ -421,6 +610,10 @@ Art. 212) 1 Le montant annuel de la pension de retraite anticipée comprend
 pour l'assuré qui a 62 ans révolus :
 a) la retraite calculée en fonction des années d'assurance acquises au jour
 de la cessation des rapports de service;
+
+10
+
+173.51
 b) le montant que l'assuré pourrait prétendre, selon les dispositions sur la
 retraite anticipée, de l'assurance-vieillesse et survivants fédérale; ce
 supplément lui est dû jusqu'au jour où il peut recevoir une rente de
@@ -439,7 +632,6 @@ retraite anticipée, de l'assurance-vieillesse et survivants fédérale; ce
 supplément lui est dû jusqu'au jour où il peut recevoir une rente de
 l'assurance-invalidité fédérale ou de l'assurance-vieillesse et survivants
 fédérale.15)
-
 SECTION 2BIS : Pension de
 cantonale16)
 A. Droit à la
@@ -474,9 +666,6 @@ l'affiliation.
 
 La durée d'assurance est majorée de six années lors de
 
-8
-
-173.51
 2
 
 Ces années sont prises en compte uniquement dans le calcul du droit à la
@@ -494,6 +683,10 @@ qualité par année excédant 22 ans révolus.
 Art. 21d16) L'assuré peut compléter les années d'assurance par un rachat
 aux conditions fixées par la Caisse jusqu'à concurrence d'un âge théorique de
 21 ans révolus.
+
+11
+
+173.51
 
 4. Démission
 
@@ -522,18 +715,14 @@ anticipée
 1. Droit
 
 Art. 21g16) 1 L'assuré peut demander à bénéficier d'une retraite anticipée dès
-l'âge de 57 ans révolus, pour autant qu'il compte vingt-cinq années
-d'assurance.12)
+l'âge de 58 ans révolus, pour autant qu'il compte vingt-cinq années
+d'assurance au moins.12)35)
 2
-
-La retraite anticipée peut être totale ou partielle.
-
-9
-
-173.51
 
 2. Montant
 de la pension
+
+La retraite anticipée peut être totale ou partielle.
 
 Art. 21h16) Le montant annuel de la pension de retraite anticipée comprend,
 si l'assuré a moins de 60 ans révolus :
@@ -553,6 +742,10 @@ réserve
 Art. 21i16) 1 Un fonds de réserve est constitué afin de financer les
 suppléments de charges résultant des dispositions concernant la retraite des
 membres de la police cantonale.
+
+12
+
+173.51
 
 2. Alimentation
 
@@ -574,9 +767,12 @@ Du fonds sont prélevés :
 a) la valeur actuelle de la réduction théorique de la pension de retraite;
 b) les 80 % des rentes pont AVS/AI effectivement versées;
 c) les indemnités de sortie partielle.
+4
+
 4. Déficit
 
-4
+L'Etat prend en charge le déficit éventuel du fonds constitué par le budget
+ordinaire de la police cantonale.
 
 F. Autres corps
 de police
@@ -584,10 +780,6 @@ de police
 Art. 21j16) 1 Les communes ou institutions affiliées ayant un corps de police
 constitué peuvent demander à la Caisse d'appliquer à leurs membres les
 présentes dispositions. De telles affiliations seront réglées par conventions.
-
-L'Etat prend en charge le déficit éventuel du fonds constitué par le budget
-ordinaire de la police cantonale.
-
 2
 
 La Caisse constitue un fonds de réserve spécial par commune ou institution.
@@ -595,10 +787,6 @@ La Caisse constitue un fonds de réserve spécial par commune ou institution.
 3
 
 Chaque employeur assume le déficit de son fonds spécial.
-
-10
-
-173.51
 
 G. Dispositions
 transitoires
@@ -623,11 +811,17 @@ d'exercer une autre fonction pouvant raisonnablement être exigée de lui.
 
 Le conseil2) se prononce sur l'invalidité et en fixe le degré; il prend au
 préalable l'avis du médecin-conseil de la Caisse.
+
+13
+
+173.51
+
 3
 
 Le conseil2) peut en tout temps soumettre le bénéficiaire d'une pension
 d'invalidité à un nouvel examen médical aux fins de revoir le montant des
 prestations accordées par la Caisse.
+
 B. Droit à la
 pension
 
@@ -637,6 +831,7 @@ l'invalidité, mais au plus tôt quand cesse le droit au plein traitement.
 
 Il est complémentaire au traitement versé ou aux indemnités qui en tiennent
 lieu.
+
 3
 
 La Caisse ne prend pas en charge les cas de réduction de traitement
@@ -661,10 +856,6 @@ service de l'Etat, il est soumis aux dispositions du chapitre VI ci-après pour 
 part de traitement assuré correspondant à sa capacité résiduelle de gain le
 jour de la cessation des rapports de service.
 
-11
-
-173.51
-
 E. Pont AVS/AI
 
 Art. 26 1 En cas d'invalidité constatée, la Caisse verse une pension
@@ -678,13 +869,17 @@ nécessaires pour être mis au bénéfice des prestations de l'assuranceinvalidi
 recours contre la décision prise en première instance;
 b) il doit autoriser la Caisse à consulter en tout temps le dossier de
 l'assurance-invalidité fédérale.
+
+14
+
+173.51
+
 3
 
 Le pensionné est tenu de rembourser à la Caisse le montant qui lui a été
 versé à titre d'avance, cela jusqu'à concurrence de la rente fédérale versée à
 titre rétroactif; si ce montant n'est pas remboursé, la Caisse peut le récupérer,
 par compensation, sur les autres pensions dues.
-
 SECTION 4 : Pension de veuve
 A. Droit à la
 pension
@@ -707,17 +902,11 @@ pourrait prétendre de l'AVS, proportionnellement aux années d'assurance.13)
 Si l'âge de l'épouse est de plus de quinze ans inférieur à celui de son mari,
 la pension de veuve est réduite de 0,2 % de son montant par mois entier qui
 excède quinze ans de différence d'âge.
-
 3
 
 Il peut être fait abstraction partiellement ou totalement de la réduction
 mentionnée à l'alinéa précédent sur demande écrite faite dans les vingtquatre mois qui suivent la date d'entrée dans la Caisse ou du mariage si celuici est intervenu après l'entrée dans la Caisse et moyennant paiement d'un
 rachat.
-
-12
-
-173.51
-
 C. Remariage de
 la veuve
 
@@ -731,6 +920,11 @@ Ce droit est toutefois suspendu pendant la durée du nouveau mariage.
 Durant l'année qui suit la conclusion du mariage, l'ayant droit peut demander
 la contre-valeur de sa rente; dans ce cas, il sera versé un capital égal à trois
 fois la pension annuelle.
+
+15
+
+173.51
+
 SECTION 5 : Pension de veuf
 A. Droit à la
 pension
@@ -742,6 +936,7 @@ décès, mais au plus tôt dès que le droit au traitement a pris fin.
 
 La pension de veuf est due jusqu'à la fin du mois au cours duquel le veuf
 décède ou se remarie.
+
 B. Montant de la
 pension
 
@@ -772,10 +967,6 @@ Durant l'année qui suit la conclusion du mariage, l'ayant droit peut demander
 la contre-valeur de sa rente; dans ce cas, il sera versé un capital égal à trois
 fois la pension annuelle.
 
-13
-
-173.51
-
 Partenaire
 enregistré
 survivant
@@ -790,8 +981,11 @@ Bénéficiaire
 Art. 32b34) Lorsqu'un membre décède, son ex-conjoint, respectivement son
 ex-partenaire enregistré, a droit à une pension selon les conditions et les
 normes de calcul LPP.
-SECTION 6 : Pension d'enfant
+16
 
+173.51
+
+SECTION 6 : Pension d'enfant
 A. Bénéficiaires
 
 Art. 33 A droit à une pension chacun des enfants de l'assuré(e) qui est :
@@ -816,7 +1010,6 @@ mais au plus tôt dès que le droit au traitement de l'assuré a pris fin.
 
 La pension est due jusqu'à la fin du mois au cours duquel l'enfant atteint
 l'âge de 18 ans.
-
 3
 
 Les enfants ont droit à la pension jusqu'à la fin de leurs études ou de leur
@@ -831,10 +1024,6 @@ pension
 
 Art. 36 1 Le montant annuel de la pension est égal, pour chaque enfant, à
 20 % de la retraite assurée ou de la pension d'invalidité versée.
-
-14
-
-173.51
 2
 
 Le montant annuel de la pension est doublé pour les enfants dont le père et
@@ -847,12 +1036,38 @@ Art. 37 Lorsque le décès d'un assuré, homme ou femme, n'entraîne pas
 l'ouverture du droit à une pension, la Caisse verse un capital-décès aux
 ayants droit du défunt.
 
+17
+
+173.51
+
 B. Ayants droit
 
-Art. 3813) Les ayants droit sont, par parts égales, les enfants du défunt, les
-prédécédés étant représentés par leurs descendants; à défaut, les ayants
-droit sont les héritiers du défunt.
+Art. 3813)35) 1 Les ayants droit sont :
+a) les personnes à charge du défunt, ou la personne qui a formé avec ce
+dernier une communauté de vie ininterrompue d'au moins cinq ans
+immédiatement avant le décès ou qui doit subvenir à l'entretien d'un ou de
+plusieurs enfants communs; n'ont pas droit au capital-décès les personnes
+qui reçoivent une pension de survivant d'une institution de prévoyance
+suisse ou étrangère;
+b) à défaut d'ayants droit selon la lettre a, les enfants du défunt qui ne
+peuvent pas prétendre à une pension d'enfant, les père et mère ou les
+frères et sœurs du défunt.
+2
 
+Un membre peut prévoir, par une clause bénéficiaire, un ordre ou une clef
+de répartition entre les divers bénéficiaires d'une même catégorie. A défaut,
+l'attribution se fait dans l'ordre fixé à l'alinéa 1.
+
+3
+
+A défaut d'ayants droit selon l'alinéa 1, lettres a et b, le capital échoit à la
+Caisse.
+
+4
+
+L'ayant droit doit faire valoir son droit et en apporter la preuve. A défaut, la
+Caisse est habilitée à verser le capital-décès aux bénéficiaires qui lui sont
+connus douze mois après le décès du membre.
 C. Montant du
 capital-décès
 
@@ -877,6 +1092,10 @@ anticipé.
 
 Le versement anticipé peut être différé au jour de la retraite.
 
+18
+
+173.51
+
 C. Montant
 disponible
 
@@ -891,9 +1110,6 @@ fait :
 a) par la mise en gage du montant disponible;
 b) par un versement anticipé du montant disponible;
 c) par un prêt hypothécaire.
-15
-
-173.51
 
 E. Mise en gage
 
@@ -917,12 +1133,10 @@ c) l'acquisition de participations à la propriété d'un tel logement.
 Le cas échéant, l'assuré devra s'acquitter des impôts et de la cotisation lui
 permettant de demeurer assuré aux conditions antérieures pour les risques
 d'invalidité et de décès.
-
 3
 
 Le versement anticipé entraîne une réduction des prestations d'assurance à
 due concurrence.
-
 G. Prêts
 hypothécaires
 
@@ -938,6 +1152,9 @@ montant prévu si :
 a) le logement en propriété est vendu;
 b) des droits équivalant économiquement à une aliénation sont concédés sur
 le logement en propriété;
+19
+
+173.51
 c) pour la part excédant les prestations exigibles en cas de décès de
 l'assuré.
 2
@@ -952,10 +1169,6 @@ priorités
 Art. 39i5) 1 Si le nombre et l'importance des demandes entraînent des
 difficultés de liquidités, la Caisse peut les satisfaire selon un ordre de priorités
 fixé par le conseil.
-
-16
-
-173.51
 2
 
 Pour le surplus s'appliquent les dispositions fédérales en la matière.
@@ -973,6 +1186,7 @@ Le montant de la cotisation de l'assuré est égal à 9,1 %31) du traitement
 assuré, soit :
 7,5 %31) pour la cotisation de base;
 1,6 % pour la cotisation de risque.12)
+
 2bis
 
 Les assurés ayant moins de 22 ans révolus ne versent que la cotisation de
@@ -1006,6 +1220,10 @@ personnel affilié ayant moins de 22 ans révolus.
 
 Lorsque le taux de rendement est supérieur au taux technique, les 40 % de
 l'excédent du revenu sont attribués à un fonds de réserve.
+20
+
+173.51
+
 3
 
 La garantie de l'Etat et des institutions affiliées n'intervient qu'après
@@ -1014,17 +1232,11 @@ Art. 41b27) 1 La Caisse applique un système financier qui a pour but de
 maintenir sa fortune sociale à un niveau au moins égal à 90 % de la somme
 de la valeur actualisée des prestations en cours et des prestations de libre
 passage des assurés (système mixte).
-
-17
-
-173.51
-
 2
 
 La fortune sociale de la Caisse est égale au montant total figurant à l'actif du
 bilan sous déduction des passifs exigibles ainsi que des réserves et des
 provisions, excepté le fonds de garantie d'intérêts.
-
 Art. 41c27) 1 L'équilibre financier de la Caisse est jugé satisfaisant lorsque la
 fortune sociale de la Caisse est au moins égale à 90 % de la somme de la
 valeur actualisée des prestations en cours et des prestations de libre passage
@@ -1056,12 +1268,16 @@ de rachat, augmentées des intérêts. Le taux d'intérêts applicable est de 4 
 
 La prestation de libre passage ne peut être inférieure à l'avoir de vieillesse
 LPP acquis par l'assuré.
-
 4
 
 Les droits découlant des dispositions concernant l'encouragement à la
 propriété du logement sont traités conformément aux dispositions en la
 matière.
+
+21
+
+173.51
+
 3. Membre
 indépendant
 
@@ -1073,27 +1289,20 @@ indépendant en versant :
 a) la cotisation de l'employé et celle de l'employeur;
 b) le déficit technique ou l'intérêt du déficit technique s'il y a lieu.
 
-18
-
-173.51
-
 B. Libération de
 la créance
 
-Art. 4312) 1 Pour la libération de la créance qu'il a contre la Caisse, au sens
-de l'article 42a, l'assuré, à défaut d'un transfert à une nouvelle institution de
-prévoyance, peut choisir entre :
-a) la conclusion d'une police de libre passage auprès du "Pool des
-compagnies d'assurance";
-b) l'ouverture d'un compte bloqué auprès de la Caisse ou d'une institution
-agréée;
-c) le paiement en espèces de la créance dans les cas prévus à l'article 44.
+Art. 4312)35) 1 Pour la libération de la créance de libre passage, l’assuré, à
+défaut d’un transfert à une nouvelle institution de prévoyance, peut choisir
+entre la conclusion d’une police de libre passage ou l’ouverture d’un compte
+de libre passage.
 2
 
-L'assuré est tenu de choisir une solution prévue à l'alinéa 1 au plus tard
-deux ans après la fin des rapports de service; s'il ne se détermine pas, le
-montant de la créance selon l'article 42a est automatiquement transféré à
-l'institution supplétive.
+A défaut d’indication relative à l’affectation de la créance de libre passage, la
+Caisse verse le montant de la créance, au plus tôt six mois et au plus tard
+deux ans après la survenance du cas de libre passage, à l’institution
+supplétive.
+
 C. Paiement en
 espèces
 
@@ -1103,42 +1312,40 @@ si le montant de sa créance est inférieur à un an de cotisations, la Caisse p
 s'acquitter de son obligation par un versement en espèces.
 2
 
-L'ancien assuré peut en outre demander le paiement en espèces de sa
-créance :
-a) s'il quitte définitivement la Suisse;
-b) s'il s'établit à son propre compte.
+En outre, l’assuré démissionnaire peut exiger le paiement en espèces de sa
+créance de libre passage :
+a) lorsqu’il quitte définitivement la Suisse ou le Liechtenstein. S’il s’établit
+dans un Etat de l’Union européenne ou de l’Association européenne de
+libre échange et qu’il reste obligatoirement assuré pour les risques de
+vieillesse, d’invalidité et de décès selon les prescriptions légales de cet
+Etat, le paiement en espèces n’est pas possible pour la partie de la
+créance équivalant à l’avoir de vieillesse LPP;
+b) lorsqu’il s’établit à son propre compte et qu’il n’est plus soumis à la
+prévoyance professionnelle obligatoire.35)
+
 3
 
 Si l'assuré est marié ou lié par un partenariat enregistré, le paiement en
 espèces ne peut intervenir qu'avec le consentement écrit de son conjoint,
 respectivement de son partenaire enregistré.33)
+
 D. Fin de
 l'assurance
 
-Art. 45 L'assurance cesse de déployer ses effets dès le jour où :
-a) le transfert à l'institution de prévoyance d'un nouvel employeur est
-intervenu,
-b) une police de libre passage a été conclue,
-c) un compte bloqué a été ouvert auprès de la Caisse,
-d) un versement en espèces a été effectué,
-mais au plus tard le soixantième jour qui suit la fin des rapports de service.
+Art. 4535) 1 L'assurance cesse de déployer ses effets lorsque l’assuré ne fait
+plus partie du cercle des assurés au sens de l’article 4. L’article 42b est
+réservé.
 
-E. Accords de
-libre passage
-
-Art. 46 1 Le conseil2) est habilité à conclure des accords de libre passage,
-individuels ou généraux, avec d'autres institutions de prévoyance, privées ou
-publiques.
-
-19
+22
 
 173.51
 
 2
 
-Si le montant de la créance découlant d'un accord de libre passage est
-inférieur au montant découlant de l'application des dispositions qui précèdent,
-ce dernier est garanti.
+L’assuré reste assuré pour les risques d’invalidité et de décès jusqu’à son
+entrée dans une nouvelle institution de prévoyance, mais au plus tard jusqu’à
+l’échéance du 31ème jour qui suit la fin des rapports de service.
+Art. 4637)
 CHAPITRE VII : Organisation et administration
 A. Organes de la
 Caisse
@@ -1148,16 +1355,21 @@ Art. 47 Les organes de la Caisse sont :
 B. Conseil
 1.Composition
 
-Art. 4813) Le conseil se compose de treize membres, à savoir :
+Art. 4813)35) 1 Le conseil se compose de douze membres, à savoir :
 
 a) le conseil d'administration;2)
 b) l'assemblée des délégués;
 c) la direction;2)
 d) les organes de contrôle.2)
 
-a) six membres désignés par le Gouvernement;
-b) six membres élus par l'assemblée des délégués;
-c) un président désigné par les douze membres en dehors de ceux-ci.
+a) six membres désignés par le Gouvernement; celui-ci veille, dans la
+mesure du possible, à une représentation équitable des employeurs
+affiliés autres que l’Etat;
+b) six membres élus par l'assemblée des délégués.
+2
+
+Le conseil se constitue lui-même, en particulier en élisant son président
+conformément à l’article 49a.
 2. Durée du
 mandat
 
@@ -1176,16 +1388,40 @@ Les membres du conseil sont rééligibles trois fois.
 Si un membre du conseil désigné par l'assemblée des délégués renonce à
 son mandat ou quitte le service de l'Etat durant la législature, il est procédé à
 une élection partielle.
+3. Présidence
 
-3. Délibérations
+Art. 49a36) 1 Le conseil élit son président parmi ses membres.
+2
+
+Si le conseil élit un vice-président, celui-ci ne doit pas faire partie du même
+groupe de membres, au sens de l’article 48, alinéa 1, que le président.
+
+23
+
+173.51
+3
+
+Au surplus, l’attribution de la présidence est régie par l’article 51, alinéa 3,
+LPP et par règlement de la Caisse.
+4. Délibérations
 
 Art. 50 1 Le conseil2) ne peut délibérer que si la majorité des membres sont
 présents.
 2
 
-Il prend ses décisions à la majorité des voix des membres présents; le
-président ne participe pas au vote et tranche en cas d'égalité des voix.
-4. Attributions
+Il prend ses décisions à la majorité des voix des membres présents.35)
+
+3
+
+Le président peut voter.36)
+
+4
+
+En cas d’égalité des voix, le différend est tranché par un arbitre nommé d’un
+commun accord par les membres du conseil. A défaut d’entente sur la
+personne de l’arbitre, celui-ci est désigné par l’autorité de surveillance au
+sens de l’article 51, alinéa 4, LPP.36)
+5. Attributions
 
 Art. 51 1 Le conseil gère la Caisse.2)
 2
@@ -1195,9 +1431,7 @@ Il exerce les compétences qui lui sont attribuées par le présent décret.
 3
 
 Il édicte les directives qu'il juge nécessaires.
-20
 
-173.51
 4
 
 Il représente la Caisse vis-à-vis des tiers.
@@ -1206,6 +1440,7 @@ Il représente la Caisse vis-à-vis des tiers.
 
 Il désigne les personnes dont la signature collective à deux engage
 valablement la Caisse.
+
 5bis
 
 Il nomme le personnel de la Caisse et en détermine le cahier des tâches.3)
@@ -1227,13 +1462,17 @@ Il désigne l'organe de contrôle au sens de la LPP.16)
 Il se prononce sur les comptes de la Caisse arrêtés au 31 décembre et
 rédige chaque année un rapport de gestion à l'intention des assurés et du
 Parlement.2)
+
 9
 
-Il conclut les accords de libre passage.
+…37)
 
 10
 
 Il donne la suite qui convient aux propositions de l'assemblée des délégués.
+24
+
+173.51
 
 11
 
@@ -1264,11 +1503,6 @@ les membres indépendants.2)
 L'assemblée des délégués se constitue elle-même; elle désigne notamment
 un président, un premier et un deuxième vice-présidents, choisis parmi ses
 membres.
-
-21
-
-173.51
-
 2. Nomination
 
 Art. 53
@@ -1299,11 +1533,14 @@ elle se réunit aussi à la demande du conseil ou d'un tiers des délégués.3)
 
 Elle ne peut valablement délibérer que si la majorité de ses membres sont
 présents.
-
 3
 
 Elle décide à la majorité des voix des membres présents; le président ne
 participe pas au vote et tranche en cas d'égalité des voix.
+25
+
+173.51
+
 4. Attributions
 
 Art. 552) 1 L'assemblée des délégués nomme ses six délégués au conseil.
@@ -1336,9 +1573,6 @@ La direction assume les responsabilités suivantes :
 a) elle dirige l'administration et le personnel de la Caisse;
 b) elle prépare les séances du conseil et en notifie les décisions;
 c) elle prend les décisions de sa compétence selon l'article 51, alinéa 12;
-22
-
-173.51
 d) elle dresse les comptes annuels dans les deux mois qui suivent la fin de
 l'exercice;
 e) elle renseigne, à leur demande, les membres sur leurs droits.
@@ -1354,15 +1588,22 @@ désignés par l'assemblée des délégués.13)
 
 L'organe de contrôle désigné à l'alinéa 1, lettre a, effectue les opérations de
 vérification conformément aux directives de l'autorité de surveillance.13)
+
 3
 
 La commission de vérification reçoit les rapports de l'organe de contrôle et
 de l'expert en matière de prévoyance professionnelle et établit un rapport à
 l'intention du conseil, du Gouvernement et de l'assemblée des délégués.
+
 F. Expert agréé
 
 Art. 57a3) 1 Le conseil désigne un expert ou un collège d'experts en matière
 de prévoyance professionnelle.
+
+26
+
+173.51
+
 2
 
 L'expert en matière de prévoyance professionnelle accomplit son mandat
@@ -1391,11 +1632,6 @@ professionnelle vieillesse, survivants et invalidité (OPP2)20).10)
 La détermination de l'équilibre financier de la Caisse s'effectue compte tenu
 du système financier défini à l'article 41b et selon le principe du bilan en
 caisse ouverte conformément à l'alinéa 3.
-
-23
-
-173.51
-
 CHAPITRE VIII : Dispositions transitoires
 A. Généralités
 
@@ -1422,6 +1658,10 @@ Art. 61 Si le traitement assuré selon l'article 11 du présent décret entraîn
 des prestations inférieures aux prestations assurées le jour de l'affiliation par
 l'une des institutions mentionnées à l'article 59, ledit traitement est augmenté
 jusqu'à garantie des anciens droits.
+
+27
+
+173.51
 
 D. Visite
 médicale et
@@ -1456,11 +1696,6 @@ Art. 62b3) 1 Les enseignants nommés à titre définitif et touchés par une
 décision de fermeture de classe dans la période courant jusqu'au 31 juillet
 1992 peuvent bénéficier d'une retraite anticipée au sens de l'article 20 du
 présent décret.
-
-24
-
-173.51
-
 2
 
 Le montant annuel de la pension de retraite anticipée comprend :
@@ -1475,6 +1710,7 @@ résultant de l'alinéa 2 du présent article (valeur actuelle de la réduction 
 pension, différence de charges du pont AVS); ces montants sont imputés à la
 répartition des charges conformément à l'article 15 du décret du 6 décembre
 1978 sur les traitements des membres du corps enseignant21).
+
 G. Modification
 du pourcentage
 du traitement
@@ -1487,6 +1723,11 @@ ramené de 90 % à 85 % par réduction annuelle de 0,25 %.
 
 Si la réduction annuelle entraîne une diminution du montant de la pension,
 ce dernier montant demeure acquis.
+
+28
+
+173.51
+
 H. Durée
 d'assurance
 
@@ -1517,33 +1758,38 @@ Art. 62f22) 1 Du 1er janvier 1996 au 31 décembre 1999, le taux de l'allocation
 de renchérissement au sens de l'article 12, alinéa 1, lettre a, est égal à la
 différence entre le taux plein et la part affectée à la réduction de la
 contribution de solidarité.
-
-25
-
-173.51
-
 2
 
 Si le plein renchérissement est inférieur à la part affectée à la réduction de la
 contribution de solidarité, il n'y a pas d'allocation de renchérissement.
-
 3
+
+Cette mesure s'applique à tous les membres de la Caisse.
 
 K. Rente pont
 AVS
-
-Cette mesure s'applique à tous les membres de la Caisse.
 
 Art. 62g23) Les assurés prenant leur retraite jusqu'au 31 décembre 2004
 bénéficient d'une rente pont AVS calculée sans la réduction de rente pour
 retraite anticipée selon les dispositions de l'assurance-vieillesse et survivants
 fédérale.
+
+L. Age de la
+retraite anticipée
+
+Art. 62h36) Pour les assurés qui étaient dans l’effectif au 31 décembre 2005,
+l’âge minimal de la retraite fixé par le plan d’assurance en vigueur jusqu’à
+cette date est maintenu jusqu’au 31 décembre 2010.
 CHAPITRE IX : Dispositions finales
 
 A. Interprétation
 
 Art. 632) Le conseil tranche, dans l'esprit du présent décret, les cas qui n'y
 sont pas prévus.
+
+29
+
+173.51
 
 B. Voies de
 recours
@@ -1575,7 +1821,7 @@ REPUBLIQUE ET CANTON DU JURA
 Le président : Auguste Hoffmeyer
 Le secrétaire : Jean-Claude Montavon
 
-26
+30
 
 173.51
 
@@ -1654,7 +1900,7 @@ RSJU 410.251.1
 Introduit par le ch. I du décret du 22 décembre 1995, en vigueur depuis le 1er janvier 1996
 2)
 
-27
+31
 
 173.51
 23)
@@ -1693,6 +1939,13 @@ application de la loi fédérale sur le partenariat enregistré entre personnes 
 Introduit par le ch. Vl de l'annexe à la loi du 22 novembre 2006 portant application de la loi
 fédérale sur le partenariat enregistré entre personnes du même sexe (RSJU 211.2), en
 vigueur depuis le 1er janvier 2007
+35)
+Nouvelle teneur selon le ch. I du décret du 21 novembre 2007, en vigueur depuis le
+1er janvier 2008
+36)
+Introduit par le ch. I du décret du 21 novembre 2007, en vigueur depuis le 1er janvier 2008
+37)
+Abrogé par le ch. I du décret du 21 novembre 2007, en vigueur depuis le 1er janvier 2008
 
 Note :
 Les dispositions des articles 3, lettre k, 4, alinéa 5, 10, 19, 20, alinéa 1, lettre b, 21c, 21g,
@@ -1710,4 +1963,4 @@ janvier 1997, reprend la plupart de ces modifications à quelques nuances près.
 connaissance de la teneur exacte des dispositions en vigueur du 1er janvier 1995 au 31
 décembre 1996, il y a lieu de se référer au Journal officiel 1994 780.
 
-28
+32
