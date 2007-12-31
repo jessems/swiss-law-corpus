@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931"
 title: "Verordnung vom 19. Oktober 1988 über die Umweltverträglichkeitsprüfung (UVPV)"
 short: "UVPV"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1931_1931_1931-20070101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1931_1931_1931-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 814.011
 
 (UVPV)
-vom 19. Oktober 1988 (Stand am 9. Januar 2007)
+vom 19. Oktober 1988 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 9, 39 Absatz 1 und 46 des Umweltschutzgesetzes vom
@@ -59,14 +59,6 @@ b.
 über die Änderung im Verfahren entschieden wird, das bei neuen Anlagen
 für die Prüfung massgeblich ist (Art. 5).
 
-Art. 3
-
-Inhalt und Zweck der Prüfung
-
-1 Bei der Prüfung wird festgestellt, ob das Projekt den bundesrechtlichen Vorschrif-
-
-ten über den Schutz der Umwelt entspricht. Dazu gehören das USG und die Vor-
-
 AS 1988 1931
 1
 SR 814.01
@@ -74,15 +66,18 @@ SR 814.01
 1
 
 814.011
+Art. 3
 
 Schutz des ökologischen Gleichgewichts
 
-schriften, die den Natur- und Heimatschutz, den Landschaftsschutz, den Gewässerschutz, die Walderhaltung, die Jagd und die Fischerei betreffen.
+Inhalt und Zweck der Prüfung
+
+1 Bei der Prüfung wird festgestellt, ob das Projekt den bundesrechtlichen Vorschrif-
+
+ten über den Schutz der Umwelt entspricht. Dazu gehören das USG und die Vorschriften, die den Natur- und Heimatschutz, den Landschaftsschutz, den Gewässerschutz, die Walderhaltung, die Jagd und die Fischerei betreffen.
 2 Das Ergebnis der Prüfung bildet eine Grundlage für den Entscheid über die Bewil-
 
-ligung, Genehmigung oder Konzessionierung des Vorhabens im massgeblichen
-Verfahren (Art. 5) sowie für weitere Bewilligungen zum Schutz der Umwelt
-(Art. 21).
+ligung, Genehmigung oder Konzessionierung des Vorhabens im massgeblichen Verfahren (Art. 5) sowie für weitere Bewilligungen zum Schutz der Umwelt (Art. 21).
 Art. 4
 
 Übrige Anlagen
@@ -106,11 +101,11 @@ der nachträglichen Genehmigung von Detailplänen ausnahmsweise über wesentlich
 Umweltauswirkungen einer der UVP-Pflicht unterliegenden Anlage entschieden, so
 wird auch bei diesem Verfahrensschritt eine Prüfung durchgeführt.2
 3 Soweit das massgebliche Verfahren im Anhang nicht bestimmt ist, wird es durch
+
 das kantonale Recht bezeichnet. Die Kantone wählen dasjenige Verfahren, das eine
 frühzeitige und umfassende Prüfung ermöglicht. Sehen die Kantone für bestimmte
 Anlagen eine Sondernutzungsplanung (Detailnutzungsplanung) vor, gilt diese als
 massgebliches Verfahren, wenn sie eine umfassende Prüfung ermöglicht.
-
 Art. 6
 
 Mehrstufige Prüfung
@@ -150,7 +145,8 @@ Umweltschutzfachstelle (Art. 10) ab, welche Auswirkungen seiner Anlage die Umwel
 Ergebnisse der Voruntersuchung schriftlich festhalten.
 3 Sind erhebliche Auswirkungen auf die Umwelt zu erwarten, so legt der Gesuchs-
 
-teller der zuständigen Behörde (Art. 14) ein Pflichtenheft für die Erstellung des Berichts vor. Diese leitet das Pflichtenheft an die Umweltschutzfachstelle (Art. 12)
+teller der zuständigen Behörde (Art. 14) ein Pflichtenheft für die Erstellung des
+Berichts vor. Diese leitet das Pflichtenheft an die Umweltschutzfachstelle (Art. 12)
 weiter, welche dazu Stellung nimmt und den Gesuchsteller berät.
 4 Das Pflichtenheft bezeichnet die Auswirkungen, die untersucht werden müssen,
 
@@ -166,10 +162,12 @@ Art. 9
 
 Inhalt des Berichts
 
-1 Der Bericht muss Artikel 9 Absätze 2 und 4 USG entsprechen.
-2 Er muss insbesondere alle Angaben enthalten, welche die zuständige Behörde be-
+1 Der Bericht muss Artikel 9 Absätze 2 und 4 USG6 entsprechen.
+2 Er
 
-nötigt, um das Projekt gemäss Artikel 3 prüfen zu können.
+muss insbesondere alle Angaben enthalten, welche die zuständige Behörde
+benötigt, um das Projekt gemäss Artikel 3 prüfen zu können.
+
 3 Er muss die der geplanten Anlage zurechenbaren Auswirkungen auf die Umwelt
 
 sowohl einzeln als auch gesamthaft und in ihrem Zusammenwirken ermitteln und
@@ -181,11 +179,13 @@ durchgeführt wurden und die den Schutz der Umwelt betreffen.
 3
 4
 5
+6
 
 Eingefügt durch Ziff. I der V vom 5. Sept. 1995 (AS 1995 4261).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 Eingefügt durch Ziff. I der V vom 5. Sept. 1995 (AS 1995 4261).
+Dieser Art. ist heute aufgehoben.
 
 3
 
@@ -196,7 +196,7 @@ Schutz des ökologischen Gleichgewichts
 
 Richtlinien der Umweltschutzfachstellen
 
-1 Für den Bericht sind die Richtlinien des Bundesamtes massgebend, wenn:6
+1 Für den Bericht sind die Richtlinien des Bundesamtes massgebend, wenn:7
 
 a.
 
@@ -229,14 +229,14 @@ Zuständigkeit
 1 Die kantonale Umweltschutzfachstelle beurteilt die Berichte zu Projekten, die von
 
 einer kantonalen Behörde geprüft werden. Das kantonale Recht legt die Frist für die
-Beurteilung fest.7
+Beurteilung fest.8
 2 Das Bundesamt beurteilt innert fünf Monaten die Berichte zu Projekten, die von
 
 einer Bundesbehörde geprüft werden. Nach Eingang der kantonalen Stellungnahme
 (Art. 14 Abs. 2) verbleiben dem Bundesamt noch mindestens zwei Monate zur
 Beurteilung. Ist die zuständige Behörde mit der Beurteilung des Bundesamtes nicht
-einverstanden, so gilt für die Bereinigung Artikel 62b des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 19978.9 10
-3 ...11
+einverstanden, so gilt für die Bereinigung Artikel 62b des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 19979.10 11
+3 ...12
 
 Art. 13
 
@@ -249,12 +249,12 @@ fung erforderlichen Angaben im Bericht vollständig und richtig sind.
 
 ergänzende Abklärungen zu verlangen oder Experten beizuziehen.
 
-6
 7
 8
 9
 10
 11
+12
 
 4
 
@@ -274,7 +274,7 @@ Umweltverträglichkeitsprüfung
 
 (Art. 3) entspricht. Sie teilt das Ergebnis ihrer Beurteilung der zuständigen Behörde
 mit; wenn nötig beantragt sie Auflagen und Bedingungen.
-Art. 13a12
+Art. 13a13
 
 Anhörung des Bundesamtes
 
@@ -299,19 +299,17 @@ der Aufgaben von Gesuchsteller und Umweltschutzfachstelle.
 2 Sie sorgt dafür, dass die Umweltschutzfachstelle über den Bericht des Gesuchstel-
 
 lers sowie über die weiteren Grundlagen des massgeblichen Verfahrens verfügt, welche dazu dienen, dass die Auswirkungen des Projektes auf die Umwelt beurteilt werden können. Bei einem Projekt, das von einer Bundesbehörde geprüft wird, gehören
-dazu auch Stellungnahmen, welche die Kantone im massgeblichen Verfahren abgeben.13
+dazu auch Stellungnahmen, welche die Kantone im massgeblichen Verfahren abgeben.14
 3 Die Kantone können die Aufgaben der zuständigen Behörde nach den Absätzen 1
-
 und 2 einer andern Behörde übertragen.
+
 Art. 15
 
 Zugänglichkeit des Berichts
 
-1 Die
+1 Die zuständige Behörde sorgt dafür, dass der Bericht öffentlich zugänglich ist.
 
-zuständige Behörde sorgt dafür, dass der Bericht öffentlich zugänglich ist.
 Vorbehalten bleiben die gesetzlichen Geheimhaltungspflichten.
-
 2 Muss das Gesuch für die Anlage öffentlich aufgelegt werden, so wird in der Publi-
 
 kation darauf hingewiesen, dass auch der Bericht eingesehen werden kann.
@@ -320,11 +318,13 @@ kation darauf hingewiesen, dass auch der Bericht eingesehen werden kann.
 tone den Bericht nach ihrem Recht bekannt. Die zuständige Behörde des Bundes
 kündigt im Bundesblatt oder in einem andern geeigneten Publikationsorgan an, wo
 der Bericht eingesehen werden kann.
-4 Der Bericht kann während 30 Tagen eingesehen werden; vorbehalten bleiben ab-
+4 Der
 
-weichende Fristen über die Auflage im massgeblichen Verfahren.
-12
+Bericht kann während 30 Tagen eingesehen werden; vorbehalten bleiben
+abweichende Fristen über die Auflage im massgeblichen Verfahren.
+
 13
+14
 
 Eingefügt durch Ziff. I der V vom 5. Sept. 1995 (AS 1995 4261).
 Satz eingefügt durch Ziff. I der V vom 5. Sept. 1995 (AS 1995 4261).
@@ -365,12 +365,12 @@ Art. 17
 
 Grundlagen für die Prüfung
 
-Die zuständige Behörde stützt sich bei der Prüfung auf folgende Grundlagen:14
+Die zuständige Behörde stützt sich bei der Prüfung auf folgende Grundlagen:15
 a.
 
 Bericht des Gesuchstellers;
 
-b.15 Stellungnahmen der Behörden, die für eine Bewilligung nach Artikel 21 oder
+b.16 Stellungnahmen der Behörden, die für eine Bewilligung nach Artikel 21 oder
 für eine Subventionierung nach Artikel 22 zuständig sind;
 c.
 
@@ -404,8 +404,8 @@ Berücksichtigung der Prüfergebnisse
 
 Die zuständige Behörde berücksichtigt die Ergebnisse der Prüfung bei ihrem Entscheid über das Gesuch im massgeblichen Verfahren.
 
-14
 15
+16
 
 6
 
@@ -423,9 +423,11 @@ Zugänglichkeit des Entscheides
 1 Die zuständige Behörde gibt bekannt, wo der Bericht, die Beurteilung der Umwelt-
 
 schutzfachstelle, die Ergebnisse einer allfälligen Anhörung des Bundesamtes sowie
-der Entscheid, soweit er die Ergebnisse der Prüfung betrifft, eingesehen werden können.16 Vorbehalten bleiben die gesetzlichen Geheimhaltungspflichten sowie das
+der Entscheid, soweit er die Ergebnisse der Prüfung betrifft, eingesehen werden können.17 Vorbehalten bleiben die gesetzlichen Geheimhaltungspflichten sowie das
 Akteneinsichtsrecht der Beschwerdelegitimierten nach Artikel 55 USG.
-2 Die Unterlagen nach Absatz 1 können während 30 Tagen eingesehen werden; vorbehalten bleiben abweichende Fristen über die Auflage im massgeblichen Verfahren.
+2 Die Unterlagen nach Absatz 1 können während 30 Tagen eingesehen werden; vor-
+
+behalten bleiben abweichende Fristen über die Auflage im massgeblichen Verfahren.
 
 5. Kapitel:
 Koordination mit anderen Bewilligungen und mit
@@ -439,14 +441,14 @@ Koordination mit anderen Bewilligungen
 folgenden Bewilligungen voraussetzt, so stellt sie der Bewilligungsbehörde alle
 nötigen Unterlagen zu, fordert sie zur Stellungnahme auf und leitet diese an die
 Umweltschutzfachstelle weiter:
-a.17 Rodungsbewilligung nach Waldgesetz vom 4. Oktober 199118,
+a.18 Rodungsbewilligung nach Waldgesetz vom 4. Oktober 199119,
 b.
 
-Bewilligung zur Beseitigung von Ufervegetation nach Natur- und Heimatschutzgesetz vom 1. Juli 196619;
+Bewilligung zur Beseitigung von Ufervegetation nach Natur- und Heimatschutzgesetz vom 1. Juli 196620;
 
-c.20 Bewilligung für technische Eingriffe in Gewässer nach dem Bundesgesetz
-vom 21. Juni 199121 über die Fischerei;
-d.22 Bewilligungen nach Gewässerschutzgesetz vom 24. Januar 199123;
+c.21 Bewilligung für technische Eingriffe in Gewässer nach dem Bundesgesetz
+vom 21. Juni 199122 über die Fischerei;
+d.23 Bewilligungen nach Gewässerschutzgesetz vom 24. Januar 199124;
 e.
 
 Deponiebewilligung nach USG.
@@ -460,7 +462,6 @@ nach Abschluss der Prüfung (Art. 18).
 nahme abgegeben, so ist sie bei der von ihr zu erteilenden Bewilligung daran gebunden, sofern sich die Voraussetzungen für die Beurteilung in der Zwischenzeit nicht
 geändert haben.
 
-16
 17
 18
 19
@@ -468,6 +469,7 @@ geändert haben.
 21
 22
 23
+24
 
 Fassung gemäss Ziff. I der V vom 5. Sept. 1995 (AS 1995 4261).
 Fassung gemäss Ziff. I der V vom 5. Sept. 1995 (AS 1995 4261).
@@ -481,7 +483,7 @@ SR 814.20
 7
 
 814.011
-Art. 2224
+Art. 2225
 
 Schutz des ökologischen Gleichgewichts
 
@@ -489,54 +491,57 @@ Koordination mit Subventionsentscheiden
 
 1 Stellt die zuständige kantonale Behörde fest, dass ein Projekt voraussichtlich nur
 
-mit einer Subvention des Bundes verwirklicht werden kann, so holt sie vor ihrem
-Entscheid die Stellungnahme der Subventionsbehörde ein. Die Subventionsbehörde
-hört das Bundesamt an und berücksichtigt dessen Meinungsäusserung in ihrer Stellungnahme. Das Bundesamt äussert sich innert drei Monaten.
-2 Behörden, die für Entscheide über Subventionen des Bundes zuständig sind, ge-
+mit einer Subvention des Bundes verwirklicht werden kann, die einzeln gewährt
+wird, so holt sie vor ihrem Entscheid die Stellungnahme der Subventionsbehörde des
+Bundes ein. Die Subventionsbehörde hört das Bundesamt an und berücksichtigt
+dessen Meinungsäusserung in ihrer Stellungnahme. Das Bundesamt äussert sich
+innert drei Monaten.
+2 Die Subventionsbehörde des Bundes gewährt bei Projekten, die auf ihre Umwelt-
 
-währen bei Projekten, die auf ihre Umweltverträglichkeit geprüft werden müssen, die
-Subvention erst nach Abschluss der Prüfung (Art. 18).
+verträglichkeit geprüft werden müssen, eine Subvention im Einzelfall erst nach
+Abschluss der Prüfung (Art. 18).
 3 Hat die Subventionsbehörde gegenüber der zuständigen kantonalen Behörde eine
 
 Stellungnahme abgegeben, so ist sie bei der Subventionierung daran gebunden,
-sofern sich die Vorraussetzungen für die Beurteilung in der Zwischenzeit nicht
-geändert haben.
+sofern sich die Voraussetzungen für die Beurteilung in der Zwischenzeit nicht geändert haben.
+4 Bei Projekten, an die der Bund globale Beiträge auf der Grundlage von Programm-
+
+vereinbarungen gewährt, richtet sich die Koordination mit Subventionsentscheiden
+des Kantons nach kantonalem Recht.
 
 6. Kapitel: Schlussbestimmungen
 Art. 23
 
 Änderung bisherigen Rechts
 
-Die Luftfahrtverordnung vom 14. November 197325 wird wie folgt geändert:
+Die Luftfahrtverordnung vom 14. November 197326 wird wie folgt geändert:
 Art. 37 Abs. 2 Bst. c
 Aufgehoben
-Art. 24
-
-Übergangsbestimmung
-
-Bei Anlagen, deren Gesuch bei Inkraftsetzung dieser Verordnung bereits hängig, jedoch noch nicht rechtskräftig beurteilt war, gelten die Abklärungen des Sachverhalts
-als Bericht, sofern sie ausreichen, um das Projekt auf seine Übereinstimmung mit
-den Vorschriften über den Schutz der Umwelt (Art. 3) prüfen zu können. Dies gilt
-auch für die einzelnen Verfahrensschritte bei mehrstufigen Prüfungen.
+Art. 2427
 Art. 25
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1989 in Kraft.
 
-24
 25
+
+26
+27
 
 8
 
-Fassung gemäss Ziff. I der V vom 5. Sept. 1995 (AS 1995 4261).
+Fassung gemäss Ziff. I 12 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
+1. Jan. 2008 (AS 2007 5823).
 SR 748.01
+Aufgehoben durch Ziff. IV 28 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
 814.011
 
 Umweltverträglichkeitsprüfung
 
-Anhang26
+Anhang28
 (Art. 1, 2, 5, 10 und 13a)
 
 UVP-Anlagen und massgebliche Verfahren
@@ -561,7 +566,7 @@ Mehrstufige UVP
 Antragstellung durch den Bundesrat
 an die Bundesversammlung betreffend die Genehmigung der allgemeinen Linienführung und die Art
 der zu errichtenden Nationalstrassen (Art. 11 BG vom 8. März
-196027 über die Nationalstrassen)
+196029 über die Nationalstrassen)
 2. Stufe:
 Genehmigung des generellen Projektes durch den Bundesrat
 (Art. 20 BG vom 8. März 1960 über
@@ -572,14 +577,14 @@ Plangenehmigung durch das Departement (Art. 26 Abs. 1 BG vom
 
 11.2
 
-26
-
-27
 28
+
+29
+30
 
 *) Hauptstrassen, die mit Bundeshilfe ausgebaut werden (Art. 12
 des Treibstoffzollgesetzes vom
-22. März 198528)
+22. März 198530)
 
 Durch das kantonale Recht zu
 bestimmen
@@ -625,11 +630,11 @@ als 300 Motorwagen
 Durch das kantonale Recht zu
 bestimmen
 
-a) Betrifft das Vorhaben einen mit *) gekennzeichneten Anlagetyp, so muss im massgeblichen
-
-Verfahren auch das Bundesamt für Umwelt angehört werden (Art. 13a).
+a)
 
 12
+
+Betrifft das Vorhaben einen mit *) gekennzeichneten Anlagetyp, so muss im massgeblichen Verfahren auch das Bundesamt für Umwelt angehört werden (Art. 13a).
 
 Schienenverkehr
 
@@ -642,15 +647,17 @@ Massgebliches Verfahren
 12.1
 
 Neue Eisenbahnlinien (Art. 4 BG
-vom 20. März 199829 über die
+vom 20. März 199831 über die
 Schweizerischen Bundesbahnen
 und Art. 5 und 6 BG vom 20. Dez.
-195730 über die Eisenbahnen)
+195732 über die Eisenbahnen)
 
 Mehrstufige UVP
 1. Stufe:
 a. SBB
-Antragstellung durch den Bundesrat an die Bundesversammlung betreffend die Beschlussfassung über den Bau
+Antragstellung durch den
+Bundesrat an die Bundesversammlung betreffend die
+Beschlussfassung über den Bau
 neuer Eisenbahnstrecken
 (Art. 4 Abs. 3 BG vom 20. März
 1998 über die Schweizerischen
@@ -659,18 +666,18 @@ b. Konzessionierte
 Bahnunternehmungen
 Beschlussfassung durch den
 Bundesrat betreffend die Erteilung der Konzession (Art. 6 BG
-vom 20. Dez. 195731 über die
+vom 20. Dez. 195733 über die
 Eisenbahnen)
 2. Stufe:
 Plangenehmigung durch die
-Genehmigungsbehörde32 (Art. 18
+Genehmigungsbehörde34 (Art. 18
 Abs. 1 des Eisenbahngesetzes vom
 20. Dez. 1957)
 
-29
-30
 31
 32
+33
+34
 
 10
 
@@ -697,8 +704,9 @@ Andere Anlagen, die ganz oder
 dienen (einschliesslich Ausbau von
 Eisenbahnlinien)
 
-Plangenehmigung durch die Genehmigungsbehörde (Art. 18 Abs. 1
-des Eisenbahngesetzes vom
+Plangenehmigung durch die
+Genehmigungsbehörde (Art. 18
+Abs. 1 des Eisenbahngesetzes vom
 20. Dez. 1957)
 
 – im Kostenvoranschlag
@@ -712,14 +720,14 @@ beschriebenen Anlagetyp entsprechen
 13
 
 Anschlussgleise (Art. 2 BG vom
-5. Okt. 199033 über die Anschlussgleise) im Kostenvoranschlag
+5. Okt. 199035 über die Anschlussgleise) im Kostenvoranschlag
 (exkl. Sicherungsanlagen) von
 mehr als 40 Millionen Franken
 
 Nutzungsplan- oder Baubewilligungsverfahren (Art. 5 und 19
 BG vom 5. Okt. 1990 über die
 Anschlussgleise; Art. 5, 8 und 9
-V vom 26. Febr. 199234 über die
+V vom 26. Febr. 199236 über die
 Anschlussgleise)
 
 Schifffahrt
@@ -736,7 +744,7 @@ Hafenanlagen für Schifffahrtsunternehmungen des öffentlichen
 Verkehrs
 
 Plangenehmigung durch das Bundesamt für Verkehr (Art. 8 Abs. 1
-BG vom 3. Okt. 197535 über die
+BG vom 3. Okt. 197537 über die
 Binnenschifffahrt)
 
 13.2
@@ -749,8 +757,8 @@ bestimmen
 
 13.3
 
-Bootshafen mit mehr als 100
-Bootsplätzen
+Bootshafen mit mehr als
+100 Bootsplätzen
 
 Durch das kantonale Recht zu
 bestimmen
@@ -766,9 +774,9 @@ Bundesrat
 2. Stufe:
 Detailprojektierung
 
-33
-34
 35
+36
+37
 
 SR 742.141.5
 SR 742.141.51
@@ -795,7 +803,7 @@ Massgebliches Verfahren
 Flughäfen
 
 Plangenehmigungsverfahren
-(Art. 37 Abs. 1 des Luftfahrtgesetzes [LFG] vom 21. Dez. 194836)
+(Art. 37 Abs. 1 des Luftfahrtgesetzes [LFG] vom 21. Dez. 194838)
 und Genehmigung des Betriebsreglementes (Art. 36c Abs. 1 und
 36d Abs. 1 LFGa)
 
@@ -819,7 +827,9 @@ Plangenehmigungsverfahren
 (Art. 36c Abs. 1 und 36d Abs. 1
 LFGa)
 
-a) Erfolgt das Plangenehmigungsverfahren zusammen mit dem Verfahren zur Genehmigung
+a)
+
+Erfolgt das Plangenehmigungsverfahren zusammen mit dem Verfahren zur Genehmigung
 des Betriebsreglementes oder wird nur eines der beiden Verfahren durchgeführt, so gilt
 dies auch für die UVP.
 b) Für den Begriff «Flugbewegungen» vergleiche Anhang 5 Ziffer 31 Absatz 3 der Lärmschutzverordnung vom 15. Dezember 1986 (SR 814.41).
@@ -848,14 +858,14 @@ Mehrstufige UVP
 1. Stufe:
 Rahmenbewilligungsverfahren
 (Art. 12 ff. Kernenergiegesetz vom
-21. März 200337)
+21. März 200339)
 2. Stufe:
 Baubewilligungsverfahren
 (Art. 15 ff. Kernenergiegesetz vom
 21. März 2003)
 
-36
-37
+38
+39
 
 12
 
@@ -874,27 +884,25 @@ Massgebliches Verfahren
 
 21.2
 
-*) Thermische Anlagen zur Ener-
+*) Thermische Anlagen zur Energieerzeugung mit einer Feuerleistung von mehr als 100 MWth
+*) Speicher- und Laufkraftwerke
+sowie Pumpspeicherwerke mit
+mehr als 3 MW
 
 Durch das kantonale Recht zu
 bestimmen
 
 21.3
 
-gieerzeugung mit einer Feuerleistung von mehr als 100 MWth
-*) Speicher- und Laufkraftwerke
-sowie Pumpspeicherwerke mit
-mehr als 3 MW
-
 Mehrstufige UVP
 1. Stufe:
-Konzessionsverfahren38 (Art. 38
-BG vom 22. Dez. 191639 über die
+Konzessionsverfahren40 (Art. 38
+BG vom 22. Dez. 191641 über die
 Nutzbarmachung der Wasserkräfte
 [WRG] )
 2. Stufe:
 Durch das kantonale Recht zu
-bestimmen40
+bestimmen42
 
 21.4
 
@@ -941,21 +949,21 @@ Massgebliches Verfahren
 
 Rohrleitungen im Sinne von
 Artikel 1 des Rohrleitungsgesetzes
-vom 4. Okt. 196341 (RLG), für die
+vom 4. Okt. 196343 (RLG), für die
 eine Plangenehmigung erforderlich ist
 
 Plangenehmigung durch die Aufsichtsbehörde (Art. 2 Abs. 1 RLG)
 
-38
-39
 40
 41
+42
+43
 
-Bei Anlagen an internationalen Gewässern: einstufiges Bundesverfahren (Art. 62 Abs. 1
-WRG)
+Bei Anlagen an internationalen Gewässern: einstufiges Bundesverfahren
+(Art. 62 Abs. 1 WRG)
 SR 721.80
-Bei Anlagen an internationalen Gewässern: einstufiges Bundesverfahren (Art. 62 Abs. 1
-WRG)
+Bei Anlagen an internationalen Gewässern: einstufiges Bundesverfahren
+(Art. 62 Abs. 1 WRG)
 SR 746.1
 
 13
@@ -977,9 +985,10 @@ Hochspannungs-Freileitungen und
 und höhere Spannungen ausgelegt
 sind
 
-Plangenehmigung durch die Genehmigungsbehörde (Art. 16 Abs. 1
-des Elektrizitätsgesetzes vom
-24. Juni 190242)
+Plangenehmigung durch die
+Genehmigungsbehörde (Art. 16
+Abs. 1 des Elektrizitätsgesetzes
+vom 24. Juni 190244)
 
 22.3
 
@@ -1011,8 +1020,9 @@ Massgebliches Verfahren
 30.1
 
 Werke zur Regulierung des Wasserstandes oder des Abflusses von
-natürlichen Seen von mehr als 0,5
-km2 mittlerer Seeoberfläche einschliesslich Betriebsvorschriften
+natürlichen Seen von mehr als
+0,5 km2 mittlerer Seeoberfläche
+einschliesslich Betriebsvorschriften
 
 Durch das kantonale Recht zu
 bestimmen
@@ -1048,7 +1058,7 @@ Gründen der Hochwassersicherheit)
 Durch das kantonale Recht zu
 bestimmen
 
-42
+44
 
 14
 
@@ -1123,8 +1133,8 @@ bestimmen
 40.7
 
 Anlagen zum Sortieren, Behandeln, Verwerten oder Verbrennen
-von Abfällen mit einer Behandlungskapazität von mehr als 1000
-t pro Jahr
+von Abfällen mit einer Behandlungskapazität von mehr als
+1000 t pro Jahr
 
 Durch das kantonale Recht zu
 bestimmen
@@ -1168,7 +1178,7 @@ der Armee
 Eidgenössische Departement für
 Verteidigung, Bevölkerungsschutz
 und Sport (Art. 126 Abs. 1 des
-Militärgesetzes43)
+Militärgesetzes45)
 
 50.2
 
@@ -1226,22 +1236,25 @@ Massgebliches Verfahren
 Seilbahnen:
 
 a. Seilbahnen mit Bundeskonzession
-Plangenehmigung durch das Bundesamt (Art. 3 Abs. 1 Seilbahngesetz vom 23. Juni 200644)
+Plangenehmigung durch das
+Bundesamt (Art. 3 Abs. 1 Seilbahngesetz vom 23. Juni 200646)
 
-– für die touristische Erschliessung neuer Skigebiete und neuer
-Geländekammern in bestehenden Skigebieten
+– für die touristische Erschliessung neuer Skigebiete und
+neuer Geländekammern in
+bestehenden Skigebieten
 
 60.2
 
-43
-44
+45
+46
 
 16
 
 – für den Zusammenschluss von
 Skigebieten
 
-b. Seilbahnen mit kantonaler Bewilligung
+b. Seilbahnen mit kantonaler
+Bewilligung
 Durch das kantonale Recht zu
 bestimmen
 
@@ -1276,7 +1289,8 @@ bestimmen
 60.4
 
 Beschneiungsanlagen, sofern die
-beschneite Fläche über 5 ha beträgt
+beschneite Fläche über 5 ha
+beträgt
 
 Durch das kantonale Recht zu
 bestimmen
@@ -1449,7 +1463,8 @@ der Luftreinhalte-Verordnung
 a. für Stoffe nach Anhang 1
 Ziffer 5 um mehr als das
 20fache oder
-b. für andere Stoffe nach Anhang 1 um mehr als das
+b. für andere Stoffe nach
+Anhang 1 um mehr als das
 100fache überschreitet
 
 Durch das kantonale Recht zu
@@ -1507,11 +1522,10 @@ bestimmen
 
 Anlagen für die Haltung landwirtschaftlicher Nutztiere mit mehr als
 – 125 Plätzen für Grossvieh
-(ausgenommen Alpställe)
+(ausgenommen Alpställe) oder
+– 100 Plätzen für Mastkälber oder
+– 75 Plätzen für Mutterschweine
 oder
-– 100 Plätzen für Mastkälber
-oder
-– 75 Plätzen für Mutterschweine oder
 – 500 Plätzen für Mastschweine
 oder
 – 6000 Plätzen für Legehennen
@@ -1531,6 +1545,14 @@ Einkaufszentren mit mehr als
 Durch das kantonale Recht zu
 bestimmen
 
+80.6
+
+Güterumschlagsplätze und Verteilzentren mit mehr als 20 000 m2
+Lagerfläche
+
+Durch das kantonale Recht zu
+bestimmen
+
 19
 
 814.011
@@ -1543,37 +1565,31 @@ Anlagetyp
 
 Massgebliches Verfahren
 
-80.6
-
-Güterumschlagsplätze und Verteilzentren mit mehr als 20 000 m2
-Lagerfläche
-
-Durch das kantonale Recht zu
-bestimmen
-
 80.7
 
-Ortsfeste Funkanlagen45 (nur
+Ortsfeste Funkanlagen47 (nur
 Sendeeinrichtungen) mit 500 kW
 oder mehr Senderleistung
 Betriebe, in denen mit gentechnisch
-veränderten oder pathogenen Organismen eine Tätigkeit der Klasse 3
-oder 4 nach der Einschliessungsverordnung vom 25. August 199946
-durchgeführt werden soll
+veränderten oder pathogenen
+Organismen eine Tätigkeit der
+Klasse 3 oder 4 nach der Einschliessungsverordnung vom
+25. August 199948 durchgeführt
+werden soll
 
 Durch das kantonale Recht zu
 bestimmen
 
 80.8
 
-45
-46
+47
+48
 
 20
 
 Durch das kantonale Recht zu
 bestimmen
 
-Für die Begriffsbestimmung vergleiche Art. 2 der V vom 6. Okt. 1997 über
-Frequenzmanagement und Funkkonzessionen (SR 784.102.1).
+Für die Begriffsbestimmung vergleiche Art. 2 der V vom 14. Juni 2002 über
+Fernmeldeanlagen (SR 784.101.2).
 SR 814.912
