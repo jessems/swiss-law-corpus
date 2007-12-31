@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "872.100"
 title: "Legge sull'assistenza e cura a domicilio"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/122297/it"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/122303/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22065"
 format: "pdf"
 ---
@@ -359,33 +359,27 @@ entrate:
 a) i contributi corrisposti dagli utenti secondo l’art. 29;
 b) le partecipazioni degli assicuratori malattia;
 c) le prestazioni assicurative particolari, quali quelle previste dalle leggi sull’AVS, sull’AI e sulle PC;
-d) eventuali sussidi federali, ivi compreso il sussidio, effettivo o potenziale, in base all’art. 101 bis LAVS;
+d) …16)
 e) ogni altro ricavo stabilito dal Regolamento.
-2
-Il sussidio, effettivo o potenziale, in base all’art. 101 bis LAVS viene computato come segue:
-per il SACD che ne beneficia, il sussidio effettivo;
-per il SACD che non ne beneﬁcia, il sussidio potenziale, calcolato secondo i parametri dell’Uﬃcio
-federale delle assicurazioni sociali.
-4. Ripartizione del contributo globale 16)
+2 17)
+…
+4. Ripartizione del contributo globale 18)
 1
-Art. 3517)18) Riservato il cpv. 3, i Comuni si assumono complessivamente i quattro quinti della somma dei
-contributi globali di cui all’art. 34, ripartiti nella misura corrispondente ad una percentuale uniforme del loro
-gettito d’imposta cantonale.
+Art. 3519)20) I Comuni si assumono complessivamente i quattro quinti della somma dei contributi globali di
+cui all’art. 34, ripartiti nella misura corrispondente ad una percentuale uniforme del loro gettito d’imposta
+cantonale.
 2
-Il quinto rimanente viene assunto dal Cantone per i SACD al beneﬁcio del sussidio federale di cui all’art.
-101 bis LAVS, e dai Comuni del comprensorio per gli altri servizi.
-3
-Il sussidio potenziale non erogato di cui all’art. 34 cpv. 2 viene ripartito tra i Comuni del relativo
-comprensorio.
-4
-Gli importi di cui ai cpv. 2 e 3 a carico dei Comuni vengono ripartiti in base al gettito d’imposta cantonale
-dei Comuni appartenenti al medesimo comprensorio.
+Il quinto rimanente viene assunto dal Cantone.
+3 21)
+…
+4 22)
+…
 5
 I Comuni del comprensorio si ripartiscono inoltre l’eventuale disavanzo del SACD non coperto dalle
 riserve, se le spese che lo hanno determinato sono state approvate nell’ambito dei preventivi.
 II. Progetti specifici secondo l’art. 8 lett. c)
 1
-Art. 3619)20) Il Cantone può partecipare al ﬁnanziamento di progetti speciﬁci o supplementari decisi da
+Art. 3623)24) Il Cantone può partecipare al ﬁnanziamento di progetti speciﬁci o supplementari decisi da
 singoli enti per il proprio comprensorio in base all’art. 8 lett. c) con un contributo ﬁsso stabilito annualmente
 a preventivo dal Consiglio di Stato.
 2
@@ -397,14 +391,14 @@ accordo.
 III. Servizi d’appoggio
 1. Principio
 1
-Art. 3721)22) Il ﬁnanziamento dei servizi d’appoggio necessari al conseguimento degli scopi della legge e
+Art. 3725)26) Il ﬁnanziamento dei servizi d’appoggio necessari al conseguimento degli scopi della legge e
 coerenti con gli indirizzi della pianiﬁcazione cantonale è assicurato da tutte le entrate d’esercizio e dal
 contributo fisso composto dalla partecipazione dello Stato da una parte e da quella dei Comuni dall’altra.
 2
 Il contributo fisso è stabilito annualmente a preventivo mediante decisione del Consiglio di Stato.
-2. Determinazione e ripartizione23)
+2. Determinazione e ripartizione27)
 1
-Art. 3824)25) Alla determinazione del contributo ﬁsso e alla ripartizione dello stesso tra Cantone e Comuni
+Art. 3828)29) Alla determinazione del contributo ﬁsso e alla ripartizione dello stesso tra Cantone e Comuni
 si applicano per analogia gli articoli 34 e 35.
 2
 Nel calcolare il contributo fisso il Consiglio di Stato tiene in particolare conto delle seguenti entrate:
@@ -418,7 +412,6 @@ Sussidi particolari
 Art. 39
 Il Cantone può sussidiare, nell’ambito dell’assistenza e cura a domicilio e nei limiti posti dall’art.
 26, le attività conformi alla pianiﬁcazione distribuite da enti pubblici o privati di interesse generale e senza
-
 scopo di lucro.
 2
 È comunque escluso un sussidiamento dell’attività individuale di assistenza e cura prestate direttamente
@@ -426,11 +419,15 @@ presso l’abitazione dell’utente da parte di membri e operatori/trici di dett
 15 cpv. 3 e 34 cpv. 3.
 3
 Il sussidio viene erogato nella forma del contributo ﬁsso e stabilito annualmente a preventivo dal Consiglio
-di Stato. Il contributo fisso non può superare il 75% delle spese preventivate.26)27)
+di Stato. Il contributo fisso non può superare il 75% delle spese preventivate.30)31)
 4
+
+4
+
 Il regolamento d’applicazione stabilisce i requisiti e la procedura per l’ottenimento del sussidio.
 Capitolo V
 Aiuti diretti
+
 Aiuti diretti
 1Il Cantone concede gli aiuti diretti di cui all’art. 5.
 Art. 40
@@ -476,30 +473,13 @@ d’uscita o rendite dovute alla mancata conferma o alla soppressione della funz
 di ingiustiﬁcato riﬁuto di un posto di lavoro oﬀerto dai nuovi SACD o di ingiustiﬁcata mancata partecipazione
 al relativo concorso.
 C. Valutazione legislativa
-Art. 4528) Ogni quattro anni, il Consiglio di Stato sottopone al Gran Consiglio un rapporto di valutazione
+Art. 4532) Ogni quattro anni, il Consiglio di Stato sottopone al Gran Consiglio un rapporto di valutazione
 dei risultati dell’attività degli enti sussidiati e delle conseguenze sulle finanze comunali.
-
 D. Entrata in vigore
 1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge, unitamente al suo
 Art. 46
 allegato, è pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone Ticino.
-2Il Consiglio di Stato ne fissa la data di entrata in vigore.
-
-IL CONSIGLIO DI STATO, visto l’art. 46 della legge che precede,
-o r d i n a :
-la legge sull’assistenza e cura a domicilio del 16 dicembre 1997 è pubblicata nel Bollettino uﬃciale delle
-leggi e degli atti esecutivi del Cantone Ticino.
-Gli articoli da 1 a 6, 7 cpv. 1 lett. a) e b), 7 cpv. 2 lett. a), b), c), d), h), i), l), m), e n), 7 cpv. 3 e 4, 8 lett. a),
-da 9 a 19, 24, 25, 41, 42 e da 44 a 46 entrano immediatamente in vigore.29)
-Gli articoli 7 cpv. 1 lett. c), 7 cpv. 2 lett. e), f), e g), 8 lett. b) e c), da 20 a 23, da 26 a 40 e 43 e
-l’allegato (modifica di altre leggi) entrano in vigore il 1° gennaio 2000.
-
-Bellinzona, 3 febbraio 1999.
-
-Per il Consiglio di Stato
-La Presidente: M. Masoni
-
-Il Cancelliere: G. Gianella
+2Il Consiglio di Stato ne fissa la data di entrata in vigore. 33)
 
 Pubblicata nel BU 1999, 25.
 
@@ -566,56 +546,71 @@ Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
 
 16)
 
-Nota marginale modificata dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
+Lett. abrogata dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710.
 
 17)
 
-Art. modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
+Cpv. abrogato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710.
 
 18)
 
-Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
+Nota marginale modificata dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
 
 19)
-
-Art. modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
-
+Art. modiﬁcato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710; precedente modiﬁca:
+BU 2001, 257.
 20)
 
 Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
 
 21)
 
-Art. modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
+Cpv. abrogato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710.
 
 22)
 
-Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
+Cpv. abrogato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710.
 
 23)
 
-Nota marginale modificata dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
+Art. modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
 
 24)
 
-Art. modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
+Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
 
 25)
 
-Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
+Art. modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
 
 26)
 
-Cpv. modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
+Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
 
 27)
 
-Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
+Nota marginale modificata dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
 
 28)
 
-Errata corrige: BU 2000, 76.
+Art. modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
 
 29)
 
-Entrata in vigore: 5 febbraio 1999 - BU 1999, 25.
+Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
+
+30)
+
+Cpv. modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 257.
+
+31)
+
+Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
+
+32)
+
+Errata corrige: BU 2000, 76.
+
+33)
+
+Entrata in vigore: 5 febbraio 1999 - BU 1999, 25; BU 1999, 35.
