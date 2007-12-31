@@ -4,8 +4,8 @@ sr: "837.174"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101"
 title: "Verordnung vom 3. März 1997 über die obligatorische berufliche Vorsorge von arbeitslosen Personen"
 lang: "de"
-version: "2006-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101/20060301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1101_1101_1101-20060301-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1101_1101_1101-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ von arbeitslosen Personen
 
 837.174
 
-vom 3. März 1997 (Stand am 28. Februar 2006)
+vom 3. März 1997 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 22a Absatz 3 des Arbeitslosenversicherungsgesetzes1 (AVIG)
@@ -190,11 +190,9 @@ Art. 8
 
 Festsetzung des Beitragssatzes
 
-1 Der
+1 Der Beitragssatz für die Risiken Tod und Invalidität beträgt für Versicherte 0,8%
 
-Beitragssatz für die Risiken Tod und Invalidität beträgt für Versicherte
-1,1 Prozent des koordinierten Taglohnes.12
-
+Prozent des koordinierten Taglohnes.12
 2 Die Auffangeinrichtung prüft regelmässig, ob der Beitragssatz kostendeckend ist
 
 und erstattet der Ausgleichsstelle der Arbeitslosenversicherung mindestens einmal
@@ -210,7 +208,8 @@ des Bundesrates Antrag auf Anpassung.13
 Fassung gemäss Ziff. I der V vom 15. September 1999, in Kraft seit 1. Jan. 2000
 (AS 1999 2551).
 Fassung gemäss Ziff. I der V vom 19. Dez. 2001 (AS 2002 202).
-Fassung gemäss Ziff. I der V vom 22. Febr. 2006 (AS 2006 739).
+Fassung gemäss Ziff. I der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6093).
 Fassung gemäss Ziff. I der V vom 15. September 1999, in Kraft seit 1. Jan. 2000
 (AS 1999 2551).
 
