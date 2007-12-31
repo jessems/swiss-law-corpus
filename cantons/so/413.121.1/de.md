@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "413.121.1"
 title: "Vollzugsverordnung zum Volksschulgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/76398/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/76400/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15287"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 413.121.1
 Vollzugsverordnung zum
 Volksschulgesetz
-RRB vom 5. Mai 1970 (Stand 1. Januar 2007)
+RRB vom 5. Mai 1970 (Stand 1. Januar 2008)
 
 Der Regierungsrat des Kantons Solothurn
 1
@@ -861,25 +861,27 @@ An die Ausbildungskosten von Kindern und Jugendlichen, die aus einem
 Heim oder aus einer Anstalt die öffentliche Schule am Aufenthaltsort
 besuchen, haben die entlasteten Schulgemeinden Beiträge nach den §§ 52
 und 53 zu leisten.
-§ 56. Sonderregelung für einzelne Schüler G § 46
-1
-Ein besonderer Fall im Sinne des Gesetzes liegt namentlich vor, wenn der
-Weg zum Schulhaus einer Nachbargemeinde wesentlich kürzer, weniger
-beschwerlich oder weniger gefährlich als zum Schulhaus des Wohnortes ist
-oder die Eltern des Schülers in einer anderen Gemeinde ein Geschäft führen und der Schulbesuch in dieser Gemeinde im Interesse des Kindes liegt.
-2
-Die Eltern haben Gesuche für den auswärtigen Schulbesuch nach diesen
-Bestimmungen beim Schulleiter schriftlich einzureichen. Dieser leitet das
-Gesuch mit seiner Stellungnahme an die kantonale Aufsichtsbehörde wei4
-ter. )
-3
-Liegt der auswärtige Schulbesuch wegen der Wegverhältnisse im Interesse der Kinder eines ganzen Quartiers einer Gemeinde, hat die zuständige
-kommunale Aufsichtsbehörde bei der kantonalen Aufsichtsbehörde
-5
-schriftlich um die generelle Bewilligung nachzusuchen. )
 4
-Werden gesundheitliche oder soziale Gründe für den auswärtigen Schulbesuch geltend gemacht, kann die kantonale Aufsichtsbehörde eine Stellungnahme des Schulpsychologischen Dienstes oder des Schularztes ein6
-holen. )
+
+§ 56. ) Sonderregelung für einzelne Schüler G § 46
+1
+Ein besonderer Fall im Sinne des Gesetzes liegt namentlich vor, wenn
+a) der Schulweg unverhältnismässig weit, beschwerlich oder gefährlich
+ist;
+b) die Eltern des Schülers in einer anderen Gemeinde ein Geschäft führen
+und der Schulbesuch in dieser Gemeinde im Interesse des Kindes ist;
+c) gesundheitliche oder soziale Gründe oder besondere Begabungen
+vorliegen.
+2
+Die Eltern haben Gesuche für den auswärtigen Schulbesuch schriftlich
+und begründet beim Schulleiter einzureichen. Dieser leitet das Gesuch mit
+seiner Stellungnahme an die kantonale Aufsichtsbehörde weiter.
+3
+Die kantonale Aufsichtsbehörde entscheidet namens des Departementes.
+Sie kann spezialisierte Fachdienste für die Gesuchsbearbeitung beiziehen.
+4
+Liegt der auswärtige Schulbesuch wegen der Wegverhältnisse im Interesse der Kinder eines Quartiers einer Gemeinde, hat die zuständige kommunale Aufsichtsbehörde bei der kantonalen Aufsichtsbehörde um eine generelle Bewilligung nachzusuchen. Diese entscheidet namens des Departementes.
+
 ________________
 1
 
@@ -893,11 +895,6 @@ ________________
 4
 
 )
-)
-)
-
-5
-6
 
 14
 
@@ -906,16 +903,24 @@ bis
 § 53 Fassung vom 4. April 2006.
 § 54 Fassung vom 6. Juni 2006 Verordnung über die Gemeindebeiträge an die
 Kosten der progymn. und gymn. Ausbildung während der oblig. Schulzeit.
-§ 56 Absatz 2 Fassung vom 4. April 2006.
-§ 56 Absatz 3 Fassung vom 4. April 2006.
-§ 56 Absatz 4 Fassung vom 4. April 2006.
+§ 56 Fassung vom 18. Dezember 2007.
 
 413.121.1
 bis 1
 
 § 56 . ) Tragung des Schulgeldes
-Mit der Bewilligung des Schulbesuchs in einer anderen Gemeinde entscheidet die kantonale Aufsichtsbehörde namens des Departements auch
+1
+Mit der Bewilligung des Schulbesuchs in einer anderen Gemeinde entscheidet die kantonale Aufsichtsbehörde namens des Departementes auch
 darüber, wer für ein allfälliges Schulgeld aufzukommen hat.
+2
+Schulgelder für bewilligte inner- oder ausserkantonale Schulbesuche
+werden subventioniert.
+3
+Die Höhe des Schulgeldes richtet sich
+a) für innerkantonale Schulbesuche: nach § 53;
+b) für ausserkantonale Schulbesuche: nach dem Regionalen Schulabkommen 2000 (RSA 2000) über die gegenseitige Aufnahme von Auszubildenden zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt,
+2
+Bern, Freiburg, Luzern, Solothurn und Zürich vom 8. Juli 1999 ) .
 § 57.
 
 Unkostenbeitrag aus besonderen Gründen.
@@ -924,7 +929,7 @@ Unkostenbeitrag aus besonderen Gründen.
 Wird die Bewilligung zum auswärtigen Schulbesuch wegen eines wesentlich kürzeren, weniger beschwerlichen oder weniger gefährlichen Weges,
 wegen des Geschäftsdomizils der Eltern in einer andern Gemeinde oder
 aus andern Gründen erteilt, ist von der entlasteten Schulgemeinde des
-2
+3
 Schülers jährlich nur ein Unkostenbeitrag zu entrichten: )
 a) für das erste bis sechste Schuljahr
 250 Franken
@@ -939,7 +944,7 @@ Besoldungskostenanteile einen Beitrag nach Klassifikation zur Berechnung
 der Staatsanteile an den Lehrerbesoldungen.
 3
 Für die Berechnung der Materialkosten für den Arbeitsschul-Unterricht
-3
+4
 und den Hauswirtschaftsschul-Unterricht gilt § 52 Absatz 2. )
 § 58. 2. Sonderregelung
 Erwachsen einer Schulgemeinde durch Übernahme von Schülern aus andern Gemeinden wesentliche Mehrkosten, kann der Regierungsrat eine
@@ -952,12 +957,9 @@ Transport-, Unterkunfts- und Verpflegungskosten.
 Der Transport hat in der Regel als Sammeltransport zu erfolgen.
 2
 Begehren um Entrichtung eines Staatsbeitrages sind dem Departement
-4
+5
 für Bildung und Kultur ) innert 4 Wochen nach Beginn des Schuljahres
 unter Angabe der mutmasslichen Kosten anzumelden.
-§ 60. 2. Bestimmungen über die Subventionsgrenze
-Der Regierungsrat erlässt Bestimmungen über die Subventionsgrenze für
-Transport-, Unterkunfts- und Verpflegungskosten der Schulgemeinden.
 
 ________________
 1
@@ -968,16 +970,26 @@ ________________
 )
 4
 )
+5
+)
 2
 
 bis
 
-§ 56 Fassung vom 4. April 2006.
+§ 56 Fassung vom 18. Dezember 2007.
+BGS 411.241.
 § 57 Absatz 1 Fassung vom 18. Oktober 1983; GS 89, 336.
 § 57 Absatz 3 Fassung vom 30. Oktober 1973; GS 86, 243.
 neue Departementsbezeichnung ab 1. August 2000.
 
 15
+
+413.121.1
+§ 60. 2. Bestimmungen über die Subventionsgrenze
+Der Regierungsrat erlässt Bestimmungen über die Subventionsgrenze für
+Transport-, Unterkunfts- und Verpflegungskosten der Schulgemeinden.
+
+16
 
 413.121.1
 V. Teil
@@ -1004,9 +1016,9 @@ Die Gemeinden können freie Lehrerstellen zusätzlich ausschreiben.
 G §§ 12, 13 und 55
 Vor jeder Ausschreibung freier Lehrerstellen nach § 62 dieser Verordnung
 prüft die kantonale Aufsichtsbehörde, ob
-a) die frei gewordene Lehrerstelle weiterzuführen ist;
-b) die frei gewordene Lehrerstelle zu befristen ist;
-c) die Höhe des Pensums der frei gewordenen Lehrerstelle beizubehalten
+c) die frei gewordene Lehrerstelle weiterzuführen ist;
+d) die frei gewordene Lehrerstelle zu befristen ist;
+e) die Höhe des Pensums der frei gewordenen Lehrerstelle beizubehalten
 ist.
 5
 
@@ -1045,14 +1057,14 @@ ________________
 2
 3
 
-16
-
 § 61 Fassung vom 4. April 2006.
 § 62 Fassung vom 27. März 2001.
 § 62 Absatz 1 Fassung vom 4. April 2006.
 § 63 Fassung vom 4. April 2006.
 § 64 aufgehoben am 27. März 2001.
 § 65 Fassung vom 4. April 2006.
+
+17
 
 413.121.1
 § 67. 2. Differenzierung des Unterrichts
@@ -1119,13 +1131,13 @@ ________________
 2
 3
 
+18
+
 § 68 Absatz 3 aufgehoben am 27. März 2001.
 Sachüberschrift § 69 Fassung vom 27. März 2001.
 § 69 Absatz 2 Fassung vom 28. September 1993; GS 92, 951.
 neue Departementsbezeichnung ab 1. August 2000.
 neue Departementsbezeichnung ab 1. August 2000.
-
-17
 
 413.121.1
 1
@@ -1197,8 +1209,6 @@ ________________
 2
 3
 
-18
-
 § 71 Absatz 2 Buchstabe b aufgehoben am 22. Dezember 1998.
 § 72 Fassung vom 27. März 2001.
 § 73 Fassung vom 4. April 2006.
@@ -1209,6 +1219,8 @@ ter
 quater
 § 73
 eingefügt am 12. Dezember 2005.
+
+19
 
 413.121.1
 3
@@ -1251,6 +1263,8 @@ ________________
 )
 2
 
+20
+
 quinquies
 
 § 73
@@ -1260,8 +1274,6 @@ sexies
 eingefügt am 12. Dezember 2005.
 §§ 74-79 aufgehoben am 4. April 2006.
 §§ 80-83 aufgehoben am 22. Dezember 1998.
-
-19
 
 413.121.1
 VI. Teil
@@ -1335,8 +1347,6 @@ ________________
 5
 6
 
-20
-
 § 84 Fassung vom 4. April 2006.
 § 85 Fassung vom 4. April 2006.
 § 86 Absatz 2 und 3 aufgehoben durch § 93 VRG vom 15. November 1970;
@@ -1345,6 +1355,8 @@ GS 85, 244.
 § 90 Fassung vom 4. April 2006.
 §§ 91-94 aufgehoben am 3. September 1985; GS 90, 117.
 § 95 aufgehoben am 4. Juli 2000.
+
+21
 
 413.121.1
 VII. Teil
@@ -1408,14 +1420,14 @@ ________________
 2
 3
 
+22
+
 neue Departementsbezeichnung ab 1. August 2000.
 § 97 Fassung vom 22. Dezember 1998.
 neue Departementsbezeichnung ab 1. August 2000.
 bis
 § 97 aufgehoben am 22. Dezember 1998.
 neue Departementsbezeichnung ab 1. August 2000.
-
-21
 
 413.121.1
 § 100. Inkrafttreten
@@ -1427,8 +1439,6 @@ ________________
 1
 
 )
-
-22
 
 Inkrafttreten der Änderungen vom:
 - 10. März 1972 am 15. April 1972;
@@ -1473,4 +1483,7 @@ und 97 auf den 1. Januar 1999.
 - 23. September 2002 am 1. Januar 2003;
 - 4. April 2006 am 1. August 2006;
 - 12. Dezember 2005 am 1. Januar 2007;
-- 6. Juni 2006 am 1. Januar 2007.
+- 6. Juni 2006 am 1. Januar 2007;
+- 18. Dezember 2007 am 1. Januar 2008.
+
+23
