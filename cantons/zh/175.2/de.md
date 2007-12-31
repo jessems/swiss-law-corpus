@@ -1,21 +1,19 @@
 ---
 jurisdiction: "ZH"
 number: "175.2"
-title: "Gesetz über den Rechtsschutz in Verwaltungssachen"
+title: "Verwaltungsrechtspflegegesetz"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/122594/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/122597/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22111"
 format: "pdf"
 ---
 
-Verwaltungsrechtspflegegesetz
+Verwaltungsrechtspflegegesetz (VRG)
 
 175.2
 
-Gesetz
-über den Rechtsschutz in Verwaltungssachen
-(Verwaltungsrechtspflegegesetz)
+Verwaltungsrechtspflegegesetz (VRG)54
 (vom 24. Mai 1959)1
 Erster Abschnitt: Die sachliche Zuständigkeit der Verwaltungsbehörden
 § 1. Öffentlichrechtliche Angelegenheiten werden von den Ver- I. Grundsatz
@@ -45,13 +43,13 @@ Erledigung.
 § 5. 1 Bevor eine Verwaltungsbehörde auf die Behandlung einer I a. Prüfung der
 Sache eintritt, hat sie von Amtes wegen ihre Zuständigkeit zu prüfen. Zuständigkeit35
 
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 1
 
 175.2
 
-Verwaltungsrechtspflegegesetz
+Verwaltungsrechtspflegegesetz (VRG)
 
 2 Eingaben an eine unzuständige Verwaltungsbehörde sind von
 Amtes wegen und in der Regel unter Benachrichtigung des Absenders
@@ -63,8 +61,8 @@ I b. Ausstand
 § 5 a.34 1 Personen, die eine Anordnung zu treffen, dabei mitzuwirken oder sie vorzubereiten haben, treten in den Ausstand, wenn sie
 in der Sache persönlich befangen erscheinen, insbesondere:
 a. in der Sache ein persönliches Interesse haben;
-b. mit einer Partei in gerader Linie oder in der Seitenlinie bis zum
-dritten Grade verwandt oder verschwägert oder durch Ehe, Verlobung oder Kindesannahme verbunden sind;
+b.54 mit einer Partei in gerader Linie oder in der Seitenlinie bis zum
+dritten Grade verwandt oder verschwägert oder durch Ehe, Verlobung, eingetragene Partnerschaft, faktische Lebensgemeinschaft oder Kindesannahme verbunden sind;
 c. Vertreter einer Partei sind oder für eine Partei in der gleichen
 Sache tätig waren.
 2 Ist der Ausstand streitig, so entscheidet darüber die Aufsichtsbehörde oder, wenn es sich um den Ausstand eines Mitgliedes einer
@@ -97,7 +95,7 @@ Eingabe nicht eintreten.
 
 2
 
-Verwaltungsrechtspflegegesetz
+Verwaltungsrechtspflegegesetz (VRG)
 
 175.2
 
@@ -133,15 +131,15 @@ b. den weiteren am Verfahren Beteiligten;
 c.35 anderen Personen auf ihr Gesuch hin, wenn sie durch die materielle Erledigung einer Angelegenheit berührt sind und ein
 schutzwürdiges Interesse an deren Aufhebung oder Änderung
 haben;
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 3
 
 175.2
 
-Verwaltungsrechtspflegegesetz
+Verwaltungsrechtspflegegesetz (VRG)
 
-d.43 der Schlichtungsstelle im Sinne des Gleichstellungsgesetzes2,
+d.43 der Schlichtungsstelle im Sinne des Gleichstellungsgesetzes3,
 wenn eine Schlichtungsverhandlung durchgeführt wurde.
 2 Die schriftliche Mitteilung ist zu begründen und mit einer Rechtsmittelbelehrung zu versehen, die das zulässige ordentliche Rechtsmittel, die Rechtsmittelinstanz und die Rechtsmittelfrist bezeichnet.35
 3 Sind von der Anordnung zahlreiche Personen oder Personen, die
@@ -185,7 +183,7 @@ Gründe hiefür dargetan und soweit möglich belegt werden.
 
 4
 
-Verwaltungsrechtspflegegesetz
+Verwaltungsrechtspflegegesetz (VRG)
 
 175.2
 
@@ -222,13 +220,13 @@ b. wenn er aus einem erledigten und nicht mehr weiterziehbaren
 Verfahren vor einer zürcherischen Verwaltungs- oder Gerichtsbehörde Kosten schuldet;
 c.34 wenn er als zahlungsunfähig erscheint.
 
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 5
 
 175.2
 
-Verwaltungsrechtspflegegesetz
+Verwaltungsrechtspflegegesetz (VRG)
 
 4. Unentgeltliche
 Rechtspflege
@@ -277,7 +275,7 @@ einem Mitglied des Regierungsrates geleitet werden, gleichgestellt.
 
 6
 
-Verwaltungsrechtspflegegesetz
+Verwaltungsrechtspflegegesetz (VRG)
 
 175.2
 
@@ -319,16 +317,16 @@ besondere finanzielle Auswirkungen hat.
 nung bei der Rekursinstanz schriftlich einzureichen.35
 2 Bei besonderer Dringlichkeit kann die anordnende Behörde die
 Rekursfrist auf fünf Tage abkürzen.35
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 7
 
 175.2
 
-Verwaltungsrechtspflegegesetz
+Verwaltungsrechtspflegegesetz (VRG)
 
 3 Die vorstehenden Bestimmungen über die Frist gelten für sämtliche Beschwerden und Rekurse des kantonalen Rechtes. Die abweichenden Bestimmungen des Gerichtsverfassungsgesetzes10, der Zivilprozessordnung12, der Strafprozessordnung13, des Einführungsgesetzes
-zum Zivilgesetzbuch11, des Gesetzes über die politischen Rechte3 und
+zum Zivilgesetzbuch11, des Gesetzes über die politischen Rechte4 und
 der auf diesen Gesetzen beruhenden Verordnungen bleiben vorbehalten.48
 
 2. Inhalt der
@@ -383,7 +381,7 @@ die Rekursbegehren hinausgehen oder die angefochtene Anordnung
 zu seinem Nachteil abändern.
 8
 
-Verwaltungsrechtspflegegesetz
+Verwaltungsrechtspflegegesetz (VRG)
 
 175.2
 
@@ -421,13 +419,13 @@ bende Wirkung zu, so kann sie zwangsweise vollstreckt werden durch: Zwangsmittel
 a. Schuldbetreibung nach den Vorschriften des Bundesrechtes, wenn
 die Anordnung auf Geldzahlung oder Sicherheitsleistung gerichtet
 ist;
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 9
 
 175.2
 
-Verwaltungsrechtspflegegesetz
+Verwaltungsrechtspflegegesetz (VRG)
 
 b. Ersatzvornahme auf Kosten des Pflichtigen. Der Entscheid über
 die Kostenauflage kann weitergezogen werden;
@@ -451,7 +449,7 @@ Sitz des Verwaltungsgerichts
 
 § 32.35 1 Dem Verwaltungsgericht gehören vollamtliche sowie
 teilamtliche Mitglieder und Ersatzmitglieder an. Der Kantonsrat legt
-die Zahl der Mitglieder und der Ersatzmitglieder fest5.
+die Zahl der Mitglieder und der Ersatzmitglieder fest6.
 2 Der Kantonsrat bestimmt den Sitz.
 
 II. Wahl des
@@ -474,11 +472,11 @@ ist mit der berufsmässigen Vertretung dritter Personen vor dem Verwaltungsgeric
 einer Handelsgesellschaft oder einer Genossenschaft zu wirtschaftlichen Zwecken ist für die vollamtlichen und die teilamtlichen Mitglieder die Bewilligung des Kantonsrates erforderlich.
 10
 
-Verwaltungsrechtspflegegesetz
+Verwaltungsrechtspflegegesetz (VRG)
 
 175.2
 
-4 Im Übrigen gelten die Unvereinbarkeitsbestimmungen des Gesetzes über die politischen Rechte3, 48.
+4 Im Übrigen gelten die Unvereinbarkeitsbestimmungen des Gesetzes über die politischen Rechte4, 48.
 
 § 34 a.41 Für die Offenlegung von Interessenbindungen gilt § 3 a IIIbis. Offenlegung von
 des Gerichtsverfassungsgesetzes10.
@@ -495,9 +493,9 @@ Geschäfte, einschliesslich der einzelnen Verfahrensschritte.35
 die erforderlichen Vizepräsidenten jeweils bei Beginn und auf Mitte und Kanzlei
 einer Amtsperiode. Präsident und Vizepräsidenten sind in erster Linie
 aus der Zahl der vollamtlichen Richter zu wählen.
-2 Das Verwaltungsgericht stellt den Generalsekretär, dessen Stellvertreter sowie das juristische und administrative Personal9 an.37
+2 Das Verwaltungsgericht stellt den Generalsekretär, dessen Stellvertreter sowie das juristische und administrative Personal an.37
 § 37. 1 Der Kantonsrat ordnet die Besoldung der Mitglieder und VI. Besoldung
-die Entschädigung der Ersatzrichter6.
+die Entschädigung der Ersatzrichter7.
 2 . . .38
 § 38.35 1 Das Verwaltungsgericht erledigt Streitigkeiten in Dreier- VII. Geschäftsbesetzung. Über offensichtlich unzulässige, offensichtlich unbegrün- erledigung
 dete oder offensichtlich begründete Rechtsmittel entscheidet das
@@ -512,21 +510,21 @@ einer Kammer übertragen werden. Sind Entscheide des Regierungsrates angefochten
 § 39.42 1 Das Gesamtgericht besteht aus den vollamtlichen und VIII. Gesamtden teilamtlichen Mitgliedern. Dieses regelt organisatorische und per- gericht
 sonelle Angelegenheiten sowie Fragen der eigenen Verwaltung.
 
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 11
 
 175.2
 
-Verwaltungsrechtspflegegesetz
+Verwaltungsrechtspflegegesetz (VRG)
 
 2 Jedes Mitglied ist verpflichtet, seine Stimme abzugeben. Bei Stimmengleichheit zählt die Stimme des Vorsitzenden doppelt.
 
 IX. Verordnungsrecht
 
 § 40.35 1 Das Gesamtgericht regelt durch Verordnung
-a. die Organisation und den Geschäftsgang4;
-b. die Gebühren, Kosten und Entschädigungen7;
+a. die Organisation und den Geschäftsgang5;
+b. die Gebühren, Kosten und Entschädigungen8;
 c. die Organisation und die Aufgaben des Sekretariats und der Kanzlei.
 2 Verordnungen gemäss lit. a und b bedürfen der Genehmigung des
 Kantonsrates.
@@ -573,7 +571,7 @@ Verwaltungsbehörde des Bundes oder beim Bundesverwaltungsgericht angefochten we
 
 12
 
-Verwaltungsrechtspflegegesetz
+Verwaltungsrechtspflegegesetz (VRG)
 
 175.2
 
@@ -616,13 +614,13 @@ Rechtsverletzung geltend gemacht werden.
 Unangemessenheit35
 
 * Unter der Verwaltungsgerichtsbeschwerde an das Bundesgericht ist die ordentliche Beschwerde an das Bundesgericht zu verstehen (OS 61, 480).
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 13
 
 175.2
 
-Verwaltungsrechtspflegegesetz
+Verwaltungsrechtspflegegesetz (VRG)
 
 2
 
@@ -683,7 +681,7 @@ vor.
 
 14
 
-Verwaltungsrechtspflegegesetz
+Verwaltungsrechtspflegegesetz (VRG)
 
 175.2
 
@@ -717,13 +715,13 @@ lich. Die Beratungen des Gerichtes finden unter Ausschluss der Parteien und der 
 2 Das Verwaltungsgericht kann die Öffentlichkeit aus wichtigen
 Gründen von den Verhandlungen ausschliessen.
 
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 15
 
 175.2
 
-Verwaltungsrechtspflegegesetz
+Verwaltungsrechtspflegegesetz (VRG)
 
 VIII. Erledigung
 der Beschwerde
@@ -750,7 +748,7 @@ Entscheides
 
 § 65. 1 Der Entscheid des Verwaltungsgerichts ist den am Verfahren Beteiligten und dem Regierungsrat schriftlich und begründet
 mitzuteilen. Der Entscheid wird zudem der Schlichtungsstelle im
-Sinne des Gleichstellungsgesetzes2 mitgeteilt, wenn eine Schlichtungsverhandlung durchgeführt wurde.44
+Sinne des Gleichstellungsgesetzes3 mitgeteilt, wenn eine Schlichtungsverhandlung durchgeführt wurde.44
 2 Der Entscheid kann vor der schriftlichen Mitteilung mündlich
 oder durch Zustellung des Dispositives eröffnet werden.
 
@@ -782,7 +780,7 @@ Steuergesetzgebung15.
 
 16
 
-Verwaltungsrechtspflegegesetz
+Verwaltungsrechtspflegegesetz (VRG)
 
 175.2
 
@@ -816,13 +814,13 @@ richtig fest oder sei nicht angemessen.
 einzige Instanz vermögensrechtliche Streitigkeiten aus dem Dienstverhältnis zwischen Angestellten und Körperschaften des kantonalen öffentlichen Rechts, einschliesslich der Schadenersatzforderungen, soweit
 nicht das Beschwerde- oder Disziplinarrekursverfahren offen steht.
 
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 17
 
 175.2
 
-Verwaltungsrechtspflegegesetz
+Verwaltungsrechtspflegegesetz (VRG)
 
 IV. Verfahren
 1. Rechtsmittel
@@ -876,7 +874,7 @@ für das Verwaltungsgericht als Personalgericht geltenden Bestimmungen anwendbar
 
 18
 
-Verwaltungsrechtspflegegesetz
+Verwaltungsrechtspflegegesetz (VRG)
 
 175.2
 
@@ -920,13 +918,13 @@ im Absatzgebiet sowie mit Selbstversorgern über die Abnahme
 34
 k. Streitigkeiten aus verwaltungsrechtlichen Verträgen.
 
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 19
 
 175.2
 
-Verwaltungsrechtspflegegesetz
+Verwaltungsrechtspflegegesetz (VRG)
 
 II. Verfahren
 1. Klageschrift
@@ -978,7 +976,7 @@ oder Beschwerde gegen die Anordnung hätten geltend gemacht werden können.
 
 20
 
-Verwaltungsrechtspflegegesetz
+Verwaltungsrechtspflegegesetz (VRG)
 
 175.2
 
@@ -998,31 +996,38 @@ Anordnung aufhebt und eine neue erlässt.
 Fünfter Abschnitt: Die Ombudsperson35, 37
 § 87. 1 Der Kantonsrat wählt die kantonale Ombudsperson und I. Wahl und
 ihre Ersatzleute für eine Amtsdauer von vier Jahren.37 Er bestimmt die BerichtZahl der Ersatzleute. Er ordnet die Besoldung der Ombudsperson37 erstattung
-und die Entschädigung der Ersatzleute8.
+und die Entschädigung der Ersatzleute9.
 2 Ersatzleute amten nur, wenn die Ombudsperson37 ihre Obliegenheiten nicht rechtzeitig erfüllen kann.
-3 Die Ombudsperson37 erstattet dem Kantonsrat jährlich Bericht
-über seine Tätigkeit.
+3 Die Ombudsperson erstattet dem Kantonsrat jährlich Bericht
+über ihre Tätigkeit.56
 § 88. 1 Der Kantonsrat bestimmt den Amtssitz der Ombudsper- II. Sitz und
 Organisation
-son8, 37.
+son9, 37.
 2 Die Ombudsperson37 bestellt ihre Kanzlei im Rahmen des vom
 Kantonsrat festzulegenden Stellenplans. Auf das Personal finden die
 Vorschriften für das Kanzleipersonal des Verwaltungsgerichts entsprechende Anwendung.
-§ 89. 1 Die Ombudsperson37 prüft, ob die Behörden nach Recht III. Aufgabenbereich
+3 Übernimmt die Ombudsperson Aufgaben gemäss Art. 81 Abs. 4
+KV2 in einer Gemeinde, nimmt sie ihre Tätigkeit spätestens ein Jahr
+nach Inkrafttreten der entsprechenden Bestimmung der Gemeindeordnung auf.55
+§ 89.56 1 Die Ombudsperson37 prüft, ob die Behörden nach Recht III. Aufgabenbereich
 und Billigkeit verfahren.
-2 Als Behörden gemäss Absatz 1 gelten alle Behörden und Ämter 1. Grundsatz
-des Kantons und der Bezirke, einschliesslich der unselbständigen und
-der selbständigen kantonalen Anstalten, ausgenommen die Zürcher
-Kantonalbank und die Elektrizitätswerke des Kantons Zürich.36
+1. Grundsatz
 
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 21
 
 175.2
 
-Verwaltungsrechtspflegegesetz
+Verwaltungsrechtspflegegesetz (VRG)
 
+2
+
+Als Behörden gelten
+a. alle Behörden und Ämter des Kantons und der Bezirke, einschliesslich der Vorsorgeeinrichtung für das Staatspersonal sowie der
+unselbstständigen und der selbstständigen kantonalen Anstalten,
+ausgenommen die Zürcher Kantonalbank und die Elektrizitätswerke des Kantons Zürich,
+b. alle Behörden und Ämter einer Gemeinde, deren Gemeindeordnung das Tätigwerden der Ombudsperson vorsieht.
 2. Ausnahmen
 
 § 90. Der Überprüfung durch die Ombudsperson37 sind entzogen:
@@ -1060,19 +1065,32 @@ wie die betreffenden Behörden.
 § 93. Die Ombudsperson37 ist nicht befugt, Anordnungen zu treffen. Aufgrund ihrer Überprüfung kann sie
 a. dem Beschwerdeführer Rat für sein weiteres Verhalten erteilen;
 b. die Angelegenheit mit den Behörden besprechen;
-c. nötigenfalls eine schriftliche Empfehlung zuhanden der überprüften Behörde erlassen. Sie stellt diese Empfehlung auch der
-vorgesetzten Verwaltungsstelle, dem Beschwerdeführer und nach
-ihrem Ermessen weiteren Beteiligten und andern daran interessierten kantonalen Behörden zu.
-
-4. Kosten
-
-§ 94. Die Inanspruchnahme der Ombudsperson37 ist unentgeltlich.
 
 22
 
-Verwaltungsrechtspflegegesetz
+Verwaltungsrechtspflegegesetz (VRG)
 
 175.2
+
+c. nötigenfalls eine schriftliche Empfehlung zuhanden der überprüften Behörde erlassen. Sie stellt diese Empfehlung auch der
+vorgesetzten Verwaltungsstelle, dem Beschwerdeführer und nach
+ihrem Ermessen weiteren Beteiligten und andern daran interessierten kantonalen Behörden zu.
+§ 94.54 Die Inanspruchnahme der Ombudsperson37 ist unentgelt- 4. Kosten
+lich.
+2 Eine Gemeinde, deren Gemeindeordnung das Tätigwerden der
+Ombudsperson vorsieht, beteiligt sich an den Kosten der Ombudsstelle.
+3 Die Höhe der jährlichen Beteiligung beträgt Fr. 1 bis Fr. 4 pro
+Einwohner und wird auf Antrag der Ombudsperson vom Kantonsrat
+festgelegt. Dieser berücksichtigt dabei die Anzahl Einwohner aller
+Gemeinden, deren Gemeindeordnung das Tätigwerden der Ombudsperson vorsieht.
+4 Verzichtet eine Gemeinde wieder auf die Tätigkeit der Ombudsperson, bleibt die finanzielle Verpflichtung gemäss Abs. 3 noch während eines Jahres nach Inkrafttreten der entsprechenden Bestimmung
+der Gemeindeordnung bestehen.
+§ 94 a.55 1 Die Ombudsperson und ihr Personal haben über ihre 5. SchweigeWahrnehmungen gegenüber Behörden und Privaten zu schweigen. pflicht
+Vorbehalten bleibt § 21 StPO13.
+2 Die Schweigepflicht entfällt, wenn
+a. die betroffene Person einverstanden ist oder
+b. schwerwiegende öffentliche oder private Interessen überwiegen,
+die eine Weitergabe von Informationen rechtfertigen.
 
 Sechster Abschnitt: Schluss- und Übergangsbestimmungen35
 § 95. Durch dieses Gesetz werden alle ihm widersprechenden I. Aufhebung
@@ -1087,43 +1105,64 @@ von Gesetzen
 Verwaltungsfach und über
 die Konflikte
 
-§ 97. Das Einführungsgesetz zum Schweizerischen Zivilgesetz- 3. Einführungsgesetz zum
-buch vom 2. April 1911 wird wie folgt abgeändert: . . .24
-
-Schweizerischen
-Zivilgesetzbuch
-
-§ 98. Das Gesetz über die Armenfürsorge vom 23. Oktober 1927 4. Armenfürsorgegesetz
-wird wie folgt abgeändert und ergänzt: . . .24
-§ 99. 1 Das Gesetz über die direkten Steuern vom 8. Juli 1951, das 5. Steuergesetze
-Gesetz über die Erbschafts- und Schenkungssteuer vom 26. April 1936
-sowie das Gesetz über die Billettsteuer vom 16. Dezember 1934 werden dahin abgeändert, dass anstelle der Oberrekurskommission das
-Verwaltungsgericht tritt.
-2 § 67 des Gesetzes über die direkten Steuern vom 8. Juli 1951 wird
-aufgehoben.
-§ 100. Die nachstehenden Gesetze werden wie folgt abgeän- 6. Verschiedene
-Gesetze
-dert: . . . 24
-§ 101. Die bei Inkrafttreten dieses Gesetzes bei einer Rekurs- II. Übergangsbehörde, beim Versicherungsgericht oder bei einem Zivilgericht an- bestimmungen
-hängigen Streitigkeiten sind ungeachtet der durch dieses Gesetz ge- 1. Anhängige
-änderten Zuständigkeit auf Grund der bisherigen Vorschriften zu Verfahren
-beurteilen und weiterzuziehen.
-§ 102. Die erste Amtsdauer der Mitglieder und Ersatzmänner des 2. Erste AmtsVerwaltungsgerichtes endigt mit der laufenden Amtsdauer des Ober- dauer der
-Mitglieder des
-gerichtes.
-Verwaltungsgerichts
-
-§ 103. Dieses Gesetz tritt nach der Annahme durch die Stimm- 3. Inkrafttreten
-berechtigten und nach der amtlichen Veröffentlichung des kantons- des Gesetzes
-rätlichen Erwahrungsbeschlusses auf einen vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft, spätestens aber ein Jahr nach der
-Annahme in der Volksabstimmung.
-1. 10. 07 - 58
+1. 1. 08 - 59
 
 23
 
 175.2
 
-Verwaltungsrechtspflegegesetz
+Verwaltungsrechtspflegegesetz (VRG)
+
+3. Einführungsgesetz zum
+Schweizerischen
+Zivilgesetzbuch
+
+§ 97. Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 2. April 1911 wird wie folgt abgeändert: . . .24
+
+4. Armenfürsorgegesetz
+
+§ 98. Das Gesetz über die Armenfürsorge vom 23. Oktober 1927
+wird wie folgt abgeändert und ergänzt: . . .24
+
+5. Steuergesetze
+
+§ 99. 1 Das Gesetz über die direkten Steuern vom 8. Juli 1951, das
+Gesetz über die Erbschafts- und Schenkungssteuer vom 26. April 1936
+sowie das Gesetz über die Billettsteuer vom 16. Dezember 1934 werden dahin abgeändert, dass anstelle der Oberrekurskommission das
+Verwaltungsgericht tritt.
+2 § 67 des Gesetzes über die direkten Steuern vom 8. Juli 1951 wird
+aufgehoben.
+
+6. Verschiedene
+Gesetze
+
+§ 100. Die nachstehenden Gesetze werden wie folgt abgeändert: . . . 24
+
+II. Übergangsbestimmungen
+1. Anhängige
+Verfahren
+
+§ 101. Die bei Inkrafttreten dieses Gesetzes bei einer Rekursbehörde, beim Versicherungsgericht oder bei einem Zivilgericht anhängigen Streitigkeiten sind ungeachtet der durch dieses Gesetz geänderten Zuständigkeit auf Grund der bisherigen Vorschriften zu
+beurteilen und weiterzuziehen.
+
+2. Erste Amtsdauer der
+Mitglieder des
+Verwaltungsgerichts
+
+§ 102. Die erste Amtsdauer der Mitglieder und Ersatzmänner des
+Verwaltungsgerichtes endigt mit der laufenden Amtsdauer des Obergerichtes.
+
+3. Inkrafttreten
+des Gesetzes
+
+§ 103. Dieses Gesetz tritt nach der Annahme durch die Stimmberechtigten und nach der amtlichen Veröffentlichung des kantonsrätlichen Erwahrungsbeschlusses auf einen vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft, spätestens aber ein Jahr nach der
+Annahme in der Volksabstimmung.
+
+24
+
+Verwaltungsrechtspflegegesetz (VRG)
+
+175.2
 
 Übergangsbestimmungen
 
@@ -1141,33 +1180,34 @@ richtet sich nach bisherigem Recht.
 1
 
 OS 40, 546 und GS I, 342.
-LS 151.
-3 LS 161.
-4 LS 175.21.
-5 LS 175.213.
-6 LS 175.22.
-7 LS 175.252.
-8 LS 176.1.
-9 LS 177.
+LS 101.
+3 LS 151.
+4 LS 161.
+5 LS 175.21.
+6 LS 175.213.
+7 LS 175.22.
+8 LS 175.252.
+9 LS 176.1.
 10 LS 211.1.
 11 LS 230.
 12 LS 271.
 13 LS 321.
 14 LS 413.30.
 15 LS 631.1; LS 632.1.
+16 LS 682; LS 681.
 2
 
-24
+1. 1. 08 - 59
 
-Verwaltungsrechtspflegegesetz
+25
 
 175.2
+17
 
-16
+Verwaltungsrechtspflegegesetz (VRG)
 
-LS 682; LS 681.
 LS 700.1.
-18 LS 711.1.
+LS 711.1.
 19 LS 712.1.
 20 LS 732.1.
 21 Obsolet, vgl. SR 954.1.
@@ -1209,20 +1249,19 @@ seit 1. Januar 1996 (OS 53, 46).
 41 Eingefügt durch Gesetz über die Offenlegung von Interessenbindungen von
 Richterinnen und Richtern vom 13. Juni 1999 (OS 55, 434). In Kraft seit
 1. Januar 2000 (OS 55, 496).
-17
+42 Fassung gemäss G über die Wahl von teilamtlichen Mitgliedern der Gerichte
+vom 4. Januar 1999 (OS 56, 43). In Kraft seit 1. März 2000 (OS 56, 56).
+18
 
-1. 10. 07 - 58
+26
 
-25
+Verwaltungsrechtspflegegesetz (VRG)
 
 175.2
-42
 
-Verwaltungsrechtspflegegesetz
+43
 
-Fassung gemäss G über die Wahl von teilamtlichen Mitgliedern der Gerichte
-vom 4. Januar 1999 (OS 56, 43). In Kraft seit 1. März 2000 (OS 56, 56).
-43 Eingefügt durch EG zum Gleichstellungsgesetz vom 29. Oktober 2001 (OS 57,
+Eingefügt durch EG zum Gleichstellungsgesetz vom 29. Oktober 2001 (OS 57,
 126; ABl 2000, 519). In Kraft seit 1. Juli 2002 (OS 57, 156).
 44 Fassung gemäss EG zum Gleichstellungsgesetz vom 29. Oktober 2001 (OS 57,
 126; ABl 2000, 519). In Kraft seit 1. Juli 2002 (OS 57, 156).
@@ -1243,6 +1282,14 @@ Kraft seit 1. Januar 2004 (OS 58, 271).
 52 Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005,
 412). In Kraft seit 21. August 2006 (OS 61, 219).
 53 Fassung gemäss Fachhochschulgesetz vom 2. April 2007 (OS 62, 189; ABl
-2006, 268). In Kraft seit 1. August 2007 (OS 62, 271).
+2006, 268). In Kraft seit 1. August 2007, mit Übergangsregelung (OS 62, 271).
+54 Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In
+Kraft seit 1. Januar 2008.
+55 Eingefügt durch G vom 9. Juli 2007 (OS 62, 446; ABl 2006, 1313). In Kraft seit
+1. Januar 2008.
+56 Fassung gemäss G vom 9. Juli 2007 (OS 62, 446; ABl 2006, 1313). In Kraft seit
+1. Januar 2008.
 
-26
+1. 1. 08 - 59
+
+27
