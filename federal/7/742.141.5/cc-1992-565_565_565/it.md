@@ -4,8 +4,8 @@ sr: "742.141.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/565_565_565"
 title: "Legge federale del 5 ottobre 1990 sui binari di raccordo ferroviario"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/565_565_565/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-565_565_565-20070101-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/565_565_565/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-565_565_565-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sui binari di raccordo ferroviario
 
 742.141.5
 
-del 5 ottobre 1990 (Stato 13 giugno 2006)
+del 5 ottobre 1990 (Stato 1° gennaio 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 22ter, 26 e 64 della Costituzione federale1;2
@@ -250,9 +250,10 @@ adattamento e sistemazione di impianti della ferrovia resi necessari dalla
 costruzione, dalla sistemazione e dall’esercizio del binario di raccordo; la
 ferrovia partecipa alle spese in quanto ne tragga un vantaggio.
 
-2 La Confederazione può sussidiare la costruzione dei binari di raccordo giusta gli
+2 La Confederazione può sussidiare la costruzione dei binari di raccordo secondo
 
-articoli 18 e 19 della legge federale del 22 marzo 19855 concernente i dazi sui carburanti.
+l’articolo 18 della legge federale del 22 marzo 19855 concernente l’utilizzazione
+dell’imposta sugli oli minerali a destinazione vincolata.6
 
 Sezione 3: Costruzione e esercizio
 Art. 12
@@ -264,7 +265,7 @@ Diritto applicabile
 rezza previste dalla legislazione ferroviaria e da quella sugli impianti elettrici si
 applicano parimenti alla costruzione, all’esercizio e alla manutenzione dei binari di
 raccordo.
-2 La legge federale del 28 marzo 19056 sulla responsabilità civile delle imprese di
+2 La legge federale del 28 marzo 19057 sulla responsabilità civile delle imprese di
 strade ferrate e di piroscafi e delle poste si applica parimenti ai binari di raccordo.
 3 Le disposizioni federali e internazionali sul trasporto per ferrovia, nonché le pre-
 
@@ -281,13 +282,16 @@ per analogia agli incroci dei binari di raccordo con strade e altri impianti.
 2 I binari di raccordo su strade o piazze private devono essere segnalati ove lo esi-
 
 gano la sicurezza del traffico o la configurazione dei luoghi.
-
 5
 6
+
+7
 
 4
 
 RS 725.116.2
+Nuovo testo giusta il n. II 20 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore
+dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
 RS 221.112.742. Ora « LF sulla responsabilità delle imprese di strade ferrate e
 di piroscafi, e della Posta svizzera »
 
@@ -338,7 +342,7 @@ Sezione 4: Espropriazione
 Art. 16
 1 L’approvazione del piano di utilizzazione (art. 5) conferisce il diritto di espropria-
 
-zione (art. 1 della LF del 20 giu. 19307 sull’espropriazione, LEspr).
+zione (art. 1 della LF del 20 giu. 19308 sull’espropriazione, LEspr).
 2 Il diritto di espropriazione spetta all’ente pubblico competente per la determina-
 
 zione del piano di utilizzazione. Questi può cederlo a un raccordato mediante dichiarazione scritta.
@@ -347,7 +351,7 @@ zione del piano di utilizzazione. Questi può cederlo a un raccordato mediante d
 cpv. 1 lett. c LEspr). Non sono ammesse opposizioni all’espropriazione, né domande
 di modificazione dei piani.
 
-7
+8
 
 RS 711
 
@@ -371,7 +375,7 @@ federale dei trasporti.
 decide l’Ufficio federale dei trasporti.
 3 L’autorità di vigilanza può esigere in ogni momento modifiche o adattamenti del
 
-contratto, dei piani o delle prescrizioni di servizio.8 Può controllare in ogni momento
+contratto, dei piani o delle prescrizioni di servizio.9 Può controllare in ogni momento
 la costruzione, l’esercizio e la manutenzione del binario di raccordo e ordinare i
 provvedimenti necessari.
 4 La ferrovia e il raccordato devono mettere gratuitamente a disposizione dell’autorità di vigilanza il personale e il materiale necessari e fornirle tutte le informazioni
@@ -383,11 +387,11 @@ Approvazione dei piani e delle prescrizioni di servizio
 
 1 I piani di utilizzazione dei binari di raccordo (art. 5) devono ottemperare alle esi-
 
-genze della legge federale del 20 dicembre 19579 sulle ferrovie e presuppongono
+genze della legge federale del 20 dicembre 195710 sulle ferrovie e presuppongono
 l’autorizzazione dell’autorità di vigilanza.
 2 Le prescrizioni di servizio per i binari di raccordo vanno presentate all’autorità di
 
-vigilanza, affinché ne prenda atto.10
+vigilanza, affinché ne prenda atto.11
 Art. 19
 
 Rapporto con la procedura cantonale in materia di permesso
@@ -399,17 +403,17 @@ di costruzione ad avvenuta approvazione definitiva dei piani di utilizzazione ai
 dell’articolo 5.
 2 È fatta salva la procedura di approvazione prevista dall’articolo 18a della legge del
 
-20 dicembre 195711 sulle ferrovie.
+20 dicembre 195712 sulle ferrovie.
 Art. 20
 
 Autorizzazione di esercizio
 
 Il binario di raccordo e il materiale d’esercizio possono essere messi in servizio soltanto con l’autorizzazione dell’autorità di vigilanza.
 
-8
 9
 10
 11
+12
 
 6
 
@@ -440,7 +444,7 @@ l’obbligo di raccordo e le condizioni imposte al raccordato;
 
 c.
 
-l’applicazione della legge del 20 dic. 195712 sulle ferrovie, in particolare per
+l’applicazione della legge del 20 dic. 195713 sulle ferrovie, in particolare per
 quanto concerne la costruzione e l’esercizio dei binari di raccordo, il loro
 incrocio con strade e altri impianti ed i veicoli;
 
@@ -455,11 +459,11 @@ l’adeguamento e la soppressione dei binari di raccordo.
 
 2 La procedura è retta dalle disposizioni generali sull’amministrazione della giustizia
 
-federale.13
+federale.14
 3 Salvo disposizione contraria della presente legge, la procedura d’espropriazione è
 
-disciplinata dalle disposizioni della LEspr14. ...15
-4 Il giudice civile decide le controversie tra la ferrovia, i raccordati e i coutenti.16
+disciplinata dalle disposizioni della LEspr15. ...16
+4 Il giudice civile decide le controversie tra la ferrovia, i raccordati e i coutenti.17
 
 Sezione 6: Disposizioni finali e transitorie
 Art. 22
@@ -467,7 +471,7 @@ Art. 22
 Esecuzione
 
 Il Consiglio federale è incaricato dell’esecuzione della presente legge. La legge
-federale del 19 dicembre 187417 sui rapporti di diritto delle ferrovie di congiunzione
+federale del 19 dicembre 187418 sui rapporti di diritto delle ferrovie di congiunzione
 tra la rete ferroviaria svizzera e stabilimenti industriali è abrogata.
 Art. 24
 
@@ -475,12 +479,12 @@ Disposizione transitoria
 
 I contratti esistenti concernenti i binari di raccordo devono essere adeguati entro cinque anni dall’entrata in vigore della presente legge.
 
-12
 13
 14
 15
 16
 17
+18
 
 RS 742.101
 Nuovo testo giusta il n. 76 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
@@ -504,9 +508,9 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 15 marzo 199218
+Data dell’entrata in vigore: 15 marzo 199219
 
-18
+19
 
 8
 
