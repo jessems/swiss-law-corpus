@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "331.1"
 title: "Gesetz über den Natur- und Landschaftsschutz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/65869/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/65871/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12770"
 format: "pdf"
 ---
@@ -265,7 +265,7 @@ Art. 13
 Schutzzonen der Gemeinden
 
 Der Erlass von Schutzzonen im Zonenplan und von Vorschriften im Bau- und Zonenreglement der Gemeinde richtet sich
-nach der Baugesetzgebung 4 .
+nach der Bauge-setzgebung 4 .
 Art. 14
 
 Schutzverordnungen des Kantons
@@ -306,7 +306,7 @@ Vorsorglicher Schutz
 Direktion beziehungsweise der Gemeinderat vorsorgliche Schutzmassnahmen verfügen.
 2 Vorsorgliche Schutzmassnahmen fallen nach einem Jahr dahin. Die Frist steht während des ordentlichen
 Unterschutzstellungsverfahrens still.
-3 Vorbehalten bleiben die Bestimmungen über die Planungszonen gemäss Art. 103-107 des Baugesetzes 4 .
+3 Vorbehalten bleiben die Bestimmungen über die Planungszonen gemäss Art. 103–107 des Baugesetzes 4 .
 
 Art. 18
 
@@ -445,8 +445,7 @@ einschränken oder eine Leistung ohne entsprechenden wirtschaftlichen Ertrag erb
 der bei einer dem Standort angepassten, nachhaltigen Bewirtschaftung erzielbar wäre.
 3 Sind Pflege und Unterhalt eines geschützten Naturobjektes Dritten übertragen, geht der Anspruch auf Abgeltung an
 sie über.
-4 Der Kanton trägt die nach Abzug der Bundesbeiträge verbleibenden Kosten für die Abgeltung bei geschützten
-Naturobjekten von nationaler und regionaler Bedeutung, die Gemeinden bei solchen von lokaler Bedeutung.
+4 ... 12
 5 Der Regierungsrat regelt die Abgeltung durch Verordnung.
 
 Art. 29
@@ -510,11 +509,13 @@ unentgeltlich.
 
 Art. 33
 
-Finanzierung
+Finanzierung 12
 
-1 Der Landrat stellt die erforderlichen Mittel für die dem Kanton entstehenden Kosten im Rahmen des Voranschlages
-oder durch besonderen Beschluss bereit.
-2 Die zweckgebundenen Abgeltungen gemäss Art. 26 werden in der Staatsrechnung gesondert ausgewiesen.
+1 Der Kanton trägt die nach Abzug der Globalbeiträge des Bundes verbleibenden Kosten für die Abgeltung bei
+geschützten Naturobjekten von nationaler und regionaler Bedeutung.
+2 Die Standortgemeinde trägt die nach Abzug der Globalbeiträge des Bundes verbleibenden Kosten für die Abgeltung
+bei geschützten Naturobjekten von lokaler Bedeutung.
+3 Die zweckgebundenen Abgeltungen gemäss Art. 26 werden in der Staatsrechnung gesondert ausgewiesen.
 
 V.
 
@@ -561,8 +562,8 @@ Objekten nationaler, regionaler oder kommunaler Bedeutung;
 4.
 
 Begutachtung von Baugesuchen, die Schutzobjekte erheblich beeinträchtigen können oder wenn sich in diesem
-
 Zusammenhang Grundsatzfragen bezüglich eines Schutzobjektes ergeben;
+
 5.
 
 Beurteilung von Nutzungs- und Sondernutzungsplänen.
@@ -597,7 +598,7 @@ Aufsicht und Betreuung
 Pflanzenschutzgebiete sowie der geschützten Naturobjekte, soweit sich dies als nötig erweist.
 2 Sie beaufsichtigen die geschützten Gebiete und Naturobjekte und wachen in Zusammenarbeit mit den Polizei-, Forst, Wildhut- und Fischereiaufsichtsorganen über die Einhaltung der Vorschriften dieses Gesetzes.
 3 Die Aufsichtsorgane sind zur Beschlagnahme von gesammelten, feilgebotenen oder angeeigneten Pflanzen, Pilzen
-und Tieren im Sinne von Art. 68-70 der Strafprozessordnung 6 berechtigt.
+und Tieren im Sinne von Art. 68–70 der Strafprozessordnung 6 berechtigt.
 
 Art. 40
 
@@ -642,8 +643,8 @@ Beschwerde
 1 Verfügungen der Fachstelle sowie des Amtes können binnen 20 Tagen nach erfolgter Zustellung mit Beschwerde bei
 der zuständigen Direktion angefochten werden.
 2 Verfügungen der zuständigen Direktion sowie des Gemeinderates können binnen 20 Tagen nach erfolgter Zustellung
-mit Beschwerde beim Regierungsrat angefochten werden.
 
+mit Beschwerde beim Regierungsrat angefochten werden.
 3 Beschwerdeentscheide der zuständigen Direktion sowie Verordnungen gemäss Art. 14, Verfügungen und Entscheide
 des Regierungsrates können binnen 20 Tagen nach erfolgter Zustellung beziehungsweise Publikation mit Beschwerde
 beim Verwaltungsgericht angefochten werden.
@@ -754,3 +755,7 @@ A 1989, 609, 985
 11
 
 Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
+
+12
+
+Fassung gemäss Landratsbeschluss vom 24. Oktober 2007, A 2007, 1734, A 2008, 92; in Kraft seit 1. Januar 2008
