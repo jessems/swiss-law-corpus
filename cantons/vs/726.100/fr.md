@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "726.100"
 title: "Verordnung über das öffentliche Beschaffungswesen"
 lang: "fr"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/97893/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/97895/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19205"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Ordonnance
 sur les marchés publics
 du 11 juin 2003
-
+______________________________________________________________
 Le Conseil d’Etat du canton du Valais
 vu l’accord intercantonal sur les marchés publics (AIMP) du 15 mars 2001;
 vu l’article 2 de la loi du 8 mai 2003 concernant l’adhésion du canton du Valais à l’accord intercantonal sur les marchés publics (LcAIMP);
@@ -328,7 +328,7 @@ deux représentants de l’adjudicateur.
 Dans le cas des procédure ouverte, sélective et sur invitation, les soumissionnaires ainsi qu’un représentant de l’association professionnelle intéressée
 peuvent assister à l’ouverture.
 3
-Un procès-verbal de l’ouverture des offres est établi. Il doit contenir au minimum les noms des personnes présentes, les noms des soumissionnaires, les
+Un procès-verbal de l’ouverture des offres est établi. Il doit contenir au minimum les noms des personnes présent es, les noms des soumissionnaires, les
 dates des sceaux postaux et les montants nets des offres. Dans le cas des procédures ouverte, sélective et sur invitation, tous les soumissionnaires et les
 associations professionnelles ont droit, sur demande, à consulter ce protocole.
 Art. 19
@@ -509,20 +509,22 @@ L’adjudicateur ne peut partager le marché et l’attribuer à plusieurs soumi
 l’appel d’offres public ou de l’invitation.
 2
 Il ne peut créer de consortium que s’il a obtenu l’accord de tous les partenaires avant l’adjudication.
-Art. 331
-Adjudication des marchés subventionnés
+Art. 331,2 Adjudication des marchés subventionnés
 1
 Les propositions d’adjudication de travaux de construction, de services et de
 fournitures subventionnés doivent être approuvées, avant l’adjudication, par
 l’instance cantonale compétente.
 2
-La compétence d'approbation appartient au chef de département concerné si
-le montant de la subvention du canton ne dépasse pas 200'000 francs, et au
-Conseil d'Etat si cette limite est dépassée.
+La compétence d’approbation des propositions d’adjudication est déterminée
+de la même manière que celle valant pour les compétences financières telles
+que fixées par l’article 32 de la loi sur la gestion et le contrôle administratifs et
+financiers du canton du 24 juin 1980 ainsi que par l’ordonnance concernant la
+délégation de compétences financières du Conseil d’Etat aux départements et
+aux services du 29 juin 2005.
 3
-Lorsque le montant de la subvention ne dépasse pas Fr. 5'000.--, ces marchés
-subventionnés peuvent être attribuées par l’adjudicateur sans l’approbation de
-l’instance cantonale. La décision doit être communiquée au service compétent.
+Lorsque le montant de la subvention ne dépasse pas 5'000 francs, ces marchés subventionnés peuvent être attribuées par l’adjudicateur sans
+l’approbation de l’instance cantonale. La décision doit être communiquée au
+service compétent.
 Art. 34
 Adjudication et publication de l’adjudication du marché
 1
@@ -549,10 +551,11 @@ L’adjudicateur peut interrompre la procédure pour des raisons importantes.
 2
 La procédure peut être répétée ou renouvelée notamment lorsque:
 a) aucune offre satisfaisant les exigences techniques et les critères définis
-dans les documents d’appel d’offres ou dans l’appel d’offres n’a été adressée;
+dans les documents d’appel d’offres ou dans l’appel d’offres n’a été adres-
 
 726.100
-- 12 b) des modifications des conditions-cadres interviennent ou des distorsions de
+- 12 sée;
+b) des modifications des conditions-cadres interviennent ou des distorsions de
 concurrence provoquées par le comportement des soumissionnaires sont
 constatées;
 c) une modification importante du projet a été nécessaire;
@@ -564,12 +567,9 @@ Art. 36
 Révocation de l’adjudication
 L’adjudication peut être révoquée aux conditions de l’article 23.
 Art. 37
-
 Conclusion du contrat
-
 1
-
-Le contrat ne peut êt re conclu avec l’adjudicataire qu’après l’écoulement du
+Le contrat ne peut être conclu avec l’adjudicataire qu’après l’écoulement du
 délai de recours et, en cas de recours, que si l’autorité de recours n’a pas accordé l’effet suspensif.
 2
 Si une procédure de recours est pendante sans que l’effet suspensif ait été
@@ -624,7 +624,7 @@ Archivage
 Les dossiers relatifs aux marchés publics doivent être conservés au minimum
 dix ans après la fin de la procédure.
 2
-Les dossiers comprennent :
+Les dossiers comprennent:
 a) l’appel d’offres ou la communication directe;
 b) les documents d’appel d’offres ou de l’invitation;
 c) le procès-verbal d’ouverture des offres;
@@ -649,16 +649,20 @@ Le chancelier d’Etat: Henri v. Roten
 O sur les marchés publics du 11 juin 2003
 1
 modification du 29 juin 2005: n.t.: art. 33
+2
+modification du 19 décembre 2007: n.t.: art. 33
 a.: abrogé; n .: nouveau; n.t.: nouvelle teneur
 
 Publication
 RO/VS 2003, 127
-BO No 30/2005
+RO/VS 2005, 164
+BO No 52/2007
 
 Entrée en
 vigueur
 1.6.2003
 1.8.2005
+1.1.2008
 
 Annexe a
 Documents pouvant être exigés pour accompagner l’offre
