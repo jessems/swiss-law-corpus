@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "726.100"
 title: "Verordnung über das öffentliche Beschaffungswesen"
 lang: "de"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/97893/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/97895/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19205"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Verordnung
 über das öffentliche Beschaffungswesen
 vom 11. Juni 2003
-
+______________________________________________________________
 Der Staatsrat des Kantons Wallis
 eingesehen die Interkantonale Vereinbarung über das öffentliche Beschaffungswesen (IVöB) vom 15. März 2001;
 eingesehen den Artikel 2 des Gesetzes vom 8. Mai 2003 betreffend dem Beitritt des Kantons Wallis zur Interkantonalen Vereinbarung über das öffentliche
@@ -83,7 +83,7 @@ mindestens in deutscher und französischer Sprache zu erfolgen.
 2
 Die Ausschreibung der übrigen Aufträge kann einzig in der offiziellen Amtssprache am Orte der Arbeitsausführung verfasst sein.
 
-2. Abschnitt: Einladung
+2. Abschnitt: Ei nladung
 Art. 5
 Direkte Mitteilung
 In den Fällen eines freihändigen Verfahrens, eines freihändigen Verfahrens in
@@ -427,7 +427,7 @@ Die Mitglieder des Preisgerichts sowie die beigezogenen Sachverständigen
 müssen von den am Wettbewerb teilnehmenden Anbietern unabhängig sein.
 Die Ausstandsgründe nach Artikel 10 des Gesetzes vom 6. Oktober 1976 über
 das Verwaltungsverfahren und die Verwaltungsrechtspflege gelten analog.
-M indestens die Hälfte der Mitglieder eines Preisgerichtes muss zudem vom
+Mindestens die Hälfte der Mitglieder eines Preisgerichtes muss zudem vom
 Auftraggeber unabhängig sein.
 5
 Die Mitglieder des Preisgerichts samt Ersatzleuten sowie die Sachverständigen werden im Wettbewerbsprogramm aufgeführt.
@@ -479,15 +479,16 @@ Der Auftraggeber kann den Auftrag nur dann und insoweit aufteilen und an
 verschiedene Anbieter vergeben, wenn er dies in den öffentlichen Ausschreibungs- oder Einladungsunterlagen bekannt gemacht hat.
 2
 Er kann nur ein Konsortium unter Voraussetzung bilden, als er das Einverständnis aller Partner vor der Vergabe eingeholt hat.
-Art. 331
-Zuschlag subventionierter Arbeiten
+Art. 331,2 Zuschlag subventionierter Arbeiten
 1
 Die Vergabevorschläge von subventionierten Bauarbeiten, Dienstleistungen
 und Lieferungen müssen vor deren Zuschlag durch die zuständige kantonale
 Instanz genehmigt werden.
 2
-Die Genehmigungskompetenz liegt beim zuständigen Departementsvorsteher, wenn der kantonale Subventionsbetrag 200'000 Franken nicht übersteigt
-und beim Staatsrat, wenn dieser Betrag überschritten wird.
+Die Zuständigkeit für die Genehmigung der Vergabevorschläge ist bestimmt
+gemäss der Finanzkompetenz, wie sie in Artikel 32 des Gesetzes über die
+Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle
+vom 24. Juni 1980 und in der Verordnung betreffend die Delegation von finanziellen Kompetenzen des Staatsrates an die Departemente und Dienststellen vom 29. Juni 2005 festgelegt ist.
 3
 Wenn der Subventionsbetrag 5'000 Franken nicht übersteigt, können diese
 subventionierten Arbeiten durch den Auftraggeber ohne Genehmigung der
@@ -507,12 +508,12 @@ publiziert der Auftraggeber die Mitteilung ebenfalls auf derselben Plattform.
 3
 Diese Bekanntmachung enthält folgende Angaben:
 a) Art des angewendeten Verfahrens;
-b) Gegenstand und Umfang des Auftrags;
-c) Name und Adresse des Auftraggebers;
-d) Datum des Zuschlages;
 
 726.100
-- 12 e) Name und Adresse des berücksichtigten Anbieters;
+- 12 b) Gegenstand und Umfang des Auftrags;
+c) Name und Adresse des Auftraggebers;
+d) Datum des Zuschlages;
+e) Name und Adresse des berücksichtigten Anbieters;
 f) Preis des berücksichtigten Angebots.
 Art. 35
 Abbruch, Wiederholung und Neuauflage des Verfahrens
@@ -556,11 +557,10 @@ Art. 39
 Die Auftraggeber kontrollieren die Einhaltung der Zuschlagskriterien.
 2
 In den Bereichen, wo Gesamtarbeitsverträge bestehen, erfolgt die Kontrolle
-der Arbeitsschutzbestimmungen und der Arbeitsbedingungen durch die paritätischen Berufskommissionen. In den übrigen Bereichen wird die Kontrolle der
-Arbeitsschutzbestimmungen und der Arbeitsbedingungen durch die Dienst-
 
 726.100
-- 13 stelle für Arbeitnehmerschutz und Dienstverhältnisse sichergestellt.
+- 13 der Arbeitsschutzbestimmungen und der Arbeitsbedingungen durch die paritätischen Berufskommissionen. In den übrigen Bereichen wird die Kontrolle der
+Arbeitsschutzbestimmungen und der Arbeitsbedingungen durch die Dienststelle für Arbeitnehmerschutz und Dienstverhältnisse sichergestellt.
 3
 Im Widerhandlungsfalle wendet der Auftraggeber zuerst die im Vertrag vorgesehenen Konventionalstrafen an und danach ergreift oder schlägt er die
 Massnahmen oder Sanktionen vor, die in Artikel 19 kGIVöB vorgesehen sind.
@@ -604,12 +604,13 @@ Schlussbestimmung
 1
 Diese Verordnung hebt die Verordnung vom 26. Juni 1998 über das öffentliche Beschaffungswesen und das Reglement vom 9. April 1986 betreffend die
 Ausschreibung und die Vergebung von Arbeiten und Lieferungen auf.
-2
-Die vorliegende Verordnung wird im Amtsblatt veröffentlicht und tritt am
-1. Juni 2003 in Kraft.
 
 726.100
-- 14 So beschlossen im Staatsrat zu Sitten, den 11. Juni 2003.
+- 14 2
+
+Die vorliegende Verordnung wird im Amtsblatt veröffentlicht und tritt am
+1. Juni 2003 in Kraft.
+So beschlossen im Staatsrat zu Sitten, den 11. Juni 2003.
 Der Präsident des Staatsrates: Jean-Jacques Rey-Bellet
 Der Staatskanzler: Henri v. Roten
 Titel und Änderungen
@@ -619,12 +620,16 @@ V über das öffentliche Beschaffungswesen vom
 GS/VS 2003, 135
 1
 Änderung vom 29. Juni 2005: n.W.: Art. 33
-Abl. Nr. 30/2005
+GS/VS 2005, 168
+2
+Änderung vom 19. Dezember 2007: n.W.: Art. 33
+Abl. Nr. 52/2007
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
 In Kraft
 1.6.2003
 1.8.2005
+1.1.2008
 
 Anhang a
 Dokumente, die begleitend zum Angebot eingefordert werden können
@@ -645,16 +650,16 @@ Kaderleute, welche für die Ausführung der Arbeiten verantwortlich waren
 9. Bescheinigung über die ordentliche Erbringung dieser Leistungen, mit
 folgenden Angaben: Kosten der Arbeiten; Zeit und Ort der Leistungserbringung; Stellungnahme (der damaligen Auftraggeberin), ob die Leistung den anerkannten Regeln der Technik entsprach und ob sie ordnungsgemäss erbracht wurde
 10. Bescheinigung über das Vorliegen eines anerkannten Qualitätsmanagementsystems
-11.Bankerklärungen, die garantieren, dass dem Anbieter oder der Anbieterin
+11. Bankerklärungen, die garantieren, dass dem Anbieter oder der Anbieterin
 im Falle der Auftragserteilung entsprechende Kredite gewährt werden
 12. Bankgarantie
-13. Organisationsplan der Baustelle
-14. Programm der Arbeitsabläufe
-15.Preisanalyse (namentlich für die wichtigsten Posten)
-16. Zeichnungen, Muster und Modelle
 
 726.100
-- 15 17.Versicherungsbescheinigung für Haftpflicht- und
+- 15 13. Organisationsplan der Baustelle
+14. Programm der Arbeitsabläufe
+15. Preisanalyse (namentlich für die wichtigsten Posten)
+16. Zeichnungen, Muster und Modelle
+17. Versicherungsbescheinigung für Haftpflicht- und
 Schadenersatzansprüche
 18. Information über die Lehrlingsausbildung
 
