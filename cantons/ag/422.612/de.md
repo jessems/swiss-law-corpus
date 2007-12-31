@@ -3,305 +3,204 @@ jurisdiction: "AG"
 number: "422.612"
 title: "Verordnung über die land- und hauswirtschaftliche Berufsbildung"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/1217/de"
+version: "2008-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/422.612/versions/695/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/424"
-format: "pdf"
+format: "lexwork"
 ---
 
 422.612
 
-Verordnung
-über die land- und hauswirtschaftliche
-Berufsbildung
-Vom 26. November 2003
+Verordnung<br>über die land- und hauswirtschaftliche Berufsbildung
+
+Vom 26.11.2003 (Stand 01.01.2008)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf die §§ 3 Abs. 3 und 47 des Gesetzes über die Erhaltung und
-Förderung der Landwirtschaft (Landwirtschaftsgesetz) vom 11. November
-1980 1) sowie die §§ 5 und 6 Abs. 1 des Dekrets über die land- und hauswirtschaftliche Berufsbildung und Beratung vom 7. Januar 2003 2),
+
+gestützt auf die §§ 3 Abs. 3 und 47 des Gesetzes über die Erhaltung und Förderung der Landwirtschaft (Landwirtschaftsgesetz) vom 11. November 1980[^1] sowie die §§ 5 und 6 Abs. 1 des Dekrets über die land- und hauswirtschaftliche Berufsbildung und Beratung vom 7. Januar 2003[^2],
+
 beschliesst:
 
-A. Allgemeine Bestimmungen
-§ 1
-Die vom Landwirtschaftlichen Bildungs- und Beratungszentrum LBBZ Anwendbares
-Liebegg angebotenen Ausbildungsgänge und Prüfungen werden nach den Recht
-Vorschriften des Bundes und den durch ihn genehmigten Reglementen
-durchgeführt, soweit das kantonale Recht hierfür keine weiter führenden
-Regelungen enthält.
+# 1. Allgemeine Bestimmungen
 
-B. Organe
-I. Schulleitung
-§ 2
-Die Schulleitung besteht aus einer Rektorin beziehungsweise einem Rek- Zusammentor, einer Stellvertreterin beziehungsweise einem Stellvertreter sowie setzung
-mindestens einem weiteren Mitglied.
-1) SAR 910.100
-2) SAR 422.610
+###### § 1 Anwendbares Recht
 
-1
+<sup>1</sup> Die vom Landwirtschaftlichen Bildungs- und Beratungszentrum LBBZ Liebegg angebotenen Ausbildungsgänge und Prüfungen werden nach den Vorschriften des Bundes und den durch ihn genehmigten Reglementen durchgeführt, soweit das kantonale Recht hierfür keine weiter führenden Regelungen enthält.
 
-422.612
+# 2. Organe
 
-V land- und hauswirtschaftliche Berufsbildung
+## 2.1. Schulleitung
 
-Aufgaben und
-Befugnisse
+###### § 2 Zusammensetzung
 
-1
+<sup>1</sup> Die Schulleitung besteht aus einer Rektorin beziehungsweise einem Rektor, einer Stellvertreterin beziehungsweise einem Stellvertreter sowie mindestens einem weiteren Mitglied.
 
-§ 3
-Neben den sich aus der Personalgesetzgebung ergebenden Aufgaben und
-Kompetenzen obliegen der Schulleitung die Führung des lokalen Qualitätsmanagements, die Organisation und Administration des Schulbetriebs
-sowie die Information und Kommunikation. Die Details werden in
-Pflichtenheften festgelegt, die durch die Mitglieder der Schulleitung
-auszuhandeln und durch das Departement Bildung, Kultur und Sport zu
-genehmigen sind.
-2
-Die Schulleitung fällt im Übrigen alle Promotions-, Zeugnis- und
-Abschlussprüfungsentscheide unter Anhörung der beteiligten Lehrpersonen.
+###### § 3 Aufgaben und Befugnisse
 
-II. Gesamtkonferenz
+<sup>1</sup> Neben den sich aus der Personalgesetzgebung ergebenden Aufgaben und Kompetenzen obliegen der Schulleitung die Führung des lokalen Qualitätsmanagements, die Organisation und Administration des Schulbetriebs sowie die Information und Kommunikation. Die Details werden in Pflichtenheften festgelegt, die durch die Mitglieder der Schulleitung auszuhandeln und durch das Departement Bildung, Kultur und Sport zu genehmigen sind.
 
-Zusammensetzung
+<sup>2</sup> Die Schulleitung fällt im Übrigen alle Promotions-, Zeugnis- und Abschlussprüfungsentscheide unter Anhörung der beteiligten Lehrpersonen.
 
-§ 4
-1
-Die Lehrpersonen, die Leitung Internat und die Leitung Landwirtschaftsbetrieb bilden die Gesamtkonferenz.
-2
-Die Teilnahme ist für die Mitglieder obligatorisch.
+## 2.2. Gesamtkonferenz
 
-Organisation
+###### § 4 Zusammensetzung
 
-1
+<sup>1</sup> Die Lehrpersonen, die Leitung Internat und die Leitung Landwirtschaftsbetrieb bilden die Gesamtkonferenz.
 
-Aufgaben und
-Befugnisse
+<sup>2</sup> Die Teilnahme ist für die Mitglieder obligatorisch.
 
-§ 5
-Die Rektorin beziehungsweise der Rektor führt den Vorsitz der Gesamtkonferenz.
-2
-Die Rektorin beziehungsweise der Rektor beruft die Gesamtkonferenz
-ein, so oft es die Geschäfte erfordern oder auf Begehren von einem
-Viertel der Konferenzmitglieder.
-3
-Über die Sitzung ist ein Protokoll zu führen.
-§ 6
-1
-Die Gesamtkonferenz behandelt die ihr von der Schulleitung zugewiesenen Geschäfte.
-2
-Sie kann der Schulleitung in allen mit der Schule zusammenhängenden
-Fragen Wünsche und Anträge zur Prüfung unterbreiten.
+###### § 5 Organisation
 
-III. Schulkommission
+<sup>1</sup> Die Rektorin beziehungsweise der Rektor führt den Vorsitz der Gesamtkonferenz.
 
-Zusammensetzung
+<sup>2</sup> Die Rektorin beziehungsweise der Rektor beruft die Gesamtkonferenz ein, so oft es die Geschäfte erfordern oder auf Begehren von einem Viertel der Konferenzmitglieder.
 
-2
+<sup>3</sup> Über die Sitzung ist ein Protokoll zu führen.
 
-§ 7
-1
-Das Departement Bildung, Kultur und Sport wählt auf eine Amtsdauer
-von vier Jahren eine Schulkommission von 4–6 Mitgliedern und eine
-Präsidentin oder einen Präsidenten.
+###### § 6 Aufgaben und Befugnisse
 
-V land- und hauswirtschaftliche Berufsbildung
+<sup>1</sup> Die Gesamtkonferenz behandelt die ihr von der Schulleitung zugewiesenen Geschäfte.
 
-422.612
+<sup>2</sup> Sie kann der Schulleitung in allen mit der Schule zusammenhängenden Fragen Wünsche und Anträge zur Prüfung unterbreiten.
 
-2
-Der Schulkommission gehören Persönlichkeiten aus den Bereichen
-Volksschule, Berufsbildung und der land- und hauswirtschaftlichen Praxis
-aus den verschiedenen Regionen des Kantons an. Die Rektorin oder der
-Rektor nehmen von Amtes wegen an den Sitzungen der Schulkommission
-teil.
-3
-Die Amtszeit der Mitglieder der Schulkommission ist auf zwei Amtsdauern beschränkt.
+## 2.3. Schulkommission
 
-§ 8
-1
-Die Präsidentin beziehungsweise der Präsident beruft die Schulkommis- Organisation
-sion zu einer Sitzung ein, so oft es die Geschäfte erfordern oder auf
-Begehren von mindestens zwei Mitgliedern. Die Sitzungen sind durch
-eine Vertretung der Schule zu protokollieren.
-2
-Die Schulkommission ist beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist. Bei Stimmengleichheit hat die Präsidentin
-beziehungsweise der Präsident den Stichentscheid.
-§ 9
-1
-Die Schulkommission hat gegenüber der Schulleitung eine beratende Aufgaben und
-und unterstützende Funktion und kann als Ombudsstelle Beanstandungen Befugnisse
-von Lehrpersonen, Schülerinnen und Schülern sowie deren Eltern behandeln.
-2
-Sie hat insbesondere folgende Aufgaben und Befugnisse:
-a) Beratung der Schulleitung bei grundsätzlichen Geschäften im Personalwesen;
-b) Unterstützung der Schulleitung in der Führung sowie Aufsicht des
-Schulbetriebs und des Unterrichts;
-c) Mitwirkung in der Meta-Evaluation;
-d) Behandlung von Beanstandungen, welche die Schulleitung nicht
-abschliessend zu regeln vermag.
+###### § 7 Zusammensetzung
 
-C. Aufsicht
-§ 10
-1
-Das Departement Bildung, Kultur und Sport übt die allgemeine Aufsicht Departement
-Kultur
-über die land- und hauswirtschaftliche Berufsbildung am LBBZ Liebegg Bildung,
-und Sport
-aus.
-2
-Es erfüllt überdies folgende Aufgaben:
-a) Bewilligung der Abteilungen;
-b) Erstellen der Budgetvorgaben;
+<sup>1</sup> Das Departement Bildung, Kultur und Sport wählt auf eine Amtsdauer von vier Jahren eine Schulkommission von 4–6 Mitgliedern und eine Präsidentin oder einen Präsidenten.
 
-3
+<sup>2</sup> Der Schulkommission gehören Persönlichkeiten aus den Bereichen Volksschule, Berufsbildung und der land- und hauswirtschaftlichen Praxis aus den verschiedenen Regionen des Kantons an. Die Rektorin oder der Rektor nehmen von Amtes wegen an den Sitzungen der Schulkommission teil.
 
-422.612
+<sup>3</sup> Die Amtszeit der Mitglieder der Schulkommission ist auf zwei Amtsdauern beschränkt.
 
-V land- und hauswirtschaftliche Berufsbildung
+###### § 8 Organisation
 
-c)
+<sup>1</sup> Die Präsidentin beziehungsweise der Präsident beruft die Schulkommission zu einer Sitzung ein, so oft es die Geschäfte erfordern oder auf Begehren von mindestens zwei Mitgliedern. Die Sitzungen sind durch eine Vertretung der Schule zu protokollieren.
 
-d)
-e)
+<sup>2</sup> Die Schulkommission ist beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist. Bei Stimmengleichheit hat die Präsidentin beziehungsweise der Präsident den Stichentscheid.
 
-Externe
-Abteilungen
+###### § 9 Aufgaben und Befugnisse
 
-Prüfung und Entgegennahme der Kosten-Leistungsrechnung für die
-einzelnen Bereiche der Ausbildung und strukturierten Weiterbildung,
-des Internats und des Landwirtschaftsbetriebs;
-Genehmigung der Lehrverträge;
-Kontrolle und Aufsicht der Lehrbetriebe und Lehrverhältnisse.
+<sup>1</sup> Die Schulkommission hat gegenüber der Schulleitung eine beratende und unterstützende Funktion und kann als Ombudsstelle Beanstandungen von Lehrpersonen, Schülerinnen und Schülern sowie deren Eltern behandeln.
 
-§ 11
-Mit Genehmigung des Departements Bildung, Kultur und Sport können
-Abteilungen des LBBZ Liebegg auch in den Regionen Frick und Muri
-geführt werden.
-2
-Das Departement Bildung, Kultur und Sport entscheidet über die Zuteilung der Auszubildenden.
-1
+<sup>2</sup> Sie hat insbesondere folgende Aufgaben und Befugnisse:
 
-D. Landwirtschaftsbetrieb und Internat
+- a) Beratung der Schulleitung bei grundsätzlichen Geschäften im Personalwesen;
+- b) Unterstützung der Schulleitung in der Führung sowie Aufsicht des Schulbetriebs und des Unterrichts;
+- c) Mitwirkung in der Meta-Evaluation;
+- d) Behandlung von Beanstandungen, welche die Schulleitung nicht abschliessend zu regeln vermag.
 
-Führung
+# 3. Aufsicht
 
-Unterkunfts- und
-Verpflegungskosten
+###### § 10 \* Departement Bildung, Kultur und Sport
 
-§ 12
-Der Landwirtschaftsbetrieb ist nach land- und betriebswirtschaftlichen
-sowie ökologischen Grundsätzen zu führen.
-§ 13
-Für Unterkunft beziehungsweise Verpflegung sind folgende Beiträge zu
-entrichten:
-a) Landwirtschaftsschule Internat
-pro Kurs Fr. 4'200.–
-b) Landwirtschaftsschule Externat
-pro Kurs Fr. 2'100.–
-c) Berufsmittelschule Internat
-pro Kurs Fr. 5'200.–
-d) Berufsmittelschule Externat
-pro Kurs Fr. 2'200.–
-e) Landhaus Internat
-pro Kurs Fr. 1'250.–
-f) Betriebsleiterschule
-pro Tag Fr.
-10.–
+<sup>1</sup> Das Departement Bildung, Kultur und Sport übt die Aufsicht über die land- und hauswirtschaftliche Berufsbildung am LBBZ Liebegg aus.
 
-E. Externe Trägerschaften und Gremien
+<sup>2</sup> Es kann insbesondere eine externe Evaluation anordnen.
 
-Ausbildungen
-durch externe
-Trägerschaften
+###### § 11 \* …
 
-4
+# 4. Landwirtschaftsbetrieb und Internat
 
-§ 14
-1
-Die Organisation der Berufslehren und die Durchführung der verschiedenen Prüfungen in den landwirtschaftlichen Spezialberufen wird den
-vom Bund bezeichneten Organisationen übertragen. Es gelten die vom
-Bund genehmigten Ausbildungs- und Prüfungsreglemente, soweit das
-kantonale Recht hierfür keine weiter führenden Regelungen enthält.
-2
-Die Organisation der Berufsfachschulen in den landwirtschaftlichen
-Spezialberufen kann mittels Vereinbarungen mit geeigneten Trägerschaften vereinbart werden.
+###### § 12 Führung
 
-V land- und hauswirtschaftliche Berufsbildung
+<sup>1</sup> Der Landwirtschaftsbetrieb ist nach land- und betriebswirtschaftlichen sowie ökologischen Grundsätzen zu führen.
 
-422.612
+###### § 13 Unterkunfts- und Verpflegungskosten
 
-§ 15
-1
-Die Berufsbildungskommission des Bauernverbands Aargau wird mit Berufsbildungskommission des
-folgenden Aufgaben und Befugnissen betraut:
-Bauernverbands
-Aargau
-a) An- und Aberkennung von Lehrbetrieben;
-b) Unterstützung der landwirtschaftlichen Berufswahl;
-c) Mithilfe bei der Öffentlichkeitsarbeit und der Berufswerbung;
-d) Aus- und Weiterbildung der Lehrmeister;
-e) Unterstützung bei der Lösung von Problemfällen während der
-Berufsausbildung;
-f) Ernennung von Expertinnen und Experten auf allen Stufen der landwirtschaftlichen Ausbildung;
-g) Kenntnisnahme der Prüfungsergebnisse aller Ausbildungsgänge am
-LBBZ Liebegg;
-h) Mitarbeit bei der Entwicklung der landwirtschaftlichen Berufsbildung.
-2
-Eine Mitarbeiterin oder ein Mitarbeiter des Departements Bildung,
-Kultur und Sport nimmt mit beratender Stimme Einsitz in die Berufsbildungskommission.
+<sup>1</sup> Für Unterkunft beziehungsweise Verpflegung sind folgende Beiträge zu entrichten:
 
-F. Disziplinarrecht und Rechtsmittel
-§ 16
-Gegen fehlbare Absolventinnen und Absolventen kommen folgende Dis- Disziplinarmassnahmen
-ziplinarmassnahmen zur Anwendung:
-a) Schriftlicher Verweis durch die Rektorin beziehungsweise den Rektor;
-b) Androhung der Wegweisung durch die Schulleitung;
-c) Wegweisung aus der Schule durch das Departement Bildung, Kultur
-und Sport auf Antrag der Schulleitung.
-§ 17
-1
-Gegen Disziplinar-, Promotions- und Abschlussprüfungsentscheide kann Rechtsmittel
-innert 20 Tagen seit der Zustellung beim Departement Bildung, Kultur
-und Sport Beschwerde geführt werden.
-2
-Erstinstanzliche Disziplinar- und Beschwerdeentscheide des Departements Bildung, Kultur und Sport sind innert 20 Tagen seit der Zustellung
-mit Beschwerde an den Regierungsrat weiterziehbar.
+- a) Landwirtschaftsschule Internat
+- b) Landwirtschaftsschule Externat
+- c) Berufsmittelschule Internat
+- d) Berufsmittelschule Externat
+- e) Landhaus Internat
+- f) Betriebsleiterschule
 
-5
+# 5. Externe Trägerschaften und Gremien
 
-422.612
+###### § 14 Ausbildungen durch externe Trägerschaften
 
-V land- und hauswirtschaftliche Berufsbildung
+<sup>1</sup> … \*
 
-G. Schlussbestimmungen
+<sup>2</sup> Die Organisation der Berufsfachschulen in den landwirtschaftlichen Spezialberufen kann mittels Vereinbarungen mit geeigneten Trägerschaften vereinbart werden.
 
-Aufhebung
-bisherigen Rechts
+###### § 15 Berufsbildungskommission des Bauernverbands Aargau
 
-§ 18
-Mit dem Inkraftreten dieser Verordnung werden die Verordnung über die
-landwirtschaftliche Berufsbildung und Beratung vom 1. Oktober 1984 1),
-die Verordnung über die Fachprüfung für Bäuerinnen vom 19. August
-1985 2) und die Verordnung über die Landwirtschaftliche Berufsmittelschule Aargau vom 23. März 1992 3) aufgehoben.
-§ 19
+<sup>1</sup> Die Berufsbildungskommission des Bauernverbands Aargau wird mit folgenden Aufgaben und Befugnissen betraut:
 
-Änderungen
-bisherigen Rechts
+- a) An- und Aberkennung von Lehrbetrieben;
+- b) Unterstützung der landwirtschaftlichen Berufswahl;
+- c) Mithilfe bei der Öffentlichkeitsarbeit und der Berufswerbung;
+- d) Aus- und Weiterbildung der Lehrmeister;
+- e) Unterstützung bei der Lösung von Problemfällen während der Berufsausbildung;
+- f) Ernennung von Expertinnen und Experten auf allen Stufen der landwirtschaftlichen Ausbildung;
+- g) Kenntnisnahme der Prüfungsergebnisse aller Ausbildungsgänge am LBBZ Liebegg;
+- h) Mitarbeit bei der Entwicklung der landwirtschaftlichen Berufsbildung.
 
-Die Personal- und Lohnverordnung (PLV) vom 25. September 2000 4)
-wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
+<sup>2</sup> Eine Mitarbeiterin oder ein Mitarbeiter des Departements Bildung, Kultur und Sport nimmt mit beratender Stimme Einsitz in die Berufsbildungskommission.
 
-Publikation und
-Inkraftsetzung
+# 6. Disziplinarrecht und Rechtsmittel
 
-§ 20
-Diese Verordnung ist in der Gesetzessammlung zu publizieren und tritt
-am 1. Januar 2004 in Kraft.
+###### § 16 \* …
 
-1) AGS Bd. 11 S. 515; Bd. 14 S. 291 (SAR 422.611)
-2) AGS Bd. 11 S. 537 (SAR 422.631)
-3) AGS Bd. 14 S. 49 (SAR 422.661)
-4) AGS 2000 S. 256; 2001 S. 37; 2002 S. 82, 434 (SAR 165.111)
+###### § 17 \* …
 
-6
+# 7. Schlussbestimmungen
+
+###### § 18 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Mit dem Inkraftreten dieser Verordnung werden die Verordnung über die landwirtschaftliche Berufsbildung und Beratung vom 1. Oktober 1984[^3], die Verordnung über die Fachprüfung für Bäuerinnen vom 19. August 1985[^4] und die Verordnung über die Landwirtschaftliche Berufsmittelschule Aargau vom 23. März 1992[^5] aufgehoben.
+
+###### § 19 Änderungen bisherigen Rechts
+
+<sup>1</sup> Die Personal- und Lohnverordnung (PLV) vom 25. September 2000[^6] wird wie folgt geändert:
+
+*Text im betreffenden Erlass eingefügt.*
+
+###### § 20 Publikation und Inkraftsetzung
+
+<sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren und tritt am 1. Januar 2004 in Kraft.
+
+Aarau, 26. November 2003
+
+Regierungsrat Aargau
+
+Landammann
+
+Beyeler
+
+Staatsschreiber
+
+Pfirter
+
+2003 S. 371
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 26.11.2003 | 01.01.2004 | Erlass | Erstfassung | 2003 S. 371 |
+| 07.11.2007 | 01.01.2008 | § 10 | totalrevidiert | 2007 S. 473 |
+| 07.11.2007 | 01.01.2008 | § 11 | aufgehoben | 2007 S. 473 |
+| 07.11.2007 | 01.01.2008 | § 14 Abs. 1 | aufgehoben | 2007 S. 473 |
+| 07.11.2007 | 01.01.2008 | § 16 | aufgehoben | 2007 S. 473 |
+| 07.11.2007 | 01.01.2008 | § 17 | aufgehoben | 2007 S. 473 |
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 26.11.2003 | 01.01.2004 | Erstfassung | 2003 S. 371 |
+| § 10 | 07.11.2007 | 01.01.2008 | totalrevidiert | 2007 S. 473 |
+| § 11 | 07.11.2007 | 01.01.2008 | aufgehoben | 2007 S. 473 |
+| § 14 Abs. 1 | 07.11.2007 | 01.01.2008 | aufgehoben | 2007 S. 473 |
+| § 16 | 07.11.2007 | 01.01.2008 | aufgehoben | 2007 S. 473 |
+| § 17 | 07.11.2007 | 01.01.2008 | aufgehoben | 2007 S. 473 |
+
+[^1]: SAR 910.100
+[^2]: SAR 422.610
+[^3]: AGS Bd. 11 S. 515; Bd. 14 S. 291
+[^4]: AGS Bd. 11 S. 537
+[^5]: AGS Bd. 14 S. 49
+[^6]: AGS 2000 S. 256; 2001 S. 37; 2002 S. 82, 434 (SAR 165.111)
