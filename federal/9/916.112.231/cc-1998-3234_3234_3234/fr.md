@@ -4,8 +4,8 @@ sr: "916.112.231"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234"
 title: "Ordonnance du DEFR du 7 décembre 1998 sur les régimes douaniers préférentiels, les valeurs de rendement et les recettes standard"
 lang: "fr"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3234_3234_3234-20070701-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3234_3234_3234-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,22 +15,23 @@ aux aliments pour animaux et aux oléagineux
 
 916.112.231
 
-du 7 décembre 1998 (Etat le 1er juillet 2007)
+du 7 décembre 1998 (Etat le 1er janvier 2008)
 
 Le Département fédéral de l’économie,
 vu l’art. 20, al. 6, de la loi du 29 avril 1998 sur l’agriculture (LAgr)1,
-vu l’art. 1, al. 3 et 4, de l’ordonnance du 7 décembre 1998 sur l’importation de
-céréales et de matières fourragères2,3
+vu l’art. 22b, al. 3 et 4, de l’ordonnance générale du 7 décembre 1998 sur
+l’importation de produits agricoles (Ordonnance sur les importations agricoles,
+OIAgr)2,3
 arrête:
 Art. 1
 
 Régime douanier préférentiel
 
-1 Pour les marchandises figurant dans l’annexe à l’ordonnance du 7 décembre 1998
+1 Pour
 
-sur l’importation de semences de céréales et de matières fourragères4, originaires des
-zones franches de la Haute-Savoie et du Pays de Gex, le droit de douane s’élève à
-94 % du taux normal.
+les marchandises figurant dans l’annexe 4a, ch. 2, de l’ordonnance du
+7 décembre 1998 sur les importations agricoles, originaires des zones franches de la
+Haute-Savoie et du Pays de Gex, le droit de douane s’élève à 94 % du taux normal.4
 2 Pour les oléagineux figurant dans l’annexe 1 servant à la fabrication d’aliments
 
 pour l’homme, d’aliments pour les animaux ou d’autres huiles, le droit de douane
@@ -52,11 +53,13 @@ RO 1998 3234
 1
 RS 910.1
 2
-RS 916.112.211
+RS 916.01
 3
-Nouvelle teneur selon le ch. I de l’O du DFE du 9 juin 2006 (RO 2006 2523).
+Nouvelle teneur selon le ch. I de l’O du DFE du 16 nov. 2007, en vigueur depuis le
+1er janv. 2008 (RO 2007 6261).
 4
-RS 916.112.211
+Nouvelle teneur selon le ch. I de l’O du DFE du 16 nov. 2007, en vigueur depuis le
+1er janv. 2008 (RO 2007 6261).
 5
 Introduit par le ch. I de l’O du DFE du 9 juin 2006 (RO 2006 2523).
 6
@@ -898,11 +901,11 @@ pour usages techniques
 Mise à jour selon le ch. II de l’O du DFE du 18 déc. 2002 (RO 2003 131) et le ch. I de
 l’O du DFE du 17 mars 2006 (RO 2006 1137).
 Si la quantité minimale selon l’art. 4, al. 1bis, de l’O du 7 déc. 1998 sur l’importation de
-céréales et de matières fourragères (RS 916.112.211) est inférieure à 15 %, le taux hors
+céréales et de matières fourragères [RO 2002 4060] est inférieure à 15 %, le taux hors
 contingent prévu pour l’orge au no 1003.0069 du tarif douanier devra être versé
 ultérieurement.
 Si la quantité minimale selon l’art. 4, al. 1bis, de l’O du 7 déc. 1998 sur l’importation de
-céréales et de matières fourragères (RS 916.112.211) est inférieure à 15 %, le taux hors
+céréales et de matières fourragères [RO 2002 4060] est inférieure à 15 %, le taux hors
 contingent prévu pour l’avoine no 1004.0039 du tarif douanier devra être versé
 ultérieurement.
 
@@ -1085,7 +1088,7 @@ rendement)
 1104.2923
 
 Si la quantité minimale selon l’art. 4, al. 1bis, de l’O du 7 déc. 1998 sur l’importation de
-céréales et de matières fourragères (RS 916.112.211) est inférieure à 45 %, le taux hors
+céréales et de matières fourragères [RO 2002 4060] est inférieure à 45 %, le taux hors
 contingent prévu pour le maïs au no 1005.9029 du tarif douanier devra être versé
 ultérieurement.
 

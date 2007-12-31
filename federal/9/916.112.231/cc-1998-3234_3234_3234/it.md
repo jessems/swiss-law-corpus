@@ -4,8 +4,8 @@ sr: "916.112.231"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234"
 title: "Ordinanza del DEFR del 7 dicembre 1998 concernente le agevolazioni doganali, i valori di resa e le ricette standard"
 lang: "it"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3234_3234_3234-20070701-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3234_3234_3234-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,22 +15,22 @@ agli alimenti per animali e ai semi oleosi
 
 916.112.231
 
-del 7 dicembre 1998 (Stato 1° luglio 2007)
+del 7 dicembre 1998 (Stato 1° gennaio 2008)
 
 Il Dipartimento federale dell’economia,
 visto l’articolo 20 capoverso 6 della legge del 29 aprile 19981 sull’agricoltura;
-visto l’articolo 1 capoversi 3 e 4 dell’ordinanza del 7 dicembre 19982
-sull’importazione di cereali e di alimenti per animali,3
+visto l’articolo 22b capoversi 3 e 4 dell’ordinanza del 7 dicembre 19982 concernente
+l’importazione di prodotti agricoli,3
 ordina:
 Art. 1
 
 Agevolazioni doganali
 
-1 Per le merci menzionate nell’allegato all’ordinanza del 7 dicembre 1998 concer-
+1 Per le merci menzionate nell’allegato 4a numero 2 all’ordinanza del 7 dicembre
 
-nente l’importazione di cereali da semina e di alimenti per animali provenienti dalle
-zone franche dell’Alta Savoia e dal Paese di Gex, l’aliquota di dazio ammonta al
-94 per cento dell’aliquota normale.
+1998 concernente l’importazione di prodotti agricoli provenienti dalle zone franche
+dell’Alta Savoia e dal Paese di Gex, l’aliquota di dazio ammonta al 94 per cento
+dell’aliquota normale.4
 2 Per i semi oleosi menzionati nell’allegato 1, utilizzati per la fabbricazione di ali-
 
 menti per l’alimentazione umana, di alimenti per animali o di altri oli, l’aliquota di
@@ -41,36 +41,42 @@ Valori di resa dei prodotti trasformati
 
 I valori di resa dei prodotti agricoli contenenti olio e dei prodotti trasformati sono
 definiti negli allegati 1 e 2.
-Art. 2a4
-1 Per le merci delle voci di tariffa5 2309.9011/9082/9089 l’aliquota di dazio è pro-
+Art. 2a5
+1 Per le merci delle voci di tariffa6 2309.9011/9082/9089 l’aliquota di dazio è pro-
 
 porzionalmente calcolata in funzione della ricetta standard degli alimenti preparati
-per animali menzionata nell’allegato 3. L’aliquota di dazio così calcolata è aumentata di 2 franchi il quintale.6
-2 Per le merci della voce di tariffa 2309.9081 l’aliquota di dazio è proporzionalmente
+per animali menzionata nell’allegato 3. L’aliquota di dazio così calcolata è aumentata di 2 franchi il quintale.7
 
-calcolata in funzione della ricetta standard degli alimenti preparati per animali
-menzionata nell’allegato 3. L’aliquota di dazio così calcolata è aumentata di 2 franchi il quintale.
 RU 1998 3234
 1
 RS 910.1
 2
-RS 916.112.211
+RS 916.01
 3
-Nuovo testo giusta il n. I dell’O del DFE del 9 giu. 2006 (RU 2006 2523).
+Nuovo testo giusta il n. I dell’O del DFE del 16 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6261).
 4
-Introdotto dal n. I dell’O del DFE del 9 giu. 2006 (RU 2006 2523).
+Nuovo testo giusta il n. I dell’O del DFE del 16 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6261).
 5
-RS 632.10, All.
+Introdotto dal n. I dell’O del DFE del 9 giu. 2006 (RU 2006 2523).
 6
+RS 632.10, All.
+7
 Nuovo testo giusta il n. I dell’O del DFE del 16 mag. 2007, in vigore dal 1° lug. 2007
 (RU 2007 2347).
 
 1
 
 916.112.231
-Art. 3
 
 Agricoltura
+
+2 Per le merci della voce di tariffa 2309.9081 l’aliquota di dazio è proporzionalmente
+
+calcolata in funzione della ricetta standard degli alimenti preparati per animali
+menzionata nell’allegato 3. L’aliquota di dazio così calcolata è aumentata di 2 franchi il quintale.
+Art. 3
 
 Pagamento suppletivo di dazi doganali
 
@@ -80,7 +86,7 @@ merci menzionate nell’allegato 2 non utilizzate per l’alimentazione degli an
 risulta essere inferiore ai valori di resa, essa è tenuta al pagamento posticipato del
 dazio sulla differenza rispetto alla resa minima secondo l’aliquota di dazio applicabile nel momento in cui sorge l’obbligazione doganale. Se tale momento non può
 essere determinato, si preleva l’aliquota di dazio media applicabile nel corso del
-relativo anno civile.7
+relativo anno civile.8
 2 L’Amministrazione federale delle dogane decide in merito al pagamento suppleti-
 
 vo sulla base delle notifiche delle imprese di trasformazione o dei controlli da essa
@@ -102,7 +108,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1999.
 
-7
+8
 
 2
 
@@ -113,7 +119,7 @@ Nuovo testo giusta il n. I dell’O del DFE del 18 dic. 2002 (RU 2003 131).
 Agevolazioni doganali applicabili agli alimenti per animali
 e ai semi oleosi
 
-Allegato 18
+Allegato 19
 (art. 2)
 
 Valori di resa dei prodotti agricoli oleosi
@@ -152,7 +158,7 @@ Base: raffinati
 1024
 1026
 
-8
+9
 
 Altre frutta a guscio, fresche o secche, anche
 sgusciate o decorticate:
@@ -751,7 +757,7 @@ oleosi/estrazione
 
 Agricoltura
 
-Allegato 29
+Allegato 210
 
 Valori di resa dei prodotti di trasformazione
 Voce di tariffa
@@ -788,10 +794,10 @@ di derrate alimentari
 
 1004.
 
-9
 10
-
 11
+
+12
 
 8
 
@@ -871,13 +877,13 @@ per usi tecnici
 
 1003.0070
 
-6210
+6211
 75
 
 1003.0070
 1003.0070
 
-5011
+5012
 60
 
 1004.0040
@@ -887,11 +893,11 @@ Aggiornato dal n. II dell’O del DFE del 18 dic. 2002 (RU 2003 131) e n. I dell
 del 17 mar. 2006 (RU 2006 1137).
 In caso di uno smercio minimo inferiore al 15 per cento, per la quantità mancante giusta
 l’art. 4 cpv. 1bis dell’O del 7 dic. 1998 sull’importazione di cereali e di alimenti per
-animali (RS 916.112.211) va pagata posticipatamente l’aliquota di dazio fuori del
+animali [RU 2002 4060] va pagata posticipatamente l’aliquota di dazio fuori del
 contingente per l’orzo della voce di tariffa 1003.0069.
 In caso di uno smercio minimo inferiore al 15 per cento, per la quantità mancante giusta
 l’art. 4 cpv. 1bis dell’O del 7 dic. 1998 sull’importazione di cereali e di alimenti per
-animali (RS 916.112.211) va pagata posticipatamente l’aliquota di dazio fuori del
+animali [RU 2002 4060] va pagata posticipatamente l’aliquota di dazio fuori del
 contingente per l’avena della voce di tariffa 1004.0039.
 
 916.112.231
@@ -996,7 +1002,7 @@ di miglio:
 2220
 2922
 
-12
+13
 
 Onere
 all’importazione
@@ -1015,7 +1021,7 @@ della voce
 degli animali
 (valori di resa)
 
-5512
+5513
 80
 
 1005.9030
@@ -1085,7 +1091,7 @@ degli animali
 
 In caso di uno smercio minimo inferiore al 45 per cento, per la quantità mancante giusta
 l’art. 4 cpv. 1bis dell’O del 7 dic. 1998 sull’importazione di cereali e di alimenti per
-animali (RS 916.112.211) va pagata posticipatamente l’aliquota di dazio fuori del
+animali [RU 2002 4060] va pagata posticipatamente l’aliquota di dazio fuori del
 contingente per il granoturco della voce di tariffa 1005.9029.
 
 9
@@ -1166,7 +1172,7 @@ degli animali
 Agevolazioni doganali applicabili agli alimenti per animali
 e ai semi oleosi
 
-Allegato 313
+Allegato 314
 (art. 2a cpv. 1 e 2)
 
 Ricetta standard degli alimenti preparati per animali
@@ -1236,7 +1242,7 @@ Amidi e fecole
 
 Totale
 
-13
+14
 
 100.00
 
