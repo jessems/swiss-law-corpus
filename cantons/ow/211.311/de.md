@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "211.311"
 title: "Ausführungsbestimmungen zum Eherecht"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/65526/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/65530/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12692"
 format: "pdf"
 ---
@@ -29,10 +29,8 @@ Art. 1
 Zuständigkeit
 
 1
-
-Das Sicherheits- und Gesundheitsdepartement5 ist für die Bewilligung von
+Das Sicherheits- und Justizdepartement5 ist für die Bewilligung von
 Namensänderungen zuständig (Art. 30 Abs. 1 ZGB).
-
 2
 
 Gesuche von Brautleuten, den Namen der Ehefrau als Familiennamen zu
@@ -41,12 +39,6 @@ Justizdepartement weiterleitet (Art. 30 Abs. 2 ZGB).
 
 II. Eherecht
 Art. 26
-
-Sachliche Zuständigkeit
-1. Zuständiges Departement
-
-Das Sicherheits- und Gesundheitsdepartement erhebt von Amtes wegen die
-Eheungültigkeitsklage (Art. 106 Abs. 1 ZGB).
 Art. 2a7
 
 2. Kantonsgerichtspräsidium
@@ -145,7 +137,7 @@ Wiederannahmeerklärung
 1
 
 Für die Entgegennahme der Bürgerrechtserklärungen nach Art. 8b SchlT
-ZGB ist das Sicherheits- und Gesundheitsdepartement zuständig.
+ZGB ist das Sicherheits- und Justizdepartement zuständig.
 2
 
 Die Bearbeitungsgebühr beträgt Fr. 75.–.
@@ -204,17 +196,19 @@ durch den Bundesrat, am 1. Januar 1988 in Kraft.13
 LB XX, 56; geändert durch Nachtrag vom 1. Dezember 1987, vom Bundesrat
 genehmigt am 30. Dezember 1987, in Kraft seit 1. Januar 1988 (LB XX, 119), Nachtrag
 vom 23. November 1999, vom Eidgenössischen Justiz- und Polizeidepartement
-genehmigt am 13. Dezember 1999, in Kraft seit 1. Januar 2000 (LB XXV, 362), und die
+genehmigt am 13. Dezember 1999, in Kraft seit 1. Januar 2000 (LB XXV, 362), die
 Ausführungsbestimmungen über die Bereinigung des Verordnungsrechts des
 Regierungsrats vom 1. Mai 2007, in Kraft seit 1. August 2007 (ABl 2007, 810 und
-1003)
+1003), und das Einführungsgesetz zum Partnerschaftsgesetz vom 25. Oktober 2007, in
+Kraft seit 1. Januar 2008 (ABl 2007, 1755)
 SR 210
 SR 210
 GDB 101
-Neuer Ausdruck gemäss Ausführungsbestimmungen über die Bereinigung des
-Verordnungsrechts des Regierungsrats (Ziff. II., Ausführungsbestimmungen, 2.); diese
-Änderung ist im ganzen Erlass berücksichtigt
-Fassung gemäss Nachtrag vom 23. November 1999
+Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des
+Publikationsgesetzes (GDB 131.1) auf 1. Juli 2008 angepasst. Die Anpassung wurde
+im ganzen Erlass vorgenommen
+Aufgehoben durch EG zum Partnerschaftsgesetz vom 25. Oktober 2007 (Anhang,
+Ziff. II. 4.)
 Eingefügt durch Nachtrag vom 23. November 1999
 GDB 240.11
 GDB 240.11
