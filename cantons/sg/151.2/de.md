@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "151.2"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/81174/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/81177/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16433"
 format: "pdf"
 ---
@@ -1601,17 +1601,42 @@ a) eine Verzögerung die Interessen der Gemeinde erheblich gefährdet oder
 schädigt;
 b) Gesetzgebung, rechtsetzende Erlasse der Gemeinde oder andere rechtliche
 Verpflichtungen keinen grösseren Ermessensbereich offenlassen.
+Finanzbedarf der Schulgemeinde
+a) Begriff
+Art. 179bis.103
+1 Der Finanzbedarf der Schulgemeinde entspricht den Ausgaben, welche die
+Schulgemeinde nicht durch eigene Einnahmen decken kann.
+b) Verfahren
+Art. 179ter. 104
+1 Die Schulgemeinde meldet ihren Finanzbedarf der politischen Gemeinde.
+2
+Erstreckt sich eine Schulgemeinde über mehrere politische Gemeinden, teilt
+sie ihren Finanzbedarf anteilmässig auf. Massgebend ist die Zahl der
+Schülerinnen und Schüler.
+3
+Der Finanzbedarf der Schulgemeinden ist für die politische Gemeinde eine
+gebundene Ausgabe.
+c) Überprüfung der Angemessenheit
+Art. 179quater.105
+1
+Der Gemeinderat kann die Angemessenheit der Ausgaben vom zuständigen
+Departement überprüfen lassen.
+2 Der Gemeinderat oder der Schulrat kann den Entscheid des zuständigen
+Departementes an die Regierung weiterziehen. Frist und Form richten sich
+nach Art. 47 ff. des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai
+1965106.
+3 Die Regierung entscheidet endgültig.
 Steuerplan und Steuerfuss
-Art. 180.103
+Art. 180.107
 1 Der Rat legt in einem Steuerplan dar, in welchem Ausmass Steuern zu
 erheben sind.
 2
 Der Steuerfuss ist so anzusetzen, dass der Voranschlag der laufenden
 Rechnung ausgeglichen ist. Abschreibungsquoten und Passivzinsen sind zu
 berücksichtigen.
-3
-Der Steuerfuss kann tiefer angesetzt werden, wenn der Ausgabenüberschuss
+3 Der Steuerfuss kann tiefer angesetzt werden, wenn der Ausgabenüberschuss
 durch Eigenkapital gedeckt ist.
+
 Finanzplanung
 Art. 181.
 1 Der Rat sorgt für eine angemessene Finanzplanung.
@@ -1619,9 +1644,9 @@ Art. 181.
 III. Aktiven und Passiven
 Grundsätze
 Art. 182.
-1
-Das Gemeindevermögen dient der Erfüllung von Gemeindeaufgaben.
-2 Es ist so zu verwalten, dass sein Bestand nicht gefährdet ist.
+1 Das Gemeindevermögen dient der Erfüllung von Gemeindeaufgaben.
+2
+Es ist so zu verwalten, dass sein Bestand nicht gefährdet ist.
 Aktiven
 Art. 183.
 1 Die Aktiven bestehen aus Verwaltungsvermögen und Finanzvermögen.
@@ -1630,28 +1655,26 @@ Das Verwaltungsvermögen dient der unmittelbaren Erfüllung öffentlicher
 Aufgaben. Es besteht aus den Anlagen im Gemeingebrauch und anderen
 Vermögenswerten wie Strassen, Leitungsnetzen, Verwaltungsgebäuden,
 Versorgungs- und Entsorgungsanlagen sowie dem Verwaltungsinventar.
-3 Das Finanzvermögen besteht aus den Vermögenswerten, die veräussert
+3
+Das Finanzvermögen besteht aus den Vermögenswerten, die veräussert
 werden können, ohne dass die Erfüllung öffentlicher Aufgaben beeinträchtigt
 wird. Es ist nach kaufmännischen Grundsätzen zu bewerten.
 Abschreibungen des Verwaltungsvermögens
 a) Grundsatz
-Art. 184.104
-
+Art. 184.108
 1
-
 Im Verwaltungsvermögen sind grössere Investitionsausgaben, die nicht aus
 Investitionseinnahmen gedeckt werden, zu aktivieren und planmässig
 abzuschreiben.
-
 b) Abschreibungssätze
-Art. 185.105
+Art. 185.109
 1 Die Abschreibungen richten sich nach der Grösse der Ausgabe, der
 Wertbeständigkeit der Investition, der Finanzkraft der Gemeinde sowie den
 bestehenden und geplanten finanziellen Verpflichtungen der Gemeinde.
 2
 Die Abschreibungsdauer darf 25 Jahre nicht überschreiten. Ausnahmen sind
 nur aus wichtigen Gründen und mit Genehmigung des zuständigen
-Departementes106 zulässig.
+Departementes110 zulässig.
 3
 Darlehen und Beteiligungen des Verwaltungsvermögens sind nach
 kaufmännischen Grundsätzen abzuschreiben.
@@ -1660,69 +1683,69 @@ Die Abschreibungssätze sind im Kreditbeschluss oder in einem Reglement
 festzuhalten. Sie können nach dem für den Voranschlag vorgesehenen
 Verfahren geändert werden.
 Passiven
-Art. 186.107
+Art. 186.111
 1
 Passiven sind das Fremdkapital, das Sondervermögen und das Eigenkapital.
 2 Sondervermögen wird durch Widmung oder Reglement bezeichnet.
 3
 Das Eigenkapital besteht aus dem Vermögen, das die Summe des
 Fremdkapitals und des Sondervermögens übersteigt.
-Art. 187.108
+Art. 187.112
 Zuwendung Privater
-Art. 188.109
+Art. 188.113
 1
 Zweckgebundene Zuwendungen Privater dürfen nur in sachgemässer
 Anwendung der zivilrechtlichen Vorschriften über die Stiftungen anders
 verwendet werden.
-Art. 189.110
-Art. 190.111
+Art. 189.114
+Art. 190.115
 
-IIIbis. Wirkungsorientierte Verwaltungsführung112
+IIIbis. Wirkungsorientierte Verwaltungsführung116
 Gemeindeordnung
-Art. 190bis.113
+Art. 190bis.117
 1
 Die Gemeinde kann in der Gemeindeordnung Rahmenbedingungen für eine
 wirkungsorientierte Verwaltungsführung festlegen.
 2 Sie bestimmt insbesondere die Zuständigkeiten für die Erteilung von
 Leistungsaufträgen und Globalkrediten sowie für die Sicherstellung des
 Controlling.
-3 Die Gemeindeordnung kann von den Bestimmungen dieses Gesetzes
+
+3
+
+Die Gemeindeordnung kann von den Bestimmungen dieses Gesetzes
 abweichen, soweit dies für die Instrumente der wirkungsorientierten
 Verwaltungsführung erforderlich ist.
 
 IV. Ergänzende Vorschriften
 Verordnung der Regierung
-Art. 191.114
+Art. 191.118
 1
 Die Regierung erlässt durch Verordnung Vorschriften über Führung und
 Kontrolle des Haushaltes.
 
 SIEBTER TEIL: UNTERNEHMEN
 I. Allgemeines
-Art. 192.115
+Art. 192.119
 
 II. Unselbständige öffentlich-rechtliche Unternehmen
 Zuständigkeit und Organisation
 Art. 193.
-1
-Die Gemeindeordnung kann vorsehen, dass Verwaltungszweige
+1 Die Gemeindeordnung kann vorsehen, dass Verwaltungszweige
 organisatorisch selbständig als Unternehmen ohne Rechtspersönlichkeit
 geführt werden.
-2
-Der Rat oder eine Kommission, der mindestens ein Mitglied des Rates
-
+2 Der Rat oder eine Kommission, der mindestens ein Mitglied des Rates
 angehört, leitet das Unternehmen.
 3
 Die Gemeindeordnung bestimmt die Zuständigkeiten von Rat, Parlament
 und Bürgerschaft. Das weitere ordnet ein Reglement.
-
 Haushalt
 Art. 194.
 1
 Der Haushalt wird nach den Vorschriften dieses Gesetzes über den
 Gemeindehaushalt geführt.
-2 Das Rechnungsjahr kann mit Zustimmung des zuständigen
-Departementes116 abweichend vom Kalenderjahr bestimmt werden.
+2
+Das Rechnungsjahr kann mit Zustimmung des zuständigen
+Departementes120 abweichend vom Kalenderjahr bestimmt werden.
 Finanzierung
 Art. 195.
 1 Bei Unternehmen mit wirtschaftlichen Aufgaben ordnet ein Reglement die
@@ -1742,7 +1765,7 @@ möglich ist, vom allgemeinen Gemeindehaushalt gedeckt.
 III. Selbständige öffentlich-rechtliche Unternehmen
 Zuständigkeit und Organisation
 Art. 197.
-1 Das zuständige Departement117 kann die Gemeinde ermächtigen, durch
+1 Das zuständige Departement121 kann die Gemeinde ermächtigen, durch
 Reglement eine öffentlich-rechtliche Körperschaft oder Anstalt mit eigener
 Rechtspersönlichkeit zu gründen, wenn sie ein besonderes Bedürfnis
 nachweist.
@@ -1760,11 +1783,12 @@ Das Unternehmen ist eigenwirtschaftlich zu führen.
 sachgemäss angewendet.
 3
 Für Verbindlichkeiten gegenüber Dritten haftet die Gemeinde subsidiär.
+
 Auflösung
 Art. 199.
 1
 Die Gemeinde kann das Unternehmen mit Genehmigung des zuständigen
-Departementes118 jederzeit auflösen, wenn nicht wichtige öffentliche
+Departementes122 jederzeit auflösen, wenn nicht wichtige öffentliche
 Interessen entgegenstehen.
 2
 Sie muss das Unternehmen auflösen, wenn sie in mehreren
@@ -1775,42 +1799,38 @@ Gemeinde über.
 IV. Privatrechtliche Unternehmen
 Grundsatz
 a) Beteiligung
-Art. 200.119
+Art. 200.123
 1 Die Gemeinde kann sich zur Erfüllung öffentlicher Aufgaben an einer
 privatrechtlichen Körperschaft oder an einer Stiftung beteiligen.
 2
 Die Beteiligung an einem privatrechtlichen Unternehmen bedarf der
-Bewilligung des zuständigen Departementes120, wenn sie von grösserer
+Bewilligung des zuständigen Departementes124, wenn sie von grösserer
 finanzieller Tragweite ist oder der Gemeinde eine Mehrheitsbeteiligung am
 privatrechtlichen Unternehmen verschafft.
 b) Veräusserung der Beteiligung
-Art. 200bis.121
-
-1 Die Gemeinde kann ihre Beteiligung an einem privatrechtlichen
-
+Art. 200bis.125
+1
+Die Gemeinde kann ihre Beteiligung an einem privatrechtlichen
 Unternehmen veräussern.
-2
-Die Veräusserung bedarf der Bewilligung des zuständigen Departementes,
+2 Die Veräusserung bedarf der Bewilligung des zuständigen Departementes,
 wenn die Gemeinde die Mehrheitsbeteiligung am privatrechtlichen
 Unternehmen abgibt.
-
 Übertragung von Aufgaben
-Art. 200ter. 122
-1
-Die Gemeinde kann öffentliche Aufgaben mit Leistungsvereinbarung einer
+Art. 200ter. 126
+1 Die Gemeinde kann öffentliche Aufgaben mit Leistungsvereinbarung einer
 privatrechtlichen Körperschaft oder Stiftung übertragen.
 2
 Überträgt die Gemeinde hoheitliche Befugnisse, erlässt sie hierfür ein
 Reglement.
 Wahrung öffentlicher Interessen
-Art. 201.123
+Art. 201.127
 1
 Die Beteiligung an einem privatrechtlichen Unternehmen und die
 Übertragung von Aufgaben an privatrechtliche Unternehmen entbinden die
 Gemeinde nicht von der Wahrung öffentlicher Interessen.
 
-V. Gemeinschaftliche Unternehmen124
-Art. 201bis bis 201septies. 125
+V. Gemeinschaftliche Unternehmen128
+Art. 201bis bis 201septies. 129
 1
 
 ACHTER TEIL: ZUSAMMENARBEIT MIT ANDERN
@@ -1818,80 +1838,77 @@ GEMEINWESEN
 I. Grundlagen
 Grundsätze
 Art. 202.
-1
-Die Gemeinden sind nach Massgabe der Gesetzgebung zur Zusammenarbeit
+1 Die Gemeinden sind nach Massgabe der Gesetzgebung zur Zusammenarbeit
 mit anderen Gemeinden, mit dem Staat und mit weiteren Gemeinwesen
 verpflichtet.
 2
 Sie haben insbesondere anderen öffentlichen Verwaltungen im Kanton
 Rechtshilfe zu leisten.
-3 Sie können im Rahmen der Gesetzgebung mit anderen Gemeinwesen
+3
+Sie können im Rahmen der Gesetzgebung mit anderen Gemeinwesen
 freiwillig zusammenarbeiten, soweit die Zusammenarbeit dem öffentlichen
 Interesse dient und nicht gegen schützenswerte Interessen verstösst.
 Unterbleiben einer gebotenen Zusammenarbeit
-Art. 202bis.126
-1 Unterbleibt eine gebotene Zusammenarbeit, werden die daraus
+Art. 202bis.130
+1
+Unterbleibt eine gebotene Zusammenarbeit, werden die daraus
 resultierenden Mehraufwendungen im Finanzausgleich nicht berücksichtigt
 oder die Beiträge herabgesetzt.
 Vereinbarungen
+
 Art. 203.
-1 Gemeinden können durch Vereinbarung:
+1
+Gemeinden können durch Vereinbarung:
 a) Verwaltungspersonal und Einrichtungen einer anderen Gemeinde zur
 Verfügung stellen;
 b) gemeinsam Kommissionen und Verwaltungspersonal einsetzen oder
 gemeinsame Einrichtungen schaffen;
 c) Zweckverbände und Gemeindeverbände bilden.
-2
-Rechtsetzende Vereinbarungen mit ausserkantonalen Gemeinwesen sind nur
+2 Rechtsetzende Vereinbarungen mit ausserkantonalen Gemeinwesen sind nur
 gemäss besonderer gesetzlicher Vorschrift oder aufgrund einer Vereinbarung
 des Regierungsrates zulässig.
 Privatrechtliche Verträge
 Art. 204.
-1
-Die Gemeinden können privatrechtliche Verträge schliessen, soweit dadurch
+1 Die Gemeinden können privatrechtliche Verträge schliessen, soweit dadurch
 nicht Rechte und Pflichten allgemeinverbindlich geordnet werden.
 
-II.127
-Art. 205.128
-Art. 206.129
+II.131
+Art. 205.132
+Art. 206.133
 Aufgaben von Ortsgemeinden und ortsbürgerlichen Korporationen
 Art. 207.
-1 Der Rat der politischen Gemeinde kann Aufgaben des Rates einer
-
+1
+Der Rat der politischen Gemeinde kann Aufgaben des Rates einer
 Ortsgemeinde oder einer ortsbürgerlichen Korporation, der Rat der
 Ortsgemeinde jene einer ortsbürgerlichen Korporation erfüllen.
-2 Die Geschäftsprüfungskommission der beauftragten Gemeinde prüft die
+2
+Die Geschäftsprüfungskommission der beauftragten Gemeinde prüft die
 übertragene Verwaltungstätigkeit.
-3
-Die Ortsgemeinde oder die ortsbürgerliche Korporation kann auf die Wahl
+3 Die Ortsgemeinde oder die ortsbürgerliche Korporation kann auf die Wahl
 des Rates und der Geschäftsprüfungskommission verzichten, wenn deren
 Aufgaben übertragen worden sind.
 4
 Die Befugnisse der Bürgerschaft bleiben vorbehalten.
-
-Art. 208.130
-Art. 209.131
+Art. 208.134
+Art. 209.135
 
 III. Zweckverbände
 Begriff
 Art. 210.
-1
-Der Zweckverband ist eine aus Gemeinden bestehende öffentlich-rechtliche
+1 Der Zweckverband ist eine aus Gemeinden bestehende öffentlich-rechtliche
 Körperschaft mit eigener Rechtspersönlichkeit.
-2 Er dient der gemeinsamen Erfüllung einer oder mehrerer sachlich
+2
+Er dient der gemeinsamen Erfüllung einer oder mehrerer sachlich
 zusammenhängender Gemeindeaufgaben.
-3
-Andere öffentlich-rechtliche Körperschaften und Anstalten können ihm
+3 Andere öffentlich-rechtliche Körperschaften und Anstalten können ihm
 angehören, wenn sie zum Verbandszweck eine besondere Beziehung haben.
 Entstehung
 Art. 211.
-1
-Der Zweckverband entsteht mit Genehmigung der Vereinbarung durch das
+1 Der Zweckverband entsteht mit Genehmigung der Vereinbarung durch das
 zuständige Departement.
 Mitwirkung des zuständigen Departementes
 Art. 212.
-1
-Wenn die Gründung eines Zweckverbandes notwendig erscheint, aber keine
+1 Wenn die Gründung eines Zweckverbandes notwendig erscheint, aber keine
 Vereinbarung zustande kommt, kann das zuständige Departement die
 Vertreter der Gemeinden zu Verhandlungen über die Gründung eines
 Zweckverbandes zusammenrufen.
@@ -1899,7 +1916,8 @@ Zweckverbandes zusammenrufen.
 Das Departement leitet die Verhandlungen.
 Vereinbarung
 Art. 213.
-1 Die Vereinbarung bestimmt mindestens:
+1
+Die Vereinbarung bestimmt mindestens:
 a) Name, Mitglieder, Zweck und Sitz;
 b) Bezeichnung, Zusammensetzung und Einberufung der Verbandsorgane;
 c) die Zuständigkeit des Verbandes und seiner Organe;
@@ -1907,91 +1925,93 @@ d) Finanzierungsgrundsätze;
 e) Voraussetzungen und Verfahren für Beitritt und Austritt;
 f) das Auflösungsverfahren.
 Organe
+
 a) Bezeichnung
 Art. 214.
-1 Organe des Zweckverbandes sind:
+1
+Organe des Zweckverbandes sind:
 a) Delegiertenversammlung,
 b) Verwaltungsrat,
 c) Kontrollstelle.
 b) ergänzende Vorschriften
-Art. 215.132
-1
-Jedes Mitglied hat Anspruch auf mindestens einen Vertreter in der
+Art. 215.136
+1 Jedes Mitglied hat Anspruch auf mindestens einen Vertreter in der
 Delegiertenversammlung.
-2 Die Vereinbarung kann vorsehen, dass der Verwaltungsrat aus der Mitte der
+2
+Die Vereinbarung kann vorsehen, dass der Verwaltungsrat aus der Mitte der
 Delegiertenversammlung gewählt wird.
-3
-Im übrigen werden die Vorschriften dieses Gesetzes für Gemeinden mit
+3 Im übrigen werden die Vorschriften dieses Gesetzes für Gemeinden mit
 Parlament sachgemäss angewendet.
 Haushalt
 a) Grundsatz
 Art. 216.
-1
-Der Zweckverband führt einen eigenen Haushalt.
-2 Die Vorschriften dieses Gesetzes über den Gemeindehaushalt und seine
+1 Der Zweckverband führt einen eigenen Haushalt.
+2
+Die Vorschriften dieses Gesetzes über den Gemeindehaushalt und seine
 Kontrolle werden sachgemäss angewendet.
-3
-Der Zweckverband kann das Rechnungsjahr abweichend vom Kalenderjahr
+3 Der Zweckverband kann das Rechnungsjahr abweichend vom Kalenderjahr
 bestimmen.
-
 b) Einnahmen
-Art. 217.133
-1
-Die Vereinbarung und die vom Zweckverband erlassenen Reglemente
+Art. 217.137
+1 Die Vereinbarung und die vom Zweckverband erlassenen Reglemente
 ordnen die Einnahmen.
 2
 Die Mitglieder werden mindestens zur laufenden Deckung von
 Ausgabenüberschüssen verpflichtet.
-3 Jahresrechnung und Voranschlag sind so rechtzeitig zu erstellen, dass die
+3
+Jahresrechnung und Voranschlag sind so rechtzeitig zu erstellen, dass die
 Verbandsgemeinden ihre Beiträge spätestens in die eigene Rechnung und in
 den eigenen Voranschlag des folgenden Jahres aufnehmen können.
 Haftung der Mitglieder
 Art. 218.
-1 Die Mitglieder haften für den Zweckverband subsidiär entsprechend ihren
+1
+Die Mitglieder haften für den Zweckverband subsidiär entsprechend ihren
 Anteilen.
 Rechte der Mitglieder
 Art. 219.
-1
-Beschlüsse, die nichtgebundene Ausgaben in bestimmter Höhe zur Folge
+1 Beschlüsse, die nichtgebundene Ausgaben in bestimmter Höhe zur Folge
 haben, bedürfen der Zustimmung aller Mitglieder. Die Vereinbarung legt die
 Ansätze fest.
-2
-Die Vereinbarung kann vorsehen, dass weitere Beschlüsse der Zustimmung
+2 Die Vereinbarung kann vorsehen, dass weitere Beschlüsse der Zustimmung
 der Mehrheit oder aller Mitglieder bedürfen.
 Information
 Art. 220.
 1
 Die Mitglieder sind über die Tätigkeit des Zweckverbandes umfassend zu
 informieren.
-2 Sie können jederzeit Auskünfte verlangen.
+2
+Sie können jederzeit Auskünfte verlangen.
 3
 Die Räte der beteiligten Gemeinden haben die Bürgerschaft jährlich über die
 Geschäftsführung und den Haushalt des Zweckverbandes zu orientieren.
 Eintritt und Austritt
 Art. 221.
-1 Von neuen Mitgliedern kann eine angemessene Einkaufssumme verlangt
+1
+Von neuen Mitgliedern kann eine angemessene Einkaufssumme verlangt
 werden.
-2
-Der Regierungsrat kann auf Gesuch die Kündigungsfrist erstrecken, wenn
+2 Der Regierungsrat kann auf Gesuch die Kündigungsfrist erstrecken, wenn
 ein Austritt den Verbandszweck gefährdet oder die übrigen Mitglieder des
 Zweckverbandes übermässig belastet.
-3
-Austretende Mitglieder haben keinen Anspruch auf Entschädigung, wenn
+3 Austretende Mitglieder haben keinen Anspruch auf Entschädigung, wenn
 die Vereinbarung nichts anderes vorsieht. Sie haften für Verbindlichkeiten
 des Verbandes, die während der Dauer ihrer Mitgliedschaft entstanden sind.
 Anordnungen des Regierungsrates
 Art. 222.
-1
-Der Regierungsrat kann eine Gemeinde zur Mitgliedschaft verpflichten,
+1 Der Regierungsrat kann eine Gemeinde zur Mitgliedschaft verpflichten,
 wenn die Erfüllung einer gesetzlichen Aufgabe sonst in Frage gestellt wäre.
-2 Er kann einen Zweckverband verpflichten, ein Mitglied aufzunehmen, wenn
+
+2
+
+Er kann einen Zweckverband verpflichten, ein Mitglied aufzunehmen, wenn
 dieses eine Aufgabe sonst nur mangelhaft oder mit unverhältnismässig
 grossem Aufwand erfüllen könnte und die Aufnahme die bisherigen
 Verbandsgemeinden nicht wesentlich benachteiligt.
-3 Er kann auf Verlangen von zwei Dritteln der Mitglieder einen Antrag zum
+3
+Er kann auf Verlangen von zwei Dritteln der Mitglieder einen Antrag zum
 Beschluss erheben, für den Einstimmigkeit vorgeschrieben ist. Der Beschluss
 muss dem Verbandsinteresse dienen und den ablehnenden Mitgliedern
 zumutbar sein.
+
 Interkantonale Zweckverbände
 Art. 223.
 1 Ein Zweckverband mit ausserkantonalen Gemeinwesen darf nur gegründet
@@ -2001,67 +2021,66 @@ Recht, die Aufsicht und den Rechtsschutz abgeschlossen hat.
 IV. Gemeindeverbände
 Begriff
 Art. 224.
-1
-Der Gemeindeverband ist eine aus Gemeinden des Kantons bestehende
+1 Der Gemeindeverband ist eine aus Gemeinden des Kantons bestehende
 öffentlich-rechtliche Körperschaft mit eigener Rechtspersönlichkeit.
-2 Er dient der gemeinsamen Erfüllung mehrerer Gemeindeaufgaben.
+2
+Er dient der gemeinsamen Erfüllung mehrerer Gemeindeaufgaben.
 Entstehung
 Art. 225.
-
-1
-
-Der Gemeindeverband bedarf der Ermächtigung des Regierungsrates und
+1 Der Gemeindeverband bedarf der Ermächtigung des Regierungsrates und
 entsteht mit Genehmigung der Vereinbarung durch das zuständige
-Departement134.
-2
-Die Verbandszwecke dürfen den kantonalen Gesamtplänen gemäss der
-Gesetzgebung über die Raumplanung135 nicht widersprechen.
-3
-Eine Gemeinde darf nur einem Gemeindeverband angehören. Sie kann zum
+Departement138.
+2 Die Verbandszwecke dürfen den kantonalen Gesamtplänen gemäss der
+Gesetzgebung über die Raumplanung139 nicht widersprechen.
+3 Eine Gemeinde darf nur einem Gemeindeverband angehören. Sie kann zum
 Beitritt nicht verpflichtet werden.
-
 Organisation
 Art. 226.
 1
 Die Organisation des Gemeindeverbandes richtet sich sachgemäss nach den
 Vorschriften dieses Gesetzes über die Organisationsformen der Gemeinden.
-2 Oberstes Organ ist die Bürgerschaft, soweit die Vereinbarung nichts anderes
+2
+Oberstes Organ ist die Bürgerschaft, soweit die Vereinbarung nichts anderes
 bestimmt.
-3
-Behördemitglieder stimmen ohne Instruktionen.
+3 Behördemitglieder stimmen ohne Instruktionen.
 Ergänzende Vorschriften
 Art. 227.
-1 Die Vorschriften dieses Gesetzes über die Zweckverbände werden
+1
+Die Vorschriften dieses Gesetzes über die Zweckverbände werden
 sachgemäss angewendet, soweit es nichts anderes bestimmt.
 
 NEUNTER TEIL: STAATSAUFSICHT
 I. Im allgemeinen
 Grundsatz
 Art. 228.
-1 Die Gemeinden stehen unter der Aufsicht des Staates.
-2
-Die Staatsaufsicht schliesst die privatrechtliche Tätigkeit der Gemeinden
+1
+Die Gemeinden stehen unter der Aufsicht des Staates.
+2 Die Staatsaufsicht schliesst die privatrechtliche Tätigkeit der Gemeinden
 ein.
-3 Die Vorschriften über die Staatsaufsicht gelten sachgemäss für die
+3
+Die Vorschriften über die Staatsaufsicht gelten sachgemäss für die
 öffentlich-rechtlichen Unternehmen, die Zweckverbände und die
 Gemeindeverbände.
 Umfang
 Art. 229.
-1 Der Staatsaufsicht unterstehen die Beschlüsse der Bürgerschaft und die
+1
+Der Staatsaufsicht unterstehen die Beschlüsse der Bürgerschaft und die
 Tätigkeit der Behörden.
-2
-Die Staatsaufsicht beschränkt sich im Bereich der Gemeindeautonomie auf
+2 Die Staatsaufsicht beschränkt sich im Bereich der Gemeindeautonomie auf
 die Überprüfung der Rechtmässigkeit.
-3 Sie schliesst ausserhalb des Bereichs der Gemeindeautonomie die
+3
+Sie schliesst ausserhalb des Bereichs der Gemeindeautonomie die
 Überprüfung der Angemessenheit ein.
 Aufsichtsbehörden
-Art. 230.136
+Art. 230.140
 1
 Aufsichtsbehörden sind:
+
 a) Regierung;
-b) zuständiges Departement137;
+b) zuständiges Departement141;
 c) ...
 d) von der Gesetzgebung vorgesehene besondere Aufsichtsbehörden.
+
 Regierungsrat
 Art. 231.
 1
@@ -2070,9 +2089,8 @@ Der Regierungsrat übt die Oberaufsicht aus.
 werden sachgemäss angewendet.
 Departement
 a) Befugnisse
-Art. 232.138
-1
-Dem zuständigen Departement 139 stehen folgende Befugnisse zu:
+Art. 232.142
+1 Dem zuständigen Departement 143 stehen folgende Befugnisse zu:
 a) Kontrollen;
 b) Verfügungen und Weisungen;
 c) Genehmigung von Erlassen, Beschlüssen und Verfügungen;
@@ -2081,42 +2099,38 @@ e) Einsetzung einer Ersatzverwaltung, wenn die oberste Verwaltungsbehörde
 der Gemeinde im Einzelfall nicht beschlussfähig ist.
 b) Genehmigung
 Art. 233.
-
-1
-
-Genehmigungspflichtige Erlasse, Beschlüsse und Verfügungen werden mit
+1 Genehmigungspflichtige Erlasse, Beschlüsse und Verfügungen werden mit
 der Genehmigung rechtsgültig.
-2 Die Genehmigung wird nach Mahnung widerrufen, wenn die Gemeinde
+2
+Die Genehmigung wird nach Mahnung widerrufen, wenn die Gemeinde
 geänderten Verhältnissen nicht Rechnung trägt.
-3
-Die Vorschriften des Gesetzes über die Verwaltungsrechtspflege betreffend
-den Widerruf140 werden sachgemäss angewendet.
-
+3 Die Vorschriften des Gesetzes über die Verwaltungsrechtspflege betreffend
+den Widerruf144 werden sachgemäss angewendet.
 c) Einreichung von Unterlagen
-Art. 233bis. 141
+Art. 233bis. 145
 1
 Die Gemeinden reichen dem zuständigen Departement ein:
 a) Beschlüsse über Jahresrechnung, Voranschlag und Steuerfuss;
 b) Protokoll der Bürgerversammlung.
-Art. 234 bis 236. 142
+Art. 234 bis 236. 146
 1
 
 Untersuchungen
 Art. 237.
-1 Die Aufsichtsbehörde kann jederzeit Einsicht in die Akten nehmen,
+1
+Die Aufsichtsbehörde kann jederzeit Einsicht in die Akten nehmen,
 Behördemitglieder, Beamte und Angestellte befragen sowie auf andere
 geeignete Weise Sachverhalte abklären.
-2 143
+2 147
 ...
 
 II. Zwangsmassnahmen
 Massnahmen
-Art. 238.144
+Art. 238.148
 1
 Das zuständige Departement trifft angemessene Massnahmen zur
 Wiederherstellung oder Sicherung der gesetzlichen Ordnung.
-2
-Es kann insbesondere:
+2 Es kann insbesondere:
 a) anstelle eines Gemeindeorgans handeln;
 b) Ersatzvornahmen anordnen;
 c) Reglemente erlassen;
@@ -2124,23 +2138,23 @@ d) Jahresrechnung, Voranschlag und Steuerfuss beschliessen;
 e) im öffentlichen Interesse Aufgaben einer Gemeinde an eine andere
 Gemeinde übertragen, wenn keine Vereinbarung zustande gekommen ist.
 Zwangsverwaltung
-Art. 239.145
-1
-Die Regierung stellt die Gemeinde unter Zwangsverwaltung, wenn sie
+Art. 239.149
+1 Die Regierung stellt die Gemeinde unter Zwangsverwaltung, wenn sie
 dauernd ihre rechtlichen Verpflichtungen verletzt und sich den Anordnungen
 der Regierung beharrlich widersetzt oder durch ihr Finanzgebaren die
 Zahlungsfähigkeit gefährdet.
-2
-Die Regierung ernennt einen Kommissär und setzt dessen Befugnisse fest.
+2 Die Regierung ernennt einen Kommissär und setzt dessen Befugnisse fest.
 3
 Die Verfügung über die Zwangsverwaltung wird in der Gemeinde amtlich
 bekanntgemacht und im kantonalen Amtsblatt veröffentlicht.
+
 Vorbehalte
 Art. 240.
 1
 Zwangsmassnahmen dürfen nur angeordnet werden, soweit und solange sie
 notwendig sind.
-2 Die zuständigen Gemeindeorgane sind anzuhören und zu mahnen, wenn
+2
+Die zuständigen Gemeindeorgane sind anzuhören und zu mahnen, wenn
 nicht unmittelbare Gefahr droht.
 
 III. Rechtspflege
@@ -2148,11 +2162,13 @@ III. Rechtspflege
 
 Anzeige
 Art. 241.
-1 Jedermann kann Mängel in der Führung der Verwaltung einer Gemeinde,
+1
+Jedermann kann Mängel in der Führung der Verwaltung einer Gemeinde,
 eines selbständigen öffentlich-rechtlichen Unternehmens, eines
 Zweckverbandes oder eines Gemeindeverbandes der Aufsichtsbehörde
 anzeigen.
-2 Die Aufsichtsbehörde bestätigt den Empfang, prüft die Anzeige und trifft
+2
+Die Aufsichtsbehörde bestätigt den Empfang, prüft die Anzeige und trifft
 wenn nötig Massnahmen. Der Anzeiger hat Anspruch auf eine kurze
 Stellungnahme der Aufsichtsbehörde.
 3
@@ -2160,14 +2176,11 @@ Ist die Anzeige offensichtlich unbegründet, so kann der Anzeiger zur
 Zahlung einer Gebühr und zum Ersatz der Barauslagen verpflichtet werden.
 Verwaltungsstreitsachen
 Art. 242.
-
 1 Der Rechtsschutz in Verwaltungsstreitsachen richtet sich nach den
-
-Vorschriften des Gesetzes über die Verwaltungsrechtspflege 146.
-
+Vorschriften des Gesetzes über die Verwaltungsrechtspflege 150.
 Abstimmungsbeschwerde
 a) wegen Rechtswidrigkeit
-Art. 243.147
+Art. 243.151
 1
 Beschlüsse der Bürgerschaft sowie referendumspflichtige Beschlüsse
 können von Stimmberechtigten und von anderen Personen, die an der
@@ -2177,79 +2190,76 @@ zuständigen Departement angefochten werden.
 2
 Die Beschwerde ist innert vierzehn Tagen seit Annahme des angefochtenen
 Beschlusses oder seit unbenütztem Ablauf der Referendumsfrist einzureichen.
-3 Das zuständige Departement kann:
+3
+Das zuständige Departement kann:
 a) den Beschluss der Bürgerschaft oder den referendumspflichtigen
 Beschluss aufheben;
 b) angemessene Massnahmen treffen. Art. 238 dieses Erlasses wird
 sachgemäss angewendet.
 b) wegen Verfahrensmängeln
-Art. 244.148
-1
-Vorbereitung und Durchführung von Abstimmungen können von
+Art. 244.152
+1 Vorbereitung und Durchführung von Abstimmungen können von
 Stimmberechtigten wegen Verfahrensmängeln angefochten werden.
-2 Verfahrensmängel in der Bürgerversammlung gelten als Beschwerdegründe
+2
+Verfahrensmängel in der Bürgerversammlung gelten als Beschwerdegründe
 nur, wenn sie in der Versammlung gerügt worden sind oder wenn der
 Beschwerdeführer nachweist, dass es ihm trotz zumutbarer Sorgfalt
 unmöglich war, die Verfahrensmängel wahrzunehmen oder zu rügen.
-3 Die Beschwerde ist innert vierzehn Tagen seit Bekanntwerden des
+3
+Die Beschwerde ist innert vierzehn Tagen seit Bekanntwerden des
 Beschwerdegrundes, spätestens innert vierzehn Tagen seit der Abstimmung
 einzureichen. Das zuständige Departement sagt die Abstimmung ab oder hebt
 sie auf, wenn der Verfahrensmangel von entscheidendem Einfluss auf das
 Ergebnis sein könnte, gewesen ist oder hätte sein können.
 c) Minderheitsbeschwerde
 Art. 245.
-1
-Ein Sechstel der Stimmberechtigten kann vom Regierungsrat die Aufhebung
+1 Ein Sechstel der Stimmberechtigten kann vom Regierungsrat die Aufhebung
 eines rechtmässigen Beschlusses der Bürgerschaft oder des Parlamentes mit
 der Begründung verlangen, dieser sei mit wesentlichen Interessen der
 Gemeinde unvereinbar.
-2
-Die Minderheitsbeschwerde ist innert vierzehn Tagen seit der Abstimmung
+2 Die Minderheitsbeschwerde ist innert vierzehn Tagen seit der Abstimmung
 oder dem unbenützten Ablauf der Referen-dumsfrist einzureichen.
 d) ergänzende Vorschriften
 Art. 246.
 1
 Soweit dieses Gesetz nichts anderes bestimmt, richten sich
 Kassationsbeschwerde und Minderheitsbeschwerde sachgemäss nach den
-Vorschriften des Gesetzes über die Verwaltungsrechtspflege 149 betreffend
+
+Vorschriften des Gesetzes über die Verwaltungsrechtspflege 153 betreffend
 den Rekurs.
 2. Rechtsschutz der Gemeinden
 
 Grundsatz
 Art. 247.
-1
-Der Gemeinde, dem selbständigen öffentlich-rechtlichen Unternehmen, dem
+1 Der Gemeinde, dem selbständigen öffentlich-rechtlichen Unternehmen, dem
 Zweckverband und dem Gemeindeverband stehen gegen aufsichtsrechtliche
 Massnahmen die Rechtsmittel nach den Vorschriften des Gesetzes über die
-Verwaltungsrechtspflege150 offen.
+Verwaltungsrechtspflege154 offen.
 
 ZEHNTER TEIL: SCHLUSSBESTIMMUNGEN
 Änderung bisherigen Rechts
 a) G über die Urnenabstimmungen
 Art. 248.
-Das Gesetz über die Urnenabstimmungen vom 4. Juli 1971151 wird wie folgt
+Das Gesetz über die Urnenabstimmungen vom 4. Juli 1971155 wird wie folgt
 geändert:
 
-Art. 5. Randtitel. 152
+Art. 5. Randtitel. 156
 b) Öffentlichkeit
 
 Art. 5bis (neu).
-
 1
-
 Das Stimmregister steht den Stimmberechtigten zur Einsicht
 offen.
-
-Art. 40 Abs. 3. 153
+Art. 40 Abs. 3. 157
 Art. 46 Abs. 1.
 1
 Stimmberechtigte können bei kantonalen Abstimmungen beim
 Regierungsrat Beschwerde führen.
 b) Organisationsgesetz
-Art. 249.154
+Art. 249.158
 c) Verantwortlichkeitsgesetz
 Art. 250.
-Das Verantwortlichkeitsgesetz vom 7. Dezember 1959 155 wird wie folgt
+Das Verantwortlichkeitsgesetz vom 7. Dezember 1959 159 wird wie folgt
 geändert:
 
 Art. 10 Abs. 3.
@@ -2259,11 +2269,12 @@ Gemeindegesetzes massgebend.
 d) Konfessionengesetz
 Art. 251.
 Das Gesetz über die Besorgung der Angelegenheiten des katholischen und
-des evangelischen Konfessionsteiles vom 25. Juni 1923 156 wird wie folgt
+des evangelischen Konfessionsteiles vom 25. Juni 1923 160 wird wie folgt
 geändert:
 
 Art. 2 Abs. 2.
-1 Für die Organisation der Kirchgemeinden und der kirchlichen
+1
+Für die Organisation der Kirchgemeinden und der kirchlichen
 Korporationen gelten die von den Konfessionsteilen erlassenen
 Vorschriften. Diese haben sich nach der staatlichen
 Gesetzgebung über die Spezialgemeinden zu richten, soweit
@@ -2273,67 +2284,68 @@ e) GRB betreffend die christkatholische Genossenschaft in St.Gallen
 Art. 252.
 Der Grossratsbeschluss betreffend Anerkennung der christkatholischen
 Genossenschaft in St.Gallen als öffentlich-rechtliche kirchliche Korporation
-vom 17. Mai 1899157 wird wie folgt geändert:
+vom 17. Mai 1899161 wird wie folgt geändert:
 
 Art. 3.
 1
 Für die Organisation gelten die von der christkatholischen
 Genossenschaft erlassenen Vorschriften. Diese haben sich nach
+
 der staatlichen Gesetzgebung über die Spezialgemeinden zu
 richten, soweit nicht besondere Verhältnisse eine Abweichung
 rechtfertigen.
 2
 Die Vorschriften des Gesetzes über die Besorgung der
 Angelegenheiten des katholischen und des evangelischen
-Konfessionsteiles158 werden sachgemäss angewendet.
-f) Erziehungsgesetz159
-Art. 253.160
+Konfessionsteiles162 werden sachgemäss angewendet.
+
+f) Erziehungsgesetz163
+Art. 253.164
 1
 
 g) Fürsorgegesetz
-Art. 254.161
-h) Baugesetz162
-Art. 255.163
+Art. 254.165
+h) Baugesetz166
+Art. 255.167
 1
 
 i) EG zum ZGB
 Art. 256.
 Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 3. Juli
-1911/22. Juni 1942164 wird wie folgt geändert:
+1911/22. Juni 1942168 wird wie folgt geändert:
 
 Nach Art. 35 wird als Überschrift eingefügt: IIIbis.
 Beglaubigungen und Zeugnisse
-
 Zuständigkeit
 
 Art. 35bis (neu).
-1
-Für die Beglaubigung der Echtheit von Unterschriften und
+1 Für die Beglaubigung der Echtheit von Unterschriften und
 Dokumenten sowie für die Ausstellung amtlicher Zeugnisse und
 Bescheinigungen sind Staatskanzlei, Bezirksammann,
 Gemeindammann, Bezirksamtsschreiber und
 Gemeinderatsschreiber zuständig.
-2
-Regierungsrat und Gemeinderat können weitere Dienststellen
+2 Regierungsrat und Gemeinderat können weitere Dienststellen
 und Beamte mit diesen Aufgaben betrauen.
 Art. 43 Abs. 1 Ziff. 3 und 4 (neu).
-1 Als öffentlich-rechtliche juristische Personen (Art. 59 Abs. 1
+1
+Als öffentlich-rechtliche juristische Personen (Art. 59 Abs. 1
 ZGB) gelten:
 3.die örtlichen Korporationen, die vom Regierungsrat oder vom
 zuständigen Departement anerkannt sind;
 4.die Zweckverbände und die Gemeindeverbände.
 Art. 45 Abs. 1 und 4.
-1
-Die Vorschriften des Gemeindegesetzes über die
+1 Die Vorschriften des Gemeindegesetzes über die
 Ortsgemeinden werden sachgemäss angewendet.
-2 Die Korporation darf ihren Mitgliedern Leistungen zukommen
+2
+Die Korporation darf ihren Mitgliedern Leistungen zukommen
 lassen. Sie hat zudem für gemeinnützige, kulturelle und andere
 öffentliche Zwecke angemessene Aufwendungen zu erbringen,
 die nicht nur ihren Mitgliedern zukommen.
 Freiwillige Versteigerungen (OR 236)
 
 Art. 189a.
-1 Der Gemeinderat ordnet die Durchführung freiwilliger
+1
+Der Gemeinderat ordnet die Durchführung freiwilliger
 Versteigerungen.
 2
 Der Verwaltungsrat einer Ortsgemeinde oder einer öffentlichrechtlichen Korporation kann Versteigerungen, die er im
@@ -2343,16 +2355,19 @@ Gemeinderates selbst leiten. Der Regierungsrat kann durch
 Verordnung nähere Vorschriften erlassen.
 k) G über die Verwaltungsrechtspflege
 Art. 257.
-Das Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965 165 wird wie
+Das Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965 169 wird wie
 folgt geändert:
 
 Art. 1 Abs. 1 lit. a.
-1 Dieses Gesetz regelt:
+1
+Dieses Gesetz regelt:
+
 a)das Verfahren vor den Verwaltungsbehörden des Staates, der
 Gemeinden und anderer öffentlich-rechtlicher
 Körperschaften, insbesondere der Zweckverbände, der
 Gemeindeverbände und der Konfessionsteile, sowie der
 öffentlich-rechtlichen Anstalten;
+
 In Art. 32 lit. a, Art. 40, 41 lit. f Ziff 4, Art. 43 Abs. 1, Art. 45
 Abs. 2 sowie Art. 89 Abs. 1 und 2 werden die Worte «der
 Gemeinde, der öffentlich-rechtlichen Korporation oder der»
@@ -2369,11 +2384,11 @@ oder des Entscheides berufen. Ausgenommen sind
 Angelegenheiten, in denen eine Körperschaft oder eine Anstalt
 Staatsbeiträge erhält.
 Art. 59 Abs. 1 lit. c Ziff. 1 und 2bis (neu).
-1 Sofern gegen den letztinstanzlichen kantonalen Entscheid kein
+1
+Sofern gegen den letztinstanzlichen kantonalen Entscheid kein
 anderes Bundesrechtsmittel als die staatsrechtliche Beschwerde
 an das Bundesgericht offensteht, kann beim Verwaltungsgericht
 Beschwerde erhoben werden gegen:
-
 c)Verfügungen und Entscheide des Regierungsrates in
 folgenden Angelegenheiten:
 1.Ausübung von Volksrechten und Amtszwang; ausgenommen
@@ -2382,47 +2397,49 @@ sind Entscheide über Minderheitsbeschwerden gemäss Art.
 2bis.Staatsaufsicht über öffentlich-rechtliche Körperschaften
 und selbständige öffentlich-rechtliche Anstalten, wenn
 Verletzung der Autonomie geltend gemacht wird;
-
 In Art. 72 lit. a werden die Worte «Gemeinden und öffentlichrechtlichen Korporationen» durch die Worte «öffentlichrechtlichen Körperschaften» ersetzt.
 Aufhebung bisherigen Rechts
 Art. 258.
-1 Es werden aufgehoben:
+1
+Es werden aufgehoben:
 a) der Grossratsbeschluss über eine Übergangsordnung für die
 Gemeindeorganisation (Urnenabstimmung anstelle der
-Bürgerversammlung) vom 9. Januar 1973166,
-167
+Bürgerversammlung) vom 9. Januar 1973170,
+171
 b)
 Übergangsbestimmungen
 a) Gemeindeordnungen, Reglemente, Statuten
 Art. 259.
-1 Die Gemeindeordnung und die in diesem Gesetz vorgeschriebenen
+1
+Die Gemeindeordnung und die in diesem Gesetz vorgeschriebenen
 Reglemente sind bis zum Ende der Amtsdauer 1981/84 zu erlassen oder dem
 neuen Recht anzupassen. Der Regierungsrat kann diese Frist auf begründetes
 Gesuch hin verlängern.
-2 Die gleiche Frist gilt für die Anpassung der Statuten und Reglemente der
+2
+Die gleiche Frist gilt für die Anpassung der Statuten und Reglemente der
 privatrechtlichen Korporationen des kantonalen Rechts.
 b) Schulkorporationen
 Art. 260.
 1
 Die bei Erlass dieses Gesetzes bestehenden öffentlich-rechtlichen
 Schulkorporationen werden in Schulgemeinden umgewandelt.
-Art. 260bis. 168
+Art. 260bis. 172
 Vorschriften und Vereinbarungen des Regierungsrates
 Art. 261.
 1
 Der Regierungsrat erlässt durch Verordnung die in diesem Gesetz
 vorgesehenen Vorschriften.
-2
-Er kann im Rahmen seiner Befugnisse Vereinbarungen mit anderen
+2 Er kann im Rahmen seiner Befugnisse Vereinbarungen mit anderen
 Kantonen und Nachbarstaaten abschliessen. Im öffentlichen Interesse kann er
 fremdes Recht als anwendbar erklären.
+
 Vollzugsbeginn
 Art. 262.
 1
 Der Regierungsrat bestimmt den Vollzugsbeginn dieses Gesetzes.
 
-Schlussbestimmungen des Nachtragsgesetzes vom 1. Juni 2000169
-II.170
+Schlussbestimmungen des Nachtragsgesetzes vom 1. Juni 2000173
+II.174
 III.
 1. Dieses Nachtragsgesetz wird ab 1. Januar 2001 angewendet.
 2. Die Erneuerungswahl der Gemeindebehörden für die Amtsdauer
@@ -2432,12 +2449,11 @@ durchgeführt.
 Recht abgeschlossen. Der Voranschlag für das Jahr 2001 wird nach den
 Vorschriften dieses Nachtragsgesetzes aufgestellt.
 
-Anhang171
+Anhang175
 
 1 nGS 15-59; nGS 28-25. Vom Grossen Rat erlassen am 26. Juni 1979; nach
 unbenützter Referendumsfrist rechtsgültig geworden am 23. August 1979; in
 Vollzug ab 1. Januar 1983 (Art. 169 bis 171)/1. Januar 1981 (übrige
-
 Bestimmungen). Geändert durch Art. 111 StrG vom 12. Juni 1988, nGS 23-81
 (sGS 732.1); Abschnitt II Ziff. 2 des II. NG zum UAG vom 9. November
 1989, nGS 24-53 (sGS 125.3); Art. 96 StVG vom 16. Juni 1994, nGS 29-68
@@ -2460,7 +2476,7 @@ Gemeinden Rapperswil und Jona vom 24. Januar 2006, nGS 41-24 (sGS
 2006, nGS 42-30 (sGS 962.1); Abschnitt II Ziff. 3 des V. Nachtrags zur VRP
 vom 23. Januar 2007, nGS 42-55 (sGS 951.1); Art. 62 des
 Gemeindevereinigungsgesetzes vom 20. Februar 2007, nGS 42-60 (sGS
-151.3).
+151.3); Art. 55 des FAG vom 23. September 2007, nGS 43-38 (sGS 813.1).
 2 ABl 1976, 1227.
 3 sGS 17.
 4 Departement für Inneres und Militär, soweit nicht Angelegenheiten
@@ -2484,6 +2500,7 @@ sGS 141.3.
 17 Aufgehoben durch Gemeindevereinigungsgesetz, sGS 151.3.
 18 Geändert durch Gemeindevereinigungsgesetz, sGS 151.3.
 19 In der Regel Departement für Inneres und Militär; Art. 22 lit. c GeschR,
+
 sGS 141.3.
 20 Fassung gemäss NG.
 21 Fassung gemäss NG.
@@ -2510,7 +2527,6 @@ Erziehungsdepartement; Art. 22 lit. c und Art. 23 lit. c GeschR, sGS 141.3.
 40 Departement für Inneres und Militär; Art. 22 lit. c GeschR, sGS 141.3.
 41 Fassung gemäss NG.
 42 Fassung gemäss NG.
-
 43 sGS 951.1.
 44 Fassung gemäss NG.
 45 Aufgehoben durch NG.
@@ -2557,6 +2573,7 @@ Erziehungsdepartement; Art. 22 lit. c und Art. 23 lit. c GeschR, sGS 141.3.
 84 Fassung gemäss NG.
 85 Fassung gemäss NG.
 86 Departement für Inneres und Militär, für Schulgemeinden
+
 Erziehungsdepartement; Art. 22 lit. c und Art. 23 lit. c GeschR, sGS 141.3.
 87 Art. 5 Abs. 1 lit. i DG, sGS 161.3.
 88 Art. 107 KV, sGS 111.1.
@@ -2575,87 +2592,90 @@ vom 21. Dezember 1937, SR 311.0; VG, sGS 161.1.
 100 Fassung gemäss NG.
 101 Fassung gemäss NG.
 102 Fassung gemäss NG.
-103 Fassung gemäss NG.
-104 Fassung gemäss NG.
-105 Fassung gemäss NG.
-106 Departement für Inneres und Militär, für Schulgemeinden
-Erziehungsdepartement; Art. 22 lit. c und Art. 23 lit. c GeschR, sGS 141.3.
+103 Eingefügt durch FAG.
+104 Eingefügt durch FAG.
+105 Eingefügt durch FAG.
+106 sGS 951.1..
 107 Fassung gemäss NG.
-108 Aufgehoben durch NG.
+108 Fassung gemäss NG.
 109 Fassung gemäss NG.
-
-110 Aufgehoben durch NG.
-111 Aufgehoben durch NG.
-112 Eingefügt durch NG.
-113 Eingefügt durch NG.
-114 Fassung gemäss NG.
+110 Departement für Inneres und Militär, für Schulgemeinden
+Erziehungsdepartement; Art. 22 lit. c und Art. 23 lit. c GeschR, sGS 141.3.
+111 Fassung gemäss NG.
+112 Aufgehoben durch NG.
+113 Fassung gemäss NG.
+114 Aufgehoben durch NG.
 115 Aufgehoben durch NG.
-116 In der Regel Departement für Inneres und Militär; Art. 22 lit. c GeschR,
-sGS 141.3.
-117 In der Regel Departement für Inneres und Militär; Art. 22 lit. c GeschR,
-sGS 141.3.
-118 In der Regel Departement für Inneres und Militär; Art. 22 lit. c GeschR,
-sGS 141.3.
-119 Fassung gemäss NG.
+116 Eingefügt durch NG.
+117 Eingefügt durch NG.
+118 Fassung gemäss NG.
+119 Aufgehoben durch NG.
 120 In der Regel Departement für Inneres und Militär; Art. 22 lit. c GeschR,
 sGS 141.3.
-121 Eingefügt durch NG.
-122 Eingefügt durch NG.
+121 In der Regel Departement für Inneres und Militär; Art. 22 lit. c GeschR,
+sGS 141.3.
+122 In der Regel Departement für Inneres und Militär; Art. 22 lit. c GeschR,
+sGS 141.3.
 123 Fassung gemäss NG.
-124 Eingefügt durch StrG.
-125 Eingefügt durch StrG; aufgehoben durch GGU.
-126 Eingefügt durch Gemeindevereinigungsgesetz, sGS 151.3.
-127 Aufgehoben durch NG.
-128 Aufgehoben durch NG.
-129 Aufgehoben durch NG.
-130 Aufgehoben durch NG.
+124 In der Regel Departement für Inneres und Militär; Art. 22 lit. c GeschR,
+sGS 141.3.
+125 Eingefügt durch NG.
+126 Eingefügt durch NG.
+127 Fassung gemäss NG.
+128 Eingefügt durch StrG.
+129 Eingefügt durch StrG; aufgehoben durch GGU.
+130 Eingefügt durch Gemeindevereinigungsgesetz, sGS 151.3.
 131 Aufgehoben durch NG.
-132 Fassung gemäss NG.
-133 Fassung gemäss NG.
-134 In der Regel Departement für Inneres und Militär; Art 22 lit. c GeschR,
-sGS 141.3.
-135 sGS 731.
+132 Aufgehoben durch NG.
+133 Aufgehoben durch NG.
+134 Aufgehoben durch NG.
+135 Aufgehoben durch NG.
 136 Fassung gemäss NG.
-137 Departement für Inneres und Militär; Art. 22 lit. c GeschR, sGS 141.3.
-138 Fassung gemäss NG.
-139 In der Regel Departement für Inneres und Militär; Art. 22 lit. c GeschR,
+137 Fassung gemäss NG.
+138 In der Regel Departement für Inneres und Militär; Art 22 lit. c GeschR,
 sGS 141.3.
-140 Art. 28 VRP, sGS 951.1.
-141 Eingefügt durch StVG.
-142 Aufgehoben durch StVG.
-143 Abs. 2 aufgehoben durch StVG.
-144 Geändert durch V. Nachtrag zur VRP.
-145 Fassung gemäss NG.
-146 sGS 951.1.
-147 Geändert durch V. Nachtrag zur VRP.
+139 sGS 731.
+140 Fassung gemäss NG.
+141 Departement für Inneres und Militär; Art. 22 lit. c GeschR, sGS 141.3.
+142 Fassung gemäss NG.
+143 In der Regel Departement für Inneres und Militär; Art. 22 lit. c GeschR,
+sGS 141.3.
+144 Art. 28 VRP, sGS 951.1.
+145 Eingefügt durch StVG.
+146 Aufgehoben durch StVG.
+147 Abs. 2 aufgehoben durch StVG.
 148 Geändert durch V. Nachtrag zur VRP.
-149 sGS 951.1.
-150 sGS 951.1.
-151 sGS 125.3.
-152 Überholt durch Abschnitt I des II. NG zum UAG vom 9. November
-1989, nGS 24-53 (sGS 125.3).
-153 Überholt durch Absschnitt III des IV. NG zum RIG vom 11. April
-1996, nGS 32-3, (sGS 125.1).
-154 Überholt durch Art. 106 lit. a StVG vom 16. Juni 1994, nGS 29-68 (sGS
-140.1).
-155 sGS 161.1.
-156 sGS 171.1.
-157 sGS 171.3.
-158 sGS 171.1.
-159 nGS 9, 859.
-160 Überholt durch Art. 139 lit. a VSG, sGS 213.1.
-161 Überholt durch Art. 55 lit. b SHG vom 27. September 1998, nGS, nGS
-33-104 (sGS 381.1).
-162 sGS 731.1.
-163 Überholt durch Abschnitt I des NG zum BauG vom 6. Januar 1983, nGS
-18-56 (sGS 731.1).
-164 sGS 911.1.
-165 sGS 951.1.
-166 nGS 9, 1 (sGS 151.11).
-167 Überholt durch Art. 19 UeStG, sGS 921.1.
-168 Eingefügt durch StrG; aufgehoben durch GGU.
-169 nGS 35-49.
-170 Abschnitt II der Schlussbestimmungen des NG vom 1. Juni 2000 (nGS
+149 Fassung gemäss NG.
 
+150 sGS 951.1.
+151 Geändert durch V. Nachtrag zur VRP.
+152 Geändert durch V. Nachtrag zur VRP.
+153 sGS 951.1.
+154 sGS 951.1.
+155 sGS 125.3.
+156 Überholt durch Abschnitt I des II. NG zum UAG vom 9. November
+1989, nGS 24-53 (sGS 125.3).
+157 Überholt durch Absschnitt III des IV. NG zum RIG vom 11. April
+1996, nGS 32-3, (sGS 125.1).
+158 Überholt durch Art. 106 lit. a StVG vom 16. Juni 1994, nGS 29-68 (sGS
+140.1).
+159 sGS 161.1.
+160 sGS 171.1.
+161 sGS 171.3.
+162 sGS 171.1.
+163 nGS 9, 859.
+164 Überholt durch Art. 139 lit. a VSG, sGS 213.1.
+165 Überholt durch Art. 55 lit. b SHG vom 27. September 1998, nGS, nGS
+33-104 (sGS 381.1).
+166 sGS 731.1.
+167 Überholt durch Abschnitt I des NG zum BauG vom 6. Januar 1983, nGS
+18-56 (sGS 731.1).
+168 sGS 911.1.
+169 sGS 951.1.
+170 nGS 9, 1 (sGS 151.11).
+171 Überholt durch Art. 19 UeStG, sGS 921.1.
+172 Eingefügt durch StrG; aufgehoben durch GGU.
+173 nGS 35-49.
+174 Abschnitt II der Schlussbestimmungen des NG vom 1. Juni 2000 (nGS
 35-49) ändert 16 Gesetze.
-171 Aufgehoben durch Gemeindevereinigungsgesetz.
+175 Aufgehoben durch Gemeindevereinigungsgesetz.
