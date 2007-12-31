@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "178.101"
 title: "Reglement betreffend das Notariatsgesetz"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/95850/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/95853/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18940"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Règlement
 concernant la loi sur le notariat
 du 7 septembre 2005
-
+______________________________________________________________
 Le Conseil d'Etat du canton du Valais
 vu les articles 57 alinéa 1 de la Constitution cantonale et 88 de la loi sur l'organisation des Conseils et les rapports entre les pouvoirs;
 vu les articles 7 alinéa 4, 12 alinéa 7, 13 alinéas 4 et 5, 15 alinéa 2, 16 alinéas
@@ -46,10 +46,8 @@ proportion.
 Le département est compétent pour autoriser le stage facultatif auprès d'un
 service de l'administration cantonale.
 Art. 2
-1
-
 Formation durant le stage - a) en général
-
+1
 Les maîtres de stage du service public et les notaires maîtres de stage se
 concertent entre eux afin de coordonner au mieux l'engagement et la formation des stagiaires.
 2
@@ -245,15 +243,13 @@ portant sur l'appréciation de ses épreuves.
 3
 Le candidat qui échoue à l'examen oral est dispensé de refaire l'écrit, pour
 autant qu'il ait obtenu la moyenne dans chacune des branches de l'écrit.
-Art. 20
+Art. 201
 Recours
 1
 Les décisions du département et de la commission peuvent faire l'objet d'un
 recours auprès du Conseil d'Etat.
 2
-L'autorité de recours:
-a) restreint son contrôle à la question de l'arbitraire en ce qui concerne l'appréciation des travaux d'examen;
-b) use d'un plein pouvoir de cognition lorsque le recours porte sur l'application ou l'interprétation de prescriptions légales ou réglementaires, ou encore si le recourant se plaint d'un vice de procédure.
+Abrogé
 3
 Sous réserve de prescriptions particulières de la loi ou du présent règlement,
 la procédure est régie par la loi sur la procédure et la juridiction administratives.
@@ -275,17 +271,17 @@ Composition et délibérations
 1
 La Chambre de surveillance désigne son président. Elle ne peut siéger que si
 trois membres au moins sont présents.
-
-178.101
--62
-
+2
 Si la Chambre de surveillance ne peut siéger valablement par suite d'empêchement ou de récusation de ses membres, l'Association des notaires valaisans
 nomme un ou plusieurs membre(s) extraordinaire(s).
 3
 Le président de la Chambre mène l'instruction. Dans les cas d'urgence, il
 peut prendre seul une décision qui sera confirmée ou révoquée à la prochaine
 séance plénière.
-4
+
+178.101
+-64
+
 Si les circonstances le permettent ou l'exigent, une décision peut être prise
 par voie de circulation sauf si un des membres exige la délibération.
 5
@@ -327,16 +323,16 @@ de deux millions de francs, garantissant la réparation des dommages susceptible
 2
 Le contrat doit en outre stipuler que l'assureur annoncera au Département la
 suspension ou la cessation de l'assurance au plus tard à l'expiration du délai de
-sommation selon l'article 20 de la loi fédérale sur le contrat d'assurance. Lors-
-
-178.101
--7que l'assureur prend lui-même l'initiative de la suspension ou de la cessation
+sommation selon l'article 20 de la loi fédérale sur le contrat d'assurance. Lorsque l'assureur prend lui-même l'initiative de la suspension ou de la cessation
 du contrat, il doit attirer l'attention du preneur d'assurance sur les conséquences de l'avis qu'il s'apprête à envoyer au Département.
 Art. 27
 Sûretés
 1
 Pour la réparation du préjudice non couvert par l'assurance responsabilité
-civile minimale, les sûretés, à concurrence de 200'000 francs au plus par sinistre, sont fournies par l'Association au nom de ses membres sous la forme
+civile minimale, les sûretés, à concurrence de 200'000 francs au plus par sinis-
+
+178.101
+-7tre, sont fournies par l'Association au nom de ses membres sous la forme
 d'une assurance cautionnement ou d'un cautionnement au sens des articles 492
 et suivants du code des obligations. A cet effet, l'Association perçoit auprès de
 chacun de ses membres une cotisation annuelle conforme aux principes de la
@@ -379,12 +375,12 @@ clients ou de tiers.
 2
 La comptabilité est conservée et tenue à jour à l'étude. Elle peut être tenue
 par système informatique.
-
-178.101
--83
-
+3
 Le notaire conservera, classés de manière appropriée et séparément, les pièces justificatives des comptes, les reçus concernant les papiers-valeurs, ainsi
 que les quittances ou récépissés séparés pour les montants en espèces versés.
+
+178.101
+-8-
 
 Chapitre 5: Surveillance administrative
 Art. 30
@@ -431,13 +427,14 @@ Art. 35
 Droit de préemption
 Il est du devoir du notaire d'aviser les ayants droit du cas de préemption légal
 ou conventionnel annoté, d'en recevoir avis d'exercice ou de renonciation.
-
-178.101
--9Art. 36
+Art. 36
 Déclaration sous serment
 La déclaration sous serment, prévue à l'article 91 de la loi sur le notariat, est
 rendue en la forme suivante:
-Le notaire dit au déclarant: «Vous jurez (ou vous promettez) que la déclaration que vous avez signée est entièrement conforme à la vérité, et vous reconnaissez avoir été rendu attentif aux conséquences civiles et pénales d'une déclaration fausse dans un titre».
+Le notaire dit au déclarant: «Vous jurez (ou vous promettez) que la déclara-
+
+178.101
+-9tion que vous avez signée est entièrement conforme à la vérité, et vous reconnaissez avoir été rendu attentif aux conséquences civiles et pénales d'une déclaration fausse dans un titre».
 Sur quoi, le déclarant répond en levant la main droite: «Je le jure» ou «je le
 promets».
 Art. 37
@@ -479,19 +476,16 @@ conformément aux normes reconnues. Les procédés techniques utilisés doivent 
 Le contenu des répertoires électroniques doit également être conservé sur un
 support papier séparé.
 
-178.101
-- 10 -
-
 Chapitre 8: Conservation des actes
 Art. 42
-
 Modes de conservation des actes
-
 1
-
 Sous réserve de l'alinéa 2, les minutes et les copies des actes délivrés en brevet ne doivent pas être reliés mais classés chronologiquement dans des boîtes
 d'archives.
-2
+
+178.101
+- 10 2
+
 Les testaments et les pactes successoraux font l'objet d'un classement
 chronologique à part dans une boîte d'archives.
 3
@@ -535,9 +529,7 @@ en dépôt vivent encore.
 Dès qu'il a connaissance du décès du testateur ou d'une des parties à l'acte, le
 notaire en informe l'autorité compétente conformément aux exigences posées
 par le droit fédéral.
-
-178.101
-- 11 Art. 45
+Art. 45
 Centrale valaisanne des testaments - a) généralités
 1
 Le service dont relève l'état civil communique immédiatement à la centrale
@@ -548,7 +540,9 @@ La centrale valaisanne des testaments avise le notaire et le juge de commune
 concernés de l'existence d'une dis position pour cause de mort.
 3
 Toute inscription ou avis émanant de la centrale valaisanne des testaments
-donne lieu à la perception d'un émolument de 20 francs.
+
+178.101
+- 11 donne lieu à la perception d'un émolument de 20 francs.
 4
 Le service cantonal du registre foncier est responsable de la centrale valaisanne des testaments. Il peut émettre des directives en la matière.
 Art. 46
@@ -558,11 +552,8 @@ a) les nom, prénom, filiation, date de naissance, origine et domicile du testat
 b) la date de l'instrumentation ou du dépôt, ainsi que le numéro du répertoire;
 c) le nom du notaire et sa résidence.
 Art. 47
-
 c) répertoire informatique
-
 1
-
 Le préposé à cette centrale tient un répertoire informatique des testateurs et
 classe les avis par ordre chronologique.
 2
@@ -590,9 +581,7 @@ vigueur du présent règlement demeurent soumises à l'ancien droit.
 Dans l'année à compter de l'entrée en vigueur du présent règlement, toutes
 les autorisations d'ouvrir une étude secondaire délivrées sous l'ancien droit
 deviennent caduques, sauf décision contraire du département, rendue sur requête de l'intéressé.
-
-178.101
-- 12 Art. 50
+Art. 50
 Abrogation et modification
 1
 Sont abrogées toutes les dispositions contraires au présent règlement, en
@@ -604,7 +593,9 @@ Art. 10 al. 3
 3
 Elles ne sont admises que moyennant vérification que les conditions sont
 remplies sur le vu des attestations de stages de l'article 6 et versement d'un
-émolument de 1'200 francs pour l'organisation des épreuves écrites et orales;
+
+178.101
+- 12 émolument de 1'200 francs pour l'organisation des épreuves écrites et orales;
 en cas d'échec à l'examen écrit, la moitié de l'émolument d'inscription est
 restituée au candidat.
 Art. 12
@@ -636,3 +627,19 @@ Ainsi adopté en Conseil d'Etat à Sion, le 7 septembre 2005.
 Le président du Conseil d'Etat: Claude Roch
 Le chancelier d'Etat: Henri v. Roten
 Approuvé par le Département fédéral de justice et police le 28 octobre 2005.
+Intitulé et modifications
+R concernant la loi sur le notariat du 7 septembre 2005
+1
+modification du 10 décembre 2007: n.t: art. 20
+a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
+
+Publication
+
+Entrée en
+vigueur
+
+RO/VS 2005, 240
+BO No 50/2007
+
+1.1.2006
+1.1.2008
