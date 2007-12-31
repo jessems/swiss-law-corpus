@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "811.1"
 title: "Einführungsgesetz zum Bundesgesetz über den Umweltschutz"
 lang: "de"
-version: "2006-01-07"
-source: "https://www.lexfind.ch/tolv/110304/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/110309/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20628"
 format: "pdf"
 ---
@@ -40,17 +40,21 @@ Luftreinhalte-Verordnung vom 16. Dez. 1985 (SR 814.318.142.1; LRV); Verordnung �
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 811.1
 §2
 Generelle Zuständigkeit
 1
-Die Baudirektion vollzieht die eidgenössische und kantonale Umweltschutzgesetzgebung, soweit die Zuständigkeit in diesem Gesetz nicht anders
-geregelt oder vom Regierungsrat nicht einer anderen kantonalen Behörde zugewiesen ist.
+Die Baudirektion vollzieht die eidgenössische und kantonale Umweltschutzgesetzgebung, soweit die Zuständigkeit in diesem Gesetz nicht anders geregelt
+oder vom Regierungsrat nicht einer anderen kantonalen Behörde zugewiesen ist.
 2
 Das Amt für Umweltschutz ist die kantonale Fachstelle im Sinne von
 Art. 42 Umweltschutzgesetz1).
+§ 2bis 2)
+Regierungsrat
+Der Regierungsrat ist zuständig für den Abschluss von Programmvereinbarungen im Sinne des Bundesgesetzes über den Umweltschutz vom
+7. Oktober 19831).
 §3
 Einführung neuen Rechts
 Der Regierungsrat wird ermächtigt, für neues eidgenössisches Umweltrecht vorläufige Einführungsvorschriften betreffend Zuständigkeit der kommunalen und kantonalen Behörden zu erlassen.
@@ -60,18 +64,19 @@ Der Regierungsrat regelt das Verfahren auf dem Verordnungsweg.
 §5
 Information
 1
-Im kantonalen Zuständigkeitsbereich informiert das Amt für Umweltschutz, im kommunalen informieren die Gemeinden die Öffentlichkeit sachgerecht2).
+Im kantonalen Zuständigkeitsbereich informiert das Amt für Umweltschutz, im kommunalen informieren die Gemeinden die Öffentlichkeit sachgerecht3).
 2
 Alle Umweltdaten, namentlich der Risikokataster, Lärmbelastungskataster sowie der Kataster der möglichen durch Abfälle belasteten Standorte
 (Kataster der Altlastenverdachtsflächen) sind öffentlich, sofern nicht überwiegende Interessen entgegenstehen.
 §6
 Förderungsmassnahmen und Unterstützungsbeiträge
 Projekte zur Förderung des Umweltschutzes, Forschungsarbeiten und
-dergleichen können im Rahmen des Budgets unterstützt werden3).
-
-SR 814.01; USG
-Art. 6 USG
+dergleichen können im Rahmen des Budgets unterstützt werden4).
+SR 814.01
+Fassung gemäss Änderung vom 5. Juli 2007 (GS 29, 334); in Kraft am 1. Jan. 2008.
 3)
+Art. 6 USG
+4)
 Art. 49 USG
 1)
 2)
@@ -93,8 +98,7 @@ des Pflichtenhefts zum Umweltverträglichkeitsbericht;
 b) gibt seine Stellungnahme zum Pflichtenheft in der Regel innert 30 Tagen
 nach dessen Eingang ab3);
 c) beurteilt den vollständigen Umweltverträglichkeitsbericht zuhanden der
-zuständigen Behörde in der Regel innert drei Monaten nach dessen Eingang4) und beantragt der Bewilligungsbehörde allfällige Auflagen und
-Bedingungen.
+zuständigen Behörde in der Regel innert drei Monaten nach dessen Eingang4) und beantragt der Bewilligungsbehörde allfällige Auflagen und Bedingungen.
 3
 Die Bewilligungsbehörde fällt ihren Entscheid unter Abwägung der Beurteilung des Amtes für Umweltschutz, allfälliger weiterer Behörden und
 Amtsstellen und der Gesuchsunterlagen, denen der Umweltverträglichkeitsbericht beigefügt ist.
@@ -125,46 +129,49 @@ Art. 10 USG; Verordnung über den Schutz vor Störfällen vom 27. Febr. 1991 (SR
 3)
 
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 811.1
 2
-Die Einsatzzentrale der Kantonspolizei ist Meldestelle für Störfälle gemäss Art. 12 Störfallverordnung.
+Die Einsatzleitzentrale der Polizei1) ist Meldestelle für Störfälle gemäss
+Art. 12 Störfallverordnung.
 
 4. Abschnitt
-Luftreinhaltung 1)
+Luftreinhaltung 2)
 §9
 Emissionsbegrenzung
 Die Gemeinden sind bei kleineren Feuerungsanlagen, bei Landwirtschaftsbetrieben und kleineren Industrie- und Gewerbebetrieben zuständig
 für Emissionsmessungen und -kontrollen an Anlagen. Zudem bestimmen die
 Gemeinden über Erleichterungen der Emissionsbegrenzung, der Ableitung
-von Emissionen und ordnen Sanierungen an. Sie treffen die notwendigen Entscheide2).
+von Emissionen und ordnen Sanierungen an. Sie treffen die notwendigen Entscheide3).
 § 10
 Emissionserklärung
-Wer eine Anlage wesentlich ändern oder errichten will, die Luftverunreinigung verursacht, muss der zuständigen Behörde3) eine Emissionserklärung
-unterbreiten, welche alle notwendigen Angaben zur Beurteilung der Emissionen enthält4).
+Wer eine Anlage wesentlich ändern oder errichten will, die Luftverunreinigung verursacht, muss der zuständigen Behörde4) eine Emissionserklärung
+unterbreiten, welche alle notwendigen Angaben zur Beurteilung der Emissionen enthält5).
 § 11
 Anforderungen an das Feuerungskontrollpersonal
-Wer die amtliche Feuerungskontrolle durchführt, muss im Besitz des eidgenössischen Fachausweises sein.5)
+Wer die amtliche Feuerungskontrolle durchführt, muss im Besitz des eidgenössischen Fachausweises sein.6)
 § 12
 Immissionen
 1
-Der Regierungsrat erlässt einen Massnahmenplan, falls übermässige Immissionen, verursacht durch mehrere Anlagen, zu erwarten sind oder auftreten6). Er stellt dem Bundesrat Antrag, falls Massnahmen in die Zuständigkeit
+Der Regierungsrat erlässt einen Massnahmenplan, falls übermässige Immissionen, verursacht durch mehrere Anlagen, zu erwarten sind oder auftreten7). Er stellt dem Bundesrat Antrag, falls Massnahmen in die Zuständigkeit
 des Bundes fallen.
 2
-Als neue Massnahmen zum Immissionsschutz gelten insbesondere:7)
+Als neue Massnahmen zum Immissionsschutz gelten insbesondere:8)
+Fassung gemäss § 28 Ziff. 12 PolOrgG vom 26. Nov. 2006 (GS 29, 33); in Kraft am 1. Jan. 2008.
 SR 814.318.142.1; LRV
-Art. 3, 6, 7 und 13 LRV
 3)
-§ 2, 9 EG USG
+Art. 3, 6, 7 und 13 LRV
 4)
-Art. 12 LRV
+§ 2, 9 EG USG
 5)
+Art. 12 LRV
+6)
 Eidgenössische Berufsprüfung Feuerungskontrolle, anerkannt durch das BIGA und genehmigt vom eidg.
 Volkswirtschaftsdepartement.
-6)
-Art. 11 Abs. 3 USG; Art. 2 Abs. 5 und 31 LRV
 7)
+Art. 11 Abs. 3 USG; Art. 2 Abs. 5 und 31 LRV
+8)
 Fassung gemäss Änderung vom 27. Okt. 2005 (GS 28, 591); in Kraft am 7. Jan. 2006.
 1)
 2)
@@ -219,7 +226,7 @@ Art. 13 LSV
 5)
 
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 811.1
 6. Abschnitt
@@ -304,7 +311,7 @@ Art. 41a USG
 2)
 
 7
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 811.1
 2. Kapitel: Durch Abfälle belastete Standorte
@@ -382,7 +389,7 @@ verantwortlich.
 Art. 28 Abs. 2 TVA
 
 9
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 811.1
 § 26
@@ -466,7 +473,7 @@ b) der Störfallnachsorge ab Deponieabschluss.
 Art. 28 Abs. 2 TVA
 
 11
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 811.1
 2
@@ -547,7 +554,7 @@ SR 814.12; VSBo
 Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 
 13
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 811.1
 10. Abschnitt
@@ -622,8 +629,4 @@ Inkrafttreten am 1. Juli 1998 (GS 26, 61).
 2)
 
 15
-2. A. – 1. 1. 2007 – 0
-
-811.1
-
-16
+2. A. – 1. 1. 2008 – 3
