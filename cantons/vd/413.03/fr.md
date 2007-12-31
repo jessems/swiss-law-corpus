@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "413.03"
 title: "LOI sur la Fondation pour la formation et le perfectionnement professionnels des métiers machines, électrotechnique et métallurgie"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/116692/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/116721/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21273"
 format: "pdf"
 ---
 
-Adopté le 24.11.2003, entrée en vigueur le 01.01.2004 - Etat au 01.04.2004 (en vigueur)
+Adopté le 24.11.2003, entrée en vigueur le 01.01.2004 - Etat au 01.01.2008 (en vigueur)
 
 LOI
 413.03
@@ -44,10 +44,10 @@ Buts de la Fondation
 1
 La Fondation fournit une aide financière aux entreprises pour leurs initiatives ne bénéficiant pas du soutien financier de
 l'Etat conformément aux articles 81 et suivants de la loi sur la formation professionnelle A. Elle a notamment pour buts de :
-a. valoriser et développer la formation et le perfectionnement professionnels de façon à assurer l'expansion de la place
-industrielle vaudoise;
-b. fournir un soutien financier aux centres interprofessionnels et interentreprises de formation professionnelle et de
-formation continue;
+a. valoriser et développer la formation et le perfectionnement professionnels de façon à assurer l'expansion de la
+place industrielle vaudoise;
+b. fournir un soutien financier aux centres interprofessionnels et interentreprises de formation professionnelle et
+de formation continue;
 c. promouvoir la formation continue;
 d. répartir la charge liée à la formation d'apprentis entre toutes les entreprises;
 e. promouvoir et soutenir la formation duale;
@@ -58,9 +58,9 @@ Art. 3
 Prestations de la Fondation
 1
 La Fondation peut notamment :
-a. prendre en charge tout ou partie des frais liés aux cours d'introduction et de formation longue pour les apprentis,
-dispensés dans un centre de formation vaudois, privé, interentreprises et interprofessionnel, gérés par une association
-patronale ou syndicale;
+a. prendre en charge tout ou partie des frais liés aux cours d'introduction et de formation longue pour les
+apprentis, dispensés dans un centre de formation vaudois, privé, interentreprises et interprofessionnel, gérés par
+une association patronale ou syndicale;
 b. participer aux frais liés aux actions de coordination entre les formations;
 c. participer aux frais de matériel pour les examens de fin d'apprentissage;
 d. participer aux frais de perfectionnement des experts aux examens;
@@ -192,25 +192,25 @@ b. statuer sur les demandes de soutien financier au sens de l'article 20;
 c. ratifier le budget de la Fondation;
 d. proposer au Conseil d'Etat le montant de la contribution versée conformément à l'article 7;
 e. s'assurer de l'affectation correcte des sommes allouées, en application de l'article 21;
-f. remettre, à la fin de chaque exercice, son rapport de gestion, les comptes avec pièces justificatives et le rapport de
-l'organe de révision au Service de la formation professionnelle;
+f. remettre, à la fin de chaque exercice, son rapport de gestion, les comptes avec pièces justificatives et le rapport
+de l'organe de révision au Service de la formation professionnelle;
 g. édicter des directives d'application sur les objets relevant de sa compétence exclusive;
 h. statuer sur les demandes d'exemption et de restitution conformément à l'article 10;
 i. décider, le cas échéant, du versement et du montant de l'allocation forfaitaire à l'engagement d'un apprenti;
-j. rendre les décisions de taxation d'office lorsqu'un employeur tenu de payer la contribution néglige, après sommation, de
-fournir les indications nécessaires à son calcul;
+j. rendre les décisions de taxation d'office lorsqu'un employeur tenu de payer la contribution néglige, après
+sommation, de fournir les indications nécessaires à son calcul;
 k. ouvrir action à l'encontre d'une entreprise ne respectant pas la présente loi ou son règlement d'exécution.
 b) administrateur
 Art. 17
 1
 L'administrateur est compétent pour :
 a. procéder à l'encaissement de la contribution;
-b. solliciter de la part des caisses d'allocations familiales et des caisses AVS les renseignements nécessaires à l'application
-de la loi;
+b. solliciter de la part des caisses d'allocations familiales et des caisses AVS les renseignements nécessaires à
+l'application de la loi;
 c. adresser les sommations aux employeurs qui ne remplissent pas les obligations prescrites;
 d. procéder au recouvrement des créances.
 Art. 18
-Voie de droit et force exécutoire
+Voie de droit et force exécutoire 1
 1
 Les décisions du Conseil de fondation rendues en application de l'article 16, lettres a, b, h, i et j peuvent faire l'objet d'un
 recours dans les 20 jours dès leur communication par écrit et motivé auprès du Département de la formation et de la
@@ -225,9 +225,9 @@ Les décisions du Conseil de fondation sont assimilées à un jugement exécutoi
 fédérale sur la poursuite pour dettes et faillite B.
 4
 
-Les décisions rendues en première instance par le Chef du département peuvent faire l'objet d'un recours auprès du
-Tribunal administratif, conformément aux dispositions de la loi sur la juridiction et la procédure administrative (LJPA)
-{C}.
+Les décisions rendues en première instance par le Chef du département peuvent faire l'objet d'un recours auprès de la Cour
+de droit administratif et public, conformément aux dispositions de la loi sur la juridiction et la procédure administrative
+(LJPA) C.
 
 Chapitre IV
 
@@ -284,68 +284,89 @@ Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publier
 lettre a de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 Entrée en vigueur : 01.01.2004.
 
-Historique des modifications (LMEM)
+Tableau des modifications ( LMEM )
 
 413.03
 
 en vigueur
-Etat au 01.04.2004
+Etat au 01.01.2008
 
-lien vers arborescence systématique
-actes liés
-
-Loi sur la Fondation pour la formation et le perfectionnement professionnels
-des métiers machines, électrotechnique et métallurgie (LMEM)
-lien vers acte en vigueur
-
+Loi sur la Fondation pour la formation et le perfectionnement
+professionnels des métiers machines, électrotechnique et
+métallurgie (LMEM)
 du 24.11.2003
 
 (RA/FAO 2003 756)
 
-(RA/FAO 2003 756)
-
-Entrée en vigueur le 01.01.2004
-
 EMPL :
-
-1er débat :
-
-2ème débat :
-
 18.11.2003 pm 4767
 
+1er débat :
 18.11.2003 pm 4808, 4809
 
+2ème débat :
 24.11.2003 pm 5005
 
 413.03-01
-lien vers version 1
 
+modif. en
+
+(RA/FAO 29.06.2007)
+
+ev le 01.01.2004
+
+(RA/FAO 2003 756)
+
+ev le 01.01.2008
+
+(RA/FAO 21.08.2007)
+
+bloc le 12.06.2007
 Art.
 18
 
 Alinéa(s)
 4
 
-modif. en bloc le 12.06.2007
+413.03-02
 
+En vigueur le
+
+modif. en
+
+Etat
 Modification
 
-(RA/FAO 29.06.2007)
-lien vers texte FAO
-
-lien vers article
-
-ev le 01.01.2008
-
-(RA/FAO 21.08.2007)
-lien vers texte FAO
+(RA/FAO 11.11.2008)
 
 historique article
 
-413.03
+ev le 01.01.2009
+
+bloc le 28.10.2008
+Actes liés
+Art.
+18
+18
+
+Alinéa(s)
+1-2
+3-4
+
+En vigueur le
+Inconnue
+Inconnue
+
+Etat
+Modification
+Abrogation
+
+historique article
+historique article
 
 Tableau des commentaires (LMEM)
+
+413.03
 
 en vigueur
 
@@ -355,60 +376,77 @@ Loi sur la Fondation pour la formation et le perfectionnement professionnels
 des métiers machines, électrotechnique et métallurgie (LMEM)
 du 24.11.2003
 Préambule
-Comm. A :
-Comm. B :
+Comm. A : Actuellement loi fédérale du 13.12.2002 sur la formation profesionnelle (RS 412.10)
+Comm. B : Loi du 19.09.1990 sur la formation professionnelle ( RSV 413.01)
 
 Art. 1
 
 lien vers article
 
-Comm. A :
+Comm. A : Règlement du 21.04.2004 d'application de la loi du 24.11.2003 sur la Fondation pour la
+formation et le perfectionnement professionnels des métiers machines, électrotechnique et
+métallurgie ( RSV 413.03.1)
 
 Art. 2
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 19.09.1990 sur la formation professionnelle ( RSV 413.01)
 
 Art. 6
 
 lien vers article
 
-Comm. A :
+Comm. A : Règlement du 21.04.2004 d'application de la loi du 24.11.2003 sur la Fondation pour la
+formation et le perfectionnement professionnels des métiers machines, électrotechnique et
+métallurgie ( RSV 413.03.1)
 
 Art. 9
 
 lien vers article
 
-Comm. A :
+Comm. A : Règlement du 21.04.2004 d'application de la loi du 24.11.2003 sur la Fondation pour la
+formation et le perfectionnement professionnels des métiers machines, électrotechnique et
+métallurgie ( RSV 413.03.1)
 
 Art. 10
 
 lien vers article
 
-Comm. A :
+Comm. A : Règlement du 21.04.2004 d'application de la loi du 24.11.2003 sur la Fondation pour la
+formation et le perfectionnement professionnels des métiers machines, électrotechnique et
+métallurgie ( RSV 413.03.1)
 
 Art. 11
 
 lien vers article
 
-Comm. A :
+Comm. A : Règlement du 21.04.2004 d'application de la loi du 24.11.2003 sur la Fondation pour la
+formation et le perfectionnement professionnels des métiers machines, électrotechnique et
+métallurgie ( RSV 413.03.1)
 
 Art. 18
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Règlement du 21.04.2004 d'application de la loi du 24.11.2003 sur la Fondation pour la
+formation et le perfectionnement professionnels des métiers machines, électrotechnique et
+métallurgie ( RSV 413.03.1)
+Comm. B : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+Comm. C : Loi du 18.12.1989 sur la juridiction et la procédure administratives ( RSV 172.36)
 
 Art. 21
 
 lien vers article
 
-Comm. A :
+Comm. A : Règlement du 21.04.2004 d'application de la loi du 24.11.2003 sur la Fondation pour la
+formation et le perfectionnement professionnels des métiers machines, électrotechnique et
+métallurgie ( RSV 413.03.1)
 
 Art. 22
 
 lien vers article
 
-Comm. A :
+Comm. A : Règlement du 21.04.2004 d'application de la loi du 24.11.2003 sur la Fondation pour la
+formation et le perfectionnement professionnels des métiers machines, électrotechnique et
+métallurgie ( RSV 413.03.1)
