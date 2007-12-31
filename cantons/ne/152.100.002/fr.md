@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.002"
 title: "Arrêté sur l'organisation de la réforme de l'Etat"
 lang: "fr"
-version: "2006-03-08"
-source: "https://www.lexfind.ch/tolv/62891/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/62893/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11949"
 format: "pdf"
 ---
@@ -16,6 +16,10 @@ mars
 
 Arrêté
 sur l'organisation de la réforme de l'Etat
+
+Etat au
+er
+1 janvier 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les finances, du 21 octobre 19801);
@@ -108,12 +112,12 @@ Elle appuie les départements dans la conduite de la politique de
 communication interne.
 Services centraux
 
-Art. 6 1Les services centraux sur lesquels s'appuie en particulier le Conseil
+Art. 68) 1Les services centraux sur lesquels s'appuie en particulier le Conseil
 d'Etat pour mener la réforme de l'Etat sont:
 a) le service financier;
 b) le service des ressources humaines;
 c) le service juridique;
-d) le service du traitement de l'information.
+d) le service informatique de l'Entité neuchâteloise.
 2
 
 Afin d'assurer la cohérence de l'ensemble des projets, tous les rapports
@@ -150,11 +154,15 @@ opérationnels à l'attention des départements et de leurs services. A cette
 fin, elle collabore étroitement avec la chancellerie et les services centraux;
 b) la coordination et la planification d'ensemble des projets menés par les
 départements;
-c) la circulation de l'information entre les départements et l'échange de leurs
-expériences;
+8)
+
 2
 
+Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
+
 152.100.002
+c) la circulation de l'information entre les départements et l'échange de leurs
+expériences;
 d) la coordination de la communication interne et externe.
 3
 
