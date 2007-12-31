@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
 title: "Legge federale del 18 dicembre 1987 sul diritto internazionale privato (LDIP)"
 short: "LDIP"
 lang: "it"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1776_1776_1776-20070701-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1776_1776_1776-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul diritto internazionale privato
 291
 
 (LDIP)
-del 18 dicembre 1987 (Stato 1° luglio 2007)
+del 18 dicembre 1987 (Stato 1° gennaio 2008)
 
 L’Assemblea federale della Confederazione Svizzera,
 data la competenza della Confederazione in materia di politica estera1,
@@ -301,7 +301,8 @@ anche se tale durata è limitata a priori;
 
 c.
 
-la stabile organizzazione nello Stato dove si trova il centro della sua attività economica.
+la stabile organizzazione nello Stato dove si trova il centro
+della sua attività economica.
 
 2 Nessuno può avere contemporaneamente il suo domicilio in più luo-
 
@@ -2877,9 +2878,9 @@ Nuovo testo giusta il n. 4 dell’all. alla LF del 3 ott. 2003 sulla fusione, in
 
 LF
 
-3 Prima di farsi iscrivere nel registro di commercio, la società di capitali deve provare, mediante un rapporto di un revisore particolarmente
-qualificato ai sensi dell’articolo 727b del Codice delle obbligazioni29,
-che il capitale sociale è coperto giusta il diritto svizzero.30
+3 Prima di farsi iscrivere nel registro di commercio, la società di capitali deve provare, mediante una relazione di un perito revisore abilitato
+ai sensi della legge del 16 dicembre 200529 sui revisori, che il capitale
+sociale è coperto secondo il diritto svizzero.30
 
 Art. 16331
 2. Trasferimento
@@ -2919,33 +2920,32 @@ b. Fusione con
 una società
 straniera
 
-1 Una società straniera può assumere una società svizzera (incorpo-
-
-razione mediante emigrazione) o unirsi a essa in una nuova società
-straniera (combinazione mediante emigrazione) se la società svizzera
-prova che:
-a.
-
 29
 30
+
 31
 32
 33
 34
 35
 
-con la fusione tutti i suoi passivi e attivi sono trasferiti alla
-società straniera; e
+1 Una società straniera può assumere una società svizzera (incorpo-
 
-RS 220
-Nuovo testo giusta il n. 4 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal
-1° lug. 2004 (RS 221.301).
+razione mediante emigrazione) o unirsi a essa in una nuova società
+straniera (combinazione mediante emigrazione) se la società svizzera
+prova che:
+
+RS 221.302
+Nuovo testo giusta il n. 4 dell’all. alla LF del 16 dic. 2005 (Diritto della società a garanzia
+limitata; adeguamento del diritto della società anonima, della società cooperativa, del
+registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008
+(RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 Nuovo testo giusta il n. 4 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal
 1° lug. 2004 (RS 221.301).
 RS 221.301
 RS 531
 Introdotto dal n. 4 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004
-(RS 221.301; RU 2005 2477).
+(RS 221.301).
 Introdotto dal n. 4 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004
 (RS 221.301).
 
@@ -2954,6 +2954,11 @@ Introdotto dal n. 4 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore
 291
 
 Diritto internazionale privato
+
+a.
+
+con la fusione tutti i suoi passivi e attivi sono trasferiti alla
+società straniera; e
 
 b.
 
@@ -3030,8 +3035,9 @@ commercio
 
 1 Una società iscritta nel registro di commercio svizzero può essere
 
-cancellata soltanto se il rapporto di un revisore particolarmente qualificato attesta che i creditori hanno ottenuto garanzie, sono stati soddisfatti conformemente all’articolo 46 della legge del 3 ottobre 200340
-sulla fusione o consentono alla cancellazione.
+cancellata soltanto se la relazione di un perito revisore abilitato attesta
+che i creditori hanno ottenuto garanzie, sono stati soddisfatti conformemente all’articolo 46 della legge del 3 ottobre 200340 sulla fusione
+o consentono alla cancellazione.41
 2 Se una società straniera assume una società svizzera, se si unisce a
 
 quest’ultima in una nuova società straniera o se una società svizzera
@@ -3040,13 +3046,11 @@ a.
 
 provare che la fusione o la scissione ha acquisito validità giuridica secondo il diritto applicabile alla società straniera; e
 
-b.
-
-che un revisore particolarmente qualificato attesti che la società straniera ha attribuito ai soci della società svizzera le quote
-sociali o i diritti societari cui hanno diritto oppure ha versato o
-garantito un conguaglio o un’indennità eventuali.
-
-Art. 164a41
+b.42 che un perito revisore abilitato attesti che la società straniera
+ha attribuito ai soci della società svizzera le quote sociali o i
+diritti societari cui hanno diritto oppure ha versato o garantito
+un conguaglio o un’indennità eventuali.
+Art. 164a43
 b. Luogo
 dell’esecuzione
 e foro
@@ -3056,7 +3060,7 @@ e foro
 quest’ultima in una nuova società straniera o se una società svizzera
 opera una scissione in società straniere, l’azione tendente al controllo
 delle quote sociali e dei diritti societari di cui all’articolo 105 della
-legge del 3 ottobre 200342 sulla fusione può essere promossa anche
+legge del 3 ottobre 200344 sulla fusione può essere promossa anche
 presso la sede svizzera del soggetto giuridico trasferente.
 2 Il luogo dell’esecuzione e il foro svizzeri sussistono dopo la cancel-
 
@@ -3065,11 +3069,23 @@ lazione fino a quando i creditori o i titolari di quote siano stati soddisfatti 
 39
 40
 41
+
 42
+
+43
+44
 
 Nuovo testo giusta il n. 4 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal
 1° lug. 2004 (RS 221.301).
 RS 221.301
+Nuovo testo giusta il n. 4 dell’all. alla LF del 16 dic. 2005 (Diritto della società a garanzia
+limitata; adeguamento del diritto della società anonima, della società cooperativa, del
+registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008
+(RU 2007 4791 4837; FF 2002 2841, 2004 3545).
+Nuovo testo giusta il n. 4 dell’all. alla LF del 16 dic. 2005 (Diritto della società a garanzia
+limitata; adeguamento del diritto della società anonima, della società cooperativa, del
+registro di commercio e delle ditte commerciali), in vigore dal 1° gen. 2008
+(RU 2007 4791 4837; FF 2002 2841, 2004 3545).
 Introdotto dal n. 4 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal 1° lug. 2004
 (RS 221.301).
 RS 221.301
@@ -3080,7 +3096,7 @@ RS 221.301
 
 Diritto internazionale privato
 
-Art. 164b43
+Art. 164b45
 c. Trasferimento,
 fusione,
 scissione
@@ -3095,7 +3111,7 @@ riconosciuta in Svizzera se tali operazioni sono valide secondo i rispettivi ord
 Art. 165
 
 VII. Decisioni
-straniere44
+straniere46
 
 1 Le decisioni straniere concernenti pretese inerenti al diritto societario
 
@@ -3139,11 +3155,11 @@ lo Stato in cui è stato pronunciato concede la reciprocità.
 2 Se il debitore ha una succursale in Svizzera, sono ammissibili, fino
 
 all’efficacia giuridica della graduatoria di cui all’articolo 172, i procedimenti previsti dall’articolo 50 capoverso 1 della legge federale
-dell’11 aprile 188945 sull’esecuzione e sul fallimento.
+dell’11 aprile 188947 sull’esecuzione e sul fallimento.
 
-43
-44
 45
+46
+47
 
 46
 
@@ -3177,7 +3193,7 @@ Art. 168
 2. Provvedimenti
 conservativi
 
-Proposta l’istanza di riconoscimento del decreto straniero di fallimento, il tribunale può, su richiesta dell’instante, ordinare i provvedimenti conservativi di cui agli articoli 162 a 165 e 170 della legge federale dell’11 aprile 188946 sull’esecuzione e sul fallimento.
+Proposta l’istanza di riconoscimento del decreto straniero di fallimento, il tribunale può, su richiesta dell’instante, ordinare i provvedimenti conservativi di cui agli articoli 162 a 165 e 170 della legge federale dell’11 aprile 188948 sull’esecuzione e sul fallimento.
 
 3. Pubblicazione
 
@@ -3189,7 +3205,7 @@ pubblicata.
 
 all’ufficio del registro fondiario e al registro di commercio del luogo di
 situazione dei beni, come anche, se è il caso, all’Istituto federale della
-proprietà intellettuale47. La stessa norma vale per la chiusura e la
+proprietà intellettuale49. La stessa norma vale per la chiusura e la
 sospensione della procedura fallimentare e per la revoca del fallimento.
 Art. 170
 III. Conseguenze
@@ -3206,8 +3222,8 @@ diritto svizzero.
 decisione di riconoscimento.
 3 Non vengono costituite né adunanze né delegazioni dei creditori.
 
-46
-47
+48
+49
 
 RS 281.1
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
@@ -3223,7 +3239,7 @@ Art. 171
 revocatoria
 
 L’azione revocatoria è regolata dagli articoli 285 a 292 della legge
-federale dell’11 aprile 188948 sull’esecuzione e sul fallimento. Può
+federale dell’11 aprile 188950 sull’esecuzione e sul fallimento. Può
 essere proposta anche dall’amministrazione straniera del fallimento o
 da un creditore del fallito legittimato a tal fine.
 Art. 172
@@ -3235,10 +3251,10 @@ Art. 172
 a.
 
 i crediti garantiti da pegno giusta l’articolo 219 della legge
-federale dell’11 aprile 188949 sull’esecuzione e sul fallimento;
+federale dell’11 aprile 188951 sull’esecuzione e sul fallimento;
 e
 
-b.50 i crediti non garantiti da pegno, ma privilegiati, di creditori
+b.52 i crediti non garantiti da pegno, ma privilegiati, di creditori
 domiciliati in Svizzera.
 2 L’azione
 
@@ -3266,9 +3282,9 @@ straniera è stata riconosciuta.
 bunale svizzero che ha riconosciuto il decreto straniero di fallimento.
 Il tribunale esamina in particolare se tale graduatoria tenga adeguatamente conto dei crediti di persone domiciliate in Svizzera. Questi creditori devono essere sentiti.
 
-48
-49
 50
+51
+52
 
 48
 
@@ -3289,8 +3305,8 @@ straniera
 1 Se la graduatoria straniera non viene riconosciuta, il saldo è ripartito
 
 fra i creditori della terza classe giusta l’articolo 219 capoverso 4 della
-legge federale dell’11 aprile 188951 sull’esecuzione e sul fallimento,
-domiciliati in Svizzera.52
+legge federale dell’11 aprile 188953 sull’esecuzione e sul fallimento,
+domiciliati in Svizzera.54
 2 La stessa norma vale se la graduatoria non è esibita per la delibazione
 
 entro il termine fissato dal giudice.
@@ -3330,8 +3346,8 @@ controllata da uno Stato non può, in quanto parte, invocare il proprio
 diritto per contestare la compromettibilità della causa oggetto del patto
 di arbitrato o la propria capacità di essere parte nel procedimento arbitrale.
 
-51
-52
+53
+54
 
 RS 281.1
 Nuovo testo giusta il n. 22 dall’all. della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
@@ -3474,7 +3490,7 @@ VII. Competenza 1 Il tribunale arbitrale decide da sé sulla propria competenza.
 1bis Il tribunale arbitrale decide sulla propria competenza anche quando
 un’azione concernente lo stesso oggetto è già pendente tra le stesse
 parti dinanzi a un tribunale statale o a un altro tribunale arbitrale, salvo
-che seri motivi richiedano una sospensione della procedura.53
+che seri motivi richiedano una sospensione della procedura.55
 2 L’eccezione d’incompetenza dev’essere proposta prima di qualsiasi
 
 atto difensivo nel merito.
@@ -3516,7 +3532,7 @@ definitivo.
 Impugnazione
 1. Principio
 
-53
+55
 
 52
 
@@ -3557,12 +3573,12 @@ e.
 3 Le decisioni pregiudiziali possono essere impugnate soltanto in virtù
 
 del capoverso 2 lettere a e b; il termine di ricorso decorre dalla notificazione della decisione.
-Art. 19154
+Art. 19156
 2. Autorità
 di ricorso
 
 L’unica autorità di ricorso è il Tribunale federale. La procedura è retta
-dall’articolo 77 della legge del 17 giugno 200555 sul Tribunale federale.
+dall’articolo 77 della legge del 17 giugno 200557 sul Tribunale federale.
 Art. 192
 
 X. Rinuncia
@@ -3575,7 +3591,7 @@ completamente l’impugnabilità delle decisioni arbitrali; possono anche
 escludere soltanto alcune delle impugnative previste nell’articolo 190
 capoverso 2.
 2 Se le parti hanno escluso completamente l’impugnabilità di una decisione e questa dev’essere eseguita in Svizzera, si applica per analogia
-la convenzione di Nuova York del 10 giugno 195856 concernente il
+la convenzione di Nuova York del 10 giugno 195858 concernente il
 riconoscimento e l’esecuzione delle sentenze arbitrali estere.
 
 Art. 193
@@ -3591,9 +3607,9 @@ il tribunale svizzero del luogo di sede del tribunale arbitrale.
 
 pronunciato secondo le disposizioni della presente legge; siffatta attestazione equivale a deposito giudiziale.
 
-54
-55
 56
+57
+58
 
 Nuovo testo giusta il n. 8 dell’all. alla L del 17 giu. 2005 sul Tribunale federale,
 in vigore dal 1° gen. 2007 (RS 173.110).
@@ -3611,7 +3627,7 @@ XII. Lodi
 stranieri
 
 Il riconoscimento e l’esecuzione di lodi stranieri sono regolati dalla
-convenzione di Nuova York del 10 giugno 195857 concernente il
+convenzione di Nuova York del 10 giugno 195859 concernente il
 riconoscimento e l’esecuzione delle sentenze arbitrali estere.
 
 Capitolo 13: Disposizioni finali
@@ -3650,7 +3666,7 @@ Art. 198
 2. Diritto
 applicabile
 
-57
+59
 
 54
 
@@ -3680,9 +3696,9 @@ Art. 200
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 198958
+Data dell’entrata in vigore: 1° gennaio 198960
 
-58
+60
 
 DCF del 27 ott. 1988 (RU 1988 1827)
 
@@ -3698,22 +3714,22 @@ Abrogazione e modifica di atti legislativi
 I. Abrogazioni
 Sono abrogati:
 
-59
-60
 61
 62
 63
 64
+65
+66
 
 56
 
 a.
 
-la legge federale del 25 giugno 189159 sui rapporti di diritto civile dei domiciliati e dei dimoranti;
+la legge federale del 25 giugno 189161 sui rapporti di diritto civile dei domiciliati e dei dimoranti;
 
 b.
 
-l’articolo 418b capoverso 2 del Codice delle obbligazioni60;
+l’articolo 418b capoverso 2 del Codice delle obbligazioni62;
 
 c.
 
@@ -3722,22 +3738,22 @@ del Codice delle obbligazioni;
 
 d.
 
-l’articolo 85 della legge federale del 19 dicembre 195861 sulla circolazione
+l’articolo 85 della legge federale del 19 dicembre 195863 sulla circolazione
 stradale;
 
 e.
 
-l’articolo 30 della legge federale 26 settembre 189062 sulla protezione delle
+l’articolo 30 della legge federale 26 settembre 189064 sulla protezione delle
 marche di fabbrica e di commercio, delle indicazioni di provenienza di merci
 e delle distinzioni industriali;
 
 f.
 
-l’articolo 14 capoverso 3 della legge federale del 30 marzo 190063 sui disegni e modelli industriali;
+l’articolo 14 capoverso 3 della legge federale del 30 marzo 190065 sui disegni e modelli industriali;
 
 g.
 
-l’articolo 41 capoverso 2 della legge federale del 20 marzo 197564 sulla protezione delle nuove piante.
+l’articolo 41 capoverso 2 della legge federale del 20 marzo 197566 sulla protezione delle nuove piante.
 
 [CS 2 723; RU 1972 2653 n. II 1, 1977 237 n. II 1, 1986 122 n. II 1]
 RS 220
@@ -3752,7 +3768,7 @@ RS 232.16
 LF
 
 II. Modifiche
-1. Legge federale del 16 dicembre 194365 sull’organizzazione giudiziaria
+1. Legge federale del 16 dicembre 194367 sull’organizzazione giudiziaria
 Art. 43 titolo marginale e cpv. 1
 ...
 Art. 43a
@@ -3771,7 +3787,7 @@ Art. 61 cpv. 1
 ...
 Art. 68 cpv. 1 e 1bis
 ...
-65
+67
 
 [CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b
 784, 1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42,
@@ -3794,16 +3810,16 @@ Diritto internazionale privato
 Art. 85 lett. c
 ...
 
-2. Legge federale del 25 giugno 195466 sui brevetti d’invenzione
+2. Legge federale del 25 giugno 195468 sui brevetti d’invenzione
 Art. 75 cpv. 1 lett. b
 ...
 
-3. Legge federale del 4 dicembre 194767 di procedura civile
+3. Legge federale del 4 dicembre 194769 di procedura civile
 Art. 2 cpv. 2
 ...
 
-66
-67
+68
+69
 
 58
 
