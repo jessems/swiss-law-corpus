@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "673.100"
 title: "Gesetz über die Gebäudeversicherung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/2615/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/2618/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/860"
 format: "pdf"
 ---
@@ -800,7 +800,7 @@ beurteilt. Anstelle der Oberschätzungsbehörde entscheidet die Schätzungskommi
 
 Datum der Veröffentlichung: 20. November 2006
 Ablauf der Referendumsfrist: 19. Februar 2007
-Inkrafttreten: 1. Januar 2007 2)
+Inkrafttreten: 1. Januar 2008 2)
 
 1) AGS Bd. 2 S. 509; Bd. 13 S. 251, 437; 1996 S. 327; 1998 S. 202; 2000 S. 246;
 
