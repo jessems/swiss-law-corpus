@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "123.21"
 title: "Einführungsverordnung zur eidgenössischen Ausweisverordnung"
 lang: "fr"
-version: "2002-10-01"
-source: "https://www.lexfind.ch/tolv/129334/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/129339/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23028"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ Le Conseil-exécutif du canton de Berne,
 vu l'article 4, alinéa 1 de la loi fédérale du 22 juin 2001 sur les documents d'identité des ressortissants
 suisses (loi sur les documents d'identité, LDI) [RS 143.1] et l'ordonnance fédérale du 20 septembre 2002
 sur les documents d'identité des ressortissants suisses (ordonnance sur les documents d'identité,OLDI)
-[RS 143.11] ,
+[RS 143.11],
 sur proposition de la Direction de la police et des affaires militaires,
 arrête:
 Art. 1
@@ -37,7 +37,7 @@ Les tarifs et les suppléments obligatoires pour prestations supplémentaires pr
 l'OLDI [RS 143.11] s'appliquent.
 Art. 3
 Répartition de l'émolument
-1 La répartition de la part cantonale de l'émolument, selon l'annexe 3 de l'OLDI [RS 143.11] , entre le
+1 La répartition de la part cantonale de l'émolument, selon l'annexe 3 de l'OLDI [RS 143.11], entre le
 
 canton et la commune, est réglée comme suit pour les documents d'identité ordinaires et les passeports
 provisoires:
@@ -79,7 +79,8 @@ passeport (adultes)
 
 e
 
-passeport et carte d'identité (enfants)
+passeport et carte
+d'identité (enfants)
 
 50%
 
@@ -87,7 +88,8 @@ passeport et carte d'identité (enfants)
 
 f
 
-passeport et carte d'identité (adultes)
+passeport et carte
+d'identité (adultes)
 
 50%
 
@@ -108,9 +110,8 @@ Art. 4
 Encaissement
 1 Au moment d'une demande de document d'identité ordinaire, l'autorité chargée de transmettre la
 
-demande perçoit l'émolument global plus les frais de port selon l'OLDI [RS 143.11] , annexe 2. Les frais de
+demande perçoit l'émolument global plus les frais de port selon l'OLDI [RS 143.11], annexe 2. Les frais de
 port correspondent au tarif postal pour un envoi en recommandé (lettre signature) et sont dus pour chaque
-
 document.
 2 Pour un passeport provisoire, l'autorité chargée de transmettre la demande ne perçoit que la part
 
@@ -125,11 +126,11 @@ documents établis. Ceux-ci sont énumérés en annexe à la facture.
 la commune peuvent convenir d'un versement par système de recouvrement direct.
 Art. 6
 Annonce de perte
-1 Toute personne qui perd un document d'identité doit annoncer cette perte à la Police cantonale bernoise
+1 Toute personne qui perd un document d’identité doit annoncer cette perte à la Police cantonale
 
-ou, pour les habitants et habitantes de la ville de Berne, à la Police de la ville de Berne.
-2 L'autorité de police compétente établit un avis de perte.
-3 L'autorité de police compétente inscrit chaque perte au registre RIPOL.
+bernoise. [Teneur du 17. 10. 2007]
+2 La Police cantonale [Teneur du 17. 10. 2007] établit un avis de perte.
+3 Elle [Teneur du 17. 10. 2007] inscrit chaque perte au registre RIPOL.
 
 Art. 7
 Modification d'un acte législatif
@@ -137,13 +138,17 @@ L'ordonnance du 22 février 1995 fixant les émoluments de l'administration cant
 émoluments, OEmo) [RSB 154.21] est modifiée comme suit:
 Art. 8
 Abrogation d'un acte législatif
-L'ordonnance du 19 février 1929 sur les passeports (RSB 123.21) est abrogée le 1 er janvier 2003.
+L'ordonnance du 19 février 1929 sur les passeports (RSB 123.21) est abrogée le 1er janvier 2003.
 Art. 9
 Entrée en vigueur
-La présente ordonnance entre en vigueur avec effet rétroactif au 1 er octobre 2002.
+La présente ordonnance entre en vigueur avec effet rétroactif au 1er octobre 2002.
 Berne, le 23 octobre 2002
 Au nom du Conseil-exécutif,
 la présidente: Zölch
 le chancelier: Nuspliger
 Appendice
-23. 10. 2002 O ROB 02–78; en vigueur dès le 1. 10. 2002
+23.10.2002 O
+ROB 02–78; en vigueur dès le 1. 10. 2002
+Modification
+17.10.2007 O
+ROB 07–107 (art. 17); O sur la police (OPol); en vigueur dès le 1. 1. 2008
