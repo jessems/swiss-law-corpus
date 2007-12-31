@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "721.0"
 title: "Baugesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/107888/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/107925/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20386"
 format: "pdf"
 ---
@@ -1146,18 +1146,18 @@ Art. 53
 1 Die Planung soll eine auf die erwünschte Entwicklung des Kantons ausgerichtete räumliche Ordnung
 
 herbeiführen. Sie soll die Zusammenarbeit bei der Erfüllung raumwirksamer Aufgaben gewährleisten.
-2 Die Gemeinden, die Planungsregionen [Fassung vom 25. 11. 2004] und der Kanton erarbeiten die zur
+2 Die Gemeinden, die Planungsregionen bzw. Regionalkonferenzen [Fassung vom 17. 6. 2007] und der
 
-Erfüllung ihrer raumwirksamen Aufgaben nötigen Planungen und stimmen sie aufeinander und mit den
-benachbarten Kantonen ab.
+Kanton erarbeiten die zur Erfüllung ihrer raumwirksamen Aufgaben nötigen Planungen und stimmen sie
+aufeinander und mit den benachbarten Kantonen ab.
 3 Sie berücksichtigen die Anliegen der Raumplanung in ihren übrigen Tätigkeiten.
 
 Art. 54
 2. Grundsätze
-1 Die Gemeinden, die Planungsregionen [Fassung vom 25. 11. 2004] und der Kanton sorgen dafür, dass
+1 Die Gemeinden, die Planungsregionen bzw. Regionalkonferenzen [Fassung vom 17. 6. 2007] und der
 
-der Boden haushälterisch genutzt wird. Sie achten auf die natürlichen Gegebenheiten und auf die
-Bedürfnisse von Bevölkerung und Wirtschaft.
+Kanton sorgen dafür, dass der Boden haushälterisch genutzt wird. Sie achten auf die natürlichen
+Gegebenheiten und auf die Bedürfnisse von Bevölkerung und Wirtschaft.
 2 Sie sollen dabei insbesondere
 
 a
@@ -1215,10 +1215,10 @@ Art. 55
 1 Die Ortsplanung befasst sich mit der räumlichen Ordnung des Gemeindegebiets. Sie ist Aufgabe der
 
 Gemeinden.
-2 Die Planungsregion [Fassung vom 25. 11. 2004] bearbeitet die Aufgaben der Raumplanung in einem
+2 Die Planungsregion bzw. Regionalkonferenz (Art. 97 ff.) [Fassung vom 17. 6. 2007] bearbeitet die
 
-grösseren, mehrere Gemeinden umfassenden, wirtschaftlich und geographisch zusammenhängenden
-Gebiet.
+Aufgaben der Raumplanung in einem grösseren, mehrere Gemeinden umfassenden, wirtschaftlich und
+geographisch zusammenhängenden Gebiet.
 3 Der Kanton befasst sich mit den überregionalen und kantonalen Aufgaben der Raumplanung. Er kann
 
 die Wahrung regionaler oder kommunaler Interessen übernehmen, die wegen fehlender oder
@@ -1240,13 +1240,15 @@ Bauvorhaben frühzeitig den Planungsorganen und den öffentlichen Diensten (PTT,
 öffentlichen Verkehrs, Versorgungs- und Entsorgungsbetriebe) Kenntnis zu geben.
 Art. 57
 5. Pläne
-1 Die Richtpläne der Gemeinden, der Planungsregionen und des Kantons, der Richtplan nach dem
+1 Die Richtpläne der Gemeinden, der Planungsregionen bzw. Regionalkonferenzen [Fassung vom 17. 6.
 
-Bundesgesetz vom 22. Juni 1979 über die Raumplanung (Raumplanungsgesetz, RPG) [SR 700] sowie die
-kantonalen Konzepte und Sachpläne sind behördenverbindlich. [Fassung vom 25. 11. 2004]
+2007] und des Kantons, der Richtplan nach dem Bundesgesetz vom 22. Juni 1979 über die Raumplanung
+(Raumplanungsgesetz, RPG) [SR 700] sowie die kantonalen Konzepte und Sachpläne sind
+behördenverbindlich. [Fassung vom 25. 11. 2004]
 2 Als Nutzungspläne gelten die baurechtliche Grundordnung und die Überbauungsordnungen der
 
-Gemeinden, der Planungsregionen und des Kantons. Sie sind für jedermann verbindlich.
+Gemeinden, der Planungsregionen bzw. Regionalkonferenzen [Fassung vom 17. 6. 2007] und des Kantons.
+Sie sind für jedermann verbindlich.
 1.2 Verfahren für Vorschriften und Pläne
 Art. 58
 1. Information und Mitwirkung der Bevölkerung
@@ -1280,20 +1282,22 @@ allgemeinem Interesse sind, auch im Rahmen des Einspracheverfahrens nach Artikel
 sind den für Beschluss und für Genehmigung zuständigen Behörden in Form des Versammlungsprotokolls
 oder eines zusammenfassenden Mitwirkungsberichtes zur Kenntnis zu bringen. Protokoll und Bericht sind
 öffentlich. [Entspricht dem bisherigen Absatz 3]
-5 Die Gemeinden und die Planungsregionen [Fassung vom 25. 11. 2004] können ein weitergehendes
+5 Die Gemeinden und die Planungsregionen bzw. Regionalkonferenzen [Fassung vom 17. 6. 2007] können
 
-Mitwirkungsverfahren durchführen. Insbesondere können die Gemeindebehörden die Quartierbevölkerung
-zur Lösung von Fragen der Quartierplanung heranziehen. [Entspricht dem bisherigen Absatz 4]
+ein weitergehendes Mitwirkungsverfahren durchführen. Insbesondere können die Gemeindebehörden die
+Quartierbevölkerung zur Lösung von Fragen der Quartierplanung heranziehen. [Entspricht dem bisherigen
+Absatz 4]
+
 Art. 59
 2. Vorprüfung
 1 Die Entwürfe für Richt- und Nutzungspläne (Art. 57) sind der zuständigen Stelle der Justiz-, Gemeinde-
 
 und Kirchendirektion [Fassung vom 29. 10. 1997] zur Vorprüfung einzureichen. [Fassung vom 18. 6. 1997]
+
 2 Der Regierungsrat regelt die Zusammenarbeit zwischen den kantonalen Stellen einerseits und den
 
-Planungsregionen [Fassung vom 25. 11. 2004] und den Gemeinden andererseits und stellt ein rasches
-
-Vorprüfungsverfahren sicher. [Fassung vom 18. 6. 1997]
+Planungsregionen bzw. Regionalkonferenzen [Fassung vom 17. 6. 2007] und den Gemeinden andererseits
+und stellt ein rasches Vorprüfungsverfahren sicher. [Fassung vom 18. 6. 1997]
 3 ... [Aufgehoben am 18. 6. 1997]
 4 Dauert die Vorprüfung länger als 3 Monate, so ist die Gemeinde davon unter Angabe der Gründe zu
 
@@ -1326,19 +1330,21 @@ Errichtung einer Zone mit Planungspflicht vor, ist auch zu orientieren über die
 vorgesehenen Kostenanteil der Grundeigentümer.
 Art. 61
 5. Genehmigung [Fassung vom 22. 3. 1994]
-1 Die Vorschriften und Pläne der Gemeinden und der Planungsregionen [Fassung vom 25. 11. 2004]
+1 Die Vorschriften und Pläne der Gemeinden und der Planungsregionen bzw. Regionalkonferenzen
 
-bedürfen der Genehmigung der zuständigen Stelle der Justiz-, Gemeinde und Kirchendirektion [Fassung
-vom 29. 10. 1997]. Diese prüft, ob sie rechtmässig und mit den übergeordneten Planungen vereinbar sind.
-Sie entscheidet über die Einsprachen mit voller Überprüfungsbefugnis. [Fassung vom 18. 6. 1997]
-2 Die zuständige Stelle der Justiz-, Gemeinde und Kirchendirektion [Fassung vom 29. 10. 1997] kann nach
+[Fassung vom 17. 6. 2007] bedürfen der Genehmigung der zuständigen Stelle der Justiz-, Gemeinde und
+Kirchendirektion [Fassung vom 29. 10. 1997] . Diese prüft, ob sie rechtmässig und mit den übergeordneten
+Planungen vereinbar sind. Sie entscheidet über die Einsprachen mit voller Überprüfungsbefugnis.
+[Fassung vom 18. 6. 1997]
+2 Die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion kann nach Anhörung des
 
-Anhörung des Gemeinderates und der Betroffenen nicht genehmigungsfähige Pläne und Vorschriften in
-der Genehmigungsverfügung ändern. Artikel 65 Absatz 1 bleibt vorbehalten. [Fassung vom 18. 6. 1997]
-3 Benötigt die zuständige Stelle der Justiz-, Gemeinde und Kirchendirektion [Fassung vom 29. 10. 1997] für
+Gemeinderates, der Planungsregion bzw. Regionalkonferenz und der Betroffenen nicht
+genehmigungsfähige Pläne und Vorschriften in der Genehmigungsverfügung ändern. Artikel 65 Absatz 1
+bleibt vorbehalten. [Fassung vom 17. 6. 2007]
+3 Benötigt die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion für das
 
-das Genehmigungsverfahren mehr als 3 Monate, so ist die Gemeinde unter Angabe der Gründe davon zu
-benachrichtigen. [Fassung vom 23. 6. 1993]
+Genehmigungsverfahren mehr als drei Monate, so ist die Gemeinde oder die Planungsregion bzw.
+Regionalkonferenz unter Angabe der Gründe zu benachrichtigen. [Fassung vom 17. 6. 2007]
 4 Für die Behandlung mutwilliger Einsprachen wird eine Gebühr erhoben. [Fassung vom 25. 11. 2004]
 5 ... [Aufgehoben am 23. 6. 1993]
 
@@ -1355,7 +1361,8 @@ Einsprecher im Rahmen ihrer Einspracherügen,
 
 b
 
-Gemeinden und Planungsregionen bezüglich ihrer Vorschriften und Pläne,
+Gemeinden und Planungsregionen bzw. Regionalkonferenzen [Fassung vom 17. 6. 2007]
+bezüglich ihrer Vorschriften und Pläne,
 
 c
 
@@ -1364,7 +1371,6 @@ Gemeinden bezüglich sie betreffende regionale Vorschriften und Pläne.
 3 Die Verwaltungsgerichtsbeschwerde gegen Entscheide der Justiz-, Gemeinde- und Kirchendirektion
 
 steht offen, soweit
-
 a
 
 die europäische Konvention zum Schutze der Menschenrechte und Grundfreiheiten die
@@ -1436,13 +1442,13 @@ eingestellt, wenn nicht die Zustimmung nach Absatz 1 vorliegt. Treten die neuen 
 Kraft, werden die Bauvorhaben nach neuem Recht beurteilt. Nach altem Recht werden sie beurteilt, wenn
 die neuen Vorschriften oder Pläne nicht in Kraft treten oder wenn die vom Regierungsstatthalter nach
 Absatz 2 gesetzte Frist nicht gewahrt wird.
+
 Art. 63
 3. Verfahren [Fassung vom 22. 3. 1994]
 1 Verfügte Planungszonen und ihre allfällige Verlängerung sind wie Vorschriften und Pläne öffentlich
 
 bekanntzumachen (Art. 60). Die Publikation bezeichnet das betroffene Gebiet und die mit der
 Planungszone verbundene Planungsabsicht.
-
 2 Mit schriftlicher Einsprache kann innert 30 Tagen seit Bekanntmachung geltend gemacht werden, die
 
 verfügte Planungszone oder ihre Dauer seien nicht notwendig oder die bekanntgegebene Planungsabsicht
@@ -1518,6 +1524,7 @@ Planung frei. [Fassung vom 18. 6. 1997]
 2 Müssen die von der Gemeinde erlassenen Vorschriften oder Pläne angepasst werden, so kann der
 
 Regierungsrat
+
 a
 
 den Vorschriften oder Plänen der Gemeinde die Genehmigung entziehen;
@@ -1616,7 +1623,6 @@ Gemeinde die Verbindlichkeit auf zustimmende regionale Organe und kantonale Beh�
 besondere Erschliessungsträger ausdehnen.
 2.3 Baurechtliche Grundordnung
 Art. 69
-
 1. Baureglement
 1 Das Baureglement enthält die allgemeinen Bauvorschriften der Gemeinde, die Vorschriften zum
 
@@ -1726,6 +1732,7 @@ die subsidiäre Geltung privatrechtlicher Bauvorschriften als öffentliches Baur
 3 Soweit bestehende Gemeindebauvorschriften einen baurechtlich wesentlichen Sachverhalt nicht oder
 
 nur lückenhaft ordnen, gilt das Normalbaureglement als ergänzendes Recht, wenn es eine den
+
 Verhältnissen der Gemeinde angemessene Regelung enthält.
 Art. 71
 3. Zonenplan
@@ -1733,7 +1740,6 @@ Art. 71
 
 Weiler- oder Erhaltungszonen und die weiteren Nutzungszonen fest. Er bezeichnet die Schutzgebiete, die
 Gefahrengebiete und die Immissionsgebiete. [Fassung vom 4. 4. 2001]
-
 2 Im Zonenplan können im Einvernehmen mit der zuständigen Direktion des Regierungsrates
 
 orientierungshalber angegeben werden
@@ -1894,7 +1900,6 @@ Umgebungsschutz von Baudenkmälern sowie der Freihaltung wichtiger Ortsansichten
 2 Auf dem als Grünzone ausgeschiedenen Land sind nur unterirdische Bauten gestattet sowie Bauten, die
 
 für die Pflege der Grünzone nötig sind; sie dürfen den Zweck der Grünzone nicht beeinträchtigen.
-
 Art. 80 [Fassung vom 4. 4. 2001]
 9. Landwirtschaftszone
 9.1 Grundsatz [Fassung vom 4. 4. 2001]
@@ -2026,6 +2031,7 @@ und an öffentliche Werke, die mit Rücksicht auf die landwirtschaftliche Nutzun
 Der Betrag der Nachzahlung wird aufgrund der neuen Nutzungsmöglichkeiten berechnet; es wird nicht
 rückwirkend Zins erhoben.
 Art. 86
+
 14. Schutzgebiete
 1 Als Schutzgebiete bezeichnen die Gemeinden Landschaften oder Landschaftsteile und Siedlungen oder
 
@@ -2037,7 +2043,6 @@ Aussichtslagen, Orts- und Strassenbilder, sowie einzelne schützenswerte Objekte
 
 von der Gemeinde erlassenen Schutzvorschriften entsprechen oder standortgebunden sind.
 Art. 87
-
 15. Immissionsgebiete; Übergangsbereiche
 1 Immissionsgebiete sind Gebietsteile, die in erhöhtem Masse Einwirkungen durch Luftverunreinigungen,
 
@@ -2112,6 +2117,7 @@ der Gemeinde für die Ausgaben. [Fassung vom 22. 3. 1994]
 Sicherstellung der Beiträge verlangen. [Eingefügt am 22. 3. 1994]
 Art. 89
 2. Form; Verhältnis zur Grundordnung
+
 1 Die Überbauungsordnung wird in Form eines Überbauungsplans mit zugehörigen Vorschriften
 
 (Überbauungsvorschriften) festgelegt.
@@ -2126,7 +2132,6 @@ Eintritt der Rechtskraft in der Grundordnung nachzutragen.
 
 Planungspflicht (Art. 92 ff.) und für den Fall der Erstellung von Erschliessungsanlagen durch die
 Grundeigentümer (Art. 109 ff.) besondere Vereinbarungen zwischen der Gemeinde und den
-
 Grundeigentümern vorbehalten oder diese als Bestandteil der Überbauungsordnung erklären.
 Art. 90
 3. Baulinien
@@ -2176,6 +2181,7 @@ Aussenräume festzulegen.
 
 vorsehen.
 Art. 93 [Fassung vom 22. 3. 1994]
+
 2. Grundsatz des Bauens nach Überbauungsordnung
 1 Das Bauen in einer Zone mit Planungspflicht setzt eine rechtskräftige Überbauungsordnung (Art. 88)
 
@@ -2250,6 +2256,7 @@ Art. 95a [Eingefügt am 22. 3. 1994]
 1 Sofern die nach Artikel 60a Absatz 2 festgelegte Kostengrenze für das Planverfahren nicht überschritten
 
 wird, bewilligt der Gemeinderat den Kredit für die Kosten des Verfahrens auf Erlass der
+
 Überbauungsordnung.
 2 Gilt die Überbauungsordnung auch als Baubewilligung, erhebt die Gemeinde die
 
@@ -2259,10 +2266,9 @@ Art. 96
 Können Grundstücke nur bei Mitwirkung weiterer Grundeigentümer des Plangebietes überbaut werden
 (Erschliessung, Gemeinschaftsanlagen, Anpassungen und dgl.), so sind diese Grundeigentümer
 verpflichtet, ihre Mitwirkung rechtzeitig zu leisten.
-
 3. Regionalplanung
 Art. 97
-1. Organisation
+1. Planungsregion [Fassung vom 17. 6. 2007]
 1 Die Gemeinden schliessen sich zur Erfüllung gemeinsamer Aufgaben der Raumplanung zu öffentlich-
 
 rechtlichen oder privatrechtlichen Vereinigungen, den Planungsregionen [Fassung vom 25. 11. 2004] ,
@@ -2281,11 +2287,26 @@ kommenden Planungsregionen sind vorgängig anzuhören. [Eingefügt am 25. 11. 20
 
 [Eingefügt am 25. 11. 2004]
 
-Art. 98
-2. Aufgaben
-1 Die Planungsregionen bestimmen im Rahmen des Gesetzes, wie sich ihr Gebiet räumlich entwickeln
+Art. 97a [Eingefügt am 17. 6. 2007]
+2. Regionalkonferenz
+1 Wo eine Regionalkonferenz nach den Bestimmungen des Gemeindegesetzes besteht, tritt diese für die
 
-soll. Sie beziehen die Mitgliedgemeinden in die Entscheidfindung mit ein. [Fassung vom 25. 11. 2004]
+Abstimmung von Siedlungsentwicklung und Gesamtverkehr an die Stelle der bestehenden
+Planungsregionen gemäss Artikel 97 Absatz 1.
+2 Der Regionalkonferenz obliegt zudem die regionale Richtplanung. Soweit die regionale Richtplanung nur
+
+Teilgebiete betrifft, kann die Regionalkonferenz diese Aufgabe in ihrem Geschäftsreglement an eine
+Teilkonferenz übertragen.
+3 Der Kanton kann bestehende Planungsregionen während längstens drei Jahren nach der Einführung
+
+einer Regionalkonferenz im bisherigen Umfang mit Beiträgen nach Artikel 139 Absatz 1 Buchstabe a
+weiter unterstützen.
+Art. 98
+3. Aufgaben [Fassung vom 17. 6. 2007]
+1 Die Planungsregionen bzw. Regionalkonferenzen bestimmen im Rahmen des Gesetzes, wie sich ihr
+
+Gebiet räumlich entwickeln soll. Sie beziehen die Mitgliedsgemeinden in die Entscheidfindung mit ein.
+[Fassung vom 17. 6. 2007]
 2 Sie erarbeiten
 
 a
@@ -2306,14 +2327,50 @@ c
 regionale Konzepte, Sachpläne und dgl.) in den Bereichen regionale Entwicklung, Umwelt, Landschaft,
 Siedlung, Verkehr sowie Versorgung und Entsorgung. Regionale Richtpläne haben für die
 Mitgliedsgemeinden und für zugewiesene Gemeinden (Art. 97 Abs. 3) verbindliche Wirkung (Art. 57 Abs.
-1). Die Genehmigungsbehörde kann auf Antrag der Planungsregion die Pläne für kantonale Behörden
-verbindlich erklären, soweit diese zugestimmt haben. [Fassung vom 25. 11. 2004]
+1). Die Genehmigungsbehörde kann auf Antrag der Planungsregion bzw. Regionalkonferenz [Fassung vom
+
+17. 6. 2007] die Pläne für kantonale Behörden verbindlich erklären, soweit diese zugestimmt haben.
+[Fassung vom 25. 11. 2004]
 4 Die Mitgliedergemeinden können den Planungsregionen [Fassung vom 25. 11. 2004] im Rahmen des
 
 Organisationsreglementes oder der Statuten weitere Aufgaben übertragen.
 5 Wird eine Gemeinde durch eine im regionalen Interesse beschlossene Massnahme besonders schwer
 
 belastet, kann ein regionaler Lastenausgleich stattfinden.
+Art. 98a [Eingefügt am 17. 6. 2007]
+4. Regionales Gesamtverkehrs- und Siedlungskonzept
+1 Das regionale Gesamtverkehrs- und Siedlungskonzept (RGSK) umfasst die Planung und gegenseitige
+
+Abstimmung von Gesamtverkehr und Siedlung.
+2 Das RGSK beinhaltet das Agglomerationsprogramm gemäss Bundesrecht.
+3 Der Regierungsrat legt nach Anhörung der Regionalkonferenzen zeitliche und inhaltliche Vorgaben für
+
+die Erarbeitung der RGSK fest. Er stützt sich dabei insbesondere auf die kantonale Richtplanung. Die
+Vorgaben umfassen namentlich die Grundsätze und Schwerpunkte für die Bevölkerungs-, Siedlungs- und
+Verkehrsentwicklung, die verkehrsintensiven Vorhaben und die Erschliessungsqualität mit dem
+öffentlichen Verkehr.
+4 Der Regierungsrat stimmt die von den Regionen eingereichten RGSK mit den kantonalen Planungen
+
+und den übrigen RGSK ab. Nach dieser Abstimmung und der allfälligen Überarbeitung beschliesst die
+Regionalkonferenz die Massnahmen des RGSK als regionalen Teilrichtplan und reicht diesen zur
+Genehmigung gemäss Artikel 61 wieder ein.
+5 In Regionen ohne Regionalkonferenz sorgt der Regierungsrat in Zusammenarbeit mit den betroffenen
+
+regionalen Verkehrskonferenzen und Planungsregionen für die Erarbeitung des RGSK.
+6 Der Regierungsrat erlässt das RGSK, wenn es nicht innert Frist erarbeitet wird oder nicht den Vorgaben
+
+gemäss Absatz 3 entspricht.
+Art. 98b [Eingefügt am 17. 6. 2007]
+5. Regionale Überbauungsordnung
+1 Die Regionalkonferenz kann zur Wahrung regionaler Interessen regionale Überbauungsordnungen
+
+erlassen.
+2 Die regionale Überbauungsordnung hat dieselben Rechtswirkungen wie eine kommunale
+
+Überbauungsordnung.
+3 Für das Verfahren gelten die Artikel 58 ff. sinngemäss. Vorbehalten bleibt die fakultative
+
+Volksabstimmung (Art. 150 und 152 GG [BSG 170.11]).
 4. Kantonsplanung
 Art. 99
 1. Aufgaben und Organisation
@@ -2331,8 +2388,8 @@ Organe. Sie erfüllt die weiteren kantonalen Aufgaben der Raumplanung, indem sie
 a
 
 den Richtplan nach dem Bundesgesetz über die Raumplanung [SR 700] erstellt und die
-Interessen der Gemeinden, der Planungsregionen [Fassung vom 25. 11. 2004] und des Kantons
-im Bereinigungsverfahren mit dem Bund vertritt,
+Interessen der Gemeinden, der Planungsregionen bzw. Regionalkonferenzen [Fassung vom 17.
+6. 2007] und des Kantons im Bereinigungsverfahren mit dem Bund vertritt,
 
 b
 
@@ -2364,8 +2421,26 @@ bevorstehenden Arbeiten und Massnahmen.
 kantonalen Raumplanung zur Stellungnahme vorlegen.
 4 Der Raumplanungsbericht wird in geeigneter Weise veröffentlicht.
 
-Art. 101
-... [Aufgehoben am 25. 11. 2004]
+Art. 101 [Fassung vom 28. 11. 2006]
+3. Mitfinanzierung von Verkehrsinfrastrukturen durch den Bund; Trägerschaft
+1 Der Kanton ist beitragsberechtigter Träger der vom Bund mitfinanzierten Verkehrsinfrastrukturen in
+
+Agglomerationen gemäss Artikel 17a bis 17d des Bundesgesetzes vom 22. März 1985 über die
+Verwendung der zweckgebundenen Mineralölsteuer (MinVG [SR 725.116.2]).
+2 Der Regierungsrat schliesst die entsprechenden Vereinbarungen über die Mitfinanzierung mit dem Bund
+
+ab.
+3 Vor dem Abschluss von solchen Vereinbarungen hört der Regierungsrat die Gemeinden und die
+
+weiteren Träger der regionalen Agglomerationsprogramme gemäss Artikel 98a an. [Fassung vom 17. 6.
+2007]
+4 Werden die in den Vereinbarungen vorgesehenen Leistungen durch die Gemeinden erbracht, vergütet
+
+der Kanton den Gemeinden die entstandenen Kosten mindestens entsprechend dem Anteil der
+Bundesbeiträge an den Gesamtkosten.
+5 Die besondere Gesetzgebung regelt die Planung, Finanzierung und Beschlussfassung sowie die
+
+Zuständigkeiten für die Realisierung der einzelnen Verkehrsinfrastrukturprojekte.
 Art. 102
 4. Kantonale Überbauungsordnung
 1 Die Justiz-, Gemeinde- und Kirchendirektion kann zur Wahrung kantonaler oder gefährdeter regionaler
@@ -2408,24 +2483,26 @@ Beschwerde geführt werden. Dieser entscheidet endgültig. Vorbehalten bleibt di
 Verwaltungsgericht in den Fällen von Artikel 61a Absatz 3 Buchstaben a bis c. [Fassung vom 25. 11. 2004]
 4 Beschwerdebefugt sind die Einsprecher im Rahmen ihrer Einspracherügen sowie die betroffenen
 
-Gemeinden und Planungsregionen (Art. 97 Abs. 1). [Fassung vom 25. 11. 2004]
+Gemeinden und Planungsregionen bzw. Regionalkonferenzen [Fassung vom 17. 6. 2007] (Art. 97 Abs. 1).
+[Fassung vom 25. 11. 2004]
+
 5. Richtplan nach Raumplanungsgesetz
 Art. 103 [Fassung vom 25. 11. 2004]
 1. Bedeutung
-Im Richtplan nach Raumplanungsgesetz stimmen die Gemeinden, die Planungsregionen, der Kanton und
-der Bund ihre Planungen und weiteren raumwirksamen Tätigkeiten im Hinblick auf die anzustrebende
-räumliche Entwicklung aufeinander ab.
+Im Richtplan nach Raumplanungsgesetz stimmen die Gemeinden, die Planungsregionen bzw.
+Regionalkonferenzen [Fassung vom 17. 6. 2007] , der Kanton und der Bund ihre Planungen und weiteren
+raumwirksamen Tätigkeiten im Hinblick auf die anzustrebende räumliche Entwicklung aufeinander ab.
 Art. 104
 2. Verfahren
-
 1 Die Justiz-, Gemeinde- und Kirchendirektion erstellt, überarbeitet und bewirtschaftet den Richtplan in
 
-Abstimmung mit den Planungsregionen sowie den betroffenen kantonalen Direktionen. Sie sorgt dafür,
-dass dabei die Vorgaben und Sachpläne des Bundes, die Grundsätze der kantonalen Raumplanung sowie
-die kantonalen Konzepte und Sachpläne berücksichtigt werden. [Fassung vom 25. 11. 2004]
-2 Sie führt unter Einbezug der Planungsregionen das Mitwirkungsverfahren (Art. 58) zum Richtplanentwurf
+Abstimmung mit den Planungsregionen bzw. Regionalkonferenzen [Fassung vom 17. 6. 2007] sowie den
+betroffenen kantonalen Direktionen. Sie sorgt dafür, dass dabei die Vorgaben und Sachpläne des Bundes,
+die Grundsätze der kantonalen Raumplanung sowie die kantonalen Konzepte und Sachpläne
+berücksichtigt werden. [Fassung vom 25. 11. 2004]
+2 Sie führt unter Einbezug der Planungsregionen bzw. Regionalkonferenzen [Fassung vom 17. 6. 2007] das
 
-durch. [Fassung vom 25. 11. 2004]
+Mitwirkungsverfahren (Art. 58) zum Richtplanentwurf durch. [Fassung vom 25. 11. 2004]
 3 Der Regierungsrat beschliesst den Richtplan und Richtplanänderungen auf Antrag der Justiz-,
 
 Gemeinde- und Kirchendirektion. [Fassung vom 25. 11. 2004]
@@ -2498,7 +2575,6 @@ vorwiegend der Erschliessung öffentlicher Bauten und Anlagen dienende Strassen.
 Hausanschlüsse sowie auf Spiel- und Freizeitanlagen, die mit der Detailerschliessung kombiniert sind.
 Art. 108
 3. Zuständigkeit; Erschliessungsprogramm
-
 1 Die Gemeinde projektiert und baut die Erschliessungsanlagen, soweit dafür nicht besondere
 
 Erschliessungsträger bestehen oder die Erstellung durch Grundeigentümer vereinbart ist.
@@ -2582,7 +2658,6 @@ auferlegt werden.
 4 Die Bestimmungen dieses Artikels gelten sinngemäss für Anlagen, deren Erstellung besonderen
 
 Erschliessungsträgern obliegen würde. Deren Organe handeln im Einvernehmen mit der Gemeinde.
-
 Art. 110
 5.2 Kostenregelung [Fassung vom 22. 3. 1994]
 1 Die bauenden Grundeigentümer haben die gesamten Kosten bis zur Fälligkeit der Kostenanteile der
@@ -2666,7 +2741,6 @@ fest (Art. 112 Abs. 1). [Fassung vom 22. 3. 1994]
 Regierungsstatthalter angefochten werden. Die dem Beschluss zugrundeliegende Qualifikation der
 Strasse als Basiserschliessung beziehungsweise Detailerschliessung kann Gegenstand der Beschwerde
 sein, wenn sie nicht bereits rechtskräftig entschieden ist.
-
 3 Der Beschwerdeentscheid kann mit Beschwerde beim Regierungsrat angefochten werden; dieser
 
 entscheidet endgültig.
@@ -2729,17 +2803,17 @@ Rast- und Spielplätze angelegt und Aussichtspunkte erschlossen werden.
 der Forstwirtschaft, ist Rücksicht zu nehmen.
 Art. 117
 2. Planung
-1 Die Planungsregion [Fassung vom 25. 11. 2004] erstellt zusammen mit der Justiz-, Gemeinde- und
+1 Die Planungsregion bzw. Regionalkonferenz [Fassung vom 17. 6. 2007] erstellt zusammen mit der Justiz-
 
-Kirchendirektion, den zuständigen Fachstellen des Kantons und den Gemeinden Konzepte und Sachpläne
-für die Erschliessung und Ausstattung von Erholungsgebieten.
+, Gemeinde- und Kirchendirektion, den zuständigen Fachstellen des Kantons und den Gemeinden
+Konzepte und Sachpläne für die Erschliessung und Ausstattung von Erholungsgebieten.
 2 Die Grundeigentümer, die Organisationen des Natur- und Heimatschutzes, der Wanderwege, der
 
 Radfahrer, der Behinderten und gegebenenfalls weitere interessierte Organisationen sind anzuhören.
 3 Rechtsverbindlich geordnet wird die Erschliessung und Ausstattung von Erholungsgebieten in der
 
-baurechtlichen Grundordnung und in den Überbauungsordnungen der Gemeinden.
-
+baurechtlichen Grundordnung der Gemeinden und in kommunalen, regionalen oder kantonalen
+Überbauungsordnungen. [Fassung vom 17. 6. 2007]
 Art. 118
 3. Ausführung und Unterhalt
 1 Die Gemeinden sorgen für die plangemässe Ausführung der vorgesehenen Anlagen und Massnahmen
@@ -2796,6 +2870,7 @@ Grundeigentümern davon Kenntnis. Während des Umlegungsverfahrens sind rechtlic
 3 Durchgeführt wird die Baulandumlegung im Verfahren durch Vereinbarung, durch Gründung einer
 
 Umlegungsgenossenschaft oder von Amtes wegen.
+
 Art. 121
 1.3 Umlegung nach Vereinbarung
 Sind alle Beteiligten mit der geplanten Umlegung einverstanden, so können sie ohne Gründung einer
@@ -2935,6 +3010,7 @@ Enteignungsrecht besteht.
 
 Gesetz zur Ausführung des Vorhabens befugt sind.
 Art. 130
+
 3. Materielle Enteignung
 3.1 Im allgemeinen
 1 Eigentumsbeschränkungen, wie der dauernde Einbezug eines Grundstücks in eine Zone für öffentliche
@@ -3016,6 +3092,7 @@ ersuchen kann.
 
 Vorschriften oder Pläne nicht fristgemäss aufgehoben oder geändert, so gilt die vom Enteignungsrichter
 festgelegte Entschädigung als gebundene Ausgabe des pflichtigen Gemeinwesens. Dasselbe gilt für eine
+
 vom Enteignungsrichter auf Ersuchen des Berechtigten neu bestimmte Enteignungsentschädigung (Abs. 2
 Bst. d).
 Art. 134
@@ -3024,7 +3101,6 @@ Art. 134
 
 Berechtigte von ihnen Kenntnis hatte oder haben konnte, spätestens aber zwanzig Jahre nach ihrer
 Entstehung.
-
 2 Entschädigungsansprüche aus Eigentumsbeschränkungen, die einer formellen Enteignung
 
 vorausgehen, können in jedem Falle noch im Verfahren der formellen Enteignung geltend gemacht
@@ -3091,14 +3167,15 @@ beurteilt. [Fassung vom 17. 9. 1992]
 5. Finanzierung
 Art. 138
 1. Kostentragung; Grundsatz
-1 Die Gemeinden tragen die Kosten der Ortsplanung und der zugehörigen weiteren Aufgaben (Art. 64).
-2 Die Kosten der Regionalplanung werden von den Planungsregionen [Fassung vom 25. 11. 2004] und
 
-ihren Mitgliedergemeinden bestritten.
+1 Die Gemeinden tragen die Kosten der Ortsplanung und der zugehörigen weiteren Aufgaben (Art. 64).
+2 Die Kosten der Regionalplanung werden von den Planungsregionen bzw. Regionalkonferenzen
+
+[Fassung vom 17. 6. 2007] und ihren Mitgliedergemeinden bestritten.
 3 Der Kanton [Fassung vom 25. 11. 2004] trägt die Kosten der Kantonsplanung einschliesslich der Kosten
 
-der Planungsregionen [Fassung vom 25. 11. 2004] für ihre Mitarbeit am Richtplan gemäss
-Raumplanungsgesetz.
+der Planungsregionen bzw. Regionalkonferenzen [Fassung vom 17. 6. 2007] für ihre Mitarbeit am Richtplan
+gemäss Raumplanungsgesetz.
 4 Das Nähere bestimmt die Verordnung. [Fassung vom 18. 6. 1997]
 
 Art. 139 [Fassung vom 18. 6. 1997]
@@ -3108,13 +3185,14 @@ Art. 139 [Fassung vom 18. 6. 1997]
 
 a
 
-Planungsregionen [Fassung vom 25. 11. 2004] und deren Planungen;
+Planungsregionen bzw. Regionalkonferenzen [Fassung vom 17. 6. 2007] und deren Planungen;
 
 b
 
 Projekte (Grundlagen, Planungen oder Massnahmen) der Raumplanung von Gemeinden,
-Planungsregionen [Fassung vom 25. 11. 2004] und Privaten mit ökologischer oder wirtschaftlicher
-Bedeutung, sofern sie von besonderem kantonalem Interesse sind;
+Planungsregionen bzw. Regionalkonferenzen [Fassung vom 17. 6. 2007] und Privaten mit
+ökologischer oder wirtschaftlicher Bedeutung, sofern sie von besonderem kantonalem Interesse
+sind;
 
 c
 
@@ -3126,7 +3204,7 @@ Bau-, Planungs- und Umweltrechts und für Leistungen für Wander- und Radwanderw
 4 Das Nähere bestimmt die Verordnung.
 
 Art. 140 [Fassung vom 18. 6. 1997]
-2.2 Weitere Vorschriften [Fassung vom 18. 6. 1997]
+2.2 Weitere Vorschriften
 1 Der Regierungsrat regelt insbesondere:
 
 a
@@ -3141,8 +3219,8 @@ c;
 c
 
 die Kriterien für die Bestimmung der anrechenbaren Kosten, wobei bei den Planungsregionen
-[Fassung vom 25. 11. 2004] auch die Sekretariatskosten, bei den Projekten die Bedeutung für das
-kantonale Interesse massgebend zu berücksichtigen sind;
+bzw. Regionalkonferenzen [Fassung vom 17. 6. 2007] auch die Sekretariatskosten, bei den
+Projekten die Bedeutung für das kantonale Interesse massgebend zu berücksichtigen sind;
 
 d
 
@@ -3154,8 +3232,7 @@ die Aufsicht.
 
 2 Vor Erlass, Änderung oder Aufhebung der Verordnung hört der Regierungsrat die Planungsregionen
 
-[Fassung vom 25. 11. 2004] und die betroffenen Organisationen an.
-
+bzw. Regionalkonferenzen [Fassung vom 17. 6. 2007] und die betroffenen Organisationen an.
 Art. 141
 3. Grundeigentümerbeiträge
 1 Die Grundeigentümer bezahlen die Erschliessungsabgaben gemäss Artikel 111 ff.
@@ -3171,6 +3248,7 @@ Die Planungsvorteile werden durch die Steuergesetzgebung erfasst. Ausserdem kön
 Grundeigentümer, denen durch Planungsmassnahmen zusätzliche Vorteile verschafft werden,
 insbesondere bei der Bewilligung besonderer Bauten und Anlagen oder von grösseren Überbauungen,
 vertraglich verpflichten, einen angemessenen Anteil des Planungsmehrwertes für bestimmte öffentliche
+
 Zwecke zur Verfügung zu stellen.
 IV. Schluss- und Übergangsbestimmungen
 1. Vollzug
@@ -3285,13 +3363,11 @@ Art. 145
 2 Mit dem Inkrafttreten ist das Baugesetz vom 7. Juni 1970 aufgehoben.
 
 Art. 146
+2. Anpassung kommunaler und regionaler Vorschriften und Pläne [Fassung vom 17. 6. 2007]
+1 Die Vorschriften und Pläne der Gemeinden und Planungsregionen bzw. Regionalkonferenzen [Fassung
 
-2. Anpassung von Vorschriften und Plänen der Gemeinden und Planungsregionen [Fassung vom 25. 11.
-2004]
-1 Die Vorschriften und Pläne der Gemeinden und Planungsregionen [Fassung vom 25. 11. 2004] sind,
-
-soweit nötig, bei nächster Gelegenheit den Bestimmungen des Raumplanungsgesetzes [SR 700] und
-dieses Gesetzes anzupassen.
+vom 17. 6. 2007] sind, soweit nötig, bei nächster Gelegenheit den Bestimmungen des
+Raumplanungsgesetzes [SR 700] und dieses Gesetzes anzupassen.
 2 Ihre redaktionelle Anpassung kann in einem vereinfachten Verfahren beschlossen werden. Dafür gilt:
 
 a
@@ -3308,16 +3384,15 @@ kantonale Recht zwingend vorgeschrieben sind.
 b
 
 Nicht Gegenstand redaktioneller Anpassung ist die materielle Änderung von Vorschriften und
-Plänen, für die der Gemeinde oder Planungsregion [Fassung vom 25. 11. 2004] eine
-Entscheidungsfreiheit zusteht.
+Plänen, für die der Gemeinde oder Planungsregion bzw. Regionalkonferenz [Fassung vom 17. 6.
+2007] eine Entscheidungsfreiheit zusteht.
 
 c
 
-Zuständig ist der Gemeinderat beziehungsweise der Vorstand der Planungsregion [Fassung vom
-25. 11. 2004]. Für Einspracheverfahren, Genehmigung und Beschwerde gegen den
-Genehmigungsentscheid gelten die Artikel 60, 61 und 61a. Einsprache und Beschwerde können
-sich aber nur gegen Umfang und Art der vorgesehenen Anpassung richten. [Fassung vom 18. 6.
-1997]
+Zuständig ist der Gemeinderat, der Vorstand der Planungsregion oder die Geschäftsleitung der
+Regionalkonferenz. Für Einspracheverfahren, Genehmigung und Beschwerde gegen den
+Genehmigungsentscheid gelten die Artikel 60 ff. Einsprache und Beschwerde können sich aber
+nur gegen Umfang und Art der vorgesehenen Anpassung richten. [Fassung vom 17. 6. 2007]
 
 Art. 147
 3. Anpassung des EG zum BG über die Erhaltung des bäuerlichen Grundbesitzes
@@ -3339,9 +3414,10 @@ Art. 149
 2.1 Im allgemeinen
 1 Die aufgrund des bisherigen Rechts geltenden Vorschriften und Pläne der Gemeinden (u. a.
 
-Gestaltungspläne, Sonderbauvorschriften, Detailerschliessungspläne) und der Planungsregionen [Fassung
-vom 25. 11. 2004] bleiben in Kraft, soweit sie nicht zwingenden Vorschriften des übergeordneten Rechts
-widersprechen. Es gelten jedoch die nachgenannten Einschränkungen:
+Gestaltungspläne, Sonderbauvorschriften, Detailerschliessungspläne) und der Planungsregionen bzw.
+Regionalkonferenzen [Fassung vom 17. 6. 2007] bleiben in Kraft, soweit sie nicht zwingenden Vorschriften
+des übergeordneten Rechts widersprechen. Es gelten jedoch die nachgenannten Einschränkungen:
+
 a
 
 Bisherige Vorschriften und Pläne erhalten durch das neue Recht keine weitergehenden
@@ -3357,7 +3433,6 @@ Pläne gleicher Art.
 
 Verfahrensbestimmungen und die Zuständigkeiten nach neuem Recht. Hängige Verfahren werden jedoch
 nach bisherigem Recht zu Ende geführt.
-
 Art. 150
 2.2 Zonen für Sonderbauvorschriften und ähnliche
 1 Wo die Überbauung den Erlass eines Überbauungsplanes nach dem Baugesetz vom 7. Juni 1970
@@ -3425,7 +3500,6 @@ Art. 153 [Eingefügt am 22. 3. 1994]
 2 Die Gemeinde erlässt innert drei Jahren das Erschliessungsprogramm (Art. 108 Abs. 3).
 
 Bern, 12. September 1984
-
 Im Namen des Grossen Rates
 Der Präsident: Mast
 Der Staatsschreiber: i. V. Wissmann
@@ -3466,8 +3540,13 @@ BAG 01–65, in Kraft am 1. 11. 2001
 25.3.2002 G
 Feuerschutz- und Feuerwehrgesetz, BAG 02-67 (II.), in Kraft am 1. 1. 2003
 25.11.2004 G
+
 BAG 05–49, in Kraft am 1. 8. 2005
 14.12.2004 G
 über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
 22.11.2005 G
 Notariatsgesetz, BAG 06–40 (Art. 63), in Kraft am 1. 7. 2006
+28.11.2006 G
+BAG 07–87, in Kraft am 1. 1. 2008
+17.6.2007 G
+Gemeindegesetz, BAG 07–103 (II.), in Kraft am 1. 1. 2008
