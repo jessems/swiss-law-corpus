@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "129.4.11"
 title: "Beschluss über die Ausweise für Magistraten und Mitarbeiter des Staates"
 lang: "fr"
-version: "2005-06-01"
-source: "https://www.lexfind.ch/tolv/26326/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/26328/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5759"
 format: "pdf"
 ---
@@ -30,7 +30,9 @@ par des autorités ou des tiers.
 2 Elle ne confère aucun droit.
 Art. 3
 1 La carte de légitimation est éditée selon le format «carte de crédit».
-2 Elle contient, dans les langues française et allemande, les indications
+2
+
+Elle contient, dans les langues française et allemande, les indications
 minimales suivantes :
 a) l’écusson de l’Etat et la mention «Etat de Fribourg – carte de
 légitimation» ;
@@ -48,17 +50,20 @@ c) le procureur général ;
 d) les préfets ;
 e) les chefs de service de l’administration cantonale ;
 f) les directeurs et administrateurs des établissements de l’Etat ;
-g) les juges et les greffiers du Tribunal cantonal et du Tribunal
-administratif ;
+g) les juges et les greffiers du Tribunal cantonal ;
 h) les juges d’instruction, le président de l’Office des juges d’instruction,
 les présidents des tribunaux d’arrondissement, le président du Tribunal
 pénal économique ainsi que le président de la Chambre pénale des
 mineurs.
 Art. 5
 1 Sur demande, d’autres collaborateurs de l’Etat peuvent obtenir une carte
+
 de légitimation.
+
 2 La demande doit être adressée par la Direction à la Chancellerie d’Etat,
+
 qui décide de l’attribution.
+
 Art. 6
 Les cartes de légitimation sont délivrées par la Chancellerie d’Etat, qui en
 tient le contrôle.
@@ -72,12 +77,12 @@ Les frais d’établissement des cartes de légitimation sont inscrits aux
 budgets de la Chancellerie d’Etat.
 Art. 10
 1 Le présent arrêté entre en vigueur le 1er janvier 1987.
+2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
+
+imprimé en livrets.
 
 2
 
 129.4.11
-2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
-
-imprimé en livrets.
 
 3

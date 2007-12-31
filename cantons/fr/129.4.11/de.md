@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "129.4.11"
 title: "Beschluss über die Ausweise für Magistraten und Mitarbeiter des Staates"
 lang: "de"
-version: "2005-06-01"
-source: "https://www.lexfind.ch/tolv/26326/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/26328/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5759"
 format: "pdf"
 ---
@@ -31,7 +31,9 @@ Drittpersonen zu identifizieren.
 2 Er verleiht keine Rechte.
 Art. 3
 1 Der Ausweis wird im Kreditkartenformat herausgegeben.
-2 Er enthält in französischer und deutscher Sprache mindestens die
+2
+
+Er enthält in französischer und deutscher Sprache mindestens die
 folgenden Angaben und Kennzeichen:
 a) das Staatswappen und den Schriftzug «Staat Freiburg - Ausweis»;
 b) den Namen, den Vornamen, die Funktion, die Fotografie und die
@@ -49,8 +51,7 @@ c) der Staatsanwalt;
 d) die Oberamtmänner;
 e) die Dienstchefs der kantonalen Verwaltung;
 f) die Direktoren und die Verwalter der staatlichen Anstalten;
-g) die Richter und Gerichtsschreiber des Kantonsgerichts und des
-Verwaltungsgerichts;
+g) die Richter und Gerichtsschreiber des Kantonsgerichts;
 h) die
 Untersuchungsrichter,
 der
@@ -60,12 +61,10 @@ Untersuchungsrichteramtes, die Präsidenten der Bezirksgerichte, der
 Präsident des Wirtschaftsstrafgerichts und der Präsident der
 Jugendstrafkammer.
 Art. 5
-Auf Gesuch kann weiteren Mitarbeitern des Staates ein Ausweis
+1 Auf Gesuch kann weiteren Mitarbeitern des Staates ein Ausweis
 abgegeben werden.
 2 Das Gesuch ist über die Direktion an die Staatskanzlei zu richten. Diese
 entscheidet über die Erteilung.
-1
-
 Art. 6
 Die Staatskanzlei stellt die Ausweise aus. Sie führt die Kontrolle der
 Ausweise.
