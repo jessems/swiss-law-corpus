@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.312.56"
 title: "Verordnung über die Berufskosten"
 lang: "fr"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/109570/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/109581/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20565"
 format: "pdf"
 ---
@@ -68,7 +68,10 @@ entreprise ne sont déductibles que si la collaboration est fondée sur un contr
 lieu au versement des cotisations d'assurances sociales.
 3. Déduction forfaitaire
 Art. 5
-1 La déduction forfaitaire se monte à 20 pour cent du salaire net dans la limite de 7'000 francs par an.
+1 La déduction forfaitaire se monte à 20 pour cent du salaire net dans la limite de 7200 francs [Teneur du
+
+17. 10. 2007] par an.
+
 2 La Direction des finances ajuste la déduction forfaitaire maximale dès que les forfaits partiels visés à
 
 l'article 6, alinéa 2 sont modifiés.
@@ -115,10 +118,11 @@ en cas de travail par équipes ou de nuit à horaire continu.
 2 Les frais sont déductibles à hauteur des forfaits partiels visés à l'article 6, alinéa 2. Toute déduction plus
 
 élevée est exclue.
-3 La déduction est réduite de moitié lorsque l'entreprise contribue à l'abaissement du prix des repas
+3 La déduction est réduite de moitié lorsque l'entreprise contribue à l'abaissement du prix des repas sous
 
-(contribution en espèces, remise de bons, etc.) ou que ceux-ci peuvent être pris dans une cantine, un
-restaurant d'entreprise ou dans un restaurant appartenant à l'employeur ou à l'employeuse.
+d'autres formes que des versements en espèces (fourniture de bons) [Teneur du 17. 10. 2007] ou que
+ceux-ci peuvent être pris dans une cantine, un restaurant d'entreprise ou dans un restaurant appartenant à
+l'employeur ou à l'employeuse.
 4 Faute de frais supplémentaires, la personne contribuable ne peut prétendre à cette déduction lorsqu'elle
 
 bénéficie de prestations en nature que son entreprise évalue à un montant inférieur aux barèmes fixés par
@@ -126,9 +130,9 @@ les autorités fiscales ou lorsqu'elle peut se restaurer à un prix inférieur �
 5 Le travail à horaire irrégulier est assimilé au travail par équipes si aucun des deux repas principaux ne
 
 peut être pris au domicile aux heures habituelles.
-6 Le nombre de jours travaillés par équipes ou de nuit doit figurer sur le certificat de salaire de la personne
+6 Sur demande, l'employeur doit attester du nombre de jours travaillés par équipes ou de nuit, ainsi que
 
-contribuable.
+du lieur de travail. [Teneur du 17. 10. 2007]
 Art. 9
 Autres frais professionnels
 1 Les frais occasionnés par l'outillage (matériel et logiciels informatiques compris), les ouvrages
@@ -139,7 +143,6 @@ la profession sont déductibles au titre d'autres frais professionnels.
 2 Les frais relatifs à une pièce de travail au domicile privé sont déductibles lorsque les trois conditions
 
 suivantes sont réunies:
-
 a
 
 le lieu de travail ne dispose d'aucun local convenable pour effectuer l'activité professionnelle;
@@ -205,8 +208,8 @@ Abrogation d'un acte législatif
 L'ordonnance du 19 octobre 1994 concernant les frais d'obtention du revenu (OFO) (RSB 661.312.56) est
 abrogée.
 Art. 16
-Entrée en vigueur
 
+Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er janvier 2001.
 Berne, le 18 octobre 2000
 Au nom du Conseil-exécutif,
@@ -215,7 +218,9 @@ le chancelier: Nuspliger
 Appendice
 18.10.2000 O
 ROB 00–96; en vigueur dès le 1. 1. 2001
-Modification
+Modifications
 3.12.2003 O
 ROB 04–33 (art. 197); O sur le pilotage des finances et des prestations (OFP); en vigueur dès le 1. 1.
 2005
+17.10.2007 O
+ROB 07–111; en vigueur dès le 1. 1. 2008
