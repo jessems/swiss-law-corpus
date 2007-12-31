@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.15"
 title: "Gesetz über das Universitätsspital Zürich"
 lang: "de"
-version: "2007-01-01"
-source: "https://zh.odat.ch/cc/813.15-055.html"
+version: "2008-01-01"
+source: "https://zh.odat.ch/cc/813.15-061.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23396"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -135,13 +135,12 @@ Der Regierungsrat
 
 <sup>2</sup> Sie besteht aus der Leiterin oder dem Leiter der Verwaltung, des Pflegedienstes und des ärztlichen Dienstes. Sie kann mit Vertreterinnen oder Vertretern weiterer Bereiche erweitert werden. Der Spitalrat legt den Vorsitz und dessen Kompetenzen fest.
 
-<sup>3</sup> Die Spitaldirektion
+<sup>3</sup> Die Spitaldirektion[^3]
 
 - 1. stellt die Wirtschaftlichkeit der Betriebsführung sicher,
 - 2. erstellt die Rechenschaftsberichte und den Antrag zur Gewinnverwendung zuhanden des Spitalrats,
 - 3. erstellt den Entwicklungs- und Finanzplan zuhanden des Spitalrates,
-- 4. nimmt im Bereich der ärztlichen Zusatzhonorare die Kompetenzen wahr, die durch das Gesundheitsgesetz[^3] der Gesundheitsdirektion oder der Verwaltungsdirektion zugewiesen sind,
-- 5. führt alle weiteren Geschäfte, die keinem anderen Organ übertragen sind.
+- 4. führt alle weiteren Geschäfte, die keinem anderen Organ übertragen sind.
 
 <sup>4</sup> Im Übrigen richtet sich die Führungsorganisation nach dem Spitalstatut.
 
@@ -153,13 +152,13 @@ Der Regierungsrat
 
 <sup>2</sup> Für das öffentlichrechtlich angestellte Personal gelten die für das Staatspersonal anwendbaren Bestimmungen. Das Personalreglement kann von den für das Staatspersonal geltenden Bestimmungen abweichen, soweit dies aus betrieblichen Gründen erforderlich ist.
 
-###### § 14 Ärztliche Zusatzhonorare
+###### § 14[^3] Ärztliche Zusatzhonorare
 
-Die Erwirtschaftung und Verwendung von ärztlichen Zusatzhonoraren richten sich nach dem Gesundheitsgesetz[^3].
+Die Erwirtschaftung und die Verwendung von ärztlichen Zusatzhonoraren richten sich nach dem Gesetz über die ärztlichen Zusatzhonorare[^4].
 
 ###### § 15 Berufliche Vorsorge
 
-<sup>1</sup> Das Personal untersteht der kantonalen Pensionskassengesetzgebung und wird bei der Versicherungskasse für das Staatspersonal (BVK)[^4] versichert.
+<sup>1</sup> Das Personal untersteht der kantonalen Pensionskassengesetzgebung und wird bei der Versicherungskasse für das Staatspersonal (BVK)[^5] versichert.
 
 <sup>2</sup> Die Assistenz- und Oberärzte sowie die Assistenten und Oberassistenten werden in der Regel bei der Vorsorgestiftung Verband Schweizerischer Assistenz- und Oberärzte (VSAO) versichert.
 
@@ -217,9 +216,9 @@ Die Erfüllung weiterer Leistungen gemäss § 3 Abs. 3 finanziert das Universit�
 
 <sup>3</sup> Neben den Patientinnen und Patienten haften solidarisch
 
-- 1. die in rechtlich ungetrennter Ehe lebenden Ehegatten,
+- 1. [^6] die in rechtlich und tatsächlich ungetrennter Ehe lebenden Ehegatten,
 - 2. die Inhaber der elterlichen Sorge,
-- 3. die in registrierter oder eingetragener Partnerschaft lebenden Partnerinnen oder Partner,
+- 3. [^6] die Partnerinnen oder Partner, die mit den Patientinnen bzw. Patienten in tatsächlich ungetrennter eingetragener Partnerschaft leben,
 - 4. Taxgaranten und Auftraggeber für Leistungen, die in ihrem Auftrag erbracht worden sind.
 
 <sup>4</sup> Der Spitalrat erlässt eine Taxordnung.
@@ -232,7 +231,7 @@ Das Universitätsspital darf keine Fremdmittel aufnehmen.
 
 ###### § 25 Finanzhaushalt
 
-<sup>1</sup> Für die Haushaltführung gelten die Vorschriften über den kantonalen Finanzhaushalt[^5].
+<sup>1</sup> Für die Haushaltführung gelten die Vorschriften über den kantonalen Finanzhaushalt[^7].
 
 <sup>2</sup> Das Finanzreglement kann Abweichungen vom Finanzhaushaltsrecht vorsehen, soweit die betrieblichen Verhältnisse dies erfordern.
 
@@ -272,7 +271,7 @@ Anordnungen des Spitalrates können mit Beschwerde beim Verwaltungsgericht angef
 
 <sup>2</sup> Dem Rekurs in personalrechtlichen Streitigkeiten kommt keine aufschiebende Wirkung zu.
 
-<sup>3</sup> Im Übrigen richtet sich das Verfahren nach den Vorschriften des Verwaltungsrechtspflegegesetzes[^6], unter Vorbehalt der Bestimmungen der Patientenrechtsgesetzgebung[^7].
+<sup>3</sup> Im Übrigen richtet sich das Verfahren nach den Vorschriften des Verwaltungsrechtspflegegesetzes[^8], unter Vorbehalt der Bestimmungen der Patientenrechtsgesetzgebung[^9].
 
 # G. Schluss- und Übergangsbestimmungen
 
@@ -297,15 +296,25 @@ Bis zum Erlass neuer Regelungen gelten die bisherigen Verordnungen und Reglement
 
 Das geltende Recht wird wie folgt geändert:
 
-- a. Das Gesundheitsgesetz vom 4. November 1962[^3]: . . .[^8]
-- b. Das Universitätsgesetz vom 15. März 1998[^9]: . . .[^8]
+- a. Das Gesundheitsgesetz vom 4. November 1962[^10]: . . .[^11]
+- b. Das Universitätsgesetz vom 15. März 1998[^12]: . . .[^11]
+
+# Übergangsbestimmung zur Änderung vom 9. Juli 2007
+
+(OS 62, 429)
+
+Bis zur Aufhebung des Gesetzes über die Registrierung gleichgeschlechtlicher Paare[^13] gilt § 23 Abs. 3 Ziff. 3 sinngemäss für eine Person, die mit der Patientin oder dem Patienten in registrierter Partnerschaft lebt.
 
 [^1]: OS 61, 426. Inkrafttreten: 1. Januar 2007.
 [^2]: ABl 2003, 126.
-[^3]: LS 810.1.
-[^4]: LS 177.201.
-[^5]: LS 611.
-[^6]: LS 175.2.
-[^7]: LS 813.13.
-[^8]: Text siehe OS 61, 426.
-[^9]: LS 415.11.
+[^3]: Fassung gemäss G vom 14. Januar 2008 (OS 63, 199; ABl 2007, 1609). In Kraft seit 1. Januar 2008.
+[^4]: LS 813.14.
+[^5]: LS 177.201.
+[^6]: Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In Kraft seit 1. Januar 2008.
+[^7]: LS 611.
+[^8]: LS 175.2.
+[^9]: LS 813.13.
+[^10]: LS 810.1.
+[^11]: Text siehe OS 61, 426.
+[^12]: LS 415.11.
+[^13]: LS 231.2.
