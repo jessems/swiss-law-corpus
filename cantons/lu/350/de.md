@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "350"
 title: "Gesetz über die Luzerner Polizei"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/54476/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/54478/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10238"
 format: "pdf"
 ---
@@ -24,13 +24,11 @@ I. Allgemeines
 
 Aufgaben
 
-Die Kantonspolizei sorgt für die Aufrechterhaltung der öffentlichen Sicherheit und Ordnung. Sie trägt durch
-Information und andere geeignete Massnahmen zur Prävention bei.
-1
+1 Die Kantonspolizei sorgt für die Aufrechterhaltung der öffentlichen Sicherheit und Ordnung. Sie trägt
 
-2
+durch Information und andere geeignete Massnahmen zur Prävention bei.
 
-Im besondern hat sie folgende Aufgaben:
+2 Im besondern hat sie folgende Aufgaben:
 
 a. sie ergreift Massnahmen, um unmittelbar drohende Gefahren für die öffentliche Sicherheit und Ordnung
 sowie für Mensch, Tier und Umwelt abzuwehren und eingetretene Störungen zu beseitigen,
@@ -42,30 +40,28 @@ d. sie leistet den Verwaltungs- und Justizbehörden Amts- und Vollzugshilfe, sow
 Mithilfe in Gesetzen und Verordnungen vorgesehen oder zu deren Vollzug erforderlich ist,
 e.
 
-3
-
 sie leistet der Bevölkerung Hilfe in der Not.
 
-Der Regierungsrat kann der Kantonspolizei durch Verordnung weitere Aufgaben zuweisen.
+3 Der Regierungsrat kann der Kantonspolizei durch Verordnung weitere Aufgaben zuweisen.
 
 §2
 
 Zusammenarbeit
 
-Die Kantonspolizei arbeitet mit den Gemeinden sowie den Polizeiorganen der andern Kantone, des Bundes
+1 Die Kantonspolizei arbeitet mit den Gemeinden sowie den Polizeiorganen der andern Kantone, des Bundes
+
 und des Auslands zusammen.
-1
 
-Die kantonale Zusammenarbeit richtet sich sinngemäss nach den Bestimmungen des Konkordats über die
+2 Die kantonale Zusammenarbeit richtet sich sinngemäss nach den Bestimmungen des Konkordats über die
+
 polizeiliche Zusammenarbeit in der Zentralschweiz vom 25. August 1978 4 , soweit keine besonderen
-Regelungen bestehen.
-2
 
-Der Regierungsrat ist befugt – unter Vorbehalt der Rechte des Grossen Rates und der Stimmberechtigten –,
+Regelungen bestehen.
+
+3 Der Regierungsrat ist befugt – unter Vorbehalt der Rechte des Grossen Rates und der Stimmberechtigten –,
+
 mit Bund und Kantonen Vereinbarungen sowie Konkordate abzuschliessen und mit andern Kantonen ein
 gemeinsames Polizeikorps zu schaffen.
-3
-
 §3
 
 Information
@@ -76,27 +72,24 @@ Die Kantonspolizei informiert die Öffentlichkeit unter Vorbehalt der Bestimmung
 
 Polizeiliche Daten
 
-Die Kantonspolizei führt im Rahmen der geltenden Datenschutzgesetzgebung die zur recht- und
-zweckmässigen Erfüllung ihrer Aufgaben notwendigen Datensammlungen.
-1
+1 Die Kantonspolizei führt im Rahmen der geltenden Datenschutzgesetzgebung die zur recht- und
 
-Sie kann Daten im Rahmen der Zusammenarbeit mit Polizeiorganen anderer Gemeinwesen und mit
+zweckmässigen Erfüllung ihrer Aufgaben notwendigen Datensammlungen.
+
+2 Sie kann Daten im Rahmen der Zusammenarbeit mit Polizeiorganen anderer Gemeinwesen und mit
+
 staatlichen Institutionen erheben, bearbeiten und weitergeben. Daten dürfen nur weitergegeben werden, wenn
 dies zur Erfüllung der gesetzlichen Aufgaben der Informationsempfängerinnen und -empfänger erforderlich
 ist.
-2
-
 § 4a 5
 
 Abrufverfahren
 
-Die Gemeinden können der Kantonspolizei mit öffentlich-rechtlichem Vertrag das Recht einräumen, die für
+1 Die Gemeinden können der Kantonspolizei mit öffentlich-rechtlichem Vertrag das Recht einräumen, die für
+
 die Erfüllung ihrer Aufgaben erforderlichen Daten bei der Einwohnerkontrolle elektronisch abzurufen.
-1
 
-2
-
-Der Zugriff kann auf folgende Daten eingeräumt werden:
+2 Der Zugriff kann auf folgende Daten eingeräumt werden:
 
 a.
 
@@ -132,13 +125,11 @@ Geburtsdatum,
 k. zivilrechtliche Handlungsfähigkeit,
 l.
 
-Name der Eltern, des Ehegatten oder des eingetragenen Partners und der Kinder, 5a
+Name der Eltern, des Ehegatten oder des eingetragenen Partners und der Kinder, 6
 
 m. Name des Arbeitgebers oder der Arbeitgeberin.
 
-3
-
-Folgende Suchkriterien sind zulässig:
+3 Folgende Suchkriterien sind zulässig:
 
 a.
 
@@ -158,53 +149,47 @@ f.
 
 Suche nach Strassenzügen.
 
-4
-
-Die Abrufung von Daten wird unter Angabe des Zweckes protokolliert.
+4 Die Abrufung von Daten wird unter Angabe des Zweckes protokolliert.
 
 II. Polizeiliches Handeln
 §5
 
 Grundsatz
 
-Die Kantonspolizei erfüllt ihre Aufgaben unter Beachtung der Gesetzmässigkeit und der
+1 Die Kantonspolizei erfüllt ihre Aufgaben unter Beachtung der Gesetzmässigkeit und der
+
 Verhältnismässigkeit.
-1
 
-Von mehreren geeigneten Massnahmen hat die Kantonspolizei diejenige zu treffen, welche die einzelnen
+2 Von mehreren geeigneten Massnahmen hat die Kantonspolizei diejenige zu treffen, welche die einzelnen
+
 Personen und die Allgemeinheit voraussichtlich am wenigsten beeinträchtigt.
-2
-
 §6
 
 Störerprinzip
 
-Polizeiliches Handeln richtet sich gegen diejenige Person, die unmittelbar die öffentliche Sicherheit und
+1 Polizeiliches Handeln richtet sich gegen diejenige Person, die unmittelbar die öffentliche Sicherheit und
+
 Ordnung stört oder gefährdet oder die für das Verhalten einer dritten Person verantwortlich ist, welches zu
 einer Störung oder Gefährdung führt.
-1
 
-Geht eine Störung oder Gefährdung der öffentlichen Sicherheit und Ordnung unmittelbar von einem Tier
+2 Geht eine Störung oder Gefährdung der öffentlichen Sicherheit und Ordnung unmittelbar von einem Tier
+
 oder einer Sache aus, richtet sich das polizeiliche Handeln gegen diejenige Person, die als Eigentümerin oder
 Eigentümer oder aus einem anderen Grund die tatsächliche Verfügungsgewalt über das Tier oder die Sache
 ausübt.
-2
 
-3
-
-Vorbehalten bleiben anderslautende gesetzliche Bestimmungen.
-
+3 Vorbehalten bleiben anderslautende gesetzliche Bestimmungen.
 §7
 
 Polizeilicher Notstand
 
 Polizeiliches Handeln kann sich gegen andere Personen richten, wenn
+
 a.
 
 eine schwere Störung oder eine unmittelbare erhebliche Gefahr abzuwehren ist, und
 
 b. Massnahmen gegen die pflichtigen Personen gemäss § 6 nicht rechtzeitig möglich oder
-
 erfolgversprechend sind und
 c.
 
@@ -219,46 +204,39 @@ Die Kantonspolizei trifft zur Erfüllung ihres Auftrags die Massnahmen nach Mass
 
 Anhaltung und Identitätsfeststellung
 
-Die Kantonspolizei kann im Rahmen einer Fahndung, zur Gefahrenabwehr sowie zur Durchsetzung der
+1 Die Kantonspolizei kann im Rahmen einer Fahndung, zur Gefahrenabwehr sowie zur Durchsetzung der
+
 Rechtsordnung Personen zur Feststellung ihrer Personalien anhalten und abklären, ob nach ihnen oder nach
 Fahrzeugen oder andern Sachen, die sich in ihrem Gewahrsam befinden, gefahndet wird oder ob sie die
 Rechtsordnung verletzt haben.
-1
 
-Angehaltene Personen sind verpflichtet, auf Verlangen ihre Personalien anzugeben, mitgeführte Ausweise
+2 Angehaltene Personen sind verpflichtet, auf Verlangen ihre Personalien anzugeben, mitgeführte Ausweise
+
 vorzulegen, Sachen in ihrem Gewahrsam vorzuzeigen und zu diesem Zweck Behältnisse und Fahrzeuge zu
 öffnen.
-2
 
-Die Kantonspolizei kann angehaltene Personen auf den Polizeiposten führen, wenn ihre Identität an Ort
+3 Die Kantonspolizei kann angehaltene Personen auf den Polizeiposten führen, wenn ihre Identität an Ort
+
 nicht sicher oder nur mit erheblichen Schwierigkeiten feststellbar ist oder wenn sie diese Personen
 verdächtigt, unrichtige Angaben zu machen.
-3
-
 § 10
 
 Befragung, Vorladung und Vorführung
 
-1
+1 Die Kantonspolizei kann Personen im Rahmen ihrer polizeilichen Aufgaben befragen.
 
-Die Kantonspolizei kann Personen im Rahmen ihrer polizeilichen Aufgaben befragen.
+2 Sie kann Personen für Befragungen vorladen.
 
-2
+3 Leistet eine Person einer Vorladung ohne hinreichenden Grund nicht Folge und wurde sie schriftlich auf die
 
-Sie kann Personen für Befragungen vorladen.
-
-Leistet eine Person einer Vorladung ohne hinreichenden Grund nicht Folge und wurde sie schriftlich auf die
 Möglichkeit der Vorführung hingewiesen, kann die Kantonspolizei sie vorführen.
-3
-
 § 11
 
 Ausschreibung
 
-Die Kantonspolizei schreibt eine Person, deren Aufenthaltsort nicht bekannt ist, zur polizeilichen Fahndung
-aus, wenn
-1
+1 Die Kantonspolizei schreibt eine Person, deren Aufenthaltsort nicht bekannt ist, zur polizeilichen Fahndung
 
+aus, wenn
 a.
 
 die Voraussetzungen für eine Vorführung oder den polizeilichen Gewahrsam gegeben sind,
@@ -268,6 +246,7 @@ c. ihr Verhalten den dringenden Verdacht begründet, sie werde ein schweres Verg
 begehen oder bereite ein solches vor,
 d. sie aus einer Anstalt entwichen ist, in der sie sich aus strafrechtlichen oder fürsorgerischen Gründen
 aufzuhalten hat,
+
 e.
 
 ihr eine amtliche Verfügung oder ein amtlicher Entscheid zugestellt werden muss,
@@ -276,9 +255,7 @@ f.
 
 sie vermisst wird.
 
-2
-
-Die Ausschreibung wird widerrufen, sobald der Grund entfällt.
+2 Die Ausschreibung wird widerrufen, sobald der Grund entfällt.
 
 § 12
 
@@ -288,17 +265,16 @@ Eine öffentliche Fahndung mit oder ohne Bild ist zulässig, wenn der Verdacht b
 Person verunfallt oder Opfer eines Verbrechens geworden ist, wenn sie sich selbst oder Dritte gefährden
 könnte oder wenn sie eines schweren Vergehens oder Verbrechens verdächtigt wird.
 § 13
-1
 
 Erkennungsdienstliche Behandlung
 
-Die Polizei darf erkennungsdienstliche Massnahmen vornehmen:
+1 Die Polizei darf erkennungsdienstliche Massnahmen vornehmen:
 
 a. an Personen, deren Identität sich auf andere Weise nicht oder nur mit erheblichen Schwierigkeiten
 feststellen lässt,
 b. an Personen, die wegen eines Verbrechens oder Vergehens zu einer unbedingt zu vollziehenden
 Freiheitsstrafe verurteilt sind oder gegen die eine freiheitsentziehende sichernde Massnahme gemäss
-Strafgesetzbuch verhängt wurde, 5b
+Strafgesetzbuch verhängt wurde, 7
 c.
 
 an Personen, die wegen eines Vergehens oder Verbrechens festgenommen oder verhaftet wurden,
@@ -308,42 +284,39 @@ Straftaten notwendig sind,
 e. an Personen, die des Landes verwiesen wurden, sich in Auslieferungshaft befinden oder gegen die eine
 Einreisesperre besteht.
 
-Erkennungsdienstliche Massnahmen sind insbesondere die Abnahme von Finger- und
+2 Erkennungsdienstliche Massnahmen sind insbesondere die Abnahme von Finger- und
+
 Handflächenabdrücken, die Feststellung äusserer körperlicher Merkmale, Messungen, fotografische
 Aufnahmen, Handschriftproben sowie DNA-Analysen.
-2
 
-Besteht kein hinreichender Grund zur Registrierung erkennungsdienstlicher Unterlagen, sind diese zu
+3 Besteht kein hinreichender Grund zur Registrierung erkennungsdienstlicher Unterlagen, sind diese zu
+
 vernichten und entsprechende Registraturhinweise zu löschen. Betroffene können die Vernichtung
 beantragen.
-3
-
 § 14
-1
 
 Durchsuchung von Personen
 
-Die Polizei kann eine Person durchsuchen, wenn
+1 Die Polizei kann eine Person durchsuchen, wenn
 
 a. dies nach den Umständen zum Schutz der Polizeibeamtin oder des Polizeibeamten oder einer dritten
 Person erforderlich erscheint,
 b. Gründe für ein polizeiliches Festhalten nach diesem oder einem andern Gesetz gegeben sind,
 c. der begründete Verdacht besteht, dass sie Sachen in Gewahrsam hat, die von Gesetzes wegen
 sichergestellt werden müssen,
+
 d. dies zur Identitätsfeststellung notwendig ist,
 e. sie sich erkennbar in einem die freie Willensbetätigung ausschliessenden Zustand befindet und die
 Durchsuchung zu ihrem Schutz erforderlich ist.
 
-Mit Ausnahme der Durchsuchung nach Waffen dürfen weibliche Personen nur von Frauen, männliche
-Personen nur von Männern durchsucht werden.
-2
+2 Mit Ausnahme der Durchsuchung nach Waffen dürfen weibliche Personen nur von Frauen, männliche
 
+Personen nur von Männern durchsucht werden.
 § 15
-1
 
 Durchsuchung von Sachen
 
-Die Kantonspolizei kann Fahrzeuge und andere Sachen durchsuchen, wenn
+1 Die Kantonspolizei kann Fahrzeuge und andere Sachen durchsuchen, wenn
 
 a.
 
@@ -355,17 +328,15 @@ c.
 
 der Verdacht besteht, dass sich in ihnen ein Gegenstand befindet, der sicherzustellen ist.
 
-Die Massnahme wird wenn möglich in Gegenwart der Person vorgenommen, welche die Sachherrschaft
+2 Die Massnahme wird wenn möglich in Gegenwart der Person vorgenommen, welche die Sachherrschaft
+
 ausübt. Ist diese Person abwesend, soll eine Vertreterin oder ein Vertreter oder eine Zeugin oder ein Zeuge
 beigezogen werden.
-2
-
 § 16
-1
 
 Polizeigewahrsam
 
-Die Kantonspolizei kann Personen vorübergehend in polizeilichen Gewahrsam nehmen, wenn
+1 Die Kantonspolizei kann Personen vorübergehend in polizeilichen Gewahrsam nehmen, wenn
 
 a.
 
@@ -376,14 +347,13 @@ der Fortsetzung einer erheblichen Straftat erforderlich ist,
 c. dies zur Sicherstellung des Vollzugs einer durch die zuständige Instanz angeordneten Wegweisung,
 Ausweisung, Landesverweisung oder Auslieferung erforderlich ist.
 
-Die in Gewahrsam genommene Person ist über den Grund dieser Massnahme in Kenntnis zu setzen, sobald
+2 Die in Gewahrsam genommene Person ist über den Grund dieser Massnahme in Kenntnis zu setzen, sobald
+
 sie ansprechbar ist.
-2
 
-Die Person darf nicht länger als unbedingt notwendig in polizeilichem Gewahrsam gehalten werden,
+3 Die Person darf nicht länger als unbedingt notwendig in polizeilichem Gewahrsam gehalten werden,
+
 höchstens jedoch 24 Stunden.
-3
-
 § 17
 
 Zuführung Unmündiger und Entmündigter
@@ -395,10 +365,9 @@ Erziehungsberechtigten oder der zuständigen Behörde zuzuführen.
 
 Fesselung
 
-Personen, die im Namen dieses Gesetzes oder anderer Rechtsvorschriften festgehalten werden, dürfen mit
-Fesseln gesichert werden, wenn der Verdacht besteht,
-1
+1 Personen, die im Namen dieses Gesetzes oder anderer Rechtsvorschriften festgehalten werden, dürfen mit
 
+Fesseln gesichert werden, wenn der Verdacht besteht,
 dass sie
 a.
 
@@ -407,11 +376,9 @@ Menschen angreifen, Widerstand leisten oder Sachen beschädigen werden,
 b. fliehen werden oder befreit werden sollen,
 c.
 
-2
-
 sich töten oder verletzen werden.
 
-Bei Transporten ist die Fesselung immer erlaubt.
+2 Bei Transporten ist die Fesselung immer erlaubt.
 
 § 19
 
@@ -427,26 +394,23 @@ b. den Einsatz von Polizeikräften, Feuerwehren oder Rettungsdiensten behindern.
 
 Ausübung unmittelbaren Zwangs
 
-Die Kantonspolizei kann zur Erfüllung ihrer Aufgaben unmittelbaren Zwang gegen Sachen und Personen
+1 Die Kantonspolizei kann zur Erfüllung ihrer Aufgaben unmittelbaren Zwang gegen Sachen und Personen
+
 anwenden und geeignete Hilfsmittel einsetzen.
-1
 
-Der Ausübung unmittelbaren Zwangs hat eine deutliche Androhung des Zwangs vorauszugehen. Diese kann
-ausnahmsweise unterbleiben, wenn die Abwehr der Gefahr oder der Zweck der Massnahme dadurch vereitelt
-würde.
-2
+2 Der Ausübung unmittelbaren Zwangs hat eine deutliche Androhung des Zwangs vorauszugehen. Diese
 
+kann ausnahmsweise unterbleiben, wenn die Abwehr der Gefahr oder der Zweck der Massnahme dadurch
+vereitelt würde.
 § 21
 
 Gebrauch der Schusswaffe
 
-Die Kantonspolizei setzt die Schusswaffe ein, wenn mit keiner anderen verfügbaren Zwangsmassnahme das
+1 Die Kantonspolizei setzt die Schusswaffe ein, wenn mit keiner anderen verfügbaren Zwangsmassnahme das
+
 polizeiliche Ziel erreicht werden kann.
-1
 
-2
-
-Der Gebrauch der Schusswaffe richtet sich nach den Grundsätzen der §§ 5 und 6 und ist gerechtfertigt
+2 Der Gebrauch der Schusswaffe richtet sich nach den Grundsätzen der §§ 5 und 6 und ist gerechtfertigt
 
 a. bei einem unmittelbaren gefährlichen Angriff oder einer entsprechenden Drohung gegen Dritte oder
 Angehörige der Kantonspolizei,
@@ -457,73 +421,55 @@ c. wenn Informationen oder Feststellungen zur Gewissheit oder zum dringenden Ver
 dass Personen für andere eine Gefahr für Leib und Leben darstellen und der Festnahme oder dem
 Freiheitsentzug zu entfliehen versuchen,
 d. zur Befreiung von Geiseln,
-e. zur Verhinderung eines unmittelbar drohenden schweren Verbrechens oder schweren Vergehens an
+e.
+
+zur Verhinderung eines unmittelbar drohenden schweren Verbrechens oder schweren Vergehens an
+
 Einrichtungen, die für die Allgemeinheit wegen ihres Schadenpotentials eine besondere Gefahr darstellen.
 
-3
+3 Dem Einsatz der Schusswaffe hat eine deutliche Warnung voranzugehen, wenn dies die Umstände
 
-Dem Einsatz der Schusswaffe hat eine deutliche Warnung voranzugehen, wenn dies die Umstände zulassen.
+zulassen.
 
 III. Gemeindepolizeiliche Aufgaben
 § 22
-1
 
 Gemeinden mit eigener Gemeindepolizei
 
-Die Gemeinden können mit Bewilligung des Regierungsrates eigene Polizeiorgane schaffen.
+1 Die Gemeinden können mit Bewilligung des Regierungsrates eigene Polizeiorgane schaffen.
 
-Deren Aufgaben, Handlungsvorschriften und Zuständigkeiten sowie die Abgeltung für die Erfüllung
+2 Deren Aufgaben, Handlungsvorschriften und Zuständigkeiten sowie die Abgeltung für die Erfüllung
+
 kantonaler Aufgaben sind in einem öffentlich-rechtlichen Vertrag festzulegen.
-2
-
 § 23
 
 Gemeinden ohne eigene Gemeindepolizei
 
-Die Gemeinden können die Kantonspolizei für gemeindepolizeiliche Belange wie die Regelung des
+1 Die Gemeinden können die Kantonspolizei für gemeindepolizeiliche Belange wie die Regelung des
+
 örtlichen und des ruhenden Verkehrs, die Verkehrs- und Sicherheitspolizei bei Veranstaltungen in der
 Gemeinde sowie die Ausführung von Aufträgen der Verwaltungsorgane der Gemeinde in Anspruch nehmen.
-1
 
-2
-
-Als Entschädigung haben die Gemeinden
-
-a. der Kantonspolizei die notwendigen möblierten Postenlokalitäten einschliesslich deren Heizung,
-Beleuchtung und Reinigung zur Verfügung zu stellen. Die dadurch entstehenden Kosten sind durch die
-Gemeinden des Postenkreises im Verhältnis ihrer Einwohnerzahl zu tragen. Neu anzuschaffende
-Einrichtungsgegenstände gehen zu Lasten des Kantons;
-b. dem Kanton jährlich einen Betrag von 8 Franken je Einwohnerin und Einwohner zu vergüten;
-massgebend ist die Einwohnerzahl am Ende des Vorjahres.
-
-3
-
-Der Regierungsrat kann den Betrag gemäss Absatz 2b periodisch der Teuerung anpassen.
+Absätze 2 und 3 8
 
 IV. Organisation und dienstrechtliche Vorschriften
 § 24
 
 Organisation
 
-Die Kantonspolizei ist der Vorsteherin oder dem Vorsteher des zuständigen Departementes unterstellt. Sie
+1 Die Kantonspolizei ist der Vorsteherin oder dem Vorsteher des zuständigen Departementes unterstellt. Sie
+
 wird von der Polizeikommandantin oder dem Polizeikommandanten geführt.
-1
 
-2
-
-Der Regierungsrat regelt die Organisation der Kantonspolizei in der Verordnung.
+2 Der Regierungsrat regelt die Organisation der Kantonspolizei in der Verordnung.
 
 § 25
 
 Aus- und Weiterbildung
 
-1
+1 Die Kantonspolizei ist für die Aus- und Weiterbildung der Angehörigen des Polizeikorps verantwortlich.
 
-Die Kantonspolizei ist für die Aus- und Weiterbildung der Angehörigen des Polizeikorps verantwortlich.
-
-2
-
-Die Grundausbildung erfolgt in der Zentralschweizer Polizeischule.
+2 Die Grundausbildung erfolgt in der Zentralschweizer Polizeischule.
 
 § 26
 
@@ -531,38 +477,36 @@ Wohnsitz
 
 Die Kommandantin oder der Kommandant kann Angehörige der Kantonspolizei aus dienstlichen Gründen
 zur Wohnsitznahme an ihrem Dienstort verpflichten.
-
 § 27
-1
 
 Rechtsschutz
 
-Die Kommandantin oder der Kommandant kann Angehörigen der Kantonspolizei
+1 Die Kommandantin oder der Kommandant kann Angehörigen der Kantonspolizei
 
 einen Rechtsbeistand bestellen, wenn gegen sie wegen einer Handlung, die sie in Ausübung ihres Dienstes
 begangen haben, ein Strafverfahren eröffnet wird.
 
-Bei Straf- und Zivilklagen von Angehörigen der Kantonspolizei gegen Dritte ist für die Zuerkennung des
-Rechtsschutzes die Zustimmung des zuständigen Departementes erforderlich.
-2
+2 Bei Straf- und Zivilklagen von Angehörigen der Kantonspolizei gegen Dritte ist für die Zuerkennung des
 
-Die Kosten können ganz oder teilweise zurückgefordert werden, wenn Korpsangehörige schuldig
+Rechtsschutzes die Zustimmung des zuständigen Departementes erforderlich.
+
+3 Die Kosten können ganz oder teilweise zurückgefordert werden, wenn Korpsangehörige schuldig
+
 gesprochen werden.
-3
 
 V. Übertragung von Aufgaben an Private
 § 28
-Der Regierungsrat kann auf Antrag der Kommandantin oder des Kommandanten Private mit der Erfüllung
+1 Der Regierungsrat kann auf Antrag der Kommandantin oder des Kommandanten Private mit der Erfüllung
+
 von Aufgaben der Kantonspolizei beauftragen, sofern sie die dafür notwendigen Voraussetzungen erfüllen.
-1
 
-Gemeinden mit eigener Gemeindepolizei können Private mit der Erfüllung von polizeilichen Aufgaben
+2 Gemeinden mit eigener Gemeindepolizei können Private mit der Erfüllung von polizeilichen Aufgaben
+
 beauftragen, soweit dies in einem öffentlich-rechtlichen Vertrag gemäss § 22 vorgesehen ist.
-2
 
-Aufträge, die polizeiliches Handeln gemäss den §§ 9–21 bedingen, dürfen nicht an Private übertragen
+3 Aufträge, die polizeiliches Handeln gemäss den §§ 9–21 bedingen, dürfen nicht an Private übertragen
+
 werden.
-3
 
 VI. Gewerbsmässige Gefahrenabwehr durch Private
 § 29
@@ -571,11 +515,10 @@ Bewilligungspflicht
 
 Wer gewerbsmässig Bewachungsaufträge ausführt, bedarf einer Bewilligung des zuständigen Departementes.
 § 30
-1
 
 Bewilligungsvoraussetzungen
 
-Die Bewilligung kann erteilt werden, wenn die gesuchstellende Person nachweist, dass sie
+1 Die Bewilligung kann erteilt werden, wenn die gesuchstellende Person nachweist, dass sie
 
 a.
 
@@ -587,41 +530,37 @@ c. in den letzten fünf Jahren vor der Gesuchseinreichung nicht wegen Delikten g
 Sittlichkeit oder das Vermögen verurteilt worden ist und
 d. gut beleumundet ist.
 
-Juristische Personen bezeichnen für die Bewilligungserteilung eine Vertreterin oder einen Vertreter. Diese
+2 Juristische Personen bezeichnen für die Bewilligungserteilung eine Vertreterin oder einen Vertreter. Diese
+
 müssen jederzeit nachweisen können, dass das mit gewerbsmässigen Bewachungsaufträgen betraute Personal
 die Bewilligungsvoraussetzungen erfüllt.
-2
 
-Die Bewilligung kann unter Auflagen erteilt werden und ist zu entziehen, wenn die Voraussetzungen nicht
+3 Die Bewilligung kann unter Auflagen erteilt werden und ist zu entziehen, wenn die Voraussetzungen nicht
+
 länger erfüllt sind oder gegen die Auflagen verstossen wird.
-3
-
 § 31
-1
 
 Rechte und Pflichten
 
-Private haben unter Vorbehalt von § 28 keine polizeilichen Befugnisse.
+1 Private haben unter Vorbehalt von § 28 keine polizeilichen Befugnisse.
 
-Wer gewerbsmässig Bewachungsaufträge ausführt, ist unter Vorbehalt des Zeugnisverweigerungsrechts
+2 Wer gewerbsmässig Bewachungsaufträge ausführt, ist unter Vorbehalt des Zeugnisverweigerungsrechts
+
 gemäss den Bestimmungen der Strafprozessordnung zur Zusammenarbeit mit der Kantonspolizei
 verpflichtet.
-2
 
-Wer ohne Bewilligung gewerbsmässig Bewachungsaufträge ausführt oder den in den Auflagen zur
+3 Wer ohne Bewilligung gewerbsmässig Bewachungsaufträge ausführt oder den in den Auflagen zur
+
 Bewilligung festgehaltenen Pflichten nicht nachkommt, wird, auch bei fahrlässiger Begehung, mit Busse
-bestraft. 5c
-3
+bestraft. 9
 
 VII. Gebühren
 § 32
-Die Kantonspolizei erhebt Gebühren gemäss den Bestimmungen des Gebührengesetzes vom 14. September
-1993 6 .
-1
+1 Die Kantonspolizei erhebt Gebühren gemäss den Bestimmungen des Gebührengesetzes vom 14. September
 
-2
+1993 10 .
 
-Insbesondere kann sie
+2 Insbesondere kann sie
 
 a. für ihre Aufwendungen bei Grossveranstaltungen, die einen aufwendigen Ordnungsdienst,
 Verkehrsmassnahmen oder Polizeischutz erfordern, von den Veranstalterinnen und Veranstaltern eine
@@ -630,9 +569,7 @@ b. ausserordentliche Aufwendungen, die bei einem Polizeieinsatz entstehen, namen
 vorsätzlich oder grobfahrlässig verursacht werden oder wenn sie in überwiegend privatem Interesse liegen,
 der Verursacherin oder dem Verursacher in Rechnung stellen.
 
-3
-
-Der Regierungsrat regelt das Nähere in einer Verordnung.
+3 Der Regierungsrat regelt das Nähere in einer Verordnung.
 
 VIII. Schlussbestimmungen
 § 33
@@ -645,18 +582,14 @@ Jahres nach Inkrafttreten dieses Gesetzes eine Bewilligung für ihre Tätigkeit 
 
 Aufhebung eines Erlasses
 
-Das Gesetz über die Kantonspolizei vom 1. Dezember 1969 7 wird aufgehoben.
+Das Gesetz über die Kantonspolizei vom 1. Dezember 1969 11 wird aufgehoben.
 § 35
 
 Inkrafttreten
 
-1
+1 Der Regierungsrat bestimmt das Inkrafttreten. 12
 
-Der Regierungsrat bestimmt das Inkrafttreten. 8
-
-2
-
-Das Gesetz unterliegt dem fakultativen Referendum. 9
+2 Das Gesetz unterliegt dem fakultativen Referendum. 13
 
 Luzern, 27. Januar 1998
 
@@ -670,19 +603,20 @@ Der Staatsschreiber: Viktor Baumeler
 3 SRL Nr. 305. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 4 SRL Nr. 357
 5 Eingefügt durch Informatikgesetz vom 7. März 2005, in Kraft seit dem 1. Juli 2005 (G 2005 87).
-5a Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
-5b Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G
-2006 277).
-5c Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G
-2006 277).
-6 SRL Nr. 680
-7 G XVII 553 (SRL Nr. 350)
-8 Der Regierungsrat beschloss am 2. Juli 1998 (K 1998 1759), das Gesetz mit Ausnahme der §§ 22 und 23 und der §§ 29–31, die er auf den
-1. Januar 1999 in Kraft setzte, auf den 1. August 1998 in Kraft zu setzen. Das alte Kantonspolizeigesetz wurde damit auf den 1. August
+6 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
+7 Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006
+277).
+8 Aufgehoben durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+9 Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006
+277).
+10 SRL Nr. 680
+11 G XVII 553 (SRL Nr. 350)
+12 Der Regierungsrat beschloss am 2. Juli 1998 (K 1998 1759), das Gesetz mit Ausnahme der §§ 22 und 23 und der §§ 29–31, die er auf
+den 1. Januar 1999 in Kraft setzte, auf den 1. August 1998 in Kraft zu setzen. Das alte Kantonspolizeigesetz wurde damit auf den 1. August
 1998 aufgehoben, ausgenommen dessen §§ 18–21, die gemäss Beschluss des Regierungsrates auf den 1. Januar 1999 aufgehoben wurden,
 und ausgenommen die Normen betreffend die Stadtpolizei Luzern, die erst mit dem Beschluss des Regierungsrates vom 24. März 2000 (G
 2000 169) auf den 15. April 2000 aufgehoben wurden.
-9 Die Referendumsfrist lief am 1. April 1998 unbenützt ab (K 1998 1759).
+13 Die Referendumsfrist lief am 1. April 1998 unbenützt ab (K 1998 1759).
 
 Tabelle der Änderungen des Gesetzes über die Kantonspolizei vom 27. Januar 1998 (G 1998 233)
 Nr. der
@@ -699,8 +633,11 @@ Strafprozess11. 9. 06
 ordnung, Änderung
 Änderung
 11. 9. 06
+Änderung
+10. 9. 07
 
 3.
+4.
 
 Datum
 
@@ -730,11 +667,15 @@ eingefügt
 geändert
 
 K 2006 2196
+K 2007 2468
 
 G 2006 316
+G 2007 342
 
 § 4a
+§ 23
 
+geändert
 geändert
 
 1
