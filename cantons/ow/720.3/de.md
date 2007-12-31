@@ -3,176 +3,152 @@ jurisdiction: "OW"
 number: "720.3"
 title: "Gesetz über den Bau und Unterhalt der Kantonsstrassen"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/66642/de"
+version: "2008-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/720.3/versions/1707/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12950"
-format: "pdf"
+format: "lexwork"
 ---
 
 720.3
-Gesetz
-über den Bau und Unterhalt der Kantonsstrassen
-(Kantonsstrassengesetz) 1
-vom 11. Mai 19582
 
-Das Volk des Kantons Unterwalden ob dem Wald
-erlässt,
-in der Absicht, für den Neu- und Ausbau der Kantonsstrassen Richtlinien
-aufzustellen und das kantonale Strassennetz den Anforderungen des
-Verkehrs anzupassen,
-gestützt auf Artikel 12 der Kantonsverfassung3,
+Gesetz<br>über den Bau und Unterhalt der Kantonsstrassen \*
+
+(Kantonsstrassengesetz, KSG)
+
+vom 11.05.1958 (Stand 01.01.2008)
+
+Das Volk des Kantons Unterwalden ob dem Wald erlässt,
+
+in der Absicht, für den Neu- und Ausbau der Kantonsstrassen Richtlinien aufzustellen und das kantonale Strassennetz den Anforderungen des Verkehrs anzupassen,
+
+gestützt auf Artikel 12 der Kantonsverfassung[^1],
+
 auf Antrag des Kantonsrates,
+
 folgendes Gesetz:
 
-I. Allgemeine Grundsätze
-Art. 14
-1
+# 1. Allgemeine Grundsätze
 
-Dieses Gesetz gilt für die Kantonsstrassen und, soweit keine
-bundesrechtlichen Bestimmungen entgegenstehen, auch für die
-Nationalstrassen.
-2
+###### Art. 1 \*
 
-Änderungen am Netz der Kantonsstrassen werden unter Vorbehalt der
-Ausgabenbefugnisse von Volk und Kantonsrat und der Zustimmung der
-betreffenden Gemeinde vom Regierungsrat festgelegt.5
-Art. 2
-1
+<sup>1</sup> Dieses Gesetz gilt für die Kantonsstrassen und, soweit keine bundesrechtlichen Bestimmungen entgegenstehen, auch für die Nationalstrassen.
 
-Die Kantonsstrassen werden nach Massgabe dieses Gesetzes ausgebaut.
+<sup>2</sup> Änderungen am Netz der Kantonsstrassen werden unter Vorbehalt der Ausgabenbefugnisse von Volk und Kantonsrat und der Zustimmung der betreffenden Gemeinde vom Regierungsrat festgelegt. \*
 
-2
+###### Art. 2
 
-Das Bauprogramm bedarf der jeweiligen Genehmigung durch den
-Kantonsrat.
+<sup>1</sup> Die Kantonsstrassen werden nach Massgabe dieses Gesetzes ausgebaut.
 
-II. Richtlinien für den Strassenausbau
-Art. 3
-1
+<sup>2</sup> Das Bauprogramm bedarf der jeweiligen Genehmigung durch den Kantonsrat.
 
-Die Linienführung und die Ausbaugrösse neu zu erstellender
-Kantonsstrassen werden unter Berücksichtigung der Verkehrswichtigkeit der
-Strassen vom Kantonsrat bestimmt. Die Gemeindebehörden sind dazu
-anzuhören.
-2
-Der Regierungsrat regelt Einzelheiten des Strassenbaus, soweit darüber
-die Strassenverordnung6 nichts anderes bestimmt.7
+# 2. Richtlinien für den Strassenausbau
 
-Art. 4
-1
+###### Art. 3
 
-Für die Neuanlage und den Ausbau der Kantonsstrassen
-Strassenpläne mit allgemeiner Verbindlichkeit aufzustellen.
+<sup>1</sup> Die Linienführung und die Ausbaugrösse neu zu erstellender Kantonsstrassen werden unter Berücksichtigung der Verkehrswichtigkeit der Strassen vom Kantonsrat bestimmt. Die Gemeindebehörden sind dazu anzuhören.
 
-sind
+<sup>2</sup> Der Regierungsrat regelt Einzelheiten des Strassenbaus, soweit darüber die Strassenverordnung[^2] nichts anderes bestimmt. \*
 
-2
-Über die Planauflage, das Einspracheverfahren und die Enteignung gelten
-die Bestimmungen der Strassenverordnung.
-3
-Der Regierungsrat bestimmt, ob eine Zwangsenteignung nach kantonalen
-oder eidgenössischen Bestimmungen zu erfolgen hat.
+###### Art. 4
 
-Kantonsstrassengesetz
+<sup>1</sup> Für die Neuanlage und den Ausbau der Kantonsstrassen sind Strassenpläne mit allgemeiner Verbindlichkeit aufzustellen.
 
-720.3
+<sup>2</sup> Über die Planauflage, das Einspracheverfahren und die Enteignung gelten die Bestimmungen der Strassenverordnung.
 
-Art. 5
-Handelt es sich um Strassenneu- und -ausbauten, an die Bundesbeiträge
-ausgerichtet werden, so sind die vom Bund zur Bedingung gemachten
-Ausbauvorschriften massgebend.
-Art. 68
+<sup>3</sup> Der Regierungsrat bestimmt, ob eine Zwangsenteignung nach kantonalen oder eidgenössischen Bestimmungen zu erfolgen hat.
 
-Art. 7
-Der Regierungsrat kann das seitliche Zutritts- oder Zufahrtsrecht auf
-wichtigen Strassenzügen beschränken. Jede Aufhebung, Einschränkung
-oder Verlegung eines bestehenden Wegrechtes, die für den berechtigten
-Grundstückeigentümer von Nachteil ist, fällt zu Lasten des Kantons.
-Art. 8
-An Kantonsstrassen dürfen Garagen, Tankstellen und Behälter für flüssige
-Brenn- und Treibstoffe nur mit Bewilligung des Regierungsrates erstellt oder
-betrieben werden.
+###### Art. 5
 
-III. Finanzierungsbestimmungen
-Art. 99
-Art. 1010
-1
+<sup>1</sup> Handelt es sich um Strassenneu- und -ausbauten, an die Bundesbeiträge ausgerichtet werden, so sind die vom Bund zur Bedingung gemachten Ausbauvorschriften massgebend.
 
-Bau und Unterhalt der Kantonsstrassen und Nationalstrassen werden nach
-Abzug der Beiträge des Bundes und Dritter finanziert:
-a. durch die dem Kanton zukommenden allgemeinen und zusätzlichen
-Anteile am Reinertrag des Zolles auf Treibstoffen für motorische Zwecke,
-b. durch einen Teil des Reinertrages der Verkehrsabgaben,
-c. durch Entnahme aus zweckgebundenen Rückstellungen,
-d. durch Bevorschussung aus allgemeinen Mitteln, soweit es sich um
-Ausgaben für den Neu- und Ausbau handelt. Diese Vorschüsse werden,
-sobald wieder Mittel aus Buchstabe a und b zur Verfügung stehen,
-zurückbezahlt.
-Der Kantonsrat bestimmt jährlich im Staatsvoranschlag, welche Mittel für
-den Bau und welche für den Unterhalt eingesetzt werden.
-2
+###### Art. 6 \* …
 
-Der Kantonsrat kann durch Verordnung11 höchstens 70 % der Einnahmen
-aus dem zusätzlichen Kantonsanteil am Reinertrag des Zolles auf
-Treibstoffen für motorische Zwecke für den Ausbau und Unterhalt der
-verkehrswichtigen Gemeindestrassen und den Unterhalt der übrigen dem
-Motorfahrzeugverkehr geöffneten Strassen zur Verfügung stellen.
-Art. 1112
+###### Art. 7
 
-Art. 12
-Über die Verwendung der bewilligten Kredite ist gesondert Rechnung zu
-führen.
+<sup>1</sup> Der Regierungsrat kann das seitliche Zutritts- oder Zufahrtsrecht auf wichtigen Strassenzügen beschränken. Jede Aufhebung, Einschränkung oder Verlegung eines bestehenden Wegrechtes, die für den berechtigten Grundstückeigentümer von Nachteil ist, fällt zu Lasten des Kantons.
 
-Kantonsstrassengesetz
+###### Art. 8
 
-720.3
+<sup>1</sup> An Kantonsstrassen dürfen Garagen, Tankstellen und Behälter für flüssige Brenn- und Treibstoffe nur mit Bewilligung des Regierungsrates erstellt oder betrieben werden.
 
-IV. Schlussbestimmungen
-Art. 13
-Der Regierungsrat wird mit dem Vollzug beauftragt. Er erstattet dem
-Kantonsrat alljährlich Bericht über die Verwendung der Kredite.
-Art. 14
-Dieses Gesetz tritt rückwirkend auf den 1. Januar 1958 in Kraft.
-Art. 15
-Das Gesetz über den Ausbau der Kantonsstrassen vom 3. Mai 193613 und
-dessen Abänderungen und Ergänzungen vom 13. Mai 194514, 14. Mai
-195015 und 10. Mai 195316 werden aufgehoben.
+# 3. Finanzierungsbestimmungen
 
-1
-2
+###### Art. 9 \* …
 
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
+###### Art. 10 \*
 
-Fassung gemäss Nachtragsgesetz vom 13. März 1977
-LB IX, 470; geändert durch das Baugesetz vom 4. Juni 1972, in Kraft seit 4. Juni 1972
-(LB XIII, 347), das Nachtragsgesetz vom 13. März 1977, in Kraft seit 1. Januar 1977
-(LB XVI, 12), und das Gesetz über die Bereinigung der amtlichen Gesetzessammlung
-(Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (ABl 2007,
-420)
-LB IV, 21
-Fassung gemäss Nachtragsgesetz vom 13. März 1977
-Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 11.)
-GDB 720.11
-Geändert durch Nachtragsgesetz vom 13. März 1977
-Aufgehoben durch Art. 31 Abs. 2 des Baugesetzes vom 4. Juni 1972
-Aufgehoben durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 11.)
-Fassung gemäss Nachtragsgesetz vom 13. März 1977
-Siehe Strassenbeitragsverordnung (GDB 720.31)
-Aufgehoben durch Nachtragsgesetz vom 13. März 1977
-LB VII, 215
-LB VIII, 81
-LB VIII, 368
-LB IX, 148
+<sup>1</sup> Bau und Unterhalt der Kantonsstrassen und Nationalstrassen werden nach Abzug der Beiträge des Bundes und Dritter durch einen Teil des Reinertrags der Verkehrsabgaben finanziert.
+
+<sup>2</sup> Der Kantonsrat bestimmt jährlich im Staatsvoranschlag, welche Mittel für den Bau und welche für den Unterhalt eingesetzt werden.
+
+###### Art. 11 \* …
+
+###### Art. 12
+
+<sup>1</sup> Über die Verwendung der bewilligten Kredite ist gesondert Rechnung zu führen.
+
+# 4. Schlussbestimmungen
+
+###### Art. 13
+
+<sup>1</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er erstattet dem Kantonsrat alljährlich Bericht über die Verwendung der Kredite.
+
+###### Art. 14
+
+<sup>1</sup> Dieses Gesetz tritt rückwirkend auf den 1. Januar 1958 in Kraft.
+
+###### Art. 15
+
+<sup>1</sup> Das Gesetz über den Ausbau der Kantonsstrassen vom 3. Mai 1936[^3] und dessen Abänderungen und Ergänzungen vom 13. Mai 1945[^4], 14. Mai 1950[^5] und 10. Mai 1953[^6] werden aufgehoben.
+
+**Informationen zum Erlass**
+
+Ursprüngliche Fundstelle: OGS 1958, 183
+
+geändert durch
+
+- das Baugesetz vom 4. Juni 1972, in Kraft seit 4. Juni 1972 (OGS 1973, 14),
+- das Nachtragsgesetz vom 13. März 1977, in Kraft seit 1. Januar 1977 (OGS 1978, 3),
+- das Gesetz über die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (OGS 2007, 13),
+- das Gesetz über die Umsetzung der Neuverteilung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) vom 29. Juni 2007, in Kraft seit 1. Januar 2008 (OGS 2007, 38)
+
+OGS 1958, 183
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 11.05.1958 | 01.01.1958 | Erlass | Erstfassung | OGS 1958, 183 |
+| 04.06.1972 | 04.06.1972 | Art. 6 | aufgehoben | OGS 1973, 14 |
+| 13.03.1977 | 01.01.1977 | Erlasstitel | geändert | OGS 1978, 3 |
+| 13.03.1977 | 01.01.1977 | Art. 1 | totalrevidiert | OGS 1978, 3 |
+| 13.03.1977 | 01.01.1977 | Art. 3 Abs. 2 | geändert | OGS 1978, 3 |
+| 13.03.1977 | 01.01.1977 | Art. 9 | totalrevidiert | OGS 1978, 3 |
+| 13.03.1977 | 01.01.1977 | Art. 10 | totalrevidiert | OGS 1978, 3 |
+| 13.03.1977 | 01.01.1977 | Art. 11 | aufgehoben | OGS 1978, 3 |
+| 15.03.2007 | 01.08.2007 | Art. 1 Abs. 2 | geändert | OGS 2007, 13 |
+| 15.03.2007 | 01.08.2007 | Art. 9 | aufgehoben | OGS 2007, 13 |
+| 29.06.2007 | 01.01.2008 | Art. 10 | totalrevidiert | OGS 2007, 38 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 11.05.1958 | 01.01.1958 | Erstfassung | OGS 1958, 183 |
+| Erlasstitel | 13.03.1977 | 01.01.1977 | geändert | OGS 1978, 3 |
+| Art. 1 | 13.03.1977 | 01.01.1977 | totalrevidiert | OGS 1978, 3 |
+| Art. 1 Abs. 2 | 15.03.2007 | 01.08.2007 | geändert | OGS 2007, 13 |
+| Art. 3 Abs. 2 | 13.03.1977 | 01.01.1977 | geändert | OGS 1978, 3 |
+| Art. 6 | 04.06.1972 | 04.06.1972 | aufgehoben | OGS 1973, 14 |
+| Art. 9 | 13.03.1977 | 01.01.1977 | totalrevidiert | OGS 1978, 3 |
+| Art. 9 | 15.03.2007 | 01.08.2007 | aufgehoben | OGS 2007, 13 |
+| Art. 10 | 13.03.1977 | 01.01.1977 | totalrevidiert | OGS 1978, 3 |
+| Art. 10 | 29.06.2007 | 01.01.2008 | totalrevidiert | OGS 2007, 38 |
+| Art. 11 | 13.03.1977 | 01.01.1977 | aufgehoben | OGS 1978, 3 |
+
+[^1]: OGS 1909, 6
+[^2]: GDB 720.11
+[^3]: OGS 1943, 42
+[^4]: OGS 1950, 26
+[^5]: OGS 1950, 119
+[^6]: OGS 1958, 53
