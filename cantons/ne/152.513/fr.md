@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.513"
 title: "Règlement général d'application de la loi sur le statut de la fonction publique dans l'enseignement"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/54899/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/54900/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10326"
 format: "pdf"
 ---
@@ -17,6 +17,9 @@ décembre
 Règlement général
 d'application de la loi sur le statut de la fonction publique
 dans l'enseignement (RSten)
+
+Etat au
+1er janvier 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -70,6 +73,7 @@ scolaires, pour les membres de la direction et du personnel enseignant des
 établissements d'enseignement public créés par une ou plusieurs
 communes ou par d'autres personnes morales et reconnus par l'Etat; ces
 actes de nomination sont soumis à la ratification du Conseil d'Etat.
+
 FO 2005 No 100
 1)
 RSN 152.510
@@ -121,7 +125,7 @@ d) absence d'offre publique d'emploi.
 Dispositions
 particulières
 
-Art. 8 1Dans la règle, les parents ou alliés jusqu'au deuxième degré
+Art. 82) 1Dans la règle, les parents ou alliés jusqu'au deuxième degré
 inclusivement, ainsi que les personnes unies par le mariage, les partenaires
 enregistrés ou les personnes vivant en ménage commun, ne sont pas engagés
 à des fonctions établissant entre eux des rapports de subordination immédiate.
@@ -132,6 +136,10 @@ atteinte, à qualifications et circonstances personnelles équivalentes, les
 candidatures de personnes du sexe sous-représenté sont particulièrement
 prises en considération.
 3
+
+Pour les postes à responsabilités, à qualifications et compétences
+professionnelles équivalentes, la priorité sera donnée au sexe sousreprésenté.
+4
 
 Pour autant que l'organisation du travail le permette, les demandes
 d'occupation à temps partiel sont examinées favorablement.
@@ -150,9 +158,16 @@ Elle est en outre diffusée sur le ou les sites internet de l'Etat.
 Avec l'autorisation du département, des offres publiques d'emploi peuvent être
 publiées dans les principaux quotidiens du canton, dans d'autres quotidiens ou
 des revues spécialisées.
+2)
+
+2
+
+Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
+
+152.513
 2. Contenu
 
-Art. 10
+Art. 103)
 
 1
 
@@ -160,12 +175,13 @@ La publication ou la diffusion doivent:
 
 a) indiquer le poste vacant ou à repourvoir, sa nature, les activités qu'il
 implique, la date d'entrée en fonction, la formation professionnelle exigée,
-2
-
-152.513
 les compétences nécessaires et les autres conditions particulières
 éventuellement requises;
-b) accorder aux candidat-e-s un délai de 14 jours au moins dès la date de la
+b) décliner systématiquement au masculin et au féminin et en toutes lettres la
+fonction;
+c) indiquer, pour les postes à responsabilités, que les candidatures féminines
+sont vivement encouragées;
+d) accorder aux candidat-e-s un délai de 14 jours au moins dès la date de la
 première publication pour postuler.
 2
 
@@ -224,6 +240,13 @@ Une suppléance est désignée pour chaque membre, afin notamment
 d'assurer que la personne concernée ne sera pas entendue par un collègue ou
 un membre de l'autorité scolaire dont elle dépend.
 
+3)
+
+Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
+
+3
+
+152.513
 CHAPITRE 4
 Charges d'enseignement et dispositions d'organisation
 Direction d'école
@@ -242,9 +265,7 @@ de
 3
 
 La tâche de direction comprend notamment:
-3
 
-152.513
 a) le contrôle de la qualité et de la régularité de l'enseignement ainsi que de
 l'application des programmes, et du respect des règlements d'examens et
 de promotions en particulier;
@@ -292,6 +313,10 @@ l'enseignement. Il est fixé pour chaque fonction par le Conseil d'Etat.
 Selon les besoins, le personnel enseignant assiste, d'entente avec l'autorité
 scolaire ou la direction d'école compétente, à des cours de perfectionnement,
 de formation continue à des fins professionnelles et de formation continue en
+
+4
+
+152.513
 général (ci-après: la formation continue) organisés par le département ou
 d'autres instances reconnues.
 4
@@ -306,12 +331,8 @@ Pour d'autres obligations liées à l'enseignement, un cahier des charges est
 établi par l'autorité, après consultation du personnel concerné.
 Charge horaire
 
-4
-
 Art. 16 1La charge horaire de chaque enseignant-e est fixée par l'autorité,
 conformément à la législation scolaire et à la nature du poste.
-
-152.513
 2
 
 Les périodes ont en règle générale une durée de 45 minutes.
@@ -369,13 +390,17 @@ soumise à la ratification du Conseil d'Etat.
 
 Dès que leur titularisation à temps partiel est intervenue, les enseignants
 intéressés ne peuvent revenir à une activité à temps complet que si un poste
+
+5
+
+152.513
 devient vacant dans leur ressort scolaire ou, le cas échéant, en présentant leur
 candidature dans un autre ressort.
 Duo
 
 Art. 20 L'enseignement en duo dans l'enseignement primaire et à l'école
 enfantine est régi par l'arrêté concernant l'enseignement à temps partiel dans
-les écoles primaires, du 11 décembre 19892).
+les écoles primaires, du 11 décembre 19894).
 
 Décharge pour
 raison d'âge
@@ -383,14 +408,6 @@ raison d'âge
 Art. 21 1Le personnel enseignant est déchargé par l'autorité d'une période
 hebdomadaire dès l'âge de 55 ans révolus et de trois périodes hebdomadaires
 dès l'âge de 60 ans révolus.
-
-2)
-
-RSN 410.420.12
-
-5
-
-152.513
 2
 
 Pour certaines catégories de maîtres de l'enseignement professionnel, en
@@ -448,11 +465,19 @@ En cas d'absence prolongée, un nouveau certificat médical sera produit
 chaque mois. L'avis du médecin cantonal ou d'un médecin-conseil peut en tout
 temps être requis par la Caisse cantonale de remplacement du personnel des
 établissements d'enseignement public (ci-après: la Caisse de remplacement).
+
+4)
+
+6
+
+RSN 410.420.12
+
+152.513
 4
 
 Le médecin cantonal et le médecin-conseil peuvent être récusés
 conformément aux articles 11 et 12 de la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19793).
+administratives (LPJA), du 27 juin 19795).
 5
 
 Les frais résultant de l'examen médical sont à la charge de la Caisse de
@@ -467,14 +492,6 @@ charge publique
 Art. 26 1L'enseignant-e qui désire exercer une charge publique doit en
 informer l'autorité, et lui indiquer notamment l'organisme concerné, la charge
 visée et le temps approximatif nécessaire à son exercice.
-
-3)
-
-6
-
-RSN 152.130
-
-152.513
 2
 
 Le service dont relève l'établissement reçoit communication des données
@@ -530,6 +547,14 @@ versement de tout ou partie de l'allocation complémentaire, celle-ci est versé
 
 Lorsqu'un ayant droit exerce une activité partielle auprès de plusieurs
 employeurs visés par le présent règlement, l'allocation complémentaire est
+
+5)
+
+RSN 152.130
+
+7
+
+152.513
 versée par celui qui sert l'allocation familiale ou, à défaut, par celui auprès
 duquel s'exerce l'activité principale.
 
@@ -545,9 +570,6 @@ allocations complémentaires et les allocations familiales.
 Lorsque l'ayant droit n'a pas consacré tout son temps à sa fonction, la prime
 de fidélité est fixée proportionnellement au taux d'activité moyen des dix
 dernières années.
-7
-
-152.513
 Modalités
 d'application
 
@@ -599,14 +621,15 @@ Limitation des frais Art. 35 1Les personnes
 et utilisation des
 déplacements.
 transports publics
+2
 
 concernées veillent à limiter leurs frais de
 
-2
-
 Elles utilisent prioritairement les possibilités offertes par les entreprises de
 transport public.
+8
 
+152.513
 Utilisation d'un
 véhicule privé
 
@@ -627,9 +650,6 @@ ou à la conductrice en cause.
 
 Le cas des personnes relevant d'une autorité communale est réservé.
 
-8
-
-152.513
 Indemnités de
 transport, de
 subsistance et de
@@ -696,6 +716,9 @@ Art. 42 Les indemnités de présence et rétributions par mandat d'auteur
 servies aux membres du personnel enseignant sont fixées selon un barème
 arrêté par le département.
 
+9
+
+152.513
 Directives du
 département
 
@@ -712,10 +735,6 @@ mensuelle
 Art. 44 1Les tâches complémentaires liées à la conduite de la classe,
 correspondant à une norme minimale de deux heures hebdomadaires et
 définies par le cahier des charges des membres du personnel enseignant des
-
-9
-
-152.513
 institutions, donnent droit à une allocation mensuelle de 160 francs, allocation
 de renchérissement en sus.
 2
@@ -772,7 +791,7 @@ enseignant.
 Congés de courte
 durée
 
-Art. 50
+Art. 506)
 
 1
 
@@ -781,21 +800,26 @@ L'autorité accorde un congé payé notamment dans les cas suivants:
 a) en cas de mariage de la personne concernée: 3 jours;
 b) en cas de décès du conjoint, d'un partenaire enregistré, d'un parent ou allié
 du premier degré: 3 jours;
+6)
+
+10
+
+Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
+
+152.513
 c) en cas de décès d'un parent ou allié du deuxième degré: 1 à 3 jours;
-d) en cas de naissance d'un enfant, pour le père: 3 jours;
-e) en cas de déménagement: 1 jour.
+d) en cas de naissance d'un enfant, pour le père: 5 jours;
+e) en cas de déménagement: 1 jour;
+f) en cas de garde d’un enfant malade: 1 à 3 jours.
 2
 
 Si l'un de ces événements se produit pendant les vacances de la personne
 concernée ou un jour férié, aucun congé compensatoire n'est accordé.
 Autres congés
 
-10
-
 Art. 51 L'autorité est compétente pour accorder des congés payés ou non
 payés. Elle en fixe les modalités.
 
-152.513
 Congé de
 maternité
 
@@ -858,6 +882,10 @@ partielle
 
 Art. 56 1Avec l'accord de l'autorité, les enseignants en âge de prendre une
 retraite anticipée peuvent la prendre partiellement.
+
+11
+
+152.513
 2
 
 L'autorité en est informée dans les formes et délai prescrits à l'article 43 de la
@@ -880,9 +908,7 @@ de leur mise à la retraite ordinaire.
 2
 
 La demande précise la durée prévisible du prolongement d'activité.
-11
 
-152.513
 CHAPITRE 11
 Suppression de poste
 Modalités
@@ -931,6 +957,10 @@ l'honneur;
 d) le traitement de données illégales, par consultation, téléchargement,
 stockage ou diffusion;
 e) l'utilisation ou la copie non autorisée de logiciels;
+
+12
+
+152.513
 f) le téléchargement d'œuvres musicales, cinématographiques ou autres
 protégées par la loi fédérale du 9 octobre 1992 sur le droit d'auteur et les
 droits voisins.
@@ -948,9 +978,6 @@ Art. 62 Tout contrevenant aux règles qui précèdent s'expose à son exclusion
 du réseau, ainsi qu'aux sanctions administratives et pénales prévues par la
 législation en vigueur.
 
-12
-
-152.513
 CHAPITRE 13
 Liste des enseignants
 Liste des
@@ -1003,6 +1030,9 @@ concernant des cas précis aux autorités et établissements scolaires
 neuchâtelois, lorsque cette communication est nécessaire à l'exécution de leur
 tâche.
 
+13
+
+152.513
 CHAPITRE 14
 Dispositions finales
 Modification du
@@ -1010,7 +1040,7 @@ droit antérieur
 
 Art. 67 Le règlement d'exécution de la loi sur la Caisse cantonale de
 remplacement du personnel des établissements d'enseignement public, du 8
-mai 19874), est modifié comme suit:
+mai 19877), est modifié comme suit:
 Art. 6, note marginale, al. 1, première phrase, et 2
 1
 
@@ -1019,14 +1049,6 @@ maternité
 
 En cas de maternité, les indemnités servies par la caisse sont versées
 pendant quatre mois, soit 122 jours au maximum. (suite inchangée)
-
-4)
-
-RSN 410.423.10
-
-13
-
-152.513
 2
 
 Le droit aux indemnités prend effet le jour de l'accouchement.
@@ -1034,20 +1056,20 @@ Le droit aux indemnités prend effet le jour de l'accouchement.
 Abrogation
 
 Art. 68 Sont abrogés:
-a) le règlement des enseignants, du 3 juillet 19965);
+a) le règlement des enseignants, du 3 juillet 19968);
 b) l'arrêté concernant le statut du personnel enseignant nommé exerçant une
-activité partielle dans les écoles publiques, du 19 décembre 19836);
+activité partielle dans les écoles publiques, du 19 décembre 19839);
 c) l'arrêté concernant les obligations des membres de la direction des écoles
-primaires et secondaires du degré inférieur, du 7 décembre 19877);
+primaires et secondaires du degré inférieur, du 7 décembre 198710);
 d) l'arrêté concernant l'enseignement à temps partiel dans les écoles
-enfantines publiques, du 11 décembre 19898);
+enfantines publiques, du 11 décembre 198911);
 e) l'arrêté relatif aux indemnités de présence et aux rétributions par mandat
 d'auteur servies aux membres du personnel enseignant des écoles
-cantonales et communales, du 17 février 19939);
+cantonales et communales, du 17 février 199312);
 f) l'article 4 et les articles 30, alinéa 2, et 32, alinéa 5, du règlement général
-d'application de la loi sur le statut de la fonction publique, du 9 mars 200510);
+d'application de la loi sur le statut de la fonction publique, du 9 mars 200513);
 g) les articles 9 à 12 et 20-21 du règlement concernant les indemnités versées
-aux titulaires de fonctions publiques, du 20 décembre 200211).
+aux titulaires de fonctions publiques, du 20 décembre 200214).
 
 Entrée en vigueur
 et publication
@@ -1063,21 +1085,23 @@ Le présent règlement entre en vigueur le 1er janvier 2006.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-5)
-
-FO 1996 N° 50
-RLN X 74
 7)
-RLN XIII 141
-8)
-RLN XIV 389
+
+RSN 410.423.10
+FO 1996 N° 50
 9)
-FO 1993 N° 30
+RLN X 74
 10)
-RSN 152.511
+RLN XIII 141
 11)
+RLN XIV 389
+12)
+FO 1993 N° 30
+13)
+RSN 152.511
+14)
 RSN 152.511.2
-6)
+8)
 
 14
 
