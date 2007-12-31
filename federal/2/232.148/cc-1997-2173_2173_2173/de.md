@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2173_2173_2173"
 title: "Gebührenordnung vom 28. April 1997 des Eidgenössischen Instituts für Geistiges Eigentum (IGE-GebO)"
 short: "IGE-GebO"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2173_2173_2173/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2173_2173_2173-20070101-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2173_2173_2173/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2173_2173_2173-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Gebührenordnung
 des Eidgenössischen Instituts für Geistiges Eigentum
 (IGE-GebO)
-vom 28. April 1997 (Stand am 21. November 2006)
+vom 28. April 1997 (Stand am 1. Januar 2008)
 Vom Bundesrat genehmigt am 17. September 1997
 
 Das Eidgenössische Institut für Geistiges Eigentum,
@@ -51,7 +51,7 @@ SR 231.2
 3
 SR 232.11
 4
-SR 232.12.
+SR 232.12
 5
 Neuer Ausdruck gemäss Ziff. I der V des IGE vom 11. März 2005, vom BR genehmigt
 am 25. Mai 2005 und in Kraft seit 1. Juli 2005 (AS 2005 2323). Diese Änd. ist im ganzen
@@ -214,12 +214,8 @@ Gewerblicher Rechtsschutz
 
 gänge innert der ersten sechs Monate nach Inkrafttreten dieser Gebührenordnung die
 Zahlungsfrist als eingehalten, wenn der Fehlbetrag bis zu dem vom Institut angegebenen Termin nachgezahlt wird.
-3 Für
+3 ...19
 
-Patentanmeldungen, die vor Inkrafttreten der Änderung vom 25. Oktober
-199519 der Patentverordnung vom 19. Oktober 197720 (PatV) eingereicht worden
-sind, ist keine Prüfungsgebühr im Sinne von Artikel 61a PatV zu zahlen. Artikel 71
-Absatz 3 PatV ist nicht anwendbar.
 Art. 10
 
 Inkrafttreten
@@ -227,18 +223,17 @@ Inkrafttreten
 Diese Gebührenordnung tritt am 1. Januar 1998 in Kraft.
 
 19
-20
 
 4
 
-AS 1995 5164. Diese Änderung trat am 1. Jan. 1996 in Kraft.
-SR 232.141
+Aufgehoben durch Ziff. VI der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
 232.148
 
 Gebühren des Eidgenössischen Instituts für Geistiges Eigentum
 
-Anhang21
+Anhang20
 (Art. 2 Abs. 1)
 
 I. Gebühren für Marken
@@ -251,8 +246,8 @@ Fr.
 Art. 28 Abs. 3
 Art. 18 Abs. 1
 
-MSchG22 Hinterlegungsgebühr
-MSchV23
+MSchG21 Hinterlegungsgebühr
+MSchV22
 
 550.–
 
@@ -337,7 +332,7 @@ Art. 45 Abs. 2
 Art. 8 Abs. 7
 
 MSchG
-MMP24
+MMP23
 
 Individuelle Gebühr für die Benennung der
 Schweiz
@@ -354,13 +349,15 @@ für die Erneuerung
 600.–
 50.–
 
+20
+
 21
 22
 23
-24
 
 Fassung gemäss Ziff. II der V des IGE vom 30. Aug. 2006, vom BR genehmigt am
-18. Okt. 2006 und in Kraft seit 1. Jan. 2007 (AS 2006 4487).
+18. Okt. 2006 (AS 2006 4487). Bereinigt gemäss Ziff. VI der V vom 22. Aug. 2007 zur
+formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 SR 232.11
 SR 232.111
 SR 0.232.112.4
@@ -380,7 +377,7 @@ Fr.
 
 Art. 17 Abs. 1
 
-DesV25
+DesV24
 
 Eintragungsgebühr
 
@@ -388,7 +385,7 @@ Art. 19 Abs. 2
 Art. 17 Abs. 2
 Bst. a
 
-DesG26
+DesG25
 
 – Grundgebühr für die erste Schutzperiode
 (1.–5. Jahr)
@@ -447,8 +444,8 @@ Weiterbehandlungsgebühr
 
 200.–
 
+24
 25
-26
 
 6
 
@@ -465,11 +462,11 @@ Artikel
 Gegenstand
 
 Art. 138 Abs. 1
-PatG27
+PatG26
 Bst. b
 Art. 17a Abs. 1
 Bst. a
-PatV28
+PatV27
 Art. 21 Abs. 3bis
 Bst. a
 PatV
@@ -502,39 +499,6 @@ für jeden Patentanspruch
 
 50.–
 
-Art. 139 Abs. 2 PatG
-Art. 17a Abs. 2
-PatV
-Bst. a
-Art. 21 Abs. 3bis
-PatV
-Bst. b
-Art. 55 Abs. 1 PatV
-Art. 60 Abs. 1
-PatV
-und 3
-PatV
-Art. 121
-Art. 125 Abs. 3
-PatV
-und 4
-
-Recherchengebühr
-
-1200.–
-
-Art. 17a Abs. 2
-PatV
-Bst. b
-Art. 21 Abs. 3bis
-PatV
-Bst. b
-Art. 61 Abs. 1 PatV
-
-Vorprüfungsgebühr
-
-600.–
-
 Art. 17a Abs. 1
 Bst. c
 PatV
@@ -545,25 +509,16 @@ Prüfungsgebühr
 
 500.–
 
-27
-28
-
-Fr.
-
-SR 232.14
-SR 232.141
-
-7
-
-232.148
-
-Gewerblicher Rechtsschutz
-
-Artikel
-
-Gegenstand
-
-Fr.
+Art. 17a Abs. 1
+Bst. e
+Art. 18–18d
+Art. 18 Abs. 3
+Art. 18a Abs. 3
+Art. 18c Abs. 3
+Art. 19a Abs. 4
+Art. 118 Abs. 2
+Art. 130 Abs. 2
+und 3
 
 Jahresgebühr
 – ab dem 7. Jahr nach der Anmeldung bis zum
@@ -607,24 +562,8 @@ teilweisen Verzichts
 
 500.–
 
-Art. 140h
-
-PatG
-
-Anmeldegebühr für ergänzende Schutzzertifikate
-
-2500.–
-
-Art. 17a Abs. 1
-Bst. e
-Art. 18–18d
-Art. 18 Abs. 3
-Art. 18a Abs. 3
-Art. 18c Abs. 3
-Art. 19a Abs. 4
-Art. 118 Abs. 2
-Art. 130 Abs. 2
-und 3
+26
+27
 
 PatV
 PatV
@@ -633,10 +572,35 @@ PatV
 PatV
 PatV
 PatV
+
+Fr.
 
 100.–
 
 PatV
+
+SR 232.14
+SR 232.141
+
+7
+
+232.148
+
+Gewerblicher Rechtsschutz
+
+Artikel
+
+Art. 140h
+
+Gegenstand
+
+PatG
+
+Fr.
+
+Anmeldegebühr für ergänzende Schutzzertifikate
+
+2500.–
 
 Art. 140h
 PatG
@@ -664,25 +628,15 @@ Artikel
 
 Art. 14 Abs. 2
 
-29
-
-8
-
-SR 231.2
-
 Gegenstand
 
-ToG29
-
-Anmeldegebühr
+ToG28
 
 Fr.
 
+Anmeldegebühr
+
 450.–
-
-232.148
-
-Gebühren des Eidgenössischen Instituts für Geistiges Eigentum
 
 V. Verschiedene Kanzleigebühren
 Gegenstand
@@ -698,15 +652,13 @@ nach Artikel 2 Absatz 2, nach Zeitaufwand
 – pro angebrochene Zeiteinheit von 5 Minuten
 Zuschlag bei dringlichen Aufträgen
 
+28
+
+8
+
+SR 231.2
+
 15.–
 
 bis zu 50 %
 der geschuldeten Gebühr
-
-9
-
-232.148
-
-10
-
-Gewerblicher Rechtsschutz
