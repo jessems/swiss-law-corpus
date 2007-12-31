@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "866.13"
 title: "Verordnung über die Gewährung der Nothilfe bei Ausschluss aus der Asylfürsorge"
 lang: "fr"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/101681/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/101689/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19791"
 format: "pdf"
 ---
@@ -17,18 +17,17 @@ sur l'octroi de l'aide d'urgence aux personnes relevant du domaine de
 l'asile exclues du système d'aide sociale (Ordonnance sur l'aide
 d'urgence, OAU)
 Le Conseil-exécutif du canton de Berne,
-vu l’article 88, alinéa 3 de la Constitution cantonale du 6 juin 1993 (ConstC) [RSB 101.1] et l’article 25,
-alinéa 3 de la loi fédérale du 26 mars 1931 sur le séjour et l’établissement des étrangers (LSEE) [RS
-142.20], [Teneur du 12. 4. 2006]
+vu l’article 88, alinéa 3 de la Constitution cantonale [ RSB 101.1] , l'article 124, alinéa 2 de la loi fédérale du
+16 décembre 2005 sur les étrangers (LEtr) [RS 142.20] et les articles 80 à 83a de la loi sur l'asile [RS
+142.31], [Teneur du 24. 10. 2007]
 sur proposition de la Direction de la police et des affaires militaires,
 arrête:
 
-Art. 1
+Art. 1 [Teneur du 24. 10. 2007]
 Objet
-La présente ordonnance règle la procédure de renvoi et l'octroi de l'aide d'urgence au sens de l'article 12
-de la Constitution fédérale de la Confédération suisse du 18 avril 1999 (cst.) [RS 101] pour les personnes
-dont la demande d'asile a fait l'objet d'une décision de non-entrée en matière en vertu des articles 32 à 34
-de la loi du 26 juin 1998 sur l'asile (LAsi) [RS 142.31] et dont le délai de départ est échu.
+La présente ordonnance règle la procédure de renvoi et d’octroi de l’aide d’urgence au sens de l’article 12
+de la Constitution fédérale de la Confédération suisse (cst.) [RS 101] pour les personnes pour lesquelles
+un renvoi a été prononcé en droit d’asile et dont le délai de départ est échu.
 Art. 2
 Contrôle d'identité
 1 La police exécute les mesures prévues aux articles 27 et 28 de la loi du 8 juin 1997 sur la police (LPol)
@@ -126,26 +125,28 @@ preuve de la collaboration que l’on peut raisonnablement exiger d’elles.
 déroger à l'article 5 et fixer le montant de l'aide d'urgence sur la base de leurs besoins individuels.
 Art. 8
 Groupes de personnes particuliers
-1 Les requérants d'asile frappés d'une décision de non-entrée en matière après avoir été attribués au
+1 Les requérants d’asile frappés d’une décision de renvoi après avoir été attribués au canton de Berne
 
-canton de Berne doivent quitter leur lieu d'hébergement dans les dix jours suivant son entrée en force.
-2 Pour les personnes frappées d'une décision de non-entrée en matière passée en force lors de l'entrée
+doivent quitter le lieu d’hébergement mis à leur disposition par l’intermédiaire de l’aide sociale dans les dix
+jours suivant l’entrée en force de la décision de renvoi. [Teneur du 24. 10. 2007]
+2 Pour les personnes frappées d’une décision de renvoi passée en force avant le 1er janvier 2008, l’OPM
 
-en vigueur de la présente ordonnance, l'OPM détermine au cas par cas quand elles doivent quitter leur
-lieu d'hébergement.
+détermine au cas par cas quand elles doivent quitter le lieu d’hébergement mis à leur disposition par
+l’intermédiaire de l’aide sociale. [Teneur du 24. 10. 2007]
 3 Les dispositions de la présente ordonnance sont applicables aux personnes visées par les alinéas 1 et 2
 
-dès qu'elles ont quitté leur lieu d'hébergement.
+dès qu'elles ont quitté le lieu d’hébergement mis à leur disposition par l’intermédiaire de l’aide sociale
+[Teneur du 24. 10. 2007] .
 Art. 9
 Monitoring
-1 L'OPM est responsable de la collecte et de l'administration des données requises pour le monitoring
+1 L’OPM est responsable de la collecte et de l’administration des données requises pour le monitoring
 
-prévu à l'article 14f, alinéa 3 LSEE et à l'article 15d de l'ordonnance du 11 août 1999 sur l'exécution du
-renvoi et de l'expulsion d'étrangers (OERE) [RS 142.281].
+prévu à l’article 30 de l’ordonnance fédérale 2 du 11 août 1999 sur l’asile relative au financement
+(ordonnance 2 sur l’asile, OA2) [RS 142.312]. [Teneur du 24. 10. 2007]
+
 2 Il transmet les données significatives qu'il a recueillies à l'Office fédéral des migrations [Teneur du 12. 4.
 
 2006].
-
 3 Les fournisseurs de prestations sanitaires et sociales ainsi que les autorités policières et judiciaires
 
 rendent compte à l'OPM, pour chaque acte concernant des personnes visées par l'article 1, des frais
@@ -153,9 +154,9 @@ encourus pour des prestations de soutien, des soins médicaux, un transport, une
 mesure administrative.
 Art. 10
 Entrée en vigueur
-1 La présente ordonnance entre en vigueur le 10 mai 2004. Sa validité est limitée à une période maximale
+1 La présente ordonnance entre en vigueur le 10 mai 2004. Elle est limitée au 31 décembre 2009. [Teneur
 
-de cinq ans à compter de son entrée en vigueur. [Teneur du 12. 4. 2006]
+du 24.10.2007]
 2 Elle est publiée en application des articles 7 et 8 de la loi du 18 janvier 1993 sur les publications
 
 officielles [RSB 103.1] (publication extraordinaire).
@@ -166,6 +167,8 @@ le chancelier: Nuspliger
 Appendice
 5. 5. 2004 O
 ROB 04–32; en vigueur dès le 10. 5. 2004
-Modification
+Modifications
 12.4.2006 O
 ROB 06–46, en vigueur dès le 1. 7. 2006
+24.10.2007 O
+ROB 07–121; en vigueur dès le 1. 1. 2008

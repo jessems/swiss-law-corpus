@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "866.13"
 title: "Verordnung über die Gewährung der Nothilfe bei Ausschluss aus der Asylfürsorge"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/101681/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/101689/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19791"
 format: "pdf"
 ---
@@ -15,18 +15,19 @@ format: "pdf"
 Verordnung über die Gewährung der Nothilfe bei Ausschluss aus der
 Asylfürsorge (Nothilfeverordnung, NHV)
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 88 Absatz 3 der Verfassung des Kantons Bern vom 6. Juni 1993 [BSG 101.1] und auf
-Artikel 25 Absatz 3 des Bundesgesetzes vom 26. März 1931 über Aufenthalt und Niederlassung der
-Ausländer (ANAG) [SR 142.20],
-auf Antrag der Polizei- und Militärdirektion, [Ingress Fassung vom 12. 4. 2006]
+gestützt auf Artikel 88 Absatz 3 der Verfassung des Kantons Bern [BSG 101.1] und auf Artikel 124 Absatz
+2 des Bundesgesetzes vom 16. Dezember 2005 über die Ausländerinnen und Ausländer (AuG [SR
+142.20]), Artikel 80 bis 83a des Asylgesetzes vom 26. Juni 1998 (AsylG [SR 142.31]), [Ingress Fassung vom
+24. 10. 2007]
+
+auf Antrag der Polizei- und Militärdirektion,
 beschliesst:
 
-Art. 1
+Art. 1 [Fassung vom 24. 10. 2007]
 Gegenstand
 Diese Verordnung regelt das Verfahren der Wegweisung und die Gewährung von Nothilfe nach Artikel 12
-der Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999 (BV) [SR 101] für
-Personen, auf deren Asylgesuch nach den Artikeln 32 bis 34 Asylgesetz vom 26. Juni 1998 (AsylG) [SR
-142.31] nicht eingetreten wurde und deren Ausreisefrist abgelaufen ist.
+der Bundesverfassung der Schweizerischen Eidgenossenschaft (BV [SR 101]) für Personen mit
+asylrechtlicher Wegweisung und abgelaufener Ausreisefrist.
 Art. 2
 Feststellung der Identität
 1 Bei Personen, die sich widerrechtlich auf dem Gebiet des Kantons Bern aufhalten, ergreift die
@@ -124,23 +125,23 @@ verhalten.
 Nothilfeleistungen in Abweichung zu Artikel 5 individuell aufgrund der besonderen Bedürfnisse fest.
 Art. 8
 Besondere Personengruppen
-1 Asyl Suchende, die nach der Zuweisung an den Kanton Bern einen Nichteintretensentscheid erhalten,
+1 Asyl Suchende, die nach der Zuweisung an den Kanton Bern einen Wegweisungsentscheid erhalten,
 
-haben die Asylstrukturen spätestens am zehnten Tag nach Eintritt der Rechtskraft des
-Nichteintretensentscheides zu verlassen.
-2 Bei Personen, die bei Inkrafttreten dieser Verordnung bereits einen rechtskräftigen
+haben die ihnen über die Sozialhilfe zur Verfügung gestellte Unterkunft spätestens am zehnten Tag nach
+Eintritt der Rechtskraft des Wegweisungsentscheids zu verlassen. [Fassung vom 24. 10. 2007]
+2 Bei Personen, die am 31. Dezember 2007 bereits einen rechtskräftigen Wegweisungsentscheid
 
-Nichteintretensentscheid besitzen, bestimmt das MIP in jedem Einzelfall, wann sie die Asylstrukturen zu
-verlassen haben.
-3 Für Personen nach den Absätzen 1 und 2 gelten nach dem Verlassen der Asylstrukturen die
+besitzen, bestimmt das MIP in jedem Einzelfall, wann sie die ihnen über die Sozialhilfe zur Verfügung
+gestellte Unterkunft zu verlassen haben. [Fassung vom 24. 10. 2007]
+3 Für Personen nach den Absätzen 1 und 2 gelten nach dem Verlassen der ihnen über die Sozialhilfe zur
 
-Bestimmungen dieser Verordnung.
+Verfügung gestellten Unterkunft [Fassung vom 24. 10. 2007] die Bestimmungen dieser Verordnung.
 Art. 9
 Monitoring
-1 Für die Erhebung und Verwaltung der Daten im Rahmen des Monitoring gemäss Artikel 14f Absatz 3
+1 Für die Erhebung und Verwaltung der Daten im Rahmen des Monitoring gemäss Artikel 30 der
 
-ANAG und Artikel 15d der Bundesverordnung vom 11. August 1999 über den Vollzug der Weg- und
-Ausweisung von ausländischen Personen (VVWA) [SR 142.281] ist das MIP zuständig.
+eidgenössischen Asylverordnung 2 vom 11. August 1999 über Finanzierungsfragen (Asylverordnung 2,
+AsylV 2 [SR 142.312]) [Fassung vom 24. 10. 2007] ist das MIP zuständig.
 2 Es sammelt die relevanten Daten und übermittelt sie dem Bundesamt für Migration. [Fassung vom 12. 4.
 
 2006]
@@ -152,9 +153,9 @@ Kosten, die durch Unterstützungsleistungen, medizinische Behandlung, Transport,
 administrativen Aufwand entstehen.
 Art. 10
 Inkrafttreten
-1 Diese Verordnung tritt am 10. Mai 2004 in Kraft. Sie ist auf längstens fünf Jahre ab Inkrafttreten befristet.
+1 Diese Verordnung tritt am 10. Mai 2004 in Kraft. Sie ist befristet bis zum 31. Dezember 2009. [Fassung
 
-[Fassung vom 12. 4. 2006]
+vom 24. 10. 2007]
 2 Sie ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18. Januar 1993 (PuG) [BSG
 
 103.1] amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
@@ -166,6 +167,8 @@ Der Staatsschreiber: Nuspliger
 Anhang
 5.5.2004 V
 BAG 04–32, in Kraft am 10. 5. 2004
-Änderung
+Änderungen
 12.4.2006 V
 BAG 06–46, in Kraft am 1. 7. 2006
+24.10.2007 V
+BAG 07–121, in Kraft am 1. 1. 2008
