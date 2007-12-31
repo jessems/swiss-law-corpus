@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "351.4"
 title: "Arrêté réglant l'organisation et les compétences des autorités administratives chargées de l'application et l'exécution des sanctions pénales des personnes adultes"
 lang: "fr"
-version: "2006-12-22"
-source: "https://www.lexfind.ch/tolv/188650/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/188651/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32650"
 format: "pdf"
 ---
@@ -19,6 +19,10 @@ réglant l'organisation et les compétences
 des autorités administratives chargées
 de l'application et l'exécution des sanctions pénales
 des personnes adultes
+
+Etat au
+er
+1 janvier 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 274 et suivants du code de procédure pénale neuchâtelois
@@ -181,7 +185,7 @@ vue de l’exécution du travail d’intérêt général (art. 39 CP).
 c. Peine en milieu
 stationnaire
 
-Art. 9
+Art. 92)
 
 1
 
@@ -204,53 +208,71 @@ i) autoriser le condamné à exécuter sa peine sous le régime de la semidéten
 Les modalités d'exécution sont réglées par arrêté;
 j) ordonner le transfert de la personne détenue dans un autre établissement
 ou un autre régime;
-k) autoriser la personne détenue à exécuter le solde de sa peine sous la forme
-de travail externe, ou sous la forme de travail et de logement externes (art.
-77a CP);
+
+2)
+
+Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
 
 3
 
 351.4
+k) autoriser la personne détenue à exécuter le solde de sa peine sous la forme
+de travail externe, ou sous la forme de travail et de logement externes (art.
+77a CP);
 l) arrêter les règles de conduite dans le cadre de la libération conditionnelle et
 assurer le contrôle du respect de celles-ci par l’autorité de probation (art. 93
 CP);
 m) rendre toutes les décisions de libération, notamment de libération
 conditionnelle (art. 86 et ss, 94 CP);
-n) décider de l'interruption de l’exécution de la peine et imposer les règles de
+n) se prononcer en matière de modification des conditions assortissant une
+libération conditionnelle (art. 95, al. 4, CP) dans les cas prévus à l’article 95,
+alinéa 3, CP;
+o) décider de l'interruption de l’exécution de la peine et imposer les règles de
 conduite nécessaires (art. 92 CP);
-o) imposer la mise en œuvre des traitements ambulatoires qui doivent être
+p) imposer la mise en œuvre des traitements ambulatoires qui doivent être
 suivis simultanément à l'exécution d'une peine privative de liberté.
 2
 
 Le service pénitentiaire saisit l'autorité judiciaire qui a statué dans la cause
 pour:
-a) proposer la prolongation de l’assistance de probation ou des règles de
-conduite (art. 87, al. 3, CP);
-b) l'informer au sens de l'article 95, alinéa 3, CP du non-respect des règles de
-conduite, en vue d'une décision fondée sur l'article 95, alinéa 4, CP;
-c) proposer d’ordonner la réintégration du condamné dans l’exécution de la
+a) proposer la prolongation de l'assistance de probation ou des règles de
+conduite dans les cas prévus à l'article 87, alinéa 3, CP;
+b) proposer d’ordonner la réintégration du condamné dans l’exécution de la
 peine (art. 95, al. 5, CP).
-d) proposer le changement de sanction au juge compétent lorsque les
+c) proposer le changement de sanction au juge compétent lorsque les
 conditions d'une mesure (art. 59 à 61 CP) paraissent réunies (art. 65 CP).
 d. Internement
 1. Compétences
 
-Art. 10 Le service pénitentiaire est compétent notamment pour:
+Art. 103) Le service pénitentiaire est compétent notamment pour:
 a) désigner l’établissement dans lequel le condamné sera placé (art. 64, al. 4,
 CP);
 b) établir la planification de l'exécution de la mesure (art. 90, al. 2, CP) et
 imposer les règles de conduite nécessaires;
-c) accorder des allégements, notamment des congés (art. 90, al. 4, 75a CP) et
-imposer les règles de conduite nécessaires;
-d) se prononcer sur la libération conditionnelle de l'internement (art. 64b, al. 1,
-CP). Il peut assortir sa décision d'une assistance de probation et des règles
-de conduite nécessaires (art. 64a, al. 5, CP);
-e) prononcer la libération définitive de la mesure (art. 64a, al. 5, CP);
-f) saisir le président de l'autorité judiciaire qui a statué dans la cause lorsque
+c) accorder des allégements, notamment des congés (art. 90, al. 4, 75a, CP)
+et imposer les règles de conduite nécessaires;
+d) se prononcer sur la libération conditionnelle de l'internement. Il peut assortir
+sa décision d'une assistance de probation et des règles de conduite
+nécessaires (art. 64a, al. 1, 64b, al. 1, CP);
+e) se prononcer en matière de modification des conditions assortissant une
+libération conditionnelle (art. 95, al. 4, CP) dans les cas prévus à l’article 95,
+alinéa 3, CP (art. 64a, al. 4, CP);
+f) prononcer la libération définitive de la mesure (art. 64a, al. 5, CP);
+g) proposer au juge qui a prononcé la mesure la révocation de la libération
+conditionnelle et la réintégration dans l'exécution de la mesure dans les cas
+prévus aux articles 64a, alinéa 3, et 95, alinéa 3, CP (art. 64a, al. 3 et 4,
+CP);
+h) saisir le président de l'autorité judiciaire qui a statué dans la cause lorsque
 les conditions d'une mesure (59 à 61 CP) paraissent réunies (65 CP).
-g) saisir le juge compétent lorsqu'il estime qu'une libération conditionnelle est
-envisageable (art. 64, al. 3, CP).
+3)
 
+4
+
+Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
+
+351.4
+i) saisir le juge compétent lorsqu'il estime qu'une libération conditionnelle est
+envisageable (art. 64, al. 3, CP).
 2. Examen initial
 
 Art. 11 Le service pénitentiaire examine au moins une fois tous les deux ans
@@ -265,9 +287,6 @@ Art. 12 Le service pénitentiaire examine au moins une fois par année et pour
 la première fois après une période de deux ans, si l'auteur peut être libéré
 conditionnellement de l'internement et, dans l'affirmative, quand il peut l'être.
 
-4
-
-351.4
 e. Autres mesures Art. 13
 
 Dans le cas où le condamné fait l’objet d’une interdiction d’exercer
@@ -336,7 +355,7 @@ neuchâteloise.
 Annexe
 à l'arrêté réglant l'organisation et les compétences
 des autorités administratives chargées de l'application et
-l'exécution des sanctions pénales des personnes adultes
+l'exécution des sanctions pénales des personnes adultes4)
 Organe
 compétent
 
@@ -447,15 +466,9 @@ CP)
 Cour de
 cassation
 
-1.12
-
-Prolonge l'assistance de probation ou les
-règles de conduite (art. 87, al. 3, CP)
-
-Cour de
-cassation
-
 1.1
+
+4)
 
 6
 
@@ -465,7 +478,17 @@ judiciaire qui a
 statué dans la
 cause
 
+Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
+
 351.4
+1.12
+
+Prolonge l'assistance de probation ou les
+règles de conduite (art. 87, al. 3, CP)
+
+Cour de
+cassation
+
 1.13
 
 Exerce les compétences prévues à
@@ -782,6 +805,17 @@ administratif
 
 7.8
 
+Se prononce en matière de modification
+des conditions assortissant la libération
+conditionnelle d'un internement (art. 64a,
+al. 4, CP);
+
+Département →
+Tribunal
+administratif
+
+7.9
+
 Lève l’interdiction d’exercer une
 profession, ou la limitation de sa durée
 ou son contenu (art. 67a, al. 3 à 5, CP)
@@ -790,7 +824,7 @@ Département →
 Tribunal
 administratif
 
-7.9
+7.10
 
 Autorise l'exécution anticipée (art. 75, al.
 2, CP)
@@ -799,7 +833,7 @@ Département →
 Tribunal
 administratif
 
-7.10
+7.11
 
 Rend une décision de placement (art. 76,
 80 CP)
@@ -808,7 +842,7 @@ Département →
 Tribunal
 administratif
 
-7.11
+7.12
 
 Autorise la personne détenue à exécuter
 le solde de sa peine sous la forme de
@@ -820,7 +854,7 @@ Département →
 Tribunal
 administratif
 
-7.12
+7.13
 
 Autorise le condamné à exécuter sa
 peine sous le régime de la semidétention (art. 77b CP), ou sous la forme
@@ -830,7 +864,7 @@ Département →
 Tribunal
 administratif
 
-7.13
+7.14
 
 Accorde des allégements dont
 notamment des congés (art. 84, al. 6,
@@ -840,7 +874,7 @@ Département →
 Tribunal
 administratif
 
-7.14
+7.15
 
 Rend toutes les décisions de libération,
 notamment de libération conditionnelle
@@ -850,7 +884,18 @@ Département →
 Tribunal
 administratif
 
-7.15
+7.16
+
+Se prononce en matière de modification
+des conditions assortissant une libération
+conditionnelle (art. 95, al. 4, CP) dans les
+cas prévus à l’article 95, alinéa 3, CP
+
+Département →
+Tribunal
+administratif
+
+7.17
 
 Accorde des allégements, notamment
 des congés (art. 90, al. 4, 75a CP) et
@@ -861,7 +906,7 @@ Département →
 Tribunal
 administratif
 
-7.16
+7.18
 
 Décide de l'interruption de l’exécution de
 la peine et impose les règles de conduite
@@ -871,7 +916,7 @@ Département →
 Tribunal
 administratif
 
-7.17
+7.19
 
 Arrête les règles de conduite dans le
 cadre de la libération conditionnelle et
@@ -882,7 +927,10 @@ Département →
 Tribunal
 administratif
 
-7.18
+9
+
+351.4
+7.20
 
 Décide l'ajournement des peines
 assorties d'un sursis partiel (art. 285
@@ -892,7 +940,7 @@ Département →
 Tribunal
 administratif
 
-7.19
+7.21
 
 Arrête les directives à l'appui des peines
 ajournées (art. 285 CPPN)
@@ -901,10 +949,7 @@ Département →
 Tribunal
 administratif
 
-9
-
-351.4
-7.20
+7.22
 
 Ajourne l'exécution de la sanction pénale
 jusqu'à la disparition du motif d'incapacité
@@ -915,7 +960,7 @@ Département →
 Tribunal
 administratif
 
-7.21
+7.23
 
 Ordonne le transfert de la personne
 détenue dans un autre établissement ou
