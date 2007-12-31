@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III B/2/1"
 title: "Gesetz über die Einführung des Schweizerischen Obligationenrechtes (Zivilgesetzbuch V. Teil) im Kanton Glarus"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/34820/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/34825/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7020"
 format: "pdf"
 ---
@@ -93,25 +93,12 @@ EG – OR
 
 III B/2/1
 
-Art. 11* 1)
-1 Zuständig
-
-für die öffentlichen Beurkundungen, die sich aufgrund des
-Rechtes über die Aktiengesellschaft, die Kommanditgesellschaft und die
-Gesellschaft mit beschränkter Haftung ergeben, sind die Staatskanzlei und
-die vom Obergericht nach Artikel 19 EG zum ZGB hiezu ermächtigten
-Anwälte.
-2 Indessen darf die beigezogene Urkundsperson weder als Verwaltungsrat
-noch als Aktionär noch als Träger des Rechtssitzes bei der Gesellschaft
-beteiligt sein, auf welche sich die Beurkundung bezieht.
-3 Für die Beurkundung der Bürgschaftserklärung sind zuständig die vom
-Obergericht zur öffentlichen Beurkundung ermächtigten Anwälte, die
-Staatskanzlei, die Gerichtskanzlei, die Ortsgemeindepräsidenten und die
-Ortsgemeindeschreiber.
-Art. 122)
-Zuständig für die sich aus dem Schweizerischen Obligationenrecht ergebenden Beglaubigungen sind die vom Obergericht zur öffentlichen Beurkundung ermächtigten Anwälte, die Staatskanzlei, die Gerichtskanzlei, die Ortsgemeindepräsidenten, Ortsgemeindeschreiber und Polizeiämter.
+Art. 11 und 12 **
+......
 Art. 13 *
-1 Das Vorverfahren bei der Gewährleistung im Viehhandel richtet sich nach der
+1
+
+Das Vorverfahren bei der Gewährleistung im Viehhandel richtet sich nach der
 bundesrätlichen Verordnung zu Artikel 202 OR vom 14. November 1911. Zuständige Behörde ist das Kantonsgerichtspräsidium (Art. 5 der Verordnung).
 2
 Der Hauptprozess über die Gewährleistung im Viehhandel ist im beschleunigten Verfahren zu erledigen (Art. 15 Abs. 2 der bundesrätlichen Verordnung
@@ -119,28 +106,11 @@ zu Art. 202 OR und Art. 297 ZPO).
 
 Zechschulden
 Art. 14
-1
-Zechschulden und Schulden aus dem Kleinverkauf geistiger Getränke sind
+1 Zechschulden und Schulden aus dem Kleinverkauf geistiger Getränke sind
+
 nur bis zum Betrage von 10 Franken klagbar (Art. 186 OR).
-2
-Ausgenommen sind Forderungen aus anderweitigem Wirtschaftsverkehr,
+2 Ausgenommen sind Forderungen aus anderweitigem Wirtschaftsverkehr,
 wie Handel mit Getränken, Bankette, Hochzeits-, Tauf- und Begräbnismähler und dergleichen, Verköstigung von kranken Personen oder Tischgängern.
-1) Abs. 1 bereinigt und Abs. 3 von der LBK beigefügt aus dem EG vom 2. Mai 1943 zum
-
-BG über die Revision des 20. Titels des OR: Die Bürgschaft (vgl. Art. 2 des erwähnten
-EG N 7 389).
-Für die öffentliche Beurkundung von Kaufverträgen über Grundstücke (Art. 216 OR)
-und Schenkungen von Grundstücken (Art. 243 Abs. 2 OR) gilt Art. 19 Bst. d EG ZGB
-(GS III B/1/1).
-2) Bereinigt durch die LBK
-
-7. 5. 2006 – 30/31
-
-3
-
-III B/2/1
-
-EG – OR
 
 Versteigerungen
 Art. 15
@@ -155,11 +125,24 @@ Form (Amtsblatt, Zeitung, Anschlag im Gemeindekasten) auszuschreiben.
 Die Versteigerungsbedingungen sind in allen Fällen vor der Versteigerung zu
 verlesen; bei Grundstücken ist ein Grundbuchauszug vorzulegen.
 Art. 18
-1 Nach erfolgtem Zuschlag (Art. 235 OR, Art. 714 ZGB) ist das Versteigerungsprotokoll aufzustellen, in dem bei Grundstücken den Bedingungen das
+1 Nach erfolgtem Zuschlag (Art. 235 OR, Art. 714 ZGB) ist das Versteige-
+
+rungsprotokoll aufzustellen, in dem bei Grundstücken den Bedingungen das
 Ergebnis beigefügt und die Urkunde von beiden Parteien unterschrieben
 wird.
-2
-Bei Fahrhabeversteigerungen kann das Protokoll in einem blossen Verzeichnis (Rodel) bestehen, das vom Leiter zu unterzeichnen ist.
+** Art. 11 und 12 aufgehoben LG 6. Mai 2007 per 1. Januar 2008 (Beurkundungsgesetz)
+
+1. 7. 2007– 32
+
+3
+
+III B/2/1
+
+EG – OR
+
+2 Bei
+
+Fahrhabeversteigerungen kann das Protokoll in einem blossen Verzeichnis (Rodel) bestehen, das vom Leiter zu unterzeichnen ist.
 
 Miete und Pacht
 Art. 19 *
@@ -173,14 +156,6 @@ auf sechs Monate gekündigt werden.
 2 Bei landwirtschaftlichen Pachtverträgen gelten als Herbst- und Frühjahrstermin nach Artikel 16 Absatz 3 des Bundesgesetzes über die landwirtschaftliche Pacht der 11. November und der 1. Mai.
 Art. 21– 30 **
 ......
-** Art. 21– 30 aufgehoben LG 6. Mai 2001 per 1. Januar 2002
-
-4
-
-EG – OR
-
-III B/2/1
-
 Art. 31 **
 ......
 
@@ -196,6 +171,16 @@ sich zum Bezogenen (resp. Domiziliaten Art. 994 und 1107 OR) zu begeben,
 den Wechsel oder Scheck zu präsentieren, den Mangel festzustellen und
 die Protesturkunde gemäss Artikel 1036 ff. OR auszufertigen.
 2 Die Protesturkunde ist dem Protestanten gegen Bezahlung der Protestkosten auszuhändigen.
+** Art. 21– 30 aufgehoben LG 6. Mai 2001 per 1. Januar 2002
+** Art. 31 aufgehoben LG 7. 5. 1989
+1) Bereinigt durch LBK
+
+4
+
+EG – OR
+
+III B/2/1
+
 Art. 34
 Der Protestbeamte führt als Protokoll über seine Verrichtungen das Protestbuch. Die Proteste sind auf dem amtlich festgestellten Formular auszufertigen.
 Art. 35
@@ -210,18 +195,6 @@ Bundesgesetzen (Zivilgesetzbuch) vorgeschriebenen Eintragungen zu
 geschehen haben.
 Art. 37 *
 Kantonale Aufsichtsbehörde über das Handelsregister ist das vom Regierungsrat bezeichnete Departement.
-** Art. 31 aufgehoben LG 7. 5. 1989
-1)
-Bereinigt durch LBK
-
-7. 5. 2006 – 30/31
-
-5
-
-III B/2/1
-
-EG – OR
-
 Art. 38
 Die Gemeinderäte sind verpflichtet, dem Handelsregisterführer auf dessen
 Verlangen alle nötigen Auskünfte zu erteilen über Tatsachen, welche nach
@@ -237,10 +210,23 @@ erhoben werden. Für die rechtliche Wirkung der Veröffentlichung ist ausschlies
 massgebend.
 Art. 411) *
 Die Ordnungsbussen wegen Unterlassung der Eintragung in das Handelsregister werden von dem für die Aufsicht zuständigen Departement ausgesprochen (Art. 943 OR).
+1)
+
+Bereinigt durch LBK
+
+1. 7. 2007– 32
+
+5
+
+III B/2/1
+
+EG – OR
+
 Art. 42 * 1)
 1 Im Übrigen gelten für die Führung des Handelsregisters die Artikel 927–943
 OR sowie die bundesrätlichen Verordnungen.
-2 Die vermögensrechtliche Verantwortlichkeit der Organe des Handelsregisters richtet sich nach dem Staatshaftungsgesetz vom 5. Mai 19912).
+2
+Die vermögensrechtliche Verantwortlichkeit der Organe des Handelsregisters richtet sich nach dem Staatshaftungsgesetz vom 5. Mai 19912).
 
 Schlussbestimmungen
 Art. 43
@@ -249,18 +235,6 @@ Mit seiner Annahme sind aufgehoben oder ersetzt:
 a. kantonale Vollziehungsverordnung zum Bundesgesetz über das Obligationenrecht, XXXIII. Titel betreffend Handelsregister und Handelsamtsblatt vom 23. Januar 1883;
 b. kantonale Vollziehungsbestimmungen zum Bundesgesetz über das Obligationenrecht, erlassen am 3. Januar 1883;
 c. Verordnung betreffend Ausführung des § 1 der kantonalen Vollziehungsbeschlüsse, erlassen am 14. April 1886;
-1)
-
-Bereinigt durch LBK
-
-2) GS II F/2
-
-6
-
-EG – OR
-
-III B/2/1
-
 d. Verordnung über das Verfahren bei Erhebung von Wechselprotesten,
 erlassen am 30. August 1853;
 e. Gesetz über Forderung und Verträge;
@@ -288,7 +262,20 @@ LG 7. Mai 1972
 LG 4. Mai 1980
 (SBE 1. Bd. Heft 11 S. 357)
 (Art. 4a) (Genehm. BR 10. September 1980)
+
+1) Bereinigt durch LBK
+2)
+
+6
+
+GS II F/2
+
+EG – OR
+
+III B/2/1
+
 LG 5. Mai 1985
+
 (SBE 2. Bd. Heft 9 S. 415)
 (Art. 26) in Kraft ab sofort (Genehm. BR 17. September 1985)
 LG 1. Mai 1988
@@ -304,7 +291,7 @@ Art. 42 Abs. 2 (n) in Kraft ab 1. Januar 1992 (Staatshaftungsgesetz,
 GS II F/2 Art. 24 Bst. d) (Genehm. EJPD 27. August 1991)
 LG 2. Mai 1993
 (SBE 5. Bd. Heft 5 S. 270)
-Art. 9 (+), 11 Abs. 3 in Kraft ab 1. Juli 1994
+Art. 9 (+), (11 Abs. 3) in Kraft ab 1. Juli 1994
 (Genehm. EJPD, 14. September 1993)
 LG 5. Mai 1996
 (SBE 6. Bd. Heft 3 S. 248)
@@ -321,20 +308,17 @@ LG 5. Mai 2002
 (SBE 8. Bd. Heft 4 S. 255)
 (Art. 37) in Kraft ab 1. Juli 2002 (Personalgesetz, GS II A/6/1, Art. 61
 Bst. h)
-
-7. 5. 2006 – 30/31
-
-7
-
-III B/2/1
-
-EG – OR
-
 Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
 (GS II A/3/2): Art. 11 Abs. 1 und 3, 12 in Kraft ab LG 7. Mai 2006
 LG 7. Mai 2006
-(SBE 9. Bd. Heft 6 S. 000)
+(SBE 10. Bd. Heft 1 S. 33)
 Art. 4a (+), 5, 6, 7, 10 Ziff. 5 (+) und 6 (+), 10a, 10b (n), 13, 19, 20, 37, 41
 in Kraft ab sofort (RVO)
+LG 6. Mai 2007
+(SBE 10. Bd. Heft 5 S. 274)
+Art. 11 (+), 12 (+) in Kraft ab 1. Januar 2008 (Beurkundungsgesetz
+Art. 36)
 
-8
+1. 7. 2007– 32
+
+7
