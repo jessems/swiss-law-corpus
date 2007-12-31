@@ -4,15 +4,18 @@ sr: "641.612"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/48_48_48"
 title: "Ordonnance du DFF du 28 novembre 1996 sur les allégements fiscaux et l'intérêt de retard pour l'impôt sur les huiles minérales"
 lang: "fr"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/48_48_48/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-48_48_48-20070701-fr-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/48_48_48/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-48_48_48-20080101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordonnance du DFF
 sur les allégements fiscaux et l’intérêt de retard
 pour l’impôt sur les huiles minérales1
-du 28 novembre 1996 (Etat le 1er juillet 2007)
+
+641.612
+
+du 28 novembre 1996 (Etat le 1er janvier 2008)
 
 Le Département fédéral de finances,
 vu la loi du 21 juin 19962 sur l’imposition des huiles minérales,
@@ -45,6 +48,14 @@ Art. 2a
 de ligne ou dans les autres formes de trafic commercial, qui est utilisé pour des vols
 donnant droit à l’exonération fiscale et des vols n’y donnant pas droit, peut être
 obtenu franc d’impôt:
+a.
+
+si la quantité non exonérée de l’impôt est imposée après coup, et
+
+b.
+
+si la compagnie aérienne ravitaille des aéronefs sur des aérodromes douaniers suisses à raison d’au moins 300 millions de litres de pétrole pour
+avions par année civile.
 
 RO 1997 48
 1
@@ -62,15 +73,6 @@ Introduite par le ch. I de l’O du DFF du 15 oct. 2002 (RO 2002 3647).
 
 Impôts
 
-a.
-
-si la quantité non exonérée de l’impôt est imposée après coup, et
-
-b.
-
-si la compagnie aérienne ravitaille des aéronefs sur des aérodromes douaniers suisses à raison d’au moins 300 millions de litres de pétrole pour
-avions par année civile.
-
 2 La quantité non exonérée de l’impôt est calculée sur la base du bulletin de ravitaillement ou sur la base de la consommation moyenne de l’aéronef et du nombre de
 minutes de vol.
 3 Une autorisation de la Direction générale des douanes est requise pour l’obtention
@@ -79,6 +81,89 @@ en exonération d’impôt.
 4 L’exonération fiscale pour les carburants pour avions peut aussi être octroyée en
 
 procédure de remboursement.
+
+Section 1b5
+Remboursement de l’impôt aux entreprises
+de transport concessionnaires
+Art. 2b
+
+Remboursement de la surtaxe sur les huiles minérales pour
+les véhicules routiers sans filtre à particules ni système équivalent
+
+Pour les véhicules routiers sans filtre à particules ni système équivalent, l’entreprise
+de transport a uniquement droit au remboursement de la surtaxe sur les huiles minérales.
+Art. 2c
+
+Remboursement pour les véhicules routiers avec filtre à particules
+ou système équivalent
+
+1 Sont réputés véhicules routiers avec filtre à particules les véhicules équipés d’un
+
+filtre à particules remplissant les critères fixés par l’Office fédéral de l’environnement (OFEV) et par la Caisse nationale suisse d’assurance en cas d’accidents
+(CNA).
+2 Sont réputés véhicules routiers avec système équivalent à un filtre à particules les
+
+véhicules qui:
+a.
+
+atteignent une masse de particules inférieure à 0,05 g/km et un nombre de
+particules inférieur à E+13/km en cycle de bus (p. ex. dans le cycle de
+Braunschweig défini par l’Université technique de Graz), ou
+
+b.
+
+atteignent une masse de particules inférieure à 0,01 g/kWh et un nombre de
+particules inférieur à 5*E+12 par cycle d’essai dans le cycle d’expertise du
+type défini dans la directive 2005/55/CE6.
+
+3 Une preuve appropriée doit être jointe à la demande de remboursement. Cette
+
+preuve peut être fournie d’une manière analogue à la preuve de l’observation des
+5
+6
+
+2
+
+Introduite par le ch. I de l’O du DFF du 1er mars 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 1819).
+Directive 2005/55/CE du Parlement européen et du Conseil du 28 sept. 2005 concernant
+le rapprochement des législations des Etats membres relatives aux mesures à prendre
+contre les émissions de gaz polluants et de particules polluantes provenant des moteurs à
+allumage par compression destinés à la propulsion des véhicules et les émissions de gaz
+polluants provenant des moteurs à allumage commandé fonctionnant au gaz naturel ou au
+gaz de pétrole liquéfié et destinés à la propulsion des véhicules,
+JOCE L 275 du 20.10.2005, p. 1.
+
+Allégements fiscaux et intérêt de retard pour l’impôt sur les huiles minérales
+
+641.612
+
+prescriptions relatives aux gaz d’échappement telle qu’elle est définie dans les
+instructions de l’Office fédéral des routes (OFROU) du 26 août 2005 sur la dispense
+de la réception par type.
+4 Pour les véhicules répondant aux normes EURO-4, EURO-5 et EEV qui, selon le
+
+permis de circulation, ont été admis pour la première fois à la circulation sans filtre à
+particules ni système équivalent au plus tard le 31 décembre 2007, les taux de faveur
+les plus bas mentionnés à l’annexe 1 sous les numéros 2710.1911 à 1919 du tarif des
+douanes sont applicables.
+5 Jusqu’au
+
+31 décembre 2010, les taux de faveur les plus bas mentionnés à
+l’annexe 1 sous les numéros 2710.1911 à 1919 s’appliquent également:
+a.
+
+aux véhicules répondant aux normes EURO-0, EURO-1 et, pour autant
+qu’ils soient admis à la circulation depuis plus de dix ans, EURO-2 qui ne
+couvrent pas plus de 15 000 km par année et pour lesquels il est prouvé que
+le montage subséquent d’un filtre à particules ou d’un système équivalent
+n’est pas possible techniquement;
+
+b.
+
+aux véhicules répondant aux normes EURO-2 admis à la circulation depuis
+moins de dix ans et pour lesquels il est prouvé que le montage subséquent
+d’un filtre à particules ou d’un système équivalent n’est pas possible techniquement.
 
 Section 2
 Remboursement de l’impôt pour les vapeurs d’hydrocarbures
@@ -113,26 +198,21 @@ b.
 consommation selon les normes pour l’huile diesel:
 (chiffre de superficie+0,5)×100 litres.
 
+3
+
+641.612
+
+Impôts
+
 2 Si le chiffre de superficie atteint 12 ou moins, la consommation selon les normes
 
 ressort de l’annexe 2.
 3 Les quantités de carburants exonérées de l’impôt provenant de matières renouve-
 
 lables ou de biomasse sont déduites de la consommation selon les normes.
-4 ...5
+4 …7
 
-5
-
-2
-
-Abrogé par le ch. I de l’O du DFF du 11 sept. 2006, avec effet au 1er janv. 2007
-(RO 2006 3929).
-
-Allégements fiscaux et intérêt de retard pour l'impôt sur les huiles minérales
-
-641.612
-
-Art. 56
+Art. 58
 Art. 6
 
 Surfaces déterminantes
@@ -140,6 +220,12 @@ Surfaces déterminantes
 1 Pour déterminer les chiffres de superficie, on tiendra compte des surfaces et des
 
 cultures suivantes:
+
+7
+8
+
+4
+
 a.
 
 des prés naturels et artificiels, c’est-à-dire des surfaces d’affouragement qui,
@@ -192,29 +278,25 @@ l.
 
 des cultures de fleurs à couper.
 
-2 Le chiffre de superficie est la somme qui résulte de la multiplication des surfaces
-
-en hectares par les coefficients suivants:
-
-6
-
+Abrogé par le ch. I de l’O du DFF du 11 sept. 2006, avec effet au 1er janv. 2007
+(RO 2006 3929).
 Abrogé par le ch. I de l’O du DFF du 11 sept. 2006, avec effet au 1er janv. 2007
 (RO 2006 3929).
 
-3
-
 641.612
 
-Impôts
+Allégements fiscaux et intérêt de retard pour l’impôt sur les huiles minérales
 
-Coefficient
+2 Le chiffre de superficie est la somme qui résulte de la multiplication des surfaces
 
-a.7
+en hectares par les coefficients suivants:
+Faktor
 
-prés:
+a.9 prés:
 – exploités de façon extensive
 – autres
 
+1
 0,7
 1,0
 
@@ -238,9 +320,7 @@ vignes
 
 e.
 
-plantations d’arbres fruitiers et cultures de baies
-
-1,5
+plantations d’arbres fruitiers et cultures de baies 1,5
 
 f.
 
@@ -248,9 +328,7 @@ pépinières d’arbres fruitiers et forestiers
 
 1,5
 
-g.8
-
-surfaces de légumes
+g.10 surfaces de légumes
 
 4,5
 
@@ -280,20 +358,18 @@ cultures de fleurs à couper
 
 Art. 7
 
-Calcul des surfaces de prairies en région de montagne9
+Calcul des surfaces de prairies en région de montagne11
 
 1 Pour les exploitations dont la majeure partie de la surface agricole utile se trouve
 
-en région de montagne, la surface de prés est calculée selon l’effectif du cheptel.10
+en région de montagne, la surface de prés est calculée selon l’effectif du cheptel.12
 2 Le nombre des animaux est multiplié par les coefficients suivants:
 Coefficient
 
-7
-8
 9
 10
-
-4
+11
+12
 
 a.
 
@@ -340,9 +416,11 @@ Nouvelle teneur selon le ch. I de l’O du DFF du 11 sept. 2006, en vigueur depu
 Nouvelle teneur selon le ch. I de l’O du DFF du 11 sept. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 3929).
 
+5
+
 641.612
 
-Allégements fiscaux et intérêt de retard pour l'impôt sur les huiles minérales
+Impôts
 
 Coefficient
 
@@ -360,10 +438,10 @@ taureaux et boeufs
 
 i.
 
-chèvres et moutons, sauf en troupeaux transhumants, cerfs,
-autruches
+chèvres et moutons, sauf en troupeaux transhumants,
+cerfs, autruches
 
-0,05.11
+0,05.13
 
 3 La somme qui résulte de ces multiplications est réputée surface de prés en hectares.
 4 L’effectif déterminant est celui qui a été constaté lors de l’estimation de printemps
@@ -379,11 +457,11 @@ Divers genres de carburants
 
 1 La consommation selon les normes visées à l’art. 4 est répartie comme suit d’après
 
-les genres de carburants: 16 % essence, 84 % huile diesel.12
+les genres de carburants: 16 % essence, 84 % huile diesel.14
 2 Le pétrole, le white spirit et les carburants obtenus à partir de matières de base
 
 renouvelables sont assimilés à l’huile diesel.
-Art. 913
+Art. 915
 
 Section 4
 
@@ -398,9 +476,11 @@ transports mentionnés à l’annexe 3 et il est calculé selon les taux de norm
 est calculée comme suit pour les transports et les travaux mentionnés à l’annexe 3:
 a.
 
-11
-12
 13
+14
+15
+
+6
 
 transports selon le ch. 1: la consommation selon les normes est calculée pour
 l’essence et elle est répartie en proportion de la puissance des véhicules entre
@@ -413,12 +493,11 @@ Nouvelle teneur selon le ch. I de l’O du DFF du 11 sept. 2006, en vigueur depu
 Abrogé par le ch. I de l’O du DFF du 11 sept. 2006, avec effet au 1er janv. 2007
 (RO 2006 3929).
 
-5
+Allégements fiscaux et intérêt de retard pour l’impôt sur les huiles minérales
 
-641.612
 b.
 
-Impôts
+641.612
 
 travaux selon les ch. 2 à 4: le requérant doit fournir des données séparées sur
 les quantités et sur les surfaces pour les véhicules et les machines munies de
@@ -428,7 +507,7 @@ moteur à essence et à huile diesel.
 
 exploitent la forêt pour leur propre compte et à leurs risques.
 
-Section 4a14
+Section 4a16
 Remboursement de l’impôt aux entreprises d’extraction de pierre
 de taille naturelle
 Art. 10a
@@ -456,8 +535,8 @@ le sciage des blocs en plaques non cotées.
 
 chenillées, les pelles araignées, les trax, les chargeuses sur pneumatiques, les chariots élévateurs, les grues motorisées, les dumpers et les compresseurs.
 
-Section 4b15 Autres remboursements de l’impôt
-Art. 10b16
+Section 4b17 Autres remboursements de l’impôt
+Art. 10b18
 1 Les marchandises dont l’emploi n’est pas connu au moment de la naissance de la
 
 créance fiscale doivent être imposées au taux supérieur.
@@ -466,19 +545,21 @@ créance fiscale doivent être imposées au taux supérieur.
 droit à l’allégement fiscal, la différence entre le taux supérieur et le taux inférieur est
 remboursée.
 
-14
-15
 16
-
-6
+17
+18
 
 Introduite par le ch. I de l’O du DFF du 29 mai 2007, en vigueur depuis le 1er juillet 2007
 (RO 2007 2697).
-Anciennement Section 10a. Introduite par le ch. I de l’O du DFF du 15 oct. 2002
+Anciennement Section 4a. Introduite par le ch. I de l’O du DFF du 15 oct. 2002
 (RO 2002 3647).
 Anciennement art. 10a.
 
-Allégements fiscaux et intérêt de retard pour l'impôt sur les huiles minérales
+7
+
+641.612
+
+Impôts
 
 Section 5
 
@@ -488,40 +569,40 @@ Art. 11
 
 Abrogation et modification du droit en vigueur
 
-641.612
-
 1. Sont abrogées:
 a.
 
-l’ordonnance du 28 mai 197517 concernant le remboursement de droits de
+l’ordonnance du 28 mai 197519 concernant le remboursement de droits de
 douane grevant les carburants;
 
 b.
 
-l’ordonnance du 15 août 197218 réglant le remboursement des redevances
+l’ordonnance du 15 août 197220 réglant le remboursement des redevances
 douanières perçues sur les carburants utilisés à des fins agricoles et sylvicoles.
 
-2. L’ordonnance du 5 novembre 198719 sur le régime du revers est modifiée comme
+2. L’ordonnance du 5 novembre 198721 sur le régime du revers est modifiée comme
 suit:
 Annexe, IIe partie
 Abrogée
-3. L’ordonnance du 15 juin 199020 sur les compétences de l’Administration des
+3. L’ordonnance du 15 juin 199022 sur les compétences de l’Administration des
 douanes en matière pénale est modifiée comme suit:
 Préambule
-...
+…
 Art. 2, let. a
-...
+…
 Art. 12
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1997.
 
-17
-18
 19
-
 20
+21
+
+22
+
+8
 
 [RO 1975 989, 1987 2345]
 [RO 1972 2341, 1975 2518, 1986 1698 2060, 1991 1095, 1993 2883 ch. I et II,
@@ -532,18 +613,15 @@ La présente ordonnance entre en vigueur le 1er janvier 1997.
 1999 1063 1381 1448 2201. RO 1999 2474 art. 3 let. a]
 [RO 1990 1036. RO 1999 746 art. 5]
 
-7
+Allégements fiscaux et intérêt de retard pour l’impôt sur les huiles minérales
 
 641.612
-
-Impôts
-
-Annexe 121
+Annexe 123
 (art. 1)
 
 Allégement fiscal
 No du tarif
-de douane22
+de douane24
 
 Désignation de la marchandise
 
@@ -571,66 +649,9 @@ Groupe 1: transport public
 9910
 
 2709.
+2710.
 
 0010
-
-154.—
-154.—
-154.—
-154.—
-
-exempt
-exempt
-exempt
-exempt
-
-154.—
-154.—
-154.—
-154.—
-
-exempt
-exempt
-exempt
-exempt
-
-154.—
-
-exempt
-
-essence et ses fractions
-154.—
-white spirit
-161.50
-huiles de ce numéro
-172.80
-pétrole
-165.60
-huile diesel
-172.80
-huiles de ce numéro
-172.80
-Gaz naturel et autres hydrocarbures
-gazeux:
-– liquéfiés:
-– – gaz naturel
-81.20
-– – propane
-91.80
-– – butanes
-91.80
-– – éthylène, propylène,
-butylène et butadiène
-91.80
-– – autres
-91.80
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
 
 benzol
 toluol
@@ -644,25 +665,70 @@ autres produits du no 2707
 Huiles brutes de pétrole ou
 de minéraux bitumineux
 
-2710.
-1111
-1112
-1119
-1911
-1912
-1919
-2711.
-1110
-1210
-1310
-1410
-1910
+1111 essence et ses fractions
+1112 white spirit
+1119 huiles de ce numéro
 
-21
+1911 pétrole:
+– utilisé dans des véhicules
+routiers avec filtre à particules
+ou système équivalent au sens
+de l’art. 2c
+– autres
+1912 huile diesel:
+– utilisée dans des véhicules
+routiers avec filtre à particules
+ou système équivalent au sens
+de l’art. 2c
+– autres
 
-22
+23
 
-8
+24
+
+154.—
+154.—
+154.—
+154.—
+154.—
+
+exempt
+exempt
+exempt
+exempt
+exempt
+
+154.—
+154.—
+154.—
+
+exempt
+exempt
+exempt
+
+154.—
+
+exempt
+
+154.—
+161.50
+172.80
+
+exempt
+exempt
+exempt
+
+165.60
+439.50
+
+exempt
+exempt
+
+172.80
+458.70
+
+exempt
+exempt
 
 Les courses suivantes
 des entreprises de
@@ -679,44 +745,75 @@ ferroviaires;
 – par route
 Sont comprises les
 courses de remplacement ou de dédoublement ainsi que les
-courses à vide
-nécessitées par les
-besoins de service.
-
-exempt
-exempt
-exempt
-exempt
-exempt
+courses à vide nécessitées par les besoins de
+service.
 
 Nouvelle teneur selon le ch. I de l’O du DFF du 23 nov. 2001 (RO 2001 3383). Mise à
-jour selon le ch. II de l’O du DFF du 29 mai 2007, en vigueur depuis le 1er juillet 2007
-(RO 2007 2697).
+jour selon le ch. II des O du DFF du 29 mai 2007 (RO 2007 2697) et du 1er mars 2007,
+en vigueur depuis le 1er janv. 2008 (RO 2007 1819).
 RS 632.10 annexe
 
-Allégements fiscaux et intérêt de retard pour l'impôt sur les huiles minérales
+9
+
+641.612
 
 No du tarif
-de douane22
+de douane
+
+Impôts
 
 Désignation de la marchandise
+
+1919 huiles de ce numéro:
+– utilisées dans des véhicules
+routiers avec filtre à particules
+ou système équivalent au sens
+de l’art. 2c
+– autres
+2711.
+Gaz naturel et autres hydrocarbures gazeux:
+– liquéfiés:
+1110 – – gaz naturel
+1210 – – propane
+1310 – – butanes
+1410 – – éthylène, propylène,
+butylène et butadiène
+1910 – – autres
 
 Taux de faveur
 Impôt
 
-– à l’état gazeux:
-2110 – – gaz naturel
-2910 – – autres
+Surtaxe
 
-641.612
+172.80
+458.70
+
+exempt
+exempt
+
+81.20
+91.80
+91.80
+
+exempt
+exempt
+exempt
+
+91.80
+91.80
+
+exempt
+exempt
 
 Emploi
-
-Surtaxe
 
 par
 1000 kg
 Fr.
+
+– à l’état gazeux:
+2110 – – gaz naturel
+2910 – – autres
 
 180.—
 180.—
@@ -771,6 +868,8 @@ Groupe 2: agriculture, sylviculture, extraction de pierre de taille naturelle,
 pêche professionnelle
 2710.
 
+10
+
 1111 essence et ses fractions
 1912 huile diesel
 
@@ -785,92 +884,38 @@ sylviculture, l’extraction de pierre de taille
 naturelle et la pêche
 professionnelle
 
-Groupe 3: carburants pour des usages stationnaires déterminés23
-2707.
-
-23
-
-24
-
-1010
-2010
-3010
-4010
-5010
-
-benzol
-toluol
-xylol
-naphtalène
-autres mélanges
-d’hydrocarbures aromatiques
-6010 phénols
-9110 huiles de créosote
-9910 autres produits du no 2707
-
-8.80
-8.80
-8.80
-8.80
-
-exempt
-exempt
-exempt
-exempt
-
-8.80
-8.80
-8.80
-8.80
-
-exempt
-exempt
-exempt
-exempt
-
-– Propulsion de
-moteurs dans les
-systèmes de couplage chaleur-force
-– Mise en marche
-de groupes
-électrogènes
-stationnaires
-(propulsion de
-générateurs)24
-
-Les moteurs à combustion interne stationnaires ainsi que les turbines à gaz ne peuvent
-être actionnés qu’avec des combustibles et carburants selon l’annexe 5 de l’O du
-16 déc. 1985 sur la protection de l’air (RS 814.318.142.1).
-On considère aussi comme groupes électrogènes stationnaires les groupes transportables
-à fonctionnement stationnaire; les génératrices de machines et véhicules diesel électriques
-ne sont pas considérés comme groupes électrogènes stationnaires.
-
-9
-
-641.612
+Allégements fiscaux et intérêt de retard pour l’impôt sur les huiles minérales
 
 No du tarif
-de douane22
-
-Impôts
+de douane
 
 Désignation de la marchandise
 
 Taux de faveur
 Impôt
 
+641.612
+
+Emploi
+
 Surtaxe
 
-2709. 0010
-2710. 1111
-1112
-1119
-1911
-1912
-1919
+Groupe 3: carburants pour des usages stationnaires déterminés25
+2707.
 
-Huiles brutes de pétrole
-ou de minéraux bitumineux
+1010
+2010
+3010
+4010
+5010
+6010
+9110
+9910
+
+2709.
+2710.
+
+0010
 
 essence et ses fractions
 white spirit
@@ -901,25 +946,49 @@ Alcools acycliques et leurs dérivés
 1110 halogénés, sulfonés, nitrés ou
 1210 nitrosés
 1410
-1510
-1610
-1910
-2210
-2910
-Ethers, éthers-alcools, éthers2909.
-1910 phénols, éthers-alcools-phénols,
-2010 peroxydes d’alcools, peroxydes
-3010 d’éthers, peroxydes de cétones
-4210 (de constitution chimique définie
-4310 ou non), et leurs dérivés halogénés,
-4410 sulfonés, nitrés ou nitrosés
-4910
-5010
-6010
 
-10
+25
 
-Emploi
+26
+
+1111
+1112
+1119
+1911
+1912
+1919
+
+benzol
+toluol
+xylol
+naphtalène
+autres mélanges
+d’hydrocarbures aromatiques
+phénols
+huiles de créosote
+autres produits du no 2707
+Huiles brutes de pétrole
+ou de minéraux bitumineux
+
+8.80
+8.80
+8.80
+8.80
+8.80
+
+exempt
+exempt
+exempt
+exempt
+exempt
+
+8.80
+8.80
+8.80
+
+exempt
+exempt
+exempt
 
 8.80
 
@@ -974,57 +1043,70 @@ exempt
 8.80
 8.80
 8.80
-8.80
-8.80
-8.80
-8.80
-8.80
 
 exempt
 exempt
 exempt
-exempt
-exempt
-exempt
-exempt
-exempt
 
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-8.80
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-
+– Propulsion de
+moteurs dans les
+systèmes de couplage chaleur-force
+– Mise en marche
+de groupes
+électrogènes
+stationnaires
+(propulsion de
+générateurs)26
 – Essais de moteurs
 neufs de propre
 construction, sur le
 banc d’essai
 
-Allégements fiscaux et intérêt de retard pour l'impôt sur les huiles minérales
+Les moteurs à combustion interne stationnaires ainsi que les turbines à gaz ne peuvent
+être actionnés qu’avec des combustibles et carburants selon l’annexe 5 de l’O du
+16 déc. 1985 sur la protection de l’air (RS 814.318.142.1).
+On considère aussi comme groupes électrogènes stationnaires les groupes transportables à
+fonctionnement stationnaire; les génératrices de machines et véhicules diesel électriques
+ne sont pas considérés comme groupes électrogènes stationnaires.
+
+11
+
+641.612
 
 No du tarif
-de douane22
+de douane
+
+Impôts
 
 Désignation de la marchandise
 
 Taux de faveur
 Impôt
 
+1510
+1610
+1910
+2210
+2910
+2909.
+
 3811.
+
+1910
+2010
+3010
+4210
+4310
+4410
+4910
+5010
+6010
+
+Ethers, éthers-alcools, éthersphénols, éthers-alcools-phénols,
+peroxydes d’alcools, peroxydes
+d’éthers, peroxydes de cétones
+(de constitution chimique définie
+ou non), et leurs dérivés halogénés, sulfonés, nitrés ou nitrosés
 
 Inhibiteurs d’oxydation, additifs
 9010 peptisants, améliorants de viscosité, additifs anticorrosifs et autres
@@ -1041,45 +1123,142 @@ les vernis
 3817.
 Alkylbenzènes et alkylnaphtalènes
 0010 en mélanges
-3824.
 Produits chimiques et préparations
+3824.
 9030 des industries chimiques ou des
 industries connexes (y compris
 celles consistant en mélanges de
 produits naturels), non dénommés
 ni compris ailleurs
-...
+…
 Carburants d’autres matières
 premières
+
+12
+
+Surtaxe
+
+8.80
+8.80
+8.80
+8.80
+8.80
+
+exempt
+exempt
+exempt
+exempt
+exempt
+
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+8.80
+
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+
+8.80
+
+exempt
+
+8.80
+
+exempt
+
+8.80
+
+exempt
+
+8.80
+
+exempt
+
+8.80
+
+exempt
+
+Emploi
+
+Allégements fiscaux et intérêt de retard pour l’impôt sur les huiles minérales
+
+No du tarif
+de douane
+
+Désignation de la marchandise
+
+Taux de faveur
+Impôt
+
 2710.
-huiles pour le chauffage:
+
+Huiles pour le chauffage:
 1992 – extra-légère
-
-8.80
-
-exempt
-
-8.80
-
-exempt
-
-8.80
-
-exempt
-
-8.80
-
-exempt
-
-8.80
-
-exempt
 
 3.—
 
+3.60
+
 exempt
 
-3.60
+exempt
+
+par 1000 l
+à 15 °C
+Fr.
+
+2711.
+1110
+1210
+1310
+1410
+1910
+
+Gaz de pétrole
+et autres hydrocarbures gazeux:
+– liquéfiés:
+– – gaz naturel
+– – propane
+– – butanes
+– – éthylène, propylène,
+butylène et butadiène
+– – autres
+
+–.90
+1.10
+1.10
+
+exempt
+exempt
+exempt
+
+1.10
+1.10
+
+exempt
+exempt
+
+par
+1000 kg Fr.
+
+– à l’état gazeux:
+2110 – – gaz naturel
+2910 – – autres
+
+2.10
+2.10
 
 Emploi
 
@@ -1093,40 +1272,16 @@ par
 641.612
 
 exempt
+exempt
 
 – Propulsion de
 moteurs dans les
-systèmes de couplage chaleur-force25
+systèmes de couplage chaleurforce27
 – Mise en marche de
 groupes électrogènes
 stationnaires
 (propulsion de
-générateurs)26 27
-
-par 1000 l
-à 15 °C
-Fr.
-
-2711.
-
-25
-26
-27
-
-Gaz de pétrole
-et autres hydrocarbures gazeux:
-– liquéfiés:
-1110 – – gaz naturel
-1210 – – propane
-1310 – – butanes
-
-–.90
-1.10
-1.10
-
-exempt
-exempt
-exempt
+générateurs)28 29
 
 – Propulsion de
 turbines à gaz pour
@@ -1134,21 +1289,71 @@ compression du gaz
 naturel acheminé par
 gazoducs de transit,
 etc.
+– Propulsion de
+turbines et de
+moteurs à gaz de
+groupes électrogènes
+et de systèmes de
+couplage chaleurforce stationnaires
+– Essais de moteurs
+et de turbines à gaz,
+neufs, de propre
+construction, sur le
+banc d’essai
+
+par 1000 l
+à 15 °C
+Fr.
+
+2901.
+
+27
+28
+29
+
+Hydrocarbures acycliques,
+1011 à l’état gazeux
+2110
+2210
+2310
+2411
+2911
+
+1.10
+1.10
+1.10
+1.10
+1.10
+1.10
+
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+
+– Propulsion de
+turbines et de
+moteurs à gaz de
+groupes électrogènes
+et de systèmes de
+couplage chaleurforce stationnaires
 
 L’huile de chauffage pour la combustion ne peut être utilisée que si le consommateur
 a déposé une déclaration de garantie auprès de la Direction générale des douanes.
 L’huile de chauffage pour la combustion ne peut être utilisée que si le consommateur
 a déposé une déclaration de garantie auprès de la Direction générale des douanes.
-On considère aussi comme groupes électrogènes stationnaires les groupes transportables
-à fonctionnement stationnaire; les génératrices de machines et véhicules diesel électriques
+On considère aussi comme groupes électrogènes stationnaires les groupes transportables à
+fonctionnement stationnaire; les génératrices de machines et véhicules diesel électriques
 ne sont pas considérés comme groupes électrogènes stationnaires.
 
-11
+13
 
 641.612
 
 No du tarif
-de douane22
+de douane
 
 Impôts
 
@@ -1157,42 +1362,26 @@ Désignation de la marchandise
 Taux de faveur
 Impôt
 
-1410 – – éthylène, propylène,
-butylène et butadiène
-1910 – – autres
-– à l’état gazeux:
-2110 – – gaz naturel
-2910 – – autres
-
-2901.
+Emploi
 
 Surtaxe
 
-1.10
-1.10
+– Essais de moteurs
+et de turbines à gaz,
+neufs, de propre
+construction, sur le
+banc d’essai
+Groupe 4: autres
+2710.
+2710.
+2710.
 
-exempt
-exempt
+2710.
+2710.
+2905.
+3824.
 
-2.10
-2.10
-
-exempt
-exempt
-
-1.10
-1.10
-1.10
-1.10
-1.10
-1.10
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
+14
 
 1191 essence et ses fractions
 
@@ -1236,65 +1425,15 @@ exempt
 
 exempt
 
-Hydrocarbures acycliques,
-1011 à l’état gazeux
-2110
-2210
-2310
-2411
-2911
-
-par
-1000 kg Fr.
-
-Emploi
-
-– Propulsion de
-turbines et de
-moteurs à gaz de
-groupes électrogènes
-et de systèmes de
-couplage chaleurforce stationnaires
-– Essais de moteurs
-et de turbines à gaz,
-neufs, de propre
-construction, sur le
-banc d’essai
-– Propulsion de
-turbines et de
-moteurs à gaz de
-groupes électrogènes
-et de systèmes de
-couplage chaleurforce stationnaires
-– Essais de moteurs
-et de turbines à gaz,
-neufs, de propre
-construction, sur le
-banc d’essai
-
-Groupe 4: autres
-2710.
-2710.
-2710.
-
-2710.
-
-2710.
-2905.
-3824.
-
-12
-
 Transformations
 pétrochimiques
 Chauffage industriel
 Ravitaillement
 d’aéronefs étrangers en
 relation avec des
-travaux de maintenance,
-de réparation et de
-transformation dans des
-ateliers suisses puis
+travaux de maintenance, de réparation et
+de transformation dans
+des ateliers suisses puis
 envol à destination de
 l’étranger
 Tests de réacteurs sur le
@@ -1302,14 +1441,18 @@ banc d’essai
 Lavage des gaz bruts
 dans les installations
 pétrochimiques
-Essais en vue de l’utilisation dans l’agriculture
-et la sylviculture, à la
+Essais en vue de
+l’utilisation dans
+l’agriculture et la
+sylviculture, à la
 condition qu’aucun
-transport ne soit exécuté
-
-Allégements fiscaux et intérêt de retard pour l'impôt sur les huiles minérales
+transport ne soit
+exécuté
 
 641.612
+
+Allégements fiscaux et intérêt de retard pour l’impôt sur les huiles minérales
+
 Annexe 2
 (art. 4, al. 2)
 
@@ -1317,18 +1460,18 @@ Consommation selon les normes (agriculture)
 Chiffres
 de superficie
 
+Consommation selon les normes
+en litres
+Essence
+
+Diesel
+
 1
 2
 3
 4
 5
 6
-
-Consommation selon les normes
-en litres
-Essence
-
-diesel
 
 242
 397
@@ -1347,11 +1490,11 @@ diesel
 Chiffres
 de superficie
 
-Consommation selon les normes
-en litres
+Consommation selon les normes en
+litres
 Essence
 
-diesel
+Diesel
 
 7
 8
@@ -1374,7 +1517,7 @@ diesel
 1196
 1275
 
-13
+15
 
 641.612
 
@@ -1387,9 +1530,9 @@ Consommation selon les normes (sylviculture)
 Consommation selon
 les normes en litres
 
-1. Transports d’ouvriers, de matériel et de machines à l’intérieur
-des forêts, au moyen des tracteurs, chariots à moteur, machines
-à débarder et véhicules tout-terrain du propriétaire de la forêt:
+1. Transports d’ouvriers, de matériel et de machines à l’intérieur des
+forêts, au moyen des tracteurs, chariots à moteur, machines à
+débarder et véhicules tout-terrain du propriétaire de la forêt:
 – jusqu’à 500 hectares de forêts, par hectare
 – plus de 500 hectares de forêts, par hectare
 2. Travaux de peuplement et de soins culturaux quel que soit le
@@ -1399,34 +1542,33 @@ a. pépinières forestières:
 – pulvérisateurs à moteur, par ha de surface pulvérisée
 b. plantations et soins aux jeunes peuplements:
 – tarières, par ha de surface plantée
-– débroussailleuses et engins servant à éclaircir la forêt,
-par ha de surface soignée
+– débroussailleuses et engins servant à éclaircir la forêt, par ha
+de surface soignée
 3. Travaux d’abattage et façonnage quel que soit le détenteur des
 machines utilisées:
 – scies à moteur, par m3 volume compact
 – récolteuses de bois, par m3 volume compact
 – machines à fendre, par m3 volume compact
 – écorceuses à main, par m3 volume compact
-– grosses machines à écorcer et ébrancher, par m3 volume
-compact
-– machines à hacher les broutilles et petites machines à
-déchiqueter jusqu’à 100 CV, par m3 de copeaux
+– grosses machines à écorcer et ébrancher, par m3 volume compact
+– machines à hacher les broutilles et petites machines à déchiqueter
+jusqu’à 100 CV, par m3 de copeaux
 – grosses machines à déchiqueter de plus de 100 CV, par m3 de
 copeaux
 4. Transports de bois quel que soit le détenteur des véhicules utilisés:
-a. débardage au moyen de tracteurs, chariots à moteur,
-machines à débarder et véhicules tout-terrain, excepté les
-récolteuses de bois, par m3 de bois transporté
-b. débardage au moyen de treuils à moteur, câbles-grues fixes
-et câbles-grues mobiles:
+a. débardage au moyen de tracteurs, chariots à moteur, machines à
+débarder et véhicules tout-terrain, excepté les récolteuses de bois,
+par m3 de bois transporté
+b. débardage au moyen de treuils à moteur, câbles-grues fixes et
+câbles-grues mobiles:
 – jusqu’à 800 mètres, par m3 de bois câblé
 – plus de 800 mètres, par m3 de bois câblé
 
-14
+16
 
-essence
+Essence
 
-diesel
+Diesel
 
 1,2
 1,0
@@ -1451,15 +1593,13 @@ diesel
 0,5
 0,5
 0,8
+0,7
 
 0,2
 0,9
 0,3
 0,3
 0,7
-
-0,7
-
 0,6
 
 1,2
