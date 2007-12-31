@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/685"
 title: "Verordnung vom 26. November 2003 über die Organisation der Armee (VOA)"
 short: "VOA"
 lang: "de"
-version: "2007-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/685/20070201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-685-20070201-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/685/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-685-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 513.11
 
 (VOA)
-vom 26. November 2003 (Stand am 16. Januar 2007)
+vom 26. November 2003 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 60 Absatz 3, 102 Absatz 1bis und 150 Absatz 1
@@ -62,6 +62,13 @@ höchstens 15 Prozent des Sollbestandes der Armee. Das VBS legt die Bereitschaft
 
 Einsatzkonzept besteht, die notwendigen personellen und materiellen Mittel zur
 Verfügung stehen und die Ausbildung sichergestellt ist.
+Art. 3
+
+Nicht in Formationen eingeteilte Angehörige der Armee
+
+1 Zu den nicht in Formationen eingeteilten Angehörigen der Armee nach Artikel 60
+
+MG gehören:
 
 AS 2003 4731
 1
@@ -72,17 +79,9 @@ SR 513.1
 1
 
 513.11
+a.
 
 Organisation der Armee
-
-Art. 3
-
-Nicht in Formationen eingeteilte Angehörige der Armee
-
-1 Zu den nicht in Formationen eingeteilten Angehörigen der Armee nach Artikel 60
-
-MG gehören:
-a.
 
 Verwaltungsspezialisten: Militärdienstpflichtige, die aufgrund ihrer besonderen Kenntnisse regelmässig als Spezialisten in der Verwaltung des Departementsbereiches Verteidigung des VBS eingesetzt werden;
 
@@ -125,11 +124,6 @@ Struktur der Armee
 Formationen im Einzelnen, wird im Anhang festgelegt.
 2 Zur Struktur gehören insbesondere:
 
-3
-4
-
-2
-
 a.
 
 die Anzahl der Truppenkörper und Formationen;
@@ -144,16 +138,24 @@ c.
 die gesamthafte oder teilweise Zuordnung der Strukturelemente zur aktiven
 Armee oder zur Reserve.
 
+3 Die Brigaden, Territorialregionen, Lehrverbände und Militärische Sicherheit gelten
+
+als Grosse Verbände.5
+
+3
+4
+5
+
+2
+
 Fassung gemäss Ziff. I der V vom 3. Dez. 2004 (AS 2004 5047).
 SR 512.21
+Fassung gemäss Ziff. I der V vom 3. Dez. 2004 (AS 2004 5047).
 
 513.11
 
 Verordnung
 
-3 Die Brigaden, Territorialregionen, Lehrverbände und Militärische Sicherheit gelten
-
-als Grosse Verbände.5
 4 Das VBS regelt die besonderen Unterstellungen von Truppenkörpern und Formati-
 
 onen in den Bereichen Ausbildung und personelle Angelegenheiten.
@@ -210,13 +212,6 @@ Art. 8
 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
-
-5
-6
-7
-8
-9
-
 a.
 
 die Verordnung vom 16. November 19948 über die Organisation der Armee;
@@ -225,7 +220,16 @@ b.
 
 die Verordnung vom 22. Juni 19949 über den Armeestab.
 
-Fassung gemäss Ziff. I der V vom 3. Dez. 2004 (AS 2004 5047).
+Art. 9
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Januar 2004 in Kraft.
+6
+7
+8
+9
+
 SR 321.0
 SR 172.220.1
 [AS 1995 706, 1996 163, 2000 85 2860, 2001 3333, 2002 723 Anhang 2 Ziff. 5]
@@ -234,31 +238,15 @@ SR 172.220.1
 3
 
 513.11
-Art. 9
 
 Organisation der Armee
 
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Januar 2004 in Kraft.
-
-4
-
-Verordnung
-
-513.11
 Anhang10
 (Art. 4 Abs. 1)
 
 10
 
+4
+
 Dieser Anhang und seine Änd. werden in der AS nicht veröffentlicht
-(siehe auch AS 2004 5047, 2005 5253, 2007 79).
-
-5
-
-513.11
-
-6
-
-Organisation der Armee
+(siehe AS 2004 5047, 2005 5253, 2007 79 5253).
