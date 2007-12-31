@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "282.111"
 title: "Verordnung über die Einteilung der Schuldbetreibungs- und Konkursregionen in Weibelkreise"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/120088/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/120098/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21743"
 format: "pdf"
 ---
@@ -451,7 +451,7 @@ Walliswil bei Niederbipp
 Wangen
 Wangenried
 
-4e cercle:
+4e cercle: [Teneur du 24. 10. 2007]
 
 Berken
 Bettenhausen
@@ -461,8 +461,7 @@ Heimenhausen
 Herzogenbuchsee
 Inkwil
 Niederönz
-Oberönz
-Röthenbach
+Röthenbach bei Herzogenbuchsee
 Thörigen
 Wanzwil
 
@@ -808,6 +807,7 @@ Art. 3
 Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er janvier 1997.
 Berne, 9 octobre 1996
+
 Au nom du Conseil-exécutif,
 le président: Lauri
 le chancelier: Nuspliger
@@ -820,3 +820,5 @@ Modifications
 ROB 04–6; en vigueur dès le 1. 1. 2004
 1.11.2006 O
 ROB 06–127; en vigueur dès le 1. 1. 2007
+24.10.2007 O
+ROB 07–131; en vigueur dès le 1. 1. 2008
