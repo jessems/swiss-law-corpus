@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/361"
 title: "Ordinanza del DEFR del 4 luglio 2000 sull'ottenimento retroattivo del titolo di una scuola universitaria professionale (OORT)"
 short: "OORT"
 lang: "it"
-version: "2005-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/361/20051005/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-361-20051005-it-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/361/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-361-20080101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di una scuola universitaria professionale1
 
 414.711.5
 
-del 4 luglio 2000 (Stato 4 ottobre 2005)
+del 4 luglio 2000 (Stato 1° gennaio 2008)
 
 Il Dipartimento federale dell’economia,
 vista la disposizione transitoria B capoverso 1 lettera c relativa alla modifica
@@ -55,7 +55,7 @@ regolamento del 10 giugno 1999 7 della Conferenza dei direttori cantonali della
 
 RU 2000 2287
 1
-Nuovo testo giusta il n. I dell'O del DFE del 2 set. 2005, in vigore dal 5 ott. 2005
+Nuovo testo giusta il n. I dell’O del DFE del 2 set. 2005, in vigore dal 5 ott. 2005
 (RU 2005 4655).
 2
 RS 414.71 in fine
@@ -64,10 +64,10 @@ RS 172.010
 4
 RS 414.711
 5
-Nuovo testo giusta il n. I dell'O del DFE del 2 set. 2005, in vigore dal 5 ott. 2005
+Nuovo testo giusta il n. I dell’O del DFE del 2 set. 2005, in vigore dal 5 ott. 2005
 (RU 2005 4655).
 6
-Nuovo testo giusta il n. I dell'O del DFE del 2 set. 2005, in vigore dal 5 ott. 2005
+Nuovo testo giusta il n. I dell’O del DFE del 2 set. 2005, in vigore dal 5 ott. 2005
 (RU 2005 4655).
 7
 Non pubblicato nella RU. Il regolamento può essere richiesto presso l’Ufficio federale della
@@ -136,54 +136,32 @@ suppletorie.
 
 2
 
-Nuovo testo giusta il n. I dell'O del DFE del 2 set. 2005, in vigore dal 5 ott. 2005
+Nuovo testo giusta il n. I dell’O del DFE del 2 set. 2005, in vigore dal 5 ott. 2005
 (RU 2005 4655).
-Nuovo testo giusta il n. I dell'O del DFE del 2 set. 2005, in vigore dal 5 ott. 2005
+Nuovo testo giusta il n. I dell’O del DFE del 2 set. 2005, in vigore dal 5 ott. 2005
 (RU 2005 4655).
 On pubblicate nella RU. Le direttive possono essere richieste presso l’Ufficio federale
 della formazione professionale e della tecnologia (UFFT), Effingerstrasse 27, 3003 Berna,
 oppure consultate all’indirizzo www.edk.ch.
-Nuovo testo giusta il n. I dell'O del DFE del 2 set. 2005, in vigore dal 5 ott. 2005
+Nuovo testo giusta il n. I dell’O del DFE del 2 set. 2005, in vigore dal 5 ott. 2005
 (RU 2005 4655).
-Nuovo testo giusta il n. I dell'O del DFE del 2 set. 2005, in vigore dal 5 ott. 2005
+Nuovo testo giusta il n. I dell’O del DFE del 2 set. 2005, in vigore dal 5 ott. 2005
 (RU 2005 4655).
 
 Ottenimento retroattivo del titolo di una scuola universitaria professionale
 
-Art. 5
+Art. 513
 
 414.711.5
 
 Esame delle domande e decisione
 
-1 Per esaminare le domande, l’Ufficio federale si avvale della Commissione consul-
-
-tiva (art. 6).
-2 La Commissione può invitare il richiedente ad un colloquio per chiarire eventuali
+1 La Commissione può invitare il richiedente ad un colloquio per chiarire eventuali
 
 dubbi inerenti alla pratica professionale annunciata.
-3 L’Ufficio federale decide sul rilascio del titolo SUP.
+2 L’Ufficio federale decide sul rilascio del titolo SUP.
 
-Art. 6
-
-Commissione consultiva
-
-1 Il Dipartimento istituisce una Commissione di sette membri che consiglia l’Ufficio
-
-federale nell’esame delle domande (art. 5 cpv. 1). Il Dipartimento nomina il o la presidente della Commissione.
-2 Nella Commissione dovrà essere rappresentato, con almeno uno specialista quali-
-
-ficato, ciascuno dei sei campi seguenti: tecnica, economia, design, sanità, lavoro
-sociale e arte.13
-3 I membri della Commissione sono eletti per un periodo di quattro anni.
-4 La Commissione adotta un regolamento, che dev’essere approvato dal Diparti-
-
-mento.
-5 Per il resto hanno validità le disposizioni contenute nell’ordinanza del 3 giugno
-
-199614 sulle Commissioni extraparlamentari, nonché gli organi di direzione e i rappresentanti della Confederazione.
-6 L’Ufficio federale funge da segretariato della Commissione.
-
+Art. 614
 Art. 7
 
 Titolo
@@ -191,34 +169,13 @@ Titolo
 1 Al richiedente viene rilasciata l’autorizzazione a portare il rispettivo titolo di una
 
 scuola universitaria professionale in virtù della disposizione transitoria A relativa alla
-modifica del 14 settembre 200515 dell’OSUP.16
+modifica del 14 settembre 2005 dell’OSUP.15
 2 Con il rilascio del titolo SUP, il detentore non è più autorizzato a portare il precedente titolo relativo al diploma conseguito ai sensi dell’articolo 1 capoverso 1
-lettera a.17
+lettera a.16
 3 L’Ufficio federale tiene un elenco delle persone che portano un titolo di scuola
 
 universitaria professionale ottenuto in virtù della presente ordinanza.
-
-13
-14
-15
-16
-17
-
-Nuovo testo giusta il n. I dell'O del DFE del 2 set. 2005, in vigore dal 5 ott. 2005
-(RU 2005 4655).
-RS 172.31
-RS 414.71 in fine
-Nuovo testo giusta il n. I dell'O del DFE del 2 set. 2005, in vigore dal 5 ott. 2005
-(RU 2005 4655).
-Nuovo testo giusta il n. I dell'O del DFE del 2 set. 2005, in vigore dal 5 ott. 2005
-(RU 2005 4655).
-
-3
-
-414.711.5
 Art. 8
-
-Scuola universitaria
 
 Diploma
 
@@ -228,7 +185,7 @@ versitaria professionale.
 2 Egli presenta la domanda per il rilascio del diploma unitamente a quella del titolo.
 3 Egli paga le spese per il rilascio del diploma.
 
-Art. 918
+Art. 917
 
 Disposizione transitoria
 
@@ -241,10 +198,31 @@ Art. 10
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 2000.
+13
 
-18
+14
+
+15
+16
+17
+
+Nuovo testo giusta il n. II 2 dell’O del 12 set. 2007 concernente l’abrogazione e
+l’adeguamento di ordinanze nell’ambito del riordinamento delle commissioni
+extraparlamentari, in vigore dal 1° gen. 2008 (RU 2007 4525).
+Abrogato dal n. II 2 dell’O del 12 set. 2007 concernente l’abrogazione e l’adeguamento
+di ordinanze nell’ambito del riordinamento delle commissioni extraparlamentari, con
+effetto dal 1° gen. 2008 (RU 2007 4525).
+Nuovo testo giusta il n. I dell’O del DFE del 2 set. 2005, in vigore dal 5 ott. 2005
+(RU 2005 4655).
+Nuovo testo giusta il n. I dell’O del DFE del 2 set. 2005, in vigore dal 5 ott. 2005
+(RU 2005 4655).
+Nuovo testo giusta il n. I dell’O del DFE del 2 set. 2005, in vigore dal 5 ott. 2005
+(RU 2005 4655).
+
+3
+
+414.711.5
 
 4
 
-Nuovo testo giusta il n. I dell'O del DFE del 2 set. 2005, in vigore dal 5 ott. 2005
-(RU 2005 4655).
+Scuola universitaria
