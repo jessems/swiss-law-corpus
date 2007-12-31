@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "214.12.1"
 title: "Ausführungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/25111/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/25113/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5587"
 format: "pdf"
 ---
@@ -39,8 +39,8 @@ LFAIE) sont exercées par la Commission pour l’acquisition d’immeubles
 par des personnes à l’étranger (ci-après : la Commission).
 2 La Commission est composée de trois membres et de trois suppléants.
 Elle a un ou plusieurs secrétaires.
-3 Les membres, les suppléants et les secrétaires sont nommés par le Conseil
-d’Etat.
+3 Les membres, les suppléants et les secrétaires sont nommés par le
+Conseil d’Etat.
 
 1
 
@@ -59,7 +59,7 @@ relèvent les questions de logement 1) (ci-après : la Direction).
 Art. 3
 Autorité de recours
 L’autorité cantonale de recours (art. 15 al. 1 let. c LFAIE) est le Tribunal
-administratif.
+cantonal.
 Art. 4
 Autorité compétente au sens de l’art. 15 al. 1, let. b LFAIE
 L’autorité cantonale, au sens de l’article 15 al. 1 let. b LFAIE est le
@@ -72,8 +72,11 @@ d’organisation judiciaire et par la loi d’application du code civil.
 2 Ces actions sont soumises aux règles de la procédure civile ordinaire.
 L’article 27 LFAIE est réservé.
 Art. 6
+
 Tribunaux pénaux
+
 1 La compétence à raison de la matière (art. 35 LFAIE) pour connaître des
+
 infractions aux prescriptions de la loi fédérale (art. 28 ss LFAIE) est
 déterminée par la loi d’organisation judiciaire.
 2 Les règles du code de procédure pénale sont applicables à la poursuite de
@@ -127,8 +130,11 @@ lieu avec lequel elle entretient des relations extrêmement étroites et dignes
 d’être protégées, tant que celles-ci subsistent.
 2 Les dispositions des articles 6, 10 et 11 OAIE sont réservées.
 Art. 11
+
 Logements de vacances et apparthôtels
+
 1 Une personne physique assujettie peut être autorisée à acquérir :
+
 a) un immeuble qui lui servira de logement de vacances,
 b) ou un appartement dans un apparthôtel.
 
@@ -146,7 +152,9 @@ présente loi (lieux à vocation touristique).
 11 OAIE sont réservées.
 III. Restrictions communales
 Art. 12
+
 1 Les restrictions que les communes peuvent introduire en vertu de l’article
+
 13 LFAIE font l’objet d’un règlement de portée générale au sens de la loi
 sur les communes.
 2 Ce règlement doit être soumis pour approbation à la Direction qui décide
@@ -157,16 +165,22 @@ au droit cantonal.
 communiqué à l’Office fédéral de la justice.
 IV. Répartition du contingent cantonal d’autorisations
 Art. 13
+
 Lieux à vocation touristique
+
 1 Le Conseil d’Etat établit la liste des communes qui sont des lieux où
+
 l’acquisition de logements de vacances ou d’appartements dans un
 apparthôtel par des personnes à l’étranger est nécessaire au développement
 du tourisme, au sens de l’article 9 alinéa 3 LFAIE.
 2 Cette liste est mise à jour par le Conseil d’Etat au moins tous les trois
 ans.
 Art. 14
+
 Répartition des unités du contingent
+
 1 Le Conseil d’Etat établit, à l’intention de l’autorité de première instance,
+
 une répartition des unités du contingent cantonal annuel entre les lieux à
 vocation touristique.
 2 Le Conseil d’Etat prend l’avis d’une commission consultative dont il
@@ -247,9 +261,12 @@ l’autorité de recours qui en avise les parties, la commune et la
 Commission.
 VI. ...
 Art. 23
+
 Frais de première instance
+
 1 La Commission demande une avance de frais.
 2 Elle met à la charge du requérant un émolument de 200 à 3000 francs
+
 (calculés selon les intérêts en jeu), les frais d’enquête et un émolument de
 chancellerie. Si l’affaire concerne une transaction particulièrement
 importante ou si elle présente des difficultés spéciales, l’émolument peut
