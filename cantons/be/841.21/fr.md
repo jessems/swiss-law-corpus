@@ -3,212 +3,219 @@ jurisdiction: "BE"
 number: "841.21"
 title: "Einführungsgesetz zum Bundesgesetz über die Invalidenversicherung"
 lang: "fr"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/103692/fr"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/253470/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19966"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-841.21
-23 juin 1993
+Loi portant introduction de la loi fédérale sur l'assurance-invalidité (LiLAI)
 
-Loi
-portant introduction de la loi fédérale sur l'assurance-invalidité (LiLAI)
+du 23.06.1993 (état au 01.01.2008)
+
 Le Grand Conseil du canton de Berne,
-vu l'article 54 de la loi fédérale du 19 juin 1959 sur l'assurance-invalidité [RS 831.20] (LAI),
+
+vu l'article 54 de la loi fédérale du 19 juin 1959 sur l'assurance-invalidité (LAI)[^1],
+
 sur proposition du Conseil-exécutif,
+
 arrête:
-I. Champ d'application
-Article premier
-La présente loi régit
-a
 
-le statut juridique, les tâches et les compétences de l'Office AI de Berne,
+# 1 Champ d'application
 
-b
+###### Art. 1
 
-la surveillance de ce dernier, et
+<sup>1</sup> La présente loi régit
 
-c
+- a le statut juridique, les tâches et les compétences de l'Office AI de Berne,
+- b \* la surveillance de ce dernier,
+- c \*…
 
-le financement de la contribution du canton à l'assurance-invalidité de la Confédération (AI).
+# 2 Office AI
 
-II. Office AI
-Art. 2
-Nom, forme juridique et siège
-1 La dénomination «Office AI de Berne (OAIB)» recouvre un établissement autonome de droit public
+###### Art. 2 Nom, forme juridique et siège
 
-jouissant de la personnalité juridique; son domaine de compétence s'étend à l'ensemble du canton de
-Berne.
-2 L'Office AI peut avoir des agences.
-3 Le siège de l'Office AI est désigné dans le règlement interne.
+<sup>1</sup> La dénomination «Office AI de Berne (OAIB)» recouvre un établissement autonome de droit public jouissant de la personnalité juridique; son domaine de compétence s'étend à l'ensemble du canton de Berne.
 
-Art. 3
-Tâches
-1 Les tâches de l'Office AI sont celles que lui attribue la Confédération selon la législation fédérale sur l'AI
+<sup>2</sup> L'Office AI peut avoir des agences.
 
-et l'AVS.
-2 Le canton peut attribuer des tâches cantonales d'aide aux invalides à l'Office AI par voie de loi, de
+<sup>3</sup> Le siège de l'Office AI est désigné dans le règlement interne.
 
-décret ou d'ordonnance, avec l'approbation de la Confédération.
-Art. 4
-Direction et organisation
-1 Le Conseil-exécutif nomme le directeur ou la directrice de l'Office AI, sur proposition du conseil de
+###### Art. 3 Tâches
 
-surveillance.
-2 Le directeur ou la directrice est l'organe qui gère l'Office AI; il ou elle prend toutes les mesures
+<sup>1</sup> Les tâches de l'Office AI sont celles que lui attribue la Confédération selon la législation fédérale sur l'AI et l'AVS.
 
-nécessaires à l'accomplissement des tâches.
-3 L'organisation de l'Office AI est régie par un règlement interne édicté par son directeur ou sa directrice.
+<sup>2</sup> Le canton peut attribuer des tâches cantonales d'aide aux invalides à l'Office AI par voie de loi, de décret ou d'ordonnance, avec l'approbation de la Confédération.
 
-Art. 5
-Rapports de service
-1 Le directeur ou la directrice, les collaborateurs et les collaboratrices sont employés par l'Office AI.
-2 Les dispositions relatives au personnel de l'administration cantonale s'appliquent par analogie aux
+###### Art. 4 Direction et organisation
 
-rapports de service; la nomination pour une période de fonctions est toutefois exclue.
-3 Les collaborateurs et collaboratrices de l'Office AI sont nommés par le directeur ou la directrice.
-4 Le budget et l’état des postes approuvés par les autorités fédérales de surveillance compétentes
+<sup>1</sup> Le Conseil-exécutif nomme le directeur ou la directrice de l'Office AI, sur proposition du conseil de surveillance.
 
-déterminent la création et l’occupation des postes, la classification, la rémunération ainsi que la
-progression individuelle du traitement. [Teneur du 16. 9. 2004]
-Art. 6
-Couverture des frais d'administration
-1 Les frais d'administration de l'Office AI découlant d'une exécution rationnelle des tâches fédérales sont
+<sup>2</sup> Le directeur ou la directrice est l'organe qui gère l'Office AI; il ou elle prend toutes les mesures nécessaires à l'accomplissement des tâches.
 
-couverts par l'AI.
-2 Le canton prend en charge les frais engendrés par les tâches d'aide aux invalides qu'il attribue à l'Office
+<sup>3</sup> L'organisation de l'Office AI est régie par un règlement interne édicté par son directeur ou sa directrice.
 
-AI.
-III. Surveillance
-Art. 7
-Surveillance de la Confédération, révision [Teneur du 1. 12. 1999]
-1 L'Office AI accomplit les tâches qui lui incombent en vertu des prescriptions fédérales sous la
+###### Art. 5 Rapports de service
 
-surveillance de la Confédération, à laquelle il soumet pour approbation les documents spécifiés dans la
-législation fédérale sur l'AI.
-2 Tous les textes législatifs édictés par le canton et concernant l'Office AI sont soumis à la Confédération
+<sup>1</sup> Le directeur ou la directrice, les collaborateurs et les collaboratrices sont employés par l'Office AI.
 
-pour approbation.
-3 La surveillance de la gestion incombe à la Confédération ou à un organe désigné par elle. [Teneur du 1.
+<sup>2</sup> Les dispositions relatives au personnel de l'administration cantonale s'appliquent par analogie aux rapports de service; la nomination pour une période de fonctions est toutefois exclue.
 
-12. 1999]
+<sup>3</sup> Les collaborateurs et collaboratrices de l'Office AI sont nommés par le directeur ou la directrice.
 
-Art. 8
-Conseil de surveillance
-1 Le conseil de surveillance compétent pour la Caisse de compensation du canton de Berne (CCB)
+<sup>4</sup> Le budget et l’état des postes approuvés par les autorités fédérales de surveillance compétentes déterminent la création et l’occupation des postes, la classification, la rémunération ainsi que la progression individuelle du traitement. \*
 
-exerce la haute surveillance des affaires administratives qui ne sont ni soumises à la surveillance de la
-Confédération, ni du ressort du juge.
-2 Le directeur ou la directrice de l'Office AI prend part aux séances du conseil de surveillance avec voix
+###### Art. 6 Couverture des frais d'administration
 
-consultative.
-IV. Financement de la contribution cantonale à l'AI
-Art. 9
-Principe
-La contribution que le canton doit verser à la Confédération en vertu de la législation fédérale sur l'AI est
-répartie entre le canton et les communes municipales dans le cadre d'un système de compensation des
-charges conformément à la loi sur la péréquation financière et la compensation des charges. [Teneur du
-27. 11. 2000]
+<sup>1</sup> Les frais d'administration de l'Office AI découlant d'une exécution rationnelle des tâches fédérales sont couverts par l'AI.
 
-Art. 10 [Teneur du 27. 11. 2000]
-Perception [Teneur du 27. 11. 2000]
-Les contributions des communes sont fixées l'année suivant la facturation par la Confédération, par
-décision du service compétent de la Direction de la justice, des affaires communales et des affaires
-ecclésiastiques.
-V. Autres dispositions
-Art. 11
-Voies de droit
-1 Les décisions rendues par l'Office AI peuvent faire l'objet d'un recours auprès du Tribunal administratif.
-2 La loi sur la procédure et la juridiction administratives [RSB 155.21] est applicable, sauf disposition
+<sup>2</sup> Le canton prend en charge les frais engendrés par les tâches d'aide aux invalides qu'il attribue à l'Office AI.
 
-contraire du droit fédéral.
-Art. 12 [Teneur du 16. 9. 2004]
-Responsabilité
-La responsabilité du directeur ou de la directrice et du personnel de l’Office AI est régie par la loi du 16
+# 3 Surveillance
 
-septembre 2004 sur le personnel (LPers) [RSB 153.01].
-Art. 13
-Collaboration avec des services cantonaux
-1 L'Office AI est entendu à propos des affaires du Conseil-exécutif ou de ses Directions qui concernent
+###### Art. 7 Surveillance de la Confédération, révision \*
 
-son domaine d'activités.
-2 Le Conseil-exécutif règle dans une ordonnance la collaboration entre l'Office AI et les services
+<sup>1</sup> L'Office AI accomplit les tâches qui lui incombent en vertu des prescriptions fédérales sous la surveillance de la Confédération, à laquelle il soumet pour approbation les documents spécifiés dans la législation fédérale sur l'AI.
 
-cantonaux.
-Art. 14
-Procédure pénale
-1 La poursuite et le jugement des actes punissables selon la législation fédérale sur l'AI incombent aux
+<sup>2</sup> Tous les textes législatifs édictés par le canton et concernant l'Office AI sont soumis à la Confédération pour approbation.
 
-autorités ordinaires de poursuite pénale.
-2 L'Office AI dénonce d'office les actes punissables à ces autorités et peut se constituer partie plaignante.
-3 Les autorités de poursuite pénale communiquent leurs jugements et leurs ordonnances de non-lieu à
+<sup>3</sup> La surveillance de la gestion incombe à la Confédération ou à un organe désigné par elle. \*
 
-l'Office AI.
-Art. 15 [Teneur du 6. 6. 2000]
-Tribunal arbitral
-Le Tribunal arbitral des assurances sociales (art. 40ss de la loi du 6 juin 2000 portant introduction des lois
-fédérales sur l'assurance-maladie, sur l'assurance-accidents et sur l'assurance militaire [LiLAMAM] [RSB
-842.11]) prononce les privations de la faculté de traiter les personnes assurées ou de les fournir en
-médicaments et en moyens auxiliaires conformément à la législation fédérale sur l'assurance-invalidité.
-VI. Dispositions transitoires et finales
-Art. 16
-Nouveaux rapports de service
-1 Dès l'entrée en vigueur de la présente loi, les rapports de service des anciens collaborateurs et
+###### Art. 8 Conseil de surveillance
 
-collaboratrices du secrétariat de la commission cantonale de l'assurance-invalidité et de l'office régional de
-l'AI seront adaptés aux dispositions de la présente loi.
-2 Le montant du traitement versé jusque-là est garanti pour la durée des rapports de service auprès de
+<sup>1</sup> Le conseil de surveillance compétent pour la Caisse de compensation du canton de Berne (CCB) exerce la haute surveillance des affaires administratives qui ne sont ni soumises à la surveillance de la Confédération, ni du ressort du juge.
 
-l'Office AI.
-Art. 17
-Abrogation d'un texte législatif
-La loi du 4 juin 1961 portant introduction de la loi fédérale sur l'assurance-invalidité est abrogée.
-Art. 18
-Entrée en vigueur
-1 Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
-2 L'entrée en vigueur peut être échelonnée. Le Conseil-exécutif énonce les articles de l'ancienne loi
+<sup>2</sup> Le directeur ou la directrice de l'Office AI prend part aux séances du conseil de surveillance avec voix consultative.
 
-d'introduction qui doivent être abrogés.
-Berne, 23 juin 1993
-Au nom du Grand Conseil,
-le président: Bieri
-le chancelier: Nuspliger
-ACE no 4137 du 1er décembre 1993:
-entrée en vigueur le 1er janvier 1994.
-Approuvée par le Département fédéral de l'intérieur le 17
-novembre 1993
-Appendice
+# 4 … \*
 
-23.6.1993 Li
-BL 1993/441; en vigueur dès le 1. 1. 1994
-Modifications
-29.6.1995 L
-ROB 95–114; en vigueur dès le 1. 1. 1996
-II.
-Les communes municipales participent ensemble, dans la proportion suivante, à la contribution que le
-canton doit verser à la Confédération (art. 17):
-a
+###### Art. 9–10 \*…
 
-pour l'année 1996: 36 pour cent,
+# 5 Autres dispositions
 
-b
+###### Art. 11 Voies de droit
 
-pour l'année 1997: 38 pour cent,
+<sup>1</sup> Les décisions rendues par l'Office AI peuvent faire l'objet d'un recours auprès du Tribunal administratif.
 
-c
+<sup>2</sup> La loi sur la procédure et la juridiction administratives[^2] est applicable, sauf disposition contraire du droit fédéral.
 
-pour les années suivantes: deux cinquièmes.
+###### Art. 12 \* Responsabilité
 
-1.12.1999 L
-ROB 00–29 (art. 30); ROB 00–139; L cantonale sur le Contrôle des finances; en vigueur dès le 1. 1. 2001
-ACE no 3358 du 1er novembre 2000:
-3. L'article 30, chiffre 5, modification de la loi du 23 juin 1993 portant introduction de la loi fédérale
-sur l'assurance-invalidité, article 7, alinéa 4, n'entre pas en vigueur.
-6.6.2000 Li
-ROB 00–135 (art. 50); L portant introduction des lois fédérales sur l'assurance-maladie, sur l'assuranceaccidents et sur l'assurance militaire; en vigueur dès le 1. 1. 2001
-27.11.2000 L
-ROB 01–48 (art. 53); L sur la péréquation financière et la compensation des charges (LPFC); en vigueur
-dès le 1. 1. 2002
-16.9.2004 L
-ROB 05–45 (art. 117); L sur le personnel (LPers); en vigueur dès le 1. 7. 2005
+<sup>1</sup> La responsabilité du directeur ou de la directrice et du personnel de l’Office AI est régie par la loi du 16 septembre 2004 sur le personnel (LPers)[^3].
+
+###### Art. 13 Collaboration avec des services cantonaux
+
+<sup>1</sup> L'Office AI est entendu à propos des affaires du Conseil-exécutif ou de ses Directions qui concernent son domaine d'activités.
+
+<sup>2</sup> Le Conseil-exécutif règle dans une ordonnance la collaboration entre l'Office AI et les services cantonaux.
+
+###### Art. 14 Procédure pénale
+
+<sup>1</sup> La poursuite et le jugement des actes punissables selon la législation fédérale sur l'AI incombent aux autorités ordinaires de poursuite pénale.
+
+<sup>2</sup> L'Office AI dénonce d'office les actes punissables à ces autorités et peut se constituer partie plaignante.
+
+<sup>3</sup> Les autorités de poursuite pénale communiquent leurs jugements et leurs ordonnances de non-lieu à l'Office AI.
+
+###### Art. 15 \* Tribunal arbitral
+
+<sup>1</sup> Le Tribunal arbitral des assurances sociales (art. 40ss de la loi du 6 juin 2000 portant introduction des lois fédérales sur l'assurance-maladie, sur l'assurance-accidents et sur l'assurance militaire [LiLAMAM][^4]) prononce les privations de la faculté de traiter les personnes assurées ou de les fournir en médicaments et en moyens auxiliaires conformément à la législation fédérale sur l'assurance-invalidité.
+
+# 6 Dispositions transitoires et finales
+
+###### Art. 16 Nouveaux rapports de service
+
+<sup>1</sup> Dès l'entrée en vigueur de la présente loi, les rapports de service des anciens collaborateurs et collaboratrices du secrétariat de la commission cantonale de l'assurance-invalidité et de l'office régional de l'AI seront adaptés aux dispositions de la présente loi.
+
+<sup>2</sup> Le montant du traitement versé jusque-là est garanti pour la durée des rapports de service auprès de l'Office AI.
+
+###### Art. 17 Abrogation d'un texte législatif
+
+<sup>1</sup> La loi du 4 juin 1961 portant introduction de la loi fédérale sur l'assurance-invalidité est abrogée.
+
+###### Art. 18 Entrée en vigueur
+
+<sup>1</sup> Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
+
+<sup>2</sup> L'entrée en vigueur peut être échelonnée. Le Conseil-exécutif énonce les articles de l'ancienne loi d'introduction qui doivent être abrogés.
+
+# T1 Dispositions transitoires de la modification du 29.06.1995 \*
+
+###### Art. T1-1 \*
+
+<sup>1</sup> Les communes municipales participent ensemble, dans la proportion suivante, à la contribution que le canton doit verser à la Confédération (art. 17):
+
+- a pour l'année 1996: 36 pour cent,
+- b pour l'année 1997: 38 pour cent,
+- c pour les années suivantes: deux cinquièmes.
+
+# T2 Disposition transitoire de la modification du 01.12.1999 \*
+
+###### Art. T2-1 \*
+
+<sup>1</sup> ACE n° 3358 du 1<sup>er</sup> novembre 2000:
+
+L'article 30, chiffre 5, modification de la loi du 23 juin 1993 portant introduction de la loi fédérale sur l'assurance-invalidité, article 7, alinéa 4, n'entre pas en vigueur. (ROB 00–139)
+
+# T3 Disposition transitoire de la modification du 28.11.2006 \*
+
+###### Art. T3-1 \*
+
+<sup>1</sup> L’année de l’entrée en vigueur de la présente modification, la part de l’ensemble des communes municipales à la contribution que le canton doit verser à la Confédération dans le domaine de l’assurance-invalidité est encore due selon l’ancien droit pour l’année écoulée.
+
+Berne, le 23 juin 1993 Au nom du Grand Conseil, le président: Bieri le chancelier: Nuspliger
+
+ACE n° 4137 du 1<sup>er</sup> décembre 1993: entrée en vigueur le 1<sup>er</sup> janvier 1994 Approuvée par le Département fédéral de l'intérieur le 17 novembre 1993
+
+Tableau des modifications par date de décision
+
+| Décision | Entrée en vigueur | Elément | Modification | Référence ROB |
+|---|---|---|---|---|
+| 23.06.1993 | 01.01.1994 | Texte législatif | première version | 1993 d 421 \| f 441 |
+| 29.06.1995 | 01.01.1996 | Titre T1 | introduit | 95-114 |
+| 29.06.1995 | 01.01.1996 | Art. T1-1 | introduit | 95-114 |
+| 01.12.1999 | 01.01.2001 | Art. 7 | titre modifié | 00-29 |
+| 01.12.1999 | 01.01.2001 | Art. 7 al. 3 | modifié | 00-29 |
+| 01.12.1999 | 01.01.2001 | Titre T2 | introduit | 00-29 |
+| 01.12.1999 | 01.01.2001 | Art. T2-1 | introduit | 00-29 |
+| 06.06.2000 | 01.01.2001 | Art. 15 | modifié | 00-135 |
+| 27.11.2000 | 01.01.2002 | Art. 9 | modifié | 01-48 |
+| 27.11.2000 | 01.01.2002 | Art. 10 | modifié | 01-48 |
+| 16.09.2004 | 01.07.2005 | Art. 5 al. 4 | modifié | 05-45 |
+| 16.09.2004 | 01.07.2005 | Art. 12 | modifié | 05-45 |
+| 28.11.2006 | 01.01.2008 | Art. 1 al. 1, b | modifié | 07-85 |
+| 28.11.2006 | 01.01.2008 | Art. 1 al. 1, c | abrogé | 07-85 |
+| 28.11.2006 | 01.01.2008 | Titre 4 | abrogé | 07-85 |
+| 28.11.2006 | 01.01.2008 | Art. 9 | abrogé | 07-85 |
+| 28.11.2006 | 01.01.2008 | Art. 10 | abrogé | 07-85 |
+| 28.11.2006 | 01.01.2008 | Titre T3 | introduit | 07-85 |
+| 28.11.2006 | 01.01.2008 | Art. T3-1 | introduit | 07-85 |
+
+Tableau des modifications par disposition
+
+| Elément | Décision | Entrée en vigueur | Modification | Référence ROB |
+|---|---|---|---|---|
+| Texte législatif | 23.06.1993 | 01.01.1994 | première version | 1993 d 421 \| f 441 |
+| Art. 1 al. 1, b | 28.11.2006 | 01.01.2008 | modifié | 07-85 |
+| Art. 1 al. 1, c | 28.11.2006 | 01.01.2008 | abrogé | 07-85 |
+| Art. 5 al. 4 | 16.09.2004 | 01.07.2005 | modifié | 05-45 |
+| Art. 7 | 01.12.1999 | 01.01.2001 | titre modifié | 00-29 |
+| Art. 7 al. 3 | 01.12.1999 | 01.01.2001 | modifié | 00-29 |
+| Titre 4 | 28.11.2006 | 01.01.2008 | abrogé | 07-85 |
+| Art. 9 | 27.11.2000 | 01.01.2002 | modifié | 01-48 |
+| Art. 9 | 28.11.2006 | 01.01.2008 | abrogé | 07-85 |
+| Art. 10 | 27.11.2000 | 01.01.2002 | modifié | 01-48 |
+| Art. 10 | 28.11.2006 | 01.01.2008 | abrogé | 07-85 |
+| Art. 12 | 16.09.2004 | 01.07.2005 | modifié | 05-45 |
+| Art. 15 | 06.06.2000 | 01.01.2001 | modifié | 00-135 |
+| Titre T1 | 29.06.1995 | 01.01.1996 | introduit | 95-114 |
+| Art. T1-1 | 29.06.1995 | 01.01.1996 | introduit | 95-114 |
+| Titre T2 | 01.12.1999 | 01.01.2001 | introduit | 00-29 |
+| Art. T2-1 | 01.12.1999 | 01.01.2001 | introduit | 00-29 |
+| Titre T3 | 28.11.2006 | 01.01.2008 | introduit | 07-85 |
+| Art. T3-1 | 28.11.2006 | 01.01.2008 | introduit | 07-85 |
+
+[^1]: RS 831.20
+[^2]: RSB 155.21
+[^3]: RSB 153.01
+[^4]: RSB 842.11
