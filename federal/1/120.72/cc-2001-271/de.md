@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/271"
 title: "Verordnung vom 27. Juni 2001 über das Sicherheitswesen in Bundesverantwortung (VSB)"
 short: "VSB"
 lang: "de"
-version: "2007-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/271/20071201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-271-20071201-de-pdf-a.pdf"
+version: "2008-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/271/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-271-20080101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 120.72
 
 (VSB)
-vom 27. Juni 2001 (Stand am 1. Dezember 2007)
+vom 27. Juni 2001 (Stand am 1. Januar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 23 Absatz 1, 29 und 30 des Bundesgesetzes vom
@@ -146,10 +146,6 @@ c.
 
 Bedienstete des Bundes, die besonders gefährdet sind;
 
-d.
-
-völkerrechtlich geschützte Personen.
-
 Aufgehoben durch Art. 17 der V vom 31. Okt. 2007 über den Einsatz privater
 Sicherheitsfirmen, mit Wirkung seit 1. Dez. 2007 (SR 124).
 
@@ -157,6 +153,8 @@ Sicherheitswesen in Bundesverantwortung
 
 120.72
 
+d.3 Personen mit diplomatischem oder konsularischem Status sowie andere
+völkerrechtlich geschützte Personen.
 2 Er beurteilt die Gefährdung und bereitet Sicherheitsmassnahmen vor. Er ordnet die
 
 Massnahmen an und führt sie durch, soweit er in Gebäuden des Bundes eigenes Personal eingesetzt hat. Wenn das eigene Personal nicht genügend Schutz bieten kann,
@@ -172,7 +170,7 @@ nische Sicherheitsmassnahmen erforderlich, so berät der Dienst die gefährdeten
 5 Private müssen die Kosten für Schutzmassnahmen im Rahmen von Anlässen, an die
 
 sie gefährdete Personen einladen, selber tragen; vorbehalten bleibt Artikel 4 Absatz 1
-der Verordnung vom 1. Dezember 19993 über die finanziellen Leistungen an die
+der Verordnung vom 1. Dezember 19994 über die finanziellen Leistungen an die
 Kantone zur Wahrung der inneren Sicherheit (BWIS-Abgeltungsverordnung).
 Art. 7
 
@@ -192,14 +190,17 @@ Kanton unterstellt. Operativ unterstehen die Polizeibeamten während des Einsatz
 der Weisungsbefugnis des Bundes
 3 Die Entschädigung der Kantone durch den Bund richtet sich nach Artikel 3 der
 
-BWIS-Abgeltungsverordnung 4 . Wird die Schwelle von Artikel 3 Absatz 1 der
+BWIS-Abgeltungsverordnung 5 . Wird die Schwelle von Artikel 3 Absatz 1 der
 BWIS-Abgeltungsverordnung nicht erreicht, vergütet der Bund den Kantonen die
 Gehaltskosten einschliesslich der Arbeitgeberbeiträge und der Prämien der obligatorischen Berufsunfallversicherung für die Dauer des Einsatzes. Der Bund übernimmt
 ebenfalls die während des Einsatzes entstehenden ordentlichen Auslagen und Aufwendungen.
 
 3
 4
+5
 
+Fassung gemäss Anhang Ziff. 1 der Gaststaatverordnung vom 7. Dez. 2007
+(SR 192.121).
 SR 120.6
 SR 120.6
 
@@ -216,7 +217,7 @@ Personenschutz im Ausland
 
 1 Für Schäden, welche das Personal der Kantone in Ausübung der Tätigkeiten für den
 
-Bund Dritten zufügt, haftet der Bund nach dem Bundesgesetz vom 14. März 19585
+Bund Dritten zufügt, haftet der Bund nach dem Bundesgesetz vom 14. März 19586
 über die Verantwortlichkeit des Bundes sowie seiner Behördenmitglieder und
 Beamten (Verantwortlichkeitsgesetz).
 2 Personenrisiken, die in unmittelbarem Zusammenhang mit der dienstlichen Tätig-
@@ -269,7 +270,7 @@ betrauen.
 zuständigen Interventionsstellen weiterleitet, die ersten Einsätze koordiniert und den
 Kontakt zu wichtigen Entscheidungsträgern sicherstellt.
 
-5
+6
 
 4
 
@@ -365,7 +366,7 @@ Geheimhaltungsvereinbarung
 
 Natürliche und juristische Personen, die als Geheimnisträger oder im Rahmen einer
 Auftragserteilung mit Informationen im Sinne von Artikel 2 Absatz 1 der Verordnung
-vom 10. Dezember 19906 über die Klassifizierung und Behandlung von Informationen im zivilen Verwaltungsbereich in Berührung kommen, können zur Unterzeichnung einer Geheimhaltungsvereinbarung verpflichtet werden.
+vom 10. Dezember 19907 über die Klassifizierung und Behandlung von Informationen im zivilen Verwaltungsbereich in Berührung kommen, können zur Unterzeichnung einer Geheimhaltungsvereinbarung verpflichtet werden.
 Art. 15
 
 Videoüberwachung und -aufzeichnung
@@ -388,28 +389,26 @@ enthalten, dürfen sie nur für die in Absatz 1 und 2 genannten Zwecke verwendet
 werden und müssen spätestens nach 24 Stunden vernichtet werden. Vorbehalten
 bleibt die Verwendung für ein straf- oder zivilrechtliches Verfahren. Die Aufzeichnungen sind zusammen mit der Anzeige oder der Klage den zuständigen Behörden zu
 übergeben.
-Art. 16
 
-Archivierung
-
-1 Nicht mehr benötigte Daten werden dem Bundesarchiv gemäss Bundesgesetz vom
-
-26. Juni 19987 über die Archivierung ungeachtet anderer Löschungsvorschriften zur
-Archivierung angeboten.
-
-6
 7
 
 6
 
 [AS 1991 44, 1999 2424 Art. 27 Ziff. 1. AS 2007 3401 Art. 22 Abs. 1 Bst. a]. Siehe heute:
 die Informationsschutzverordnung vom 4. Juli 2007 (SR 510.411).
-SR 152.1
 
 Sicherheitswesen in Bundesverantwortung
 
+Art. 16
+
 120.72
 
+Archivierung
+
+1 Nicht mehr benötigte Daten werden dem Bundesarchiv gemäss Bundesgesetz vom
+
+26. Juni 19988 über die Archivierung ungeachtet anderer Löschungsvorschriften zur
+Archivierung angeboten.
 2 Die vom Bundesarchiv als nicht archivwürdig bezeichneten Unterlagen werden
 
 vernichtet.
@@ -417,6 +416,10 @@ vernichtet.
 5. Abschnitt: Inkrafttreten
 Art. 17
 Diese Verordnung tritt am 1. August 2001 in Kraft.
+
+8
+
+SR 152.1
 
 7
 
