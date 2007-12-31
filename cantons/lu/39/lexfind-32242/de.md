@@ -1,10 +1,10 @@
 ---
 jurisdiction: "LU"
 number: "39"
-title: "Informatikverordnung"
+title: "Informatikverordnung --> 26a"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/182699/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/182701/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32242"
 format: "pdf"
 ---
@@ -24,14 +24,13 @@ I. Anwendungsbereich
 
 Geltungsbereich
 
-Diese Verordnung gilt für die kantonale Verwaltung (einschliesslich Spitäler, Kliniken und kantonale
+1 Diese Verordnung gilt für die kantonale Verwaltung (einschliesslich Spitäler, Kliniken und kantonale
+
 Schulen) und für die Gerichte.
-1
 
-Ausgenommen sind die Ausgleichskasse Luzern, die IV-Stelle Luzern, die Arbeitslosenkasse, die
+2 Ausgenommen sind die Ausgleichskasse Luzern, die IV-Stelle Luzern, die Arbeitslosenkasse, die
+
 Gebäudeversicherung und die Luzerner Pensionskasse.
-2
-
 §2
 
 Regelungsbereich
@@ -41,14 +40,12 @@ Diese Verordnung regelt die Informatikgrundsätze und die Informatikorganisation
 
 Informatik und Informatikmittel
 
-Der Begriff der Informatik im Sinn dieser Verordnung umfasst die Steuerung, Planung und Einführung
+1 Der Begriff der Informatik im Sinn dieser Verordnung umfasst die Steuerung, Planung und Einführung
+
 sowie den Betrieb und Unterhalt von Prozessen und Techniken, welche der maschinellen oder maschinell
 unterstützten Bearbeitung von Informationen aller Art dienen.
-1
 
-2
-
-Der Begriff der Informatik umfasst nicht
+2 Der Begriff der Informatik umfasst nicht
 
 a.
 
@@ -56,10 +53,10 @@ Anlagen der Haustechnik,
 
 b. Anlagen, die ausschliesslich für die Steuerung technischer Prozesse eingesetzt werden.
 
-Informatikmittel sind Geräte, Einrichtungen und Dienste, wie insbesondere Computersysteme, Software,
+3 Informatikmittel sind Geräte, Einrichtungen und Dienste, wie insbesondere Computersysteme, Software,
+
 Internet- und E-Mail-Dienste, die der elektronischen Erfassung, Verarbeitung, Speicherung, Übermittlung
 oder Vernichtung von Informationen dienen.
-3
 
 §4
 
@@ -85,30 +82,26 @@ und Durchführung bestimmen sich für die Verwaltung nach den Vorgaben der Infor
 
 Konzern-Informatik und Departements-Informatik
 
-Die Verantwortung für die Informatik liegt bei den Departementen, bei der Staatskanzlei, beim Obergericht
-und beim Verwaltungsgericht (Departements-Informatik).
-1
+1 Die Verantwortung für die Informatik liegt bei den Departementen, bei der Staatskanzlei, beim
 
-Aufgaben von übergeordnetem oder strategischem Interesse können als Konzernaufgaben der
+Obergericht und beim Verwaltungsgericht (Departements-Informatik).
+
+2 Aufgaben von übergeordnetem oder strategischem Interesse können als Konzernaufgaben der
+
 Informatikkommission übertragen werden (Konzern-Informatik).
-2
-
 §8
 
 Leistungserbringer und -bezüger
 
-Leistungserbringer ist in erster Linie die Dienststelle Informatik und Dienste 2a . Weitere Leistungserbringer
-sind andere interne oder externe Dienstleister.
-1
+1 Leistungserbringer ist in erster Linie die Dienststelle Informatik 2a . Weitere Leistungserbringer sind
 
-2
+andere interne oder externe Dienstleister.
 
-Leistungsbezüger sind die Departemente, die Staatskanzlei, die Gerichte, die Dienststellen und Dritte.
+2 Leistungsbezüger sind die Departemente, die Staatskanzlei, die Gerichte, die Dienststellen und Dritte.
 
-Die Leistungsbezüger schliessen mit den Leistungserbringern im Rahmen der Vorgaben der
+3 Die Leistungsbezüger schliessen mit den Leistungserbringern im Rahmen der Vorgaben der
+
 Informatikkommission Leistungsvereinbarungen ab.
-3
-
 §9
 
 Kreditanträge
@@ -129,11 +122,10 @@ Der Regierungsrat weist bestimmte Aufgaben auf Antrag der Informatikkommission d
 2. Informatikkommission
 
 § 11
-1
 
 Organisation
 
-Der Informatikkommission (Inko) gehören an:
+1 Der Informatikkommission (Inko) gehören an:
 
 a.
 
@@ -147,64 +139,54 @@ der oder die Informatikgesamtverantwortliche,
 die Organisations- und Informatikbeauftragten der Departemente, der Staatskanzlei und der Gerichte,
 
 b. Mitglieder mit beratender Funktion:
-
-2
-
 –
 
-der Vorsteher oder die Vorsteherin der Dienststelle Informatik und Dienste,
+der Vorsteher oder die Vorsteherin der Dienststelle Informatik,
 
 –
 
 der oder die Datenschutzbeauftragte.
 
-Den Vorsitz hat der oder die Informatikgesamtverantwortliche.
+2 Den Vorsitz hat der oder die Informatikgesamtverantwortliche.
 
-Der oder die Vorsitzende plant und führt die Geschäfte der Informatikkommission. Er oder sie vertritt die
+3 Der oder die Vorsitzende plant und führt die Geschäfte der Informatikkommission. Er oder sie vertritt die
+
 Informatikkommission verwaltungsintern und -extern, insbesondere gegenüber dem Regierungsrat sowie in
 Kommissionen, Verbänden und Arbeitsgruppen. Er oder sie ist ausführendes Organ betreffend KonzernInformatik.
-3
-
 § 12
 
 Verfahren
 
-Die Informatikkommission ist beschlussfähig, wenn die Mehrheit der stimmberechtigten Mitglieder
+1 Die Informatikkommission ist beschlussfähig, wenn die Mehrheit der stimmberechtigten Mitglieder
+
 anwesend ist. Die Vertretung ist zulässig.
-1
 
-Alle Mitglieder sind antragsberechtigt. Die Informatikkommission beschliesst mit einfachem Mehr der
+2 Alle Mitglieder sind antragsberechtigt. Die Informatikkommission beschliesst mit einfachem Mehr der
+
 anwesenden stimmberechtigten Mitglieder. Abgestimmt wird nur über traktandierte Geschäfte.
-2
 
-Der oder die Vorsitzende nimmt an der Abstimmung nicht teil. Bei Stimmengleichheit fällt er oder sie den
+3 Der oder die Vorsitzende nimmt an der Abstimmung nicht teil. Bei Stimmengleichheit fällt er oder sie den
+
 Stichentscheid.
-3
 
-Der oder die Vorsitzende hat gegen Beschlüsse der Informatikkommission ein Vetorecht. Legt der oder die
+4 Der oder die Vorsitzende hat gegen Beschlüsse der Informatikkommission ein Vetorecht. Legt der oder die
+
 Vorsitzende das Veto ein, wird das Geschäft erneut traktandiert. Erzielen die Informatikkommission und der
 oder die Vorsitzende in der Folge keine Einigung, gilt Folgendes:
-4
-
 a. Handelt es sich um Geschäfte, die dem Regierungsrat vorgelegt werden, so umfasst die Vorlage sowohl
 den Beschluss der Informatikkommission, einschliesslich Erwägungen, als auch die Vetobegründung.
 b. Handelt es sich um andere Geschäfte, findet eine zweite Abstimmung statt; diese ist endgültig.
 
-Die Informatikkommission regelt das Nähere in einer Geschäftsordnung, insbesondere betreffend
-Traktandierung der Geschäfte.
-5
+5 Die Informatikkommission regelt das Nähere in einer Geschäftsordnung, insbesondere betreffend
 
+Traktandierung der Geschäfte.
 § 13
 
 Funktion und Zuständigkeit
 
-1
+1 Die Informatikkommission ist das strategische Koordinations- und Steuerungsorgan für die Informatik.
 
-Die Informatikkommission ist das strategische Koordinations- und Steuerungsorgan für die Informatik.
-
-2
-
-Sie hat insbesondere folgende Aufgaben und Befugnisse:
+2 Sie hat insbesondere folgende Aufgaben und Befugnisse:
 
 a.
 
@@ -244,7 +226,7 @@ Verwaltungsgericht oder mit Weiterverrechnung an Dritte,
 
 c.
 
-betreffend Dienststelle Informatik und Dienste:
+betreffend Dienststelle Informatik:
 –
 
 Empfehlung für deren Leistungsauftrag.
@@ -255,13 +237,11 @@ Empfehlung für deren Leistungsauftrag.
 
 Funktion und Zuständigkeit
 
-Der oder die Informatikgesamtverantwortliche (IGV) berät den Regierungsrat in allen Informatikfragen, hat
-den Vorsitz in der Informatikkommission und ist ausführendes Organ im Bereich der Konzern-Informatik.
-1
+1 Der oder die Informatikgesamtverantwortliche (IGV) berät den Regierungsrat in allen Informatikfragen,
 
-2
+hat den Vorsitz in der Informatikkommission und ist ausführendes Organ im Bereich der KonzernInformatik.
 
-Er oder sie hat insbesondere folgende Aufgaben und Befugnisse:
+2 Er oder sie hat insbesondere folgende Aufgaben und Befugnisse:
 
 a.
 
@@ -301,19 +281,19 @@ Wahrnehmung der Ausführungsverantwortung,
 Durchführung des Informatik-Controllings gemäss den Controlling-Vorgaben der
 Informatikkommission.
 
-4. Dienststelle Informatik und Dienste
+4. Dienststelle Informatik
 
 § 15
 
 Funktion und Zuständigkeit
 
-Die Dienststelle Informatik und Dienste erbringt im Rahmen ihres Leistungsauftrags Organisations- und
-Informatikdienstleistungen für die kantonale Verwaltung, die Gerichte und Dritte.
-1
+1 Die Dienststelle Informatik erbringt im Rahmen ihres Leistungsauftrags Organisations- und
 
-Insbesondere erbringt sie ihre Dienstleistungen im Rahmen von Leistungsvereinbarungen und stellt für den
+Informatikdienstleistungen für die kantonale Verwaltung, die Gerichte und Dritte.
+
+2 Insbesondere erbringt sie ihre Dienstleistungen im Rahmen von Leistungsvereinbarungen und stellt für den
+
 Informatikbetrieb Infrastrukturen und personelle Ressourcen bereit.
-2
 
 5. Organisations- und Informatikbeauftragte
 
@@ -357,16 +337,14 @@ Informatikgesamtverantwortlichen oder die Informatikgesamtverantwortliche.
 
 Funktion und Zuständigkeit
 
-Die Dienststellen und die Gerichte sind für den Einsatz ihrer Informatikmittel unter Einhaltung der
+1 Die Dienststellen und die Gerichte sind für den Einsatz ihrer Informatikmittel unter Einhaltung der
+
 Strategien, Richtlinien, Normen und Standards des Kantons verantwortlich. Sie treffen alle erforderlichen
 Massnahmen technischer und organisatorischer Art, um die Datenverarbeitungsanlagen, den Datenbestand
 und die Datenträger vor missbräuchlicher Benutzung, Beschädigung, Verlust und Funktionsbeeinträchtigung
 zu schützen.
-1
 
-2
-
-Sie bestimmen die zur Bearbeitung von Daten befugten Personen und deren Zugriffsrechte.
+2 Sie bestimmen die zur Bearbeitung von Daten befugten Personen und deren Zugriffsrechte.
 
 7. Informatik-Kompetenzzentren
 
@@ -374,17 +352,15 @@ Sie bestimmen die zur Bearbeitung von Daten befugten Personen und deren Zugriffs
 
 Organisation und Zuständigkeit
 
-Die einzelnen Dienststellen, die Staatskanzlei und die Gerichte können Informatik-Kompetenzzentren
+1 Die einzelnen Dienststellen, die Staatskanzlei und die Gerichte können Informatik-Kompetenzzentren
+
 bilden, welche für den Informatikeinsatz zuständig sind.
-1
 
-Die fachliche Steuerung obliegt dem oder der Organisations- und Informatikbeauftragten des jeweiligen
+2 Die fachliche Steuerung obliegt dem oder der Organisations- und Informatikbeauftragten des jeweiligen
+
 Departements, der Staatskanzlei beziehungsweise der Gerichte.
-2
 
-3
-
-Die nähere Ausgestaltung ist Sache des Departements, der Staatskanzlei und der Gerichte.
+3 Die nähere Ausgestaltung ist Sache des Departements, der Staatskanzlei und der Gerichte.
 
 IV. Schlussbestimmungen
 § 20
@@ -400,9 +376,7 @@ Die Verordnung über den Einsatz von geographischen Informationssystemen in der 
 (GIS-Verordnung) vom 5. September 1995 4 wird wie folgt geändert:
 
 § 12 Absatz 2
-2
-
-Im Übrigen gelten das Bundesstatistikgesetz, das Datenschutzgesetz und die Informatikverordnung.
+2 Im Übrigen gelten das Bundesstatistikgesetz, das Datenschutzgesetz und die Informatikverordnung.
 
 § 22
 
