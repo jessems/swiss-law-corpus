@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "811.11"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über den Umweltschutz"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/110060/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/110062/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20611"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ Verfassung des Kantons Zug vom 31. Jan. 1894 (BGS 111.1; KV).
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 811.11
 2. Abschnitt
@@ -97,44 +97,47 @@ b) stellt der Baudirektion Anträge für zusätzliche Massnahmen, falls es das
 Risiko als nicht tragbar einschätzt;
 c) gibt auf Anfrage die wesentlichen Ergebnisse der Risikoermittlung und
 den Kontrollbericht bekannt.
-§4
+§ 42)
 Bewältigung von Störfällen
 1
-Der Inhaber eines Betriebes oder eines Verkehrsweges muss einen Störfall unverzüglich der Einsatzzentrale der Kantonspolizei Zug melden und
-alles unternehmen, um den Störfall zu bewältigen2).
+Der Inhaber eines Betriebes oder eines Verkehrsweges muss einen
+Störfall unverzüglich der Einsatzzentrale der Polizei Zug melden und alles
+unternehmen, um den Störfall zu bewältigen3).
 2
-Die Einsatzzentrale der Kantonspolizei Zug alarmiert je nach Ereignis
-die Bevölkerung und erteilt Verhaltensanweisungen. Bei grösseren Ereignissen bleibt die Katastrophenhilfe gemäss Notorganisationsgesetz3) vorbehalten.
+Die Einsatzzentrale der Polizei alarmiert je nach Ereignis die Bevölkerung und erteilt Verhaltensanweisungen. Bei grösseren Ereignissen bleibt die
+Katastrophenhilfe gemäss Notorganisationsgesetz4) vorbehalten.
 3
 Die Meldung von Störfällen an die Alarmzentrale des Bundes bei der
-Schweizerischen Meteorologischen Anstalt (ARMA)4) ist in jedem Fall Aufgabe der Einsatzzentrale der Zuger Polizei.
+Schweizerischen Meteorologischen Anstalt (ARMA)5) ist in jedem Fall Aufgabe der Einsatzzentrale der Polizei.
 4
 Der Inhaber eines Betriebes oder Verkehrsweges hat der Baudirektion
-über den Störfall innert dreier Monate einen Bericht5) einzureichen.
+über den Störfall innert dreier Monate einen Bericht6) einzureichen.
 §5
 Information des Bundesamtes
 Das Amt für Umweltschutz führt einen Risikokataster und informiert das
 Bundesamt für Umwelt, Wald und Landschaft periodisch über die auf dem
 Gebiet des Kantons Zug vorhandenen Gefahrenpotentiale und Risiken sowie
-über die getroffenen Massnahmen6). Es teilt dem Bundesamt auf Anfrage auch
-die in Anwendung des Bundesrechts erhobenen Angaben mit7).
+über die getroffenen Massnahmen7). Es teilt dem Bundesamt auf Anfrage auch
+die in Anwendung des Bundesrechts erhobenen Angaben mit8).
 Art. 7 StFV
-Art. 11 StFV
+Fassung gemäss Änderung vom 11. Dez. 2007 (GS 29, 557); in Kraft am 1. Jan. 2008.
 3)
-Gesetz betreffend Massnahmen für Notlagen vom 22. Dez. 1983 (BGS 541.1; Notorganisationsgesetz); Verordnung über die Notorganisation vom 15. Jan. 1985 (BGS 541.11).
+Art. 11 StFV
 4)
-Art. 12 Abs. 2 StFV
+BGS 541.1
 5)
-Art. 11 Abs. 3 StFV
+Art. 12 Abs. 2 StFV
 6)
-Art. 16 Abs. 1 StFV
+Art. 11 Abs. 3 StFV
 7)
+Art. 16 Abs. 1 StFV
+8)
 Art. 17 Abs. 1 StFV
 1)
 2)
 
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 811.11
 4. Abschnitt
@@ -228,7 +231,7 @@ Art. 4 Schall- und Laserverordnung
 2)
 
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 811.11
 7. Abschnitt
@@ -324,7 +327,7 @@ Art. 9 TVA; § 19 EG USG
 1)
 
 7
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 811.11
 a) unverschmutztes Aushub- und Abraummaterial;
@@ -411,7 +414,7 @@ Art. 29 TVA
 2)
 
 9
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 811.11
 § 21
