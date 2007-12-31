@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "836.111"
 title: "Arbeitsmarktverordnung"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/103837/de"
+version: "2008-01-01"
+source: "https://www.lexfind.ch/tolv/103847/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19979"
 format: "pdf"
 ---
@@ -139,53 +139,7 @@ Prüfung von Einzelfällen.
 
 Privatwirtschaft üblicher Ansätze bestimmt.
 1.3 Bekämpfung der Schwarzarbeit
-Art. 10
-Begriff
-1 Als Schwarzarbeit gilt
-
-a
-
-die Beschäftigung von ausländischen Arbeitnehmerinnen und Arbeitnehmern in Verletzung von
-Bestimmungen des Ausländerrechts,
-
-b
-
-die Beschäftigung von Arbeitnehmerinnen und Arbeitnehmern, die bei den obligatorischen
-Sozialversicherungen nicht gemeldet sind,
-
-c
-
-die nicht gemeldete Ausführung von Arbeiten durch Arbeitnehmerinnen oder Arbeitnehmer,
-welche Leistungen der Arbeitslosenversicherung oder einer anderen Sozialversicherung oder
-einer Privatversicherung beziehen, sowie die Beschäftigung solcher Arbeitnehmerinnen oder
-Arbeitnehmer durch eine Arbeitgeberin oder einen Arbeitgeber, die oder der diesen Umstand
-kennt oder hätte kennen sollen,
-
-d
-
-die in Verletzung eines Gesamtarbeitsvertrags erfolgende Ausführung von Arbeiten durch
-Arbeitnehmerinnen oder Arbeitnehmer, namentlich in ihrer Freizeit,
-
-e
-
-die Ausführung von Arbeiten im Rahmen eines Arbeitsverhältnisses, dem eine falsche
-Bezeichnung gegeben wird, mit dem Ergebnis, dass die einschlägigen gesetzlichen
-Bestimmungen umgangen werden (Scheinselbstständigkeit),
-
-f
-
-die Beschäftigung von Arbeitnehmerinnen oder Arbeitnehmern, die in Verletzung der
-gesetzlichen Meldepflicht den Steuerbehörden nicht gemeldet wird,
-
-g
-
-die Ausführung von Arbeiten durch Arbeitnehmerinnen oder Arbeitnehmer, die den damit
-erzielten Lohn den Steuerbehörden nicht melden,
-
-h
-
-die entgeltliche Ausführung von Arbeiten, wobei die Geldleistung nicht in der Buchhaltung
-aufgeführt wird.
+Art. 10... [Aufgehoben am 19. 9. 2007]
 
 Art. 11
 Abklärung und Kontrolle
@@ -236,7 +190,6 @@ Branchen erheben.
 2. Arbeitsvermittlung
 2.1 Öffentliche Arbeitsvermittlung
 Art. 15
-
 Aufgaben der RAV
 1 Die RAV
 
@@ -288,6 +241,70 @@ Art. 17
 1 Die Wohngemeinde erteilt dem zuständigen RAV Auskunft über ihre Daten zu Stellensuchenden.
 2 Sie meldet ihm Fälle möglicher missbräuchlicher Leistungsbezüge bei der Arbeitslosenversicherung.
 
+2.1a Interinstitutionelle Zusammenarbeit (IIZ) [Eingefügt am 19. 9. 2007]
+Art. 17a [Eingefügt am 19. 9. 2007]
+Aufgaben und Zusammensetzung der Steuerungsgruppe
+1 Für die interinstitutionelle Zusammenarbeit (IIZ) gemäss Artikel 13 Absatz 2 AMG [BSG 836.11] wird
+
+eine Steuerungsgruppe eingesetzt, die insbesondere
+a
+
+Strategie und Umfang der IIZ unter Berücksichtigung der Geschlechtergerechtigkeit bestimmt,
+
+b
+
+Angebote der Wiedereingliederung und der Integration steuert,
+
+c
+
+Massnahmen zugunsten einzelner Personen koordiniert,
+
+d
+
+über die IIZ informiert und
+
+e
+
+das Controlling durchführt.
+
+2 Die Beschlüsse der Steuerungsgruppe sind für die beteiligten Behörden verbindlich.
+3 Die Steuerungsgruppe setzt sich aus den Leiterinnen und Leitern folgender Behörden zusammen:
+
+a
+
+beco,
+
+b
+
+Mittelschul- und Berufsbildungsamt (MBA),
+
+c
+
+Zentralstelle Berufs-, Studien- und Laufbahnberatung des Amtes für Kindergarten, Volksschule
+und Beratung (AKVB),
+
+d
+
+IV-Stelle Bern (IVB),
+
+e
+
+Sozialamt (SOA),
+
+f
+
+Sozialamt der Stadt Bern.
+
+Art. 17b [Eingefügt am 19. 9. 2007]
+Organisation der Steuerungsgruppe
+1 Die Steuerungsgruppe konstituiert sich selber.
+2 Sie kann ständige oder projektbezogene Arbeitsgruppen einsetzen.
+3 Das beco führt das Sekretariat der Steuerungsgruppe.
+
+Art. 17c [Eingefügt am 19. 9. 2007]
+Sozialpartner
+Die Steuerungsgruppe bezieht die Sozialpartner in die IIZ ein, indem sie die KAMKO regelmässig
+orientiert.
 2.2 Private Arbeitsvermittlung und Personalverleih
 Art. 18
 Abklärungen
@@ -324,7 +341,6 @@ einer entsprechenden Bankbescheinigung beim beco.
 
 3. Kantonale arbeitsmarktliche Massnahmen
 Art. 20
-
 Beiträge an Einzelpersonen
 1 Mit Ausnahme der Taggelder sind zugunsten von Einzelpersonen die gleichen Massnahmen möglich,
 
@@ -372,12 +388,11 @@ Kontierung
 Das besondere Konto gemäss Artikel 28 Absatz 4 AMG [BSG 836.11] wird bei der Berechnung des
 Fondsbestands nicht berücksichtigt.
 5. Übergangs- und Schlussbestimmungen
+
 Art. 25
 Übergangsbestimmung
 1 Bei Inkrafttreten dieser Verordnung hängige Verfahren sind nach neuem Recht zu beurteilen.
-2 Die Definition der Schwarzarbeit nach Artikel 10 gilt bis zum Erlass entsprechender bundesrechtlicher
-
-Vorschriften.
+2 ... [Aufgehoben am 19. 9. 2007]
 3 Die Aufgabendelegation gemäss Artikel 5 der Verordnung vom 3. März 1982 über die Zulassung
 
 ausländischer Erwerbstätiger [BSG 122.27] an die Gemeinden Bern, Biel und Thun kann längstens bis
@@ -387,7 +402,6 @@ Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 1. Verordnung vom 3. März 1982 über die Zulassung ausländischer Erwerbstätiger (VZA [BSG
 122.27]),
-
 2. Verordnung vom 23. Mai 1990 zum Gesetz über die Arbeitsvermittlung, die
 Arbeitslosenversicherung und die Arbeitslosenunterstützung (AVUG [BSG 836.311]).
 Art. 27
@@ -405,3 +419,5 @@ der Stadt Bern.
 Anhang 2
 29.10.2003 V
 BAG 03–99, in Kraft am 1. 1. 2004
+19.9.2007 V
+BAG 07–100, in Kraft am 1. 1. 2008
