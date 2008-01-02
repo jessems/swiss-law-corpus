@@ -4,8 +4,8 @@ sr: "0.814.291.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1031_1031_1031"
 title: "Protocollo del 1992 del 27 novembre 1992 che modifica la Convenzione internazionale del 1969 sulla responsabilità civile per i danni derivanti da inquinamento da idrocarburi (con allegato)"
 lang: "it"
-version: "2007-07-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1031_1031_1031/20070725/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1031_1031_1031-20070725-it-pdf-a.pdf"
+version: "2008-01-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1031_1031_1031/20080103/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1031_1031_1031-20080103-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale l’11 dicembre 19952
 Ratificato dalla Svizzera con strumento depositato il 4 luglio 1996
 Entrato in vigore per la Svizzera il 4 luglio 1997
 
-(Stato 25 luglio 2007)
+(Stato 29 novembre 2008)
 
 Le Parti del presente Protocollo,
 avendo esaminato la Convenzione internazionale del 19693 sulla responsabilità
@@ -404,7 +404,7 @@ RS 0.120
 Protezione dell’equilibrio ecologico
 
 Campo d’applicazione del Protocollo e della Convenzione
-il 25 luglio 200710
+il 29 novembre 200810
 Stati partecipanti
 
 Ratifica
@@ -640,12 +640,15 @@ Grenada
 Guinea
 India
 Indonesia
+Iran
 Irlanda*
 Islanda
+Isole Cook
 Isole Marshall
 Israele
 Italia
 Kenya
+Kiribati
 Kuwait
 Lettonia
 Libano
@@ -669,9 +672,6 @@ Nuova Zelanda*
 Oman
 Paesi Bassi
 Pakistan
-Panama
-Papua Nuova Guinea
-Perù
 
 31 maggio
 18 aprile
@@ -685,12 +685,15 @@ Perù
 2 ottobre
 15 novembre
 6 luglio
+24 ottobre
 15 maggio
 13 novembre
+12 marzo
 16 ottobre
 21 ottobre
 16 settembre
 2 febbraio
+5 febbraio
 16 aprile
 9 marzo
 30 marzo
@@ -714,9 +717,6 @@ Perù
 8 luglio
 15 novembre
 2 marzo
-18 marzo
-23 gennaio
-1° settembre
 
 Entrata in vigore
 
@@ -732,12 +732,15 @@ Entrata in vigore
 2002 A
 1999 A
 1999 A
+2007 A
 1997 A
 1998 A
+2007 A
 1995 A
 2004 A
 1999 A
 2000 A
+2007 A
 2004 A
 1998 A
 2005 A
@@ -761,9 +764,6 @@ Entrata in vigore
 1994 A
 1996 A
 2005
-1999 A
-2001 A
-2005 A
 
 31 maggio
 18 aprile
@@ -777,12 +777,15 @@ Entrata in vigore
 2 ottobre
 15 novembre
 6 luglio
+24 ottobre
 16 maggio
 13 novembre
+12 marzo
 16 ottobre
 21 ottobre
 16 settembre
 2 febbraio
+5 febbraio
 16 aprile
 9 marzo
 30 marzo
@@ -806,9 +809,6 @@ Entrata in vigore
 30 maggio
 15 novembre
 2 marzo
-18 marzo
-23 gennaio
-1° settembre
 
 2003
 2001
@@ -822,12 +822,15 @@ Entrata in vigore
 2003
 2000
 2000
+2008
 1998
 1999
+2008
 1996
 2005
 2000
 2001
+2008
 2005
 1999
 2006
@@ -850,9 +853,6 @@ Entrata in vigore
 1999
 1996
 1997
-2006
-2000
-2002
 2006
 11
 
@@ -865,6 +865,12 @@ Protezione dell’equilibrio ecologico
 Ratifica
 Adesione (A)
 
+Panama
+18 marzo
+Papua Nuova Guinea
+23 gennaio
+Perù
+1° settembre
 Polonia
 21 dicembre
 Portogallo
@@ -942,16 +948,13 @@ Svezia
 25 maggio
 Svizzera
 4 luglio
-Tanzania
-19 novembre
-Tonga
-10 dicembre
-Trinidad e Tobago
-6 marzo
 12
 
 Entrata in vigore
 
+1999 A
+2001 A
+2005 A
 1999
 2001 A
 2001 A
@@ -960,6 +963,9 @@ Entrata in vigore
 1998
 1998
 
+18 marzo
+23 gennaio
+1° settembre
 21 dicembre
 13 novembre
 20 novembre
@@ -968,6 +974,9 @@ Entrata in vigore
 20 febbraio
 20 febbraio
 
+2000
+2002
+2006
 2000
 2002
 2002
@@ -1039,9 +1048,6 @@ Entrata in vigore
 2004 A
 1995
 1996 A
-2002 A
-1999 A
-2000 A
 
 20 febbraio
 27 novembre
@@ -1061,9 +1067,6 @@ Entrata in vigore
 1° ottobre
 30 maggio
 4 luglio
-19 novembre
-10 dicembre
-6 marzo
 
 1998
 2001
@@ -1083,9 +1086,6 @@ Entrata in vigore
 2005
 1996
 1997
-2003
-2000
-2001
 
 0.814.291.2
 
@@ -1096,57 +1096,84 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Tanzania
+Tonga
+Trinidad e Tobago
 Tunisia
 Turchia* **
 Tuvalu
+Ucraina
+Ungheria
 Uruguay
 Vanuatu
 Venezuela
 Vietnam
+Yemen
 
+19 novembre
+10 dicembre
+6 marzo
 29 gennaio
 17 agosto
 30 giugno
+29 novembre
+30 marzo
 9 luglio
 18 febbraio
 22 luglio
 17 giugno
+20 settembre
 
 Entrata in vigore
 
+2002 A
+1999 A
+2000 A
 1997 A
 2001 A
 2004 A
+2007 A
+2007 A
 1997 A
 1999 A
 1998 A
 2003 A
+2006 A
 
+19 novembre
+10 dicembre
+6 marzo
 29 gennaio
 17 agosto
 30 giugno
+29 novembre
+30 marzo
 9 luglio
 18 febbraio
 22 luglio
 17 giugno
+20 settembre
 
+2003
+2000
+2001
 1998
 2002
 2005
+2008
+2008
 1998
 2000
 1999
 2004
+2007
 
 * Riserve e dichiarazioni.
 ** Obiezioni.
 
-Le riserve, dichiarazioni e obiezioni, non sono pubblicate nella RU. I testi inglesi si
-possono consultare sul sito Internet dell’Organizzazione internazionale per la navigazione
-marittima (IMO): www.imo.org/Conventions/mainframe.asp?topic_id=248 e
-http://www.imo.org/includes/blastDataOnly.asp/data_id%3D8140/8387.pdf od ottenere
-presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati
-internazionali, 3003 Berna.
+Le riserve, dichiarazioni e obiezioni, non sono pubblicate nella RU. I testi originali si
+possono consultare sotto: www.untreaty.un.org/ od ottenere presso il DDIP/DFAE,
+Sezione trattati internazionali, 3003 Berna.
 
 13
 
