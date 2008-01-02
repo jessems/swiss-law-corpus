@@ -4,8 +4,8 @@ sr: "0.747.305.412"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1326_1326_1326"
 title: "Convention internationale de 1969 sur le jaugeage des navires, du 23 juin 1969 (avec annexes et appendices)"
 lang: "fr"
-version: "2004-11-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1326_1326_1326/20041108/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1326_1326_1326-20041108-fr-pdf-a.pdf"
+version: "2008-01-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1326_1326_1326/20080103/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1326_1326_1326-20080103-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 30 novembre 19761
 Instrument de ratification déposé par la Suisse le 21 juin 1977
 Entrée en vigueur pour la Suisse le 18 juillet 1982
 
-(Etat le 15 mars 2005)
+(Etat le 3 janvier 2008)
 
 Les Gouvernements contractants,
 Désireux d’établir des principes et des règles uniformes relatifs à la détermination de
@@ -780,7 +780,7 @@ Navigation
 Jauge brute
 
 La jauge brute (GT) d’un navire est calculée à l’aide de la formule suivante:
-(GT = K1 V)
+GT = K1 V
 où V = volume total de tous les espaces fermés du navire, exprimé en mètres
 cubes,
 K1
@@ -793,27 +793,41 @@ Règle 4
 Jauge nette
 
 1) La jauge nette (NT) d’un navire est calculée à l’aide de la formule
+2
 
+N ⎞
+⎛ 4d ⎞
+⎛
+NT = K 2 Vc ⎜
+⎟ + K 3 ⎜ N1 + 2 ⎟,
+3D
+10 ⎠
+⎝
+⎠
+⎝
 dans laquelle
-a) le facteur
-b) le terme K2Vc
+2
 
-ne doit pas être supérieur à 1;
-ne doit pas être inférieur à 0,25 GT;
+⎛ 4d ⎞
+a) le facteur ⎜
+⎟ ne doit pas être supérieur à 1;
+⎝ 3D ⎠
+2
 
+⎛ 4d ⎞
+b) le terme K2Vc ⎜
+⎟ ne doit pas être inférieur à 0,25 GT;
+⎝ 3D ⎠
 c) NT ne doit pas être inférieur à 0,30 GT,
 et où Vc = volume total des espaces à cargaison, exprimé en mètres cubes,
 K2 = 0,2 + 0,02 log10 Vc (K2 peut aussi être obtenu au moyen de la table
 donnée à l’appendice 2),
-K3 = 1,25
-
+GT + 10000
 ,
-
-D
-
-= creux sur quille au milieu du navire, exprimé en mètres, tel qu’il est
+K3 = 1,25
+10000
+D = creux sur quille au milieu du navire, exprimé en mètres, tel qu’il est
 défini par la règle 2-2),
-
 d
 
 = tirant d’eau hors membres mesuré au milieu du navire, exprimé en
@@ -904,6 +918,7 @@ RS 0.747.305.411
 15
 
 0.747.305.412
+
 c)
 
 Règle 6
@@ -997,14 +1012,13 @@ Rambarde ou pavois.
 Fig. 6
 Règle 2 (5) (b)
 
+h = au moins
 Fig. 7
 
 20
 
-h = au moins
-
 H
-ou 0,75 m (2,5 feet) selon celle qui est la plus grande.
+ou 0,75 m (2,5 pieds) selon celle qui est la plus grande.
 3
 
 0.747.305.412
@@ -1024,15 +1038,16 @@ l’espace exclu
 
 h = au moins
 
-Fig. 8
-
-ou 0,75 m (2,5 feet) selon celle qui est la plus grande.
+H
+ou 0,75 m (2,5 pieds) selon celle qui est la plus grande.
+3
 
 Ouvertures latérales
 opposées
 
 Ouverture dans un côté seulement
 
+Fig. 8
 Règle 2 (5) (d)
 ABCD = ouverture dans le pont.
 L’espace ABCDEFGH doit être
@@ -1488,12 +1503,15 @@ OBSERVATIONS:
 
 Navigation
 
-Champ d’application de la convention le 8 novembre 2004
+Champ d'application le 3 janvier 20086
 Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
+
+Entrée en vigueur
 
 Afrique du Sud
 Albanie
@@ -1519,6 +1537,7 @@ Brunéi
 Bulgarie*
 Cambodge
 Canada
+Cap-Vert
 Chili*
 Chine*
 Hong Konga
@@ -1529,185 +1548,155 @@ Comores
 Congo (Brazzaville)
 Corée (Nord)
 Corée (Sud)
-Côte d’Ivoire
+Côte d'Ivoire
 Croatie
 Cuba*
-Danemark*
-Dominique
-El Salvador
-Emirats arabes unis
 
-24 novembre
+24 novembre 1982 A
 3 avril
+2003 A
 4 octobre
+1976 A
 7 mai
+1975
 4 octobre
+2001 A
 3 mars
+1987 A
 20 janvier
+1975 A
 24 janvier
+1979
 21 mai
+1982 A
 7 octobre
+1975 A
+1997 A
 1er juillet
 22 juillet
+1976 A
 21 octobre
-6 novembre
-1er septembre
+1985 A
+6 novembre 1981 A
+1er septembre 1982 A
 2 juin
+1975
 9 avril
-1er novembre
+1991 A
+1er novembre 1985 A
 4 juin
-30 novembre
+1999 A
+30 novembre 1970
 23 octobre
+1986 A
 14 octobre
-28 novembre
+1982
+28 novembre 1994 A
 18 juillet
-22 novembre
+1994
+4 juillet
+2003 A
+22 novembre 1982 A
 8 avril
+1980 A
 5 juin
-13 décembre
+1997
+13 décembre 1999
 9 mai
+1986 A
 16 juin
-22 novembre
+1976 A
+22 novembre 2000 A
 7 août
+2002 A
 18 octobre
+1989 A
 18 janvier
+1980
 5 octobre
+1987 A
 27 juillet
-9 novembre
-22 juin
-21 juin
-25 avril
-15 décembre
+1992 S
+9 novembre 1982 A
+
+24 février
+1983
+3 juillet
+2003
+18 juillet
+1982
+18 juillet
+1982
+4 janvier
+2002
+3 juin
+1987
+18 juillet
+1982
+18 juillet
+1982
+21 août
+1982
+18 juillet
+1982
+1er octobre 1997
+18 juillet
+1982
+21 janvier
+1986
+18 juillet
+1982
+1er décembre 1982
+18 juillet
+1982
+9 juillet
+1991
+1er février
+1986
+4 septembre 1999
+18 juillet
+1982
+23 janvier
+1987
+14 janvier
+1983
+28 février
+1995
+18 octobre
+1994
+4 octobre
+2003
+22 février
+1983
+17 juillet
+1982
+1er juillet
+1997
+20 décembre 1999
+9 août
+1986
+18 juillet
+1982
+22 février
+2001
+7 novembre 2002
+18 janvier
+1990
+18 juillet
+1982
+5 janvier
+1988
+8 octobre
+1991
+9 février
+1983
+
+6
 
 26
 
-Entrée en vigueur
-
-1982 A
-2003 A
-1976 A
-1975
-2001 A
-1987 A
-1975 A
-1979
-1982 A
-1975 A
-1997 A
-1976 A
-1985 A
-1981 A
-1982 A
-1975
-1991 A
-1985 A
-1999 A
-1970
-1986 A
-1982
-1994 A
-1994
-1982 A
-1980 A
-1997
-1999
-1986 A
-1976 A
-2000 A
-2002 A
-1989 A
-1980
-1987 A
-1992 S
-1982 A
-1982
-2000 A
-1997 A
-1983 A
-
-24 février
-3 juillet
-18 juillet
-18 juillet
-4 janvier
-3 juin
-18 juillet
-18 juillet
-21 août
-18 juillet
-1er octobre
-18 juillet
-21 janvier
-18 juillet
-1er décembre
-18 juillet
-9 juillet
-1er février
-4 septembre
-18 juillet
-23 janvier
-14 janvier
-28 février
-18 octobre
-22 février
-18 juillet
-1er juillet
-20 décembre
-9 août
-18 juillet
-22 février
-7 novembre
-18 janvier
-18 juillet
-5 janvier
-8 octobre
-9 février
-22 septembre
-21 septembre
-25 juillet
-15 mars
-
-1983
-2003
-1982
-1982
-2002
-1987
-1982
-1982
-1982
-1982
-1997
-1982
-1986
-1982
-1982
-1982
-1991
-1986
-1999
-1982
-1987
-1983
-1995
-1994
-1983
-1982
-1997
-1999
-1986
-1982
-2001
-2002
-1990
-1982
-1988
-1991
-1983
-1982
-2000
-1997
-1984
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 0.747.305.412
 
@@ -1717,8 +1706,15 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
 
+Entrée en vigueur
+
+Danemark*
+Dominique
+El Salvador
+Emirats arabes unis
 Equateur
 Erythrée
 Espagne
@@ -1728,6 +1724,7 @@ Ethiopie
 Fidji
 Finlande
 France*
+Gabon
 Gambie
 Géorgie
 Ghana
@@ -1741,7 +1738,6 @@ Honduras
 Hongrie*
 Iles Cook
 Iles Marshall
-Iles Salomon
 Inde
 Indonésie
 Iran
@@ -1757,105 +1753,81 @@ Kazakhstan
 Kenya
 Koweït
 Lettonie
-Liban
-Libéria
-Lituanie
-Luxembourg
-Malaisie
-Maldives
 
-21 septembre
-22 avril
-6 novembre
-16 décembre
-10 novembre
-18 juillet
-29 novembre
-6 février
-31 octobre
-1er novembre
-19 avril
-13 décembre
-19 août
-28 juin
-19 janvier
-24 avril
-10 décembre
-6 avril
-2 décembre
-23 mai
-21 décembre
-25 avril
-30 juin
-26 mai
-14 mars
-28 décembre
-29 août
-11 avril
-17 juin
-13 février
-10 septembre
-8 septembre
-17 juillet
-3 octobre
-7 mars
-15 décembre
-2 mars
-11 mai
-16 décembre
-25 septembre
-4 décembre
-14 février
-24 avril
-2 juin
-
-Entrée en vigueur
-
-1995 A
-1996 A
-1972
-1991 A
+22 juin
 1982
-1985 A
-1972 A
-1973
-1980
-1991 A
-1994 A
-1973
-1983
-2004 A
-1981 A
-1996 A
-1997 A
-1989 A
-1998 A
-1975 A
-2001 A
-1989 A
-2004 A
-1977 A
-1989
-1973 A
-1972 A
-1985
-1970
-1975
-1974
+21 juin
 2000 A
+25 avril
+1997 A
+15 décembre 1983 A
+21 septembre 1995 A
+22 avril
+1996 A
+6 novembre 1972
+16 décembre 1991 A
+10 novembre 1982
+18 juillet
+1985 A
+29 novembre 1972 A
+6 février
+1973
+31 octobre
 1980
-1995 A
+12 avril
+2005 A
+1er novembre 1991 A
+19 avril
 1994 A
-1992 A
+13 décembre 1973
+19 août
 1983
-1998 A
+28 juin
+2004 A
+19 janvier
+1981 A
+24 avril
+1996 A
+10 décembre 1997 A
+6 avril
+1989 A
+2 décembre 1998 A
+23 mai
+1975 A
+21 décembre 2001 A
+25 avril
+1989 A
+26 mai
+1977 A
+14 mars
+1989
+28 décembre 1973 A
+29 août
+1972 A
+11 avril
+1985
+17 juin
+1970
+13 février
+1975
+10 septembre 1974
+8 septembre 2000 A
+17 juillet
+1980
+3 octobre
+1995 A
+7 mars
 1994 A
-1972
-1991 A
-1991 A
-1984 A
-1983 A
+15 décembre 1992 A
+2 mars
+1983
+11 mai
+1998 A
 
+22 septembre
+21 septembre
+25 juillet
+15 mars
 21 décembre
 22 juillet
 18 juillet
@@ -1865,6 +1837,7 @@ Entrée en vigueur
 18 juillet
 18 juillet
 18 juillet
+12 juillet
 1er février
 19 juillet
 18 juillet
@@ -1878,7 +1851,6 @@ Entrée en vigueur
 18 juillet
 21 mars
 25 juillet
-30 septembre
 18 juillet
 14 juin
 18 juillet
@@ -1894,13 +1866,11 @@ Entrée en vigueur
 15 mars
 2 juin
 11 août
-16 mars
-18 juillet
-4 mars
-14 mai
-24 juillet
-2 septembre
 
+1982
+2000
+1997
+1984
 1995
 1996
 1982
@@ -1910,6 +1880,7 @@ Entrée en vigueur
 1982
 1982
 1982
+2005
 1992
 1994
 1982
@@ -1923,7 +1894,6 @@ Entrée en vigueur
 1982
 2002
 1989
-2004
 1982
 1989
 1982
@@ -1939,120 +1909,121 @@ Entrée en vigueur
 1993
 1983
 1998
-1995
-1982
-1992
-1991
-1984
-1983
+
 27
 
 0.747.305.412
 
-Etats parties
-
 Navigation
+
+Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
 
+Liban
+Libéria
+Libye
+Lituanie
+Luxembourg
+Malaisie
+Maldives
 Malte
-20 mars
 Maroc
-28 juin
 Maurice
-11 octobre
 Mauritanie
-24 novembre
 Mexique
-14 juillet
+Moldova
 Monaco
-19 janvier
 Mongolie
-26 juin
 Mozambique
-30 octobre
 Myanmar
-4 mai
 Namibie
-27 novembre
 Nicaragua
-2 février
 Nigéria
-13 novembre
 Norvège
-26 août
 Nouvelle-Zélande*
-6 janvier
 Oman
-24 septembre
 Pakistan
-17 octobre
 Panama
-9 mars
 Papouasie-Nouvelle-Guinée
-25 octobre
 Pays-Bas
-16 juin
 Antilles néerlandaises
-16 juin
 Arubac
-24 décembre
 Pérou
-16 juillet
 Philippines
-6 septembre
 Pologne
-27 juillet
 Portugal
-1er juin
 Qatar
-3 février
 République tchèque
-19 octobre
 Roumanie*
-21 mai
 Royaume-Uni
-8 janvier
 Bermudes
-11 novembre
 Gibraltar
-7 décembre
 Guernesey
-30 décembre
 Ile de Man
+
+16 décembre
+25 septembre
+28 avril
+4 décembre
+14 février
+24 avril
+2 juin
+20 mars
+28 juin
 11 octobre
-Iles Cayman
-9 mai
-Iles Falkland
+24 novembre
+14 juillet
+11 octobre
+19 janvier
+26 juin
+30 octobre
+4 mai
+27 novembre
+2 février
+13 novembre
+26 août
+6 janvier
+24 septembre
+17 octobre
+9 mars
+25 octobre
 16 juin
-Russie*
-20 novembre
-Sainte-Lucie
-20 mai
-Saint-Kitts-et-Nevis
-11 juin
-Saint-Vincent-et-les Grenadines28 octobre
-Samoa
-18 mai
-Sao Tomé-et-Principe
-29 octobre
-Sénégal
-16 janvier
-Serbie-et-Monténégro
-29 avril
-Sierra Leone
-26 juillet
+16 juin
+24 décembre
+16 juillet
+6 septembre
+27 juillet
+1er juin
+3 février
+19 octobre
+21 mai
+8 janvier
+11 novembre
+7 décembre
+30 décembre
+11 octobre
+
 28
 
 Entrée en vigueur
 
+1994 A
+1972
+2005 A
+1991 A
+1991 A
+1984 A
+1983 A
 1989 A
 1990 A
 1988 A
 1997 A
 1972
+2005 A
 1971 A
 2002 A
 1991 A
@@ -2081,107 +2052,82 @@ Entrée en vigueur
 1988
 1988
 1984
-1988
+
+16 mars
 1995
-1969
-2004 A
-2004 A
-1983 A
-2004 A
-1998 A
-1997 A
-1971
-2001 A
-
-20 juin
-28 septembre
-11 janvier
-24 février
 18 juillet
-18 juillet
-26 septembre
-30 janvier
-4 août
-27 février
-2 mai
-13 février
-18 juillet
-18 juillet
-24 décembre
-17 janvier
-18 juillet
-25 janvier
-18 juillet
-18 juillet
-1er janvier
-16 octobre
-18 juillet
-18 juillet
-1er septembre
-3 mai
-1er janvier
-18 juillet
-18 juillet
-6 décembre
-1er décembre
-1er janvier
-19 octobre
-23 juin
-16 juin
-18 juillet
-20 août
-11 septembre
-28 janvier
-18 août
-29 janvier
-16 avril
-18 juillet
-26 octobre
-
-1989
-1990
-1989
-1998
 1982
-1982
-2002
+28 juillet
+2005
+4 mars
 1992
-1988
-2001
-1994
-1985
-1982
-1982
-1990
-1995
-1982
-1994
-1982
-1982
-1986
-1982
-1982
-1982
-1987
-1986
-1993
-1982
-1982
-1982
-1988
+14 mai
+1991
+24 juillet
+1984
+2 septembre 1983
+20 juin
 1989
-1984
+28 septembre 1990
+11 janvier
+1989
+24 février
+1998
+18 juillet
+1982
+11 janvier
+2006
+18 juillet
+1982
+26 septembre 2002
+30 janvier
+1992
+4 août
 1988
-1995
-1982
-2004
-2004
-1984
-2004
-1999
-1997
-1982
+27 février
 2001
+2 mai
+1994
+13 février
+1985
+18 juillet
+1982
+18 juillet
+1982
+24 décembre 1990
+17 janvier
+1995
+18 juillet
+1982
+25 janvier
+1994
+18 juillet
+1982
+18 juillet
+1982
+1er janvier
+1986
+16 octobre
+1982
+18 juillet
+1982
+18 juillet
+1982
+1er septembre 1987
+3 mai
+1986
+1er janvier
+1993
+18 juillet
+1982
+18 juillet
+1982
+6 décembre 1982
+1er décembre 1988
+1er janvier
+1989
+19 octobre
+1984
 
 0.747.305.412
 
@@ -2191,8 +2137,22 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
 
+Iles Cayman
+Iles Falkland
+Jersey
+Russie*
+Sainte-Lucie
+Saint-Kitts-et-Nevis
+Saint-Vincent-et-les Grenadines
+Salomon, Iles
+Samoa
+Sao Tomé-et-Principe
+Sénégal
+Serbie
+Sierra Leone
 Singapour
 Slovaquie
 Slovénie
@@ -2213,9 +2173,20 @@ Ukraine
 Uruguay
 Vanuatu
 Venezuela
-Vietnam
-Yémen
 
+9 mai
+16 juin
+24 octobre
+20 novembre
+20 mai
+11 juin
+28 octobre
+30 juin
+18 mai
+29 octobre
+16 janvier
+29 avril
+26 juillet
 6 juin
 30 janvier
 12 novembre
@@ -2236,20 +2207,22 @@ Yémen
 3 février
 13 janvier
 6 juillet
-18 décembre
-6 mars
-
-*
-**
-
-a
-
-b
-
-c
 
 Entrée en vigueur
 
+1988
+1995
+2005
+1969
+2004 A
+2004 A
+1983 A
+2004 A
+2004 A
+1998 A
+1997 A
+1971
+2001 A
 1985 A
 1995 S
 1992 S
@@ -2270,9 +2243,20 @@ Entrée en vigueur
 1989 A
 1989 A
 1983
-1990 A
-1979 A
 
+23 juin
+16 juin
+24 octobre
+18 juillet
+20 août
+11 septembre
+28 janvier
+30 septembre
+18 août
+29 janvier
+16 avril
+18 juillet
+26 octobre
 6 septembre
 1er janvier
 25 juin
@@ -2293,9 +2277,20 @@ Entrée en vigueur
 3 mai
 13 avril
 6 octobre
-18 mars
-18 juillet
 
+1988
+1995
+2005
+1982
+2004
+2004
+1984
+2004
+2004
+1999
+1997
+1982
+2001
 1985
 1993
 1991
@@ -2316,6 +2311,45 @@ Entrée en vigueur
 1989
 1989
 1983
+
+29
+
+0.747.305.412
+
+Navigation
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Vietnam
+Yémen
+
+18 décembre
+6 mars
+
+*
+**
+
+a
+
+b
+
+c
+
+30
+
+Entrée en vigueur
+
+1990 A
+1979 A
+
+18 mars
+18 juillet
+
 1991
 1982
 
@@ -2323,8 +2357,7 @@ Réserves et déclarations.
 Objections.
 Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en anglais
 pourront être consultés à l’adresse du site Internet l’Organisation maritime internationale
-(OMI): www.imo.org/Conventions/mainframe.asp?topic_id=248 et
-http://www.imo.org/includes/blastDataOnly.asp/data_id%3D8140/8387.pdf ou obtenus
+(OMI): www.imo.org/Conventions/mainframe.asp?topic_id=248 ou obtenus
 à la Direction du droit international public (DDIP), Section des traités internationaux,
 3003 Berne.
 Du 18 juillet 1982 au 30 juin 1997, la conv. était applicable à Hong Kong sur la base
@@ -2340,11 +2373,3 @@ RAS Macao à partir du 20 déc. 1999.
 Au 1er janv. 1986 l’île d’Aruba, qui faisait partie des Antilles néerlandaises, a acquis son
 autonomie interne au sein du Royaume des Pays-Bas. Ce changement n’affecte que le
 fonctionnement des relations constitutionnelles internes au sein du Royaume.
-
-29
-
-0.747.305.412
-
-30
-
-Navigation
