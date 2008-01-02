@@ -4,8 +4,8 @@ sr: "0.814.291.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1031_1031_1031"
 title: "Protokoll von 1992 vom 27. November 1992 zur Änderung des Internationalen Übereinkommens von 1969 über die zivilrechtliche Haftung für Ölverschmutzungsschäden (mit Anlage)"
 lang: "de"
-version: "2007-07-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1031_1031_1031/20070725/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1031_1031_1031-20070725-de-pdf-a.pdf"
+version: "2008-01-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1031_1031_1031/20080103/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1031_1031_1031-20080103-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 11. Dezember 19952
 Schweizerische Beitrittsurkunde hinterlegt am 4. Juli 1996
 In Kraft getreten für die Schweiz am 4. Juli 1997
 
-(Stand am 15. Januar 2008)
+(Stand am 29. November 2008)
 
 Die Vertragsparteien dieses Protokolls,
 nach Prüfung des Internationalen Übereinkommens von 19693 über die zivilrechtliche Haftung für Ölverschmutzungsschäden und des Protokolls dazu von 1984,
@@ -392,12 +392,13 @@ Anlage
 
 Zivilrechtliche Haftung für Ölverschmutzungsschäden
 
-Geltungsbereich des Protokolls und des Übereinkommens am
-15. Januar 20089
+Geltungsbereich am 29. November 20089
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+
+Inkrafttreten
 
 Ägypten
 Albanien
@@ -417,6 +418,7 @@ Bulgarien
 Chile
 China
 Hongkong
+Cook-Inseln
 Dänemark
 Deutschland*
 Dominica
@@ -435,90 +437,118 @@ Griechenland**
 Guinea
 Indien
 Indonesien
+Iran
 Irland*
 Island
-Israel
 
 21. April
-1995 B 30. Mai
+1995 B
 30. Juni
-2005 B 30. Juni
+2005 B
 11. Juni
-1998 B 11. Juni
-4. Oktober
-2001 B 4. Oktober
+1998 B
+4. Oktober 2001 B
 14. Juni
-2000 B 14. Juni
-13. Oktober
-2000 B 13. Oktober
+2000 B
+13. Oktober 2000 B
 16. Juli
-2004 B 16. Juli
-9. Oktober
-1995 B 9. Oktober
+2004 B
+9. Oktober 1995 B
 1. April
-1997 B 1. April
+1997 B
 3. Mai
-1996 B 3. Mai
+1996 B
 7. Juli
-1998 B 7. Juli
-6. Oktober
-1998 B 6. Oktober
-27. November 1998 B 27. November
+1998 B
+6. Oktober 1998 B
+27. November 1998 B
 3. Januar
-2002 B 3. Januar
-28. November 2003 B 28. November
+2002 B
+28. November 2003 B
 29. Mai
-2002 B 29. Mai
+2002 B
 5. Januar
-1999 B 5. Januar
+1999 B
 5. Januar
 1999
-5. Januar
+12. März
+2007 B
 30. Mai
 1995
-30. Mai
 29. September 1994
+31. August
+2001 B
+24. Juni
+1999 B
+8. Januar
+2001 B
+2. Januar
+2002 B
+8. August
+2004 B
+30. November 1999 B
+24. November 1995
+29. September 1994
+31. Mai
+2002 B
+18. April
+2000 B
+3. Februar
+2003 B
+7. Januar
+1998 B
+9. Oktober 1995
+2. Oktober 2002 B
+15. November 1999 B
+6. Juli
+1999 B
+24. Oktober 2007 B
+15. Mai
+1997 B
+13. November 1998 B
+
+30. Mai
+30. Juni
+11. Juni
+4. Oktober
+14. Juni
+13. Oktober
+16. Juli
+9. Oktober
+1. April
+3. Mai
+7. Juli
+6. Oktober
+27. November
+3. Januar
+28. November
+29. Mai
+5. Januar
+5. Januar
+12. März
+30. Mai
 30. Mai
 31. August
-2001 B 31. August
 24. Juni
-1999 B 24. Juni
 8. Januar
-2001 B 8. Januar
 2. Januar
-2002 B 2. Januar
 8. August
-2004 B 8. August
-30. November 1999 B 30. November
-24. November 1995
+30. November
 24. November
-29. September 1994
 30. Mai
 31. Mai
-2002 B 31. Mai
 18. April
-2000 B 18. April
 3. Februar
-2003 B 3. Februar
 7. Januar
-1998 B 7. Januar
-9. Oktober
-1995
 9. Oktober
 2. Oktober
-2002 B 2. Oktober
-15. November 1999 B 15. November
+15. November
 6. Juli
-1999 B 6. Juli
-15. Mai
-1997 B 16. Mai
-13. November 1998 B 13. November
-21. Oktober
-2004 B 21. Oktober
+24. Oktober
+16. Mai
+13. November
 
 9
-
-Inkrafttreten
 
 1996
 2006
@@ -538,6 +568,7 @@ Inkrafttreten
 2003
 2000
 2000
+2008
 1996
 1996
 2002
@@ -556,12 +587,12 @@ Inkrafttreten
 2003
 2000
 2000
+2008
 1998
 1999
-2005
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+EDA (http://www.eda.admin.ch/verträge).
 
 11
 
@@ -574,15 +605,20 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Inkrafttreten
+
+Israel
 Italien
 Jamaika
 Japan
+Jemen
 Kambodscha
 Kamerun
 Kanada
 Kap Verde
 Katar
 Kenia
+Kiribati
 Kolumbien
 Komoren
 Kongo (Brazzaville)
@@ -616,107 +652,143 @@ Panama
 Papua-Neuguinea
 Peru
 Philippinen
-Polen
-Portugal
-Rumänien
 
-16. September 1999 B 16. September
+21. Oktober 2004 B
+16. September 1999 B
 6. Juni
-1997 B 6. Juni
+1997 B
 24. August
-1994 B 30. Mai
+1994 B
+20. September 2006 B
 8. Juni
-2001 B 8. Juni
-15. Oktober
-2001 B 15. Oktober
+2001 B
+15. Oktober 2001 B
 29. Mai
-1998 B 29. Mai
+1998 B
 4. Juli
-2003 B 4. Juli
-20. November 2001 B 20. November
+2003 B
+20. November 2001 B
 2. Februar
-2000 B 2. Februar
-19. November 2001 B 19. November
+2000 B
+5. Februar
+2007 B
+19. November 2001 B
 15. Januar
-2000 B 15. Januar
+2000 B
 7. August
-2002 B 7. August
+2002 B
 7. März
-1997 B 16. Mai
+1997 B
 12. Januar
-1998 B 12. Januar
+1998 B
 16. April
-2004 B 16. April
+2004 B
 9. März
-1998 B 9. März
+1998 B
 30. März
-2005 B 30. März
-5. Oktober
-1995 B 5. Oktober
+2005 B
+5. Oktober 1995 B
 27. Juni
-2000 B 27. Juni
-21. November 2005 B 21. November
+2000 B
+21. November 2005 B
 21. Mai
-2002 B 21. Mai
+2002 B
 9. Juni
-2004 B 9. Juni
+2004 B
 20. Mai
-2005 B 20. Mai
+2005 B
 6. Januar
-2000 B 6. Januar
+2000 B
 22. August
 2000
-22. August
-16. Oktober
-1995 B 16. Oktober
-6. Dezember 1999 B 6. Dezember
+16. Oktober 1995 B
+6. Dezember 1999 B
 13. Mai
-1994 B 30. Mai
-11. Oktober
-2005 B 11. Oktober
+1994 B
+11. Oktober 2005 B
 8. November 1996
-8. November
 26. April
-2002 B 26. April
-18. Dezember 2002 B 18. Dezember
+2002 B
+18. Dezember 2002 B
 25. Juni
-1998 B 25. Juni
-15. November 1996 B 15. November
+1998 B
+15. November 1996 B
 24. Mai
-2002 B 24. Mai
+2002 B
 3. April
 1995
-30. Mai
 8. Juli
-1994 B 30. Mai
+1994 B
 2. März
 2005
+18. März
+1999 B
+23. Januar
+2001 B
+1. September 2005 B
+7. Juli
+1997 B
+
+21. Oktober
+16. September
+6. Juni
+30. Mai
+20. September
+8. Juni
+15. Oktober
+29. Mai
+4. Juli
+20. November
+2. Februar
+5. Februar
+19. November
+15. Januar
+7. August
+16. Mai
+12. Januar
+16. April
+9. März
+30. März
+5. Oktober
+27. Juni
+21. November
+21. Mai
+9. Juni
+20. Mai
+6. Januar
+22. August
+16. Oktober
+6. Dezember
+30. Mai
+11. Oktober
+8. November
+26. April
+18. Dezember
+25. Juni
+15. November
+24. Mai
+30. Mai
+30. Mai
 2. März
 18. März
-1999 B 18. März
 23. Januar
-2001 B 23. Januar
-1. September 2005 B 1. September
+1. September
 7. Juli
-1997 B 7. Juli
-21. Dezember 1999
-21. Dezember
-13. November 2001 B 13. November
-27. November 2000 B 27. November
 
 12
 
-Inkrafttreten
-
+2005
 2000
 1998
 1996
+2007
 2002
 2002
 1999
 2004
 2002
 2001
+2008
 2002
 2001
 2003
@@ -750,9 +822,6 @@ Inkrafttreten
 2002
 2006
 1998
-2000
-2002
-2001
 
 0.814.291.2
 
@@ -765,6 +834,9 @@ Beitritt (B)
 
 Inkrafttreten
 
+Polen
+Portugal
+Rumänien
 Russland*
 Salomoninseln
 Samoa
@@ -788,6 +860,8 @@ Trinidad und Tobago
 Tunesien
 Türkei* **
 Tuvalu
+Ukraine
+Ungarn
 Uruguay
 Vanuatu
 Venezuela
@@ -804,77 +878,111 @@ Falkland-Inseln und abhängige
 Gebiete (Südgeorgien und
 Südliche Sandwich-Inseln)
 Gibraltar
-Guernsey
-Insel Man
-Jersey
-Kaimaninseln
-Montserrat
 
+21. Dezember 1999
+13. November 2001 B
+27. November 2000 B
 20. März
-2000 B 20. März
+2000 B
 30. Juni
-2004 B 30. Juni
+2004 B
 1. Februar
-2002 B 1. Februar
+2002 B
 23. Mai
-2005 B 23. Mai
+2005 B
 25. Mai
 1995
+4. Juli
+1996 B
+23. Juli
+1999 B
+4. Juni
+2001 B
+18. September 1997 B
+19. Juli
+2000 B
+6. Juli
+1995 B
+22. Januar
+1999 B
+7. Oktober 2004 B
+20. Mai
+2004 B
+9. Oktober 2001 B
+1. Oktober 2004 B
+22. Februar
+2005 B
+19. November 2002 B
+10. Dezember 1999 B
+6. März
+2000 B
+29. Januar
+1997 B
+17. August
+2001 B
+30. Juni
+2004 B
+29. November 2007 B
+30. März
+2007 B
+9. Juli
+1997 B
+18. Februar
+1999 B
+22. Juli
+1998 B
+19. November 1997 B
+29. September 1994 B
+20. Februar
+1998
+20. Februar
+1998
+20. Februar
+1998
+20. Februar
+1998
+
+21. Dezember
+13. November
+27. November
+20. März
+30. Juni
+1. Februar
+23. Mai
 30. Mai
 4. Juli
-1996 B 4. Juli
 23. Juli
-1999 B 23. Juli
 4. Juni
-2001 B 4. Juni
-18. September 1997 B 18. September
+18. September
 19. Juli
-2000 B 19. Juli
 6. Juli
-1995 B 6. Juli
 22. Januar
-1999 B 22. Januar
 7. Oktober
-2004 B 7. Oktober
 20. Mai
-2004 B 20. Mai
 9. Oktober
-2001 B 9. Oktober
 1. Oktober
-2004 B 1. Oktober
 22. Februar
-2005 B 22. Februar
-19. November 2002 B 19. November
-10. Dezember 1999 B 10. Dezember
+19. November
+10. Dezember
 6. März
-2000 B 6. März
 29. Januar
-1997 B 29. Januar
 17. August
-2001 B 17. August
 30. Juni
-2004 B 30. Juni
+29. November
+30. März
 9. Juli
-1997 B 9. Juli
 18. Februar
-1999 B 18. Februar
 22. Juli
-1998 B 22. Juli
-19. November 1997 B 19. November
-29. September 1994 B 30. Mai
-20. Februar
-1998
+19. November
+30. Mai
 20. Februar
 20. Februar
-1998
 20. Februar
-20. Februar
-1998
-20. Februar
-20. Februar
-1998
 20. Februar
 
+2000
+2002
+2001
 2001
 2005
 2003
@@ -898,6 +1006,8 @@ Montserrat
 1998
 2002
 2005
+2008
+2008
 1998
 2000
 1999
@@ -924,32 +1034,16 @@ Montserrat
 
 1998
 
-29. September 1994
-15. Mai
-1998
-20. Februar
-1998
-29. September 1994
-29. September 1994
-15. Mai
-1998
-29. September 1994
-
 30. Mai
 15. Mai
-20. Februar
-30. Mai
-30. Mai
-15. Mai
-30. Mai
 
 1996
 1998
+
+29. September 1994
+15. Mai
 1998
-1996
-1996
-1998
-1996
+
 13
 
 0.814.291.2
@@ -961,18 +1055,35 @@ Schutz des ökologischen Gleichgewichts
 Ratifikation
 Beitritt (B)
 
+Guernsey
+20. Februar
+1998
+Insel Man
+29. September 1994
+Jersey
+29. September 1994
+Kaimaninseln
+15. Mai
+1998
+Montserrat
+29. September 1994
 Pitcairn-Inseln (Ducie,
 Oeno, Henderson und Pitcairn) 20. Februar
+1998
 St. Helena und Nebengebiete
 (Ascension und Tristan da
-Cunha)
 15. Mai
+1998
+Cunha)
 Turks- und Caicosinseln
 20. Februar
+1998
 Vietnam
 17. Juni
+2003 B
 Zypern
 12. Mai
+1997 B
 *
 **
 
@@ -980,18 +1091,26 @@ Zypern
 
 Inkrafttreten
 
-1998
-
 20. Februar
-
-1998
-
-1998
+30. Mai
+30. Mai
 15. Mai
+30. Mai
+
 1998
+1996
+1996
+1998
+1996
+
 20. Februar
-2003 B 17. Juni
-1997 B 12. Mai
+
+1998
+
+15. Mai
+20. Februar
+17. Juni
+12. Mai
 
 1998
 1998

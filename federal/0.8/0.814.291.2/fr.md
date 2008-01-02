@@ -4,8 +4,8 @@ sr: "0.814.291.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1031_1031_1031"
 title: "Protocole de 1992 du 27 novembre 1992 modifiant la Convention internationale de 1969 sur la responsabilité civile pour les dommages dus à la pollution par les hydrocarbures (avec annexe)"
 lang: "fr"
-version: "2007-07-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1031_1031_1031/20070725/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1031_1031_1031-20070725-fr-pdf-a.pdf"
+version: "2008-01-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1031_1031_1031/20080103/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1031_1031_1031-20080103-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 11 décembre 19951
 Instrument d’adhésion déposé par la Suisse le 4 juillet 1996
 Entré en vigueur pour la Suisse le 4 juillet 1997
 
-(Etat le 25 juillet 2007)
+(Etat le 29 novembre 2008)
 
 Les Parties au présent Protocole,
 Ayant examiné la Convention internationale de 19692 sur la responsabilité civile
@@ -412,7 +412,8 @@ Pollution par les hydrocarbures. Responsabilité civile - Prot. de 1992
 
 0.814.291.2
 
-Champ d’application du protocole et de la convention le 25 juillet 20078
+Champ d’application du protocole et de la convention le 29 novembre
+20088
 Etats parties
 
 Ratification
@@ -457,7 +458,6 @@ Emirats arabes unis
 Espagne
 Estonie
 Fidji
-Finlande
 
 1er octobre
 30 juin
@@ -498,7 +498,6 @@ Finlande
 6 juillet
 8 août
 30 novembre
-24 novembre
 
 8
 
@@ -543,7 +542,6 @@ Entrée en vigueur
 1995 A
 2004 A
 1999 A
-1995
 
 1er octobre
 30 juin
@@ -584,7 +582,6 @@ Entrée en vigueur
 6 juillet
 8 août
 30 novembre
-24 novembre
 
 2005
 2006
@@ -625,7 +622,6 @@ Entrée en vigueur
 1996
 2005
 2000
-1996
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
@@ -641,6 +637,7 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Finlande
 France
 Gabon
 Géorgie
@@ -648,10 +645,13 @@ Ghana
 Grèce**
 Grenade
 Guinée
+Hongrie
+Iles Cook
 Iles Marshall
 Iles Salomon
 Inde
 Indonésie
+Iran
 Irlande*
 Islande
 Israël
@@ -659,6 +659,7 @@ Italie
 Jamaïque
 Japon
 Kenya
+Kiribati
 Koweït
 Lettonie
 Liban
@@ -681,12 +682,8 @@ Norvège
 Nouvelle-Zélande*
 Oman
 Pakistan
-Panama
-Papouasie-Nouvelle-Guinée
-Pays-Bas
-Pérou
-Philippines
 
+24 novembre
 29 septembre
 31 mai
 18 avril
@@ -694,10 +691,13 @@ Philippines
 9 octobre
 7 janvier
 2 octobre
+30 mars
+12 mars
 16 octobre
 30 juin
 15 novembre
 6 juillet
+24 octobre
 15 mai
 13 novembre
 21 octobre
@@ -705,6 +705,7 @@ Philippines
 6 juin
 24 août
 2 février
+5 février
 16 avril
 9 mars
 30 mars
@@ -727,16 +728,12 @@ Philippines
 25 juin
 8 juillet
 2 mars
-18 mars
-23 janvier
-15 novembre
-1er septembre
-7 juillet
 
 12
 
 Entrée en vigueur
 
+1995
 1994
 2002 A
 2000 A
@@ -744,10 +741,13 @@ Entrée en vigueur
 1995
 1998 A
 2002 A
+2007 A
+2007 A
 1995 A
 2004 A
 1999 A
 1999 A
+2007 A
 1997 A
 1998 A
 2004 A
@@ -755,6 +755,7 @@ Entrée en vigueur
 1997 A
 1994 A
 2000 A
+2007 A
 2004 A
 1998 A
 2005 A
@@ -777,12 +778,8 @@ Entrée en vigueur
 1998 A
 1994 A
 2005
-1999 A
-2001 A
-1996 A
-2005 A
-1997 A
 
+24 novembre
 30 mai
 31 mai
 18 avril
@@ -790,10 +787,13 @@ Entrée en vigueur
 9 octobre
 7 janvier
 2 octobre
+30 mars
+12 mars
 16 octobre
 30 juin
 15 novembre
 6 juillet
+24 octobre
 16 mai
 13 novembre
 21 octobre
@@ -801,6 +801,7 @@ Entrée en vigueur
 6 juin
 30 mai
 2 février
+5 février
 16 avril
 9 mars
 30 mars
@@ -823,12 +824,8 @@ Entrée en vigueur
 25 juin
 30 mai
 2 mars
-18 mars
-23 janvier
-15 novembre
-1er septembre
-7 juillet
 
+1996
 1996
 2003
 2001
@@ -836,10 +833,13 @@ Entrée en vigueur
 1996
 1999
 2003
+2008
+2008
 1996
 2005
 2000
 2000
+2008
 1998
 1999
 2005
@@ -847,6 +847,7 @@ Entrée en vigueur
 1998
 1996
 2001
+2008
 2005
 1999
 2006
@@ -869,11 +870,6 @@ Entrée en vigueur
 1999
 1996
 2006
-2000
-2002
-1997
-2006
-1998
 
 0.814.291.2
 
@@ -884,6 +880,11 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Panama
+Papouasie-Nouvelle-Guinée
+Pays-Bas
+Pérou
+Philippines
 Pologne
 Portugal
 Qatar
@@ -924,12 +925,12 @@ Singapour
 Slovénie
 Sri Lanka
 Suède
-Suisse
-Syrie
-Tanzanie
-Tonga
-Trinité-et-Tobago
 
+18 mars
+23 janvier
+15 novembre
+1er septembre
+7 juillet
 21 décembre
 13 novembre
 20 novembre
@@ -946,6 +947,11 @@ Trinité-et-Tobago
 
 Entrée en vigueur
 
+1999 A
+2001 A
+1996 A
+2005 A
+1997 A
 1999
 2001 A
 2001 A
@@ -960,6 +966,11 @@ Entrée en vigueur
 1994
 1998
 
+18 mars
+23 janvier
+15 novembre
+1er septembre
+7 juillet
 21 décembre
 13 novembre
 20 novembre
@@ -974,6 +985,11 @@ Entrée en vigueur
 30 mai
 15 mai
 
+2000
+2002
+1997
+2006
+1998
 2000
 2002
 2002
@@ -1046,11 +1062,6 @@ Entrée en vigueur
 19 juillet
 22 janvier
 25 mai
-4 juillet
-22 février
-19 novembre
-10 décembre
-6 mars
 
 1998
 2000 A
@@ -1064,11 +1075,6 @@ Entrée en vigueur
 2000 A
 1999 A
 1995
-1996 A
-2005 A
-2002 A
-1999 A
-2000 A
 
 20 février
 20 mars
@@ -1082,11 +1088,6 @@ Entrée en vigueur
 19 juillet
 22 janvier
 30 mai
-4 juillet
-22 février
-19 novembre
-10 décembre
-6 mars
 
 1998
 2001
@@ -1100,11 +1101,6 @@ Entrée en vigueur
 2001
 2000
 1996
-1997
-2006
-2003
-2000
-2001
 13
 
 0.814.291.2
@@ -1116,21 +1112,35 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Suisse
+Syrie
+Tanzanie
+Tonga
+Trinité-et-Tobago
 Tunisie
 Turquie* **
 Tuvalu
+Ukraine
 Uruguay
 Vanuatu
 Venezuela
 Vietnam
+Yémen
 
+4 juillet
+22 février
+19 novembre
+10 décembre
+6 mars
 29 janvier
 17 août
 30 juin
+29 novembre
 9 juillet
 18 février
 22 juillet
 17 juin
+20 septembre
 
 *
 **
@@ -1139,29 +1149,50 @@ Vietnam
 
 Entrée en vigueur
 
+1996 A
+2005 A
+2002 A
+1999 A
+2000 A
 1997 A
 2001 A
 2004 A
+2007 A
 1997 A
 1999 A
 1998 A
 2003 A
+2006 A
 
+4 juillet
+22 février
+19 novembre
+10 décembre
+6 mars
 29 janvier
 17 août
 30 juin
+29 novembre
 9 juillet
 18 février
 22 juillet
 17 juin
+20 septembre
 
+1997
+2006
+2003
+2000
+2001
 1998
 2002
 2005
+2008
 1998
 2000
 1999
 2004
+2007
 
 Réserves et déclarations.
 Objections.
