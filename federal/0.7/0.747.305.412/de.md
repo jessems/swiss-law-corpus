@@ -4,8 +4,8 @@ sr: "0.747.305.412"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1326_1326_1326"
 title: "Internationales Schiffsvermessungs-Übereinkommen von 1969 vom 23. Juni 1969 (mit Anlagen und Anhängen)"
 lang: "de"
-version: "2004-11-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1326_1326_1326/20041108/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1326_1326_1326-20041108-de-pdf-a.pdf"
+version: "2008-01-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1326_1326_1326/20080103/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1326_1326_1326-20080103-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 30. November 19762
 Schweizerische Ratifikationsurkunde hinterlegt am 21. Juni 1977
 In Kraft getreten für die Schweiz am 18. Juli 1982
 
-(Stand am 15. März 2005)
+(Stand am 3. Januar 2008)
 
 Die Vertragsregierungen,
 von dem Wunsche geleitet, einheitliche Grundsätze und Regeln hinsichtlich der
@@ -61,7 +61,7 @@ AS 1982 1326; BBl 1976 II 1181
 Der französische Originaltext findet sich unter der gleichen Nummer in der
 entsprechendenen Ausgabe dieser Sammlung.
 2
-Art.1 des BB vom 30.Nov.1976 (AS 1978 167).
+Art. 1 des BB vom 30. Nov. 1976 (AS 1978 167).
 
 1
 
@@ -101,7 +101,7 @@ Wasserlinie, in der diese Länge gemessen wird, parallel zu der Konstruktionswas
 9)
 
 der Ausdruck «Organisation» bezeichnet die Zwischenstaatliche beratende
-Seeschiffahrtsorganisation3.
+Seeschifffahrtsorganisation3.
 
 Art. 3
 
@@ -145,7 +145,7 @@ d)
 alle vorhandenen Schiffe zwölf Jahre nach dem Tag, an dem das Übereinkommen in Kraft tritt; jedoch behalten diese Schiffe – abgesehen von den
 unter den Buchstaben b) und c) erwähnten – für die Anwendung der ein-
 
-Heute: Internationale Seeschiffahrts-Organisation.
+Heute: Internationale Seeschifffahrts-Organisation.
 
 Internationales Schiffsvermessungs-Übereinkommen von 1969
 
@@ -186,8 +186,7 @@ c)
 
 auf dem Rio de la Plata, dem Parana und dem Uruguay, und zwar innerhalb
 eines Gebiets, das im Osten durch eine von Punta Rasa (Kap San Antonio),
-Argentinien, nach Punta del Este, Uruguay, verlaufende Loxodrome
-begrenzt wird.
+Argentinien, nach Punta del Este, Uruguay, verlaufende Loxodrome begrenzt wird.
 
 Art. 5
 
@@ -227,8 +226,7 @@ Ausstellung eines Messbriefs durch eine andere Regierung
 Brutto- und Nettoraumzahl eines Schiffes ermitteln und diesem nach Massgabe
 dieses Übereinkommens einen Internationalen Schiffsmessbrief (1969) ausstellen
 oder ausstellen lassen.
-2) Der das Ersuchen stellenden Regierung werden so bald wie möglich eine
-Abschrift des Messbriefs sowie eine Abschrift der Berechnung des Vermessungsergebnisses übermittelt.
+2) Der das Ersuchen stellenden Regierung werden so bald wie möglich eine Abschrift des Messbriefs sowie eine Abschrift der Berechnung des Vermessungsergebnisses übermittelt.
 3) Ein in dieser Weise ausgestellter Messbrief muss die Feststellung enthalten, dass
 er auf Ersuchen der Regierung des Staates ausgestellt wurde, dessen Flagge das
 Schiff jetzt oder künftig führt; er hat die gleiche Gültigkeit wie ein auf Grund des
@@ -308,7 +306,7 @@ Art. 14
 Frühere Verträge, Übereinkommen und Vereinbarungen
 
 1) Alle anderen Verträge, Übereinkommen und Vereinbarungen über Vermessungsfragen, die gegenwärtig zwischen den an diesem Übereinkommen beteiligten Regierungen in Kraft sind, bleiben während ihrer jeweiligen Geltungsdauer unbeschränkt
-wirksam in bezug auf
+wirksam in Bezug auf
 a)
 
 Schiffe, auf welche dieses Übereinkommen nicht angewendet wird;
@@ -354,7 +352,7 @@ Unterzeichnung, Annahme und Beitritt
 
 1) Dieses Übereinkommen liegt sechs Monate, vom 23. Juni 1969 an gerechnet, zur
 Unterzeichnung und danach zum Beitritt auf. Die Regierungen der Mitgliedstaaten
-der Vereinten Nationen oder einer ihrer Sonderorganisationen oder der Internationalen Atomenergie-0rganisation oder Vertragsparteien der Satzung des Internationalen
+der Vereinten Nationen oder einer ihrer Sonderorganisationen oder der Internationalen Atomenergie-Organisation oder Vertragsparteien der Satzung des Internationalen
 Gerichtshofs4 können Vertragsparteien des Übereinkommens werden,
 a)
 
@@ -394,13 +392,11 @@ Internationales Schiffsvermessungs-Übereinkommen von 1969
 trittsurkunden hinterlegt haben. Die Organisation teilt allen Regierungen, die das
 Übereinkommen unterzeichnet haben oder ihm beigetreten sind, den Zeitpunkt
 seines Inkrafttretens mit.
-2) Für Regierungen, die während der in Absatz 1 genannten 24 Monate eine
-Annahme- oder Beitrittsurkunde zu diesem Übereinkommen hinterlegt haben, wird
-die Annahme oder der Beitritt mit Inkrafttreten des Übereinkommens oder drei
-Monate nach dem Zeitpunkt der Hinterlegung der Annahme- oder Beitrittsurkunde
-wirksam, je nachdem welcher Zeitpunkt später liegt.
-3) Für Regierungen, die nach dem Inkrafttreten dieses Übereinkommens eine
-Annahme oder Beitrittsurkunde zu demselben hinterlegt haben, tritt es drei Monate
+2) Für Regierungen, die während der in Absatz 1 genannten 24 Monate eine Annahme- oder Beitrittsurkunde zu diesem Übereinkommen hinterlegt haben, wird die
+Annahme oder der Beitritt mit Inkrafttreten des Übereinkommens oder drei Monate
+nach dem Zeitpunkt der Hinterlegung der Annahme- oder Beitrittsurkunde wirksam,
+je nachdem welcher Zeitpunkt später liegt.
+3) Für Regierungen, die nach dem Inkrafttreten dieses Übereinkommens eine Annahme oder Beitrittsurkunde zu demselben hinterlegt haben, tritt es drei Monate
 nach Hinterlegung der betreffenden Urkunde in Kraft.
 4) Nach dem Zeitpunkt, zu dem alle Massnahmen getroffen worden sind, um eine
 Änderung dieses Übereinkommens in Kraft treten zu lassen, oder zu dem bei einstimmig angenommenen Änderungen alle notwendigen Annahmen nach Artikel 18
@@ -430,15 +426,13 @@ mitgeteilt hat, nicht von der Annahme oder Ablehnung derselben unterrichtet, so 
 a)
 
 Auf Antrag einer Vertragsregierung wird jede von ihr vorgeschlagene Änderung dieses Übereinkommens von der Organisation geprüft. Nimmt der
-Schiffssicherheitsausschuss der Organisation die Änderung mit Zweidrittelmehrheit der anwesenden und abstimmenden Mitglieder an, so wird die
-Änderung allen Mitgliedern der Organisation und allen Vertragsregierungen
+Schiffssicherheitsausschuss der Organisation die Änderung mit Zweidrittelmehrheit der anwesenden und abstimmenden Mitglieder an, so wird die Änderung allen Mitgliedern der Organisation und allen Vertragsregierungen
 mindestens sechs Monate vor dem Zeitpunkt mitgeteilt, zu dem sie von der
 Versammlung der Organisation geprüft wird.
 
 b)
 
-Eine Änderung, welche die Versammlung mit Zweidrittelmehrheit der
-anwesenden und abstimmenden Mitglieder annimmt, wird von der Organisation allen Vertragsregierungen zur Annahme übermittelt.
+Eine Änderung, welche die Versammlung mit Zweidrittelmehrheit der anwesenden und abstimmenden Mitglieder annimmt, wird von der Organisation allen Vertragsregierungen zur Annahme übermittelt.
 
 7
 
@@ -456,10 +450,8 @@ d)
 
 Bei der Annahme einer Änderung kann die Versammlung mit Zweidrittelmehrheit der anwesenden und abstimmenden Mitglieder unter Einschluss
 von zwei Dritteln der im Schiffssicherheitsausschuss vertretenen und in der
-Versammlung anwesenden und abstimmenden Regierungen eine Feststellung vorschlagen, dass angesichts der dieser Änderung zukommenden
-Bedeutung jede Vertragsregierung, die eine Erklärung nach Buchstabe c)
-abgibt und die Änderung nicht binnen zwölf Monaten nach ihrem Inkrafttreten annimmt, nach Ablauf dieser Frist als Vertragspartei ausscheidet. Diese
-Feststellung bedarf der vorherigen Annahme durch zwei Drittel der Vertragsregierungen.
+Versammlung anwesenden und abstimmenden Regierungen eine Feststellung vorschlagen, dass angesichts der dieser Änderung zukommenden Bedeutung jede Vertragsregierung, die eine Erklärung nach Buchstabe c) abgibt
+und die Änderung nicht binnen zwölf Monaten nach ihrem Inkrafttreten annimmt, nach Ablauf dieser Frist als Vertragspartei ausscheidet. Diese Feststellung bedarf der vorherigen Annahme durch zwei Drittel der Vertragsregierungen.
 
 e)
 
@@ -486,9 +478,8 @@ alle Vertragsregierungen mit Ausnahme derjenigen in Kraft, die vor Inkrafttreten
 d)
 
 Bei der Annahme einer Änderung kann eine nach Buchstabe a) einberufene
-Konferenz mit Zweidrittelmehrheit der anwesenden und abstimmenden Mitglieder feststellen, dass angesichts der dieser Änderung zukommenden
-Bedeutung jede Vertragsregierung, die eine Erklärung nach Buchstabe c)
-abgibt und die Änderung nicht binnen zwölf Monaten nach ihrem Inkrafttreten annimmt, nach Ablauf dieser Frist als Vertragspartei ausscheidet.
+Konferenz mit Zweidrittelmehrheit der anwesenden und abstimmenden Mitglieder feststellen, dass angesichts der dieser Änderung zukommenden Bedeutung jede Vertragsregierung, die eine Erklärung nach Buchstabe c) abgibt
+und die Änderung nicht binnen zwölf Monaten nach ihrem Inkrafttreten annimmt, nach Ablauf dieser Frist als Vertragspartei ausscheidet.
 
 5) Die Organisation teilt allen Vertragsregierungen jede auf Grund dieses Artikels
 in Kraft tretende Änderung sowie den Zeitpunkt ihres Inkrafttretens mit.
@@ -522,14 +513,12 @@ Die Vereinten Nationen, soweit sie Verwaltungsmacht eines Hoheitsgebiets
 sind, oder jede für die internationalen Beziehungen eines Hoheitsgebiets
 verantwortliche Vertragsregierung treten mit diesem Hoheitsgebiet so bald
 wie möglich in Konsultationen ein oder ergreifen sonstige angemessene
-Massnahmen mit dem Ziel, dieses Übereinkommen auf das betreffende
-Hoheitsgebiet zu erstrecken; sie können jederzeit durch eine an die Organisation gerichtete schriftliche Notifikation erklären, dass das Übereinkommen
+Massnahmen mit dem Ziel, dieses Übereinkommen auf das betreffende Hoheitsgebiet zu erstrecken; sie können jederzeit durch eine an die Organisation gerichtete schriftliche Notifikation erklären, dass das Übereinkommen
 auf das betreffende Hoheitsgebiet erstreckt wird.
 
 b)
 
-Dieses Übereinkommen wird auf das in der Notifikation bezeichnete
-Hoheitsgebiet vom Tag des Eingangs dieser Notifikation oder von einem anderen darin angegebenen Tag an erstreckt.
+Dieses Übereinkommen wird auf das in der Notifikation bezeichnete Hoheitsgebiet vom Tag des Eingangs dieser Notifikation oder von einem anderen darin angegebenen Tag an erstreckt.
 
 2) a)
 
@@ -616,9 +605,7 @@ Kiels schneidet.
 
 b)
 
-Bei Schiffen mit abgerundetem Schergang wird die Seitenhöhe bis zum
-gedachten Schnittpunkt der Deckslinie mit der Aussenhautbeplattung
-gemessen, die so verlängert werden, als sei der Schergang eckig.
+Bei Schiffen mit abgerundetem Schergang wird die Seitenhöhe bis zum gedachten Schnittpunkt der Deckslinie mit der Aussenhautbeplattung gemessen, die so verlängert werden, als sei der Schergang eckig.
 
 c)
 
@@ -642,7 +629,7 @@ Schiffskörpers.
 Geschlossene Räume sind alle Räume, die von der Aussenhaut, von festen oder
 versetzbaren Zwischenwänden oder Schotten, von Decks oder Abdeckungen –
 ausgenommen feste oder lose Planen – begrenzt werden. Ein Absatz im Deck oder
-eine Öffnung in der Aussenhaut, im Deck oder in der Abdeckung, in den Trennwänden oder Endschotten eines Raumes schliesst ebensowenig wie das Fehlen einer
+eine Öffnung in der Aussenhaut, im Deck oder in der Abdeckung, in den Trennwänden oder Endschotten eines Raumes schliesst ebenso wenig wie das Fehlen einer
 Trennwand oder eines Schotts aus, dass dieser Raum als ein geschlossener behandelt
 wird.
 5) Ausgesonderte Räume
@@ -673,9 +660,8 @@ Ein Raum, der sich innerhalb eines Aufbaus an eine Öffnung im Endschott anschli
 um nicht mehr als 25 mm (1 Zoll) überschreitet, wobei die Breite der
 Öffnung mindestens 90 v. H. der Decksbreite im Bereich der Öffnung
 betragen muss. Nach dieser Vorschrift wird nur der Raum nicht in den
-Inhalt der geschlossenen Räume eingerechnet, der zwischen der tatsächlichen Öffnung im Endschott und einer Linie liegt, die in einem
-Abstand von der halben Decksbreite im Bereich der Öffnung parallel
-zum Verlauf der Öffnung gezogen wird (s. Anhang 1 Bild 1).
+Inhalt der geschlossenen Räume eingerechnet, der zwischen der tatsächlichen Öffnung im Endschott und einer Linie liegt, die in einem Abstand von der halben Decksbreite im Bereich der Öffnung parallel zum
+Verlauf der Öffnung gezogen wird (s. Anhang 1 Bild 1).
 ii) Wird die Breite durch andere bauliche Anordnungen als das Zusammenlaufen der Aussenhaut auf weniger als 90 v. H. der Decksbreite
 eingeengt, so wird nur der Raum nicht in den Inhalt der geschlossenen
 Räume eingerechnet, der zwischen dem Verlauf der Öffnung und einer
@@ -765,28 +751,28 @@ Nettoraumzahl
 
 1) Die Nettoraumzahl (NRZ) eines Schiffes wird nach der Formel
 2
-N 
-
- 4T 
-NRZ = K2Vc 
- + K 3 N1 + 2 
+N ⎞
+⎛
+⎛ 4T ⎞
+NRZ = K2Vc ⎜
+⎟ + K 3⎜⎜ N1 + 2 ⎟⎟
 3
 H
-10 
-
-
-
+10 ⎠
+⎝
+⎠
+⎝
 ermittelt; hierin dürfen
 2
- 4T 
-a) der Faktor 
- Formel niemals grösser als eins,
- 3H 
+⎛ 4T ⎞
+a) der Faktor ⎜
+⎟ Formel niemals grösser als eins,
+⎝ 3H ⎠
 2
- 4T 
-b) der Ausdruck K2Vc 
- niemals kleiner als 0,25 BRZ und
- 3H 
+⎛ 4T ⎞
+b) der Ausdruck K2Vc ⎜
+⎟ niemals kleiner als 0,25 BRZ und
+⎝ 3H ⎠
 c) NRZ niemals kleiner als 0,30 BRZ sein;
 in der Formel bedeuten
 Vc
@@ -843,10 +829,8 @@ erteilten Sommerfreibord (ohne Berücksichtigung eines Holzfreibords) entspricht
 
 b)
 
-für Fahrgastschiffe der Tiefgang, der der nach dem in Kraft befindlichen
-Internationalen Übereinkommen zum Schutz des menschlichen Lebens auf
-See oder einer anderen anwendbaren Internationalen Übereinkunft erteilten
-obersten Schottenladelinie entspricht;
+für Fahrgastschiffe der Tiefgang, der der nach dem in Kraft befindlichen Internationalen Übereinkommen zum Schutz des menschlichen Lebens auf See
+oder einer anderen anwendbaren Internationalen Übereinkunft erteilten obersten Schottenladelinie entspricht;
 
 c)
 
@@ -1000,15 +984,15 @@ Bild 6
 Regel 2 Abs. 5
 Buchstabe b)
 
-Bild 7
-
-20
-
 h≤
 
 H
 , jedoch mindestens 0.75 m (2,5 Fuss).
 3
+
+Bild 7
+
+20
 
 Internationales Schiffsvermessungs-Übereinkommen von 1969
 
@@ -1018,7 +1002,6 @@ Regel 2 Abs. 5
 Buchstabe c)
 querschiffs
 geschlossen
-
 querschiffs
 geschlossen
 Länge des ausgesonderten Raumes
@@ -1029,12 +1012,21 @@ H
 , jedoch mindestens 0,75 m (2,5 Fuss)
 3
 
-Bild 8
-
 Gegenüberliegende
 Seitenöffnungen
 
 Öffnung nur an einer Seite
+
+Bild 8
+Regel 2 Abs. 5
+Buchstabe d)
+
+ABCD = Öffnung im Deck
+Raum ABCDEFGH wird nicht
+in den Inhalt der geschlossenen
+Räume eingerechnet
+
+Bild 9
 
 21
 
@@ -1043,24 +1035,9 @@ Seitenöffnungen
 Schiffahrt
 
 Regel 2 Abs. 5
-Buchstabe d)
-ABCD = Öffnung im Deck
-Raum ABCDEFGH wird nicht
-in den Inhalt der geschlossenen
-Räume eingerechnet
-
-Bild 9
-Regel 2 Abs. 5
 Buchstabe e)
 
 Bild 10
-
-22
-
-0.747.305.412
-
-Internationales Schiffsvermessungs-Übereinkommen von 1969
-
 Radius
 
 Schiff mit gerundetem Schergang
@@ -1071,11 +1048,11 @@ Aussenhaut
 
 Bild 11
 
-23
+22
 
 0.747.305.412
 
-Schiffahrt
+Internationales Schiffsvermessungs-Übereinkommen von 1969
 
 Anhang 2
 
@@ -1381,18 +1358,22 @@ K2
 
 Für Zwischenwerte von V oder Vc sind die Beiwerte K1 oder K2 durch lineare Interpolation zu ermitteln.
 
-24
+23
 
 0.747.305.412
 
-Internationales Schiffsvermessungs-Übereinkommen von 1969
+Schiffahrt
 
 Anlage II
 
 Internationaler Schiffsmessbrief (1969)
 (Dienstsiegel)
 
-Ausgestellt nach den Vorschriften des Internationalen Schiffsvermessungs-Übereinkommens von 1969 im Namen der Regierung
+Ausgestellt nach den Vorschriften des Internationalen
+Übereinkommens von 1969 im Namen der Regierung
+
+Schiffsvermessungs-
+
 (vollständige amtliche Bezeichnung des Staates)
 
 für
@@ -1446,16 +1427,16 @@ Ausgestellt in
 und/oder
 (Siegel der ausstellenden Behörde)
 
-Bei Unterzeichnung ist folgender Absatz hinzuzufügen:.
+Bei Unterzeichnung ist folgender Absatz hinzuzufügen:
 Der Unterzeichnete erklärt, dass er von der genannten Regierung zur Ausstellung dieses
 Messbriefs ordnungsgemäss ermächtigt worden ist.
 (Unterschrift)
 
-25
+24
 
 0.747.305.412
 
-Schiffahrt
+Internationales Schiffsvermessungs-Übereinkommen von 1969
 
 IM VERMESSUNGSERGEBNIS ENTHALTENE RÄUME
 BRUTTORAUMZAHL
@@ -1487,6 +1468,10 @@ Anzahl der sonstigen Fahrgäste
 
 AUSGESONDERTE RÄUME
 (Regel 2 Abs. 5)
+
+TIEFGANG
+(Regel 4 Abs. 2)
+
 Räume, die zum Teil ausgesondert sind, sollen in
 der obenstehenden Aufstellung mit einem Stern
 (*) gekennzeichnet werden.
@@ -1496,16 +1481,13 @@ Tag und Ort der ersten Vermessung
 Tag und Ort der letzten Nachmessung
 BEMERKUNGEN:
 
-26
-
-TIEFGANG
-(Regel 4 Abs. 2)
-
-Internationales Schiffsvermessungs-Übereinkommen von 1969
+25
 
 0.747.305.412
 
-Geltungsbereich des Übereinkommens am 8. November 2004
+Schiffahrt
+
+Geltungsbereich am 3. Januar 20087
 Vertragsstaaten
 
 Ratifikation
@@ -1537,7 +1519,7 @@ China*
 Hongkonga
 Macaub
 Cook-Inseln
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark*
 Deutschland*
 Dominica
@@ -1548,12 +1530,9 @@ Estland
 Fidschi
 Finnland
 Frankreich*
+Gabun
 Gambia
 Georgien
-Ghana
-Grenada
-Griechenland
-Guinea
 
 3. April
 4. Oktober
@@ -1591,14 +1570,15 @@ Guinea
 29. November
 6. Februar
 31. Oktober
+12. April
 1. November
 19. April
-13. Dezember
-28. Juni
-19. August
-19. Januar
 
-In-Kraft-Treten
+7
+
+26
+
+Inkrafttreten
 
 2003 B
 1976 B
@@ -1636,12 +1616,9 @@ In-Kraft-Treten
 1972 B
 1973
 1980
+2005 B
 1991 B
 1994 B
-1973
-2004 B
-1983
-1981 B
 
 3. Juli
 18. Juli
@@ -1679,12 +1656,12 @@ In-Kraft-Treten
 18. Juli
 18. Juli
 18. Juli
+12. Juli
 1. Februar
 19. Juli
-18. Juli
-28. September
-19. November
-18. Juli
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
 
 2003
 1982
@@ -1722,17 +1699,11 @@ In-Kraft-Treten
 1982
 1982
 1982
+2005
 1992
 1994
-1982
-2004
-1983
-1982
-27
 
-0.747.305.412
-
-Schiffahrt
+Internationales Schiffsvermessungs-Übereinkommen von 1969
 
 Vertragsstaaten
 
@@ -1740,6 +1711,10 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Ghana
+Grenada
+Griechenland
+Guinea
 Guyana
 Haiti
 Honduras
@@ -1757,6 +1732,7 @@ Jemen
 Jordanien
 Kambodscha
 Kanada
+Kap Verde
 Kasachstan
 Katar
 Kenia
@@ -1771,6 +1747,7 @@ Kuwait
 Lettland
 Libanon
 Liberia
+Libyen
 Litauen
 Luxemburg
 Malaysia
@@ -1778,13 +1755,11 @@ Malediven
 Malta
 Marokko
 Marshallinseln
-Mauretanien
-Mauritius
-Mexiko
-Monaco
-Mongolei
-Mosambik
 
+13. Dezember
+28. Juni
+19. August
+19. Januar
 10. Dezember
 6. April
 2. Dezember
@@ -1802,6 +1777,7 @@ Mosambik
 3. Oktober
 28. November
 18. Juli
+4. Juli
 7. März
 3. Februar
 15. Dezember
@@ -1816,6 +1792,7 @@ Mosambik
 11. Mai
 16. Dezember
 25. September
+28. April
 4. Dezember
 14. Februar
 24. April
@@ -1823,17 +1800,15 @@ Mosambik
 20. März
 28. Juni
 25. April
-24. November
-11. Oktober
-14. Juli
-19. Januar
-26. Juni
-30. Oktober
 
-28
+0.747.305.412
 
-In-Kraft-Treten
+Inkrafttreten
 
+1973
+2004 B
+1983
+1981 B
 1997 B
 1989 B
 1998 B
@@ -1851,6 +1826,7 @@ In-Kraft-Treten
 1995 B
 1994 B
 1994
+2003 B
 1994 B
 1986 B
 1992 B
@@ -1865,6 +1841,7 @@ In-Kraft-Treten
 1998 B
 1994 B
 1972
+2005 B
 1991 B
 1991 B
 1984 B
@@ -1872,13 +1849,11 @@ In-Kraft-Treten
 1989 B
 1990 B
 1989 B
-1997 B
-1988 B
-1972
-1971 B
-2002 B
-1991 B
 
+18. Juli
+28. September
+19. November
+18. Juli
 10. März
 6. Juli
 2. März
@@ -1896,6 +1871,7 @@ In-Kraft-Treten
 3. Januar
 28. Februar
 18. Oktober
+4. Oktober
 7. Juni
 3. Mai
 15. März
@@ -1910,6 +1886,7 @@ In-Kraft-Treten
 11. August
 16. März
 18. Juli
+28. Juli
 4. März
 14. Mai
 24. Juli
@@ -1917,13 +1894,11 @@ In-Kraft-Treten
 20. Juni
 28. September
 25. Juli
-24. Februar
-11. Januar
-18. Juli
-18. Juli
-26. September
-30. Januar
 
+1982
+2004
+1983
+1982
 1998
 1989
 1999
@@ -1941,6 +1916,7 @@ In-Kraft-Treten
 1996
 1995
 1994
+2003
 1994
 1986
 1993
@@ -1955,6 +1931,7 @@ In-Kraft-Treten
 1998
 1995
 1982
+2005
 1992
 1991
 1984
@@ -1962,21 +1939,32 @@ In-Kraft-Treten
 1989
 1990
 1989
-1998
-1989
-1982
-1982
-2002
-1992
+27
 
-Internationales Schiffsvermessungs-Übereinkommen von 1969
+0.747.305.412
 
 Vertragsstaaten
+
+Schiffahrt
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Mauretanien
+24. November
+Mauritius
+11. Oktober
+Mexiko
+14. Juli
+Moldau
+11. Oktober
+Monaco
+19. Januar
+Mongolei
+26. Juni
+Mosambik
+30. Oktober
 Myanmar
 4. Mai
 Namibia
@@ -2015,8 +2003,8 @@ Portugal
 1. Juni
 21. Mai
 Rumänien*
-Russland*
 20. November
+Russland*
 Salomoninseln
 30. Juni
 Samoa
@@ -2036,7 +2024,7 @@ Schweiz
 21. Juni
 Senegal
 16. Januar
-Serbien und Montenegro
+Serbien
 29. April
 Sierra Leone
 26. Juli
@@ -2050,25 +2038,17 @@ Spanien
 6. November
 Sri Lanka
 11. März
-Südafrika
-24. November
-Sudan
-21. Mai
-6. Februar
-Syrien*
-Tansania
-28. März
-Thailand
-11. Juni
-Togo
-19. Juli
-Tonga
-12. April
+28
 
-0.747.305.412
+Inkrafttreten
 
-In-Kraft-Treten
-
+1997 B
+1988 B
+1972
+2005 B
+1971 B
+2002 B
+1991 B
 1988 B
 2000 B
 1978 B
@@ -2106,14 +2086,14 @@ In-Kraft-Treten
 1992 N
 1972
 1992 B
-1982 B
-2002 B
-1975 B
-2001 B
-1996 B
-1989 B
-1977 B
 
+24. Februar
+11. Januar
+18. Juli
+11. Januar
+18. Juli
+26. September
+30. Januar
 4. August
 27. Februar
 18. Juli
@@ -2151,14 +2131,14 @@ In-Kraft-Treten
 25. Juni
 18. Juli
 11. Juni
-24. Februar
-21. August
-18. Juli
-28. Juni
-11. September
-19. Oktober
-18. Juli
 
+1998
+1989
+1982
+2006
+1982
+2002
+1992
 1988
 2001
 1982
@@ -2196,18 +2176,8 @@ In-Kraft-Treten
 1991
 1982
 1992
-1983
-2002
-1982
-2001
-1996
-1989
-1982
-29
 
-0.747.305.412
-
-Schiffahrt
+Internationales Schiffsvermessungs-Übereinkommen von 1969
 
 Vertragsstaaten
 
@@ -2215,6 +2185,13 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Südafrika
+Sudan
+Syrien*
+Tansania
+Thailand
+Togo
+Tonga
 Trinidad und Tobago
 Tschechische Republik
 Tunesien
@@ -2233,10 +2210,17 @@ Falklandinseln
 Gibraltar
 Guernsey
 Insel Man
+Jersey
 Kaimaninseln
 Vietnam
-Zypern
 
+24. November
+21. Mai
+6. Februar
+28. März
+11. Juni
+19. Juli
+12. April
 15. Februar
 19. Oktober
 13. Januar
@@ -2255,23 +2239,21 @@ Zypern
 7. Dezember
 30. Dezember
 11. Oktober
+24. Oktober
 9. Mai
 18. Dezember
-9. Mai
 
-*
-**
+0.747.305.412
 
-a
+Inkrafttreten
 
-b
-
-c
-
-30
-
-In-Kraft-Treten
-
+1982 B
+2002 B
+1975 B
+2001 B
+1996 B
+1989 B
+1977 B
 1979 B
 1993 N
 1999 B
@@ -2290,10 +2272,17 @@ In-Kraft-Treten
 1988
 1988
 1984
+2005
 1988
 1990 B
-1986 B
 
+24. Februar
+21. August
+18. Juli
+28. Juni
+11. September
+19. Oktober
+18. Juli
 18. Juli
 1. Januar
 13. April
@@ -2312,10 +2301,17 @@ In-Kraft-Treten
 1. Dezember
 1. Januar
 19. Oktober
+24. Oktober
 23. Juni
 18. März
-9. August
 
+1983
+2002
+1982
+2001
+1996
+1989
+1982
 1982
 1993
 1999
@@ -2334,8 +2330,43 @@ In-Kraft-Treten
 1988
 1989
 1984
+2005
 1988
 1991
+
+29
+
+0.747.305.412
+
+Schiffahrt
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Zypern
+
+9. Mai
+
+*
+**
+
+a
+
+b
+
+c
+
+30
+
+Inkrafttreten
+
+1986 B
+
+9. August
+
 1986
 
 Vorbehalte und Erklärungen.
