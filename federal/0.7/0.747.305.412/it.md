@@ -4,8 +4,8 @@ sr: "0.747.305.412"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1326_1326_1326"
 title: "Convenzione internazionale del 23 giugno 1969 sulla stazzatura delle navi del 1969 (con App. e All.)"
 lang: "it"
-version: "2004-11-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1326_1326_1326/20041108/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1326_1326_1326-20041108-it-pdf-a.pdf"
+version: "2008-01-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1326_1326_1326/20080103/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1326_1326_1326-20080103-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 30 novembre 19762
 Ratificata con strumenti depositati dalla Svizzera il 21 giugno 1977
 Entrata in vigore per la Svizzera il 18 luglio 1982
 
-(Stato 15 marzo 2005)
+(Stato 3 gennaio 2008)
 
 I Governi contraenti,
 Desiderosi di fissare principi e norme uniformi per la determinazione della stazza
@@ -62,10 +62,9 @@ per «stazza lorda» si intendono le dimensioni, fuori tutto, di una nave, deter
 
 RU 1982 1326; FF 1976 II 1153
 1
-Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
-Raccolta.
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
 2
-Art. 1 del DF del 30 nov. 1976 (RU 1978 167)
+Art. 1 del DF del 30 nov. 1976 (RU 1978 167).
 
 1
 
@@ -532,8 +531,7 @@ Territori
 Le Nazioni Unite, se responsabili dell’amministrazione di un territorio, o
 qualsiasi Governo contraente incaricato di assicurare le relazioni
 internazionali di un territorio, dovranno consultare quanto prima le autorità
-del territorio suddetto o prendere le misure del caso, onde cercare di estendere ad esso l’applicazione della presente Convenzione, e potranno, in qualsiasi momento, notificare per iscritto all’Organizzazione che la presente
-Convenzione è da ritenersi estesa a quel territorio.
+del territorio suddetto o prendere le misure del caso, onde cercare di estendere ad esso l’applicazione della presente Convenzione, e potranno, in qualsiasi momento, notificare per iscritto all’Organizzazione che la presente Convenzione è da ritenersi estesa a quel territorio.
 
 b)
 
@@ -779,32 +777,52 @@ Norma 4
 Stazza netta
 
 1) La stazza netta (NT) di una nave sarà calcolata in base alla seguente formula:
-NT = K2Vc
+2
 
-+ K3
-
-,
-
+⎛ 4d ⎞
+N ⎞
+⎛
+⎟ + K3 ⎜ N1 + 2 ⎟ ,
+NT = K2Vc ⎜⎜
+⎟
+10 ⎠
+3
+D
+⎝
+⎝
+⎠
 in cui:
-non dovrà essere superiore a 1;
+2
 
-a) il fattore
-b) il termine K2Vc
+⎛ 4d ⎞
+⎟ non dovrà essere superiore a 1;
+a) il fattore ⎜⎜
+⎟
+⎝ 3D ⎠
+2
+
+⎛ 4d ⎞
+⎟ non dovrà essere inferiore a 0,25 GT;
+b) il termine K2Vc ⎜⎜
+⎟
+⎝ 3D ⎠
 c)
-
-non dovrà essere inferiore a 0,25 GT;
 
 NT non dovrà essere inferiore a 0,30 GT, ed in cui:
 
 Vc
 
-= volume complessivo degli spazi adibiti al carico, espresso in metri
+=
+
+volume complessivo degli spazi adibiti al carico, espresso in metri
 cubi;
 
 K2
 
-= 0,2 + 0,02 log10 Vc (K2 potrà anche essere ottenuto per mezzo della
-tabella riportata nell’appendice 2);
+=
+
+0,2 + 0,02 log10 Vc (K2 potrà anche essere ottenuto per mezzo
+della tabella riportata nell’appendice 2);
 
 K3
 
@@ -821,8 +839,8 @@ d
 
 =
 
-pescaggio, fuori ossatura, calcolato al centro della nave, espresso in
-metri, così come definito dalla presente norma, paragrafo 2;
+pescaggio, fuori ossatura, calcolato al centro della nave, espresso
+in metri, così come definito dalla presente norma, paragrafo 2;
 
 N1
 
@@ -837,15 +855,13 @@ N2
 numero di passeggeri, a prescindere da quelli di cabine con non
 oltre 8 cuccette;
 
-N1 +
-N2
+N1 + N2
 
 =
 
 numero complessivo dei passeggeri che la nave è autorizzata a
-trasportare, conformemente alle indicazioni del certificato rilasciato
-alle navi passeggeri; ove N1 + N2 sia inferiore a 13, N1 e N2 saranno
-considerati eguali a zero;
+trasportare, conformemente alle indicazioni del certificato rilasciato alle navi passeggeri; ove N1 + N2 sia inferiore a 13, N1 e N2
+saranno considerati eguali a zero;
 
 14
 
@@ -1025,8 +1041,8 @@ Fig. 4
 
 Norma 2 (5) (a) (iii)
 
-Offene Reling oder
-offenes Schanzkleid
+parapetto o
+impavesata
 
 Fig. 5
 
@@ -1038,39 +1054,45 @@ Navigazione
 
 Norma 2 (5) (a) (iii)
 
-Luke oder
-Aufbau
+boccaporto
+o sovrastruttura
 
-Offene Reling oder offenes Schanzkleid
+parapetto o impavesata
 
 Fig. 6
 
 Norma 2 (5) (b)
 
+h=
+
+h
+, almeno o 0,75 m (2,5 piedi) a seconda del valore maggiore
+3
+
 Fig. 7
 
 20
-
-h=
-
-, almeno o 0,75 m (2,5 piedi) a seconda del valore maggiore
 
 0.747.305.412
 
 Stazzatura delle navi – Convenzione
 
 Norma 2 (5) (c)
+paratia traversale chiusa
 
-querschiffs
-geschlossen
-
-querschiffs
-geschlossen
-Länge des ausgesonderten Raumes
+paratia trasversale chiusa
+lunghezza dello
+spazio escluso
 
 h = almeno
 
+h
 o 0,75 m (2,5 piedi) a seconda del valore maggiore
+3
+
+Aperture laterali opposte
+
+Apertura su un solo lato
 
 Fig. 8
 
@@ -1081,6 +1103,7 @@ ritenersi escluso dallo spazio
 chiuso
 
 Fig. 9
+
 21
 
 0.747.305.412
@@ -1097,7 +1120,7 @@ Nave con trincarini arrotondati
 
 Raggio
 
-Aussenhaut
+fasciame
 
 Fig. 11
 
@@ -1530,13 +1553,15 @@ OBSERVATIONS:
 
 Navigazione
 
-Campo d’applicazione della Convenzione l’8 novembre 2004
+Campo di applicazione il 3 gennaio 20087
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
+
+Entrata in vigore
 
 Albania
 Algeria
@@ -1560,6 +1585,8 @@ Brunei
 Bulgaria*
 Cambogia
 Canada
+Capo Verde
+Ceca, Repubblica
 Cile*
 Cina*
 Hong Konga
@@ -1570,103 +1597,70 @@ Comore
 Congo (Brazzaville)
 Corea (Nord)
 Corea (Sud)
-Croazia
-Cuba*
 Côte d'Ivoire
-Danimarca*
-Dominica
-Ecuador
-El Salvador
-Emirati Arabi Uniti
-Eritrea
 
 3 aprile
-4 ottobre
-4 ottobre
-3 marzo
-20 gennaio
-24 gennaio
-21 maggio
-7 ottobre
-1° luglio
-22 luglio
-21 ottobre
-6 novembre
-1° settembre
-2 giugno
-9 aprile
-1° novembre
-4 giugno
-30 novembre
-23 ottobre
-14 ottobre
-28 novembre
-18 luglio
-22 novembre
-8 aprile
-5 giugno
-13 dicembre
-9 maggio
-16 giugno
-22 novembre
-7 agosto
-18 ottobre
-18 gennaio
-27 luglio
-9 novembre
-5 ottobre
-22 giugno
-21 giugno
-21 settembre
-25 aprile
-15 dicembre
-22 aprile
-
-26
-
-Entrata in vigore
-
 2003 A
+4 ottobre
 1976 A
+4 ottobre
 2001 A
+3 marzo
 1987 A
+20 gennaio
 1975 A
+24 gennaio
 1979
+21 maggio
 1982 A
+7 ottobre
 1975 A
+1° luglio
 1997 A
+22 luglio
 1976 A
+21 ottobre
 1985 A
-1981 A
-1982 A
+6 novembre 1981 A
+1° settembre 1982 A
+2 giugno
 1975
+9 aprile
 1991 A
-1985 A
+1° novembre 1985 A
+4 giugno
 1999 A
-1970
+30 novembre 1970
+23 ottobre
 1986 A
+14 ottobre
 1982
-1994 A
+28 novembre 1994 A
+18 luglio
 1994
-1982 A
+4 luglio
+2003 A
+19 ottobre
+1993 S
+22 novembre 1982 A
+8 aprile
 1980 A
+5 giugno
 1997
-1999
+13 dicembre 1999
+9 maggio
 1986 A
+16 giugno
 1976 A
-2000 A
+22 novembre 2000 A
+7 agosto
 2002 A
+18 ottobre
 1989 A
+18 gennaio
 1980
-1992 S
-1982 A
+5 ottobre
 1987 A
-1982
-2000 A
-1995 A
-1997 A
-1983 A
-1996 A
 
 3 luglio
 18 luglio
@@ -1690,6 +1684,8 @@ Entrata in vigore
 14 gennaio
 28 febbraio
 18 ottobre
+4 luglio
+1° gennaio
 22 febbraio
 17 luglio
 1° luglio
@@ -1700,15 +1696,14 @@ Entrata in vigore
 7 novembre
 18 gennaio
 18 luglio
-8 ottobre
-9 febbraio
 5 gennaio
-22 settembre
-21 settembre
-21 dicembre
-25 luglio
-15 marzo
-22 luglio
+
+7
+
+26
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 2003
 1982
@@ -1732,6 +1727,8 @@ Entrata in vigore
 1983
 1995
 1994
+2003
+1993
 1983
 1982
 1997
@@ -1742,15 +1739,7 @@ Entrata in vigore
 2002
 1990
 1982
-1991
-1983
 1988
-1982
-2000
-1995
-1997
-1984
-1996
 
 0.747.305.412
 
@@ -1763,12 +1752,23 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Entrata in vigore
+
+Croazia
+Cuba*
+Danimarca
+Dominica
+Ecuador
+El Salvador
+Emirati Arabi Uniti
+Eritrea
 Estonia
 Etiopia
 Figi
 Filippine
 Finlandia
 Francia*
+Gabon
 Gambia
 Georgia
 Germania*
@@ -1791,118 +1791,89 @@ Irlanda
 Islanda
 Isole Cook
 Isole Marshall
-Israele*
+Israele**
 Italia
-Kazakstan
-Kenya
-Kuwait
-Lettonia
-Libano
-Liberia
-Lituania
-Lussemburgo
-Malaysia
-Maldive
-Malta
-Marocco
-Mauritania
 
-16 dicembre
-18 luglio
-29 novembre
-6 settembre
-6 febbraio
-31 ottobre
-1° novembre
-19 aprile
-7 maggio
-13 dicembre
-8 settembre
-17 luglio
-3 ottobre
-19 agosto
-28 giugno
-19 gennaio
-24 aprile
-10 dicembre
-6 aprile
-2 dicembre
-26 maggio
-14 marzo
-28 dicembre
-29 agosto
-11 aprile
-17 giugno
-21 dicembre
-25 aprile
-13 febbraio
-10 settembre
-7 marzo
-15 dicembre
-2 marzo
-11 maggio
-16 dicembre
-25 settembre
-4 dicembre
-14 febbraio
-24 aprile
-2 giugno
-20 marzo
-28 giugno
-24 novembre
-
-Entrata in vigore
-
-1991 A
-1985 A
-1972 A
-1978
-1973
-1980
-1991 A
-1994 A
-1975
-1973
+27 luglio
+1992 S
+9 novembre 1982 A
+22 giugno
+1982
+21 giugno
 2000 A
-1980
-1995 A
-1983
-2004 A
-1981 A
+21 settembre 1995 A
+25 aprile
+1997 A
+15 dicembre 1983 A
+22 aprile
 1996 A
-1997 A
-1989 A
-1998 A
-1977 A
-1989
-1973 A
-1972 A
-1985
-1970
-2001 A
-1989 A
+16 dicembre 1991 A
+18 luglio
+1985 A
+29 novembre 1972 A
+6 settembre 1978
+6 febbraio
+1973
+31 ottobre
+1980
+12 aprile
+2005 A
+1° novembre 1991 A
+19 aprile
+1994 A
+7 maggio
 1975
-1974
-1994 A
-1992 A
+13 dicembre 1973
+8 settembre 2000 A
+17 luglio
+1980
+3 ottobre
+1995 A
+19 agosto
 1983
-1998 A
-1994 A
-1972
-1991 A
-1991 A
-1984 A
-1983 A
+28 giugno
+2004 A
+19 gennaio
+1981 A
+24 aprile
+1996 A
+10 dicembre 1997 A
+6 aprile
 1989 A
-1990 A
-1997 A
+2 dicembre 1998 A
+26 maggio
+1977 A
+14 marzo
+1989
+28 dicembre 1973 A
+29 agosto
+1972 A
+11 aprile
+1985
+17 giugno
+1970
+21 dicembre 2001 A
+25 aprile
+1989 A
+13 febbraio
+1975
+10 settembre 1974
 
+8 ottobre
+9 febbraio
+22 settembre
+21 settembre
+21 dicembre
+25 luglio
+15 marzo
+22 luglio
 16 marzo
 18 ottobre
 18 luglio
 18 luglio
 18 luglio
 18 luglio
+12 luglio
 1° febbraio
 19 luglio
 18 luglio
@@ -1927,26 +1898,22 @@ Entrata in vigore
 25 luglio
 18 luglio
 18 luglio
-7 giugno
-15 marzo
-2 giugno
-11 agosto
-16 marzo
-18 luglio
-4 marzo
-14 maggio
-24 luglio
-2 settembre
-20 giugno
-28 settembre
-24 febbraio
 
+1991
+1983
+1982
+2000
+1995
+1997
+1984
+1996
 1992
 1985
 1982
 1982
 1982
 1982
+2005
 1992
 1994
 1982
@@ -1971,19 +1938,6 @@ Entrata in vigore
 1989
 1982
 1982
-1994
-1993
-1983
-1998
-1995
-1982
-1992
-1991
-1984
-1983
-1989
-1990
-1998
 
 27
 
@@ -1998,8 +1952,23 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Kazakstan
+Kenya
+Kuwait
+Lettonia
+Libano
+Liberia
+Libia
+Lituania
+Lussemburgo
+Malaysia
+Maldive
+Malta
+Marocco
+Mauritania
 Maurizio
 Messico
+Moldova
 Monaco
 Mongolia
 Mozambico
@@ -2018,32 +1987,29 @@ Panama
 Papua Nuova Guinea
 Perù
 Polonia
-Portogallo*
+Portogallo
 Qatar
 Regno Unito*
 Bermuda
 Gibilterra
-Guernesey
-Isola di Man
-Isole Caimane
-Isole Falkland
-Repubblica Ceca
-Romania*
-Russia*
-Saint Kitts e Nevis
-Saint Lucia
-Saint Vincent e Grenadine
-Salomone, Isole
-Samoa
-São Tomé e Príncipe
-Senegal
-Serbia e Montenegro
-Sierra Leone
-Singapore
-Siria*
 
+7 marzo
+15 dicembre
+2 marzo
+11 maggio
+16 dicembre
+25 settembre
+28 aprile
+4 dicembre
+14 febbraio
+24 aprile
+2 giugno
+20 marzo
+28 giugno
+24 novembre
 11 ottobre
 14 luglio
+11 ottobre
 19 gennaio
 26 giugno
 30 ottobre
@@ -2067,31 +2033,28 @@ Siria*
 8 gennaio
 11 novembre
 7 dicembre
-30 dicembre
-11 ottobre
-9 maggio
-16 giugno
-19 ottobre
-21 maggio
-20 novembre
-11 giugno
-20 maggio
-28 ottobre
-30 giugno
-18 maggio
-29 ottobre
-16 gennaio
-29 aprile
-26 luglio
-6 giugno
-6 febbraio
 
 28
 
 Entrata in vigore
 
+1994 A
+1992 A
+1983
+1998 A
+1994 A
+1972
+2005 A
+1991 A
+1991 A
+1984 A
+1983 A
+1989 A
+1990 A
+1997 A
 1988 A
 1972
+2005 A
 1971 A
 2002 A
 1991 A
@@ -2115,27 +2078,24 @@ Entrata in vigore
 1971
 1982
 1988
-1988
-1984
-1988
-1995
-1993 S
-1976 A
-1969
-2004 A
-2004 A
-1983 A
-2004 A
-2004 A
-1998 A
-1997 A
-1971
-2001 A
-1985 A
-1975 A
 
+7 giugno
+15 marzo
+2 giugno
+11 agosto
+16 marzo
+18 luglio
+28 luglio
+4 marzo
+14 maggio
+24 luglio
+2 settembre
+20 giugno
+28 settembre
+24 febbraio
 11 gennaio
 18 luglio
+11 gennaio
 18 luglio
 26 settembre
 30 gennaio
@@ -2159,27 +2119,24 @@ Entrata in vigore
 18 luglio
 6 dicembre
 1° dicembre
-1° gennaio
-19 ottobre
-23 giugno
-16 giugno
-1° gennaio
-18 luglio
-18 luglio
-11 settembre
-20 agosto
-28 gennaio
-30 settembre
-18 agosto
-29 gennaio
-16 aprile
-18 luglio
-26 ottobre
-6 settembre
-18 luglio
 
+1994
+1993
+1983
+1998
+1995
+1982
+2005
+1992
+1991
+1984
+1983
+1989
+1990
+1998
 1989
 1982
+2006
 1982
 2002
 1992
@@ -2203,24 +2160,6 @@ Entrata in vigore
 1982
 1982
 1988
-1989
-1984
-1988
-1995
-1993
-1982
-1982
-2004
-2004
-1984
-2004
-2004
-1999
-1997
-1982
-2001
-1985
-1982
 
 0.747.305.412
 
@@ -2233,6 +2172,24 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Guernesey
+Jersey
+Isola di Man
+Isole Caimane
+Isole Falkland
+Romania*
+Russia*
+Saint Kitts e Nevis
+Saint Lucia
+Saint Vincent e Grenadine
+Salomone, Isole
+Samoa
+São Tomé e Príncipe
+Senegal
+Serbia
+Sierra Leone
+Singapore
+Siria*
 Slovacchia
 Slovenia
 Spagna
@@ -2255,9 +2212,25 @@ Ungheria*
 Uruguay
 Vanuatu
 Venezuela
-Vietnam
-Yemen
 
+30 dicembre
+24 ottobre
+11 ottobre
+9 maggio
+16 giugno
+21 maggio
+20 novembre
+11 giugno
+20 maggio
+28 ottobre
+30 giugno
+18 maggio
+29 ottobre
+16 gennaio
+29 aprile
+26 luglio
+6 giugno
+6 febbraio
 30 gennaio
 12 novembre
 6 novembre
@@ -2280,19 +2253,27 @@ Yemen
 3 febbraio
 13 gennaio
 6 luglio
-18 dicembre
-6 marzo
-
-*
-
-a
-
-b
-
-c
 
 Entrata in vigore
 
+1988
+2005
+1984
+1988
+1995
+1976 A
+1969
+2004 A
+2004 A
+1983 A
+2004 A
+2004 A
+1998 A
+1997 A
+1971
+2001 A
+1985 A
+1975 A
 1995 S
 1992 S
 1972
@@ -2315,9 +2296,25 @@ Entrata in vigore
 1989 A
 1989 A
 1983
-1990 A
-1979 A
 
+1° gennaio
+24 ottobre
+19 ottobre
+23 giugno
+16 giugno
+18 luglio
+18 luglio
+11 settembre
+20 agosto
+28 gennaio
+30 settembre
+18 agosto
+29 gennaio
+16 aprile
+18 luglio
+26 ottobre
+6 settembre
+18 luglio
 1° gennaio
 25 giugno
 18 luglio
@@ -2340,9 +2337,25 @@ Entrata in vigore
 3 maggio
 13 aprile
 6 ottobre
-18 marzo
-18 luglio
 
+1989
+2005
+1984
+1988
+1995
+1982
+1982
+2004
+2004
+1984
+2004
+2004
+1999
+1997
+1982
+2001
+1985
+1982
 1993
 1991
 1982
@@ -2365,34 +2378,59 @@ Entrata in vigore
 1989
 1989
 1983
-1991
-1982
-
-Riserve, dichiarazioni e obiezioni.
-Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. I testi inglesi possono
-essere consultati sul sito internet dell’Organizzazione internazionale per la navigazione
-marittima (IMO): www.imo.org/Conventions/mainframe.asp?topic_id=248 e
-http://www.imo.org/includes/blastDataOnly.asp/data_id%3D8140/8387.pdf oppure
-ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati
-internazionali, 3003 Berna.
-Dal 18 lug. 1982 al 30 giu. 1997 la Convenzione era applicabile a Hong Kong in base a
-una dichiarazione d’estensione territoriale del Regno Unito. Il 1° lug. 1997 Hong Kong è
-diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
-In virtù della dichiarazione cinese del 5 giu. 1997, la Convenzione è applicabile anche alla
-RAS Hong Kong dal 1° lug. 1997.
-Dal 19 nov. 1999 al 19 dic. 1999 la Convenzione era applicabile a Macao in base a una
-dichiarazione d’estensione territoriale del Portogallo. Il 20 dic. 1999 Macao è diventata
-una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù
-della dichiarazione cinese del 13 dic. 1999, la Convenzione è applicabile anche alla RAS
-Macao dal 20 dic. 1999.
-Il 1° gen. 1986 l’isola di Aruba, che faceva parte delle Antille olandesi, ha ottenuto
-l’autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento ha effetti
-unicamente sulle relazioni di diritto costituzionale interne al Regno.
 
 29
 
 0.747.305.412
 
-30
-
 Navigazione
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Vietnam
+Yemen
+
+18 dicembre
+6 marzo
+
+*
+
+Entrata in vigore
+
+1990 A
+1979 A
+
+18 marzo
+18 luglio
+
+1991
+1982
+
+Riserve e dichiarazioni.
+
+** Obiezioni.
+
+Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. I testi inglesi possono
+essere consultati sul sito internet dell’Organizzazione internazionale per la navigazione
+marittima (IMO): www.imo.org/Conventions/mainframe.asp?topic_id=248 e
+http://www.imo.org/includes/blastDataOnly.asp/data_id%3D8140/8387.pdf oppure ottenuti
+presso la Direzione d
+a
+Dal 18 lug. 1982 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una
+dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
+diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In
+virtù della dichiarazione cinese del 5 giu. 1997, la Conv. è applicabile anche alla RAS Hong
+Kong dal 1° lug. 1997.
+b
+Dal 19 nov. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 13 dic. 1999, la Conv. è applicabile anche alla RAS Macao dal 20 dic.
+1999.
+c
+Il 1° gen. 1986 l'isola di Aruba, che faceva parte delle Antille olandesi, ha ottenuto l'autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento ha effetti unicamente
+sulle relazioni di diritto costituzionale interne al Regno.
+
+30
