@@ -4,8 +4,8 @@ sr: "0.107.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/824"
 title: "Protocole facultatif du 25 mai 2000 à la Convention relative aux droits de l'enfant, concernant la vente d'enfants, la prostitution des enfants et la pornographie mettant en scène des enfants"
 lang: "fr"
-version: "2007-03-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20070314/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20070314-fr-pdf-a.pdf"
+version: "2008-01-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20080104/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20080104-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 24 mars 20061
 Instrument de ratification déposé par la Suisse le 19 septembre 2006
 Entré en vigueur pour la Suisse le 19 octobre 2006
 
-(Etat le 14 mars 2007)
+(Etat le 5 mars 2008)
 
 Les Etats Parties au présent Protocole,
 considérant que, pour aller de l’avant dans la réalisation des buts de la Convention
@@ -441,7 +441,7 @@ tous les Etats qui l’ont signée.
 
 Droits de l'homme et libertés fondamentales
 
-Champ d’application le 14 mars 20077
+Champ d’application le 5 mars 20087
 Etats parties
 
 Ratification
@@ -449,6 +449,7 @@ Adhésion (A)
 
 Afghanistan
 Afrique du Sud
+Albanie
 Algérie
 Andorre
 Angola
@@ -471,6 +472,7 @@ Brésil
 Brunéi
 Bulgarie
 Burkina Faso
+Burundi
 Cambodge
 Canada
 Cap-Vert
@@ -485,11 +487,10 @@ Corée (Sud)*
 Costa Rica
 Croatie
 Cuba
-Danemark* c
-Dominique
 
 19 septembre
 30 juin
+5 février
 27 décembre
 30 avril
 24 mars
@@ -512,6 +513,7 @@ Dominique
 21 novembre
 12 février
 31 mars
+6 novembre
 30 mai
 14 septembre
 10 mai
@@ -526,8 +528,6 @@ Dominique
 9 avril
 13 mai
 25 septembre
-24 juillet
-20 septembre
 
 7
 
@@ -537,6 +537,7 @@ Entrée en vigueur
 
 2002 A
 2003 A
+2008
 2006 A
 2001
 2005 A
@@ -559,6 +560,7 @@ Entrée en vigueur
 2006 A
 2002
 2006
+2007 A
 2002
 2005
 2002 A
@@ -573,11 +575,10 @@ Entrée en vigueur
 2002
 2002
 2001
-2003
-2002 A
 
 19 octobre
 30 juillet
+5 mars
 27 janvier
 18 janvier
 24 avril
@@ -600,6 +601,7 @@ Entrée en vigueur
 21 décembre
 12 mars
 30 avril
+6 décembre
 30 juin
 14 octobre
 10 juin
@@ -614,11 +616,10 @@ Entrée en vigueur
 9 mai
 13 juin
 18 janvier
-24 août
-20 octobre
 
 2002
 2003
+2008
 2007
 2002
 2005
@@ -641,6 +642,7 @@ Entrée en vigueur
 2006
 2002
 2006
+2007
 2002
 2005
 2002
@@ -654,12 +656,10 @@ Entrée en vigueur
 2004
 2002
 2002
-2002
-2003
 2002
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 0.107.2
 
@@ -671,6 +671,8 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Danemark* c
+Dominique
 Egypte
 El Salvador*
 Equateur
@@ -679,11 +681,13 @@ Espagne**
 Estonie
 Etats-Unis*
 France**
+Gabon
 Géorgie
 Guatemala
 Guinée équatoriale
 Honduras
 Inde
+Iran
 Islande
 Italie
 Japon
@@ -702,20 +706,18 @@ Madagascar
 Maldives
 Mali
 Maroc
+Mauritanie
 Mexique
+Moldova
 Mongolie
 Monténégro
 Mozambique
 Namibie
 Népal
 Nicaragua
-Niger
-Norvège**
-Oman*
-Ouganda
-Panama
-Paraguay
 
+24 juillet
+20 septembre
 12 juillet
 17 mai
 30 janvier
@@ -724,11 +726,13 @@ Paraguay
 3 août
 23 décembre
 5 février
+1er octobre
 28 juin
 9 mai
 7 février
 8 mai
 16 août
+26 septembre
 9 juillet
 9 mai
 24 janvier
@@ -747,22 +751,20 @@ Paraguay
 10 mai
 16 mai
 2 octobre
+23 avril
 15 mars
+12 avril
 27 juin
 23 octobre
 6 mars
 16 avril
 20 janvier
 2 décembre
-26 octobre
-2 octobre
-17 septembre
-30 novembre
-9 février
-18 août
 
 Entrée en vigueur
 
+2003
+2002 A
 2002 A
 2004
 2004
@@ -771,11 +773,13 @@ Entrée en vigueur
 2004
 2002
 2003
+2007
 2005 A
 2002
 2003 A
 2002 A
 2005
+2007 A
 2001
 2002
 2005
@@ -794,20 +798,18 @@ Entrée en vigueur
 2002
 2002 A
 2001
+2007 A
 2002
+2007
 2003
 2006 S
 2003 A
 2002
 2006
 2004 A
-2004
-2001
-2004 A
-2001 A
-2001
-2003
 
+24 août
+20 octobre
 12 août
 17 juin
 29 février
@@ -816,11 +818,13 @@ Entrée en vigueur
 3 septembre
 23 janvier
 5 mars
+1er novembre
 28 juillet
 9 juin
 7 mars
 8 juin
 16 septembre
+26 octobre
 18 janvier
 9 juin
 24 février
@@ -839,20 +843,18 @@ Entrée en vigueur
 10 juin
 16 juin
 18 janvier
+23 mai
 15 avril
+12 mai
 27 juillet
 3 juin
 6 avril
 16 mai
 20 février
 2 janvier
-26 novembre
-18 janvier
-17 octobre
-18 janvier
-18 janvier
-18 septembre
 
+2003
+2002
 2002
 2004
 2004
@@ -861,11 +863,13 @@ Entrée en vigueur
 2004
 2003
 2003
+2007
 2005
 2002
 2003
 2002
 2005
+2007
 2002
 2002
 2005
@@ -884,19 +888,15 @@ Entrée en vigueur
 2002
 2002
 2002
+2007
 2002
+2007
 2003
 2006
 2003
 2002
 2006
 2005
-2004
-2002
-2004
-2002
-2002
-2003
 11
 
 0.107.2
@@ -908,6 +908,12 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Niger
+Norvège**
+Oman*
+Ouganda
+Panama
+Paraguay
 Pays-Bas
 Aruba
 Pérou
@@ -941,8 +947,15 @@ Turkménistan
 Turquie*
 Ukraine
 Uruguay
+Vanuatu
 Venezuela
 
+26 octobre
+2 octobre
+17 septembre
+30 novembre
+9 février
+18 août
 23 août
 17 octobre
 8 mai
@@ -976,12 +989,19 @@ Venezuela
 19 août
 3 juillet
 3 juillet
+17 mai
 8 mai
 
 12
 
 Entrée en vigueur
 
+2004
+2001
+2004 A
+2001 A
+2001
+2003
 2005
 2006
 2002
@@ -1015,8 +1035,15 @@ Entrée en vigueur
 2002
 2003
 2003
+2007
 2002
 
+26 novembre
+18 janvier
+17 octobre
+18 janvier
+18 janvier
+18 septembre
 23 septembre
 17 octobre
 8 juin
@@ -1050,8 +1077,15 @@ Entrée en vigueur
 19 septembre
 3 août
 3 août
+17 juin
 8 juin
 
+2004
+2002
+2004
+2002
+2002
+2003
 2005
 2006
 2002
@@ -1085,6 +1119,7 @@ Entrée en vigueur
 2002
 2003
 2003
+2007
 2002
 
 0.107.2
