@@ -4,8 +4,8 @@ sr: "0.107.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/824"
 title: "Protocollo facoltativo del 25 maggio 2000 alla Convenzione sui diritti del fanciullo concernente la vendita di fanciulli, la prostituzione infantile e la pedopornografia"
 lang: "it"
-version: "2007-03-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20070314/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20070314-it-pdf-a.pdf"
+version: "2008-01-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20080104/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20080104-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 24 marzo 20062
 Ratificato con strumenti depositati dalla Svizzera il 19 settembre 2006
 Entrato in vigore per la Svizzera il 19 ottobre 2006
 
-(Stato 14 marzo 2007)
+(Stato 5 marzo 2008)
 
 Gli Stati parti al presente Protocollo,
 considerato che per proseguire nella realizzazione degli obiettivi della Convenzione
@@ -427,12 +427,13 @@ Stati che l’hanno firmata.
 
 Diritto dell'uomo e libertà fondamentali
 
-Campo d’applicazione il 14 marzo 20078
-Stati parte
+Campo d’applicazione il 5 marzo 20088
+Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Albania
 Afghanistan
 Algeria
 Andorra
@@ -456,6 +457,7 @@ Brasile
 Brunei
 Bulgaria
 Burkina Faso
+Burundi
 Cambogia
 Canada
 Capo Verde
@@ -470,6 +472,7 @@ Congo (Kinshasa)
 Corea (Sud)*
 Costa Rica
 
+5 febbraio
 19 settembre
 27 dicembre
 30 aprile
@@ -493,6 +496,7 @@ Costa Rica
 21 novembre
 12 febbraio
 31 marzo
+6 novembre
 30 maggio
 14 settembre
 10 maggio
@@ -513,6 +517,7 @@ Costa Rica
 
 Entrata in vigore
 
+2008
 2002 A
 2006 A
 2001
@@ -536,6 +541,7 @@ Entrata in vigore
 2006 A
 2002
 2006
+2007 A
 2002
 2005
 2002 A
@@ -550,6 +556,7 @@ Entrata in vigore
 2004
 2002
 
+5 marzo
 19 ottobre
 27 gennaio
 18 gennaio
@@ -573,6 +580,7 @@ Entrata in vigore
 21 dicembre
 12 marzo
 30 aprile
+6 dicembre
 30 giugno
 14 ottobre
 10 giugno
@@ -587,9 +595,10 @@ Entrata in vigore
 24 ottobre
 9 maggio
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul Sito Internet del
-DFAE (http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
+2008
 2002
 2007
 2002
@@ -613,6 +622,7 @@ DFAE (http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 2006
 2002
 2006
+2007
 2002
 2005
 2002
@@ -632,7 +642,7 @@ DFAE (http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 Diritti del fanciullo. Vendita di fanciulli, prostituzione infantile
 e pedopornografia – Prot. fac.
 
-Stati parte
+Stati partecipanti
 
 Ratifica
 Adesione (A)
@@ -649,6 +659,7 @@ Eritrea
 Estonia
 Filippine
 Francia**
+Gabon
 Georgia
 Giappone
 Giordania
@@ -656,6 +667,7 @@ Guatemala
 Guinea equatoriale
 Honduras
 India
+Iran
 Islanda
 Italia
 Kazakistan
@@ -672,7 +684,9 @@ Madagascar
 Maldive
 Mali
 Marocco
+Mauritania
 Messico
+Moldova
 Mongolia
 Montenegro
 Mozambico
@@ -690,6 +704,7 @@ Namibia
 3 agosto
 28 maggio
 5 febbraio
+1° ottobre
 28 giugno
 24 gennaio
 4 dicembre
@@ -697,6 +712,7 @@ Namibia
 7 febbraio
 8 maggio
 16 agosto
+26 settembre
 9 luglio
 9 maggio
 24 agosto
@@ -713,7 +729,9 @@ Namibia
 10 maggio
 16 maggio
 2 ottobre
+23 aprile
 15 marzo
+12 aprile
 27 giugno
 23 ottobre
 6 marzo
@@ -733,6 +751,7 @@ Entrata in vigore
 2004
 2002
 2003
+2007
 2005 A
 2005
 2006
@@ -740,6 +759,7 @@ Entrata in vigore
 2003 A
 2002 A
 2005
+2007 A
 2001
 2002
 2001
@@ -756,7 +776,9 @@ Entrata in vigore
 2002
 2002 A
 2001
+2007 A
 2002
+2007
 2003
 2006 S
 2003 A
@@ -774,6 +796,7 @@ Entrata in vigore
 3 settembre
 28 giugno
 5 marzo
+1° novembre
 28 luglio
 24 febbraio
 4 gennaio
@@ -781,6 +804,7 @@ Entrata in vigore
 7 marzo
 8 giugno
 16 settembre
+26 ottobre
 18 gennaio
 9 giugno
 18 gennaio
@@ -797,7 +821,9 @@ Entrata in vigore
 10 giugno
 16 giugno
 18 gennaio
+23 maggio
 15 aprile
+12 maggio
 27 luglio
 3 giugno
 6 aprile
@@ -815,6 +841,7 @@ Entrata in vigore
 2004
 2002
 2003
+2007
 2005
 2005
 2007
@@ -822,6 +849,7 @@ Entrata in vigore
 2003
 2002
 2005
+2007
 2002
 2002
 2002
@@ -838,19 +866,20 @@ Entrata in vigore
 2002
 2002
 2002
+2007
 2002
+2007
 2003
 2006
 2003
 2002
-
 11
 
 0.107.2
 
 Diritto dell'uomo e libertà fondamentali
 
-Stati parte
+Stati partecipanti
 
 Ratifica
 Adesione (A)
@@ -896,6 +925,7 @@ Turkmenistan
 Ucraina
 Uganda
 Uruguay
+Vanuatu
 
 20 gennaio
 2 dicembre
@@ -938,6 +968,7 @@ Uruguay
 3 luglio
 30 novembre
 3 luglio
+17 maggio
 
 12
 
@@ -984,6 +1015,7 @@ Entrata in vigore
 2003
 2001 A
 2003
+2007
 
 20 febbraio
 2 gennaio
@@ -1026,6 +1058,7 @@ Entrata in vigore
 3 agosto
 18 gennaio
 3 agosto
+17 giugno
 
 2006
 2005
@@ -1068,13 +1101,14 @@ Entrata in vigore
 2003
 2002
 2003
+2007
 
 0.107.2
 
 Diritti del fanciullo. Vendita di fanciulli, prostituzione infantile
 e pedopornografia – Prot. fac.
 
-Stati parte
+Stati partecipanti
 
 Ratifica
 Adesione (A)
