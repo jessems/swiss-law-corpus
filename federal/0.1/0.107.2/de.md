@@ -4,8 +4,8 @@ sr: "0.107.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/824"
 title: "Fakultativprotokoll vom 25. Mai 2000 zum Übereinkommen über die Rechte des Kindes betreffend den Verkauf von Kindern, die Kinderprostitution und die Kinderpornografie"
 lang: "de"
-version: "2007-03-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20070314/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20070314-de-pdf-a.pdf"
+version: "2008-01-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20080104/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20080104-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 24. März 20062
 Ratifikationsurkunde von der Schweiz hinterlegt am 19. September 2006
 In Kraft getreten für die Schweiz am 19. Oktober 2006
 
-(Stand am 14. März 2007)
+(Stand am 5. März 2008)
 
 Die Vertragsstaaten dieses Protokolls,
 in der Erwägung, dass es zur weiteren Verwirklichung der Ziele des Übereinkommens
@@ -34,15 +34,13 @@ ferner in der Erwägung, dass das Übereinkommen über die Rechte des Kindes das
 Recht des Kindes anerkennt, vor wirtschaftlicher Ausbeutung geschützt und nicht zu
 einer Arbeit herangezogen zu werden, die Gefahren mit sich bringen, die Erziehung
 des Kindes behindern oder die Gesundheit des Kindes oder seine körperliche, geistige, seelische, sittliche oder soziale Entwicklung schädigen könnte,
-ernsthaft darüber besorgt, dass der internationale Kinderhandel zum Zweck des
-Verkaufs von Kindern, der Kinderprostitution und der Kinderpornografie beträchtliche Ausmasse angenommen hat und im Zunehmen begriffen ist,
+ernsthaft darüber besorgt, dass der internationale Kinderhandel zum Zweck des Verkaufs von Kindern, der Kinderprostitution und der Kinderpornografie beträchtliche
+Ausmasse angenommen hat und im Zunehmen begriffen ist,
 zutiefst besorgt über die weit verbreitete und andauernde Praxis des Sextourismus, der
 Kinder besonders gefährdet, weil er den Verkauf von Kindern, die Kinderprostitution
 und die Kinderpornografie unmittelbar fördert,
-in der Erkenntnis, dass eine Reihe besonders gefährdeter Gruppen, namentlich
-Mädchen, in höherem Masse dem Risiko der sexuellen Ausbeutung ausgesetzt sind
-und dass Mädchen einen unverhältnismässig hohen Anteil der Opfer sexueller
-Ausbeutung ausmachen,
+in der Erkenntnis, dass eine Reihe besonders gefährdeter Gruppen, namentlich Mädchen, in höherem Masse dem Risiko der sexuellen Ausbeutung ausgesetzt sind und
+dass Mädchen einen unverhältnismässig hohen Anteil der Opfer sexueller Ausbeutung ausmachen,
 besorgt über die zunehmende Verfügbarkeit von Kinderpornografie über das Internet
 und andere neue Technologien und unter Hinweis auf die 1999 in Wien abgehaltene
 Internationale Konferenz zur Bekämpfung der Kinderpornografie im Internet und
@@ -65,10 +63,7 @@ Menschenrechte und Grundfreiheiten
 zu stellen, und unter Hinweis auf die Bedeutung einer engeren Zusammenarbeit und
 Partnerschaft zwischen den Regierungen und der Internetindustrie,
 in der Überzeugung, dass die Beseitigung des Verkaufs von Kindern, der Kinderprostitution und der Kinderpornografie durch einen ganzheitlichen Ansatz erleichtert
-werden wird, der die begünstigenden Umstände wie Unterentwicklung, Armut,
-wirtschaftliche Ungleichheiten, ungerechte sozioökonomische Strukturen, gestörte
-Familienverhältnisse, fehlende Bildung, Landflucht, Diskriminierung aufgrund des
-Geschlechts, verantwortungsloses Sexualverhalten Erwachsener, schädliche traditionelle Praktiken, bewaffnete Konflikte und Kinderhandel einbezieht,
+werden wird, der die begünstigenden Umstände wie Unterentwicklung, Armut, wirtschaftliche Ungleichheiten, ungerechte sozioökonomische Strukturen, gestörte Familienverhältnisse, fehlende Bildung, Landflucht, Diskriminierung aufgrund des Geschlechts, verantwortungsloses Sexualverhalten Erwachsener, schädliche traditionelle Praktiken, bewaffnete Konflikte und Kinderhandel einbezieht,
 sowie in der Überzeugung, dass Anstrengungen zur Sensibilisierung der Öffentlichkeit unternommen werden müssen, um die Nachfrage, die zum Verkauf von Kindern,
 zur Kinderprostitution und zur Kinderpornografie führt, zu verringern, und ferner in
 der Überzeugung, dass es wichtig ist, die weltweite Partnerschaft zwischen allen
@@ -201,12 +196,12 @@ Vertragsstaaten bestehenden Auslieferungsvertrag einbezogene auslieferungsfähig
 Straftaten und werden als auslieferungsfähige Straftaten in jeden später zwischen
 ihnen geschlossenen Auslieferungsvertrag im Einklang mit den in diesen Verträgen
 niedergelegten Bedingungen aufgenommen.
-2. Erhält ein Vertragsstaat, der die Auslieferung vom Bestehen eines Vertrags
-abhängig macht, ein Auslieferungsersuchen von einem anderen Vertragsstaat, mit
-dem er keinen Auslieferungsvertrag hat, so kann er dieses Protokoll als Rechtsgrundlage für die Auslieferung in Bezug auf diese Straftaten ansehen. Die Auslieferung unterliegt den im Recht des ersuchten Staates vorgesehenen Bedingungen.
-3. Vertragsstaaten, welche die Auslieferung nicht vom Bestehen eines Vertrags
-abhängig machen, erkennen unter sich diese Straftaten als auslieferungsfähige
-Straftaten an, vorbehaltlich der im Recht des ersuchten Staates vorgesehenen Bedingungen.
+2. Erhält ein Vertragsstaat, der die Auslieferung vom Bestehen eines Vertrags abhängig macht, ein Auslieferungsersuchen von einem anderen Vertragsstaat, mit dem
+er keinen Auslieferungsvertrag hat, so kann er dieses Protokoll als Rechtsgrundlage
+für die Auslieferung in Bezug auf diese Straftaten ansehen. Die Auslieferung unterliegt den im Recht des ersuchten Staates vorgesehenen Bedingungen.
+3. Vertragsstaaten, welche die Auslieferung nicht vom Bestehen eines Vertrags abhängig machen, erkennen unter sich diese Straftaten als auslieferungsfähige Straftaten
+an, vorbehaltlich der im Recht des ersuchten Staates vorgesehenen Bedingungen.
+
 4
 
 Verkauf von Kindern, Kinderprostitution und Kinderpornografie - Prot.
@@ -440,7 +435,7 @@ beglaubigte Abschriften dieses Protokolls.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich am 14. März 20079
+Geltungsbereich am 1. März 20089
 Vertragsstaaten
 
 Ratifikation
@@ -449,6 +444,7 @@ Beitritt (B)
 Inkrafttreten
 
 Afghanistan
+Albanien
 Ägypten
 Algerien
 Andorra
@@ -472,6 +468,7 @@ Brasilien
 Brunei
 Bulgarien
 Burkina Faso
+Burundi
 Chile
 Chinab
 Macau
@@ -484,12 +481,12 @@ El Salvador*
 Eritrea
 Estland
 Frankreich**
+Gabun
 Georgien
-Guatemala
-Heiliger Stuhl
-Honduras
 
 19. September 2002 B
+5. Februar
+2008
 12. Juli
 2002 B
 27. Dezember 2006 B
@@ -528,6 +525,7 @@ Honduras
 2002
 31. März
 2006
+6. November 2007 B
 6. Februar
 2003
 3. Dezember 2002
@@ -548,17 +546,15 @@ Honduras
 2004
 5. Februar
 2003
+1. Oktober
+2007
 28. Juni
 2005 B
-9. Mai
-2002
-24. Oktober
-2001
-8. Mai
-2002 B
 
 19. Oktober
 2002
+5. März
+2008
 12. August
 2002
 27. Januar
@@ -604,6 +600,7 @@ Honduras
 2002
 30. April
 2006
+6. Dezember 2007
 6. März
 2003
 3. Januar
@@ -627,21 +624,16 @@ Honduras
 3. September 2004
 5. März
 2003
+1. November 2007
 28. Juli
 2005
-9. Juni
-2002
-18. Januar
-2002
-8. Juni
-2002
 
 9
 
 10
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 0.107.2
 
@@ -654,7 +646,11 @@ Beitritt (B)
 
 Inkrafttreten
 
+Guatemala
+Heiliger Stuhl
+Honduras
 Indien
+Iran
 Island
 Italien
 Japan
@@ -683,25 +679,26 @@ Madagaskar
 Malediven
 Mali
 Marokko
+Mauretanien
 Mazedonien
 Mexiko
+Moldau*
 Mongolei
 Montenegro
 Mosambik
 Namibia
 Nepal
 Nicaragua
-Niederlanded
-Aruba
-Niger
-Norwegen**
-Oman*
-Österreich**
-Panama
-Paraguay
 
+9. Mai
+2002
+24. Oktober
+2001
+8. Mai
+2002 B
 16. August
 2005
+26. September 2007 B
 9. Juli
 2001
 9. Mai
@@ -746,10 +743,14 @@ Paraguay
 2002 B
 2. Oktober
 2001
+23. April
+2007 B
 17. Oktober
 2003
 15. März
 2002
+12. April
+2007
 27. Juni
 2003
 23. Oktober
@@ -761,23 +762,16 @@ Paraguay
 20. Januar
 2006
 2. Dezember 2004 B
-23. August
-2005
-17. Oktober
-2006
-26. Oktober
-2004
-2. Oktober
-2001
-17. September 2004 B
-6. Mai
-2004
-9. Februar
-2001
-18. August
-2003
 
+9. Juni
+2002
+18. Januar
+2002
+8. Juni
+2002
 16. September 2005
+26. Oktober
+2007
 18. Januar
 2002
 9. Juni
@@ -830,9 +824,13 @@ Paraguay
 2002
 18. Januar
 2002
+23. Mai
+2007
 17. November 2003
 15. April
 2002
+12. Mai
+2007
 27. Juli
 2003
 3. Juni
@@ -845,19 +843,7 @@ Paraguay
 2006
 2. Januar
 2005
-23. September 2005
-17. Oktober
-2006
-26. November 2004
-18. Januar
-2002
-17. Oktober
-2004
-6. Juni
-2004
-18. Januar
-2002
-18. September 2003
+
 11
 
 0.107.2
@@ -871,6 +857,14 @@ Beitritt (B)
 
 Inkrafttreten
 
+Niederlanded
+Aruba
+Niger
+Norwegen**
+Oman*
+Österreich**
+Panama
+Paraguay
 Peru
 Philippinen
 Polen
@@ -902,11 +896,24 @@ Turkmenistan
 Uganda
 Ukraine
 Uruguay
+Vanuatu
 Venezuela
-Vereinigte Staaten*
-Vietnam*
-Zypern**
 
+23. August
+2005
+17. Oktober
+2006
+26. Oktober
+2004
+2. Oktober
+2001
+17. September 2004 B
+6. Mai
+2004
+9. Februar
+2001
+18. August
+2003
 8. Mai
 2002
 28. Mai
@@ -959,13 +966,24 @@ Zypern**
 2003
 3. Juli
 2003
+17. Mai
+2007
 8. Mai
 2002
-23. Dezember 2002
-20. Dezember 2001
-6. April
-2006
 
+23. September 2005
+17. Oktober
+2006
+26. November 2004
+18. Januar
+2002
+17. Oktober
+2004
+6. Juni
+2004
+18. Januar
+2002
+18. September 2003
 8. Juni
 2002
 28. Juni
@@ -1022,14 +1040,36 @@ Zypern**
 2003
 3. August
 2003
+17. Juni
+2007
 8. Juni
 2002
-23. Januar
-2003
-18. Januar
-2002
-6. Mai
+
+12
+
+0.107.2
+
+Verkauf von Kindern, Kinderprostitution und Kinderpornografie - Prot.
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Vereinigte Staaten*
+Vietnam*
+Zypern**
+
+23. Dezember 2002
+20. Dezember 2001
+6. April
 2006
+
+23. Januar
+18. Januar
+6. Mai
 
 *
 **
@@ -1039,7 +1079,9 @@ b
 c
 d
 
-12
+2003
+2002
+2006
 
 Vorbehalte und Erklärungen
 Einwendungen
@@ -1051,3 +1093,11 @@ Für das Königreich Belgien.
 Das Protokoll gilt nicht für die Besondere Verwaltungsregion (SAR) Hongkong.
 Das Protokoll gilt nicht für die Färöer und Grönland.
 Für das Königreich in Europa.
+
+13
+
+0.107.2
+
+14
+
+Menschenrechte und Grundfreiheiten
