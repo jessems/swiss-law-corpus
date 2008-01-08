@@ -4,8 +4,8 @@ sr: "0.822.719.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1950/737_761_730"
 title: "Internationales Übereinkommen Nr. 81 vom 11. Juli 1947 über die Arbeitsaufsicht in Gewerbe und Handel"
 lang: "de"
-version: "2004-10-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/737_761_730/20041022/de/pdf-a/fedlex-data-admin-ch-eli-cc-1950-737_761_730-20041022-de-pdf-a.pdf"
+version: "2008-01-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/737_761_730/20080109/de/pdf-a/fedlex-data-admin-ch-eli-cc-1950-737_761_730-20080109-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Genehmigt von der Bundesversammlung am 16. Juni 19492
 Schweizerische Ratifikationsurkunde hinterlegt am 13. Juli 1949
 In Kraft getreten für die Schweiz am 13. Juli 19503
 
-(Stand am 12. April 2005)
+(Stand am 17. August 2008)
 
 Teil I
 Die Arbeitsaufsicht im Gewerbe
@@ -527,12 +527,15 @@ Fassung gemäss Art. 1 des Übereink. Nr. 116 vom 26. Juni 1961, von der BVers g
 
 Arbeitnehmerschutz
 
-Geltungsbereich des Übereinkommens am 22. Oktober 2004
+Geltungsbereich am 17. August 200811
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
 
 Ägypten
 Albanien
@@ -540,8 +543,9 @@ Algerien
 Angola
 Antigua und Barbuda*
 Argentinien
+Armenien
 Aserbaidschan
-Australien*a
+Australien*
 Bahamas
 Bahrain
 Bangladesch
@@ -557,9 +561,8 @@ Bulgarien
 Burkina Faso
 Burundi
 China
-Hongkongb
-Macauc
-China (Taiwan)*
+Hongkonga
+Macaub
 Costa Rica
 Côte d'Ivoire
 Dänemark
@@ -569,189 +572,155 @@ Dominikanische Republik
 Dschibuti
 Ecuador
 El Salvador
+Estland
 Fidschi
 Finnland
-Frankreich
-Französisch Guyana
-Französisch Polynesien
-Guadeloupe
-Martinique
 
 11. Oktober
-18. August
-19. Oktober
-4. Juni
-2. Februar
-17. Februar
-9. August
-24. Juni
-25. Mai
-11. Juni
-22. Juni
-8. Mai
-25. September
-5. April
-15. Dezember
-11. Juni
-15. November
-2. Juni
-11. Oktober
-29. Dezember
-21. Mai
-30. Juli
-
 1956
+18. August
 2004
+19. Oktober
 1962 N
+4. Juni
 1976 N
+2. Februar
 1983 N
+17. Februar
 1955
+17. Dezember 2004
+9. August
 2000
+24. Juni
 1975
+25. Mai
 1976
+11. Juni
 1981
+22. Juni
 1972 N
+8. Mai
 1967 N
-1995
+25. September 1995
+5. April
 1957
-1983 N
+15. Dezember 1983 N
+11. Juni
 2001
-1973
+15. November 1973
+2. Juni
 1993 N
+11. Oktober
 1989
-1949
+29. Dezember 1949
+21. Mai
 1974
+30. Juli
 1971
 
 11. Oktober
-18. August
-19. Oktober
-4. Juni
-2. Februar
-17. Februar
-9. August
-24. Juni
-25. Mai
-11. Juni
-22. Juni
-8. Mai
-25. September
-5. April
-15. Dezember
-11. Juni
-15. November
-2. Juni
-11. Oktober
-29. Dezember
-21. Mai
-30. Juli
-
 1957
+18. August
 2005
+19. Oktober
 1962
+4. Juni
 1976
+2. Februar
 1983
+17. Februar
 1956
+17. Dezember 2005
+9. August
 2001
+24. Juni
 1976
+25. Mai
 1977
+11. Juni
 1982
+22. Juni
 1972
+8. Mai
 1967
-1996
+25. September 1996
+5. April
 1958
-1983
+15. Dezember 1983
+11. Juni
 2002
-1974
+15. November 1974
+2. Juni
 1993
+11. Oktober
 1990
-1950
+29. Dezember 1950
+21. Mai
 1975
+30. Juli
 1972
 
 6. Juni
-13. Juli
-13. Februar
-2. Juni
-5. Juni
-6. August
-14. Juni
-28. Februar
-22. September
-3. August
-26. August
-15. Juni
-19. April
-20. Januar
-16. Dezember
-27. April
-27. November
-27. April
-27. April
-
 1997
+13. Juli
 1999
-1962
+2. Juni
 1960
+5. Juni
 1987
+6. August
 1958
+14. Juni
 1955
+28. Februar
 1983
-1953
+22. September 1953
+3. August
 1978 N
+26. August
 1975
+15. Juni
 1995
+1. Februar
+2005
+19. April
 1974 N
+20. Januar
 1950
-1950
-1954 B
-1974
-1954 B
-1954 B
 
 1. Juli
-20. Dezember
-13. Februar
-2. Juni
-5. Juni
-6. August
-14. Juni
-28. Februar
-22. September
-3. August
-26. August
-15. Juni
-19. April
-20. Januar
-16. Dezember
-27. April
-27. November
-27. April
-27. April
-
 1997
-1999
-1963
+20. Dezember 1999
+2. Juni
 1961
+5. Juni
 1988
+6. August
 1959
+14. Juni
 1956
+28. Februar
 1984
-1954
+22. September 1954
+3. August
 1978
+26. August
 1976
+15. Juni
 1996
+1. Februar
+2006
+19. April
 1974
+20. Januar
 1951
-1951
-1955
-1974
-1955
-1955
+
+11
 
 12
 
-In-Kraft-Treten
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
 
 0.822.719.1
 
@@ -761,9 +730,17 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
-Neukaledoniend
+Inkrafttreten
+
+Frankreich
+Französisch Guyana
+Französisch Polynesien
+Guadeloupe
+Martinique
+Neukaledonienc
 Réunion
 St. Pierre und Miquelon
 Gabun
@@ -802,430 +779,382 @@ Kuwait
 Lesotho
 Lettland
 Libanon
+
+16. Dezember 1950
+27. April
+1954 B
+27. November 1974
+27. April
+1954 B
+27. April
+1954 B
+27. November 1974
+27. April
+1954 B
+27. November 1974
+17. Juli
+1972
+2. Juli
+1959
+9. Juli
+1979 N
+16. Juni
+1955
+13. Februar
+1952
+26. März
+1959
+21. Februar
+1977
+8. Juni
+1966 N
+31. März
+1952
+6. Mai
+1983
+7. April
+1949
+29. Januar
+2004
+13. Januar
+1951
+16. Juni
+1951
+7. Juni
+1955
+22. Oktober
+1952
+26. Dezember 1962 N
+20. Oktober
+1953
+29. Juli
+1976
+27. März
+1969
+25. Mai
+1970
+16. Oktober
+1979 N
+6. Juli
+2001
+18. August
+1976
+13. Januar
+1964 N
+26. Juli
+2000
+13. November 1967
+23. Oktober
+1978 N
+26. November 1999
+19. April
+1968
+8. Oktober
+1991 N
+7. September 1954
+23. November 1964
+14. Juni
+2001
+25. Juli
+1994
+26. Juli
+1962
+
+16. Dezember 1951
+27. April
+1955
+27. November 1974
+27. April
+1955
+27. April
+1955
+27. November 1974
+27. April
+1955
+27. November 1974
+17. Juli
+1973
+2. Juli
+1960
+9. Juli
+1979
+16. Juni
+1956
+13. Februar
+1953
+26. März
+1960
+21. Februar
+1977
+8. Juni
+1966
+31. März
+1953
+6. Mai
+1984
+7. April
+1950
+29. Januar
+2005
+13. Januar
+1952
+16. Juni
+1952
+7. Juni
+1956
+22. Oktober
+1953
+26. Dezember 1962
+20. Oktober
+1954
+29. Juli
+1977
+27. März
+1970
+25. Mai
+1970
+16. Oktober
+1979
+6. Juli
+2002
+18. August
+1977
+13. Januar
+1964
+26. Juli
+2001
+13. November 1968
+23. Oktober
+1978
+26. November 2000
+19. April
+1969
+8. Oktober
+1991
+7. September 1955
+23. November 1965
+14. Juni
+2002
+25. Juli
+1995
+26. Juli
+1963
+13
+
+0.822.719.1
+
+Arbeitnehmerschutz
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
+
 Liberia
 Libyen
 Litauen
 Luxemburg
 Madagaskar
-
-27. November
-27. April
-27. November
-17. Juli
-2. Juli
-9. Juli
-16. Juni
-13. Februar
-26. März
-21. Februar
-8. Juni
-31. März
-6. Mai
-7. April
-29. Januar
-13. Januar
-16. Juni
-7. Juni
-22. Oktober
-26. Dezember
-20. Oktober
-29. Juli
-27. März
-25. Mai
-16. Oktober
-6. Juli
-18. August
-13. Januar
-26. Juli
-13. November
-23. Oktober
-26. November
-19. April
-8. Oktober
-7. September
-23. November
-14. Juni
-25. Juli
-26. Juli
-25. März
-27. Mai
-26. September
-3. März
-21. Dezember
-
-In-Kraft-Treten
-
-1974
-1954 B
-1974
-1972
-1959
-1979 N
-1955
-1952
-1959
-1977
-1966 N
-1952
-1983
-1949
-2004
-1951
-1951
-1955
-1952
-1962 N
-1953
-1976
-1969
-1970
-1979 N
-2001
-1976
-1964 N
-2000
-1967
-1978 N
-1999
-1968
-1991 N
-1954
-1964
-2001
-1994
-1962
-2003
-1971
-1994
-1958
-1971
-
-27. November
-27. April
-27. November
-17. Juli
-2. Juli
-9. Juli
-16. Juni
-13. Februar
-26. März
-21. Februar
-8. Juni
-31. März
-6. Mai
-7. April
-29. Januar
-13. Januar
-16. Juni
-7. Juni
-22. Oktober
-26. Dezember
-20. Oktober
-29. Juli
-27. März
-25. Mai
-16. Oktober
-6. Juli
-18. August
-13. Januar
-26. Juli
-13. November
-23. Oktober
-26. November
-19. April
-8. Oktober
-7. September
-23. November
-14. Juni
-25. Juli
-26. Juli
-25. März
-27. Mai
-26. September
-3. März
-21. Dezember
-
-1974
-1955
-1974
-1973
-1960
-1979
-1956
-1953
-1960
-1977
-1966
-1953
-1984
-1950
-2005
-1952
-1952
-1956
-1953
-1962
-1954
-1977
-1970
-1970
-1979
-2002
-1977
-1964
-2001
-1968
-1978
-2000
-1969
-1991
-1955
-1965
-2002
-1995
-1963
-2004
-1972
-1995
-1959
-1972
-13
-
-0.822.719.1
-
-Vertragsstaaten
-
-Arbeitnehmerschutz
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
 Malawi
-22. März
 Malaysia
-3. März
 Mali
-2. März
 Malta*
-4. Januar
 Marokko
-14. März
 Mauretanien
-8. November
 Mauritius
-2. Dezember
 Mazedonien
-17. November
 Moldau
-12. August
+Montenegro
 Mosambik
-6. Juni
 Neuseeland*
-30. November
 Niederlande
-15. September
-1. Januar
-Arubae
+Arubad
 Niederländische Antillen
-15. September
 Niger
-9. Januar
 Nigeria*
-17. Oktober
 Norwegen
-5. Januar
 Österreich
-30. April
 Pakistan
-10. Oktober
 Panama
-3. Juni
 Paraguay
-28. August
 Peru
-1. Februar
 Polen
-2. Juni
 Portugal
-12. Februar
 Ruanda
-2. Dezember
 Rumänien
-6. Juni
 Russland
-2. Juli
 Salomoninseln
-6. August
 São Tomé und Príncipe
-1. Juni
 Saudi-Arabien
-15. Juni
 Schweden
-25. November
 Schweiz
-13. Juli
 Senegal
-22. Oktober
-Serbien und Montenegro
-24. November
+Serbien
+Seychellen
 Sierra Leone*
-13. Juni
 Simbabwe
-16. September
 Singapur
-25. Oktober
-Slowenien
-29. Mai
-Spanien
-30. Mai
-Sri Lanka
-3. April
-St. Vincent und die Grenadinen 21. Oktober
-Sudan
-22. Oktober
-Suriname
-15. Juni
-Swasiland
-5. Juni
-14
 
-In-Kraft-Treten
-
-1965
-1964 N
-1964
-1965 N
-1958
-1963
-1969 N
-1991 N
-1996
-1977
-1959
-1951
-1986
-1951
-1979
-1960 N
-1949
-1949
-1953
-1958
-1967
-1960
-1995
-1962
-1980
-1973
-1998
-1985 N
-1982 N
-1978
-1949
-1949
-1962
-2000 N
-1961 N
-1993
-1965 N
-1992 N
-1960
-1956
-1998 N
-1970
-1976 N
-1981
-
-22. März
-3. März
-2. März
-4. Januar
-14. März
-8. November
-2. Dezember
-17. November
-12. August
-6. Juni
-30. November
-15. September
-1. Januar
-15. September
-9. Januar
-17. Oktober
-7. April
-30. April
-10. Oktober
-3. Juni
-28. August
-1. Februar
-2. Juni
-12. Februar
-2. Dezember
-6. Juni
-2. Juli
-6. August
-1. Juni
-15. Juni
-25. November
-13. Juli
-22. Oktober
-18. August
-13. Juni
-16. September
-25. Oktober
-29. Mai
-30. Mai
-3. April
-21. Oktober
-22. Oktober
-15. Juni
-5. Juni
-
-1966
-1964
-1965
-1965
-1959
-1964
-1969
-1991
-1997
-1978
-1960
-1952
-1986
-1952
-1980
-1960
-1950
-1950
-1954
-1959
-1968
-1961
-1996
-1963
-1981
-1974
-1999
-1985
-1982
-1979
-1950
-1950
-1963
-1956
-1961
-1994
-1965
-1992
-1961
-1957
-1998
+25. März
+2003
+27. Mai
 1971
-1976
+26. September 1994
+3. März
+1958
+21. Dezember 1971
+22. März
+1965
+3. März
+1964 N
+2. März
+1964
+4. Januar
+1965 N
+14. März
+1958
+8. November 1963
+2. Dezember 1969 N
+17. November 1991 N
+12. August
+1996
+3. Juni
+2006
+6. Juni
+1977
+30. November 1959
+15. September 1951
+1. Januar
+1986
+15. September 1951
+9. Januar
+1979
+17. Oktober
+1960 N
+5. Januar
+1949
+30. April
+1949
+10. Oktober
+1953
+3. Juni
+1958
+28. August
+1967
+1. Februar
+1960
+2. Juni
+1995
+12. Februar
+1962
+2. Dezember 1980
+6. Juni
+1973
+2. Juli
+1998
+6. August
+1985 N
+1. Juni
+1982 N
+15. Juni
+1978
+25. November 1949
+13. Juli
+1949
+22. Oktober
+1962
+24. November 2000 N
+28. Oktober
+2005
+13. Juni
+1961 N
+16. September 1993
+25. Oktober
+1965 N
+
+25. März
+2004
+27. Mai
+1972
+26. September 1995
+3. März
+1959
+21. Dezember 1972
+22. März
+1966
+3. März
+1964
+2. März
+1965
+4. Januar
+1965
+14. März
+1959
+8. November 1964
+2. Dezember 1969
+17. November 1991
+12. August
+1997
+3. Juni
+2007
+6. Juni
+1978
+30. November 1960
+15. September 1952
+1. Januar
+1986
+15. September 1952
+9. Januar
+1980
+17. Oktober
+1960
+7. April
+1950
+30. April
+1950
+10. Oktober
+1954
+3. Juni
+1959
+28. August
+1968
+1. Februar
+1961
+2. Juni
+1996
+12. Februar
+1963
+2. Dezember 1981
+6. Juni
+1974
+2. Juli
+1999
+6. August
+1985
+1. Juni
 1982
+15. Juni
+1979
+25. November 1950
+13. Juli
+1950
+22. Oktober
+1963
+18. August
+1956
+28. Oktober
+2006
+13. Juni
+1961
+16. September 1994
+25. Oktober
+1965
+
+14
 
 0.822.719.1
 
@@ -1235,14 +1164,27 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+Inkrafttreten
+
+Slowenien
+Spanien
+Sri Lanka
+St. Vincent und die Grenadinen
+Sudan
+Suriname
+Swasiland
 Syrien
+Taiwan (Chinesisches Taipei)*
 Tansania*
+Trinidad und Tobago
 Tschad
 Tunesien
 Türkei
 Uganda*
+Ukraine
 Ungarn
 Uruguay
 Venezuela
@@ -1253,21 +1195,102 @@ Vietnam
 Zentralafrikanische Republik
 Zypern
 
+29. Mai
+1992 N
+30. Mai
+1960
+3. April
+1956
+21. Oktober
+1998 N
+22. Oktober
+1970
+15. Juni
+1976 N
+5. Juni
+1981
 26. Juli
+1960
+13. Februar
+1962
 30. Januar
-30. November
+1962 N
+17. August
+2007
+30. November 1965
 15. Mai
+1957
 5. März
+1951
 4. Juni
+1963 N
+10. November 2004
 4. Januar
+1994
 28. Juni
+1973
 21. Juli
+1967
 27. Mai
+1982
 28. Juni
+1949
 22. März
+1958 B
 3. Oktober
+1994
 9. Juni
-23. September
+1964
+23. September 1960
+
+29. Mai
+1992
+30. Mai
+1961
+3. April
+1957
+21. Oktober
+1998
+22. Oktober
+1971
+15. Juni
+1976
+5. Juni
+1982
+26. Juli
+1961
+13. Februar
+1963
+30. Januar
+1962
+17. August
+2008
+30. November 1966
+15. Mai
+1958
+5. März
+1952
+4. Juni
+1963
+10. November 2004
+4. Januar
+1995
+28. Juni
+1974
+21. Juli
+1968
+27. Mai
+1983
+28. Juni
+1950
+22. März
+1959
+3. Oktober
+1995
+9. Juni
+1965
+16. August
+1960
 
 *
 **
@@ -1278,56 +1301,6 @@ c
 
 d
 e
-
-In-Kraft-Treten
-
-1960
-1962 N
-1965
-1957
-1951
-1963 N
-1994
-1973
-1967
-1982
-1949
-1958 B
-1994
-1964
-1960
-
-26. Juli
-30. Januar
-30. November
-15. Mai
-5. März
-4. Juni
-4. Januar
-28. Juni
-21. Juli
-27. Mai
-28. Juni
-22. März
-3. Oktober
-9. Juni
-16. August
-
-1961
-1962
-1966
-1958
-1952
-1963
-1995
-1974
-1968
-1983
-1950
-1959
-1995
-1965
-1960
 
 Dieser Staat ist an das Übereinkommen gebunden unter Ausschluss des Teils II.
 Vorbehalte und Erklärungen siehe hiernach.
@@ -1343,10 +1316,19 @@ war, die innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änd
 betrifft nur die internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs
 der Niederlande.
 
+15
+
+0.822.719.1
+
+Arbeitnehmerschutz
+
 Vorbehalte und Erklärungen
 Vereinigtes Königreich
 Die Regierung des Vereinigten Königreichs von Grossbritannien und Nordirland
 erklärt, dass:
+
+16
+
 1)
 
 sie die Bestimmungen des Übereinkommens insofern anwenden wird als sie
@@ -1356,13 +1338,5 @@ die Industrie, inbegriffen die Bergbaubetriebe und die Werkstätten der Verkehrs
 
 sie vorläufig beabsichtigt, die Bestimmungen, die erlauben gewisse Betriebe
 von der Anwendung des Übereinkommens auszunehmen, in Anspruch zu
-15
-
-0.822.719.1
-
-Arbeitnehmerschutz
-
 nehmen, und dass sie nicht beabsichtigt, die Bestimmungen des Übereinkommens über die im vorgehenden Absatz 1) vorgesehenen Grenzen hinaus
 auf die Verkehrsbetriebe oder auf Handelsbetriebe anzuwenden.
-
-16
