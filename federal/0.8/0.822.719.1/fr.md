@@ -4,8 +4,8 @@ sr: "0.822.719.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1950/737_761_730"
 title: "Convention internationale n<sup>o</sup> 81 du 11 juillet 1947 sur l'inspection du travail dans l'industrie et le commerce"
 lang: "fr"
-version: "2004-10-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/737_761_730/20041022/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1950-737_761_730-20041022-fr-pdf-a.pdf"
+version: "2008-01-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/737_761_730/20080109/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1950-737_761_730-20080109-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 16 juin 19491
 Instrument de ratification déposé par la Suisse le 13 juillet 1949
 Entrée en vigueur pour la Suisse le 13 juillet 19502
 
-(Etat le 12 avril 2005)
+(Etat le 17 août 2008)
 
 Partie I
 Inspection du travail dans l’industrie
@@ -437,10 +437,9 @@ identiques.
 réserves contenues dans sa déclaration antérieure en vertu des alinéas b, c et d du
 paragraphe 1 du présent article.
 4. Tout Membre pourra, pendant les périodes au cours desquelles la présente
-convention peut être dénoncée conformément aux dispositions de l’article 34,
-communiquer au Directeur général une nouvelle déclaration modifiant à tout autre
-égard les termes de toute déclaration antérieure et faisant connaître la situation dans
-des territoires déterminés.
+convention peut être dénoncée conformément aux dispositions de l’article 34, communiquer au Directeur général une nouvelle déclaration modifiant à tout autre égard
+les termes de toute déclaration antérieure et faisant connaître la situation dans des
+territoires déterminés.
 Art. 31
 1. Lorsque les questions traitées par la présente convention entrent dans le cadre de
 la compétence propre des autorités d’un territoire non métropolitain, le Membre
@@ -522,8 +521,7 @@ Art. 36
 Le Directeur général du Bureau international du Travail communiquera au Secrétaire
 général des Nations Unies aux fins d’enregistrement, conformément à l’article 102
 de la Charte des Nations Unies8, des renseignements complets au sujet de toutes
-ratifications, de toutes déclarations et de tous actes de dénonciation qu’il aura
-enregistrés conformément aux articles précédents.
+ratifications, de toutes déclarations et de tous actes de dénonciation qu’il aura enregistrés conformément aux articles précédents.
 Art. 379
 Chaque fois qu’il le jugera nécessaire, le Conseil d’administration du Bureau international du Travail présentera à la Conférence générale un rapport sur l’application
 de la présente convention et examinera s’il y a lieu d’inscrire à l’ordre du jour de la
@@ -562,7 +560,7 @@ féd. le 2 oct. 1962 et en vigueur pour la Suisse depuis le 5 nov. 1962 (RS 0.82
 
 Protection des travailleurs
 
-Champ d’application le 22 octobre 2004
+Champ d'application le 17 août 200810
 Etats parties
 
 Ratification
@@ -577,7 +575,8 @@ Angola
 Antigua-et-Barbuda a
 Arabie Saoudite
 Argentine
-Australie a b
+Arménie
+Australie* a b
 Autriche
 Azerbaïdjan
 Bahamas
@@ -596,7 +595,6 @@ Burkina Faso
 Burundi
 Cameroun a
 Cap-Vert
-Chine (Taiwan) a
 Chine
 Hong Kong c
 Macao d
@@ -608,9 +606,6 @@ Congo (Kinshasa)
 Costa Rica
 Côte d'Ivoire
 Croatie
-Cuba
-Danemark
-Djibouti
 
 18 août
 19 octobre
@@ -619,6 +614,7 @@ Djibouti
 2 février
 15 juin
 17 février
+17 décembre
 24 juin
 30 avril
 9 août
@@ -638,7 +634,6 @@ Djibouti
 30 juillet
 25 mai
 16 octobre
-13 février
 
 2004
 1962 S
@@ -647,6 +642,7 @@ Djibouti
 1983 S
 1978
 1955
+2004
 1975
 1949
 2000
@@ -666,7 +662,6 @@ Djibouti
 1971
 1970
 1979 S
-1962
 
 18 août
 19 octobre
@@ -675,6 +670,7 @@ Djibouti
 2 février
 15 juin
 17 février
+17 décembre
 24 juin
 30 avril
 9 août
@@ -694,7 +690,6 @@ Djibouti
 30 juillet
 25 mai
 16 octobre
-13 février
 
 2005
 1962
@@ -703,6 +698,7 @@ Djibouti
 1983
 1979
 1956
+2005
 1976
 1950
 2001
@@ -722,7 +718,6 @@ Djibouti
 1972
 1970
 1979
-1963
 
 6 juin
 13 juillet
@@ -734,9 +729,6 @@ Djibouti
 2 juin
 5 juin
 8 octobre
-7 septembre
-6 août
-3 août
 
 1997
 1999
@@ -748,9 +740,6 @@ Djibouti
 1960
 1987
 1991 S
-1954
-1958
-1978 S
 
 1er juillet
 20 décembre
@@ -762,9 +751,6 @@ Djibouti
 2 juin
 5 juin
 8 octobre
-7 septembre
-6 août
-3 août
 
 1997
 1999
@@ -776,13 +762,15 @@ Djibouti
 1961
 1988
 1991
-1955
-1959
-1978
+
+10
 
 12
 
 Entrée en vigueur
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 0.822.719.1
 
@@ -795,12 +783,16 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Cuba
+Danemark
+Djibouti
 Dominique
 Egypte
 El Salvador
 Emirats arabes unis
 Equateur
 Espagne
+Estonie
 Fidji
 Finlande
 France
@@ -816,9 +808,9 @@ Ghana
 Grèce
 Grenade a
 Guatemala
-Guinée a
+Guinée
 Guinée-Bissau
-Guyana
+Guyana a
 Haïti
 Honduras
 Hongrie
@@ -835,17 +827,17 @@ Kazakhstan
 Kenya
 Kirghizistan
 Koweït
-Lesotho
-Lettonie
-Liban
-Libéria
 
+7 septembre
+6 août
+3 août
 28 février
 11 octobre
 15 juin
 27 mai
 26 août
 30 mai
+1er février
 19 avril
 20 janvier
 16 décembre
@@ -880,19 +872,19 @@ Libéria
 13 janvier
 26 juillet
 23 novembre
-14 juin
-25 juillet
-26 juillet
-25 mars
 
 Entrée en vigueur
 
+1954
+1958
+1978 S
 1983
 1956
 1995
 1982
 1975
 1960
+2005
 1974 S
 1950
 1950
@@ -927,17 +919,17 @@ Entrée en vigueur
 1964 S
 2000
 1964
-2001
-1994
-1962
-2003
 
+7 septembre
+6 août
+3 août
 28 février
 11 octobre
 15 juin
 27 mai
 26 août
 30 mai
+1er février
 19 avril
 20 janvier
 16 décembre
@@ -972,17 +964,17 @@ Entrée en vigueur
 13 janvier
 26 juillet
 23 novembre
-14 juin
-25 juillet
-26 juillet
-25 mars
 
+1955
+1959
+1978
 1984
 1957
 1996
 1983
 1976
 1961
+2006
 1974
 1951
 1951
@@ -1017,10 +1009,6 @@ Entrée en vigueur
 1964
 2001
 1965
-2002
-1995
-1963
-2004
 13
 
 0.822.719.1
@@ -1034,6 +1022,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Lesotho
+Lettonie
+Liban
+Libéria
 Libye
 Lituanie
 Luxembourg
@@ -1047,6 +1039,7 @@ Maroc
 Maurice
 Mauritanie
 Moldova
+Monténégro
 Mozambique
 Niger
 Nigéria a
@@ -1067,18 +1060,17 @@ République centrafricaine
 République dominicaine
 Roumanie
 Royaume-Uni* a
-Gibraltar
+Gibraltar*
 Russie
 Rwanda
 Saint-Vincent-et-les Grenadines
 Salomon, Iles
 Sao Tomé-et-Principe
-Sénégal
-Serbie-et-Monténégro
-Sierra Leone a
-Singapour
-Slovénie
 
+14 juin
+25 juillet
+26 juillet
+25 mars
 27 mai
 26 septembre
 3 mars
@@ -1092,6 +1084,7 @@ Slovénie
 2 décembre
 8 novembre
 12 août
+3 juin
 6 juin
 9 janvier
 17 octobre
@@ -1118,16 +1111,15 @@ Slovénie
 21 octobre
 6 août
 1er juin
-22 octobre
-24 novembre
-13 juin
-25 octobre
-29 mai
 
 14
 
 Entrée en vigueur
 
+2001
+1994
+1962
+2003
 1971
 1994
 1958
@@ -1141,6 +1133,7 @@ Entrée en vigueur
 1969 S
 1963
 1996
+2006
 1977
 1979
 1960 S
@@ -1167,12 +1160,11 @@ Entrée en vigueur
 1998 S
 1985 S
 1982 S
-1962
-2000 S
-1961 S
-1965 S
-1992 S
 
+14 juin
+25 juillet
+26 juillet
+25 mars
 27 mai
 26 septembre
 3 mars
@@ -1186,6 +1178,7 @@ Entrée en vigueur
 2 décembre
 8 novembre
 12 août
+3 juin
 6 juin
 9 janvier
 17 octobre
@@ -1212,12 +1205,11 @@ Entrée en vigueur
 21 octobre
 6 août
 1er juin
-22 octobre
-18 août
-13 juin
-25 octobre
-29 mai
 
+2002
+1995
+1963
+2004
 1972
 1995
 1959
@@ -1231,6 +1223,7 @@ Entrée en vigueur
 1969
 1964
 1997
+2007
 1978
 1980
 1960
@@ -1257,11 +1250,6 @@ Entrée en vigueur
 1998
 1985
 1982
-1963
-1956
-1961
-1965
-1992
 
 0.822.719.1
 
@@ -1274,6 +1262,12 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Sénégal
+Serbie
+Seychelles
+Sierra Leone a
+Singapour
+Slovénie
 Soudan
 Sri Lanka
 Suède
@@ -1281,10 +1275,13 @@ Suisse
 Suriname
 Swaziland
 Syrie
+Taïwan (Taipei chinois)
 Tanzanie a
 Tchad
+Trinité-et-Tobago
 Tunisie
 Turquie
+Ukraine
 Uruguay
 Venezuela
 Vietnam
@@ -1292,16 +1289,25 @@ Yémen
 Zimbabwe
 
 22 octobre
+24 novembre
+28 octobre
+13 juin
+25 octobre
+29 mai
+22 octobre
 3 avril
 25 novembre
 13 juillet
 15 juin
 5 juin
 26 juillet
+13 février
 30 janvier
 30 novembre
+17 août
 15 mai
 5 mars
+10 novembre
 28 juin
 21 juillet
 3 octobre
@@ -1320,6 +1326,12 @@ f
 
 Entrée en vigueur
 
+1962
+2000 S
+2005
+1961 S
+1965 S
+1992 S
 1970
 1956
 1949
@@ -1327,10 +1339,13 @@ Entrée en vigueur
 1976 S
 1981
 1960
+1962
 1962 S
 1965
+2007
 1957
 1951
+2004
 1973
 1967
 1994
@@ -1338,22 +1353,37 @@ Entrée en vigueur
 1993
 
 22 octobre
+18 août
+28 octobre
+13 juin
+25 octobre
+29 mai
+22 octobre
 3 avril
 25 novembre
 13 juillet
 15 juin
 5 juin
 26 juillet
+13 février
 30 janvier
 30 novembre
+17 août
 15 mai
 5 mars
+10 novembre
 28 juin
 21 juillet
 3 octobre
 29 juillet
 16 septembre
 
+1963
+1956
+2006
+1961
+1965
+1992
 1971
 1957
 1950
@@ -1361,10 +1391,13 @@ Entrée en vigueur
 1976
 1982
 1961
+1963
 1962
 1966
+2008
 1958
 1952
+2004
 1974
 1968
 1995
@@ -1372,8 +1405,8 @@ Entrée en vigueur
 1994
 
 Réserves et déclarations, voir ci-après.
-Cet Etat est lié à la convention à l'exclusion de la partie II.
-La conv. n'est pas applicable à Norfolk.
+Cet Etat est lié à la convention à l’exclusion de la partie II.
+La conv. n’est pas applicable à Norfolk.
 Du 22 mars 1959 au 30 juin 1997, la conv. était applicable à Hong Kong sur la base d’une
 déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
 Hong Kong est devenue une Région administrative spéciale (RAS) de la République
