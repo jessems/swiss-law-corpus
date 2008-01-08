@@ -4,25 +4,24 @@ sr: "0.822.713.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/56/956_1002_1260"
 title: "Übereinkommen Nr. 29 vom 28. Juni 1930 über Zwangs- oder Pflichtarbeit"
 lang: "de"
-version: "2005-08-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/56/956_1002_1260/20050824/de/pdf-a/fedlex-data-admin-ch-eli-cc-56-956_1002_1260-20050824-de-pdf-a.pdf"
+version: "2008-01-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/56/956_1002_1260/20080109/de/pdf-a/fedlex-data-admin-ch-eli-cc-56-956_1002_1260-20080109-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Übersetzung1
 
-Übereinkommen Nr. 29
-über Zwangs- oder Pflichtarbeit
-
 0.822.713.9
 
+Übereinkommen Nr. 29
+über Zwangs- oder Pflichtarbeit
 Angenommen in Genf am 28. Juni 19302
 Von der Bundesversammlung genehmigt am 20. Juni 19393
 Schweizerische Ratifikationsurkunde hinterlegt am 23. Mai 1940
 In Kraft getreten für die Schweiz am 23. Mai 1941
 Geändert durch die Übereinkommen Nr. 804 und 1165
 
-(Stand am 15. November 2005)
+(Stand am 5. März 2008)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrate des Internationalen Arbeitsamtes nach Genf einberufen
@@ -39,8 +38,7 @@ Art. 1
 1. Jedes Mitglied der Internationalen Arbeitsorganisation, das dieses Übereinkommen ratifiziert, verpflichtet sich, den Gebrauch der Zwangs- oder Pflichtarbeit in
 allen ihren Formen möglichst bald zu beseitigen.
 2. Bis zur völligen Beseitigung darf Zwangs- oder Pflichtarbeit während einer
-Übergangszeit ausschliesslich für öffentliche Zwecke und auch dann nur ausnahmsweise angewandt werden; dabei sind die in den nachstehenden Artikeln vorgesehenen Bedingungen und Sicherungen einzuhalten.
-AS 56 956 und BS 14 38; BBl 1939 I 749
+Übergangszeit ausschliesslich für öffentliche Zwecke und auch dann nur ausnahmsAS 56 956 und BS 14 38; BBl 1939 I 749
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung. Die vorliegende deutsche Übersetzung ist zusammen mit
 dem Internationalen Arbeitsamt festgelegt worden.
@@ -69,6 +67,7 @@ SR 0.820.1
 
 Arbeitnehmerschutz
 
+weise angewandt werden; dabei sind die in den nachstehenden Artikeln vorgesehenen Bedingungen und Sicherungen einzuhalten.
 3. Nach Ablauf von fünf Jahren, berechnet vom Inkrafttreten dieses Übereinkommens, und anlässlich des im nachstehenden Art. 31 vorgesehenen Berichtes hat der
 Verwaltungsrat des Internationalen Arbeitsamtes zu prüfen, ob es möglich ist, die
 Zwangs- oder Pflichtarbeit in allen ihren Formen ohne weiteren Verzug zu beseitigen, und zu entscheiden, ob diese Frage auf die Tagesordnung der Konferenz gesetzt
@@ -111,7 +110,6 @@ dies gilt unter der Voraussetzung, dass die Bevölkerung oder ihre unmittelbaren
 Art. 3
 Als «zuständige Behörde» im Sinne dieses Übereinkommens gilt entweder eine
 Behörde des Mutterlandes oder die oberste Zentralbehörde des betreffenden Gebietes.
-
 2
 
 Zwangs- – oder Pflichtarbeit
@@ -555,14 +553,14 @@ Der französische und der englische Wortlaut dieses Übereinkommens sind in glei
 
 Zwangs- – oder Pflichtarbeit
 
-Geltungsbereich am 24. August 2005
+Geltungsbereich am 5. März 200810
 Vertragsstaaten
 
 Ratifikation
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Ägypten
 Albanien
@@ -603,9 +601,6 @@ Grönland
 Deutschland
 Dominica
 Dominikanische Republik
-Dschibuti
-Ecuador
-El Salvador
 
 29. November 1955
 25. Juni
@@ -725,12 +720,6 @@ El Salvador
 28. Februar
 1983 N
 5. Dezember 1956
-3. August
-1978 N
-6. Juli
-1954
-15. Juni
-1995
 
 1. Juli
 1997
@@ -749,12 +738,12 @@ El Salvador
 28. Februar
 1983
 5. Dezember 1957
-3. August
-1978
-6. Juli
-1955
-15. Juni
-1996
+
+10
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
+
 13
 
 0.822.713.9
@@ -767,8 +756,11 @@ Ratifikation
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Dschibuti
+Ecuador
+El Salvador
 Eritrea
 Estland
 Fidschi
@@ -810,10 +802,13 @@ Kamerun
 Kap Verde
 Kasachstan
 Katar
-Kenia
-Kirgisistan
-Kiribati
 
+3. August
+1978 N
+6. Juli
+1954
+15. Juni
+1995
 22. Februar
 2000
 7. Februar
@@ -888,16 +883,16 @@ Kiribati
 3. April
 1979 N
 18. Mai
-2001 N
+2001
 12. März
 1998
-13. Januar
-1964 N
-31. März
-1992 N
-3. Februar
-2000
 
+3. August
+1978
+6. Juli
+1955
+15. Juni
+1996
 22. Februar
 2001
 7. Februar
@@ -975,12 +970,6 @@ Kiribati
 2002
 12. März
 1999
-13. Januar
-1964
-31. März
-1992
-3. Februar
-2001
 
 14
 
@@ -994,8 +983,11 @@ Ratifikation
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Kenia
+Kirgisistan
+Kiribati
 Kolumbien
 Komoren
 Kongo (Brazzaville)
@@ -1005,6 +997,7 @@ Kuba
 Kuwait
 Laos
 Lesotho
+Lettland
 Libanon
 Liberia
 Libyen
@@ -1022,6 +1015,7 @@ Mazedonien
 Mexiko
 Moldau
 Mongolei
+Montenegro
 Mosambik
 Myanmar
 Namibia
@@ -1035,12 +1029,13 @@ Nicaragua
 Niederlande
 Arubac
 Niederländische Antillen
-Niger
-Nigeria
-Norwegen
-Oman
-Österreich
 
+13. Januar
+1964 N
+31. März
+1992 N
+3. Februar
+2000
 4. März
 1969
 23. Oktober
@@ -1056,6 +1051,8 @@ Oman
 1964 N
 31. Oktober
 1966 N
+2. Juni
+2006
 1. Juni
 1977
 1. Mai
@@ -1083,6 +1080,8 @@ Oman
 2000
 15. März
 2005
+3. Juni
+2006
 16. Juni
 2003
 4. März
@@ -1101,21 +1100,13 @@ Oman
 1934
 31. März
 1933
-1. Januar
-1986
-31. März
-1933
-27. Februar
-1961 N
-17. Oktober
-1960 N
-1. Juli
-1932
-30. Oktober
-1998
-7. Juni
-1960
 
+13. Januar
+1964
+31. März
+1992
+3. Februar
+2001
 4. März
 1970
 23. Oktober
@@ -1131,6 +1122,8 @@ Oman
 1964
 31. Oktober
 1966
+2. Juni
+2007
 1. Juni
 1978
 1. Mai
@@ -1158,6 +1151,8 @@ Oman
 2001
 15. März
 2006
+3. Juni
+2007
 16. Juni
 2004
 4. März
@@ -1180,16 +1175,11 @@ Oman
 1986
 31. März
 1934
-27. Februar
-1961
-17. Oktober
-1960
-1. Juli
+
+31. März
+
 1933
-30. Oktober
-1999
-7. Juni
-1961
+
 15
 
 0.822.713.9
@@ -1202,21 +1192,24 @@ Ratifikation
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Niger
+Nigeria
+Norwegen
+Oman
+Österreich
 Pakistan
 Panama
 Papua-Neuguinea
 Paraguay
 Peru
+Philippinen
 Polen
 Portugal
 Ruanda*
 Rumänien
 Russland
-St. Kitts und Nevis
-St. Lucia
-St. Vincent und die Grenadinen
 Salomoninseln
 Sambia
 San Marino
@@ -1225,7 +1218,7 @@ Saudi-Arabien
 Schweden
 Schweiz
 Senegal
-Serbien und Montenegro
+Serbien
 Seychellen
 Sierra Leone
 Simbabwe
@@ -1235,6 +1228,9 @@ Slowenien
 Somalia
 Spanien
 Sri Lanka
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
 Südafrika
 Sudan
 Suriname
@@ -1242,13 +1238,17 @@ Swasiland
 Syrien
 Tadschikistan
 Tansania
-Thailand
-Togo
-Trinidad und Tobago
-Tschad
-Tschechische Republik
-Tunesien
 
+27. Februar
+1961 N
+17. Oktober
+1960 N
+1. Juli
+1932
+30. Oktober
+1998
+7. Juni
+1960
 23. Dezember 1957
 16. Mai
 1966
@@ -1258,22 +1258,18 @@ Tunesien
 1967
 1. Februar
 1960
+15. Juli
+2005
 30. Juli
 1958
 26. Juni
 1956
-20. Januar
-1944
+23. Mai
+2001 N
 28. Mai
 1957
 23. Juni
 1956
-12. Oktober
-2000
-14. Mai
-1980 N
-21. Oktober
-1998 N
 6. August
 1985 N
 2. Dezember 1964 N
@@ -1305,6 +1301,12 @@ Tunesien
 1932
 5. April
 1950
+12. Oktober
+2000
+14. Mai
+1980 N
+21. Oktober
+1998 N
 5. März
 1997
 18. Juni
@@ -1318,17 +1320,17 @@ Tunesien
 26. November 1993 N
 30. Januar
 1962 N
-26. Februar
-1969
-7. Juni
-1960 N
-24. Mai
-1963 N
-10. November 1960 N
-1. Januar
-1993 N
-17. Dezember 1962
 
+27. Februar
+1961
+17. Oktober
+1960
+1. Juli
+1933
+30. Oktober
+1999
+7. Juni
+1961
 23. Dezember 1958
 16. Mai
 1967
@@ -1337,22 +1339,18 @@ Tunesien
 1968
 1. Februar
 1961
+15. Juli
+2006
 30. Juli
 1959
 26. Juni
 1957
-20. Januar
-1945
+23. Mai
+2002
 28. Mai
 1958
 23. Juni
 1957
-12. Oktober
-2001
-14. Mai
-1980
-31. Mai
-1995
 6. August
 1985
 2. Dezember 1964
@@ -1384,6 +1382,12 @@ Tunesien
 1933
 5. April
 1951
+12. Oktober
+2001
+14. Mai
+1980
+31. Mai
+1995
 5. März
 1998
 18. Juni
@@ -1396,16 +1400,6 @@ Tunesien
 26. November 1993
 30. Januar
 1962
-26. Februar
-1970
-7. Juni
-1960
-24. Mai
-1963
-10. November 1960
-1. Januar
-1993
-17. Dezember 1963
 
 16
 
@@ -1419,8 +1413,14 @@ Ratifikation
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Thailand
+Togo
+Trinidad und Tobago
+Tschad
+Tschechische Republik
+Tunesien
 Türkei
 Turkmenistan
 Uganda
@@ -1428,22 +1428,35 @@ Ukraine
 Ungarn
 Uruguay
 Usbekistan
+Vanuatu
 Venezuela
 Vereinigte Arabische Emirate
 Vereinigtes Königreich
 Anguilla
 Bermudas
 Britische Jungferninseln
+Brunei
 Falklandinseln
 Gibraltar
+Gilbert- und Ellice-Inseln
 Guernsey
 Insel Man
 Jersey
 Montserrat
 St. Helena
+Vietnam
 Zentralafrikanische Republik
-Zypern
 
+26. Februar
+1969
+7. Juni
+1960 N
+24. Mai
+1963 N
+10. November 1960 N
+1. Januar
+1993 N
+17. Dezember 1962
 30. Oktober
 1998
 15. Mai
@@ -1457,6 +1470,8 @@ Zypern
 6. September 1995
 13. Juli
 1992 N
+28. August
+2006
 20. November 1944
 27. Mai
 1982
@@ -1482,10 +1497,25 @@ Zypern
 1931
 3. Juni
 1931
+3. Juni
+1931
+3. Juni
+1931
+5. März
+2007
 27. Oktober
 1960 N
-23. September 1960 N
 
+26. Februar
+1970
+7. Juni
+1960
+24. Mai
+1963
+10. November 1960
+1. Januar
+1993
+17. Dezember 1963
 30. Oktober
 1999
 15. Mai
@@ -1499,6 +1529,8 @@ Zypern
 6. September 1996
 13. Juli
 1992
+28. August
+2007
 20. November 1945
 27. Mai
 1983
@@ -1524,8 +1556,33 @@ Zypern
 1932
 3. Juni
 1932
+3. Juni
+1932
+3. Juni
+1932
+5. März
+2008
 27. Oktober
 1960
+
+17
+
+0.822.713.9
+
+Arbeitnehmerschutz
+
+Vertragsstaaten
+
+Ratifikation
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
+
+Zypern
+
+23. September 1960 N
+
 23. September 1960
 
 *
@@ -1534,6 +1591,8 @@ a
 
 b
 c
+
+18
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
@@ -1549,7 +1608,3 @@ Am 1. Jan. 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Anti
 die innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änd. betrifft nur
 die internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs der
 Niederlande.
-
-17
-
-18
