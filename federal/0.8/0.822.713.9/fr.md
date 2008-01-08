@@ -4,25 +4,24 @@ sr: "0.822.713.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/56/956_1002_1260"
 title: "Convention n<sup>o</sup> 29 du 28 juin 1930 concernant le travail forcé ou obligatoire"
 lang: "fr"
-version: "2005-08-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/56/956_1002_1260/20050824/fr/pdf-a/fedlex-data-admin-ch-eli-cc-56-956_1002_1260-20050824-fr-pdf-a.pdf"
+version: "2008-01-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/56/956_1002_1260/20080109/fr/pdf-a/fedlex-data-admin-ch-eli-cc-56-956_1002_1260-20080109-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Texte original
 
-Convention no 29
-concernant le travail forcé ou obligatoire
-
 0.822.713.9
 
+Convention no 29
+concernant le travail forcé ou obligatoire
 Adoptée à Genève le 28 juin 19301
 Approuvée par l’Assemblée fédérale le 20 juin 19392
 Instrument de ratification déposé par la Suisse le 23 mai 1940
 Entrée en vigueur pour la Suisse le 23 mai 1941
 Amendée par les conventions nos 803 et 1164
 
-(Etat le 15 novembre 2005)
+(Etat le 5 mars 2008)
 
 La Conférence générale de l’Organisation internationale du Travail, Convoquée à
 Genève par le Conseil d’administration du Bureau international du Travail, et s’y
@@ -40,7 +39,6 @@ ses formes dans le plus bref délai possible.
 2. En vue de cette suppression totale, le travail forcé ou obligatoire pourra être employé, pendant la période transitoire, uniquement pour des fins publiques et à titre
 exceptionnel, dans les conditions et avec les garanties stipulées par les articles qui
 suivent.
-
 RO 56 1002 et RS 14 37; FF 1939 I 761
 1
 La convention fut adoptée dans la quatorzième session de la Conférence internationale
@@ -549,13 +547,12 @@ féd. le 2 oct. 1962 et en vigueur pour la Suisse depuis le 5 nov. 1962 (RS 0.82
 
 Le travail forcé ou obligatoire
 
-Champ d’application le 24 août 2005
+Champ d’application le 5 mars 20087
 Etats parties
 
 Ratification
-Déclaration de succession (S)
-
-Entrée en vigueur
+Déclaration de
+succession (S)
 
 Afrique du Sud
 Albanie
@@ -594,11 +591,6 @@ Hong Konga
 Macaob
 Chypre
 Colombie
-Comores
-Congo (Brazzaville)
-Congo (Kinshasa)
-Costa Rica
-Côte d’Ivoire
 
 5 mars
 25 juin
@@ -667,110 +659,89 @@ Côte d’Ivoire
 1933
 
 5 mars
+1998
 25 juin
+1958
 19 octobre
-13 juin
-4 juin
-2 février
-15 juin
-14 mars
-17 décembre
-2 janvier
-2 janvier
-7 juin
-19 mai
-25 mai
-11 juin
-22 juin
-8 mai
-21 août
-20 janvier
-15 décembre
-12 décembre
-31 mai
-2 juin
-5 juin
-25 avril
-22 septembre
-21 novembre
-11 mars
-24 février
-7 juin
-3 avril
-31 mai
-
-1998
-1958
 1962
+13 juin
 1957
+4 juin
 1976
+2 février
 1983
+15 juin
 1979
+14 mars
 1951
-2005
+17 décembre 2005
+2 janvier
 1933
+2 janvier
 1933
+7 juin
 1961
+19 mai
 1992
+25 mai
 1976
+11 juin
 1982
+22 juin
 1972
+8 mai
 1967
+21 août
 1957
+20 janvier
 1945
-1983
-1960
+15 décembre 1983
+12 décembre 1960
+31 mai
 2006
+2 juin
 1993
+5 juin
 1998
+25 avril
 1958
-1933
-1960
+22 septembre 1933
+21 novembre 1960
+11 mars
 1963
+24 février
 1969
+7 juin
 1960
+3 avril
 1979
+31 mai
 1934
 
 6 juin
 13 juillet
 23 septembre
 4 mars
-23 octobre
-10 novembre
-20 septembre
-2 juin
-21 novembre
 
 1997
 1999
 1960 S
 1969
-1978 S
-1960 S
-1960 S
-1960
-1960 S
 
 1er juillet
-20 décembre
-23 septembre
-4 mars
-23 octobre
-10 novembre
-20 septembre
-2 juin
-21 novembre
-
 1997
-1999
-1960
+20 décembre 1999
+23 septembre 1960
+4 mars
 1970
-1978
-1960
-1960
-1961
-1960
+
+7
+
+Entrée en vigueur
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+
 13
 
 0.822.713.9
@@ -780,8 +751,14 @@ Protection des travailleurs
 Etats parties
 
 Ratification
-Déclaration de succession (S)
+Déclaration de
+succession (S)
 
+Comores
+Congo (Brazzaville)
+Congo (Kinshasa)
+Costa Rica
+Côte d’Ivoire
 Croatie
 Cuba
 Danemark
@@ -819,14 +796,12 @@ Guinée-Bissau
 Guinée équatoriale
 Guyana
 Haïti
-Honduras
-Hongrie
-Inde
-Indonésie
-Iran
-Iraq
-Irlande
 
+23 octobre
+10 novembre
+20 septembre
+2 juin
+21 novembre
 8 octobre
 20 juillet
 11 février
@@ -864,18 +839,16 @@ Irlande
 13 août
 8 juin
 4 mars
-21 février
-8 juin
-30 novembre
-12 juin
-10 juin
-27 novembre
-2 mars
 
 14
 
 Entrée en vigueur
 
+1978 S
+1960 S
+1960 S
+1960
+1960 S
 1991 S
 1953
 1932
@@ -913,103 +886,85 @@ Entrée en vigueur
 2001
 1966 S
 1958
-1957
-1956
-1954
-1950 S
-1957
-1962
-1931
 
-8 octobre
-20 juillet
-11 février
-11 février
-11 février
-3 août
-28 février
-29 novembre
-15 juin
-27 mai
-6 juillet
-22 février
-29 août
-7 février
-2 septembre
-19 avril
-13 janvier
-24 juin
-24 juin
-24 juin
-24 juin
-26 juillet
-26 juillet
-24 juin
-26 juillet
-14 octobre
-4 septembre
-22 juin
-20 mai
-13 juin
-9 juillet
-13 juin
-21 janvier
-21 février
-13 août
-8 juin
-4 mars
-21 février
-8 juin
-30 novembre
-12 juin
-10 juin
-27 novembre
-1er mai
-
-1991
-1954
-1933
-1933
-1933
+23 octobre
 1978
-1983
-1956
-1996
-1983
-1955
-2001
+10 novembre 1960
+20 septembre 1960
+2 juin
+1961
+21 novembre 1960
+8 octobre
+1991
+20 juillet
+1954
+11 février
 1933
-1997
-2004
-1974
-1937
-1938
-1938
-1938
-1938
-1954
-1954
-1938
-1954
-1960
-2001
-1993
-1957
-1953
-1979
-1990
-1959
-1977
-2002
-1966
-1959
-1958
-1957
+11 février
+1933
+11 février
+1933
+3 août
+1978
+28 février
+1983
+29 novembre 1956
+15 juin
+1996
+27 mai
+1983
+6 juillet
 1955
-1950
-1958
-1963
-1932
+22 février
+2001
+29 août
+1933
+7 février
+1997
+2 septembre 2004
+19 avril
+1974
+13 janvier
+1937
+24 juin
+1938
+24 juin
+1938
+24 juin
+1938
+24 juin
+1938
+26 juillet
+1954
+26 juillet
+1954
+24 juin
+1938
+26 juillet
+1954
+14 octobre
+1960
+4 septembre 2001
+22 juin
+1993
+20 mai
+1957
+13 juin
+1953
+9 juillet
+1979
+13 juin
+1990
+21 janvier
+1959
+21 février
+1977
+13 août
+2002
+8 juin
+1966
+4 mars
+1959
 
 0.822.713.9
 
@@ -1018,8 +973,18 @@ Le travail forcé ou obligatoire
 Etats parties
 
 Ratification
-Déclaration de succession (S)
+Déclaration de
+succession (S)
 
+Entrée en vigueur
+
+Honduras
+Hongrie
+Inde
+Indonésie
+Iran
+Iraq
+Irlande
 Islande
 Israël
 Italie
@@ -1033,6 +998,7 @@ Kiribati
 Koweït
 Laos
 Lesotho
+Lettonie
 Liban
 Libéria
 Libye
@@ -1050,9 +1016,167 @@ Mauritanie
 Mexique
 Moldova
 Mongolie
+Monténégro
 Mozambique
 Myanmar
 Namibie
+
+21 février
+1957
+8 juin
+1956
+30 novembre 1954
+12 juin
+1950 S
+10 juin
+1957
+27 novembre 1962
+2 mars
+1931
+17 février
+1958
+7 juin
+1955
+18 juin
+1934
+26 décembre 1962 S
+21 novembre 1932
+6 juin
+1966
+18 mai
+2001
+13 janvier
+1964 S
+31 mars
+1992 S
+3 février
+2000
+23 septembre 1968
+23 janvier
+1964 S
+31 octobre
+1966 S
+2 juin
+2006
+1er juin
+1977
+1er mai
+1931
+13 juin
+1961
+26 septembre 1994
+24 juillet
+1964
+17 novembre 1991 S
+1er novembre 1960 S
+11 novembre 1957 S
+19 novembre 1999
+22 septembre 1960 S
+4 janvier
+1965 S
+20 mai
+1957
+2 décembre 1969
+20 juin
+1961 S
+12 mai
+1934
+23 mars
+2000
+15 mars
+2005
+3 juin
+2006
+16 juin
+2003
+4 mars
+1955
+15 novembre 2000
+
+21 février
+1958
+8 juin
+1957
+30 novembre 1955
+12 juin
+1950
+10 juin
+1958
+27 novembre 1963
+1er mai
+1932
+17 février
+1959
+7 juin
+1956
+18 juin
+1935
+26 décembre 1962
+21 novembre 1933
+6 juin
+1967
+18 mai
+2002
+13 janvier
+1964
+31 mars
+1992
+3 février
+2001
+23 septembre 1969
+23 janvier
+1964
+31 octobre
+1966
+2 juin
+2007
+1er juin
+1978
+1er mai
+1932
+13 juin
+1962
+26 septembre 1995
+24 juillet
+1965
+17 novembre 1991
+1er novembre 1960
+11 novembre 1957
+19 novembre 2000
+22 septembre 1960
+4 janvier
+1965
+20 mai
+1958
+2 décembre 1970
+20 juin
+1961
+12 mai
+1935
+23 mars
+2001
+15 mars
+2006
+3 juin
+2007
+16 juin
+2004
+4 mars
+1956
+15 novembre 2001
+
+15
+
+0.822.713.9
+
+Protection des travailleurs
+
+Etats parties
+
+Ratification
+Déclaration de
+succession (S)
+
 Nauru
 Népal
 Nicaragua
@@ -1064,40 +1188,36 @@ Iles Cook
 Nioué
 Tokelau
 Oman
+Ouganda
+Ouzbékistan
+Pakistan
+Panama
+Papouasie-Nouvelle-Guinée
+Paraguay
+Pays-Bas
+Antilles néerlandaises
+Arubac
+Pérou
+Philippines
+Pologne
+Portugal
+Qatar
+République centrafricaine
+République dominicaine
+République tchèque
+Roumanie
+Royaume-Uni
+Anguilla
+Bermudes
+Gibraltar
+Guernesey
+Ile de Man
+Iles Falkland
+Iles Vierges britanniques
+Jersey
+Montserrat
+Sainte-Hélène
 
-17 février
-7 juin
-18 juin
-26 décembre
-21 novembre
-6 juin
-18 mai
-13 janvier
-31 mars
-3 février
-23 septembre
-23 janvier
-31 octobre
-1er juin
-1er mai
-13 juin
-26 septembre
-24 juillet
-17 novembre
-1er novembre
-11 novembre
-19 novembre
-22 septembre
-4 janvier
-20 mai
-2 décembre
-20 juin
-12 mai
-23 mars
-15 mars
-16 juin
-4 mars
-15 novembre
 5 septembre
 3 janvier
 12 avril
@@ -1109,42 +1229,15 @@ Oman
 4 décembre
 7 juin
 30 octobre
+4 juin
+13 juillet
+23 décembre
+16 mai
+1er mai
+28 août
+31 mars
+31 mars
 
-Entrée en vigueur
-
-1958
-1955
-1934
-1962 S
-1932
-1966
-2001
-1964 S
-1992 S
-2000
-1968
-1964 S
-1966 S
-1977
-1931
-1961
-1994
-1964
-1991 S
-1960 S
-1957 S
-1999
-1960 S
-1965 S
-1957
-1969
-1961 S
-1934
-2000
-2005
-2003
-1955
-2000
 1968 S
 2002
 1934
@@ -1156,197 +1249,6 @@ Entrée en vigueur
 1946
 1956
 1998
-
-17 février
-7 juin
-18 juin
-26 décembre
-21 novembre
-6 juin
-18 mai
-13 janvier
-31 mars
-3 février
-23 septembre
-23 janvier
-31 octobre
-1er juin
-1er mai
-13 juin
-26 septembre
-24 juillet
-17 novembre
-1er novembre
-11 novembre
-19 novembre
-22 septembre
-4 janvier
-20 mai
-2 décembre
-20 juin
-12 mai
-23 mars
-15 mars
-16 juin
-4 mars
-15 novembre
-5 septembre
-3 janvier
-12 avril
-27 février
-17 octobre
-1er juillet
-29 mars
-4 décembre
-4 décembre
-7 juin
-30 octobre
-
-1959
-1956
-1935
-1962
-1933
-1967
-2002
-1964
-1992
-2001
-1969
-1964
-1966
-1978
-1932
-1962
-1995
-1965
-1991
-1960
-1957
-2000
-1960
-1965
-1958
-1970
-1961
-1935
-2001
-2006
-2004
-1956
-2001
-1968
-2003
-1935
-1961
-1960
-1933
-1939
-1946
-1946
-1956
-1999
-15
-
-0.822.713.9
-
-Etats parties
-
-Protection des travailleurs
-
-Ratification
-Déclaration de succession (S)
-
-Ouganda
-4 juin
-Ouzbékistan
-13 juillet
-Pakistan
-23 décembre
-Panama
-16 mai
-Papouasie-Nouvelle-Guinée
-1er mai
-Paraguay
-28 août
-Pays-Bas
-31 mars
-Antilles néerlandaises
-31 mars
-Arubac
-Pérou
-1er février
-Pologne
-30 juillet
-Portugal
-26 juin
-Qatar
-12 mars
-République centrafricaine
-27 octobre
-République dominicaine
-5 décembre
-République tchèque
-1er janvier
-Roumanie
-28 mai
-Royaume-Uni
-3 juin
-Anguilla
-3 juin
-Bermudes
-3 juin
-Gibraltar
-3 juin
-Guernesey
-3 juin
-Ile de Man
-3 juin
-Iles Falkland
-3 juin
-Iles Vierges britanniques
-3 juin
-Jersey
-3 juin
-Montserrat
-3 juin
-Sainte-Hélène
-3 juin
-Russie
-23 juin
-Rwanda*
-23 mai
-Saint-Kitts-et-Nevis
-12 octobre
-Saint-Marin
-1er février
-Saint-Vincent-et-les Grenadines21 octobre
-Sainte-Lucie
-14 mai
-Salomon, Iles
-6 août
-Sao Tomé-et-Principe
-4 mai
-Sénégal
-4 novembre
-Serbie-et-Monténégro
-24 novembre
-Seychelles
-6 février
-Sierra Leone
-13 juin
-Singapour
-25 octobre
-Slovaquie
-1er janvier
-Slovénie
-29 mai
-Somalie
-18 novembre
-16
-
-Entrée en vigueur
-
 1963 S
 1992 S
 1957
@@ -1355,7 +1257,30 @@ Entrée en vigueur
 1967
 1933
 1933
+
+1er février
+15 juillet
+30 juillet
+26 juin
+12 mars
+27 octobre
+5 décembre
+1er janvier
+28 mai
+3 juin
+3 juin
+3 juin
+3 juin
+3 juin
+3 juin
+3 juin
+3 juin
+3 juin
+3 juin
+3 juin
+
 1960
+2005
 1958
 1956
 1998
@@ -1374,112 +1299,83 @@ Entrée en vigueur
 1931
 1931
 1931
+
+16
+
+Entrée en vigueur
+
+5 septembre 1968
+3 janvier
+2003
+12 avril
+1935
+27 février
+1961
+17 octobre
+1960
+1er juillet
+1933
+29 mars
+1939
+4 décembre 1946
+4 décembre 1946
+7 juin
 1956
-2001 S
-2000
-1995
-1998 S
-1980 S
-1985 S
-2005
-1960 S
-2000 S
-1978 S
-1961 S
-1965 S
-1993 S
-1992 S
-1960 S
-
-9 octobre
-13 juillet
-23 décembre
-16 mai
-16 septembre
-28 août
-31 mars
-31 mars
-1er janvier
-1er février
-30 juillet
-26 juin
-12 mars
-27 octobre
-5 décembre
-1er janvier
-28 mai
-3 juin
-3 juin
-3 juin
-3 juin
-3 juin
-3 juin
-3 juin
-3 juin
-3 juin
-3 juin
-3 juin
-23 juin
-23 mai
-12 octobre
-1er février
-31 mai
-14 mai
-6 août
-4 mai
-4 novembre
-24 novembre
-6 février
-13 juin
-25 octobre
-1er janvier
-29 mai
-18 novembre
-
-1962
-1992
-1958
-1967
-1975
-1968
-1934
-1934
-1986
-1961
-1959
-1957
+30 octobre
 1999
-1960
-1957
-1993
-1958
-1932
-1932
-1932
-1932
-1932
-1932
-1932
-1932
-1932
-1932
-1932
-1957
-2002
-2001
-1996
-1995
-1980
-1985
-2006
-1960
-2000
-1978
-1961
-1965
-1993
+9 octobre
+1962
+13 juillet
 1992
+23 décembre 1958
+16 mai
+1967
+16 septembre 1975
+28 août
+1968
+31 mars
+1934
+31 mars
+1934
+1er janvier 1986
+1er février
+1961
+15 juillet
+2006
+30 juillet
+1959
+26 juin
+1957
+12 mars
+1999
+27 octobre
 1960
+5 décembre 1957
+1er janvier 1993
+28 mai
+1958
+3 juin
+1932
+3 juin
+1932
+3 juin
+1932
+3 juin
+1932
+3 juin
+1932
+3 juin
+1932
+3 juin
+1932
+3 juin
+1932
+3 juin
+1932
+3 juin
+1932
+3 juin
+1932
 
 0.822.713.9
 
@@ -1488,8 +1384,25 @@ Le travail forcé ou obligatoire
 Etats parties
 
 Ratification
-Déclaration de succession (S)
+Déclaration de
+succession (S)
 
+Russie
+Rwanda*
+Saint-Kitts-et-Nevis
+Saint-Marin
+Saint-Vincent-et-les Grenadines
+Sainte-Lucie
+Salomon, Iles
+Sao Tomé-et-Principe
+Sénégal
+Serbie
+Seychelles
+Sierra Leone
+Singapour
+Slovaquie
+Slovénie
+Somalie
 Soudan
 Sri Lanka
 Suède
@@ -1507,12 +1420,23 @@ Tunisie
 Turkménistan
 Turquie
 Ukraine
-Uruguay
-Venezuela
-Yémen
-Zambie
-Zimbabwe
 
+23 juin
+23 mai
+12 octobre
+1er février
+21 octobre
+14 mai
+6 août
+4 mai
+4 novembre
+24 novembre
+6 février
+13 juin
+25 octobre
+1er janvier
+29 mai
+18 novembre
 18 juin
 5 avril
 22 décembre
@@ -1530,22 +1454,25 @@ Zimbabwe
 15 mai
 30 octobre
 10 août
-6 septembre
-20 novembre
-29 juillet
-2 décembre
-27 août
-
-*
-
-a
-
-b
-
-c
 
 Entrée en vigueur
 
+1956
+2001 S
+2000
+1995
+1998 S
+1980 S
+1985 S
+2005
+1960 S
+2000 S
+1978 S
+1961 S
+1965 S
+1993 S
+1992 S
+1960 S
 1957
 1950
 1931
@@ -1563,12 +1490,23 @@ Entrée en vigueur
 1997
 1998
 1956
-1995
-1944
-1976
-1964 S
-1998
 
+23 juin
+23 mai
+12 octobre
+1er février
+31 mai
+14 mai
+6 août
+4 mai
+4 novembre
+24 novembre
+6 février
+13 juin
+25 octobre
+1er janvier
+29 mai
+18 novembre
 18 juin
 5 avril
 22 décembre
@@ -1586,12 +1524,23 @@ Entrée en vigueur
 15 mai
 30 octobre
 10 août
-6 septembre
-20 novembre
-29 juillet
-2 décembre
-27 août
 
+1957
+2002
+2001
+1996
+1995
+1980
+1985
+2006
+1960
+2000
+1978
+1961
+1965
+1993
+1992
+1960
 1958
 1951
 1932
@@ -1609,10 +1558,65 @@ Entrée en vigueur
 1998
 1999
 1957
-1996
-1945
+
+17
+
+0.822.713.9
+
+Protection des travailleurs
+
+Etats parties
+
+Ratification
+Déclaration de
+succession (S)
+
+Uruguay
+Vanuatu
+Venezuela
+Vietnam
+Yémen
+Zambie
+Zimbabwe
+
+6 septembre
+28 août
+20 novembre
+5 mars
+29 juillet
+2 décembre
+27 août
+
+*
+
+a
+
+b
+
+c
+
+18
+
+Entrée en vigueur
+
+1995
+2006
+1944
+2007
+1976
+1964 S
+1998
+
+6 septembre 1996
+28 août
+2007
+20 novembre 1945
+5 mars
+2008
+29 juillet
 1977
-1964
+2 décembre 1964
+27 août
 1999
 
 Réserves et déclarations.
@@ -1632,11 +1636,3 @@ convention est applicable à la Région administrative spéciale de Macao, à pa
 Au 1er janv. 1986 l’île d’Aruba, qui faisait partie des Antilles néerlandaises, a acquis son
 autonomie interne au sein du Royaume des Pays-Bas. Ce changement n’affecte que le
 fonctionnement des relations constitutionnelles internes au sein du Royaume
-
-17
-
-0.822.713.9
-
-18
-
-Protection des travailleurs

@@ -4,25 +4,24 @@ sr: "0.822.713.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/56/956_1002_1260"
 title: "Convenzione n. 29 del 28 giugno 1930 concernente il lavoro forzato od obbligatorio"
 lang: "it"
-version: "2005-08-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/56/956_1002_1260/20050824/it/pdf-a/fedlex-data-admin-ch-eli-cc-56-956_1002_1260-20050824-it-pdf-a.pdf"
+version: "2008-01-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/56/956_1002_1260/20080109/it/pdf-a/fedlex-data-admin-ch-eli-cc-56-956_1002_1260-20080109-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Traduzione1
 
-Convenzione n. 29
-concernente il lavoro forzato od obbligatorio
-
 0.822.713.9
 
+Convenzione n. 29
+concernente il lavoro forzato od obbligatorio
 Adottata a Ginevra il 28 giugno 19302
 Approvata dall’Assemblea federale il 20 giugno 19393
 Strumenti di ratifica depositati dalla Svizzera il 23 maggio 1940
 Entrata in vigore per la Svizzera il 23 maggio 1941
 Emendata dalle convenzioni n. 804 e 1165
 
-(Stato 15 novembre 2005)
+(Stato 5 marzo 2008)
 
 La Conferenza generale dell’Organizzazione internazionale del Lavoro,
 convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale del
@@ -37,9 +36,7 @@ internazionale del Lavoro6:
 Art. 1
 1. Ogni membro dell’Organizzazione internazionale del Lavoro che ratifica la
 presente Convenzione s’impegna a sopprimere l’uso del lavoro forzato od obbligatorio sotto qualsiasi forma, nel più breve tempo possibile.
-2. Nell’attesa della soppressione totale, il lavoro forzato od obbligatorio potrà essere
-permesso, eccezionalmente, alle condizioni e con le garanzie contenute negli articoli
-seguenti.
+
 RU 56 1256 e CS 14 39
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
@@ -69,6 +66,9 @@ RS 0.820.1
 
 Tutela del lavoro
 
+2. Nell’attesa della soppressione totale, il lavoro forzato od obbligatorio potrà essere
+permesso, eccezionalmente, alle condizioni e con le garanzie contenute negli articoli
+seguenti.
 3. Allo spirare di un termine di cinque anni a contare dall’entrata in vigore della
 presente Convenzione, e in occasione del rapporto previsto all’art. 31 qui appresso,
 il Consiglio d’amministrazione dell’Ufficio internazionale del Lavoro esaminerà la
@@ -115,7 +115,6 @@ Art. 3
 Ai sensi della presente Convenzione, l’espressione «autorità competenti» designerà
 tanto le autorità metropolitane quanto le autorità centrali superiori del territorio
 interessato.
-
 2
 
 Lavoro forzato od obbligatorio - Conv. Nr. 29
@@ -565,14 +564,12 @@ I testi francese ed inglese della presente Convenzione faranno parimente stato.
 
 Lavoro forzato od obbligatorio - Conv. Nr. 29
 
-Campo d'applicazione il 24 agosto 2005
+Campo d’applicazione il 5 marzo 200810
 Stati partecipanti
 
 Ratifica
 Dichiarazione di
 successione (S)
-
-Entrata in vigore
 
 Albania
 Algeria
@@ -613,7 +610,6 @@ Colombia
 Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
-Costa Rica
 
 25 giugno
 19 ottobre
@@ -750,7 +746,6 @@ Costa Rica
 23 ottobre
 10 novembre
 20 settembre
-2 giugno
 
 1997
 1999
@@ -759,7 +754,6 @@ Costa Rica
 1978 S
 1960 S
 1960 S
-1960
 
 1° luglio
 20 dicembre
@@ -768,7 +762,6 @@ Costa Rica
 23 ottobre
 10 novembre
 20 settembre
-2 giugno
 
 1997
 1999
@@ -777,7 +770,13 @@ Costa Rica
 1978
 1960
 1960
-1961
+
+10
+
+Entrata in vigore
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 13
 
@@ -791,7 +790,8 @@ Ratifica
 Dichiarazione di
 successione (S)
 
-Côte d'Ivoire
+Costa Rica
+Côte d’Ivoire
 Croazia
 Cuba
 Danimarca
@@ -806,6 +806,7 @@ Eritrea
 Estonia
 Etiopia
 Figi
+Filippine
 Finlandia
 Francia
 Guadalupa
@@ -834,6 +835,7 @@ Guyana
 Haiti
 Honduras
 
+2 giugno
 21 novembre
 8 ottobre
 20 luglio
@@ -849,6 +851,7 @@ Honduras
 7 febbraio
 2 settembre
 19 aprile
+15 luglio
 13 gennaio
 24 giugno
 24 giugno
@@ -881,6 +884,7 @@ Honduras
 
 Entrata in vigore
 
+1960
 1960 S
 1991 S
 1953
@@ -896,6 +900,7 @@ Entrata in vigore
 1996
 2003
 1974 S
+2005
 1936
 1937
 1937
@@ -924,6 +929,7 @@ Entrata in vigore
 1958
 1957
 
+2 giugno
 21 novembre
 8 ottobre
 20 luglio
@@ -939,6 +945,7 @@ Entrata in vigore
 7 febbraio
 2 settembre
 19 aprile
+15 luglio
 13 gennaio
 24 giugno
 24 giugno
@@ -967,6 +974,7 @@ Entrata in vigore
 4 marzo
 21 febbraio
 
+1961
 1960
 1991
 1954
@@ -982,6 +990,7 @@ Entrata in vigore
 1997
 2004
 1974
+2006
 1937
 1938
 1938
@@ -1037,6 +1046,7 @@ Kiribati
 Kuwait
 Laos
 Lesotho
+Lettonia
 Libano
 Liberia
 Libia
@@ -1054,6 +1064,7 @@ Maurizio
 Messico
 Moldova
 Mongolia
+Montenegro
 Mozambico
 Myanmar
 Namibia
@@ -1091,6 +1102,8 @@ Norvegia
 1964 S
 31 ottobre
 1966 S
+2 giugno
+2006
 1° giugno
 1977
 1° maggio
@@ -1118,6 +1131,8 @@ Norvegia
 2000
 15 marzo
 2005
+3 giugno
+2006
 16 giugno
 2003
 4 marzo
@@ -1162,6 +1177,8 @@ Norvegia
 1964
 31 ottobre
 1966
+2 giugno
+2007
 1° giugno
 1978
 1° maggio
@@ -1189,6 +1206,8 @@ Norvegia
 2001
 15 marzo
 2006
+3 giugno
+2007
 16 giugno
 2004
 4 marzo
@@ -1244,7 +1263,7 @@ Isole Falkland
 Isole Vergini britanniche
 Jersey
 Montserrat
-Sant'Elena
+Sant’Elena
 Rep. Centrafricana
 Repubblica Ceca
 Repubblica Dominicana
@@ -1259,7 +1278,7 @@ San Marino
 São Tomé e Príncipe
 Seicelle
 Senegal
-Serbia e Montenegro
+Serbia
 Sierra Leone
 Singapore
 
@@ -1482,7 +1501,9 @@ Uganda
 Ungheria
 Uruguay
 Uzbekistan
+Vanuatu
 Venezuela
+Vietnam
 Yemen
 Zambia
 Zimbabwe
@@ -1512,7 +1533,9 @@ Zimbabwe
 8 giugno
 6 settembre
 13 luglio
+28 agosto
 20 novembre
+5 marzo
 29 luglio
 2 dicembre
 27 agosto
@@ -1544,7 +1567,9 @@ Entrata in vigore
 1956
 1995
 1992 S
+2006
 1944
+2007
 1976
 1964 S
 1998
@@ -1574,7 +1599,9 @@ Entrata in vigore
 8 giugno
 6 settembre
 13 luglio
+28 agosto
 20 novembre
+5 marzo
 29 luglio
 2 dicembre
 27 agosto
@@ -1604,7 +1631,9 @@ Entrata in vigore
 1957
 1996
 1992
+2007
 1945
+2008
 1977
 1964
 1999
@@ -1616,14 +1645,14 @@ Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e ingl
 essere consultati sul sito internet dell’Organizzazione internazionale del lavoro:
 http://www.ilo.org/ilolex/french/convdisp1.htm, oppure ottenuti presso la Direzione del
 diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-a Dal 3 giu. 1931 al 30 giugno 1997, la Conv. era applicabile a Hong Kong in base a una
+a Dal 3 giu. 1931 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una
 dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
 diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In
 virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile alla RAS Hong Kong
 dal 1° lug. 1997.
 b In base a una dichiarazione della Repubblica Popolare Cinese del 13 lug. 1999, la Conv. è
 applicabile dal 20 dic. 1999 alla Regione amministrativa speciale (RAS) di Macao.
-C Il 1° gen. 1986 l'isola di Aruba, che faceva parte delle Antille olandesi, ha ottenuto l'autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento ha effetti unicamente
+c Il 1° gen. 1986 l’isola di Aruba, che faceva parte delle Antille olandesi, ha ottenuto l’autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento ha effetti unicamente
 sulle relazioni di diritto costituzionale interne al Regno.
 
 17
