@@ -3,11 +3,13 @@ jurisdiction: "TI"
 number: "921.110"
 title: "Regolamento della Legge cantonale sulle foreste"
 lang: "it"
-version: "2007-12-21"
-source: "https://www.lexfind.ch/tolv/115400/it"
+version: "2008-01-09"
+source: "https://www.lexfind.ch/tolv/115412/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21144"
 format: "pdf"
 ---
+
+8.4.1.1.1: R della Legge cantonale sulle foreste (RLCFo) - 22 ottobre 2002
 
 8.4.1.1.1
 Regolamento
@@ -165,9 +167,11 @@ carattere forestale dei fondi.
 L’accertamento del bosco cresciuto in giudicato secondo la procedura prevista dall’art. 5 del presente
 regolamento è vincolante per il progetto di nuovo riparto dei fondi.
 B. Dissodamento (art. 5 LCFo)
-I. Procedura1)
+[1]
+I. Procedura
+[2]
 1
-Art. 72)
+Art. 7
 La domanda di dissodamento deve essere presentata alla Sezione e deve contenere almeno:
 la motivazione della richiesta ai sensi dell’art. 5 LCFo;
 la planimetria ufficiale aggiornata del geometra revisore;
@@ -220,17 +224,22 @@ ottobre 1988 (OEIA).
 III. …
 Art. 9
 
-…3)
+…
 
 Art. 10
 
-…4)
+…
+
+[3]
 
 IV. …
+[4]
 
-IV. Dissodamenti a scopo agricolo5)
+[5]
+IV. Dissodamenti a scopo agricolo
+[6]
 1
-Art. 116)
+Art. 11
 I dissodamenti a scopo agricolo possono essere concessi se indispensabili alla gestione
 aziendale e se contribuiscono alla cura e alla salvaguardia del paesaggio rurale.
 2
@@ -240,13 +249,14 @@ fondiario la menzione che alla cessazione dell’attività agricola il fondo rid
 Per la procedura vale l’art. 7.
 Art. 12
 
-…7)
+…
+
+[7]
 
 C. Distanza dal bosco (art. 6 LCFo)
 1
 Art. 13
 Il Municipio può concedere deroghe sino a 6 m per ediﬁci ed impianti, di superﬁcie e sotterranei,
-
 solo con il consenso della Sezione (preavviso vincolante).
 2
 Per ediﬁci principali ed impianti possono essere concesse deroghe se a causa delle caratteristiche del
@@ -322,10 +332,10 @@ Art. 18
 La Sezione formula un preavviso vincolante all’indirizzo dell’autorità che autorizza le
 manifestazioni di cui all’articolo 17 RLCFo, e meglio:
 a) alla Sezione della circolazione per le manifestazioni soggette alla Legge cantonale di applicazione alla
-Legge federale sulla circolazione stradale del 24 settembre 1985;
-b) all’Uﬃcio permessi e passaporti per le manifestazioni soggette alla Legge sui campeggi del 16 aprile
-1985;
 
+Legge federale sulla circolazione stradale del 24 settembre 1985;
+all’Uﬃcio permessi e passaporti per le manifestazioni soggette alla Legge sui campeggi del 16 aprile
+1985;
 c) al Municipio per altre manifestazioni non contemplate alle lett. a) e b).
 2
 Per manifestazioni cantonali la Sezione può esprimere il suo preavviso vincolante sulla base di un
@@ -333,6 +343,8 @@ calendario annuale.
 3
 In ogni caso il Municipio è tenuto ad informare i proprietari e la popolazione tramite la pubblicazione agli
 albi comunali.
+b)
+
 1
 
 Art. 19
@@ -400,9 +412,9 @@ La Sezione preavvisa all’indirizzo dell’autorità competente l’alienazione
 ad un ente pubblico.
 2
 La Sezione preavvisa all’indirizzo dell’autorità competente il frazionamento di fondi boschivi o di fondi che
+
 conﬁnano con il bosco tenendo conto degli articoli 75 e 101 della legge cantonale sul raggruppamento e la
 permuta dei terreni del 23 novembre 1970 (LRPT).
-
 CAPITOLO III
 Protezione dai pericoli naturali e dagli incendi
 A. Protezione dai pericoli naturali
@@ -473,11 +485,11 @@ B. Interventi urgenti (art. 17 LCFo)
 Art. 29
 La Sezione garantisce la consulenza ai Comuni, ai Patriziati e ai Consorzi e autorizza gli
 interventi immediati e urgenti di ripristino che la situazione richiede.
+
 C. Accertamento dei
 pericoli naturali (art. 18 LCFo)
 Art. 30
 L’accertamento dei territori esposti a pericoli naturali avviene mediante i piani delle zone
-
 soggette a pericoli naturali previsti dalla Legge sui territori soggetti a pericoli naturali del 29 gennaio 1990.
 CAPITOLO IV
 Gestione del bosco
@@ -545,13 +557,13 @@ un contratto di gestione, il richiedente che non è proprietario del bosco deve 
 proprietario.
 II. Autorizzazione
 2
+
+2
+
 La Sezione rilascia un’autorizzazione scritta corredata da eventuali clausole accessorie e marca le piante
 da tagliare (martellata). Con l’autorizzazione di taglio, la Sezione oﬀre assistenza e consulenza
 selvicolturale.
 3
-
-3
-
 La Sezione controlla l’esecuzione a regola d’arte del taglio e l’adempimento di eventuali condizioni poste
 con l’autorizzazione. Nel caso d’inadempienza la Sezione può sospendere il taglio.
 D. Taglio raso
@@ -589,8 +601,8 @@ osservazioni e approva definitivamente il piano o parti di esso.
 III. Modifiche
 5
 Il piano forestale cantonale è aggiornato periodicamente. Importanti modiﬁche sono sottoposte alla
-procedura di approvazione di cui al cpv. 4. L a Sezione decide sulla necessità di un aggiornamento del
-piano forestale cantonale.
+procedura di approvazione di cui al cpv. 4. La Sezione decide sulla necessità di un aggiornamento del piano
+forestale cantonale.
 F. Piano di gestione (art. 21 LCFo)
 I. In generale
 1
@@ -627,11 +639,13 @@ interessati. La decisione di approvazione del piano di gestione è pubblicata su
 La decisione può essere impugnata conformemente all’articolo 42 LCFo.
 III. Effetti
 7
+
+7
+
 Il piano di gestione è vincolante per il proprietario e per colui che ha ricevuto per delega il suo bosco in
 gestione.
 8
 Il periodo di validità di un piano di gestione non può superare i 20 anni.
-
 G. Delega della gestione (art. 22 LCFo)
 1
 Art. 43
@@ -689,19 +703,24 @@ Provvedimenti promozionali
 A. Formazione obbligatoria (art. 26 LCFo)
 1
 Art. 48
-Gli operai forestali non qualiﬁcati che svolgono lavori di taglio ed esbosco a titolo professionale
-devono aver frequentato un corso di abilitazione di durata adeguata riconosciuto dalla Sezione.
+La frequentazione di un corso di abilitazione riconosciuto dalla Sezione ed il relativo
+superamento dell’esame sono obbligatori per chi svolge lavori di taglio ed esbosco a titolo professionale e
+3
+per chi svolge lavori di taglio ed esbosco di oltre 15 m all’anno per il proprio fabbisogno personale o per
+[8]
+quello di terzi.
 2
-La Sezione, nell’ambito delle oﬀerte annuali di postformazione, organizza i corsi di abilitazione
-collaborando con le Associazioni professionali e gli enti interessati.
+La Sezione, nell’ambito delle oﬀerte annuali di postformazione, organizza i corsi di abilitazione e i relativi
+[9]
+esami in collaborazione con le associazioni professionali e gli enti interessati.
 3
 Sono esonerati dal corso di abilitazione:
 a) i titolari di un attestato di tirocinio pratico di selvicoltore qualora lo stesso abiliti ai lavori di taglio e di
 esbosco;
 b) i titolari di un attestato di frequenza a corsi di taglio ed esbosco equivalenti e riconosciuti;
 c) i titolari di una documentazione che comprovi una pratica professionale nei lavori di taglio ed esbosco
+
 superiore ai 24 mesi e che hanno superato un esame di idoneità.
-4
 La Sezione esamina le domande di esonero e rilascia l’attestato di abilitazione.
 5
 La Sezione veriﬁca il rispetto delle disposizioni riguardanti l’abilitazione. In caso di provata inadempienza
@@ -709,6 +728,7 @@ può essere disposta la sospensione del lavoro.
 6
 La necessità di un attestato di abilitazione per lavori di taglio ed esbosco deve essere menzionata negli atti
 di appalto.
+4
 
 B. Indagine, ricerca e informazione (art. 27 LCFo)
 1
@@ -731,9 +751,10 @@ Art. 51
 La Sezione veriﬁca gli eﬀetti dei progetti forestali come pure l’eﬃcacia degli interventi e ne
 assicura la gestione finanziaria.
 E. Provvedimenti sussidiabili
-(art. 30 LCFo) 8)
-1
-Art. 529)
+[10]
+(art. 30 LCFo)
+[11] 1
+Art. 52
 Il Cantone sussidia i costi di cui all’art. 30 cpv. 1 LCFo nella misura in cui sono riconosciuti
 negli accordi programmatici stipulati con la Confederazione.
 2
@@ -774,6 +795,7 @@ A. Collaborazione e deleghe (art. 34 LCFo)
 Art. 54
 L’ente a cui vengono delegati compiti riguardanti la formazione continua forestale deve essere
 riconosciuto dalle competenti istanze federali o cantonali di certiﬁcazione eduQua o di certiﬁcazione
+
 equivalente.
 B. Risarcimento (art. 41 LCFo)
 1
@@ -782,7 +804,6 @@ L’autorità che decide sul reato decide anche sull’importo del risarcimento.
 2
 Le domande di risarcimento devono essere presentate dal proprietario o dal danneggiato.
 CAPITOLO VII
-
 Disposizioni finali
 Entrata in vigore
 1
@@ -793,48 +814,33 @@ ed entra in vigore in data 1° gennaio 2003.
 L’entrata in vigore degli articoli 21 e 22 (utilizzazioni dannose) come pure degli articoli 41 (piano forestale
 cantonale) e 42 (piano di gestione) del Regolamento della Legge cantonale sulle foreste è sospesa ﬁno
 all’ottenimento dell’approvazione del Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle
-comunicazioni. 10)
+[12]
+comunicazioni.
 
 Pubblicato nel BU 2002, 351.
 
-Note:
-1)
+[1]
+[2]
+[3]
+[4]
+[5]
+[6]
+[7]
+[8]
+[9]
+[10]
+[11]
+[12]
 
 Nota marginale modificata dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 73.
-
-2)
-
 Art. modificato dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 73.
-
-3)
-
 Art. abrogato dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 73.
-
-4)
-2006, 179.
-
-Art. abrogato dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 73; precedente modiﬁca: BU
-
-5)
-
+Art. abrogato dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 73; precedente modifica: BU 2006, 179.
 Nota marginale modificata dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 73.
-
-6)
-
 Art. modificato dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 73.
-
-7)
-
 Art. abrogato dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 73.
-
-8)
-
+Cpv. modificato dal R 23.12.2008; in vigore dal 9.1.2008 - BU 2009, 13.
+Cpv. modificato dal R 23.12.2008; in vigore dal 9.1.2008 - BU 2009, 13.
 Nota marginale modificata dal R 19.12.2007; in vigore dal 21.12.2007 - BU 2007, 730.
-
-9)
-
 Art. modificato dal R 19.12.2007; in vigore dal 21.12.2007 - BU 2007, 730.
-
-10)
-
 Approvazione federale: 23 dicembre 2002; entrata in vigore: 1° gennaio 2003 - BU 2003, 2.
