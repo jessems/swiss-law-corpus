@@ -4,8 +4,8 @@ sr: "0.822.719.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1950/737_761_730"
 title: "Convenzione n. 81 dell'11 luglio 1947 concernente l'ispezione del lavoro nell'industria e nel commercio"
 lang: "it"
-version: "2004-10-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/737_761_730/20041022/it/pdf-a/fedlex-data-admin-ch-eli-cc-1950-737_761_730-20041022-it-pdf-a.pdf"
+version: "2008-01-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/737_761_730/20080109/it/pdf-a/fedlex-data-admin-ch-eli-cc-1950-737_761_730-20080109-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 16 giugno 19492
 Strumenti di ratifica depositati dalla Svizzera il 13 luglio 1949
 Entrata in vigore per la Svizzera il 13 luglio 19503
 
-(Stato 12 aprile 2005)
+(Stato 17 agosto 2008)
 
 Parte I
 Ispezione del Lavoro nell’Industria
@@ -553,7 +553,7 @@ Ispezione del lavoro nell’industria e nel commercio - Convenzione
 
 0.822.719.1
 
-Campo d'applicazione il 22 ottobre 2004
+Campo d’applicazione il 17 agosto 200811
 Stati partecipanti
 
 Ratifica
@@ -561,14 +561,13 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Entrata in vigore
-
 Albania
 Algeria
 Angola
 Antigua e Barbuda a
 Arabia Saudita
 Argentina
+Armenia
 Australia a b
 Austria
 Azerbaigian
@@ -600,10 +599,6 @@ Congo (Brazzaville)
 Congo (Kinshasa)
 Costa Rica
 Croazia
-Cuba
-Côte d'Ivoire
-Danimarca
-Dominica
 
 18 agosto
 19 ottobre
@@ -611,6 +606,7 @@ Dominica
 2 febbraio
 15 giugno
 17 febbraio
+17 dicembre
 24 giugno
 30 aprile
 9 agosto
@@ -639,6 +635,7 @@ Dominica
 1983 S
 1978
 1955
+2004
 1975
 1949
 2000
@@ -667,6 +664,7 @@ Dominica
 2 febbraio
 15 giugno
 17 febbraio
+17 dicembre
 24 giugno
 30 aprile
 9 agosto
@@ -695,6 +693,7 @@ Dominica
 1983
 1979
 1956
+2005
 1976
 1950
 2001
@@ -726,10 +725,6 @@ Dominica
 19 aprile
 2 giugno
 8 ottobre
-7 settembre
-5 giugno
-6 agosto
-28 febbraio
 
 1997
 1999
@@ -740,10 +735,6 @@ Dominica
 1968
 1960
 1991 S
-1954
-1987
-1958
-1983
 
 1° luglio
 20 dicembre
@@ -754,10 +745,6 @@ Dominica
 19 aprile
 2 giugno
 8 ottobre
-7 settembre
-5 giugno
-6 agosto
-28 febbraio
 
 1997
 1999
@@ -768,10 +755,14 @@ Dominica
 1969
 1961
 1991
-1955
-1988
-1959
-1984
+
+11
+
+Entrata in vigore
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
 13
 
 0.822.719.1
@@ -785,10 +776,15 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Cuba
+Côte d’Ivoire
+Danimarca
+Dominica
 Ecuador
 Egitto
 El Salvador
 Emirati Arabi Uniti
+Estonia
 Figi
 Finlandia
 Francia
@@ -824,16 +820,16 @@ Kazakstan
 Kenya
 Kirghizistan
 Kuwait
-Lesotho
-Lettonia
-Libano
-Liberia
-Libia
 
+7 settembre
+5 giugno
+6 agosto
+28 febbraio
 26 agosto
 11 ottobre
 15 giugno
 27 maggio
+1° febbraio
 19 aprile
 20 gennaio
 16 dicembre
@@ -869,20 +865,20 @@ Libia
 13 gennaio
 26 luglio
 23 novembre
-14 giugno
-25 luglio
-26 luglio
-25 marzo
-27 maggio
 
 14
 
 Entrata in vigore
 
+1954
+1987
+1958
+1983
 1975
 1956
 1995
 1982
+2005
 1974 S
 1950
 1950
@@ -918,16 +914,16 @@ Entrata in vigore
 1964 S
 2000
 1964
-2001
-1994
-1962
-2003
-1971
 
+7 settembre
+5 giugno
+6 agosto
+28 febbraio
 26 agosto
 11 ottobre
 15 giugno
 27 maggio
+1° febbraio
 19 aprile
 20 gennaio
 16 dicembre
@@ -963,16 +959,16 @@ Entrata in vigore
 13 gennaio
 26 luglio
 23 novembre
-14 giugno
-25 luglio
-26 luglio
-25 marzo
-27 maggio
 
+1955
+1988
+1959
+1984
 1976
 1957
 1996
 1983
+2006
 1974
 1951
 1951
@@ -1008,11 +1004,6 @@ Entrata in vigore
 1964
 2001
 1965
-2002
-1995
-1963
-2004
-1972
 
 Ispezione del lavoro nell’industria e nel commercio - Convenzione
 
@@ -1023,6 +1014,11 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Lesotho
+Lettonia
+Libano
+Liberia
+Libia
 Lituania
 Lussemburgo
 Macedonia
@@ -1035,6 +1031,7 @@ Marocco
 Mauritania
 Maurizio
 Moldova
+Montenegro
 Mozambico
 Niger
 Nigeria a
@@ -1060,14 +1057,13 @@ Russia
 Saint Vincent e Grenadine
 Salomone, Isole
 Senegal
-Serbia e Montenegro
-Sierra Leone a
-Singapore
-Siria
-Slovenia
-Spagna
-Sri Lanka
+Seicelle
 
+14 giugno
+25 luglio
+26 luglio
+25 marzo
+27 maggio
 26 settembre
 3 marzo
 17 novembre
@@ -1080,6 +1076,7 @@ Sri Lanka
 8 novembre
 2 dicembre
 12 agosto
+3 giugno
 6 giugno
 9 gennaio
 17 ottobre
@@ -1105,18 +1102,17 @@ Sri Lanka
 21 ottobre
 6 agosto
 22 ottobre
-24 novembre
-13 giugno
-25 ottobre
-26 luglio
-29 maggio
-30 maggio
-3 aprile
+28 ottobre
 
 0.822.719.1
 
 Entrata in vigore
 
+2001
+1994
+1962
+2003
+1971
 1994
 1958
 1991 S
@@ -1129,6 +1125,7 @@ Entrata in vigore
 1963
 1969 S
 1996
+2006
 1977
 1979
 1960 S
@@ -1154,14 +1151,13 @@ Entrata in vigore
 1998 S
 1985 S
 1962
-2000 S
-1961 S
-1965 S
-1960
-1992 S
-1960
-1956
+2005
 
+14 giugno
+25 luglio
+26 luglio
+25 marzo
+27 maggio
 26 settembre
 3 marzo
 17 novembre
@@ -1174,6 +1170,7 @@ Entrata in vigore
 8 novembre
 2 dicembre
 12 agosto
+3 giugno
 6 giugno
 9 gennaio
 17 ottobre
@@ -1199,14 +1196,13 @@ Entrata in vigore
 21 ottobre
 6 agosto
 22 ottobre
-18 agosto
-13 giugno
-25 ottobre
-26 luglio
-29 maggio
-30 maggio
-3 aprile
+28 ottobre
 
+2002
+1995
+1963
+2004
+1972
 1995
 1959
 1991
@@ -1219,6 +1215,7 @@ Entrata in vigore
 1964
 1969
 1997
+2007
 1978
 1980
 1960
@@ -1244,13 +1241,7 @@ Entrata in vigore
 1998
 1985
 1963
-1956
-1961
-1965
-1961
-1992
-1961
-1957
+2006
 15
 
 0.822.719.1
@@ -1264,6 +1255,13 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Serbia
+Sierra Leone a
+Singapore
+Siria
+Slovenia
+Spagna
+Sri Lanka
 Sudan
 Suriname
 Svezia
@@ -1271,8 +1269,10 @@ Svizzera
 Swaziland
 São Tomé e Príncipe
 Tanzania a
+Trinidad e Tobago
 Tunisia
 Turchia
+Ucraina
 Uganda a
 Ungheria
 Uruguay
@@ -1281,6 +1281,13 @@ Vietnam
 Yemen
 Zimbabwe
 
+24 novembre
+13 giugno
+25 ottobre
+26 luglio
+29 maggio
+30 maggio
+3 aprile
 22 ottobre
 15 giugno
 25 novembre
@@ -1288,8 +1295,10 @@ Zimbabwe
 5 giugno
 1° giugno
 30 gennaio
+17 agosto
 15 maggio
 5 marzo
+10 novembre
 4 giugno
 4 gennaio
 28 giugno
@@ -1298,17 +1307,15 @@ Zimbabwe
 29 luglio
 16 settembre
 
-*
-a
-b
-c
-
-d
-e
-f
-
 Entrata in vigore
 
+2000 S
+1961 S
+1965 S
+1960
+1992 S
+1960
+1956
 1970
 1976 S
 1949
@@ -1316,8 +1323,10 @@ Entrata in vigore
 1981
 1982 S
 1962 S
+2007
 1957
 1951
+2004
 1963 S
 1994
 1973
@@ -1326,6 +1335,13 @@ Entrata in vigore
 1976
 1993
 
+18 agosto
+13 giugno
+25 ottobre
+26 luglio
+29 maggio
+30 maggio
+3 aprile
 22 ottobre
 15 giugno
 25 novembre
@@ -1333,8 +1349,10 @@ Entrata in vigore
 5 giugno
 1° giugno
 30 gennaio
+17 agosto
 15 maggio
 5 marzo
+10 novembre
 4 giugno
 4 gennaio
 28 giugno
@@ -1343,6 +1361,13 @@ Entrata in vigore
 29 luglio
 16 settembre
 
+1956
+1961
+1965
+1961
+1992
+1961
+1957
 1971
 1976
 1950
@@ -1350,8 +1375,10 @@ Entrata in vigore
 1982
 1982
 1962
+2008
 1958
 1952
+2004
 1963
 1995
 1974
@@ -1360,25 +1387,40 @@ Entrata in vigore
 1977
 1994
 
+*
+
 Riserve e dichiarazioni, vedi qui appresso.
+
+a
+
 Questo Stato è parte alla Conv. esclusa la parte II.
-La conv. non è applicabile a Norfolk
+La conv. non è applicabile a Norfolk.
 Dal 22 mar. 1959 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una
 dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
 diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In
 virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS Hong
 Kong dal 1° lug. 1997.
-In base a una dichiarazione della Repubblica Popolare Cinese del 13 lug. 1999, la Convenzione è applicabile dal 20 dic. 1999 alla Regione amministrativa speciale (RAS) di Macao
+In base a una dichiarazione della Repubblica Popolare Cinese del 13 lug. 1999, la Convenzione è applicabile dal 20 dic. 1999 alla Regione amministrativa speciale (RAS) di Macao.
 La Conv. è applicabile alla Nouva-Caledonia senza modifica, dal 5 apr. 2000.
-Il 1° gen. 1986 l'isola di Aruba, che faceva parte delle Antille olandesi, ha ottenuto l'autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento ha effetti unicamente
+Il 1° gen. 1986 l’isola di Aruba, che faceva parte delle Antille olandesi, ha ottenuto l’autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento ha effetti unicamente
 sulle relazioni di diritto costituzionale interne al Regno.
+
+b
+c
+
+d
+e
+f
+
+16
+
+Ispezione del lavoro nell’industria e nel commercio - Convenzione
+
+0.822.719.1
 
 Riserve e dichiarazioni
 Regno Unito
 Il Governo del Regno Unito di Gran Bretagna e d’Irlanda del Nord dichiara che:
-
-16
-
 1)
 
 esso applicherà i disposti della Convenzione a condizione che concernano
@@ -1389,3 +1431,11 @@ l’industria, compresa l’industria mineraria e le officine delle aziende di t
 momentaneamente esso intende prevalersi delle disposizioni che consentano
 d’escludere dall’applicazione della Convenzione taluni stabilimenti e dichiara che non intende applicare i disposti della Convenzione alle aziende di trasporto oltre quanto previsto nel capoverso 1 di cui sopra, né agli stabilimenti
 commerciali.
+
+17
+
+0.822.719.1
+
+18
+
+Tutela dei lavoratori
