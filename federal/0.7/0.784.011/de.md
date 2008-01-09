@@ -4,8 +4,8 @@ sr: "0.784.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/597"
 title: "Änderungsurkunde vom 18. Oktober 2002 zu der von den Konferenzen der Bevollmächtigten in Kyoto 1994 und Minneapolis 1998 geänderten Konstitution der Internationalen Fernmeldeunion (mit Anlagen)"
 lang: "de"
-version: "2007-05-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/597/20070503/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-597-20070503-de-pdf-a.pdf"
+version: "2008-01-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/597/20080110/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-597-20080110-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Angenommen in Marrakesch am 18. Oktober 2002
 Schweizerische Ratifikationsurkunde hinterlegt am 17. Januar 2006
 Für die Schweiz in Kraft getreten am 17. Januar 2006
 
-(Stand am 3. Mai 2007)
+(Stand am 10. Januar 2008)
 
 (Konsolidierte Fassung)
 Präambel
@@ -2520,7 +2520,7 @@ Telefonie: Form des Fernmeldeverkehrs, die im Wesentlichen für den Austausch vo
 
 Internationale Fernmeldeunion - Änderung der Konstitution
 
-Geltungsbereich am 3. Mai 20077
+Geltungsbereich am 10. Januar 20087
 Vertragsstaaten
 
 Ratifikation
@@ -2532,6 +2532,7 @@ Afghanistan
 Ägypten
 Albanien
 Angola
+Argentinien*
 Australien
 Bahrain
 Belarus
@@ -2551,7 +2552,9 @@ Kanada
 Katar
 Kiribati
 Korea (Süd-)
+Kuwait
 Lettland
+Libyen
 Liechtenstein
 Litauen
 Luxemburg
@@ -2565,9 +2568,6 @@ Neuseeland
 Oman
 Österreich*
 Pakistan
-Panama
-Peru
-Ruanda
 
 5. November 2006
 8. Juli
@@ -2575,6 +2575,8 @@ Ruanda
 24. Juni
 2005
 10. November 2006 B
+6. August
+2007
 3. März
 2005
 20. September 2004
@@ -2608,7 +2610,10 @@ Ruanda
 2007 B
 5. Mai
 2004
+10. September 2007
 25. November 2005
+10. Juli
+2007
 13. April
 2006
 7. Dezember 2006
@@ -2622,7 +2627,7 @@ Ruanda
 15. September 2004
 29. Juli
 2004 B
-21. Juni
+21. Juli
 2006 B
 20. Juni
 2006
@@ -2632,12 +2637,6 @@ Ruanda
 2006
 10. Januar
 2007
-27. August
-2004
-18. Oktober
-2006
-5. Oktober
-2006
 
 5. November 2006
 8. Juli
@@ -2645,6 +2644,8 @@ Ruanda
 24. Juni
 2005
 10. November 2006
+6. August
+2007
 3. März
 2005
 20. September 2004
@@ -2679,7 +2680,10 @@ Ruanda
 2007
 5. Mai
 2004
+10. September 2007
 25. November 2005
+10. Juli
+2007
 13. April
 2006
 7. Dezember 2006
@@ -2693,7 +2697,7 @@ Ruanda
 15. September 2004
 29. Juli
 2004
-21. Juni
+21. Juli
 2006
 20. Juni
 2006
@@ -2703,12 +2707,6 @@ Ruanda
 2006
 10. Januar
 2007
-27. August
-2004
-18. Oktober
-2006
-5. Oktober
-2006
 
 7
 
@@ -2728,12 +2726,16 @@ Beitritt (B)
 
 Inkrafttreten
 
+Panama
+Peru
+Ruanda
 San Marino
 Saudi-Arabien
 Schweden
 Schweiz*
 Singapur
 Slowakei
+Slowenien
 Somalia
 Spanien*
 St. Kitts und Nevis
@@ -2746,6 +2748,12 @@ Usbekistan
 Vereinigte Arabische Emirate
 Vietnam
 
+27. August
+2004
+18. Oktober
+2006
+5. Oktober
+2006
 14. Februar
 2006
 20. September 2005
@@ -2756,6 +2764,7 @@ Vietnam
 2004
 15. März
 2004
+13. September 2007
 24. Juni
 2005 B
 16. Mai
@@ -2777,6 +2786,12 @@ Vietnam
 2005
 12. November 2003
 
+27. August
+2004
+18. Oktober
+2006
+5. Oktober
+2006
 14. Februar
 2006
 20. September 2005
@@ -2787,6 +2802,7 @@ Vietnam
 2004
 15. März
 2004
+13. September 2007
 24. Juni
 2005
 16. Mai

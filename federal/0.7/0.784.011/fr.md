@@ -4,8 +4,8 @@ sr: "0.784.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/597"
 title: "Instrument d'amendement à la Constitution de l'Union internationale des télécommunications telle qu'amendée par les Conférences de plénipotentiaires de Kyoto 1994 et de Minneapolis 1998, du 18 octobre 2002 (avec annexe)"
 lang: "fr"
-version: "2007-05-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/597/20070503/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-597-20070503-fr-pdf-a.pdf"
+version: "2008-01-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/597/20080110/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-597-20080110-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Adopté à Marrakech le 18 octobre 2002
 Instrument de ratification déposé par la Suisse le 17 janvier 2006
 Entré en vigueur pour la Suisse le 17 janvier 2006
 
-(Etat le 3 mai 2007)
+(Etat le 10 janvier 2008)
 
 (Version consolidée)
 Préambule
@@ -2624,7 +2624,7 @@ Télécommunications
 Téléphonie: Forme de télécommunication essentiellement destinée à
 l’échange d’informations sous la forme de parole.
 
-Champ d'application le 3 mai 20076
+Champ d’application le 10 janvier 20086
 Etats parties
 
 Ratification
@@ -2636,6 +2636,7 @@ Albanie
 Allemagne
 Angola
 Arabie Saoudite
+Argentine*
 Australie
 Autriche*
 Bahreïn
@@ -2657,13 +2658,12 @@ Indonésie
 Iraq
 Japon
 Kiribati
+Koweït
 Lettonie
+Libye
 Liechtenstein
 Lituanie
 Luxembourg
-Malaisie
-Malte
-Mexique
 
 5 novembre
 18 octobre
@@ -2671,6 +2671,7 @@ Mexique
 6 décembre
 10 novembre
 20 septembre
+6 août
 3 mars
 27 janvier
 20 septembre
@@ -2692,13 +2693,12 @@ Mexique
 8 février
 2 juillet
 10 janvier
+10 septembre
 25 novembre
+10 juillet
 13 avril
 7 décembre
 27 avril
-24 décembre
-6 avril
-18 octobre
 
 6
 
@@ -2712,6 +2712,7 @@ Entrée en vigueur
 2006
 2006 A
 2005
+2007
 2005
 2006
 2004
@@ -2733,13 +2734,12 @@ Entrée en vigueur
 2006 A
 2004
 2007 A
+2007
 2005
+2007
 2006
 2006
 2007
-2004
-2004
-2005
 
 5 novembre
 18 octobre
@@ -2747,6 +2747,7 @@ Entrée en vigueur
 6 décembre
 10 novembre
 20 septembre
+6 août
 3 mars
 27 janvier
 20 septembre
@@ -2768,13 +2769,12 @@ Entrée en vigueur
 8 février
 2 juillet
 10 janvier
+10 septembre
 25 novembre
+10 juillet
 13 avril
 7 décembre
 27 avril
-24 décembre
-6 avril
-18 octobre
 
 2006
 2006
@@ -2782,6 +2782,7 @@ Entrée en vigueur
 2006
 2006
 2005
+2007
 2005
 2006
 2004
@@ -2803,16 +2804,15 @@ Entrée en vigueur
 2006
 2004
 2007
+2007
 2005
+2007
 2006
 2006
 2007
-2004
-2004
-2005
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 Union internationale des télécommunications - Amendement à la Constitution
 
@@ -2821,6 +2821,9 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Malaisie
+Malte
+Mexique
 Moldova
 Monaco
 Monténégro
@@ -2837,6 +2840,7 @@ Saint-Kitts-et-Nevis
 Saint-Marin
 Singapour
 Slovaquie
+Slovénie
 Somalie
 Suède
 Suisse*
@@ -2845,9 +2849,12 @@ Trinité-et-Tobago
 Turquie
 Vietnam
 
+24 décembre
+6 avril
+18 octobre
 15 septembre
 29 juillet
-21 juin
+21 juillet
 20 juin
 25 octobre
 19 janvier
@@ -2861,6 +2868,7 @@ Vietnam
 14 février
 11 juin
 15 mars
+13 septembre
 24 juin
 22 décembre
 17 janvier
@@ -2875,6 +2883,9 @@ Vietnam
 
 Entrée en vigueur
 
+2004
+2004
+2005
 2004
 2004 A
 2006 A
@@ -2891,6 +2902,7 @@ Entrée en vigueur
 2006
 2004
 2004
+2007
 2005 A
 2003
 2006
@@ -2899,9 +2911,12 @@ Entrée en vigueur
 2006
 2003
 
+24 décembre
+6 avril
+18 octobre
 15 septembre
 29 juillet
-21 juin
+21 juillet
 20 juin
 25 octobre
 19 janvier
@@ -2915,6 +2930,7 @@ Entrée en vigueur
 14 février
 11 juin
 15 mars
+13 septembre
 24 juin
 22 décembre
 17 janvier
@@ -2925,6 +2941,9 @@ Entrée en vigueur
 
 2004
 2004
+2005
+2004
+2004
 2006
 2006
 2004
@@ -2939,6 +2958,7 @@ Entrée en vigueur
 2006
 2004
 2004
+2007
 2005
 2003
 2006
