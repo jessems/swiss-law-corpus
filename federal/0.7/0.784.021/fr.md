@@ -4,8 +4,8 @@ sr: "0.784.021"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/598"
 title: "Instrument d'amendement à la Convention de l'Union internationale des télécommunications telle qu'amendée par les Conférences de plénipotentiaires de Kyoto 1994 et de Minneapolis 1998, du 18 octobre 2002 (avec annexe)"
 lang: "fr"
-version: "2007-05-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/598/20070503/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-598-20070503-fr-pdf-a.pdf"
+version: "2008-01-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/598/20080110/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-598-20080110-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Adopté à Marrakech le 18 octobre 2002
 Instrument de ratification déposé par la Suisse le 17 janvier 2006
 Entré en vigueur pour la Suisse le 17 janvier 2006
 
-(Etat le 3 mai 2007)
+(Etat le 10 janvier 2008)
 
 (Version consolidée)
 
@@ -1222,9 +1222,6 @@ par procuration est interdit.
 
 (4) Le Comité peut adopter les dispositions internes qu’il juge nécessaires, conformes aux dispositions de la Constitution, de la présente
 Convention et du Règlement des radiocommunications. Ces dispositions sont publiées en tant que partie des Règles de procédure.
-Art. 11
-
-Commissions d’études des radiocommunications
 
 148
 
@@ -1255,6 +1252,8 @@ c) le fonctionnement des stations de radiocommunication;
 d) les aspects «radiocommunication» des questions relatives à la
 détresse et à la sécurité.
 
+Art. 11
+
 151
 
 152
@@ -1262,6 +1261,8 @@ détresse et à la sécurité.
 154
 
 18
+
+Commissions d’études des radiocommunications
 
 Union internationale des télécommunications - Amendement à la Convention
 
@@ -3555,7 +3556,7 @@ officielles hors du siège de l’Union.
 
 Télécommunications
 
-Champ d'application le 3 mai 20077
+Champ d’application le 10 janvier 20087
 Etats parties
 
 Ratification
@@ -3567,6 +3568,7 @@ Albanie
 Allemagne
 Angola
 Arabie Saoudite*
+Argentine*
 Australie
 Autriche*
 Bahreïn*
@@ -3588,7 +3590,9 @@ Indonésie*
 Iraq
 Japon
 Kiribati
+Koweït
 Lettonie
+Libye
 Liechtenstein*
 Lituanie
 Luxembourg
@@ -3598,9 +3602,6 @@ Mexique*
 Moldova
 Monaco
 Monténégro
-Nouvelle-Zélande
-Oman
-Ouzbékistan
 
 5 novembre
 18 octobre
@@ -3608,6 +3609,7 @@ Ouzbékistan
 6 décembre
 10 novembre
 20 septembre
+6 août
 3 mars
 27 janvier
 20 septembre
@@ -3629,7 +3631,9 @@ Ouzbékistan
 8 février
 2 juillet
 10 janvier
+10 septembre
 25 novembre
+10 juillet
 13 avril
 7 décembre
 27 avril
@@ -3638,10 +3642,7 @@ Ouzbékistan
 18 octobre
 15 septembre
 29 juillet
-21 juin
-20 juin
-25 octobre
-19 janvier
+21 juillet
 
 7
 
@@ -3655,6 +3656,7 @@ Entrée en vigueur
 2006
 2006
 2005
+2007
 2005
 2006
 2004
@@ -3676,7 +3678,9 @@ Entrée en vigueur
 2006 A
 2004
 2007 A
+2007
 2005
+2007
 2006
 2006
 2007
@@ -3686,9 +3690,6 @@ Entrée en vigueur
 2004
 2004 A
 2006 A
-2006
-2004
-2007 A
 
 5 novembre
 18 octobre
@@ -3696,6 +3697,7 @@ Entrée en vigueur
 6 décembre
 10 novembre
 20 septembre
+6 août
 3 mars
 27 janvier
 20 septembre
@@ -3717,7 +3719,9 @@ Entrée en vigueur
 8 février
 2 juillet
 10 janvier
+10 septembre
 24 novembre
+10 juillet
 13 avril
 7 décembre
 27 avril
@@ -3726,10 +3730,7 @@ Entrée en vigueur
 18 octobre
 15 septembre
 29 juillet
-21 juin
-20 juin
-25 octobre
-19 janvier
+21 juillet
 
 2006
 2006
@@ -3737,6 +3738,7 @@ Entrée en vigueur
 2006
 2006
 2005
+2007
 2005
 2006
 2004
@@ -3758,7 +3760,9 @@ Entrée en vigueur
 2006
 2004
 2007
+2007
 2005
+2007
 2006
 2006
 2007
@@ -3768,12 +3772,9 @@ Entrée en vigueur
 2004
 2004
 2006
-2006
-2004
-2007
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 Union internationale des télécommunications - Amendement à la Convention
 
@@ -3782,6 +3783,9 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Nouvelle-Zélande
+Oman
+Ouzbékistan
 Pakistan
 Panama
 Pérou
@@ -3792,6 +3796,7 @@ Saint-Kitts-et-Nevis
 Saint-Marin
 Singapour
 Slovaquie
+Slovénie
 Somalie
 Suède
 Suisse*
@@ -3800,6 +3805,9 @@ Trinité-et-Tobago
 Turquie
 Vietnam
 
+20 juin
+25 octobre
+19 janvier
 10 janvier
 27 août
 18 octobre
@@ -3810,6 +3818,7 @@ Vietnam
 14 février
 11 juin
 15 mars
+13 septembre
 24 juin
 22 décembre
 17 janvier
@@ -3824,6 +3833,9 @@ Vietnam
 
 Entrée en vigueur
 
+2006
+2004
+2007 A
 2007
 2004
 2006
@@ -3834,6 +3846,7 @@ Entrée en vigueur
 2006
 2004
 2004
+2007
 2005 A
 2003
 2006
@@ -3842,6 +3855,9 @@ Entrée en vigueur
 2006
 2003
 
+20 juin
+25 octobre
+19 janvier
 10 janvier
 27 août
 18 octobre
@@ -3852,6 +3868,7 @@ Entrée en vigueur
 14 février
 11 juin
 15 mars
+13 septembre
 24 juin
 1er janvier
 17 janvier
@@ -3860,6 +3877,9 @@ Entrée en vigueur
 3 mars
 1er janvier
 
+2006
+2004
+2007
 2007
 2004
 2006
@@ -3870,6 +3890,7 @@ Entrée en vigueur
 2006
 2004
 2004
+2007
 2005
 2004
 2006
