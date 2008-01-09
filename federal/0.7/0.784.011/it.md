@@ -4,8 +4,8 @@ sr: "0.784.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/597"
 title: "Strumento di emendamento alla Costituzione dell'Unione internazionale delle telecomunicazioni così come emendata dalle Conferenze di plenipotenziari di Kyoto 1994 e di Minneapolis 1998, del 18 ottobre 2002 (con annesso)"
 lang: "it"
-version: "2007-05-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/597/20070503/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-597-20070503-it-pdf-a.pdf"
+version: "2008-01-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/597/20080110/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-597-20080110-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Adottato a Marrakech il 18 ottobre 2002
 Ratificato con strumenti depositati dalla Svizzera il 17 gennaio 2006
 Entrato in vigore per la Svizzera il 17 gennaio 2006
 
-(Stato 3 maggio 2007)
+(Stato 10 gennaio 2008)
 
 (Versione consolidata)
 Preambolo
@@ -2500,7 +2500,7 @@ Telefonia: Mezzo di telecomunicazione essenzialmente destinato allo scambio di i
 
 Telecomunicazioni
 
-Campo d’applicazione il 3 maggio 20077
+Campo d’applicazione il 10 gennaio 20087
 Stati partecipanti
 
 Ratifica
@@ -2510,6 +2510,7 @@ Afghanistan
 Albania
 Angola
 Arabia Saudita
+Argentina*
 Australia
 Austria*
 Bahrein
@@ -2532,7 +2533,9 @@ Giappone
 Indonesia
 Iraq
 Kiribati
+Kuwait
 Lettonia
+Libia
 Liechtenstein
 Lituania
 Lussemburgo
@@ -2543,14 +2546,12 @@ Moldova
 Monaco
 Montenegro
 Nuova Zelanda
-Oman
-Pakistan
-Panama
 
 5 novembre
 24 giugno
 10 novembre
 20 settembre
+6 agosto
 3 marzo
 27 gennaio
 20 settembre
@@ -2573,7 +2574,9 @@ Panama
 3 febbraio
 8 febbraio
 10 gennaio
+10 settembre
 25 novembre
+10 luglio
 13 aprile
 7 dicembre
 27 aprile
@@ -2582,11 +2585,8 @@ Panama
 18 ottobre
 15 settembre
 29 luglio
-21 giugno
+21 luglio
 20 giugno
-25 ottobre
-10 gennaio
-27 agosto
 
 7
 
@@ -2598,6 +2598,7 @@ Entrata in vigore
 2005
 2006 A
 2005
+2007
 2005
 2006
 2004
@@ -2620,7 +2621,9 @@ Entrata in vigore
 2005
 2006 A
 2007 A
+2007
 2005
+2007
 2006
 2006
 2007
@@ -2631,14 +2634,12 @@ Entrata in vigore
 2004 A
 2006 A
 2006
-2004
-2007
-2004
 
 5 novembre
 24 giugno
 10 novembre
 20 settembre
+6 agosto
 3 marzo
 27 gennaio
 20 settembre
@@ -2661,7 +2662,9 @@ Entrata in vigore
 3 febbraio
 8 febbraio
 10 gennaio
+10 settembre
 25 novembre
+10 luglio
 13 aprile
 7 dicembre
 27 aprile
@@ -2670,19 +2673,17 @@ Entrata in vigore
 18 ottobre
 15 settembre
 29 luglio
-21 giugno
+21 luglio
 20 giugno
-25 ottobre
-10 gennaio
-27 agosto
 
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+DFAE (http://www.dfae.admin.ch/trattati).
 
 2006
 2005
 2006
 2005
+2007
 2005
 2006
 2004
@@ -2705,7 +2706,9 @@ DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 2006
 2006
 2007
+2007
 2005
+2007
 2006
 2006
 2007
@@ -2716,9 +2719,6 @@ DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 2004
 2006
 2006
-2004
-2007
-2004
 
 Unione internazionale delle telecomunicazioni – Emendamento alla Cost.
 
@@ -2727,6 +2727,9 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Oman
+Pakistan
+Panama
 Perù
 Qatar
 Ruanda
@@ -2735,6 +2738,7 @@ San Marino
 Singapore
 Siria
 Slovacchia
+Slovenia
 Somalia
 Spagna*
 Sudafrica
@@ -2745,6 +2749,9 @@ Turchia
 Uzbekistan
 Vietnam
 
+25 ottobre
+10 gennaio
+27 agosto
 18 ottobre
 22 dicembre
 5 ottobre
@@ -2753,6 +2760,7 @@ Vietnam
 11 giugno
 14 febbraio
 15 marzo
+13 settembre
 24 giugno
 16 maggio
 18 ottobre
@@ -2769,6 +2777,9 @@ Vietnam
 
 Entrata in vigore
 
+2004
+2007
+2004
 2006
 2004
 2006
@@ -2777,6 +2788,7 @@ Entrata in vigore
 2004
 2007
 2004
+2007
 2005 A
 2006
 2006
@@ -2787,6 +2799,9 @@ Entrata in vigore
 2007 A
 2003
 
+25 ottobre
+10 gennaio
+27 agosto
 18 ottobre
 22 dicembre
 5 ottobre
@@ -2795,6 +2810,7 @@ Entrata in vigore
 11 giugno
 14 febbraio
 15 marzo
+13 settembre
 24 giugno
 16 maggio
 18 ottobre
@@ -2805,6 +2821,9 @@ Entrata in vigore
 19 gennaio
 12 novembre
 
+2004
+2007
+2004
 2006
 2004
 2006
@@ -2813,6 +2832,7 @@ Entrata in vigore
 2004
 2007
 2004
+2007
 2005
 2006
 2006
@@ -2826,8 +2846,8 @@ Entrata in vigore
 Riserve e dichiarazioni.
 Le riserve e le dichiarazioni fatte al termine della Conferenza addizionale dei
 plenipotenziari dell’Unione internazionale delle telecomunicazioni sono parte integrante
-degli Atti finali della Conferenza. Esse non sono pubblicate nella RU. I testi francese,
-tedesco ed inglese possono essere ottenuti presso la Direzione del diritto internazionale
+degli Atti finali della Conferenza. Esse non sono pubblicate nella RU. Il testo, in francese,
+tedesco o inglese, può essere ottenuto presso la Direzione del diritto internazionale
 pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 37
