@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "720.21"
 title: "Verordnung des Regierungsrates zum Gesetz über das öffentliche Beschaffungswesen"
 lang: "de"
-version: "2004-04-01"
-source: "https://www.lexfind.ch/tolv/89816/de"
+version: "2008-01-11"
+source: "https://www.lexfind.ch/tolv/89821/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18115"
 format: "pdf"
 ---
@@ -53,7 +53,7 @@ Andere Vereinbarungen
 1) 720.1
 2) 720.2
 
-2/2004
+2/2010
 
 1
 
@@ -108,7 +108,7 @@ Auftragswertes von Bauwerken die Gesamtheit der Hoch- und Tiefbauarbeiten (Bauha
 Bei Vergaben im von Staatsverträgen nicht erfassten Bereich ist der
 Auftragswert pro Einzelauftrag massgebend. Es wird zwischen Bauhauptund Baunebengewerbe unterschieden.
 
-2/2004
+2/2010
 
 Öffentliches Beschaffungswesen - RRV
 
@@ -162,7 +162,7 @@ Im offenen Verfahren schreibt die Auftraggeberin oder der Auftraggeber
 den geplanten Auftrag öffentlich aus. Es können alle Anbieter ein Angebot
 einreichen.
 
-2/2004
+2/2010
 
 Offenes
 Verfahren
@@ -217,19 +217,19 @@ keine angemessene Alternative;
 4. die Einhaltung übergeordneter Grundsätze wie Geheimhaltung,
 Berufsgeheimnis oder Schutz der Persönlichkeit ist sonst nicht
 möglich;
+5. aufgrund unvorhersehbarer Ereignisse wird die Beschaffung so
+dringlich, dass kein offenes, selektives oder Einladungsverfahren
+durchgeführt werden kann;
 
-2/2004
+2/2010
 
 Öffentliches Beschaffungswesen - RRV
 
 720.21
 
-5.
+6.
 
-aufgrund unvorhersehbarer Ereignisse wird die Beschaffung so
-dringlich, dass kein offenes, selektives oder Einladungsverfahren
-durchgeführt werden kann;
-6. aufgrund unvorhersehbarer Ereignisse werden zur Ausführung oder
+aufgrund unvorhersehbarer Ereignisse werden zur Ausführung oder
 Abrundung eines zuvor in einem Verfahren gemäss dieser Verordnung vergebenen Auftrages zusätzliche Leistungen notwendig,
 deren Trennung vom ursprünglichen Auftrag aus technischen und
 wirtschaftlichen Gründen für die Auftraggeberin oder den Auftraggeber mit erheblichen Schwierigkeiten verbunden wäre. Der Wert der
@@ -256,10 +256,13 @@ Dies gilt insbesondere mit Bezug auf die Veröffentlichung einer
 Einladung an angemessen qualifizierte Anbieter zur Teilnahme. Zur
 Beurteilung ist eine unabhängige Jury einzusetzen;
 11. die Auftraggeberin oder der Auftraggeber beschafft Güter an Warenbörsen;
+12. die Auftraggeberin oder der Auftraggeber kann Güter im Rahmen
+einer günstigen, zeitlich befristeten Gelegenheit zu einem Preis
+beschaffen, der erheblich unter den üblichen Preisen liegt, insbesondere bei Liquidationsverkäufen.
 
 1) 720.2
 
-2/2004
+2/2010
 
 5
 
@@ -267,9 +270,6 @@ Beurteilung ist eine unabhängige Jury einzusetzen;
 
 Öffentliches Beschaffungswesen - RRV
 
-12. die Auftraggeberin oder der Auftraggeber kann Güter im Rahmen
-einer günstigen, zeitlich befristeten Gelegenheit zu einem Preis
-beschaffen, der erheblich unter den üblichen Preisen liegt, insbesondere bei Liquidationsverkäufen.
 Die Auftraggeberin oder der Auftraggeber erstellt einen Bericht über
 jeden im Staatsvertragsbereich freihändig vergebenen Auftrag. Dieser
 enthält:
@@ -314,28 +314,26 @@ folgende Angaben verlangen:
 1. Art und Umfang von Leistungen, die untervergeben werden sollen;
 2. Name und Sitz der an der Ausführung beteiligten Unternehmer;
 3. Nachweis der Eignung dieser Unternehmen.
+Die Auftraggeberin oder der Auftraggeber stellt vertraglich sicher, dass
+der Anbieter Dritte, denen er Aufträge weiterleitet, vertraglich verpflichtet, die Arbeitsschutzbestimmungen und die Arbeitsbedingungen sowie
+die Gleichbehandlung von Frau und Mann einzuhalten.
+2
 
 1) 720.1
 
 6
 
-2/2004
+2/2010
 
 Öffentliches Beschaffungswesen - RRV
-
-720.21
-
-Die Auftraggeberin oder der Auftraggeber stellt vertraglich sicher, dass
-der Anbieter Dritte, denen er Aufträge weiterleitet, vertraglich verpflichtet, die Arbeitsschutzbestimmungen und die Arbeitsbedingungen sowie
-die Gleichbehandlung von Frau und Mann einzuhalten.
-
-2
 
 § 19
 Personen und Unternehmen, die an der Vorbereitung der Unterlagen oder
 des Vergabeverfahrens derart mitgewirkt haben, dass sie die Vergabe zu
 ihren Gunsten beeinflussen können, dürfen sich am Verfahren nicht
 beteiligen.
+
+720.21
 
 Vorbefassung
 
@@ -363,12 +361,21 @@ und Daueraufträge, Zeitpunkt der Ausschreibung von Nebenarbeiten;
 4. Ausführungs- und Liefertermin;
 5. Sprache des Vergabeverfahrens;
 6. wirtschaftliche und technische Anforderungen sowie verlangte finanzielle Garantien und Angaben;
+7. Bezugsquelle und Preis der Unterlagen;
+8. Ort und Zeitpunkt der Einreichung der Angebote;
+9. Hinweis, ob der Auftrag dem GATT-Übereinkommen unterstellt ist.
+§ 22
+Die Ausschreibung erfolgt mindestens in deutscher Sprache.
 
-2/2004
+1
+
+2/2010
 
 Form
 
 Angaben
+
+Sprache
 
 7
 
@@ -376,19 +383,6 @@ Angaben
 
 Öffentliches Beschaffungswesen - RRV
 
-7.
-8.
-9.
-
-Sprache
-
-Bezugsquelle und Preis der Unterlagen;
-Ort und Zeitpunkt der Einreichung der Angebote;
-Hinweis, ob der Auftrag dem GATT-Übereinkommen unterstellt ist.
-
-§ 22
-1
-Die Ausschreibung erfolgt mindestens in deutscher Sprache.
 2
 Wird ein geplanter Auftrag im Staatsvertragsbereich nicht in französischer Sprache ausgeschrieben, muss der Ausschreibung zusätzlich eine
 Zusammenfassung in französischer Sprache beigefügt werden. Die Zusammenfassung enthält folgende Angaben:
@@ -400,7 +394,8 @@ Angebotsabgabe;
 2. Unterlagen
 Inhalt
 
-8
+Technische
+Spezifikationen
 
 § 23
 Die Ausschreibungsunterlagen enthalten mindestens:
@@ -410,29 +405,33 @@ Die Ausschreibungsunterlagen enthalten mindestens:
 4. Sprache der Angebote und Unterlagen;
 5. Ort und Zeitpunkt für die Einreichung eines Angebotes;
 6. Dauer der Verbindlichkeit des Angebotes;
-7. Einigungskriterien und zu erbringende Nachweise;
+7. Eignungskriterien und zu erbringende Nachweise;
 8. die erforderlichen technischen Spezifikationen;
 9. besondere Bedingungen betreffend Varianten, Teilangebote und Bildung von Losen;
 10. die Zuschlagskriterien in der Reihenfolge ihrer Gewichtung;
 11. Zahlungsbedingungen;
 12. den Hinweis auf die ausschliessliche Anwendbarkeit des schweizerischen Rechtes auf die Vertragsverhältnisse und auf den Gerichtsstand am Sitz des Auftraggebers oder der Auftraggeberin;
 13. die Hinweise auf das Einsichtsrecht sowie allfällige Konventionalstrafen gemäss den §§ 40 und 50.
-
-2/2004
-
-Öffentliches Beschaffungswesen - RRV
-
 § 24
 1
 Die technischen Spezifikationen werden
 1.
+2.
+
+8
 
 eher in Bezug auf den Nutzen der Leistung als in Bezug auf die
 Konstruktion umschrieben,
-2. auf der Grundlage von internationalen Normen und, wenn solche
+auf der Grundlage von internationalen Normen und, wenn solche
 fehlen oder im von Staatsverträgen nicht erfassten Bereich, von den
 in der Schweiz verwendeten technischen Normen definiert.
-2
+
+2/2010
+
+Öffentliches Beschaffungswesen - RRV
+
+720.21
+
 Anforderungen oder Hinweise in Bezug auf besondere Handelsmarken
 oder Handelsnamen, Patente, Muster oder Typen sowie auf einen
 bestimmten Ursprung oder Produzenten sind nur zulässig, wenn es keine
@@ -447,6 +446,8 @@ Wettbewerb ausschaltende Art und Weise von einer Firma, die ein
 geschäftliches Interesse an der Beschaffung haben könnte, Hinweise
 einholen oder annehmen, welche bei der Ausarbeitung der Spezifikationen
 für eine bestimmte Beschaffung verwendet werden können.
+2
+
 § 25
 1
 Die Auftraggeberinnen oder Auftraggeber beantworten innert kurzer
@@ -463,17 +464,24 @@ Diese Unterlagen dürfen ohne das Einverständnis des Anbieters oder
 ohne gesetzliche Grundlage weder genutzt noch an Dritte weitergeleitet
 oder diesen bekannt gemacht werden.
 
-2/2004
-
-720.21
-
-Technische
-Spezifikationen
-
 Auskünfte
 
 Vertraulichkeit
 und Urheberrechte
+
+3. Fristen
+§ 27
+1
+Die Auftraggeberin oder der Auftraggeber setzt die Fristen für die
+Anträge auf Teilnahme oder für die Einreichung der Angebote so fest,
+dass die Anbieter genügend Zeit zur Prüfung der Unterlagen sowie zur
+Ausarbeitung und zur Übermittlung des Antrags oder des Angebots haben.
+Sie oder er trägt dabei insbesondere der Komplexität des Auftrags und der
+Anzahl von Unteraufträgen Rechnung.
+
+2/2010
+
+Grundsatz
 
 9
 
@@ -481,8 +489,9 @@ und Urheberrechte
 
 Öffentliches Beschaffungswesen - RRV
 
-3. Fristen
-Grundsatz
+2
+Die Verlängerung einer Frist gilt für alle Anbieter und ist diesen
+gleichzeitig und rechtzeitig bekannt zu geben.
 
 Mindestfristen
 im von Staatsverträgen nicht
@@ -495,17 +504,6 @@ Ausnahmen
 
 10
 
-§ 27
-1
-Die Auftraggeberin oder der Auftraggeber setzt die Fristen für die
-Anträge auf Teilnahme oder für die Einreichung der Angebote so fest,
-dass die Anbieter genügend Zeit zur Prüfung der Unterlagen sowie zur
-Ausarbeitung und zur Übermittlung des Antrags oder des Angebots haben.
-Sie oder er trägt dabei insbesondere der Komplexität des Auftrags und der
-Anzahl von Unteraufträgen Rechnung.
-2
-Die Verlängerung einer Frist gilt für alle Anbieter und ist diesen
-gleichzeitig und rechtzeitig bekannt zu geben.
 § 28
 1
 Unter Vorbehalt von Absatz 2 dürfen die Fristen im von Staatsverträgen
@@ -529,20 +527,16 @@ Die Fristen gemäss § 29 können in folgenden Fällen verkürzt werden:
 Voraus erfolgt ist, welche die Angaben gemäss § 21 und den Hinweis
 enthält, dass sich interessierte Anbieter bei der bezeichneten Stelle zu
 melden haben und zusätzliche Auskünfte verlangt werden können;
+2. bis auf 24 Tage, wenn es sich um eine zweite oder eine weitere
+Ausschreibung von Aufträgen wiederkehrender Art handelt;
+3. bis auf 10 Tage in dringlichen Fällen, welche eine Einhaltung der
+Fristen gemäss § 29 unpraktikabel machen.
 
-2/2004
+2/2010
 
 Öffentliches Beschaffungswesen - RRV
 
-2.
-3.
-
 720.21
-
-bis auf 24 Tage, wenn es sich um eine zweite oder eine weitere
-Ausschreibung von Aufträgen wiederkehrender Art handelt;
-bis auf 10 Tage in dringlichen Fällen, welche eine Einhaltung der
-Fristen gemäss § 29 unpraktikabel machen.
 
 V. Eignung der Anbieterinnen und Anbieter
 § 31
@@ -580,27 +574,29 @@ informiert. Der Ausschluss aus der Liste richtet sich nach § 36 und muss
 schriftlich begründet werden.
 3
 
-1) 720.1
-
-2/2004
-
-11
-
-720.21
-
-Wirkung der
-Listen und des
-Zertifikats
-
-Öffentliches Beschaffungswesen - RRV
-
 § 33
-1
 Wird für bestimmte Arbeitsgattungen eine ständige Liste geführt, sind
 die Auftraggeberinnen oder Auftraggeber verpflichtet, bei der Vergabe
 entsprechender Aufträge im Einladungsverfahren sowie im selektiven
 oder offenen Verfahren von den Anbietern die Einreichung des gültigen
 Zertifikats gemäss § 32 Absatz 5 zu verlangen.
+
+1
+
+Wirkung der
+Listen und des
+Zertifikats
+
+1) 720.1
+
+2/2010
+
+11
+
+720.21
+
+Öffentliches Beschaffungswesen - RRV
+
 2
 Anbieter, die kein Zertifikat vorlegen, haben die für die Erlangung des
 Zertifikats erforderlichen Bescheinigungen und Angaben im Einzelfall mit
@@ -638,13 +634,7 @@ Vertraulichkeit des Angebots besteht,
 § 35
 1
 Die Angebote müssen, ausser im freihändigen Verfahren, bis zum Öffnungstermin verschlossen bleiben.
-
-2/2004
-
-Öffentliches Beschaffungswesen - RRV
-
-720.21
-
+2
 Die fristgerecht eingereichten Angebote im offenen oder selektiven Verfahren werden durch mindestens zwei die Auftraggeberin oder den Auftraggeber vertretende Personen geöffnet.
 3
 Über die Öffnung der Angebote wird ein Protokoll erstellt. Darin sind
@@ -652,7 +642,10 @@ mindestens die Namen der anwesenden Personen, die Namen der Anbieter, die Eingan
 4
 Allen Anbietern wird spätestens vom Zeitpunkt des Vergabeentscheides
 an auf Verlangen Einsicht in dieses Protokoll gewährt.
-2
+
+2/2010
+
+Öffentliches Beschaffungswesen - RRV
 
 § 36
 1
@@ -669,33 +662,40 @@ oder erheblich beeinträchtigen;
 6. sich bei der Produktion nicht an Vorschriften über den Umweltschutz
 hält, die mit denjenigen am Ort der Ausführung vergleichbar sind;
 7. sich in einem Konkursverfahren befindet;
-8. sich beruflich fehlverhalten hat und dies in einem gerichtlichen
-Verfahren festgestellt worden ist;
+8. 2) sich beruflich fehlverhalten hat und dies in einem gerichtlichen
+Verfahren oder durch Beschluss einer zuständigen sozialpartnerschaftlichen Kommission festgestellt worden ist;
 9. wesentliche Formerfordernisse verletzt hat, insbesondere durch
 Nichteinhaltung der Eingabefrist, fehlende Unterschrift, Unvollständigkeit des Angebots oder der verlangten Unterlagen oder Änderung
 der Ausschreibungsunterlagen;
 10. die Zusammensetzung der Arbeits- oder Bietergemeinschaft vor dem
 Abschluss des Vergabeverfahrens verändert hat;
 11. im Sinne von § 19 vorbefasst ist.
+2
+Bei der Vergabe von Aufträgen sind in den Schranken des Bundesgesetzes über den Binnenmarkt 3) nur Angebote von Anbietern zu berücksichtigen, welche die Arbeitsschutzbestimmungen sowie die Arbeitsbedingungen der Gesamtarbeitsverträge, der Normalarbeitsverträge oder bei
+deren Fehlen die branchenüblichen Vorschriften einhalten, die an den
+Orten gelten, wo die Arbeiten ausgeführt werden.
+§ 37
+Die Angebote werden nach einheitlichen Kriterien fachlich und rechnerisch geprüft. Es können Dritte als Sachverständige eingesetzt werden.
+2
+Offensichtliche Fehler, wie Rechnungs- oder Schreibfehler, werden
+berichtigt. Danach wird eine objektive Vergleichstabelle über die Angebote erstellt.
+1
+
+720.21
 
 Ausschlussgründe
 
-1) 720.1
+Prüfung
 
-2/2004
+1) 720.1
+2) Fassung gemäss RRV vom 8. Januar 2008.
+3) SR 943.02
+
+2/2010
 
 13
 
 720.21
-
-Öffentliches Beschaffungswesen - RRV
-
-Bei der Vergabe von Aufträgen sind in den Schranken des Bundesgesetzes über den Binnenmarkt 1) nur Angebote von Anbietern zu berücksichtigen, welche die Arbeitsschutzbestimmungen sowie die Arbeitsbedingungen der Gesamtarbeitsverträge, der Normalarbeitsverträge oder bei
-deren Fehlen die branchenüblichen Vorschriften einhalten, die an den
-Orten gelten, wo die Arbeiten ausgeführt werden.
-2
-
-Prüfung
 
 Erläuterungen
 
@@ -707,12 +707,7 @@ niedrige Angebote
 Gültigkeit
 der Offerten
 
-§ 37
-Die Angebote werden nach einheitlichen Kriterien fachlich und rechnerisch geprüft. Es können Dritte als Sachverständige eingesetzt werden.
-2
-Offensichtliche Fehler, wie Rechnungs- oder Schreibfehler, werden
-berichtigt. Danach wird eine objektive Vergleichstabelle über die Angebote erstellt.
-1
+Öffentliches Beschaffungswesen - RRV
 
 § 38
 1
@@ -735,17 +730,11 @@ Werden ungewöhnlich niedrige Angebote eingereicht, kann die Auftraggeberin oder
 Während der Dauer von Rechtsmittelverfahren ruhen die Fristen für die
 Gültigkeit einer Offerte.
 
-1) SR 943.02
+VII. Zuschlag des Auftrages
+Zuschlagskriterien
 
 14
 
-2/2004
-
-Öffentliches Beschaffungswesen - RRV
-
-720.21
-
-VII. Zuschlag des Auftrages
 § 42
 1
 Das wirtschaftlich günstigste Angebot erhält den Zuschlag. Es wird
@@ -753,12 +742,18 @@ ermittelt, indem verschiedene Kriterien berücksichtigt werden, insbesondere Ter
 Nachhaltigkeit, Lehrlingsausbildung, technischer Wert.
 2
 Der Zuschlag für weitgehend standardisierte Güter kann auch ausschliesslich nach dem Kriterium des niedrigsten Preises erfolgen.
+
+2/2010
+
+Öffentliches Beschaffungswesen - RRV
+
 § 43
 Die Auftraggeberin oder der Auftraggeber kann den Auftrag nur dann und
 insoweit aufteilen und an verschiedene Anbieter vergeben, wenn sie oder
 er dies in den Ausschreibungsunterlagen bekannt gemacht hat oder vor der
 Vergabe das Einverständnis der voraussichtlich zu Beauftragenden eingeholt hat.
 § 44
+1
 Die Auftraggeberin oder der Auftraggeber veröffentlicht mindestens im
 Amtsblatt und spätestens 72 Tage nach dem Zuschlag eine Bekanntmachung mit folgenden Angaben:
 1. Art des angewendeten Verfahrens;
@@ -768,9 +763,7 @@ Amtsblatt und spätestens 72 Tage nach dem Zuschlag eine Bekanntmachung mit folg
 5. Name und Adresse des berücksichtigten Anbieters;
 6. Preis des berücksichtigten Angebots.
 
-1
-
-Zuschlagskriterien
+720.21
 
 Aufteilung des
 Auftrages
@@ -784,20 +777,6 @@ Im von Staatsverträgen nicht erfassten Bereich kann die Bekanntmachung durch ei
 § 45
 Der Zuschlag kann unter den Voraussetzungen von § 36 widerrufen
 werden.
-
-2/2004
-
-Widerruf des
-Zuschlags
-
-15
-
-720.21
-
-Abbruch, Wiederholung und Neuauflage
-
-Öffentliches Beschaffungswesen - RRV
-
 § 46
 1
 Die Auftraggeberin oder der Auftraggeber kann das Verfahren aus
@@ -811,14 +790,27 @@ einhält;
 wegfallender Wettbewerbsverzerrungen günstigere Angebote zu erwarten sind;
 4. die eingereichten Angebote keinen wirksamen Wettbewerb garantieren;
 5. eine wesentliche Änderung des Projektes erforderlich wurde.
+
+Widerruf des
+Zuschlags
+
+Abbruch, Wiederholung und Neuauflage
+
 Den Anbietern wird der Abbruch, die Wiederholung oder die Neuauflage
 des Verfahrens sofort schriftlich und begründet mitgeteilt.
+
 2
+
+2/2010
+
+15
+
+720.21
 
 Eröffnung von
 Verfügungen
 
-16
+Öffentliches Beschaffungswesen - RRV
 
 § 47
 1
@@ -838,13 +830,14 @@ Angebots soweit dadurch nicht Rechtsvorschriften, öffentliche
 Interessen, berechtigte wirtschaftliche Interessen der Anbietenden
 oder der lautere Wettbewerb zwischen ihnen verletzt werden.
 
-2/2004
-
-Öffentliches Beschaffungswesen - RRV
-
-720.21
-
 VIII. Vollzug, Überwachung, Rechtsschutz
+Aufsicht
+
+Statistik
+
+Überwachung,
+Konventionalstrafe
+
 § 48
 Aufsichtsbehörde über die Auftraggeberinnen oder Auftraggeber ist das
 jeweils für den Sachbereich zuständige Departement. Die Oberaufsicht
@@ -863,6 +856,14 @@ die Anbieter die Einhaltung nachzuweisen.
 Zur Absicherung kann die Auftraggeberin oder der Auftraggeber im
 Vertrag eine angemessene Konventionalstrafe festlegen, sofern dies in den
 Ausschreibungsunterlagen angekündigt wurde.
+1) 720.1
+
+16
+
+2/2010
+
+Öffentliches Beschaffungswesen - RRV
+
 § 51
 1
 Soweit nicht weitergehende Bestimmungen bestehen, werden die Vergabeakten während dreier Jahre nach dem rechtsgültigen Abschluss des
@@ -877,23 +878,17 @@ Zu den Vergabeakten gehören:
 6. das berücksichtigte Angebot;
 7. Berichte über im Staatsvertragsbereich freihändig vergebene Aufträge
 gemäss § 15 Absatz 2.
-
-Aufsicht
-
-Statistik
-
-Überwachung,
-Konventionalstrafe
-
-Archivierung
-
-1) 720.1
-
-2/2004
-
-17
+§ 52 1)
+In freihändigen Vergabeverfahren nach § 11 Absatz 3 und § 15 werden
+keine selbständig anfechtbaren Verfügungen gemäss Artikel 15 Absatz 1bis
+Buchstaben a, d und e IVöB 2) erlassen.
+§ 53
+Das Verwaltungsgericht stellt eine Ausfertigung ihrer im Anwendungsbereich der IVöB 2) und des Gesetzes 3) gefällten Urteile in anonymisierter
+Form dem Departement für Bau und Umwelt zu.
 
 720.21
+
+Archivierung
 
 Anfechtbare
 Entscheide
@@ -902,25 +897,7 @@ Zustellung von
 Entscheiden des
 Verwaltungsgerichtes
 
-Öffentliches Beschaffungswesen - RRV
-
-§ 52
-Anfechtbare Entscheide nach § 4 Absatz 1 des Gesetzes 1) sind bei Vergabeverfahren für Aufträge ab Fr. 50 000.– zu erlassen.
-§ 53
-Das Verwaltungsgericht stellt eine Ausfertigung ihrer im Anwendungsbereich der IVöB 2) und des Gesetzes 1) gefällten Urteile in anonymisierter
-Form dem Departement für Bau und Umwelt zu.
-
 IX. Übergangs- und Schlussbestimmungen
-Anwendung
-bisherigen
-Rechtes
-
-Aufhebung
-bisherigen
-Rechtes
-
-Inkrafttreten
-
 § 54
 Vergabeverfahren werden nach bisherigem Recht durchgeführt, wenn vor
 dem Inkrafttreten dieser Verordnung:
@@ -929,16 +906,36 @@ dem Inkrafttreten dieser Verordnung:
 § 55
 Die Verordnung des Regierungsrates zum Gesetz über das öffentliche
 Beschaffungswesen vom 10. Juni 1997 wird aufgehoben.
+
+Anwendung
+bisherigen
+Rechtes
+
+Aufhebung
+bisherigen
+Rechtes
+
+1) Fassung gemäss RRV vom 8. Januar 2008.
+2) 720.1
+3) 720.2
+
+2/2010
+
+17
+
+720.21
+
+Inkrafttreten
+
+18
+
+Öffentliches Beschaffungswesen - RRV
+
 § 56
 Das Gesetz betreffend die Änderung des Gesetzes über das öffentliche
 Beschaffungswesen vom 3. Dezember 2003 sowie diese Verordnung treten auf den 1. April 2004 in Kraft.
 
-1) 720.2
-2) 720.1
-
-18
-
-2/2004
+2/2010
 
 720.21
 
@@ -1051,7 +1048,7 @@ Baugrubenaushub
 
 Baumeisterarbeiten
 
-2/2004
+2/2010
 
 19
 
@@ -1185,4 +1182,4 @@ Entwässerung und Wasserversorgung
 
 Werkleitungen und Kanalisationen
 
-2/2004
+2/2010
