@@ -1,206 +1,222 @@
 ---
 jurisdiction: "TI"
 number: "873.110"
-title: "Regolamento di applicazione della legge concernente il promovimento, il coordinamento ed il sussidiamento delle attività sociali a favore delle persone anziane del 25 giugno 1973"
+title: "Regolamento della legge concernente il promovimento, il coordinamento e il sussidiamento delle attività sociali a favore delle persone anziane del 25 giugno 1973"
 lang: "it"
-version: "2004-10-22"
-source: "https://www.lexfind.ch/tolv/119638/it"
+version: "2008-01-11"
+source: "https://www.lexfind.ch/tolv/119653/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21686"
 format: "pdf"
 ---
 
+6.4.5.1.1: R della legge concernente il promovimento, il coordinamento e il sussidiamento delle attività
+sociali a favore delle persone anziane del 25 giugno 1973 - 8 gennaio 2008
+
 6.4.5.1.1
 Regolamento
-di applicazione della legge concernente
-il promovimento, il coordinamento ed il sussidiamento delle
-attività sociali a favore delle persone anziane del 25 giugno 1973
-(del 26 febbraio 1980)
+della legge concernente il promovimento, il coordinamento
+e il sussidiamento delle attività sociali a favore
+delle persone anziane del 25 giugno 1973
+(dell’8 gennaio 2008)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-visto l’art. 21 della Legge concernente il promovimento, il coordinamento ed il sussidiamento delle attività
-sociali a favore delle persone anziane del 25 giugno 1973 (qui abbreviata legge cantonale) e successiva
-modificazione del 21 novembre 1978,
+visto l’art. 21 della Legge concernente il promovimento, il coordinamento e il sussidiamento delle attività
+sociali a favore delle persone anziane del 25 giugno 1973 (di seguito: legge anziani)
 d e c r e t a :
 Capitolo I
-Norme diverse
-A. Dipartimento competente1)
-1Il Dipartimento delle opere sociali3) (qui abbreviato Dipartimento) è incaricato dell’applicazione
-Art. 12)
-della legge cantonale e dei relativi decreti e regolamento.
-2Il Dipartimento si avvale della collaborazione della Sezione degli istituti e dell’aiuto domiciliare e dell’Uﬃcio
-d’attività sociali.
-B. Sussidi:
-I. In generale4)
-Art. 25)
-I sussidi per la costruzione, la ricostruzione, l’ampliamento, l’ammodernamento, di case di riposo
-e di appartamenti (in seguito denominati istituti), l’acquisto di terreni e di ediﬁci idonei, di attrezzature ed
-arredamento, l’istituzione e la gestione di servizi ambulatoriali e domiciliari di assistenza specialistica, di
-aiuto infermieristico, terapeutico, domestico e ricreativo, le prestazioni di cura assicurate dal famigliare e la
-creazione di soluzioni individuali sono concessi se le attività cui sono riferiti rientrano nel quadro della
-pianificazione regionale e le opere proposte soddisfano le direttive tecniche emanate dal Dipartimento.
-II. Categorie di istituti6)
-Art. 3
-Gli istituti al beneficio del sussidio si distinguono in:
-a) case di riposo che costituiscono un complesso assistenziale a disposizione delle persone anziane del
-Comune o di Comuni viciniori. Le case di riposo devono garantire assistenza agli ospiti aﬀetti da
-malattie proprie dell’età e ai quali dovrà possibilmente essere evitato il trasferimento in altro istituto
-fuori Comune;
+Competenze
+Dipartimento della sanità e della socialità
+1
+Art. 1
+Il Dipartimento della sanità e della socialità (in seguito: Dipartimento) applica la legge anziani e
+il suo regolamento; esso si avvale della Divisione dell’azione sociale e delle famiglie (in seguito: Divisione),
+della Sezione del sostegno agli enti e attività sociali (in seguito: Sezione) e dell’Uﬃcio degli anziani (in
+seguito: Ufficio).
+2
+Il Dipartimento è in particolare competente a:
+a) emanare e revocare le decisioni di riconoscimento ai fini del sussidiamento;
 b)
-appartamenti raggruppati in ediﬁci con servizi comuni, atti a permettere all’anziano di condurre vita
-indipendente beneficiando anche delle necessarie prestazioni assistenziali.
-III. Condizioni7)
+coordinare a livello strategico le risorse e le prestazioni previste dalla legge come elementi di un
+sistema di servizi territoriali sanitari e sociosanitari a favore delle persone anziane;
+c) emanare le direttive sulle rette e stabilire la retta minima.
+Divisione dell’azione sociale e delle famiglie
+Art. 2
+La Divisione è competente a:
+a)
+rilevare i bisogni esistenti, prospettare l’oﬀerta e l’ordine di priorità degli interventi come base della
+pianificazione cantonale;
+b) definire le prestazioni negoziate attraverso i contratti di prestazione.
+Sezione del sostegno agli enti e attività sociali
+Art. 3
+La Sezione è competente a:
+a) realizzare gli obiettivi della pianificazione cantonale;
+b) stipulare i contratti di prestazione;
+c)
+concedere i sussidi per la costruzione, ricostruzione, ampliamento e ammodernamento ﬁno a fr.
+100’000.--;
+d) assicurare la necessaria consulenza ai Comuni e agli enti pubblici e privati per la realizzazione delle
+attività sociali a favore delle persone anziane previste dalla legge.
+Ufficio degli anziani
 Art. 4
-Per l’acquisto di terreni e di edifici e per la costruzione di nuovi istituti devono essere osservate le
-norme seguenti:
-a) l’ubicazione non deve essere discosta dal centro abitato né dalla zona servita da mezzi pubblici;
-b) la superﬁcie del terreno deve essere di regola di mq 60 per posto-letto, possibilmente pianeggiante,
-con buona insolazione e di facile accesso;
-c) la costruzione deve essere architettonicamente sobria, aderente al contesto ambientale e ai criteri di
-economicità e razionalità;
-d) la capienza degli istituti non dovrà di regola superare i 100 posti-letto;
-e) le case di riposo sono composte di camere per singoli e per coniugi e devono disporre, in genere, oltre
-ai locali per i servizi comunitari, di un reparto di assistenza con camera a più letti ﬁno ad un massimo di
-4. Gli appartamenti sono composti di 1 o 2 locali provvisti di cucina e servizi igienici indipendenti.
-IV. Limiti8)
-Art. 5
-Il sussidio è limitato alle opere votate dal Gran Consiglio o dal Consiglio di Stato e non può
-estendersi ad opere aggiuntive realizzate nel corso della costruzione, ricostruzione, ampliamento e
-ammodernamento di istituti.
-
-Può essere fatta eccezione per lavori suppletori di provata utilità, riservato il consenso preliminare della
-competente autorità cantonale.
-Aumenti della spesa preventivata eccedenti fr. 100 000.- dovuti alle variazioni dell’indice medio dei costi
-devono essere immediatamente annunciati.
-V. Sussidio per esercizio 9)
-1Sono assunti dal Cantone, con decisione della Sezione degli istituti e dell’aiuto domiciliare, i
-Art. 6
-costi eﬀettivi di esercizio documentati dai dati redatti in base al piano contabile e con le deduzioni
-specificate all’art. 6 cpv. 2 della legge.10)
-2In particolare sono assunti:
-a) gli stipendi del personale, approvati dal Dipartimento, al massimo nella misura corrisposta dallo Stato ai
-suoi dipendenti con funzione analoga;
-b) gli oneri per le prestazioni mediche nei limiti stabiliti dal Dipartimento;
-c) le prestazioni ordinarie versate a enti assicurativi o di previdenza a favore del personale nella misura
-massima prevista dallo Stato per i suoi dipendenti;
-d) le spese comprovate e riconosciute di manutenzione e riparazione degli stabili;
-e) gli interessi passivi di gestione effettivamente versati a terzi.
-3Agli Enti privati possono essere riconosciuti, tenuto conto della loro situazione ﬁnanziaria, gli interessi
-ipotecari e gli ammortamenti ipotecari effettivamente versati a terzi nella misura massima del 3% annuo.
-4Contro la decisione della Sezione degli istituti e dell’aiuto domiciliare può essere interposto reclamo ai
-sensi dell’art. 4 cpv. 3 della Legge concernente le competenze organizzative del Consiglio di Stato e dei
-suoi Dipartimenti del 25 giugno 1928.11)
-VI. Partecipazione dei Comuni
-1. all’onere a carico dello
-Stato (Art. 6b cpv. 1 e 2 L anziani)12)
-1Il contributo dei Comuni per ciascun ospite domiciliato è dato dal prodotto della percentuale a
-Art. 713)
-carico dei Comuni, stabilita dal Consiglio di Stato, moltiplicata per la media dei costi per giornata di
-presenza; la media è stabilita separatamente per le case con soli appartamenti e per gli altri Istituti, mentre
-le giornate di presenza di ospiti in appartamenti ubicati all’interno di case per anziani sono conteggiate nella
-misura della metà14).
-2Il Consiglio di Stato stabilisce annualmente la percentuale a carico dei Comuni.
-2. all’onere a carico dell’ente proprietario di un istituto
-(Art. 6b cpv. 3 e 4 L anziani)
-a) Principio15)
-Art. 816)
-La quota di rimborso degli oneri d’investimento a carico degli enti pubblici proprietari di un
-istituto viene fatturata per giornata di occupazione del posto letto da parte di ciascun ospite domiciliato.
-b) Parametri:
-ba) onere d’investimento17)
-Art. 918) 1Per onere d’investimento a carico dell’ente proprietario si intende la somma dell’ammortamento
-e interessi annuali, dedotti eventuali affitti incassati per la locazione a terzi di spazi all’interno della Casa.
-2L’ammortamento ipotecario annuo è ﬁssato al 3% del costo netto di costruzione o ristrutturazione; detto
-costo si ottiene deducendo dal costo eﬀettivo, senza considerare gli interessi di costruzione, i sussidi
-cantonali e federali e le donazioni.
-3Gli interessi passivi ipotecari vengono conteggiati sulla diﬀerenza tra il costo netto di costruzione e un
-ammortamento del 3% per ogni anno di esercizio già eﬀettuato; dagli stessi vengono dedotti eventuali aiuti
-LIM concessi sotto forma di agevolazioni sugli interessi.
-bb) quota giornaliera19)
-1La quota giornaliera di rimborso (art. 8) si ottiene dividendo l’onere d’investimento a carico
-Art. 1020)
-dell’ente proprietario della Casa per Anziani per il numero delle giornate di presenza annuali potenziali.
-2Il numero delle giornate di presenza annuale potenziali si ottiene moltiplicando il numero di posti-letto
-dell’istituto per 365.
-C. Servizio ambulatoriale e domiciliare
-I. Consorzi comunali21)
-Art. 1122)
-L’istituzione di Consorzi d’uﬃcio o su istanza di un Comune per i servizi ambulatoriali e
-domiciliari è regolata dalla Legge sul consorziamento dei Comuni.
-
-b) comprensorio di attività23)
-Art. 1224)
-Il Dipartimento delimita il comprensorio di attività dei Consorzi per i servizi ambulatoriali e
-domiciliari considerando le esigenze di ogni regione in rapporto al numero delle persone anziane e alla
-distanza tra i Comuni.
-III. Assunzione del personale 25)
-Art. 1326)
-L’assunzione del personale sanitario e sociale per i servizi ambulatoriali e domiciliari è
-subordinata al consenso della Sezione degli istituti e dell’aiuto domiciliare.
-Capitolo II
-Requisiti ed organizzazione interna degli istituti
-A. Riconoscimento27)
-1L’erogazione dei sussidi è subordinata al riconoscimento della conformità degli istituti alle
-Art. 1428)
-disposizioni della legge cantonale e di questo regolamento. Il riconoscimento è rilasciato dal Dipartimento.
-2Gli istituti esistenti che intendono ottenere il riconoscimento devono formulare istanza scritta corredata dai
-seguenti documenti:
-a) statuto:
-b) bilanci patrimoniali e conti d’esercizio;
-c) elenco degli ospiti indicante l’età e il loro ultimo domicilio;
-d) elenco del personale e rispettiva qualifica;
-e) relazione sull’attività svolta.
-3Gli istituti di nuova creazione devono presentare preventiva domanda di riconoscimento allegando:
-a) statuto;
-b) bilanci patrimoniali e preventivo d’esercizio;
-c) relazione sulle strutture logistiche dell’istituto;
+L’Ufficio degli anziani:
+a) prepara e sostiene la stipulazione e assicura il monitoraggio dei contratti di prestazione;
+b)
+esercita il controllo ﬁnanziario sugli istituti nonché il controllo e la promozione della qualità delle
+prestazioni da essi erogate;
+c) collabora alla realizzazione degli obiettivi della pianificazione cantonale;
 d)
-indicazione del numero dei posti-letto, della provenienza degli ospiti, del numero del personale da
-assumere con qualifica e funzioni.
-B. Requisiti
-I. Ospiti29)
-Art. 1530) 1Gli istituti devono accogliere nel limite delle possibilità logistiche le persone ultrasessantenni
-proposte dalla Sezione degli istituti e dell’aiuto domiciliare e provenienti di regola dal Comune o dai Comuni
-compresi nella zona di influenza determinata dalla pianificazione regionale.
-2In collaborazione con le direzioni l’Ufficio d’attività sociali coordina le ammissioni negli istituti riconosciuti.
-3Contro la decisione della Sezione degli istituti e dell’aiuto domiciliare può essere interposto reclamo ai
-sensi dell’art. 4 cpv. 3 della Legge concernente le competenze organizzative del Consiglio di Stato e dei
-suoi Dipartimenti del 25 giugno 1928.
-II. Personale
-1. in generale31)
-Art. 1632)
-Gli istituti devono disporre, secondo le norme di legge, di personale direttivo, paramedico e
-assistenziale in numero sufficiente e con i requisiti morali e professionali richiesti dall’attività da svolgere.
-2. in particolare:
-a) nomina del direttore
-aa) caratteristiche33)
-Art. 1734) 1Il Direttore dell’istituto riconosciuto deve possedere la formazione, l’esperienza e le attitudini
-necessarie al buon funzionamento dell’istituto.
-2I titoli di studio che i candidati devono possedere sono decisi, a dipendenza della funzione dell’istituto,
-dalla Sezione degli istituti e dell’aiuto domiciliare, sentita la Commissione consultiva di cui all’art. 15 della
-legge.
-ab) procedura35)
-1L’amministrazione dell’istituto che intende nominare il direttore deve pubblicare l’avviso di
-Art. 1836)
-concorso sul Foglio Uﬃciale del Cantone Ticino; è fatta eccezione per istituti di proprietà o diretti da
-Congregazioni religiose per la nomina di un religioso alla funzione di direttore.
-2L’amministrazione dell’istituto procede alla nomina del direttore considerando in ogni caso solo i candidati
-ritenuti idonei dalla Sezione degli istituti e dell’aiuto domiciliare, sentito il parere della Commissione
+collabora ad assicurare la necessaria consulenza ai Comuni e agli enti pubblici e privati per la
+realizzazione delle attività sociali a favore delle persone anziane previste dalla legge.
+Capitolo II
+Sussidiamento
+A. Istituti
+Art. 5
+Possono beneficiare dei sussidi i seguenti istituti:
+a)
+strutture medicalizzate per anziani parzialmente o totalmente non autosuﬃcienti che manifestano un
+bisogno di cura, assistenza e sostegno in un ambiente protetto e comunitario;
 
-consultiva.
-3La decisione di nomina deve essere ratificata per la sua validità dal Consiglio di Stato.
-b) assunzione del personale di assistenza 37)
-Art. 1938)
-L’assunzione del personale che presta assistenza igienico-sanitaria e sociale agli ospiti
-soggetta a preventiva veriﬁca dei titoli di studio e delle esperienze di lavoro da parte della Sezione degli
-istituti e dell’aiuto domiciliare.
+b)
+
+appartamenti protetti per anziani autosuﬃcienti o parzialmente non autosuﬃcienti che manifestano un
+bisogno di presa a carico in un ambiente protetto.
+
+B. Riconoscimento
+I. Requisiti
+1. In generale
+1
+Art. 6
+L’erogazione dei sussidi è subordinata al riconoscimento della conformità degli istituti alle
+disposizioni della legge anziani e del regolamento.
+2
+Per essere riconosciuti, oltre le condizioni poste dall’art. 4 della legge, gli istituti devono essere in possesso
+dell’autorizzazione d’esercizio ai sensi della Legge sulla promozione della salute e il coordinamento
+sanitario.
+2. Organizzazione degli istituti
+a) Ospiti
+1
+Art. 7
+Gli istituti devono accogliere, nel limite dei posti riconosciuti, le persone parzialmente o
+totalmente non autosufficienti:
+a) in età che dà diritto a una rendita di vecchiaia ai sensi della LAVS,
+b) che necessitano di cura, assistenza e sostegno,
+per le quali non sia possibile o indicata l’assistenza e la cura a domicilio.
+2
+La Sezione può concedere deroghe rispetto alla lettera a.
+b) Personale
+Art. 8
+Gli istituti devono disporre di personale adeguato, sul piano quantitativo, della preparazione
+professionale, delle conoscenze empiriche e delle capacità relazionali, necessarie per garantire
+l’erogazione delle prestazioni conformemente ai livelli di qualità dichiarati, prescritti dalle normative in
+materia o specificamente definiti nel contratto di prestazione.
+c) Direttore
+1
+Art. 9
+Il Direttore dell’istituto riconosciuto deve possedere la formazione, l’esperienza e le attitudini
+necessarie al buon funzionamento dell’istituto.
+2
+L’amministrazione dell’istituto che intende nominare il direttore deve pubblicare il bando di concorso sul
+Foglio Ufficiale del Cantone Ticino.
+3
+Il bando di concorso deve essere preventivamente approvato dalla Sezione.
+4
+L’amministrazione dell’istituto procede alla nomina del direttore considerando solo i candidati ritenuti idonei
+dalla Sezione.
+5
+La decisione di nomina deve essere ratificata per la sua validità dal Consiglio di Stato.
+II. Istanza e procedura
+Art. 10
+L’Uﬃcio anziani stabilisce le modalità di presentazione dell’istanza di riconoscimento, i termini e
+la documentazione necessaria.
+C. Sussidi per la costruzione
+Art. 11
+I sussidi per la costruzione, la ricostruzione, l’ampliamento, l’ammodernamento, compresi le
+attrezzature e l’arredamento di base, come pure l’acquisto di terreni e di edifici idonei, sono concessi se:
+a) le attività svolte rientrano nel quadro della pianificazione cantonale e
+b) le opere proposte soddisfano le direttive tecniche emanate dal Dipartimento.
+D. Sussidi per l’esercizio
+I. Determinazione del contributo globale
+1
+Art. 12
+Possono rientrare nei costi computati ai ﬁni del calcolo del contributo globale solo i costi
+funzionali al perseguimento degli scopi previsti dalle disposizioni della legge e del regolamento.
+2
+Il contributo globale è strutturato in una parte standard e in una parte individualizzata. La parte standard è
+calcolata sulla base dei costi-obiettivo delle prestazioni deﬁniti dall’Uﬃcio per il settore, che possono essere
+diﬀerenziati per gruppi di istituti paragonabili per dimensione e per livelli qualitativi delle prestazioni erogate.
+La parte individualizzata considera i generi di costo non standardizzabili e tiene conto di particolari
+situazioni di singoli istituti.
+3
+I costi del personale sono considerati al massimo nella misura riconosciuta dallo Stato ai suoi dipendenti
+con funzione analoga.
+4
+Agli enti privati possono essere riconosciuti, tenuto conto della loro situazione finanziaria:
+a)
+gli interessi ipotecari e il rimborso del debito ipotecario versati a terzi. Gli interessi ipotecari non
+possono essere superiori a quanto applicato dalla Banca dello Stato per le ipoteche di 1° grado al
+momento della stipulazione del contratto con l’istituto di credito, mentre il rimborso del debito ipotecario
+
+b)
+
+può essere riconosciuto nella misura massima del 3% sul valore iniziale del debito riconosciuto;
+le quote di rimborso annuale di un prestito cantonale o federale agevolato ai sensi della LIM.
+
+II. Adeguamento del contributo globale
+1
+Art. 13
+Al ﬁne di mantenere la correlazione tra sussidio, quantità e qualità delle prestazioni, evitare
+eﬀetti perversi connessi con la gestione dei ricavi e consentire la presa in considerazione di eventi esogeni
+rispetto alla gestione dell’istituto, il contratto di prestazione può prevedere adeguamenti del contributo
+globale.
+2
+Tali adeguamenti verranno regolati ﬁnanziariamente nell’esercizio successivo rispetto a quello in cui
+avviene la loro definizione.
+III. Garanzie di equilibrio finanziario
+1
+Art. 14
+Gli istituti adottano le misure necessarie a sostenere l’equilibrio ﬁnanziario di medio e lungo
+periodo. Essi si dotano di strumenti adeguati quali la costituzione di un fondo di riserva per la copertura dei
+rischi aziendali.
+2
+Il contratto di prestazione definisce le modalità di costituzione e di utilizzo di tali garanzie.
+IV. Contratto di prestazione
+1. Forma
+Art. 15
+Il contributo globale è stabilito annualmente mediante stipulazione di un contratto di prestazione
+in forma scritta.
+2. Contenuto
+1
+Art. 16
+Il contratto annuale stabilisce le condizioni e gli obiettivi quantitativi e qualitativi alla base del
+calcolo del contributo globale.
+2
+Esso indica il numero di posti letto riconosciuti.
+3. Versamento del sussidio
+Art. 17
+Il contributo globale è versato nell’anno di esercizio in rate definite dal contratto.
+E. Partecipazione dei Comuni all’onere
+a carico dell’ente proprietario di un istituto
+Art. 18
+Richiamato l’art. 6 lett. c della legge sono stabiliti i seguenti parametri e modalità di calcolo degli
+oneri di investimento:
+a) l’ammortamento ipotecario annuo del 3% del valore iniziale riconosciuto.
+b)
+gli interessi passivi ipotecari applicati dalla Banca dello Stato per le ipoteche di 1° grado, sul valore
+residuo riconosciuto.
+c) la quota giornaliera di rimborso si ottiene dividendo l’onere d’investimento a carico dell’ente proprietario
+dell’istituto per il numero delle giornate di occupazione annuali potenziali. Il numero delle giornate di
+occupazione annuali potenziali si ottiene moltiplicando il numero di posti-letto dell’istituto per 365.
 Capitolo III
-Procedura per la richiesta di sussidi
+Procedura di sussidiamento
 A. Acquisto di terreni e di edifici
-I. Proposta preliminare39)
-Art. 2040)
-Prima di avviare la procedura di acquisto di terreni o ediﬁci deve essere trasmessa al
+I. Proposta preliminare
+1
+Art. 19
+Prima di avviare la procedura di acquisto di terreni o di ediﬁci deve essere trasmessa al
 Dipartimento una proposta preliminare con una relazione che indichi la zona di inﬂuenza e la tipologia del
-nuovo istituto. La relazione deve essere corredata dai seguenti documenti in quattro copie:
+nuovo istituto.
+2
+La relazione deve essere corredata dai seguenti documenti in quattro copie:
 a) cartina scala 1:2000 del comprensorio comunale in cui si vuole ediﬁcare o nel quale ha sede l’ediﬁcio
 che si intende acquistare o ammodernare;
 b) estratto di mappa uﬃciale 1:500 con indicata l’ubicazione dell’ediﬁcio, gli accessi veicolari e pedonali,
@@ -210,134 +226,93 @@ d) estratto del registro fondiario;
 e) costo del sedime o dell’edificio;
 f) piano preliminare di finanziamento dell’acquisto;
 g) statuto o indicazioni sulla forma giuridica che si intende dare all’istituto.
-II. Documentazione41)
-Art. 2142) Ottenuta dal Dipartimento l’autorizzazione all’acquisto, l’ente promotore che intende ottenere i
+II. Documentazione
+Art. 20
+Ottenuta dal Dipartimento l’autorizzazione all’acquisto, l’ente promotore che intende ottenere i
+
 sussidi di legge deve presentare una richiesta di sussidio corredata dai seguenti documenti in quattro copie:
 a) istrumento di acquisto della proprietà;
-b) piano di finanziamento dell’acquisto;
-c) impegno a realizzare, entro due anni dall’acquisto, le opere di ammodernamento ed adattamento dei
-fabbricati o entro quattro anni la costruzione dell’istituto per il quale l’acquisto è stato autorizzato.
+b) piano di finanziamento dell’acquisto.
 B. Costruzione, ricostruzione,
-ampliamento, ammodernamento
-I. Domanda preliminare43)
-Art. 2244)
-Prima dell’elaborazione dei progetti relativi deve essere trasmessa al Dipartimento una
-domanda preliminare di sussidio con una relazione indicante il tipo dell’istituto che si intende realizzare, il
-numero dei posti-letto previsti e la presumibile zona di influenza.
-II. Documentazione45)
-Art. 2346)
+ampliamento e ammodernamento
+I. Domanda preliminare
+Art. 21
+Prima dell’elaborazione dei progetti relativi deve essere trasmessa al Dipartimento una domanda
+preliminare di sussidio con una relazione indicante il tipo dell’istituto che si intende realizzare, il numero dei
+posti-letto previsti e la presumibile zona di influenza.
+II. Documentazione
+1
+Art. 22
 Ottenuta dal Dipartimento l’autorizzazione preliminare alla progettazione di massima delle
 opere, l’amministrazione dell’istituto che intende ottenere i sussidi di legge deve presentare, prima della
-progettazione definitiva una domanda corredata dai seguenti atti, in duplice copia:
+progettazione definitiva, una domanda corredata dai seguenti atti, in duplice copia:
 a) piano di situazione in scala 1:1000;
 b) progetto di massima in scala 1:200;
 c) costo presumibile delle opere e previsione di copertura finanziaria;
 d) relazione sulla situazione finanziaria dell’istituto e dell’ente promotore;
 e) copia degli statuti.
-Sono riservate le direttive federali e cantonali per la costruzione.
-III. Progetto definitivo 47)
-Art. 2448) Ottenuta l’approvazione del progetto di massima l’amministrazione dell’istituto deve inoltrare al
+2
+Sono riservate le normative federali e cantonali in materia di commesse e appalti pubblici.
+III. Progetto definitivo
+Art. 23
+Ottenuta l’approvazione del progetto di massima l’amministrazione dell’istituto deve inoltrare al
 Dipartimento in 4 copie:
 a) il progetto definitivo;
 b) la relazione tecnica;
 c) il preventivo dettagliato;
 d) il piano di finanziamento.
-IV. Inizio dei lavori49)
-
-Art. 2550)
-L’inizio dei lavori è subordinato all’autorizzazione del Consiglio di Stato che dovrà essere
-richiesta al Dipartimento unitamente alla presentazione dell’autorizzazione cantonale e comunale a
-costruire.
-C. Acquisto di attrezzature e arredamento 51)
-Art. 2652) L’istanza per ottenere i sussidi deve essere presentata prima dell’acquisto delle attrezzature e
-dell’arredamento e deve contenere i seguenti documenti in due copie:
-a)
-una relazione sulla necessità dell’acquisto previsto e, trattandosi di attrezzature di cura, sulla
-disponibilità di consulenza medica, di personale paramedico qualificato;
-b) una relazione tecnica sulle attrezzature e sull’arredamento richiesti, corredata dei piani 1:50 dei locali
-che si intendono arredare con la collocazione delle attrezzature;
-c) il preventivo di spesa;
-d) il piano di finanziamento.
-D. Sussidi all’esercizio53)
-1Gli istituti che intendono ottenere i sussidi previsti dall’art. 6 della legge cantonale devono
-Art. 2754)
-presentare:
-a) entro la fine di ottobre il preventivo di esercizio dell’anno successivo;
-b) entro la fine di marzo:
-1. il bilancio ed i costi di esercizio dell’anno precedente, unitamente al rapporto di revisione;
-2. l’elenco degli ospiti con l’indicazione del loro ultimo domicilio;
-3. una relazione sull’attività svolta.
-2Questi atti devono essere allestiti conformemente ai piani contabili determinati dalla Sezione degli istituti e
-dell’aiuto domiciliare.
-E. Servizi ambulatoriali e domiciliari
-I. Istituzione55)
-Art. 2856) La domanda per l’istituzione dei servizi ambulatoriali e domiciliari previsti dall’art. 2 lett. d) della
-legge cantonale deve essere presentata preliminarmente alla Sezione degli istituti e dell’aiuto domiciliare
-corredata di una relazione che indica:
-a) la necessità e gli scopi del servizio;
-b) il comprensorio del servizio;
-c) le presumibili spese per l’adattamento dei locali e quelle per l’acquisto di attrezzature e arredamenti;
-d) il piano del personale;
-e) il preventivo di esercizio;
-f) la prevista partecipazione alla copertura dei costi di esercizio da parte dei Comuni e degli utenti.
-II. Gestione57)
-1L’istanza per la concessione dei sussidi per l’esercizio dei servizi ambulatoriali e domiciliari
-Art. 2958)
-previsti dall’art. 2 lett. d) della legge cantonale deve essere presentata entro la ﬁne del mese di marzo di
-ogni anno alla Sezione degli istituti e dell’ aiuto domiciliare e deve essere corredata dei bilanci patrimoniali e
-dei conti di esercizio.
-2I servizi ambulatoriali e domiciliari devono presentare all’Uﬃcio d’attività sociali per l’approvazione entro
-fine ottobre il preventivo d’esercizio dell’anno successivo.
-3La decisione sui sussidi di cui al presente articolo è di competenza della Sezione degli istituti e dell’aiuto
-domiciliare. Contro la decisione può essere interposto reclamo ai sensi dell’art. 4 cpv. 3 della Legge
-concernente le competenze organizzative del Consiglio di Stato e dei suoi Dipartimenti del 25 giugno 1928.
+IV. Inizio dei lavori
+Art. 24
+L’inizio dei lavori è subordinato all’autorizzazione dell’istanza competente ad emanare la
+decisione di concessione del sussidio.
+C. Sussidi per l’esercizio e l’acquisto
+di attrezzature, arredamento e simili
+I. Istanza e termini
+Art. 25
+L’Ufficio anziani stabilisce le modalità e i termini di presentazione dell’istanza di sussidiamento.
+II. Documentazione
+1
+Art. 26
+Gli istituti sussidiati in base all’art. 6 della legge devono presentare:
+a) i dati di previsione economici e quantitativi per l’anno successivo;
+b) un rapporto di ﬁne anno sull’andamento economico e sugli aspetti quantitativi e qualitativi dell’attività di
+erogazione delle prestazioni finanziate.
+2
+L’Ufficio anziani stabilisce la documentazione specifica necessaria per il sussidiamento.
 Capitolo IV
 Commissione consultiva
-A. Composizione59)
-Art. 3060)
-La commissione consultiva (qui abbreviata commissione) è composta di specialisti, da
-rappresentanti di enti, servizi e istituti attivi nel campo dell’assistenza agli anziani.
-B. Competenze61)
-Art. 3162) La commissione esprime il proprio parere per ogni questione riguardante il sussidiamento e il
-coordinamento dell’attività sociale in favore degli anziani e in particolare:
-a) sulle norme tecniche ed organizzative che verranno emanate in rapporto alle esigenze logistiche e di
-funzionalità degli istituti e dei servizi;
-b) sulle istanze di costruzione di istituti;
-
-c)
-d)
-e)
-
-sulle modalità di concessione del sussidio ricorrente annuale;
-sulla nomina dei direttori di istituti;
-su ogni proposta di modificazione della legge cantonale e del relativo regolamento di applicazione.
-
-C. Convocazione63)
-Art. 3264) La commissione è convocata dal presidente o su istanza di almeno tre membri. Il presidente in
+Composizione
+Art. 27
+La commissione consultiva (in seguito: commissione) è composta di specialisti, da rappresentanti
+dei Comuni, di enti, servizi e istituti attivi nel campo dell’assistenza agli anziani.
+Competenze
+Art. 28
+La commissione esprime il proprio parere in particolare:
+a) sui progetti di pianificazione delle attività sociali a favore delle persone anziane;
+b) su ogni proposta di modifica della legge anziani e del relativo regolamento di applicazione.
+Convocazione
+Art. 29
+La commissione è convocata dalla Divisione o su istanza di almeno tre membri. La Divisione in
 via eccezionale ha la facoltà di consultare la commissione mediante la circolazione degli atti.
-D. Votazioni65)
-Art. 3366) 1Le decisioni sono prese a maggioranza assoluta dei presenti.
-2Il presidente vota per ultimo.
-3In caso di parità di voti, il presidente decide.
-E. Indennità67)
-Art. 3468) I membri della commissione ricevono le indennità riconosciute alle commissioni nominate dal
-Consiglio di Stato.
-Capitolo IVa69)
+Capitolo V
+
 Consiglio degli anziani
-A. Riconoscimento
+Riconoscimento
 1
-Art. 34a70) Il Consiglio di stato riconosce funzione consultiva in materia di politica degli anziani ad un
+Art. 30
+Il Consiglio di stato riconosce funzione consultiva in materia di politica degli anziani ad un
 Consiglio degli anziani costituito nella forma giuridica dell’associazione ai sensi del Codice civile Svizzero e
 conforme agli scopi previsti dalla legge.
 2
 Il Consiglio degli anziani deve soddisfare i seguenti requisiti minimi:
-non avere scopo di lucro;
-essere apartitico e aconfessionale;
-rappresentare le persone in età che dà diritto a una rendita di vecchiaia ai sensi della LAVS residenti
+a) non avere scopo di lucro;
+b) essere apartitico e aconfessionale;
+c) rappresentare le persone in età che dà diritto a una rendita di vecchiaia ai sensi della LAVS residenti
 nel Cantone.
-B. Compiti
+Compiti
 1
-Art. 34b71) Nell’ambito della sua attività il Consiglio degli anziani in particolare:
+Art. 31
+Nell’ambito della sua attività il Consiglio degli anziani in particolare:
 a) contribuisce a sviluppare un’idea positiva dell’età anziana;
 b) sollecita le misure che contribuiscono a rafforzare la solidarietà tra generazioni;
 c) partecipa direttamente allo sviluppo di programmi specifici;
@@ -347,343 +322,35 @@ abusi e dei maltrattamenti.
 2
 Prima di modiﬁche di norme legislative o esecutive riguardanti il settore degli anziani o dell’adozione di
 importanti provvedimenti di portata generale è di regola richiesto l’avviso del Consiglio degli anziani.
-C. Rappresentanza dello Stato
+Rappresentanza dello Stato
 1
-Art. 34c72) Allo Stato deve essere garantita una rappresentanza con voto consultivo nel Consiglio degli
+Art. 32
+Allo Stato deve essere garantita una rappresentanza con voto consultivo nel Consiglio degli
 anziani.
 2
 Il rappresentante dello Stato viene designato dal Consiglio di Stato e resta in carica per quattro anni.
-D. Finanziamento
+Finanziamento
 1
-Art. 34d73) Entro il 30 settembre di ogni anno il Consiglio degli anziani presenta alla Sezione del sostegno
-a enti e attività sociali (SSEAS) un preventivo delle attività previste per l’anno successivo.
+Art. 33
+Entro il 30 settembre di ogni anno il Consiglio degli anziani presenta alla Sezione un preventivo
+delle attività previste per l’anno successivo.
 2
-In base a tale preventivo la SSEAS stabilisce il contributo annuo fisso.
-Capitolo V
+In base a tale preventivo la Sezione stabilisce il contributo annuo fisso.
+Capitolo VI
 Disposizioni finali
-A. Norma abrogativa74)
-Art. 3575) Il regolamento di applicazione 22 maggio 1974 è abrogato.
-B. Norma transitoria
-Art. 35a76) Per il primo anno di esercizio del Consiglio degli anziani il preventivo va presentato, in deroga a
-quanto previsto dall’art. 34d, entro quattro mesi dalla costituzione dell’Associazione.
-
-C. Entrata in vigore77)
-Art. 3678) Il presente regolamento entra in vigore 79)con la pubblicazione nel Bollettino Uﬃciale delle leggi
-e degli atti esecutivi.
-
-Pubblicato nel BU 1980, 69.
-
-Note:
-1)
-
-Nota marginale modificata dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-2)
-
-Art. modificato dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-3)
-Denominazione modiﬁcata in “Dipartimento della sanità e della socialità” DE del 12.3.2002 in
-vigore dal 15.3.2002 - BU 2002, 76.
-4)
-
-Nota marginale modificata dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-5)
-
-Art. modificato dal R 25.2.1992; in vigore dal 28.2.1992 - BU 1992, 96.
-
-6)
-
-Nota marginale modificata dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-7)
-
-Nota marginale modificata dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-8)
-
-Nota marginale modificata dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-9)
-
-Nota marginale modificata dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-10)
-Cpv. modiﬁcato dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186; precedente modiﬁca:
-BU 1992, 96.
-11)
-
-Cpv. introdotto dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-12)
-
-Nota marginale modificata dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-13)
-
-Numero dell’articolo modificato dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-14)
-Cpv. modiﬁcato dal R 9.6.1993; in vigore dal 18.6.1993 e si applica al calcolo della
-partecipazione dei Comuni a decorrere dall’esercizio 1992 - BU 1993, 255; introdotto il 25.2.1992 - BU
-1992, 96.
-15)
-
-Nota marginale modificata dal R 31.5.1994; in vigore dal 1.1.1994 - BU 1994, 186.
-
-16)
-
-Art. modificato dal R 31.5.1994; in vigore dal 1.1.1994 - BU 1994, 186.
-
-17)
-
-Nota marginale modificata dal R 31.5.1994; in vigore dal 1.1.1994 - BU 1994, 186.
-
-18)
-
-Art. modificato dal R 31.5.1994; in vigore dal 1.1.1994 - BU 1994, 186.
-
-19)
-
-Nota marginale modificata dal R 31.5.1994; in vigore dal 1.1.1994 - BU 1994, 186.
-
-20)
-
-Art. modificato dal R 31.5.1994; in vigore dal 1.1.1994 - BU 1994, 186.
-
-21)
-
-Nota marginale modificata dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-22)
-
-Numero dell’articolo modificato dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-23)
-
-Nota marginale modificata dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-24)
-
-Numero dell’articolo modificato dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-25)
-
-Nota marginale modificata dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-26)
-
-Art. modificato dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-27)
-
-Nota marginale modificata dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-28)
-
-Numero dell'articolo modificato dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-29)
-
-Nota marginale modificata dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-30)
-
-Art. modificato dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-31)
-
-Nota marginale modificata dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-32)
-
-Numero dell’articolo modificato dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-33)
-
-Nota marginale modificata dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-34)
-
-Art. modificato dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-35)
-
-Nota marginale modificata dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-36)
-
-Art. modificato dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-37)
-
-Nota marginale modificata dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-38)
-
-Art. modificato dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-39)
-
-Nota marginale modificata dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-40)
-
-Numero dell’articolo modificato dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-41)
-
-Nota marginale modificata dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-42)
-
-Art. modificato dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-43)
-
-Nota marginale modificata dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-44)
-
-Numero dell’articolo modificato dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-45)
-
-Nota marginale modificata dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-46)
-
-Numero dell’articolo modificato dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-47)
-
-Nota marginale modificata dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-48)
-
-Numero dell’articolo modificato dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-49)
-
-Nota marginale modificata dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-50)
-
-Numero dell’articolo modificato dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-51)
-
-Nota marginale modificata dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-52)
-
-Art. modificato dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-53)
-
-Nota marginale modificata dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-54)
-
-Art. modificato dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-55)
-
-Nota marginale modificata dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-56)
-
-Art. modificato dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-57)
-
-Nota marginale modificata dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-58)
-
-Art. modificato dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-59)
-
-Nota marginale modificata dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-60)
-
-Numero dell’articolo modificato dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-61)
-
-Nota marginale modificata dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-62)
-
-Numero dell’articolo modificato dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-63)
-
-Nota marginale modificata dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-64)
-
-Numero dell’articolo modificato dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-65)
-
-Nota marginale modificata dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-66)
-
-Numero dell’articolo modificato dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-67)
-
-Nota marginale modificata dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-68)
-
-Numero dell’articolo modificato dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-69)
-
-Capitolo introdotto dal R 19.10.2004; in vigore dal 22.10.2004 - BU 2004, 365.
-
-70)
-
-Art. introdotto dal R 19.10.2004; in vigore dal 22.10.2004 - BU 2004, 365.
-
-71)
-
-Art. introdotto dal R 19.10.2004; in vigore dal 22.10.2004 - BU 2004, 365.
-
-72)
-
-Art. introdotto dal R 19.10.2004; in vigore dal 22.10.2004 - BU 2004, 365.
-
-73)
-
-Art. introdotto dal R 19.10.2004; in vigore dal 22.10.2004 - BU 2004, 365.
-
-74)
-
-Nota marginale modificata dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-75)
-
-Numero dell’articolo modificato dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-76)
-
-Art. introdotto dal R 19.10.2004; in vigore dal 22.10.2004 - BU 2004, 365.
-
-77)
-
-Nota marginale modificata dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-78)
-
-Numero dell’articolo modificato dal R 31.5.1994; in vigore dal 7.6.1994 - BU 1994, 186.
-
-79)
-
-Entrata in vigore: 7 marzo 1980 - BU 1980, 69.
+Norma abrogativa
+Art. 34
+Il Regolamento di applicazione della legge concernente il promovimento, il coordinamento ed il
+sussidiamento delle attività sociali a favore delle persone anziane del 25 giugno 1973, del 26 febbraio 1980
+è abrogato.
+Entrata in vigore
+Art. 35
+Il presente regolamento è pubblicato sul Bollettino uﬃciale delle leggi e degli atti esecutivi ed
+[1]
+entra immediatamente in vigore.
+
+Pubblicato nel BU 2008, 12.
+
+[1]
+
+Entrata in vigore: 11 gennaio 2008 - BU 2008, 12.
