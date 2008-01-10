@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "514.1"
 title: "Verordnung zur Bundesgesetzgebung über Waffen, Waffenzubehör und Munition"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/109069/de"
+version: "2008-01-11"
+source: "https://www.lexfind.ch/tolv/109072/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20518"
 format: "pdf"
 ---
@@ -29,28 +29,29 @@ Waffenzubehör und Munition (Waffengesetz, WG) vom 20. Juni 1997 sowie
 der Verordnung des Bundesrats über Waffen, Waffenzubehör und Munition
 (Waffenverordnung, WV) vom 21. September 19984).
 §2
-Zuständigkeit
-Die Kantonspolizei vollzieht die Bestimmungen des Waffenrechts. Sie ist
-kantonale Meldestelle (Art. 13 WG).
+Zuständigkeit 5)
+Die Polizei vollzieht die Bestimmungen des Waffenrechts. Sie ist kantonale Meldestelle (Art. 13 WG).
 GS 26, 181
 SR 514.54
 3)
 BGS 111.1
 4)
 SR 514.541
+5)
+Der Begriff «Kantonspolizei» wird gemäss Änderung vom 11. Dez. 2007 (GS 29, 557) überall durch «Polizei» ersetzt. In Kraft am 11. Jan. 2008.
 1)
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 514.1
 §3
 Formulare
-Die Formulare für ein Gesuch um Erteilung einer Bewilligung nach Waffengesetz oder einer kantonalen Ausnahmebewilligung können bei der Kantonspolizei bezogen werden.
+Die Formulare für ein Gesuch um Erteilung einer Bewilligung nach Waffengesetz oder einer kantonalen Ausnahmebewilligung können bei der Polizei bezogen werden.
 §4
 Gesuche
-Gesuche sind mit den erforderlichen Beilagen der Kantonspolizei einzureichen.
+Gesuche sind mit den erforderlichen Beilagen der Polizei einzureichen.
 §5
 Anerkennung von Prüfungen
 Ausweise anderer Kantone über eine bestandene Waffentrag- oder Waffenhandelsprüfung werden anerkannt.
@@ -60,8 +61,7 @@ Ausweise anderer Kantone über eine bestandene Waffentrag- oder Waffenhandelspr�
 Waffenerwerbsschein
 §6
 Erteilung, Verlängerung
-Die Kantonspolizei entscheidet über die Erteilung und die Verlängerung
-des Waffenerwerbsscheins (Art. 8 Abs. 3 und 5 WG).
+Die Polizei entscheidet über die Erteilung und die Verlängerung des Waffenerwerbsscheins (Art. 8 Abs. 3 und 5 WG).
 
 3. Abschnitt
 
@@ -82,15 +82,14 @@ c) Bankangestellte für Geld- und Wertsachentransporte.
 §8
 Prüfung
 1
-Zur Prüfung für die Waffentragbewilligung wird zugelassen, wer die
-Voraussetzungen gemäss Art. 27 Abs. 2 Bst. a und b des Waffengesetzes erfüllt.
+Zur Prüfung für die Waffentragbewilligung wird zugelassen, wer die Voraussetzungen gemäss Art. 27 Abs. 2 Bst. a und b des Waffengesetzes erfüllt.
 2
-Die Kantonspolizei kann externe Sachverständige mit der Durchführung
-des praktischen Teils der Prüfung beauftragen.
+Die Polizei kann externe Sachverständige mit der Durchführung des
+praktischen Teils der Prüfung beauftragen.
 §9
 Bewilligung
-Die Kantonspolizei entscheidet über die Erteilung der Waffentragbewilligung, sobald die gesuchstellende Person den Nachweis über die bestandene
-Prüfung erbracht hat.
+Die Polizei entscheidet über die Erteilung der Waffentragbewilligung, sobald die gesuchstellende Person den Nachweis über die bestandene Prüfung
+erbracht hat.
 4. Abschnitt
 
 Waffenhandelsbewilligung
@@ -100,21 +99,21 @@ Prüfung
 Zur Prüfung für die Waffenhandelsbewilligung wird zugelassen, wer die
 Voraussetzungen zur Erteilung eines Waffenerwerbsscheins erfüllt.
 2
-Die Kantonspolizei kann externe Sachverständige mit der Durchführung
-des praktischen Teils der Prüfung beauftragen.
+Die Polizei kann externe Sachverständige mit der Durchführung des
+praktischen Teils der Prüfung beauftragen.
 § 11
 Bewilligung
-Die Kantonspolizei entscheidet über die Erteilung der Waffenhandelsbewilligung, sobald die gesuchstellende Person den Nachweis über die bestandene Prüfung und die Voraussetzungen gemäss Art. 17 Abs. 2 Bst. b, d und e
-des Waffengesetzes erbracht hat.
+Die Polizei entscheidet über die Erteilung der Waffenhandelsbewilligung,
+sobald die gesuchstellende Person den Nachweis über die bestandene Prüfung und die Voraussetzungen gemäss Art. 17 Abs. 2 Bst. b, d und e des Waffengesetzes erbracht hat.
 5. Abschnitt
 
 Nichtgewerbsmässige Ein-, Aus- und Durchfuhr
 § 12
 Bewilligung
-Die Kantonspolizei unterbreitet ein Gesuch, das unbekannte Waffen, Waffenbestandteile oder Munition zum Gegenstand hat, der Zentralstelle des
-Bundes zur Stellungnahme und entscheidet anschliessend über die Bewilligungserteilung.
+Die Polizei unterbreitet ein Gesuch, das unbekannte Waffen, Waffenbestandteile oder Munition zum Gegenstand hat, der Zentralstelle des Bundes
+zur Stellungnahme und entscheidet anschliessend über die Bewilligungserteilung.
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 514.1
 6. Abschnitt
@@ -124,9 +123,9 @@ Ausnahmebewilligungen
 § 13
 Einfuhr, Erwerb
 1
-Die Kantonspolizei kann die Einfuhr und den Erwerb einer Waffe im
-Sinne von Art. 5 Abs. 1 Bst. a – d des Waffengesetzes zu Sammelzwecken bewilligen, wenn die Voraussetzungen für den Erwerb von Waffen erfüllt sind
-und gleichzeitig Gewähr für einen sorgsamen Umgang mit der Waffe besteht.
+Die Polizei kann die Einfuhr und den Erwerb einer Waffe im Sinne von
+Art. 5 Abs. 1 Bst. a – d des Waffengesetzes zu Sammelzwecken bewilligen,
+wenn die Voraussetzungen für den Erwerb von Waffen erfüllt sind und gleichzeitig Gewähr für einen sorgsamen Umgang mit der Waffe besteht.
 2
 Die Bewilligung kann auch erteilt werden, wenn die Voraussetzungen
 für den Erwerb von Waffen erfüllt sind und die Waffe insbesondere zur Ausübung des Berufes oder eines Gewerbes zwingend benötigt wird.
@@ -137,14 +136,13 @@ a) als Ergänzung zu einer bewilligten Waffe;
 b) zur Verwendung auf bewilligten Schiessplätzen zur Lärmreduktion.
 § 14
 Vermitteln
-Die Kantonspolizei kann das Vermitteln einer Waffe oder von Waffenzubehör im Sinne von Art. 5 Abs. 1 des Waffengesetzes in begründeten Fällen
-bewilligen, insbesondere bei der Verwertung eines Nachlasses oder einer
-Konkursmasse.
+Die Polizei kann das Vermitteln einer Waffe oder von Waffenzubehör im
+Sinne von Art. 5 Abs. 1 des Waffengesetzes in begründeten Fällen bewilligen,
+insbesondere bei der Verwertung eines Nachlasses oder einer Konkursmasse.
 § 15
 Tragen
-Die Kantonspolizei kann das Tragen einer Waffe und von Waffenzubehör
-im Sinne von Art. 5 Abs. 1 des Waffengesetzes bewilligen, wenn die Voraussetzungen für den Erwerb von Waffen erfüllt sind und das Tragen der Waffen
-für die Ausübung des Berufs oder eines Gewerbes zwingend erforderlich ist.
+Die Polizei kann das Tragen einer Waffe und von Waffenzubehör im Sinne von Art. 5 Abs. 1 des Waffengesetzes bewilligen, wenn die Voraussetzungen für den Erwerb von Waffen erfüllt sind und das Tragen der Waffen für die
+Ausübung des Berufs oder eines Gewerbes zwingend erforderlich ist.
 § 16
 Schiessen mit Seriefeuerwaffen
 1
@@ -181,28 +179,27 @@ Rechtsschutz
 Verwaltungsrechtspflege
 Die Rechtspflege richtet sich nach dem Gesetz über den Rechtsschutz in
 Verwaltungssachen vom 1. April 1976 (Verwaltungsrechtspflegegesetz)1).
-
+§ 20
+Einsprache
+Gegen Entscheide der Polizei kann Einsprache erhoben werden.
 1)
 
 BGS 162.1
 
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 1. 2008 – 3
 
 514.1
-§ 20
-Einsprache
-Gegen Entscheide der Kantonspolizei kann Einsprache erhoben werden.
-
 8. Abschnitt
 
 Schlussbestimmungen
-§ 21
-Übergangsbestimmung
-Gesuche nach Art. 42 des Waffengesetzes sind der Kantonspolizei bis
-31. Dezember 1999 einzureichen.
+§ 211)
 § 22
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
+1)
+
 6
+
+Aufgehoben durch Änderung vom 11. Dez. 2007 (GS 29, 557); in Kraft am 1. Jan. 2008.
