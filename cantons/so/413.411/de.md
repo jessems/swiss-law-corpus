@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "413.411"
 title: "Promotionsreglement für die Volksschule"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/78953/de"
+version: "2008-01-11"
+source: "https://www.lexfind.ch/tolv/78955/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15872"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Promotionsreglement für die
 Volksschule
 Verfügung des Departements für Bildung und Kultur
-vom 13. November 2006 (Stand 1. August 2007)
+vom 13. November 2006 (Stand 11. Januar 2008)
 
 Das Departement für Bildung und Kultur des Kantons Solothurn
 gestützt auf § 25 Absatz 3 des Volksschulgesetzes vom 14. September
@@ -95,14 +95,14 @@ sind.
 § 6.
 Termine
 Zeugnisse werden erteilt:
-a) In der 1.–5. Klasse der Primarschule: am Ende des zweiten Semesters;
-es gibt Auskunft über das erste und zweite Semester. Wird ein Schüler
+a) In der 1.–5. Klasse der Primarschule: am Ende des zweiten Semesters; es
+gibt Auskunft über das erste und zweite Semester. Wird ein Schüler
 bzw. eine Schülerin am Ende des ersten Semesters ins Provisorium versetzt, so wird ein Zeugnis für das erste Semester ausgestellt; die nächste Beurteilungsperiode umfasst ausschliesslich das zweite Semester;
 vorbehalten bleibt Buchstabe b;
 b) in der 5. Klasse der Primarschule, sofern anschliessend der Übertritt in
 die Sekundarstufe I erfolgt: am Ende jedes Semesters;
-c) in der 6. Klasse der Primarschule und auf der Oberstufe: am Ende
-jedes Semesters.
+c) in der 6. Klasse der Primarschule und auf der Oberstufe: am Ende jedes
+Semesters.
 § 7.
 Bestätigung der Einsichtnahme
 Die Eltern bestätigen durch ihre Unterschrift die Einsichtnahme in das
@@ -175,20 +175,21 @@ Promotionsfächer der Sekundar- und Bezirksschule sind:
 Deutsche Sprache, Fremdsprachen (ungerundeter Durchschnitt der Zeugnisnoten in Französischer Sprache und Englischer Sprache), Mathematik
 (doppelt gezählt), Geschichte/Geographie, Naturlehre (ungerundeter
 Durchschnitt der Zeugnisnoten aus den Fächern Biologie, Physik, Chemie).
-§ 14. Promotionsbedingungen
-Als Voraussetzungen für die Promotion gelten die folgenden Bestimmungen, wobei allein die jeweiligen Promotionsfächer nach §§ 12 und 13
-zählen:
-c) In der Primarschule müssen Ende Schuljahr in der 1.–3. Klasse die
-Lernziele erreicht werden.
-d) In der 4.–6. Klasse der Primarschule sowie in der 1.-3. Klasse der Sekundarstufe I muss der Durchschnitt der Zeugnisnoten in den Promotionsfächern mindestens 4,0 (Mittelwert ohne Rundung) betragen.
-e) In der 1. - 3. Klasse der Sekundarstufe I darf die Summe der Abweichungen von 4 bei den ungenügenden Noten in den Promotionsfächern Deutsche Sprache, Fremdsprachen und Mathematik einen Punkt
-nicht überschreiten.
-f) In der Oberschule, in den Kleinklassen und in der Sonderschule werden Schüler und Schülerinnen weder zurückversetzt noch von der Beförderung ausgenommen.
+2
+
+§ 14. ) Promotionsbedingungen
+Als Voraussetzungen für die Promotion gelten die folgenden Bestimmungen, wobei allein die jeweiligen Promotionsfächer nach §§ 12 und 13 zählen:
+a) In der Primarschule müssen Ende Schuljahr in der 1.-3. Klasse die Lernziele erreicht werden.
+b) In der 4.-6. Klasse der Primarschule sowie in der 1.-3. Klasse der Sekundarstufe I muss der Durchschnitt der Zeugnisnoten in den Promotionsfächern mindestens 4,0 (Mittelwert ohne Rundung) betragen.
+c) In der 1.-3. Klasse der Sekundarstufe I darf die Summe der Abweichungen von 4 bei den ungenügenden Noten in den Promotionsfächern
+Deutsche Sprache, Fremdsprachen und Mathematik (einfach gezählt)
+einen Punkt nicht überschreiten.
+d) in der Oberschule, in den Kleinklassen und in der Sonderschule werden
+Schüler und Schülerinnen weder zurückversetzt noch von der Beförderung ausgenommen.
 § 15. Promotionstermine
 Die Anordnung eines Provisoriums oder einer Rückversetzung kann am
 Ende jedes Semesters erfolgen.
 § 16. Dauer des Provisoriums
-1
 Das Provisorium dauert ein Semester.
 2
 Bei Schülern und Schülerinnen, welche die Aufnahmekriterien für eine
@@ -196,6 +197,8 @@ Kleinklasse nicht erfüllen, ist das Provisorium, nach Rücksprache mit der
 kantonalen Aufsichtsbehörde, zu verlängern.
 3
 Für die Verlängerungsdauer sind geklärte Förderziele zu vereinbaren.
+1
+
 § 17. Schüler und Schülerinnen im Definitivum
 Schüler im Definitivum werden am Schluss des Schuljahres definitiv befördert, wenn sie die Bedingungen nach § 14 erfüllen. Sie werden am Ende
 jedes Semesters ins Provisorium versetzt, wenn sie die Bedingungen nach
@@ -205,10 +208,14 @@ ________________
 1
 
 )
+)
+
+2
 
 4
 
 § 13 Fassung vom 19. März 2007.
+§ 14 Fassung vom 11. Januar 2008.
 
 413.411
 § 18. Schüler und Schülerinnen im Provisorium
@@ -234,7 +241,8 @@ aufgenommen.
 1
 Anstelle einer Repetition können ohne Verlust eines Jahres Schüler und
 Schülerinnen:
-a) vom Unter- bzw. Progymnasium oder vom Sonderzug der Bezirksschule in den Normalzug der Bezirksschule,
+a) vom Unter- bzw. Progymnasium oder vom Sonderzug der Bezirksschule
+in den Normalzug der Bezirksschule,
 b) von der Bezirksschule in die Sekundarschule,
 c) von der Sekundarschule in die Oberschule
 übertreten.
@@ -274,10 +282,10 @@ schriftlich und begründet beim Departement für Bildung und Kultur Beschwerde e
 Das Amt für Volksschule und Kindergarten kann namens des Departementes für Bildung und Kultur Gesuche der zuständigen Schulleitung um Abweichungen vom vorliegenden Reglement in besonderen Fällen bewilligen.
 § 26. Aufhebung geltenden Rechts
 Es werden aufgehoben:
-a) das Promotionsreglement für die Volksschule vom 24. Dezember
 1
-1974 ) mit Ausnahme der §§ 9-11**; §§ 9-11 werden auf den 31. Juli
-2007 aufgehoben;
+a) das Promotionsreglement für die Volksschule vom 24. Dezember 1974 )
+mit Ausnahme der §§ 9-11**; §§ 9-11 werden auf den 31. Juli 2007
+aufgehoben;
 b) das Kreisschreiben vom 7. März 1977 betreffend Übertritt von Gymnasiasten an die Bezirksschule ;
 c) das Kreisschreiben vom Juli 2003 betreffend Notengebung an der
 Volksschule.
@@ -302,4 +310,5 @@ ________________
 
 GS 86, 524 (BGS 413.411).
 Inkrafttreten der Änderungen vom:
-- 19. März 2007 am 1. August 2007.
+- 19. März 2007 am 1. August 2007;
+- 11. Januar 2008 am 11. Januar 2008.
