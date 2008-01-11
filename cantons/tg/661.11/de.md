@@ -3,55 +3,55 @@ jurisdiction: "TG"
 number: "661.11"
 title: "Verordnung des Regierungsrates zum Bundesgesetz über die Wehrpflichtersatzabgabe"
 lang: "de"
-version: "2008-01-11"
-source: "https://www.lexfind.ch/tolv/92625/de"
+version: "2008-01-12"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/661.11/versions/830/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18492"
-format: "pdf"
+format: "lexwork"
 ---
 
 661.11
 
-Verordnung des Regierungsrates zum Bundesgesetz
-über die Wehrpflichtersatzabgabe 1)
-vom 18. November 2003
+Verordnung des Regierungsrates zum Bundesgesetz über die Wehrpflichtersatzabgabe
 
-§ 1
-Das Departement für Justiz und Sicherheit übt die Aufsicht über die Wehrpflichtersatzabgabe aus.
-§ 2
-Zuständig für die Veranlagung und den Bezug des Wehrpflichtersatzes ist
-die kantonale Behörde für die Wehrpflichtersatzabgabe.
-§ 3
-Rekurskommission im Sinne von Artikel 22 Absatz 3 des Bundesgesetzes 1) ist die Steuerrekurskommission.
+vom 18.11.2003 (Stand 12.01.2008)
 
-Departement
+###### § 1 Departement
 
-Für die Wehrpflichtersatzabgabe zuständige Behörde
+<sup>1</sup> Das Departement für Justiz und Sicherheit übt die Aufsicht über die Wehrpflichtersatzabgabe aus.
 
-Rekurskommission
+###### § 2 Für die Wehrpflichtersatzabgabe zuständige Behörde
 
-§ 4 2)
-§ 5 2)
-§ 6
-Für die zweite Mahnung wird eine Gebühr von Fr. 50.– erhoben.
+<sup>1</sup> Zuständig für die Veranlagung und den Bezug des Wehrpflichtersatzes ist die kantonale Behörde für die Wehrpflichtersatzabgabe.
 
-Mahngebühr
+###### § 3 Rekurskommission
 
-§ 7 2)
-§ 8
-Die Verordnung des Regierungsrates zum Bundesgesetz über den Wehrpflichtersatz vom 12. November 1996 wird aufgehoben.
+<sup>1</sup> Rekurskommission im Sinne von Artikel 22 Absatz 3 des Bundesgesetzes[^1] ist die Steuerrekurskommission.
 
-Aufhebung
-bisherigen
-Rechtes
+###### § 4–5 \* …
 
-§ 9
-Diese Verordnung tritt auf den 1. Januar 2004 in Kraft.
+###### § 6 Mahngebühr
 
-Inkrafttreten
+<sup>1</sup> Für die zweite Mahnung wird eine Gebühr von Fr. 50.– erhoben.
 
-1) SR 661
-2) Fassung gemäss RRV vom 8. Januar 2008.
+###### § 7 \* …
 
-2/2008
+###### § 8 Aufhebung bisherigen Rechtes
 
-1
+<sup>1</sup> Die Verordnung des Regierungsrates zum Bundesgesetz über den Wehrpflichtersatz vom 12. November 1996 wird aufgehoben.
+
+###### § 9 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt auf den 1. Januar 2004 in Kraft.
+
+keine Angabe
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 18.11.2003 | 01.01.2004 | Erstfassung | keine Angabe |
+| § 4 | 08.01.2008 | 12.01.2008 | aufgehoben | 2/2008 |
+| § 5 | 08.01.2008 | 12.01.2008 | aufgehoben | 2/2008 |
+| § 7 | 08.01.2008 | 12.01.2008 | aufgehoben | 2/2008 |
+
+[^1]: SR 661
