@@ -4,8 +4,8 @@ sr: "0.172.030.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/348_347_349"
 title: "Übereinkommen vom 5. Oktober 1961 zur Befreiung ausländischer öffentlicher Urkunden von der Beglaubigung (mit Anlage und Verzeichnissen)"
 lang: "de"
-version: "2007-06-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/348_347_349/20070611/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-348_347_349-20070611-de-pdf-a.pdf"
+version: "2008-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/348_347_349/20080115/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-348_347_349-20080115-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 27. April 19722
 Schweizerische Ratifikationsurkunde hinterlegt am 10. Januar 1973
 In Kraft getreten für die Schweiz am 11. März 1973
 
-(Stand am 11. Juni 2007)
+(Stand am 15. Januar 2008)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 vom Wunsche geleitet, ausländische öffentliche Urkunden von der diplomatischen
@@ -29,9 +29,8 @@ oder konsularischen Beglaubigung zu befreien,
 haben beschlossen, zu diesem Zweck ein Übereinkommen zu schliessen, und haben
 die folgenden Bestimmungen vereinbart:
 Art. 1
-Dieses Übereinkommen ist auf öffentliche Urkunden anzuwenden, die in dem
-Hoheitsgebiet eines Vertragsstaates errichtet wurden und die in dem Hoheitsgebiet
-eines anderen Vertragsstaates vorgelegt werden sollen.
+Dieses Übereinkommen ist auf öffentliche Urkunden anzuwenden, die in dem Hoheitsgebiet eines Vertragsstaates errichtet wurden und die in dem Hoheitsgebiet eines
+anderen Vertragsstaates vorgelegt werden sollen.
 Als öffentliche Urkunden im Sinne dieses Übereinkommens gelten:
 a)
 
@@ -54,8 +53,7 @@ amtliche Bescheinigungen, die auf Privaturkunden angebracht sind, wie Eintragung
 Dieses Übereinkommen ist jedoch nicht anzuwenden:
 a)
 
-auf Urkunden, die von diplomatischen oder konsularischen Vertretern
-errichtet sind;
+auf Urkunden, die von diplomatischen oder konsularischen Vertretern errichtet sind;
 
 b)
 
@@ -66,7 +64,7 @@ AS 1973 348; BBl 1971 II 405
 Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
 dieser Sammlung.
 2
-Art. 1 Abs. 1 des BB vom 27. April 1972 (SR 172.030.4)
+Art. 1 Abs. 1 des BB vom 27. April 1972 (AS 1973 347)
 
 1
 
@@ -85,13 +83,11 @@ versehen ist, bestätigen.
 Art. 3
 Die einzige Formalität, die zur Bestätigung der Echtheit der Unterschrift, der Eigenschaft, in welcher der Unterzeichner der Urkunde gehandelt hat, und gegebenenfalls
 der Echtheit des Siegels oder Stempels, mit dem die Urkunde versehen ist, verlangt
-werden darf, ist die gemäss Artikel 4 angebrachte Apostille, welche durch die
-zuständige Behörde des Staates ausgestellt wird, in dem die Urkunde errichtet wurde.
+werden darf, ist die gemäss Artikel 4 angebrachte Apostille, welche durch die zuständige Behörde des Staates ausgestellt wird, in dem die Urkunde errichtet wurde.
 Die im vorstehenden Absatz erwähnte Formalität darf jedoch nicht verlangt werden,
 wenn entweder die Gesetze, Verordnungen oder Gebräuche des Staates, in dem die
 Urkunde vorgelegt wird, oder eine Vereinbarung zwischen zwei oder mehreren
-Vertragsstaaten sie ausschliessen, sie vereinfachen oder die Urkunde von der
-Beglaubigung befreien.
+Vertragsstaaten sie ausschliessen, sie vereinfachen oder die Urkunde von der Beglaubigung befreien.
 Art. 4
 Die in Artikel 3 Absatz 1 vorgesehene Apostille wird auf der Urkunde selbst oder
 einem Anhang angebracht; sie muss dem Muster entsprechen, das diesem Übereinkommen als Anlage beigefügt ist.
@@ -369,10 +365,10 @@ La Cancelleria dello Stato
 La Chancellerie d’Etat
 La Chancellerie d’Etat (Die Staatskanzlei)
 La Chancellerie d’Etat
-La Chancellerie d’Etat
+Le Département des Institutions
 La Chancellerie d’Etat (Die Staatskanzlei)
 
-AS 1973 356, 1982 155, 2003 2401
+AS 1973 356, 1982 155, 2003 2401, 2008 85
 
 7
 
@@ -1091,8 +1087,8 @@ angenommen.
 Vom 25. April 1965 bis zum 30. Juni 1997 war das Übereinkommen aufgrund einer
 Ausdehnungserklärung Grossbritanniens in Hong Kong anwendbar. Seit dem 1. Juli 1997
 bildet Hong Kong eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf
-Grund der chinesischen Erklärung vom 12. Juni 1985 ist das Übereinkommen seit dem 1.
-Juli 1997 auch in der SAR Hongkong anwendbar.
+Grund der chinesischen Erklärung vom 12. Juni 1985 ist das Übereinkommen seit dem
+1. Juli 1997 auch in der SAR Hongkong anwendbar.
 Vom 4. Februar 1969 bis zum 19. Dezember 1999 war das Übereinkommen auf Grund
 einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dezember 1999
 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf
