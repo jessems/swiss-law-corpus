@@ -4,8 +4,8 @@ sr: "0.172.030.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/348_347_349"
 title: "Convention du 5 octobre 1961 supprimant l'exigence de la légalisation des actes publics étrangers (avec annexe et listes)"
 lang: "fr"
-version: "2007-06-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/348_347_349/20070611/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-348_347_349-20070611-fr-pdf-a.pdf"
+version: "2008-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/348_347_349/20080115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-348_347_349-20080115-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 27 avril 19721
 Instrument de ratification déposé par la Suisse le 10 janvier 1973
 Entrée en vigueur pour la Suisse le 11 mars 1973
 
-(Etat le 11 juin 2007)
+(Etat le 15 janvier 2008)
 
 Les Etats signataires de la présente Convention,
 Désirant supprimer l’exigence de la légalisation diplomatique ou consulaire des
@@ -64,10 +64,9 @@ aux documents administratifs ayant trait directement à une opération commercia
 Art. 2
 Chacun des Etats contractants dispense de légalisation les actes auxquels s’applique
 la présente Convention et qui doivent être produits sur son territoire.
-
 RO 1973 347; FF 1971 II 409
 1
-Art. 1 al. 1 de l’AF du 27 avril 1972 (RS 172.030.4)
+Art. 1 al. 1 de l’AF du 27 avril 1972 (RO 1973 346)
 
 1
 
@@ -347,7 +346,7 @@ La Cancelleria dello Stato
 La Chancellerie d’Etat
 La Chancellerie d’Etat (Die Staatskanzlei)
 La Chancellerie d’Etat
-La Chancellerie d’Etat
+Le Département des Institutions
 La Chancellerie d’Etat
 
 RO 1973 354, 1982 155, 2003 2401
@@ -587,7 +586,7 @@ Guyana (française)
 
 Entrée en vigueur
 
-Une version du champ d'application mise à jour est publiée sur le site web du DFAE
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 9
@@ -1148,7 +1147,7 @@ http://hcch.e-vision.nl/index_fr.php ou obtenus à la Direction du droit interna
 L’adhésion de l’Albanie n’a pas été acceptée par l’Allemagne, la Belgique, l’Espagne,
 la Grèce et l’Italie.
 L’adhésion de l’Azerbaïdjan n’a pas été acceptée par l’Allemagne et les Pays-Bas.
-Du 25 avril 1965 jusqu'au 30 juin 1997, la Convention était applicable à Hong Kong sur
+Du 25 avril 1965 jusqu’au 30 juin 1997, la Convention était applicable à Hong Kong sur
 la base d’une déclaration d’extension territoriale du Royaume-Uni. A partir du
 1er juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la
 République populaire de Chine. En vertu de la déclaration chinoise du 12 juin 1985,
