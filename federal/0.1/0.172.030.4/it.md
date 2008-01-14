@@ -4,8 +4,8 @@ sr: "0.172.030.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/348_347_349"
 title: "Convenzione del 5 ottobre 1961 che sopprime la legalizzazione degli atti pubblici esteri (con. all. e elenchi)"
 lang: "it"
-version: "2007-06-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/348_347_349/20070611/it/pdf-a/fedlex-data-admin-ch-eli-cc-1973-348_347_349-20070611-it-pdf-a.pdf"
+version: "2008-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/348_347_349/20080115/it/pdf-a/fedlex-data-admin-ch-eli-cc-1973-348_347_349-20080115-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 27 aprile 19722
 Istrumento di ratificazione depositato dalla Svizzera il 10 gennaio 1973
 Entrata in vigore per la Svizzera l’11 marzo 1973
 
-(Stato 11 giugno 2007)
+(Stato 15 gennaio 2008)
 
 Gli Stati firmatari della presente Convenzione,
 desiderosi di sopprimere la legalizzazione diplomatica o consolare degli atti pubblici
@@ -58,13 +58,12 @@ b)
 
 ai documenti amministrativi concernenti direttamente un operazione commerciale o doganale.
 
-Art. 2
-Ciascuno Stato contraente dispensa dalla legalizzazione gli atti cui si applica la presente Convenzione e che devono essere prodotti sul proprio territorio. La legalizzaRU 1973 349; FF 1971 II 163
+RU 1973 349; FF 1971 II 163
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
 2
-Art. 1 cpv. 1 del DF del 27 apr. 1972 (RS 172.030.4).
+Art. 1 cpv. 1 del DF del 27 apr. 1972 (RU 1973 348).
 
 1
 
@@ -72,7 +71,8 @@ Art. 1 cpv. 1 del DF del 27 apr. 1972 (RS 172.030.4).
 
 Legalizzazioni
 
-zione, giusta la presente Convenzione, concerne solo la formalità secondo la quale
+Art. 2
+Ciascuno Stato contraente dispensa dalla legalizzazione gli atti cui si applica la presente Convenzione e che devono essere prodotti sul proprio territorio. La legalizzazione, giusta la presente Convenzione, concerne solo la formalità secondo la quale
 gli agenti diplomatici o consolari del paese, sul cui territorio l’atto deve essere prodotto, attestano la veracità della firma, il titolo per il quale il firmatario ha agito e,
 ove occorra, l’autenticità del sigillo o del bollo onde l’atto è rivestito.
 Art. 3
@@ -144,14 +144,15 @@ Ogni Stato non indicato dall’articolo lo potrà aderire alla presente Convenzi
 dopo la sua entrata in vigore in virtù dell’articolo 11 capoverso 1; lo strumento
 d’adesione dovrà essere depositato presso il Ministero degli Affari Esteri dei Paesi
 Bassi.
-Nondimeno l’adesione avrà effetto solo rispetto agli Stati contraenti che non
-l’avranno impugnata entro sei mesi dalla ricezione della notifica prevista nell’arti3
+
+3
 
 0.172.030.4
 
 Legalizzazioni
 
-colo 15 lettera d). Una tale impugnazione dovrà essere notificata al Ministero degli
+Nondimeno l’adesione avrà effetto solo rispetto agli Stati contraenti che non
+l’avranno impugnata entro sei mesi dalla ricezione della notifica prevista nell’articolo 15 lettera d). Una tale impugnazione dovrà essere notificata al Ministero degli
 Affari Esteri dei Paesi Bassi. La Convenzione entrerà in vigore, tra lo Stato aderente
 e gli Stati che non avranno impugnato l’adesione, il sessantesimo giorno dopo lo
 scadere dei sei mesi menzionati nel capoverso precedente.
@@ -337,7 +338,7 @@ La Cancelleria dello Stato
 La Chancellerie d’Etat
 La Chancellerie d’Etat (Die Staatskanzlei)
 La Chancellerie d’Etat
-La Chancellerie d’Etat
+Le Département des Institutions
 La Chancellerie d’Etat
 
 RU 1973 349, 1982 154, 2003 2401
@@ -366,7 +367,7 @@ internazionali, 3003 Berna (RU 2006 619).
 
 Abolizione degli atti pubblici esteri
 
-Campo d’applicazione l'11 giugno 20074
+Campo d’applicazione l’11 giugno 20074
 Stati partecipanti
 
 Ratifica
