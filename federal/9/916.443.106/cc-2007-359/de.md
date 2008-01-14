@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2007-11-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20071106/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20071106-de-pdf-a.pdf"
+version: "2008-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20080115/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20080115-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 6. November 2007)
+vom 16. Mai 2007 (Stand am 15. Januar 2008)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -90,8 +90,7 @@ sind (Kap. I B Ziff. 6 des Abkommens);
 
 b.
 
-Tiere der Schweinegattung: Bescheinigung, dass die Tiere frei von der
-Aujeszky’schen Krankheit sind (Kap. I B Ziff. 7 des Abkommens); und
+Tiere der Schweinegattung: Bescheinigung, dass die Tiere frei von der Aujeszky’schen Krankheit sind (Kap. I B Ziff. 7 des Abkommens); und
 
 c.
 
@@ -246,14 +245,14 @@ Verordnungen, Beschlüsse und Entscheidungen in den
 Bereichen freier Warenverkehr, Freizügigkeit, Wettbewerbspolitik, Landwirtschaft (Veterinär- und Pflanzenschutzrecht),
 Fischerei, Verkehrspolitik, Steuerwesen, Statistik, Sozialpolitik
 und Beschäftigung, Umwelt, Zollunion und Aussenbeziehungen anlässlich des Beitritts Bulgariens und Rumäniens
-(ABl. L 362 vom 20.12.2006, S. 1)
 
 9
 
 4
 
 Bereinigt gemäss Ziff. I der V des EVD vom 5. Sept. 2007 (AS 2007 4385),
-29. Okt. 2007 (AS 2007 5053) und 30. Okt. 2007 (AS 2007 5051).
+29. Okt. 2007 (AS 2007 5053), 30. Okt. 2007 (AS 2007 5051) und 19. Dez. 2007
+(AS 2008 83).
 
 916.443.106
 
@@ -261,14 +260,17 @@ EDAV-Kontrollverordnung
 
 Kategorie
 
-EU-Erlass
-
 4. Geflügelfleisch, Fleisch
 von Laufvögeln und
 Wildgeflügel, Hausgeflügel,
 Bruteier und Eintagsküken,
 Eier, Eiprodukte
 
+5. Rinderembryonen
+
+EU-Erlass
+
+(ABl. L 362 vom 20.12.2006, S. 1)
 Entscheidung 2006/696/EG der Kommission vom
 28. August 2006 zur Erstellung der Liste von Drittländern, aus
 denen die Einfuhr von Hausgeflügel, Bruteiern und Eintagsküken, von Fleisch von Hausgeflügel, Laufvögeln und Wildgeflügel sowie von Eiern, Eiprodukten und spezifiziert
@@ -281,9 +283,6 @@ Entscheidung der Kommission vom 26. Oktober 2007 mit
 Massnahmen zum Schutz vor der hoch pathogenen Aviären
 Influenza in Kanada
 (ABl. L 283 vom 27.10.2007, S. 72)
-
-5. Rinderembryonen
-
 Entscheidung 92/452/EWG der Kommission vom 30. Juli 1992
 betreffend die Listen der für die Ausfuhr von Rinderembryonen
 in die Gemeinschaft zugelassenen Embryo-Entnahmeeinheiten
@@ -747,21 +746,23 @@ Entscheidung 2002/249/EG der Kommission vom
 für den menschlichen Verzehr bestimmte Fischerei- und
 Aquakulturerzeugnisse aus Myanmar
 (ABl. L 84 vom 28.3.2002, S. 73)
-
-17. Fischereierzeugnisse
-
-Entscheidung 2006/236/EG der Kommission vom
-21. März 2006 über Sondervorschriften für die Einfuhr von
-zum Verzehr bestimmten Fischereierzeugnissen aus Indonesien
-(ABl. L 83 vom 22.3.2006, S. 16)
-
-18. Fischereierzeugnisse
-
 Entscheidung 2006/199/EG der Kommission vom
 22. Februar 2006 mit Sonderbedingungen für die Einfuhr von
 Fischereierzeugnissen aus den Vereinigten Staaten von
 Amerika
 (ABl. L 71 vom 10.3.2006, S. 17)
+Entscheidung 2006/236/EG der Kommission vom
+21. März 2006 über Sondervorschriften für die Einfuhr von
+zum Verzehr bestimmten Fischereierzeugnissen aus Indonesien
+(ABl. L 83 vom 22.3.2006, S. 16)
+Entscheidung 2007/642 der Kommission vom
+4. Oktober 2007 über Sofortmassnahmen für die Einfuhr von
+zum Verzehr bestimmten Fischereierzeugnissen aus Albanien
+(Abl. L 260 vom 5.10.2007, S. 21)
+
+17. und 18.
+
+...
 
 19. bestimmte Weichtiere,
 ihre Eier und Gameten

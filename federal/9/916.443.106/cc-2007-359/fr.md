@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2007-11-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20071106/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20071106-fr-pdf-a.pdf"
+version: "2008-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20080115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20080115-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,8 +15,8 @@ d’animaux et de produits animaux
 
 916.443.106
 
-(Ordonnance sur les contrôles, OITE)
-du 16 mai 2007 (Etat le 6 novembre 2007)
+(Ordonnance sur les contrôles OITE)
+du 16 mai 2007 (Etat le 15 janvier 2008)
 
 Le Département fédéral de l’économie,
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -255,14 +255,14 @@ d’embryons de l’espèce équine, et modifiant les décisions
 modifiée en dernier lieu par le règlement (CE) no 1792/2006
 de la Commission du 23 octobre 2006 portant adaptation de
 certains règlements et décisions adoptés dans les domaines de
-la libre circulation des marchandises, de la libre circulation des
 
 9
 
 4
 
 Mise à jour selon le ch. I des O du DFE du 5 sept. 2007 (RO 2007 4385), du
-29 oct. 2007 (RO 2007 5053) et du 30 oct. 2007 (RO 2007 5051).
+29 oct. 2007 (RO 2007 5053), du 30 oct. 2007 (RO 2007 5051) et du 19 déc. 2007
+(RO 2008 83).
 
 Ordonnance sur les contrôles OITE
 
@@ -272,6 +272,7 @@ Catégorie
 
 Texte législatif communautaire
 
+la libre circulation des marchandises, de la libre circulation des
 personnes, de la politique de la concurrence, de l’agriculture
 (législation vétérinaire et phytosanitaire), de la pêche, de la
 politique des transports, de la fiscalité, des statistiques, de la
@@ -408,7 +409,6 @@ la Commission du 23 mars 2007 fixant les conditions de police
 sanitaire applicables aux importations de certains oiseaux dans
 la Communauté et les conditions de quarantaine qui leur sont
 applicables
-(JO L 84 du 24.3.2007, p. 7)
 
 6
 
@@ -420,6 +420,7 @@ Catégorie
 
 Texte législatif communautaire
 
+(JO L 84 du 24.3.2007, p. 7)
 Décision 2007/25/CE de la Commission du 22 décembre 2006
 relative à certaines mesures de protection en relation avec
 l’influenza aviaire hautement pathogène et l’introduction dans
@@ -481,7 +482,6 @@ Règlement (CE) no 1774/2002 du Parlement Européen et
 du Conseil du 3 octobre 2002 établissant des règles sanitaires
 applicables aux sous-produits animaux non destinés à la
 consommation humaine
-(JO L 273 du 10.10.2002, p. 1)
 
 7
 
@@ -493,6 +493,7 @@ Agriculture
 
 Texte législatif communautaire
 
+(JO L 273 du 10.10.2002, p. 1)
 Décision de la Commission du 26 octobre 2007 concernant
 certaines mesures de protection motivées par la détection de
 l’influenza aviaire hautement pathogène au Canada
@@ -551,7 +552,6 @@ d’embryons de bovin et abrogeant la décision 2005/217/CE
 modifiée en dernier lieu par le règlement (CE) no 1792/2006
 de la Commission du 23 octobre 2006 portant adaptation de
 certains règlements et décisions adoptés dans les domaines de
-la libre circulation des marchandises, de la libre circulation des
 
 8
 
@@ -563,6 +563,7 @@ Catégorie
 
 Texte législatif communautaire
 
+la libre circulation des marchandises, de la libre circulation des
 personnes, de la politique de la concurrence, de l’agriculture
 (législation vétérinaire et phytosanitaire), de la pêche, de la
 politique des transports, de la fiscalité, des statistiques, de la
@@ -860,22 +861,22 @@ relative à certaines mesures de protection à l’égard de certains
 produits de la pêche et de l’aquaculture destinés à la
 consommation humaine et importés du Myanmar
 (JO L 84 du 28.3.2002, p. 73)
-
-17. produits de la pêche
-
+Décision 2006/199/CEE de la Commission du 22 février 2006
+fixant les conditions particulières d’importation des produits de
+la pêche originaires des Etats-Unis d’Amérique
+(JO L 71 du 10.3.2006, p. 17)
 Décision 2006/236/CEE de la Commission du 21 mars 2006
 relative aux conditions spéciales régissant les produits de la
 pêche importés d’Indonésie et destinés à la consommation
 humaine
 (JO L 83 du 22.3.2006, p. 16)
+Décision 2007/642/CE de la Commission du 4 octobre 2007
+relative à des mesures d’urgence applicables aux produits de la
+pêche importés d’Albanie et destinés à la consommation
+humaine
+(JO L 260 du 5.10.2007, p. 21)
 
-18. produits de la pêche
-
-Décision 2006/199/CEE de la Commission du 22 février 2006
-fixant les conditions particulières d’importation des produits de
-la pêche originaires des Etats-Unis d’Amérique
-(JO L 71 du 10.3.2006, p. 17)
-
+17 et 18 ...
 19. mollusques, leurs œufs et
 leurs gamètes
 
@@ -894,6 +895,12 @@ destinés à la consommation humaine en provenance des pays
 tiers dont la liste figure dans le règlement
 (JO L 68 du 8.3.2007, p. 10)
 
+13
+
+916.443.106
+
+Agriculture
+
 3. Liste de la législation communautaire concernant les certificats
 vétérinaires officiels
 Catégorie
@@ -908,16 +915,6 @@ dans la Communauté, de certains ongulés vivants, modifiant les
 directives 90/426/CEE et 92/65/CEE et abrogeant la directive
 72/462/CEE
 (JO L 139 du 30.4.2004, p. 321)
-
-13
-
-916.443.106
-
-Agriculture
-
-Catégorie
-
-Texte législatif communautaire
 
 2. équidés
 
@@ -968,6 +965,16 @@ douanière et des relations extérieures, en raison de l’adhésion
 de la Bulgarie et de la Roumanie
 (JO L 362 du 20.12.2006, p. 1)
 
+14
+
+Ordonnance sur les contrôles OITE
+
+916.443.106
+
+Catégorie
+
+Texte législatif communautaire
+
 5. équidés de boucherie
 
 Décision 93/196/CEE de la Commission du 5 février 1993,
@@ -980,22 +987,12 @@ certains règlements et décisions adoptés dans les domaines de
 la libre circulation des marchandises, de la libre circulation des
 personnes, de la politique de la concurrence, de l’agriculture
 (législation vétérinaire et phytosanitaire), de la pêche, de la
-
-14
-
-Ordonnance sur les contrôles OITE
-
-Catégorie
-
-916.443.106
-
-Texte législatif communautaire
-
 politique des transports, de la fiscalité, des statistiques, de la
 politique sociale et de l’emploi, de l’environnement, de l’union
 douanière et des relations extérieures, en raison de l’adhésion
 de la Bulgarie et de la Roumanie
 (JO L 362 du 20.12.2006, p. 1)
+
 6. équidés enregistrés,
 équidés d’élevage et
 de rente
@@ -1041,18 +1038,6 @@ ovoproduits et les œufs exempts de micro-organismes pathogènes spécifiés peu
 Communauté ainsi que les conditions applicables en matière de
 certification vétérinaire, et modifiant les décisions 93/342/CEE,
 2000/585/CE et 2003/812/CE
-(JO L 295 du 25.10.2006, p. 1)
-Décision de la Commission du 26 octobre 2007 concernant
-certaines mesures de protection motivées par la détection de
-l’influenza aviaire hautement pathogène au Canada
-(JO L 283 du 27.10.2007, p. 72)
-
-9. ratites vivants et leurs
-œufs à couver
-
-Décision 2006/696/CE de la Commission du 28 août 2006
-établissant une liste des pays tiers en provenance desquels les
-volailles, les œufs à couver, les poussins d’un jour, les viandes
 
 15
 
@@ -1064,6 +1049,17 @@ Agriculture
 
 Texte législatif communautaire
 
+(JO L 295 du 25.10.2006, p. 1)
+Décision de la Commission du 26 octobre 2007 concernant
+certaines mesures de protection motivées par la détection de
+l’influenza aviaire hautement pathogène au Canada
+(JO L 283 du 27.10.2007, p. 72)
+9. ratites vivants et leurs
+œufs à couver
+
+Décision 2006/696/CE de la Commission du 28 août 2006
+établissant une liste des pays tiers en provenance desquels les
+volailles, les œufs à couver, les poussins d’un jour, les viandes
 de volaille, de ratite et de gibier à plumes sauvage, les œufs et
 ovoproduits et les œufs exempts de micro-organismes
 pathogènes spécifiés peuvent être importés et transiter dans la
@@ -1071,6 +1067,7 @@ Communauté ainsi que les conditions applicables en matière de
 certification vétérinaire, et modifiant les décisions 93/342/CEE,
 2000/585/CE et 2003/812/CE
 (JO L 295 du 25.10.2006, p. 1)
+
 10. œufs
 
 Décision 2006/696/CE de la Commission du 28 août 2006
@@ -1116,22 +1113,22 @@ destinés à la consommation humaine
 (JO L 324 du 11.12.2003, p. 37)
 modifiée en dernier lieu par la décision 2007/158/CE de la
 Commission du 7 mars 2007 modifiant les décisions
-2003/804/CE et 2003/858/CE de la Commission en ce qui
-concerne l’importation de poissons et de mollusques vivants
-destinés à la consommation humaine en provenance des pays
-tiers dont la liste figure dans le règlement (CE) no 2076/2005
-(JO L 68 du 8.3.2007, p. 10)
 
 16
 
 Ordonnance sur les contrôles OITE
 
-916.443.106
-
 Catégorie
+
+916.443.106
 
 Texte législatif communautaire
 
+2003/804/CE et 2003/858/CE de la Commission en ce qui
+concerne l’importation de poissons et de mollusques vivants
+destinés à la consommation humaine en provenance des pays
+tiers dont la liste figure dans le règlement (CE) no 2076/2005
+(JO L 68 du 8.3.2007, p. 10)
 13. embryons de bovin
 
 Décision 2006/168/CE de la Commission du 4 janvier 2006
@@ -1192,7 +1189,6 @@ Décision 96/539/CE de la Commission du 4 septembre 1996
 définissant les conditions de police sanitaire et de certification
 vétérinaire à l’importation de sperme d’animaux de l’espèce
 équine
-(JO L 230 du 11.9.1996 p. 23)
 
 17
 
@@ -1204,6 +1200,7 @@ Agriculture
 
 Texte législatif communautaire
 
+(JO L 230 du 11.9.1996 p. 23)
 modifiée en dernier lieu par la décision 2000/284/CE de la
 Commission, du 31 mars 2000, établissant la liste des centres
 agréés de collecte de sperme pour les importations de sperme
@@ -1264,7 +1261,6 @@ relative à certaines mesures de protection en relation avec
 l’influenza aviaire hautement pathogène et l’introduction dans
 la Communauté d’oiseaux de compagnie accompagnant leur
 propriétaire
-(JO L 8 du 13.1.2007, p. 29)
 
 18
 
@@ -1338,7 +1334,8 @@ de la Commission du 23 octobre 2006 portant adaptation de
 certains règlements et décisions adoptés dans les domaines de
 la libre circulation des marchandises, de la libre circulation des
 personnes, de la politique de la concurrence, de l’agriculture
-(législation vétérinaire et phytosanitaire), de la pêche, de la
+
+(JO L 8 du 13.1.2007, p. 29)
 
 19
 
@@ -1350,6 +1347,7 @@ Agriculture
 
 Texte législatif communautaire
 
+(législation vétérinaire et phytosanitaire), de la pêche, de la
 politique des transports, de la fiscalité, des statistiques, de la
 politique sociale et de l’emploi, de l’environnement, de l’union
 douanière et des relations extérieures, en raison de l’adhésion
@@ -1407,7 +1405,6 @@ vétérinaire requises à l’importation de boyaux d’animaux en
 provenance de pays tiers
 (JO L 285 01.11.2003, p. 38)
 modifiée en dernier lieu par la décision 2004/414/CE
-de la Commission du 28 avril 2004 modifiant la décision
 
 20
 
@@ -1419,6 +1416,7 @@ Catégorie
 
 Texte législatif communautaire
 
+de la Commission du 28 avril 2004 modifiant la décision
 2003/779/CE en ce qui concerne les conditions sanitaires et la
 certification vétérinaire pour les boyaux d’animaux en transit
 ou temporairement entreposés dans la Communauté
