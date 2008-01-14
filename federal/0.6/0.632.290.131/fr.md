@@ -4,8 +4,8 @@ sr: "0.632.290.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153"
 title: "Accord complémentaire du 20 juillet 1972 à l'«Accord concernant les produits horlogers entre la Confédération suisse et la CEE ainsi que les États membres»"
 lang: "fr"
-version: "2007-08-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153/20070830/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3319_3373_3153-20070830-fr-pdf-a.pdf"
+version: "2008-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153/20080115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3319_3373_3153-20080115-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 27 septembre 19721
 Instrument de ratification déposé par la Suisse le 21 décembre 1972
 Entré en vigueur pour la Suisse le 1er janvier 1973
 
-(Etat le 30 août 2007)
+(Etat le 15 janvier 2008)
 
 Le Conseil fédéral suisse,
 d’une part,
@@ -234,7 +234,6 @@ France ébauches
 51/2–63/4 FE 5180
 51/2–63/4 FE 5184
 51/2–63/4 FE 6820
-63/4–8 FE 6120
 7
 
 Ancre, sans seconde, 21 600 A/h
@@ -263,19 +262,20 @@ Quartz analogique, sans seconde, mise à l’heure électrique
 Quartz analogique, sans seconde, heure sur 24 h mise à l’heure
 électrique
 Quartz analogique, sans seconde
-Quartz analogique, sans seconde
 
 Nouvelle teneur selon le ch. I 1 de la D de la Commission mixte horlogère du 4 mai 1994
 (RO 1994 3149). Mise à jour selon la modification de 1996 (RO 1996 2866),
 la modification de 1999 (RO 1999 1405), la modification du 1er juillet 1999
 (RO 2000 82), les modifications de 2002 (RO 2002 81 454), les modifications du
 30 août 2005 (RO 2005 4391) du 4 oct. 2005 (RO 2005 4683), la modification entrée en
-vigueur le 11 oct. 2005 (RO 2005 4701) et la modification entrée en vigueur le
-30 août 2007 (RO 2007 4123).
+vigueur le 11 oct. 2005 (RO 2005 4701), la modification entrée en vigueur le
+30 août 2007 (RO 2007 4123) et la modification entrée en vigueur le 15 janvier 2008
+(RO 2008 93).
 
 5
 
 0.632.290.131
+63/4–8 FE 6120
 63/4–8 FE 6130
 63/4–8 FE 6220
 63/4–8 FE 6230
@@ -337,6 +337,7 @@ vigueur le 11 oct. 2005 (RO 2005 4701) et la modification entrée en vigueur le
 
 Tarifs douaniers
 
+Quartz analogique, sans seconde
 Quartz analogique, seconde au centre
 Quartz analogique, sans seconde
 Quartz analogique, seconde au centre
@@ -520,6 +521,7 @@ J321/103–111/2
 326-101 6 ¾ 8
 326-130 6 ¾ 8
 326-168 6 ¾ 8
+326-1301 6 ¾ 8
 336-101 6 ¾ 8
 336-130 6 ¾ 8
 336-168 6 ¾ 8
@@ -536,6 +538,7 @@ Quartz analogique, 2 aiguilles
 Quartz analogique, 3 aiguilles, cœur métallique
 Quartz analogique, 2 aiguilles, cœur métallique
 Quartz analogique, 2 aiguilles, cœur métallique, seconde à 6 h.
+Quartz analogique, 2 aiguilles, cœur métallique
 Quartz analogique, 3 aiguilles, cœur métallique
 Quartz analogique, 2 aiguilles, cœur métallique
 Quartz analogique, 2 aiguilles, cœur métallique, seconde à 6 h.
@@ -586,7 +589,6 @@ alarme, LCD
 Quartz anadigit multifonctions, 2 aiguilles, mode boussole, chrono,
 alarme, LCD
 Quartz anadigit multifonctions, 2 aiguilles, heure universelle, date,
-alarme LCD
 
 222-130
 222-1332
@@ -666,11 +668,27 @@ K83-104
 Produits horlogers – Ac. complémentaire avec la CEE
 
 9003-7300 14
+9004-1310 14
+9004-7310 14
+9005-1310 14
+9005-7310 14
+9101-7300 14
 
 0.632.290.131
 
+alarme LCD
 Quartz anadigit multifonctions, 2 aiguilles, heure universelle, date,
 alarme LCD
+Quartz anadigit multifonctions, 2 aiguilles indépendantes, date,
+alarme, LCD
+Quartz anadigit multifonctions, 2 aiguilles indépendantes, date,
+alarme, LCD
+Quartz anadigit multifonctions, 2 aiguilles indépendantes, date,
+alarme, LCD
+Quartz anadigit multifonctions, 2 aiguilles indépendantes, date,
+alarme, LCD
+Quartz anadigit multifonctions, 2 aiguilles indépendantes, date,
+alarme, LCD
 
 Société Parrenin
 51/2–63/4 HP 6553
@@ -753,6 +771,18 @@ PUW
 51/2×8 PUW 111
 63/4×8 PUW 900
 63/4×8 PUW 910
+
+Quartz analog., ohne Sekunde, Höhe 1,90 mm
+Quartz analog., ohne Sekunde, Höhe 1,20 mm
+Quartz analog., Mittelsekunde, Höhe 2,50 mm
+Quartz analog., ohne Sekunde, Höhe 2,50 mm
+
+9
+
+0.632.290.131
+
+Tarifs douaniers
+
 51/2 PUW 500
 51/2 PUW 510
 73/4 PUW 920
@@ -764,29 +794,6 @@ PUW
 101/2 PUW 241
 101/2 PUW 242
 101/2 PUW 243
-
-Quartz analog., ohne Sekunde, Höhe 1,90 mm
-Quartz analog., ohne Sekunde, Höhe 1,20 mm
-Quartz analog., Mittelsekunde, Höhe 2,50 mm
-Quartz analog., ohne Sekunde, Höhe 2,50 mm
-Quartz analog., Mittelsekunde, Höhe 2,50 mm
-Quartz analog., ohne Sekunde, Höhe 2,50 mm
-Quartz analog., Mittelsekunde, Höhe 2,50 mm
-Quartz analog., Mittelsekunde, Kalender, Höhe 2,50 mm
-Quartz analog., ohne Sekunde, Kalender, Höhe 2,50 mm
-Quartz analog., Mittelsekunde, Höhe 2,50 mm
-Quartz analog., Mittelsekunde, Kalender, Höhe 2,50 mm
-Quartz analog., ohne Sekunde, Kalender, Höhe 2,50 mm
-Quartz analog., Mittelsekunde, Kalender, Höhe 2,50 mm
-Quartz analog., ohne Sekunde, Höhe 2,50 mm
-Quartz analog., Mittelsekunde, Day-Date, Höhe 3,00 mm
-
-9
-
-0.632.290.131
-
-Tarifs douaniers
-
 111/2 PUW 250
 111/2 PUW 251
 111/2 PUW 253
@@ -798,6 +805,17 @@ Tarifs douaniers
 63/4×8 PUW 310
 111/2 PUW 255
 
+Quartz analog., Mittelsekunde, Höhe 2,50 mm
+Quartz analog., ohne Sekunde, Höhe 2,50 mm
+Quartz analog., Mittelsekunde, Höhe 2,50 mm
+Quartz analog., Mittelsekunde, Kalender, Höhe 2,50 mm
+Quartz analog., ohne Sekunde, Kalender, Höhe 2,50 mm
+Quartz analog., Mittelsekunde, Höhe 2,50 mm
+Quartz analog., Mittelsekunde, Kalender, Höhe 2,50 mm
+Quartz analog., ohne Sekunde, Kalender, Höhe 2,50 mm
+Quartz analog., Mittelsekunde, Kalender, Höhe 2,50 mm
+Quartz analog., ohne Sekunde, Höhe 2,50 mm
+Quartz analog., Mittelsekunde, Day-Date, Höhe 3,00 mm
 Quartz analog., Mittelsekunde, Höhe 2,50 mm
 Quartz analog., Mittelsekunde, Kalender, Höhe 2,50 mm
 Quartz analog., Mittelsekunde, Day-Date, Höhe 3,00 mm
@@ -851,9 +869,6 @@ TT 7334–13
 TT 7331–13
 TT 73310–13
 TT 7335–13
-TT 73350–13
-TT 731–131/4
-TT 741–131/4
 
 10
 
@@ -878,16 +893,21 @@ convertisseur
 Quartz analogique, seconde au centre, grande date à 12h
 Quartz analogique, petite seconde, grande date à 12h
 Quartz analogique, seconde au centre, jour, date, grand semainier
+
+Produits horlogers – Ac. complémentaire avec la CEE
+
+TT 73350–13
+TT 731–131/4
+TT 741–131/4
+
+0.632.290.131
+
 à 12h
 Quartz analogique, petite seconde, jour, date, grand semainier à 12h
 Mouvement à ancre mécanique, double barillet, remontage
 automatique monodirectionnel
 Mouvement chronographe à ancre mécanique, roue à colonnes,
 remontage automatique monodirectionnel
-
-Produits horlogers – Ac. complémentaire avec la CEE
-
-0.632.290.131
 
 Société FRALSEN
 131/2
