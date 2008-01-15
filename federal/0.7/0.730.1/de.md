@@ -4,31 +4,32 @@ sr: "0.730.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/623_622_622"
 title: "Übereinkommen vom 18. November 1974 über ein Internationales Energieprogramm (mit Anlage)"
 lang: "de"
-version: "2002-05-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/623_622_622/20020508/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-623_622_622-20020508-de-pdf-a.pdf"
+version: "2008-01-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/623_622_622/20080116/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-623_622_622-20080116-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Originaltext
 
-Übereinkommen
-über ein Internationales Energieprogramm
-
 0.730.1
 
+Übereinkommen
+über ein Internationales Energieprogramm
 Abgeschlossen in Paris am 18. November 1974
 Von der Bundesversammlung genehmigt am 12. März 19751
 Schweizerische Ratifikationsurkunde hinterlegt am 8. Dezember 1975
 In Kraft getreten für die Schweiz am 19. Januar 1976
 
-(Stand am 17. Dezember 2002)
+(Stand am 16. Januar 2008)
 
-Die Regierungen des Königreichs Belgien, des Königreichs Dänemark, der Bundesrepublik Deutschland, Irlands, der Italienischen Republik, Japans, Kanadas, des
-Grossherzogtums Luxemburg, des Königreichs der Niederlande, der Republik
-Österreich, des Königreichs Schweden, der Schweizerischen Eidgenossenschaft,
-Spaniens, der Republik Türkei, des Vereinigten Königreichs Grossbritannien und
-Nordirland und der Vereinigten Staaten von Amerika,
-In dem Wunsch, eine gesicherte Ölversorgung zu vernünftigen und gerechten Bedingungen zu fördern;
+Die Regierungen des Königreichs Belgien, des Königreichs Dänemark,
+der Bundesrepublik Deutschland, Irlands, der Italienischen Republik, Japans,
+Kanadas, des Grossherzogtums Luxemburg, des Königreichs der Niederlande,
+der Republik Österreich, des Königreichs Schweden, der Schweizerischen
+Eidgenossenschaft, Spaniens, der Republik Türkei, des Vereinigten Königreichs
+Grossbritannien und Nordirland und der Vereinigten Staaten von Amerika,
+In dem Wunsch, eine gesicherte Ölversorgung zu vernünftigen und gerechten
+Bedingungen zu fördern;
 Entschlossen, gemeinsame wirksame Massnahmen zu treffen, um Notständen in der
 Ölversorgung durch den Aufbau einer Selbstversorgung mit Öl in Notständen, durch
 Nachfragedrosselung und durch Zuteilung des verfügbaren Öls an ihre Länder auf
@@ -44,8 +45,8 @@ Wege der Zusammenarbeit bei der rationellen Energieverwendung, der beschleunigte
 Energiebereich und der Urananreicherung zu verringern;
 Überzeugt, dass sich diese Ziele nur durch fortgesetzte Bemühungen im Wege der
 Zusammenarbeit innerhalb leistungsfähiger Organe erreichen lassen;
-Unter Bekundung der Absicht, solche Organe im Rahmen der Organisation für Wirtschaftliche Zusammenarbeit und Entwicklung2 schaffen zu lassen;
-
+Unter Bekundung der Absicht, solche Organe im Rahmen der Organisation für
+Wirtschaftliche Zusammenarbeit und Entwicklung2 schaffen zu lassen;
 AS 1976 623; BBl 1975 I 749
 1
 AS 1976 621
@@ -65,7 +66,6 @@ In Anbetracht der besonderen Verantwortung der Regierungen für die Energieverso
 Kommen zu dem Schluss, dass es notwendig ist, ein Internationales Energieprogramm aufzustellen, das durch eine Internationale Energie-Agentur auszuführen ist,
 und sind zu diesem Zweck
 wie folgt übereingekommen:
-
 Art. 1
 1. Die Teilnehmerstaaten führen das in diesem Übereinkommen vorgesehene Internationale Energieprogramm durch die in Kapitel IX beschriebene und im folgenden
 als «Agentur» bezeichnete Internationale Energie-Agentur aus.
@@ -82,11 +82,14 @@ decken zu können. Sowohl der Verbrauch als auch die Netto-Öleinfuhren werden
 nach der durchschnittlichen Tagesmenge des vorhergehenden Kalenderjahrs berechnet.
 2. Der Verwaltungsrat beschliesst mit qualifizierter Mehrheit bis zum 1. Juli 1975
 den Tag, von dem an die Pflicht-Notstandsreserven eines jeden Teilnehmerstaats für
-die Zwecke der Berechnung seines Versorgungsanspruchs nach Artikel 7 als auf einen Umfang von 90 Tagen angehoben gelten. Jeder Teilnehmerstaat erhöht den gegenwärtigen Umfang seiner Notstandsreserven auf 90 Tage und bemüht sich, dies
+die Zwecke der Berechnung seines Versorgungsanspruchs nach Artikel 7 als auf
+einen Umfang von 90 Tagen angehoben gelten. Jeder Teilnehmerstaat erhöht den
+gegenwärtigen Umfang seiner Notstandsreserven auf 90 Tage und bemüht sich, dies
 bis zu dem in dieser Weise beschlossenen Tag zu tun.
 3. Der Ausdruck «Pflicht-Notstandsreserven» bezeichnet die Notstandsreserven, die
-den in 60 Tagen getätigten Netto-Öleinfuhren nach Absatz 1 und von dem nach Absatz 2 zu beschliessenden Tag an den in 90 Tagen getätigten Netto-Öleinfuhren nach
-Absatz 2 entsprechen.
+den in 60 Tagen getätigten Netto-Öleinfuhren nach Absatz 1 und von dem nach
+Absatz 2 zu beschliessenden Tag an den in 90 Tagen getätigten Netto-Öleinfuhren
+nach Absatz 2 entsprechen.
 
 2
 
@@ -97,10 +100,20 @@ Internationales Energieprogramm
 Art. 3
 1. Die Pflicht-Notstandsreserven nach Artikel 2 können die Übereinstimmung mit
 der Anlage, die Bestandteil dieses Übereinkommens ist, erfüllt werden durch
-– Ölvorräte,
-– Kapazität der Umstellung auf andere Energieträger,
-– bereitgehaltene zusätzliche Ölförderung.
-2. Der Verwaltungsrat beschliesst mit Stimmenmehrheit bis zum 1. Juli 1975, inwieweit die Pflicht-Notstandsreserven durch die in Absatz 1 genannten Elemente
+–
+
+Ölvorräte,
+
+–
+
+Kapazität der Umstellung auf andere Energieträger,
+
+–
+
+bereitgehaltene zusätzliche Ölförderung.
+
+2. Der Verwaltungsrat beschliesst mit Stimmenmehrheit bis zum 1. Juli 1975,
+inwieweit die Pflicht-Notstandsreserven durch die in Absatz 1 genannten Elemente
 erfüllt werden können.
 Art. 4
 1. Die Ständige Gruppe für Notstandsfragen überprüft laufend die Wirksamkeit der
@@ -119,8 +132,7 @@ nach Kapitel IV zu senken.
 2. Die Ständige Gruppe für Notstandsfragen überprüft und beurteilt laufend
 –
 
-das Programm eines jeden Teilnehmerstaats für Massnahmen zur
-Nachfragedrosselung,
+das Programm eines jeden Teilnehmerstaats für Massnahmen zur Nachfragedrosselung,
 
 –
 
@@ -162,25 +174,26 @@ beschliessen.
 Verfahren für die Zuteilung von Öl sowie über Verfahren und Modalitäten für die
 Beteiligung der Ölgesellschaften daran im Rahmen dieses Übereinkommens.
 Art. 7
-1. Wird die Zuteilung von Öl nach Artikel 13, 14 oder 15 vorgenommen, so hat jeder Teilnehmerstaat einen Versorgungsanspruch, der seinem zulässigen Verbrauch
+1. Wird die Zuteilung von Öl nach Artikel 13, 14 oder 15 vorgenommen, so hat
+jeder Teilnehmerstaat einen Versorgungsanspruch, der seinem zulässigen Verbrauch
 abzüglich seiner Pflicht zum Abbau der Notstandsreserven entspricht.
-2. Ein Teilnehmerstaat, dessen Versorgungsanspruch seine gesamte normale Inlandproduktion und seine während eines Notstands zur Verfügung stehenden tatsächlichen Nettoeinfuhren übersteigt, hat ein Zuteilungsrecht, auf Grund dessen ihm
-zusätzliche Nettoeinfuhren in Höhe dieses Überschusses zustehen.
+2. Ein Teilnehmerstaat, dessen Versorgungsanspruch seine gesamte normale
+Inlandproduktion und seine während eines Notstands zur Verfügung stehenden
+tatsächlichen Nettoeinfuhren übersteigt, hat ein Zuteilungsrecht, auf Grund dessen
+ihm zusätzliche Nettoeinfuhren in Höhe dieses Überschusses zustehen.
 3. Ein Teilnehmerstaat, dessen gesamte normale Inlandsproduktion und dessen
 während eines Notstands zur Verfügung stehende tatsächliche Nettoeinfuhren seinen
-Versorgungsanspruch übersteigen, unterliegt einer Zuteilungspflicht, auf Grund deren er die diesem Überschuss entsprechende Ölmenge unmittelbar oder mittelbar an
-andere Teilnehmerstaaten liefern muss. Dies hindert die Teilnehmerstaaten nicht,
+Versorgungsanspruch übersteigen, unterliegt einer Zuteilungspflicht, auf Grund
+deren er die diesem Überschuss entsprechende Ölmenge unmittelbar oder mittelbar
+an andere Teilnehmerstaaten liefern muss. Dies hindert die Teilnehmerstaaten nicht,
 weiterhin Ölausfuhren in Nichtteilnehmerstaaten durchzuführen.
 4. Der Ausdruck «zulässiger Verbrauch» bezeichnet die durchschnittliche tägliche
-Endverbrauchsrate, die nach Inkraftsetzung des anzuwendenden Umfangs der
-Nachfragedrosselung in Notständen zulässig ist; eine etwaige weitere freiwillige
-Nachfragedrosselung durch einen Teilnehmerstaat lässt sein Zuteilungsrecht oder
-seine Zuteilungspflicht unberührt.
+Endverbrauchsrate, die nach Inkraftsetzung des anzuwendenden Umfangs der Nachfragedrosselung in Notständen zulässig ist; eine etwaige weitere freiwillige Nachfragedrosselung durch einen Teilnehmerstaat lässt sein Zuteilungsrecht oder seine
+Zuteilungspflicht unberührt.
 5. Der Ausdruck «Pflicht zum Abbau der Notstandsreserven» bezeichnet die
 Pflicht-Notstandsreserven eines Teilnehmerstaats, dividiert durch die Summe der
 Pflicht-Notstandsreserven der Gruppe und multipliziert mit dem Versorgungsdefizit
 der Gruppe.
-
 4
 
 Internationales Energieprogramm
@@ -188,7 +201,8 @@ Internationales Energieprogramm
 0.730.1
 
 6. Der Ausdruck «Versorgungsdefizit der Gruppe» bezeichnet das Defizit der Gruppe, gemessen nach dem gesamten zulässigen Verbrauch der Gruppe abzüglich der
-Tagesrate der der Gruppe während eines Notstands zur Verfügung stehenden Ölmengen.
+Tagesrate der der Gruppe während eines Notstands zur Verfügung stehenden
+Ölmengen.
 7. Der Ausdruck «der Gruppe zur Verfügung stehende Ölmengen» bezeichnet
 –
 
@@ -200,24 +214,22 @@ alle von ausserhalb der Gruppe eingeführten Mineralölerzeugnisse und
 
 –
 
-alle Fertigerzeugnisse und Raffinerie-Halbfertigerzeugnisse, die in
-Verbindung mit Erdgas und Rohöl erzeugt werden und der Gruppe zur
-Verfügung stehen.
+alle Fertigerzeugnisse und Raffinerie-Halbfertigerzeugnisse, die in Verbindung mit Erdgas und Rohöl erzeugt werden und der Gruppe zur Verfügung
+stehen.
 
-8. Der Ausdruck «Endverbrauch» bezeichnet den gesamten Inlandsverbrauch an allen Mineralöl-Fertigerzeugnissen.
+8. Der Ausdruck «Endverbrauch» bezeichnet den gesamten Inlandsverbrauch an
+allen Mineralöl-Fertigerzeugnissen.
 Art. 8
 1. Wird einem Teilnehmerstaat nach Artikel 17 Öl zugeteilt,
 –
 
 so hat der betreffende Teilnehmerstaat die Kürzung seiner Ölversorgung um
-bis zu 7 Prozent seines Endverbrauchs während des Grundzeitraums in
-seinem Endverbrauch aufzufangen,
+bis zu 7 Prozent seines Endverbrauchs während des Grundzeitraums in seinem Endverbrauch aufzufangen,
 
 –
 
 so hat der betreffende Teilnehmerstaat ein Zuteilungsrecht, das der Kürzung
-seiner Ölversorgung entspricht, die zu einer Herabsetzung seines
-Endverbrauchs über diesen Prozentsatz hinaus führt.
+seiner Ölversorgung entspricht, die zu einer Herabsetzung seines Endverbrauchs über diesen Prozentsatz hinaus führt.
 
 2. Die Verpflichtung zur Zuteilung dieser Ölmenge tragen die anderen Teilnehmerstaaten gemeinsam auf der Grundlage ihres Endverbrauchs während des Grundzeitraums.
 3. Die Teilnehmerstaaten können ihre Zuteilungspflicht nach eigener Wahl durch
@@ -244,14 +256,16 @@ werden.
 
 2. Für die Berechnung des Zuteilungsrechts eines Teilnehmerstaats werden die von
 dem betreffenden Teilnehmerstaat normalerweise aus anderen Teilnehmerstaaten
-oder aus Nichtteilnehmerstaaten eingeführten Mineralölerzeugnisse in Rohöleinheiten ausgedrückt und so behandelt, als seien es Rohöleinfuhren des betreffenden
-Teilnehmerstaats.
+oder aus Nichtteilnehmerstaaten eingeführten Mineralölerzeugnisse in Rohöleinhei-
+
 5
 
 0.730.1
 
 Energie
 
+ten ausgedrückt und so behandelt, als seien es Rohöleinfuhren des betreffenden
+Teilnehmerstaats.
 3. Soweit möglich werden die üblichen Versorgungswege sowie die üblichen Versorgungsantelle zwischen Rohöl und Ölerzeugnissen und zwischen verschiedenen
 Kategorien von Rohöl und Ölerzeugnissen beibehalten.
 4. Wenn eine Zuteilung vorgenommen wird, besteht ein Ziel des Programms darin,
@@ -266,7 +280,8 @@ von der Ständigen Gruppe für Notstandsfragen geprüft.
 Art. 11
 1. Ziel des Programms ist es nicht, zu versuchen, in einem Notstand den Anteil an
 der Weltölversorgung, den die Gruppe unter normalen Marktbedingungen hatte, zu
-vergrössern. Die traditionellen Ölhandelsstrukturen sollen soweit angemessen beibehalten werden, und die Lage einzelner Nichtteilnehmerstaaten soll gebührend berücksichtigt werden.
+vergrössern. Die traditionellen Ölhandelsstrukturen sollen soweit angemessen beibehalten werden, und die Lage einzelner Nichtteilnehmerstaaten soll gebührend
+berücksichtigt werden.
 2. Um die in Absatz 1 aufgeführten Grundsätze aufrechtzuerhalten, unterbreitet der
 Geschäftsführende Ausschuss dem Verwaltungsrat gegebenenfalls Vorschläge, und
 dieser beschliesst mit Stimmenmehrheit darüber.
@@ -276,18 +291,21 @@ Inkraftsetzung von Massnahmen
 Inkraftsetzung von Massnahmen
 Art. 12
 Sobald die Gruppe als Ganzes oder ein Teilnehmerstaat eine Kürzung der Ölversorgung erleidet oder begründeterweise zu erwarten hat, werden gemäss diesem Kapitel
-die Notstandsmassnahmen in Kraft gesetzt, die aus der in Kapitel II genannten obligatorischen Nachfragedrosselung und der in Kapitel III genannten Zuteilung des
+die Notstandsmassnahmen in Kraft gesetzt, die aus der in Kapitel II genannten
+obligatorischen Nachfragedrosselung und der in Kapitel III genannten Zuteilung des
 verfügbaren Öls bestehen.
-Art. 13
-Sobald die Gruppe eine Kürzung der Tagesrate ihrer Ölversorgung um mindestens 7
-Prozent ihrer durchschnittlichen täglichen Endverbrauchsrate während des Grundzeitraums erleidet oder begründeterweise zu erwarten hat, ergreift jeder Teilnehmer6
+
+6
 
 Internationales Energieprogramm
 
 0.730.1
 
-staat ausreichende Massnahmen zur Drosselung der Nachfrage, um seinen Endverbrauch um eine Menge zu verringern, die 7 Prozent seines Endverbrauchs während
-des Grundzeitraums entspricht; die Zuteilung des verfügbaren Öls an die Teilnehmerstaaten erfolgt nach den Artikeln 7, 9, 10 und 11.
+Art. 13
+Sobald die Gruppe eine Kürzung der Tagesrate ihrer Ölversorgung um mindestens
+7 Prozent ihrer durchschnittlichen täglichen Endverbrauchsrate während des Grundzeitraums erleidet oder begründeterweise zu erwarten hat, ergreift jeder Teilnehmerstaat ausreichende Massnahmen zur Drosselung der Nachfrage, um seinen Endverbrauch um eine Menge zu verringern, die 7 Prozent seines Endverbrauchs
+während des Grundzeitraums entspricht; die Zuteilung des verfügbaren Öls an die
+Teilnehmerstaaten erfolgt nach den Artikeln 7, 9, 10 und 11.
 Art. 14
 Sobald die Gruppe eine Kürzung der Tagesrate ihrer Ölversorgung um mindestens
 12 Prozent ihrer durchschnittlichen täglichen Endverbrauchsrate während des
@@ -297,47 +315,58 @@ während des Grundzeitraums entspricht; die Zuteilung des verfügbaren Öls an d
 Teilnehmerstaaten erfolgt nach den Artikeln 7, 9, 10 und 11.
 Art. 15
 Hat die Summe der täglichen Pflicht zum Abbau der Notstandsreserven nach Artikel
-7 50 Prozent der Pflicht-Notstandsreserven erreicht und ist ein Beschluss nach Artikel 20 gefasst worden, so ergreift jeder Teilnehmerstaat die auf diese Weise beschlossenen Massnahmen, die Zuteilung des verfügbaren Öls an die Teilnehmerstaaten erfolgt nach den Artikeln 7, 9, 10 und 11.
+7 50 Prozent der Pflicht-Notstandsreserven erreicht und ist ein Beschluss nach
+Artikel 20 gefasst worden, so ergreift jeder Teilnehmerstaat die auf diese Weise
+beschlossenen Massnahmen, die Zuteilung des verfügbaren Öls an die Teilnehmerstaaten erfolgt nach den Artikeln 7, 9, 10 und 11.
 Art. 16
 Wird eine Nachfragedrosselung nach diesem Kapitel in Kraft gesetzt, so kann ein
 Teilnehmerstaat an die Stelle von Massnahmen zur Drosselung der Nachfrage die
 Verwendung der Notstandsreserven treten lassen, die er über seine in dem Programm vorgesehenen Pflicht-Notstandsreserven hinaus besitzt.
 Art. 17
-1. Sobald ein Teilnehmerstaat eine Kürzung der Tagesrate seiner Ölversorgung erleidet oder begründeterweise zu erwarten hat, die zu einer Kürzung seiner täglichen
-Endverbrauchsrate um eine Menge führt, die 7 Prozent seiner durchschnittlichen
-täglichen Endverbrauchsrate während des Grundzeitraums übersteigt, erfolgt die
-Zuteilung des verfügbaren Öls an diesen Teilnehmerstaat nach den Artikeln 8 bis 11.
-2. Eine Zuteilung des verfügbaren Öls erfolgt auch, wenn die Bedingungen des Absatzes 1 in einem grösseren Gebiet eines Teilnehmerstaats erfüllt sind, dessen Ölmarkt unvollständig integriert ist. In diesem Fall wird die Zuteilungspflicht der anderen Teilnehmerstaaten um die theoretische Zuteilungspflicht eines oder mehrerer
-anderer grösserer Gebiete des betreffenden Teilnehmerstaats herabgesetzt.
-Art. 18
-1. Der Ausdruck «Grundzeitraum» bezeichnet die letzten vier Vierteljahre mit einem Verzögerungsfaktor von jeweils einem Vierteljahr, das zur Sammlung von Informationen benötigt wird. Solange Notstandsmassnahmen im Hinblick auf die
+1. Sobald ein Teilnehmerstaat eine Kürzung der Tagesrate seiner Ölversorgung
+erleidet oder begründeterweise zu erwarten hat, die zu einer Kürzung seiner täglichen Endverbrauchsrate um eine Menge führt, die 7 Prozent seiner durchschnittlichen täglichen Endverbrauchsrate während des Grundzeitraums übersteigt, erfolgt
+die Zuteilung des verfügbaren Öls an diesen Teilnehmerstaat nach den Artikeln 8 bis
+11.
+2. Eine Zuteilung des verfügbaren Öls erfolgt auch, wenn die Bedingungen des
+Absatzes 1 in einem grösseren Gebiet eines Teilnehmerstaats erfüllt sind, dessen
+Ölmarkt unvollständig integriert ist. In diesem Fall wird die Zuteilungspflicht der
+anderen Teilnehmerstaaten um die theoretische Zuteilungspflicht eines oder mehrerer anderer grösserer Gebiete des betreffenden Teilnehmerstaats herabgesetzt.
+
 7
 
 0.730.1
 
 Energie
 
+Art. 18
+1. Der Ausdruck «Grundzeitraum» bezeichnet die letzten vier Vierteljahre mit
+einem Verzögerungsfaktor von jeweils einem Vierteljahr, das zur Sammlung von
+Informationen benötigt wird. Solange Notstandsmassnahmen im Hinblick auf die
 Gruppe oder einen Teilnehmerstaat angewendet werden, bleibt der Grundzeitraum
 unverändert.
 2. Die Ständige Gruppe für Notstandsfragen prüft den in Absatz 1 vorgesehenen
 Grundzeitraum unter Berücksichtigung insbesondere von Faktoren wie Wachstum,
-Jahreszeitliche Verbrauchsschwankungen und konjunkturelle Änderungen und erstattet dem Geschäftsführenden Ausschuss bis zum 1. April 1975 Bericht. Der Geschäftsführende Ausschuss unterbreitet dem Verwaltungsrat gegebenenfalls Vorschläge; dieser beschliesst darüber mit Stimmenmehrheit bis zum 1. Juli 1975.
+Jahreszeitliche Verbrauchsschwankungen und konjunkturelle Änderungen und
+erstattet dem Geschäftsführenden Ausschuss bis zum 1. April 1975 Bericht. Der
+Geschäftsführende Ausschuss unterbreitet dem Verwaltungsrat gegebenenfalls Vorschläge; dieser beschliesst darüber mit Stimmenmehrheit bis zum 1. Juli 1975.
 Art. 19
 1. Das Sekretariat gibt eine Beurteilung ab, wenn eine Kürzung der Ölversorgung
 nach Artikel 13, 14 oder 17 eingetreten oder begründeterweise zu erwarten ist, und
 stellt für jeden Teilnehmerstaat und für die Gruppe das Ausmass der Kürzung oder
 der erwarteten Kürzung fest. Das Sekretariat hält den Geschäftsführenden Ausschuss
 über seine Beratungen auf dem laufenden; unverzüglich teilt es den Mitgliedern des
-Ausschusses seine Beurteilung mit und unterrichtet die Teilnehmerstaaten. Der Bericht enthält auch Informationen über die Art der Kürzung.
+Ausschusses seine Beurteilung mit und unterrichtet die Teilnehmerstaaten. Der
+Bericht enthält auch Informationen über die Art der Kürzung.
 2. Innerhalb von 48 Stunden nach Mitteilung einer Beurteilung durch das Sekretariat tritt der Ausschuss zusammen, um die Richtigkeit der zusammengestellten Daten
 und der vorgelegten Informationen zu überprüfen. Der Ausschuss berichtet dem
 Verwaltungsrat innerhalb weiterer 48 Stunden. Der Bericht legt die von den Mitgliedern des Ausschusses zum Ausdruck gebrachten Ansichten dar, einschliesslich
 etwaiger Ansichten darüber, wie dem Notstand zu begegnen ist.
-3. Innerhalb von 48 Stunden nach Erhalt des Berichts des Geschäftsführenden Ausschusses tritt der Verwaltungsrat zusammen, um die Beurteilung des Sekretariats
+3. Innerhalb von 48 Stunden nach Erhalt des Berichts des Geschäftsführenden
+Ausschusses tritt der Verwaltungsrat zusammen, um die Beurteilung des Sekretariats
 unter Berücksichtigung dieses Berichts zu überprüfen. Die Inkraftsetzung von Notstandsmassnahmen wird als bestätigt angesehen, und die Teilnehmerstaaten führen
 diese Massnahmen innerhalb von 15 Tagen nach einer solchen Bestätigung durch,
-sofern nicht der Verwaltungsrat mit qualifizierter Mehrheit innerhalb weiterer 48
-Stunden beschliesst, die Notstandsmassnahmen nicht in Kraft zu setzen, sie nur
+sofern nicht der Verwaltungsrat mit qualifizierter Mehrheit innerhalb weiterer
+48 Stunden beschliesst, die Notstandsmassnahmen nicht in Kraft zu setzen, sie nur
 teilweise in Kraft zu setzen oder eine andere Frist für ihre Durchführung festzulegen.
 4. Sind laut Beurteilung des Sekretariats die Bedingungen der Artikel 14, 13 und 17
 in bezug auf mehr als einen dieser Artikel erfüllt, so wird jeder Beschluss, Notstandsmassnahmen nicht in Kraft zu setzen, für jeden Artikel gesondert und in der
@@ -346,8 +375,6 @@ als einen Teilnehmerstaat erfüllt, so wird jeder Beschluss, die Zuteilung nicht
 Kraft zu setzen, für jeden Staat gesondert gefasst.
 5. Beschlüsse nach den Absätzen 3 und 4 können jederzeit vom Verwaltungsrat mit
 Stimmenmehrheit aufgehoben werden.
-6. Bei seiner Beurteilung nach diesem Artikel konsultiert das Sekretariat die Ölgesellschaften, um deren Ansichten über die Lage und die Angemessenheit der zu
-treffenden Massnahmen zu hören.
 
 8
 
@@ -355,6 +382,8 @@ Internationales Energieprogramm
 
 0.730.1
 
+6. Bei seiner Beurteilung nach diesem Artikel konsultiert das Sekretariat die Ölgesellschaften, um deren Ansichten über die Lage und die Angemessenheit der zu
+treffenden Massnahmen zu hören.
 7. Spätestens mit Inkraftsetzung der Notstandmassnahmen wird ein internationaler
 Beirat aus der Ölwirtschaft einberufen, der die Agentur dabei unterstützt, die wirksame Durchführung dieser Massnahmen sicherzustellen.
 Art. 20
@@ -365,32 +394,36 @@ unterrichtet die Teilnehmerstaaten. Der Bericht enthält auch Informationen übe
 Öllage.
 2. Der Geschäftsführende Ausschuss tritt innerhalb von 72 Stunden nach Mitteilung
 der Beurteilung durch das Sekretariat zusammen, um die zusammengestellten Daten
-und die vorgelegten Informationen zu überprüfen. Auf Grund der verfügbaren Informationen erstattet der Ausschuss dem Verwaltungsrat innerhalb weiterer 48
-Stunden Bericht, wobei er Massnahmen vorschlägt, die notwendig sind, um den
+und die vorgelegten Informationen zu überprüfen. Auf Grund der verfügbaren
+Informationen erstattet der Ausschuss dem Verwaltungsrat innerhalb weiterer
+48 Stunden Bericht, wobei er Massnahmen vorschlägt, die notwendig sind, um den
 Erfordernissen der Lage gerecht zu werden, darunter die etwa erforderliche Verstärkung der obligatorischen Nachfragedrosselung. Der Bericht legt die von den Mitgliedern des Ausschusses zum Ausdruck gebrachten Ansichten dar.
 3. Der Verwaltungsrat tritt innerhalb von 48 Stunden nach Erhalt des Berichts und
-des Vorschlags des Ausschusses zusammen. Der Verwaltungsrat überprüft die Beurteilung des Sekretariats und den Bericht des Geschäftsführenden Ausschusses und
-beschliesst innerhalb weiterer 48 Stunden mit qualifizierter Mehrheit über die Massnahmen, die notwendig sind, um den Erfordernissen der Lage gerecht zu werden,
-darunter die etwa erforderliche Verstärkung der obligatorischen Nachfragedrosselung.
+des Vorschlags des Ausschusses zusammen. Der Verwaltungsrat überprüft die
+Beurteilung des Sekretariats und den Bericht des Geschäftsführenden Ausschusses
+und beschliesst innerhalb weiterer 48 Stunden mit qualifizierter Mehrheit über die
+Massnahmen, die notwendig sind, um den Erfordernissen der Lage gerecht zu werden, darunter die etwa erforderliche Verstärkung der obligatorischen Nachfragedrosselung.
 Art. 21
-1. Jeder Teilnehmerstaat kann das Sekretariat ersuchen, eine Beurteilung nach Artikel 19 oder 20 abzugeben.
-2. Gibt das Sekretariat innerhalb von 72 Stunden nach einem solchen Ersuchen keine Beurteilung ab, so kann der Teilnehmerstaat den Geschäftsführenden Ausschuss
-ersuchen, zusammenzutreten und die Lage nach Massgabe dieses Übereinkommens
-zu erörtern.
-3. Der Geschäftsführende Ausschuss tritt innerhalb von 48 Stunden nach einem solchen Ersuchen zusammen, um die Lage zu erörtern. Auf Verlangen eines Teilnehmerstaats erstattet er dem Verwaltungsrat innerhalb weiterer 48 Stunden Bericht.
+1. Jeder Teilnehmerstaat kann das Sekretariat ersuchen, eine Beurteilung nach
+Artikel 19 oder 20 abzugeben.
+2. Gibt das Sekretariat innerhalb von 72 Stunden nach einem solchen Ersuchen
+keine Beurteilung ab, so kann der Teilnehmerstaat den Geschäftsführenden Ausschuss ersuchen, zusammenzutreten und die Lage nach Massgabe dieses Übereinkommens zu erörtern.
+3. Der Geschäftsführende Ausschuss tritt innerhalb von 48 Stunden nach einem
+solchen Ersuchen zusammen, um die Lage zu erörtern. Auf Verlangen eines Teilnehmerstaats erstattet er dem Verwaltungsrat innerhalb weiterer 48 Stunden Bericht.
 Der Bericht legt die von den Mitgliedern des Ausschusses und vom Sekretariat zum
 Ausdruck gebrachten Ansichten dar, einschliesslich etwaiger Ansichten darüber, wie
 der Lage zu begegnen ist.
-4. Der Verwaltungsrat tritt innerhalb von 48 Stunden nach Erhalt des Berichts des
-Geschäftsführenden Ausschusses zusammen. Stellt er mit Stimmenmehrheit fest,
-dass die in Artikel 13, 14, 15 oder 17 aufgeführten Bedingungen erfüllt sind, so
-werden Notstandsmassnahmen entsprechend in Kraft gesetzt.
+
 9
 
 0.730.1
 
 Energie
 
+4. Der Verwaltungsrat tritt innerhalb von 48 Stunden nach Erhalt des Berichts des
+Geschäftsführenden Ausschusses zusammen. Stellt er mit Stimmenmehrheit fest,
+dass die in Artikel 13, 14, 15 oder 17 aufgeführten Bedingungen erfüllt sind, so
+werden Notstandsmassnahmen entsprechend in Kraft gesetzt.
 Art. 22
 Der Verwaltungsrat kann jederzeit einstimmig beschliessen, in diesem Übereinkommen nicht vorgesehene geeignete Notstandsmassnahmen in Kraft zu setzen, falls
 es die Lage erfordert.
@@ -404,21 +437,16 @@ hält den Geschäftsführenden Ausschuss über seine Beratungen auf dem laufende
 unverzüglich teilt es den Mitgliedern des Ausschusses seine Beurteilung mit und
 unterrichtet die Teilnehmerstaaten.
 2. Der Geschäftsführende Ausschuss tritt innerhalb von 72 Stunden nach Mitteilung
-einer Beurteilung durch das Sekretariat zusammen, um die zusammengestellten Daten und die vorgelegten Informationen zu überprüfen. Er erstattet dem Verwaltungsrat innerhalb weiterer 48 Stunden Bericht. Der Bericht legt die von den Mitgliedern
-des Ausschusses zum Ausdruck gebrachten Ansichten dar, einschliesslich etwaiger
-Ansichten darüber, wie dem Notstand zu begegnen ist.
+einer Beurteilung durch das Sekretariat zusammen, um die zusammengestellten
+Daten und die vorgelegten Informationen zu überprüfen. Er erstattet dem Verwaltungsrat innerhalb weiterer 48 Stunden Bericht. Der Bericht legt die von den Mitgliedern des Ausschusses zum Ausdruck gebrachten Ansichten dar, einschliesslich
+etwaiger Ansichten darüber, wie dem Notstand zu begegnen ist.
 3. Der Verwaltungsrat tritt innerhalb von 48 Stunden nach Erhalt des Berichts des
 Ausschusses zusammen, um die Beurteilung des Sekretariats unter Berücksichtigung
-des Berichts des Geschäftsführenden Ausschusses zu überprüfen. Die Ausserkraftsetzung der Notstandsmassnahmen oder die anwendbare Verringerung der Nachfragedrosselung gilt als bestätigt, sofern der Verwaltungsrat nicht innerhalb weiterer 48
-Stunden mit qualifizierter Mehrheit beschliesst, die Notstandsmassnahmen aufrechtzuerhalten oder nur teilweise ausser Kraft zu setzen.
-4. Bei der Abgabe seiner Beurteilung nach diesem Artikel konsultiert das Sekretariat den in Artikel 19 Absatz 7 genannten internationalen Beirat, um dessen Ansichten
-über die Lage und die Angemessenheit der zu treffenden Massnahmen zu hören.
-5. Jeder Teilnehmerstaat kann das Sekretariat ersuchen, eine Beurteilung nach diesem Artikel abzugeben.
-Art. 24
-Solange Notstandsmassnahmen in Kraft sind und das Sekretariat keine Beurteilung
-nach Artikel 23 abgegeben hat, kann der Verwaltungsrat jederzeit mit qualifizierter
-Mehrheit beschliessen, die Massnahmen entweder vollständig oder teilweise ausser
-Kraft zu setzen.
+des Berichts des Geschäftsführenden Ausschusses zu überprüfen. Die Ausserkraftsetzung der Notstandsmassnahmen oder die anwendbare Verringerung der Nachfragedrosselung gilt als bestätigt, sofern der Verwaltungsrat nicht innerhalb weiterer
+48 Stunden mit qualifizierter Mehrheit beschliesst, die Notstandsmassnahmen aufrechtzuerhalten oder nur teilweise ausser Kraft zu setzen.
+4. Bei der Abgabe seiner Beurteilung nach diesem Artikel konsultiert das Sekretariat den in Artikel 19 Absatz 7 genannten internationalen Beirat, um dessen Ansichten über die Lage und die Angemessenheit der zu treffenden Massnahmen zu hören.
+5. Jeder Teilnehmerstaat kann das Sekretariat ersuchen, eine Beurteilung nach
+diesem Artikel abzugeben.
 
 10
 
@@ -426,10 +454,17 @@ Internationales Energieprogramm
 
 0.730.1
 
+Art. 24
+Solange Notstandsmassnahmen in Kraft sind und das Sekretariat keine Beurteilung
+nach Artikel 23 abgegeben hat, kann der Verwaltungsrat jederzeit mit qualifizierter
+Mehrheit beschliessen, die Massnahmen entweder vollständig oder teilweise ausser
+Kraft zu setzen.
+
 Kapitel V
 Informationssystem betreffend den internationalen Ölmarkt
 Art. 25
-1. Die Teilnehmerstaaten errichten ein Informationssystem, das aus zwei Teilen besteht,
+1. Die Teilnehmerstaaten errichten ein Informationssystem, das aus zwei Teilen
+besteht,
 –
 
 einem allgemeinen Teil, der sich mit der Lage des internationalen Ölmarkts
@@ -445,14 +480,14 @@ auch in Notständen unterhalten, wobei die Vertraulichkeit der zur Verfügung ge
 3. Das Sekretariat ist für die Handhabung des Informationssystems verantwortlich
 und stellt den Teilnehmerstaaten die gesammelten Informationen zur Verfügung.
 Art. 26
-Der Ausdruck «Ölgesellschaften» bezeichnet internationale Gesellschaften, nationale
-Gesellschaften, nicht-integrierte Gesellschaften und andere Rechtsträger, die eine
+Der Ausdruck «Ölgesellschaften» bezeichnet internationale Gesellschaften, nationale Gesellschaften, nicht-integrierte Gesellschaften und andere Rechtsträger, die eine
 bedeutende Rolle in der internationalen Ölwirtschaft spielen.
 
 Allgemeiner Teil
 Art. 27
-1. Im Rahmen des allgemeinen Teils des Informationssystems stellen die Teilnehmerstaaten dem Sekretariat regelmässig Informationen über die nach Artikel 29 festgelegten Einzelangaben über folgende Gegenstände zur Verfügung, die sich auf die
-innerhalb ihres jeweiligen Hoheitsbereichs tätigen Ölgesellschaften beziehen:
+1. Im Rahmen des allgemeinen Teils des Informationssystems stellen die Teilnehmerstaaten dem Sekretariat regelmässig Informationen über die nach Artikel 29
+festgelegten Einzelangaben über folgende Gegenstände zur Verfügung, die sich auf
+die innerhalb ihres jeweiligen Hoheitsbereichs tätigen Ölgesellschaften beziehen:
 a)
 
 Gesellschaftsstruktur;
@@ -465,13 +500,20 @@ c)
 
 durchgeführte Investitionen;
 
+11
+
+0.730.1
+
+Energie
+
 d)
 
 Bedingungen von Vereinbarungen über den Zugang zu grösseren Rohölquellen;
 
 e)
 
-derzeitige Produktionsraten und voraussichtliche Veränderungen dieser Raten;
+derzeitige Produktionsraten und voraussichtliche Veränderungen dieser
+Raten;
 
 f)
 
@@ -481,11 +523,6 @@ Abnehmer (Kriterien und tatsächliche Abwicklungen);
 g)
 
 Vorräte;
-11
-
-0.730.1
-
-Energie
 
 h)
 
@@ -513,23 +550,24 @@ eines Teilnehmerstaats verstossen wird.
 erlangen, die er nicht durch Anwendung seiner Gesetze oder durch seine Einrichtungen und Gepflogenheiten von dieser Gesellschaft erlangen könnte, wenn diese
 ausschliesslich innerhalb seines Hoheitsbereichs tätig wäre.
 Art. 28
-Informationen, die «keinen besonderen Rechtsschutz geniessen», sind Informationen, die nicht Patente, Fabrik- oder Handelsmarken, wissenschaftliche oder Fabrikationsverfahren oder -entwicklungen, Einzelverkäufe, Steuererklärungen, Kundenlisten oder geologische oder geophysikalische Informationen einschliesslich Karten
-darstellen oder sich darauf beziehen.
+Informationen, die «keinen besonderen Rechtsschutz geniessen», sind Informationen, die nicht Patente, Fabrik- oder Handelsmarken, wissenschaftliche oder Fabrikationsverfahren oder -entwicklungen, Einzelverkäufe, Steuererklärungen, Kundenlisten oder geologische oder geophysikalische Informationen einschliesslich
+Karten darstellen oder sich darauf beziehen.
 Art. 29
 1. Innerhalb von 60 Tagen nach dem ersten Tag der vorläufigen Anwendung dieses
-Übereinkommens und gegebenenfalls danach legt die Ständige Gruppe für den Ölmarkt dem Geschäftsführenden Ausschuss einen Bericht vor, in dem die Einzelangaben im Rahmen der in Artikel 27 Absatz 1 enthaltenen Liste von Gegenständen
-festgelegt werden, die für die wirksame Handhabung des allgemeinen Teils erforderlich sind, und in dem die Verfahren für den regelmässigen Erhalt solcher Angaben dargelegt werden.
-2. Der Geschäftsführende Ausschuss überprüft den Bericht und unterbreitet dem
-Verwaltungsrat Vorschläge; dieser fasst innerhalb von 30 Tagen nach Vorlage des
-Berichts an den Geschäftsführenden Ausschuss mit Stimmenmehrheit die erforderlichen Beschlüsse für die Einrichtung und wirksame Handhabung des allgemeinen
-Teils.
-
+Übereinkommens und gegebenenfalls danach legt die Ständige Gruppe für den
+Ölmarkt dem Geschäftsführenden Ausschuss einen Bericht vor, in dem die Einzelangaben im Rahmen der in Artikel 27 Absatz 1 enthaltenen Liste von Gegenständen
+festgelegt werden, die für die wirksame Handhabung des allgemeinen Teils erforderlich sind, und in dem die Verfahren für den regelmässigen Erhalt solcher Angaben
+dargelegt werden.
 12
 
 Internationales Energieprogramm
 
 0.730.1
 
+2. Der Geschäftsführende Ausschuss überprüft den Bericht und unterbreitet dem
+Verwaltungsrat Vorschläge; dieser fasst innerhalb von 30 Tagen nach Vorlage des
+Berichts an den Geschäftsführenden Ausschuss mit Stimmenmehrheit die erforderlichen Beschlüsse für die Einrichtung und wirksame Handhabung des allgemeinen
+Teils.
 Art. 30
 Bei der Ausarbeitung ihrer Berichte nach Artikel 29 wird die Ständige Gruppe für
 den Ölmarkt
@@ -545,8 +583,7 @@ von Belang sind,
 
 –
 
-bestimmte Angaben festlegen, die für die Lösung dieser Probleme und
-Fragen nützlich und notwendig sind;
+bestimmte Angaben festlegen, die für die Lösung dieser Probleme und Fragen nützlich und notwendig sind;
 
 –
 
@@ -555,14 +592,15 @@ aufstellen, um die Vergleichbarkeit der Angaben sicherzustellen;
 
 –
 
-Verfahren zur Gewährleistung der Vertraulichkeit der Informationen
-ausarbeiten.
+Verfahren zur Gewährleistung der Vertraulichkeit der Informationen ausarbeiten.
 
 Art. 31
-1. Die Ständige Gruppe für den Ölmarkt überprüft laufend die Handhabung des allgemeinen Teils.
-2. Sollten sich die Bedingungen des internationalen Ölmarkts ändern, so erstattet
-die Ständige Gruppe für den Ölmarkt dem Geschäftsführenden Ausschuss Bericht.
-Der Ausschuss unterbreitet dem Verwaltungsrat Vorschläge über geeignete Änderungen; dieser beschliesst mit Stimmenmehrheit über derartige Vorschläge.
+1. Die Ständige Gruppe für den Ölmarkt überprüft laufend die Handhabung des
+allgemeinen Teils.
+2. Sollten sich die Bedingungen des internationalen Ölmarkts ändern, so erstattet die
+Ständige Gruppe für den Ölmarkt dem Geschäftsführenden Ausschuss Bericht. Der
+Ausschuss unterbreitet dem Verwaltungsrat Vorschläge über geeignete Änderungen;
+dieser beschliesst mit Stimmenmehrheit über derartige Vorschläge.
 
 Besonderer Teil
 Art. 32
@@ -572,18 +610,20 @@ Durchführung der Notstandsmassnahmen notwendig sind.
 alle innerhalb seines Hoheitsbereichs tätigen Ölgesellschaften ihm die Informationen
 zur Verfügung stellen, die erforderlich sind, damit er seine Verpflichtungen nach
 Absatz 1 und Artikel 33 erfüllen kann.
-3. Auf Grund dieser und anderer verfügbarer Informationen wird das Sekretariat die
-Ölversorgung und den Ölverbrauch der Gruppe und jedes Teilnehmerstaats laufend
-beobachten.
-Art. 33
-Im Rahmen des besonderen Teils stellen die Teilnehmerstaaten dem Sekretariat regelmässig Informationen über die nach Artikel 34 festgelegten Einzelangaben über
-folgende Gegenstände zur Verfügung:
+
 13
 
 0.730.1
 
 Energie
 
+3. Auf Grund dieser und anderer verfügbarer Informationen wird das Sekretariat die
+Ölversorgung und den Ölverbrauch der Gruppe und jedes Teilnehmerstaats laufend
+beobachten.
+Art. 33
+Im Rahmen des besonderen Teils stellen die Teilnehmerstaaten dem Sekretariat
+regelmässig Informationen über die nach Artikel 34 festgelegten Einzelangaben über
+folgende Gegenstände zur Verfügung:
 a)
 
 Ölverbrauch und -versorgung;
@@ -623,6 +663,9 @@ Teils.
 Art. 35
 Bei der Ausarbeitung ihres Berichts nach Artikel 34 wird die Ständige Gruppe für
 Notstandsfragen
+
+14
+
 –
 
 die Ölgesellschaften konsultieren, um sicherzustellen, dass das System mit
@@ -635,30 +678,34 @@ aufstellen, um die Vergleichbarkeit der Angaben sicherzustellen;
 
 –
 
-Verfahren zur Gewährleistung der Vertraulichkeit der Informationen
-ausarbeiten.
-
-Art. 36
-Die Ständige Gruppe für Notstandsfragen überprüft laufend die Handhabung des besonderen Teils und erstattet gegebenenfalls dem Geschäftsführenden Ausschuss Bericht. Der Ausschuss unterbreitet dem Verwaltungsrat Vorschläge über geeignete
-Änderungen; dieser beschliesst mit Stimmenmehrheit über derartige Vorschläge.
-
-14
+Verfahren zur Gewährleistung der Vertraulichkeit der Informationen ausarbeiten.
 
 Internationales Energieprogramm
 
 0.730.1
 
+Art. 36
+Die Ständige Gruppe für Notstandsfragen überprüft laufend die Handhabung des
+besonderen Teils und erstattet gegebenenfalls dem Geschäftsführenden Ausschuss
+Bericht. Der Ausschuss unterbreitet dem Verwaltungsrat Vorschläge über geeignete
+Änderungen; dieser beschliesst mit Stimmenmehrheit über derartige Vorschläge.
+
 Kapitel VI
 Rahmen für Konsultationen mit den Ölgesellschaften
 Art. 37
 1. Die Teilnehmerstaaten richten innerhalb der Agentur einen ständigen Rahmen für
-Konsultationen ein, innerhalb dessen ein oder mehrere Teilnehmerstaaten in angemessener Weise einzelne Ölgesellschaften über alle wichtigen Aspekte der Ölwirtschaft konsultieren sowie von ihnen Informationen darüber erbitten können und innerhalb dessen die Teilnehmerstaaten auf der Grundlage der Zusammenarbeit die
+Konsultationen ein, innerhalb dessen ein oder mehrere Teilnehmerstaaten in angemessener Weise einzelne Ölgesellschaften über alle wichtigen Aspekte der Ölwirtschaft konsultieren sowie von ihnen Informationen darüber erbitten können und
+innerhalb dessen die Teilnehmerstaaten auf der Grundlage der Zusammenarbeit die
 Ergebnisse dieser Konsultationen untereinander weitergeben können.
 2. Der Rahmen für Konsultationen wird unter der Obhut der Ständigen Gruppe für
 den Ölmarkt eingerichtet.
 3. Innerhalb von 60 Tagen nach dem ersten Tag der vorläufigen Anwendung dieses
-Übereinkommens und gegebenenfalls danach legt die Ständige Gruppe für den Ölmarkt nach Konsultation mit den Ölgesellschaften dem Geschäftsführenden Ausschuss einen Bericht über die Verfahren für diese Konsultationen vor. Der Geschäftsführende Ausschuss überprüft den Bericht und unterbreitet dem Verwaltungsrat Vorschläge; dieser beschliesst innerhalb von 30 Tagen nach Vorlage des Berichts
-an den Geschäftsführenden Ausschuss mit Stimmenmehrheit über diese Verfahren.
+Übereinkommens und gegebenenfalls danach legt die Ständige Gruppe für den
+Ölmarkt nach Konsultation mit den Ölgesellschaften dem Geschäftsführenden
+Ausschuss einen Bericht über die Verfahren für diese Konsultationen vor. Der
+Geschäftsführende Ausschuss überprüft den Bericht und unterbreitet dem Verwaltungsrat Vorschläge; dieser beschliesst innerhalb von 30 Tagen nach Vorlage des
+Berichts an den Geschäftsführenden Ausschuss mit Stimmenmehrheit über diese
+Verfahren.
 Art. 38
 1. Die Ständige Gruppe für den Ölmarkt legt dem Geschäftsführenden Ausschuss
 über die mit einer Ölgesellschaft geführten Konsultationen innerhalb von 30 Tagen
@@ -668,20 +715,22 @@ unterbreiten; der Verwaltungsrat beschliesst über diese Vorschläge.
 Art. 39
 1. Die Ständige Gruppe für den Ölmarkt wertet die Ergebnisse der Konsultationen
 mit den Ölgesellschaften und die von ihnen erhaltenen Informationen laufend aus.
-2. Auf der Grundlage dieser Auswertungen kann die Ständige Gruppe die internationale Öllage und die Lage der Ölwirtschaft prüfen und beurteilen; sie erstattet dem
-Geschäftsführenden Ausschuss Bericht.
-3. Der Geschäftsführende Ausschuss überprüft diese Berichte und unterbreitet dem
-Verwaltungsrat Vorschläge über geeignete in Zusammenarbeit durchzuführende
-Massnahmen; der Verwaltungsrat beschliesst über diese Vorschläge.
-Art. 40
-Die Ständige Gruppe für den Ölmarkt legt dem Geschäftsführenden Ausschuss jährlich einen allgemeinen Bericht vor über die Wirkungsweise des Rahmens für die
-Konsultationen mit den Ölgesellschaften.
+2. Auf der Grundlage dieser Auswertungen kann die Ständige Gruppe die internationale Öllage und die Lage der Ölwirtschaft prüfen und beurteilen; sie erstattet
+dem Geschäftsführenden Ausschuss Bericht.
 
 15
 
 0.730.1
 
 Energie
+
+3. Der Geschäftsführende Ausschuss überprüft diese Berichte und unterbreitet dem
+Verwaltungsrat Vorschläge über geeignete in Zusammenarbeit durchzuführende
+Massnahmen; der Verwaltungsrat beschliesst über diese Vorschläge.
+Art. 40
+Die Ständige Gruppe für den Ölmarkt legt dem Geschäftsführenden Ausschuss
+jährlich einen allgemeinen Bericht vor über die Wirkungsweise des Rahmens für die
+Konsultationen mit den Ölgesellschaften.
 
 Kapitel VII
 Langfristige Zusammenarbeit im Energiebereich
@@ -700,20 +749,16 @@ allem werden folgende Gebiete geprüft:
 a)
 
 rationelle Energieverwendung, einschliesslich gemeinsamer Programme für
-– den Austausch nationaler Erfahrungen und Informationen im
-Zusammenhang mit der rationellen Energieverwendung;
+– den Austausch nationaler Erfahrungen und Informationen im Zusammenhang mit der rationellen Energieverwendung;
 – Methoden zur Verringerung der Zunahme des Energieverbrauchs durch
 rationelle Energieverwendung;
 
 b)
 
-Entwicklung alternativer Energiequellen wie einheimisches Öl, Kohle,
-Erdgas, Kernenergie und Wasserkraft, einschliesslich gemeinsamer
-Programme für
-– den Austausch von Informationen über Fragen wie Vorkommen,
-Angebot und Nachfrage, Preise und Besteuerung,
-– Methoden zur Verringerung der Zunahme des Verbrauchs von
-eingeführtem Öl durch die Entwicklung alternativer Energiequellen;
+Entwicklung alternativer Energiequellen wie einheimisches Öl, Kohle, Erdgas, Kernenergie und Wasserkraft, einschliesslich gemeinsamer Programme
+für
+– den Austausch von Informationen über Fragen wie Vorkommen, Angebot und Nachfrage, Preise und Besteuerung,
+– Methoden zur Verringerung der Zunahme des Verbrauchs von eingeführtem Öl durch die Entwicklung alternativer Energiequellen;
 – konkrete Vorhaben, einschliesslich gemeinsam finanzierter Vorhaben;
 – Kriterien, Qualitätsziele und Normen für den Umweltschutz;
 
@@ -721,36 +766,41 @@ c)
 
 Forschung und Entwicklung im Energiebereich, einschliesslich vorrangig zu
 behandelnder gemeinsamer Programme für
-– Kohletechnologie;
-– Sonnenenergie;
-– Behandlung und Beseitigung radioaktiver Abfälle;
-– kontrollierte Kernfusion;
-– Erzeugung von Wasserstoff aus Wasser;
-– nukleare Sicherheit;
-– Nutzung von Abwärme;
-– rationelle Energieverwendung;
-– Nutzung von kommunalem und Industriemüll zum Zweck der
-rationellen Energieverwendung;
 
 Internationales Energieprogramm
 
+–
+–
+–
+–
+–
+–
+–
+–
+–
 –
 d)
 
 0.730.1
 
+Kohletechnologie;
+Sonnenenergie;
+Behandlung und Beseitigung radioaktiver Abfälle;
+kontrollierte Kernfusion;
+Erzeugung von Wasserstoff aus Wasser;
+nukleare Sicherheit;
+Nutzung von Abwärme;
+rationelle Energieverwendung;
+Nutzung von kommunalem und Industriemüll zum Zweck der rationellen Energieverwendung;
 Untersuchung des gesamten Energiesystems und allgemeine Studien;
 
 Urananreicherung, einschliesslich gemeinsamer Programme
-– zur Überwachung von Entwicklungen in der Versorgung mit
-natürlichem und angereichertem Uran,
+– zur Überwachung von Entwicklungen in der Versorgung mit natürlichem und angereichertem Uran,
 – zur Erleichterung der Entwicklung von natürlichen Uranvorkommen
 und von Anreicherungsdiensten;
-– zur Förderung der erforderlichen Konsultationen zur Behandlung
-internationaler Fragen, die sich etwa im Zusammenhang mit der
-Ausweitung der Versorgung mit angereichertem Uran ergeben;
-– zur Vorbereitung der erforderlichen Sammlung, Analyse und
-Verbreitung von Daten über die Planung von Anreicherungsdiensten.
+– zur Förderung der erforderlichen Konsultationen zur Behandlung internationaler Fragen, die sich etwa im Zusammenhang mit der Ausweitung
+der Versorgung mit angereichertem Uran ergeben;
+– zur Vorbereitung der erforderlichen Sammlung, Analyse und Verbreitung von Daten über die Planung von Anreicherungsdiensten.
 
 2. Bei der Prüfung der Gebiete für gemeinsame Massnahmen trägt die Ständige
 Gruppe den Tätigkeiten, die anderswo durchgeführt werden, gebührend Rechnung.
@@ -766,12 +816,7 @@ Kapitel VIII
 Beziehungen zu Förderländern und zu anderen Verbraucherländern
 Art. 44
 Die Teilnehmerstaaten werden sich bemühen, Beziehungen auf der Grundlage der
-Zusammenarbeit zu Ölförderländern und zu anderen Ölverbraucherländern einschliesslich der Entwicklungsländer zu fördern. Sie werden laufend die Entwicklungen im Energiebereich überprüfen, um Möglichkeiten für einen konstruktiven Dialog sowie andere Formen der Zusammenarbeit mit Förderländern und mit anderen
-Verbraucherländern aufzuzeigen und um diesen Dialog und diese Zusammenarbeit
-zu fördern.
-Art. 45
-Zur Erreichung der in Artikel 44 aufgeführten Ziele werden die Teilnehmerstaaten
-die Bedürfnisse und Interessen anderer Ölverbraucherländer, insbesondere der Entwicklungsländer, voll berücksichtigen.
+Zusammenarbeit zu Ölförderländern und zu anderen Ölverbraucherländern einschliesslich der Entwicklungsländer zu fördern. Sie werden laufend die Entwicklun-
 
 17
 
@@ -779,48 +824,54 @@ die Bedürfnisse und Interessen anderer Ölverbraucherländer, insbesondere der 
 
 Energie
 
+gen im Energiebereich überprüfen, um Möglichkeiten für einen konstruktiven Dialog sowie andere Formen der Zusammenarbeit mit Förderländern und mit anderen
+Verbraucherländern aufzuzeigen und um diesen Dialog und diese Zusammenarbeit
+zu fördern.
+Art. 45
+Zur Erreichung der in Artikel 44 aufgeführten Ziele werden die Teilnehmerstaaten
+die Bedürfnisse und Interessen anderer Ölverbraucherländer, insbesondere der
+Entwicklungsländer, voll berücksichtigen.
 Art. 46
 Im Rahmen des Programms werden die Teilnehmerstaaten ihre Meinungen über ihre
-Beziehungen zu Ölförderländern austauschen. Zu diesem Zweck sollen die Teilnehmerstaaten einander über die von ihnen mit Förderländern getroffenen gemeinsamen Massnahmen unterrichten, die für die Ziele des Programms von Belang sind.
+Beziehungen zu Ölförderländern austauschen. Zu diesem Zweck sollen die Teilnehmerstaaten einander über die von ihnen mit Förderländern getroffenen gemeinsamen
+Massnahmen unterrichten, die für die Ziele des Programms von Belang sind.
 Art. 47
 Die Teilnehmerstaaten werden im Rahmen des Programms
 –
 
 unter Berücksichtigung ihrer laufenden Überprüfung der Entwicklung der
 internationalen Energielage und ihrer Auswirkung auf die Weltwirtschaft
-nach Möglichkeiten und Methoden der Förderung eines stabilen
-internationalen Ölhandels und einer gesicherten Ölversorgung zu
-vernünftigen und gerechten Bedingungen für jeden Teilnehmerstaat suchen;
+nach Möglichkeiten und Methoden der Förderung eines stabilen internationalen Ölhandels und einer gesicherten Ölversorgung zu vernünftigen und
+gerechten Bedingungen für jeden Teilnehmerstaat suchen;
 
 –
 
-unter Berücksichtigung der in anderen internationalen Organisationen
-aufgenommenen Arbeiten andere mögliche Gebiete der Zusammenarbeit
-prüfen, einschliesslich der Aussichten für eine Zusammenarbeit bei der
-beschleunigten Industrialisierung und sozialen und wirtschaftlichen
-Entwicklung in den wichtigsten Fördergebieten sowie ihrer Auswirkungen
-auf den internationalen Handel und die internationale Investitionstätigkeit,
+unter Berücksichtigung der in anderen internationalen Organisationen aufgenommenen Arbeiten andere mögliche Gebiete der Zusammenarbeit prüfen, einschliesslich der Aussichten für eine Zusammenarbeit bei der
+beschleunigten Industrialisierung und sozialen und wirtschaftlichen Entwicklung in den wichtigsten Fördergebieten sowie ihrer Auswirkungen auf
+den internationalen Handel und die internationale Investitionstätigkeit,
 
 –
 
-die Aussichten für eine Zusammenarbeit mit Ölförderländern in
-Energiefragen von gemeinsamem Interesse wie der rationellen
-Energieverwendung, der Entwicklung alternativer Quellen sowie der
-Forschung und Entwicklung laufend überprüfen.
+die Aussichten für eine Zusammenarbeit mit Ölförderländern in Energiefragen von gemeinsamem Interesse wie der rationellen Energieverwendung, der
+Entwicklung alternativer Quellen sowie der Forschung und Entwicklung laufend überprüfen.
 
 Art. 48
-1. Die Ständige Gruppe für die Beziehungen zu Förderländern und zu anderen Verbraucherländern wird die in diesem Kapitel bezeichneten Angelegenheiten prüfen
-und dem Geschäftsführenden Ausschuss darüber Bericht erstatten.
-2. Der Geschäftsführende Ausschuss kann dem Verwaltungsrat Vorschläge über geeignete gemeinsame Massnahmen in bezug auf diese Angelegenheiten unterbreiten;
-der Verwaltungsrat beschliesst über diese Vorschläge.
+1. Die Ständige Gruppe für die Beziehungen zu Förderländern und zu anderen
+Verbraucherländern wird die in diesem Kapitel bezeichneten Angelegenheiten
+prüfen und dem Geschäftsführenden Ausschuss darüber Bericht erstatten.
+2. Der Geschäftsführende Ausschuss kann dem Verwaltungsrat Vorschläge über
+geeignete gemeinsame Massnahmen in bezug auf diese Angelegenheiten unterbreiten; der Verwaltungsrat beschliesst über diese Vorschläge.
+
+18
+
+Internationales Energieprogramm
+
+0.730.1
 
 Kapitel IX
 Institutionelle und allgemeine Bestimmungen
 Art. 49
 1. Die Agentur hat folgende Organe:
-
-18
-
 –
 
 einen Verwaltungsrat,
@@ -832,10 +883,6 @@ einen Geschäftsführenden Ausschuss,
 –
 
 Ständige Gruppen für
-
-Internationales Energieprogramm
-
-0.730.1
 
 –
 
@@ -853,8 +900,10 @@ langfristige Zusammenarbeit
 
 die Beziehungen zu Förderländern und zu anderen Verbraucherländern.
 
-2. Der Verwaltungsrat oder der Geschäftsführende Ausschuss kann mit Stimmenmehrheit jedes andere für die Durchführung des Programms erforderliche Organ einsetzen.
-3. Die Agentur hat ein Sekretariat, das die in den Absätzen 1 und 2 genannten Organe unterstützt.
+2. Der Verwaltungsrat oder der Geschäftsführende Ausschuss kann mit Stimmenmehrheit jedes andere für die Durchführung des Programms erforderliche Organ
+einsetzen.
+3. Die Agentur hat ein Sekretariat, das die in den Absätzen 1 und 2 genannten
+Organe unterstützt.
 
 Verwaltungsrat
 Art. 50
@@ -865,31 +914,33 @@ den Geschäftsführenden Ausschuss und die Ständigen Gruppen Anwendung.
 3. Der Verwaltungsrat wählt mit Stimmenmehrheit seinen Vorsitzenden und seine
 Stellvertretenden Vorsitzenden.
 Art. 51
-1. Der Verwaltungsrat fasst Beschlüsse und gibt Empfehlungen ab, die für den reibungslosen Ablauf des Programms erforderlich sind.
+1. Der Verwaltungsrat fasst Beschlüsse und gibt Empfehlungen ab, die für den
+reibungslosen Ablauf des Programms erforderlich sind.
 2. Der Verwaltungsrat überprüft in regelmässigen Abständen die Entwicklung der
 internationalen Energielage, einschliesslich der Probleme im Zusammenhang mit der
-Ölversorgung eines oder mehrerer Teilnehmerstaaten, sowie die wirtschaftlichen und
-währungspolitischen Folgen dieser Entwicklung und trifft geeignete Massnahmen.
-Bei seinen Tätigkeiten im Zusammenhang mit den wirtschaftlichen und währungspolitischen Folgen der Entwicklung der internationalen Energielage berücksichtigt
-der Verwaltungsrat die Zuständigkeit und die Tätigkeiten der für gesamtwirtschaftliche und währungspolitische Fragen verantwortlichen internationalen Institutionen.
-3. Der Verwaltungsrat kann mit Stimmenmehrheit jeder seiner Aufgaben auf jedes
-andere Organ der Agentur übertragen.
-Art. 52
-1. Vorbehaltlich des Artikels 61 Absatz 2 und des Artikels 65 sind die Beschlüsse,
-die nach diesem Übereinkommen vom Verwaltungsrat oder von jedem anderen Organ auf Grund einer Aufgabenübertragung durch den Rat gefasst werden, für die
-Teilnehmerstaaten bindend.
-19
+Ölversorgung eines oder mehrerer Teilnehmerstaaten, sowie die wirtschaftlichen
+und währungspolitischen Folgen dieser Entwicklung und trifft geeignete Massnahmen. Bei seinen Tätigkeiten im Zusammenhang mit den wirtschaftlichen und währungspolitischen Folgen der Entwicklung der internationalen Energielage berücksichtigt der Verwaltungsrat die Zuständigkeit und die Tätigkeiten der für gesamt19
 
 0.730.1
 
 Energie
 
+wirtschaftliche und währungspolitische Fragen verantwortlichen internationalen
+Institutionen.
+3. Der Verwaltungsrat kann mit Stimmenmehrheit jeder seiner Aufgaben auf jedes
+andere Organ der Agentur übertragen.
+Art. 52
+1. Vorbehaltlich des Artikels 61 Absatz 2 und des Artikels 65 sind die Beschlüsse,
+die nach diesem Übereinkommen vom Verwaltungsrat oder von jedem anderen
+Organ auf Grund einer Aufgabenübertragung durch den Rat gefasst werden, für die
+Teilnehmerstaaten bindend.
 2. Empfehlungen sind nicht bindend.
 
 Geschäftsführender Ausschuss
 Art. 53
 1. Der Geschäftsführende Ausschuss besteht aus einem oder mehreren hohen Vertretern der Regierung jedes Teilnehmerstaats.
-2. Der Geschäftsführende Ausschuss erfüllt die ihm in diesem Übereinkommen zugewiesenen sowie alle anderen ihm vom Verwaltungsrat übertragenen Aufgaben.
+2. Der Geschäftsführende Ausschuss erfüllt die ihm in diesem Übereinkommen
+zugewiesenen sowie alle anderen ihm vom Verwaltungsrat übertragenen Aufgaben.
 3. Der Geschäftsführende Ausschuss kann jede in den Rahmen dieses Übereinkommens fallende Angelegenheit prüfen und gegebenenfalls dem Verwaltungsrat
 dazu Vorschläge unterbreiten.
 4. Der Geschäftsführende Ausschuss tritt zusammen, wenn dies von einem Teilnehmerstaat verlangt wird.
@@ -901,6 +952,13 @@ Art. 54
 jedes Teilnehmerstaats.
 2. Der Geschäftsführende Ausschuss wählt mit Stimmenmehrheit die Vorsitzenden
 und die Stellvertretenden Vorsitzenden der Ständigen Gruppen.
+
+20
+
+Internationales Energieprogramm
+
+0.730.1
+
 Art. 55
 1. Die Ständige Gruppe für Notstandsfragen erfüllt die ihr in den Kapiteln I bis V
 und in der Anlage zugewiesenen sowie alle anderen ihr vom Verwaltungsrat übertragenen Aufgaben.
@@ -910,13 +968,6 @@ berichten.
 Art. 56
 1. Die Ständige Gruppe für den Ölmarkt erfüllt die ihr in den Kapiteln V und VI
 zugewiesenen sowie alle anderen ihr vom Verwaltungsrat übertragenen Aufgaben.
-
-20
-
-Internationales Energieprogramm
-
-0.730.1
-
 2. Die Ständige Gruppe kann jede in den Rahmen der Kapitel V und VI fallende
 Angelegenheit prüfen und dem Geschäftsführenden Ausschuss darüber berichten.
 3. Die Ständige Gruppe kann die Ölgesellschaften über jede in ihren Zuständigkeitsbereich fallende Angelegenheit konsultieren.
@@ -925,14 +976,23 @@ Art. 57
 VII zugewiesenen sowie alle anderen ihr vom Verwaltungsrat übertragenen Aufgaben.
 2. Die Ständige Gruppe kann jede in den Rahmen des Kapitels VII fallende Angelegenheit prüfen und dem Geschäftsführenden Ausschuss darüber berichten.
 Art. 58
-1. Die Ständige Gruppe für die Beziehungen zu Förderländern und zu anderen Verbraucherländern erfüllt die ihr in Kapitel VIII zugewiesenen sowie alle anderen ihr
-vom Verwaltungsrat übertragenen Aufgaben.
+1. Die Ständige Gruppe für die Beziehungen zu Förderländern und zu anderen
+Verbraucherländern erfüllt die ihr in Kapitel VIII zugewiesenen sowie alle anderen
+ihr vom Verwaltungsrat übertragenen Aufgaben.
 2. Die Ständige Gruppe kann jede in den Rahmen des Kapitels VIII fallende Angelegenheit prüfen und dem Geschäftsführenden Ausschuss darüber berichten.
 3. Die Ständige Gruppe kann die Ölgesellschaften über jede in ihren Zuständigkeitsbereich fallende Angelegenheit konsultieren.
 
 Sekretariat
 Art. 59
-1. Das Sekretariat besteht aus einem Exekutivdirektor und dem erforderlichen Personal.
+1. Das Sekretariat besteht aus einem Exekutivdirektor und dem erforderlichen
+Personal.
+
+21
+
+0.730.1
+
+Energie
+
 2. Der Exekutivdirektor wird vom Verwaltungsrat ernannt.
 3. Bei der Erfüllung ihrer Aufgaben im Rahmen dieses Übereinkommens sind der
 Exekutivdirektor und das Personal den Organen der Agentur gegenüber verantwortlich und erstatten ihnen Bericht.
@@ -941,12 +1001,6 @@ Betrieb des Sekretariats erforderlichen Beschlüsse.
 Art. 60
 Das Sekretariat erfüllt die ihm in diesem Übereinkommen zugewiesenen sowie alle
 anderen ihm vom Verwaltungsrat zugewiesenen Aufgaben.
-
-21
-
-0.730.1
-
-Energie
 
 Abstimmung
 Art. 61
@@ -957,14 +1011,8 @@ a)
 
 mit Stimmenmehrheit:
 – Beschlüsse über die Durchführung des Programms, einschliesslich der
-Beschlüsse
-zur
-Anwendung
-von
-Bestimmungen
-dieses
-Übereinkommens, die den Teilnehmerstaaten bereits bestimmte
-Verpflichtungen auferlegen;
+Beschlüsse zur Anwendung von Bestimmungen dieses Übereinkommens, die den Teilnehmerstaaten bereits bestimmte Verpflichtungen
+auferlegen;
 – Beschlüsse über Verfahrensfragen;
 – Empfehlungen;
 
@@ -976,6 +1024,9 @@ die den Teilnehmerstaaten neue, in diesem Übereinkommen noch nicht
 festgelegte Verpflichtungen auferlegen.
 
 2. Die in Absatz 1 Buchstabe b) genannten Beschlüsse können vorsehen,
+
+22
+
 a)
 
 dass sie für einen oder mehrere Teilnehmerstaaten nicht bindend sind;
@@ -983,6 +1034,10 @@ dass sie für einen oder mehrere Teilnehmerstaaten nicht bindend sind;
 b)
 
 dass sie nur unter bestimmten Bedingungen bindend sind.
+
+0.730.1
+
+Internationales Energieprogramm
 
 Art. 623
 1. Die Einstimmigkeit erfordert alle Stimmen der anwesenden und abstimmenden
@@ -992,29 +1047,47 @@ Stimmen der Teilnehmerstaaten folgendes Gewicht:
 Allgemeine
 Stimmengewichte
 
-Belgien
-Dänemark ..........................
-Deutschland ......................
-Irland ................................
-Italien ................................
-Japan .................................
-Kanada ..............................
-Luxemburg ........................
-3
-
-22
-
-3
-3
-3
-3
-3
-3
-3
-3
-
 Stimmengewichte
 nach dem Ölverbrauch
+
+Kombinierte
+Stimmengewichte
+
+Belgien
+Dänemark
+Deutschland
+Irland
+Italien
+Japan
+Kanada
+Luxemburg
+Neuseeland
+Niederlande
+Österreich
+Schweden
+Schweiz
+Spanien
+Türkei
+Vereinigtes Königreich
+Vereinigte Staaten
+
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
 
 2
 1
@@ -1024,57 +1097,6 @@ nach dem Ölverbrauch
 15
 5
 0
-
-Kombinierte
-Stimmengewichte
-
-5
-4
-11
-3
-9
-18
-8
-3
-
-Am 5. Febr. 1975 hat der Verwaltungsrat beschlossen, Neuseeland einzuladen, dem
-Übereink. beizutreten und, infolgedessen, die Abs. 2, 4a und 4b von Art. 62 des
-Übereink. zu ändern. Neuseeland ist dem Übereink. nach Art. 71 Abs. 3 am 21. März
-1975 vorläufig beigetreten.
-
-0.730.1
-
-Internationales Energieprogramm
-
-Allgemeine
-Stimmengewichte
-
-Stimmengewichte
-nach dem Ölverbrauch
-
-Kombinierte
-Stimmengewichte
-
-Neuseeland ........................
-Niederlande .......................
-Österreich ..........................
-Schweden ..........................
-Schweiz .............................
-Spanien .............................
-Türkei ...............................
-Vereinigtes Königreich .....
-Vereinigte Staaten .............
-
-3
-3
-3
-3
-3
-3
-3
-3
-3
-
 0
 2
 1
@@ -1085,6 +1107,14 @@ Vereinigte Staaten .............
 6
 48
 
+5
+4
+11
+3
+9
+18
+8
+3
 3
 5
 4
@@ -1095,7 +1125,7 @@ Vereinigte Staaten .............
 9
 51
 
-Insgesamt ..........................
+Insgesamt
 
 51
 
@@ -1107,30 +1137,43 @@ Insgesamt ..........................
 4. Die qualifizierte Mehrheit erfordert
 a)
 
+3
+
 60 Prozent der gesamten kombinierten Stimmengewichte und 39 allgemeine
 Stimmengewichte bei
 – dem Beschluss nach Artikel 2 über die Erhöhung der Pflicht-Notstandsreserven;
 – Beschlüssen nach Artikel 19 Absatz 3, die in den Artikeln 13 und 14
 genannten Notstandsmassnahmen nicht in Kraft zu setzen;
-– Beschlüssen nach Artikel 20 Absatz 3 über Massnahmen, die
-notwendig sind, um den Erfordernissen der Lage gerecht zu werden;
-– Beschlüssen nach Artikel 23 Absatz 3, die in den Artikeln 13 und 14
-genannten Notstandsmassnahmen aufrechtzuerhalten;
-– Beschlüssen nach Artikel 24, die in den Artikeln 13 und 14 genannten
-Notstandsmassnahmen ausser Kraft zu setzen;
+– Beschlüssen nach Artikel 20 Absatz 3 über Massnahmen, die notwendig sind, um den Erfordernissen der Lage gerecht zu werden;
 
+Am 5. Febr. 1975 hat der Verwaltungsrat beschlossen, Neuseeland einzuladen,
+dem Übereink. beizutreten und, infolgedessen, die Abs. 2, 4a und 4b von Art. 62
+des Übereink. zu ändern. Neuseeland ist dem Übereink. nach Art. 71 Abs. 3 am
+21. März 1975 vorläufig beigetreten.
+
+23
+
+0.730.1
+
+Energie
+
+–
+–
 b)
 
-45 allgemeine Stimmengewichte bei
-– Beschlüssen nach Artikel 19 Absatz 3, die in Artikel 17 genannten
-Notstandsmassnahmen nicht in Kraft zu setzen;
-– Beschlüssen nach Artikel 23 Absatz 3, die in Artikel 17 genannten
-Notstandsmassnahmen aufrechtzuerhalten;
-– Beschlüssen nach Artikel 24, die in Artikel 17 genannten
-Notstandsmassnahmen ausser Kraft zu setzen.
+Beschlüssen nach Artikel 23 Absatz 3, die in den Artikeln 13 und 14
+genannten Notstandsmassnahmen aufrechtzuerhalten;
+Beschlüssen nach Artikel 24, die in den Artikeln 13 und 14 genannten
+Notstandsmassnahmen ausser Kraft zu setzen;
 
-5. Der Verwaltungsrat beschliesst einstimmig über die notwendige Erhöhung, Herabsetzung und Neuverteilung der in Absatz 2 bezeichneten Stimmengewichte sowie
-über Änderungen der in den Absätzen 3 und 4 festgelegten Abstimmungserfordernisse für den Fall,
+45 allgemeine Stimmengewichte bei
+– Beschlüssen nach Artikel 19 Absatz 3, die in Artikel 17 genannten Notstandsmassnahmen nicht in Kraft zu setzen;
+– Beschlüssen nach Artikel 23 Absatz 3, die in Artikel 17 genannten Notstandsmassnahmen aufrechtzuerhalten;
+– Beschlüssen nach Artikel 24, die in Artikel 17 genannten Notstandsmassnahmen ausser Kraft zu setzen.
+
+5. Der Verwaltungsrat beschliesst einstimmig über die notwendige Erhöhung,
+Herabsetzung und Neuverteilung der in Absatz 2 bezeichneten Stimmengewichte
+sowie über Änderungen der in den Absätzen 3 und 4 festgelegten Abstimmungserfordernisse für den Fall,
 –
 
 dass ein Staat diesem Übereinkommen nach Artikel 71 beitritt oder
@@ -1139,16 +1182,11 @@ dass ein Staat diesem Übereinkommen nach Artikel 71 beitritt oder
 
 dass ein Staat nach Artikel 68 Absatz 2 oder Artikel 69 Absatz 2 von diesem
 Übereinkommen zurücktritt.
-23
-
-0.730.1
-
-Energie
 
 6. Der Verwaltungsrat überprüft jährlich die Anzahl und Verteilung der in Absatz 2
-festgelegten Stimmengewichte und beschliesst auf Grund dieser Prüfung einstimmig,
-ob diese Stimmengewichte erhöht oder herabgesetzt oder aber neu verteilt werden
-sollen oder beides, weil eine Änderung im Anteil eines Teilnehmerstaats am Gesamtölverbrauch eingetreten ist oder ein anderer Grund vorliegt.
+festgelegten Stimmengewichte und beschliesst auf Grund dieser Prüfung einstimmig, ob diese Stimmengewichte erhöht oder herabgesetzt oder aber neu verteilt
+werden sollen oder beides, weil eine Änderung im Anteil eines Teilnehmerstaats am
+Gesamtölverbrauch eingetreten ist oder ein anderer Grund vorliegt.
 7. Jede Änderung in Absatz 2, 3 oder 4 muss den Grundsätzen jener Absätze und
 des Absatzes 6 entsprechen.
 
@@ -1162,6 +1200,13 @@ Art. 64
 1. Die Kosten des Sekretariats und alle sonstigen allgemeinen Kosten werden auf
 alle Teilnehmerstaaten nach einem Beitragsschlüssel umgelegt, der nach den in der
 Anlage zu der «Entschliessung des OECD-Rates über die Festsetzung des Schlüssels
+
+24
+
+Internationales Energieprogramm
+
+0.730.1
+
 für die Beiträge der Mitgliedstaaten zum Haushalt der Organisation» vom
 10. Dezember 1963 dargelegten Grundsätzen und Vorschriften ausgearbeitet wird.
 Nach dem ersten Jahr der Anwendung dieses Übereinkommens überprüft der Verwaltungsrat diesen Beitragsschlüssel und beschliesst einstimmig über etwaige angemessene Änderungen nach Artikel 73.
@@ -1172,16 +1217,11 @@ vereinbart wird.
 3. Der Exekutivdirektor legt dem Verwaltungsrat nach Massgabe der von diesem
 angenommenen Finanzordnung bis zum 1. Oktober eines jeden Jahres einen Haushaltsplanentwurf vor, der den Personalbedarf umfasst. Der Verwaltungsrat nimmt
 den Haushaltsplan mit Stimmenmehrheit an.
-4. Der Verwaltungsrat fasst mit Stimmenmehrheit alle sonstigen notwendigen Beschlüsse über die Finanzverwaltung der Agentur.
+4. Der Verwaltungsrat fasst mit Stimmenmehrheit alle sonstigen notwendigen
+Beschlüsse über die Finanzverwaltung der Agentur.
 5. Das Rechnungsjahr beginnt am 1. Januar und endet am 31. Dezember eines jeden
 Jahres. Am Ende jedes Rechnungsjahrs werden Einnahmen und Ausgaben der
 Rechnungsprüfung unterworfen.
-
-24
-
-Internationales Energieprogramm
-
-0.730.1
 
 Sondertätigkeiten
 Art. 65
@@ -1193,22 +1233,8 @@ laufenden.
 
 Durchführung des Übereinkommens
 Art. 66
-Jeder Teilnehmerstaat trifft die erforderlichen Massnahmen – einschliesslich der erforderlichen gesetzgeberischen Massnahmen – zur Durchführung dieses Übereinkommens und der vom Verwaltungsrat gefassten Beschlüsse.
-
-Kapitel X
-Schlussbestimmungen
-Art. 67
-1. Jeder Unterzeichnerstaat notifiziert der Regierung des Königreichs Belgien bis
-zum 1. Mai 1975, dass er, nachdem er seinen verfassungsrechtlichen Verfahren entsprochen hat, zustimmt, durch dieses Übereinkommen gebunden zu sein.
-2. Am zehnten Tag nach dem Tag, an dem mindestens sechs Staaten, die mindestens
-60 Prozent der in Artikel 62 genannten kombinierten Stimmengewichte innehaben,
-eine Notifikation der Zustimmung, durch dieses Übereinkommen gebunden zu sein,
-oder ihre Beitrittsurkunde hinterlegt haben, tritt dieses Übereinkommen für diese
-Staaten in Kraft.
-3. Für jeden Unterzeichnerstaat, der seine Notifikation danach hinterlegt, tritt dieses
-Übereinkommen am zehnten Tag nach dem Tag der Hinterlegung in Kraft.
-4. Der Verwaltungsrat kann auf Ersuchen eines Unterzeichnerstaats mit Stimmenmehrheit beschliessen, die Frist für die Notifikation für diesen Staat über den 1. Mai
-1975 hinaus zu verlängern.
+Jeder Teilnehmerstaat trifft die erforderlichen Massnahmen – einschliesslich der
+erforderlichen gesetzgeberischen Massnahmen – zur Durchführung dieses Übereinkommens und der vom Verwaltungsrat gefassten Beschlüsse.
 
 25
 
@@ -1216,6 +1242,19 @@ Staaten in Kraft.
 
 Energie
 
+Kapitel X
+Schlussbestimmungen
+Art. 67
+1. Jeder Unterzeichnerstaat notifiziert der Regierung des Königreichs Belgien bis
+zum 1. Mai 1975, dass er, nachdem er seinen verfassungsrechtlichen Verfahren
+entsprochen hat, zustimmt, durch dieses Übereinkommen gebunden zu sein.
+2. Am zehnten Tag nach dem Tag, an dem mindestens sechs Staaten, die mindestens 60 Prozent der in Artikel 62 genannten kombinierten Stimmengewichte innehaben, eine Notifikation der Zustimmung, durch dieses Übereinkommen gebunden
+zu sein, oder ihre Beitrittsurkunde hinterlegt haben, tritt dieses Übereinkommen für
+diese Staaten in Kraft.
+3. Für jeden Unterzeichnerstaat, der seine Notifikation danach hinterlegt, tritt dieses
+Übereinkommen am zehnten Tag nach dem Tag der Hinterlegung in Kraft.
+4. Der Verwaltungsrat kann auf Ersuchen eines Unterzeichnerstaats mit Stimmenmehrheit beschliessen, die Frist für die Notifikation für diesen Staat über den 1. Mai
+1975 hinaus zu verlängern.
 Art. 68
 1. Ungeachtet des Artikels 67 wird dieses Übereinkommen von allen Unterzeichnerstaaten, soweit dies möglich und mit ihrer Gesetzgebung nicht unvereinbar ist,
 vom 18. November 1974 im Anschluss an die erste Sitzung des Verwaltungsrates an
@@ -1228,9 +1267,8 @@ Artikel 67,
 
 –
 
-bis 60 Tage nach Eingang einer Notifikation bei der Regierung des
-Königreichs Belgien, dass der betreffende Staat nicht zustimmen wird, durch
-das Übereinkommen gebunden zu sein, oder
+bis 60 Tage nach Eingang einer Notifikation bei der Regierung des Königreichs Belgien, dass der betreffende Staat nicht zustimmen wird, durch das
+Übereinkommen gebunden zu sein, oder
 
 –
 
@@ -1242,22 +1280,30 @@ Art. 69
 danach weiterhin in Kraft, sofern und solange der Verwaltungsrat nicht mit Stimmenmehrheit die Beendigung des Übereinkommens beschliesst.
 2. Jeder Teilnehmerstaat kann die Anwendung dieses Übereinkommens frühestens
 drei Jahre nach dem ersten Tag der vorläufigen Anwendung des Übereinkommens
-für sich beenden, indem er der Regierung des Königsreichs Belgien unter Einhaltung einer Frist von zwölf Monaten eine schriftliche Kündigung übermittelt.
-Art. 70
-1. Jeder Staat kann im Zeitpunkt der Unterzeichnung, der in Artikel 67 vorgesehenen Notifikation der Zustimmung, gebunden zu sein, des Beitritts oder jederzeit danach durch eine an die Regierung des Königreichs Belgien gerichtete Notifikation
-erklären, dass dieses Übereinkommen auf alle oder einzelne Hoheitsgebiete, für deren internationale Beziehungen er verantwortlich ist, oder auf Hoheitsgebiete innerhalb seiner Grenzen Anwendung findet, für deren Ölversorgung er rechtlich verantwortlich ist.
-2. Jede nach Absatz 1 abgegebene Erklärung kann in bezug auf jedes darin genannte Hoheitsgebiet nach Artikel 69 Absatz 2 zurückgenommen werden.
-Art. 71
-1. Dieses Übereinkommen steht für jedes Mitglied der Organisation für Wirtschaftliche Zusammenarbeit und Entwicklung zum Beitritt offen, das in der Lage und bereit ist, den Erfordernissen des Programms gerecht zu werden. Der Verwaltungsrat
-beschliesst mit Stimmenmehrheit über jeden Antrag auf Beitritt.
-2. Dieses Übereinkommen tritt für jeden Staat, dessen Antrag auf Beitritt stattgegeben wurde, am zehnten Tag nach Hinterlegung seiner Beitrittsurkunde bei der Regierung des Königreichs Belgien oder am Tag des Inkrafttretens des Übereinkom26
+für sich beenden, indem er der Regierung des Königsreichs Belgien unter Einhaltung
+einer Frist von zwölf Monaten eine schriftliche Kündigung übermittelt.
+
+26
 
 Internationales Energieprogramm
 
 0.730.1
 
-mens nach Artikel 67 Absatz 2 in Kraft, je nachdem, welches der spätere Zeitpunkt
-ist.
+Art. 70
+1. Jeder Staat kann im Zeitpunkt der Unterzeichnung, der in Artikel 67 vorgesehenen Notifikation der Zustimmung, gebunden zu sein, des Beitritts oder jederzeit
+danach durch eine an die Regierung des Königreichs Belgien gerichtete Notifikation
+erklären, dass dieses Übereinkommen auf alle oder einzelne Hoheitsgebiete, für
+deren internationale Beziehungen er verantwortlich ist, oder auf Hoheitsgebiete
+innerhalb seiner Grenzen Anwendung findet, für deren Ölversorgung er rechtlich
+verantwortlich ist.
+2. Jede nach Absatz 1 abgegebene Erklärung kann in bezug auf jedes darin genannte
+Hoheitsgebiet nach Artikel 69 Absatz 2 zurückgenommen werden.
+Art. 71
+1. Dieses Übereinkommen steht für jedes Mitglied der Organisation für Wirtschaftliche Zusammenarbeit und Entwicklung zum Beitritt offen, das in der Lage und
+bereit ist, den Erfordernissen des Programms gerecht zu werden. Der Verwaltungsrat
+beschliesst mit Stimmenmehrheit über jeden Antrag auf Beitritt.
+2. Dieses Übereinkommen tritt für jeden Staat, dessen Antrag auf Beitritt stattgegeben wurde, am zehnten Tag nach Hinterlegung seiner Beitrittsurkunde bei der Regierung des Königreichs Belgien oder am Tag des Inkrafttretens des Übereinkommens
+nach Artikel 67 Absatz 2 in Kraft, je nachdem, welches der spätere Zeitpunkt ist.
 3. Bis zum 1. Mai 1975 kann der Beitritt vorläufig unter den in Artikel 68 dargelegten Bedingungen erfolgen.
 Art. 72
 1. Dieses Übereinkommen steht für die Europäischen Gemeinschaften zum Beitritt
@@ -1271,16 +1317,6 @@ wobei er dafür Sorge trägt, dass die Teilnehmerstaaten ihren verfassungsrechtl
 Verfahren entsprechen können.
 Art. 74
 Dieses Übereinkommen unterliegt nach dem 1. Mai 1980 einer allgemeinen Überprüfung.
-Art. 75
-Die Regierung des Königreichs Belgien notifiziert allen Teilnehmerstaaten die Hinterlegung jeder in Artikel 67 vorgesehenen Notifikation der Zustimmung, gebunden
-zu sein, und jeder Beitrittsurkunde, das Inkrafttreten dieses Übereinkommens oder
-jede Änderung desselben, jede Kündigung des Übereinkommens und den Eingang
-jeder sonstigen Erklärung oder Notifikation.
-Art. 76
-Die Urschrift dieses Übereinkommens, dessen deutscher, englischer und französischer Wortlaut gleichermassen verbindlich ist, wird bei der Regierung des Königreichs Belgien hinterlegt, diese übermittelt jedem anderen Teilnehmerstaat eine beglaubigte Abschrift.
-Zu Urkund dessen haben die hierzu von ihren Regierungen gehörig befugten Unterzeichneten dieses Übereinkommen unterschrieben.
-Geschehen zu Paris am 18. November 1974.
-(Es folgen die Unterschriften)
 
 27
 
@@ -1288,11 +1324,29 @@ Geschehen zu Paris am 18. November 1974.
 
 Energie
 
+Art. 75
+Die Regierung des Königreichs Belgien notifiziert allen Teilnehmerstaaten die
+Hinterlegung jeder in Artikel 67 vorgesehenen Notifikation der Zustimmung,
+gebunden zu sein, und jeder Beitrittsurkunde, das Inkrafttreten dieses Übereinkommens oder jede Änderung desselben, jede Kündigung des Übereinkommens und den
+Eingang jeder sonstigen Erklärung oder Notifikation.
+Art. 76
+Die Urschrift dieses Übereinkommens, dessen deutscher, englischer und französischer Wortlaut gleichermassen verbindlich ist, wird bei der Regierung des Königreichs Belgien hinterlegt, diese übermittelt jedem anderen Teilnehmerstaat eine
+beglaubigte Abschrift.
+Zu Urkund dessen haben die hierzu von ihren Regierungen gehörig befugten Unterzeichneten dieses Übereinkommen unterschrieben.
+Geschehen zu Paris am 18. November 1974.
+(Es folgen die Unterschriften)
+
+28
+
+Internationales Energieprogramm
+
+0.730.1
 Anlage
 
 Notstandsreserven
 Art. 1
-1. Die gesamten Ölvorräte werden nach den OECD- und EWG4-Definitionen gemessen, die wie folgt revidiert werden:
+1. Die gesamten Ölvorräte werden nach den OECD- und EWG4-Definitionen
+gemessen, die wie folgt revidiert werden:
 A.
 
 Vorräte, die einbezogen werden:
@@ -1333,27 +1387,24 @@ der Messung seiner Notstandsreserven 10 Prozent von seinen Gesamtvorräten ab.
 
 4
 
-28
-
 Europäische Wirtschaftsgemeinschaft
 
-Internationales Energieprogramm
+29
 
 0.730.1
+
+Energie
 
 4. Die Ständige Gruppe für Notstandsfragen prüft und berichtet dem Geschäftsführenden Ausschuss über
 a)
 
 die Modalitäten der Einbeziehung von Naphtha, das nicht als Motoren- und
-Flugbenzin verwendet wird, in den Verbrauch, nach dem die Vorräte
-gemessen werden;
+Flugbenzin verwendet wird, in den Verbrauch, nach dem die Vorräte gemessen werden;
 
 b)
 
-die Möglichkeit der Schaffung gemeinsamer Vorschriften für die
-Behandlung von Bunkerbeständen für die Seeschiffahrt im Notstand und der
-Einbeziehung dieser Bunkerbestände in den Verbrauch, nach dem die
-Vorräte gemessen werden;
+die Möglichkeit der Schaffung gemeinsamer Vorschriften für die Behandlung von Bunkerbeständen für die Seeschiffahrt im Notstand und der Einbeziehung dieser Bunkerbestände in den Verbrauch, nach dem die Vorräte
+gemessen werden;
 
 c)
 
@@ -1362,9 +1413,7 @@ der Nachfrage bei Bunkerbeständen für Flugzwecke;
 
 d)
 
-die Möglichkeit, einen Teil der im Zeitpunkt der Inkraftsetzung von
-Notstandsmassnahmen auf See befindlichen Ölmenge auf die
-Pflicht-Notstandsreserven anzurechnen;
+die Möglichkeit, einen Teil der im Zeitpunkt der Inkraftsetzung von Notstandsmassnahmen auf See befindlichen Ölmenge auf die Pflicht-Notstandsreserven anzurechnen;
 
 e)
 
@@ -1372,9 +1421,10 @@ die Möglichkeit, durch Einsparungen im Verteilungssystem die in einem
 Notstand verfügbaren Vorräte zu vergrössern.
 
 Art. 2
-1. Als Kapazität der Umstellung auf andere Energieträger wird der normale Ölverbrauch bezeichnet, der im Notstand durch andere Energieträger ersetzt werden kann,
-unter der Voraussetzung, dass diese Kapazität im Notstand staatlicher Kontrolle unterliegt, innerhalb eines Monats in Betrieb genommen werden kann und dass sichere
-Vorräte an alternativen Energieträgern verwendungsfähig zur Verfügung stehen.
+1. Als Kapazität der Umstellung auf andere Energieträger wird der normale Ölverbrauch bezeichnet, der im Notstand durch andere Energieträger ersetzt werden
+kann, unter der Voraussetzung, dass diese Kapazität im Notstand staatlicher Kontrolle unterliegt, innerhalb eines Monats in Betrieb genommen werden kann und dass
+sichere Vorräte an alternativen Energieträgern verwendungsfähig zur Verfügung
+stehen.
 2. Der Vorrat an alternativen Energieträgern wird in Öleinheiten ausgedrückt.
 3. Die Vorräte an alternativen Energieträgern, die für Zwecke der Umstellung auf
 andere Energieträger bereitgehalten werden, können auf die Pflicht-Notstandsreserven angerechnet werden, soweit sie während des Selbstversorgungszeitraums
@@ -1383,47 +1433,38 @@ verwendet werden können.
 für Zwecke der Umstellung auf andere Energieträger bestimmt ist, wird vorbehaltlich des Artikels 4 dieser Anlage auf die Pflicht-Notstandsreserven auf derselben
 Grundlage angerechnet wie die bereitgehaltene zusätzliche Ölförderung.
 5. Die Ständige Gruppe für Notstandsfragen prüft und berichtet dem Geschäftsführenden Ausschuss über
+
+30
+
 a)
 
 die Angemessenheit der in Absatz 1 genannten Frist von einem Monat,
 
 b)
 
-die Berechnungsbasis für die Kapazität der Umstellung auf andere
-Energieträger auf der Grundlage der Vorräte an alternativen Energieträgern
-vorbehaltlich des Absatzes 3.
+die Berechnungsbasis für die Kapazität der Umstellung auf andere Energieträger auf der Grundlage der Vorräte an alternativen Energieträgern vorbehaltlich des Absatzes 3.
+
+Internationales Energieprogramm
+
+0.730.1
 
 Art. 3
 Ein Teilnehmerstaat kann die in einem anderen Staat unterhaltenen Ölvorräte auf
 seine Pflicht-Notstandsreserven anrechnen, sofern die Regierung dieses anderen
-29
-
-0.730.1
-
-Energie
-
 Staates mit der Regierung des Teilnehmerstaats ein Abkommen geschlossen hat,
 dass sie die Beförderung dieser Vorräte in den Teilnehmerstaat in einem Notstand
 nicht behindern wird.
 Art. 4
-1. Als bereitgehaltene zusätzliche Ölförderung wird die potentielle Ölförderung eines Teilnehmerstaats bezeichnet, die über die normale Ölförderung innerhalb seines
-Hoheitsbereichs hinausgeht und die
+1. Als bereitgehaltene zusätzliche Ölförderung wird die potentielle Ölförderung
+eines Teilnehmerstaats bezeichnet, die über die normale Ölförderung innerhalb
+seines Hoheitsbereichs hinausgeht und die
 –
 
 staatlicher Kontrolle unterliegt und
 
 –
 
-im Notstand innerhalb
-genommen werden kann.
-
-des
-
-Selbstversorgungszeitraums
-
-in
-
-Betrieb
+im Notstand innerhalb des Selbstversorgungszeitraums in Betrieb genommen werden kann.
 
 2. Die Ständige Gruppe für Notstandsfragen prüft und berichtet dem Geschäftsführenden Ausschuss über
 a)
@@ -1437,39 +1478,18 @@ die Angemessenheit des «Selbstversorgungszeitraums» als Frist,
 
 c)
 
-die Frage, ob eine bestimmte Menge der bereitgehaltenen zusätzlichen
-Ölförderung für die Zwecke der Selbstversorgung im Notstand wertvoller ist
-als die gleiche Menge an Ölvorräten, den Umfang einer möglichen
-Anrechnung der bereitgehaltenen zusätzlichen Ölförderung und die Methode
-ihrer Berechnung.
+die Frage, ob eine bestimmte Menge der bereitgehaltenen zusätzlichen Ölförderung für die Zwecke der Selbstversorgung im Notstand wertvoller ist
+als die gleiche Menge an Ölvorräten, den Umfang einer möglichen Anrechnung der bereitgehaltenen zusätzlichen Ölförderung und die Methode ihrer
+Berechnung.
 
 Art. 5
 Die einem Teilnehmerstaat innerhalb des Hoheitsbereichs eines anderen Staates zur
 Verfügung stehende bereitgehaltene zusätzliche Ölförderung kann vorbehaltlich des
-Artikels 4 dieser Anlage auf seine Pflicht-Notstandsreserven auf derselben Grundlage angerechnet werden wie die innerhalb des eigenen Hoheitsbereichs bereitgehaltene zusätzliche Ölförderung, sofern die Regierung dieses anderen Staates mit der Regierung des Teilnehmerstaats ein Abkommen geschlossen hat, dass sie die Lieferung
-von Öl aus dieser bereitgehaltenen zusätzlichen Kapazität in den Teilnehmerstaat in
-einem Notstand nicht behindern wird.
+Artikels 4 dieser Anlage auf seine Pflicht-Notstandsreserven auf derselben Grundlage angerechnet werden wie die innerhalb des eigenen Hoheitsbereichs bereitgehaltene zusätzliche Ölförderung, sofern die Regierung dieses anderen Staates mit der
+Regierung des Teilnehmerstaats ein Abkommen geschlossen hat, dass sie die Lieferung von Öl aus dieser bereitgehaltenen zusätzlichen Kapazität in den Teilnehmerstaat in einem Notstand nicht behindern wird.
 Art. 6
 Die Ständige Gruppe für Notstandsfragen prüft und berichtet dem Geschäftsführenden Ausschuss über die Möglichkeiten der Anrechnung von langfristigen Investitionen, die zur Verringerung der Abhängigkeit eines Teilnehmerstaats von Öleinfuhren
 führen, auf die in Artikel 2 Absatz 2 des Übereinkommens vorgesehenen PflichtNotstandsreserven des Teilnehmerstaats.
-Art. 7
-1. Die Ständige Gruppe für Notstandsfragen prüft und berichtet dem Geschäftsführenden Ausschuss über den in Artikel 2 Absatz 1 des Übereinkommens vorgesehe30
-
-Internationales Energieprogramm
-
-0.730.1
-
-nen Bezugszeitraum, wobei sie insbesondere Faktoren wie Wachstum, jahreszeitliche Verbrauchsschwankungen und konjunkturelle Änderungen berücksichtigt.
-2. Beschlüsse des Verwaltungsrats zur Änderung der Definition des in Absatz 1 genannten Bezugszeitraums bedürfen der Einstimmigkeit.
-Art. 8
-Die Ständige Gruppe für Notstandsfragen prüft und berichtet dem Geschäftsführenden Ausschuss über alle Elemente der Kapitel I bis IV des Übereinkommens, um
-mögliche mathematische und statistische Anomalien zu beseitigen.
-Art. 9
-Die Berichte der Ständigen Gruppe für Notstandsfragen über die in dieser Anlage
-genannten Angelegenheiten werden dem Geschäftsführenden Ausschuss bis zum 1.
-April 1975 vorgelegt. Der Geschäftsführende Ausschuss unterbreitet dem Verwaltungsrat gegebenenfalls Vorschläge; dieser beschliesst darüber bis zum 1. Juli 1975
-mit Stimmenmehrheit, sofern nicht Artikel 7 Absatz 2 dieser Anlage etwas anderes
-bestimmt.
 
 31
 
@@ -1477,12 +1497,34 @@ bestimmt.
 
 Energie
 
-Geltungsbereich des Übereinkommens am 8. Mai 2002
+Art. 7
+1. Die Ständige Gruppe für Notstandsfragen prüft und berichtet dem Geschäftsführenden Ausschuss über den in Artikel 2 Absatz 1 des Übereinkommens vorgesehenen Bezugszeitraum, wobei sie insbesondere Faktoren wie Wachstum, jahreszeitliche Verbrauchsschwankungen und konjunkturelle Änderungen berücksichtigt.
+2. Beschlüsse des Verwaltungsrats zur Änderung der Definition des in Absatz 1
+genannten Bezugszeitraums bedürfen der Einstimmigkeit.
+Art. 8
+Die Ständige Gruppe für Notstandsfragen prüft und berichtet dem Geschäftsführenden Ausschuss über alle Elemente der Kapitel I bis IV des Übereinkommens, um
+mögliche mathematische und statistische Anomalien zu beseitigen.
+Art. 9
+Die Berichte der Ständigen Gruppe für Notstandsfragen über die in dieser Anlage
+genannten Angelegenheiten werden dem Geschäftsführenden Ausschuss bis zum
+1. April 1975 vorgelegt. Der Geschäftsführende Ausschuss unterbreitet dem Verwaltungsrat gegebenenfalls Vorschläge; dieser beschliesst darüber bis zum 1. Juli 1975
+mit Stimmenmehrheit, sofern nicht Artikel 7 Absatz 2 dieser Anlage etwas anderes
+bestimmt.
+
+32
+
+0.730.1
+
+Internationales Energieprogramm
+
+Geltungsbereich am 16. Januar 20085
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Unterzeichnet ohne Ratifikationsvorbehalt (U)
+Unterzeichnet ohne
+Ratifikationsvorbehalt
+(U)
 
 Australien
 Belgien
@@ -1503,6 +1545,7 @@ Niederlande*
 Portugal
 Schweden*
 Schweiz*
+Slowakei
 Spanien
 Tschechische Republik
 Türkei
@@ -1531,6 +1574,7 @@ Insel Man
 29. Juni
 18. Dezember
 8. Dezember
+20. November
 17. November
 26. Januar
 24. April
@@ -1542,7 +1586,7 @@ Insel Man
 
 *
 
-In-Kraft-Treten
+Inkrafttreten
 
 1979 B
 1976
@@ -1563,6 +1607,7 @@ In-Kraft-Treten
 1981 B
 1975
 1975
+2007 B
 1975
 2001 B
 1981
@@ -1591,6 +1636,7 @@ In-Kraft-Treten
 9. Juli
 19. Januar
 19. Januar
+30. November
 19. Januar
 5. Februar
 4. Mai
@@ -1619,6 +1665,7 @@ In-Kraft-Treten
 1981
 1976
 1976
+2007
 1976
 2001
 1981
@@ -1633,16 +1680,21 @@ Vorbehalte und Erklärungen siehe hiernach.
 Erklärungen
 Niederlande
 Das Übereinkommen gilt nur für das Königsreich in Europa.
-Österreich
-Bei der Vertragsunterzeichnung gab der Vertreter Österreichs folgende Erklärung
-ab:
 
-32
+5
 
-Internationales Energieprogramm
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
+
+33
 
 0.730.1
 
+Energie
+
+Österreich
+Bei der Vertragsunterzeichnung gab der Vertreter Österreichs folgende Erklärung
+ab:
 Die Österreichische Regierung geht davon aus, dass die Teilnahme am Übereinkommen über ein Internationales Energieprogramm Österreich nicht hindern wird,
 so zu handeln, wie es ihm angezeigt erscheint, um mit seinem allgemein anerkannten
 Statuts der immerwährenden Neutralität in Übereinstimmung zu sein.
@@ -1653,24 +1705,20 @@ Regierung dem Beitritt zum Übereinkommen über ein internationales Energieprogr
 handeln, wie es ihm angezeigt erscheint, um seine traditionelle Neutralitätspolitik zu
 wahren.
 Schweiz
-Bei der Vertragsunterzeichnung gab der schweizerische Vertreter die folgende Erklärung ab:
+Bei der Vertragsunterzeichnung gab der schweizerische Vertreter die folgende
+Erklärung ab:
 Die Mitwirkung der Schweiz in der Internationalen Energieagentur erfolgt im Einklang mit ihrer traditionellen Politik. Die schweizerische Regierung erklärt, dass die
 Schweiz durch ihren Beitritt zum Übereinkommen über ein Internationales Energieprogramm keine Verpflichtungen eingeht, die mit ihrer immerwährenden Neutralität
 unvereinbar wären und dass ihre Beteiligung sie nicht daran hindern wird, so zu
 handeln, wie sie es als angezeigt erachtet, um ihre Neutralität zu wahren.
-Das Fürstentum Liechtenstein bildet gemäss dem Vertrag vom 29. März 19235 mit
-der Schweizerischen Eidgenossenschaft eine Zollunion. Die Bestimmungen der Kapitel I–VI des Übereinkommens über ein Internationales Energieprogramm haben
+Das Fürstentum Liechtenstein bildet gemäss dem Vertrag vom 29. März 19236 mit
+der Schweizerischen Eidgenossenschaft eine Zollunion. Die Bestimmungen der
+Kapitel I–VI des Übereinkommens über ein Internationales Energieprogramm haben
 auf Grund dieses Vertrages und besonderer Vereinbarungen zwischen der Schweiz
 und Liechtenstein solange Geltung für das Fürstentum, als dieses durch einen Zollunionsvertrag mit der Schweiz verbunden ist.
 
-5
-
-SR 0.631.112.514
-
-33
-
-0.730.1
+6
 
 34
 
-Energie
+SR 0.631.112.514
