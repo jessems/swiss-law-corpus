@@ -4,8 +4,8 @@ sr: "0.101.06"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1807_1807_1807"
 title: "Protocole n<sup>o</sup> 6 du 28 avril 1983 à la Convention de sauvegarde des droits de l'homme et des libertés fondamentales concernant l'abolition de la peine de mort"
 lang: "fr"
-version: "2005-11-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1807_1807_1807/20051109/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1807_1807_1807-20051109-fr-pdf-a.pdf"
+version: "2008-01-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1807_1807_1807/20080117/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1807_1807_1807-20080117-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,12 +21,13 @@ Conclu à Strasbourg le 28 avril 1983
 Approuvé par l’Assemblée fédérale le 20 mars 19871
 Instrument de ratification déposé par la Suisse le 13 octobre 1987
 Entré en vigueur pour la Suisse le 1er novembre 1987
-Amendé par le Protocole n° 11 du 11 mai 19942
+Amendé par le Protocole no 11 du 11 mai 19942
 
-(Etat le 21 février 2006)
+(Etat le 17 janvier 2008)
 
 Les Etats membres du Conseil de l’Europe, signataires du présent Protocole à la
-Convention de sauvegarde des droits de l’homme et des libertés fondamentales, signée à Rome le 4 novembre 19503 (ci-après dénommée «la Convention»),
+Convention de sauvegarde des droits de l’homme et des libertés fondamentales,
+signée à Rome le 4 novembre 19503 (ci-après dénommée «la Convention»),
 Considérant que les développements intervenus dans plusieurs Etats membres du
 Conseil de l’Europe expriment une tendance générale en faveur de l’abolition de la
 peine de mort;
@@ -41,7 +42,7 @@ Art. 2
 Peine de mort en temps de guerre
 
 Un Etat peut prévoir dans sa législation la peine de mort pour des actes commis en
-temps de guerre ou de danger imminent de guerre ; une telle peine ne sera appliquée
+temps de guerre ou de danger imminent de guerre; une telle peine ne sera appliquée
 que dans les cas prévus par cette législation et conformément à ses dispositions. Cet
 Etat communiquera au Secrétaire Général du Conseil de l’Europe les dispositions
 afférentes de la législation en cause.
@@ -69,7 +70,8 @@ Droits de l’homme et libertés fondamentales
 
 Interdiction de réserves
 
-Aucune réserve n’est admise aux dispositions du présent Protocole en vertu de l’article 57 de la Convention.
+Aucune réserve n’est admise aux dispositions du présent Protocole en vertu de
+l’art. 57 de la Convention.
 Art. 5
 
 Application territoriale
@@ -77,7 +79,8 @@ Application territoriale
 1. Tout Etat peut, au moment de la signature ou au moment du dépôt de son instrument de ratification, d’acceptation ou d’approbation, désigner le ou les territoires
 auxquels s’appliquera le présent Protocole.
 2. Tout Etat peut, à tout autre moment par la suite, par une déclaration adressée au
-Secrétaire Général du Conseil de l’Europe, étendre l’application du présent Protocole à tout autre territoire désigné dans la déclaration. Le Protocole entrera en vigueur à l’égard de ce territoire le premier jour du mois qui suit la date de réception
+Secrétaire Général du Conseil de l’Europe, étendre l’application du présent Protocole à tout autre territoire désigné dans la déclaration. Le Protocole entrera en
+vigueur à l’égard de ce territoire le premier jour du mois qui suit la date de réception
 de la déclaration par le Secrétaire Général.
 3. Toute déclaration faite en vertu des deux paragraphes précédents pourra être retirée, en ce qui concerne tout territoire désigné dans cette déclaration, par notification
 adressée au Secrétaire Général. Le retrait prendra effet le premier jour du mois qui
@@ -86,12 +89,15 @@ Art. 6
 
 Relations avec la Convention
 
-Les Etats Parties considèrent les articles 1 à 5 du présent Protocole comme des articles additionnels à la Convention et toutes les dispositions de la Convention s’appliquent en conséquence.
+Les Etats Parties considèrent les art. 1 à 5 du présent Protocole comme des articles
+additionnels à la Convention et toutes les dispositions de la Convention s’appliquent
+en conséquence.
 Art. 7
 
 Signature et ratification
 
-Le présent Protocole est ouvert à la signature des Etats membres du Conseil de l’Europe, signataires de la Convention. Il sera soumis à ratification, acceptation ou approbation. Un Etat membre du Conseil de l’Europe ne pourra ratifier, accepter ou
+Le présent Protocole est ouvert à la signature des Etats membres du Conseil de l’Europe, signataires de la Convention. Il sera soumis à ratification, acceptation ou
+approbation. Un Etat membre du Conseil de l’Europe ne pourra ratifier, accepter ou
 approuver le présent Protocole sans avoir simultanément ou antérieurement ratifié la
 Convention. Les instruments de ratification, d’acceptation ou d’approbation seront
 déposés près le Secrétaire Général du Conseil de l’Europe.
@@ -100,7 +106,7 @@ Art. 8
 Entrée en vigueur
 
 1. Le présent Protocole entrera en vigueur le premier jour du mois qui suit la date à
-laquelle cinq Etats membres du Conseil de l’Europe auront exprimé leur consentement à être liés par le Protocole conformément aux dispositions de l’article 7.
+laquelle cinq Etats membres du Conseil de l’Europe auront exprimé leur consentement à être liés par le Protocole conformément aux dispositions de l’art. 7.
 2. Pour tout Etat membre qui exprimera ultérieurement son consentement à être lié
 par le Protocole, celui-ci entrera en vigueur le premier jour du mois qui suit la date
 du dépôt de l’instrument de ratification, d’acceptation ou d’approbation.
@@ -126,7 +132,8 @@ le dépôt de tout instrument de ratification, d’acceptation ou d’approbatio
 
 c)
 
-toute date d’entrée en vigueur du présent Protocole conformément à ses articles 5 et 8;
+toute date d’entrée en vigueur du présent Protocole conformément à ses
+art. 5 et 8;
 
 d)
 
@@ -145,7 +152,7 @@ certifiée conforme à chacun des Etats membres du Conseil de l’Europe.
 
 Droits de l’homme et libertés fondamentales
 
-Champ d’application le 9 novembre 2005
+Champ d’application le 17 janvier 20084
 Etats parties
 
 Ratification
@@ -179,6 +186,8 @@ Luxembourg
 Macédoine
 Malte
 Moldova
+Monaco
+Monténégro
 Norvège
 Pays-Bas*
 Antilles néerlandaises
@@ -186,12 +195,6 @@ Aruba
 Pologne
 Portugal
 Roumanie
-Royaume-Uni
-Guernesey
-Ile de Man
-Jersey
-Saint-Marin
-Serbie-et-Monténégro
 
 21 septembre
 5 juillet
@@ -222,6 +225,8 @@ Serbie-et-Monténégro
 10 avril
 26 mars
 12 septembre
+30 novembre
+6 juin
 25 octobre
 25 avril
 25 avril
@@ -229,12 +234,8 @@ Serbie-et-Monténégro
 30 octobre
 2 octobre
 20 juin
-20 mai
-20 mai
-20 mai
-20 mai
-22 mars
-3 mars
+
+4
 
 4
 
@@ -269,6 +270,8 @@ Entrée en vigueur
 1997
 1991
 1997
+2005
+2006 S
 1988
 1986
 1986
@@ -276,12 +279,6 @@ Entrée en vigueur
 2000
 1986
 1994
-1999
-1999
-1999
-1999
-1989
-2004
 
 1er octobre
 1er août
@@ -312,6 +309,8 @@ Entrée en vigueur
 1er mai
 1er avril
 1er octobre
+1er décembre
+6 juin
 1er novembre
 1er mai
 1er mai
@@ -319,12 +318,6 @@ Entrée en vigueur
 1er novembre
 1er novembre
 1er juillet
-1er juin
-1er juin
-1er juin
-1er juin
-1er avril
-1er avril
 
 2000
 1989
@@ -355,6 +348,8 @@ Entrée en vigueur
 1997
 1991
 1997
+2005
+2006
 1988
 1986
 1986
@@ -362,12 +357,9 @@ Entrée en vigueur
 2000
 1986
 1994
-1999
-1999
-1999
-1999
-1989
-2004
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 0.101.06
 
@@ -377,6 +369,12 @@ Etats parties
 
 Ratification
 
+Royaume-Uni
+Guernesey
+Ile de Man
+Jersey
+Saint-Marin
+Serbie
 Slovaquie
 Slovénie
 Suède
@@ -385,6 +383,12 @@ République tchèque
 Turquie
 Ukraine*
 
+20 mai
+20 mai
+20 mai
+20 mai
+22 mars
+3 mars
 18 mars
 28 juin
 9 février
@@ -397,6 +401,12 @@ Ukraine*
 
 Entrée en vigueur
 
+1999
+1999
+1999
+1999
+1989
+2004
 1992
 1994
 1984
@@ -405,6 +415,12 @@ Entrée en vigueur
 2003
 2000
 
+1er juin
+1er juin
+1er juin
+1er juin
+1er avril
+1er avril
 1er janvier
 1er juillet
 1er mars
@@ -413,6 +429,12 @@ Entrée en vigueur
 1er décembre
 1er mai
 
+1999
+1999
+1999
+1999
+1989
+2004
 1993
 1994
 1985

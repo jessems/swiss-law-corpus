@@ -4,8 +4,8 @@ sr: "0.101.06"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1807_1807_1807"
 title: "Protocollo n. 6 del 28 aprile 1983 alla Convenzione per la salvaguardia dei diritti dell'uomo e delle libertà fondamentali relativo all'abolizione della pena di morte"
 lang: "it"
-version: "2005-11-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1807_1807_1807/20051109/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1807_1807_1807-20051109-it-pdf-a.pdf"
+version: "2008-01-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1807_1807_1807/20080117/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1807_1807_1807-20080117-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Strumenti di ratificazione depositati dalla Svizzera il 13 ottobre 1987
 Entrato in vigore per la Svizzera il 1° novembre 1987
 Emendato dal Prot. n. 11 dell’11 mag. 19943
 
-(Stato 21 febbraio 2006)
+(Stato 17 gennaio 2008)
 
 Gli Stati membri del Consiglio d’Europa, firmatari del presente Protocollo alla Convenzione per la salvaguardia dei Diritti dell’uomo e delle Libertà fondamentali,
 firmata a Roma il 4 novembre 19504 (qui di seguito denominata «la Convenzione»),
@@ -67,7 +67,7 @@ RS 0.101
 0.101.06
 Art. 4
 
-Diritti dell'uomo e libertà fondamentali
+Diritti dell’uomo e libertà fondamentali
 
 Divieto di riserve
 
@@ -79,8 +79,11 @@ Applicazione territoriale
 
 1. Ciascuno Stato può, al momento della firma o del deposito del suo strumento di
 ratifica, di accettazione o di approvazione, indicare il o i territori ai quali sarà applicato il presente Protocollo.
-2. Ciascuno Stato può, in qualsiasi momento successivo, mediante dichiarazione indirizzata al Segretario Generale del Consiglio d’Europa, estendere l’applicazione del
-presente Protocollo a qualsiasi altro territorio indicato nella dichiarazione. Il Protocollo entrerà in vigore riguardo a questo territorio il primo giorno del mese successivo alla data di ricezione della dichiarazione da parte del Segretario Generale.
+2. Ciascuno Stato può, in qualsiasi momento successivo, mediante dichiarazione
+indirizzata al Segretario Generale del Consiglio d’Europa, estendere l’applicazione
+del presente Protocollo a qualsiasi altro territorio indicato nella dichiarazione. Il
+Protocollo entrerà in vigore riguardo a questo territorio il primo giorno del mese
+successivo alla data di ricezione della dichiarazione da parte del Segretario Generale.
 3. Ogni dichiarazione effettuata ai termini dei due paragrafi precedenti potrà essere
 ritirata, per quanto riguarda ciascun territorio indicato nella dichiarazione, mediante
 notifica indirizzata al Segretario Generale. Il ritiro avrà effetto dal primo giorno del
@@ -113,7 +116,7 @@ vincolato dal Protocollo, questo entrerà in vigore il primo giorno del mese suc
 
 2
 
-Abolizione della pena di morte - Prot. n.6
+Abolizione della pena di morte – Prot. n.6
 
 Art. 9
 
@@ -149,12 +152,14 @@ ugualmente fede, in un solo esemplare che sarà depositato negli archivi del Con
 
 0.101.06
 
-Diritti dell'uomo e libertà fondamentali
+Diritti dell’uomo e libertà fondamentali
 
-Campo d'applicazione il 9 novembre 2005
+Campo d'applicazione il 17 gennaio 20085
 Stati partecipanti
 
 Ratifica
+Dichiarazione di
+successione (S)
 
 Albania
 Andorra
@@ -164,6 +169,7 @@ Azerbaigian*
 Belgio
 Bosnia e Erzegovina
 Bulgaria
+Ceca, Repubblica
 Cipro*
 Croazia
 Danimarca
@@ -183,6 +189,8 @@ Lussemburgo
 Macedonia
 Malta
 Moldova
+Monaco
+Montenegro
 Norvegia
 Paesi Bassi*
 Antille olandesi
@@ -192,13 +200,6 @@ Portogallo
 Regno Unito
 Guernesey
 Isola di Man
-Jersey
-Repubblica Ceca
-Romania
-San Marino
-Serbia e Montenegro
-Slovacchia
-Slovenia
 
 21 settembre
 22 gennaio
@@ -208,6 +209,7 @@ Slovenia
 10 dicembre
 12 luglio
 29 settembre
+18 marzo
 19 gennaio
 5 novembre
 1° dicembre
@@ -227,6 +229,8 @@ Slovenia
 10 aprile
 26 marzo
 12 settembre
+30 novembre
+6 giugno
 25 ottobre
 25 aprile
 25 aprile
@@ -236,13 +240,8 @@ Slovenia
 20 maggio
 20 maggio
 20 maggio
-20 maggio
-18 marzo
-20 giugno
-22 marzo
-3 marzo
-18 marzo
-28 giugno
+
+5
 
 4
 
@@ -256,6 +255,7 @@ Entrata in vigore
 1998
 2002
 1999
+1992
 2000
 1997
 1983
@@ -275,6 +275,8 @@ Entrata in vigore
 1997
 1991
 1997
+2005
+2006 S
 1988
 1986
 1986
@@ -284,13 +286,6 @@ Entrata in vigore
 1999
 1999
 1999
-1999
-1992
-1994
-1989
-2004
-1992
-1994
 
 1° ottobre
 2000
@@ -306,6 +301,7 @@ Entrata in vigore
 2002
 1° ottobre
 1999
+1° gennaio 1993
 1° febbraio 2000
 1° dicembre 1997
 1° marzo
@@ -340,6 +336,9 @@ Entrata in vigore
 1991
 1° ottobre
 1997
+1° dicembre 2005
+6 giugno
+2006
 1° novembre 1988
 1° maggio
 1986
@@ -355,27 +354,26 @@ Entrata in vigore
 1999
 1° giugno
 1999
-1° giugno
-1999
-1° gennaio 1993
-1° luglio
-1994
-1° aprile
-1989
-1° aprile
-2004
-1° gennaio 1993
-1° luglio
-1994
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 0.101.06
 
-Abolizione della pena di morte - Prot. n.6
+Abolizione della pena di morte – Prot. n.6
 
 Stati partecipanti
 
 Ratifica
+Dichiarazione di
+successione (S)
 
+Jersey
+Romania
+San Marino
+Serbia
+Slovacchia
+Slovenia
 Spagna
 Svezia
 Svizzera
@@ -383,6 +381,12 @@ Turchia
 Ucraina*
 Ungheria
 
+20 maggio
+20 giugno
+22 marzo
+3 marzo
+18 marzo
+28 giugno
 14 gennaio
 9 febbraio
 13 ottobre
@@ -394,6 +398,12 @@ Ungheria
 
 Entrata in vigore
 
+1999
+1994
+1989
+2004
+1992
+1994
 1985
 1984
 1987
@@ -401,6 +411,17 @@ Entrata in vigore
 2000
 1992
 
+1° giugno
+1999
+1° luglio
+1994
+1° aprile
+1989
+1° aprile
+2004
+1° gennaio 1993
+1° luglio
+1994
 1° marzo
 1985
 1° marzo
@@ -423,4 +444,4 @@ del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 300
 
 6
 
-Diritti dell'uomo e libertà fondamentali
+Diritti dell’uomo e libertà fondamentali
