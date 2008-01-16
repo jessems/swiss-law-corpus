@@ -4,8 +4,8 @@ sr: "0.747.305.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/728_753_747"
 title: "Convenzione internazionale del 5 aprile 1966 sulle linee di carico (con All.)"
 lang: "it"
-version: "2005-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/728_753_747/20050311/it/pdf-a/fedlex-data-admin-ch-eli-cc-1968-728_753_747-20050311-it-pdf-a.pdf"
+version: "2008-01-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/728_753_747/20080117/it/pdf-a/fedlex-data-admin-ch-eli-cc-1968-728_753_747-20080117-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Accettata dall’Assemblea federale il 12 marzo 19682
 Approvata dalla Svizzera con strumento depositato il 23 aprile 1958
 Entrata in vigore per la Svizzera il 23 luglio 1968
 
-(Stato 26 aprile 2005)
+(Stato 17 gennaio 2008)
 
 I Governi contraenti,
 desiderosi di stabilire principi e regole uniformi in quanto concerne i limiti autorizzati per l’immersione di natanti del traffico internazionale, nell’intento di salvaguardare la sicurezza della vita umana e dei beni in mare,
@@ -515,8 +515,7 @@ Art. 25
 Regole speciali risultanti da accordi
 
 Quando, conformemente alla presente convenzione, sono stabilite regole speciali
-mediante accordo fra tutti i Governi contraenti o parte di essi, tali regole sono
-comunicate all’Organizzazione che le trasmette a tutti i Governi contraenti.
+mediante accordo fra tutti i Governi contraenti o parte di essi, tali regole sono comunicate all’Organizzazione che le trasmette a tutti i Governi contraenti.
 Art. 26
 
 Comunicazione di informazioni
@@ -875,14 +874,14 @@ del fondo prolungata verso l’interno taglia i lati della chiglia.
 
 b.
 
-Su una nave avente la cinta raccordata a murata, l’altezza di costruzione
-deve essere misurata sino al punto d’intersezione delle linee fuori ossatura
-del ponte e del fasciame prolungate come se esistesse l’angolare di trincarino.
-Quando il ponte di bordo libero presenta uno scalino e la parte rialzata del
+Su una nave avente la cinta raccordata a murata, l’altezza di costruzione deve essere misurata sino al punto d’intersezione delle linee fuori ossatura del
+ponte e del fasciame prolungate come se esistesse l’angolare di trincarino.
 
 c.
 
+Quando il ponte di bordo libero presenta uno scalino e la parte rialzata del
 ponte si trova al di sopra dei punto al quale l’altezza di costruzione deve essere determinata, l’altezza di costruzione deve essere misurata ad una superficie di riferimento prolungando la linea della parte bassa del ponte parallelamente alla parte alta di questo ponte.
+
 6. Altezza per il Bordo Libero (D)
 
 16
@@ -915,11 +914,11 @@ formula:
 
 Cb =
 
-∆
+Δ
 dove
 L.B.d1
 
-∆
+Δ
 
 è il volume spostato della nave, misurato fuori ossatura per una nave a scafo
 metallico e misurato fuori murata per una nave a scafo non metallico, questo
@@ -972,10 +971,8 @@ Navigazione
 (iii) tutte le altre aperture praticate sui fianchi od alle estremità sono munite
 di efficienti mezzi di chiusura stagna alle intemperie.
 Inoltre, un castello od un cassero non possono essere considerati come
-sovrastruttura chiusa a meno che l’equipaggio possa recarsi nel locale
-macchina e negli altri locali di servizio situati all’interno di queste
-sovrastrutture da altri mezzi d’accesso, utilizzabili in qualsiasi momento,
-quando le aperture delle paratie sono chiuse.
+sovrastruttura chiusa a meno che l’equipaggio possa recarsi nel locale macchina e negli altri locali di servizio situati all’interno di queste sovrastrutture
+da altri mezzi d’accesso, utilizzabili in qualsiasi momento, quando le aperture delle paratie sono chiuse.
 c.
 
 L’altezza di una sovrastruttura è la minima altezza verticale misurata a murata, fra la faccia superiore dei bagli del ponte di sovrastruttura e la faccia superiore dei bagli del ponte di bordo libero.
@@ -4358,21 +4355,21 @@ Il bordo libero tabulare di una nave di tipo B di lunghezza L compresa fra 24 me
 (79 piedi) e 100 metri (328 piedi e la di cui lunghezza effettiva (E) delle sovrastrutture è inferiore o uguale al 35 per cento della lunghezza della nave deve essere
 aumentato della seguente misura:
 
-E
-
-7,5(100 − L) 0,35 − millimetri
-L
-
+E⎞
+⎛
+7,5(100 − L)⎜ 0,35 − ⎟millimetri
+L⎠
+⎝
 dove
 L = lunghezza della nave in metri;
 E = lunghezza effettiva delle sovrastrutture in metri, come definita alla regola 35;
 oppure
 
-E
-
-0,09(328 − L) 0,35 − pollici
-L
-
+E⎞
+⎛
+0,09(328 − L)⎜ 0,35 − ⎟pollici
+L⎠
+⎝
 dove
 L = lunghezza della nave in piedi;
 E = lunghezza effettiva delle sovrastrutture in piedi, come definita alla regola 35.
@@ -4394,26 +4391,26 @@ L
 , il bordo libero è aumentato del valore
 15
 L
-L
-
+L⎞
+⎛
 per le lunghezze inferiori a 120 metri,
- D −  R millimetri, dove R =
-15 
+⎜ D − ⎟ R millimetri, dove R =
+15 ⎠
 0,48
-
+⎝
 
 1. Quando D è superiore a
 
 e 250 per le lunghezze uguali o superiori a 120 metri, oppure del seguente valore:
 
 L
-L
-
+L⎞
+⎛
 per le lunghezze inferiori a 393,6 piedi
- D −  R pollici, dove R =
-15 
+⎜ D − ⎟ R pollici, dove R =
+15 ⎠
 131,2
-
+⎝
 ed a 3 per le lunghezze uguali o superiori a 393,6 piedi.
 
 47
@@ -4937,12 +4934,12 @@ di sopra del ponte scoperto. Questa altezza non deve essere inferiore ai valori 
 dalle seguenti formule:
 per le navi inferiori a 250 metri di lunghezza:
 
-L  1,36
-
-56L1 −
+L ⎞ 1,36
+⎛
+56L⎜1 −
 millimetri;
-
- 500  Cb + 0,68
+⎟
+⎝ 500 ⎠ Cb + 0,68
 54
 
 Linee di carico – Conv.
@@ -4967,12 +4964,12 @@ Cb è il coefficiente di finezza il cui valore non deve essere preso inferiore a
 oppure
 per le navi inferiori a 820 piedi di lunghezza:
 
-L  1,36
-
-0,672L1 −
+L ⎞ 1,36
+⎛
+0,672L⎜1 −
 pollici;
-
- 1640  Cb + 0,68
+⎟
+⎝ 1640 ⎠ Cb + 0,68
 per le navi di lunghezza uguale o superiore a 820 piedi:
 
 275,6
@@ -5049,12 +5046,12 @@ Bordo libero in acqua dolce
 7. Il minimo bordo libero in acqua dolce di densità uguale al 1 si ottiene deducendo
 dal minimo bordo libero in acqua salata il seguente valore:
 
-∆
+Δ
 centimetri( pollici )
 40T
 
 dove
-∆ = dislocamento in acqua salata, in tonnellate, alla linea di
+Δ = dislocamento in acqua salata, in tonnellate, alla linea di
 galleggiamento al carico d’estate;
 T = tonnellate per centimetro (o per pollice) d’immersione in acqua salata,
 alla linea di galleggiamento al carico d’estate.
@@ -5617,9 +5614,9 @@ Bordi liberi assegnati a:
 
 Tipo della nave
 
- navi nuove
-6
- navi esistenti
+⎧ navi nuove
+6⎨
+⎩ navi esistenti
 
 7
 
@@ -5630,9 +5627,9 @@ dell’articolo 2 8)
 
 Tipo «A»
 
- Tipo «B»
- Tipo «B» a bordo libero ridotto
- Tipo «B» a bordo libero aumentato
+⎧ Tipo «B»
+⎨ Tipo «B» a bordo libero ridotto
+⎩ Tipo «B» a bordo libero aumentato
 
 Bordo libero misurato a partire dalla linea
 del ponte
@@ -5902,15 +5899,17 @@ Firma e/o timbro dell’autorità che rilascia il certificato
 
 Linee di carico – Conv.
 
-Campo d’applicazione l’11 aprile 2005
+Campo d’applicazione il 17 gennaio 20089
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
+
+Entrata in vigore
 
 Albania
 Algeria
@@ -5937,105 +5936,86 @@ Cambogia
 Camerun
 Canada
 Capo Verde
+Ceca, Repubblica
 Cile
 Cina*
-Taiwana
-Hong Kongb
+Hong Konga
 Cipro
 Colombia
 Comore
 Congo (Brazzaville)
-Congo (Kinshasa)
+Congo (Kinshasa)b
 Corea (Nord)
 Corea (Sud)
-Croazia
-Cuba
-Côte d’Ivoire
-Danimarca
+Côte d'Ivoire
 
 30 maggio
-4 ottobre
-3 ottobre
-9 febbraio
-5 settembre
-3 giugno
-29 luglio
-4 agosto
-1° luglio
-22 luglio
-21 ottobre
-10 maggio
-1° settembre
-7 gennaio
-22 gennaio
-2 aprile
-1° novembre
-4 giugno
-12 settembre
-6 marzo
-30 dicembre
-28 novembre
-14 maggio
-14 gennaio
-28 aprile
-10 marzo
-5 ottobre
-24 luglio
-5 giugno
-5 maggio
-6 maggio
-22 novembre
-6 giugno
-20 maggio
-18 ottobre
-10 luglio
-27 luglio
-6 febbraio
-19 luglio
-28 giugno
-
-Entrata in vigore
-
 2003 A
+4 ottobre
 1976 A
+3 ottobre
 1991 A
+9 febbraio
 1987 A
-1975 A
+5 settembre 1975 A
+3 giugno
 1971
+29 luglio
 1968
+4 agosto
 1972 A
+1° luglio
 1997 A
+22 luglio
 1976 A
+21 ottobre
 1985 A
+10 maggio
 1978 A
-1982 A
+1° settembre 1982 A
+7 gennaio
 1994 A
+22 gennaio
 1969
+2 aprile
 1991 A
-1985 A
+1° novembre 1985 A
+4 giugno
 1999 A
-1969
+12 settembre 1969
+6 marzo
 1987 A
-1968
-1994 A
+30 dicembre 1968
+28 novembre 1994 A
+14 maggio
 1984 A
+14 gennaio
 1970
+28 aprile
 1977 A
+19 ottobre
+1993 S
+10 marzo
 1975 A
+5 ottobre
 1973 A
-1968
+5 giugno
 1997
+5 maggio
 1969 A
+6 maggio
 1987 A
-2000 A
+22 novembre 2000 A
+6 giugno
 1986 A
+20 maggio
 1968 A
+18 ottobre
 1989 A
+10 luglio
 1969
-1992 S
-1969 A
+19 luglio
 1971
-1967
 
 30 agosto
 4 gennaio
@@ -6062,9 +6042,9 @@ Entrata in vigore
 14 agosto
 14 aprile
 28 luglio
+1° gennaio
 10 giugno
 5 gennaio
-24 ottobre
 1° luglio
 5 agosto
 6 agosto
@@ -6073,10 +6053,9 @@ Entrata in vigore
 20 agosto
 18 gennaio
 10 ottobre
-8 ottobre
-6 maggio
 19 ottobre
-21 luglio
+
+9
 
 2003
 1977
@@ -6103,9 +6082,9 @@ Entrata in vigore
 1984
 1970
 1977
+1993
 1975
 1974
-1968
 1997
 1969
 1987
@@ -6114,10 +6093,11 @@ Entrata in vigore
 1968
 1990
 1969
-1991
-1969
 1971
-1968
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
 73
 
 0.747.305.411
@@ -6130,10 +6110,16 @@ Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
 
+Entrata in vigore
+
+Croazia
+Cuba
+Danimarca
 Dominica
+Dominicana, Repubblica
 Ecuador
 Egitto*
 Emirati Arabi Uniti
@@ -6167,106 +6153,90 @@ Iran
 Irlanda
 Islanda
 Isole Cook
+Isole Marshall
 Israele
 Italia
 Kazakstan
-Kenya
-Kuwait
-Lettonia
-Libano
-Liberia
 
-21 giugno
-12 gennaio
-6 dicembre
-15 dicembre
-22 aprile
-16 dicembre
-18 luglio
-29 novembre
-4 marzo
-15 maggio
-30 novembre
-21 gennaio
-1° novembre
-19 aprile
-9 aprile
-25 settembre
-18 agosto
-15 maggio
-1° marzo
-17 maggio
-12 giugno
+27 luglio
+1992 S
+6 febbraio
+1969 A
 28 giugno
-5 settembre
-19 gennaio
-24 aprile
-10 dicembre
-6 aprile
-16 novembre
-19 aprile
-17 gennaio
-5 ottobre
-28 agosto
-24 giugno
-21 dicembre
-5 luglio
-19 aprile
-7 marzo
-12 settembre
-28 agosto
-20 maggio
-7 luglio
-8 maggio
-
-74
-
-Entrata in vigore
-
+1967
+21 giugno
 2000 A
-1976 A
-1968
-1983 A
-1996 A
-1991 A
-1985 A
-1972 A
-1969
-1968 A
-1966
-1982 A
-1991 A
-1994 A
-1969
-1968
-1982 A
-1968
-1984 A
-2000 A
-1968
-2004 A
-1994 A
-1981 A
-1996 A
-1997 A
-1989 A
-1977 A
-1968
-1977 A
+28 giugno
 1973 A
-1968
-1970
-2001 A
-1967
-1968
+12 gennaio
+1976 A
+6 dicembre 1968
+15 dicembre 1983 A
+22 aprile
+1996 A
+16 dicembre 1991 A
+18 luglio
+1985 A
+29 novembre 1972 A
+4 marzo
+1969
+15 maggio
+1968 A
+30 novembre 1966
+21 gennaio
+1982 A
+1° novembre 1991 A
+19 aprile
 1994 A
-1975 A
+9 aprile
+1969
+25 settembre 1968
+18 agosto
+1982 A
+15 maggio
 1968
-1992 A
-1970 A
+1° marzo
+1984 A
+17 maggio
+2000 A
+12 giugno
+1968
+28 giugno
+2004 A
+5 settembre 1994 A
+19 gennaio
+1981 A
+24 aprile
+1996 A
+10 dicembre 1997 A
+6 aprile
+1989 A
+16 novembre 1977 A
+19 aprile
+1968
+17 gennaio
+1977 A
+5 ottobre
+1973 A
+28 agosto
+1968
+24 giugno
+1970
+21 dicembre 2001 A
+26 aprile
+1988 A
+5 luglio
 1967
+19 aprile
+1968
+7 marzo
+1994 A
 
+8 ottobre
+6 maggio
+21 luglio
 21 settembre
+28 settembre
 12 aprile
 6 marzo
 15 marzo
@@ -6300,16 +6270,18 @@ Entrata in vigore
 28 novembre
 24 settembre
 21 marzo
+26 luglio
 21 luglio
 21 luglio
 7 giugno
-12 dicembre
-28 novembre
-20 agosto
-7 ottobre
-21 luglio
 
+74
+
+1991
+1969
+1968
 2000
+1973
 1976
 1969
 1984
@@ -6343,14 +6315,10 @@ Entrata in vigore
 1968
 1970
 2002
+1988
 1968
 1968
 1994
-1975
-1968
-1992
-1970
-1968
 
 0.747.305.411
 
@@ -6362,11 +6330,16 @@ Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
 
 Entrata in vigore
 
+Kenya
+Kuwait
+Lettonia
+Libano
+Liberia
 Libia
 Lituania
 Lussemburgo
@@ -6376,10 +6349,10 @@ Malaysia
 Maldive
 Malta
 Marocco
-Marshall, Isole
 Mauritania
 Maurizio
 Messico
+Moldova
 Monaco
 Mongolia
 Mozambico
@@ -6394,90 +6367,97 @@ Paesi Bassi
 Antille olandesi
 Aruba
 Pakistan
-Panama
+Panamac
 Papua Nuova Guinea
 Perù
 Polonia
 Portogallo*
 Qatar
 Regno Unito*
-Isole Falkland
-Isole Turche e Caicos
-Isole Vergini Britanniche
-Jersey
-Sant’Elena
-Repubblica Ceca
-Repubblica Dominicana
-Romania
+Bermuda
+Gibilterra
+Isola di Man
 
+12 settembre 1975 A
+28 agosto
+1968
+20 maggio
+1992 A
+7 luglio
+1970 A
+8 maggio
+1967
 12 agosto
-4 dicembre
+1974 A
+4 dicembre 1991 A
 14 febbraio
+1991 A
 16 gennaio
+1967
 7 gennaio
+2002 A
 12 gennaio
-29 gennaio
-11 settembre
-19 gennaio
-26 aprile
-4 dicembre
-11 ottobre
-25 marzo
-25 marzo
-3 febbraio
-30 ottobre
-11 novembre
-22 febbraio
-2 febbraio
-14 novembre
-18 marzo
-5 febbraio
-20 agosto
-21 luglio
-21 luglio
-24 dicembre
-5 dicembre
-13 maggio
-18 maggio
-18 gennaio
-28 maggio
-22 dicembre
-31 gennaio
-
-1974 A
-1991 A
-1991 A
-1967
-2002 A
 1971 A
+29 gennaio
 1968 A
-1974 A
+11 settembre 1974 A
+19 gennaio
 1968 A
+4 dicembre 1967 A
+11 ottobre
 1988 A
-1967 A
-1988 A
+25 marzo
 1970 A
+11 ottobre
+2005 A
+25 marzo
 1970 A
+3 febbraio
 2003 A
+30 ottobre
 1991 A
-1987 A
+11 novembre 1987 A
+22 febbraio
 2002 A
+2 febbraio
 1994 A
-1968 A
+14 novembre 1968 A
+18 marzo
 1968
+5 febbraio
 1970
+20 agosto
 1975 A
+21 luglio
 1967
+21 luglio
 1967
-1985
-1968
+24 dicembre 1985
+5 dicembre 1968
+13 maggio
 1966 F
+18 maggio
 1976 A
+18 gennaio
 1967
+28 maggio
 1969
-1969 A
+22 dicembre 1969 A
+31 gennaio
 1980 A
+11 luglio
+1967
+27 maggio
+1975 A
+1° novembre 1988 A
+11 ottobre
+1984 A
 
+12 dicembre
+28 novembre
+20 agosto
+7 ottobre
+21 luglio
 12 novembre
 4 marzo
 14 maggio
@@ -6487,10 +6467,10 @@ Romania
 21 luglio
 11 dicembre
 21 luglio
-26 luglio
 21 luglio
 11 gennaio
 25 giugno
+11 gennaio
 25 giugno
 3 giugno
 30 gennaio
@@ -6511,7 +6491,16 @@ Romania
 28 agosto
 22 marzo
 1° maggio
+21 luglio
+1° aprile
+1° dicembre
+19 ottobre
 
+1975
+1968
+1992
+1970
+1968
 1974
 1992
 1991
@@ -6521,10 +6510,10 @@ Romania
 1968
 1974
 1968
-1988
 1968
 1989
 1970
+2006
 1970
 2003
 1992
@@ -6545,42 +6534,10 @@ Romania
 1969
 1970
 1980
-
-19 maggio
-7 luglio
-10 giugno
-19 maggio
-10 giugno
-19 ottobre
-28 giugno
-3 giugno
-
-2004
-2004
-2004
-2004
-2004
-1993 S
-1973 A
-1971 A
-
-19 maggio
-7 luglio
-10 giugno
-19 maggio
-10 giugno
-1° gennaio
-28 settembre
-3 settembre
-
-2004
-2004
-2004
-2004
-2004
-1993
-1973
-1971
+1968
+1975
+1988
+1984
 75
 
 0.747.305.411
@@ -6593,19 +6550,26 @@ Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
 
-Russia
+Isole Caimane
+Isole Falkland
+Isole Turche e Caicos
+Isole Vergini britanniche
+Jersey
+Sant'Elena
+Romania
+Russiac
 Saint Kitts e Nevis
+Saint Lucia
 Saint Vincent e Grenadine
 Salomone, Isole
 Samoa
-Santa Lucia
 São Tomé e Príncipe
 Seicelle
 Senegal
-Serbia e Montenegroc
+Serbiad
 Sierra Leone
 Singapore
 Siria
@@ -6616,35 +6580,35 @@ Spagna
 Sri Lanka
 Stati Uniti
 Guam
-Isole Midway, Wake,
-Johnston
+Isole Midway, Wake, Johnston
 Isole Vergini americane
 Portorico
 Samoa americane
-Territorio sotto tutela delle
-Isole del Pacifico
+Territorio sotto tutela delle Isole
+del Pacifico
 Zona del canale di Panama
 Sudafrica
 Sudan
 Suriname
 Svezia
 Svizzera
+Taiwan (Taipei cinese)e
 Tanzania
 Thailandia
-Togo
-Tonga
-Trinidad e Tobago
-Tunisia
-Turchia
-Tuvalu
-Ucraina
 
+9 maggio
+19 maggio
+7 luglio
+10 giugno
+19 maggio
+10 giugno
+3 giugno
 4 luglio
 11 giugno
+20 maggio
 29 aprile
 30 giugno
 23 ottobre
-20 maggio
 29 ottobre
 1° ottobre
 18 agosto
@@ -6659,13 +6623,24 @@ Ucraina
 10 maggio
 17 novembre
 9 settembre
+18 marzo
+9 settembre
+9 settembre
+9 settembre
 
+1988 A
+2004
+2004
+2004
+2004
+2004
+1971 A
 1966 F
+2004 A
 2004 A
 1986 A
 2004 A
 1979 A
-2004 A
 1998 A
 1976 A
 1977 A
@@ -6680,13 +6655,24 @@ Ucraina
 1974 A
 1966
 1975 A
+1976 A
+1975 A
+1975 A
+1975 A
 
+23 giugno
+19 maggio
+7 luglio
+10 giugno
+19 maggio
+10 giugno
+3 settembre
 21 luglio
 11 settembre
+20 agosto
 29 luglio
 30 settembre
 23 gennaio
-20 agosto
 29 gennaio
 1° gennaio
 18 novembre
@@ -6701,13 +6687,24 @@ Ucraina
 10 agosto
 21 luglio
 9 settembre
+18 marzo
+9 settembre
+9 settembre
+9 settembre
 
+1988
+2004
+2004
+2004
+2004
+2004
+1971
 1968
+2004
 2004
 1986
 2004
 1980
-2004
 1999
 1977
 1977
@@ -6722,22 +6719,6 @@ Ucraina
 1974
 1968
 1975
-
-18 marzo
-9 settembre
-9 settembre
-9 settembre
-
-1976 A
-1975 A
-1975 A
-1975 A
-
-18 marzo
-9 settembre
-9 settembre
-9 settembre
-
 1976
 1975
 1975
@@ -6750,15 +6731,9 @@ Ucraina
 29 novembre
 28 luglio
 23 aprile
+24 luglio
 28 febbraio
 30 dicembre
-19 luglio
-12 aprile
-24 agosto
-23 agosto
-5 agosto
-22 agosto
-25 ottobre
 
 1975 A
 1975 A
@@ -6767,15 +6742,9 @@ Ucraina
 1975 S
 1967 A
 1968
+1968
 1989 A
 1992 A
-1989 A
-1977 A
-1966
-1966
-1968 A
-1985 A
-1993 A
 
 9 settembre
 9 settembre
@@ -6784,15 +6753,9 @@ Ucraina
 25 novembre
 21 luglio
 23 luglio
+24 ottobre
 28 maggio
 30 marzo
-19 ottobre
-12 luglio
-21 luglio
-21 luglio
-5 novembre
-22 novembre
-25 gennaio
 
 1975
 1975
@@ -6801,15 +6764,9 @@ Ucraina
 1975
 1968
 1968
+1968
 1989
 1993
-1989
-1977
-1968
-1968
-1968
-1985
-1994
 
 76
 
@@ -6825,17 +6782,31 @@ Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
 
+Togo
+Tonga
+Trinidad e Tobago
+Tunisia
+Turchia
+Tuvalu
+Ucraina
 Ungheria
 Uruguay
 Vanuatu
 Venezuela
-Vietnamd
-Yemene
+Vietnamf
+Yemeng
 Zambia
 
+19 luglio
+12 aprile
+24 agosto
+23 agosto
+5 agosto
+22 agosto
+25 ottobre
 25 settembre
 18 aprile
 28 luglio
@@ -6849,13 +6820,22 @@ Zambia
 a
 
 b
-
 c
 d
 e
 
+f
+g
+
 Entrata in vigore
 
+1989 A
+1977 A
+1966
+1966
+1968 A
+1985 A
+1993 A
 1973 A
 1977 A
 1982 A
@@ -6864,6 +6844,13 @@ Entrata in vigore
 1979 A
 1970 A
 
+19 ottobre
+12 luglio
+21 luglio
+21 luglio
+5 novembre
+22 novembre
+25 gennaio
 25 dicembre
 18 luglio
 28 ottobre
@@ -6872,6 +6859,13 @@ Entrata in vigore
 6 giugno
 2 dicembre
 
+1989
+1977
+1968
+1968
+1968
+1985
+1994
 1973
 1977
 1982
@@ -6880,28 +6874,26 @@ Entrata in vigore
 1979
 1970
 
-Riserve, dichiarazioni ed obiezioni vedi qui appresso.
-Le riserve, dichiarazioni e obiezioni, non sono pubblicate nella RU. I testi inglesi possono
-essere consultati sul sito internet dell’Organizzazione internazionale per la navigazione
-marittima (IMO): http://www.imo.org/Conventions oppure ottenuti presso la Direzione
-del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-Dal 24 ott. 1968 al 5 gen. 1974 (data d’adesione della Repubblica popolare di Cina), la
-Conv. era applicabile alla sola provincia di Taiwan (nonché alle isole Penghu, Kinmen e
-Matsu) in virtù dell’adesione alla Convenzione delle autorità taiwanesi.
-Dal 5 gen. 1974, la Conv. si applica alla provincia di Taiwan e alle isole menzionate in
-virtù del fatto che sono considerate parte integrante della Cina e che la Cina è diventata
-parte alla Conv..
+Riserve, dichiarazioni.
+Le riserve, dichiarazioni non sono pubblicate nella RU. I testi inglesi possono essere
+consultati sul sito internet dell’Organizzazione internazionale per la navigazione marittima
+(IMO): http://www.imo.org/Conventions oppure ottenuti presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Dal 16 ago. 1972 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una
 dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
-diventata una Regione amministrativa speciale (RAS) della Repubblica popolare di Cina.
-In virtù della dichiarazione cinese del 5 giu. 1997, la Conv. è applicabile dal 1° lug. 1997
-anche alla RAS Hong Kong.
-25.10.1968: Ratifica da parte della Repubblica federativa socialista di Jugoslavia.
-4.2.2003: La Repubblica federale di Jugoslavia diventa Serbia e Montenegro
-24.6.1968: Adesione della Repubblica del Viet-Nam. 2.7.1976: Riunificazione della
-Repubblica socialista del Vietnam con la Repubblica del Viet-Nam.
-22.5.1990: Unificazione della Repubblica Araba dello Yemen e della Repubblica
-democratica popolare dello Yemen in Repubblica dello Yemen.
+diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
+In virtù della dichiarazione cinese del 5 giu. 1997, la Conv. è applicabile anche alla RAS
+Hong Kong dal 1° lug. 1997.
+Ex Zaire.
+Firma senza riserva di ratifica.
+25.10.1968: Ratificazione dalla Repubblica socialista federale di Jugoslavia.
+Dal 24 ott. al 5 gen. 1974 (data d'adesione della Repubblica popolare Cinese), la Conv. era
+applicabile alla sola provincia di Taiwan (come anche per le isole Penghu, Kinmen e
+Matsu) in virtù dell'adesione delle autorità taiwanese alla Conv. Dal 5 gen. 1974, la
+Conv. vale per la provincia di Taiwan e anche per le isole menzionate in virtù del fatto che
+sono considerate parte integrante della Cina e che la Cina è diventata partita alla Conv.
+24.06.1968: Adesione della Repubblica del Vietnam.
+22.05.1990: Unificazione della Repubblica araba dello Yemen e della Repubblica democratica popolare dello Yemen che diventano la Repubblica dello Yemen.
 
 77
 

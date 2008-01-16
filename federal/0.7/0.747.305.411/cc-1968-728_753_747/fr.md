@@ -4,8 +4,8 @@ sr: "0.747.305.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/728_753_747"
 title: "Convention internationale du 5 avril 1966 sur les lignes de charge (avec annexes)"
 lang: "fr"
-version: "2005-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/728_753_747/20050311/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1968-728_753_747-20050311-fr-pdf-a.pdf"
+version: "2008-01-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/728_753_747/20080117/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1968-728_753_747-20080117-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,13 +20,12 @@ Approuvée par l’Assemblée fédérale le 12 mars 19681
 Instrument d’approbation déposé par la Suisse le 23 avril 1968
 Entrée en vigueur pour la Suisse le 23 juillet 19682
 
-(Etat le 26 avril 2005)
+(Etat le 17 janvier 2008)
 
 Les Gouvernements contractants,
 désireux d’établir des principes et des règles uniformes en ce qui concerne les limites autorisées pour l’immersion des navires effectuant des voyages internationaux,
 en raison de la nécessité d’assurer la sécurité de la vie humaine et des biens en mer;
-considérant que le meilleur moyen de parvenir à ces fins est de conclure une
-Convention;
+considérant que le meilleur moyen de parvenir à ces fins est de conclure une Convention;
 sont convenus des dispositions suivantes:
 Art. 1
 
@@ -79,8 +78,7 @@ Dispositions générales
 1. Aucun navire soumis aux prescriptions de la présente Convention ne doit prendre
 la mer pour un voyage international après la date d’entrée en vigueur de la présente
 Convention s’il n’a été soumis à une visite, marqué et pourvu d’un Certificat international de franc-bord (1966) ou, s’il y a lieu, d’un Certificat international
-d’exemption pour le franc-bord conformément aux dispositions de la présente
-Convention.
+d’exemption pour le franc-bord conformément aux dispositions de la présente Convention.
 2. Aucune disposition de la présente Convention n’interdit à une Administration
 d’assigner à un navire un franc-bord supérieur au franc-bord minimal déterminé
 conformément aux dispositions de l’Annexe I.
@@ -95,8 +93,7 @@ Navires immatriculés dans les pays dont le gouvernement est un Gouvernement con
 
 b.
 
-Navires immatriculés dans les territoires auxquels s’étend la présente
-Convention en vertu de l’art. 32;
+Navires immatriculés dans les territoires auxquels s’étend la présente Convention en vertu de l’art. 32;
 
 c.
 
@@ -117,9 +114,7 @@ faisant l’objet de l’Annexe I ou d’une partie d’entre elles doivent au m
 aux prescriptions correspondantes moins rigoureuses que l’Administration appliquait
 aux navires effectuant des voyages internationaux avant l’entrée en vigueur de la
 présente Convention; en aucun cas il ne peut être exigé une augmentation de leur
-franc-bord. Pour bénéficier d’une réduction du franc-bord tel qu’il était fixé
-antérieurement, ces navires doivent remplir toutes les conditions imposées par la
-présente Convention.
+franc-bord. Pour bénéficier d’une réduction du franc-bord tel qu’il était fixé antérieurement, ces navires doivent remplir toutes les conditions imposées par la présente Convention.
 5. Les règles faisant l’objet de l’Annexe II s’appliquent aux navires neufs et aux
 navires existants visés par les dispositions de la présente Convention.
 Art. 5
@@ -306,8 +301,7 @@ modifications de nature à influer sur les calculs servant à déterminer la pos
 (iii) les sabords de décharge
 (iv) les moyens d’accès aux locaux de l’équipage.
 
-2. Les inspections périodiques auxquelles il est fait référence à l’alinéa c du
-paragraphe 1 ci-dessus sont mentionnées sur le Certificat international de franc-bord
+2. Les inspections périodiques auxquelles il est fait référence à l’alinéa c du paragraphe 1 ci-dessus sont mentionnées sur le Certificat international de franc-bord
 (1966), ainsi que sur le Certificat international d’exemption pour le franc-bord accordé aux navires en application des dispositions de l’art. 6, par. 2 de la présente
 Convention.
 Art. 15
@@ -344,8 +338,7 @@ Art. 17
 
 Délivrance d’un certificat par un autre gouvernement
 
-1. Un Gouvernement contractant peut, à la requête d’un autre Gouvernement
-contractant, faire visiter un navire et, s’il estime que les dispositions de la présente
+1. Un Gouvernement contractant peut, à la requête d’un autre Gouvernement contractant, faire visiter un navire et, s’il estime que les dispositions de la présente
 Convention sont observées, il délivre au navire un Certificat international de francbord (1966) ou en autorise la délivrance, conformément à la présente Convention.
 2. Une copie du certificat, une copie du rapport de visite établi pour le calcul des
 francs-bords et une copie de ces calculs sont remises dés que possible au gouvernement qui a fait la demande.
@@ -471,8 +464,7 @@ Art. 22
 Bénéfice de la Convention
 
 Le bénéfice de la présente Convention ne peut être revendiqué en faveur d’un navire
-qui ne possède pas un certificat en cours de validité délivré en vertu de cette
-Convention.
+qui ne possède pas un certificat en cours de validité délivré en vertu de cette Convention.
 Art. 23
 
 Accidents
@@ -535,9 +527,7 @@ c.
 La liste des organismes non gouvernementaux habilités à agir en leur nom en
 ce qui concerne les lignes de charge, pour communication aux Gouvernements contractants.
 
-2. Chaque Gouvernement contractant s’engage à communiquer, à tout autre
-Gouvernement contractant qui en fera la demande, les normes de résistance qu’il
-utilise.
+2. Chaque Gouvernement contractant s’engage à communiquer, à tout autre Gouvernement contractant qui en fera la demande, les normes de résistance qu’il utilise.
 Art. 27
 Signature, approbation et adhésion
 1. La présente Convention reste ouverte pour signature pendant trois mois à compter
@@ -581,8 +571,7 @@ paragraphe 1 du présent article, l’approbation ou l’adhésion prend effet a
 de l’entrée en vigueur de la présente Convention ou trois mois après la date de dépôt
 de l’instrument d’approbation ou d’adhésion si cette dernière date est plus tardive.
 3. Pour les gouvernements qui déposent un instrument d’approbation de la présente
-Convention ou d’adhésion à celle-ci après la date de son entrée en vigueur, la
-Convention entre en vigueur trois mois après la date de dépôt de l’instrument
+Convention ou d’adhésion à celle-ci après la date de son entrée en vigueur, la Convention entre en vigueur trois mois après la date de dépôt de l’instrument
 d’approbation ou d’adhésion.
 4. Après la date à laquelle ont été prises toutes les mesures nécessaires pour qu’un
 amendement à la présente Convention entre en vigueur, ou après la date à laquelle
@@ -763,13 +752,10 @@ dans la notification à partir de la date de réception de celle-ci, ou de telle
 
 2. a.
 
-Les Nations Unies, ou tout Gouvernement contractant, ayant fait une
-déclaration conformément à l’alinéa a du paragraphe 1 du présent article,
-peuvent à tout moment, après l’expiration d’une période ce cinq ans à partir
-de la date à laquelle l’application de la Convention a été ainsi étendue à un
-territoire quelconque, déclarer par une notification écrite à l’Organisation
-que la présente Convention cesse de s’appliquer audit territoire désigné dans
-la notification.
+Les Nations Unies, ou tout Gouvernement contractant, ayant fait une déclaration conformément à l’alinéa a du paragraphe 1 du présent article, peuvent
+à tout moment, après l’expiration d’une période ce cinq ans à partir de la
+date à laquelle l’application de la Convention a été ainsi étendue à un territoire quelconque, déclarer par une notification écrite à l’Organisation que la
+présente Convention cesse de s’appliquer audit territoire désigné dans la notification.
 
 b.
 
@@ -930,7 +916,7 @@ V
 Cb =
 dans laquelle
 L.B.d1
-∆
+Δ
 
 d1
 
@@ -977,11 +963,8 @@ de portes satisfaisant aux dispositions de la règle 12;
 
 Lignes de charge
 
-(iii) dont toutes les autres ouvertures pratiquées dans les côtés ou les
-extrémités sont munies de moyens de fermeture efficaces étanches aux
-intempéries.
-En outre, un château ou une dunette ne peuvent être considérés comme
-superstructures fermées que si l’équipage peut se rendre dans la chambre des
+(iii) dont toutes les autres ouvertures pratiquées dans les côtés ou les extrémités sont munies de moyens de fermeture efficaces étanches aux intempéries.
+En outre, un château ou une dunette ne peuvent être considérés comme superstructures fermées que si l’équipage peut se rendre dans la chambre des
 machines et dans les autres locaux de service situés à l’intérieur de ces
 superstructures par d’autres moyens d’accès, utilisables à tout moment, lorsque les ouvertures des cloisons sont fermées.
 c.
@@ -1217,9 +1200,7 @@ garnitures d’étanchéité, des tourniquets de serrage ou autres dispositifs a
 doivent être fixés de façon permanente aux cloisons ou aux portes. Ces dernières
 doivent pouvoir se manœuvrer des deux côtés de la cloison.
 2. Sauf dispositions contraires prévues dans la présente Annexe, la hauteur des
-seuils des ouvertures d’accès dans les cloisons situées aux extrémités des
-superstructures fermées doit être au moins de 380 millimètres (15 pouces) au-dessus
-du pont.
+seuils des ouvertures d’accès dans les cloisons situées aux extrémités des superstructures fermées doit être au moins de 380 millimètres (15 pouces) au-dessus du pont.
 Règle 13
 
 Emplacement des écoutilles, descentes et manches à air
@@ -4344,11 +4325,11 @@ Le franc-bord de base d’un navire de type «B» de longueur L comprise entre
 24 mètres (79 pieds) et 100 mètres (328 pieds) et dont la longueur effective (E) de
 superstructures est inférieure ou égale à 35 pour cent de la longueur du navire doit
 être augmenté de la quantité suivante:
-
-E
-7,5 (100–L)  0,35 −  millimètres
-L
-
+⎛
+E⎞
+7,5 (100–L) ⎜⎜ 0,35 − ⎟ millimètres
+L⎠
+⎝
 où L
 E
 
@@ -4357,11 +4338,11 @@ est la longueur effective des superstructures en mètres, telle
 qu’elle est définie par la règle 35;
 
 ou
-
-E
-0,09 (328–L)  0,35 −  pouces
-L
-
+⎛
+E⎞
+0,09 (328–L) ⎜⎜ 0,35 − ⎟ pouces
+L⎠
+⎝
 où L est la longueur du navire en pieds,
 E est la longueur effective des superstructures en pieds, telle qu’elle
 est définie par la règle 35.
@@ -4380,23 +4361,23 @@ L
 1. Lorsque D est supérieur à
 , le franc-bord est augmenté de la valeur
 15
-L
-
- D −  R millimètres,
-15 
-
+L⎞
+⎛
+⎜ D − ⎟ R millimètres,
+15 ⎠
+⎝
 Règle 31
 
 L
 pour les longueurs inférieures à 120 mètres et 250 pour les longueurs
 0,48
 égales ou supérieures à 120 mètres, ou bien de la valeur suivante:
-L
-
- D −  R pouces,
+L⎞
+⎛
+⎜ D − ⎟ R pouces,
 15
-
-
+⎝
+⎠
 où R =
 
 L
@@ -4686,13 +4667,11 @@ interpolation linéaire.
 3. Pour les navires du type «B»:
 a.
 
-Lorsque la longueur effective d’un château est inférieure à 0,2 L, les
-pourcentages sont obtenus par interpolation linéaire entre les lignes I et II.
+Lorsque la longueur effective d’un château est inférieure à 0,2 L, les pourcentages sont obtenus par interpolation linéaire entre les lignes I et II.
 
 b.
 
-Lorsque la longueur effective d’un gaillard est supérieure à 0,4 L, les
-pourcentages sont tirés de la ligne II.
+Lorsque la longueur effective d’un gaillard est supérieure à 0,4 L, les pourcentages sont tirés de la ligne II.
 
 c.
 
@@ -4856,8 +4835,7 @@ ajouter à l’excès de tonture,
 
 y
 
-= différence entre la hauteur réelle et la hauteur normale de la
-superstructure à l’extrémité de la ligne de tonture,
+= différence entre la hauteur réelle et la hauteur normale de la superstructure à l’extrémité de la ligne de tonture,
 
 L’ = longueur moyenne de la partie fermée de la dunette ou du gaillard,
 sans dépasser 0,5 L,
@@ -4889,8 +4867,7 @@ S
 S étant la longueur totale des superstructures fermées.
 Augmentation pour insuffisance de tonture
 
-14. Lorsque la tonture est moindre que la tonture normale, la correction pour
-insuffisance de tonture (voir par. 13 de la présente règle) s’ajoute au franc-bord.
+14. Lorsque la tonture est moindre que la tonture normale, la correction pour insuffisance de tonture (voir par. 13 de la présente règle) s’ajoute au franc-bord.
 Déduction pour excès de tonture
 
 15. Dans les navires dont la superstructure fermée couvre 0,1 L en avant du milieu
@@ -4907,14 +4884,14 @@ Hauteur minimale d’étrave
 l’assiette prévue et le livet en abord du pont découvert. Cette hauteur ne doit pas être
 inférieure aux valeurs données par les formules suivantes:
 pour les navires de moins de 250 mètres de longueur:
-L  1,36
-
+L ⎞ 1,36
+⎛
+56L⎜1 −
 millimètres;
-56L1 −
-
+⎟
 500
-
- C b + 0,68
+⎝
+⎠ C b + 0,68
 pour les navires d’une longueur égale ou supérieure à 250 mètres:
 1,36
 7000
@@ -4934,14 +4911,14 @@ Lignes de charge
 
 ou bien,
 pour les navires de moins de 820 pieds de longueur:
-L  1,36
-
+L ⎞ 1,36
+⎛
 pouces;
-0,672L1 −
-
+0,672L⎜1 −
+⎟
 1640
-
- C b + 0,68
+⎝
+⎠ C b + 0,68
 
 pour les navires de 820 pieds au minimum:
 1,36
@@ -4970,9 +4947,7 @@ pas nécessaire qu’elle soit conforme aux dispositions de la règle 3 10) mais
 elle doit être munie de dispositifs de fermeture donnant satisfaction à
 l’Administration.
 
-3. L’Administration peut accorder des dérogations lorsque des conditions
-exceptionnelles d’exploitation du navire ne lui permettent pas de se conformer aux
-dispositions des par. 1 et 2 de la présente règle.
+3. L’Administration peut accorder des dérogations lorsque des conditions exceptionnelles d’exploitation du navire ne lui permettent pas de se conformer aux dispositions des par. 1 et 2 de la présente règle.
 Règle 40
 
 Francs-bords minimaux
@@ -5018,12 +4993,12 @@ Franc-bord en eau douce
 
 7. Le franc-bord minimal en eau douce de densité égale à 1 s’obtient en déduisant
 du franc-bord minimal en eau salée la valeur suivante:
-∆
+Δ
 centimètres (pouces)
 40T
 où
 
-∆ = déplacement en eau salée, en tonnes, à la flottaison en charge d’été;
+Δ = déplacement en eau salée, en tonnes, à la flottaison en charge d’été;
 T = tonne par centimètre (ou par pouce) d’immersion en eau salée,
 à flottaison en charge d’été.
 
@@ -5285,10 +5260,8 @@ Zone périodique d’hiver de l’hémisphère sud
 La limite nord de la zone périodique d’hiver de l’hémisphère sud est ainsi définie:
 la loxodromie du cap Tres Puntas sur la côte est du continent américain au point de
 latitude 34° S. et de longitude 50° W., le parallèle 34° S. jusqu’au méridien 17° E.;
-la loxodromie jusqu’au point de latitude 35°10’ S. et de longitude 20° E.; la loxodromie jusqu’au point de latitude 34° S. et de longitude 28° E.; la loxodromie
-jusqu’au point de latitude 35° 30’ S. et de longitude 118° E.; la loxodromie de ce
-point jusqu’au cap Grim sur la côte nord-ouest de Tasmanie; les côtes nord et est de
-Tasmanie jusqu’à l’extrémité sud de l’île de Bruny; les loxodromies tracées successivement jusqu’à Black Rock Point dans l’île Stewart au point de latitude 47° S. et
+la loxodromie jusqu’au point de latitude 35°10’ S. et de longitude 20° E.; la loxodromie jusqu’au point de latitude 34° S. et de longitude 28° E.; la loxodromie jusqu’au point de latitude 35° 30’ S. et de longitude 118° E.; la loxodromie de ce point
+jusqu’au cap Grim sur la côte nord-ouest de Tasmanie; les côtes nord et est de Tasmanie jusqu’à l’extrémité sud de l’île de Bruny; les loxodromies tracées successivement jusqu’à Black Rock Point dans l’île Stewart au point de latitude 47° S. et
 de longitude 170° E. et, de là, au point de latitude 33° S. et de longitude 170° W.; le
 parallèle 33° S. jusqu’à la côte ouest du continent américain.
 Périodes saisonnières:
@@ -5332,8 +5305,7 @@ Les régions suivantes sont considérées comme appartenant à la zone tropicale
 
 a.
 
-Le canal de Suez, la mer Rouge et le golfe d’Aden, entre Port-Saïd et le
-méridien 45° E.;
+Le canal de Suez, la mer Rouge et le golfe d’Aden, entre Port-Saïd et le méridien 45° E.;
 Aden et Berbera sont considérés comme étant à la limite de la zone tropicale
 et de la zone périodique tropicale;
 
@@ -5572,9 +5544,9 @@ Numéro ou lettres
 distinctifs
 
 Franc-bord assigné à titre de:
- navire neuf
-6  navire existant
-
+⎧ navire neuf
+6 ⎨ navire existant
+⎩
 
 Port
 d’immatriculation
@@ -5590,9 +5562,9 @@ Type «B»
 Type «B» à franc-bord réduit
 Type «B» à franc-bord augmenté
 
-
-
-
+⎧
+⎨
+⎩
 
 Franc-bord mesuré à partir de la ligne
 de pont
@@ -5864,15 +5836,18 @@ Signature et/ou cachet de l’autorité qui a délivré le certificat
 
 Navigation
 
-Champ d’application le 11 mars 2005
+Champ d'application le 17 janvier 20089
 Etats parties
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-Signature sans réserve
-de ratification (Si)
+Signature sans
+réserve de ratification
+(Si)
+
+Entrée en vigueur
 
 Afrique du Sud
 Albanie
@@ -5903,175 +5878,140 @@ Canada
 Cap-Vert
 Chili
 Chine*
-Taiwana
-Hong Kongb
+Hong Konga
 Chypre
 Colombie
 Comores
 Congo (Brazzaville)
-Congo (Kinshasa)
-Corée (Nord)
-Corée (Sud)
 
-14 décembre
+14 décembre 1966
 30 mai
+2003 A
 4 octobre
+1976 A
 9 avril
+1969
 3 octobre
+1991 A
 9 février
-5 septembre
+1987 A
+5 septembre 1975 A
 3 juin
+1971
 29 juillet
+1968
 4 août
+1972 A
+1997 A
 1er juillet
 22 juillet
+1976 A
 21 octobre
+1985 A
 10 mai
-1er septembre
+1978 A
+1er septembre 1982 A
 7 janvier
+1994 A
 22 janvier
+1969
 2 avril
-1er novembre
+1991 A
+1er novembre 1985 A
 4 juin
-12 septembre
+1999 A
+12 septembre 1969
 6 mars
-30 décembre
-28 novembre
+1987 A
+30 décembre 1968
+28 novembre 1994 A
 14 mai
+1984 A
 14 janvier
+1970
 28 avril
+1977 A
 10 mars
+1975 A
 5 octobre
-24 juillet
+1973 A
 5 juin
+1997
 5 mai
+1969 A
 6 mai
-22 novembre
+1987 A
+22 novembre 2000 A
 6 juin
-20 mai
-18 octobre
-10 juillet
+1986 A
+
+21 juillet
+1968
+30 août
+2003
+4 janvier
+1977
+9 juillet
+1969
+3 janvier
+1992
+9 mai
+1987
+5 décembre 1975
+3 septembre 1971
+29 octobre
+1968
+4 novembre 1972
+1er octobre 1997
+22 octobre
+1976
+21 janvier
+1986
+10 août
+1978
+1er décembre 1982
+7 avril
+1994
+22 avril
+1969
+2 juillet
+1991
+1er février
+1986
+4 septembre 1999
+12 décembre 1969
+6 juin
+1987
+30 mars
+1969
+28 février
+1995
+14 août
+1984
+14 avril
+1970
+28 juillet
+1977
+10 juin
+1975
+5 janvier
+1974
+1er juillet
+1997
+5 août
+1969
+6 août
+1987
+22 février
+2001
+6 septembre 1986
+
+9
 
 72
 
-Entrée en vigueur
-
-1966
-2003 A
-1976 A
-1969
-1991 A
-1987 A
-1975 A
-1971
-1968
-1972 A
-1997 A
-1976 A
-1985 A
-1978 A
-1982 A
-1994 A
-1969
-1991 A
-1985 A
-1999 A
-1969
-1987 A
-1968
-1994 A
-1984 A
-1970
-1977 A
-1975 A
-1973 A
-1968
-1997
-1969 A
-1987
-2000 A
-1986 A
-1968 A
-1989 A
-1969
-
-21 juillet
-30 août
-4 janvier
-9 juillet
-3 janvier
-9 mai
-5 décembre
-3 septembre
-29 octobre
-4 novembre
-1er octobre
-22 octobre
-21 janvier
-10 août
-1er décembre
-7 avril
-22 avril
-2 juillet
-1er février
-4 septembre
-12 décembre
-6 juin
-30 mars
-28 février
-14 août
-14 avril
-28 juillet
-10 juin
-5 janvier
-24 octobre
-1er juillet
-5 août
-6 août
-22 février
-6 septembre
-20 août
-18 janvier
-10 octobre
-
-1968
-2003
-1977
-1969
-1992
-1987
-1975
-1971
-1968
-1972
-1997
-1976
-1986
-1978
-1982
-1994
-1969
-1991
-1986
-1999
-1969
-1987
-1969
-1995
-1984
-1970
-1977
-1975
-1974
-1968
-1997
-1969
-1987
-2001
-1986
-1968
-1990
-1969
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 0.747.305.411
 
@@ -6083,84 +6023,121 @@ Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-Signature sans réserve
-de ratification (Si)
+Signature sans
+réserve de ratification
+(Si)
+
+Congo (Kinshasa)b
+20 mai
+1968 A
+Corée (Nord)
+18 octobre
+1989 A
+Corée (Sud)
+10 juillet
+1969
+Côte d'Ivoire
+19 juillet
+1971
+Croatie
+27 juillet
+1992 S
+Cuba
+6 février
+1969 A
+Danemark
+28 juin
+1967
+1984 A
+Djibouti
+1er mars
+Dominique
+21 juin
+2000 A
+6 décembre 1968
+Egypte*
+Emirats arabes unis
+15 décembre 1983 A
+Equateur
+12 janvier
+1976 A
+Erythrée
+22 avril
+1996 A
+1968
+Espagne
+1er juillet
+Estonie
+16 décembre 1991 A
+Etats-Unis
+17 novembre 1966
+Guam
+9 septembre 1975 A
+Iles Midway, Wake, Johnston
+18 mars
+1976 A
+Iles Vierges américaines
+9 septembre 1975 A
+Porto Rico
+9 septembre 1975 A
+Samoa américaines
+9 septembre 1975 A
+Territoires sous tutelle des Iles du
+Pacifique
+9 septembre 1975 A
+Zone du canal du Panama
+9 septembre 1975 A
+Ethiopie
+18 juillet
+1985 A
+Fidji
+29 novembre 1972 A
+Finlande
+15 mai
+1968 A
+France
+30 novembre 1966
+Gabon
+21 janvier
+1982 A
+Gambie
+1er novembre 1991 A
+Géorgie
+19 avril
+1994 A
+Ghana
+25 septembre 1968
+Grèce
+12 juin
+1968
+Grenade
+28 juin
+2004 A
+Guatemala
+5 septembre 1994 A
+Guinée
+19 janvier
+1981 A
+Guinée équatoriale
+24 avril
+1996 A
+Guyana
+10 décembre 1997 A
+Haïti
+6 avril
+1989 A
+Honduras
+16 novembre 1977 A
+Hongrie
+25 septembre 1973 A
+Iles Cook
+21 décembre 2001 A
 
 Entrée en vigueur
 
-Côte d’Ivoire
-Croatie
-Cuba
-Danemark
-Djibouti
-Dominique
-Egypte*
-Emirats arabes unis
-Equateur
-Erythrée
-Espagne
-Estonie
-Etats-Unis
-Guam
-Iles Midway, Wake,
-Johnston
-Iles Vierges américaines
-Porto Rico
-Samoa américaines
-Territoires sous tutelle des
-Iles du Pacifique
-Zone du canal du Panama
-Ethiopie
-Fidji
-Finlande
-France
-Gabon
-Gambie
-Géorgie
-Ghana
-Grèce
-Grenade
-Guatemala
-Guinée
-Guinée équatoriale
-Guyana
-Haïti
-Honduras
-Hongrie
-Iles Cook
-Iles Marshall
-Iles Salomon
-
-19 juillet
-27 juillet
-6 février
-28 juin
-1er mars
-21 juin
-6 décembre
-15 décembre
-12 janvier
-22 avril
-1er juillet
-16 décembre
-17 novembre
-9 septembre
-
-1971
-1992 S
-1969 A
-1967
-1984 A
-2000 A
-1968
-1983
-1976 A
-1996 A
-1968
-1991 A
-1966
-1975 A
-
+20 août
+18 janvier
+10 octobre
 19 octobre
 8 octobre
 6 mai
@@ -6175,7 +6152,14 @@ Iles Salomon
 16 mars
 21 juillet
 9 septembre
+18 mars
+9 septembre
+9 septembre
+9 septembre
 
+1968
+1990
+1969
 1971
 1991
 1969
@@ -6190,22 +6174,6 @@ Iles Salomon
 1992
 1968
 1975
-
-18 mars
-9 septembre
-9 septembre
-9 septembre
-
-1976 A
-1975 A
-1975 A
-1975 A
-
-18 mars
-9 septembre
-9 septembre
-9 septembre
-
 1976
 1975
 1975
@@ -6213,70 +6181,24 @@ Iles Salomon
 
 9 septembre
 9 septembre
-18 juillet
-29 novembre
-15 mai
-30 novembre
-21 janvier
-1er novembre
-19 avril
-25 septembre
-12 juin
-28 juin
-5 septembre
-19 janvier
-24 avril
-10 décembre
-6 avril
-16 novembre
-25 septembre
-21 décembre
-26 avril
-30 juin
-
-1975 A
-9 septembre
-1975 A
-9 septembre
-1985 A
 18 octobre
-1972 A
 1er mars
-1968 A
 15 août
-1966
 21 juillet
-1982 A
 21 avril
-1991 A
 1er février
-1994 A
 19 juillet
-1968
 25 décembre
-1968
 12 septembre
-2004 A
 28 septembre
-1994 A
 5 décembre
-1981 A
 19 avril
-1996 A
 24 juillet
-1997 A
 10 mars
-1989 A
 6 juillet
-1977 A
 16 février
-1973 A
 25 décembre
-2001 A
 21 mars
-1988 A
-26 juillet
-2004 A 30 septembre
 
 1975
 1975
@@ -6298,8 +6220,6 @@ Iles Salomon
 1978
 1973
 2002
-1988
-2004
 73
 
 0.747.305.411
@@ -6312,9 +6232,13 @@ Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-Signature sans réserve
-de ratification (Si)
+Signature sans
+réserve de ratification
+(Si)
 
+Entrée en vigueur
+
+Iles Marshall
 Inde
 Indonésie
 Iran
@@ -6343,6 +6267,7 @@ Maroc
 Maurice
 Mauritanie
 Mexique
+Moldova
 Monaco
 Mongolie
 Mozambique
@@ -6354,9 +6279,9 @@ Norvège
 Nouvelle-Zélande
 Oman
 Pakistan
-Panama
-Papouasie-Nouvelle-Guinée
+Panamac
 
+26 avril
 19 avril
 17 janvier
 5 octobre
@@ -6385,6 +6310,7 @@ Papouasie-Nouvelle-Guinée
 11 octobre
 4 décembre
 25 mars
+11 octobre
 25 mars
 3 février
 30 octobre
@@ -6397,54 +6323,8 @@ Papouasie-Nouvelle-Guinée
 20 août
 5 décembre
 13 mai
-18 mai
 
-74
-
-Entrée en vigueur
-
-1968
-1977 A
-1973 A
-1968
-1970
-1967
-1968
-1982 A
-1968
-2000 A
-1994 A
-1975 A
-1968
-1992 A
-1970 A
-1967
-1974 A
-1991 A
-1991 A
-1967
-1971 A
-2002 A
-1968 A
-1974 A
-1968 A
-1988 A
-1967 A
-1970 A
-1970 A
-2003 A
-1991 A
-1987 A
-2002 A
-1994 A
-1968 A
-1968
-1970
-1975 A
-1968
-1966 Si
-1976 A
-
+26 juillet
 21 juillet
 17 avril
 5 janvier
@@ -6473,6 +6353,7 @@ Entrée en vigueur
 11 janvier
 21 juillet
 25 juin
+11 janvier
 25 juin
 3 juin
 30 janvier
@@ -6485,8 +6366,53 @@ Entrée en vigueur
 20 novembre
 5 mars
 21 juillet
-18 août
 
+74
+
+1988 A
+1968
+1977 A
+1973 A
+1968
+1970
+1967
+1968
+1982 A
+1968
+2000 A
+1994 A
+1975 A
+1968
+1992 A
+1970 A
+1967
+1974 A
+1991 A
+1991 A
+1967
+1971 A
+2002 A
+1968 A
+1974 A
+1968 A
+1988 A
+1967 A
+1970 A
+2005 A
+1970 A
+2003 A
+1991 A
+1987 A
+2002 A
+1994 A
+1968 A
+1968
+1970
+1975 A
+1968
+1966 Si
+
+1988
 1968
 1977
 1974
@@ -6515,6 +6441,7 @@ Entrée en vigueur
 1989
 1968
 1970
+2006
 1970
 2003
 1992
@@ -6527,7 +6454,6 @@ Entrée en vigueur
 1975
 1969
 1968
-1976
 
 0.747.305.411
 
@@ -6539,11 +6465,13 @@ Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-Signature sans réserve
-de ratification (Si)
+Signature sans
+réserve de ratification
+(Si)
 
 Entrée en vigueur
 
+Papouasie-Nouvelle-Guinée
 Pays-Bas
 Antilles néerlandaises
 Aruba
@@ -6566,14 +6494,14 @@ Iles Vierges britanniques
 Jersey
 Sainte-Hélène
 Russie
-Saint-Kitts-et-Nevis
-Saint-Vincent-et-les
-Grenadines
 Sainte-Lucie
+Saint-Kitts-et-Nevis
+Saint-Vincent-et-les Grenadines
+Salomon, Iles
 Samoa
 Sao Tomé-et-Principe
 Sénégal
-Serbie-et-Monténégroc
+Serbiec
 Seychelles
 Sierra Leone
 Singapour
@@ -6585,65 +6513,115 @@ Sri Lanka
 Suède
 Suisse
 Suriname
-Syrie
 
+18 mai
+1976 A
 21 juillet
+1967
 21 juillet
-24 décembre
+1967
+24 décembre 1985
 18 janvier
+1967
 4 mars
-28 mai
-22 décembre
-31 janvier
-28 juin
-19 octobre
-3 juin
-11 juillet
-27 mai
-1er novembre
-11 octobre
-9 mai
-19 mai
-7 juillet
-10 juin
-19 mai
-10 juin
-4 juillet
-11 juin
-
-1967
-21 juillet
-1967
-21 juillet
-1985
-1er janvier
-1967
-21 juillet
 1969
+28 mai
+1969
+22 décembre 1969 A
+31 janvier
+1980 A
+28 juin
+1973 A
+19 octobre
+1993 S
+3 juin
+1971 A
+11 juillet
+1967
+27 mai
+1975 A
+1er novembre 1988 A
+11 octobre
+1984 A
+9 mai
+1988 A
+19 mai
+2004
+7 juillet
+2004
+10 juin
+2004
+19 mai
+2004
+10 juin
+2004
+4 juillet
+1966 Si
+20 mai
+2004 A
+11 juin
+2004 A
+29 avril
+1986 A
+30 juin
+2004 A
+23 octobre
+1979 A
+29 octobre
+1998 A
+18 août
+1977 A
+25 octobre
+1968
+1er octobre 1976 A
+13 août
+1993 A
+21 septembre 1971 A
+30 janvier
+1995 S
+12 novembre 1992 S
+30 mars
+1967 A
+26 septembre 1991 A
+10 mai
+1974 A
+28 juillet
+1967 A
+23 avril
+1968
+29 novembre 1975 S
+
+18 août
+1976
+21 juillet
+1968
+21 juillet
+1968
+1986
+1er janvier
+21 juillet
+1968
 4 juin
 1969
 28 août
-1969 A
+1969
 22 mars
-1980 A
+1970
 1er mai
-1973 A
-28 septembre
-1993 S
+1980
+28 septembre 1973
+1993
 1er janvier
-1971 A
-3 septembre
-1967
+3 septembre 1971
 21 juillet
-1975 A
+1968
+1975
 1er avril
-1988 A
-1er décembre
-1984 A
+1er décembre 1988
 19 octobre
-1988 A
+1984
 23 juin
-2004
+1988
 19 mai
 2004
 7 juillet
@@ -6653,107 +6631,40 @@ Syrie
 19 mai
 2004
 10 juin
-1966 Si
+2004
 21 juillet
-2004 A 11 septembre
-
 1968
-1968
-1986
-1968
-1969
-1969
-1970
-1980
-1973
-1993
-1971
-1968
-1975
-1988
-1984
-1988
+20 août
 2004
-2004
-2004
-2004
-2004
-1968
-2004
-
-29 avril
-20 mai
-23 octobre
-29 octobre
-18 août
-25 octobre
-1er octobre
-13 août
-21 septembre
-30 janvier
-12 novembre
-30 mars
-26 septembre
-10 mai
-28 juillet
-23 avril
-29 novembre
-6 février
-
-1986 A
+11 septembre 2004
 29 juillet
-2004 A 20 août
-1979 A
+1986
+30 septembre 2004
 23 janvier
-1998 A
+1980
 29 janvier
-1977 A
-18 novembre
-1968
+1999
+18 novembre 1977
 25 janvier
-1976 A
+1969
 1er janvier
-1993 A
-13 novembre
-1971 A
-21 décembre
-1995 S
+1977
+13 novembre 1993
+21 décembre 1971
+1993
 1er janvier
-1992 S
 25 juin
-1967 A
+1991
 21 juillet
-1991 A
-26 décembre
-1974 A
+1968
+26 décembre 1991
 10 août
-1967 A
+1974
 21 juillet
 1968
 23 juillet
-1975 S
-25 novembre
-1975 A
-6 mai
-
-1986
-2004
-1980
-1999
-1977
-1969
-1977
-1993
-1971
-1993
-1991
 1968
-1991
-1974
-1968
-1968
-1975
-1975
+25 novembre 1975
 75
 
 0.747.305.411
@@ -6766,9 +6677,12 @@ Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-Signature sans réserve
-de ratification (Si)
+Signature sans
+réserve de ratification
+(Si)
 
+Syrie
+Taïwan (Taipei chinois)d
 Tanzanie
 Thaïlande
 Togo
@@ -6781,10 +6695,12 @@ Ukraine
 Uruguay
 Vanuatu
 Venezuela
-Vietnamd
-Yémene
+Vietname
+Yémenf
 Zambie
 
+6 février
+24 juillet
 28 février
 30 décembre
 19 juillet
@@ -6806,15 +6722,18 @@ Zambie
 a
 
 b
-
 c
 d
+
 e
+f
 
 76
 
 Entrée en vigueur
 
+1975 A
+1968
 1989 A
 1992 A
 1989 A
@@ -6831,6 +6750,8 @@ Entrée en vigueur
 1979 A
 1970 A
 
+6 mai
+24 octobre
 28 mai
 30 mars
 19 octobre
@@ -6847,6 +6768,8 @@ Entrée en vigueur
 6 juin
 2 décembre
 
+1975
+1968
 1989
 1993
 1989
@@ -6869,19 +6792,20 @@ Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglai
 http://www.imo.org/Conventions/mainframe.asp?topic_id=248 ou obtenus à la Direction
 du droit international public (DDIP), Section des traités internationaux,
 3003 Berne.
+Du 16 août 1972 au 30 juin 1997, la convention était applicable à Hong Kong sur la base
+d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
+Hong Kong est devenue une Région administrative spéciale (RAS) de la République
+populaire de Chine. En vertu de la déclaration chinoise du 5 juin 1997, la convention est
+également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
+Anciennement Zaïre
+25.10.1968: Ratification par la République fédérative socialiste de Yougoslavie.
+4.2.2003: La République fédérative de Yougoslavie devient la Serbie-et-Monténégro.
 Du 24 oct. 1968 au 5 janv. 1974 (date d’adhésion de la République populaire de Chine),
 la convention était applicable à la seule province de Taiwan (ainsi qu’aux îles de Penghu,
 Kinmen et Matsu) en vertu de l’adhésion des autorités taiwanaises à la convention.
 A partir du 5 janv. 1974, la convention s’applique à la province de Taiwan ainsi qu’aux
 îles susmentionnées du fait que celles-ci sont considérées comme des parties intégrantes
 de la Chine et que la Chine est devenue partie à la conv..
-Du 16 août 1972 au 30 juin 1997, la convention était applicable à Hong Kong sur la base
-d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
-Hong Kong est devenue une Région administrative spéciale (RAS) de la République
-populaire de Chine. En vertu de la déclaration chinoise du 5 juin 1997, la convention est
-également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
-25.10.1968: Ratification par la République fédérative socialiste de Yougoslavie.
-4.2.2003: La République fédérative de Yougoslavie devient la Serbie-et-Monténégro.
 24.06.1968: Adhésion de la République du Vietnam. 2.7.1976: Réunification de la
 République socialiste du Vietnam avec la République du Vietnam.
 22.5.1990: Unification de la République Arabe du Yémen et la République démocratique
