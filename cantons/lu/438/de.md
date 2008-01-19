@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "438"
 title: "Reglement über die Aufnahme, die Promotion und die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/53637/de"
+version: "2008-01-20"
+source: "https://www.lexfind.ch/tolv/53638/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10092"
 format: "pdf"
 ---
@@ -119,7 +119,7 @@ Klassenbestände
 
 1 Die Klassenbestände betragen mindestens 14 und höchstens 24 Lernende.
 
-2 Das Bildungs- und Kulturdepartement kann Ausnahmen bewilligen.
+2 Die Dienststelle Berufs- und Weiterbildung 8a kann Ausnahmen bewilligen.
 
 §8
 
@@ -264,7 +264,7 @@ Wohnort im Kanton Luzern oder in einem Vereinbarungskanton,
 
 b. Rangierung in der Aufnahmeprüfung.
 
-2 Bei beschränkter Platzzahl an einer Schule kann das Bildungs- und Kulturdepartement Lernende einer
+2 Bei beschränkter Platzzahl an einer Schule kann die Dienststelle Berufs- und Weiterbildung Lernende einer
 
 anderen Schule im Kanton Luzern mit entsprechendem Fachmittelschulangebot zuteilen.
 § 16b 12
@@ -491,7 +491,7 @@ schriftlich, in den übrigen Fächern schriftlich oder mündlich oder praktisch 
 
 Fachmittelschulausweis
 
-1 Der Fachmittelschulausweis wird vom Bildungs- und Kulturdepartement ausgestellt und von der
+1 Der Fachmittelschulausweis wird von der Dienststelle Berufs- und Weiterbildung ausgestellt und von der
 
 Schulleitung mitunterzeichnet.
 
@@ -558,7 +558,7 @@ Eine weitere Wiederholung ist ausgeschlossen.
 
 Fachmaturitätszeugnis
 
-1 Das Fachmaturitätszeugnis wird vom Bildungs- und Kulturdepartement ausgestellt und von der
+1 Das Fachmaturitätszeugnis wird von der Dienststelle Berufs- und Weiterbildung ausgestellt und von der
 
 Schulleitung mitunterzeichnet.
 
@@ -638,6 +638,9 @@ Der Staatsschreiber: Viktor Baumeler
 6 Aufgehoben durch Änderung vom 13. Juni 2006, in Kraft seit dem 1. August 2006 (G 2006 141).
 7 Fassung gemäss Änderung vom 7. Juni 2005, in Kraft seit dem 1. August 2005 (G 2005 129).
 8 Fassung gemäss Änderung vom 7. Juni 2005, in Kraft seit dem 1. August 2005 (G 2005 129).
+8a Gemäss Beschluss über die Änderung von Reglementen im Zusammenhang mit der Strukturreform BKD vom 15. Januar 2008, in Kraft
+seit dem 20. Januar 2008 (G 2008 18), wurde in den §§ 7, 16a, 29 und 32 die Bezeichnung «Bildungs- und Kulturdepartement» durch
+«Dienststelle Berufs- und Weiterbildung» ersetzt.
 9 Fassung gemäss Änderung vom 7. Juni 2005, in Kraft seit dem 1. August 2005 (G 2005 129).
 10 Gemäss Änderung vom 7. Juni 2005, in Kraft seit dem 1. August 2005 (G 2005 129), wurde ein neuer Absatz 3 eingefügt. Der bisherige
 Absatz 3 wurde zu Absatz 4.
