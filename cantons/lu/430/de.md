@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "430"
 title: "Gesetz über die Berufsbildung und die Weiterbildung"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/53724/de"
+version: "2008-01-20"
+source: "https://www.lexfind.ch/tolv/53729/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10104"
 format: "pdf"
 ---
@@ -36,7 +36,34 @@ gefördert werden.
 
 Einbettung der Berufsbildung und der Weiterbildung
 
-Die Berufsbildung und die Weiterbildung sind wie folgt in das Bildungswesen eingebettet:
+Die Berufsbildung und die Weiterbildung sind wie folgt in das Bildungswesen eingebettet: 2a
+
+Kindergartenstufe
+
+Primarstufe
+
+Sekundarstufe I
+
+Sekundarstufe II
+
+Berufsbildung
+
+Tertiärstufe
+
+Quartärstufe
+
+höhere Berufsbildung
+
+Fachhochschulbildung
+Weiterbildung
+Volksschulbildung
+Lehrerinnen- und
+Lehrerbildung
+Gymnasialbildung
+
+universitäre
+Hochschulbildung
+Weiterbildung
 
 II. Bildungsziele
 §3
@@ -81,14 +108,13 @@ Die höhere Berufsbildung vermittelt, vertieft und erweitert Kenntnisse und Fäh
 Übernahme von anspruchsvollen Führungs- oder Fachfunktionen.
 §6
 
-Ziele der berufsorientierten und der allgemeinen Weiterbildung
+Ziele der Weiterbildung 2b
 
 Die berufsorientierte und die allgemeine Weiterbildung vermitteln, erneuern, vertiefen und erweitern
 Kenntnisse und Fähigkeiten, die im Sinn des lebenslangen Lernens zur Bewältigung der sich rasch
 wandelnden Anforderungen von Gesellschaft und Wirtschaft und zu deren Mitgestaltung notwendig sind.
 
-III. Gliederung der Berufsbildung
-und der Weiterbildung
+III. Gliederung der Berufsbildung und der Weiterbildung
 §7
 
 Übersicht über die Berufsbildung und die Weiterbildung
@@ -152,7 +178,7 @@ Schulische Dienste
 Verfügung:
 a.
 
-schulpsychologische Dienste,
+Schulberatung, 3a
 
 b. Berufs- und Studienberatung.
 
@@ -268,8 +294,7 @@ Nachholbildung
 Für Erwachsene ohne Berufsbildungsabschluss werden Angebote bereitgestellt, die es ihnen ermöglichen,
 qualifizierende Abschlüsse nachzuholen.
 
-V. Lehrpersonen und Fachpersonen
-der schulischen Dienste
+V. Lehrpersonen und Fachpersonen der schulischen Dienste
 § 19
 
 Begriffe und beruflicher Auftrag
@@ -361,8 +386,8 @@ Zusammenarbeit
 1 Die Lehrpersonen arbeiten mit den Lernenden, den anderen Lehrpersonen, der Schulleitung und den
 
 Organen der Trägerschaft, in der beruflichen Grundbildung überdies mit den Berufsbildnerinnen und
-Berufsbildnern in den Lehrbetrieben, den Organisationen der Arbeitswelt, den Erziehungsberechtigten, dem
-Amt für Berufsbildung und den schulischen Diensten zusammen.
+Berufsbildnern in den Lehrbetrieben, den Organisationen der Arbeitswelt, den Erziehungsberechtigten, der
+zuständigen Dienststelle 3b und den schulischen Diensten zusammen.
 
 2 Die Fachpersonen der schulischen Dienste haben sinngemäss dieselben Rechte und Pflichten der
 
@@ -405,7 +430,7 @@ Bildungstätigkeit genügen können.
 Zusammenarbeit
 
 Die Berufsbildnerinnen und Berufsbildner arbeiten mit den Lehrpersonen, der Schulleitung, den
-Organisationen der Arbeitswelt, den Erziehungsberechtigten, dem Amt für Berufsbildung und den
+Organisationen der Arbeitswelt, den Erziehungsberechtigten, der zuständigen Dienststelle und den
 schulischen Diensten zusammen.
 
 VII. Organisation
@@ -471,10 +496,10 @@ ausreichende Angebote.
 
 Trägerschaften
 
-1 Das Angebot des Kantons in der Berufsbildung umfasst Brückenangebote, Berufs-fachschulen,
+1 Das Angebot des Kantons in der Berufsbildung umfasst Brückenangebote, Berufsfachschulen,
 
-Berufsmittelschulen, Fachmittelschulen, höhere Fachschulen, einen schulpsychologischen Dienst sowie eine
-Berufs-, Studien- und Laufbahnberatung.
+Berufsmittelschulen, Fachmittelschulen, höhere Fachschulen sowie die Schulberatung und die Berufs-,
+Studien- und Laufbahnberatung. 3c
 
 2 Der Kanton erbringt das Angebot der beruflichen Grundbildung in der Regel in eigener Trägerschaft; er
 
@@ -508,7 +533,7 @@ Mittel sowie die Verantwortlichkeiten, die Mitwirkungs- und die Kontrollrechte d
 
 Berufsbildung fest. Diese sind vom Regierungsrat zu genehmigen.
 
-3 Das Amt für Berufsbildung legt im Rahmen der Rechtsordnung die Leistungsaufträge der nichtkantonalen
+3 Die zuständige Dienststelle legt im Rahmen der Rechtsordnung die Leistungsaufträge der nichtkantonalen
 
 Bildungsinstitutionen sowie weiterer mit Vollzugsaufgaben betrauter Institutionen in Vereinbarungen fest,
 welche vom Bildungs- und Kulturdepartement zu genehmigen sind.
@@ -525,7 +550,7 @@ Verordnung.
 
 die Schulorte nach Anhörung der Betroffenen fest.
 
-3 Das Amt für Berufsbildung kann in begründeten Fällen den Schulbesuch ausserhalb des ordentlichen
+3 Die zuständige Dienststelle kann in begründeten Fällen den Schulbesuch ausserhalb des ordentlichen
 
 Schulkreises bewilligen.
 § 35
@@ -536,9 +561,7 @@ Qualifikationsverfahren
 
 Bundes.
 
-2 Das Bildungs- und Kulturdepartement ist für die Durchführung der Qualifikations-verfahren
-
-verantwortlich.
+2 Das Bildungs- und Kulturdepartement ist für die Durchführung der Qualifikationsverfahren verantwortlich.
 
 3 Der Regierungsrat setzt eine kantonale Prüfungskommission ein, welche die Qualifikationsverfahren
 
@@ -556,16 +579,12 @@ VIII. Organe
 Regierungsrat
 
 Der Regierungsrat
-
 a. erlässt die zum Vollzug dieses Gesetzes und des Bundesgesetzes über die Berufsbildung erforderlichen
 Regelungen,
 b. strukturiert das Schulsystem gestützt auf die bundesrechtlichen Vorgaben und die Ergebnisse der
 schweizerischen und der regionalen Schulkoordination,
-c.
 
-legt die Rahmenbedingungen für das Bildungscontrolling fest,
-
-d. regelt die aufsichtsrechtlichen Massnahmen.
+Unterabsätze c und d 3d
 § 37
 
 Bildungs- und Kulturdepartement
@@ -574,47 +593,44 @@ Das Bildungs- und Kulturdepartement
 a. ist verantwortlich dafür, dass die Brückenangebote, die Berufsfachschulen, die Berufsmittelschulen, die
 Fachmittelschulen und die kantonalen höheren Fachschulen ihre Ziele erreichen,
 b. ist verantwortlich für die Weiterentwicklung der Berufsbildung,
-c. sorgt für die ausreichende Information der Bevölkerung über das Berufs- und Weiterbildungsangebot im
-Kanton,
-d. trifft geeignete Massnahmen für die Qualitätssicherung und -entwicklung,
-e.
-
-trifft geeignete Massnahmen für die Nachholbildung von Erwachsenen,
-
+Unterabsatz c 3e
+d. legt die Rahmenbedingungen für das Bildungscontrolling fest und ordnet aufsichtsrechtliche
+Massnahmen an, 3e
+Unterabsatz e 3e
 f.
 
 beantragt dem Regierungsrat geeignete Massnahmen bei Ungleichgewichten auf dem Lehrstellenmarkt,
 
-g.
-
-fördert die allgemeine und die berufsorientierte Weiterbildung durch geeignete Massnahmen,
-
+Unterabsatz g 3e
 h. berät den Regierungsrat in allen Fragen der beruflichen Aus- und Weiterbildung.
-§ 38
+§ 38 3f
 
-Amt für Berufsbildung
+Zuständige Dienststelle
 
-Das Amt für Berufsbildung
+Die vom Regierungsrat in der Verordnung als zuständig bezeichnete Dienststelle
 a. ist zuständig für alle Vollzugsaufgaben im Bereich der Berufsbildung und der Weiterbildung, welche
-durch Gesetz oder Verordnung des Bundes und des Kantons nicht andern Organen übertragen sind,
-b. beaufsichtigt die Lehrverhältnisse und die Bildungsinstitutionen der beruflichen Grundbildung und der
+durch Gesetz oder Verordnung des Bundes oder des Kantons nicht andern Organen übertragen sind,
+b. sorgt für die Erbringung des kantonalen Angebots in der Berufsbildung,
+c.
+
+trifft geeignete Massnahmen für die Qualitätssicherung und -entwicklung,
+
+d. beaufsichtigt die Lehrverhältnisse und die Bildungsinstitutionen der beruflichen Grundbildung und der
 höheren Berufsbildung,
-c. betreibt ein aktives Lehrstellenmarketing und fördert Lehrbetriebsverbunde sowie andere
+e. betreibt ein aktives Lehrstellenmarketing und fördert Lehrbetriebsverbunde sowie andere
 überbetriebliche Zusammenarbeitsformen,
-d. berät die Lernenden, die Lehrbetriebe, die Bildungsinstitutionen und das Bildungs- und
+f. berät die Lernenden, die Lehrbetriebe, die Bildungsinstitutionen und das Bildungs- und
 Kulturdepartement in allen Fragen der Berufs- und der Weiterbildung,
-e. arbeitet mit den Bildungsinstitutionen, den Organisationen der Arbeitswelt und den Lehrbetrieben
+g. arbeitet mit den Bildungsinstitutionen, den Organisationen der Arbeitswelt und den Lehrbetrieben
 zusammen,
-f. koordiniert die Weiterbildung in enger Zusammenarbeit mit den Anbietern und der Berufs- und
-Studienberatung.
-§ 39
+h. fördert und koordiniert die Weiterbildung in enger Zusammenarbeit mit den Anbieterinnen,
+i.
 
-Berufs-, Studien- und Laufbahnberatung
+trifft geeignete Massnahmen für die Nachholbildung von Erwachsenen,
 
-Die kantonale Berufs-, Studien- und Laufbahnberatung ist zuständig für die allgemeine Information über die
-Bildungsangebote sowie für die individuelle Beratung bei der Vorbereitung, Wahl und Gestaltung der
-
-beruflichen Laufbahn und bei der Anrechnung von individuellen Qualifikationsnachweisen.
+j. sorgt für die ausreichende Information und Beratung der Bevölkerung über das Berufs- und
+Weiterbildungsangebot im Kanton.
+§ 39 3g
 § 40
 
 Schulleitung
@@ -643,18 +659,13 @@ f.
 
 ist verantwortlich für die Beurteilung der Lehrpersonen,
 
-g.
-
-berät die Behörden in sämtlichen Belangen der Schule,
-
+Unterabsatz g 3h
 h. vertritt die Bildungsinstitution nach aussen,
 i.
 
 bildet sich weiter,
 
-j.
-
-erstattet dem Bildungs- und Kulturdepartement periodisch Bericht.
+Unterabsatz j 3h
 
 3 Die Schulleitung bezieht bei ihrer Aufgabenerfüllung die an der Bildungsinstitution beteiligten Personen,
 
@@ -789,6 +800,7 @@ Für Erwachsene können Gebühren verlangt werden.
 Beiträge
 
 Der Regierungsrat regelt die Beiträge der Lehrbetriebe und die Beiträge für Lernende aus anderen Kantonen.
+
 Er schliesst mit anderen Kantonen Vereinbarungen über Schulgeldbeiträge ab.
 
 XI. Disziplinar- und Rechtsmittelbestimmungen
@@ -882,7 +894,21 @@ Der Staatsschreiber: Viktor Baumeler
 * K 2005 2243 und G 2006 97
 1 GR 2005 934
 2 SR 412.10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+2a Fassung der Grafik gemäss Änderung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3).
+2b Fassung gemäss Änderung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3).
 3 vgl. www.edk.ch, Sammlung der Rechtsgrundlagen, 4.3.1.2
+3a Fassung gemäss Änderung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3).
+3b Gemäss Änderung vom 27. November 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die
+Gliederung der Departemente in Dienststellen und gestützt auf § 19 Absatz 2 des Publikationsgesetzes vom 20. März 1984 wurde in den §§
+24, 28, 33 und 34 die Bezeichnung «Amt für Berufsbildung» durch «zuständige Dienststelle» ersetzt. Die Änderung trat am 20. Januar 2008
+in Kraft (G 2007 383).
+3c Fassung gemäss Änderung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3).
+3d Aufgehoben durch Änderung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3).
+3e Gemäss Änderung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3), wurde Unterabsatz d neu gefasst und die
+Unterabsätze c, e und g wurden aufgehoben.
+3f Fassung gemäss Änderung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3).
+3g Aufgehoben durch Änderung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3).
+3h Aufgehoben durch Änderung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3).
 4 SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 5 Die Erlassänderungen, die der Grosse Rat am 12. September 2005 zusammen mit dem Gesetz über die Berufsbildung und die
 Weiterbildung beschlossen hat, bilden gemäss § 52 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am
@@ -895,3 +921,42 @@ Anhangs mit den Erlassänderungen verzichtet.
 2006 1373).
 10 In der Volksabstimmung vom 21. Mai 2006 wurde das Gesetz über die Berufsbildung und die Weiterbildung angenommen (K 2006
 1265).
+
+Tabelle der Änderungen des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 2005 (G 2006 97)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+
+Änderung
+
+6. 11. 07
+
+K 2007 3057
+
+G 2008 3
+
+§ 39
+§§ 2, 6, 11, 32, 36–38, 40
+
+aufgehoben
+geändert
+
+1
