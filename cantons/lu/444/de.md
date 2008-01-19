@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "444"
 title: "Reglement über die Berufsmaturität im Kanton Luzern"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/53592/de"
+version: "2008-01-20"
+source: "https://www.lexfind.ch/tolv/53594/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10089"
 format: "pdf"
 ---
@@ -147,12 +147,17 @@ Leistungsbeurteilung
 
 Leistungsbeurteilungen sind in den folgenden ganzen und in den dazwischenliegenden halben Noten
 auszudrücken:
-6 = sehr gut 3 = ungenügend
+6 = sehr gut
+
+3 = ungenügend
+
 5 = gut
 
 2 = schwach
 
-4 = genügend 1 = sehr schwach
+4 = genügend
+
+1 = sehr schwach
 
 II. Lehrbegleitende Ausbildung zur Berufsmaturität
 §9
@@ -431,9 +436,9 @@ Berufsmaturitätszeugnis
 
 Berufsabschluss verfügt und die Berufsmaturitätsprüfung bestanden hat, erhält das Berufsmaturitätszeugnis.
 
-2 Das Berufsmaturitätszeugnis bestätigt das Bestehen der Berufsmaturitätsprüfung. Es wird vom Bildungs-
+2 Das Berufsmaturitätszeugnis bestätigt das Bestehen der Berufsmaturitätsprüfung. Es wird von der
 
-und Kulturdepartement ausgestellt und von der Schulleitung mitunterzeichnet.
+Dienststelle Berufs- und Weiterbildung 2a ausgestellt und von der Schulleitung mitunterzeichnet.
 
 3 Der Notenausweis enthält die Fachnoten der Berufsmaturitätsfächer und die Gesamtnote der
 
@@ -554,6 +559,9 @@ Der Staatsschreiber: Viktor Baumeler
 * G 2006 143
 1 SRL Nr. 430
 2 SR 412.103.1
+2a Gemäss Beschluss über die Änderung von Reglementen im Zusammenhang mit der Strukturreform BKD vom 15. Januar 2008, in Kraft
+seit dem 20. Januar 2008 (G 2008 18), wurde die Bezeichnung «Bildungs- und Kulturdepartement» durch «Dienststelle Berufs- und
+Weiterbildung» ersetzt.
 3 SRL Nr. 544. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 4 SRL Nr. 430
 5 G 1997 67 (SRL Nr. 444)
