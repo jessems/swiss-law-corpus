@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "501"
 title: "Gesetz über die Gymnasialbildung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/53405/de"
+version: "2008-01-20"
+source: "https://www.lexfind.ch/tolv/53407/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10045"
 format: "pdf"
 ---
@@ -25,11 +25,38 @@ Geltungsbereich
 
 Das Gesetz regelt die Bildung an den Gymnasien auf der Sekundarstufe I und II sowie die Förderangebote
 und die schulischen Dienste in diesem Bereich.
-§2
+§22
 
-Einbettung der Gymnasialbildung
+Schema
 
 Die Gymnasialbildung ist wie folgt in das Bildungswesen eingebettet:
+
+Kindergartenstufe
+
+Primarstufe
+
+Sekundarstufe I
+
+Sekundarstufe II
+
+Berufsbildung
+
+Tertiärstufe
+
+Quartärstufe
+
+höhere Berufsbildung
+
+Fachhochschulbildung
+Weiterbildung
+Volksschulbildung
+Lehrerinnen- und
+Lehrerbildung
+Gymnasialbildung
+
+universitäre
+Hochschulbildung
+Weiterbildung
 
 II. Bildungsziele
 §3
@@ -107,18 +134,18 @@ Schulische Dienste
 
 a.
 
-schulpsychologische Dienste,
+Schulberatung, 3
 
-b. schulärztliche und schulzahnärztliche Dienste (mit Prophylaxe), 1a
+b. schulärztliche und schulzahnärztliche Dienste (mit Prophylaxe), 4
 c.
 
 Berufs- und Studienberatung.
 
 2 Für die schulärztlichen und die schulzahnärztlichen Dienste gelten die Bestimmungen des
 
-Gesundheitsgesetzes vom 13. September 2005 1b . Der Regierungsrat regelt soweit nötig die anderen
+Gesundheitsgesetzes vom 13. September 2005 5 . Der Regierungsrat regelt soweit nötig die anderen
 schulischen Dienste in einer Verordnung, insbesondere die Möglichkeit der Durchführung von
-Untersuchungen, Behandlungen und vorbeugenden Massnahmen. 1a
+Untersuchungen, Behandlungen und vorbeugenden Massnahmen. 4
 
 IV. Lernende
 §8
@@ -195,7 +222,6 @@ Begriff
 
 Erziehungsberechtigte sind Eltern und andere Personen, die nach Massgabe des Schweizerischen
 Zivilgesetzbuches berechtigt sind, Kinder bei Entscheiden in schulischen Belangen zu vertreten.
-
 § 14
 
 Information und Mitwirkung
@@ -307,9 +333,9 @@ VII. Organisation
 
 Trägerschaft des Kantons
 
-1 Der Kanton führt Kantonsschulen, eine Maturitätsschule für Erwachsene, einen Schulpsychologischen
+1 Das Angebot des Kantons in der Gymnasialbildung umfasst die Kantonsschulen und eine Maturitätsschule
 
-Dienst und eine Berufs- und Studienberatung (kantonales Angebot der Gymnasialbildung).
+für Erwachsene sowie die Schulberatung und die Berufs-, Studien- und Laufbahnberatung. 6
 
 2 Der Grosse Rat errichtet durch Dekret neue Kantonsschulen und Maturitätsschulen für Erwachsene und
 
@@ -335,10 +361,9 @@ Leistungsaufträge
 
 Leistungen und die damit verbundenen finanziellen Mittel sowie die Verantwortlichkeiten, die Mitwirkungsund die Kontrollrechte der Trägerschaft.
 
-2 Das Bildungs- und Kulturdepartement 1c legt die Leistungsaufträge für die Kantonsschulen, die
+2 Das Bildungs- und Kulturdepartement legt die Leistungsaufträge im Bereich des kantonalen Angebots der
 
-Maturitätsschule für Erwachsene, den schulpsychologischen Dienst und die Berufs- und Studienberatung
-fest, die vom Regierungsrat zu genehmigen sind.
+Gymnasialbildung fest. Diese sind vom Regierungsrat zu genehmigen. 7
 
 3 Der Regierungsrat regelt die Leistungsaufträge der Schulen der Gymnasialbildung mit privater oder
 
@@ -372,37 +397,67 @@ b. regelt das Angebot, die Ausbildungsgänge und die allgemeine Organisation der
 die Grundsätze für den Schulbetrieb,
 c. strukturiert das Schulsystem gestützt auf die Ergebnisse der gesamtschweizerischen und der regionalen
 Schulkoordination,
-d. regelt die Sicherung und die Entwicklung der Schulqualität,
-e.
-
-regelt die aufsichtsrechtlichen Massnahmen,
-
+Unterabsätze d und e 8
 f. bewilligt zeitlich und örtlich beschränkte Schulversuche und legt allenfalls notwendige Abweichungen
 von diesem Gesetz und seinen Folgeerlassen in Versuchsanordnungen fest.
-g. wählt für jede Kantonsschule eine Schulkommission und auf Antrag der Schulkommission eine
-Schulleitung,
+g.
+
+wählt für jede Kantonsschule eine Schulkommission, 8
+
 h. legt für die Klassenorganisation Mindest- und Höchstzahlen fest.
-§ 26
+§ 26 9
 
 Bildungs- und Kulturdepartement
 
-1 Das Bildungs- und Kulturdepartement übt die Oberaufsicht über die Kantonsschulen aus und ist
-
-verantwortlich für
+Das Bildungs- und Kulturdepartement
 a.
 
-das Erreichen der Ziele der Kantonsschulen,
+ist dafür verantwortlich, dass die Kantonsschulen ihre Ziele erreichen,
 
-b. die Weiterentwicklung der Gymnasialbildung und deren Anpassung an die aktuellen Erfordernisse,
+b. ist verantwortlich für die Weiterentwicklung der Gymnasialbildung und deren Anpassung an neue
+Anforderungen,
 c.
 
-den Vollzug dieses Gesetzes, soweit die Rechtsordnung nicht andere Organe als zuständig erklärt.
+legt die Rahmenbedingungen für die Sicherung und Entwicklung der Schulqualität fest,
 
-2 Es trifft insbesondere geeignete Massnahmen für die Qualitätssicherung.
+d. ordnet aufsichtsrechtliche Massnahmen an,
+e.
 
-3 Es arbeitet mit den Schulkommissionen und den Schulleitungen zusammen.
+berät den Regierungsrat in allen Fragen der Gymnasialbildung.
 
-4 Es kann bei Bedarf zeitlich befristete Schulortszuweisungen vornehmen.
+§ 26a 10
+
+Zuständige Dienststelle
+
+1 Die vom Regierungsrat in der Verordnung als zuständig bezeichnete Dienststelle
+
+a. ist zuständig für alle Vollzugsmassnahmen, die durch Gesetz oder Verordnung nicht anderen Organen
+übertragen sind,
+b. sorgt für die Erbringung des kantonalen Angebots in der Gymnasialbildung,
+c.
+
+betreibt schulübergreifende Entwicklungsmassnahmen,
+
+d. leitet schulübergreifende Massnahmen für die Qualitätssicherung und -entwicklung ein, insbesondere die
+externe Evaluation der einzelnen Schulen,
+e.
+
+sorgt für die Erbringung des kantonalen Weiterbildungsangebots für die Lehrpersonen,
+
+f.
+
+berät das Bildungs- und Kulturdepartement in allen Fragen der Gymnasialbildung,
+
+g.
+
+informiert die Öffentlichkeit über das kantonale Gymnasialangebot,
+
+h. nimmt bei Bedarf Schulortszuweisungen vor,
+i.
+
+wählt auf Antrag der Schulkommission eine Schulleitung.
+
+2 Sie arbeitet mit den Schulleitungen und den Schulkommissionen zusammen.
 
 § 27
 
@@ -416,8 +471,9 @@ a.
 
 begleitet und unterstützt die Kantonsschule und deren Leitung in der Wahrnehmung ihrer Aufgaben,
 
-b. überprüft im Auftrag des Bildungs- und Kulturdepartementes die Tätigkeit der Schulleitung, die Qualität
-der Aufgabenerfüllung und die Zusammenarbeit an der Schule,
+b. überprüft im Auftrag des Bildungs- und Kulturdepartementes 11 die Tätigkeit der Schulleitung, die
+Qualität der Aufgabenerfüllung und die Zusammenarbeit an der Schule,
+
 c.
 
 genehmigt das Leitbild der Kantonsschule,
@@ -429,7 +485,7 @@ prüft Anliegen der Schule und der Behörden und berät beide,
 
 f.
 
-erstattet dem Bildungs- und Kulturdepartement periodisch Bericht,
+erstattet dem Bildungs- und Kulturdepartement 11 periodisch Bericht,
 
 g.
 
@@ -460,14 +516,13 @@ Erziehung sicher,
 d. informiert innerhalb der Schule und betreibt Öffentlichkeitsarbeit,
 e. sorgt für die Durchführung der internen Evaluation sowohl der Unterrichtstätigkeit als auch der übrigen
 Schulveranstaltungen,
-
 f.
 
 ist verantwortlich für die Beurteilung der Lehrpersonen,
 
 g.
 
-berät die Schulkommission und die Behörden in sämtlichen Belangen der Schule,
+berät die Schulkommission in sämtlichen Belangen der Schule, 12
 
 h. vertritt die Schule gegen aussen,
 i.
@@ -479,6 +534,7 @@ k. erstattet der Schulkommission periodisch Bericht.
 3 Die Schulleitung bezieht bei ihrer Aufgabenerfüllung die an der Schule beteiligten Personen, Gremien und
 
 Behörden angemessen mit ein.
+
 § 29
 
 Kommission für Erziehungs- und Bildungsfragen
@@ -588,6 +644,7 @@ Gymnasialbildung erbringen.
 3 Der Regierungsrat regelt das Nähere in einer Verordnung.
 
 XI. Disziplinar- und Rechtsmittelbestimmungen
+
 § 38
 
 Disziplinarbestimmungen
@@ -606,16 +663,16 @@ Verwaltungsbeschwerde beim Bildungs- und Kulturdepartement geführt werden.
 
 2 Gegen Entscheide des Bildungs- und Kulturdepartementes ist die Verwaltungsgerichtsbeschwerde zulässig,
 
-soweit sie das Gesetz über die Verwaltungsrechtspflege 2 nicht ausschliesst.
+soweit sie das Gesetz über die Verwaltungsrechtspflege 13 nicht ausschliesst.
 
-3 Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege 2 .
+3 Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege 13 .
 
 XII. Schlussbestimmungen
 § 40
 
 Aufhebung des Erziehungsgesetzes
 
-1 Die §§ 48–54, 55, 121 und 141 Absatz 2 des Erziehungsgesetzes vom 28. Oktober 1953 3 werden
+1 Die §§ 48–54, 55, 121 und 141 Absatz 2 des Erziehungsgesetzes vom 28. Oktober 1953 14 werden
 
 aufgehoben.
 
@@ -630,15 +687,14 @@ werden aufgehoben, soweit sie die gymnasiale Bildung betreffen.
 Übergangsbestimmungen
 
 Insoweit und solange neue Vollzugsverordnungen und Reglemente nicht erlassen sind, gelten die bisherigen
-
 Erlasse als Vollzugsbestimmungen, sofern sie diesem Gesetz nicht widersprechen.
 § 42
 
 Inkrafttreten
 
-1 Das Gesetz unterliegt dem fakultativen Referendum. 4
+1 Das Gesetz unterliegt dem fakultativen Referendum. 15
 
-2 Der Regierungsrat bestimmt das Inkrafttreten. 5
+2 Der Regierungsrat bestimmt das Inkrafttreten. 16
 
 Luzern, 12. Februar 2001
 
@@ -648,14 +704,23 @@ Der Staatsschreiber: Viktor Baumeler
 
 * K 2001 367 und G 2001 153; Abkürzung GymBG
 1 GR 1997 1383
-1a Fassung gemäss Gesundheitsgesetz vom 13. September 2005, in Kraft seit dem 1. Januar 2008 (G 2005 445).
-1b SRL Nr. 800
-1c Departementsbezeichnung in den §§ 23, 26, 27, 29 und 39 gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft
-seit dem 1. Juli 2003 (G 2003 89).
-2 SRL Nr. 40
-3 G XIV 361 (SRL Nr. 400)
-4 Die Referendumsfrist lief am 18. April 2001 unbenützt ab (K 2001 1031).
-5 Der Regierungsrat setzte das Gesetz am 19. Juni 2001 auf den 1. August 2001 in Kraft (K 2001 1649).
+2 Fassung gemäss Änderung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3).
+3 Fassung gemäss Änderung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3).
+4 Fassung gemäss Gesundheitsgesetz vom 13. September 2005, in Kraft seit dem 1. Januar 2008 (G 2005 445).
+5 SRL Nr. 800
+6 Fassung gemäss Änderung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3).
+7 Fassung gemäss Änderung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3).
+8 Gemäss Änderung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3), wurden die Unterabsätze d und e aufgehoben
+und der Unterabsatz g neu gefasst.
+9 Fassung gemäss Änderung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3).
+10 Eingefügt durch Änderung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3).
+11 Departementsbezeichnung in den §§ 27, 29 und 39 gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem
+1. Juli 2003 (G 2003 89).
+12 Fassung gemäss Änderung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3).
+13 SRL Nr. 40
+14 G XIV 361 (SRL Nr. 400)
+15 Die Referendumsfrist lief am 18. April 2001 unbenützt ab (K 2001 1031).
+16 Der Regierungsrat setzte das Gesetz am 19. Juni 2001 auf den 1. August 2001 in Kraft (K 2001 1649).
 
 Tabelle der Änderungen des Gesetzes über die Gymnasialbildung vom 12. Februar 2001 (G 2001
 153)
@@ -667,8 +732,11 @@ Nr. der
 Datum
 
 1.
+2.
 
 Gesundheitsgesetz 13. 9. 05
+Änderung
+6. 11. 07
 
 Kantonsblatt
 Jahrgang
@@ -684,11 +752,17 @@ Art der
 Änderung
 
 K 2005 2263
+K 2007 3047
 
 G 2005 445
+G 2008 3
 
 §7
+§§ 2, 7, 21, 23, 25, 26, 28
+§ 26a
 
 geändert
+geändert
+eingefügt
 
 1
