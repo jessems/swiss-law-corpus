@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "486"
 title: "Reglement über heilpädagogische Zusatzausbildungen an der Hochschule Luzern der Pädagogischen Hochschule Zentralschweiz"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/53515/de"
+version: "2008-01-20"
+source: "https://www.lexfind.ch/tolv/53516/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10068"
 format: "pdf"
 ---
@@ -29,23 +29,20 @@ I. Allgemeine Bestimmungen
 
 Heilpädagogische Zusatzausbildungen
 
-Die Hochschule Luzern der Pädagogischen Hochschule Zentralschweiz bietet die folgenden
-heilpädagogischen Zusatzausbildungen an:
-1
+1 Die Hochschule Luzern der Pädagogischen Hochschule Zentralschweiz bietet die folgenden
 
+heilpädagogischen Zusatzausbildungen an:
 a.
 
 Zusatzausbildung in Schulischer Heilpädagogik,
 
 b. Zusatzausbildung in Schulischer Heilpädagogik für die Sekundarstufe I.
 
-2
+2 Die Zusatzausbildungen werden berufsbegleitend durchgeführt.
 
-Die Zusatzausbildungen werden berufsbegleitend durchgeführt.
+3 In die Zusatzausbildungen werden höchstens je 25 Studierende aufgenommen. Über Ausnahmen
 
-In die Zusatzausbildungen werden höchstens je 25 Studierende aufgenommen. Über Ausnahmen entscheidet
-die Studiengangleitung.
-3
+entscheidet die Studiengangleitung.
 
 2. Organe
 
@@ -53,18 +50,16 @@ die Studiengangleitung.
 
 Aufsichtskommission
 
-Die Aufsicht über die heilpädagogischen Zusatzausbildungen obliegt einer vom Regierungsrat gewählten
+1 Die Aufsicht über die heilpädagogischen Zusatzausbildungen obliegt einer vom Regierungsrat gewählten
+
 Aufsichtskommission. Diese besteht aus fünf bis neun Mitgliedern. Der Regierungsrat bestimmt ihre
 Präsidentin oder ihren Präsidenten. 4
-1
 
-Die Vereinbarungskantone und die heilpädagogische Lehrerschaft haben Anspruch auf eine angemessene
+2 Die Vereinbarungskantone und die heilpädagogische Lehrerschaft haben Anspruch auf eine angemessene
+
 Vertretung.
-2
 
-3
-
-Die Aufsichtskommission
+3 Die Aufsichtskommission
 
 a.
 
@@ -95,13 +90,9 @@ ihrem Aufgabenbereich übertragen. 4
 
 Studiengangleitung
 
-1
+1 Die Studiengangleitung ist zuständig für die fachliche, organisatorische und administrative Führung.
 
-Die Studiengangleitung ist zuständig für die fachliche, organisatorische und administrative Führung.
-
-2
-
-Sie
+2 Sie
 
 a.
 
@@ -116,12 +107,11 @@ stellt der Aufsichtskommission Antrag über die Aufnahme von Bewerberinnen und B
 d. macht bei den Studierenden Praxisbesuche,
 e.
 §4
-1
 
 nimmt an den Sitzungen der Aufsichtskommission mit beratender Stimme teil.
 Lehrkörper
 
-Dem Lehrkörper gehören an:
+1 Dem Lehrkörper gehören an:
 
 a.
 
@@ -130,23 +120,19 @@ die Studiengangleitung 6 ,
 b. die Dozentinnen und Dozenten,
 c.
 
-2
-
 die Praktikumsleiterinnen und -leiter.
 
-Der Lehrkörper ist verantwortlich für eine fachlich qualifizierte Zusatzausbildung.
+2 Der Lehrkörper ist verantwortlich für eine fachlich qualifizierte Zusatzausbildung.
 
 §5
 
 Dozentinnen- und Dozentenkonferenz
 
-Die Dozentinnen- und Dozentenkonferenz besteht aus der Studiengangleitung und aus den Dozentinnen und
-Dozenten, die im jeweiligen Semester im Einsatz sind.
-1
+1 Die Dozentinnen- und Dozentenkonferenz besteht aus der Studiengangleitung und aus den Dozentinnen
 
-2
+und Dozenten, die im jeweiligen Semester im Einsatz sind.
 
-Sie
+2 Sie
 
 a.
 
@@ -166,22 +152,19 @@ f.
 
 delegiert eine Vertreterin oder einen Vertreter mit beratender Stimme in die Aufsichtskommission.
 
-Die Dozentinnen- und Dozentenkonferenz findet mindestens einmal pro Semester statt. Die
+3 Die Dozentinnen- und Dozentenkonferenz findet mindestens einmal pro Semester statt. Die
+
 Studiengangleitung ist verpflichtet, eine Dozentinnen- und Dozentenkonferenz einzuberufen, wenn ein
 Viertel der Mitglieder es verlangt.
-3
-
 §6
 
 Konferenz der Praktikumsleiterinnen und -leiter
 
-Die Konferenz der Praktikumsleiterinnen und -leiter besteht aus der Studiengangleitung sowie den
+1 Die Konferenz der Praktikumsleiterinnen und -leiter besteht aus der Studiengangleitung sowie den
+
 Praktikumsleiterinnen und -leitern.
-1
 
-2
-
-Sie
+2 Sie
 
 a.
 
@@ -194,38 +177,34 @@ umschreibt die formale Gestaltung der Praktikumsberichte,
 
 d. stellt Antrag auf den Ausschluss von Studierenden.
 
-Die Konferenz der Praktikumsleiterinnen und -leiter wird je nach Bedarf von der Studiengangleitung
+3 Die Konferenz der Praktikumsleiterinnen und -leiter wird je nach Bedarf von der Studiengangleitung
+
 einberufen.
-3
 
 3. Ausbildung
 
 §7
-1
 
 Ausbildungsziele und Ausbildungsinhalte
 
-Der Regierungsrat legt die Grundlagen für die Ausbildungsziele und die Ausbildungsinhalte fest.
+1 Der Regierungsrat legt die Grundlagen für die Ausbildungsziele und die Ausbildungsinhalte fest.
 
-Die Detailprogramme werden durch die Dozentinnen und Dozenten in Zusammenarbeit mit der
+2 Die Detailprogramme werden durch die Dozentinnen und Dozenten in Zusammenarbeit mit der
+
 Studiengangleitung ausgearbeitet und im Semesterprogramm ausgeschrieben.
-2
 
-Die unterschiedliche Vorbildung der Studierenden kann in der Zusatzausbildung angemessen berücksichtigt
+3 Die unterschiedliche Vorbildung der Studierenden kann in der Zusatzausbildung angemessen berücksichtigt
+
 werden.
-3
-
 §8
 
 Teilnahmepflicht
 
-Die Studierenden sind zum regelmässigen Besuch der Lehrveranstaltungen und zur aktiven Teilnahme an
+1 Die Studierenden sind zum regelmässigen Besuch der Lehrveranstaltungen und zur aktiven Teilnahme an
+
 andern Veranstaltungen nach dem Ausbildungsprogramm verpflichtet.
-1
 
-2
-
-Die Studiengangleitung regelt das Nähere, insbesondere zur Präsenzpflicht, in Richtlinien. 7
+2 Die Studiengangleitung regelt das Nähere, insbesondere zur Präsenzpflicht, in Richtlinien. 7
 
 Absatz 3 7
 §98
@@ -268,18 +247,14 @@ kein Anspruch auf Rückerstattung von Schulgeldern und Gebühren für das laufen
 
 Ausschluss
 
-Studierende, die wiederholt in schwerwiegender Weise gegen Vorschriften oder gegen Anordnungen der
+1 Studierende, die wiederholt in schwerwiegender Weise gegen Vorschriften oder gegen Anordnungen der
+
 zuständigen Organe verstossen oder Desinteresse zeigen, können aus einer heilpädagogischen
 Zusatzausbildung ausgeschlossen werden. Zuständig ist die Aufsichtskommission.
-1
 
-2
+2 Betroffene Studierende sind vor dem Ausschluss anzuhören.
 
-Betroffene Studierende sind vor dem Ausschluss anzuhören.
-
-3
-
-Der Ausschluss ist schriftlich zu begründen und mit einer Rechtsmittelbelehrung zu versehen.
+3 Der Ausschluss ist schriftlich zu begründen und mit einer Rechtsmittelbelehrung zu versehen.
 
 5. Leistungsbeurteilungen
 
@@ -287,18 +262,16 @@ Der Ausschluss ist schriftlich zu begründen und mit einer Rechtsmittelbelehrung
 
 Qualifikationen
 
-Die Studienleistungen werden in der Regel mit den Qualifikationen «bestanden» oder «nicht bestanden»
+1 Die Studienleistungen werden in der Regel mit den Qualifikationen «bestanden» oder «nicht bestanden»
+
 beurteilt. Sie können nach der Bewertungsskala im European Credit Transfer System (ECTS) bewertet
 werden.
-1
 
-Diplomprüfungen und die Diplomarbeit sind in jedem Fall nach der Bewertungsskala im ECTS zu
+2 Diplomprüfungen und die Diplomarbeit sind in jedem Fall nach der Bewertungsskala im ECTS zu
+
 bewerten.
-2
 
-3
-
-Die Bewertung nach der Bewertungsskala im ECTS erfolgt mit den folgenden Qualifikationen:
+3 Die Bewertung nach der Bewertungsskala im ECTS erfolgt mit den folgenden Qualifikationen:
 
 A
 
@@ -329,37 +302,32 @@ F
 
 nicht bestanden: es sind erhebliche Verbesserungen erforderlich
 
-Werden zusammengehörende Prüfungsteile einzeln oder Prüfungen von mehreren Personen bewertet, wird
-daraus die Gesamtnote nach Weisungen der Studiengangleitung gebildet.
-4
+4 Werden zusammengehörende Prüfungsteile einzeln oder Prüfungen von mehreren Personen bewertet, wird
 
+daraus die Gesamtnote nach Weisungen der Studiengangleitung gebildet.
 § 16
-1
 
 Begleitung und Bewertung der Diplomarbeit
 
-Die Diplomarbeit wird in der Regel durch eine Dozentin oder einen Dozenten begleitet.
+1 Die Diplomarbeit wird in der Regel durch eine Dozentin oder einen Dozenten begleitet.
 
-Sie wird durch die Begleiterin oder den Begleiter unter Einbezug einer Expertin oder eines Experten
+2 Sie wird durch die Begleiterin oder den Begleiter unter Einbezug einer Expertin oder eines Experten
+
 bewertet.
-2
-
 § 17 12
 
 Beurteilung der Unterrichtspraxis
 
-Bei der Zusatzausbildung in Schulischer Heilpädagogik werden im Verlauf eines von der
+1 Bei der Zusatzausbildung in Schulischer Heilpädagogik werden im Verlauf eines von der
+
 Studiengangleitung bezeichneten Semesters neunzig Minuten Unterricht mit den eigenen Schülerinnen und
 Schülern in drei unterschiedlichen Fächern oder Förderbereichen beurteilt. Bestandteil der Prüfung ist eine
-1
-
 schriftliche Unterrichtsvorbereitung, in der die Planungsarbeit für den beurteilten Unterricht dargestellt wird.
 
-Die Unterrichtspraxis wird durch eine Dozentin oder einen Dozenten und eine Expertin oder einen Experten
-der Zusatzausbildung je einzeln beurteilt. Daraus ergibt sich die Gesamtqualifikation, wobei die
-Qualifikation des praktischen Teils doppelt, jene des schriftlichen Teils einfach zählt.
-2
+2 Die Unterrichtspraxis wird durch eine Dozentin oder einen Dozenten und eine Expertin oder einen
 
+Experten der Zusatzausbildung je einzeln beurteilt. Daraus ergibt sich die Gesamtqualifikation, wobei die
+Qualifikation des praktischen Teils doppelt, jene des schriftlichen Teils einfach zählt.
 § 18 13
 
 Beurteilung der Wahlpflichtlektüre
@@ -389,42 +357,39 @@ qualifiziert bearbeiten und schriftlich darstellen können.
 
 Bestehen der Diplomprüfung
 
-Die Diplomprüfung hat bestanden, wer in allen Prüfungsbereichen mindestens die Gesamtqualifikation «E»
+1 Die Diplomprüfung hat bestanden, wer in allen Prüfungsbereichen mindestens die Gesamtqualifikation «E»
+
 erreicht. 16
-1
 
-Die Aufsichtskommission entscheidet auf Antrag der Dozentinnen- und Dozentenkonferenz über die
+2 Die Aufsichtskommission entscheidet auf Antrag der Dozentinnen- und Dozentenkonferenz über die
+
 Diplomierung.
-2
-
 § 22
 
 Wiederholung
 
-Wer in einem oder zwei Prüfungsbereichen die Qualifikation «FX» oder «F» aufweist, kann innerhalb von
+1 Wer in einem oder zwei Prüfungsbereichen die Qualifikation «FX» oder «F» aufweist, kann innerhalb von
+
 sechs Monaten die Prüfungen in diesen Bereichen einmal wiederholen. 17
-1
 
-Wer in der Diplomprüfung mehr als zwei Qualifikationen «FX» oder «F» aufweist, kann innerhalb einer
+2 Wer in der Diplomprüfung mehr als zwei Qualifikationen «FX» oder «F» aufweist, kann innerhalb einer
+
 von der Aufsichtskommission festgesetzten Frist die ganze Diplomprüfung einmal wiederholen. 17
-2
 
-3
-
-Eine weitere Wiederholung einzelner Prüfungsbereiche oder der ganzen Diplomprüfung ist ausgeschlossen.
+3 Eine weitere Wiederholung einzelner Prüfungsbereiche oder der ganzen Diplomprüfung ist ausgeschlossen.
 
 § 23
-1
 
 Diplomurkunde
 
-Die Diplomurkunde enthält eine Umschreibung des abgeschlossenen Ausbildungsbereichs, die
+1 Die Diplomurkunde enthält eine Umschreibung des abgeschlossenen Ausbildungsbereichs, die
 
 Prüfungsteile und die erreichten Qualifikationen.
 
-Sie wird vom Bildungs- und Kulturdepartement 18 des Kantons Luzern ausgestellt und von der
-Studiengangleitung mitunterzeichnet.
-2
+2 Sie wird von der Dienststelle Hochschulbildung, Kultur und Sport des Bildungs- und Kulturdepartementes
+18
+
+des Kantons Luzern ausgestellt und von der Studiengangleitung mitunterzeichnet.
 
 § 24 19
 
@@ -444,52 +409,44 @@ II. Zusatzausbildung in Schulischer Heilpädagogik
 
 Dauer
 
-1
+1 Die Zusatzausbildung in Schulischer Heilpädagogik umfasst sechs Semester.
 
-Die Zusatzausbildung in Schulischer Heilpädagogik umfasst sechs Semester.
-
-2
-
-Sie beginnt in der Regel jährlich.
+2 Sie beginnt in der Regel jährlich.
 
 § 27
 
 Ausbildungsbereich und Ausbildungsziel
 
-Die Zusatzausbildung erstreckt sich auf Heilpädagogik, Allgemeine Pädagogik und Didaktik, Psychologie
-sowie aktuelle sonderpädagogische Grundlagen- und Spezialbereiche.
-1
+1 Die Zusatzausbildung erstreckt sich auf Heilpädagogik, Allgemeine Pädagogik und Didaktik, Psychologie
 
-Sie wird nach den Richtlinien des Verbands der Heilpädagogischen Ausbildungsinstitute der Schweiz
+sowie aktuelle sonderpädagogische Grundlagen- und Spezialbereiche.
+
+2 Sie wird nach den Richtlinien des Verbands der Heilpädagogischen Ausbildungsinstitute der Schweiz
+
 (VHpA) und nach dem Anerkennungsreglement der Schweizerischen Erziehungsdirektorenkonferenz (EDK)
 durchgeführt.
-2
 
-Sie führt zur Unterrichtsberechtigung als Lehrperson für Kleinklassen und Integrative Förderung im
+3 Sie führt zur Unterrichtsberechtigung als Lehrperson für Kleinklassen und Integrative Förderung im
+
 Volksschulbereich sowie für Sonderschulen des IV-Bereichs. 20
-3
-
 § 28
 
 Aufnahme
 
-In die Zusatzausbildung aufgenommen werden in erster Linie Bewerberinnen und Bewerber aus den
+1 In die Zusatzausbildung aufgenommen werden in erster Linie Bewerberinnen und Bewerber aus den
+
 Vereinbarungskantonen, die über ein Handarbeits-, Hauswirtschafts-, Kindergarten- oder ein
 Primarlehrdiplom beziehungsweise ein Lehrdiplom für die Sekundarstufe I verfügen und bereits mit
 mindestens einem 50-Prozent-Pensum im heilpädagogischen Bereich unterrichten. 21
-1
 
-Sind genügend Studienplätze vorhanden, können geeignete Bewerberinnen und Bewerber aufgenommen
+2 Sind genügend Studienplätze vorhanden, können geeignete Bewerberinnen und Bewerber aufgenommen
+
 werden, welche die Voraussetzungen gemäss Absatz 1 nicht erfüllen. Die Aufsichtkommission entscheidet.
-2
-
 § 29
 
 Ausbildungsformen
 
-1
-
-Die Zusatzausbildung umfasst
+1 Die Zusatzausbildung umfasst
 
 a.
 
@@ -513,22 +470,17 @@ g.
 
 Unterrichtsbeobachtung und Praxisberatung.
 
-Einzelne Ausbildungselemente können durch geeignete Angebote der Lehrerinnen- und
+2 Einzelne Ausbildungselemente können durch geeignete Angebote der Lehrerinnen- und
+
 Lehrerweiterbildung und anderer Institutionen ersetzt werden. Der Entscheid liegt bei der
 Studiengangleitung.
-2
-
 § 30
 
 Fächer
 
-1
+1 Die Zusatzausbildung umfasst Haupt- und Zusatzfächer.
 
-Die Zusatzausbildung umfasst Haupt- und Zusatzfächer.
-
-2
-
-Hauptfächer sind
+2 Hauptfächer sind
 
 a.
 
@@ -539,25 +491,20 @@ c.
 
 Psychologie.
 
-In den Zusatzfächern werden die vielfältigen Aspekte einer Schulischen Heilpädagogin oder eines
-Schulischen Heilpädagogen in verschiedenen Arbeitsfeldern behandelt.
-3
+3 In den Zusatzfächern werden die vielfältigen Aspekte einer Schulischen Heilpädagogin oder eines
 
+Schulischen Heilpädagogen in verschiedenen Arbeitsfeldern behandelt.
 § 31
 
 Urlaub
 
-Während der Zusatzausbildung haben die Studierenden zwölf Wochen Urlaub für intensives Selbststudium,
+1 Während der Zusatzausbildung haben die Studierenden zwölf Wochen Urlaub für intensives Selbststudium,
+
 Praktika, gegenseitige Unterrichtsbesuche und für die regulären Veranstaltungen zu beziehen.
-1
 
-2
+2 Der Urlaub wird zeitlich durch das Ausbildungskonzept festgelegt.
 
-Der Urlaub wird zeitlich durch das Ausbildungskonzept festgelegt.
-
-3
-
-Sechs Wochen Urlaub sind besoldet.
+3 Sechs Wochen Urlaub sind besoldet.
 
 § 32
 
@@ -578,27 +525,25 @@ d. die Unterrichtspraxis gemäss § 17.
 
 Hauptfachprüfungen
 
-Am Ende des vierten Semesters finden die Prüfungen im Hauptfach Didaktik/Pädagogik und im Verlauf des
-sechsten Semesters jene in den Hauptfächern Heilpädagogik und Psychologie statt.
-1
+1 Am Ende des vierten Semesters finden die Prüfungen im Hauptfach Didaktik/Pädagogik und im Verlauf
 
-Die Prüfungen in den Hauptfächern werden von der Dozentin oder vom Dozenten unter Einbezug einer
+des sechsten Semesters jene in den Hauptfächern Heilpädagogik und Psychologie statt.
+
+2 Die Prüfungen in den Hauptfächern werden von der Dozentin oder vom Dozenten unter Einbezug einer
+
 Expertin oder eines Experten bewertet.
-2
-
 § 34
 
 Wahlpflichtlektüre
 
-Die Studierenden haben aus den drei Hauptfächern je ein Fachbuch als Wahlpflichtlektüre vorzuschlagen.
-Die Vorschläge sind von den entsprechenden Fachdozentinnen oder -dozenten zu genehmigen.
-1
+1 Die Studierenden haben aus den drei Hauptfächern je ein Fachbuch als Wahlpflichtlektüre vorzuschlagen.
 
-Im Verlauf des vierten Semesters halten die Studierenden einen Vortrag über die Wahlpflichtlektüre in
+Die Vorschläge sind von den entsprechenden Fachdozentinnen oder -dozenten zu genehmigen.
+
+2 Im Verlauf des vierten Semesters halten die Studierenden einen Vortrag über die Wahlpflichtlektüre in
+
 einem von ihnen ausgewählten Hauptfach. Die Wahlpflichtlektüre der beiden andern Hauptfächer ist
 schriftlich zu rezensieren.
-2
-
 Zwischentitel 22
 §§ 35–51 22
 
@@ -607,13 +552,9 @@ V. Zusatzausbildung in Schulischer Heilpädagogik für die Sekundarstufe I 23
 
 Dauer
 
-1
+1 Die Zusatzausbildung in Schulischer Heilpädagogik für die Sekundarstufe I umfasst drei Semester. 24
 
-Die Zusatzausbildung in Schulischer Heilpädagogik für die Sekundarstufe I umfasst drei Semester. 24
-
-2
-
-Sie wird in der Regel alle fünf Jahre durchgeführt.
+2 Sie wird in der Regel alle fünf Jahre durchgeführt.
 
 § 53 25
 
@@ -630,27 +571,24 @@ c.
 Regelklassen mit Integrativer Förderung.
 
 § 54
-1
 
 Aufnahme
 
-In die Zusatzausbildung aufgenommen werden in erster Linie Bewerberinnen und Bewerber aus den
+1 In die Zusatzausbildung aufgenommen werden in erster Linie Bewerberinnen und Bewerber aus den
 
 Vereinbarungskantonen, die über ein Handarbeits-, Hauswirtschafts-, Kindergarten- oder ein
 Primarlehrdiplom beziehungsweise ein Lehrdiplom für die Sekundarstufe I verfügen und bereits mit
 mindestens einem 50-Prozent-Pensum an einer Werk- oder Sonderschule unterrichten oder Integrative
 Förderung auf der Sekundarstufe I erteilen. 27
 
-Sind genügend Studienplätze vorhanden, können geeignete Bewerberinnen und Bewerber aufgenommen
-werden, welche die Voraussetzungen gemäss Absatz 1 nicht erfüllen. Die Aufsichtskommission entscheidet.
-2
+2 Sind genügend Studienplätze vorhanden, können geeignete Bewerberinnen und Bewerber aufgenommen
 
+werden, welche die Voraussetzungen gemäss Absatz 1 nicht erfüllen. Die Aufsichtskommission entscheidet.
 § 55
-1
 
 Ausbildungsformen
 
-Die Zusatzausbildung umfasst
+1 Die Zusatzausbildung umfasst
 
 a. regelmässige wöchentliche Lehrveranstaltungen im Umfang von fünf bis sechs Lektionen an einem
 Unterrichtshalbtag,
@@ -664,24 +602,21 @@ e.
 
 Selbststudium.
 
-Einzelne Ausbildungselemente können durch geeignete Angebote der Lehrerinnen- und
+2 Einzelne Ausbildungselemente können durch geeignete Angebote der Lehrerinnen- und
+
 Lehrerweiterbildung und anderer Institutionen ersetzt werden. Der Entscheid liegt bei der
 Studiengangleitung.
-2
-
 § 56
 
 Fächer
 
-Der Unterricht wird in den Fächern Didaktik/Pädagogik, Heilpädagogik, Psychologie, Psychopathologie
+1 Der Unterricht wird in den Fächern Didaktik/Pädagogik, Heilpädagogik, Psychologie, Psychopathologie
+
 und in aktuellen Fachdidaktiken der Orientierungsstufe, in musisch-sportlichen Belangen von Erziehung und
 Unterricht an Werk- oder Sonderschule sowie im Heilpädagogischen Zusatzunterricht auf der Sekundarstufe
 I erteilt.
-1
 
-2
-
-Hauptfächer sind
+2 Hauptfächer sind
 
 a.
 
@@ -696,18 +631,14 @@ Psychologie.
 
 Urlaub
 
-Während der Zusatzausbildung haben die Studierenden vier Wochen Urlaub für intensives Selbststudium,
+1 Während der Zusatzausbildung haben die Studierenden vier Wochen Urlaub für intensives Selbststudium,
+
 Unterrichtsbeobachtung und Praxisberatung sowie für den Besuch der regulären Lehrveranstaltungen zu
 beziehen.
-1
 
-2
+2 Der Urlaub wird zeitlich durch das Ausbildungskonzept festgelegt.
 
-Der Urlaub wird zeitlich durch das Ausbildungskonzept festgelegt.
-
-3
-
-Er ist zur Hälfte besoldet.
+3 Er ist zur Hälfte besoldet.
 
 § 58
 
@@ -723,13 +654,11 @@ b. die Wahlpflichtlektüre gemäss den §§ 18 und 59.
 
 Wahlpflichtlektüre
 
-Die Studierenden haben drei Fachbücher als Wahlpflichtlektüre vorzuschlagen. Die Vorschläge sind von
+1 Die Studierenden haben drei Fachbücher als Wahlpflichtlektüre vorzuschlagen. Die Vorschläge sind von
+
 den entsprechenden Fachdozentinnen und -dozenten zu genehmigen.
-1
 
-2
-
-Im Verlauf des dritten Semesters haben die Studierenden
+2 Im Verlauf des dritten Semesters haben die Studierenden
 
 a.
 
@@ -742,61 +671,50 @@ VI. Besondere Bestimmungen
 
 Kosten
 
-Semestergebühren sowie Kosten für Lehrmittel und weitere Ausbildungsmaterialien, Fachtagungen und
+1 Semestergebühren sowie Kosten für Lehrmittel und weitere Ausbildungsmaterialien, Fachtagungen und
+
 Blockwochen gehen zulasten der Studierenden.
-1
 
-2
+2 Der Staat entschädigt die Aufsichtskommission.
 
-Der Staat entschädigt die Aufsichtskommission.
-
-3
-
-Der Staat erhebt eine Aufnahme-, eine Prüfungs- und eine Diplomgebühr.
+3 Der Staat erhebt eine Aufnahme-, eine Prüfungs- und eine Diplomgebühr.
 
 § 61
 
 Mitsprache der Studierenden
 
-Die Studierenden können sich in Angelegenheiten ihres Studiums an die Studiengangleitung und an die
+1 Die Studierenden können sich in Angelegenheiten ihres Studiums an die Studiengangleitung und an die
+
 Aufsichtskommission wenden.
-1
 
-2
+2 Zur Wahrnehmung von Mitverantwortung können sich die Studierenden organisieren.
 
-Zur Wahrnehmung von Mitverantwortung können sich die Studierenden organisieren.
+3 Soweit wichtige Fragen des Studienbetriebs behandelt werden, nimmt eine Vertretung der Studierenden mit
 
-Soweit wichtige Fragen des Studienbetriebs behandelt werden, nimmt eine Vertretung der Studierenden mit
 beratender Stimme an den Sitzungen der Aufsichtskommission teil.
-3
-
 § 62
-1
 
 Rückerstattungspflicht
 
-Wer innerhalb von drei Jahren nach Beendigung einer heilpädagogischen Zusatzausbildung aus dem
+1 Wer innerhalb von drei Jahren nach Beendigung einer heilpädagogischen Zusatzausbildung aus dem
 
 öffentlichen Schuldienst ausscheidet, hat die Kosten für die Stellvertretungen anteilsmässig
 zurückzuerstatten.
 
-Das Bildungs- und Kulturdepartement 28 kann in Absprache mit der betroffenen Gemeinde in begründeten
-Fällen auf eine Rückerstattung der Kosten verzichten.
-2
+2 Das Bildungs- und Kulturdepartement 28 kann in Absprache mit der betroffenen Gemeinde in begründeten
 
+Fällen auf eine Rückerstattung der Kosten verzichten.
 § 63
 
 Rechtsmittel
 
-Gegen Entscheide, die gestützt auf dieses Reglement ergehen, kann nach den Vorschriften von § 9 des
+1 Gegen Entscheide, die gestützt auf dieses Reglement ergehen, kann nach den Vorschriften von § 9 des
+
 Gesetzes über die Hochschule des Kantons Luzern in der Pädagogischen Hochschule Zentralschweiz vom
 10. September 2001 29 und des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 30 beim
 Bildungs- und Kulturdepartement Verwaltungsbeschwerde geführt werden. 31
-1
 
-2
-
-Die Beschwerdefrist beträgt 20 Tage.
+2 Die Beschwerdefrist beträgt 20 Tage.
 
 § 64
 
@@ -849,8 +767,9 @@ aufgehoben.
 15 Fassung gemäss Änderung vom 29. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 421).
 16 Fassung gemäss Änderung vom 26. September 2006, in Kraft seit dem 1. August 2006 (G 2006 244).
 17 Fassung gemäss Änderung vom 26. September 2006, in Kraft seit dem 1. August 2006 (G 2006 244).
-18 Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003
-89).
+18 Gemäss Beschluss über die Änderung von Reglementen im Zusammenhang mit der Strukturreform BKD vom 15. Januar 2008, in Kraft
+seit dem 20. Januar 2008 (G 2008 18), wurde die Bezeichnung «Bildungs- und Kulturdepartement» durch «Dienststelle Hochschulbildung,
+Kultur und Sport des Bildungs- und Kulturdepartementes» ersetzt.
 19 Fassung gemäss Änderung vom 29. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 421).
 20 Fassung gemäss Änderung vom 29. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 421).
 21 Fassung gemäss Änderung vom 29. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 421).
