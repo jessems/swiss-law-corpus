@@ -4,8 +4,8 @@ sr: "0.741.611.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1933_1933_1933"
 title: "Protocollo del 5 luglio 1978 alla Convenzione relativa al contratto di trasporto internazionale di merci su strada (CMR)"
 lang: "it"
-version: "2005-04-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1933_1933_1933/20050421/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1933_1933_1933-20050421-it-pdf-a.pdf"
+version: "2008-01-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1933_1933_1933/20080122/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1933_1933_1933-20080122-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Conchiuso a Ginevra il 5 luglio 1978
 Adesione della Svizzera con strumento depositato il 10 ottobre 1983
 Entrato in vigore per la Svizzera l’8 gennaio 1984
 
-(Stato 24 maggio 2005)
+(Stato 20 marzo 2008)
 
 Le Parti al presente protocollo,
 Essendo Parti alla Convenzione relativa al contratto di trasporto internazionale di
@@ -198,14 +198,17 @@ In fede di che i sottoscritti, debitamente autorizzati, hanno firmato il present
 
 Contratto di trasporto internazionale (CMR) – Prot.
 
-Campo d'applicazione il 21 aprile 2005
+Campo d’applicazione il 20 marzo 20086
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Albania
+Armenia
 Austria
 Belgio
+Ceca, Repubblica
 Cipro
 Danimarca
 Estonia
@@ -219,11 +222,14 @@ Irlanda
 Italia
 Kirghizistan
 Lettonia
+Libano
 Lituania
 Lussemburgo
 Macedonia
+Malta
+Moldova
 Norvegia
-Paesi Bassi*
+Paesi Bassia
 Portogallo
 Regno Unito
 Gibilterra
@@ -236,11 +242,12 @@ Svizzera*
 Tunisia
 Turchia*
 Turkmenistan
-Ungheria
-Uzbekistan
 
+12 gennaio
+9 giugno
 19 febbraio
 6 giugno
+29 giugno
 2 luglio
 20 maggio
 17 dicembre
@@ -254,9 +261,12 @@ Uzbekistan
 17 settembre
 2 aprile
 14 gennaio
+22 marzo
 17 marzo
 1° agosto
 20 giugno
+21 dicembre
+31 maggio
 31 agosto
 28 gennaio
 22 agosto
@@ -271,15 +281,16 @@ Uzbekistan
 24 gennaio
 2 agosto
 18 settembre
-18 giugno
-27 novembre
 
-*
+6
 
 Entrata in vigore
 
+2007 A
+2006 A
 1981 A
 1983 A
+2006 A
 2003 A
 1980
 1993 A
@@ -293,9 +304,12 @@ Entrata in vigore
 1982 A
 1998 A
 1994 A
+2006 A
 1993 A
 1980
 1997 A
+2007 A
+2007 A
 1984 A
 1986 A
 1989 A
@@ -310,11 +324,12 @@ Entrata in vigore
 1994 A
 1995 A
 1996 A
-1990 A
-1996 A
 
+12 aprile
+7 settembre
 20 maggio
 4 settembre
+27 settembre
 30 settembre
 28 dicembre
 17 marzo
@@ -328,9 +343,12 @@ Entrata in vigore
 16 dicembre
 1° luglio
 14 aprile
+20 giugno
 15 giugno
 28 dicembre
 18 settembre
+20 marzo
+29 agosto
 29 novembre
 28 aprile
 20 novembre
@@ -345,11 +363,12 @@ Entrata in vigore
 24 aprile
 31 ottobre
 17 dicembre
-16 settembre
-25 febbraio
 
+2007
+2006
 1981
 1983
+2006
 2003
 1980
 1994
@@ -363,14 +382,17 @@ Entrata in vigore
 1982
 1998
 1994
+2006
 1993
 1980
 1997
+2008
+2007
 1984
 1986
 1989
-1979
-1979
+1980
+1980
 1987
 1982
 1981
@@ -380,21 +402,43 @@ Entrata in vigore
 1994
 1995
 1996
-1990
-1997
 
-Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della
-Svizzera. I testi francesi e inglesi si possono consultare sul Sito Internet
-dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ od ottenere presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali,
-3003 Berna.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 5
 
 0.741.611.1
 
 Circolazione stadale
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Ungheria
+Uzbekistan
+
+18 giugno
+27 novembre
+
+Entrata in vigore
+
+1990 A
+1996 A
+
+16 settembre
+25 febbraio
+
+1990
+1997
+
+* Riserve e dichiarazioni.
+Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella
+RU. I testi francesi e inglesi si possono consultare sul Sito Internet dell’Organizzazione
+delle Nazioni Unite: http://untreaty.un.org/ od ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+a Il Prot. s’applica al regno in Europa.
 
 Riserve e dichiarazioni
 Svizzera

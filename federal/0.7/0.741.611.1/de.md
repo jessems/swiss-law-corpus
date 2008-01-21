@@ -4,8 +4,8 @@ sr: "0.741.611.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1933_1933_1933"
 title: "Protokoll vom 5. Juli 1978 zum Übereinkommen über den Beförderungsvertrag im internationalen Strassengüterverkehr (CMR)"
 lang: "de"
-version: "2005-04-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1933_1933_1933/20050421/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1933_1933_1933-20050421-de-pdf-a.pdf"
+version: "2008-01-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1933_1933_1933/20080122/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1933_1933_1933-20080122-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Abgeschlossen in Genf am 5. Juli 1978
 Schweizerische Beitrittsurkunde hinterlegt am 10. Oktober 1983
 In Kraft getreten für die Schweiz am 8. Januar 1984
 
-(Stand am 24. Mai 2005)
+(Stand am 20. März 2008)
 
 Die Vertragsparteien dieses Protokolls,
 als Vertragsparteien des am 19. Mai 19562 in Genf beschlossenen Übereinkommens
@@ -172,19 +172,21 @@ Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Proto
 
 4
 
+0.741.611.1
+
 Beförderungsvertrag im internationalen Strassengüterverkehr
 (CMR) – Prot.
 
-0.741.611.1
-
-Geltungsbereich am 21. April 2005
+Geltungsbereich am 20. März 20085
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Albanien
+Armenien
 Belgien
 Dänemark
 Deutschland
@@ -198,10 +200,13 @@ Irland
 Italien
 Kirgisistan
 Lettland
+Libanon
 Litauen
 Luxemburg
+Malta
 Mazedonien
-Niederlande*
+Moldau
+Niederlandea
 Norwegen
 Österreich
 Portugal
@@ -209,6 +214,7 @@ Rumänien*
 Schweden
 Schweiz*
 Spanien
+Tschechische Republik
 Tunesien
 Turkmenistan
 Türkei*
@@ -218,8 +224,11 @@ Vereinigtes Königreich
 Gibraltar
 Guernsey
 Insel Man
-Zypern
 
+12. Januar
+2007 B
+9. Juni
+2006 B
 6. Juni
 1983 B
 20. Mai
@@ -242,12 +251,17 @@ Zypern
 1998 B
 14. Januar
 1994 B
+22. März
+2006 B
 17. März
 1993 B
 1. August
 1980
+21. Dezember 2007 B
 20. Juni
 1997 B
+31. Mai
+2007 B
 28. Januar
 1986 B
 31. August
@@ -264,6 +278,8 @@ Zypern
 1983 B
 11. Oktober
 1982 B
+29. Juni
+2006 B
 24. Januar
 1994 B
 18. September 1996 B
@@ -280,9 +296,10 @@ Zypern
 1986
 19. April
 1982
-2. Juli
-2003 B
 
+12. April
+2007
+7. September 2006
 4. September 1983
 28. Dezember 1980
 28. Dezember 1980
@@ -302,10 +319,16 @@ Zypern
 1998
 14. April
 1994
+20. Juni
+2006
 15. Juni
 1993
 28. Dezember 1980
+20. März
+2008
 18. September 1997
+29. August
+2007
 28. April
 1986
 29. November 1984
@@ -320,6 +343,7 @@ Zypern
 1984
 9. Januar
 1983
+27. September 2006
 24. April
 1994
 17. Dezember 1996
@@ -328,27 +352,49 @@ Zypern
 16. September 1990
 25. Februar
 1997
-28. Dezember 1979
-28. Dezember 1979
+28. Dezember 1980
+28. Dezember 1980
 7. Januar
 1987
 18. Juli
 1982
-30. September 2003
 
-*
+5
 
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
-der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
 
 5
 
 0.741.611.1
 
 Strassenverkehr
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Zypern
+
+2. Juli
+
+a
+
+*
+
+Inkrafttreten
+
+2003 B
+
+30. September 2003
+
+Das Protokoll findet Anwendung auf das Königreich in Europa.
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
+der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 Vorbehalte und Erklärungen
 Schweiz
