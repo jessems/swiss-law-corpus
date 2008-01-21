@@ -4,8 +4,8 @@ sr: "0.741.611.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1933_1933_1933"
 title: "Protocole du 5 juillet 1978 à la Convention relative au contrat de transport international de marchandises par route (CMR)"
 lang: "fr"
-version: "2005-04-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1933_1933_1933/20050421/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1933_1933_1933-20050421-fr-pdf-a.pdf"
+version: "2008-01-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1933_1933_1933/20080122/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1933_1933_1933-20080122-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Conclu à Genève le 5 juillet 1978
 Instrument d’adhésion déposé par la Suisse le 10 octobre 1983
 Entré en vigueur pour la Suisse le 8 janvier 1984
 
-(Etat le 24 mai 2005)
+(Etat le 20 mars 2008)
 
 Les Parties au présent Protocole,
 Etant Parties à la Convention relative au contrat de transport international de marchandises par route (CMR), en date, à Genève, du 19 mai 19561,
@@ -128,8 +128,7 @@ contractante pourra, par notification adressée au Secrétaire général de l’
 des Nations Unies, demander la convocation d’une conférence à l’effet de réviser le
 présent Protocole. Le Secrétaire général notifiera cette demande à toutes les Parties
 contractantes et convoquera une conférence de revision si, dans un délai de quatre
-mois à dater de la notification adressée par lui, le quart au moins des Parties
-contractantes lui signifient leur assentiment à cette demande.
+mois à dater de la notification adressée par lui, le quart au moins des Parties contractantes lui signifient leur assentiment à cette demande.
 
 3
 
@@ -190,13 +189,15 @@ En foi de quoi, les soussignés, à ce dûment autorisés, ont signé le présen
 
 Contrat de transport international de marchandises – prot.
 
-Champ d’application le 21 avril 2005
+Champ d'application le 20 mars 20083
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Albanie
 Allemagne
+Arménie
 Autriche
 Belgique
 Chypre
@@ -213,13 +214,17 @@ Irlande
 Italie
 Kirghizistan
 Lettonie
+Liban
 Lituanie
 Luxembourg
 Macédoine
+Malte
+Moldova
 Norvège
 Ouzbékistan
-Pays-Bas*
+Pays-Basa
 Portugal
+République tchèque
 Roumanie*
 Royaume-Uni
 Gibraltar
@@ -228,10 +233,10 @@ Ile de Man
 Suède
 Suisse*
 Tunisie
-Turkménistan
-Turquie*
 
+12 janvier
 29 septembre
+9 juin
 19 février
 6 juin
 2 juillet
@@ -248,13 +253,17 @@ Turquie*
 17 septembre
 2 avril
 14 janvier
+22 mars
 17 mars
 1er août
 20 juin
+21 décembre
+31 mai
 31 août
 27 novembre
 28 janvier
 22 août
+29 juin
 4 mai
 5 octobre
 5 octobre
@@ -263,14 +272,14 @@ Turquie*
 30 avril
 10 octobre
 24 janvier
-18 septembre
-2 août
 
-*
+3
 
 Entrée en vigueur
 
+2007 A
 1980
+2006 A
 1981 A
 1983 A
 2003 A
@@ -287,13 +296,17 @@ Entrée en vigueur
 1982 A
 1998 A
 1994 A
+2006 A
 1993 A
 1980
 1997 A
+2007 A
+2007 A
 1984 A
 1996 A
 1986 A
 1989 A
+2006 A
 1981
 1979
 1979
@@ -302,10 +315,10 @@ Entrée en vigueur
 1985 A
 1983 A
 1994 A
-1996 A
-1995 A
 
+12 avril
 28 décembre
+7 septembre
 20 mai
 4 septembre
 30 septembre
@@ -322,13 +335,17 @@ Entrée en vigueur
 16 décembre
 1er juillet
 14 avril
+20 juin
 15 juin
 28 décembre
 18 septembre
+20 mars
+29 août
 29 novembre
 25 février
 28 avril
 20 novembre
+27 septembre
 2 août
 28 décembre
 28 décembre
@@ -337,10 +354,10 @@ Entrée en vigueur
 29 juillet
 8 janvier
 24 avril
-17 décembre
-31 octobre
 
+2007
 1980
+2006
 1981
 1983
 2003
@@ -357,21 +374,56 @@ Entrée en vigueur
 1982
 1998
 1994
+2006
 1993
 1980
 1997
+2008
+2007
 1984
 1997
 1986
 1989
+2006
 1981
-1979
-1979
+1980
+1980
 1987
 1982
 1985
 1984
 1994
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+
+5
+
+0.741.611.1
+
+Circulation routière
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Entrée en vigueur
+
+Turkménistan
+Turquie*
+
+18 septembre 1996 A
+2 août
+1995 A
+
+17 décembre
+31 octobre
+
+*
+
+a
+
 1996
 1995
 
@@ -380,12 +432,7 @@ Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont
 RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
 des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit international
 public (DDIP), Section des traités internationaux, 3003 Berne.
-
-5
-
-0.741.611.1
-
-Circulation routière
+Pour le Royaume en Europe
 
 Réserves et déclarations
 Suisse
