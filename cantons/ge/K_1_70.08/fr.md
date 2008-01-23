@@ -3,19 +3,20 @@ jurisdiction: "GE"
 number: "K 1 70.08"
 title: "Règlement sur la protection de l'air"
 lang: "fr"
-version: "2006-12-21"
-source: "https://www.lexfind.ch/tolv/173067/fr"
+version: "2008-01-24"
+source: "https://www.lexfind.ch/tolv/173069/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31202"
 format: "pdf"
 ---
 
 Règlement sur la protection de l'air
+(RPAir)
 
 K 1 70.08
 
 Tableau historique
 du 19 juin 2002
-(Entrée en vigueur :1 er août 2002)
+(Entrée en vigueur :1er août 2002)
 
 Le CONSEIL D'ETAT de la République et canton de Genève,
 vu la loi fédérale sur la protection de l'environnement du 7 octobre 1983 (LPE, ci-après : loi fédérale);
@@ -94,10 +95,10 @@ l'installation pour la durée de l'assainissement.
 
 Section 3 Autorités compétentes
 Art. 10 Installations stationnaires destinées au chauffage
+
 Installations nouvelles
 
 1 Les installateurs ont l'obligation d'annoncer toute nouvelle installation destinée au chauffage à l'inspection cantonale du feu et de la sécurité.
-
 2 Lorsque l'installation est d'une puissance calorifique inférieure à 350 kW, l'inspection cantonale du feu et de la sécurité procède au contrôle de la limitation préventive des émissions.
 3 Lorsque l'installation nouvelle est d'une puissance calorifique supérieure à 350 kW, l'inspection cantonale du feu et de la sécurité transmet le dossier au service cantonal de protection
 de l'air qui délivre l'autorisation, procède au contrôle de la limitation préventive des émissions et le cas échéant ordonne l'assainissement.
@@ -128,13 +129,13 @@ a) de vérifier l'exonération de la taxe pour les quantités négligeables ains
 b) de vérifier les bilans de composés organiques volatiles pour les détenteurs désirant bénéficier d'une exonération de la taxe en vertu de l'article 35a, alinéa 3, lettre c, ou alinéa
 4 de la loi fédérale ou d'une autorisation liée à une procédure d'engagement formel selon l'article 21 de l'ordonnance fédérale sur la taxe d'incitation sur les composés
 organiques volatils (art. 10 OCOV).
-c) de statuer sur l'établissement des bilans de composés organiques volatils (art. 10, al. 5 OCOV).
+c) de statuer sur l'établissement des bilans de composés organiques volatils (art. 10, al. 5, OCOV).
 d) de statuer sur les procédures d'engagement formel (art. 21 OCOV).
 3 En cas d'émissions importantes, il requiert un préavis du SCPA.
 
 Chapitre III Immissions
 Art. 15 Détermination et appréciation des immissions
-1 Le service scientifique de l'environnement surveille l'état et l'évolution de la pollution de l'air sur le territoire cantonal; il détermine notamment l'intensité des immissions.
+1 Le service cantonal de protection de l'air surveille l'état et l'évolution de la pollution de l'air sur le territoire cantonal; il détermine notamment l'intensité des immissions. (4)
 2 Pour cela, il effectue les relevés, les mesures et les calculs de dispersion nécessaires et apprécie si les immissions mesurées sont excessives en regard des valeurs limites fixées par
 l'ordonnance (art. 2, al. 5 OPair, annexe 7) et au sens de l'article 3, alinéa 7, du présent règlement.
 Art. 16 Prévisions sur les immissions pour les installations stationnaires et les infrastructures destinées aux transports
@@ -182,9 +183,9 @@ g) un représentant de la Ville de Genève;
 h) un représentant de l'association des communes genevoises.
 Art. 21 Suivi du plan de mesures
 1 Par suivi du plan de mesures, on entend la surveillance de la mise en oeuvre et de l'exécution des plans de mesures par les autorités cantonales et communales compétentes, ainsi
+
 que la coordination des mesures du canton avec celles de la Confédération, des cantons voisins et des régions frontalières.
 2 Le service cantonal de protection de l'air est en charge de la coordination du suivi du plan de mesures. Il assure la présidence de la commission de suivi.
-
 3 Les départements et services de l'administration cantonale ainsi que les établissements de droit public chargés de l'exécution (art. 32, al. 1, lettre g, OPair) fournissent annuellement
 au service cantonal de protection de l'air les bilans de la mise en oeuvre des mesures dont ils ont la charge.
 4 Le service cantonal de protection de l'air prépare à l'intention du Conseil d'Etat :
@@ -255,14 +256,15 @@ Entrée en vigueur
 30.05.2006
 22.08.2006
 13.12.2006
+16.01.2008
 
 30.05.2006
 01.09.2006
 21.12.2006
+24.01.2008
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (20/b)
 2. n.t. : 22
 3. n. : 18A, 18B
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+4. n.t. : 15/1
