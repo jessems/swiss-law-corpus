@@ -4,8 +4,8 @@ sr: "0.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307"
 title: "Convenzione del 10 dicembre 1984 contro la tortura ed altre pene o trattamenti crudeli, inumani o degradanti"
 lang: "it"
-version: "2006-07-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20060707/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20060707-it-pdf-a.pdf"
+version: "2008-01-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20080125/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20080125-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 6 ottobre 19862
 Istrumento di ratificazione depositato dalla Svizzera il 2 dicembre 1986
 Entrata in vigore per la Svizzera il 26 giugno 1987
 
-(Stato 25 luglio 2006)
+(Stato 25 gennaio 2008)
 
 Gli Stati Parte della presente Convenzione,
 considerato che, conformemente ai principi proclamati nella Carta delle Nazioni
@@ -125,9 +125,9 @@ conformemente alle leggi nazionali.
 Art. 6
 1. Ogni Stato Parte sul cui territorio si trovi una persona sospettata di aver commesso un reato di cui all’articolo 4, se ritiene che le circostanze lo giustificano e dopo
 aver esaminato tutte le informazioni a sua disposizione, provvede alla sua detenzione
-o prende qualsiasi altro provvedimento giuridico necessario per assicurarne la
-presenza. Tale detenzione e tali provvedimenti devono essere conformi alla legislazione del suddetto Stato e possono essere mantenuti soltanto entro i termini necessari
-al promovimento di un procedimento penale o di estradizione.
+o prende qualsiasi altro provvedimento giuridico necessario per assicurarne la presenza. Tale detenzione e tali provvedimenti devono essere conformi alla legislazione
+del suddetto Stato e possono essere mantenuti soltanto entro i termini necessari al
+promovimento di un procedimento penale o di estradizione.
 2. Il suddetto Stato procede immediatamente ad un’inchiesta preliminare per stabilire i fatti.
 3. Qualsiasi persona detenuta in applicazione del paragrafo 1 del presente articolo
 può comunicare immediatamente con il più vicino rappresentante qualificato dello
@@ -304,6 +304,10 @@ qualsiasi nuovo provvedimento preso e qualunque altro rapporto richiesto dal Com
 3. Ogni rapporto è esaminato dal Comitato che può fare i commenti di carattere
 generale che ritiene opportuni e che trasmette allo Stato Parte interessato.
 Quest’ultimo può comunicare, in risposta al Comitato, qualsiasi osservazione giudicata utile.
+4. Il Comitato può, a sua discrezione, decidere di riprodurre nel rapporto annuale
+redatto conformemente all’articolo 24 qualsiasi commento formulato in virtù del
+paragrafo 3 del presente articolo, unito alle osservazioni ricevute in proposito dallo
+Stato Parte interessato. Il Comitato, qualora lo Stato Parte interessato lo richieda,
 
 7
 
@@ -311,10 +315,6 @@ Quest’ultimo può comunicare, in risposta al Comitato, qualsiasi osservazione 
 
 Diritti dell’uomo e libertà fondamentali
 
-4. Il Comitato può, a sua discrezione, decidere di riprodurre nel rapporto annuale
-redatto conformemente all’articolo 24 qualsiasi commento formulato in virtù del
-paragrafo 3 del presente articolo, unito alle osservazioni ricevute in proposito dallo
-Stato Parte interessato. Il Comitato, qualora lo Stato Parte interessato lo richieda,
 può anche riprodurre il rapporto presentato secondo il disposto dei paragrafo 1 del
 presente articolo.
 Art. 20
@@ -349,24 +349,20 @@ riconoscimento, per quanto lo riguarda, della competenza del Comitato. Il Comita
 non riceve alcuna comunicazione concernente uno Stato Parte che non abbia fatto
 tale dichiarazione. La seguente procedura si applica alle comunicazioni ricevute in
 virtù del presente articolo:
+a)
 
 8
+
+uno Stato Parte della presente Convenzione, qualora ritenga che un altro Stato ugualmente Parte della Convenzione non ne applichi le disposizioni, può
+richiamare, con comunicazione scritta, l’attenzione di tale Stato sulla questione. Lo Stato destinatario, entro un termine di tre mesi a partire dalla data
+del ricevimento della comunicazione, fa pervenire allo Stato d’invio spiegazioni o altre dichiarazioni scritte che delucidano la questione e che devono
 
 Tortura ed altre pene o trattamenti crudeli, inumani o degradanti
 
 0.105
 
-a)
-
-uno Stato Parte della presente Convenzione, qualora ritenga che un altro
-Stato ugualmente Parte della Convenzione non ne applichi le disposizioni,
-può richiamare, con comunicazione scritta, l’attenzione di tale Stato sulla
-questione. Lo Stato destinatario, entro un termine di tre mesi a partire dalla
-data del ricevimento della comunicazione, fa pervenire allo Stato d’invio
-spiegazioni o altre dichiarazioni scritte che delucidano la questione e che
-devono contenere, per quanto possibile e utile, indicazioni sulle norme
-procedurali e sui rimedi giuridici già esperiti, pendenti o proponibili;
-
+contenere, per quanto possibile e utile, indicazioni sulle norme procedurali e
+sui rimedi giuridici già esperiti, pendenti o proponibili;
 b)
 
 se, entro un termine di sei mesi a partire dalla data di ricevimento della
@@ -377,13 +373,11 @@ Comitato ed una all’altro Stato interessato;
 
 c)
 
-il Comitato può conoscere di una controversia sottopostagli in virtù del
-presente articolo unicamente dopo essersi assicurato che tutti i ricorsi interni
+il Comitato può conoscere di una controversia sottopostagli in virtù del presente articolo unicamente dopo essersi assicurato che tutti i ricorsi interni
 disponibili sono stati esperiti ed esauriti, conformemente ai principi di diritto
 internazionale generalmente riconosciuti. Tale norma non si applica ai casi
 in cui i procedimenti di ricorso superano termini ragionevoli né ai casi in cui
-è poco probabile che essi diano soddisfazione alla persona vittima della
-violazione della presente Convenzione;
+è poco probabile che essi diano soddisfazione alla persona vittima della violazione della presente Convenzione;
 
 d)
 
@@ -404,9 +398,7 @@ tutte le informazioni pertinenti;
 
 g)
 
-gli Stati Parte interessati di cui al capoverso b) hanno il diritto di farsi
-rappresentare durante l’esame della controversia da parte del Comitato e di
-formulare osservazioni oralmente o per iscritto, o in entrambe le forme;
+gli Stati Parte interessati di cui al capoverso b) hanno il diritto di farsi rappresentare durante l’esame della controversia da parte del Comitato e di formulare osservazioni oralmente o per iscritto, o in entrambe le forme;
 
 h)
 
@@ -420,17 +412,19 @@ alle disposizioni del capoverso e), si limita, nella redazione del rapporto, ad 
 ed i processi verbali delle osservazioni orali degli Stati Parte interessati
 sono uniti al rapporto.
 Per ogni controversia, il rapporto è comunicato agli Stati Parte interessati.
-9
-
-0.105
-
-Diritti dell’uomo e libertà fondamentali
 
 2. Le disposizioni del presente articolo entreranno in vigore quando cinque Stati
 Parte della presente Convenzione avranno fatto la dichiarazione prevista al paragrafo
 1 del presente articolo. Lo Stato Parte deposita la suddetta dichiarazione presso il
 Segretario generale dell’Organizzazione delle Nazioni Unite che ne trasmette copia
 agli altri Stati Parte. La dichiarazione può essere ritirata in ogni momento tramite
+
+9
+
+0.105
+
+Diritti dell’uomo e libertà fondamentali
+
 una notifica indirizzata al Segretario generale. Tale ritiro non pregiudica l’esame di
 qualsiasi questione inerente ad una comunicazione già trasmessa in virtù del presente articolo; nessun’altra comunicazione di uno Stato Parte è ricevuta in virtù del
 presente articolo dopo che il Segretario generale avrà ricevuto la notifica del ritiro, a
@@ -442,8 +436,8 @@ ed esaminare le comunicazioni presentate da, o per conto di, privati soggetti al
 giurisdizione che sostengano di essere vittima di una violazione, commessa da uno
 Stato Parte, delle disposizioni della Convenzione. Il Comitato non riceve alcuna
 comunicazione concernente uno Stato Parte che non abbia fatto tale dichiarazione.
-2. Il Comitato dichiara irricevibile ogni comunicazione presentata in virtù del
-presente articolo che sia anonima, o che ritenga abusiva rispetto al diritto di presentare tali comunicazioni o incompatibile con le disposizioni della presente Convenzione.
+2. Il Comitato dichiara irricevibile ogni comunicazione presentata in virtù del presente articolo che sia anonima, o che ritenga abusiva rispetto al diritto di presentare
+tali comunicazioni o incompatibile con le disposizioni della presente Convenzione.
 3. Fatte salve le disposizioni del paragrafo 2, il Comitato richiama su ogni comunicazione sottopostagli l’attenzione dello Stato Parte della presente Convenzione che
 abbia fatto una dichiarazione in virtù del paragrafo 1 e che, a quanto si afferma, ha
 violato una qualunque delle disposizioni della Convenzione. Durante i sei mesi
@@ -468,18 +462,17 @@ della presente Convenzione.
 6. Il Comitato, quando esamina le comunicazioni previste nel presente articolo, si
 riunisce a porte chiuse.
 7. Il Comitato comunica le sue constatazioni allo Stato Parte interessato e al privato.
-
+8. Le disposizioni del presente articolo entreranno in vigore quando cinque Stati
+Parte della presente Convenzione avranno fatto la dichiarazione prevista nel paragrafo 1 del presente articolo. Lo Stato Parte deposita la suddetta dichiarazione presso il
+Segretario generale dell’Organizzazione delle Nazioni Unite che ne trasmette copia
+agli Stati Parte. Una dichiarazione può essere ritirata in ogni momento tramite una
+notifica indirizzata al Segretario generale. Tale ritiro non pregiudica l’esame di
 10
 
 Tortura ed altre pene o trattamenti crudeli, inumani o degradanti
 
 0.105
 
-8. Le disposizioni del presente articolo entreranno in vigore quando cinque Stati
-Parte della presente Convenzione avranno fatto la dichiarazione prevista nel paragrafo 1 del presente articolo. Lo Stato Parte deposita la suddetta dichiarazione presso il
-Segretario generale dell’Organizzazione delle Nazioni Unite che ne trasmette copia
-agli Stati Parte. Una dichiarazione può essere ritirata in ogni momento tramite una
-notifica indirizzata al Segretario generale. Tale ritiro non pregiudica l’esame di
 qualsiasi questione inerente ad una comunicazione già trasmessa in virtù del presente articolo; nessun’altra comunicazione presentata da, o per conto di, un privato è
 ricevuta in virtù del presente articolo dopo che il Segretario generale abbia ricevuto
 la notifica dei ritiro a meno che lo Stato Parte interessato non abbia fatto una nuova
@@ -505,6 +498,10 @@ strumento d’adesione presso il Segretario generale dell’Organizzazione delle
 Art. 27
 1. La presente Convenzione entrerà in vigore il trentesimo giorno successivo alla
 data del deposito del ventesimo strumento di ratifica o di adesione presso il Segretario generale dell’Organizzazione delle Nazioni Unite.
+2. La Convenzione, per ogni Stato che la ratificherà o vi aderirà dopo il deposito del
+ventesimo strumento di ratifica o di adesione, entrerà in vigore il trentesimo giorno
+successivo alla data di deposito, da parte di questo Stato, dello strumento di ratifica o
+di adesione.
 
 11
 
@@ -512,10 +509,6 @@ data del deposito del ventesimo strumento di ratifica o di adesione presso il Se
 
 Diritti dell’uomo e libertà fondamentali
 
-2. La Convenzione, per ogni Stato che la ratificherà o vi aderirà dopo il deposito del
-ventesimo strumento di ratifica o di adesione, entrerà in vigore il trentesimo giorno
-successivo alla data di deposito, da parte di questo Stato, dello strumento di ratifica o
-di adesione.
 Art. 28
 1. Ogni Stato può, al momento della firma o della ratifica della presente Convenzione, o della sua adesione, dichiarare di non riconoscere la competenza attribuita al
 Comitato ai sensi dell’articolo 20.
@@ -546,6 +539,12 @@ alla data della richiesta di arbitrato, le parti non siano giunte ad un accordo
 sull’organizzazione dell’arbitrato, ciascuna di esse può sottoporre la controversia
 alla Corte Internazionale di Giustizia tramite deposito di una domanda conforme allo
 Statuto della Corte.
+2. Ogni Stato può, al momento della firma o della ratifica della presente Convenzione, o della sua adesione, dichiarare di non considerarsi vincolato dalle disposizioni
+del paragrafo 1 del presente articolo. Gli altri Stati Parte non sono vincolati da tali
+disposizioni nei confronti di ogni Stato Parte che abbia formulato tale riserva.
+3. Ogni Stato Parte che ha formulato una riserva conformemente alle disposizioni
+del paragrafo 2 del presente articolo può ritirarla in ogni momento tramite una
+notifica indirizzata al Segretario Generale dell’Organizzazione delle Nazioni Unite.
 
 12
 
@@ -553,15 +552,10 @@ Tortura ed altre pene o trattamenti crudeli, inumani o degradanti
 
 0.105
 
-2. Ogni Stato può, al momento della firma o della ratifica della presente Convenzione, o della sua adesione, dichiarare di non considerarsi vincolato dalle disposizioni
-del paragrafo 1 del presente articolo. Gli altri Stati Parte non sono vincolati da tali
-disposizioni nei confronti di ogni Stato Parte che abbia formulato tale riserva.
-3. Ogni Stato Parte che ha formulato una riserva conformemente alle disposizioni
-del paragrafo 2 del presente articolo può ritirarla in ogni momento tramite una
-notifica indirizzata al Segretario Generale dell’Organizzazione delle Nazioni Unite.
 Art. 31
 1. Uno Stato Parte può denunciare la presente Convenzione tramite notifica scritta
-indirizzata al Segretario generale dell’Organizzazione delle Nazioni Unite. La denuncia ha effetto un anno dopo la data in cui il Segretario generale ha ricevuto la
+indirizzata al Segretario generale dell’Organizzazione delle Nazioni Unite. La
+denuncia ha effetto un anno dopo la data in cui il Segretario generale ha ricevuto la
 notifica.
 2. Tale denuncia non svincola lo Stato Parte dagli obblighi che gli incombono in
 virtù della presente Convenzione in ciò che concerne qualsiasi atto o omissione
@@ -602,7 +596,7 @@ copia certificata conforme a tutti gli Stati.
 
 Diritti dell’uomo e libertà fondamentali
 
-Campo d’applicazione il 7 luglio 20064
+Campo d'applicazione il 25 gennaio 20084
 Stati partecipanti
 
 Ratifica
@@ -615,6 +609,7 @@ di ratificazione (F)
 Afghanistan*
 Albania
 Algeria
+Andorra
 Antigua e Barbuda
 Arabia Saudita*
 Argentina
@@ -639,16 +634,20 @@ Cambogia
 Camerun
 Canada
 Capo Verde
+Ceca, Repubblica
 Ciad
 Cile*
 Cina*
 Hong Konga
 Macaob
 Cipro
+Colombia
+Congo (Brazzaville)
 
 1° aprile
 11 maggio
 12 settembre
+22 settembre
 19 luglio
 23 settembre
 24 settembre
@@ -673,12 +672,15 @@ Cipro
 19 dicembre
 24 giugno
 4 giugno
+22 febbraio
 9 giugno
 30 settembre
 4 ottobre
 6 giugno
 13 dicembre
 18 luglio
+8 dicembre
+30 luglio
 
 4
 
@@ -689,6 +691,7 @@ Entrata in vigore
 1987
 1994 A
 1989
+2006
 1993 A
 1997 A
 1986
@@ -713,16 +716,20 @@ Entrata in vigore
 1986 A
 1987
 1992 A
+1993 S
 1995 A
 1988
 1988
 1997
 1999
 1991
+1987
+2003 A
 
 26 giugno
 10 giugno
 12 ottobre
+22 ottobre
 18 agosto
 23 ottobre
 26 giugno
@@ -747,16 +754,23 @@ Entrata in vigore
 26 giugno
 24 luglio
 4 luglio
+1° gennaio
 9 luglio
-30 ottobre
+10 ottobre
 3 novembre
 1° luglio
 20 dicembre
 17 agosto
+7 gennaio
+29 agosto
+
+Una versione aggiornata del campo di applicazione è pubblicata sul sito Internet del
+DFAE: http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html
 
 1987
 1994
 1989
+2006
 1993
 1997
 1987
@@ -781,15 +795,15 @@ Entrata in vigore
 1987
 1987
 1992
+1993
 1995
 1988
 1988
 1997
 1999
 1991
-
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del DFAE
-(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+1988
+2003
 
 0.105
 
@@ -804,14 +818,12 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
-Colombia
-Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Sud)
 Costa Rica
-Croazia
+Côte d'Ivoire
+Croazia*
 Cuba*
-Côte d’Ivoire
 Danimarca**
 Ecuador*
 Egitto
@@ -842,15 +854,19 @@ Italia
 Kazakstan
 Kenya
 Kirghizistan
+Kuwait*
+Lesotho
+Lettonia
+Libano
+Liberia
+Libia
 
-8 dicembre
-30 luglio
 18 marzo
 9 gennaio
 11 novembre
+18 dicembre
 12 ottobre
 17 maggio
-18 dicembre
 27 maggio
 30 marzo
 25 giugno
@@ -881,17 +897,21 @@ Kirghizistan
 26 agosto
 21 febbraio
 5 settembre
+8 marzo
+12 novembre
+14 aprile
+5 ottobre
+22 settembre
+16 maggio
 
 Entrata in vigore
 
-1987
-2003 A
 1996 A
 1995 A
 1993
+1995 A
 1992 S
 1995
-1995 A
 1987
 1988
 1986 A
@@ -922,15 +942,19 @@ Entrata in vigore
 1998 A
 1997 A
 1997 A
+1996 A
+2001 F
+1992 A
+2000
+2004 A
+1989 A
 
-7 gennaio
-29 agosto
 17 aprile
 8 febbraio
 11 dicembre
+17 gennaio
 8 ottobre
 16 giugno
-17 gennaio
 26 giugno
 29 aprile
 26 giugno
@@ -961,15 +985,19 @@ Entrata in vigore
 25 ottobre
 23 marzo
 5 ottobre
+7 aprile
+12 dicembre
+14 maggio
+4 novembre
+22 ottobre
+15 giugno
 
-1988
-2003
 1996
 1995
 1993
+1996
 1991
 1995
-1996
 1987
 1988
 1987
@@ -1000,7 +1028,12 @@ Entrata in vigore
 1998
 1997
 1997
-
+1996
+2001
+1992
+2000
+2004
+1989
 15
 
 0.105
@@ -1016,12 +1049,6 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
-Kuwait*
-Lesotho
-Lettonia
-Libano
-Liberia
-Libia
 Liechtenstein
 Lituania
 Lussemburgo* **
@@ -1038,6 +1065,7 @@ Messico
 Moldova
 Monaco*
 Mongolia
+Montenegro
 Mozambico
 Namibia
 Nauru
@@ -1047,20 +1075,22 @@ Niger
 Nigeria
 Norvegia**
 Nuova Zelanda*
-Paesi Bassi* **
+Paesi Bassi* ** c
 Antille olandesi
 Aruba
 Panama*
 Paraguay
 Perù
 Polonia
+Portogallo
+Qatar*
+Regno Unito*
+Anguilla
+Bermuda
+Gibilterra
+gruppo Pitcairn (Ducie, Oeno,
+Henderson e Pitcairn)*
 
-8 marzo
-12 novembre
-14 aprile
-5 ottobre
-22 settembre
-16 maggio
 2 novembre
 1° febbraio
 29 settembre
@@ -1077,6 +1107,7 @@ Polonia
 28 novembre
 6 dicembre
 24 gennaio
+23 ottobre
 14 settembre
 28 novembre
 12 novembre
@@ -1093,17 +1124,13 @@ Polonia
 12 marzo
 7 luglio
 26 luglio
+9 febbraio
+11 gennaio
+8 dicembre
+8 dicembre
+8 dicembre
+8 dicembre
 
-16
-
-Entrata in vigore
-
-1996 A
-2001 F
-1992 A
-2000
-2004 A
-1989 A
 1990
 1996 A
 1987
@@ -1120,6 +1147,7 @@ Entrata in vigore
 1995 A
 1991 A
 2002 A
+2006 S
 1999 A
 1994 A
 2001
@@ -1136,17 +1164,17 @@ Entrata in vigore
 1990
 1988
 1989
+1989
+2000 A
+1988
+1988
+1992
+1988
 
-7 aprile
-12 dicembre
-14 maggio
-4 novembre
-22 ottobre
-15 giugno
 2 dicembre
 2 marzo
 29 ottobre
-17 settembre
+17 novembre
 12 gennaio
 11 luglio
 20 maggio
@@ -1159,6 +1187,7 @@ Entrata in vigore
 28 dicembre
 5 gennaio
 23 febbraio
+3 giugno
 14 ottobre
 28 dicembre
 11 dicembre
@@ -1175,13 +1204,13 @@ Entrata in vigore
 11 aprile
 6 agosto
 25 agosto
+11 marzo
+10 febbraio
+7 gennaio
+7 gennaio
+8 dicembre
+7 gennaio
 
-1996
-2001
-1992
-2000
-2004
-1989
 1990
 1996
 1987
@@ -1198,6 +1227,7 @@ Entrata in vigore
 1995
 1992
 2002
+2006
 1999
 1994
 2001
@@ -1214,6 +1244,24 @@ Entrata in vigore
 1990
 1988
 1989
+1989
+2000
+1989
+1989
+1992
+1989
+
+8 dicembre
+
+1988
+
+7 gennaio
+
+1989
+
+16
+
+Entrata in vigore
 
 0.105
 
@@ -1228,68 +1276,91 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Guernesey
+8 dicembre
+Isola di Man
+8 dicembre
+Isole Caimane
+8 dicembre
+Isole Falkland
+8 dicembre
+Isole Turche e Caicos
+8 dicembre
+Isole Vergini britanniche*
+8 dicembre
+Jersey
+8 dicembre
+Montserrat
+8 dicembre
+Sant'Elena e dipendenze (Ascension e Tristan da Cunha)*
+8 dicembre
+Romania
+18 dicembre
+Russia
+3 marzo
+Saint Vincent e Grenadine
+1° agosto
+San Marino
+27 novembre
+Santa Sede*
+26 giugno
+Seicelle*
+5 maggio
+Senegal
+21 agosto
+Serbia
+12 marzo
+Sierra Leone
+25 aprile
+Siria*
+19 agosto
+Slovacchia
+28 maggio
+Slovenia
+16 luglio
+Somalia
+24 gennaio
+Spagna**
+21 ottobre
+Sri Lanka
+3 gennaio
+Stati Uniti*
+21 ottobre
+Sudafrica*
+10 dicembre
+Svezia**
+8 gennaio
+Svizzera
+2 dicembre
+Swaziland
+26 marzo
+Tagikistan
+11 gennaio
+Thailandia*
+2 ottobre
+Timor-Leste
+16 aprile
+Togo*
+18 novembre
+Tunisia*
+23 settembre
+2 agosto
+Turchia*
+Turkmenistan
+25 giugno
+Ucraina
+24 febbraio
+Uganda
+3 novembre
+Ungheria
+15 aprile
+Uruguay
+24 ottobre
+Uzbekistan
+28 settembre
+
 Entrata in vigore
 
-Portogallo
-Qatar*
-Regno Unito*
-Anguilla
-Bermuda
-Gibilterra
-Guernesey
-Isola di Man
-Isole Caimane
-Isole Falkland
-Isole Turche e Caicos
-Isole Vergini britanniche
-Jersey
-Montserrat
-Sant’Elena e dipendenze
-(Ascension e Tristan
-da Cunha)
-gruppo Pitcairn (Ducie, Oeno,
-Henderson e Pitcairn)
-Repubblica Ceca
-Romania
-Russia
-Saint Vincent e Grenadine
-Santa Sede*
-Seicelle*
-Senegal
-Serbia
-Sierra Leone
-Siria*
-Slovacchia
-Slovenia
-Somalia
-Spagna**
-Sri Lanka
-Stati Uniti*
-Sudafrica*
-Svezia**
-Svizzera
-
-9 febbraio
-11 gennaio
-8 dicembre
-8 dicembre
-8 dicembre
-8 dicembre
-8 dicembre
-8 dicembre
-8 dicembre
-8 dicembre
-8 dicembre
-8 dicembre
-8 dicembre
-8 dicembre
-
-1989
-2000 A
-1988
-1988
-1992
-1988
 1992
 1988
 1988
@@ -1299,12 +1370,6 @@ Svizzera
 1992
 1988
 
-11 marzo
-10 febbraio
-7 gennaio
-7 gennaio
-8 dicembre
-7 gennaio
 8 dicembre
 8 dicembre
 7 gennaio
@@ -1314,12 +1379,6 @@ Svizzera
 8 dicembre
 7 gennaio
 
-1989
-2000
-1989
-1989
-1992
-1989
 1992
 1988
 1989
@@ -1329,40 +1388,11 @@ Svizzera
 1992
 1989
 
-8 dicembre
-
 1988
-
-7 gennaio
-
-1989
-
-8 dicembre
-22 febbraio
-18 dicembre
-3 marzo
-1° agosto
-26 giugno
-5 maggio
-21 agosto
-12 marzo
-25 aprile
-19 agosto
-28 maggio
-16 luglio
-24 gennaio
-21 ottobre
-3 gennaio
-21 ottobre
-10 dicembre
-8 gennaio
-2 dicembre
-
-1988
-1993 S
 1990 A
 1987
 2001 A
+2006
 2002 A
 1992 A
 1986
@@ -1378,49 +1408,78 @@ Svizzera
 1998
 1986
 1986
+2004 A
+1995 A
+2007 A
+2003 A
+1987
+1988
+1988
+1999 A
+1987
+1986 A
+1987
+1986
+1995 A
 
 7 gennaio
-1° gennaio
-17 gennaio
-26 giugno
-31 agosto
-26 luglio
-4 giugno
-26 giugno
-27 aprile
-25 maggio
-18 settembre
-1° gennaio
-15 agosto
-23 febbraio
-20 novembre
-2 febbraio
-20 novembre
-9 gennaio
-26 giugno
-26 giugno
-
 1989
-1993
+17 gennaio
 1991
+26 giugno
 1987
+31 agosto
 2001
+27 dicembre 2006
+26 luglio
 2002
+4 giugno
 1992
+26 giugno
 1987
+27 aprile
 1992
+25 maggio
 2001
-2004
+18 settembre 2004
+1° gennaio 1993
+15 agosto
 1993
-1993
+23 febbraio
 1990
-1987
+20 novembre 1987
+2 febbraio
 1994
-1994
+20 novembre 1994
+9 gennaio
 1999
+26 giugno
 1987
+26 giugno
 1987
-
+25 aprile
+2004
+10 febbraio
+1995
+1° novembre 2007
+16 maggio
+2003
+18 dicembre 1987
+23 ottobre
+1988
+1° settembre 1988
+25 luglio
+1999
+26 giugno
+1987
+26 giugno
+1987
+26 giugno
+1987
+26 giugno
+1987
+28 ottobre
+1995
 17
 
 0.105
@@ -1436,34 +1495,10 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
-Swaziland
-Tagikistan
-Timor-Leste
-Togo
-Tunisia
-Turchia*
-Turkmenistan
-Ucraina
-Uganda
-Ungheria
-Uruguay
-Uzbekistan
 Venezuela
 Yemen
 Zambia
 
-26 marzo
-11 gennaio
-16 aprile
-18 novembre
-23 settembre
-2 agosto
-25 giugno
-24 febbraio
-3 novembre
-15 aprile
-24 ottobre
-28 settembre
 29 luglio
 5 novembre
 7 ottobre
@@ -1475,81 +1510,48 @@ a
 
 b
 
+c
+
 18
 
 Entrata in vigore
 
-2004 A
-1995 A
-2003 A
-1987
-1988
-1988
-1999 A
-1987
-1986 A
-1987
-1986
-1995 A
 1991
 1991 A
 1998 A
 
-25 aprile
-10 febbraio
-16 maggio
-18 dicembre
-23 ottobre
-1° settembre
-25 luglio
-26 giugno
-26 giugno
-26 giugno
-26 giugno
-28 ottobre
 28 agosto
 5 dicembre
 6 novembre
 
-2004
-1995
-2003
-1987
-1988
-1988
-1999
-1987
-1987
-1987
-1987
-1995
 1991
 1991
 1998
 
 Riserve e dichiarazioni.
 Obiezioni.
-Le riserve, dichiarazioni e obiezioni, non sono pubblicate nella RU. I testi francese e
-inglese possono essere consultati sul sito internet dell’Organizzazione delle Nazioni
-Unite: http://untreaty.un.org/ oppure ottenuti presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-Dall’8 ott. 1992 al 30 giu. 1997, la Convenzione era applicabile a Hong Kong in base a
+Le riserve e dichiarazioni non sono pubblicate nella RU. I testi originali si possono
+consultare sotto: www.untreaty.un.org/ od ottenere presso il DDIP/DFAE, Sezione trattati
+internazionali, 3003 Berna.
+Dall’8 ott. 1992 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a
 una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong
 è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare
-Cinese. In virtù della dichiarazione cinese del 6 giu. 1997, la Convenzione è applicabile
-anche alla RAS Hong Kong dal 1° lug. 1997.
-Dal 28 giu. 1999 al 19 dic. 1999, la Convenzione era applicabile a Macao in base a una
+Cinese. In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche
+alla RAS Hong Kong dal 1° lug. 1997.
+Dal 28 giu. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una
 dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata
 una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù
-della dichiarazione cinese, la Convenzione è applicabile anche alla RAS Macao
-dal 20 dic. 1999.
+della dichiarazione cinese, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999.
+Al Regno in Europa.
 
 Tortura ed altre pene o trattamenti crudeli, inumani o degradanti
 
 0.105
 
-Stati che hanno dichiarato di riconoscere la competenza del Comitato contro la
-tortura, conformemente agli articoli 21 e 22 della Convenzione
+Stati che hanno dichiarato di riconoscere la competenza del Comitato
+contro la tortura, conformemente agli articoli 21 e 22
+della Convenzione
+Andorra
 Algeria
 Argentina
 Australia
@@ -1587,8 +1589,10 @@ Liechtenstein
 
 Lussemburgo
 Malta
+Marocco
 Messico
 Monaco
+Montenegro
 Norvegia
 Nuova Zelanda
 Paesi Bassi
