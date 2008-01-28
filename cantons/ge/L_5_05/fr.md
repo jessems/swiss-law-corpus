@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 lang: "fr"
-version: "2007-01-27"
-source: "https://www.lexfind.ch/tolv/171234/fr"
+version: "2008-01-29"
+source: "https://www.lexfind.ch/tolv/171235/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31020"
 format: "pdf"
 ---
@@ -1279,7 +1279,7 @@ constructions provisoires, ceci pour autant que les aménagements en faveur des 
 n'entraînent pas de frais disproportionnés.
 3 Dans les nouveaux immeubles de logements bénéficiant de l'aide des pouvoirs publics, mis au bénéfice des
 normes de la zone de développement, il peut être exigé qu'un certain nombre de logements soient conçus
-pour des utilisateurs handicapés – notamment pour des personnes qui se déplacent en fauteuil roulant – ou
+pour des utilisateurs handicapés - notamment pour des personnes qui se déplacent en fauteuil roulant - ou
 soient facilement adaptables à leurs besoins.
 4 En outre, le département peut ordonner l'adaptation de bâtiments ou d'installations existants, plus
 
@@ -1316,20 +1316,21 @@ distants jusqu'à 1,20 m du bord d'une voie publique ou privée. Il peut, en out
 végétation.
 
 Titre III Economies d'énergie
-Art. 113 Principe
+Art. 113 Principes(40)
 1 Les constructions doivent être conçues et maintenues de manière que l'énergie nécessaire à leur fonction
 soit utilisée économiquement et rationnellement.
-
+2 Les constructions de bâtiments publics doivent être conçues et maintenues de manière à satisfaire à un
+standard de haute performance énergétique arrêté par le Conseil d'Etat.(40)
 Réduction des déperditions d'énergie
 
-2 Lors de nouvelles constructions, des mesures sont prises afin de limiter les déperditions d'énergie.
+3 Lors de nouvelles constructions, des mesures sont prises afin de limiter les déperditions d'énergie.(40)
 Isolation thermique
 
-3 A cet effet, l'enveloppe extérieure des constructions neuves, régulièrement chauffées, doit présenter une
+4 A cet effet, l'enveloppe extérieure des constructions neuves, régulièrement chauffées, doit présenter une
 
 isolation et une inertie adéquates selon des normes fixées dans le règlement d'application. Des exigences
 peuvent également être imposées pour les bâtiments existants, telles notamment l'isolation des embrasures
-et fenêtres.(8)
+et fenêtres.(40)
 Art. 114 Transformation et rénovation d'immeubles existants
 En cas de transformation ou de rénovation importante d'un immeuble existant, des mesures visant à
 économiser l'énergie doivent être prises, lorsque leur coût n'est pas disproportionné par rapport au résultat
@@ -1349,7 +1350,6 @@ Au surplus, les dispositions de la loi sur l'énergie, du 18 septembre 1986, son
 [Art. 117, 118, 119](30)
 
 Titre IV Sécurité des constructions et installations
-
 Art. 120 Champ d'application
 Les dispositions du présent titre sont applicables à toutes les constructions, quelle que soit la date de leur
 établissement.
@@ -1428,6 +1428,7 @@ sélective des déchets.(25)
 2 Les dimensions des locaux sont fonction de la surface habitable, de la destination de l'immeuble, du volume
 des conteneurs et du mode de conditionnement des résidus.
 3 Les locaux doivent être conçus de manière à permettre un maniement aisé des conteneurs. Ils doivent
+
 disposer d'un accès satisfaisant à la voie publique.
 4 Le règlement d'application fixe les normes relatives aux dimensions et à l'aménagement des locaux.
 
@@ -1503,10 +1504,10 @@ de veiller à l'observation de la loi.
 
 Art. 139 Redevance
 1 Lorsqu'une construction ou une installation n'est pas conforme à l'autorisation donnée ou si, entreprise sans
+
 autorisation, elle n'est pas conforme aux prescriptions légales, le Conseil d'Etat peut la laisser subsister, à titre
 précaire, si elle ne nuit pas à la sécurité, à la salubrité ou à l'esthétique, moyennant le paiement, en plus de
 l'amende, d'une redevance annuelle dont il fixe le montant et la durée selon la gravité de l'infraction.
-
 2 Cette redevance doit être au moins égale au bénéfice annuel résultant de l'infraction et sa durée ne peut être
 supérieure à 30 ans. En cas de vente, le nouveau propriétaire est tenu du paiement de cette redevance.
 3 En cas de retard dans le paiement, la redevance est productive d'intérêts au taux de 5% l'an dès son
@@ -1586,12 +1587,12 @@ Art. 144 Fonctionnement
 2 Chaque section rend sa décision au nom de la commission de recours.
 
 Section 2 Recours à la commission(30)
+
 Art. 145 Recours
 
 en général
 
 1 Toute décision prise par le département en application de la présente loi ou des règlements prévus à l'article
-
 151 peut être déférée à la commission de recours; l'article 150 est réservé.
 de la commune
 
@@ -1618,14 +1619,12 @@ ceux-ci.
 localisé de quartier en force, le recours n'a pas d'effet suspensif à moins qu'il ne soit restitué sur requête du
 recourant.
 
-Art. 147(17) Publication des recours
-1 La commission de recours publie, à deux reprises, dans la Feuille d'avis officielle, tous les recours dont elle
-
-est saisie contre les autorisations délivrées par le département ou les refus.
-2 Les avis publiés par la commission de recours mentionnent que les tiers disposent d'un délai de 30 jours, dès
-la deuxième parution, pour intervenir dans la procédure et que, s'ils s'abstiennent de cette démarche, ils
-n'auront plus la possibilité de recourir contre la décision de la commission, ni de participer aux procédures
-ultérieures.
+Art. 147(39) Publication des recours
+1 La commission de recours publie dans la Feuille d'avis officielle tous les recours dont elle est saisie contre les
+autorisations délivrées par le département ou les refus.
+2 L'avis publié par la commission de recours mentionne que les tiers disposent d'un délai de 30 jours pour
+intervenir dans la procédure et que, s'ils s'abstiennent de cette démarche, ils n'auront plus la possibilité de
+recourir contre la décision de la commission, ni de participer aux procédures ultérieures.
 
 Art. 148 Ouvrage d'utilité publique
 Le recours dirigé contre une autorisation définitive concernant un ouvrage déclaré d'utilité publique par le Grand
@@ -1670,9 +1669,9 @@ vertu de la présente loi ou de la loi d'application de la loi fédérale sur l'
 écarte la réquisition translative de propriété qui n'a pas reçu l'agrément préalable du département.
 Art. 154 Emoluments
 1 Le département perçoit un émolument pour toutes les autorisations et permis d'habiter ou d'occuper qu'il
+
 délivre, ainsi que pour les recherches d'archives ayant trait aux autorisations de construire.
 2 Ces émoluments sont fixés par le Conseil d'Etat.
-
 Art. 155 Clause abrogatoire
 La loi sur les constructions et les installations diverses, du 25 mars 1961, est abrogée.
 
@@ -1939,6 +1938,21 @@ a. : chap. I du titre III, 117-118, chap. II du titre III, section 1 du chap. II
 
 27.01.2007
 
+39. n.t. : 147
+
+20.09.2007
+
+20.11.2007
+
+16.12.2007
+
+29.01.2008
+
 21. n. : 108/2, (d. : 121/2
 
+40. n. : (d. : 113/2-3
+n.t. : 113 (note)
+
 121/3) 121/2
+
+113/3-4) 113/2;
