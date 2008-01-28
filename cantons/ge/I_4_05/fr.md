@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 4 05"
 title: "Loi générale sur le logement et la protection des locataires"
 lang: "fr"
-version: "2007-06-19"
-source: "https://www.lexfind.ch/tolv/173192/fr"
+version: "2008-01-29"
+source: "https://www.lexfind.ch/tolv/173194/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31217"
 format: "pdf"
 ---
@@ -267,13 +267,14 @@ Art. 15 Modalités de l’aide
 1 En application de l’article 1, alinéa 2, lettre b, le Conseil d’Etat détermine, dans chaque cas et dans le cadre des dispositions de la présente loi, la nature et la mesure de
 l’encouragement à la construction de logements d’utilité publique. Il peut octroyer chaque forme d’aide partiellement ou totalement, séparément ou cumulativement, avec une ou
 plusieurs autres, en tenant compte notamment de la catégorie de logements considérés.
-2 L’aide de l’Etat est subordonnée à des critères d’économie des coûts de production et d’exploitation, de qualité des logements et de leur environnement. (25)
+2 L’aide de l’Etat est subordonnée à des critères d’économie des coûts de production et d’exploitation, de qualité des logements et de leur environnement et en matière d’énergie, à des
+économies d’énergie et à une minimisation du recours aux énergies non renouvelables conformément aux exigences de la législation en la matière.(33)
 3 Les aides de l’Etat, telles que définies à l’article 1, alinéa 2, lettre b, sont destinées en priorité à des logements d’utilité publique construits par des collectivités publiques, des
 corporations de droit public, des coopératives d’habitations et des organismes à but non lucratif.(25)
 Art. 16(21) Catégories d’immeubles
 1 Les catégories d’immeubles admises au bénéfice de la présente loi sont les suivantes :
-a) catégorie 1, immeubles d’habitation bon marché (HBM);
 
+a) catégorie 1, immeubles d’habitation bon marché (HBM);
 b) catégorie 2, immeubles d’habitation à loyers modérés (HLM);
 c) (25)
 d) catégorie 4, immeubles d’habitation mixte (HM), comprenant des logements avec subvention proportionnelle aux revenus des locataires et des logements sans subvention.
@@ -343,7 +344,7 @@ durée ne pouvant excéder 25 ans, à compter de la mise en exploitation de l’
 maximum est ensuite réduit chaque année de 100 F par pièce, de la 21e à la 25 e année. Dès la 26 e année, la subvention personnalisée est supprimée.
 3 Le cumul entre la subvention personnalisée au logement et l’allocation de logement est exclu.
 
-§ 2 Régime fiscal(25)
+§ 2 Régime fiscal (25)
 Art. 24(25) Impôt immobilier complémentaire
 Le Conseil d’Etat peut exonérer les propriétaires d’immeubles construits au bénéfice de la loi de l’impôt immobilier complémentaire dans les limites suivantes :
 a) pour les immeubles des catégories 1 et 2, l’exonération n’excédera pas 20 ans;
@@ -355,8 +356,8 @@ a) 90% pour les opérations financées par des fonds propres ne dépassant pas 2
 b) 70% lorsque les fonds propres représentent de 26 à 50% du prix de revient des immeubles;
 c) 50% lorsque les fonds propres représentent de 51 à 75% du prix de revient des immeubles;
 d) 30% lorsque les fonds propres représentent plus de 75% du prix de revient des immeubles.
-2 Le pourcentage de réduction accordé initialement est fixe pendant les 10 premières années; il est ensuite réduit de moitié pendant les 10 années suivantes pour disparaître totalement
 
+2 Le pourcentage de réduction accordé initialement est fixe pendant les 10 premières années; il est ensuite réduit de moitié pendant les 10 années suivantes pour disparaître totalement
 dès la 21e année. Dans les cas d’application de l’article 17, alinéa 3, lettre a, et lorsque le financement par des fonds propres ne dépasse pas 5% du prix de revient des immeubles, le
 pourcentage de réduction accordé initialement est fixe pendant 20 ans pour prendre fin dès la 21e année. La dégressivité ou la suppression du pourcentage de réduction accordé en
 vertu du présent article n’est pas prise en considération pour les modifications de l’état locatif prévues par l’article 42, alinéa 1, de la loi.
@@ -468,8 +469,8 @@ Art. 31A(21) Exceptions
 1 Les locataires d’un logement de la catégorie 4 ne bénéficiant pas d’une subvention personnalisée ne sont pas soumis aux limites de revenus fixés aux articles 30 et suivants; en
 revanche, les loyers de ces logements restent placés sous le contrôle de l’autorité compétente.
 2 Le Conseil d’Etat peut autoriser le propriétaire d’un immeuble de la catégorie 1 ou 2 à renoncer, pour un certain nombre de logements, aux prestations de l’Etat. Les locataires de ces
-logements ne sont également pas soumis aux limites de revenus fixées à l’article 30; en revanche, les loyers de ces logements restent placés sous le contrôle de l’autorité
 
+logements ne sont également pas soumis aux limites de revenus fixées à l’article 30; en revanche, les loyers de ces logements restent placés sous le contrôle de l’autorité
 compétente.(25)
 3 Le Conseil d’Etat est autorisé à édicter des mesures exceptionnelles permettant de déroger en faveur du locataire au barème d’entrée et au barème de sortie, aux conditions d’octroi
 et au montant de l’allocation de logement et de la subvention personnalisée, ainsi que de réduire, voire de supprimer les surtaxes, ou de fixer un délai pour appliquer le taux d’effort
@@ -555,8 +556,8 @@ c) la charge découlant pour l’Etat de l’octroi de prêts à taux réduit ou
 d) les allocations de logement versées en vertu des articles 39A à 39C; (18)
 e) les prestations versées en application d’une des lois visées à l’article 51, alinéa 2.
 2 Les produits provenant de l’application de la présente loi, tels que restitutions de subventions, d’exonérations fiscales, amendes, notamment, entrent dans les revenus généraux de
-l’Etat.(18)
 
+l’Etat.(18)
 3 Le produit de la surtaxe est destiné exclusivement, et en sus des moyens mis à disposition par le budget de l’Etat, à financer la construction de logements des catégories 1 (HBM) et
 2 (HLM), en particulier des logements prévus par la loi pour un plan d’urgence-logements, du 21 juin 1991.(18)
 
@@ -636,8 +637,8 @@ la modification du loyer, le droit à obtenir une allocation de logement aux con
 prévus par la loi. Une copie conforme de la décision relative au nouveau loyer doit y être jointe.(15)
 8 La formule avise en outre le locataire qu’il est autorisé à consulter, auprès du service compétent, les pièces du dossier sur la base desquelles le loyer a été fixé. (6)
 Art. 43(13) Réclamation du propriétaire
-1 Le propriétaire peut, dans le délai de 30 jours, déposer une réclamation auprès du service compétent, contre les décisions visées à l’article 42.
 
+1 Le propriétaire peut, dans le délai de 30 jours, déposer une réclamation auprès du service compétent, contre les décisions visées à l’article 42.
 2 La réclamation est motivée par écrit et comporte, s’il y a lieu, toutes les pièces justificatives. Le service compétent informe les locataires du dépôt de la réclamation et leur impartit un
 délai de 10 jours pour intervenir à la procédure et faire leurs observation écrites sur la réclamation, s’ils s’y croient fondés, en précisant que la décision sur réclamation leur est
 opposable, qu’ils soient ou non intervenus.
@@ -668,7 +669,7 @@ Art. 48 Immeubles soumis à d’autres lois cantonales
 Le présent chapitre règle également le régime du contrôle des loyers et de la protection des locataires, pour les immeubles soumis à d’autres lois instaurant une telle protection des
 locataires, notamment la loi générale sur les zones de développement, du 29 juin 1957,(1) pendant la durée du contrôle des loyers telle que fixée par ces lois.
 
-Chapitre VII Dispositions finales
+Chapitre VII Dispositions finales et transitoires
 Art. 49 Clause abrogatoire
 Les dispositions suivantes sont abrogées :
 a) loi générale d’encouragement à la construction de logements à caractère social, du 28 juin 1974;
@@ -825,3 +826,5 @@ a. : section 5 du chap. II
 n.t. : 14F/1
 32. n.t. : 4/3
 20.05.200757 19.06.2007
+33. n.t. : 15/2
+16.12.200759 29.01.2008
