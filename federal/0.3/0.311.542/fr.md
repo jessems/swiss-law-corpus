@@ -4,8 +4,8 @@ sr: "0.311.542"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/864"
 title: "Protocole additionnel du 15 novembre 2000 à la Convention des Nations Unies contre la criminalité transnationale organisée visant à prévenir, réprimer et punir la traite des personnes, en particulier des femmes et des enfants"
 lang: "fr"
-version: "2006-11-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20061126/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-864-20061126-fr-pdf-a.pdf"
+version: "2008-01-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20080129/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-864-20080129-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 23 juin 20061
 Instrument de ratification suisse déposé le 27 octobre 2006
 Entré en vigueur pour la Suisse le 26 novembre 2006
 
-(Etat le 27 décembre 2006)
+(Etat le 29 janvier 2008)
 
 Préambule
 Les Etats parties au présent Protocole,
@@ -47,7 +47,7 @@ sont convenus de ce qui suit:
 
 RO 2006 5917; FF 2005 6269
 1
-Art. 1 al. 1 let. b de l'AF du 23 juin 2006 (RO 2006 5859)
+Art. 1 al. 1 let. b de l’AF du 23 juin 2006 (RO 2006 5859)
 2
 RS 0.311.54
 
@@ -542,7 +542,7 @@ Criminalité transnationale organisée. Traite des personnes - Prot. add.
 
 0.311.542
 
-Champ d’application le 10 novembre 2006
+Champ d’application le 29 janvier 20085
 Etats parties
 
 Ratification
@@ -550,12 +550,11 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
 Afrique du Sud*
 Albanie
 Algérie*
 Allemagne
+Arabie Saoudite*
 Argentine
 Arménie
 Australie*
@@ -572,6 +571,7 @@ Botswana
 Brésil
 Bulgarie
 Burkina Faso
+Cambodge
 Cameroun
 Canada
 Cap-Vert
@@ -589,16 +589,12 @@ Egypte
 El Salvador*
 Equateur*
 Espagne
-Estonie
-Etats-Unis*
-Finlande
-France
-Gambie
 
 20 février
 21 août
 9 mars
 14 juin
+20 juillet
 19 novembre
 1er juillet
 14 septembre
@@ -615,6 +611,7 @@ Gambie
 29 janvier
 5 décembre
 15 mai
+2 juillet
 6 février
 13 mai
 15 juillet
@@ -626,6 +623,7 @@ Gambie
 2002
 2004
 2006
+2007
 2002
 2003
 2005
@@ -642,6 +640,7 @@ Gambie
 2004
 2001
 2002
+2007
 2006
 2002
 2004
@@ -653,6 +652,7 @@ Gambie
 25 décembre
 8 avril
 14 juillet
+19 août
 25 décembre
 25 décembre
 14 octobre
@@ -669,6 +669,7 @@ Gambie
 28 février
 25 décembre
 25 décembre
+1er août
 8 mars
 25 décembre
 14 août
@@ -680,6 +681,7 @@ Gambie
 2003
 2004
 2006
+2007
 2003
 2003
 2005
@@ -696,6 +698,7 @@ Gambie
 2004
 2003
 2003
+2007
 2006
 2003
 2004
@@ -713,11 +716,6 @@ Gambie
 18 mars
 17 septembre
 1er mars
-12 mai
-3 novembre
-7 septembre
-29 octobre
-5 mai
 
 2006
 2005 A
@@ -729,25 +727,15 @@ Gambie
 2004
 2002
 2002
-2004
-2005
-2006
-2002
-2003
 
 6 octobre
 27 novembre
 25 décembre
 25 décembre
-30 octobre
+25 décembre
 20 mai
 4 avril
 17 avril
-25 décembre
-25 décembre
-11 juin
-3 décembre
-7 octobre
 25 décembre
 25 décembre
 
@@ -761,11 +749,14 @@ Gambie
 2004
 2003
 2003
-2004
-2005
-2006
-2003
-2003
+
+5
+
+Entrée en vigueur
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+
 11
 
 0.311.542
@@ -779,12 +770,19 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Estonie
+Etats-Unis*
+Finlande
+France
+Gambie
 Géorgie
 Grenade
 Guatemala
 Guinée
+Guinée-Bissau
 Guinée équatoriale
 Guyana
+Hongrie
 Italie
 Jamaïque
 Kenya
@@ -815,20 +813,20 @@ Namibie
 Nicaragua
 Niger
 Nigéria
-Norvège
-Nouvelle-Zélandeb
-Oman
-Panama
-Paraguay
-Pays-Basc
-Pérou
 
+12 mai
+3 novembre
+7 septembre
+29 octobre
+5 mai
 5 septembre
 21 mai
 1er avril
 9 novembre
+10 septembre
 7 février
 14 septembre
+22 décembre
 2 août
 29 septembre
 5 janvier
@@ -859,24 +857,24 @@ Pérou
 12 octobre
 30 septembre
 28 juin
-23 septembre
-19 juillet
-13 mai
-18 août
-22 septembre
-27 juillet
-23 janvier
 
 12
 
 Entrée en vigueur
 
+2004
+2005
+2006
+2002
+2003
 2006
 2004 A
 2004 A
 2004 A
+2007
 2003
 2004 A
+2006
 2006
 2003
 2005 A
@@ -907,24 +905,24 @@ Entrée en vigueur
 2004 A
 2004
 2001
-2003
-2002
-2005 A
-2004
-2004
-2005
-2002
 
+11 juin
+3 décembre
+7 octobre
+25 décembre
+25 décembre
 5 octobre
 20 juin
 1er mai
 9 décembre
+10 octobre
 25 décembre
 14 octobre
+21 janvier
 1er septembre
 25 décembre
 4 février
-1er novembre
+25 décembre
 15 octobre
 11 juin
 25 décembre
@@ -951,28 +949,28 @@ Entrée en vigueur
 11 novembre
 30 octobre
 25 décembre
-25 décembre
-25 décembre
-12 juin
-17 septembre
-22 octobre
-26 août
-25 décembre
 
-2006
 2004
-2004
-2004
-2003
-2004
-2006
-2003
-2005
-2003
 2005
 2006
 2003
 2003
+2006
+2004
+2004
+2004
+2007
+2003
+2004
+2007
+2006
+2003
+2005
+2003
+2005
+2006
+2003
+2003
 2004
 2005
 2004
@@ -994,16 +992,11 @@ Entrée en vigueur
 2003
 2004
 2004
-2003
-2003
-2003
-2005
-2004
-2004
-2005
 2003
 
 Criminalité transnationale organisée. Traite des personnes - Prot. add.
+
+0.311.542
 
 Etats parties
 
@@ -1012,6 +1005,14 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Norvège
+Nouvelle-Zélandeb
+Oman
+Panama
+Paraguay
+Pays-Bas c
+Aruba
+Pérou
 Philippines
 Pologne
 Portugal
@@ -1029,8 +1030,10 @@ Slovaquie
 Slovénie
 Suède
 Suisse
+Suriname
 Tadjikistan
 Tanzanie
+Trinité-et-Tobago
 Tunisie*
 Turkménistan
 Turquie
@@ -1039,6 +1042,32 @@ Uruguay
 Venezuela
 Zambie
 
+23 septembre
+19 juillet
+13 mai
+18 août
+22 septembre
+
+2003
+2002
+2005 A
+2004
+2004
+
+25 décembre
+25 décembre
+12 juin
+17 septembre
+22 octobre
+
+2003
+2003
+2005
+2004
+2004
+
+18 janvier
+23 janvier
 28 mai
 26 septembre
 10 mai
@@ -1051,13 +1080,15 @@ Zambie
 23 août
 27 octobre
 6 septembre
-22 juillet
+22 juin
 21 septembre
 21 mai
 1er juillet
 27 octobre
+25 mai
 8 juillet
 24 mai
+6 novembre
 14 juillet
 28 mars
 25 mars
@@ -1066,16 +1097,8 @@ Zambie
 13 mai
 24 avril
 
-*
-
-a
-b
-c
-
-0.311.542
-
-Entrée en vigueur
-
+2007
+2002
 2002
 2003
 2004
@@ -1093,8 +1116,10 @@ Entrée en vigueur
 2004
 2004
 2006
+2007 A
 2002 A
 2006
+2007
 2003
 2005 A
 2003
@@ -1103,6 +1128,8 @@ Entrée en vigueur
 2002
 2005 A
 
+18 janvier
+25 décembre
 25 décembre
 25 décembre
 9 juin
@@ -1113,15 +1140,17 @@ Entrée en vigueur
 25 décembre
 20 juin
 22 septembre
-26 novembre
 25 décembre
-21 août
+25 décembre
+22 juillet
 21 octobre
 20 juin
 31 juillet
 26 novembre
+24 juin
 25 décembre
 23 juin
+6 décembre
 25 décembre
 27 avril
 25 décembre
@@ -1130,25 +1159,29 @@ Entrée en vigueur
 25 décembre
 24 mai
 
+2007
 2003
 2003
-2004
-2006
-2003
-2006
-2004
 2003
 2004
 2006
 2003
+2006
+2004
+2003
+2004
+2006
+2003
 2003
 2004
 2004
 2004
 2004
 2006
+2007
 2003
 2006
+2007
 2003
 2005
 2003
@@ -1156,6 +1189,14 @@ Entrée en vigueur
 2005
 2003
 2005
+
+*
+
+a
+b
+c
+
+Entrée en vigueur
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
@@ -1170,6 +1211,27 @@ Pour le Royaume en Europe.
 
 0.311.542
 
+Etats parties
+
 14
+
+Répression de certains délits
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Entrée en vigueur
+
+Criminalité transnationale organisée. Traite des personnes - Prot. add.
+
+0.311.542
+
+15
+
+0.311.542
+
+16
 
 Répression de certains délits
