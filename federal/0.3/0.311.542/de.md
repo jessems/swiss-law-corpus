@@ -4,8 +4,8 @@ sr: "0.311.542"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/864"
 title: "Zusatzprotokoll vom 15. November 2000 zur Verhütung, Bekämpfung und Bestrafung des Menschenhandels, insbesondere des Frauen- und Kinderhandels zum Übereinkommen der Vereinten Nationen gegen die grenzüberschreitende organisierte Kriminalität"
 lang: "de"
-version: "2006-11-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20061126/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-864-20061126-de-pdf-a.pdf"
+version: "2008-01-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20080129/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-864-20080129-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 23. Juni 20062
 Schweizerische Ratifikationsurkunde hinterlegt am 27. Oktober 2006
 In Kraft getreten für die Schweiz am 26. November 2006
 
-(Stand am 27. Dezember 2006)
+(Stand am 29. Januar 2008)
 
 Präambel
 Die Vertragsstaaten dieses Protokolls,
@@ -369,18 +369,16 @@ b)
 um die Unversehrtheit und Sicherheit der Reise- oder Identitätsdokumente
 zu gewährleisten, die von dem Vertragsstaat oder in seinem Namen ausgestellt wurden, und ihre rechtswidrige Herstellung, Ausstellung und Verwendung zu verhindern.
 
+7
+
+0.311.542
 Art. 13
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Rechtmässigkeit und Gültigkeit von Dokumenten
 
 Auf Ersuchen eines anderen Vertragsstaats überprüft ein Vertragsstaat in Übereinstimmung mit seinem innerstaatlichen Recht innerhalb eines angemessenen Zeitraums die Rechtmässigkeit und Gültigkeit von Reise- oder Identitätsdokumenten,
-
-7
-
-0.311.542
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
 die tatsächlich oder angeblich in seinem Namen ausgestellt wurden und die mutmasslich für den Menschenhandel benutzt werden.
 
 IV. Schlussbestimmungen
@@ -414,9 +412,6 @@ Genehmigung dieses Protokolls oder dem Beitritt zu diesem erklären, dass er sic
 durch Absatz 2 nicht als gebunden betrachtet. Die anderen Vertragsstaaten sind
 gegenüber einem Vertragsstaat, der einen solchen Vorbehalt angebracht hat, durch
 Absatz 2 nicht gebunden.
-(4) Ein Vertragsstaat, der einen Vorbehalt nach Absatz 3 angebracht hat, kann diesen
-Vorbehalt jederzeit durch eine an den Generalsekretär der Vereinten Nationen
-gerichtete Notifikation zurückziehen.
 
 4
 5
@@ -429,9 +424,12 @@ SR 0.142.301
 Grenzüberschreitende organisierte Kriminalität. Verhütung, Bekämpfung
 und Bestrafung des Menschenhandels - Zusatzprotokoll
 
-Art. 16
-
 0.311.542
+
+(4) Ein Vertragsstaat, der einen Vorbehalt nach Absatz 3 angebracht hat, kann diesen
+Vorbehalt jederzeit durch eine an den Generalsekretär der Vereinten Nationen
+gerichtete Notifikation zurückziehen.
+Art. 16
 
 Unterzeichnung, Ratifikation, Annahme, Genehmigung und Beitritt
 
@@ -457,10 +455,6 @@ Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde in Kraft, jedoch
 nicht vor Inkrafttreten des Übereinkommens. Für die Zwecke dieses Absatzes zählt
 eine von einer Organisation der regionalen Wirtschaftsintegration hinterlegte
 Urkunde nicht als zusätzliche Urkunde zu den von den Mitgliedstaaten der betreffenden Organisation hinterlegten Urkunden.
-(2) Für jeden Staat und jede Organisation der regionalen Wirtschaftsintegration, der
-beziehungsweise die dieses Protokoll nach Hinterlegung der vierzigsten entsprechenden Urkunde ratifiziert, annimmt, genehmigt oder ihm beitritt, tritt das Protokoll am dreissigsten Tag nach Hinterlegung der entsprechenden Urkunde durch
-diesen Staat beziehungsweise diese Organisation oder zum Zeitpunkt des Inkrafttretens dieses Protokolls nach Absatz 1 in Kraft, je nachdem, welcher Zeitpunkt der
-spätere ist.
 
 6
 
@@ -469,9 +463,14 @@ Für Österreich (durchgehend): Depositär
 9
 
 0.311.542
-Art. 18
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
+
+(2) Für jeden Staat und jede Organisation der regionalen Wirtschaftsintegration, der
+beziehungsweise die dieses Protokoll nach Hinterlegung der vierzigsten entsprechenden Urkunde ratifiziert, annimmt, genehmigt oder ihm beitritt, tritt das Protokoll am dreissigsten Tag nach Hinterlegung der entsprechenden Urkunde durch
+diesen Staat beziehungsweise diese Organisation oder zum Zeitpunkt des Inkrafttretens dieses Protokolls nach Absatz 1 in Kraft, je nachdem, welcher Zeitpunkt der
+spätere ist.
+Art. 18
 
 Änderung
 
@@ -504,7 +503,15 @@ Vereinten Nationen gerichtete schriftliche Notifikation kündigen. Die Kündigun
 wird ein Jahr nach Eingang der Notifikation beim Generalsekretär wirksam.
 (2) Eine Organisation der regionalen Wirtschaftsintegration hört auf, Vertragspartei
 dieses Protokolls zu sein, wenn alle ihre Mitgliedstaaten es gekündigt haben.
+
+10
+
+Grenzüberschreitende organisierte Kriminalität. Verhütung, Bekämpfung
+und Bestrafung des Menschenhandels - Zusatzprotokoll
+
 Art. 20
+
+0.311.542
 
 Verwahrer und Sprachen
 
@@ -512,23 +519,21 @@ Verwahrer und Sprachen
 (2) Die Urschrift7 dieses Protokolls, dessen arabischer, chinesischer, englischer,
 französischer, russischer und spanischer Wortlaut gleichermassen verbindlich ist,
 wird beim Generalsekretär der Vereinten Nationen hinterlegt.
-
-7
-
-10
-
-Für Österreich: Das Original
-
-Grenzüberschreitende organisierte Kriminalität. Verhütung, Bekämpfung
-und Bestrafung des Menschenhandels - Zusatzprotokoll
-
-0.311.542
-
 Zu Urkund dessen haben die unterzeichneten, von ihren Regierungen hierzu gehörig
 befugten Bevollmächtigten dieses Protokoll unterschrieben.
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 10. November 2006
+7
+
+Für Österreich: Das Original
+
+11
+
+0.311.542
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
+Geltungsbereich am 29. Januar 20088
 Vertragsstaaten
 
 Ratifikation
@@ -571,6 +576,12 @@ Finnland
 Frankreich
 Gambia
 Georgien
+Grenada
+Guatemala
+Guinea
+Guinea-Bissau
+Guyana
+Italien
 
 5. März
 2004
@@ -646,8 +657,7 @@ Georgien
 25. Dezember 2003
 29. Dezember 2004
 25. Dezember 2003
-30. Oktober
-2003
+25. Dezember 2003
 14. Juli
 2006
 20. Mai
@@ -665,6 +675,15 @@ Georgien
 5. Mai
 2003
 5. September 2006
+21. Mai
+2004 B
+1. April
+2004 B
+9. November 2004 B
+10. September 2007
+14. September 2004 B
+2. August
+2006
 
 6. Oktober
 2006
@@ -674,11 +693,28 @@ Georgien
 25. Dezember 2003
 5. Oktober
 2006
-11
+20. Juni
+2004
+1. Mai
+2004
+9. Dezember 2004
+10. Oktober
+2007
+14. Oktober
+2004
+1. September 2006
+
+8
+
+12
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
+
+Grenzüberschreitende organisierte Kriminalität. Verhütung, Bekämpfung
+und Bestrafung des Menschenhandels - Zusatzprotokoll
 
 0.311.542
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Vertragsstaaten
 
@@ -689,12 +725,8 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
-Grenada
-Guatemala
-Guinea
-Guyana
-Italien
 Jamaika
+Kambodscha
 Kamerun
 Kanada
 Kap Verde
@@ -729,19 +761,17 @@ Namibia
 Neuseelandb
 Nicaragua
 Niederlandec
+Aruba
 Niger
 Nigeria
 Norwegen
+Oman
+Österreich
+Panama
 
-21. Mai
-2004 B
-1. April
-2004 B
-9. November 2004 B
-14. September 2004 B
-2. August
-2006
 29. September 2003
+2. Juli
+2007
 6. Februar
 2006
 13. Mai
@@ -800,20 +830,21 @@ Norwegen
 2004 B
 27. Juli
 2005
+18. Januar
+2007
 30. September 2004
 28. Juni
 2001
 23. September 2003
+13. Mai
+2005 B
+15. September 2005
+18. August
+2004
 
-20. Juni
-2004
-1. Mai
-2004
-9. Dezember 2004
-14. Oktober
-2004
-1. September 2006
 25. Dezember 2003
+1. August
+2007
 8. März
 2006
 25. Dezember 2003
@@ -821,7 +852,7 @@ Norwegen
 2004
 4. Februar
 2005
-1. November 2003
+25. Dezember 2003
 15. Oktober
 2005
 3. September 2004
@@ -865,17 +896,22 @@ Norwegen
 11. November 2004
 26. August
 2005
+18. Januar
+2007
 30. Oktober
 2004
 25. Dezember 2003
 25. Dezember 2003
-
-12
-
-Grenzüberschreitende organisierte Kriminalität. Verhütung, Bekämpfung
-und Bestrafung des Menschenhandels - Zusatzprotokoll
+12. Juni
+2005
+15. Oktober
+2005
+17. September 2004
+13
 
 0.311.542
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Vertragsstaaten
 
@@ -886,9 +922,6 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
-Oman
-Österreich
-Panama
 Paraguay
 Peru
 Philippinen
@@ -899,6 +932,7 @@ Rumänien
 Russland
 Sambia
 São Tomé und Príncipe
+Saudi-Arabien*
 Schweden
 Schweiz
 Senegal
@@ -909,12 +943,15 @@ Slowenien
 Spanien
 St. Kitts und Nevis
 Südafrika*
+Suriname
 Tadschikistan
 Tansania
+Trinidad und Tobago
 Tunesien*
 Türkei
 Turkmenistan
 Ukraine
+Ungarn
 Uruguay
 Venezuela
 Vereinigte Staaten*
@@ -922,11 +959,6 @@ Vereinigtes Königreich
 Zentralafrikanische Republik
 Zypern
 
-13. Mai
-2005 B
-15. September 2005
-18. August
-2004
 22. September 2004
 23. Januar
 2002
@@ -943,6 +975,8 @@ Zypern
 2005 B
 23. August
 2006 B
+20. Juli
+2007
 1. Juli
 2004
 27. Oktober
@@ -950,7 +984,7 @@ Zypern
 27. Oktober
 2003
 6. September 2001
-22. Juli
+22. Juni
 2004
 21. September 2004
 21. Mai
@@ -961,10 +995,13 @@ Zypern
 2004 B
 20. Februar
 2004
+25. Mai
+2007 B
 8. Juli
 2002 B
 24. Mai
 2006
+6. November 2007
 14. Juli
 2003
 25. März
@@ -973,6 +1010,7 @@ Zypern
 2005 B
 21. Mai
 2004
+22. Dezember 2006
 4. März
 2005
 13. Mai
@@ -985,11 +1023,6 @@ Zypern
 6. August
 2003
 
-12. Juni
-2005
-15. Oktober
-2005
-17. September 2004
 22. Oktober
 2004
 25. Dezember 2003
@@ -1004,12 +1037,14 @@ Zypern
 24. Mai
 2005
 22. September 2006
+19. August
+2007
 31. Juli
 2004
 26. November 2006
-26. November 2003
 25. Dezember 2003
-21. August
+25. Dezember 2003
+22. Juli
 2004
 21. Oktober
 2004
@@ -1020,15 +1055,20 @@ Zypern
 2004
 21. März
 2004
+24. Juni
+2007
 25. Dezember 2003
 23. Juni
 2006
+6. Dezember 2007
 25. Dezember 2003
 25. Dezember 2003
 27. April
 2005
 20. Juni
 2004
+21. Januar
+2007
 3. April
 2005
 25. Dezember 2003
@@ -1044,18 +1084,11 @@ a
 b
 c
 
-Vorbehalte und Erklärungen
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
-http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+14
+
+Vorbehalte und Erklärungen. Die Vorbehalte und Erklärungen werden in der AS nicht
+veröffentlicht. Die französischen und englischen Texte können auf der Internet-Seite der
+Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Das Protokoll gilt nicht für die Färöer und für Grönland.
 Das Protokoll gilt nicht für Tokelau.
 Für das Königreich in Europa.
-
-13
-
-0.311.542
-
-14
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
