@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "F 3 20.01"
 title: "Règlement d'application de la loi sur les procédés de réclame"
 lang: "fr"
-version: "2006-02-28"
-source: "https://www.lexfind.ch/tolv/170557/fr"
+version: "2008-01-31"
+source: "https://www.lexfind.ch/tolv/170560/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30958"
 format: "pdf"
 ---
 
 Règlement d'application de la loi sur les procédés
 de réclame
+(RPR)
 
 F 3 20.01
 
@@ -73,43 +74,48 @@ Chapitre I Dispositions générales
 Art. 8 Disposition générale
 1 La surface totale des procédés de réclame sur un immeuble doit être convenablement proportionnée aux dimensions de l'immeuble et respecter le caractère des lieux.
 2 Les procédés de réclame doivent se situer au minimum :
-– en retrait de 1,80 m par rapport à l'axe des voies du tram;
-– en retrait de 0,50 m par rapport au bord du trottoir.
+- en retrait de 1,80 m par rapport à l'axe des voies du tram;
+- en retrait de 0,50 m par rapport au bord du trottoir.
 3 En cas de diminution de la largeur du trottoir ou de déplacement des voies du tram, les procédés de réclame doivent être adaptés aux nouvelles dimensions, voire supprimés, aux
 frais du propriétaire.
 4 Un passage suffisant doit rester libre pour permettre la circulation des piétons et des véhicules d'entretien.
 Art. 9 Exceptions
 1 Dans les zones industrielles ou de développement, la commune peut admettre des dimensions supérieures à celles prévues aux articles 10 à 20 et 24 du présent règlement.
 2 A titre exceptionnel, la commune peut également déroger à ces dimensions pour des motifs d'utilité publique. Il en va de même pour les emblèmes dépourvus de texte.
+Art. 9A (2) Emplacements réservés par les communes
+1 Sauf dispositions particulières édictées par la commune, l'affiche n'excédera pas le format A2 (420 x 594 mm). Si les affiches utilisant un emplacement réservé pour annoncer une
+manifestation sont de plus petit format, elles doivent être apposées de façon contiguë et représenter ensemble, au maximum, la forme et la taille d'une affiche A2.
+2 Elles doivent être placardées proprement et ne recouvrir aucune affiche annonçant une manifestation qui n'a pas encore eu lieu.
+3 L'affichage plus de quinze jours avant une manifestation est, sauf dérogation de la commune, interdit.
 
 Chapitre II Procédés sur ou contre la façade d'un bâtiment ou un mur
 Art. 10 Procédé perpendiculaire
 1 Le procédé perpendiculaire est un procédé de réclame visible de plus d'un côté et fixé à la façade d'un bâtiment ou à un mur.
 2 Sa surface ne peut excéder 0,50 m 2 par face. Il peut être d'une dimension supérieure à condition d'être constitué d'éléments et de caractères séparés d'une dimension ne dépassant
 pas 0,50 m2 chacun.
+
 3 Sa hauteur totale ne doit pas excéder la moitié de la hauteur du bâtiment sur lequel il est posé, toiture non comprise.
 4 Le procédé perpendiculaire ne peut dépasser la corniche du bâtiment.
 5 Sa saillie extrême ne peut dépasser 1,20 m à compter du nu du mur.
 6 Le procédé perpendiculaire doit se situer à 2,70 m au minimum au-dessus du sol.
 Art. 11 Procédé appliqué
 1 Le procédé appliqué est un procédé de réclame qui ne comporte qu'une face visible et est apposé sur la façade d'un bâtiment ou sur un mur.
-
 2 Le procédé appliqué en panneau plein situé à plus de 2 m au-dessus du sol ne doit pas excéder 0,80 m de hauteur. La hauteur peut être supérieure à condition que le procédé soit
 placé à 2 m au plus au-dessus du sol et que sa largeur n'excède pas 0,50 m. Dans tous les cas, ces dimensions peuvent être supérieures si le procédé est constitué de lettres ajourées.
 3 L'alinéa 2 n'est pas applicable aux affiches.
 4 La saillie extrême du procédé appliqué ne peut dépasser 0,20 m à compter du nu du mur. Le procédé dont la saillie est supérieure à 0,10 m doit se situer à 2 m au minimum audessus du sol.
 5 Le procédé appliqué doit rester dans le gabarit de la façade ou du mur. Il ne doit pas masquer les jours.
 Art. 12 Procédé sur, sous ou contre une marquise ou un balcon
-1 Le procédé de réclame placé sur, sous ou contre une marquise ou un balcon ne doit pasdépasser l'élément de construction.
+1 Le procédé de réclame placé sur, sous ou contre une marquise ou un balcon ne doit pas dépasser l'élément de construction.
 2 Le procédé de réclame placé sous une marquise ou un balcon doit se situer à 2,70 m au minimum au-dessus du sol. Sa surface ne peut excéder 0,50 m 2 .
 3 Le procédé de réclame placé sur une marquise doit être constitué de lettres ajourées, sauf cas exceptionnel motivé par des raisons d'esthétique.
 
 Chapitre III Procédé en toiture
 Art. 13 Procédé en toiture
 Sur la toiture d'un bâtiment, le procédé de réclame ne peut être installé qu'aux conditions suivantes :
-a) sa hauteur totalene peut dépasser 1,50 m;
+a) sa hauteur totale ne peut dépasser 1,50 m;
 b) seules les lettres ajourées sont autorisées;
-c) il ne doit pasêtre fixé à moins de 0,50 m en retrait de l'aplomb des murs de façades, ni dépasser la silhouette formée par le toit ou l'étage supérieur de l'immeuble;
+c) il ne doit pas être fixé à moins de 0,50 m en retrait de l'aplomb des murs de façades, ni dépasser la silhouette formée par le toit ou l'étage supérieur de l'immeuble;
 d) les dessins ou objets figurés ne doivent pas dépasser la hauteur maximale des lettres et leur largeur ne doit pas être supérieure à celle de deux lettres. La commune peut
 admettre des dimensions supérieures pour les logos.
 
@@ -177,6 +183,7 @@ ou d'éducation.
 2 Le procédé sonore ne sera en aucune façon incommodant.
 3 Le procédé sonore fixe n'est admis que pour compte propre et seulement les jours ouvrables entre 10 h et 19 h.
 4 L'emploi d'un procédé sonore mobile n'est autorisé que s'il se rapporte à une manifestation culturelle ou sportive et :
+
 a) s'il est installé sur un véhicule automobile disposant d'au moins quatre roues et dûment admis à la circulation par les services compétents;
 b) pour deux diffusions hebdomadaires au maximum au cours des deux semaines précédant la manifestation, seulement les jours ouvrables entre 10 h 30 et 12 h 30 et entre 16
 h 00 et 18 h 30.
@@ -184,7 +191,6 @@ h 00 et 18 h 30.
 Art. 22 Procédé lumineux
 1 Le procédé de réclame lumineux ou éclairé ne sera en aucune façon incommodant. Il doit être à feu fixe.
 2 La commune peut solliciter le préavis du département du territoire. (1)
-
 Art. 23 Procédé olfactif
 1 Le procédé olfactif ne sera en aucune façon incommodant. Il n'est admis que pour compte propre.
 2 La commune peut solliciter le préavis du département du territoire. (1)
@@ -218,10 +224,11 @@ Entrée en vigueur
 20.10.2000
 
 28.02.2006
+23.01.2008
 
 28.02.2006
+31.01.2008
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (21, 22, 23)
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+2. n. : 9A
