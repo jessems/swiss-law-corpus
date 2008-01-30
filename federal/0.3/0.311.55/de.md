@@ -4,8 +4,8 @@ sr: "0.311.55"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/367"
 title: "Strafrechtsübereinkommen vom 27. Januar 1999 über Korruption"
 lang: "de"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/367/20060701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-367-20060701-de-pdf-a.pdf"
+version: "2008-01-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/367/20080131/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-367-20080131-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 7. Oktober 20052
 Ratifikationsurkunde von der Schweiz hinterlegt am 31. März 2006
 In Kraft getreten für die Schweiz am 1. Juli 2006
 
-(Stand am 20. Juni 2006)
+(Stand am 1. Mai 2008)
 
 Präambel
 Die Mitgliedstaaten des Europarats
@@ -787,7 +787,7 @@ diesem Übereinkommen eingeladenen Staat beglaubigte Abschriften.
 
 Strafrechtsübereink. über Korruption
 
-Geltungsbereich am 1. Juli 2006
+Geltungsbereich am 1. Mai 20086
 Vertragsstaaten
 
 Ratifikation
@@ -796,12 +796,15 @@ Beitritt (B)
 Albanien*
 Armenien*
 Aserbaidschan*
+Belarus*
 Belgien*
 Bosnien und Herzegowina*
 Bulgarien*
-Dänemark*
+Dänemark* a
 Estland*
 Finnland*
+Georgien*
+Griechenland*
 Irland*
 Island*
 Kroatien*
@@ -811,31 +814,35 @@ Luxemburg*
 Malta*
 Mazedonien
 Moldau*
-Niederlande*
+Monaco*
+Montenegro*
+Niederlande* b
 Norwegen*
 Polen*
 Portugal*
 Rumänien*
+Russland*
 Schweden*
 Schweiz*
-Serbien und Montenegro*
+Serbien*
 Slowakei*
 Slowenien*
 Tschechische Republik*
 Türkei
 Ungarn*
-Vereinigtes Königreich*
-Zypern*
 
 19. Juli
 9. Januar
 11. Februar
+6. November
 23. März
 30. Januar
 7. November
 2. August
 6. Dezember
 3. Oktober
+10. Januar
+10. Juli
 3. Oktober
 11. Februar
 8. November
@@ -845,11 +852,14 @@ Zypern*
 15. Mai
 28. Juli
 14. Januar
+19. März
+6. Juni
 11. April
 2. März
 11. Dezember
 7. Mai
 11. Juli
+4. Oktober
 25. Juni
 31. März
 18. Dezember
@@ -858,22 +868,23 @@ Zypern*
 8. September
 29. März
 22. November
-9. Dezember
-17. Januar
 
-*
+6
 
 Inkrafttreten
 
 2001
 2006
 2004
+2007
 2004
 2002
 2001
 2000
 2001
 2002
+2008
+2007
 2003
 2004
 2000
@@ -883,11 +894,14 @@ Inkrafttreten
 2003
 1999
 2004
+2007
+2006 B
 2002
 2004
 2002
 2002
 2002
+2006
 2004
 2006
 2002 B
@@ -896,18 +910,19 @@ Inkrafttreten
 2000
 2004
 2000
-2003
-2001
 
 1. Juli
 1. Mai
 1. Juni
+1. März
 1. Juli
 1. Juli
 1. Juli
 1. Juli
 1. Juli
 1. Februar
+1. Mai
+1. November
 1. Februar
 1. Juni
 1. Juli
@@ -917,11 +932,14 @@ Inkrafttreten
 1. September
 1. Juli
 1. Mai
+1. Juli
+6. Juni
 1. August
 1. Juli
 1. April
 1. September
 1. November
+1. Februar
 1. Oktober
 1. Juli
 1. April
@@ -930,18 +948,19 @@ Inkrafttreten
 1. Juli
 1. Juli
 1. Juli
-1. April
-1. Juli
 
 2002
 2006
 2004
+2008
 2004
 2002
 2002
 2002
 2002
 2003
+2008
+2007
 2004
 2004
 2002
@@ -951,11 +970,14 @@ Inkrafttreten
 2003
 2002
 2004
+2007
+2006
 2002
 2004
 2003
 2002
 2002
+2007
 2004
 2006
 2003
@@ -964,13 +986,9 @@ Inkrafttreten
 2002
 2004
 2002
-2004
-2002
 
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
-des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
 
 17
 
@@ -978,8 +996,42 @@ des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion f�
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Vereinigtes Königreich*
+Zypern*
+
+9. Dezember
+17. Januar
+
+*
+
+a
+b
+
+Inkrafttreten
+
+2003
+2001
+
+1. April
+1. Juli
+
+2004
+2002
+
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
+des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Das Übereink. gilt nicht für die Färöer und Grönland.
+Für das Königreich in Europa.
+
 Vorbehalte und Erklärungen
-Schweiz6
+Schweiz7
 Die Schweiz behält sich das Recht vor, Artikel 12 nur insoweit anzuwenden, als die
 dort umschriebenen Sachverhalte nach schweizerischem Recht eine strafbare Handlung bilden.
 Die Schweiz behält sich das Recht vor, Artikel 17 Ziffer 1 Buchstaben b und c nur
@@ -992,7 +1044,7 @@ pflichtwidrige oder eine im Ermessen stehende Handlung oder Unterlassung bildet.
 Gemäss Artikel 29 bestimmt die Schweiz das Bundesamt für Justiz CH-3003 Bern
 als zentrale Behörde.
 
-6
+7
 
 18
 
