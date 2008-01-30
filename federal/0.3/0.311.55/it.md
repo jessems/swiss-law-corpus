@@ -4,8 +4,8 @@ sr: "0.311.55"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/367"
 title: "Convenzione penale del 27 gennaio 1999 sulla corruzione"
 lang: "it"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/367/20060701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-367-20060701-it-pdf-a.pdf"
+version: "2008-01-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/367/20080131/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-367-20080131-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 7 ottobre 20052
 Ratificata con strumenti depositati dalla Svizzera il 31 marzo 2006
 Entrata in vigore per la Svizzera il 1° luglio 2006
 
-(Stato 20 giugno 2006)
+(Stato 1° maggio 2008)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa
@@ -803,7 +803,7 @@ ad aderirvi.
 
 Repressione di taluni reati
 
-Campo d’applicazione il 1° luglio 2006
+Campo di applicazione il 1° maggio 20084
 Stati partecipanti
 
 Ratifica
@@ -812,14 +812,18 @@ Adesione (A)
 Albania*
 Armenia*
 Azerbaigian*
+Belarus*
 Belgio*
 Bosnia e Erzegovina*
 Bulgaria*
+Ceca, Repubblica*
 Cipro*
 Croazia*
-Danimarca*
+Danimarca*a
 Estonia*
 Finlandia*
+Georgia*
+Grecia*
 Irlanda*
 Islanda*
 Lettonia*
@@ -828,32 +832,36 @@ Lussemburgo*
 Macedonia
 Malta*
 Moldova*
+Monaco*
+Montenegro*
 Norvegia*
-Paesi Bassi*
+Paesi Bassi*b
 Polonia*
 Portogallo*
 Regno Unito*
-Repubblica Ceca*
 Romania*
-Serbia e Montenegro*
+Russia*
+Serbia*
 Slovacchia*
 Slovenia*
 Svezia*
 Svizzera*
-Turchia
-Ungheria*
 
 19 luglio
 9 gennaio
 11 febbraio
+6 novembre
 23 marzo
 30 gennaio
 7 novembre
+8 settembre
 17 gennaio
 8 novembre
 2 agosto
 6 dicembre
 3 ottobre
+10 gennaio
+10 luglio
 3 ottobre
 11 febbraio
 9 febbraio
@@ -862,22 +870,22 @@ Ungheria*
 28 luglio
 15 maggio
 14 gennaio
+19 marzo
+6 giugno
 2 marzo
 11 aprile
 11 dicembre
 7 maggio
 9 dicembre
-8 settembre
 11 luglio
+4 ottobre
 18 dicembre
 9 giugno
 12 maggio
 25 giugno
 31 marzo
-29 marzo
-22 novembre
 
-*
+4
 
 16
 
@@ -886,14 +894,18 @@ Entrata in vigore
 2001
 2006
 2004
+2007
 2004
 2002
 2001
+2000
 2001
 2000
 2000
 2001
 2002
+2008
+2007
 2003
 2004
 2001
@@ -902,101 +914,132 @@ Entrata in vigore
 1999
 2003
 2004
+2007
+2006 A
 2004
 2002
 2002
 2002
 2003
-2000
 2002
+2006
 2002 A
 2000
 2000
 2004
 2006
+
+1° luglio
+2002
+1° maggio
+2006
+1° giugno
+2004
+1° marzo
+2008
+1° luglio
+2004
+1° luglio
+2002
+1° luglio
+2002
+1° luglio
+2002
+1° luglio
+2002
+1° luglio
+2002
+1° luglio
+2002
+1° luglio
+2002
+1° febbraio 2003
+1° maggio
+2008
+1° novembre 2007
+1° febbraio 2004
+1° giugno
+2004
+1° luglio
+2002
+1° luglio
+2002
+1° novembre 2005
+1° luglio
+2002
+1° settembre 2003
+1° maggio
+2004
+1° luglio
+2007
+6 giugno
+2006
+1° luglio
+2004
+1° agosto
+2002
+1° aprile
+2003
+1° settembre 2002
+1° aprile
+2004
+1° novembre 2002
+1° febbraio 2007
+1° aprile
+2003
+1° luglio
+2002
+1° luglio
+2002
+1° ottobre
+2004
+1° luglio
+2006
+
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del DFAE
+(http://www.dfae.admin.ch/trattati).
+
+0.311.55
+
+Conv. penale sulla corruzione
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Turchia
+Ungheria*
+
+29 marzo
+22 novembre
+
+*
+
+a
+b
+
+Entrata in vigore
+
 2004
 2000
 
 1° luglio
-1° maggio
-1° giugno
-1° luglio
-1° luglio
-1° luglio
-1° luglio
-1° luglio
-1° luglio
-1° luglio
-1° febbraio
-1° febbraio
-1° giugno
-1° luglio
-1° luglio
-1° novembre
-1° luglio
-1° settembre
-1° maggio
-1° luglio
-1° agosto
-1° aprile
-1° settembre
-1° aprile
-1° luglio
-1° novembre
-1° aprile
-1° luglio
-1° luglio
-1° ottobre
-1° luglio
-1° luglio
 1° luglio
 
-2002
-2006
-2004
-2004
-2002
-2002
-2002
-2002
-2002
-2002
-2003
-2004
-2004
-2002
-2002
-2005
-2002
-2003
-2004
-2004
-2002
-2003
-2002
-2004
-2002
-2002
-2003
-2002
-2002
-2004
-2006
 2004
 2002
 
 Riserve e dichiarazioni.
-Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella
-RU. I testi francese e inglese si possono consultare sul sito Internet del Consiglio d’Europa:
-http://conventions.coe.int od ottenere presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
-
-Conv. penale sulla corruzione
-
-0.311.55
+Le riserve e dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della
+Svizzera. I testi francesi e inglesi si possono consultare sul sito Internet del Consiglio
+d’Europa http://conventions.coe.int od ottenere presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+La Conv. non vale per le isole Färöer né per la Groenlandia.
+Al Regno in Europa
 
 Riserve e dichiarazioni
-Svizzera4
+Svizzera5
 La Svizzera si riserva il diritto di applicare l’articolo 12 soltanto nella misura in cui i
 fatti che vi sono descritti costituiscono reato secondo il diritto svizzero.
 La Svizzera si riserva il diritto di applicare l’articolo 17 paragrafo 1 lettere b e c
@@ -1008,7 +1051,7 @@ un atto o un’omissione contrastante coi suoi doveri d’ufficio o sottostante 
 potere d’apprezzamento.
 L’autorità designata dalla Svizzera in applicazione dell’articolo 29 è l’Ufficio federale di giustizia, CH-3003 Berna.
 
-4
+5
 
 Art. 1 cpv. 1 del DF del 7 ott. 2005 (RU 2006 2371).
 

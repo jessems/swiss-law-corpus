@@ -4,8 +4,8 @@ sr: "0.311.55"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/367"
 title: "Convention pénale du 27 janvier 1999 sur la corruption"
 lang: "fr"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/367/20060701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-367-20060701-fr-pdf-a.pdf"
+version: "2008-01-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/367/20080131/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-367-20080131-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 7 octobre 20051
 Instrument de ratification déposé par la Suisse le 31 mars 2006
 Entrée en vigueur pour la Suisse le 1er juillet 2006
 
-(Etat le 20 juin 2006)
+(Etat le 1er mai 2008)
 
 Préambule
 Les Etats membres du Conseil de l’Europe
@@ -47,7 +47,7 @@ de la 19e Conférence des ministres européens de la Justice (La Valette, 1994);
 
 RO 2006 2375; FF 2004 6549
 1
-Art. 1 al. 1 de l'AF du 7 oct. 2005 (RO 2006 2371)
+Art. 1 al. 1 de l’AF du 7 oct. 2005 (RO 2006 2371)
 
 1
 
@@ -795,7 +795,7 @@ adhérer.
 
 Répression de certains délits
 
-Champ d’application le 1er juillet 2006
+Champ d’application le 1er mai 20083
 Etats parties
 
 Ratification
@@ -804,6 +804,7 @@ Adhésion (A)
 Albanie*
 Arménie*
 Azerbaïdjan*
+Bélarus*
 Belgique*
 Bosnie et Herzégovine*
 Bulgarie*
@@ -812,6 +813,8 @@ Croatie*
 Danemark*
 Estonie*
 Finlande*
+Géorgie*
+Grèce
 Hongrie*
 Irlande*
 Islande*
@@ -821,23 +824,24 @@ Luxembourg*
 Macédoine
 Malte*
 Moldova*
+Monaco*
+Monténégro*
 Norvège*
-Pays-Bas*
+Pays-Bas* b
 Pologne*
 Portugal*
 République tchèque*
 Roumanie*
 Royaume-Uni*
-Serbie-et-Monténégro*
+Russie*
+Serbie*
 Slovaquie*
 Slovénie*
-Suède*
-Suisse*
-Turquie
 
 19 juillet
 9 janvier
 11 février
+6 novembre
 23 mars
 30 janvier
 7 novembre
@@ -846,6 +850,8 @@ Turquie
 2 août
 6 décembre
 3 octobre
+10 janvier
+10 juillet
 22 novembre
 3 octobre
 11 février
@@ -855,6 +861,8 @@ Turquie
 28 juillet
 15 mai
 14 janvier
+19 mars
+6 juin
 2 mars
 11 avril
 11 décembre
@@ -862,14 +870,12 @@ Turquie
 8 septembre
 11 juillet
 9 décembre
+4 octobre
 18 décembre
 9 juin
 12 mai
-25 juin
-31 mars
-29 mars
 
-*
+3
 
 16
 
@@ -878,6 +884,7 @@ Entrée en vigueur
 2001
 2006
 2004
+2007
 2004
 2002
 2001
@@ -886,6 +893,8 @@ Entrée en vigueur
 2000
 2001
 2002
+2008
+2007
 2000
 2003
 2004
@@ -895,6 +904,8 @@ Entrée en vigueur
 1999
 2003
 2004
+2007
+2006 A
 2004
 2002
 2002
@@ -902,16 +913,15 @@ Entrée en vigueur
 2000
 2002
 2003
+2006
 2002 A
 2000
 2000
-2004
-2006
-2004
 
 1er juillet
 1er mai
 1er juin
+1er mars
 1er juillet
 1er juillet
 1er juillet
@@ -920,6 +930,8 @@ Entrée en vigueur
 1er juillet
 1er juillet
 1er février
+1er mai
+1er novembre
 1er juillet
 1er février
 1er juin
@@ -929,6 +941,8 @@ Entrée en vigueur
 1er juillet
 1er septembre
 1er mai
+1er juillet
+6 juin
 1er juillet
 1er août
 1er avril
@@ -936,16 +950,15 @@ Entrée en vigueur
 1er juillet
 1er novembre
 1er avril
+1er février
 1er avril
-1er juillet
-1er juillet
-1er octobre
 1er juillet
 1er juillet
 
 2002
 2006
 2004
+2008
 2004
 2002
 2002
@@ -954,6 +967,8 @@ Entrée en vigueur
 2002
 2002
 2003
+2008
+2007
 2002
 2004
 2004
@@ -963,6 +978,8 @@ Entrée en vigueur
 2002
 2003
 2004
+2007
+2006
 2004
 2002
 2003
@@ -970,9 +987,46 @@ Entrée en vigueur
 2002
 2002
 2004
+2007
 2003
 2002
 2002
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+
+0.311.55
+
+Convention pénale sur la corruption
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Suède*
+Suisse*
+Turquie
+
+25 juin
+31 mars
+29 mars
+
+*
+
+a
+b
+
+Entrée en vigueur
+
+2004
+2006
+2004
+
+1er octobre
+1er juillet
+1er juillet
+
 2004
 2006
 2004
@@ -982,13 +1036,11 @@ Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont
 RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
 du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit
 international public (DDIP), Section des traités internationaux, 3003 Berne.
-
-Convention pénale sur la corruption
-
-0.311.55
+La convention ne s'applique pas aux îles Féroé et au Groënland.
+Pour le Royaume en Europe.
 
 Réserves et déclarations
-Suisse3
+Suisse4
 La Suisse se réserve le droit de n’appliquer l’art. 12 que dans la mesure où les faits
 visés constituent une infraction selon le droit suisse.
 La Suisse se réserve le droit de n’appliquer l’art. 17, par. 1, let. b et c, que dans la
@@ -1001,9 +1053,9 @@ de son pouvoir d’appréciation.
 L’autorité désignée par la Suisse en application de l’art. 29 est l’Office fédéral de la
 justice, CH-3003 Berne.
 
-3
+4
 
-Art. 1 al. 1 de l'AF du 7 oct. 2005 (RO 2006 2371)
+Art. 1 al. 1 de l’AF du 7 oct. 2005 (RO 2006 2371)
 
 17
 
