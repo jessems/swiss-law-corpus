@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "411.102"
 title: "Verordnung des Erziehungsrates über Zeugnisse und Beförderung der Schülerinnen und Schüler an den Primar- und den Orientierungsschulen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/73087/de"
+version: "2008-02-01"
+source: "https://www.lexfind.ch/tolv/73090/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14458"
 format: "pdf"
 ---
@@ -496,7 +496,7 @@ Oktober 2004 (Amtsblatt 2004, S. 1387).
 (Amtsblatt 2006, S. 751).
 5) Fassung gemäss ERB vom 25. Oktober 2006, in Kraft getreten am 1.
 November 2006 (Amtsblatt 2006, S. 1489).
-6) Fassung gemäss ERB vom 7. März 2006, in Kraft getreten am 8. März 2007
+6) Fassung gemäss ERB vom 7. März 2007, in Kraft getreten am 8. März 2007
 (Amtsblatt 2007, S. 397).
 7) Fassung gemäss ERB vom 23. Januar 2008, in Kraft getreten am 1. Februar
 2008 (Amtsblatt 2008, S. 159).
