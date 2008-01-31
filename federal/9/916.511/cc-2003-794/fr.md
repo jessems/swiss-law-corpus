@@ -4,8 +4,8 @@ sr: "916.511"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/794"
 title: "Ordonnance de l'OFAG du 2 décembre 2003 concernant les pays exemptés de la déclaration obligatoire selon l'ordonnance agricole sur la déclaration (Liste des pays OAgrD)"
 lang: "fr"
-version: "2007-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/794/20070201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-794-20070201-fr-pdf-a.pdf"
+version: "2008-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/794/20080201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-794-20080201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance de l’OFAG
 concernant les pays exemptés de la déclaration obligatoire
 selon l’ordonnance agricole sur la déclaration
 (Liste des pays OAgrD)
-du 2 décembre 2003 (Etat le 30 janvier 2007)
+du 2 décembre 2003 (Etat le 1er février 2008)
 
 L’Office fédéral de l’agriculture,
 vu l’art. 7, al. 1, de l’ordonnance agricole du 26 novembre 2003 sur la déclaration1,
@@ -39,13 +39,14 @@ c.
 gibier d’élevage à onglons: gibier de l’ordre des artiodactyles élevé dans des
 enclos, notamment les cerfs et les chevreuils.
 
-Art. 2
+Art. 22
 
 Interdiction de production concernant les hormones et les SPAM
 
 Sont mentionnés à l’annexe 1 les pays où l’utilisation d’hormones et/ou de SPAM
 dans l’alimentation des catégories animales énumérées fait l’objet d’une interdiction
-légale équivalente, assortie d’un programme de surveillance.
+légale équivalente, assortie d’un programme de surveillance. Lors de l’importation
+de denrées alimentaires d’origine animale, les conditions relevant de la police vétérinaire sont réservées.
 Art. 3
 
 Interdiction de production concernant l’élevage en batteries
@@ -61,6 +62,8 @@ La présente ordonnance entre en vigueur le 1er janvier 2004.
 RO 2003 5499
 1
 RS 916.51
+2
+Nouvelle teneur selon le ch. I de l'O de l'OFAG du 18 janv. 2008 (RO 2008 335).
 
 1
 
@@ -68,7 +71,7 @@ RS 916.51
 
 Agriculture
 
-Annexe 12
+Annexe 13
 (art. 2)
 Pays
 
@@ -154,7 +157,7 @@ les spéculations animales et abrogeant les directives 81/602/CEE,
 
 Résolution N° 447/2004
 
-2
+3
 
 2
 
@@ -474,7 +477,7 @@ hormones
 
 Agriculture
 
-Annexe 23
+Annexe 24
 (art. 3)
 Pays
 
@@ -527,7 +530,7 @@ batteries
 issues de la production
 biologique
 
-3
+4
 
 6
 
