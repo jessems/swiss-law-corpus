@@ -3,229 +3,222 @@ jurisdiction: "GL"
 number: "III I/3"
 title: "Reglement über die Anwaltsprüfung"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/35231/de"
+version: "2008-02-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20I/3/versions/832/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7082"
-format: "pdf"
+format: "lexwork"
 ---
-
-Kanton Glarus
-1999
 
 III I/3
 
 Reglement über die Anwaltsprüfung
-(Vom 14. März 1991)
 
-Die Verwaltungskommission der Gerichte des Kantons Glarus,
-gestützt auf Artikel 67 des Gesetzes vom 6. Mai 1990 über die Gerichtsorganisation des Kantons Glarus (GOG)1),
+Vom 03.04.2007 (Stand 01.02.2008)
+
+Die Anwaltskommission des Kantons Glarus,
+
+gestützt auf die Artikel 9 Absatz 2 und 11 Absatz 2 Anwaltsgesetz des Kantons Glarus vom 5. Mai 2002[^1],
+
 beschliesst:
-Art. 1
-Anmeldung
-1
-Bewerber, welche die Prüfung zur Erlangung des Glarner Anwaltspatentes
-im Sinne der Artikel 66 Absatz 1 und 67 GOG bestehen wollen, haben sich
-bis jeweils 31. Mai bei der Verwaltungskommission der Gerichte des Kantons Glarus (Kommission) anzumelden, welche über die Zulassung entscheidet.
-2
-Verspätete Anmeldungen werden für die Prüfung des folgenden Jahres vorgemerkt.
-3
-Der Anmeldung sind sämtliche Belege über die Erfüllung der Zulassungsvoraussetzungen gemäss Artikel 2 beizulegen.
 
-Art. 2 *
-Voraussetzungen
-1 Zur Anwaltsprüfung werden nur Bewerber zugelassen, welche
-a. sich über den Abschluss eines juristischen Studiums (Lizentiat oder Doktorat) an der juristischen Fakultät einer schweizerischen Hochschule ausweisen können;
-b. im Zeitpunkt der Anmeldung ein einjähriges Praktikum oder eine sonst
-anrechenbare Berufstätigkeit gemäss Artikel 3 hienach absolviert haben,
-wobei diese Tätigkeit nicht mehr als fünf Jahre zurückliegen darf;
-c. das Schweizer Bürgerrecht besitzen, handlungsfähig sind und einen einwandfreien Leumund geniessen.
-2 Erfüllt ein Bewerber bei der erstmaligen Anmeldung die Zulassungsvoraussetzung gemäss Absatz 1 Buchstabe b hiervor, so wird er auch zu allfälligen
-Wiederholungsprüfungen zugelassen, sofern er diese innert fünf Jahren
-ablegt.
+###### Art. 1 Grundsatz
 
-Art. 3 *
-Praktische Tätigkeit
-1
-Der Bewerber hat nach Studienabschluss während mindestens eines Jahres eine vollamtliche juristische Tätigkeit bei den glarnerischen Gerichten
-1)
+<sup>1</sup> Das vorliegende Reglement ordnet den Inhalt und die Durchführung der Anwaltsprüfung, die Abnahme der Eignungsprüfung und die Führung des Gesprächs zur Prüfung der beruflichen Fähigkeiten nach dem Bundesgesetz vom 23. Juni 2000 über die Freizügigkeit der Anwältinnen und Anwälte (BGFA).
 
-GS III A/2
+# 1. Anwaltsprüfung
 
-7. 5. 2006 – 30/31
+###### Art. 2 Prüfungstermine
 
-1
+<sup>1</sup> Die Prüfungen finden zweimal im Jahr, jeweils im Frühjahr und im Herbst statt. Die mündliche Prüfung findet frühestens zwei Wochen nach dem Versand der schriftlichen Mitteilung des Entscheides über die Zulassung zur mündlichen Prüfung statt.
 
-III I/3
+<sup>2</sup> Die Anwaltskommission bestimmt die Anmeldungs- und Prüfungstermine und macht diese im Amtsblatt des Kantons Glarus bekannt.
 
-Anwaltsprüfung – R
+###### Art. 3 Zulassung zur Prüfung
 
-oder als Praktikant bei einem glarnerischen Rechtsanwalt auszuüben. Bei
-der Berechnung der Jahresfrist sind Abwesenheiten, insbesondere solche
-wegen Krankheit, Unfalls, Militärdienstes oder Ferien, abzuziehen.
-2
-Die Kommission kann auch eine in Teilzeit ausgeübte juristische Tätigkeit
-im Sinne von Absatz 1 ganz oder teilweise anrechnen. Ferner kann sie eine
-ausserhalb des Kantons Glarus oder eine auf der Staatskanzlei, beim
-Grundbuchamt, dem Betreibungs- und Konkursamt oder auf dem Verhöramt
-des Kantons Glarus vollamtlich oder teilzeitlich ausgeübte praktische juristische Tätigkeit ganz oder teilweise anrechnen, bei ausserkantonaler Tätigkeit jedoch höchstens bis zur Dauer von vier Monaten.
-3 Vor Aufnahme der Praktikumstätigkeit hat der Bewerber bei der Kommission die Bewilligung einzuholen. Diese wird aufgrund eines Planes des
-Bewerbers erteilt, aus dem hervorgeht, wo und wann das Praktikum absolviert werden soll.
-4 Der Praktikant ist befugt, unter Verantwortung des in der Bewilligung
-bezeichneten Anwaltes vor sämtlichen glarnerischen Gerichten, Behörden
-und Amtsstellen aufzutreten.
-Art. 4
-Organisation
-1
+<sup>1</sup> Bewerberinnen und Bewerber, welche die Prüfung zur Erlangung des Glarner Anwaltspatentes bestehen wollen, haben sich schriftlich beim Präsidium der Anwaltskommission des Kantons Glarus (Anwaltskommission) anzumelden, welches über die Zulassung entscheidet.
 
-Die Anwaltsprüfung wird gemäss Artikel 67 Absatz 1 GOG durch die Kommission unter Beizug eines vom Glarner Anwaltsverband vorgeschlagenen
-Vertreters durchgeführt.
-2 Nach Ablauf der Anmeldefrist entscheidet die Kommission über die Zulassung der einzelnen Bewerber, die Termine der schriftlichen und mündlichen
-Prüfung und darüber, ob gemäss Artikel 67 Absatz 2 GOG auswärtige Experten beizuziehen sind. Die Entscheide sind den Bewerbern schriftlich mitzuteilen.
-Art. 5
-Gliederung und Prüfungsstoff
-Die Prüfung umfasst einen schriftlichen und einen mündlichen Teil und
-erstreckt sich auf folgende Fächer:
-a. eidgenössisches und kantonales Staats- und Verfassungsrecht;
-b. Privatrecht des Bundes (ZGB, OR, IPRG) und des Kantons;
-c. eidgenössisches und kantonales Zivilprozessrecht;
-d. Schuldbetreibungs- und Konkursrecht;
-e. Straf- und Strafprozessrecht;
-f. Strassenverkehrsrecht;
-g. kantonales Verwaltungsrecht, eidgenössisches Verwaltungsrecht (direkte
-Bundessteuer, Sozialversicherung) sowie eidgenössisches und kantonales Verfahrensrecht.
-2
+<sup>2</sup> Verspätete Anmeldungen werden für den folgenden Prüfungstermin vorgemerkt.
 
-Anwaltsprüfung – R
+###### Art. 4 Voraussetzungen
 
-III I/3
+<sup>1</sup> Dem Gesuch müssen folgende Belege beiliegen, welche die Erfüllung der Zulassungsvoraussetzung bestätigen:
 
-Art. 6
-Prüfungstermine
-Die schriftliche Prüfung findet im September/Oktober statt. Die mündliche
-Prüfung findet frühestens drei Wochen nach der schriftlichen Mitteilung des
-Entscheides über die Zulassung zur mündlichen Prüfung statt.
-Art. 7
-Durchführung der schriftlichen Prüfung
-1 Die zweiteilige schriftliche Prüfung wird in Klausur durchgeführt. Sie wird
-auf zwei Tage verteilt und umfasst zwei Arbeiten, wofür dem Bewerber je
-sechs Stunden zur Verfügung stehen.
-2
-Für die schriftlichen Arbeiten werden den Bewerbern in der Regel ausschliesslich amtliche Textausgaben der in Frage stehenden eidgenössischen und kantonalen Erlasse abgegeben.
-3 Für die schriftlichen Arbeiten hat sich der Bewerber einer Schreibmaschine
-(ohne Speicher) zu bedienen. Nicht zugelassen sind Textverarbeitungssowie andere elektronische Systeme. Hingegen kann auf Gesuch hin durch
-die Kommission ausnahmsweise die handschriftliche Abfassung der schriftlichen Prüfung bewilligt werden.
-4 Die Verwendung unerlaubter Hilfsmittel hat die Ungültigkeit der Prüfung
-zur Folge. Ausserdem wird der Fehlbare von der Zulassung zu einer neuen
-Prüfung ausgeschlossen.
+- a. ein Ausweis über den Abschluss eines juristischen Studiums gemäss Artikel 7 BGFA;
+- b. Bestätigungen über das absolvierte Praktikum oder eine sonst anrechenbare Berufstätigkeit gemäss Artikel 5 hiernach, wobei diese Tätigkeit nicht mehr als fünf Jahre zurückliegen darf;
+- c. ein Handlungsfähigkeitszeugnis;
+- d. ein Auszug aus dem Strafregister;
+- e. ein Auszug aus dem Betreibungsregister;
+- f. eine schriftliche Erklärung, dass Behörden und Private gegenüber der Anwaltskommission zwecks Überprüfung der Zulassungsvoraussetzungen von ihrem Amts- und Berufsgeheimnis entbunden werden.
 
-Art. 8
-Zulassung zur mündlichen Prüfung
-1 Jeweils nach Schluss der zweiten schriftlichen Klausur legen die mit der
-Durchführung betrauten Mitglieder die Arbeiten mit ihrem Bewertungsantrag
-der Kommission vor.
-2 Bewertet die Kommission beide schriftlichen Arbeiten als ungenügend
-(unter Note 4) oder beträgt die Durchschnittsnote weniger als 3,0, so wird
-der Bewerber zur mündlichen Prüfung nicht zugelassen und die Prüfung gilt
-als nicht bestanden.
+<sup>2</sup> Wer bei der erstmaligen Anmeldung die Zulassungsvoraussetzung gemäss des vorstehenden Absatzes 1 Buchstaben a und b erfüllt, wird auch zu allfälligen Wiederholungsprüfungen zugelassen, sofern diese innert fünf Jahren seit Nichtbestehen der ersten Prüfung abgelegt werden.
 
-Art. 9
-Durchführung der mündlichen Prüfung
-1 Die mündliche Prüfung vor der gesamten Kommission umfasst den Prü-
+###### Art. 5 Praktische Tätigkeit
 
-fungsstoff gemäss Artikel 5 und dauert höchstens zwei Stunden. Die Bewerber werden einzeln geprüft.
-2 Werden ausnahmsweise zwei Bewerber miteinander geprüft, wovon ihnen
-mit der Einladung zur mündlichen Prüfung Kenntnis zu geben ist, so dauert
-die Prüfung höchstens drei Stunden.
-7. 5. 2006 – 30/31
+<sup>1</sup> Die Bewerberin oder der Bewerber hat nach Studienabschluss während mindestens eines Jahres eine vollamtliche juristische Tätigkeit bei den glarnerischen Gerichten oder bei einer im Anwaltsregister des Kantons Glarus eingetragenen Person auszuüben. Bei der Berechnung der Jahresfrist sind Abwesenheiten, insbesondere solche wegen Krankheit, Unfalls, Militärdienstes oder Ferien, abzuziehen.
 
-3
+<sup>2</sup> Das Präsidium der Anwaltskommission kann auch eine in Teilzeit ausgeübte juristische Tätigkeit im Sinne von Absatz 1 ganz oder teilweise anrechnen. Ferner kann es eine ausserhalb des Kantons Glarus oder eine in der Verwaltung oder auf dem Verhöramt des Kantons Glarus vollamtlich oder teilzeitlich ausgeübte praktische juristische Tätigkeit oder eine Tätigkeit bei Rechtsdiensten von Unternehmen ganz oder teilweise anrechnen. Eine ausserkantonale Tätigkeit kann jedoch höchstens bis zur Dauer von vier Monaten angerechnet werden.
 
-III I/3
+###### Art. 6 \* Form der Prüfung
 
-Anwaltsprüfung – R
+<sup>1</sup> Die Anwaltsprüfung gliedert sich in eine schriftliche und in eine mündliche Prüfung.
 
-Art. 10
-Bewertung
-1 Die schriftlichen Arbeiten und die Gesamtleistung in der mündlichen Prüfung werden von der Kommission wie folgt bewertet:
-Note 6: sehr gut
-Note 5: gut
-Note 4: genügend
-Note 3: ungenügend
-Note 2: schwach
-Note 1: sehr schwach
-Dazwischen sind halbe Noten zulässig.
-2
-Die Prüfung ist bestanden, wenn die Durchschnittsnote aus dem schriftlichen und aus dem mündlichen Teil der Prüfung mindestens 4,0 beträgt.
+###### Art. 7 Prüfungsstoff
 
-Art. 11
-Erteilung des Anwaltspatentes
-Die Erteilung des Anwaltspatentes nach bestandener Prüfung richtet sich
-nach Artikel 66 GOG.
+<sup>1</sup> Der Prüfungsstoff umfasst:
 
-Art. 12
-Wiederholung der Prüfung
-1
-Bewerber, welche die schriftliche Prüfung nicht bestanden haben, können
-sich auf den nächsten ordentlichen Termin erneut zur Prüfung anmelden.
-2
-Bewerber, welche die mündliche Prüfung nicht bestanden haben, haben
-die gesamte Prüfung zu wiederholen. In Ausnahmefällen kann die Kommission von der Wiederholung der schriftlichen Prüfung befreien.
-3
-Nach dreimaligem Misserfolg wird ein Bewerber zu einer erneuten Prüfung
-nicht mehr zugelassen. Ein Rückzug ohne hinreichenden Grund nach Prüfungsbeginn gilt als Misserfolg.
+- a. eidgenössisches und kantonales Staats-, Verfassungs- und Verwaltungsrecht einschliesslich Verfahrensrecht;
+- b. Privatrecht des Bundes (ZGB, OR, IPRG) und des Kantons;
+- c. Zivilprozessrecht (inkl. Gerichtsorganisationsrecht);
+- d. Schuldbetreibungs- und Konkursrecht;
+- e. Straf- und Strafprozessrecht sowie Strassenverkehrsrecht;
+- f. Sozialversicherungsrecht sowie eidgenössisches und kantonales Steuerrecht;
+- g. Anwaltsrecht;
+- h. wichtige interkantonale und internationale Abkommen.
 
-Art. 13
-Prüfungsgebühren
-1 Die Prüfungsgebühr für die ganze Prüfung, einschliesslich Patenterteilung
-und Publikation des Entscheides, beträgt 2000 Franken.
-2
-Wer die Prüfung nicht besteht oder sich von der Prüfung zurückzieht, hat
-eine Gebühr von 1200 Franken zu entrichten.
-3 Die Prüfungsgebühr gemäss Absatz 1 ist vor Beginn der schriftlichen Prüfung bei der Gerichtskasse einzuzahlen.
+###### Art. 8 Durchführung der schriftlichen Prüfung
 
-4
+<sup>1</sup> Die schriftliche Prüfung wird in Klausur durchgeführt. Sie umfasst das Erstellen einer oder mehrerer Arbeiten, wobei sich die Aufgabenstellung über verschiedene Rechtsgebiete gemäss Artikel 7 erstrecken kann. \*
 
-Anwaltsprüfung – R
+<sup>2</sup> Für die Klausurarbeit stehen acht Stunden zur Verfügung. \*
 
-III I/3
+<sup>3</sup> Für die schriftlichen Arbeiten werden den Bewerberinnen und Bewerbern in der Regel ausschliesslich amtliche Textausgaben der in Frage stehenden eidgenössischen und kantonalen Erlasse abgegeben.
 
-Art. 14
-Erlass der Prüfung
-Der ganze oder teilweise Erlass der Prüfung nach Artikel 66 Absatz 2 GOG
-bleibt vorbehalten.
-Art. 15
-Inkrafttreten, Aufhebung bisherigen Rechts
-1 Dieses Reglement tritt sofort in Kraft und findet erstmals Anwendung für
-die 1991 allenfalls durchzuführende Anwaltsprüfung.
-2
-Dieses Reglement findet auch Anwendung für die erneute Prüfung von
-Bewerbern, welche eine Prüfung nach bisherigem Recht nicht bestanden
-haben und sie nach Inkrafttreten dieses Reglementes wiederholen wollen.
-3 Mit dem Inkrafttreten dieses Reglementes sind aufgehoben:
-– das Reglement vom 31. Mai 1976 über die Zulassung zum Anwaltsberuf
-und zur öffentlichen Beurkundung im Kanton Glarus1), ausgenommen
-Artikel 3;
-– die Vorschriften vom 17. November 1983 über die Durchführung der
-Anwaltsprüfung.
+###### Art. 9 \* Benotung und Zulassung zur mündlichen Prüfung
 
-Änderungen des Reglementes:
-Verwaltungs(SBE 5. Bd. Heft 2 S. 78)
-kommission
-(Art. 3 Abs. 2) in Kraft ab 1. Januar 1992
-der Gerichte
-29. Okt. 1991
-Verwaltungs(SBE 7. Bd. Heft 2 S. 79)
-kommission
-Art. 2, 3 Abs. 1 und 2 in Kraft ab 1. Januar 1999
-der Gerichte
-16. Dez. 1998
-Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
-(GS II A/3/2): Art. 3 Abs. 2 in Kraft ab LG 2006
+<sup>1</sup> Die Anwaltskommission legt auf Antrag der Referenten die Note für die schriftliche Prüfung definitiv fest. Beträgt diese weniger als 4,0, so wird die Bewerberin oder der Bewerber nicht zur mündlichen Prüfung zugelassen und die Prüfung gilt als nicht bestanden.
 
-1)
+###### Art. 10 Durchführung der mündlichen Prüfung
 
-GS III C/6; nun GS III I/2
+<sup>1</sup> Die mündliche Prüfung umfasst den Prüfungsstoff gemäss Artikel 7 und dauert höchstens zwei Stunden. Die Bewerberinnen und Bewerber werden in der Regel einzeln geprüft.
 
-7. 5. 2006 – 30/31
+<sup>2</sup> Änderungen des Prüfungsstoffs oder des Prüfungsablaufs sind so früh wie möglich, spätestens aber mit der schriftlichen Mitteilung des Entscheides über die Zulassung zur mündlichen Prüfung mitzuteilen.
 
-5
+<sup>3</sup> Die mündliche Prüfung kann mit technischen Hilfsmitteln aufgezeichnet werden.
+
+###### Art. 11 \* Bewertung
+
+<sup>1</sup> Die Leistung der schriftlichen Prüfung und die Leistung der mündlichen Prüfung werden von der Anwaltskommission wie folgt bewertet:
+
+- a. Note 6: sehr gut,
+- b. Note 5: gut,
+- c. Note 4: genügend,
+- d. Note 3: ungenügend,
+- e. Note 2: schwach,
+- f. Note 1: sehr schwach.
+
+Halbe Noten sind zulässig.
+
+<sup>2</sup> Die Prüfung ist bestanden, wenn der Durchschnitt aus der Note für die schriftliche Prüfung und aus der Note für die mündliche Prüfung mindestens 4,0 beträgt.
+
+###### Art. 12 \* Eröffnung des Prüfungsergebnisses
+
+<sup>1</sup> Die Note für die schriftliche Prüfung und das Gesamtergebnis der Prüfung werden den Bewerberinnen und Bewerbern schriftlich eröffnet.
+
+###### Art. 13 Erteilung des Anwaltspatentes
+
+<sup>1</sup> Die Erteilung des Anwaltspatentes nach bestandener Prüfung richtet sich nach Artikel 9 des Anwaltsgesetzes.
+
+###### Art. 14 Wiederholung der Prüfung
+
+<sup>1</sup> Wer die Prüfung nicht bestanden hat, kann sich auf den nächsten ordentlichen Termin erneut zur Prüfung anmelden.
+
+<sup>2</sup> Wer die Prüfung nicht bestanden hat, aber in der schriftlichen Prüfung eine Note von mindestens 4,5 aufweist, ist beim nächsten Versuch von der Wiederholung dieses Prüfungsteils befreit. \*
+
+<sup>3</sup> Nach dreimaligem Misserfolg wird eine Bewerberin oder ein Bewerber zu einer erneuten Prüfung nicht mehr zugelassen. Ein Abbruch ohne entschuldbaren Grund nach Prüfungsbeginn gilt als Misserfolg.
+
+###### Art. 15 Verwendung unerlaubter Hilfsmittel
+
+<sup>1</sup> Bei pflichtwidrigem Verhalten während Prüfungen, insbesondere bei Prüfungsbetrug oder dessen Versuch, gilt die Anwaltsprüfung als nicht bestanden. Die Anwaltskommission entscheidet auf Antrag des Referenten.
+
+<sup>2</sup> Ein erneutes Gesuch um Zulassung zur Prüfung ist erst nach Ablauf von drei Jahren zulässig.
+
+# 2. Eignungsprüfung und Prüfungsgespräch
+
+###### Art. 16 Eignungsprüfung
+
+<sup>1</sup> Die Zulassung zur Eignungsprüfung richtet sich nach Artikel 31 BGFA. Auf die Durchführung der Eignungsprüfung sind die Bestimmungen des 1. Abschnitts dieses Reglements sinngemäss anwendbar.
+
+<sup>2</sup> Der Anmeldung zur Eignungsprüfung sind beizulegen:
+
+- a. eine Darstellung des beruflichen Werdegangs und der erworbenen Berufskenntnisse;
+- b. Bescheinigungen gemäss Artikel 31 Absatz 1 BGFA;
+- c. eine schriftliche Erklärung, dass Behörden und Private gegenüber der Anwaltskommission zwecks Überprüfung der Zulassungsvoraussetzungen von ihrem Amts- und Berufsgeheimnis entbunden werden.
+
+###### Art. 17 Prüfungsgespräch
+
+<sup>1</sup> Die Zulassung zum Prüfungsgespräch richtet sich nach Artikel 30 BGFA. Die Durchführung des Gesprächs zur Prüfung der beruflichen Fähigkeiten richtet sich nach Artikel 32 BGFA. Die Bestimmungen des 1. Abschnitts dieses Reglements gelangen sinngemäss zur Anwendung.
+
+<sup>2</sup> Der Anmeldung zum Prüfungsgespräch sind beizulegen:
+
+- a. eine Darstellung des beruflichen Werdegangs und der erworbenen Berufskenntnisse;
+- b. Bescheinigungen gemäss Artikel 31 Absatz 1 BGFA;
+- c. Bescheinigung über den Eintrag in einer Liste gemäss Artikel 28 BGFA während mindestens drei Jahren;
+- d. Ausweise über die Tätigkeit im schweizerischen Recht gemäss Artikel 30 Absatz 1 Buchstabe b BGFA;
+- e. eine schriftliche Erklärung, dass Behörden und Private gegenüber der Anwaltskommission zwecks Überprüfung der Zulassungsvoraussetzungen von ihrem Amts- und Berufsgeheimnis entbunden werden.
+
+# 3. Gebühren
+
+###### Art. 18 Anwaltsprüfung
+
+<sup>1</sup> Die Gebühr für die Anwaltsprüfung und die Erteilung des Anwaltspatentes beträgt 2000–5000 Franken.
+
+###### Art. 19 Eignungsprüfung und Prüfungsgespräch
+
+<sup>1</sup> Die Gebühr für die Eignungsprüfung gemäss Artikel 31 BGFA und für das Gespräch zur Prüfung der beruflichen Fähigkeiten gemäss Artikel 32 BGFA beträgt 1500–4000 Franken.
+
+###### Art. 20 Festsetzung
+
+<sup>1</sup> Bei der Festsetzung der Gebühren ist den entstandenen Kosten Rechnung zu tragen.
+
+<sup>2</sup> Bei Rückzug oder Abweisung eines Zulassungsgesuches kann die Gebühr bis auf einen Zehntel herabgesetzt werden.
+
+<sup>3</sup> Die Gebühren sind vorzuschiessen.
+
+# 4. Rechtsschutz und Übergangsbestimmungen
+
+###### Art. 21 Rechtsmittel
+
+<sup>1</sup> Soweit dieses Reglement oder übergeordnetes Recht keine besonderen Vorschriften enthält, findet das Gesetz vom 4. Mai 1986 über die Verwaltungsrechtspflege[^2] sinngemäss Anwendung.
+
+###### Art. 22 Präsidialverfügungen
+
+<sup>1</sup> Gegen Verfügungen des Präsidiums der Anwaltskommission kann innert zehn Tagen Einsprache bei der Anwaltskommission erhoben werden.
+
+###### Art. 23 Inkrafttreten, Aufhebung bisherigen Rechts
+
+<sup>1</sup> Dieses Reglement tritt am 1. Mai 2007 in Kraft und findet erstmals Anwendung auf die im Herbst 2007 durchzuführende Anwaltsprüfung.
+
+<sup>2</sup> Es findet auch Anwendung auf die Wiederholungsprüfung von Bewerberinnen und Bewerbern, welche eine Prüfung nach bisherigem Recht nicht bestanden haben und sie nach Inkrafttreten dieses Reglements wiederholen wollen.
+
+<sup>3</sup> Mit dem Inkrafttreten dieses Reglements ist das Reglement der Verwaltungskommission der Gerichte des Kantons Glarus vom 14. März 1991 über die Anwaltsprüfung aufgehoben.
+
+SBE X/4 199
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 03.04.2007 | 01.05.2007 | Erlass | Erstfassung | SBE X/4 199 |
+| 24.01.2008 | 01.02.2008 | Art. 6 | totalrevidiert | SBE X/7 447 |
+| 24.01.2008 | 01.02.2008 | Art. 8 Abs. 1 | geändert | SBE X/7 447 |
+| 24.01.2008 | 01.02.2008 | Art. 8 Abs. 2 | geändert | SBE X/7 447 |
+| 24.01.2008 | 01.02.2008 | Art. 9 | totalrevidiert | SBE X/7 447 |
+| 24.01.2008 | 01.02.2008 | Art. 11 | totalrevidiert | SBE X/7 447 |
+| 24.01.2008 | 01.02.2008 | Art. 12 | totalrevidiert | SBE X/7 447 |
+| 24.01.2008 | 01.02.2008 | Art. 14 Abs. 2 | geändert | SBE X/7 447 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 03.04.2007 | 01.05.2007 | Erstfassung | SBE X/4 199 |
+| Art. 6 | 24.01.2008 | 01.02.2008 | totalrevidiert | SBE X/7 447 |
+| Art. 8 Abs. 1 | 24.01.2008 | 01.02.2008 | geändert | SBE X/7 447 |
+| Art. 8 Abs. 2 | 24.01.2008 | 01.02.2008 | geändert | SBE X/7 447 |
+| Art. 9 | 24.01.2008 | 01.02.2008 | totalrevidiert | SBE X/7 447 |
+| Art. 11 | 24.01.2008 | 01.02.2008 | totalrevidiert | SBE X/7 447 |
+| Art. 12 | 24.01.2008 | 01.02.2008 | totalrevidiert | SBE X/7 447 |
+| Art. 14 Abs. 2 | 24.01.2008 | 01.02.2008 | geändert | SBE X/7 447 |
+
+[^1]: GS III I/1
+[^2]: GS III G/1
