@@ -4,37 +4,35 @@ sr: "935.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/751_751_751"
 title: "Bundesgesetz vom 10. Oktober 1997 über die Förderung von Innovation und Zusammenarbeit im Tourismus"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/751_751_751/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-751_751_751-20070101-de-pdf-a.pdf"
+version: "2008-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/751_751_751/20080201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-751_751_751-20080201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Bundesgesetz
-über die Förderung von Innovation
-und Zusammenarbeit im Tourismus1
+über die Förderung von Innovation,
+Zusammenarbeit und Wissensaufbau im Tourismus
 
 935.22
 
-vom 10. Oktober 1997 (Stand am 13. Juni 2006)
+vom 30. September 2011 (Stand am 1. Februar 2012)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf Artikel 31bis Absätze 2 und 3 Buchstabe c der Bundesverfassung2,
-nach Einsicht in den Bericht des Bundesrates vom 29. Mai 19963
-über die Tourismuspolitik des Bundes,
-nach Einsicht in die Botschaft des Bundesrates vom 9. Dezember 19964,
+gestützt auf Artikel 103 der Bundesverfassung1,
+nach Einsicht in die Botschaft des Bundesrates vom 23. Februar 20112,
 beschliesst:
-Art. 15
+Art. 1
 
 Gegenstand
 
-Der Bund kann im Rahmen der bewilligten Kredite Finanzhilfen für die Innovation
-und die Zusammenarbeit im Tourismus gewähren.
+Der Bund kann im Rahmen der bewilligten Kredite Finanzhilfen zur Förderung der
+Innovation, der Zusammenarbeit und des Wissensaufbaus im Tourismus gewähren.
 Art. 2
 
 Unterstützte Vorhaben
 
-Der Bund konzentriert den grösseren Teil der Mittel auf wenige Vorhaben. Dabei
-kann er unterstützen:
+1 Der Bund kann Vorhaben unterstützen, mit denen folgende Ziele verfolgt werden:
+
 a.
 
 die Entwicklung und Einführung neuer Produkte, Ausrüstungen und Vertriebskanäle;
@@ -45,157 +43,128 @@ die Verbesserung der bestehenden Dienstleistungen;
 
 c.
 
-die Schaffung von Strukturen, die eine Steigerung der Effizienz ermöglichen;
+die Schaffung wettbewerbsfähiger Strukturen, die eine Steigerung der Effizienz ermöglichen;
 
 d.
 
-die Verbesserung der Aus- und Weiterbildung;
+die Verbesserung der Aus- und Weiterbildung.
 
-e.6 die Forschung und Entwicklung sowie deren Koordination.
+2 Er konzentriert den grösseren Teil der Mittel auf wenige, bedeutende Vorhaben.
+
 Art. 3
 
-Voraussetzungen und Auflagen
+Voraussetzungen
 
-1 Die Vorhaben werden nur unterstützt, wenn sie:
+1 Vorhaben werden nur unterstützt, wenn sie:
 
 a.
 
 zur Stärkung der Wettbewerbsfähigkeit der Schweiz als Tourismusland beitragen;
 
-AS 1998 751
+b.
+
+zu einer nachhaltigen Entwicklung des Tourismus beitragen; und
+
+c.
+
+attraktive Beschäftigungsmöglichkeiten schaffen oder sichern.
+
+2 Vorhaben nach Absatz 1 werden zudem nur unterstützt, wenn sie:
+
+a.
+
+gesamtschweizerisch angelegt sind oder eine gesamtschweizerische Koordination verlangen; oder
+
+AS 2012 501
 1
-Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Nov. 2003
-(AS 2003 3747 3748; BBl 2002 7155).
+SR 101
 2
-[BS 1 3]. Den genannten Bestimmungen entsprechen heute die Art. 95, 98 und 103 der BV
-vom 18. April 1999 (SR 101).
-3
-BBl 1996 III 852
-4
-BBl 1997 I 1412
-5
-Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Nov. 2003
-(AS 2003 3747 3748; BBl 2002 7155).
-6
-Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Nov. 2003
-(AS 2003 3747 3748; BBl 2002 7155).
+BBl 2011 2337
 
 1
 
 935.22
+b.
 
 Dienstleistungsgewerbe
 
-b.
+regional oder lokal angelegt sind und den Kriterien von Modellvorhaben des
+Bundes entsprechen.
 
-die Entwicklung des Tourismus im Einklang mit Natur, Mensch und Umwelt
-fördern und attraktive Beschäftigungsmöglichkeiten sichern; und
-
-c.
-
-Modellcharakter haben oder in einer Region wesentliche Impulse für touristische Neuerungen auslösen.
-
-2 Die Vorhaben müssen zudem:
-
-a.
-
-innerhalb von sechs Monaten nach der Zusicherung der Finanzhilfe begonnen; und
-
-b.
-
-auf überbetrieblicher Ebene umgesetzt werden.
+3 Vorhaben müssen auf überbetrieblicher Ebene geplant und umgesetzt werden.
 
 Art. 4
 
+Auflage
+
+Die Vorhaben müssen innerhalb von sechs Monaten nach der Zusicherung der
+Finanzhilfe begonnen werden.
+Art. 5
+
 Höhe und Art der Finanzhilfen
 
-1 Der
+1 Der Bund kann Vorhaben mit einer Finanzhilfe bis zu 50 Prozent der anrechenba-
 
-Bund kann an die Gesamtkosten eines Vorhabens Finanzhilfen bis zu
-50 Prozent gewähren. Die Finanzhilfen werden in Pauschalbeiträgen ausgerichtet.
+ren Kosten unterstützen. Die Finanzhilfe wird in Pauschalbeiträgen ausgerichtet.
+2 Können für ein Vorhaben auch andere Bundessubventionen beansprucht werden,
 
-1bis Bei Vorhaben nach Artikel 2 Buchstabe e kann er die Gesamtkosten übernehmen.7
-2 Können für ein Vorhaben auch andere Bundessubventionen beansprucht werden, so
-
-dürfen die gesamten Bundesmittel höchstens die Hälfte der Gesamtkosten betragen.
-Art. 5
+so dürfen die gesamten Bundesmittel höchstens 50 Prozent der Gesamtkosten betragen.
+Art. 6
 
 Verfahren
 
 1 Gesuche um Finanzhilfe sind dem Staatssekretariat für Wirtschaft (SECO) einzu-
 
-reichen.8 Dieses holt die Stellungnahme der unmittelbar betroffenen Kantone ein. Es
+reichen. Dieses holt die Stellungnahmen der unmittelbar betroffenen Kantone ein. Es
 kann zur Prüfung der Gesuche auch Sachverständige beiziehen.
-2 Es entscheidet in Absprache mit den anderen Bundesämtern über die Gewährung der
+2 Es entscheidet nach Konsultation der direkt betroffenen Bundesämter über die
 
-Finanzhilfen.
-Art. 6
+Gewährung der Finanzhilfen.
+Art. 7
 
 Information und Evaluation
 
-Das SECO9 sorgt für den Austausch von Informationen und Erkenntnissen über die
-Vorhaben und für deren Evaluation.
-Art. 710
+1 Das SECO fördert den Austausch von Informationen im Tourismus im Allgemei-
+
+nen sowie über die unterstützten Vorhaben im Besonderen.
+2 Es stellt die Evaluation der unterstützen Vorhaben sicher.
+
 Art. 8
 
 Finanzierung
 
-Die Bundesversammlung legt die zur Verfügung stehenden Mittel als Verpflichtungskredit mit einfachem Bundesbeschluss fest.
-
-7
-8
-9
-10
-
-2
-
-Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Nov. 2003
-(AS 2003 3747 3748; BBl 2002 7155).
-Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Nov. 2003
-(AS 2003 3747 3748; BBl 2002 7155).
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
-Aufgehoben durch Anhang Ziff. 131 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
-
-Förderung von Innovationen und Zusammenarbeit im Tourismus – BG
-
+Die Bundesversammlung legt die zur Verfügung stehenden Mittel alle vier Jahre als
+Verpflichtungskredit mit einfachem Bundesbeschluss fest.
 Art. 9
 
-935.22
+Berichterstattung
+
+Der Bundesrat berichtet der Bundesversammlung über die Verwendung der gesprochenen finanziellen Mittel.
+Art. 10
 
 Vollzug
 
-1 Der Bundesrat berichtet der Bundesversammlung jährlich über die geförderten
+Der Bundesrat erlässt die Ausführungsbestimmungen.
 
-Vorhaben und deren Wirkungen.
-2 Er erlässt die Ausführungsbestimmungen.
-3 Das Eidgenössische Volkswirtschaftsdepartement vollzieht diesen Beschluss11.
+2
 
-Art. 10
+Förderung von Innovation, Zusammenarbeit und
+Wissensaufbau im Tourismus. BG
 
-Referendum, Geltungsdauer und Inkrafttreten
+Art. 11
 
-1 Dieser Beschluss12 ist allgemeinverbindlich; er untersteht dem fakultativen Refe-
+935.22
 
-rendum.13
-2 Er gilt während zehn Jahren ab Inkrafttreten.14
-3 Der Bundesrat bestimmt das Inkrafttreten.
+Referendum und Inkrafttreten
 
-Datum des Inkrafttretens: 1. Februar 199815
+1 Dieses Gesetz untersteht dem fakultativen Referendum.
+2 Der Bundesrat bestimmt das Inkrafttreten.
 
-11
-12
-13
-14
-15
+Datum des Inkrafttretens: 1. Febr. 20123
 
-Heute: Bundesgesetz (Art. 163 Abs. 1 BV; SR 101).
-Heute: Bundesgesetz (Art. 163 Abs. 1 BV; SR 101).
-Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Nov. 2003
-(AS 2003 3747 3748; BBl 2002 7155).
-Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Nov. 2003
-(AS 2003 3747 3748; BBl 2002 7155).
-BRB vom 19. Jan. 1998 (AS 1998 753).
+3
+
+BRB vom 30. Nov. 2011
 
 3
 
