@@ -4,8 +4,8 @@ sr: "0.632.401.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997"
 title: "Protocollo n. 2 del 22 luglio 1972 riguardante taluni prodotti agricoli trasformati"
 lang: "it"
-version: "2007-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20070801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20070801-it-pdf-a.pdf"
+version: "2008-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20080201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20080201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 3 ottobre 19722
 Ratificazione svizzera comunicata il 21 dicembre 1972
 Entrato in vigore per la Svizzera il 1° gennaio 1973
 
-(Stato 1° agosto 2007)
+(Stato 1° febbraio 2008)
 
 Art. 1
 
@@ -692,14 +692,35 @@ Aceti commestibili e loro succedanei commestibili ottenuti dall’acido acetico
 Ordinamento tariffale secondo gli accordi con la CEE e la CECA
 
 Tabella III8
-Prezzi interni di riferimento della CE e della Svizzera
+Prezzi di riferimento interni della CE e della Svizzera
 Materia prima agricola
+
+Art. 4 (1)
+applicato in
+Svizzera
+Differenza prezzo
+di riferimento
+Svizzera/CE
+
+Art. 3 (3)
+applicato nella
+CE
+Differenza prezzo
+di riferimento
+Svizzera/CE
+
+fr. per 100 kg netti fr. per 100 kg netti fr. per 100 kg netti
+
+€ per 100 kg netti
+
+Prezzo di riferimento interno
+della Svizzera
 
 Frumento tenero
 Frumento duro
-Segala
+Segale
 Orzo
-Granturco
+Granoturco
 Farina di frumento tenero
 Latte intero in polvere
 Latte scremato in polvere
@@ -707,7 +728,7 @@ Burro
 Zucchero bianco
 Uova1
 Patate fresche
-Grasso vegetale2
+Grassi vegetali2
 1
 2
 
@@ -715,70 +736,72 @@ Grasso vegetale2
 
 10
 
-Prezzo interno
-di riferimento svizzero
+Prezzo di riferimento interno
+della CE
 
-Prezzo interno
-di riferimento della CE
+59.71
+71.05
+59.15
+52.65
+37.94
+104.00
+582.00
+447.10
+922.00
 
-Differenza prezzo di
-riferimento svizzero/CE
+44.14
+68.55
+40.61
+52.65
+37.94
+68.55
+651.20
+610.44
+690.12
 
-CHF per 100 kg netti
+15.55
+2.50
+18.54
+0.00
+0.00
+35.45
+0.00
+0.00
+231.90
 
-CHF per 100 kg netti
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+35.32
+83.20
+0.00
 
-CHF per 100 kg netti
+255.00
+42.00
+390.00
 
-54,41
-42,16
-48,84
-44,16
-37,25
-95,50
-586,90
-457,33
-905,00
-–
-255,00
-42,00
-390,00
+205.50
+23.80
+160.00
 
-25,80
-32,38
-26,29
-34,60
-26,82
-48,26
-354,29
-304,29
-406,98
-–
-205,50
-21,00
-160,00
+49.50
+18.20
+230.00
 
-28,60
-9,80
-22,55
-9,55
-10,45
-47,25
-232,60
-152,95
-498,00
-0,00
-49,50
-21,00
-230,00
+0.00
+0.00
+0.00
 
-Derivato dal prezzo per uova di volatili liquide, non in guscio, moltiplicato per
-il coefficiente 0,85.
-Prezzi dei grassi vegetali (destinati all’industria dei prodotti da forno e alimentare) aventi
-un tenore di materia grassa pari al 100 %.
+Derivato dai prezzi delle uova di volatili liquide, senza guscio, moltiplicati per il
+coefficiente 0,85.
+Prezzi dei grassi vegetali (destinati all’industria alimentare e dei prodotti da forno)
+aventi un tenore di materie grasse pari al 100 %.
 
-Nuovo testo giusta l’art. 1 della Dec. n. 3/2007 del Comitato misto del 23 ago. 2007
-(RU 2007 4627).
+Nuovo testo giusta l’art. 1 della Dec. n. 1/2008 del Comitato misto del 22 feb. 2008
+(RU 2008 1209).
 
 0.632.401.2
 
@@ -798,15 +821,11 @@ Importi di base per le materie prime di origine agricola presi in considerazione
 per il calcolo degli elementi agricoli:
 Materia prima agricola
 
-Importo di base applicato
-dall’entrata in vigore
-CHF per 100 kg netti
-
 Frumento tenero
 Frumento duro
-Segala
+Segale
 Orzo
-Granturco
+Granoturco
 Farina di frumento tenero
 Latte intero in polvere
 Latte scremato in polvere
@@ -814,12 +833,44 @@ Burro
 Zucchero bianco
 Uova
 Patate fresche
-Grasso vegetale
+Grassi vegetali
+1
 
 c)
 
+fr. per 100 kg netti
+
+€ per 100 kg netti
+
+13.20
+2.00
+15.60
+0.00
+0.00
+30.00
+0.00
+0.00
+197.00
+0.00
+34.00
+15.00
+196.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+41.42 1
+97.78 1
+0.00
+0.00
+0.00
+0.00
+0.00
+
 Il dazio doganale per i prodotti elencati nella tabella che segue è pari a zero.
-Voce tariffaria svizzera10
 
 1901.9099
 1904.9020
@@ -833,44 +884,49 @@ ex 2103.9000
 2106.9030
 2106.9040
 2106.9099
-ex 2202.9090
-2208.9010
-2208.9099
-
-9
 
 10
 
-26,00
-9,00
-20,00
-9,00
-9,00
-43,00
-209,00
-138,00
-473,00
-0,00
-36,00
-19,00
-207,00
+Art. 4 (2)
+applicato nella
+CE
+Importo di base
+
+Il sostegno all’esportazione sotto forma di compensazione di prezzi è soggetto all’art.
+11 dell’acc. dell’OMC (RS 0.632.20).
+
+Voce tariffaria svizzera10
+
+9
+
+Art. 3 (2)
+applicato in
+Svizzera
+Importo di base
 
 Osservazioni
 
 Diverse dal «chutney» di mango liquido
 
-Contenenti componenti del latte delle voci 0401 e 0402
-
-Aggiornata dall’art. 1 delle Dec. n. 1/2006 del Comitato misto del 31 gen. 2006
-(RU 2006 1159), n. 2/2006 del Comitato misto del 31 gen. 2006 (RU 2006 1163), n. 1/2007
-del Comitato misto del 31 gen. 2007 (RU 2007 4125) e n. 3/2007 del 23 ago. 2007
-(RU 2007 4627).
+Aggiornata dall’art. 1 delle Dec. n. 2/2006 del Comitato misto del 31 gen. 2006 (RU 2006
+1163) e n. 1/2008 del Comitato misto del 22 feb. 2008 (RU 2008 1209).
 RS 632.10, All.
 
 11
 
 0.632.401.2
+
 d)
+
+Voce tariffaria svizzera
+
+Osservazioni
+
+ex 2202.9090
+2208.9010
+2208.9099
+
+Contenenti componenti del latte delle voci 0401 e 0402
 
 Con l’applicazione del presente protocollo i dazi doganali per i prodotti
 elencati nella tabella qui di seguito sono ridotti a zero in tre fasi annue uguali.
