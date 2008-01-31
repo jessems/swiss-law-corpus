@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "32.12"
 title: "Reglement über die Information der Öffentlichkeit in Strafsachen"
 lang: "de"
-version: "2001-07-01"
-source: "https://www.lexfind.ch/tolv/22468/de"
+version: "2008-02-01"
+source: "https://www.lexfind.ch/tolv/22470/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5122"
 format: "pdf"
 ---
@@ -28,7 +28,8 @@ Wahrung der Persönlichkeitsrechte der Beteiligten sicherzustellen.
 Art. 2
 Zuständigkeit
 1 Die Information wird sichergestellt:
-a) für das Kantonsgericht durch dessen Präsidenten;
+a) für das Kantonsgericht durch den Präsidenten der Strafrechtlichen
+Abteilung;
 b) für die Strafgerichte durch den dazu bestimmten Präsidenten;
 c) für das Untersuchungsrichteramt durch dessen Präsidenten.
 2 In hängigen Angelegenheiten ist nach Artikel 72 Abs. 1 und 2 StPO der
@@ -36,10 +37,10 @@ Verfahrensleiter für die Information der Öffentlichkeit zuständig.
 Art. 3
 Informationsdienst
 1 Die Gerichte und das Untersuchungsrichteramt bestimmen einen
-Gerichtsschreiber sowie einen Stellvertreter, welche die Anfragen der
+Gerichtsschreiber und einen Stellvertreter, die die Anfragen der
 Journalisten entgegennehmen und mit dem zuständigen Richter für die
 Information der Medien zusammenarbeiten. Die bezeichneten Personen
-sind dem Kantonsgericht zu melden.
+sind der Strafrechtlichen Abteilung des Kantonsgerichts zu melden.
 2 Beim Kantonsgericht nimmt der dazu bestimmte Gerichtsschreiber diese
 Aufgabe wahr.
 
@@ -51,10 +52,11 @@ Information der Öffentlichkeit in Strafsachen – R
 
 Art. 4
 Rechte der Journalisten
-1 Der Chefredaktor der Presseorgane, welche regelmässig eine kantonale
-Gerichtschronik zu führen beabsichtigen, kann dem Kantonsgericht die mit
-der entsprechenden Rubrik beauftragten Journalisten mit Kopie der
-Pressekarte melden. Das Kantonsgericht erstellt eine Liste, die es den
+1 Der Chefredaktor eines Presseorgans, das regelmässig eine kantonale
+Gerichtschronik zu führen beabsichtigt, kann der Strafrechtlichen
+Abteilung des Kantonsgerichts die mit der entsprechenden Rubrik
+beauftragten Journalisten mit Kopie der Pressekarte melden. Die
+Strafrechtliche Abteilung des Kantonsgerichts erstellt eine Liste, die es den
 anderen Gerichtsbehörden mitteilt.
 2 Diese Journalisten erhalten:
 a) von der Gerichtsschreiberei die Mitteilung über Zeit, Ort, Name der
@@ -78,8 +80,10 @@ insbesondere bei der Verbreitung von Namen der beteiligten Personen die
 nötige Zurückhaltung aufzuerlegen und bei der Berichterstattung zwischen
 Beschuldigten und Verurteilten zu unterscheiden.
 2
-Im Gerichtssaal,
-im Gerichtsgebäude
+Im
+Gerichtssaal,
+im
+Gerichtsgebäude
 und
 überall,
 wo
@@ -89,27 +93,26 @@ Artikel 170 Abs. 3 StPO untersagt.
 dürfen Dritten nicht übergeben oder zugänglich gemacht werden und sind
 nach Gebrauch, spätestens am Ende des Verfahrens, zu vernichten.
 Art. 6
-1 Das Kantonsgericht untersagt endgültig oder für eine bestimmte Dauer
-die Übergabe der in Artikel 4 bezeichneten Dokumente an den
-Journalisten, der seine Pflichten verletzt. Eine solche Verletzung liegt
-insbesondere vor, wenn der Journalist:
+1 Hat ein Journalist seine Pflichten verletzt, so untersagt die Strafrechtliche
+
+Abteilung des Kantonsgerichts endgültig oder für eine bestimmte Dauer
+
 2
 
 32.12
 
 Information der Öffentlichkeit in Strafsachen – R
 
-a)
-b)
-c)
-d)
-
-wahrheitswidrig berichtet;
-die Weisungen des Gerichts, insbesondere das Embargo, missachtet;
-Dokumente Dritten übergibt oder zugänglich macht;
-gegen Artikel 5 Abs. 2 des Bundesgesetzes über die Hilfe an Opfer von
+die Übergabe der Dokumente nach Artikel 4 an den Journalisten. Eine
+solche Verletzung liegt insbesondere vor, wenn der Journalist:
+a) wahrheitswidrig berichtet;
+b) die Weisungen des Gerichts, insbesondere das Embargo, missachtet;
+c) Dokumente Dritten übergibt oder zugänglich macht;
+d) gegen Artikel 5 Abs. 2 des Bundesgesetzes über die Hilfe an Opfer von
 Straftaten verstösst.
-2 Die Gerichte informieren das Kantonsgericht über solche Verletzungen.
+2
+Die Gerichte informieren die Strafrechtliche Abteilung des
+Kantonsgerichts über solche Verletzungen.
 Art. 7
 Inkrafttreten und Veröffentlichung
 1 Dieses Reglement tritt am 1. Juli 2001 in Kraft.
