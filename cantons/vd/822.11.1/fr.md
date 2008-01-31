@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "822.11.1"
 title: "RÈGLEMENT d'application de la loi du 5 juillet 2005 sur l'emploi"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/100134/fr"
+version: "2008-02-01"
+source: "https://www.lexfind.ch/tolv/100151/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19551"
 format: "pdf"
 ---
 
-Adopté le 07.12.2005, entrée en vigueur le 01.01.2006 - Etat au 01.01.2007 (en vigueur)
+Adopté le 07.12.2005, entrée en vigueur le 01.01.2006 - Etat au 01.02.2008 (en vigueur)
 
 RÈGLEMENT
 d'application de la loi du 5 juillet 2005 sur l'emploi
@@ -169,7 +169,7 @@ Les décisions sont prises à la majorité des délégations (associations patro
 communales). Chaque délégation dispose d'une voix.
 3
 
-Les décisions prises en application de l'article 16, alinéa 2, lettre i) LACI A sont prises à l'unanimité des délégations.
+Les décisions prises en application de l'article 16, alinéa 2, lettre i) LACI Asont prises à l'unanimité des délégations.
 
 Chapitre II
 
@@ -186,7 +186,7 @@ Sont considérés comme aptes au placement les demandeurs d'emploi qui remplisse
 LACI A.
 2
 
-La loi sur l'action sociale vaudoise (LASV) B détermine les conditions auxquelles le revenu d'insertion (ci-après : RI) peut
+La loi sur l'action sociale vaudoise (LASV) Bdétermine les conditions auxquelles le revenu d'insertion (ci-après : RI) peut
 être octroyé.
 
 Protection des travailleurs
@@ -224,7 +224,7 @@ Art. 14
 Mesures cantonales d'insertion professionnelle (Art. 26 LEmp)
 1
 L'ORP octroie les mesures cantonales d'insertion professionnelle visées aux articles 26 et suivants de la loi sur l'emploi
-(ci-après : la loi) A après avoir déterminé un projet professionnel et la stratégie de réinsertion y relative.
+(ci-après : la loi) Aaprès avoir déterminé un projet professionnel et la stratégie de réinsertion y relative.
 2
 
 Le projet professionnel et la stratégie de réinsertion sont définis au moyen d'un bilan qui prend en considération le
@@ -262,10 +262,10 @@ conformément à l'article 337 du Code des obligations du 20 mars 1911 (ci-aprè
 La demande d'allocation cantonale d'initiation au travail est accompagnée des pièces nécessaires, notamment le contrat de
 travail et le plan de formation.
 Art. 17
-Montant des allocations (Art. 29 LEmp)
+Montant des allocations (Art. 29 LEmp) 3
 1
 Les allocations cantonales d'initiation au travail sont versées mensuellement au bénéficiaire par l'intermédiaire de
-l'employeur. Elles représentent 60% du salaire normal auquel le travailleur peut prétendre au terme de sa mise au courant.
+l'employeur. Elles représentent 80% du salaire normal auquel le travailleur peut prétendre au terme de sa mise au courant.
 Art. 18
 Prestations cantonales de formation (Art. 30 LEmp)
 1
@@ -285,9 +285,14 @@ disponible au placement. Cette dispense est soumise à la condition qu'il effect
 réalisation de son projet professionnel conformément aux exigences de l'ORP.
 
 822.11.1
-Art. 20 2
 
 R.d'applic. Lemp
+
+4
+
+…
+
+Art. 20 2
 
 …
 
@@ -384,16 +389,16 @@ commune.
 
 Dans le cadre de l'exécution de ces tâches, la commune est tenue d'utiliser des outils de travail compatibles avec ceux du
 canton et de fixer des émoluments selon les mêmes critères que le canton.
-3
-
-La commune n'est pas compétente pour contrôler l'application de la loi fédérale sur le travail (ci-après : LTr) B, de la loi
-fédérale sur l'assurance-accidents C et de la loi fédérale sur la sécurité d'installations et d'appareils techniques D dans les
-structures de l'administration publique cantonale se trouvant sur son territoire.
 
 Protection des travailleurs
 
 822.11.1
 
+3
+
+La commune n'est pas compétente pour contrôler l'application de la loi fédérale sur le travail (ci-après : LTr) B, de la loi
+fédérale sur l'assurance-accidents Cet de la loi fédérale sur la sécurité d'installations et d'appareils techniques Ddans les
+structures de l'administration publique cantonale se trouvant sur son territoire.
 Art. 30
 Approbation des plans (Art. 49 LEmp)
 1
@@ -435,7 +440,7 @@ a. elle évalue et contrôle les données relatives aux salaires et à la durée
 b. elle participe à la constatation des salaires usuels dans la branche, la profession ou la localité;
 c. elle procède à la publication régulière, notamment dans la Feuille des avis officiels, des informations pertinentes
 relatives aux salaires usuels dans la branche et pour certaines catégories de salariés;
-d. elle observe le marché du travail et constate les abus au sens des articles 360a, alinéa 1, ainsi que 360b, alinéa 3 CO A et
+d. elle observe le marché du travail et constate les abus au sens des articles 360a, alinéa 1, ainsi que 360b, alinéa 3 CO Aet
 de l'article 1a LECCT B;
 e. elle examine les cas individuels et recherche un accord avec l'employeur concerné, conformément à l'article 360b,
 alinéa 3 CO;
@@ -480,13 +485,13 @@ Durée de fonction (Art. 68 LEmp)
 1
 Les membres de la commission et les suppléants sont en principe désignés pour une période correspondant à une
 législature.
-2
-
-Ils peuvent être proposés et désignés successivement pour plusieurs périodes.
 
 822.11.1
+2
 
 R.d'applic. Lemp
+
+Ils peuvent être proposés et désignés successivement pour plusieurs périodes.
 
 Art. 35
 Présidence (Art. 68 LEmp)
@@ -568,7 +573,7 @@ Art. 43
 Commissions paritaires (Art. 68 LEmp)
 1
 Les partenaires sociaux parties à une convention collective de travail (CCT) déclarée de force obligatoire par le Conseil
-d'Etat sont indemnisés par le canton pour les frais que génère pour eux l'application de la loi A en sus de l'exécution
+d'Etat sont indemnisés par le canton pour les frais que génère pour eux l'application de la loi Aen sus de l'exécution
 habituelle de la CCT.
 2
 
@@ -612,15 +617,20 @@ Entrée en vigueur
 1
 Le Département de l'économie est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2006.
 
-Historique des modifications (RLEmp)
+Retour
+
+Table des matières > Aucun résultat
+
+Aucun résultat
+
+Tableau des modifications (RLEmp)
 
 822.11.1
 
 en vigueur
-Etat au 01.01.2007
+Etat au 01.02.2008
 
-lien vers arborescence systématique
-actes liés
+lien vers actes liés
 
 Règlement d'application de la loi du 5 juillet 2005 sur l'emploi (RLEmp)
 lien vers acte en vigueur
@@ -636,6 +646,15 @@ Entrée en vigueur le 01.01.2006
 lien vers version 0
 
 822.11.1-01
+
+modif. en bloc le 29.11.2006
+
+(RA/FAO 12.12.2006)
+
+ev le 01.01.2007
+
+(RA/FAO 12.12.2006)
+
 lien vers version 1
 
 Art.
@@ -645,6 +664,11 @@ Alinéa(s)
 1
 
 822.11.1-02
+
+En vigueur le
+
+modif. en bloc le 14.02.2007
+
 lien vers version 2
 
 Art.
@@ -654,28 +678,37 @@ Art.
 Alinéa(s)
 4
 
-modif. en bloc le 29.11.2006
+822.11.1-03
 
+En vigueur le
+
+modif. en bloc le 06.02.2007
+
+lien vers version 3
+
+Art.
+17
+
+Alinéa(s)
+1
+
+En vigueur le
+
+Etat
 Modification
-
-modif. en bloc le 14.02.2007
-
-Abrogation
-Abrogation
-
-(RA/FAO 12.12.2006)
-
-lien vers article
 
 (RA/FAO 23.02.2007)
 lien vers texte FAO
 
-lien vers article
-lien vers article
+Etat
+Abrogation
+Abrogation
 
-ev le 01.01.2007
+(RA/FAO 15.02.2008)
+lien vers texte FAO
 
-(RA/FAO 12.12.2006)
+Etat
+Modification
 
 historique article
 
@@ -684,6 +717,12 @@ ev le 01.01.2007
 (RA/FAO 23.02.2007)
 
 historique article
+historique article
+
+ev le 01.02.2008
+
+(RA/FAO 15.02.2008)
+
 historique article
 
 822.11.1
@@ -697,77 +736,84 @@ lien vers acte en vigueur
 Règlement d'application de la loi du 5 juillet 2005 sur l'emploi (RLEmp)
 du 07.12.2005
 Préambule
-Comm. A :
+Comm. A : Loi du 05.07.2005 sur l'emploi ( RSV 822.11)
 
 Art. 7
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 25.06.1982 sur l'assurance-chômage obligatoire et l'indemnité en cas
+d'insolvabilité (RS 837.0)
 
 Art. 10
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 25.06.1982 sur l'assurance-chômage obligatoire et l'indemnité en cas
+d'insolvabilité (RS 837.0)
 
 Art. 11
 
 lien vers article
 
-Comm. A :
-Comm. B :
+Comm. A : Loi fédérale du 25.06.1982 sur l'assurance-chômage obligatoire et l'indemnité en cas
+d'insolvabilité (RS 837.0)
+Comm. B : Loi du 02.12.2003 sur l'action sociale vaudoise ( RSV 850.051)
 
 Art. 13
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 25.06.1982 sur l'assurance-chômage obligatoire et l'indemnité en cas
+d'insolvabilité (RS 837.0)
 
 Art. 14
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 05.07.2005 sur l'emploi ( RSV 822.11)
 
 Art. 16
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
 
 Art. 29
 
 lien vers article
 
-Comm. A :
-Comm. B :
-Comm. C :
-Comm. D :
+Comm. A : Loi du 05.07.2005 sur l'emploi ( RSV 822.11)
+Comm. B : Loi fédérale du 13.03.1964 sur le travail dans l'industrie, l'artisanat et le commerce (RS 822.11)
+Comm. C : Loi fédérale du 20.03.1981 sur l'assurance-accidents (RS 832.20)
+Comm. D : Loi fédérale du 19.03.1976 sur la sécurité d'installations et d'appareils techniques (RS 819.1)
 
 Art. 31
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 28.09.1956 permettant d'étendre le champ d'application de la convention
+collective de travail (RS 221.215.311)
 
 Art. 32
 
 lien vers article
 
-Comm. A :
-Comm. B :
-Comm. C :
-Comm. D :
+Comm. A : Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+Comm. B : Loi fédérale du 28.09.1956 permettant d'étendre le champ d'application de la convention
+collective de travail (RS 221.215.311)
+Comm. C : Loi fédérale du 08.10.1999 sur les conditions minimales de travail et de salaire applicables aux
+travailleurs détachés en Suisse et sur les mesures d'accompagnement (RS 823.20)
+Comm. D : Ordonnance du 21.05.2003 sur les travailleurs détachés en Suisse (RS 823.201)
 
 Art. 42
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
 
 Art. 43
 
 lien vers article
 
-Comm. A :
+Comm. A : Loi du 05.07.2005 sur l'emploi ( RSV 822.11)
