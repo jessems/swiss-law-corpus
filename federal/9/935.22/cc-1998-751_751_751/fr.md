@@ -4,200 +4,177 @@ sr: "935.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/751_751_751"
 title: "Loi fédérale du 10 octobre 1997 encourageant l'innovation et la coopération dans le domaine du tourisme"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/751_751_751/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-751_751_751-20070101-fr-pdf-a.pdf"
+version: "2008-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/751_751_751/20080201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-751_751_751-20080201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Loi fédérale
-encourageant l’innovation et la coopération
-dans le domaine du tourisme1
+encourageant l’innovation, la coopération et la
+professionnalisation dans le domaine du tourisme1
 
 935.22
 
-du 10 octobre 1997 (Etat le 13 juin 2006)
+du 30 septembre 2011 (Etat le 1er février 2012)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu l’art. 31bis, al. 2 et 3, let. c, de la constitution2,
-vu le rapport du Conseil fédéral du 29 mai 19963 sur la politique du tourisme de la
-Confédération,
-vu le message du Conseil fédéral du 9 décembre 19964,
+vu l’art. 103 de la Constitution2,
+vu le message du Conseil fédéral du 23 février 20113,
 arrête:
-Art. 15
+Art. 1
 
 Objet
 
-La Confédération peut, dans les limites des crédits octroyés, allouer des aides financières pour encourager l’innovation et la coopération dans le domaine du tourisme.
+La Confédération peut, dans la limite des crédits alloués, accorder des aides financières pour encourager l’innovation, la coopération et la professionnalisation dans le
+domaine du tourisme.
 Art. 2
 
-Projets subventionnables
+Projets pouvant bénéficier d’un soutien
 
-La Confédération concentre la majeure partie des crédits disponibles sur quelques
-projets importants. Elle peut soutenir des projets qui ont pour buts:
+1 La Confédération peut soutenir des projets poursuivant les buts suivants:
+
 a.
 
-de développer et de mettre en œuvre de nouveaux produits, équipements et
+développer et mettre en œuvre de nouveaux produits, équipements ou
 canaux de distribution;
 
 b.
 
-d’améliorer la qualité des prestations existantes;
+améliorer la qualité des prestations existantes;
 
 c.
 
-de créer des structures d’organisation plus efficaces;
+créer des structures d’organisation compétitives permettant un gain d’efficacité;
 
 d.
 
-d’améliorer la formation et le perfectionnement;
+améliorer la formation et le perfectionnement.
 
-e.6 d’encourager la recherche et le développement ainsi que leur coordination.
+2 Elle concentre la majeure partie des crédits disponibles sur quelques projets impor-
+
+tants.
 Art. 3
 
-Conditions et charges
+Conditions
 
-1 Les projets ne peuvent bénéficier des mesures d’encouragement que s’ils:
+1 Pour bénéficier d’un soutien, les projets doivent remplir les conditions suivantes:
 
 a.
 
-contribuent à renforcer la compétitivité de la Suisse en tant que pays touristique;
+contribuer à renforcer la compétitivité touristique de la Suisse;
 
-RO 1998 751
+b.
+
+favoriser un développement touristique durable;
+
+c.
+
+créer ou préserver des emplois attrayants.
+
+2 Les projets soutenus par la Confédération en vertu de l’al. 1 doivent en outre
+
+remplir l’une des exigences suivantes:
+a.
+
+avoir une portée nationale ou requérir une coordination à l’échelle du pays;
+
+RO 2012 501
 1
-Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
-1er nov. 2003 (RO 2003 3747 3748; FF 2002 6655).
 2
-[RS 1 3]. Aux dispositions mentionnées correspondent actuellement les art. 95, 98 et 103
-de la Constitution du 18 avril 1999 (RS 101).
 3
-FF 1996 III 822
-4
-FF 1997 I 1346
-5
-Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
-1er nov. 2003 (RO 2003 3747 3748; FF 2002 6655).
-6
-Introduite par le ch. I de la LF du 20 juin 2003, en vigueur depuis le
-1er nov. 2003 (RO 2003 3747 3748; FF 2002 6655).
+
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+
+RS 101
+FF 2011 2175
 
 1
 
 935.22
+b.
 
 Services
 
-b.
+s’ils ont une portée régionale ou locale, répondre aux critères applicables
+aux projets modèles de la Confédération.
 
-favorisent un développement touristique en harmonie avec la nature, les
-besoins de l’homme et l’environnement et assurent des emplois attrayants;
+3 Les projets doivent être planifiés et mis en œuvre sur la base d’une coopération
 
-c.
-
-ont valeur de modèle ou donnent des impulsions importantes en faveur de
-l’innovation touristique dans une région.
-
-2 Les projets doivent en outre:
-
-a.
-
-débuter dans un délai de six mois à compter de l’octroi de l’aide financière;
-
-b.
-
-être réalisés à un niveau incluant plusieurs entreprises.
-
+entre entreprises.
 Art. 4
+
+Charge
+
+Les projets doivent débuter dans un délai de six mois à compter de l’octroi de l’aide
+financière.
+Art. 5
 
 Modalités de l’aide financière
 
-1 La Confédération peut allouer des aides financières en participant au coût global
+1 La Confédération peut accorder une aide financière couvrant 50 % au plus des frais
 
-d’un projet à raison de 50 % au plus. Les aides financières sont allouées sous la
-forme de contributions forfaitaires.
-1bis Pour les projets visés à l’art. 2, let. e, elle peut prendre en charge l’intégralité du
-coût.7
-2 Lorsque les promoteurs d’un projet donné peuvent prétendre à d’autres subventions
+imputables d’un projet. Cette aide financière est allouée sous la forme d’une contribution forfaitaire.
+2 Lorsque les promoteurs d’un projet donné peuvent prétendre à plusieurs subven-
 
-fédérales, l’ensemble de l’aide financière allouée par la Confédération ne doit pas
-dépasser la moitié du coût global.
-Art. 5
+tions fédérales, l’ensemble de l’aide financière allouée par la Confédération ne doit
+pas dépasser 50 % du coût total.
+Art. 6
 
 Procédure
 
-1 Les demandes d’aide financière doivent être adressées au Secrétariat d’Etat à l’éco-
+1 Les demandes d’aide financière sont à adresser au Secrétariat d’Etat à l’économie
 
-nomie (SECO).8 Celui-ci consulte les cantons directement intéressés. Pour l’examen
-des demandes, il peut faire appel à des experts.
-2 Le SECO9 décide de l’octroi des aides financières en accord avec les autres offices
+(SECO). Celui-ci consulte les cantons directement concernés. Il peut faire appel à
+des experts pour l’examen des demandes.
+2 Il décide de l’octroi des aides financières après consultation des offices fédéraux
 
-fédéraux.
-Art. 6
+directement concernés.
+Art. 7
 
-Echanges d’informations et de connaissances, évaluation
+Information et évaluation
 
-Le SECO veille aux échanges d’informations et de connaissances sur les projets subventionnés ainsi qu’à l’évaluation de ceux-ci.
-Art. 710
+1 Le SECO favorise l’échange d’informations dans le domaine du tourisme en géné-
+
+ral et sur les projets subventionnés en particulier.
+2 Il veille à ce que ces projets fassent l’objet d’une évaluation.
+
 Art. 8
 
 Financement
 
-L’Assemblée fédérale fixe le crédit d’engagement par un arrêté fédéral simple.
-7
-8
-9
-10
-
-2
-
-Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le
-1er nov. 2003 (RO 2003 3747 3748; FF 2002 6655).
-Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
-1er nov. 2003 (RO 2003 3747 3748; FF 2002 6655).
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
-cette modification dans tout le présent texte.
-Abrogé par le ch. 131 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
-
-Innovation et coopération dans le domaine du tourisme – LF
-
+L’Assemblée fédérale fixe tous les quatre ans le crédit d’engagement par arrêté
+fédéral simple.
 Art. 9
 
-935.22
+Rapport
+
+Le Conseil fédéral fait rapport à l’Assemblée fédérale sur l’utilisation des moyens
+financiers attribués.
+Art. 10
 
 Exécution
 
-1 Le Conseil fédéral fait rapport annuellement à l’Assemblée fédérale sur les projets
+Le Conseil fédéral édicte les dispositions d’exécution.
 
-subventionnés et sur leurs effets.
-2 Il édicte les dispositions d’exécution.
-3 Le Département fédéral de l’économie11 est chargé de l’exécution du présent
-arrêté12.
+2
 
-Art. 10
+Encouragement de l’innovation, la coopération et la
+professionnalisation dans le domaine du tourisme. LF
 
-Référendum, durée de validité et entrée en vigueur
+Art. 11
 
-1 Le présent arrêté13, qui est de portée générale, est sujet au référendum.14
-2 Sa durée de validité est de dix ans à compter de son entrée en vigueur.15
-3 Le Conseil fédéral fixe la date de l’entrée en vigueur.
+935.22
 
-Date de l’entrée en vigueur: 1er février 199816
+Référendum et entrée en vigueur
 
-11
-12
-13
-14
-15
-16
+1 La présente loi est sujette au référendum.
+2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
-Actuellement: loi fédérale (art. 163, al. 1, cst. – RS 101).
-Actuellement: loi fédérale (art. 163, al. 1, cst. – RS 101).
-Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
-1er nov. 2003 (RO 2003 3747 3748; FF 2002 6655).
-Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
-1er nov. 2003 (RO 2003 3747 3748; FF 2002 6655).
-ACF du 19 janv. 1998 (RO 1998 753).
+Date de l’entrée en vigueur: 1er février 20124
+
+4
+
+ACF du 30 nov. 2011
 
 3
 
