@@ -4,8 +4,8 @@ sr: "0.632.401.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997"
 title: "Protokoll Nr. 2 vom 22. Juli 1972 über bestimmte landwirtschaftliche Verarbeitungserzeugnisse (mit Tabellen)"
 lang: "de"
-version: "2007-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20070801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20070801-de-pdf-a.pdf"
+version: "2008-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20080201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20080201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 3. Oktober 19722
 Schweizerische. Ratifikation mitgeteilt am 21. Dezember 1972
 In Kraft getreten am 1. Januar 1973
 
-(Stand am 1. August 2007)
+(Stand am 1. Februar 2008)
 
 Art. 1
 
@@ -116,21 +116,15 @@ Prot. Nr. 2
 2. Die Vertragsparteien legen dem Gemischten Ausschuss regelmässig, mindestens
 einmal jährlich, die Referenzpreise aller Rohstoffe auf dem Inlandsmarkt vor, auf
 die Preisausgleichsmassnahmen angewendet werden. Die Referenzpreise auf dem
-Inlandsmarkt, die vorgelegt werden, haben der tatsächlichen Preissituation im
-Hoheitsgebiet der Vertragspartei zu entsprechen. Es handelt sich dabei um die
-üblicherweise im Grosshandel oder während des Herstellungsprozesses von der
-verarbeitenden Industrie zu zahlenden Preise. Ist ein landwirtschaftlicher Rohstoff
-für die verarbeitende Industrie oder einen Teil der verarbeitenden Industrie zu einem
-niedrigeren Preis als dem auf dem Inlandsmarkt üblichen Preis verfügbar, so werden
-die gemeldeten Referenzpreise für den Inlandsmarkt entsprechend angepasst.
+Inlandsmarkt, die vorgelegt werden, haben der tatsächlichen Preissituation im Hoheitsgebiet der Vertragspartei zu entsprechen. Es handelt sich dabei um die üblicherweise im Grosshandel oder während des Herstellungsprozesses von der verarbeitenden Industrie zu zahlenden Preise. Ist ein landwirtschaftlicher Rohstoff für die
+verarbeitende Industrie oder einen Teil der verarbeitenden Industrie zu einem niedrigeren Preis als dem auf dem Inlandsmarkt üblichen Preis verfügbar, so werden die
+gemeldeten Referenzpreise für den Inlandsmarkt entsprechend angepasst.
 3. Der Gemischte Ausschuss legt die Referenzpreise auf dem Inlandsmarkt und die
 Preisunterschiede für die in Tabelle III aufgeführten landwirtschaftlichen Rohstoffe
 auf der Grundlage der Informationen fest, die die Dienststellen der Europäischen
 Kommission und die Schweizerische Bundesverwaltung bereitstellen. Falls dies für
 die Wahrung der relativen Präferenzspannen erforderlich ist, werden die in Tabelle IV aufgeführten Grundmengen für landwirtschaftliche Rohstoffe angepasst.
-4. Vor Anwendung dieses Protokolls überprüft der Gemischte Ausschuss die
-Inlandsmarkt-Preise für die in der Tabelle III aufgeführten landwirtschaftliche
-Rohstoffe gemäss den Artikeln 3 und 4.
+4. Vor Anwendung dieses Protokolls überprüft der Gemischte Ausschuss die Inlandsmarkt-Preise für die in der Tabelle III aufgeführten landwirtschaftliche Rohstoffe gemäss den Artikeln 3 und 4.
 Art. 6
 
 Besondere Bestimmungen über Verwaltungszusammenarbeit
@@ -264,7 +258,8 @@ oder auf der Grundlage von Kaffee:
 Milcheiweiss oder mehr, von 5 GHT Zucker oder mehr oder von 5 GHT
 Stärke oder mehr
 – Auszüge, Essenzen und Konzentrate aus Tee oder Mate und Zubereitungen auf
-der Grundlage dieser Auszüge, Essenzen und Konzentrate oder auf der Grundlage von Tee oder Mate:
+der Grundlage dieser Auszüge, Essenzen und Konzentrate oder auf der
+Grundlage von Tee oder Mate:
 – – mit einem Gehalt von 1,5 GHT Milchfett oder mehr, von 2,5 GHT
 Milcheiweiss oder mehr, von 5 GHT Zucker oder mehr oder von 5 GHT
 Stärke oder mehr
@@ -724,6 +719,9 @@ Tabelle III8
 Referenzpreise der Gemeinschaft und der Schweiz auf dem Inlandmarkt
 Landwirtschaftlicher
 Rohstoff
+Referenzpreis
+Schweizer
+Inlandmarkt
 
 Weichweizen
 Hartweizen
@@ -745,76 +743,98 @@ Pflanzliche Fette2
 
 10
 
-Referenzpreise
-auf dem Inlandsmarkts
+Referenzpreis
+EG-Inlandmarkt
+
+Art. 4 (1)
+angewendet in
 der Schweiz
-
-Referenzpreise
-auf dem Inlandsmarkts
-der EG
-
 Unterschied
 Referenzpreis
 Schweiz/EG
 
-CHF je
-100 kg Eigengewicht
+Art. 3 (3)
+angewendet in
+der EG
+Unterschied
+Referenzpreis
+Schweiz/EG
 
-CHF je
-100 kg Eigengewicht
+Fr. je 100 kg
+Eigengewicht
 
-CHF je
-100 kg Eigengewicht
+Fr. je 100 kg
+Eigengewicht
 
-54,41
-42,16
-48,84
-44,16
-37,25
-95,50
-586,90
-457,33
-905,00
-0,00
-255,00
-42,00
-390,00
+Fr. je 100 kg
+Eigengewicht
 
-25,80
-32,38
-26,29
-34,60
-26,82
-48,26
-354,29
-304,39
-406,98
-0,00
-205,50
-21,00
-160,00
+€ per 100 kg
+Eigengewicht
 
-28,60
-9,80
-22,55
-9,55
-10,45
-47,25
-232,60
-152,95
-498,00
-0,00
-49,50
-21,00
-230,00
+59.71
+71.05
+59.15
+52.65
+37.94
+104.00
+582.00
+447.10
+922.00
+
+44.14
+68.55
+40.61
+52.65
+37.94
+68.55
+651.20
+610.44
+690.12
+
+15.55
+2.50
+18.54
+0.00
+0.00
+35.45
+0.00
+0.00
+231.90
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+35.32
+83.20
+0.00
+
+255.00
+42.00
+390.00
+
+205.50
+23.80
+160.00
+
+49.50
+18.20
+230.00
+
+0.00
+0.00
+0.00
 
 Auf der Grundlage der Preise für Flüssigei (nicht in der Schale), multipliziert mit dem
 Faktor 0,85.
 Preise für pflanzliche Fette (zum Backen und für die Nahrungsmittelindustrie) mit einem
-Fettgehalt von 100 GHT.
+Fettgehalt von 100 Gewichts-%.
 
-Fassung gemäss Art. 1 des Beschlusses Nr. 3/2007 des Gemischten Ausschusses
-vom 23. Aug. 2007 (AS 2007 4627).
+Fassung gemäss Art. 1 des Beschlusses Nr. 1/2008 des Gemischten Ausschusses
+vom 22. Febr. 2008 (AS 2008 1209).
 
 Prot. Nr. 2
 
@@ -833,10 +853,10 @@ Grundbeträge für die landwirtschaftlichen Rohstoffe, die bei der Berechnung
 der Agrarteilbeträge berücksichtigt werden:
 Landwirtschaftlicher Rohstoff
 
+Art. 3 (2)
+angewendet in
+der Schweiz
 Grundbetrag
-ab Inkrafttreten
-CHF je 100 kg
-Eigengewicht
 
 Weichweizen
 Hartweizen
@@ -851,12 +871,42 @@ Weisszucker
 Eier
 Kartoffeln, frisch
 Pflanzliche Fette
+1
 
 c)
 
-Der Zoll für die in der folgenden Tabelle genannten Waren ist gleich Null.
-Schweizerische Zollposition10
+€ per 100 kg
+Eigengewicht
 
+13.20
+2.00
+15.60
+0.00
+0.00
+30.00
+0.00
+0.00
+197.00
+0.00
+34.00
+15.00
+196.00
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+41.42 1
+97.78 1
+0.00
+0.00
+0.00
+0.00
+0.00
+
+Der Zoll für die in der folgenden Tabelle genannten Waren ist gleich Null.
 1901.9099
 1904.9020
 1905.9040
@@ -869,42 +919,50 @@ ex 2103.9000
 2106.9030
 2106.9040
 2106.9099
-ex 2202.9090
-2208.9010
-2208.9099
-9
 
 10
 
-26,00
-9,00
-20,00
-9,00
-9,00
-43,00
-209,00
-138,00
-473,00
-0,00
-36,00
-19,00
-207,00
+Fr. je 100 kg
+Eigengewicht
+
+Die Ausfuhrhilfe in Form von Preisausgleichsmassnahmen unterliegt Artikel 11
+des WTO-Übereinkommens (SR 0.632.20).
+
+Schweizerische Zollposition10
+
+9
+
+Art. 4 (2)
+angewendet in
+der EG
+Grundbetrag
 
 Anmerkungen
 
 ausgenommen Mango-Chutney, flüssig
 
-Milcherzeugnisse der Positionen 0401 und 0402
-enthaltend
-
-Bereinigt durch Art. 1 der Beschlüsse Nr. 1 /2006 und Nr. 2/2006 des Gemischten
-Ausschusses vom 31. Jan. 2006 (AS 2006 1159 1163), Nr. 1/2007 des Gemischten Ausschusses vom 31. Jan. 2007 (AS 2007 4125) und Nr. 3/2007 des Gemischten Ausschusses
-vom 23. Aug. 2007 (AS 2007 4627).
+Bereinigt durch Art. 1 der Beschlüsse Nr. 2/2006 des Gemischten Ausschusses vom 31.
+Jan. 2006 (AS 2006 1163) und Nr. 1/2008 des Gemischten Ausschusses vom 22. Febr.
+2008 (AS 2008 1209).
 SR 632.10 Anhang
 
 11
 
 0.632.401.2
+
+Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+
+Schweizerische Zollposition
+
+Anmerkungen
+
+ex 2202.9090
+
+Milcherzeugnisse der Positionen 0401 und 0402
+enthaltend
+
+2208.9010
+2208.9099
 
 d)
 
@@ -919,8 +977,6 @@ Zollposition
 e)
 
 12
-
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
 
 Zoll ab Inkrafttreten
 
@@ -1002,6 +1058,8 @@ ex
 
 10
 
+0403.1020
+
 6
 
 12
@@ -1016,12 +1074,15 @@ ex
 
 8
 
-Vollmilch- Magerpulver
+85
+
+20
+
+18
+
+Weichwei- Vollmilch- MagerButter
+zenmehl pulver
 milchpulver
-
-0403.1020
-
-Weichweizenmehl
 
 6
 
@@ -1033,14 +1094,6 @@ Weichweizen
 
 Schweizerische Anmerkungen
 Zollposition
-
-85
-
-20
-
-18
-
-Butter
 
 9
 
@@ -1128,12 +1181,7 @@ Weichweizen
 
 Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
 
-Weichweizenmehl
-
 6
-
-Vollmilch- Magerpulver
-milchpulver
 
 15
 
@@ -1147,7 +1195,9 @@ milchpulver
 
 85
 
-Butter
+Weichwei- Vollmilch- MagerButter
+zenmehl pulver
+milchpulver
 
 9
 
@@ -1230,24 +1280,21 @@ kg Rohstoff je 100 kg Eigengewicht des Enderzeugnisses
 
 Weichweizen
 
-Weichweizenmehl
+15
 
-Vollmilch- Magerpulver
+15
+
+15
+
+15
+
+15
+
+15
+
+Weichwei- Vollmilch- MagerButter
+zenmehl pulver
 milchpulver
-
-15
-
-15
-
-15
-
-15
-
-15
-
-15
-
-Butter
 
 Zucker
 
@@ -1334,18 +1381,15 @@ Zollposition
 
 Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
 
-Weichweizenmehl
-
 11
 
 20
 
-Vollmilch- Magerpulver
-milchpulver
-
 15
 
-Butter
+Weichwei- Vollmilch- MagerButter
+zenmehl pulver
+milchpulver
 
 45
 
@@ -1420,8 +1464,6 @@ Mais
 
 85
 
-1806.2012
-
 55
 
 50
@@ -1441,32 +1483,32 @@ Mais
 60
 
 1806.1020
-105
+
+1806.2012
 
 90
 
 1806.1010
 
-1806.2011
+105
 
 40
 
-Zucker
-
 1704.9093
 
-Butter
+1806.2011
 
 60
 
-70
-
-Vollmilch- Magerpulver
-milchpulver
+Zucker
 
 1704.9092
 
-Weichweizenmehl
+70
+
+Weichwei- Vollmilch- MagerButter
+zenmehl pulver
+milchpulver
 
 80
 
@@ -1516,8 +1558,6 @@ Mais
 
 1806.3121
 
-8
-
 45
 
 45
@@ -1526,23 +1566,21 @@ Mais
 
 1806.3119
 
-45
-
-45
-
-45
-
-45
-
-45
-
-55
-
-55
-
-Zucker
+8
 
 40
+
+45
+
+45
+
+45
+
+45
+
+45
+
+12
 
 2
 
@@ -1552,22 +1590,23 @@ Zucker
 
 8
 
-Butter
+55
 
-12
+55
 
-6
-
-6
-
-6
-
-Vollmilch- Magerpulver
-milchpulver
+Zucker
 
 1806.3111
 
-Weichweizenmehl
+6
+
+6
+
+6
+
+Weichwei- Vollmilch- MagerButter
+zenmehl pulver
+milchpulver
 
 55
 
@@ -1634,6 +1673,10 @@ Hartweizen Roggen
 Gerste
 
 Mais
+
+9
+
+1806.3213
 
 mit einem Fettgehalt
 von mehr als 8 GHT bis
@@ -1702,32 +1745,25 @@ ex
 1806.3290
 6
 
-9
-
-1806.3213
-
-50
-
 17
 
 1806.3212
 
-Zucker
+50
 
 50
 
-Butter
-
 28
 
-8
-
-Vollmilch- Magerpulver
-milchpulver
+Zucker
 
 1806.3211
 
-Weichweizenmehl
+8
+
+Weichwei- Vollmilch- MagerButter
+zenmehl pulver
+milchpulver
 
 55
 
@@ -1804,26 +1840,24 @@ ex
 
 40
 
-18
-
-20
-
-20
-
-20
-
-20
-
 mit einem Milchfettgehalt von mehr als
 6 GHT bis höchstens
 12 GHT
 
 18
 
+20
+
+20
+
+20
+
+20
+
 ex
 1901.1012
 
-15
+18
 
 40
 
@@ -1834,24 +1868,23 @@ mit einem Milchfettgehalt von mehr als
 ex
 1901.1012
 
+15
+
+20
+
+30
+
 45
 
 Zucker
 
-20
-
-Butter
-
-30
+1901.1011
 
 50
 
-Vollmilch- Magerpulver
+Weichwei- Vollmilch- MagerButter
+zenmehl pulver
 milchpulver
-
-1901.1011
-
-Weichweizenmehl
 
 55
 
@@ -1951,25 +1984,6 @@ ex
 
 65
 
-Weichweizenmehl
-
-50
-
-35
-
-kg Rohstoff je 100 kg Eigengewicht des Enderzeugnisses
-
-Weichweizen
-
-1901.2011
-
-1901.1022
-
-Schweizerische Anmerkungen
-Zollposition
-
-Prot. Nr. 2
-
 10
 
 8
@@ -1988,9 +2002,6 @@ Prot. Nr. 2
 
 10
 
-Vollmilch- Magerpulver
-milchpulver
-
 50
 
 10
@@ -2003,7 +2014,26 @@ milchpulver
 
 40
 
-Butter
+Weichwei- Vollmilch- MagerButter
+zenmehl pulver
+milchpulver
+
+50
+
+35
+
+kg Rohstoff je 100 kg Eigengewicht des Enderzeugnisses
+
+Weichweizen
+
+1901.2011
+
+1901.1022
+
+Schweizerische Anmerkungen
+Zollposition
+
+Prot. Nr. 2
 
 15
 
@@ -2105,7 +2135,25 @@ mit einem Milchfettgehalt von mehr als
 ex
 1901.2093
 
-Weichweizenmehl
+5
+
+5
+
+5
+
+5
+
+12
+
+6
+
+3
+
+22
+
+Weichwei- Vollmilch- MagerButter
+zenmehl pulver
+milchpulver
 
 50
 
@@ -2119,27 +2167,6 @@ Schweizerische Anmerkungen
 Zollposition
 
 Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
-
-5
-
-5
-
-5
-
-5
-
-Vollmilch- Magerpulver
-milchpulver
-
-12
-
-6
-
-3
-
-22
-
-Butter
 
 20
 
@@ -2243,8 +2270,6 @@ Mais
 
 100
 
-Butter
-
 1901.9043
 
 40
@@ -2259,18 +2284,17 @@ Butter
 
 25
 
-25
-
-Vollmilch- Magerpulver
-milchpulver
-
 1901.9033
 
 15
 
 1901.9032
 
-Weichweizenmehl
+25
+
+Weichwei- Vollmilch- MagerButter
+zenmehl pulver
+milchpulver
 
 10
 
@@ -2368,17 +2392,11 @@ ex
 
 15
 
-Zucker
-
 1901.9096
 
 8
 
 20
-
-50
-
-Butter
 
 20
 
@@ -2386,10 +2404,9 @@ Butter
 
 15
 
-5
+50
 
-Vollmilch- Magerpulver
-milchpulver
+Zucker
 
 1901.9095
 
@@ -2411,7 +2428,11 @@ milchpulver
 
 1901.9082
 
-Weichweizenmehl
+5
+
+Weichwei- Vollmilch- MagerButter
+zenmehl pulver
+milchpulver
 
 45
 
@@ -2539,14 +2560,11 @@ Prot. Nr. 2
 
 5
 
-Weichweizenmehl
-
 2
 
-Vollmilch- Magerpulver
+Weichwei- Vollmilch- MagerButter
+zenmehl pulver
 milchpulver
-
-Butter
 
 6
 
@@ -2607,7 +2625,17 @@ ex
 
 35
 
-Weichweizenmehl
+3
+
+10
+
+8
+
+3
+
+Weichwei- Vollmilch- MagerButter
+zenmehl pulver
+milchpulver
 
 35
 
@@ -2651,19 +2679,6 @@ Zollposition
 
 Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
 
-Vollmilch- Magerpulver
-milchpulver
-
-3
-
-10
-
-8
-
-3
-
-Butter
-
 20
 
 25
@@ -2701,16 +2716,16 @@ mit einem Milchfettgehalt von mehr als
 mit einem Milchfettgehalt von mehr als
 15 GHT
 
-mit einem Milchfettgehalt von mehr als
-1 GHT bis höchstens
-3 GHT
+mit einem Milchfettgehalt von mehr als 1 GHT
+bis höchstens 3 GHT
+
+mit einem Milchfettgehalt von mehr als 3 GHT
+bis höchstens 6 GHT
+
+mit einem Milchfettgehalt von mehr als 6 GHT
+bis höchstens 15 GHT
 
 mit einem Milchfettgehalt von mehr als
-3 GHT bis höchstens
-6 GHT
-
-mit einem Milchfettgehalt von mehr als
-6 GHT bis höchstens
 15 GHT
 
 ex
@@ -2718,6 +2733,9 @@ ex
 
 ex
 1905.3110
+
+ex
+1905.3190
 
 ex
 1905.3190
@@ -2764,10 +2782,7 @@ Weichweizen
 
 50
 
-Weichweizenmehl
-
-Vollmilch- Magerpulver
-milchpulver
+50
 
 20
 
@@ -2775,7 +2790,11 @@ milchpulver
 
 6
 
-Butter
+Weichwei- Vollmilch- MagerButter
+zenmehl pulver
+milchpulver
+
+20
 
 20
 
@@ -2793,6 +2812,8 @@ Zucker
 
 Eier
 
+20
+
 13
 
 5
@@ -2809,13 +2830,21 @@ Fette
 
 0.632.401.2
 
+Hartweizen Roggen
+
 Gerste
 
 Mais
 
 50
+50
+50
 
 1905.9072
+
+1905.9078
+
+1905.9079
 
 28
 
@@ -2867,16 +2896,19 @@ Mais
 
 1905.3220
 
-50
+10
 
-Weichweizenmehl
+10
+
+10
+
+10
+
+Weichwei- Vollmilch- MagerButter
+zenmehl pulver
+milchpulver
 
 95
-
-mit einem Milchfettgehalt von mehr als
-15 GHT
-
-Hartweizen Roggen
 
 kg Rohstoff je 100 kg Eigengewicht des Enderzeugnisses
 
@@ -2884,28 +2916,14 @@ Weichweizen
 
 1905.3210
 
-ex
-1905.3190
-
 Schweizerische Anmerkungen
 Zollposition
 
 Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
 
-10
-
-10
-
-Vollmilch- Magerpulver
-milchpulver
-
-Butter
-
 25
 
 5
-
-20
 
 20
 
@@ -2915,7 +2933,15 @@ Zucker
 
 8
 
+8
+
+8
+
 Eier
+
+5
+
+5
 
 5
 
@@ -2929,8 +2955,6 @@ Eier
 
 25
 
-20
-
 Kartoffeln, pflanzliche
 frisch
 Fette
@@ -2943,8 +2967,6 @@ Gerste
 
 Mais
 
-85
-35
 105
 
 Paniermehl
@@ -2963,10 +2985,8 @@ Griess und Flocken
 
 in Form von Mehl,
 Griess und Flocken
-
-1905.9092
-
-1905.9093
+in Form von Mehl,
+Griess und Flocken
 
 ex
 1905.9094
@@ -2988,12 +3008,16 @@ ex
 
 ex
 2004.1091
+ex
+2004.1099
 
 29
 
-5
+2005.2011
 
-1905.9091
+35
+
+1905.9093
 
 50
 
@@ -3001,61 +3025,9 @@ ex
 
 35
 
-50
+85
 
-1905.9079
-
-Weichweizenmehl
-
-50
-
-kg Rohstoff je 100 kg Eigengewicht des Enderzeugnisses
-
-Weichweizen
-
-1905.9078
-
-Schweizerische Anmerkungen
-Zollposition
-
-Prot. Nr. 2
-
-5
-
-5
-
-5
-
-10
-
-10
-
-Vollmilch- Magerpulver
-milchpulver
-
-8
-
-Butter
-
-25
-
-25
-
-25
-
-Zucker
-
-8
-
-8
-
-8
-
-8
-
-Eier
-
-570
+1905.9092
 
 570
 
@@ -3063,70 +3035,91 @@ Eier
 
 370
 
+570
+
+570
+5
+
+0.632.401.2
+
 15
 
 10
 
 35
 
-5
-
-5
-
 Kartoffeln, pflanzliche
 frisch
 Fette
 
-0.632.401.2
+5
 
-Gerste
-
-Mais
-
-410
-
-570
-
-570
-
-2
-
-Kartoffeln, pflanzliche
-frisch
-Fette
-
-30
-
-10
-
-35
-
-10
-
-mit einem Gehalt von
-1,5 GHT oder mehr
-Milchfett, von 2,5 GHT
-oder mehr Milcheiweiss,
-von 5 GHT oder mehr
-Zucker oder 5 GHT oder
-mehr Stärke
+8
 
 8
 
 Eier
 
-ex
-2101.1290
+570
 
-45
+25
+
+25
+
+25
 
 Zucker
 
-15
+5
+
+5
+
+5
+
+8
+
+Weichwei- Vollmilch- MagerButter
+zenmehl pulver
+milchpulver
+
+5
+
+kg Rohstoff je 100 kg Eigengewicht des Enderzeugnisses
+
+Weichweizen
+
+1905.9091
+
+Schweizerische Anmerkungen
+Zollposition
+
+Prot. Nr. 2
+
+Hartweizen Roggen
+
+Gerste
+
+Mais
+
+30
 
 20
 
-Butter
+55
+
+10
+
+mit einem Gehalt von
+1,5 GHT oder mehr
+Milchfett, von 2,5 GHT
+oder mehr Milcheiweiss,
+
+35
+
+ex
+2101.2010
+
+10
 
 mit einem Gehalt von
 1,5 GHT oder mehr
@@ -3138,24 +3131,44 @@ mehr Stärke
 
 2
 
-5
+ex
+2101.1290
 
-5
+410
 
-Vollmilch- Magerpulver
-milchpulver
+Kartoffeln, pflanzliche
+frisch
+Fette
+
+15
+
+45
+
+8
+
+Eier
+
+mit einem Gehalt von
+1,5 GHT oder mehr
+Milchfett, von 2,5 GHT
+oder mehr Milcheiweiss,
+von 5 GHT oder mehr
+Zucker oder 5 GHT oder
+mehr Stärke
+20
+
+Zucker
 
 ex
 2101.1210
 
-Weichweizenmehl
+2
+
+Weichwei- Vollmilch- MagerButter
+zenmehl pulver
+milchpulver
 
 25
-
-in Form von Mehl,
-Griess und Flocken
-
-Hartweizen Roggen
 
 kg Rohstoff je 100 kg Eigengewicht des Enderzeugnisses
 
@@ -3167,20 +3180,20 @@ Weichweizen
 
 2005.2012
 
-2005.2011
-
-ex
-2004.1099
-
 Schweizerische Anmerkungen
 Zollposition
 
 Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
 
-31
+kein Milchfett enthaltend
+oder mit einem Gehalt an
+Milchfett von höchstens
+3 GHT, mit einem Gehalt
 
 ex
 2105.0000
+
+31
 
 kein Milchfett enthaltend
 oder mit einem Gehalt an
@@ -3200,20 +3213,16 @@ Zucker oder 5 GHT oder
 mehr Stärke
 
 ex
-2101.2090
+2105.0000
 
 2104.2000
 
-mit einem Gehalt von
-1,5 GHT oder mehr
-Milchfett, von 2,5 GHT
-oder mehr Milcheiweiss,
+ex
+2101.2090
+
 von 5 GHT oder mehr
 Zucker oder 5 GHT oder
 mehr Stärke
-
-ex
-2101.2010
 
 Schweizerische Anmerkungen
 Zollposition
@@ -3232,30 +3241,29 @@ Weichweizen
 
 5
 
-Weichweizenmehl
+10
 
 10
 
-20
-
 10
 
-Vollmilch- Magerpulver
+Weichwei- Vollmilch- MagerButter
+zenmehl pulver
 milchpulver
 
-Butter
+20
 
 20
 
 35
-
-55
 
 Zucker
 
 Eier
 
 40
+
+7
 
 3
 
@@ -3264,13 +3272,6 @@ frisch
 Fette
 
 0.632.401.2
-
-kein Milchfett enthaltend
-oder mit einem Gehalt an
-Milchfett von höchstens
-3 GHT, mit einem Gehalt
-an anderem Fett von
-mehr als 10 GHT
 
 mit einem Milchfettgehalt von mehr als
 3 GHT bis höchstens
@@ -3282,6 +3283,9 @@ mit einem Milchfettgehalt von mehr als
 
 mit einem Milchfettgehalt von mehr als
 10 GHT bis höchstens
+13 GHT
+
+mit einem Milchfettgehalt von mehr als
 13 GHT
 
 ex
@@ -3303,11 +3307,14 @@ oder mit einem Gehalt an
 Milchfett von höchstens
 3 GHT, mit einem Gehalt
 an anderem Fett von
-mehr als 3 GHT, aber
-höchstens 10 GHT
+mehr als 10 GHT
 
 ex
 2105.0000
+
+an anderem Fett von
+mehr als 3 GHT, aber
+höchstens 10 GHT
 
 Schweizerische Anmerkungen
 Zollposition
@@ -3324,8 +3331,6 @@ Weichweizen
 
 Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
 
-Weichweizenmehl
-
 10
 
 10
@@ -3336,8 +3341,7 @@ Weichweizenmehl
 
 10
 
-Vollmilch- Magerpulver
-milchpulver
+19
 
 14
 
@@ -3345,7 +3349,9 @@ milchpulver
 
 7
 
-Butter
+Weichwei- Vollmilch- MagerButter
+zenmehl pulver
+milchpulver
 
 20
 
@@ -3363,13 +3369,13 @@ Eier
 
 13
 
-7
-
 Kartoffeln, pflanzliche
 frisch
 Fette
 
 0.632.401.2
+
+Hartweizen Roggen
 
 Gerste
 
@@ -3387,8 +3393,15 @@ mit einem Milchfettgehalt von mehr als
 20 GHT bis höchstens
 35 GHT
 
+mit einem Milchfettgehalt von mehr als
+35 GHT bis höchstens
+50 GHT
+
 ex
 2106.9085
+
+ex
+2106.9086
 
 ex
 2106.9086
@@ -3403,6 +3416,8 @@ mit einem Milchfettgehalt von mehr als
 
 ex
 2106.9085
+
+50
 
 35
 
@@ -3420,41 +3435,27 @@ ex
 
 45
 
-10
-
-20
-
-Zucker
-
 2106.9023
 
 10
 
-19
-
-Butter
-
 55
-
-12
 
 10
 
-Vollmilch- Magerpulver
-milchpulver
+Zucker
 
 2106.9022
 
-10
+12
 
-Weichweizenmehl
+Weichwei- Vollmilch- MagerButter
+zenmehl pulver
+milchpulver
 
 75
 
-mit einem Milchfettgehalt von mehr als
-13 GHT
-
-Hartweizen Roggen
+10
 
 kg Rohstoff je 100 kg Eigengewicht des Enderzeugnisses
 
@@ -3463,9 +3464,6 @@ Weichweizen
 2106.9021
 
 2106.1011
-
-ex
-2105.0000
 
 Schweizerische Anmerkungen
 Zollposition
@@ -3491,10 +3489,6 @@ Fette
 0.632.401.2
 
 mit einem Milchfettgehalt von mehr als
-3 GHT bis höchstens
-6 GHT
-
-mit einem Milchfettgehalt von mehr als
 6 GHT bis höchstens
 12 GHT
 
@@ -3502,16 +3496,16 @@ mit einem Milchfettgehalt von mehr als
 12 GHT bis höchstens
 20 GHT
 
-mit einem Milchfettgehalt von mehr als
-1 GHT bis höchstens
-1,5 GHT
+mit einem Milchfettgehalt von mehr als 1 GHT
+bis höchstens 1,5 GHT
 
 mit einem Milchfettgehalt von mehr als
 1,5 GHT bis höchstens
 3 GHT
 
-ex
-2106.9087
+mit einem Milchfettgehalt von mehr als
+40 GHT bis höchstens
+60 GHT
 
 ex
 2106.9087
@@ -3524,15 +3518,18 @@ ex
 
 ex
 2106.9088
+
+ex
+2106.9091
 
 34
 
 mit einem Milchfettgehalt von mehr als
-35 GHT bis höchstens
-50 GHT
+3 GHT bis höchstens
+6 GHT
 
 ex
-2106.9086
+2106.9087
 
 Schweizerische Anmerkungen
 Zollposition
@@ -3549,8 +3546,6 @@ Weichweizen
 
 Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
 
-Weichweizenmehl
-
 10
 
 10
@@ -3560,13 +3555,12 @@ Weichweizenmehl
 10
 
 10
+
+20
 
 10
 
 5
-
-Vollmilch- Magerpulver
-milchpulver
 
 20
 
@@ -3574,9 +3568,9 @@ milchpulver
 
 6
 
-50
-
-Butter
+Weichwei- Vollmilch- MagerButter
+zenmehl pulver
+milchpulver
 
 30
 
@@ -3591,6 +3585,8 @@ Butter
 Zucker
 
 Eier
+
+50
 
 30
 
@@ -3608,67 +3604,25 @@ Fette
 
 0.632.401.2
 
-mit einem Milchfettgehalt von mehr als
-60 GHT
-
-mit einem Milchfettgehalt von mehr als
-10 GHT bis höchstens
-25 GHT
-
-mit einem Milchfettgehalt von mehr als
-25 GHT bis höchstens
-40 GHT
-
-mit einem Milchfettgehalt von mehr als
-1 GHT bis höchstens
-5 GHT
-
-mit einem Milchfettgehalt von mehr als
-5 GHT bis höchstens
-10 GHT
-
-ex
-2106.9091
-
-ex
-2106.9092
-
-ex
-2106.9092
-
-ex
-2106.9093
-
-ex
-2106.9093
-
 35
 
-2106.9094
+ex
+3501.1010
 
-mit einem Milchfettgehalt von mehr als
-40 GHT bis höchstens
-60 GHT
+2106.9096
+
+ausgenommen Caseinleime
+
+mit einem Milchfettgehalt von mehr als 5 GHT
+bis höchstens 10 GHT
 
 ex
-2106.9091
+2106.9093
 
-Schweizerische Anmerkungen
-Zollposition
+40
+301
 
-Prot. Nr. 2
-
-Hartweizen Roggen
-
-Gerste
-
-Mais
-
-kg Rohstoff je 100 kg Eigengewicht des Enderzeugnisses
-
-Weichweizen
-
-Weichweizenmehl
+5
 
 10
 
@@ -3680,14 +3634,9 @@ Weichweizenmehl
 
 20
 
-20
-
-Vollmilch- Magerpulver
+Weichwei- Vollmilch- MagerButter
+zenmehl pulver
 milchpulver
-
-Butter
-
-60
 
 35
 
@@ -3698,6 +3647,57 @@ Butter
 25
 
 Zucker
+
+35
+
+mit einem Milchfettgehalt von mehr als 1 GHT
+bis höchstens 5 GHT
+
+ex
+2106.9093
+
+Mais
+
+60
+
+mit einem Milchfettgehalt von mehr als
+25 GHT bis höchstens
+40 GHT
+
+ex
+2106.9092
+
+Gerste
+
+2106.9095
+
+mit einem Milchfettgehalt von mehr als
+10 GHT bis höchstens
+25 GHT
+
+ex
+2106.9092
+
+Hartweizen Roggen
+
+kg Rohstoff je 100 kg Eigengewicht des Enderzeugnisses
+
+Weichweizen
+
+2106.9094
+
+mit einem Milchfettgehalt von mehr als
+60 GHT
+
+ex
+2106.9091
+
+Schweizerische Anmerkungen
+Zollposition
+
+Prot. Nr. 2
+
+20
 
 6
 
@@ -3715,8 +3715,6 @@ Eier
 
 70
 
-50
-
 Kartoffeln, pflanzliche
 frisch
 Fette
@@ -3726,11 +3724,6 @@ Fette
 ausgenommen Caseinleime
 
 ausgenommen Caseinleime
-
-ausgenommen Caseinleime
-
-ex
-3501.1090
 
 ex
 3501.9010
@@ -3743,11 +3736,7 @@ ex
 ausgenommen Caseinleime
 
 ex
-3501.1010
-
-2106.9096
-
-2106.9095
+3501.1090
 
 Schweizerische Anmerkungen
 Zollposition
@@ -3758,36 +3747,23 @@ Gerste
 
 Mais
 
-40
-
 kg Rohstoff je 100 kg Eigengewicht des Enderzeugnisses
 
 Weichweizen
 
 Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
 
-Weichweizenmehl
-
 301
 
 301
 
 301
 
-301
-
-5
-
-Vollmilch- Magerpulver
+Weichwei- Vollmilch- MagerButter
+zenmehl pulver
 milchpulver
 
-Butter
-
-35
-
 Zucker
-
-20
 
 Eier
 
