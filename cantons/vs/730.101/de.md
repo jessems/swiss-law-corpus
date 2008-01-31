@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "730.101"
 title: "Verordnung betreffend die Fördermassnahmen im Energiebereich"
 lang: "de"
-version: "2004-11-05"
-source: "https://www.lexfind.ch/tolv/97384/de"
+version: "2008-02-01"
+source: "https://www.lexfind.ch/tolv/97388/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19140"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Verordnung
 betreffend die Fördermassnahmen
 im Energiebereich (VFöEn)
 vom 27. Oktober 2004
-
+______________________________________________________________
 Der Staatsrat des Kantons Wallis
 eingesehen die Artikel 3, 16 bis 20 des kantonalen Energiegesetzes vom
 15. Januar 2004;
@@ -84,8 +84,7 @@ Die Unterstützungsleistungen für Forschungs- und Entwicklungsaktivitäten
 werden subsidiär zu den Leistungen der verantwortlichen Instanzen zur Förderung der Energieforschung und des Bundesamtes für Energie gewährt.
 2
 Versuchs- und Demonstrationsprojekte im Energiebereich werden unterstützt, wenn:
-a) sie die rationelle Energienutzung oder die Nutzung von erneuerbaren
-Energien fördern;
+a) sie die rationelle Energienutzung oder die Nutzung von erneuerbaren Energien fördern;
 b) das Anwendungspotential und die Erfolgswahrscheinlichkeit ausreichend
 genug sind;
 c) das Projekt mit der kantonalen Energiepolitik vereinbar ist;
@@ -210,14 +209,15 @@ Der Staatskanzler: Henri v. Roten
 
 730.101
 -5–
-Anhang 1
-Förderprogramm: Minergie-Standard
+
+Anhang 11
+Förderprogramm: Minergie-Standard, Minergie-Eco und Minergie-P
 1. Einfamilienhäuser, Wohnhäuser und andere Gebäudearten (Hotel, Dienstleistungsgebäude, etc.), die nach dem Minergie-Standard gebaut oder renoviert werden, können unter dem Vorbehalt, dass sie nicht einen Bonus auf die
 Ausnützungsziffer gemäss Artikel 20 Absatz 1 des Energiegesetzes erhalten
 haben und die nicht unter Artikel 20 Absatz 2 desselben fallen, in den Genuss
-folgender Finanzhilfen in Form eines nichtrückzahlbaren Beitrags gelangen:
-Sanierungen
-
+der Finanzhilfen gemäss Tabelle 1 in Form eines nichtrückzahlbaren Beitrags
+gelangen.
+Tabelle 1
 Neuba uten
 Grundlagen
 der
@@ -234,6 +234,8 @@ pro
 Gebäude
 [Fr.]
 
+Sanierungen
+
 Einfamilienhaus
 
 Wohngebäude
@@ -280,9 +282,11 @@ Gebäudearten
 
 40'000
 
-2. Der Betrag der Finanzhilfe darf 50 Prozent der nötigen Mehrinvestition zur
+2. Nur Gebäude welche nach dem Minergie-Standard 2008 oder zukünftiger
+geplant und erstellt wurden, kommen in den Genuss dieses Förderprogramms.
+3. Der Betrag der Finanzhilfe darf 50 Prozent der nötigen Mehrinvestition zur
 Erreichung des Minergie-Labels im Vergleich zu den gesetzlichen Mindestanforderungen nicht überschreiten.
-3. Für Projekte, die einen Anspruch auf den Bonus auf die Ausnützungsziffer
+4. Für Projekte, die einen Anspruch auf den Bonus auf die Ausnützungsziffer
 haben, wird die Finanzhilfe gemäss oben stehender Tabelle proportional zum
 erteilten Bonus gekürzt. Ab einem Bonus von 10 Prozent wird keine Finanzhilfe mehr gewährt. Fällt die finanzielle Auswirkung des Bonus stark ins Gewicht (z.B. Regionen mit überdurchschnittlichen Bodenpreisen), wird die
 Finanzhilfe so reduziert, dass diese nicht mehr als 50 Prozent der Mehrkosten
@@ -310,64 +314,87 @@ Multiplikator
 
 Bonus auf Ausnützungsziffer
 
-Anhang 2
+5. Einfamilienhäuser, Wohnhäuser und andere Gebäudearten (Hotel, Dienstleistungsgebäude, etc.), die nach dem Minergie-P Standard gebaut oder renoviert werden, können unter dem Vorbehalt, dass sie nicht unter Artikel 20
+Absatz 2 des Energiegesetzes fallen, in den Genuss einer zusätzlichen Finanzhilfe gemäss Tabelle 1 in Form eines nichtrückzahlbaren Beitrags gelangen.
+Eine Anpassung der Finanzhilfe bedingt durch die Nutzung des Bonus zur
+Ausnützungziffer entfällt in diesem Falle.
+6. Für kommunale Gebäude, bei denen eine Verpflichtung zum MinergieStandard, nach Artikel 20 des Energiegesetzes besteht, wird eine Finanzhilfe
+gewährt, wenn diese den Minergie-P standard erfüllen. Diese Finanzhilfe entspricht den Ansätzen für ein Minergiegebäude nach obenstehender Tabelle 1.
+Anhang 21
 Förderprogramm: thermische Nutzung von Sonnenenergie
-1. Eine Finanzhilfe in Form eines nichtrückzahlbaren Beitrags für eine neue
-Solaranlage zur Warmwassererzeugung und zum Heizen kann unter folgenden
-Bedingungen bewilligt werden:
+1. Eine Finanzhilfe in Form eines nichtrückzahlbaren Beitrags für eine Solaranlage zur Warmwassererzeugung und eventuel zum Heizen, kann unter folgenden Bedingungen bewilligt werden:
 a) bei flachen verglasten Kollektoren, nicht verglasten selektiven Kollektoren
-sowie bei Röhrenkollektoren beträgt die minimale Oberfläche 3 m2;
-b) die Kollektoren haben das SPF-Qualitätslabel der Prüf- und Forschungsstelle Rapperswil oder ein gleichwertiges Label nach der Norm EN 12975;
+sowie bei Röhrenkollektoren beträgt die minimale Kollektorfläche 3 m2
+pro Wohnung oder gleichwertig;
+b) die Kollektoren haben das Solarkeymark-Qualitätslabel, oder bis am
+31.Dezember 2009 das Qualitätslabel des Institut für Solartechnik SPF der
+Hochschule für Technik Rapperswil;
 c) die Installation der Anlage wird von oder mit Hilfe eines eidgenössisch
 diplomierten Heizungs- oder Sanitärinstallateurs oder von einer Person mit
 dem nötigen Fachwissen ausgeführt.
 2. Ausgeschlossen sind:
 a) Luftkollektoranlagen, sowie solche für Heutrocknung und Schwimmbassins;
 b) nicht selektive, nicht verglaste Kollektoren;
-c) Anlagen nur mittels einer elektrischen Zusatzheizung, wenn in unmittelbarer Nähe ein anderes Heizsystem zur Unterstützung der Solarenergie vorhanden ist (Gas- oder Ölheizkessel, Wärmepumpe, Abwärme usw.).
-3. Für Einfamilienhäuser beträgt die Finanzhilfe pauschal 1'500 Franken.
-4. Für Wohngebäude gelten bis zu einer Kollektorfläche von 50 m2 folgende
-Beitragssätze:
-a) 1'200 Franken + Fr. 300/ m2 für Röhrenkollektoren;
-b) 1'200 Franken + Fr. 240/ m2 für verglaste Flachkollektoren;
-c) 1'200 Franken + Fr. 180/ m2 für selektiv, unverglaste Flachkollektoren.
-5. Anlagen zur Versorgung von Wohngebäuden werden bis zu maximal 8 m2
-pro Wohneinheit subventioniert.
 
 730.101
 -7–
+c) Anlagen nur mittels einer elektrischen Zusatzheizung, wenn in unmittelbarer Nähe ein anderes Heizsystem zur Unterstützung der Solarenergie vorhanden ist (Gas- oder Ölheizkessel, Wärmepumpe, Abwärme usw.).
+3. Für Minergie-Einfamilienhäuser, eventuel mit einem Studio, beträgt die
+Finanzhilfe pauschal 1’500 Franken.
+4. Für Wohngebäude, mit einem Minergie Zertifikat oder vor 2000 gebaut,
+gelten bis zu einer Kollektorfläche von 50 m2 folgende Beitragssätze:
+a) Fr. 1'200.- + Fr. 300.-/m2 für Röhrenkollektoren;
+b) Fr. 800.- + Fr. 160.-/m2 für verglaste Flachkollektoren;
+c) Fr. 800.- + Fr. 120.-/m2 für selektive, unverglaste Flachkollektoren.
+5. Anlagen zur Versorgung von Wohngebäuden werden bis zu maximal 7 m2
+pro Wohneinheit subventioniert.
 6. Installationen mit Kollektorflächen über 50 m2 bei Wohnbauten, sowie Installationen bei Dienstleistungsgebäuden und Sportanlagen werden von Fall
 zu Fall geprüft.
 7. Für Anlagen ab 30 m2 Absorberfläche muss eine Nutzenergieberechnung
 mit Polysun oder einer gleichwertigen Methode erfolgen.
-Anhang 3
+8. Beim Ersatz einer bestehenden Solaranlage reduzieren sich die Beiträge der
+Subvention um 50 Prozent.
+9. Die Finanzhilfe der Dienststelle für Energie und Wasserkraft darf 20 Prozent der Nettoinvestitionen nach Abzug aller anderen Subventionen nicht überschreiten.
+Anhang 31
 Förderprogramm: Holzfeuerungen
 1. Eine Finanzhilfe in Form eines nichtrückzahlbaren Beitrags kann für eine
 neue als Hauptheizung eingesetzte Holzfeuerungsanlage unter folgenden Bedingungen gewährt werden:
-a) es handelt sich um eine zentrale Heizanlage zur Verfeuerung von Stückholz, Pellets oder Holzschnitzel, welche die Hauptdeckung des Wärmebedarfs gewährleistet;
-b) bei Anlagen mit einer Leistung unter 70 kW haben die Kessel das „Holzenergie Schweiz Siegel“;
-c) bei Anlagen zur Versorgung von Neubauten müssen diese Minergie zertifiziert sein;
-d) die Installation der Anlage wird von einem eidgenössisch diplomierten
+a) es handelt sich um eine zentrale Heizanlage zur Verfeuerung von Pellets
+oder Holzschnitzel, welche die Hauptdeckung des Wärmebedarfs gewährleistet;
+b) die thermische Leistungsbedarf für die Heizung gemäss SIA 384.201 muss
+20 kW übersteigen;
+c) Heizkessel bis 70 kW müssen die Anforderungen der LRV Anhang 3, Ziffer 522 erfüllen und das Qualitätssiegel oder die Konformitätserklärung
+von Holzenergie Schweiz besitzen;
+d) Heizkessel über 70 kW müssen die Anforderungen der LRV Anhang 3,
+Ziffer 522 vom 1. Januar 2012 erfüllen;
+e) Heizkessel über 500 kW müssen die Anforderugen der LRV Anhang 3,
+Ziffer 522 erfüllen;
+f) bei Anlagen zur Versorgung von Neubauten müssen diese Minergie zertifiziert sein;
+g) die Installation der Anlage wird von einem eidgenössisch diplomierten
 Heizungsinstallateur oder Heizungsmonteur ausgeführt.
-2. Ausgeschlossen sind Holzöfen zur Verfeuerung von Stückholz oder Pellets.
-3. Bei der Stückholzfeuerung ist der Betrag der Finanzhilfe:
-a) pauschal 4'000 Franken für neue Anlagen;
-b) pauschal 2'000 Franken für reiner Holzkesselersatz;
-4. Für automatische Holzfeuerungen bis 70 kW hängt die Finanzhilfe vom
-Heizleistungsbedarf ab, welcher bei Bauten nach 1980 auf 50 W/m2 und bei
-Bauten vor 1980 auf 70 W/m2 begrenzt ist. Die Beitragssätze sind:
-a) pauschal 4'000 Franken für neue Anlagen bis 20 kW;
-b) Fr. 1'000 + Fr. 150/kW für neue Anlagen mit einer Leistung von mehr als
-20 kW;
-c) Fr. 400 + Fr. 60/kW für reiner Holzkesselersatz.
-5. Für automatische Holzfeuerungen ab 70 kW hängt die Finanzhilfe von der
+2. Ausgeschlossen sind Holzöfen zur Verfeuerung von Stückholz oder Pellets,
+und Stückholzkessel.
+3. Für automatische Holzfeuerungen von 20 bis 70 kW hängt die Finanzhilfe
+vom Heizleistungsbedarf ab, welcher bei Bauten nach 1980 auf 50 W/m2 EBF
+und bei Bauten vor 1980 auf 70 W/m2 EBF begrenzt ist. Die Beitragssätze
+sind:
+
+730.101
+-8a) Fr. 1'000.- + Fr. 150.-/kW für neue Anlagen;
+b) Fr. 400.- + Fr. 60.-/kW für reiner Holzkesselersatz.
+4. Für automatische Holzfeuerungen ab 70 kW hängt die Finanzhilfe von der
 jährlich erzeugten Energie ab. Die Beitragssätze sind:
-a) Fr. 80 /MWh*a für neue Anlagen;
-b) Fr. 40 /MWh*a für reiner Holzkesselerzatz;
-c) Anlagen in Holz verarbeitenden Betrieben werden individuell beurteilt, da
+a) Fr. 80.-/MWh*a für neue Anlagen;
+b) Fr. 40.-/MWh*a für reiner Holzkesselerzatz;
+c) Anlagen in holzverarbeitenden Betrieben werden individuell beurteilt, da
 in der Regel keine nicht amortisierbaren Mehrkosten entstehen.
-6. Für den Bau und Verdichtung bestehender Holz-Wärmenetze, beträgt die
-Finanzhilfe Fr. 30 /MWh*a.
-7. Führen die Beitragssätze gemäss Absatz 5 zu einer Finanzhilfe über 50'000
+5. Für den Bau und die Verdichtung bestehender Holz-Wärmenetze beträgt
+die Finanzhilfe Fr. 30.-/MWh*a.
+6. Führen die Beitragssätze gemäss Absatz 5 zu einer Finanzhilfe über 50'000
 Franken wird diese unabhängig von diesen Ansätzen geprüft.
-8. Die Finanzhilfe der Dienststelle für Energie darf 20 Prozent der Nettoinvestitionen nach Abzug aller anderen Subventionen nicht überschreiten.
+7. Die Finanzhilfe der Dienststelle für Energie darf 20 Prozent der Nettoinvestitionen nach Abzug aller anderen Subventionen nicht überschreiten.
+1
+
+Änderung vom 23. Januar 2008 (Abl. Nr. 5/2008). Die Änderung von Ziffer 2
+von Anhang 1 tritt am 1. Mai 2008 in Kraft. Die übrigen Änderungen am 1.
+Februar 2008.
