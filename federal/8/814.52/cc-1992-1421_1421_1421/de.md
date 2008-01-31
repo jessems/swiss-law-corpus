@@ -4,8 +4,8 @@ sr: "814.52"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/1421_1421_1421"
 title: "Verordnung vom 1. Juli 1992 über die Versorgung der Bevölkerung mit Jodtabletten (Jodtabletten-Verordnung)"
 lang: "de"
-version: "2003-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1421_1421_1421/20030315/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1421_1421_1421-20030315-de-pdf-a.pdf"
+version: "2008-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1421_1421_1421/20080201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1421_1421_1421-20080201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ mit Jodtabletten
 814.52
 
 (Jodtabletten-Verordnung)
-vom 1. Juli 1992 (Stand am 11. März 2003)
+vom 1. Juli 1992 (Stand am 1. Februar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 und 47 des Strahlenschutzgesetzes vom 22. März 19911,2
@@ -29,6 +29,7 @@ Art. 1
 Verordnung regelt die Versorgung der Bevölkerung mit jodsalzhaltigen
 Tabletten (Jodtabletten) für den Fall eines Ereignisses, das eine Gefährdung durch
 radioaktives Jod zur Folge haben kann.
+
 2 Die Versorgung umfasst die vorsorgliche Beschaffung, Verteilung, Lagerung und
 
 Abgabe der Tabletten.
@@ -38,7 +39,7 @@ Art. 2
 
 Beschaffung
 
-Das Schweizerische Heilmittelinstitut (Institut)3 sorgt dafür, dass:
+Die Armeeapotheke3 sorgt dafür, dass:
 a.
 
 für die ganze Bevölkerung Tabletten beschafft werden;
@@ -51,37 +52,34 @@ c.
 
 dauernd eine genügende Reserve an Tabletten verfügbar ist.
 
-Art. 34
-
-Vorsorgliche Abgabe in den Zonen 1 und 2
-
-1 In den Zonen 1 und 2 um eine Kernanlage sorgt das Institut für die Verteilung der
-
-Tabletten in kindersicherer Normverpackung vorsorglich in genügenden Mengen für
-alle, die sich regelmässig dort aufhalten, und zwar an die Haushaltungen sowie an
 AS 1992 1421
 1
 SR 814.50
 2
 Fassung gemäss Ziff. I der V vom 26. Febr. 2003 (AS 2003 405).
 3
-Ausdruck gemäss Ziff. II 8 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
-3294). Diese Änd. ist im ganzen Erlass berücksichtigt.
-4
-Fassung gemäss Ziff. I der V vom 26. Febr. 2003 (AS 2003 405).
+Ausdruck gemäss Ziff. I der V vom 21. Dez. 2007, in Kraft seit 1. Febr. 2008
+(AS 2008 121). Diese Änd. ist im ganzen Erlass berücksichtigt.
 
 1
 
 814.52
+Art. 34
 
 Schutz des ökologischen Gleichgewichts
 
-die jeweils Verantwortlichen in Betrieben, Schulen, Verwaltungen und weiteren
-öffentlichen und privaten Einrichtungen.
-2 Die Kantone und Gemeinden melden dem Institut auf Verlangen die für die Vor-
+Vorsorgliche Abgabe in den Zonen 1 und 2
 
-verteilung notwendigen Adressen der Verteilorte nach Absatz 1 unter Angabe der
-jeweiligen Personenzahl.
+1 In den Zonen 1 und 2 um eine Kernanlage sorgt die Armeeapotheke für die Vertei-
+
+lung der Tabletten in kindersicherer Normverpackung vorsorglich in genügenden
+Mengen für alle, die sich regelmässig dort aufhalten, und zwar an die Haushaltungen
+sowie an die jeweils Verantwortlichen in Betrieben, Schulen, Verwaltungen und
+weiteren öffentlichen und privaten Einrichtungen.
+2 Die Kantone und Gemeinden melden der Armeeapotheke auf Verlangen die für die
+
+Vorverteilung notwendigen Adressen der Verteilorte nach Absatz 1 unter Angabe
+der jeweiligen Personenzahl.
 3 Die Kantone und Gemeinden der Zonen 1 und 2 sorgen dafür, dass Neuzuzüger-
 
 innen und Neuzuzüger innert vier Wochen Tabletten erhalten.
@@ -89,7 +87,10 @@ Art. 3a5
 
 Notverteilung im Ereignisfall in den Zonen 1 und 2
 
-In Ergänzung zur vorsorglichen Abgabe nach Artikel 3 sorgt das Institut in den Zonen 1 und 2 für eine zusätzliche Einlagerung von Tabletten in Apotheken und Drogerien, um im Ereignisfall eine Notfallabgabe nach dem Holprinzip sicher zu stellen.
+In Ergänzung zur vorsorglichen Abgabe nach Artikel 3 sorgt die Armeeapotheke in
+den Zonen 1 und 2 für eine zusätzliche Einlagerung von Tabletten in Apotheken und
+Drogerien, um im Ereignisfall eine Notfallabgabe nach dem Holprinzip sicher zu
+stellen.
 Art. 4
 
 Verteilung und Abgabe im Ereignisfall in der Zone 3
@@ -98,17 +99,35 @@ Verteilung und Abgabe im Ereignisfall in der Zone 3
 
 teilung und Einlagerung von normverpackten Tabletten in genügender Zahl, um ihre
 gesamte Bevölkerung damit versorgen zu können.
-2 Sie bereiten für den Ereignisfall die Abgabe der Tabletten so vor, dass diese nach
-dem Holprinzip innerhalb von zwölf Stunden ab Anordnung gemäss Artikel 10 an
-die Bevölkerung abgegeben sind.
-3 Sie beziehen die erforderlichen Mengen an Tabletten beim Institut.6
+2 Sie bereiten für den Ereignisfall die Abgabe der Tabletten so vor, dass diese inner-
 
-Art. 57
+halb von zwölf Stunden ab Anordnung gemäss Artikel 10 an die Bevölkerung abgegeben sind.6
+3 Sie beziehen die erforderlichen Mengen an Tabletten bei der Armeeapotheke.7
+
+Art. 58
 
 Meldungen der Kantone
 
-Die Kantone melden dem Institut auf Verlangen die Lagerorte und den Bestand der
-eingelagerten Tabletten.
+Die Kantone melden der Armeeapotheke auf Verlangen die Lagerorte und den Bestand der eingelagerten Tabletten.
+
+4
+5
+6
+7
+8
+
+2
+
+Fassung gemäss Ziff. I der V vom 26. Febr. 2003 (AS 2003 405).
+Eingefügt durch Ziff. I der V vom 26. Febr. 2003 (AS 2003 405).
+Fassung gemäss Ziff. I der V vom 21. Dez. 2007, in Kraft seit 1. Febr. 2008
+(AS 2008 121).
+Eingefügt durch Ziff. I der V vom 26. Febr. 2003 (AS 2003 405).
+Fassung gemäss Ziff. I der V vom 26. Febr. 2003 (AS 2003 405).
+
+Jodtabletten – Verordnung
+
+814.52
 
 3. Abschnitt: Lagerung der Tabletten
 Art. 6
@@ -118,39 +137,25 @@ Lagerungsbedingungen
 Die Tabletten sind wie Medikamente (vor Wärme und Feuchtigkeit geschützt, Kindern nicht zugänglich) zu lagern.
 Art. 7
 
-Versorgungs- und Qualitätssicherung8
+Versorgungs- und Qualitätssicherung9
 
 1 Die Gemeinden in den Zonen 1 und 2 lagern eine genügende Reserve von Tablet-
 
 ten, um Neuzuzüger und kurzzeitig einquartierte Truppen in Friedenszeiten versorgen sowie Verluste ausgleichen zu können.
-5
-6
-7
-8
+2 Die Armeeapotheke sorgt dafür, dass die von den Kantonen und den Gemeinden
 
-2
-
-Eingefügt durch Ziff. I der V vom 26. Febr. 2003 (AS 2003 405).
-Eingefügt durch Ziff. I der V vom 26. Febr. 2003 (AS 2003 405).
-Fassung gemäss Ziff. I der V vom 26. Febr. 2003 (AS 2003 405).
-Fassung gemäss Ziff. I der V vom 26. Febr. 2003 (AS 2003 405).
-
-Jodtabletten – Verordnung
-
-814.52
-
-2 Das Institut sorgt dafür, dass die von den Kantonen und den Gemeinden eingela-
-
-gerten Tabletten regelmässig von Fachleuten auf ihre Verwendbarkeit hin kontrolliert werden.9
+eingelagerten Tabletten regelmässig auf ihre Verwendbarkeit hin kontrolliert werden.10
 3 Die in den Zonen 1 und 2 wohnhafte Bevölkerung wird im Rahmen des jährlichen
 
-Sirenenalarms dazu aufgefordert, die Verfügbarkeit ihrer in die Haushaltungen verteilten Tabletten zu überprüfen.10
+Sirenenalarms dazu aufgefordert, die Verfügbarkeit ihrer in die Haushaltungen
+verteilten Tabletten zu überprüfen.11
 
 4. Abschnitt: Austausch, Ersatz und Entsorgung der Tabletten
 Art. 8
-1 Das Institut sorgt dafür, dass am Ende der Haltbarkeit zeitgerecht Tabletten für den
-Austausch beschafft und gemäss Artikel 2 zur Verfügung gestellt werden.
-2 Es
+1 Die Armeeapotheke sorgt dafür, dass am Ende der Haltbarkeit zeitgerecht Tabletten
+
+für den Austausch beschafft und gemäss Artikel 2 zur Verfügung gestellt werden.
+2 Sie
 
 sorgt für die Rücknahme und fachgemässe Entsorgung ausgetauschter unbrauchbar gewordener Tabletten.
 
@@ -159,31 +164,9 @@ Art. 9
 
 Interventionsschwelle
 
-Grundlage für den Entscheid, ob die Einnahme der Tabletten angeordnet werden
-soll, ist das Dosismassnahmenkonzept nach der Verordnung vom 26. Juni 199111
-über die Einsatzorganisation bei erhöhter Radioaktivität.
-Art. 10
-
-Kompetenz zur Anordnung
-
-1 Die zuständigen Organe der Einsatzorganisation bei erhöhter Radioaktivität ordnen
-
-im Ereignisfall an:
-a.12 in welchen Gebieten der Zone 3 die Tabletten an die Bevölkerung abzugeben
-sind;
-b.
-
-in welchen Gebieten der Zonen 1, 2, und 3 und für welche Dauer die Tabletten einzunehmen sind.
-
-2 Ist die Kommunikation mit der in Absatz 1 genannten Einsatzorganisation gestört,
-
-sind die Kantonsregierungen zuständig.
-Art. 11
-
-Dosierung
-
-Das Institut legt die Dosierung der Tabletten fest und erlässt Richtlinien zu ihrer
-Einnahme.
+Grundlage für den Entscheid, ob die Einnahme der Tabletten angeordnet werden soll,
+ist das Dosismassnahmenkonzept nach der Verordnung vom 26. Juni 199112 über die
+Einsatzorganisation bei erhöhter Radioaktivität.
 
 9
 10
@@ -191,25 +174,46 @@ Einnahme.
 12
 
 Fassung gemäss Ziff. I der V vom 26. Febr. 2003 (AS 2003 405).
+Fassung gemäss Ziff. I der V vom 21. Dez. 2007, in Kraft seit 1. Febr. 2008
+(AS 2008 121).
 Eingefügt durch Ziff. I der V vom 26. Febr. 2003 (AS 2003 405).
-SR 732.32
-Fassung gemäss Ziff. I der V vom 26. Febr. 2003 (AS 2003 405).
+[AS 1991 1459, 1996 3027 Art. 18 Ziff. 2, 1997 2779 Ziff. II 42, 1999 704 Ziff. II 18. AS
+2007 4943 Art. 21]. Siehe heute die V vom 17. Okt. 2007 (SR 520.17).
 
 3
 
 814.52
+Art. 10
 
 Schutz des ökologischen Gleichgewichts
+
+Kompetenz zur Anordnung
+
+1 Die zuständigen Organe der Einsatzorganisation bei erhöhter Radioaktivität ordnen
+
+im Ereignisfall an:
+a.13 in welchen Gebieten der Zone 3 die Tabletten an die Bevölkerung abzugeben
+sind;
+b.14 in welchen Gebieten der Zonen 1, 2 und 3 sowie für welche Dauer die Tabletten bereitzustellen und wann sie einzunehmen sind.
+2 Ist die Kommunikation mit der in Absatz 1 genannten Einsatzorganisation gestört,
+
+sind die Kantonsregierungen zuständig.
+Art. 11
+
+Dosierung
+
+Die Armeeapotheke legt die Dosierung der Tabletten fest und erlässt Richtlinien zu
+ihrer Einnahme.
 
 6. Abschnitt: Information und Finanzierung
 Art. 12
 
 Information
 
-1 Das Institut stellt den Kantonen und Gemeinden die für die Planung und Durchfüh-
+1 Die Armeeapotheke stellt den Kantonen und Gemeinden die für die Planung und
 
-rung der Jod-Prophylaxe nötigen Unterlagen zur Verfügung.
-2 Es sorgt dafür, dass die Fachleute und die Bevölkerung über die Jod- Prophylaxe
+Durchführung der Jod-Prophylaxe nötigen Unterlagen zur Verfügung.
+2 Sie sorgt dafür, dass die Fachleute und die Bevölkerung über die Jod- Prophylaxe
 
 orientiert werden. Fachleute sind medizinisch und pharmazeutisch ausgebildetes
 Personal sowie Personen, die im Fall einer Katastrophe die Verantwortung für die
@@ -222,43 +226,67 @@ Finanzierung
 
 der Zone 3 die Hälfte der Kosten für die vorsorgliche Beschaffung und Verteilung,
 die Kontrollen, den Ersatz und die Entsorgung der Tabletten nach Verfall sowie für
-die Information der Bevölkerung und der Fachleute.13 Sie entschädigen die Auslagen
+die Information der Bevölkerung und der Fachleute.15 Sie entschädigen die Auslagen
 der Kantone und Gemeinden für die Verteilung, Lagerung und Abgabe der Tabletten
 in den Zonen 1 und 2 pauschal.
 2 Der Bund trägt die in der Zone 3 anfallenden und nicht durch die Betreiber von
 
-Kernkraftwerken gedeckten Kosten für die vorsorgliche Beschaffung, die Kontrollen, den Ersatz und die Entsorgung der Tabletten sowie für die Information der Bevölkerung und der Fachleute.14
-3 Die Kantone und Gemeinden tragen die in der Zone 3 anfallenden Kosten für die
-vorsorgliche Verteilung, Lagerung und Abgabe der Tabletten.
-4 Das
+Kernkraftwerken gedeckten Kosten für die vorsorgliche Beschaffung, die Kontrollen, den Ersatz und die Entsorgung der Tabletten sowie für die Information der
+Bevölkerung und der Fachleute.16
 
-Institut legt die Pauschalbeträge gemäss Absatz 1 anhand der jeweils zur
-Verfügung gestellten Tabletten und des gewählten Verteilmodus auf der Grundlage
-einer kostengünstigen Lösung fest, wobei die Kosten für die Verteilung, Lagerung
-und Abgabe den Betrag der entsprechenden Beschaffungskosten der Tabletten unterschreiten müssen. Es sorgt für die Abwicklung der Finanzierung.
+13
+14
+15
+16
+
+4
+
+Fassung gemäss Ziff. I der V vom 26. Febr. 2003 (AS 2003 405).
+Fassung gemäss Ziff. I der V vom 21. Dez. 2007, in Kraft seit 1. Febr. 2008
+(AS 2008 121).
+Fassung gemäss Ziff. I der V vom 26. Febr. 2003 (AS 2003 405).
+Fassung gemäss Ziff. I der V vom 26. Febr. 2003 (AS 2003 405).
+
+Jodtabletten – Verordnung
+
+814.52
+
+3 Die Kantone und Gemeinden tragen die in der Zone 3 anfallenden Kosten für die
+
+vorsorgliche Verteilung, Lagerung und Abgabe der Tabletten.
+4 Die Armeeapotheke legt die Pauschalbeträge gemäss Absatz 1 anhand der jeweils
+
+zur Verfügung gestellten Tabletten und des gewählten Verteilmodus auf der Grundlage einer kostengünstigen Lösung fest, wobei die Kosten für die Verteilung, Lagerung und Abgabe den Betrag der entsprechenden Beschaffungskosten der Tabletten
+unterschreiten müssen. Sie sorgt für die Abwicklung der Finanzierung.
 
 7. Abschnitt: Inkrafttreten
 Art. 14
 Diese Verordnung tritt am 1. August 1992 in Kraft.
 
-13
-14
+5
 
-4
+814.52
 
-Fassung gemäss Ziff. I der V vom 26. Febr. 2003 (AS 2003 405).
-Fassung gemäss Ziff. I der V vom 26. Febr. 2003 (AS 2003 405).
+Schutz des ökologischen Gleichgewichts
+
+Anhang17
+(Art. 3)
+
+Liste der in die Zone 1 oder 2 eingeteilten Gemeinden gemäss
+Notfallschutzverordnung in der Umgebung von Kernanlagen
+vom 28. November 1983 (SR 732.33)
+
+17
+
+6
+
+Fassung gemäss Ziff. II der V vom 21. Dez. 2007, in Kraft seit 1. Febr. 2008
+(AS 2008 121).
 
 814.52
 
 Jodtabletten – Verordnung
 
-Anhang15
-(Art. 3)
-
-Liste der in die Zone 1 oder 2 eingeteilten Gemeinden
-gemäss Notfallschutzverordnung in der Umgebung von
-Kernanlagen vom 28. November 1983 (SR 732.33)
 Gemeinden der Zone 1
 Kanton Aargau
 Böttstein
@@ -270,7 +298,6 @@ Leibstadt
 Leuggern
 Mandach
 Schwaderloch
-Stilli
 Villigen
 Wil
 Würenlingen
@@ -285,23 +312,15 @@ Wohlen bei Bern (teilweise)
 Kanton Solothurn
 Däniken
 Dulliken
+Erlinsbach (teilweise)
 Gretzenbach
 Lostorf
-15
-
-Niedererlinsbach
 Niedergösgen
 Obergösgen
 Rohr
 Schönenwerd
 Stüsslingen
 Winznau
-Kanton Waadt
-Chabrey
-Cudrefin
-Montmagny
-Oleyres
-Villars-le-Grand
 Gemeinden der Zone 2
 Kanton Aargau
 Aarau
@@ -311,21 +330,13 @@ Attelwil
 Auenstein
 Baden
 Baldingen
+
 Biberstein
 Birmenstorf
 Birr
 Birrhard
 Birrwil
 Böbikon
-
-Bereinigt durch Ziff. II der V vom 26. Febr. 2003 (AS 2003 405).
-
-5
-
-814.52
-
-Schutz des ökologischen Gleichgewichts
-
 Boniswil
 Bottenwil
 Bözen
@@ -337,6 +348,7 @@ Densbüren
 Dürrenäsch
 Effingen
 Egliswil
+Ehrendingen
 Eiken
 Elfingen
 Endingen
@@ -357,7 +369,7 @@ Habsburg
 Hallwil
 Hausen bei Brugg
 Hellikon
-Handschiken
+Hendschiken
 Herznach
 Hirschthal
 Holderbank
@@ -366,6 +378,12 @@ Hornussen
 Hottwil
 Hunzenschwil
 Ittenthal
+7
+
+814.52
+
+Schutz des ökologischen Gleichgewichts
+
 Kaiserstuhl
 Kaisten
 Killwangen
@@ -374,11 +392,10 @@ Kölliken
 Küttigen
 Laufenburg
 Leimbach
-
 Lengnau
 Lenzburg
 Leutwil
-Lin
+Linn
 Lupfig
 Mägenwil
 Mellikon
@@ -388,7 +405,6 @@ Moosleerau
 Mönthal
 Möriken-Wildegg
 Muhen
-Mühlethal
 Mülligen
 Münchwilen
 Murgenthal
@@ -396,7 +412,6 @@ Neuenhof
 Niederlenz
 Niederrohrdorf
 Oberbözberg
-Oberehrendingen
 Oberentfelden
 Oberflachs
 Oberhof
@@ -416,20 +431,14 @@ Riniken
 Rohr
 Rothrist
 Rüfenach
+
 Rümikon
-Rapperswil
+Rupperswil
 Safenwil
 Schafisheim
 Scherz
-Schinznch-Bad
+Schinznach-Bad
 Schinznach-Dorf
-
-6
-
-814.52
-
-Jodtabletten – Verordnung
-
 Schlossrued
 Schmiedrued
 Schneisingen
@@ -453,7 +462,6 @@ Ueken
 Uerkheim
 Umiken
 Unterbözberg
-Unterehrendingen
 Unterendingen
 Unterentfelden
 Unterkulm
@@ -471,12 +479,27 @@ Wohlenschwil
 Wölflinswil
 Würenlos
 Zeihen
+
+8
+
+814.52
+
+Jodtabletten – Verordnung
+
 Zetzwil
 Zofingen
 Zurzach
 Zuzgen
 
+Wintersingen
+Wittinsburg
+Zeglingen
+Zunzgen
+
 Kanton Basel-Landschaft
+
+Kanton Bern
+
 Anwil
 Arboldswil
 Bennwil
@@ -518,19 +541,58 @@ Thürnen
 Titterten
 Waldenburg
 Wenslingen
-Wintersingen
-Wittinsburg
-Zeglingen
-Zunzgen
 
-7
+Aarberg
+Aegerten
+Albligen
+Ballmoos
+Bangerten
+Bargen
+Bellmund
+Belp
+Bern
+Biel
+Bolligen
+Bremgarten bei Bern
+Brügg
+Brüttelen
+Büetigen
+Bühl
+Busswil bei Büren
+Clavaleyres (Encl.)
+Deisswil bei Münchenbuchsee
+Diemerswil
+Diessbach bei Büren
+Dotzingen
+Epsach
+Erlach
+Evilard
+Ferenbalm (teilweise)
+Finsterhennen
+Frauenkappelen
+Gals
+Gampelen
+Grossaffoltern
+Gurbrü
+Hagneck
+Hermrigen
+Iffwil
+Ins
+Ipsach
+Ittigen
+Jens
+Kallnach
+Kappelen
+9
 
 814.52
 
 Schutz des ökologischen Gleichgewichts
 
-Kanton Bern
-
+Kehrsatz
+Kirchlindach
+Köniz
+Kriechenwil
 Laupen
 Ligerz
 Lüscherz
@@ -574,92 +636,34 @@ Täuffelen
 Treiten
 Tschugg
 Tüscherz-Alfermée
+
 Twann
 Untersteckholz
 Urtenen
 Vinelz
 Wahlern
-
-Aarberg
-Aegerten
-Albligen
-Ballmoos
-Bangerten
-Bargen
-Bellmund
-Belp
-Bern
-Biel
-Bolligen
-Bremgarten bei Bern
-Brügg
-Brüttelen
-Büetigen
-Bühl
-Busswil bei Büren
-Clavaleyres (Encl.)
-Deisswil bei Münchenbuchsee
-Diemerswil
-Diessbach bei Büren
-Dotzingen
-Englisberg
-Epsach
-Erlach
-Evilard
-Ferenbalm (teilweise)
-Finsterhennen
-Frauenkappelen
-Gals
-Gampelen
-Grossaffoltern
-Gurbrü
-Hagneck
-Hermrigen
-Iffwil
-Ins
-Ipsach
-Ittigen
-Jens
-Kallnach
-Kappelen
-Kehrsatz
-Kirchlindach
-Köniz
-Kriechenwil
-8
-
-814.52
-
-Jodtabletten – Verordnung
-
+Wald
 Walperswil
 Wengi
 Wiggiswil
 Wohlen bei Bern (teilweise)
 Worben
 Wynau
-Zimmerwald
 Zollikofen
 Zuzwil
+
+10
+
 Kanton Freiburg
-Agriswil
-Altavilla
 Alterswil
 Barberêche
+Belfaux (teilweise)
 Bösingen
 Büchslen
-La Corbaz
-Cordast
-Cormagens
-Cormérod
 Courgevaux
 Courlevon
-Cournillens
-Courtaman
 Courtepin
-Courtion
 Cressier
-Cutterwil (Belfaux)
 Düdingen
 Fräschels
 Fribourg
@@ -668,45 +672,42 @@ Gempenach
 Granges-Paccot
 Greng
 Gurmels
-Guschelmuth
 Heitenried
 Jeuss
 Kerzers
 Kleinbösingen
-Kleingurmels
-Liebistorf
-Lossy-Formangueires
 Lurtigen
 Meyriez
-
-Misery
+Misery-Courtion
 Muntelier
 Murten
 Ried bei Kerzers
 Salvenach
 Schmitten
+La Sonnaz
 St. Antoni
+
+814.52
+
+Jodtabletten – Verordnung
+
 Tafers
 Überstorf
 Ulmiz
 Villarepos
 Vully-le-Bas
 Vully-le-Haut
-Wallenbuch
 Wallenried
 Wünnewil-Flamatt
 Kanton Luzern
 Altishofen
-Buchs
 Büron
 Dagmersellen
 Knutwil
 Kulmerau
-Langnau bei Reiden
 Nebikon
 Pfaffnau
 Reiden
-Richenthal
 Roggliswil
 Schlierbach
 Triengen
@@ -720,18 +721,7 @@ Cressier
 Le Landeron
 Marin-Epargnier
 Thielle-Wavre
-
-9
-
-814.52
-
-Schutz des ökologischen Gleichgewichts
-
-Kanton Solofthurn
-
-Wisen
-Wolfwil
-
+Kanton Solothurn
 Balm bei Messen
 Biezwil
 Boningen
@@ -745,10 +735,11 @@ Härkingen
 Hauenstein-Ifenthal
 Holderbank
 Kappel
+
 Kestenholz
 Kienberg
-Neuendorf
 Messen
+Neuendorf
 Niederbuchsiten
 Oberbuchsiten
 Obererlinsbach
@@ -759,17 +750,19 @@ Starrkirch-Wil
 Trimbach
 Walterswil
 Wangen bei Olten
-
-10
-
+Wisen
+Wolfwil
 Kanton Waadt
 Avenches
 Bellerive
+Chabrey
 Constantine
 Cudrefin
-Donatyre
 Faoug
+Montmagny
 Mur
+Oleyres
+Villars-le-Grand
 Vallamand
 Kanton Zürich
 Bachs
@@ -785,3 +778,11 @@ Schöfflisdorf
 Stadel
 Steinmaur
 Weiach
+
+11
+
+814.52
+
+12
+
+Schutz des ökologischen Gleichgewichts
