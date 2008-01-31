@@ -4,8 +4,8 @@ sr: "916.511"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/794"
 title: "Verordnung des BLW vom 2. Dezember 2003 über die von der Deklarationspflicht befreiten Länder nach landwirtschaftlicher Deklarationsverordnung (LDV-Länderliste)"
 lang: "de"
-version: "2007-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/794/20070201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-794-20070201-de-pdf-a.pdf"
+version: "2008-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/794/20080201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-794-20080201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLW
 über die von der Deklarationspflicht befreiten Länder
 nach landwirtschaftlicher Deklarationsverordnung
 (LDV-Länderliste)
-vom 2. Dezember 2003 (Stand am 30. Januar 2007)
+vom 2. Dezember 2003 (Stand am 1. Februar 2008)
 
 Das Bundesamt für Landwirtschaft,
 gestützt auf Artikel 7 Absatz 1 der landwirtschaftlichen Deklarationsverordnung
@@ -36,17 +36,14 @@ Taube und Zucht-Wachtel;
 
 c.
 
-Zucht-Schalenwild: Wild der Ordnung Paarhufer (Artiodactyla), das in
-Gehegen gehalten wird, insbesondere Hirsche und Rehe.
+Zucht-Schalenwild: Wild der Ordnung Paarhufer (Artiodactyla), das in Gehegen gehalten wird, insbesondere Hirsche und Rehe.
 
-Art. 2
+Art. 22
 
 Produktionsverbote betreffend Hormone und AML
 
-In Anhang 1 sind diejenigen Länder festgelegt, in denen für die aufgeführten
-Tierkategorien ein gleichwertiges gesetzliches Verbot für die Verwendung von
-Hormonen und/oder AML zur Leistungsförderung gilt und die ein entsprechendes
-Überwachungsprogramm haben.
+In Anhang 1 sind diejenigen Länder festgelegt, in denen für die aufgeführten Tierkategorien ein gleichwertiges gesetzliches Verbot für die Verwendung von Hormonen und/oder AML zur Leistungsförderung gilt und die ein entsprechendes Überwachungsprogramm haben. Bei der Einfuhr von Lebensmitteln tierischer Herkunft
+bleiben die veterinärpolizeilichen Bedingungen vorbehalten.
 Art. 3
 
 Produktionsverbote betreffend die Käfighaltung
@@ -63,6 +60,8 @@ Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 AS 2003 5499
 1
 SR 916.51
+2
+Fassung gemäss Ziff. I der V des BLW vom 18. Jan. 2008 (AS 2008 335).
 
 1
 
@@ -70,7 +69,7 @@ SR 916.51
 
 Landwirtschaft
 
-Anhang 12
+Anhang 13
 (Art. 2)
 Land
 
@@ -101,7 +100,7 @@ Slowakei
 Slowenien
 Spanien
 Tschechische
-Repulik
+Republik
 Ungarn
 Zypern
 
@@ -120,7 +119,7 @@ Resolución N° 345/1994
 
 Botsuana
 
-2
+3
 
 2
 
@@ -130,8 +129,11 @@ Verbot für
 Richtlinie 96/22/EG des Rates
 vom 29. April 1996 über das
 Verbot der Verwendung
-bestimmter Stoffe mit hormonaler bzw. thyreostatischer
-Wirkung und von β-Agonisten in der tierischen Erzeugung und zur Aufhebung der
+bestimmter Stoffe mit hormonaler
+bzw. thyreostatischer Wirkung
+und von β-Agonisten in der
+tierischen Erzeugung und zur
+Aufhebung der
 Richtlinien 81/602/EWG,
 88/146/EWG und 88/299/EWG
 
@@ -171,6 +173,7 @@ Rind, Pferd, Schaf,
 Ziege, Schwein,
 Hausgeflügel,
 Hauskaninchen,
+Zucht-Schalenwild
 
 Hormone
 
@@ -192,7 +195,6 @@ Tierkategorie
 Gleichwertiges
 Verbot für
 
-Zucht-Schalenwild
 Brasilien
 
 Instrucao Normativo
@@ -312,6 +314,20 @@ Zucht-Schalenwild
 
 Hormone
 
+Neuseeland
+
+Animal Remedies Act 1967
+
+Pferd, Schaf,
+Zucht-Schalenwild
+
+Hormone und
+AML
+
+Schwein,
+Hormone
+Hausgeflügel, Hauskaninchen, Ziegen
+
 3
 
 916.511
@@ -326,20 +342,6 @@ Tierkategorie
 
 Gleichwertiges
 Verbot für
-
-Neuseeland
-
-Animal Remedies Act 1967
-
-Pferd, Schaf,
-Zucht-Schalenwild
-
-Hormone und
-AML
-
-Schwein, Hausgeflügel, Hauskaninchen, Ziegen
-
-Hormone
 
 Paraguay
 
@@ -434,7 +436,7 @@ Hormone
 
 Deklarationspflicht befreiter Länder
 
-Anhang 23
+Anhang 24
 (Art. 3)
 Land
 
@@ -470,7 +472,7 @@ Slowakei
 Slowenien
 Spanien
 Tschechische
-Repulik
+Republik
 Ungarn
 Zypern
 
@@ -489,7 +491,7 @@ Produktion
 
 Käfighaltung
 
-3
+4
 
 Fassung gemäss Ziff. I der V des BLW vom 29. Okt. 2004 (AS 2004 4547). Bereinigt
 gemäss Ziff. I der V des BLW vom 17. Jan. 2007 (AS 2007 229).
