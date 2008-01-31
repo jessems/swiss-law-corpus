@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "32.12"
 title: "Reglement über die Information der Öffentlichkeit in Strafsachen"
 lang: "fr"
-version: "2001-07-01"
-source: "https://www.lexfind.ch/tolv/22468/fr"
+version: "2008-02-01"
+source: "https://www.lexfind.ch/tolv/22470/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5122"
 format: "pdf"
 ---
@@ -29,7 +29,7 @@ concernées.
 Art. 2
 Compétence
 1 L’information est assurée :
-a) pour le Tribunal cantonal, par son président ;
+a) pour le Tribunal cantonal, par le président de la section pénale ;
 b) pour les tribunaux pénaux, par leur président désigné à cet effet ;
 c) pour l’Office des juges d’instruction, par son président.
 2 Pour les causes pendantes, l’information est donnée par le juge qui dirige
@@ -39,7 +39,7 @@ Service d’information
 1 Les tribunaux et l’Office des juges d’instruction désignent un greffier et
 son remplaçant pour recevoir les demandes des journalistes et collaborer
 avec le juge compétent pour informer les médias. Le nom de ces personnes
-est communiqué au Tribunal cantonal.
+est communiqué à la section pénale du Tribunal cantonal.
 2 Au Tribunal cantonal, ce service est assuré par le greffier désigné à cet
 effet.
 
@@ -52,10 +52,10 @@ Information du public en matière pénale – R
 Art. 4
 Droits des journalistes
 1 Le rédacteur en chef des organes de presse qui ont l’intention de tenir
-régulièrement la chronique judiciaire cantonale peut annoncer au Tribunal
-cantonal les journalistes chargés de cette rubrique, avec copie de leur carte
-de presse. Le Tribunal cantonal en dresse l’état qu’il communique aux
-autres autorités judiciaires.
+régulièrement la chronique judiciaire cantonale peut annoncer à la section
+pénale du Tribunal cantonal les journalistes chargés de cette rubrique, avec
+copie de leur carte de presse. La section pénale du Tribunal cantonal en
+dresse l’état qu’elle communique aux autres autorités judiciaires.
 2 Ces journalistes reçoivent personnellement :
 a) des greffes des tribunaux, communication du jour, de l’heure, du lieu
 des séances, du nom des parties et de l’objet de la cause ;
@@ -70,8 +70,11 @@ l’occasion d’une affaire déterminée a droit, pour celle-ci, aux mêmes
 prestations si son rédacteur en chef le demande au juge qui dirige la
 procédure, avec copie de la carte de presse de ce journaliste.
 Art. 5
+
 Devoirs des journalistes
+
 1 Les journalistes exercent leur activité en observant les règles établies par
+
 leur fédération ou leur association professionnelle. En tous les cas, ils
 respectent la présomption d’innocence et les droits de la personnalité,
 notamment en ayant la retenue nécessaire dans la diffusion des noms des
@@ -84,9 +87,9 @@ opérations de procédure, conformément à l’article 170 al. 3 CPP.
 des tiers ni leur être accessibles ; ils seront détruits après usage, au plus
 tard à la fin de la procédure.
 Art. 6
-1 Le Tribunal cantonal interdit, définitivement ou pour une durée
-déterminée, la transmission des documents visés par l’article 4 au
-journaliste qui viole ses devoirs. En particulier, une telle violation est
+1 La section pénale du Tribunal cantonal interdit, définitivement ou pour
+une durée déterminée, la transmission des documents visés par l’article 4
+au journaliste qui viole ses devoirs. En particulier, une telle violation est
 réalisée lorsque le journaliste :
 2
 
@@ -104,9 +107,12 @@ transgresse les instructions du tribunal, notamment l’embargo ;
 transmet des documents à des tiers ou leur en permet l’accès ;
 viole l’article 5 al. 2 de la loi fédérale sur l’aide aux victimes
 d’infractions.
-2 Les tribunaux informent le Tribunal cantonal de telles violations.
+2 Les tribunaux informent la section pénale du Tribunal cantonal de telles
+violations.
 Art. 7
+
 Entrée en vigueur et publication
+
 1 Ce règlement entre en vigueur le 1er juillet 2001.
 2 Il est publié dans la Feuille officielle et inséré dans le Bulletin des lois.
 
