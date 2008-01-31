@@ -4,8 +4,8 @@ sr: "814.52"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/1421_1421_1421"
 title: "Ordinanza del 1<sup>o</sup> luglio 1992 sulla distribuzione di compresse allo iodio alla popolazione (Ordinanza sulle compresse allo iodio)"
 lang: "it"
-version: "2003-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1421_1421_1421/20030315/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1421_1421_1421-20030315-it-pdf-a.pdf"
+version: "2008-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1421_1421_1421/20080201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1421_1421_1421-20080201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ alla popolazione
 814.52
 
 (Ordinanza sulle compresse allo iodio)
-del 1° luglio 1992 (Stato 11 marzo 2003)
+del 1° luglio 1992 (Stato 1° febbraio 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 e 47 della legge federale del 22 marzo 19911 sulla radioprotezione,2
@@ -39,7 +39,7 @@ Art. 2
 
 Acquisto
 
-L’Istituto svizzero per gli agenti terapeutici (Istituto)3 provvede affinché:
+La Farmacia dell'esercito3 provvede affinché:
 a.
 
 le compresse siano acquistate per tutta la popolazione;
@@ -55,32 +55,35 @@ c.
 vi sia sempre una riserva di compresse sufficiente.
 
 RU 1992 1421
-1
 RS 814.50
-2
 Nuovo testo giusta il n. I dell’O del 26 feb. 2003 (RU 2003 405).
+Nuova espressione giusta il n. I dell’O del 21 dic. 2007, in vigore dal 1° feb. 2008
+(RU 2008 121). Di detta modifica è stato tenuto conto in tutto il presente testo.
+
+1
+2
 3
-Nuova denominazione giusta il n. II 8 dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
-(RU 2001 3294). Di detta modificazione è stata tenuta conto in tutto il presente testo.
 
 1
 
-Protezione dell’equilibrio ecologico
-
+814.52
 Art. 34
+
+Protezione dell'equilibrio ecologico
 
 Consegna a titolo preventivo nelle zone 1 e 2
 
-1 Nelle zone 1 e 2 in prossimità di una centrale nucleare, l’Istituto provvede affinché
+1 Nelle zone 1 e 2 in prossimità di una centrale nucleare, la Farmacia dell'esercito
 
-le compresse siano consegnate a titolo preventivo e in quantità sufficiente per tutte
-le persone che soggiornano regolarmente in queste zone, in imballaggio standard di
-sicurezza per i bambini, a tutte le economie domestiche come pure ai responsabili
-delle aziende, delle scuole, delle amministrazioni e delle altre istituzioni pubbliche e
-private.
-2 Su domanda, i Cantoni e i Comuni notificano all’Istituto gli indirizzi dei luoghi di
-distribuzione secondo il capoverso 1, necessari per la consegna a titolo preventivo,
-indicando il numero delle persone interessate.
+provvede affinché le compresse siano consegnate a titolo preventivo e in quantità
+sufficiente per tutte le persone che soggiornano regolarmente in queste zone, in
+imballaggio standard di sicurezza per i bambini, a tutte le economie domestiche
+come pure ai responsabili delle aziende, delle scuole, delle amministrazioni e delle
+altre istituzioni pubbliche e private.
+2 Su domanda, i Cantoni e i Comuni notificano alla Farmacia dell'esercito gli indi-
+
+rizzi dei luoghi di distribuzione secondo il capoverso 1, necessari per la consegna a
+titolo preventivo, indicando il numero delle persone interessate.
 3 I Cantoni e i Comuni delle zone 1 e 2 provvedono affinché i nuovi residenti siano
 
 provvisti di compresse entro un termine di quattro settimane.
@@ -89,9 +92,10 @@ Art. 3a5
 Distribuzione delle compresse nelle zone 1 e 2 in caso di
 evento grave
 
-Nelle zone 1 e 2, oltre alla consegna a titolo preventivo secondo l’articolo 3,
-l’Istituto provvede all’immagazzinamento di un quantitativo ulteriore di compresse
-presso le farmacie e le drogherie per garantire che, in caso di evento grave, la popolazione abbia la possibilità di ritirare personalmente tali compresse.
+Nelle zone 1 e 2, oltre alla consegna a titolo preventivo secondo l’articolo 3, la
+Farmacia dell'esercito provvede all’immagazzinamento di un quantitativo ulteriore
+di compresse presso le farmacie e le drogherie per garantire che, in caso di evento
+grave, la popolazione abbia la possibilità di ritirare personalmente tali compresse.
 Art. 4
 
 Distribuzione e consegna delle compresse nella zona 3 in caso
@@ -103,32 +107,37 @@ zona 3 (zona distanziata), i Cantoni devono garantire una distribuzione
 decentralizzata adeguata e un magazzinaggio di un quantitativo sufficiente di compresse in imballaggi standardizzati, in modo da consentire l’approvvigionamento
 della totalità della loro popolazione.
 
-2 Nell’eventualità di un incidente, essi predispongono la consegna delle compresse
-in modo che, conformemente all’articolo 10, la popolazione possa venire a ritirarle
-nelle dodici ore che seguono l’ordine di distribuzione.
+2 Nell’eventualità di un evento grave, essi predispongono la consegna delle com-
 
-3 Essi si procurano le compresse in quantità necessaria presso l’Istituto.6
+presse in modo che, conformemente all’articolo 10, nelle 12 ore che seguono
+l’ordine di distribuzione possano essere consegnate alla popolazione.6
+3 Essi si procurano le compresse in quantità necessaria presso la Farmacia dell'eser-
 
-Art. 57
+cito.7
+Art. 58
 
 Notifica da parte dei Cantoni
 
-Su domanda, i Cantoni notificano all’Istituto i luoghi di immagazzinamento e le
-riserve di compresse immagazzinate.
+Su domanda, i Cantoni notificano alla Farmacia dell'esercito i luoghi di immagazzinamento e le riserve di compresse immagazzinate.
 
 4
 5
 6
 7
+8
 
 2
 
 Nuovo testo giusta il n. I dell’O del 26 feb. 2003 (RU 2003 405).
 Introdotto dal n. I dell’O del 26 feb. 2003 (RU 2003 405).
+Nuovo testo giusta il n. I dell’O del 21 dic. 2007, in vigore dal 1° feb. 2008
+(RU 2008 121).
 Introdotto dal n. I dell’O del 26 feb. 2003 (RU 2003 405).
 Nuovo testo giusta il n. I dell’O del 26 feb. 2003 (RU 2003 405).
 
 Distribuzione di compresse allo iodo alla popolazione
+
+814.52
 
 Sezione 3: Magazzinaggio delle compresse
 Art. 6
@@ -139,25 +148,28 @@ Le compresse devono essere conservate come i medicamenti (al riparo dal calore e
 dall’umidità, fuori della portata dei bambini).
 Art. 7
 
-Garanzia dell’approvvigionamento e della qualità8
+Garanzia dell’approvvigionamento e della qualità9
 
-1 I Comuni delle zone 1 e 2 devono immagazzinare una riserva sufficiente di com-
-
-presse per essere in grado di approvvigionare i nuovi residenti e le truppe stazionate
+1 I Comuni delle zone 1 e 2 devono immagazzinare una riserva sufficiente di compresse per essere in grado di approvvigionare i nuovi residenti e le truppe stazionate
 temporaneamente in tempo di pace e di compensare le perdite.
-2 L’Istituto provvede affinché lo stato delle compresse immagazzinate dai Cantoni e
-dai Comuni sia controllato periodicamente da specialisti.9
 
-3 Nell’ambito della prova annuale di funzionamento delle sirene d’allarme, la popolazione delle zone 1 e 2 è invitata a controllare se sono disponibili le compresse
-distribuite alle economie domestiche.10
+2 La Farmacia dell’esercito provvede affinché lo stato delle compresse immagazzi-
+
+nate dai Cantoni e dai Comuni sia controllato periodicamente.10
+3 Nell’ambito della prova annuale di funzionamento delle sirene d’allarme, la popo-
+
+lazione delle zone 1 e 2 è invitata a controllare se sono disponibili le compresse
+distribuite alle economie domestiche.11
 
 Sezione 4: Scambio, sostituzione ed eliminazione delle compresse
 Art. 8
-1 Quando le compresse hanno raggiunto la data di scadenza, l’Istituto si incarica di
-farle sostituire tempestivamente e di mettere a disposizione nuove compresse
-conformemente all’articolo 2.
-2 L’Istituto si occupa della ripresa e dell’eliminazione adeguata delle compresse che
-sono diventate inutilizzabili.
+1 Quando le compresse hanno raggiunto la data di scadenza, la Farmacia dell'esercito
+
+si incarica di farle sostituire tempestivamente e di mettere a disposizione nuove
+compresse conformemente all’articolo 2.
+2 La Farmacia dell'esercito si occupa della ripresa e dell’eliminazione adeguata delle
+
+compresse che sono diventate inutilizzabili.
 
 Sezione 5: Ordine di consegna e di assunzione delle compresse
 Art. 9
@@ -165,39 +177,39 @@ Art. 9
 Soglia d’intervento
 
 I criteri decisionali per ordinare l’assunzione delle compresse sono fissati nella strategia dei provvedimenti in funzione delle dosi, conformemente all’ordinanza del 26
-giugno 199111 concernente l’organizzazione di intervento in caso di aumento della
+giugno 199112 concernente l’organizzazione di intervento in caso di aumento della
 radioattività.
 
-8
 9
 10
 11
+12
 
 Nuovo testo giusta il n. I dell’O del 26 feb. 2003 (RU 2003 405).
-Nuovo testo giusta il n. I dell’O del 26 feb. 2003 (RU 2003 405).
+Nuovo testo giusta il n. I dell’O del 21 dic. 2007, in vigore dal 1° feb. 2008
+(RU 2008 121).
 Introdotto dal n. I dell’O del 26 feb. 2003 (RU 2003 405).
-RS 732.32
+[RU 1991 1459, 1996 3027 art. 18 n. 2, 1997 2779 n. II 42, 1999 n. II 18.
+RU 2006 4943 art. 21]. Vedi ora l'O del 17 ott. 2007 (RS 520.17).
 
 3
 
-Protezione dell’equilibrio ecologico
-
+814.52
 Art. 10
+
+Protezione dell'equilibrio ecologico
 
 Competenza decisionale
 
 In caso di un evento grave, gli organi competenti dell’organizzazione di intervento
-in seguito ad aumento della radioattività prescrivono:12
+in seguito ad aumento della radioattività prescrivono:13
 
 1
 
-a.13 in quali regioni della zona 3 devono essere consegnate le compresse alla
+a.14 in quali regioni della zona 3 devono essere consegnate le compresse alla
 popolazione;
-b.
-
-in quali regioni delle zone 1, 2 e 3 e per quale durata le compresse devono
-essere assunte.
-
+b.15 in quali regioni delle zone 1, 2 e 3 e per quale durata le compresse devono
+essere predisposte e quando devono essere assunte.
 2 Se
 
 la comunicazione con l’organizzazione di intervento menzionata nel capoverso 1 è perturbata, la competenza passa ai governi cantonali.
@@ -205,20 +217,21 @@ Art. 11
 
 Dosaggio
 
-L’Istituto fissa il dosaggio delle compresse ed emana le direttive relative alla loro
-somministrazione.
+La Farmacia dell'esercito fissa il dosaggio delle compresse ed emana le direttive
+relative alla loro somministrazione.
 
 Sezione 6: Informazione e finanziamento
 Art. 12
 
 Informazione
 
-1 L’Istituto mette a disposizione dei Cantoni e dei Comuni i documenti necessari per
+1 La Farmacia dell'esercito mette a disposizione dei Cantoni e dei Comuni i docu-
 
-la pianificazione e l’attuazione della profilassi con lo iodio.
-2 Provvede affinché gli specialisti e la popolazione siano informati della prevenzione. Il termine «specialista» indica il personale medico e farmaceutico e coloro
+menti necessari per la pianificazione e l’attuazione della profilassi con lo iodio.
+2 Provvede affinché gli specialisti e la popolazione siano informati della preven-
+
+zione. Il termine «specialista» indica il personale medico e farmaceutico e coloro
 che, in caso di catastrofe, sono responsabili dei provvedimenti urgenti.
-
 Art. 13
 
 Finanziamento
@@ -226,35 +239,41 @@ Finanziamento
 1 Gli esercenti degli impianti nucleari si assumono la totalità dei costi nelle zone 1
 
 e 2 e la metà dei costi nella zona 3 per l’acquisto e la distribuzione a titolo preventivo, i controlli, la sostituzione e l’eliminazione delle compresse che hanno raggiunto
-la data di scadenza come pure per l’informazione della popolazione e degli specialisti.14 Essi versano un’indennità forfettaria ai Cantoni e ai Comuni per i costi di
+la data di scadenza come pure per l’informazione della popolazione e degli specialisti.16 Essi versano un’indennità forfettaria ai Cantoni e ai Comuni per i costi di
 distribuzione, di magazzinaggio e di consegna delle compresse nelle zone 1 e 2.
 2 La Confederazione sopporta i costi relativi alla zona 3 che non sono coperti dagli
 
 esercenti degli impianti nucleari per l’acquisto a titolo preventivo, i controlli, la
 sostituzione e l’eliminazione delle compresse come pure per l’informazione della
-popolazione e degli specialisti.15
-3 I Cantoni e i Comuni sostengono le spese relative alla zona 3 per la distribuzione,
+popolazione e degli specialisti.17
 
-il magazzinaggio e la consegna delle compresse a titolo preventivo.
-
-12
 13
 14
 15
+16
+17
 
 4
 
 Nuovo testo giusta il n. I dell’O del 26 feb. 2003 (RU 2003 405).
 Nuovo testo giusta il n. I dell’O del 26 feb. 2003 (RU 2003 405).
+Nuovo testo giusta il n. I dell’O del 21 dic. 2007, in vigore dal 1° feb. 2008
+(RU 2008 121).
 Nuovo testo del per. giusta il n. I dell’O del 26 feb. 2003 (RU 2003 405).
 Nuovo testo giusta il n. I dell’O del 26 feb. 2003 (RU 2003 405).
 
 Distribuzione di compresse allo iodo alla popolazione
 
-4 L’Istituto fissa gli importi forfettari conformemente al capoverso 1 in funzione del
-quantitativo di compresse messo a disposizione e del sistema di distribuzione scelto.
-La soluzione adottata deve essere economica e i costi di distribuzione, magazzinaggio e consegna devono essere inferiori all’importo dei costi di acquisto delle
-compresse. L’Istituto regola le modalità di finanziamento.
+814.52
+
+3 I Cantoni e i Comuni sostengono le spese relative alla zona 3 per la distribuzione, il
+
+magazzinaggio e la consegna delle compresse a titolo preventivo.
+4 La Farmacia dell'esercito fissa gli importi forfettari conformemente al capoverso 1
+
+in funzione del quantitativo di compresse messo a disposizione e del sistema di
+distribuzione scelto. La soluzione adottata deve essere economica e i costi di distribuzione, magazzinaggio e consegna devono essere inferiori all’importo dei costi di
+acquisto delle compresse. La Farmacia dell'esercito regola le modalità di finanziamento.
 
 Sezione 7: Entrata in vigore
 Art. 14
@@ -262,16 +281,24 @@ La presente ordinanza entra in vigore il 1° agosto 1992.
 
 5
 
-Protezione dell’equilibrio ecologico
+814.52
 
-Allegato16
+Protezione dell'equilibrio ecologico
+
+Allegato18
 (art. 3)
 
 Lista dei Comuni situati nella zona 1 o 2, conformemente
 all’ordinanza del 28 novembre 1983 sulla protezione
 d’emergenza in prossimità degli impianti nucleari (RS 732.33)
 Comuni situati nella zona 1
-Canton Argovia
+
+Comuni situati nella zona 2
+
+Cantone di Argovia
+
+Cantone di Argovia
+
 Böttstein
 Döttingen
 Full-Reuenthal
@@ -281,44 +308,10 @@ Leibstadt
 Leuggern
 Mandach
 Schwaderloch
-Stilli
 Villigen
 Wil
 Würenlingen
 
-Wileroltigen
-Wohlen bei Bern (in parte)
-Canton Soletta
-Däniken
-Dulliken
-Gretzenbach
-Lostorf
-Niedererlinsbach
-Niedergösgen
-Obergösgen
-Rohr
-Schönenwerd
-Stüsslingen
-Winznau
-
-Canton Berna
-
-Cantone di Vaud
-
-Ferenbalm (in parte)
-Golaten
-Mühleberg (in parte)
-Radelfingen (in parte)
-Seedorf (in parte)
-
-Chabrey
-Cudrefin
-Montmagny
-Oleyres
-Villars-le-Grand
-
-Comuni situati nella zona 2
-Canton Argovia
 Aarau
 Aarburg
 Ammerswil
@@ -326,10 +319,6 @@ Attelwil
 Auenstein
 Baden
 Baldingen
-16
-
-6
-
 Biberstein
 Birmenstorf
 Birr
@@ -339,11 +328,6 @@ Böbikon
 Boniswil
 Bottenwil
 Bözen
-
-Aggiornato giusta il n. I dell’O del 26 feb. 2003 (RU 2003 405).
-
-Distribuzione di compresse allo iodo alla popolazione
-
 Brittnau
 Brugg
 Brunegg
@@ -352,6 +336,7 @@ Densbüren
 Dürrenäsch
 Effingen
 Egliswil
+Ehrendingen
 Eiken
 Elfingen
 Endingen
@@ -361,7 +346,34 @@ Etzgen
 Fisibach
 Fislisbach
 Freienwil
+
+Cantone di Berna
+Ferenbalm (in parte)
+Golaten
+Mühleberg (in parte)
+Radelfingen (in parte)
+Seedorf (in parte)
+Wileroltigen
+Wohlen bei Bern (in parte)
+Cantone di Soletta
+Däniken
+Dulliken
+Erlinsbach (in parte)
+Gretzenbach
+Lostorf
+Niedergösgen
+Obergösgen
+Rohr
+Schönenwerd
+Stüsslingen
+Winznau
+
+6
+
+Distribuzione di compresse allo iodo alla popolazione
+
 Frick
+
 Gallenkirch
 Gansingen
 Gebenstorf
@@ -372,7 +384,7 @@ Habsburg
 Hallwil
 Hausen bei Brugg
 Hellikon
-Handschiken
+Hendschiken
 Herznach
 Hirschthal
 Holderbank
@@ -391,9 +403,8 @@ Laufenburg
 Leimbach
 Lengnau
 Lenzburg
-
 Leutwil
-Lin
+Linn
 Lupfig
 Mägenwil
 Mellikon
@@ -403,7 +414,6 @@ Moosleerau
 Mönthal
 Möriken-Wildegg
 Muhen
-Mühlethal
 Mülligen
 Münchwilen
 Murgenthal
@@ -411,7 +421,9 @@ Neuenhof
 Niederlenz
 Niederrohrdorf
 Oberbözberg
-Oberehrendingen
+
+814.52
+
 Oberentfelden
 Oberflachs
 Oberhof
@@ -432,17 +444,13 @@ Rohr
 Rothrist
 Rüfenach
 Rümikon
-Rapperswil
+Rupperswil
 Safenwil
 Schafisheim
 Scherz
 Schinznach-Bad
 Schinznach-Dorf
 Schlossrued
-7
-
-Protezione dell’equilibrio ecologico
-
 Schmiedrued
 Schneisingen
 Schöftland
@@ -463,9 +471,14 @@ Thalheim
 Turgi
 Ueken
 Uerkheim
+7
+
+814.52
+
+Protezione dell'equilibrio ecologico
+
 Umiken
 Unterbözberg
-Unterehrendingen
 Unterendingen
 Unterentfelden
 Unterkulm
@@ -488,31 +501,6 @@ Zofingen
 Zurzach
 Zuzgen
 
-8
-
-Canton Basilea Campagna
-Anwil
-Arboldswil
-Bennwil
-Böckten
-Bubendorf
-Buckten
-Buus
-Diegten
-Diepflingen
-Eptingen
-Gelterkinden
-Häfelfingen
-Hemmiken
-Hersberg
-Hölstein
-Itingen
-Känerkinden
-Kilchberg
-Lampenberg
-Langenbruck
-Läufelfingen
-Lausen
 Liedertswil
 Maisprach
 Niederdorf
@@ -537,9 +525,33 @@ Wittinsburg
 Zeglingen
 Zunzgen
 
-Distribuzione di compresse allo iodo alla popolazione
+Cantone di Basilea Campagna
 
-Canton Berna
+Cantone di Berna
+
+Anwil
+Arboldswil
+Bennwil
+Böckten
+Bubendorf
+Buckten
+Buus
+Diegten
+Diepflingen
+Eptingen
+Gelterkinden
+Häfelfingen
+Hemmiken
+Hersberg
+Hölstein
+Itingen
+Känerkinden
+Kilchberg
+Lampenberg
+Langenbruck
+Läufelfingen
+Lausen
+
 Aarberg
 Aegerten
 Albligen
@@ -562,7 +574,11 @@ Deisswil bei Münchenbuchsee
 Diemerswil
 Diessbach bei Büren
 Dotzingen
-Englisberg
+
+8
+
+Distribuzione di compresse allo iodo alla popolazione
+
 Epsach
 Erlach
 Evilard
@@ -585,7 +601,6 @@ Kappelen
 Kehrsatz
 Kirchlindach
 Köniz
-
 Kriechenwil
 Laupen
 Ligerz
@@ -602,7 +617,7 @@ Münchenwiler (Encl.)
 Müntschemier
 Muri bei Bern
 Neuenegg
-Neuveville, La
+La Neuveville
 Nidau
 Niedermuhlern
 Niederried bei Kallnach
@@ -611,6 +626,9 @@ Orpund
 Ostermundigen
 Port
 Prêles
+
+814.52
+
 Radelfingen (in parte)
 Rapperswil
 Roggwil
@@ -633,66 +651,51 @@ Tüscherz-Alfermée
 Twann
 Untersteckholz
 Urtenen
-9
-
-Protezione dell’equilibrio ecologico
-
 Vinelz
 Wahlern
+Wald
 Walperswil
 Wengi
 Wiggiswil
 Wohlen bei Bern (in parte)
 Worben
 Wynau
-Zimmerwald
 Zollikofen
 Zuzwil
-Canton Friburgo
-Agriswil
-Altavilla
+Cantone di Friburgo
 Alterswil
 Barberêche
+Belfaux (in parte)
 Bösingen
 Büchslen
-Corbaz, La
-Cordast
-Cormagens
-Cormérod
 Courgevaux
 Courlevon
-Cournillens
-Courtaman
 Courtepin
-Courtion
 Cressier
-Cutterwil (Belfaux)
 Düdingen
 Fräschels
 Fribourg
+9
+
+814.52
 Galmiz
 Gempenach
 Granges-Paccot
 Greng
 Gurmels
-Guschelmuth
 Heitenried
 Jeuss
 Kerzers
 Kleinbösingen
-Kleingurmels
-Liebistorf
-Lossy-Formangueires
-10
-
 Lurtigen
 Meyriez
-Misery
+Misery-Courtion
 Muntelier
 Murten
 Ried bei Kerzers
 Salvenach
 Schmitten
+La Sonnaz
 St. Antoni
 Tafers
 Überstorf
@@ -700,21 +703,17 @@ Ulmiz
 Villarepos
 Vully-le-Bas
 Vully-le-Haut
-Wallenbuch
 Wallenried
 Wünnewil-Flamatt
-Canton Lucerna
+Cantone di Lucerna
 Altishofen
-Buchs
 Büron
 Dagmersellen
 Knutwil
 Kulmerau
-Langnau bei Reiden
 Nebikon
 Pfaffnau
 Reiden
-Richenthal
 Roggliswil
 Schlierbach
 Triengen
@@ -722,19 +721,18 @@ Uffikon
 Wikon
 Wilihof
 Winikon
-Canton Neuchâtel
+
+10
+
+Protezione dell'equilibrio ecologico
+
+Cantone di Neuchâtel
 Cornaux
 Cressier
-Landeron, Le
+Le Landeron
 Marin-Epargnier
 Thielle-Wavre
-
-Distribuzione di compresse allo iodo alla popolazione
-
-Canton Soletta
-
-Canton Zurigo
-
+Cantone di Soletta
 Balm bei Messen
 Biezwil
 Boningen
@@ -750,8 +748,8 @@ Holderbank
 Kappel
 Kestenholz
 Kienberg
-Neuendorf
 Messen
+Neuendorf
 Niederbuchsiten
 Oberbuchsiten
 Obererlinsbach
@@ -764,11 +762,29 @@ Walterswil
 Wangen bei Olten
 Wisen
 Wolfwil
+Cantone di Vaud
+Avenches
+Bellerive
+Chabrey
+Constantine
+Cudrefin
+Faoug
+Montmagny
+Mur
 
+Distribuzione di compresse allo iodo alla popolazione
+
+Oleyres
+Villars-le-Grand
+Vallamand
+Cantone di Zurigo
 Bachs
 Boppelsen
 Dielsdorf
 Neerach
+
+814.52
+
 Niederweningen
 Oberweningen
 Otelfingen
@@ -779,18 +795,12 @@ Stadel
 Steinmaur
 Weiach
 
-Canton Vaud
-Avenches
-Bellerive
-Constantine
-Cudrefin
-Donatyre
-Faoug
-Mur
-Vallamand
+18 Nuovo testo giusta il n. II dell’O del 21 dic. 2007, in vigore dal 1° feb. 2008 (RU 2008 121).
 
 11
 
-Protezione dell’equilibrio ecologico
+814.52
 
 12
+
+Protezione dell'equilibrio ecologico
