@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.213.12"
 title: "Direktionsverordnung über Absenzen und Dispensationen in der Volksschule"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/130727/de"
+version: "2008-02-01"
+source: "https://www.lexfind.ch/tolv/130730/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23237"
 format: "pdf"
 ---
@@ -77,9 +77,10 @@ f
 
 ärztlich verordnete Therapien.
 
-Art. 4
+Art. 4 [Fassung vom 17. 12. 2007]
 Dispensationen
-Dispensationen sind insbesondere möglich
+1 Dispensationen sind insbesondere möglich
+
 a
 
 im Rahmen der benötigten Zeit für Schnupperlehren, sofern diese nicht in der unterrichtsfreien
@@ -116,6 +117,9 @@ g
 
 bis höchstens drei Wochen pro Schuljahr für die Alpzeit.
 
+2 Bei Vorliegen besonderer Gründe kann in Fällen von Absatz 1 Buchstabe f ausnahmsweise bis
+
+höchstens 8 Wochen pro Schuljahr vom Unterricht dispensiert werden.
 Art. 5
 Befristung
 Dispensationen für regelmässige Abwesenheiten vom Unterricht werden in der Regel befristet.
@@ -160,7 +164,6 @@ Absenzenkontrolle
 
 Art. 11
 Beurteilungsbericht
-
 Alle Absenzen und Dispensationen werden in den Beurteilungsbericht eingetragen, ausser
 a
 
@@ -192,3 +195,6 @@ Der Erziehungsdirektor: Pulver
 Anhang
 16.3.2007 DV
 BAG 07–56, in Kraft am 1. 8. 2007
+Änderungen
+17.12.2007 DV
+BAG 08–12, in Kraft am 1. 2. 2008
