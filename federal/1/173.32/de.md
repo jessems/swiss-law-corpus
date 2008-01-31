@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/352"
 title: "Bundesgesetz vom 17. Juni 2005 über das Bundesverwaltungsgericht (Verwaltungsgerichtsgesetz, VGG)"
 short: "VGG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/352/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-352-20070101-de-pdf-a.pdf"
+version: "2008-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/352/20080201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-352-20080201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 173.32
 
 (Verwaltungsgerichtsgesetz, VGG)
-vom 17. Juni 2005 (Stand am 12. Dezember 2006)
+vom 17. Juni 2005 (Stand am 1. Februar 2008)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 191a der Bundesverfassung1,
@@ -605,29 +605,28 @@ durchgeführt wird; in diesem Fall erlässt es die Stellungnahme zu einem Gesuch
 Zugang zu amtlichen Dokumenten in Form einer beschwerdefähigen Verfügung.
 
 2. Kapitel: Zuständigkeiten
-1. Abschnitt: Beschwerdeinstanz
+1. Abschnitt: Beschwerde9
 Art. 31
 
 Grundsatz
 
 Das Bundesverwaltungsgericht beurteilt Beschwerden gegen Verfügungen nach
-Artikel 5 des Bundesgesetzes vom 20. Dezember 19689 über das Verwaltungsverfahren (VwVG).
+Artikel 5 des Bundesgesetzes vom 20. Dezember 196810 über das Verwaltungsverfahren (VwVG).
 Art. 32
 
 Ausnahmen
 
 1 Die Beschwerde ist unzulässig gegen:
 
-a.
-
 7
 8
 9
-
-Verfügungen auf dem Gebiet der inneren und äusseren Sicherheit des Landes, der Neutralität, des diplomatischen Schutzes und der übrigen auswär-
+10
 
 SR 152.3
 SR 711
+Fassung gemäss Anhang Ziff. 4 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007
+(SR 956.1; AS 2008 269).
 SR 172.021
 
 9
@@ -636,7 +635,10 @@ SR 172.021
 
 Eidgenössische richterliche Behörden
 
-tigen Angelegenheiten, soweit das Völkerrecht nicht einen Anspruch auf gerichtliche Beurteilung einräumt;
+a.
+
+Verfügungen auf dem Gebiet der inneren und äusseren Sicherheit des Landes, der Neutralität, des diplomatischen Schutzes und der übrigen auswärtigen Angelegenheiten, soweit das Völkerrecht nicht einen Anspruch auf gerichtliche Beurteilung einräumt;
+
 b.
 
 Verfügungen betreffend die politische Stimmberechtigung der Bürger und
@@ -689,22 +691,29 @@ Art. 33
 Vorinstanzen
 
 Die Beschwerde ist zulässig gegen Verfügungen:
-
-10
-
-10
-
 a.
 
 des Bundesrates und der Organe der Bundesversammlung auf dem Gebiet
 des Arbeitsverhältnisses des Bundespersonals einschliesslich der Verweigerung der Ermächtigung zur Strafverfolgung;
 
-b.
+b.11 des Bundesrates betreffend:
+1. die Amtsenthebung eines Mitgliedes des Bankrats, des Direktoriums
+oder eines Stellvertreters oder einer Stellvertreterin nach dem Nationalbankgesetz vom 3. Oktober 200312,
+2. die Abberufung eines Verwaltungsratsmitgliedes der Eidgenössischen
+Finanzmarktaufsicht oder die Genehmigung der Auflösung des Arbeits11
+12
 
-des Bundesrates betreffend Amtsenthebung eines Mitgliedes des Bankrats,
-des Direktoriums oder eines Stellvertreters oder einer Stellvertreterin nach
-dem Nationalbankgesetz vom 3. Oktober 200310;
+10
 
+Fassung gemäss Anhang Ziff. 4 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007
+(SR 956.1; AS 2008 269).
+SR 951.11
+
+Verwaltungsgerichtsgesetz
+
+173.32
+
+verhältnisses der Direktorin oder des Direktors durch den Verwaltungsrat nach dem Finanzmarktaufsichtsgesetz vom 22. Juni 200713;
 c.
 
 des Bundesstrafgerichts auf dem Gebiet des Arbeitsverhältnisses seiner
@@ -717,12 +726,6 @@ der Bundeskanzlei, der Departemente und der ihnen unterstellten oder administrat
 e.
 
 der Anstalten und Betriebe des Bundes;
-
-SR 951.11
-
-Verwaltungsgerichtsgesetz
-
-173.32
 
 f.
 
@@ -749,7 +752,7 @@ Art. 34
 Krankenversicherung
 
 Das Bundesverwaltungsgericht beurteilt Beschwerden gegen Beschlüsse der Kantonsregierungen nach den Artikeln 39, 45, 46 Absatz 4, 47, 48 Absätze 1–3, 49
-Absatz 7, 51, 54, 55 und 55a des Bundesgesetzes vom 18. März 199411 über die
+Absatz 7, 51, 54, 55 und 55a des Bundesgesetzes vom 18. März 199414 über die
 Krankenversicherung.
 
 2. Abschnitt: Erste Instanz
@@ -758,28 +761,24 @@ Art. 35
 Grundsatz
 
 Das Bundesverwaltungsgericht beurteilt auf Klage als erste Instanz:
+
+13
+14
+15
+
 a.
 
 Streitigkeiten aus öffentlich-rechtlichen Verträgen des Bundes, seiner Anstalten und Betriebe und der Organisationen im Sinne von Artikel 33 Buchstabe h;
 
 b.
 
-Streitigkeiten über Empfehlungen des Datenschutzbeauftragten im Privatrechtsbereich (Art. 29 Abs. 4 des BG vom 19. Juni 199212 über den Datenschutz);
+Streitigkeiten über Empfehlungen des Datenschutzbeauftragten im Privatrechtsbereich (Art. 29 Abs. 4 des BG vom 19. Juni 199215 über den Datenschutz);
 
 c.
 
 Streitigkeiten zwischen Bund und Nationalbank betreffend die Vereinbarungen über Bankdienstleistungen und die Vereinbarung über die Gewinnausschüttung.
 
-Art. 36
-
-Ausnahme
-
-Die Klage ist unzulässig, wenn ein anderes Bundesgesetz die Erledigung des Streites
-einer in Artikel 33 erwähnten Behörde überträgt.
-
-11
-12
-
+SR 956.1; BBl 2007 4625
 SR 832.10
 SR 235.1
 
@@ -789,19 +788,26 @@ SR 235.1
 
 Eidgenössische richterliche Behörden
 
+Art. 36
+
+Ausnahme
+
+Die Klage ist unzulässig, wenn ein anderes Bundesgesetz die Erledigung des Streites
+einer in Artikel 33 erwähnten Behörde überträgt.
+
 3. Kapitel: Verfahren
 1. Abschnitt: Allgemeine Bestimmungen
 Art. 37
 
 Grundsatz
 
-Das Verfahren vor dem Bundesverwaltungsgericht richtet sich nach dem VwVG13,
+Das Verfahren vor dem Bundesverwaltungsgericht richtet sich nach dem VwVG16,
 soweit dieses Gesetz nichts anderes bestimmt.
 Art. 38
 
 Ausstand
 
-Die Bestimmungen des Bundesgerichtsgesetzes vom 17. Juni 200514 über den
+Die Bestimmungen des Bundesgerichtsgesetzes vom 17. Juni 200517 über den
 Ausstand gelten im Verfahren vor dem Bundesverwaltungsgericht sinngemäss.
 Art. 39
 
@@ -827,27 +833,23 @@ Parteiverhandlung
 
 zivilrechtliche Ansprüche oder strafrechtliche Anklagen im Sinne von
 Artikel 6 Absatz 1 der Europäischen Menschenrechtskonvention vom 4. November
-195015 zu beurteilen sind, ordnet der Instruktionsrichter beziehungsweise die Instruktionsrichterin eine öffentliche Parteiverhandlung an, wenn:
+195018 zu beurteilen sind, ordnet der Instruktionsrichter beziehungsweise die Instruktionsrichterin eine öffentliche Parteiverhandlung an, wenn:
 a.
 
 eine Partei es verlangt; oder
 
 b.
 
-gewichtige öffentliche Interessen es rechtfertigen.16
+gewichtige öffentliche Interessen es rechtfertigen.19
 
 2 Auf Anordnung des Abteilungspräsidenten beziehungsweise der Abteilungspräsi-
 
 dentin oder des Einzelrichters beziehungsweise der Einzelrichterin kann eine öffentliche Parteiverhandlung auch in anderen Fällen durchgeführt werden.
-3 Ist eine Gefährdung der Sicherheit, der öffentlichen Ordnung oder der Sittlichkeit
 
-zu befürchten oder rechtfertigt es das Interesse einer beteiligten Person, so kann die
-Öffentlichkeit ganz oder teilweise ausgeschlossen werden.
-
-13
-14
-15
 16
+17
+18
+19
 
 12
 
@@ -858,9 +860,13 @@ In der französischen Fassung weist dieser Abs. keine Bst. auf.
 
 Verwaltungsgerichtsgesetz
 
-Art. 41
-
 173.32
+
+3 Ist eine Gefährdung der Sicherheit, der öffentlichen Ordnung oder der Sittlichkeit
+
+zu befürchten oder rechtfertigt es das Interesse einer beteiligten Person, so kann die
+Öffentlichkeit ganz oder teilweise ausgeschlossen werden.
+Art. 41
 
 Beratung
 
@@ -900,8 +906,18 @@ Art. 44
 1 Entscheidet das Bundesverwaltungsgericht als erste Instanz, so richtet sich das
 
 Verfahren nach den Artikeln 3–73 und 79–85 des Bundesgesetzes vom 4. Dezember
-194717 über den Bundeszivilprozess.
+194720 über den Bundeszivilprozess.
 2 Das Bundesverwaltungsgericht stellt den Sachverhalt von Amtes wegen fest.
+
+20
+
+SR 273
+
+13
+
+173.32
+
+Eidgenössische richterliche Behörden
 
 4. Kapitel: Revision, Erläuterung und Berichtigung
 1. Abschnitt: Revision
@@ -909,19 +925,8 @@ Art. 45
 
 Grundsatz
 
-Für die Revision von Entscheiden des Bundesverwaltungsgerichts gelten die Artikel 121–128 des Bundesgerichtsgesetzes vom 17. Juni 200518 sinngemäss.
-17
-18
-
-SR 273
-SR 173.110
-
-13
-
-173.32
+Für die Revision von Entscheiden des Bundesverwaltungsgerichts gelten die Artikel 121–128 des Bundesgerichtsgesetzes vom 17. Juni 200521 sinngemäss.
 Art. 46
-
-Eidgenössische richterliche Behörden
 
 Verhältnis zur Beschwerde
 
@@ -930,13 +935,13 @@ Art. 47
 
 Revisionsgesuch
 
-Auf Inhalt, Form, Verbesserung und Ergänzung des Revisionsgesuchs findet Artikel 67 Absatz 3 VwVG19 Anwendung.
+Auf Inhalt, Form, Verbesserung und Ergänzung des Revisionsgesuchs findet Artikel 67 Absatz 3 VwVG22 Anwendung.
 
 2. Abschnitt: Erläuterung und Berichtigung
 Art. 48
 1 Für die Erläuterung und die Berichtigung von Entscheiden des Bundesverwal-
 
-tungsgerichts gilt Artikel 129 des Bundesgerichtsgesetzes vom 17. Juni 200520
+tungsgerichts gilt Artikel 129 des Bundesgerichtsgesetzes vom 17. Juni 200523
 sinngemäss.
 2 Erläutert oder berichtigt das Bundesverwaltungsgericht seinen Entscheid, so be-
 
@@ -951,50 +956,38 @@ Art. 49
 2 Die Bundesversammlung kann diesem Gesetz widersprechende, aber formell nicht
 
 geänderte Bestimmungen in Bundesgesetzen durch eine Verordnung anpassen.
+
+21
+22
+23
+
+14
+
+SR 173.110
+SR 172.021
+SR 173.110
+
+Verwaltungsgerichtsgesetz
+
 Art. 50
 
-Koordination mit dem Zollgesetz vom 18. März 200521
+173.32
+
+Koordination mit dem Zollgesetz vom 18. März 200524
 (neues Zollgesetz)
 
 Unabhängig davon, ob das neue Zollgesetz vom 18. März 2005 oder das vorliegende
 Gesetz (VGG) zuerst in Kraft tritt, wird mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten Ziffer 50 des Anhangs des vorliegenden Gesetzes gegenstandslos und Artikel 116 des neuen Zollgesetzes lautet wie
 folgt:
 Art. 116
-1 Gegen Verfügungen der Zollstellen kann bei den Zollkreisdirektionen Beschwerde
-
-geführt werden.
-
-19
-20
-21
-
-14
-
-SR 172.021
-SR 173.110
-BBl 2005 2285
-
-Verwaltungsgerichtsgesetz
-
-173.32
-
-1bis Gegen erstinstanzliche Verfügungen der Zollkreisdirektionen kann bei der Oberzolldirektion Beschwerde geführt werden.
-2 Die Zollverwaltung wird im Verfahren vor dem Bundesverwaltungsgericht und
-
-dem Bundesgericht durch die Oberzolldirektion vertreten.
-3 Die Frist für die erste Beschwerde gegen die Veranlagung beträgt 60 Tage ab dem
-
-Ausstellen der Veranlagungsverfügung.
-4 Im Übrigen richtet sich das Beschwerdeverfahren nach den allgemeinen Bestim-
-
-mungen über die Bundesrechtspflege.
+...
 Art. 51
 
-Koordination mit dem Bundesbeschluss vom 17. Dezember 200422
+Koordination mit dem Bundesbeschluss vom 17. Dezember 200425
 über die Genehmigung und die Umsetzung der bilateralen
 Abkommen zwischen der Schweiz und der EU über die
 Assoziierung an Schengen und Dublin, Artikel 3 Ziffer 7
-(Art. 182 Abs. 2 des BG vom 14. Dez. 199023 über die direkte
+(Art. 182 Abs. 2 des BG vom 14. Dez. 199026 über die direkte
 Bundessteuer, DBG)
 
 Unabhängig davon, ob der Bundesbeschluss vom 17. Dezember 2004 über die
@@ -1006,11 +999,11 @@ Art. 182 Abs. 2
 2 Gegen
 
 letztinstanzliche kantonale Entscheide kann beim Bundesgericht nach
-Massgabe des Bundesgerichtsgesetzes vom 17. Juni 200524 Beschwerde in öffentlich-rechtlichen Angelegenheiten geführt werden. Die Strafgerichtsbarkeit ist ausgeschlossen.
+Massgabe des Bundesgerichtsgesetzes vom 17. Juni 200527 Beschwerde in öffentlich-rechtlichen Angelegenheiten geführt werden. Die Strafgerichtsbarkeit ist ausgeschlossen.
 Art. 52
 
 Koordination mit dem Versicherungsaufsichtsgesetz vom
-17. Dezember 200425 (neues VAG)
+17. Dezember 200428 (neues VAG)
 
 Unabhängig davon, ob das neue VAG vom 17. Dezember 2004 oder das vorliegende
 Gesetz (VGG) zuerst in Kraft tritt, wird mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten Ziffer 147 des Anhangs des
@@ -1018,12 +1011,13 @@ vorliegenden Gesetzes gegenstandslos und Artikel 83 des neuen VAG lautet wie
 folgt:
 Art. 83
 ...
-
-22
-23
 24
 25
+26
+27
+28
 
+SR 631.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
 BBl 2004 7149
 SR 642.11
 SR 173.110
@@ -1053,9 +1047,9 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 200726
+Datum des Inkrafttretens: 1. Januar 200729
 
-26
+29
 
 16
 
@@ -1071,19 +1065,19 @@ Anhang
 Änderung bisherigen Rechts
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-1. Bundesgesetz vom 21. März 199727 über Massnahmen zur
+1. Bundesgesetz vom 21. März 199730 über Massnahmen zur
 Wahrung der inneren Sicherheit
 Art. 18 Abs. 2 zweiter und dritter Satz
 ...
 
-2. Bürgerrechtsgesetz vom 29. September 195228
+2. Bürgerrechtsgesetz vom 29. September 195231
 Art. 50
 Aufgehoben
 Art. 51 Abs. 2 und 3
 ...
 3 Aufgehoben
 
-3. Bundesgesetz vom 26. März 193129 über Aufenthalt und
+3. Bundesgesetz vom 26. März 193132 über Aufenthalt und
 Niederlassung der Ausländer
 Art. 20
 ...
@@ -1092,9 +1086,9 @@ Aufgehoben
 Art. 22b erster Satz
 ...
 
-27
-28
-29
+30
+31
+32
 
 SR 120. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 141.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
@@ -1106,12 +1100,12 @@ SR 142.20. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 Eidgenössische richterliche Behörden
 
-Art. 22e Abs. 1 Bst. e30
+Art. 22e Abs. 1 Bst. e33
 ...
 Art. 22f erster Satz
 ...
 
-4. Asylgesetz vom 26. Juni 199831
+4. Asylgesetz vom 26. Juni 199834
 Art. 6
 ...
 Art. 12 Abs. 3
@@ -1122,7 +1116,7 @@ Art. 42 Abs. 1
 ...
 Art. 44 Abs. 5
 ...
-Art. 101 Abs. 1 Bst. d und e32
+Art. 101 Abs. 1 Bst. d und e35
 d.
 
 ...
@@ -1136,9 +1130,9 @@ Art. 102 Abs. 1 und 2
 Art. 104
 Aufgehoben
 
-30
-31
-32
+33
+34
+35
 
 18
 
@@ -1163,18 +1157,18 @@ Art. 111 Abs. 1
 Art. 112 Abs. 1 und 2
 ...
 
-5. Behindertengleichstellungsgesetz vom 13. Dezember 200233
+5. Behindertengleichstellungsgesetz vom 13. Dezember 200236
 Art. 10 Abs. 3
 ...
 
-6. Archivierungsgesetz vom 26. Juni 199834
+6. Archivierungsgesetz vom 26. Juni 199837
 Art. 1 Abs. 1 Bst. d
 ...
 Art. 4 Abs. 4
 ...
 
-33
-34
+36
+37
 
 SR 151.3. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 152.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
@@ -1185,11 +1179,11 @@ SR 152.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 Eidgenössische richterliche Behörden
 
-7. Öffentlichkeitsgesetz vom 17. Dezember 200435
+7. Öffentlichkeitsgesetz vom 17. Dezember 200438
 Art. 16
 ...
 
-8. Verantwortlichkeitsgesetz vom 14. März 195836
+8. Verantwortlichkeitsgesetz vom 14. März 195839
 Art. 1 Abs. 1 Bst. c
 ...
 Art. 10 Abs. 1 zweiter Satz und Abs. 2 erster Satz
@@ -1200,20 +1194,20 @@ Art. 19 Abs. 3
 ...
 
 9. Regierungs- und Verwaltungsorganisationsgesetz
-vom 21. März 199737
+vom 21. März 199740
 Art. 47 Abs. 6
 ...
 
-10. Bundesgesetz vom 20. Dezember 196838 über das
+10. Bundesgesetz vom 20. Dezember 196841 über das
 Verwaltungsverfahren
 Art. 1 Abs. 2 Bst. cbis
 ...
 Art. 2 Abs. 4
 ...
-35
-36
-37
 38
+39
+40
+41
 
 20
 
@@ -1338,14 +1332,14 @@ Art. 77 Randtitel
 Schlussbestimmung zur Änderung vom 17. Juni 2005
 ...
 
-11. Bundesgesetz vom 16. Dezember 199439 über das öffentliche
+11. Bundesgesetz vom 16. Dezember 199442 über das öffentliche
 Beschaffungswesen
 Art. 22
 ...
 Art. 27
 ...
 
-39
+42
 
 24
 
@@ -1364,7 +1358,7 @@ Art. 33
 Art. 35 Abs. 2
 ...
 
-12. Bundespersonalgesetz vom 24. März 200040
+12. Bundespersonalgesetz vom 24. März 200043
 Art. 2 Abs. 1 Bst. f
 ...
 Art. 3 Abs. 2 und 3
@@ -1378,7 +1372,7 @@ Art. 36a
 Art. 38 Abs. 4 Bst. a zweiter Teilsatz
 ...
 
-40
+43
 
 SR 172.220.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
@@ -1388,11 +1382,11 @@ SR 172.220.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erla
 
 Eidgenössische richterliche Behörden
 
-13. PKB-Gesetz vom 23. Juni 200041
+13. PKB-Gesetz vom 23. Juni 200044
 Art. 1 Abs. 1 Bst. e und f
 ...
 
-14. Strafgerichtsgesetz vom 4. Oktober 200242
+14. Strafgerichtsgesetz vom 4. Oktober 200245
 Art. 3
 ...
 Art. 8
@@ -1412,8 +1406,8 @@ Art. 19
 Art. 22 Abs. 1
 Aufgehoben
 
-41
-42
+44
+45
 
 26
 
@@ -1437,22 +1431,22 @@ f. Aufgehoben
 Art. 30
 ...
 
-15. Zivilgesetzbuch43
+15. Zivilgesetzbuch46
 Art. 269c Abs. 4
 Aufgehoben
 
-16. Sterilisationsgesetz vom 17. Dezember 200444
+16. Sterilisationsgesetz vom 17. Dezember 200447
 Art. 9 zweiter Satz
 Aufgehoben
 
-17. Bundesgesetz vom 16. Dezember 198345 über den Erwerb
+17. Bundesgesetz vom 16. Dezember 198348 über den Erwerb
 von Grundstücken durch Personen im Ausland
 Art. 21
 ...
 
-43
-44
-45
+46
+47
+48
 
 SR 210
 SR 211.111.1
@@ -1467,31 +1461,31 @@ Eidgenössische richterliche Behörden
 Art. 22 Abs. 2
 ...
 
-18. Bundesgesetz vom 4. Oktober 198546 über die landwirtschaftliche
+18. Bundesgesetz vom 4. Oktober 198549 über die landwirtschaftliche
 Pacht
 Art. 51
 Aufgehoben
 
-19. Urheberrechtsgesetz vom 9. Oktober 199247
+19. Urheberrechtsgesetz vom 9. Oktober 199250
 Gliederungstitel vor Art. 74
 ...
 Art. 74
 ...
 
-20. Topographiengesetz vom 9. Oktober 199248
+20. Topographiengesetz vom 9. Oktober 199251
 Art. 17
 Aufgehoben
 
-21. Markenschutzgesetz vom 28. August 199249
+21. Markenschutzgesetz vom 28. August 199252
 Gliederungstitel vor Art. 36 sowie Art. 36
 Aufgehoben
 Art. 41 Abs. 1 erster Satz
 ...
 
-46
-47
-48
 49
+50
+51
+52
 
 28
 
@@ -1504,11 +1498,11 @@ Verwaltungsgerichtsgesetz
 
 173.32
 
-22. Designgesetz vom 5. Oktober 200150
+22. Designgesetz vom 5. Oktober 200153
 Gliederungstitel vor Art. 32 sowie Art. 32
 Aufgehoben
 
-23. Patentgesetz vom 25. Juni 195451
+23. Patentgesetz vom 25. Juni 195454
 Art. 46a Abs. 1
 ...
 Art. 59c und 76 Abs. 2
@@ -1522,13 +1516,13 @@ Art. 106a Abs. 1 Einleitungssatz
 Art. 141 Abs. 2
 ...
 
-24. Sortenschutzgesetz vom 20. März 197552
+24. Sortenschutzgesetz vom 20. März 197555
 Art. 25
 Aufgehoben
 
-50
-51
-52
+53
+54
+55
 
 SR 232.12
 SR 232.14. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
@@ -1540,12 +1534,12 @@ SR 232.16
 
 Eidgenössische richterliche Behörden
 
-25. Bundesgesetz vom 5. Juni 193153 zum Schutz öffentlicher Wappen
+25. Bundesgesetz vom 5. Juni 193156 zum Schutz öffentlicher Wappen
 und anderer öffentlicher Zeichen
 Art. 20 Abs. 3
 Aufgehoben
 
-26. Bundesgesetz vom 19. Juni 199254 über den Datenschutz
+26. Bundesgesetz vom 19. Juni 199257 über den Datenschutz
 Art. 25 Abs. 5
 Aufgehoben
 Art. 29 Abs. 4
@@ -1559,15 +1553,15 @@ Gliederungstitel vor Art. 33
 Art. 33
 ...
 
-27. Kartellgesetz vom 6. Oktober 199555
+27. Kartellgesetz vom 6. Oktober 199558
 Art. 31 Abs. 1 zweiter Satz und 2
 ...
 Art. 36 Abs. 1 zweiter Satz und 2
 ...
 
-53
-54
-55
+56
+57
+58
 
 30
 
@@ -1585,28 +1579,28 @@ Art. 53 Sachüberschrift und Abs. 2
 ...
 2 Aufgehoben
 
-28. Bundesgesetz vom 19. März 200456 über die Teilung
+28. Bundesgesetz vom 19. März 200459 über die Teilung
 eingezogener Vermögenswerte
 Gliederungstitel vor Art. 6
 ...
 Art. 7 Sachüberschrift und Abs. 1
 ...
 
-29. Bundesgesetz vom 20. Juni 200357 über die verdeckte Ermittlung
+29. Bundesgesetz vom 20. Juni 200360 über die verdeckte Ermittlung
 Art. 8 Abs. 1 Bst. a und abis
 ...
 Art. 14 Bst. abis
 ...
 
-30. Rechtshilfegesetz vom 20. März 198158
+30. Rechtshilfegesetz vom 20. März 198161
 Art. 17 Abs. 1 zweiter Satz
 ...
 Art. 23
 Aufgehoben
 
-56
-57
-58
+59
+60
+61
 
 SR 312.4. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 SR 312.8. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
@@ -1637,14 +1631,14 @@ Art. 80p Abs. 4
 Art. 110b
 ...
 
-31. Bundesbeschluss vom 21. Dezember 199559 über die
+31. Bundesbeschluss vom 21. Dezember 199562 über die
 Zusammenarbeit mit den Internationalen Gerichten zur Verfolgung
 von schwerwiegenden Verletzungen des humanitären Völkerrechts
 Art. 6 Abs. 1–4
 ...
 Art. 12 Abs. 2 zweiter Satz
 ...
-59
+62
 
 32
 
@@ -1667,7 +1661,7 @@ Art. 24 Abs. 1 und 2
 Art. 28 Abs. 1 und 3
 ...
 
-32. Bundesgesetz vom 22. Juni 200160 über die Zusammenarbeit
+32. Bundesgesetz vom 22. Juni 200163 über die Zusammenarbeit
 mit dem Internationalen Strafgerichtshof
 Art. 19 Abs. 4 zweiter Satz
 ...
@@ -1678,13 +1672,13 @@ Art. 49
 Art. 52 Abs. 2 und 3
 ...
 
-33. Bundesgesetz vom 3. Oktober 197561 zum Staatsvertrag mit
+33. Bundesgesetz vom 3. Oktober 197564 zum Staatsvertrag mit
 den Vereinigten Staaten von Amerika über gegenseitige Rechtshilfe
 in Strafsachen
 Art. 4 dritter Satz
 ...
-60
-61
+63
+64
 
 SR 351.6. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 SR 351.93. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
@@ -1738,24 +1732,24 @@ Art. 26 Abs. 1 erster Satz, Abs. 2 und 3
 Art. 37b
 ...
 
-34. Bundesgesetz vom 14. Dezember 200162 über die Förderung
+34. Bundesgesetz vom 14. Dezember 200165 über die Förderung
 der Nutzung von Informations- und Kommunikationstechnologien
 in den Schulen
 Art. 10
 Aufgehoben
 
-35. Berufsbildungsgesetz vom 13. Dezember 200263
+35. Berufsbildungsgesetz vom 13. Dezember 200266
 Art. 61 Abs. 1 Bst. b–d
 ...
 c. und d. Aufgehoben
 
-36. ETH-Gesetz vom 4. Oktober 199164
+36. ETH-Gesetz vom 4. Oktober 199167
 Art. 37
 ...
 
-62
-63
-64
+65
+66
+67
 
 SR 411.4
 SR 412.10. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
@@ -1767,15 +1761,15 @@ SR 414.110. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
 Eidgenössische richterliche Behörden
 
-37. Fachhochschulgesetz vom 6. Oktober 199565
+37. Fachhochschulgesetz vom 6. Oktober 199568
 Gliederungstitel vor Art. 22a sowie Art. 22a
 Aufgehoben
 
-38. Auslandschweizer-Ausbildungsgesetz vom 9. Oktober 198766
+38. Auslandschweizer-Ausbildungsgesetz vom 9. Oktober 198769
 Art. 13
 Aufgehoben
 
-39. Forschungsgesetz vom 7. Oktober 198367
+39. Forschungsgesetz vom 7. Oktober 198370
 Art. 13 Abs. 2, 3 und 5
 ...
 3 und 5 Aufgehoben
@@ -1783,21 +1777,21 @@ Art. 13 Abs. 2, 3 und 5
 Art. 14
 Aufgehoben
 
-40. Bundesgesetz vom 6. Oktober 197868 über das Schweizerische
+40. Bundesgesetz vom 6. Oktober 197871 über das Schweizerische
 Institut für Rechtsvergleichung
 Art. 13
 ...
 
-41. Filmgesetz vom 14. Dezember 200169
+41. Filmgesetz vom 14. Dezember 200172
 Art. 14 Abs. 3
 Aufgehoben
 Art. 32
 ...
-65
-66
-67
 68
 69
+70
+71
+72
 
 36
 
@@ -1811,35 +1805,35 @@ Verwaltungsgerichtsgesetz
 
 173.32
 
-42. Bundesgesetz vom 17. Dezember 196570 betreffend die Stiftung
+42. Bundesgesetz vom 17. Dezember 196573 betreffend die Stiftung
 «Pro Helvetia»
 Art. 11a Abs. 2 und 3
 ...
 3 Aufgehoben
 
-43. Bundesgesetz vom 1. Juli 196671 über den Natur- und Heimatschutz
+43. Bundesgesetz vom 1. Juli 196674 über den Natur- und Heimatschutz
 Art. 12 Abs. 1
 ...
 Art. 25c
 Aufgehoben
 
-44. Nationalparkgesetz vom 19. Dezember 198072
+44. Nationalparkgesetz vom 19. Dezember 198075
 Art. 9 Abs. 3
 ...
 
-45. Tierschutzgesetz vom 9. März 197873
+45. Tierschutzgesetz vom 9. März 197876
 Art. 26
 Aufgehoben
 
-46. Militärgesetz vom 3. Februar 199574
+46. Militärgesetz vom 3. Februar 199577
 Art. 40 Abs. 2
 ...
 
-70
-71
-72
 73
 74
+75
+76
+77
 
 SR 447.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 451. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
@@ -1857,13 +1851,13 @@ Art. 130 Sachüberschrift und Abs. 1
 Sachüberschrift: Aufgehoben
 ...
 
-47. Bevölkerungs- und Zivilschutzgesetz vom 4. Oktober 200275
+47. Bevölkerungs- und Zivilschutzgesetz vom 4. Oktober 200278
 Art. 66
 ...
 Art. 67 Abs. 4
 Aufgehoben
 
-48. Landesversorgungsgesetz vom 8. Oktober 198276
+48. Landesversorgungsgesetz vom 8. Oktober 198279
 Art. 34 Abs. 2 zweiter Satz
 ...
 Art. 37a
@@ -1875,12 +1869,12 @@ Art. 39 Einleitungssatz
 Art. 40
 Aufgehoben
 
-49. Subventionsgesetz vom 5. Oktober 199077
+49. Subventionsgesetz vom 5. Oktober 199080
 Art. 34
 Aufgehoben
-75
-76
-77
+78
+79
+80
 
 38
 
@@ -1895,7 +1889,7 @@ Verwaltungsgerichtsgesetz
 Art. 35
 ...
 
-50. Zollgesetz vom 1. Oktober 192578
+50. Zollgesetz vom 1. Oktober 192581
 Art. 22 Abs. 1 dritter Satz
 ...
 Art. 109 Abs. 1 Bst. b–e, 2 und 3
@@ -1905,7 +1899,7 @@ d. und e. Aufgehoben
 Gliederungstitel vor Art. 141 sowie Art. 141
 Aufgehoben
 
-51. Bundesgesetz vom 27. Juni 197379 über die Stempelabgaben
+51. Bundesgesetz vom 27. Juni 197382 über die Stempelabgaben
 Art. 32 Abs. 3
 ...
 Gliederungstitel vor Art. 39
@@ -1916,13 +1910,14 @@ Art. 43 Abs. 3–5
 ...
 5 Aufgehoben
 
-Art. 44 Abs. 2
-Aufgehoben
-78
-79
+81
 
-SR 631.0; siehe auch Art. 50 VGG (Koordination mit dem Zollgesetz vom
-18. März 2005). Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+82
+
+[BS 6 465; AS 1956 587, 1959 1343 Art. 11 Ziff. III, 1973 644, 1974 1857 Anhang Ziff.
+7, 1980 1793 Ziff. I 1, 1992 1670 Ziff. III, 1994 1634 Ziff. I 3, 1995 1816, 1996 3371
+Anhang 2 Ziff. 3, 1997 2465 Anhang Ziff. 13, 2000 1300 Art. 92 1891 Ziff. VI 6, 2002
+248 Ziff. I 1 Art. 41, 2004 4763 Anhang Ziff. II 1]
 SR 641.10. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 39
@@ -1931,7 +1926,10 @@ SR 641.10. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 Eidgenössische richterliche Behörden
 
-52. Mehrwertsteuergesetz vom 2. September 199980
+Art. 44 Abs. 2
+Aufgehoben
+
+52. Mehrwertsteuergesetz vom 2. September 199983
 Art. 54 Abs. 3
 ...
 Art. 57 Abs. 2 dritter Satz
@@ -1948,42 +1946,39 @@ Art. 70 Abs. 3–5
 ...
 5 Aufgehoben
 
-53. Bundesgesetz vom 21. März 196981 über die Tabakbesteuerung
+53. Bundesgesetz vom 21. März 196984 über die Tabakbesteuerung
 Art. 33
 Aufgehoben
 
-54. Automobilsteuergesetz vom 21. Juni 199682
-Art. 33 Abs. 2
-...
-
-80
-81
-82
+83
+84
 
 40
 
 SR 641.20. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 SR 641.31
-SR 641.51. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
 Verwaltungsgerichtsgesetz
 
 173.32
 
+54. Automobilsteuergesetz vom 21. Juni 199685
+Art. 33 Abs. 2
+...
 Art. 34 und 35 Abs. 1
 Aufgehoben
 
-55. Mineralölsteuergesetz vom 21. Juni 199683
+55. Mineralölsteuergesetz vom 21. Juni 199686
 Art. 35 Abs. 2
 ...
 Art. 36 und 37 Abs. 1
 Aufgehoben
 
-56. Schwerverkehrsabgabegesetz vom 19. Dezember 199784
+56. Schwerverkehrsabgabegesetz vom 19. Dezember 199787
 Art. 23 Abs. 3 und 4
 ...
 
-57. Bundesgesetz vom 14. Dezember 199085 über die direkte
+57. Bundesgesetz vom 14. Dezember 199088 über die direkte
 Bundessteuer
 Art. 108 Abs. 1 zweiter Satz
 ...
@@ -1991,14 +1986,13 @@ Art. 112a Abs. 7 zweiter Satz
 ...
 Art. 146
 ...
-Art. 147 Abs. 3
-...
-Art. 167 Abs. 3
-Aufgehoben
-83
-84
-85
 
+85
+86
+87
+88
+
+SR 641.51. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 641.61. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 641.81. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 642.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
@@ -2009,36 +2003,35 @@ SR 642.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 Eidgenössische richterliche Behörden
 
+Art. 147 Abs. 3
+...
+Art. 167 Abs. 3
+Aufgehoben
 Art. 169 Abs. 3 und 4
 ...
-Art. 182 Abs. 286
+Art. 182 Abs. 289
 ...
 Art. 197 Abs. 2
 ...
 
-58. Bundesgesetz vom 14. Dezember 199087 über die Harmonisierung
+58. Bundesgesetz vom 14. Dezember 199090 über die Harmonisierung
 der direkten Steuern der Kantone und Gemeinden
-Art. 57bis Abs. 288
+Art. 57bis Abs. 291
 ...
 Art. 73 Abs. 1
 ...
 
-59. Bundesgesetz vom 8. Oktober 199989 über die
+59. Bundesgesetz vom 8. Oktober 199992 über die
 Risikokapitalgesellschaften
 Art. 6 Abs. 5
 Aufgehoben
 
-60. Bundesgesetz vom 13. Oktober 196590 über die Verrechnungssteuer
-Art. 3 Abs. 1
-...
-
-86
-
-87
-88
-
 89
+
 90
+91
+
+92
 
 42
 
@@ -2051,12 +2044,14 @@ des BB vom 17. Dez. 2004 über die Genehmigung und die Umsetzung der bilateralen
 Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und
 Dublin; BBl 2004 7149).
 SR 642.15
-SR 642.21. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 Verwaltungsgerichtsgesetz
 
 173.32
 
+60. Bundesgesetz vom 13. Oktober 196593 über die Verrechnungssteuer
+Art. 3 Abs. 1
+...
 Art. 39 Abs. 3
 ...
 Art. 42 Randtitel
@@ -2074,18 +2069,17 @@ Art. 58 Abs. 4
 Art. 59 Abs. 3
 Aufgehoben
 
-61. Zinsbesteuerungsgesetz vom 17. Dezember 200491
+61. Zinsbesteuerungsgesetz vom 17. Dezember 200494
 Art. 9 Abs. 5–7
 ...
 6 und 7 Aufgehoben
 
 Art. 15 Abs. 3
 ...
-Art. 24 Abs. 1, 3 und 4
-...
-4 Aufgehoben
-91
+93
+94
 
+SR 642.21. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 SR 641.91. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 43
@@ -2094,46 +2088,48 @@ SR 641.91. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 Eidgenössische richterliche Behörden
 
-62. Bundesgesetz vom 12. Juni 195992 über die
+Art. 24 Abs. 1, 3 und 4
+...
+4 Aufgehoben
+
+62. Bundesgesetz vom 12. Juni 195995 über die
 Wehrpflichtersatzabgabe
 Art. 31 Abs. 3
 ...
 Art. 36 Abs. 3 und 4
 ...
 
-63. Alkoholgesetz vom 21. Juni 193293
+63. Alkoholgesetz vom 21. Juni 193296
 Art. 47
 Aufgehoben
 Art. 49
 ...
 
-64. Raumplanungsgesetz vom 22. Juni 197994
+64. Raumplanungsgesetz vom 22. Juni 197997
 Art. 33 Abs. 3 Bst. a
 ...
 Art. 34
 ...
 
-65. Bundesgesetz vom 20. Juni 193095 über die Enteignung
-Art. 13 Abs. 2
-...
-Art. 15 Abs. 2 zweiter Satz
-...
-92
-93
-94
 95
+96
+97
 
 44
 
 SR 661. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 SR 680. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 700. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 711. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 Verwaltungsgerichtsgesetz
 
 173.32
 
+65. Bundesgesetz vom 20. Juni 193098 über die Enteignung
+Art. 13 Abs. 2
+...
+Art. 15 Abs. 2 zweiter Satz
+...
 Art. 19bis Abs. 2 zweiter Satz
 ...
 Art. 59 Abs. 1 Bst. a und c
@@ -2152,17 +2148,22 @@ Art. 65 Abs. 2
 ...
 Art. 69 Abs. 2
 ...
-Art. 75
-...
-Art. 76 Abs. 3 und 6
-...
-6 Aufgehoben
+
+98
+
+SR 711. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 45
 
 173.32
 
 Eidgenössische richterliche Behörden
+
+Art. 75
+...
+Art. 76 Abs. 3 und 6
+...
+6 Aufgehoben
 
 Gliederungstitel vor Art. 77
 ...
@@ -2184,53 +2185,46 @@ Art. 113 Randtitel und Abs. 2
 ...
 2 Aufgehoben
 
-Art. 116 Randtitel, Abs. 1 erster Satz und 3
-...
-
-Schlussbestimmungen zur Änderung vom 17. Juni 2005
-...
-
 46
 
 Verwaltungsgerichtsgesetz
 
 173.32
 
-66. Bundesgesetz vom 21. Juni 199196 über den Wasserbau
+Art. 116 Randtitel, Abs. 1 erster Satz und 3
+...
+
+Schlussbestimmungen zur Änderung vom 17. Juni 2005
+...
+
+66. Bundesgesetz vom 21. Juni 199199 über den Wasserbau
 Art. 16
 ...
 
-67. Wasserrechtsgesetz vom 22. Dezember 191697
+67. Wasserrechtsgesetz vom 22. Dezember 1916100
 Art. 71 Abs. 2
 ...
 Art. 72 Abs. 3
 Aufgehoben
 
-68. Bundesgesetz vom 8. März 196098 über die Nationalstrassen
+68. Bundesgesetz vom 8. März 1960101 über die Nationalstrassen
 Art. 14 Abs. 3 zweiter Satz
 ...
 Art. 28 Abs. 5
 Aufgehoben
 
-69. Energiegesetz vom 26. Juni 199899
+69. Energiegesetz vom 26. Juni 1998102
 Art. 25 Abs. 1
 ...
-
-70. Kernenergiegesetz vom 21. März 2003100
-Gliederungstitel vor Art. 76 sowie Art. 76
-Aufgehoben
-
-96
-97
-98
 99
 100
+101
+102
 
 SR 721.100. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 721.80. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 725.11. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 730.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 732.1
 
 47
 
@@ -2238,15 +2232,19 @@ SR 732.1
 
 Eidgenössische richterliche Behörden
 
-71. Kernenergiehaftpflichtgesetz vom 18. März 1983101
+70. Kernenergiegesetz vom 21. März 2003103
+Gliederungstitel vor Art. 76 sowie Art. 76
+Aufgehoben
+
+71. Kernenergiehaftpflichtgesetz vom 18. März 1983104
 Art. 14 Abs. 3 zweiter Satz
 Aufgehoben
 
-72. Elektrizitätsgesetz vom 24. Juni 1902102
+72. Elektrizitätsgesetz vom 24. Juni 1902105
 Art. 23
 ...
 
-73. Strassenverkehrsgesetz vom 19. Dezember 1958103
+73. Strassenverkehrsgesetz vom 19. Dezember 1958106
 Art. 2 Abs. 3bis
 ...
 Art. 3 Abs. 3 zweiter Satz und Abs. 4 dritter und vierter Satz
@@ -2258,27 +2256,27 @@ Art. 24
 Art. 89 Abs. 3
 ...
 
-74. Unfallverhütungsbeitragsgesetz vom 25. Juni 1976104
-Art. 9 Abs. 1
-...
-
-101
-102
 103
 104
+105
+106
 
 48
 
+SR 732.1
 SR 732.44
 SR 734.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 741.01. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 741.81. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
 Verwaltungsgerichtsgesetz
 
 173.32
 
-75. Eisenbahngesetz vom 20. Dezember 1957105
+74. Unfallverhütungsbeitragsgesetz vom 25. Juni 1976107
+Art. 9 Abs. 1
+...
+
+75. Eisenbahngesetz vom 20. Dezember 1957108
 Art. 11, 18h Abs. 5, 18s Abs. 3 vierter Satz und 40 Abs. 2 zweiter Satz
 Aufgehoben
 Art. 40a
@@ -2288,29 +2286,25 @@ Art. 48
 Art. 51 Abs. 4 zweiter Satz
 Aufgehoben
 
-76. Bundesgesetz vom 5. Oktober 1990106 über die Anschlussgleise
+76. Bundesgesetz vom 5. Oktober 1990109 über die Anschlussgleise
 Art. 21 Abs. 2 und 3 zweiter Satz
 ...
 3 ... Aufgehoben
 
-77. Bundesgesetz vom 29. März 1950107 über die
+77. Bundesgesetz vom 29. März 1950110 über die
 Trolleybusunternehmungen
 Art. 8
 ...
 
-78. Rohrleitungsgesetz vom 4. Oktober 1963108
-Art. 1 Abs. 5 und 23 Abs. 3
-Aufgehoben
-
-105
-106
 107
 108
+109
+110
 
+SR 741.81. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 742.101. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 SR 742.141.5. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 744.21. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 746.1
 
 49
 
@@ -2318,11 +2312,15 @@ SR 746.1
 
 Eidgenössische richterliche Behörden
 
-79. Bundesgesetz vom 28. September 1923109 über das Schiffsregister
+78. Rohrleitungsgesetz vom 4. Oktober 1963111
+Art. 1 Abs. 5 und 23 Abs. 3
+Aufgehoben
+
+79. Bundesgesetz vom 28. September 1923112 über das Schiffsregister
 Art. 3 Abs. 3
 Aufgehoben
 
-80. Bundesgesetz vom 3. Oktober 1975110 über die Binnenschifffahrt
+80. Bundesgesetz vom 3. Oktober 1975113 über die Binnenschifffahrt
 Art. 8 Abs. 3
 Aufgehoben
 Gliederungstitel vor Art. 38
@@ -2330,23 +2328,23 @@ Gliederungstitel vor Art. 38
 Art. 38 und 39 Sachüberschrift
 Aufgehoben
 
-81. Seeschifffahrtsgesetz vom 23. September 1953111
+81. Seeschifffahrtsgesetz vom 23. September 1953114
 Art. 13 Abs. 2 und 161 Abs. 4
 Aufgehoben
 
-82 . Luftfahrtgesetz vom 21. Dezember 1948112
+82 . Luftfahrtgesetz vom 21. Dezember 1948115
 Art. 6 Abs. 1
 ...
-Art. 37s Abs. 3 vierter Satz
-Aufgehoben
 
-109
-110
 111
 112
+113
+114
+115
 
 50
 
+SR 746.1
 SR 747.11
 SR 747.201. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 747.30
@@ -2356,42 +2354,39 @@ Verwaltungsgerichtsgesetz
 
 173.32
 
-83. Bundesgesetz vom 7. Oktober 1959113 über das Luftfahrzeugbuch
+Art. 37s Abs. 3 vierter Satz
+Aufgehoben
+
+83. Bundesgesetz vom 7. Oktober 1959116 über das Luftfahrzeugbuch
 Art. 17
 Aufgehoben
 
-84. Bundesgesetz vom 6. Oktober 2000114 betreffend die Überwachung
+84. Bundesgesetz vom 6. Oktober 2000117 betreffend die Überwachung
 des Post- und Fernmeldeverkehrs
 Art. 10 Abs. 5 Bst. a
 ...
 
-85. Postgesetz vom 30. April 1997115
+85. Postgesetz vom 30. April 1997118
 Art. 8 Abs. 2
 Aufgehoben
 Art. 18
 ...
 
-86. Fernmeldegesetz vom 30. April 1997116
+86. Fernmeldegesetz vom 30. April 1997119
 Art. 11 Abs. 4 erster Satz
 ...
 Art. 61 und 63
 Aufgehoben
 
-87. Fortpflanzungsmedizingesetz vom 18. Dezember 1998117
-Art. 13 und 27 Abs. 5
-Aufgehoben
-
-113
-114
-115
 116
 117
+118
+119
 
 SR 748.217.1
 SR 780.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 783.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 784.10. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 810.11
 
 51
 
@@ -2399,38 +2394,40 @@ SR 810.11
 
 Eidgenössische richterliche Behörden
 
-88. Bundesgesetz vom 19. Dezember 1877118 betreffend die
+87. Fortpflanzungsmedizingesetz vom 18. Dezember 1998120
+Art. 13 und 27 Abs. 5
+Aufgehoben
+
+88. Bundesgesetz vom 19. Dezember 1877121 betreffend die
 Freizügigkeit des Medizinalpersonals in der Schweizerischen
 Eidgenossenschaft
 Art. 20
 Aufgehoben
 
-89. Heilmittelgesetz vom 15. Dezember 2000119
+89. Heilmittelgesetz vom 15. Dezember 2000122
 Art. 84 Sachüberschrift und Abs. 1
 Sachüberschrift: Aufgehoben
 ...
 Art. 85
 Aufgehoben
 
-90. Chemikaliengesetz vom 15. Dezember 2000120
+90. Chemikaliengesetz vom 15. Dezember 2000123
 Gliederungstitel vor Art. 48 sowie Art. 48
 Aufgehoben
 
-91. Umweltschutzgesetz vom 7. Oktober 1983121
+91. Umweltschutzgesetz vom 7. Oktober 1983124
 Art. 54
 ...
-Art. 55 Abs. 1 Einleitungssatz
-...
-Art. 56 Abs. 3
-Aufgehoben
 
-118
-119
 120
 121
+122
+123
+124
 
 52
 
+SR 810.11
 SR 811.11
 SR 812.21. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 813.1
@@ -2440,40 +2437,38 @@ Verwaltungsgerichtsgesetz
 
 173.32
 
-92. Gewässerschutzgesetz vom 24. Januar 1991122
+Art. 55 Abs. 1 Einleitungssatz
+...
+Art. 56 Abs. 3
+Aufgehoben
+
+92. Gewässerschutzgesetz vom 24. Januar 1991125
 Art. 67
 ...
 Art. 67a Abs. 2
 Aufgehoben
 
-93. Gentechnikgesetz vom 21. März 2003123
+93. Gentechnikgesetz vom 21. März 2003126
 Art. 27
 ...
 
-94. Lebensmittelgesetz vom 9. Oktober 1992124
+94. Lebensmittelgesetz vom 9. Oktober 1992127
 Art. 54
 ...
 
-95. Epidemiengesetz vom 18. Dezember 1970125
+95. Epidemiengesetz vom 18. Dezember 1970128
 Art. 34
 Aufgehoben
 
-96. Bundesgesetz vom 13. Juni 1928126 betreffend Massnahmen gegen
-die Tuberkulose
-Art. 16
-Aufgehoben
-
-122
-123
-124
 125
 126
+127
+128
 
 SR 814.20. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 814.91. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 817.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 818.101
-SR 818.102
 
 53
 
@@ -2481,79 +2476,82 @@ SR 818.102
 
 Eidgenössische richterliche Behörden
 
-97. Bundesgesetz vom 19. März 1976127 über die Sicherheit von
+96. Bundesgesetz vom 13. Juni 1928129 betreffend Massnahmen gegen
+die Tuberkulose
+Art. 16
+Aufgehoben
+
+97. Bundesgesetz vom 19. März 1976130 über die Sicherheit von
 technischen Einrichtungen und Geräten
 Art. 12
 ...
 
-98. Arbeitsgesetz vom 13. März 1964128
+98. Arbeitsgesetz vom 13. März 1964131
 Art. 55 und 57
 Aufgehoben
 Art. 58
 ...
 
-99. Arbeitszeitgesetz vom 8. Oktober 1971129
+99. Arbeitszeitgesetz vom 8. Oktober 1971132
 Art. 18 Sachüberschrift und Abs. 3
 ...
 3 Aufgehoben
 
-100. Heimarbeitsgesetz vom 20. März 1981130
+100. Heimarbeitsgesetz vom 20. März 1981133
 Art. 16
 Aufgehoben
 
-101. Arbeitsvermittlungsgesetz vom 6. Oktober 1989131
-Art. 38 Abs. 2 Bst. b–d und 3 zweiter Satz
-…
-d. Aufgehoben
-…
-127
-128
 129
 130
 131
+132
+133
 
 54
 
+SR 818.102
 SR 819.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 822.11. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 822.21. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 822.31
-SR 823.11. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
 Verwaltungsgerichtsgesetz
 
 173.32
 
-102. Bundesgesetz vom 8. Oktober 1999132 über die in die Schweiz
+101. Arbeitsvermittlungsgesetz vom 6. Oktober 1989134
+Art. 38 Abs. 2 Bst. b–d und 3 zweiter Satz
+…
+d. Aufgehoben
+…
+
+102. Bundesgesetz vom 8. Oktober 1999135 über die in die Schweiz
 entsandten Arbeitnehmerinnen und Arbeitnehmer
 Art. 10
 Aufgehoben
 
-103. Bundesgesetz vom 3. Oktober 1951133 über die Bildung von
+103. Bundesgesetz vom 3. Oktober 1951136 über die Bildung von
 Arbeitsbeschaffungsreserven der privaten Wirtschaft
 Art. 12
 Aufgehoben
 
-104. Bundesgesetz vom 20. Dezember 1985134 über die Bildung
+104. Bundesgesetz vom 20. Dezember 1985137 über die Bildung
 steuerbegünstigter Arbeitsbeschaffungsreserven
 Art. 20 Abs. 1
 ...
 
-105. Zivildienstgesetz vom 6. Oktober 1995135
+105. Zivildienstgesetz vom 6. Oktober 1995138
 Art. 58 Abs. 3
 Aufgehoben
 Art. 63
 ...
-Art. 65
-...
-Art. 66 Einleitungssatz
-...
-
-132
-133
 134
 135
+136
+137
+138
 
+SR 823.11. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 823.20
 SR 823.32
 SR 823.33. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
@@ -2565,7 +2563,12 @@ SR 824.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 Eidgenössische richterliche Behörden
 
-106. Bundesgesetz vom 6. Oktober 2000136 über den Allgemeinen Teil
+Art. 65
+...
+Art. 66 Einleitungssatz
+...
+
+106. Bundesgesetz vom 6. Oktober 2000139 über den Allgemeinen Teil
 des Sozialversicherungsrechts
 Art. 38 Abs. 2bis, 3 und 4 Bst. c
 ...
@@ -2576,7 +2579,7 @@ Art. 55 Abs. 1bis
 Art. 62
 ...
 
-107. Bundesgesetz vom 20. Dezember 1946137 über die Alters- und
+107. Bundesgesetz vom 20. Dezember 1946140 über die Alters- und
 Hinterlassenenversicherung
 Art. 54 Abs. 3 dritter Satz
 ...
@@ -2585,33 +2588,32 @@ Art. 85bis Abs. 1–3
 Art. 86 und 101ter
 Aufgehoben
 
-108. Bundesgesetz vom 19. Juni 1959138 über die Invalidenversicherung
-Art. 69 Abs. 2
-...
-Art. 75bis
-Aufgehoben
-136
-137
-138
+139
+140
 
 56
 
 SR 830.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 SR 831.10. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 831.20. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
 Verwaltungsgerichtsgesetz
 
 173.32
 
-109. Bundesgesetz vom 25. Juni 1982139 über die berufliche
+108. Bundesgesetz vom 19. Juni 1959141 über die Invalidenversicherung
+Art. 69 Abs. 2
+...
+Art. 75bis
+Aufgehoben
+
+109. Bundesgesetz vom 25. Juni 1982142 über die berufliche
 Alters-, Hinterlassenen- und Invalidenvorsorge
 Art. 73 Abs. 4 und 74
 Aufgehoben
 Art. 79 Abs. 2
 ...
 
-110. Bundesgesetz vom 18. März 1994140 über die Krankenversicherung
+110. Bundesgesetz vom 18. März 1994143 über die Krankenversicherung
 Art. 18 Abs. 8
 ...
 Art. 53 und 90
@@ -2621,21 +2623,13 @@ Art. 90a
 Art. 91
 ...
 
-111. Bundesgesetz vom 20. März 1981141 über die Unfallversicherung
-Art. 57 Abs. 5
-...
-Art. 106
-Aufgehoben
-Art. 109
-...
-
-139
-140
 141
+142
+143
 
+SR 831.20. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 831.40. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 832.10. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 832.20. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 57
 
@@ -2643,82 +2637,78 @@ SR 832.20. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 Eidgenössische richterliche Behörden
 
+111. Bundesgesetz vom 20. März 1981144 über die Unfallversicherung
+Art. 57 Abs. 5
+...
+Art. 106
+Aufgehoben
+Art. 109
+...
 Art. 110
 Aufgehoben
 Art. 111
 ...
 
-112. Bundesgesetz vom 19. Juni 1992142 über die Militärversicherung
+112. Bundesgesetz vom 19. Juni 1992145 über die Militärversicherung
 Art. 27 Abs. 5
 ...
 Art. 104 und 107
 Aufgehoben
 
-113. Erwerbsersatzgesetz vom 25. September 1952143
+113. Erwerbsersatzgesetz vom 25. September 1952146
 Art. 24 Abs. 2
 ...
 
-114. Bundesgesetz vom 20. Juni 1952144 über die Familienzulagen
+144
+145
+146
+
+58
+
+SR 832.20. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+SR 833.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+SR 834.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+
+Verwaltungsgerichtsgesetz
+
+173.32
+
+114. Bundesgesetz vom 20. Juni 1952147 über die Familienzulagen
 in der Landwirtschaft
 Art. 6
 ...
 Art. 22 Abs. 2
 ...
 
-115. Arbeitslosenversicherungsgesetz vom 25. Juni 1982145
+115. Arbeitslosenversicherungsgesetz vom 25. Juni 1982148
 Art. 101
 ...
-142
-143
-144
-145
 
-58
-
-SR 833.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 834.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 836.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 837.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-
-Verwaltungsgerichtsgesetz
-
-173.32
-
-116. Wohnraumförderungsgesetz vom 21. März 2003146
+116. Wohnraumförderungsgesetz vom 21. März 2003149
 Art. 56 Abs. 2 und 57
 Aufgehoben
 
 117. Wohnbau- und Eigentumsförderungsgesetz
-vom 4. Oktober 1974147
+vom 4. Oktober 1974150
 Art. 59
 Aufgehoben
 
-118. Bundesgesetz vom 20. März 1970148 über die Verbesserung
+118. Bundesgesetz vom 20. März 1970151 über die Verbesserung
 der Wohnverhältnisse in Berggebieten
 Art. 18a
 Aufgehoben
 
-119. Zuständigkeitsgesetz vom 24. Juni 1977149
-Art. 34 Abs. 2 und 3
-...
-3 Aufgehoben
-
-120. Bundesgesetz vom 21. März 1973150 über Fürsorgeleistungen
-an Auslandschweizer
-Art. 22
-...
-
-146
 147
 148
 149
 150
+151
 
+SR 836.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+SR 837.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 842
 SR 843
 SR 844
-SR 851.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 852.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
 59
 
@@ -2726,79 +2716,82 @@ SR 852.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
 Eidgenössische richterliche Behörden
 
-121. Bundesgesetz vom 4. Oktober 2002151 über Finanzhilfen
+119. Zuständigkeitsgesetz vom 24. Juni 1977152
+Art. 34 Abs. 2 und 3
+...
+3 Aufgehoben
+
+120. Bundesgesetz vom 21. März 1973153 über Fürsorgeleistungen
+an Auslandschweizer
+Art. 22
+...
+
+121. Bundesgesetz vom 4. Oktober 2002154 über Finanzhilfen
 für familienergänzende Kinderbetreuung
 Gliederungstitel vor Art. 6
 ...
 Art. 7
 Aufgehoben
 
-122. Bundesgesetz vom 21. März 1997152 über Investitionshilfe
+122. Bundesgesetz vom 21. März 1997155 über Investitionshilfe
 für Berggebiete
 Art. 24
 ...
 
-123. Bundesgesetz vom 25. Juni 1976153 über die Gewährung von
+123. Bundesgesetz vom 25. Juni 1976156 über die Gewährung von
 Bürgschaften und Zinskostenbeiträgen in Berggebieten
 Gliederungstitel vor Art. 11 sowie Art. 11
 Aufgehoben
 
-124. Bundesbeschluss vom 21. März 1997154 über die Unterstützung
-des Strukturwandels im ländlichen Raum
-Art. 7
-Aufgehoben
-
-151
 152
 153
 154
+155
+156
 
 60
 
+SR 851.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+SR 852.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 861. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 901.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 901.2
-SR 901.3
 
 Verwaltungsgerichtsgesetz
 
 173.32
 
-125. Landwirtschaftsgesetz vom 29. April 1998155
+124. Bundesbeschluss vom 21. März 1997157 über die Unterstützung
+des Strukturwandels im ländlichen Raum
+Art. 7
+Aufgehoben
+
+125. Landwirtschaftsgesetz vom 29. April 1998158
 Art. 166 Abs. 2 und 2bis
 ...
 Art. 167 Abs. 1 zweiter Satz
 ...
 
-126. Tierseuchengesetz vom 1. Juli 1966156
+126. Tierseuchengesetz vom 1. Juli 1966159
 Gliederungstitel vor Art. 46
 ...
 Art. 46
 Aufgehoben
 
-127. Waldgesetz vom 4. Oktober 1991157
+127. Waldgesetz vom 4. Oktober 1991160
 Art. 46 Abs. 1, 1bis und 1ter
 ...
 1bis und 1ter Aufgehoben
 
-128. Jagdgesetz vom 20. Juni 1986158
-Art. 25a
-Aufgehoben
-
-129. Bundesgesetz vom 21. Juni 1991159 über die Fischerei
-Art. 26a und 26b
-Aufgehoben
-155
-156
 157
 158
 159
+160
 
+SR 901.3
 SR 910.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 SR 916.40. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 921.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 922.0
-SR 923.0
 
 61
 
@@ -2806,83 +2799,81 @@ SR 923.0
 
 Eidgenössische richterliche Behörden
 
-130. Bundesgesetz vom 20. Juni 2003160 über die Förderung
+128. Jagdgesetz vom 20. Juni 1986161
+Art. 25a
+Aufgehoben
+
+129. Bundesgesetz vom 21. Juni 1991162 über die Fischerei
+Art. 26a und 26b
+Aufgehoben
+
+130. Bundesgesetz vom 20. Juni 2003163 über die Förderung
 der Beherbergungswirtschaft
 Art. 13
 Aufgehoben
 
-131. Bundesgesetz vom 10. Oktober 1997161 über die Förderung
+131. Bundesgesetz vom 10. Oktober 1997164 über die Förderung
 von Innovation und Zusammenarbeit im Tourismus
 Art. 7
 Aufgehoben
 
-132. Bundesgesetz vom 8. Juni 1923162 betreffend die Lotterien
+132. Bundesgesetz vom 8. Juni 1923165 betreffend die Lotterien
 und die gewerbsmässigen Wetten
 Art. 27
 Aufgehoben
 
-133. Spielbankengesetz vom 18. Dezember 1998163
-Gliederungstitel vor Art. 54 sowie Art. 54
-Aufgehoben
-
-134. Bundesgesetz vom 9. Juni 1977164 über das Messwesen
-Art. 26
-Aufgehoben
-
-160
 161
 162
 163
 164
+165
 
 62
 
+SR 922.0
+SR 923.0
 SR 935.12
 SR 935.22
 SR 935.51
-SR 935.52
-SR 941.20
 
 Verwaltungsgerichtsgesetz
 
 173.32
 
-135. Edelmetallkontrollgesetz vom 20. Juni 1933165
+133. Spielbankengesetz vom 18. Dezember 1998166
+Gliederungstitel vor Art. 54 sowie Art. 54
+Aufgehoben
+
+134. Bundesgesetz vom 9. Juni 1977167 über das Messwesen
+Art. 26
+Aufgehoben
+
+135. Edelmetallkontrollgesetz vom 20. Juni 1933168
 Art. 12 Abs. 3, 18 Abs. 2 dritter Satz, 26 Abs. 4, 40 Abs. 2 dritter Satz
 sowie 43 Abs. 2 und 3
 Aufgehoben
 
-136. Sprengstoffgesetz vom 25. März 1977166
+136. Sprengstoffgesetz vom 25. März 1977169
 Art. 36
 ...
 
-137. Preisüberwachungsgesetz vom 20. Dezember 1985167
+137. Preisüberwachungsgesetz vom 20. Dezember 1985170
 Art. 20
 ...
 Art. 22
 Aufgehoben
 
-138. Binnenmarktgesetz vom 6. Oktober 1995168
-Art. 9 Abs. 2 und 3
-...
-
-139. Bundesgesetz vom 26. September 1958169 über die
-Exportrisikogarantie
-Art. 15a
-Aufgehoben
-
-165
 166
 167
 168
 169
+170
 
+SR 935.52
+SR 941.20
 SR 941.31
 SR 941.41. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 942.20. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 943.02. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-[AS 1959 391, 1973 1024, 1978 1985, 1981 56, 1992 288 Anhang Ziff. 63, 1996 2444.
-AS 2006 1801 Art. 37 Abs. 1]
 
 63
 
@@ -2890,85 +2881,81 @@ AS 2006 1801 Art. 37 Abs. 1]
 
 Eidgenössische richterliche Behörden
 
-140. Exportförderungsgesetz vom 6. Oktober 2000170
+138. Binnenmarktgesetz vom 6. Oktober 1995171
+Art. 9 Abs. 2 und 3
+...
+
+139. Bundesgesetz vom 26. September 1958172 über die
+Exportrisikogarantie
+Art. 15a
+Aufgehoben
+
+140. Exportförderungsgesetz vom 6. Oktober 2000173
 Art. 6 Abs. 1 und 2
 ...
 2 Aufgehoben
 
-141. Bundesgesetz vom 25. Juni 1982171 über aussenwirtschaftliche
+141. Bundesgesetz vom 25. Juni 1982174 über aussenwirtschaftliche
 Massnahmen
 Art. 6 Abs. 2 und 3
 Aufgehoben
 
-142. Nationalbankgesetz vom 3. Oktober 2003172
+142. Nationalbankgesetz vom 3. Oktober 2003175
 Art. 53
 ...
 
-143. Anlagefondsgesetz vom 18. März 1994173
-Art. 62 Abs. 2
-Aufgehoben
-
-144. Bundesbeschluss vom 6. Oktober 1995174 zugunsten
-wirtschaftlicher Erneuerungsgebiete
-Art. 8
-Aufgehoben
-
-145. Bankengesetz vom 8. November 1934175
-Art. 24 Abs. 1
-...
-170
 171
 172
-173
-174
-175
+
+SR 943.02. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+[AS 1959 391, 1973 1024, 1978 1985, 1981 56, 1992 288 Anhang Ziff. 63, 1996 2444.
+AS 2006 1801 Art. 37 Abs. 1]
+173 SR 946.14. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+174 SR 946.201
+175 SR 951.11. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
 64
-
-SR 946.14. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 946.201
-SR 951.11. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 951.31
-SR 951.93
-SR 952.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
 Verwaltungsgerichtsgesetz
 
 173.32
 
-146. Börsengesetz vom 24. März 1995176
+143. Anlagefondsgesetz vom 18. März 1994176
+Art. 62 Abs. 2
+Aufgehoben
+
+144. Bundesbeschluss vom 6. Oktober 1995177 zugunsten
+wirtschaftlicher Erneuerungsgebiete
+Art. 8
+Aufgehoben
+
+145. Bankengesetz vom 8. November 1934178
+Art. 24 Abs. 1
+...
+
+146. Börsengesetz vom 24. März 1995179
 Gliederungstitel vor Art. 39 sowie Art. 39
 Aufgehoben
 
-147. Versicherungsaufsichtsgesetz vom 23. Juni 1978177
+147. Versicherungsaufsichtsgesetz vom 23. Juni 1978180
 Art. 45a
-Aufgehoben
-
-148. Bundesgesetz vom 20. März 1970178
-über die Investitionsrisikogarantie
-Art. 24
-Aufgehoben
-
-149. Bundesgesetz vom 21. März 1980179
-über Entschädigungsansprüche gegenüber dem Ausland
-Art. 2 Abs. 2 zweiter Satz
-Aufgehoben
-Art. 3
-...
-Art. 7
 Aufgehoben
 
 176
 177
+178
+179
+180
 
+SR 951.31
+SR 951.93
+SR 952.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 954.1
 [AS 1978 1836, 1988 414, 1992 288 Anhang Ziff. 66 733 SchlB Art. 7 Ziff. 3 2363
 Anhang Ziff. 2, 1993 3204, 1995 1328 Anhang Ziff. 2 3517 Ziff. I 12 5679, 2000 2355
 Anhang Ziff. 28, 2003 232, 2004 1677 Anhang Ziff. 4 2617 Anhang Ziff. 12.
 AS 2005 5269 Anhang Ziff. I 3]. Siehe auch Art. 52 VGG (Koordination mit dem
 Versicherungsaufsichtsgesetz vom 17. Dez. 2004; BBl 2004 7289).
-178 SR 977.0
-179 SR 981. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 65
 
@@ -2976,18 +2963,35 @@ Versicherungsaufsichtsgesetz vom 17. Dez. 2004; BBl 2004 7289).
 
 Eidgenössische richterliche Behörden
 
+148. Bundesgesetz vom 20. März 1970181
+über die Investitionsrisikogarantie
+Art. 24
+Aufgehoben
+
+149. Bundesgesetz vom 21. März 1980182
+über Entschädigungsansprüche gegenüber dem Ausland
+Art. 2 Abs. 2 zweiter Satz
+Aufgehoben
+Art. 3
+...
+Art. 7
+Aufgehoben
 Art. 8 Abs. 2, 4 und 5
 ...
 4 und 5 Aufgehoben
 
-150. Bundesbeschluss vom 20. September 1957180
+150. Bundesbeschluss vom 20. September 1957183
 über die Gewährung von Vorauszahlungen an schweizerische Opfer
 der nationalsozialistischen Verfolgung
 Art. 5
 Aufgehoben
 
-180
+181
+182
+183
 
 66
 
+SR 977.0
+SR 981. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 SR 983.2

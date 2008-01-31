@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/352"
 title: "Loi du 17 juin 2005 sur le Tribunal administratif fédéral (LTAF)"
 short: "LTAF"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/352/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-352-20070101-fr-pdf-a.pdf"
+version: "2008-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/352/20080201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-352-20080201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le Tribunal administratif fédéral∗
 173.32
 
 (LTAF)
-du 17 juin 2005 (Etat le 12 décembre 2006)
+du 17 juin 2005 (Etat le 1er février 2008)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 191a de la Constitution1,
@@ -600,14 +600,15 @@ Chapitre 2
 Section 1
 
 Compétences
-Instance de recours
+Recours9
 
 Art. 31
 
 Principe
 
 Le Tribunal administratif fédéral connaît des recours contre les décisions au sens de
-l’art. 5 de la loi fédérale du 20 décembre 1968 sur la procédure administrative (PA)9.
+l’art. 5 de la loi fédérale du 20 décembre 1968 sur la procédure administrative
+(PA)10.
 Art. 32
 
 Exceptions
@@ -617,6 +618,7 @@ Exceptions
 7
 8
 9
+10
 
 a.
 
@@ -649,22 +651,24 @@ f.
 
 les décisions relatives à l’octroi, la modification ou le renouvellement de
 concessions d’infrastructures ferroviaires;
+RS 152.3
+RS 711
+Nouvelle teneur selon le ch. 4 de l'annexe à la loi du 22 juin 2007 sur la surveillance
+des marchés financiers (RS 956.1; RO 2008 269).
+RS 172.021
+
+9
+
+173.32
+
+Autorités judiciaires fédérales
 
 g.
 
 les décisions rendues par l’Autorité indépendante d’examen des plaintes en
 matière de radio-télévision;
 
-RS 152.3
-RS 711
-RS 172.021
-
-9
-
-173.32
 h.
-
-Autorités judiciaires fédérales
 
 les décisions relatives à l’octroi de concessions pour des maisons de jeu.
 
@@ -692,10 +696,21 @@ du Conseil fédéral et des organes de l’Assemblée fédérale, en matière de
 rapports de travail du personnel de la Confédération, y compris le refus
 d’autoriser la poursuite pénale;
 
-b.
+b.11 du Conseil fédéral concernant:
+1. la révocation d’un membre du conseil de banque ou de la direction
+générale ou d’un suppléant sur la base de la loi du 3 octobre 2003 sur la
+Banque nationale12,
+2. la révocation d’un membre du conseil d’administration de l’Autorité
+fédérale de surveillance des marchés financiers ou l’approbation de la
+résiliation des rapports de travail du directeur par le conseil d’administration selon la loi du 22 juin 2007 sur la surveillance des marchés
+financiers13;
 
-du Conseil fédéral concernant la révocation d’un membre du conseil de banque ou de la direction générale ou d’un suppléant sur la base de la loi du
-3 octobre 2003 sur la Banque nationale10;
+11
+
+12
+13
+
+10
 
 c.
 
@@ -725,7 +740,17 @@ des autorités ou organisations extérieures à l’administration fédérale, p
 autant qu’elles statuent dans l’accomplissement de tâches de droit public que
 la Confédération leur a confiées;
 
+Nouvelle teneur selon l'art. 3 al. 2 de l'O du 16 janv. 2008 sur la mise en vigueur anticipée
+de dispositions organisationnelles de la loi du 22 juin 2007 sur la surveillance des
+marchés financiers (RO 2008 269).
+RS 951.11
+FF 2007 4625
+
+Tribunal administratif fédéral
+
 i.
+
+173.32
 
 d’autorités cantonales, dans la mesure où d’autres lois fédérales prévoient un
 recours au Tribunal administratif fédéral.
@@ -735,17 +760,7 @@ Art. 34
 Assurance-maladie
 
 Le Tribunal administratif fédéral connaît des recours contre les décisions des gouvernements cantonaux visées aux art. 39, 45, 46, al. 4, 47, 48, al. 1 à 3, 49, al. 7, 51,
-54, 55 et 55a de la loi fédérale du 18 mars 1994 sur l’assurance-maladie11.
-
-10
-11
-
-10
-
-RS 951.11
-RS 832.10
-
-Tribunal administratif fédéral
+54, 55 et 55a de la loi fédérale du 18 mars 1994 sur l’assurance-maladie14.
 
 Section 2
 
@@ -754,8 +769,6 @@ Première instance
 Art. 35
 
 Principe
-
-173.32
 
 Le Tribunal administratif fédéral connaît par voie d’action en première instance:
 a.
@@ -768,7 +781,7 @@ b.
 
 des contestations relatives aux recommandations du préposé à la protection
 des données en matière de droit privé (art. 29, al. 4, de la LF du 19 juin 1992
-sur la protection des données12);
+sur la protection des données15);
 
 c.
 
@@ -792,13 +805,27 @@ Art. 37
 
 Principe
 
-La procédure devant le Tribunal administratif fédéral est régie par la PA13, pour
+La procédure devant le Tribunal administratif fédéral est régie par la PA16, pour
 autant que la présente loi n’en dispose pas autrement.
+
+14
+15
+16
+
+RS 832.10
+RS 235.1
+RS 172.021
+
+11
+
+173.32
 Art. 38
+
+Autorités judiciaires fédérales
 
 Récusation
 
-Les dispositions de la loi du 17 juin 2005 sur le Tribunal fédéral14 relatives à la
+Les dispositions de la loi du 17 juin 2005 sur le Tribunal fédéral17 relatives à la
 récusation s’appliquent par analogie à la procédure devant le Tribunal administratif
 fédéral.
 Art. 39
@@ -813,20 +840,6 @@ juge instructeur jusqu’au prononcé de l’arrêt.
 juge instructeur s’adjoint un second juge pour l’audition de témoins,
 l’inspection locale et l’interrogatoire des parties.
 
-12
-13
-14
-
-RS 235.1
-RS 172.021
-RS 173.110
-
-11
-
-173.32
-
-Autorités judiciaires fédérales
-
 3 Les décisions du juge instructeur ne peuvent pas faire l’objet d’un recours devant
 
 le Tribunal administratif fédéral.
@@ -837,9 +850,9 @@ Débats
 1 Si l’affaire porte sur des prétentions à caractère civil ou sur une accusation en
 
 matière pénale au sens de l’art. 6, par. 1, de la Convention du 4 novembre 1950 de
-sauvegarde des droits de l’homme et des libertés fondamentales15, le juge instructeur
+sauvegarde des droits de l’homme et des libertés fondamentales18, le juge instructeur
 ordonne des débats publics, pour autant qu’une partie le demande ou qu’un intérêt
-public important le justifie.16
+public important le justifie.19
 2 Le président de la cour ou le juge unique peut ordonner des débats publics dans
 
 d’autres affaires.
@@ -870,7 +883,22 @@ Prononcé du jugement
 
 Le Tribunal administratif fédéral met à la disposition du public le dispositif de ses
 arrêts pendant 30 jours à compter de leur notification.
+
+17
+18
+19
+
+12
+
+RS 173.110
+RS 0.101
+Dans les textes allemand et italien, cet alinéa est subdivisé en let. a et b.
+
+Tribunal administratif fédéral
+
 Art. 43
+
+173.32
 
 Exécution défectueuse
 
@@ -879,25 +907,13 @@ n’obligent pas au paiement d’une somme d’argent ou à la fourniture d’un
 pécuniaire, un recours peut être déposé devant le Conseil fédéral. Celui-ci prend les
 mesures nécessaires.
 
-15
-16
-
-12
-
-RS 0.101
-Dans les textes allemand et italien, cet alinéa est subdivisé en let. a et b.
-
-Tribunal administratif fédéral
-
-173.32
-
 Section 2
 Dispositions particulières s’appliquant à la procédure par voie d’action
 Art. 44
 1 Lorsque le Tribunal administratif fédéral statue en tant que première instance, la
 
 procédure est régie par les art. 3 à 73 et 79 à 85 de la loi fédérale du 4 décembre
-1947 sur la procédure civile17.
+1947 sur la procédure civile20.
 2 Le Tribunal administratif fédéral établit les faits d’office.
 
 Chapitre 4
@@ -910,7 +926,7 @@ Art. 45
 
 Principe
 
-Les art. 121 à 128 de la loi du 17 juin 2005 sur le Tribunal fédéral18 s’appliquent par
+Les art. 121 à 128 de la loi du 17 juin 2005 sur le Tribunal fédéral21 s’appliquent par
 analogie à la révision des arrêts du Tribunal administratif fédéral.
 Art. 46
 
@@ -922,36 +938,34 @@ Art. 47
 
 Demande de révision
 
-L’art. 67, al. 3, PA19 régit le contenu et la forme de la demande de révision ainsi que
+L’art. 67, al. 3, PA22 régit le contenu et la forme de la demande de révision ainsi que
 les conditions auxquelles celle-ci peut être améliorée ou complétée.
 
-Section 2
-
-Interprétation et rectification
-
-Art. 48
-1 L’art. 129 de la loi du 17 juin 2005 sur le Tribunal fédéral20 s’applique par analo-
-
-gie à l’interprétation et à la rectification des arrêts du Tribunal administratif fédéral.
-2 Lorsque le Tribunal administratif fédéral interprète ou rectifie son arrêt, un nou-
-
-veau délai de recours commence à courir.
-
-17
-18
-19
 20
+21
+22
 
 RS 273
 RS 173.110
 RS 172.021
-RS 173.110
 
 13
 
 173.32
 
+Section 2
+
 Autorités judiciaires fédérales
+
+Interprétation et rectification
+
+Art. 48
+1 L’art. 129 de la loi du 17 juin 2005 sur le Tribunal fédéral23 s’applique par analo-
+
+gie à l’interprétation et à la rectification des arrêts du Tribunal administratif fédéral.
+2 Lorsque le Tribunal administratif fédéral interprète ou rectifie son arrêt, un nou-
+
+veau délai de recours commence à courir.
 
 Chapitre 5
 
@@ -967,7 +981,7 @@ Modification du droit en vigueur
 fédérales qui, bien que contraires à la présente loi, n’ont pas été formellement modifiées par celle-ci.
 Art. 50
 
-Coordination avec la loi du 18 mars 2005 sur les douanes21
+Coordination avec la loi du 18 mars 2005 sur les douanes24
 (nouvelle loi sur les douanes)
 
 Quel que soit l’ordre dans lequel la présente loi (LTAF) et la nouvelle loi sur les
@@ -975,24 +989,13 @@ douanes entrent en vigueur, à l’entrée en vigueur de la seconde de ces lois 
 entrée en vigueur simultanée, le ch. 50 de l’annexe de la présente loi devient sans
 objet et l’art. 116 de la nouvelle loi sur les douanes a la teneur suivante:
 Art. 116
-1 Les décisions des bureaux de douane peuvent faire l’objet d’un recours auprès des
-directions d’arrondissement.
-1bis Les décisions de première instance des directions d’arrondissement peuvent faire
-l’objet d’un recours auprès de la Direction générale des douanes.
-2 L’administration des douanes est représentée par la Direction générale des douanes
-dans les procédures devant le Tribunal administratif fédéral et le Tribunal fédéral.
-3 Le délai de recours en première instance contre la taxation est de 60 jours à comp-
-
-ter de l’établissement de la décision de taxation.
-4 Au surplus, la procédure de recours est régie par les dispositions générales sur la
-
-procédure fédérale.
+...
 Art. 51
 
 Coordination avec l’arrêté fédéral du 17 décembre 2004 portant
 approbation et mise en œuvre des accords bilatéraux d’association
-à l’Espace Schengen et à l’Espace Dublin22, art. 3, ch. 7
-(art. 182, al. 2, de la LF du 14 déc. 1990 sur l’impôt fédéral direct23,
+à l’Espace Schengen et à l’Espace Dublin25, art. 3, ch. 7
+(art. 182, al. 2, de la LF du 14 déc. 1990 sur l’impôt fédéral direct26,
 LIFD)
 
 Quel que soit l’ordre dans lequel la présente loi (LTAF) et l’arrêté fédéral du
@@ -1001,13 +1004,15 @@ d’association à l’Espace Schengen et à l’Espace Dublin entrent en vigueu
 l’entrée en vigueur de la seconde de ces lois ou à leur entrée en vigueur simultanée,
 l’art. 182, al. 2, LIFD a la teneur suivante:
 
-21
-22
 23
+24
+25
+26
 
 14
 
-FF 2005 2139
+RS 173.110
+RS 631.0. La modification mentionnée ci-dessous est insérée dans ladite loi.
 FF 2004 6709
 RS 642.11
 
@@ -1018,12 +1023,12 @@ Tribunal administratif fédéral
 Art. 182, al. 2
 2 Les décisions cantonales de dernière instance peuvent faire l’objet d’un recours en
 matière de droit public devant le Tribunal fédéral conformément à la loi du 17 juin
-2005 sur le Tribunal fédéral24. La voie pénale est exclue.
+2005 sur le Tribunal fédéral27. La voie pénale est exclue.
 
 Art. 52
 
 Coordination avec la loi du 17 décembre 2004 sur la surveillance
-des assurances25 (nouvelle LSA)
+des assurances28 (nouvelle LSA)
 
 Quel que soit l’ordre dans lequel la présente loi (LTAF) et la nouvelle LSA entrent
 en vigueur, à l’entrée en vigueur de la seconde de ces lois ou à leur entrée en vigueur simultanée, le ch. 147 de l’annexe de la présente loi devient sans objet et
@@ -1050,11 +1055,11 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 200726
+Date de l’entrée en vigueur: 1er janvier 200729
 
-24
-25
-26
+27
+28
+29
 
 RS 173.110
 RS 961.01. La modification mentionnée ci-dessous est insérée dans ladite loi.
@@ -1073,11 +1078,11 @@ Modification du droit en vigueur
 Les textes législatifs suivants sont modifiés comme suit:
 
 1. Loi fédérale du 21 mars 1997 instituant des mesures visant
-au maintien de la sûreté intérieure27
+au maintien de la sûreté intérieure30
 Art. 18, al. 2, 2e et 3e phrases
 ...
 
-2. Loi du 29 septembre 1952 sur la nationalité28
+2. Loi du 29 septembre 1952 sur la nationalité31
 Art. 50
 Abrogé
 Art. 51, al. 2 et 3
@@ -1085,7 +1090,7 @@ Art. 51, al. 2 et 3
 3 Abrogé
 
 3. Loi fédérale du 26 mars 1931 sur le séjour et l’établissement
-des étrangers29
+des étrangers32
 Art. 20
 ...
 Art. 21 et 22
@@ -1093,9 +1098,9 @@ Abrogés
 Art. 22b, 1re phrase
 ...
 
-27
-28
-29
+30
+31
+32
 
 16
 
@@ -1107,12 +1112,12 @@ Tribunal administratif fédéral
 
 173.32
 
-Art. 22e, al. 1, let. e30
+Art. 22e, al. 1, let. e33
 ...
 Art. 22f, 1re phrase
 …
 
-4. Loi du 26 juin 1998 sur l’asile31
+4. Loi du 26 juin 1998 sur l’asile34
 Art. 6
 ...
 Art 12, al. 3
@@ -1123,7 +1128,7 @@ Art 42, al. 1
 ...
 Art. 44, al. 5
 ...
-Art. 101, al. 1, let. d et e32
+Art. 101, al. 1, let. d et e35
 ...
 e. Abrogée
 Art. 102, al. 1 et 2
@@ -1131,9 +1136,9 @@ Art. 102, al. 1 et 2
 Art. 104
 Abrogé
 
-30
-31
-32
+33
+34
+35
 
 Sans objet (RO 2006 5247).
 RS 142.31. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
@@ -1160,18 +1165,18 @@ Art. 111, al. 1
 Art. 112, al. 1 et 2
 ...
 
-5. Loi du 13 décembre 2002 sur l’égalité pour les handicapés33
+5. Loi du 13 décembre 2002 sur l’égalité pour les handicapés36
 Art. 10, al. 3
 ...
 
-6. Loi fédérale du 26 juin 1998 sur l’archivage34
+6. Loi fédérale du 26 juin 1998 sur l’archivage37
 Art. 1, al. 1, let. d
 ...
 Art. 4, al. 4
 ...
 
-33
-34
+36
+37
 
 18
 
@@ -1182,11 +1187,11 @@ Tribunal administratif fédéral
 
 173.32
 
-7. Loi du 17 décembre 2004 sur la transparence35
+7. Loi du 17 décembre 2004 sur la transparence38
 Art. 16
 ...
 
-8. Loi du 14 mars 1958 sur la responsabilité36
+8. Loi du 14 mars 1958 sur la responsabilité39
 Art. 1, al. 1, let. c
 ...
 Art. 10, al. 1, 2e phrase, et 2, 1re phrase
@@ -1197,20 +1202,20 @@ Art. 19, al. 3
 ...
 
 9. Loi fédérale du 21 mars 1997 sur l’organisation du gouvernement
-et de l’administration37
+et de l’administration40
 Art. 47, al. 6
 ...
 
-10. Loi fédérale du 20 décembre 1968 sur la procédure administrative38
+10. Loi fédérale du 20 décembre 1968 sur la procédure administrative41
 Art. 1, al. 2, let. cbis
 ...
 Art. 2, al. 4
 ...
 
-35
-36
-37
 38
+39
+40
+41
 
 RS 152.3. La modification mentionnée ci-dessous est insérée dans ladite loi.
 RS 170.32. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
@@ -1335,13 +1340,13 @@ Art. 77, titre marginal
 Disposition finale de la modification du 17 juin 2005
 ...
 
-11. Loi fédérale du 16 décembre 1994 sur les marchés publics39
+11. Loi fédérale du 16 décembre 1994 sur les marchés publics42
 Art. 22
 ...
 Art. 27
 ...
 
-39
+42
 
 RS 172.056.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 
@@ -1360,7 +1365,7 @@ Art. 33
 Art. 35, al. 2
 ...
 
-12. Loi fédérale du 24 mars 2000 sur le personnel de la Confédération40
+12. Loi fédérale du 24 mars 2000 sur le personnel de la Confédération43
 Art. 2, al. 1, let. f
 ...
 Art. 3, al. 2 et 3
@@ -1374,7 +1379,7 @@ Art. 36a
 Art. 38, al. 4, let. a, 2e demi-phrase
 ...
 
-40
+43
 
 24
 
@@ -1384,11 +1389,11 @@ Tribunal administratif fédéral
 
 173.32
 
-13. Loi du 23 juin 2000 sur la CFP41
+13. Loi du 23 juin 2000 sur la CFP44
 Art. 1, al. 1, let. e et f
 ...
 
-14. Loi du 4 octobre 2002 sur le Tribunal pénal fédéral42
+14. Loi du 4 octobre 2002 sur le Tribunal pénal fédéral45
 Art. 3
 ...
 Art. 8
@@ -1408,8 +1413,8 @@ Art. 19
 Art. 22, al. 1
 Abrogé
 
-41
-42
+44
+45
 
 RS 172.222.0. La modification mentionnée ci-dessous est insérée dans ladite loi.
 RS 173.71. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
@@ -1433,22 +1438,22 @@ f. Abrogée
 Art. 30
 ...
 
-15. Code civil43
+15. Code civil46
 Art. 269c, al. 4
 Abrogé
 
-16. Loi du 17 décembre 2004 sur la stérilisation44
+16. Loi du 17 décembre 2004 sur la stérilisation47
 Art. 9, 2e phrase
 Abrogée
 
 17. Loi fédérale du 16 décembre 1983 sur l’acquisition d’immeubles
-par des personnes à l’étranger45
+par des personnes à l’étranger48
 Art. 21
 ...
 
-43
-44
-45
+46
+47
+48
 
 26
 
@@ -1463,30 +1468,30 @@ Tribunal administratif fédéral
 Art. 22, al. 2
 ...
 
-18. Loi fédérale du 4 octobre 1985 sur le bail à ferme agricole46
+18. Loi fédérale du 4 octobre 1985 sur le bail à ferme agricole49
 Art. 51
 Abrogé
 
-19. Loi du 9 octobre 1992 sur le droit d’auteur47
+19. Loi du 9 octobre 1992 sur le droit d’auteur50
 Titre précédant l’art. 74
 ...
 Art. 74
 ...
 
-20. Loi du 9 octobre 1992 sur les topographies48
+20. Loi du 9 octobre 1992 sur les topographies51
 Art. 17
 Abrogé
 
-21. Loi du 28 août 1992 sur la protection des marques49
+21. Loi du 28 août 1992 sur la protection des marques52
 Titre précédant l’art. 36 et art. 36
 Abrogés
 Art. 41, al. 1, 1re phrase
 ...
 
-46
-47
-48
 49
+50
+51
+52
 
 RS 221.213.2
 RS 231.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
@@ -1499,11 +1504,11 @@ RS 232.11. La modification mentionnée ci-dessous est insérée dans ladite loi.
 
 Autorités judiciaires fédérales
 
-22. Loi du 5 octobre 2001 sur les designs50
+22. Loi du 5 octobre 2001 sur les designs53
 Titre précédant l’art. 32 et art. 32
 Abrogés
 
-23. Loi du 25 juin 1954 sur les brevets51
+23. Loi du 25 juin 1954 sur les brevets54
 Art. 46a, al. 1
 ...
 Art. 59c et 76, al. 2
@@ -1518,13 +1523,13 @@ Art. 141, al. 2
 ...
 
 24. Loi fédérale du 20 mars 1975 sur la protection des obtentions
-végétales52
+végétales55
 Art. 25
 Abrogé
 
-50
-51
-52
+53
+54
+55
 
 28
 
@@ -1537,11 +1542,11 @@ Tribunal administratif fédéral
 173.32
 
 25. Loi fédérale du 5 juin 1931 pour la protection des armoiries
-publiques et autres signes publics53
+publiques et autres signes publics56
 Art. 20, al. 3
 Abrogé
 
-26. Loi fédérale du 19 juin 1992 sur la protection des données54
+26. Loi fédérale du 19 juin 1992 sur la protection des données57
 Art. 25, al. 5
 Abrogé
 Art. 29, al. 4
@@ -1555,15 +1560,15 @@ Titre précédant l’art. 33
 Art. 33
 ...
 
-27. Loi du 6 octobre 1995 sur les cartels55
+27. Loi du 6 octobre 1995 sur les cartels58
 Art. 31, al. 1, 2e phrase, et 2
 ...
 Art. 36, al. 1, 2e phrase, et 2
 ...
 
-53
-54
-55
+56
+57
+58
 
 RS 232.21
 RS 235.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
@@ -1582,27 +1587,27 @@ Art. 53, titre et al. 2
 2 Abrogé
 
 28. Loi fédérale du 19 mars 2004 sur le partage des valeurs
-patrimoniales confisquées56
+patrimoniales confisquées59
 Titre précédant l’art. 6
 Ne concerne que les textes allemand et italien.
 Art. 7, titre (ne concerne que les textes allemand et italien) et al. 1
 ...
 
-29. Loi fédérale du 20 juin 2003 sur l’investigation secrète57
+29. Loi fédérale du 20 juin 2003 sur l’investigation secrète60
 Art. 8, al. 1, let. a et abis
 ...
 Art. 14, let. abis
 ...
 
-30. Loi du 20 mars 1981 sur l’entraide pénale internationale58
+30. Loi du 20 mars 1981 sur l’entraide pénale internationale61
 Art. 17, al. 1, 2e phrase
 ...
 Art. 23
 Abrogé
 
-56
-57
-58
+59
+60
+61
 
 30
 
@@ -1635,12 +1640,12 @@ Art. 110b
 
 31. Arrêté fédéral du 21 décembre 1995 relatif à la coopération
 avec les tribunaux internationaux chargés de poursuivre les violations
-graves du droit international humanitaire59
+graves du droit international humanitaire62
 Art. 6, al. 1 à 4
 ...
 Art. 12, al. 2, 2e phrase
 ...
-59
+62
 
 RS 351.20. Les modifications mentionnées ci-dessous sont insérées dans ledit arrêté.
 
@@ -1664,7 +1669,7 @@ Art. 28, al. 1 et 3
 ...
 
 32. Loi fédérale du 22 juin 2001 sur la coopération avec la Cour
-pénale internationale60
+pénale internationale63
 Art. 19, al. 4, 2e phrase
 ...
 Art. 20, al. 2, 5e phrase
@@ -1675,11 +1680,11 @@ Art. 52, al. 2 et 3
 ...
 
 33. Loi fédérale du 3 octobre 1975 relative au traité conclu avec les
-Etats-Unis d’Amérique sur l’entraide judiciaire en matière pénale61
+Etats-Unis d’Amérique sur l’entraide judiciaire en matière pénale64
 Art. 4, 3e phrase
 ...
-60
-61
+63
+64
 
 32
 
@@ -1736,22 +1741,22 @@ Art. 37b
 
 34. Loi fédérale du 14 décembre 2001 sur l’encouragement
 de l’utilisation des technologies de l’information
-et de la communication dans les écoles62
+et de la communication dans les écoles65
 Art. 10
 Abrogé
 
-35. Loi fédérale du 13 décembre 2002 sur la formation professionnelle63
+35. Loi fédérale du 13 décembre 2002 sur la formation professionnelle66
 Art. 61, al. 1, let. b à d
 ...
 c. et d. Abrogées
 
-36. Loi du 4 octobre 1991 sur les EPF64
+36. Loi du 4 octobre 1991 sur les EPF67
 Art. 37
 ...
 
-62
-63
-64
+65
+66
+67
 
 34
 
@@ -1763,15 +1768,15 @@ Tribunal administratif fédéral
 
 173.32
 
-37. Loi fédérale du 6 octobre 1995 sur les hautes écoles spécialisées65
+37. Loi fédérale du 6 octobre 1995 sur les hautes écoles spécialisées68
 Titre précédant l’art. 22a et art. 22a
 Abrogés
 
-38. Loi du 9 octobre 1987 sur l’instruction des Suisses de l’étranger66
+38. Loi du 9 octobre 1987 sur l’instruction des Suisses de l’étranger69
 Art. 13
 Abrogé
 
-39. Loi fédérale du 7 octobre 1983 sur la recherche67
+39. Loi fédérale du 7 octobre 1983 sur la recherche70
 Art. 13, al. 2, 3 et 5
 ...
 3 et 5 Abrogés
@@ -1780,19 +1785,19 @@ Art. 14
 Abrogé
 
 40. Loi fédérale du 6 octobre 1978 sur l’Institut suisse de droit
-comparé68
+comparé71
 Art. 13
 ...
 
-41. Loi du 14 décembre 2001 sur le cinéma69
+41. Loi du 14 décembre 2001 sur le cinéma72
 Art. 14, al. 3
 Abrogé
 
-65
-66
-67
 68
 69
+70
+71
+72
 
 RS 414.71
 RS 418.0
@@ -1810,30 +1815,30 @@ Art. 32
 ...
 
 42. Loi fédérale du 17 décembre 1965 concernant la fondation
-Pro Helvetia70
+Pro Helvetia73
 Art. 11a, al. 2 et 3
 ...
 3 Abrogé
 
 43. Loi fédérale du 1er juillet 1966 sur la protection de la nature et
-du paysage71
+du paysage74
 Art. 12, al. 1
 ...
 Art. 25c
 Abrogé
 
-44. Loi du 19 décembre 1980 sur le Parc national72
+44. Loi du 19 décembre 1980 sur le Parc national75
 Art. 9, al. 3
 ...
 
-45. Loi fédérale du 9 mars 1978 sur la protection des animaux73
+45. Loi fédérale du 9 mars 1978 sur la protection des animaux76
 Art. 26
 Abrogé
 
-70
-71
-72
 73
+74
+75
+76
 
 36
 
@@ -1847,7 +1852,7 @@ Tribunal administratif fédéral
 173.32
 
 46. Loi fédérale du 3 février 1995 sur l’armée et l’administration
-militaire74
+militaire77
 Art. 40, al. 2
 ...
 Art. 130, titre et al. 1
@@ -1855,13 +1860,13 @@ Titre: abrogé
 ...
 
 47. Loi fédérale du 4 octobre 2002 sur la protection de la population
-et sur la protection civile75
+et sur la protection civile78
 Art. 66
 ...
 Art. 67, al. 4
 Abrogé
 
-48. Loi du 8 octobre 1982 sur l’approvisionnement76
+48. Loi du 8 octobre 1982 sur l’approvisionnement79
 Art. 34, al. 2, 2e phrase
 ...
 Art. 37a
@@ -1871,9 +1876,9 @@ Art. 38
 Art. 39, phrase introductive
 ...
 
-74
-75
-76
+77
+78
+79
 
 RS 510.10. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 RS 520.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
@@ -1888,43 +1893,18 @@ Autorités judiciaires fédérales
 Art. 40
 Abrogé
 
-49. Loi du 5 octobre 1990 sur les subventions77
+49. Loi du 5 octobre 1990 sur les subventions80
 Art. 34
 Abrogé
 Art. 35
 ...
 
-50. Loi fédérale du 1er octobre 1925 sur les douanes78
-Art. 22, al. 1, 3e phrase
-...
-Art. 109, al. 1, let. b à e, 2 et 3
-...
-d. et e. Abrogées
-...
-Titre précédant l’art. 141 et art. 141
-Abrogés
-
-51. Loi fédérale du 27 juin 1973 sur les droits de timbre79
+50.81
+51. Loi fédérale du 27 juin 1973 sur les droits de timbre82
 Art. 32, al. 3
 ...
 Titre précédant l’art. 39
 ...
-
-77
-78
-79
-
-38
-
-RS 616.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 631.0; voir l’art. 50 LTAF (coordination avec la loi du 18 mars 2005 sur les douanes).
-Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-RS 641.10. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-
-Tribunal administratif fédéral
-
-173.32
-
 Art. 39, titre, 39a et 40
 Abrogés
 Art. 43, al. 3 à 5
@@ -1934,7 +1914,21 @@ Art. 43, al. 3 à 5
 Art. 44, al. 2
 Abrogé
 
-52. Loi du 2 septembre 1999 sur la TVA80
+80
+81
+82
+
+38
+
+RS 616.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
+Sans objet; voir l’art. 50 LTAF (coordination avec la loi du 18 mars 2005 sur les douanes).
+RS 641.10. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+
+Tribunal administratif fédéral
+
+173.32
+
+52. Loi du 2 septembre 1999 sur la TVA83
 Art. 54, al. 3
 ...
 Art. 57, al. 2, 3e phrase
@@ -1951,9 +1945,22 @@ Art. 70, al. 3 à 5
 ...
 5 Abrogé
 
-80
+53. Loi fédérale du 21 mars 1969 sur l’imposition du tabac84
+Art. 33
+Abrogé
+
+54. Loi fédérale du 21 juin 1996 sur l’imposition des véhicules
+automobiles85
+Art. 33, al. 2
+...
+
+83
+84
+85
 
 RS 641.20. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+RS 641.31
+RS 641.51. La modification mentionnée ci-dessous est insérée dans ladite loi.
 
 39
 
@@ -1961,49 +1968,23 @@ RS 641.20. Les modifications mentionnées ci-dessous sont insérées dans ladite
 
 Autorités judiciaires fédérales
 
-53. Loi fédérale du 21 mars 1969 sur l’imposition du tabac81
-Art. 33
-Abrogé
-
-54. Loi fédérale du 21 juin 1996 sur l’imposition des véhicules
-automobiles82
-Art. 33, al. 2
-...
 Art. 34 et 35, al. 1
 Abrogés
 
-55. Loi du 21 juin 1996 sur l’imposition des huiles minérales83
+55. Loi du 21 juin 1996 sur l’imposition des huiles minérales86
 Art. 35, al. 2
 ...
 Art. 36 et 37, al. 1
 Abrogés
 
 56. Loi du 19 décembre 1997 relative à une redevance sur le trafic
-des poids lourds84
+des poids lourds87
 Art. 23, al. 3 et 4
 ...
 
-57. Loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct85
+57. Loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct88
 Art. 108, al. 1, 2e phrase
 ...
-81
-82
-83
-84
-85
-
-40
-
-RS 641.31
-RS 641.51. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 641.61. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 641.81. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 642.11. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-
-Tribunal administratif fédéral
-
-173.32
-
 Art. 112a, al. 7, 2e phrase
 ...
 Art. 146
@@ -2012,24 +1993,49 @@ Art. 147, al. 3
 ...
 Art. 167, al. 3
 Abrogé
+86
+87
+88
+
+40
+
+RS 641.61. La modification mentionnée ci-dessous est insérée dans ladite loi.
+RS 641.81. La modification mentionnée ci-dessous est insérée dans ladite loi.
+RS 642.11. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+
+Tribunal administratif fédéral
+
+173.32
+
 Art. 169, al. 3 et 4
 ...
-Art. 182, al. 286
+Art. 182, al. 289
 ...
 Art. 197, al. 2
 ...
 
 58. Loi fédérale du 14 décembre 1990 sur l’harmonisation des impôts
-directs des cantons et des communes87
-Art. 57bis, al. 288
+directs des cantons et des communes90
+Art. 57bis, al. 291
 ...
 Art. 73, al. 1
 ...
 
-86
+59. Loi fédérale du 8 octobre 1999 sur les sociétés de capital-risque92
+Art. 6, al. 5
+Abrogé
 
-87
-88
+60. Loi fédérale du 13 octobre 1965 sur l’impôt anticipé93
+Art. 3, al. 1
+...
+
+89
+
+90
+91
+
+92
+93
 
 Voir l’art. 51 LTAF (coordination avec l’AF du 17 déc. 2004 portant approbation et mise
 en œuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin,
@@ -2038,6 +2044,8 @@ RS 642.14. Les modifications mentionnées ci-dessous sont insérées dans ladite
 Modification de l’art. 57bis LHID dans sa version du 17 déc. 2004 (art. 3, ch. 8, de l’AF
 du 17 déc. 2004 portant approbation et mise en œuvre des accords bilatéraux
 d’association à l’Espace Schengen et à l’Espace Dublin - FF 2004 6709).
+RS 642.15
+RS 642.21. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 
 41
 
@@ -2045,13 +2053,6 @@ d’association à l’Espace Schengen et à l’Espace Dublin - FF 2004 6709).
 
 Autorités judiciaires fédérales
 
-59. Loi fédérale du 8 octobre 1999 sur les sociétés de capital-risque89
-Art. 6, al. 5
-Abrogé
-
-60. Loi fédérale du 13 octobre 1965 sur l’impôt anticipé90
-Art. 3, al. 1
-...
 Art. 39, al. 3
 ...
 Art. 42, titre marginal
@@ -2069,19 +2070,7 @@ Art. 58, al. 4
 Art. 59, al. 3
 Abrogé
 
-89
-90
-
-42
-
-RS 642.15
-RS 642.21. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-
-Tribunal administratif fédéral
-
-173.32
-
-61. Loi du 17 décembre 2004 sur la fiscalité de l’épargne91
+61. Loi du 17 décembre 2004 sur la fiscalité de l’épargne94
 Art. 9, al. 5 à 7
 ...
 6 et 7 Abrogés
@@ -2091,27 +2080,50 @@ Art. 15, al. 3
 Art. 24, al. 1, 3 et 4
 ...
 4 Abrogé
+94
+
+42
+
+RS 641.91. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+
+Tribunal administratif fédéral
+
+173.32
 
 62. Loi fédérale du 12 juin 1959 sur la taxe d’exemption de l’obligation
-de servir92
+de servir95
 Art. 31, al. 3
 ...
 Art. 36, al. 3 et 4
 ...
 
-63. Loi fédérale du 21 juin 1932 sur l’alcool93
+63. Loi fédérale du 21 juin 1932 sur l’alcool96
 Art. 47
 Abrogé
 Art. 49
 ...
 
-91
-92
-93
+64. Loi fédérale du 22 juin 1979 sur l’aménagement du territoire97
+Art. 33, al. 3, let. a
+...
+Art. 34
+...
 
-RS 641.91. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+65. Loi fédérale du 20 juin 1930 sur l’expropriation98
+Art. 13, al. 2
+...
+Art. 15, al. 2, 2e phrase
+...
+
+95
+96
+97
+98
+
 RS 661. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 RS 680. La modification mentionnée ci-dessous est insérée dans ladite loi.
+RS 700. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+RS 711. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 
 43
 
@@ -2119,17 +2131,6 @@ RS 680. La modification mentionnée ci-dessous est insérée dans ladite loi.
 
 Autorités judiciaires fédérales
 
-64. Loi fédérale du 22 juin 1979 sur l’aménagement du territoire94
-Art. 33, al. 3, let. a
-...
-Art. 34
-...
-
-65. Loi fédérale du 20 juin 1930 sur l’expropriation95
-Art. 13, al. 2
-...
-Art. 15, al. 2, 2e phrase
-...
 Art. 19bis, al. 2, 2e phrase
 ...
 Art. 59, al. 1, let. a et c
@@ -2142,19 +2143,6 @@ Art. 62, 1re phrase
 Ne concerne que le texte allemand.
 Art. 63
 ...
-
-94
-95
-
-44
-
-RS 700. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-RS 711. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-
-Tribunal administratif fédéral
-
-173.32
-
 Art. 64, al. 2
 ...
 Art. 65, al. 2
@@ -2166,6 +2154,12 @@ Art. 75
 Art. 76, al. 3 et 6
 ...
 6 Abrogé
+
+44
+
+Tribunal administratif fédéral
+
+173.32
 
 Titre précédant l’art. 77
 ...
@@ -2181,12 +2175,6 @@ Art. 81
 ...
 Art. 87
 ...
-45
-
-173.32
-
-Autorités judiciaires fédérales
-
 Art. 108, 2e phrase
 Abrogée
 Art. 113, titre marginal et al. 2
@@ -2199,71 +2187,65 @@ Art. 116, titre marginal, al. 1, 1re phrase, et 3
 Dispositions finales de la modification du 17 juin 2005
 ...
 
-66. Loi fédérale du 21 juin 1991 sur l’aménagement des cours d’eau96
-Art. 16
-...
-
-67. Loi fédérale du 22 décembre 1916 sur l’utilisation des forces
-hydrauliques97
-Art. 71, al. 2
-...
-Art. 72, al. 3
-Abrogé
-
-96
-97
-
-46
-
-RS 721.100. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 721.80. La modification mentionnée ci-dessous est insérée dans ladite loi.
-
-Tribunal administratif fédéral
-
-173.32
-
-68. Loi fédérale du 8 mars 1960 sur les routes nationales98
-Art. 14, al. 3, 2e phrase
-...
-Art. 28, al. 5
-Abrogé
-
-69. Loi fédérale du 26 juin 1998 sur l’énergie99
-Art. 25, al. 1
-...
-
-70. Loi du 21 mars 2003 sur l’énergie nucléaire100
-Titre précédant l’art. 76 et art. 76
-Abrogés
-
-71. Loi fédérale du 18 mars 1983 sur la responsabilité civile
-en matière nucléaire101
-Art. 14, al. 3, 2e phrase
-Abrogée
-
-72. Loi du 24 juin 1902 sur les installations électriques102
-Art. 23
-...
-
-98
-99
-100
-101
-102
-
-RS 725.11. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 730.0. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 732.1
-RS 732.44
-RS 734.0. La modification mentionnée ci-dessous est insérée dans ladite loi.
-
-47
+45
 
 173.32
 
 Autorités judiciaires fédérales
 
-73. Loi fédérale du 19 décembre 1958 sur la circulation routière103
+66. Loi fédérale du 21 juin 1991 sur l’aménagement des cours d’eau99
+Art. 16
+...
+
+67. Loi fédérale du 22 décembre 1916 sur l’utilisation des forces
+hydrauliques100
+Art. 71, al. 2
+...
+Art. 72, al. 3
+Abrogé
+
+68. Loi fédérale du 8 mars 1960 sur les routes nationales101
+Art. 14, al. 3, 2e phrase
+...
+Art. 28, al. 5
+Abrogé
+
+69. Loi fédérale du 26 juin 1998 sur l’énergie102
+Art. 25, al. 1
+...
+
+70. Loi du 21 mars 2003 sur l’énergie nucléaire103
+Titre précédant l’art. 76 et art. 76
+Abrogés
+
+99
+100
+101
+102
+103
+
+46
+
+RS 721.100. La modification mentionnée ci-dessous est insérée dans ladite loi.
+RS 721.80. La modification mentionnée ci-dessous est insérée dans ladite loi.
+RS 725.11. La modification mentionnée ci-dessous est insérée dans ladite loi.
+RS 730.0. La modification mentionnée ci-dessous est insérée dans ladite loi.
+RS 732.1
+
+Tribunal administratif fédéral
+
+173.32
+
+71. Loi fédérale du 18 mars 1983 sur la responsabilité civile
+en matière nucléaire104
+Art. 14, al. 3, 2e phrase
+Abrogée
+
+72. Loi du 24 juin 1902 sur les installations électriques105
+Art. 23
+...
+
+73. Loi fédérale du 19 décembre 1958 sur la circulation routière106
 Art. 2, al. 3bis
 ...
 Art. 3, al. 3, 2e phrase, 4, 3e et 4e phrases
@@ -2276,11 +2258,27 @@ Art. 89, al. 3
 ...
 
 74. Loi du 25 juin 1976 sur une contribution à la prévention
-des accidents104
+des accidents107
 Art. 9, al. 1
 ...
 
-75. Loi fédérale du 20 décembre 1957 sur les chemins de fer105
+104
+105
+106
+107
+
+RS 732.44
+RS 734.0. La modification mentionnée ci-dessous est insérée dans ladite loi.
+RS 741.01. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+RS 741.81. La modification mentionnée ci-dessous est insérée dans ladite loi.
+
+47
+
+173.32
+
+Autorités judiciaires fédérales
+
+75. Loi fédérale du 20 décembre 1957 sur les chemins de fer108
 Art. 11, 18h, al. 5, 18s, al. 3, 4e phrase et 40, al. 2, 2e phrase
 Abrogés
 Art. 40a
@@ -2289,56 +2287,70 @@ Art. 48
 ...
 Art. 51, al. 4, 2e phrase
 Abrogée
-103
-104
-105
+
+76. Loi fédérale du 5 octobre 1990 sur les voies de raccordement
+ferroviaires109
+Art. 21, al. 2 et 3, 2e phrase
+...
+3 (2e phrase: abrogée)
+
+77. Loi fédérale du 29 mars 1950 sur les entreprises de trolleybus110
+Art. 8
+...
+
+78. Loi du 4 octobre 1963 sur les installations de transport
+par conduites111
+Art. 1, al. 5 et 23, al. 3
+Abrogés
+
+108
+109
+110
+111
 
 48
 
-RS 741.01. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-RS 741.81. La modification mentionnée ci-dessous est insérée dans ladite loi.
 RS 742.101. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+RS 742.141.5. La modification mentionnée ci-dessous est insérée dans ladite loi.
+RS 744.21. La modification mentionnée ci-dessous est insérée dans ladite loi.
+RS 746.1
 
 Tribunal administratif fédéral
 
 173.32
 
-76. Loi fédérale du 5 octobre 1990 sur les voies de raccordement
-ferroviaires106
-Art. 21, al. 2 et 3, 2e phrase
-...
-3 (2e phrase: abrogée)
-
-77. Loi fédérale du 29 mars 1950 sur les entreprises de trolleybus107
-Art. 8
-...
-
-78. Loi du 4 octobre 1963 sur les installations de transport
-par conduites108
-Art. 1, al. 5 et 23, al. 3
-Abrogés
-
-79. Loi fédérale du 28 septembre 1923 sur le registre des bateaux109
+79. Loi fédérale du 28 septembre 1923 sur le registre des bateaux112
 Art. 3, al. 3
 Abrogé
 
-80. Loi fédérale du 3 octobre 1975 sur la navigation intérieure110
+80. Loi fédérale du 3 octobre 1975 sur la navigation intérieure113
 Art. 8, al. 3
 Abrogé
 Titre précédant l’art. 38
 ...
+Art. 38 et 39, titre
+Abrogés
 
-106
-107
-108
-109
-110
+81. Loi fédérale du 23 septembre 1953 sur la navigation maritime
+sous pavillon suisse114
+Art. 13, al. 2 et 161, al. 4
+Abrogés
 
-RS 742.141.5. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 744.21. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 746.1
+82. Loi fédérale du 21 décembre 1948 sur l’aviation115
+Art. 6, al. 1
+...
+Art. 37s, al. 3, 4e phrase
+Abrogée
+
+112
+113
+114
+115
+
 RS 747.11
 RS 747.201. La modification mentionnée ci-dessous est insérée dans ladite loi.
+RS 747.30
+RS 748.0. La modification mentionnée ci-dessous est insérée dans ladite loi.
 
 49
 
@@ -2346,97 +2358,68 @@ RS 747.201. La modification mentionnée ci-dessous est insérée dans ladite loi
 
 Autorités judiciaires fédérales
 
-Art. 38 et 39, titre
-Abrogés
-
-81. Loi fédérale du 23 septembre 1953 sur la navigation maritime
-sous pavillon suisse111
-Art. 13, al. 2 et 161, al. 4
-Abrogés
-
-82. Loi fédérale du 21 décembre 1948 sur l’aviation112
-Art. 6, al. 1
-...
-Art. 37s, al. 3, 4e phrase
-Abrogée
-
-83. Loi fédérale du 7 octobre 1959 sur le registre des aéronefs113
+83. Loi fédérale du 7 octobre 1959 sur le registre des aéronefs116
 Art. 17
 Abrogé
 
 84. Loi fédérale du 6 octobre 2000 sur la surveillance
-de la correspondance par poste et télécommunication114
+de la correspondance par poste et télécommunication117
 Art. 10, al. 5, let. a
 ...
 
-111
-112
-113
-114
-
-50
-
-RS 747.30
-RS 748.0. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 748.217.1
-RS 780.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
-
-Tribunal administratif fédéral
-
-173.32
-
-85. Loi fédérale du 30 avril 1997 sur la poste115
+85. Loi fédérale du 30 avril 1997 sur la poste118
 Art. 8, al. 2
 Abrogé
 Art. 18
 ...
 
-86. Loi du 30 avril 1997 sur les télécommunications116
+86. Loi du 30 avril 1997 sur les télécommunications119
 Art. 11, al. 4, 1re phrase
 ...
 Art. 61 et 63
 Abrogés
 
 87. Loi fédérale du 18 décembre 1998 sur la procréation médicalement
-assistée117
+assistée120
 Art. 13 et 27, al. 5
 Abrogés
-
-88. Loi fédérale du 19 décembre 1877 concernant l’exercice
-des professions de médecin, de pharmacien et de vétérinaire
-dans la Confédération suisse118
-Art. 20
-Abrogé
-
-115
 116
 117
 118
+119
+120
 
+50
+
+RS 748.217.1
+RS 780.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
 RS 783.0. La modification mentionnée ci-dessous est insérée dans ladite loi.
 RS 784.10. La modification mentionnée ci-dessous est insérée dans ladite loi.
 RS 810.11
-RS 811.11
 
-51
+Tribunal administratif fédéral
 
 173.32
 
-Autorités judiciaires fédérales
+88. Loi fédérale du 19 décembre 1877 concernant l’exercice
+des professions de médecin, de pharmacien et de vétérinaire
+dans la Confédération suisse121
+Art. 20
+Abrogé
 
 89. Loi fédérale du 15 décembre 2000 sur les produits
-pharmaceutiques119
+pharmaceutiques122
 Art. 84, titre et al. 1
 Titre: abrogé
 ...
 Art. 85
 Abrogé
 
-90. Loi du 15 décembre 2000 sur les produits chimiques120
+90. Loi du 15 décembre 2000 sur les produits chimiques123
 Titre précédant l’art. 48 et art. 48
 Abrogés
 
-91. Loi du 7 octobre 1983 sur la protection de l’environnement121
+91. Loi du 7 octobre 1983 sur la protection de l’environnement124
 Art. 54
 ...
 Art. 55, al. 1, phrase introductive
@@ -2444,64 +2427,92 @@ Art. 55, al. 1, phrase introductive
 Art. 56, al. 3
 Abrogé
 
-92. Loi fédérale du 24 janvier 1991 sur la protection des eaux122
+121
+122
+123
+124
+
+RS 811.11
+RS 812.21. La modification mentionnée ci-dessous est insérée dans ladite loi.
+RS 813.1
+RS 814.01. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+
+51
+
+173.32
+
+Autorités judiciaires fédérales
+
+92. Loi fédérale du 24 janvier 1991 sur la protection des eaux125
 Art. 67
 ...
 Art. 67a, al. 2
 Abrogé
-119
-120
-121
-122
+
+93. Loi du 21 mars 2003 sur le génie génétique126
+Art. 27
+...
+
+94. Loi du 9 octobre 1992 sur les denrées alimentaires127
+Art. 54
+...
+
+95. Loi du 18 décembre 1970 sur les épidémies128
+Art. 34
+Abrogé
+
+96. Loi fédérale du 13 juin 1928 sur la lutte contre la tuberculose129
+Art. 16
+Abrogé
+
+125
+126
+127
+128
+129
 
 52
 
-RS 812.21. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 813.1
-RS 814.01. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 RS 814.20. La modification mentionnée ci-dessous est insérée dans ladite loi.
+RS 814.91. La modification mentionnée ci-dessous est insérée dans ladite loi.
+RS 817.0. La modification mentionnée ci-dessous est insérée dans ladite loi.
+RS 818.101
+RS 818.102
 
 Tribunal administratif fédéral
 
 173.32
 
-93. Loi du 21 mars 2003 sur le génie génétique123
-Art. 27
-...
-
-94. Loi du 9 octobre 1992 sur les denrées alimentaires124
-Art. 54
-...
-
-95. Loi du 18 décembre 1970 sur les épidémies125
-Art. 34
-Abrogé
-
-96. Loi fédérale du 13 juin 1928 sur la lutte contre la tuberculose126
-Art. 16
-Abrogé
-
 97. Loi fédérale du 19 mars 1976 sur la sécurité d’installations
-et d’appareils techniques127
+et d’appareils techniques130
 Art. 12
 ...
 
-98. Loi du 13 mars 1964 sur le travail128
+98. Loi du 13 mars 1964 sur le travail131
 Art. 55 et 57
 Abrogés
-123
-124
-125
-126
-127
-128
+Art. 58
+...
 
-RS 814.91. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 817.0. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 818.101
-RS 818.102
+99. Loi du 8 octobre 1971 sur la durée du travail132
+Art. 18, titre et al. 3
+...
+Art. 18, al. 3
+3 Abrogé
+
+100. Loi du 20 mars 1981 sur le travail à domicile133
+Art. 16
+Abrogé
+
+130
+131
+132
+133
+
 RS 819.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
 RS 822.11. La modification mentionnée ci-dessous est insérée dans ladite loi.
+RS 822.21. La modification mentionnée ci-dessous est insérée dans ladite loi.
+RS 822.31
 
 53
 
@@ -2509,87 +2520,59 @@ RS 822.11. La modification mentionnée ci-dessous est insérée dans ladite loi.
 
 Autorités judiciaires fédérales
 
-Art. 58
-...
-
-99. Loi du 8 octobre 1971 sur la durée du travail129
-Art. 18, titre et al. 3
-...
-Art. 18, al. 3
-3 Abrogé
-
-100. Loi du 20 mars 1981 sur le travail à domicile130
-Art. 16
-Abrogé
-
 101. Loi fédérale du 6 octobre 1989 sur le service de l’emploi et
-la location de services131
+la location de services134
 Art. 38, al. 2, let. b à d, et 3, 2e phrase
 ...
 d. Abrogée
 ...
 
-102. Loi du 8 octobre 1999 sur les travailleurs détachés132
+102. Loi du 8 octobre 1999 sur les travailleurs détachés135
 Art. 10
 Abrogé
 
-129
-130
-131
-132
+103. Loi fédérale du 3 octobre 1951 sur la constitution de réserves
+de crise par l’économie privée136
+Art. 12
+Abrogé
+
+104. Loi fédérale du 20 décembre 1985 sur la constitution de réserves
+de crise bénéficiant d’allégements fiscaux137
+Art. 20, al. 1
+...
+
+105. Loi fédérale du 6 octobre 1995 sur le service civil138
+Art. 58, al. 3
+Abrogé
+Art. 63
+...
+134
+135
+136
+137
+138
 
 54
 
-RS 822.21. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 822.31
 RS 823.11. La modification mentionnée ci-dessous est insérée dans ladite loi.
 RS 823.20
+RS 823.32
+RS 823.33. La modification mentionnée ci-dessous est insérée dans ladite loi.
+RS 824.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 
 Tribunal administratif fédéral
 
 173.32
 
-103. Loi fédérale du 3 octobre 1951 sur la constitution de réserves
-de crise par l’économie privée133
-Art. 12
-Abrogé
-
-104. Loi fédérale du 20 décembre 1985 sur la constitution de réserves
-de crise bénéficiant d’allégements fiscaux134
-Art. 20, al. 1
-...
-
-105. Loi fédérale du 6 octobre 1995 sur le service civil135
-Art. 58, al. 3
-Abrogé
-Art. 63
-...
 Art. 65
 ...
 Art. 66, phrase introductive
 ...
 
 106. Loi fédérale du 6 octobre 2000 sur la partie générale du droit
-des assurances sociales136
+des assurances sociales139
 Art. 38, al. 2bis, 3 et 4, let. c
 ...
-
-133
-134
-135
-136
-
-RS 823.32
-RS 823.33. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 824.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-RS 830.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-
-55
-
-173.32
-
-Autorités judiciaires fédérales
-
 Art. 41
 ...
 Art. 55, al. 1bis
@@ -2598,7 +2581,7 @@ Art. 62
 ...
 
 107. Loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et
-survivants137
+survivants140
 Art. 54, al. 3, 3e phrase
 ...
 Art. 85bis, al. 1 à 3
@@ -2606,32 +2589,32 @@ Art. 85bis, al. 1 à 3
 Art. 86 et 101ter
 Abrogés
 
-108. Loi fédérale du 19 juin 1959 sur l’assurance-invalidité138
+139
+140
+
+RS 830.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+RS 831.10. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+
+55
+
+173.32
+
+Autorités judiciaires fédérales
+
+108. Loi fédérale du 19 juin 1959 sur l’assurance-invalidité141
 Art. 69, al. 2
 ...
 Art. 75bis
 Abrogé
 
-137
-138
-
-56
-
-RS 831.10. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-RS 831.20. La modification mentionnée ci-dessous est insérée dans ladite loi.
-
-Tribunal administratif fédéral
-
-173.32
-
 109. Loi fédérale du 25 juin 1982 sur la prévoyance professionnelle
-vieillesse, survivants et invalidité139
+vieillesse, survivants et invalidité142
 Art. 73, al. 4 et 74
 Abrogés
 Art. 79, al. 2
 ...
 
-110. Loi fédérale du 18 mars 1994 sur l’assurance-maladie140
+110. Loi fédérale du 18 mars 1994 sur l’assurance-maladie143
 Art. 18, al. 8
 ...
 Art. 53 et 90
@@ -2641,21 +2624,49 @@ Art. 90a
 Art. 91
 ...
 
-111. Loi fédérale du 20 mars 1981 sur l’assurance-accidents141
+141
+142
+143
+
+56
+
+RS 831.20. La modification mentionnée ci-dessous est insérée dans ladite loi.
+RS 831.40. La modification mentionnée ci-dessous est insérée dans ladite loi.
+RS 832.10. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+
+Tribunal administratif fédéral
+
+173.32
+
+111. Loi fédérale du 20 mars 1981 sur l’assurance-accidents144
 Art. 57, al. 5
 ...
 Art. 106
 Abrogé
 Art. 109
 ...
+Art. 110
+Abrogé
+Art. 111
+...
 
-139
-140
-141
+112. Loi fédérale du 19 juin 1992 sur l’assurance militaire145
+Art. 27, al. 5
+...
+Art. 104 et 107
+Abrogés
 
-RS 831.40. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 832.10. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+113. Loi du 25 septembre 1952 sur les allocations pour perte de gain146
+Art. 24, al. 2
+...
+
+144
+145
+146
+
 RS 832.20. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+RS 833.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
+RS 834.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
 
 57
 
@@ -2663,82 +2674,80 @@ RS 832.20. Les modifications mentionnées ci-dessous sont insérées dans ladite
 
 Autorités judiciaires fédérales
 
-Art. 110
-Abrogé
-Art. 111
-...
-
-112. Loi fédérale du 19 juin 1992 sur l’assurance militaire142
-Art. 27, al. 5
-...
-Art. 104 et 107
-Abrogés
-
-113. Loi du 25 septembre 1952 sur les allocations pour perte de gain143
-Art. 24, al. 2
-...
-
 114. Loi fédérale du 20 juin 1952 sur les allocations familiales dans
-l’agriculture144
+l’agriculture147
 Art. 6
 ...
 Art. 22, al. 2
 ...
 
-115. Loi du 25 juin 1982 sur l’assurance-chômage145
+115. Loi du 25 juin 1982 sur l’assurance-chômage148
 Art. 101
 ...
-142
-143
-144
-145
+
+116. Loi du 21 mars 2003 sur le logement149
+Art. 56, al. 2 et 57
+Abrogés
+
+117. Loi fédérale du 4 octobre 1974 encourageant la construction
+et l’accession à la propriété de logements150
+Art. 59
+Abrogé
+
+118. Loi fédérale du 20 mars 1970 concernant l’amélioration
+du logement dans les régions de montagne151
+Art. 18a
+Abrogé
+
+147
+148
+149
+150
+151
 
 58
 
-RS 833.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 834.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
 RS 836.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 RS 837.0. La modification mentionnée ci-dessous est insérée dans ladite loi.
+RS 842
+RS 843
+RS 844
 
 Tribunal administratif fédéral
 
 173.32
 
-116. Loi du 21 mars 2003 sur le logement146
-Art. 56, al. 2 et 57
-Abrogés
-
-117. Loi fédérale du 4 octobre 1974 encourageant la construction
-et l’accession à la propriété de logements147
-Art. 59
-Abrogé
-
-118. Loi fédérale du 20 mars 1970 concernant l’amélioration
-du logement dans les régions de montagne148
-Art. 18a
-Abrogé
-
-119. Loi fédérale du 24 juin 1977 en matière d’assistance149
+119. Loi fédérale du 24 juin 1977 en matière d’assistance152
 Art. 34, al. 2 et 3
 ...
 3 Abrogé
 
 120. Loi fédérale du 21 mars 1973 sur l’assistance des Suisses
-de l’étranger150
+de l’étranger153
 Art. 22
 ...
 
-146
-147
-148
-149
-150
+121. Loi fédérale du 4 octobre 2002 sur les aides financières
+à l’accueil extra-familial pour enfants154
+Titre précédant l’art. 6
+...
+Art. 7
+Abrogé
 
-RS 842
-RS 843
-RS 844
+122. Loi fédérale du 21 mars 1997 sur l’aide aux investissements
+dans les régions de montagne155
+Art. 24
+...
+
+152
+153
+154
+155
+
 RS 851.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
 RS 852.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
+RS 861. La modification mentionnée ci-dessous est insérée dans ladite loi.
+RS 901.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
 
 59
 
@@ -2746,109 +2755,66 @@ RS 852.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
 
 Autorités judiciaires fédérales
 
-121. Loi fédérale du 4 octobre 2002 sur les aides financières
-à l’accueil extra-familial pour enfants151
-Titre précédant l’art. 6
-...
-Art. 7
-Abrogé
-
-122. Loi fédérale du 21 mars 1997 sur l’aide aux investissements
-dans les régions de montagne152
-Art. 24
-...
-
 123. Loi fédérale du 25 juin 1976 encourageant l’octroi
 de cautionnements et de contributions au service de l’intérêt
-dans les régions de montagne153
+dans les régions de montagne156
 Titre précédant l’art. 11 et art. 11
 Abrogés
 
 124. Arrêté fédéral du 21 mars 1997 instituant une aide à l’évolution
-structurelle en milieu rural154
+structurelle en milieu rural157
 Art. 7
 Abrogé
 
-125. Loi du 29 avril 1998 sur l’agriculture155
+125. Loi du 29 avril 1998 sur l’agriculture158
 Art. 166, al. 2 et 2bis
 ...
-151
-152
-153
-154
-155
-
-60
-
-RS 861. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 901.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 901.2
-RS 901.3
-RS 910.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-
-Tribunal administratif fédéral
-
-173.32
-
 Art. 167, al. 1, 2e phrase
 ...
 
-126. Loi du 1er juillet 1966 sur les épizooties156
+126. Loi du 1er juillet 1966 sur les épizooties159
 Titre précédant l’art. 46
 ...
 Art. 46
 Abrogé
-
-127. Loi du 4 octobre 1991 sur les forêts157
-Art. 46, al. 1, 1bis et 1ter
-...
-1bis et 1ter Abrogés
-
-128. Loi du 20 juin 1986 sur la chasse158
-Art. 25a
-Abrogé
-
-129. Loi fédérale du 21 juin 1991 sur la pêche159
-Art. 26a et 26b
-Abrogés
 
 156
 157
 158
 159
 
-RS 916.40. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 921.0. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 922.0
-RS 923.0
+60
 
-61
+RS 901.2
+RS 901.3
+RS 910.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+RS 916.40. La modification mentionnée ci-dessous est insérée dans ladite loi.
+
+Tribunal administratif fédéral
 
 173.32
 
-Autorités judiciaires fédérales
+127. Loi du 4 octobre 1991 sur les forêts160
+Art. 46, al. 1, 1bis et 1ter
+...
+1bis et 1ter Abrogés
+
+128. Loi du 20 juin 1986 sur la chasse161
+Art. 25a
+Abrogé
+
+129. Loi fédérale du 21 juin 1991 sur la pêche162
+Art. 26a et 26b
+Abrogés
 
 130. Loi fédérale du 20 juin 2003 sur l’encouragement du secteur
-de l’hébergement160
+de l’hébergement163
 Art. 13
 Abrogé
 
 131. Loi fédérale du 10 octobre 1997 encourageant l’innovation et
-la coopération dans le domaine du tourisme161
+la coopération dans le domaine du tourisme164
 Art. 7
-Abrogé
-
-132. Loi fédérale du 8 juin 1923 sur les loteries et les paris
-professionnels162
-Art. 27
-Abrogé
-
-133. Loi du 18 décembre 1998 sur les maisons de jeu163
-Titre précédant l’art. 54 et art. 54
-Abrogés
-
-134. Loi fédérale du 9 juin 1977 sur la métrologie164
-Art. 26
 Abrogé
 
 160
@@ -2857,19 +2823,32 @@ Abrogé
 163
 164
 
-62
-
+RS 921.0. La modification mentionnée ci-dessous est insérée dans ladite loi.
+RS 922.0
+RS 923.0
 RS 935.12
 RS 935.22
-RS 935.51
-RS 935.52
-RS 941.20
 
-Tribunal administratif fédéral
+61
 
 173.32
 
-135. Loi du 20 juin 1933 sur le contrôle des métaux précieux165
+Autorités judiciaires fédérales
+
+132. Loi fédérale du 8 juin 1923 sur les loteries et les paris
+professionnels165
+Art. 27
+Abrogé
+
+133. Loi du 18 décembre 1998 sur les maisons de jeu166
+Titre précédant l’art. 54 et art. 54
+Abrogés
+
+134. Loi fédérale du 9 juin 1977 sur la métrologie167
+Art. 26
+Abrogé
+
+135. Loi du 20 juin 1933 sur le contrôle des métaux précieux168
 Art. 12, al. 3
 Abrogé
 Art. 18, al. 2, 2e phrase
@@ -2877,30 +2856,63 @@ Art. 18, al. 2, 2e phrase
 Art. 26, al. 4, 40, al. 2, 3e phrase et 43, al. 2 et 3
 Abrogés
 
-136. Loi du 25 mars 1977 sur les explosifs166
+136. Loi du 25 mars 1977 sur les explosifs169
 Art. 36
-...
-
-137. Loi fédérale du 20 décembre 1985 concernant la surveillance
-des prix167
-Art. 20
-...
-Art. 22
-Abrogé
-
-138. Loi fédérale du 6 octobre 1995 sur le marché intérieur168
-Art. 9, al. 2 et 3
 ...
 
 165
 166
 167
 168
+169
 
+62
+
+RS 935.51
+RS 935.52
+RS 941.20
 RS 941.31. La modification mentionnée ci-dessous est insérée dans ladite loi.
 RS 941.41. La modification mentionnée ci-dessous est insérée dans ladite loi.
+
+Tribunal administratif fédéral
+
+173.32
+
+137. Loi fédérale du 20 décembre 1985 concernant la surveillance
+des prix170
+Art. 20
+...
+Art. 22
+Abrogé
+
+138. Loi fédérale du 6 octobre 1995 sur le marché intérieur171
+Art. 9, al. 2 et 3
+...
+
+139. Loi fédérale du 26 septembre 1958 sur la garantie contre
+les risques à l’exportation172
+Art. 15a
+Abrogé
+
+140. Loi fédérale du 6 octobre 2000 sur la promotion des exportations173
+Art. 6, al. 1 et 2
+...
+2 Abrogé
+
+141. Loi fédérale du 25 juin 1982 sur les mesures économiques
+extérieures174
+Art. 6, al. 2 et 3
+Abrogés
+170
+171
+172
+
 RS 942.20. La modification mentionnée ci-dessous est insérée dans ladite loi.
 RS 943.02. La modification mentionnée ci-dessous est insérée dans ladite loi.
+[RO 1959 409, 1973 1024, 1978 1985, 1981 56, 1992 288 annexe ch. 63, 1996 2444.
+RO 2006 1801 art. 37 al. 1]
+173 RS 946.14. La modification mentionnée ci-dessous est insérée dans ladite loi.
+174 RS 946.201
 
 63
 
@@ -2908,93 +2920,56 @@ RS 943.02. La modification mentionnée ci-dessous est insérée dans ladite loi.
 
 Autorités judiciaires fédérales
 
-139. Loi fédérale du 26 septembre 1958 sur la garantie contre
-les risques à l’exportation169
-Art. 15a
-Abrogé
-
-140. Loi fédérale du 6 octobre 2000 sur la promotion des exportations170
-Art. 6, al. 1 et 2
-...
-2 Abrogé
-
-141. Loi fédérale du 25 juin 1982 sur les mesures économiques
-extérieures171
-Art. 6, al. 2 et 3
-Abrogés
-
-142. Loi du 3 octobre 2003 sur la Banque nationale172
+142. Loi du 3 octobre 2003 sur la Banque nationale175
 Art. 53
 ...
 
-143. Loi fédérale du 18 mars 1994 sur les fonds de placement173
+143. Loi fédérale du 18 mars 1994 sur les fonds de placement176
 Art. 62, al. 2
 Abrogé
 
-169
-170
-171
-172
-173
+144. Arrêté fédéral du 6 octobre 1995 en faveur des zones économiques
+en redéploiement177
+Art. 8
+Abrogé
+
+145. Loi du 8 novembre 1934 sur les banques178
+Art. 24, al. 1
+...
+
+146. Loi du 24 mars 1995 sur les bourses179
+Titre précédant l’art. 39 et art. 39
+Abrogés
+
+175
+176
+177
+178
+179
 
 64
 
-[RO 1959 409, 1973 1024, 1978 1985, 1981 56, 1992 288 annexe ch. 63, 1996 2444.
-RO 2006 1801 art. 37 al. 1]
-RS 946.14. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 946.201
 RS 951.11. La modification mentionnée ci-dessous est insérée dans ladite loi.
 RS 951.31
+RS 951.93
+RS 952.0. La modification mentionnée ci-dessous est insérée dans ladite loi.
+RS 954.1
 
 Tribunal administratif fédéral
 
 173.32
 
-144. Arrêté fédéral du 6 octobre 1995 en faveur des zones économiques
-en redéploiement174
-Art. 8
-Abrogé
-
-145. Loi du 8 novembre 1934 sur les banques175
-Art. 24, al. 1
-...
-
-146. Loi du 24 mars 1995 sur les bourses176
-Titre précédant l’art. 39 et art. 39
-Abrogés
-
-147. Loi du 23 juin 1978 sur la surveillance des assurances177
+147. Loi du 23 juin 1978 sur la surveillance des assurances180
 Art. 45a
 Abrogé
 
 148. Loi fédérale du 20 mars 1970 sur la garantie contre les risques
-de l’investissement178
+de l’investissement181
 Art. 24
 Abrogé
 
-174
-175
-176
-177
-
-RS 951.93
-RS 952.0. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 954.1
-[RO 1978 1836, 1988 414, 1992 288 annexe ch. 66 733 disp. fin. art. 7 ch. 3 2363 annexe
-ch. 2, 1993 3204, 1995 1328 annexe ch. 2 3517 ch. I 12 5679, 2000 2355 annexe ch. 28,
-2003 232, 2004 1677 annexe ch. 4 2617 annexe ch. 12. RO 2005 5269 annexe ch. I 3].
-Voir l’art. 52 LTAF (coordination avec la loi du 17 déc. 2004 sur la surveillance des
-assurances; FF 2004 6825).
-178 RS 977.0
-
-65
-
-173.32
-
-Autorités judiciaires fédérales
-
 149. Loi fédérale du 21 mars 1980 sur les demandes d’indemnisation
-envers l’étranger179
+envers l’étranger182
 Art. 2, al. 2, 2e phrase
 Abrogée
 Art. 3
@@ -3005,16 +2980,30 @@ Art. 8, al. 2, 4 et 5
 ...
 4 et 5 Abrogés
 
+180
+
+[RO 1978 1836, 1988 414, 1992 288 annexe ch. 66 733 disp. fin. art. 7 ch. 3 2363 annexe
+ch. 2, 1993 3204, 1995 1328 annexe ch. 2 3517 ch. I 12 5679, 2000 2355 annexe ch. 28,
+2003 232, 2004 1677 annexe ch. 4 2617 annexe ch. 12. RO 2005 5269 annexe ch. I 3].
+Voir l’art. 52 LTAF (coordination avec la loi du 17 déc. 2004 sur la surveillance des
+assurances; FF 2004 6825).
+181 RS 977.0
+182 RS 981. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+
+65
+
+173.32
+
+Autorités judiciaires fédérales
+
 150. Arrêté fédéral du 20 septembre 1957 concernant l’octroi
 d’allocations anticipées à des Suisses victimes de la persécution
-nationale-socialiste180
+nationale-socialiste183
 Art. 5
 Abrogé
 
-179
-180
+183
 
 66
 
-RS 981. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 RS 983.2
