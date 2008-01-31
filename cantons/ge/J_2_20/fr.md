@@ -3,13 +3,14 @@ jurisdiction: "GE"
 number: "J 2 20"
 title: "Loi en matière de chômage"
 lang: "fr"
-version: "2007-01-27"
-source: "https://www.lexfind.ch/tolv/172892/fr"
+version: "2008-02-01"
+source: "https://www.lexfind.ch/tolv/172893/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31187"
 format: "pdf"
 ---
 
 Loi en matière de chômage
+(LMC)
 
 J 2 20
 
@@ -20,59 +21,116 @@ du 11 novembre 1983
 Le GRAND CONSEIL de la République et canton de Genève
 décrète ce qui suit :
 
-Titre I Dispositions générales
+Titre I(12) Dispositions générales
 Art. 1 But
 La présente loi :
-a) règle l’application dans le canton de Genève de la législation fédérale sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité, du 25 juin 1982 (ci-après : loi
+a) règle l'application dans le canton de Genève de la législation fédérale sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité, du 25 juin 1982 (ci-après : loi
 fédérale);
-b) institue pour les chômeurs des prestations cantonales complémentaires à celles prévues par l’assurance-chômage fédérale.
-
-Titre II Dispositions d’application de la loi fédérale
+b) vise à favoriser le placement rapide et durable des chômeurs dans le marché de l'emploi; (12)
+c) vise à renforcer les compétences des chômeurs par l'octroi de mesures d'emploi, de formation et de soutien à la réinsertion; (12)
+d) institue pour les chômeurs des prestations cantonales complémentaires à celles prévues par l'assurance-chômage fédérale; (12)
+e) institue pour des chômeurs sans perspective de réinsertion rapide des possibilités de maintien en activité professionnelle afin de prévenir leur marginalisation. (12)
 Art. 2 Dispositions applicables
-L’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité sont régies par :
+L'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité sont régies par :
 a) les dispositions fédérales;
 b) la présente loi;
-c) les règlements ou arrêtés d’application pris par le Conseil d’Etat ou les départements désignés par celui-ci en vertu des dispositions fédérales et cantonales.
+c) les règlements ou arrêtés d'application pris par le Conseil d'Etat ou les départements désignés par celui-ci en vertu des dispositions fédérales et cantonales.
 Art. 3 Organes compétents
-1 Le Conseil d’Etat désigne les organes qui, indépendamment des caisses, sont chargés de l’exécution de la présente loi et des dispositions fédérales sur l’assurance-chômage.
+1 Le Conseil d'Etat désigne les organes qui, indépendamment des caisses, sont chargés de l'exécution des dispositions fédérales sur l'assurance-chômage et de la présente loi. (12)
 2 Il détermine les tâches et le fonctionnement de ces organes.
-3 Les compétences des caisses de chômage définies aux articles 77 à 82 de la loi fédérale sont réservées. (2)
-Art. 4 Collaboration des communes
-L’autorité cantonale compétente peut requérir la collaboration des communes en matière de contrôle et de placement des chômeurs.
+3 Il veille à l'application de la législation fédérale relative aux exigences professionnelles requises des personnes chargées du service de l'emploi, et peut fixer des exigences
+complémentaires.(12)
+Art. 4 (12) Collaboration des communes
+L'autorité cantonale compétente peut requérir la collaboration des communes dans l'exécution de la présente loi.
 Art. 5 Jours fériés
-En plus des 3 jours désignés par l’article 19 de la loi fédérale, sont considérés comme jours fériés :
+En plus des 3 jours désignés par l'article 19 de la loi fédérale, sont considérés comme jours fériés :
 a) le Vendredi-Saint;
 b) le lundi de Pâques;
 c) le lundi de Pentecôte;
 d) le Jeûne genevois;(a)
 e) le 31 décembre.
-Art. 6 Compétence des tribunaux de prud’hommes
-Les tribunaux de prud’hommes sont compétents pour statuer sur l’action intentée à l’employeur par la caisse subrogée dans les droits de l’assuré en vertu de l’article 29 de la loi
+Art. 6 Compétence des tribunaux de prud'hommes
+Les tribunaux de prud'hommes sont compétents pour statuer sur l'action intentée à l'employeur par la caisse subrogée dans les droits de l'assuré en vertu de l'article 29 de la loi
 fédérale.
+
+Titre II(12) Placement et autres mesures(12)
+Chapitre I(12) Placement des chômeurs
+Art. 6A (12) Objet et champ d'application
+1 La prise en charge du chômeur intervient par la mise en œuvre de différentes mesures assignées en fonction de la durée et du parcours de son chômage.
+2 Ces mesures sont destinées au chômeur inscrit et au bénéfice de prestations fédérales ou cantonales en matière de chômage.
+Art. 6B (12) Suivi du chômeur
+1 Le suivi du chômeur comporte les étapes suivantes :
+a) au cours du premier mois suivant l'inscription au chômage : un diagnostic d'insertion;
+b) au plus tard au cours du troisième mois suivant l'inscription au chômage : une décision relative à l'octroi de mesures d'insertion;
+c) au plus tard le sixième mois suivant l'inscription au chômage : une évaluation approfondie de ses compétences et des causes de ses difficultés de réinsertion;
+d) au plus tard le douzième mois suivant l'inscription au chômage : un programme d'emploi et de formation.
+2 Les situations exceptionnelles demeurent réservées.
+3 Les organes chargés de l'exécution de la présente loi veillent à une prise en charge adaptée des chômeurs ayant des difficultés particulières d'insertion ou de réinsertion sur le
+marché du travail, notamment des jeunes en recherche d'un premier emploi ainsi que des chômeurs âgés.
+Art. 6C (12) Diagnostic d'insertion
+Le diagnostic d'insertion est destiné à définir la situation professionnelle et personnelle, ainsi que les potentialités d'insertion professionnelle du chômeur, en vue de déterminer avec lui
+les mesures susceptibles d'améliorer son retour à l'emploi.
+Art. 6D (12) Mesures d'insertion
+Sont réputées mesures d'insertion toutes les mesures destinées à favoriser le retour à l'emploi du chômeur au sens des dispositions fédérales ou cantonales en matière de chômage.
+Art. 6E(12) Programme d'emploi et de formation
+1 Le programme d'emploi et de formation est établi en fonction des besoins du marché du travail et sur la base d'une évaluation approfondie du profil du chômeur.
+2 Le programme d'emploi et de formation à plein temps s'étend sur une durée hebdomadaire de cinq jours pleins, dont la moitié au moins est consacrée à une activité professionnelle
+proprement dite; pour les chômeurs au bénéfice d'un programme à temps partiel, la proportion reste la même. Des exceptions sont réservées.
+3 L'activité professionnelle se déroule au sein de l'administration cantonale, d'établissements et fondations de droit public, d'administrations communales et d'administrations et régies
+fédérales.
+4 Sur décision du Conseil d'Etat, l'activité professionnelle peut également, en cas de chômage prononcé et persistant au sens de la loi fédérale, se dérouler auprès d'institutions
+reconnues à but non lucratif et agréées par l'autorité compétente, ainsi qu'au sein de l'économie privée.
+5 Les mesures suivantes peuvent être assignées cumulativement ou successivement au chômeur :
+a) l'ensemble des mesures de formation validées dans le cadre de l'assurance-chômage fédérale;
+b) l'ensemble des mesures de formation agréées en vertu de la loi sur la formation continue des adultes, du 18 mai 2000;
+c) les conseils en matière d'orientation professionnelle délivrés en application de la loi sur l'information et l'orientation scolaires et professionnelles, du 15 juin 2007;
+d) la reconnaissance et la validation des acquis, conformément au règlement d'application de la loi sur la formation continue des adultes, du 13 décembre 2000.
+
+Chapitre II(12) Autres mesures
+Art. 6F (12) Traitement des offres d'emploi
+Afin de répondre aux besoins des entreprises et renforcer l'efficacité du placement, les offres d'emploi annoncées font l'objet d'une réponse dans un délai de 48 heures.
+Art. 6G(12) Mesures de soutien à l'engagement
+Les mesures destinées à faciliter l'engagement d'un chômeur au titre des dispositions fédérales et cantonales font l'objet d'une promotion et valorisation auprès des entreprises.
+
+Art. 6H (12) Encouragement à la collaboration interinstitutionnelle
+Les organes chargés du suivi des chômeurs travaillent en étroite collaboration avec :
+a) les services chargés de l'orientation et de la formation professionnelle et continue, notamment en vue d'encourager la validation et la certification des compétences, de même
+que le retour en formation des chômeurs non qualifiés de moins de 25 ans;
+b) les partenaires sociaux, notamment pour la mise en place de formations professionnelles en adéquation avec les besoins du marché de l'emploi;
+c) les organes d'exécution des autres assurances sociales;
+d) les institutions publiques et privées spécialisées dans le bilan, l'évaluation des compétences et l'élaboration de projet professionnel;
+e) les institutions d'aide sociale, notamment pour assurer une continuité dans le suivi des chômeurs au bénéfice de leurs prestations;
+f) les institutions publiques et privées œuvrant pour l'intégration des chômeurs.
+Art. 6I(12) Projets-pilotes
+1 Des projets-pilotes de durée limitée peuvent être proposés, destinés à favoriser la réinsertion rapide et durable des chômeurs.
+2 Les projets-pilotes sont soumis au Conseil d'Etat pour approbation.
+3 Les projets-pilotes font l'objet d'une évaluation de leurs effets offrant toutes les garanties de qualité.
+4 Sur la base de cette évaluation, portée à la connaissance du Grand Conseil, le Conseil d'Etat décide de leur poursuite.
 
 Titre III Prestations complémentaires cantonales de chômage
 Chapitre I Dispositions générales
 Art. 7 Genre de prestations
 Les prestations complémentaires cantonales de chômage sont :
-a) les prestations en cas d’incapacité passagère de travail, totale ou partielle;
-b) le stage professionnel de réinsertion;(3)
-c) l’allocation de retour en emploi; (3)
-d) l’emploi temporaire;(3)
-e) les prestations servies en vertu des dispositions contenues dans la loi sur les prestations cantonales accordées aux chômeurs en fin de droit, du 18 novembre 1994. (3)
+a) les prestations en cas d'incapacité passagère de travail, totale ou partielle;
+b) l'allocation de retour en emploi; (12)
+c) le programme d'emploi et de formation; (12)
+d) le programme d'emplois de solidarité sur le marché complémentaire de l'emploi. (12)
 
-Chapitre II Prestations en cas d’incapacité passagère, totale ou partielle de travail
+Chapitre II Prestations en cas d'incapacité passagère, totale ou partielle de travail
 Section 1 Conditions et prestations
 Art. 8 (6) Bénéficiaires
-Peuvent bénéficier des prestations en cas d’incapacité passagère de travail, totale ou partielle, les chômeurs qui ont épuisé leur droit aux indemnités journalières pour maladie ou
-accident, conformément à l’article 28 de la loi fédérale.
+Peuvent bénéficier des prestations en cas d'incapacité passagère de travail, totale ou partielle, les chômeurs qui ont épuisé leur droit aux indemnités journalières pour maladie ou
+accident, conformément à l'article 28 de la loi fédérale.
 Art. 9 (9) Assurance perte de gain obligatoire
 1 Sont assurés à titre obligatoire contre le risque de perte de gain en cas de maladie ou d'accident, les chômeurs qui sont indemnisés par une caisse de chômage en vertu de la loi
 fédérale et qui sont domiciliés dans le canton de Genève.
 2 Les étrangers doivent justifier, en sus, d'un domicile sans interruption dans le canton de Genève, depuis une année au moins à dater du jour de la demande d'indemnité de chômage
 fédérale et être titulaires d'un permis B, C, F ou N, sauf s'ils sont visés :
 a) par l'Accord entre la Communauté européenne et ses Etats membres, d'une part, et la Confédération suisse, d'autre part, sur la libre circulation des personnes, du 21 juin
-1999 (ci-après Accord sur la libre circulation des personnes);
-b) par l'Annexe K de la Convention instituant l'Association européenne de libre échange, telle qu'amendée le 21 juin 2001 (ci-après Convention AELE).
+1999, dans la version du protocole du 26 octobre 2004 relatif à l'extension de l'Accord sur la libre circulation des personnes aux nouveaux Etats membres de la Communauté
+européenne (ci-après : Accord sur la libre circulation des personnes);(12)
+b) par l'Accord du 21 juin 2001 amendant la Convention instituant l'Association européenne de libre-échange, son annexe K et l'appendice 2 de l'annexe K (ci-après : Convention
+AELE). (12)
 3 En dérogation à l'obligation de domicile stipulée à l'alinéa 1, sont également assurés obligatoirement les chômeurs qui, quoique domiciliés à l'extérieur du canton font valoir
 leurs droits en matière de chômage dans celui-ci, en vertu de dispositions particulières découlant de l'Accord sur la libre circulation des personnes ou de la Convention AELE.
 4 Le chômeur est assuré pour toute la durée du délai-cadre d'indemnisation fédérale, sous réserve de sa sortie du régime d'assurance-chômage.
@@ -87,44 +145,44 @@ droit à celles-ci.
 3 La cotisation est également due pendant les délais d'attente, sous réserve du délai d'attente visé par les articles 14, alinéa 4, de la loi fédérale et 6, alinéa 1, de l'ordonnance fédérale.
 4 Elle continue à être prélevée sur les prestations versées durant les périodes d'incapacité.
 Art. 10A(7) Calcul des cotisations
-1 La cotisation est calculée au début de l'assurance sous la forme d'un pourcentage, fixé par le Conseil d’Etat, applicable au montant de l'indemnité de chômage à laquelle l'assuré a
+1 La cotisation est calculée au début de l'assurance sous la forme d'un pourcentage, fixé par le Conseil d'Etat, applicable au montant de l'indemnité de chômage à laquelle l'assuré a
 normalement droit. Elle est invariable pendant toute la durée de l'assurance.
 2 Si l'assuré ne perçoit pas d'indemnité de chômage ou perçoit une indemnité partielle durant une certaine période, en raison, notamment, de jours de suspension ou de réalisation d'un
 gain intermédiaire, la cotisation est néanmoins calculée sur la base du montant de l'indemnité de chômage à laquelle l'assuré a normalement droit.
 3 Si le montant de l'indemnité versée est inférieur au montant de la cotisation à prélever, et ne permet de ce fait pas le prélèvement direct intégral par la caisse de chômage, l'assuré
-doit acquitter le solde du montant de la cotisation. Demeurent réservés les cas de rigueur. Le Conseil d’Etat règle la procédure.
-
+doit acquitter le solde du montant de la cotisation. Demeurent réservés les cas de rigueur. Le Conseil d'Etat règle la procédure.
 Art. 11(7) Montant et périodicité des prestations
 1 Les prestations sont égales aux indemnités de chômage perçues immédiatement avant l'incapacité de travail; la réalisation d'un gain intermédiaire est réservée.
 2 Lorsque l'incapacité de travail est partielle, les prestations sont réduites en proportion.
 3 Les prestations sont versées au terme de la période d'incapacité de travail, mais au moins une fois par mois.
 Art. 12 Incapacité de travail
-1 Les prestations pour cause d’incapacité passagère de travail, totale ou partielle, ne peuvent être versées que si elles correspondent à une inaptitude au placement au sens de l’article
+1 Les prestations pour cause d'incapacité passagère de travail, totale ou partielle, ne peuvent être versées que si elles correspondent à une inaptitude au placement au sens de l'article
 28 de la loi fédérale.
-2 L'assuré n'a pas droit aux prestations s'il séjourne hors du lieu de son domicile, que ce soit en Suisse ou à l'étranger; demeurent réservés les cas de nécessité. (9) Le Conseil d’Etat
+2 L'assuré n'a pas droit aux prestations s'il séjourne hors du lieu de son domicile, que ce soit en Suisse ou à l'étranger; demeurent réservés les cas de nécessité. (9) Le Conseil d'Etat
 règle la procédure et définit les cas de nécessité.(7)
-3 Les cas de nécessité médicale doivent recevoir l’aval du médecin-conseil de l’autorité compétente. (7)
-4 Les prestations peuvent être versées lorsque l’incapacité donne lieu à une cure ou une convalescence se déroulant en Suisse. (7)
+3 Les cas de nécessité médicale doivent recevoir l'aval du médecin-conseil de l'autorité compétente. (7)
+4 Les prestations peuvent être versées lorsque l'incapacité donne lieu à une cure ou une convalescence se déroulant en Suisse. (7)
 Art. 13(7) Refus du droit aux prestations
-Le versement de prestations est exclu dans le cas où il peut être déterminé par l’autorité compétente que les causes de l’incapacité de travail sont intervenues avant l’affiliation à
-l’assurance, pour autant qu’elles aient été connues de l’assuré. Les cas de rigueur demeurent réservés.
+Le versement de prestations est exclu dans le cas où il peut être déterminé par l'autorité compétente que les causes de l'incapacité de travail sont intervenues avant l'affiliation à
+l'assurance, pour autant qu'elles aient été connues de l'assuré. Les cas de rigueur demeurent réservés.
 Art. 14(7) Annonce et délai d'attente
-1 La demande de prestations, accompagnée du certificat médical, doit être introduite par écrit auprès de la caisse de chômage de l’assuré dans un délai de 5 jours ouvrables à compter
-du début de l’inaptitude au placement et après épuisement du droit aux indemnités journalières au sens de l’article 28 de la loi fédérale. Le Conseil d’Etat règle les conséquences de
-l’inobservation des délais. Il règle également les délais et modalités d’information, notamment dans les cas où l’incapacité est la prolongation directe d’une incapacité indemnisée selon
-l’article 28 de la loi fédérale.
+1 La demande de prestations, accompagnée du certificat médical, doit être introduite par écrit auprès de la caisse de chômage de l'assuré dans un délai de 5 jours ouvrables à compter
+du début de l'inaptitude au placement et après épuisement du droit aux indemnités journalières au sens de l'article 28 de la loi fédérale. Le Conseil d'Etat règle les conséquences de
+l'inobservation des délais. Il règle également les délais et modalités d'information, notamment dans les cas où l'incapacité est la prolongation directe d'une incapacité indemnisée selon
+l'article 28 de la loi fédérale.
 2 Un délai d'attente de 5 jours ouvrables est applicable lors de chaque demande de prestations.
+
 Art. 15 Durée
-Les prestations sont servies au bénéficiaire dès la fin du droit aux indemnités au sens de l’article 28 de la loi fédérale jusqu’à concurrence de 270 indemnités journalières cumulées
-dans le délai-cadre d’indemnisation fédérale.
+Les prestations sont servies au bénéficiaire dès la fin du droit aux indemnités au sens de l'article 28 de la loi fédérale jusqu'à concurrence de 270 indemnités journalières cumulées
+dans le délai-cadre d'indemnisation fédérale.
 Art. 16 Maternité
 1 (6)
-2 Pendant la grossesse, les incapacités de travail sont assimilées à la maladie et traitées comme telle, jusqu’à 4 semaines avant l’accouchement.
-Art. 17(7) Suspension du droit à l’indemnité
-1 Durant les périodes de délai d’attente ou de suspension du droit à l’indemnité en vertu des articles 14 et 30 de la loi fédérale, le droit aux prestations est également suspendu jusqu’à
+2 Pendant la grossesse, les incapacités de travail sont assimilées à la maladie et traitées comme telle, jusqu'à 4 semaines avant l'accouchement.
+Art. 17(7) Suspension du droit à l'indemnité
+1 Durant les périodes de délai d'attente ou de suspension du droit à l'indemnité en vertu des articles 14 et 30 de la loi fédérale, le droit aux prestations est également suspendu jusqu'à
 due concurrence.
-2 Lorsqu’au terme de l’incapacité de travail, le chômeur est amené à subir le solde d’une période de délai d’attente ou de suspension, il a droit, à l’issue de celle-ci, au versement des
-prestations qui avaient été suspendues en application de l’alinéa 1.
+2 Lorsqu'au terme de l'incapacité de travail, le chômeur est amené à subir le solde d'une période de délai d'attente ou de suspension, il a droit, à l'issue de celle-ci, au versement des
+prestations qui avaient été suspendues en application de l'alinéa 1.
 Art. 18(7) Coordination des prestations
 1 Le Conseil d'Etat édicte les prescriptions nécessaires afin de coordonner les prestations versées par d'autres assurances sociales ou privées et d'éviter qu'un cumul de prestations ne
 conduise à une surindemnisation de l'assuré.
@@ -134,192 +192,159 @@ Art. 18A(7) Compensation des prestations des assurances sociales
 entraînent une surindemnisation, l'autorité compétente en exige le versement à elle-même en vertu du principe de la compensation, en s'adressant à l'assureur compétent.
 2 Le Conseil d'Etat règle les modalités de transfert des informations.
 Art. 19 Restitution
-1 L’autorité compétente peut exiger le remboursement des prestations touchées indûment.
-2 L’autorité compétente peut renoncer à exiger la restitution sur demande de l’intéressé, lorsque celui-ci est de bonne foi et que la restitution le mettrait dans une situation financière
+1 L'autorité compétente peut exiger le remboursement des prestations touchées indûment.
+2 L'autorité compétente peut renoncer à exiger la restitution sur demande de l'intéressé, lorsque celui-ci est de bonne foi et que la restitution le mettrait dans une situation financière
 difficile.
-3 L’article 95, alinéa 4, de la loi fédérale est applicable par analogie.
+3 L'article 25, alinéa 2, de la loi fédérale sur la partie générale du droit des assurances sociales, du 6 octobre 2000, est applicable par analogie. (12)
 
 Section 2 Financement
 Art. 20 Mode de perception
 1 La cotisation du chômeur est perçue par les caisses de chômage. (2)
-2 Le montant de la cotisation des chômeurs est versé mensuellement à l’autorité compétente.
+2 Le montant de la cotisation des chômeurs est versé mensuellement à l'autorité compétente.
 Art. 21 Couverture financière
-1 Le Conseil d’Etat fixe le taux de cotisation à charge du chômeur, au sens de l’article 10 de la présente loi. Il ne peut être supérieur à 5%. (7)
-2 L’Etat assure le complément financier nécessaire en vue de garantir le versement des prestations selon les conditions de la présente loi. (1)
+1 Le Conseil d'Etat fixe le taux de cotisation à charge du chômeur, au sens de l'article 10 de la présente loi. Il ne peut être supérieur à 5%. (7)
+2 L'Etat assure le complément financier nécessaire en vue de garantir le versement des prestations selon les conditions de la présente loi. (1)
 
-Chapitre III(3) Stage professionnel de réinsertion
-Art. 22(3) Stage professionnel de réinsertion
-1 L’autorité compétente propose aux jeunes chômeurs, ayant épuisé leur droit aux indemnités fédérales, un stage professionnel destiné à faciliter leur réinsertion dans l’économie.
-2 Le stage doit permettre aux jeunes chômeurs de compléter leur formation pratique et d’accroître leur expérience.
-3 Cette mesure se déroule, soit dans une administration, soit dans une entreprise agréée par l’autorité compétente.
-Art. 23(9) Domiciliation
-1 Peuvent bénéficier du stage professionnel de réinsertion, les jeunes chômeurs domiciliés dans le canton de Genève au moment de l'ouverture du droit.
-2 Les étrangers non visés par l'Accord sur la libre circulation des personnes ou la Convention AELE doivent justifier, en sus, d'un domicile préalable dans le canton de Genève pendant
-2 ans au moins dans les 3 ans qui précèdent l'ouverture du droit et être titulaires d'un permis B, C ou F.
-3 Le transfert du domicile hors du canton entraîne la fin de la mesure.
-Art. 24(3) Conditions
-1 Pour bénéficier du stage professionnel de réinsertion, le jeune chômeur doit :
-a) avoir épuisé son droit aux indemnités fédérales;
-b) être âgé de moins de 25 ans révolus;
-c) être apte au placement;
-d) ne pas avoir subi, pendant le délai-cadre d’indemnisation fédérale, de suspension du droit à l’indemnité de plus de 31 jours pour les motifs suivants :
-1° avoir refusé un emploi convenable assigné par l’autorité compétente;
-2° ne pas avoir fait tout ce qui peut être raisonnablement exigé de lui pour trouver un travail convenable;
-3° avoir donné des indications fausses ou incomplètes ou avoir enfreint de quelque manière l’obligation de fournir des renseignements spontanément ou sur demande ou
-l’obligation d’aviser;
-4° avoir obtenu ou tenté d’obtenir indûment l’indemnité de chômage;
-e) ne pas avoir fait l’objet d’une condamnation pénale ou administrative en raison d’une infraction réprimée aux articles 105, 106, 107 de la loi fédérale et 47 et 48 de la présente
-loi.
-2 La mesure doit être sollicitée dans un délai maximum de 3 mois dès l’épuisement du droit aux indemnités fédérales; les cas de rigueur demeurent réservés.
-
-Art. 25(3) Déroulement du stage
-1 Le stage se déroule auprès d’une entreprise ou d’une administration qui offre toute garantie de sérieux dans l’exécution de la mesure; elle dispose notamment de l’infrastructure et du
-personnel nécessaires à la formation pratique du stagiaire et lui permettant d’acquérir une expérience professionnelle.
-2 L’entreprise doit respecter les usages professionnels et locaux de la branche.
-3 L’entreprise ne doit pas :
-a) avoir procédé à un licenciement collectif au sens des articles 23 et suivants de la loi cantonale sur le service de l’emploi et la location de services, du 18 septembre 1992, au
-cours de l’année qui précède l’engagement du chômeur;
-b) avoir licencié sans motif un travailleur, dans le but d’engager un stagiaire;
-c) être au bénéfice d’indemnités en cas de réduction de l’horaire de travail au sens des articles 31 et suivants de la loi fédérale.
-4 En outre, l’entreprise ou ses dirigeants ne doivent pas avoir fait l’objet d’une condamnation pénale ou administrative en raison d’une infraction réprimée aux articles 105, 106, 107 de la
-loi fédérale, 23 et 24 de la loi fédérale sur le séjour et l’établissement des étrangers, du 26 mars 1931, et 47 et 48 de la présente loi.
-Art. 26(3) Durée et limitation du droit au stage
-1 La durée du stage est établie en fonction du nombre de mois de cotisation nécessaire au jeune chômeur au sens de l’article 13, alinéa 1, de la loi fédérale pour prétendre, au terme
-de la mesure, à de nouvelles indemnités fédérales. Elle n’excédera pas 12 mois.
-2 Le stage professionnel de réinsertion n’est proposé qu’une seule fois au jeune chômeur.
-Art. 27(3) Rémunération
-1 Pendant le stage, le jeune chômeur perçoit une indemnité réputée salaire au sens de la loi fédérale sur l’assurance-vieillesse et survivants.
-2 Le Conseil d’Etat fixe le montant de l’indemnité en tenant compte en particulier du niveau des qualifications professionnelles et de l’expérience du jeune chômeur.
-3 Les indemnités sont établies par analogie aux normes définies par la législation fédérale sur l’assurance-chômage en matière de rémunération de stages.
-Art. 28(3) Financement
-La charge financière du stage professionnel de réinsertion est assumée à raison de 80% par le budget de l’Etat et 20% par l’employeur.
-Art. 29(3) Gestion du stage
-1 L’engagement du stagiaire fait l’objet d’un contrat de travail de droit privé conclu entre l’Etat et le jeune chômeur.
-2 La gestion du stage professionnel de réinsertion est placée sous la responsabilité de l’autorité compétente.
-3 Le Conseil d’Etat règle les modalités d’exécution.
+Chapitre III(12)
+[Art. 22, 23, 24, 25, 26, 27, 28, 29] (12)
 
 Chapitre IV(3) Allocation de retour en emploi
 Art. 30(3) Principe
-1 Les chômeurs ayant épuisé leur droit aux indemnités fédérales peuvent bénéficier d’une allocation de retour en emploi s’ils retrouvent un travail salarié auprès d’une entreprise active
-dans le canton de Genève. L’autorité compétente peut également proposer une telle mesure de sa propre initiative. (5)
-2 Les personnes à la recherche d’un emploi après avoir exercé une activité indépendante au sens de l’article 44 peuvent également bénéficier de cette mesure pendant une durée de 6
+1 Les chômeurs ayant épuisé leur droit aux indemnités fédérales peuvent bénéficier d'une allocation de retour en emploi s'ils retrouvent un travail salarié auprès d'une entreprise active
+dans le canton de Genève. L'autorité compétente peut également proposer une telle mesure de sa propre initiative.(5)
+2 Les personnes à la recherche d'un emploi après avoir exercé une activité indépendante au sens de l'article 44 peuvent également bénéficier de cette mesure pendant une durée de 6
 mois au maximum. Les articles 31, 34 à 38 leur sont applicables.
-3 L’autorité compétente entreprend régulièrement, avec l’appui des partenaires sociaux, toute action et promotion auprès des entreprises visant à mettre des places de travail à
+3 L'autorité compétente entreprend régulièrement, avec l'appui des partenaires sociaux, toute action et promotion auprès des entreprises visant à mettre des places de travail à
 disposition des chômeurs.
-4 Elle établit notamment une liste des entreprises susceptibles d’offrir de telles places et la porte à la connaissance des personnes concernées.
+4 Elle établit notamment une liste des entreprises susceptibles d'offrir de telles places et la porte à la connaissance des personnes concernées.
 Art. 31(9) Domiciliation
 1 Peuvent bénéficier d'une allocation de retour en emploi, les chômeurs domiciliés dans le canton de Genève au moment de l'ouverture du droit.
 2 Les étrangers non visés par l'Accord sur la libre circulation des personnes ou la Convention AELE doivent justifier, en sus, d'un domicile préalable dans le canton de Genève pendant
 2 ans au moins dans les 3 ans qui précèdent l'ouverture du droit et être titulaires d'un permis B, C ou F.
 3 Le transfert du domicile hors du canton entraîne la fin de la mesure.
-Art. 32(3) Conditions
-1 Pour bénéficier de la mesure, le chômeur doit présenter à l’autorité compétente, avant la prise d’emploi, un contrat de travail dont la durée est en principe de 12 mois au minimum.
-2 Le chômeur doit en outre :
+Art. 32(12) Conditions
+1 L'octroi de la mesure est subordonné à la production, avant la prise d'emploi, d'un contrat de travail à durée indéterminée.
+2 Si l'employeur met un terme au contrat de travail avant la fin de la durée totale de la mesure au sens de l'article 35, il est tenu de restituer à l'Etat la participation au salaire reçue.
+Sont réservés les cas de résiliation immédiate du contrat de travail pour justes motifs au sens de l'article 337 du code des obligations.
+3 Le chômeur doit en outre :
 a) avoir épuisé son droit aux indemnités fédérales;
-b) être âgé au moins de 25 ans révolus; (5)
-c) ne pas avoir bénéficié d’un stage professionnel de réinsertion, d’une allocation de retour en emploi ou d’un emploi temporaire au cours des 4 années précédant le dépôt de la
-demande sous réserve des cas visés à l’alinéa 3;(5)
-d) être apte au placement;
-e) ne pas avoir subi, pendant le délai-cadre d’indemnisation fédérale, de suspension du droit à l’indemnité de plus de 31 jours pour les motifs suivants :
-1° avoir refusé un emploi convenable assigné par l’autorité compétente;
-2° ne pas avoir fait tout ce qui peut raisonnablement être exigé de lui pour trouver un travail convenable;
-3° avoir donné des indications fausses ou incomplètes ou avoir enfreint de quelque manière l’obligation de fournir des renseignements spontanément ou sur demande ou
-l’obligation d’aviser;
-4° avoir obtenu ou tenté d’obtenir indûment l’indemnité de chômage;
-f) ne pas avoir fait l’objet d’une condamnation pénale ou administrative en raison d’une infraction réprimée aux articles 105, 106, 107 de la loi fédérale et 47 et 48 de la présente
+b) ne pas avoir bénéficié de prestations cantonales au sens de l'article 7, lettres b et c, de la présente loi au cours des 5 années précédant le dépôt de la demande;
+c) être apte au placement;
+d) ne pas avoir subi, pendant le délai-cadre d'indemnisation fédérale, de suspension du droit à l'indemnité de 31 jours et plus pour les motifs énumérés à l'article 30, alinéa 1,
+lettres c, d, e, f et g, de la loi fédérale;
+e) ne pas avoir fait l'objet d'une condamnation pénale ou administrative en raison d'une infraction réprimée aux articles 105, 106, 107 de la loi fédérale et 47 et 48 de la présente
 loi.
-3 En dérogation à l’alinéa 2, lettre c, l’autorité compétente peut accorder une seconde allocation de retour en emploi au chômeur qui, au moment de la demande, se situe à moins de 3
-ans et demi de l’âge usuel donnant droit à une rente de l’assurance-vieillesse.(5)
-Art. 33(3) Dépôt de la demande
-Le requérant doit solliciter la mesure dans un délai de 3 mois dès l’épuisement du dernier délai-cadre d’indemnisation; les cas de rigueur demeurent réservés.
-Art. 34(3) Choix de l’entreprise
-1 L’entreprise proposée par le chômeur doit offrir des conditions d’engagement conformes aux usages professionnels et locaux de la branche.
-2 Pour être agréée, l’entreprise ne doit pas :
-a) avoir procédé à un licenciement collectif au sens des articles 23 et suivants de la loi cantonale sur le service de l’emploi et la location de services, du 18 septembre 1992, au
-cours de l’année qui précède l’engagement du chômeur;
-b) avoir licencié sans motif un travailleur, dans le but d’engager un chômeur pouvant prétendre à l’allocation de retour en emploi;
-c) être au bénéfice d’indemnités en cas de réduction de l’horaire de travail au sens des articles 31 et suivants de la loi fédérale.
-3 En outre, l’entreprise ou ses dirigeants ne doivent pas avoir fait l’objet d’une condamnation pénale ou administrative en raison d’une infraction réprimée aux articles 105, 106, 107 de la
-loi fédérale, 23 et 24 de la loi fédérale sur le séjour et l’établissement des étrangers, du 26 mars 1931, et 47 et 48 de la présente loi.
-Art. 35(3) Durée de la mesure
-1 Le chômeur peut prétendre à l’allocation de retour en emploi pendant une durée de 12 mois au maximum, comprise dans un délai de 2 ans.
-2 Ce délai s’ouvre au jour où la mesure est octroyée pour la première fois.
-3 La durée de la mesure est établie en fonction du nombre de mois de cotisation nécessaire au chômeur, au sens de l’article 13, alinéa 1, de la loi fédérale, pour prétendre à son terme
-à de nouvelles indemnités fédérales.
+Art. 33(12) Inscription et dépôt de la demande
+1 Le chômeur doit s'inscrire auprès de l'autorité compétente au plus tard dans le mois qui suit la fin de son droit aux indemnités fédérales de chômage; les cas de rigueur demeurent
+réservés.
+2 Le chômeur peut solliciter ou se voir assigner la mesure dans les 6 mois suivant son inscription auprès de l'autorité compétente.
+3 Le chômeur au bénéfice d'un programme cantonal d'emploi et de formation peut solliciter ou se voir assigner la mesure pendant toute la durée du programme.
+Art. 34(12) Lieu d'exécution de la mesure
+1 La mesure se déroule en priorité au sein d'une entreprise privée, laquelle doit offrir des conditions d'engagement conformes aux usages professionnels de la branche.
+2 La mesure peut subsidiairement se dérouler au sein de l'Etat et autre collectivité et entité publique.
+3 Dans le cadre de son budget annuel, le Conseil d'Etat détermine le nombre maximum de bénéficiaires d'allocation de retour en emploi au sein des entités publiques concernées. Ce
+nombre ne doit en aucun cas être supérieur à celui des entreprises privées.
+4 Le département veille à ne pas favoriser les entreprises et les services d'Etat, autres collectivités ou entités publiques qui abusent de cette mesure.
+Art. 35 Durée de la mesure
+1 L'allocation de retour en emploi est versée pendant une durée de :
+a) 12 mois consécutifs au maximum pour les chômeurs de moins de 55 ans au moment du dépôt de la demande;
+b) 24 mois consécutifs au maximum pour les chômeurs de 55 ans et plus au moment du dépôt de la demande. (12)
+2 Sont réservés les cas d'interruptions de mesures sans faute de l'intéressé. Le Conseil d'Etat fixe les règles applicables. (12)
+
 Art. 36(3) Montant des allocations
-1 L’autorité compétente verse l’allocation de retour en emploi sous forme d’une participation au salaire.
-2 Le salaire déterminant pour le versement de l’allocation est plafonné au montant maximum du gain mensuel assuré dans l’assurance-accidents obligatoire.
-3 L’allocation est versée par l’intermédiaire de l’employeur, lequel doit payer les cotisations usuelles aux assurances sociales sur l’intégralité du salaire et prélever la part du travailleur.
-4 Le Conseil d’Etat détermine le montant de la participation au salaire. Celle-ci est fixée en fonction de l’âge du chômeur; en tout état de cause, elle ne pourra être inférieure à 20%, ni
-supérieure à 40% du salaire brut versé.
-
+1 L'autorité compétente verse l'allocation de retour en emploi sous forme d'une participation au salaire.
+2 Le salaire déterminant pour le versement de l'allocation est plafonné au montant maximum du gain mensuel assuré dans l'assurance-accidents obligatoire.
+3 L'allocation est versée par l'intermédiaire de l'employeur, lequel doit payer les cotisations usuelles aux assurances sociales sur l'intégralité du salaire et prélever la part du travailleur.
+4 Le Conseil d'Etat détermine le montant de la participation au salaire. Celle-ci correspond en moyenne à 50% du salaire brut et est versée de manière dégressive pendant 12 mois
+maximum, respectivement 24 mois maximum.(12)
 Art. 37(3) Procédure
-1 L’autorité compétente sollicite le préavis des commissions dépendant du conseil de surveillance du marché de l’emploi institué par la loi sur le service de l’emploi et la location de
+1 L'autorité compétente sollicite le préavis des commissions dépendant du conseil de surveillance du marché de l'emploi institué par la loi sur le service de l'emploi et la location de
 services, du 18 septembre 1992.
-2 Ce préavis porte sur le choix de l’entreprise proposée par le chômeur et sur les conditions de l’engagement.
+2 Ce préavis porte sur le choix de l'entreprise proposée par le chômeur ou assignée par l'autorité compétente, ainsi que sur les conditions de l'engagement. (12)
 Art. 38(3) Financement
-La charge financière de l’allocation de retour en emploi est assumée par l’Etat.
+La charge financière de l'allocation de retour en emploi est assumée par l'Etat.
 
-Chapitre V(3) Emploi temporaire
-Section 1(3) Dispositions générales
-Art. 39(3) Emploi temporaire
-1 L’autorité compétente propose un emploi temporaire :
-a) aux chômeurs proches de l’âge de la retraite et ayant épuisé leur droit aux indemnités fédérales;
-b) à titre subsidiaire, aux chômeurs ayant épuisé leur droit aux indemnités fédérales et qui n’ont pas trouvé un travail salarié donnant droit à l’allocation de retour en emploi;
-c) aux personnes à la recherche d’un emploi après avoir exercé une activité indépendante.
-2 L’emploi temporaire est offert à titre individuel ou dans le cadre d’un programme collectif et correspond dans la mesure du possible aux aptitudes professionnelles des chômeurs.
-3 L’emploi temporaire se déroule au sein de l’administration cantonale, d’établissements et fondations de droit public, d’administrations communales et d’administrations et régies
-fédérales.
-4 En cas de chômage prononcé et persistant au sens de la loi fédérale, le Conseil d’Etat peut également promouvoir l’emploi temporaire de chômeurs auprès d’institutions reconnues à
-but non lucratif et agréées par l’autorité compétente, ainsi qu’au sein de l’économie privée.
-5 La charge financière de l’emploi temporaire est assumée par le budget de l’Etat. L'Etat peut, dans les limites définies par le Conseil d'Etat, répercuter cette charge sur les entités
-bénéficiaires au sens des alinéas 3 et 4.(10)
-Art. 40(3) Temps de travail et rémunération
-1 L’engagement des chômeurs fait l’objet d’un contrat de travail de droit privé conclu entre l’autorité compétente et le bénéficiaire.
-2 L’emploi temporaire complet s’étend sur une durée hebdomadaire de 4 jours pleins. Le jour complémentaire est destiné à la recherche d’emploi ou à la poursuite d’action de
-formation.
-3 Le salaire est égal à la dernière indemnité fédérale de chômage; il ne peut cependant être inférieur à 3 300 F, ni supérieur à 4 500 F par mois.
-Art. 41(9) Domiciliation
-1 Peuvent bénéficier de l'emploi temporaire, les chômeurs domiciliés dans le canton de Genève au moment de l'ouverture du droit.
+Chapitre V Programme cantonal d'emploi et de formation(12)
+Art. 39(12) Principe
+1 Lorsque le retour à l'emploi n'a pu être assuré, l'autorité compétente peut prolonger, pour le chômeur ayant épuisé son droit aux indemnités fédérales, le programme d'emploi et de
+formation initié durant le délai-cadre d'indemnisation fédérale, conformément à l'article 6E de la présente loi.
+2 Le présent chapitre ne consacre pas un droit pour le chômeur d'obtenir une telle prolongation ni une mesure déterminée.
+Art. 40(12) Evaluation des compétences
+En cas de besoin, le chômeur fait l'objet d'une nouvelle évaluation approfondie de ses compétences et de ses difficultés d'insertion et de réinsertion.
+Art. 41(12) Mesures considérées
+Le contenu du programme cantonal d'emploi et de formation comprend les mêmes éléments que ceux du programme initié durant le délai-cadre d'indemnisation fédérale, ajusté si
+nécessaire sur la base de l'évaluation complémentaire réalisée conformément à l'article 40.
+Art. 42(12) Modalités et compensation financière
+1 Pour un programme à plein-temps, le bénéficiaire perçoit une compensation financière calculée sur la base de sa dernière indemnité de chômage; la compensation mensuelle ne peut
+cependant être supérieure à 4 500 F par mois. En cas d'activité à temps partiel, la compensation financière est réduite en conséquence.
+2 Cette compensation financière est assimilée à un salaire et donne lieu au prélèvement des cotisations sociales usuelles.
+Art. 43(12) Domiciliation
+1 Peuvent bénéficier d'un programme cantonal d'emploi et de formation les chômeurs domiciliés dans le canton de Genève au moment de l'ouverture du droit.
 2 Les étrangers non visés par l'Accord sur la libre circulation des personnes ou la Convention AELE doivent justifier, en sus, d'un domicile préalable dans le canton de Genève pendant
 2 ans au moins dans les 3 ans qui précèdent l'ouverture du droit et être titulaires d'un permis B, C ou F.
 3 Le transfert du domicile hors du canton entraîne la fin de la mesure.
+Art. 44(12) Conditions
+Pour bénéficier d'un programme cantonal d'emploi et de formation, le chômeur doit :
+a) ne pas avoir bénéficié de prestations cantonales au sens de l'article 7, lettres b et c, de la présente loi au cours des 5 années précédant le dépôt de la demande;
+b) être apte au placement;
+c) ne pas avoir subi, pendant le délai-cadre d'indemnisation fédérale, de suspension du droit à l'indemnité de 31 jours et plus pour les motifs énumérés à l'article 30, alinéa 1,
+lettres c, d , e, f et g, de la loi fédérale;
+d) ne pas avoir fait l'objet d'une condamnation pénale ou administrative en raison d'une infraction réprimée aux articles 105, 106, 107 de la loi fédérale, ainsi que 47 et 48 de la
+présente loi;
+e) répondre, en matière de domiciliation, aux exigences de l'article 43 de la présente loi.
+Art. 45(12) Durée
+1 Le programme cantonal d'emploi et de formation est limité à une durée de six mois.
+2 Pour les chômeurs de 55 ans et plus, cette durée peut être portée à douze mois.
+3 A titre exceptionnel, la durée de la mesure peut être prolongée de six mois au maximum, si les possibilités de retour à l'emploi en sont augmentées de façon significative. Le chômeur
+ne dispose d'aucun droit à obtenir une telle prolongation.
+4 La durée du programme d'emploi et de formation accomplie durant le délai-cadre d'indemnisation fédérale est imputée sur les durées maximales prévues aux alinéas 1 et 2.
+Art. 45A(12) Procédure
+1 Le chômeur doit s'inscrire auprès de l'autorité compétente au plus tard dans le mois qui suit la fin de son droit aux indemnités fédérales de chômage; les cas de rigueur demeurent
+réservés.
+2 Le programme cantonal d'emploi et de formation précise notamment :
+a) les diverses mesures octroyées;
+b) les objectifs à atteindre par le chômeur;
+c) les autres obligations mises à la charge de ce dernier et de l'entité qui l'occupe.
+3 La procédure est définie pour le surplus par les organes compétents.
+Art. 45B(12) Couverture en cas de maladie, d'accident et d'accouchement
+1 En cas de maladie ou d'accident, le chômeur au bénéfice d'un programme cantonal d'emploi et de formation a droit à l'indemnité journalière pendant 15 jours ouvrables sur la durée du
+programme.
+2 En cas d'accouchement, ce droit est porté à un maximum de 80 jours ouvrables, à compter de la date de l'accouchement.
+Art. 45C(12) Financement
+La charge financière des programmes cantonaux d'emploi et de formation est assumée par le budget de l'Etat. L'Etat peut, dans les limites définies par le Conseil d'Etat, répercuter cette
+charge sur les entités bénéficiaires.
 
-Section 2(3) Chômeurs en fin de droit
-Art. 42(3) Conditions
-1 Pour bénéficier de l’emploi temporaire, le chômeur doit :
-a) avoir épuisé son droit aux indemnités fédérales;
-b) se situer à 3 ans et demi de l’âge usuel donnant droit à une rente de l’assurance-vieillesse ou ne pas avoir pu bénéficier d’allocations de retour en emploi au sens de l’article
-39, alinéa 1, lettre b;
-c) ne pas avoir bénéficié d’un stage professionnel de réinsertion, d’une allocation de retour en emploi ou d’un emploi temporaire au cours des 4 années précédant le dépôt de la
-demande, sous réserve des cas visés à l’alinéa 2;(5)
-d) être apte au placement;
-e) ne pas avoir subi, pendant le délai-cadre d’indemnisation fédérale, de suspension du droit à l’indemnité de plus de 31 jours pour les motifs suivants :
-1° avoir refusé un emploi convenable assigné par l’autorité compétente;
-2° ne pas avoir fait tout ce qui peut être raisonnablement exigé de lui pour trouver un travail convenable;
-3° avoir donné des indications fausses ou incomplètes ou avoir enfreint de quelque manière l’obligation de fournir des renseignements spontanément ou sur demande ou
-l’obligation d’aviser;
-4° avoir obtenu ou tenté d’obtenir indûment l’indemnité de chômage;
-f) ne pas avoir fait l’objet d’une condamnation pénale ou administrative en raison d’une infraction réprimée aux articles 105, 106, 107 de la loi fédérale et 47 et 48 de la présente
-loi;
-g) solliciter la mesure dans un délai maximum de 3 mois dès l’épuisement du droit aux indemnités fédérales; les cas de rigueur demeurent réservés.
-2 En dérogation à l’alinéa 1, lettre c, l’autorité compétente propose, à défaut d’une allocation de retour en emploi, un second emploi temporaire au chômeur qui, au moment de la
-demande, se situe à moins de 3 ans et demi de l’âge usuel donnant droit à une rente de l’assurance-vieillesse.(5)
-Art. 43(3) Durée
-Les chômeurs remplissant les conditions des articles 41 et 42 peuvent bénéficier d’un emploi temporaire pour la durée nécessaire à l’ouverture d’un nouveau droit aux indemnités
-fédérales de chômage. Cette durée n’excédera pas 12 mois.
+Chapitre VA(12) Programme d'emplois de solidarité sur le marché complémentaire de l'emploi
+Art. 45D(12) Principe
+1 Un programme de création d'emplois sur le marché complémentaire de l'emploi est institué.
+2 Il est destiné aux personnes qui ont épuisé leurs droits à l'assurance-chômage sans que les mesures prévues dans la présente loi se soient avérées fructueuses.
+3 Le présent chapitre ne consacre pas un droit pour le chômeur d'obtenir une mesure déterminée.
+Art. 45E (12) Organisation
+1 Le département organise la mise à disposition de ces emplois en mandatant à cet effet des institutions privées ou associatives, à but non lucratif, poursuivant des buts d'intérêt
+collectif et déployant des activités sur le marché complémentaire de l'emploi.
+2 Les projets retenus doivent répondre à une utilité sociale et dégager, dans la mesure du possible, des moyens financiers propres qui permettent de couvrir tout ou partie de leurs
+coûts. Ils doivent viser à l'insertion professionnelle des demandeurs d'emploi.
+3 Dans le choix des activités retenues, le département veille à éviter toute concurrence avec les entreprises commerciales genevoises, en particulier celles régies par des conventions
+collectives de travail.
+4 Le département demande le préavis du Conseil de surveillance du marché de l'emploi sur les mandats attribués, les projets et les activités retenus.
 
-Section 3(3) Indépendants
-Art. 44(3) Conditions et définition
-1 Peuvent bénéficier de l’emploi temporaire les indépendants ayant renoncé à leur statut, aptes au placement et disponibles pour une activité salariée.
-2 Sont réputées indépendantes les personnes qui, au cours de deux années précédant la demande d'emploi temporaire, ont exercé une activité lucrative indépendante, dont en dernier
-lieu de façon prépondérante sur le territoire genevois. Elles doivent, en sus, être en mesure de justifier pour la même période, de leur affiliation en qualité de travailleur indépendant à
-une caisse de compensation de l'assurance-vieillesse et survivants fédérale (AVS) ou à un système de sécurité sociale analogue d'un pays de la Communauté européenne ou de
-l'Association européenne de libre-échange.(9)
-Art. 45(3) Durée
-Les indépendants remplissant les conditions des articles 41 et 44 peuvent bénéficier d’un emploi temporaire pour une durée de 6 mois au maximum.
+Art. 45F(12) Nombre d'emplois
+1 L'Etat fixe, dans le cadre de l'élaboration de son budget annuel, l'enveloppe à disposition de ce programme et le nombre d'emplois de solidarité qu'il devrait permettre de créer sur le
+marchécomplémentaire de l'emploi.
+2 Il consulte préalablement le Conseil de surveillance du marché de l'emploi.
+Art. 45G(12) Modalités et compensation financière
+1 Les bénéficiaires perçoivent de la part des institutions partenaires un salaire dont le montant est au moins équivalent aux normes prévues par la loi sur les prestations cantonales
+accordées aux chômeurs en fin de droit, du 18 novembre 1994, ou celles découlant de la loi sur l'aide sociale individuelle, du 22 mars 2007.
+2 Le Conseil d'Etat détermine des salaires minimaux sur préavis du Conseil de surveillance du marché de l'emploi.
+3 Les relations contractuelles entre les bénéficiaires et les institutions partenaires sont régies pour le surplus par le contrat de travail signé par ces derniers et, à titre supplétif, par les
+dispositions du titre dixième du code des obligations.
+4 Le contrat de travail est à durée indéterminée et donne lieu au prélèvement des cotisations sociales usuelles.
+5 L'Etat contribue au paiement du salaire versé par l'institution partenaire. Cette contribution est déterminée par le département en tenant compte des moyens financiers que l'institution
+dégage par son activité, conformément à l'article 45E, alinéa 2, ainsi que de la situation personnelle de l'intéressé, conformément à l'alinéa 1 du présent article.
+6 La contribution de l'Etat fait l'objet d'une convention entre celui-ci et l'institution concernée, qui précise les droits et obligations de chaque partie. Cette contribution n'est pas soumise à
+la loi sur les indemnités et les aides financières, du 15 décembre 2005.
 
-Titre IV Dispositions pénales et sanctions administratives
+Titre IV Dispositions pénales et sanctions administratives et disciplinaires(12)
 Art. 46(11) Infractions au droit fédéral
 1 L'autorité compétente prononce l'amende prévue à l'article 106 de la loi fédérale.
 2 Les articles 212 à 216 du code de procédure pénale s'appliquent.
@@ -329,55 +354,77 @@ ou pour autrui, sera puni de l'amende, à moins d'encourir une peine plus sévè
 2 Les articles 6 et 7 de la loi fédérale sur le droit pénal administratif, du 22 mars 1974, s'appliquent par analogie aux infractions commises dans la gestion d'une entreprise ou d'un
 établissement analogue.
 Art. 48(11) Autres infractions au droit cantonal
-1 Tout contrevenant à la présente loi ou à son règlement d’exécution sera puni d'une amende de 5 000 F au plus.
+1 Tout contrevenant à la présente loi ou à son règlement d'exécution sera puni d'une amende de 5 000 F au plus.
 2 Les articles 6 et 7 de la loi fédérale sur le droit pénal administratif, du 22 mars 1974, s'appliquent par analogie aux infractions commises dans la gestion d'une entreprise ou d'un
 établissement analogue.
 3 L'autorité cantonale compétente prononce l'amende.
-
 4 Les articles 212 à 216 du code de procédure pénale s'appliquent.
+Art. 48A(12) Suspension de prestations
+1 L'autorité compétente suspend le droit aux prestations du bénéficiaire du programme d'emploi et de formation, notamment lorsqu'il est établi que celui‑ci :
+a) refuse, sans motif valable, une offre d'emploi convenable ou une assignation d'emploi;
+b) refuse de suivre une mesure de formation ou d'emploi, compromet, par son comportement, son déroulement ou l'interrompt sans motif valable;
+c) n'effectue pas des recherches d'emploi suffisantes en nombre ou en qualité;
+d) ne donne pas suite aux injonctions de l'autorité compétente;
+e) donne des indications fausses ou incomplètes, ou refuse de fournir spontanément ou sur demande des renseignements;
+f) ne déclare pas les gains provenant d'une activité salariée ou indépendante exercée pendant la mesure.
+2 La durée de la suspension est proportionnelle à la gravité de la faute et ne peut excéder par motif de suspension 60 jours. Les jours de suspension sont déduits de la compensation
+financière versée durant la mesure.
+Art. 48B(12) Restitution de prestations
+1 En cas de violation de la présente loi, de son règlement d'exécution ou des obligations contractuelles mises à charge du bénéficiaire de la mesure, de l'entité utilisatrice ou de
+l'employeur, l'autorité compétente peut révoquer sa décision d'octroi et exiger la restitution des prestations touchées indûment.
+2 L'autorité compétente peut renoncer à exiger la restitution sur demande de l'intéressé, lorsque celui-ci est de bonne foi et que la restitution le mettrait dans une situation financière
+difficile.
+3 Le droit de demander la restitution s'éteint 1 an après le moment ou l'autorité compétente a eu connaissance du fait, mais au plus tard 5 ans après le versement de la prestation.
 
 Titre V(8) Opposition et recours
 Art. 49(8) Opposition et recours
 1 Les décisions prises par les organes d'exécution de la loi fédérale et de la présente loi peuvent être attaquées, dans les 30 jours suivant leur notification, par la voie de l'opposition
 auprès de l'autorité qui les a rendues, à l'exception des décisions d'ordonnancement de la procédure.
-2 La décision sur opposition doit être rendue dans un délai approprié. Elle est écrite et motivée. Elle mentionne expressément le délai de recours et l’autorité auprès de laquelle il peut
+2 La décision sur opposition doit être rendue dans un délai approprié. Elle est écrite et motivée. Elle mentionne expressément le délai de recours et l'autorité auprès de laquelle il peut
 être formé recours.
 3 Les décisions sur opposition, et celles contre lesquelles la voie de l'opposition n'est pas ouverte, peuvent faire l'objet d'un recours auprès du Tribunal cantonal des assurances
 sociales, dans un délai de 30 jours à partir de leur notification.
-4 La compétence du Tribunal des prud'hommes, pour connaître des litiges découlant des contrats de travail de droit privé conclus entre l'Etat de Genève et les chômeurs au sens de
-l'article 39 de la présente loi, demeure réservée.
 
 Titre VI Dispositions diverses
 Art. 50(3) Force exécutoire
-Les décisions entrées en force sont assimilées à des jugements exécutoires au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.
+Les décisions entrées en force sont assimilées à des jugements exécutoires au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.
 Art. 51(3) Obligation de renseigner
-1 Toute personne physique ou morale ainsi que les autorités administratives détenant des informations ou éléments nécessaires à l’établissement de l’indemnisation et l’octroi d’autres
-prestations, sont tenues de les fournir, gratuitement, aux organes chargés de l’exécution de la présente loi.
-2 Les bénéficiaires de prestations doivent renseigner immédiatement et spontanément les organes chargés de l’exécution de la présente loi sur tous les faits qui sont de nature à
+1 Toute personne physique ou morale ainsi que les autorités administratives détenant des informations ou éléments nécessaires à l'établissement de l'indemnisation et l'octroi d'autres
+prestations, sont tenues de les fournir, gratuitement, aux organes chargés de l'exécution de la présente loi.
+2 Les bénéficiaires de prestations doivent renseigner immédiatement et spontanément les organes chargés de l'exécution de la présente loi sur tous les faits qui sont de nature à
 modifier ou supprimer les prestations.
 Art. 52(3) Caisse publique
-La caisse publique au sens de l’article 77 de la loi fédérale est la caisse cantonale genevoise de chômage.
+La caisse publique au sens de l'article 77 de la loi fédérale est la caisse cantonale genevoise de chômage.
 Art. 53(3) Consultation des partenaires sociaux
-Le Conseil d’Etat consulte les partenaires sociaux avant l’adoption ou la modification des dispositions d’exécution de la présente loi.
+Le Conseil d'Etat consulte les partenaires sociaux avant l'adoption ou la modification des dispositions d'exécution de la présente loi.
 Art. 54(3) Evaluation
-1 Deux ans après l’entrée en vigueur de la loi, le Conseil d’Etat présente au Grand Conseil un rapport sur l’application générale des dispositions relatives aux stages, aux allocations de
-retour en emploi et aux emplois temporaires.
-2 Ce rapport contient une appréciation sur les résultats obtenus par ces mesures et leur incidence budgétaire.
-3 Le Conseil d’Etat propose, le cas échéant, toute mesure utile ainsi que les adaptations législatives qui seraient nécessaires .
+1 La première évaluation de la présente loi a lieu 2 ans après son adoption. Par la suite, une évaluation de la loi a lieu au moins tous les 4 ans.
+
+(12)
+
+2 Cette évaluation, présentée sous forme de rapport divers au Grand Conseil, contient une appréciation sur les résultats obtenus par ces mesures et leur incidence budgétaire. (12)
+3 Le Conseil d'Etat propose, le cas échéant, toute mesure utile ainsi que les adaptations législatives qui seraient nécessaires .
 
 Titre VII Dispositions finales et transitoires
 Art. 55(3) Exécution
-Le Conseil d’Etat prend toutes les mesures nécessaires pour l’exécution de la présente loi, notamment celles relatives à la procédure et aux organes compétents.
+Le Conseil d'Etat prend toutes les mesures nécessaires pour l'exécution de la présente loi, notamment celles relatives à la procédure et aux organes compétents.
+
 Art. 55A(5) Dispositions transitoires
-Les personnes ayant épuisé leur droit aux indemnités fédérales sont en droit de bénéficier, en dérogation à l’article 32, alinéa 2, lettre c, d’une allocation de retour en emploi, dans la
-mesure où elles ont bénéficié d’une occupation temporaire entre le 5 août 1995 et le 5 août 1997 en vertu de la présente loi, antérieurement à sa modification intervenue le 6 juin 1997.
+1 Les personnes ayant épuisé leur droit aux indemnités fédérales sont en droit de bénéficier, en dérogation à l'article 32, alinéa 2, lettre c, d'une allocation de retour en emploi, dans la
+mesure où elles ont bénéficié d'une occupation temporaire entre le 5 août 1995 et le 5 août 1997 en vertu de la présente loi, antérieurement à sa modification intervenue le 6 juin 1997.
+Modification du 28 juin 2007
+
+2 Les mesures cantonales octroyées avant l'entrée en vigueur de la loi 9922 du 28 juin 2007 modifiant la loi en matière de chômage, du 11 novembre 1983, continuent à être régies,
+jusqu'à leur échéance, par les dispositions du droit en vigueur au moment de leur attribution.(12)
+3 Dès l'entrée en vigueur de la loi 9922 du 28 juin 2007 modifiant la loi en matière de chômage, du 11 novembre 1983, l'octroi de nouvelles mesures cantonales est régi exclusivement
+par le nouveau droit.(12)
 Art. 56(3) Clause abrogatoire
-1 La loi sur l’assurance-chômage, du 30 mai 1953, est abrogée.
+1 La loi sur l'assurance-chômage, du 30 mai 1953, est abrogée.
 2 La loi accordant des allocations aux chômeurs, du 30 mai 1975, est abrogée.
 Art. 57(3) Entrée en vigueur
 La présente loi entre en vigueur le 1 er janvier 1984.
-Art. 58(3) Approbation du Conseil fédéral
-Les dispositions d’application de la loi fédérale contenues dans la présente loi, à l’exclusion de toute autre, sont soumises à l’approbation du Conseil fédéral.
+Art. 58(12) Approbation du Conseil fédéral
+Les dispositions d'application de la loi fédérale contenues dans la présente loi sont soumises à l'approbation du Conseil fédéral.
 
 RSG
 
@@ -397,57 +444,57 @@ L en matière de chômage
 
 01.01.1984
 
+1. n.t. : 7/d, 21/2; a. : 21/3, 27/c
 18.11.1994
+2. n.t. : 3/3, 9, 10/1, 20/1, 35, 41; a. : 36-38
 25.04.1996
+3. Restructuration partielle de la loi;
 06.06.1997
+n.t. : 7/b-d, 8-9, 22-31;
+n. : 7/e, ( d. : 32-35
+46-49 et 39-42
+50-53 et 43-46
+55-58) 32-45 et 54
+4. a. : 42/2
+28.05.1998
+5. n. : 32/3, 42/2, 55A;
+30.04.1999
+n.t. : 30/1, 32/2b-c, 42/1c
+6. n.t. : 8; a. : 16/1
+14.12.2000
+7. n. : 10A, 11/3, 12/3-4, 17/2, 18A,
+25.01.2002
+21/1 phr. 2;
+n.t. : 9-10, 11/1-2, 12/2, 13-14, 17/1, 18
+8. n.t. : titre V, 49
+14.11.2002
+9. n.t. : 9, 12/2 phr. 1, 23, 31, 41, 44/2, 47
+04.04.2003
+10. n. : 39/5 phr. 2
+18.12.2004
+11. n.t. : 46, 47, 48
+17.11.2006
+12. n. : 1/c, 1/d, 1/e, chap. I du titre II, 6A, 6B, 6C, 6D, 6E, chap. II du titre II, 6F, 6G, 6H, 6I, 45A, 45B, 45C, chap. VA du titre III, 45D, 45E, 45F, 45G, 48A, 48B, 55A/2, 28.06.2007
+55A/3;
+n.t. : titre I (1-6), 1/b, 3/1, 3/3, 4, titre II (note, 6A-6I), 7/b, 7/c, 7/d, 9/2a, 9/2b, 19/3, 32, 33, 34, 35/1, 35/2, 36/4, 37/2, chap. V du titre III, 39, 40, 41, 42, 43, 44, 45, titre
+IV (note), 54/1, 54/2, 58;
+a. : 7/e, chap. III du titre III, 22, 23, 24, 25, 26, 27, 28, 29, 35/3, section I du chap. V du titre III, section II du chap. V du titre III, section III du chap. V du titre III, 49/4
 
 01.01.1995
 22.06.1996
 05.08.1997
 
-28.05.1998
-30.04.1999
+a. ad 5/d : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale et
+les jours fériés du 10.05.1844)
+Modifications :
 
 18.07.1998
 26.06.1999
-
-14.12.2000
-25.01.2002
-
 01.07.2001
 01.02.2003
-
-14.11.2002
-04.04.2003
-18.12.2004
-17.11.2006
 
 01.08.2003
 31.05.2003
 01.01.2005
 27.01.2007
-
-a. ad 5/d : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale et
-les jours fériés du 10.05.1844)
-Modifications :
-1. n.t. : 7/d, 21/2; a. : 21/3, 27/c
-2. n.t. : 3/3, 9, 10/1, 20/1, 35, 41; a. : 36-38
-3. Restructuration partielle de la loi;
-n.t. : 7/b-d, 8-9, 22-31;
-n. : 7/e, ( d. : 32-35
-46-49 et 39-42
-4. a. : 42/2
-5. n. : 32/3, 42/2, 55A;
-n.t. : 30/1, 32/2b-c, 42/1c
-6. n.t. : 8; a. : 16/1
-7. n. : 10A, 11/3, 12/3-4, 17/2, 18A,
-21/1 phr. 2;
-n.t. : 9-10, 11/1-2, 12/2, 13-14, 17/1, 18
-8. n.t. : titre V, 49
-9. n.t. : 9, 12/2 phr. 1, 23, 31, 41, 44/2, 47
-10. n. : 39/5 phr. 2
-11. n.t. : 46, 47, 48
-
-50-53 et 43-46
-
-55-58) 32-45 et 54
+01.02.2008
