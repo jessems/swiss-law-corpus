@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "822.11.1"
 title: "RÈGLEMENT d'application de la loi du 5 juillet 2005 sur l'emploi"
 lang: "fr"
-version: "2007-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/ba6895e9-839b-4a05-b635-177221febebb/html"
+version: "2008-02-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/6f47fe51-42e7-46a3-b4d7-ddf7aa500b1b/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19551"
 format: "portal-html"
 ---
@@ -173,7 +173,7 @@ arrête
 
 ###### Art. 17 Montant des allocations (Art. 29 LEmp)[^9]
 
-<sup>1</sup> Les allocations cantonales d'initiation au travail sont versées mensuellement au bénéficiaire par l'intermédiaire de l'employeur. Elles représentent 60% du salaire normal auquel le travailleur peut prétendre au terme de sa mise au courant.
+<sup>1</sup> Les allocations cantonales d'initiation au travail sont versées mensuellement au bénéficiaire par l'intermédiaire de l'employeur. Elles représentent 80% du salaire normal auquel le travailleur peut prétendre au terme de sa mise au courant.
 
 ###### Art. 18 Prestations cantonales de formation (Art. 30 LEmp)
 
