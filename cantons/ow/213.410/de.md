@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "213.410"
 title: "Verordnung über das Grundbuch"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/65925/de"
+version: "2008-02-01"
+source: "https://www.lexfind.ch/tolv/65927/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12777"
 format: "pdf"
 ---
@@ -195,6 +195,7 @@ Art. 8a9
 Datenübernahme
 
 1
+
 Die Daten des Papiergrundbuches werden fortlaufend ins EDV-Grundbuch
 übertragen und dort nachgeführt.
 2
@@ -325,11 +326,19 @@ Rechnung zu stellen und quartalsweise mit dem Amtsblattverlag
 abzurechnen.20
 Art. 17b21
 
-Zugriff im Abrufverfahren
+Zugriff
+
+1
 
 Der Regierungsrat entscheidet über Art und Umfang des Zugriffs auf Daten
 des Hauptbuches für Grundbuchgeometer, Amtsstellen des Kantons,
 Gemeinden, andere öffentlich-rechtliche Körperschaften und Urkundspersonen.
+2
+
+Er kann im Rahmen der bundesrechtlichen Bestimmungen weiteren
+Personen und Behörden einen direkten oder mittelbaren Zugriff gewähren.
+Er hört dabei zuvor das Grundbuchamt und den Datenschutzbeauftragten
+an.
 Art. 17c22
 
 Datenschutz und Datensicherheit
@@ -352,22 +361,22 @@ periodische Mikroverfilmung sämtlicher Grundbuchblätter und durch
 Einlagerung des Filmgutes gemäss Weisung des Regierungsrates
 sicherzustellen.
 
+Verordnung über das Grundbuch
+
+213.41
+
 III. Übergangs- und Schlussbestimmungen
 Art. 19
-1
 
 Kantonales Grundbuch
+
+1
 
 Bis zur Einführung des eidgenössischen Grundbuches kommt der
 Eintragung in das bisherige kantonale Grundbuch die Grundbuchwirkung im
 Sinne von Art. 48 des Schlusstitels zum ZGB in bezug auf Begründung,
 Übertragung, Abänderung oder Löschung der dinglichen Rechte an
 Grundstücken zu.
-
-Verordnung über das Grundbuch
-
-213.41
-
 2
 
 Die Bestimmungen der eidgenössischen Grundbuchverordnung sind
@@ -378,9 +387,9 @@ Das bisherige kantonale Grundbuch darf bis zur Einführung des
 eidgenössischen Grundbuches in Buch- oder Loseblattform weitergeführt
 werden.24
 4
-
 Im bisherigen kantonalen Grundbuch kann die Übereinstimmung der
 Grundbuch- und Vermessungsparzellen in Umfang und Numerierung fehlen.
+
 Art. 20 bis 2225
 
 Art. 23
@@ -420,6 +429,31 @@ Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.28
 10
 11
 12
+
+LB XVII, 226; geändert durch Nachtrag vom 19. November 1993, vom
+Eidgenössischen Justiz- und Polizeidepartement genehmigt am 21. Dezember 1993, in
+Kraft seit 1. Januar 1994 (LB XXII, 356), Nachtrag vom 11. September 1997, in Kraft
+seit 1. Januar 1998 (LB XXIV, 383), das Gesetz über das Entlastungsprogramm (GAP)
+für den Staatshaushalt vom 2. Dezember 2004, in Kraft seit 1. März 2005, (ABl 2004,
+1486), das Gesetz über die Bereinigung der amtlichen Gesetzessammlung
+(Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (ABl 2007,
+420), und Nachtrag vom 29. November 2007, vom Eidgenössischen Justiz- und
+Polizeidepartement genehmigt am 26. Februar 2008, in Kraft seit 1. Februar 2008
+(ABl 2007, 1972)
+SR 210
+GDB 101
+GDB 210.1
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 6.)
+Aufgehoben durch Nachtrag vom 11. September 1997
+Fassung gemäss Nachtrag vom 11. September 1997
+SR 211.432.1
+Eingefügt durch Nachtrag vom 11. September 1997
+Fassung gemäss Nachtrag vom 11. September 1997
+Fassung gemäss Nachtrag vom 11. September 1997
+Aufgehoben durch Nachtrag vom 11. September 1997
+
+Verordnung über das Grundbuch
+
 13
 14
 15
@@ -432,26 +466,13 @@ Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.28
 22
 23
 24
+25
+26
+27
+28
 
-LB XVII, 226; geändert durch Nachtrag vom 19. November 1993, vom
-Eidgenössischen Justiz- und Polizeidepartement genehmigt am 21. Dezember 1993, in
-Kraft seit 1. Januar 1994 (LB XXII, 356), Nachtrag vom 11. September 1997, in Kraft
-seit 1. Januar 1998 (LB XXIV, 383), das Gesetz über das Entlastungsprogramm (GAP)
-für den Staatshaushalt vom 2. Dezember 2004, in Kraft seit 1. März 2005, (ABl 2004,
-1486), und das Gesetz über die Bereinigung der amtlichen Gesetzessammlung
-(Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (ABl 2007,
-420)
-SR 210
-GDB 101
-GDB 210.1
-Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 6.)
-Aufgehoben durch Nachtrag vom 11. September 1997
-Fassung gemäss Nachtrag vom 11. September 1997
-SR 211.432.1
-Eingefügt durch Nachtrag vom 11. September 1997
-Fassung gemäss Nachtrag vom 11. September 1997
-Fassung gemäss Nachtrag vom 11. September 1997
-Aufgehoben durch Nachtrag vom 11. September 1997
+213.41
+
 Fassung gemäss Nachtrag vom 11. September 1997
 Fassung gemäss Nachtrag vom 11. September 1997
 Fassung gemäss Nachtrag vom 11. September 1997
@@ -462,21 +483,11 @@ Staatshaushalt (Ziff. II. 2.a)
 GDB 213.61
 Eingefügt durch das Gesetz über das Entlastungsprogramm (GAP) für den
 Staatshaushalt (Ziff. II. 2.b)
-Eingefügt durch Nachtrag vom 11. September 1997
+Eingefügt durch Nachtrag vom 29. November 2007
 Eingefügt durch Nachtrag vom 11. September 1997
 Fassung gemäss Nachtrag vom 11. September 1997
 Geändert durch Nachtrag vom 11. September 1997
-
-Verordnung über das Grundbuch
-
-25
-26
-27
-28
-
 Aufgehoben durch Nachtrag vom 11. September 1997
 LB V, 85 und 431, sowie VIII, 383
 Vom Bundesrat am 1. Mai 1980 genehmigt
 Vom Regierungsrat auf 1. Januar 1981 in Kraft gesetzt
-
-213.41
