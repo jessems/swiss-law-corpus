@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "563.100"
 title: "Gesetz über das Gastgewerbe"
 lang: "de"
-version: "2005-06-01"
-source: "https://www.lexfind.ch/tolv/16092/de"
+version: "2008-02-01"
+source: "https://www.lexfind.ch/tolv/16094/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3746"
 format: "pdf"
 ---
@@ -93,7 +93,7 @@ Entzug der Betriebsbewilligung § 28 . . . . . . . . . . . . . . . . . . . . . .
 8
 
 1
-1. 10. 2005 71
+1. 5. 2008 79
 
 563.100
 
@@ -105,7 +105,7 @@ Verbot des Alkoholausschanks § 30 . . . . . . . . . . . . . . . . . . . . . . .
 Schutz Jugendlicher § 31 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Animierverbot § 32 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Alkoholfreie Getränke § 33 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Rauchverbot § 34 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Angebot für Nichtrauchende § 34 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Gästekontrolle § 35 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Allgemeine Öffnungszeiten § 36 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Verlängerte Öffnungszeiten § 37 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -116,18 +116,18 @@ Aufsicht und Kontrolle § 38 . . . . . . . . . . . . . . . . . . . . . . . . . .
 9
 9
 9
-9
 10
 10
 10
 10
+11
 
 vi. gebühren
 Grundsatz und Gebührenrahmen
 
 § 39 . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-10
+11
 
 § 40 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
@@ -141,7 +141,7 @@ Strafen § 41 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 Massnahmen § 42 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 11
-11
+12
 
 vollzugs-, übergangs- und schlussbestimmungen
 Vollzug des Bundesgesetzes über die gebrannten Wasser § 43 . . . . . . . . .
@@ -153,12 +153,12 @@ Wirksamkeit § 48 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 
 2
 
-11
-11
-11
 12
 12
 12
+12
+13
+13
 
 Gastgewerbegesetz
 
@@ -200,7 +200,7 @@ sie einer umfassenden Kontrolle durch die Lebensmittelpolizei unterliegen.
 Das Nähere, insbesondere die maximale Grösse des Bereiches zum
 Konsum der erhältlichen Waren, wird durch Verordnung geregelt.
 3
-1. 10. 2005 71
+1. 5. 2008 79
 
 563.100
 
@@ -294,7 +294,7 @@ den bau- und umweltschutzrechtlichen sowie den feuer-, gesundheits-,
 wirtschafts- und lebensmittelpolizeilichen Vorschriften zu genügen.
 
 5
-1. 10. 2005 71
+1. 5. 2008 79
 
 563.100
 
@@ -372,7 +372,7 @@ Baubewilligung
 der Öffnungszeiten gemäss § 37 ein Baubewilligungsverfahren erfordern, entscheidet die dafür zuständige Behörde.
 
 7
-1. 10. 2005 71
+1. 5. 2008 79
 
 563.100
 
@@ -448,16 +448,31 @@ Alkoholfreie Getränke
 drei verschiedenartige, gängige, alkoholfreie Kaltgetränke, darunter
 mindestens ein ungesüsstes Mineralwasser, preisgünstiger anzubieten
 als das billigste alkoholhaltige Getränk in gleicher Menge.
-Rauchverbot
-§ 34. Soweit es die Betriebsverhältnisse zulassen, ist für Nichtraucherinnen und Nichtraucher eine Zone mit einer genügenden Anzahl von
-Plätzen zu reservieren.
+
 9
-1. 10. 2005 71
+1. 5. 2008 79
 
 563.100
 
 Dienstleistungsgewerbe
 
+Angebot für Nichtrauchende1)
+§ 34.1) Soweit es die Betriebsverhältnisse zulassen, sind für Nichtraucherinnen und Nichtraucher Bereiche mit einer genügenden Anzahl
+von Plätzen in separaten Räumen oder Nichtraucherzonen zu reservieren.
+2
+Die Fachverbände sorgen für ein ausreichendes Angebot für Nichtrauchende in den diesem Gesetz unterstellten Betrieben.
+3
+Auf Angebote für Nichtrauchende soll am Eingang des jeweiligen
+Betriebs deutlich hingewiesen werden. Diese sollen insbesondere umfassen:
+a) bei mehr als einem Gastraum mindestens einer von diesen, welcher für Nichtrauchende eingerichtet ist;
+b) Zonen für Nichtrauchende, welche als solche bezeichnet und von
+Zonen für Rauchende baulich und technisch klar abgegrenzt und
+mit einer guten Lüftung mit Zu- und Abluft ausgerüstet sind.
+4
+Gasträume, in denen geraucht wird, sollen über eine Lüftung gemäss
+Abs. 3 verfügen.
+5
+Das Nähere wird durch Verordnung geregelt.
 Gästekontrolle
 § 35. Die Beherbergungsbetriebe sind verpflichtet, für ihre Gäste
 einen Meldeschein vollständig und wahrheitsgetreu auszufüllen oder
@@ -477,6 +492,18 @@ Verlängerte Öffnungszeiten
 beantragt, so entscheidet unter Vorbehalt einer erforderlichen Baubewilligung nach § 24 darüber die Fachstelle für Umweltschutzfragen.
 2
 Für das Bewilligungsverfahren gelten §§ 22–26 sinngemäss.
+
+1)
+
+§ 34 samt Titel in der Fassung des GRB vom 18. 10. 2006 (wirksam seit 1. 2.
+2008; Ratschlag Nr. 06.1045.01, Kommissionsbericht Nr. 06.1045.02).
+
+10
+
+Gastgewerbegesetz
+
+563.100
+
 Aufsicht und Kontrolle
 § 38. Den zuständigen Behörden sowie der Polizei ist zur Ausübung
 ihrer Aufsichts- und Kontrollfunktionen der Zutritt zu allen Räumlichkeiten des Betriebs jederzeit zu gestatten.
@@ -493,12 +520,6 @@ Fr. 6 000.–
 3
 Das Nähere wird durch Verordnung geregelt.
 
-10
-
-Gastgewerbegesetz
-
-563.100
-
 VII. Rechtspflege
 Rechtsmittel
 § 40. Das Rechtsmittelverfahren gegen auf dieses Gesetz und seine
@@ -512,6 +533,14 @@ Strafen
 oder Busse bestraft.
 2
 Art. 6 und 7 des Bundesgesetzes über das Verwaltungsstrafrecht finden auf Zuwiderhandlungen nach diesem Gesetz sinngemäss Anwendung.
+
+11
+1. 5. 2008 79
+
+563.100
+
+Dienstleistungsgewerbe
+
 Massnahmen
 § 42. Massnahmen können jederzeit und unabhängig vom Ausgang
 eines allfälligen Strafverfahrens durch die Bewilligungsbehörde verfügt werden.
@@ -528,13 +557,6 @@ Ausführungsbestimmungen
 
 Hängige Verfahren
 § 45. Mit Wirksamkeit dieses Gesetzes werden alle hängigen Verfahren nach neuem Recht beurteilt.
-11
-1. 10. 2005 71
-
-563.100
-
-Dienstleistungsgewerbe
-
 Anpassung der bestehenden Rechtsverhältnisse
 § 46. Inhaberinnen oder Inhaber altrechtlicher Bewilligungen, welche die baulichen und betrieblichen sowie die persönlichen Voraussetzungen dieses Gesetzes nicht erfüllen, oder deren Betriebe über Öffnungszeiten verfügen, die § 12 oder § 36 widersprechen, haben innert
 einem Jahr ein neues Gesuch nach §§ 22 ff. beziehungsweise nach § 37
@@ -543,25 +565,33 @@ einzureichen.
 Altrechtliche Bewilligungen, welche innert einem Jahr nach Wirksamkeit dieses Gesetzes gemäss Absatz 1 nicht angepasst wurden, fallen dahin.
 3
 In begründeten Fällen können die Fristen gemäss Absatz 1 und Absatz 2 angemessen verlängert werden.
+
+12
+
+Gastgewerbegesetz
+
+563.100
+
 Aufhebung oder Änderung bisherigen Rechts
 § 47. Mit Wirksamkeit dieses Gesetzes sind folgende Vorschriften
 aufgehoben:
 a) das Gesetz über das Gastgewerbe und den Handel mit alkoholischen Getränken vom 7. Januar 1988 (Wirtschaftsgesetz);
 b) die Verordnung zum Wirtschaftsgesetz vom 8. November 1988.
 2
-Das kantonale Übertretungsstrafgesetz vom 15. Juni 19781) wird auf
+Das kantonale Übertretungsstrafgesetz vom 15. Juni 19782) wird auf
 den gleichen Zeitpunkt wie folgt geändert: Die §§ 34 und 72 werden
 aufgehoben.
 Wirksamkeit
-§ 48. Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum2). Nach Eintritt der Rechtskraft bestimmt der Regierungsrat den
-Zeitpunkt der Wirksamkeit.3)
+§ 48. Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum3). Nach Eintritt der Rechtskraft bestimmt der Regierungsrat den
+Zeitpunkt der Wirksamkeit.4)
 
-1)
+2)
 
 SG 253.100.
 Angenommen in der Volksabstimmung vom 27. 2. 2005.
-3)
+4)
 Wirksam seit. 1. 6. 2005.
-2)
+3)
 
-12
+13
+1. 5. 2008 79
