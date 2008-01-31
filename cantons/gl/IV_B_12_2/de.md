@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/12/2"
 title: "Verordnung über die Förderangebote"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/36633/de"
+version: "2008-02-01"
+source: "https://www.lexfind.ch/tolv/36636/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7297"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Glarus
 IV B/12/2
 
 Verordnung über die Förderangebote
-(Vom 11. Juni 2002)
+(Vom 11. Juni 2002; in Kraft bis 31. Juli 2011)
 
 Der Regierungsrat,
 gestützt auf die Artikel 48, 49 und 50 des Gesetzes vom 6. Mai 2001 über
@@ -56,7 +56,7 @@ Die Schulgemeinden haben bei Bedarf
 (Legasthenie- und Diskalkulietherapie, Stützunterricht) und
 1) GS IV B/1/3
 
-7. 5. 2006 – 30/31
+1. 7. 2010 – 35
 
 1
 
@@ -82,23 +82,24 @@ Anmeldung
 1 Die Erziehungsberechtigten, die Lehrperson oder ein Arzt/eine Ärztin
 können Lernende, bei denen ein Förderangebot angezeigt ist, nach gegenseitiger Rücksprache zur Abklärung beim Schulpsychologischen Dienst
 anmelden.
-2
-Die Erziehungsberechtigten, die Lehrperson oder ein Arzt/eine Ärztin
+2 Die Erziehungsberechtigten, die Lehrperson oder ein Arzt/eine Ärztin
 können ein sprachauffälliges Kind nach gegenseitiger Rücksprache zur
 Abklärung beim Logopädischen Dienst anmelden.
 
-Art. 5
+Art. 5*
 Aufnahmeentscheid
-1 Über die Aufnahme in ein Förderangebot entscheidet die zuständige
+1
+Über die Aufnahme in ein Förderangebot entscheidet die zuständige
 Schulbehörde aufgrund des Antrages des Schulpsychologischen Dienstes.
+Bei Schulen mit heilpädagogischer Schülerhilfe entscheidet die Schulbehörde aufgrund des Antrages der Heilpädagogischen Fachperson. Der
+Schulpsychologische Dienst kann beigezogen werden.
 2 Dem Schulpsychologischen Dienst liegt ein Bericht der Klassenlehrperson
 vor.
 3
 Bei medizinischen Anliegen ist ein Bericht eines Arztes/einer Ärztin einzuholen.
 4 Über die Aufnahme in den Sprachheilkindergarten entscheidet die zuständige Schulbehörde auf Antrag des Logopädischen Dienstes.
 5 Bei der vorzeitigen Einschulung entscheidet die Schulbehörde gemäss
-Artikel 43 Absatz 2 des Bildungsgesetzes auf schriftliches Gesuch der Erziehungsberechtigten und nach Beizug der Kindergartenlehrperson. In diesem
-Fall muss der Schulpsychologische Dienst nicht zwingend beigezogen werden.
+Artikel 43 Absatz 2 des Bildungsgesetzes auf schriftliches Gesuch der Erzie-
 
 2
 
@@ -106,6 +107,8 @@ Förderangebote – V
 
 IV B/12/2
 
+hungsberechtigten und nach Beizug der Kindergartenlehrperson. In diesem
+Fall muss der Schulpsychologische Dienst nicht zwingend beigezogen werden.
 Art. 6
 Durchführung
 Die Förderlektionen ausserhalb des Klassenverbandes erfolgen nach Rücksprache mit allen Beteiligten während oder ausserhalb der ordentlichen
@@ -123,9 +126,9 @@ Beizug der Lehrperson des Sprachheilkindergartens.
 Art. 9
 Kosten
 1 Die Kosten für die Förderangebote übernehmen die Schulgemeinden und
+
 der Kanton je hälftig gemäss Artikel 111 Absatz 1 Buchstabe a des Bildungsgesetzes.
-2
-Die Erziehungsberechtigten haben keine Beiträge zu leisten.
+2 Die Erziehungsberechtigten haben keine Beiträge zu leisten.
 3
 Sie können jedoch an den Kosten der Förderangebote beteiligt werden,
 sofern sie Abklärungen, Massnahmen oder Dienstleistungen wünschen,
@@ -138,10 +141,7 @@ Ausbildung
 
 schreib- und/oder Rechenschwäche werden von Legasthenie- und Diskalkulietherapeutinnen/-therapeuten, Heilpädagoginnen/Heilpädagogen oder
 Stützlehrpersonen erteilt.
-2
-Heilpädagogische Schülerhilfe wird von Heilpädagoginnen/Heilpädagogen
-erteilt.
-LG 7. 5. 2006 – 30/31
+1. 7. 2008 – 33
 
 3
 
@@ -149,26 +149,29 @@ IV B/12/2
 
 Förderangebote – V
 
-3 Der Sprachheilkindergarten wird von einer Sprachheilkindergartenlehrper-
+2 Heilpädagogische Schülerhilfe wird von Heilpädagoginnen/Heilpädagogen
 
-son geführt, welche über eine anerkannte Ausbildung zur Kindergartenlehrperson mit Weiterbildung zur Lehrperson für den Sprachheilkindergarten,
+erteilt.
+3
+Der Sprachheilkindergarten wird von einer Sprachheilkindergartenlehrperson geführt, welche über eine anerkannte Ausbildung zur Kindergartenlehrperson mit Weiterbildung zur Lehrperson für den Sprachheilkindergarten,
 zur Logopädin/zum Logopäden oder zur Heilpädagogin/zum Heilpädagogen
 verfügt.
 4
 Die Lehrpersonen verfügen über einen vom Departement anerkannten
 Fähigkeitsausweis für die zu unterrichtende Stufe.
-5 Das Departement entscheidet über die Anerkennung gleichwertiger
+5
+Das Departement entscheidet über die Anerkennung gleichwertiger
 Diplome oder über die Zulassung weiterer Personen.
 Art. 11
 Weiterbildung
 Die Organisation und die Durchführung obliegen der kantonalen Lehrerinnen- und Lehrerweiterbildung.
 Art. 12
 Zusammenarbeit
-1 Um die Bildungsziele zu erreichen, arbeiten Erziehungsberechtigte, Lehrpersonen, Therapeutinnen und Therapeuten, Lernende, Schulbehörden und
+1
+Um die Bildungsziele zu erreichen, arbeiten Erziehungsberechtigte, Lehrpersonen, Therapeutinnen und Therapeuten, Lernende, Schulbehörden und
 Fachstellen zusammen.
 2 Eine Vertretung der Lehrpersonen für Förderangebote nimmt an der Teamsitzung bzw. am Konvent teil.
-3
-Fehlen die Unterstützung der Erziehungsberechtigten und die willige
+3 Fehlen die Unterstützung der Erziehungsberechtigten und die willige
 Mitarbeit der Lernenden, können die Schulbehörden das Förderangebot
 beenden.
 
@@ -198,10 +201,12 @@ gemäss der Pensenpoolregelung zur Verfügung.
 Art. 16
 Inkrafttreten
 Diese Verordnung tritt auf den 1. August 2002 in Kraft.
-Änderung der Verordnung:
+Änderungen der Verordnung:
 Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
 (GS II A/3/2): Art. 3 Abs. 5, 9 Abs. 3, 10 Abs. 4 und 5 in Kraft ab LG 2006
+RR 15. Jan. 2008 (SBE 10. Bd. Heft 7 S. 437)
+Art. 5 Abs. 1 in Kraft ab 1. Februar 2008
 
-7. 5. 2006 – 30/31
+1. 7. 2008 – 33
 
 5
