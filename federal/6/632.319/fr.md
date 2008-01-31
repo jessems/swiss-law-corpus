@@ -4,8 +4,8 @@ sr: "632.319"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695"
 title: "Ordonnance du 27 juin 1995 sur les droits de douane applicables aux marchandises dans le trafic avec les États partenaires de libre-échange (excepté les États membres de l'UE et de l'AELE) (Ordonnance sur le libre-échange 2)"
 lang: "fr"
-version: "2007-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20070801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20070801-fr-pdf-a.pdf"
+version: "2008-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20080201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20080201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ dans le trafic avec des partenaires de libre-échange
 (exceptées la Communauté européenne et l’Association
 européenne de libre-échange)
 (Ordonnance sur le libre-échange 2)1
-du 27 juin 1995 (Etat le 1er août 2007)
+du 27 juin 1995 (Etat le 1er février 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 3 de la loi fédérale du 25 juin 1982 sur les mesures économiques
@@ -48,7 +48,7 @@ pour les produits agricoles et les autres marchandises destinées à l’aliment
 
 RO 1995 2695
 1
-Nouvelle teneur selon le ch. I de l'O du 4 juillet 2007 (RO 2007 3483).
+Nouvelle teneur selon le ch. I de l’O du 4 juillet 2007 (RO 2007 3483).
 2
 RS 946.201
 3
@@ -56,9 +56,9 @@ RS 631.0
 4
 RS 632.10
 5
-Nouvelle teneur selon le ch. I de l'O du 4 juillet 2007 (RO 2007 3483).
+Nouvelle teneur selon le ch. I de l’O du 4 juillet 2007 (RO 2007 3483).
 6
-Nouvelle teneur selon le ch. I de l'O du 4 juillet 2007 (RO 2007 3483). Pour l’Union
+Nouvelle teneur selon le ch. I de l’O du 4 juillet 2007 (RO 2007 3483). Pour l’Union
 douanière d’Afrique australe, la date d’entrée en vigueur est fixée ultérieurement.
 
 1
@@ -130,8 +130,8 @@ Nouvelle teneur selon le ch. 20 de l’annexe 4 à l’O du 1er nov. 2006 sur le
 en vigueur depuis le 1er mai 2007 (RS 631.01).
 Abrogé par le ch. I de l’O du 1er fév. 2006, avec effet depuis le 15 mars 2006
 (RO 2006 795).
-Nouvelle teneur selon le ch. I de l'O du 4 juillet 2007 (RO 2007 3483).
-Nouvelle teneur selon le ch. I de l'O du 4 juillet 2007 (RO 2007 3483).
+Nouvelle teneur selon le ch. I de l’O du 4 juillet 2007 (RO 2007 3483).
+Nouvelle teneur selon le ch. I de l’O du 4 juillet 2007 (RO 2007 3483).
 
 Ordonnance sur le libre-échange 2
 
@@ -196,7 +196,7 @@ d.
 l’ordonnance du 31 mars 199322 sur les droits de douane applicables aux
 marchandises dans le trafic avec les Etats Baltes (Estonie, Lettonie, Lituanie);
 
-Nouvelle teneur selon le ch. I de l'O du 4 juillet 2007 (RO 2007 3483).
+Nouvelle teneur selon le ch. I de l’O du 4 juillet 2007 (RO 2007 3483).
 Introduit par le ch. III 1 de l’O du 18 août 2004 (RO 2004 4599). Nouvelle teneur selon le
 ch. 20 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le
 1er mai 2007 (RS 631.01).
@@ -314,7 +314,7 @@ de Macédoine relatif au commerce des produits agricoles34,
 33
 34
 
-Nouvelle teneur selon le ch. II al. 1 de l'O du 4 juillet 2007 (RO 2007 3483).
+Nouvelle teneur selon le ch. II al. 1 de l’O du 4 juillet 2007 (RO 2007 3483).
 RS 0.632.317.631
 RS 0.632.314.491
 RS 0.632.313.141
@@ -428,7 +428,7 @@ d’Egypte48.
 
 RS 0.632.311.181; FF 2007 971
 RS 0.632.311.181.1; FF 2007 991
-RS 0.632.313.211. Pas encore publié.
+RS 0.632.313.211
 RS 0.632.313.211.1. Pas encore publié.
 
 7
@@ -561,7 +561,7 @@ SACU
 CL, KR
 SACU
 
-Nouvelle teneur selon le ch. II al. 1 de l'O du 4 juillet 2007 (RO 2007 3483).
+Nouvelle teneur selon le ch. I de l’O du 16 janv. 2008 (RO 2008 203).
 autres que les lapins
 
 632.319
@@ -933,6 +933,8 @@ em
 em
 em
 em
+em
+em
 20.50
 19.50
 
@@ -942,20 +944,20 @@ em
 90 61
 90 72
 90 79
+0405. 20 11
+20 91
 0406. 10 10
 10 20
 10 90
 20 10
 20 90
 30 90
-90 91/90 99
 
 256.—
 279.—
 392.—
 299.—
 426.—
-exempt
 
 15.—
 
@@ -979,14 +981,16 @@ CL, TN, KR, LB, SACU, EG
 KR, SACU
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB,
 SACU, EG
-TR, IL, MA, PS, MK, JO, SG, CL, TN, LB
-KR, SACU, EG
-KR, SACU, EG
-KR, SACU, EG
-KR, SACU, EG
-KR, SACU, EG
-KR, SACU, EG
-KR, SACU, EG
+IL, MA, PS, MK, JO, CL, TN, LB
+KR, SACU, EG, SG, TR
+KR, SACU, EG, SG, TR
+KR, SACU, EG, SG, TR
+KR, SACU, EG, SG, TR
+KR, SACU, EG, SG, TR
+KR, SACU, EG, SG, TR
+KR, SACU, EG, SG, TR
+TR
+TR
 HR
 LB, SACU
 HR
@@ -999,7 +1003,6 @@ HR
 SACU
 HR
 LB, SACU
-SACU[62]
 
 [54]
 [55]
@@ -1035,14 +1038,14 @@ Pays bénéficiaires (code ISO 2, resp. sigle)
 applicableTaux normal
 moins
 
+90 91/90 99
 0407. 00 10
-
 0408. 91 10
 99 10
 
+exempt
 47.—
 exempt
-
 239.—
 71.—
 
@@ -1065,6 +1068,7 @@ exempt
 0510. 00 00
 0511. 10 10
 91 90
+99 80
 
 [62]
 [63]
@@ -1097,17 +1101,24 @@ exempt
 exempt
 exempt
 exempt
+exempt
 
 75%
 3.—
+16.—
+8.—
+5.—
+12.—
 
+–.50
+
+10.—
+
+SACU[62]
 EG[62]
 MK, MX
 JO, CL, KR, LB, SACU
 MX[63]
-
-16.—
-
 MX[64]
 CL, KR[64], SACU
 MX[64]
@@ -1137,15 +1148,8 @@ KR
 TR, IL, MX, SG, KR, SACU, EG
 TR, IL, MX, SG, CL, KR, SACU, EG
 TR, IL, CL, KR, SACU
-TR, IL, MX, CL, KR, SACU
-
-8.—
-5.—
-12.—
-
-–.50
-
-10.—
+TR, IL, MX, CL, KR, SACU, SG
+TR, IL, MX, SG, CL[68], KR, SACU, EG[69]
 
 destinés à la consommation directe, dans les limites d’un contingent tarifaire annuel de
 200 t (positions tarifaires 0406.9091 et 9099)
@@ -1169,7 +1173,6 @@ Pays bénéficiaires (code ISO 2, resp. sigle)
 applicableTaux normal
 moins
 
-99 80
 0601. 10 10
 10 90
 20 10
@@ -1207,7 +1210,6 @@ exempt
 exempt
 exempt
 exempt
-exempt
 3.80
 3.80
 
@@ -1228,8 +1230,10 @@ exempt
 exempt
 
 12 30
+13 10
 
 exempt
+20.—
 
 17.—
 1.40
@@ -1253,7 +1257,6 @@ exempt
 
 12.50
 
-TR, IL, MX, SG, CL[68], KR, SACU, EG[69]
 MK, JO, CL, KR, SACU, EG
 TR, IL, MK, MX, JO, SG, CL, KR, SACU, EG
 CL, KR, SACU, EG
@@ -1295,6 +1298,7 @@ MX, KR, SACU, EG
 TR, IL, MA, PS, MK, MX, JO, CL, TN, KR,
 LB, SACU, EG
 MX, JO, SACU, EG
+TR, IL, MA, PS, MK, JO, CL, TN, KR, LB,
 
 [68]
 [69]
@@ -1321,10 +1325,6 @@ Pays bénéficiaires (code ISO 2, resp. sigle)
 
 applicableTaux normal
 moins
-
-13 10
-
-20.—
 
 14 10
 
@@ -1416,7 +1416,6 @@ exempt
 3.—
 6.—
 
-TR, IL, MA, PS, MK, JO, CL, TN, KR, LB,
 SACU, EG
 MX
 SG[73]
@@ -1460,6 +1459,7 @@ TN, KR, LB, SACU, EG
 (TR, IL)[76], MA, PS, MK, MX, HR, JO, CL,
 TN, KR, LB, SACU, EG
 (TR, IL)[76], MA, PS, MK, MX, HR, JO, CL,
+TN, KR, LB, SACU, EG
 
 orchidées spp. Dendrobiums, Mokaras, Aratheas et Oncidiums
 dans les limites d’un contingent tarifaire annuel de 1500 t
@@ -1566,12 +1566,13 @@ exempt
 
 90 61
 
+exempt
+
 [77]
 [78]
 
 5.—
 
-TN, KR, LB, SACU, EG
 MA, MK, MX, HR, JO, SG, CL, KR, LB,
 SACU
 TR, IL, MA, MK, MX, HR, JO, CL, KR, LB,
@@ -1617,6 +1618,7 @@ IL, MA, PS, MK, HR, JO, CL, KR, LB, SACU
 EG
 IL[78], MA, PS, MK, HR, JO, CL, KR, LB,
 SACU
+EG
 
 1.11–30.11
 1.1–1.3/10.4–31.5
@@ -1665,7 +1667,6 @@ moins
 
 16
 
-exempt
 5.—
 exempt
 5.—
@@ -1709,6 +1710,7 @@ exempt
 2.—
 exempt
 3.50
+exempt
 
 1.3–31.3/1.11–31.12
 
@@ -1718,7 +1720,6 @@ exempt
 
 2.10
 
-EG
 MA, JO, CL, KR, LB, SACU
 EG
 MA, JO, CL, KR, LB, SACU
@@ -1765,6 +1766,7 @@ EG
 MA, JO, CL, KR, SACU
 EG
 MA, JO, CL, KR, SACU
+EG
 
 632.319
 
@@ -1779,10 +1781,11 @@ Pays bénéficiaires (code ISO 2, resp. sigle)
 applicableTaux normal
 moins
 
+90 30/90 31
+
 90 90
 0707. 00 10/00 11
 
-exempt
 5.—
 exempt
 5.—
@@ -1799,13 +1802,20 @@ exempt
 exempt
 5.—
 
-90 30/90 31
+00 30/00 31
+
+exempt
+5.—
+
+00 40/00 41
+
+exempt
+5.—
+
 90 40/90 41
 90 50/90 51
 90 60/90 61
 
-00 30/00 31
-00 40/00 41
 00 50
 
 20 10
@@ -1848,10 +1858,6 @@ exempt
 
 exempt
 
-20 98
-
-exempt
-
 0708. 10 10
 10 11
 10 20
@@ -1861,14 +1867,9 @@ exempt
 [81]
 
 exempt
-5.—
-exempt
-5.—
-exempt
 
 5.—
 
-EG
 MA, JO, CL, KR, SACU
 EG
 MA, JO, CL, KR, SACU
@@ -1884,9 +1885,11 @@ EG
 TR, IL, MA, PS, MK, MX, HR, JO, CL, TN,
 KR, LB, SACU
 EG
-TR, IL, MA, PS, MK, MX, HR, JO, TN, KR, LB
+TR, IL, MA, PS, MK, MX, HR, JO, TN, KR,
+LB
 EG
-TR, IL, MA, PS, MK, MX, HR, JO, TN, KR, LB
+TR, IL, MA, PS, MK, MX, HR, JO, TN, KR,
+LB
 EG
 TR, IL, MA, MK, HR
 JO, KR, LB
@@ -1913,7 +1916,6 @@ SACU, EG
 SACU, EG
 (TR, IL)[80], MA, PS, MK, JO, CL, KR, LB,
 SACU, EG
-(TR, IL)[81], MA, PS, MK, JO, CL, KR, LB,
 
 16.11–31.3
 1.11–15.11
@@ -1933,6 +1935,7 @@ Pays bénéficiaires (code ISO 2, resp. sigle)
 applicableTaux normal
 moins
 
+20 98
 90 10
 90 80
 90 81
@@ -1941,6 +1944,11 @@ moins
 20 90
 
 30 10
+
+3.50
+2.50
+exempt
+exempt
 
 51 00
 59 00
@@ -1973,10 +1981,12 @@ exempt
 
 18
 
-3.50
-2.50
+exempt
+5.—
 exempt
 exempt
+exempt
+
 5.—
 5.—
 5.—
@@ -1996,10 +2006,6 @@ exempt
 [84]
 [85]
 
-exempt
-5.—
-exempt
-exempt
 exempt
 
 3.50
@@ -2024,6 +2030,7 @@ cresson de fontaine
 
 5.—
 
+(TR, IL)[81], MA, PS, MK, JO, CL, KR, LB,
 SACU, EG
 (TR, IL)[76], MA
 (TR, IL)[76], MA, CL, TN, KR, LB, SACU, EG
@@ -2174,7 +2181,7 @@ SACU, EG
 MA, MX, JO, TN[92], KR, LB, EG
 TR, KR, LB, SACU, EG
 TR, KR, LB, SACU, EG
-TR, KR, SACU, EG
+TR, KR, SACU, EG, SG
 TR, IL, MA, MX, JO, SG, CL, KR, LB, SACU,
 EG
 (TR, IL, PS, JO) [93], (MA, EG)[93] + [94], KR[94]
@@ -2287,18 +2294,13 @@ exempt
 90 10
 90 90
 
-–.60
-
-0801. 11 00/32 00
-
-exempt
-exempt
-
 [99]
 
 20
 
 maïs doux
+
+–.60
 
 2.25
 2.25
@@ -2365,8 +2367,6 @@ TR, IL
 MA
 TR, IL
 MA
-CL, KR, LB, SACU, EG
-TR, IL, MX, SG, CL, KR, LB, SACU
 
 632.319
 
@@ -2381,8 +2381,11 @@ Pays bénéficiaires (code ISO 2, resp. sigle)
 applicableTaux normal
 moins
 
+0801. 11 00/32 00
 0802. 11 00
 
+exempt
+exempt
 exempt
 
 12 00
@@ -2407,15 +2410,6 @@ exempt
 
 exempt
 
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-
 20 10
 
 exempt
@@ -2436,6 +2430,14 @@ exempt
 20 00
 40 00
 
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
 exempt
 exempt
 
@@ -2467,6 +2469,8 @@ exempt
 5.—
 1.50
 
+CL, KR, LB, SACU, EG
+TR, IL, MX, SG, CL, KR, LB, SACU
 TR, IL, MA[100], PS, MX, CL, TN, KR, LB,
 SACU
 TR, IL, MA[100], PS, MX, CL, TN, KR, LB,
@@ -2489,8 +2493,8 @@ TR, IL, MA, MX, JO, SG, CL, TN, KR, LB,
 SACU, EG
 TR, IL, MA, MX, HR, JO, SG, CL, KR, LB,
 SACU, EG
-TR, MA, MX, HR, JO, SG, CL, KR, LB, SACU,
-EG
+TR, MA, MX, HR, JO, SG, CL, KR, LB,
+SACU, EG
 TR, IL, MX, SG, CL, KR, LB, SACU, EG
 TR, IL, MA, MX, SG, CL, KR, LB, SACU, EG
 TR, IL, MX, JO, SG, CL, KR, LB, SACU, EG
@@ -2514,9 +2518,6 @@ EG[107]
 [101] dans les limites d’un contingent tarifaire annuel de 100 t (positions tarifaires 0802.2190 et
 
 0802.2290)
-
-[102] 1.5–14.7
-[103] 1.3–31.5
 
 21
 
@@ -2606,11 +2607,7 @@ exempt
 20 30
 40 00
 50 00
-60 00
-90 92
 
-exempt
-exempt
 exempt
 exempt
 exempt
@@ -2670,9 +2667,9 @@ MA, MK, MX, CL, KR, SACU
 MA, MK, MX, CL, KR, SACU
 MA, MX, SG, CL, KR, LB, SACU
 MA, MX, HR, CL, KR, LB, SACU
-TR, IL, MA, MK, MX, SG, CL, KR, LB, SACU
-TR, IL, MA, MK, MX, SG, CL, TN, KR, LB,
 
+[102] 1.5–14.7
+[103] 1.3–31.5
 [104] 1.1–30.6 dans les limites d’un contingent tarifaire annuel de 1000 t
 [105] 1.12–31.5 dans les limites d’un contingent tarifaire annuel de 5000 t
 [106] 1.1–30.6 dans les limites d’un contingent tarifaire annuel de 1500 t
@@ -2695,6 +2692,12 @@ Pays bénéficiaires (code ISO 2, resp. sigle)
 
 applicableTaux normal
 moins
+
+60 00
+90 92
+
+exempt
+exempt
 
 90 93/90 94
 
@@ -2747,7 +2750,6 @@ exempt
 exempt
 exempt
 exempt
-2.—
 
 5.—
 5.—
@@ -2765,6 +2767,8 @@ exempt
 8.—
 8.—
 
+TR, IL, MA, MK, MX, SG, CL, KR, LB, SACU
+TR, IL, MA, MK, MX, SG, CL, TN, KR, LB,
 SACU
 MA, MK, MX, SG, CL, SACU
 KR, LB
@@ -2788,8 +2792,8 @@ TR, IL, MA, MX, SG, CL, KR, SACU, EG
 (IL, TN)[114], MA[114] + [115], MX
 (CL, SACU, EG)[113]
 (CL, KR, SACU, EG)[116]
-TR, IL, MA, MK, MX, SG, CL, TN, LB, SACU,
-EG
+TR, IL, MA, MK, MX, SG, CL, TN, LB,
+SACU, EG
 MA, MX, SG, CL, KR, LB, SACU, EG
 MA, MX, SG, CL, KR, LB, SACU, EG
 MK
@@ -2801,12 +2805,11 @@ MX, SG, CL, KR, LB, SACU, EG
 (TR, IL)[117]
 (TR, IL, MK)[117]
 KR[118]
-(KR, LB, SACU, EG)[117]
 
 [109] kakis, grenades
 [110] grenades
 [111] pour la mise en œuvre industrielle, sans addition de sucre ou d’autres édulcorants
-[112] non destinées à la mise en œuvre industrielle ou, avec addition de sucre ou d’autres
+[112] non destinées à la mise en œuvre industrielle, ou avec addition de sucre ou d’autres
 
 édulcorants
 
@@ -2815,7 +2818,6 @@ KR[118]
 [115] framboises, groseilles à grappes
 [116] autres que les fraises
 [117] de fruits tropicaux
-[118] kakis
 
 23
 
@@ -2841,6 +2843,7 @@ moins
 21 00
 22 00
 
+2.—
 1.—
 
 1.—
@@ -2885,11 +2888,7 @@ exempt
 30 00
 40 00
 50 00
-0910. 10 00
-20 00
 
-exempt
-exempt
 exempt
 exempt
 exempt
@@ -2910,6 +2909,7 @@ exempt
 90 19
 90 20
 
+[118] kakis
 [119] contenant des fruits tropicaux
 
 24
@@ -2923,6 +2923,7 @@ exempt
 35.—
 35.—
 
+(KR, LB, SACU, EG)[117]
 MK
 (KR, LB, SACU, EG)[119]
 (TR, IL)[119]
@@ -2930,20 +2931,20 @@ MK
 MK
 (KR, LB, SACU, EG)[119]
 TR, IL, MA, MX, JO, SG, CL, TN, KR, SACU
-MX, KR, LB, SACU, EG
-TR, IL
-MX, KR, LB, SACU, EG
-TR, IL
+MX, KR, LB, SACU, EG, SG, TR
+IL
+MX, KR, LB, SACU, EG, SG, TR
+IL
 LB
-KR, SACU, EG
-TR, IL
+KR, SACU, EG, SG, TR
+IL
 LB
-KR, SACU, EG
-KR, SACU, EG
-MX, KR, LB, SACU, EG
-KR, SACU, EG
+KR, SACU, EG, SG, TR
+KR, SACU, EG, SG, TR
+MX, KR, LB, SACU, EG, SG, TR
+KR, SACU, EG, SG, TR
 LB
-MX, SG, CL, KR, LB, SACU, EG
+MX, SG, CL, KR, LB, SACU, EG, TR
 MX, SG, CL, TR, KR, LB, SACU
 TR, IL, MX, JO, SG, CL, KR, LB, SACU, EG
 TR, IL, MA, MK, MX, JO, SG, CL, KR, LB,
@@ -2965,8 +2966,6 @@ TR, IL, MA, MX, SG, KR, LB, SACU, EG
 TR, IL, MX, SG, CL, KR, LB, SACU, EG
 TR, IL, MX, SG, CL, KR, LB, SACU, EG
 TR, IL, MX, SG, CL, KR, LB, SACU, EG
-TR, IL, CL, KR, LB, SACU, EG
-TR, IL, MA, KR, LB, SACU, EG
 
 632.319
 
@@ -2981,15 +2980,15 @@ Pays bénéficiaires (code ISO 2, resp. sigle)
 applicableTaux normal
 moins
 
+0910. 10 00
+20 00
 30 00
-
-exempt
-
-TR, IL, KR, LB, SACU, EG
-
 91 00
 99 00
 
+exempt
+exempt
+exempt
 exempt
 exempt
 
@@ -3034,7 +3033,43 @@ exempt
 exempt
 exempt
 exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
 
+–.60
+–.60
+–.60
+–.60
+3.—
+3.—
+3.—
+3.—
+
+–.50
+–.50
+exempt
+exempt
+exempt
+
+1.—
+
+TR, IL, CL, KR, LB, SACU, EG
+TR, IL, MA, KR, LB, SACU, EG
+TR, IL, KR, LB, SACU, EG
 TR, IL, CL[120], KR, LB, SACU, EG
 TR, IL, (MA, MX, JO, SG) [121], CL, KR, LB,
 SACU, EG
@@ -3074,52 +3109,17 @@ TR, IL
 TR, IL, KR, SACU
 TR[122], IL[123], KR, LB, SACU
 
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-
-–.60
-–.60
-–.60
-–.60
-3.—
-3.—
-3.—
-3.—
-
-–.50
-–.50
-exempt
-exempt
-exempt
-
-1.—
-
 [120] curry
 [121] thym; feuilles de laurier
 [122] farine de bananes; de noisettes
-[123] farine de bananes
 
 25
 
 632.319
 
-N° du tarif
-
 Régime tarifaire AELE
+
+N° du tarif
 
 Taux préférentiels
 
@@ -3158,6 +3158,12 @@ moins
 exempt
 exempt
 exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
 
 20 91
 20 99
@@ -3190,28 +3196,10 @@ exempt
 
 exempt
 
-91 18/91 19
-99 27/99 29
-
-exempt
-
-99 37/99 39
-
-exempt
-
-99 47/99 49
-
-exempt
+[123] farine de bananes
 
 26
 
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-
 5.—
 5.—
 5.—
@@ -3239,10 +3227,6 @@ exempt
 –.10
 exempt
 
-–.10
-–.10
-–.10
-–.10
 –.10
 –.10
 –.10
@@ -3294,13 +3278,6 @@ MA, MX, SG
 KR, LB, SACU
 KR, LB, SACU
 TR, IL
-KR, LB, SACU
-KR, LB, SACU
-TR, IL
-KR, LB, SACU
-TR, IL
-KR, LB, SACU
-TR, IL
 
 632.319
 
@@ -3315,13 +3292,28 @@ Pays bénéficiaires (code ISO 2, resp. sigle)
 applicableTaux normal
 moins
 
+91 18/91 19
+99 27/99 29
+
+exempt
+
+99 37/99 39
+
+exempt
+
+99 47/99 49
+
+exempt
+
 99 57/99 59
 99 98/99 99
+
+exempt
+
 1208. 10 90
 90 10
 90 90
 
-exempt
 exempt
 
 1209. 10 90
@@ -3386,10 +3378,10 @@ exempt
 exempt
 exempt
 
-1213. 00 10
-
-exempt
-
+–.10
+–.10
+–.10
+–.10
 –.10
 –.10
 –.10
@@ -3398,6 +3390,13 @@ exempt
 
 –.50
 
+KR, LB, SACU
+KR, LB, SACU
+TR, IL
+KR, LB, SACU
+TR, IL
+KR, LB, SACU
+TR, IL
 KR, LB, SACU
 KR, LB, SACU
 TR, IL
@@ -3437,17 +3436,8 @@ TR, MA, MX, HR, SG, KR, LB, SACU, EG
 TR, MA, MX, HR, KR, LB, SACU, EG
 (TR, MA, TN)[125],MX, HR, JO[126], SG[127],
 CL, KR, LB, SACU, EG
-MX, KR
 
 [124] excepté les racines de réglisse
-[125] noyaux et amandes d’abricots, de pêches (y compris les brugnons et nectarines) ou de
-
-prunes
-
-[126] feuilles de vigne fraîches pour l’alimentation humaine
-[127] excepté les noyaux et amandes d’abricots, de pêches (y compris les brugnons et
-
-nectarines) ou de prunes
 
 27
 
@@ -3464,24 +3454,12 @@ Pays bénéficiaires (code ISO 2, resp. sigle)
 applicableTaux normal
 moins
 
+1213. 00 10
 1214. 10 90
 90 90
 1301. 20 00
 90 10
 90 80
-
-exempt
-exempt
-exempt
-exempt
-exempt
-
-MX, CL, KR, LB, SACU
-MX, CL, KR, LB, SACU
-MX, SG, CL, KR, SACU
-TR, IL, MX, SG, CL, KR, SACU
-TR, IL, MX, SG, CL[128], KR, SACU
-
 1302. 11 00
 12 00
 13 00
@@ -3491,37 +3469,17 @@ exempt
 exempt
 exempt
 exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
 
 20 11
 20 19
 
 exempt
-
-TR, IL, MA, MX, SACU, EG
-TR, IL, MA, MX, CL, KR, SACU, EG
-TR, IL, MA, MX, CL, KR, SACU, EG
-TR, IL[129] + [130], MA[130], MX, CL[131], KR,
-SACU, EG
-MX, KR, SACU, EG
-MX
-KR, SACU, EG
-MX, KR, SACU, EG
-TR, IL, MX, SG, CL, KR, SACU, EG
-(IL, MA, PS, MK, JO, TN)[132], TR, MX, SG,
-CL, KR, LB, SACU, EG
-(IL, MA, PS, MK, JO, TN)[132], TR, MX, SG,
-CL, KR, LB, SACU, EG
-TR, IL, MX, SG, KR, SACU, EG
-TR, IL, MX, SG, KR, SACU, EG
-TR, IL, MX, SG, CL, KR, SACU, EG
-TR, IL, MA, PS, MK, MX, HR, JO, SG, CL,
-TN, KR, LB, SACU, EG
-TR, IL, MA[133], MX, SG[133] + [134], CL[135],
-KR, LB[136], SACU, EG
-TR, IL, FO, MA, PS, MK, MX, HR, JO, SG,
-CL, TN, KR, LB, SACU, EG
-(TR, IL, FO, MA, PS, MK, MX, HR, JO, SG,
-CL, TN, KR, LB, SACU, EG)[137]
 
 20 21/20 29
 20 90
@@ -3554,11 +3512,45 @@ exempt
 
 exempt
 
-10 98
-
-exempt
-
 26.—
+
+MX, KR
+MX, CL, KR, LB, SACU
+MX, CL, KR, LB, SACU
+MX, SG, CL, KR, SACU
+TR, IL, MX, SG, CL, KR, SACU
+TR, IL, MX, SG, CL[128], KR, SACU
+TR, IL, MA, MX, SACU, EG
+TR, IL, MA, MX, CL, KR, SACU, EG, SG
+TR, IL, MA, MX, CL, KR, SACU, EG, SG
+TR, IL[129] + [130], MA[130], MX, CL[131], KR,
+SACU, EG, SG
+MX, KR, SACU, EG, SG
+MX
+KR, SACU, EG, SG
+MX, KR, SACU, EG, SG
+TR, IL, MX, SG, CL, KR, SACU, EG
+(IL, MA, PS, MK, JO, TN)[132], TR, MX, SG,
+CL, KR, LB, SACU, EG
+(IL, MA, PS, MK, JO, TN)[132], TR, MX, SG,
+CL, KR, LB, SACU, EG
+TR, IL, MX, SG, KR, SACU, EG
+TR, IL, MX, SG, KR, SACU, EG
+TR, IL, MX, SG, CL, KR, SACU, EG
+TR, IL, MA, PS, MK, MX, HR, JO, SG, CL,
+TN, KR, LB, SACU, EG
+TR, IL, MA[133], MX, SG, CL[134], KR,
+LB[135], SACU, EG
+TR, IL, FO, MA, PS, MK, MX, HR, JO, SG,
+
+[125] noyaux et amandes d’abricots, de pêches (y compris les brugnons et nectarines) ou de
+
+prunes
+
+[126] feuilles de vigne fraîches pour l’alimentation humaine
+[127] excepté les noyaux et amandes d’abricots, de pêches (y compris les brugnons et
+
+nectarines) ou de prunes
 
 [128] excepté la gomme laque
 [129] pour la préparation de boissons
@@ -3569,16 +3561,14 @@ exempt
 
 des brosses (sorgho, piassava, chiendent, istle, par exemple)
 
-[134] matières végétales des espèces principalement utilisées pour le rembourrage (kapok,
+[134] excepté les matières premières végétales des espèces principalement utilisées pour la
 
-crin végétal, crin marin, par exemple); matières premières végétales des espèces
-principalement utilisées pour la teinture ou le tannage
-[135] excepté les matières premières végétales des espèces principalement utilisées pour la
 teinture ou le tannage
-[136] excepté les matières végétales des espèces principalement utilisées pour le rembourrage
+
+[135] excepté les matières végétales des espèces principalement utilisées pour le rembourrage
+
 (kapok, crin végétal, crin marin, par exemple) ou pour la fabrication des balais ou des
 brosses (sorgho, piassava, chiendent, istle, par exemple)
-[137] pour usages techniques
 
 28
 
@@ -3594,6 +3584,10 @@ Pays bénéficiaires (code ISO 2, resp. sigle)
 
 applicableTaux normal
 moins
+
+10 98
+
+exempt
 
 10 99
 
@@ -3657,10 +3651,6 @@ exempt
 86.70
 
 90 10
-90 91
-
-exempt
-60.60
 
 148.—
 158.20
@@ -3671,59 +3661,57 @@ exempt
 5.50
 57.30
 5.50
-5.50
-40.60
 
+CL, TN, KR, LB, SACU, EG
 (TR, IL, FO, MA, PS, MK, MX, HR, JO, SG,
-CL, TN, KR, LB, SACU, EG)[137]
+CL, TN, KR, LB, SACU, EG)[136]
+(TR, IL, FO, MA, PS, MK, MX, HR, JO, SG,
+CL, TN, KR, LB, SACU, EG)[136]
 TR, IL, FO, MA, PS, MK, MX, HR, JO, SG,
 CL, TN, KR, LB, SACU, EG
 (TR, IL, FO, MA, PS, MK, MX, HR, JO, SG,
-CL, TN, KR, LB, SACU, EG)[137]
+CL, TN, KR, LB, SACU, EG)[136]
 (TR, IL, FO, MA, PS, MK, MX, HR, JO, SG,
-CL, TN, KR, LB, SACU, EG)[137]
+CL, TN, KR, LB, SACU, EG)[136]
 TR, IL, FO, MA, PS, MK, MX, HR, JO, SG,
 CL, TN, KR, LB, SACU, EG
 (TR, IL, FO, MA, PS, MK, MX, HR, JO, SG,
-CL, TN, KR, LB, SACU, EG)[137]
+CL, TN, KR, LB, SACU, EG)[136]
 (TR, IL, FO, MA, PS, MK, MX, HR, JO, SG,
-CL, TN, KR, LB, SACU, EG)[137]
+CL, TN, KR, LB, SACU, EG)[136]
 TR, IL, KR, SACU, EG
 TR, IL, KR, SACU, EG
-KR[137], (TR, IL)[138]
-(LB, EG)[137]
-KR[137], (TR, IL)[138]
-(LB, EG)[137]
-(TR, IL, KR)[137]
-(TR, IL, KR)[137]
-(TR, IL, KR)[137]
-(TR, IL, KR)[137]
-(TR, IL, KR)[137]
+KR[136], (TR, IL)[137]
+(LB, EG)[136]
+KR[136], (TR, IL)[137]
+(LB, EG)[136]
+(TR, IL, KR)[136]
+(TR, IL, KR)[136]
+(TR, IL, KR)[136]
+(TR, IL, KR)[136]
+(TR, IL, KR)[136]
 TR, IL, MA, PS, HR, JO
-(TR, IL, MA, JO, TN, LB)[137], JO[139],
-TN[140], LB[141], EG[142]
-(TR, IL, MA, JO)[143], PS, HR
+(TR, IL, MA, JO, TN, LB)[136], JO[138],
+TN[139], LB[140], EG[141]
+(TR, IL, MA, JO)[142], PS, HR
 CL
 KR, SACU
-(TR, IL, MA, JO, TN, LB, EG)[137], EG[141]
-(TR, IL, MA, JO, TN, LB)[143], PS, HR
+(TR, IL, MA, JO, TN, LB, EG)[136], EG[140]
+(TR, IL, MA, JO, TN, LB)[142], PS, HR
 CL
 KR, SACU
 TR, IL, MA, PS, HR, JO
-(TR, IL, MA, JO, TN, LB, EG)[137]
-(TR, IL, MA, JO, TN, LB, EG)[143], PS, HR
-CL
-KR, SACU
 
-[138] huile de pied de bœuf, graisses d’os et huiles d’os, pour usages techniques
-[139] pour l’alimentation humaine: dans les limites d’un contingent tarifaire annuel de 200 t
-[140] pour l’alimentation humaine: dans les limites d’un contingent tarifaire annuel de 1000 t
-[141] autre que pour usages techniques: dans les limites d’un contingent tarifaire annuel de
+[136] pour usages techniques
+[137] huile de pied de bœuf, graisses d’os et huiles d’os, pour usages techniques
+[138] pour l’alimentation humaine: dans les limites d’un contingent tarifaire annuel de 200 t
+[139] pour l’alimentation humaine: dans les limites d’un contingent tarifaire annuel de 1000 t
+[140] autre que pour usages techniques: dans les limites d’un contingent tarifaire annuel de
 
 500 t
 
-[142] dans les limites d’un contingent tarifaire annuel de 500 t
-[143] autre que pour usages techniques
+[141] dans les limites d’un contingent tarifaire annuel de 500 t
+[142] autre que pour usages techniques
 
 29
 
@@ -3740,6 +3728,11 @@ Pays bénéficiaires (code ISO 2, resp. sigle)
 applicableTaux normal
 moins
 
+90 91
+
+exempt
+60.60
+
 90 99
 
 exempt
@@ -3752,15 +3745,6 @@ exempt
 90 19
 90 98
 90 99
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-
 1512. 11 90
 19 18
 19 19
@@ -3798,110 +3782,112 @@ exempt
 90 18
 90 19
 90 21
-90 28
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-
-90 29
-
-exempt
 
 30
 
 exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
 
+5.50
+40.60
 5.50
 57.30
 
 12.—
-12.—
 
-(TR, IL, MA, JO, TN, LB, EG)[137]
-(TR, IL, MA, JO, TN, LB, EG)[143], PS, HR
+(TR, IL, MA, JO, TN, LB, EG)[136]
+(TR, IL, MA, JO, TN, LB, EG)[142], PS, HR
 CL
 KR, SACU
-(TR, IL, MA, TN, KR, LB)[137]
-(TR, IL, MA, TN, KR, LB)[137]
-(TR, IL, KR)[137]
-(TR, IL, KR)[137]
-(TR, IL, KR)[137]
-(TR, IL, KR)[137]
-(TR, IL, KR)[137]
-(TR, IL, KR, LB)[137]
-(TR, IL, KR, LB)[137]
-(TR, IL, KR, LB)[137]
-(TR, IL, KR, LB)[137]
-(TR, IL, KR, LB)[137]
-(TR, IL, KR, LB)[137]
-(TR, IL, KR, LB)[137]
-(TR, IL, KR, LB)[137]
-(TR, IL, KR)[137]
-(TR, IL, KR)[137]
-(TR, IL, KR)[137]
-(TR, IL, KR)[137]
-(TR, IL, KR)[137]
-(TR, IL, KR)[137]
-(TR, IL, KR)[137]
-(TR, IL, KR)[137]
-(TR, IL, KR)[137]
-(TR, IL, KR)[137]
-(TR, IL, KR)[137]
-(TR, IL, KR)[137]
-(TR, IL, KR)[137]
-(TR, IL, KR)[137]
-(TR, IL, KR)[137]
-(TR, IL, KR)[137]
-(KR, EG)[137]
-(TR, IL, KR, LB, EG)[137]
-(TR, IL, KR, LB, EG)[137]
-(TR, IL, KR, LB, EG)[137]
-(TR, IL, KR, LB, EG)[137]
-(TR, IL, KR, LB, EG)[137]
-(TR, IL, KR, LB, EG)[137]
-(TR, IL, KR, LB, EG)[137]
-(TR, IL, KR, LB, EG)[137]
-(TR, IL, KR, LB, EG)[137]
-(TR, IL, KR, LB, EG)[137]
-(TR, IL, KR, LB, EG)[137]
+(TR, IL, MA, JO, TN, LB, EG)[136]
+(TR, IL, MA, JO, TN, LB, EG)[142], PS, HR
+CL
+KR, SACU
+(TR, IL, MA, TN, KR, LB)[136]
+(TR, IL, MA, TN, KR, LB)[136]
+(TR, IL, KR)[136]
+(TR, IL, KR)[136]
+(TR, IL, KR)[136]
+(TR, IL, KR)[136]
+(TR, IL, KR)[136]
+(TR, IL, KR, LB)[136]
+(TR, IL, KR, LB)[136]
+(TR, IL, KR, LB)[136]
+(TR, IL, KR, LB)[136]
+(TR, IL, KR, LB)[136]
+(TR, IL, KR, LB)[136]
+(TR, IL, KR, LB)[136]
+(TR, IL, KR, LB)[136]
+(TR, IL, KR)[136]
+(TR, IL, KR)[136]
+(TR, IL, KR)[136]
+(TR, IL, KR)[136]
+(TR, IL, KR)[136]
+(TR, IL, KR)[136]
+(TR, IL, KR)[136]
+(TR, IL, KR)[136]
+(TR, IL, KR)[136]
+(TR, IL, KR)[136]
+(TR, IL, KR)[136]
+(TR, IL, KR)[136]
+(TR, IL, KR)[136]
+(TR, IL, KR)[136]
+(TR, IL, KR)[136]
+(TR, IL, KR)[136]
+(KR, EG)[136]
+(TR, IL, KR, LB, EG)[136]
+(TR, IL, KR, LB, EG)[136]
+(TR, IL, KR, LB, EG)[136]
+(TR, IL, KR, LB, EG)[136]
+(TR, IL, KR, LB, EG)[136]
+(TR, IL, KR, LB, EG)[136]
+(TR, IL, KR, LB, EG)[136]
+(TR, IL, KR, LB, EG)[136]
+(TR, IL, KR, LB, EG)[136]
+(TR, IL, KR, LB, EG)[136]
+(TR, IL, KR, LB, EG)[136]
 IL
-(TR, MA, KR, LB, EG)[137]
-IL
-(TR, MA, KR, LB, EG)[137]
 
 632.319
 
@@ -3916,19 +3902,25 @@ Pays bénéficiaires (code ISO 2, resp. sigle)
 applicableTaux normal
 moins
 
+90 28
+
+exempt
+
+90 29
+
+exempt
+
 90 38
 90 39
 90 98
 90 99
-
-exempt
-exempt
-exempt
-exempt
-exempt
-
 1516. 10 10
 
+exempt
+exempt
+exempt
+exempt
+exempt
 exempt
 
 10 91
@@ -3986,13 +3978,12 @@ em
 00 89
 00 92
 00 93
-00 97
 
 exempt
 exempt
 exempt
-exempt
 
+12.—
 12.—
 
 2.—
@@ -4000,55 +3991,56 @@ exempt
 
 40.—
 
+(TR, MA, KR, LB, EG)[136]
 IL
-(TR, IL, KR, LB, EG)[137]
-(TR, IL, KR, LB, EG)[137]
-(TR, IL, KR, LB, EG)[137]
-(TR, IL, KR, LB, EG)[137]
-KR[144]
-
+(TR, MA, KR, LB, EG)[136]
+IL
+(TR, IL, KR, LB, EG)[136]
+(TR, IL, KR, LB, EG)[136]
+(TR, IL, KR, LB, EG)[136]
+(TR, IL, KR, LB, EG)[136]
+KR[143]
 (TR, IL, FO, MA, PS, MK, MX, HR, JO, SG,
-CL, TN, KR, LB, SACU, EG)[145]
-(TR, IL, FO)[137], (MA, PS, MK, MX, HR, JO,
-SG, CL, TN, KR, LB, SACU, EG)[146]
-(TR, IL, FO)[137], (MA, PS, MK, MX, HR, JO,
-SG, CL, TN, KR, LB, SACU, EG)[146]
+CL, TN, KR, LB, SACU, EG)[144]
+(TR, IL, FO)[136], (MA, PS, MK, MX, HR, JO,
+SG, CL, TN, KR, LB, SACU, EG)[145]
+(TR, IL, FO)[136], (MA, PS, MK, MX, HR, JO,
+SG, CL, TN, KR, LB, SACU, EG)[145]
 (TR, IL, MA, PS, MK, HR, JO, SG, CL, TN,
-KR, LB, SACU, EG)[147]
+KR, LB, SACU, EG)[146]
 TR, IL, MA, PS, MK, HR, JO, SG, CL, TN, KR,
 LB, SACU, EG
-(TR, IL, KR, LB, EG)[137]
+(TR, IL, KR, LB, EG)[136]
 TR, IL, MA, PS, MK, HR, JO, SG, CL, TN, KR,
 LB, SACU, EG
-(TR, IL, KR, LB, EG)[137]
-KR[144]
-KR, SACU, EG
-KR, SACU, EG
-KR, SACU, EG
-KR, SACU, EG
-KR, SACU, EG
-KR, SACU, EG
-KR, SACU, EG
-KR, SACU, EG
-KR, SACU, EG
-KR, SACU, EG
-KR, SACU, EG
+(TR, IL, KR, LB, EG)[136]
+KR[143]
+KR, SACU, EG, SG, TR
+KR, SACU, EG, SG, TR
+KR, SACU, EG, SG, TR
+KR, SACU, EG, SG, TR
+KR, SACU, EG, SG, TR
+KR, SACU, EG, SG, TR
+KR, SACU, EG, SG, TR
+KR, SACU, EG, SG, TR
+KR, SACU, EG, SG, TR
+KR, SACU, EG, SG, TR
+KR, SACU, EG, SG, TR
 TR, IL
-(TR, IL, SG, KR, LB, EG)[137]
+(TR, IL, SG, KR, LB, EG)[136]
 TR, IL
 TR, IL, KR, LB, EG
 TR, IL, MA, PS, MK, HR, JO, SG, CL, TN, KR,
 LB, SACU, EG
 TR, IL
-TR, IL
 
-[144] huile de périlla, sous forme galénique
-[145] entièrement fabriqués à partir de poissons ou de mammifères marins
-[146] pour usages techniques, entièrement fabriqués à partir de poissons ou de mammifères
+[143] huile de périlla, sous forme galénique
+[144] entièrement fabriqués à partir de poissons ou de mammifères marins
+[145] pour usages techniques, entièrement fabriqués à partir de poissons ou de mammifères
 
 marins
 
-[147] huile de ricin hydrogénée («opalwax»)
+[146] huile de ricin hydrogénée («opalwax»)
 
 31
 
@@ -4065,6 +4057,7 @@ Pays bénéficiaires (code ISO 2, resp. sigle)
 applicableTaux normal
 moins
 
+00 97
 1520. 00 00
 1521. 10 10
 10 91
@@ -4076,6 +4069,7 @@ moins
 00 31
 00 49
 
+exempt
 exempt
 exempt
 exempt
@@ -4121,7 +4115,7 @@ exempt
 
 1701. 11 00
 12 00
-99 99151
+99 99[150]
 1702. 20 20
 50 00
 
@@ -4143,13 +4137,18 @@ exempt
 exempt
 exempt
 
+90 22
+
+25.70
+
+TR, IL
 TR, IL, SG, CL, KR, SACU, EG
 TR, IL, MX, SG, CL, KR, SACU, EG
 TR, IL, MX, SG, CL, KR, SACU, EG
 TR, IL, MX, SG, CL, KR, SACU, EG
 TR, IL, MX, SG, CL, KR, SACU, EG
 TR, IL, MX, SG, CL, KR, SACU, EG
-(TR, IL)[148], MX, SG, KR, SACU, EG
+(TR, IL)[147], MX, SG, KR, SACU, EG
 HR
 CL, KR, LB, SACU
 HR, CL
@@ -4163,33 +4162,35 @@ TR
 IL, HR
 CL, KR, LB, SACU
 CL, KR, LB, SACU
-IL[149], HR
+IL[148], HR
 CL, KR, LB, SACU
 HR
 KR, LB, SACU
 SACU
 SACU
 TR, IL, MX, KR, (FO, MA, PS, MK, HR, JO,
-SG, CL, TN, LB, SACU, EG)[150]
+SG, CL, TN, LB, SACU, EG)[149]
 TR, IL, FO, MA, PS, MK, MX, HR, JO, SG,
 CL, TN, KR, LB, SACU, EG
 TR, IL, MX, KR, SACU
 TR, IL, HR, KR, SACU
-(TR, IL, MX, KR, SACU)[152], HR
+(TR, IL, MX, KR, SACU)[151], HR
 MX, SG, KR, SACU
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB,
 SACU, EG
+KR, SACU
 
-[148] dégras
-[149] poitrines d’oies, fumées
-[150] extraits et jus de viande de baleines, de poissons, de crustacés, de mollusques ou d’autres
+[147] dégras
+[148] poitrines d’oies, fumées
+[149] extraits et jus de viande de baleines, de poissons, de crustacés, de mollusques ou d’autres
 
 invertébrés aquatiques
-N’est pas applicable aux produits provenant de TR et IL depuis le 1er sept. jusqu’au 31
-déc. 2007
-(RS 632.912, art. 1, al. 2).
-[152] sucre cristallisé, non travaillé
-151
+
+[150] n’est pas applicable aux produits provenant de TR et IL depuis le 1er sept. jusqu’au
+
+31 déc. 2007 (RS 632.912, art. 1, al. 2).
+
+[151] sucre cristallisé, non travaillé
 
 32
 
@@ -4206,7 +4207,6 @@ Pays bénéficiaires (code ISO 2, resp. sigle)
 applicableTaux normal
 moins
 
-90 22
 90 23
 90 24
 
@@ -4231,7 +4231,6 @@ em
 
 90 32
 
-25.70
 18.70
 18.70
 
@@ -4296,9 +4295,8 @@ em
 41.—
 
 KR, SACU
-KR, SACU
 TR, IL, FO, MA, PS, MK, MX, JO, SG, CL,
-TN, KR, LB, SACU[153], EG
+TN, KR, LB, SACU[152], EG
 SACU
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB,
 SACU, EG
@@ -4312,7 +4310,7 @@ MX
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB,
 SACU, EG
 TR, IL
-KR, SACU, EG
+KR, SACU, EG, SG
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB,
 SACU, EG
 TR, IL, MX, SG, KR, SACU
@@ -4323,12 +4321,12 @@ TR, IL, MX, SG, KR, LB, SACU, EG
 TR, IL, MX, SG, KR, SACU, EG
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB,
 SACU, EG
-KR, SACU, EG
+KR, SACU, EG, SG, TR
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB,
 SACU, EG
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB,
 SACU, EG
-KR, SACU, EG
+KR, SACU, EG, SG, TR
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB,
 SACU, EG
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB,
@@ -4337,10 +4335,11 @@ TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB,
 SACU, EG
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB,
 SACU, EG
-KR, SACU, EG
+KR, SACU, EG, SG, TR
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB,
+SACU, EG
 
-[153] non destiné à l’alimentation des animaux
+[152] non destiné à l’alimentation des animaux
 
 33
 
@@ -4418,7 +4417,7 @@ exempt
 
 90 90
 
-[155]
+[154]
 
 1905. 10 10/40 29
 
@@ -4430,12 +4429,13 @@ em
 
 90 40
 90 71/90 79
+90 81/90 89
 
 exempt
 em
+em
 
-SACU, EG
-KR, SACU, EG
+KR, SACU, EG, SG, TR
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB,
 SACU, EG
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB,
@@ -4450,21 +4450,21 @@ TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB,
 SACU, EG
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB,
 SACU, EG
-TR, IL, MA, PS, MK, JO, SG, CL, TN, (KR,
-SACU, EG )[154], LB
+IL, MA, PS, MK, JO, CL, TN, (KR, SACU, EG,
+SG, TR)[153], LB
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB,
 SACU, EG
-IL, MA, PS, MK, JO, SG, CL, TN, LB
-TR, KR, SACU, EG
+IL, MA, PS, MK, JO, CL, TN, LB
+TR, KR, SACU, EG, SG
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB,
 SACU, EG
-TR, IL, MA, PS, MK, JO, SG, CL, TN, LB
-KR, SACU, EG
+IL, MA, PS, MK, JO, CL, TN, LB
+KR, SACU, EG, SG, TR
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB,
 SACU, EG
-TR, IL, MA, PS, MK, JO, SG, CL, TN, LB
-KR, SACU, EG
-KR, SACU, EG
+IL, MA, PS, MK, JO, CL, TN, LB
+KR, SACU, EG, SG, TR
+KR, SACU, EG, SG, TR
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB,
 SACU, EG
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB,
@@ -4475,13 +4475,15 @@ TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB,
 SACU, EG
 TR, IL, MA, PS, MK, MX, JO, SG, CL, TN,
 KR, LB, SACU, EG
-KR, SACU, EG
+KR, SACU, EG, SG, TR
+TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB,
+SACU, EG
 
-[154] ne contenant pas plus de 20 % de saucisse, de saucisson, de viande, d’abats, de sang ou
+[153] ne contenant pas plus de 20 % de saucisse, de saucisson, de viande, d’abats, de sang ou
 
 d’une combinaison de ces produits
 
-[155] grains de céréales, concassés et préparés pour la fabrication de corn-flakes et produits
+[154] grains de céréales, concassés et préparés pour la fabrication de corn-flakes et produits
 
 similaires = fr. 4.80; autres = em
 
@@ -4499,10 +4501,6 @@ Pays bénéficiaires (code ISO 2, resp. sigle)
 
 applicableTaux normal
 moins
-
-90 81/90 89
-
-em
 
 2001. 90 11
 90 20
@@ -4556,6 +4554,8 @@ exempt
 em
 32.50
 32.50
+11.—
+20.60
 
 25.—
 6.50
@@ -4570,56 +4570,56 @@ em
 10.—
 6.—
 
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB,
-SACU, EG
 TR, IL, MK, MX, JO, SG, CL, KR, SACU, EG
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB,
 SACU, EG
-HR, (SACU, EG)[156]
-(TR, MA)[157], (IL, PS, JO)[86], MK[158] + [157],
-HR, SACU[157] + [158]
-TR[93] + [158], (MA, MX)[93], (IL, PS)[159]
+HR, (SACU, EG, SG, TR)[155]
+(TR, MA)[156], (IL, PS, JO)[86], MK[157] + [156],
+HR, SACU[156] + [157]
+TR[93] + [157], (MA, MX)[93], (IL, PS)[158]
 KR[93]
 TR, IL, MA, MK
 JO, SACU
 TR, IL, MA, MK
 JO, SACU
-TR, IL, MA, MK
+IL, MA, MK
 JO, CL
-KR, SACU, EG
+KR, SACU, EG, SG, TR
 TR, IL, MA, MK, MX, JO, SG, CL, KR, SACU,
 EG
-TR, IL, MA, MK, MX
+IL, MA, MK, MX
 JO, CL
-KR, SACU, EG
+KR, SACU, EG, SG, TR
 MA, MK, MX, SG, CL, KR, SACU, EG
 MX, CL, KR, SACU, EG
 MA, MK, MX, SG, CL, KR, SACU, EG
-KR, SACU, EG
-KR, SACU, EG
-KR, SACU, EG
-KR, SACU, EG
+KR, SACU, EG, SG, TR
+KR, SACU, EG, SG, TR
+KR, SACU, EG, SG, TR
+KR, SACU, EG, SG, TR
 MA, MX
 HR, KR, SACU
 TR, IL, MA, PS, HR, JO, KR, SACU, EG
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR,
 SACU, EG
 LB
-(MA, MK)[160]
+(MA, MK)[159]
 HR, KR
-(MA)[160], MK[160] + [161]
+(MA)[159], MK[159] + [160]
 HR, KR
 TR, IL, MA, MX
+HR, CL, SACU
+KR
 
-[156] cœurs de palmier; ignames, patates douces et parties comestibles similaires de plantes
+[155] cœurs de palmier; ignames, patates douces et parties comestibles similaires de plantes
 
 dont la teneur en fécule est de 5 % en poids ou plus
 
-[157] olives et câpres
-[158] champignons
-[159] piments du genre Capsicum
-[160] pois, haricots et oignons
-[161] mélanges de tomates et poivrons «Ajvar»
+[156] olives et câpres
+[157] champignons
+[158] piments du genre Capsicum
+[159] pois, haricots et oignons
+[160] mélanges de tomates et poivrons «Ajvar»
 
 35
 
@@ -4658,8 +4658,6 @@ moins
 
 2007. 10 00
 
-11.—
-20.60
 exempt
 exempt
 em
@@ -4685,6 +4683,7 @@ exempt
 9.50
 exempt
 exempt
+em
 
 14.—
 14.—
@@ -4702,15 +4701,13 @@ exempt
 9.—
 22.50
 
-HR, CL, SACU
-KR
 TR, IL, MA, PS, HR, JO, KR, SACU
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR,
 SACU, EG
 LB
-(MA, MK)[160]
+(MA, MK)[159]
 HR, KR
-(MA)[160], MK[160] + [161]
+(MA)[159], MK[159] + [160]
 HR, KR
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB,
 SACU, EG
@@ -4726,33 +4723,35 @@ SACU, EG
 MX
 HR
 HR
-(TR, IL, PS, MK)[162], MA[163], MX[93]
-HR, KR[163], LB[93]
-(TR, IL)[162], MA[163], MK[161] + [162]
-HR, KR[163], LB[93]
-(TR, IL, PS, MK)[162], MA[163], MX[93]
-HR, KR[163], LB[93]
-(TR, IL)[162], MA[163], MK[161] + [162], MX[93]
-HR, KR[163], LB[93]
-KR[164]
+(TR, IL, PS, MK)[161], MA[162], MX[93]
+HR, KR[162], LB[93]
+(TR, IL)[161], MA[162], MK[160] + [161]
+HR, KR[162], LB[93]
+(TR, IL, PS, MK)[161], MA[162], MX[93]
+HR, KR[162], LB[93]
+(TR, IL)[161], MA[162], MK[160] + [161], MX[93]
+HR, KR[162], LB[93]
+KR[163]
 TR, IL, MA, MK, MX, SG, CL, KR, LB, SACU
 MA, MK
-KR, SACU, EG
-(TR, IL)[165]
-IL[114], (MA, MK)[166]
-(JO, KR)[114], SACU[166]
-SACU[165]
-(TR, IL, PS, CL, LB)167, EG[168]
+KR, SACU, EG, SG, TR
+(TR, IL)[164]
+IL[114], (MA, MK)[165]
+(JO, KR)[114], SACU[165]
+SACU[164]
+(TR, IL, PS, CL, LB) [166], EG[167]
+KR, SACU, EG[168], SG
 
-[162] piments du genre Capsicum, câpres et artichauts
-[163] piments du genre Capsicum ou du genre Pimenta, câpres et artichauts
+[161] piments du genre Capsicum, câpres et artichauts
+[162] piments du genre Capsicum ou du genre Pimenta, câpres et artichauts
 
 (sans autres légumes)
 
-[164] choux ou radis fermentés et assaisonnés («Kimchi»), conditionnés pour la vente au détail
-[165] ananas
-[166] autres que pommes et poires
-[167] d’ananas ou de fruits tropicaux
+[163] choux ou radis fermentés et assaisonnés («Kimchi»), conditionnés pour la vente au détail
+[164] ananas
+[165] autres que pommes et poires
+[166] d’ananas ou de fruits tropicaux
+[167] de fruits tropicaux
 
 36
 
@@ -4772,21 +4771,21 @@ moins
 91 10
 91 20
 99 11
+
+exempt
+em
+exempt
+
 99 19
 99 21
 
-em
-exempt
-em
-exempt
-
-99 29
 2008. 11 10
 
 exempt
 exempt
 em
 em
+exempt
 em
 
 11 90
@@ -4796,6 +4795,8 @@ exempt
 19 10
 
 exempt
+
+99 29
 
 19 90
 20 00
@@ -4854,15 +4855,15 @@ exempt
 6.—
 5.—
 
-KR, SACU, EG[169]
-KR, SACU, EG
-KR, SACU, EG
+KR, SACU, EG, SG
+KR, SACU, EG, SG
 TR, IL, PS, MK, JO, SG, CL, KR, LB, SACU,
 EG
-TR, JO, KR, LB, SACU, EG
+TR[169], JO, KR, LB, SACU, EG, SG
 TR, IL, PS, MK, JO, SG, CL, LB, EG
 KR, SACU
-TR, IL, PS, KR, LB , SACU, EG
+IL, PS, KR, LB , SACU, EG, SG
+TR[164]
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB,
 SACU, EG
 MX
@@ -4899,8 +4900,8 @@ SACU, EG
 MA
 MK
 
-[168] de fruits tropicaux
-[169] autres que de fruits tropicaux
+[168] autres que de fruits tropicaux
+[169] pâtes de châtaigne et de noisette, fruits de la passion, litchis et jackfruits
 [170] noisettes, pistaches
 [171] ne contenant pas de cœurs de palmiers
 [172] de bananes
@@ -4981,10 +4982,6 @@ exempt
 14.40
 exempt
 
-80 99
-
-exempt
-
 [173] concentrés
 [174] de dattes
 
@@ -5057,7 +5054,6 @@ MK, MX
 LB, EG
 TR, IL, MA, MK, MX, SG, CL, KR, LB,
 SACU, EG
-(TR, IL, MA, SACU)[174]
 
 632.319
 
@@ -5072,9 +5068,11 @@ Pays bénéficiaires (code ISO 2, resp. sigle)
 applicableTaux normal
 moins
 
+80 99
 90 11
 90 29
 
+exempt
 45.50
 16.—
 
@@ -5133,6 +5131,7 @@ exempt
 20 19
 
 exempt
+exempt
 
 20 29
 30 00
@@ -5142,15 +5141,10 @@ exempt
 exempt
 exempt
 
-30 11
-30 18/30 19
-
-exempt
-
 12 11
 12 19
 
-exempt
+30 11
 
 14.—
 4.—
@@ -5164,6 +5158,7 @@ exempt
 
 5.—
 
+(TR, IL, MA, SACU)[174]
 MK, MX
 LB, EG
 MA, MK
@@ -5176,13 +5171,13 @@ MK
 TR, IL, MK, MX, SG, CL, KR, LB, SACU, EG
 (TR, IL)[175], MX, KR, LB, SACU[174], EG
 MK
-TR, KR, SACU, EG
+TR, KR, SACU, EG, SG
 IL
 CL
-TR, IL
+IL
 CL
-KR, SACU, EG
-TR, KR, SACU, EG
+KR, SACU, EG, SG, TR
+TR, KR, SACU, EG, SG
 IL
 CL
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB,
@@ -5192,23 +5187,22 @@ SACU, EG
 TR, IL, MX, SG, CL
 KR, SACU, EG
 TR, IL, MX, SG, CL, KR, SACU, EG
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB,
+TR, IL, MA,PS, MK, JO, SG, CL, TN, KR, LB,
 SACU, EG
-TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB,
+TR, IL, MA,PS, MK, JO, SG, CL, TN, KR, LB,
 SACU, EG
-TR, (IL, MA, PS, MK, JO, SG, CL, TN,
-LB)[176], KR, SACU, EG
+TR, (IL, MA, PS, MK, JO, CL, TN, LB)[176],
+KR, SACU, EG, SG
 TR, IL, HR
 TR, IL, MK, MX, HR, SG, CL, KR, SACU, EG
 (TR, IL)[177]
-TR, (IL, MA, PS, MK, JO, SG, CL, TN,
-LB)[177], KR, SACU, EG
-TR, KR, SACU, EG
-TR, MX, CL, KR, SACU, EG
+TR, (IL, MA, PS, MK, JO, CL, TN, LB)[177],
+KR, SACU, EG, SG
+TR, KR, SACU, EG, SG
+TR, MX, CL, KR, SACU, EG, SG
 TR, IL, MA, PS, MK, MX, HR, JO, SG, CL,
 TN, KR, LB, SACU, EG
 TR, IL, HR
-TR, IL, MK, HR, SG, CL, KR, LB, SACU, EG
 
 [175] à base d’ananas
 [176] autres que chicorée torréfiée et extraits, essences et concentrés de chicorée torréfiée
@@ -5229,8 +5223,10 @@ Pays bénéficiaires (code ISO 2, resp. sigle)
 applicableTaux normal
 moins
 
+30 18/30 19
 90 00
 
+exempt
 exempt
 
 2104. 10 00
@@ -5292,16 +5288,14 @@ exempt
 
 90 29
 90 30
-90 40
+
+90 50
+90 60/90 96
 
 exempt
 20.—
 exempt
 em
-
-90 50
-90 60/90 96
-
 exempt
 em
 em
@@ -5320,12 +5314,15 @@ exempt
 exempt
 2.—
 
+90 40
+
+TR, IL, MK, HR, SG, CL, KR, LB, SACU, EG
 TR, IL, MA, PS, MK, MX, HR, JO, SG, CL,
 TN, KR, LB, SACU, EG
 TR, IL, MA, PS, MK, MX, HR, JO, SG, CL,
 TN, KR, LB, SACU, EG
 MX, LB
-KR, SACU, EG
+KR, SACU, EG, SG, TR
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB,
 SACU, EG
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB,
@@ -5344,28 +5341,27 @@ TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB,
 SACU, EG
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB,
 SACU, EG
-TR, KR, SACU, EG
-TR, IL, MA, PS, MK, JO, SG, CL, TN, (KR,
-SACU, EG)[178], LB
-TR, IL, MA, PS, MK, JO, SG, CL, TN, (KR,
-SACU, EG)[178]
+TR, KR, SACU, EG, SG
+IL, MA, PS, MK, JO, CL, TN, (KR, SACU, EG,
+SG, TR)[178], LB
+IL, MA, PS, MK, JO, CL, TN, (KR, SACU, EG,
+SG, TR)[178]
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB,
 SACU, EG
-TR, KR, SACU, EG
-IL, MA, PS, MK, JO, SG, CL, TN, LB
-TR, KR, SACU, EG
-IL, MA, PS, MK, JO, SG, CL, TN, KR, LB,
-SACU, EG
-TR, MX
-KR, SACU, EG
+TR, KR, SACU, EG, SG
+IL, MA, PS, MK, JO, CL, TN
+TR, KR, LB, SACU, EG, SG
+IL, MA, PS, MK, JO, CL, TN,
+TR, MX, KR, LB, SACU, EG, SG
+KR, SACU, EG, SG, TR
 TR, IL, MA, PS, MK, JO, SG, CL, TN, KR, LB,
 SACU, EG
 TR, IL, MA, PS, MK, MX, JO, SG, CL, TN,
 KR, LB, SACU, EG
 TR, IL, FO, MA, MK, MX, SG, KR, LB,
 SACU, EG
-TR, IL, FO, MA, MX, KR, LB, SACU, EG
-TR, IL, MA, PS, MK, JO, SG, CL, TN, LB
+TR, IL, FO, MA, MX, KR, LB, SACU, EG, SG
+IL, MA, PS, MK, JO, CL, TN, LB
 
 [178] autres que les sirops de sucre additionnés de colorants ou aromatisés
 
@@ -5454,6 +5450,8 @@ exempt
 
 exempt
 22.—
+12.—
+exempt
 
 26.—
 17.50
@@ -5463,17 +5461,17 @@ exempt
 
 29.—
 
-TR[179], MX, KR, SACU, EG
-TR, IL, MA, PS, MK, JO, SG, CL, TN, LB
-TR[180], KR, SACU, EG
-IL, MA, PS, MK, SG, CL, TN, LB
-TR, MX, FO, KR, SACU
-IL, MA, PS, MK, SG, CL, TN, LB
-TR, MX, FO, KR, SACU
-IL, MA, PS, MK, SG, CL, TN, LB
-TR, MX, FO, KR, SACU
-IL, MA, PS, MK, SG, CL, TN, LB
-TR, MX, FO, KR, SACU
+TR, MX, KR, SACU, EG, SG
+IL, MA, PS, MK, JO, CL, TN, LB
+TR, KR, SACU, EG, SG
+IL, MA, PS, MK, CL, TN, LB
+TR, MX, FO, KR, SACU SG,
+IL, MA, PS, MK, CL, TN, LB
+TR, MX, FO, KR, SACU SG,
+IL, MA, PS, MK, CL, TN, LB
+TR, MX, FO, KR, SACU SG,
+IL, MA, PS, MK, CL, TN, LB
+TR, MX, FO, KR, SACU SG,
 TR, IL, MA, MK
 HR, TN, KR, SACU
 IL, MA, MK
@@ -5488,29 +5486,29 @@ SACU
 KR, SACU
 TR, IL, MA, PS, MK, MX, SG, CL, TN, KR,
 LB, SACU
-KR[181]
+KR[179]
 IL, MA, MX, HR, SG, CL, TR, SACU
 IL, MA, MX, HR, SG, CL, TR, KR, SACU
-TR, CL, KR, LB, SACU
-TR, KR, SACU
-TR, CL, KR, LB, SACU
-TR, KR, SACU
-TR, KR, SACU
-TR, MX, KR, SACU
-TR, KR, SACU
-TR, CL, KR, SACU
-TR, KR, SACU
+TR, CL, KR, LB, SACU, SG
+TR, KR, SACU, SG
+TR, CL, KR, LB, SACU, SG
+TR, KR, SACU, SG
+TR, KR, SACU, SG
+TR, MX, KR, SACU, SG
+TR, KR, SACU, SG
+TR, CL, KR, SACU, SG
+TR, KR, SACU, SG
 TR, HR, SG, CL, KR, LB, SACU
-(IL, MA, PS, MK, SG, TN, LB)[182], HR, TR,
-MX, CL, KR, SACU
+(IL, MA, PS, MK, TN, LB)[180], HR, TR, MX,
+CL, KR, SACU, SG
 MX, HR, SG, CL, TR, KR, LB, SACU
 CL
 HR
+LB
+TR, MX, KR, SACU, SG
 
-[179] dans les limites d’un contingent tarifaire annuel de 1 925 000 litres
-[180] dans les limites d’un contingent tarifaire annuel de 715 000 litres
-[181] boissons fermentées à base de riz: «Cheong ju», «Yak ju», «Tak ju», «Makkoli»
-[182] sucrées ou contenant des œufs
+[179] boissons fermentées à base de riz: «Cheong ju», «Yak ju», «Tak ju», «Makkoli»
+[180] sucrées ou contenant des œufs
 
 41
 
@@ -5529,15 +5527,10 @@ moins
 
 90 22
 
-12.—
-exempt
-exempt
-
 2209. 00 00
 2301. 10 90
 
 30.—
-exempt
 exempt
 exempt
 45.—
@@ -5595,15 +5588,22 @@ exempt
 
 90 99
 
+6.40
+
 10 29
 10 99
 90 20
 90 30
 90 49
 
-6.40
 5.50
 exempt
+exempt
+exempt
+
+90 90
+2401. 10 10
+
 exempt
 exempt
 
@@ -5612,16 +5612,12 @@ exempt
 7.50
 7.50
 
-LB
-MX
-TR, KR, SACU
 CL
 HR, LB
-MX
-TR, KR, SACU
-TR, CL[183], KR, SACU
-(IL, MA, PS, MK, SG, CL, TN, LB)[184], HR
-TR, KR, SACU, EG
+TR, MX, KR, SACU, SG
+TR, CL[181], KR, SACU, SG
+(IL, MA, PS, MK, SG, CL, TN, LB)[182], HR
+TR, KR, SACU, EG, SG
 (TR, IL, FO, MA, PS, MK, HR, JO, TN,
 LB)[53], MX, SG, CL, KR, SACU
 FO, MA, PS, MK, HR, JO, SG, CL, TN, KR,
@@ -5654,11 +5650,16 @@ SACU
 IL, FO, MX, SG, KR, SACU
 MX, SG, KR
 (MA, PS, MK, MX, HR, JO, SG, CL, TN, KR,
+LB, SACU, EG)[183]
+MX, SG, CL, KR, SACU
+TR, IL, MX, SG, KR, LB, SACU
 
-[183] ne contenant pas de sucre ni d’œuf
-[184] liqueurs et autres boissons spiritueuses sucrées, même aromatisées: sucrées ou contenant
+[181] ne contenant pas de sucre ni d’œuf
+[182] liqueurs et autres boissons spiritueuses sucrées, même aromatisées: sucrées ou contenant
 
 des œufs
+
+[183] solubles de poissons
 
 42
 
@@ -5674,6 +5675,18 @@ Pays bénéficiaires (code ISO 2, resp. sigle)
 
 applicableTaux normal
 moins
+
+20 10
+30 10
+2402. 10 00
+20 10
+20 20
+2403. 91 00
+99 10
+99 20
+99 30
+2501. 00 10/
+2904. 90 90
 
 exempt
 
@@ -5694,11 +5707,11 @@ exempt
 
 exempt
 
-TR, IL, FO, MA, PS, MK, MX, HR, JO, SG,
-CL, TN, KR, LB, SACU, EG
-
 3301. 12 00/
 3302. 10 00
+
+TR, IL, FO, MA, PS, MK, MX, HR, JO, SG,
+CL, TN, KR, LB, SACU, EG
 
 exempt
 
@@ -5713,17 +5726,18 @@ exempt
 TR, IL, FO, MA, PS, MK, MX, HR, JO, SG,
 CL, TN, KR, LB, SACU, EG
 SACU
-TR, IL, FO, MA, PS, MK, JO
+IL, FO, MA, PS, MK, JO
 SACU
-TR, IL, FO, MA, PS, MK, JO
-(TR, IL, FO, MA, PS, MK, JO, SG)[187]
+IL, FO, MA, PS, MK, JO
+(IL, FO, MA, PS, MK, JO)[185]
 SACU
-(TR, IL, FO, MA, PS, MK, JO, SG)[187]
-(TR, IL, FO, MA, PS, MK, JO, SG)[187] , SACU
-(TR, IL, FO, MA, PS, MK, JO, SG)[187]
-(TR, IL, FO, MA, PS, MK, JO, SG)[187], CL,
-TN, KR, LB, SACU
+(IL, FO, MA, PS, MK, JO)[185]
+(IL, FO, MA, PS, MK, JO)[185] , SACU
+(IL, FO, MA, PS, MK, JO)[185]
+(TR, IL, FO, MA, PS, MK, JO)[185], CL, TN,
+KR, LB, SACU, SG
 TR, IL, FO, MA, PS, MK, JO, SG, CL, TN, KR,
+LB, SACU
 
 3501. 10 10
 90 11
@@ -5733,40 +5747,9 @@ TR, IL, FO, MA, PS, MK, JO, SG, CL, TN, KR,
 19 10
 19 90
 20 00
-90 00
 
 exempt
 exempt
-exempt
-exempt
-
-LB, SACU, EG)[185]
-MX, SG, CL, KR, SACU
-TR, IL, MX, SG, KR, LB, SACU
-TR, IL, MX, SG, CL, KR, LB, SACU
-TR, IL, MX, SG, KR, LB, SACU
-MX
-SACU[186]
-SACU[186]
-KR, SACU
-KR, SACU
-KR, SACU
-SG, KR, SACU
-
-90 90
-2401. 10 10
-20 10
-30 10
-2402. 10 00
-20 10
-20 20
-2403. 91 00
-99 10
-99 20
-99 30
-2501. 00 10/
-2904. 90 90
-
 exempt
 exempt
 exempt
@@ -5792,15 +5775,35 @@ exempt
 175.—
 exempt
 exempt
+
+90 00
+
 exempt
 
+3503. 00 00/
+3504. 00 00
+
+exempt
+
+TR, IL, MX, SG, CL, KR, LB, SACU
+TR, IL, MX, SG, KR, LB, SACU
+MX
+SACU[184]
+SACU[184]
+KR, SACU
+KR, SACU
+KR, SACU
+SG, KR, SACU
+
 80.—
 80.—
 80.—
 
-[185] solubles de poissons
-[186] beedies
-[187] impropre ou rendue impropre à la consommation humaine
+TR, IL, FO, MA, PS, MK, MX, HR, JO, SG,
+CL, TN, KR, LB, SACU
+
+[184] beedies
+[185] impropre ou rendue impropre à la consommation humaine
 
 43
 
@@ -5816,12 +5819,6 @@ Pays bénéficiaires (code ISO 2, resp. sigle)
 
 applicableTaux normal
 moins
-
-LB, SACU
-3503. 00 00/
-3504. 00 00
-
-exempt
 
 3505. 10 90
 
@@ -5862,12 +5859,10 @@ exempt
 
 3823. 11 10
 11 90
-
-exempt
-
 12 10
 12 90
 
+exempt
 exempt
 
 13 00
@@ -5911,17 +5906,23 @@ exempt
 
 exempt
 
+90 10
+
+exempt
+
+90 90
+
+exempt
+
 44
 
-TR, IL, FO, MA, PS, MK, MX, HR, JO, SG,
-CL, TN, KR, LB, SACU
-TR, IL, FO, MA, PS, MK, HR, JO, SG, CL, TN,
-LB, SACU
+IL, FO, MA, PS, MK, HR, JO, CL, TN, LB,
+SACU
 TR, IL, FO, MA, PS, MK, HR, JO, SG, CL, TN,
 KR, LB, SACU
 TR, IL, FO, MA, PS, MK, MX, HR, JO, SG,
 CL, TN, KR, LB, SACU, EG
-TR, IL, FO, MA, PS, KR, SACU, EG
+TR, IL, FO, MA, PS, KR, SACU, EG, SG
 TR, IL, FO, MA, PS, MK, MX, HR, JO, SG,
 CL, TN, KR, LB, SACU, EG
 
@@ -5935,27 +5936,27 @@ CL, TN, KR, LB, SACU, EG
 
 TR, IL, FO, MA, PS, MK, MX, HR, JO, SG,
 CL, TN, KR, LB, SACU, EG
-TR, IL, FO, MA, PS
+IL, FO, MA, PS
 TR, IL, FO, MA, PS, MK, MX, HR, JO, SG,
 CL, TN, KR, LB, SACU
 TR, IL, FO, MA, PS, MK, MX, HR, JO, SG,
 CL, TN, KR, LB, SACU, EG
 TR, IL, FO, MA, PS, MK, MX, HR, JO, SG,
 CL, TN, KR, LB, SACU, EG
-TR, IL
+IL
 TR, IL
 MK, HR, JO, SG, CL, TN, KR, LB, SACU
-TR, IL
+IL
 TR, IL, MK, HR, JO, SG, CL, TN, KR, LB,
 SACU
 TR, IL, FO, MA, PS, MK, MX, HR, JO, SG,
 CL, TN, KR, SACU
-TR, IL
+IL
 TR, IL, MK, HR, JO, SG, CL, TN, KR, LB,
 SACU
 TR, IL, MK, HR, JO, SG, CL, TN, KR, LB,
 SACU
-TR, IL, FO, MA, PS, KR, SACU, EG
+TR, IL, FO, MA, PS, KR, SACU, EG, SG
 TR, IL, FO, MA, PS, MK, MX, HR, JO, SG,
 CL, TN, KR, LB, SACU, EG
 TR, IL, FO, MA, PS, MK, MX, HR, JO, SG,
@@ -5964,9 +5965,13 @@ TR, IL, FO, MA, PS, MK, MX, HR, JO, SG,
 CL, TN, KR, LB, SACU, EG
 TR, IL, FO, MA, PS, MK, MX, HR, JO, SG,
 CL, TN, KR, LB, SACU, EG
-TR, IL, FO, MA, PS, KR, SACU, EG
+TR, IL, FO, MA, PS, KR, SACU, EG, SG
 TR, IL, FO, MA, PS, MK, MX, HR, JO, SG,
 CL, TN, KR, LB, SACU, EG
+TR, IL, FO, MA, PS, MK, MX, HR, JO, SG,
+CL, TN, KR, LB, SACU, EG
+TR, IL, FO, MA, PS, MK, MX, HR, JO, SG,
+CL, KR, SACU, EG
 TR, IL, FO, MA, PS, MK, MX, HR, JO, SG,
 CL, TN, KR, LB, SACU, EG
 
@@ -5983,14 +5988,6 @@ Pays bénéficiaires (code ISO 2, resp. sigle)
 applicableTaux normal
 moins
 
-90 10
-
-exempt
-
-90 90
-
-exempt
-
 3901. 10 00/
 4017. 00 90
 4101. 20 00/
@@ -5999,6 +5996,9 @@ exempt
 4206. 00 90
 4301. 10 00/90 00
 
+exempt
+exempt
+exempt
 exempt
 
 4302. 11 00/
@@ -6029,10 +6029,6 @@ exempt
 exempt
 
 exempt
-exempt
-exempt
-
-exempt
 
 exempt
 exempt
@@ -6043,10 +6039,6 @@ exempt
 exempt
 exempt
 
-TR, IL, FO, MA, PS, MK, MX, HR, JO, SG,
-CL, KR, SACU, EG
-TR, IL, FO, MA, PS, MK, MX, HR, JO, SG,
-CL, TN, KR, LB, SACU, EG
 TR, IL, FO, MA, PS, MK, MX, HR, JO, SG,
 CL, TN, KR, LB, SACU, EG
 TR, IL, FO, MA, PS, MK, MX, HR, JO, SG,
@@ -6084,7 +6076,7 @@ CL, TN, KR, LB, SACU, EG
 
 Régime tarifaire AELE
 
-Annexe 3188
+Annexe 3186
 (art. 1, let. b)
 
 Droits de douane à l’importation pour le Lesotho:
@@ -6113,9 +6105,9 @@ ex1603.00 00
 99 91
 99 99
 
+186
+187
 188
-189
-190
 
 46
 
@@ -6133,7 +6125,7 @@ taux normal moins 80 %
 exempt
 exempt
 exempt
-exempt189
+exempt187
 exempt
 
 jusqu’au 30 juin 2008
@@ -6155,7 +6147,7 @@ jusqu’au 30 juin 2008
 du 1er juillet 2008 au 30 juin 2009
 dès le 1er juillet 2009
 
-exempt190
+exempt188
 taux normal moins 75 %
 taux normal moins 80 %
 exempt
@@ -6175,7 +6167,7 @@ taux normal moins 75 %
 taux normal moins 80 %
 exempt
 
-Nouvelle teneur selon le ch. II al. 1 de l'O du 4 juillet 2007 (RO 2007 3483).
+Nouvelle teneur selon le ch. II al. 1 de l’O du 4 juillet 2007 (RO 2007 3483).
 marchandises de ces nos, exceptées celles de poissons ou de mammifères marins
 marchandises de ce no, exceptées celles de poissons, de crustacés, de mollusques ou
 d’autres invertébrés aquatiques
@@ -6219,7 +6211,7 @@ ex2301.10 11/10 90
 5301.10 00/
 5302.90 00
 
-exempt191
+exempt189
 exempt
 exempt
 exempt
@@ -6241,7 +6233,7 @@ Les taux des droits de douane mentionnés ne sont applicables que si les preuves
 l’origine contiennent le renvoi «LDC/PMA: Art. 2.2 CH-SACU satisfied». A défaut,
 les taux des droits de douane figurant à l’annexe 2 sont applicables.
 
-191
+189
 
 marchandises de ces nos, exceptées celles de mammifères marins
 
@@ -6251,7 +6243,7 @@ marchandises de ces nos, exceptées celles de mammifères marins
 
 Régime tarifaire AELE
 
-Annexe 4192
+Annexe 4190
 (art. 2)
 
 Droits de douane à l’exportation
@@ -6272,7 +6264,7 @@ fr. par
 36
 37
 
-192
+190
 
 48
 
@@ -6304,4 +6296,4 @@ exempt
 exempt
 exempt
 
-Introduite par le ch. II al. 2 de l'O du 4 juillet 2007 (RO 2007 3483).
+Introduite par le ch. II al. 2 de l’O du 4 juillet 2007 (RO 2007 3483).
