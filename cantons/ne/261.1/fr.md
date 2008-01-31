@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "261.1"
 title: "Loi d'introduction de la loi fédérale sur la poursuite pour dettes et la faillite"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/61708/fr"
+version: "2008-02-01"
+source: "https://www.lexfind.ch/tolv/61710/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11658"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ d'exécution de la loi fédérale
 sur la poursuite pour dettes et la faillite (LELP)
 
 Etat au
-24 mai 2006
+er
+1 février 2008
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la poursuite pour dettes et la faillite (LP), du 11 avril
@@ -30,77 +31,67 @@ décrète:
 CHAPITRE PREMIER
 Organisation
 Arrondissements
-d’administration
-des poursuites
 
-Article premier2) 1Le canton de Neuchâtel
-arrondissements d’administration des poursuites:
-
-est
-
-divisé
-
-en
-
-deux
-
-a) l'arrondissement du Littoral et du Val-de-Travers, comprenant les districts
-de Neuchâtel, de Boudry et du Val-de-Travers;
-b) l'arrondissement des Montagnes et du Val-de-Ruz, comprenant les districts
-de La Chaux-de-Fonds, du Locle et du Val-de-Ruz.
+Article premier2) 1Le canton de Neuchâtel forme un arrondissement de
+poursuite pour dettes et un arrondissement d'administration des faillites.
 2
 
-Chaque arrondissement est pourvu d'un office des poursuites dont le siège
-est désigné par le Conseil d'Etat. L'office est dirigé par un préposé.
-Arrondissement
-d'administration
-des faillites
+L'arrondissement de poursuite pour dettes est pourvu d'un office des
+poursuites dirigé par le préposé aux poursuites.
+3
 
-Art. 1a3) 1Le canton de Neuchâtel forme un arrondissement d'administration
-des faillites.
-2
+L'arrondissement d'administration des faillites est pourvu d'un office des
+faillites dirigé par le préposé aux faillites.
+4
 
-Cet arrondissement est pourvu d'un office des faillites dont le siège est
-désigné par le Conseil d'Etat. L'office est dirigé par un préposé.
-Structure
+Le siège de chacun des offices est désigné par le Conseil d'Etat.
 
-Art. 1b4) Le Conseil d’Etat institue:
-a) des antennes régionales chargées de donner des renseignements et
-d'exécuter des tâches de proximité;
+Antennes et
+centres de
+compétences
+
+Organisation
+administrative
+
+Art. 1a3) Le Conseil d'Etat peut instituer:
+a) des antennes régionales chargées d'exécuter des tâches de proximité;
 b) un ou plusieurs centres de compétences spécifiques.
+Art. 1b4) 1Le Conseil d'Etat désigne le département et le service auxquels
+sont rattachés l'office des poursuites et l'office des faillites.
+2
+
+Il arrête les principales tâches et compétences du service.
+
+Art. 1c5)
 
 FO 1996 No 87
 1)
 RS 281.1
 2)
-Teneur selon L du 22 mars 2000 (FO 2000 N° 25) avec effet au 1er février 2001 et L du 29
-juin 2005 (FO 2005 N° 50) avec effet au 1er janvier 2006
+Teneur selon L du 22 mars 2000 (FO 2000 N° 25) avec effet au 1er février 2001, L du 29 juin
+2005 (FO 2005 N° 50) avec effet au 1er janvier 2006 et L du 6 décembre 2006 (FO 2006 N°
+95) avec effet au 1er février 2008
 3)
-Introduit par L du 22 mars 2000 (FO 2000 N° 25) avec effet au 1er février 2001 et teneur
-selon L du 29 juin 2005 (FO 2005 N° 50) avec effet au 1er janvier 2006
+Introduit par L du 22 mars 2000 (FO 2000 N° 25) avec effet au 1er février 2001, modifié par L
+du 29 juin 2005 (FO 2005 N° 50) avec effet au 1er janvier 2006 et L du 6 décembre 2006 (FO
+2006 N° 95) avec effet au 1er février 2008
 4)
-Introduit par L du 22 mars 2000 (FO 2000 N° 25) avec effet au 1er février 2001 et teneur
-selon L du 29 juin 2005 (FO 2005 N° 50) avec effet au 1er janvier 2006
+Introduit par L du 22 mars 2000 (FO 2000 N° 25) avec effet au 1er février 2001, modifié par L
+du 29 juin 2005 (FO 2005 N° 50) avec effet au 1er janvier 2006 et L du 6 décembre 2006 (FO
+2006 N° 95) avec effet au 1er février 2008
+5)
+Abrogé par L du 6 décembre 2006 (FO 2006 N° 95) avec effet au 1er février 2008
 
 1
 
 261.1
-Organisation
-administrative
-
-Art. 1c5) 1Le Conseil d'Etat désigne le département et le service auxquels
-sont rattachés les offices des poursuites et l'office des faillites.
-2
-
-Il arrête les principales tâches et compétences du service.
-
 Autorités de
 surveillance
 a) désignation
 
-Art. 26) La surveillance de tous les organes de la poursuite, notamment des
-offices des poursuites et des faillites et des agents délégués, est exercée par
-deux autorités:
+Art. 26) La surveillance de tous les organes de la poursuite, notamment celle
+de l'office des poursuites, de l'office des faillites et des agents délégués, est
+exercée par deux autorités:
 a) une section du Tribunal cantonal, en qualité d'autorité cantonale supérieure
 de surveillance;
 b) le département désigné par le Conseil d'Etat, en qualité d'autorité cantonale
@@ -143,8 +134,8 @@ rémunération de l'administration ordinaire ou spéciale de la faillite (art. 4
 OELP).
 2
 
-Elle inspecte au moins une fois l'an les offices des poursuites et des faillites et
-les administrations spéciales en s'appuyant sur le service désigné.
+Elle inspecte au moins une fois l'an l'office des poursuites, l'office des faillites
+et les administrations spéciales en s'appuyant sur le service désigné.
 3
 
 Elle édicte les directives nécessaires et les publie.
@@ -153,26 +144,29 @@ Elle édicte les directives nécessaires et les publie.
 
 Elle publie chaque année les lignes directrices relatives au calcul du minimum
 vital.
+Art. 4a9)
 
-5)
 6)
 
 7)
 
 8)
 
+9)
+
 2
 
-Introduit par L du 29 juin 2005 (FO 2005 N° 50) avec effet au 1er janvier 2006
+Teneur selon L du 22 mars 2000 (FO 2000 N° 25) avec effet au 1er février 2001, L du 29 juin
+2005 (FO 2005 N° 50) avec effet au 1er janvier 2006 et L du 6 décembre 2006 (FO 2006 N°
+95) avec effet au 1er février 2008
 Teneur selon L du 22 mars 2000 (FO 2000 N° 25) avec effet au 1er février 2001 et L du 29
 juin 2005 (FO 2005 N° 50) avec effet au 1er janvier 2006
-Teneur selon L du 22 mars 2000 (FO 2000 N° 25) avec effet au 1er février 2001 et L du 29
-juin 2005 (FO 2005 N° 50) avec effet au 1er janvier 2006
-Teneur selon L du 22 mars 2000 (FO 2000 N° 25) avec effet au 1er février 2001 et L du 29
-juin 2005 (FO 2005 N° 50) avec effet au 1er janvier 2006
+Teneur selon L du 22 mars 2000 (FO 2000 N° 25) avec effet au 1er février 2001, L du 29 juin
+2005 (FO 2005 N° 50) avec effet au 1er janvier 2006 et L du 6 décembre 2006 (FO 2006 N°
+95) avec effet au 1er février 2008
+Abrogé par L du 29 juin 2005 (FO 2005 N° 50) avec effet au 1er janvier 2006
 
 261.1
-Art. 4a9)
 Personnel
 a) statut et
 rémunération
@@ -241,11 +235,10 @@ fautes légères.
 Les sanctions prévues contre un membre d'une administration spéciale de la
 faillite ou d'une commission de surveillance sont celles prévues à l'article 14,
 alinéa 2, LP.
-9)
 
-Abrogé par L du 29 juin 2005 (FO 2005 N° 50) avec effet au 1er janvier 2006
+10)
+
 Teneur selon L du 29 juin 2005 (FO 2005 N° 50) avec effet au 1er janvier 2006
-11)
 Teneur selon L du 29 juin 2005 (FO 2005 N° 50) avec effet au 1er janvier 2006
 12)
 Introduit par L du 29 juin 2005 (FO 2005 N° 50) avec effet au 1er janvier 2006
@@ -255,7 +248,7 @@ Teneur selon L du 29 juin 2005 (FO 2005 N° 50) avec effet au 1er janvier 2006
 RSN 150.10
 15)
 Introduit par L du 29 juin 2005 (FO 2005 N° 50) avec effet au 1er janvier 2006
-10)
+11)
 
 3
 
@@ -284,7 +277,7 @@ une succursale ou une agence dans le canton peut être désigné caisse des
 dépôts et de consignations.
 2
 
-Les offices des poursuites et des faillites sont autorisés à déposer des
+L'office des poursuites et l'office des faillites sont autorisés à déposer des
 sommes d'argent sur un compte de chèques postaux.
 3
 
@@ -327,7 +320,8 @@ soulevée (art. 79, al. 2, LP).
 16)
 
 Introduit par L du 29 juin 2005 (FO 2005 N° 50) avec effet au 1er janvier 2006
-Teneur selon L du 29 juin 2005 (FO 2005 N° 50) avec effet au 1er janvier 2006
+Teneur selon L du 29 juin 2005 (FO 2005 N° 50) avec effet au 1er janvier 2006 et L du 6
+décembre 2006 (FO 2006 N° 95) avec effet au 1er février 2008
 18)
 Teneur selon L du 29 juin 2005 (FO 2005 N° 50) avec effet au 1er janvier 2006
 17)
@@ -559,9 +553,9 @@ Règles diverses26)
 Registre des actes Art. 2627)
 de défaut de biens
 
-Chaque office tient un état des débiteurs contre lesquels ont été
-délivrés des actes de défaut de biens définitifs au sens des articles 115 et 149
-LP. Le droit de consultation est régi par l'article 8a LP.
+L'office des poursuites tient un état des débiteurs contre lesquels
+ont été délivrés des actes de défaut de biens définitifs au sens des articles 115
+et 149 LP. Le droit de consultation est régi par l'article 8a LP.
 
 Publication des
 enchères
@@ -585,11 +579,11 @@ locale ou aux moyens d'autres vecteurs de communication.
 
 Il détermine la forme et le contenu de ces publications, notamment celles
 intervenant par voie électronique.
-
 26)
 
 Teneur selon L du 29 juin 2005 (FO 2005 N° 50) avec effet au 1er janvier 2006
-Teneur selon L du 29 juin 2005 (FO 2005 N° 50) avec effet au 1er janvier 2006
+Teneur selon L du 29 juin 2005 (FO 2005 N° 50) avec effet au 1er janvier 2006 et L du 6
+décembre 2006 (FO 2006 N° 95) avec effet au 1er février 2008
 28)
 Abrogé par L du 29 juin 2005 (FO 2005 N° 50) avec effet au 1er janvier 2006
 29)
@@ -687,6 +681,7 @@ RLN I 196
 8
 
 261.1
+
 Loi promulguée par le Conseil d'Etat le 19 mars 1997.
 L'entrée en vigueur est immédiate.
 
@@ -709,11 +704,10 @@ Articles
 CHAPITRE 1
 
 Organisation
-Arrondissements d'administration des
-poursuites ............................................................
-Arrondissement d'administration des faillites ......
-Structure ..............................................................
+Arrondissements ..................................................
+Antennes et centres de compétences .................
 Organisation administrative .................................
+Abrogé ..................................................................
 Autorités de surveillance
 a) désignation .....................................................
 b) tâches et compétences
@@ -731,9 +725,6 @@ Dépôts et consignations ......................................
 
 CHAPITRE 2
 
-3
-4
-4a
 5
 6
 6a
@@ -748,6 +739,27 @@ CHAPITRE 2
 13
 14
 15
+
+16
+17
+18
+19
+
+20
+21
+22
+23
+24
+25
+
+Règles diverses
+Registre des actes de défaut de biens ................
+
+10
+
+3
+4
+4a
 
 Dispositions de procédure
 En matière de plainte
@@ -764,7 +776,7 @@ b) organisation de la procédure ..........................
 Représentation ....................................................
 Publications .........................................................
 
-10
+CHAPITRE 4
 
 2
 
@@ -785,23 +797,9 @@ CHAPITRE 3
 1b
 1c
 
-16
-17
-18
-19
-
-20
-21
-22
-23
-24
-25
+26
 
 261.1
-CHAPITRE 4
-
-Règles diverses
-Registre des actes de défaut de biens ................
 Abrogé .................................................................
 Abrogé .................................................................
 Autres publications ..............................................
@@ -815,7 +813,6 @@ Définition ..............................................................
 
 CHAPITRE 6
 
-26
 27
 28
 29
