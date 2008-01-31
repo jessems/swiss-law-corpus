@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.311"
 title: "Verordnung über die Volksschule"
 lang: "de"
-version: "2007-05-01"
-source: "https://www.lexfind.ch/tolv/144/de"
+version: "2008-02-01"
+source: "https://www.lexfind.ch/tolv/147/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31"
 format: "pdf"
 ---
@@ -794,21 +794,28 @@ V Volksschule
 
 Anhang 1 1)
 Lehrplan für den Kindergarten und die Volksschule
+Dieser Anhang wird durch Verweisung publiziert. Er kann bei der
+Staatskanzlei und beim Departement Bildung, Kultur und Sport eingesehen und bei der Staatskanzlei sowie beim Lehrmittelverlag bezogen werden.
 
-Anhang 2 2)
+Anhang 2
 Liste der obligatorischen und der empfohlenen Lehrmittel für die
-Volksschule 3)
-Diese Anhänge werden durch Verweisung publiziert. Sie können bei der
+Volksschule 2)
+Dieser Anhang wird durch Verweisung publiziert. Er kann bei der
+Staatskanzlei und beim Departement Bildung, Kultur und Sport eingesehen und bei der Staatskanzlei sowie beim Lehrmittelverlag bezogen werden.
+
+Anhang 3 3)
+Lehrplan für die Musikgrundschule
+Dieser Anhang wird durch Verweisung publiziert. Er kann bei der
 Staatskanzlei und beim Departement Bildung, Kultur und Sport eingesehen und bei der Staatskanzlei sowie beim Lehrmittelverlag bezogen werden.
 
 1) Fassung gemäss Verordnung vom 15. Februar 2006, in Kraft seit 1. August
 
 2006 (AGS 2006 S. 28).
-2) Eingefügt durch Verordnung vom 25. September 2002, in Kraft seit 1. Januar
-
-2003 (AGS 2002 S. 422).
-3) Fassung gemäss Verordnung vom 26. Mai 2004, in Kraft seit 1. August 2004
+2) Fassung gemäss Verordnung vom 26. Mai 2004, in Kraft seit 1. August 2004
 
 (AGS 2004 S. 68).
+3) Eingefügt durch Verordnung vom 14. November 2007, in Kraft seit 1. Februar
+
+2008 (AGS 2007 S. 517).
 
 16
