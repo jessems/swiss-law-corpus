@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "215.31"
 title: "Aufnahmereglement des Gymnasiums"
 lang: "de"
-version: "1998-10-01"
-source: "https://www.lexfind.ch/tolv/80822/de"
+version: "2008-02-01"
+source: "https://www.lexfind.ch/tolv/80823/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16362"
 format: "pdf"
 ---
@@ -98,18 +98,22 @@ praktischen Arbeit und eines Fachgesprächs festgestellt. Die praktische Arbeit
 dauert 90 bis 150 Minuten, das Fachgespräch 10 Minuten. Die Kantonale
 Rektorenkonferenz legt die Dauer der praktischen Arbeit fest.
 Kommissionen
-Art. 10.
-1 Der Erziehungsrat wählt Aufnahmeprüfungskommissionen aus Gymnasialund Sekundarlehrkräften.4
+Art. 10.4
+1
+Der Erziehungsrat wählt Aufnahmeprüfungskommissionen aus Gymnasialund Sekundarlehrkräften.5
 2
 Die Kommissionen:
 a) erarbeiten die Prüfungsaufgaben sowie verbindliche Korrektur- und
 Bewertungsanweisungen für die schriftlichen Prüfungen. Aufgaben und
 Anweisungen bedürfen der Genehmigung der Kantonalen
-Rektorenkonferenz;5
-b) bestimmen, welche Hilfsmittel verwendet werden dürfen.
+Rektorenkonferenz;6
+b) bestimmen, welche Hilfsmittel verwendet werden dürfen;
+c) erarbeiten verbindliche Kriterien für die Leistungsbeurteilung bei den
+Eignungsabklärungen in Musik und Bildnerischem Gestalten.
 Leitung und Abnahme
 Art. 11.
-1 Die Prüfung wird:
+1
+Die Prüfung wird:
 a) von der Rektorin oder vom Rektor geleitet;
 b) durch die von ihr oder ihm bezeichneten Lehrkräfte abgenommen.
 Dauer
@@ -118,11 +122,11 @@ Art. 12.
 Die schriftlichen Prüfungen in den einzelnen Fächern dauern je eine bis drei
 Stunden. Die Kantonale Rektorenkonferenz legt die Dauer für die einzelnen
 Fächer fest.
-2
-Die mündlichen Prüfungen dauern zehn Minuten.
+2 Die mündlichen Prüfungen dauern zehn Minuten.
 Mündliche Prüfungen
 Art. 13.
-1 Die Rektorin oder der Rektor erlässt nach Rücksprache mit den
+1
+Die Rektorin oder der Rektor erlässt nach Rücksprache mit den
 Fachgruppen Richtlinien über Gestaltung und Gewichtung der mündlichen
 Prüfungen.
 Unredlichkeit
@@ -131,23 +135,19 @@ Art. 14.
 Wer bei einer Prüfung unerlaubte Hilfe in Anspruch genommen oder sich
 einer anderen Unredlichkeit schuldig gemacht hat, kann von der Rektorin
 oder dem Rektor von der Prüfung ausgeschlossen werden.
-2
-Die Prüfung gilt als nicht bestanden.
-3
-Vor der Prüfung wird auf diese Bestimmung aufmerksam gemacht.
+2 Die Prüfung gilt als nicht bestanden.
+3 Vor der Prüfung wird auf diese Bestimmung aufmerksam gemacht.
 
 4. Resultat
 Noten
+
 a) im allgemeinen
 Art. 15.
-
 1 Die Leistungen werden mit Noten von 6 bis 1 bewertet. Die Noten 6 bis 4
-
 bezeichnen genügende, die Noten unter 4 ungenügende Leistungen.
 2
 Bei mündlichen Prüfungen sind halbe Noten, bei schriftlichen Prüfungen
 Zehntelsnoten zulässig.
-
 b) Fachnoten
 Art. 16.
 1
@@ -165,7 +165,7 @@ Die Prüfungskonferenz beschliesst über den Prüfungserfolg, soweit dieses
 Reglement nichts anderes bestimmt.
 2
 Sie besteht aus der Aufsichtskommission, den prüfenden Lehrkräften, der
-Rektorin oder dem Rektor sowie einer weiteren Vertretung der Schulleitung6.
+Rektorin oder dem Rektor sowie einer weiteren Vertretung der Schulleitung7.
 Ein Mitglied der Aufsichtskommission führt den Vorsitz.
 3 Stimmberechtigt sind die Mitglieder der Aufsichtskommission, die an den
 Prüfungen der betreffenden Schülerin oder des betreffenden Schülers
@@ -177,8 +177,7 @@ Stimmengleichheit entscheidet der oder die Vorsitzende.
 Entscheid
 a) Prüfungspunktzahl
 Art. 18.
-1
-Die Prüfungspunktzahl ist:
+1 Die Prüfungspunktzahl ist:
 a) grundsätzlich die Summe der Fachnoten in den Fächern Deutsch,
 Französisch, Mathematik 1 und Mathematik 2;
 b) für Bewerberinnen und Bewerber, welche zusätzlich die Prüfung in Latein
@@ -203,11 +202,12 @@ eine Prüfungspunktzahl von wenigstens 15,5 erreicht haben.
 2
 Für die übrigen ist Abs. 1 dieser Bestimmung nicht anwendbar.
 3
-Die Prüfungskonferenz berücksichtigt den Eignungsbericht 7, die Dauer der
+Die Prüfungskonferenz berücksichtigt den Eignungsbericht 8, die Dauer der
 Vorbildung und besondere Umstände.
 Einsicht und Notenmitteilung
 Art. 21.
-1 Die Resultate werden den zuletzt besuchten Schulen abgegeben.
+1
+Die Resultate werden den zuletzt besuchten Schulen abgegeben.
 2
 Lehrkräfte der zuletzt besuchten Schulen können in die Prüfungsarbeiten
 ihrer Schülerinnen und Schüler Einsicht nehmen.
@@ -218,24 +218,33 @@ Art. 22.
 1
 Die Aufnahme erfolgt auf eine Probezeit von einem Semester.
 Definitive Aufnahme
+
 Art. 23.
 1
 Die Promotionskonferenz beschliesst am Ende der Probezeit nach den
-
-Bestimmungen des Promotionsreglementes8 über die definitive Aufnahme.
-
-Wechsel des Schwerpunktfaches
-Art. 24.
+Bestimmungen des Promotionsreglementes9 über die definitive Aufnahme.
+Wechsel des Schwerpunktfachs
+a) vor dem Eintritt
+Art. 24.10
 1
-Das Schwerpunktfach kann frühestens nach der Probezeit gewechselt
-werden.
-2 Es kann ausnahmsweise vor dem Eintritt gewechselt werden, wenn:
+Das Schwerpunktfach kann vor dem Eintritt gewechselt werden, wenn:
 a) das gewünschte Schwerpunktfach an jenem Gymnasium, bei dem sich die
 Schülerin oder der Schüler angemeldet hat, nicht geführt wird;
 b) der Schwerpunktfachwechsel der Zuteilung an eine andere Schule durch
 den Erziehungsrat vorgezogen wird.
-3
-Der Wechsel kann von der Rektorin oder dem Rektor verweigert werden,
+2
+Das Amt für Mittelschulen kann zur Bildung ausgeglichener
+Klassenbestände den Wechsel anordnen, wenn eine Zuteilung an eine andere
+Schule in Aussicht genommen wird, die Eltern der Schülerin oder des
+Schülers jedoch einen Schwerpunktfachwechsel vorziehen. Für die
+Schwerpunktfächer Musik und Bildnerisches Gestalten ist das Resultat der
+Eignungsabklärung massgebend.
+b) nach der Probezeit
+Art. 24bis.11
+1
+Das Schwerpunktfach kann nach der Probezeit einmal gewechselt werden.
+2
+Der Wechsel kann von der Rektorin oder vom Rektor verweigert werden,
 wenn die Bildung ausgeglichener Klassen beeinträchtigt wird.
 Wiederholung der Prüfung
 Art. 25.
@@ -243,16 +252,16 @@ Art. 25.
 Wer nach der Prüfung oder am Ende der Probezeit abgewiesen wird, kann
 die Aufnahmeprüfung frühestens beim nächsten ordentlichen Termin
 wiederholen.
-2 Eine zweite Wiederholung ist ausgeschlossen.
+2
+Eine zweite Wiederholung ist ausgeschlossen.
 
 III. Aufnahme in eine höhere Klasse
 Staatliche Gymnasien
 Art. 26.
-1
-Wer ein staatliches Gymnasium besucht, kann prüfungsfrei übertreten, wenn
+1 Wer ein staatliches Gymnasium besucht, kann prüfungsfrei übertreten, wenn
 sachliche Gründe für einen Übertritt vorliegen und die Bildung
 ausgeglichener Klassen nicht beeinträchtigt wird. Vorbehalten bleibt Art. 4bis
-des Mittelschulgesetzes9.
+des Mittelschulgesetzes12.
 2
 Verfügungen über Promotion und Disziplinarmassnahmen bleiben gültig.
 Andere Maturitätsschulen
@@ -261,7 +270,8 @@ Art. 27.
 Wer eine andere öffentliche oder öffentlich anerkannte Maturitätsschule
 besucht, wird von der Rektorin oder vom Rektor in das geeignete Schuljahr
 und Schwerpunktfach eingeteilt.
-2 Die Rektorin oder der Rektor kann für den Einteilungsentscheid eine
+2
+Die Rektorin oder der Rektor kann für den Einteilungsentscheid eine
 Prüfung anordnen.
 3
 Die Aufnahme erfolgt auf eine Probezeit von einem Semester.
@@ -272,8 +282,7 @@ Promotionsbedingungen nicht erfüllen, in eine andere Klasse oder ein anderes
 Schwerpunktfach aufnehmen.
 Übrige
 Art. 28.
-1
-Übrige Bewerberinnen und Bewerber haben eine Prüfung abzulegen.
+1 Übrige Bewerberinnen und Bewerber haben eine Prüfung abzulegen.
 2
 Die Rektorin oder der Rektor bestimmt Art, Umfang und Dauer der Prüfung.
 3
@@ -284,15 +293,16 @@ Art. 29.
 1
 Die Aufnahme gemäss Art. 27 und 28 dieses Reglementes in das vierte
 Schuljahr ist grundsätzlich ausgeschlossen.
-2 Die Rektorin oder der Rektor kann Ausnahmen bewilligen.
+2
+Die Rektorin oder der Rektor kann Ausnahmen bewilligen.
 3
 Wer eine andere Schule wegen eines drohenden Ausschlusses verlässt, kann
 von der Rektorin oder vom Rektor abgewiesen werden.
+
 Hospitierende
 Art. 30.
-1
-Die Rektoratskommission beschliesst auf Antrag der Promotionskonferenz
-über die definitive Aufnahme von Hospitierenden10 aufgrund der Leistungen
+1 Die Rektoratskommission beschliesst auf Antrag der Promotionskonferenz
+über die definitive Aufnahme von Hospitierenden13 aufgrund der Leistungen
 im Unterricht.
 2
 Sie kann eine Aufnahmeprüfung verlangen.
@@ -300,15 +310,13 @@ Sie kann eine Aufnahmeprüfung verlangen.
 IV. Schlussbestimmungen
 Aufhebung bisherigen Rechts
 Art. 31.
-
-1 Das Aufnahmereglement der Kantonsschulen vom 29. September 1982 11
-
+1
+Das Aufnahmereglement der Kantonsschulen vom 29. September 1982 14
 wird aufgehoben.
-
 Vollzugsbeginn
 Art. 32.
 1
-Dieses Reglement wird nach der Genehmigung durch die Regierung 12 ab 1.
+Dieses Reglement wird nach der Genehmigung durch die Regierung 15 ab 1.
 Oktober 1998 angewendet.
 Im Namen des Erziehungsrates,
 Der Präsident:
@@ -331,15 +339,18 @@ Dr. Dieter J. Niedermann
 
 1 Im Amtlichen Schulblatt veröffentlicht am 15. August 1998, SchBl 1998,
 Nr. 7-8; von der Regierung genehmigt am 4. August 1998; in Vollzug ab 1.
-Oktober 1998.
+Oktober 1998. Geändert durch Nachtrag vom 16. Januar 2008, nGS 43-92.
 2 sGS 215.1.
 3 Vgl. Art. 35 Abs. 2 MSG, sGS 215.1.
-4 Vgl. Art. 72 MSG, sGS 215.1.
-5 Art. 27 MSG, sGS 215.1.
-6 Art. 22 ff. MSG, sGS 215.1.
-7 Vgl. Art. 35 Abs. 2 MSG, sGS 215.1.
-8 Promotionsreglement des Gymnasiums, SchBl 1998, Nr. 7-8.
-9 sGS 215.1.
-10 Art. 20 MSV, sGS 215.11.
-11 nGS 29-48 (sGS 215.31).
-12 Art. 35 Abs. 3 MSG, sGS 215.1.
+4 Fassung gemäss Nachtrag.
+5 Vgl. Art. 72 MSG, sGS 215.1.
+6 Art. 27 MSG, sGS 215.1.
+7 Art. 22 ff. MSG, sGS 215.1.
+8 Vgl. Art. 35 Abs. 2 MSG, sGS 215.1.
+9 Promotionsreglement des Gymnasiums, SchBl 1998, Nr. 7-8.
+10 Fassung gemäss Nachtrag.
+11 Eingefügt durch Nachtrag.
+12 sGS 215.1.
+13 Art. 20 MSV, sGS 215.11.
+14 nGS 29-48 (sGS 215.31).
+15 Art. 35 Abs. 3 MSG, sGS 215.1.
