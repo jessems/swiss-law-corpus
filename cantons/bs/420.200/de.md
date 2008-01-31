@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "420.200"
 title: "Kantonales Gesetz über die Berufsbildung"
 lang: "de"
-version: "2006-01-19"
-source: "https://www.lexfind.ch/tolv/15405/de"
+version: "2008-02-01"
+source: "https://www.lexfind.ch/tolv/15406/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3626"
 format: "pdf"
 ---
@@ -22,8 +22,8 @@ I. Geltungsbereich . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 II. Vollzugsbehörden . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Regierungsrat . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Departemente . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Zusammenarbeit mit Berufsverbänden . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Departement . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Zusammenarbeit mit Organisationen der Arbeitswelt . . . . . . . . . . . . . . . . .
 Berufsbildungs- und Fachkommissionen . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 3
@@ -32,7 +32,13 @@ Berufsbildungs- und Fachkommissionen . . . . . . . . . . . . . . . . . . . . . .
 4
 5
 
-III. Berufsberatung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+III. Qualitätsentwicklung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Grundsatz . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+5
+5
+
+IV. Berufsberatung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Zuständigkeit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Aufgaben . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
@@ -40,126 +46,133 @@ Aufgaben . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 5
 5
 
-IV. Berufliche Grundausbildung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-1. Allgemeine Vorschriften . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Anwendbarkeit für die Anlehre . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Mindestalter für Lehrlinge, Ausnahmen . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Ausbildungsbewilligung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Entzug der Bewilligung zur Lehrlingsausbildung . . . . . . . . . . . . . . . . . . . . .
-Erhöhung der nach Reglement zulässigen Lehrlingszahl . . . . . . . . . . . . . . .
-Aus- und Weiterbildung der Lehrmeister . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Einführungskurse für Lehrlinge . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Berufslehre von Behinderten . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Information und Mitsprache . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+V. Vorbereitung auf die berufliche Grundbildung . . . . . . . . . . . . . . . . . . . . . .
+Grundsatz . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-5
-5
-5
-5
+6
+6
+
+VI. Berufliche Grundbildung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+6
+
+1. Allgemeine Vorschriften . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Mindestalter für Lernende, Ausnahmen . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Bildungsbewilligung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Entzug der Bildungsbewilligung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Höchstzahl der Lernenden . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Bildung und Weiterbildung der Berufsbildnerinnen und Berufsbildner . . .
+Überbetriebliche Kurse und vergleichbare dritte Lernorte . . . . . . . . . . . . .
+Berufliche Grundbildung von Behinderten . . . . . . . . . . . . . . . . . . . . . . . . . .
+Information und Mitsprache . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Anrechnung von Lernleistungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Berufliche Grundbildung von Begabten . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
 6
 6
 6
+7
 7
 7
 7
 8
+8
+8
+9
 
-2. Lehrverhältnis . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+2. Bildung in beruflicher Praxis . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Lehrvertrag . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Kostenregelung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Probezeit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Änderung der Lehrzeit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Kinder- und Jugendgesundheitsdienst (KID) . . . . . . . . . . . . . . . . . . . . . . . . .
+Änderung der Dauer der beruflichen Grundbildung . . . . . . . . . . . . . . . . . . .
+Kinder- und Jugendgesundheitsdienst . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Unfallversicherung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Lehraufsicht . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Zwischenprüfungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Lehrvertragsauflösungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-8
-8
-8
 9
 9
 9
 9
 9
+9
+10
+10
 10
 10
 
-3. Beruflicher Unterricht und Lehrwerkstätten . . . . . . . . . . . . . . . . . . . . . . .
+3. Schulische Bildung und Lehrwerkstätten . . . . . . . . . . . . . . . . . . . . . . . . . .
 Schulbesuch . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Befreiung vom Unterricht . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Berufsmittelschule, Freifächer, Stützkurse . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Berufsmaturitätsunterricht, Freikurse, Stützkurse . . . . . . . . . . . . . . . . . . . .
 Lehrwerkstätten . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Auswärtige Fachklassen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-10
-10
-10
+11
+11
 11
 11
 11
 
 1
-1. 5. 2006 73
+1. 5. 2008 79
 
 420.200
 
-Berufsbildung / Berufsschulen
+Berufsbildung
 
-4. Lehrabschlussprüfungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Auswärtige Fachklassen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Private Anbieter . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+11
+12
+
+4. Prüfungen und andere Qualifikationsverfahren . . . . . . . . . . . . . . . . . . . . .
 Organisation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Zulassung zu den Prüfungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Zeitpunkt der Prüfungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Personen ohne Berufslehre und Schüler privater Fachschulen . . . . . . . . . . .
 Unentgeltlichkeit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Fähigkeitszeugnis . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Berufsattest und Fähigkeitszeugnis . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 12
 12
 12
 12
-12
-12
-13
-
-5. Anlehre . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Vertragsgenehmigung und Ausweis . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Schulbesuch . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-13
 13
 13
 
-V. Berufliche Weiterbildung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+5. Grundbildung mit Berufsattest . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Grundsatz . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Höhere Berufsausbildung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 13
 13
-14
 
-VI. Berufsbildungsforschung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+VII. Nachholbildung, berufsorientierte Weiterbildung und höhere Berufsbildung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Grundsatz . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Höhere Berufsbildung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+13
+
+VIII. Entwicklung der Berufsbildung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Grundsatz . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 14
 14
 
-VII. Beiträge und Subventionen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+IX. Beiträge und Subventionen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Ausbildungsbeiträge . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Kantonssubventionen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Entschädigungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Lehrlingsturnen, Ferienlager, Freizeitsport . . . . . . . . . . . . . . . . . . . . . . . . . .
+Berufsschulsport, Ferienlager, Freizeitsport für Lernende . . . . . . . . . . . . . .
 
 14
 14
 14
-15
+14
 15
 
-VIII. Rechtspflege . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+X. Rechtspflege . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Zivilrechtliche Streitigkeiten . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Verfügungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Einsprache . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Rekurs . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Verzeigungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -168,10 +181,9 @@ Verzeigungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 15
 15
 15
-16
-16
+15
 
-IX. Interkantonale und regionale Zusammenarbeit . . . . . . . . . . . . . . . . . . . .
+XI. Interkantonale und regionale Zusammenarbeit . . . . . . . . . . . . . . . . . . . .
 Zusammenarbeit und Vollzug . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Interkantonale Konferenzen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
@@ -179,351 +191,349 @@ Interkantonale Konferenzen . . . . . . . . . . . . . . . . . . . . . . . . . . .
 16
 16
 
-X. Schlussbestimmungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+XII. Schlussbestimmungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Aufhebung kantonaler Vorschriften . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Inkrafttreten . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Wirksamkeit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-17
-17
-17
+16
+16
+16
 
 2
+
+13
+13
 
 Berufsbildungsgesetz
 
 420.200
 
 Kantonales Gesetz über die Berufsbildung
-Vom 21. Februar 1985
-Der Grosse Rat des Kantons Basel-Stadt erlässt, auf Antrag der
-Grossratskommission, zur Durchführung des Bundesgesetzes über die
-Berufsbildung vom 19. April 19781) folgendes Gesetz:
+Vom 12. September 2007
+Der Grosse Rat des Kantons Basel-Stadt, nach Einsichtnahme in
+den Ratschlag des Regierungsrates Nr. 07.0576.01 vom 24. April 2007
+sowie in den Bericht der Bildungs- und Kulturkommission Nr.
+07.0576.02 vom 15. August 2007, zur Durchführung des Bundesgesetzes
+über die Berufsbildung vom 13. Dezember 2002, beschliesst:
 
 I. Geltungsbereich
 § 1. Das Gesetz regelt:
 a) den Vollzug des Bundesgesetzes über die Berufsbildung vom
-19. April 1978;
-b) die interkantonale Zusammenarbeit auf dem Gebiete der Berufsbildung, soweit der Kanton darüber bestimmen kann.
+13. Dezember 2002
+b) die interkantonale Zusammenarbeit sowie die Zusammenarbeit
+mit den Organisationen der Arbeitswelt auf dem Gebiete der Berufsbildung, soweit der Kanton darüber bestimmen kann
 2
-Lehr- und Ausbildungsverhältnisse, die nicht dem Bundesgesetz unterstellt und nicht in andern kantonalen Erlassen behandelt sind, können durch Verordnung geregelt werden.
+Bildungen, die nicht dem Bundesgesetz unterstellt und nicht in andern kantonalen Erlassen behandelt sind, können durch Verordnung
+geregelt werden.
 
 II. Vollzugsbehörden
 Regierungsrat
 § 2. Der Regierungsrat ist zuständig für:
-a) den Erlass der Vollzugsbestimmungen, soweit er nicht andere Stellen damit betraut;
+a) den Erlass der Vollzugsbestimmungen, soweit er nicht andere Stellen damit betraut
 b) den Abschluss von Vereinbarungen mit andern Kantonen zur Zusammenarbeit im Gesetzesvollzug, soweit das Gesetz kein anderes
-Organ bezeichnet;
-c) die nach Art. 65 Abs. 2 des Bundesgesetzes vorgeschriebene Koordination;
-d) die Wahl der Berufsbildungskommissionen;
-e) die Aufsicht über private Fachschulen, deren Schüler zur Lehrabschlussprüfung gemäss Art. 41 Abs. 2 des Bundesgesetzes zugelassen werden.
-
-1)
-
-SR 412.10.
+Organ bezeichnet
+c) die Wahl der Berufsbildungskommissionen
 
 3
-1. 5. 2006 73
+1. 5. 2008 79
 
 420.200
 
-Berufsbildung / Berufsschulen
+Berufsbildung
 
-Departemente
-§ 3.2) Das zuständige Departement hat folgende Aufgaben:
-a) Aufsicht über die betriebliche Ausbildung und Lehrabschlussprüfung;
-b) Koordination der beruflichen Ausbildung in Lehrbetrieb, Berufsschule und Einführungskursen;
-c) Berichterstattung an das Bundesamt gemäss Art. 65 Abs. 3 des
-Bundesgesetzes;
-d) Erlass von Ausbildungs- und Prüfungsreglementen für Berufe, die
-noch nicht durch ein eidgenössisches Reglement erfasst sind;
-e) Entscheid in Zweifelsfällen über die Anwendbarkeit des Gesetzes
-auf einzelne Lehr- bzw. Ausbildungsverhältnisse;
-f) Organisation und Aufsicht der Berufsberatung;
-g) Aufsicht über die Berufsschulen und die staatlichen Lehrwerkstätten;
-h) Aufsicht über die Durchführung des obligatorischen Turn- und
-Sportunterrichts für Lehrlinge;
-i) Erlass von Lehrplänen für Berufe, die noch nicht durch ein eidgenössisches Reglement erfasst sind;
-j) Fortbildung der Berufsschullehrer;
-k) Berufswahlvorbereitung in den Schulen, in Zusammenarbeit mit
-der Berufsberatung;
-l) Aufsicht über die Durchführung der ärztlichen Lehrlingsuntersuchungen.
+Departement
+§ 3. Das zuständige Departement hat folgende Aufgaben:
+a) Aufsicht über die Bildung in beruflicher Praxis, die Prüfungen und
+anderen Qualifikationsverfahren
+b) Koordination der beruflichen Bildung in Lehrbetrieb, Berufsfachschule und überbetrieblichen Kursen sowie vergleichbaren dritten
+Lernorten
+c) Erlass von Bildungsverordnungen für Berufe, die nicht durch eine
+eidgenössische Verordnung erfasst sind
+d) Entscheid in Zweifelsfällen über die Anwendbarkeit des Gesetzes
+auf einzelne Ausbildungen
+e) Organisation der Berufs-, Studien- und Laufbahnberatung und
+deren Aufsicht
+f) Aufsicht über die Berufsfachschulen, die staatlichen Lehrwerkstätten und die Höheren Fachschulen
+g) Aufsicht über die Durchführung des obligatorischen Turn- und
+Sportunterrichts für Lernende
+h) Weiterbildung der Lehrkräfte an Berufsfachschulen
+i) Berufswahlvorbereitung in den Schulen, in Zusammenarbeit mit
+der Berufsberatung
+j) Aufsicht über die Durchführung der ärztlichen Untersuchungen
+von Lernenden
+k) Aufsicht über private Berufsfachschulen, deren Lernende zu
+einem Qualifikationsverfahren gemäss Art. 33 des Bundesgesetzes zugelassen werden
+l) Bildung der Berufsbildnerinnen und Berufsbildner gemäss Art. 45
+Abs. 3 BBG
+m) Abschluss von Vereinbarungen mit Organisationen der Arbeitswelt und anderen Institutionen
+n) Erlass von speziellen Bestimmungen für Pilotprojekte zur Weiterentwicklung der Berufsbildung
 2
 Das Departement betraut mit dem Vollzug des Bundesgesetzes und
-dieses Gesetzes, insbesondere mit der Beaufsichtigung der Ausbildung
-in den Betrieben, eine Verwaltungsabteilung, die zuständig ist, wenn
+dieses Gesetzes, insbesondere mit der Beaufsichtigung der Bildung in
+beruflicher Praxis, eine Verwaltungsabteilung, die zuständig ist, wenn
 das Bundesgesetz von «kantonaler Behörde» spricht.
-Zusammenarbeit mit Berufsverbänden
-§ 4. Die Berufsverbände sind bei Massnahmen von grundsätzlicher
-Bedeutung vorgängig anzuhören. Als Berufsverbände im Sinne dieses
-Gesetzes gelten Arbeitgeber- und Arbeitnehmerorganisationen.
-
-2)
+Zusammenarbeit mit Organisationen der Arbeitswelt
+§ 4. Die Organisationen der Arbeitswelt sind bei Massnahmen von
+grundsätzlicher Bedeutung vorgängig anzuhören. Als Organisationen
+der Arbeitswelt im Sinne dieses Gesetzes gelten Sozialpartner, Berufsverbände, andere zuständige Organisationen und andere Anbieter der
+Berufsbildung.
+2
+Der Kanton kann die Schaffung von Berufsbildungsfonds unterstützen.
 
 4
-
-§ 3 in der Fassung des RRB (gestützt auf § 56 Abs. 2 Organisationsgesetz) vom
-26. 8. 2003 (wirksam seit 1. 1. 2004).
 
 Berufsbildungsgesetz
 
 420.200
 
 Berufsbildungs- und Fachkommissionen
-§ 5. Dem zuständigen Departement stehen in Fragen der Ausbildung
-im Betrieb, des Lehrlingsschutzes und der Berufsberatung eine Kommission für die gewerbliche und eine Kommission für die kaufmännische Berufsbildung zur Seite. Es kann für die hauswirtschaftliche Ausbildung eine spezielle Kommission bestellen.3)
+§ 5. Dem zuständigen Departement stehen in Fragen der Bildung in
+beruflicher Praxis und an der Berufsfachschule, des Schutzes von Lernenden und der Berufsberatung zwei Kommissionen zur Seite:
+– Kommission für die Berufsbildung in Gewerbe, Industrie und
+Dienstleistung
+– Kommission für die kaufmännische Berufsbildung
+Es kann für andere Ausbildungen spezielle Kommissionen bestellen.
 2
-Zur Mitwirkung bei der Kontrolle der Lehrlingsausbildung in den
-Betrieben wählen die Berufsbildungskommissionen Fachkommissionen.
+Zur Mitwirkung bei der Kontrolle der Ausbildung von Lernenden in
+den Betrieben wählen die Berufsbildungskommissionen die Mitglieder
+der Fachkommissionen.
 3
-Sofern in einem Lehrberuf keine Fachkommission besteht, ist die zuständige Verwaltungsabteilung berechtigt, zur Kontrolle von Lehrverhältnissen Experten beizuziehen.
+Sofern in einem Lehrberuf keine Fachkommission besteht, ist die zuständige Verwaltungsabteilung berechtigt, zur Kontrolle von Lehrverhältnissen Expertinnen und Experten beizuziehen.
 
-III. Berufsberatung
-Zuständigkeit
-§ 6. Kantonale Zentralstelle im Sinne von Art. 4 des Bundesgesetzes
-ist die für die Berufsberatung zuständige Verwaltungsabteilung. Sie
-kann einen Psychologen beiziehen.
+III. Qualitätsentwicklung
+Grundsatz
+§ 6. Das zuständige Departement fördert die Einführung und die
+Pflege von Systemen der Qualitätsentwicklung bei Anbietern von Berufsbildung.
 2
-Sie fördert die Weiterbildung der Berufsberater und arbeitet zur gesamtschweizerischen Koordination mit den Zentralstellen der anderen
-Kantone zusammen.
+Die Qualitätsentwicklung erfolgt in Abstimmung mit den vom Bund
+erlassenen Qualitätsstandards und nach Grundsätzen, die unter den
+Kantonen sowie zwischen Bund und Kantonen vereinbart wurden.
+3
+Für die öffentlichen Berufsfachschulen gilt überdies das Rahmenkonzept für das Qualitätsmanagement an den Schulen des Kantons
+Basel-Stadt.
+
+IV. Berufsberatung
+Zuständigkeit
+§ 7. Im Sinne von Art. 51 des Bundesgesetzes sorgt die für die Berufsberatung zuständige Verwaltungsabteilung für eine Berufs- und Laufbahnberatung.
+2
+Sie fördert die Weiterbildung der Berufsberaterinnen und -berater
+und arbeitet zur gesamtschweizerischen Koordination mit den zuständigen Stellen der anderen Kantone zusammen.
 Aufgaben
-§ 7. Die Aufgaben der Berufsberatung sind in Art. 3 der Verordnung
-zum Bundesgesetz umschrieben und werden durch die kantonale Verordnung ergänzt. Alle Schüler sind im letzten Jahr vor ihrem Schulaustritt auf ihre Berufswahl vorzubereiten.
-
-IV. Berufliche Grundausbildung
-1. allgemeine vorschriften
-
-Anwendbarkeit für die Anlehre
-§ 8. Dieses Gesetz findet mit Ausnahme der Bestimmungen über die
-Einführungskurse und Lehrabschlussprüfungen sinngemäss auch für
-die Anlehre Anwendung.
-
-3)
-
-§ 5 Abs. 1 in der Fassung des RRB (gestützt auf § 56 Abs. 2 Organisationsgesetz) vom 26. 8. 2003 (wirksam seit 1. 1. 2004).
+§ 8. Die Aufgaben der Berufsberatung sind in Art. 55 der Verordnung zum Bundesgesetz umschrieben und werden durch die kantonale
+Verordnung ergänzt. Sie berät auch über die Angebote im Bereich der
+höheren Berufsbildung.
 
 5
-1. 5. 2006 73
+1. 5. 2008 79
 
 420.200
 
-Berufsbildung / Berufsschulen
+Berufsbildung
 
-Mindestalter für Lehrlinge, Ausnahmen
-§ 9. Über Gesuche um Zulassung von Jugendlichen zur Berufslehre
-vor Erreichung des Mindestalters gemäss Art. 9 Abs. 2 des Bundesgesetzes entscheidet die zuständige Verwaltungsabteilung.
-Ausbildungsbewilligung
-§ 10. Ein Betrieb, der erstmals Lehrlinge ausbilden will, hat vor Abschluss des Lehrvertrages bei der zuständigen Verwaltungsabteilung
-schriftlich um eine Ausbildungsbewilligung nachzusuchen.
 2
-Ist ein Abweichen vom Ausbildungsreglement und Modell-Lehrgang
-vorgesehen, ist die systematisch und methodisch richtige Ausbildung
-der Lehrlinge durch ein betriebliches Ausbildungsprogramm sicherzustellen.
+
+Die Berufsberatung wirkt bei Massnahmen zur Verbesserung des
+Übergangs von der obligatorischen Schule in die Berufsbildung mit.
+3
+Die Berufsberatung unterstützt Personen bei der Zusammenstellung
+von Qualifikationsnachweisen gemäss Art. 4 der Verordnung zum Bundesgesetz. Sie stützt sich dabei auf Grundlagen und Verfahren, die
+unter den Kantonen, den Organisationen der Arbeitswelt und dem
+Bund vereinbart wurden.
+4
+Im Rahmen der interinstitutionellen Zusammenarbeit im Sozialbereich wirkt die Berufsberatung bei den koordinierten Massnahmen der
+Arbeitsmarkt- und Sozialbehörden mit.
+
+V. Vorbereitung auf die berufliche Grundbildung
+Grundsatz
+§ 9. Der Kanton sorgt für Angebote, um Personen mit Bildungsdefiziten auf die berufliche Grundbildung vorzubereiten.
+2
+In Ergänzung zu den eigenen Massnahmen kann der Kanton private
+Angebote fördern. Dies erfolgt in Koordination mit allfälligen Massnahmen der Arbeitsmarkt- und Sozialbehörden.
+
+VI. Berufliche Grundbildung
+1. allgemeine vorschriften
+
+Mindestalter für Lernende, Ausnahmen
+§ 10. Über Gesuche um Zulassung von Jugendlichen zur beruflichen
+Grundbildung vor Erreichung des Mindestalters gemäss Art. 30 Abs. 4
+des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel
+(ArG) in Verbindung mit Art. 55 der Verordnung 1 zum Arbeitsgesetz
+(ArGV 1) entscheidet die zuständige Verwaltungsabteilung.
+Bildungsbewilligung
+§ 11. Ein Betrieb, der erstmals Lernende ausbilden will, hat vor Abschluss des Lehrvertrages bei der zuständigen Verwaltungsabteilung
+schriftlich um eine Bildungsbewilligung nachzusuchen.
+2
+Findet die Bildung in beruflicher Praxis im Verbund mit Partnerbetrieben statt, ist die Bildung der Lernenden durch ein koordiniertes
+betriebliches Bildungsprogramm sicherzustellen.
 3
 Die zuständige Verwaltungsabteilung prüft, ob alle Voraussetzungen
-zur fachgemässen und verständnisvollen Ausbildung vorhanden sind.
-Der schriftliche Entscheid stützt sich in der Regel auf einen Bericht der
-Fachkommission oder von Experten.
-Entzug der Bewilligung zur Lehrlingsausbildung
-§ 11. Sind die erforderlichen Voraussetzungen für die Ausbildungsbewilligung während des ersten Lehrverhältnisses nicht mehr erfüllt,
-setzt die zuständige Verwaltungsabteilung dem Lehrbetrieb eine Frist
-zur Behebung der Mängel und kann nach deren unbenütztem Ablauf
-die Ausbildungsbewilligung widerrufen.
-2
-Soll nach Ablauf des ersten Lehrverhältnisses wegen schwerer
-Pflichtverletzung, fehlender fachlicher oder persönlicher Voraussetzungen das Recht zur Lehrlingsausbildung entzogen werden, so entscheidet das zuständige Departement auf Antrag der zuständigen Berufsbildungskommission.4)
-Erhöhung der nach Reglement zulässigen Lehrlingszahl
-§ 12. Auf begründetes Gesuch hin kann die zuständige Verwaltungsabteilung einem Betrieb die Bewilligung für die Ausbildung zusätzlicher Lehrlinge gemäss Art. 15 des Bundesgesetzes erteilen. In Zweifelsfällen holt sie die Stellungnahme der Fachkommission ein.
-
-4)
+zur Bildung vorhanden sind. Der schriftliche Entscheid stützt sich in
+der Regel auf einen Bericht der Fachkommission oder von Expertinnen und Experten.
 
 6
-
-§ 11 Abs. 2 in der Fassung des RRB (gestützt auf § 56 Abs. 2 Organisationsgesetz) vom 26. 8. 2003 (wirksam seit 1. 1. 2004).
 
 Berufsbildungsgesetz
 
 420.200
 
-Aus- und Weiterbildung der Lehrmeister
-§ 13. Die Ausbildungs- und Weiterbildungskurse sind für Betriebsinhaber oder die mit der Ausbildung beauftragten Mitarbeiter obligatorisch. Ausnahmen von der Kurspflicht bewilligt die zuständige Verwaltungsabteilung. Sie führt die Kurse in Zusammenarbeit mit den Berufsverbänden durch.
+Entzug der Bildungsbewilligung
+§ 12. Sind die erforderlichen Voraussetzungen für die Bildungsbewilligung während des ersten Lehrverhältnisses nicht mehr erfüllt, setzt
+die zuständige Verwaltungsabteilung dem Lehrbetrieb eine Frist zur
+Behebung der Mängel und kann nach deren unbenütztem Ablauf die
+Bildungsbewilligung widerrufen.
 2
-Der Regierungsrat kann auf Ersuchen die Durchführung der Kurse
-dem zuständigen Berufsverband übertragen, falls dieser Gewähr für
-eine einwandfreie Verwirklichung bietet.
+Soll nach Ablauf des ersten Lehrverhältnisses wegen schwerer
+Pflichtverletzung, fehlender fachlicher oder persönlicher Voraussetzungen das Recht zur Bildung von Lernenden entzogen werden, so entscheidet die zuständige Verwaltungsabteilung.
+Höchstzahl der Lernenden
+§ 13. Auf begründetes Gesuch hin kann die zuständige Verwaltungsabteilung einem Betrieb im Rahmen der Bildungsverordnung des Bundes die Bewilligung für die Ausbildung zusätzlicher Lernenden erteilen. In Zweifelsfällen holt sie die Stellungnahme der Fachkommissionen ein.
+Bildung und Weiterbildung der Berufsbildnerinnen und Berufsbildner
+§ 14. Die Ausbildungskurse gemäss Art. 44 der Verordnung zum
+Bundesgesetz sind für Berufsbildnerinnen und Berufsbildner obligatorisch. Ausnahmen von der Kurspflicht bewilligt die zuständige Verwaltungsabteilung. Sie sorgt für die Durchführung der Bildungs- und Weiterbildungskurse in Zusammenarbeit mit den Organisationen der
+Arbeitswelt und den Berufsfachschulen.
+2
+Die zuständige Verwaltungsabteilung kann auf Antrag Kurse der zuständigen Organisationen der Arbeitswelt oder anderer privater Institutionen anerkennen, falls diese den eidgenössischen und kantonalen
+Anforderungen entsprechen und die Kursträgerschaft Gewähr für eine
+einwandfreie Durchführung bietet.
 3
-Kurse privater Institutionen können vom zuständigen Departement
-anerkannt werden, wenn das Kursangebot des Kantons oder der Berufsverbände nicht ausreicht und die Kurse den eidgenössischen und
-kantonalen Anforderungen entsprechen.
-4
 Führt die zuständige Verwaltungsabteilung die Kurse selbst durch,
 hat der Lehrbetrieb ein angemessenes Kursgeld zu entrichten.
-5
-Der Kanton kann durch interkantonale Vereinbarungen die Errichtung von Schulungszentren für Lehrmeister fördern. Vorbehalten
-bleibt die kantonale Kompetenzordnung für Kostenbeiträge.
-Einführungskurse für Lehrlinge
-§ 14. Der Kanton fördert die Einführungskurse der Berufsverbände.
-Können für Lehrberufe, die nicht ausdrücklich von der Durchführung befreit sind, keine Einführungskurse durch Berufsverbände angeboten werden, führt die zuständige Verwaltungsabteilung die Kurse in
-Zusammenarbeit mit interessierten Organisationen und den betroffenen Lehrbetrieben durch.
+4
+Der Kanton kann durch interkantonale Vereinbarungen die Errichtung von Schulungszentren für Berufsbildnerinnen und Berufsbildner
+fördern. Vorbehalten bleibt die kantonale Kompetenzordnung für
+Kostenbeiträge.
+Überbetriebliche Kurse und vergleichbare dritte Lernorte
+§ 15. Der Kanton fördert die überbetrieblichen Kurse und vergleichbare dritte Lernorte der Organisationen der Arbeitswelt.
+2
+Können für Lehrberufe, die nicht ausdrücklich von der Durchführung befreit sind, keine überbetrieblichen Kurse und vergleichbaren
+dritten Lernorte durch Organisationen der Arbeitswelt angeboten werden, führt die zuständige Verwaltungsabteilung die Kurse nach Bedarf
+in Zusammenarbeit mit interessierten Organisationen und den betroffenen Lehrbetrieben durch.
+
+7
+1. 5. 2008 79
+
+420.200
+
+Berufsbildung
+
 3
-Über Gesuche um Dispensation vom Besuch der Einführungskurse
-entscheidet die zuständige Verwaltungsabteilung nach Anhören der
-Fachkommission.
+
+Über Gesuche um Dispensation vom Besuch der überbetrieblichen
+Kurse und vergleichbaren dritten Lernorten entscheidet die zuständige
+Verwaltungsabteilung nach Anhören der Fachkommission.
 4
 Sie fördert durch Zusammenarbeit und Vereinbarungen mit andern
-Kantonen die Durchführung interkantonaler Einführungskurse und
-führt die Aufsicht darüber aus, wenn diese Kurse im Kanton BaselStadt stattfinden.
+Kantonen die Durchführung interkantonaler überbetrieblicher Kurse
+und vergleichbarer dritter Lernorte und führt die Aufsicht darüber aus,
+wenn diese Kurse im Kanton Basel-Stadt stattfinden.
 5
 Die Kurse sind so anzusetzen, dass kein obligatorischer Unterricht
 ausfällt.
-2
-
-Berufslehre von Behinderten
-§ 15. Beabsichtigte Ausbildungsverhältnisse von Behinderten sind
-vom Lehrbetrieb oder gesetzlichen Vertreter umgehend der zuständigen Verwaltungsabteilung zu melden. Diese entscheidet, ob eine Lehre
-oder Anlehre im Sinne des Gesetzes vorliegt. Sie arbeitet mit den regionalen Eingliederungsstellen der Invalidenversicherung zusammen und
-hilft dem Behinderten durch angemessene Massnahmen, sein Lernziel
-zu erreichen.
-
-7
-1. 5. 2006 73
-
-420.200
-
-Berufsbildung / Berufsschulen
-
-2
-
-Über Gesuche gemäss Art. 19 Abs. 2 des Bundesgesetzes entscheidet
-die zuständige Verwaltungsabteilung, nach Anhören der Berufsschule
-und im Einvernehmen mit dem Kinder- und Jugendgesundheitsdienst
-(KID)4a).
+Berufliche Grundbildung von Behinderten
+§ 16. Die zuständige Verwaltungsabteilung trifft zusammen mit den
+Lehrbetrieben, Berufsfachschulen sowie den betreffenden Fachstellen
+angemessene Massnahmen zur Förderung der beruflichen Grundbildung von Menschen mit Behinderungen.
 Information und Mitsprache
-§ 16. Die zuständige Verwaltungsabteilung orientiert die Lehrvertragsparteien über die Grundlagen der Berufsbildung und die Ausbildungsvorschriften.
+§ 17. Die zuständige Verwaltungsabteilung orientiert die Lehrvertragsparteien über die Grundlagen der Berufsbildung und die Bildungsvorschriften.
 2
-Sie übermittelt dem Lehrling bei Lehrantritt das Ausbildungs- und
-Prüfungsreglement.
+Sie übermittelt der lernenden Person bei Antritt der beruflichen
+Grundbildung die für sie massgebende Bildungsverordnung.
 3
-Der Lehrbetrieb gibt dem Lehrling beim Lehrantritt unentgeltlich
-einen Modell-Lehrgang bzw. ein betriebliches Ausbildungsprogramm
-ab.
+Der Lehrbetrieb gibt der lernenden Person bei Antritt der beruflichen Grundbildung unentgeltlich einen Modell-Lehrgang bzw. ein betriebliches Bildungsprogramm ab.
 4
-Der Lehrbetrieb orientiert den Lehrling über die betriebliche Ausbildung und gibt ihm, gemäss Art. 22 Abs. 2 des Bundesgesetzes, ein angemessenes Mitspracherecht.
+Der Lehrbetrieb orientiert die lernende Person über die Bildung in
+beruflicher Praxis und gewährleistet ein angemessenes Mitspracherecht.
 5
-Die Berufsschulen informieren die Lehrlinge in geeigneter Weise
-über Schulfragen und geben ihnen, gemäss Art. 33 Abs. 7 des Bundesgesetzes, ein angemessenes Mitspracherecht.
+Die Berufsfachschulen informieren die Lernenden in geeigneter
+Weise über Schulfragen und gewährleisten ein angemessenes Mitspracherecht.
 6
-Die Teilnahme von Lehrlingsvertretern an Sitzungen der Berufsbildungs- und Fachkommissionen wird in der Verordnung geregelt.
-
-2. lehrverhältnis
-
-Lehrvertrag
-§ 17. Die Lehrverträge sind der zuständigen Verwaltungsabteilung
-auf dem vom Kanton zur Verfügung gestellten Formular einzureichen.
-2
-Für die Genehmigung der Lehrverhältnisse kann der Regierungsrat
-eine vom Lehrbetrieb zu zahlende Gebühr festlegen, durch die auch
-die Kosten für die Reglemente und die Hilfsmittel gemäss Art. 17 des
-Bundesgesetzes gedeckt sind.
-Kostenregelung
-§ 18. Das zur Erlernung des Berufes benötigte Werkzeug stellt der
-Lehrbetrieb zur Verfügung. Die Kosten für obligatorische Lehrmittel
-übernimmt der Lehrbetrieb. Kollektive Regelungen im Bereiche von
-Lehrmitteln und Schulmaterialien durch Berufsgruppierungen bleiben
-vorbehalten.
-
-4a)
+Die Teilnahme von Vertreterinnen und Vertretern der Lernenden an
+Sitzungen der Berufsbildungs- und Fachkommissionen wird in der Verordnung geregelt.
+Anrechnung von Lernleistungen
+§ 18. Die zuständige Verwaltungsabteilung entscheidet in Absprache
+mit der Berufsfachschule über die Anrechnung von bereits erbrachten
+Bildungsleistungen gemäss Art. 4 der Verordnung zum Bundesgesetz.
+Sie stützt sich dabei auf Grundlagen und Verfahren, die unter den Kantonen, den Organisationen der Arbeitswelt und dem Bund vereinbart
+wurden.
 
 8
-
-§ 15 Abs. 2 und § 21 Titel: Umbenennung «Schulärztlicher Dienst» in «Kinderund Jugendgesundheitsdienst (KID)» durch RRB vom 20. 12. 2005 (wirksam
-seit 19. 1. 2006).
 
 Berufsbildungsgesetz
 
 420.200
 
+Berufliche Grundbildung von Begabten
+§ 19. Zur Förderung der beruflichen Grundbildung von künstlerisch
+oder sportlich besonders Begabten kann die zuständige Verwaltungsabteilung im Einvernehmen mit den Vertragsparteien und der Berufsfachschule angemessene Massnahmen treffen.
+
+2. bildung in beruflicher praxis
+
+Lehrvertrag
+§ 20. Die Lehrverträge sind der zuständigen Verwaltungsabteilung
+auf dem vom Kanton zur Verfügung gestellten Formular zur Genehmigung einzureichen.
+Kostenregelung
+§ 21. Das zur Erlernung des Berufes benötigte Werkzeug stellt der
+Lehrbetrieb zur Verfügung. Die Kosten für die obligatorischen Lehrmittel gehen zu Lasten der Lernenden, soweit sie nicht von Dritten getragen werden.
+2
+Härtefälle regelt die Verordnung.
 Probezeit
-§ 19. Eine über die normale Probezeit von drei Monaten hinausgehende Verlängerung bis zur gesetzlichen Höchstdauer von sechs Monaten wird in begründeten Fällen vor deren Ablauf durch die zuständige
-Verwaltungsabteilung bewilligt.
+§ 22. Die Vertragsauflösung innerhalb der Probezeit ist der zuständigen Verwaltungsabteilung und der Berufsfachschule sofort schriftlich
+zu melden.
 2
-Die Vertragsauflösung innerhalb der Probezeit ist ihr und der Berufsschule sofort schriftlich zu melden.
-Änderung der Lehrzeit
-§ 20. Über eine Verkürzung oder Verlängerung der Lehrzeit entscheidet die zuständige Verwaltungsabteilung im Einvernehmen mit
-der Berufsschule und den Lehrvertragsparteien.
-Kinder- und Jugendgesundheitsdienst (KID)4b)
-§ 21. Vor Antritt der Lehre oder spätestens während der Probezeit ist
-für sämtliche Lehrlinge und Anlehrlinge eine ärztliche Untersuchung
-mit besonderer Berücksichtigung arbeitsmedizinischer Aspekte durchzuführen.
+Eine über die normale Probezeit von drei Monaten hinausgehende
+Verlängerung bis zur gesetzlichen Höchstdauer von sechs Monaten
+wird in begründeten Fällen vor deren Ablauf durch die zuständige Verwaltungsabteilung bewilligt.
+Änderung der Dauer der beruflichen Grundbildung
+§ 23. Über Gesuche gemäss Art. 18 Abs. 1 des Bundesgesetzes entscheidet die zuständige Verwaltungsabteilung im Einvernehmen mit
+der Berufsfachschule und den Lehrvertragsparteien sowie gegebenenfalls dem Kinder- und Jugendgesundheitsdienst.
+Kinder- und Jugendgesundheitsdienst
+§ 24. Der Kinder- und Jugendgesundheitsdienst entscheidet, ob für
+einzelne Lernende eine ärztliche Untersuchung durchzuführen ist.
 2
-In Berufen, die Gefahren für die Gesundheit der Jugendlichen aufweisen, kann der Regierungsrat eine ärztliche Überwachung während
-der Lehrzeit anordnen.
+In Berufen, die Gefahren für die Gesundheit der Jugendlichen aufweisen, kann der Kinder- und Jugendgesundheitsdienst eine ärztliche
+Überwachung während der Dauer der beruflichen Grundbildung anordnen.
 3
 Die Kosten für die ärztliche Untersuchung trägt der Lehrbetrieb.
+
+9
+1. 5. 2008 79
+
+420.200
+
+Berufsbildung
+
 Unfallversicherung
-§ 22. Der Lehrbetrieb hat seine Lehrlinge nach dem Bundesgesetz
+§ 25. Der Lehrbetrieb hat seine Lernenden nach dem Bundesgesetz
 über die Unfallversicherung vom 20. März 1981 (UVG) gegen Berufsund Nichtberufsunfälle zu versichern.
 2
 Die Prämien für Berufsunfälle gehen zu Lasten des Lehrbetriebes.
 Die Übernahme der Prämien für Nichtberufsunfälle ist zwischen den
 Parteien im Lehrvertrag zu regeln.
 Lehraufsicht
-§ 23. Die zuständige Verwaltungsabteilung kann Betriebsbesuche
+§ 26. Die zuständige Verwaltungsabteilung kann Betriebsbesuche
 durchführen; in der Regel unter Beizug der Fachkommissionen bzw.
-Experten.
+Expertinnen und Experten.
 2
 Sie steht beiden Vertragsparteien zur Auskunftserteilung, Beratung
-und Vermittlung bei Differenzen zur Verfügung und kann bei Schlichtungsverhandlungen Vertreter der Berufsverbände zur Beratung beiziehen.
-
-4b)
-
-§ 21 Titel: Siehe Fussnote 4a.
-
-9
-1. 5. 2006 73
-
-420.200
-
-Berufsbildung / Berufsschulen
-
+und Vermittlung bei Differenzen zur Verfügung und kann bei Schlichtungsgesprächen Vertreterinnen und Vertreter der Organisationen der
+Arbeitswelt zur Beratung beiziehen.
+3
+Sie fördert die Weiterbildung der Berufsinspektorinnen und Berufsinspektoren und arbeitet zur gesamtschweizerischen Koordination mit
+den zuständigen Stellen der Kantone und des Bundes zusammen.
 Zwischenprüfungen
-§ 24. Das zuständige Departement kann Zwischenprüfungen für alle
-Lehrlinge eines Berufes vorschreiben und deren Durchführung einem
-Berufsverband übertragen.5)
+§ 27. Das zuständige Departement kann zwecks Qualitätssicherung
+Zwischenprüfungen für alle Lernenden eines Berufes vorschreiben
+und deren Durchführung einer Organisation der Arbeitswelt übertragen.
 2
 Die Anordnung von Zwischenprüfungen im Einzelfall ist Sache der
 zuständigen Verwaltungsabteilung.
 Lehrvertragsauflösungen
-§ 25. Die Auflösung des Lehrverhältnisses gemäss Bundesgesetz
-Art. 24 Abs. 3, Art. 25 Abs. 2 und Art. 31 erfolgt durch die zuständige
-Verwaltungsabteilung.
+§ 28. Die Auflösung des Lehrverhältnisses gemäss Art. 24 Abs. 5 lit. b
+des Bundesgesetzes erfolgt durch die zuständige Verwaltungsabteilung.
 2
 Bei einer Vertragsauflösung setzt sich diese nach Möglichkeit für
-eine Weiterführung der Lehre ein oder versucht, dem Lehrling eine
-Grundausbildung entsprechend seiner Anlagen und Neigungen zu vermitteln. Die für die Berufsberatung zuständige Verwaltungsabteilung
-oder Vertreter von Berufsorganisationen können beigezogen werden.
-
-3. beruflicher unterricht und lehrwerkstätten
-
-Schulbesuch
-§ 26. Der Lehrbetrieb hat vor Beginn der Lehrzeit bei der Berufsschule für die Anmeldung zum Schulbesuch zu sorgen oder den Lehrling zur direkten Anmeldung zu veranlassen. Ein Lehrantritt nach Semesterbeginn ist nur im Einvernehmen mit der zuständigen Verwaltungsabteilung und der Berufsschule möglich.
-2
-Die Schulleitungen und die zuständige Verwaltungsabteilung überwachen gemeinsam die Einhaltung der Vorschriften über den Besuch
-des obligatorischen Unterrichts. Sie kontrollieren, ob sich alle Lehrlinge für die Pflichtkurse angemeldet haben.
-3
-Ausnahmen gemäss Art. 33 Abs. 5 des Bundesgesetzes kann das zuständige Departement im Einvernehmen mit der zuständigen Verwaltungsabteilung bewilligen.6)
-4
-Die Regelung des Absenzen- und Disziplinarwesens erfolgt durch
-spezielle Verordnung.
-Befreiung vom Unterricht
-§ 27. Über eine gänzliche oder teilweise Befreiung vom Schulbesuch
-entscheidet die zuständige Verwaltungsabteilung nach Anhören der
-Berufsschule.
-
-5)
-
-§ 24 Abs. 1 in der Fassung des RRB (gestützt auf § 56 Abs. 2 Organisationsgesetz) vom 26. 8. 2003 (wirksam seit 1. 1. 2004).
-6)
-§ 26 Abs. 3 in der Fassung des RRB (gestützt auf § 56 Abs. 2 Organisationsgesetz) vom 26. 8. 2003 (wirksam seit 1. 1. 2004).
+eine Weiterführung der beruflichen Grundbildung ein oder versucht,
+der lernenden Person eine berufliche Grundbildung entsprechend
+ihrer Anlagen und Neigungen zu vermitteln. Die für die Berufsberatung zuständige Verwaltungsabteilung oder Vertreterinnen und Vertreter von Organisationen der Arbeitswelt können beigezogen werden.
 
 10
 
@@ -531,73 +541,81 @@ Berufsbildungsgesetz
 
 420.200
 
-Berufsmittelschule, Freifächer, Stützkurse
-§ 28. Das zuständige Departement sorgt für die Einrichtung und Koordination des den Lehrlingen nach Bundesgesetz zustehenden Angebots.7)
+3. schulische bildung und lehrwerkstätten
+
+Schulbesuch
+§ 29. Der Lehrbetrieb hat vor Beginn der beruflichen Grundbildung
+bei der Berufsfachschule für die Anmeldung zum Schulbesuch zu sorgen oder die lernende Person zur direkten Anmeldung zu veranlassen.
+Ein Antritt der beruflichen Grundbildung nach Semesterbeginn ist nur
+im Einvernehmen mit der zuständigen Verwaltungsabteilung und der
+Berufsfachschule möglich.
 2
-Der Lehrbetrieb fördert den Besuch von Berufsmittelschule und
-Freifächern und ermöglicht den Besuch von Stützkursen. Können sich
-die Vertragsparteien nicht einigen, entscheidet die zuständige Verwaltungsabteilung nach Anhören der Beteiligten.
+Die Schulleitungen und die zuständige Verwaltungsabteilung überwachen gemeinsam die Einhaltung der Vorschriften über den Besuch
+des obligatorischen Unterrichts. Sie kontrollieren, ob sich alle Lernenden für den obligatorischen Unterricht angemeldet haben.
 3
-Bei der Planung von Freifachkursen werden die Wünsche der Lehrlinge nach Möglichkeit berücksichtigt.
-4
-Für den Besuch der Berufsmittelschule sowie von Freifächern und
-Stützkursen darf vom Lehrling kein Schulgeld erhoben werden.
-Lehrwerkstätten
-§ 29. Der Regierungsrat kann im Bedarfsfall öffentliche Lehrwerkstätten errichten und private Lehrwerkstätten nach den Richtlinien des
-Bundesamtes anerkennen.
-Auswärtige Fachklassen
-§ 30. Aufgrund eines Gutachtens der Berufsschule kann die zuständige Verwaltungsabteilung den Besuch auswärtiger Fachklassen und
-interkantonaler Fachkurse obligatorisch erklären und solche Entscheide auch wieder rückgängig machen.
+Die Regelung des Absenzen- und Disziplinarwesens erfolgt durch
+spezielle Verordnung.
+Befreiung vom Unterricht
+§ 30. Über eine gänzliche oder teilweise Befreiung vom Schulbesuch
+entscheidet die Berufsfachschule. Sofern sich die Dispensierung auch
+auf die Qualifikationsverfahren auswirkt, entscheidet die zuständige
+Verwaltungsabteilung nach Anhören der Berufsfachschule. Die Lehrbetriebe werden informiert.
+Berufsmaturitätsunterricht, Freikurse, Stützkurse
+§ 31. Das zuständige Departement sorgt für die Einrichtung und Koordination des den Lernenden nach Bundesgesetz zustehenden Angebots.
 2
-Sofern sie den Besuch auswärtiger Fachklassen und interkantonaler
-Fachkurse veranlasst, übernimmt der Kanton die Kosten für Reise, Unterkunft und Verpflegung gemäss Verordnung. Sie kann jedoch jene
-Berufsverbände, welchen auf ihren Antrag hin die Durchführung solcher Kurse in verbandseigenen Ausbildungszentren bewilligt wurde,
-zur Leistung eines angemessenen Kostenbeitrages verpflichten.
-
-7)
-
-§ 28 Abs. 1 in der Fassung des RRB (gestützt auf § 56 Abs. 2 Organisationsgesetz) vom 26. 8. 2003 (wirksam seit 1. 1. 2004).
+Der Lehrbetrieb fördert den Besuch von Berufsmaturitätsunterricht
+und Freikursen und ermöglicht den Besuch von Stützkursen. Können
+sich die Vertragsparteien nicht einigen, entscheidet die zuständige Verwaltungsabteilung nach Anhören der Beteiligten.
+3
+Für den Besuch von Frei- und Stützkursen darf von der lernenden
+Person kein Schulgeld erhoben werden.
+Lehrwerkstätten
+§ 32. Der Regierungsrat kann im Bedarfsfall öffentliche Lehrwerkstätten errichten und private Lehrwerkstätten anerkennen.
+Auswärtige Fachklassen
+§ 33. Bei besonderen Verhältnissen oder auf Antrag der Berufsfachschule kann die zuständige Verwaltungsabteilung den Besuch auswärtiger Fachklassen und interkantonaler Fachkurse obligatorisch erklären
+und solche Entscheide auch wieder rückgängig machen.
 
 11
-1. 5. 2006 73
+1. 5. 2008 79
 
 420.200
 
-Berufsbildung / Berufsschulen
+Berufsbildung
 
-4. lehrabschlussprüfungen
+2
+
+Sofern die zuständige Verwaltungsabteilung den Besuch auswärtiger
+Fachklassen und interkantonaler Fachkurse veranlasst, übernimmt der
+Kanton die Kosten für Reise und Unterkunft sowie eine Pauschale für
+Verpflegung gemäss Verordnung. Sie kann jedoch jene Organisationen
+der Arbeitswelt, welchen auf ihren Antrag hin die Durchführung solcher Kurse in organisationseigenen Bildungszentren bewilligt wurde,
+zur Leistung eines angemessenen Kostenbeitrages verpflichten.
+Private Anbieter
+§ 34. Das zuständige Departement kann private Anbieter mit der Erbringung von Bildungsleistungen beauftragen.
+
+4. prüfungen und andere qualifikationsverfahren
 
 Organisation
-§ 31.8) Die Durchführung der Lehrabschlussprüfungen erfolgt, soweit der Bund damit nicht für die ganze Schweiz einen Berufsverband
-beauftragt hat, durch die zuständige Verwaltungsabteilung. Die Prüfungen unterstehen der Aufsicht des zuständigen Departementes.
+§ 35. Die Durchführung der Prüfungen und anderer Qualifikationsverfahren erfolgt, soweit der Bund damit nicht für die ganze Schweiz
+eine Organisation der Arbeitswelt beauftragt hat, durch die zuständige
+Verwaltungsabteilung. Die Prüfungen unterstehen der Aufsicht des zuständigen Departementes.
 2
-Der Regierungsrat kann die Durchführung der Lehrabschlussprüfungen Berufsverbänden übertragen. Diese haben eine aus Vertretern
-der Arbeitgeber und Arbeitnehmer, der Berufsschulen und des Kantons zusammengesetzte Prüfungskommission zu bestellen.
+Das zuständige Departement kann die Durchführung der Prüfungen
+oder anderer Qualifikationsverfahren an Organisationen der Arbeitswelt oder an andere Institutionen übertragen. Diese haben eine aus
+Vertreterinnen und Vertretern der Sozialpartner, der Berufsfachschulen und des Kantons zusammengesetzte Prüfungskommission zu bestellen.
 3
-Ist die Durchführung der Lehrabschlussprüfungen einem Berufsverband übertragen, delegiert das zuständige Departement staatliche Vertreter in die Prüfungskommission und genehmigt deren Zusammensetzung.
+Ist die Durchführung der Prüfungen und anderer Qualifikationsverfahren einer Organisation der Arbeitswelt oder einer anderen Institution übertragen, delegiert das zuständige Departement staatliche Vertreterinnen und Vertreter in die Prüfungskommission und genehmigt
+deren Zusammensetzung.
 Zulassung zu den Prüfungen
-§ 32. Über die Zulassung zur Lehrabschlussprüfung entscheidet die
-zuständige Verwaltungsabteilung.
+§ 36. Über die Zulassung zu den Prüfungen und anderen Qualifikationsverfahren entscheidet die zuständige Verwaltungsabteilung.
 2
-Berufsverbände, denen die Organisation von Lehrabschlussprüfungen übertragen worden ist, haben die ihnen von der zuständigen Verwaltungsabteilung gemeldeten Kandidaten zu prüfen.
+Organisationen der Arbeitswelt und andere Institutionen, denen die
+Organisation der Prüfungen übertragen worden ist, haben die ihnen
+von der zuständigen Verwaltungsabteilung gemeldeten Kandidatinnen
+und Kandidaten zu prüfen.
 Zeitpunkt der Prüfungen
-§ 33. Lehrabschlussprüfungen werden in der Regel einmal, im Bedarfsfall zweimal jährlich durchgeführt.
-Personen ohne Berufslehre und Schüler privater Fachschulen
-§ 34. Die Prüfungszulassung von Personen, die ohne Lehrvertrag
-einen Berufsabschluss anstreben, erfolgt durch die zuständige Verwaltungsabteilung.
-Unentgeltlichkeit
-§ 35. Die Prüfungen sind für den Lehrling sowie für Kandidaten gemäss Art. 41 des Bundesgesetzes unentgeltlich.
-2
-Von ausserhalb eines Lehrverhältnisses stehenden Repetenten kann
-das zuständige Departement gemäss Art. 36 der Bundesverordnung
-über die Berufsbildung einen Beitrag an die Prüfungskosten erheben,
-dessen Höhe es nach Einholung eines Berichtes der Berufsbildungskommission festsetzt.9)
-
-8)
-
-§ 31 Abs. 1 und 3 in der Fassung des RRB (gestützt auf § 56 Abs. 2 Organisationsgesetz) vom 26. 8. 2003 (wirksam seit 1. 1. 2004).
-9)
-§ 35 Abs. 2 in der Fassung des RRB (gestützt auf § 56 Abs. 2 Organisationsgesetz) vom 26. 8. 2003 (wirksam seit 1. 1. 2004).
+§ 37. Die Prüfungen werden in der Regel ein Mal, im Bedarfsfall zwei
+Mal jährlich durchgeführt.
 
 12
 
@@ -605,79 +623,76 @@ Berufsbildungsgesetz
 
 420.200
 
-Fähigkeitszeugnis
-§ 36. Die zuständige Verwaltungsabteilung stellt das eidgenössische
-Fähigkeitszeugnis aus. Dieses wird nach bestandener Lehrabschlussprüfung ausgehändigt.
+Unentgeltlichkeit
+§ 38. Die Prüfungen sind für die Kandidatinnen und Kandidaten und
+für die Anbieter der Bildung in beruflicher Praxis gemäss Art. 41 des
+Bundesgesetzes unentgeltlich.
 2
-In den in Art. 43 Abs. 2 und 3 des Bundesgesetzes bezeichneten Fällen darf ein Fähigkeitszeugnis ohne Ablegung der Prüfung nur aufgrund eines Beschlusses der zuständigen Berufsbildungskommission
-ausgestellt werden.
+Für unbegründetes Fernbleiben oder Zurücktreten von der Prüfung
+und für die Wiederholung der Prüfung kann die zuständige Verwaltungsabteilung gemäss Art. 41 des Bundesgesetzes Gebühren erheben.
+Deren Höhe wird durch den Regierungsrat festgesetzt.
+Berufsattest und Fähigkeitszeugnis
+§ 39. Die zuständige Verwaltungsabteilung stellt das eidgenössische
+Berufsattest und das eidgenössische Fähigkeitszeugnis aus. Diese werden nach bestandener Prüfung oder nach erfolgreichem Durchlaufen
+eines gleichwertigen Qualifikationsverfahrens ausgehändigt.
 
-5. anlehre
+5. grundbildung mit berufsattest
 
-Vertragsgenehmigung und Ausweis
-§ 37. Im Einvernehmen mit den Berufsbildungskommissionen erlässt die zuständige Verwaltungsabteilung Richtlinien für die Anlehre,
-insbesondere über die Höchstzahl der Anlehrlinge in einem Betrieb,
-über die Bezeichnung, die Dauer, das Berufsbild und das Ausbildungsprogramm.
-2
-Sie ist für die Genehmigung von Anlehrverträgen zuständig und
-stellt nach Beendigung der Anlehre den amtlichen Ausweis aus.
-3
-Die zuständige Verwaltungsabteilung prüft gemäss Art. 40 Abs. 3 der
-Verordnung zum Bundesgesetz, ob eine Anlehre angemessen erscheint
-oder ob unter Mitwirkung der für die Berufsberatung zuständigen Verwaltungsabteilung zu einer Berufslehre geraten werden soll.
-Schulbesuch
-§ 38. Der obligatorische Unterricht für Anlehrlinge wird von den Berufsschulen vermittelt.
-
-V. Berufliche Weiterbildung
 Grundsatz
-§ 39. Der Kanton fördert die berufliche Weiterbildung von Gelernten und Angelernten im Rahmen des Bundesgesetzes.
+§ 40. Das zuständige Departement fördert die fachkundige individuelle Begleitung von Personen mit Lernschwierigkeiten gemäss Art. 18
+Abs. 2 des Bundesgesetzes. Es stützt sich dabei auf interkantonal abgestimmte Grundsätze und Kriterien.
 2
-Die Durchführung der Kurse ist Sache der Berufsschulen, der Berufsverbände oder anderer Organisationen und der zuständigen Verwaltungsabteilung.
-3
-Der Regierungsrat erlässt Vorschriften über die Durchführung von
-Kursen, die der Einführung von Angelernten in eine berufliche Tätigkeit, der Verbesserung der beruflichen Kenntnisse und Fertigkeiten
-oder der Erweiterung ihrer Allgemeinbildung dienen.
+Können sich die Vertragsparteien über den Besuch einer Massnahme
+zur fachkundigen individuellen Begleitung nicht einigen, entscheidet
+die zuständige Verwaltungsabteilung nach Anhören der Beteiligten.
+
+VII. Nachholbildung, berufsorientierte Weiterbildung
+und höhere Berufsbildung
+Grundsatz
+§ 41. Der Kanton fördert das Nachholen eines Berufsabschlusses und
+die berufsorientierte Weiterbildung im Rahmen des Bundesgesetzes.
+2
+Die Durchführung der Kurse ist Sache der Berufsfachschulen, der
+Organisationen der Arbeitswelt, der zuständigen Verwaltungsabteilung und anderer Institutionen.
+Höhere Berufsbildung
+§ 42. Die Aufsicht über die Höheren Fachschulen, die eidgenössisch
+anerkannte Bildungsgänge anbieten, obliegt dem zuständigen Departement.
 
 13
-1. 5. 2006 73
+1. 5. 2008 79
 
 420.200
 
-Berufsbildung / Berufsschulen
+Berufsbildung
 
-Höhere Berufsausbildung
-§ 40.10) Die Aufsicht über Technikerschulen, Höhere technische
-Lehranstalten (Ingenieurschulen), Höhere Wirtschafts- und Verwaltungsschulen und Höhere Fachschulen obliegt dem zuständigen Departement.
-
-VI. Berufsbildungsforschung
+VIII. Entwicklung der Berufsbildung
 Grundsatz
-§ 41. Der Kanton fördert die Berufsbildungsforschung durch Beiträge und andere Massnahmen.
+§ 43. Der Kanton fördert Studien, Pilotversuche und andere Massnahmen, die zur Entwicklung der Berufsbildung beitragen.
 2
-Der Regierungsrat entscheidet über Gesuche um Forschungsbeiträge. Er kann von sich aus Forschungsprojekte anregen oder in Auftrag geben.
+Das zuständige Departement entscheidet über Beitragsgesuche. Es
+kann von sich aus Projekte anregen oder in Auftrag geben.
 
-VII. Beiträge und Subventionen
+IX. Beiträge und Subventionen
 Ausbildungsbeiträge
-§ 42. Der Kanton gewährt für die berufliche Aus- und Weiterbildung
-Stipendien oder Darlehen im Rahmen des geltenden Gesetzes betreffend Ausbildungsbeiträge.
+§ 44. Der Kanton gewährt für die berufliche Grundbildung, die Nachholbildung, die berufsorientierte Weiterbildung und die höhere Berufsbildung Stipendien oder Darlehen im Rahmen des geltenden Gesetzes
+betreffend Ausbildungsbeiträge.
 Kantonssubventionen
-§ 43.11) Der Kanton gewährt in der Regel Beiträge gemäss den in
-Art. 64 des Bundesgesetzes festgehaltenen Beitragsleistungen des Bundes.
+§ 45. Der Kanton gewährt im Rahmen der zur Verfügung stehenden
+Kredite und unter Wahrung der in Art. 11 des Bundesgesetzes verankerten Grundsätze Beiträge gemäss den in Art. 53 des Bundesgesetzes
+festgehaltenen Beitragsleistungen des Bundes. Er kann auch Beiträge
+für Leistungen gemäss Art. 54 und Art. 55 des Bundesgesetzes gewähren.
 2
 Die Verordnung regelt die weiteren Voraussetzungen für die Gewährung von Beiträgen und deren Höhe.
 3
 Das zuständige Departement kann Beiträge in besonderen Fällen gewähren, Beiträge erhöhen oder die anrechenbaren Kosten speziell festlegen.
 4
-Das zuständige Departement kann Staatsvertreter in die Aufsichtsorgane der vom Kanton subventionierten Ausbildungs- und Schulinstitutionen delegieren.
+Das zuständige Departement kann Kantonsvertreterinnen und -vertreter in die Aufsichtsorgane der vom Kanton subventionierten Bildungs- und Schulinstitutionen delegieren.
 5
 Für interkantonale Einrichtungen und Veranstaltungen sowie Massnahmen der interkantonalen Zusammenarbeit wird der Beitrag im
 Rahmen der Vereinbarungen vom Regierungsrat festgelegt.
-
-10)
-
-§ 40 in der Fassung des RRB (gestützt auf § 56 Abs. 2 Organisationsgesetz)
-vom 26. 8. 2003 (wirksam seit 1. 1. 2004).
-11)
-§ 43 Abs. 3 und 4 in der Fassung des RRB (gestützt auf § 56 Abs. 2 Organisationsgesetz) vom 26. 8. 2003 (wirksam seit 1. 1. 2004).
+Entschädigungen
+§ 46. Für die Tätigkeit der Fachexpertinnen und -experten sowie der
+Prüfungsexpertinnen und -experten kann vom Regierungsrat eine Entschädigung festgesetzt werden.
 
 14
 
@@ -685,94 +700,69 @@ Berufsbildungsgesetz
 
 420.200
 
-Entschädigungen
-§ 44. Für die Tätigkeit der Fachkommissionen sowie der Prüfungsexperten kann vom Regierungsrat eine Entschädigung festgesetzt werden.
-Lehrlingsturnen, Ferienlager, Freizeitsport
-§ 45. Turnen und Sport gehören zum Pflichtunterricht der Berufsschulen.
+Berufsschulsport, Ferienlager, Freizeitsport für Lernende
+§ 47. Berufsschulsport gehört zum Pflichtunterricht der Berufsfachschulen.
 2
-Die Berufsschulen und die zuständige Verwaltungsabteilung können
-Ferienlager und Freizeitsportanlässe durchführen. Der Kanton kann
-solche Veranstaltungen durch einen Kostenbeitrag unterstützen und
-die Teilnahme bei sozialen Härtefällen durch eine Kostenreduktion erleichtern.
+Die Berufsfachschulen und die zuständige Verwaltungsabteilung
+können Ferienlager und Freizeitsportanlässe durchführen. Der Kanton
+kann solche Veranstaltungen durch einen Kostenbeitrag unterstützen
+und die Teilnahme bei sozialen Härtefällen durch eine Kostenreduktion erleichtern.
 
-VIII. Rechtspflege
+X. Rechtspflege
 Zivilrechtliche Streitigkeiten
-§ 46. Bei Vertragsbruch, Auflösung des Lehrverhältnisses aus wichtigen Gründen sowie einem Misserfolg des Lehrlings an der Zwischenoder Lehrabschlussprüfung infolge ungenügender betrieblicher Ausbildung kann die zuständige Verwaltungsabteilung den Parteien über
-den Schadenersatz einen Vergleichsvorschlag unterbreiten.
+§ 48. Bei Vertragsbruch, Auflösung des Lehrverhältnisses aus wichtigen Gründen sowie einem Misserfolg der lernenden Person an Prüfungen und im Rahmen von anderen Qualifikationsverfahren infolge
+ungenügender Bildung in beruflicher Praxis kann die zuständige Verwaltungsabteilung den Parteien über den Schadenersatz einen Vergleichsvorschlag unterbreiten.
 2
 Zivilrechtliche Streitigkeiten, die durch ihre Vermittlung nicht bereinigt werden können, beurteilen die zuständigen Gerichte.
-Verfügungen
-§ 47. Verfügungen im Sinne von Art. 67 des Bundesgesetzes werden,
-sofern keine andere Instanz zuständig ist, durch die zuständige Verwaltungsabteilung erlassen.
 Einsprache
-§ 47a.12) Gegen das Ergebnis der Lehrabschlussprüfung kann innert
-14 Tagen seit dessen Eröffnung bei der zuständigen Prüfungskommission schriftlich Einsprache erhoben werden.
+§ 49. Gegen das Ergebnis der Lehrabschlussprüfung oder eines
+gleichwertigen Qualifikationsverfahrens kann innert 10 Arbeitstagen
+seit dessen Eröffnung bei der zuständigen Prüfungskommission schriftlich Einsprache erhoben werden.
 2
 Die Einsprache ist hinreichend zu begründen. Zu diesem Zweck stehen die Prüfungsunterlagen zur Einsicht zur Verfügung.
 3
-Die Einsprache ist vor dem in § 48 vorgesehenen Rekurs zu erheben.
-
-12)
-
-§ 47a eingefügt durch GRB vom 5. 1. 1989 (wirksam seit 19. 2. 1989).
-
-15
-1. 5. 2006 73
-
-420.200
-
-Berufsbildung / Berufsschulen
-
-Rekurs13)
-§ 48.13) Im Rahmen dieses Gesetzes erlassene Verfügungen bzw. Einspracheentscheide können vorbehältlich anderer Vorschriften nach
+Die Einsprache ist vor dem in § 50 vorgesehenen Rekurs zu erheben.
+Rekurs
+§ 50. Im Rahmen dieses Gesetzes erlassene Verfügungen bzw. Einspracheentscheide können vorbehältlich anderer Vorschriften nach
 den Bestimmungen des Organisationsgesetzes vom 22. April 1976 angefochten werden.
 2
 Die Entscheide des zuständigen Departements über das Ergebnis
 der Prüfungen sind endgültig.
 Verzeigungen
-§ 49. Das Strafverfahren richtet sich nach dem Bundesgesetz über die
-Berufsbildung vom 19. April 1978, den Vorschriften des Kantonalen
-Übertretungsstrafgesetzes vom 15. Juni 1978 sowie der Strafprozessordnung vom 15. Oktober 1931.14)
+§ 51. Das Strafverfahren richtet sich nach dem Bundesgesetz über die
+Berufsbildung vom 13. Dezember 2002, den Vorschriften des Kantonalen Übertretungsstrafgesetzes vom 15. Juni 1978 sowie der Strafprozessordnung vom 8. Januar 1997.
 
-IX. Interkantonale und regionale Zusammenarbeit
+15
+1. 5. 2008 79
+
+420.200
+
+Berufsbildung
+
+XI. Interkantonale und regionale Zusammenarbeit
 Zusammenarbeit und Vollzug
-§ 50. Der Kanton fördert die interkantonale und regionale Zusammenarbeit. Er kann sich an deren Kosten beteiligen.
+§ 52. Der Kanton fördert die interkantonale und regionale Zusammenarbeit. Er kann sich an deren Kosten beteiligen.
 2
 Die für den Vollzug der einzelnen Massnahmen verantwortlichen
 Organe können zu diesem Zweck im Rahmen ihrer kantonalen Kompetenzen bindende Vereinbarungen abschliessen.
 Interkantonale Konferenzen
-§ 51. Die zuständige Verwaltungsabteilung nimmt an Konferenzen
+§ 53. Die zuständige Verwaltungsabteilung nimmt an Konferenzen
 der Berufsbildungsämter über die Zusammenarbeit beim Vollzug des
 Bundesgesetzes teil.
 2
 Den Konferenzen können durch interkantonale Vereinbarungen
 Vollzugsaufgaben des Gesetzes übertragen werden. Solche Vereinbarungen bedürfen zu ihrer Gültigkeit der Genehmigung des Regierungsrates.
 
-13)
+XII. Schlussbestimmungen
+Aufhebung kantonaler Vorschriften
+§ 54. Das Kantonale Gesetz über die Berufsbildung vom 21. Februar
+1985 wird aufgehoben.
+Wirksamkeit
+§ 55. Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum
+und wird vom Regierungsrat nach Eintritt der Rechtskraft wirksam erklärt.1)
 
-§ 48: Titel und Abs. 1 in der Fassung des GRB vom 5. 1. 1989 (wirksam seit
-19. 2. 1989); Abs. 2 in der Fassung des RRB (gestützt auf § 56 Abs. 2 Organisationsgesetz) vom 26. 8. 2003 (wirksam seit 1. 1. 2004).
-14)
-§ 49: Die hier zitierte Strafprozessordnung ist aufgehoben und ersetzt worden
-durch die Strafprozessordnung vom 8. 1. 1997 (wirksam seit 1. 1. 1998, SG
-257.100).
+1)
+
+Wirksam seit 1. 2. 2008.
 
 16
-
-Berufsbildungsgesetz
-
-420.200
-
-X. Schlussbestimmungen
-Aufhebung kantonaler Vorschriften
-§ 52. Das Kantonale Gesetz über die Berufsbildung vom 24. September 1970 wird aufgehoben.
-Inkrafttreten
-§ 53. Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum
-und wird vom Regierungsrat nach Eintritt der Rechtskraft wirksam erklärt.15)
-
-15)
-
-Wirksam seit 15. 4. 1985.
-
-17
-1. 5. 2006 73
