@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998 (RVOV)"
 short: "RVOV"
 lang: "de"
-version: "2007-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20070901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20070901-de-pdf-a.pdf"
+version: "2008-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20080201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20080201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verwaltungsorganisationsverordnung
 172.010.1
 
 (RVOV)
-vom 25. November 1998 (Stand am 1. September 2007)
+vom 25. November 1998 (Stand am 1. Februar 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 24, 43 und 47 des Regierungs- und
@@ -163,7 +163,7 @@ deskanzlei im Einvernehmen mit dem zuständigen Departement bearbeitet und
 beantwortet.
 
 2. Kapitel: Die Verwaltung
-1. Abschnitt: Die Bundesverwaltung
+1. Abschnitt: Gliederung der Bundesverwaltung8
 Art. 6
 
 Bestand
@@ -175,6 +175,7 @@ Bestand
 5
 6
 7
+8
 
 a.
 
@@ -187,30 +188,24 @@ den Generalsekretariaten;
 c.
 
 den Gruppen;
-
-d.
-
-den Ämtern sowie deren weiteren Untergliederungen;
-
 Eingefügt durch Anhang 2 Ziff. 1 der Öffentlichkeitsverordnung vom 24. Mai 2006,
 in Kraft seit 1. Juli 2006 (SR 152.31).
 Fassung gemäss Anhang 2 Ziff. 1 der Öffentlichkeitsverordnung vom 24. Mai 2006,
 in Kraft seit 1. Juli 2006 (SR 152.31).
 Eingefügt durch Ziff. I der V vom 19. Nov. 2003 (AS 2003 4117).
 SR 171.10
+Fassung gemäss Ziff. I der V vom 16. Jan. 2008 (AS 2007 191).
 
 3
 
 172.010.1
+d.
 
 Organisation der Bundesverwaltung
 
-e.
+den Ämtern sowie deren weiteren Untergliederungen;
 
-den Behördenkommissionen (ohne die Rekurskommissionen nach den
-Art. 71a–71d des BG vom 20. Dezember 19688 über das Verwaltungsverfahren – VwVG bzw. nach der V vom 3. Febr. 19939 über Organisation und
-Verfahren eidgenössischer Rekurs- und Schiedskommissionen) sowie anderen administrativ zugewiesenen Einheiten;
-
+e.9 den Behördenkommissionen sowie anderen administrativ zugewiesenen Einheiten;
 f.
 
 den selbstständigen Anstalten und Betrieben.
@@ -218,9 +213,11 @@ den selbstständigen Anstalten und Betrieben.
 2 Diesen Einheiten gleichgestellt sind Einheiten mit anderen Bezeichnungen, aber
 
 gleichen Funktionen.
-3 Die Verwaltungseinheiten nach Absatz 1 Buchstaben a–d bilden die zentrale Bun-
+3 Die
 
-desverwaltung, diejenigen nach Absatz 1 Buchstaben e und f die dezentrale Bundesverwaltung.10
+Verwaltungseinheiten nach Absatz 1 Buchstaben a–d, einschliesslich der
+FLAG-Verwaltungseinheiten (Art. 9–10c), bilden die zentrale Bundesverwaltung,
+diejenigen nach Absatz 1 Buchstaben e und f die dezentrale Bundesverwaltung.10
 4 Die
 
 Verwaltungseinheiten der zentralen Bundesverwaltung (ohne die weiteren
@@ -244,7 +241,7 @@ gegenüber dem Departement weisungsgebunden und sind ihm untergeordnet.
 zusammengefasst werden, wenn die Führbarkeit des Departements damit verbessert
 wird.
 
-3 ...12
+3 …12
 
 Art. 8
 
@@ -262,20 +259,16 @@ Erfüllung ihrer Aufgaben sind sie weisungsungebunden.
 
 Rechtspersönlichkeit und eigene Organe und bilden einen eigenen Rechnungskreis.
 
-8
 9
-
 10
 11
 12
 
 4
 
-SR 172.021
-[AS 1993 879 2079, 1996 518 Art. 72 Ziff. 1 1799, 1997 2823, 1998 665, 1999 10701
-Art. 28 Ziff. 2 3497, 2000 2847, 2001 2197 Anhang Ziff. II 4 2747 3294 II 1, 2002 3635
-4160 Art. 25, 2003 2122 II 3, 2004 2155 5267, 2005 2695. AS 2006 4705 Ziff. I 5]
-Ursprünglich Abs. 4.
+Fassung gemäss Ziff. IV 5 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, in Kraft seit 1. Jan. 2008 (AS 2007 4477).
+Fassung gemäss Ziff. I der V vom 16. Jan. 2008 (AS 2007 191).
 Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002
 (AS 2002 2827).
 Aufgehoben durch Art. 77 der Finanzhaushaltverordnung vom 5. April 2006 (SR 611.01).
@@ -284,8 +277,86 @@ Regierungs- und Verwaltungsorganisationsverordnung
 
 172.010.1
 
-2. Abschnitt: ...
-Art. 9–1013
+2. Abschnitt:13 Führen mit Leistungsauftrag und Globalbudget (FLAG)
+Art. 9
+
+Eignung
+
+1 Die Departemente und die Bundeskanzlei überprüfen ihre Verwaltungseinheiten
+
+daraufhin, ob sie sich für FLAG nach Artikel 44 RVOG eignen.
+2 Eine Verwaltungseinheit eignet sich für FLAG, wenn namentlich die folgenden
+
+Voraussetzungen erfüllt sind:
+a.
+
+Die Aufgabe kann mittelfristig weder durch Auslagerung noch durch eine
+nicht mit FLAG geführte Einheit der zentralen Bundesverwaltung besser
+erfüllt werden.
+
+b.
+
+Die Verwaltungseinheit ist nicht in starkem Masse in die Politikvorbereitung
+und -formulierung eingebunden.
+
+c.
+
+Die Steuerung kann durch das vorgesetzte Departement oder Amt in einem
+vorgegebenen, nicht zu kurzen Führungsrhythmus erfolgen.
+
+d.
+
+Mit der Umstellung auf FLAG ist ein Mehrwert für den Bund verbunden.
+Die Verwaltungseinheit kann insbesondere ihre Ressourcen wirtschaftlicher
+und wirksamer einsetzen.
+
+Art. 10
+
+Entscheid über die Umstellung auf FLAG
+
+Der Bundesrat entscheidet über die Umstellung einer Verwaltungseinheit auf FLAG
+und erteilt dem zuständigen Departement oder der Bundeskanzlei den Auftrag zur
+Ausarbeitung eines Leistungsauftrags.
+Art. 10a
+
+Leistungsauftrag
+
+Der Bundesrat beschliesst auf Antrag des zuständigen Departements oder der Bundeskanzlei den mehrjährigen Leistungsauftrag nach Anhörung der zuständigen
+Kommissionen des Parlaments.
+Art. 10b
+
+Leistungsvereinbarung
+
+1 Gestützt auf den Leistungsauftrag des Bundesrates schliessen die Departemente
+
+oder die Bundeskanzlei mit den FLAG-Verwaltungseinheiten jährliche Leistungsvereinbarungen ab.
+2 Sie können von einer Leistungsvereinbarung mit einem Leistungserbringer auf
+
+dem Gebiet der Informations- und Kommunikationstechnologien absehen.
+3 Wird nur ein Teil eines Amtes mit FLAG geführt, so kann das Departement den
+
+Abschluss der Leistungsvereinbarung dem Amt delegieren; die Zustimmung des
+Departements zur Leistungsvereinbarung ist dabei vorzubehalten.
+
+13
+
+Fassung gemäss Ziff. I der V vom 16. Jan. 2008 (AS 2007 191).
+
+5
+
+172.010.1
+Art. 10c
+
+Organisation der Bundesverwaltung
+
+Berichterstattung
+
+1 Die FLAG-Verwaltungseinheiten berichten dem Departement, der Bundeskanzlei
+
+oder dem Amt jährlich, wie die Ziele der Leistungsvereinbarung erfüllt worden sind.
+2 Ein Jahr vor Ablauf der Leistungsauftragsperiode erstellt die FLAG-Verwaltungs-
+
+einheit einen Wirkungs- und Leistungsbericht.
 
 3. Kapitel: Führung der Regierungs- und Verwaltungstätigkeit
 1. Abschnitt: Grundsätze
@@ -351,15 +422,11 @@ in der zentralen Bundesverwaltung
 1 Massgebend für die Zuordnung der Zuständigkeit zum Entscheid nach Artikel 47
 
 Absatz 1 RVOG ist die Bedeutung eines Geschäftes.
-13
+6
 
-Aufgehoben durch Ziff. I der V vom 21. Aug. 2002 (AS 2002 2827).
-
-5
+Regierungs- und Verwaltungsorganisationsverordnung
 
 172.010.1
-
-Organisation der Bundesverwaltung
 
 2 Die Zuordnung erfolgt in der Regel an die Einheit, bei der die erforderliche politi-
 
@@ -411,11 +478,11 @@ zieht weitere Personen oder Stellen bei.
 
 geschäften sowie bei der Bereinigung von Differenzen.
 
-6
-
-Regierungs- und Verwaltungsorganisationsverordnung
+7
 
 172.010.1
+
+Organisation der Bundesverwaltung
 
 3. Abschnitt: Planung und Controlling
 Art. 17
@@ -467,6 +534,8 @@ tierungsrahmen für die Regierungstätigkeit in einer Legislaturperiode.
 
 16
 
+8
+
 [AS 1990 985, 1995 836 Ziff. II, 1996 3042, 1997 2022 Anhang Ziff. 2 2465 Anhang
 Ziff. 11, 1998 1202 Art. 7 Ziff. 3, 2847 Anhang Ziff. 5, 1999 3131, 2000 273 Anhang
 Ziff. 7, 2001 707 Art. 31 Ziff. 2, 2002 2471, 2003 535, 3543 Anhang Ziff. II 7 4265 5191,
@@ -484,11 +553,9 @@ Art. 16 Ziff. 3, 1989 257 260, 1990 1530 1642, 1991 857 Anhang Ziff. 1, 1992 641
 2001 114 Ziff. I 1, 2002 3371 Anhang Ziff. 1, 2003 2119. AS 2003 3543 Anhang
 Ziff. I 3]. Siehe heute das Parlamentsgesetz vom 13. Dez. 2002 (SR 171.10).
 
-7
+Regierungs- und Verwaltungsorganisationsverordnung
 
 172.010.1
-
-Organisation der Bundesverwaltung
 
 3 Sie legen die Ziele und Wirkungen sowie die prioritären Massnahmen fest und
 
@@ -547,14 +614,14 @@ die Verwaltungseinheiten.
 17
 18
 
-8
-
 Siehe heute das Parlamentsgesetz vom 13. Dez. 2002 (SR 171.10).
 Siehe heute das Parlamentsgesetz vom 13. Dez. 2002 (SR 171.10).
 
-Regierungs- und Verwaltungsorganisationsverordnung
+9
 
 172.010.1
+
+Organisation der Bundesverwaltung
 
 3 Das Bundesamt für Informatik koordiniert und unterstützt den Einsatz von Infor-
 
@@ -603,15 +670,16 @@ jeweiligen Grad der Autonomie.
 
 19
 
+10
+
 Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002
 (AS 2002 2827).
 
-9
+Regierungs- und Verwaltungsorganisationsverordnung
 
-172.010.1
 Art. 25
 
-Organisation der Bundesverwaltung
+172.010.1
 
 Kontrolle
 (Art. 8 Abs. 3 und 4 RVOG)
@@ -620,7 +688,8 @@ Kontrolle
 
 a.
 
-der vertieften Abklärung von besonderen Fragestellungen, die sich aus aktuellen Ereignissen oder festgestellten Missständen ergeben;
+der vertieften Abklärung von besonderen Fragestellungen, die sich aus
+aktuellen Ereignissen oder festgestellten Missständen ergeben;
 
 b.
 
@@ -667,8 +736,6 @@ Disziplinaruntersuchung nach Artikel 98 der Bundespersonalverordnung vom 3. Juli
 22
 23
 
-10
-
 Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002
 (AS 2002 2827).
 Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002
@@ -676,11 +743,12 @@ Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002
 Eingefügt durch Ziff. I der V vom 10. Dez. 2004 (AS 2004 5251).
 SR 172.220.111.3
 
-Regierungs- und Verwaltungsorganisationsverordnung
-
-Art. 27b
+11
 
 172.010.1
+Art. 27b
+
+Organisation der Bundesverwaltung
 
 Parallel laufende Verfahren
 
@@ -728,9 +796,9 @@ werden. Eine solche Person handelt als Beauftragte der anordnenden Stelle.
 3 Die Untersuchungsorgane können im Rahmen ihres Auftrages Weisungen, aber
 
 keine Verfügungen erlassen.
-4 Die Bestimmungen über den Ausstand nach Artikel 10 VwVG24 gelten sinnge-
+4 Die
 
-mäss.
+Bestimmungen über den Ausstand nach Artikel 10 VwVG24 gelten sinngemäss.
 Art. 27e
 
 Untersuchungsauftrag
@@ -740,6 +808,8 @@ Untersuchungsauftrag
 insbesondere umschrieben:
 
 24
+
+12
 
 a.
 
@@ -766,11 +836,7 @@ f.
 die Bereitstellung der erforderlichen Hilfsmittel;
 SR 172.021
 
-11
-
-172.010.1
-
-Organisation der Bundesverwaltung
+Regierungs- und Verwaltungsorganisationsverordnung
 
 g.
 
@@ -783,6 +849,8 @@ die Art und Weise der Berichterstattung;
 i.
 
 die Termine.
+
+172.010.1
 
 2 Dem Untersuchungsauftrag werden allfällige Vorakten beigelegt.
 
@@ -838,15 +906,14 @@ darauf hin, dass ihre Auskunftserteilung freiwillig erfolgt.
 
 25
 
-12
-
 SR 172.021
 
-Regierungs- und Verwaltungsorganisationsverordnung
-
-Art. 27i
+13
 
 172.010.1
+Art. 27i
+
+Organisation der Bundesverwaltung
 
 Schutz von Personendaten
 
@@ -908,21 +975,24 @@ Departemente.
 26
 27
 
+14
+
 SR 235.1
 Eingefügt durch Ziff. I der V vom 5. April 2006, in Kraft seit 1. Juni 2006
 (AS 2006 1269).
 
-13
+Regierungs- und Verwaltungsorganisationsverordnung
 
-172.010.1
 Art. 27m
 
-Organisation der Bundesverwaltung
+172.010.1
 
 Genehmigung in nichtstreitigen Fällen
 (Art. 61b Abs. 2 RVOG)
 
-In nichtstreitigen Fällen erteilt das Departement die Genehmigung innert zwei Monaten nach der Einreichung. Es teilt die Genehmigung dem Kanton und der Bundeskanzlei mit.
+In nichtstreitigen Fällen erteilt das Departement die Genehmigung innert zwei
+Monaten nach der Einreichung. Es teilt die Genehmigung dem Kanton und der
+Bundeskanzlei mit.
 Art. 27n
 
 Genehmigung in streitigen Fällen
@@ -973,22 +1043,20 @@ einreichen.
 
 28
 
-14
-
 Eingefügt durch Ziff. I der V vom 5. April 2006, in Kraft seit 1. Juni 2006
 (AS 2006 1269).
 
-Regierungs- und Verwaltungsorganisationsverordnung
-
-Art. 27q
+15
 
 172.010.1
+Art. 27q
+
+Organisation der Bundesverwaltung
 
 Orientierung der Drittkantone
 (Art. 62 Abs. 1 RVOG)
 
 1 Die Bundeskanzlei orientiert die nicht beteiligten Kantone (Drittkantone) in Form
-
 einer Bekanntmachung im Bundesblatt über einen ihr zur Kenntnis gebrachten
 Vertrag innert 14 Tagen seit Eingang des Vertrags.
 2 Sie nennt in der Bekanntmachung die Vertragskantone, den Titel des betreffenden
@@ -1035,11 +1103,11 @@ Bleibt der Widerspruch zum Recht oder zu den Interessen des Bundes bestehen, so
 stellt das Departement dem Bundesrat den Antrag, bei der Bundesversammlung
 Einsprache gegen den entsprechenden Vertrag zu erheben.
 
-15
+16
+
+Regierungs- und Verwaltungsorganisationsverordnung
 
 172.010.1
-
-Organisation der Bundesverwaltung
 
 4. Kapitel: Schlussbestimmungen
 1. Abschnitt: Weitere Ausführungsbestimmungen
@@ -1103,14 +1171,14 @@ Verwaltung.
 
 29
 
-16
-
 Eingefügt durch Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002
 (AS 2002 2827).
 
-Regierungs- und Verwaltungsorganisationsverordnung
+17
 
 172.010.1
+
+Organisation der Bundesverwaltung
 
 2 Die Weisungen und Arbeitshilfen regeln insbesondere:
 
@@ -1183,6 +1251,8 @@ Handlungen für einen fremden Staat.
 32
 33
 
+18
+
 Aufgehoben durch Ziff. I der V vom 21. Aug. 2002 (AS 2002 2827).
 [AS 1991 1632, 1996 1651 Art. 22. AS 2005 4103 Art. 22]. Siehe heute die
 Vernehmlassungsverordnung vom 17. Aug. 2005 (SR 172.061.1).
@@ -1190,11 +1260,9 @@ Fassung gemäss Anhang Ziff. 2 der V vom 19. Dez. 2003, in Kraft seit 1. Febr. 2
 (AS 2004 433).
 SR 311.0
 
-17
+Regierungs- und Verwaltungsorganisationsverordnung
 
 172.010.1
-
-Organisation der Bundesverwaltung
 
 1bis Ermächtigungen nach Artikel 22 des Bundesbeschlusses vom 21. Dezember
 199534 über die Zusammenarbeit mit den internationalen Gerichten zur Verfolgung
@@ -1206,63 +1274,11 @@ zu unterbreiten.
 
 menten zuzustellen.36
 
-3. Abschnitt:...
-Art. 3237
+3. Abschnitt:37 ...
+Art. 32
 
-4. Abschnitt:
-Führen mit Leistungsauftrag und Globalbudget (FLAG)
-(Art. 44 RVOG)
-
-Art. 3338
-
-FLAG-Verwaltungseinheiten
-
-1 Für FLAG-Verwaltungseinheiten nach Artikel 44 RVOG gelten folgende Rahmen-
-
-bedingungen:
-
-34
-35
-36
-37
-38
-
-18
-
-a.
-
-Gestützt auf den Leistungsauftrag des Bundesrates schliessen die Departemente mit jeder FLAG-Verwaltungseinheit eine jährliche Leistungsvereinbarung ab. Wird nur ein Teil eines Amtes mit FLAG geführt, so kann das
-Departement den Abschluss der Leistungsvereinbarung dem Amt delegieren;
-die Zustimmung des Departements zur Leistungsvereinbarung ist dabei vorzubehalten.
-
-b.
-
-Die FLAG-Verwaltungseinheiten berichten dem Departement jährlich, wie
-die Ziele der Leistungsvereinbarung erfüllt worden sind.
-
-c.
-
-Ein Jahr vor Ablauf der Leistungsauftragsperiode erstellt die FLAG-Verwaltungseinheit einen detaillierten Wirkungs- und Leistungsbericht. Am
-Ende dieser Periode erstellt sie einen Rechenschaftsbericht.
-
-SR 351.20
-Eingefügt durch Anhang Ziff. 2 der V vom 19. Dez. 2003, in Kraft seit 1. Febr. 2004
-(AS 2004 433).
-Fassung gemäss Anhang Ziff. 2 der V vom 19. Dez. 2003, in Kraft seit 1. Febr. 2004
-(AS 2004 433).
-Aufgehoben durch Ziff. I der V vom 21. Aug. 2002 (AS 2002 2827).
-Fassung gemäss Art. 77 der Finanzhaushaltverordnung vom 5. April 2006 (SR 611.01).
-
-Regierungs- und Verwaltungsorganisationsverordnung
-
-172.010.1
-
-2 FLAG-Einheiten
-
-können untereinander und mit anderen Verwaltungseinheiten
-besondere Vereinbarungen abschliessen. Streitigkeiten aus diesen Vereinbarungen
-werden von dem in der Sachfrage federführenden Departement nach Anhörung der
-andern betroffenen Departemente entschieden.
+4. Abschnitt:38 ...
+Art. 33
 
 5. Abschnitt: Aufhebung bisherigen Rechts
 Art. 34
@@ -1275,10 +1291,21 @@ Art. 35
 2 Die Artikel 26 und 27 treten gleichzeitig mit der Organisationsverordnung für die
 
 Bundeskanzlei vom 5. Mai 199940 in Kraft.
-
+34
+35
+36
+37
+38
 39
 40
 
+SR 351.20
+Eingefügt durch Anhang Ziff. 2 der V vom 19. Dez. 2003, in Kraft seit 1. Febr. 2004
+(AS 2004 433).
+Fassung gemäss Anhang Ziff. 2 der V vom 19. Dez. 2003, in Kraft seit 1. Febr. 2004
+(AS 2004 433).
+Aufgehoben durch Ziff. I der V vom 21. Aug. 2002 (AS 2002 2827).
+Aufgehoben durch Ziff. I der V vom 16. Jan. 2008 (AS 2008 191).
 [AS 1971 1053]
 SR 172.210.10. Diese V trat am 1. Juni 1999 in Kraft.
 
@@ -1362,21 +1389,26 @@ Direcziun politica
 Direktion für Völkerrecht
 Direction du droit international public
 Direzione del diritto internazionale pubblico
-Direcziun per dretg internaziunal public
+Direcziun da dretg internaziunal public43
 Direktion für Entwicklung und Zusammenarbeit
 Direction du développement et de la coopération
 Direzione dello sviluppo e della cooperazione
-Direcziun per svilup e cooperaziun
+Direcziun da svilup e da cooperaziun44
 Direktion für Ressourcen und Aussennetz
 Direction des ressources et du réseau extérieur
 Direzione delle risorse et della rete esterna
-Direcziun per resursas e rait exteriura
-2. Verwaltungseinheiten der dezentralen Bundesverwaltung:
-Darunter fällt insbesondere:
-Präsenz Schweiz
-Présence Suisse
-Presenza Svizzera
-Preschientscha Svizra
+Direcziun da resursas e da la rait exteriura45
+
+43
+44
+45
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 
 21
 
@@ -1384,6 +1416,12 @@ Preschientscha Svizra
 
 Organisation der Bundesverwaltung
 
+2. Verwaltungseinheiten der dezentralen Bundesverwaltung:
+Darunter fällt insbesondere:
+Präsenz Schweiz
+Présence Suisse
+Presenza Svizzera
+Preschientscha Svizra
 Eidgenössisches Departement des Innern
 Département fédéral de l’intérieur
 Dipartimento federale dell’interno
@@ -1402,9 +1440,9 @@ Office fédéral de la culture
 Ufficio federale della cultura
 Uffizi federal da cultura
 Schweizerisches Bundesarchiv
-Archives fédérales suisses43
-Archivio federale svizzero44
-Archiv federal svizzer45
+Archives fédérales suisses46
+Archivio federale svizzero47
+Archiv federal svizzer48
 Bundesamt für Meteorologie und Klimatologie (MeteoSchweiz)
 Office fédéral de météorologie et de climatologie (MétéoSuisse)
 Ufficio federale di meteorologia e climatologia (MeteoSvizzera)
@@ -1412,16 +1450,11 @@ Uffizi federal per meteorologia e climatologia (MeteoSvizra)
 Bundesamt für Gesundheit
 Office fédéral de la santé publique
 Ufficio federale della sanità pubblica
-Uffizi federal da sanadad publica46
-Bundesamt für Statistik
-Office fédéral de la statistique
-Ufficio federale di statistica
-Uffizi federal da statistica
-
-43
-44
-45
+Uffizi federal da sanadad publica49
 46
+47
+48
+49
 
 22
 
@@ -1438,13 +1471,17 @@ Regierungs- und Verwaltungsorganisationsverordnung
 
 172.010.1
 
-Bundesamt für Sozialversicherungen47
+Bundesamt für Statistik
+Office fédéral de la statistique
+Ufficio federale di statistica
+Uffizi federal da statistica
+Bundesamt für Sozialversicherungen50
 Office fédéral des assurances sociales
 Ufficio federale delle assicurazioni sociali
 Uffizi federal d’assicuranzas socialas
 Staatssekretariat für Bildung und Forschung
 Secrétariat d’Etat à l’éducation et à la recherche
-Segreteria di Stato per l’educazione e la ricerca48
+Segreteria di Stato per l’educazione e la ricerca51
 Secretariat da stadi per furmaziun e perscrutaziun
 2. Verwaltungseinheiten der dezentralen Bundesverwaltung:
 Darunter fallen insbesondere:
@@ -1472,9 +1509,8 @@ Eidgenössische Materialprüfungs- und Forschungsanstalt (EMPA)
 Laboratoire fédéral d’essai des matériaux et de recherches
 Laboratorio federale di prova dei materiali e di ricerca
 Institut federal da controlla da material e da perscrutaziun
-
-47
-48
+50
+51
 
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
@@ -1574,11 +1610,11 @@ Secretariat general
 
 Organisation der Bundesverwaltung
 
-Direktion für Sicherheitspolitik49
+Direktion für Sicherheitspolitik52
 Direction de la politique de sécurité
 Direzione della politica di sicurezza
 Direcziun da la politica da securezza
-Direktion für Strategischen Nachrichtendienst50
+Direktion für Strategischen Nachrichtendienst53
 Direction du Renseignement stratégique
 Direzione del Servizio informazioni strategico
 Direcziun dal servetsch d’infurmaziuns strategic
@@ -1614,8 +1650,8 @@ Logistikbasis der Armee
 Base logistique de l’armée
 Base logistica dell’esercito
 Basa da logistica da l’armada
-49
-50
+52
+53
 
 26
 
