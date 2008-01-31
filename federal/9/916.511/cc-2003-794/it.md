@@ -4,8 +4,8 @@ sr: "916.511"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/794"
 title: "Ordinanza dell'UFAG del 2 dicembre 2003 concernente i Paesi esentati dall'obbligo di dichiarazione in virtù dell'ordinanza sulle dichiarazioni agricole (Elenco dei Paesi ODAgr)"
 lang: "it"
-version: "2007-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/794/20070201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-794-20070201-it-pdf-a.pdf"
+version: "2008-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/794/20080201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-794-20080201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dell’UFAG
 concernente i Paesi esentati dall’obbligo di dichiarazione
 in virtù dell’ordinanza sulle dichiarazioni agricole
 (Elenco dei Paesi ODAgr)
-del 2 dicembre 2003 (Stato 30 gennaio 2007)
+del 2 dicembre 2003 (Stato 1° febbraio 2008)
 
 L’Ufficio federale dell’agricoltura,
 visto l’articolo 7 capoverso 1 dell’ordinanza del 26 novembre 20031 sulle
@@ -38,13 +38,15 @@ c.
 
 selvaggina da allevamento biungulata: selvaggina dell’ordine degli artiodattili (Artiodactyla) allevata in recinti, segnatamente cervi e caprioli.
 
-Art. 2
+Art. 22
 
 Divieti di produzione concernenti ormoni e ASAM
 
 Nell’allegato 1 sono elencati i Paesi in cui, per le categorie di animali indicate, vige
 un divieto legale equiparabile per quanto concerne l’impiego di ormoni e/o ASAM
-per aumentare le prestazioni degli animali ed esiste un programma di vigilanza corrispondente.
+per aumentare le prestazioni degli animali ed esiste un programma di vigilanza
+corrispondente. Per l’importazione di derrate alimentari di origine animale sono fatte
+salve le condizioni di polizia veterinaria.
 Art. 3
 
 Divieti di produzione concernenti l’allevamento in batteria
@@ -61,6 +63,8 @@ La presente ordinanza entra in vigore il 1° gennaio 2004.
 RU 2003 5499
 1
 RS 916.51
+2
+Nuovo testo giusta il n. I dell'O dell'UFAG del 18 gen. 2008 (RU 2008 335).
 
 1
 
@@ -68,7 +72,7 @@ RS 916.51
 
 Agricoltura
 
-Allegato 12
+Allegato 13
 (art. 2)
 Paese
 
@@ -140,7 +144,7 @@ selvaggina da
 allevamento biungulata
 Pollame domestico
 
-2
+3
 
 2
 
@@ -425,7 +429,7 @@ Ormoni
 
 Agricoltura
 
-Allegato 23
+Allegato 24
 (art. 3)
 Paese
 
@@ -476,7 +480,7 @@ Spagna
 Svezia
 Ungheria
 
-3
+4
 
 6
 
