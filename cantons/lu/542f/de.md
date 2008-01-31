@@ -1,21 +1,21 @@
 ---
 jurisdiction: "LU"
 number: "542f"
-title: "Reglement über die Nachdiplomkurse Philosophie + Management Kursstufe I, Kursstufe II und Kursstufe III (NDK P+M I, NDK P+M II und NDK P+M III) an der Fakultät II für Geisteswissenschaften der Universität Luzern"
+title: "Reglement über den Master of Advanced Studies in Philosophy+Management an der Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern"
 lang: "de"
-version: "2005-04-01"
-source: "https://www.lexfind.ch/tolv/52416/de"
+version: "2008-02-01"
+source: "https://www.lexfind.ch/tolv/52418/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9864"
 format: "pdf"
 ---
 
 Reglement
-über die Nachdiplomkurse Philosophie + Management Kursstufe I, Kursstufe II und Kursstufe III (NDK
-P+M I, NDK P+M II und NDK P+M III) an der Fakultät II für Geisteswissenschaften der Universität Luzern
-vom 20. April 2005 *
+über den Master of Advanced Studies in Philosophy+Management an der Fakultät II für Kultur- und
+Sozialwissenschaften der Universität Luzern
+vom 23. Januar 2008 *
 
 Der Universitätsrat der Universität Luzern,
-gestützt auf § 16 Absatz 1f des Universitätsgesetzes vom 17. Januar 2000 1 ,
+gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000 1 ,
 auf Antrag des Senats,
 
 beschliesst:
@@ -23,203 +23,194 @@ beschliesst:
 I. Allgemeine Bestimmungen
 §1
 
-Grundsatz
+Gegenstand
 
-Ein Nachdiplomkurs Philosophie + Management (NDK P+M) befähigt Führungskräfte, ihre
-unternehmerischen Aufgaben ganzheitlich zu betrachten und aus philosophischer Reflexion heraus die
-eigene Handlungskompetenz zu stärken.
-1
+1 Der Master of Advanced Studies in Philosophy+Management (MAS Philosophy+Management) befähigt
 
-Die erfolgreichen Absolventinnen und Absolventen des NDK P+M I und des NDK P+M II erhalten je ein
-Zertifikat der Fakultät II für Geisteswissenschaften der Universität Luzern.
-2
+Führungskräfte, ihre unternehmerischen Aufgaben im gesellschaftlichen, kulturellen und politischen Kontext
+zu beurteilen, und zielt darauf ab, die Handlungskompetenz aus philosophischer Reflexion heraus zu stärken.
 
-Die erfolgreichen Absolventinnen und Absolventen des NDK P+M III erhalten ein Zertifikat über die
-erfolgreiche Gesamtteilnahme an den NDK P+M I, P+M II und P+M III.
-3
+2 Der erfolgreiche Abschluss des Studiengangs berechtigt zum Titel «Master of Advanced Studies
 
+(Universität Luzern) in Philosophy+Management». Für Studierende, die Teile des Studiengangs besuchen,
+wird ein «Diploma of Advanced Studies (Universität Luzern) in Philosophy+Management» bzw. ein
+«Certificate (Universität Luzern) in Philosophy+Management» ausgestellt.
+
+3 Soweit dieses Reglement keine besonderen Bestimmungen aufstellt, gilt das Rahmenreglement für die
+
+Weiterbildung an der Universität Luzern.
 §2
 
-Organisation und Durchführung
+Organisation
 
-Die NDK P+M I, II und III werden von der Kursleitung im Auftrag der Fakultät II für
-Geisteswissenschaften an der Universität Luzern finanziell selbsttragend organisiert und durchgeführt.
-1
+1 Der MAS Philosophy+Management wird im Auftrag der Fakultät II für Kultur- und Sozialwissenschaften
 
-Zur Durchführung eines NDK P+M können Partnerschaften mit anderen Institutionen aus Lehre und
-Forschung eingegangen werden.
-2
+und unter der Verantwortung einer unbefristeten Professur der Fakultät (wissenschaftliche Gesamtleitung)
+und einer Co-Leitung durchgeführt. Diese werden von der Fakultät eingesetzt und bilden gemeinsam die
+Studienleitung.
 
+2 Zur Durchführung kann die Studienleitung Partnerschaften mit anderen Institutionen aus der akademischen
+
+Lehre und Forschung eingehen.
 §3
 
-Struktur des Studiums
+Umfang und Struktur des Studiengangs
 
-Die NDK P+M I, II und III werden berufsbegleitend durchgeführt und bestehen aus jeweils mindestens 200
-Unterrichtsstunden. Ein Kurs wird in der Regel im Zeitraum eines Jahres absolviert.
-1
+1 Der Studiengang wird berufsbegleitend durchgeführt.
 
-Die Ausbildung folgt einem von der Fakultätsversammlung genehmigten Ausbildungskonzept und wird
-dem Universitätsrat zur Kenntnis gebracht.
-2
+2 Der Studiengang ist modular aufgebaut. Jedes Modul ist in Vorbereitungs- und Präsenzstunden aufgeteilt
 
+und enthält zwei thematische Einheiten (Seminare).
+
+3 Zusätzlich zu den Modulen müssen schriftliche Arbeiten (Qualifikationsarbeiten) erstellt werden.
+
+4 Der Masterstudiengang wird mit einer Masterarbeit sowie einer mündlichen Prüfung abgeschlossen.
+
+5 Der Studiengang ist in zwei Phasen eingeteilt. In der ersten Phase («Diplomphase») können
+
+Studienleistungen im Umfang von total 30 ECTS-Kreditpunkten (Besuch von vier Modulen, zwei
+Qualifikationsarbeiten) erbracht werden. Die zweite Phase («Masterphase») ist verstärkt theoriegeleitet und
+forschungsorientiert. Hier können insgesamt 37 ECTS-Punkte (Besuch von vier Modulen, Masterarbeit,
+Masterprüfung) erworben werden.
 §4
+
+Qualitätssicherung und Reporting
+
+1 Der MAS Philosophy+Management wird durch systematische Rückmeldeverfahren und Auswertungen
+
+kontrolliert und permanent evaluiert.
+
+2 Die Studienleitung berücksichtigt die Erkenntnisse aus den Qualitätskontrollen bei der fortlaufenden
+
+Planung und Entwicklung sowie bei der Verpflichtung von Lehrpersonen.
+
+3 Die Studienleitung erstattet der Fakultätsversammlung jährlich Bericht.
+
+§5
 
 Aufnahme
 
-In den NDK P+M I kann aufgenommen werden, wer über ein abgeschlossenes Universitäts- oder
-Fachhochschulstudium (Diplom, Lizenziat, Doktorat) oder über eine gleichwertige Ausbildung verfügt.
-1
+1 In den MAS Philosophy+Management kann aufgenommen werden, wer über ein abgeschlossenes
 
-Die Kursleitung entscheidet anhand der eingereichten Anmeldeunterlagen und eines allfälligen persönlichen
-Aufnahmegesprächs mit der Bewerberin oder dem Bewerber abschliessend über die Aufnahme.
-2
+Universitäts- oder Fachhochschulstudium oder über eine vergleichbare Ausbildung verfügt. Höchstens 20
+Prozent der Teilnehmerinnen und Teilnehmer können mit Bachelorabschluss und Berufserfahrung «sur
+dossier» zugelassen werden.
 
-Für die Aufnahme in den NDK P+M II ist Voraussetzung, dass der NDK P+M I erfolgreich absolviert
-wurde.
-3
+2 Die Studienleitung entscheidet über die Zulassung, vorbehaltlich der Genehmigung durch die
 
-Für die Aufnahme in den NDK P+M III ist Voraussetzung, dass der NDK P+M II erfolgreich absolviert
-wurde.
-4
+Zulassungsstelle der Universität.
 
-II. Zertifikat
-§5
+3 Für Studierende, die Teile des Studiengangs belegen, gelten die Zulassungsbedingungen, die im
 
-Zertifikatsvoraussetzungen
+Rahmenreglement für die Weiterbildung an der Universität Luzern aufgeführt sind.
 
-Voraussetzungen für die Erlangung der Zertifikate sind
-a.
+4 Die Studienleitung entscheidet über die Durchführung des Studiengangs.
 
-der regelmässige Studienbesuch gemäss § 6,
-
-b. das Erlangen der Diplomqualifikation gemäss § 7.
 §6
 
-Studienbesuch
+ECTS-Credit-Points (CP), schriftliche Arbeiten, Abschlussprüfung
 
-Der regelmässige Studienbesuch ist erfüllt, wenn mindestens 80 Prozent der Lehrveranstaltungen besucht
-werden.
+1 Für den erfolgreichen Besuch eines Moduls werden 5 CP vergeben.
+
+2 Die Module sind erfolgreich absolviert, wenn 80% des erforderlichen Präsenzunterrichts besucht wurde.
+
+Absenzen, die über 20% der Präsenzzeiten hinausgehen, müssen kompensiert werden.
+
+3 Spätestens nach Absolvierung von drei Modulen (im Fall des MAS) oder von vier Modulen (im Fall des
+
+DAS) müssen zwei Qualifikationsarbeiten vorgelegt werden, die erste mit Vorteil nach der ersten Hälfte des
+Studienjahres, die zweite am Ende des Studienjahres. Jede Qualifikationsarbeit wird mit 5 ECTS-Punkten
+bewertet.
+
+4 Die MAS-Studierenden verfassen eine Masterarbeit. Die Masterarbeit ist zu benoten und entspricht einer
+
+Leistung von 15 CP.
+
+5 Die MAS-Studierenden werden am Ende des Studiengangs mündlich geprüft. Die Prüfung ist zu benoten
+
+und entspricht einer Leistung von 2 CP.
+
+II. Abschlüsse und Zertifikate
 §7
 
-Diplomqualifikation
+Certificate of Advanced Studies (CAS)
 
-Die Diplomqualifikation der NDK P+M I und P+M II soll die Befähigung zur Integration des
-Unterrichtsstoffes in die eigene Managementpraxis nachweisen. Die Diplomqualifikation der NDK P+M III
-soll das Erreichen des Lernziels gemäss § 1 Absatz 1 an einem konkreten Praxisfall nachweisen.
-1
-
-In den NDK P+M I und P+M II ist spätestens nach der ersten sowie nach der zweiten Hälfte des
-Präsenzunterrichts jeweils eine Qualifikationsarbeit zu schreiben. Die Diplomarbeit ist am Ende des Kurses
-zu verfassen.
-2
-
-3
-
-Im NDK P+M III wird die Diplomarbeit über den gesamten Zeitraum des Kurses sukzessive erarbeitet.
-
-Die einzelnen Qualifikationsarbeiten und die Diplomarbeit sind als persönliche Arbeiten auszuführen.
-Gruppenarbeiten können auf Antrag durch die Kursleitung bewilligt werden.
-4
-
-Die Qualifikationsarbeiten und die Diplomarbeit werden durch die für das jeweilige Modul zuständigen
-Dozentinnen und Dozenten aus dem Bereich Philosophie unter Hinzuziehung einer Gutachterin oder eines
-Gutachters aus der für die Managementpraxis zuständigen Expertenschaft beurteilt, wobei je eine Expertin
-oder ein Experte als Philosoph und eine Expertin oder ein Experte als Unternehmer qualifiziert sein muss.
-Für die Auswahl und Zuständigkeit der Gutachterinnen und Gutachter ist die Kursleitung zuständig.
-5
-
-Kommen die beiden Gutachterinnen oder Gutachter zu keiner einheitlichen Beurteilung, entscheidet die
-Studienleitung darüber, welche der beiden Bewertungen gelten soll.
-6
-
-Die Diplomqualifikation gilt als erlangt, wenn alle erforderlichen schriftlichen Arbeiten
-(Qualifikationsarbeiten und eine Diplomarbeit) als «angenommen» bewertet worden sind.
-7
-
-8
-
-Für die Organisation der Diplomqualifikation ist die Kursleitung zuständig.
-
+Für den Erwerb eines «Certificate of Advanced Studies (Universität Luzern) in Philosophy+Management»
+muss der Besuch von zwei Modulen aus der Diplomphase im Umfang von mindestens 10 ECTSKreditpunkten nachgewiesen werden.
 §8
 
-Zertifikat
+Diploma of Advanced Studies (DAS)
 
-Die erfolgreichen Absolventinnen und Absolventen der NDK P+M I und P+M II erhalten je ein Zertifikat
-gemäss § 1 Absatz 2, das von der Studienleitung ausgestellt und zusätzlich vom Dekan oder der Dekanin der
-Fakultät II für Geisteswissenschaften unterzeichnet wird.
-1
-
-Es enthält die Bezeichnung «Zertifikat NDK Philosophie + Management», die Angabe der Kursstufe, die
-Ausbildungsthemen und die Ausbildungsdauer.
-2
-
-Die erfolgreichen Absolventinnen und Absolventen der NDK P+M III erhalten ein Zertifikat gemäss § 1
-Absatz 3, das von der Studienleitung ausgestellt und zusätzlich vom Dekan oder der Dekanin der Fakultät II
-für Geisteswissenschaften unterzeichnet wird.
-3
-
+Für den Erwerb eines «Diploma of Advanced Studies (Universität Luzern) in Philosophy+Management»
+muss der Besuch des gesamten Angebots der Diplomphase im Umfang von 30 ECTS-Kreditpunkten
+nachgewiesen werden.
 §9
 
-Wiederholung
+Master of Advanced Studies (MAS)
 
-1
+1 Die Studienleitung stellt den Studierenden ein Master-Diplom über die erfolgreiche Absolvierung des
 
-Die einzelnen Qualifikationsarbeiten und die Diplomarbeit können je einmal wiederholt werden.
+Studiengangs aus, wenn alle Voraussetzungen wie folgt erfüllt sind:
+a. Vorbereitung und Besuch von Modulen im Umfang von insgesamt 40 ECTS-Kreditpunkten, von denen
+mindestens 20 in der Masterstufe erworben worden sind,
+b. zwei bestandene Qualifikationsarbeiten (10 ECTS),
+c.
 
-2
+bestandene Masterarbeit (15 ECTS-Punkte),
 
-Die aus der Wiederholung entstehenden Kosten gehen zulasten der Kandidatin oder des Kandidaten.
+d. bestandene mündliche Abschlussprüfung (2 ECTS-Punkte),
+e.
+
+Entrichtung aller Gebühren im Zusammenhang mit dem Studiengang.
+
+2 Ein Diplomzusatz gibt Aufschluss über Inhalt und Umfang des Studiengangs und über die Themen der
+
+schriftlichen Arbeiten.
 
 III. Schlussbestimmungen
 § 10
 
-Kosten
+Überschüsse
 
-Das Schulgeld und die Zertifikatsgebühren richten sich nach der Verordnung über die Schul- und
-Studiengelder sowie die Gebühren an kantonalen Schulen und Berufsschulen (Schulgeldverordnung) 2 .
+Die Universitätsleitung entscheidet über die Verwendung von Überschüssen.
 § 11
 
-Rechtsmittel
+Rechtspflege
 
-Gegen Entscheide im Zusammenhang mit diesem Reglement kann nach den Vorschriften des
-Universitätsgesetzes 3 (§ 34) und des Gesetzes über die Verwaltungsrechtspflege 4 des Kantons Luzern
-schriftlich und begründet Beschwerde geführt werden.
-1
-
-2
-
-Die Beschwerdefrist beträgt 20 Tage.
-
+Gegen Verfügungen im Zusammenhang mit diesem Reglement kann innert 20 Tagen beim Bildungs- und
+Kulturdepartement des Kantons Luzern schriftlich und begründet Beschwerde geführt werden.
 § 12
 
 Aufhebung bisherigen Rechts
 
-Das Reglement über den Nachdiplomkurs Philosophie + Management Kursstufe I und Kursstufe II (NDK
-P+M I und NDK P+M II) an der Fakultät II für Geisteswissenschaften der Universität Luzern vom 25. Juni
-2003 5 wird aufgehoben.
+Das Reglement über die Nachdiplomkurse Philosophie + Management Kursstufe I, Kursstufe II und
+Kursstufe III (NDK P+M I, NDK P+M II und NDK P+M III) an der Fakultät II für Geisteswissenschaften
+der Universität Luzern vom 20. April 2005 2 wird aufgehoben.
 § 13
 
 Übergangsbestimmung
 
-Studierende, welche die Nachdiplomkurse Philosophie + Management I und II gemäss den Vorgaben des
-Reglements vom 25. Juni 2003 6 absolviert haben, erfüllen damit die Teilnahmevoraussetzungen für den
-NDK P+M III.
+Vor Inkrafttreten dieses Reglements begonnene Studien werden unter den bisherigen Bestimmungen
+weitergeführt und beendet.
 § 14
+
+Titelumwandlung
+
+Die unter bisherigem Recht erbrachten Leistungen und Abschlüsse können auf Antrag in die
+bolognakonforme Titelgebung überführt werden. Der Antrag ist an die Studienleitung zu richten. Sie prüft
+den Antrag und legt ihn dem Prüfungsausschuss der Fakultät zum Entscheid vor.
+§ 15
 
 Inkrafttreten
 
-Das Reglement tritt rückwirkend am 1. April 2005 in Kraft. Es ist zu veröffentlichen.
+Dieses Reglement tritt am 1. Februar 2008 in Kraft. Es ist zu veröffentlichen.
 
-Luzern, 20. April 2005
+Luzern, 23. Januar 2008
 
 Im Namen des Universitätsrates
 Der Präsident: Dr. Anton Schwingruber
-Der Rektor: Prof. Dr. Markus Ries
+Der Rektor: Prof. Dr. Rudolf Stichweh
 
-* G 2005 104
+* G 2008 95
 1 SRL Nr. 539
-2 SRL Nr. 544
-3 SRL Nr. 539
-4 SRL Nr. 40
-5 G 2003 259 (SRL Nr. 542f)
-6 G 2003 259 (SRL Nr. 542f)
+2 G 2005 104 (SRL Nr. 542f)
