@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "170.100"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/15730/de"
+version: "2008-02-03"
+source: "https://www.lexfind.ch/tolv/15731/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3683"
 format: "pdf"
 ---
@@ -103,7 +103,7 @@ Aufhebung bisherigen Rechts . . . . . . . . . . . . . . . . . . . . . . . . . . 
 12
 
 1
-1. 1. 2008 78
+1. 5. 2008 79
 
 leer
 
@@ -149,7 +149,7 @@ Ingress in der Fassung des GRB vom 6. 6. 2007 (wirksam seit 1. 1. 2008; Ratschla
 2)
 
 3
-1. 1. 2008 78
+1. 5. 2008 79
 
 170.100
 
@@ -238,7 +238,7 @@ Durch Verfassung, Gesetz und Gemeindeordnung können der Gemeindeversammlung ode
 § 9 Abs. 1 in der Fassung des GRB vom 6. 6. 2007 (wirksam seit 1. 1. 2008; Ratschlag Nr. 03.1664.03, Kommissionsbericht Nr. 03.1664.04).
 
 5
-1. 1. 2008 78
+1. 5. 2008 79
 
 170.100
 
@@ -327,13 +327,14 @@ Rechnung und des Verwaltungsberichts;
 
 10)
 
-§§ 13, 15, 19 samt Titel, 20 und 24 in der Fassung des GRB vom 6. 6. 2007 (wirksam seit 1. 1. 2008; Ratschlag Nr. 03.1664.03, Kommissionsbericht Nr.
-03.1664.04).
+§§ 13, 15, 19 samt Titel, 20 und 24 in der Fassung des GRB vom 6. 6. 2007
+(wirksam seit 1. 1. 2008; Ratschlag Nr. 03.1664.03, Kommissionsbericht
+Nr. 03.1664.04).
 11)
 § 15: Siehe Fussnote 10.
 
 7
-1. 1. 2008 78
+1. 5. 2008 79
 
 170.100
 
@@ -423,7 +424,7 @@ Gemeindebehörden steht die Kompetenz gemäss § 142 der Strafprozessordnung zur
 14)
 
 9
-1. 1. 2008 78
+1. 5. 2008 79
 
 170.100
 
@@ -484,33 +485,40 @@ d) Ersatzvornahme unter Kostenfolge;
 e) vorübergehende Beschränkung der Selbstverwaltung der Gemeinde.
 3
 Die Massnahmen nach lit. d und e werden erst nach Ablauf einer angemessenen Frist zur Abhilfe getroffen.
+4
+Die Aufhebung von Gemeindeerlassen durch den Regierungsrat ist
+ausgeschlossen, nachdem dagegen Verfassungsbeschwerde an das Verfassungsgericht erhoben worden ist.20)
 Rekurs
 § 26. Gegen letztinstanzliche Verfügungen der Gemeindebehörden
 kann gemäss den Bestimmungen des Gesetzes betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt
 (Organisationsgesetz) Rekurs an den Regierungsrat ergriffen werden.
 2
 Unangemessenheit kann nur gerügt werden, sofern dies gesetzlich
-vorgesehen ist.20)
+vorgesehen ist.21)
 Behördenrekurs
-§ 26a.21) Der Gemeinde- oder Bürgerrat ist zum Rekurs gegen Verfügungen des Regierungsrates oder seiner nachgeordneten Behörden
+§ 26a.22) Der Gemeinde- oder Bürgerrat ist zum Rekurs gegen Verfügungen des Regierungsrates oder seiner nachgeordneten Behörden
 sowie gegen Verfügungen der vom Grossen Rat oder vom Regierungsrat gewählten Kommissionen befugt, wenn die Gemeinde durch die angefochtene Verfügung berührt ist und ein schutzwürdiges Interesse an
 deren Aufhebung oder Änderung hat.
 
 20)
 
-§ 26 Abs. 2 in der Fassung des GRB vom 6. 6. 2007 (wirksam seit 1. 1. 2008; Ratschlag Nr. 03.1664.03, Kommissionsbericht Nr. 03.1664.04).
+§ 25 Abs. 4 beigefügt durch Abschn. II, Ziff. 2 des GRB vom 17. 10. 2007
+(wirksam seit 3. 2. 2008; Ratschlag Nr. 07.0135.01, Kommissionsbericht
+Nr. 07.0135.02).
 21)
+§ 26 Abs. 2 in der Fassung des GRB vom 6. 6. 2007 (wirksam seit 1. 1. 2008; Ratschlag Nr. 03.1664.03, Kommissionsbericht Nr. 03.1664.04).
+22)
 § 26a: Siehe Fussnote 12.
 
 11
-1. 1. 2008 78
+1. 5. 2008 79
 
 170.100
 
 Gemeinden
 
 Klage
-§ 26b.22) Über Streitigkeiten aus Verträgen zwischen dem Kanton
+§ 26b.23) Über Streitigkeiten aus Verträgen zwischen dem Kanton
 und den Gemeinden oder zwischen den Gemeinden entscheidet auf
 Klage das Verwaltungsgericht.
 2
@@ -531,10 +539,10 @@ Aufhebung bisherigen Rechts
 § 28. Durch dieses Gesetz wird das Gemeindegesetz vom 6. Juli 1916
 aufgehoben.
 Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und
-wird vom Regierungsrat nach Eintritt der Rechtskraft wirksam erklärt.23)
+wird vom Regierungsrat nach Eintritt der Rechtskraft wirksam erklärt.24)
 
-22)
 23)
+24)
 
 12
 
