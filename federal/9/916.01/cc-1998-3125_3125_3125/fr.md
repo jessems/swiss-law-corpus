@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordonnance générale du 7 décembre 1998 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20080101-fr-pdf-a.pdf"
+version: "2008-02-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20080205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20080205-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 7 décembre 1998 (Etat le 1er janvier 2008)
+du 7 décembre 1998 (Etat le 5 février 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2, 24, al. 1, 177 et 185, al. 3, de la loi du 29 avril 1998
@@ -987,9 +987,9 @@ sur les produits agricoles transformés (RO 2005 503), le ch. II al. 1 de l’O
 du 23 nov. 2005 (RO 2005 5539), le ch. I de l’O du 1er mars 2006 (RO 2006 889),
 le ch. II al. 1 de l’O du 9 juin 2006 (RO 2006 2507), le ch. II 11 de l’annexe 4 à l’O
 du 28 juin 2006 (RO 2006 2995), le ch. I al. 1 de l’O du 8 nov. 2006 (RO 2006 4845),
-le ch. II al. 1 de l’O du 16 mai 2007 (RO 2007 2327), le ch. I de l'O du DFE du
+le ch. II al. 1 de l’O du 16 mai 2007 (RO 2007 2327), le ch. I de l’O du DFE du
 20 sept. 2007 (RO 2007 4521), le ch. III al. 1 de l’O du 14 nov. 2007 (RO 2007 6225)
-et le ch. I de l’O de l’OFAG du 18 déc. 2007 (RO 2008 79).
+et le ch. I de l’O de l’OFAG du 22 janv. 2008 (RO 2008 327).
 
 916.01
 
@@ -2234,6 +2234,13 @@ douane
 Numéro
 du tarif
 
+Droit de
+douane
+[1]
+
+Numéro
+du tarif
+
 0505.9011
 0511.9919
 0713.1011
@@ -2336,10 +2343,6 @@ du tarif
 1008.9033
 1008.9071
 
-Droit de
-douane
-[1]
-
 11.00
 0.00
 0.00
@@ -2365,7 +2368,7 @@ douane
 0.00
 0.00
 43.00
-1.00 *
+1.00
 0.95
 3.35
 0.00
@@ -2373,9 +2376,6 @@ douane
 12.00
 0.00
 0.00
-
-Numéro
-du tarif
 
 0511.9110
 0709.9091
@@ -2416,7 +2416,7 @@ douane
 [1]
 
 0.00
-1.00 *
+1.00
 1.25
 0.00
 0.00
@@ -2440,17 +2440,21 @@ douane
 0.00
 45.90
 0.85
-0.10 *
+0.10
 0.00
 0.00
 0.95
 0.00
 0.35
 0.00
-2.00 *
+1.00 *
 
 Numéro
 du tarif
+
+Droit de
+douane
+[1]
 
 0511.9911
 0712.9070
@@ -2486,12 +2490,8 @@ du tarif
 1008.9041
 1101.0059
 
-Droit de
-douane
-[1]
-
 11.00
-1.00 *
+1.00
 0.00
 0.35
 0.00
@@ -2514,7 +2514,7 @@ douane
 0.00
 42.00
 0.00
-0.25 *
+0.25
 0.95
 3.35
 0.95
@@ -2522,11 +2522,20 @@ douane
 0.00
 57.00
 0.95
-0.00 *
+0.00
 
 27
 
 916.01
+
+Agriculture
+
+Numéro
+du tarif
+
+Droit de
+douane
+[1]
 
 Numéro
 du tarif
@@ -2588,14 +2597,6 @@ du tarif
 1213.0099
 1404.9010
 
-28
-
-Agriculture
-
-Droit de
-douane
-[1]
-
 2.00
 0.00
 38.00
@@ -2650,11 +2651,8 @@ douane
 6.00
 1.90
 14.00
-1.00 *
+1.00
 3.00
-
-Numéro
-du tarif
 
 1102.1059
 1102.9062
@@ -2713,22 +2711,24 @@ du tarif
 1214.1010
 1501.0012
 
+28
+
 Droit de
 douane
 [1]
 
 0.00
-2.00 *
-2.00 *
+2.00
+1.00 *
 3.00
 1.00
-2.00 *
-4.00 *
-2.00 *
+1.00 *
+4.00
+1.00 *
 11.00
-2.00 *
+0.00 *
 2.00
-7.00 *
+7.00
 82.70
 0.00
 0.00
@@ -2771,8 +2771,15 @@ douane
 12.00
 20.00
 0.00
-3.00 *
+1.00 *
 0.00
+
+Numéro
+du tarif
+
+Droit de
+douane
+[1]
 
 Numéro
 du tarif
@@ -2834,11 +2841,7 @@ du tarif
 1214.9011
 1501.0013
 
-Droit de
-douane
-[1]
-
-3.00 *
+3.00
 4.85
 4.85
 10.35
@@ -2894,9 +2897,6 @@ douane
 14.00
 4.00
 15.00
-
-Numéro
-du tarif
 
 1102.9013
 1103.1112
@@ -2960,15 +2960,15 @@ douane
 [1]
 
 2.00
-2.00 *
-6.00 *
+1.00 *
+6.00
 10.00
-4.00 *
+4.00
 3.00
 13.00
 5.00
 13.00
-1.00 *
+0.00 *
 5.00
 60.90
 10.00
@@ -3019,13 +3019,6 @@ douane
 916.01
 
 Importations agricoles
-
-Numéro
-du tarif
-
-Droit de
-douane
-[1]
 
 Numéro
 du tarif
@@ -3124,6 +3117,10 @@ du tarif
 3505.2010
 3823.1910
 
+Droit de
+douane
+[1]
+
 0.00
 0.00
 15.00
@@ -3149,9 +3146,23 @@ du tarif
 0.00
 2.00
 0.00
-163.45
+163.55 *
 18.00
 0.00
+
+Numéro
+du tarif
+
+Droit de
+douane
+[1]
+
+Numéro
+du tarif
+
+Droit de
+douane
+[1]
 
 1502.0012
 1504.2010
@@ -3181,10 +3192,6 @@ du tarif
 2309.9082
 3809.1010
 
-Droit de
-douane
-[1]
-
 0.00
 0.00
 0.00
@@ -3210,11 +3217,8 @@ douane
 0.00
 6.00
 0.00
-0.00 *
+0.00
 24.00
-
-Numéro
-du tarif
 
 1502.0019
 1504.3010
@@ -3244,10 +3248,6 @@ du tarif
 2309.9089
 3823.1110
 
-Droit de
-douane
-[1]
-
 15.00
 0.00
 0.00
@@ -3272,8 +3272,8 @@ douane
 0.00
 0.00
 3.00
-0.00 *
-0.00 *
+0.00
+0.00
 11.00
 
 [1] Les droits de douane modifiés sont signalés par un «*»
@@ -5622,12 +5622,12 @@ modifiant les annexes de la loi sur le tarif des douanes et d’autres actes lé
 relation avec la suppression de la dénaturation de blé panifiable (RO 2006 867), le ch. II
 al. 1 de l’O du 9 juin 2006 (RO 2006 2507), le ch. II 11 de l’annexe 4 à l’O du
 28 juin 2006 (RO 2006 2995), le ch. I de l’O de l’OFAG du 25 juillet 2006
-(RO 2006 3311), le ch. I al. 1 de l’O du 8 nov. 2006 (RO 2006 4845), le ch. I de l’O du
-DFE du 30 janv. 2007 (RO 2007 383), le ch. II al. 1 de l’O du 16 mai 2007
-(RO 2007 2327), le ch. I des O de l’OFAG du 14 juin 2007 (RO 2007 2949), du
-23 août 2007 (RO 2007 4131) le ch. I de l’O du DFE du 17 oct. 2007 (RO 2007 4971) et
-le ch. III 2 de l’O du 27 juin 2007 (RO 2007 3417) et le ch. III al. 1 de l’O du
-14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6225).
+(RO 2006 3311), le ch. I al. 1 de l’O du 8 nov. 2006 (RO 2006 4845), le ch. II al. 1 de l’O
+du 16 mai 2007 (RO 2007 2327), le ch. I des O de l’OFAG du 14 juin 2007 (RO 2007
+2949), du 23 août 2007 (RO 2007 4131) le ch. I de l’O du DFE du 17 oct. 2007 (RO 2007
+4971) et le ch. III 2 de l’O du 27 juin 2007 (RO 2007 3417), le ch. III al. 1 de l’O du
+14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6225) et le ch. I de l'O du
+DFE du 29 janv. 2008 (RO 2008 331).
 
 916.01
 
@@ -6466,7 +6466,7 @@ terre et produits à base de pommes de terre, dont:
 Pommes de terre, y compris plants de pommes de
 terre
 Augmentation temporaire du contingent tarifaire
-pour 200768
+pour 200868
 Produits à base de pommes de terre
 
 0701. 1010
@@ -6500,7 +6500,7 @@ Produits à base de pommes de terre
 14.1.1
 14.2
 
-44 000
+6 000
 
 [1] Les indications qui s’écartent du tarif général sont imprimées en caractères italiques
 gras
@@ -6509,7 +6509,7 @@ gras
 
 54
 
-valable à partir du 1er fév. 2007.
+valable à partir du 5 fév. 2008.
 
 916.01
 
