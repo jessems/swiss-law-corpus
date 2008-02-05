@@ -1,22 +1,23 @@
 ---
 jurisdiction: "NE"
 number: "821.123.002"
-title: "Arrêté approuvant l'annexe B (avenant tarifaire) à la convention neuchâteloise d'adhésion à la convention-cadre TARMED"
+title: "Arrêté approuvant l'annexe B (avenant tarifaire 2008) à la convention neuchâteloise d'adhésion à la convention-cadre TARMED"
 lang: "fr"
-version: "2007-04-04"
-source: "https://www.lexfind.ch/tolv/60404/fr"
+version: "2008-02-06"
+source: "https://www.lexfind.ch/tolv/60406/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11431"
 format: "pdf"
 ---
 
 821.123.002
-4
-avril
-2007
+6
+février
+2008
 
 Arrêté
-approuvant l'annexe B (avenant tarifaire) à la convention
-neuchâteloise d'adhésion à la convention-cadre TARMED
+approuvant l'annexe B (avenant tarifaire 2008)
+à la convention neuchâteloise d'adhésion
+à la convention-cadre TARMED
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l’assurance-maladie (LAMal), du 18 mars 19941);
@@ -26,31 +27,31 @@ médecins suisses (FMH), du 5 juin 2002, et approuvée par le Conseil fédéral 
 vu la convention neuchâteloise d’adhésion à la Convention-cadre TARMED
 entre santésuisse et la Société neuchâteloise de médecine (SNM), du 18
 janvier 2006, et approuvée par le Conseil d’Etat le 15 mars 2006;
-vu la lettre du surveillant des prix, du 28 février 2007, aux termes de laquelle il
+vu la lettre du surveillant des prix, du 10 janvier 2008, aux termes de laquelle il
 déclare renoncer à formuler une recommandation;
 sur la proposition du conseiller d'Etat, chef du Département de la santé et des
 affaires sociales,
 arrête:
 
 Article premier L’annexe B (avenant tarifaire) à la convention neuchâteloise
-d’adhésion à la convention-cadre TARMED, du 18 janvier 2006, signée le 22
-décembre 2006 entre santésuisse et la Société neuchâteloise de médecine
-(SNM), valable dès le 1er janvier 2007, est approuvée.
+d’adhésion à la convention-cadre TARMED, du 18 janvier 2006, signée le 20
+septembre 2007 entre santésuisse et la Société neuchâteloise de médecine
+(SNM), valable du 1er janvier au 31 décembre 2008, est approuvée.
 Art. 2 1Le présent arrêté annule et remplace l’arrêté approuvant l’annexe B
-(avenant tarifaire) à la convention neuchâteloise d’adhésion à la conventioncadre TARMED, du 15 mars 20062).
+(avenant tarifaire) à la convention neuchâteloise d’adhésion à la conventioncadre TARMED, du 4 avril 20072).
 2
 
 Il entre immédiatement en vigueur.
 
 3
 
-Il sera publié dans la Feuille officielle et insérée au Recueil de la législation
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-FO 2007 No 26
+FO 2008 No 12
 1)
 RS 832.10
 2)
-FO 2006 N° 21
+FO 2007 N° 26
 
 1
