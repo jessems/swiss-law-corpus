@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "832.101"
 title: "Règlement d'exécution de la loi sur l'aide financière aux établissements spécialisés pour enfants et adolescents du canton"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/61075/fr"
+version: "2008-02-06"
+source: "https://www.lexfind.ch/tolv/61076/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11553"
 format: "pdf"
 ---
@@ -20,8 +20,7 @@ aux établissements spécialisés
 pour enfants et adolescents du canton
 
 Etat au
-er
-1 janvier 2008
+6 février 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'aide financière aux établissements spécialisés pour enfants et
@@ -74,9 +73,15 @@ Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 200
 832.101
 – de la commission cantonale de lutte contre la drogue, pour les centres de
 traitement et d'information pour toxicomanes.
+Chambre
+d'isolement
+
+Art. 2a5) Le Conseil d'Etat est compétent pour autoriser des chambres
+d'isolement dans les établissements spécialisés pour enfants et adolescents.
+
 Aide financière
 
-Art. 35) L'aide financière aux établissements spécialisés pour enfants et
+Art. 36) L'aide financière aux établissements spécialisés pour enfants et
 adolescents, aux services d'action éducative en milieu ouvert et aux centres de
 traitement et d'information pour toxicomanes est fixée:
 a) conformément à la loi et au présent règlement, s'il s'agit de frais de
@@ -91,7 +96,7 @@ judiciaire.
 Ecoles
 spécialisées
 
-Art. 3a6) Pour les écoles spécialisées transférées au Département de
+Art. 3a7) Pour les écoles spécialisées transférées au Département de
 l’éducation, de la culture et des sports, à savoir le Centre pédagogique de
 Malvilliers, le secteur «enfance et adolescence» du Centre régional
 d’apprentissages spécialisés Berne, Jura, Neuchâtel (CERAS) et le secteur
@@ -105,7 +110,7 @@ A. Des établissements spécialisés pour enfants et adolescents et des
 services d'action éducative en milieu ouvert
 Directeur
 
-Art. 47) 1Le directeur doit posséder la formation, l'expérience et les aptitudes
+Art. 48) 1Le directeur doit posséder la formation, l'expérience et les aptitudes
 nécessaires à la bonne marche de l'établissement.
 2
 
@@ -127,6 +132,20 @@ En cas de nécessité, le SDES peut déroger exceptionnellement aux
 dispositions du présent article; il peut subordonner sa décision à
 l'accomplissement de certaines conditions, notamment à la fréquentation de
 cours.
+
+5)
+6)
+7)
+8)
+
+2
+
+Introduit par A du 6 février 2008 (FO 2008 N° 12)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
+Introduit par R du 19 décembre 2007 (RSN 410.131.6; FO 2007 N° 97)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
+
+832.101
 Enseignants
 
 Art. 5 Si l'établissement dispense à ses pensionnaires un enseignement
@@ -134,20 +153,9 @@ assimilé à celui qu'ils recevraient dans une école publique, seules peuvent e
 être chargées des personnes remplissant les conditions requises par la
 législation cantonale en matière d'enseignement public.
 
-5)
-6)
-7)
-
-2
-
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
-Introduit par R du 19 décembre 2007 (RSN 410.131.6; FO 2007 N° 97)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
-
-832.101
 Educateurs
 
-Art. 68) 1Les personnes chargées de l'éducation des enfants ou des
+Art. 69) 1Les personnes chargées de l'éducation des enfants ou des
 adolescents doivent avoir la formation et les aptitudes nécessaires.
 2
 
@@ -162,16 +170,16 @@ après consultation des organes paritaires compétents.
 Engagement
 a) personnel
 
-Art. 79)
+Art. 710)
 
 b) stagiaires
 
-Art. 810)
+Art. 811)
 
 B. Des centres de traitement et d'information pour toxicomanes
 Personnel
 
-Art. 911) 1Le personnel médical, éducatif et social doit posséder la formation,
+Art. 912) 1Le personnel médical, éducatif et social doit posséder la formation,
 l'expérience et les aptitudes nécessaires à la bonne marche de tels centres.
 2
 
@@ -213,25 +221,26 @@ l'établissement, au sens de la loi cantonale sur la protection de la personnali
 
 Ces obligations subsistent après la cessation des fonctions.
 
-8)
+9)
 
 Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
 Abrogé par A du 20 février 2006 (FO 2006 N° 15)
-10)
-Abrogé par A du 20 février 2006 (FO 2006 N° 15)
 11)
+Abrogé par A du 20 février 2006 (FO 2006 N° 15)
+12)
 Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 20 février 2006 (FO 2006 N° 15)
 et A du 15 août 2007 (FO 2007 N° 61)
-9)
+10)
 
 3
 
 832.101
+
 TITRE III
 Pensionnaires ou personnes suivies
 Dossier
 
-Art. 1112) 1Les établissements et services doivent constituer, pour chacun de
+Art. 1113) 1Les établissements et services doivent constituer, pour chacun de
 leurs pensionnaires ou personnes suivies, un dossier contenant les
 informations nécessaires sur la situation personnelle et familiale, et l'évolution
 de l'intéressé.
@@ -251,7 +260,7 @@ TITRE IV
 Gestion
 Documents
 
-Art. 1213)
+Art. 1214)
 
 1
 
@@ -284,31 +293,31 @@ l'importance de l'établissement ou service.
 Obligation de
 renseigner
 
-Art. 1314) 1Les établissements ou services sont tenus de fournir en tout temps
+Art. 1315) 1Les établissements ou services sont tenus de fournir en tout temps
 au SDES tous renseignements et tous documents sur leur activité, leur
 personnel et leurs pensionnaires.
 2
 
 Ils doivent informer le SDES de tout changement apporté à leurs statuts, à
 leur organisation ou à leur activité.
-
-12)
+13)
 
 Teneur selon A du 15 août 2007 (FO 2007 N° 61)
 Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
-14)
+15)
 Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
-13)
+14)
 
 4
 
 832.101
+
 TITRE V
 Participation aux frais d'exploitation
 A. Pour les établissements spécialisés pour enfants et adolescents
 Montant
 
-Art. 1415) 1Les frais d'exploitation pris en charge par l'Etat représentent la
+Art. 1416) 1Les frais d'exploitation pris en charge par l'Etat représentent la
 différence entre:
 – la part du prix de pension facturée aux parents, subsidiairement à
 l'assistance publique ou à d'autres répondants, fixée selon les directives du
@@ -324,7 +333,7 @@ chacun d'eux.
 Aide au-delà de
 l'âge de 20 ans
 
-Art. 1516) Le subside d'exploitation est versé pour chaque pensionnaire en
+Art. 1517) Le subside d'exploitation est versé pour chaque pensionnaire en
 principe jusqu'à l'âge de 20 ans révolus. Sur demande dûment motivée,
 renouvelable annuellement, le SDES peut déroger à ce principe pour autant
 que le pensionnaire poursuive notamment un apprentissage ou des études.
@@ -332,7 +341,7 @@ que le pensionnaire poursuive notamment un apprentissage ou des études.
 Charges prises en
 considération
 
-Art. 1617) 1Sont prises en considération les charges réelles occasionnées par
+Art. 1618) 1Sont prises en considération les charges réelles occasionnées par
 une gestion judicieuse et économique et dûment comptabilisée, qu'elles soient
 couvertes par l'établissement lui-même ou par un fonds qui en dépend.
 2
@@ -356,14 +365,14 @@ d) les rentes et allocations versées à d'anciens employés;
 e) la valeur des denrées fournies par une exploitation agricole annexe, mais
 au maximum jusqu'à concurrence des prix du marché;
 
-15)
+16)
 
 Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
 Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
-17)
+18)
 Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 3 septembre 1997 ( FO 1997 N°
 68) et A du 15 août 2007 (FO 2007 N° 61)
-16)
+17)
 
 5
 
@@ -431,7 +440,7 @@ i) l'amortissement des immeubles non bâtis;
 j) les sommes dont est débité le compte d'exploitation pour la constitution de
 fonds de réserve, en dehors des cas prévus à l'article 19 du présent
 règlement.
-Recettes prises en Art. 1818)
+Recettes prises en Art. 1819)
 considération
 
 1
@@ -478,7 +487,7 @@ si ces exploitations servent principalement à l'approvisionnement de
 l'établissement ou si elles revêtent une grande importance pour l'application de
 mesures éducatives ou pédagogiques.
 
-18)
+19)
 
 Teneur selon A du 15 août 2007 (FO 2007 N° 61)
 
@@ -495,7 +504,7 @@ a) Services
 éducatifs en
 milieu ouvert
 
-Art. 2119) 1Les frais d'exploitation pris en charge par l'Etat sont basés sur une
+Art. 2120) 1Les frais d'exploitation pris en charge par l'Etat sont basés sur une
 participation mensuelle. Celle-ci se calcule en divisant les charges
 d'exploitation moins les recettes éventuelles par le nombre de mois
 d'intervention.
@@ -506,7 +515,7 @@ Aucune participation financière n'est demandée aux parents ou répondants.
 b) Maisons des
 Jeunes
 
-Art. 21a20) 1La subvention aux frais d'exploitation est calculée annuellement
+Art. 21a21) 1La subvention aux frais d'exploitation est calculée annuellement
 sur la base des comptes approuvés par le Conseil d'Etat.
 2
 
@@ -523,7 +532,7 @@ spécialisées d'enfants, d'adolescents et d'adultes placés hors de leur canton
 de domicile.
 Durée
 
-Art. 2221) 1Le forfait est versé pour une durée limitée dont le maximum est fixé
+Art. 2222) 1Le forfait est versé pour une durée limitée dont le maximum est fixé
 d'entente avec le service des mineurs et des tutelles, et en principe jusqu'à
 l'âge de 20 ans révolus.
 2
@@ -540,7 +549,7 @@ analogie.
 C. Pour les centres de traitement et d'information pour toxicomanes
 Montant
 
-Art. 2422)
+Art. 2423)
 
 1
 
@@ -560,15 +569,15 @@ Si une personne morale ou une corporation de droit public exploite plusieurs
 centres de traitement, la participation de l'Etat fait l'objet d'un calcul spécial
 pour chacun d'eux.
 
-19)
+20)
 
 Teneur selon A du 11 novembre 1992 (RLN XVI 584) et A du 15 août 2007 (FO 2007 N° 61)
 Teneur selon A du 11 novembre 1992 (RLN XVI 584) et A du 15 août 2007 (FO 2007 N° 61)
-21)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
 22)
 Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
-20)
+23)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
+21)
 
 8
 
@@ -585,7 +594,7 @@ analogie.
 Demande
 a) ordinaire
 
-Art. 2623) 1Les établissements, services d'action éducative en milieu ouvert et
+Art. 2624) 1Les établissements, services d'action éducative en milieu ouvert et
 centres de traitement ou d'information pour toxicomanes ne peuvent prétendre
 à une participation aux frais d'exploitation enregistrés pendant un exercice
 déterminé que s'ils adressent à cet effet une requête au SDES dans les six
@@ -601,23 +610,23 @@ délivrée par le SDES et être accompagnées de toutes les pièces justificativ
 exigées.
 b) extraordinaire
 
-Art. 2724) Si un établissement, service d'action éducative en milieu ouvert,
+Art. 2725) Si un établissement, service d'action éducative en milieu ouvert,
 centre de traitement ou d'information pour toxicomanes, éprouve des difficultés
 de trésorerie et qu'il est à même de l'établir, il peut obtenir du SDES un ou des
 acomptes provisoires.
 
 Recours
 
-Art. 2825) Les décisions du SDES peuvent faire l'objet d'un recours au
+Art. 2826) Les décisions du SDES peuvent faire l'objet d'un recours au
 département, puis au Tribunal administratif, conformément à la loi sur
 l'organisation du Conseil d'Etat et de l'administration cantonale, du 22 mars
-198326), et à la loi sur la procédure et la juridiction administratives, du 27 juin
-197927).
+198327), et à la loi sur la procédure et la juridiction administratives, du 27 juin
+197928).
 
 TITRE VII
 Octroi de subsides en cas de placement dans des établissements
 ou prise en charge par des services extérieurs au canton
-Art. 2928) 1Les placements hors canton sont régis par la CIIS ainsi que par le
+Art. 2929) 1Les placements hors canton sont régis par la CIIS ainsi que par le
 concordat sur l’exécution de la détention pénale des personnes mineures des
 cantons romands (et partiellement du Tessin)), du 24 mars 2005, (ci-après: le
 concordat) en cas de placement ordonné par voie judiciaire.
@@ -639,19 +648,19 @@ sis hors du canton qui ne font pas partie de la liste établie par la CIIS ou du
 concordat, mais pour lesquels un subside cantonal est versé en cas de
 placement d’enfants ou d’adolescents domiciliés dans le canton, ordonné par
 voie judiciaire ou, à défaut, agréé au préalable par le SDES.
-23)
+24)
 
 Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
 Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
-25)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
 26)
-RSN 152.100
-27)
-RSN 152.130
-28)
 Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
-24)
+27)
+RSN 152.100
+28)
+RSN 152.130
+29)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
+25)
 
 9
 
@@ -679,7 +688,7 @@ fédérales concernant le calcul de la part du coût de construction à considé
 dans l'octroi des subventions fédérales.
 Procédure
 
-Art. 3129) 1Les demandes de subventions à la construction doivent parvenir
+Art. 3130) 1Les demandes de subventions à la construction doivent parvenir
 au SDES avant d'engager les dépenses.
 
 Documents
@@ -716,7 +725,7 @@ qui a justifié leur octroi ou interrompt son exploitation.
 Le montant à restituer est toutefois diminué d'un vingtième par année
 d'exploitation à compter du moment de leur octroi.
 
-29)
+30)
 
 10
 
@@ -733,18 +742,18 @@ applicable aux demandes de subventions relatives à l'exercice 1988.
 
 Il abroge le règlement d'exécution de la loi sur l'aide financière aux
 établissements spécialisés pour enfants et adolescents du canton, du 1er
-novembre 196830).
+novembre 196831).
 Exécution
 
-Art. 3531) 1Le département est chargé de veiller à l'exécution du présent
+Art. 3532) 1Le département est chargé de veiller à l'exécution du présent
 règlement.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-30)
 31)
+32)
 
 RLN IV 108
 Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
