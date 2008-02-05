@@ -4,8 +4,8 @@ sr: "0.444.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/357"
 title: "Übereinkommen vom 14. November 1970 über die Massnahmen zum Verbot und zur Verhütung der rechtswidrigen Einfuhr, Ausfuhr und Übereignung von Kulturgut"
 lang: "de"
-version: "2005-03-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/357/20050308/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-357-20050308-de-pdf-a.pdf"
+version: "2008-02-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/357/20080206/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-357-20080206-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 12. Juni 20032
 Ratifikationsurkunde von der Schweiz hinterlegt am 3. Oktober 2003
 In Kraft getreten für die Schweiz am 3. Januar 2004
 
-(Stand am 29. März 2005)
+(Stand am 29. Februar 2008)
 
 Die Generalkonferenz der Organisation der Vereinten Nationen
 für Erziehung, Wissenschaft und Kultur,
@@ -82,8 +82,8 @@ Anatomie sowie Gegenstände vom paläontologischem Interesse;
 
 b)
 
-die Geschichte betreffendes Gut, einschliesslich der Geschichte von Wissenschaft und Technik, der Militär- und Gesellschaftsgeschichte sowie des
-Lebens der führenden Persönlichkeiten, Denker, Wissenschaftler und Künstler und der Ereignisse von nationaler Bedeutung;
+die Geschichte betreffendes Gut, einschliesslich der Geschichte von Wissenschaft und Technik, der Militär- und Gesellschaftsgeschichte sowie des Lebens der führenden Persönlichkeiten, Denker, Wissenschaftler und Künstler
+und der Ereignisse von nationaler Bedeutung;
 
 c)
 
@@ -96,8 +96,7 @@ Teile künstlerischer oder geschichtlicher Denkmäler oder von Ausgrabungsstätt
 
 e)
 
-Antiquitäten, die mehr als hundert Jahre alt sind, wie beispielsweise
-Inschriften, Münzen und gravierte Siegel;
+Antiquitäten, die mehr als hundert Jahre alt sind, wie beispielsweise Inschriften, Münzen und gravierte Siegel;
 
 f)
 
@@ -153,9 +152,8 @@ Die Vertragsstaaten dieses Übereinkommens erkennen an, dass im Sinne dieses
 Übereinkommens das zu folgenden Kategorien gehörende Kulturgut Teil des kulturellen Erbes jedes Staates ist:
 a)
 
-Kulturgut, das durch die individuelle oder kollektive Schöpferkraft von
-Angehörigen des betreffenden Staates entstanden ist, und für den betreffenden Staat bedeutsames Kulturgut, das in seinem Hoheitsgebiet von dort
-ansässigen Ausländern oder Staatenlosen geschaffen wurde;
+Kulturgut, das durch die individuelle oder kollektive Schöpferkraft von Angehörigen des betreffenden Staates entstanden ist, und für den betreffenden
+Staat bedeutsames Kulturgut, das in seinem Hoheitsgebiet von dort ansässigen Ausländern oder Staatenlosen geschaffen wurde;
 
 b)
 
@@ -277,13 +275,12 @@ angemessene Entschädigung zahlt. Gesuche um Wiedererlangung und
 Rückgabe sind auf diplomatischem Wege an den ersuchten Staat zu
 übermitteln. Der ersuchende Staat stellt auf seine Kosten die Unterlagen
 und das übrige Beweismaterial zur Verfügung, das zur Feststellung seines Anspruchs auf Wiedererlangung und Rückgabe erforderlich sind.
-Die Vertragsstaaten erheben auf dem nach diesem Artikel zurückgegebenen Gut weder Zölle noch sonstige Abgaben. Alle Kosten im
-Zusammenhang mit der Rückgabe und Zustellung des Kulturgutes werden von dem ersuchenden Staat getragen.
+Die Vertragsstaaten erheben auf dem nach diesem Artikel zurückgegebenen Gut weder Zölle noch sonstige Abgaben. Alle Kosten im Zusammenhang mit der Rückgabe und Zustellung des Kulturgutes werden
+von dem ersuchenden Staat getragen.
 
 Art. 8
 Die Vertragsstaaten dieses Übereinkommens verpflichten sich, gegen jeden, der für
-einen Verstoss gegen die in Artikel 6 Buchstabe b und Artikel 7 Buchstabe b
-genannten Verbote verantwortlich ist, Kriminal- oder Ordnungsstrafen zu verhängen.
+einen Verstoss gegen die in Artikel 6 Buchstabe b und Artikel 7 Buchstabe b genannten Verbote verantwortlich ist, Kriminal- oder Ordnungsstrafen zu verhängen.
 
 5
 
@@ -307,8 +304,7 @@ den Verkehr mit Kulturgut, das aus irgendeinem Vertragsstaat dieses Übereinkomm
 unter Androhung von Strafen oder verwaltungsrechtlichen Massnahmen ein
 Verzeichnis zu führen, aus dem der Ursprung jedes einzelnen Kulturgutes,
 die Namen und Anschriften der Lieferanten, die Beschreibung und der Preis
-für jeden verkauften Gegenstand hervorgeht; ferner haben sie den Käufer
-eines Kulturgutes über das für den Gegenstand möglicherweise bestehende
+für jeden verkauften Gegenstand hervorgeht; ferner haben sie den Käufer eines Kulturgutes über das für den Gegenstand möglicherweise bestehende
 Ausfuhrverbot zu unterrichten.
 
 b)
@@ -357,17 +353,13 @@ Namen angestrengt werden.
 d)
 
 Sie erkennen das unverjährbare Recht jedes Vertragsstaates dieses Übereinkommens an, bestimmtes Kulturgut als unveräusserlich einzustufen und zu
-erklären, das deshalb ipso facto nicht ausgeführt werden darf, und sie
-erleichtern die Wiedererlangung solchen Gutes durch den betreffenden
+erklären, das deshalb ipso facto nicht ausgeführt werden darf, und sie erleichtern die Wiedererlangung solchen Gutes durch den betreffenden
 Staat, falls es ausgeführt worden ist.
 
 Art. 14
-Zur Verhinderung der rechtswidrigen Ausfuhr und zur Einhaltung der aus der
-Anwendung dieses Übereinkommens entstehenden Verpflichtungen wird jeder
-Vertragsstaat dieses Übereinkommens im Rahmen seiner Möglichkeiten seine
-innerstaatlichen Dienststellen, die mit dem Schutz seines kulturellen Erbes betraut
-sind, mit ausreichenden Mitteln ausstatten und, soweit erforderlich, zu diesem
-Zweck einen Fonds schaffen.
+Zur Verhinderung der rechtswidrigen Ausfuhr und zur Einhaltung der aus der Anwendung dieses Übereinkommens entstehenden Verpflichtungen wird jeder Vertragsstaat dieses Übereinkommens im Rahmen seiner Möglichkeiten seine innerstaatlichen Dienststellen, die mit dem Schutz seines kulturellen Erbes betraut sind,
+mit ausreichenden Mitteln ausstatten und, soweit erforderlich, zu diesem Zweck
+einen Fonds schaffen.
 Art. 15
 Dieses Übereinkommen hindert die Vertragsstaaten nicht, untereinander Sonderabkommen zu schliessen oder bereits geschlossene Abkommen weiter anzuwenden,
 welche die Rückgabe von Kulturgut zum Inhalt haben, das aus irgendwelchen Gründen vor Inkrafttreten dieses Übereinkommens für die betreffenden Staaten aus dem
@@ -499,14 +491,16 @@ Ausfuhr und Übereignung von Kulturgut - Übereink.
 
 0.444.1
 
-Geltungsbereich am 8. März 2005
+Geltungsbereich am 29. Februar 20084
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Afghanistan
 Ägypten
+Albanien
 Algerien
 Angola
 Argentinien
@@ -529,6 +523,7 @@ Costa Rica
 Côte d’Ivoire
 Dänemarka
 Grönland
+Deutschland
 Dominikanische Republik
 Ecuador
 El Salvador
@@ -541,14 +536,10 @@ Grenada
 Griechenland
 Guatemala
 Guinea
-Honduras
-Indien
-Irak
-Iran
-Island
-Italien
 
+8. September
 5. April
+13. Juni
 24. Juni
 7. November
 11. Januar
@@ -571,6 +562,7 @@ Italien
 30. Oktober
 26. März
 27. Mai
+30. November
 7. März
 24. März
 20. Februar
@@ -583,16 +575,14 @@ Italien
 5. Juni
 14. Januar
 18. März
-19. März
-24. Januar
-12. Februar
-27. Januar
-9. November
-2. Oktober
 
-In-Kraft-Treten
+4
 
+Inkrafttreten
+
+2005 B
 1973
+2002
 1974
 1991
 1973
@@ -615,6 +605,7 @@ In-Kraft-Treten
 1990
 2003
 2004
+2007
 1973
 1971
 1978
@@ -627,14 +618,10 @@ In-Kraft-Treten
 1981
 1985
 1979
-1979
-1977
-1973
-1975
-2004 B
-1978
 
+8. Dezember
 5. Juli
+13. September
 24. September
 7. Februar
 11. April
@@ -657,6 +644,7 @@ In-Kraft-Treten
 30. Januar
 26. Juni
 27. Mai
+29. Februar
 7. Juni
 24. April
 20. Mai
@@ -669,14 +657,10 @@ In-Kraft-Treten
 5. September
 14. April
 18. Juni
-19. Juni
-24. April
-12. Mai
-27. April
-9. Februar
-2. Januar
 
+2005
 1973
+2002
 1974
 1992
 1973
@@ -699,6 +683,7 @@ In-Kraft-Treten
 1991
 2003
 2004
+2008
 1973
 1972
 1978
@@ -711,12 +696,10 @@ In-Kraft-Treten
 1981
 1985
 1979
-1979
-1977
-1973
-1975
-2005
-1979
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+
 11
 
 0.444.1
@@ -729,6 +712,12 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Honduras
+Indien
+Irak
+Iran
+Island
+Italien
 Japan
 Jordanien
 Kambodscha
@@ -753,27 +742,27 @@ Mauretanien
 Mauritius
 Mazedonien
 Mexiko
+Moldau
 Mongolei
+Montenegro
 Nepal
+Neuseelandb
 Nicaragua
 Niger
 Nigeria
+Norwegen
 Oman
 Pakistan
 Panama
 Paraguay
 Peru
-Polen
-Portugal
-Ruanda
-Rumänien
-Russland
-Sambia
-Saudi-Arabien
-Schweden*
-Schweiz
-Senegal
 
+19. März
+24. Januar
+12. Februar
+27. Januar
+9. November
+2. Oktober
 9. September
 15. März
 26. September
@@ -798,31 +787,31 @@ Senegal
 27. Februar
 30. April
 4. Oktober
+14. September
 23. Mai
+26. April
 23. Juni
+1. Februar
 19. April
 16. Oktober
 24. Januar
+16. Februar
 2. Juni
 30. April
 13. August
 9. November
 24. Oktober
-31. Januar
-9. Dezember
-25. September
-6. Dezember
-28. April
-21. Juni
-8. September
-13. Januar
-3. Oktober
-9. Dezember
 
 12
 
-In-Kraft-Treten
+Inkrafttreten
 
+1979
+1977
+1973
+1975
+2004 B
+1978
 2002
 1974
 1972
@@ -847,27 +836,27 @@ In-Kraft-Treten
 1978
 1997 N
 1972
+2007
 1991
+2007 N
 1976
+2007 B
 1977
 1972
 1972
+2007
 1978
 1981
 1973
 2004 B
 1979
-1974
-1985
-2001
-1993
-1988
-1985
-1976
-2003
-2003
-1984
 
+19. Juni
+24. April
+12. Mai
+27. April
+9. Februar
+2. Januar
 9. Dezember
 15. Juni
 26. Dezember
@@ -892,27 +881,27 @@ In-Kraft-Treten
 27. Mai
 17. November
 4. Januar
+14. Dezember
 23. August
+26. April
 23. September
+1. Mai
 19. Juli
 16. Januar
 24. April
+16. Mai
 2. September
 30. Juli
 13. November
 9. Februar
 24. Januar
-30. April
-9. März
-25. Dezember
-6. März
-28. Juli
-21. September
-8. Dezember
-13. April
-3. Januar
-9. März
 
+1979
+1977
+1973
+1975
+2005
+1979
 2002
 1974
 1972
@@ -937,26 +926,20 @@ In-Kraft-Treten
 1978
 1991
 1973
+2007
 1991
+2007
 1976
+2007
 1977
 1973
 1972
+2007
 1978
 1981
 1973
 2005
 1980
-1974
-1986
-2001
-1994
-1988
-1985
-1976
-2003
-2004
-1985
 
 Massnahmen zum Verbot und zur Verhütung der rechtswidrigen Einfuhr,
 Ausfuhr und Übereignung von Kulturgut - Übereink.
@@ -967,8 +950,19 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-Serbien und Montenegro
+Polen
+Portugal
+Ruanda
+Rumänien
+Russland
+Sambia
+Saudi-Arabien
+Schweden*
+Schweiz
+Senegal
+Serbien
 Seychellen
+Simbabwe
 Slowakei
 Slowenien
 Spanien
@@ -984,13 +978,26 @@ Ukraine
 Ungarn
 Uruguay
 Usbekistan
+Venezuela
 Vereinigte Staaten
 Vereinigtes Königreich*
+Vietnam
 Zentralafrikanische Republik
 Zypern
 
+31. Januar
+9. Dezember
+25. September
+6. Dezember
+28. April
+21. Juni
+8. September
+13. Januar
+3. Oktober
+9. Dezember
 11. September
 28. Mai
+30. Mai
 31. März
 5. November
 10. Januar
@@ -1006,21 +1013,35 @@ Zypern
 23. Oktober
 9. August
 15. März
+21. März
 2. September
 1. August
+20. September
 1. Februar
 19. Oktober
 
 *
 
 a
+b
 
 0.444.1
 
-In-Kraft-Treten
+Inkrafttreten
 
+1974
+1985
+2001
+1993
+1988
+1985
+1976
+2003
+2003
+1984
 2001 N
 2004 B
+2006
 1993 N
 1992 N
 1986
@@ -1036,13 +1057,26 @@ In-Kraft-Treten
 1978
 1977
 1996
+2005
 1983
 2002
+2005 B
 1972
 1979
 
+30. April
+9. März
+25. Dezember
+6. März
+28. Juli
+21. September
+8. Dezember
+13. April
+3. Januar
+9. März
 27. April
 28. August
+30. August
 1. Januar
 25. Juni
 10. April
@@ -1058,13 +1092,26 @@ In-Kraft-Treten
 23. Januar
 9. November
 15. Juni
+21. Juni
 2. Dezember
 1. November
+20. Dezember
 1. Mai
 19. Januar
 
+1974
+1986
+2001
+1994
+1988
+1985
+1976
+2003
+2004
+1985
 1992
 2004
+2006
 1993
 1991
 1986
@@ -1080,18 +1127,21 @@ In-Kraft-Treten
 1979
 1977
 1996
+2005
 1983
 2002
+2005
 1972
 1980
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
-und französischenTexte können auf der Internet-Seite der Organisation der Vereinten
+und französischen Texte können auf der Internet-Seite der Organisation der Vereinten
 Nationen für Erziehung, Wissenschaft und Kultur ((UNESCO):
 http://www.unesco.org/culture/laws/1970/html_fr/page1.shtml eingesehen oder bei der
 Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Das Übereinkommen gilt nicht für die Färöer.
+Das Übereinkommen gilt nicht für Tokelau.
 
 13
 
