@@ -4,8 +4,8 @@ sr: "0.444.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/357"
 title: "Convenzione del 14 novembre 1970 concernente le misure da adottare per interdire e impedire l'illecita importazione, esportazione e trasferimento di proprietà dei beni culturali"
 lang: "it"
-version: "2005-03-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/357/20050308/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-357-20050308-it-pdf-a.pdf"
+version: "2008-02-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/357/20080206/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-357-20080206-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 12 giugno 20032
 Ratificata con strumenti depositati dalla Svizzera il 3 ottobre 2003
 Entrata in vigore per la Svizzera il 3 gennaio 2004
 
-(Stato 29 marzo 2005)
+(Stato 29 febbraio 2008)
 
 La Conferenza generale dell’Organizzazione delle Nazioni Unite per l’educazione,
 la scienza e la cultura,
@@ -53,7 +53,7 @@ RU 2004 2881; FF 2002 457
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
 2
-(RU 2004 2879
+RU 2004 2879
 
 1
 
@@ -518,7 +518,7 @@ l’illecita importazione, esportazione e trasferimento di proprietà dei beni c
 
 0.444.1
 
-Campo d'applicazione l'8 marzo 2005
+Campo d’applicazione il 29 febbraio 20084
 Stati partecipanti
 
 Ratifica
@@ -526,6 +526,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Afghanistan
+Albania
 Algeria
 Angola
 Arabia Saudita
@@ -547,6 +549,7 @@ Burkina Faso
 Cambogia
 Camerun
 Canada
+Ceca, Repubblica
 Cina
 Cipro
 Colombia
@@ -554,19 +557,12 @@ Congo (Kinshasa)
 Corea (Nord)
 Corea (Sud)
 Costa Rica
+Côte d’Ivoire
 Croazia
 Cuba
-Côte d'Ivoire
-Danimarcaa
-Groenlandia
-Ecuador
-Egitto
-El Salvador
-Estonia
-Finlandia
-Francia
-Gabon
 
+8 settembre
+13 giugno
 24 giugno
 7 novembre
 8 settembre
@@ -588,6 +584,7 @@ Gabon
 26 settembre
 24 maggio
 28 marzo
+26 marzo
 28 novembre
 19 ottobre
 24 maggio
@@ -595,21 +592,16 @@ Gabon
 13 maggio
 14 febbraio
 6 marzo
+30 ottobre
 6 luglio
 30 gennaio
-30 ottobre
-26 marzo
-27 maggio
-24 marzo
-5 aprile
-20 febbraio
-27 ottobre
-14 giugno
-7 gennaio
-29 agosto
+
+4
 
 Entrata in vigore
 
+2005 A
+2002
 1974
 1991
 1976
@@ -631,6 +623,7 @@ Entrata in vigore
 1972
 1972
 1978
+1993 S
 1989
 1979
 1988
@@ -638,19 +631,12 @@ Entrata in vigore
 1983
 1983
 1996
+1990
 1992 S
 1980
-1990
-2003
-2004
-1971
-1973
-1978
-1995
-1999
-1997
-2003
 
+8 dicembre
+13 settembre
 24 settembre
 7 febbraio
 8 dicembre
@@ -672,6 +658,7 @@ Entrata in vigore
 26 dicembre
 24 agosto
 28 giugno
+1° gennaio
 28 febbraio
 19 gennaio
 24 agosto
@@ -679,19 +666,12 @@ Entrata in vigore
 13 agosto
 14 maggio
 6 giugno
+30 gennaio
 25 giugno
 30 aprile
-30 gennaio
-26 giugno
-27 maggio
-24 aprile
-5 luglio
-20 maggio
-27 gennaio
-14 settembre
-7 aprile
-29 novembre
 
+2005
+2002
 1974
 1992
 1976
@@ -713,6 +693,7 @@ Entrata in vigore
 1972
 1972
 1978
+1993
 1990
 1980
 1988
@@ -721,17 +702,12 @@ Entrata in vigore
 1983
 1996
 1991
-1980
 1991
-2003
-2004
-1972
-1973
-1978
-1996
-1999
-1997
-2003
+1980
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+
 11
 
 0.444.1
@@ -745,7 +721,18 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Danimarcaa
+Groenlandia
+Dominicana, Repubblica
+Ecuador
+Egitto
+El Salvador
+Estonia
+Finlandia
+Francia
+Gabon
 Georgia
+Germania
 Giappone
 Giordania
 Grecia
@@ -770,26 +757,22 @@ Marocco
 Mauritania
 Maurizio
 Messico
+Moldova
 Mongolia
-Nepal
-Nicaragua
-Niger
-Nigeria
-Oman
-Pakistan
-Panama
-Paraguay
-Perù
-Polonia
-Portogallo
-Qatar
-Regno Unito*
-Rep. Centrafricana
-Repubblica Ceca
-Repubblica Dominicana
-Romania
+Montenegro
 
+26 marzo
+27 maggio
+7 marzo
+24 marzo
+5 aprile
+20 febbraio
+27 ottobre
+14 giugno
+7 gennaio
+29 agosto
 4 novembre
+30 novembre
 9 settembre
 15 marzo
 5 giugno
@@ -814,30 +797,26 @@ Romania
 27 aprile
 27 febbraio
 4 ottobre
+14 settembre
 23 maggio
-23 giugno
-19 aprile
-16 ottobre
-24 gennaio
-2 giugno
-30 aprile
-13 agosto
-9 novembre
-24 ottobre
-31 gennaio
-9 dicembre
-20 aprile
-1° agosto
-1° febbraio
-26 marzo
-7 marzo
-6 dicembre
+26 aprile
 
 12
 
 Entrata in vigore
 
+2003
+2004
+1973
+1971
+1973
+1978
+1995
+1999
+1997
+2003
 1992 S
+2007
 2002
 1974
 1981
@@ -862,26 +841,22 @@ Entrata in vigore
 1977
 1978
 1972
+2007
 1991
-1976
-1977
-1972
-1972
-1978
-1981
-1973
-2004 A
-1979
-1974
-1985
-1977
-2002
-1972
-1993 S
-1973
-1993
+2007 S
 
+26 giugno
+27 maggio
+7 giugno
+24 aprile
+5 luglio
+20 maggio
+27 gennaio
+14 settembre
+7 aprile
+29 novembre
 9 aprile
+29 febbraio
 9 dicembre
 15 giugno
 5 settembre
@@ -906,26 +881,22 @@ Entrata in vigore
 27 luglio
 27 maggio
 4 gennaio
+14 dicembre
 23 agosto
-23 settembre
-19 luglio
-16 gennaio
-24 aprile
-2 settembre
-30 luglio
-13 novembre
-9 febbraio
-24 gennaio
-30 aprile
-9 marzo
-20 luglio
-1° novembre
-1° maggio
-1° gennaio
-7 giugno
-6 marzo
+26 aprile
 
+2003
+2004
+1973
+1972
+1973
+1978
+1996
+1999
+1997
+2003
 1991
+2008
 2002
 1974
 1981
@@ -950,24 +921,9 @@ Entrata in vigore
 1977
 1978
 1973
+2007
 1991
-1976
-1977
-1973
-1972
-1978
-1981
-1973
-2005
-1980
-1974
-1986
-1977
-2002
-1972
-1993
-1973
-1994
+2007
 
 Misure da adottare per interdire e impedire
 l’illecita importazione, esportazione e trasferimento di proprietà dei beni culturali
@@ -979,11 +935,28 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Nepal
+Nicaragua
+Niger
+Nigeria
+Norvegia
+Nuova Zelandab
+Oman
+Pakistan
+Panama
+Paraguay
+Perù
+Polonia
+Portogallo
+Qatar
+Regno Unito*
+Rep. Centrafricana
+Romania
 Ruanda
 Russia
 Seicelle
 Senegal
-Serbia e Montenegro
+Serbia
 Siria
 Slovacchia
 Slovenia
@@ -1001,8 +974,25 @@ Ucraina
 Ungheria
 Uruguay
 Uzbekistan
-Zambia
+Venezuela
 
+23 giugno
+19 aprile
+16 ottobre
+24 gennaio
+16 febbraio
+1° febbraio
+2 giugno
+30 aprile
+13 agosto
+9 novembre
+24 ottobre
+31 gennaio
+9 dicembre
+20 aprile
+1° agosto
+1° febbraio
+6 dicembre
 25 settembre
 28 aprile
 28 maggio
@@ -1025,12 +1015,29 @@ Zambia
 23 ottobre
 9 agosto
 15 marzo
-21 giugno
+21 marzo
 
 0.444.1
 
 Entrata in vigore
 
+1976
+1977
+1972
+1972
+2007
+2007 A
+1978
+1981
+1973
+2004 A
+1979
+1974
+1985
+1977
+2002
+1972
+1993
 2001
 1988
 2004 A
@@ -1053,8 +1060,25 @@ Entrata in vigore
 1978
 1977
 1996
-1985
+2005
 
+23 settembre
+19 luglio
+16 gennaio
+24 aprile
+16 maggio
+1° maggio
+2 settembre
+30 luglio
+13 novembre
+9 febbraio
+24 gennaio
+30 aprile
+9 marzo
+20 luglio
+1° novembre
+1° maggio
+6 marzo
 25 dicembre
 28 luglio
 28 agosto
@@ -1077,8 +1101,25 @@ Entrata in vigore
 23 gennaio
 9 novembre
 15 giugno
-21 settembre
+21 giugno
 
+1976
+1977
+1973
+1972
+2007
+2007
+1978
+1981
+1973
+2005
+1980
+1974
+1986
+1977
+2002
+1972
+1994
 2001
 1988
 2004
@@ -1101,21 +1142,52 @@ Entrata in vigore
 1979
 1977
 1996
-1985
+2005
 
+13
+
+0.444.1
+
+Arti - Cultura
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Vietnam
+Zambia
+Zimbabwe
+
+20 settembre
+21 giugno
+30 maggio
+
+Entrata in vigore
+
+2005 A
+1985
+2006
+
+20 dicembre
+21 settembre
+30 agosto
+
+2005
+1985
+2006
+
+Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono
 essere consultati sul sito internet dell’Organizzazione delle Nazioni Unite per l’educazione,
 la scienza e la cultura (UNESCO):
 http://www.unesco.org/culture/laws/1970/html_fr/page1.shtml oppure ottenuti presso la
 Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
 3003 Berna.
-a La Conv. non si applica alle Isole Faeröer.
+a La Conv. non s'applica alle Isole Faeröer.
+b La Conv. non vale per Tokelau.
 *
 
-13
-
-0.444.1
-
 14
-
-Arti - Cultura

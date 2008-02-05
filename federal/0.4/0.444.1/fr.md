@@ -4,8 +4,8 @@ sr: "0.444.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/357"
 title: "Convention du 14 novembre 1970 concernant les mesures à prendre pour interdire et empêcher l'importation, l'exportation et le transfert de propriété illicites des biens culturels"
 lang: "fr"
-version: "2005-03-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/357/20050308/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-357-20050308-fr-pdf-a.pdf"
+version: "2008-02-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/357/20080206/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-357-20080206-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 12 juin 20031
 Instrument de ratification déposé par la Suisse le 3 octobre 2003
 Entrée en vigueur pour la Suisse le 3 janvier 2004
 
-(Etat le 29 mars 2005)
+(Etat le 29 février 2008)
 
 La Conférence générale de l’Organisation des Nations Unies pour l’éducation,
 la science et la culture,
@@ -492,7 +492,7 @@ et le transfert de propriété illicites des biens culturels
 
 0.444.1
 
-Champ d’application le 8 mars 2005
+Champ d'application le 29 février 20083
 Etats parties
 
 Ratification
@@ -500,8 +500,11 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Afghanistan
 Afrique du Sud
+Albanie
 Algérie
+Allemagne
 Angola
 Arabie Saoudite
 Argentine
@@ -528,21 +531,18 @@ Colombie
 Congo (Kinshasa)
 Corée (Nord)
 Corée (Sud)
-Côte d'Ivoire
 Costa Rica
+Côte d'Ivoire
 Croatie
 Cuba
 Danemarka
 Groenland
-Egypte
-El Salvador
-Equateur
-Espagne
-Estonie
-Etats-Unis
 
+8 septembre
 18 décembre
+13 juin
 24 juin
+30 novembre
 7 novembre
 8 septembre
 11 janvier
@@ -569,23 +569,22 @@ Etats-Unis
 23 septembre
 13 mai
 14 février
-30 octobre
 6 mars
+30 octobre
 6 juillet
 30 janvier
 26 mars
 27 mai
-5 avril
-20 février
-24 mars
-10 janvier
-27 octobre
-2 septembre
+
+3
 
 Entrée en vigueur
 
+2005 A
 2003
+2002
 1974
+2007
 1991
 1976
 1973
@@ -612,21 +611,18 @@ Entrée en vigueur
 1974
 1983
 1983
-1990
 1996
+1990
 1992 S
 1980
 2003
 2004
-1973
-1978
-1971
-1986
-1995
-1983
 
+8 décembre
 18 mars
+13 septembre
 24 septembre
+29 février
 7 février
 8 décembre
 11 avril
@@ -653,21 +649,18 @@ Entrée en vigueur
 23 décembre
 13 août
 14 mai
-30 janvier
 6 juin
+30 janvier
 25 juin
 30 avril
 26 juin
 27 mai
-5 juillet
-20 mai
-24 avril
-10 avril
-27 janvier
-2 décembre
 
+2005
 2004
+2002
 1974
+2008
 1992
 1976
 1973
@@ -694,18 +687,16 @@ Entrée en vigueur
 1974
 1983
 1983
-1991
 1996
+1991
 1991
 1980
 2003
 2004
-1973
-1978
-1972
-1986
-1996
-1983
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+
 11
 
 0.444.1
@@ -719,6 +710,12 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Egypte
+El Salvador
+Equateur
+Espagne
+Estonie
+Etats-Unis
 Finlande
 France
 Gabon
@@ -748,21 +745,21 @@ Maroc
 Maurice
 Mauritanie
 Mexique
+Moldova
 Mongolie
+Monténégro
 Népal
 Nicaragua
 Niger
 Nigéria
-Oman
-Ouzbékistan
-Pakistan
-Panama
-Paraguay
-Pérou
-Pologne
-Portugal
-Qatar
+Norvège
 
+5 avril
+20 février
+24 mars
+10 janvier
+27 octobre
+2 septembre
 14 juin
 7 janvier
 29 août
@@ -792,25 +789,25 @@ Qatar
 27 février
 27 avril
 4 octobre
+14 septembre
 23 mai
+26 avril
 23 juin
 19 avril
 16 octobre
 24 janvier
-2 juin
-15 mars
-30 avril
-13 août
-9 novembre
-24 octobre
-31 janvier
-9 décembre
-20 avril
+16 février
 
 12
 
 Entrée en vigueur
 
+1973
+1978
+1971
+1986
+1995
+1983
 1999
 1997
 2003
@@ -840,21 +837,21 @@ Entrée en vigueur
 1978
 1977
 1972
+2007
 1991
+2007 S
 1976
 1977
 1972
 1972
-1978
-1996
-1981
-1973
-2004 A
-1979
-1974
-1985
-1977
+2007
 
+5 juillet
+20 mai
+24 avril
+10 avril
+27 janvier
+2 décembre
 14 septembre
 7 avril
 29 novembre
@@ -884,21 +881,21 @@ Entrée en vigueur
 27 mai
 27 juillet
 4 janvier
+14 décembre
 23 août
+26 avril
 23 septembre
 19 juillet
 16 janvier
 24 avril
-2 septembre
-15 juin
-30 juillet
-13 novembre
-9 février
-24 janvier
-30 avril
-9 mars
-20 juillet
+16 mai
 
+1973
+1978
+1972
+1986
+1996
+1983
 1999
 1997
 2003
@@ -928,20 +925,14 @@ Entrée en vigueur
 1978
 1977
 1973
+2007
 1991
+2007
 1976
 1977
 1973
 1972
-1978
-1996
-1981
-1973
-2005
-1980
-1974
-1986
-1977
+2007
 
 Mesures à prendre pour interdire et empêcher l'importation, l'exportation
 et le transfert de propriété illicites des biens culturels
@@ -953,6 +944,16 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Nouvelle-Zélandea
+Oman
+Ouzbékistan
+Pakistan
+Panama
+Paraguay
+Pérou
+Pologne
+Portugal
+Qatar
 République centrafricaine
 République dominicaine
 République tchèque
@@ -961,7 +962,7 @@ Royaume-Uni*
 Russie
 Rwanda
 Sénégal
-Serbie-et-Monténégro
+Serbie
 Seychelles
 Slovaquie
 Slovénie
@@ -975,8 +976,19 @@ Tunisie
 Turquie
 Ukraine
 Uruguay
-Zambie
+Venezuela
+Vietnam
 
+1er février
+2 juin
+15 mars
+30 avril
+13 août
+9 novembre
+24 octobre
+31 janvier
+9 décembre
+20 avril
 1er février
 7 mars
 26 mars
@@ -999,12 +1011,23 @@ Zambie
 21 avril
 28 avril
 9 août
-21 juin
+21 mars
+20 septembre
 
 0.444.1
 
 Entrée en vigueur
 
+2007 A
+1978
+1996
+1981
+1973
+2004 A
+1979
+1974
+1985
+1977
 1972
 1973
 1993 S
@@ -1027,71 +1050,111 @@ Entrée en vigueur
 1981
 1988
 1977
-1985
+2005
+2005 A
 
 1er mai
-7 juin
-1er janvier
-6 mars
-1er novembre
-28 juillet
-25 décembre
+2007
+2 septembre 1978
+15 juin
+1996
+30 juillet
+1981
+13 novembre 1973
+9 février
+2005
+24 janvier
+1980
+30 avril
+1974
 9 mars
-27 avril
-28 août
-1er janvier
-25 juin
-7 juillet
-13 avril
-3 janvier
-21 mai
-9 septembre
-2 novembre
-10 juin
-21 juillet
-28 juillet
-9 novembre
-21 septembre
-
+1986
+20 juillet
+1977
+1er mai
 1972
+7 juin
 1973
+1er janvier
 1993
+6 mars
 1994
-2002
+1er novembre 2002
+28 juillet
 1988
-2001
+25 décembre 2001
+9 mars
 1985
+27 avril
 1992
+28 août
 2004
+1er janvier
 1993
+25 juin
 1991
+7 juillet
 1981
+13 avril
 2003
+3 janvier
 2004
+21 mai
 1975
-1991
-1977
+9 septembre 1991
+2 novembre 1977
+10 juin
 1975
+21 juillet
 1981
+28 juillet
 1988
-1977
-1985
-
-*
-
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais et en français
-pourront être consultés à l’adresse du site Internet de l’Organisation des Nations Unies pour
-l’éducation, la science et la culture (UNESCO):
-http://www.unesco.org/culture/laws/1970/html_fr/page1.shtml
-ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
-a La convention ne s'applique pas aux Iles Féroé.
+9 novembre 1977
+21 juin
+2005
+20 décembre 2005
 
 13
 
 0.444.1
 
+Arts. Culture
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Zambie
+Zimbabwe
+
+21 juin
+30 mai
+
+*
+
+a
+b
+
 14
 
-Arts. Culture
+Entrée en vigueur
+
+1985
+2006
+
+21 septembre 1985
+30 août
+2006
+
+Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais
+et en français pourront être consultés à l’adresse du site Internet de l’Organisation des
+Nations Unies pour l’éducation, la science et la culture (UNESCO):
+http://www.unesco.org/culture/laws/1970/html_fr/page1.shtml ou obtenus
+à la Direction du droit international public (DDIP), Section des traités internationaux,
+3003 Berne.
+La convention ne s’applique pas aux Iles Féroé.
+La convention ne s’applique pas au Tokélaou.
