@@ -4,8 +4,8 @@ sr: "0.351.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/439_439_439"
 title: "Übereinkommen vom 14. Dezember 1973 über die Verhütung, Verfolgung und Bestrafung von Straftaten gegen völkerrechtlich geschützte Personen, einschliesslich Diplomaten"
 lang: "de"
-version: "2006-09-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/439_439_439/20060914/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-439_439_439-20060914-de-pdf-a.pdf"
+version: "2008-02-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/439_439_439/20080207/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-439_439_439-20080207-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 29. November 19842
 Schweizerische Beitrittsurkunde hinterlegt am 5. März 1985
 In Kraft getreten für die Schweiz am 4. April 1985
 
-(Stand am 24. Oktober 2006)
+(Stand am 7. Februar 2008)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in Anbetracht der Ziele und Grundsätze der Charta der Vereinten Nationen3 betreffend die Wahrung des Weltfriedens und die Förderung freundschaftlicher Beziehungen und der Zusammenarbeit zwischen den Staaten,
@@ -300,7 +300,7 @@ Unterzeichnung aufgelegt wurde, unterschrieben.
 Verhütung und Verfolgung von Straftaten gegen
 völkerrechtlich geschützte Personen
 
-Geltungsbereich am 14. September 20064
+Geltungsbereich am 7. Februar 20084
 Vertragsstaaten
 
 Ratifikation
@@ -308,7 +308,7 @@ Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Afghanistan
 Ägypten
@@ -341,13 +341,12 @@ Burkina Faso
 Burundi*
 Chile
 China*
-Hongkong*
+Hongkong
 Macau
 Costa Rica
-Côte d’Ivoire
+Côte d'Ivoire
 Dänemark
 Deutschland* **
-Dominica
 
 24. September 2003 B
 25. Juni
@@ -413,15 +412,16 @@ Dominica
 1975
 25. Januar
 1977
-24. September 2004 B
 
-24. Oktober 2003
+24. Oktober
+2003
 25. Juli
 1986
 21. Februar
 2002
 7. Dezember 2000
-23. Oktober 2004
+23. Oktober
+2004
 18. August
 1993
 9. März
@@ -438,7 +438,8 @@ Dominica
 1977
 21. August
 1986
-16. Oktober 2005
+16. Oktober
+2005
 19. Juni
 2005
 25. November 1979
@@ -461,7 +462,8 @@ Dominica
 13. Dezember 1997
 20. Februar
 1977
-31. Oktober 2003
+31. Oktober
+2003
 16. Januar
 1981
 20. Februar
@@ -477,12 +479,11 @@ Dominica
 1977
 24. Februar
 1977
-24. Oktober 2004
 
 4
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+EDA (http://www.eda.admin.ch/vertraege).
 
 7
 
@@ -497,8 +498,9 @@ Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Dominica
 Dominikanische Republik
 Dschibuti
 Ecuador
@@ -513,6 +515,7 @@ Grenada
 Griechenland
 Guatemala
 Guinea
+Guyana
 Haiti
 Honduras
 Indien*
@@ -524,7 +527,7 @@ Israel* **
 Italien**
 Jamaika*
 Japan
-Jemen*
+Jemen(Aden)*
 Jordanien
 Kambodscha
 Kamerun
@@ -541,9 +544,8 @@ Kongo (Kinshasa)*
 Korea (Nord-)*
 Korea (Süd-)
 Kroatien
-Kuba*
-Kuwait
 
+24. September 2004 B
 8. Juli
 1977 B
 1. Juni
@@ -570,6 +572,7 @@ Kuwait
 18. Januar
 1983
 22. Dezember 2004 B
+12. September 2007 B
 25. August
 1980 B
 29. Januar
@@ -619,11 +622,9 @@ Kuwait
 1983 B
 12. Oktober
 1992 N
-10. Juni
-1998 B
-1. März
-1989 B
 
+24. Oktober
+2004
 7. August
 1977
 1. Juli
@@ -647,6 +648,8 @@ Kuwait
 1983
 21. Januar
 2005
+12. Oktober
+2007
 24. September 1980
 28. Februar
 2003
@@ -662,7 +665,8 @@ Kuwait
 30. August
 1980
 29. September 1985
-21. Oktober 1978
+21. Oktober
+1978
 8. Juli
 1987
 11. März
@@ -675,27 +679,27 @@ Kuwait
 1992
 20. Februar
 1977
-10. Oktober 2002
+10. Oktober
+2002
 22. März
 1996
 2. April
 1997
 16. Dezember 2001
 1. November 2003
-15. Oktober 2005
+15. Oktober
+2005
 15. Februar
 1996
-25. Oktober 2003
+25. Oktober
+2003
 24. August
 1977
 31. Dezember 1982
 24. Juni
 1983
-8. Oktober 1991
-10. Juli
-1998
-31. März
-1989
+8. Oktober
+1991
 
 8
 
@@ -711,8 +715,10 @@ Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Kuba*
+Kuwait
 Laos*
 Lettland
 Libanon
@@ -737,6 +743,7 @@ Mikronesien
 Moldau
 Monaco
 Mongolei*
+Montenegro
 Mosambik*
 Myanmar*
 Nauru
@@ -745,7 +752,7 @@ Neuseeland*
 Cook-Inseln
 Niue
 Nicaragua
-Niederlande* **
+Niederlande a * **
 Aruba
 Niederländische Antillen
 Niger
@@ -753,10 +760,11 @@ Norwegen
 Oman
 Österreich
 Pakistan*
-Palau
-Panama
-Papua-Neuguinea
 
+10. Juni
+1998 B
+1. März
+1989 B
 22. August
 2002 B
 14. April
@@ -796,6 +804,8 @@ Papua-Neuguinea
 27. November 2002 B
 8. August
 1975
+23. Oktober
+2006 N
 14. Januar
 2003 B
 4. Juni
@@ -822,11 +832,11 @@ Papua-Neuguinea
 1977 B
 29. März
 1976 B
-14. November 2001 B
-17. Juni
-1980 B
-30. September 2003 B
 
+10. Juli
+1998
+31. März
+1989
 21. September 2002
 14. Mai
 1992
@@ -834,15 +844,18 @@ Papua-Neuguinea
 1997
 20. Februar
 1977
-25. Oktober 2000
+25. Oktober
+2000
 28. Dezember 1994
 22. November 2002
 9. Juni
 2006
-24. Oktober 2003
+24. Oktober
+2003
 13. April
 1977
-24. Oktober 2003
+24. Oktober
+2003
 20. September 1990
 12. Mai
 2002
@@ -853,16 +866,20 @@ Papua-Neuguinea
 2003
 11. März
 1998
-24. Oktober 2003
+24. Oktober
+2003
 17. November 1991
 22. Mai
 1980
 5. August
 2004
-8. Oktober 1997
+8. Oktober
+1997
 27. Dezember 2002
 20. Februar
 1977
+3. Juni
+2006
 13. Februar
 2003
 4. Juli
@@ -890,10 +907,6 @@ Papua-Neuguinea
 2. September 1977
 20. Februar
 1977
-14. Dezember 2001
-17. Juli
-1980
-30. Oktober 2003
 9
 
 0.351.5
@@ -907,19 +920,21 @@ Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Palau
+Panama
+Papua-Neuguinea
 Paraguay
 Peru*
 Philippinen
 Polen
 Portugal*
 Ruanda
-Rumänien*
-Russland*
-St. Vincent und die Grenadinen*
+Rumänien
+Russland
 São Tomé und Príncipe
-Saudi-Arabien*
+Saudi-Arabien
 Schweden
 Schweiz*
 Senegal
@@ -930,11 +945,13 @@ Slowakei
 Slowenien
 Spanien
 Sri Lanka
+St. Vincent und die Grenadinen*
 Südafrika
 Sudan
 Swasiland
 Syrien*
 Tadschikistan
+Thailand*
 Togo
 Tonga
 Trinidad und Tobago*
@@ -949,11 +966,11 @@ Uruguay
 Usbekistan
 Venezuela*
 Vereinigte Arabische Emirate
-Vereinigte Staaten
-Vereinigtes Königreich**
-Akrotiri und Dhekelia
-Anguilla
 
+14. November 2001 B
+17. Juni
+1980 B
+30. September 2003 B
 24. November 1975
 25. April
 1978 B
@@ -965,7 +982,6 @@ Anguilla
 1978
 15. Januar
 1976
-12. September 2000 B
 12. April
 2006 B
 1. März
@@ -989,6 +1005,7 @@ Anguilla
 1985 B
 27. Februar
 1991 B
+12. September 2000 B
 23. September 2003 B
 10. Oktober
 1994 B
@@ -998,6 +1015,8 @@ Anguilla
 1988 B
 19. Oktober
 2001 B
+23. Februar
+2007 B
 30. Dezember 1980 B
 9. Dezember 2002 B
 15. Juni
@@ -1023,14 +1042,12 @@ Anguilla
 2005 B
 25. Februar
 2003 B
-26. Oktober
-1976
-2. Mai
-1979
-2. Mai
-1979
-16. November 1989
 
+14. Dezember 2001
+17. Juli
+1980
+30. Oktober
+2003
 20. Februar
 1977
 25. Mai
@@ -1039,12 +1056,12 @@ Anguilla
 1977
 13. Januar
 1983
-11. Oktober 1995
+11. Oktober
+1995
 29. Dezember 1977
 14. September 1978
 20. Februar
 1977
-12. Oktober 2000
 12. Mai
 2006
 31. März
@@ -1059,7 +1076,8 @@ Anguilla
 1992
 28. Juni
 1980
-26. Oktober 2003
+26. Oktober
+2003
 1. Januar
 1993
 25. Juni
@@ -1067,13 +1085,18 @@ Anguilla
 7. September 1985
 29. März
 1991
-23. Oktober 2003
+12. Oktober
+2000
+23. Oktober
+2003
 9. November 1994
 4. Mai
 2003
 25. Mai
 1988
 18. November 2001
+25. März
+2007
 29. Januar
 1981
 8. Januar
@@ -1101,14 +1124,6 @@ Anguilla
 2005
 27. März
 2003
-20. Februar
-1977
-1. Juni
-1979
-1. Juni
-1979
-26. März
-1987
 
 10
 
@@ -1124,6 +1139,17 @@ Beitritt (B)
 Nachfolgeerklärung
 (N)
 
+Vereinigte Staaten
+26. Oktober
+1976
+Vereinigtes Königreich**
+2. Mai
+1979
+Akrotiri und Dhekelia
+2. Mai
+1979
+Anguilla
+16. November 1989
 Bermudas
 2. Mai
 1979
@@ -1135,12 +1161,17 @@ Britisches Antarktis-Territorium 2. Mai
 Britisches Territorium im Indischen Ozean
 2. Mai
 1979
+Britisch-Honduras
+2. Mai
+1979
 Falkland-Inseln und abhängige
-Gebiete (Südgeorgien und
-Südliche Sandwich-Inseln)
+Gebiete (Südgeorgien und Südliche Sandwich-Inseln)
 2. Mai
 1979
 Gibraltar
+2. Mai
+1979
+Gilbert- und Ellice-Inseln
 2. Mai
 1979
 Guernsey
@@ -1159,9 +1190,9 @@ Montserrat
 2. Mai
 1979
 Pitcairn-Inseln (Ducie, Oeno,
-Henderson und Pitcairn)
 2. Mai
 1979
+Henderson und Pitcairn)
 St. Helena und Nebengebiete
 (Ascension und Tristan da
 Cunha)
@@ -1175,21 +1206,32 @@ Vietnam*
 2002 B
 Zypern
 24. Dezember 1975 B
+a
 *
 **
 
-In-Kraft-Treten
+Inkrafttreten
 
+20. Februar
+1. Juni
+1. Juni
+26. März
 1. Juni
 1. Juni
 1. Juni
 
+1977
+1979
+1979
+1987
 1979
 1979
 1979
 
 1. Juni
+1. Juni
 
+1979
 1979
 
 1. Juni
@@ -1199,7 +1241,9 @@ In-Kraft-Treten
 1. Juni
 1. Juni
 1. Juni
+1. Juni
 
+1979
 1979
 1979
 1979
@@ -1222,12 +1266,19 @@ In-Kraft-Treten
 2002
 1977
 
+Für das Königreich in Europa.
 Vorbehalte und Erklärungen.
 Einwendungen.
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
 mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der
 Internet-Seite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der
 Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+
+11
+
+0.351.5
+
+Rechtshilfe
 
 Erklärung
 Schweiz5
@@ -1236,12 +1287,6 @@ enthaltenen Verpflichtungen in dem vom Landesrecht gesetzten Rahmen erfüllt.
 
 5
 
-Art. 1 Abs. 1 des BB vom 29. Nov. 1984 (AS 1985 438)
-
-11
-
-0.351.5
-
 12
 
-Rechtshilfe
+Art. 1 Abs. 1 des BB vom 29. Nov. 1984 (AS 1985 438)

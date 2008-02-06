@@ -4,8 +4,8 @@ sr: "0.351.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/439_439_439"
 title: "Convenzione del 14 dicembre 1973 sulla prevenzione e la repressione dei reati contro le persone che godono di una protezione internazionale, ivi compresi gli agenti diplomatici"
 lang: "it"
-version: "2006-09-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/439_439_439/20060914/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-439_439_439-20060914-it-pdf-a.pdf"
+version: "2008-02-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/439_439_439/20080207/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-439_439_439-20080207-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 29 novembre 19842
 Istrumento d’adesione depositato dalla Svizzera il 5 marzo 1985
 Entrata in vigore per la Svizzera il 4 aprile 1985
 
-(Stato 24 ottobre 2006)
+(Stato 7 febbraio 2008)
 
 Gli Stati contraenti la presente Convenzione,
 Avendo presenti gli scopi e i principi della Carta delle Nazioni Unite3 concernenti il
@@ -323,10 +323,10 @@ firmato la presente Convenzione, aperta alla firma a Nuova York il 14 dicembre
 
 Assistenza giudiziaria
 
-Campo d’applicazione il 14 settembre 20064
+Campo d’applicazione il 7 febbraio 20084
 Stati partecipanti
 
-Ratifica
+Ratificazione
 Adesione (A)
 Dichiarazione di
 successione (S)
@@ -493,6 +493,9 @@ Entrata in vigore
 20 febbraio
 15 febbraio
 
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
 2003
 2002
 2000
@@ -532,9 +535,6 @@ Entrata in vigore
 1977
 1996
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito internet del DFAE
-(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
-
 0.351.5
 
 Prevenzione e repressione dei reati contro le persone che godono
@@ -542,7 +542,7 @@ di una protezione internazionale
 
 Stati partecipanti
 
-Ratifica
+Ratificazione
 Adesione (A)
 Dichiarazione di
 successione (S)
@@ -579,6 +579,7 @@ Grenada
 Guatemala
 Guinea
 Guinea equatoriale
+Guyana
 Haiti
 Honduras
 India*
@@ -589,7 +590,6 @@ Islanda
 Isole Marshall
 Israele* **
 Italia**
-Kazakstan
 
 25 settembre
 25 luglio
@@ -623,6 +623,7 @@ Kazakstan
 18 gennaio
 22 dicembre
 7 febbraio
+12 settembre
 25 agosto
 29 gennaio
 11 aprile
@@ -633,7 +634,6 @@ Kazakstan
 27 gennaio
 31 luglio
 30 agosto
-21 febbraio
 
 Entrata in vigore
 
@@ -669,6 +669,7 @@ Entrata in vigore
 1983
 2004 A
 2003 A
+2007 A
 1980 A
 2003 A
 1978 A
@@ -679,7 +680,6 @@ Entrata in vigore
 2003 A
 1980 A
 1985
-1996 A
 
 25 ottobre
 24 agosto
@@ -713,6 +713,7 @@ Entrata in vigore
 17 febbraio
 21 gennaio
 9 marzo
+12 ottobre
 24 settembre
 28 febbraio
 11 maggio
@@ -723,7 +724,6 @@ Entrata in vigore
 26 febbraio
 30 agosto
 29 settembre
-22 marzo
 
 2003
 1977
@@ -757,6 +757,7 @@ Entrata in vigore
 1983
 2005
 2003
+2007
 1980
 2003
 1978
@@ -767,7 +768,6 @@ Entrata in vigore
 2003
 1980
 1985
-1996
 9
 
 0.351.5
@@ -776,11 +776,12 @@ Assistenza giudiziaria
 
 Stati partecipanti
 
-Ratifica
+Ratificazione
 Adesione (A)
 Dichiarazione di
 successione (S)
 
+Kazakstan
 Kenya
 Kirghizistan
 Kiribati
@@ -808,6 +809,7 @@ Micronesia
 Moldova
 Monaco
 Mongolia*
+Montenegro
 Mozambico*
 Myanmar*
 Nauru
@@ -823,9 +825,8 @@ Paesi Bassi* **
 Antille Olandesi
 Aruba
 Pakistan*
-Palau
-Panama
 
+21 febbraio
 16 novembre
 2 ottobre
 15 settembre
@@ -853,6 +854,7 @@ Panama
 8 settembre
 27 novembre
 8 agosto
+23 ottobre
 14 gennaio
 4 giugno
 2 agosto
@@ -868,13 +870,12 @@ Panama
 6 dicembre
 6 dicembre
 29 marzo
-14 novembre
-17 giugno
 
 10
 
 Entrata in vigore
 
+1996 A
 2001 A
 2003 A
 2005 A
@@ -902,6 +903,7 @@ Entrata in vigore
 1997 A
 2002 A
 1975
+2006 S
 2003 A
 2004 A
 2005 A
@@ -917,9 +919,8 @@ Entrata in vigore
 1988 A
 1988 A
 1976 A
-2001 A
-1980 A
 
+22 marzo
 16 dicembre
 1° novembre
 15 ottobre
@@ -947,6 +948,7 @@ Entrata in vigore
 8 ottobre
 27 dicembre
 20 febbraio
+3 giugno
 13 febbraio
 4 luglio
 1° settembre
@@ -962,9 +964,8 @@ Entrata in vigore
 5 gennaio
 5 gennaio
 20 febbraio
-14 dicembre
-17 luglio
 
+1996
 2001
 2003
 2005
@@ -992,6 +993,7 @@ Entrata in vigore
 1997
 2002
 1977
+2006
 2003
 2004
 2005
@@ -1007,8 +1009,6 @@ Entrata in vigore
 1989
 1989
 1977
-2001
-1980
 
 0.351.5
 
@@ -1017,11 +1017,15 @@ di una protezione internazionale
 
 Stati partecipanti
 
-Ratifica
+Ratificazione
 Adesione (A)
 Dichiarazione di
 successione (S)
 
+Palau
+14 novembre
+Panama
+17 giugno
 Papua Nuova Guinea
 30 settembre
 Paraguay
@@ -1030,8 +1034,8 @@ Perù*
 25 aprile
 Polonia
 14 dicembre
-11 settembre
 Portogallo*
+11 settembre
 Qatar
 3 marzo
 Regno Unito**
@@ -1068,8 +1072,8 @@ Cunha)
 Terra antartica britannica
 2 maggio
 Territorio britannico
-2 maggio
 dell’Oceano Indiano
+2 maggio
 gruppo Pitcairn (Ducie,
 Oeno, Henderson e
 Pitcairn)
@@ -1078,11 +1082,11 @@ Repubblica Ceca
 22 febbraio
 Repubblica Dominicana
 8 luglio
-Romania*
+Romania
 15 agosto
 Ruanda
 29 novembre
-Russia*
+Russia
 15 gennaio
 Saint Vincent e Grenadine*
 12 settembre
@@ -1096,13 +1100,11 @@ Serbia
 12 marzo
 Sierra Leone
 26 settembre
-Siria*
-25 aprile
-Slovacchia
-28 maggio
 
 Entrata in vigore
 
+2001 A
+1980 A
 2003 A
 1975
 1978 A
@@ -1110,6 +1112,8 @@ Entrata in vigore
 1995 A
 1997 A
 
+14 dicembre
+17 luglio
 30 ottobre
 20 febbraio
 25 maggio
@@ -1117,6 +1121,8 @@ Entrata in vigore
 11 ottobre
 2 aprile
 
+2001
+1980
 2003
 1977
 1978
@@ -1193,8 +1199,6 @@ Entrata in vigore
 2006 A
 2001 S
 2003 A
-1988 A
-1993 S
 
 1° giugno
 1° gennaio
@@ -1208,8 +1212,6 @@ Entrata in vigore
 7 maggio
 27 aprile
 26 ottobre
-25 maggio
-1° gennaio
 
 1979
 1993
@@ -1223,8 +1225,6 @@ Entrata in vigore
 2006
 1992
 2003
-1988
-1993
 11
 
 0.351.5
@@ -1233,11 +1233,13 @@ Assistenza giudiziaria
 
 Stati partecipanti
 
-Ratifica
+Ratificazione
 Adesione (A)
 Dichiarazione di
 successione (S)
 
+Siria*
+Slovacchia
 Slovenia
 Spagna
 Sri Lanka
@@ -1248,6 +1250,7 @@ Svezia
 Svizzera*
 Swaziland
 Tagikistan
+Thailandia*
 Togo
 Tonga
 Trinidad e Tobago*
@@ -1263,6 +1266,8 @@ Venezuela*
 Vietnam*
 Yemen*
 
+25 aprile
+28 maggio
 6 luglio
 8 agosto
 27 febbraio
@@ -1273,6 +1278,7 @@ Yemen*
 5 marzo
 4 aprile
 19 ottobre
+23 febbraio
 30 dicembre
 9 dicembre
 15 giugno
@@ -1291,8 +1297,12 @@ Yemen*
 *
 **
 
+12
+
 Entrata in vigore
 
+1988 A
+1993 S
 1992 S
 1985 A
 1991 A
@@ -1303,6 +1313,7 @@ Entrata in vigore
 1985 A
 2003 A
 2001 A
+2007 A
 1980 A
 2002 A
 1979 A
@@ -1318,6 +1329,8 @@ Entrata in vigore
 2002 A
 1987 A
 
+25 maggio
+1° gennaio
 25 giugno
 7 settembre
 29 marzo
@@ -1328,6 +1341,7 @@ Entrata in vigore
 4 aprile
 4 maggio
 18 novembre
+25 marzo
 29 gennaio
 8 gennaio
 15 luglio
@@ -1343,6 +1357,8 @@ Entrata in vigore
 1° giugno
 11 marzo
 
+1988
+1993
 1991
 1985
 1991
@@ -1353,6 +1369,7 @@ Entrata in vigore
 1985
 2003
 2001
+2007
 1981
 2003
 1979
@@ -1368,13 +1385,18 @@ Entrata in vigore
 2002
 1987
 
-Riserve e dichiarazioni, vedi qui appresso.
-Obiezioni, vedi qui appresso.
-Le riserve, dichiarazioni e obiezioni, ad eccezione di quelle della Svizzera, non sono
-pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può
-essere consultato sul sito internet dell’Organizzazione delle Nazioni Unite:
-http://untreaty.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Riserve e dichiarazioni.
+Obiezioni.
+Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto quelle della
+Svizzera. I testi francese e inglese, possono essere consultati sul sito Internet
+dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ oppure ottenuti presso la
+Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003
+Berna.
+
+Prevenzione e repressione dei reati contro le persone che godono
+di una protezione internazionale
+
+0.351.5
 
 Dichiarazione
 Svizzera5
@@ -1384,6 +1406,12 @@ contenuti alle condizioni previste dalla sua legislazione interna.
 
 5
 
-12
-
 Art. 1 cpv. del DF del 29 nov. 1984 (RU 1985 438).
+
+13
+
+0.351.5
+
+14
+
+Assistenza giudiziaria
