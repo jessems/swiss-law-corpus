@@ -4,8 +4,8 @@ sr: "0.351.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/439_439_439"
 title: "Convention du 14 décembre 1973 sur la prévention et la répression des infractions contre les personnes jouissant d'une protection internationale, y compris les agents diplomatiques"
 lang: "fr"
-version: "2006-09-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/439_439_439/20060914/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-439_439_439-20060914-fr-pdf-a.pdf"
+version: "2008-02-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/439_439_439/20080207/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-439_439_439-20080207-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 29 novembre 19841
 Instrument d’adhésion déposé par la Suisse le 5 mars 1985
 Entrée en vigueur pour la Suisse le 4 avril 1985
 
-(Etat le 24 octobre 2006)
+(Etat le 7 février 2008)
 
 Les Etats parties à la présente Convention,
 Ayant présents à l’esprit les buts et principes de la Charte des Nations Unies2
@@ -311,7 +311,7 @@ ont signé la présente Convention ouverte à la signature à New York le 14 dé
 
 (Suivent les signatures)
 
-Champ d’application le 14 septembre 20063
+Champ d’application le 7 février 20083
 Etats parties
 
 Ratification
@@ -424,7 +424,7 @@ Entrée en vigueur
 2004
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+(http://www.dfae.admin.ch/traites).
 
 7
 
@@ -467,7 +467,7 @@ Congo (Kinshasa)*
 Corée (Nord)*
 Corée (Sud)
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Croatie
 Cuba*
 Danemark
@@ -497,7 +497,7 @@ France*
 7 juin
 1999 A
 13 novembre 1997 A
-18 août
+18 juillet
 1974
 1er octobre 2003 A
 17 décembre 1980 A
@@ -665,6 +665,7 @@ Grenade
 Guatemala
 Guinée
 Guinée équatoriale
+Guyana
 Haïti
 Honduras
 Hongrie
@@ -707,6 +708,7 @@ Mali
 18 janvier
 22 décembre
 7 février
+12 septembre
 25 août
 29 janvier
 26 mars
@@ -751,6 +753,7 @@ Entrée en vigueur
 1983
 2004 A
 2003 A
+2007 A
 1980 A
 2003 A
 1975
@@ -800,6 +803,8 @@ Entrée en vigueur
 2005
 9 mars
 2003
+12 octobre
+2007
 24 septembre 1980
 28 février
 2003
@@ -879,6 +884,7 @@ Micronésie
 Moldova
 Monaco
 Mongolie*
+Monténégro
 Mozambique*
 Myanmar*
 Nauru
@@ -922,6 +928,7 @@ Bermudes
 8 septembre
 27 novembre
 8 août
+23 octobre
 14 janvier
 4 juin
 2 août
@@ -969,6 +976,7 @@ Entrée en vigueur
 1997 A
 2002 A
 1975
+2006 S
 2003 A
 2004 A
 2005 A
@@ -1019,6 +1027,8 @@ Entrée en vigueur
 27 décembre 2002
 20 février
 1977
+3 juin
+2006
 13 février
 2003
 4 juillet
@@ -1119,7 +1129,7 @@ Sainte-Hélène et dépendances
 Cunha)
 2 mai
 Territoire antarctique britannique 2 mai
-Territoire britannique de l'Océan
+Territoire britannique de l’Océan
 Indien
 2 mai
 Russie*
@@ -1156,6 +1166,8 @@ Syrie*
 25 avril
 Tadjikistan
 19 octobre
+Thaïlande*
+23 février
 Togo
 30 décembre
 Tonga
@@ -1235,6 +1247,7 @@ Entrée en vigueur
 2003 A
 1988 A
 2001 A
+2007 A
 1980 A
 2002 A
 1979 A
@@ -1259,6 +1272,7 @@ Entrée en vigueur
 4 mai
 25 mai
 18 novembre
+25 mars
 29 janvier
 8 janvier
 15 juillet
@@ -1283,6 +1297,7 @@ Entrée en vigueur
 2003
 1988
 2001
+2007
 1981
 2003
 1979
