@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 05.01"
 title: "Règlement d'exécution de la loi d'application de la législation fédérale sur la circulation routière"
 lang: "fr"
-version: "2006-12-21"
-source: "https://www.lexfind.ch/tolv/170912/fr"
+version: "2008-02-07"
+source: "https://www.lexfind.ch/tolv/170915/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30991"
 format: "pdf"
 ---
@@ -12,6 +12,7 @@ format: "pdf"
 Règlement d'exécution de la loi
 d'application de la législation fédérale sur
 la circulation routière
+(RaLCR)
 
 H 1 05.01
 
@@ -27,7 +28,6 @@ arrête :
 Chapitre I Autorités compétentes
 Art. 1(9) Autorités compétentes
 1 Le département du territoire(13) (ci-après département) est l'autorité d'exécution de la loi fédérale sur la
-
 circulation routière, du 19 décembre 1958, et de ses dispositions d'application, pour autant que la législation
 fédérale ou cantonale ne désigne pas une autre autorité.(12)
 
@@ -76,11 +76,25 @@ Wilson, avenue de France, route de Ferney, chemin Briquet, chemin Moïse-Duboule
 chemin des Coudriers, avenue Louis-Casai, avenue Edmond-Vaucher, avenue Henri-Golay, avenue de
 l'Ain sur la rive droite du lac et du Rhône, rue Hans-Wildorf, rue François-Dussaud, route des Acacias, rue
 des Epinettes, rue des Mouettes, quai du Cheval-Blanc du numéro 3 à la route des Acacias sur la rive
+
 gauche du Rhône et de l'Arve, route de Vessy, route du Bout-du-Monde, avenue Louis-Aubert, chemin
 Rieu, avenue de l'Amandolier, route de Chêne, avenue Godefroy, avenue de la Gare-des-Eaux-Vives,
-
 chemin Frank-Thomas, route de Frontenex, avenue William-Favre, rue des Eaux-Vives, quai GustaveAdor jusqu'à la place de Traînantsur la rive droite de l'Arve et la rive gauche du Rhône et du lac;(12)
 c) 1 F en dehors de la zone définie aux lettres a et b et dans tout le reste du canton.
+
+Art. 5A(15) Facilité de paiement de la taxe de parcage à disposition des personnes handicapées
+1 Tout conducteur handicapé est dispensé de s'acquitter de la taxe horaire visée à l'article 5 s'il est détenteur
+d'une vignette de stationnement payant pour personnes handicapées.
+2 La vignette, collée sur la carte de stationnement pour personnes handicapées, doit être placée bien en vue
+
+derrière le pare-brise du véhicule, de même qu'un disque de stationnement dont la flèche doit être positionnée
+sur le trait qui suit l'heure d'arrivée effective sur la place. Pour le surplus, l'article 20a, alinéa 1, lettre b, de
+l'ordonnance fédérale sur les règles de la circulation routière, du 13 novembre 1962, s'applique.
+3 La vignette peut être obtenue auprès de la brigade du trafic par tout conducteur handicapé, sur présentation
+de son permis de conduire et de sa carte de stationnement pour personnes handicapées, et contre paiement
+d'une redevance due pour toute l'année civile et non remboursable de 50 F.
+4 La durée de validité de la vignette s'étend du 1er décembre qui précède l'année qui y est imprimée jusqu'au
+31 janvier de l'année suivante.
 
 Art. 6 Heures de pointe
 1 Les heures de pointe de la circulation sont :
@@ -141,6 +155,7 @@ Art. 7F(6) Disposition pénale
 La contrefaçon, la falsification, l'obtention d'un macaron non conforme aux conditions du présent règlement
 ou sa non-restitution lorsque les conditions de sa délivrance ne sont plus remplies sont punissables.
 Art. 7G(12) Macaron multizones
+
 1 Des macarons à la demi-journée (jusqu'à 13 h 30 ou dès 11 h 30) multizones sont disponibles pour toutes
 
 personnes en faisant la demande.
@@ -155,7 +170,6 @@ Art. 8 Enlèvement de véhicules
 durée de parcage n'est pas limitée, peuvent être enlevés sur ordre de la police et mis à disposition de leur
 détenteur dans un garage, à l'échéance du délai imparti par la signalisation provisoire placée à cet effet. Ce
 délai est d'au moins 3 jours, dimanches et jours fériés non compris.
-
 2 Les frais d'enlèvement et de garde des véhicules enlevés sur ordre de la police, ainsi que les émoluments
 
 d'intervention de police et de mise en fourrière et les droits de garde sont à la charge de leur détenteur.(1)
@@ -177,19 +191,14 @@ Art. 9A(3) Tarifs des leçons de conduite obligatoires
 1 Le prix perçu par un moniteur ou une école de conduite pour les leçons de conduite obligatoires ne peut
 excéder :
 
-a) pour le cours de sensibilisation aux problèmes du trafic routier (8 h) : chacune des quatre
+a) pour le cours de sensibilisation aux problèmes du trafic routier (8 h) : chacune des
+quatre doubles leçons
+
+b) pour l'instruction pratique de base pour motocyclistes (8 h) : chacune des quatre
 doubles leçons
 
-F(5)
-
-52
-
-b) pour l'instruction pratique de base pour motocyclistes (8 h) : chacune des quatre doubles
-leçons
-
-F(5)
-
-62
+52 F(5)
+62 F(5)
 
 2 Ce tarif plafond n'inclut pas le prix du manuel d'enseignement nécessaire à l'élève pendant le cours, ni la mise
 à disposition de motocycles pour l'instruction pratique.
@@ -224,8 +233,8 @@ Art. 11B(10) Présidence et secrétariat
 2 Le secrétariat du Conseil des déplacements est assuré par le département.
 Art. 11C(10) Fonctionnement
 1 Le Conseil des déplacements se réunit aussi souvent que nécessaire, mais au moins 5 fois par an, sur
-
 convocation de son président.
+
 2 Le Conseil des déplacements peut par ailleurs, en fonction des sujets traités, créer des commissions ad hoc.
 
 Chapitre V(9) Recours au Tribunal administratif
@@ -237,7 +246,6 @@ routière. La commune de site a qualité pour recourir.
 
 Chapitre VI Disposition pénale
 Art. 13 Disposition pénale
-
 1 Les contrevenants aux dispositions du présent règlement sont passibles des peines de police.
 2 La complicité est punissable.
 
@@ -251,7 +259,7 @@ Art. 16 Dispositions transitoires
 mesure de la pose de nouveaux parcomètres ou de la transformation de ceux déjà en service.
 2 Dans l'intervalle, les taxes de parcage (parcomètres) sont, dans tout le canton, de :
 a) 0,60 F pour 1 heure;
-0,30 F pour 30 minutes.
+b) 0,30 F pour 30 minutes.
 
 Modification du 18 décembre 2002
 
@@ -266,6 +274,16 @@ Modification du 17 décembre 2003
 
 jusqu'au terme de la législature en cours. Le Conseil des déplacements débute son mandat dès la nomination
 de ses membres.(10)
+Modification du 30 janvier 2008
+
+5 Le montant de la redevance, contre paiement de laquelle la brigade du trafic délivre la vignette annuelle
+
+prévue à l'article 5A, est diminué si les conducteurs handicapés n'ont pas la possibilité d'acquérir ladite vignette
+dès le 1er janvier de l'année de sa mise à disposition. La diminution du montant est de 5 F par mois de retard
+
+et intervient dès le 2e jour de chaque mois. Les principales associations de défense des intérêts des personnes
+handicapées sont dûment informées de la date de mise à disposition de la vignette, au plus tard deux
+semaines avant cette date.(15)
 Annexe(12)
 
 Date
@@ -366,6 +384,12 @@ n.t. : 1/5, 1/5, 3, 5/b, 7A, 7B/b, annexe
 
 21.12.2006
 
+15. n. : 5A, 16/5
+
+30.01.2008
+
+07.02.2008
+
 RSG
 
 H 1 05.01
@@ -376,5 +400,3 @@ R d’exécution de la loi d’application de la législation
 fédérale sur la circulation routière
 
 Modifications :
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
