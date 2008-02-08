@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "161.113"
 title: "Geschäftsordnung des Strafgerichts"
 lang: "de"
-version: "2001-04-07"
-source: "https://www.lexfind.ch/tolv/103035/de"
+version: "2008-02-09"
+source: "https://www.lexfind.ch/tolv/103036/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19908"
 format: "pdf"
 ---
@@ -12,13 +12,11 @@ format: "pdf"
 161.113
 
 Geschäftsordnung des Strafgerichts
-vom 27. Februar 20011)
-
+vom 5. Dezember 20071)
 Das Strafgericht des Kantons Zug,
 gestützt auf § 60 des Gesetzes über die Organisation der Gerichtsbehörden
 vom 3. Oktober 1940 (GOG)2),
 beschliesst:
-
 §1
 Amtseid und Amtsgelöbnis
 1
@@ -31,7 +29,8 @@ allen amtlichen Pflichten so nachzukommen, dass ich es vor Gott verantworten kan
 3
 Gelöbnisformel: «Ich gelobe, die Verfassung und die Gesetze des
 Bundes und des Kantons getreu zu befolgen, die Rechte und Freiheiten des
-Volkes zu achten und zu schützen, die Ehre und Wohlfahrt des Kantons zu fördern und allen amtlichen Pflichten gewissenhaft nachzukommen.»
+Volkes zu achten und zu schützen, die Ehre und Wohlfahrt des Kantons zu
+fördern und allen amtlichen Pflichten gewissenhaft nachzukommen.»
 4
 Die Ersatzmitglieder des Strafgerichts (gleichzeitig Ersatzmitglieder des
 Kantonsgerichts) werden vor dem Kantonsgericht vereidigt.
@@ -39,109 +38,125 @@ Kantonsgerichts) werden vor dem Kantonsgericht vereidigt.
 1)
 2)
 
-GS 27, 77
+GS 29, 645
 BGS 161.1
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 10. 4. 2008 – 4
 
 161.113
 §2
-Ordentliche Besetzung
+Gesamtgericht
 1
-Das Strafgericht erledigt in der ordentlichen Besetzung (3 Richterinnen/Richter und 1 Gerichtsschreiberin/Gerichtsschreiber) folgende Aufgaben:
+Das Strafgericht erledigt unter Mitwirkung aller ordentlichen Richterinnen und Richter und unter Beizug einer Gerichtsschreiberin oder eines Gerichtsschreibers folgende Aufgaben:
 a) Behandlung aller administrativen Geschäfte, soweit sich nicht aus Gesetz
-oder Verordnung eine andere Zuständigkeit ergibt, namentlich
-b) Erlass der Geschäftsordnung (§ 60 Abs. 1 GOG);
+oder Verordnung eine andere Zuständigkeit ergibt, namentlich:
+b) Erlass der Geschäftsordnung;
 c) Wahl der Vizepräsidentin bzw. des Vizepräsidenten;
 d) Beurteilung grundsätzlicher Rechtsfragen;
 e) Erstattung des Rechenschaftsberichts an das Obergericht;
 f) Unterbreitung von Wahlvorschlägen an das Obergericht.
 2
+Bei Stimmengleichheit entscheidet die Stimme der Präsidentin bzw. des
+Präsidenten.
+3
 Das Strafgericht kann bestimmte administrative Geschäfte einzelnen
 Mitgliedern übertragen.
-3
+4
 Für die Behandlung von dringlichen Verwaltungsgeschäften ist das
-Strafgericht bei längerer Verhinderung eines ordentlichen Mitgliedes mit
-mindestens zwei ordentlichen Mitgliedern und der Gerichtsschreiberin/dem
-Gerichtsschreiber beschlussfähig. Bei Stimmengleichheit entscheidet die
-Stimme der/des Vorsitzenden.
+Strafgericht bei längerer Verhinderung eines Mitgliedes mit mindestens drei
+Mitgliedern unter Beizug einer Gerichtsschreiberin oder eines Gerichtsschreibers beschlussfähig.
 §3
+Spruchkörper
+1
+Das Strafgericht beurteilt die ihm unterbreiteten Strafsachen in Dreierbesetzung.
+2
+Die Referentin oder der Referent leitet das Verfahren. Die Strafgerichtspräsidentin bzw. der Strafgerichtspräsident bestimmt die beiden weiteren
+Mitglieder des Spruchkörpers aus der Mitte des Strafgerichtes nach Massgabe
+eines Zuteilungssystems. Soweit notwendig, namentlich bei Ausstand oder
+anderweitiger Verhinderung der ordentlichen Mitglieder, werden Ersatzmitglieder nach den Grundsätzen des Gesetzes beigezogen.
+
+§4
+Zirkulationsbeschlüsse
+1
+Beschlüsse über nicht streitige Gegenstände können auf dem Zirkulationsweg gefasst werden, sofern nicht ein Mitglied des Gerichtes die Beratung und Beschlussfassung an einer Sitzung verlangt.
+2
+Zirkulationsbeschlüsse können nur einstimmig gefasst werden.
+2
+
+161.113
+§5
 Strafgerichtspräsidentin/Strafgerichtspräsident
 1
 Die Strafgerichtspräsidentin bzw. der Strafgerichtspräsident hat folgende Aufgaben:
 a) Vereidigung der Richterinnen und Richter;
-b) Leitung und Überwachung der Geschäfte des Strafgerichts;
-c) Entgegennahme der Eingaben (§ 57 Abs. 1 GOG);
-d) Führung des Geschäftsverzeichnisses (§ 57 Abs. 1 GOG);
-e) Bestimmung der Referentinnen und Referenten für einzelne Geschäfte;
-f) Festsetzung der Verhandlungstermine;
-g) Entscheid über die Bewilligung des unentgeltlichen Rechtsbeistandes
-(§ 50 Abs. 2 ZPO / § 27 Abs. 2 GOG);
+b) Leitung der Geschäfte des Gesamtgerichtes;
+c) Führung der Mitglieder des Strafgerichts und des Kanzleipersonals;
+d) Entgegennahme der Eingaben;
+e) Führung des Geschäftsverzeichnisses;
+f) Zuweisung der Geschäfte an die Referentinnen und Referenten, an die
+Einzelrichterinnen und Einzelrichter und an die Haftrichterinnen und
+Haftrichter nach Massgabe eines Zuteilungssystems;
+g) Bestimmung des Spruchkörpers;
 h) Erledigung von Verwaltungsgeschäften, die gemäss Gesetz, Verordnung
 oder vom Strafgericht ihr bzw. ihm zugewiesen sind;
 i) Vertretung des Strafgerichts nach aussen.
 2
-Die Präsidentin bzw. der Präsident wird bei Verhinderung durch die Vizepräsidentin bzw. den Vizepräsidenten, und falls auch diese/r verhindert ist,
-durch ein anderes ordentliches Mitglied des Strafgerichts vertreten.
-2
-
-161.113
+Die Präsidentin bzw. der Präsident wird bei Verhinderung durch die
+Vizepräsidentin bzw. den Vizepräsidenten, und falls auch diese bzw. dieser
+verhindert ist, durch das amtsälteste Mitglied des Strafgerichts vertreten.
 3
-Bei Abwesenheit der Präsidentin bzw. des Präsidenten kommen der Vertreterin bzw. dem Vertreter alle präsidialen Aufgaben und Kompetenzen gemäss den §§ 57 und 58 GOG zu.
-
-§4
+Bei Abwesenheit der Präsidentin bzw. des Präsidenten kommen der
+Vertreterin bzw. dem Vertreter alle präsidialen Aufgaben und Kompetenzen
+gemäss den Bestimmungen des Gesetzes über die Organisation der Gerichtsbehörden (GOG) zu.
+§6
 Referentinnen/Referenten
 1
 Die Referentinnen und Referenten betreuen die ihnen zugewiesenen
-Geschäfte bis zur Spruchreife und stellen dem Strafgericht bei der Beratung
-Antrag (§ 65 Abs. 2 GOG).
+Geschäfte und stellen dem Strafgericht bei der Beratung Antrag.
 2
 Sie treffen anstelle der Präsidentin bzw. des Präsidenten alle erforderlichen prozessualen Anordnungen und Massnahmen.
-§5
-Ersatzmitglieder
-Bei Ausstand oder anderweitiger Verhinderung der ordentlichen Richterinnen und Richter sind Ersatzmitglieder nach den Grundsätzen von § 48
-GOG beizuziehen.
-§6
+§7
 Gerichtsschreiberinnen/Gerichtsschreiber
 Die Gerichtsschreiberinnen und Gerichtsschreiber haben insbesondere
 folgende Aufgaben:
-a) Registrierung der in ihren Arbeitsbereich fallenden Geschäfte in der Geschäftskontrolle;
-b) Protokollführung bei den Verhandlungen und Sitzungen;
-c) Redaktion der Urteile, Beschlüsse und Verfügungen, bei deren Erlass sie
+a) Protokollführung bei den Verhandlungen und Sitzungen;
+b) Redaktion der Urteile, Beschlüsse und Verfügungen, bei deren Erlass sie
 mitgewirkt haben;
-d) Ausarbeitung von Urteils-, Beschluss- und Verfügungsentwürfen im Auftrag der Richterinnen/Richter;
-e) Überwachung der Ausfertigung und Zustellung der Entscheide;
-f) Ausarbeitung des Rechenschaftsberichtes an das Obergericht;
-g) Aufgaben, die ihnen zusätzlich übertragen worden sind.
-§7
+3
+2. A. – 10. 4. 2008 – 4
+
+161.113
+c) Ausarbeitung von Urteils-, Beschluss- und Verfügungsentwürfen im Auftrag der Richterinnen und Richter;
+d) Überwachung der Ausfertigung und Zustellung der Entscheide;
+e) Aufgaben, die ihnen zusätzlich übertragen werden, namentlich die Unterstützung der Präsidentin bzw. des Präsidenten bei der Führung des Geschäftsverzeichnisses und bei der Erledigung der Verwaltungsgeschäfte.
+§8
 Kanzlei
 1
 Die Kanzlei des Strafgerichts besteht aus:
 a) den Gerichtsschreiberinnen und Gerichtsschreibern;
-b) dem Kanzleipersonal, welches bis auf weiteres in der Kantonsgerichtskanzlei integriert ist.
-3
-2. A. – 1. 1. 2007 – 0
-
-161.113
+b) dem Sekretariatspersonal;
+c) den Auditorinnen und Auditoren, die dem Strafgericht zugeteilt sind.
 2
-Das Strafgericht schlägt dem Obergericht eine Gerichtsschreiberin bzw.
-einen Gerichtsschreiber zur Wahl als Vorsteherin bzw. Vorsteher der Strafgerichtskanzlei vor (§ 59 Abs. 2 GOG).
+Das Sekretariatspersonal sowie die Auditorinnen und Auditoren können
+zur Protokollführung bei den Verhandlungen der Einzelrichterinnen und
+Einzelrichter sowie der Haftrichterinnen und Haftrichter beigezogen werden.
 3
-Das Kanzleipersonal untersteht administrativ dem Kantonsgericht, in
-Bezug auf seine Tätigkeit für das Strafgericht dem Strafgericht und wird diesbezüglich von der Vorsteherin bzw. dem Vorsteher der Strafgerichtskanzlei
-geleitet und überwacht.
-
-§8
+Die Kanzlei wird von der Vorsteherin bzw. vom Vorsteher der Strafgerichtskanzlei geleitet.
+§9
 Inkrafttreten
+1
 Diese Geschäftsordnung tritt unter dem Vorbehalt der Genehmigung
-durch den Kantonsrat am Tage nach der Veröffentlichung im Amtsblatt in
-Kraft.1) Sie gilt auch für die bereits hängigen Verfahren.
-
-Vom Kantonsrat genehmigt am 29. März 2001.
+durch den Kantonsrat am Tag nach der Veröffentlichung im Amtsblatt in
+Kraft1). Sie gilt auch für die bereits hängigen Verfahren.
+2
+Mit dem Inkrafttreten dieser Geschäftsordnung wird die Geschäftsordnung des Strafgerichtes vom 27. Februar 20012) aufgehoben.
+Vom Kantonsrat genehmigt am 31. Januar 2008
 
 1)
+2)
 
 4
 
-Inkrafttreten am 7. April 2001
+Inkrafttreten am 9. Februar 2008
+GS 27, 77
