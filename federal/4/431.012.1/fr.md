@@ -4,8 +4,8 @@ sr: "431.012.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100"
 title: "Ordonnance du 30 juin 1993 concernant l'exécution des relevés statistiques fédéraux (Ordonnance sur les relevés statistiques)"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20080101-fr-pdf-a.pdf"
+version: "2008-02-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20080210/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20080210-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,19 @@ des relevés statistiques fédéraux
 
 431.012.1
 
-du 30 juin 1993 (Etat le 1er janvier 2008)
+(Ordonnance sur les relevés statistiques)1
+du 30 juin 1993 (Etat le 10 février 2008)
 
 Le Conseil fédéral suisse,
-vu les art. 5, al. 1, et 6, al. 1, de la loi fédérale du 9 octobre 1992
-sur la statistique fédérale1 (loi),
-vu l’art. 15 de la loi du 23 juin 2006 sur l’harmonisation de registres2,3
+vu les art. 5, al. 1, 6, al. 1, et 10, al. 3quinquies, de la loi du 9 octobre 1992
+sur la statistique fédérale (LSF)2,3
+vu l’art. 15 de la loi du 23 juin 2006 sur l’harmonisation de registres4,5
 arrête:
+
+Section 1
+
+Dispositions générales6
+
 Art. 1
 
 But et champ d’application
@@ -48,25 +54,33 @@ Exécution
 1 Les organes responsables sont chargés de préparer et d’exécuter les relevés; ils éla-
 
 borent les documents d’enquête après avoir consulté les milieux concernés, exploitent les résultats et les publient.
-2 Le département compétent règle si nécessaire, par voie d’instructions techniques, le
-relevé des données et leur livraison.
-3 Les dérogations à l’al. 1 sont mentionnées en annexe.
 
 RO 1993 2110
 1
-RS 431.01
+Introduit par le ch. I de l'O du 16 janv. 2008 (RO 2008 315).
 2
-RS 431.02
+RS 431.01
 3
+Nouvelle teneur selon le ch. I de l'O du 16 janv. 2008 (RO 2008 315).
+4
+RS 431.02
+5
 Paragraphe introduit par le ch. 5 de l’annexe à l’O du 21 nov. 2007 sur l’harmonisation de
 registres, en vigueur depuis le 1er janv. 2008 (RS 431.021).
+6
+Introduit par le ch. I de l'O du 16 janv. 2008 (RO 2008 315).
 
 1
 
 431.012.1
-Art. 4
 
 Statistique
+
+2 Le département compétent règle si nécessaire, par voie d’instructions techniques, le
+relevé des données et leur livraison.
+3 Les dérogations à l’al. 1 sont mentionnées en annexe.
+
+Art. 4
 
 Relevés supplémentaires pour les cantons et les communes
 
@@ -99,7 +113,7 @@ c.
 3 Les organes responsables vérifient que les organismes et les instituts de sondage
 
 privés ont pris toutes les mesures d’organisation nécessaires, pour traiter les données
-conformément à l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données4.
+conformément à l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données7.
 Art. 6
 
 Participation des personnes interrogées
@@ -117,11 +131,7 @@ il est possible de demander à des personnes appropriées, qui sont tenues de sa
 d’exécution des peines, dans un home ou dans tout autre ménage collectif et qu’elle
 ne puisse pas répondre elle-même aux questions, un tel représentant est interrogé en
 accord avec la direction.
-4 Le nom et le prénom des personnes interrogées dans les conditions précisées à
-
-l’al. 3 ne sont pas relevés.
-
-4
+7
 
 2
 
@@ -129,9 +139,12 @@ RS 235.11
 
 Exécution des relevés statistiques fédéraux
 
-Art. 7
-
 431.012.1
+
+4 Le nom et le prénom des personnes interrogées dans les conditions précisées à
+
+l’al. 3 ne sont pas relevés.
+Art. 7
 
 Obligation de garder le secret et devoir de vigilance
 
@@ -152,7 +165,7 @@ ques. Les exceptions sont mentionnées en annexe.
 2 Les données nécessaires à la mise à jour du Registre des entreprises et des établis-
 
 sements de l’OFS selon l’ordonnance du 30 juin 1993 sur le Registre des entreprises
-et des établissements5 peuvent être tirées des relevés effectués auprès d’entreprises
+et des établissements8 peuvent être tirées des relevés effectués auprès d’entreprises
 et d’établissements à condition que ceux-ci en aient été informés au préalable.
 Art. 9
 
@@ -177,33 +190,26 @@ que les mesures de sécurité nécessaires soient prises.
 1bis Pour la communication de données individuelles dans le cadre de l’Accord du
 
 26 octobre 2004 entre la Confédération suisse et l’Union européenne relatif à la
-coopération dans le domaine statistique6, sont applicables:
-
-5
-6
-7
+coopération dans le domaine statistique9, sont applicables:
 
 8
+9
+10
 
 a.
 
 les dispositions du Règlement (CE) no 322/97 du Conseil du 17 février 1997
-relatif à la statistique communautaire7, dans sa version du 31 octobre 2003;
+relatif à la statistique communautaire10, dans sa version du 31 octobre 2003;
 
 b.
 
 les dispositions du Règlement (CE) no 831/2002 de la Commission du
-17 mai 2002 portant modalité d’application du règlement CE no 322/97 relatif à la statistique communautaire en ce qui concerne l’accès aux données
-confidentielles à des fins scientifiques8, dans sa version du 19 juillet 2006.9
+17 mai 2002 portant modalité d’application du règlement CE no 322/97 rela-
 
 RS 431.903
 RS 0.431.026.81
 JO L 52 du 22.2.1997, p. 1, modifié par le Règlement (CE) no 1882/2003 (JO L 284 du
 31.10.2003, p. 1).
-Le texte des ordonnances peut être obtenu auprès de l’Office fédéral de la statistique,
-2010 Neuchâtel, ou consulté à l’adresse Internet www.eur-lex.europa.eu.
-JO L 133 du 18.5.2002, p. 7, modifié par le Règlement (CE) no 1104/2006 (JO L 197 du
-19.7.2006, p. 3).
 Le texte des ordonnances peut être obtenu auprès de l’Office fédéral de la statistique,
 2010 Neuchâtel, ou consulté à l’adresse Internet www.eur-lex.europa.eu.
 
@@ -213,6 +219,8 @@ Le texte des ordonnances peut être obtenu auprès de l’Office fédéral de la
 
 Statistique
 
+tif à la statistique communautaire en ce qui concerne l’accès aux données
+confidentielles à des fins scientifiques11, dans sa version du 19 juillet 2006.12
 2 Les organes responsables sont autorisés à communiquer des caractères du relevé
 
 sous forme de données individuelles aux services statistiques fédéraux, cantonaux ou
@@ -250,7 +258,7 @@ l’exploitation et de la publication des résultats. Les cantons et les commune
 
 par les relevés supplémentaires prévus à l’art. 4. Les dérogations à cette disposition
 sont mentionnées en annexe.
-Art. 1310
+Art. 1313
 
 Taxes postales pour les recensements fédéraux
 
@@ -259,10 +267,29 @@ Taxes postales pour les recensements fédéraux
 recensements fédéraux, à savoir:
 a.
 
+11
+
+12
+13
+
+4
+
 pour les envois jusqu’à concurrence de 20 kilos échangés entre les autorités
 et les services de la Confédération, des cantons et des communes;
+JO L 133 du 18.5.2002, p. 7, modifié par le Règlement (CE) no 1104/2006 (JO L 197 du
+19.7.2006, p. 3).
+Le texte des ordonnances peut être obtenu auprès de l’Office fédéral de la statistique,
+2010 Neuchâtel, ou consulté à l’adresse Internet www.eur-lex.europa.eu.
+Introduit par le le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
+(RO 2007 3371).
+Nouvelle teneur selon le ch. I de l’O du 14 juin 2002, en vigueur depuis le 1er août 2002
+(RO 2002 2067).
+
+Exécution des relevés statistiques fédéraux
 
 b.
+
+431.012.1
 
 pour les envois jusqu’à concurrence de 5 kilos échangés entre les autorités et
 les services communaux d’une part et les commissions de recensement et les
@@ -271,102 +298,73 @@ agents recenseurs nommés par eux d’autre part.
 2 Les cantons et les communes peuvent facturer à l’OFS les frais postaux que les
 
 recensements fédéraux leur occasionnent.
-9
-10
 
-4
+Section 214
 
-Introduit par le le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007
-(RO 2007 3371).
-Nouvelle teneur selon le ch. I de l’O du 14 juin 2002, en vigueur depuis le 1er août 2002
-(RO 2002 2067).
+Registre d'échantillonnage
 
-Exécution des relevés statistiques fédéraux
+Art. 13a
 
-Art. 14
+Contenu
 
-431.012.1
+Le registre d’échantillonnage de l’OFS contient les données des clients du réseau
+téléphonique fixe de la Suisse; ces données portent sur les caractères suivants:
+a.
 
-Abrogation du droit en vigueur
+nom et prénom ou nom de l’entreprise;
 
-Sont abrogés:
-1.
+b.
 
-l’ordonnance du 25 juin 198611 sur la statistique du mouvement naturel de la
-population;
+adresse;
 
-2.
+c.
 
-l’ordonnance du 5 novembre 198012 concernant la statistique fédérale sur
-l’état annuel de la population;
+numéro d’appel;
 
-3.
+d.
 
-l’ordonnance du 27 novembre 198513 sur des enquêtes par sondage auprès
-de la population;
+le cas échéant, langue de correspondance.
 
-4.
+Art. 13b
 
-l’ordonnance du 12 mars 199014 concernant l’enquête suisse sur la population active;
+Livraison des données de clients
 
-5.
+1 Le concessionnaire du service universel livre en l’état à l’OFS les données de
 
-l’ordonnance du 18 avril 198415 sur le recensement fédéral des entreprises de
-1985;
+clients détenues par le service de localisation pour les appels d’urgence.
+2 L’OFS
 
-6.
+peut convenir avec les fournisseurs de services téléphoniques publics
+(fournisseurs) qu’ils lui livrent directement la langue de correspondance.
 
-l’ordonnance no 3 du 21 novembre 189316 pour l’exécution de la loi fédérale
-sur la poursuite pour dettes et la faillite (ACF concernant la statistique des
-poursuites et des faillites);
+3 Il vérifie si les données livrées sont complètes et actuelles.
+4 Il communique les défauts constatés au fournisseur concerné. Celui-ci lui livre
 
-7.
+directement les données correctes dans un délai de cinq jours ouvrables.
+Art. 13c
 
-les art. 5 à 12 et l’annexe de l’ordonnance du 25 août 198217 réglant l’observation de la conjoncture et l’exécution d’enquêtes sur la conjoncture;
+Délais et forme des livraisons
 
-8.
+1 Les données de clients sont livrées une fois par trimestre à l’OFS dans un délai de
 
-l’ordonnance du 28 juin 198918 concernant l’enquête de 1990 sur la consommation;
+cinq jours ouvrables à compter du dernier samedi des mois de mars, juin, septembre
+et décembre.
+2 Les données sont transmises via un réseau électronique sous forme cryptée et
 
-9.
+sécurisée.
+3 Si les formats des données livrées au concessionnaire du service universel sont
 
-l’ordonnance du 5 octobre 199219 sur le recensement fédéral du bétail en
-1993;
+modifiés, les fournisseurs en informent l’OFS sans délai.
+Art. 13d
 
-10. l’ordonnance du 7 septembre 198820 sur le recensement fédéral des porcs;
-11. l’ordonnance du 11 mars 199121 sur le recensement fédéral des arbres fruitiers;
-12. l’ordonnance du 17 octobre 193322 sur l’organisation d’une statistique suisse
-du tourisme;
-13. l’ordonnance du 16 novembre 197823 sur la statistique suisse du tourisme
-dans la parahôtellerie;
+Indemnisation pour les livraisons de données
 
-11
-12
-13
+1 L’OFS indemnise le concessionnaire du service universel des coûts effectifs de
+
+livraison des données, jusqu’à concurrence de 8000 francs par an.
 14
-15
-16
-17
-18
-19
-20
-21
-22
-23
 
-[RO 1986 1362]
-[RO 1980 1699]
-[RO 1985 1866]
-[RO 1990 470]
-[RO 1984 502]
-[RS 3 96]
-RS 951.951
-[RO 1989 1493]
-[RO 1992 1854]
-[RO 1988 1510]
-[RO 1991 631]
-[RS 4 297; RO 1951 970 let. A ch. 1 art. 1, 1974 1947]
-[RO 1978 1828]
+Introduite par le ch. I de l'O du 16 janv. 2008 (RO 2008 315).
 
 5
 
@@ -374,26 +372,140 @@ RS 951.951
 
 Statistique
 
-14. l’ordonnance du 17 février 198824 sur la statistique des institutions de prévoyance professionnelle;
-15. l’ordonnance du 16 octobre 199125 concernant l’enquête suisse sur la santé;
-16. l’ordonnance du 9 juin 197526 sur l’exécution de relevés statistiques sur les
+2 Il indemnise le fournisseur qui lui a livré la langue de correspondance des coûts
+
+effectifs occasionnés, jusqu’à concurrence de 2000 francs par an.
+Art. 13e
+
+Règlement de traitement
+
+L’OFS édicte un règlement sur le traitement interne des données du registre
+d’échantillonnage.
+Art. 13f
+
+Transmission d’échantillons
+
+1 La transmission du contenu intégral du registre d’échantillonnage à des tiers n’est
+
+pas autorisée.
+2 Les données du registre d’échantillonnage qui concernent des personnes inscrites
+
+dans un annuaire téléphonique public ne peuvent être transmises à des unités de
+l’administration fédérale centrale mentionnées en annexe de l’ordonnance du
+25 novembre 1998 sur l’organisation du gouvernement et de l’administration15 et à
+des instituts de recherche que pour réaliser:
+a.
+
+des relevés faisant partie du programme pluriannuel de la statistique
+fédérale;
+
+b.
+
+des relevés ordonnés au cas par cas par le Conseil fédéral;
+
+c.
+
+des projets de recherche d’importance nationale au sens de l’art. 3, al. 2,
+let. c, LSF.
+
+3 Les données de personnes qui ne sont pas inscrites dans un annuaire téléphonique
+
+public ne peuvent être transmises aux unités de l’administration fédérale centrale
+que pour les besoins de relevés réalisés en étroite collaboration avec l’OFS et:
+a.
+
+faisant partie du programme pluriannuel de la statistique fédérale, ou
+
+b.
+
+ordonnés au cas par cas par le Conseil fédéral.
+
+Section 3
+
+Dispositions finales16
+
+Art. 14
+
+Abrogation du droit en vigueur
+
+Sont abrogés:
+
+15
+16
+17
+18
+
+6
+
+1.
+
+l’ordonnance du 25 juin 198617 sur la statistique du mouvement naturel de la
+population;
+
+2.
+
+l’ordonnance du 5 novembre 198018 concernant la statistique fédérale sur
+l’état annuel de la population;
+
+RS 172.010.1
+Introduit par le ch. I de l'O du 16 janv. 2008 (RO 2008 315).
+[RO 1986 1362]
+[RO 1980 1699]
+
+Exécution des relevés statistiques fédéraux
+
+431.012.1
+
+3.
+
+l’ordonnance du 27 novembre 198519 sur des enquêtes par sondage auprès
+de la population;
+
+4.
+
+l’ordonnance du 12 mars 199020 concernant l’enquête suisse sur la population active;
+
+5.
+
+l’ordonnance du 18 avril 198421 sur le recensement fédéral des entreprises de
+1985;
+
+6.
+
+l’ordonnance no 3 du 21 novembre 189322 pour l’exécution de la loi fédérale
+sur la poursuite pour dettes et la faillite (ACF concernant la statistique des
+poursuites et des faillites);
+
+7.
+
+les art. 5 à 12 et l’annexe de l’ordonnance du 25 août 198223 réglant l’observation de la conjoncture et l’exécution d’enquêtes sur la conjoncture;
+
+8.
+
+l’ordonnance du 28 juin 198924 concernant l’enquête de 1990 sur la consommation;
+
+9.
+
+l’ordonnance du 5 octobre 199225 sur le recensement fédéral du bétail en
+1993;
+
+10. l’ordonnance du 7 septembre 198826 sur le recensement fédéral des porcs;
+11. l’ordonnance du 11 mars 199127 sur le recensement fédéral des arbres fruitiers;
+12. l’ordonnance du 17 octobre 193328 sur l’organisation d’une statistique suisse
+du tourisme;
+13. l’ordonnance du 16 novembre 197829 sur la statistique suisse du tourisme
+dans la parahôtellerie;
+14. l’ordonnance du 17 février 198830 sur la statistique des institutions de prévoyance professionnelle;
+15. l’ordonnance du 16 octobre 199131 concernant l’enquête suisse sur la santé;
+16. l’ordonnance du 9 juin 197532 sur l’exécution de relevés statistiques sur les
 écoles;
-17. l’ordonnance du 5 octobre 199227 concernant les relevés statistiques dans le
+17. l’ordonnance du 5 octobre 199233 concernant les relevés statistiques dans le
 domaine des hautes écoles et de la recherche scientifique;
-18. l’ordonnance du 25 mai 198828 sur la statistique pénitentiaire;
-19. l’ordonnance du 16 octobre 199029 sur le catalogue des établissements destinés à l’exécution des peines et des mesures et à la détention préventive;
-20. la décision du Département fédéral de l’intérieur sur la réalisation d’une analyse sur la récidive30 (disponible en allemand seulement);
-21. l’ordonnance du 26 juin 199131 concernant l’enquête sur la transformation
-du bois en 1991;
-22. l’ordonnance du DFI du 1er mars 198432 sur les statistiques de l’assuranceaccidents;
-23. l’ordonnance du 19 décembre 197933 sur l’étude des effets exercés par le
-tunnel routier du Saint-Gothard sur les transports de marchandises.
-Art. 15
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er août 1993.
-
+19
+20
+21
+22
+23
 24
 25
 26
@@ -405,12 +517,51 @@ La présente ordonnance entre en vigueur le 1er août 1993.
 32
 33
 
-6
-
+[RO 1985 1866]
+[RO 1990 470]
+[RO 1984 502]
+[RS 3 96]
+RS 951.951
+[RO 1989 1493]
+[RO 1992 1854]
+[RO 1988 1510]
+[RO 1991 631]
+[RS 4 297; RO 1951 970 let. A ch. 1 art. 1, 1974 1947]
+[RO 1978 1828]
 [RO 1988 498]
 [RO 1991 2285]
 [RO 1975 1032]
 [RO 1992 1849]
+
+7
+
+431.012.1
+
+Statistique
+
+18. l’ordonnance du 25 mai 198834 sur la statistique pénitentiaire;
+19. l’ordonnance du 16 octobre 199035 sur le catalogue des établissements destinés à l’exécution des peines et des mesures et à la détention préventive;
+20. la décision du Département fédéral de l’intérieur sur la réalisation d’une analyse sur la récidive36 (disponible en allemand seulement);
+21. l’ordonnance du 26 juin 199137 concernant l’enquête sur la transformation
+du bois en 1991;
+22. l’ordonnance du DFI du 1er mars 198438 sur les statistiques de l’assuranceaccidents;
+23. l’ordonnance du 19 décembre 197939 sur l’étude des effets exercés par le
+tunnel routier du Saint-Gothard sur les transports de marchandises.
+Art. 15
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er août 1993.
+
+34
+35
+36
+37
+38
+39
+
+8
+
 [RO 1988 1108]
 [RO 1990 1663]
 Non publiée au RO.
@@ -422,7 +573,7 @@ Non publiée au RO.
 
 Exécution des relevés statistiques fédéraux
 
-Annexe34
+Annexe40
 Organe responsable de l’enquête:
 Définition de l’enquête:
 
@@ -448,7 +599,7 @@ enquête exhaustive
 
 Milieux interrogés:
 
-Office fédéral des migrations35, Département
+Office fédéral des migrations41, Département
 fédéral des affaires étrangères
 
 Renseignement:
@@ -471,9 +622,9 @@ Dispositions particulières:
 
 aucune
 
-34
+40
 
-35
+41
 
 Mise à jour selon le ch. I des O du 29 juin 1994 (RO 1994 1580), du 27 juin 1995
 (RO 1995 3490) et du 26 juin 1996 (RO 1996 2258), le ch. 2 de l’annexe à l’O
@@ -493,7 +644,7 @@ La désignation des unités administratives a été adaptée en application de l
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
 de cette modification dans tout le présent texte.
 
-7
+9
 
 431.012.1
 
@@ -555,7 +706,7 @@ conservés une fois leur traitement achevé,
 mais uniquement pour servir à la recherche
 médicale.
 
-8
+10
 
 431.012.1
 
@@ -607,7 +758,7 @@ les demandes de compléments d’information
 provenant des services de statistique et des
 centres de recherche
 
-9
+11
 
 431.012.1
 
@@ -660,7 +811,7 @@ Dispositions particulières
 
 aucune
 
-10
+12
 
 431.012.1
 
@@ -712,7 +863,7 @@ Dispositions particulières:
 
 aucune
 
-11
+13
 
 431.012.1
 
@@ -764,7 +915,7 @@ Dispositions particulières:
 
 aucune
 
-12
+14
 
 431.012.1
 
@@ -819,7 +970,7 @@ Dispositions particulières:
 
 aucune
 
-13
+15
 
 431.012.1
 
@@ -869,7 +1020,7 @@ Dispositions particulières:
 
 aucune
 
-14
+16
 
 431.012.1
 
@@ -924,7 +1075,7 @@ Dispositions particulières:
 
 aucune
 
-15
+17
 
 431.012.1
 
@@ -991,7 +1142,7 @@ le droit de transmettre à d’autres ces données
 personnelles. Il les détruit après les avoir
 utilisées.
 
-16
+18
 
 Exécution des relevés statistiques fédéraux
 
@@ -1006,7 +1157,7 @@ statistique, des chercheurs et des centres de
 recherche, adresser au médecin compétent les
 demandes de compléments d’information.
 
-17
+19
 
 431.012.1
 
@@ -1059,7 +1210,7 @@ cantons qui ne sont pas encore en mesure de
 communiquer certaines données
 individuelles.
 
-18
+20
 
 431.012.1
 
@@ -1107,7 +1258,7 @@ Dispositions particulières:
 
 –
 
-19
+21
 
 431.012.1
 
@@ -1154,7 +1305,7 @@ Dispositions particulières:
 
 aucune
 
-20
+22
 
 431.012.1
 
@@ -1202,7 +1353,7 @@ Dispositions particulières:
 
 aucune
 
-21
+23
 
 431.012.1
 
@@ -1261,7 +1412,7 @@ plusieurs années de suite, la réutilisation des
 fournies l’année précédente est autorisée; ces
 personnes bénéficient d’un dédommagement.
 
-22
+24
 
 431.012.1
 
@@ -1325,7 +1476,7 @@ d’identification et des réponses fournies
 précédemment est autorisée; ces personnes
 bénéficient d’un dédommagement.
 
-23
+25
 
 431.012.1
 
@@ -1381,7 +1532,7 @@ Dispositions particulières:
 
 –
 
-24
+26
 
 431.012.1
 
@@ -1428,7 +1579,7 @@ Dispositions particulières:
 
 aucune
 
-25
+27
 
 431.012.1
 
@@ -1487,7 +1638,7 @@ Dispositions particulières:
 
 aucune
 
-26
+28
 
 431.012.1
 
@@ -1535,7 +1686,7 @@ Dispositions particulières:
 
 aucune
 
-27
+29
 
 431.012.1
 
@@ -1590,7 +1741,7 @@ Milieux participant à l’enquête:
 services de la Confédération et des cantons,
 communes, associations
 
-28
+30
 
 Exécution des relevés statistiques fédéraux
 
@@ -1617,7 +1768,7 @@ concernent les entreprises et les
 les emplois exprimés en équivalents plein
 temps.
 
-29
+31
 
 431.012.1
 
@@ -1683,7 +1834,7 @@ concernent les entreprises et les
 les emplois exprimés en équivalents plein
 temps.
 
-30
+32
 
 431.012.1
 
@@ -1736,7 +1887,7 @@ cantons, on peut élargir l’échantillon et ainsi
 obtenir des résultats pertinents pour les
 cantons concernés
 
-31
+33
 
 431.012.1
 
@@ -1786,7 +1937,7 @@ Dispositions particulières:
 
 aucune
 
-32
+34
 
 431.012.1
 
@@ -1833,7 +1984,7 @@ Dispositions particulières:
 
 aucune
 
-33
+35
 
 431.012.1
 
@@ -1880,7 +2031,7 @@ Dispositions particulières:
 
 aucune
 
-34
+36
 
 431.012.1
 
@@ -1924,7 +2075,7 @@ Dispositions particulières:
 réalisé dans le cadre du calcul de l’indice
 suisse des prix à la consommation
 
-35
+37
 
 431.012.1
 
@@ -1973,7 +2124,7 @@ Dispositions particulières:
 ce relevé est effectué en collaboration avec
 l’OCDE, la CE et les pays participants
 
-36
+38
 
 431.012.1
 
@@ -2020,7 +2171,7 @@ Dispositions particulières:
 
 aucune
 
-37
+39
 
 431.012.1
 
@@ -2068,7 +2219,7 @@ Dispositions particulières:
 
 aucune
 
-38
+40
 
 431.012.1
 
@@ -2116,7 +2267,7 @@ Dispositions particulières:
 
 aucune
 
-39
+41
 
 431.012.1
 
@@ -2162,7 +2313,7 @@ Dispositions particulières:
 
 aucune
 
-40
+42
 
 431.012.1
 
@@ -2212,7 +2363,7 @@ Dispositions particulières:
 
 aucune
 
-41
+43
 
 431.012.1
 
@@ -2259,7 +2410,7 @@ Dispositions particulières:
 
 aucune
 
-42
+44
 
 431.012.1
 
@@ -2325,7 +2476,7 @@ suite , la réutilisation des éléments
 d’identification et des réponses fournies
 l’année précédente est autorisée.
 
-43
+45
 
 431.012.1
 
@@ -2369,7 +2520,7 @@ Dispositions particulières:
 
 aucune
 
-44
+46
 
 431.012.1
 
@@ -2429,7 +2580,7 @@ les cantons sont tenus de livrer les données
 administratives nécessaires d’ici au
 30 novembre de chaque année.
 
-45
+47
 
 431.012.1
 
@@ -2480,7 +2631,7 @@ Dispositions particulières:
 
 aucune
 
-46
+48
 
 431.012.1
 
@@ -2536,7 +2687,7 @@ Dispositions particulières:
 
 aucune
 
-47
+49
 
 431.012.1
 
@@ -2598,7 +2749,7 @@ de l’ordonnance du 28 juin 2000 sur
 l’aménagement du territoire (OAT)
 (RS 700.1)
 
-48
+50
 
 431.012.1
 
@@ -2646,7 +2797,7 @@ Dispositions particulières:
 
 aucune
 
-49
+51
 
 431.012.1
 
@@ -2692,7 +2843,7 @@ Dispositions particulières:
 
 aucune
 
-50
+52
 
 431.012.1
 
@@ -2743,7 +2894,7 @@ Dispositions particulières:
 
 aucune
 
-51
+53
 
 431.012.1
 
@@ -2789,7 +2940,7 @@ Dispositions particulières:
 
 aucune
 
-52
+54
 
 431.012.1
 
@@ -2832,7 +2983,7 @@ Dispositions particulières:
 
 aucune
 
-53
+55
 
 431.012.1
 
@@ -2878,7 +3029,7 @@ Dispositions particulières:
 
 aucune
 
-54
+56
 
 431.012.1
 
@@ -2934,7 +3085,7 @@ Enquête complémentaire: trafic
 transfrontalier de marchandises par la route
 (responsable: Office fédéral de la statistique)
 
-55
+57
 
 431.012.1
 
@@ -2986,7 +3137,7 @@ Dispositions particulières:
 en complément à l’enquête sur les transports
 routiers de marchandises
 
-56
+58
 
 431.012.1
 
@@ -3032,7 +3183,7 @@ Dispositions particulières:
 
 aucune
 
-57
+59
 
 431.012.1
 
@@ -3091,7 +3242,7 @@ minérales destinées au financement de
 mesures autres que techniques
 (RS 725.116.25).
 
-58
+60
 
 431.012.1
 
@@ -3137,7 +3288,7 @@ Dispositions particulières:
 
 aucune
 
-59
+61
 
 431.012.1
 
@@ -3182,7 +3333,7 @@ Dispositions particulières:
 
 aucune
 
-60
+62
 
 431.012.1
 
@@ -3229,7 +3380,7 @@ Dispositions particulières:
 
 aucune
 
-61
+63
 
 431.012.1
 
@@ -3280,7 +3431,7 @@ Dispositions particulières:
 
 aucune
 
-62
+64
 
 431.012.1
 
@@ -3331,7 +3482,7 @@ Dispositions particulières:
 
 aucune
 
-63
+65
 
 431.012.1
 
@@ -3381,7 +3532,7 @@ Dispositions particulières:
 
 aucune
 
-64
+66
 
 431.012.1
 
@@ -3431,7 +3582,7 @@ Dispositions particulières:
 
 aucune
 
-65
+67
 
 431.012.1
 
@@ -3479,7 +3630,7 @@ Dispositions particulières:
 
 aucune
 
-66
+68
 
 431.012.1
 
@@ -3534,13 +3685,13 @@ Milieux participant à l’enquête:
 
 cantons
 
-67
+69
 
 431.012.1
 
 Dispositions particulières:
 
-68
+70
 
 Statistique
 
@@ -3627,7 +3778,7 @@ peuvent utiliser ces données pour autant
 qu’elles soient nécessaires à l’accomplissement des tâches que leur assigne cette loi
 (art. 84 LAMal).
 
-69
+71
 
 431.012.1
 
@@ -3676,7 +3827,7 @@ Dispositions particulières:
 
 Aucune
 
-70
+72
 
 431.012.1
 
@@ -3729,7 +3880,7 @@ Dispositions particulières:
 
 aucune
 
-71
+73
 
 431.012.1
 
@@ -3784,7 +3935,7 @@ au moyen du code à quatre positions de
 l’édition suisse de la classification américaine
 des opérations, ICD-9-CM-Vol. 3
 
-72
+74
 
 431.012.1
 
@@ -3830,7 +3981,7 @@ Dispositions particulières:
 
 aucune
 
-73
+75
 
 431.012.1
 
@@ -3888,7 +4039,7 @@ mettent à disposition leurs données
 administratives et leurs données figurant dans
 des registres
 
-74
+76
 
 431.012.1
 
@@ -3944,7 +4095,7 @@ au moyen du code à quatre positions de
 l’édition suisse de la classification
 américaine des opérations, ICD-9-CM-Vol. 3
 
-75
+77
 
 431.012.1
 
@@ -4000,7 +4151,7 @@ Dispositions particulières:
 
 aucune
 
-76
+78
 
 431.012.1
 
@@ -4056,7 +4207,7 @@ Dispositions particulières:
 
 aucune
 
-77
+79
 
 431.012.1
 
@@ -4106,7 +4257,7 @@ Dispositions particulières:
 
 –
 
-78
+80
 
 431.012.1
 
@@ -4156,7 +4307,7 @@ Dispositions particulières:
 
 aucune
 
-79
+81
 
 431.012.1
 
@@ -4203,7 +4354,7 @@ Dispositions particulières:
 
 aucune
 
-80
+82
 
 431.012.1
 
@@ -4252,7 +4403,7 @@ Dispositions particulières:
 
 aucune
 
-81
+83
 
 431.012.1
 
@@ -4280,7 +4431,7 @@ Milieux interrogés:
 lycées et gymnases, écoles préparant à la
 maturité professionnelle,
 Secrétariat d’Etat à l’éducation et
-à la recherche36 pour la Commission suisse de
+à la recherche42 pour la Commission suisse de
 maturité (CSM),
 Commission fédérale de maturité
 professionnelle (CFMP)
@@ -4305,9 +4456,9 @@ Dispositions particulières:
 
 aucune
 
-36
+42
 
-82
+84
 
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
@@ -4360,7 +4511,7 @@ Dispositions particulières:
 
 aucune
 
-83
+85
 
 431.012.1
 
@@ -4405,7 +4556,7 @@ Dispositions particulières:
 
 aucune
 
-84
+86
 
 431.012.1
 
@@ -4470,7 +4621,7 @@ du Fichier suisse des étudiants, pour chaque
 personne immatriculée, pour le semestre
 concerné, les informations suivantes:
 
-85
+87
 
 431.012.1
 
@@ -4490,7 +4641,7 @@ d’obtention du titre donnant accès aux études
 universitaires; la date de naissance et le sexe
 de l’étudiant
 
-86
+88
 
 431.012.1
 
@@ -4547,7 +4698,7 @@ Dispositions particulières:
 
 aucune
 
-87
+89
 
 431.012.1
 
@@ -4596,7 +4747,7 @@ Dispositions particulières:
 
 aucune
 
-88
+90
 
 431.012.1
 
@@ -4647,7 +4798,7 @@ Dispositions particulières:
 
 aucune
 
-89
+91
 
 431.012.1
 
@@ -4697,7 +4848,7 @@ Dispositions particulières:
 
 aucune
 
-90
+92
 
 431.012.1
 
@@ -4747,7 +4898,7 @@ Dispositions particulières:
 
 aucune
 
-91
+93
 
 431.012.1
 
@@ -4796,7 +4947,7 @@ Dispositions particulières:
 
 aucune
 
-92
+94
 
 431.012.1
 
@@ -4854,7 +5005,7 @@ Dispositions particulières:
 
 aucune
 
-93
+95
 
 431.012.1
 
@@ -4900,7 +5051,7 @@ Dispositions particulières:
 
 aucune
 
-94
+96
 
 431.012.1
 
@@ -4943,7 +5094,7 @@ Dispositions particulières:
 
 aucune
 
-95
+97
 
 431.012.1
 
@@ -4988,7 +5139,7 @@ Dispositions particulières:
 
 aucune
 
-96
+98
 
 431.012.1
 
@@ -5034,7 +5185,7 @@ Dispositions particulières:
 
 aucune
 
-97
+99
 
 431.012.1
 
@@ -5084,7 +5235,7 @@ Dispositions particulières:
 
 aucune
 
-98
+100
 
 431.012.1
 
@@ -5131,7 +5282,7 @@ Dispositions particulières:
 
 aucune
 
-99
+101
 
 431.012.1
 
@@ -5180,7 +5331,7 @@ Dispositions particulières:
 
 aucune
 
-100
+102
 
 431.012.1
 
@@ -5226,7 +5377,7 @@ Dispositions particulières:
 
 aucune
 
-101
+103
 
 431.012.1
 
@@ -5277,7 +5428,7 @@ Dispositions particulières:
 
 aucune
 
-102
+104
 
 431.012.1
 
@@ -5323,7 +5474,7 @@ Dispositions particulières:
 
 aucune
 
-103
+105
 
 431.012.1
 
@@ -5378,7 +5529,7 @@ Dispositions particulières:
 
 aucune
 
-104
+106
 
 431.012.1
 
@@ -5432,7 +5583,7 @@ autorisation accordée par le Conseil fédéral
 aux cantons de réaliser l’exécution des peines
 sous surveillance électronique
 
-105
+107
 
 431.012.1
 
@@ -5483,7 +5634,7 @@ Dispositions particulières:
 
 aucune
 
-106
+108
 
 431.012.1
 
@@ -5530,7 +5681,7 @@ Dispositions particulières:
 
 aucune
 
-107
+109
 
 431.012.1
 
@@ -5577,7 +5728,7 @@ Dispositions particulières:
 
 aucune
 
-108
+110
 
 431.012.1
 
@@ -5623,7 +5774,7 @@ Dispositions particulières:
 
 –
 
-109
+111
 
 431.012.1
 
@@ -5670,7 +5821,7 @@ Dispositions particulières:
 
 –
 
-110
+112
 
 431.012.1
 
@@ -5725,7 +5876,7 @@ Dispositions particulières:
 
 aucune
 
-111
+113
 
 431.012.1
 
@@ -5780,7 +5931,7 @@ Dispositions particulières:
 les résultats de cette enquête sont publiés
 avec l’accord des milieux interrogés
 
-112
+114
 
 431.012.1
 
@@ -5824,7 +5975,7 @@ Dispositions particulières:
 
 aucune
 
-113
+115
 
 431.012.1
 
@@ -5869,7 +6020,7 @@ Dispositions particulières:
 
 aucune
 
-114
+116
 
 431.012.1
 
@@ -5915,7 +6066,7 @@ Dispositions particulières:
 
 aucune
 
-115
+117
 
 431.012.1
 
@@ -5970,7 +6121,7 @@ l’environnement, l’association
 «Economie forestière Suisse» collecte les
 données et les met à la disposition de l’OFS.
 
-116
+118
 
 431.012.1
 
@@ -6016,7 +6167,7 @@ Dispositions particulières:
 
 aucune
 
-117
+119
 
 431.012.1
 
@@ -6066,7 +6217,7 @@ Dispositions particulières:
 
 aucune
 
-118
+120
 
 431.012.1
 
@@ -6116,7 +6267,7 @@ l’homme (loi sur les épidémies)
 sur la déclaration des maladies transmissibles
 de l’homme (RS 818.141.1)
 
-119
+121
 
 431.012.1
 
@@ -6163,7 +6314,7 @@ Dispositions particulières:
 
 aucune
 
-120
+122
 
 431.012.1
 
@@ -6211,7 +6362,7 @@ Dispositions particulières:
 
 aucune
 
-121
+123
 
 431.012.1
 
@@ -6261,7 +6412,7 @@ Dispositions particulières:
 programme de relevé annuel susceptible
 d’être modifié
 
-122
+124
 
 431.012.1
 
@@ -6313,7 +6464,7 @@ du 13 janvier 1999 concernant la déclaration
 des maladies transmissibles de l’homme
 (RS 818.141.1)
 
-123
+125
 
 431.012.1
 
@@ -6358,7 +6509,7 @@ Dispositions particulières:
 
 aucune
 
-124
+126
 
 431.012.1
 
@@ -6410,7 +6561,7 @@ Dispositions particulières:
 
 aucune
 
-125
+127
 
 431.012.1
 
@@ -6453,7 +6604,7 @@ Dispositions particulières:
 
 aucune
 
-126
+128
 
 431.012.1
 
@@ -6501,7 +6652,7 @@ Dispositions particulières:
 
 aucune
 
-127
+129
 
 431.012.1
 
@@ -6549,7 +6700,7 @@ Dispositions particulières:
 
 aucune
 
-128
+130
 
 431.012.1
 
@@ -6595,7 +6746,7 @@ Dispositions particulières:
 
 aucune
 
-129
+131
 
 431.012.1
 
@@ -6641,7 +6792,7 @@ Dispositions particulières:
 
 aucune
 
-130
+132
 
 431.012.1
 
@@ -6695,7 +6846,7 @@ Dispositions particulières:
 
 –
 
-131
+133
 
 431.012.1
 
@@ -6742,7 +6893,7 @@ Dispositions particulières:
 
 aucune
 
-132
+134
 
 431.012.1
 
@@ -6792,7 +6943,7 @@ Dispositions particulières:
 
 aucune
 
-133
+135
 
 431.012.1
 
@@ -6841,7 +6992,7 @@ les données sont mises à la disposition de
 l’Office fédéral de la statistique, qui réalise la
 statistique des causes de décès
 
-134
+136
 
 431.012.1
 
@@ -6888,7 +7039,7 @@ Dispositions particulières:
 
 aucune
 
-135
+137
 
 431.012.1
 
@@ -6937,7 +7088,7 @@ Dispositions particulières:
 
 aucune
 
-136
+138
 
 431.012.1
 
@@ -6986,7 +7137,7 @@ Dispositions particulières:
 les cantons fournissent les données au moyen
 de supports informatiques ou de listes.
 
-137
+139
 
 431.012.1
 
@@ -7035,7 +7186,7 @@ Dispositions particulières:
 les cantons fournissent les données au moyen
 de supports informatiques ou de listes.
 
-138
+140
 
 431.012.1
 
@@ -7083,7 +7234,7 @@ Dispositions particulières:
 
 aucune
 
-139
+141
 
 431.012.1
 
@@ -7132,7 +7283,7 @@ Dispositions particulières:
 les cantons fournissent les données au moyen
 de supports informatiques ou de listes
 
-140
+142
 
 431.012.1
 
@@ -7184,7 +7335,7 @@ Dispositions particulières:
 
 aucune
 
-141
+143
 
 431.012.1
 
@@ -7237,7 +7388,7 @@ positions du tarif douanier suisse. Ces
 positions peuvent être regroupées dans
 certains cas
 
-142
+144
 
 431.012.1
 
@@ -7285,7 +7436,7 @@ Dispositions particulières:
 
 aucune
 
-143
+145
 
 431.012.1
 
@@ -7330,7 +7481,7 @@ Dispositions particulières:
 
 –
 
-144
+146
 
 431.012.1
 
@@ -7375,7 +7526,7 @@ Dispositions particulières:
 
 aucune
 
-145
+147
 
 431.012.1
 
@@ -7426,7 +7577,7 @@ Dispositions particulières:
 
 aucune
 
-146
+148
 
 431.012.1
 
@@ -7475,7 +7626,7 @@ conformément à l’art. 6 de l’ordonnance du
 28 novembre 1983 sur le système
 d’information et de paiement de l’assurancechômage (SIPAC) (RS 837.063.1)
 
-147
+149
 
 431.012.1
 
@@ -7522,7 +7673,7 @@ d’information en matière de placement et de
 statistique du marché du travail (O-PLASTA)
 (RS 823.114)
 
-148
+150
 
 431.012.1
 
@@ -7573,7 +7724,7 @@ d’information en matière de placement et de
 statistique du marché du travail (O-PLASTA)
 (RS 823.114)
 
-149
+151
 
 431.012.1
 
@@ -7623,7 +7774,7 @@ d’information en matière de placement et de
 statistique du marché du travail (O-PLASTA)
 (RS 823.114)
 
-150
+152
 
 431.012.1
 
@@ -7666,7 +7817,7 @@ Dispositions particulières:
 
 aucune
 
-151
+153
 
 431.012.1
 
@@ -7715,7 +7866,7 @@ Dispositions particulières:
 
 –
 
-152
+154
 
 431.012.1
 
@@ -7762,7 +7913,7 @@ Dispositions particulières:
 
 aucune
 
-153
+155
 
 431.012.1
 
@@ -7815,7 +7966,7 @@ dépouillement centralisé des données
 comptables agricoles (contrat de
 collaboration)
 
-154
+156
 
 431.012.1
 
@@ -7863,7 +8014,7 @@ Dispositions particulières:
 
 les SCA sont indemnisées pour leur travail
 
-155
+157
 
 431.012.1
 
@@ -7911,7 +8062,7 @@ relevées par les cantons dans le cadre de
 l’ordonnance sur le vin du 7 décembre 1998
 (RS 916.140)
 
-156
+158
 
 431.012.1
 
@@ -7963,7 +8114,7 @@ Dispositions particulières:
 
 les SCA sont indemnisées pour leur travail
 
-157
+159
 
 431.012.1
 
@@ -8008,7 +8159,7 @@ Dispositions particulières:
 
 aucune
 
-158
+160
 
 431.012.1
 
@@ -8054,7 +8205,7 @@ Dispositions particulières:
 
 aucune
 
-159
+161
 
 431.012.1
 
@@ -8099,7 +8250,7 @@ Dispositions particulières:
 
 aucune
 
-160
+162
 
 431.012.1
 
@@ -8147,7 +8298,7 @@ Dispositions particulières:
 
 aucune
 
-161
+163
 
 431.012.1
 
@@ -8201,7 +8352,7 @@ Dispositions particulières:
 
 aucune
 
-162
+164
 
 431.012.1
 
@@ -8252,7 +8403,7 @@ Dispositions particulières:
 
 aucune
 
-163
+165
 
 431.012.1
 
@@ -8298,7 +8449,7 @@ Dispositions particulières:
 
 –
 
-164
+166
 
 431.012.1
 
@@ -8351,7 +8502,7 @@ et sont conservées en conséquence. Les noms
 des entreprises sont publiés, en dérogation
 à l’art. 10
 
-165
+167
 
 431.012.1
 
@@ -8396,7 +8547,7 @@ Dispositions particulières:
 
 –
 
-166
+168
 
 431.012.1
 
@@ -8455,7 +8606,7 @@ Dispositions particulières:
 
 aucune
 
-167
+169
 
 431.012.1
 
@@ -8505,7 +8656,7 @@ Dispositions particulières:
 
 –
 
-168
+170
 
 431.012.1
 
@@ -8560,7 +8711,7 @@ Dispositions particulières:
 
 –
 
-169
+171
 
 431.012.1
 
@@ -8610,7 +8761,7 @@ Dispositions particulières:
 
 –
 
-170
+172
 
 431.012.1
 
@@ -8658,7 +8809,7 @@ Dispositions particulières:
 
 aucune
 
-171
+173
 
 431.012.1
 
@@ -8708,7 +8859,7 @@ Dispositions particulières:
 
 aucune
 
-172
+174
 
 431.012.1
 
@@ -8757,10 +8908,10 @@ Dispositions particulières:
 
 aucune
 
-173
+175
 
 431.012.1
 
-174
+176
 
 Statistique
