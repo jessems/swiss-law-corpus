@@ -4,8 +4,8 @@ sr: "0.747.331.52"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/1467_1517_1505"
 title: "Internationales Übereinkommen vom 10. Oktober 1957 über die Beschränkung der Haftung der Eigentümer von Seeschiffen (mit Unterzeichnungsprotokoll)"
 lang: "de"
-version: "2005-02-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1467_1517_1505/20050210/de/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1467_1517_1505-20050210-de-pdf-a.pdf"
+version: "2008-02-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1467_1517_1505/20080212/de/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1467_1517_1505-20080212-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 1. Dezember 19653
 Schweizerische Ratifikationsurkunde hinterlegt am 21. Januar 1966
 In Kraft getreten für die Schweiz am 31. Mai 19684
 
-(Stand am 5. April 2005)
+(Stand am 12. Februar 2008)
 
 Die Hohen Vertragsparteien,
 in Erkenntnis der Zweckmässigkeit einer vertraglichen Festlegung einheitlicher
@@ -369,7 +369,7 @@ in dieses Recht übernommen werden.
 
 Schifffahrt
 
-Geltungsbereich am 10. Februar 2005
+Geltungsbereich am 12. Februar 20087
 Vertragsstaaten
 
 Ratifikation
@@ -388,7 +388,6 @@ Island*
 Israel*
 Kongo (Kinshasa)
 Libanon
-Luxemburg
 Madagaskar
 Monaco*
 Niederlande
@@ -398,19 +397,12 @@ Polen
 Portugal*
 Salomoninseln*
 Schweiz
-Singapur
-Spanien*
 Syrien
 Tonga*
 
 18. August
 
-*
-a
-
-10
-
-In-Kraft-Treten
+Inkrafttreten
 
 1964 B
 
@@ -433,8 +425,6 @@ In-Kraft-Treten
 17. Juli
 1967 B
 23. Dezember 1994 B
-18. Februar
-1991 B
 13. Juli
 1965 B
 24. Januar
@@ -449,7 +439,6 @@ In-Kraft-Treten
 31. Mai
 31. Mai
 23. Juni
-18. Mai
 31. Mai
 24. Juli
 
@@ -462,7 +451,6 @@ In-Kraft-Treten
 1968
 1968
 1995
-1991
 1968
 1977
 
@@ -476,9 +464,6 @@ In-Kraft-Treten
 17. September 1981 N
 21. Januar
 1966
-13. September 1977 N
-16. Juli
-1959
 10. Juli
 1972 B
 13. Juni
@@ -493,13 +478,11 @@ In-Kraft-Treten
 1978
 31. Mai
 1968
-31. Mai
-1968
-31. Mai
-1968
 10. Januar
 1973
 13. Dezember 1978
+
+*
 
 Vorbehalte und Erklärungen siehe hiernach.
 Vom 23. Sept. 1999 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer
@@ -507,6 +490,15 @@ Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bilde
 Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund
 der chinesischen Erklärung vom 6. Dez. 1999 ist das Übereink. seit dem 20. Dez. 1999
 auch in der SAR Macau anwendbar.
+
+7
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
+
+a
+
+10
 
 Beschränkung der Haftung der Eigentümer von Seeschiffen –
 Internationales Übereinkommen
@@ -598,8 +590,6 @@ Portugal
 Gleiche Vorbehalte wie Ghana
 Salomon-Inseln
 Die Vorbehalte gemäss Absatz 2 Buchstaben a und b des Unterzeichnungsprotokolls.
-Spanien
-Gleiche Vorbehalte wie Ghana.
 Tonga
 Die Regierung von Tonga behält sich das Recht vor:
 
