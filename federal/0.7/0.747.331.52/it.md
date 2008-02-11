@@ -4,8 +4,8 @@ sr: "0.747.331.52"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/1467_1517_1505"
 title: "Convenzione internazionale del 10 ottobre 1957 concernente la limitazione della responsabilità dei proprietari delle navi di mare (con Protocollo di firma)"
 lang: "it"
-version: "2005-02-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1467_1517_1505/20050210/it/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1467_1517_1505-20050210-it-pdf-a.pdf"
+version: "2008-02-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1467_1517_1505/20080212/it/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1467_1517_1505-20080212-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 1o dicembre 19653
 Strumento di ratifica depositato dalla Svizzera il 21 gennaio 1966
 Entrata in vigore per la Svizzera il 31 maggio 19684
 
-(Stato 5 aprile 2005)
+(Stato 12 febbraio 2008)
 
 Le alte Parti contraenti:
 riconosciuto l’utilità di stabilire, in comune accordo, regole uniformi in materia di
@@ -55,9 +55,10 @@ RU 1966 1505; FF 1965 II 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
 Raccolta.
 2
-La presente convenzione è solo ancora applicabile per la Svizzera nei rapporti con gli Stati
-che non fanno parte della conv. del 1976 sulla limitazione della responsabilità in materia di
-rivendicazioni marittime (RS 0.747.331.53 art. 17 n.4). Vedere la lista degli Stati partecipanti pubblicata qui appresso.
+La presente Conv. è solo ancora applicabile per la Svizzera nei rapporti con gli Stati che
+non fanno parte della Conv. del 1976 sulla limitazione della responsabilità in materia di
+rivendicazioni marittime (RS 0.747.331.53 art. 17 n.4). Vedere la lista degli Stati
+partecipanti pubblicata qui appresso.
 3
 Art 1 cpv. 1 lett. a del DF del 1o dic. 1965 (RU 1966 993).
 4
@@ -172,7 +173,7 @@ tonnellaggio netto quel volume destinato alle macchine, sottratto dal tonnellagg
 
 per le altre navi, il tonnellaggio netto.
 
-Vedere anche il prot. del 21 dic. 1979 (RS 0.747.331.521).
+Vedere anche il Prot. del 21 dic. 1979 (RS 0.747.331.521).
 
 3
 
@@ -361,7 +362,7 @@ includendola, sotto forma adeguata, nella legislazione interna.
 
 Responsabilità dei proprietari di navi di mare
 
-Campo di applicazione dell’accordo il 10 febbraio 2005
+Campo d'applicazione il 12 febbraio 20087
 Stati partecipanti
 
 Ratifica
@@ -370,7 +371,8 @@ Dichiarazione di
 successione (S)
 
 Algeria
-Cina-Macaoa
+Cina
+Macaoa
 Congo (Kinshasa)
 Figi*
 Ghana*
@@ -379,7 +381,6 @@ Iran*
 Islanda*
 Israele*
 Libano
-Lussemburgo
 Madagascar
 Monaco*
 Paesi Bassi
@@ -388,13 +389,18 @@ Papua Nuova Guinea*
 Polonia
 Portogallo*
 Salomone, Isole*
-Singapore
 Siria
-Spagna*
 Svizzera
 Tonga*
 
 18 agosto
+
+1964 A
+
+31 maggio
+
+1968
+
 6 dicembre
 17 luglio
 22 agosto
@@ -404,11 +410,9 @@ Tonga*
 16 ottobre
 30 novembre
 23 dicembre
-18 febbraio
 13 luglio
 24 gennaio
 
-1964 A
 1999
 1967 A
 1972 S
@@ -418,11 +422,9 @@ Tonga*
 1968 A
 1967
 1994 A
-1991 A
 1965 A
 1977 A
 
-31 maggio
 20 dicembre
 31 maggio
 10 ottobre
@@ -432,11 +434,9 @@ Tonga*
 16 aprile
 31 maggio
 23 giugno
-18 maggio
 31 maggio
 24 luglio
 
-1968
 1999
 1968
 1970
@@ -446,7 +446,6 @@ Tonga*
 1969
 1968
 1995
-1991
 1968
 1977
 
@@ -455,9 +454,7 @@ Tonga*
 1° dicembre
 8 aprile
 17 settembre
-13 settembre
 10 luglio
-16 luglio
 21 gennaio
 13 giugno
 
@@ -466,9 +463,7 @@ Tonga*
 1972
 1968
 1981 S
-1977 S
 1972 A
-1959
 1966
 1978 A
 
@@ -477,9 +472,7 @@ Tonga*
 1° giugno
 8 ottobre
 7 luglio
-31 maggio
 10 gennaio
-31 maggio
 31 maggio
 13 dicembre
 
@@ -488,9 +481,7 @@ Tonga*
 1973
 1968
 1978
-1968
 1973
-1968
 1968
 1978
 
@@ -499,21 +490,25 @@ a
 
 Entrata in vigore
 
-Riserve e dichiarazioni, vedi qui appresso.
+Riserve e dichiarazioni. vedi qui appresso.
 Dal 23 set. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione
-d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una
-Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
-dichiarazione cinese del 6 dicembre 1999, la Convenzione è applicabile anche alla RAS Macao
-dal 20 dic. 1999.
+d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione
+amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione
+cinese del 6 dic. 1999, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999.
 
 Riserve e dichiarazioni
 Figi
 Il Governo delle Figi, ha ratificato la convenzione con le seguenti riserve:
 1.
 
+7
+
 Detto Governo esclude l’applicazione dell’articolo 1 paragrafo 1 lettera c
 della convenzione conformemente alle disposizioni di cui al paragrafo
 2 lettera a del protocollo di firma;
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.dfae.admin.ch/trattati).
 
 9
 
@@ -569,14 +564,8 @@ regolare nella propria legge nazionale il sistema di limitazione di responsabili
 dare effetto alla presente convenzione sia conferendole forza di legge, sia
 includendone appropriatamente le disposizioni nella legislazione interna.
 
-Isole Salomone
-Stesse riserve di quelle delle Figi, ossia le riserve enunciate al paragrafo 2 lettere a e b
-del protocollo di firma (RU 1973 701)
 Islanda
 Il Governo d’Islanda si riserva il diritto di:
-
-10
-
 1.
 
 regolare nella propria legge nazionale il sistema di limitazione di responsabilità applicabile alle navi inferiori a 300 tonnellate di stazza;
@@ -586,16 +575,19 @@ regolare nella propria legge nazionale il sistema di limitazione di responsabili
 dare effetto alla presente convenzione sia conferendole forza di legge, sia
 includendone appropriatamente le disposizioni nella legislazione interna.
 
+Israele
+Le stesse riserve del Ghana.
+
+10
+
 Responsabilità dei proprietari di navi di mare
 
 0.747.331.52
 
-Israele
-Le stesse riserve del Ghana
 Monaco
 Monaco ha formulato le tre riserve previste al paragrafo 2 a), b) e c) del Protocollo di
 firma.
-Papuasia-Nuova Guinea
+Papua Nuova Guinea
 a) Il Governo della Papuasia-Nuova Guinea esclude l’applicazione dell’articolo 1
 paragrafo 1 c).
 b) Il Governo della Papuasia-Nuova Guinea regolerà con disposizioni speciali della
@@ -603,9 +595,10 @@ legge nazionale il sistema di limitazione di responsabilità applicabile alle na
 meno di 300 tonnellate di stazza.
 c) Il Governo della Papuasia-Nuova Guinea renderà applicabile la presente convenzione includendone le disposizioni nella sua legislazione nazionale.
 Portogallo
-Le stesse riserve del Ghana
-Spagna
-Le stesse riserve del Ghana
+Le stesse riserve del Ghana.
+Salomone Isole
+Stesse riserve di quelle delle Figi, ossia le riserve enunciate al paragrafo 2 lettere a e b
+del protocollo di firma (RU 1973 701).
 Tonga
 Il governo di Tonga si riserva il diritto di:
 1.

@@ -4,8 +4,8 @@ sr: "0.747.331.52"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/1467_1517_1505"
 title: "Convention internationale du 10 octobre 1957 sur la limitation de la responsabilité des propriétaires de navires de mer (avec protocole de signature)"
 lang: "fr"
-version: "2005-02-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1467_1517_1505/20050210/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1467_1517_1505-20050210-fr-pdf-a.pdf"
+version: "2008-02-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1467_1517_1505/20080212/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1467_1517_1505-20080212-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 1er décembre 19652
 Instrument de ratification déposé par la Suisse le 21 janvier 1966
 Entrée en vigueur pour la Suisse le 31 mai 19683
 
-(Etat le 5 avril 2005)
+(Etat le 12 février 2008)
 
 Les Hautes Parties Contractantes,
 Ayant reconnu l’utilité de fixer d’un commun accord certaines règles uniformes
@@ -376,7 +376,7 @@ Réserve du droit de donner effet à la présente Convention, soit en lui donnan
 
 Limitation de la responsabilité des propriétaires de navires de mer
 
-Champ d’application le 10 février 2005
+Champ d’application le 12 février 20086
 Etats parties
 
 Ratification
@@ -384,11 +384,12 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Entrée en vigueur
+
 Algérie
 Chine
 Macaoa
 Congo (Kinshasa)
-Espagne*
 Fidji*
 Ghana*
 Inde*
@@ -396,7 +397,6 @@ Iran*
 Islande*
 Israël*
 Liban
-Luxembourg
 Madagascar
 Monaco*
 Papouasie-Nouvelle-Guinée*
@@ -405,7 +405,6 @@ Aruba
 Pologne
 Portugal*
 Salomon, Iles*
-Singapour
 Suisse
 Syrie
 Tonga*
@@ -420,7 +419,6 @@ Tonga*
 
 6 décembre
 17 juillet
-16 juillet
 22 août
 26 juillet
 1er juin
@@ -428,14 +426,12 @@ Tonga*
 16 octobre
 30 novembre
 23 décembre
-18 février
 13 juillet
 24 janvier
 14 mars
 
 1999
 1967 A
-1959
 1972 S
 1961 A
 1971
@@ -443,13 +439,11 @@ Tonga*
 1968 A
 1967
 1994 A
-1991 A
 1965 A
 1977 A
 1980 A
 
 20 décembre
-31 mai
 31 mai
 10 octobre
 31 mai
@@ -458,13 +452,11 @@ Tonga*
 16 avril
 31 mai
 23 juin
-18 mai
 31 mai
 24 juillet
 14 septembre
 
 1999
-1968
 1968
 1970
 1968
@@ -473,7 +465,6 @@ Tonga*
 1969
 1968
 1995
-1991
 1968
 1977
 1980
@@ -482,7 +473,6 @@ Tonga*
 1er décembre
 8 avril
 17 septembre
-13 septembre
 21 janvier
 10 juillet
 13 juin
@@ -491,7 +481,6 @@ Tonga*
 1972
 1968
 1981 S
-1977 S
 1966
 1972 A
 1978 A
@@ -501,7 +490,6 @@ Tonga*
 8 octobre
 7 juillet
 31 mai
-31 mai
 10 janvier
 13 décembre
 
@@ -510,14 +498,11 @@ Tonga*
 1968
 1978
 1968
-1968
 1973
 1978
 
 *
 a
-
-Entrée en vigueur
 
 Réserves et déclarations, voir ci-après.
 Du 23 sept. 1999 au 19 déc. 1999, la conv. était applicable à Macao sur la base d’une
@@ -526,6 +511,11 @@ devenue une Région administrative spéciale (RAS) de la République populaire d
 En vertu de la déclaration chinoise du 6 déc. 1999, la conv. est également applicable à la
 RAS Macao à partir du 20 déc. 1999.
 
+6
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+
 9
 
 0.747.331.52
@@ -533,24 +523,6 @@ RAS Macao à partir du 20 déc. 1999.
 Navigation
 
 Réserves et déclarations
-Espagne
-Le Gouvernement espagnol se réserve le droit:
-1.
-
-d’exclure du champ d’application de la convention les obligations et les responsabilités prévues par l’art. 1, par. 1, let. c;
-
-2.
-
-de régler par des dispositions particulières de sa loi nationale le système de
-limitation de responsabilité applicable aux propriétaires de navires de moins
-de 300 tonnes de jauge;
-
-3.
-
-de donner effet à la présente convention, soit en lui donnant force de loi, soit
-en incluant dans la législation nationale les dispositions de la convention
-sous une forme appropriée à cette législation.
-
 Fidji
 Le Gouvernement des Fidji a ratifié la convention sous les réserves suivantes:
 1.
@@ -573,9 +545,25 @@ telle, ne fait pas partie de la législation, mais que les dispositions appropri
 pour lui donner effet ont été incluses dans la législation nationale.
 
 Ghana
-Mêmes réserves que l’Espagne.
+Le Gouvernement ghanéen se réserve le droit:
+1.
+
+d’exclure du champ d’application de la convention les obligations et les responsabilités prévues par l’art. 1, par. 1, let. c;
+
+2.
+
+de régler par des dispositions particulières de sa loi nationale le système de
+limitation de responsabilité applicable aux propriétaires de navires de moins
+de 300 tonnes de jauge;
+
+3.
+
+de donner effet à la présente convention, soit en lui donnant force de loi, soit
+en incluant dans la législation nationale les dispositions de la convention
+sous une forme appropriée à cette législation.
+
 Inde
-Mêmes réserves que l’Espagne.
+Mêmes réserves que le Ghana.
 Iran
 En signant la convention, le Gouvernement de l’Iran s’est réservé le droit:
 
@@ -612,7 +600,7 @@ en incluant dans la législation nationale les dispositions de la présente
 convention sous une forme appropriée à cette législation.
 
 Israël
-Mêmes réserves que l’Espagne.
+Mêmes réserves que le Ghana.
 Monaco
 Monaco a formulé les trois réserves prévues au par. 2 a), b) et c) du Protocole de
 signature.
@@ -625,7 +613,7 @@ navires de moins de 300 tonneaux de jauge.
 c) Le Gouvernement de Papouasie-Nouvelle-Guinée donnera force de loi à la présente convention en incluant les dispositions de la présente convention dans la
 législation nationale de la Papouasie-Nouvelle-Guinée.
 Portugal
-Mêmes réserves que l’Espagne.
+Mêmes réserves que le Ghana.
 Iles Salomon
 Mêmes réserves que celles de la Grande-Bretagne, à savoir les réserves énoncées au
 par. 2, let. a et b, du protocole de signature (RO 1973 701).
