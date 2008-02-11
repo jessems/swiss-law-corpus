@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 05"
 title: "Loi sur la protection des monuments, de la nature et des sites"
 lang: "fr"
-version: "2007-01-27"
-source: "https://www.lexfind.ch/tolv/170594/fr"
+version: "2008-02-12"
+source: "https://www.lexfind.ch/tolv/170596/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30961"
 format: "pdf"
 ---
@@ -157,7 +157,8 @@ Art. 21(2) Garantie
 Les frais engagés par l'Etat, en application des articles 19, alinéa 3, et 20, alinéa 2, sont garantis par une hypothèque légale, conformément aux articles 836 du code civil et 80 de la loi
 d'application du code civil et du code des obligations, du 7 mai 1981.
 Art. 22 Participation financière de l'Etat
-1 L'Etat peut participer financièrement aux frais de conservation, d'entretien et de restauration des immeubles classés.
+1 L'Etat peut participer financièrement aux frais de conservation, d'entretien et de restauration des immeubles classés, inscrits à l'inventaire ou dont le maintien est imposé par un plan
+de site au sens des articles 35 et suivants de la présente loi ou en vertu d'autres prescriptions légales. (30)
 2 Les subsides alloués peuvent être réduits ou supprimés lorsque les travaux ont été exécutés de manière non conforme aux conditions prescrites.
 Art. 23 Délégation de compétence
 1 L'Etat peut confier, sous son contrôle, la conservation, l'entretien et la restauration d'immeubles classés aux communes, ainsi qu'à des personnes physiques ou morales poursuivant,
@@ -168,10 +169,11 @@ Section 5 Acquisition par les communes et l'Etat
 Art. 24(11) Droit de préemption
 1 La commune du lieu de situation, subsidiairement l'Etat, bénéficie d'un droit de préemption légal sur les immeubles classés lorsque leur propriétaire entend les aliéner à titre onéreux.
 Mention de ce droit est faite au registre foncier.
-Procédure – Avis
+Procédure - Avis
 
 2 Le propriétaire qui aliène à titre onéreux ou promet d'aliéner avec octroi d'un droit d'emption un immeuble classé, doit en aviser immédiatement la commune du lieu de situation et le
 Conseil d'Etat, au plus tard dès le dépôt de l'acte au registre foncier. Il leur communique simultanément une copie certifiée conforme de cet acte.
+
 Droit d'être entendu
 
 3 Lorsque la commune ou le Conseil d'Etat envisage d'exercer son droit de préemption, le préempteur doit interpeller préalablement le propriétaire et le tiers-acquéreur en leur faisant
@@ -270,8 +272,8 @@ i) tout acte ayant pour effet de modifier l'aspect, le caractère ou l'accessibi
 Contribution de remplacement
 
 3 Lorsque les circonstances le justifient, l'autorité compétente peut substituer aux conditions prévues une contribution de remplacement conformément à un tarif fixé par voie
-réglementaire.
 
+réglementaire.
 Art. 37 Economie agricole et forestière
 Le Conseil d'Etat tient compte, dans l'application de la présente loi, des besoins spécifiques de l'économie agricole et forestière.
 
@@ -364,16 +366,17 @@ Financement
 
 2 Ce fonds est alimenté par :
 a) un crédit annuel prévu au budget de l'Etat;
-b) des subventions, libéralités et autres prestations;
+b) des subventions, libéralités et autres prestations, notamment les subventions fédérales en matière de protection des monuments, de la nature et des sites, du paysage, ainsi
+que dans le domaine de l'archéologie, allouées directement à des projets individuels ou sur la base de conventions-programmes;(29)
 c) le produit des amendes prononcées et des contributions perçues en vertu de la présente loi.
 Gestion
 
 3 Le Conseil d'Etat fixe, par voie réglementaire, les modalités de gestion du fonds.
 
 Section 2(26) Subvention à la restauration de bâtiments
+
 Art. 42A(26) Buts
 Les dispositions de la présente section ont pour but d'encourager la restauration de bâtiments dignes d'intérêt au sens de l'article 42C, principalement à vocation d'habitation sous
-
 forme de subventions à fonds perdus.
 Art. 42B Crédit d'investissement (22)
 1 Un crédit de 20 000 000 F est ouvert au Conseil d'Etat au titre de subvention cantonale d'investissement pour encourager la restauration de bâtiments. (26)
@@ -399,10 +402,10 @@ Loi sur la gestion administrative et financière de l'Etat
 7 Le présent article est soumis aux dispositions de la loi sur la gestion administrative et financière de l'Etat, du 7 octobre 1993 .
 Art. 42C Bâtiments dignes d'intérêt(22)
 Par bâtiment présentant un intérêt sur le plan du patrimoine, il faut en principe entendre :
-– tout bâtiment classé, inscrit à l'inventaire, situé dans une zone protégée ou formant un ensemble protégé de la fin du XIX e siècle ou du début du XX e siècle, qui de ce fait doit
+- tout bâtiment classé, inscrit à l'inventaire, situé dans une zone protégée ou formant un ensemble protégé de la fin du XIX e siècle ou du début du XX e siècle, qui de ce fait doit
 être maintenu;
-– tout bâtiment dont le maintien est imposé par un plan d'affectation du sol, notamment un plan de site ou une autre mesure de protection du patrimoine;
-– à titre exceptionnel, d'autres bâtiments dont le maintien est recommandé par la commission des monuments, de la nature et des sites en raison de leur intérêt architectural ou
+- tout bâtiment dont le maintien est imposé par un plan d'affectation du sol, notamment un plan de site ou une autre mesure de protection du patrimoine;
+- à titre exceptionnel, d'autres bâtiments dont le maintien est recommandé par la commission des monuments, de la nature et des sites en raison de leur intérêt architectural ou
 historique.
 Art. 42D(26) Utilisation du crédit
 Le crédit est utilisé sous forme de subventions aux propriétaires d'immeubles.
@@ -460,8 +463,8 @@ a) l'exécution de travaux;
 b) la suspension de travaux;
 c) un mode particulier d'utilisation ou l'interdiction d'utiliser une installation ou une chose;
 d) la remise en état, la réparation, le remplacement et la modification d'une installation ou d'une chose;
-e) la suppression d'une installation ou d'une chose.
 
+e) la suppression d'une installation ou d'une chose.
 Art. 51 Procédure
 L'autorité compétente notifie aux intéressés, par lettre recommandée, les mesures qu'elle ordonne. Elle fixe un délai pour leur exécution, à moins qu'elle n'invoque l'urgence.
 Art. 52 Surveillance et accès
@@ -544,8 +547,8 @@ Art. 66 Dispositions réservées
 Les dispositions des lois et règlements fédéraux et cantonaux, ainsi que les droits des tiers sont réservés; aucune autorisation délivrée en vertu de la présente loi ne leur est opposable.
 Art. 67 Clause abrogatoire
 La loi pour la conservation des monuments et la protection des sites, du 19 juin 1920, est abrogée.
-Art. 68(21)
 
+Art. 68(21)
 Art. 69 Entrée en vigueur
 Le Conseil d'Etat fixe l'entrée en vigueur de la présente loi.
 
@@ -661,8 +664,12 @@ Entrée en vigueur
 04.08.2005
 
 17.11.2006
+21.09.2007
+13.12.2007
 
 27.01.2007
+01.01.2008
+12.02.2008
 
 Modifications et commentaires :
 a. ad 62/4b : FAO du 16.07.1976
@@ -713,7 +720,7 @@ n.t. : 10/3, 13/1
 n.t. : 7/2, 10/3, 62/3, 63;
 a. : 39A
 28. n.t. : 56/4
+29. n.t. : 42/2b
+30. n.t. : 22/1
 
 7/5-10) 7/4, 39;
-
-LÃ©gende: n. (nouveau), n.t. (nouvelle teneur), d. (dÃ©placement), a. (abrogation), d.t. (disposition transitoire).
