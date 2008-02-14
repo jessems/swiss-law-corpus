@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "260"
 title: "Gesetz über die Gerichtsorganisation"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/55614/de"
+version: "2008-02-15"
+source: "https://www.lexfind.ch/tolv/55615/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10480"
 format: "pdf"
 ---
@@ -607,6 +607,17 @@ Amtsdauer 1993–1997 unter Vorbehalt von Absatz 2 nach bisherigem Recht.
 
 dieser Zeit die Zahl der Mitglieder des Obergerichts oder eines Amtsgerichts zu erhöhen, fasst der Grosse
 Rat einen Beschluss gemäss § 17 Absatz 2.
+§ 40 67a
+
+Amtsdauer bei den Erneuerungswahlen in den Jahren 2008 und 2009
+
+Die Mitglieder, Ersatzmitglieder und der Präsident des Kriminalgerichtes, die Mitglieder, Ersatzmitglieder
+und Präsidenten der Amtsgerichte, die Mitglieder und der Präsident des Arbeitsgerichtes, die Mitglieder und
+der Präsident der Schlichtungsbehörde für Miete und Pacht und die Friedensrichter werden anlässlich der
+Erneuerungswahlen in den Jahren 2008 und 2009 für eine Amtsdauer von vier Jahren gewählt. Vorbehalten
+bleibt eine kürzere Amtsdauer, wenn sich im Zusammenhang mit der Umsetzung der neuen schweizerischen
+Prozessordnungen (Schweizerische Strafprozessordnung, Schweizerische Zivilprozessordnung) im Kanton
+Luzern Funktion oder Stellung der Amtsträgerinnen und -träger wesentlich ändert.
 Hauptteil «B. Zivilprozessordnung» (§§ 1–379) 68
 
 C. Schlusstitel
@@ -653,7 +664,6 @@ und urschriftlich ins Staatsarchiv niederzulegen.
 Luzern, 28. Januar 1913
 
 Namens des Grossen Rates
-
 Der Präsident: Dr. J. Schmid
 Die Sekretäre: J. Banz, Andr. Zimmermann
 
@@ -771,6 +781,7 @@ wieder eingefügt.
 66 Fassung gemäss Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002 (G
 2001 1).
 67 Eingefügt durch Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229).
+67a Eingefügt durch Änderung vom 3. Dezember 2007, in Kraft seit dem 15. Februar 2008 (G 2008 106).
 68 Aufgehoben durch Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229).
 69 Aufgehoben durch Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229).
 70 SRL Nr. 20
@@ -1346,10 +1357,13 @@ Titel vor § 37bis; § 37bis
 § 30
 
 G 2007 342
+G 2008 106
 
 § 29
+§ 40
 
 aufgehoben
+eingefügt
 
 36.
 37.
@@ -1361,6 +1375,7 @@ aufgehoben
 
 43.
 44.
+45.
 
 G über die Vereini- 15. 5. 06
 K 2006 1165
@@ -1368,6 +1383,9 @@ gung der Einwohnergemeinden Hohenrain und Lieli
 Änderung
 10. 9. 07
 K 2007 2468
+Änderung
+3. 12. 07
+K 2007 3413
 
 3
 
