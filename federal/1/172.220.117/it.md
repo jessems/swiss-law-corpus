@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/518"
 title: "Ordinanza del 26 settembre 2003 sui rapporti di lavoro del personale del Tribunale penale federale, del Tribunale amministrativo federale e del Tribunale federale dei brevetti (OPersT)"
 short: "OPersT"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/518/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-518-20070101-it-pdf-a.pdf"
+version: "2008-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/518/20080215/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-518-20080215-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 sui rapporti di lavoro del personale del Tribunale penale
 federale e del Tribunale amministrativo federale
 (OPersT)1
-del 26 settembre 2003 (Stato 27 settembre 2005)
+del 26 settembre 2003 (Stato 15 febbraio 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 37 della legge del 24 marzo 20002 sul personale federale,
@@ -121,17 +121,17 @@ funzioni e attribuiscono a ogni funzione una classe di stipendio. Applicano per
 analogia i criteri di valutazione giusta l’OPers12 e le direttive del DFF. Assicurano la
 coerenza della struttura salariale nel raffronto con il personale dell’amministrazione
 federale e coordinano la valutazione delle funzioni con il Tribunale federale.
-2 Se attribuiscono una funzione alla classe di stipendio 28 o a una superiore, il Tri-
+2 Se attribuiscono una funzione alla classe di stipendio 32 o a una superiore, il Tri-
 
 bunale penale federale o il Tribunale amministrativo federale chiedono dapprima
 l’approvazione della Delegazione delle finanze. Allegano alla domanda una perizia
-del DFF.
-
+del DFF.13
 8
 9
 10
 11
 12
+13
 
 2
 
@@ -140,11 +140,13 @@ RS 172.220.111.3
 Nuovo testo giusta il n. I dell’O del 7 set. 2005 (RU 2005 4595).
 Nuovo testo giusta il n. I dell’O del 7 set. 2005 (RU 2005 4595).
 RS 172.220.111.3
+Nuovo testo giusta il n. I dell’O del 14 dic. 2007, in vigore dal 15 feb. 2008
+(RU 2008 49).
 
 Rapporti di lavoro del personale del Tribunale penale federale
 e del Tribunale amministrativo federale
 
-Art. 813
+Art. 814
 
 172.220.117
 
@@ -152,7 +154,7 @@ Luogo di residenza
 
 Il Tribunale penale federale e il Tribunale amministrativo federale possono prevedere per singole categorie del personale l’obbligo di risiedere in un determinato luogo,
 sempre che questo sia necessario per motivi di servizio.
-Art. 914
+Art. 915
 
 Piano sociale
 
@@ -168,18 +170,18 @@ dal Consiglio federale e dal DFF in merito a questioni che riguardano il persona
 particolare le ristrutturazioni, sono garantite da informazioni tempestive ed esaustive
 nonché dall’opportunità di prendere posizione; se del caso sono condotte trattative.
 Il trattamento di questioni fondamentali va coordinato con il DFF.
-Art. 1115
+Art. 1116
 
 Comitato di seguito delle parti sociali
 
-Il comitato di seguito delle parti sociali giusta l’articolo 108 OPers16 non è competente per il Tribunale penale federale e il Tribunale amministrativo federale.
-Art. 1217
+Il comitato di seguito delle parti sociali giusta l’articolo 108 OPers17 non è competente per il Tribunale penale federale e il Tribunale amministrativo federale.
+Art. 1218
 Art. 13
 
 Modifica del diritto previgente
 
 La modifica del diritto previgente è disciplinata in allegato.
-Art. 13a18
+Art. 13a19
 
 Disposizioni transitorie della modifica del 7 settembre 2005
 
@@ -193,12 +195,12 @@ Servizi dei ricorsi non esiste una funzione analoga a quella messa a concorso. I
 collaboratori delle Commissioni di ricorso e dei Servizi dei ricorsi vengono contattati direttamente e invitati a candidarsi; vanno in ogni caso convocati per un colloquio
 di presentazione.
 
-13
 14
 15
 16
 17
 18
+19
 
 Nuovo testo giusta il n. I dell’O del 7 set. 2005 (RU 2005 4595).
 Nuovo testo giusta il n. I dell’O del 7 set. 2005 (RU 2005 4595).
@@ -219,7 +221,7 @@ missione di ricorso o da un Servizio dei ricorsi.
 3 Se il Tribunale amministrativo federale assume un collaboratore per una funzione
 
 inquadrata in una classe inferiore di stipendio, si applicano le disposizioni in materia
-di garanzia salariale ai sensi dell’articolo 52a capoversi 1 e 2 OPers19.
+di garanzia salariale ai sensi dell’articolo 52a capoversi 1 e 2 OPers20.
 Art. 14
 
 Entrata in vigore
@@ -229,7 +231,7 @@ Entrata in vigore
 2003.
 2 I numeri 6–8 dell’allegato entrano in vigore il 1° aprile 2004.
 
-19
+20
 
 4
 
@@ -246,36 +248,36 @@ Allegato
 Modifica del diritto previgente
 Le ordinanze qui appresso sono modificate come segue:
 
-1. Ordinanza dell’8 settembre 199920 relativa alle legge federale
+1. Ordinanza dell’8 settembre 199921 relativa alle legge federale
 sull’archiviazione
 Art. 7 cpv. 2
 ...
 
-2. Ordinanza quadro del 20 dicembre 200021 relativa alla legge sul
+2. Ordinanza quadro del 20 dicembre 200022 relativa alla legge sul
 personale federale
 Art. 4 cpv. 6
 ...
 
-3. Ordinanza del 17 ottobre 200122 sui collaboratori nominati per la
+3. Ordinanza del 17 ottobre 200123 sui collaboratori nominati per la
 durata della funzione
 Art. 1 cpv. 1 lett. e
 ...
 
-4. Ordinanza del 18 dicembre 200223 sull’assicurazione degli impiegati
+4. Ordinanza del 18 dicembre 200224 sull’assicurazione degli impiegati
 dell’Amministrazione federale nella Cassa pensioni della
 Confederazione PUBLICA
 Art. 1 cpv. 2 lett. b
 ...
 
-20
 21
 22
 23
+24
 
-RS 152.11. La modificazione qui appresso è stata inserita nell’O menzionata.
-RS 172.220.11. La modificazione qui appresso è stata inserita nell’O menzionata.
-RS 172.220.111.6. La modificazione qui appresso è stata inserita nell’O menzionata.
-RS 172.222.020. La modificazione qui appresso è stata inserita nell’O menzionata.
+RS 152.11. La modifica qui appresso è inserita nell’O menzionata.
+RS 172.220.11. La modifica qui appresso è inserita nell’O menzionata.
+RS 172.220.111.6. La modifica qui appresso è inserita nell’O menzionata.
+RS 172.222.020. La modifica qui appresso è inserita nell’O menzionata.
 
 5
 
@@ -283,17 +285,17 @@ RS 172.222.020. La modificazione qui appresso è stata inserita nell’O menzion
 
 Personale federale
 
-5. Ordinanza del 18 dicembre 200224 concernente il fondo di soccorso
+5. Ordinanza del 18 dicembre 200225 concernente il fondo di soccorso
 del personale federale
 Art. 3 lett. c
 ...
 
-6. Ordinanza del 25 novembre 197425 sulle tasse e spese nella procedura
+6. Ordinanza del 25 novembre 197426 sulle tasse e spese nella procedura
 penale amministrativa
 Art. 1 cpv. 3
 ...
 
-7. Ordinanza del 1° dicembre 199926 sul casellario giudiziale
+7. Ordinanza del 1° dicembre 199927 sul casellario giudiziale
 informatizzato
 Art. 2 lett. a
 ...
@@ -302,19 +304,19 @@ Art. 3 cpv. 2 lett. b
 Art. 20 cpv. 1
 ...
 
-8. Ordinanza del 24 febbraio 198227 sull’assistenza internazionale in
+8. Ordinanza del 24 febbraio 198228 sull’assistenza internazionale in
 materia penale
 Art. 4 cpv. 1
 ...
 
-24
 25
 26
 27
+28
 
 6
 
-RS 172.222.023. La modificazione qui appresso è stata inserita nell’O menzionata.
-RS 313.32. La modificazione qui appresso è stata inserita nell’O menzionata.
-RS 331. Le modificazioni qui appresso sono state inserite nell’O menzionata.
-RS 351.11. La modificazione qui appresso è stata inserita nell’O menzionata.
+RS 172.222.023. La modifica qui appresso è inserita nell’O menzionata.
+RS 313.32. La modifica qui appresso è inserita nell’O menzionata.
+RS 331. Le modifiche qui appresso sono inserite nell’O menzionata.
+RS 351.11. La modifica qui appresso è inserita nell’O menzionata.
