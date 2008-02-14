@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "200"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/56181/de"
+version: "2008-02-15"
+source: "https://www.lexfind.ch/tolv/56182/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10577"
 format: "pdf"
 ---
@@ -1036,9 +1036,14 @@ b. Organisation
 
 Präsidentin oder den Präsidenten, ein ständiges Mitglied und zwei Ersatzmitglieder.
 
-3 Das dritte Mitglied wird von Fall zu Fall von jener Gemeinde ernannt, in der das landwirtschaftliche
+3 Die Amtsdauer bei den Erneuerungswahlen im Jahr 2009 dauert vier Jahre. Vorbehalten bleibt eine kürzere
 
-Gewerbe oder Grundstück liegt. 17a
+Amtsdauer, wenn sich im Zusammenhang mit der Umsetzung des neuen schweizerischen Zivilprozessrechts
+im Kanton Luzern Funktion oder Stellung der Gewählten wesentlich ändert. 17a
+
+4 Das dritte Mitglied wird von Fall zu Fall von jener Gemeinde ernannt, in der das landwirtschaftliche
+
+Gewerbe oder Grundstück liegt. 17b , 17a
 § 80
 
 c. Verfahren
@@ -1312,6 +1317,7 @@ b. Gesetz betreffend die Belastungsgrenze für Schuldbriefe vom 7. März 1939 21
 c. Dekret betreffend die Einführung des schweizerischen Obligationenrechts vom 30. März 1911/18.
 Dezember 1936, vom 29. November 1937 22 ,
 d. Gesetz über die Gewährung von Ferien (Feriengesetz) vom 9. Mai 1972 23 .
+
 § 100
 
 Änderung von Erlassen
@@ -1448,6 +1454,7 @@ Hängige Verfahren
 Die Zuständigkeit der Instanz, bei welcher ein Verfahren im Zeitpunkt des Inkrafttretens dieses Gesetzes
 hängig ist, besteht nach bisherigem Recht fort. Der Weiterzug allfälliger Entscheide richtet sich nach der
 neuen Ordnung.
+
 § 110
 
 Vollzug
@@ -1486,7 +1493,9 @@ und 41 die Bezeichnung «Justiz-, Gemeinde und Kulturdepartement» durch «Justi
 15 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
 16 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
 17 SR 211.412.11. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-17a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+17a Gemäss Änderung des Gesetzes über die Gerichtsorganisation vom 3. Dezember 2007, in Kraft seit dem 15. Februar 2008 (G 2008
+106), wurde ein neuer Absatz 3 eingefügt und der bisherige Absatz 3 wurde zu Absatz 4.
+17b Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 18 SRL Nr. 626
 19 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde die Bezeichnung
 «Wirtschaftsdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
@@ -1495,10 +1504,10 @@ und 41 die Bezeichnung «Justiz-, Gemeinde und Kulturdepartement» durch «Justi
 22 G XII 142 (SRL Nr. 250)
 23 G XVIII 174 (SRL Nr. 859)
 24 Die Erlassänderungen, die der Grosse Rat am 20. November 2000 zusammen mit dem Einführungsgesetz zum Schweizerischen
+
 Zivilgesetzbuch beschlossen hat, bilden gemäss § 100 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der
 am 10. Februar 2001 in der Gesetzessammlung veröffentlicht wurde (G 2001 30). Bei der vorliegenden Ausgabe wird auf die Wiedergabe
 dieses Anhangs mit den Erlassänderungen verzichtet.
-
 25 SRL Nr. 20
 26 SRL Nr. 40
 27 SRL Nr. 209
@@ -1552,6 +1561,10 @@ Art der
 
 1.
 
+Geoinformationsgesetz
+Änderung
+Änderung
+
 8. 9. 03
 
 K 2003 2289
@@ -1561,13 +1574,6 @@ G 2003 321
 § 107
 
 geändert
-
-2.
-3.
-
-Geoinformationsgesetz
-Änderung
-Änderung
 
 24. 1. 05
 11. 9. 06
@@ -1581,21 +1587,31 @@ G 2006 316
 geändert
 geändert
 
-4.
-
-Änderung
-
 19. 3. 07
+3. 12. 07
 
 K 2007 740
+K 2007 3413
 
 G 2007 108
+G 2008 106
 
 §§ 6, 26
 § 5, Titel vor § 27,
 §§ 27, 43
 §§ 26, 79
+§ 79
+
+2.
+3.
+4.
+5.
+
+Änderung
+Gesetz über die
+Gerichtsorganisation, Änderung
 
 1
 
+geändert
 geändert
