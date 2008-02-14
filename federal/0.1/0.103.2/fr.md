@@ -4,8 +4,8 @@ sr: "0.103.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/750_750_750"
 title: "Pacte international du 16 décembre 1966 relatif aux droits civils et politiques"
 lang: "fr"
-version: "2007-05-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20070507/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20070507-fr-pdf-a.pdf"
+version: "2008-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20080215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20080215-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 13 décembre 19911
 Instrument d’adhésion déposé par la Suisse le 18 juin 1992
 Entré en vigueur pour la Suisse le 18 septembre 1992
 
-(Etat le 7 mai 2007)
+(Etat le 15 février 2008)
 
 Les Etats parties au présent Pacte,
 considérant que, conformément aux principes énoncés dans la Charte des Nations
@@ -881,7 +881,7 @@ certifiée conforme du présent Pacte à tous les Etats visés à l’art. 48.
 
 Droits de l’homme et libertés fondamentales
 
-Champ d’application le 22 décembre 20065
+Champ d’application le 15 février 20085
 Etats parties
 
 Ratification
@@ -898,7 +898,7 @@ Andorre
 Angola
 Argentine*
 Arménie
-Australie*
+Australie* **
 Autriche* **
 Azerbaïdjan
 Bahreïn
@@ -917,7 +917,7 @@ Burkina Faso
 Burundi
 Cambodge
 Cameroun
-Canada*
+Canada* **
 Cap-Vert
 Chili*
 Chine
@@ -1096,7 +1096,7 @@ Corée (Nord)
 Entrée en vigueur
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 0.103.2
 
@@ -1121,7 +1121,7 @@ El Salvador
 Equateur*
 Erythrée
 Espagne* **
-Estonie
+Estonie**
 Etats-Unis*
 Ethiopie
 Finlande* **
@@ -1138,7 +1138,7 @@ Guinée équatoriale
 Guyana*
 Haïti
 Honduras
-Hongrie*
+Hongrie* **
 Inde*
 Indonésie*
 Iran
@@ -1366,7 +1366,7 @@ Malte*
 Maroc
 Maurice
 Mauritanie*
-Mexique*
+Mexique* **
 Moldova
 Monaco*
 Mongolie*
@@ -1496,7 +1496,7 @@ Entrée en vigueur
 10 mars
 20 février
 18 novembre
-17 septembre
+17 novembre
 23 mars
 22 mars
 19 décembre

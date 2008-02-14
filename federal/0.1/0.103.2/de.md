@@ -4,8 +4,8 @@ sr: "0.103.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/750_750_750"
 title: "Internationaler Pakt vom 16. Dezember 1966 über bürgerliche und politische Rechte"
 lang: "de"
-version: "2007-05-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20070507/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20070507-de-pdf-a.pdf"
+version: "2008-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20080215/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20080215-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Dezember 19912
 Schweizerische Beitrittsurkunde hinterlegt am 18. Juni 1992
 In Kraft getreten für die Schweiz am 18. September 1992
 
-(Stand am 7. Mai 2007)
+(Stand am 15. Februar 2008)
 
 Die Vertragsstaaten dieses Paktes,
 in der Erwägung, dass nach den in der Charta der Vereinten Nationen3 verkündeten
@@ -36,8 +36,7 @@ seine wirtschaftlichen, sozialen und kulturellen Rechte geniessen kann,
 in der Erwägung, dass die Charta der Vereinten Nationen die Staaten verpflichtet,
 die allgemeine und wirksame Achtung der Rechte und Freiheiten des Menschen zu
 fördern,
-im Hinblick darauf, dass der einzelne gegenüber seinen Mitmenschen und der
-Gemeinschaft, der er angehört, Pflichten hat und gehalten ist, für die Förderung und
+im Hinblick darauf, dass der einzelne gegenüber seinen Mitmenschen und der Gemeinschaft, der er angehört, Pflichten hat und gehalten ist, für die Förderung und
 Achtung der in diesem Pakt anerkannten Rechte einzutreten,
 vereinbaren folgende Artikel:
 
@@ -136,8 +135,7 @@ Teil III
 Art. 6
 (1) Jeder Mensch hat ein angeborenes Recht auf Leben. Dieses Recht ist gesetzlich
 zu schützen. Niemand darf willkürlich seines Lebens beraubt werden.
-(2) In Staaten, in denen die Todesstrafe nicht abgeschafft worden ist, darf ein
-Todesurteil nur für schwerste Verbrechen auf Grund von Gesetzen verhängt werden,
+(2) In Staaten, in denen die Todesstrafe nicht abgeschafft worden ist, darf ein Todesurteil nur für schwerste Verbrechen auf Grund von Gesetzen verhängt werden,
 die zur Zeit der Begehung der Tat in Kraft waren und die den Bestimmungen dieses
 Paktes und der Konvention über die Verhütung und Bestrafung des Völkermordes
 nicht widersprechen. Diese Strafe darf nur auf Grund eines von einem zuständigen
@@ -161,8 +159,7 @@ kann in allen Fällen gewährt werden.
 vollstreckt werden.
 (6) Keine Bestimmung dieses Artikels darf herangezogen werden, um die Abschaffung der Todesstrafe durch einen Vertragsstaat zu verzögern oder zu verhindern.
 Art. 7
-Niemand darf der Folter oder grausamer, unmenschlicher oder erniedrigender
-Behandlung oder Strafe unterworfen werden. Insbesondere darf niemand ohne seine
+Niemand darf der Folter oder grausamer, unmenschlicher oder erniedrigender Behandlung oder Strafe unterworfen werden. Insbesondere darf niemand ohne seine
 freiwillige Zustimmung medizinischen oder wissenschaftlichen Versuchen unterworfen werden.
 Art. 8
 (1) Niemand darf in Sklaverei gehalten werden; Sklaverei und Sklavenhandel in
@@ -401,11 +398,8 @@ Diskriminierung, Feindseligkeit oder Gewalt aufgestachelt wird, wird durch Geset
 verboten.
 Art. 21
 Das Recht, sich friedlich zu versammeln, wird anerkannt. Die Ausübung dieses
-Rechts darf keinen anderen als den gesetzlich vorgesehenen Einschränkungen
-unterworfen werden, die in einer demokratischen Gesellschaft im Interesse der
-nationalen oder der öffentlichen Sicherheit, der öffentlichen Ordnung (ordre public),
-zum Schutz der Volksgesundheit, der öffentlichen Sittlichkeit oder zum Schutz der
-Rechte und Freiheiten anderer notwendig sind.
+Rechts darf keinen anderen als den gesetzlich vorgesehenen Einschränkungen unterworfen werden, die in einer demokratischen Gesellschaft im Interesse der nationalen oder der öffentlichen Sicherheit, der öffentlichen Ordnung (ordre public), zum
+Schutz der Volksgesundheit, der öffentlichen Sittlichkeit oder zum Schutz der Rechte und Freiheiten anderer notwendig sind.
 Art. 22
 (1) Jedermann hat das Recht, sich frei mit anderen zusammenzuschliessen sowie
 zum Schutz seiner Interessen Gewerkschaften zu bilden und ihnen beizutreten.
@@ -465,10 +459,9 @@ unter allgemeinen Gesichtspunkten der Gleichheit zu öffentlichen Ämtern
 seines Landes Zugang zu haben.
 
 Art. 26
-Alle Menschen sind vor dem Gesetz gleich und haben ohne Diskriminierung
-Anspruch auf gleichen Schutz durch das Gesetz. In dieser Hinsicht hat das Gesetz
-jede Diskriminierung zu verbieten und allen Menschen gegen jede Diskriminierung,
-wie insbesondere wegen der Rasse, der Hautfarbe, des Geschlechts, der Sprache, der
+Alle Menschen sind vor dem Gesetz gleich und haben ohne Diskriminierung Anspruch auf gleichen Schutz durch das Gesetz. In dieser Hinsicht hat das Gesetz jede
+Diskriminierung zu verbieten und allen Menschen gegen jede Diskriminierung, wie
+insbesondere wegen der Rasse, der Hautfarbe, des Geschlechts, der Sprache, der
 Religion, der politischen oder sonstigen Anschauung, der nationalen oder sozialen
 Herkunft, des Vermögens, der Geburt oder des sonstigen Status, gleichen und wirksamen Schutz zu gewährleisten.
 Art. 27
@@ -489,8 +482,7 @@ bezeichnet) errichtet. Er besteht aus achtzehn Mitgliedern und nimmt die nachste
 (2) Der Ausschuss setzt sich aus Staatsangehörigen der Vertragsstaaten zusammen,
 die Persönlichkeiten von hohem sittlichen Ansehen und anerkannter Sachkenntnis
 auf dem Gebiet der Menschenrechte sind, wobei die Zweckmässigkeit der Beteiligung von Personen mit juristischer Erfahrung zu berücksichtigen ist.
-(3) Die Mitglieder des Ausschusses werden in ihrer persönlichen Eigenschaft
-gewählt und sind in dieser Eigenschaft tätig.
+(3) Die Mitglieder des Ausschusses werden in ihrer persönlichen Eigenschaft gewählt und sind in dieser Eigenschaft tätig.
 Art. 29
 (1) Die Mitglieder des Ausschusses werden in geheimer Wahl aus einer Liste von
 Personen gewählt, die die in Artikel 28 vorgeschriebenen Anforderungen erfüllen
@@ -630,20 +622,18 @@ abgegeben hat. Auf Mitteilungen, die auf Grund dieses Artikels eingehen, ist fol
 
 a)
 
-Ist ein Vertragsstaat der Auffassung, dass ein anderer Vertragsstaat die
-Bestimmungen dieses Paktes nicht durchführt, so kann er den anderen Staat
-durch eine schriftliche Mitteilung darauf hinweisen. Innerhalb von drei
-Monaten nach Zugang der Mitteilung hat der Empfangsstaat dem Staat, der
-die Mitteilung übersandt hat, in Bezug auf die Sache eine schriftliche Erklärung oder sonstige Stellungnahme zukommen zu lassen, die, soweit es möglich und angebracht ist, einen Hinweis auf die in der Sache durchgeführten,
-anhängigen oder zur Verfügung stehenden innerstaatlichen Verfahren und
+Ist ein Vertragsstaat der Auffassung, dass ein anderer Vertragsstaat die Bestimmungen dieses Paktes nicht durchführt, so kann er den anderen Staat
+durch eine schriftliche Mitteilung darauf hinweisen. Innerhalb von drei Monaten nach Zugang der Mitteilung hat der Empfangsstaat dem Staat, der die
+Mitteilung übersandt hat, in Bezug auf die Sache eine schriftliche Erklärung
+oder sonstige Stellungnahme zukommen zu lassen, die, soweit es möglich
+und angebracht ist, einen Hinweis auf die in der Sache durchgeführten, anhängigen oder zur Verfügung stehenden innerstaatlichen Verfahren und
 Rechtsbehelfe enthalten soll.
 
 b)
 
-Wird die Sache nicht innerhalb von sechs Monaten nach Eingang der einleitenden Mitteilung bei dem Empfangsstaat zur Zufriedenheit der beiden
-beteiligten Vertragsstaaten geregelt, so hat jeder der beiden Staaten das
-Recht, die Sache dem Ausschuss zu unterbreiten, indem er diesem und dem
-anderen Staat eine entsprechende Mitteilung macht.
+Wird die Sache nicht innerhalb von sechs Monaten nach Eingang der einleitenden Mitteilung bei dem Empfangsstaat zur Zufriedenheit der beiden beteiligten Vertragsstaaten geregelt, so hat jeder der beiden Staaten das Recht,
+die Sache dem Ausschuss zu unterbreiten, indem er diesem und dem anderen
+Staat eine entsprechende Mitteilung macht.
 
 c)
 
@@ -694,8 +684,7 @@ In jedem Falle wird der Bericht den beteiligten Vertragsstaaten übermittelt.
 Erklärungen nach Absatz 1 abgegeben haben. Diese Erklärungen werden von den
 Vertragsstaaten beim Generalsekretär der Vereinten Nationen hinterlegt, der den
 anderen Vertragsstaaten Abschriften davon übermittelt. Eine Erklärung kann jederzeit durch eine an den Generalsekretär gerichtete Notifikation zurückgenommen
-werden. Eine solche Zurücknahme berührt nicht die Prüfung einer Sache, die
-Gegenstand einer auf Grund dieses Artikels bereits vorgenommenen Mitteilung ist;
+werden. Eine solche Zurücknahme berührt nicht die Prüfung einer Sache, die Gegenstand einer auf Grund dieses Artikels bereits vorgenommenen Mitteilung ist;
 nach Eingang der Notifikation über die Zurücknahme der Erklärung beim Generalsekretär wird keine weitere Mitteilung eines Vertragsstaates entgegengenommen, es
 sei denn, dass der betroffene Vertragsstaat eine neue Erklärung abgegeben hat.
 Art. 42
@@ -710,13 +699,14 @@ einsetzen. Die Kommission stellt den beteiligten Vertragsstaaten ihre guten
 
 Menschenrechte und Grundfreiheiten
 
-Dienste zur Verfügung, um auf der Grundlage der Achtung dieses Paktes
-eine gütliche Regelung der Sache herbeizuführen.
+Dienste zur Verfügung, um auf der Grundlage der Achtung dieses Paktes eine gütliche Regelung der Sache herbeizuführen.
 b)
 
 Die Kommission besteht aus fünf mit Einverständnis der beteiligten Vertragsstaaten ernannten Personen. Können sich die beteiligten Vertragsstaaten
-nicht innerhalb von drei Monaten über die vollständige oder teilweise
-Zusammensetzung der Kommission einigen, so wählt der Ausschuss aus seiner Mitte die Kommissionsmitglieder, über die keine Einigung erzielt worden ist, in geheimer Abstimmung mit einer Mehrheit von zwei Dritteln seiner Mitglieder.
+nicht innerhalb von drei Monaten über die vollständige oder teilweise Zusammensetzung der Kommission einigen, so wählt der Ausschuss aus seiner
+Mitte die Kommissionsmitglieder, über die keine Einigung erzielt worden
+ist, in geheimer Abstimmung mit einer Mehrheit von zwei Dritteln seiner
+Mitglieder.
 
 (2) Die Mitglieder der Kommission sind in ihrer persönlichen Eigenschaft tätig. Sie
 dürfen nicht Staatsangehörige der beteiligten Vertragsstaaten, eines Nichtvertragsstaates oder eines Vertragsstaates sein, der eine Erklärung gemäss Artikel 41 nicht
@@ -749,8 +739,7 @@ c)
 
 wenn eine Regelung im Sinne von Buchstabe b nicht erzielt worden ist,
 nimmt die Kommission in ihren Bericht ihre Feststellungen zu allen für den
-Streit zwischen den beteiligten Vertragsstaaten erheblichen Sachfragen
-sowie ihre Ansichten über Möglichkeiten einer gütlichen Regelung auf. Der
+Streit zwischen den beteiligten Vertragsstaaten erheblichen Sachfragen sowie ihre Ansichten über Möglichkeiten einer gütlichen Regelung auf. Der
 Bericht enthält auch die schriftlichen Stellungnahmen der beteiligten Vertragsstaaten und ein Protokoll über ihre mündlichen Stellungnahmen;
 
 Bürgerliche und politische Rechte
@@ -785,8 +774,9 @@ Der Ausschuss legt der Generalversammlung der Vereinten Nationen auf dem Wege
 Teil V
 Art. 46
 Keine Bestimmung dieses Paktes ist so auszulegen, dass sie die Bestimmungen der
-Charta der Vereinten Nationen und der Satzungen der Sonderorganisationen
-beschränkt, in denen die jeweiligen Aufgaben der verschiedenen Organe der Vereinten Nationen und der Sonderorganisationen hinsichtlich der in diesem Pakt behandelten Fragen geregelt sind.
+Charta der Vereinten Nationen und der Satzungen der Sonderorganisationen beschränkt, in denen die jeweiligen Aufgaben der verschiedenen Organe der Vereinten
+Nationen und der Sonderorganisationen hinsichtlich der in diesem Pakt behandelten
+Fragen geregelt sind.
 
 17
 
@@ -867,7 +857,7 @@ bezeichneten Staaten beglaubigte Abschriften dieses Paktes.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich am 22. Dezember 20066
+Geltungsbereich am 15. Februar 20086
 Vertragsstaaten
 
 Ratifikation
@@ -888,7 +878,7 @@ Argentinien*
 Armenien
 Aserbaidschan
 Äthiopien
-Australien*
+Australien* **
 Bahrain
 Bangladesch*
 Barbados*
@@ -1049,7 +1039,7 @@ El Salvador
 20
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+EDA (http://www.eda.admin.ch/vertraege).
 
 0.103.2
 
@@ -1065,7 +1055,7 @@ Nachfolgeerklärung
 Inkrafttreten
 
 Eritrea
-Estland
+Estland**
 Finnland* **
 Frankreich* **
 Gabun
@@ -1093,7 +1083,7 @@ Jemen*
 Jordanien
 Kambodscha
 Kamerun
-Kanada*
+Kanada* **
 Kap Verde
 Kasachstan
 Kenia
@@ -1296,7 +1286,7 @@ Marokko
 Mauretanien*
 Mauritius
 Mazedonien
-Mexiko*
+Mexiko* **
 Moldau
 Monaco*
 Mongolei*
@@ -1419,7 +1409,7 @@ Schweden* **
 2005
 23. März
 1976
-17. September 1991
+17. November 1991
 23. Juni
 1981
 26. April
@@ -1521,7 +1511,7 @@ Turkmenistan
 Türkei*
 Uganda
 Ukraine*
-Ungarn*
+Ungarn* **
 Uruguay
 Usbekistan
 Venezuela*
