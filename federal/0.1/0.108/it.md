@@ -4,8 +4,8 @@ sr: "0.108"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/239"
 title: "Convenzione del 18 dicembre 1979 sull'eliminazione di ogni forma di discriminazione nei confronti della donna"
 lang: "it"
-version: "2007-02-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/239/20070219/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-239-20070219-it-pdf-a.pdf"
+version: "2008-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/239/20080215/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-239-20080215-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 4 ottobre 19962
 Ratificata dalla Svizzera con strumento depositato il 27 marzo 1997
 Entrata in vigore per la Svizzera il 26 aprile 1997
 
-(Stato 19 febbraio 2007)
+(Stato 15 febbraio 2008)
 
 Gli Stati parte della presente Convenzione,
 Visto lo Statuto delle Nazioni Unite3 che riafferma la fede nei diritti fondamentali
@@ -37,14 +37,14 @@ tutti i diritti economici, sociali, culturali, civili e politici,
 Considerate le convenzioni internazionali concluse sotto l’egida dell’Organizzazione
 delle Nazioni Unite e degli Istituti specializzati al fine di promuovere l’uguaglianza
 dei diritti dell’uomo e della donna,
-Tenute altresì presenti le risoluzioni, dichiarazioni e raccomandazioni adottate
-dall’Organizzazione delle Nazioni Unite e dagli Istituti specializzati al fine di promuovere l’uguaglianza dei diritti dell’uomo e della donna,
+Tenute altresì presenti le risoluzioni, dichiarazioni e raccomandazioni adottate dall’Organizzazione delle Nazioni Unite e dagli Istituti specializzati al fine di promuovere l’uguaglianza dei diritti dell’uomo e della donna,
 Preoccupati tuttavia di constatare che nonostante l’esistenza di tali strumenti le
 donne continuano ad essere oggetto di gravi discriminazioni,
-Ricordando che la discriminazione nei confronti della donna viola i principi
-dell’eguaglianza dei diritti e del rispetto della dignità umana, ostacola la partecipazione della donna, alle stesse condizioni dell’uomo, alla vita politica, sociale, economica e culturale del suo Paese, rende più difficoltosa la crescita del benessere
-della società e della famiglia ed impedisce alle donne di servire il loro Paese e
-l’umanità tutta nella misura delle loro possibilità,
+Ricordando che la discriminazione nei confronti della donna viola i principi dell’eguaglianza dei diritti e del rispetto della dignità umana, ostacola la partecipazione
+della donna, alle stesse condizioni dell’uomo, alla vita politica, sociale, economica e
+culturale del suo Paese, rende più difficoltosa la crescita del benessere della società e
+della famiglia ed impedisce alle donne di servire il loro Paese e l’umanità tutta nella
+misura delle loro possibilità,
 
 RU 1999 1579; FF 1995 IV 809
 1
@@ -61,13 +61,16 @@ RS 0.103.1/.2
 
 0.108
 
-Diritti dell'uomo e libertà fondamentali
+Diritti dell’uomo e libertà fondamentali
 
 Preoccupati del fatto che, nelle zone di povertà le donne non accedono che in misura
 minima agli alimenti, ai servizi medici, all’educazione, alla formazione, alle possibilità di impiego ed alla soddisfazione di altre necessità,
 Convinti che l’instaurazione di un nuovo ordine economico internazionale basato
 sull’equità e sulla giustizia contribuirà in maniera significativa a promuovere l’uguaglianza tra l’uomo e la donna,
-Sottolineando che l’eliminazione dell’apartheid, di ogni forma di razzismo, di discriminazione razziale, di colonialismo, di neo-colonialismo, d’aggressione, d’occupazione e dominio straniero o ingerenza negli affari interni degli Stati è indispensabile perché uomini e donne possano pienamente godere dei loro diritti,
+Sottolineando che l’eliminazione dell’apartheid, di ogni forma di razzismo, di
+discriminazione razziale, di colonialismo, di neo-colonialismo, d’aggressione,
+d’occupazione e dominio straniero o ingerenza negli affari interni degli Stati è
+indispensabile perché uomini e donne possano pienamente godere dei loro diritti,
 Affermando che il rafforzamento della pace e della sicurezza internazionali, l’attenuarsi della tensione internazionale, la cooperazione tra tutti gli Stati, indipendentemente dai loro sistemi sociali ed economici, il disarmo generale e completo e, in
 particolare, il disarmo nucleare sotto controllo internazionale rigoroso ed efficace,
 l’affermazione dei principi della giustizia, dell’uguaglianza e del reciproco interesse
@@ -94,7 +97,7 @@ Convengono quanto segue:
 
 2
 
-Eliminazione di ogni forma di discriminazione nei confronti della donna - Conv.
+Eliminazione di ogni forma di discriminazione nei confronti della donna – Conv.
 
 0.108
 
@@ -154,10 +157,9 @@ fine di assicurare il pieno sviluppo ed il progresso delle donne, e garantire lo
 
 0.108
 
-Diritti dell'uomo e libertà fondamentali
+Diritti dell’uomo e libertà fondamentali
 
-una base di piena parità con gli uomini, l’esercizio e il godimento dei diritti
-dell’uomo e delle libertà fondamentali.
+una base di piena parità con gli uomini, l’esercizio e il godimento dei diritti dell’uomo e delle libertà fondamentali.
 Art. 4
 1. L’adozione, da parte degli Stati, di misure temporanee speciali, tendenti ad accelerare il processo di instaurazione di fatto dell’eguaglianza tra gli uomini e le donne
 non è considerato atto discriminatorio, secondo la definizione della presente Convenzione, ma non deve assolutamente dar luogo al permanere di norme ineguali o
@@ -196,7 +198,7 @@ a)
 
 di votare in tutte le elezioni ed in tutti i referendum pubblici e di essere eleggibili in tutti gli organi pubblicamente eletti;
 
-Eliminazione di ogni forma di discriminazione nei confronti della donna - Conv.
+Eliminazione di ogni forma di discriminazione nei confronti della donna – Conv.
 
 0.108
 
@@ -212,9 +214,7 @@ occupano della vita pubblica e politica del Paese.
 
 Art. 8
 Gli Stati parte prendono ogni misura adeguata affinché le donne, in condizione di
-parità con gli uomini e senza discriminazione alcuna, abbiano la possibilità di
-rappresentare i loro governi a livello internazionale e di partecipare ai lavori delle
-organizzazioni internazionali.
+parità con gli uomini e senza discriminazione alcuna, abbiano la possibilità di rappresentare i loro governi a livello internazionale e di partecipare ai lavori delle organizzazioni internazionali.
 Art. 9
 1. Gli Stati parte accordano alle donne diritti uguali a quelli degli uomini in materia
 di acquisto, mutamento e conservazione della cittadinanza. In particolare, garantiscono che né il matrimonio con uno straniero, né il mutamento di cittadinanza del
@@ -252,7 +252,7 @@ metodi pedagogici in conformità;
 
 0.108
 
-Diritti dell'uomo e libertà fondamentali
+Diritti dell’uomo e libertà fondamentali
 
 d)
 
@@ -293,11 +293,8 @@ il diritto ad usufruire delle medesime opportunità di impiego, inclusa l’adoz
 
 c)
 
-il diritto alla libera scelta della professione e dell’impiego, il diritto alla
-promozione, alla stabilità dell’impiego ed a tutte le prestazioni e condizioni
-di lavoro, il diritto alla formazione professionale ed all’aggiornamento,
-compreso l’apprendistato, il perfezionamento professionale e la formazione
-permanente;
+il diritto alla libera scelta della professione e dell’impiego, il diritto alla promozione, alla stabilità dell’impiego ed a tutte le prestazioni e condizioni di
+lavoro, il diritto alla formazione professionale ed all’aggiornamento, compreso l’apprendistato, il perfezionamento professionale e la formazione permanente;
 
 d)
 
@@ -313,8 +310,9 @@ f)
 il diritto alla tutela della salute ed alla sicurezza delle condizioni di lavoro,
 inclusa la tutela della funzione riproduttiva.
 
-2. Per prevenire la discriminazione nei confronti delle donne a causa del loro matrimonio o della loro maternità e garantire il loro diritto effettivo al lavoro, gli Stati
-parte si impegnano a prendere misure appropriate tendenti a:
+2. Per prevenire la discriminazione nei confronti delle donne a causa del loro
+matrimonio o della loro maternità e garantire il loro diritto effettivo al lavoro, gli
+Stati parte si impegnano a prendere misure appropriate tendenti a:
 a)
 
 6
@@ -323,7 +321,7 @@ proibire, sotto pena di sanzione, il licenziamento per causa di gravidanza o di
 congedo di maternità e la discriminazione nei licenziamenti fondata sullo
 stato matrimoniale;
 
-Eliminazione di ogni forma di discriminazione nei confronti della donna - Conv.
+Eliminazione di ogni forma di discriminazione nei confronti della donna – Conv.
 
 0.108
 
@@ -340,7 +338,8 @@ l’istituzione e lo sviluppo di una rete di asili-nido;
 
 d)
 
-assicurare una protezione speciale alle donne incinte per le quali è stato dimostrato che il lavoro è nocivo.
+assicurare una protezione speciale alle donne incinte per le quali è stato
+dimostrato che il lavoro è nocivo.
 
 3. Le leggi di tutela della donna, nei settori considerati dal presente articolo, saranno
 riviste periodicamente in funzione delle conoscenze scientifiche e tecniche e saranno
@@ -376,14 +375,15 @@ Art. 14
 delle zone rurali e del ruolo importante che queste donne hanno per la sopravvivenza
 economica delle loro famiglie, particolarmente grazie al loro lavoro nei settori non
 monetari dell’economia, e prendono ogni misura adeguata per garantire l’applicazione delle disposizioni della presente Convenzione alle donne delle zone rurali.
-2. Gli Stati parte prendono ogni misura adeguata per eliminare la discriminazione
-nei confronti delle donne nelle zone rurali al fine di assicurare, su base di parità tra
+
 7
 
 0.108
 
-Diritti dell'uomo e libertà fondamentali
+Diritti dell’uomo e libertà fondamentali
 
+2. Gli Stati parte prendono ogni misura adeguata per eliminare la discriminazione
+nei confronti delle donne nelle zone rurali al fine di assicurare, su base di parità tra
 uomo e donna, la loro partecipazione allo sviluppo rurale ed ai suoi benefici, in particolare garantendo loro il diritto:
 a)
 
@@ -437,7 +437,7 @@ di scegliere la propria residenza ed il domicilio.
 
 8
 
-Eliminazione di ogni forma di discriminazione nei confronti della donna - Conv.
+Eliminazione di ogni forma di discriminazione nei confronti della donna – Conv.
 
 0.108
 
@@ -479,7 +479,8 @@ preminente;
 
 g)
 
-gli stessi diritti personali al marito e alla moglie, compresa la scelta del cognome, di una professione o di un’occupazione;
+gli stessi diritti personali al marito e alla moglie, compresa la scelta del
+cognome, di una professione o di un’occupazione;
 
 h)
 
@@ -493,9 +494,7 @@ misure necessarie, comprese le disposizioni legislative, saranno prese al fine d
 Parte quinta
 Art. 17
 1. Al fine di esaminare i progressi realizzati nell’applicazione della presente Convenzione, viene istituito un Comitato per l’eliminazione della discriminazione nei
-confronti della donna (qui di seguito detto il Comitato) composto, al momento
-dell’entrata in vigore della Convenzione, di 18, e dopo la ratifica o l’adesione del
-trentacinquesimo Stato parte, di 23 esperti di alta autorità morale ed eminentemente
+confronti della donna (qui di seguito detto il Comitato) composto, al momento dell’entrata in vigore della Convenzione, di 18, e dopo la ratifica o l’adesione del trentacinquesimo Stato parte, di 23 esperti di alta autorità morale ed eminentemente
 competenti nel campo nel quale si applica la presente Convenzione, eletto dagli Stati
 parte tra i loro cittadini e che siederanno a titolo personale, tenendo conto del principio di un’equa ripartizione geografica e della rappresentatività delle diverse forme
 di cultura e dei principali sistemi giuridici.
@@ -504,7 +503,7 @@ di cultura e dei principali sistemi giuridici.
 
 0.108
 
-Diritti dell'uomo e libertà fondamentali
+Diritti dell’uomo e libertà fondamentali
 
 2. I membri del Comitato sono eletti a scrutinio segreto su una lista di candidati
 designati dagli Stati parte. Ciascuno Stato parte può designare un candidato scelto
@@ -549,7 +548,7 @@ b)
 
 quindi ogni quattro anni, ovvero su richiesta del Comitato.
 
-Eliminazione di ogni forma di discriminazione nei confronti della donna - Conv.
+Eliminazione di ogni forma di discriminazione nei confronti della donna – Conv.
 
 0.108
 
@@ -573,8 +572,7 @@ dalle osservazioni degli Stati parte.
 Commissione della condizione della donna.
 Art. 22
 Gli Istituti specializzati hanno diritto di essere rappresentati in occasione dell’esame
-dell’applicazione di ogni disposizione della presente Convenzione che rientri
-nell’ambito delle loro competenze. Il Comitato può invitare gli Istituti specializzati a
+dell’applicazione di ogni disposizione della presente Convenzione che rientri nell’ambito delle loro competenze. Il Comitato può invitare gli Istituti specializzati a
 presentare dei rapporti sull’applicazione della Convenzione nei campi che rientrano
 nell’ambito delle loro attività.
 
@@ -594,7 +592,7 @@ Stato.
 
 0.108
 
-Diritti dell'uomo e libertà fondamentali
+Diritti dell’uomo e libertà fondamentali
 
 Art. 24
 Gli Stati parte si impegnano ad adottare ogni misura necessaria, sul piano nazionale,
@@ -629,7 +627,7 @@ indirizzata al Segretario generale dell’Organizzazione delle Nazioni Unite, ch
 
 12
 
-Eliminazione di ogni forma di discriminazione nei confronti della donna - Conv.
+Eliminazione di ogni forma di discriminazione nei confronti della donna – Conv.
 
 0.108
 
@@ -637,8 +635,7 @@ Art. 29
 1. Ogni controversia tra due o più Stati parte concernente l’interpretazione o l’applicazione della presente Convenzione, che non sia regolata per via negoziale, sarà
 sottoposta ad arbitrato, a richiesta di una delle parti. Se nei sei mesi che seguono la
 data della domanda di arbitrato le parti non giungono ad un accordo sull’organizzazione dell’arbitrato, una qualsiasi delle parti può sottoporre la controversia
-alla Corte Internazionale di Giustizia, depositando una richiesta conforme allo
-Statuto della Corte.
+alla Corte Internazionale di Giustizia, depositando una richiesta conforme allo Statuto della Corte.
 2. Ogni Stato parte potrà dichiarare, al momento della firma, della ratifica o
 dell’adesione alla presente Convenzione, che non si considera vincolato alle disposizioni del paragrafo 1 del presente articolo. Gli altri Stati parte non saranno vincolati
 dalle suddette disposizioni nei confronti di uno Stato parte che avrà formulato tali
@@ -657,9 +654,9 @@ Fatto a New York il 18 dicembre 1979.
 
 0.108
 
-Diritti dell'uomo e libertà fondamentali
+Diritti dell’uomo e libertà fondamentali
 
-Campo d'applicazione il 19 febbraio 20075
+Campo di applicazione il 15 febbraio 20085
 Stati partecipanti
 
 Ratifica
@@ -700,7 +697,7 @@ Cambogia
 Camerun
 Canada**
 Capo Verde
-Ceca, Repubblica
+Ceca, Repubblica**
 Ciad
 Cile*
 Cina*
@@ -834,7 +831,7 @@ Entrata in vigore
 20 dicembre
 
 Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+DFAE (http://www.dfae.admin.ch/trattati).
 
 2003
 1994
@@ -876,7 +873,7 @@ DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 1996
 1999
 
-Eliminazione di ogni forma di discriminazione nei confronti della donna - Conv.
+Eliminazione di ogni forma di discriminazione nei confronti della donna – Conv.
 
 Stati partecipanti
 
@@ -1117,7 +1114,7 @@ Entrata in vigore
 
 0.108
 
-Diritti dell'uomo e libertà fondamentali
+Diritti dell’uomo e libertà fondamentali
 
 Stati partecipanti
 
@@ -1130,7 +1127,7 @@ Indonesia*
 Iraq*
 Irlanda* **
 Islanda
-Isole Cook*
+Isole Cook
 Isole Marshall
 Israele* **
 Italia**
@@ -1147,7 +1144,7 @@ Liberia
 Libia*
 Liechtenstein*
 Lituania
-Lussemburgo*
+Lussemburgo
 Macedonia
 Madagascar
 Malawi*
@@ -1287,7 +1284,7 @@ Entrata in vigore
 21 gennaio
 17 febbraio
 4 marzo
-17 settembre
+17 novembre
 16 aprile
 11 aprile
 4 agosto
@@ -1355,7 +1352,7 @@ Entrata in vigore
 1981
 1999
 
-Eliminazione di ogni forma di discriminazione nei confronti della donna - Conv.
+Eliminazione di ogni forma di discriminazione nei confronti della donna – Conv.
 
 Stati partecipanti
 
@@ -1368,16 +1365,14 @@ Nigeria
 13 giugno
 Norvegia**
 21 maggio
-Nuova Zelanda*
+Nuova Zelanda* c
 10 gennaio
 10 gennaio
-Isole Cook*
 Niue*
-10 gennaio
 Oman*
 7 febbraio
+Paesi Bassi* ** c
 23 luglio
-Paesi Bassi* **
 Antille olandesi
 23 luglio
 Aruba
@@ -1394,24 +1389,24 @@ Perù
 13 settembre
 Polonia**
 30 luglio
-30 luglio
 Portogallo**
-Regno Unito* **
+30 luglio
 7 aprile
+Regno Unito* **
 Georgia del Sud e Isole Sandwich
+7 aprile
 del Sud*
 7 aprile
 Isola di Man*
-7 aprile
 Isole Falkland*
 7 aprile
-7 aprile
 Isole Turche e Caicos*
-Isole Vergini britanniche*
 7 aprile
+7 aprile
+Isole Vergini britanniche*
 Rep. Centrafricana
 21 giugno
-Romania
+Romania**
 7 gennaio
 Ruanda
 2 marzo
@@ -1441,7 +1436,7 @@ Singapore*
 5 ottobre
 Siria*
 28 marzo
-Slovacchia
+Slovacchia**
 28 maggio
 Slovenia
 6 luglio
@@ -1451,6 +1446,8 @@ Sri Lanka
 5 ottobre
 Sudafrica
 15 dicembre
+Suriname
+1° marzo
 
 0.108
 
@@ -1458,7 +1455,6 @@ Entrata in vigore
 
 1985
 1981
-1985
 1985
 1985
 2006 A
@@ -1478,7 +1474,6 @@ Entrata in vigore
 3 settembre
 9 febbraio
 9 febbraio
-9 febbraio
 9 marzo
 22 agosto
 22 agosto
@@ -1494,7 +1489,6 @@ Entrata in vigore
 
 1985
 1981
-1985
 1985
 1985
 2006
@@ -1536,6 +1530,7 @@ Entrata in vigore
 1984
 1981
 1995
+1993 A
 
 7 maggio
 7 maggio
@@ -1563,6 +1558,7 @@ Entrata in vigore
 4 febbraio
 4 novembre
 14 gennaio
+31 marzo
 
 1986
 1986
@@ -1590,11 +1586,12 @@ Entrata in vigore
 1984
 1981
 1996
+1993
 17
 
 0.108
 
-Diritti dell'uomo e libertà fondamentali
+Diritti dell’uomo e libertà fondamentali
 
 Stati partecipanti
 
@@ -1603,7 +1600,6 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Suriname
 Svezia**
 Svizzera*
 Swaziland
@@ -1629,7 +1625,6 @@ Yemen*
 Zambia
 Zimbabwe
 
-1° marzo
 2 luglio
 27 marzo
 26 marzo
@@ -1655,19 +1650,10 @@ Zimbabwe
 21 giugno
 13 maggio
 
-**
-
 *
-
-a
-
-a
-
-18
 
 Entrata in vigore
 
-1993 A
 1980
 1997
 2004 A
@@ -1693,7 +1679,6 @@ Entrata in vigore
 1985
 1991 A
 
-31 marzo
 3 settembre
 26 aprile
 25 aprile
@@ -1719,7 +1704,6 @@ Entrata in vigore
 21 luglio
 12 giugno
 
-1993
 1981
 1997
 2004
@@ -1747,22 +1731,23 @@ Entrata in vigore
 
 Riserve e dichiarazioni.
 Obiezioni.
-Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate
-nella RU. I testi francesi e inglesi si possono consultare sul sito Internet
-dell’Organizzazione della Nazioni Unite: http://untreaty.un.org/ od ottenere presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali,
+Le riserve, dichiarazioni e obiezioni, eccetto quelle della Svizzera, non sono pubblicate nella
+RU. I testi originali possono essere consultati sul sito Interent delle Nazioni Unite:
+http://untreaty.un.org/ oppure ottenuti presso il DDIP/DFAE, Sezione trattati internazionali,
 3003 Berna.
-Fino al 30 giu. 1997, la Conv. è stata applicata a Hong Kong sulla base di una dichiarazione d'estensione territoriale del Regno Unito. A partire dal 1° lug. 1997, Hong Kong è
-divenuta una Regione amministrativa specile (RAS) della Repubblica popolare di Cina. In
-virtù della dichiarazione sino-britannica del 19 dic. 1984, gli accordi che sono stati
-applicati a Hong Kong prima della sua retrocessione alla Repubblica popolare di Cina
-rimangono applicabili anche nella RAS.
-Dal 27 apr. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dice. 1999, Macao è diventata una
-Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
-dichiarazione cinese del 19 ott. 1999, la Conv. è applicabile anche alla RAS Macao dal
-20 dic. 1999.
+a Fino al 30 giu. 1997, la Conv. è stata applicata a Hong Kong sulla base di una dichiarazione
+d'estensione territoriale del Regno Unito. A partire dal 1° lugl. 1997, Hong Kong è divenuta
+una Regione amministrativa specile (RAS) della Repubblica popolare di Cina. In virtù della
+dichiarazione sino-britannica del 19 dic. 1984, gli accordi che sono stati applicati a Hong
+Kong prima della sua retrocessione alla Repubblica popolare di Cina rimangono applicabili
+anche nella RAS.
+b Dal 27 apr. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 19 ott. 1999, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999.
+c Per il Regno in Europa.
+**
 
-Eliminazione di ogni forma di discriminazione nei confronti della donna - Conv.
+18
+
+Eliminazione di ogni forma di discriminazione nei confronti della donna – Conv.
 
 0.108
 
@@ -1789,4 +1774,4 @@ RU 2004 3651
 
 20
 
-Diritti dell'uomo e libertà fondamentali
+Diritti dell’uomo e libertà fondamentali

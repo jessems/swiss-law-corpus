@@ -4,8 +4,8 @@ sr: "0.108"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/239"
 title: "Convention du 18 décembre 1979 sur l'élimination de toutes les formes de discrimination à l'égard des femmes"
 lang: "fr"
-version: "2007-02-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/239/20070219/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-239-20070219-fr-pdf-a.pdf"
+version: "2008-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/239/20080215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-239-20080215-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 4 octobre 19961
 Instrument de ratification déposé par la Suisse le 27 mars 1997
 Entrée en vigueur pour la Suisse le 26 avril 1997
 
-(Etat le 19 février 2007)
+(Etat le 15 février 2008)
 
 Les Etats parties à la présente Convention,
 Notant que la Charte des Nations Unies2 réaffirme la foi dans les droits fondamentaux de l’homme, dans la dignité et la valeur de la personne humaine et dans
@@ -41,7 +41,8 @@ l’Organisation des Nations Unies et les institutions spécialisées en vue de 
 Préoccupés toutefois de constater qu’en dépit de ces divers instruments les femmes
 continuent de faire l’objet d’importantes discriminations,
 Rappelant que la discrimination à l’encontre des femmes viole les principes de
-l’égalité des droits et du respect de la dignité humaine, qu’elle entrave la participation des femmes, dans les mêmes conditions que les hommes, à la vie politique, sociale, économique et culturelle de leur pays, qu’elle fait obstacle à l’accroissement
+l’égalité des droits et du respect de la dignité humaine, qu’elle entrave la participation des femmes, dans les mêmes conditions que les hommes, à la vie politique,
+sociale, économique et culturelle de leur pays, qu’elle fait obstacle à l’accroissement
 du bien-être de la société et de la famille et qu’elle empêche les femmes de servir
 leur pays et l’humanité dans toute la mesure de leurs possibilités,
 
@@ -65,7 +66,8 @@ Convaincus que l’instauration du nouvel ordre économique international fondé
 l’équité et la justice contribuera de façon significative à promouvoir l’égalité entre
 l’homme et la femme,
 Soulignant que l’élimination de l’apartheid, de toutes les formes de racisme, de discrimination raciale, de colonialisme, de néocolonialisme, d’agression, d’occupation
-et domination étrangères et d’ingérence dans les affaires intérieures des Etats est indispensable à la pleine jouissance par l’homme et la femme de leurs droits,
+et domination étrangères et d’ingérence dans les affaires intérieures des Etats est
+indispensable à la pleine jouissance par l’homme et la femme de leurs droits,
 Affirmant que le renforcement de la paix et de la sécurité internationales, le relâchement de la tension internationale, la coopération entre tous les Etats quels que
 soient leurs systèmes sociaux et économiques, le désarmement général et complet et,
 en particulier, le désarmement nucléaire sous contrôle international strict et efficace,
@@ -76,15 +78,18 @@ l’indépendance, ainsi que le respect de la souveraineté nationale et de l’
 Convaincus que le développement complet d’un pays, le bien-être du monde et la
 cause de la paix demandent la participation maximale des femmes, à égalité avec les
 hommes, dans tous les domaines,
-Ayant à l’esprit l’importance de la contribution des femmes au bien-être de la famille et au progrès de la société, qui jusqu’à présent n’a pas été pleinement reconnue, de l’importance sociale de la maternité et du rôle des parents dans la famille et
+Ayant à l’esprit l’importance de la contribution des femmes au bien-être de la
+famille et au progrès de la société, qui jusqu’à présent n’a pas été pleinement reconnue, de l’importance sociale de la maternité et du rôle des parents dans la famille et
 dans l’éducation des enfants et conscients du fait que le rôle de la femme dans la
-procréation ne doit pas être une cause de discrimination et que l’éducation des enfants exige le partage des responsabilités entre les hommes, les femmes et la société
-dans son ensemble,
+procréation ne doit pas être une cause de discrimination et que l’éducation des
+enfants exige le partage des responsabilités entre les hommes, les femmes et la
+société dans son ensemble,
 Conscients que le rôle traditionnel de l’homme dans la famille et dans la société doit
 évoluer autant que celui de la femme si on veut parvenir à une réelle égalité de
 l’homme et de la femme,
-Résolus à mettre en œuvre les principes énoncés dans la Déclaration sur l’élimination de la discrimination à l’égard des femmes et, pour ce faire, à adopter les mesures nécessaires à la suppression de cette discrimination sous toutes ses formes et
-dans toutes ses manifestations,
+Résolus à mettre en œuvre les principes énoncés dans la Déclaration sur l’élimination de la discrimination à l’égard des femmes et, pour ce faire, à adopter les
+mesures nécessaires à la suppression de cette discrimination sous toutes ses formes
+et dans toutes ses manifestations,
 Sont convenus de ce qui suit:
 
 2
@@ -109,7 +114,8 @@ s’engagent à:
 a)
 
 Inscrire dans leur Constitution nationale ou toute autre disposition législative
-appropriée le principe de l’égalité des hommes et des femmes, si ce n’est déjà fait, et assurer par voie de législation ou par d’autres moyens appropriés
+appropriée le principe de l’égalité des hommes et des femmes, si ce n’est
+déjà fait, et assurer par voie de législation ou par d’autres moyens appropriés
 l’application effective dudit principe;
 
 b)
@@ -250,7 +256,10 @@ un équipement de même qualité;
 c)
 
 L’élimination de toute conception stéréotypée des rôles de l’homme et de la
-femme à tous les niveaux et dans toutes les formes d’enseignement en encourageant l’éducation mixte et d’autres types d’éducation qui aideront à réaliser cet objectif et, en particulier, en révisant les livres et programmes scolaires et en adaptant les méthodes pédagogiques;
+femme à tous les niveaux et dans toutes les formes d’enseignement en
+encourageant l’éducation mixte et d’autres types d’éducation qui aideront à
+réaliser cet objectif et, en particulier, en révisant les livres et programmes
+scolaires et en adaptant les méthodes pédagogiques;
 
 d)
 
@@ -290,7 +299,8 @@ Le droit au travail en tant que droit inaliénable de tous les êtres humains;
 
 b)
 
-Le droit aux mêmes possibilités d’emploi, y compris l’application des mêmes critères de sélection en matière d’emploi;
+Le droit aux mêmes possibilités d’emploi, y compris l’application des
+mêmes critères de sélection en matière d’emploi;
 
 c)
 
@@ -356,9 +366,6 @@ Les Etats parties s’engagent à prendre toutes les mesures appropriées pour �
 la discrimination à l’égard des femmes dans d’autres domaines de la vie économique
 et sociale, afin d’assurer, sur la base de l’égalité de l’homme et de la femme, les
 mêmes droits et, en particulier:
-a)
-
-Le droit aux prestations familiales;
 
 7
 
@@ -366,13 +373,19 @@ Le droit aux prestations familiales;
 
 Droits de l'homme et libertés fondamentales
 
+a)
+
+Le droit aux prestations familiales;
+
 b)
 
-Le droit aux prêts bancaires, prêts hypothécaires et autres formes de crédit financier;
+Le droit aux prêts bancaires, prêts hypothécaires et autres formes de crédit
+financier;
 
 c)
 
-Le droit de participer aux activités récréatives, aux sports et à tous les aspects de la vie culturelle.
+Le droit de participer aux activités récréatives, aux sports et à tous les
+aspects de la vie culturelle.
 
 Art. 14
 1. Les Etats parties tiennent compte des problèmes particuliers qui se posent aux
@@ -392,7 +405,8 @@ De participer pleinement à l’élaboration et à l’exécution des plans de d
 b)
 
 D’avoir accès aux services adéquats dans le domaine de la santé, y compris
-aux informations, conseils et services en matière de planification de la famille;
+aux informations, conseils et services en matière de planification de la
+famille;
 
 c)
 
@@ -401,7 +415,8 @@ De bénéficier directement des programmes de sécurité sociale;
 d)
 
 De recevoir tout type de formation et d’éducation, scolaires ou non, y compris en matière d’alphabétisation fonctionnelle, et de pouvoir bénéficier de
-tous les services communautaires et de vulgarisation, notamment pour accroître leurs compétences techniques;
+tous les services communautaires et de vulgarisation, notamment pour
+accroître leurs compétences techniques;
 
 e)
 
@@ -471,18 +486,19 @@ droits;
 f)
 
 Les mêmes droits et responsabilités en matière de tutelle, de curatelle, de
-garde et d’adoption des enfants, ou d’institutions similaires, lorsque ces concepts existent dans la législation nationale; dans tous les cas, l’intérêt des enfants est la considération primordiale;
+garde et d’adoption des enfants, ou d’institutions similaires, lorsque ces concepts existent dans la législation nationale; dans tous les cas, l’intérêt des
+enfants est la considération primordiale;
+
+g)
+
+Les mêmes droits personnels au mari et à la femme, y compris en ce qui
+concerne le choix du nom de famille, d’une profession et d’une occupation;
 
 9
 
 0.108
 
 Droits de l'homme et libertés fondamentales
-
-g)
-
-Les mêmes droits personnels au mari et à la femme, y compris en ce qui
-concerne le choix du nom de famille, d’une profession et d’une occupation;
 
 h)
 
@@ -505,7 +521,8 @@ trente-cinquième Etat partie, de vingt-trois experts d’une haute autorité mo
 Ces experts sont élus par les Etats parties parmi leurs ressortissants et siègent à titre
 personnel, compte tenu du principe d’une répartition géographique équitable et de la
 représentation des différentes formes de civilisation ainsi que des principaux systèmes juridiques.
-2. Les membres du Comité sont élus au scrutin secret sur une liste de candidats désignés par les Etats parties. Chaque Etat partie peut désigner un candidat choisi
+2. Les membres du Comité sont élus au scrutin secret sur une liste de candidats
+désignés par les Etats parties. Chaque Etat partie peut désigner un candidat choisi
 parmi ses ressortissants.
 3. La première élection a lieu six mois après la date d’entrée en vigueur de la présente Convention. Trois mois au moins avant la date de chaque élection, le Secrétaire général de l’Organisation des Nations Unies adresse une lettre aux Etats parties
 pour les inviter à soumettre leurs candidatures dans un délai de deux mois. Le Secrétaire général dresse une liste alphabétique de tous les candidats, en indiquant par
@@ -517,6 +534,8 @@ la majorité absolue des votes des représentants des Etats parties présents et
 5. Les membres du Comité sont élus pour quatre ans. Toutefois, le mandat de neuf
 des membres élus à la première élection prendra fin au bout de deux ans; le Président du Comité tirera au sort les noms de ces neuf membres immédiatement après la
 première élection.
+6. L’élection des cinq membres additionnels du Comité se fera conformément aux
+dispositions des par. 2, 3 et 4 du présent article à la suite de la trente-cinquième ratification ou adhésion. Le mandat de deux des membres additionnels élus à cette occa-
 
 10
 
@@ -524,8 +543,7 @@ Elimination de toutes les formes de discrimination à l'égard des femmes - conv
 
 0.108
 
-6. L’élection des cinq membres additionnels du Comité se fera conformément aux
-dispositions des par. 2, 3 et 4 du présent article à la suite de la trente-cinquième ratification ou adhésion. Le mandat de deux des membres additionnels élus à cette occasion prendra fin au bout de deux ans; le nom de ces deux membres sera tiré au sort
+sion prendra fin au bout de deux ans; le nom de ces deux membres sera tiré au sort
 par le Président du Comité.
 7. Pour remplir les vacances fortuites, l’Etat partie dont l’expert a cessé d’exercer
 ses fonctions de membre du Comité nommera un autre expert parmi ses ressortissants, sous réserve de l’approbation du Comité.
@@ -560,6 +578,10 @@ chaque année pour examiner les rapports présentés conformément à l’art. 1
 présente Convention.
 2. Les séances du Comité se tiennent normalement au Siège de l’Organisation des
 Nations Unies ou en tout autre lieu adéquat déterminé par le Comité.
+Art. 21
+1. Le Comité rend compte chaque année à l’Assemblée générale de l’Organisation
+des Nations Unies, par l’intermédiaire du Conseil économique et social, de ses activités et peut formuler des suggestions et des recommandations générales fondées sur
+l’examen des rapports et des renseignements reçus des Etats parties. Ces suggestions
 
 11
 
@@ -567,10 +589,6 @@ Nations Unies ou en tout autre lieu adéquat déterminé par le Comité.
 
 Droits de l'homme et libertés fondamentales
 
-Art. 21
-1. Le Comité rend compte chaque année à l’Assemblée générale de l’Organisation
-des Nations Unies, par l’intermédiaire du Conseil économique et social, de ses activités et peut formuler des suggestions et des recommandations générales fondées sur
-l’examen des rapports et des renseignements reçus des Etats parties. Ces suggestions
 et recommandations sont incluses dans le rapport du Comité, accompagnées, le cas
 échéant, des observations des Etats parties.
 2. Le Secrétaire général de l’Organisation des Nations Unies transmet les rapports
@@ -592,7 +610,8 @@ Dans la législation d’un Etat partie; ou
 
 b)
 
-Dans toute autre convention, tout autre traité ou accord international en vigueur dans cet Etat.
+Dans toute autre convention, tout autre traité ou accord international en
+vigueur dans cet Etat.
 
 Art. 24
 Les Etats parties s’engagent à adopter toutes les mesures nécessaires au niveau national pour assurer le plein exercice des droits reconnus par la présente Convention.
@@ -605,15 +624,15 @@ seront déposés auprès du Secrétaire général de l’Organisation des Nation
 4. La présente Convention sera ouverte à l’adhésion de tous les Etats. L’adhésion
 s’effectuera par le dépôt d’un instrument d’adhésion auprès du Secrétaire général de
 l’Organisation des Nations Unies.
+Art. 26
+1. Tout Etat partie peut demander à tout moment la révision de la présente Convention en adressant une communication écrite à cet effet au Secrétaire général de
+l’Organisation des Nations Unies.
 12
 
 Elimination de toutes les formes de discrimination à l'égard des femmes - conv.
 
 0.108
 
-Art. 26
-1. Tout Etat partie peut demander à tout moment la révision de la présente Convention en adressant une communication écrite à cet effet au Secrétaire général de
-l’Organisation des Nations Unies.
 2. L’Assemblée générale de l’Organisation des Nations Unies décide des mesures à
 prendre, le cas échéant, au sujet d’une demande de cette nature.
 Art. 27
@@ -641,22 +660,27 @@ par. 1 du présent article. Les autres Etats parties ne seront pas liés par les
 3. Tout Etat partie qui aura formulé une réserve conformément aux dispositions du
 par. 2 du présent article pourra à tout moment lever cette réserve par une notification
 adressée au Secrétaire général de l’Organisation des Nations Unies.
-
+Art. 30
+La présente Convention, dont les textes en anglais, arabe, chinois, espagnol, français
+et russe font également foi, sera déposée auprès du Secrétaire général de
+l’Organisation des Nations Unies.
 13
 
 0.108
 
 Droits de l'homme et libertés fondamentales
 
-Art. 30
-La présente Convention, dont les textes en anglais, arabe, chinois, espagnol, français
-et russe font également foi, sera déposée auprès du Secrétaire général de
-l’Organisation des Nations Unies.
 En foi de quoi, les soussignés, à ce dûment habilités, ont signé la présente Convention.
 Fait à New York le 18 décembre 1979.
 (Suivent les signatures)
 
-Champ d’application le 19 février 20074
+14
+
+Elimination de toutes les formes de discrimination à l'égard des femmes - conv.
+
+0.108
+
+Champ d’application le 15 février 20084
 Etats parties
 
 Ratification
@@ -688,6 +712,21 @@ Belize
 Bénin
 Bhoutan
 Bolivie
+Bosnie et Herzégovine
+Botswana
+Brésil*
+Brunéi*
+Bulgarie
+Burkina Faso
+Burundi
+Cambodge
+Cameroun
+Canada**
+Cap-Vert
+Chili*
+Chine*
+Hong Konga
+Macaob *
 
 5 mars
 15 décembre
@@ -713,10 +752,23 @@ Bolivie
 12 mars
 31 août
 8 juin
+1er septembre
+13 août
+1er février
+24 mai
+8 février
+14 octobre
+8 janvier
+15 octobre
+23 août
+10 décembre
+5 décembre
+7 décembre
+4 novembre
+14 octobre
+19 octobre
 
 4
-
-14
 
 Entrée en vigueur
 
@@ -744,6 +796,21 @@ Entrée en vigueur
 1992
 1981
 1990
+1993 S
+1996 A
+1984
+2006 A
+1982
+1987 A
+1992
+1992 A
+1994
+1981
+1980 A
+1989
+1980
+1996
+1999
 
 4 avril
 14 janvier
@@ -769,6 +836,21 @@ Entrée en vigueur
 11 avril
 30 septembre
 8 juillet
+6 mars
+12 septembre
+2 mars
+23 juin
+10 mars
+13 novembre
+7 février
+14 novembre
+22 septembre
+9 janvier
+3 septembre
+6 janvier
+3 septembre
+13 novembre
+20 décembre
 
 2003
 1996
@@ -794,11 +876,30 @@ Entrée en vigueur
 1992
 1981
 1990
+1992
+1996
+1984
+2006
+1982
+1987
+1992
+1992
+1994
+1982
+1981
+1990
+1981
+1996
+1999
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
-Elimination de toutes les formes de discrimination à l'égard des femmes - conv.
+15
+
+0.108
+
+Droits de l'homme et libertés fondamentales
 
 Etats parties
 
@@ -807,21 +908,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Bosnie et Herzégovine
-Botswana
-Brésil*
-Brunéi*
-Bulgarie
-Burkina Faso
-Burundi
-Cambodge
-Cameroun
-Canada**
-Cap-Vert
-Chili*
-Chine*
-Hong Konga
-Macaob*
 Chypre
 Colombie
 Comores
@@ -851,22 +937,22 @@ Gabon
 Gambie
 Géorgie
 Ghana
+Grèce**
+Grenade
+Guatemala
+Guinée
+Guinée équatoriale
+Guinée-Bissau
+Guyana
+Haïti
+Honduras
+Hongrie**
+Iles Cook
+Iles Marshall
+Inde*
+Indonésie*
+Iraq*
 
-1er septembre
-13 août
-1er février
-24 mai
-8 février
-14 octobre
-8 janvier
-15 octobre
-23 août
-10 décembre
-5 décembre
-7 décembre
-4 novembre
-14 octobre
-19 octobre
 23 juillet
 19 janvier
 31 octobre
@@ -896,26 +982,26 @@ Ghana
 16 avril
 26 octobre
 2 janvier
+7 juin
+30 août
+12 août
+9 août
+23 octobre
+23 août
+17 juillet
+20 juillet
+3 mars
+22 décembre
+11 août
+2 mars
+9 juillet
+13 septembre
+13 août
 
-0.108
+16
 
 Entrée en vigueur
 
-1993 S
-1996 A
-1984
-2006 A
-1982
-1987 A
-1992
-1992 A
-1994
-1981
-1980 A
-1989
-1980
-1996
-1999
 1985 A
 1982
 1994 A
@@ -945,22 +1031,22 @@ Entrée en vigueur
 1993
 1994 A
 1986
+1983
+1990
+1982
+1982
+1984 A
+1985
+1980
+1981
+1983
+1980
+2006 A
+2006 A
+1993
+1984
+1986 A
 
-6 mars
-12 septembre
-2 mars
-23 juin
-10 mars
-13 novembre
-7 février
-14 novembre
-22 septembre
-9 janvier
-3 septembre
-6 janvier
-3 septembre
-13 novembre
-20 décembre
 22 août
 18 février
 30 novembre
@@ -990,22 +1076,22 @@ Entrée en vigueur
 16 mai
 25 novembre
 1er février
+7 juillet
+29 septembre
+11 septembre
+8 septembre
+22 novembre
+22 septembre
+3 septembre
+3 septembre
+2 avril
+3 septembre
+10 septembre
+1er avril
+8 août
+13 octobre
+12 septembre
 
-1992
-1996
-1984
-2006
-1982
-1987
-1992
-1992
-1994
-1982
-1981
-1990
-1981
-1996
-1999
 1985
 1982
 1994
@@ -1035,11 +1121,23 @@ Entrée en vigueur
 1993
 1994
 1986
-15
+1983
+1990
+1982
+1982
+1984
+1985
+1981
+1981
+1983
+1981
+2006
+2006
+1993
+1984
+1986
 
-0.108
-
-Droits de l'homme et libertés fondamentales
+Elimination de toutes les formes de discrimination à l'égard des femmes - conv.
 
 Etats parties
 
@@ -1048,21 +1146,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Grèce**
-Grenade
-Guatemala
-Guinée
-Guinée équatoriale
-Guinée-Bissau
-Guyana
-Haïti
-Honduras
-Hongrie**
-Iles Cook*
-Iles Marshall
-Inde*
-Indonésie*
-Iraq*
 Irlande* **
 Islande
 Israël* **
@@ -1083,7 +1166,7 @@ Libéria
 Libye*
 Liechtenstein*
 Lituanie
-Luxembourg*
+Luxembourg
 Macédoine
 Madagascar
 Malaisie*
@@ -1092,22 +1175,22 @@ Maldives*
 Mali
 Malte*
 Maroc*
+Maurice*
+Mauritanie*
+Mexique* **
+Micronésie*
+Moldova
+Monaco*
+Mongolie
+Monténégro
+Mozambique
+Myanmar*
+Namibie
+Népal
+Nicaragua
+Niger*
+Nigéria
 
-7 juin
-30 août
-12 août
-9 août
-23 octobre
-23 août
-17 juillet
-20 juillet
-3 mars
-22 décembre
-11 août
-2 mars
-9 juillet
-13 septembre
-13 août
 23 décembre
 18 juin
 3 octobre
@@ -1137,26 +1220,26 @@ Maroc*
 10 septembre
 8 mars
 21 juin
+9 juillet
+10 mai
+23 mars
+1er septembre
+1er juillet
+18 mars
+20 juillet
+23 octobre
+21 avril
+22 juillet
+23 novembre
+22 avril
+27 octobre
+8 octobre
+13 juin
 
-16
+0.108
 
 Entrée en vigueur
 
-1983
-1990
-1982
-1982
-1984 A
-1985
-1980
-1981
-1983
-1980
-2006 A
-2006 A
-1993
-1984
-1986 A
 1985 A
 1985
 1991
@@ -1186,22 +1269,22 @@ Entrée en vigueur
 1985
 1991 A
 1993 A
+1984 A
+2001 A
+1981
+2004 A
+1994 A
+2005 A
+1981
+2006 S
+1997 A
+1997 A
+1992 A
+1991
+1981
+1999 A
+1985
 
-7 juillet
-29 septembre
-11 septembre
-8 septembre
-22 novembre
-22 septembre
-3 septembre
-3 septembre
-2 avril
-3 septembre
-10 septembre
-1er avril
-8 août
-13 octobre
-12 septembre
 22 janvier
 18 juillet
 2 novembre
@@ -1223,7 +1306,7 @@ Entrée en vigueur
 21 janvier
 17 février
 4 mars
-17 septembre
+17 novembre
 16 avril
 4 août
 11 avril
@@ -1231,22 +1314,22 @@ Entrée en vigueur
 10 octobre
 7 avril
 21 juillet
+8 août
+9 juin
+3 septembre
+1er octobre
+31 juillet
+17 avril
+3 septembre
+3 juin
+16 mai
+21 août
+23 décembre
+22 mai
+26 novembre
+7 novembre
+13 juillet
 
-1983
-1990
-1982
-1982
-1984
-1985
-1981
-1981
-1983
-1981
-2006
-2006
-1993
-1984
-1986
 1986
 1985
 1991
@@ -1276,52 +1359,38 @@ Entrée en vigueur
 1985
 1991
 1993
+1984
+2001
+1981
+2004
+1994
+2005
+1981
+2006
+1997
+1997
+1992
+1991
+1981
+1999
+1985
+17
 
-Elimination de toutes les formes de discrimination à l'égard des femmes - conv.
+0.108
 
 Etats parties
+
+Droits de l'homme et libertés fondamentales
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
 
-Maurice*
-9 juillet
-Mauritanie*
-10 mai
-23 mars
-Mexique* **
-Micronésie*
-1er septembre
-Moldova
-1er juillet
-Monaco*
-18 mars
-Mongolie
-20 juillet
-Monténégro
-23 octobre
-Mozambique
-21 avril
-Myanmar*
-22 juillet
-Namibie
-23 novembre
-Népal
-22 avril
-Nicaragua
-27 octobre
-Niger*
-8 octobre
-Nigéria
-13 juin
-21 mai
 Norvège**
+21 mai
 Nouvelle-Zélande*
 10 janvier
-10 janvier
-Iles Cook*
 Nioué*
 10 janvier
 Oman*
@@ -1338,7 +1407,7 @@ Papouasie-Nouvelle-Guinée
 12 janvier
 Paraguay
 6 avril
-Pays-Bas* **
+Pays-Bas* ** c
 23 juillet
 Antilles néerlandaises
 23 juillet
@@ -1356,10 +1425,10 @@ République centrafricaine
 21 juin
 République dominicaine
 2 septembre
-République tchèque
+République tchèque**
 22 février
-7 janvier
 Roumanie**
+7 janvier
 Royaume-Uni* **
 7 avril
 Géorgie du Sud et Iles Sandwich 7 avril
@@ -1372,28 +1441,43 @@ Iles Turques et Caïques*
 7 avril
 Iles Vierges britanniques*
 7 avril
-
-0.108
+Russie
+23 janvier
+Rwanda
+2 mars
+Sainte-Lucie
+8 octobre
+Saint-Kitts-et-Nevis
+25 avril
+Saint-Vincent-et-les Grenadines
+4 août
+Salomon, Iles
+6 mai
+Samoa
+25 septembre
+Sao Tomé-et-Principe
+3 juin
+Sénégal
+5 février
+Serbie
+12 mars
+Seychelles
+5 mai
+Sierra Leone
+11 novembre
+Singapour*
+5 octobre
+Slovaquie**
+28 mai
+Slovénie
+6 juillet
+Sri Lanka
+5 octobre
+18
 
 Entrée en vigueur
 
-1984 A
-2001 A
 1981
-2004 A
-1994 A
-2005 A
-1981
-2006 S
-1997 A
-1997 A
-1992 A
-1991
-1981
-1999 A
-1985
-1981
-1985
 1985
 1985
 2006 A
@@ -1417,23 +1501,7 @@ Entrée en vigueur
 1986
 1986
 
-8 août
-9 juin
 3 septembre
-1er octobre
-31 juillet
-17 avril
-3 septembre
-3 juin
-16 mai
-21 août
-23 décembre
-22 mai
-26 novembre
-7 novembre
-13 juillet
-3 septembre
-9 février
 9 février
 9 février
 9 mars
@@ -1457,23 +1525,7 @@ Entrée en vigueur
 7 mai
 7 mai
 
-1984
-2001
 1981
-2004
-1994
-2005
-1981
-2006
-1997
-1997
-1992
-1991
-1981
-1999
-1985
-1981
-1985
 1985
 1985
 2006
@@ -1501,21 +1553,66 @@ Entrée en vigueur
 1986
 1986
 1986
+1981
+1981
+1982 A
+1985 A
+1981 A
+2002 A
+1992 A
+2003
+1985
+2001 S
+1992
+1988
+1995 A
+1993 S
+1992 S
+1981
 
 7 mai
 7 mai
 7 mai
 7 mai
+3 septembre
+3 septembre
+7 novembre
+25 mai
+3 septembre
+5 juin
+25 octobre
+3 juillet
+7 mars
+27 avril
+4 juin
+11 décembre
+4 novembre
+1er janvier
+25 juin
+4 novembre
 
 1986
 1986
 1986
 1986
-17
+1981
+1981
+1982
+1985
+1981
+2002
+1992
+2003
+1985
+1992
+1992
+1988
+1995
+1993
+1991
+1981
 
-0.108
-
-Droits de l'homme et libertés fondamentales
+Elimination de toutes les formes de discrimination à l'égard des femmes - conv.
 
 Etats parties
 
@@ -1524,22 +1621,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Russie
-Rwanda
-Sainte-Lucie
-Saint-Kitts-et-Nevis
-Saint-Vincent-et-les Grenadines
-Salomon, Iles
-Samoa
-Sao Tomé-et-Principe
-Sénégal
-Serbie-et-Monténégro
-Seychelles
-Sierra Leone
-Singapour*
-Slovaquie
-Slovénie
-Sri Lanka
 Suède**
 Suisse*
 Suriname
@@ -1562,23 +1643,9 @@ Vanuatu
 Venezuela*
 Vietnam*
 Yémen*
+Zambie
+Zimbabwe
 
-23 janvier
-2 mars
-8 octobre
-25 avril
-4 août
-6 mai
-25 septembre
-3 juin
-5 février
-12 mars
-5 mai
-11 novembre
-5 octobre
-28 mai
-6 juillet
-5 octobre
 2 juillet
 27 mars
 1er mars
@@ -1601,27 +1668,22 @@ Yémen*
 2 mai
 17 février
 30 mai
+21 juin
+13 mai
 
-18
+*
+**
+
+a
+
+b
+
+c
+
+0.108
 
 Entrée en vigueur
 
-1981
-1981
-1982 A
-1985 A
-1981 A
-2002 A
-1992 A
-2003
-1985
-2001 S
-1992
-1988
-1995 A
-1993 S
-1992 S
-1981
 1980
 1997
 1993 A
@@ -1644,23 +1706,9 @@ Entrée en vigueur
 1983
 1982
 1984 A
+1985
+1991 A
 
-3 septembre
-3 septembre
-7 novembre
-25 mai
-3 septembre
-5 juin
-25 octobre
-3 juillet
-7 mars
-27 avril
-4 juin
-11 décembre
-4 novembre
-1er janvier
-25 juin
-4 novembre
 3 septembre
 26 avril
 31 mars
@@ -1683,23 +1731,9 @@ Entrée en vigueur
 1er juin
 19 mars
 29 juin
+21 juillet
+12 juin
 
-1981
-1981
-1982
-1985
-1981
-2002
-1992
-2003
-1985
-1992
-1992
-1988
-1995
-1993
-1991
-1981
 1981
 1997
 1993
@@ -1722,39 +1756,6 @@ Entrée en vigueur
 1983
 1982
 1984
-
-Elimination de toutes les formes de discrimination à l'égard des femmes - conv.
-
-Etats parties
-
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
-
-Zambie
-Zimbabwe
-
-21 juin
-13 mai
-
-*
-**
-
-a
-
-b
-
-0.108
-
-Entrée en vigueur
-
-1985
-1991 A
-
-21 juillet
-12 juin
-
 1985
 1991
 
@@ -1775,6 +1776,13 @@ d’une déclaration d’extension territoriale du Portugal. A partir du 20 déc
 est devenue une Région administrative spéciale (RAS) de la République populaire de
 Chine. En vertu de la déclaration chinoise du 19 oct. 1999, la convention est également
 applicable à la RAS Macao à partir du 20 déc. 1999.
+Pour le Royaume en Europe.
+
+19
+
+0.108
+
+Droits de l'homme et libertés fondamentales
 
 Réserves
 Suisse5
@@ -1791,14 +1799,8 @@ régime matrimonial (art. 9e et 10, tit. fin., CC).
 6
 7
 
+20
+
 Art. 1 al. 1 de l’AF du 4 oct. 1996 (RO 1999 1577).
 RO 2004 3651
 RS 210
-
-19
-
-0.108
-
-20
-
-Droits de l'homme et libertés fondamentales
