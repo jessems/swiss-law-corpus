@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "20"
 title: "Gesetz über die Organisation von Regierung und Verwaltung"
 lang: "de"
-version: "2003-07-01"
-source: "https://www.lexfind.ch/tolv/56240/de"
+version: "2008-02-15"
+source: "https://www.lexfind.ch/tolv/56242/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10588"
 format: "pdf"
 ---
@@ -20,79 +20,67 @@ nach Einsicht in die Botschaft des Regierungsrates vom 24. Mai 1994 2 ,
 beschliesst:
 
 I. Regierung
+
 1. Der Regierungsrat als Kollegialbehörde
 
 §1
 
 Aufgaben
 
-Der Regierungsrat erfüllt als Kollegialbehörde die ihm in Verfassung und Gesetz zugewiesenen Aufgaben.
+1 Der Regierungsrat erfüllt als Kollegialbehörde die ihm in Verfassung und Gesetz zugewiesenen Aufgaben.
+
 Die Regierungstätigkeit hat den Vorrang vor den andern Aufgaben des Regierungsrates und seiner
 Mitglieder.
-1
 
-Von den Verwaltungsaufgaben, die durch die Rechtsordnung nicht einem bestimmten Verwaltungsorgan
+2 Von den Verwaltungsaufgaben, die durch die Rechtsordnung nicht einem bestimmten Verwaltungsorgan
+
 übertragen sind, erfüllt der Regierungsrat die wichtigsten selbst. Die andern überträgt er den Departementen,
 der Staatskanzlei, den Dienststellen oder andern Verwaltungsorganen.
-2
-
 §2
 
 Sitzungen
 
-1
+1 Der Regierungsrat tritt in der Regel einmal in der Woche zu einer Sitzung zusammen.
 
-Der Regierungsrat tritt in der Regel einmal in der Woche zu einer Sitzung zusammen.
-
-2
-
-Der Schultheiss kann weitere Sitzungen anberaumen.
+2 Der Schultheiss kann weitere Sitzungen anberaumen.
 
 §3
 
 Weitere Teilnehmer und Teilnehmerinnen
 
-Der Staatsschreiber oder die Staatsschreiberin nimmt mit beratender Stimme an den Sitzungen des
-Regierungsrates teil.
-1
+1 Der Staatsschreiber oder die Staatsschreiberin nimmt mit beratender Stimme an den Sitzungen des
 
-Der Regierungsrat kann Behördenmitglieder, Mitarbeiter und Mitarbeiterinnen der kantonalen Verwaltung
+Regierungsrates teil.
+
+2 Der Regierungsrat kann Behördenmitglieder, Mitarbeiter und Mitarbeiterinnen der kantonalen Verwaltung
+
 oder andere Sachkundige zu den Sitzungen beiziehen, wenn er es zu seiner Information und
 Meinungsbildung als angezeigt erachtet.
-2
-
 §4
-1
 
 Beschlüsse
 
-Der Regierungsrat ist beschlussfähig, wenn wenigstens drei Mitglieder anwesend sind. 3
+1 Der Regierungsrat ist beschlussfähig, wenn wenigstens drei Mitglieder anwesend sind. 3
 
-2
+2 Er entscheidet mit Stimmenmehrheit. 3
 
-Er entscheidet mit Stimmenmehrheit. 3
+3 Jedes Mitglied ist zur Stimmabgabe verpflichtet.
 
-3
+4 Ergibt sich in einer ersten Abstimmung Stimmengleichheit, wird die Abstimmung wiederholt. Ergibt sich
 
-Jedes Mitglied ist zur Stimmabgabe verpflichtet.
-
-Ergibt sich in einer ersten Abstimmung Stimmengleichheit, wird die Abstimmung wiederholt. Ergibt sich
 auch in der zweiten Abstimmung Stimmengleichheit, gibt die Stimme des oder der Vorsitzenden den
 Ausschlag.
-4
-
 §5
 
 Zirkulationsbeschlüsse
 
-In dringenden Angelegenheiten können Beschlüsse auf dem Zirkulationsweg gefasst werden. Zu ihrer
+1 In dringenden Angelegenheiten können Beschlüsse auf dem Zirkulationsweg gefasst werden. Zu ihrer
+
 Gültigkeit müssen sie von wenigstens drei Mitgliedern des Regierungsrates unterzeichnet sein. 4
-1
 
-Jedes Mitglied des Regierungsrates kann verlangen, dass ein in Zirkulation gegebenes Geschäft
+2 Jedes Mitglied des Regierungsrates kann verlangen, dass ein in Zirkulation gegebenes Geschäft
+
 unverzüglich an einer Sitzung behandelt wird.
-2
-
 §6
 
 Ausschluss der Öffentlichkeit
@@ -102,14 +90,12 @@ Die Verhandlungen des Regierungsrates sind nicht öffentlich.
 
 Sekretariat, Protokoll
 
-Der Staatsschreiber oder die Staatsschreiberin leitet das Sekretariat des Regierungsrates nach dessen
+1 Der Staatsschreiber oder die Staatsschreiberin leitet das Sekretariat des Regierungsrates nach dessen
+
 Weisungen. Er oder sie kann das Sitzungssekretariat, namentlich die Protokollführung, einem Mitarbeiter
 oder einer Mitarbeiterin der Staatskanzlei übertragen.
-1
 
-2
-
-Das Protokoll umfasst die Beschlüsse des Regierungsrates und die übrigen Verhandlungsergebnisse.
+2 Das Protokoll umfasst die Beschlüsse des Regierungsrates und die übrigen Verhandlungsergebnisse.
 
 2. Regierungspräsidium
 
@@ -120,19 +106,16 @@ Verhandlungsleitung und Vertretung
 Der Schultheiss leitet die Verhandlungen des Regierungsrates und vertritt unter Vorbehalt eines
 anderslautenden Beschlusses des Regierungsrates den Kanton nach aussen.
 §9
-1
 
 Präsidialentscheide
 
-In dringenden Angelegenheiten kann der Schultheiss vorsorgliche Massnahmen anordnen.
+1 In dringenden Angelegenheiten kann der Schultheiss vorsorgliche Massnahmen anordnen.
 
-Der Regierungsrat kann den Schultheissen zudem ermächtigen, Angelegenheiten formaler Natur und
+2 Der Regierungsrat kann den Schultheissen zudem ermächtigen, Angelegenheiten formaler Natur und
+
 untergeordneter Bedeutung durch Präsidialentscheid zu erledigen.
-2
 
-3
-
-Der Regierungsrat ist nachträglich über die Entscheide zu orientieren.
+3 Der Regierungsrat ist nachträglich über die Entscheide zu orientieren.
 
 § 10
 
@@ -155,107 +138,85 @@ Der Regierungsrat regelt die Einzelheiten des Geschäftsgangs in einer Geschäft
 5. Stabsstellen des Regierungsrates
 
 a. Staatskanzlei
-
 § 13
-1
 
 Aufgaben
 
-Die Staatskanzlei ist die allgemeine Stabsstelle des Regierungsrates.
+1 Die Staatskanzlei ist die allgemeine Stabsstelle des Regierungsrates.
 
-Sie unterstützt den Regierungsrat namentlich bei der Leitung und Begleitung der Verwaltung und bei der
+2 Sie unterstützt den Regierungsrat namentlich bei der Leitung und Begleitung der Verwaltung und bei der
+
 Koordination der Aufgabenerfüllung durch die Departemente.
-2
 
-3
+3 Sie informiert die Öffentlichkeit nach den Weisungen des Regierungsrates.
 
-Sie informiert die Öffentlichkeit nach den Weisungen des Regierungsrates.
+4 Sie steht mit ihren Diensten auch dem Grossen Rat zur Verfügung.
 
-4
-
-Sie steht mit ihren Diensten auch dem Grossen Rat zur Verfügung.
-
-5
-
-Der Regierungsrat kann der Staatskanzlei weitere Aufgaben übertragen.
+5 Der Regierungsrat kann der Staatskanzlei weitere Aufgaben übertragen.
 
 § 14
 
 Stellung
 
-Die Staatskanzlei gilt organisations- und personalrechtlich als Dienststelle, soweit nichts anderes geregelt
+1 Die Staatskanzlei gilt organisations- und personalrechtlich als Dienststelle, soweit nichts anderes geregelt
+
 ist.
-1
 
-2
-
-Sie ist dem Regierungsrat und, soweit sie Aufgaben des Grossen Rates zu besorgen hat, diesem unterstellt.
+2 Sie ist dem Regierungsrat und, soweit sie Aufgaben des Grossen Rates zu besorgen hat, diesem unterstellt.
 
 § 15
-1
 
 Staatsschreiber, Staatsschreiberin
 
-Der Staatsschreiber oder die Staatsschreiberin steht der Staatskanzlei vor.
+1 Der Staatsschreiber oder die Staatsschreiberin steht der Staatskanzlei vor.
 
-Er oder sie wird vom Grossen Rat nach jeder Gesamterneuerung des Regierungsrates auf eine Amtsdauer
+2 Er oder sie wird vom Grossen Rat nach jeder Gesamterneuerung des Regierungsrates auf eine Amtsdauer
+
 von vier Jahren gewählt.
-2
 
-3
+3 Die Dienstaufsicht über den Staatsschreiber oder die Staatsschreiberin führt der Schultheiss.
 
-Die Dienstaufsicht über den Staatsschreiber oder die Staatsschreiberin führt der Schultheiss.
+4 Der Regierungsrat wählt einen Stellvertreter oder eine Stellvertreterin des Staatsschreibers oder der
 
-Der Regierungsrat wählt einen Stellvertreter oder eine Stellvertreterin des Staatsschreibers oder der
 Staatsschreiberin.
-4
-
 § 16
 
 Gliederung
 
-1
+1 Der Regierungsrat kann der Staatskanzlei Dienststellen zuordnen.
 
-Der Regierungsrat kann der Staatskanzlei Dienststellen zuordnen.
+2 Der Staatsschreiber oder die Staatsschreiberin kann die Staatskanzlei in Abteilungen gliedern.
 
-2
-
-Der Staatsschreiber oder die Staatsschreiberin kann die Staatskanzlei in Abteilungen gliedern.
-
-3
-
-Gleichzeitig mit der Gliederung sind die Aufgaben und Kompetenzen festzulegen.
+3 Gleichzeitig mit der Gliederung sind die Aufgaben und Kompetenzen festzulegen.
 
 § 17
 
 Rechtskonsulent, Rechtskonsulentin
 
-Der Rechtskonsulent oder die Rechtskonsulentin berät den Regierungsrat, die Rechtsdienste der
-Departemente sowie den Grossen Rat in rechtlichen Angelegenheiten.
-1
+1 Der Rechtskonsulent oder die Rechtskonsulentin berät den Regierungsrat, die Rechtsdienste der
 
-Er oder sie ist administrativ der Staatskanzlei zugeordnet und fachlich dem Regierungsrat oder, soweit
+Departemente sowie den Grossen Rat in rechtlichen Angelegenheiten.
+
+2 Er oder sie ist administrativ der Staatskanzlei zugeordnet und fachlich dem Regierungsrat oder, soweit
+
 Aufgaben für den Grossen Rat wahrgenommen werden, diesem unterstellt.
-2
 
 b. Weitere Stabsstellen
-
 § 18
 
 Besondere Stabsstellen
 
-Der Regierungsrat kann für einzelne Aufgaben besondere Stabsstellen aus Mitarbeitern und
+1 Der Regierungsrat kann für einzelne Aufgaben besondere Stabsstellen aus Mitarbeitern und
+
 Mitarbeiterinnen der Verwaltung bilden.
-1
 
-Er unterstellt diese der Dienstaufsicht der Staatskanzlei oder desjenigen Departements, zu dem sie den
+2 Er unterstellt diese der Dienstaufsicht der Staatskanzlei oder desjenigen Departements, zu dem sie den
+
 engsten Sachbezug aufweisen.
-2
 
-Der Regierungsrat kann für Stabsaufgaben Sachkundige beiziehen, die nicht der kantonalen Verwaltung
+3 Der Regierungsrat kann für Stabsaufgaben Sachkundige beiziehen, die nicht der kantonalen Verwaltung
+
 angehören.
-3
-
 § 19
 
 Beratende Kommissionen
@@ -263,6 +224,7 @@ Beratende Kommissionen
 Der Regierungsrat kann zur Beratung in Sachfragen Kommissionen einsetzen.
 
 II. Verwaltung
+
 1. Allgemeines
 
 § 20
@@ -308,22 +270,20 @@ d. den Bedürfnissen der Bevölkerung genügen.
 
 Verwaltungsorgane
 
-Der Regierungsrat, die Departemente, die Staatskanzlei und die Dienststellen nehmen die Aufgaben der
-kantonalen Verwaltung wahr.
-1
+1 Der Regierungsrat, die Departemente, die Staatskanzlei und die Dienststellen nehmen die Aufgaben der
 
-Durch die Rechtsordnung können Verwaltungsaufgaben an selbständige Anstalten, interkantonale oder
+kantonalen Verwaltung wahr.
+
+2 Durch die Rechtsordnung können Verwaltungsaufgaben an selbständige Anstalten, interkantonale oder
+
 interkommunale Organisationen, gemischtwirtschaftliche Unternehmen oder privatrechtliche Organisationen
 übertragen werden.
-2
-
 § 23 6
 
 Gliederung in Departemente
 
 Zur Vorbereitung der Geschäfte des Regierungsrates und zur selbständigen Erledigung der ihnen durch die
 Rechtsordnung übertragenen Aufgaben bestehen folgende Departemente:
-
 a.
 
 Bau-, Umwelt- und Wirtschaftsdepartement,
@@ -342,25 +302,20 @@ Justiz- und Sicherheitsdepartement.
 
 Zuteilung der Aufgaben
 
-Soweit die Aufgabenzuteilung nicht bereits durch die Rechtsordnung festgelegt ist, weist der Regierungsrat
+1 Soweit die Aufgabenzuteilung nicht bereits durch die Rechtsordnung festgelegt ist, weist der Regierungsrat
+
 den einzelnen Departementen und der Staatskanzlei die Aufgabenbereiche durch Verordnung zu.
-1
 
-Die Zuweisung hat so zu erfolgen, dass die Sachzusammenhänge soweit möglich gewahrt bleiben, die
+2 Die Zuweisung hat so zu erfolgen, dass die Sachzusammenhänge soweit möglich gewahrt bleiben, die
+
 Arbeitsabläufe erleichtert und die Aufgaben möglichst gleichmässig auf die Departemente verteilt werden.
-2
-
 § 25
 
 Aufsicht
 
-1
+1 Die unmittelbare Aufsicht über die Verwaltungsorgane ist Sache des vorgesetzten Organs.
 
-Die unmittelbare Aufsicht über die Verwaltungsorgane ist Sache des vorgesetzten Organs.
-
-2
-
-Der Regierungsrat übt die Oberaufsicht über die gesamte Verwaltung aus.
+2 Der Regierungsrat übt die Oberaufsicht über die gesamte Verwaltung aus.
 
 3. Departemente
 
@@ -368,39 +323,32 @@ Der Regierungsrat übt die Oberaufsicht über die gesamte Verwaltung aus.
 
 Departementszuteilung
 
-Der Regierungsrat teilt jedem seiner Mitglieder die Leitung eines Departements zu und bezeichnet ein
+1 Der Regierungsrat teilt jedem seiner Mitglieder die Leitung eines Departements zu und bezeichnet ein
+
 anderes Mitglied als Stellvertreter oder Stellvertreterin.
-1
 
-2
-
-Die Departementszuteilung ist zu veröffentlichen.
+2 Die Departementszuteilung ist zu veröffentlichen.
 
 § 27
 
 Gliederung
 
-1
+1 Der Regierungsrat gliedert die Departemente durch Verordnung in Dienststellen.
 
-Der Regierungsrat gliedert die Departemente durch Verordnung in Dienststellen.
-
-2
-
-Gleichzeitig mit der Gliederung sind die Aufgaben und Kompetenzen festzulegen.
+2 Gleichzeitig mit der Gliederung sind die Aufgaben und Kompetenzen festzulegen.
 
 § 28
 
 Departementsvorsteher, Departementsvorsteherin
 
-Der Departementsvorsteher oder die Departementsvorsteherin leitet das Departement nach den Grundsätzen
+1 Der Departementsvorsteher oder die Departementsvorsteherin leitet das Departement nach den Grundsätzen
+
 gemäss § 21 des Gesetzes und im Rahmen der vom Regierungsrat vorgegebenen Ziele. Er oder sie informiert
 den Regierungsrat über alle wichtigen Vorgänge im Departement.
-1
 
-Der Departementsvorsteher oder die Departementsvorsteherin ist insbesondere für folgende Bereiche
+2 Der Departementsvorsteher oder die Departementsvorsteherin ist insbesondere für folgende Bereiche
+
 verantwortlich:
-2
-
 a.
 
 die Kontrolle und Begleitung der Verwaltungseinheiten des Departements,
@@ -410,12 +358,11 @@ c. den Vollzug der Regierungsratsbeschlüsse, entweder selber oder durch die Ver
 Departements, soweit in der Rechtsordnung nichts anderes bestimmt ist,
 d. eine zweckmässige Organisation des Departements.
 
-Entscheide und Kreisschreiben des Departements werden vom Departementsvorsteher oder der
+3 Entscheide und Kreisschreiben des Departements werden vom Departementsvorsteher oder der
+
 Departementsvorsteherin unterzeichnet. Die Unterschriftsberechtigung kann an den Departementssekretär
 oder die Departementssekretärin oder weitere Mitarbeiter und Mitarbeiterinnen delegiert werden. Für
 bestimmte Sachgebiete kann Kollektivunterschrift eingeräumt werden.
-3
-
 § 29
 
 Departementssekretär, Departementssekretärin
@@ -441,46 +388,39 @@ den Informationsdienst des Departements 7 .
 
 Persönliche Mitarbeiter oder Mitarbeiterinnen
 
-Der Departementsvorsteher oder die Departementsvorsteherin kann im Rahmen der verfügbaren Kredite
+1 Der Departementsvorsteher oder die Departementsvorsteherin kann im Rahmen der verfügbaren Kredite
+
 und im Umfang von höchstens einer 100-Prozent-Stelle persönliche Mitarbeiter und Mitarbeiterinnen
 ernennen.
-1
 
-Die persönlichen Mitarbeiter und Mitarbeiterinnen stehen in einem privatrechtlichen Arbeitsverhältnis zum
+2 Die persönlichen Mitarbeiter und Mitarbeiterinnen stehen in einem privatrechtlichen Arbeitsverhältnis zum
+
 Staat. Sie dürfen lediglich Stabsfunktionen übernehmen. 8
-2
-
 § 31
 
 Departementssekretariat
 
-Das Departementssekretariat ist die allgemeine Stabsstelle des Departements und steht unter der Leitung des
-Departementssekretärs oder der Departementssekretärin.
-1
+1 Das Departementssekretariat ist die allgemeine Stabsstelle des Departements und steht unter der Leitung
 
-Es besorgt die allgemeinen Geschäfte des Departements und erfüllt weitere Sachaufgaben, die ihm durch die
-Rechtsordnung zugewiesen sind.
-2
+des Departementssekretärs oder der Departementssekretärin.
 
-3
+2 Es besorgt die allgemeinen Geschäfte des Departements und erfüllt weitere Sachaufgaben, die ihm durch
 
-Das Departementssekretariat gilt organisations- und personalrechtlich als Dienststelle.
+die Rechtsordnung zugewiesen sind.
+
+3 Das Departementssekretariat gilt organisations- und personalrechtlich als Dienststelle.
 
 § 32
 
 Departementale Projektorganisationen
 
-Der Departementsvorsteher oder die Departementsvorsteherin kann für die Vorbereitung departementaler
+1 Der Departementsvorsteher oder die Departementsvorsteherin kann für die Vorbereitung departementaler
+
 Aufgaben Arbeitsgruppen, Koordinationsstellen oder Projektleitungen einsetzen.
-1
 
-2
+2 Im Einsetzungsbeschluss werden insbesondere die Kompetenzen der Projektorganisationen festgelegt.
 
-Im Einsetzungsbeschluss werden insbesondere die Kompetenzen der Projektorganisationen festgelegt.
-
-3
-
-Es können Sachverständige in Projektorganisationen berufen werden, die der Verwaltung nicht angehören.
+3 Es können Sachverständige in Projektorganisationen berufen werden, die der Verwaltung nicht angehören.
 
 4. Dienststellen
 
@@ -488,41 +428,36 @@ Es können Sachverständige in Projektorganisationen berufen werden, die der Ver
 
 Stellung und Funktion
 
-Die Dienststellen sind die Strukturelemente der Departemente. Sie besorgen die Verwaltungsgeschäfte in
+1 Die Dienststellen sind die Strukturelemente der Departemente. Sie besorgen die Verwaltungsgeschäfte in
+
 ihrem Zuständigkeitsbereich selbständig und im eigenen Namen.
-1
 
-Der Regierungsrat weist den Dienststellen durch Verordnung möglichst zusammenhängende Sachbereiche
+2 Der Regierungsrat weist den Dienststellen durch Verordnung möglichst zusammenhängende Sachbereiche
+
 zu und legt ihre Aufgaben fest, soweit diese nicht bereits durch die Rechtsordnung bestimmt sind.
-2
+§ 33a 9
 
-§ 33a 9 Gewerbliche Leistungen
-Dienststellen können fallweise gewerbliche Leistungen an Dritte erbringen, soweit diese mit den
+Gewerbliche Leistungen
+
+1 Dienststellen können fallweise gewerbliche Leistungen an Dritte erbringen, soweit diese mit den
+
 Hauptaufgaben in einem sachlichen Zusammenhang stehen, keine zusätzliche Infrastruktur erfordern und im
 Vergleich zu den Hauptaufgaben lediglich von geringem Umfang sind. Sie stellen dafür auf der Basis der
 Vollkosten und zu marktgerechten Preisen Rechnung.
-1
 
-2
-
-Die Erfüllung der Hauptaufgaben darf dadurch nicht eingeschränkt werden.
+2 Die Erfüllung der Hauptaufgaben darf dadurch nicht eingeschränkt werden.
 
 § 34
 
 Gliederung
 
-1
+1 Die Dienststellenleiter und -leiterinnen können ihre Dienststellen in Abteilungen gliedern. 10
 
-Die Dienststellenleiter und -leiterinnen können ihre Dienststellen in Abteilungen gliedern. 10
+2 Gleichzeitig mit der Gliederung sind die Aufgaben und Kompetenzen festzulegen.
 
-2
+3 Abteilungen sind unselbständig und besorgen die Verwaltungsgeschäfte in ihrem Zuständigkeitsbereich im
 
-Gleichzeitig mit der Gliederung sind die Aufgaben und Kompetenzen festzulegen.
-
-Abteilungen sind unselbständig und besorgen die Verwaltungsgeschäfte in ihrem Zuständigkeitsbereich im
 Namen der Dienststelle.
-3
-
 § 35 11
 
 Dienststellenleiter, Dienststellenleiterinnen
@@ -536,14 +471,12 @@ Dienststellen erteilten Leistungsaufträge verantwortlich.
 
 Selbstkoordination
 
-Fällt ein Geschäft in den Bereich mehrerer Departemente, sorgen die Beteiligten von sich aus für die
+1 Fällt ein Geschäft in den Bereich mehrerer Departemente, sorgen die Beteiligten von sich aus für die
+
 gegenseitige Information und Koordination. Das zur Hauptsache beteiligte Departement übernimmt die
 Federführung für das Geschäft.
-1
 
-2
-
-Ist die Zuständigkeit streitig, entscheidet der Regierungsrat.
+2 Ist die Zuständigkeit streitig, entscheidet der Regierungsrat.
 
 § 37
 
@@ -555,17 +488,13 @@ den mitbeteiligten Departementen mündliche oder schriftliche Mitberichte ein.
 
 Interdepartementale Projektorganisationen
 
-Der Regierungsrat kann für die Vorbereitung und Koordination interdepartementaler Aufgaben
+1 Der Regierungsrat kann für die Vorbereitung und Koordination interdepartementaler Aufgaben
+
 Arbeitsgruppen, Koordinationsstellen oder Projektleitungen einsetzen.
-1
 
-2
+2 Im Einsetzungsbeschluss werden insbesondere die Kompetenzen der Projektorganisationen festgelegt.
 
-Im Einsetzungsbeschluss werden insbesondere die Kompetenzen der Projektorganisationen festgelegt.
-
-3
-
-Es können Sachverständige in Projektorganisationen berufen werden, die der Verwaltung nicht angehören.
+3 Es können Sachverständige in Projektorganisationen berufen werden, die der Verwaltung nicht angehören.
 
 6. Leistungsauftrag, Controlling und Beteiligung am Abschluss 12
 
@@ -573,14 +502,12 @@ Es können Sachverständige in Projektorganisationen berufen werden, die der Ver
 
 Leistungsauftrag
 
-Die Departemente und die Staatskanzlei geben ihren nachgeordneten Verwaltungseinheiten im Rahmen
+1 Die Departemente und die Staatskanzlei geben ihren nachgeordneten Verwaltungseinheiten im Rahmen
+
 ihrer rechtlichen Zuständigkeiten einen Leistungsauftrag. Sie legen darin auch die Art und Weise der
 Auftragserfüllung fest.
-1
 
-2
-
-Der Leistungsauftrag umfasst insbesondere
+2 Der Leistungsauftrag umfasst insbesondere
 
 a.
 
@@ -594,57 +521,55 @@ die bei jeder Leistung oder Leistungsgruppe zu erreichenden Ziele und Leistungsz
 d. das zur Verfügung stehende Globalbudget je Leistungsgruppe,
 e.
 
-3
-
 die allgemeinen Rahmenbedingungen.
 
-Die Leistungsaufträge bedürfen der Genehmigung des Regierungsrates.
+3 Die Leistungsaufträge bedürfen der Genehmigung des Regierungsrates.
 
 § 40 14
 
 Verwaltungscontrolling
 
-Verwaltungscontrolling ist der Prozess von Planung, Zielfestlegung, Berichterstattung, Steuerung und
-Kontrolle in den Bereichen Personal, Finanzen und Leistungen.
-1
+1 Verwaltungscontrolling ist der Prozess von Planung, Zielfestlegung, Berichterstattung, Steuerung und
 
-Der Regierungsrat, die Departementsvorsteher und -vorsteherinnen sowie die Leiter und Leiterinnen von
+Kontrolle in den Bereichen Personal, Finanzen und Leistungen.
+
+2 Der Regierungsrat, die Departementsvorsteher und -vorsteherinnen sowie die Leiter und Leiterinnen von
+
 Verwaltungseinheiten nehmen im Rahmen ihrer Führungsverantwortung das Controlling wahr und sorgen für
 die ordnungsgemässe und wirksame Erfüllung der Leistungsaufträge.
-2
+§ 40a 15
 
-§ 40a 15 Beteiligung am Abschluss
-Übertrifft der Abschluss einzelner Dienststellen die Vorgaben in ihrem Leistungsauftrag, kann der
+Beteiligung am Abschluss
+
+1 Übertrifft der Abschluss einzelner Dienststellen die Vorgaben in ihrem Leistungsauftrag, kann der
+
 Regierungsrat eine angemessene Erfolgsbeteiligung vorsehen. Maximal steht dem Regierungsrat dafür pro
 Jahr eine Summe von einem Prozent des Ertrags einer Einheit der Staatssteuer zur Verfügung. Der
 Regierungsrat kann zusammen mit der Staatsrechnung dem Grossen Rat Antrag auf die Erhöhung dieser
 Summe auf maximal zwei Prozent stellen.
-1
 
-Am Erfolg beteiligt werden Dienststellen mit einem verbesserten Abschluss sowie Dienststellen mit
+2 Am Erfolg beteiligt werden Dienststellen mit einem verbesserten Abschluss sowie Dienststellen mit
+
 besonderen Leistungen ohne direkten finanziellen Bezug zum Leistungsauftrag.
-2
 
-3
+3 Eine Beteiligung entfällt, wenn der Erfolg auf äussere, nicht beeinflussbare Faktoren zurückzuführen ist.
 
-Eine Beteiligung entfällt, wenn der Erfolg auf äussere, nicht beeinflussbare Faktoren zurückzuführen ist.
+4 Die Dienststellen verwenden die ihnen zustehende Erfolgsbeteiligung im Folgejahr für
 
-Die Dienststellen verwenden die ihnen zustehende Erfolgsbeteiligung im Folgejahr für
 Arbeitsplatzverbesserungen, für die Weiterbildung der Mitarbeiter und Mitarbeiterinnen, für die Team- und
 Organisationsentwicklung oder für einmalige Ausgaben zur Betriebsoptimierung, die nicht der
 Investitionsrechnung belastet werden.
-4
 
 7. Neue Formen der Verwaltungsführung
 
 § 41
-Der Regierungsrat ist befugt, zur Weiterentwicklung der Methoden der Verwaltungsführung versuchsweise
-neue Formen einzuführen.
-1
+1 Der Regierungsrat ist befugt, zur Weiterentwicklung der Methoden der Verwaltungsführung versuchsweise
 
-Soweit von geltenden Gesetzesbestimmungen abgewichen werden soll, hat der Grosse Rat die
+neue Formen einzuführen.
+
+2 Soweit von geltenden Gesetzesbestimmungen abgewichen werden soll, hat der Grosse Rat die
+
 versuchsweise Einführung neuer Formen der Verwaltungsführung mit Grossratsbeschluss zu genehmigen.
-2
 
 III. Regierungsstatthalter und Regierungsstatthalterinnen
 § 42
@@ -689,19 +614,18 @@ Verwaltungsangelegenheiten.
 
 Unterstellung
 
-Der Regierungsstatthalter oder die Regierungsstatthalterin untersteht der Fachaufsicht des Departements, in
+1 Der Regierungsstatthalter oder die Regierungsstatthalterin untersteht der Fachaufsicht des Departements, in
+
 dessen Aufgabenbereich er oder sie tätig ist.
-1
 
-2
+2 Die Dienstaufsicht führt das Justiz- und Sicherheitsdepartement 20 . 21
 
-Die Dienstaufsicht führt das Justiz- und Sicherheitsdepartement 20 . 21
+3 Das Departement, dem die Fachaufsicht zukommt, ist auch für die Behandlung von Aufsichtsbeschwerden
 
-Das Departement, dem die Fachaufsicht zukommt, ist auch für die Behandlung von Aufsichtsbeschwerden
 zuständig.
-3
 
 IV. Strafverfolgungsbehörden
+
 1. Stellung
 
 § 45
@@ -711,21 +635,17 @@ anderes geregelt ist.
 2. Behörden
 
 a. Staatsanwaltschaft
-
 § 46
-1
 
 Funktion, Bestand und Wahl
 
-Die Staatsanwaltschaft ist die oberste Strafverfolgungsbehörde für den ganzen Kanton.
+1 Die Staatsanwaltschaft ist die oberste Strafverfolgungsbehörde für den ganzen Kanton.
 
-Der Grosse Rat bestimmt die Zahl der voll-, haupt- und nebenamtlichen Staatsanwälte und
+2 Der Grosse Rat bestimmt die Zahl der voll-, haupt- und nebenamtlichen Staatsanwälte und
+
 Staatsanwältinnen durch Grossratsbeschluss.
-2
 
-3
-
-Er wählt die Staatsanwälte und Staatsanwältinnen auf eine Amtsdauer von vier Jahren.
+3 Er wählt die Staatsanwälte und Staatsanwältinnen auf eine Amtsdauer von vier Jahren.
 
 § 47
 
@@ -743,18 +663,15 @@ Geschäftsleiterin.
 
 Unterstellung
 
-Die Staatsanwaltschaft ist der Dienstaufsicht des Justiz- und Sicherheitsdepartementes 22 unterstellt. Sie
+1 Die Staatsanwaltschaft ist der Dienstaufsicht des Justiz- und Sicherheitsdepartementes 22 unterstellt. Sie
+
 orientiert das Departement regelmässig über den Geschäftsgang bei den Strafverfolgungsbehörden. 23
-1
 
-2
+2 Die Fachaufsicht übt das Obergericht aus.
 
-Die Fachaufsicht übt das Obergericht aus.
+3 Das Obergericht und das Justiz- und Sicherheitsdepartement 22 arbeiten bei der Wahrnehmung der
 
-Das Obergericht und das Justiz- und Sicherheitsdepartement 22 arbeiten bei der Wahrnehmung der
 Aufsichtsfunktionen zusammen. 23
-3
-
 § 50
 
 Organisation
@@ -762,38 +679,32 @@ Organisation
 Das Obergericht erlässt ein Reglement über die interne Organisation der Staatsanwaltschaft.
 
 b. Amtsstatthalterämter
-
 § 51
 
 Funktion und Bestand
 
-Die Amtsstatthalterämter sind Strafverfolgungsbehörden in allen Strafsachen mit Ausnahme derjenigen von
+1 Die Amtsstatthalterämter sind Strafverfolgungsbehörden in allen Strafsachen mit Ausnahme derjenigen von
+
 Kindern und Jugendlichen.
-1
 
-2
+2 In jedem Amt besteht ein Amtsstatthalteramt.
 
-In jedem Amt besteht ein Amtsstatthalteramt.
-
-3
-
-Das Amtsstatthalteramt des Amtes Luzern besteht aus den Abteilungen Luzern-Stadt und Luzern-Land.
+3 Das Amtsstatthalteramt des Amtes Luzern besteht aus den Abteilungen Luzern-Stadt und Luzern-Land.
 
 § 52
 
 Wahl
 
-Die in kantonalen Angelegenheiten Stimmberechtigten wählen in jedem Amtsgerichtskreis jeweils am
+1 Die in kantonalen Angelegenheiten Stimmberechtigten wählen in jedem Amtsgerichtskreis jeweils am
+
 gleichen Tag, an dem die Neuwahl der Amtsgerichte erfolgt, die Amtsstatthalter und Amtsstatthalterinnen
 sowie ihre Stellvertreter und Stellvertreterinnen.
-1
 
-Der Grosse Rat bestimmt die Zahl der voll-, haupt- und nebenamtlichen Amtsstatthalter und
+2 Der Grosse Rat bestimmt die Zahl der voll-, haupt- und nebenamtlichen Amtsstatthalter und
+
 Amtsstatthalterinnen sowie, mit Ausnahme der Amtsgerichtskreise Luzern-Stadt und Luzern-Land, die Zahl
 der Stellvertreter und Stellvertreterinnen durch Grossratsbeschluss. Die Amtsstatthalter und
 Amtsstatthalterinnen von Luzern-Stadt und Luzern-Land vertreten sich gegenseitig.
-2
-
 § 53
 
 Geschäftsleiter, Geschäftsleiterin
@@ -809,56 +720,48 @@ Die Amtsstatthalterämter sind der Staatsanwaltschaft unterstellt.
 
 Organisation
 
-Das Obergericht erlässt auf Antrag der Staatsanwaltschaft ein Reglement über die interne Organisation und
-den Pikettdienst der Amtsstatthalterämter.
-1
+1 Das Obergericht erlässt auf Antrag der Staatsanwaltschaft ein Reglement über die interne Organisation und
 
-Der Pikettdienst kann auch Amtsstatthaltern oder Amtsstatthalterinnen anderer Ämter sowie ihren
+den Pikettdienst der Amtsstatthalterämter.
+
+2 Der Pikettdienst kann auch Amtsstatthaltern oder Amtsstatthalterinnen anderer Ämter sowie ihren
+
 Stellvertretern oder Stellvertreterinnen übertragen werden.
-2
 
 § 56
-1
 
 Amtsschreiber, Amtsschreiberinnen
 
-Die Staatsanwaltschaft wählt für die Amtsstatthalterämter die Amtsschreiber oder Amtsschreiberinnen. 24
+1 Die Staatsanwaltschaft wählt für die Amtsstatthalterämter die Amtsschreiber oder Amtsschreiberinnen. 24
 
-Als Amtsschreiber oder Amtsschreiberin ist wählbar, wer das Anwaltspatent oder das Fähigkeitszeugnis für
+2 Als Amtsschreiber oder Amtsschreiberin ist wählbar, wer das Anwaltspatent oder das Fähigkeitszeugnis für
+
 Amtsschreiber oder Amtsschreiberinnen (Amtsschreiberpatent) hat.
-2
 
-3
+3 Das Amtsschreiberpatent wird in der Regel aufgrund einer Prüfung ausgestellt.
 
-Das Amtsschreiberpatent wird in der Regel aufgrund einer Prüfung ausgestellt.
+4 Der Regierungsrat wählt zur Abnahme der Prüfung eine Prüfungskommission auf eine Amtsdauer von vier
 
-Der Regierungsrat wählt zur Abnahme der Prüfung eine Prüfungskommission auf eine Amtsdauer von vier
 Jahren. Sie besteht aus einem Mitglied der Staatsanwaltschaft als Präsident oder als Präsidentin, einem
 Amtsstatthalter oder einer Amtsstatthalterin sowie einem Amtsschreiber oder einer Amtsschreiberin. 25
-4
 
-5
-
-Der Regierungsrat regelt das Nähere über die Erteilung des Fähigkeitszeugnisses in einem Reglement.
+5 Der Regierungsrat regelt das Nähere über die Erteilung des Fähigkeitszeugnisses in einem Reglement.
 
 c. Kantonales Untersuchungsrichteramt
-
 § 57
 
 Funktion, Bestand und Wahl
 
-Der Grosse Rat kann zur Verfolgung besonderer Straffälle im Kanton Luzern durch Grossratsbeschluss ein
+1 Der Grosse Rat kann zur Verfolgung besonderer Straffälle im Kanton Luzern durch Grossratsbeschluss ein
+
 kantonales Untersuchungsrichteramt errichten. Das kantonale Untersuchungsrichteramt kann in Abteilungen
 gegliedert werden.
-1
 
-Der Grosse Rat bestimmt die Zahl der voll-, haupt- und nebenamtlichen Untersuchungsrichter und
+2 Der Grosse Rat bestimmt die Zahl der voll-, haupt- und nebenamtlichen Untersuchungsrichter und
+
 Untersuchungsrichterinnen durch Grossratsbeschluss.
-2
 
-3
-
-Er wählt die Untersuchungsrichter und die Untersuchungsrichterinnen auf eine Amtsdauer von vier Jahren.
+3 Er wählt die Untersuchungsrichter und die Untersuchungsrichterinnen auf eine Amtsdauer von vier Jahren.
 
 § 58
 
@@ -881,30 +784,28 @@ den Pikettdienst des kantonalen Untersuchungsrichteramtes.
 
 Untersuchungsbeamte, Untersuchungsbeamtinnen
 
-Die Staatsanwaltschaft wählt für das kantonale Untersuchungsrichteramt die Untersuchungsbeamten und beamtinnen. 27
-1
+1 Die Staatsanwaltschaft wählt für das kantonale Untersuchungsrichteramt die Untersuchungsbeamten und -
 
-Für die Wahlvoraussetzungen und die Ablegung der Prüfung gelten § 56 Absätze 2–5 dieses Gesetzes
+beamtinnen. 27
+
+2 Für die Wahlvoraussetzungen und die Ablegung der Prüfung gelten § 56 Absätze 2–5 dieses Gesetzes
+
 sinngemäss.
-2
 
 d. Jugendanwaltschaft
-
 § 62
 
 Funktion, Bestand und Wahl
 
-Die Jugendanwaltschaft ist die Strafverfolgungsbehörde in Strafsachen von Kindern und Jugendlichen für
+1 Die Jugendanwaltschaft ist die Strafverfolgungsbehörde in Strafsachen von Kindern und Jugendlichen für
+
 den ganzen Kanton.
-1
 
-Der Grosse Rat bestimmt die Zahl der voll-, haupt- und nebenamtlichen Jugendanwälte und
+2 Der Grosse Rat bestimmt die Zahl der voll-, haupt- und nebenamtlichen Jugendanwälte und
+
 Jugendanwältinnen durch Grossratsbeschluss.
-2
 
-3
-
-Er wählt die Jugendanwälte und Jugendanwältinnen auf eine Amtsdauer von vier Jahren.
+3 Er wählt die Jugendanwälte und Jugendanwältinnen auf eine Amtsdauer von vier Jahren.
 
 § 63
 
@@ -921,13 +822,13 @@ Die Jugendanwaltschaft ist der Staatsanwaltschaft unterstellt.
 
 Organisation
 
-Das Obergericht erlässt auf Antrag der Staatsanwaltschaft ein Reglement über die interne Organisation und
-den Pikettdienst der Jugendanwaltschaft.
-1
+1 Das Obergericht erlässt auf Antrag der Staatsanwaltschaft ein Reglement über die interne Organisation und
 
-Der Pikettdienst kann auch Amtsstatthaltern oder Amtsstatthalterinnen sowie ihren Stellvertretern oder
+den Pikettdienst der Jugendanwaltschaft.
+
+2 Der Pikettdienst kann auch Amtsstatthaltern oder Amtsstatthalterinnen sowie ihren Stellvertretern oder
+
 Stellvertreterinnen übertragen werden.
-2
 
 3. Aufgaben und Befugnisse
 
@@ -938,20 +839,29 @@ Strafprozessordnung 28 .
 4. Amtsdauer
 
 § 67
+
+Grundsatz 28a
+
 Die Amtsdauer der Strafverfolgungsbehörden und der Geschäftsleiter oder Geschäfsleiterinnen fällt mit
 derjenigen der Amtsgerichte zusammen.
+§ 67a 28b
+
+Erneuerungswahlen im Jahr 2008
+
+Die Strafverfolgungsbehörden und die Geschäftsleiterinnen und -leiter werden bei den Erneuerungswahlen
+im Jahr 2008 für die Zeit bis zum Inkrafttreten der Schweizerischen Strafprozessordnung gewählt, längstens
+aber für eine Amtsdauer von vier Jahren.
 
 5. Ausserordentliche Bestellung
 
 § 68
-Das Obergericht kann auf bestimmte Zeit oder für bestimmte Fälle ausserordentliche Staatsanwälte und anwältinnen, Amtsstatthalter und -statthalterinnen, Untersuchungsrichter und -richterinnen, Jugendanwälte
+1 Das Obergericht kann auf bestimmte Zeit oder für bestimmte Fälle ausserordentliche Staatsanwälte und -
+
+anwältinnen, Amtsstatthalter und -statthalterinnen, Untersuchungsrichter und -richterinnen, Jugendanwälte
 und -anwältinnen, Amtsschreiber und -schreiberinnen sowie Untersuchungsbeamte und -beamtinnen
 bestellen.
-1
 
-2
-
-Die Bestimmungen über die Unterstellung (§§ 49, 54, 59 und 64) gelten sinngemäss.
+2 Die Bestimmungen über die Unterstellung (§§ 49, 54, 59 und 64) gelten sinngemäss.
 
 V. Übergangs- und Schlussbestimmungen
 § 69 29
@@ -964,15 +874,13 @@ der Kontrolle der kantonalen Verwaltung in einer Verordnung (Organisationsverord
 
 Neue Departementsbezeichnungen
 
-Die neuen Departementsbezeichnungen nach diesem Gesetz ersetzen die bisherigen
+1 Die neuen Departementsbezeichnungen nach diesem Gesetz ersetzen die bisherigen
+
 Departementsbezeichnungen in den geltenden Erlassen grundsätzlich wie folgt: Bau-, Umwelt- und
 Wirtschaftsdepartement statt Bau- und Verkehrsdepartement oder Wirtschaftsdepartement, Bildungs- und
 Kulturdepartement statt Bildungsdepartement, Justiz- und Sicherheitsdepartement statt Justiz-, Gemeindeund Kulturdepartement oder Sicherheitsdepartement.
-1
 
-2
-
-Daneben werden ersetzt:
+2 Daneben werden ersetzt:
 
 – in den Kulturgüterschutz- und Kulturförderungserlassen, ausgenommen die Erlasse über das
 Archivwesen, sowie in den Erlassen über das Jugendförderungswesen die Bezeichnung Justiz-, Gemeindeund Kulturdepartement durch Bildungs- und Kulturdepartement,
@@ -981,12 +889,14 @@ durch Bau-, Umwelt- und Wirtschaftsdepartement,
 – in den Erlassen über die Niederlassung und den Aufenthalt sowie die Zwangsmassnahmen im
 Ausländerrecht, über das Handelsregisterwesen und das Gastgewerbewesen die Bezeichnung
 Wirtschaftsdepartement durch Justiz- und Sicherheitsdepartement.
+
 § 71
 
 Gesetzesänderungen
 
 Das Grossratsgesetz 31 , das Behördengesetz 32 , das Personalgesetz 33 , das Gemeindegesetz 34 , das Gesetz
-über die Gerichtsorganisation 35 , das Gesetz über die Strafprozessordnung 36 und das Finanzhaushaltgesetz 37
+über die Gerichtsorganisation 35 , das Gesetz über die Strafprozessordnung 36 und das Finanzhaushaltgesetz
+37
 werden gemäss Anhang 38 geändert.
 § 72
 
@@ -1003,14 +913,12 @@ Bestimmungen dieses Gesetzes gewählt.
 
 Inkrafttreten
 
-Das Gesetz tritt nach Annahme der Verfassungsänderungen im Zusammenhang mit der Neuorganisation des
-Regierungsrates und der kantonalen Verwaltung 40 , frühestens jedoch am 1. Juli 1995, in Kraft. Es unterliegt
-dem fakultativen Referendum 41 .
-1
+1 Das Gesetz tritt nach Annahme der Verfassungsänderungen im Zusammenhang mit der Neuorganisation
 
-2
+des Regierungsrates und der kantonalen Verwaltung 40 , frühestens jedoch am 1. Juli 1995, in Kraft. Es
+unterliegt dem fakultativen Referendum 41 .
 
-Der Regierungsrat bestimmt das Inkrafttreten 42 .
+2 Der Regierungsrat bestimmt das Inkrafttreten 42 .
 
 Luzern, 13. März 1995
 
@@ -1054,6 +962,10 @@ Kulturdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
 2000 323).
 27 Fassung gemäss Personalgesetz vom 26. Juni 2001, in Kraft seit dem 1. Januar 2003 (G 2002 305).
 28 SRL Nr. 305
+28a Eingefügt durch Änderung des Gesetzes über die Gerichtsorganisation vom 3. Dezember 2007, in Kraft seit dem 15. Februar 2008 (G
+2008 106).
+28b Eingefügt durch Änderung des Gesetzes über die Gerichtsorganisation vom 3. Dezember 2007, in Kraft seit dem 15. Februar 2008 (G
+2008 106).
 29 Fassung gemäss Änderung vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125).
 30 Fassung gemäss Änderung vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
 31 SRL Nr. 30
@@ -1146,6 +1058,9 @@ Stimmrechtsgesetz, 27. 5. 02
 Änderung
 Änderung
 17. 2. 03
+Gesetz über die
+3. 12. 07
+Gerichtsorganisation, Änderung
 
 K 2001 1707
 K 2002 1355
@@ -1164,12 +1079,18 @@ geändert
 geändert
 
 K 2003 479
+K 2007 3413
 
 G 2003 89
+G 2008 106
 
 §§ 4, 5, 23, 70
+§ 67
+§67a
 
 geändert
+geändert
+eingefügt
 
 3.
 
@@ -1178,5 +1099,6 @@ geändert
 5.
 6.
 7.
+8.
 
 1
