@@ -4,8 +4,8 @@ sr: "0.108"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/239"
 title: "Übereinkommen vom 18. Dezember 1979 zur Beseitigung jeder Form von Diskriminierung der Frau"
 lang: "de"
-version: "2007-02-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/239/20070219/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-239-20070219-de-pdf-a.pdf"
+version: "2008-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/239/20080215/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-239-20080215-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 4. Oktober 19962
 Schweizerische Ratifikationsurkunde hinterlegt am 27. März 1997
 In Kraft getreten für die Schweiz am 26. April 1997
 
-(Stand am 19. Februar 2007)
+(Stand am 15. Februar 2008)
 
 Die Vertragsstaaten dieses Übereinkommens –
 im Hinblick darauf, dass die Charta der Vereinten Nationen3 den Glauben an die
@@ -32,8 +32,7 @@ alle Menschen frei und an Würde und Rechten gleich geboren sind und dass jeder
 ohne irgendeinen Unterschied, einschliesslich eines Unterschieds aufgrund des
 Geschlechts, Anspruch hat auf alle in der genannten Erklärung aufgeführten Rechte
 und Freiheiten;
-im Hinblick darauf, dass die Vertragsstaaten der Internationalen Menschenrechtspakte4 verpflichtet sind, die Gleichberechtigung von Mann und Frau bei der
-Ausübung aller wirtschaftlichen, sozialen, kulturellen, bürgerlichen und politischen
+im Hinblick darauf, dass die Vertragsstaaten der Internationalen Menschenrechtspakte4 verpflichtet sind, die Gleichberechtigung von Mann und Frau bei der Ausübung aller wirtschaftlichen, sozialen, kulturellen, bürgerlichen und politischen
 Rechte sicherzustellen;
 in Anbetracht der unter der Schirmherrschaft der Vereinten Nationen und der Sonderorganisationen geschlossenen internationalen Übereinkommen zur Förderung der
 Gleichberechtigung von Mann und Frau;
@@ -41,8 +40,7 @@ im Hinblick ferner auf die Entschliessungen, Erklärungen und Empfehlungen der
 Vereinten Nationen und der Sonderorganisationen zur Förderung der Gleichberechtigung von Mann und Frau;
 jedoch besorgt darüber, dass die Frau trotz dieser verschiedenen Urkunden noch
 immer weitgehend diskriminiert wird;
-unter Hinweis darauf, dass die Diskriminierung der Frau die Grundsätze der Gleichberechtigung und der Achtung der Menschenwürde verletzt, die Frauen daran hindert, unter den gleichen Voraussetzungen wie Männer am politischen, sozialen,
-wirtschaftlichen und kulturellen Leben ihres Landes teilzunehmen, das Wachstum
+unter Hinweis darauf, dass die Diskriminierung der Frau die Grundsätze der Gleichberechtigung und der Achtung der Menschenwürde verletzt, die Frauen daran hindert, unter den gleichen Voraussetzungen wie Männer am politischen, sozialen, wirtschaftlichen und kulturellen Leben ihres Landes teilzunehmen, das Wachstum des
 
 AS 1999 1579; BBl 1995 IV 901
 1
@@ -61,8 +59,10 @@ SR 0.103.1/.2
 
 Menschenrechte und Grundfreiheiten
 
-des Wohlstands von Gesellschaft und Familie hemmt und der Frau die volle Entfaltung ihrer Fähigkeiten im Dienste ihres Landes und der Menschheit erschwert;
-besorgt darüber, dass dort, wo Armut herrscht, Frauen beim Zugang zu Nahrungsmitteln, Gesundheitseinrichtungen, Bildung, Ausbildung und Beschäftigungsmöglichkeiten sowie bei der Befriedigung sonstiger Bedürfnisse am ehesten benachteiligt werden;
+Wohlstands von Gesellschaft und Familie hemmt und der Frau die volle Entfaltung
+ihrer Fähigkeiten im Dienste ihres Landes und der Menschheit erschwert;
+besorgt darüber, dass dort, wo Armut herrscht, Frauen beim Zugang zu Nahrungsmitteln, Gesundheitseinrichtungen, Bildung, Ausbildung und Beschäftigungsmöglichkeiten sowie bei der Befriedigung sonstiger Bedürfnisse am ehesten benachteiligt
+werden;
 in der Überzeugung, dass die Errichtung der neuen Weltwirtschaftsordnung auf der
 Grundlage von Gleichheit und Gerechtigkeit wesentlich zur Förderung der Gleichberechtigung von Mann und Frau beitragen wird;
 nachdrücklich darauf hinweisend, dass die Beseitigung der Apartheid, jeder Form
@@ -73,7 +73,8 @@ in Bekräftigung dessen, dass die Festigung des Weltfriedens und der internation
 Sicherheit, die internationale Entspannung, die Zusammenarbeit zwischen allen
 Staaten ungeachtet ihrer Gesellschafts- und Wirtschaftsordnung, die allgemeine und
 vollständige Abrüstung – insbesondere die nukleare Abrüstung unter strenger und
-wirksamer internationaler Kontrolle –, die Durchsetzung der Grundsätze der Gerechtigkeit, der Gleichberechtigung und des beiderseitigen Nutzens in den zwischenstaatlichen Beziehungen und die Verwirklichung des Rechts der unter Fremdund Kolonialherrschaft sowie ausländischer Besetzung lebenden Völker auf Selbstbestimmung und Unabhängigkeit sowie die Achtung der nationalen Souveränität
+wirksamer internationaler Kontrolle –, die Durchsetzung der Grundsätze der Gerechtigkeit, der Gleichberechtigung und des beiderseitigen Nutzens in den zwischenstaatlichen Beziehungen und die Verwirklichung des Rechts der unter Fremd- und
+Kolonialherrschaft sowie ausländischer Besetzung lebenden Völker auf Selbstbestimmung und Unabhängigkeit sowie die Achtung der nationalen Souveränität
 und der territorialen Unversehrtheit den sozialen Fortschritt und die soziale Entwicklung fördern und somit zur Verwirklichung der vollen Gleichberechtigung von
 Mann und Frau beitragen werden;
 überzeugt, dass die grösstmögliche und gleichberechtigte Mitwirkung der Frau in
@@ -376,8 +377,7 @@ Entwicklungsplänen;
 
 b)
 
-Zugang zu angemessenen Gesundheitsdiensten, einschliesslich Aufklärungsund Beratungsdiensten und sonstigen Einrichtungen auf dem Gebiet der
-Familienplanung;
+Zugang zu angemessenen Gesundheitsdiensten, einschliesslich Aufklärungsund Beratungsdiensten und sonstigen Einrichtungen auf dem Gebiet der Familienplanung;
 
 c)
 
@@ -511,8 +511,6 @@ Vorsitzenden des Ausschusses durch das Los bestimmt.
 statt. Die Amtszeit zweier der bei dieser Gelegenheit gewählten zusätzlichen Mitglieder läuft nach zwei Jahren ab; die Namen dieser beiden Mitglieder werden vom
 Ausschussvorsitzenden durch das Los bestimmt.
 (7) Zur Besetzung eines unerwartet verwaisten Sitzes ernennt der Vertragsstaat, dessen Sachverständiger aufgehört hat, Mitglied des Ausschusses zu sein, mit Zustimmung des Ausschusses einen anderen Sachverständigen unter seinen Staatsangehörigen.
-(8) Die Ausschussmitglieder erhalten mit Zustimmung der Generalversammlung
-Bezüge aus Mitteln der Vereinten Nationen; die näheren Einzelheiten werden von
 
 10
 
@@ -520,6 +518,8 @@ Beseitigung jeder Form von Diskriminierung der Frau - Übereink.
 
 0.108
 
+(8) Die Ausschussmitglieder erhalten mit Zustimmung der Generalversammlung
+Bezüge aus Mitteln der Vereinten Nationen; die näheren Einzelheiten werden von
 der Generalversammlung unter Berücksichtigung der Bedeutung der Aufgaben des
 Ausschusses festgesetzt.
 (9) Der Generalsekretär der Vereinten Nationen stellt dem Ausschuss das Personal
@@ -597,7 +597,8 @@ Beseitigung jeder Form von Diskriminierung der Frau - Übereink.
 0.108
 
 Art. 27
-(1) Dieses Übereinkommen tritt am dreissigsten Tag nach Hinterlegung der zwanzigsten Ratifikations- oder Beitrittsurkunde beim Generalsekretär der Vereinten
+(1) Dieses Übereinkommen tritt am dreissigsten Tag nach Hinterlegung der
+zwanzigsten Ratifikations- oder Beitrittsurkunde beim Generalsekretär der Vereinten
 Nationen in Kraft.
 (2) Für jeden Staat, der nach Hinterlegung der zwanzigsten Ratifikations- oder Beitrittsurkunde dieses Übereinkommen ratifiziert oder ihm beitritt, tritt es am dreissigsten Tag nach Hinterlegung seiner Ratifikations- oder Beitrittsurkunde in Kraft.
 Art. 28
@@ -633,7 +634,6 @@ Menschenrechte und Grundfreiheiten
 
 Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Übereinkommen unterschrieben.
 Geschehen in New York am 18. Dezember 1979.
-
 (Es folgen die Unterschriften)
 
 14
@@ -642,7 +642,7 @@ Geschehen in New York am 18. Dezember 1979.
 
 Beseitigung jeder Form von Diskriminierung der Frau - Übereink.
 
-Geltungsbereich am 19. Februar 20075
+Geltungsbereich am 15. Februar 20085
 Vertragsstaaten
 
 Ratifikation
@@ -686,7 +686,7 @@ Chile*
 China*
 Hongkonga
 Macau* b
-Cook-Inseln*
+Cook-Inseln
 Costa Rica
 Côte d’Ivoire
 Dänemark* **
@@ -1070,7 +1070,7 @@ Liberia
 Libyen*
 Liechtenstein*
 Litauen
-Luxemburg*
+Luxemburg
 Madagaskar
 Malawi*
 Malaysia*
@@ -1093,13 +1093,13 @@ Myanmar*
 Namibia
 Nepal
 Neuseeland*
-Cook-Inseln*
 Niue*
 Nicaragua
-Niederlande* **
+Niederlande* ** c
 Aruba
 Niederländische Antillen
 Niger*
+Nigeria
 
 17. Oktober
 1986
@@ -1170,8 +1170,6 @@ Niger*
 1985
 10. Januar
 1985
-10. Januar
-1985
 27. Oktober
 1981
 23. Juli
@@ -1182,6 +1180,8 @@ Niger*
 1991
 8. Oktober
 1999 B
+13. Juni
+1985
 
 16. November 1986
 29. März
@@ -1229,7 +1229,7 @@ Niger*
 2001
 8. August
 1984
-17. September 1991
+17. November 1991
 3. September 1981
 1. Oktober
 2004
@@ -1251,8 +1251,6 @@ Niger*
 1985
 9. Februar
 1985
-9. Februar
-1985
 26. November 1981
 22. August
 1991
@@ -1261,6 +1259,8 @@ Niger*
 22. August
 1991
 7. November 1999
+13. Juli
+1985
 17
 
 0.108
@@ -1276,7 +1276,6 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
-Nigeria
 Norwegen**
 Oman*
 Österreich* **
@@ -1289,7 +1288,7 @@ Philippinen
 Polen**
 Portugal**
 Ruanda
-Rumänien
+Rumänien**
 Russland
 St. Kitts und Nevis
 St. Lucia
@@ -1302,12 +1301,12 @@ Saudi-Arabien*
 Schweden**
 Schweiz*
 Senegal
-Serbien und Montenegro
+Serbien
 Seychellen
 Sierra Leone
 Simbabwe
 Singapur*
-Slowakei
+Slowakei**
 Slowenien
 Spanien* **
 Sri Lanka
@@ -1320,9 +1319,8 @@ Tansania
 Thailand*
 Timor-Leste
 Togo
+Trinidad und Tobago*
 
-13. Juni
-1985
 21. Mai
 1981
 7. Februar
@@ -1403,9 +1401,9 @@ Togo
 16. April
 2003 B
 26. September 1983 B
+12. Januar
+1990
 
-13. Juli
-1985
 3. September 1981
 9. März
 2006
@@ -1476,6 +1474,8 @@ Togo
 2003
 26. Oktober
 1983
+11. Februar
+1990
 
 18
 
@@ -1492,9 +1492,8 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
-Trinidad und Tobago*
 Tschad
-Tschechische Republik
+Tschechische Republik**
 Tunesien*
 Türkei*
 Turkmenistan
@@ -1518,8 +1517,6 @@ Vietnam*
 Zentralafrikanische Republik
 Zypern
 
-12. Januar
-1990
 9. Juni
 1995 B
 22. Februar
@@ -1553,8 +1550,6 @@ Zypern
 7. April
 1986
 
-11. Februar
-1990
 9. Juli
 1995
 1. Januar
@@ -1606,6 +1601,8 @@ a
 
 b
 
+c
+
 1986
 1986
 1982
@@ -1634,6 +1631,7 @@ Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bilde
 Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund
 der chinesischen Erklärung vom 19. Okt. 1999 ist das Übereink. seit dem 20. Dez. 1999
 auch in der SAR Macau anwendbar.
+Für das Königreich in Europa.
 
 19
 
