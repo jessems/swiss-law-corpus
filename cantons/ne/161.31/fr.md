@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "161.31"
 title: "Règlement d'exécution de la loi sur l'assistance pénale, civile et administrative"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/56939/fr"
+version: "2008-02-15"
+source: "https://www.lexfind.ch/tolv/56940/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10779"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ de la loi sur l’assistance pénale, civile et administrative
 (RELAPCA)
 
 Etat au
-er
-1 janvier 2008
+15 février 2008
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'assistance pénale, civile et administrative (LAPCA), du 27 juin
@@ -147,20 +146,23 @@ l'importance et de la difficulté de la cause ainsi que de la responsabilité qu
 
 2. Tarif horaire
 
-Art. 11 La rémunération de l'avocat est calculée selon le tarif horaire suivant:
-a) pour l'activité d'un avocat indépendant ....................................... 170 francs
-b) pour l'activité d'un collaborateur titulaire du brevet d'avocat ....... 125 francs
-c) pour l'activité d'un avocat-stagiaire ............................................. 75 francs
-taxe sur la valeur ajoutée (TVA) non comprise.
+Art. 116) L’indemnité versée à l’avocat d’office est en principe calculée selon
+le tarif suivant:
+a) pour l'activité d'un avocat indépendant ....................................... 180 francs
 4)
 5)
+6)
 
 2
 
 Abrogé par A du 13 février 2008 (FO 2008 N° 13) avec effet rétroactif au 1er janvier 2008
 Teneur selon A du 13 février 2008 (FO 2008 N° 13) avec effet rétroactif au 1er janvier 2008
+Teneur selon A du 6 février 2008 (FO 2008 N° 12)
 
 161.31
+b) pour l'activité d'un collaborateur titulaire du brevet d'avocat ....... 130 francs
+c) pour l'activité d'un avocat-stagiaire ............................................. 80 francs
+taxe sur la valeur ajoutée (TVA) non comprise.
 3. Frais de
 déplacement
 
@@ -178,7 +180,7 @@ intérêts qui ont été confiés à l'avocat.
 Abrogation
 
 Art. 14 Le règlement d'exécution de la loi sur l'assistance judiciaire et
-administrative (RELAJA), du 1er décembre 19996), est abrogé.
+administrative (RELAJA), du 1er décembre 19997), est abrogé.
 
 Entrée en vigueur
 et publication
@@ -194,7 +196,7 @@ Le présent règlement entre en vigueur le 1er janvier 2007.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-6)
+7)
 
 FO 1999 N° 95
 
