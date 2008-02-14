@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.109"
 title: "Reglement betreffend den Erziehungsrat"
 lang: "de"
-version: "1985-12-27"
-source: "https://www.lexfind.ch/tolv/93488/de"
+version: "2008-02-15"
+source: "https://www.lexfind.ch/tolv/93490/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18590"
 format: "pdf"
 ---
@@ -14,107 +14,78 @@ format: "pdf"
 
 Reglement
 betreffend den Erziehungsrat
-vom 11. Dezember 1985
-
+vom 16. August 2007
+______________________________________________________________
 Der Staatsrat des Kantons Wallis
-eingesehen die Artikel 109 und 110 des Gesetzes vom 4. Juli 1962 über das
-öffentliche Unterrichtswesen;
-erwägend die Notwendigkeit, das Reglement vom 6. März 1964 betreffend
-den Erziehungsrat neu anzupassen;
-auf Antrag des Erziehungsdepartementes,
+eingesehen die Artikel 109 und 110 des Gesetzes über das öffentliche Unterrichtswesen vom 4. Juli 1962;
+eingesehen das Reglement über die Organisation der Kantonsverwaltung vom
+15. Januar 1997;
+eingesehen die Verordnung über die Befugnisse des Präsidiums und der Departement vom 24. April 1996 / 1. Mai 1997;
+auf Antrag des Departements für Erziehung, Kultur und Sport,
 beschliesst:
-
 Art. 1
 Anwendungsbereich
-Dieses Reglement legt die Organisation und die Aufgaben und Befugnisse des
-Erziehungsrates (nachfolgend Rat genannt) fest.
+Dieses Reglement legt die Organisation und die Aufgaben des Erziehungsrates (nachfolgend Rat genannt) fest.
 Art. 2
 Aufgabe
-Der Erziehungsrat ist das beratende Organ des Erziehungsdepartementes
-(nachfolgend Departement genannt) für allgemeine Schul- und Bildungsfragen.
+Der Rat ist das beratende Organ des Departements für Erziehung, Kultur und
+Sport (nachfolgend Departement genannt) für Fragen im Bereich der Erziehung und der Ausbildung.
 Art. 3
 Ernennung und Amtsdauer
 Seine Mitglieder werden vom Staatsrat jeweils für eine Verwaltungsperiode
-ernannt. Ihre Amtsdauer kann vier Verwaltungsperioden nicht übersteigen. Sie
-kann auch nicht über das 70. Altersjahr hinaus verlängert werden.
+ernannt. Ihre Amtsdauer kann drei Verwaltungsperioden nicht übersteigen.
 Art. 4
 Zusammensetzung
-Der Rat besteht aus 21 bis 25 Mitgliedern, der Vorsteher des
-Erziehungsdepartementes inbegriffen. Dem Rat gehören an:
-– der Departementsvorsteher als Präsident;
-– der Vorsteher des Amtes für Primarschulen und Lehrerseminarien;
-– der Vorsteher des Mittelschulamtes;
-– der Vorsteher des Amtes für Berufsbildung;
-– der Vorsteher der Verwaltungsabteilung;
-– ein Mitglied der kantonalen Primarschulkommission;
-– ein Mitglied der kantonalen Mittelschulkommission;
-– ein Mitglied der kantonalen Kommission für die Berufsbildung;
-– ein Vertreter der römisch-katholischen Kirche;
-– ein Vertreter der reformierten Kirche des Kantons Wallis;
+1
+Der Rat besteht aus 10 bis 15 Mitgliedern, der Departementsvorsteher inbegriffen, der das Präsidium innehat. Dem Rat gehören Vertreter der betroffenen
+Kreise an.
+2
+Die Mitglieder werden so ausgewählt, um eine bestmögliche Vertretung der
+verschiedenen Interessen, insbesondere jene der Sozialpartner, sowie eine
+Ausgewogenheit zwischen Männern und Frauen, zu gewährleisten und zu
+vermeiden, den Rat unnötigerweise schwerfällig zu machen.
+3
+Entsprechend den zu behandelnden Themen können Dienstchefs sowie weitere Kaderpersonen des Departements oder der kantonalen Verwaltung zu den
+Sitzungen eingeladen werden.
 
 400.109
--2– zwei Vertreter aus dem Lehrpersonal der Primarschule;
-– zwei Vertreter aus dem Lehrpersonal der Orientierungsschule;
-– ein Vertreter der Mittelschullehrer-Vereinigung;
-– ein Vertreter der Vereinigung der Berufsschullehrer;
-– zwei Vertreter der Eltern;
-– zwei Vertreter der Wirtschafts- und der Sozialkreise;
-– ein Vertreter des öffentlichen Gesundheitswesens;
-– ein Vertreter der Schul- und Berufsberatung;
-– ein Vertreter der Kulturkreise;
-– ein Vertreter der Sportkreise.
-Bei der Wahl der Mitglieder werden die Sprachregionen und die politischen
-Kreise gebührend berücksichtigt.
-Art. 5
-Sitzungen
-Ordentliche Sitzungen finden sooft als notwendig statt, aber mindestens einmal jährlich. Zu ausserordentlichen Sitzungen kann der Rat einberufen werden:
-a) wenn der Präsident es als notwendig erachtet;
-b) wenn mindestens sieben Mitglieder es verlangen;
-c) wenn die Primar-, die Mittelschulkommission oder die Kommission für die
-Berufsbildung es wünscht.
-Art. 6
-Vorgehen
-An den Sitzungen können nur Gegenstände behandelt werden, die auf der
-Tagesordnung aufgeführt sind.
-Der Präsident legt die Tagesordnung fest und bestimmt die Dringlichkeit der
-Verhandlungsgegenstände.
-Bei besonderen und dringenden Fällen kann der Rat schriftlich um Stellungnahme ersucht werden.
-Für Stellungnahmen und Vorschläge des Rates ist die Annahme durch die
-Mehrheit der Mitglieder erforderlich.
-Art. 7
-Aufgabenbereich
-Der Rat hat vor allem folgende Aufgaben:
-a) die Förderung des Ideenaustausch zwischen allen an der Erziehung Beteiligten in wichtigen Schul- und Bildungsfragen;
+-2Art. 5
+Aufgabenbereiche
+Der Rat hat insbesondere folgende Aufgaben:
+a) die Förderung des Ideenaustausches zwischen allen an der Erziehung beteiligten Partnern in wichtigen Schul- und Bildungsfragen;
 b) das Studium von Themen, die von den Ratsmitgliedern vorgeschlagen
 werden;
-c) die Stellungnahmen:
-zur Organisation und zum allgemeinen Schulbetrieb;
-zur Ausarbeitung und Abänderung von Gesetzestexten (Gesetzen und Dekreten).
-Art. 8
-Kommission
-Für das Studium besonderer Fragen, besonders auf dem Gebiet der vertikalen
-Koordinaten der Programme und der Lehrmittel können innerhalb des Rates
-Kommissionen ernannt werden.
-
-400.109
--3Art. 9
-Experten, Berater
-Im Einverständnis mit dem Departementsvorsteher können bei der Behandlung wichtiger Schul- und Erziehungsfragen Experten, Berater oder Fachleute
-zu den Sitzungen eingeladen werden.
-Art. 10
-Honorare
-Mit Ausnahme der Staatsangestellten werden die Ratsmitglieder für ihre Teilnahme an den Sitzungen nach dem vom Staatsrat festgelegten Tarif für die
-Experten entschädigt.
-Art. 11
-Aufhebungsklausel
-Dieses Reglement hebt jenes vom 6. März 1964 und alle gegenteiligen Bestimmungen auf.
-Art. 12
-Publikation und Inkrafttreten
-Dieses Reglement wird im Amtsblatt des Kantons Wallis veröffentlicht und
-tritt sofort in Kraft.1
-So angenommen im Staatsrat zu Sitten, den 11. Dezember 1985.
-Der Präsident des Staatsrates: Dr. Bernard Bornet
-Der Staatskanzler: Gaston Moulin
+c) die Stellungnahmen zur Ausarbeitung oder Abänderung von wichtigen
+Gesetzestexten.
+Art. 6
+Sitzungen
+Der Rat tagt sooft als notwendig, aber mindestens einmal jährlich. Er kann zu
+einer aussergewöhnlichen Sitzung einberufen werden, wenn es der Präsident
+als notwendig erachtet oder auf Antrag von mindestens sieben seiner Mitglieder.
+Art. 7
+Vorgehen
 1
-
-Inkrafttreten am 27. Dezember 1985.
+An den Sitzungen können nur Gegenstände behandelt werden, die auf der
+Tagesordnung aufgeführt sind.
+2
+Der Präsident legt die Tagesordnung fest und bestimmt die Dringlichkeit der
+Verhandlungsgegenstände.
+3
+Bei besonderen und dringenden Fällen kann der Rat mündlich oder schriftlich um Stellungnahme ersucht werden.
+4
+Für Stellungnahmen und Vorschläge des Rates ist die Annahme durch die
+Mehrheit der Mitglieder erforderlich.
+Art. 8
+Administrative Unterkommissionen oder Arbeitsgruppen
+Der Rat kann für die Prüfung spezifischer Fragen administrative Unterkommissionen oder Arbeitsgruppen ernennen.
+Art. 9
+Honorare
+Mit Ausnahme der vollzeitlich vom Staat entlöhnten Angestellten, Beamten
+und Lehrpersonen werden die Ratsmitglieder für ihre Teilnahme an den Sitzungen nach dem vom Staatsrat festgelegten Tarif für die Experten entschädigt.
+Art. 10
+Aufhebungsklausel und Inkrafttreten
+Dieses Reglement hebt jenes vom 11. Dezember 1985 und alle gegenteiligen
+Bestimmungen auf. Es tritt mit der Veröffentlichung im Amtsblatt in Kraft.
+So angenommen im Staatsrat zu Sitten, den 16. August 2007.
+Der Präsident des Staatsrates: Jean-Jacques Rey-Bellet
+Der Staatskanzler: Henri v. Roten
