@@ -4,8 +4,8 @@ sr: "0.103.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/750_750_750"
 title: "Patto internazionale del 16 dicembre 1966 relativo ai diritti civili e politici"
 lang: "it"
-version: "2007-05-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20070507/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20070507-it-pdf-a.pdf"
+version: "2008-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20080215/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20080215-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 13 dicembre 19912
 Istrumento d’adesione depositato dalla Svizzera il 18 giugno 1992
 Entrato in vigore per la Svizzera il 18 settembre 1992
 
-(Stato 7 maggio 2007)
+(Stato 15 febbraio 2008)
 
 Gli Stati parti del presente Patto,
 considerato che, in conformità ai principi enunciati nello Statuto delle Nazioni
@@ -892,7 +892,7 @@ egualmente fede, sarà depositato negli archivi delle Nazioni Unite.
 
 Diritti dell’uomo e libertà fondamentali
 
-Campo d’applicazione il 22 dicembre 20066
+Campo d’applicazione il 15 febbraio 20086
 Stati partecipanti
 
 Ratifica
@@ -907,10 +907,10 @@ Andorra
 Angola
 Argentina*
 Armenia
-Australia*
-Austria* **
+Australia* **
+Austria**
 Azerbaigian
-Bahrein
+Bahrein*
 Bangladesh*
 Barbados*
 Belarus*
@@ -926,7 +926,7 @@ Burkina Faso
 Burundi
 Cambogia
 Camerun
-Canada*
+Canada* **
 Capo Verde
 Ceca, Repubblica* **
 Ciad
@@ -1131,7 +1131,7 @@ Ecuador*
 Egitto*
 El Salvador
 Eritrea
-Estonia
+Estonia**
 Etiopia
 Filippine*
 Finlandia* **
@@ -1377,10 +1377,10 @@ Malta*
 Marocco
 Mauritania*
 Maurizio
-Messico*
+Messico* **
 Moldova
 Monaco*
-Mongolia
+Mongolia*
 Montenegro
 Mozambico
 Namibia
@@ -1391,7 +1391,7 @@ Nigeria
 Norvegia* **
 Nuova Zelanda*
 Paesi Bassi* **
-Antille olandesi* **
+Antille olandesi
 Aruba
 Panama
 Paraguay
@@ -1399,8 +1399,8 @@ Perù*
 Polonia* **
 Portogallo* **
 Regno Unito* **
-Bermuda*
-Gibilterra*
+Bermuda
+Gibilterra
 gruppo Pitcairn (Ducie, Oeno,
 Henderson e Pitcairn)*
 
@@ -1499,7 +1499,7 @@ Henderson e Pitcairn)*
 10 marzo
 20 febbraio
 18 novembre
-17 settembre
+17 novembre
 23 marzo
 22 marzo
 19 dicembre
@@ -1601,17 +1601,17 @@ successione (S)
 
 Entrata in vigore
 
-Guernesey*
-Isola di Man*
-Isole Caimane*
-Isole Falkland*
-Isole Turche e Caicos*
-Isole Vergini britanniche*
-Jersey*
-Montserrat*
+Guernesey
+Isola di Man
+Isole Caimane
+Isole Falkland
+Isole Turche e Caicos
+Isole Vergini britanniche
+Jersey
+Montserrat
 Sant’Elena e dipendenze
 (Ascension e Tristan da
-Cunha)*
+Cunha)
 Rep. Centrafricana
 Romania*
 Ruanda
@@ -1637,7 +1637,6 @@ Svizzera*
 Swaziland
 Tagikistan
 Tanzania
-Thailandia*
 Timor-Leste
 Togo
 Trinidad e Tobago*
@@ -1645,6 +1644,7 @@ Tunisia*
 Turchia*
 Turkmenistan
 Ucraina*
+Uganda
 
 20 maggio
 20 maggio
@@ -1708,7 +1708,6 @@ Ucraina*
 26 marzo
 4 gennaio
 11 giugno
-29 ottobre
 18 settembre
 24 maggio
 21 dicembre
@@ -1716,6 +1715,7 @@ Ucraina*
 23 settembre
 1° maggio
 12 novembre
+21 giugno
 
 1976
 1981 A
@@ -1743,7 +1743,6 @@ Ucraina*
 2004 A
 1999 A
 1976 A
-1996 A
 2003 A
 1984 A
 1978 A
@@ -1751,6 +1750,7 @@ Ucraina*
 2003
 1997 A
 1973
+1995 A
 
 20 agosto
 8 agosto
@@ -1778,7 +1778,6 @@ Ucraina*
 26 giugno
 4 aprile
 11 settembre
-29 gennaio
 18 dicembre
 24 agosto
 21 marzo
@@ -1786,6 +1785,7 @@ Ucraina*
 23 dicembre
 1° agosto
 23 marzo
+21 settembre
 
 1976
 1981
@@ -1813,7 +1813,6 @@ Ucraina*
 2004
 1999
 1976
-1997
 2003
 1984
 1979
@@ -1821,6 +1820,7 @@ Ucraina*
 2003
 1997
 1976
+1995
 23
 
 0.103.2
@@ -1834,8 +1834,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Uganda
-Ungheria*
+Ungheria* **
 Uruguay
 Uzbekistan
 Venezuela*
@@ -1843,8 +1842,8 @@ Vietnam*
 Yemen*
 Zambia
 Zimbabwe*
+Thailandia*
 
-21 giugno
 17 gennaio
 1° aprile
 28 settembre
@@ -1853,13 +1852,13 @@ Zimbabwe*
 9 febbraio
 10 aprile
 13 maggio
+29 ottobre
 
 *
 **
 
 Entrata in vigore
 
-1995 A
 1974
 1970
 1995 A
@@ -1868,8 +1867,8 @@ Entrata in vigore
 1987 A
 1984 A
 1991 A
+1996 A
 
-21 settembre
 23 marzo
 23 marzo
 28 dicembre
@@ -1878,8 +1877,8 @@ Entrata in vigore
 9 maggio
 10 luglio
 13 agosto
+29 gennaio
 
-1995
 1976
 1976
 1995
@@ -1888,14 +1887,14 @@ Entrata in vigore
 1987
 1984
 1991
+1997
 
 Riserve e dichiarazioni.
-Obiezione.
-Le riserve, dichiarazioni e obiezioni, non sono pubblicate nella RU, ad eccezione di quelle
-della Svizzera. I testi francese e inglese si possono consultare sul sito Internet
-dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ od ottenere presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali,
-3003 Berna.
+Obiezioni.
+Le riserve, dichiarazioni e obiezioni, non sono pubblicate nella RU, eccetto quelle della
+Svizzera. I testi originali possono essere consultati sul sito Interent delle Nazioni Unite:
+http://untreaty.un.org/ oppure ottenuti presso il DDIP/DFAE, Sezione trattati
+internazionali, 3003 Berna.
 
 Dichiarazioni in merito al riconoscimento della competenza
 del Comitato dei diritti dell’uomo in virtù dell’articolo 41
@@ -1912,7 +1911,8 @@ Articolo 10 paragrafo 2 lettera b9
 Articolo 12 paragrafo 1
 Il diritto di circolare e di scegliere liberamente la propria residenza è applicabile con
 riserva delle disposizioni della legislazione federale sugli stranieri, secondo cui i
-
+permessi di soggiorno e di domicilio sono validi soltanto per il Cantone che li ha
+concessi.
 7
 8
 9
@@ -1927,8 +1927,6 @@ Diritti civili e politici
 
 0.103.2
 
-permessi di soggiorno e di domicilio sono validi soltanto per il Cantone che li ha
-concessi.
 Articolo 14 paragrafo 110
 ...
 Articolo 14 paragrafo 3 lettere d e f11
