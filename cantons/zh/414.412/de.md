@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.412"
 title: "Reglement über die Zulassung für das Studium an der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2007-09-17"
-source: "https://www.lexfind.ch/tolv/122165/de"
+version: "2008-02-18"
+source: "https://www.lexfind.ch/tolv/122167/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22050"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ Konferenz der kantonalen Erziehungsdirektoren (EDK)*.
 der Vorschulstufe und der Primarstufe vom 10. Juni 1999; Reglement über die
 Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I vom
 26. August 1999
-1. 10. 07 - 58
+1. 4. 08 - 60
 
 1
 
@@ -130,7 +130,7 @@ obligatorische Prüfung in einer Fremdsprache erlassen: Sprachdiplom
 Niveau B2 gemäss europäischem Sprachenportfolio (DELF B2, First
 Certificate of Cambridge, PLIDA B).
 
-1. 10. 07 - 58
+1. 4. 08 - 60
 
 3
 
@@ -157,15 +157,17 @@ Lernen verschiedene Verhaltensmerkmale geprüft.
 Umfang der
 Aufnahmeprüfungen
 
-§ 12. 1 Deutsch: 4 Stunden schriftlich und 20 Minuten mündlich
+§ 12.8 1 Deutsch: 4 Stunden schriftlich und 20 Minuten mündlich
 Mathematik:
 3 Stunden schriftlich und 20 Minuten mündlich
-Naturwissenschaften: 2 Stunden schriftlich
+Naturwissenschaften: 2 Stunden schriftlich oder 30 Minuten mündlich*
 Fremdsprache:
 2 Stunden schriftlich und 20 Minuten mündlich
-Gestalterische Fächer: nach Vorgaben der Examinatorinnen und Examinatoren
+Geschichte/Geografie: 2 Stunden schriftlich oder 30 Minuten mündlich*
 Übrige Fächer:
-minimal 1 Stunde, maximal 2 Stunden schriftlich
+Gemäss publizierten Prüfungsmodalitäten
+* Nach Anmeldetermin wird vom Ressort Aufnahmeverfahren festgelegt, ob in den entsprechenden Fächern schriftlich oder mündlich
+geprüft wird.
 2 Das Assessment für die überfachlichen Kompetenzen dauert
 höchstens einen ganzen Tag.
 
@@ -222,7 +224,7 @@ dieselben Voraussetzungen zu erfüllen wie für die entsprechende Lehrveranstalt
 Grundausbildung. Die Schulleitung kann hinsichtlich der allgemeinen
 Voraussetzungen Ausnahmen vorsehen.
 
-1. 10. 07 - 58
+1. 4. 08 - 60
 
 5
 
@@ -290,7 +292,7 @@ schule ist nicht gestattet.
 § 28.6 Die Studierenden sind verpflichtet, die Immatrikulation Immatrikulasemesterweise zu bestätigen und die Semestergebühr zu bezahlen, tionspflicht
 solange sie die Leistungen der PHZH beziehen.
 
-1. 10. 07 - 58
+1. 4. 08 - 60
 
 7
 
@@ -379,9 +381,19 @@ OS 60, 299. Vom Schulrat der Pädagogischen Hochschule genehmigt am
 2006.
 5 Eingefügt durch B vom 4. Juni 2007 (OS 62, 396). In Kraft seit 17. September
 2007.
-6 Fassung gemäss B vom 4. Juni 2007 (OS 62, 396). In Kraft seit 17. September
-2007.
-7 Aufgehoben durch B vom 4. Juni 2007 (OS 62, 396). In Kraft seit 17. September 2007.
-1. 10. 07 - 58
+1. 4. 08 - 60
 
 9
+
+414.412
+6
+
+Zulassung für das Studium an der Pädagogischen Hochschule – R
+
+Fassung gemäss B vom 4. Juni 2007 (OS 62, 396). In Kraft seit 17. September
+2007.
+7 Aufgehoben durch B vom 4. Juni 2007 (OS 62, 396). In Kraft seit 17. September 2007.
+8 Fassung gemäss B vom 7. Januar 2008 (OS 63, 70). In Kraft seit 18. Februar
+2008.
+
+10
