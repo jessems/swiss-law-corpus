@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.412"
 title: "Reglement über die Zulassung für das Studium an der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2007-09-17"
-source: "https://zh.odat.ch/cc/414.412-058.html"
+version: "2008-02-18"
+source: "https://zh.odat.ch/cc/414.412-060.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22050"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -116,15 +116,11 @@ Für Organisation und Durchführung der Prüfung ist das Ressort Aufnahmeverfahr
 
 Überfachliche Kompetenzen: In einem Assessment-Verfahren werden in den Dimensionen Selbstkompetenz, Sozialkompetenz und Lernen verschiedene Verhaltensmerkmale geprüft.
 
-*Umfang der Aufnahmeprüfungen*
+###### § 12[^7] Umfang der Aufnahmeprüfungen
 
-| § 12. <sup>1</sup>Deutsch: | 4 Stunden schriftlich und 20 Minuten mündlich |
-|---|---|
-| Mathematik: | 3 Stunden schriftlich und 20 Minuten mündlich |
-| Naturwissenschaften: | 2 Stunden schriftlich |
-| Fremdsprache: | 2 Stunden schriftlich und 20 Minuten mündlich |
-| Gestalterische Fächer: | nach Vorgaben der Examinatorinnen und Examinatoren |
-| Übrige Fächer: <sup>2</sup>Das Assessment für die höchstens einen ganzen Tag. | minimal 1 Stunde, maximal 2 Stunden schriftlich überfachlichen Kompetenzen dauert |
+<sup>1</sup> Deutsch: 4 Stunden schriftlich und 20 Minuten mündlich Mathematik: 3 Stunden schriftlich und 20 Minuten mündlich Naturwissenschaften: 2 Stunden schriftlich oder 30 Minuten mündlich\* Fremdsprache: 2 Stunden schriftlich und 20 Minuten mündlich Geschichte/Geografie: 2 Stunden schriftlich oder 30 Minuten mündlich\* Übrige Fächer: Gemäss publizierten Prüfungsmodalitäten \* Nach Anmeldetermin wird vom Ressort Aufnahmeverfahren festgelegt, ob in den entsprechenden Fächern schriftlich oder mündlich geprüft wird.
+
+<sup>2</sup> Das Assessment für die überfachlichen Kompetenzen dauert höchstens einen ganzen Tag.
 
 ###### § 13 Bewertung
 
@@ -166,7 +162,7 @@ Die Aufnahmeprüfung gilt während zweier Jahre als Nachweis für das Erfüllen 
 
 ## C. Besondere Voraussetzungen
 
-###### § 19[^7]
+###### § 19[^8]
 
 ###### § 20 Weiterbildungs- und andere Lehrveranstaltungen
 
@@ -286,7 +282,7 @@ Die Streichung der Immatrikulation wird bewirkt durch:
 
 <sup>1</sup> Dieses Reglement tritt auf den 1. Januar 2005 in Kraft und ersetzt das Reglement vom 9. September 2002.
 
-<sup>2</sup> Es ist auf dem Intranet und Internet der PHZH zu publizieren. § 37.[^7]
+<sup>2</sup> Es ist auf dem Intranet und Internet der PHZH zu publizieren. § 37.[^8]
 
 [^1]: OS 60, 299. Vom Schulrat der Pädagogischen Hochschule genehmigt am 3. Februar 2005.
 [^2]: Fassung gemäss B vom 4. Juni 2007 (OS 62, 396). In Kraft seit 17. September 2007.
@@ -294,4 +290,5 @@ Die Streichung der Immatrikulation wird bewirkt durch:
 [^4]: Fassung gemäss B vom 22. Mai 2006 (OS 62, 54). In Kraft seit 23. Oktober 2006.
 [^5]: Eingefügt durch B vom 4. Juni 2007 (OS 62, 396). In Kraft seit 17. September 2007.
 [^6]: LS 414.20.
-[^7]: Aufgehoben durch B vom 4. Juni 2007 (OS 62, 396). In Kraft seit 17. September 2007.
+[^7]: Fassung gemäss B vom 7. Januar 2008 (OS 63, 70). In Kraft seit 18. Februar 2008.
+[^8]: Aufgehoben durch B vom 4. Juni 2007 (OS 62, 396). In Kraft seit 17. September 2007.
