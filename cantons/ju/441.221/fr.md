@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "441.221"
 title: "Ordonnance concernant les bibliothèques et la promotion de la lecture publique"
 lang: "fr"
-version: "2006-01-24"
-source: "https://www.lexfind.ch/tolv/46771/fr"
+version: "2008-02-19"
+source: "https://www.lexfind.ch/tolv/46773/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8794"
 format: "pdf"
 ---
@@ -18,12 +18,13 @@ du 27 octobre 1987
 
 Le Gouvernement de la République et Canton du Jura,
 vu les articles 18 et 19 de la loi du 9 novembre 1978 sur l'école primaire1),
-vu les articles 2, 4, 7, 10, alinéa 2, 11 et 12 de la loi du 9 novembre 1978 sur
-l'encouragement des activités culturelles2),
+vu les articles 2, 4, 7, 10, alinéa 2, 11 et suivants de la loi du 9 novembre
+1978 sur l'encouragement des activités culturelles2),
+vu les articles 74, lettre e, et 76, lettre e, du décret d'organisation du
+Gouvernement et de l'administration cantonale du 25 octobre 199016),17)
 arrête :
 
 CHAPITRE PREMIER : Généralités
-
 Principe
 
 Article premier L'Etat mène, avec la collaboration des autres collectivités
@@ -45,8 +46,8 @@ des institutions d'utilité publique en matière de bibliothèque et de lecture.
 Domaine des
 activités de l'Etat
 
-Art. 4 Les lignes directrices de la politique de promotion de la lecture publique
-sont les suivantes :
+Art. 4 Les lignes directrices de la politique de promotion de la lecture
+publique sont les suivantes :
 a) établissement d'un réseau de bibliothèques dans le Canton;
 b) soutien de la Bibliothèque cantonale jurassienne;
 c) développement de bibliothèques spécialisées dans les établissements et
@@ -54,14 +55,14 @@ institutions que la législation place sous l'autorité immédiate de l'Etat;
 d) conclusion d'accords ou de conventions avec des cantons ou institutions
 de manière à étendre et à diversifier l'offre en matière de lecture.
 
-Organisation
-
-Art. 5 La politique de promotion de la lecture publique est confiée au
-Département de l'Education3) (dénommé ci-après : "Département").
-
 1
 
 441.221
+
+Organisation
+
+Art. 518) La politique de promotion de la lecture publique est confiée au
+Département de la Formation, de la Culture et des Sports (dénommé ciaprès : "Département").
 
 Tâches du
 Département
@@ -85,26 +86,30 @@ Coordination
 
 Art. 74) 1 Le Gouvernement nomme une commission de coordination dont les
 tâches sont les suivantes :
-− elle soumet aux autorités cantonales et communales des stratégies visant à
+elle soumet aux autorités cantonales et communales des stratégies visant à
 développer le secteur des bibliothèques et à promouvoir la lecture dans le
 canton du Jura;
-− elle incite les autorités politiques à prendre en compte les changements
+elle incite les autorités politiques à prendre en compte les changements
 technologiques, culturels et sociaux et à soutenir l'adaptation des
 bibliothèques à ces évolutions;
-− elle veille à améliorer le bon fonctionnement des institutions existantes, à
+elle veille à améliorer le bon fonctionnement des institutions existantes, à
 intensifier la coopération à tous les niveaux et à favoriser les actions en
 faveur de la lecture;
-− elle produit les statistiques cantonales en matière de bibliothèques;
-− elle veille à développer la formation continue des bibliothécaires et promeut
+elle produit les statistiques cantonales en matière de bibliothèques;
+elle veille à développer la formation continue des bibliothécaires et promeut
 la recherche fondamentale en matière de lecture et de documentation;
-− elle aide la Bibliothèque cantonale à remplir sa mission de centre de service
+elle aide la Bibliothèque cantonale à remplir sa mission de centre de service
 et d'information à l'égard des autres bibliothèques et centres documentaires;
-− elle est renseignée et consultée sur toutes les questions relatives à la lecture
+elle est renseignée et consultée sur toutes les questions relatives à la lecture
 publique et à la diffusion de l'information.
 2
 
 La commission de coordination est composée de neuf membres; elle est
 représentative des bibliothèques et de leurs usagers.
+
+2
+
+441.221
 
 3
 
@@ -113,15 +118,14 @@ En font partie d'office :
 a)10) pour l'Office de la culture, le bibliothécaire cantonal, qui en assume la
 vice-présidence;
 b)
-les chefs du Service des archives et de la documentation, du Service de
-l'enseignement et du Service financier de l'enseignement.
-
-2
-
-441.221
-
+un représentant du Service de l'information et de la communication;
+c)
+un représentant du Service de l'enseignement de la préscolarité et de la
+scolarité obligatoire;
+d)
+un représentant du Centre jurassien d'enseignement et de formation.
 Les autres membres sont choisis parmi les responsables, les professionnels
-et les usagers des bibliothèques.
+et les usagers des bibliothèques.18)
 4
 
 A l'exception des membres d'office, les membres de la commission sont
@@ -137,7 +141,6 @@ La Bibliothèque cantonale assume le secrétariat de la commission.
 CHAPITRE II : Activités spécifiques à l'Etat en matière de bibliothèques
 et de lecture publique
 SECTION 1 : Bibliothèque cantonale jurassienne
-
 Siège,
 rattachement,
 direction14)
@@ -162,6 +165,11 @@ Bibliothèque d'étude et de culture, elle met à la disposition de la populatio
 des ressources documentaires et des instruments de travail intéressant tous
 les domaines de l'activité humaine pour encourager l'information, la formation
 et la recherche.
+
+3
+
+441.221
+
 3
 
 Bibliothèque patrimoniale, elle recueille, conserve et met en valeur toutes les
@@ -172,16 +180,12 @@ b) les imprimés édités ou publiés dans la République et Canton du Jura;
 c) les ouvrages écrits ou publiés par les Jurassiens;
 d) les archives littéraires des auteurs jurassiens;
 e) les archives audiovisuelles relatives au Jura;
-3
-
-441.221
 f) des publications, ouvrages et collections acquis par des dons, des achats
 ou mis en dépôt.
 4
 
 Elle met ses collections à la disposition du public conformément aux
 dispositions de son règlement.
-
 Association
 
 Art. 1014) 1 La Bibliothèque cantonale jurassienne est intégrée, en qualité de
@@ -216,6 +220,7 @@ Jura l'ensemble des tâches de coordination avec les réseaux RBNJ et RERO.
 
 Elle gère les opérations liées à l'établissement de la partie jurassienne du
 catalogue des réseaux RBNJ et RERO.
+
 3
 
 Elle coordonne et assume le suivi des unités documentaires qui existent
@@ -223,9 +228,11 @@ dans les services de l'administration.
 
 4
 
+441.221
+4
+
 Elle est prestataire de services et d'informations à l'égard des autres
 bibliothèques et centres documentaires actifs dans le canton.
-
 Commission
 a) tâches
 
@@ -233,15 +240,12 @@ Art. 13 Le Gouvernement nomme une commission de la Bibliothèque
 cantonale jurassienne dont les tâches sont les suivantes :
 a)14) elle propose au Département les moyens susceptibles de remplir les
 missions qui lui sont dévolues par l'article 9;
-
-4
-
-441.221
 b)14) elle fait des propositions au Gouvernement relatives à l'organisation, à
 la gestion et au développement de la Bibliothèque cantonale
 jurassienne;
 c)
 elle élabore un règlement, soumis à l'approbation du Département.
+
 b) composition
 
 Art. 14 1 La commission de la Bibliothèque cantonale jurassienne se
@@ -259,41 +263,24 @@ Comité directeur.
 
 A l'exception du président, les membres de la commission sont désignés
 pour une période législative et sont rééligibles deux fois consécutivement.14)
-
 4
 
 Le bibliothécaire cantonal assume le secrétariat de la commission. Il a voix
 consultative.14)
-
 SECTION 2 : Bibliothèques placées sous l'autorité immédiate de l'Etat
-Principes
-a) constitution
+Missions
 
-Art. 15 1 Si la clause du besoin est remplie, les services administratifs et
-judiciaires, les établissements scolaires et les institutions placés sous
-l'autorité immédiate de l'Etat peuvent organiser une bibliothèque pour
-l'accomplissement de leurs tâches.
-
-b) spécialisation
-
+Art. 1518) 1 Lorsque l'accomplissement de leurs tâches l'exige, les services
+administratifs et judiciaires, les établissements scolaires et les institutions
+placés sous l'autorité immédiate de l'Etat peuvent organiser une bibliothèque.
 2
 
 Ce type de bibliothèque regroupe une collection d'usuels ainsi que des
 ouvrages relatifs aux formations dispensées ou aux disciplines concernées.
-
 3
 
-Le Service des archives et de la documentation est chargé des achats
-d'ouvrages pour l'ensemble des services administratifs et judiciaires.
-4
-
-La clause du besoin est définie par le Gouvernement sur rapport du Service
-des archives et de la documentation.
-
-5
-
-Les collections de la section de la documentation et des moyens
-audiovisuels de l'Institut pédagogique sont assimilées à une bibliothèque.
+Le Service de l'information et de la communication est chargé des achats
+d'ouvrages pour l'ensemble des services administratifs.
 
 5
 
@@ -302,16 +289,12 @@ audiovisuels de l'Institut pédagogique sont assimilées à une bibliothèque.
 c) harmonisation;
 accès
 
-Art. 16 1 Les techniques bibliothéconomiques appliquées dans l'ensemble
+Art. 1618) 1 Les techniques bibliothéconomiques appliquées dans l'ensemble
 des bibliothèques visées par l'article 15 sont harmonisées.
 2
 
-Une copie des fichiers de chacune de ces bibliothèques est déposée à la
-Bibliothèque cantonale jurassienne.
-3
-
-L'accès du public à ces bibliothèques se fait en général par le prêt
-interbibliothèques.
+Dans la mesure où il est admis, l'accès du public à ces bibliothèques se fait
+en général par le prêt entre bibliothèques (PEB).
 Bibliothèque des
 écoles
 moyennes
@@ -335,10 +318,10 @@ SECTION 3 : Conclusion d'accords ou de conventions
 
 Principe
 
-Art. 19 Sous réserve des compétences financières, le Département s'efforce
-de conclure avec d'autres cantons ou avec des institutions, notamment avec
-la Bibliothèque pour Tous, des accords ou des conventions qui tendent à
-élargir et à diversifier l'offre en matière de lecture publique.
+Art. 1918) Sous réserve des compétences financières, le Département
+s'efforce de conclure avec d'autres cantons ou avec des institutions,
+notamment avec Bibliomedia Suisse, des accords ou des conventions qui
+tendent à élargir et à diversifier l'offre en matière de lecture publique.
 
 Lectures suivies
 
@@ -349,12 +332,12 @@ les classes de la scolarité obligatoire.
 Le Département conclut des accords assurant aux écoles jurassiennes la
 libre mise à disposition de services de lectures suivies organisés dans
 d'autres cantons.
-
 3
 
-La section de la documentation et des moyens audiovisuels de l'Institut
-pédagogique est chargée de la promotion des lectures suivies dans les écoles
-jurassiennes.
+Le Service de l'enseignement de la préscolarité et de la scolarité obligatoire
+est chargé de la promotion des lectures suivies dans les écoles jurassiennes.
+Le Gouvernement peut confier cette tâche à une institution spécialisée (haute
+école, etc.).18)
 
 6
 
@@ -389,10 +372,18 @@ b) supplément
 
 2
 
+Une subvention supplémentaire de 10 à 20 % peut être accordée s'il est
+démontré que la bibliothèque est fréquentée par plus de 20 % d'utilisateurs
+domiciliés dans d'autres communes.
+
 c) montants
 limites
 
 3
+
+Les dépenses annuelles liées à l'acquisition et à l'entretien des ouvrages ne
+sont subventionnées que jusqu'à concurrence d'un montant de trois francs par
+habitant et pour autant qu'elles dépassent un franc par habitant.
 
 Conditions de
 l'octroi de
@@ -400,15 +391,6 @@ subventions
 
 Art. 23 1 Ont droit aux subventions les bibliothèques dont le fonctionnement
 est conforme aux directives du Département.
-
-Une subvention supplémentaire de 10 à 20 % peut être accordée s'il est
-démontré que la bibliothèque est fréquentée par plus de 20 % d'utilisateurs
-domiciliés dans d'autres communes.
-
-Les dépenses annuelles liées à l'acquisition et à l'entretien des ouvrages ne
-sont subventionnées que jusqu'à concurrence d'un montant de trois francs par
-habitant et pour autant qu'elles dépassent un franc par habitant.
-
 2
 
 Ces directives portent notamment sur les techniques bibliothéconomiques,
@@ -417,8 +399,7 @@ sur la conception et l'aménagement des locaux.
 Décision et
 financement
 
-Art. 24 1 Les subventions sont allouées par le Service financier de
-l'enseignement7).
+Art. 24 1 Les subventions sont allouées par le Service de l'enseignement.18)
 2
 
 Celui-ci requiert le préavis du délégué aux affaires culturelles.
@@ -455,12 +436,12 @@ des ouvrages relevant de la littérature pour la jeunesse.
 
 L'ampleur de la décharge d'enseignement est fixée par des directives du
 Département.
-
 3
 
 Ces directives fixent les conditions auxquelles une personne ne faisant pas
 partie du corps enseignant de l'établissement considéré peut assumer la
 responsabilité de la bibliothèque d'une école primaire ou secondaire.
+
 Subventions
 
 Art. 27 1 L'Etat subventionne les frais de construction, de transformation et
@@ -503,13 +484,9 @@ des ouvrages, sur la conception et l'aménagement des locaux.
 Décision et
 financement
 
-Art. 30 1 Les subventions sont allouées par le Service financier de
-l'enseignement.
-2
-
-Celui-ci requiert le préavis du Service de l'enseignement.
-
+Art. 3018) Les subventions sont allouées par le Service de l'enseignement.
 SECTION 3 : Collaboration avec l'Université populaire jurassienne
+
 Bibliothèque de
 l'Université
 populaire
@@ -527,6 +504,13 @@ Art. 32 1 L'Etat participe annuellement aux frais de fonctionnement du
 Bibliobus de l'Université populaire jurassienne à raison de 60 % des coûts
 occasionnés par les prestations du Bibliobus sur le territoire de la République
 et Canton du Jura.
+1bis
+
+Le taux de 60 % est valable jusqu'à concurrence de 2 100 heures
+annuelles de stationnement sur le territoire de la République et Canton du
+Jura. Ce taux s'abaisse de 0,5 % par tranche de 50 heures de stationnement
+supplémentaire. Le taux ainsi réduit s'applique aux coûts afférents à la totalité
+des heures annuelles de stationnement.19)
 2
 
 Cet appui n'est garanti que dans la mesure où les conditions suivantes sont
@@ -542,16 +526,16 @@ Art. 338)
 d) décision et
 financement
 
-Art. 34 1 Le Service financier de l'enseignement gère les subventions dues
-au Bibliobus. Il peut verser des avances allant jusqu'à 80 % de la subvention
-en cours d'exercice, le solde étant versé après le bouclement des comptes.9)
-2
-
-Celui-ci requiert le préavis du délégué aux affaires culturelles.
-
+Art. 34 1 Le Service de la formation des niveaux secondaire II et tertiaire gère
+les subventions dues au Bibliobus. Il peut verser des avances allant jusqu'à
+80 % de la subvention en cours d'exercice, le solde étant versé après le
+bouclement des comptes.9)18)
 9
 
 441.221
+2
+
+Celui-ci requiert le préavis du délégué aux affaires culturelles.
 
 SECTION 4 : Procédure de subventionnement
 Subvention
@@ -566,14 +550,15 @@ Les pièces justificatives doivent être jointes à la formule officielle.
 3
 
 Les demandes de subvention doivent être adressées jusqu'au 31 mars de
-l'année suivante au Service financier de l'enseignement.
+l'année suivante au Service de l'enseignement, respectivement au Service de
+la formation des niveaux secondaire II et tertiaire.18)
 Subvention
 d'investissement
 
-Art. 36 Les requêtes relatives à un subventionnement lié à la construction, à
-la transformation ou à l'équipement d'une bibliothèque publique ou scolaire
-doivent être adressées, trois mois avant le début des travaux, au Service
-financier de l'enseignement.
+Art. 3618) Les requêtes relatives à un subventionnement lié à la construction,
+à la transformation ou à l'équipement d'une bibliothèque publique ou scolaire
+doivent être adressées, trois mois avant le début des travaux, au Service de
+l'enseignement.
 CHAPITRE IV : Dispositions finales
 
 Exécution
@@ -604,6 +589,8 @@ Le chancelier : Joseph Boinay
 10
 
 441.221
+
+1)
 
 Voir actuellement art. 64 de la loi scolaire du 20 décembre 1990, en vigueur depuis le 1er
 août 1991(RSJU 410.11)
@@ -645,6 +632,13 @@ Abrogé(e) par le ch. l de l'ordonnance du 24 janvier 2006
 Nouvelle teneur selon le ch. l de l'ordonnance du 24 janvier 2006
 15)
 Introduit par le ch. l de l'ordonnance du 24 janvier 2006
-1)
+16)
+RSJU 172.111
+17)
+Introduit dans le préambule par le ch. l de l'ordonnance du 19 février 2008
+18)
+Nouvelle teneur selon le ch. l de l'ordonnance du 19 février 2008
+19)
+Introduit par le ch. l de l'ordonnance du 19 février 2008
 
 11
