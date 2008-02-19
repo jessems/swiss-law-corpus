@@ -4,8 +4,8 @@ sr: "0.211.221.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/99"
 title: "Convention du 29 mai 1993 sur la protection des enfants et la coopération en matière d'adoption internationale (avec liste)"
 lang: "fr"
-version: "2006-03-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/99/20060308/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-99-20060308-fr-pdf-a.pdf"
+version: "2008-02-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/99/20080220/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-99-20080220-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 22 juin 20011
 Instrument de ratification déposé par la Suisse le 24 septembre 2002
 Entrée en vigueur pour la Suisse le 1er janvier 2003
 
-(Etat le 2 mai 2006)
+(Etat le 1er avril 2008)
 
 Les Etats signataires de la présente Convention,
 reconnaissant que, pour l’épanouissement harmonieux de sa personnalité, l’enfant
@@ -107,10 +107,12 @@ l’intérêt supérieur de l’enfant;
 c)
 
 se sont assurées,
-1. que les personnes, institutions et autorités dont le consentement est requis pour l’adoption ont été entourées des conseils nécessaires et dûment informées sur les conséquences de leur consentement, en particulier sur le maintien ou la rupture, en raison d’une adoption, des liens
+1. que les personnes, institutions et autorités dont le consentement est
+requis pour l’adoption ont été entourées des conseils nécessaires et
+dûment informées sur les conséquences de leur consentement, en particulier sur le maintien ou la rupture, en raison d’une adoption, des liens
 de droit entre l’enfant et sa famille d’origine,
 
-Protection des enfants et coopération en matière d'adoption - Conv.
+Protection des enfants et coopération en matière d’adoption – Conv.
 
 2.
 3.
@@ -119,7 +121,9 @@ d)
 
 0.211.221.311
 
-que celles-ci ont donné librement leur consentement dans les formes légales requises, et que ce consentement a été donné ou constaté par écrit,
+que celles-ci ont donné librement leur consentement dans les formes
+légales requises, et que ce consentement a été donné ou constaté par
+écrit,
 que les consentements n’ont pas été obtenus moyennant paiement ou
 contrepartie d’aucune sorte et qu’ils n’ont pas été retirés, et
 que le consentement de la mère, s’il est requis, n’a été donné qu’après
@@ -219,7 +223,7 @@ Peuvent seuls bénéficier de l’agrément et le conserver les organismes qui d
 
 4
 
-Protection des enfants et coopération en matière d'adoption - Conv.
+Protection des enfants et coopération en matière d’adoption – Conv.
 
 0.211.221.311
 
@@ -273,7 +277,8 @@ Art. 16
 a)
 
 elle établit un rapport contenant des renseignements sur l’identité de
-l’enfant, son adoptabilité, son milieu social, son évolution personnelle et familiale, son passé médical et celui de sa famille, ainsi que sur ses besoins
+l’enfant, son adoptabilité, son milieu social, son évolution personnelle et
+familiale, son passé médical et celui de sa famille, ainsi que sur ses besoins
 particuliers;
 
 b)
@@ -288,7 +293,8 @@ elle s’assure que les consentements visés à l’art. 4 ont été obtenus; et
 d)
 
 elle constate, en se fondant notamment sur les rapports concernant l’enfant
-et les futurs parents adoptifs, que le placement envisagé est dans l’intérêt supérieur de l’enfant.
+et les futurs parents adoptifs, que le placement envisagé est dans l’intérêt
+supérieur de l’enfant.
 
 (2) Elle transmet à l’Autorité centrale de l’Etat d’accueil son rapport sur l’enfant, la
 preuve des consentements requis et les motifs de son constat sur le placement, en
@@ -329,7 +335,7 @@ conditions de l’art. 17 ont été remplies.
 s’effectue en toute sécurité, dans des conditions appropriées et, si possible, en compagnie des parents adoptifs ou des futurs parents adoptifs.
 6
 
-Protection des enfants et coopération en matière d'adoption - Conv.
+Protection des enfants et coopération en matière d’adoption – Conv.
 
 0.211.221.311
 
@@ -437,7 +443,7 @@ des droits équivalents à ceux résultant d’une adoption produisant cet effet
 chacun de ces Etats.
 8
 
-Protection des enfants et coopération en matière d'adoption - Conv.
+Protection des enfants et coopération en matière d’adoption – Conv.
 
 0.211.221.311
 
@@ -532,7 +538,7 @@ de cet Etat vise le système de droit désigné par le droit de celui-ci.
 
 10
 
-Protection des enfants et coopération en matière d'adoption - Conv.
+Protection des enfants et coopération en matière d’adoption – Conv.
 
 0.211.221.311
 
@@ -599,25 +605,28 @@ d’acceptation ou d’approbation prévu par l’art. 43.
 (2) Par la suite, la Convention entrera en vigueur:
 a)
 
-pour chaque Etat ratifiant, acceptant ou approuvant postérieurement, ou adhérant, le premier jour du mois suivant l’expiration d’une période de trois
+pour chaque Etat ratifiant, acceptant ou approuvant postérieurement, ou
+adhérant, le premier jour du mois suivant l’expiration d’une période de trois
 mois après le dépôt de son instrument de ratification, d’acceptation,
 d’approbation ou d’adhésion;
 
 b)
 
-pour les unités territoriales auxquelles la Convention a été étendue conformément à l’art. 45, le premier jour du mois suivant l’expiration d’une période de trois mois après la notification visée dans cet article.
+pour les unités territoriales auxquelles la Convention a été étendue conformément à l’art. 45, le premier jour du mois suivant l’expiration d’une
+période de trois mois après la notification visée dans cet article.
 
 Art. 47
 (1) Tout Etat Partie à la Convention pourra dénoncer celle-ci par une notification
 adressée par écrit au dépositaire.
-(2) La dénonciation prendra effet le premier jour du mois suivant l’expiration d’une
-période de douze mois après la date de réception de la notification par le dépositaire.
+
 12
 
-Protection des enfants et coopération en matière d'adoption - Conv.
+Protection des enfants et coopération en matière d’adoption – Conv.
 
 0.211.221.311
 
+(2) La dénonciation prendra effet le premier jour du mois suivant l’expiration d’une
+période de douze mois après la date de réception de la notification par le dépositaire.
 Lorsqu’une période plus longue pour la prise d’effet de la dénonciation est spécifiée
 dans la notification, la dénonciation prendra effet à l’expiration de la période en
 question après la date de réception de la notification.
@@ -665,40 +674,37 @@ Droit civil
 
 Liste des autorités centrales et autorités compétentes chargées de
 satisfaire aux obligations qui lui sont imposées par la Convention
-sur la protection des enfants et la coopération en matière
-d’adoption internationale selon art. 6 et 233
+sur la protection des enfants et la coopération en matière d’adoption
+internationale selon art. 6 et 233
 Suisse
 Autorité centrale fédérale
 Office fédéral de la Justice
 Service de protection internationale des enfants
-Taubenstrasse 16
+Bundesrain 20
 3003 Berne
 Suisse
-Tél.: +41 (31) 323 8864
-Fax: +41 (31) 322 7864
+Téléphone +41 (31) 323 8864
+Téléfax +41 (31) 322 7864
 e-mail: kindesschutz@bj.admin.ch
 Autorités centrales cantonales
+
 Argovie
-Departement des Innern
+Departement Volkswirtschaft und Inneres
 Sektion Bürgerrecht und Personenstand
-Frey-Herosé-Strasse 12
-Postfach
+Bleichemattstrasse 1
+Postfach 2254
 5001 Aarau
-Tél.: +41 (62) 835 14 49
-Fax: +41 (62) 835 14 59
-Appenzell Rh. Ext.
-Direktion des Innern
+Telefon 062 835 14 49
+Telefax 062 835 14 59
+
+Appenzell A. Rh.
+Departement Inneres und Kultur
 Zivilstands- und Bürgerrechtsdienst
-Regierungsgebäude
-9102 Herisau 2
-Tél.: +41 (71) 353 64 60
-Fax: +41 (71) 352 12 77
-Appenzell Rh. Int.
-Standeskommission des Kantons Appenzell Innerrhoden
-Marktgasse 2
-9050 Appenzell
-Tél.: +41 (71) 788 93 11
-Fax: +41 (71) 788 93 39
+Obstmarkt 1
+9102 Herisau
+Telefon 071 353 64 60
+Telefax 071 353 64 59
+
 3
 
 14
@@ -707,194 +713,230 @@ La liste des autorités centrales et autorités compétentes étrangères n’es
 RO. Les listes en français et en anglais pouront être consultées à l’adresse du site Internet
 de la Conférence de La Haye:
 http://www.hcch.net/index_fr.php?act=conventions.authorities&cid=69 ou obtenues à la
-Direction du droit international public (DDIP), Section des traités internationaux,
-3003 Berne (voir RO 2006 1655).
+Direction du droit international public (DDIP) Section des traités internationaux,
+3003 Berne (voir RO 2008 1635).
 
-Protection des enfants et coopération en matière d'adoption - Conv.
+Protection des enfants et coopération en matière d’adoption – Conv.
 
 0.211.221.311
 
-Bâle-Ville
+Appenzell I. Rh.
+Standeskommission des Kantons
+Appenzell Innerrhoden
+Marktgasse 2
+9050 Appenzell
+Telefon 071 788 93 11
+Telefax 071 788 93 39
+
+Bâle-ville
 Erziehungsdepartement
 Ressort Dienste
 Abteilung Sozialpädagogik
 Leimenstrasse 1
 4001 Basel
-Tél.: +41 (61) 267 84 66
-Fax: +41 (61) 267 84 94
-Bâle-Campagne
+Telefon 061 267 84 66
+Telefax 061 267 84 94
+
+Bâle-campagne
 Justiz-, Polizei- und Militärdirektion
-Zivilabteilung 1
+Zivilrechtsabteilung 1
 Rathausstrasse 2
 4410 Liestal
-Tél.: +41 (61) 935 57 18
-Fax: +41 (61) 925 69 31
+Telefon 061 925 57 18
+Telefax 061 925 69 31
+
 Berne
 Kantonales Jugendamt Bern
 Gerechtigkeitsgasse 81
 3001 Bern
-Tél.: +41 (31) 633 76 33
-Fax: +41 (31) 633 76 18
+Telefon 031 633 76 33
+Telefax 031 633 76 18
+
 Fribourg
-Office cantonal des mineurs
-Service de l’enfance et de la jeunesse
-bd de Pérolles 30
-1700 Fribourg
-Tél.: +41 (26) 347 27 37
-Fax: +41 (26( 347 27 38
-Genève
-Office de la jeunesse
-Service de protection de la jeunesse
-Evaluation continue des lieux de placement
-Autorité centrale adoption internationale
-8, rue Adrien-Lachenal
-CP3531
-1211 Genève
-Tél.: +41 (22) 327 63 60
-Fax: +41 (22) 327 64 49
-Glaris
-Sanitäts- und Fürsorgedirektion
-Postgasse 29
-8750 Glarus
-Tél.: +41 (55) 646 66 00
-Fax: +41 (55) 646 66 99
+Service de l’Enfance et de la Jeunesse
+Secteur des milieux d’accueil
+Boulevard de Pérolles 30
+Case postale 29
+1705 Fribourg
+Téléphone 026 305 15 30
+Téléfax 026 305 15 59
 
 15
 
 0.211.221.311
-Grisons
-Kantonales Sozialamt
+
+Genève
+Office de la jeunesse
+Évaluation des lieux de placement
+Mme Mireille Chervaz Dramé
+7, rue des Granges
+1204 Genève
+Téléphone 022 546 10 40
+Téléfax 022 546 12 88
+
+Glaris
+Departement Volkswirtschaft und Inneres
+Zwinglistrasse 6
+8750 Glarus
+Telefon 055 646 66 00
+Telefax 055 646 66 99
+
+Grison
+Kantonales Sozialamt Graubünden
 Gürtelstrasse 89
 7000 Chur
-Tél.: +41 (81) 257 26 62
+Telefon 081 257 26 62
+Telefax 081 257 21 48
+
 Jura
 Service de l’action sociale
-Fbg des Capucins 20
+Faubourg des Capucins 20
 2800 Delémont
-Tél.: +41 (32) 420 51 54
+Téléphone 032 420 51 54
+
 Lucerne
 Regierungsstatthalter des Amtes Luzern
-Weggisgasse 29
-Postfach 5027
-6000 Luzern 5
-Tél.: +41 (41) 228 58 01
-Fax: +41 (41) 228 67 37
+Bundesplatz 14
+Postfach 3439
+6002 Luzern
+Telefon 041 228 58 02
+Telefax 041 228 67 37
+
 Neuchâtel
 Service des mineurs et des tutelles
-Fbg de l’Hôpital 36
+Faubourg de l’Hôpital 36
 2000 Neuchâtel
-Tél.: +41 (32) 889 66 40
-Fax: +41 (32) 889 60 93
-Nidwald
-Gesundheits- und Sozialdirektion Nidwalden
-Kantonales Sozialamt
-Engelbergstrasse 34
-6371 Stans
-Tél.: +41 (41) 618 75 50
-Fax: +41 (41) 618 77 15
-Obwald
-Sicherheits- und Gesundheitspartement
-Polizeigebäude
-6060 Sarnen
-Tél.: +41 (41) 666 62 19
-Fax: +41 (41) 666 64 52
-Schaffhouse
-Amt für Justiz und Gemeinden
-Mühlentalstrasse 105
-8201 Schaffhausen
-Tél.: +41 (52) 632 76 42
-Fax: +41 (52) 632 77 85
+Téléphone 032 889 66 40
+Téléfax 032 889 60 93
 
 16
 
 Droit civil
 
-Protection des enfants et coopération en matière d'adoption - Conv.
+Protection des enfants et coopération en matière d’adoption – Conv.
 
 0.211.221.311
 
+Nidwald
+Gesundheits- und Sozialdirektion Nidwalden
+Kantonales Sozialamt
+Engelbergstrasse 34
+6371 Stans
+Telefon 041 618 75 50
+Telefax 041 618 77 15
+
+Obwald
+Kantonales Sozialamt
+Dorfplatz 4
+6060 Sarnen
+Telefon 041 666 64 16
+Telefax 041 666 64 14
+
+Schaffhouse
+Amt für Justiz und Gemeinden
+Mühlentalstrasse 105
+8201 Schaffhausen
+Telefon 052 632 75 22
+Telefax 052 632 77 85
+
 Saint-Gall
-Amt für Soziales des Kantons St. Gallen
+Amt für Soziales des Kantons St.Gallen
 Spisergasse 41
 9001 St. Gallen
-Tél.: +41 (71) 229 43 51
-Fax: +41 (71) 229 45 00
+Telefon 071 229 43 51
+Telefax 071 229 45 00
+
 Schwyz
 Departement des Innern
 Postfach 2160
 6431 Schwyz
-Tél.: +41 (41) 819 16 15
-Fax: +41 (41) 819 16 58
+Telefon 041 819 16 15
+Telefax 041 819 16 58
+
 Soleure
-Amt für Gemeinden und soziale Sicherheit
+Amt für soziale Sicherheit
 Ambassadorenhof
 4509 Solothurn
-Tél.: +41 (32) 627 22 82
-Fax: +41 (32) 627 22 95
-Tessin
-Dipartimento della sanità e della socialità
-Divisione dell’azione sociale
-Ufficio del Tutore
-Viale Officina 6
-P.O. Box
-6501 Bellinzona
-Tél.: +41 (91) 814 71 17
-Fax: +41 (91) 814 71 19
-Turgovie
-Generalsekretariat des Departementes für Justiz und Sicherheit des Kantons Thurgau
-Regierungsgebäude
-8510 Frauenfeld
-Tél.: +41 (52) 724 27 02
-Fax: +41 (52) 724 25 00
-Uri
-Amt für Justiz
-Abt. Bürgerrecht und Zivilstandswesen
-Rathausplatz 5
-6460 Altdorf
-Tél.: +41 (41) 875 22 73
-Fax: +41 (41) 875 22 53
+Telefon 032 627 22 82
+Telefax 032 627 22 95
 
 17
 
 0.211.221.311
+
+Tessin
+Dipartimento della sanità e della socialità
+Divisione dell’azione sociale e delle famiglie
+Ufficio del Tutore Ufficiale
+Viale Officina 6
+P.O. Box
+CH-6501 Bellinzona
+Telèfono 091 814 71 12
+Telefax 091 814 71 19
+
+Turgovie
+Generalsekretariat des Departementes für Justiz und
+Sicherheit des Kantons Thurgau
+Regierungsgebäude
+8510 Frauenfeld
+Telefon 052 724 27 02
+Telefax 052 724 25 85
+
+Uri
+Amt für Justiz
+Abt. Bürgerrecht und Zivilstand
+Rathausplatz 5
+6460 Altdorf
+Telefon 041 875 22 73
+Telefax 041 875 22 53
+
 Valais
 Office cantonal pour la protection de l’enfant
 Avenue Ritz 29
 1951 Sion
-Tél.: +41 (27) 606 48 40
-Fax: +41 (27) 606 48 24
+Téléphone 027 606 48 40
+Téléfax 027 606 48 24
+
 Vaud
 Service de protection de la Jeunesse
 Bâtiment administratif de la Pontaise
 Av. des Casernes 2
 1014 Lausanne
-Tél.: +41 (21) 316 53 04
-Fax: +41 (21) 316 53 30
+Téléphone 021 316 53 04
+Téléfax 021 316 53 30
+
+18
+
+Droit civil
+
+Protection des enfants et coopération en matière d’adoption – Conv.
+
+0.211.221.311
+
 Zoug
 Direktion des Innern
 Kantonales Sozialamt
 Verwaltungsgebäude am Postplatz
 Postfach 146
 6301 Zug
-Tel.: +41 (41) 728 39 17
-Fax: +41 (41) 728 37 17
+Telefon 041 728 39 16
+Telefax 041 728 37 17
+
 Zurich
-Bildungsdirektion
 Amt für Jugend und Berufsberatung
-Schaffhauserstrasse 78
+Kantonale Zentralbehörde Adoption
+Dörflistrasse 120
 8090 Zürich
-Tél.: +41 (43) 259 23 94
-Fax: +41 (43) 259 51 34
+Telefon 043 259 96 60
+Telefax 043 259 96 08
 
-18
-
-Droit civil
-
-Protection des enfants et coopération en matière d'adoption - Conv.
+19
 
 0.211.221.311
 
-Champ d’application le 8 mars 20064
+Droit civil
+
+Champ d’application le 1er avril 20084
 Etats parties
 
 Ratification
@@ -904,6 +946,7 @@ Afrique du Sud
 Albanie
 Allemagne*
 Andorre*
+Arméniea *
 Australie*
 Autriche*
 Azerbaïdjan*
@@ -915,36 +958,36 @@ Brésil*
 Bulgarie*
 Burkina Faso*
 Burundi
+Cambodgeb
 Canada*
 Chili
 Chine*
 Chypre*
 Colombie*
 Costa Rica
+Cuba
 Danemark*
+Iles Féroé
 El Salvador*
 Equateur
 Espagne*
 Estonie
+Etats-Unis*
 Finlande
 France*
 Géorgie
-Guatemalaa
-Guinéeb
+Guatemalac
+Guinéed
 Hongrie*
 Inde
 Islande
 Israël
-Italie*
-Lettonie*
-Lituanie
-Luxembourg*
-Madagascar
 
 21 août
 12 septembre
 22 novembre
 3 janvier
+1er mars
 25 août
 19 mai
 22 juin
@@ -956,40 +999,20 @@ Madagascar
 15 mai
 11 janvier
 15 octobre
+6 avril
 19 décembre
 13 juillet
 16 septembre
 20 février
 13 juillet
 30 octobre
-2 juillet
-17 novembre
-7 septembre
-11 juillet
-22 février
-27 mars
-30 juin
-9 avril
-26 novembre
-21 octobre
-6 avril
-6 juin
-17 janvier
-3 février
-18 janvier
-9 août
-29 avril
-5 juillet
-12 mai
-
-4
-
-Entrée en vigueur
+20 février
 
 2003 A
 2000
 2001
 1997 A
+2007 A
 1998
 1999
 2004 A
@@ -1001,17 +1024,87 @@ Entrée en vigueur
 2002
 1996
 1998 A
+2007 A
 1996
 1999
 2005
 1995
 1998
 1995
+2007
+
+1er décembre
+1er janvier
+1er mars
+1er mai
+1er juin
+1er décembre
+1er septembre
+1er octobre
+1er novembre
+1er septembre
+1er avril
+1er juillet
+1er juillet
+1er septembre
+1er mai
+1er février
+1er août
+1er avril
+1er novembre
+1er janvier
+1er juin
+1er novembre
+1er février
+1er juin
+
+2003
+2001
+2002
 1997
+2007
+1998
+1999
+2004
+2003
+2005
+2006
+2002
+1999
+2002
+1996
+1999
+2007
+1997
+1999
+2006
+1995
+1998
+1996
+2007
+
+15 décembre
+17 novembre
+7 septembre
+11 juillet
+22 février
+12 décembre
+27 mars
+30 juin
+9 avril
+26 novembre
+21 octobre
+6 avril
+6 juin
+17 janvier
+3 février
+
+2006
 1998
 1995
 1995
 2002 A
+2007
 1997
 1998
 1999 A
@@ -1021,39 +1114,14 @@ Entrée en vigueur
 2003
 2000 A
 1999
-2000
-2002
-1998 A
-2002
-2004
 
-1er décembre
-1er janvier
+1er avril
 1er mars
-1er mai
-1er décembre
-1er septembre
-1er octobre
+1er janvier
 1er novembre
-1er septembre
+1er juin
 1er avril
 1er juillet
-1er juillet
-1er septembre
-1er mai
-1er février
-1er avril
-1er novembre
-1er janvier
-1er juin
-1er novembre
-1er février
-1er novembre
-1er mars
-1er janvier
-1er novembre
-1er juin
-1er juillet
 1er octobre
 1er août
 1er mars
@@ -1062,38 +1130,13 @@ Entrée en vigueur
 1er octobre
 1er mai
 1er juin
-1er mai
-1er décembre
-1er août
-1er novembre
-1er septembre
 
-2003
-2001
-2002
-1997
-1998
-1999
-2004
-2003
-2005
-2006
-2002
-1999
-2002
-1996
-1999
-1997
-1999
-2006
-1995
-1998
-1996
-1997
+2007
 1999
 1996
 1995
 2002
+2008
 1997
 1998
 1999
@@ -1103,26 +1146,30 @@ Entrée en vigueur
 2003
 2000
 1999
-2000
-2002
-1998
-2002
-2004
+
+4
+
+20
+
+Entrée en vigueur
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+(http://www.dfae.admin.ch/traites).
 
-19
-
-0.211.221.311
-
-Droit civil
+Protection des enfants et coopération en matière d’adoption – Conv.
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Italie*
+Kenya
+Lettonie*
+Lituanie
+Luxembourg*
+Madagascar
+Mali
 Malte
 Maurice
 Mexique*
@@ -1138,6 +1185,7 @@ Pérou*
 Philippines
 Pologne*
 Portugal*
+République dominicainee
 République tchèque
 Roumanie
 Royaume-Uni*
@@ -1149,10 +1197,14 @@ Sri Lanka*
 Suède*
 Suisse*
 Thaïlande
-Turquie
-Uruguay
-Venezuela*
 
+18 janvier
+12 février
+9 août
+29 avril
+5 juillet
+12 mai
+2 mai
 13 octobre
 28 septembre
 14 septembre
@@ -1168,6 +1220,7 @@ Venezuela*
 2 juillet
 12 juin
 19 mars
+22 novembre
 11 février
 28 décembre
 27 février
@@ -1179,19 +1232,18 @@ Venezuela*
 28 mai
 24 septembre
 29 avril
-27 mai
-3 décembre
-10 janvier
 
-*
-
-a
-b
-
-20
+0.211.221.311
 
 Entrée en vigueur
 
+2000
+2007 A
+2002
+1998 A
+2002
+2004
+2006 A
 2004 A
 1998 A
 1994
@@ -1207,6 +1259,7 @@ Entrée en vigueur
 1996
 1995
 2004
+2006 A
 2000
 1994
 2003
@@ -1218,10 +1271,14 @@ Entrée en vigueur
 1997
 2002
 2004
-2004
-2003
-1997
 
+1er mai
+1er juin
+1er décembre
+1er août
+1er novembre
+1er septembre
+1er septembre
 1er février
 1er janvier
 1er mai
@@ -1237,6 +1294,7 @@ Entrée en vigueur
 1er novembre
 1er octobre
 1er juillet
+1er mars
 1er juin
 1er mai
 1er juin
@@ -1248,10 +1306,14 @@ Entrée en vigueur
 1er septembre
 1er janvier
 1er août
-1er septembre
-1er avril
-1er mai
 
+2000
+2007
+2002
+1998
+2002
+2004
+2006
 2005
 1999
 1995
@@ -1267,6 +1329,7 @@ Entrée en vigueur
 1996
 1995
 2004
+2007
 2000
 1995
 2003
@@ -1278,8 +1341,44 @@ Entrée en vigueur
 1997
 2003
 2004
+
+21
+
+0.211.221.311
+
+Droit civil
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Turquie
+Uruguay
+Venezuela*
+
+27 mai
+3 décembre
+10 janvier
+
+*
+
+a
+b
+c
+d
+e
+
+Entrée en vigueur
+
 2004
+2003
+1997
+
+1er septembre 2004
 2004
+1er avril
+1er mai
 1997
 
 Réserves et déclarations.
@@ -1288,13 +1387,13 @@ Suisse. Les textes en français et en anglais pourront être consultés à l’a
 Internet de la Conférence de la Haye: http://hcch.e-vision.nl/index_fr.php ou obtenus à la
 Direction du droit international public (DDIP), Section des traités internationaux,
 3003 Berne.
+L’adhésion de l’Arménie n’a pas été acéptée par l’Allemagne et les Pays-Bas.
+L’adhésion du Cambodge n’a pas été accéptée par l’Allemagne, les Pay-Bas et
+le Royaume-Uni.
 L’adhésion du Guatemala n’a pas été acceptée par l’Allemagne, le Canada, l’Espagne,
 les Pays-Bas et le Royaume-Uni.
 L’adhésion de la Guinée n’a pas été acceptée par l’Allemagne.
-
-Protection des enfants et coopération en matière d'adoption - Conv.
-
-0.211.221.311
+L’adhésion de la République dominicaine n’a pas été accéptée par l’Allemagne.
 
 Déclarations
 Suisse
@@ -1307,10 +1406,4 @@ La Suisse déclare qu’elle ne sera pas tenue de reconnaître en vertu de la Co
 les adoptions faites conformément à un accord conclu en application de l’art. 39
 par. 2 , de celle -ci.
 
-21
-
-0.211.221.311
-
 22
-
-Droit civil

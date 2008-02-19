@@ -4,8 +4,8 @@ sr: "0.211.221.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/99"
 title: "Übereinkommen vom 29. Mai 1993 über den Schutz von Kindern und die Zusammenarbeit auf dem Gebiet der Internationalen Adoption (mit Verzeichnis)"
 lang: "de"
-version: "2006-03-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/99/20060308/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-99-20060308-de-pdf-a.pdf"
+version: "2008-02-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/99/20080220/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-99-20080220-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 22. Juni 20012
 Ratifikationsurkunde von der Schweiz hinterlegt am 24. September 2002
 In Kraft getreten für die Schweiz am 1. Januar 2003
 
-(Stand am 2. Mai 2006)
+(Stand am 1. April 2008)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 in der Erkenntnis, dass das Kind zur vollen und harmonischen Entfaltung seiner
@@ -105,7 +105,7 @@ im Heimatstaat entschieden haben, dass eine internationale Adoption dem
 Wohl des Kindes dient;
 
 Schutz von Kindern und die Zusammenarbeit auf dem Gebiet
-der Internationalen Adoption - Übereink.
+der Internationalen Adoption – Übereink.
 
 0.211.221.311
 
@@ -113,16 +113,15 @@ c)
 
 sich vergewissert haben,
 1. dass die Personen, Institutionen und Behörden, deren Zustimmung zur
-Adoption notwendig ist, soweit erforderlich beraten und gebührend über die Wirkungen ihrer Zustimmung unterrichtet worden sind, insbesondere darüber, ob die Adoption dazu führen wird, dass das Rechtsverhältnis zwischen dem Kind und seiner Herkunftsfamilie erlischt oder
+Adoption notwendig ist, soweit erforderlich beraten und gebührend
+über die Wirkungen ihrer Zustimmung unterrichtet worden sind, insbesondere darüber, ob die Adoption dazu führen wird, dass das Rechtsverhältnis zwischen dem Kind und seiner Herkunftsfamilie erlischt oder
 weiter besteht;
-2. dass diese Personen, Institutionen und Behörden ihre Zustimmung
-unbeeinflusst in der gesetzlich vorgeschriebenen Form erteilt haben und
+2. dass diese Personen, Institutionen und Behörden ihre Zustimmung unbeeinflusst in der gesetzlich vorgeschriebenen Form erteilt haben und
 diese Zustimmung schriftlich gegeben oder bestätigt worden ist;
 3. dass die Zustimmungen nicht durch irgendeine Zahlung oder andere
 Gegenleistung herbeigeführt worden sind und nicht widerrufen wurden
 und
-4. dass die Zustimmung der Mutter, sofern erforderlich, erst nach der
-Geburt des Kindes erteilt worden ist, und
+4. dass die Zustimmung der Mutter, sofern erforderlich, erst nach der Geburt des Kindes erteilt worden ist, und
 
 d)
 
@@ -174,8 +173,8 @@ Ziele des Übereinkommens zu verwirklichen.
 (2) Sie treffen unmittelbar alle geeigneten Massnahmen, um
 a)
 
-Auskünfte über das Recht ihrer Staaten auf dem Gebiet der Adoption zu
-erteilen und andere allgemeine Informationen, wie beispielsweise statistische Daten und Musterformulare, zu übermitteln;
+Auskünfte über das Recht ihrer Staaten auf dem Gebiet der Adoption zu erteilen und andere allgemeine Informationen, wie beispielsweise statistische
+Daten und Musterformulare, zu übermitteln;
 
 b)
 
@@ -208,7 +207,7 @@ den Aufbau von Diensten zur Beratung während und nach der Adoption in
 ihrem Staat zu fördern;
 
 Schutz von Kindern und die Zusammenarbeit auf dem Gebiet
-der Internationalen Adoption - Übereink.
+der Internationalen Adoption – Übereink.
 
 0.211.221.311
 
@@ -323,7 +322,7 @@ c)
 die Zentralen Behörden beider Staaten der Fortsetzung des Adoptionsverfahrens zugestimmt haben und
 
 Schutz von Kindern und die Zusammenarbeit auf dem Gebiet
-der Internationalen Adoption - Übereink.
+der Internationalen Adoption – Übereink.
 
 d)
 
@@ -385,9 +384,7 @@ Art. 22
 werden, soweit das Recht des Staates der Zentralen Behörde dies zulässt.
 (2) Ein Vertragsstaat kann gegenüber dem Depositar des Übereinkommens erklären,
 dass die Aufgaben der Zentralen Behörde nach den Artikeln 15 bis 21 in diesem
-Staat in dem nach seinem Recht zulässigen Umfang und unter Aufsicht seiner
-zuständigen Behörden auch von Organisationen oder Personen wahrgenommen
-werden können, welche
+Staat in dem nach seinem Recht zulässigen Umfang und unter Aufsicht seiner zuständigen Behörden auch von Organisationen oder Personen wahrgenommen werden können, welche
 a)
 
 die von diesem Staat verlangten Voraussetzungen der Integrität, fachlichen
@@ -402,9 +399,7 @@ die Arbeit auf dem Gebiet der internationalen Adoption qualifiziert sind.
 Ständigen Büro der Haager Konferenz für Internationales Privatrecht regelmässig
 die Namen und Anschriften dieser Organisationen und Personen mit.
 (4) Ein Vertragsstaat kann gegenüber dem Depositar des Übereinkommens erklären,
-dass Adoptionen von Kindern, die ihren gewöhnlichen Aufenthalt in seinem
-Hoheitsgebiet haben, nur durchgeführt werden können, wenn die Aufgaben der
-Zentralen Behörden in Übereinstimmung mit Absatz 1 wahrgenommen werden.
+dass Adoptionen von Kindern, die ihren gewöhnlichen Aufenthalt in seinem Hoheitsgebiet haben, nur durchgeführt werden können, wenn die Aufgaben der Zentralen Behörden in Übereinstimmung mit Absatz 1 wahrgenommen werden.
 (5) Ungeachtet jeder nach Absatz 2 abgegebenen Erklärung werden die in den
 Artikeln 15 und 16 vorgesehenen Berichte in jedem Fall unter der Verantwortung
 der Zentralen Behörde oder anderer Behörden oder Organisationen in Übereinstimmung mit Absatz 1 verfasst.
@@ -412,8 +407,7 @@ der Zentralen Behörde oder anderer Behörden oder Organisationen in Übereinsti
 Kapitel V: Anerkennung und Wirkungen der Adoption
 Art. 23
 (1) Eine Adoption wird in den anderen Vertragsstaaten kraft Gesetzes anerkannt,
-wenn die zuständige Behörde des Staates, in dem sie durchgeführt worden ist,
-bescheinigt, dass sie gemäss dem Übereinkommen zu Stande gekommen ist. Die
+wenn die zuständige Behörde des Staates, in dem sie durchgeführt worden ist, bescheinigt, dass sie gemäss dem Übereinkommen zu Stande gekommen ist. Die
 Bescheinigung gibt an, wann und von wem die Zustimmungen nach Artikel 17
 Buchstabe c erteilt worden sind.
 (2) Jeder Vertragsstaat notifiziert dem Depositar des Übereinkommens bei der
@@ -423,7 +417,7 @@ Ausstellung der Bescheinigung zuständig sind. Er notifiziert ihm ferner jede Ä
 8
 
 Schutz von Kindern und die Zusammenarbeit auf dem Gebiet
-der Internationalen Adoption - Übereink.
+der Internationalen Adoption – Übereink.
 
 0.211.221.311
 
@@ -511,7 +505,7 @@ unangemessen hohe Vergütung erhalten.
 10
 
 Schutz von Kindern und die Zusammenarbeit auf dem Gebiet
-der Internationalen Adoption - Übereink.
+der Internationalen Adoption – Übereink.
 
 0.211.221.311
 
@@ -520,8 +514,7 @@ Eine zuständige Behörde, die feststellt, dass eine der Bestimmungen des Übere
 sofort die Zentrale Behörde ihres Staates. Diese Zentrale Behörde ist dafür verantwortlich, dass geeignete Massnahmen getroffen werden.
 Art. 34
 Wenn die zuständige Behörde des Bestimmungsstaats eines Schriftstücks darum
-ersucht, ist eine beglaubigte Übersetzung beizubringen. Sofern nichts anderes
-bestimmt ist, werden die Kosten der Übersetzung von den künftigen Adoptiveltern
+ersucht, ist eine beglaubigte Übersetzung beizubringen. Sofern nichts anderes bestimmt ist, werden die Kosten der Übersetzung von den künftigen Adoptiveltern
 getragen.
 Art. 35
 Die zuständigen Behörden der Vertragsstaaten handeln in Adoptionsverfahren mit
@@ -569,8 +562,7 @@ Art. 39
 Übereinkommen geregelten Angelegenheiten enthalten, sofern die durch eine solche
 Übereinkunft gebundenen Staaten keine gegenteilige Erklärung abgeben.
 (2) Jeder Vertragsstaat kann mit einem oder mehreren anderen Vertragsstaaten
-Vereinbarungen zur erleichterten Anwendung des Übereinkommens in ihren gegenseitigen Beziehungen schliessen. Diese Vereinbarungen können nur von den
-Bestimmungen der Artikel 14 bis 16 und 18 bis 21 abweichen. Die Staaten, die eine
+Vereinbarungen zur erleichterten Anwendung des Übereinkommens in ihren gegenseitigen Beziehungen schliessen. Diese Vereinbarungen können nur von den Bestimmungen der Artikel 14 bis 16 und 18 bis 21 abweichen. Die Staaten, die eine
 solche Vereinbarung geschlossen haben, übermitteln dem Depositar des Übereinkommens eine Abschrift.
 Art. 40
 Vorbehalte zu dem Übereinkommen sind nicht zulässig.
@@ -586,13 +578,12 @@ Kapitel VII: Schlussbestimmungen
 Art. 43
 (1) Das Übereinkommen liegt für die Staaten, die zur Zeit der siebzehnten Tagung
 der Haager Konferenz für Internationales Privatrecht Mitglied der Konferenz waren,
-sowie für die anderen Staaten, die an dieser Tagung teilgenommen haben, zur
-Unterzeichnung auf.
+sowie für die anderen Staaten, die an dieser Tagung teilgenommen haben, zur Unterzeichnung auf.
 
 12
 
 Schutz von Kindern und die Zusammenarbeit auf dem Gebiet
-der Internationalen Adoption - Übereink.
+der Internationalen Adoption – Übereink.
 
 0.211.221.311
 
@@ -606,8 +597,7 @@ Artikel 46 Absatz 1 in Kraft getreten ist.
 (3) Der Beitritt wirkt nur in den Beziehungen zwischen dem beitretenden Staat und
 den Vertragsstaaten, die innerhalb von sechs Monaten nach Eingang der in Artikel 48 Buchstabe b vorgesehenen Notifikation keinen Einspruch gegen den Beitritt
 erhoben haben. Nach dem Beitritt kann ein solcher Einspruch auch von jedem Staat
-in dem Zeitpunkt erhoben werden, in dem er das Übereinkommen ratifiziert,
-annimmt oder genehmigt. Die Einsprüche werden dem Depositar notifiziert.
+in dem Zeitpunkt erhoben werden, in dem er das Übereinkommen ratifiziert, annimmt oder genehmigt. Die Einsprüche werden dem Depositar notifiziert.
 Art. 45
 (1) Ein Staat, der aus zwei oder mehr Gebietseinheiten besteht, in denen für die in
 dem Übereinkommen behandelten Angelegenheiten unterschiedliche Rechtssysteme
@@ -684,7 +674,7 @@ Tagung teilgenommen hat, auf diplomatischem Weg eine beglaubigte Abschrift
 14
 
 Schutz von Kindern und die Zusammenarbeit auf dem Gebiet
-der Internationalen Adoption - Übereink.
+der Internationalen Adoption – Übereink.
 
 0.211.221.311
 
@@ -693,244 +683,279 @@ ihnen gemäss Artikel 6 und 23 des Übereinkommens über den Schutz
 von Kindern und die Zusammenarbeit auf dem Gebiet der
 Internationalen Adoption übertragenen Aufgaben wahrnehmen4
 Schweiz
-
 Zentrale eidgenössische Behörde
 Bundesamt für Justiz
 Dienst für internationalen Kindesschutz
-Taubenstrasse 16
+Bundesrain 20
 3003 Bern
 Schweiz
-Tel.: +41 (31) 323 8864
-Fax: +41 (31) 322 7864
-e-mail: kindesschutz@bj.admin.ch
+Telefon +41 (31) 323 8864
+Telefax +41 (31) 322 7864
+E-Mail: kindesschutz@bj.admin.ch
 Zuständige kantonale Behörden
+
 Aarau
-Departement des Innern
+Departement Volkswirtschaft und Inneres
 Sektion Bürgerrecht und Personenstand
-Frey-Herosé-Strasse 12
-Postfach
+Bleichemattstrasse 1
+Postfach 2254
 5001 Aarau
-Tel.: +41 (62) 835 14 49
-Fax: +41 (62) 835 14 59
+Telefon 062 835 14 49
+Telefax 062 835 14 59
+
 Appenzell-Ausserhoden
-Direktion des Innern
+Departement Inneres und Kultur
 Zivilstands- und Bürgerrechtsdienst
-Regierungsgebäude
-9102 Herisau 2
-Tel.: +41 (71) 353 64 60
-Fax: +41 (71) 352 12 77
-Appenzell-Innerhoden
-Standeskommission des Kantons Appenzell Innerrhoden
-Marktgasse 2
-9050 Appenzell
-Tel.: +41 (71) 788 93 11
-Fax: +41 (71) 788 93 39
+Obstmarkt 1
+9102 Herisau
+Telefon 071 353 64 60
+Telefax 071 353 64 59
+
 4
 
 Die Übersicht über die zentralen und die zuständigen Behörden wird in der AS nicht
-veröffentlicht. Die französische und englische Übersicht kann auf der
-Internet-Seite der Haager Konferenz:
+veröffentlicht. Die französische und englische Übersicht kann auf der Internet-Seite der
+Haager Konferenz:
 http://www.hcch.net/index_fr.php?act=conventions.authorities&cid=69 eingesehen oder
 bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden
-(siehe AS 2006 1655).
+(siehe AS 2008 1635).
 
 15
 
 0.211.221.311
+
+Appenzell-Innerhoden
+Standeskommission des Kantons
+Appenzell Innerrhoden
+Marktgasse 2
+9050 Appenzell
+Telefon 071 788 93 11
+Telefax 071 788 93 39
+
 Basel-Stadt
 Erziehungsdepartement
 Ressort Dienste
 Abteilung Sozialpädagogik
 Leimenstrasse 1
-4001 Basel-Stadt
-Tel.: +41 (61) 267 84 66
-Fax: +41 (61) 267 84 94
+4001 Basel
+Telefon 061 267 84 66
+Telefax 061 267 84 94
+
 Basel-Landschaft
 Justiz-, Polizei- und Militärdirektion
-Zivilabteilung 1
+Zivilrechtsabteilung 1
 Rathausstrasse 2
 4410 Liestal
-Tel.: +41 (61) 935 57 18
-Fax: +41 (61) 925 69 31
+Telefon 061 925 57 18
+Telefax 061 925 69 31
+
 Bern
 Kantonales Jugendamt Bern
 Gerechtigkeitsgasse 81
 3001 Bern
-Tel.: +41 (31) 633 76 33
-Fax: +41 (31) 633 76 18
+Telefon 031 633 76 33
+Telefax 031 633 76 18
+
 Freiburg
-Office cantonal des mineurs
-Service de l’enfance et de la jeunesse
-bd de Pérolles 30
-1700 Fribourg
-Tel.: +41 (26) 347 27 37
-Fax: +41 (26( 347 27 38
-Genf
-Office de la jeunesse
-Service de protection de la jeunesse
-Evaluation continue des lieux de placement
-Autorité centrale adoption internationale
-8, rue Adrien-Lachenal
-CP3531
-1211 Genève
-Tel.: +41 (22) 327 63 60
-Fax: +41 (22) 327 64 49
-Glarus
-Sanitäts- und Fürsorgedirektion
-Postgasse 29
-8750 Glarus
-Tel.: +41 (55) 646 66 00
-Fax: +41 (55) 646 66 99
+Service de l’Enfance et de la Jeunesse
+Secteur des milieux d’accueil
+Boulevard de Pérolles 30
+Case postale 29
+1705 Fribourg
+Téléphone 026 305 15 30
+Téléfax 026 305 15 59
 
 16
 
 Privatrecht
 
 Schutz von Kindern und die Zusammenarbeit auf dem Gebiet
-der Internationalen Adoption - Übereink.
+der Internationalen Adoption – Übereink.
 
 0.211.221.311
 
+Genf
+Office de la jeunesse
+Évaluation des lieux de placement
+Mme Mireille Chervaz Dramé
+7, rue des Granges
+1204 Genève
+Téléphone 022 546 10 40
+Téléfax 022 546 12 88
+
+Glarus
+Departement Volkswirtschaft und Inneres
+Zwinglistrasse 6
+8750 Glarus
+Telefon 055 646 66 00
+Telefax 055 646 66 99
+
 Graubünden
-Kantonales Sozialamt
+Kantonales Sozialamt Graubünden
 Gürtelstrasse 89
 7000 Chur
-Tel.: +41 (81) 257 26 62
+Telefon 081 257 26 62
+Telefax 081 257 21 48
+
 Jura
-Service de l’action sociale
-Fbg des Capucins 20
+Service de l'action sociale
+Faubourg des Capucins 20
 2800 Delémont
-Tel.: +41 (32) 420 51 54
+Téléphone 032 420 51 54
+
 Luzern
 Regierungsstatthalter des Amtes Luzern
-Weggisgasse 29
-Postfach 5027
-6000 Luzern 5
-Tel.: +41 (41) 228 58 01
-Fax: +41 (41) 228 67 37
+Bundesplatz 14
+Postfach 3439
+6002 Luzern
+Telefon 041 228 58 02
+Telefax 041 228 67 37
+
 Neuenburg
 Service des mineurs et des tutelles
-Fbg de l’Hôpital 36
+Faubourg de l’Hôpital 36
 2000 Neuchâtel
-Tel.: +41 (32) 889 66 40
-Fax: +41 (32) 889 60 93
-Nidwalden
-Gesundheits- und Sozialdirektion Nidwalden
-Kantonales Sozialamt
-Engelbergstrasse 34
-6371 Stans
-Tel.: +41 (41) 618 75 50
-Fax: +41 (41) 618 77 15
-Obwalden
-Sicherheits- und Gesundheitspartement
-Polizeigebäude
-6060 Sarnen
-Tel.: +41 (41) 666 62 19
-Fax: +41 (41) 666 64 52
-Schaffhausen
-Amt für Justiz und Gemeinden
-Mühlentalstrasse 105
-8201 Schaffhausen
-Tel.: +41 (52) 632 76 42
-Fax: +41 (52) 632 77 85
+Téléphone 032 889 66 40
+Téléfax 032 889 60 93
 
 17
 
 0.211.221.311
 
-Privatrecht
+Nidwalden
+Gesundheits- und Sozialdirektion Nidwalden
+Kantonales Sozialamt
+Engelbergstrasse 34
+6371 Stans
+Telefon 041 618 75 50
+Telefax 041 618 77 15
 
-St.-Gallen
+Obwalden
+Kantonales Sozialamt
+Dorfplatz 4
+6060 Sarnen
+Telefon 041 666 64 16
+Telefax 041 666 64 14
+
+Schaffhausen
+Amt für Justiz und Gemeinden
+Mühlentalstrasse 105
+8201 Schaffhausen
+Telefon 052 632 75 22
+Telefax 052 632 77 85
+
+St. Gallen
 Amt für Soziales des Kantons St. Gallen
 Spisergasse 41
 9001 St. Gallen
-Tel.: +41 (71) 229 43 51
-Fax: +41 (71) 229 45 00
+Telefon 071 229 43 51
+Telefax 071 229 45 00
+
 Schwyz
 Departement des Innern
 Postfach 2160
 6431 Schwyz
-Tel.: +41 (41) 819 16 15
-Fax: +41 (41) 819 16 58
+Telefon 041 819 16 15
+Telefax 041 819 16 58
+
 Solothurn
-Amt für Gemeinden und soziale Sicherheit
+Amt für soziale Sicherheit
 Ambassadorenhof
 4509 Solothurn
-Tel.: +41 (32) 627 22 82
-Fax: +41 (32) 627 22 95
-Tessin
-Dipartimento della sanità e della socialità
-Divisione dell’azione sociale
-Ufficio del Tutore
-Viale Officina 6
-P.O. Box
-6501 Bellinzona
-Tel.: +41 (91) 814 71 17
-Fax: +41 (91) 814 71 19
-Thurgau
-Generalsekretariat des Departementes für Justiz und Sicherheit des Kantons Thurgau
-Regierungsgebäude
-8510 Frauenfeld
-Tel.: +41 (52) 724 27 02
-Fax: +41 (52) 724 25 00
-Uri
-Amt für Justiz
-Abt. Bürgerrecht und Zivilstandswesen
-Rathausplatz 5
-6460 Altdorf
-Tel.: +41 (41) 875 22 73
-Fax: +41 (41) 875 22 53
+Telefon 032 627 22 82
+Telefax 032 627 22 95
 
 18
 
+Privatrecht
+
 Schutz von Kindern und die Zusammenarbeit auf dem Gebiet
-der Internationalen Adoption - Übereink.
+der Internationalen Adoption – Übereink.
 
 0.211.221.311
+
+Tessin
+Dipartimento della sanità e della socialità
+Divisione dell’azione sociale e delle famiglie
+Ufficio del Tutore Ufficiale
+Viale Officina 6
+P.O. Box
+CH-6501 Bellinzona
+Telèfono 091 814 71 12
+Telefax 091 814 71 19
+
+Thurgau
+Generalsekretariat des Departements für Justiz und
+Sicherheit des Kantons Thurgau
+Regierungsgebäude
+8510 Frauenfeld
+Telefon 052 724 27 02
+Telefax 052 724 25 85
+
+Uri
+Amt für Justiz
+Abt. Bürgerrecht und Zivilstand
+Rathausplatz 5
+6460 Altdorf
+Telefon 041 875 22 73
+Telefax 041 875 22 53
 
 Wallis
 Office cantonal pour la protection de l’enfant
 Avenue Ritz 29
 1951 Sion
-Tel.: +41 (27) 606 48 40
-Fax: +41 (27) 606 48 24
+Téléphone 027 606 48 40
+Téléfax 027 606 48 24
+
 Waadt
 Service de protection de la Jeunesse
 Bâtiment administratif de la Pontaise
 Av. des Casernes 2
 1014 Lausanne
-Tel.: +41 (21) 316 53 04
-Fax: +41 (21) 316 53 30
+Téléphone 021 316 53 04
+Téléfax 021 316 53 30
+
+19
+
+0.211.221.311
+
 Zug
 Direktion des Innern
 Kantonales Sozialamt
 Verwaltungsgebäude am Postplatz
 Postfach 146
 6301 Zug
-Tel.: +41 (41) 728 39 17
-Fax: +41 (41) 728 37 17
+Telefon 041 728 39 16
+Telefax 041 728 37 17
+
 Zürich
-Bildungsdirektion
 Amt für Jugend und Berufsberatung
-Schaffhauserstrasse 78
+Kantonale Zentralbehörde Adoption
+Dörflistrasse 120
 8090 Zürich
-Tel.: +41 (43) 259 23 94
-Fax: +41 (43) 259 51 34
+Telefon 043 259 96 60
+Telefax 043 259 96 08
 
-19
-
-0.211.221.311
+20
 
 Privatrecht
 
-Geltungsbereich am 8. März 20065
+Schutz von Kindern und die Zusammenarbeit auf dem Gebiet
+der Internationalen Adoption – Übereink.
+
+0.211.221.311
+
+Geltungsbereich am 1. April 20085
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
+Inkrafttreten
+
 Albanien
 Andorra*
+Armeniena *
 Aserbaidschan*
 Australien*
 Belarus*
@@ -945,212 +970,195 @@ Chile
 China*
 Costa Rica
 Dänemark*
+Färöer
 Deutschland*
+Dominikanische Republikb
 Ecuador
 El Salvador*
 Estland
 Finnland
 Frankreich*
 Georgien
-Guatemalaa
-Guineab
+Guatemalac
+Guinead
 Indien
 Island
 Israel
 Italien*
+Kambodschae
 Kanada*
+Kenia
 Kolumbien*
+Kuba
 Lettland*
 Litauen
-Luxemburg*
-Madagaskar
-Malta
-Mauritius
-Mexiko*
-Moldau
-Monaco
 
-12. September
+12. September 2000
 3. Januar
+1997 B
+1. März
+2007 B
 22. Juni
+2004 B
 25. August
+1998
 17. Juli
+2003
 26. Mai
-20. Dezember
+2005
+20. Dezember 2005 B
 12. März
+2002
 10. März
+1999
 15. Mai
+2002
 11. Januar
+1996
 15. Oktober
+1998 B
 13. Juli
-16. September
+1999
+16. September 2005
 30. Oktober
+1995
 2. Juli
-22. November
-7. September
-17. November
+1997
+15. Dezember 2006
+22. November 2001
+22. November 2006 B
+7. September 1995
+17. November 1998
 22. Februar
+2002 B
 27. März
+1997
 30. Juni
+1998
 9. April
-26. November
+1999 B
+26. November 2002 B
 21. Oktober
+2003 B
 6. Juni
+2003
 17. Januar
+2000 B
 3. Februar
+1999
 18. Januar
-19. Dezember
+2000
+6. April
+2007 B
+19. Dezember 1996
+12. Februar
+2007 B
 13. Juli
+1998
+20. Februar
+2007 B
 9. August
+2002
 29. April
-5. Juli
-12. Mai
-13. Oktober
-28. September
-14. September
-10. April
-29. Juni
+1998 B
+
+1. Januar
+2001
+1. Mai
+1997
+1. Juni
+2007
+1. Oktober
+2004
+1. Dezember 1998
+1. November 2003
+1. September 2005
+1. April
+2006
+1. Juli
+2002
+1. Juli
+1999
+1. September 2002
+1. Mai
+1996
+1. Februar
+1999
+1. November 1999
+1. Januar
+2006
+1. Februar
+1996
+1. November 1997
+1. April
+2007
+1. März
+2002
+1. März
+2007
+1. Januar
+1996
+1. März
+1999
+1. Juni
+2002
+1. Juli
+1997
+1. Oktober
+1998
+1. August
+1999
+1. März
+2003
+1. Februar
+2004
+1. Oktober
+2003
+1. Mai
+2000
+1. Juni
+1999
+1. Mai
+2000
+1. August
+2007
+1. April
+1997
+1. Juni
+2007
+1. November 1998
+1. Juni
+2007
+1. Dezember 2002
+1. August
+1998
 
 5
 
-20
-
-Inkrafttreten
-
-2000
-1997 B
-2004 B
-1998
-2003
-2005
-2005 B
-2002
-1999
-2002
-1996
-1998 B
-1999
-2005
-1995
-1997
-2001
-1995
-1998
-2002 B
-1997
-1998
-1999 B
-2002 B
-2003 B
-2003
-2000 B
-1999
-2000
-1996
-1998
-2002
-1998 B
-2002
-2004
-2004 B
-1998 B
-1994
-1998 B
-1999 B
-
-1. Januar
-1. Mai
-1. Oktober
-1. Dezember
-1. November
-1. September
-1. April
-1. Juli
-1. Juli
-1. September
-1. Mai
-1. Februar
-1. November
-1. Januar
-1. Februar
-1. November
-1. März
-1. Januar
-1. März
-1. Juni
-1. Juli
-1. Oktober
-1. August
-1. März
-1. Februar
-1. Oktober
-1. Mai
-1. Juni
-1. Mai
-1. April
-1. November
-1. Dezember
-1. August
-1. November
-1. September
-1. Februar
-1. Januar
-1. Mai
-1. August
-1. Oktober
-
-2001
-1997
-2004
-1998
-2003
-2005
-2006
-2002
-1999
-2002
-1996
-1999
-1999
-2006
-1996
-1997
-2002
-1996
-1999
-2002
-1997
-1998
-1999
-2003
-2004
-2003
-2000
-1999
-2000
-1997
-1998
-2002
-1998
-2002
-2004
-2005
-1999
-1995
-1998
-1999
-
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+EDA (http://www.eda.admin.ch/vertraege).
 
-Schutz von Kindern und die Zusammenarbeit auf dem Gebiet
-der Internationalen Adoption - Übereink.
+21
+
+0.211.221.311
+
+Privatrecht
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
+Inkrafttreten
+
+Luxemburg*
+Madagaskar
+Mali
+Malta
+Mauritius
+Mexiko*
+Moldau
+Monaco
 Mongolei
 Neuseeland
 Niederlande
@@ -1177,153 +1185,180 @@ Türkei
 Ungarn*
 Uruguay
 Venezuela*
+Vereinigte Staaten*
 Vereinigtes Königreich*
 Insel Man
 Zypern*
 
+5. Juli
+2002
+12. Mai
+2004
+2. Mai
+2006 B
+13. Oktober
+2004 B
+28. September 1998 B
+14. September 1994
+10. April
+1998 B
+29. Juni
+1999 B
 25. April
-18. September
+2000 B
+18. September 1998 B
 26. Juni
-25. September
+1998
+25. September 1997
 19. Mai
-29. September
+1999
+29. September 1999
 13. Mai
-14. September
+1998 B
+14. September 1995
 2. Juli
+1996
 12. Juni
+1995
 19. März
-28. Dezember
+2004
+28. Dezember 1994
 6. Oktober
+2004 B
 28. Mai
-24. September
+1997
+24. September 2002
 6. Juni
+2001
 24. Januar
+2002
 11. Juli
+1995
 23. Januar
+1995
 21. August
+2003 B
 29. April
+2004
 11. Februar
+2000
 27. Mai
+2004
 6. April
-3. Dezember
+2005
+3. Dezember 2003
 10. Januar
+1997
+12. Dezember 2007
 27. Februar
+2003
 1. Juli
+2003
 20. Februar
+1995
+
+1. November 2002
+1. September 2004
+1. September 2006
+1. Februar
+2005
+1. Januar
+1999
+1. Mai
+1995
+1. August
+1998
+1. Oktober
+1999
+1. August
+2000
+1. Januar
+1999
+1. Oktober
+1998
+1. Januar
+1998
+1. September 1999
+1. Januar
+2000
+1. September 1998
+1. Januar
+1996
+1. November 1996
+1. Oktober
+1995
+1. Juli
+2004
+1. Mai
+1995
+1. Februar
+2005
+1. September 1997
+1. Januar
+2003
+1. Oktober
+2001
+1. Mai
+2002
+1. November 1995
+1. Mai
+1995
+1. Dezember 2003
+1. August
+2004
+1. Juni
+2000
+1. September 2004
+1. August
+2005
+1. April
+2004
+1. Mai
+1997
+1. April
+2008
+1. Juni
+2003
+1. November 2003
+1. Juni
+1995
 
 *
 
 a
 b
 
-0.211.221.311
-
-Inkrafttreten
-
-2000 B
-1998 B
-1998
-1997
-1999
-1999
-1998 B
-1995
-1996
-1995
-2004
-1994
-2004 B
-1997
-2002
-2001
-2002
-1995
-1995
-2003 B
-2004
-2000
-2004
-2005
-2003
-1997
-2003
-2003
-1995
-
-1. August
-1. Januar
-1. Oktober
-1. Januar
-1. September
-1. Januar
-1. September
-1. Januar
-1. November
-1. Oktober
-1. Juli
-1. Mai
-1. Februar
-1. September
-1. Januar
-1. Oktober
-1. Mai
-1. November
-1. Mai
-1. Dezember
-1. August
-1. Juni
-1. September
-1. August
-1. April
-1. Mai
-1. Juni
-1. November
-1. Juni
-
-2000
-1999
-1998
-1998
-1999
-2000
-1998
-1996
-1996
-1995
-2004
-1995
-2005
-1997
-2003
-2001
-2002
-1995
-1995
-2003
-2004
-2000
-2004
-2005
-2004
-1997
-2003
-2003
-1995
+22
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
 der Haager Konferenz: http://hcch.e-vision.nl/index_fr.php eingesehen oder bei der
 Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Der Beitritt Guatemalas wurde durch Kanada, Deutschland, den Niederlande, Spanien
-und Vereinigtes Königreich nicht angenommen.
-Der Beitritt Guineas wurde durch Deutschland nicht angenommen.
+Der Beitritt Armeniens wurde durch Deutschland und die Niederlande nicht
+angenommen.
+Der Beitritt der Dominikanischen Republik wurde durch Deutschland nicht angenommen.
 
-21
+Schutz von Kindern und die Zusammenarbeit auf dem Gebiet
+der Internationalen Adoption – Übereink.
+
+Vertragsstaaten
+c
+d
+e
+
+Ratifikation
+Beitritt (B)
 
 0.211.221.311
 
-Privatrecht
+Inkrafttreten
+
+Der Beitritt Guatemalas wurde durch Kanada, Deutschland, den Niederlande, Spanien
+und Vereinigtes Königreich nicht angenommen.
+Der Beitritt Guineas wurde durch Deutschland nicht angenommen.
+Der Beitritt Kambodschas wurde durch Deutschland, die Niederlande und das Vereinigte
+Königreich nicht angenommen.
 
 Erklärungen
 Schweiz
@@ -1337,4 +1372,10 @@ Nach Artikel 25 erklärt die Schweiz, dass sie nicht verpflichtet ist, aufgrund 
 Übereinkommens Adoptionen anzuerkennen, die gemäss einer nach Artikel 39
 Absatz 2 geschlossenen Vereinbarung zu Stande gekommen sind.
 
-22
+23
+
+0.211.221.311
+
+24
+
+Privatrecht
