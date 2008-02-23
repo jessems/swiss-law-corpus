@@ -1,144 +1,89 @@
 ---
 jurisdiction: "BS"
 number: "439.140"
-title: "Verordnung betreffend die Entschädigungen für die Mitwirkung an den kantonalen Lehrer- und Maturitätsprüfungen sowie an den Prüfungen der Berufsmittelschule"
+title: "Verordnung betreffend die Entschädigungen für die Mitwirkung an Aufnahme- und Abschlussprüfungen"
 lang: "de"
-version: "1995-07-01"
-source: "https://www.lexfind.ch/tolv/18137/de"
+version: "2008-02-24"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/439.140/versions/3595/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4241"
-format: "pdf"
+format: "lexwork"
 ---
 
-Lehrerprüfungen: Entschädigungsverordnung
-
 439.140
 
-Verordnung betreffend die Entschädigungen
-für die Mitwirkung
-an den kantonalen Lehrer- und Maturitätsprüfungen
-sowie an den Prüfungen der Berufsmittelschule
-Vom 13. November 1973
-Der Regierungsrat des Kantons Basel-Stadt erlässt, gestützt auf § 1
-Abs. 2 des Lohngesetzes vom 18. Januar 19951), folgende Verordnung:1a)
-Aufnahmeprüfungen am Pädagogischen Institut und an der Berufsund Frauenfachschule2)
-§ 1.2) Für die Mitwirkung an den kantonalen Lehrer- und Maturitätsprüfungen sowie an den Prüfungen der Berufsmittelschule:
-a) den Examinatoren, Examinatorinnen:
-Fr. 60.– für mündliche und schriftliche Prüfung einer Person im Fach
-Deutsch
-Fr. 120.– für die Stellung der Aufgaben im Fach Deutsch
-Fr. 40.– für die schriftliche Prüfung einer Person in den Fächern
-Rechnen, Naturkunde
-Fr. 120.– für die Stellung der Aufgaben im Fach Rechnen
-Fr. 120.– für die Stellung der Aufgaben im Fach Naturkunde
-Fr. 30.– pro Prüfungsstunde (Präsenz) in den Fächern Zeichnen,
-Handarbeit/Werken
-Fr. 60.– pro Prüfungsstunde im Fach Hauswirtschaft
-Fr. 60.– pro Korrekturstunde in den Fächern Zeichnen, Handarbeit/
-Werken, Hauswirtschaft
-Fr. 120.– für die Stellung der Aufgaben in den Fächern Zeichnen,
-Handarbeit/Werken, Hauswirtschaft
-Fr. 60.– pro Prüfungsstunde in den übrigen Fächern
-b) den Experten, Expertinnen:
-Fr. 60.– pro Arbeitsstunde für Vorbereitung, Einsatz und Korrektur
-Kantonale Lehrerprüfungen
-§ 2. Für die Abnahme von Lehrerprüfungen erhalten diejenigen
-Examinatoren keine Entschädigung, die vollamtlich oder als Lehrbeauftragte in der kantonalen Lehrerausbildung tätig sind.
-2
-Soweit Examinatoren beigezogen werden müssen, die nicht vollamtlich oder als Lehrbeauftragte in der kantonalen Lehrerausbildung tätig
-sind, werden sie gemäss den Ansätzen von § 1 entschädigt.
+Verordnung betreffend die Entschädigungen für die Mitwirkung an Aufnahme- und Abschlussprüfungen
 
-1)
+(Prüfungsentschädigungsverordnung)
 
-SG 164.100.
-Ingress in der Fassung des RRB vom 20. 6. 1995 (wirksam seit 1. 7. 1995, publiziert am 22. 7. 1995).
-2)
-§ 1 samt Titel in der Fassung des RRB vom 25. 10. 1994 (wirksam seit 1. 8. 1994,
-publiziert am 5. 11. 1994).
+Vom 19. Februar 2008 (Stand 24. Februar 2008)
 
-1a)
+Der Regierungsrat des Kantons Basel-Stadt,
 
-1
-1. 5. 1998
+gestützt auf § 1 Abs. 2 des Lohngesetzes vom 18. Januar 1995[^1], auf Antrag des Erziehungsrates,
 
-49
+beschliesst:
 
-439.140
+###### § 1
 
-Lehrerprüfungen
+<sup>1</sup> Diese Verordnung regelt die Entschädigungen für die Mitwirkung an den Aufnahme- und Abschlussprüfungen der Gymnasien, der Berufsmaturitäts-, Fachmaturitäts- und Handelsmittelschule, der Maturitätskurse für Berufstätige, der Passerelle von der Berufsmaturitätsschule zum Allgemeinen Hochschulzugang, den Höheren Fachschulen sowie den Ergänzungsprüfungen vor der Kantonalen Maturitätskommission.
 
-§ 3.3) Den Experten und Expertinnen bei Lehrerprüfungen werden
-folgende Entschädigungen ausgerichtet:
-Fr. 60.– pro Arbeitsstunde für Vorbereitung, Einsatz und Korrektur
-Fr. 60.– pro Arbeitsstunde für die Durchsicht der Hausarbeit eines
-Lehramtskandidaten oder einer Lehramtskandidatin
-§ 4.4) Die Sekretäre und Sekretärinnen der Prüfungsausschüsse werden, wenn ihre Tätigkeit nicht durch ihren Lohn innerhalb der Arbeitszeit abgegolten ist, wie folgt entschädigt:
-Effektiver Aufwand im Stundenlohn ohne Zuschlag. Massgebend ist
-die individuelle Einreihung bzw. Einstufung.
-§ 5. Der Präsident des Prüfungsausschusses für die Prüfung von Kandidaten des Lehramts an mittleren und oberen Schulen erhält eine dem
-Arbeitsaufwand entsprechende, besonders festzusetzende Entschädigung.
-Kantonale Maturitätsprüfungen
-§ 6. Die Tätigkeit der Examinatoren bei den Maturitätsprüfungen an
-den Gymnasien und an den Maturitätskursen für Berufstätige ist mit
-dem Lohn abgegolten.
-§ 7. Den Examinatoren bei den Freien Kantonalen Maturitätsprüfungen werden folgende Entschädigungen ausgerichtet:5)
-Fr. 60.– pro Arbeitsstunde für Vorbereitung, Einsatz und Korrektur
-Fr. 60.– pro Arbeitsstunde für die Stellung der schriftlichen Aufgaben
-Fr. 40.– für die Teilnahme an der Schluss-Sitzung
-§ 8. Die Experten bei den Maturitätsprüfungen werden wie folgt entschädigt:6)
-Fr. 60.– pro Arbeitsstunde für Vorbereitung, Einsatz und Korrektur
-Fr. 60.– pro Arbeitsstunde für die Stellung der schriftlichen Aufgaben
-Fr. 40.– für die Teilnahme an der Schluss-Sitzung
-§ 9.7) Aufsichtspersonen bei schriftlichen Freien Kantonalen Maturitätsprüfungen erhalten Fr. 40.– pro Stunde.
-§ 10. Der Leiter der Freien Kantonalen Maturitätsprüfungen erhält
-eine dem Arbeitsaufwand entsprechende, besonders festzusetzende
-Entschädigung.
-3)
+###### § 2 Aufnahmeprüfungen
 
-§§ 3, 4 und 9 in der Fassung des RRB vom 25. 10. 1994 (wirksam seit 1. 8. 1994,
-publiziert am 5. 11. 1994).
-§ 4: Siehe Fussnote 3.
-5)
-§§ 7 und 8: Entschädigungen neu festgesetzt durch RRB vom 25. 10. 1994 (wirksam seit 1. 8. 1994, publiziert am 5. 11. 1994).
-6)
-§ 8: Siehe Fussnote 5.
-7)
-§ 9: Siehe Fussnote 3.
-4)
+<sup>1</sup> Für die Mitwirkung bei den Aufnahmeprüfungen erhalten die Examinatorinnen und Examinatoren folgende Entschädigungen ausgerichtet:
 
-2
+CHF 60 pro Arbeitsstunde für die Stellung der schriftlichen Aufgaben
 
-Lehrerprüfungen: Entschädigungsverordnung
+CHF 60 pro Arbeitsstunde für Vorbereitung, Einsatz und Korrektur.
 
-439.140
+###### § 3 Abschlussprüfungen und Ergänzungsprüfungen vor der Kantonalen Maturitätskommission
 
-Prüfungen an der Berufsmittelschule
-§ 11. Für die Mitwirkung bei den Aufnahmeprüfungen an der Berufsmittelschule erhalten die Examinatoren folgende Entschädigungen
-ausgerichtet:8)
-Fr. 90.– für die Stellung der schriftlichen Aufgaben in Französisch
-bzw. Englisch
-Fr. 60.– pro Korrekturstunde der schriftlichen Arbeiten
-§ 12. Für die Abnahme der Schlussprüfungen erhalten diejenigen
-Examinatoren keine Entschädigung, die als Lehrkräfte an der Berufsmittelschule tätig sind.
-2
-Soweit Examinatoren beigezogen werden müssen, die nicht Lehrkräfte der Berufsmittelschule sind, werden sie gemäss den Ansätzen
-von § 11 entschädigt.
-§ 13. Den Experten bei den Prüfungen der Berufsmittelschule werden folgende Entschädigungen ausgerichtet:9)
-Fr. 60.– pro Arbeitsstunde für Vorbereitung, Einsatz und Korrektur
-Schlussbestimmungen
-§ 14. Durch diese Verordnung werden die §§ 4–7 der Verordnung
-über die Festsetzung der Gebühren und Entschädigungen bei den kantonalen Lehrerprüfungen vom 9. März 1964 aufgehoben.
-Diese Verordnung ist zu publizieren; sie tritt auf den 1. Januar 1974 in
-Wirksamkeit.
+<sup>1</sup> Die Tätigkeit der Examinatorinnen und Examinatoren bei den Abschlussprüfungen ist mit dem Lohn abgegolten. Davon ausgenommen sind die Examinatorinnen und Examinatoren der Ergänzungsprüfungen vor der Kantonalen Maturitätskommission.
 
-8)
+<sup>2</sup> Das Erstellen von Nachprüfungen bei schriftlichen Abschlussprüfungen wird mit CHF 60 pro Arbeitsstunde entschädigt.
 
-9)
+###### § 4
 
-§§ 11 und 13: Entschädigungen neu festgesetzt durch RRB vom 25. 10. 1994
-(wirksam seit 1. 8. 1994, publiziert am 5. 11. 1994).
-§ 13: Siehe Fussnote 8.
+<sup>1</sup> Den Examinatorinnen und Examinatoren bei den Ergänzungsprüfungen vor der Kantonalen Maturitätskommission werden folgende Entschädigungen ausgerichtet:
 
-3
-1. 5. 1998
+CHF 60 pro Arbeitsstunde für Vorbereitung, Einsatz und Korrektur
 
-49
+CHF 60 pro Arbeitsstunde für die Stellung der schriftlichen Aufgaben
+
+CHF 40 für die Teilnahme an der Schlusssitzung.
+
+###### § 5
+
+<sup>1</sup> Die Expertinnen und Experten bei den Abschlussprüfungen und an den Ergänzungsprüfungen vor der Kantonalen Maturitätskommission werden wie folgt entschädigt:
+
+CHF 60 pro Arbeitsstunde für Vorbereitung, Einsatz und Korrektur
+
+CHF 60 pro Arbeitsstunde für die Stellung der schriftlichen Aufgaben
+
+CHF 40 für die Teilnahme an der Schlusssitzung.
+
+###### § 6
+
+<sup>1</sup> Aufsichtspersonen bei den schriftlichen Ergänzungsprüfungen vor der Kantonalen Maturitätskommission erhalten CHF 40 pro Stunde.
+
+###### § 7 Schlussbestimmung
+
+<sup>1</sup> Durch die vorliegende Verordnung wird die Verordnung betreffend die Entschädigungen für die Mitwirkung an den kantonalen Lehrer- und Maturitätsprüfungen sowie an den Prüfungen der Berufsmittelschule vom 13. November 1973 aufgehoben.
+
+<sup>2</sup> Diese Verordnung ist zu publizieren; sie wird sofort wirksam.[^2]
+
+KB 23.02.2008
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 19.02.2008 | 24.02.2008 | Erlass | Erstfassung | KB 23.02.2008 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 19.02.2008 | 24.02.2008 | Erstfassung | KB 23.02.2008 |
+
+[^1]: SG 164.100.
+[^2]: Wirksam seit 24. 2. 2008.
