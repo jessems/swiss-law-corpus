@@ -4,20 +4,21 @@ sr: "0.142.397.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/420"
 title: "Scambio di note del 10/11 gennaio 1994 tra la Confederazione Svizzera e la Repubblica socialista democratica dello Sri Lanka relativo al rimpatrio di cittadini dello Sri Lanka la cui richiesta d'asilo è stata respinta"
 lang: "it"
-version: "2006-02-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/420/20060227/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-420-20060227-it-pdf-a.pdf"
+version: "2008-02-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/420/20080227/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-420-20080227-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.142.397.12
+
 Scambio di note del 10/11 gennaio 1994
+
 tra la Confederazione Svizzera e la Repubblica socialista
 democratica dello Sri Lanka relativo al rimpatrio di
-cittadini dello Sri Lanka la cui richiesta d’asilo
-è stata respinta
+cittadini dello Sri Lanka la cui richiesta d’asilo è stata respinta
 Entrato in vigore l’11 gennaio 1994
 
-(Stato 9 maggio 2006)
+(Stato 27 febbraio 2008)
 
 Traduzione1
 Ministero degli affari esteri
@@ -26,9 +27,9 @@ dello Sri Lanka
 Colombo
 
 Colombo, 11 gennaio 1994
+
 Ambasciata di Svizzera
 Colombo
-
 Il Ministero degli affari esteri della Repubblica socialista democratica dello Sri
 Lanka si onora di confermare all’Ambasciata di Svizzera la ricezione della sua nota
 del 10 gennaio 1994 del tenore seguente:
@@ -43,17 +44,17 @@ dignitoso dei cittadini dello Sri Lanka costituisca una necessità fondamentale.
 
 2.
 
-Il Governo dello Sri Lanka ammette le persone che rimpatriano sul fondamento della decisione delle autorità svizzere, a condizione che sia sufficientemente provato che queste persone siano effettivamente anche cittadini
-dello Sri Lanka.
+Il Governo dello Sri Lanka ammette le persone che rimpatriano sul fondamento della decisione delle autorità svizzere, a condizione che sia sufficientemente provato che queste persone siano effettivamente anche cittadini dello Sri Lanka.
 Le autorità svizzere garantiscono che i pertinenti questionari per ciascun
-rimpatriato sono stati debitamente compilati in modo tale che le autorità
-dello Sri Lanka siano in grado di chiarire preventivamente la cittadinanza di
+rimpatriato sono stati debitamente compilati in modo tale che le autorità dello Sri Lanka siano in grado di chiarire preventivamente la cittadinanza di
 ciascuno di questi rimpatriati.
 
 3.
 
 I rimpatriati, prima della partenza, vengono dotati di documenti di viaggio
 validi, vale a dire di un passaporto o di un altro documento comprovante la
+loro identità, conformemente alle istruzioni delle autorità competenti dello
+Sri Lanka.
 
 RU 2002 2842
 1
@@ -65,8 +66,6 @@ Traduzione dal testo originale inglese.
 
 Rifugiati
 
-loro identità, conformemente alle istruzioni delle autorità competenti dello
-Sri Lanka.
 4.
 
 Le Parti contraenti si impegnano ad eseguire il presente Accordo in più fasi,
@@ -87,7 +86,8 @@ l’ACNUR.
 6.
 
 Le autorità competenti dello Sri Lanka forniscono a ciascun rimpatriato un
-documento che contenga i rispettivi dati personali nonché gli indirizzi e numeri telefonici dell’Ambasciata di Svizzera, dell’ACNUR e delle autorità
+documento che contenga i rispettivi dati personali nonché gli indirizzi e
+numeri telefonici dell’Ambasciata di Svizzera, dell’ACNUR e delle autorità
 competenti dello Sri Lanka, in modo tale che i rimpatriati siano in grado di
 esporre a dette autorità i loro particolari problemi.
 
@@ -115,23 +115,24 @@ di verificare i provvedimenti sopra menzionati e ampliarne l’applicazione, le
 Parti contraenti possono tenere consultazioni, salva qualsiasi modifica che
 potesse rendersi necessaria. Un ampliamento di siffatto genere deve avvenire
 mediante scambio di note diplomatiche.
-Se la proposta che precede è accettabile per il Governo della Repubblica socialista democratica dello Sri Lanka, l’Ambasciata di Svizzera si onora di
+Se la proposta che precede è accettabile per il Governo della Repubblica
+socialista democratica dello Sri Lanka, l’Ambasciata di Svizzera si onora di
+proporre che la presente nota, unitamente alla risposta del Ministero, costituisca un Accordo fra i due Governi.
 
 2
 
 2
 
-Questo Acc. è stato prorogato, di volta in volta di due anni, mediante scambi di note del
+Questo Acc. è stato prorogato, di volta in volta di due anni, mediante scambi di note dei
 20 dic. 1995/2 apr. 1996, 22 gen./27 feb. 1998, 24/25 mag. 2000, 26 feb. 2002, 16/20 feb.
-2004 (RU 2004 3405) e 5 dic. 2005/25 gen. 2006, a decorrere dal 27 feb. 2006 (RU 2006
-1765).
+2004 (RU 2004 3405), 5 dic. 2005/25 gen. 2006 (RU 2006 1765) e 1°/19 feb. 2008, a
+decorrere dal 27 feb. 2008 (RU 2008 653).
 
 Rimpatrio di cittadini dello Sri Lanka la cui richiesta d’asilo
 è stata respinta - Scambio di note con il Sri Lanka
 
 0.142.397.12
 
-proporre che la presente nota, unitamente alla risposta del Ministero, costituisca un Accordo fra i due Governi.
 L’Ambasciata di Svizzera coglie l’occasione per rinnovare al Ministero degli
 affari esteri della Repubblica socialista democratica dello Sri Lanka l’assicurazione della sua alta considerazione».
 Il Ministero degli affari esteri si onora di confermare che le dichiarazioni della nota
