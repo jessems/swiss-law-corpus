@@ -4,8 +4,8 @@ sr: "0.142.397.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/420"
 title: "Echange de notes des 10/11 janvier 1994 entre la Confédération suisse et la République socialiste démocratique du Sri Lanka relatif au retour des ressortissants du Sri Lanka dont la demande d'asile a été rejetée"
 lang: "fr"
-version: "2006-02-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/420/20060227/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-420-20060227-fr-pdf-a.pdf"
+version: "2008-02-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/420/20080227/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-420-20080227-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ du Sri Lanka relatif au retour des ressortissants du Sri Lanka dont
 la demande d’asile a été rejetée
 Entré en vigueur le 11 janvier 1994
 
-(Etat le 9 mai 2006)
+(Etat le 27 février 2008)
 
 Traduction1
 Ministère des affaires étrangères
@@ -27,9 +27,9 @@ démocratique du Sri Lanka
 Colombo
 
 Colombo, le 11 janvier 1994
+
 Ambassade de Suisse
 Colombo
-
 Le Ministère des affaires étrangères de la République socialiste démocratique du Sri
 Lanka présente ses compliments à l’Ambassade de Suisse et a l’honneur d’accuser
 réception de sa note d’ambassade du 10 janvier 1994, libellée comme suit:
@@ -44,8 +44,8 @@ Les Parties contractantes reconnaissent que le retour au pays des ressortissants
 Le gouvernement du Sri Lanka admet les personnes que les autorités suisses
 ont décidé de renvoyer, à condition qu’une preuve suffisante soit apportée
 que ces personnes sont réellement ressortissants du Sri Lanka.
-Les autorités suisses garantissent que le questionnaire relatif à chaque personne renvoyée sera rempli d’une manière complète de telle sorte que les autorités du Sri Lanka soient en mesure de clarifier au préalable la nationalité
-de chacune des personnes renvoyées.
+Les autorités suisses garantissent que le questionnaire relatif à chaque personne renvoyée sera rempli d’une manière complète de telle sorte que les
+autorités du Sri Lanka soient en mesure de clarifier au préalable la nationalité de chacune des personnes renvoyées.
 
 3.
 
@@ -88,7 +88,8 @@ autorités compétentes du Sri Lanka. Les personnes renvoyées doivent ainsi
 7.
 
 Lors de l’arrivée d’une personne renvoyée, les autorités compétentes du Sri
-Lanka lui délivreront aussi rapidement que possible le ou les documents requis pour séjourner au Sri Lanka.
+Lanka lui délivreront aussi rapidement que possible le ou les documents
+requis pour séjourner au Sri Lanka.
 
 8.
 
@@ -117,8 +118,8 @@ gouvernements.
 
 Cet accord a été prorogé chaque fois pour une nouvelle période de deux ans par échange
 de notes des 20 déc. 1995/2 avril 1996, 22 janv./27 fév. 1998, 24/25 mai 2000,
-26 fév. 2002, 16/20 fév. 2004 (RO 2004 3405) et 5 déc. 2005/25 janv. 2006, à partir
-du 27 fév. 2006 (RO 2006 1765).
+26 fév. 2002, 16/20 fév. 2004 (RO 2004 3405), 5 déc. 2005/25 janv. 2006
+(RO 2006 1765) et 1er/19 fév. 2008 à partir du 27 fév. 2008 (RO 2008 653).
 
 Retour des ressortissants dont la demande d'asile a été rejetée Echange de notes avec le Sri Lanka
 
@@ -130,7 +131,8 @@ République socialiste démocratique du Sri Lanka.»
 Le Ministère des affaires étrangères a le plaisir de confirmer que le contenu de la
 note de l’Ambassade du 10 janvier 1994 peut être agréé par le Gouvernement de la
 République socialiste démocratique du Sri Lanka et que ladite note de l’Ambassade
-de Suisse ainsi que la présente Note qui en est la réponse peuvent constituer un accord entre les deux gouvernements.
+de Suisse ainsi que la présente Note qui en est la réponse peuvent constituer un
+accord entre les deux gouvernements.
 Le Ministère des affaires étrangères de la République socialiste démocratique du Sri
 Lanka saisit également cette occasion pour présenter à l’Ambassade de Suisse les
 assurances de sa haute considération.
