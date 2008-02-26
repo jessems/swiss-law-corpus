@@ -4,8 +4,8 @@ sr: "0.142.397.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/420"
 title: "Notenaustausch vom 10./11. Januar 1994 zwischen der Schweizerischen Eidgenossenschaft und der Demokratischen Sozialistischen Republik Sri Lanka betreffend die koordinierte Rückführung von abgewiesenen Asylsuchenden nach Sri Lanka"
 lang: "de"
-version: "2006-02-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/420/20060227/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-420-20060227-de-pdf-a.pdf"
+version: "2008-02-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/420/20080227/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-420-20080227-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ die koordinierte Rückführung von abgewiesenen Asylsuchenden
 nach Sri Lanka
 In Kraft getreten am 11. Januar 1994
 
-(Stand am 9. Mai 2006)
+(Stand am 27. Februar 2008)
 
 Übersetzung1
 Aussenministerium der
@@ -28,9 +28,9 @@ Republik Sri Lanka
 Colombo
 
 Colombo, den 11. Januar 1994
+
 Schweizerische Botschaft
 Colombo
-
 Das Aussenministerium der Demokratischen Sozialistischen Republik Sri Lanka
 beehrt sich, der Schweizer Botschaft den Empfang der Note der Botschaft vom
 10. Januar 1994, die wie folgt lautet, anzuzeigen:
@@ -86,7 +86,9 @@ teilhaben. Die Modalitäten dieser Unterstützung werden zwischen den Vertragspa
 6.
 
 Die zuständigen Behörden von Sri Lanka versehen jeden Rückkehrer/jede
-Rückkehrerin mit einem Dokument, das seine/ihre Personalien sowie Adressen und Telefonnummern der Schweizer Botschaft, der UNHCR und der zuständigen Behörden von Sri Lanka enthält, sodass die Rückkehrer in der Lage sind, diesen Behörden ihre besonderen Probleme vorzubringen.
+Rückkehrerin mit einem Dokument, das seine/ihre Personalien sowie Adressen und Telefonnummern der Schweizer Botschaft, der UNHCR und der
+zuständigen Behörden von Sri Lanka enthält, sodass die Rückkehrer in der
+Lage sind, diesen Behörden ihre besonderen Probleme vorzubringen.
 
 7.
 
@@ -98,7 +100,8 @@ erforderliche/erforderlichen Dokument/e aus.
 
 Ein Rückkehrer/eine Rückkehrerin wird nicht gezwungen, sich gegen seinen/ihren freien Willen in unsichere Gebiete zu begeben. Die zuständigen
 Behörden von Sri Lanka schenken der Notwendigkeit einer angemessenen
-Versorgung der Rückkehrer für den Aufenthalt in Übergangszentren die gebührende Beachtung, bis die Umstände den Rückkehrern erlauben, sich an
+Versorgung der Rückkehrer für den Aufenthalt in Übergangszentren die
+gebührende Beachtung, bis die Umstände den Rückkehrern erlauben, sich an
 ihrem ursprünglichen Ort niederzulassen. Diese Zentren könnten durch das
 Rote Kreuz von Sri Lanka in Zusammenarbeit mit den zuständigen Behörden von Sri Lanka verwaltet werden.
 
@@ -111,23 +114,22 @@ Unterstützung, die sie den Rückkehrern angedeihen lassen könnten, einschliess
 Kraft sein, vom Datum des vorliegenden Notenaustausches an gerechnet2.
 Danach können die Vertragsparteien zum Zweck der Überprüfung der vorerwähnten Massnahmen und der Ausweitung ihrer Anwendbarkeit Konsultationen führen, dies vorbehaltlich jeder Änderung, die erforderlich werden
 könnte. Eine derartige Ausweitung sollte mittels eines Austausches diplomatischer Noten erfolgen.
-Wenn der vorangegangene Vorschlag für die Regierung der Demokratischen Sozialistischen Republik von Sri Lanka annehmbar ist, beehrt sich die Botschaft vorzu-
 
 2
 
 2
 
-Das Abk. wurde mit Notenaustausch vom 20. Dez. 1995/2. April 1996, 22. Jan./27. Febr.
-1998, 24./25. Mai 2000, 26. Febr. 2002, 16./20. Febr. 2004 (AS 2004 3405) und 5. Dez.
-2005/25. Jan. 2006 mit Wirkung ab 27. Febr. 2006 (AS 2006 1765) jeweils für zwei Jahre
-verlängert.
+Das Abk. wurde mit Notenaustausch vom 20. Dez. 1995/2. April 1996, 22. Jan./
+27. Febr. 1998, 24./25. Mai 2000, 26. Febr. 2002, 16./20. Febr. 2004 (AS 2004 3405),
+5. Dez. 2005/25. Jan. 2006 und vom 1./19. Febr. 2008 mit Wirkung ab 27. Febr. 2008
+(AS 2008 653) jeweils für zwei Jahre verlängert.
 
 Koordinierte Rückführung von abgewiesenen Asylsuchenden
 - Notenaustausch mit Sri Lanka
 
 0.142.397.12
 
-schlagen, dass die vorliegende Note, zusammen mit der Antwort des Ministeriums,
+Wenn der vorangegangene Vorschlag für die Regierung der Demokratischen Sozialistischen Republik von Sri Lanka annehmbar ist, beehrt sich die Botschaft vorzuschlagen, dass die vorliegende Note, zusammen mit der Antwort des Ministeriums,
 ein Abkommen zwischen den beiden Regierungen bilden soll.
 Die Schweizer Botschaft Ihrerseits benützt auch diesen Anlass, um das Aussenministerium der Demokratischen Sozialistischen Republik von Sri Lanka ihrer
 ausgezeichneten Hochachtung zu versichern».
