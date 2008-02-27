@@ -4,8 +4,8 @@ sr: "0.211.230.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694"
 title: "Convention du 25 octobre 1980 sur les aspects civils de l'enlèvement international d'enfants (CLaH 80) (avec annexe et liste)"
 lang: "fr"
-version: "2006-06-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20060626/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20060626-fr-pdf-a.pdf"
+version: "2008-02-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20080228/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20080228-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -73,7 +73,8 @@ son déplacement ou son non-retour; et
 
 b.
 
-que ce droit était exercé de façon effective seul ou conjointement, au moment du déplacement ou du non-retour, ou l’eût été si de tels événements
+que ce droit était exercé de façon effective seul ou conjointement, au
+moment du déplacement ou du non-retour, ou l’eût été si de tels événements
 n’étaient survenus.
 
 Le droit de garde visé en a peut notamment résulter d’une attribution de plein droit,
@@ -196,7 +197,8 @@ une copie authentifiée de toute décision ou de tout accord utiles;
 f.
 
 une attestation ou une déclaration avec affirmation émanant de l’Autorité
-centrale, ou d’une autre autorité compétente de l’Etat de la résidence habituelle, ou d’une personne qualifiée, concernant le droit de l’Etat en la matière;
+centrale, ou d’une autre autorité compétente de l’Etat de la résidence habituelle, ou d’une personne qualifiée, concernant le droit de l’Etat en la
+matière;
 
 g.
 
@@ -239,7 +241,8 @@ Nonobstant les dispositions de l’article précédent, l’autorité judiciaire
 a.
 
 que la personne, l’institution ou l’organisme qui avait le soin de la personne
-de l’enfant n’exerçait pas effectivement le droit de garde à l’époque du déplacement ou du non-retour, ou avait consenti ou a acquiescé postérieurement à ce déplacement ou à ce non-retour; ou
+de l’enfant n’exerçait pas effectivement le droit de garde à l’époque du
+déplacement ou du non-retour, ou avait consenti ou a acquiescé postérieurement à ce déplacement ou à ce non-retour; ou
 
 b.
 
@@ -495,7 +498,8 @@ pour les territoires ou les unités territoriales auxquels la Convention a été
 du calendrier après la notification visée dans ces articles.
 
 Art. 44
-La Convention aura une durée de cinq ans à partir de la date de son entrée en vigueur conformément à l’art. 43, al. 1, même pour les Etats qui l’auront postérieurement ratifiée, acceptée ou approuvée ou qui y auront adhéré.
+La Convention aura une durée de cinq ans à partir de la date de son entrée en
+vigueur conformément à l’art. 43, al. 1, même pour les Etats qui l’auront postérieurement ratifiée, acceptée ou approuvée ou qui y auront adhéré.
 La Convention sera renouvelée tacitement de cinq ans en cinq ans, sauf dénonciation.
 
 11
@@ -902,6 +906,12 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 
 Droit des personnes, de la famille et des successions. Droits réels
 
+Israël*
+
+4 septembre 1991
+
+1er décembre 1991
+
 Etats parties
 
 Ratification
@@ -911,7 +921,6 @@ succession (S)
 
 Entrée en vigueur
 
-Israël*
 Italie
 Lettonie* a
 Lituanie* a
@@ -955,7 +964,6 @@ Suisse
 Thaïlande* a
 Turkménistana b
 
-4 septembre 1991
 22 février
 1995
 15 novembre 2001 A
@@ -1027,7 +1035,6 @@ Turkménistana b
 2002 A
 29 décembre 1997 A
 
-1er décembre 1991
 1er mai
 1995
 1er novembre 2003
@@ -1038,7 +1045,8 @@ Turkménistana b
 1er décembre 1991
 1er février
 2001
-1er octobre 1994
+er
+1 octobre 1994
 1er septembre 1992
 1er mars
 2005
@@ -1109,55 +1117,48 @@ Déclaration de
 succession (S)
 
 Turquie*
-Ukraine6
+Ukraine
 Uruguaya
 Venezuela*
 Zimbabwe* a
 
 31 mai
-
-2000
-
-1er août
-
-2000
-
+2 juin
 16 novembre
 16 octobre
 4 avril
-
-1999 A
-1996
-1995 A
-
-1er février
-1er janvier
-1er mai
-
-2001
-1997
-1997
 
 *
 
 a
 
-6
-
 Entrée en vigueur
 
-Réserves et déclarations.
+2000
+2006 A
+1999 A
+1996
+1995 A
+
+1er août
+2000
+1er septembre 2006
+1er février
+2001
+1er janvier
+1997
+1er mai
+1997
+
+Réserves et déclarations
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
 anglais pourront être consultés à l’adresse du site Internet de la Conférence de la Haye:
-http://.hcch.e-vision.nl/index_fr.php ou obtenus à la Direction du droit international
-public (DDIP), Section des traités internationaux, 3003 Berne.
+www.hcch.e-vision.nl/index_fr.php ou obtenus à la Direction du droit international public
+(DDIP), Section des traités internationaux, 3003 Berne.
 En vertu de l’art. 38, l’adhésion n’a effet que dans les rapports entre l’Etat adhérant et
 les Etats contractants qui auront déclaré accepter cette adhésion. Un tableau concernant
 les rapports individuels d’entrée en vigueur entre les Etats parties à la convention est
 disponible à l’adresse du site Internet de la Conférence de la Haye http://hcch.evision.nl/index_fr.php?act=conventions.publications&dtid=36&cid=24
-
-En vertu de l’art. 38 la convention n’est pas encore entrée en vigueur entre la Suisse et
-l’Ukraine (RO 2008 2735).
 
 19
 

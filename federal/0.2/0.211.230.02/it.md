@@ -4,8 +4,8 @@ sr: "0.211.230.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694"
 title: "Convenzione del 25 ottobre 1980 sugli aspetti civili del rapimento internazionale dei minori (con all. e lista)"
 lang: "it"
-version: "2006-06-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20060626/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20060626-it-pdf-a.pdf"
+version: "2008-02-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20080228/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20080228-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -1009,7 +1009,9 @@ Svizzera
 Thailandia* a
 Turchia*
 Turkmenistana
-Ucrainaa
+Ucraina
+Ungheriaa
+Uruguaya
 
 8 ottobre
 23 settembre
@@ -1051,6 +1053,9 @@ Ucrainaa
 14 agosto
 31 maggio
 29 dicembre
+2 giugno
+7 aprile
+16 novembre
 
 18
 
@@ -1096,6 +1101,9 @@ Entrata in vigore
 2002 A
 2000
 1997 A
+2006 A
+1986 A
+1999 A
 
 1° gennaio 1987
 1° dicembre 1991
@@ -1160,6 +1168,9 @@ Entrata in vigore
 1° agosto
 2000
 1° febbraio 2001
+1° settembre 2006
+1° settembre 1992
+1° febbraio 2001
 
 0.211.230.02
 
@@ -1172,18 +1183,6 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Ungheria7
-Uruguaya
-
-7 aprile
-16 novembre
-
-1986 A
-1999 A
-
-1° settembre 1992
-1° febbraio 2001
-
 Uzbekistan* a
 Venezuela*
 Zimbabwe* a
@@ -1192,6 +1191,12 @@ Zimbabwe* a
 16 ottobre
 4 aprile
 
+*
+
+a
+
+Entrata in vigore
+
 1999 A
 1996
 1995 A
@@ -1199,14 +1204,6 @@ Zimbabwe* a
 1° febbraio
 1° gennaio
 1° maggio
-
-*
-
-a
-
-7
-
-Entrata in vigore
 
 2001
 1997
@@ -1222,9 +1219,6 @@ Stati contraenti che hanno dichiarato di accettarla.Una tavola riassuntiva delle
 entrata in vigore della Conv. nelle relazioni tra i singoli Stati partecipanti può essere
 consultata nel sito Internet della Conferenza dell’Aja
 http://hcch.e-vision.nl/index_fr.php?act=conventions.publications&dtid=36&cid=24
-
-In virtù dell’art. 38, la Conv. non è ancora entrata in vigore tra la Svizzera e l’Ucraina
-(RU 2008 2735).
 
 19
 
