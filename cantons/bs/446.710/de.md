@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "446.710"
 title: "Ordnung für die Bachelor- und Masterstudiengänge sowie die Doktoratsstudien an der Philosophisch-Naturwissenschaftlichen Fakultät der Universität Basel"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/10254/de"
+version: "2008-02-28"
+source: "https://www.lexfind.ch/tolv/10255/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2791"
 format: "pdf"
 ---
@@ -18,8 +18,8 @@ sowie die Doktoratsstudien an der PhilosophischNaturwissenschaftlichen Fakultät
 Vom 13. Februar 2007
 Vom Universitätsrat genehmigt am 22. März 2007
 Die Philosophisch-Naturwissenschaftliche Fakultät der Universität
-Basel erlässt unter Vorbehalt der Genehmigung durch den Universitätsrat, gestützt auf § 15 lit. d des Universitätsstatuts vom 6. März 19961),
-die folgende Ordnung.
+Basel erlässt unter Vorbehalt der Genehmigung durch den Universitätsrat, gestützt auf § 16 lit. d des Universitätsstatuts vom 12. Dezember
+20071), die folgende Ordnung.
 
 I. Allgemeines
 Zweck und Geltungsbereich
@@ -48,7 +48,7 @@ SG 440.110.
 Ausgenommen sind die in § 5 ebenfalls genannten Spezialisierten Masterstudiengänge.
 
 1
-1. 10. 2007 77
+1. 5. 2008 79
 
 446.710
 
@@ -138,12 +138,13 @@ j) Bachelor of Science in Vertiefungsrichtungen der Computational
 Sciences
 
 3
-1. 10. 2007 77
+1. 5. 2008 79
 
 446.710
-2
 
 Fakultäten
+
+2
 
 Die Fakultät bietet folgende Masterabschlüsse an (M Sc):
 a) Master of Science in Animal Biology
@@ -162,8 +163,7 @@ m) Master of Science in Pharmaceutical Sciences
 n) Master of Science in Physics
 o) Master of Science in Plant Science
 p) Master of Science in Prehistory and Archaeological Science
-q) Master of Science in Infection Biology, Epidemiology, Infectious
-Diseases, Vaccinology and Drug Discovery.3)
+q) 3)
 3
 Die Fakultät bietet folgende Doktorabschlüsse an:
 a) Astronomie
@@ -197,7 +197,8 @@ z) Geschichte der Naturwissenschaften
 
 4
 
-Spezialisierter Masterstudiengang.
+§ 5 Abs. 2 lit. q aufgehoben durch Fakultätsbeschluss vom 11. 12. 2007 (wirksam
+seit 28. 2. 2008).
 
 Phil.-Nat. Fak.: Bachelor, Master und Doktorat. O
 
@@ -238,7 +239,7 @@ keine Auswahlkriterien oder -verfahren einführen, die über die dieser
 Rahmenordnung, der jeweiligen Studienordnung bzw. der Promotionsordnung hinausgehen.
 
 5
-1. 10. 2007 77
+1. 5. 2008 79
 
 446.710
 
@@ -338,7 +339,7 @@ Wiederholungsmöglichkeit oder nach Verzicht auf dieselbe.
 Einzelheiten zu Anmeldefrist, Form, Dauer und Zeitpunkt des Examens sowie zum Zeitpunkt der Wiederholung werden den Studierenden im Vorlesungsverzeichnis frühzeitig bekannt gegeben.
 
 7
-1. 10. 2007 77
+1. 5. 2008 79
 
 446.710
 
@@ -429,7 +430,7 @@ Einzelheiten zu Dauer, Prüfende und Beisitzende, sowie Zeitpunkt
 der Bachelor- bzw. Masterprüfungen sind in der Studienordnung geregelt.
 
 9
-1. 10. 2007 77
+1. 5. 2008 79
 
 446.710
 
@@ -523,7 +524,7 @@ Masterprüfung fern, so gilt diese als nicht bestanden und wird mit der
 Note 1,0 bewertet.
 
 11
-1. 10. 2007 77
+1. 5. 2008 79
 
 446.710
 
@@ -593,7 +594,7 @@ versehen, mitzuteilen. Sie können gemäss dem Vertrag zwischen den
 Kantonen Basel-Landschaft und Basel-Stadt über die gemeinsame Trägerschaft der Universität Basel bei der vom Universitätsrat eingesetzten Rekurskommission angefochten werden.
 
 13
-1. 10. 2007 77
+1. 5. 2008 79
 
 446.710
 
