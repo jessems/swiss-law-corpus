@@ -4,8 +4,8 @@ sr: "0.211.230.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694"
 title: "Übereinkommen vom 25. Oktober 1980 über die zivilrechtlichen Aspekte internationaler Kindesentführung (mit Beilage und Verzeichnis)"
 lang: "de"
-version: "2006-06-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20060626/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20060626-de-pdf-a.pdf"
+version: "2008-02-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20080228/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20080228-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -775,7 +775,7 @@ http://www.hcch.net/e/authorities/caabduct.html eingesehen werden.
 
 Personen-, Familien-, Erb- und Sachenrecht
 
-Geltungsbereich am 1. April 20086
+Geltungsbereich am 1. April 20066
 Vertragsstaaten
 
 Ratifikation
@@ -1010,7 +1010,7 @@ Thailand* a
 Tschechische Republik*
 Türkei*
 Turkmenistana
-Ukraine7
+Ukraine
 Ungarna
 Uruguaya
 Usbekistan* a
@@ -1020,6 +1020,9 @@ Vereinigtes Königreich*
 Anguilla
 Bermudas
 Falklandinseln*
+Insel Man
+Jersey
+Kaimaninseln
 
 23. September 1993 N
 20. Juni
@@ -1073,6 +1076,29 @@ Falklandinseln*
 31. Mai
 2000
 29. Dezember 1997 B
+2. Juni
+2006 B
+7. April
+1986 B
+16. November 1999 B
+31. Mai
+1999 B
+16. Oktober
+1996
+29. April
+1988
+20. Mai
+1986
+13. Juni
+2007
+21. Dezember 1998
+26. März
+1998
+28. Juni
+1991
+19. Dezember 2005
+8. Mai
+1998
 
 1. Dezember 1991
 1. September 1992
@@ -1126,24 +1152,7 @@ Falklandinseln*
 2000
 1. Februar
 2001
-
-7. April
-1986 B
-16. November 1999 B
-31. Mai
-1999 B
-16. Oktober
-1996
-29. April
-1988
-20. Mai
-1986
-13. Juni
-2007
-21. Dezember 1998
-26. März
-1998
-
+1. September 2006
 1. September 1992
 1. Februar
 2001
@@ -1160,12 +1169,11 @@ Falklandinseln*
 1999
 1. Juni
 1998
-
-7
-
-In Anwendung von Art. 38 ist dieses Übereinkommen zwischen der Schweiz und der
-Ukraine noch nicht in Kraft getreten (AS 2008 2735).
-
+1. September 1991
+1. März
+2006
+1. August
+1998
 19
 
 0.211.230.02
@@ -1181,29 +1189,14 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
-Insel Man
-Jersey
-Kaimaninseln
 Montserrat
 Zyperna
 
-28. Juni
-1991
-19. Dezember 2005
-8. Mai
-1998
 10. Dezember 1998
 4. November 1994 B
 
-1. September 1991
 1. März
-2006
-1. August
-1998
-1. März
-1999
 1. Mai
-1997
 
 *
 
@@ -1211,13 +1204,16 @@ a
 
 20
 
+1999
+1997
+
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internet-Seite der Haager Konferenz:
-http://hcch.e-vision.nl/index_fr.php?act=conventions.status&cid=24 eingesehen oder bei
-der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+http://hcch.e-vision.nl/index_fr.php eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern, bezogen werden.
 In Anwendung von Art. 38 wirkt der Beitritt nur im Verhältnis zwischen dem
 beitretenden Staat und den Vertragsstaaten, die ihre Zustimmung zum Beitritt erklärt
-haben. Eine Übersicht der Vertragsbeziehungen zwischen den einzelnen Vertragsstaaten
-kann auf der Internet-Seite der Haager Konferenz eingesehen werden:
-http://www.hcch.net/upload/charts.htm
+haben. Eine Übersicht der Vertragsbeziehungen zwischen der einzelnen Vertragsstaaten
+können auf der Internet-Seite der Haager Konferenz bezogen werden
+http://www.hcch.net/f/status/stat28f.html
