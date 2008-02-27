@@ -1,16 +1,16 @@
 ---
 jurisdiction: "GE"
 number: "M 2 05.01"
-title: "Règlement d'application de la loi sur la promotion de l'agriculture"
+title: "Règlement d’application de la loi sur la promotion de l’agriculture"
 lang: "fr"
-version: "2006-02-28"
-source: "https://www.lexfind.ch/tolv/178235/fr"
+version: "2008-02-28"
+source: "https://www.lexfind.ch/tolv/178237/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31686"
 format: "pdf"
 ---
 
-Règlement d'application de la loi sur la promotion
-de l'agriculture
+Règlement d’application de la loi sur la promotion
+de l’agriculture
 (RPromAgr)
 
 M 2 05.01
@@ -19,7 +19,7 @@ Tableau historique
 du 6 décembre 2004
 (Entrée en vigueur : 1 er janvier 2005)
 
-Le CONSEIL D'ETAT de la République et canton de Genève,
+Le CONSEIL D’ETAT de la République et canton de Genève,
 vu la loi sur la promotion de l'agriculture, du 21 octobre 2004 (ci-après : la loi),
 arrête :
 
@@ -89,13 +89,13 @@ de l'évolution des ventes, en volume et en valeur.
 Art. 9 Marques de garantie et appellations
 1 Le service peut initier et soutenir le développement des marques de garantie et d'appellation d'origine, notamment en favorisant la mise en place de groupements ou de filières qui
 mettent en œuvre ces démarches.
-2 La marque de garantie « Genève Région - Terre Avenir » est administrée par le service, qui, en collaboration avec les partenaires de la marque, prend toutes mesures utiles afin
+2 La marque de garantie « Genève Région – Terre Avenir » est administrée par le service, qui, en collaboration avec les partenaires de la marque, prend toutes mesures utiles afin
 d'assurer la pérennité et le développement de cette dernière.
 Art. 10 Commercialisation
-1 Le service entretient des relations avec les grands distributeurs, afin, notamment, que la marque « Genève Région - Terre Avenir » soit présente dans leurs surfaces.
+1 Le service entretient des relations avec les grands distributeurs, afin, notamment, que la marque « Genève Région – Terre Avenir » soit présente dans leurs surfaces.
 2 Il soutient les projets dont le but consiste à développer une agriculture basée sur des contrats entre la production, la distribution et la consommation, et en particulier ceux favorisant
-les relations entre producteurs et consommateurs.
 
+les relations entre producteurs et consommateurs.
 3 En collaboration avec les filières agricoles, il publie une liste périodique des produits à disposition et diffuse cette dernière auprès des responsables de l'approvisionnement des
 restaurants des collectivités publiques.
 4 Les départements compétents doivent veiller à ce que les restaurants dépendant de leur autorité s'approvisionnent en priorité auprès des producteurs locaux. Il en va de même pour
@@ -107,7 +107,7 @@ Chapitre IV Crédits d'investissements et désendettement
 Section 1 Dispositions générales
 Art. 11 Principe
 1 Les prêts ressortant du présent chapitre sont octroyés conformément aux prescriptions de l'ordonnance sur les améliorations structurelles dans l'agriculture, du 7 décembre 1998
-(OAS), de l'ordonnance sur les mesures d'accompagnement social dans l'agriculture, du 26 novembre 2003 (OMAS), et de l'ordonnance de l'office fédéral de l'agriculture sur les aides
+(OAS), de l'ordonnance sur les mesures d'accompagnement social dans l'agriculture, du 26 novembre 2003 (OMAS), et de l'ordonnance de l'office fédéral de l’agriculture sur les aides
 à l'investissement et les mesures d'accompagnement social dans l'agriculture, du 26 novembre 2003 (OIMAS), à moins que, s'agissant des mesures exclusivement financées par le
 canton, le présent règlement n'en dispose autrement.
 2 Ces prêts sont versés soit pour des mesures propres à la Confédération, soit en complément des aides fédérales, sous forme d'une majoration des forfaits prévus par la
@@ -150,7 +150,7 @@ Art. 19 Types de prêts
 Les différents types de prêts pouvant être octroyés par le canton sont les suivants :
 a) une aide initiale pour les exploitations exigeant au moins 1 UMOS et dont l'âge de l'exploitant ne dépasse pas 40 ans révolus.
 Cette aide s'élève à 90 000 F pour une exploitation exigeant de 1 à 1,19 UMOS et, au-delà, correspond au forfait prévu par la Confédération dans l'ordonnance de l'office fédéral
-de l'agriculture sur les aides à l'investissement et les mesures d'accompagnement social dans l'agriculture, du 26 novembre 2003 (OIMAS);
+de l’agriculture sur les aides à l'investissement et les mesures d'accompagnement social dans l'agriculture, du 26 novembre 2003 (OIMAS);
 b) une aide pour des mesures s'inscrivant dans le cadre de l'article 46, alinéa 7, de l'ordonnance sur les améliorations structurelles dans l'agriculture, du 7 décembre 1998 (OAS),
 ainsi que pour des maisons d'habitation, des bâtiments d'exploitation destinés, soit aux animaux consommant des fourrages grossiers, soit aux porcs et à la volaille,
 conformément à l'annexe 4 de l'OIMAS.
@@ -195,7 +195,7 @@ Les requêtes portant sur des surfaces viticoles inférieures à 500 m 2 ne sont
 Art. 26 Caractéristiques des vignes prises en considération
 1 Les vignes concernées par les primes à l'arrachage sont définies à l'article 1 de l'ordonnance fédérale sur la viticulture et l'importation de vin, du 7 décembre 1998 (ci-après
 l'ordonnance sur le vin), et à l'article 7, alinéa 1, de la loi sur la viticulture, du 17 mars 2000 (ci-après la loi sur la viticulture).
-2 Ces vignes doivent être situées sur le territoire du canton de Genève, être incluses dans le cadastre viticole à destination vinicole commerciale et être situées en dehors d'une zone à
+2 Ces vignes doivent être situées sur le territoire du canton de Genève, être incluses dans le cadastre viticole à destination vinicole commerciale et être situées en dehors d’une zone à
 bâtir.
 3 Elles doivent être peu propices à la culture de la vigne, soit ne pas répondre aux critères énoncés aux articles 2, alinéa 2, de l'ordonnance sur le vin, et 10 du règlement d'application
 de la loi sur la viticulture, du 25 juillet 2001. Peuvent également être prises en considération, à titre exceptionnel, les vignes qui, même si elles répondent aux dits critères, ne font pas
@@ -233,18 +233,18 @@ Le service peut accorder des subventions pour soutenir des projets s'inscrivant 
 Chapitre VI Préservation de l'espace rural et des ressources naturelles
 Section 1 Mesures d'aménagement
 Art. 35 Compensations financières
-1 Tout projet d'aménagement conduisant à une perte de la surface agricole utile, tel que les opérations de renaturation de cours d'eau ou les constructions d'ouvrages et de bâtiments,
-fait l'objet d'une compensation financière.
+1 Tout projet d’aménagement conduisant à une perte de la surface agricole utile, tel que les opérations de renaturation de cours d’eau ou les constructions d’ouvrages et de bâtiments,
+fait l’objet d’une compensation financière.
 2 Cette compensation est due soit par la Confédération, le canton ou les communes concernées et alimente le fonds de compensation agricole.
-Elle s'élève, en principe, à :
+Elle s’élève, en principe, à :
 a) 8 F/m2 en cas de perte définitive de la surface agricole utile;
 b) 3 F/m2 dans tous les autres cas.
-3 Toutefois, tant qu'un régime de compensation n'est pas instauré en vertu de l'article 5 de la loi fédérale sur l'aménagement du territoire, du 22 juin 1979, la compensation du canton
-est fixée forfaitairement et figure au budget de l'Etat des entités concernées.
-4 La compensation est exigible dès l'ouverture du chantier.
-5 Le service perçoit les compensations financières auprès de la Confédération et des communes sur la base des déclarations d'ouverture de chantier qui lui sont communiquées par le
-département des constructions et des technologies de l'information.(1) Les entités du canton qui doivent s'acquitter d'une compensation financière la versent spontanément au service
-dès qu'elle est exigible.
+3 Toutefois, tant qu’un régime de compensation n’est pas instauré en vertu de l’article 5 de la loi fédérale sur l’aménagement du territoire, du 22 juin 1979, la compensation du canton
+est fixée forfaitairement et figure au budget de l’Etat des entités concernées.
+4 La compensation est exigible dès l’ouverture du chantier.
+5 Le service perçoit les compensations financières auprès de la Confédération et des communes sur la base des déclarations d’ouverture de chantier qui lui sont communiquées par le
+département des constructions et des technologies de l’information.(1) Les entités du canton qui doivent s’acquitter d’une compensation financière la versent spontanément au service
+dès qu’elle est exigible.
 
 Section 2 Protection des végétaux
 Art. 36 Protection des cultures
@@ -261,9 +261,9 @@ b) étudier toutes les conditions de sol, de climat, de culture des plantes et d
 c) surveiller la situation phytosanitaire du territoire, en organisant des contrôles ou des enquêtes;
 d) ordonner la déclaration obligatoire d'organismes nuisibles;
 e) prendre toutes les mesures appropriées de lutte pour détruire les foyers d'infestation et prévenir leur propagation;
+
 f) interdire la plantation de plantes-hôtes sensibles à des organismes nuisibles;
 g) séquestrer les marchandises contaminées ou présumées contaminées par des organismes nuisibles particulièrement dangereux;
-
 h) informer les intéressés sur l'évolution et l'importance des organismes nuisibles, ainsi que sur les possibilités de lutte conformes aux principes d'une production respectueuse de
 l'environnement.
 Art. 38 Obligations
@@ -298,15 +298,17 @@ présentant un intérêt pour l'agriculture genevoise.
 
 Chapitre VIII Mesures financières et procédures
 Art. 44 Contributions des exploitants
-1 Sont soumis à la contribution visée à l'article 31, alinéa 1 de la loi, les exploitations agricoles exigeant le travail d'au moins 0,25 UMOS.
+1 Sont soumis à la contribution visée à l'article 31, alinéa 1, de la loi, les exploitations agricoles exigeant le travail d'au moins 0,25 UMOS.
 2 Le montant de la contribution est déterminé selon le type de culture pratiqué, conformément au barème suivant :
 a) cultures pérennes, maraîchères, horticoles, de légumes de conserve, de baies naturelles, de plantes aromatiques et médicinales, à l'exclusion de la vigne, laquelle est visée à
-l'article 31, alinéa 2 de la loi : 100 F l'hectare;
-b) autres cultures comprises dans la surface agricole utile : 10 F l'hectare.
+l'article 31, alinéa 2, de la loi : 100 F l'hectare;
+b) autres cultures comprises dans la surface agricole utile : 10 F l'hectare; les surfaces d'épandage théorique comptabilisées en application des alinéas 3 et 4 doivent en être
+déduites.(2)
 3 Une contribution complémentaire à celle prévue à l'alinéa 2 est perçue auprès des exploitations détenant des animaux de rente, à l'exclusion des équidés. Elle s'élève à 40 F par
-hectare de surface d'épandage théorique nécessaire en vertu de l'article 14, alinéa 4 de la loi fédérale sur la protection des eaux, du 24 janvier 1991.
-4 La même contribution complémentaire est perçue auprès des exploitations détenant des équidés, si elles bénéficient de contributions en vertu du chapitre 2, titre 2 de l'ordonnance sur
-les paiements directs, du 7 décembre 1998.
+hectare de surface d'épandage théorique nécessaire en vertu de l'article 14, alinéa 4, de la loi fédérale sur la protection des eaux, du 24 janvier 1991.
+4 La même contribution complémentaire est perçue auprès des exploitations détenant des équidés, si elles bénéficient de contributions en vertu du chapitre 2, titre 2, de l'ordonnance
+sur les paiements directs, du 7 décembre 1998.
+5 Le montant de la contribution annuelle est calculé sur la base du recensement de l'année précédente. (2)
 Art. 45 Restrictions à l'obtention des prestations
 1 Les prestations cantonales découlant de la loi ne peuvent être allouées qu'à des employeurs agricoles qui respectent les contrats-type en vigueur dans le canton ou les conventions
 collectives de travail.
@@ -360,6 +362,7 @@ Sont abrogés :
 a) le règlement concernant les avances aux caisses locales de crédit agricole (système Raffeisen), du 15 avril 1930;
 b) le règlement relatif aux crédits d'investissement dans l'agriculture et à l'aide aux exploitations paysannes, du 8 août 1963;
 c) le règlement permettant d'octroyer des prêts aux entreprises maraîchères et horticoles sinistrées, du 10 juillet 1985;
+
 d) le règlement concernant la station phytosanitaire cantonale, du 3 décembre 1963.
 Art. 48 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er janvier 2005.
@@ -381,8 +384,11 @@ Entrée en vigueur
 01.01.2005
 
 28.02.2006
+20.02.2008
 
 28.02.2006
+28.02.2008
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1, 35)
+2. n. : 44/5; n.t. : 44/2b
