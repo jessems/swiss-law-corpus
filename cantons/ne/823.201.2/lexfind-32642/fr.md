@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "823.201.2"
 title: "Règlement concernant le subventionnement de l'assurance perte de gain pour chômeurs et bénéficiaires de mesures d’intégration professionnelle"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/188618/fr"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/188619/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32642"
 format: "pdf"
 ---
@@ -20,7 +20,8 @@ l'assurance perte de gain pour chômeurs et
 bénéficiaires de mesures d’intégration professionnelle1)
 
 Etat au
-24 mai 2006
+er
+1 mars 2008
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi concernant le marché du travail, le service de l'emploi, l'assurancechômage et les mesures de crise (LEmpl), du 30 septembre 19962);
@@ -87,14 +88,14 @@ bénéficiaire de mesures d’intégration professionnelle sont déduits de la f
 effective.
 3
 Si la fortune du chômeur ou du bénéficiaire de mesures d’intégration
-professionnlle s'est modifiée entre le moment décisif pour la dernière taxation
+professionnelle s'est modifiée entre le moment décisif pour la dernière taxation
 fiscale et le dépôt de la requête, il lui appartient d'en apporter la preuve.
 Montant des
 subsides
 
 Art. 47) Le Département de l'économie (ci-après: le département) détermine le
 montant des subsides en favorisant les personnes dont le gain assuré ou le
-salaire perçu dans le cadre des mesures d’intégration professionnlle est
+salaire perçu dans le cadre des mesures d’intégration professionnelle est
 modeste.
 
 Procédure
@@ -105,9 +106,9 @@ dûment complétée; elle est accompagnée de documents attestant de la
 conclusion d'une assurance perte de gain.
 2
 La CCNAC instruit le dossier et statue sur le droit à un subside ainsi que sur
-le montant de celui-ci. Elle peut solliciter du requérant ou d'un tiers tous
-renseignements et documents nécessaires, notamment en matière de
-contributions.
+le montant de celui-ci. Elle peut solliciter
+du requérant ou d'un tiers tous renseignements et documents nécessaires,
+notamment en matière de contributions.
 3
 Le droit à un subside débute le mois au cours duquel la demande est
 déposée.
@@ -131,8 +132,8 @@ présent règlement sont à la charge du fonds pour l’intégration professionn
 Voies de droit
 
 Art. 89) 1Les décisions rendues par la CCNAC en application du présent
-règlement peuvent faire l'objet d'un recours auprès du département dans un
-délai de vingt jours, puis auprès du Tribunal administratif dans le même délai.
+règlement peuvent faire l'objet d'un recours au département, puis auprès du
+Tribunal administratif.
 2
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
@@ -155,7 +156,7 @@ inséré au Recueil de la législation neuchâteloise.
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 9)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 18 février 2008 (FO 2008 N° 14)
 10)
 RSN 152.130
 11)
