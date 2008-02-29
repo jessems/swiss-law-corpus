@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "700.101"
 title: "Verordnung zum Baugesetz"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/73871/de"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/73873/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14622"
 format: "pdf"
 ---
@@ -72,35 +72,60 @@ zwei Jahre erstrecken.
 2 Die Baubewilligung ist mit entsprechenden Auflagen zu verknüpfen, die vor Baubeginn im Grundbuch anzumerken sind (Art. 71 BauG).
 3 Der Bauherrschaft kann die finanzielle Sicherstellung der noch zu erfüllenden Erschliessungsaufgaben auferlegt werden.
 
-§ 6
-III. Zufahrt
-1.
+§ 6 3)
+Grundsätze 3)
+1 Zufahrten sind Verbindungen von Grundstücken und darauf bestehenden oder vorgesehenen Bauten und Anlagen mit dem Strassennetz der
 
-Grundsatz
+Groberschliessung; nicht unter diesen Begriff fallen die von der Zufahrt zur Haustüre führenden Eingänge.
 
-Die Voraussetzung der hinreichenden Zufahrt ist erfüllt, wenn das Baugrundstück unmittelbar an eine Strasse grenzt oder eine Zufahrt zu einer
-Strasse hat.
+2 Jede Zufahrt ist mindestens als Notzufahrt auszugestalten, die den Notfalleinsatz öffentlicher Dienste jederzeit gewährleistet. Die Notzufahrt
 
-§ 7
-2. Besondere Voraussetzungen
-1 Strassen sind hinreichende Zufahrten, wenn sie
+besteht in einem Zufahrtsweg oder einer entsprechend ausgestalteten tragfähigen Fahrspur. Auf eine Notzufahrt kann verzichtet werden, soweit
+der Notfalleinsatz der öffentlichen Dienste anderweitig gewährleistet ist.
+§ 7 3)
+Besondere
+Anforderungen
+3)
+
+1 Zufahrten sind hinreichend, wenn sie
 
 a) baulich und verkehrstechnisch der zu erwartenden Beanspruchung genügen oder ein mit zunehmender Beanspruchung erforderlicher Ausbau
 möglich ist,
-b) eine Fahrbahnbreite von mindestens 4,5 m aufweisen und
-c) ihre Benützung auch durch Motorfahrzeuge rechtlich gesichert ist.
-2 Zufahrten zu Strassen sind hinreichend, wenn
 
-a) bei Grundstücken, die an Strassen angrenzen, die unmittelbare Zu- und Wegfahrt die Verkehrssicherheit nicht beeinträchtigt oder
-b) wenn keine unmittelbare Einfahrt in eine Strasse besteht, für das Grundstück eine bau- und verkehrstechnisch genügende öffentliche oder
-privatrechtlich gesicherte Zufahrt vorhanden ist und die Mittel der Feuerwehr fachgerecht eingesetzt werden können.
-3 Für Überbauungen in Hanglagen kann der Gemeinderat eine von Abs. 2 lit. b abweichende Regelung treffen, sofern die gemäss Bauordnung
+b) ihre Benützung auch durch Motorfahrzeuge rechtlich gesichert ist und die Mittel der öffentlichen Dienste fachgerecht eingesetzt werden
+können,
 
-erforderlichen Abstellplätze für Motorfahrzeuge mit Zufahrten im Sinne von Abs. 1 oder Abs. 2 vorhanden sind. Die Bedürfnisse von
-Behinderten und gebrechlichen Personen sind dabei gebührend zu berücksichtigen.
-4 Die Zufahrten zu landwirtschaftlichen Gebäuden sowie zu anderen Bauten und Anlagen ausserhalb der Bauzonen haben den jeweiligen
+c) in reinen Wohnzonen bis zu 10 Wohneinheiten eine Fahrbahnbreite von mindestens 3,0 m aufweisen, über 10 Wohneinheiten bis zu 30
+Wohneinheiten eine Fahrbahnbreite von mindestens 4,0 m und über 30 Wohneinheiten eine Fahrbahnbreite von mindestens 4,5 m
+aufweisen,
 
-Bedürfnissen zu entsprechen.
+d) in den übrigen Zonen eine Fahrbahnbreite von mindestens 4,5 m aufweisen.
+2 Erfordert die geordnete Verkehrsabwicklung, in Ergänzung zu den vorstehenden Anforderungen, die Anordnung von Ausweichstellen oder
+
+breitere Kurven, werden deren Lage und Gestaltung je nach der Länge der Zufahrt, dem zu erwartenden Verkehr und den örtlichen Verhältnissen
+festgelegt.
+3 Für Bauten und Anlagen mit grossem Verkehrsaufkommen, wie bei Dienstleistungs- und Gewerbebetrieben, Industrieanlagen und
+
+Grossparkanlagen, werden die Anforderungen an die Zugänglichkeit im Einzelfall festgelegt.
+§ 7bis 4)
+Erleichterungen
+1 Wenn es aufgrund der tatsächlichen Verhältnisse unerlässlich ist, kann die Bewilligungsbehörde im Einzelfall unter Vorbehalt der Notzufahrt
+
+oder einer anderweitigen Gewährleistung der Notfalleinsätze geringere Anforderungen stellen, insbesondere:
+
+a) bei Hanglagen,
+b) im Interesse von Objekten des Natur- und Heimatschutzes,
+c) bei landwirtschaftlichen Gebäuden sowie anderen Bauten und Anlagen ausserhalb der Bauzonen,
+d) bei gemeinschaftlichen Parkierungslösungen,
+e) bei separat geführter Rad- oder Fusswegerschliessung,
+f) in Fussgängerzonen.
+§ 7ter 4)
+Verkehrsberuhigung
+1 Zufahrten können in der Weise erstellt werden, dass Verkehrsführung und bauliche Gestaltung die Fahrzeuglenker zu zurückhaltender
+
+Fahrweise zwingen.
+2 Das Strassenverkehrsrecht und die Anforderungen an die Notzufahrt bleiben vorbehalten.
+
 § 8
 IV. Wasser-versorgung
 1.
@@ -129,6 +154,7 @@ V. Energie-versorgung
 1 Die Voraussetzung der Versorgung mit Energie ist erfüllt, wenn die auf dem Grundstück vorgesehenen Bauten und Anlagen ausreichend mit
 
 Energie versorgt werden können.
+
 2 Bei der Verwendung von leitungsgebundener Energie für zonenkonforme oder standortgebundene Bauten und Anlagen ausserhalb des
 
 Baugebiets hat die Bauherrschaft bei der Einreichung des Baugesuchs mit einer Bestätigung des Energieversorgungsunternehmens
@@ -208,6 +234,7 @@ Fälligkeit der Kostenanteile
 Perimeter der vorzeitig erstellten Erschliessungsanlagen liegen, werden ohne Zins zur Zahlung fällig:
 a) für einzelne Grundeigentümerinnen und Grundeigentümer: mit dem Beginn der baulichen Nutzung der Grundstücke;
 b) für die Gemeinde und die übrigen Grundeigentümerinnen und Grundeigentümer, die ihre Grundstücke in der Zwischenzeit noch nicht
+
 baulich genutzt haben: bei Erreichen der im Richtplan vorgesehenen Erschliessungsetappe, spätestens aber nach Ablauf von zehn Jahren.
 2 Der Gemeinderat weist die eingenommenen Beiträge unverzüglich denjenigen Grundeigentümerinnen und Grundeigentümern zu, welche die
 
@@ -238,9 +265,7 @@ D.
 
 § 21
 I.
-
 Rebhütten und andere Kleinbauten
-
 1 Der Gemeinderat ist zuständig für die Bewilligung von Rebhütten und anderen Kleinbauten ausserhalb der Bauzonen und ausserhalb des
 
 Waldes wie erdverlegte Leitungen, Kleinantennenanlagen und dergleichen.
@@ -313,6 +338,7 @@ Antrag
 Der Antrag des Baudepartementes an den Regierungsrat enthält eine Stellungnahme zum Gesuch, die für eine ordnungsgemässe Durchführung
 der Bewilligungsverfahren nötigen Bedingungen und Auflagen sowie eine mit der gesuchstellenden Gemeinde getroffene Regelung über die
 Entschädigung der im Baubewilligungsverfahren mitwirkenden kantonalen Fachstellen.
+
 § 25
 4.
 
@@ -338,10 +364,10 @@ Die übertragene Bewilligungskompetenz kann unter Einhaltung einer einjährigen 
 Baudepartement zurückgegeben werden.
 
 E.
-§ 28
 
 Schlussbestimmungen
 
+§ 28
 I.
 Aufhebung bisherigen Rechts
 1 Die folgenden Erlasse werden aufgehoben:
@@ -369,3 +395,7 @@ Amtsblatt 1998, S. 1811
 1) Amtsblatt 1998, S. 1811.
 2) Fassung gemäss RRB vom 17. Dezember 2002, in Kraft getreten am 1. Januar
 2003 (Amtsblatt 2002, S. 2006).
+3) Fassung gemäss RRB vom 19. Februar 2008, in Kraft getreten am 1. März
+2008 (Amtsblatt 2008, S. 245).
+4) Eingefügt durch RRB vom 19. Februar 2008, in Kraft getreten am 1. März
+2008 (Amtsblatt 2008, S. 245).
