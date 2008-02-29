@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "864.102.01"
 title: "Arrêté concernant le financement des mesures de prévention contre l'incendie et les éléments naturels"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/57626/fr"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/57629/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10909"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant le financement des mesures de prévention
 contre l'incendie et les éléments naturels
 
 Etat au
-1er janvier 2003
+1er mars 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la police du feu (LPF), du 7 février 19961), et son règlement
@@ -134,14 +134,14 @@ Teneur selon A du 18 décembre 2002 (FO 2002 N° 97)
 Section 2 : Procédure et conditions d’octroi
 Compétence
 
-Art. 5 1L'Etablissement cantonal d'assurance immobilière (ci-après: ECAI)
+Art. 56) 1L'Etablissement cantonal d'assurance immobilière (ci-après: ECAI)
 décide de la promesse et de l’octroi de la subvention.
 2
 
-Ses décisions peuvent faire l’objet d’une réclamation, dans les vingt jours,
-auprès de la Chambre d’assurance, puis d’un recours au Tribunal administratif.
-La procédure de recours est régie par la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19796).
+Ses décisions peuvent faire l’objet d’un recours auprès de la Chambre
+d’assurance, puis d’un recours au Tribunal administratif. La procédure de
+recours est régie par la loi sur la procédure et la juridiction administratives
+(LPJA), du 27 juin 19797).
 Procédure
 
 Art. 6 1La demande de subvention doit être présentée par écrit à l'ECAI,
@@ -204,9 +204,10 @@ subvention
 Art. 12 La subvention ne peut être répétée pour le remplacement ou
 l’assainissement d’une installation, de matériel et d’équipement, avant un délai
 de dix ans.
-
 6)
+7)
 
+Teneur selon A du 18 février 2008 (FO 2008 N° 14)
 RSN 152.130
 
 3
@@ -214,12 +215,14 @@ RSN 152.130
 864.102.01
 CHAPITRE 2
 Dispositions transitoires et finales
-Abrogation du droit Art. 13 L’arrêté concernant le financement des mesures de défense et de
+Abrogation du droit Art. 13
 antérieur
-prévention contre l’incendie et les éléments naturels, de lutte contre les
 
-hydrocarbures, les produits chimiques et la radioactivité, du 24 mars 19977),
+L’arrêté concernant le financement des mesures de défense et de
+prévention contre l’incendie et les éléments naturels, de lutte contre les
+hydrocarbures, les produits chimiques et la radioactivité, du 24 mars 19978),
 est abrogé.
+
 Promulgation et
 entrée en vigueur
 
@@ -234,7 +237,7 @@ Le présent arrêté entre en vigueur le 25 avril 2001.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-7)
+8)
 
 4
 
