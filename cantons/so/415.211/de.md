@@ -1,396 +1,249 @@
 ---
 jurisdiction: "SO"
 number: "415.211"
-title: "Fachhochschulgesetz des Kantons Solothurn"
+title: "Fachhochschulgesetz"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/77538/de"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/77541/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15561"
 format: "pdf"
 ---
 
 415.211
-Fachhochschulgesetz des Kantons
-Solothurn
-vom 28. September 1997 (Stand 1. Februar 2005)
+Fachhochschulgesetz (FHG)
+Vom 31. Oktober 2007 (Stand 1. März 2008)
 
 Der Kantonsrat von Solothurn
-gestützt auf Artikel 85, Artikel 105 Absatz 2, Artikel 107 und Artikel 108
-der Kantonsverfassung vom 8. Juni 1986
+gestützt auf die Artikel 72, 82 Absatz 1 Buchstabe c, 85, 105 Absatz 2, 107
+und 108 der Verfassung des Kantons Solothurn vom 8. Juni 19861)
 nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom
-20. August 1996
+3. Juli 2007 (RRB Nr. 2007/1201)
 beschliesst:
 
-A. Allgemeine Bestimmungen
-§ 1.
-Führung einer Fachhochschule
+1. Allgemeine Bestimmungen
+§ 1
+Geltungsbereich
 1
-Der Kanton führt eine Fachhochschule im Sinne der Bundesgesetzgebung.
+Dieses Gesetz regelt
+a)
+die interkantonale Zusammenarbeit auf dem Gebiet der Fachhochschulen;
+b)
+die Führung kantonaler Fachhochschulen;
+c)
+den Betrieb privater Fachhochschulen;
+d)
+die mit den Fachhochschulen zusammenhängende Finanzierung.
 2
-Die Fachhochschule kann alleine oder im Verbund mit ausserkantonalen
-Fachhochschulen geführt werden.
+Vorbehalten bleiben die Bestimmungen der Bundesgesetzgebung über
+die Fachhochschulen und der interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar 19932).
+§ 2
+Begriff
+1
+Fachhochschulen sind Ausbildungsstätten der Hochschulstufe, die auf einer beruflichen Grundausbildung oder einer anderen Ausbildung der Sekundarstufe II aufbauen.
+§ 3
+Auftrag
+1
+Die Fachhochschulen bereiten durch praxisorientierte Studiengänge auf
+berufliche Tätigkeiten vor, welche die Anwendung wissenschaftlicher
+Kenntnisse und Methoden erfordern.
+2
+Sie erbringen Leistungen im Bereich der Weiterbildung.
 3
-Der Fachhochschule können auch Fachrichtungen ein- oder angegliedert
-werden, die in den Zuständigkeitsbereich des Kantons fallen.
-§ 2.
-Zweck der Fachhochschule
-1
-Die Fachhochschule ist eine Ausbildungsstätte der Hochschulstufe, die
-grundsätzlich auf einer beruflichen Grundausbildung aufbaut.
-2
-Sie bereitet durch praxisorientierte Diplomstudien auf berufliche Tätigkeiten vor, welche die Anwendung wissenschaftlicher Kenntnisse und
-Methoden erfordern.
-3
-Sie ergänzt die Diplomstudien durch ein Angebot an Weiterbildungsveranstaltungen.
-4
-In ihrem Tätigkeitsbereich führt sie anwendungsorientierte Forschungsund Entwicklungsarbeiten durch und erbringt Dienstleistungen für Dritte.
-5
-Sie arbeitet mit anderen in- und ausländischen Ausbildungs- und Forschungseinrichtungen zusammen.
-6
-Sie koordiniert die Lehrangebote, die Forschungsbereiche und die
-Dienstleistungen innerhalb der Schule sowie mit den ausserkantonalen
-Fachhochschulen.
-§ 3.
-Rechtsform und und Sitz
-1
-Die Fachhochschule ist eine öffentlich-rechtliche Anstalt des Kantons mit
-eigener Rechtspersönlichkeit. Die Rechtsform einer Verbundlösung nach
-§ 1 Absatz 2 bleibt vorbehalten.
-2
-Sie ist innerhalb der Grenzen von Verfassung und Gesetz autonom.
-3
-Der Regierungsrat legt den Sitz der Fachhochschule fest.
-1
+Sie führen in ihrem Tätigkeitsbereich anwendungsorientierte Forschungsund Entwicklungsarbeiten durch und erbringen Dienstleistungen für Dritte.
 
-415.211
-§ 4.
-Fachrichtungen, Schulstandorte und Anerkennung der Diplome
-1
-Der Kantonsrat legt die Fachrichtungen und Schulstandorte fest.
-2
-Er kann Verträge abschliessen über:
-a) die interkantonale Zusammenarbeit auf dem Gebiet der Fachhochschulen, insbesondere zur Bildung eines Fachhochschulverbundes oder
-zwecks Bildung und Betrieb gemeinsamer Schulen;
-b) die Eingliederung oder Angliederung von Fachrichtungen und von mit
-Fachhochschulen verwandten Institutionen privat- oder öffentlichrechtlicher Träger.
-3
-Der Regierungsrat ist zuständig für die Anerkennung der Diplome von
-Fachrichtungen im Regelungsbereich der Kantone. Vorbehalten bleibt die
-Interkantonale Vereinbarung über die Anerkennung von Ausbildungsab1
-schlüssen vom 18. Februar 1993. )
+1)
+2)
 
-B. Angehörige der Fachhochschule
-1. Gemeinsame Bestimmungen
-§ 5.
-Mitwirkung
-1
-Die Angehörigen der Fachhochschule haben Anspruch auf Information
-und Mitwirkung.
-2
-Der Fachhochschulrat regelt die Einzelheiten.
-§ 6.
-Gleichstellung von Mann und Frau
-Die Fachhochschule fördert die Gleichstellung von Frauen und Männern.
-
-2. Studierende
-§ 7.
-Zulassung und Zulassungsbeschränkung
-1
-Wer den Anforderungen für die Aufnahme in einen Ausbildungsgang
-genügt, hat grundsätzlich Anspruch auf Zulassung.
-2
-Reichen die Kapazitäten der Fachhochschule beziehungsweise der Abteilungen zur Aufnahme aller Kandidaten und Kandidatinnen nicht aus, und
-finden diese keinen Studienplatz an einer ausserkantonalen Fachhochschule, beschliesst der Regierungsrat auf Antrag des Fachhochschulrates
-die Beschränkung der Zulassung.
-3
-Die Zulassungsbeschränkung erfolgt aufgrund der Eignung der Kandidaten und Kandidatinnen. Der Fachhochschulrat regelt die Einzelheiten.
-
-________________
-1
-
-)
-
-2
-
+BGS 111.1.
 BGS 411.251.
 
+GS 102, 264
+
+1
+
 415.211
-§ 8.
-Zulassungsvoraussetzungen
-Die Zulassungsvoraussetzungen richten sich nach der Bundesgesetzgebung.
-2
-Der Regierungsrat regelt die Zulassungsvoraussetzungen für die Fachrichtungen im kantonalen Regelungsbereich.
+2. Interkantonale Zusammenarbeit
+§ 4
+Zusammenarbeit
 1
+Die Fachhochschulen arbeiten mit anderen in- und ausländischen Ausbildungs- und Forschungseinrichtungen zusammen.
+2
+Sie koordinieren die Lehrangebote, die Forschungsbereiche und die
+Dienstleistungen mit anderen Institutionen auf Hochschulstufe.
+§ 5
+Interkantonale Fachhochschulen
+1
+Der Kantonsrat kann Verträge abschliessen über die interkantonale Zusammenarbeit auf dem Gebiet der Fachhochschulen, insbesondere zwecks
+Bildung und Betrieb gemeinsamer interkantonaler Fachhochschulen.
+§ 6
+Schulgeldvereinbarungen
+1
+Der Regierungsrat kann mit anderen Kantonen Vereinbarungen über den
+interkantonalen Zugang zu Fachhochschulen und damit verbundene Abgeltungen treffen.
 
-3. Mitarbeiter und Mitarbeiterinnen
-§ 9.
-Anstellungsverhältnis
+3. Kantonale Fachhochschulen
+§ 7
+Rechtsform und Sitz
 1
-Das Anstellungsverhältnis der Mitarbeiter und Mitarbeiterinnen der
-Fachhochschule richtet sich nach dem Zivilrecht. Der Regierungsrat kann
-das Personal angegliederter Schulen dieser Regelung unterstellen.
+Kantonale Fachhochschulen sind öffentlich-rechtliche Anstalten des Kantons mit eigener Rechtspersönlichkeit.
 2
-Die Gesetzgebung über das Staatspersonal findet keine Anwendung.
-§ 10.
-Anstellung und Anstellungsbedingungen
+Der Regierungsrat legt Sitz und Standorte kantonaler Fachhochschulen
+fest.
+§ 8
+Fachbereiche
 1
-Der Fachhochschulrat stellt die Direktion an und regelt die Zuständigkeit
-zur Anstellung der Mitarbeiter und Mitarbeiterinnen.
+Der Kantonsrat legt die Fachbereiche kantonaler Fachhochschulen fest.
 2
-Der Regierungsrat kann verbindliche Richtlinien über die Anstellungsbedingungen erlassen.
-§ 11.
-Professorentitel
-Der Fachhochschulrat kann Dozenten und Dozentinnen den Titel Professor
-beziehungsweise Professorin verleihen.
-
-C. Organisation
-§ 12.
+Der Kantonsrat kann Verträge über die Eingliederung oder Angliederung
+von Fachbereichen und von mit Fachhochschulen verwandten Institutionen
+privater oder öffentlich-rechtlicher Trägerschaft schliessen.
+§ 9
+Organisation
+1
+Die Organe der Fachhochschule sind auf der strategischen Ebene ein
+Fachhochschulrat und auf der operativen Ebene eine Direktion.
+2
+Der Regierungsrat legt die weitere Organisation der kantonalen Fachhochschulen fest.
+§ 10
+Wirkungsorientierte Verwaltungsführung
+1
+Die Führung der Fachhochschulen richtet sich nach dem Gesetz über die
+wirkungsorientierte Verwaltungsführung vom 3. September 20031).
+§ 11
 Aufsicht
 1
-Die Fachhochschule untersteht der Aufsicht des Regierungsrates und ist
-dem zuständigen Departement angegliedert.
+Die Fachhochschulen unterstehen der Aufsicht des Regierungsrates.
+
+1)
+
 2
+
+BGS 115.1.
+
+415.211
 Der Umfang der Aufsichtspflichten und der Aufsichtsrechte richtet sich
-nach dem Gesetz über die Organisation des Regierungsrates und der Ver1
-waltung. )
-bis 2
-
-§ 12 . ) Wirkungsorientierte Verwaltungsführung
-Die Führung der Fachhochschule richtet sich nach dem Gesetz über die
-wirkungsorientierte Verwaltungsführung.
-§ 13.
-Organe der Fachhochschule
-Die Organe der Fachhochschule sind der Fachhochschulrat und die Direktion.
-
-________________
-1
-
-)
-)
-
+nach dem Gesetz über die Organisation des Regierungsrates und der Verwaltung vom 7. Februar 19991).
 2
 
-§ 12 Abs. 2 Fassung vom 7. Februar 1999.
-bis
-§ 12 eingefügt am 3. September 2003 (WoV-Gesetz).
-
-3
-
-415.211
-§ 14.
-
-Fachhochschulrat
-a) Zusammensetzung
-Dem Fachhochschulrat gehören mindestens sieben und höchstens elf
-stimmberechtigte Mitglieder an.
+§ 12
+Anstellung
+1
+Das Anstellungsverhältnis des Personals der Fachhochschulen ist öffentlich-rechtlicher Natur und richtet sich nach der Gesetzgebung über das
+Staatspersonal und dem Gesamtarbeitsvertrag vom 25. Oktober 20042).
+§ 13
+Zulassung
+1
+Wer die Zulassungsvoraussetzungen des Bundes und des Kantons erfüllt,
+wird grundsätzlich zum Studium zugelassen.
 2
-Im Fachhochschulrat sollen der Kanton, die Wissenschaft und die Wirtschaft fachkundig vertreten sein.
-3
-Der Regierungsrat wählt den Präsidenten beziehungsweise die Präsidentin und die weiteren Mitglieder für die Dauer einer Amtsperiode. Im übrigen konstituiert sich der Fachhochschulrat selber.
-4
-Die Direktion kann an den Verhandlungen des Fachhochschulrates teilnehmen. Ihren Mitgliedern kommt beratende Stimme und Antragsrecht
-zu.
-5
-Der Regierungsrat kann den Fachhochschulrat oder einzelne Mitglieder
-aus wichtigen Gründen, insbesondere bei mangelhafter Erfüllung des
-Leistungsauftrages oder bei Nichteinhaltung der finanziellen Vorgaben,
-jederzeit absetzen.
-6
-Der Regierungsrat legt die Entschädigung der Mitglieder des Fachhochschulrates fest.
+Der Regierungsrat legt die Zulassungsvoraussetzungen für die Fachbereiche im kantonalen Regelungsbereich fest.
+§ 14
+Zulassungsbeschränkung
 1
-
-§ 15.
-b) Aufgaben
-1
-Der Fachhochschulrat ist das Führungsorgan der Fachhochschule.
+Der Regierungsrat kann auf Antrag der Fachhochschule die Zulassung zu
+den Studiengängen beschränken, wenn die Nachfrage nach Studienplätzen die Kapazitäten der Fachhochschule übersteigt.
 2
-Er ist gegenüber dem zuständigen Departement verantwortlich für die
-Erfüllung des Leistungsauftrages und die Einhaltung der bewilligten Kredite.
-3
-Der Fachhochschulrat hat zudem folgende Verantwortlichkeiten und
-Aufgaben:
-a) Er ist verantwortlich für die Entwicklung der Fachhochschule, den Aufund Ausbau von fachlichen Spezialisierungen und Schwerpunkten;
-b) Er stellt dem zuständigen Departement zuhanden des Regierungsrates
-Antrag für den Leistungsauftrag und die benötigten Kredite;
-c) Er regelt die Organisation der Schule;
-d) Er beaufsichtigt die operative Führung der Schule;
-e) Er erlässt, nach vorgängiger Prüfung durch das zuständige Departement, die Bestimmungen über Zulassung, Promotion, Abschlussprü1
-fung und Schulordnung. )
-f) Er schliesst die nötigen Mietverträge ab;
-g) Er erfüllt die weiteren in diesem Gesetz erwähnten Aufgaben.
-4
-Der Regierungsrat kann dem Fachhochschulrat weitere Aufgaben übertragen.
-§ 16.
-Direktion
+Die Zulassungsbeschränkung erfolgt auf Grund der Eignung der Studienbewerber und -bewerberinnen. Der Fachhochschulrat regelt die Einzelheiten.
+
+4. Private Fachhochschulen
+§ 15
+Betriebsbewilligung
 1
-Die Direktion ist dem Fachhochschulrat für die Geschäftsführung der
-Fachhochschule verantwortlich.
+Soweit nicht der Bund zuständig ist, bedarf die Errichtung und Führung
+einer privaten Fachhochschule der Bewilligung des Regierungsrates.
 2
-Sie ist gegenüber dem Fachhochschulrat verantwortlich für die Erfüllung
-des Leistungsauftrages und die Einhaltung der bewilligten Kredite.
+Die Bewilligung wird erteilt, wenn
+a)
+die Schule die für ihren Zweck erforderlichen fachlichen, personellen, infrastrukturellen und finanziellen Anforderungen erfüllt;
+b)
+die Vorgaben des Bundes und des Kantons eingehalten werden.
 3
-Der Fachhochschulrat regelt die Aufgaben im einzelnen.
-________________
+Der Regierungsrat entzieht auf Antrag des Departementes die Bewilligung, wenn die Voraussetzungen gemäss Absatz 2 nicht mehr erfüllt sind.
+§ 16
+Aufsicht
 1
+Das Departement übt die kantonale Aufsicht über private Fachhochschulen aus.
 
-)
-
-4
-
-§ 15 Absatz 3 litera e Fassung vom 4. September 2001 G über die päd. Fachhochschule.
-
-415.211
-D. Zusammenarbeit der Fachhochschule mit
-Dritten
-§17.
-Vereinbarungen und Beteiligungen
-1
-Die Fachhochschule kann, soweit es mit ihrer Aufgabe in Lehre und Forschung vereinbar ist:
-a) von Dritten Ausbildungs- und Forschungsaufträge annehmen sowie
-andere Dienstleistungen erbringen;
-b) sich an Forschungsvorhaben Dritter beteiligen.
-2
-Bei allen Dienstleistungen, die gleichwertig durch die Privatwirtschaft
-erbracht werden können, darf der Wettbewerb nicht verfälscht werden.
-3
-Der Fachhochschulrat regelt die Zuständigkeit für den Abschluss entsprechender Vereinbarungen.
-
-E. Finanzen
-1
-
-§ 18.
-
-... )
-
-§ 19.
-Finanzkompetenz des Kantonsrates
+5. Finanzen
+§ 17
+Finanzierung
 1
 Der Kantonsrat bewilligt die für die Anwendung dieses Gesetzes notwendigen Ausgaben.
-2
-Er kann ausserordentliche Beiträge an Bauten und Veranstaltungen, an
-die Forschung sowie an Projekte der interkantonalen und internationalen
-Zusammenarbeit gewähren.
-2
+1)
+2)
 
-§ 20. ) Standortgemeinden
-Von den nach Abzug der Bundessubventionen verbleibenden Kosten für
-die Errichtung oder die Miete von Bauten einschliesslich Einrichtungen im
-Fachhochschulbereich übernimmt die Standortgemeinde einen Anteil von
-10 Prozent.
-§ 21.
-Studiengebühren
-Der Kanton kann von den Studierenden Schulgelder und Gebühren erheben. Der Regierungsrat bestimmt deren Höhe.
-§ 22.
-Kursgeld
-Für die Teilnahme an Weiterbildungsveranstaltungen ist ein Kursgeld zu
-erheben.
-2
-Die Kursgelder werden von der Direktion festgelegt.
-1
+BGS 122.111.
+BGS 126.3.
 
-§ 23.
-Schulgeldvereinbarungen
-Der Regierungsrat kann mit anderen Kantonen Vereinbarungen über die
-Erhebung von Studiengebühren und Kursgeldern an Fachhochschulen
-abschliessen.
-________________
-1
-
-)
-)
-
-2
-
-§ 18 aufgehoben am 3. September 2003 (WoV-Gesetz).
-§ 20 Fassung vom 18. Dezember 2001.
-
-5
+3
 
 415.211
-§ 24.
-Drittmittel
-1
-Die Fachhochschule ist berechtigt, von Dritten Mittel zur Erfüllung ihrer
-Aufgaben entgegenzunehmen.
+Er kann ausserordentliche Beiträge an Bauten und Veranstaltungen sowie
+an Forschung und an Projekte der interkantonalen und internationalen Zusammenarbeit gewähren.
 2
-Diese Beiträge dürfen die Aufgaben der Fachhochschule sowie die Unabhängigkeit von Lehre und Forschung nicht beeinträchtigen.
-3
-Die Direktion entscheidet vorbehältlich der Genehmigung durch den
-Fachhochschulrat über die Verwendung dieser Mittel.
 
-F. Rechtspflege
-§ 25.
+§ 18
+Beitrag der Standortgemeinde
+1
+Die Standortgemeinde übernimmt von den nach Abzug der Bundessubventionen verbleibenden Kosten für die Errichtung oder Miete von Bauten
+einschliesslich deren Einrichtungen für kantonale oder interkantonale
+Fachhochschulen im Kanton Solothurn einen Anteil von zehn Prozent.
+§ 19
+Studiengebühren und Kursgelder
+1
+Studierende haben an kantonalen Fachhochschulen Schulgelder und Gebühren zu entrichten. Der Regierungsrat bestimmt deren Höhe.
+2
+Für den Besuch von Weiterbildungsveranstaltungen an kantonalen Fachhochschulen werden Kursgelder erhoben. Die jeweilige Fachhochschule
+legt deren Höhe fest.
+
+6. Rechtspflege
+§ 20
 Rechtsschutz
 1
-In Verwaltungsrechtspflegesachen richtet sich der Rechtsschutz sinngemäss nach dem Gesetz über die Berufsbildung und die Erwachsenenbil1
-dung vom 1. Dezember 1985. )
+In Verwaltungssachen an kantonalen Fachhochschulen richtet sich der
+Rechtsschutz nach der Gesetzgebung über die Berufsbildung.
 2
-In zivilrechtlichen Sachen richtet sich der Rechtsschutz nach der Gesetzgebung über die Gerichtsorganisation und die Zivilrechtspflege.
-
-G. Übergangs- und Schlussbestimmungen
-1. Änderung bisherigen Rechts
-§ 26.
-Gesetz über die Berufsbildung und die Erwachsenenbildung
-Das Gesetz über die Berufsbildung und die Erwachsenenbildung vom
-2
-1. Dezember 1985 ) wird wie folgt geändert:
-a) § 1 Absatz 1 Ziffer 5 lautet neu:
-5. Die berufliche Weiterbildung und Umschulung im Rahmen der Bundesgesetzgebung vorbehältlich der Gesetzgebung über die Fachhochschule.
-b) § 86 Absatz 1 lautet neu:
-1
-Der Kanton fördert die Errichtung und Führung von Technikerschulen
-durch Beiträge. Diese Schulen können an die kantonale Fachhochschule
-angegliedert werden.
-c) § 87 wird aufgehoben.
+Bei Anständen aus dem öffentlich-rechtlichen Anstellungsvertrag richtet
+sich der Rechtsschutz nach den Bestimmungen der Staatspersonalgesetzgebung.
 3
+An interkantonalen Fachhochschulen richtet sich der Rechtsschutz nach
+den Bestimmungen des zugrunde liegenden Staatsvertrags.
 
-§ 27. ... )
-
-________________
+7. Schlussbestimmungen
+§ 21
+Änderung bisherigen Rechts
 1
+Die Änderung wurde im entsprechenden Erlass nachgeführt.
+§ 22
+Aufhebung bisherigen Rechts
+1
+Folgende Gesetze werden aufgehoben:
+a)
+Fachhochschulgesetz des Kantons Solothurn vom 28. September
+19971);
+b)
+Gesetz über die Pädagogische Fachhochschule des Kantons Solothurn vom 4. September 20012).
+§ 23
+Vollzug
+1
+Der Regierungsrat ist mit dem Vollzug beauftragt, soweit nicht andere
+Behörden zuständig sind.
+1)
+2)
 
-)
-)
-)
+4
 
-2
-3
-
-6
-
-BGS 416.111.
-GS 90, 284 (BGS 416.111).
-§ 27 aufgehoben am 18. Dezember 2001.
+GS 94, 255 (BGS 415.211).
+GS 96, 198 (BGS 415.230).
 
 415.211
-2. Übergangsrecht
-§ 28.
-Überführung der Organisationsstrukturen
+§ 24
+Inkrafttreten
 1
-Mit Inkrafttreten dieses Gesetzes werden vorbehältlich von Absatz 2 die
-geltenden Organisationsstrukturen der höheren Fachschulen welche diesem Gesetz unterstehen, aufgehoben.
-2
-Der Regierungsrat kann zur Überführung der geltenden in die neuen
-Organisationsstrukturen eine Frist von höchstens 2 Jahren festlegen.
-§ 29.
-Vollzug
-Der Regierungsrat wird mit dem Vollzug beauftragt.
-§ 30. Inkrafttreten
-Dieses Gesetz tritt nach Annahme durch das Volk in einem vom Regierungsrat festzusetzenden Zeitpunkt in Kraft.
-1
+Der Regierungsrat bestimmt das Inkrafttreten.
+Dieser Beschluss unterliegt dem fakultativen Referendum.
+Die Referendumsfrist ist am 15. Februar 2008 unbenutzt abgelaufen.
+Inkrafttreten am 1. März 2008.
+Publiziert im Amtsblatt vom 29. Februar 2008.
 
-Inkrafttreten am 1. Mai 1998. )
-Publiziert im Amtsblatt vom 24. April 1998.
-
-________________
-1
-
-)
-
-Inkrafttreten der Änderungen vom
-- 7. Februar 1999 am 1. August 1999;
-- 18. Dezember 2001 am 19. April 2002; § 20 am 1. Januar 2003;
-- 4. September 2001 am 1. August 2002;
-- 3. September 2003 (WoV-Gesetz) am 1. Januar 2005.
-
-7
+5
