@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "933.102"
 title: "Règlement concernant l'obtention du certificat neuchâtelois de capacité pour chef-fe d'établissement"
 lang: "fr"
-version: "2007-03-07"
-source: "https://www.lexfind.ch/tolv/62086/fr"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/62088/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11733"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ concernant l'obtention du certificat neuchâtelois de
 capacité pour chef-fe d'établissement1)
 
 Etat au
-7 mars 2007
+er
+1 mars 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 19 avril 19782);
@@ -149,6 +150,7 @@ d'admission
 
 Art. 711) 1Pour être admis à suivre la formation, les candidats doivent
 maîtriser la langue française.
+
 8)
 
 Teneur selon A du 11 janvier 1999 (FO 1999 N° 4) et A du 7 mars 2007 (FO 2007 N° 19)
@@ -377,19 +379,11 @@ application des dispositions de l'article 31, alinéa 1, lettre a, LEP.
 VI. Dispositions finales
 Voies de recours
 
-Art. 2125) 1Les décisions prises en application du présent règlement peuvent
-faire l'objet d'un recours auprès du Département de l'éducation, de la culture et
-des sports.
-2
+Art. 2125) Les décisions prises en application du présent règlement peuvent
+faire l'objet d'un recours au Département de l'éducation, de la culture et des
+sports, puis auprès du Tribunal administratif, conformément à la loi sur la
+procédure et la juridiction administratives (LPJA), du 27 juin 197926).
 
-Le recours doit être adressé par écrit, dans les vingt jours dès la
-communication de la décision.
-3
-
-Les décisions du Département de l'éducation, de la culture et des sports
-peuvent faire l'objet d'un recours devant le Tribunal administratif,
-conformément aux dispositions de la loi sur la procédure et la juridiction
-administratives, du 27 juin 197926);
 Abrogation
 
 Art. 22 Le règlement concernant l'obtention du certificat neuchâtelois de
@@ -412,12 +406,14 @@ Le présent règlement entre en vigueur au 1er janvier 1996.
 
 Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au
 Recueil de la législation neuchâteloise.
+
 23)
 
 Teneur selon A du 7 mars 2007 (FO 2007 N° 19)
 Teneur selon A du 7 mars 2007 (FO 2007 N° 19)
 25)
-Teneur selon A du 11 janvier 1999 (FO 1999 N° 4) et A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 11 janvier 1999 (FO 1999 N° 4), A du 24 mai 2006 (FO 2006 N° 39) et A
+du 18 février 2008 (FO 2008 N° 14)
 26)
 RSN 152.130
 27)
