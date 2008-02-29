@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "177.11.2"
 title: "RÈGLEMENT pour les examens d'avocat"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/91750/fr"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/91762/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18405"
 format: "pdf"
 ---
@@ -22,8 +22,8 @@ du 3 décembre 2002
 LE TRIBUNAL CANTONAL DU CANTON DE VAUD
 
 vu les articles 3, alinéa 1er, 7, alinéa 1er, lettre b, 31 et 32 de la loi fédérale sur la libre circulation des avocats
-du 23 juin 2000 (LLCA){A}
-vu les articles 16, 26 à 29 et 41 de la loi vaudoise sur la profession d'avocat du 24 septembre 2002{B}
+du 23 juin 2000 (LLCA) A
+vu les articles 16, 26 à 29 et 41 de la loi vaudoise sur la profession d'avocat du 24 septembre 2002 B
 arrête
 
 Art. 1
@@ -45,6 +45,11 @@ voit refuser son inscription peut alors se présenter à la session suivante.
 
 Les éventuels refus d'inscription des candidats qui se présentent pour la première fois sont déterminés par l'ordre inverse
 des dates d'entrée en stage. Le candidat qui a subi un échec peut se voir refuser son inscription à la session suivante.
+Art. 2a 2
+1
+
+Les attestations de plaidoirie, au sens de l’article 26, alinéa 1, lettre c) de la loi vaudoise du 24 septembre 2002 sur la
+profession d’avocat A doivent émaner d’une juridiction civile et d’une juridiction pénale au moins.
 Art. 3 1
 1
 
@@ -71,6 +76,10 @@ des épreuves aux candidats avant la session.
 
 Le candidat dispose de quatre heures pour chaque épreuve écrite.
 
+4
+
+…
+
 5
 
 L'épreuve orale se déroule devant la commission.
@@ -87,6 +96,11 @@ a. la consultation de droit privé;
 b. la rédaction d'une demande, d'une réponse ou d'une requête en procédure civile;
 c. la consultation ou la rédaction d'un acte de procédure en droit public (droit administratif ou constitutionnel);
 d. la consultation ou la rédaction d'un acte de procédure en droit pénal.
+
+177.11.2
+
+R. examens d'avocat
+
 Art. 6
 1
 
@@ -95,10 +109,6 @@ demande d'admission aux examens; il peut se faire remettre les lois spéciales d
 2
 
 La Cour administrative arrête la liste mentionnée à l'alinéa 1.
-
-177.11.2
-
-R. examens d'avocat
 
 Art. 7 1
 1
@@ -126,7 +136,7 @@ Art. 9
 1
 
 La décision de la Cour administrative peut faire l'objet d'un recours au Tribunal cantonal dans les vingt jours dès la
-notification, conformément à la loi sur la juridiction et la procédure administratives A.
+notification, conformément à la loi sur la juridiction et la procédure administratives.
 2
 
 Les membres de la Cour administrative et les juges cantonaux qui ont fait partie de la commission ne siègent pas.
@@ -156,24 +166,35 @@ Art. 13
 
 Le présent règlement entrera en vigueur le 1er janvier 2003.
 
-Historique des modifications (REAv)
+Tableau des modifications ( REAv )
 
 177.11.2
 
 en vigueur
-Etat au 01.04.2004
-
-lien vers arborescence systématique
-actes liés
+Etat au 01.01.2008
 
 Règlement pour les examens d'avocat (REAv)
-lien vers acte en vigueur
+
+177.11.2-01
 
 du 03.12.2002
 
-177.11.2-01
-lien vers version 1
+(RA/FAO 2002 573)
 
+ev le 01.01.2003
+
+(RA/FAO 2002 573)
+
+modif. en
+
+(RA/FAO 02.11.2007)
+
+ev le 01.01.2008
+
+(RA/FAO 02.11.2007)
+
+bloc le 23.10.2007
+Actes liés
 Art.
 2
 3
@@ -188,32 +209,20 @@ Alinéa(s)
 1-3
 4
 
-(RA/FAO 2002 573)
+177.11.2-02
 
-modif. en bloc le 23.10.2007
+En vigueur le
 
+modif. en
+
+Etat
 Modification
 Modification
 Abrogation
 Modification
 Introduction
 
-(RA/FAO 2002 573)
-
-Entrée en vigueur le 01.01.2003
-
-(RA/FAO 02.11.2007)
-lien vers texte FAO
-
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-lien vers article
-
-ev le 01.01.2008
-
-(RA/FAO 02.11.2007)
+(RA/FAO 04.03.2008)
 
 historique article
 historique article
@@ -221,14 +230,72 @@ historique article
 historique article
 historique article
 
-177.11.2
+ev le 01.03.2008
+
+(RA/FAO 04.03.2008)
+
+bloc le 19.02.2008
+Actes liés
+Art.
+2a
+
+Alinéa(s)
+
+177.11.2-03
+
+En vigueur le
+
+modif. en
+
+Etat
+Introduction
+
+(RA/FAO 16.12.2008)
+
+historique article
+
+ev le 01.01.2009
+
+(RA/FAO 16.12.2008)
+
+bloc le 02.12.2008
+Actes liés
+Art.
+9
+
+Alinéa(s)
+1
+
+En vigueur le
+
+Etat
+Modification
+
+historique article
 
 Tableau des commentaires (REAv)
 
+177.11.2
 lien vers acte en vigueur
 
 Règlement pour les examens d'avocat (REAv)
 du 03.12.2002
+Préambule
+
+Art. 2a
+
+Comm. A :
+
+Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
+
+Comm. B :
+
+Loi du 24.09.2002 sur la profession d'avocat ( RSV 177.11)
+
+lien vers article
+
+Comm. A :
+
 Art. 9
 
 lien vers article
@@ -237,14 +304,22 @@ Comm. A :
 
 Art. 10
 
+Loi du 28.10.2008 sur la procédure administrative (RSV 173.36)
+
 lien vers article
 
 Comm. A :
 
 Art. 11
 
+Loi du 24.09.2002 sur la profession d'avocat ( RSV 177.11)
+
+Arrêté du 19.10.1977 sur les commissions ( RSV 172.115.5)
+
 lien vers article
 
 Comm. A :
+
+Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
 
 en vigueur
