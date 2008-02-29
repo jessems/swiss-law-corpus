@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "811.40"
 title: "Arrêté concernant les conditions d'engagement ainsi que la fixation du nombre par établissement des danseuses de cabaret"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/55150/fr"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/55152/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10383"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ fixation du nombre par établissement des danseuses de
 cabaret
 
 Etat au
-24 mai 2006
+1er mars 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur le séjour et l'établissement des étrangers (LSEE), du 26
@@ -268,10 +268,10 @@ Les sanctions prévues par la loi fédérale sur le séjour et l’établissemen
 étrangers ainsi que les dispositions pénales sont réservées.
 Recours
 
-Art. 1211) Les décisions du service peuvent faire l'objet d'un recours dans les
-20 jours auprès du Département de l'économie (ci-après: le département), puis
-auprès du Tribunal administratif, conformément à la loi sur la procédure et la
-juridiction administratives (LPJA), du 27 juin 197912).
+Art. 1211) Les décisions du service peuvent faire l'objet d'un recours au
+Département de l'économie (ci-après: le département), puis auprès du Tribunal
+administratif, conformément à la loi sur la procédure et la juridiction
+administratives (LPJA), du 27 juin 197912).
 
 Exécution
 
@@ -297,7 +297,7 @@ Recueil de la législation neuchâteloise.
 
 11)
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 18 février 2008 (FO 2008 N° 14)
 RSN 152.130
 13)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
