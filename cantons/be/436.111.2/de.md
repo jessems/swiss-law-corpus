@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.111.2"
 title: "Statut der Universität Bern"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/114077/de"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/114088/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21025"
 format: "pdf"
 ---
@@ -186,23 +186,30 @@ auf Antrag der zuständigen Fakultät aberkannt werden, wenn die Inhaberin oder 
 der Universität nicht mehr durch Forschung und Lehre verbunden ist.
 Art. 16
 Titularprofessur
-1 Die Universitätsleitung kann auf Antrag der Fakultäten, der Konferenz der gesamtuniversitären Einheiten
+1 Die Universitätsleitung kann auf Antrag der Fakultäten und der Konferenz der gesamtuniversitären
 
-und der Kantonalen Konferenz der Lehrerinnen- und Lehrerbildung die Titularprofessur erteilen:
-1
+Einheiten die Titularprofessur an Privatdozentinnen und Privatdozenten oder Lehrbeauftragte, die an der
+Universität tätig sind, erteilen. Diese müssen sich durch eine mehrjährige erfolgreiche Lehr- oder
+Forschungstätigkeit und einen entsprechenden wissenschaftlichen oder beruflichen Leistungsausweis
+auszeichnen. Die Universitätsleitung legt die Anforderungen im Einzelnen fest. [Fassung vom 6. 2. 2008]
 
-den an der Universität tätigen Privatdozentinnen und Privatdozenten,
+2 Das Recht, den Titel zu führen, erlischt bei Aufgabe der Tätigkeit an der Universität. [Fassung vom 6. 2.
 
-b
+2008]
+3 ... [Aufgehoben am 6. 2. 2008]
 
-den an der Universität tätigen Lehrbeauftragten, die sich in besonderer Weise um Lehre und
-Forschung verdient gemacht haben.
+Art. 16a [Eingefügt am 6. 2. 2008]
+Assoziierte Professur
+1 Die Universitätsleitung kann auf Antrag der Fakultäten und der Konferenz der gesamtuniversitären
 
+Einheiten die assoziierte Professur den an der Universität hauptamtlich tätigen Privatdozentinnen und
+Privatdozenten erteilen. Voraussetzung ist eine Habilitation. Die Universitätsleitung legt die Anforderungen
+im Einzelnen fest.
 2 Das Recht, den Titel zu führen, erlischt bei Aufgabe der Tätigkeit an der Universität. Bei Aufgabe der
 
 Tätigkeit infolge Krankheit oder Invalidität und bei Rücktritt infolge Erreichens der gesetzlichen
 Altersgrenze darf der Titel weiterhin geführt werden.
-3 Die Umwandlung der Titularprofessur in eine Honorarprofessur bleibt vorbehalten.
+3 Die Umwandlung der assoziierten Professur in eine Honorar- oder Titularprofessur bleibt vorbehalten.
 
 Art. 17
 Honorarprofessur
@@ -218,11 +225,12 @@ Art. 18
 Ehrendoktorat
 1 Die Fakultäten können im Namen der Universität das Ehrendoktorat für hervorragende Leistungen in
 
-Wissenschaft oder Beruf oder in Würdigung eines ganzen Lebenswerks verleihen.
-2 Die Fakultäten verleihen das Ehrendoktorat in der Regel in einem Jahr nicht mehr als je einer
+Wissenschaft oder Beruf oder in Würdigung eines ganzen Lebenswerks verleihen. Dieses Recht steht
+auch der Universitätsleitung unter Bestätigung durch den Senat zu. [Fassung vom 6. 2. 2008]
+2 Die Fakultäten bzw. die Universitätsleitung [Fassung vom 6. 2. 2008] verleihen das Ehrendoktorat in der
 
-Persönlichkeit.
-3 Die übrigen Voraussetzungen regeln die Fakultäten im Fakultätsreglement.
+Regel in einem Jahr nicht mehr als je einer Persönlichkeit.
+3 Weitere Voraussetzungen können die Fakultäten im Fakultätsreglement regeln. [Fassung vom 6. 2. 2008]
 
 Art. 19
 Weitere Titel
@@ -251,6 +259,7 @@ gefälscht hat (Wissenschaftsbetrug).
 Tätigkeit eine schwere Straftat begangen hat.
 3. Evaluation
 Art. 21
+
 Grundsatz
 1 Die Universität überprüft regelmässig die Qualität von Lehre, Forschung und Dienstleistung.
 2 Zweck der Evaluation ist die Qualitätssicherung und die Qualitätsverbesserung der Aufgabenerfüllung.
@@ -312,6 +321,7 @@ Vertretung der Universität gegen aussen
 der Universitätsleitung schliesst namens der Universität Verträge und andere Vereinbarungen, namentlich
 Leistungsvereinbarungen, mit Dritten ab.
 Art. 26
+
 Fachspezifische Zusammenarbeit mit Dritten
 1. Allgemeines
 1 Die fachspezifische Zusammenarbeit der Universität mit Dritten ist Sache der Fakultäten, der Institute
@@ -322,7 +332,6 @@ Kommissionen und der interfakultären und gesamtuniversitären Einheiten.
 3 Die Universitätsleitung unterstützt die Fakultäten und die weiteren Organisationseinheiten bei der
 
 Wahrnehmung ihrer Interessen gegenüber Dritten.
-
 Art. 27
 2. Insbesondere mit den Universitätsspitälern
 1 Die Universitätsleitung sorgt dafür, dass die Interessen der Universität, insbesondere Lehre und
@@ -357,36 +366,31 @@ Art. 30
 1 Die Universität koordiniert das Bibliothekswesen.
 2 Sie schliesst mit der Stadt- und Universitätsbibliothek eine Leistungsvereinbarung ab.
 
-Art. 31
+Art. 31 [Fassung vom 6. 2. 2008]
 Collegium generale und Forum für Universität und Gesellschaft [Fassung vom 24. 10. 2007]
 1 Zur Förderung des fächerübergreifenden Dialogs und der Zusammenarbeit zwischen Universität und
 
-Gesellschaft verfügt die Universität über das Collegium generale und das Forum für Universität und
-Gesellschaft an der Universität Bern: [Fassung vom 24. 10. 2007]
-a
+Gesellschaft verfügt die Universität über das Collegium generale und über das Forum für Universität und
+Gesellschaft an der Universität Bern. Das Forum für Universität und Gesellschaft ist eine der Universität
+angegliederte eigenständige Einheit mit besonderem Auftrag gemäss Artikel 49 UniG [BSG 436.11].
+2 Das Collegium generale führt fächerübergreifende und allgemeinbildende Veranstaltungen für die
 
-Das Collegium generale führt fächerübergreifende und allgemeinbildende Veranstaltungen für die
 Angehörigen der Universität und für eine breitere Öffentlichkeit durch.
+3 Das Forum für Universität und Gesellschaft pflegt im Auftrag der Universität Bern den Dialog zwischen
 
-b
+Universität und Gesellschaft. Es stellt sich wissenschaftlichen und gesellschaftlichen Fragen mit dem Ziel
+eines wechselseitigen Austausches und der Verbesserung des gegenseitigen Verständnisses von
+Gesellschaft und Universität. Es führt zu diesem Zweck fächerübergreifende Projekte durch. Das Weitere
+regelt ein Reglement des Senats.
+4 Das Collegium generale und das Forum für Universität und Gesellschaft stimmen ihre Tätigkeiten
 
-Das Forum für Universität und Gesellschaft ist eine der Universität angegliederte eigenständige
-Einheit mit besonderem Auftrag gemäss Artikel 49 UniG. Es pflegt im Auftrag der Universität
-Bern den Dialog zwischen Universität und Gesellschaft. Das Forum für Universität und
-Gesellschaft stellt sich wissenschaftlichen und gesellschaftlichen Fragen mit dem Ziel eines
-wechselseitigen Austausches und der Verbesserung des gegenseitigen Verständnisses von
-Gesellschaft und Universität. Es führt zu diesem Zweck fächerübergreifende Projekte durch. Das
-Weitere regelt ein Reglement des Senats. [Fassung vom 24. 10. 2007]
+aufeinander ab.
 
-Das Collegium generale und das Forum für Universität und Gesellschaft [Fassung vom 24. 10. 2007]
-stimmen ihre Tätigkeiten aufeinander ab.
-2 ... [Aufgehoben am 12. 12. 2001]
-3 Die Fakultäten und die weiteren Organisationseinheiten sind gehalten, bei der Planung und
+5 Die Fakultäten und die weiteren Organisationseinheiten sind gehalten, bei der Planung und
 
 Durchführung von Veranstaltungen und Projekten des Collegium generale und des Forums für Universität
-und Gesellschaft [Fassung vom 24. 10. 2007] mitzuwirken.
+und Gesellschaft mitzuwirken.
 Art. 32
-
 Seniorenuniversität
 Die Universität unterstützt die Tätigkeit der Stiftung Seniorenuniversität und arbeitet mit dieser zusammen.
 Art. 33
@@ -456,7 +460,6 @@ Erfüllung ihrer Aufgaben notwendigen Informationen zur Verfügung. Eine Vertret
 Abteilung kann in allen gesamtuniversitären und fakultären Gremien mitwirken, die personelle oder andere,
 die Gleichstellung von Frau und Mann betreffende Entscheidungen vorbereiten oder treffen.
 2. Vereinigung der Studierenden (SUB)
-
 Art. 37
 Zugehörigkeit und Organisation
 1 Die immatrikulierten Studierenden bilden die Vereinigung der Studierenden an der Universität Bern
@@ -591,13 +594,13 @@ Lehrveranstaltungen vollständig verhindert sind, können von der Universitätsl
 2 Die Beurlaubung gilt jeweils für ein Semester und kann höchstens zweimal hintereinander, jedoch
 
 insgesamt nicht mehr als viermal bewilligt werden.
+
 3 Beurlaubte Studierende dürfen keine Lehrveranstaltungen besuchen, sind jedoch bei Vorliegen aller
 
 weiteren Voraussetzungen zum Ablegen von Zwischenprüfungen und zur Einreichung von schriftlichen
 Arbeiten berechtigt.
 Art. 49
 Exmatrikulation
-
 1 Die Exmatrikulation erfolgt auf eigenes Begehren oder von Amtes wegen.
 2 Von Amtes wegen wird exmatrikuliert,
 
@@ -671,6 +674,7 @@ Gestaltung von Formularen, Kontrollblatt, Immatrikulationsbelege, Testatheft und
 [Absätze 3–5 entsprechen den bisherigen Absätzen 1–3]
 
 2. Disziplin
+
 Art. 52
 1 Studierende, die gegen die Hausordnung oder bei Gelegenheit ihres Studiums gegen Verbote oder
 
@@ -729,6 +733,7 @@ Assistentinnen und Assistenten sowie der Studierenden
 
 Assistentinnen und Assistenten sowie die Studierenden sind grundsätzlich in allen universitären Gremien
 angemessen vertreten.
+
 2 Dabei gehören grossen Gremien mindestens je zwei Vertreterinnen oder Vertreter, kleinen mindestens
 
 je eine Vertreterin oder ein Vertreter an.
@@ -791,6 +796,7 @@ von diesem Grundsatz vorsehen.
 gesamtuniversitären Einheiten
 Art. 62
 Institute und Kliniken
+
 1 Die Fakultätsreglemente können die Mitwirkung und Mitbestimmung der Mitarbeiterinnen und Mitarbeiter
 
 und der Studierenden an den Instituten und Kliniken vorsehen (Institutskonferenz).
@@ -798,7 +804,6 @@ und der Studierenden an den Instituten und Kliniken vorsehen (Institutskonferenz
 
 Art. 63
 Interfakultäre und gesamtuniversitäre Einheiten
-
 1 Das für die Einheiten jeweils zuständige Organ kann die Mitwirkung und Mitbestimmung an den
 
 interfakultären und gesamtuniversitären Einheiten vorsehen. Es erlässt die notwendigen
@@ -897,7 +902,6 @@ i
 wählt die Delegierten in wissenschafts- und hochschulpolitische Gremien.
 
 2 Er erfüllt die weiteren Aufgaben, die ihm durch die Universitätsgesetzgebung übertragen sind.
-
 3 Der Senat kann der Universitätsleitung Aufträge erteilen.
 4 Der Senat kann Ausschüsse bilden.
 
@@ -1079,12 +1083,12 @@ Geschäftsordnung übertragene Aufgaben.
 Art. 71
 4. Akademische Direktorin oder akademischer Direktor und Verwaltungsdirektorin oder
 Verwaltungsdirektor
+
 Die akademische Direktorin oder der akademische Direktor und die Verwaltungsdirektorin oder der
 Verwaltungsdirektor leiten die akademische Direktion bzw. die Verwaltungsdirektion und erfüllen die ihnen
 durch die Geschäftsordnung oder die Rektorin oder den Rektor zugewiesenen Aufgaben.
 1.3 Kommissionen
 1.3.1 Ständige Kommissionen
-
 Art. 72
 Arten
 1 Es bestehen die folgenden Ständigen Kommissionen:
@@ -1222,6 +1226,7 @@ Departementen zusammengefasst werden. Die Fakultätsreglemente regeln deren Stel
 436.11] an Ständige Ausschüsse delegiert werden. Ständige Ausschüsse, die abschliessend
 
 Fakultätsgeschäfte behandeln, sind Organe der Universität.
+
 Art. 79
 Aufgaben
 1 Die Fakultäten erfüllen die ihnen von der Universitätsgesetzgebung, vom Senat und von der
@@ -1335,7 +1340,6 @@ die Anforderungen für die Verleihung von Diplomen, Lizentiaten und der Promotio
 Regelstudienzeiten für Vollzeitstudierende vor.
 Art. 83
 Studienpläne
-
 1 Die Fakultäten erlassen Studienpläne. Diese sind so aufeinander abzustimmen, dass
 
 Überschneidungen vermieden werden.
@@ -1388,6 +1392,7 @@ sinngemäss nach den Bestimmungen über die Mitwirkung und Mitbestimmung in den 
 Reglemente.
 3.2 Gesamtuniversitäre Einheiten
 Art. 88
+
 Allgemeines
 1 Der Senat kann zur Erfüllung wissenschaftlicher oder anderer Aufgaben der Universität
 
@@ -1397,7 +1402,6 @@ zugeordnet sind.
 2 Eine wissenschaftlich tätige gesamtuniversitäre Einheit wird einer Ständigen Kommission zugeordnet.
 
 Diese Kommission und ihre Vorsitzende oder ihr Vorsitzender sind Organe der Universität.
-
 3 Die wissenschaftlich tätige gesamtuniversitäre Einheit ist dem Institut gleichgestellt.
 4 Eine nicht wissenschaftlich tätige gesamtuniversitäre Einheit untersteht der Universitätsleitung. Sie kann
 
@@ -1482,7 +1486,6 @@ der Professur der Koordinationsstelle.
 3 Der Senat regelt das Weitere mit einem Reglement.
 
 Art. 92
-
 ... [Aufgehoben am 29. 6. 2005]
 4. Die Kantonale Konferenz der Lehrerinnen- und Lehrerbildung
 Art. 93
@@ -1531,6 +1534,7 @@ Interesse, können die Gebühren für die Benützung der universitären Infrastr
 oder erlassen werden.
 Art. 96
 2. Insbesondere im Bibliothekswesen
+
 1 Die Benützung der universitären Bibliotheken ist für Universitätsangehörige grundsätzlich unentgeltlich.
 2 Die Erhebung von Gebühren für besondere bibliothekarische Dienstleistungen bleibt vorbehalten. Die
 
@@ -1538,7 +1542,6 @@ zuständigen Organe erlassen Gebührentarife, die der Genehmigung durch die Zent
 Bibliothekskommission der Universität (ZEBU) unterliegen.
 VII. Rechtspflege
 Art. 97
-
 Regelung von Rechtsverhältnissen
 1 Die Regelung von Rechtsverhältnissen richtet sich nach den Vorschriften der kantonalen Gesetzgebung.
 2 Insbesondere sind die Ergebnisse von Vor-, Zwischen- und Schlussprüfungen in der Form der
@@ -1582,6 +1585,7 @@ Universität [BSG 436.11 vom 7. 2. 1954] die Mitwirkungs- und Mitbestimmungsrech
 Konferenz der Lehrerinnen- und Lehrerbildung wahr.
 Art. 104
 Inkrafttreten
+
 1 Das Universitätsstatut tritt unter Vorbehalt von Absatz 2 am 1. März 1998 in Kraft.
 2 Die Bestimmungen über die Gewährung von Forschungs- und Bildungsurlauben, das
 
@@ -1589,7 +1593,6 @@ Immatrikulationsverfahren und die Rekurskommission treten am 1. September 1998 i
 Bern, 26. November 1997
 Im Namen des Senats
 Der Rektor: Schäublin
-
 Vom Regierungsrat genehmigt am 17. 12. 1997
 Anhang
 17.12.1997 St
@@ -1616,3 +1619,10 @@ BAG 06–35, in Kraft am 1. 5. 2006
 BAG 07–14, in Kraft am 1. 2. 2007
 24.10.2007 St
 BAG 07–125, in Kraft am 1. 1. 2008
+6.2.2008 St
+BAG 08–20, in Kraft am 1. 3. 2008
+Übergangsbestimmung:
+Die bisherigen Inhaberinnen und Inhaber von Titularprofessuren, die hauptamtlich angestellt und habilitiert
+sind, erhalten per 1. März 2008 grundsätzlich anstelle der Titularprofessur die assoziierte Professur. Über
+Ausnahmen aus wichtigen Gründen entscheidet die Universitätsleitung.
+Die übrigen bisherigen Titularprofessorinnen und Titularprofessoren behalten ihren bisherigen Titel.
