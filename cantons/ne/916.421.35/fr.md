@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "916.421.35"
 title: "Règlement relatif aux émoluments en matière de lutte contre les épizooties et d’élimination des cadavres d’animaux"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/62981/fr"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/62984/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11978"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ relatif aux émoluments en matière de lutte contre les
 épizooties et d’élimination des cadavres d’animaux
 
 Etat au
-1er janvier 2007
+1er mars 2008
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur les épizooties (LFE), du 1er juillet 19661);
@@ -135,7 +135,8 @@ a) pour les exploitations au bénéfice de paiements directs: effectifs de
 référence retenus pour les paiements directs;
 b) pour les exploitations ne bénéficiant pas de paiements directs: effectifs au
 jour de référence défini par l'office des paiements directs;
-
+c) pour les apiculteurs: nombre de ruchers relevé en novembre de l'année
+précédente;
 5)
 6)
 7)
@@ -149,8 +150,6 @@ Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1er j
 Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1er janvier 2007
 
 916.421.35
-c) pour les apiculteurs: nombre de ruchers relevé en novembre de l'année
-précédente;
 d) pour les autres détenteurs: effectifs des animaux au premier janvier de
 chaque année.
 
@@ -206,6 +205,9 @@ l'émolument
 
 Art. 1310) Le montant global des émoluments est réparti entre les détenteurs
 de la manière suivante:
+a) les frais liés à la prévention et à la lutte contre les maladies des abeilles
+sont répartis entre les apiculteurs au prorata du nombre de ruchers que
+chacun possède;
 9)
 10)
 
@@ -215,9 +217,6 @@ Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1er j
 3
 
 916.421.35
-a) les frais liés à la prévention et à la lutte contre les maladies des abeilles
-sont répartis entre les apiculteurs au prorata du nombre de ruchers que
-chacun possède;
 b) pour les détenteurs pour lesquels le nombre d'animaux pris en
 considération est déterminé par le SCAV conformément à l'article 8,
 alinéa 4, les émoluments sont calculés en application de l'arrêté annuel du
@@ -280,6 +279,10 @@ les vingt jours à compter de leur notification.
 
 La réclamation est adressée au SCAV. Elle doit exposer clairement l'objet de
 la contestation, ainsi que les faits et les preuves à l'appui.
+3
+
+Le SCAV rend une décision sur réclamation qui peut faire l'objet d'un recours
+au Département de l'économie, puis auprès du Tribunal administratif.
 
 11)
 
@@ -288,17 +291,13 @@ Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1er j
 13)
 Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1er janvier 2007
 14)
-Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1er janvier 2007
+Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1er janvier 2007 et
+A du 18 février 2008 (FO 2008 N° 14)
 12)
 
 4
 
 916.421.35
-3
-
-Le SCAV rend une décision sur réclamation qui peut faire l'objet d'un recours
-dans un délai de vingt jours auprès du Département de l'économie, puis, dans
-un même délai, auprès du Tribunal administratif.
 4
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
