@@ -3,15 +3,42 @@ jurisdiction: "BL"
 number: "854.13"
 title: "Verordnung über die Pflegeheimliste"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/14135/de"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/14137/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3408"
 format: "pdf"
 ---
 
+1
+Erlasstitel
+
+Verordnung
+über die Pflegeheimliste
+
+SGS-Nr.
+
 854.13
 
-1
+GS-Nr.
+
+32.345
+
+Erlass-Datum
+
+5. Dezember 1995
+
+In Kraft seit
+
+1. Januar 1996
+
+Inkrafttreten der
+letzten Änderung
+
+1. März 2008
+
+Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
+
+854.13
 
 Verordnung
 über die Pflegeheimliste
@@ -47,11 +74,11 @@ GS 26.187, SGS 930
 SR 832.10, AS 1995 1328
 Fassung vom 16. Dezember 2003 (GS 34.1349), in Kraft seit 1. Januar 2004.
 
-76 - 1.1.2006
-
-854.13
+81 - 1.9.2008
 
 2
+
+854.13
 
 Anhang I1
 Alters- und Pflegeheime
@@ -62,17 +89,20 @@ APH zur Obesunne, Arlesheim
 APH Langmatten, Binningen
 Verein Pflegewohnung, Binningen
 APH zur Hard, Birsfelden
-Wohn- und Pflegeheim am Weiher, Bubendorf
+W ohn- und Pflegeheim am W eiher, Bubendorf
 Stiftung Eben-Ezer, Frenkendorf
 APH Schönthal, Füllinsdorf
 APH Bürgergemeinde, Gelterkinden
 APH Rosengarten, Laufen
+APH Rosengarten, Laufen – Standort Zentrum Passwang,
+Breitenbach
 APH Homburg, Läufelfingen
 APH Brunnmatt, Liestal
 APH Frenkenbündten, Liestal
 APH Hofmatt, Münchenstein
 APH zum Park, Muttenz
 APH Käppeli, Muttenz
+Pflegewohnungen Birshöhe, Muttenz
 APH zum Gritt, Niederdorf
 APH Drei Linden, Oberwil
 APH Johanneshaus, Oberwil
@@ -88,45 +118,28 @@ Total
 
 1
 
-Fassung vom 13. Dezember 2005 (GS 35.801), in Kraft seit 1. Januar 2005.
-
-Anzahl Betten
-110
-150
-28
-93
-103
-23
-129
-17
-36
-72
-70
-79
-40
-40
-135
-124
-112
-70
-106
-92
-31
-72
-113
-43
-58
-108
-79
-96
-57
-2'286
-
-854.13
+Fassung vom 19. Februar 2008 (GS 36.526), in Kraft seit 1. März 2006.
 
 3
 
+854.13
+
 Anhang II1
+Anzahl Betten
+110
+199
+28
+93
+103
+32
+121
+20
+36
+82
+73
+79
+30
+
 Kliniken / Spitäler / Kantonales Altersheim
 Kant. Psychiatrische Dienste, Liestal (Kantonale Psychiatrische Klinik und Kantonales Altersheim)
 Kantonsspital Liestal
@@ -135,16 +148,36 @@ Kantonsspital Laufen
 Hospiz im Park, Arlesheim
 Total
 
+54
+40
+137
+124
+114
+68
+10
+107
+100
+32
+72
+113
+43
+68
+134
+79
+139
+57
+2'497
+
 1
 
-Fassung vom 16. Dezember 2003 (GS 34.1349), in Kraft seit 1. Januar 2004.
+Fassung vom 19. Februar 2008 (GS 36.526), in Kraft seit 1. März 2006.
 
-76 - 1.1.2006
+81 - 1.9.2008
 
 Anzahl Betten
-110
+84
 13
 4
 4
 4
-135
+109
