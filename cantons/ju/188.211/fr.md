@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "188.211"
 title: "Règlement sur le stage et les examens d’avocat"
 lang: "fr"
-version: "2004-03-01"
-source: "https://www.lexfind.ch/tolv/48702/fr"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/48703/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9195"
 format: "pdf"
 ---
@@ -50,8 +50,8 @@ Elle désigne elle-même son vice-président.
 
 3
 
-Elle désigne un greffier du Tribunal cantonal qui fonctionne en qualité de
-secrétaire.
+Elle désigne un greffier ou un autre membre du personnel du Tribunal
+cantonal qui fonctionne en qualité de secrétaire.4)
 
 1
 
@@ -65,10 +65,11 @@ membres au moins est suffisante pour la validité de ses décisions. L’article
 est réservé.
 2
 
-Quand le nombre des membres disponibles de la commission est inférieur à
-cinq, le président ou le vice-président fait appel à des membres
+Quand le nombre des membres disponibles de la commission n'est pas
+suffisant, le président ou le vice-président fait appel à des membres
 extraordinaires qu’il désigne parmi les personnes éligibles en qualité de
-magistrat de l’ordre judiciaire.
+magistrat de l’ordre judiciaire.4)
+
 CHAPITRE III : Stage, examens, épreuves d’aptitude et entretiens de
 vérification
 SECTION 1 : Stage
@@ -82,6 +83,7 @@ concernant la profession d’avocat1).
 A son entrée en stage, le candidat fait la promesse solennelle devant le
 président du Tribunal cantonal. Il ne la fait pas à nouveau s’il est appelé, en
 cours de stage, à exercer une fonction de greffier en remplacement.
+
 Durée
 
 Art. 7 1 La durée du stage est de deux ans. Cette durée peut être prolongée
@@ -94,6 +96,7 @@ accomplissement d’une obligation légale sont admissibles et sont comptées
 dans la durée du stage à raison de quatre semaines au plus sur l’année. Les
 vacances auxquelles le stagiaire a droit ne sont pas considérées comme
 interruption du stage.
+
 3
 
 La commission des examens d’avocat peut réduire la durée minimale du
@@ -203,7 +206,6 @@ alinéa 3, de la loi concernant la profession d’avocat1).
 
 Le candidat dispose des textes légaux. Il peut en outre consulter les
 ouvrages et la jurisprudence mis à sa disposition par les examinateurs.
-
 Epreuves orales
 
 Art. 15 Le candidat subit quatre épreuves orales, d’une durée de trente
@@ -268,16 +270,15 @@ Cinq examinateurs sont désignés pour corriger chaque épreuve écrite, dont
 un est chargé de préparer le cas soumis au candidat et de faire une
 proposition de correction.
 
+Désistement
+
 3
 
 Deux examinateurs sont désignés pour chaque examen oral.
 
 4
 
-Une délégation composée de trois examinateurs au moins est désignée pour
-l’épreuve de plaidoirie.
-
-Désistement
+Cinq examinateurs sont désignés pour l’épreuve de plaidoirie.4)
 
 Art. 21 1 L’examinateur est tenu de se désister lorsque les conditions de
 l’article 39 du Code de procédure administrative2) sont réalisées.
@@ -285,9 +286,11 @@ l’article 39 du Code de procédure administrative2) sont réalisées.
 
 Il en va de même lorsque le candidat a accompli une partie de son stage à
 l’étude de l’examinateur.
+
 5
 
 188.211
+
 3
 
 La commission statue en cas de litige.
@@ -300,51 +303,53 @@ travaux écrits se font sous surveillance.
 Notes et
 évaluation
 
-Art. 23 1 L’appréciation des épreuves écrites et orales se fait au moyen des
-notes de 6 à 1, 6 étant la meilleure. Les fractions plus petites qu’un demi-point
-ne sont pas admises.
+Art. 23 1 Les épreuves écrites et orales, ainsi que l'épreuve de plaidoirie, sont
+évaluées au moyen des notes de 6 à 1, 6 étant la meilleure. Les fractions plus
+petites qu’un demi-point ne sont pas admises.4)
+
+Réussite de
+l'examen
+
 2
 
 Une épreuve est réussie si le candidat obtient au moins la note 4.
 
 3
 
-L'épreuve de plaidoirie fait l'objet d'une évaluation (excellent, bien, suffisant,
-insuffisant).
-Réussite de
-l'examen
+…5)
 
-Art. 24 1 Le candidat qui réussit la série des épreuves écrites peut se
-présenter aux épreuves orales. S’il réussit la série des épreuves orales, il peut
-se présenter à l’épreuve de plaidoirie.
+Art. 244) 1 Le candidat qui réussit la série des épreuves écrites peut se
+présenter aux épreuves orales et à l’épreuve de plaidoirie.
 2
 
-Une série est réussie si la moyenne des notes atteint 4 et pour autant que le
-candidat n’ait pas obtenu une note inférieure à 4 dans plus d’une épreuve ou
-qu’il n’ait pas obtenu une note inférieure à 2 dans une épreuve.
+La série des épreuves écrites est réussie si la moyenne des notes atteint 4
+et pour autant que le candidat n’ait pas obtenu une note inférieure à 4 dans
+plus d’une épreuve ou une note inférieure à 2 dans une épreuve.
 
 3
 
-L'épreuve de plaidoirie est réussie si le résultat de l'évaluation est au moins
-suffisant.
+L'examen est réussi si le candidat obtient aux quatre épreuves orales et à
+l'épreuve de plaidoirie une moyenne de 4 et pour autant que, dans ces cinq
+épreuves, il n'ait pas obtenu une note inférieure à 4 dans plus d'une épreuve
+ou une note inférieure à 2 dans une épreuve.
 
 Tentatives et
 échecs
 
-Art. 25 1 La série des épreuves écrites peut être passée trois fois. Celle des
-épreuves orales et l'épreuve de plaidoirie peuvent être passées deux fois.
+Art. 25 1 La série des épreuves écrites et celle composée des épreuves
+orales et de l'épreuve de plaidoirie peuvent être passées trois fois chacune.4)
 2
 
-Une série d’épreuves réussie est acquise, de même que toute épreuve
-écrite ou orale pour laquelle le candidat a obtenu une note qui n’est pas
-inférieure à 5.
+La série réussie des épreuves écrites est acquise, de même que toute
+épreuve écrite, orale ou l'épreuve de plaidoirie pour laquelle le candidat a
+obtenu une note qui n'est pas inférieure à 5.4)
+
 3
 
 Sous réserve des cas de force majeure sur lesquels la commission des
 examens statue, le candidat qui ne se présente pas à une série ou qui se
 retire après le début d’une série est réputé avoir échoué dans la série en
 cause; il doit répéter la série, sauf les épreuves acquises.
-
 4
 
 Le candidat qui influe ou essaie d’influer sur la note d’une épreuve écrite en
@@ -359,8 +364,8 @@ Certificat
 d'examen
 
 Art. 26 1 La commission des examens délivre au candidat un certificat
-mentionnant la note obtenue pour chaque épreuve et la moyenne de chaque
-série, ainsi que l'évaluation de la plaidoirie.
+mentionnant la note obtenue pour chaque épreuve et la moyenne de chacune
+des deux séries.4)
 2
 
 Le résultat de l’examen est consigné dans un procès-verbal qui est conservé
@@ -424,12 +429,12 @@ Entretien
 Art. 33 1 L’entretien, d’une durée maximale de deux heures, est conduit par
 une délégation de la commission composée de trois membres désignés par le
 président.
+2
+
 L’entretien vise à évaluer les compétences professionnelles (art. 32 LLCA3))
 du candidat. Celui-ci peut être questionné sur les matières qui font l’objet des
 épreuves de l’examen d’avocat. L’article 30, alinéa 3, est applicable par
 analogie.
-2
-
 CHAPITRE IV : Dispositions finales
 Abrogation du
 droit antérieur
@@ -450,9 +455,15 @@ Le premier greffier : Jean Moritz
 1)
 2)
 3)
+4)
+
+5)
 
 RSJU 188.11
 RSJU 175.1
 RS 935.61
+Nouvelle teneur selon le ch. l du règlement du 24 janvier 2008, en vigueur depuis le
+1er mars 2008
+Abrogé par le ch. l du règlement du 24 janvier 2008, en vigueur depuis le 1er mars 2008
 
 8
