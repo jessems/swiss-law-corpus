@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "916.120.11"
 title: "Arrêté sur l'organisation et le fonctionnement d'une commission de dégustation des vins d'appellation d'origine contrôlée (AOC)"
 lang: "fr"
-version: "2007-07-04"
-source: "https://www.lexfind.ch/tolv/62479/fr"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/62480/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11809"
 format: "pdf"
 ---
@@ -18,6 +18,9 @@ Arrêté
 sur l'organisation et le fonctionnement
 d'une commission de dégustation
 des vins d'appellation d'origine contrôlée (AOC)
+
+Etat au
+1er mars 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l’arrêté concernant les appellations des vins de Neuchâtel, du 4 juillet
@@ -168,10 +171,10 @@ cantonale par trois personnes au minimum.
 916.120.11
 Recours
 
-Art. 6 1Le responsable de l'entreprise dont un vin a été refusé,
+Art. 62) 1Le responsable de l'entreprise dont un vin a été refusé,
 éventuellement après avoir fait usage de la possibilité offerte à l'article 5,
-alinéa 5, du présent règlement, peut faire recours dans les vingt jours auprès
-du service de la consommation et des affaires vétérinaires.
+alinéa 5, du présent règlement, peut faire recours auprès du service de la
+consommation et des affaires vétérinaires.
 2
 
 Le service de la consommation et des affaires vétérinaires fait procéder à une
@@ -184,7 +187,7 @@ faire l'objet d'un recours auprès du Département de l'économie, puis du
 Tribunal administratif.
 4
 
-La loi sur la procédure et la juridiction administratives, du 27 juin 19792), est
+La loi sur la procédure et la juridiction administratives, du 27 juin 19793), est
 applicable.
 
 Financement
@@ -222,7 +225,9 @@ Il sera publié dans la Feuille officielle et inséré au Recueil de la législa
 neuchâteloise.
 
 2)
+3)
 
+Teneur selon A du 18 février 2008 (FO 2008 N° 14)
 RSN 152.130
 
 3
