@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordonnance générale du 7 décembre 1998 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2008-02-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20080205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20080205-fr-pdf-a.pdf"
+version: "2008-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20080301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20080301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 7 décembre 1998 (Etat le 5 février 2008)
+du 7 décembre 1998 (Etat le 1er mars 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2, 24, al. 1, 177 et 185, al. 3, de la loi du 29 avril 1998
@@ -987,9 +987,9 @@ sur les produits agricoles transformés (RO 2005 503), le ch. II al. 1 de l’O
 du 23 nov. 2005 (RO 2005 5539), le ch. I de l’O du 1er mars 2006 (RO 2006 889),
 le ch. II al. 1 de l’O du 9 juin 2006 (RO 2006 2507), le ch. II 11 de l’annexe 4 à l’O
 du 28 juin 2006 (RO 2006 2995), le ch. I al. 1 de l’O du 8 nov. 2006 (RO 2006 4845),
-le ch. II al. 1 de l’O du 16 mai 2007 (RO 2007 2327), le ch. I de l’O du DFE du
-20 sept. 2007 (RO 2007 4521), le ch. III al. 1 de l’O du 14 nov. 2007 (RO 2007 6225)
-et le ch. I de l’O de l’OFAG du 22 janv. 2008 (RO 2008 327).
+le ch. II al. 1 de l’O du 16 mai 2007 (RO 2007 2327), le ch. III al. 1 de l’O du
+14 nov. 2007 (RO 2007 6225), le ch. I de l’O de l’OFAG du 22 janv. 2008 (RO 2008 327)
+et le ch. I de l'O du DFE du 22 fév. 2008 (RO 2008 711).
 
 916.01
 
@@ -3947,31 +3947,34 @@ Numéro du tarif
 9033
 9034
 9038
+[1]
+
+34
 
 Droit de douane Texte complémentaire
 par 100 kg brut
 [1]
 (Fr.)
 
-40.00
-40.00
+37.00
+37.00
 18.70
 18.70
-40.00
-12.60
+37.00
+12.20
 61.00
-16.90
-35.20
-9.50
+16.20
+33.90
+9.30
 61.00
-35.20
-38.00
-18.80
-16.90
+33.90
+33.50
+15.00
+16.20
 18.70
 18.70
-23.50
-10.35
+20.50
+7.90
 10.00
 10.00
 
@@ -3990,10 +3993,8 @@ Pas de PGI exigé
 Pas de PGI exigé
 Pas de PGI exigé
 
-[1] Les droits de douane qui s’écartent du tarif général sont
+Les droits de douane qui s’écartent du tarif général sont
 imprimés en caractères italiques gras.
-
-34
 
 916.01
 
@@ -5626,7 +5627,7 @@ al. 1 de l’O du 9 juin 2006 (RO 2006 2507), le ch. II 11 de l’annexe 4 à l�
 du 16 mai 2007 (RO 2007 2327), le ch. I des O de l’OFAG du 14 juin 2007 (RO 2007
 2949), du 23 août 2007 (RO 2007 4131) le ch. I de l’O du DFE du 17 oct. 2007 (RO 2007
 4971) et le ch. III 2 de l’O du 27 juin 2007 (RO 2007 3417), le ch. III al. 1 de l’O du
-14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6225) et le ch. I de l'O du
+14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6225) et le ch. I de l’O du
 DFE du 29 janv. 2008 (RO 2008 331).
 
 916.01

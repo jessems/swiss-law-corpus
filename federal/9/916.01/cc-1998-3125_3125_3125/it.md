@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2008-02-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20080205/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20080205-it-pdf-a.pdf"
+version: "2008-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20080301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20080301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 7 dicembre 1998 (Stato 5 febbraio 2008)
+del 7 dicembre 1998 (Stato 1° marzo 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoverso 2, 24 capoverso 1, 177 e 185
@@ -948,9 +948,9 @@ i prodotti agricoli trasformati (RU 2005 503), dal n. II cpv. 1 dell’O del 23 
 (RU 2005 5539), dal n. I dell’O del 1° mar. 2006 (RU 2006 889), dal n. II cpv. 1 dell’O
 del 9 giu. 2006 (RU 2006 2507), dal n. II 11 dell’all. 4 all’O del 28 giu. 2006
 (RU 2006 2995), dal n. I dell’O dell’8 nov. 2006 (RU 2006 4845), dal n. II cpv. 1 dell’O
-del 16 mag. 2007 (RU 2007 2327), dal n. I dell’O del DFE del 20 set. 2007
-(RU 2007 4521), dal n. III cpv. 1 dell’O del 14 nov. 2007 (RU 2007 6225) e dal n. I
-dell’O dell’UFAG del 22 gen. 2008 (RU 2008 327).
+del 16 mag. 2007 (RU 2007 2327), dal n. III cpv. 1 dell’O del 14 nov. 2007 (RU 2007
+6225) dai n. I dell’O dell’UFAG del 22 gen. 2008 (RU 2008 327) e del DFE del
+22 feb. 2008 (RU 2008 711).
 
 15
 
@@ -3711,14 +3711,14 @@ Voce di tariffa
 
 ex
 
+2970
+2980
+9100
+
 Aliquota di dazio per
 100 kg lordi
 [1]
 (Fr.)
-
-2970
-2980
-9100
 
 0.50
 0.00
@@ -3736,23 +3736,11 @@ Cichorium intybus L. Partim
 17. Disciplinamento del mercato: zucchero
 Voce di tariffa
 
-Aliquota di dazio Testo complementare
-per 100 kg lordi
-[1]
-(Fr.)
-
 1701. 1100
 1200
 9110
 9991
 9999
-
-40.00
-40.00
-18.70
-18.70
-40.00
-
 1702. 3029
 3032
 3038
@@ -3769,43 +3757,54 @@ per 100 kg lordi
 9033
 9034
 9038
-
-12.60
-61.00
-16.90
-35.20
-9.50
-61.00
-35.20
-38.00
-18.80
-16.90
-18.70
-18.70
-23.50
-10.35
-10.00
-10.00
-
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-PGI non necessario
-
-[1] In corsivo e grassetto le aliquote di dazio che divergono
-dalla tariffa generale
+[1]
 
 32
+
+Aliquota di dazio Testo complementare
+per 100 kg lordi
+[1]
+(Fr.)
+
+37.00
+37.00
+18.70
+18.70
+37.00
+12.20
+61.00
+16.20
+33.90
+9.30
+61.00
+33.90
+33.50
+15.00
+16.20
+18.70
+18.70
+20.50
+7.90
+10.00
+10.00
+
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+PGI non necessario
+
+In corsivo e grassetto le aliquote di dazio che divergono
+dalla tariffa generale
 
 916.01
 
@@ -5448,7 +5447,7 @@ dell’O dell’8 nov. 2006 (RU 2006 4845), dal n. II cpv. 1 dell’O del 16 mag
 (RU 2007 2327), dai n. I delle O dell’UFAG del 14 giu. 2007 (RU 2007 2949),
 del 23 ago. 2007 (RU 2007 4131), dal n. I dell’O del DFE del 17 ott. 2007 (RU 2007
 4971), dal n. III 2 dell’O dell’UFAG del 27 giu. 2007 (RU 2007 3417), dal n. III cpv. 1
-dell’O del 14 nov. 2007 (RU 2007 6225) e dal n. I dell'O del DFE del 29 gen. 2008
+dell’O del 14 nov. 2007 (RU 2007 6225) e dal n. I dell’O del DFE del 29 gen. 2008
 (RU 2008 331).
 
 916.01
@@ -8990,8 +8989,6 @@ Voce di tariffa
 1210
 1910
 
-80
-
 Designazione della merce
 
 Agenti di apprettatura o di finitura e altri prodotti e preparazioni
@@ -9007,10 +9004,6 @@ Acidi grassi monocarbossilici industriali; oli acidi di raffinazione:
 – – – per l’alimentazione di animali
 – – altri (esclusi gli acidi grassi del tallolio):
 – – – per l’alimentazione di animali
-
-916.01
-
-Importazione di prodotti agricoli
 
 Allegato 4b69
 (art. 22e)
@@ -9046,15 +9039,14 @@ contingente
 
 69
 
+80
+
 Introdotto dal n. III cpv. 3 dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6225).
 
-81
+Importazione di prodotti agricoli
 
 916.01
-
-Agricoltura
-
 Allegato 570
 (art. 26)
 
@@ -9091,8 +9083,6 @@ Vino naturale bianco e rosso
 
 70
 
-82
-
 Quantitativo
 massimo
 
@@ -9120,9 +9110,11 @@ illimitato
 Nuovo testo giusta il n. III cpv. 2 dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6225).
 
+81
+
 916.01
 
-Importazione di prodotti agricoli
+Agricoltura
 
 Allegato 671
 (art. 26)
@@ -9162,6 +9154,8 @@ Vini naturali rossi e bianchi, importati da persone di età superiore ai
 
 71
 
+82
+
 complessivamente 3,5 kg
 comples- 1,0 kg
 sivamente
@@ -9180,11 +9174,9 @@ complessivamente 20,0 l
 
 Nuovo testo giusta il n. II cpv. 2 dell’O del 16 mag. 2007 (RU 2007 2327).
 
-83
-
 916.01
 
-Agricoltura
+Importazione di prodotti agricoli
 
 Allegato 772
 (art. 29)
@@ -9206,8 +9198,6 @@ h.
 
 72
 
-84
-
 Tassa per lotto di
 merci soggetto a
 imposizione in
@@ -9225,9 +9215,6 @@ sperma della specie bovina, come pure insaccati e prodotti simili,
 compresi carne secca, conserve di carne ecc.
 Vino bianco e rosso, vini dolci e succo d’uva
 
-Nuovo testo giusta il n. III cpv. 2 dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6225).
-
 5.–
 5.–
 5.–
@@ -9237,9 +9224,14 @@ Nuovo testo giusta il n. III cpv. 2 dell’O del 14 nov. 2007, in vigore dal 1°
 5.–
 3.–
 
+Nuovo testo giusta il n. III cpv. 2 dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6225).
+
+83
+
 916.01
 
-Importazione di prodotti agricoli
+Agricoltura
 
 Allegato 873
 (art. 1 cpv. 1)
@@ -9257,6 +9249,8 @@ ex 0105. 9400
 
 73
 
+84
+
 Designazione delle merci
 
 – di peso non eccedente 185 g:
@@ -9267,11 +9261,3 @@ Designazione delle merci
 
 Introdotto dal n. II cpv. 3 dell’O del 23 giu. 2004 (RU 2004 3055). Aggiornato dal n. II 11
 dell’all. 4 all’O del 28 giu. 2006 in vigore, dal 1° gen. 2007 (RU 2006 2995).
-
-85
-
-916.01
-
-86
-
-Agricoltura
