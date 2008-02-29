@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "451.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2007-03-01"
-source: "https://www.lexfind.ch/tolv/72847/de"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/72856/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14416"
 format: "pdf"
 ---
@@ -483,7 +483,7 @@ Art. 43.54
 deren Wohnung und ihrer unmittelbaren Umgebung wegweisen sowie die
 Rückkehr für zehn Tage verbieten.
 b) Information
-Art. 43bis.55
+Art. 43bis.55,56
 1 Die Polizei informiert die weggewiesene Person schriftlich:
 a) auf welchen räumlichen Bereich sich Wegweisung und Rückkehrverbot
 beziehen;
@@ -503,7 +503,7 @@ Wohnorts oder, bei Gefahr im Verzug, des Aufenthaltsorts der betroffenen
 Personen.
 
 c) Vollzug
-Art. 43ter.56
+Art. 43ter.57
 1 Die Polizei nimmt der weggewiesenen Person alle Schlüssel zur Wohnung
 ab.
 2
@@ -514,7 +514,7 @@ persönlichen Bedarfs mitzunehmen. Sie bezeichnet eine Zustelladresse.
 kontrollieren.
 
 d) Genehmigung
-Art. 43quater.57
+Art. 43quater.58,59
 1
 Die Polizei reicht dem Haftrichter innert 24 Stunden eine Abschrift der
 Verfügung zur Genehmigung ein. Der Haftrichter prüft die Verfügung
@@ -525,7 +525,7 @@ nicht erfüllt sind. Er begründet seinen Entscheid summarisch und eröffnet ihn
 den Betroffenen so bald als möglich, spätestens drei Tage nach der
 Wegweisung. Der Entscheid ist abschliessend.
 e) Verlängerung
-Art. 43quinquies. 58
+Art. 43quinquies. 60
 1 Hat die gefährdete Person innert sieben Tagen nach Wegweisung beim
 Zivilrichter um Anordnung von Schutzmassnahmen ersucht, verlängert sich
 das Rückkehrverbot bis zum Entscheid des Zivilrichters, längstens um zehn
@@ -587,38 +587,38 @@ zu einer zumutbaren Hilfeleistung verpflichten.
 2
 Der Staat oder die Gemeinde haftet ohne Rücksicht auf ein Verschulden
 ihrer Organe für den Schaden, den Private bei der Hilfeleistung erleiden. Die
-Vorschriften des Verantwortlichkeitsgesetzes59 werden sachgemäss
+Vorschriften des Verantwortlichkeitsgesetzes61 werden sachgemäss
 angewendet.
 Verhinderung strafbarer Handlungen
 a) Grundsatz
-Art. 50bis.60
+Art. 50bis.62
 1
-Der Vorsteher des zuständigen Departementes 61 kann den Post-, Telefonund Telegrafenverkehr einer Person überwachen lassen oder technische
+Der Vorsteher des zuständigen Departementes 63 kann den Post-, Telefonund Telegrafenverkehr einer Person überwachen lassen oder technische
 Überwachungsgeräte einsetzen, um ein Verbrechen oder Vergehen, dessen
 Schwere oder Eigenart den Eingriff rechtfertigt, zu verhindern, wenn
 bestimmte Tatsachen auf die Vorbereitung einer solchen Tat schliessen
 lassen.
-2 Art. 114 bis 114f des Gesetzes über die Strafrechtspflege 62 werden
+2 Art. 114 bis 114f des Gesetzes über die Strafrechtspflege 64 werden
 sachgemäss angewendet.
 b) Mitteilung
-Art. 50ter. 63
-1 Der Vorsteher des zuständigen Departementes 64 teilt dem Betroffenen nach
+Art. 50ter. 65
+1 Der Vorsteher des zuständigen Departementes 66 teilt dem Betroffenen nach
 Abschluss der Überwachung Grund und Dauer mit, wenn dadurch nicht
 wichtige öffentliche Interessen beeinträchtigt werden.
-2 Gegen die Überwachung kann bei der Regierung65 Rekurs erhoben werden.
+2 Gegen die Überwachung kann bei der Regierung67 Rekurs erhoben werden.
 Privatdetektive
 Art. 51.
 1
 Wer sich gewerbsmässig als Privatdetektiv betätigt, bedarf einer
-Bewilligung des zuständigen Departementes66.
+Bewilligung des zuständigen Departementes68.
 2 Die Bewilligung wird natürlichen Personen erteilt, die handlungsfähig sind
 und nach Vorleben und Ausbildung für eine einwandfreie Berufsausübung
 hinreichend Gewähr bieten.
 3 Die Bewilligung wird entzogen, wenn die Voraussetzungen zur Erteilung
 nicht mehr bestehen.
-4 Die Regierung 67 regelt die Einzelheiten durch Verordnung 68.
+4 Die Regierung 69 regelt die Einzelheiten durch Verordnung 70.
 Bewachungsunternehmen
-Art. 51bis.69
+Art. 51bis.71
 1
 Wer gewerbsmässig Bewachungsaufträge erfüllt oder andere Ordnungs- und
 Sicherheitsaufgaben ausübt, bedarf einer Bewilligung des Polizeikommandos.
@@ -636,49 +636,49 @@ Kostenersatz
 Art. 52.
 1 Wer polizeiliche Massnahmen verursacht, kann zum Ersatz der Kosten
 verpflichtet werden.
-2 Die Regierung 70 regelt durch Verordnung die Vergütung für Einsätze der
+2 Die Regierung 72 regelt durch Verordnung die Vergütung für Einsätze der
 Kantonspolizei, insbesondere für:
 a) den Ordnungsdienst bei privaten Veranstaltungen,
 b) den besonderen Schutz Privater,
 c) Tatbestandsaufnahme und Ermittlung im Strafverfahren,
 d) die Suche nach vermissten Personen.
 Gästekontrolle
-Art. 52bis.71
+Art. 52bis.73
 1
 In Beherbergungsbetrieben sind übernachtende Gäste zum vollständigen
 und wahrheitsgetreuen Ausfüllen des Hotelmeldescheins aufzufordern. Für
 Gästegruppen genügt die Teilnehmerliste des Veranstalters.
 2
-Hotelmeldeschein und Listen von Gästegruppen sind der Polizei zur
+Hotelmeldeschein und Listen von Gästegruppen sind während fünf Jahren
 
-Verfügung zu stellen.
+aufzubewahren und der Polizei auf Verlangen herauszugeben.
 
 V. Schlussbestimmungen
 Änderung bisherigen Rechts
 a) Verantwortlichkeitsgesetz
-Art. 53. 72
+Art. 53. 74
 b) Gesetz über die Verhütung und Bekämpfung des Alkoholmissbrauchs
-Art. 54. 73
+Art. 54. 75
 c) Einführungsgesetz zum Schweizerischen Strafgesetzbuch
-Art. 55. 74
+Art. 55. 76
 d) Gesetz über die Verwaltunsrechtspflege
-Art. 56. 75.
+Art. 56. 77.
 e) Gesetz über die Strafrechtspflege
-Art. 57. 76
+Art. 57. 78
 Aufhebung bisherigen Rechts
 Art. 58.
 1
 Es werden aufgehoben:
-a) das Gesetz über die Kantonspolizei vom 9. August 1954 77;
+a) das Gesetz über die Kantonspolizei vom 9. August 1954 79;
 b) Art. 52, 53, 55 bis 57, 133 und 163 des Organisationsgesetzes vom 29.
-Dezember 194778;
+Dezember 194780;
 Übergangsbestimmung
 Art. 59.
 1 Die im Kantonsgebiet tätigen Privatdetektive haben innert eines Jahres nach
 Vollzugsbeginn dieses Gesetzes eine Bewilligung einzuholen.
 Vollzugsbeginn
 Art. 60.
-1 Die Regierung 79 bestimmt den Vollzugsbeginn dieses Gesetzes.
+1 Die Regierung 81 bestimmt den Vollzugsbeginn dieses Gesetzes.
 
 1 nGS 15-69; nGS 29-22. Vom Grossen Rat erlassen am 27. Februar 1980;
 nach unbenützter Referendumsfrist rechtsgültig geworden am 10. April 1980;
@@ -695,7 +695,8 @@ vom 29. Juni 2004, nGS 39-117 (sGS 421.1); Abschnitt II Ziff. 1 der V über
 die Änderung des Gesundheitsgesetzes vom 6. Dezember 2005, nGS 41-5
 (sGS 311.110); Abschnitt II Ziff. 6 des III. Nachtrags zum StP vom
 21. November 2006, nGS 42-30 (sGS 962.1); Abschnitt II Ziff. 14 des
-V. Nachtrags zur VRP vom 23. Januar 2007, nGS 42-55 (sGS 951.1).
+V. Nachtrags zur VRP vom 23. Januar 2007, nGS 42-55 (sGS 951.1); IV.
+Nachtrag vom 22. Januar 2008, nGS 43-65.
 2 ABl 1979, 855.
 3 nGS 25-61 (sGS 111.1).
 4 Fassung gemäss NG.
@@ -713,8 +714,8 @@ V. Nachtrags zur VRP vom 23. Januar 2007, nGS 42-55 (sGS 951.1).
 16 Art. 47 ff. PV, sGS 451.11.
 17 Justiz- und Polizeidepartement; Art. 26 lit. d GeschR, sGS 141.3.
 18 Fassung gemäss NG.
-19 Fassung gemäss NG.
 
+19 Fassung gemäss NG.
 20 Fassung gemäss II. NG.
 21 Justiz- und Polizeidepartement; Art. 26 lit. d GeschR, sGS 141.3.
 22 Eingefügt durch Bevölkerungsschutzgesetz, sGS 421.1.
@@ -752,27 +753,37 @@ V. Nachtrags zur VRP vom 23. Januar 2007, nGS 42-55 (sGS 951.1).
 53 Justiz- und Polizeidepartement; Art. 26 lit. c GeschR, sGS 141.3.
 54 Fassung gemäss II. NG.
 55 Eingefügt durch II. NG.
-56 Eingefügt durch II. NG
-57 Eingefügt durch II. NG.
+56 Geändert durch Abschnitt II Ziffer 3 des IV. Nachtrags zum
+Gerichtsgesetz vom 2. Juni 2008, siehe Abstimmungsvorlage ABl 2008, 1745
+ff. Die ab 1. Juli 2008 angewendete Änderung ist aus publikationstechnischen
+Gründen in der elektronischen Fassung der Gesetzessammlung noch nicht
+nachgeführt!
+57 Eingefügt durch II. NG
 58 Eingefügt durch II. NG.
-59 sGS 161.1.
-60 Eingefügt durch III. NG zum StP.
-61 Justiz- und Polizeidepartement; Art. 26 lit. d GeschR, sGS 141.3.
-62 nGS 32-82 (sGS 962.1).
-63 Eingefügt III. NG zum StP.
-64 Justiz- und Polizeidepartement; Art. 26 lit. d GeschR, sGS 141.3.
-65 Fassung gemäss NG.
+59 Geändert durch Abschnitt II Ziffer 3 des IV. Nachtrags zum
+Gerichtsgesetz vom 2. Juni 2008, siehe Abstimmungsvorlage ABl 2008, 1745
+ff. Die ab 1. Juli 2008 angewendete Änderung ist aus publikationstechnischen
+Gründen in der elektronischen Fassung der Gesetzessammlung noch nicht
+nachgeführt!
+60 Eingefügt durch II. NG.
+61 sGS 161.1.
+62 Eingefügt durch III. NG zum StP.
+63 Justiz- und Polizeidepartement; Art. 26 lit. d GeschR, sGS 141.3.
+64 nGS 32-82 (sGS 962.1).
+65 Eingefügt III. NG zum StP.
 66 Justiz- und Polizeidepartement; Art. 26 lit. d GeschR, sGS 141.3.
 67 Fassung gemäss NG.
-68 Privatdetektivverordnung, sGS 451.13.
-69 Eingefügt durch III. Nachtrag.
-70 Fassung gemäss NG.
-71 Eingefügt durch GWG.
-72 Überholt durch II. NG zum VG,sGS 35-35 (sGS 161.1.
-73 Überholt durch Art. 15 lit. a des Suchtgesetzes, sGS 311.2.
-74 Überholt durch Art. 19 UeStG, sGS 962.1.
-75 Überholt durch III. NG zum VRP, nGS 31-27, (sGS 951.1
-76 Überholt durch Art. 346 StP, sGS 962.1.
-77 nGS 12-39 (sGS 451.1).
-78 nGS 16-52 (sGS 151.1).
-79 Fassung gemäss NG.
+68 Justiz- und Polizeidepartement; Art. 26 lit. d GeschR, sGS 141.3.
+69 Fassung gemäss NG.
+70 Privatdetektivverordnung, sGS 451.13.
+71 Eingefügt durch III. Nachtrag.
+72 Fassung gemäss NG.
+73 Fassung gemäss IV. Nachtrag.
+74 Überholt durch II. NG zum VG,sGS 35-35 (sGS 161.1.
+75 Überholt durch Art. 15 lit. a des Suchtgesetzes, sGS 311.2.
+76 Überholt durch Art. 19 UeStG, sGS 962.1.
+77 Überholt durch III. NG zum VRP, nGS 31-27, (sGS 951.1
+78 Überholt durch Art. 346 StP, sGS 962.1.
+79 nGS 12-39 (sGS 451.1).
+80 nGS 16-52 (sGS 151.1).
+81 Fassung gemäss NG.
