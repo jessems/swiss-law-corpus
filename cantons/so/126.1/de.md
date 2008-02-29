@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "126.1"
 title: "Gesetz über das Staatspersonal"
 lang: "de"
-version: "2007-05-25"
-source: "https://www.lexfind.ch/tolv/79400/de"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/79401/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15992"
 format: "pdf"
 ---
 
 126.1
 Gesetz über das Staatspersonal
-Vom 27. September 1992 (Stand 25. Mai 2007)
+Vom 27. September 1992 (Stand 1. März 2008)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 86 und 98 der Kantonsverfassung vom 8. Juni 1986
@@ -50,7 +50,7 @@ nicht besondere Vorschriften anwendbar sind, das Gesetz sinngemäss.
 Auf nebenamtliche staatliche Fachgremien findet das Gesetz Anwendung, soweit dies ausdrücklich bestimmt ist.
 6
 6
-Auf das Personal der Fachhochschule ist das Gesetz nicht anwendbar. )
+... )
 
 ________________
 1
@@ -76,7 +76,7 @@ BGS 125.12.
 Gesetz über die Kantonsschule Solothurn (BGS 414.111); Gesetz über die Berufsbildung und die Erwachsenenbildung (BGS 416.111).
 BGS 511.11.
 § 2 Absatz 3 Fassung vom 12. Mai 2004 Spitalgesetz.
-§ 2 Absatz 6 Fassung vom 8. November 2000.
+§ 2 Absatz 6 aufgehoben am 31. Oktober 2007 FHG.
 
 1
 
@@ -1307,7 +1307,8 @@ bis
 quater
 - 28. Juni 2006 am 1. Januar 2007; § 50
 am 1. Mai 2007;
-- 31. Januar 2007 am 25. Mai 2007.
+- 31. Januar 2007 am 25. Mai 2007;
+- 31. Oktober 2007 am 1. März 2008.
 
 19
 
