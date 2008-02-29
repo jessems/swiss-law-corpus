@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "351.1"
 title: "Arrêté concernant l'exécution facilitée des peines privatives de liberté de courte et de moyenne durée"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/62233/fr"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/62234/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11759"
 format: "pdf"
 ---
@@ -17,6 +17,9 @@ juin
 Arrêté
 concernant l'exécution facilitée des peines privatives
 de liberté de courte et de moyenne durée
+
+Etat au
+1er mars 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu le code pénal suisse (CP), du 21 décembre 19451);
@@ -68,10 +71,7 @@ journées séparées
 
 Art. 5 1Les peines privatives de liberté de quatre semaines au plus peuvent
 être exécutées sous forme de journées séparées (art. 79, al. 2, CP).
-2
 
-La peine est fractionnée en plusieurs périodes de détention et exécutée
-durant les jours de repos ou de vacances du détenu.
 FO 2007 No 42
 1)
 RS 311.0
@@ -81,6 +81,10 @@ RS 311.01
 1
 
 351.1
+2
+
+La peine est fractionnée en plusieurs périodes de détention et exécutée
+durant les jours de repos ou de vacances du détenu.
 3
 
 L'exécution par journées séparées devra s'effectuer sur une période de quatre
@@ -144,16 +148,15 @@ personne(s) mineure(s) dont elle est seule à s'occuper parce qu'elle forme une
 famille monoparentale ou parce que le conjoint exerce une activité externe au
 domicile durant la journée.
 
+2
+
+351.1
 CHAPITRE 3
 Procédure
 En général
 
-2
-
 Art. 12 1Toute demande d'exécution facilitée est examinée par l'office
 d'application des peines lors de l'audition de la personne condamnée.
-
-351.1
 2
 
 Si la demande est admise, l'office rend une décision désignant la forme
@@ -224,13 +227,13 @@ Paiement
 
 Art. 19 Le montant de la participation à payer, déterminé par la direction de
 l'établissement, doit être réglé au moment de l'entrée en détention:
+3
+
+351.1
 a) dans son intégralité pour une période de détention inférieure à 1 mois;
 b) au début de chaque mois pour une période de détention supérieure à
 1 mois.
 
-3
-
-351.1
 CHAPITRE 5
 Exécution
 Détention par
@@ -302,15 +305,14 @@ a) premier congé: maximum 24 heures;
 b) deuxième congé: maximum 36 heures;
 c) troisième congé: maximum 48 heures;
 d) dès le quatrième congé: maximum 54 heures.
-c) congés élargis
-
 4
+
+351.1
+c) congés élargis
 
 Art. 26 L'office d'application des peines peut accorder des congés
 hebdomadaires à la personne condamnée qui a réussi les quatre premières
 sorties, selon le barème suivant:
-
-351.1
 a) premier mois: maximum 72 heures;
 b) deuxième mois: maximum 86 heures;
 c) troisième mois: maximum 124 heures;
@@ -391,20 +393,20 @@ CHAPITRE 7
 Dispositions transitoires et finales
 Droit applicable
 
-Art. 31 1Toute décision prise en application des présentes dispositions,
+Art. 313) 1Toute décision prise en application des présentes dispositions,
 notamment celles d'octroi, de refus ou de révocation du régime d'exécution
 facilitée, doit être conforme à la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19793).
+administratives (LPJA), du 27 juin 19794).
 2
 
-Elle peut faire l'objet d'un recours, dans les 20 jours, au Département de la
-justice, de la sécurité et des finances.
+Elle peut faire l'objet d'un recours au Département de la justice, de la sécurité
+et des finances.
 Abrogation
 
 Art. 32 Le présent arrêté abroge l'arrêté concernant l'exécution facilitée des
-peines de courtes durées, du 1er juillet 19934), et la décision fixant le barème
+peines de courtes durées, du 1er juillet 19935), et la décision fixant le barème
 des prix de pension des peines privatives de liberté exécutées en régime de
-semi-détention ou par journées séparées, du 31 mai 20025).
+semi-détention ou par journées séparées, du 31 mai 20026).
 
 Entrée en vigueur
 
@@ -423,9 +425,11 @@ neuchâteloise.
 3)
 4)
 5)
+6)
 
 6
 
+Teneur selon A du 18 février 2008 (FO 2008 N° 14)
 RSN 152.130
 FO 1993 N° 51
 FO 2002 N° 41
