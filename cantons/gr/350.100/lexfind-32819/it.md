@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.100"
 title: "Verordnung über die Erhebung von Ordnungsbussen auf der Stelle"
 lang: "it"
-version: "1998-10-27"
-source: "https://www.lexfind.ch/tolv/189975/it"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/189977/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32819"
 format: "pdf"
 ---
@@ -35,64 +35,75 @@ Campo d'applicazione
 
 Vengono riscosse multe sul posto nei seguenti casi:
 1. 3
-per contravvenzioni alla legge federale sulla dimora e il domicilio degli stranieri 4
-
 2.
 
-–
-
-stranieri che notificano in ritardo l'arrivo alla polizia locale (art. 2 cpv. 1)
-
-fr. 20.–
-
-–
-
-stranieri non domiciliati che assumono impiego o cambiano posto senza il permesso della Polizia degli
-stranieri (art. 3 cpv. 3 della legge e art. 3 cpv. 5 della relativa ordinanza d'esecuzione del 1o marzo 1949 5 )
-fr. 40.–
-
-per contravvenzioni alla legge federale sui viaggiatori di commercio 6
+per contravvenzioni alla legge federale sulla dimora e il domicilio degli
+stranieri 4
 
 3.
 
 –
 
-viaggiatori che non portano con sè la tessera acquistata (art. 15 lett. b) 7
-
-–
-
-viaggiatori all'ingrosso che cercano ordinazioni senza essersi procurati la tessera di legittimazione (art. 15
-lett. a) 8 fr. 40.–
-
-fr. 20.–
-
-per contravvenzioni alle legge sulle professioni ambulanti e la polizia dei giochi e dei film 9
-
-4.
-
-–
-
-titolari di patenti valide che non le portano con sé (art. 5 della legge)
-
+stranieri che notificano in ritardo l'arrivo alla polizia locale (art.
+2 cpv. 1)
 fr. 20.–
 
 –
 
-persone che esercitano il commercio e l'industria ambulante senza patente (art. 1 della legge)
+stranieri non domiciliati che assumono impiego o cambiano
+posto senza il permesso della Polizia degli stranieri (art. 3
+cpv. 3 della legge e art. 3 cpv. 5 della relativa ordinanza
+d'esecuzione del 1o marzo 1949 5 )
 
 fr. 40.–
 
-10 per contravvenzioni alla legge sugli esercizi pubblici e gli alberghi del Cantone dei Grigioni (LEPA) 11 nonché alle
+per contravvenzioni alla legge federale sui viaggiatori di commercio 6
+–
+–
+
+4.
+
+viaggiatori che non portano con sè la tessera acquistata (art.
+15 lett. b) 7
+
+fr. 20.–
+
+viaggiatori all'ingrosso che cercano ordinazioni senza essersi
+procurati la tessera di legittimazione (art. 15 lett. a) 8
+fr. 40.–
+
+per contravvenzioni alle legge sulle professioni ambulanti e la polizia dei giochi e
+dei film 9
 
 5.
 
-sue disposizioni di attuazione cantonali 12 e comunali
+–
 
-Art.
+titolari di patenti valide che non le portano con sé (art. 5 della
+legge)
+fr. 20.–
 
 –
 
-per contravvenzioni alla disposizioni sull'ora di chiusura e sull'orario d'apertura e di chiusura dei ristoranti.
+persone che esercitano il commercio e l'industria ambulante
+senza patente (art. 1 della legge)
+
+fr. 40.–
+
+10 per contravvenzioni alla legge sugli esercizi pubblici e gli alberghi del Cantone
+
+dei Grigioni (LEPA) 11 nonché alle sue disposizioni di attuazione cantonali 12 e
+comunali
+–
+6.
+
+per contravvenzioni alla disposizioni sull'ora di chiusura e
+sull'orario d'apertura e di chiusura dei ristoranti.
+
+13 per contravvenzioni alla legge sull'igiene pubblica e alla relativa ordinanza;
+
+per contravvenzioni alla protezione dei non fumatori.
+Art.
 
 3
 
@@ -102,6 +113,7 @@ Procedura
 
 disposizione di legge, in cui sono da indicare le generalità del contravventore, la contravvenzione e il luogo e il tempo in
 cui è avvenuta nonché l'ufficio per cui viene riscossa la multa.
+
 2 Il duplicato della ricevuta e, se necessario, un relativo rapporto di polizia vanno spediti all'ufficio cantonale competente
 
 a giudicare la contravvenzione.
@@ -111,7 +123,7 @@ Art.
 
 Entrata in vigore
 
-La presente ordinanza entra in vigore il 1° gennaio 1975 e sostituisce quella del 4 dicembre 1972. 13
+La presente ordinanza entra in vigore il 1° gennaio 1975 e sostituisce quella del 4 dicembre 1972. 14
 Note finali
 1
 
@@ -162,5 +174,10 @@ CSC 945.100
 CSC 945.110
 
 13
+
+Introduzione giusta art. 20a n. 1 dell'ordinanza relativa alla legge sull'igiene pubblica, CSC 500.010; entrata in vigore il
+1° mar. 2008
+
+14
 
 RC 1972, 249

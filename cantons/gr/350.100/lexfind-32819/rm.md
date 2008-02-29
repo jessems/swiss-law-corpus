@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.100"
 title: "Verordnung über die Erhebung von Ordnungsbussen auf der Stelle"
 lang: "rm"
-version: "1998-10-27"
-source: "https://www.lexfind.ch/tolv/189975/rm"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/189977/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32819"
 format: "pdf"
 ---
@@ -41,63 +41,74 @@ Multas sin il lieu pon vegnir incassadas en ils suandants cas:
 
 2.
 
-en cas da surpassaments da la lescha federala davart la dimora ed il domicil dals esters 4
+en cas da surpassaments da la lescha federala davart la dimora ed
+il domicil dals esters 4
 –
-
-en cas ch'i na vegn betg s'annunzià a temp tar la polizia communala (art. 2 al. 1)
-
-fr.
-
-20.–
-
 –
-
-sch'ina persuna estra betg domiciliada entra en plazza u mida plazza senza ina permissiun da la polizia da
-persunas estras (art. 3 al. 3 da la lescha ed art. 3 al.5 da l'ordinaziun executiva dal cussegl federal dal 1.
-da mars 1949 5 ) fr. 40.–
-
-en cas da surpassaments da la lescha federala davart il commerzi dals cumiss 6
 
 3.
 
+en cas ch'i na vegn betg s'annunzià a temp tar la polizia
+communala (art. 2 al. 1)
+
+fr. 20.–
+
+sch'ina persuna estra betg domiciliada entra en plazza u
+mida plazza senza ina permissiun da la polizia da
+persunas estras (art. 3 al. 3 da la lescha ed art. 3 al.5 da
+l'ordinaziun executiva dal cussegl federal dal 1. da mars
+1949 5 )
+
+fr. 40.–
+
+en cas da surpassaments da la lescha federala davart il commerzi
+dals cumiss 6
 –
-
-en cas da betg avair cun sai il document da legitimaziun valaivel (art. 15 lit. b 7 )
-
 –
-
-en cas ch'i vegn lavurà sco viagiatura grossista u sco viagiatur grossist senza ina carta da legitimaziun
-professiunala valaivla (art. 15 lit. a 8 ) fr. 40.–
-
-fr.
-
-20.–
-
-en cas da surpassaments da la lescha davart il commerzi ambulant e la polizia da gieus e films 9
 
 4.
 
+en cas da betg avair cun sai il document da legitimaziun
+valaivel (art. 15 lit. b 7 )
+
+fr. 20.–
+
+en cas ch'i vegn lavurà sco viagiatura grossista u sco
+viagiatur grossist senza ina carta da legitimaziun
+professiunala valaivla (art. 15 lit. a 8 )
+
+fr. 40.–
+
+en cas da surpassaments da la lescha davart il commerzi
+ambulant e la polizia da gieus e films 9
 –
-
-en cas da betg avair cun sai il document da legitimaziun valaivel (art. 5 da la lescha)
-
 –
-
-en cas da pratitgar il commerzi ambulant senza ina permissiun (art. 1 da la lescha)
-
-fr.
-fr.
-
-20.–
-40.–
-
-10 En cas da surpassaments da la lescha d'ustaria per il chantun Grischun 11 sco er da las disposiziuns executivas
 
 5.
 
-chantunalas 12 e communalas;
-en cas da surpassaments da las disposiziuns davart l'ura da polizia e davart las uras d'avertura e da serrada da las
-ustarias.
+en cas da betg avair cun sai il document da legitimaziun
+valaivel (art. 5 da la lescha)
+
+fr. 20.–
+
+en cas da pratitgar il commerzi ambulant senza ina
+permissiun (art. 1 da la lescha)
+
+fr. 40.–
+
+10 en cas da surpassaments da la lescha d'ustaria per il chantun
+
+Grischun 11 sco er da las disposiziuns executivas chantunalas 12
+e communalas;
+per surpassaments da las disposiziuns davart l'ura da polizia e
+davart las uras d'avertura e da serrada da las ustarias;
+6.
+
+13 en cas da surpassaments da la lescha davart ils fatgs da
+
+sanadad sco er da l'ordinaziun respectiva;
+per surpassaments da la protecziun da nunfimadras e da
+nunfimaders.
 Art.
 
 3
@@ -118,7 +129,7 @@ Art.
 
 Entrada en vigur
 
-Questa ordinaziun entra en vigur il 1. da schaner 1975 e remplazza quella dals 4 da december 1972 13 .
+Questa ordinaziun entra en vigur il 1. da schaner 1975 e remplazza quella dals 4 da december 1972 14 .
 annotaziun finala
 1
 
@@ -159,7 +170,7 @@ questa lescha è vegnida abolida tras il CCG dals 19 d'october 2004, CUL 2005, F
 
 10
 
-integrà tenor CR dals 24 da mars 1980
+integraziun tenor CR dals 24 da mars 1980
 
 11
 
@@ -170,5 +181,10 @@ DG 945.100
 DG 945.110
 
 13
+
+integraziun tenor l'art. 20a cifra 1 da l'ordinaziun tar la lescha da sanadad, DG 500.010; entrà en vigur il 1. da mars
+2008
+
+14
 
 CUL 1972, 249
