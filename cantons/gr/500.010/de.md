@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.010"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "de"
-version: "2006-04-01"
-source: "https://www.lexfind.ch/tolv/45816/de"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/45819/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8558"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ Aufgaben
 1 Den im Bildungsbereich für die jeweilige Stufe zuständigen Ämtern obliegen die Gesundheitsförderung und Prävention
 
 im Schulbereich.
-2 Dem Sozialamt obliegt die Sekundär und Tertiärprävention im Bereich der Alkohol-, Drogen- und Spielsucht.
+2 Dem Sozialamt obliegt die Sekundär- und Tertiärprävention im Bereich der Alkohol-, Drogen- und Spielsucht.
 3 Das Gesundheitsamt ist für die Gesundheitsförderung und Prävention in allen übrigen Bereichen zuständig. Es
 
 koordiniert die bereichsübergreifenden Projekte.
@@ -65,12 +65,95 @@ c)
 
 die Beschriftung von firmeneigenen Fahrzeugen mit Firmen- oder Produktenamen.
 
-II.
+Art.
 
-Betriebsbewilligungen
+3a 3
+
+Raucherräume
+
+1 Die Fläche der Räume für Raucherinnen und Raucher darf höchstens einen Drittel der Fläche der öffentlich
+
+zugänglichen geschlossenen Räume betragen. Bei Gastwirtschaftsbetrieben ist die der Konsumation von Speisen oder
+Getränken dienende Fläche massgebend.
+2 Räume, bei denen zwei oder mehr der sie begrenzenden Flächen vollständig offen sind, gelten nicht als geschlossene
+
+Räume.
+3 Die Räume für Raucherinnen und Raucher müssen mit einem Piktogramm als solche gekennzeichnet werden.
+4 Die Räume für Raucherinnen und Raucher müssen so abgetrennt sein, dass die Nichtrauchenden durch den Rauch
+
+nicht beeinträchtigt werden.
+5 Der Zugang zu den Räumlichkeiten für Nichtraucherinnen und Nichtraucher darf nicht durch die Räume für
+
+Raucherinnen und Raucher führen.
+6 Die Überprüfung der Einhaltung dieser Vorgaben obliegt den Gemeinden.
 
 Art.
 
+3b 4
+
+Hanfanbau
+1. Grundsatz
+
+1 Zum Konsum als Betäubungsmittel geeignet sind alle Hanfsorten, deren Gehalt an Tetrahydrocannabinol (THC) zum
+
+Zeitpunkt der Ernte voraussichtlich 0,3 Prozent übersteigt.
+2 Das Gesundheitsamt ist berechtigt, zur Abklärung, ob der angebaute Hanf zum Konsum als Betäubungsmittel geeignet
+
+ist, Proben zu erheben.
+Art.
+
+3c 5
+
+2. Ausnahmen
+
+Der Anbau von Hanfsorten, welche zum Betäubungsmittelkonsum geeignet sind, kann auf Gesuch hin vom
+
+Gesundheitsamt unter Auflage ausreichender Sicherheitsvorkehrungen bewilligt werden, sofern die gesuchstellende
+Person oder Firma über eine entsprechende Ausnahmebewilligung des Bundesamtes für Gesundheit verfügt und die
+Anwendung des aus dem Hanf gewonnen zum Betäubungsmittelkonsum geeigneten Stoffs unter medizinischer
+Begleitung erfolgt.
+Art.
+
+3d 6
+
+3. Meldepflicht
+
+1 Personen, die 10 und mehr Hanfpflanzen anbauen, haben dies dem Amt für Landwirtschaft und Geoinformation zu
+
+melden. Die Meldung hat zu erfolgen, bevor die angebauten Pflanzen eine Höhe von 10 Zentimeter, berechnet vom
+Wurzelansatz bis zum Pflanzenspitz, erreicht haben.
+2 Die Meldung hat folgende Angaben zu umfassen:
+
+a)
+
+die anzubauende Sorte;
+
+b)
+
+die Herkunft des Saatgutes;
+
+c)
+
+die genaue Örtlichkeit und Grösse der Anbaufläche;
+
+d)
+
+die verantwortlichen Produzenten;
+
+e)
+
+den vorgesehenen Verwendungszweck;
+
+f)
+
+den Abnahmevertrag.
+
+3 Das Amt für Landwirtschaft und Geoinformation leitet die Meldung dem Gesundheitsamt weiter.
+
+II.
+Art.
+
+Betriebsbewilligungen
 4
 
 Voraussetzungen
@@ -108,10 +191,10 @@ Art.
 7
 
 Tätigkeitsgebiet
+
 1 Personen, die im Besitze einer Berufsausübungsbewilligung sind, haben sich bei der Ausübung ihres Berufes auf das
 
 der berufsspezifischen Aus- und Weiterbildung entsprechende Tätigkeitsgebiet zu beschränken.
-
 2 Wenn die Behandlung des Zustandes einer Person ihre berufsspezifischen Kenntnisse und Fähigkeiten übersteigt, sind
 
 sie verpflichtet, eine Person beizuziehen, die über die entsprechenden berufsspezifischen Kenntnisse und Fähigkeiten
@@ -121,6 +204,24 @@ verfügt.
 Art.
 
 BESTIMMUNGEN ZU EINZELNEN BERUFEN
+7a 7
+
+Arzneimittelabgabe durch Ärztinnen und Ärzte
+
+1 Die kleinste Originalpackung eines Arzneimittels darf für jede neu gestellte Hauptdiagnose einmal abgegeben werden.
+2 Die kleinste Originalpackung bestimmt sich nach dem Arzneimittelkompendium der Schweiz.
+
+Art.
+
+7b 8
+
+Notfalldienst der Apotheken
+
+Der kontinuierliche Notfalldienst ist gewährleistet, wenn eine Inhaberin beziehungsweise ein Inhaber eines
+eidgenössischen oder gesamtschweizerisch anerkannten Diploms als Apothekerin oder Apotheker rund um die Uhr
+telefonisch erreichbar und innert 20 Minuten in der Apotheke anwesend ist.
+Art.
+
 8
 
 Dentalhygieniker/Dentalhygienikerin;
@@ -213,7 +314,6 @@ jene der Fachbereiche Homöopathie und Traditionelle Chinesische Medizin.
 
 Arzneimitteln zu empfehlen. Sie beziehungsweise er hat die schriftliche Empfehlung von Arzneimitteln der
 Abgabekategorien C bis E als "Arzneimittelempfehlungen" zu kennzeichnen.
-
 Art.
 
 14
@@ -221,10 +321,11 @@ Art.
 4. Berufspflichten
 
 Der Naturheilpraktikerin beziehungsweise dem Naturheilpraktiker ist es untersagt:
+
 a)
 
 Blutentnahmen und Injektionen vorzunehmen oder anderweitige Praktiken anzuwenden, die Körperverletzungen
-und Blutungen zur Folge haben. Ausgenommen sind das blutige Schröpfen, das Baunscheldtieren und das
+und Blutungen zur Folge haben. Ausgenommen sind das blutige Schröpfen, das Baunscheidtieren und das
 Ansetzen von Blutegeln;
 
 b)
@@ -329,6 +430,7 @@ Naturheilkunde
 1. Befreiung von der Prüfung
 
 Personen, die vor dem In-Kraft-Treten dieser Verordnung gestützt auf die Reglemente oder Statuten des shp, der SBOTCM oder der SPAK von der Prüfung befreit wurden, wird die Bewilligung zur Berufsausübung ohne Erfüllung der
+
 Bewilligungsvoraussetzungen gemäss Artikel 11 erteilt.
 Art.
 
@@ -338,6 +440,28 @@ Art.
 
 Personen, die im Zeitpunkt des In-Kraft-Tretens dieser Verordnung die Akupunktur ausüben, haben bis zum 31. Juli
 2006 die Bewilligungsvoraussetzungen gemäss Artikel 11 litera b oder Artikel 19 zu erfüllen.
+20a 9
+
+Art.
+
+Änderung und Aufhebung von Erlassen
+
+Die nachstehenden Verordnungen werden wie folgt geändert beziehungsweise aufgehoben:
+1.
+
+Verordnung über die Erhebung von Ordnungsbussen auf der Stelle (BR 350.100)
+Art. 2 Ziff. 6
+6.
+
+Bei Übertretung des Gesetzes über das Gesundheitswesen sowie der zugehörigen Verordnung;
+für Übertretungen des Nichtraucherschutzes.
+
+2.
+
+Verordnung über die Meldepflicht für den Anbau von Hanf (cannabis sativa) und dessen Verwendung im
+Kanton Graubünden (BR 504.360)
+Aufgehoben
+
 Art.
 
 21
@@ -350,15 +474,15 @@ Inkrafttreten, Aufhebung bisherigen Rechts
 a)
 
 die Ausführungsbestimmungen zur Verordnung über die Ausübung von Berufen des Gesundheitswesens vom 26.
-August 1997 3 ;
+August 1997 10 ;
 
 b)
 
-die Verordnung über die Prüfung für Naturheilpraktiker vom 17. Dezember 1996 4 ;
+die Verordnung über die Prüfung für Naturheilpraktiker vom 17. Dezember 1996 11 ;
 
 c)
 
-die Verordnung über Stellvertreter und Assistenten von Medizinalpersonen vom 27. Oktober 1998 5 .
+die Verordnung über Stellvertreter und Assistenten von Medizinalpersonen vom 27. Oktober 1998 12 .
 
 Endnoten
 1
@@ -371,12 +495,40 @@ BR 500.000
 
 3
 
-AGS 1997, 3956; AGS 2001, KA 4209; AGS 2002, KA 786
+Einfügung gemäss RB vom 29. Januar 2008; am 1. März 2008 in Kraft getreten.
 
 4
 
-AGS 1996, 3786; AGS 2003, KA 3010
+Einfügung gemäss RB vom 29. Januar 2008; am 1. März 2008 in Kraft getreten.
 
 5
 
-AGS 1998, 4239;
+Einfügung gemäss RB vom 29. Januar 2008; am 1. März 2008 in Kraft getreten.
+
+6
+
+Einfügung gemäss RB vom 29. Januar 2008; am 1. März 2008 in Kraft getreten.
+
+7
+
+Einfügung gemäss RB vom 29. Januar 2008; am 1. März 2008 in Kraft getreten.
+
+8
+
+Einfügung gemäss RB vom 29. Januar 2008; am 1. März 2008 in Kraft getreten.
+
+9
+
+Einfügung gemäss RB vom 29. Januar 2008; am 1. März 2008 in Kraft getreten.
+
+10
+
+AGS 1997, 3956; AGS 2001, KA 4209; AGS 2002, KA 786
+
+11
+
+AGS 1996, 3786; AGS 2003, KA 3010
+
+12
+
+AGS 1998, 4239

@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.010"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "it"
-version: "2006-04-01"
-source: "https://www.lexfind.ch/tolv/45816/it"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/45819/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8558"
 format: "pdf"
 ---
@@ -66,12 +66,87 @@ c)
 
 l'iscrizione su veicoli che appartengono alla ditta di nomi di ditte o di prodotti.
 
-II.
+Art.
 
-Autorizzazioni d’esercizio
+3a 3
+
+Spazi per fumatori
+
+1 La superficie degli spazi per fumatori può ammontare al massimo a un terzo della superficie degli spazi chiusi
+
+accessibili al pubblico. Per gli esercizi pubblici è determinante la superficie destinata al consumo di pasti o bevande.
+2 Gli spazi delimitati da due o più superfici completamente aperte non sono considerati spazi chiusi.
+3 Gli spazi per i fumatori devono essere contrassegnati come tali con un pittogramma.
+4 Gli spazi per fumatori devono essere separati in modo tale che il fumo non rechi fastidio ai non fumatori.
+5 L'accesso agli spazi per non fumatori non deve passare attraverso gli spazi destinati ai fumatori.
+6 Il controllo del rispetto di queste prescrizioni spetta ai comuni.
 
 Art.
 
+3b 4
+
+Coltivazione di canapa
+1. Principio
+
+1 Si prestano al consumo quale sostanza stupefacente tutte le varietà di canapa il cui contenuto di tetraidrocannabinolo
+
+(THC) al momento del raccolto supera verosimilmente lo 0,3 percento.
+2 L'Ufficio dell'igiene pubblica ha la facoltà di prelevare campioni per appurare se la canapa coltivata si presta al
+
+consumo quale sostanza stupefacente.
+Art.
+
+3c 5
+
+2. Eccezioni
+
+Imponendo l'adozione di misure di sicurezza sufficienti, l'Ufficio dell'igiene pubblica può autorizzare la coltivazione di
+varietà di canapa che si prestano al consumo quale sostanza stupefacente, se la persona o la ditta richiedente dispone
+di una relativa autorizzazione d'eccezione dell'Ufficio federale della sanità pubblica e se la sostanza adatta al consumo
+quale stupefacente ottenuta dalla canapa viene utilizzata sotto controllo medico.
+
+Art.
+
+3d 6
+
+3. Obbligo di notifica
+
+1 Le persone che coltivano 10 e più piante di canapa devono comunicarlo all'Ufficio per l'agricoltura e la
+
+geoinformazione. La notifica deve avvenire prima che le piante coltivate abbiano raggiunto un'altezza di 10 centimetri,
+misurata dall'inserzione delle radici alla punta.
+2 La notifica deve includere le seguenti indicazioni:
+
+a)
+
+la varietà coltivata;
+
+b)
+
+la provenienza della semente;
+
+c)
+
+il luogo preciso e le dimensioni esatte della superficie coltivata;
+
+d)
+
+i produttori responsabili;
+
+e)
+
+il previsto scopo di utilizzo;
+
+f)
+
+il contratto di acquisto.
+
+3 L'Ufficio per l'agricoltura e la geoinformazione inoltra la notifica all'Ufficio dell'igiene pubblica.
+
+II.
+Art.
+
+Autorizzazioni d'esercizio
 4
 
 Presupposti
@@ -86,7 +161,7 @@ Qualità delle case per anziani e di cura e delle organizzazioni Spitex
 
 Gli enti responsabili di offerte per la cura e l'assistenza stazionarie di pazienti lungodegenti e persone anziane, nonché di
 servizi di cura e assistenza a domicilio sono tenuti a trasmettere all'Ufficio dell'igiene pubblica, unitamente alla domanda
-di rinnovo dell’autorizzazione d’esercizio, una dichiarazione relativa alla soddisfazione degli indicatori della qualità definiti
+di rinnovo dell'autorizzazione d'esercizio, una dichiarazione relativa alla soddisfazione degli indicatori della qualità definiti
 dal Dipartimento. La dichiarazione deve essere strutturata secondo le direttive del Dipartimento.
 III.
 
@@ -100,7 +175,7 @@ Art.
 
 6
 
-Presupposti per l’autorizzazione
+Presupposti per l'autorizzazione
 
 Il Dipartimento può concretizzare sotto forma di direttive i presupposti per l'autorizzazione all'esercizio di professioni
 dell'igiene pubblica.
@@ -109,12 +184,10 @@ Art.
 7
 
 Campo di attività
-
 1 Le persone che sono in possesso di un'autorizzazione all'esercizio della professione devono limitarsi, nell'esercizio
 
 della loro professione, al campo di attività corrispondente alla formazione e al perfezionamento professionale specifici
 per la professione.
-
 2 Se il trattamento dello stato di una persona supera le loro conoscenze e capacità professionali specifiche, sono tenute
 
 a chiamare a consulto una persona che dispone delle rispettive conoscenze e capacità professionali specifiche.
@@ -123,6 +196,25 @@ a chiamare a consulto una persona che dispone delle rispettive conoscenze e capa
 Art.
 
 DISPOSIZIONI RELATIVE ALLE SINGOLE PROFESSIONI
+7a 7
+
+Consegna di medicamenti da parte di medici
+
+1 Per ogni nuova diagnosi principale formulata può essere consegnata una volta la confezione originale più piccola di un
+
+medicamento.
+2 La confezione originale più piccola è determinata dal Compendio svizzero dei medicamenti.
+
+Art.
+
+7b 8
+
+Servizio di pronto soccorso delle farmacie
+
+Il servizio di pronto soccorso continuato è garantito se un titolare di un diploma di farmacista federale o riconosciuto in
+tutta la Svizzera è raggiungibile telefonicamente 24 ore su 24 e può essere presente in farmacia entro 20 minuti.
+Art.
+
 8
 
 Igienista dentale;
@@ -331,8 +423,29 @@ Art.
 2. Agopuntura
 
 Le persone che al momento dell'entrata in vigore della presente ordinanza esercitano l'agopuntura devono adempiere
-
 entro il 31 luglio 2006 ai presupposti per l'autorizzazione conformemente all'articolo 11 lettera b o all'articolo 19.
+Art.
+
+20a 9
+
+Modifica e abrogazione di atti normativi
+
+Le seguenti ordinanze vengono modificate, rispettivamente abrogate, come segue:
+1.
+
+Ordinanza concernente la riscossione di multe regolamentari sul posto (CSC 350.100)
+Art. 2 n. 6
+6.
+
+per contravvenzioni alla legge sull'igiene pubblica e alla relativa ordinanza;
+
+per contravvenzioni alla protezione dei non fumatori.
+2.
+
+Ordinanza sull'obbligo di notifica per la coltivazione della canapa (cannabis sativa) e la sua utilizzazione nel
+Cantone dei Grigioni (CSC 504.360)
+Abrogata
+
 Art.
 
 21
@@ -340,20 +453,20 @@ Art.
 Entrata in vigore, abrogazione del diritto previgente
 
 1 La presente ordinanza entra in vigore il 1° aprile 2006.
-2 A tale data sono abrogate:
+2 A tale data sono abrogati:
 
 a)
 
 le disposizioni di attuazione dell'ordinanza sull'esercizio di professioni dell'igiene pubblica (professioni non mediche)
-del 26 agosto 1997 3 ;
+del 26 agosto 1997 10 ;
 
 b)
 
-l'ordinanza sull'esame per terapeuti naturalisti del 17 dicembre 1996 4 ;
+l'ordinanza sull'esame per terapeuti naturalisti del 17 dicembre 1996 11 ;
 
 c)
 
-l'ordinanza sui supplenti e gli assistenti del personale sanitario del 27 ottobre 1998 5 .
+l'ordinanza sui supplenti e gli assistenti del personale sanitario del 27 ottobre 1998 12 .
 
 Note finali
 1
@@ -366,12 +479,40 @@ CSC 500.000
 
 3
 
-AGS 1997, 3956; AGS 2001, FUC 4209; AGS 2002, FUC 786
+Introduzione giusta DG del 29 gen. 2008; entrata in vigore il 1° mar. 2008
 
 4
 
-AGS 1996, 3786; AGS 2003, FUC 3010
+Introduzione giusta DG del 29 gen. 2008; entrata in vigore il 1° mar. 2008
 
 5
+
+Introduzione giusta DG del 29 gen. 2008; entrata in vigore il 1° mar. 2008
+
+6
+
+Introduzione giusta DG del 29 gen. 2008; entrata in vigore il 1° mar. 2008
+
+7
+
+Introduzione giusta DG del 29 gen. 2008; entrata in vigore il 1° mar. 2008
+
+8
+
+Introduzione giusta DG del 29 gen. 2008; entrata in vigore il 1° mar. 2008
+
+9
+
+Introduzione giusta DG del 29 gen. 2008; entrata in vigore il 1° mar. 2008
+
+10
+
+AGS 1997, 3956; AGS 2001, FUC 4209; AGS 2002, FUC 786
+
+11
+
+AGS 1996, 3786; AGS 2003, FUC 3010
+
+12
 
 AGS 1998, 4239
