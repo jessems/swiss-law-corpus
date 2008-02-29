@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Ordinanza del DFF del 27 gennaio 2005 sulle aliquote dei contributi all'esportazione dei prodotti agricoli di base"
 lang: "it"
-version: "2008-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20080201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20080201-it-pdf-a.pdf"
+version: "2008-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20080301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20080301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dei prodotti agricoli di base
 
 632.111.723.1
 
-del 27 gennaio 2005 (Stato 1° febbraio 2008)
+del 27 gennaio 2005 (Stato 1° marzo 2008)
 
 Il Dipartimento federale delle finanze,
 visti gli articoli 4 capoverso 1 e 6 capoversi 1 e 2 dell’ordinanza
@@ -191,8 +191,8 @@ BUT
 
 Aggiornato dai n. I delle O del DFF del 9 mag. 2005 (RU 2005 2255), del 28 set. 2006
 (RU 2006 4131), del 27 mar. 2007 (RU 2007 1303), del 14 mag. 2007 (RU 2007 2415),
-del 31 lug. 2007 (RU 2007 3779), del 27 set. 2007 (RU 2007 4647) e del 31 gen. 2008
-(RU 2008 439).
+del 31 lug. 2007 (RU 2007 3779), del 27 set. 2007 (RU 2007 4647), del 31 gen. 2008
+(RU 2008 439) e del 29 feb. 2008 (RU 2008 689).
 RS 632.10, All.
 N. 1 dell’all. all’O del DFE del 7 dic. 1998 concernente l’importo degli aiuti per i latticini
 e le prescrizioni relative all’importazione di latte intero in polvere (RS 916.350.21).
@@ -396,8 +396,7 @@ ex
 2919
 ex
 3089
-1701. 1100
-1200
+1701. 1200
 9999
 1702. 1100/1900
 2010
@@ -411,6 +410,7 @@ ex
 4021
 4029
 6010
+6021
 ex
 
 4
@@ -432,7 +432,7 @@ verso altri Paesi
 35.45b
 35.45b
 35.45b
-28.80b
+28.80
 0
 0
 0
@@ -460,21 +460,21 @@ verso altri Paesi
 40.90
 40.90
 28.80
-40.40c
-40.40c
-40.20c
+37.37c
+37.19c
 14.65c, d
 18.89c
 0.00
-13.86c
+13.42c
 61.61c
-17.07c
-38.72c
-10.45c
+16.36c
+37.29c
+10.23c
 61.61c
 53.55c
-38.72c
+37.29c
 18.89c
+53.55c
 
 632.111.723.1
 
@@ -486,7 +486,6 @@ Aliquota (fr./100 kg)
 Per le esportazioni verso
 gli Stati membri dell’UE
 
-6021
 6028
 9019
 9022
@@ -516,20 +515,18 @@ gli Stati membri dell’UE
 0
 0
 0
-0
 
 Per le esportazioni
 verso altri Paesi
 
-53.55c
 11.00c
-38.38c
-18.99c
-17.07c
+33.84c
+15.15c
+16.36c
 18.89c
 53.55c
-25.85c
-11.39c
+22.55c
+8.69c
 11.00c
 11.00c
 53.55c
@@ -547,8 +544,8 @@ d
 Per la fabbricazione di prodotti della voce di tariffa 2103.9000 1.05
 L’aliquota dei contributi all’esportazione corrisponde alla
 differenza di prezzi Svizzera – UE per farina di grano tenero
-giusta il Prot. n. 2 del 22 lug. 1972 riguardante taluni prodotti
-agricoli trasformati (RS 0.632.401.2).
+giusta il Prot. n. 2 riguardante taluni prodotti agricoli
+trasformati (RS 0.632.401.2).
 Per le merci importate a un’aliquota di dazio ridotta fa stato
 tale aliquota.
 Allo stato di sciroppo

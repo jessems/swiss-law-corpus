@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Verordnung des EFD vom 27. Januar 2005 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe"
 lang: "de"
-version: "2008-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20080201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20080201-de-pdf-a.pdf"
+version: "2008-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20080301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20080301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ für landwirtschaftliche Grundstoffe
 
 632.111.723.1
 
-vom 27. Januar 2005 (Stand am 1. Februar 2008)
+vom 27. Januar 2005 (Stand am 1. März 2008)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 4 Absatz 1 und 6 Absätze 1 und 2 der Ausfuhrbeitragsverordnung vom 22. Dezember 20041
@@ -186,9 +186,9 @@ EU
 2
 
 Bereinigt gemäss Ziff. I der V des EFD vom 9. Mai 2005 (AS 2005 2255), 28. Sept. 2006
-(AS 2006 4131), 27. März 2007 (AS 2007 1303), 14. Mai 2007 (AS 2007 2415),
-31. Juli 2007 (AS 2007 3779), 27. Sept. 2007 (AS 2007 4647) und 31. Jan. 2008
-(AS 2008 439).
+(AS 2006 4131), 27. März 2007 (AS 2007 1303), 14. Mai 2007 (AS 2007 2415), 31. Juli
+2007 (AS 2007 3779), 27. Sept. 2007 (AS 2007 4647), 31. Jan. 2008 (AS 2008 439) und
+29. Febr. 2008 (AS 2008 689).
 SR 632.10 Anhang
 Ziff. 1 des Anhangs zur V des EVD vom 7. Dez. 1998 über die Höhe der Beihilfen für
 Milchprodukte und Vorschriften für die Einfuhr von Vollmilchpulver (SR 916.350.21).
@@ -389,8 +389,7 @@ ex
 2919
 ex
 3089
-1701. 1100
-1200
+1701. 1200
 9999
 1702. 1100/1900
 2010
@@ -408,6 +407,7 @@ ex
 6028
 9019
 9022
+9023
 ex
 
 4
@@ -461,25 +461,25 @@ nach anderen Ländern
 40.90
 40.90
 28.80
-40.40c
-40.40c
-40.20c
+37.37c
+37.19c
 14.65c, d
 18.89c
 0.00
-13.86c
+13.42c
 61.61c
-17.07c
-38.72c
-10.45c
+16.36c
+37.29c
+10.23c
 61.61c
 53.55c
-38.72c
+37.29c
 18.89c
 53.55c
 11.00c
-38.38c
-18.99c
+33.84c
+15.15c
+16.36c
 
 632.111.723.1
 
@@ -491,7 +491,6 @@ Ansatz in Fr. je 100 kg
 Für Ausfuhren
 nach EU-Mitgliedstaaten
 
-9023
 9028
 9031
 9032
@@ -513,16 +512,14 @@ nach EU-Mitgliedstaaten
 0
 0
 0
-0
 
 Für Ausfuhren
 nach anderen Ländern
 
-17.07c
 18.89c
 53.55c
-25.85c
-11.39c
+25.55c
+8.69c
 11.00c
 11.00c
 53.55c
