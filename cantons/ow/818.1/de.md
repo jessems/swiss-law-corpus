@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "818.1"
 title: "Einführungsgesetz zum Tierseuchengesetz"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/68168/de"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/68169/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13293"
 format: "pdf"
 ---
@@ -318,14 +318,14 @@ Kosten der Entsorgung (Art. 22 VETA).
 Jede Einwohnergemeinde trägt die Kosten für den Bau und Unterhalt der
 Gemeindesammelstelle und beteiligt sich an den Aufwendungen des
 Gemeindeverbandes nach Massgabe der Wohnbevölkerung.
+3
+
+Die Einwohnergemeinde bzw. der Gemeindeverband:
 
 Einführungsgesetz zum Tierseuchengesetz
 
 818.1
 
-3
-
-Die Einwohnergemeinde bzw. der Gemeindeverband:
 a. trägt die jährlich von der Menge abhängigen Entsorgungskosten
 (Transport und Vernichtung) der gefährlichen tierischen Abfälle;
 b. kann auf die Überwälzung der Entsorgungskosten auf den Inhaber oder
@@ -373,6 +373,7 @@ Art. 22
 Seuchenbekämpfung
 
 1
+
 Im Seuchenfall sind erkrankte und verdächtige Tiere nach Anordnung des
 Kantonstierarztes oder der Kantonstierärztin zu behandeln, zu schlachten
 oder zu töten und unschädlich zu beseitigen.
@@ -595,8 +596,7 @@ Für die Beitragsleistung ist das Ergebnis der alljährlichen Viehzählung
 massgebend.
 4
 
-Die Beiträge der Tiereigentümer und Tiereigentümerinnen können mit den
-landwirtschaftlichen Direktzahlungen verrechnet werden.
+...15
 
 VI. Gebühren, Rechtsschutz und Strafbestimmungen
 Art. 32
@@ -604,11 +604,12 @@ Art. 32
 Gebühren
 
 1
+
 Die Vollzugsorgane erheben für ihre Tätigkeit Gebühren bis zu Fr. 2 000.–.
 Vorbehalten bleiben bundesrechtliche Gebührenansätze.
 2
-Der Regierungsrat regelt die Gebühren im Einzelnen in Ausführungsbestimmungen.
 
+Der Regierungsrat regelt die Gebühren im Einzelnen in Ausführungsbestimmungen.
 Art. 33
 
 Aufschiebende Wirkung
@@ -630,6 +631,7 @@ nach
 den
 Strafbestimmungen der Tierseuchengesetzgebung bestraft.
 2
+
 Widerhandlungen gegen die Bestimmungen der Tierseuchengesetzgebung
 sind von den seuchenpolizeilichen Organen dem Kantonstierarzt oder der
 Kantonstierärztin zu melden.
@@ -641,28 +643,28 @@ Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
 a. das Einführungsgesetz zum eidgenössischen Tierseuchengesetz vom
-14. September 196915,
+14. September 196916,
 b. die Ausführungsbestimmungen über die Ausübung des Viehhandels vom
-5. Januar 194416,
+5. Januar 194417,
 c. der Kantonsratsbeschluss betreffend Entnahme aus dem Fonds für
 Viehversicherung
 zur
 Finanzierung
 des
-RindertuberkuloseBekämpfungsverfahrens vom 17. Juni 194817,
+RindertuberkuloseBekämpfungsverfahrens vom 17. Juni 194818,
 d. die Verordnung über die Gebühren im Tierverkehr sowie über die
 Leistungen und Entschädigungen aus der Tierseuchenkasse vom
-25. November 198218,
+25. November 198219,
 e. der Regierungsratsbeschluss über die Verwendung von Abfallfutter für
-Schweine vom 9. Februar 197019,
+Schweine vom 9. Februar 197020,
 f. der Regierungsratsbeschluss über besondere Massnahmen zur
-Bekämpfung der Tollwut vom 21. Mai 196820,
-g. die Ausführungsbestimmungen über die Bekämpfung der IBR-IPVRinderseuche vom 5. April 198321.
+Bekämpfung der Tollwut vom 21. Mai 196821,
+g. die Ausführungsbestimmungen über die Bekämpfung der IBR-IPVRinderseuche vom 5. April 198322.
 Art. 36
 
 Fonds für Viehversicherung
 
-Der Fonds für Viehversicherung22 wird aufgelöst. Ein Ertrag fällt in die
+Der Fonds für Viehversicherung23 wird aufgelöst. Ein Ertrag fällt in die
 Tierseuchenkasse.
 
 Einführungsgesetz zum Tierseuchengesetz
@@ -673,11 +675,11 @@ Art. 37
 
 Änderung bisherigen Rechts
 
-Art. 13 der Ausführungsbestimmungen zum eidgenössischen Tierschutzgesetz vom 12. Juni 198423 wird wie folgt geändert:
+Art. 13 der Ausführungsbestimmungen zum eidgenössischen Tierschutzgesetz vom 12. Juni 198424 wird wie folgt geändert:
 a. die Gebühren für Verfügungen, Bewilligungen, Genehmigungen und
 andere Verrichtungen in Ausführung der eidgenössischen Tierschutzgesetzgebung richten sich nach den Ausführungsbestimmungen über die
-Entschädigungen und Gebühren im Veterinärwesen24;
-b. ergänzend ist die Gebührenordnung für die Staatsverwaltung25
+Entschädigungen und Gebühren im Veterinärwesen25;
+b. ergänzend ist die Gebührenordnung für die Staatsverwaltung26
 anwendbar.
 Art. 38
 
@@ -685,14 +687,14 @@ Inkrafttreten
 
 1
 
-Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.26 Es
+Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.27 Es
 unterliegt dem fakultativen Referendum.
 
 2
 
 Dieses Gesetz ist dem Eidgenössischen Volkswirtschaftsdepartement, dem
 Bundesamt für Veterinärwesen und dem Vorort des Viehhandelskonkordats
-zur Kenntnis zu bringen27.
+zur Kenntnis zu bringen28.
 
 1
 
@@ -712,8 +714,8 @@ zur Kenntnis zu bringen27.
 15
 16
 17
-
 18
+
 19
 20
 21
@@ -723,12 +725,16 @@ zur Kenntnis zu bringen27.
 25
 26
 27
+28
 
 LB XXV, 295; geändert durch Anhang zum Kantonsratsbeschluss über einen Nachtrag
 zum Konkordat betreffend das Laboratorium der Urkantone (Veterinärdienst) vom
-27. November 2003, in Kraft seit 1. Januar 2004 (ABl 2003, 1421), und das Gesetz
-über die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom
-15. März 2007, in Kraft seit 1. August 2007 (ABl 2007, 420)
+27. November 2003, in Kraft seit 1. Januar 2004 (ABl 2003, 1421), das Gesetz über die
+Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März
+2007, in Kraft seit 1. August 2007 (ABl 2007, 420), und das Einführungsgesetz zum
+Bundesgesetz über die Landwirtschaft sowie zum bäuerlichen Boden- und Pachtrecht
+(kantonales Landwirtschaftsgesetz) vom 25. Januar 2008, in Kraft seit 1. März 2008
+(ABl 2008, 154)
 SR 916.40
 SR 916.401
 SR 916.441.22
@@ -746,6 +752,8 @@ Aufgehoben durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 14.)
 SR 916.441.22
 Geändert durch Anhang zum KRB über einen Nachtrag zum Konkordat betreffend das
 Laboratorium der Urkantone vom 27. November 2003
+Aufgehoben durch Art. 28 des kantonalen Landwirtschaftsgesetzes vom 25. Januar
+2008
 LB XII, 173, XVII, 78, XVIII, 162
 LB VIII, 21
 LB VIII, 242
