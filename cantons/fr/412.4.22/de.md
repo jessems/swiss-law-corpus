@@ -1,509 +1,622 @@
 ---
 jurisdiction: "FR"
 number: "412.4.22"
-title: "Reglement über das Mittelschuldiplom der Kantonalen Diplommittelschule"
+title: "Reglement über die Abschlussprüfungen an Fachmittelschulen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/25239/de"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/25240/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5605"
 format: "pdf"
 ---
 
 412.4.22
 Reglement
-vom 17. Januar 1989
+vom 10. Juni 2008
 
-über das Mittelschuldiplom der Kantonalen
-Diplommittelschule
+über die Abschlussprüfungen an Fachmittelschulen
+(FMSPR)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf die Richtlinien für die Anerkennung der Diplome von
-Diplommittelschulen (RAD) vom 11. Juni 1987 der Schweizerischen
-Konferenz der kantonalen Erziehungsdirektoren (EDK);
-gestützt auf das Gesetz vom 14. Februar 1951 über den Mittelschul- und
-Sekundarunterricht;
-gestützt auf den Beschluss vom 28. Oktober 1986 betreffend die Kantonale
-Diplommittelschule;
-auf Antrag der Direktion für Erziehung und kulturelle Angelegenheiten,
+gestützt auf das Gesetz vom 11. April 1991 über den Mittelschulunterricht
+(MSG);
+gestützt auf das Reglement vom 27. Juni 1995 über den
+Mittelschulunterricht (MSR);
+gestützt auf das Reglement der Schweizerischen Konferenz der kantonalen
+Erziehungsdirektoren (EDK) vom 12. Juni 2003 über die Anerkennung der
+Abschlüsse von Fachmittelschulen;
+auf Antrag der Direktion für Erziehung, Kultur und Sport,
 
 beschliesst:
-I. Allgemeine Bestimmungen
+1. Zweck
 Art. 1
-Abschlussprüfungen
-Dieses Reglement bezweckt, an der Kantonalen Diplommittelschule (im
-folgenden: KDMS) Abschlussprüfungen durchzuführen, die es
-ermöglichen, ein Mittelschuldiplom zu verleihen.
-II. Organisation
+1 Dieses Reglement regelt die Bedingungen der Prüfungen und der
+Erlangung des Fachmittelschulausweises (FMS-Ausweis);
+2 Der FMS-Ausweis wird von der Fachmittelschule Freiburg (FMSF),
+ehemals Kantonale Diplommittelschule (KDMS), und der FMS-Abteilung
+des Kollegiums des Südens in Bulle ausgestellt.
+2. Organisation
 Art. 2
-Prüfungskommission, Präsident
-1 Es wird eine Prüfungskommission gebildet, deren Präsident von der
-Direktion für Erziehung, Kultur und Sport (die Direktion) ernannt wird.
-2 Der Präsident der Prüfungskommission ist für die Bildung der
-Kommission und für die Durchführung der Abschlussprüfungen
-verantwortlich.
+
+Prüfungskommission
+a) Bildung. Befugnisse der Präsidentin oder des Präsidenten
+1 In der FMSF und in der FMS-Abteilung des Kollegiums des Südens wird
+je eine Prüfungskommission gebildet, deren Präsidentin oder Präsident von
 1
 
-Mittelschuldiplom der KDMS – R
+Abschlussprüfungen an Fachmittelschulen – R
 
 412.4.22
 
-3
-
-Nach Abschluss jeder Prüfungssession erstattet der Präsident der
-Prüfungskommission der Direktion Bericht über den Verlauf der
-Prüfungen.
-
+der Direktion für Erziehung, Kultur und Sport (die Direktion) bezeichnet
+wird.
+2 Die Präsidentin oder der Präsident der Prüfungskommission:
+a) sorgt für eine gute Prüfungsorganisation und ergreift die notwendigen
+Massnahmen für deren Durchführung und zur Verhinderung von
+Betrug;
+b) bezeichnet im Einverständnis mit der Direktorin oder dem Direktor
+bzw. mit der Rektorin oder dem Rektor die Sekretärin oder den
+Sekretär der Prüfungskommission;
+c) wählt im Einverständnis mit der Direktorin oder dem Direktor bzw mit
+der Rektorin oder dem Rektor die Expertinnen und Experten;
+d) bildet die Prüfungskommission und beruft sie ein;
+e) richtet nach Abschluss jeder Session an die Direktion einen Bericht
+über den Prüfungsverlauf.
+3 Die Direktion bezeichnet für die Präsidentin oder den Präsidenten der
+Prüfungskommission eine stellvertretende Person.
 Art. 3
-Mitglieder der Prüfungskommission, Prüfungsausschuss
-Bei der Zusammensetzung der Prüfungskommission sind folgende
-Regeln zu beachten:
-a) der Direktor, die Abteilungsverantwortlichen und der Sekretär sind von
-Amtes wegen Mitglieder der Prüfungskommission der Schule;
-b) in jedem Fach wird jeder Kandidat von einem Examinator und einem
-Experten geprüft; die Examinatoren und Experten gehören der
-Prüfungskommission an;
-c) Examinator ist grundsätzlich der Lehrer, der den Unterricht während
-des letzten Schuljahres erteilt hat;
-d) Experte ist, soweit möglich, entweder der Lehrer, der das gleiche Fach
-auf gleicher Stufe an einer anderen öffentlichen Schule des Kantons
-unterrichtet, oder eine Person, die im Prüfungsfach kompetent ist. In
-beiden Fällen ist es Sache des Präsidenten der Prüfungskommission, in
-Absprache mit dem Direktor die Wahl der Experten vorzunehmen.
-2
-Der Präsident der Prüfungskommission, der Direktor, die
-Abteilungsverantwortlichen
-und
-der
-Sekretär
-bilden
-den
-Prüfungsausschuss.
-1
-
+b) Zusammensetzung der Prüfungskommission
+Der Prüfungskommission gehören an:
+a) die Direktorin oder der Direktor, die Rektorin oder der Rektor, die
+verantwortlichen Vorsteherinnen und Vorsteher der Abschlussklassen
+und die Sekretärin oder der Sekretär der Prüfungskommission;
+b) die Examinatorinnen und Examinatoren und die Expertinnen und
+Experten der einzelnen Fächer.
 Art. 4
 
-Ausstand
+c) Wahl der Examinatorinnen und Examinatoren und der
+Expertinnen und Experten
+1 Examinatorin oder Examinator ist grundsätzlich die Lehrperson, die den
+Unterricht während des letzten Studienjahres erteilt hat.
+2 Die Expertin oder der Experte ist, soweit möglich, entweder eine
+Lehrperson, die das gleiche Fach auf der gleichen Stufe an einer anderen
+öffentlichen Schule des Kantons unterrichtet, oder eine fachkundige
+Person, die über einen akademischen Titel verfügt, der mindestens
+demjenigen entspricht, der von der Examinatorin oder vom Examinator
+verlangt wird.
 
-1 Ist ein Examinator oder ein Experte mit dem Kandidaten in gerader Linie
-
-in allen Graden oder in der Seitenlinie bis zum sechsten Grad
-einschliesslich verwandt oder verschwägert, so hat er in den Ausstand zu
-treten; wenn ernsthafte Gründe an der Unparteilichkeit eines Examinators
-oder eines Experten zweifeln lassen, entscheidet der Präsident der
-Prüfungskommission über dessen Amtsausübung.
-2 Wenn ein Examinator oder ein Experte in den Ausstand tritt oder nicht
-prüfen kann, ernennt der Präsident der Prüfungskommission einen
-Stellvertreter.
-Art. 5
-Schweigepflicht
-Die Mitglieder der Prüfungskommission sind an die Schweigepflicht
-gebunden in bezug auf alles, was die Prüfungen betrifft, insbesondere die
-Prüfungsfragen,
-die
-Kommissionsverhandlungen
-und
-die
-Zwischenergebnisse.
 2
-
-Mittelschuldiplom der KDMS – R
 
 412.4.22
 
+Abschlussprüfungen an Fachmittelschulen – R
+
+Art. 5
+d) Prüfungsausschuss
+Die Präsidentin oder der Präsident der Prüfungskommission und die
+Direktorin oder der Direktor bzw. die Rektorin oder der Rektor sowie die
+verantwortlichen Vorsteherinnen oder Vorsteher der betreffenden
+Abschlussklassen und die Sekretärin oder der Sekretär der
+Prüfungskommission bilden den Prüfungsausschuss.
 Art. 6
-Bekanntgabe
-Der Zeitpunkt der ordentlichen jährlichen Prüfungen wird vor dem 31.
-Januar im Amtsblatt bekanntgegeben.
-III. Zulassungs- und Einschreibebedingungen
+e) Ausstand
+1 Ist ein Mitglied der Prüfungskommission in gerader Linie in allen Graden
+und in Seitenlinie bis und mit dem 4. Grad mit einer Kandidatin oder
+einem Kandidaten verwandt oder verschwägert, ist es ihr oder sein
+Vormund oder Beistand, so muss es in den Ausstand treten.
+2 Lassen ernsthafte Gründe an der Unparteilichkeit eines Mitglieds der
+Prüfungskommission zweifeln, so muss dieses Mitglied in den Ausstand
+treten.
+3 Tritt ein Mitglied der Prüfungskommission in den Ausstand oder ist es an
+der Ausübung seines Amtes verhindert, so bezeichnet die Präsidentin oder
+der Präsident eine Stellvertreterin oder einen Stellvertreter.
+4 Will eine Kandidatin oder ein Kandidat den Ausstand eines
+Kommissionsmitglieds beantragen, so muss sie oder er ein entsprechendes
+Gesuch einreichen, sobald sie oder er die Zusammensetzung der
+Prüfungskommission kennt.
 Art. 7
-Ort
-Die Kandidaten legen die Abschlussprüfungen an der KDMS ab.
+f) Schweigepflicht
+Die Mitglieder der Prüfungskommission sind in Bezug auf alles, was die
+Prüfungen betrifft, an die Schweigepflicht gebunden, namentlich in Bezug
+auf die Prüfungsfragen, die Beratungen der Prüfungskommission und die
+Zwischenresultate der Kandidatinnen und Kandidaten.
 Art. 8
-Zulassungsbedingungen
-1 Der Prüfungsausschuss entscheidet über die Zulassungen.
-2 Damit ein Kandidat zu den Abschlussprüfungen zugelassen wird, muss
-er:
-a) die drei Schulstufen einer anerkannten Diplommittelschule oder einer
-Schule von gleichwertigem Niveau besucht haben;
-b) wenigstens die dritte Stufe an der KDMS besucht haben;
-c) seine Diplomarbeit eingereicht haben;
-d) ein Gesuch um Zulassung zu den Abschlussprüfungen vorgelegt haben.
-3 Im übrigen bleibt Artikel 32 Abs. 2 vorbehalten.
+
+Kantonale Prüfungskommission der Sekundarstufe 2
+a) Zusammensetzung
+Der kantonalen Prüfungskommission der Sekundarstufe 2 gehören die
+Präsidentin oder der Präsident der Prüfungskommission, die Direktorin
+oder der Direktor bzw. die Rektorin oder der Rektor und die Sekretärin
+oder der Sekretär der Prüfungskommission der FMSF und der FMSAbteilung des Kollegiums des Südens an.
 Art. 9
-Einschreibung
-Der Prüfungskandidat hat sich bei der Direktion der KDMS bis zum 15.
-Februar des Prüfungsjahres mittels eines amtlichen Formulars
-einzuschreiben, das folgende Angaben enthält:
-a) Name und Vorname, Geburtsdatum und Heimatort;
-b) Adresse der Eltern oder des gesetzlichen Vertreters;
-c) Angabe der Zeit, während der er die Schule regelmässig besucht hat,
-mit dem genauen Eintrittsdatum;
-d) genauere Angaben über die Schulausbildung vor diesem Datum;
-e) die gewählten Prüfungsfächer in den Geistes- (Art. 13 Bst. d) und
-Erfahrungswissenschaften (Art. 17 Bst. d und e);
-f) ein allfälliges Gesuch um Vorverlegung der mündlichen Prüfungen
-(Art. 22);
-g) den Betrag der Einschreibegebühr.
+b) Befugnisse
+In Bezug auf den Fachmittelschulausweis
+Prüfungskommission folgende Befugnisse:
+
+hat
+
+die
+
+kantonale
 
 3
 
-Mittelschuldiplom der KDMS – R
+Abschlussprüfungen an Fachmittelschulen – R
 
 412.4.22
 
+a) Sie kontrolliert die Anwendung des Reglements in der FMSF und in
+der FMS-Abteilung des Kollegiums des Südens.
+b) Sie bestimmt, welche Nachschlagewerke und Hilfsmittel bei den
+schriftlichen Prüfungen erlaubt sind.
+c) Sie vergewissert sich der Gleichwertigkeit der Prüfungsanforderungen
+in den Schulen.
+d) Sie legt die Daten der ordentlichen Prüfungssession fest.
+e) Sie setzt die Dauer des Vorbereitungsurlaubs für die Kandidatinnen
+und Kandidaten fest.
+f) Sie beantragt der Direktion allfällige Änderungen des vorliegenden
+Reglements.
 Art. 10
-Gebühr, Rückzug einer Einschreibung
-1 Vor der Eröffnung der Prüfungen entrichtet der Kandidat dem Sekretariat
-der KDMS die Einschreibegebühr.
-2 Vor Beginn der schriftlichen Prüfungen kann der Kandidat durch
-schriftliche Erklärung an den Präsidenten der Prüfungskommission seine
-Einschreibung zurückziehen.
-3 Die Einschreibegebühr wird zurückerstattet, wenn der Rückzug mehr als
-acht Tage vor Beginn der Prüfungen erfolgt, in den übrigen Fällen, falls
-der Kandidat einen triftigen Grund für den Verzicht vorzuweisen hat.
-4 Der Kandidat, der aus einem triftigen Grund verhindert ist, an den
-ordentlichen Prüfungen teilzunehmen, oder der aus einem solchen Grund
-seine Einschreibung zurückgezogen hat, kann beim Präsidenten der
-Prüfungskommission bis zum 31. Juli die Durchführung von
-ausserordentlichen Prüfungen beantragen.
-IV. Diplomprüfungen
+Prüfungsort
+Die Kandidatinnen und Kandidaten legen ihre Prüfung an der FMS ab, wo
+sie zum Zeitpunkt der Prüfungssession den Unterricht regelmässig
+besuchen.
 Art. 11
-Prüfungsarten
-Die Abschlussprüfungen bestehen aus schriftlichen und mündlichen
-Prüfungen.
-2 Sie erstrecken sich im wesentlichen auf den Stoff der zwei letzten
-Schuljahre.
-3 Für die Wahlfächer (Art. 13 Bst. d und Art. 17 Bst. d und e) erstreckt sich
-die Prüfung:
-– für ein Fach mit zwei Wochenstunden: auf den Stoff des dritten
-Schuljahres oder eine Auswahl gleichwertiger Kapitel;
-– für ein Fach mit einer Wochenstunde: auf den Stoff der zwei letzten
-Schuljahre oder eine Auswahl gleichwertiger Kapitel.
-4 Nach Absprache mit den Fachlehrern bestimmt der Prüfungsausschuss,
-welche Hilfswerke und Arbeitsmittel für die Prüfungen erlaubt sind.
-1
-
+Zulassungsbedingungen
+1 Um zu den Prüfungen zugelassen zu werden, muss die Kandidatin oder
+der Kandidat:
+a) den Unterricht während der drei Ausbildungsjahre in einer FMS oder
+einer gleichwertigen anerkannten Schule regelmässig besucht haben;
+b) mindestens das dritte Ausbildungsjahr in der FMSF oder in der FMSAbteilung des Kollegiums des Südens absolviert haben;
+c) eine eigene, selbstständige Arbeit abgegeben haben;
+d) ein Gesuch um Zulassung zu den Prüfungen eingereicht haben.
+2 Der Prüfungsausschuss entscheidet über die Zulassungen.
 Art. 12
-Organisation
-Der Präsident der Prüfungskommission trifft im Einvernehmen mit der
-Direktion der KDMS die notwendigen organisatorischen Massnahmen, um
-den guten Verlauf der Abschlussprüfungen zu gewährleisten und jeglichen
-Betrug zu verhindern.
 
+Ordentliche Prüfungssession
+a) Bekanntmachung
+Die Daten der ordentlichen jährlichen Prüfungssession, die am Ende des
+zweiten Semesters des Schuljahres stattfindet, werden vor dem 31. Januar
+des Prüfungsjahrs im Amtsblatt veröffentlicht.
+Art. 13
+b) Anmeldung
+Die Prüfungskandidatin oder der Prüfungskandidat meldet sich bis zum
+15. Februar des Prüfungsjahres mit dem kantonalen Formular bei der
+Direktion der FMSF oder beim Kollegium des Südens an.
 4
 
-Mittelschuldiplom der KDMS – R
+Abschlussprüfungen an Fachmittelschulen – R
 
 412.4.22
 
-A. Schriftliche Prüfungen
-Art. 13
-Fächer, Dauer
-Die schriftlichen Prüfungen erstrecken sich auf folgende Fächer:
-A. In der französischen Abteilung:
-a) Französisch (Prüfung von drei Stunden);
-b) Deutsch (Prüfung von zwei Stunden);
-c) Mathematik (Prüfung von zwei Stunden);
-d) Zwei Fächer zu wählen aus Geschichte, Geografie, Soziologie,
-Psychologie, Ethik und Kunstgeschichte (Prüfungen von anderthalb
-Stunden).
-B. In der deutschen Abteilung:
-a) Deutsch (Prüfung von drei Stunden);
-b) Französisch (Prüfung von zwei Stunden);
-c) Mathematik (Prüfung von zwei Stunden);
-d) Zwei Fächer zu wählen aus Geschichte, Geografie, Sozialkunde,
-Psychologie und Kunstgeschichte (Prüfungen von anderthalb Stunden).
 Art. 14
-Themen
-1 Die Themen und Fragen der schriftlichen Prüfungen werden von den für
-die betreffenden Fächer zuständigen Examinatoren ausgewählt und den
-Experten unterbreitet.
-2 Die Kandidaten von Parallelklassen gleicher Richtung müssen die
-gleichen Fragen erhalten.
-3 Die Themen und Fragen sind dem Präsidenten der Prüfungskommission
-zu unterbreiten, der sie nötigenfalls unter Beizug von Drittpersonen
-überprüft.
+c) Anmeldegebühr
+Die Kandidatin oder der Kandidat muss die Anmeldegebühr vor
+Prüfungsbeginn beim Sekretariat der betreffenden Schule einzahlen.
 Art. 15
-Betrug
-Im Falle von Betrug an einer schriftlichen Prüfung wird der Kandidat
-durch den Präsidenten der Prüfungskommission von den weiteren
-Prüfungen ausgeschlossen.
+
+d) Rückzug der Anmeldung und Rückerstattung der
+Anmeldegebühr
+1 Eine Anmeldung kann vor Beginn der schriftlichen Prüfungen mit einer
+schriftlichen Erklärung an die Präsidentin oder den Präsidenten der
+Prüfungskommission zurückgezogen werden.
+2 Die Anmeldegebühr wird zurückerstattet, wenn der Rückzug mehr als
+acht Tage vor Prüfungsbeginn eingereicht wurde, sowie in den übrigen
+Fällen, wenn die Kandidatin oder der Kandidat einen stichhaltigen Grund
+für den Rückzug nach dieser Frist geltend machen kann.
 Art. 16
 
-Korrektur
+Vorverlegte mündliche Prüfungen
 
-1 Jede Arbeit wird von zwei Mitgliedern der Prüfungskommission (dem
+1 Ist die Kandidatin oder der Kandidat verhindert an einzelnen oder allen
 
-Examinator und dem Experten) korrigiert; sie legen die Note fest, die der
-Kandidat verdient hat.
+ordentlichen mündlichen Prüfungen teilzunehmen, so kann sie oder er bei
+der Präsidentin oder beim Präsidenten der Prüfungskommission schriftlich
+eine Vorverlegung der mündlichen Prüfungen beantragen.
+2 Das Gesuch um Vorverlegung der mündlichen Prüfungen muss
+spätestens drei Wochen vor Beginn der ordentlichen Prüfungen eingereicht
+werden.
+3 Die Präsidentin oder der Präsident entscheidet über die Organisation
+vorzeitiger mündlicher Prüfungen je nach Vorhersehbarkeit oder
+Nichtvorhersehbarkeit (höhere Gewalt) des von der Kandidatin oder vom
+Kandidaten angeführten Grundes zur Rechtfertigung des Gesuchs.
+Art. 17
+Ausserordentliche Prüfungssession
+Ist eine Kandidatin oder ein Kandidat aus einem triftigen Grund
+verhindert, an den ordentlichen Prüfungen teilzunehmen, oder hat sie oder
+er aus einem solchen Grund die Anmeldung zurückgezogen, so kann sie
+oder er bis zum 31. Juli bei der Präsidentin oder beim Präsidenten der
+Prüfungskommission die Durchführung einer ausserordentlichen
+Prüfungssession beantragen.
+2 Im Fall eines triftigen Verhinderungsgrundes muss die Kandidatin oder
+der Kandidat für die Kosten der ausserordentlichen Prüfungen aufkommen.
+Im Falle von höherer Gewalt gehen die Kosten zu Lasten des Staates.
+1
+
 5
 
-Mittelschuldiplom der KDMS – R
+Abschlussprüfungen an Fachmittelschulen – R
 
 412.4.22
 
-2
-
-Darstellung und Abfassung der Prüfungsarbeiten werden bei der
-Bewertung berücksichtigt.
-3 Die Noten der schriftlichen Prüfungen werden dem Sekretär des
-Prüfungsausschusses abgegeben.
-B. Mündliche Prüfungen
-Art. 17
-Fächer
-Die mündlichen Prüfungen erstrecken sich auf folgende Fächer:
-a) Deutsch;
-b) Französisch;
-c) Mathematik;
-d) ein Fach zu wählen aus Physik oder Chemie;
-e) ein Fach zu wählen aus Menschenkunde oder Biologie.
+3. Fächer und Ausweisnoten
 Art. 18
-Prüfungsfragen
-1 Die Fragen werden vom Examinator, der für die Befragung zuständig ist,
-ausgearbeitet und im voraus auf Zettel geschrieben, die vom Kandidaten
-ausgelost werden. Vorgängig sind die Fragen mit den Fachexperten zu
-besprechen.
-2 Der Examinator kann jedoch während der Prüfung Fragen über den
-gesamten Prüfungsstoff stellen.
-Art. 19
-Dauer
-Jede mündliche Prüfung dauert fünfzehn Minuten. Dem Kandidaten stehen
-unmittelbar vor der Prüfung fünfzehn Minuten für die Vorbereitung zur
-Verfügung.
-Art. 20
-Betrug
-Im Falle von Betrug an einer mündlichen Prüfung wird der Kandidat durch
-den Präsidenten der Prüfungskommission von den weiteren Prüfungen
-ausgeschlossen.
-Art. 21
-Bewertung
-Die Note der mündlichen Prüfung wird durch die beiden Mitglieder der
-Prüfungskommission, die die Prüfung abnehmen, gemeinsam bestimmt.
-Beide bewahren während eines Jahres ein kurzes Prüfungsprotokoll auf,
+
+Prüfungsfächer und integrierte Fächer, deren Noten für die
+Erlangung des Ausweises zählen
+1 Folgende Fächer werden für alle Kandidatinnen und Kandidaten im
+FMS-Ausweis aufgeführt:
+a) die Erstsprache (1. Sprache), die die Unterrichtssprache ist und
+– entweder Deutsch
+– oder Französisch sein kann;
+b) die zweite Landessprache (2. Sprache), die
+– entweder Französisch
+– oder Deutsch sein kann;
+c) Englisch (3. Sprache);
+d) Mathematik;
+e) Sozialwissenschaften 1:
+– Geschichte
+– Geografie
+– Wirtschaft und Recht;
+f) Bildnerisches Gestalten und/oder Musik.
+2 Die integrierten Fächer des Berufsfeldes Gesundheit sind:
+a) Naturwissenschaften:
+– Physik
+– Chemie;
+b) Sozialwissenschaften 2:
+– Philosophie und Ethik
+– Psychologie
+– Soziologie;
+c) Berufsfeldfächer:
+– Biologie
+– Menschenkunde und Physiologie.
+3 Die integrierten Fächer des Sozialerzieherischen Berufsfeldes sind:
+a) Naturwissenschaften:
+
 6
 
-Mittelschuldiplom der KDMS – R
-
 412.4.22
 
-das den Zeitpunkt von Beginn und Ende der Prüfung, die Fragen und eine
-allgemeine Bewertung der Antworten des Kandidaten festhält.
-C. Vorverlegte mündliche Prüfungen
-Art. 22
-Vorverlegte Prüfungen
-1 Die mündlichen Prüfungen eines Kandidaten können vorverlegt werden,
-wenn triftige Gründe dies rechtfertigen.
-2 Der Kandidat richtet in diesem Fall so früh als möglich ein schriftliches
-Gesuch an den Präsidenten der Prüfungskommission.
-V. Verleihung des Diploms
-Art. 23
-Ausstellung
-Die Direktion stellt das Diplom aufgrund des Berichtes des Präsidenten der
-Prüfungskommission aus.
-Art. 24
-Angaben
-Das Diplom enthält folgende Angaben:
-a) die Aufschriften: «Direktion für Erziehung, Kultur und Sport des
-Kantons Freiburg» und «Mittelschuldiplom»;
-b) den Namen der Schule;
-c) Namen, Vornamen, Geburtsdatum und Heimatort des Kandidaten;
-d) die genaue Angabe: «nach Abschluss eines dreijährigen Studiums,
-aufgrund der erzielten Resultate und dem Prüfungsreglement
-entsprechend»;
-e) den Vermerk: «Dieses Diplom bescheinigt die Übereinstimmung des
-Studiums mit den Richtlinien der Schweizerischen Konferenz der
-kantonalen Erziehungsdirektoren»;
-f) das Datum;
-g) die Unterschriften des Direktionsvorstehers und des Direktors der
-KDMS.
-Art. 25
-Diplomnoten
-Im Diplom werden die Einzelnoten der Abschlussprüfungen nicht
-aufgeführt. Sie sind auf dem Prüfungsprotokoll (Art. 31) vermerkt, das
-dem Diplom beigefügt wird.
+Abschlussprüfungen an Fachmittelschulen – R
+
+– Physik
+– Chemie
+– Biologie;
+b) Sozialwissenschaften 2:
+– Philosophie und Ethik
+– Soziologie;
+c) Berufsfeldfächer:
+– Psychologie
+– Pädagogik.
+Art. 19
+
+Unterrichtsfächer, deren Noten für die Erlangung des
+Ausweises nicht zählen
+1 Der Sportunterricht und ein Ergänzungsfach werden in der Notentabelle
+aufgeführt, zählen aber nicht für die Erlangung des Ausweises.
+2 Das Ergänzungsfach kann unter den von der Schule angebotenen
+Unterrichtsfächern ausgewählt werden.
+Art. 20
+Prüfungsfächer
+Für die Abschlussprüfungen von Fachmittelschulen müssen in folgenden
+Fächern und integrierten Fächern Prüfungen abgelegt werden:
+Fächer
+
+Prüfungsart
+schriftlich
+
+mündlich
+
+– 1. Sprache: Deutsch oder Französisch
+
+×
+
+×
+
+– 2. Sprache: Französisch oder Deutsch
+
+×
+
+×
+
+– 3. Sprache: Englisch
+
+×
+
+×
+
+– Mathematik
+
+×
+
+×
+
+Gemeinsame Fächer
+
+Zudem für das Berufsfeld Gesundheit
+– ein Fach der Naturwissenschaften:
+Physik oder Chemie
+– Berufsfeldfach:
+
+×
+×
+
 7
 
-Mittelschuldiplom der KDMS – R
-
 412.4.22
 
-Art. 26
-Diplomfächer
-1 Folgende obligatorische Fächer müssen auf dem Prüfungsprotokoll
-aufgeführt werden:
-A. In der französischen Abteilung:
-a) Französisch
-b) Deutsch
-c) Englisch
-d) Mathematik
-e) Menschenkunde
-f) Biologie
-g) Physik
-h) Chemie
-i) Geschichte
-j) Geografie
-k) Zeichnen und Gestalten
-l) Soziologie
-m) Psychologie
-n) Ethik
-o) Kunstgeschichte
-p) Turnen
-q) Diplomarbeit.
-B. In der deutschen Abteilung:
-a) Deutsch
-b) Französisch
-c) Englisch
-d) Mathematik
-e) Menschenkunde
-f) Biologie
-g) Physik
-h) Chemie
-i) Geschichte
+Abschlussprüfungen an Fachmittelschulen – R
+
+Menschenkunde und Physiologie
+Zudem für das Sozialerzieherische Berufsfeld
+– ein Fach der Sozialwissenschaften:
+Geschichte oder Soziologie
+– Berufsfeldfach: Psychologie
+
+×
+×
+
+Art. 21
+Selbstständige Arbeit
+1 Im Laufe der zwei Jahre vor der Prüfung muss jede Kandidatin und jeder
+Kandidat, allein oder zu zweit, eine Arbeit eines gewissen Umfangs
+selbstständig ausführen. Sie wird anhand einer Korrekturtabelle, die von
+der Direktion festgelegt wird, bewertet. Die Arbeit besteht aus einem
+schriftlichen Teil und einer mündlichen Präsentation vor einer
+zweiköpfigen Prüfungskommission.
+2 Bei der Benotung der selbstständigen Arbeit werden sowohl die
+schriftliche Arbeit als auch die mündliche Präsentation berücksichtigt. Die
+Note zählt für die Erlangung des Ausweises.
+Art. 22
+
+Ausweisnoten
+a) Notenskala
+Die Benotung erfolgt gemäss einer Skala von 6 (sehr gut) bis 1 (sehr
+schwach).
+Art. 23
+b) Erlangung des Ausweises
+Die Erlangung des Fachmittelschulausweises hängt ab von:
+a) der schulischen Leistung im letzten Unterrichtsjahr und den
+Schlussprüfungen in den obligatorischen Prüfungsfächern;
+b) der schulischen Leistung im letzten Unterrichtsjahr in den anderen
+Fächern;
+c) der Note der selbstständigen Arbeit.
+Art. 24
+
+c) Berechnung der Noten
+
+1 Die Jahresnote jedes Fachs stellt den Durchschnitt aller erhaltenen Noten
+
+in diesem Fach während des letzten Unterrichtsjahres dar. Sie wird in
+Zehnteln angegeben.
+2 Die Bewertung der mündlichen und schriftlichen Prüfungen wird in
+ganzen und halben Noten ausgedrückt.
 
 8
 
-Mittelschuldiplom der KDMS – R
+Abschlussprüfungen an Fachmittelschulen – R
 
 412.4.22
 
-j) Geografie
-k) Zeichnen und Gestalten
-l) Sozialkunde
-m) Psychologie
-n) Kunstgeschichte
-o) Turnen
-p) Diplomarbeit.
-2 In der französischen Abteilung werden auf dem Prüfungsprotokoll die
-folgenden Wahlfächer aufgeführt, von denen zwei gewählt werden
-müssen:
-a) Deutsche Konversation
-b) Englische Konversation
-c) Wissenschaftliche Fächer-Vertiefung
-d) Textverarbeitung
-e) Pädagogik.
-3 In der deutschen Abteilung werden die folgenden Wahlfächer aufgeführt,
-von denen zwei gewählt werden müssen:
-a) Labor
-b) Ethik
-c) Textverarbeitung
-d) Angewandte Psychologie.
+3 In den Fächern, in denen eine schriftliche und eine mündliche Prüfung
+
+vorgesehen sind, ist die Prüfungsnote der Durchschnitt aus diesen beiden
+Noten. Sie wird in Hundertsteln ausgedrückt. Im Fach, in dem nur eine
+schriftliche oder eine mündliche Prüfung vorgesehen ist, ist die einzige
+erhaltene Note die Prüfungsnote.
+4
+Bei den nicht geprüften Fächern gilt die Jahresnote als
+Fachabschlussnote.
+5 Bei der Berechnung der Fachabschlussnote für die geprüften Fächer
+werden die Jahresnote und die Prüfungsnote gleich gewichtet. Die
+Fachabschlussnote wird in Hundertsteln angegeben.
+6 Der Ausweisdurchschnitt eines Fachs ist die Fachabschlussnote. Der
+Ausweisdurchschnitt der integrierten Fächer entspricht dem gewichteten
+Durchschnitt der Abschlussnote der einzelnen Fächer. Er wird in
+Hundertsteln angegeben.
+7 Die Note der selbstständigen Arbeit wird in ganzen und halben Noten
+angegeben.
+8 Die Ausweisnote jedes Fachs kann keinen anderen Bruchteil als halbe
+Noten enthalten. Ab 0,25 wird auf die nächste halbe Note und ab 0,75 auf
+die nächste ganze Note aufgerundet.
+4. Abschlussprüfungen
+Art. 25
+Prüfungsprogramm
+Die Prüfungen beziehen sich hauptsächlich auf den Stoff der zwei letzten
+Unterrichtsjahre. Sie müssen den von den Studienplänen bestimmten
+Zielen entsprechen.
+Art. 26
+
+Anzahl Expertinnen oder Experten und Examinatorinnen oder
+Examinatoren
+In jedem Prüfungsfach bewerten mindestens eine Examinatorin oder ein
+Examinator und eine Expertin oder ein Experte die schriftlichen und
+mündlichen Prüfungen der Kandidatinnen und Kandidaten.
 Art. 27
-Notenskala
-Die Noten werden nach folgender Skala erteilt:
-6 = sehr gut
-5 = gut
-4 = genügend
-3 = ungenügend
-2 = schlecht
-1 = sehr schlecht
-Art. 28
-Noten, Durchschnitte, Bruchteile
-1 Die Jahresnote ist der Durchschnitt aller Noten des betreffenden Jahres,
-welches Bewertungsverfahren man auch anwenden mag.
+
+Schriftliche Prüfungen
+a) Themenwahl
+1 Die Themen und Fragen der schriftlichen Prüfungen werden von den
+Examinatorinnen oder Examinatoren ausgewählt und den Expertinnen oder
+Experten des jeweiligen Fachs unterbreitet.
 
 9
 
-Mittelschuldiplom der KDMS – R
+Abschlussprüfungen an Fachmittelschulen – R
 
 412.4.22
 
 2
 
-Die Turnnote und die Bewertung der Diplomarbeit werden vermerkt,
-zählen jedoch nicht für den Diplomdurchschnitt.
-3 Die Jahresnoten und die Noten der mündlichen und schriftlichen
-Abschlussprüfungen (Art. 27) können in Zehnteln gegeben werden.
-4 Die Diplomnoten jedes Faches können in Zehnteln gegeben werden. Ab
-dem fünften Hundertstel wird auf den nächsten Zehntel aufgerundet.
-5 Die Prüfungskommission nimmt die Resultate entgegen, kontrolliert sie
-und nimmt sie zu Protokoll. Sie stellt den Erfolg oder Misserfolg der
-Kandidatinnen und Kandidaten offiziell fest.
-6 ...
+Den Kandidatinnen und Kandidaten von Parallelklassen des gleichen
+Berufsfeldes und der gleichen sprachlichen Abteilung müssen die gleichen
+Fragen vorgelegt werden.
+3 Die Themen und Fragen werden der Präsidentin oder dem Präsidenten
+der Prüfungskommission vorgelegt, die oder der sich, gegebenenfalls mit
+Hilfe Dritter, ihrer Qualität versichert.
+Art. 28
+
+b) Bewertung der Prüfungen
+
+1 Jede Arbeit wird von zwei Mitgliedern der Prüfungskommission, d.h. von
+
+der Examinatorin oder vom Examinator und von der Expertin oder vom
+Experten korrigiert und bewertet; diese legen die Note fest.
+2 Die Darstellung und die sprachliche Formulierung der Prüfungsarbeit
+werden berücksichtigt.
+3 Die Noten der schriftlichen Prüfungen werden der Sekretärin oder dem
+Sekretär der Prüfungskommission übergeben.
 Art. 29
-Berechnung der Noten
-1 Die Verleihung des Mittelschuldiploms hängt von den schulischen
-Leistungen und den Ergebnissen der Abschlussprüfungen ab.
-2 Bei der Berechnung der Diplomnote in den Prüfungsfächern zählen die
-Jahresnote und die Prüfungsnote gleich viel. Die Prüfungsnote beruht auf
-dem Durchschnitt der Note der schriftlichen und der Note der mündlichen
-Prüfung. Ist in einem Fach nur eine mündliche oder schriftliche Prüfung
-vorgesehen, so besteht die Prüfungsnote einzig aus der Note dieser
-Prüfung.
-3 Für die andern Fächer ist im Diplom die Jahresnote einzutragen.
+
+Mündliche Prüfungen
+a) Prüfungsfragen
+1 Die Prüfungsfragen werden von der beauftragten Examinatorin oder vom
+beauftragten Examinator im Voraus vorbereitet und auf Zettel geschrieben,
+die von der Kandidatin oder dem Kandidaten gezogen werden. Die
+Prüfungsfragen werden vorgängig mit der Expertin oder dem Experten des
+jeweiligen Fachs besprochen.
+2 Die Examinatorin oder der Examinator kann während der Prüfung Fragen
+über den gesamten Prüfungsstoff stellen.
 Art. 30
-Bedingungen für die Verleihung des Diploms
-Um das Mittelschuldiplom zu erlangen, müssen die Kandidaten folgende
-Bedingungen erfüllen:
-a) Der Kandidat muss einen Gesamtdurchschnitt von 4,0 in den
-Diplomfächern erreichen, mit Ausnahme von Turnen und der Diplom–
-arbeit;
-b) In der Gesamtheit aller für den Diplomdurchschnitt zählenden Noten:
-– darf der Kandidat nicht mehr als 4 Noten unter 4,0 haben;
-– dürfen die ungenügenden Noten zusammen höchstens einen Wert
-von 3 Punkten unter 4,0 ausmachen.
+d) Bewertung
+Die Note der mündlichen Prüfung wird von den beiden Mitgliedern der
+Prüfungskommission, die die Prüfung abgenommen haben, im
+gegenseitigen Einvernehmen festgelegt. Beide bewahren ein Jahr lang ein
+kurzes Prüfungsprotokoll auf, das Anfangs- und Endzeit der Prüfung, die
+gestellten Fragen und eine allgemeine Beurteilung der Antworten der
+Kandidatin oder des Kandidaten enthalten muss.
 Art. 31
+Betrug
+Kandidatinnen und Kandidaten, die bei den schriftlichen oder
+mündlichen Prüfungen betrügerische Mittel anwenden, werden von der
+Präsidentin oder vom Präsidenten der Prüfungskommission von den
+Prüfungen ausgeschlossen.
+1
 
-Mitteilung der Ergebnisse
-
-1 Nach Abschluss der Prüfungen erstellt und unterzeichnet der Präsident
-
-der Prüfungskommission für jeden Kandidaten eine Zusammenstellung
-seiner Noten. Die Übergabe dieses Protokolls an den Kandidaten gilt als
-Mitteilung des Ergebnisses.
 10
 
-Mittelschuldiplom der KDMS – R
+Abschlussprüfungen an Fachmittelschulen – R
 
 412.4.22
 
-2 Im Verlauf der Prüfungen dürfen dem Kandidaten keine Prüfungsnoten
+2 Der Ausschluss gilt als Misserfolg.
 
-bekanntgegeben werden.
-
-VI. Wiederholung der Diplomprüfungen
+5. Verleihung des Ausweises, Misserfolge und Rechtsmittel
 Art. 32
-Wiederholungsbedingungen
-Hat ein Kandidat die Abschlussprüfungen gemäss Artikel 30 nicht
-bestanden, so kann er zu einer zweiten Prüfung nur zugelassen werden,
-wenn er das letzte Schuljahr in allen Fächern wiederholt hat.
-2 Ein Kandidat kann sich den Prüfungen nicht mehr als zweimal stellen.
-3 Der Rückzug ohne triftigen Grund während der Prüfungen oder der
-Ausschluss wegen Betrugs gelten als Misserfolg.
-1
 
-VII. Rechtsmittel
+Verleihung des Ausweises
+
+1 Der Prüfungsausschuss nimmt die Resultate entgegen, kontrolliert und
+
+protokolliert sie. Er bestätigt offiziell den Erfolg oder Misserfolg der
+Kandidatinnen und Kandidaten.
+2 Der Ausweis wird von der Direktion, gestützt auf den Prüfungsbericht
+der Präsidentin oder des Präsidenten, ausgestellt.
+
 Art. 33
-Einsprache
-1 Gegen die Verweigerung des Diploms oder den Ausschluss von den
-Prüfungen kann bei der Prüfungskommission schriftlich und begründet
-Einsprache erhoben werden.
-2 Die Einsprache ist innerhalb von fünf Tagen nach Mitteilung der
-Ergebnisse gemäss Artikel 31 an den Präsidenten der Prüfungskommission
-zu richten.
-3 Der Prüfungsausschuss fällt seinen neuen Entscheid innerhalb von
-zwanzig Tagen, sofern keine besonderen Umstände vorliegen, von denen
-die Einsprecherin oder der Einsprecher benachrichtigt werden muss.
-4 Gegen die Verweigerung des Diploms oder den Ausschluss von den
-Prüfungen können nur Willkür oder die Verletzung von Organisationsoder Verfahrensvorschriften geltend gemacht werden.
+Formeller Ausweisinhalt
+Der FMS-Ausweis enthält folgende Angaben:
+a) die Bezeichnung des Kantons, also die Erwähnung: «Direktion für
+Erziehung, Kultur und Sport des Kantons Freiburg»;
+b) die Bezeichnung der Schule, also entweder Fachmittelschule Freiburg
+oder Kollegium des Südens – Abteilung FMS;
+c) die persönlichen Daten der Absolventin oder des Absolventen, also
+Name und Vorname, Geburtsdatum und Heimatort;
+d) einen Vermerk, der bestätigt, dass der FMS-Ausweis schweizerisch
+anerkannt ist und dass die Ausbildung den Richtlinien der
+Schweizerischen Erziehungsdirektorenkonferenz entspricht;
+e) den genauen Vermerk «nach drei Ausbildungsjahren, entsprechend den
+erzielten Resultaten und gemäss dem Reglement über die
+Abschlussprüfungen von Fachmittelschulen»;
+f) die Bestätigung und Bewertung der allgemeinbildenden Fächer (Art. 18
+Abs. 1) sowie die Bestätigung und Bewertung der belegten
+berufsfeldbezogenen Fächer;
+g) das Thema und die Bewertung der selbstständigen Arbeit;
+h) den Ort und das Datum;
+i) die Unterschriften der Vorsteherin oder des Vorstehers der
+Erziehungsdirektion und der Direktorin oder des Direktors der FMSF
+bzw. der Rektorin oder des Rektors des Kollegiums des Südens.
 Art. 34
-Beschwerde
-Gegen den Einspracheentscheid des Prüfungsausschusses kann innert zehn
-Tagen ab Mitteilung bei der Direktion Beschwerde eingereicht werden. Die
-Direktion entscheidet unter Vorbehalt der Beschwerde an das
-Kantonsgericht.
+Erfolg
+Der Fachmittelschulausweis wird erlangt, wenn:
 
 11
 
-Mittelschuldiplom der KDMS – R
+Abschlussprüfungen an Fachmittelschulen – R
 
 412.4.22
 
-VIII. Schlussbestimmungen
+a) der Gesamtdurchschnitt aller für den Ausweis erforderlichen Noten
+mindestens 4,00 ist, und
+b) höchstens drei der für den Ausweis erforderlichen Noten unter 4,0
+liegen, und
+c) die Summe der Abweichungen gegen unten gegenüber der Note 4,0
+höchstens zwei Punkte beträgt.
 Art. 35
-Inkrafttreten und Veröffentlichung
-1 Dieses Reglement tritt am 1. April 1989 in Kraft.
-2
-Es ist im Amtsblatt zu veröffentlichen, in die Amtliche
-Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
+Mitteilung der Resultate
+Nach jeder Prüfungssession erstellt und unterzeichnet die Präsidentin
+oder der Präsident der Prüfungskommission für jede Kandidatin oder jeden
+Kandidaten ein Prüfungsprotokoll, das die einzelnen Prüfungsnoten
+enthält. Die Übergabe dieses Protokolls an die Kandidatin oder den
+Kandidaten ist zugleich die Mitteilung der erzielten Resultate.
+2 Die Prüfungsnoten dürfen den Kandidatinnen und Kandidaten während
+der Prüfungssession nicht mitgeteilt werden.
+1
+
+Art. 36
+
+Misserfolg
+
+1 Kandidatinnen und Kandidaten, die die Prüfungen nicht bestanden haben,
+
+können nur dann ein zweites Mal zur Prüfung zugelassen werden, wenn sie
+den Unterricht des letzten Schuljahrs in allen Fächern wiederholt haben.
+2 Die Kandidatin oder der Kandidat kann sich nicht mehr als zweimal zur
+Abschlussprüfung anmelden.
+3 Das Aufgeben während der Prüfungen ohne triftigen Grund oder der
+Ausschluss wegen Betrugs entspricht einem Misserfolg.
+Art. 37
+
+Rechtsmittel
+a) Einsprache
+1 Gegen die Verweigerung des Ausweises und den Ausschluss von den
+Prüfungen kann innert 5 Tagen nach Mitteilung der Resultate bei der
+Präsidentin oder beim Präsidenten der Prüfungskommission Einsprache
+erhoben werden. Die Einsprache muss schriftlich erfolgen und begründet
+werden.
+2 Abgesehen von besonderen Umständen, die der Einsprecherin oder dem
+Einsprecher mitgeteilt werden müssen, fällt der Prüfungsausschuss
+innerhalb von 20 Tagen einen neuen Entscheid; er hört vorgängig die
+beteiligten Examinatorinnen und Examinatoren sowie Expertinnen und
+Experten an.
 
 12
+
+Abschlussprüfungen an Fachmittelschulen – R
+
+412.4.22
+
+Art. 38
+b) Beschwerde
+1 Gegen den Einspracheentscheid des Prüfungsausschusses kann innert 10
+Tagen ab Mitteilung bei der Direktion Beschwerde eingereicht werden. Die
+Direktion entscheidet unter Vorbehalt der Beschwerde an das
+Kantonsgericht.
+2 Bei einer Ausweisverweigerung oder einem Ausschluss von den
+Prüfungen können mit der Beschwerde gegen den Einspracheentscheid nur
+Willkür
+oder
+die
+Verletzung
+von
+Organisationsoder
+Verfahrensvorschriften gerügt werden.
+6. Schlussbestimmungen
+Art. 39
+Aufhebung bisherigen Rechts
+Das Reglement vom 17. Januar 1989 über das Mittelschuldiplom der
+Kantonalen Diplommittelschule (SGF 412.4.22) wird aufgehoben.
+Art. 40
+Inkrafttreten
+Dieses Reglement wird rückwirkend auf den 1. März 2008 in Kraft gesetzt.
+
+13
