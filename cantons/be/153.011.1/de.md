@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.011.1"
 title: "Personalverordnung"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/125783/de"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/125791/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22521"
 format: "pdf"
 ---
@@ -144,7 +144,8 @@ bis zu einem Jahr befristete Stellen;
 
 b
 
-Stellen, die in den Organisationseinheiten intern besetzt werden;
+Stellen, die in den Organisationseinheiten intern besetzt werden, sofern nicht der Regierungsrat
+Ernennungsbehörde ist; [Fassung vom 28. 11. 2007]
 
 c
 
@@ -551,8 +552,13 @@ von den in Anhang II festgelegten Werten ist die Zustimmung des Personalamts erf
 Universität, der Berner Fachhochschule und der Pädagogischen Hochschule richtet sich nach der
 besonderen Gesetzgebung. Bei Abweichung des Anfangsgehalts von den in Anhang II festgelegten
 Werten ist die Zustimmung des Personalamts erforderlich. [Fassung vom 13. 9. 2006]
-Art. 39
+6 Das Anfangsgehalt von Reinigungspersonal gemäss Artikel 49 wird nach den Werten von Anhang IV
 
+festgelegt. Bei Abweichung von diesen Werten ist die Zustimmung des Personalamts erforderlich.
+
+[Eingefügt am 28. 11. 2007]
+
+Art. 39
 Anfangsgehalt
 1 Das Anfangsgehalt entspricht dem Grundgehalt der im Stellenplan vorgesehenen Gehaltsklasse, wenn
 
@@ -612,11 +618,11 @@ Rückversetzung auf die frühere, tiefer eingereihte Stelle höchstens die durch
 bedingte Gehaltserhöhung rückgängig gemacht werden.
 Art. 43
 Tiefereinreihung
+
 1 Eine Stelle wird im Einvernehmen mit dem Personalamt tiefer eingereiht, wenn die Anforderungen und
 
 Belastungen wesentlich kleiner geworden sind. Für begleitet eingeführte Funktionen gelten ausserdem die
 Bestimmungen nach Artikel 34a. Direktbetroffene sind anzuhören. [Fassung vom 22. 2. 2006]
-
 2 Die Gehaltsstufe wird nach den Grundsätzen von Artikel 40 festgelegt.
 3 Ist mit der Übernahme einer tiefer eingereihten Stelle eine nominelle Gehaltseinbusse verbunden, ist
 
@@ -817,8 +823,9 @@ im zweiten Jahr zu 90 Prozent.
 Vorbehalten bleibt ein allfälliger weiter gehender Anspruch auf Kranken- oder Unfalltaggelder. [Fassung
 vom 13. 9. 2006]
 3 Kinder- und Betreuungszulagen sind von der Kürzung im zweiten Krankheitsjahr ausgenommen.
-4 Funktionsbezogene Zulagen werden nicht weiter ausgerichtet.
+4 Funktionsbezogene Zulagen werden nicht weiter ausgerichtet, wenn die Arbeitsverhinderung länger als
 
+einen Monat dauert. [Fassung vom 28. 11. 2007]
 Art. 52a [Eingefügt am 13. 9. 2006]
 Aushilfen
 1 Sofern vertraglich nichts anderes vereinbart ist, wird Aushilfen bei Arbeitsverhinderung wegen Krankheit
@@ -850,9 +857,9 @@ Art. 55
 Teilweise Arbeitsfähigkeit
 Die teilweise Arbeitsfähigkeit verlängert den Gesamtanspruch auf Gehaltsfortzahlung nach Artikel 52 im
 Verhältnis zur geleisteten Arbeitszeit, höchstens jedoch um ein weiteres Jahr.
+
 Art. 56
 Berücksichtigung von Leistungen Dritter
-
 1 Soweit Leistungen gleicher Art und für das gleiche Ereignis der betreffenden Vorsorgeeinrichtung, einer
 
 anderen Sozialversicherung oder eines haftpflichtigen Dritten nicht dem Kanton zukommen, wird das nach
@@ -918,7 +925,6 @@ mutmasslichen Geburtstermin. [Die Absätze 3 bis 6 entsprechen den bisherigen Ab
 
 Krankheit und Unfall unterbrechen den Mutterschaftsurlaub jedoch nicht. [Die Absätze 3 bis 6 entsprechen
 den bisherigen Absätzen 2 bis 5]
-
 5 Mitarbeiterinnen und Mitarbeiter haben im Zusammenhang mit der Geburt eines Kindes oder Adoption
 
 auf Gesuch hin Anspruch auf unbezahlten Urlaub bis zu sechs Monaten, sofern der ordentliche
@@ -981,8 +987,8 @@ insbesondere Pensionskassenabzüge, sind nicht zu berücksichtigen.
 Staatskanzlei im Einvernehmen mit dem Personalamt ganz oder teilweise auf die Rückforderung
 verzichten.
 Art. 66
-Zivildienst
 
+Zivildienst
 1 Wenn die oder der Pflichtige die Rekrutenschule nicht absolviert hat, wird das Gehalt wie folgt
 
 ausgerichtet:
@@ -1048,8 +1054,8 @@ Art. 73
 Bezug der EO-Entschädigung
 Die gesetzliche Erwerbsausfallentschädigung fällt, soweit sie durch das Gehalt kompensiert wird, an den
 Kanton. Der während der Dienstleistung zu viel bezahlte Unfallversicherungsbeitrag wird nicht
-zurückerstattet.
 
+zurückerstattet.
 4.8 Gehalt für Personal in Ausbildung und Personal bis zum 18. Altersjahr
 Art. 74
 Der Regierungsrat regelt das Gehalt für Personal in Ausbildung und für Personal bis zum 18. Altersjahr
@@ -1100,10 +1106,11 @@ Adoption müssen in der Schweiz anerkannt sein.
 5.1.2 Funktionsbezogene Zulagen
 Art. 80
 Übernahme von zusätzlichen Aufgaben
+
 1 Für die mindestens drei Monate dauernde, befristete Übernahme von zusätzlichen Aufgaben kann eine
 
-einmalige oder monatliche Funktionszulage ausgerichtet werden. [Fassung vom 13. 9. 2006]
-
+einmalige oder monatliche Funktionszulage nach Massgabe der Richtwerte gemäss Artikel 81 Absatz 1
+ausgerichtet werden. [Fassung vom 27. 11. 2007]
 2 Die Zulage wird durch die vorgesetzte Direktion oder die Staatskanzlei im Einvernehmen mit dem
 
 Personalamt festgesetzt.
@@ -1175,11 +1182,11 @@ der Frist streichen, kürzen oder erhöhen, wenn sich die Verhältnisse wesentli
 5.2 Prämien
 5.2.1 Leistungsprämie
 Art. 85
+
 Grundsatz
 1 Die durch die Direktionen und die Staatskanzlei bezeichneten Organisationseinheiten können den
 
 Mitarbeiterinnen und Mitarbeitern jeder Kategorie einmalige Prämien für ausserordentliche Leistungen
-
 ausrichten.
 2 Die Leistungsprämie beträgt pro Jahr und Person höchstens 5000 Franken.
 3 Sie kann im Laufe eines Kalenderjahrs einmalig oder mehrmals und unabhängig vom
@@ -1253,9 +1260,9 @@ Verbesserungen der Verwaltung oder des Betriebs vorzuschlagen.
 vorschlagen.
 Art. 90
 Inhalt
+
 Der Vorschlag soll möglichst präzis den verbesserungswürdigen Gegenstand, das Vorgehen zur
 erwünschten Verbesserung und den entsprechenden Nutzen darstellen.
-
 Art. 91
 Einreichen des Vorschlags
 Der Vorschlag ist grundsätzlich in schriftlicher Form auf dem Dienstweg bei der Amtsvorsteherin oder dem
@@ -1310,11 +1317,11 @@ Dienstzeit.
 2 Zudem werden die vor dem Übertritt in den Dienst des Kantons bei der Verwaltungsstelle für
 
 Forschungs- und Drittkredite der Universität sowie beim Inselspital Bern geleisteten Dienste angerechnet.
+
 3 Für die vor dem 1. Januar 1997 angerechneten Dienstjahre aus Tätigkeiten bei der Berner
 
 Kantonalbank, der Gebäudeversicherung des Kantons Bern, der BEDAG Informatik, der Ausgleichskasse
 des Kantons Bern, der Bernischen Lehrerversicherungskasse, der Bernischen Pensionskasse, der
-
 Kantonalen Planungsgruppe sowie bei der IV-Stelle Bern gilt die Besitzstandsgarantie.
 4 Fallen durch Gesetz öffentliche Aufgaben an den Kanton, ist die in der entsprechenden Funktion
 
@@ -1373,7 +1380,6 @@ auf eine Entschädigung. Artikel 105 bleibt vorbehalten.
 2 Muss bei dienstlicher Abwesenheit vor 6.00 Uhr oder nach 19.00 Uhr eine weitere Mahlzeit
 
 eingenommen werden, wird die Entschädigung erhöht.
-
 3 Dienstlich bedingte Auslagen werden im effektiven Umfang bis zur Hälfte des Ansatzes für eine
 
 Hauptmahlzeit vergütet, wenn keine Entschädigung nach Absatz 1 und 2 beansprucht wird.
@@ -1393,6 +1399,10 @@ Unentgeltliche Verpflegung oder Unterkunft
 Bei unentgeltlicher Unterkunft oder Einnahme von Hauptmahlzeiten in kantonalen oder vom Kanton
 subventionierten oder anderen Betrieben sowie bei pauschaler Bezahlung von Unterkunft, Verpflegung
 und Getränke durch den Kanton besteht kein Anspruch auf Entschädigung.
+Art. 106a [Eingefügt am 28. 11. 2007]
+Verpflegung in Kantonsbetrieben
+Soweit Mitarbeiterinnen und Mitarbeiter von Kantonsbetrieben nicht zum Kreis der Naturalbezüger
+gehören, bezahlen sie für die abgegebenen Mahlzeiten einen kostendeckenden Betrag.
 Art. 107
 Besondere Regelung
 Sofern die gemäss Artikel 103 festgesetzten Entschädigungen nicht ausreichen, kann die Direktion, die
@@ -1415,6 +1425,7 @@ Fällt das Ziel einer Dienstreise mit dem Wohnort der Mitarbeiterinnen und Mitar
 es näher am Wohnort als der Arbeitsort, werden nur zusätzlich entstandene Fahrkosten erstattet.
 Art. 111
 Billettkosten
+
 1 Für die Benützung der öffentlichen Verkehrsmittel werden die entsprechenden Billettkosten vergütet.
 2 Können die Fahrkosten in öffentlichen Verkehrsmitteln durch die Verwendung von Mehrfahrtenkarten
 
@@ -1425,7 +1436,6 @@ Generalabonnementen erreicht, können die Kosten für diese Abonnemente ganz ode
 3 In den Gehaltsklassen 19 bis 30 eingereihte Mitarbeiterinnen und Mitarbeiter können bei Fahrten mit der
 
 Bahn oder dem Schiff Billette erster Klasse verrechnen. Die sie begleitenden Mitarbeiterinnen und
-
 Mitarbeiter in tieferen Gehaltsklassen haben denselben Anspruch.
 Art. 112
 Belege
@@ -1460,7 +1470,23 @@ beizuziehen.
 4 Anträge auf ganze oder teilweise Übernahme des Schadens sind dem Personalamt auf dem Dienstweg
 
 einzureichen.
+5.3.4 Infrastrukturkosten [Eingefügt am 28. 11.2007]
+Art. 114a [Eingefügt am 28. 11. 2007]
+1 Benutzen Mitarbeiterinnen und Mitarbeiter aufgrund zwingender dienstlicher Bedürfnisse ihre private
+
+Infrastruktur, namentlich eigene Büroräumlichkeiten, Informatikmittel, Telefon- und Fax-Geräte, wird ihnen
+dafür eine Entschädigung ausgerichtet. Die Direktionen und die Staatskanzlei bestimmen über die
+Notwendigkeit und die Höhe der Verwendung der privaten Infrastruktur nach Massgabe des dienstlichen
+Interesses.
+2 Für die Benutzung von kantonaler Infrastruktur für private Zwecke ist eine kostendeckende
+
+Benutzungsgebühr zu leisten (Art. 53 Abs. 3 PG [BSG 153.01]).
+5.3.5 Besondere Spesenregelungen [Eingefügt am 28. 11.2007]
+Art. 114b [Eingefügt am 28. 11. 2007]
+Die Direktionen regeln im Einvernehmen mit dem Personalamt den Ersatz von weiteren Auslagen für
+bestimmte Funktionen, deren besondere Art des Dienstes eine spezielle Regelung erfordert.
 5.4 Pikettdienst
+
 Art. 115
 Pikettdienst
 1 Pikettdienst leisten Mitarbeiterinnen und Mitarbeiter, die sich auf dienstliche Anordnung hin ausserhalb
@@ -1486,7 +1512,6 @@ Präsenzdienst
 
 Arbeitsplatz oder an einem andern, fest zugewiesenen Ort aufzuhalten haben.
 2 Präsenzdienst darf nur bei dienstlicher Notwendigkeit angeordnet werden.
-
 3 Die betroffenen Betriebe regeln die weiteren Einzelheiten.
 
 Art. 117
@@ -1518,6 +1543,7 @@ Meldepflicht
 Die geleisteten Nacht- und Wochenendarbeitsstunden sind dem Personalamt alle drei Monate zu melden.
 5.6 Schaden- und Kostenersatz
 Art. 121
+
 Schadenersatz
 Gesuche um Ersatz von Personen- oder Sachschaden gemäss Artikel 54 PG [BSG 153.01] sind beim
 Personalamt auf dem Dienstweg einzureichen. Allfällige Ersatzleistungen werden direkt durch das
@@ -1540,7 +1566,6 @@ jedoch höchstens entsprechend der bis zur ordentlichen Pensionierung der betrof
 verbleibenden Anzahl Monate. Das monatliche Bruttogehalt wird unter Berücksichtigung des gewogenen
 mittleren Beschäftigungsgrads während der vorausgegangenen fünf Jahre ermittelt. [Fassung vom 13. 9.
 2006]
-
 3 Der 13. Monatslohn und allfällige Kinder- und Betreuungszulagen sind in die Berechnung der
 
 Abgangsentschädigung nicht einzubeziehen.
@@ -1578,6 +1603,7 @@ wird in diesem Fall nicht ausgerichtet. [Fassung vom 13. 9. 2006]
 
 übersteigt. Ausnahmsweise kann die tägliche Arbeitszeit im Einvernehmen zwischen Vorgesetzten und
 den betroffenen Mitarbeiterinnen und Mitarbeitern 12 Stunden übersteigen. [Fassung vom 13. 9. 2006]
+
 4 Dauert die tägliche Arbeitszeit mehr als sieben Stunden, muss eine unbezahlte Pause von mindestens
 
 30 Minuten bezogen werden. Dauert die tägliche Arbeitszeit mehr als zehn Stunden, kann eine weitere
@@ -1605,7 +1631,6 @@ Organisationseinheiten mit 24-Stunden-Betrieb übertragen. [Fassung vom 13. 9. 2
 
 Art. 127
 Pause
-
 Es besteht ein Anspruch auf eine bezahlte Pause von je 15 Minuten während des Vormittags und des
 Nachmittags.
 Art. 128
@@ -1634,18 +1659,20 @@ Gehaltsabzugs verrechnet werden. [Fassung vom 13. 9. 2006]
 3–5 ... [Aufgehoben am 13. 9. 2006]
 
 Art. 129a [Eingefügt am 13. 9. 2006]
-Arbeitszeitsaldi bei Übertritt oder Austritt
+Arbeitszeitsaldi bei Übertritt oder Beendigung des Arbeitsverhältnisses [Fassung vom 28. 11. 2007]
 1 Ein positiver oder negativer Arbeitszeitsaldo ist bis zum Übertritt in eine andere Organisationseinheit
 
 oder bis zum Austritt aus dem Kantonsdienst möglichst auszugleichen.
 2 Ein positiver Saldo wird finanziell auf der Basis des monatlichen Bruttogehalts, ohne Anteil 13.
 
 Monatsgehalt und ohne allfällige Zulagen, abgegolten, wenn ein Abbau der Plusstunden aus dienstlichen
-Gründen, wegen Krankheit oder Unfall bis zum Übertritt oder Austritt nicht möglich war.
-3 Besteht beim Austritt oder Übertritt ein negativer Saldo, wird das letzte Gehalt gekürzt bzw. das zu viel
+Gründen, wegen Krankheit oder Unfall bis zum Übertritt oder bis zur Beendigung des Arbeitsverhältnisses
+[Fassung vom 28. 11. 2007] nicht möglich war.
 
-ausgerichtete Gehalt auf der Basis des monatlichen Bruttogehalts, zuzüglich Anteil 13. Monatsgehalt und
-allfällige Zulagen, zurückgefordert.
+3 Besteht beim Übertritt bzw. bei der Beendigung des Arbeitsverhältnisses ein negativer Saldo, wird das
+
+letzte Gehalt gekürzt. Das zu viel ausgerichtete Gehalt wird auf der Basis des monatlichen Bruttogehalts,
+zuzüglich Anteil 13. Monatsgehalt und allfällige Zulagen, zurückgefordert. [Fassung vom 28. 11. 2007]
 Art. 129b [Eingefügt am 13. 9. 2006]
 Ausnahmsweise finanzielle Abgeltung von Ferien- und Zeitguthaben
 1 Ferien- und Zeitguthaben können ausnahmsweise finanziell abgegolten werden, wenn verbreitet ein
@@ -1665,7 +1692,6 @@ Art. 131 – 136
 ... [Aufgehoben am 13. 9. 2006]
 6.1.2 Teilzeitarbeit
 Art. 137
-
 Zuständigkeit; Grundsatz
 1 Die Ernennungsbehörde kann bewilligte Stellen in Teilzeitstellen aufteilen, wenn es die dienstlichen
 
@@ -1696,6 +1722,7 @@ wird.
 inhalten, Bedarf an Informationsfluss unter den Beteiligten, Möglichkeit zur gemeinsamen Wahrnehmung
 der Verantwortung und der Kompetenzen sowie die Eignung der sich bewerbenden Personen.
 Art. 142
+
 Unabhängige Arbeitsverhältnisse
 1 Mit den Jobsharing-Partnerinnen und -Partnern werden separate, voneinander unabhängige
 
@@ -1710,13 +1737,14 @@ Art. 143
 Zuständigkeit
 Zuständig zur Bewilligung der Feriendaten sind die Amtsvorsteherinnen und Amtsvorsteher oder die von
 ihnen bezeichneten Vorgesetzten.
-Art. 144
+Art. 144 [Fassung vom 28. 11. 2007]
 Ferienanspruch
-1 Der Ferienanspruch beträgt bei ganzjähriger Beschäftigung pro Kalenderjahr:
+1 Der Ferienanspruch beträgt für Mitarbeiterinnen und Mitarbeiter in den Gehaltsklassen 1 bis 18 pro
 
+Kalenderjahr:
 a
 
-22 Arbeitstage bis und mit dem Kalenderjahr, in dem das 49. Altersjahr vollendet wird,
+23 Arbeitstage bis und mit dem Kalenderjahr, in dem das 49. Altersjahr vollendet wird,
 
 b
 
@@ -1725,15 +1753,28 @@ bis und mit dem Kalenderjahr, in dem das 20. Altersjahr vollendet wird,
 
 c
 
-32 Arbeitstage vom Beginn des Kalenderjahrs an, in dem das 60. Altersjahr vollendet wird, sowie
-für Lernpersonal.
+32 Arbeitstage vom Beginn des Kalenderjahrs an, in dem das 60. Altersjahr vollendet wird.
 
-2 Für Mitarbeiterinnen und Mitarbeiter in den Gehaltsklassen 19 und höher liegen die Altersgrenzen für
+2 Der Ferienanspruch beträgt für Mitarbeiterinnen und Mitarbeiter in den Gehaltsklassen 19 bis 30 pro
 
-den Ferienanspruch gemäss Absatz 1 um fünf Jahre tiefer.
-3 Mitarbeiterinnen und Mitarbeiter, die nicht während des ganzen Kalenderjahrs im Kantonsdienst
+Kalenderjahr:
+a
 
-beschäftigt werden, haben einen anteilsmässigen Ferienanspruch.
+23 Arbeitstage bis und mit dem Kalenderjahr, in dem das 44. Altersjahr vollendet wird,
+
+b
+
+27 Arbeitstage vom Beginn des Kalenderjahrs an, in dem das 45. Altersjahr vollendet wird, sowie
+bis und mit dem Kalenderjahr, in dem das 20. Altersjahr vollendet wird,
+
+c
+
+32 Arbeitstage vom Beginn des Kalenderjahrs an, in dem das 55. Altersjahr vollendet wird.
+
+3 Lernende haben einen Ferienanspruch von 32 Arbeitstagen.
+4 Mitarbeiterinnen und Mitarbeiter, die nicht während des ganzen Kalenderjahrs im Kantonsdienst stehen,
+
+haben einen anteilsmässigen Ferienanspruch.
 Art. 145
 Teilzeitbeschäftigte
 Der Ferienanspruch der teilzeitlich tätigen Mitarbeiterinnen und Mitarbeiter besteht im gleichen Umfang
@@ -1754,6 +1795,7 @@ nach Absatz 1 nur auf die Arbeitsabwesenheit abgestellt, deren Dauer einen Monat
 Art. 147
 Krankheit vor Ferienantritt
 Können die Ferien infolge Krankheit oder Unfalls auf den festgesetzten Zeitpunkt hin nicht angetreten
+
 werden, besteht ein Anspruch auf Ferienverschiebung. Es ist ein entsprechendes Arztzeugnis
 einzureichen.
 Art. 148
@@ -1781,20 +1823,19 @@ Buchstabe a zu beziehen.
 
 Jahresferienanspruchs auf das folgende Kalenderjahr übertragen werden. Allfällig noch verbleibende
 weitere Ferienguthaben werden auf das Langzeitkonto gemäss Artikel 160a ff. übertragen.
-Art. 150
-Entschädigung für nicht bezogene Ferien
-1 Eine finanzielle Abgeltung der Ferien ist möglich und kann durch die Direktionen und die Staatskanzlei
+Art. 150 [Fassung vom 28. 11. 2007]
+Ausgleich des Ferienanspruchs
+1 Ferienguthaben sind bis zum Übertritt in eine andere Organisationseinheit oder bis zur Beendigung des
 
-bewilligt werden, wenn die Ferien aus dienstlichen Gründen oder wegen Krankheit und Unfall bis zum
-Zeitpunkt des Austritts aus dem Kantonsdienst oder des Übertritts in eine andere Organisationseinheit
+Arbeitsverhältnisses möglichst auszugleichen.
+2 Sie werden auf der Basis des aktuellen monatlichen Bruttogehalts, ohne Anteil 13. Monatsgehalt und
 
-nicht mehr bezogen werden können. [Fassung vom 13. 9. 2006]
-2 Für die finanzielle Abgeltung ist das aktuelle monatliche Bruttogehalt massgebend, ohne 13.
+ohne allfällige Zulagen, abgegolten, wenn ein Abbau aus dienstlichen Gründen, wegen Krankheit, Unfall
+oder Tod bis zum Übertritt oder bis zur Beendigung des Arbeitsverhältnisses nicht möglich war.
+3 Beim Übertritt oder bei der Beendigung des Arbeitsverhältnisses zu viel bezogene Ferien werden mit
 
-Monatsgehalt und ohne allfällige Zulagen. [Fassung vom 13. 9. 2006]
-3 Bei Beendigung des Arbeitsverhältnisses infolge Todes werden nicht bezogene Ferien nicht ausbezahlt
-
-und zu viel bezogene Ferien nicht verrechnet.
+dem letzten Gehalt auf der Basis des monatlichen Bruttogehalts, ohne Anteil 13. Monatsgehalt und ohne
+allfällige Zulagen, verrechnet.
 6.3 Arbeitsfreie Tage
 Art. 151
 Grundsatz
@@ -1821,6 +1862,7 @@ sie nicht als arbeitsfreie Tage nachgewährt. [Fassung vom 13. 9. 2006]
 Halbtage und gekürzte Soll-Arbeitszeit, unabhängig von der Arbeitszeitschichtung, im Umfang des
 Beschäftigungsgrads.
 Art. 152
+
 Besondere Regelung
 Mitarbeiterinnen und Mitarbeiter, die während der üblichen dienstfreien Tage arbeiten müssen, haben
 Anspruch auf einen entsprechenden Ersatz in Form von Freizeit.
@@ -1845,7 +1887,6 @@ Begriff
 Als Urlaub gilt jede auf Gesuch hin bewilligte bezahlte oder unbezahlte Dienstabwesenheit.
 Art. 156
 Bezahlter Kurzurlaub
-
 1 Die Amtsvorsteherinnen oder Amtsvorsteher oder die von ihnen ermächtigten Stellen können bezahlte
 
 Kurzurlaube im Einzelfall wie folgt bewilligen:
@@ -1898,6 +1939,7 @@ e
 nach Massgabe von Artikel 160c zum Bezug von Langzeitguthaben.
 
 Art. 157
+
 Unbezahlter Urlaub
 1 Zur Bewilligung von unbezahltem Urlaub sind die Direktionen, die Staatskanzlei oder die von ihnen
 
@@ -1933,7 +1975,6 @@ Beiträge des Kantons
 2 Über Gesuche entscheiden die Direktionen und die Staatskanzlei im Einvernehmen mit dem
 
 Personalamt.
-
 Art. 160
 Meldung an das Personalamt
 Die Dauer jedes bewilligten unbezahlten Urlaubs sowie die Regelung der Versicherungen während
@@ -1995,7 +2036,6 @@ in Form eines Mitarbeitergesprächs vor.
 3 Kernpunkte des Mitarbeitergesprächs sind die Zielvereinbarung, die Arbeitsbedingungen, das
 
 Arbeitsklima und die Führungskultur, die beruflichen Entwicklungsmöglichkeiten und Perspektiven sowie
-
 die Leistungs- und Verhaltensbeurteilung.
 Art. 162
 Instrumentarium
@@ -2068,7 +2108,6 @@ Trennung von Leistungs- und Verhaltensbeurteilung und Mitarbeitergespräch
 Bei Bedarf kann die Leistungs- und Verhaltensbeurteilung zeitlich getrennt von den übrigen Inhalten des
 Mitarbeitergesprächs durchgeführt werden.
 7.2 Aus- und Weiterbildung
-
 7.2.1 Allgemeines
 Art. 167
 Grundsatz
@@ -2091,6 +2130,7 @@ Kurse der Direktionen und der Staatskanzlei
 Die Direktionen, die Staatskanzlei, Ämter und Anstalten können fachbezogene Veranstaltungen für
 Teilnehmerinnen und Teilnehmer aus der ganzen Kantonsverwaltung anbieten.
 Art. 171
+
 Anrechnung als Arbeitszeit
 Die Teilnahme an internen Weiterbildungsveranstaltungen gilt grundsätzlich als Arbeitszeit und ist in der
 Regel nicht Gegenstand einer Rückerstattungsverpflichtung.
@@ -2121,7 +2161,6 @@ Unterkunft, Verpflegung und Reise, Schul-, Kurs- und Tagungsgelder sowie die Kos
 2 Für Geistliche gelten die landeskirchlichen Bestimmungen.
 
 Art. 175
-
 Urlaub
 1 Für den Besuch von externen Weiterbildungsveranstaltungen kann Urlaub nach Massgabe des
 
@@ -2161,6 +2200,7 @@ Jahr pro Einzelereignis 12 000 Franken betragen oder übersteigen.
 7.2.4 Rückzahlungspflicht
 Art. 176
 Schriftliche Verpflichtung
+
 1 Leistet der Kanton an die Kosten der Weiterbildung Beiträge von über 5000 Franken oder wird ein
 
 bezahlter Urlaub von insgesamt mehr als zehn Arbeitstagen gewährt, hat sich die Mitarbeiterin oder der
@@ -2231,6 +2271,7 @@ Art. 182
 Berechnung und Rechnungsstellung
 Der rückzahlbare Betrag wird vom Personalamt eingefordert und an die jeweiligen Organisationseinheiten
 weitergeleitet.
+
 Art. 183
 Ausnahmeregelung
 Der Regierungsrat kann für bestimmte Personalkategorien oder Berufsgruppen bezüglich der
@@ -2284,6 +2325,7 @@ einem anerkannten Krankenversicherer abschliessen.
 Art. 190
 Beitritt
 Der Beitritt zur Zusatz-Krankenversicherung ist freiwillig.
+
 Art. 191
 Verwaltung und Vollzug
 Die Verwaltung des Zusatz-Krankenversicherungsvertrags sowie der Vollzug der sich daraus ergebenden
@@ -2311,7 +2353,6 @@ Wert der Dienstwohnungen
 
 eines Mietwertfaktors durch das Amt für Grundstücke und Gebäude festgelegt. Der Dienstwohnungswert
 einschliesslich Nebenkosten soll in der Regel 30 Prozent des Bruttogehaltes des
-
 Dienstwohnungsbenützenden nicht übersteigen.
 2 Der Wert der Dienstwohnungen wird vom Gehalt in Abzug gebracht.
 
@@ -2376,7 +2417,6 @@ Belastungen richtig eingereiht ist.
 4 Für die Beschlussfassung über Gesuche um Überprüfung der Stelleneinreihung müssen mindestens
 
 sechs Mitglieder der Personalkommission anwesend sein.
-
 5 Die Mitglieder der Personalkommission haben die gesetzlichen Ausstandsvorschriften zu befolgen. Sie
 
 haben ebenfalls in Ausstand zu treten, wenn sie direkte Vorgesetzte oder Untergebene der
@@ -2406,6 +2446,7 @@ einer anderen Körperschaft des öffentlichen Rechts tätig ist.
 2 Als öffentliches Amt gilt ebenfalls die Dienstleistung in örtlichen oder regionalen Feuerwehren im
 
 Rahmen der Einsätze und der üblichen Ausbildung, einschliesslich der Kaderausbildung.
+
 Art. 200
 Vorbehalt
 Die Ausübung eines öffentlichen Amts kann durch die Aufsichtsbehörde untersagt werden, wenn die
@@ -2433,7 +2474,6 @@ festzulegen.
 10.2 Nebenbeschäftigung
 Art. 203
 Grundsatz
-
 1 Jede Nebenbeschäftigung, welche die Amtstätigkeit beeinträchtigt, ist unzulässig. Eine Beeinträchtigung
 
 liegt insbesondere vor, wenn ein Interessenkonflikt besteht oder die Arbeitskraft dauernd und erheblich
@@ -2507,7 +2547,6 @@ Dienstweg zu erfolgen. In Personalfragen können sich die Mitarbeiterinnen und M
 Personaldienste der Direktionen, der Staatskanzlei, der selbstständigen Organisationseinheiten und der
 Ämter wenden.
 Art. 208
-
 Mitteilungspflicht an das Personalamt
 Soweit in dieser Verordnung eine Mitteilung an das Personalamt vorgeschrieben wird, hat diese nur zu
 erfolgen, wenn das Personalamt für die Mutation der Gehaltsdaten zuständig ist.
@@ -2537,6 +2576,7 @@ Streitigkeiten über den individuellen Gehaltsaufstieg
 
 Artikel 45 nicht einverstanden, können sie innert dreissig Tagen seit Zustellung der neuen
 Gehaltsabrechnung ein Begehren um Erlass einer Verfügung bei ihrer Ernennungsbehörde stellen.
+
 2 Bevor die Betroffenen das Begehren einreichen, ersuchen sie um eine persönliche Aussprache mit der
 
 vorgesetzten Person.
@@ -2581,7 +2621,6 @@ beschuldigten Person.
 
 bezeichnete Person vertreten. Die Vertreterin oder der Vertreter kann sich während der Verhandlung
 begleiten und beraten lassen.
-
 6 Die betroffene Ernennungsbehörde erstattet dem Personalamt Meldung, sobald sie vom Eingang eines
 
 Schlichtungsbegehrens bei der Schlichtungskommission gegen Diskriminierungen im Erwerbsleben
@@ -2609,6 +2648,7 @@ Jahresgehalts.
 
 ist, erhalten nach zwanzig Dienstjahren und nach 25 Dienstjahren je eine Treueprämie im Umfang eines
 1/13 des Jahresgehalts.
+
 3 Personen, deren Treueprämie nach 30, 35, 40 oder 45 Dienstjahren zwischen dem 1. Juli 2005 und 31.
 
 Dezember 2005 fällig wird, erhalten eine Treueprämie im Umfang eines 1/13 des Jahresgehalts. [Fassung
@@ -2639,7 +2679,6 @@ Unverschuldete Entlassung
 Personalamt zur Weitervermittlung schriftlich gemeldet werden, haben im Fall der unverschuldeten
 Entlassung Anspruch auf die altrechtlichen Leistungen gemäss Artikel 51 des Reglementes Nr. 1
 Mitgliedschaft und Leistungen der Bernischen Pensionskasse (Fassung vom 27. September 1993/revidiert
-
 per 1. Juli 2001 [BSG 153.411.101]), wenn das alte Recht eine günstigere Regelung vorsieht.
 2 Die Kumulation von altrechtlichen Leistungen mit einer Abgangsentschädigung nach Artikel 123 ist
 
@@ -2662,6 +2701,7 @@ Die vor dem Inkrafttreten dieses Erlasses angerechneten Gehaltsstufen werden dur
 dem Faktor zwei in Gehaltsstufen und Vorstufen nach neuem Recht umgewandelt. Das bisherige Gehalt
 wird dadurch nominell nicht verändert.
 Art. 223
+
 Befristete Einreihungen
 1 Die Direktorinnen und Direktoren der Lehrerinnen- und Lehrerbildung werden wie folgt eingereiht:
 
@@ -2703,9 +2743,7 @@ Die folgenden Beschlüsse des Regierungsrates werden aufgehoben:
 1. RRB 4671/84 (Leistungen Dritter),
 2. RRB 1716/96 (RPU),
 3. RRB 1041/98 (Mitarbeitergespräch),
-
 4. RRB 3190/04 (Leistungsprämie).
-
 Art. 226
 Inkrafttreten
 Diese Verordnung tritt am 1. Juli 2005 in Kraft.
@@ -2713,7 +2751,7 @@ Bern, 18. Mai 2005
 Im Namen des Regierungsrates
 Die Präsidentin: Egger-Jenzer
 Der Staatsschreiber: Nuspliger
-Anhang I [Fassung vom 22. 2. 2006]
+Anhang I [Fassung vom 28. 11. 2007]
 Einreihung der Stellen in die Gehaltsklassen
 Mit * ergänzte Funktionen werden nach Artikel 34a durch die Bewertungskommission begleitet.
 GK Stellenbezeichnung
@@ -2725,6 +2763,7 @@ GK Stellenbezeichnung
 30 Vorsteher(in) Finanzkontrolle
 29 Direktor(in) Psychiatriezentrum Münsingen
 29 Direktor(in) Psychiatrische Dienste Biel-Seeland-Berner Jura
+
 29 Rektor(in) Berner Fachhochschule (BFH)
 29 Rektor(in) Pädagogische Hochschule (PH)
 29 Verwaltungsdirektor(in) Universität
@@ -2746,7 +2785,6 @@ GK Stellenbezeichnung
 28 Vizedirektor(in) Klinik II
 28 Vizestaatsschreiber(in)
 28 Vorsteher(in) Amt für Betriebswirtschaft und Aufsicht
-
 28 Vorsteher(in) Amt für Bevölkerungsschutz, Sport und Militär
 28 Vorsteher(in) Amt für Gemeinden und Raumordnung
 28 Vorsteher(in) Amt für Gewässerschutz und Abfallwirtschaft
@@ -2767,6 +2805,7 @@ GK Stellenbezeichnung
 28 Vorsteher(in) Spitalamt
 28 Vorsteher(in) Strassenverkehrs- und Schifffahrtsamt
 28 Vorsteher(in) Wasserwirtschaftsamt [Fassung vom 26. 10. 2005]
+
 27 Abteilungsleiter(in) Klinik
 27 Abteilungsvorsteher(in) Ia
 27 Abteilungsvorsteher(in) Ia Polizei
@@ -2774,6 +2813,7 @@ GK Stellenbezeichnung
 27 Departementsleiter(in) BFH
 27 Direktor(in) Anstalt I
 27 Direktor(in) Lehrerinnen- und Lehrerbildung II
+27 Finanzplaner(in)
 27 Gerichtspräsident(in)
 27 Kommunikationsbeauftragte(r) des Regierungsrates [Eingefügt am 16. 5. 2007]
 27 Institutsleiter(in) I PH
@@ -2789,7 +2829,6 @@ GK Stellenbezeichnung
 27 Vorsteher(in) Alters- und Behindertenamt
 27 Vorsteher(in) Amt für Information
 27 Vorsteher(in) Amt für Kultur
-
 27 Vorsteher(in) Amt für zentrale Dienste der Erziehungsdirektion
 27 Vorsteher(in) Amt für Umweltkoordination und Energie [Fassung vom 26. 10. 2005]
 27 Vorsteher(in) Ratssekretariat
@@ -2801,6 +2840,7 @@ GK Stellenbezeichnung
 26 Fachspezialist(in) la *
 26 Institutsleiter(in) II PH
 26 Leitende(r) Arzt, Ärztin
+26 Leiter(in) Finanzen la
 26 Leiter(in) Recht Direktion II
 26 Ober-/Verwaltungsgerichtsschreiber(in)
 26 Projektleiter(in) lII*
@@ -2808,14 +2848,17 @@ GK Stellenbezeichnung
 25 Abteilungsvorsteher(in) II
 25 Abteilungsvorsteher(in) II Polizei
 25 Bau-Projektmanager(in) l *
+
 25 Direktor(in) Anstalt III
 25 Direktor(in) Lehrerinnen- und Lehrerbildung III
 25 Dozent(in) I
 25 Fachbereichsleiter(in) Inforama I
 25 Fachspezialist(in) l *
 25 Fischereiinspektor(in)
+25 HR-Leiter(in) l
 25 Jagdinspektor(in)
 25 Kreisgrundbuchverwalter(in) Ia
+25 Leiter(in) Finanzen l
 25 Leitende(r) Psychologe, Psychologin Ia
 25 Leitende(r) oder spezialisierte(r) Spitalfacharzt, -ärztin
 25 Naturschutzinspektor(in)
@@ -2830,26 +2873,25 @@ GK Stellenbezeichnung
 24 Beauftragte(r) / Koordinator(in)
 24 Beauftragte/r für Kindesschutz [Eingefügt am 24. 5. 2006]
 24 Direktor(in) Lehrerinnen- und Lehrerbildung IV
-24 Dozent(in) BFH
-24 Dozent(in) I PH
-
+24 Dozent(in) II
 24 Fachbereichsleiter(in) Inforama II
 24 Fachspezialist(in) ll *
+24 HR-Leiter(in) II
 24 Kreisgrundbuchverwalter(in) I
+24 Leiter(in) Finanzen II
 24 Leitende(r) Psychologe, Psychologin I
 24 Leiter(in) Pflegedienst I
-24 Leiter(in) Verkehrsprüfzentrum Ia
+24 Leiter(in) Verkehrsprüfzentrum l
 24 Oberarzt, -ärztin II
 24 Projektleiter(in) V *
 24 Schulinspektor(in)
 24 Spitalfacharzt, -ärztin
-24 Vorsteher(in) Finanz- und Rechnungswesen I
-24 Vorsteher(in) Informatikabteilung I
 24 Vorsteher(in) Kantonale Fachstelle für die Gleichstellung von Frauen und Männern
 24 Vorsteher(in) regionales Betreibungs- und Konkursamt II
 23 Abteilungsleiter(in) / Fachlehrer(in) GSO I
 23 Abteilungsvorsteher(in) IV
 23 Abteilungsvorsteher(in) IV Polizei
+
 23 Abteilungsvorsteher(in) IV Spezialfahndung Polizei
 23 Architekt(in) I / Ingenieur(in) I
 23 Bereichsleiter I Anstalt
@@ -2859,28 +2901,28 @@ GK Stellenbezeichnung
 23 Bereichsleiter(in) Naturschutz I
 23 Betreibungs- und Konkursbeamte, -beamtin I
 23 Direktor(in) Lehrerinnen- und Lehrerbildung V
-23 Dozent(in) II
-23 Dozent(in) II PH
+23 Dozent(in) III
 23 Fachbereichsleiter(in) Inforama III
 23 Gerichtsschreiber(in)
+23 HR-Leiter(in) III
+23 Informatiker(in) l
 23 Jugendgerichtsschreiber(in)
 23 Kreisgrundbuchverwalter(in) II
+23 Leiter(in) Finanzen III
 23 Leitende(r) Psychologe, Psychologin II
 23 Leitende(r) Sozialpädagoge, -pädagogin I
 23 Leiter(in) Pflegedienst II
-23 Leiter(in) Verkehrsprüfzentrum I
+23 Leiter(in) Verkehrsprüfzentrum lI
 23 Oberförster(in)
 23 Pfarrer(in)
 23 Praxislehrkraft mit erweitertem Auftrag I PH
 23 Projektleiter(in) Vl *
-23 Regionalpfarrer(in) I
+23 Regionalpfarrer(in)
 23 Steuerchefexperte, -expertin
-
 23 Steuerexperte, -expertin I
 23 Steuerexperten-Gruppenchef, -chefin
 23 Stv. Oberarzt, -ärztin
 23 Vorsteher(in) Berufsschule für Pflege, Schwerpunkt Psychiatrie
-23 Vorsteher(in) Informatikabteilung II
 23 Vorsteher(in) Staatskasse I
 23 Wissenschaftliche(r) Mitarbeiter(in) I
 22 Abteilungsleiter(in) / Fachlehrer(in) GSO II
@@ -2891,14 +2933,19 @@ GK Stellenbezeichnung
 22 Bereichsleiter(in) Fischerei II
 22 Bereichsleiter(in) Naturschutz II
 22 Betreibungs- und Konkursbeamte, -beamtin II
-22 Dozent(in) III
+22 Controller(in) l
+
+22 Dozent(in) IV
 22 Fachbereichsleiter(in) Inforama IV
 22 Fachsteuerexperten-Gruppenchef, -chefin
+22 HR-Fachspezialist(in) l
+22 Informatiker(in) lI
 22 Landwirtschaftslehrer(in) / -berater(in) I
+22 Leiter(in) Personaldienst l
 22 Leitende(r) Revisor(in) / Leitende(r) Controller(in)
+22 Leiter(in) Finanzen IV
 22 Leiter(in) Fischereiwirtschaft
 22 Leiter(in) Haushaltungsschule I
-22 Leiter(in) Verkehrsprüfzentrum II
 22 Oberassistent(in)
 22 Praxislehrkraft mit erweitertem Auftrag II PH
 22 Psychologe, Psychologin I
@@ -2907,8 +2954,6 @@ GK Stellenbezeichnung
 22 Steuerexperte, -expertin II
 22 Strasseninspektor(in)
 22 Verwalter(in) Schule I
-22 Vorsteher(in) Finanz- und Rechnungswesen II
-22 Vorsteher(in) Informatikabteilung III
 22 Vorsteher(in) Staatskasse II
 22 Wissenschaftliche(r) Mitarbeiter(in) II
 21 Abteilungsvorsteher(in) VI
@@ -2917,20 +2962,21 @@ GK Stellenbezeichnung
 21 Assistenzarzt, -ärztin I
 21 Bereichsleiter III Anstalt
 21 Betreibungs- und Konkursbeamte, -beamtin III
-
+21 Controller(in) II
 21 Dienstchef(in) I Fahndung Polizei
 21 Dienstchef(in) I Stationierte / Mobile Polizei
 21 Dienstchef(in) Ia
-21 Dozent(in) IV
+21 Dozent(in) V
 21 Fachsteuerexperte, -expertin I
-21 Informatikkoordinator(in) I
+21 HR-Fachspezialist(in) lI
+21 Informatiker(in) lII
 21 Landwirtschaftslehrer(in) / -berater(in) II
 21 Lebensmittelinspektor(in)
+21 Leiter(in) Finanzen V
 21 Leiter(in) Haushaltungsschule II
 21 Leiter(in) Hotellerie I
-21 Leiter(in) Informatikdienst I
-21 Leiter(in) Rechnungswesen I
-21 Leiter(in) Verkehrsprüfzentrum III
+
+21 Leiter(in) Personaldienst II
 21 Leiter(in) zentraler Terminologiedienst
 21 Leiter(in) zentraler Übersetzungsdienst
 21 Pfarrverweser(in) I
@@ -2947,7 +2993,6 @@ GK Stellenbezeichnung
 20 Berufsschullehrer(in) Gesundheitswesen I
 20 Betriebsleiter(in) / Fachlehrer(in) GSO I
 20 Chef(in) Administration Polizei
-20 Chefinstruktor(in) Zivilschutz
 20 Dienstchef(in) Aus- und Weiterbildung Polizei
 20 Dienstchef(in) I
 20 Dienstchef(in) I Anstalt
@@ -2956,24 +3001,24 @@ GK Stellenbezeichnung
 20 Dienstchef(in) Regionale Einsatzzentrale Polizei
 20 Dienstchef(in) Unfalldienst Polizei
 20 Diplompsychologe, -psychologin I
+20 Fachspezialist(in) Finanz- und Rechnungswesen l
 20 Fachsteuerexperte, -expertin II
 20 Hilfsgeistliche(r) I
 20 Höhere(r) Sachbearbeiter(in) I
-20 Informatikkoordinator(in) II
-
+20 HR-Fachspezialist(in) lII
+20 Informatiker(in) lV
 20 Landwirtschaftslehrer(in) / -berater(in) III
+20 Leiter(in) Rechnungswesen l
 20 Leitende(r) Sozialpädagoge, -pädagogin II
 20 Leiter(in) geschützte Werkstätten I
 20 Leiter(in) Haushaltungsschule III
-20 Leiter(in) Informatikdienst II
-20 Leiter(in) Rechnungswesen II
 20 Oberschwester, -pfleger
 20 Pfarrverweser(in) II
 20 Projektleiter(in) lX *
 20 Psychologe, Psychologin III
 20 Raumplaner(in)
-20 Regionalpfarrer(in) II
 20 Revisor(in) / Controller(in) I
+
 20 Sozialarbeiter(in) Ia
 20 Sozialarbeiter(in)-Therapeut(in)
 20 Übersetzer(in)-Terminologe / -Terminologin I
@@ -2981,6 +3026,7 @@ GK Stellenbezeichnung
 20 Wissenschaftliche(r) Mitarbeiter(in) BFH IV
 19 Assistent(in) II
 19 Assistenzarzt, -ärztin III
+19 Bereichsleiter(in) Verkehrsprüfzentrum
 19 Berufsschullehrer(in) Gesundheitswesen II
 19 Betriebsleiter(in) / Fachlehrer(in) GSO II
 19 Bibliotheks-Fachreferent(in)
@@ -2988,14 +3034,16 @@ GK Stellenbezeichnung
 19 Dienstchef(in) II Anstalt
 19 Dienstchef(in) III Stationierte / Mobile Polizei
 19 Diplompsychologe, -psychologin II
+19 Fachspezialist(in) Finanz- und Rechnungswesen II
 19 Gerichtssekretär(in) I
 19 Gruppenchef(in) Fahndung Polizei
 19 Höhere(r) Sachbearbeiter(in) II
-19 Informatikkoordinator(in) III
+19 Informatiker(in) V
 19 Lehrer(in) / Berater(in) Hauswirtschaft I
-19 Leitende(r) Verkehrsexperte, -expertin
 19 Leiter(in) geschützte Werkstätten II
 19 Leiter(in) Hotellerie II
+19 Leiter(in) Personaldienst III
+19 Leiter(in) Rechnungswesen II
 19 Pflegeexperte, -expertin I
 19 Psychologe, Psychologin IV
 19 Revisor(in) II
@@ -3003,17 +3051,17 @@ GK Stellenbezeichnung
 19 Sozialpädagoge, -pädagogin I
 19 Strasseninspektor-Stellvertreter(in) I
 19 Stv. Oberschwester, -pfleger
-
 19 Technische(r) Inspektor(in) I
 19 Terminolog(in)-Übersetzer(in)
 19 Übersetzer(in)-Terminologe / -Terminologin II
 19 Verwalter(in) Schule III
-19 Zivilschutz-Kreisleiter(in)
 19 Wissenschaftliche(r) Mitarbeiter(in) BFH V
 18 Assistent(in) I BFH
 18 Assistent(in) III
+18 Assistenzarzt, -ärztin IV
 18 Berufsschullehrer(in) Gesundheitswesen III
 18 Betriebsleiter(in) Landwirtschaft I
+
 18 Controller(in) II
 18 Dienstchef(in) III
 18 Dienstchef(in) IV Stationierte / Mobile Polizei
@@ -3021,23 +3069,25 @@ GK Stellenbezeichnung
 18 Dienstchef(in) Verkehr Polizei
 18 Diplompsychologe, -psychologin III
 18 Fachlehrer(in) GSO I
+18 Fachspezialist(in) Finanz- und Rechnungswesen III
 18 Familientherapeut(in)
 18 Förster(in) I
 18 Gruppenchef(in) Unfalldienst Polizei
 18 Hilfsgeistliche(r) II
 18 Höhere(r) Sachbearbeiter(in) III
 18 Hygieneschwester, -pfleger
-18 Informatikbetreuer(in) I
+18 Informatiker(in) VI
 18 Laborleiter(in) I
 18 Landwirtschaftliche(r) / Hauswirtschaftliche(r) Berater(in) I
 18 Landwirtschaftslehrer(in) / -berater(in) IV
 18 Leiter(in) Ergotherapie
+18 Personalfachmann,-frau l
 18 Leiter(in) Physiotherapie
-18 Leiter(in) Rechnungswesen III
 18 Leiter(in) Teilbereich Hotellerie I
 18 Leiter(in) von Teilbereichen Schulverwaltung
 18 Milchwirtschaftliche(r) Inspektor(in)
 18 Mitarbeiter(in) I Fahndung Polizei
+18 Personalfachmann,-frau l
 18 Pflegeexperte, -expertin II
 18 Techniker(in) Ia
 18 Sachbearbeiter(in) Tax. Gruppenchef, -chefin I
@@ -3045,15 +3095,15 @@ GK Stellenbezeichnung
 18 Sozialarbeiter(in) II
 18 Sozialpädagoge, -pädagogin II
 18 Stationsschwester, -pfleger
-
 18 Strasseninspektor-Stellvertreter(in) II
-18 Verkehrsexperte, -expertin I
+18 Verkehrsexperte, -expertin l
 18 Werkstattleiter(in) I
-18 Zivilschutz-Instruktor(in)
 18 Zivilstandsbeamter, -beamtin
 17 Atelierleiter(in)
 17 Betriebsleiter(in) Landwirtschaft II
+17 Buchhalter(in) l
 17 Dienstchef(in) IV
+
 17 Dienstchef(in) V Polizei
 17 Dienstchef(in) V Stationierte / Mobile Polizei
 17 Dipl. Gesundheitsschwester, -pfleger DN II
@@ -3067,17 +3117,17 @@ GK Stellenbezeichnung
 17 Gruppenchef(in) Verkehr Polizei
 17 Hilfsgeistliche(r) III
 17 Höhere(r) Sachbearbeiter(in) IV
-17 Informatikbetreuer(in) II
+17 Informatiker(in) VII
 17 Küchenchef(in) I
 17 Laborleiter(in) IIa
 17 Lehrer(in) / Berater(in) Hauswirtschaft II
-17 Leiter(in) Rechnungswesen IV
 17 Leiter(in) Teilbereich Hotellerie II
 17 Mitarbeiter(in) II Fahndung Polizei
 17 Mitarbeiter(in) Regionale Einsatzzentrale Polizei
 17 Mitarbeiter(in) Unfalldienst Polizei
 17 Musiktherapeut(in)
 17 Naturschutzaufseher(in) I
+17 Personalfachmann, -frau II
 17 Physiotherapeut(in) I
 17 Revierförster(in)
 17 Sozialarbeiter(in) III
@@ -3088,13 +3138,15 @@ GK Stellenbezeichnung
 17 Stv. Stationsschwester, -pfleger
 17 Techniker(in) I
 17 Technische(r) Inspektor(in) II
-
+17 Verkehrsexperte, -expertin lI
 17 Werkstattleiter(in) II
 17 Wildhüter(in) I
 16 Assistent(in) II BFH
 16 Betreuer(in) Gruppenleiter(in)
 16 Bibliotheksleiter(in) I
+16 Buchhalter(in) II
 16 Chefpräparator(in)
+
 16 Dienstchef(in) V
 16 Dipl. Krankenschwester, -pfleger DN II, Gruppenleiter(in)
 16 Ergotherapeut(in) II
@@ -3102,7 +3154,7 @@ GK Stellenbezeichnung
 16 Fischereiaufseher(in) II
 16 Gerichtssekretär(in) II
 16 Gruppenchef(in) Stationierte / Mobile Polizei
-16 Informatikbetreuer(in) III
+16 Informatiker(in) VIII
 16 Küchenchef(in) II
 16 Laborleiter(in) II
 16 Landwirtschaftliche(r) / Hauswirtschaftliche(r) Berater(in) II
@@ -3116,6 +3168,7 @@ GK Stellenbezeichnung
 16 Mitarbeiter(in) I Polizei mit besonderen Aufgaben
 16 Mitarbeiter(in) I Verkehr Polizei
 16 Naturschutzaufseher(in) II
+16 Personalfachmann, -frau III
 16 Physiotherapeut(in) II
 16 Sachbearbeiter(in) Ia
 16 Sachbearbeiter(in) Tax. Gruppenchef, -chefin II
@@ -3125,18 +3178,18 @@ GK Stellenbezeichnung
 16 Technische(r) Sachbearbeiter(in) Ia
 16 Unterrichtsassistent(in)
 16 Unterrichtsassistent(in) Dentalhygiene
-16 Verkehrsexperte, -expertin II
+16 Verkehrsexperte, -expertin lII
 16 Wildhüter(in) II
 15 Betreuer(in) I
-15 Buchhalter(in) I
+15 Buchhalter(in) III
 15 Dipl. Krankenschwester, -pfleger DN II
 15 Dipl. Krankenschwester, -pfleger mit dreijähriger Ausbildung AKP, Psy. KP, KWS
-
 15 Ernährungsberater(in)
 15 Forstwart-Vorarbeiter(in)
 15 Gruppenchef(in) I
-15 Informatikbetreuer(in) IV
+15 Informatiker(in) IX
 15 Krippenleiter(in) I
+
 15 Küchenchef(in) III
 15 Laborant(in) Ia
 15 Leitende(r) Zahntechniker(in)
@@ -3145,6 +3198,7 @@ GK Stellenbezeichnung
 15 Mitarbeiter(in) II Polizei mit besonderen Aufgaben
 15 Mitarbeiter(in) II Verkehr Polizei
 15 Mitarbeiter(in) Stationierte / Mobile Polizei
+15 Personalassistent(in) l
 15 Sachbearbeiter(in) Taxation I
 15 Sachbearbeiter(in) Ib
 15 Sekretariatsleiter(in) I
@@ -3153,34 +3207,36 @@ GK Stellenbezeichnung
 15 Technische(r) Operationsassistent(in)
 15 Technische(r) Sachbearbeiter(in) I
 15 Übersetzer(in)-Terminologe / -Terminologin III
-15 Verkehrsexperte, -expertin III
+15 Verkehrsexperte, -expertin lV
 15 Werkführer(in) Landwirtschaft I
 14 Aktivierungstherapeut(in) I
 14 Betreuer(in) II
 14 Bibliotheksleiter(in) II
-14 Buchhalter(in) II
 14 Dipl. Krankenschwester, -pfleger DN I
 14 Dipl. Krankenschwester, -pfleger ohne Registrierung SRK
 14 EEG-Assistent(in) I
 14 Forstwart(in)
 14 Gruppenchef(in) II
 14 Hausdienstleiter(in) I
+14 Informatiker(in) X
 14 Krippenleiter(in) II
 14 Küchenchef(in) IV
 14 Laborant(in) I
 14 Leitende(r) Tierpfleger(in)
 14 Leiter(in) Teilbereich Hotellerie IV
 14 Mitarbeiter(in) III Polizei mit besonderen Aufgaben
+14 Mitarbeiter(in) Rechnungswesen l
+14 Personalassistent(in) lI
 14 Pfleger(in) FA SRK I
 14 Radiologieassistent(in) I
 14 Sachbearbeiter(in) Ic
-
 14 Sachbearbeiter(in) Taxation II
 14 Sekretariatsleiter(in) II
+
 14 Spezialhandwerker(in) I
 14 Spezialhandwerker(in) Strassenunterhalt I
-14 Systembetreuer(in) I
 14 Techniker(in) II
+14 Verkehrsexperte, -expertin V
 14 Werkführer(in) Landwirtschaft II
 13 Aktivierungstherapeut(in) II
 13 Berufsarbeiter(in) Hotellerie I
@@ -3191,9 +3247,10 @@ GK Stellenbezeichnung
 13 Hausdienstleiter(in) II
 13 Laborant(in) II
 13 Leitende(r) Telefonist(in) Ia
-13 Mitarbeiter(in) Rechnungswesen I
+13 Mitarbeiter(in) Rechnungswesen II
 13 Mitarbeiter(in) Sicherheitsdienst I
 13 Miterzieher(in) I
+13 Personalassistent(in) lII
 13 Pfleger(in) FA SRK II
 13 Pharma-Assistent(in) I
 13 Präparator(in)
@@ -3202,7 +3259,6 @@ GK Stellenbezeichnung
 13 Sekretariatsleiter(in) III
 13 Spezialhandwerker(in) II
 13 Spezialhandwerker(in) Strassenunterhalt II
-13 Systembetreuer(in) II
 13 Technische(r) Sachbearbeiter(in) II
 13 Werkführer(in) Landwirtschaft III
 13 Zahntechniker(in) I
@@ -3216,17 +3272,15 @@ GK Stellenbezeichnung
 12 Landwirtschaftliche(r) Berufsmitarbeiter(in) I
 12 Leitende(r) Telefonist(in) I
 12 Leitende(r) Zahnmedizinische(r) Assistent(in)
-
 12 Medizinische(r) Praxisassistent(in) I
-12 Mitarbeiter(in) Rechnungswesen II
 12 Mitarbeiter(in) Sicherheitsdienst II
+
 12 Miterzieher(in) II
 12 Sachbearbeiter(in) Ie
 12 Sachbearbeiter(in) Schulsekretariat
 12 Sachbearbeiter(in) Taxation III
 12 Sekretär(in) I
 12 Strassenmeister(in) I
-12 Systembetreuer(in) III
 12 Technische(r) Inspektor(in) IV
 12 Technische(r) Sachbearbeiter(in) III
 12 Zahnhygieniker(in)
@@ -3248,7 +3302,6 @@ GK Stellenbezeichnung
 11 Zahnmedizinische(r) Assistent(in)
 10 Berufsarbeiter(in) III
 10 Bibliotheksangestellte(r)
-10 Mitarbeiter(in) Rechnungswesen III
 10 Mitarbeiter(in) Sicherheitsdienst III
 10 Sachbearbeiter(in) IIb
 10 Sekretär(in) III
@@ -3278,10 +3331,6 @@ Kleinkinderbetreuer(in)
 9
 
 Landwirtschaftliche(r) Berufsmitarbeiter(in) II
-
-9
-
-Mitarbeiter(in) Rechnungswesen IV
 
 9
 
@@ -3423,6 +3472,10 @@ Handwerkliche(r) Mitarbeiter(in) V
 
 Hotellerie-Mitarbeiter(in) IIId
 
+2
+
+Mitarbeiter/in Reinigungsdienst
+
 1
 
 Büromitarbeiter(in) III
@@ -3430,14 +3483,588 @@ Büromitarbeiter(in) III
 Anhang II
 Zuständigkeit für vertragliche Anstellungen nach Artikel 19 Absatz 1 Buchstaben b bis d und zur
 Bestimmung des individuellen Gehaltsbestandteils bei der Festlegung des Anfangsgehalts nach Artikel 38
-
 Absatz 1: [Fassung vom 13. 9. 2006]
 Die Zustimmung des Personalamts zur Festsetzung des individuellen Gehaltsbestandteils ist erforderlich,
 wenn die Direktionen oder die von ihnen ermächtigten Organisationseinheiten mit der Gewährung von
 Gehaltsstufen ausserhalb der folgenden Bandbreite liegen:
+Alter des Mitarbeiters, der
+Mitarbeiterin
 
-Anhang IV
+Gehaltsstufe
 
+von
+
+bis
+
+bis 20
+
+-12
+
+0
+
+21
+
+-12
+
+2
+
+22
+
+-12
+
+4
+
+23
+
+-12
+
+6
+
+24
+
+-12
+
+8
+
+25
+
+-10
+
+10
+
+26
+
+-8
+
+12
+
+27
+
+-6
+
+14
+
+28
+
+-4
+
+16
+
+29
+
+-2
+
+18
+
+30
+
+0
+
+20
+
+31
+
+2
+
+22
+
+32
+
+4
+
+24
+
+33
+
+6
+
+26
+
+34
+
+8
+
+28
+
+35
+
+10
+
+30
+
+36
+
+12
+
+32
+
+37
+
+14
+
+34
+
+38
+
+16
+
+36
+
+39
+
+18
+
+38
+
+40
+
+20
+
+40
+
+41
+
+21
+
+42
+
+42
+
+22
+
+44
+
+43
+
+23
+
+46
+
+44
+
+24
+
+48
+
+45
+
+25
+
+50
+
+46
+
+26
+
+52
+
+47
+
+27
+
+54
+
+48
+
+28
+
+56
+
+49
+
+29
+
+58
+
+50
+
+30
+
+60
+
+51
+
+31
+
+62
+
+52
+
+32
+
+64
+
+53
+
+33
+
+66
+
+54
+
+34
+
+68
+
+55
+
+35
+
+70
+
+56
+
+36
+
+72
+
+57
+
+37
+
+74
+
+58
+
+38
+
+76
+
+59
+
+39
+
+78
+
+60
+
+40
+
+80
+
+61
+
+41
+
+80
+
+62
+
+42
+
+80
+
+63
+
+43
+
+80
+
+64
+
+44
+
+80
+
+65
+
+45
+
+80
+
+Anhang IV [Eingefügt am 28. 11. 2007]
+Zuständigkeit für vertragliche Anstellungen nach Artikel 19 Absatz 1 Buchstaben b bis d und zur
+Bestimmung des individuellen Gehaltsbestandteils bei der Festlegung des Anfangsgehalts nach Artikel 38
+Absatz 6:
+Die Zustimmung des Personalamts zur Festsetzung des individuellen Gehaltsbestandteils für
+Reinigungspersonal mit Gehaltsaufstieg nach Artikel 49 ist erforderlich, wenn die Direktionen oder die von
+ihnen ermächtigten Organisationseinheiten mit der Gewährung von Gehaltsstufen ausserhalb der
+folgenden Bandbreite liegen:
+Alter des Mitarbeiters, der
+Mitarbeiterin
+
+Gehaltsstufe
+von
+
+bis
+
+bis 20
+
+0
+
+0
+
+21
+
+0
+
+2
+
+22
+
+0
+
+4
+
+23
+
+0
+
+6
+
+24
+
+0
+
+8
+
+25
+
+0
+
+10
+
+26
+
+0
+
+12
+
+27
+
+0
+
+14
+
+28
+
+0
+
+16
+
+29
+
+0
+
+18
+
+30
+
+0
+
+20
+
+31
+
+2
+
+22
+
+32
+
+4
+
+24
+
+33
+
+6
+
+26
+
+34
+
+8
+
+28
+
+35
+
+10
+
+30
+
+36
+
+10
+
+30
+
+37
+
+10
+
+30
+
+38
+
+11
+
+31
+
+39
+
+11
+
+31
+
+40
+
+11
+
+31
+
+41
+
+12
+
+32
+
+42
+
+12
+
+32
+
+43
+
+12
+
+32
+
+44
+
+13
+
+33
+
+45
+
+13
+
+33
+
+46
+
+13
+
+33
+
+47
+
+14
+
+34
+
+48
+
+14
+
+34
+
+49
+
+14
+
+34
+
+50
+
+15
+
+35
+
+51
+
+15
+
+35
+
+52
+
+15
+
+35
+
+53
+
+16
+
+36
+
+54
+
+16
+
+36
+
+55
+
+16
+
+36
+
+56
+
+17
+
+37
+
+57
+
+17
+
+37
+
+58
+
+17
+
+37
+
+59
+
+18
+
+38
+
+60
+
+18
+
+38
+
+61
+
+18
+
+38
+
+62
+
+19
+
+39
+
+63
+
+19
+
+39
+
+64
+
+19
+
+39
+
+65
+
+20
+
+40
+
+Anhang V
 18.5.2005 V
 BAG 05–42, in Kraft am 1. 7. 2005
 Änderungen
@@ -3464,3 +4091,5 @@ persönlichen Bedürfnisse der Mitarbeiterinnen und Mitarbeiter sowie der dienst
 abschliessend fest, auf welche Art der Abbau zu erfolgen hat.
 16.5.2007 V
 über die Organisation und die Aufgaben der Staatskanzlei, BAG 07–61 (II.), in Kraft am 1. 8. 2007
+28.11.2007 V
+BAG 08–10, in Kraft am 1. 3. 2008
