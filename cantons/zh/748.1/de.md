@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "748.1"
 title: "Gesetz über den Flughafen Zürich"
 lang: "de"
-version: "2007-05-01"
-source: "https://zh.odat.ch/cc/748.1-057.html"
+version: "2008-03-01"
+source: "https://zh.odat.ch/cc/748.1-060.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22467"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -37,6 +37,14 @@ Der Staat fördert den Flughafen Zürich zur Sicherstellung seiner volks- und ve
 <sup>1</sup> Dem Staat obliegt die Aufsicht über die Einhaltung der An- und Abflugrouten und der Nachtflugordnung des Flughafens Zürich. Er meldet Übertretungen der Aufsichtsbehörde des Bundes.
 
 <sup>2</sup> Die Gesellschaft stellt die im öffentlichen Interesse liegenden Daten zur Verfügung.
+
+<sup>3</sup> Der Staat wirkt darauf hin, dass eine Nachtflugsperre von sieben Stunden eingehalten wird. Werden, unabhängig vom Richtwert, 320 000 Flugbewegungen pro Jahr erreicht, fasst der Kantonsrat auf Antrag des Regierungsrates Beschluss darüber, ob der Staat auf eine Bewegungsbeschränkung hinwirken soll. Der Beschluss des Kantonsrates untersteht dem fakultativen Referendum.[^5]
+
+<sup>4</sup> Der Regierungsrat legt einen Richtwert zur Begrenzung der Anzahl der vom Fluglärm stark gestörten Personen (AsgP) fest. Der Richtwert orientiert sich an den Flugbewegungen des Jahres 2000.[^5]
+
+<sup>5</sup> Die Behörden des Kantons Zürich wirken darauf hin, dass der Richtwert nicht überschritten wird. Sie ergreifen rechtzeitig die in ihrer Kompetenz stehenden Massnahmen und nehmen Einfluss auf die Flughafenbetreiberin und auf den Bund.[^5]
+
+<sup>6</sup> Der Regierungsrat überwacht die Veränderung der Anzahl der vom Fluglärm stark gestörten Personen in Abstimmung mit den Vollzugsbehörden des Bundes. Er erstattet dem Kantonsrat jährlich Bericht über diese Entwicklung, deren Ursachen sowie über die allenfalls eingeleiteten Massnahmen.[^5]
 
 ###### § 4 Informations- und Meinungsaustausch
 
@@ -72,7 +80,7 @@ Der Entwurf der ersten Statuten bedarf der Zustimmung des Kantonsrates.
 
 ###### § 10 Pistenbau und Betriebsreglement
 
-Die Gesellschaft stellt sicher, dass ohne Zustimmung der Vertretung des Staates im Verwaltungsrat keine Gesuche an den Bund über Änderungen der Lage und Länge der Pisten und Gesuche um Änderungen des Betriebsreglementes[^5] mit wesentlichen Auswirkungen auf die Fluglärmbelastung beschlossen werden können.
+Die Gesellschaft stellt sicher, dass ohne Zustimmung der Vertretung des Staates im Verwaltungsrat keine Gesuche an den Bund über Änderungen der Lage und Länge der Pisten und Gesuche um Änderungen des Betriebsreglementes[^6] mit wesentlichen Auswirkungen auf die Fluglärmbelastung beschlossen werden können.
 
 ###### § 11 Übernahme von Verpflichtungen
 
@@ -82,7 +90,7 @@ Forderungen aus formellen Enteignungstatbeständen und passiven Schallschutzmass
 
 <sup>1</sup> Die Arbeitsverhältnisse des Personals der Flughafendirektion Zürich werden in privatrechtliche Anstellungsverhältnisse mit der Gesellschaft umgewandelt.
 
-<sup>2</sup> Die Gesellschaft schliesst den Anschlussvertrag mit der Vorsorgeeinrichtung für das Staatspersonal[^6] ab.
+<sup>2</sup> Die Gesellschaft schliesst den Anschlussvertrag mit der Vorsorgeeinrichtung für das Staatspersonal[^7] ab.
 
 ###### § 13 Gründungs- oder Fusionskosten
 
@@ -116,9 +124,9 @@ Der Regierungsrat ernennt die Vertreterinnen und Vertreter des Staates im Verwal
 
 ###### § 19 Weisungsrecht des Staates
 
-<sup>1</sup> Für Beschlüsse des Verwaltungsrates, welche Gesuche an den Bund über Änderungen der Lage und Länge der Pisten und Gesuche um Änderungen des Betriebsreglementes[^5] mit wesentlichen Auswirkungen auf die Fluglärmbelastung betreffen, erteilt der Regierungsrat der Staatsvertretung im Verwaltungsrat Weisungen.
+<sup>1</sup> Für Beschlüsse des Verwaltungsrates, welche Gesuche an den Bund über Änderungen der Lage und Länge der Pisten und Gesuche um Änderungen des Betriebsreglementes[^6] mit wesentlichen Auswirkungen auf die Fluglärmbelastung betreffen, erteilt der Regierungsrat der Staatsvertretung im Verwaltungsrat Weisungen.
 
-<sup>2</sup> Weisungen betreffend die Zustimmung zu Gesuchen an den Bund über die Änderung der Lage und Länge der Pisten genehmigt der Kantonsrat in der Form des referendumsfähigen Beschlusses.[^7]
+<sup>2</sup> Weisungen betreffend die Zustimmung zu Gesuchen an den Bund über die Änderung der Lage und Länge der Pisten genehmigt der Kantonsrat in der Form des referendumsfähigen Beschlusses.[^8]
 
 ###### § 20 Anteile im Eigentum des Staates
 
@@ -132,7 +140,7 @@ Die Regierungsvertretung im Verwaltungsrat informiert die zuständige Sachkommis
 
 ###### § 22
 
-Das Gesetz über die Versicherungskasse für das Staatspersonal vom 6. Juni 1993 wird wie folgt geändert: . . .[^8]
+Das Gesetz über die Versicherungskasse für das Staatspersonal vom 6. Juni 1993 wird wie folgt geändert: . . .[^9]
 
 # VI. Übergangsbestimmungen
 
@@ -150,7 +158,8 @@ Der Staat verfügt so lange über eine Beteiligung von mehr als 50 Prozent des s
 [^2]: In Kraft seit 1. März 2000 (OS 56, 55).
 [^3]: ABl 1998, 967.
 [^4]: SR 220.
-[^5]: Aufgehoben; OS 52, 376.
-[^6]: Fassung gemäss G über die Verselbstständigung der Versicherungskasse für das Staatspersonal vom 10. Februar 2003 (OS 58, 102; ABl 2002, 822). In Kraft seit 1. Mai 2007 (OS 62, 152).
-[^7]: Fassung gemäss G vom 4. März 2002 (OS 57, 246). In Kraft seit 1. Januar 2003 (OS 57, 342).
-[^8]: Text siehe OS 56, 32.
+[^5]: Eingefügt durch G vom 26. März 2007 (OS 63, 47; ABl 2006, 36). In Kraft seit 1. März 2008.
+[^6]: Aufgehoben; OS 52, 376.
+[^7]: Fassung gemäss G über die Verselbstständigung der Versicherungskasse für das Staatspersonal vom 10. Februar 2003 (OS 58, 102; ABl 2002, 822). In Kraft seit 1. Mai 2007 (OS 62, 152).
+[^8]: Fassung gemäss G vom 4. März 2002 (OS 57, 246). In Kraft seit 1. Januar 2003 (OS 57, 342).
+[^9]: Text siehe OS 56, 32.
