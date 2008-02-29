@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.0.11"
 title: "Reglement über den Mittelschulunterricht"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/29537/fr"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/29539/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6199"
 format: "pdf"
 ---
@@ -133,8 +133,8 @@ Enseignement secondaire supérieur – R
 
 4. Formation générale préparatoire (art. 15 et 17 LESS)
 Art. 13
-Diplôme de culture générale (art. 15 LESS)
-Le diplôme de culture générale sanctionne des études débouchant sur
+Certificat de culture générale (art. 15 LESS)
+Le certificat de culture générale sanctionne des études débouchant sur
 diverses formations subséquentes, telles les professions de la santé et
 certaines professions scientifiques et socio-éducatives.
 Art. 14
@@ -143,16 +143,17 @@ Organisation des études (art. 15 al. 2 LESS)
 règlement particulier de la DICS, définissant notamment la structure
 interne de l’école, les conditions de promotion et les règles de
 comportement des élèves.
-2 La formation générale préparatoire s’effectue sur la base du programme
-et des exigences définis par les « Directives pour la reconnaissance des
-diplômes d’école de degré diplôme » de la Conférence suisse des
-Directeurs cantonaux de l’instruction publique.
+2 La formation générale préparatoire s'effectue sur la base du programme et
+des exigences définis par le règlement du 12 juin 2003 de la Conférence
+suisse des Directeurs cantonaux de l'instruction publique (CDIP)
+concernant la reconnaissance des certificats délivrés par les écoles de
+culture générale.
 Art. 15
 
-Répartition des classes de degré diplôme (art. 3 al. 2 et 15 al. 3
-LESS)
-La formation générale préparatoire est offerte à l’Ecole cantonale de degré
-diplôme et au Collège du Sud.
+Répartition des classes de culture générale (art. 3 al. 2 et art. 15
+al. 3 LESS)
+La formation de culture générale est offerte à l'Ecole de culture générale de
+Fribourg (ECGF) et au Collège du Sud.
 Art. 16
 Durée (art. 17 LESS)
 La formation générale préparatoire s’étend sur une durée de trois ans.
@@ -358,7 +359,7 @@ supérieur, le Conseil d’Etat édicte un règlement fixant les normes et les
 conditions d’obtention des diplômes et certificats suivants :
 a) certificat de maturité gymnasiale ;
 b) diplômes d’enseignement ;
-c) diplôme de culture générale ;
+c) certificat de culture générale ;
 d) diplôme d’études commerciales ;
 e) maturité professionnelle commerciale.
 2 Est réservée la réglementation relative à d’autres diplômes en application
