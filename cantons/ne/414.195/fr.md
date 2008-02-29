@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.195"
 title: "Arrêté concernant la formation professionnelle initiale de forestier-bûcheron/forestière-bûcheronne avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2007-08-15"
-source: "https://www.lexfind.ch/tolv/61519/fr"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/61520/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11627"
 format: "pdf"
 ---
@@ -18,6 +18,9 @@ Arrêté
 concernant la formation professionnelle initiale
 de forestier-bûcheron/forestière-bûcheronne
 avec certificat fédéral de capacité (CFC)
+
+Etat au
+1er mars 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 13 décembre 20021);
@@ -33,8 +36,9 @@ territoire,
 arrête:
 Autorité
 
-Article premier Le Département de l'éducation, de la culture et des sports
-est l'autorité chargée de la formation de la profession de forestierbûcheron/forestière-bûcheronne avec CFC.
+Article premier6) Le Département de l'éducation, de la culture et des sports
+(ci-après: le département) est l'autorité chargée de la formation de la
+profession de forestier-bûcheron/forestière-bûcheronne avec CFC.
 
 Partage de
 compétences
@@ -60,10 +64,6 @@ requises, doit être déposé avant le début de la formation auprès du service
 forêts, qui le transmet avec son préavis au service de la formation
 professionnelle et des lycées.
 
-Visites aux
-apprenants
-
-Art. 5 Le service des forêts assume les visites aux apprenants.
 FO 2007 No 61
 1)
 RS 411.10
@@ -75,10 +75,17 @@ RS 412.101.220.36
 RSN 414.10
 5)
 RSN 921.1
+6)
+Teneur selon A du 18 février 2008 (FO 2008 N° 14)
 
 1
 
 414.195
+Visites aux
+apprenants
+
+Art. 5 Le service des forêts assume les visites aux apprenants.
+
 Cours
 interentreprises
 
@@ -126,18 +133,17 @@ par l'Etat de Neuchâtel.
 
 Recours
 
-Art. 10 Les décisions rendues en application du présent arrêté peuvent faire
-l'objet d'un recours, dans un délai de 20 jours, au Département de l'éducation,
-de la culture et des sports, puis dans le même délai au Tribunal administratif,
-conformément à la loi cantonale sur la procédure et la juridiction
-administratives, du 27 juin 19796).
+Art. 107) Les décisions rendues en application du présent arrêté peuvent faire
+l'objet d'un recours au département, puis auprès du Tribunal administratif,
+conformément à la loi sur la procédure et la juridiction administratives, du 27
+juin 19798).
 
 Abrogation
 
 Art. 11 L'arrêté concernant l'apprentissage et l'examen de fin d'apprentissage
-de forestier-bûcheron, du 19 février 19977), ainsi que l'arrêté portant
+de forestier-bûcheron, du 19 février 19979), ainsi que l'arrêté portant
 modification de l'arrêté concernant l'apprentissage et l'examen de fin
-d'apprentissage de forestier-bûcheron, du 19 février 20078), sont abrogés.
+d'apprentissage de forestier-bûcheron, du 19 février 200710), sont abrogés.
 
 Entrée en vigueur
 
@@ -149,12 +155,14 @@ arrêté qui entre en vigueur immédiatement.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-6)
 7)
+
+Teneur selon A du 18 février 2008 (FO 2008 N° 14)
+RSN 152.130
+9)
+FO 1997 N° 16
+10)
+FO 2007 N° 15
 8)
 
 2
-
-RSN 152.130
-FO 1997 N° 16
-FO 2007 N° 15
