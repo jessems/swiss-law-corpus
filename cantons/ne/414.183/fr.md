@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.183"
 title: "Règlement concernant la formation pour adultes de mécapraticien-mécapraticienne et opérateur-opératrice selon un système modulaire"
 lang: "fr"
-version: "2007-08-20"
-source: "https://www.lexfind.ch/tolv/62634/fr"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/62635/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11852"
 format: "pdf"
 ---
@@ -18,6 +18,9 @@ Règlement
 concernant la formation pour adultes de
 mécapraticien-mécapraticienne et opérateur-opératrice
 selon un système modulaire
+
+Etat au
+1er mars 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 13 décembre 20021);
@@ -65,10 +68,7 @@ dans l'industrie.
 
 La formation des niveaux I et II doit pouvoir s’achever au maximum dans une
 durée de 8 ans.
-7
 
-Pour chaque domaine, les contenus des modules de pratique des niveaux I et
-II sont définis dans une directive séparée.
 FO 2007 No 46
 1)
 RS 412.10
@@ -78,6 +78,10 @@ RSN 414.10
 1
 
 414.183
+7
+
+Pour chaque domaine, les contenus des modules de pratique des niveaux I et
+II sont définis dans une directive séparée.
 Titres
 
 Art. 2 1L'apprenant-e ayant achevé et réussi le module de "Base en
@@ -158,16 +162,17 @@ Pour les niveaux I et II, toute personne qui ne serait pas en emploi dans la
 mécanique peut, avec une autorisation du centre de formation, effectuer des
 modules au centre de formation en prévoyant une augmentation du nombre de
 périodes de pratique.
-Contrat de
-formation
 
 2
+
+414.183
+Contrat de
+formation
 
 Art. 4 Un contrat de formation sera conclu pour l'ensemble du cursus menant
 au certificat cantonal de capacité (ci-après: CCC) d'opérateur-opératrice entre
 l'apprenant-e et le centre de formation.
 
-414.183
 CHAPITRE 2
 Programme de formation pratique
 Dispositions
@@ -237,12 +242,12 @@ Plasturgie
 L'apprenant-e réalisera de manière autonome des mises en train pour injecter
 des pièces en matière synthétique sur des machines d'injection. Il-elle sera à
 même de préparer et de connecter les différents périphériques et d'assurer
-l'entretien des moules. Il-elle sera capable de conduire un groupe de machines
-d'injection, d'en contrôler la production et de garantir la qualité des pièces
-injectées.
 3
 
 414.183
+l'entretien des moules. Il-elle sera capable de conduire un groupe de machines
+d'injection, d'en contrôler la production et de garantir la qualité des pièces
+injectées.
 Taillage
 L'apprenant-e réalisera de manière autonome des mises en train pour usiner
 des pièces d'horlogerie et de microtechnique sur des machines à tailler
@@ -288,16 +293,16 @@ câblages électriques selon les normes. Il-elle sera également capable
 d'assurer de la maintenance préventive et, suite à des diagnostics simples,
 d'effectuer des réparations.
 
+4
+
+414.183
 CHAPITRE 3
 Formation théorique
 Lieu de formation
 
-4
-
 Art. 8 Le centre de formation dispense l'enseignement obligatoire
 conformément au programme d'enseignement relatif à ce règlement.
 
-414.183
 Durée de la
 formation
 théorique
@@ -358,6 +363,10 @@ celui-ci/celle-ci répartisse judicieusement son temps entre les différents dev
 relevant des travaux professionnels fondamentaux et des connaissances
 professionnelles. L'expert-e informe le-la candidat-e que la note 1 sera
 attribuée à tout travail non exécuté.
+
+5
+
+414.183
 3
 
 Deux experts au moins procèdent aux examens oraux et apprécient les
@@ -374,9 +383,7 @@ Deux experts au moins évaluent les travaux d'examen.
 
 Le rapport et la feuille d'examen sont signés par les experts et, pour les
 niveaux I et II, remis sans délai à l'autorité cantonale compétente.
-5
 
-414.183
 CHAPITRE 2
 Branches et matière d'examen
 Branches
@@ -431,6 +438,10 @@ Art. 16 1Pour chaque point d'appréciation, la note est attribuée conformément
 
 Si pour déterminer la note se rapportant à un point d'appréciation, on fait
 préalablement usage de notes auxiliaires, celles-ci sont établies compte tenu
+
+6
+
+414.183
 de l'importance des travaux auxquels elles se réfèrent dans l'ensemble du
 point d'appréciation.
 3
@@ -439,12 +450,8 @@ Les notes de branche correspondent à la moyenne des notes attribuées à
 chacun des points d'appréciation; elles sont arrondies à une décimale près.
 Notes
 
-6
-
 Art. 17 1La valeur des travaux exécutés s'exprime par des notes échelonnées
 de 1 à 6. Les notes égales ou supérieures à 4 traduisent des résultats
-
-414.183
 suffisants, celles qui sont inférieures à 4 des résultats insuffisants. Excepté les
 demi-notes, les notes intermédiaires ne sont pas admises.
 2
@@ -507,16 +514,17 @@ module sont précisés dans une directive.
 Une note globale exprime le résultat de l'examen de fin de module; elle se
 calcule d'après les notes de branches suivantes:
 Type de module
-
-Branches
-
 Module de "pratique" sans connaissances
 professionnelles spécifiques
 La note est arrondie à la première décimale. L'examen
 est réussi si la note est égale ou supérieure à 4,0
 
+Branches
 Travaux pratiques
 
+7
+
+414.183
 Module de "pratique" avec connaissances
 professionnelles spécifiques
 La note globale correspond à la somme des notes de
@@ -530,15 +538,12 @@ double)
 Connaissances professionnelles
 spécifiques
 
-7
-
-414.183
 Enseignement professionnel
 Module "connaissances professionnelles, niv. I et II"
 (moyenne des notes d'école)
 La note globale correspond à la somme des notes de
 Culture générale
-branches, divisées par 2; elle est arrondie à la première
+branches, divisée par 2; elle est arrondie à la première
 décimale. L'examen est réussi si la note globale est égale
 ou supérieure à 4,0
 Enseignement professionnel
@@ -599,8 +604,7 @@ Tout examen de module dont les résultats sont insuffisants peut être répété
 deux fois au maximum.
 Certificat de
 Art. 21 1L'apprenant-e qui a réussi l'examen du module de "Base en
-module, certificat
-mécanique" reçoit un certificat de module "Base en mécanique" délivré par le
+module, certificat mécanique" reçoit un certificat de module "Base en mécanique" délivré par le
 cantonal de
 centre de formation.
 capacité et
@@ -610,6 +614,10 @@ capacité
 
 est au bénéfice d'une reconnaissance jugée équivalente et qui a achevé et
 réussi les modules de niveau I du domaine choisi reçoit un certificat cantonal
+
+8
+
+414.183
 de capacité d'opérateur-opératrice en Fabrication mécanique pour les
 domaines A, D et E, en Technique sur métal pour le domaine B, en
 Décolletage pour le domaine C, en Plasturgie ou en Taillage délivré par le
@@ -618,9 +626,6 @@ canton.
 
 Le certificat cantonal de capacité est également reconnu par la République et
 Canton du Jura et le Canton de Berne.
-8
-
-414.183
 4
 
 L'apprenant-e qui est au bénéfice d'un certificat cantonal de capacité
@@ -632,11 +637,10 @@ qualifiée". Le domaine général de formation choisi est mentionné dans un
 document séparé indiquant la filière choisie.
 Voies de droit
 
-Art. 22 Les décisions rendues en application du présent règlement peuvent
-faire l'objet d'un recours, en deux exemplaires, dans les vingt jours, dès la
-notification de la décision auprès du Département de l'éducation, de la culture
-et des sports, puis au Tribunal administratif, conformément à la loi cantonale
-sur la procédure et la juridiction administratives (LPJA), du 27 juin 19793).
+Art. 223) Les décisions rendues en application du présent règlement peuvent
+faire l'objet d'un recours au Département de l'éducation, de la culture et des
+sports, puis auprès du Tribunal administratif, conformément à la loi sur la
+procédure et la juridiction administratives (LPJA), du 27 juin 19794).
 
 TITRE III
 Dispositions finales
@@ -644,7 +648,7 @@ Abrogation
 
 Art. 23 Le présent règlement abroge le règlement provisoire de la formation
 pour adultes selon un système modulaire concernant le certificat cantonal
-d'opérateur, du 11 juin 20034).
+d'opérateur, du 11 juin 20035).
 
 Dispositions
 transitoires
@@ -676,7 +680,9 @@ l'application du présent règlement.
 
 3)
 4)
+5)
 
+Teneur selon A du 18 février 2008 (FO 2008 N° 14)
 RSN 152.130
 FO 2003 N° 45
 
