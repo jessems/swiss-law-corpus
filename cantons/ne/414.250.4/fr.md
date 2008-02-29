@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.250.4"
 title: "Règlement de filière de la formation d'aide soignant et aide soignante en école"
 lang: "fr"
-version: "2003-08-01"
-source: "https://www.lexfind.ch/tolv/57441/fr"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/57442/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10874"
 format: "pdf"
 ---
@@ -17,6 +17,9 @@ octobre
 Règlement
 de filière de la formation d'aide soignant et aide soignante
 en école
+
+Etat au
+1er mars 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 19 avril 19781);
@@ -646,18 +649,10 @@ TITRE VI
 Dispositions finales
 Recours
 
-Art. 48 1Les décisions prises en application du présent règlement peuvent
-faire l'objet d'un recours auprès de la commission d'école du centre qui le
-transmettra à sa commission de recours.
-2
-
-Le recours doit être signé et indiquer la décision attaquée, les motifs, les
-conclusions et les moyens de preuves éventuels. Il doit être adressé dans les
-vingt jours dès notification de la décision au président de la commission
-d'école.
-3
-
-Au surplus, la procédure de recours est régie par la législation cantonale.
+Art. 485) Les décisions prises en application du présent règlement peuvent
+faire l'objet d'un recours au Département de l'éducation, de la culture et des
+sports, puis auprès du Tribunal administratif, conformément à la loi sur la
+procédure et la juridiction administratives (LPJA), du 27 juin 19796).
 
 Entrée en vigueur
 
@@ -667,4 +662,11 @@ Art. 49 1Le présent règlement entre en vigueur au début de l'année scolaire
 
 Il fera l'objet d'un avis dans la Feuille officielle et sera inséré au Recueil de la
 législation neuchâteloise.
+
+5)
+6)
+
+Teneur selon A du 18 février 2008 (FO 2008 N° 14)
+RSN 152.130
+
 9
