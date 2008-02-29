@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "800.20"
 title: "Règlement concernant les commissions de salubrité publique et la police sanitaire"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/59246/fr"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/59247/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11213"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant les commissions de salubrité publique
 et la police sanitaire
 
 Etat au
-24 mai 2006
+1er mars 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi de santé, du 6 février 19951);
@@ -349,11 +349,10 @@ CHAPITRE 5
 Voies de droit et dispositions pénales
 Recours
 
-Art. 249) Dans les vingt jours qui suivent leur réception, les décisions rendues
-par la commission en application des articles 19, 21 et 22 du présent
-règlement peuvent faire l'objet d'un recours auprès du département, puis au
-Tribunal administratif conformément à la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 197910).
+Art. 249) Les décisions rendues par la commission en application des articles
+19, 21 et 22 du présent règlement peuvent faire l'objet d'un recours auprès du
+département, puis au Tribunal administratif conformément à la loi sur la
+procédure et la juridiction administratives (LPJA), du 27 juin 197910).
 
 Dispositions
 pénales
@@ -379,7 +378,7 @@ neuchâteloise.
 
 9)
 
-Teneur selon A du 18 juin 2001 (FO 2001 N° 45)
+Teneur selon A du 18 juin 2001 (FO 2001 N° 45) et A du 18 février 2008 (FO 2008 N° 14)
 RSN 152.130
 11)
 RLN II 828
