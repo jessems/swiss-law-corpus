@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.197"
 title: "Règlement concernant l'apprentissage et l'examen de fin d'apprentissage de la profession de viticulteur"
 lang: "fr"
-version: "1999-04-14"
-source: "https://www.lexfind.ch/tolv/59457/fr"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/59461/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11254"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ avril
 Règlement
 concernant l'apprentissage et l'examen
 de fin d'apprentissage de la profession de viticulteur
+
+Etat au
+er
+1 mars 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 19 avril 19781);
@@ -63,6 +67,7 @@ supérieure.
 
 Pour le titulaire d'un certificat fédéral de capacité d'une autre profession, le
 service de la formation professionnelle peut réduire la durée de
+
 FO 1999 No 30
 1)
 RS 412.10
@@ -83,9 +88,9 @@ tenant compte des aptitudes de l'apprenti.
 Compétences et
 organisation
 
-Art. 2 Le Département de l'instruction publique et des affaires culturelles est
-l'autorité chargée de la formation de la profession de viticulteur, en
-collaboration avec le service de la viticulture et la commission.
+Art. 26) Le Département de l'éducation, de la culture et des sports (ci-après:
+le département) est l'autorité chargée de la formation de la profession de
+viticulteur, en collaboration avec le service de la viticulture et la commission.
 
 Droits applicables
 
@@ -147,18 +152,37 @@ techniques qu'elles ne peuvent enseigner.
 L'exploitation d'apprentissage doit être axée sur la viticulture à titre principal.
 Elle doit offrir des conditions d'entretien et de prévention des accidents
 satisfaisantes et être structurée, équipée et dirigée de telle façon que l'apprenti
-puisse acquérir le degré de formation requis par le programme
-d'apprentissage.
+6)
 
 2
 
+Teneur selon A du 18 février 2008 (FO 2008 N° 14)
+
 414.197
+puisse acquérir
+d'apprentissage.
 Nombre
 d'apprentis par
 exploitation
 
 Art. 7
 fois.
+
+le
+
+degré
+
+de
+
+formation
+
+requis
+
+par
+
+le
+
+programme
 
 1
 
@@ -223,14 +247,14 @@ e) se présenter à l'examen de fin d'apprentissage.
 
 Les autres obligations de l'apprenti sont consignées dans le contrat
 d'apprentissage.
-4
-
-Le représentant légal de l'apprenti soutient le maître d'apprentissage dans sa
-tâche et favorise la bonne entente entre celui-ci et l'apprenti.
 
 3
 
 414.197
+4
+
+Le représentant légal de l'apprenti soutient le maître d'apprentissage dans sa
+tâche et favorise la bonne entente entre celui-ci et l'apprenti.
 Maladie et
 accidents
 
@@ -305,14 +329,15 @@ Ils sont tenus de suivre les cours d'experts organisés à leur attention.
 
 Ni les proches parents d'un apprenti, ni le maître d'apprentissage ne peuvent
 fonctionner comme experts.
+
+4
+
+414.197
 4
 
 Deux experts au moins procèdent à l'appréciation des travaux exécutés, ainsi
 qu'aux interrogations orales.
 
-4
-
-414.197
 Programme
 d'examen
 
@@ -401,12 +426,12 @@ l'examen
 
 Art. 20 1L'examen est réussi lorsque les trois conditions cumulatives
 suivantes sont réunies:
-a) la note globale est égale ou supérieure à 4.0;
-b) la note attribuée aux travaux pratiques est égale ou supérieure à 4.0;
-c) la note attribuée au cahier d'exploitation est égale ou supérieure à 4.0.
 5
 
 414.197
+a) la note globale est égale ou supérieure à 4.0;
+b) la note attribuée aux travaux pratiques est égale ou supérieure à 4.0;
+c) la note attribuée au cahier d'exploitation est égale ou supérieure à 4.0.
 2
 
 Lorsque la note 4.0 n'est pas atteinte pour le cahier d'exploitation, celui-ci
@@ -431,51 +456,50 @@ obtenu une moyenne inférieure à 4.0.
 Certificat de
 capacité
 
-Art. 22 1L'apprenti qui a subi avec succès l'examen de fin d'apprentissage
-reçoit le certificat fédéral de capacité délivré par le Département de l'instruction
-publique et des affaires culturelles. Il est autorisé à s'intituler "viticulteur avec
-certificat fédéral de capacité".
+Art. 227) 1L'apprenti qui a subi avec succès l'examen de fin d'apprentissage
+reçoit le certificat fédéral de capacité délivré par le département. Il est autorisé
+à s'intituler "viticulteur avec certificat fédéral de capacité".
 2
 
 Un bulletin de notes, indépendant du certificat, est remis à chaque candidat
 ayant subi l'examen.
 3
 
-Le Département de l’instruction publique et des affaires culturelles publie la
-liste des candidats ayant réussi l'examen.
+Le département publie la liste des candidats ayant réussi l'examen.
 
 lll. Dispositions finales
 Recours
 
-Art. 23 1Les décisions rendues en application du présent règlement peuvent
-faire l'objet d'un recours, dans les vingt jours, en deux exemplaires, au
-Département de l'instruction publique et des affaires culturelles, puis au
-tribunal administratif, conformément à la loi cantonale sur la procédure et la
-juridiction administratives, du 27 juin 19796).
-2
+Art. 238) Les décisions rendues en application du présent règlement peuvent
+faire l'objet d'un recours au département, puis auprès du Tribunal administratif,
+conformément à la loi sur la procédure et la juridiction administratives, du 27
+juin 19799).
 
-Le recours doit être signé et indiquer la décision attaquée, les motifs, les
-conclusions et les moyens de preuve éventuels.
 Abrogation
 
 Art. 24 Le présent règlement remplace et abroge le règlement concernant
 l'apprentissage et l'examen d'apprentissage de la profession de viticulteur, du
-9 avril 19807).
+9 avril 198010).
 
 Exécution
 
-Art. 25 1Le Département de l'instruction publique et des affaires culturelles
-est chargé de l'application du présent règlement qui entre en vigueur
-immédiatement.
+Art. 2511) 1Le département est chargé de l'application du présent règlement
+qui entre en vigueur immédiatement.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-6)
 7)
 
-6
-
+Teneur selon A du 18 février 2008 (FO 2008 N° 14)
+Teneur selon A du 18 février 2008 (FO 2008 N° 14)
+9)
 RSN 152.130
+10)
 RLN VII 628
+11)
+Teneur selon A du 18 février 2008 (FO 2008 N° 14)
+8)
+
+6
