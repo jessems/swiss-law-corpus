@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "414.41"
 title: "Reglement über die Beiträge an Kindergarten-, Primar- und Orientierungsschulbauten"
 lang: "fr"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/29670/fr"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/29674/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6216"
 format: "pdf"
 ---
@@ -33,8 +33,11 @@ scolaires, la Direction de l’instruction publique, de la culture et du sport
 (ci-après : la Direction) dispose du Service des ressources (ci-après : le
 Service).
 Art. 2
+
 Attributions
+
 1 Le Service exerce les attributions suivantes :
+
 a) il coordonne et planifie l’ensemble des constructions destinées à
 l’enseignement préscolaire, primaire et du cycle d’orientation ;
 b) il examine les projets sous l’angle de la clause du besoin pédagogique
@@ -60,16 +63,28 @@ avec les autorités scolaires, les directions d’écoles et les services de
 l’enseignement.
 2. Commission des constructions scolaires
 Art. 3
+
 Composition
+
 1 La Commission des constructions scolaires (ci-après : la Commission) est
+
 composée de neuf membres, nommés par le Conseil d’Etat.
+
 2 Elle comprend :
-a) une personne représentant le Service des ressources, qui la préside ;
-b) une personne représentant les services de l’enseignement ;
-c) une personne représentant le Service du sport ;
-d) une personne représentant le Service des bâtiments ;
-e) une personne représentant le Service des communes ;
-f) une personne représentant le Service des constructions et de
+
+a)
+b)
+c)
+d)
+e)
+f)
+
+une personne représentant le Service des ressources, qui la préside ;
+une personne représentant les services de l’enseignement ;
+une personne représentant le Service du sport ;
+une personne représentant le Service des bâtiments ;
+une personne représentant le Service des communes ;
+une personne représentant le Service des constructions et de
 l’aménagement ;
 g) deux personnes représentant les professionnels de l’urbanisme et de
 l’architecture ;
@@ -117,11 +132,16 @@ l’exécution. Pour les travaux qui ne sont pas subventionnés sur une base
 forfaitaire, le maître de l’ouvrage doit produire une copie des factures
 acquittées et une récapitulation.
 Art. 9
+
 Conformité des travaux
+
 1 Le Service veille à ce que l’exécution des travaux soit conforme aux
+
 exigences de la législation sur les constructions scolaires.
-2 Tout retard ou toute difficulté majeure dans l’exécution d’une
+Tout retard ou toute difficulté majeure dans l’exécution d’une
 construction ou d’une transformation doivent être signalés au Service.
+
+2
 
 3
 
@@ -144,18 +164,26 @@ f) de l’organisation des transports scolaires nécessaires.
 2 Dans le choix du terrain, les distances à parcourir par les élèves et leur
 sécurité doivent en outre être prises en considération.
 Art. 11
+
 Choix des architectes
+
 1 Le choix des architectes se fait conformément à la législation sur les
+
 marchés publics.
+
 2 Pour les projets importants, le maître de l’ouvrage organise un concours
+
 d’architecture. Le règlement-programme est transmis pour préavis à la
 Commission, ainsi que le rapport du jury pour information.
+
 Art. 12
 Commission de bâtisse
-1 Le maître de l’ouvrage institue pour chaque construction ou
+Le maître de l’ouvrage institue pour chaque construction ou
 transformation importante une commission de bâtisse représentative, dans
 la mesure du possible, des diverses autorités intéressées.
 2 Le Service peut être représenté au sein des commissions.
+1
+
 2. Subventions
 Art. 13
 
@@ -361,9 +389,10 @@ a) Principe
 En cas de construction neuve, le maître d’œuvre doit respecter le
 programme des locaux avec les normes minimales prévues par le présent
 règlement. Des dérogations peuvent être admises pour des transformations.
+
 Art. 26
 b) Description
-1 Pour les écoles enfantines, la surface subventionnable d’une salle de
+Pour les écoles enfantines, la surface subventionnable d’une salle de
 classe est de 96 m2.
 2 Pour les écoles primaires, les surfaces subventionnables sont les
 suivantes :
@@ -379,6 +408,7 @@ scolaire :
 – 2 salles d’activités créatrices de 60 m2 ;
 – 1 local de rangement par salle de 21 m2.
 c) Salles d’appui
+1
 
 8
 
@@ -422,7 +452,6 @@ complémentaire de 18 m2 est suffisante.
 2. Dessin par série de vingt classes :
 – 1 salle de 90 m2 et 1 local de rangement de 36 m2.
 3. Economie familiale, 150 m2 par série de treize classes :
-
 9
 
 Constructions scolaires, subventions – R
@@ -471,13 +500,18 @@ des effectifs et du contexte régional, les locaux de service suivants :
 3. loge et atelier pour le concierge ;
 4. locaux de nettoyage ;
 5. infirmerie.
-
 10
 
 Constructions scolaires, subventions – R
 
 414.41
 
+Art. 26a Surface subventionnée
+La surface subventionnée correspond à la surface nette intérieure de
+chaque salle ou local reconnue par la clause du besoin et dont les
+dimensions correspondent aux dispositions du présent règlement, surface à
+laquelle on ajoute 30 % afin de tenir compte des locaux sanitaires, des
+circulations, des vestiaires et des locaux techniques.
 Art. 27
 Salles de sport
 1 Les normes édictées par l’Ecole fédérale de sport de Macolin concernant
@@ -499,6 +533,7 @@ c) un espace de circulation pour véhicules avec places de stationnement
 pour les automobiles ;
 d) un espace de terrains et d’installations de sport en plein air.
 2 Pour l’école primaire, les mêmes normes sont recommandées.
+
 Art. 29
 b) Installations de sport extérieures
 Pour les écoles du cycle d’orientation, les installations de sport extérieures
@@ -508,6 +543,13 @@ l’athlétisme léger ;
 b) une place sèche ;
 c) une piste de course comprenant au minimum deux couloirs ;
 d) un emplacement de saut en longueur.
+
+11
+
+Constructions scolaires, subventions – R
+
+414.41
+
 CHAPITRE IV
 Dispositions finales
 Art. 30
@@ -515,12 +557,6 @@ Modification
 Le règlement du 10 septembre 1974 d’application de la législation fédérale
 encourageant l’éducation physique et les sports dans les écoles (RSF
 461.11) est modifié comme il suit :
-11
-
-Constructions scolaires, subventions – R
-
-414.41
-
 …
 Art. 31
 Droit transitoire
