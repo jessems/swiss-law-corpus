@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.243.2"
 title: "Règlement concernant le certificat cantonal d'opérateur en mécanique"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/53004/fr"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/53007/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9969"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ concernant le certificat cantonal
 d'opérateur en mécanique
 
 Etat au
-24 mai 2006
+er
+1 mars 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 55 et 57 de l'ordonnance I, du 14 janvier 19661), de la loi sur le
@@ -226,10 +227,11 @@ Usinage à la main avec et sans enlèvement de copeaux
 – Scier selon traçage des pièces de faible épaisseur.
 – Limer pour ébavurer et chanfreiner.
 – Fileter et tarauder à la main des filetages extérieurs et intérieurs.
-Traitement thermique
+
 3
 
 414.243.2
+Traitement thermique
 – Expliquer les procédés de traitements thermiques, recuire et tremper.
 b) Formation sur machines-outils
 Généralités
@@ -286,10 +288,10 @@ faces intérieures horizontales et verticales, de rainures, de divisions et
 de profils.
 – Exécuter le fraisage de faces sous un angle déterminé.
 – Exécuter le fraisage sur plateau circulaire et le fraisage avec un diviseur.
-– Production simple.
 4
 
 414.243.2
+– Production simple.
 Rectifiage
 – Travailler avec une planeuse.
 – Travailler sur une rectifieuse extérieure et intérieure.
@@ -434,11 +436,11 @@ fixer les sujets d'examen.
 a) Travaux pratiques
 L'apprenti exécute seul les travaux suivants correspondant à sa profession.
 Exécution de travaux d'usinage de pièces unitaires et de série.
-b) Connaissances professionnelles
 
 6
 
 414.243.2
+b) Connaissances professionnelles
 L'examen se déroule oralement par écrit, selon le système des réponses au
 choix ou d'après une combinaison de ces trois formes. On utilise du
 matériel de démonstration.
@@ -499,11 +501,11 @@ une décimale près.
 
 Si, pour déterminer la note se rapportant à un point d'appréciation, on fait au
 préalable usage de notes auxiliaires, celles-ci seront établies compte tenu de
-l'importance des travaux auxquels elles se réfèrent dans l'ensemble du point
-d'appréciation.
 7
 
 414.243.2
+l'importance des travaux auxquels elles se réfèrent dans l'ensemble du point
+d'appréciation.
 Notes
 
 Art. 14 1La valeur des travaux exécutés est indiquée par des notes
@@ -613,13 +615,10 @@ Dispositions finales
 Voies de recours
 
 Art. 205) 1Les décisions prises en application du présent règlement peuvent
-faire l'objet d'un recours auprès du Département de l'éducation, de la culture et
-des sports.
-2
-
-Le recours doit être adressé par écrit, dans les vingt jours, dès la
-communication de la décision.
-Le règlement du 17 août 19886), concernant le certificat cantonal
+faire l'objet d'un recours au Département de l'éducation, de la culture et des
+sports, puis auprès du Tribunal administratif, conformément à la loi sur la
+procédure et la juridiction administratives (LPJA), du 27 juin 19796).
+Le règlement du 17 août 19887), concernant le certificat cantonal
 d'opérateur sur machines à commande numérique est abrogé.
 
 Abrogation du droit Art. 21
@@ -644,8 +643,10 @@ neuchâteloise.
 
 5)
 6)
+7)
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 18 février 2008 (FO 2008 N° 14)
+RSN 152.130
 RLN XIII 444
 
 9
