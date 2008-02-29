@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.541"
 title: "Promotionsordnung für die Diplomausbildung zur Pflegefachfrau HF oder zum Pflegefachmann HF am Zentrum für Ausbildung im Gesundheitswesen Kanton Zürich"
 lang: "de"
-version: "2006-09-01"
-source: "https://zh.odat.ch/cc/413.541-054.html"
+version: "2008-03-01"
+source: "https://zh.odat.ch/cc/413.541-061.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22653"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -12,13 +12,13 @@ license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 
 Promotionsordnung für die Diplomausbildung zur Pflegefachfrau HF oder zum Pflegefachmann HF am Zentrum für Ausbildung im Gesundheitswesen Kanton Zürich
 
-(vom 15. August 2006)[^1]
+(vom 19. März 2008)[^1]
 
 Die Bildungsdirektion verordnet:
 
 # A. Allgemeines
 
-###### § 1 Ausbildungsverlauf
+###### § 1 Ausbildungsdauer
 
 <sup>1</sup> Die Diplomausbildung zur Pflegefachfrau HF oder zum Pflegefachmann HF dauert drei Jahre.
 
@@ -26,7 +26,7 @@ Die Bildungsdirektion verordnet:
 
 ###### § 2 Lernbereiche
 
-Die Semester im Lernbereich Schule gliedern sich in Basis-, Pflegefeld-, Festigungs- und Erweiterungsmodule. Die Semester im Lernbereich Praxis bestehen aus jeweils einem Praktikum.
+Die Semester im Lernbereich Schule gliedern sich in Basis-, Arbeitsfeld-, Festigungs- und Erweiterungsmodule. Die Semester im Lernbereich Praxis bestehen aus jeweils einem Praktikum.
 
 # B. Promotion
 
@@ -34,21 +34,41 @@ Die Semester im Lernbereich Schule gliedern sich in Basis-, Pflegefeld-, Festigu
 
 <sup>1</sup> Jedes Semester wird mit einer Promotion abgeschlossen.
 
-<sup>2</sup> Die Beurteilung beruht auf den Ausbildungszielen der Bestimmungen für die Ausbildung zur dipl. Pflegefachfrau HF oder zum dipl. Pflegefachmann HF des Schweizerischen Roten Kreuzes. Die Kriterien werden den Studierenden vorgängig bekannt gegeben.
+<sup>2</sup> Die Beurteilung beruht auf den zu erreichenden Kompetenzen gemäss dem Rahmenlehrplan für den Bildungsgang zur diplomierten Pflegefachfrau HF / zum diplomierten Pflegefachmann HF der Nationalen Dach-Organisation der Arbeitswelt Gesundheit (OdA Santé). Die Kriterien werden den Studierenden vorgängig bekannt gegeben.
 
 ###### § 4 Bewertungsmassstab
 
-<sup>1</sup> Die Beurteilung der Leistungen beruht auf folgender Bewertungsskala:
+Die Beurteilung der Leistungen beruht auf folgender Bewertungsskala:
 
-<sup>2</sup> «Ziele erreicht»: Leistung entspricht mindestens den Grundanforderungen.
+A:
 
-<sup>3</sup> «Ziele nicht erreicht»: Leistung entspricht den Grundanforderungen nicht.
+hervorragend
+
+B:
+
+sehr gut
+
+C:
+
+gut
+
+D:
+
+befriedigend
+
+E:
+
+ausreichend
+
+F:
+
+nicht bestanden
 
 ###### § 5 Qualifikation im Lernbereich Schule
 
-<sup>1</sup> Die Qualifikation im Lernbereich Schule erfolgt durch den Abschluss von Modulen, die durch die Lernenden zu Beginn des Semesters bezeichnet werden.
+<sup>1</sup> Die Qualifikation im Lernbereich Schule erfolgt durch den Abschluss aller Module des jeweiligen Semesters.
 
-<sup>2</sup> Im ersten Ausbildungsjahr sind dies zwei Basis- und zwei Pflegefeldmodule. Im zweiten und dritten Ausbildungsjahr werden diese durch ein weiteres Basis- oder Pflegefeldmodul erweitert.
+<sup>2</sup> Die Schulleitung kann Präsenzverpflichtungen festlegen.
 
 ###### § 6 Qualifikation im Lernbereich Praxis
 
@@ -60,15 +80,15 @@ Die Semester im Lernbereich Schule gliedern sich in Basis-, Pflegefeld-, Festigu
 
 ###### § 7 Promotionsbedingungen
 
-Voraussetzungen für die Promotion sind der Besuch aller Module des jeweiligen Semesters und genügende Qualifikationen gemäss den §§ 4 ff.
+Voraussetzungen für die Promotion sind genügende Qualifikationen in allen Modulen gemäss den §§ 4ff.
 
 ###### § 8 Nachholen nicht abgelegter Prüfungen oder schriftlicher Arbeiten
 
 Wegen entschuldigter Abwesenheit nicht abgelegte Prüfungen oder schriftliche Arbeiten gemäss § 5 sind an einem von der Schulleitung festzusetzenden Termin nachzuholen.
 
-###### § 9 Wiederholung von Modulabschlüssen und Semestern
+###### § 9 Wiederholung von Semestern und Modulabschlüssen
 
-<sup>1</sup> Jeder Modulabschluss nach § 5 kann einmal wiederholt werden. Werden die Promotionsbedingungen nicht erfüllt, muss das Semester wiederholt werden.
+<sup>1</sup> Jeder Modulabschluss nach § 5 kann einmal wiederholt werden. Werden die Promotionsbedingungen nicht erfüllt, ist das Semester zu wiederholen.
 
 <sup>2</sup> Jedes Semester kann einmal wiederholt werden.
 
@@ -90,8 +110,9 @@ Das Ausbildungsverhältnis wird aufgelöst, wenn die Promotionsbedingungen auch 
 
 - a. Diplomarbeit,
 - b. Fachgespräch,
-- c. Praktikumsqualifikation,
-- d. Praktische Prüfung.
+- c. Praktikumsqualifikation.
+
+<sup>3</sup> Die Beurteilung der Diplomprüfung erfolgt in Anwendung des Bewertungsmassstabes gemäss § 4.
 
 ###### § 13 Diplomarbeit
 
@@ -101,7 +122,7 @@ Das Ausbildungsverhältnis wird aufgelöst, wenn die Promotionsbedingungen auch 
 
 ###### § 14 Fachgespräch
 
-<sup>1</sup> Anhand des Fachgesprächs zeigen die Studierenden auf, dass sie Fachthemen vernetzen und den Zusammenhang zwischen den Pflegefeldern herstellen können.
+<sup>1</sup> Anhand des Fachgesprächs zeigen die Studierenden auf, dass sie Fachthemen vernetzen und den Zusammenhang zwischen den Arbeitsfeldern herstellen können.
 
 <sup>2</sup> Das Fachgespräch dauert 30 Minuten und wird von mindestens je einer Expertin oder einem Experten der Schule und einer Praktikumsinstitution durchgeführt. Diese bewerten einvernehmlich und protokollieren ihren Entscheid. Wird keine Einigung erzielt, entscheidet die Rektorin oder der Rektor.
 
@@ -111,37 +132,27 @@ Das Ausbildungsverhältnis wird aufgelöst, wenn die Promotionsbedingungen auch 
 
 <sup>2</sup> Die Qualifikation erfolgt in Form eines schriftlichen Berichts anhand eines konkreten und überprüfbaren Kompetenzenkatalogs durch die jeweiligen Bezugspersonen der Studierenden und in der Verantwortung der Praktikumsinstitution.
 
-###### § 16 Praktische Prüfung
+###### § 16 Wiederholung der Diplomprüfung
 
-<sup>1</sup> Mit der praktischen Prüfung erbringen die Studierenden den Nachweis, dass sie aus einer realen oder simulierten Situation Aufträge der Pflege ableiten können, deren Richtigkeit und Wirksamkeit beurteilen und präsentieren können.
+<sup>1</sup> Sind Diplomarbeit und/oder Fachgespräch ungenügend, können sie einmal wiederholt werden.
 
-<sup>2</sup> Die praktische Prüfung findet am Praktikumsort oder in der Schule statt. Den Studierenden steht ein Arbeitstag zur Verfügung. Die Präsentation findet am Prüfungsort statt und dauert 30 Minuten.
+<sup>2</sup> Wird das Abschlusspraktikum als ungenügend beurteilt, kann es frühestens nach sechs Monaten einmal wiederholt werden.
 
-<sup>3</sup> Die praktische Prüfung wird von mindestens je einer Expertin oder einem Experten der Schule und einer Praktikumsinstitution durchgeführt. Diese bewerten einvernehmlich und protokollieren ihren Entscheid. Wird keine Einigung erzielt, entscheidet die Rektorin oder der Rektor.
-
-###### § 17 Wiederholung der Diplomprüfung
-
-<sup>1</sup> Sind Diplomarbeit, Fachgespräch oder praktische Prüfung ungenügend, können sie einmal wiederholt werden.
-
-<sup>2</sup> Sind zwei oder drei dieser Prüfungsteile ungenügend, können sie nach einem zusätzlichen Semester einmal wiederholt werden.
-
-<sup>3</sup> Wird das Abschlusspraktikum als ungenügend beurteilt, kann es einmal wiederholt werden.
-
-###### § 18 Unregelmässigkeiten
+###### § 17 Unregelmässigkeiten
 
 Im Falle von Unregelmässigkeiten an der Diplomprüfung gilt § 10 sinngemäss.
 
-###### § 19 Diplomausweise
+###### § 18 Diplomausweise
 
-Das Diplom wird von der Schule ausgestellt. Zusätzlich zum Diplom stellt die Schule den Studierenden eine Bestätigung aus, welche Aufschluss gibt über die absolvierte Ausbildung und die Schwerpunkte.
+Das Diplom wird von der Schule ausgestellt.
 
 # E. Promotionskommission
 
-###### § 20 Zuständigkeit
+###### § 19 Zuständigkeit
 
-Die Promotionskommission entscheidet über alle Fragen der Promotion, insbesondere über die Wiederholung von Modulen bzw. Lernbereichen, über die Auflösung des Ausbildungsverhältnisses sowie über das Bestehen der Diplomprüfung.
+Die Promotionskommission entscheidet über alle Fragen der Promotion, insbesondere über die Wiederholung von Modulen bzw. Lernbereichen, sowie über das Bestehen der Diplomprüfung.
 
-###### § 21 Zusammensetzung
+###### § 20 Zusammensetzung
 
 <sup>1</sup> Die Promotionskommission umfasst drei bis fünf Mitglieder. Ihr gehören in der Regel an:
 
@@ -153,11 +164,11 @@ Die Promotionskommission entscheidet über alle Fragen der Promotion, insbesonde
 
 <sup>3</sup> Ihre Mitglieder werden gemäss den kantonalen Ansätzen entschädigt.
 
-###### § 22 Sitzungen
+###### § 21 Sitzungen
 
 Die Promotionskommission tritt nach Bedarf zusammen. Die Schulleitung legt die Sitzungsdaten fest.
 
-###### § 23 Beschlüsse
+###### § 22 Beschlüsse
 
 <sup>1</sup> Die Mitglieder der Promotionskommission haben Antrags- und Stimmrecht. Sie sind zur Stimmabgabe verpflichtet.
 
@@ -167,29 +178,27 @@ Die Promotionskommission tritt nach Bedarf zusammen. Die Schulleitung legt die S
 
 <sup>4</sup> Die Promotionskommission legt fest, in welcher Form über Beschlüsse informiert wird.
 
-###### § 24 Protokoll
+###### § 23 Protokoll
 
 <sup>1</sup> Über die Sitzungen wird ein Protokoll geführt, das insbesondere die Beschlüsse enthält.
 
 <sup>2</sup> Das Protokoll wird der Präsidentin oder dem Präsidenten der Fachschulkommission zugestellt.
 
-# F. Rechtsmittel und Schlussbestimmungen
+# F. Rechtsmittel und Inkrafttreten
 
-###### § 25 Rechtsmittel
+###### § 24 Rechtsmittel
 
 <sup>1</sup> Gegen Entscheide der Promotionskommission kann nach Massgabe des Verwaltungsrechtspflegegesetzes[^2] innert 30 Tagen seit der Mitteilung der Anordnung Einsprache erhoben werden.
 
 <sup>2</sup> Einspracheentscheide der Promotionskommission können nach Massgabe des Verwaltungsrechtspflegegesetzes[^2] innert 30 Tagen seit der Mitteilung der Anordnung bei der Bildungsdirektion angefochten werden.
 
-###### § 26 Inkrafttreten und Aufhebung bisherigen Rechts
+###### § 25 Inkrafttreten
 
-<sup>1</sup> Diese Promotionsordnung tritt auf den 1. September 2006 in Kraft.
+Diese Promotionsordnung tritt am 1. März 2008 in Kraft. Sie ersetzt für neue Diplomausbildungsgänge ab Frühling 2008 die Promotionsordnung für die Diplomausbildung zur Pflegefachfrau HF oder zum Pflegefachmann HF am Zentrum für Ausbildung im Gesundheitswesen Kanton Zürich vom 15. August 2006.
 
-<sup>2</sup> Auf den gleichen Zeitpunkt wird die Promotionsordnung für die Diplomausbildung zur Pflegefachfrau HF oder zum Pflegefachmann HF am Zentrum für Ausbildung im Gesundheitswesen Kanton Zürich vom 23. Dezember 2005 aufgehoben.
+###### § 26 Übergangsbestimmung
 
-###### § 27 Übergangsbestimmung
+Für Studierende, die ihre Ausbildung vor Inkrafttreten dieser Promotionsordnung begonnen haben, gilt bis zum Abschluss der Ausbildung die Promotionsordnung für die Diplomausbildung zur Pflegefachfrau HF oder zum Pflegefachmann HF am Zentrum für Ausbildung im Gesundheitswesen Kanton Zürich vom 15. August 2006.
 
-Diese Promotionsordnung gilt ab Inkrafttreten für alle Studierenden der Diplomausbildung zur Pflegefachfrau HF oder zum Pflegefachmann HF am Zentrum für Ausbildung im Gesundheitswesen Kanton Zürich, auch für diejenigen, die ihre Ausbildung vorher begonnen haben.
-
-[^1]: OS 61, 325.
+[^1]: OS 63, 154.
 [^2]: LS 175.2.
