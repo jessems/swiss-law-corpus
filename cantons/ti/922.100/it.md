@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "922.100"
 title: "Legge sulla caccia e la protezione dei mammiferi e degli uccelli selvatici"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/108182/it"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/108183/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20414"
 format: "pdf"
 ---
@@ -51,12 +51,15 @@ Art. 3
 interventi volti alla ricerca od attesa di mammiferi ed uccelli viventi allo stato selvatico allo scopo di catturarli
 od abbatterli.
 Pianificazione della caccia
-1Il Consiglio di Stato pianiﬁca la caccia compatibilmente con le esigenze di protezione
-Art. 4
-dell’ambiente, della natura in particolare, ed avendo riguardo al mantenimento di una selvaggina adeguata
-al biotopo e strutturata in naturale equilibrio.
-2Esso tiene conto in particolare delle condizioni locali, delle esigenze dell’economia agricola e forestale,
-della biologia della selvaggina e dei censimenti periodici delle specie più importanti.
+1
+Art. 43)
+Il Consiglio di Stato pianiﬁca la caccia con criteri scientiﬁci, tenendo conto delle esigenze di
+protezione dell’ambiente, della natura in particolare, ed avendo riguardo al mantenimento di una fauna
+adeguata ai biotopi e strutturata in naturale equilibrio.
+2
+Esso considera in particolare la diversa natura biologica e geomorfologica delle varie regioni, il loro grado
+di urbanizzazione, l’importanza dei siti di alto valore naturalistico, le esigenze dell’economia agricola e
+forestale, la biologia della fauna ed i censimenti periodici delle specie.
 Patente
 1L’esercizio della caccia è vincolato al possesso della patente.
 Art. 5
@@ -66,12 +69,10 @@ Art. 5
 domiciliato in altro Cantone od all’estero.
 5Previa comunicazione al Dipartimento, più Comuni possono delegare ad una sola segreteria comunale il
 rilascio delle patenti.
+
 Esame e certificato di abilitazione
 1
-
-1
-
-Art. 63)
+Art. 64)
 L’esame di abilitazione ha lo scopo di accertare se il candidato possiede le conoscenze
 teoriche e pratiche per poter correttamente esercitare la caccia.
 2
@@ -90,7 +91,7 @@ a) quando il detentore sia stato privato del diritto di cacciare per almeno tre 
 b) dopo 10 anni d’inattività venatoria nel Cantone.
 Diniego della patente
 1
-Art. 84)
+Art. 85)
 La patente di caccia è negata a chi:
 a) non ha compiuto gli anni 18;
 b) è privato del diritto di cacciare ai sensi dell’art. 20 cpv. 1 della Legge federale sulla caccia o dell’art. 43
@@ -116,7 +117,7 @@ c) caccia agli uccelli acquatici.
 2Il Consiglio di Stato definisce l’elenco delle specie cacciabili e la loro attribuzione alle singole categorie.
 Art. 10
 
-…5)
+…6)
 
 Registrazione, controllo
 Art. 11
@@ -124,7 +125,7 @@ Il cacciatore è tenuto a registrare la selvaggina da lui uccisa e a permetterne
 le norme fissate dal Consiglio di Stato.
 Tasse
 1
-Art. 126)
+Art. 127)
 Il rilascio della patente è vincolato al pagamento delle seguenti tasse:
 a) caccia alta
 - persone domiciliate nel Cantone
@@ -141,8 +142,8 @@ Il Consiglio di Stato può adeguare l’ammontare delle tasse in funzione del ri
 Tassa supplementare
 Art. 13
 Chi non prova di avere pagato la corrente tassa di aﬃliazione ad una riconosciuta Federazione
-delle associazioni venatorie ticinesi versa una tassa supplementare, fissata dal Consiglio di Stato.
 
+delle associazioni venatorie ticinesi versa una tassa supplementare, fissata dal Consiglio di Stato.
 Devoluzione
 Art. 14
 Il gettito delle tasse annue per la patente è così devoluto:
@@ -157,7 +158,7 @@ selvaggina ferita o uccisa.
 
 Periodi e giorni di caccia
 1
-Art. 167)
+Art. 168)
 L’esercizio della caccia è permesso:
 a) caccia alta: dal 1° al 20 settembre;
 b) caccia bassa: dal 16 ottobre al 30 novembre;
@@ -183,7 +184,7 @@ Armi e munizioni
 Art. 18
 a)
 fucile a palla, di calibro non inferiore a 7 mm o a 270 millesimi di pollice (misura inglese) ad un sol
-colpo, senza magazzino o con magazzino bloccato;8)
+colpo, senza magazzino o con magazzino bloccato;9)
 b) fucile a pallini di calibro 12 al massimo e 20 al minimo (misura inglese):
 - a due canne e un solo colpo per canna, oppure
 - a una canna e un solo colpo, oppure
@@ -209,8 +210,8 @@ Il cacciatore deve cercare e, nel limite del possibile, ricuperare i capi di sel
 Capitolo III
 Protezione
 Protezione
-a) delle specie;
 
+a) delle specie;
 1Oltre alle specie indicate dalla Legge federale sulla caccia sono protetti: la gazza (Pica pica), la
 Art. 22
 moretta grigia, la moretta tabaccata, la moretta codona, la moretta dal collare, l’edredone, l’orchetto marino,
@@ -219,7 +220,14 @@ b) degli spazi vitali
 2Le Autorità incaricate di compiti pianiﬁcatori e le Regioni tengono conto, nell’ambito della formulazione dei
 piani e dei programmi di sviluppo, di garantire un’adeguata protezione e il ricupero degli spazi vitali dei
 mammiferi e degli uccelli viventi allo stato selvatico.
-
+c) del camoscio
+3
+La caccia al camoscio è vietata nel distretto di Mendrisio, nel circolo del Ceresio e sul Monte Caprino in
+territorio del comune di Lugano.10)
+d) del cervo
+4
+La caccia al cervo è vietata nei comuni di Arzo, Besazio, Brusino Arsizio, Meride, Riva San Vitale e
+Tremona.11)
 Bandite di caccia
 Art. 23
 Sentito il parere delle associazioni e dei servizi statali interessati, il Consiglio di Stato istituisce
@@ -269,6 +277,7 @@ a) tutela e protezione;
 1Gli agenti della polizia della caccia esercitano un’attività di vigilanza rivolta alla tutela della
 Art. 32
 fauna, al corretto svolgimento dell’esercizio della caccia, alla protezione degli spazi vitali dei mammiferi e
+
 degli uccelli viventi allo stato selvatico, alla custodia delle bandite di caccia e delle riserve ornitologiche.
 b) vigilanza venatoria
 2Gli agenti della polizia della caccia ed i loro collaboratori sono autorizzati a:
@@ -277,27 +286,23 @@ b) sequestrare armi, munizioni, registri, selvatici vivi o morti a chi è colto 
 di armi e munizioni non può procedere la guardia volontaria della natura e del paesaggio.
 3
 Gli agenti di polizia della caccia, nell’esercizio delle loro funzioni:
-
-a)
-b)
-
-sequestrano armi, munizioni, registri, selvatici vivi o morti legati a reati di caccia;
-eﬀettuano perquisizioni e sequestri domiciliari, su ordine della competente Autorità giudiziaria, quando
+a) sequestrano armi, munizioni, registri, selvatici vivi o morti legati a reati di caccia;
+b) eﬀettuano perquisizioni e sequestri domiciliari, su ordine della competente Autorità giudiziaria, quando
 esistano indizi all’autore di un reato o sul rinvenimento di oggetti utili alla scoperta della verità;
 c) dispongono di poteri coercitivi analoghi a quelli della polizia cantonale, ritenuto che l’eventuale uso di
 armi è autorizzato solo per legittima difesa;
 d) procedono al ritiro immediato della patente a chi, colto in ﬂagranza o in quasi ﬂagranza (art. 99 CPP),
 abbia commesso o tentato di commettere, quale autore, istigatore o complice, un reato previsto all’art.
-20 LCP o una violazione particolarmente grave della legislazione cantonale.9)
+20 LCP o una violazione particolarmente grave della legislazione cantonale.12)
 4
 Gli agenti di polizia della caccia trasmettono entro 24 ore la patente ritirata e un verbale dei fatti all’Uﬃcio
-della caccia e della pesca, il quale decide sollecitamente sul ritiro.10)
+della caccia e della pesca, il quale decide sollecitamente sul ritiro.13)
 5
 Contro la decisione di ritiro dell’Uﬃcio della caccia e della pesca è dato ricorso al Consiglio di Stato entro il
-termine di 15 giorni. Il ricorso non ha effetto sospensivo.11)
+termine di 15 giorni. Il ricorso non ha effetto sospensivo.14)
 6
 Nei casi di ritiro ingiustiﬁcato, viene rimborsata la tassa dell’autorizzazione annuale proporzionalmente ai
-giorni di caccia inutilizzati.12)
+giorni di caccia inutilizzati.15)
 Reclutamento
 1Il reclutamento dei guardacaccia avviene per concorso pubblicato nel Foglio uﬃciale cantonale.
 Art. 33
@@ -315,7 +320,7 @@ Capitolo IV
 Danni causati dalla selvaggina
 Prevenzione dei danni, autodifesa
 1
-Art. 3413)
+Art. 3416)
 Il Consiglio di Stato ﬁssa le norme per lo stanziamento di sussidi sulle spese d’acquisto di
 materiale protettivo dai danni causati dalla selvaggina.
 2
@@ -338,7 +343,7 @@ Risarcimento dei danni
 Art. 35
 Per i danni causati dalla selvaggina al bosco, alle colture agricole e ad animali da reddito è
 corrisposto un equo risarcimento. Il Consiglio di Stato ﬁssa le modalità per la valutazione del danno e il
-calcolo del risarcimento.14)
+calcolo del risarcimento.17)
 2
 Non sono risarciti i danni:
 a) insignificanti o non sufficientemente documentati;
@@ -346,33 +351,37 @@ b)
 favoriti dalla mancanza di misure di prevenzione che ragionevolmente potevano essere prese dal
 danneggiato;
 c) causati da animali contro i quali sono ammesse misure di autodifesa.
+
 Capitolo V
 Informazione, formazione, ricerca
 Corsi, formazione, ricerca
 1Il Consiglio di Stato provvede alla formazione e al perfezionamento degli agenti della poliza
 Art. 36
 della caccia e può delegare alle Federazioni delle associzioni venatorie ticinesi l’istruzione dei cacciatori.
-
 2Il Consiglio di Stato promuove la ricerca volta al conseguimento degli obiettivi della Legge, l’informazione
-
 della popolazione e l’educazione scolastica sulla vita, i bisogni e la protezione dei mammiferi e degli uccelli
 viventi allo stato selvatico e dei loro spazi vitali.
 Federazione delle associazioni venatorie ticinesi
-Art. 3715) 1Le associazioni venatorie ticinesi sono riconosciute dal Consiglio di Stato se i loro scopi e i
+Art. 3718) 1Le associazioni venatorie ticinesi sono riconosciute dal Consiglio di Stato se i loro scopi e i
 loro statuti si conciliano con la presente legge.
 2Le associazioni riconosciute collaborano nella gestione del patrimonio faunistico e della caccia nonché
 nell’informazione del pubblico, coordinando le loro attività con il Dipartimento competente.
 3La Federazione cacciatori ticinesi (FCTI) è riconosciuta dal Cantone; essa è tenuta ad ottemperare ai
 requisiti previsti ai precedenti capoversi.
 Commissioni
+1Tenuto conto di un’equa rappresentanza delle cerchie interessate, il Consiglio di Stato nomina:
 Art. 38
-Tenuto conto di un’equa rappresentanza delle cerchie interessate, il Consiglio di Stato nomina:
 a)
 la Commissione consultiva del Dipartimento, chiamata ad esprimere il suo preavviso su problemi
 connessi all’applicazione della legislazione sulla caccia e la protezione dei mammiferi e degli uccelli
 selvatici;
 b) la Commissione esaminatrice per il rilascio del certificato di abilitazione all’esercizio della caccia;
 c) altre Commissioni, secondo necessità.
+Commissione per la protezione della fauna
+2
+Per la pianiﬁcazione della caccia ai sensi dell’art. 4 cpv. 1 e cpv. 2, il Consiglio di Stato nomina per il
+distretto di Mendrisio, il circolo del Ceresio ed il Monte Caprino in territorio del comune di Lugano una
+commissione consultiva per la protezione della fauna composta da esperti. 19)
 Capitolo VI
 Responsabilità civile e assicurazione
 Responsabilità civile, assicurazione
@@ -391,7 +400,7 @@ Art. 40
 seguenti scopi:
 a) sostenere la ricerca e gli studi scientiﬁci di interesse cantonale sui mammiferi e gli uccelli viventi allo
 stato selvatico, sulle loro malattie e sul loro biotopo;
-b) risarcire i danni cagionati dai selvatici cacciabili alle colture agricole e agli animali da reddito; 16)
+b) risarcire i danni cagionati dai selvatici cacciabili alle colture agricole e agli animali da reddito; 20)
 c)
 sussidiare le spese per l’acquisto di materiale destinato a proteggere colture agricole ed animali da
 reddito da danni causati da selvatici cacciabili;
@@ -401,24 +410,30 @@ competente Autorità;
 e)
 contribuire alla conservazione, protezione ed al ricupero di spazi vitali per la selvaggina, al ﬁne di
 favorirne l’equilibrato insediamento;
-f) partecipare alle spese di protezione e riparazione necessarie per la conservazione del bosco. 17)
+f) partecipare alle spese di protezione e riparazione necessarie per la conservazione del bosco. 21)
 2
 I danni cagionati da orsi, lupi, linci, castori, lontre ed aquile, nonché quelli provocati al bosco da altri
-animali selvatici non cacciabili, sono risarciti dal Cantone senza ricorso al Fondo di intervento.18)
+animali selvatici non cacciabili, sono risarciti dal Cantone senza ricorso al Fondo di intervento.22)
 3
 Il Fondo di intervento è alimentato da:
 a) gettito delle tasse annue per le patenti, secondo l’art. 14 lett. b) della presente Legge;
-b) tassa supplementare, giusta l’art. 13 della presente Legge;
-c) sussidi e proventi vari;
-d) multe e risarcimenti;
-e) eventuali devoluzioni del Cantone.
+
+b)
+c)
+d)
+e)
+
+tassa supplementare, giusta l’art. 13 della presente Legge;
+sussidi e proventi vari;
+multe e risarcimenti;
+eventuali devoluzioni del Cantone.
 Capitolo VIII
 Norme penali
+
 Contravvenzioni
 Art. 41
 Chi, intenzionalmente o per negligenza, contravviene alla presente Legge e alle relative norme di
 applicazione è punibile con una multa fino a fr. 20 000.-. Il tentativo e la complicità sono punibili.
-
 Autodenuncia
 Art. 42
 Il cacciatore che ha abbattuto per lieve negligenza un capo di selvaggina del quale non è
@@ -427,8 +442,8 @@ a) autodenunciato l’abbattimento illecito ai locali agenti della polizia della
 b)
 consegnato il capo di selvaggina, compreso il trofeo; e se nel corso degli ultimi 5 anni non ha già
 beneficiato dell’impunità concessa dal presente articolo.
-Ritiro della patente19)
-Art. 4320)
+Ritiro della patente23)
+Art. 4324)
 Oltre ai casi previsti dalla Legge federale sulla caccia, la patente è ritirata dall’Autorità
 giudicante in caso di grave o reiterata violazione della legislazione cantonale.
 Competenza e procedura
@@ -439,7 +454,7 @@ dall’Autorità giudiziaria.
 2
 Gli altri reati di caccia previsti dalla Legge federale sulla caccia e le contravvenzioni di diritto cantonale
 sono perseguiti e giudicati dal Dipartimento in applicazione alle norme della Legge di procedura per le
-contravvenzioni.21)
+contravvenzioni.25)
 Risarcimento per danni causati
 al patrimonio faunistico
 1Chi contravviene alle disposizioni federali o cantonali è tenuto al risarcimento del danno.
@@ -471,7 +486,7 @@ Capitolo X
 Disposizioni transitorie
 Art. 49
 
-…22)
+…26)
 
 Eccezione per stranieri
 1La patente viene rilasciata allo straniero domiciliato all’estero che ha superato l’esame dopo il 1°
@@ -488,10 +503,10 @@ La Legge cantonale sulla caccia e la protezione degli uccelli del 7 luglio 1964 
 Pubblicazione, entrata in vigore
 Art. 52
 Decorsi i termini per l’esercizio del diritto di referendum ed ottenuta l’approvazione del Consiglio
-
-federale23)in conformità con l’art. 25 cpv. 2 della Legge federale sulla caccia, il Consiglio di Stato ordina la
+27)
+federale in conformità con l’art. 25 cpv. 2 della Legge federale sulla caccia, il Consiglio di Stato ordina la
 pubblicazione della presente Legge nel Bollettino uﬃciale delle leggi e degli atti esecutivi e ne ﬁssa la data
-d’entrata in vigore.24)
+d’entrata in vigore.28)
 
 Pubblicata nel BU 1991, 231.
 
@@ -506,18 +521,18 @@ RS 922.01
 
 3)
 
-Art. modificato dalla L 29.5.2006; in vigore dal 31.8.2006 - BU 2006, 282.
+Art. modificato dalla L 4.12.2007; in vigore dal 1.3.2008 - BU 2008, 121.
 
 4)
-Art. modiﬁcato dalla L 29.5.2006; in vigore dal 31.8.2006 - BU 2006, 282; precedente modiﬁca:
-BU 1999, 42.
-5)
-
-Art. abrogato dalla L 29.5.2006; in vigore dal 31.8.2006 - BU 2006, 282.
-
-6)
 
 Art. modificato dalla L 29.5.2006; in vigore dal 31.8.2006 - BU 2006, 282.
+
+5)
+Art. modiﬁcato dalla L 29.5.2006; in vigore dal 31.8.2006 - BU 2006, 282; precedente modiﬁca:
+BU 1999, 42.
+6)
+
+Art. abrogato dalla L 29.5.2006; in vigore dal 31.8.2006 - BU 2006, 282.
 
 7)
 
@@ -525,67 +540,83 @@ Art. modificato dalla L 29.5.2006; in vigore dal 31.8.2006 - BU 2006, 282.
 
 8)
 
-Lett. modificata dalla L 14.12.1998; in vigore dal 12.2.1999 - BU 1999, 42.
+Art. modificato dalla L 29.5.2006; in vigore dal 31.8.2006 - BU 2006, 282.
 
 9)
 
-Lett. modificata dalla L 22.6.2004; in vigore dal 1.9.2004 - BU 2004, 322.
+Lett. modificata dalla L 14.12.1998; in vigore dal 12.2.1999 - BU 1999, 42.
 
 10)
 
-Cpv. introdotto dalla L 22.6.2004; in vigore dal 1.9.2004 - BU 2004, 322.
+Cpv. introdotto dalla L 4.12.2007; in vigore dal 1.3.2008 - BU 2008, 121.
 
 11)
 
-Cpv. introdotto dalla L 22.6.2004; in vigore dal 1.9.2004 - BU 2004, 322.
+Cpv. introdotto dalla L 4.12.2007; in vigore dal 1.3.2008 - BU 2008, 121.
 
 12)
 
-Cpv. introdotto dalla L 22.6.2004; in vigore dal 1.9.2004 - BU 2004, 322.
+Lett. modificata dalla L 22.6.2004; in vigore dal 1.9.2004 - BU 2004, 322.
 
 13)
 
-Art. modificato dalla L 22.6.2004; in vigore dal 1.9.2004 - BU 2004, 322.
+Cpv. introdotto dalla L 22.6.2004; in vigore dal 1.9.2004 - BU 2004, 322.
 
 14)
 
-Cpv. modificato dalla L 22.6.2004; in vigore dal 1.9.2004 - BU 2004, 322.
+Cpv. introdotto dalla L 22.6.2004; in vigore dal 1.9.2004 - BU 2004, 322.
 
 15)
 
-Art. modificato dalla L 14.12.1998; in vigore dal 12.2.1999 - BU 1999, 42.
+Cpv. introdotto dalla L 22.6.2004; in vigore dal 1.9.2004 - BU 2004, 322.
 
 16)
 
-Lett. modificata dalla L 22.6.2004; in vigore dal 1.9.2004 - BU 2004, 322.
+Art. modificato dalla L 22.6.2004; in vigore dal 1.9.2004 - BU 2004, 322.
 
 17)
 
-Lett. introdotta dalla L 21.4.1998; in vigore dal 1.3.1999 - BU 1999, 74.
+Cpv. modificato dalla L 22.6.2004; in vigore dal 1.9.2004 - BU 2004, 322.
 
 18)
 
-Cpv. modificato dalla L 22.6.2004; in vigore dal 1.9.2004 - BU 2004, 322.
+Art. modificato dalla L 14.12.1998; in vigore dal 12.2.1999 - BU 1999, 42.
 
 19)
 
-Nota marginale modificata dalla L 29.5.2006; in vigore dal 31.8.2006 - BU 2006, 282.
+Cpv. introdotto dalla L 4.12.2007; in vigore dal 1.3.2008 - BU 2008, 121.
 
 20)
 
-Art. modificato dalla L 29.5.2006; in vigore dal 31.8.2006 - BU 2006, 282.
+Lett. modificata dalla L 22.6.2004; in vigore dal 1.9.2004 - BU 2004, 322.
 
 21)
-Cpv. modiﬁcato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 19; precedente modiﬁca:
-BU 2004, 389.
+
+Lett. introdotta dalla L 21.4.1998; in vigore dal 1.3.1999 - BU 1999, 74.
+
 22)
 
-Art. abrogato dalla L 22.6.2004; in vigore dal 1.9.2004 - BU 2004, 322.
+Cpv. modificato dalla L 22.6.2004; in vigore dal 1.9.2004 - BU 2004, 322.
 
 23)
 
-Approvazione federale: 22 aprile 1991.
+Nota marginale modificata dalla L 29.5.2006; in vigore dal 31.8.2006 - BU 2006, 282.
 
 24)
+
+Art. modificato dalla L 29.5.2006; in vigore dal 31.8.2006 - BU 2006, 282.
+
+25)
+Cpv. modiﬁcato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 19; precedente modiﬁca:
+BU 2004, 389.
+26)
+
+Art. abrogato dalla L 22.6.2004; in vigore dal 1.9.2004 - BU 2004, 322.
+
+27)
+
+Approvazione federale: 22 aprile 1991.
+
+28)
 
 Entrata in vigore: 1° settembre 1991 - BU 1991, 240.
