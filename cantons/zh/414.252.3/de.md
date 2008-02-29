@@ -1,0 +1,516 @@
+---
+jurisdiction: "ZH"
+number: "414.252.3"
+title: "Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften"
+lang: "de"
+version: "2008-03-01"
+source: "https://zh.odat.ch/cc/414.252.3-060.html"
+lexfind: "https://www.lexfind.ch/fe/de/tol/23531"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
+---
+
+Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften
+
+(vom 29. Januar 2008)[^1]
+
+Der Fachhochschulrat,
+
+gestützt auf § 10 Abs. 3 lit. c des Fachhochschulgesetzes vom 2. April 2007[^2],
+
+beschliesst:
+
+# 1. Abschnitt: Allgemeine Bestimmungen
+
+###### § 1 Gegenstand
+
+<sup>1</sup> Diese Rahmenprüfungsordnung regelt die Grundlagen der Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW). Sie gilt nicht für den Bereich der Weiterbildung.
+
+<sup>2</sup> Spezielle Regelungen aus Vereinbarungen mit andern Hochschulen bleiben vorbehalten.
+
+###### § 2 Studienordnungen
+
+Die Hochschulleitung erlässt Studienordnungen über die Anforderungen für die einzelnen Studiengänge und die Leistungsnachweise. Sie unterliegen der Genehmigung durch den Fachhochschulrat.
+
+###### § 3 Begriffe – a. Kurs
+
+<sup>1</sup> Ein Kurs ist eine Lehreinheit, die längstens ein Semester dauert.
+
+<sup>2</sup> Die Studierenden müssen in Kursen Leistungsnachweise erbringen.
+
+###### § 4 b. Modul
+
+<sup>1</sup> Ein Modul ist eine Lehreinheit mit einem bestimmten thematischen oder inhaltlichen Schwerpunkt. Es besteht aus einem oder mehreren Kursen.
+
+<sup>2</sup> Ein Modul dauert längstens ein Semester. Die Studienordnungen können für praxisbezogene Ausbildungseinheiten (z. B. Praxisausbildung, Praktika) sowie die Masterarbeit Abweichungen vorsehen.
+
+<sup>3</sup> Jedes Modul ist mit einer Bewertung abzuschliessen.
+
+###### § 5 c. Modulgruppen
+
+<sup>1</sup> Module können zu einer Modulgruppe zusammengefasst werden.
+
+<sup>2</sup> Für Modulgruppen wird auf Grund der in den Modulen erzielten Bewertungen die Modulgruppenbewertung errechnet.
+
+###### § 6 d. Modulkategorien
+
+<sup>1</sup> Modulkategorien dienen der
+
+- a. thematischen Gliederung des Studiums,
+- b. Aufteilung der Credits auf die Kompetenzbereiche.
+
+<sup>2</sup> Die Studienordnungen können die Credits einer Modulkategorie zuweisen.
+
+###### § 7 e. Modultypen
+
+<sup>1</sup> Es wird unterschieden zwischen Modulen, die
+
+- a. von allen Studierenden eines Studiengangs im Laufe des Studiums belegt werden müssen (Pflichtmodule),
+- b. aus einer vorgegebenen Liste in vorgegebenem Umfang auszuwählen sind (Wahlpflichtmodule),
+- c. frei wählbar sind (Wahlmodule).
+
+<sup>2</sup> Die Studienordnungen regeln die Zuordnung der Module zu einem Modultyp und ihre Belegung.
+
+###### § 8 Credit-System
+
+<sup>1</sup> Studienleistungen werden nach dem Europäischen System zur Übertragung und Akkumulierung von Studienleistungen (European Credit Transfer and Accumulation System, ECTS) berechnet.
+
+<sup>2</sup> Ein Credit entspricht einer studentischen Arbeitsleistung von 25 bis 30 Stunden.
+
+<sup>3</sup> Die Studienordnungen legen für jedes Modul die Anzahl Credits fest.
+
+###### § 9 Vergabe von Credits
+
+Wer ein Modul besteht, erhält die in den Studienordnungen festgelegte Anzahl Credits.
+
+# 2. Abschnitt: Studium
+
+## A. Allgemeines
+
+###### § 10 Studienplanung und -beratung
+
+<sup>1</sup> Die Studierenden sind verantwortlich für
+
+- a. ihre Studienplanung,
+- b. die Kenntnisnahme der zur Verfügung gestellten Informationen.
+
+<sup>2</sup> Die Studienleitung sorgt innerhalb des Studiengangs für eine angemessene Studienberatung.
+
+###### § 11 Vollzeit- oder Teilzeitstudium
+
+Die Studienleistungen können nach Massgabe der Studienordnungen im Voll- oder Teilzeitstudium erbracht werden. In beiden Fällen sind die gleichen Studienleistungen zu erbringen.
+
+###### § 12 Regelstudienplan
+
+Die Departementsleitung kann Regelstudienpläne festlegen.
+
+###### § 13 Modul- und Kursbeschreibungen
+
+<sup>1</sup> Die Studienleitung erlässt Modul- und Kursbeschreibungen. Diese enthalten insbesondere
+
+- a. die zu erwerbenden Kompetenzen,
+- b. die Anzahl der zu erwerbenden Credits,
+- c. die Zulassungsvoraussetzungen,
+- d. die Bestehensvoraussetzungen,
+- e. Art, Form und Umfang der Leistungsnachweise.
+
+<sup>2</sup> Die Modul- und Kursbeschreibungen werden veröffentlicht.
+
+###### § 14 Anmeldung zu Modulen und Leistungsnachweisen
+
+<sup>1</sup> Für jedes Modul ist eine Anmeldung innert der Anmeldefrist erforderlich.
+
+<sup>2</sup> Die Anmeldung zu einem Modul beinhaltet auch die Anmeldung für die Leistungsnachweise und verpflichtet dazu, diese zu erbringen. Vorbehalten bleiben Fälle gemäss § 17.
+
+<sup>3</sup> Die Studienleitung entscheidet über Anmeldungen nach Ablauf der Anmeldefrist und die Zulassung zum Modul.
+
+###### § 15 Abmeldung von Modulen
+
+<sup>1</sup> Abmeldungen von Modulen sind innerhalb der Anmeldefrist ohne Begründung möglich.
+
+<sup>2</sup> Die Studienleitung entscheidet über Abmeldungen nach Ablauf der Anmeldefrist.
+
+###### § 16 Durchführung von Wahlpflicht- und Wahlmodulen
+
+<sup>1</sup> Nach Ablauf der Anmeldefrist entscheidet die Studienleitung über die Durchführung der Wahlpflicht- und Wahlmodule.
+
+<sup>2</sup> Wird ein Modul nicht durchgeführt, können sich Studierende für andere Wahlpflicht- oder Wahlmodule nachmelden. Nachmeldungen werden im Rahmen der organisatorischen Möglichkeiten berücksichtigt.
+
+###### § 17 Anrechnung von Vorkenntnissen, Studienleistungen
+
+<sup>1</sup> Studierende können bis vier Wochen vor Semesterbeginn Antrag auf Dispensierung von einem Modul oder Kurs stellen unter Anrechnung der entsprechenden Leistung. Die Studienleitung bewilligt den Antrag, wenn die Studierenden
+
+- a. ausreichende Kenntnisse vom Inhalt eines Moduls oder eines Kurses nachweisen oder
+- b. andernorts entsprechende Studienleistungen erbracht haben.
+
+<sup>2</sup> Für erlassene Lehreinheiten sind keine Leistungsnachweise zu erbringen.
+
+<sup>3</sup> Erlassene Lehreinheiten werden nicht bewertet. Sie werden für die Berechnung einer allfälligen Gesamtnote nicht berücksichtigt.
+
+###### § 18 Wechsel des Studiengangs
+
+Bei einem Wechsel des Studiengangs innerhalb der ZHAW werden die bereits erbrachten Studienleistungen nach den Bestimmungen desjenigen Studiengangs angerechnet, in den gewechselt wird. Diese können die Übernahme von Noten vorsehen.
+
+###### § 19 Anrechnung von Credits
+
+Die Studienordnungen regeln, wie lange Credits als Studienleistung angerechnet werden.
+
+###### § 20 Modulverantwortung
+
+Die Studienleitung ist für Inhalt, Leistungsnachweise und Leistungsbeurteilung der Module verantwortlich.
+
+###### § 21 Zulassung zu Modulen
+
+Die Modulbeschreibungen regeln die Zulassungsvoraussetzungen zu einem Modul.
+
+###### § 22 Vorzeitige Beendigung des Studiums
+
+<sup>1</sup> Das Studium wird vorzeitig beendet durch Abmeldung oder Ausschluss.
+
+<sup>2</sup> Die Abmeldung hat schriftlich und spätestens auf das Ende des vorangehenden Semesters zu erfolgen. Eine verspätete Abmeldung verpflichtet zur Entrichtung der Semestergebühr.
+
+###### § 23 Urlaub
+
+<sup>1</sup> Studierende können sich beurlauben lassen. Ein Urlaub ist dem Studiengangsekretariat bis vier Wochen vor Semesterbeginn schriftlich zu melden.
+
+<sup>2</sup> Ein Urlaub dauert mindestens ein Semester. Während eines Studiums werden höchstens vier Semester Urlaub gewährt.
+
+<sup>3</sup> Während eines Urlaubs bleiben die Studierenden immatrikuliert. Die Zeit des Urlaubs zählt nicht zur Studiendauer.
+
+## B. Bachelor
+
+###### § 24 Bachelortitel
+
+<sup>1</sup> Die ZHAW verleiht für einen erfolgreich absolvierten Bachelorstudiengang den akademischen Grad eines Bachelor der Zürcher Fachhochschule (ZFH).
+
+<sup>2</sup> Die Studienordnungen regeln die Einzelheiten und die genauen Bezeichnungen.
+
+###### § 25 Zulassung – a. Im Allgemeinen
+
+<sup>1</sup> Die Zulassung zum Bachelorstudium erfolgt gemäss den eidgenössischen und kantonalen Hochschulerlassen.
+
+<sup>2</sup> Die Studienordnungen können zusätzliche Zulassungsvoraussetzungen vorsehen.
+
+###### § 26 b. Aufnahmeprüfungen
+
+<sup>1</sup> Für nicht prüfungsfrei zugelassene Studienanwärterinnen und -anwärter kann die ZHAW gemäss den Vorgaben des Bundes Aufnahmeprüfungen durchführen.
+
+<sup>2</sup> Die Durchführung der Aufnahmeprüfungen kann Dritten übertragen werden.
+
+<sup>3</sup> Die Studienordnungen regeln die Einzelheiten.
+
+###### § 27 Eignungsabklärungen
+
+<sup>1</sup> Die Studienordnungen können spezielle Verfahren zur Eignungsabklärung vor Studienbeginn vorsehen.
+
+<sup>2</sup> Die Durchführung der Eignungsabklärungen kann auf ausserschulische Stellen übertragen werden.
+
+###### § 28 Bachelorstudiengänge
+
+<sup>1</sup> Ein Bachelorstudiengang ist in der Regel gegliedert in
+
+- a. eine Assessmentstufe (ca. 60 Credits)
+- b. ein Hauptstudium (ca. 120 Credits).
+
+<sup>2</sup> Die Studienordnungen können eine andere Gliederung vorsehen.
+
+<sup>3</sup> Das Hauptstudium kann erst begonnen werden, wenn die Assessmentstufe bestanden ist.
+
+<sup>4</sup> Die Studienordnungen regeln, welche Module im Bachelorstudium zu absolvieren sind.
+
+###### § 29 Verleihung des Bachelortitels
+
+Die ZHAW verleiht den Bachelortitel Studierenden, die
+
+- a. mindestens 180 Credits erworben haben,
+- b. mindestens 60 Credits an der ZHAW erworben haben,
+- c. die Bachelorarbeit an der ZHAW abgelegt haben.
+
+## C. Master
+
+###### § 30 Mastertitel
+
+<sup>1</sup> Die ZHAW verleiht für einen erfolgreich absolvierten Masterstudiengang den akademischen Grad eines Master der Zürcher Fachhochschule (ZFH). Die Studienordnungen regeln die Einzelheiten und die genauen Bezeichnungen.
+
+<sup>2</sup> Die ZHAW kann mit Partnerinstitutionen einen gemeinsamen Masterstudiengang vereinbaren und dafür einen gemeinsamen Mastertitel verleihen.
+
+###### § 31 Zulassung
+
+<sup>1</sup> Die Zulassung zum Masterstudium setzt den Erwerb eines Bachelorabschlusses oder eines gleichwertigen Hochschulabschlusses voraus.
+
+<sup>2</sup> Die Studienordnungen regeln die Zulassung zu den Masterstudiengängen. Sie können besondere Anforderungen festlegen und den Nachweis entsprechender Kenntnisse und Fähigkeiten verlangen, falls sie im Bachelorstudium nicht erworben worden sind.
+
+<sup>3</sup> Im Einzelfall entscheidet die Studienleitung.
+
+###### § 32 Masterstudiengänge
+
+Die Studienordnungen regeln die im Masterstudium zu absolvierenden Module.
+
+###### § 33 Verleihung des Mastertitels
+
+<sup>1</sup> Die ZHAW verleiht den Mastertitel den Absolventinnen und Absolventen eines Masterstudiengangs, welche
+
+- a. die erforderlichen Credits im Masterstudiengang erworben haben,
+- b. mindestens einen Drittel der Credits an der ZHAW erworben haben,
+- c. die Masterarbeit an der ZHAW abgelegt haben.
+
+<sup>2</sup> Ein Masterstudiengang umfasst 90 bis 120 Credits.
+
+# 3. Abschnitt: Prüfungen und andere Leistungsnachweise
+
+## A. Allgemeine Bestimmungen
+
+###### § 34 Leistungsnachweise
+
+<sup>1</sup> Leistungsnachweise werden als Einzel- oder Gruppenarbeiten in Kursen und Modulen erbracht.
+
+<sup>2</sup> Leistungsnachweise sind insbesondere:
+
+- a. schriftliche oder mündliche Prüfungen,
+- b. schriftliche Arbeiten, Übungen und Berichte,
+- c. Projektarbeiten,
+- d. Referate,
+- e. Absolvierung testatpflichtiger Kurse oder Module,
+- f. Qualifikationen der Praxisausbildung,
+- g. Standortgespräche,
+- h. Bachelorarbeit,
+- i. Masterarbeit.
+
+<sup>3</sup> Die Studienordnungen regeln den Einsatz von Expertinnen und Experten.
+
+###### § 35 Versäumte Leistungsnachweise – a. Unbegründet
+
+<sup>1</sup> Ein unbegründet versäumter Leistungsnachweis gilt als nicht bestanden.
+
+<sup>2</sup> Ist der Leistungsnachweis zu benoten, wird die Note 1 erteilt.
+
+<sup>3</sup> Ist der Leistungsnachweis nicht zu benoten, wird das Prädikat «nicht bestanden» erteilt.
+
+###### § 36 b. Begründet
+
+<sup>1</sup> Wer einen Leistungsnachweis begründet versäumt, muss diesen nachholen. Als Begründung gelten insbesondere höhere Gewalt, Krankheit, Militärdienst, Unfall, Todesfall oder Betreuungsnotfall in der Familie.
+
+<sup>2</sup> Der Hinderungsgrund muss unverzüglich nach Kenntnis der Studienleitung belegt werden. Im Zweifelsfall entscheidet die Studienleitung.
+
+<sup>3</sup> Wer einen Leistungsnachweis erbracht hat, kann sich nicht nachträglich auf bekannte oder erkennbare Probleme, welche die Leistung beeinträchtigten, berufen.
+
+<sup>4</sup> Wird ein Leistungsnachweis abgebrochen, gelten § 35 und § 36 Abs. 1–3 sinngemäss.
+
+###### § 37 Ersatz für begründet versäumte Leistungsnachweise
+
+<sup>1</sup> Die Studienleitung kann für begründet versäumte Leistungsnachweise Ersatzleistungsnachweise festlegen. Sie entscheidet über die Einzelheiten.
+
+<sup>2</sup> Werden keine Ersatzleistungsnachweise durchgeführt, sind begründet versäumte Leistungsnachweise am nächstmöglichen regulären Termin nachzuholen.
+
+###### § 38 Erlaubte Hilfsmittel
+
+Die Studienleitung gibt die für Leistungsnachweise erlaubten Hilfsmittel frühzeitig bekannt.
+
+###### § 39 Unredlichkeit – a. Allgemeine Folgen
+
+<sup>1</sup> Wer anlässlich der Erbringung eines Leistungsnachweises Unredlichkeiten begeht, hat den Leistungsnachweis nicht bestanden. Ist der Leistungsnachweis zu benoten, wird die Note 1 erteilt.
+
+<sup>2</sup> Als Unredlichkeit gelten namentlich:
+
+- a. das Mitnehmen oder Verwenden unerlaubter Hilfsmittel an Prüfungen,
+- b. der unerlaubte Austausch von Informationen während einer Prüfung,
+- c. die Zuwiderhandlung gegen Weisungen der aufsichtsführenden Person,
+- d. Plagiate und andere Missbräuche im Zusammenhang mit Quellenangaben.
+
+<sup>3</sup> In schwerwiegenden Fällen erkennt die Studienleitung auf ein Nichtbestehen des Kurses, des Moduls, der ganzen Modulgruppe, des Assessments oder des Abschlusses. Sie kann ein Disziplinarverfahren einleiten.
+
+###### § 40 b. Nachträglich entdeckte Unredlichkeit
+
+Wird unredliches Verhalten nachträglich aufgedeckt, kann die Departementsleitung auf Antrag der Studienleitung einen bereits verliehenen Titel entziehen oder nachträglich auf eine der Folgen gemäss § 39 Abs. 1 oder 3 erkennen.
+
+###### § 41 Bewertungssystem – a. Allgemein
+
+<sup>1</sup> Die Benotung der Leistungen erfolgt auf einer Skala von 6 bis 1.
+
+<sup>2</sup> Die Noten haben folgende Bedeutung:
+
+- a. 6 sehr gut,
+- b. 5 gut,
+- c. 4 genügend,
+- d. 3 ungenügend,
+- e. 2 schwach,
+- f. 1 sehr schwach.
+
+<sup>3</sup> Ein zu benotender Leistungsnachweis ist bestanden, wenn die Note 4 erreicht wird.
+
+<sup>4</sup> Anstelle einer Note kann das Prädikat «bestanden» beziehungsweise «nicht bestanden» vergeben werden.
+
+###### § 42 b. Kursnoten
+
+<sup>1</sup> Kursnoten werden aus dem Durchschnitt der benoteten Leistungsnachweise eines Kurses gebildet. Viertelnoten sind zulässig.
+
+<sup>2</sup> Die Kursbeschreibungen regeln die Gewichtung der einzelnen Leistungsnachweise innerhalb eines Kurses.
+
+###### § 43 c. Modulnoten und ECTS-Grades
+
+<sup>1</sup> Modulnoten werden aus dem Durchschnitt der Kursnoten eines Moduls und einer allfälligen Modulbewertung gebildet. Modulnoten werden auf zwei Stellen nach dem Komma gerundet.
+
+<sup>2</sup> Die Modulbeschreibungen regeln die Gewichtung der Kursnoten innerhalb eines Moduls.
+
+<sup>3</sup> Die Studienordnungen können die Vergabe von ECTS-Grades vorsehen.
+
+###### § 44 d. Modulgruppennoten
+
+<sup>1</sup> Der Durchschnitt der Modulnoten einer Modulgruppe bildet die Modulgruppennote. Die Modulgruppennote wird auf zwei Stellen nach dem Komma gerundet.
+
+<sup>2</sup> Die Studienordnungen regeln die Gewichtung der Modulnoten innerhalb einer Modulgruppe.
+
+<sup>3</sup> Ist eine Modulgruppe bestanden, gelten alle zur Modulgruppe gehörenden Module als bestanden.
+
+<sup>4</sup> Die Studienordnung regelt die Berücksichtigung überzähliger Wahl- oder Wahlpflichtmodule.
+
+###### § 45 Wiederholung von Leistungsnachweisen – a. Bestandene Module
+
+Die Leistungsnachweise eines bestandenen Moduls oder einer bestandenen Modulgruppe können nicht wiederholt werden.
+
+###### § 46 b. Nichtbestandene Module
+
+<sup>1</sup> Wer ein Modul nicht besteht, muss die Leistungsnachweise des Moduls nach Massgabe der Studienordnung wiederholen. § 47 bleibt vorbehalten.
+
+<sup>2</sup> Die neue Bewertung ersetzt zwingend die alte. Dies gilt auch im Falle von unbegründetem Versäumnis sowie Unredlichkeit bei der Wiederholung des Leistungsnachweises.
+
+<sup>3</sup> Die Leistungsnachweise von nicht bestandenen Modulen sind grundsätzlich am nächsten regulären Termin zu wiederholen.
+
+###### § 47 Nachprüfungen und Nachbesserungen
+
+<sup>1</sup> Die Studienordnungen können für nicht bestandene Leistungsnachweise Nachprüfungen oder Nachbesserungen vorsehen. Die Studienleitung entscheidet über die Einzelheiten.
+
+<sup>2</sup> Eine Nachprüfung oder Nachbesserung gilt nicht als Wiederholung.
+
+<sup>3</sup> Im Übrigen gelten für Nachprüfungen und Nachbesserungen dieselben Bestimmungen wie für Leistungsnachweise.
+
+###### § 48 Wiederholung von Modulen
+
+Module können einmal wiederholt werden.
+
+## B. Bachelorstufe
+
+###### § 49 Assessmentstufe
+
+<sup>1</sup> Der Lernerfolg der Assessmentstufe wird gesamthaft bewertet. Die Studienordnungen regeln die Voraussetzungen für ihr Bestehen.
+
+<sup>2</sup> Die Studienordnungen regeln die Form und die zeitliche Abfolge der Prüfungen in den Modulen.
+
+<sup>3</sup> Wer die Assessmentstufe nicht besteht, muss in nicht bestandenen Pflichtmodulen sämtliche Leistungsnachweise wiederholen. § 44 Abs. 3 bleibt vorbehalten.
+
+<sup>4</sup> Nicht bestandene Wahlpflicht- und Wahlmodule können wiederholt werden, sofern die betreffenden Module wieder durchgeführt werden.
+
+###### § 50 Hauptstudium – a. Bestehen
+
+Die Studienordnungen regeln die Voraussetzungen für das Bestehen des Hauptstudiums.
+
+###### § 51 b. Bachelorarbeit
+
+<sup>1</sup> Die Bachelorarbeit kann als Einzel- oder Gruppenarbeit verfasst werden.
+
+<sup>2</sup> Die Studienordnungen legen die Voraussetzungen fest, unter denen mit der Bachelorarbeit begonnen werden kann.
+
+<sup>3</sup> Die Studienleitung legt die Anforderungen an eine Bachelorarbeit fest. Sie gibt diese den Studierenden frühzeitig bekannt. Die betreuende Lehrperson regelt die Einzelheiten.
+
+<sup>4</sup> Wer die Bachelorarbeit nicht besteht, kann innerhalb eines Jahres eine zweite verfassen.
+
+## C. Masterstufe
+
+###### § 52 Bestehen
+
+Die Studienordnungen regeln die Voraussetzungen für das Bestehen der Masterstufe.
+
+###### § 53 Masterarbeit
+
+<sup>1</sup> Die Masterarbeit ist als Einzelarbeit zu verfassen. In begründeten Fällen können auch Gruppenarbeiten verfasst werden.
+
+<sup>2</sup> Die Studienordnungen legen die Voraussetzungen fest, unter denen mit der Masterarbeit begonnen werden kann.
+
+<sup>3</sup> Die Studienleitung legt die Anforderungen an eine Masterarbeit fest. Sie gibt diese den Studierenden frühzeitig bekannt. Die betreuende Lehrperson regelt die Einzelheiten.
+
+<sup>4</sup> Wer die Masterarbeit nicht besteht, kann innerhalb eines Jahres eine zweite verfassen.
+
+## D. Ermittlung des Gesamtergebnisses
+
+###### § 54 Abschluss
+
+<sup>1</sup> Der Abschluss wird mit einer Note (Bachelor- oder Masternote) bewertet.
+
+<sup>2</sup> Die Abschlussnote wird aus den benoteten Modulen gebildet. Sie wird auf zwei Stellen nach dem Komma gerundet.
+
+<sup>3</sup> Die Studienordnungen legen die Regeln zur Berechnung der Abschlussnote fest.
+
+###### § 55 Überzählige Module und Credits
+
+Die Studienordnungen legen fest, welche Module bzw. Credits für die Ermittlung der Abschlussnote berücksichtigt werden.
+
+###### § 56 Credits für gleiche oder ähnliche Module
+
+<sup>1</sup> Für gleiche oder inhaltlich ähnliche Module werden nur einmal Credits angerechnet.
+
+<sup>2</sup> Im Zweifelsfall entscheidet die Studienleitung.
+
+###### § 57 ECTS-Grade
+
+<sup>1</sup> Der ECTS-Grade wird innerhalb der bestandenen Abschlüsse der gleichen Studienrichtung eines Abschlussjahrgangs berechnet.
+
+<sup>2</sup> Der ECTS-Grade bedeutet in der Regel:
+
+- a. A: beste 10%,
+- b. B: nächste 25%,
+- c. C: nächste 30%,
+- d. D: nächste 25%,
+- e. E: schlechteste 10%.
+
+###### § 58 Datenabschrift
+
+Die Datenabschrift (Transcript of Records) umfasst alle an der ZHAW besuchten Module mit Modultitel, Bewertung und Semester sowie die erworbenen Credits.
+
+# 4. Abschnitt: Diplome
+
+###### § 59 Verleihung
+
+<sup>1</sup> Die ZHAW verleiht den Bachelor- bzw. Mastertitel auf Antrag der Studienleitung, wenn alle Bedingungen gemäss Rahmenprüfungsordnung und Studienordnung erfüllt sind.
+
+<sup>2</sup> Sie stellt dafür eine Diplomurkunde und ein Diplomzeugnis aus.
+
+###### § 60 Diplomurkunde
+
+<sup>1</sup> Die Diplomurkunde enthält keine Noten.
+
+<sup>2</sup> Sie wird von der Rektorin oder vom Rektor der ZHAW und einem weiteren Mitglied der Hochschulleitung unterzeichnet.
+
+###### § 61 Diplomzeugnis
+
+<sup>1</sup> Das Diplomzeugnis enthält:
+
+- a. die im Studiengang besuchten Module mit den erworbenen Credits,
+- b. die im Studiengang angerechneten, an einer anderen Hochschule oder in einem anderen Studiengang erbrachten Studienleistungen mit den übernommenen Credits,
+- c. die Modulbewertungen,
+- d. die Abschlussnote,
+- e. den ECTS-Grade.
+
+<sup>2</sup> Das Diplomzeugnis wird von der Departementsleiterin oder dem Departementsleiter und der Studienleitung unterzeichnet.
+
+###### § 62 Diplomzusatz
+
+Zu jedem Diplom wird ein Diplomzusatz (Diploma Supplement) ausgestellt, der Angaben in standardisierter Form über den Studiengang enthält.
+
+# 5. Abschnitt: Rechtsschutz und Übergangsbestimmungen
+
+###### § 63 Anfechtbare Entscheide
+
+<sup>1</sup> Entscheide über das Nichtbestehen einer Aufnahmeprüfung, eines Eignungstests oder eines Assessments und die Nichterteilung eines Diploms können mit Rekurs angefochten werden.
+
+<sup>2</sup> Modul-, Modulgruppen- sowie Kursbewertungen sind nur im Zusammenhang mit einem definitiven Ausschluss vom Studium anfechtbar.
+
+###### § 64 Übergangsbestimmung
+
+<sup>1</sup> Diese Rahmenprüfungsordnung tritt am 1. März 2008 in Kraft.
+
+<sup>2</sup> Sie gilt für die einzelnen Studiengänge ab Inkrafttreten der Studienordnung.
+
+<sup>3</sup> Die Studienordnungen regeln die Übergangsbestimmungen.
+
+[^1]: OS 63, 50.
+[^2]: LS 414.10.
