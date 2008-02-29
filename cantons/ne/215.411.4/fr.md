@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "215.411.4"
 title: "Règlement concernant l'introduction du registre foncier fédéral"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/58085/fr"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/58087/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10994"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Règlement
 concernant l'introduction du registre foncier fédéral
 
 Etat au
-24 mai 2006
+er
+1 mars 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 953 et 52, titre final, du code civil suisse1);
@@ -230,10 +231,6 @@ Projet
 Art. 16 Le conservateur dresse pour chaque propriétaire le tableau des
 biens-fonds contigus qui peuvent être réunis en une seule parcelle.
 
-Enquête
-
-Art. 17 1Il sollicite les approbations prévues à l'article 91 de l'ordonnance sur
-le registre foncier.
 5)
 6)
 
@@ -243,6 +240,10 @@ Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 3
 
 215.411.4
+Enquête
+
+Art. 17 1Il sollicite les approbations prévues à l'article 91 de l'ordonnance sur
+le registre foncier.
 2
 
 Il fixe aux intéressés un délai de vingt jours pour déclarer leur opposition par
@@ -292,8 +293,8 @@ motivée.
 Recours
 
 Art. 21a9) Cette décision peut, conformément à l’article 35, alinéa 2, faire
-l’objet d’un recours auprès du département dans les vingt jours pour les
-servitudes maintenues ou modifiées.
+l’objet d’un recours au département pour les servitudes maintenues ou
+modifiées.
 
 Action en
 réinscription
@@ -308,6 +309,20 @@ l'échéance de l'enquête.
 
 L'article 134a du règlement sur le registre foncier est applicable.
 
+7)
+
+Teneur selon A du 11 novembre 1998 (FO 1998 No 88)
+RSN 215.411.3
+9)
+Teneur selon A du 11 novembre 1998 (FO 1998 No 88) et A du 18 février 2008 (FO 2008 No
+14)
+10)
+Introduit par A du 22 décembre 1993 (FO 1993 No 101)
+8)
+
+4
+
+215.411.4
 CHAPITRE 5
 Transcription de l'état descriptif, des droits réels, des annotations
 et des mentions
@@ -317,19 +332,6 @@ transcription
 Art. 22 Le conservateur détermine d'office le libellé qui devra figurer au
 registre foncier fédéral.
 
-7)
-
-Teneur selon A du 11 novembre 1998 (FO 1998 No 88)
-RSN 215.411.3
-9)
-Teneur selon A du 11 novembre 1998 (FO 1998 No 88)
-10)
-Introduit par A du 22 décembre 1993 (FO 1993 No 101)
-8)
-
-4
-
-215.411.4
 Inscriptions
 inexactes
 
@@ -388,24 +390,23 @@ de faire les déterminations nécessaires. Les experts doivent donner aux
 ayants droit l'occasion de s'exprimer. Ils appliquent les articles 27 à 30 et
 tiennent un procès-verbal des opérations auxquelles ils procèdent. Leurs frais
 sont à la charge de l'Etat.
-5
-
-Si la conciliation n'aboutit pas, les experts rendent une décision qu'ils notifient
-aux parties et au conservateur. Cette décision devient définitive faute de
-recours dans les vingt jours auprès du département. L'autorité de recours peut,
-au besoin, ordonner une nouvelle expertise. Les articles 41 et suivants sont
-applicables.
 
 11)
 12)
 
 Teneur selon A du 22 décembre 1993 (FO 1993 No 101)
-Introduit par A du 6 juillet 1965, avec effet au 1er janvier 1965 et modifié par A du 24 mai
-2006 (FO 2006 N° 39)
+Introduit par A du 6 juillet 1965, avec effet au 1er janvier 1965, modifié par A du 24 mai 2006
+(FO 2006 N° 39) et A du 18 février 2008 (FO 2008 N° 14)
 
 5
 
 215.411.4
+5
+
+Si la conciliation n'aboutit pas, les experts rendent une décision qu'ils notifient
+aux parties et au conservateur. Cette décision devient définitive faute de
+recours au département. L'autorité de recours peut, au besoin, ordonner une
+nouvelle expertise. Les articles 41 et suivants sont applicables.
 Art. 26b13) Le conservateur attire l'attention des intéressés sur la possibilité
 qu'ils ont de faire transformer en propriété par étage du code civil suisse les
 inscriptions supplétives de ce genre de propriété faites en l'une des formes
@@ -460,8 +461,7 @@ Art. 3214) 1Si la procédure de sommation n'aboutit pas, le conservateur rend
 une décision et la signifie aux intéressés.
 2
 
-Cette décision devient définitive faute de recours dans les vingt jours auprès
-du département.
+Cette décision devient définitive faute de recours au département.
 
 CHAPITRE 6
 Mise à l’enquête
@@ -469,6 +469,18 @@ Avis d'enquête
 
 Art. 3315) 1Le conservateur met à l’enquête, en son bureau, le nouveau
 grand-livre, les registres accessoires et les pièces de la procédure.
+
+13)
+
+Introduit par A du 6 juillet 1965, avec effet au 1er janvier 1965
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 18 février 2008 (FO 2008 N° 14)
+15)
+Teneur selon A du 11 novembre 1998 (FO 1998 N° 88)
+14)
+
+6
+
+215.411.4
 2
 
 Il en informe les intéressés par un avis dans la Feuille officielle et leur impartit
@@ -478,17 +490,6 @@ un délai de trente jours au moins dès la publication.
 Il envoie, en outre, un avis personnel à tous les titulaires de droits réels dont il
 connaît l'adresse et communique à chaque propriétaire une copie des feuillets
 du grand-livre qui le concernent.
-13)
-
-Introduit par A du 6 juillet 1965, avec effet au 1er janvier 1965
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-15)
-Teneur selon A du 11 novembre 1998 (FO 1998 N° 88)
-14)
-
-6
-
-215.411.4
 Effets de la mise à
 l'enquête
 
@@ -519,8 +520,8 @@ Art. 3517) 1Si le conservateur estime ne pas pouvoir donner suite à une
 réclamation, il rend une décision motivée.
 2
 
-Celle-ci peut faire l'objet d'un recours dans les vingt jours auprès du
-département.
+Celle-ci peut faire l'objet d'un recours au département.
+
 avec effet à l'égard Art. 36
 des tiers
 
@@ -549,6 +550,20 @@ du registre foncier, le service du cadastre et de la géomatique et la commune.
 Il publie la date d'entrée en vigueur dans la Feuille officielle. Le service du
 registre foncier avise l'Office fédéral chargé du droit du registre foncier et du
 droit foncier.
+
+16)
+
+Teneur selon A du 22 décembre 1993 (FO 1993 No 101)
+Teneur selon A du 22 décembre 1993 (FO 1993 No 101) et A du 18 février 2008 (FO 2008 N°
+14)
+18)
+Teneur selon A du 22 décembre 1993 (FO 1993 No 101) et A du 24 mai 2006 (FO 2006 N°
+39)
+17)
+
+7
+
+215.411.4
 2
 
 Si des modifications sont intervenues au grand livre pendant la procédure
@@ -559,19 +574,6 @@ mise en vigueur
 Art. 39 La mise en vigueur du registre foncier fédéral a lieu simultanément
 pour tout le territoire communal ou pour des secteurs importants et nettement
 délimités de celui-ci.
-
-16)
-
-Teneur selon A du 22 décembre 1993 (FO 1993 No 101)
-Teneur selon A du 22 décembre 1993 (FO 1993 No 101)
-18)
-Teneur selon A du 22 décembre 1993 (FO 1993 No 101) et A du 24 mai 2006 (FO 2006 N°
-39)
-17)
-
-7
-
-215.411.4
 Art. 4019)
 
 TITRE III
@@ -583,17 +585,17 @@ Autorité de recours Art. 4120)
 Les décisions prises par le conservateur du registre foncier en
 application des articles 32, 33 et 36 du présent règlement peuvent faire l'objet
 d'un recours au département, conformément à la loi sur la procédure et la
-juridiction administratives.
+juridiction administratives (LPJA), du 27 juin 197921).
 
 2
 
 Les recours collectifs sont irrecevables.
 
-Art. 4221)
+Art. 4222)
 Instructions des
 recours
 
-Art. 4322) 1Le département transmet les recours au service du registre foncier.
+Art. 4323) 1Le département transmet les recours au service du registre foncier.
 Celui-ci instruit la cause, invite le conservateur à lui présenter ses observations
 dans un délai qu'il lui fixe.
 2
@@ -605,47 +607,50 @@ rapport au département.
 
 Le recourant peut se faire représenter et assister par un mandataire.
 
-Art. 44 à 4623)
+Art. 44 à 4624)
 Décision du
 département
 
-Art. 4724) Le département notifie sa décision au recourant et la communique
+Art. 4725) Le département notifie sa décision au recourant et la communique
 au conservateur du registre foncier et au service du registre foncier.
-Art. 4825)
+Art. 4826)
 
 Compétence du
 juge
 
 Art. 49 La compétence que la loi attribue au juge civil est réservée.
 
-TITRE IV
-Frais de l'introduction du registre foncier fédéral
-Art. 50 à 5526)
-
 19)
 
-Abrogé par A du 22 décembre 1993 (FO 1993 No 101)
-Teneur selon A du 22 décembre 1993 (FO 1993 No 101)
+o
+
+Abrogé par A du 22 décembre 1993 (FO 1993 N 101)
+Teneur selon A du 22 décembre 1993 (FO 1993 No 101) et A du 18 février 2008 (FO 2008 N°
+14)
 21)
-Abrogé par A du 27 juin 1980 (RLN VII 699)
+RSN 152.130
 22)
-Teneur selon A du 22 décembre 1993 (FO 1993 No 101)
-23)
-Abrogés par A du 22 juillet 1977 (RLN VI 740)
-24)
-Teneur selon A du 22 décembre 1993 (FO 1993 No 101)
-25)
 Abrogé par A du 27 juin 1980 (RLN VII 699)
+23)
+Teneur selon A du 22 décembre 1993 (FO 1993 No 101)
+24)
+Abrogés par A du 22 juillet 1977 (RLN VI 740)
+25)
+Teneur selon A du 22 décembre 1993 (FO 1993 No 101)
 26)
-Abrogés par A du 15 décembre 1980 (RLN VII 929)
+Abrogé par A du 27 juin 1980 (RLN VII 699)
 20)
 
 8
 
 215.411.4
+TITRE IV
+Frais de l'introduction du registre foncier fédéral
+Art. 50 à 5527)
+
 TITRE V
 Conservation du registre foncier
-Conservation des Art. 5627) Les dossiers de dépouillement et les autres documents ayant servi
+Conservation des Art. 5628) Les dossiers de dépouillement et les autres documents ayant servi
 documents
 de base à l'établissement du registre foncier fédéral sont conservés aux
 d'établissement du
@@ -659,7 +664,7 @@ l'ordonnance sur le registre foncier.
 
 Consultation
 
-Art. 5828) Le département établit les règles relatives à la consultation des
+Art. 5829) Le département établit les règles relatives à la consultation des
 documents du registre foncier, sans préjudice de l'article 970 du code civil.
 
 TITRE VI
@@ -696,7 +701,21 @@ Le Conseil d'Etat décide dans quelle mesure le présent règlement s'applique
 remaniement parcellaire.
 Art. 61 1Le présent règlement abroge toutes dispositions contraires,
 notamment l'article 143, alinéa 2, du règlement sur le registre foncier, du 25
-septembre 191129).
+septembre 191130).
+
+27)
+
+Abrogés par A du 15 décembre 1980 (RLN VII 929)
+Teneur selon A du 22 décembre 1993 (FO 1993 No 101)
+29)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+30)
+RS 215.411
+28)
+
+9
+
+215.411.4
 2
 
 Il entre en vigueur dès son approbation par le Conseil fédéral. Il sera publiée
@@ -704,15 +723,7 @@ dans la Feuille officielle et inséré au Recueil de la législation neuchâtelo
 
 Règlement sanctionné par le Conseil fédéral le 26 février 1963.
 
-27)
-
-Teneur selon A du 22 décembre 1993 (FO 1993 No 101)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-29)
-RS 215.411
-28)
-
-9
+10
 
 215.411.4
 TABLE DES MATIERES
@@ -795,9 +806,9 @@ Modification du registre foncier et des dossiers de dépouillement ........
 CHAPITRE 4
 Epuration des servitudes
 Compétence et procédure ....................................................................
-10
 
 21
+11
 
 215.411.4
 Recours ................................................................................................
@@ -881,11 +892,11 @@ Conservation des documents d'établissement du RFF ........................
 Tenue à jour .........................................................................................
 Consultation .........................................................................................
 
+12
+
 56
 57
 58
-
-11
 
 215.411.4
 TITRE VI
@@ -899,7 +910,7 @@ Introduction ensuite de nouvelle mensuration cadastrale ou de
 remaniement parcellaire .......................................................................
 Effet abrogatoire et entrée en vigueur ..................................................
 
-12
-
 60
 61
+
+13
