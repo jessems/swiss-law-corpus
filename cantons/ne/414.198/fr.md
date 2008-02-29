@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.198"
 title: "Règlement concernant l'apprentissage et l'examen de fin d'apprentissage de la profession de caviste"
 lang: "fr"
-version: "1999-04-14"
-source: "https://www.lexfind.ch/tolv/56208/fr"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/56210/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10581"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ avril
 Règlement
 concernant l'apprentissage et l'examen
 de fin d'apprentissage de la profession de caviste
+
+Etat au
+er
+1 mars 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 19 avril 19781);
@@ -63,6 +67,7 @@ certificat fédéral de capacité d’une autre profession, le service de la for
 professionnelle peut, sur préavis du service de la viticulture et de la
 commission, et en tenant compte des aptitudes de l’apprenti, réduire la période
 de l’apprentissage.
+
 FO 1999 No 30
 1)
 RS 412.10
@@ -90,9 +95,9 @@ formation professionnelle des cavistes.
 Compétences et
 organisation
 
-Art. 3 Le Département de l’instruction publique et des affaires culturelles est
-l’autorité chargée de la formation de la profession de caviste, en collaboration
-avec le service de la viticulture et la commission.
+Art. 36) Le Département de l’éducation, de la culture et des sports (ci-après:
+le département) est l’autorité chargée de la formation de la profession de
+caviste, en collaboration avec le service de la viticulture et la commission.
 
 Droit applicable
 
@@ -147,7 +152,11 @@ des conditions d’entretien et de prévention des accidents satisfaisantes et �
 structurée, équipée et dirigée de telle façon que l’apprenti puisse acquérir le
 degré de formation requis par le programme d’apprentissage.
 
+6)
+
 2
+
+Teneur selon A du 18 février 2008 (FO 2008 N° 14)
 
 414.198
 Nombre
@@ -424,51 +433,50 @@ obtenu une moyenne inférieure à 4.0.
 Certificat de
 capacité
 
-Art. 23 1L'apprenti qui a subi avec succès l'examen de fin d'apprentissage
-reçoit le certificat fédéral de capacité délivré par le Département de l'instruction
-publique et des affaires culturelles. Il est autorisé à s'intituler "caviste avec
-certificat fédéral de capacité".
+Art. 237) 1L'apprenti qui a subi avec succès l'examen de fin d'apprentissage
+reçoit le certificat fédéral de capacité délivré par le département. Il est autorisé
+à s'intituler "caviste avec certificat fédéral de capacité".
 2
 
 Un bulletin de notes, indépendant du certificat, est remis à chaque candidat
 ayant subi l'examen.
 3
 
-Le Département de l’instruction publique et des affaires culturelles publie la
-liste des candidats ayant réussi l'examen.
+Le département publie la liste des candidats ayant réussi l'examen.
 
 lll. Dispositions finales
 Recours
 
-Art. 24 1Les décisions rendues en application du présent règlement peuvent
-faire l'objet d'un recours, dans les vingt jours, en deux exemplaires, au
-Département de l'instruction publique et des affaires culturelles, puis au
-tribunal administratif, conformément à la loi cantonale sur la procédure et la
-juridiction administratives, du 27 juin 19796).
-2
+Art. 248) Les décisions rendues en application du présent règlement peuvent
+faire l'objet d'un recours au département, puis auprès du Tribunal administratif,
+conformément à la loi sur la procédure et la juridiction administratives, du 27
+juin 19799).
 
-Le recours doit être signé et indiquer la décision attaquée, les motifs, les
-conclusions et les moyens de preuve éventuels.
 Abrogation
 
 Art. 25 1Le présent règlement remplace et abroge le règlement concernant
 l'apprentissage et l'examen d'apprentissage de la profession de caviste, du 27
-octobre 19827).
+octobre 198210).
 
 Exécution
 
-Art. 26 1Le Département de l'instruction publique et des affaires culturelles
-est chargé de l'application du présent règlement qui entre en vigueur
-immédiatement.
+Art. 2611) 1Le département est chargé de l'application du présent règlement
+qui entre en vigueur immédiatement.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-6)
 7)
 
-6
-
+Teneur selon A du 18 février 2008 (FO 2008 N° 14)
+Teneur selon A du 18 février 2008 (FO 2008 N° 14)
+9)
 RSN 152.130
+10)
 RLN IX 72
+11)
+Teneur selon A du 18 février 2008 (FO 2008 N° 14)
+8)
+
+6
