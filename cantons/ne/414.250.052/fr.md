@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.250.052"
 title: "Arrêté réglant l'indemnisation des personnes en 2e et 3e années de formation d'assistant et d'assistante en soins et santé communautaire dans le canton de Neuchâtel"
 lang: "fr"
-version: "2004-01-06"
-source: "https://www.lexfind.ch/tolv/56615/fr"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/56616/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10691"
 format: "pdf"
 ---
@@ -18,6 +18,9 @@ Arrêté
 réglant l'indemnisation des personnes en 2e et 3e années
 de formation d'assistant et d'assistante en soins et santé
 communautaire dans le canton de Neuchâtel
+
+Etat au
+1er mars 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la formation professionnelle, du 13 décembre 20021);
@@ -100,26 +103,27 @@ reçoivent leur indemnité.
 
 Directives
 
-Art. 8 Le Département de l'instruction publique et des affaires culturelles est
-chargé de l'application de ce règlement et édicte au besoin des directives à cet
-effet.
+Art. 84) Le Département de l'éducation, de la culture et des sports (ci-après: le
+département) est chargé de l'application de ce règlement et édicte au besoin
+des directives à cet effet.
 
 Voies de recours
 
-Art. 9 1Les décisions prises en application du présent règlement peuvent faire
-l'objet d'un recours auprès du Département de l'instruction publique et des
-affaires culturelles.
-2
-
-Le recours doit être signé et indiquer la décision attaquée, les motifs, les
-conclusions et les moyens de preuve éventuels. Il doit être adressé dans les
-vingt jours dès notification de la décision.
-3
-
-Au surplus, la procédure de recours est régie par la législation cantonale.
+Art. 95) Les décisions prises en application du présent arrêté peuvent faire
+l'objet d'un recours au département, puis auprès du Tribunal administratif,
+conformément à la loi sur la procédure et la juridiction administratives (LPJA),
+du 27 juin 19796).
 
 Entrée en vigueur
 
+Art. 10 Le présent règlement entre en vigueur immédiatement.
+
+4)
+5)
+6)
+
 2
 
-Art. 10 Le présent règlement entre en vigueur immédiatement.
+Teneur selon A du 18 février 2008 (FO 2008 N° 14)
+Teneur selon A du 18 février 2008 (FO 2008 N° 14)
+RSN 152.130
