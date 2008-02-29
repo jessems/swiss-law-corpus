@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.250"
 title: "Règlement général du Centre Pierre-Coullery (Centre neuchâtelois des formations du domaine santé-social)"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/59737/fr"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/59738/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11306"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ du Centre Pierre-Coullery (Centre neuchâtelois
 des formations du domaine santé-social)
 
 Etat au
-24 mai 2006
+1er mars 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 19 avril 19781);
@@ -355,18 +355,18 @@ Art. 25 Les contributions financières de la Confédération, des cantons, des
 communes et des milieux professionnels participant aux coûts des formations
 sont en lien avec les dispositions légales ou contractuelles en vigueur.
 
+5
+
+414.250
 CHAPITRE 8
 Dispositions finales
 Voies de recours
 
-Art. 26 Les décisions rendues en application du présent règlement peuvent
-faire l'objet d'un recours auprès du département dans un délai de vingt jours en
-5
+Art. 264) Les décisions rendues en application du présent règlement peuvent
+faire l'objet d'un recours au département, puis auprès du Tribunal administratif,
+conformément à la loi sur la procédure et la juridiction administratives, du 27
+juin 19795).
 
-414.250
-deux exemplaires dès la notification de la décision, puis au Tribunal
-administratif, conformément à la loi cantonale sur la procédure et la juridiction
-administratives, du 27 juin 19794).
 Entrée en vigueur
 et exécution
 
@@ -375,7 +375,9 @@ en vigueur avec effet rétroactif au 1er janvier 2003. Il fera l'objet d'un avis
 la Feuille officielle et sera inséré au Recueil de la législation neuchâteloise.
 
 4)
+5)
 
 6
 
+Teneur selon A du 18 février 2008 (FO 2008 N° 14)
 RSN 152.130
