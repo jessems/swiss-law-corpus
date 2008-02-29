@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NE"
 number: "414.250.61"
-title: "Règlement de la filière de formation ES en cours d'emploi d'éducateurs et éducatrices de l'enfance"
+title: "Règlement de la filière de formation ES en cours d'emploi d'éducateur et éducatrice de l'enfance"
 lang: "fr"
-version: "2005-05-25"
-source: "https://www.lexfind.ch/tolv/53093/fr"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/53094/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9984"
 format: "pdf"
 ---
@@ -16,7 +16,10 @@ mai
 
 Règlement
 de la filière de formation ES en cours d'emploi
-d'éducateurs et éducatrices de l'enfance
+d'éducateur et éducatrice de l'enfance
+
+Etat au
+1er mars 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 13 décembre 20021);
@@ -54,7 +57,8 @@ temps, sanctionnés par un titre du degré secondaire 2;
 c) justifier d'une bonne santé attestée par un certificat médical;
 d) attester d'une activité préalable équivalant à 1 an à 100% en principe
 auprès d'enfants âgés de 0 à 12 ans, dans une structure d'accueil de
-
+l'enfance, au bénéfice d'une autorisation d'exploiter. Cette activité doit être
+effectuée dans son intégralité avant la session du concours d'admission.
 FO 2005 No 40
 1)
 RS 412.10
@@ -66,8 +70,6 @@ RS 412.101.61
 1
 
 414.250.61
-l'enfance, au bénéfice d'une autorisation d'exploiter. Cette activité doit être
-effectuée dans son intégralité avant la session du concours d'admission.
 2
 
 Si ces conditions sont remplies, le-la candidat-e peut se présenter au
@@ -571,32 +573,31 @@ TITRE X
 Dispositions finales
 Voies de recours
 
-Art. 56 1Les décisions prises en application du présent règlement peuvent
-faire l'objet d'un recours auprès de la commission d'école du centre qui les
-transmettra à sa commission de recours.
-2
-
-Le recours doit être signé, indiquer la décision attaquée, les motifs, les
-conclusions et les moyens de preuve éventuels. Il doit être adressé dans les
-vingt jours dès notification de la décision au-à la président-e de la commission
-d'école.
-3
-
-Au surplus, la procédure de recours est régie par la législation cantonale.
+Art. 564) Les décisions prises en application du présent règlement peuvent
+faire l'objet d'un recours au Département de l'éducation, de la culture et des
+sports, puis auprès du Tribunal administratif, conformément à la loi sur la
+procédure et la juridiction administratives (LPJA), du 27 juin 19795).
 
 Entrée en vigueur
 
 Art. 57
-2
 
 1
 
 Le présent règlement entre en vigueur immédiatement.
 
+2
+
 Il fera l'objet d'un avis dans la Feuille officielle et sera inséré au Recueil de la
 législation neuchâteloise.
 
+4)
+5)
+
 8
+
+Teneur selon A du 18 février 2008 (FO 2008 N° 14)
+RSN 152.130
 
 414.250.61
 REGLEMENT DE FILIERE DE LA FORMATION ES EN COURS
