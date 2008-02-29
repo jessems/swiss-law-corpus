@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.217"
 title: "Reglement über die Jahresarbeitszeit"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/112173/de"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/112174/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20810"
 format: "pdf"
 ---
@@ -27,7 +27,9 @@ Dieses Reglement gilt ausschliesslich für Mitarbeiterinnen und Mitarbeiter, die
 Grundsätze
 1
 Mit der Jahresarbeitszeit werden die Aufgabenerfüllung und die Bedürfnisse der Mitarbeiterinnen und Mitarbeiter weitmöglichst aufeinander abgestimmt.
-
+2
+Der effizienten und umfassenden Aufgabenerfüllung sowie den Anliegen der externen und internen Kundschaft kommen oberste Priorität zu.
+Ungeachtet der Jahresarbeitszeit ist die Auskunfts- und Dienstleistungsbereitschaft der Verwaltung während der Bürozeiten sicherzustellen. Die Büros
 GS 28, 549
 BGS 154.21
 3)
@@ -38,17 +40,14 @@ BGS 154.214
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 10. 4. 2008 – 4
 
 154.217
-2
-Der effizienten und umfassenden Aufgabenerfüllung sowie den Anliegen der externen und internen Kundschaft kommen oberste Priorität zu. Ungeachtet der Jahresarbeitszeit ist die Auskunfts- und Dienstleistungsbereitschaft der Verwaltung während der Bürozeiten sicherzustellen. Die Büros
 sind montags bis freitags geöffnet von 8.30 Uhr bis 11.45 Uhr und von 14.00
-Uhr bis 17.00 Uhr, montags bis 18.00 Uhr. Am Vortag eines Feiertages sind
-sie bis 16.00 Uhr geöffnet. Im Interesse des Publikums können die Direktionen andere Öffnungszeiten festlegen.
+Uhr bis 17.00 Uhr, montags bis 18.00 Uhr. Im Interesse des Publikums können die Direktionen andere Öffnungszeiten festlegen.1)
 3
-Die Verteilung der Jahresarbeitszeit auf die einzelnen Monate und Wochen liegt in der Verantwortung der Vorgesetzten.
-
+Die Verteilung der Jahresarbeitszeit auf die einzelnen Monate und
+Wochen liegt in der Verantwortung der Vorgesetzten.
 §3
 Durchschnittliche tägliche Arbeitszeit
 1
@@ -60,10 +59,10 @@ c) bei der 41-Stunden-Woche: 8 Stunden 12 Minuten.
 2
 Bei Teilzeitbeschäftigung reduziert sich die durchschnittliche tägliche
 Arbeitszeit entsprechend dem Beschäftigungsgrad.
-§4
+§ 41)
 Jährliche Sollarbeitszeit
 Die jährliche Sollarbeitszeit wird unter Berücksichtigung der arbeitsfreien
-Tage und Halbtage jeweils vom Personalamt festgelegt.
+Tage jeweils vom Personalamt festgelegt.
 §5
 Arbeitszeitrahmen
 1
@@ -79,12 +78,15 @@ Pausen
 Die Mittagspause dauert mindestens 30 Minuten. Sie zählt nicht als
 Arbeitszeit.
 2
-
-154.217
-2
 Am Vormittag und am Nachmittag wird je eine als Arbeitszeit zählende
 Pause von 15 Minuten eingeräumt. Sonderregelungen bleiben vorbehalten.
+1)
 
+2
+
+Fassung gemäss Änderung vom 26. Febr. 2008 (GS 29, 673); in Kraft am 1. März 2008.
+
+154.217
 §7
 Absenzen
 1
@@ -117,18 +119,17 @@ Zeitsaldo
 Die Amtsleiterin oder der Amtsleiter legt pro Jahr ein Datum fest, an
 welchem der Zeitsaldo höchstens plus 100 oder minus 100 Stunden betragen
 darf. In begründeten Fällen kann die Direktion in Absprache mit dem Personalamt eine Verschiebung des Stichtages für einzelne Mitarbeitende bewilligen.
-3
-2. A. – 1. 1. 2007 – 0
-
-154.217
 2
 Der zu diesem Zeitpunkt 100 Stunden übersteigende Teil des Zeitkontos
 verfällt ohne Vergütung. Ein negativer Zeitsaldo von mehr als 100 Stunden
+3
+2. A. – 10. 4. 2008 – 4
+
+154.217
 hat grundsätzlich eine entsprechende Verrechnung mit dem Gehalt zur Folge,
 wobei die Direktion in Absprache mit dem Personalamt Ausnahmen bewilligen kann.
 3
 Für Teilzeitbeschäftigte berechnen sich die am Stichtag zulässigen positiven oder negativen Zeitsaldi nach Massgabe des jeweiligen Beschäftigungsumfangs.
-
 § 11
 Arbeitszeitausgleich
 1
@@ -143,21 +144,26 @@ Bevor das Arbeitsverhältnis aufgelöst wird, ist der Zeitsaldo auszugleichen.
 2
 Ein negativer Zeitsaldo sowie ein Vorbezug von Freizeit gemäss § 11
 werden mit dem letzten Gehalt verrechnet. Ein positiver Zeitsaldo wird vergütet, sofern ein Ausgleich aus betrieblichen Gründen nicht möglich war.
-§ 13
-Arbeitsfreie Tage und Halbtage
+
+§ 131)
+Arbeitsfreie Tage
 1
-Neben den gesetzlichen Feiertagen sind folgende Tage oder Halbtage arbeitsfrei:
+Neben den gesetzlichen Feiertagen sind folgende Tage arbeitsfrei:
 a) Berchtoldstag (2. Januar)
 b) Ostermontag
 c) Pfingstmontag
-d) 24. Dezember (Nachmittag)
+d) 24. Dezember
 e) Stephanstag (26. Dezember)
-f) 31. Dezember (Nachmittag)
+f) 31. Dezember
 2
 Vorbehalten bleiben besondere Arbeitszeitregelungen im Hinblick auf
-bewegliche Feiertage, insbesondere Weihnachten und Neujahr (Vor- oder
-Nachleistung von Arbeitszeit).
+bewegliche Feiertage.
+
+1)
+
 4
+
+Fassung gemäss Änderung vom 26. Febr. 2008 (GS 29, 673); in Kraft am 1. März 2008.
 
 154.217
 § 14
@@ -187,4 +193,4 @@ Dieses Reglement tritt am 1. Januar 2006 in Kraft.
 GS 25, 431 (BGS 154.214); die Änderung ist dort publiziert.
 
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 10. 4. 2008 – 4
