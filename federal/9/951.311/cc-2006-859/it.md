@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/859"
 title: "Ordinanza del 22 novembre 2006 sugli investimenti collettivi di capitale (Ordinanza sugli investimenti collettivi, OICol)"
 short: "OICol"
 lang: "it"
-version: "2007-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/859/20070901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-859-20070901-it-pdf-a.pdf"
+version: "2008-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/859/20080301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-859-20080301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli investimenti collettivi di capitale
 951.311
 
 (Ordinanza sugli investimenti collettivi, OICol)
-del 22 novembre 2006 (Stato 1° settembre 2007)
+del 22 novembre 2006 (Stato 1° marzo 2008)
 
 Il Consiglio federale svizzero,
 vista la legge del 23 giugno 20061 sugli investimenti collettivi di capitale
@@ -557,33 +557,31 @@ c.
 
 agli averi dei soci illimitatamente responsabili.
 
-3 Gli averi dei soci illimitatamente responsabili possono essere sommati al capitale
+3 I conti di capitale e gli averi dei soci illimitatamente responsabili possono essere
 
-soltanto se da una dichiarazione scritta irrevocabile depositata presso un ufficio di
-revisione risulta che:
+sommati al capitale soltanto se da una dichiarazione scritta irrevocabile depositata
+presso un ufficio di revisione risulta che:6
+a.
+
+6
 
 8
 
-a.
-
 tali averi sono collocati nel rango successivo ai crediti di tutti gli altri creditori in caso di liquidazione, fallimento o procedura concordataria; e
-
-b.
-
-il gerente patrimoniale si è impegnato a:
+Nuovo testo giusta il n. I dell'O del 13 feb. 2008 (RU 2008 571).
 
 Investimenti collettivi – O
 
-1.
-2.
+b.
 
 Art. 21
 
 951.311
 
-non computarli con crediti propri, né a garantirli con valori patrimoniali
+il gerente patrimoniale si è impegnato a:
+1. non computarli con crediti propri, né a garantirli con valori patrimoniali
 propri;
-non ridurre, senza il consenso preliminare dell’ufficio di revisione, nessuno degli elementi di capitale di cui al capoverso 2 lettere a e c in
+2. non ridurre, senza il consenso preliminare dell’ufficio di revisione, nessuno degli elementi di capitale di cui al capoverso 2 lettere a e c in
 modo tale che il capitale minimo non sia rispettato.
 Entità dei mezzi propri
 (art. 14 cpv. 1 lett. d LICol)
@@ -799,13 +797,13 @@ Rendiconto
 
 1 A prescindere dalla loro forma giuridica, ai gerenti patrimoniali si applicano le
 
-disposizioni in materia di rendiconto del Codice delle obbligazioni6 (CO) relative
+disposizioni in materia di rendiconto del Codice delle obbligazioni7 (CO) relative
 alla società anonima.
 2 Se i gestori patrimoniali sottostanno a speciali prescrizioni legali in materia di
 
 rendiconto più severe, queste ultime sono preminenti.
 
-6
+7
 
 RS 220
 
@@ -820,7 +818,7 @@ Consolidamento
 (art. 18 cpv. 3 LICol)
 
 L’autorità di vigilanza può dichiarare applicabili per analogia le disposizioni della
-legge sulle banche7 relative ai gruppi finanziari e ai conglomerati finanziari.
+legge sulle banche8 relative ai gruppi finanziari e ai conglomerati finanziari.
 
 Sezione 3: Condizioni di autorizzazione per i distributori
 Art. 30
@@ -869,7 +867,7 @@ proprio conto da investimenti collettivi di capitale soltanto a prezzi di mercat
 alienare loro investimenti provenienti dal proprio inventario soltanto a prezzi di
 mercato.
 
-7
+8
 
 12
 
@@ -1164,21 +1162,21 @@ adempiute in Svizzera le seguenti condizioni:
 a.
 
 le attribuzioni inalienabili e irrevocabili del consiglio di amministrazione ai
-sensi dell’articolo 716a del Codice delle obbligazioni8 sono svolte in Svizzera; e
+sensi dell’articolo 716a del Codice delle obbligazioni9 sono svolte in Svizzera; e
 
 b.
 
 almeno le seguenti attribuzioni per ogni fondo di investimento da essa
 amministrato sono svolte in Svizzera:
-1. decisione circa l’emissione di quote;
+1. decisione circa l’emissione di quote,
 2. decisione in merito alla politica di investimento e alla valutazione degli
-investimenti;
-3. calcolo del valore netto di inventario;
-4. determinazione del prezzo di emissione e di riscatto;
-5. determinazione delle distribuzioni di utili;
+investimenti,
+3.10 valutazione degli investimenti,
+4. determinazione del prezzo di emissione e di riscatto,
+5. determinazione delle distribuzioni di utili,
 6. definizione del contenuto del prospetto, del prospetto semplificato, del
 rapporto annuale o semestrale, nonché di altre pubblicazioni destinate
-agli investitori; e
+agli investitori, e
 7. tenuta della contabilità.
 
 Art. 43
@@ -1199,7 +1197,19 @@ membri.
 2 La direzione del fondo dispone di regola di tre collaboratori a tempo pieno con
 
 diritto di firma.
+
+9
+10
+
+RS 220
+Nuovo testo giusta il n. I dell'O del 13 feb. 2008 (RU 2008 571).
+
+17
+
+951.311
 Art. 45
+
+Credito
 
 Indipendenza
 (art. 28 cpv. 5 LICol)
@@ -1207,18 +1217,8 @@ Indipendenza
 1 È ammessa la qualità simultanea di membro del consiglio di amministrazione della
 
 direzione del fondo e della banca depositaria.
-
-8
-
-RS 220
-
-17
-
-951.311
-
-Credito
-
 2 Non è ammessa la qualità simultanea di membro dirigente della direzione del
+
 fondo e della banca depositaria.
 3 La maggioranza dei membri del consiglio di amministrazione della direzione del
 
@@ -1285,6 +1285,10 @@ menti collettivi di capitale gestiti dalla direzione del fondo come segue:
 
 18
 
+Investimenti collettivi – O
+
+951.311
+
 a.
 
 1 per cento per la quota inferiore a 50 milioni di franchi;
@@ -1293,10 +1297,6 @@ b.
 
 ¾ per cento per la quota superiore a 50 milioni, ma inferiore a 100 milioni di
 franchi;
-
-Investimenti collettivi – O
-
-951.311
 
 c.
 
@@ -1316,7 +1316,7 @@ e.
 
 legge, i rischi operativi derivanti da queste attività sono coperti conformemente
 all’approccio dell’indicatore di base di cui all’articolo 80 dell’ordinanza del
-29 settembre 20069 sui fondi propri (OFP).
+29 settembre 200611 sui fondi propri (OFP).
 4 Se la direzione del fondo è incaricata dell’amministrazione del patrimonio di una
 
 SICAV ai sensi dell’articolo 51 capoverso 5 della legge, il suo patrimonio complessivo deve essere integrato per il calcolo dei mezzi propri secondo il capoverso 2.
@@ -1337,7 +1337,7 @@ del fondo consegna il proprio rapporto di attività all’autorità di vigilanza
 2 Essa allega al rapporto di attività un elenco dei mezzi propri prescritti per il giorno
 
 di riferimento del bilancio e di quelli disponibili.
-3 Le prescrizioni del Codice delle obbligazioni10 sono determinanti per l’allesti-
+3 Le prescrizioni del Codice delle obbligazioni12 sono determinanti per l’allesti-
 
 mento e la struttura del consuntivo annuale.
 Art. 50
@@ -1351,8 +1351,8 @@ entrata in vigore e pagamento in contanti
 
 cambiamento ai sensi dell’articolo 34 della legge.
 
-9
-10
+11
+12
 
 RS 952.03
 RS 220
@@ -1564,9 +1564,9 @@ a.
 
 non sia necessaria per legge;
 
-b.
+b.13
 
-tocchi i diritti degli azionisti; e
+tocchi i diritti degli azionisti; o
 
 c.
 
@@ -1575,15 +1575,19 @@ non sia esclusivamente di natura formale.
 4 La SICAV pubblica negli organi di pubblicazione le modifiche importanti del
 
 regolamento del fondo, decise dall’assemblea generale e approvate dall’autorità di
-vigilanza, con l’indicazione degli uffici dove tali modifiche testuali possono essere
-ottenute gratuitamente.
+13
+
 22
+
+Nuovo testo giusta il n. I dell'O del 13 feb. 2008 (RU 2008 571).
 
 Investimenti collettivi – O
 
-Art. 64
-
 951.311
+
+vigilanza, con l’indicazione degli uffici dove tali modifiche testuali possono essere
+ottenute gratuitamente.
+Art. 64
 
 Consiglio di amministrazione
 (art. 51 LICol)
@@ -1593,7 +1597,7 @@ Consiglio di amministrazione
 a.
 
 l’adempimento delle attribuzioni di cui all’articolo 716a del Codice delle
-obbligazioni11;
+obbligazioni14;
 
 b.
 
@@ -1658,7 +1662,7 @@ Delega di compiti
 Per la delega di compiti si applica per analogia l’articolo 31 capoversi 1–4 della
 legge.
 
-11
+14
 
 RS 220
 
@@ -2271,7 +2275,9 @@ Investimenti ammessi
 regolamento del fondo.
 2 Si considerano beni fondiari ai sensi dell’articolo 59 capoverso 1 lettera a della
 
-legge:
+legge, iscritti a registro fondiario su indicazione della direzione del fondo, a nome di
+quest’ultima con menzione dell’appartenenza al fondo immobiliare oppure a nome
+della SICAV:15
 a.
 
 gli edifici abitativi;
@@ -2300,6 +2306,10 @@ i beni fondiari in diritto di superficie.
 
 3 Sono ammessi come ulteriori investimenti:
 
+15
+
+32
+
 a.
 
 le cartelle ipotecarie o altri diritti contrattuali di pegno;
@@ -2321,17 +2331,16 @@ d.
 i valori immobiliari esteri ai sensi dell’articolo 59 capoverso 1 lettera d della
 legge.
 
-4 I beni fondiari non edificati di un fondo immobiliare devono essere urbanizzati e
-
-idonei a una costruzione immediata.
-
-32
+Nuovo testo giusta il n. I dell'O del 13 feb. 2008 (RU 2008 571).
 
 Investimenti collettivi – O
 
-Art. 87
-
 951.311
+
+4 I beni fondiari non edificati di un fondo immobiliare devono essere urbanizzati e
+
+idonei a una costruzione immediata.
+Art. 87
 
 Ripartizione del rischio e limitazioni
 (art. 62 LICol)
@@ -2379,7 +2388,7 @@ ambito di comproprietà abituale
 gono della maggioranza delle quote di comproprietà e dei voti.
 2 Esse devono riservarsi, nel quadro di un regolamento per l’uso e l’amministrazione
 
-ai sensi dell’articolo 647 capoverso 1 del Codice civile (CC)12, tutti i diritti, i provvedimenti e gli atti previsti dagli articoli 647a–651 CC.
+ai sensi dell’articolo 647 capoverso 1 del Codice civile (CC)16, tutti i diritti, i provvedimenti e gli atti previsti dagli articoli 647a–651 CC.
 3 Il diritto di prelazione ai sensi dell’articolo 682 CC non può essere soppresso
 
 contrattualmente.
@@ -2388,7 +2397,7 @@ contrattualmente.
 vestimento collettivo di capitale facenti parte di una sovrastruttura globale non
 devono rendere possibile un influsso determinante. In questi casi il diritto di prelazione di cui al capoverso 3 può essere soppresso contrattualmente.
 
-12
+16
 
 RS 210
 
@@ -2619,10 +2628,8 @@ a.
 assumere crediti di entità non superiore al 25 per cento del patrimonio netto
 del fondo;
 
-b.
-
-costituire in pegno il 60 per cento al massimo del patrimonio del fondo o trasferirlo a titolo di garanzia;
-
+b.17 costituire in pegno il 60 per cento al massimo del patrimonio netto del fondo
+o trasferirlo a titolo di garanzia;
 c.
 
 assumere un impegno complessivo del 225 per cento al massimo del patrimonio netto del fondo;
@@ -2638,11 +2645,7 @@ a.
 assumere crediti di entità non superiore al 50 per cento del patrimonio netto
 del fondo;
 
-b.
-
-costituire in pegno il 100 per cento al massimo del patrimonio del fondo o
-trasferirlo a titolo di garanzia;
-
+b.18 costituire in pegno il 100 per cento al massimo del patrimonio netto del fondo o trasferirlo a titolo di garanzia;
 c.
 
 assumere un impegno complessivo del 600 per cento al massimo del patrimonio netto del fondo;
@@ -2688,6 +2691,11 @@ zione dell’autorità di vigilanza.
 2 La clausola d’avvertimento deve essere pubblicata sulla prima pagina del regola-
 
 mento del fondo e del prospetto e deve sempre essere utilizzata nella forma approvata dall’autorità di vigilanza.
+17
+18
+
+Nuovo testo giusta il n. I dell'O del 13 feb. 2008 (RU 2008 571).
+Nuovo testo giusta il n. I dell'O del 13 feb. 2008 (RU 2008 571).
 
 37
 
@@ -2783,11 +2791,11 @@ Pagamento; incorporazione di quote
 
 1 Quale ufficio di pagamento occorre prevedere una banca ai sensi della legge sulle
 
-banche13 o la Posta Svizzera.
+banche19 o la Posta Svizzera.
 2 Qualora il regolamento del fondo preveda la fornitura di certificati di quote, su
 
 richiesta dell’investitore la banca depositaria ne incorpora i diritti in cartevalori
-(art. 965 CO14), senza valore nominale. Tali cartevalori possono essere nominative o
+(art. 965 CO20), senza valore nominale. Tali cartevalori possono essere nominative o
 al portatore. I certificati di quote nominativi devono essere strutturati quali titoli
 all’ordine (art. 967 e 1145 CO).
 3 I certificati di quote possono essere emessi solo dopo il pagamento del prezzo di
@@ -2809,8 +2817,8 @@ qualsiasi momento a seconda degli investimenti e della politica di investimento.
 vale segnatamente per:
 a.
 
-13
-14
+19
+20
 
 gli investimenti che non sono quotati e non sono negoziati su un altro mercato regolamentato accessibile al pubblico;
 
@@ -3207,7 +3215,7 @@ Capitolo 1: Approvazione
 Art. 127
 
 Designazione dell’investimento collettivo di capitale estero
-(art. 120 cpv. 2 lett. c LICol)
+(art. 120 cpv. 2 lett. c e 122 LICol)21
 
 L’autorità di vigilanza può prescrivere un complemento esplicativo, se la designazione di un investimento collettivo di capitale estero dà o può dare adito a inganno o
 confusione.
@@ -3238,6 +3246,10 @@ Caducità dell’approvazione
 
 L’approvazione di investimenti collettivi di capitale esteri ai sensi degli articoli 15 e
 120 della legge decade se l’autorità di vigilanza del Paese di origine dell’investimento collettivo di capitale ritira l’approvazione.
+
+21
+
+Nuovo testo giusta il n. I dell'O del 13 feb. 2008 (RU 2008 571).
 
 45
 
@@ -3296,13 +3308,17 @@ pure il rapporto annuale e semestrale.
 3 Il rappresentante inoltra senza indugio il rapporto annuale e semestrale all’autorità
 
 di vigilanza, le comunica senza indugio le modifiche dei documenti determinanti e li
-pubblica successivamente negli organi di pubblicazione. Gli articoli 39 capoverso 1
-e 41 capoverso 1 secondo periodo si applicano per analogia.
+pubblica negli organi di pubblicazione.22 Gli articoli 39 capoverso 1 e 41 capoverso
+1 secondo periodo si applicano per analogia.
 4 Il rappresentante pubblica a intervalli regolari i valori netti di inventario delle
 
 quote.
 
+22
+
 46
+
+Nuovo testo giusta il n. I dell'O del 13 feb. 2008 (RU 2008 571).
 
 Investimenti collettivi – O
 
@@ -3388,11 +3404,11 @@ Credito
 
 2 Le società, riconosciute come uffici di revisione delle banche in virtù della legge
 
-sulle banche15, non necessitano di un’autorizzazione particolare per la verifica dei
+sulle banche23, non necessitano di un’autorizzazione particolare per la verifica dei
 titolari dell’autorizzazione e degli investimenti collettivi di capitale.
 3 L’autorità di vigilanza può stabilire esigenze supplementari per gli uffici di revisione degli investimenti collettivi di capitale per investimenti alternativi.
 
-Art. 13616
+Art. 13624
 
 Condizioni agevolate di riconoscimento
 (art. 127 LICol)
@@ -3403,7 +3419,7 @@ rappresentanti di investimenti collettivi di capitale esteri (art. 126 cpv. 1 le
 LICol) sono abilitate anche le imprese di revisione:
 a.
 
-abilitate in quanto periti revisori secondo la legge del 16 dicembre 200517
+abilitate in quanto periti revisori secondo la legge del 16 dicembre 200525
 sui revisori;
 
 b.
@@ -3424,7 +3440,7 @@ b.
 
 che dispongono di un’esperienza specialistica di almeno cinque anni nella
 revisione di intermediari finanziari ai sensi dell’articolo 2 capoverso 3
-LRD18, nel settore della gestione patrimoniale o della consulenza in materia
+LRD26, nel settore della gestione patrimoniale o della consulenza in materia
 di investimenti, o che dimostrano di avere conoscenze equivalenti.
 
 3 La prova di cui all’articolo 2 capoverso 3 lettera c LICol deve essere apportata da
@@ -3446,10 +3462,10 @@ della legge, l’autorità di vigilanza può designare essa stessa un ufficio di
 riconosciuto; in questo caso, su richiesta dell’autorità di vigilanza, il titolare
 dell’autorizzazione deve fornire un anticipo delle spese.
 
-15
-16
-17
-18
+23
+24
+25
+26
 
 48
 
@@ -3671,13 +3687,13 @@ re la prescrizione relativa al patrimonio minimo (art. 35 cpv. 2) entro un anno
 dall’entrata in vigore della presente ordinanza.
 5 Le fideiussioni solidali ai sensi dell’articolo 15 capoverso 1 lettera e dell’ordinanza
 
-del 19 ottobre 199419 sui fondi di investimento non sono più riconosciute come
+del 19 ottobre 199427 sui fondi di investimento non sono più riconosciute come
 mezzi propri dopo un anno dall’entrata in vigore della presente ordinanza.
 6 I rappresentanti di investimenti collettivi di capitale esteri devono adempiere le
 prescrizioni relative al capitale minimo (art. 131) e all’assicurazione di responsabilità civile professionale (art. 132) entro un anno dall’entrata in vigore della presente
 ordinanza.
 
-19
+27
 
 [RU 1994 2547, 1997 85 art. 57 n. 2 2779 n. II 64, 2000 2713, 2004 2073 3535]
 
@@ -4063,11 +4079,11 @@ Allegato 3
 
 Abrogazione e modifica del diritto previgente
 I
-L’ordinanza del 19 ottobre 199420 sui fondi di investimento è abrogata.
+L’ordinanza del 19 ottobre 199428 sui fondi di investimento è abrogata.
 II
 Le ordinanze qui appresso sono modificate come segue:
 
-1. Ordinanza del 7 giugno 193721 sul registro di commercio
+1. Ordinanza del 7 giugno 193729 sul registro di commercio
 Art. 10 cpv. 1 lett. ibis, iter, iquater
 ...
 Art. 41 secondo periodo
@@ -4082,14 +4098,15 @@ Art. 104d
 ...
 Titolo prima dell’art. 104e
 ...
-
-20
-21
+28
+29
 
 58
 
 [RU 1994 2547, 1997 85 art. 57 n. 2 2779 n. II 64, 2000 2713, 2004 2073 3535]
-RS 221.411. Le modifiche qui appresso sono inserite nell’O menzionata.
+[RU 53 593, 1970 733, 1971 1844, 1982 558, 1989 2380, 1992 1213, 1996 2243 n. I 36,
+1997 2230, 2004 433 all. n. 4 2669 4937 all. n. II 1, 2005 4557, 2006 4705 n. II 22 5787
+all. 3 n. II 1. RU 2007 4851 all. n. 1]
 
 Investimenti collettivi – O
 
@@ -4106,12 +4123,12 @@ Art. 104g
 Art. 104h
 ...
 
-2. Ordinanza del 3 dicembre 195422 sulle tasse in materia di registro
+2. Ordinanza del 3 dicembre 195430 sulle tasse in materia di registro
 di commercio
 Art. 1 cpv. 1 n. 7bis, 7ter, 7quater e cpv. 2 e 3
 ...
 
-22
+30
 
 RS 221.411.1. La modifica qui appresso è inserita nell’O menzionata.
 

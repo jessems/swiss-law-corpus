@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/859"
 title: "Ordonnance du 22 novembre 2006 sur les placements collectifs de capitaux (Ordonnance sur les placements collectifs, OPCC)"
 short: "OPCC"
 lang: "fr"
-version: "2007-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/859/20070901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-859-20070901-fr-pdf-a.pdf"
+version: "2008-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/859/20080301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-859-20080301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les placements collectifs de capitaux
 951.311
 
 (Ordonnance sur les placements collectifs, OPCC)
-du 22 novembre 2006 (Etat le 1er septembre 2007)
+du 22 novembre 2006 (Etat le 1er mars 2008)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 23 juin 2006 sur les placements collectifs de capitaux
@@ -555,10 +555,14 @@ c.
 
 aux avoirs des associés indéfiniment responsables.
 
-3 Les avoirs des associés indéfiniment responsables ne peuvent être imputés sur le
+3 Les comptes de capital et les avoirs des associés indéfiniment responsables ne
 
-capital que s’il ressort d’une déclaration écrite irrévocable déposée auprès d’un
-organe de révision:
+peuvent être imputés sur le capital que s’il ressort d’une déclaration écrite irrévocable déposée auprès d’un organe de révision:6
+
+6
+
+8
+
 a.
 
 qu’en cas de liquidation, de faillite ou de procédure concordataire, ils seront
@@ -573,7 +577,13 @@ propres valeurs patrimoniales,
 au-dessous du capital minimal sans l’accord préalable de l’organe de
 révision.
 
+Nouvelle teneur selon le ch. I de l'O du 13 fév. 2008 (RO 2008 571).
+
+Placements collectifs de capitaux – O
+
 Art. 21
+
+951.311
 
 Montant des fonds propres
 (art. 14, al. 1, let. d, LPCC)
@@ -581,12 +591,6 @@ Montant des fonds propres
 1 Les gestionnaires doivent disposer de fonds propres correspondant au minimum à
 
 un quart des coûts fixes du dernier exercice comptable. Le montant maximal exigible est toutefois limité à 20 millions de francs.
-8
-
-Placements collectifs de capitaux – O
-
-951.311
-
 2 Sont considérés comme coûts fixes:
 
 a.
@@ -659,19 +663,17 @@ la sûreté visée à l’art. 19, al. 2;
 d.
 
 les avoirs des associés indéfiniment responsables, pour autant que les conditions prévues à l’art. 20, al. 3, soient remplies.
-
-3 Les gestionnaires peuvent également imputer sur leurs fonds propres les prêts qui
-
-leur sont accordés, y compris les emprunts obligataires d’une durée minimale de
-cinq ans, s’il ressort d’une déclaration écrite irrévocable déposée auprès d’un organe
-de révision:
-
 9
 
 951.311
 
 Crédit
 
+3 Les gestionnaires peuvent également imputer sur leurs fonds propres les prêts qui
+
+leur sont accordés, y compris les emprunts obligataires d’une durée minimale de
+cinq ans, s’il ressort d’une déclaration écrite irrévocable déposée auprès d’un organe
+de révision:
 a.
 
 qu’en cas de liquidation, de faillite ou de procédure concordataire, ces créances seront colloquées après les créances de tous les autres créanciers, et
@@ -736,6 +738,9 @@ d’organisation.
 
 l’étranger, les gestionnaires communiquent à l’autorité de surveillance toutes les
 informations nécessaires à l’appréciation des tâches impliquées, notamment:
+
+10
+
 a.
 
 le nom et l’adresse de la filiale, succursale ou représentation;
@@ -749,7 +754,11 @@ c.
 
 l’organe de révision;
 
+Placements collectifs de capitaux – O
+
 d.
+
+951.311
 
 le nom et l’adresse de l’autorité de surveillance de l’Etat du siège ou du
 domicile.
@@ -757,13 +766,7 @@ domicile.
 3 Ils annoncent immédiatement à l’autorité de surveillance tout changement majeur
 
 concernant leurs filiales, succursales ou représentations à l’étranger.
-10
-
-Placements collectifs de capitaux – O
-
 Art. 25
-
-951.311
 
 Convention
 (art. 18, al. 3, LPCC)
@@ -793,7 +796,7 @@ Art. 28
 Etablissement des comptes
 (art. 18, al. 3, LPCC)
 
-1 Les dispositions du code des obligations (CO)6 régissant l’établissement des comp-
+1 Les dispositions du code des obligations (CO)7 régissant l’établissement des comp-
 
 tes de la société anonyme s’appliquent aux gestionnaires, quelle que soit leur forme
 juridique.
@@ -805,22 +808,11 @@ Art. 29
 Consolidation
 (art. 18, al. 3, LPCC)
 
-L’autorité de surveillance peut déclarer les dispositions de la loi sur les banques7
+L’autorité de surveillance peut déclarer les dispositions de la loi sur les banques8
 régissant les groupes financiers et les conglomérats financiers applicables par analogie.
 
-Section 3
-Art. 30
-
-Conditions d’autorisation pour les distributeurs
-Conditions d’autorisation
-(art. 3 et 19, al. 2, LPCC)
-
-1 L’autorité de surveillance délivre l’autorisation de proposer ou de distribuer au
-
-public des parts d’un placement collectif à une personne physique, si celle-ci peut se
-prévaloir:
-6
 7
+8
 
 RS 220
 RS 952.0
@@ -831,6 +823,19 @@ RS 952.0
 
 Crédit
 
+Section 3
+
+Conditions d’autorisation pour les distributeurs
+
+Art. 30
+
+Conditions d’autorisation
+(art. 3 et 19, al. 2, LPCC)
+
+1 L’autorité de surveillance délivre l’autorisation de proposer ou de distribuer au
+
+public des parts d’un placement collectif à une personne physique, si celle-ci peut se
+prévaloir:
 a.
 
 d’une assurance responsabilité professionnelle adaptée à ses activités de distributeur, prévoyant une somme de couverture d’au moins 250 000 francs,
@@ -878,6 +883,9 @@ peut être perçu.
 
 ne peuvent percevoir qu’une commission de gestion réduite, s’ils acquièrent des
 fonds cibles:
+
+12
+
 a.
 
 gérés directement ou indirectement par eux-mêmes, ou
@@ -887,20 +895,20 @@ b.
 gérés par une société à laquelle ils sont liés:
 1. dans le cadre d’une communauté de gestion,
 2. dans le cadre d’une communauté de contrôle, ou
-3. par une participation directe ou indirecte de plus de 10 % du capital ou
+
+Placements collectifs de capitaux – O
+
+3.
+
+951.311
+
+par une participation directe ou indirecte de plus de 10 % du capital ou
 des voix.
 
 5 L’autorité de surveillance règle les modalités. Elle peut également déclarer l’al. 4
 
 applicable à d’autres produits que les fonds cibles.
-
-12
-
-Placements collectifs de capitaux – O
-
 Art. 32
-
-951.311
 
 Devoir de fidélité spécial dans le cas de placements immobiliers
 (art. 20, al. 1, let. a, 21, al. 3, et 63, LPCC)
@@ -1183,7 +1191,7 @@ L’administration principale de la direction est établie en Suisse lorsque les
 a.
 
 les tâches intransmissibles et inaliénables du conseil d’administration visées
-à l’art. 716a du code des obligations8 sont exécutées en Suisse;
+à l’art. 716a du code des obligations9 sont exécutées en Suisse;
 
 b.
 
@@ -1191,7 +1199,7 @@ au moins les tâches suivantes, accomplies pour chaque fonds de placement
 qu’elle gère, sont exécutées en Suisse:
 1. décision de l’émission de parts,
 2. décision de la politique de placement et de l’évaluation des placements,
-3. calcul de la valeur nette d’inventaire,
+3.10 évaluation des placements,
 4. fixation des prix d’émission et de rachat,
 5. fixation de la distribution des bénéfices,
 6. détermination du contenu du prospectus, du prospectus simplifié, des
@@ -1227,9 +1235,11 @@ partie de l’organe de gestion de la banque dépositaire.
 3 La majorité des membres du conseil d’administration de la direction doivent être
 
 indépendants des personnes assumant auprès de la banque dépositaire les tâches
-8
+9
+10
 
 RS 220
+Nouvelle teneur selon le ch. I de l'O du 13 fév. 2008 (RO 2008 571).
 
 17
 
@@ -1326,7 +1336,7 @@ Placements collectifs de capitaux – O
 
 opérationnels liés à ces activités doivent être pris en compte selon l’approche de
 l’indicateur de base, conformément à l’art. 80 de l’ordonnance du 29 septembre
-2006 sur les fonds propres (OFR)9.
+2006 sur les fonds propres (OFR)11.
 4 Si la direction est chargée d’administrer la fortune d’une SICAV conformément à
 
 l’art. 51, al. 5, de la loi, le calcul des fonds propres au sens de l’al. 2 doit tenir
@@ -1346,7 +1356,7 @@ jours qui suivent son approbation par l’assemblée générale.
 2 Elle joint au rapport de gestion un état des fonds propres nécessaires et de ceux
 
 disponibles au jour de clôture du bilan.
-3 Les dispositions du code des obligations10 sont applicables à l’établissement et à la
+3 Les dispositions du code des obligations12 sont applicables à l’établissement et à la
 
 présentation des comptes annuels.
 Art. 50
@@ -1374,8 +1384,8 @@ Définitions
 al. 5, de la loi.
 3 L’art. 64 demeure réservé.
 
-9
-10
+11
+12
 
 RS 952.03
 RS 220
@@ -1578,9 +1588,9 @@ a.
 
 n’est pas exigée par la loi;
 
-b.
+b.13
 
-concerne les droits des actionnaires, et
+concerne les droits des actionnaires, ou
 
 c.
 
@@ -1597,23 +1607,23 @@ Conseil d’administration
 
 1 Le conseil d’administration a les attributions suivantes:
 
-11
+a.
+13
+14
 
 22
 
-a.
-
-exercer les attributions visées à l’art. 716a du code des obligations11;
-
-b.
-
-fixer les principes de la politique de placement;
-
+exercer les attributions visées à l’art. 716a du code des obligations14;
+Nouvelle teneur selon le ch. I de l'O du 13 fév. 2008 (RO 2008 571).
 RS 220
 
 Placements collectifs de capitaux – O
 
 951.311
+
+b.
+
+fixer les principes de la politique de placement;
 
 c.
 
@@ -1688,8 +1698,6 @@ permanence.
 
 placements doit être réduit au taux admissible dans un délai raisonnable en tenant
 compte des intérêts des investisseurs.
-3 Les fonds en valeurs mobilières et les autres fonds doivent respecter les limites de
-placement six mois après leur lancement.
 
 23
 
@@ -1697,6 +1705,8 @@ placement six mois après leur lancement.
 
 Crédit
 
+3 Les fonds en valeurs mobilières et les autres fonds doivent respecter les limites de
+placement six mois après leur lancement.
 4 Les fonds immobiliers doivent respecter les limites de placement deux ans après
 
 leur lancement.
@@ -1778,13 +1788,13 @@ e.
 
 en avoirs à vue et à terme jusqu’à douze mois d’échéance auprès de banques
 qui ont leur siège en Suisse ou dans un pays membre de l’Union européenne
-ou dans un autre Etat, si la banque est soumise dans son pays d’origine à une
-surveillance comparable à celle exercée en Suisse.
 
 Placements collectifs de capitaux – O
 
 951.311
 
+ou dans un autre Etat, si la banque est soumise dans son pays d’origine à une
+surveillance comparable à celle exercée en Suisse.
 2 Ne sont pas autorisés:
 
 a.
@@ -1854,16 +1864,16 @@ les instruments dérivés OTC doivent être négociables chaque jour ou il doit
 être en tout temps possible d’en demander le rachat à l’émetteur. En outre,
 ils doivent pouvoir être évalués de manière fiable et compréhensible.
 
-3 Pour un fonds en valeurs mobilières, la somme des engagements liés à des instru-
-
-ments financiers dérivés ne peut être supérieure à 100 % de la fortune nette du
-fonds. Quant à la somme globale des engagements, elle ne peut dépasser 200 % de la
 25
 
 951.311
 
 Crédit
 
+3 Pour un fonds en valeurs mobilières, la somme des engagements liés à des instru-
+
+ments financiers dérivés ne peut être supérieure à 100 % de la fortune nette du
+fonds. Quant à la somme globale des engagements, elle ne peut dépasser 200 % de la
 fortune nette du fonds. Compte tenu de la possibilité de recourir temporairement à
 des crédits jusqu’à concurrence de 10 % de la fortune nette du fonds (art. 77, al. 2),
 la somme globale des engagements peut donc atteindre 210 % au plus.
@@ -1909,6 +1919,9 @@ pas aux directives pertinentes de l’Union européenne (organismes de placement
 4 Si, en vertu du règlement, il est permis de placer une part importante de la fortune
 
 du fonds dans des fonds cibles:
+
+26
+
 a.
 
 le règlement, le prospectus et le prospectus simplifié doivent indiquer quel
@@ -1920,7 +1933,11 @@ le rapport annuel doit indiquer quelle est la part maximale des commissions
 de gestion à la charge, d’une part, du placement collectif investisseur et,
 d’autre part, du fonds cible.
 
+Placements collectifs de capitaux – O
+
 Art. 74
+
+951.311
 
 Instruments du marché monétaire
 (art. 54, al. 1, LPCC)
@@ -1929,12 +1946,6 @@ Instruments du marché monétaire
 
 s’ils sont liquides et peuvent être évalués et s’ils sont négociables en bourse ou sur
 un autre marché réglementé ouvert au public.
-26
-
-Placements collectifs de capitaux – O
-
-951.311
-
 2 Les instruments du marché monétaire qui ne sont pas négociables en bourse ou sur
 
 un autre marché réglementé ouvert au public ne peuvent être acquis que si
@@ -2010,18 +2021,19 @@ mise ou de prise en pension.
 
 ring peuvent être appelés au titre d’emprunteurs du prêt de valeurs mobilières s’ils
 sont experts en la matière et s’ils fournissent des sûretés correspondant au volume et
+
+27
+
+951.311
+
+Crédit
+
 au risque des affaires envisagées. Les opérations de mise ou de prise en pension
 peuvent être effectuées avec les emprunteurs précités aux mêmes conditions.
 3 Le prêt de valeurs mobilières et les opérations de mise ou de prise en pension sont
 
 réglés par un contrat-type.
-
-27
-
-951.311
 Art. 77
-
-Crédit
 
 Emprunts et octroi de crédits; droits de gage grevant la fortune
 du fonds
@@ -2075,7 +2087,14 @@ La direction et la SICAV peuvent investir au maximum 20 % de la fortune du fonds
 dans des avoirs à vue et à terme auprès d’une même banque. Dans cette limite, aussi
 bien les avoirs en banque (art. 70, al. 1, let. e) que les liquidités (art. 75) doivent être
 pris en considération.
+
+28
+
+Placements collectifs de capitaux – O
+
 Art. 80
+
+951.311
 
 Répartition des risques liés aux opérations OTC et
 aux instruments dérivés
@@ -2084,12 +2103,6 @@ aux instruments dérivés
 1 La direction et la SICAV peuvent investir au maximum 5 % de la fortune du fonds
 
 dans des opérations OTC auprès d’une même contrepartie.
-28
-
-Placements collectifs de capitaux – O
-
-951.311
-
 2 Si la contrepartie est une banque au sens de l’art. 70, al. 1, let. e, la limite est
 
 augmentée à 10 % de la fortune du fonds.
@@ -2147,7 +2160,6 @@ marché monétaire d’un même émetteur qui dominent largement des marchés r�
 3 La limite de 40 % prescrite à l’art. 78, al. 2, ne s’applique pas aux investissements
 
 autorisés par le présent article.
-
 29
 
 951.311
@@ -2280,7 +2292,13 @@ Placements autorisés
 1 Les placements des fonds immobiliers doivent être expressément désignés dans le
 
 règlement.
-2 Par immeubles au sens de l’art. 59, al. 1, let. a, de la loi, on entend:
+2 Par immeubles au sens de l’art. 59, al. 1, let. a de la loi, qui sont enregistrés au
+
+registre foncier au nom de la direction selon l’annonce de cette dernière, avec une
+annotation relevant qu’ils font partie du fonds de placement, ou au nom de la
+SICAV, on entend:15
+
+15
 
 a.
 
@@ -2289,8 +2307,9 @@ les maisons d’habitation;
 b.
 
 les immeubles à usage commercial exclusif ou prépondérant; la partie de
-l’immeuble servant à des fins commerciales est réputée prépondérante lorsque son rendement correspond au moins à 60 % de celui de l’immeuble
-(immeubles à caractère commercial);
+l’immeuble servant à des fins commerciales est réputée prépondérante lors-
+
+Nouvelle teneur selon le ch. I de l'O du 13 fév. 2008 (RO 2008 571).
 
 31
 
@@ -2298,6 +2317,8 @@ l’immeuble servant à des fins commerciales est réputée prépondérante lors
 
 Crédit
 
+que son rendement correspond au moins à 60 % de celui de l’immeuble
+(immeubles à caractère commercial);
 c.
 
 les constructions à usage mixte, autrement dit servant aussi bien d’habitation
@@ -2376,16 +2397,16 @@ visées à l’art. 86, al. 3, let. c: jusqu’à concurrence de 25 %.
 4 Les placements visés à l’al. 3, let. a et b, ne peuvent excéder ensemble 30 % de la
 
 fortune du fonds.
-5 L’autorité de surveillance peut accorder des dérogations dans des cas dûment
-
-fondés.
 32
 
 Placements collectifs de capitaux – O
 
-Art. 88
-
 951.311
+
+5 L’autorité de surveillance peut accorder des dérogations dans des cas dûment
+
+fondés.
+Art. 88
 
 Influence prépondérante de la direction et de la SICAV
 en cas de copropriété usuelle
@@ -2396,7 +2417,7 @@ en cas de copropriété usuelle
 sent de la majorité des parts de copropriété et des voix.
 2 Elles doivent se réserver, dans un règlement d’utilisation et d’administration au
 
-sens de l’art. 647, al. 1, du code civil (CC)12, l’application de tous les droits, mesures
+sens de l’art. 647, al. 1, du code civil (CC)16, l’application de tous les droits, mesures
 et actes prévus aux art. 647a à 651 CC.
 3 Le droit de préemption prévu à l’art. 682 CC ne peut être supprimé par contrat.
 4 Les parts de copropriété d’installations communautaires propres à des immeubles
@@ -2438,8 +2459,7 @@ Instruments financiers dérivés
 Les instruments financiers dérivés sont autorisés pour assurer la couverture des
 risques de marché, de taux d’intérêt et de change. Les dispositions valables pour les
 fonds en valeurs mobilières (art. 72) sont applicables par analogie.
-
-12
+16
 
 RS 210
 
@@ -2633,10 +2653,7 @@ a.
 recourir à des crédits jusqu’à concurrence de 25 % de la fortune nette du
 fonds;
 
-b.
-
-mettre en gage ou en garantie jusqu’à 60 % de la fortune du fonds;
-
+b.17 mettre en gage ou en garantie jusqu’à 60 % de la fortune nette du fonds;
 c.
 
 contracter des engagements dont l’ensemble représente 225 % au plus de la
@@ -2653,10 +2670,7 @@ a.
 recourir à des crédits jusqu’à concurrence de 50 % de la fortune nette du
 fonds;
 
-b.
-
-mettre en gage ou en garantie jusqu’à 100 % de la fortune du fonds;
-
+b.18 mettre en gage ou en garantie jusqu’à 100 % de la fortune nette du fonds;
 c.
 
 contracter des engagements dont l’ensemble représente 600 % au plus de la
@@ -2677,7 +2691,15 @@ Dérogations
 Dans certains cas, l’autorité de surveillance peut autoriser des dérogations aux
 dispositions sur:
 
+17
+18
+
 36
+
+Nouvelle teneur selon le ch. I de l'O du 13 fév. 2008 (RO 2008 571).
+Nouvelle teneur selon le ch. I de l'O du 13 fév. 2008 (RO 2008 571).
+
+Placements collectifs de capitaux – O
 
 a.
 
@@ -2686,8 +2708,6 @@ les placements autorisés;
 b.
 
 les techniques de placement;
-
-Placements collectifs de capitaux – O
 
 c.
 
@@ -2805,16 +2825,16 @@ Paiement; titrisation des parts
 
 1 Comme service de paiement, il y a lieu de prévoir une banque au sens de la loi sur
 
-les banques13 ou La Poste Suisse.
+les banques19 ou La Poste Suisse.
 2 Si le règlement prévoit la remise de certificats et si l’investisseur le demande, la
 
-banque dépositaire incorpore ses droits dans des papiers-valeurs (art. 965 CO14) sans
+banque dépositaire incorpore ses droits dans des papiers-valeurs (art. 965 CO20) sans
 valeur nominale, qui peuvent être libellés au nom d’une personne déterminée ou au
 porteur. Les certificats libellés au nom d’une personne déterminée sont créés comme
 des titres à ordre (art. 967 et 1145 CO).
 
-13
-14
+19
+20
 
 38
 
@@ -3224,7 +3244,7 @@ Approbation
 Art. 127
 
 Dénomination du placement collectif étranger
-(art. 120, al. 2, let. c, LPCC)
+(art. 120, al. 2, let. c et 122 LPCC)21
 
 Si la dénomination du placement collectif étranger est susceptible de prêter à confusion ou d’induire en erreur, l’autorité de surveillance peut imposer l’ajout d’une
 mention distinctive.
@@ -3241,7 +3261,11 @@ qu’un contrat de représentation écrit la lie au représentant.
 dépositaire doivent apporter la preuve qu’un contrat de service de paiement écrit les
 lie au service de paiement.
 
+21
+
 44
+
+Nouvelle teneur selon le ch. I de l'O du 13 fév. 2008 (RO 2008 571).
 
 Placements collectifs de capitaux – O
 
@@ -3270,9 +3294,9 @@ Représentant de placements collectifs étrangers
 Capital minimal et garantie
 (art. 14, al. 1, let. d, LPCC)
 
-1 Le représentant de placements collectifs étrangers doit disposer d’un capital libéré
+1 Le représentant de placements collectifs étrangers doit disposer d’un capital mini-
 
-en espèces d’au moins 100 000 francs.
+mal libéré en espèces d’au moins 100 000 francs.22
 2 Au surplus, les art. 19 et 20 sont applicables par analogie.
 
 Art. 132
@@ -3298,6 +3322,8 @@ elle n’est destinée qu’à un cercle particulier d’investisseurs.
 
 a.
 
+22
+
 le pays d’origine du placement collectif;
 
 b.
@@ -3308,22 +3334,24 @@ c.
 
 le service de paiement;
 
+Nouvelle teneur selon le ch. I de l'O du 13 fév. 2008 (RO 2008 571).
+
+45
+
+951.311
 d.
+
+Crédit
 
 le lieu où les documents afférents, tels que le prospectus et le prospectus
 simplifié, les statuts, le contrat de fonds de placement ainsi que les rapports
 annuel et semestriel, peuvent être obtenus gratuitement.
-45
-
-951.311
-
-Crédit
 
 3 Le représentant remet immédiatement les rapports annuel et semestriel à l’autorité
 
 de surveillance, lui communique immédiatement les modifications des documents
-afférents et publie ensuite ces modifications dans les organes de publication. Les
-art. 39, al. 1 et 41, al. 1, 2e phrase, sont applicables par analogie.
+afférents et publie ces modifications dans les organes de publication.23 Les art. 39,
+al. 1 et 41, al. 1, 2e phrase, sont applicables par analogie.
 4 Il publie la valeur nette d’inventaire des parts à intervalles réguliers.
 
 Titre 5
@@ -3357,6 +3385,8 @@ Conditions de la reconnaissance
 
 1 L’autorité de surveillance reconnaît un organe de révision:
 
+23
+
 46
 
 a.
@@ -3384,6 +3414,12 @@ d’exercer toute activité pour son propre compte et à ses risques et périls,
 moins que cette activité ne soit nécessaire à l’exploitation de la société de
 révision ou de la société fiduciaire (p. ex. placement de fonds propres etc.);
 
+Nouvelle teneur selon le ch. I de l'O du 13 fév. 2008 (RO 2008 571).
+
+Placements collectifs de capitaux – O
+
+951.311
+
 e.
 
 s’il apporte la preuve qu’il se verra confier les mandats de révision d’au
@@ -3394,11 +3430,7 @@ f.
 s’il dispose d’une assurance responsabilité professionnelle adaptée à ses
 activités;
 
-Placements collectifs de capitaux – O
-
 g.
-
-951.311
 
 s’il se consacre à des activités de révision et aux travaux qui ont un rapport
 direct avec ces activités, tels que les contrôles, les liquidations et les assainissements; il ne fournit pas de prestations propres au secteur bancaire ou au
@@ -3406,12 +3438,12 @@ négoce de valeurs mobilières et ne pratique pas la gestion de fortune.
 
 2 Les sociétés reconnues comme organes de révision de banques en vertu de la loi
 
-sur les banques15 ne nécessitent pas d’autorisation spéciale pour assurer la révision
+sur les banques24 ne nécessitent pas d’autorisation spéciale pour assurer la révision
 des titulaires et des placements collectifs.
 3 L’autorité de surveillance peut édicter des conditions supplémentaires pour les
 
 organes de révision de placements collectifs alternatifs.
-Art. 13616
+Art. 13625
 
 Conditions assouplies de la reconnaissance
 (art. 127 LPCC)
@@ -3423,7 +3455,7 @@ de placements collectifs étrangers (art. 126, al. 1, let. f, LPCC), peuvent ég
 a.
 
 sont agréées en qualité d’experts-réviseurs conformément à la loi du
-16 décembre 2005 sur la surveillance de la révision17;
+16 décembre 2005 sur la surveillance de la révision26;
 
 b.
 
@@ -3443,26 +3475,17 @@ sur la surveillance de la révision, et
 
 b.
 
-a au moins cinq ans de pratique professionnelle de la révision d’intermédiaires financiers au sens de l’art. 2, al. 3, de la LBA18, dans le domaine de la
+a au moins cinq ans de pratique professionnelle de la révision d’intermédiaires financiers au sens de l’art. 2, al. 3, de la LBA27, dans le domaine de la
 gestion de fortune ou du conseil en placement, ou qui justifie de connaissances équivalentes.
 
 3 La preuve visée à l’art. 2, al. 3, let. c, de la LPCC doit être produite par une entre-
 
 prise de révision agréée conformément à la loi sur la surveillance de la révision.
-Art. 137
 
-Désignation de l’organe de révision
-(art. 126 LPCC)
-
-1 Les titulaires doivent mandater un organe de révision reconnu au plus tard au début
-
-de l’exercice comptable. Cette obligation s’applique également aux directions pour
-les placements collectifs qu’elles gèrent.
-
-15
-16
-17
-18
+24
+25
+26
+27
 
 RS 952.0
 Nouvelle teneur selon le ch. II 10 de l’annexe à l’O du 22 août 2007 sur la surveillance de
@@ -3473,9 +3496,17 @@ RS 955.0
 47
 
 951.311
+Art. 137
 
 Crédit
 
+Désignation de l’organe de révision
+(art. 126 LPCC)
+
+1 Les titulaires doivent mandater un organe de révision reconnu au plus tard au début
+
+de l’exercice comptable. Cette obligation s’applique également aux directions pour
+les placements collectifs qu’elles gèrent.
 2 L’autorité de surveillance peut désigner elle-même un organe de révision reconnu
 
 pour l’exécution d’un contrôle supplémentaire en vertu de l’art. 139, al. 1, de la loi;
@@ -3541,6 +3572,10 @@ b.
 tout changement de personnes survenu dans la composition de leurs organes
 ou dans le groupe de leurs réviseurs responsables;
 
+Placements collectifs de capitaux – O
+
+951.311
+
 c.
 
 les faits de nature à remettre en question la bonne réputation des réviseurs
@@ -3550,10 +3585,6 @@ encontre;
 d.
 
 les changements concernant l’assurance responsabilité professionnelle.
-
-Placements collectifs de capitaux – O
-
-951.311
 
 3 L’autorité de surveillance peut demander qu’on lui indique les raisons du départ de
 
@@ -3616,16 +3647,16 @@ droits et obligations qui en découlent.
 
 par la loi, les créances et la propriété sur les avoirs et les droits faisant partie du
 fonds de placement.
-3 Si le maintien de la SICAV est dans l’intérêt des investisseurs et que l’on trouve
-
-une nouvelle SICAV, l’autorité de surveillance peut décider du transfert du patrimoine à cette dernière.
-
 49
 
 951.311
-Art. 142
 
 Crédit
+
+3 Si le maintien de la SICAV est dans l’intérêt des investisseurs et que l’on trouve
+
+une nouvelle SICAV, l’autorité de surveillance peut décider du transfert du patrimoine à cette dernière.
+Art. 142
 
 Forme des documents à remettre
 (art. 1 et 144, LPCC)
@@ -3690,12 +3721,8 @@ délai d’un an à compter de l’entrée en vigueur de la présente ordonnance
 5 Une année après l’entrée en vigueur de la présente ordonnance, les cautionnements
 
 solidaires visés à l’art. 15, al. 1, let. e, de l’ordonnance du 19 octobre 1994 sur les
-fonds de placement19 ne seront plus reconnus comme fonds propres.
-6 Les représentants de placements collectifs étrangers existants doivent être confor-
-
-mes aux dispositions régissant le capital minimal (art. 131) et l’assurance responsabilité professionnelle (art. 132) dans le délai d’un an à compter de l’entrée en
-vigueur de la présente ordonnance.
-19
+fonds de placement28 ne seront plus reconnus comme fonds propres.
+28
 
 50
 
@@ -3705,6 +3732,10 @@ Placements collectifs de capitaux – O
 
 951.311
 
+6 Les représentants de placements collectifs étrangers existants doivent être confor-
+
+mes aux dispositions régissant le capital minimal (art. 131) et l’assurance responsabilité professionnelle (art. 132) dans le délai d’un an à compter de l’entrée en
+vigueur de la présente ordonnance.
 7 Les dérogations que l’autorité de surveillance a accordées dans des cas particuliers
 
 aux directions de fonds de placement d’investisseurs institutionnels dont la trésorerie
@@ -4084,11 +4115,11 @@ Annexe 3
 
 Abrogation et modification du droit en vigueur
 I
-L’ordonnance du 19 octobre 1994 sur les fonds de placement20 est abrogée.
+L’ordonnance du 19 octobre 1994 sur les fonds de placement29 est abrogée.
 II
 Les ordonnances suivantes sont modifiées comme suit:
 
-1. Ordonnance du 7 juin 1937 sur le registre du commerce21
+1. Ordonnance du 7 juin 1937 sur le registre du commerce30
 Art. 10, al. 1, let. ibis, iter, iquater
 ...
 Art. 41, 2e phrase
@@ -4102,8 +4133,8 @@ Art. 104c
 Art. 104d
 ...
 
-20
-21
+29
+30
 
 [RO 1994 2547, 1997 85 art. 57 ch. 2 2779 ch. II 64, 2000 2713, 2004 2073 3535]
 RS 221.411. Les modifications mentionnées ci-dessous sont insérées dans ladite
@@ -4127,11 +4158,11 @@ Art. 104h
 ...
 
 2. Ordonnance du 3 décembre 1954
-sur les émoluments en matière de registre du commerce22
+sur les émoluments en matière de registre du commerce31
 Art. 1, al. 1, ch. 7bis, 7ter, 7quater et al. 2 et 3
 ...
 
-22
+31
 
 58
 
