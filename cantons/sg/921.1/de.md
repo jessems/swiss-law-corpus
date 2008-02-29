@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "921.1"
 title: "Übertretungsstrafgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/79456/de"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/79459/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16006"
 format: "pdf"
 ---
@@ -65,17 +65,14 @@ Mutwillige Gefährdung
 Art. 9.
 1 Wer andere mutwillig in der persönlichen Sicherheit gefährdet, wird mit
 Busse bestraft.
-Sammeln ohne Bewilligung
 Art. 9bis.11
-1 Wer ohne Bewilligung öffentlich sammelt oder am Ergebnis einer nicht
-
-bewilligten Sammlung beteiligt ist, wird mit Busse bestraft.
-
 Missachten eines Verbots zum Schutz eines Grundstücks
 Art. 10.
-1
-Wer ein zum Schutz eines Grundstücks erlassenes allgemeinverbindliches
+
+1 Wer ein zum Schutz eines Grundstücks erlassenes allgemeinverbindliches
+
 Verbot12 missachtet, wird auf Antrag mit Busse bestraft.
+
 Verbotener Verkehr ausserhalb von Strassen
 Art. 11.
 1
@@ -107,8 +104,7 @@ Versuch und Gehilfenschaft sind strafbar.
 Betätigung als Privatdetektiv und Erfüllen von Bewachungsaufträgen ohne
 Bewilligung
 Art. 14bis.17
-1
-Mit Busse wird bestraft, wer sich vorsätzlich oder fahrlässig ohne
+1 Mit Busse wird bestraft, wer sich vorsätzlich oder fahrlässig ohne
 Bewilligung gewerbsmässig:
 a) als Privatdetektiv betätigt;
 b) Bewachungsaufträge erfüllt oder andere Ordnungs- und
@@ -138,10 +134,11 @@ Art. 28bis (neu).
 1
 Die Polizei kann den Halter eines Motorfahrzeuges und jeden,
 dem ein solches zum Gebrauch überlassen wurde, zur Auskunft
-
 verpflichten, wer das Fahrzeug geführt oder wem er es
 überlassen hat.
-2 Die Auskunft kann verweigern, wer ein
+2
+Die Auskunft kann verweigern, wer ein
+
 Zeugnisverweigerungsrecht nach dem Gesetz über die
 Strafrechtspflege hat.
 
@@ -156,8 +153,7 @@ Besitzesschutz)
 XXVIIIbis. Administrativer Besitzesschutz
 
 Art. 173bis (neu).
-1
-Die politische Gemeinde lässt auf Begehren des Besitzers zum
+1 Die politische Gemeinde lässt auf Begehren des Besitzers zum
 Schutz eines Grundstücks ein allgemeinverbindliches Verbot,
 wenn dieser ein schützenswertes Interesse dartut. Private Rechte
 Dritter bleiben vorbehalten.
@@ -173,12 +169,12 @@ Das Verfahren vor den Gemeindebehörden findet statt:
 a)Art. 4, 7 und 12 bis 14 des Übertretungsstrafgesetzes;
 Aufhebung bisherigen Rechts
 Art. 19.
-1 Das Einführungsgesetz zum Schweizerischen Strafgesetzbuch vom 24. März
+1
+Das Einführungsgesetz zum Schweizerischen Strafgesetzbuch vom 24. März
 194122 wird aufgehoben.
 Vollzugsbeginn
 Art. 20.
-1
-Der Regierungsrat bestimmt den Vollzugsbeginn dieses Gesetzes.
+1 Der Regierungsrat bestimmt den Vollzugsbeginn dieses Gesetzes.
 
 1 Vom Grossen Rat erlassen am 24. Oktober 1984; nach unbenützter
 Referendumsfrist rechtsgültig geworden am 13. Dezember 1984; in Vollzug
@@ -186,7 +182,8 @@ ab 1. Januar 1985. Geändert durch Abschnitt II des V. NG zum StP vom 22.
 Juni 1995, nGS 30-87 (sGS 962.1); Art. 53 SHG vom 27. September 1998,
 nGS 33-104 (sGS 381.1); Abschnitt II des III. Nachtrags zum PG vom
 3. August 2004, nGS 39-118 (sGS 451.1); Abschnitt II Ziff. 21 des III.
-Nachtrags zum StP vom 21. November 2006, nGS 42-30 (sGS 962.1).
+Nachtrags zum StP vom 21. November 2006, nGS 42-30 (sGS 962.1);
+Nachtrag vom 22. Januar 2008, nGS 43-79.
 2 ABl 1983, 45.
 3 Schweizerisches Strafgesetzbuch vom 21. Dezember 1937, SR 311.0.
 4 Schweizerisches Strafgesetzbuch vom 21. Dezember 1937, SR 311.0.
@@ -196,7 +193,7 @@ Nachtrags zum StP vom 21. November 2006, nGS 42-30 (sGS 962.1).
 8 Geändert durch III. Nachtrag zum StP.
 9 Geändert durch III. Nachtrag zum StP.
 10 Aufgehoben durch V. NG zum StP.
-11 Geändert durch III. Nachtrag zum StP.
+11 Aufgehoben durch Nachtrag.
 12 Vgl. Art. 699 und 926 ff. des Schweizerischen Zivilgesetzbuchs vom 10.
 Dezember 1907, SR 210; Art. 5 und 173bis EG zum Schweizerischen
 Zivilgesetzbuch, sGS 911.1; Art. 48 EV zum Schweizerischen
@@ -207,13 +204,8 @@ Zivilgesetzbuch, sGS 911.11.
 16 Geändert durch III. Nachtrag zum StP.
 17 Eingefügt durch III. Nachtrag zum PG.
 18 nGS 31-10 (sGS 385.1).
+19 sGS 451.1.
+20 sGS 911.1.
 
-19
-20
-21
-22
-
-sGS 451.1.
-sGS 911.1.
-sGS 962.1.
-nGS 14-45 (sGS 921.1).
+21 sGS 962.1.
+22 nGS 14-45 (sGS 921.1).
