@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Verordnung vom 18. Mai 2005 zur Reduktion von Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)"
 short: "ChemRRV"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20080101-de-pdf-a.pdf"
+version: "2008-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20080301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20080301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ Zubereitungen und Gegenständen
 814.81
 
 (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)
-vom 18. Mai 2005 (Stand am 1. Januar 2008)
+vom 18. Mai 2005 (Stand am 1. März 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 4, 19, 22 Absatz 2, 24, 38, 39 Absatz 2, 44
@@ -2907,8 +2907,8 @@ Inhaltsstoff.
 
 46
 
-Bereinigt gemäss Ziff. I 3 der V vom 15. Dez. 2006, in Kraft seit 1. März 2007
-(AS 2007 111).
+Bereinigt gemäss Ziff. I 3 der V vom 15. Dez. 2006 (AS 2007 111) und Ziff. I der V vom
+13. Febr. 2008 (AS 2008 561).
 
 814.81
 
@@ -3116,7 +3116,7 @@ Telefonnummer, unter denen das Datenblatt über Inhaltsstoffe nach Ziffer 5 erh�
 
 zur beruflichen oder gewerblichen Verwendung abgegeben, so dürfen die Angaben
 in einer anderen zweckmässigen Form (z. B. technische Datenblätter, Sicherheitsdatenblätter) vermittelt werden.
-7 Die Aufschrift muss in mindestens zwei Amtssprachen abgefasst, gut lesbar und
+7 Die Aufschrift muss in mindestens einer Amtssprache abgefasst, gut lesbar und
 
 dauerhaft sein.
 
@@ -3350,8 +3350,8 @@ Inhaltsstoff.
 
 52
 
-Bereinigt gemäss Ziff. I 3 der V vom 15. Dez. 2006, in Kraft seit 1. März 2007
-(AS 2007 111).
+Bereinigt gemäss Ziff. I 3 der V vom 15. Dez. 2006 (AS 2007 111) und Ziff. I der V vom
+13. Febr. 2008 (AS 2008 561).
 
 814.81
 
@@ -3558,7 +3558,7 @@ Telefonnummer, unter denen das Datenblatt über Inhaltsstoffe nach Ziffer 5 erh�
 
 beruflichen oder gewerblichen Verwendung abgegeben, so dürfen die Angaben in
 einer anderen zweckmässigen Form (z.B. technische Datenblätter, Sicherheitsdatenblätter) vermittelt werden.
-7 Die Aufschrift muss in mindestens zwei Amtssprachen abgefasst, gut lesbar und
+7 Die Aufschrift muss in mindestens einer Amtssprache abgefasst, gut lesbar und
 
 dauerhaft sein.
 
@@ -4519,115 +4519,14 @@ Vanadium (V)
 
 814.81
 
-2.2.3
-
 Schutz des ökologischen Gleichgewichts
+
+2.2.3
 
 Organisch-mineralische Dünger
 
 Der Schadstoffgehalt von organisch-mineralischen Düngern darf die Grenzwerte der
 Ziffer 2.2.1 nicht übersteigen, wobei bei einem Anteil von mehr als 5 Prozent Phosphor der Cadmiumgrenzwert von Ziffer 2.2.2 zur Anwendung gelangt.
-
-2.3
-2.3.1
-
-Aufgaben der Inhaberinnen von Kompostierungs- und
-Vergärungsanlagen
-Lieferschein
-
-1 Die Inhaberinnen von Kompostierungs- und Vergärungsanlagen, die jährlich mehr
-
-als 100 t kompostier- oder vergärbares Material verarbeiten und Kompost, Gärgut
-oder Presswasser abgeben, müssen den Abnehmerinnen bei der Abgabe einen Lieferschein mit den folgenden Angaben ausstellen:
-a.
-
-abgegebene Menge;
-
-b.
-
-Gehalt an Trockensubstanz und organischer Substanz;
-
-c.
-
-Gehalt an Gesamtstickstoff;
-
-d.
-
-Gehalt an Phosphor, Calcium, Magnesium und Kalium sowie elektrische
-Leitfähigkeit (ausgedrückt in Millisiemens pro Zentimeter);
-
-e.
-
-Schadstoffgehalt (Gesamtbeurteilung);
-
-f.
-
-erlaubte Verwendungsmenge für durchschnittliche Bedürfnisse.
-
-2 Wird Kompost oder Gärgut in Säcken abgegeben, so sind auf den Säcken das
-
-Gewicht und die Angaben nach Absatz 1 Buchstaben b–f anzubringen. In diesen
-Fällen gilt die Sackaufschrift als Lieferschein.
-
-2.3.2
-
-Verzeichnis über die Abnehmerinnen
-
-1 Die Inhaberinnen von Anlagen nach Ziffer 2.3.1 Absatz 1 müssen ein Verzeichnis
-
-über die Abnehmerinnen von Kompost, Gärgut und Presswasser führen, die jährlich
-mehr als 5 t Kompost-, Gärgut- oder Presswasser-Trockensubstanz beziehen.
-2 Das Verzeichnis muss mindestens folgende Angaben enthalten:
-
-a.
-
-das Datum der Abgabe;
-
-b.
-
-den Namen der Abnehmerin;
-
-c.
-
-die abgegebene Menge;
-
-d.
-
-die übrigen Angaben des Lieferscheins.
-
-3 Die Inhaberinnen der Anlagen müssen das Verzeichnis mindestens 10 Jahre auf-
-
-bewahren. Sie müssen es dem BLW, der kantonalen Behörde und den vom BLW
-bezeichneten Dritten auf Verlangen zur Verfügung stellen.
-
-70
-
-Chemikalien-Risikoreduktions-Verordnung
-
-2.3.3
-
-814.81
-
-Nachweise bei der Abgabe von Kompost, Gärgut und
-Presswasser
-
-Die Inhaberinnen von Anlagen nach Ziffer 2.3.1 Absatz 1 dürfen Kompost, Gärgut
-oder Presswasser an Abnehmerinnen, die diese Dünger nicht auf dem eigenen oder
-gepachteten Land verwenden, nur abgeben, wenn die Abnehmerinnen nachweisen,
-dass sie über die für die Verwendung erforderlichen Fachkenntnisse verfügen.
-
-2.3.4
-
-Untersuchungspflicht
-
-1 Die Inhaberinnen von Anlagen nach Ziffer 2.3.1 Absatz 1 müssen nach den Wei-
-
-sungen des BLW die notwendigen Untersuchungen durchführen, um sicherzustellen,
-dass die Anforderungen nach Ziffer 2.2.1 Absätze 1 und 3 sowie nach Artikel 21a
-DüV erfüllt werden.
-2 Sie sorgen dafür, dass die Ergebnisse der Untersuchungen unverzüglich dem BLW
-
-und der kantonalen Behörde zur Verfügung gestellt werden.
 
 3
 3.1
@@ -4663,14 +4562,8 @@ der Pflanzen zu decken.
 
 zu vermeiden.
 
-71
-
-814.81
-
 3.2
 3.2.1
-
-Schutz des ökologischen Gleichgewichts
 
 Einschränkungen
 Stickstoffhaltige und flüssige Dünger
@@ -4694,6 +4587,12 @@ Kompost und Gärgut
 
 (bezogen auf die Trockensubstanz) oder 200 m3 flüssiges Gärgut zu Düngezwecken
 verwendet werden, wenn dadurch der Bedarf der Pflanzen an Stickstoff und Phosphor nicht überstiegen wird.
+70
+
+Chemikalien-Risikoreduktions-Verordnung
+
+814.81
+
 2 Auf einer Hektare dürfen innert zehn Jahren nicht mehr als 100 t organische und
 
 organisch-mineralische Bodenverbesserungsmittel, Kompost oder festes Gärgut als
@@ -4726,14 +4625,8 @@ Verbote
 
 a.
 
-72
-
 in Gebieten, die gestützt auf eidgenössisches oder kantonales Recht unter
 Naturschutz stehen, soweit die massgebenden Vorschriften oder Vereinbarungen nichts anderes bestimmen;
-
-Chemikalien-Risikoreduktions-Verordnung
-
-814.81
 
 b.
 
@@ -4761,8 +4654,18 @@ schutzzonen (Art. 29 Abs. 2 GSchV) nicht verwendet werden.
 
 Abs. 1 Bst. c und d GSchV) legt die kantonale Behörde über die Absätze 1 und 2
 hinausgehende Einschränkungen fest, soweit dies zum Schutz der Gewässer erforderlich ist.
-4 Klärschlamm darf nicht verwendet werden; vorbehalten bleibt Ziffer 5.
 
+76
+
+SR 814.21
+
+71
+
+814.81
+
+Schutz des ökologischen Gleichgewichts
+
+4 Klärschlamm darf nicht verwendet werden; vorbehalten bleibt Ziffer 5.
 5 Die Verwendung von Düngern im Wald sowie in einem Streifen von drei Metern
 
 Breite entlang der Bestockung ist verboten.
@@ -4784,9 +4687,6 @@ Mikroorganismen in die Grundwasserfassung oder -anreicherungsanlage gelangen.
 
 Ziffer 3.3.1 Absätze 1–4 kann die Anwendung von Düngern im Wald und in einem
 Streifen von drei Metern Breite entlang der Bestockung ausserhalb von Grundwasserschutzzonen bewilligt werden (Art. 4–6) für:
-
-76
-
 a.
 
 die Verwendung von Kompost, festem Gärgut und Mineraldüngern:
@@ -4799,14 +4699,6 @@ Lebendverbau,
 b.
 
 das Ausbringen von Hofdüngern, Kompost, festem Gärgut und nicht stickstoffhaltigen Mineraldüngern auf bestockten Weiden.
-
-SR 814.21
-
-73
-
-814.81
-
-Schutz des ökologischen Gleichgewichts
 
 4
 
@@ -4833,8 +4725,14 @@ Abgabe
 1 Klärschlamm darf noch bis zum 30. September 2006 abgegeben werden, wenn:
 
 a.
+72
 
 sein Schadstoffgehalt die folgenden Grenzwerte nicht übersteigt:
+
+814.81
+
+Chemikalien-Risikoreduktions-Verordnung
+
 Schadstoff
 
 Grenzwert in Gramm pro Tonne
@@ -4876,13 +4774,6 @@ die Abnehmerinnen nachweisen, dass sie den Klärschlamm vorschriftsgemäss verwe
 
 Gebrauchsanweisung entsprechend. Für Inhaberinnen von zentralen Abwasserreinigungsanlagen, die Klärschlamm abgeben, gelten die Ziffern 2.3.1 und 2.3.2 entsprechend; auf dem Lieferschein ist zusätzlich der Gehalt an Ammonium-Stickstoff
 anzugeben.
-
-74
-
-Chemikalien-Risikoreduktions-Verordnung
-
-814.81
-
 3 Die
 
 Inhaberinnen von zentralen Abwasserreinigungsanlagen müssen nach den
@@ -4909,6 +4800,13 @@ Verlängerung der Übergangsfrist
 
 1 Die Kantone können die Frist, in welcher Klärschlamm noch abgegeben und
 verwendet werden darf (Ziffer 5.1 Absatz 1 und Ziffer 5.2 Absatz 1), um höchstens
+
+73
+
+814.81
+
+Schutz des ökologischen Gleichgewichts
+
 zwei Jahre verlängern. Das Verbot der Verwendung auf Futter- und Gemüseflächen
 und in Grundwasserschutzzonen sowie das Verbot des Einfüllens in Güllengruben
 bleiben vorbehalten.
@@ -4940,12 +4838,6 @@ bei Einhaltung der Grenzwerte nach Ziffer 5.1 Absatz 1 Buchstabe a.
 Absatz 1 Buchstabe a überschritten ist, und verlangt von ihr die Abklärung der
 Ursache. Es stellt sicher, dass Klärschlamm nicht als Dünger abgegeben wird, wenn
 dadurch der Boden oder seine Kulturen beeinträchtigt werden können.
-75
-
-814.81
-
-Schutz des ökologischen Gleichgewichts
-
 4 Das BLW und die anerkannten Untersuchungsstellen nach Artikel 30a Absatz 1
 
 Buchstabe c DüV können bei den zentralen Abwasserreinigungsanlagen sowie am
@@ -4954,7 +4846,7 @@ Ort der Klärschlammverwendung jederzeit Proben nehmen.
 
 DüV.
 
-76
+74
 
 Chemikalien-Risikoreduktions-Verordnung
 
@@ -5020,7 +4912,7 @@ Das BAFU kann einzelnen Verwenderinnen erlauben, Auftaumittel, die andere als
 die in Ziffer 2 genannten tauwirksamen Stoffe enthalten, zum Zweck der Eignungsprüfung anzuwenden. Die Bewilligung ist auf höchstens drei Monate zu befristen.
 Sie kann verlängert werden.
 
-77
+75
 
 814.81
 
@@ -5047,7 +4939,7 @@ nur bei kritischen Wetterlagen und an exponierten Stellen vorbeugend verwendet w
 
 gelegt wird, wann, wo und wie Auftaumittel verwendet werden oder andere Verfahren zur Bekämpfung von Glatteis und Schneeglätte zum Einsatz kommen.
 
-78
+76
 
 814.81
 
@@ -5115,7 +5007,7 @@ die Einfuhr von Anstrichfarben und Lacken zur Behandlung von Gegenständen, die 
 Bereinigt gemäss Ziff. I 3 der V vom 15. Dez. 2006, in Kraft seit 1. März 2007
 (AS 2007 111).
 
-79
+77
 
 814.81
 
@@ -5146,7 +5038,7 @@ davon.
 durch die Herstellerin noch bis zum 31. Juli 2006 in Verkehr gebracht werden.
 2−3 ...
 
-80
+78
 
 814.81
 
@@ -5210,7 +5102,7 @@ wenn sie Weichmacheröle enthalten, welche die Grenzwerte nach Buchstabe d über
 Bereinigt gemäss Ziff. I 3 der V vom 15. Dez. 2006, in Kraft seit 1. März 2007
 (AS 2007 111).
 
-81
+79
 
 814.81
 
@@ -5278,7 +5170,7 @@ Besondere Kennzeichnung
 oder in anderer gleichwertiger schriftlicher Form über die im Schaumstoff enthaltenen Schäumungsmittel informieren.
 79
 
-82
+80
 
 ABl. L 262 vom 27.9.1976, S. 201, zuletzt geändert durch die Richtlinie 2005/90/EG
 (ABl. L 33 vom 4.2.2006, S. 28).
@@ -5345,7 +5237,7 @@ Reifenbestandteilen ab dem 1. Januar 2010.
 von Reifen und Laufflächen für die Runderneuerung, die vor dem 1. Januar 2010
 hergestellt worden sind.
 
-83
+81
 
 814.81
 
@@ -5398,7 +5290,7 @@ betrieben werden:
 
 80
 
-84
+82
 
 a.
 
@@ -5483,7 +5375,7 @@ erfüllen.
 
 Kältemitteln dürfen nur in Mehrwegbehältern abgegeben werden.
 
-85
+83
 
 814.81
 
@@ -5543,7 +5435,7 @@ von Emissionen getroffen worden sind.
 
 3 Bewilligungsbehörde ist:
 
-86
+84
 
 a.
 
@@ -5628,7 +5520,7 @@ Entsorgung
 
 Wer Geräte oder Anlagen, die Kältemittel enthalten, zur Entsorgung entgegennimmt, muss die darin enthaltenen Kältemittel entnehmen und gesondert und fachgerecht entsorgen.
 
-87
+85
 
 814.81
 
@@ -5708,7 +5600,7 @@ sind.
 
 kreislauf bei Wohnbauten tritt die Bewilligungspflicht nach Ziffer 3.3 am 1. Januar
 2009 in Kraft.
-88
+86
 
 814.81
 
@@ -5765,7 +5657,7 @@ Armee oder in Atomanlagen nach dem Stand der Technik der Brandverhütung ohne de
 Löschmittel nicht ausreichend gewährleistet ist; das BAFU kann in weiteren,
 vergleichbaren Fällen den Inhaberinnen von Einzelobjekten befristete Ausnahmen gewähren.
 
-89
+87
 
 814.81
 
@@ -5809,7 +5701,7 @@ Die Inhaberinnen von Geräten, die mehr als 8 kg ozonschichtabbauende oder in de
 Luft stabile Löschmittel enthalten, oder von Anlagen mit solchen Löschmitteln
 müssen dem BAFU melden:
 
-90
+88
 
 a.
 
@@ -5900,7 +5792,7 @@ der Art der Behandlung.
 der Ausfuhr die ausgeführte Menge und die Bestätigung nach Ziffer 3 Absatz 1
 bekannt geben.
 
-91
+89
 
 814.81
 
@@ -5973,7 +5865,7 @@ Zwecken und die Verwendung von Druckgaspackungen, wenn sie:
 81
 82
 
-92
+90
 
 Bereinigt gemäss Ziff. I 3 der V vom 15. Dez. 2006, in Kraft seit 1. März 2007
 (AS 2007 111).
@@ -6055,7 +5947,7 @@ der EU können bei der Anmeldestelle für Chemikalien, 3003 Bern, gegen Verrechn
 bezogen, kostenlos eingesehen oder unter der Internetadresse www.cheminfo.ch
 abgerufen werden.
 
-93
+91
 
 814.81
 
@@ -6103,7 +5995,7 @@ Empfehlungen
 
 Das BAFU erlässt für die Vollzugsbehörden Empfehlungen zum Stand der Technik:
 
-94
+92
 
 a.
 
@@ -6159,7 +6051,7 @@ nach Anhang 5 der Luftreinhalte-Verordnung vom 16. Dezember 198584.
 
 SR 814.318.142.1
 
-95
+93
 
 814.81
 
@@ -6197,7 +6089,7 @@ Verbote
 gebracht noch zu privaten Zwecken eingeführt werden.
 2 Verboten ist zudem die Verwendung von:
 
-96
+94
 
 a.
 
@@ -6275,7 +6167,7 @@ Bereinigt durch Anhang 3 Ziff. II 8 der V vom 22. Juni 2005 über den Verkehr mi
 Abfällen (SR 814.610) und Ziff. I 3 der V vom 15. Dez. 2006, in Kraft seit 1. März 2007
 (AS 2007 111).
 
-97
+95
 
 814.81
 
@@ -6323,7 +6215,7 @@ Batterien oder Akkumulatoren, wenn:
 87
 88
 
-98
+96
 
 a.
 
@@ -6414,7 +6306,7 @@ SR 232.11
 SR 0.232.112.3
 ABl. L 264 vom 23.10.1993, S. 51.
 
-99
+97
 
 814.81
 
@@ -6461,7 +6353,7 @@ verwerteten und exportierten Nickel-Cadmium-Kleinakkumulatoren, multipliziert
 mit dem Faktor 0.16 (Mass für den mittleren Cadmiumgehalt von Nickel-CadmiumKleinakkumulatoren). Ausgangsbasis sind die nach Ziffer 8 Absätze 1 und 2 mitgeteilten Mengen.
 3 Das BAFU beurteilt jährlich, ob das Ziel nach Absatz 1 erreicht werden kann.
 
-100
+98
 
 Chemikalien-Risikoreduktions-Verordnung
 
@@ -6528,7 +6420,7 @@ d.
 Die Kasse muss dem BAFU alle erforderlichen Auskünfte erteilen und
 Akteneinsicht gewähren.
 
-101
+99
 
 814.81
 
@@ -6592,7 +6484,7 @@ c.
 Information, insbesondere zur Förderung des Rücklaufs von Batterien und
 Akkumulatoren, wobei höchstens 15 Prozent der jährlichen Gebühreneinnahmen verwendet werden dürfen;
 
-102
+100
 
 Chemikalien-Risikoreduktions-Verordnung
 
@@ -6649,7 +6541,7 @@ Ausfuhr von Batterien und Akkumulatoren mitteilen.
 
 Gebühr bei der Einfuhr vereinbaren.
 
-103
+101
 
 814.81
 
@@ -6719,7 +6611,7 @@ Ziffer 7.3 Absatz 1 gemeldet worden sind.
 zum 30. April melden:
 92
 
-104
+102
 
 SR 814.610
 
@@ -6767,7 +6659,7 @@ b.
 von der vorgezogenen Entsorgungsgebühr gemäss Ziffer 7.1 Absatz 1
 befreit.
 
-105
+103
 
 814.81
 
@@ -6827,7 +6719,7 @@ des Zements überschreitet.
 93
 94
 
-106
+104
 
 Bereinigt gemäss Ziff. I 3 der V vom 15. Dez. 2006, in Kraft seit 1. März 2007
 (AS 2007 111).
@@ -6907,7 +6799,7 @@ b.
 
 die aufgebrachte Menge Cadmium nicht höher ist als für die bestimmungsgemässe Verwendung des Gegenstandes nötig.
 
-107
+105
 
 814.81
 
@@ -6975,7 +6867,7 @@ c.
 
 für Kapseln auf Flaschen, die Wein mit einem älteren Jahrgang als 1996 enthalten;
 
-108
+106
 
 Chemikalien-Risikoreduktions-Verordnung
 
@@ -7036,7 +6928,7 @@ des Rates vom 20. September 2005 (ABl. L 254 vom 30.9.2005, S. 69).
 ABl. L 42 vom 23.2.1970, S. 1, in der Fassung der Richtlinie 2001/56/EG (ABl. L 292
 vom 9.11.2001, S. 21).
 
-109
+107
 
 814.81
 
@@ -7097,7 +6989,7 @@ elektrische Glühlampen und Leuchten für Haushalte.
 98
 99
 
-110
+108
 
 ABl. L 37 vom 13.2.2003, S. 19, zuletzt geändert durch die Entscheidung 2006/310/EG
 der Kommission vom 21. April 2006 (ABl. L 115 vom 28.4.2006, S. 38).
@@ -7159,7 +7051,7 @@ Bedingungen enthalten.
 Elektronikgeräte, die nach Absatz 1 oder Ziffer 7 Absatz 5 in Verkehr gebracht
 werden dürfen.
 
-111
+109
 
 814.81
 
@@ -7194,13 +7086,13 @@ Bauteile enthalten, die nach den Absätzen 2 und 3 in Verkehr gebracht worden si
 sowie deren Ersatzteile, die in der Schweiz oder einem Mitgliedsstaat der Europäischen Union (EU) oder der Europäischen Freihandelsassoziation (EFTA) vor dem
 1. Juli 2006 erstmals in Verkehr gebracht worden sind.
 
-112
+110
 
 814.81
 
 Chemikalien-Risikoreduktions-Verordnung
 
-Anhang 2.17
+Anhang 2.17100
 (Art. 3)
 
 Holzwerkstoffe
@@ -7228,7 +7120,7 @@ Trockensubstanz
 
 Arsen (As)
 
-2
+25
 
 Blei (Pb)
 
@@ -7236,11 +7128,11 @@ Blei (Pb)
 
 Cadmium (Cd)
 
-2
+50
 
 Quecksilber (Hg)
 
-0,4
+25
 
 Benzo[a]pyren (CAS-Nr. 50-32-8)
 
@@ -7248,13 +7140,13 @@ Benzo[a]pyren (CAS-Nr. 50-32-8)
 
 Pentachlorphenol (PCP, CAS-Nr. 87-86-5)
 
-3
-
-Polychlorierte Biphenyle
-
 5
 
-113
+100
+
+Bereinigt gemäss Ziff. I der V vom 13. Febr. 2008 (AS 2008 561).
+
+111
 
 814.81
 
@@ -7286,4 +7178,4 @@ Herstellung aus technischen Gründen erforderlich oder für die bestimmungsgemä
 
 Die Verbote nach Ziffer 2 treten am 1. August 2006 in Kraft.
 
-114
+112

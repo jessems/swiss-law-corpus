@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordinanza del 18 maggio 2005 concernente la riduzione dei rischi nell'utilizzazione di determinate sostanze, preparati e oggetti particolarmente pericolosi (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici, ORRPChim)"
 short: "ORRPChim"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20080101-it-pdf-a.pdf"
+version: "2008-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20080301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20080301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ particolarmente pericolosi
 
 (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici,
 ORRPChim)
-del 18 maggio 2005 (Stato 1° gennaio 2008)
+del 18 maggio 2005 (Stato 1° marzo 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoverso 4, 19, 22 capoverso 2, 24, 38, 39 capoverso 2, 44
@@ -2947,7 +2947,8 @@ b.
 
 fosfati;
 
-Aggiornato dal n. I 3 dell’O del 15 dic. 2006, in vigore dal 1° mar. 2007 (RU 2007 111).
+Aggiornato dal n. I 3 dell’O del 15 dic. 2006 (RU 2007 111) e dal n. I dell'O del 13 feb. 2008
+(RU 2008 561).
 
 814.81
 
@@ -3080,19 +3081,19 @@ policarbossilati.
 uno dei seguenti valori percentuali:
 –
 
-inferiore al 5 per mille,
+inferiore al 5 per cento,
 
 –
 
-pari o superiore al 5 per mille, ma inferiore al 15 per mille,
+pari o superiore al 5 per cento, ma inferiore al 15 per cento,
 
 –
 
-pari o superiore al 15 per mille, ma inferiore al 30 per mille,
+pari o superiore al 15 per cento, ma inferiore al 30 per cento,
 
 –
 
-pari o superiore al 30 per mille.
+pari o superiore al 30 per cento.
 
 3 Indipendentemente dalla loro concentrazione e senza indicazioni sul loro contenuto
 
@@ -3131,9 +3132,9 @@ dati relativi agli ingredienti di cui al numero 5.
 per un impiego professionale o commerciale, le stesse indicazioni possono essere
 comunicate in un’altra forma appropriata (ad es. mediante schede tecniche dei dati o
 schede dei dati di sicurezza).
-7 L’etichetta deve essere scritta in almeno due lingue ufficiali, ben leggibile e dura-
+7 L’etichetta deve essere scritta in almeno una lingua ufficiale, essere ben leggibile e
 
-tura.
+duratura.
 
 57
 
@@ -3186,10 +3187,10 @@ c.
 
 tutti gli ingredienti in ordine decrescente in funzione del loro contenuto in
 peso, secondo la suddivisione seguente:
-– pari o superiore al 10 per mille,
-– pari o superiore all’1 per mille, ma inferiore al 10 per mille,
-– pari o superiore allo 0,1 per mille, ma inferiore all’1 per mille,
-– inferiore allo 0,1 per mille;
+– pari o superiore al 10 per cento,
+– pari o superiore all’1 per cento, ma inferiore al 10 per cento,
+– pari o superiore allo 0,1 per cento, ma inferiore all’1 per cento,
+– inferiore allo 0,1 per cento;
 
 d.
 
@@ -3378,7 +3379,8 @@ a.
 composti organici alogenati liquidi quali diclorometano (n. CAS 75-09-2),
 tricloroetilene (n. CAS 79-01-6), tetracloroetilene (n. CAS 127-18-4);
 
-Aggiornato dal n. I 3 dell’O del 15 dic. 2006, in vigore dal 1° mar. 2007 (RU 2007 111).
+Aggiornato dal n. I 3 dell’O del 15 dic. 2006 (RU 2007 111) e dal n. I dell'O del 13 feb. 2008
+(RU 2008 561).
 
 51
 
@@ -3517,24 +3519,24 @@ q.
 
 paradiclorobenzene (n. CAS 106-46-7).
 
-2 Il contenuto in massa degli ingredienti di cui al capoverso 1 deve essere espresso con
+2 Il contenuto in massa delle sostanze di cui al capoverso 1 deve essere espresso con
 
 uno dei seguenti valori percentuali:
 –
 
-inferiore al 5 per mille,
+inferiore al 5 per cento;
 
 –
 
-pari o superiore al 5 per mille, ma inferiore al 15 per mille,
+pari o superiore al 5 per cento, ma inferiore al 15 per cento;
 
 –
 
-pari o superiore al 15 per mille, ma inferiore al 30 per mille,
+pari o superiore al 15 per cento, ma inferiore al 30 per cento;
 
 –
 
-pari o superiore al 30 per mille.
+pari o superiore al 30 per cento.
 
 3 Indipendentemente dalla loro concentrazione e senza indicazioni sul loro contenuto
 
@@ -3581,9 +3583,9 @@ dell’11/3/2003, pag. 26).
 
 Protezione dell'equilibrio ecologico
 
-7 L’etichetta deve essere scritta in almeno due lingue ufficiali, ben leggibile e dura-
+7 L’etichetta deve essere scritta in almeno una lingua ufficiale, essere ben leggibile e
 
-tura.
+duratura.
 
 4
 
@@ -3622,10 +3624,10 @@ c.
 
 tutti gli ingredienti in ordine decrescente in funzione del loro contenuto in
 peso, secondo la suddivisione seguente:
-– pari o superiore al 10 per mille,
-– pari o superiore all’1 per mille, ma inferiore al 10 per mille,
-– pari o superiore allo 0,1 per mille, ma inferiore al’1 per mille,
-– inferiore allo 0,1 per mille;
+– pari o superiore al 10 per cento,
+– pari o superiore all’1 per cento, ma inferiore al 10 per cento,
+– pari o superiore allo 0,1 per cento, ma inferiore all’1 per cento,
+– inferiore allo 0,1 per cento;
 
 d.
 
@@ -4452,22 +4454,28 @@ Piombo (Pb)
 
 120
 
-Zinco (Zn)
-
-400**
-
 73
 74
 
-Aggiornato dall'all. dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6295).
+Aggiornato dall’all. dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6295).
 RS 916.171
 
 67
 
 814.81
-*
 
 Protezione dell'equilibrio ecologico
+
+Inquinante
+
+Valore limite in grammi per tonnellata di sostanza
+secca
+
+Zinco (Zn)
+
+400**
+
+*
 
 a partire da una quota superiore al 50 % di escrementi di suini rispetto
 alla sostanza secca 150 g/t TS
@@ -4571,109 +4579,6 @@ Il tenore di inquinanti nei concimi organo-minerali non deve superare i valori l
 cui al numero 2.2.1; se la quota di fosforo supera il 5 per cento si applica il valore
 limite per il cadmio di cui al numero 2.2.2.
 
-2.3
-
-Compiti dei detentori degli impianti di compostaggio e di
-fermentazione
-
-2.3.1
-
-Bollettino di consegna
-
-1 Al momento della fornitura di compost, digestato o acqua di processo, i detentori
-
-degli impianti di compostaggio e di fermentazione nei quali sono trattate annualmente
-più di 100 tonnellate di materiale compostabile o fermentabile devono consegnare
-agli acquirenti un bollettino di consegna con le indicazioni seguenti:
-a.
-
-la quantità fornita;
-
-b.
-
-il tenore di sostanza secca e di sostanza organica;
-
-c.
-
-il tenore di azoto totale;
-
-d.
-
-il tenore di fosforo, calcio, magnesio e potassio e la conduttività elettrica
-(indicata in millisiemens per centimetro);
-
-e.
-
-il tenore di inquinanti (valutazione globale);
-
-f.
-
-il dosaggio autorizzato per un fabbisogno medio.
-
-2 Se il compost o il digestato vengono forniti in sacchi, il peso e le altre indicazioni di
-
-cui al capoverso 1 lettere b–f devono figurare sui sacchi stessi. In tal caso, l’iscrizione
-sui sacchi funge da bollettino di consegna.
-
-2.3.2
-
-Registro degli acquirenti
-
-1 I detentori degli impianti di cui al numero 2.3.1 capoverso 1 devono tenere un
-registro degli acquirenti che annualmente ritirano più di 5 tonnellate di sostanza secca
-di compost, digestato o acqua di processo.
-
-69
-
-814.81
-
-Protezione dell'equilibrio ecologico
-
-2 Nel registro devono figurare almeno le seguenti indicazioni:
-
-a.
-
-la data della fornitura;
-
-b.
-
-il nome dell’acquirente;
-
-c.
-
-la quantità fornita;
-
-d.
-
-le altre indicazioni del bollettino di consegna.
-
-3 I detentori degli impianti devono conservare i registri per almeno 10 anni. Su
-
-domanda, devono metterli a disposizione dell’UFAG, dell’autorità cantonale e di terzi
-designati dall’UFAG.
-
-2.3.3
-
-Prove nel caso di fornitura di compost, digestato e acqua di
-processo
-
-I detentori di impianti secondo il numero 2.3.1 capoverso 1 possono fornire compost,
-digestato o acqua di processo ad acquirenti che non li impiegano sui propri campi o su
-campi in affitto soltanto se tali acquirenti possono dimostrare di possedere le conoscenze specifiche necessarie al loro impiego.
-
-2.3.4
-
-Obbligo di analisi
-
-1 I detentori di impianti secondo il numero 2.3.1 capoverso 1 devono far eseguire le
-
-analisi necessarie, conformemente alle istruzioni dell’UFAG, per accertare che i
-requisiti di cui al numero 2.2.1 capoversi 1 e 3 nonché all’articolo 21a OCon siano
-adempiuti.
-2 Essi provvedono affinché i risultati delle analisi vengano trasmessi immediatamente
-
-all’UFAG e all’autorità cantonale.
-
 3
 3.1
 
@@ -4681,8 +4586,6 @@ Utilizzazione
 Principi
 
 1 Chi impiega concimi deve tener conto:
-
-70
 
 a.
 
@@ -4701,10 +4604,6 @@ d.
 delle limitazioni imposte o concordate in base alla legislazione concernente la
 protezione delle acque, la protezione della natura e del paesaggio e la protezione dell’ambiente.
 
-Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
-
-814.81
-
 2 Chi dispone di concimi aziendali può impiegare concimi ottenuti dal riciclaggio e
 concimi minerali soltanto se il concime aziendale non è sufficiente o non è adatto a
 coprire il fabbisogno nutritivo delle piante.
@@ -4722,6 +4621,13 @@ Concimi azotati e concimi fluidi
 
 grado di assimilare l’azoto. Se tuttavia esigenze particolari della coltivazione richiedono una concimazione al di fuori di tali periodi, detti concimi possono essere
 sparsi, purché non pregiudichino la qualità delle acque.
+
+69
+
+814.81
+
+Protezione dell'equilibrio ecologico
+
 2 I concimi fluidi possono essere sparsi soltanto quando il suolo è in grado di riceverli
 
 e di assorbirli. Di conseguenza, non possono essere sparsi in particolare quando il
@@ -4756,12 +4662,6 @@ coltivati a foraggio ubicati in zone distanti o con infrastrutture viarie carent
 
 per il colaticcio; sono inoltre fatte salve le prescrizioni di cui al numero 3.3.
 
-71
-
-814.81
-
-Protezione dell'equilibrio ecologico
-
 3.3
 3.3.1
 
@@ -4769,6 +4669,8 @@ Divieti e deroghe
 Divieti
 
 1 I concimi non possono essere impiegati:
+
+70
 
 a.
 
@@ -4788,7 +4690,11 @@ d.
 nelle acque superficiali e in una striscia di tre metri di larghezza lungo le rive
 delle stesse;
 
+Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
+
 e.
+
+814.81
 
 nella zona S1 di protezione delle acque sotterranee (art. 29 cpv. 2
 dell’ordinanza del 28 ott. 199875 sulla protezione delle acque; OPAc); fa eccezione l’erba falciata non raccolta.
@@ -4823,16 +4729,6 @@ capoversi 1–4, l’utilizzazione di concimi nel bosco e in una striscia larga 
 lungo il suo margine può essere autorizzata (art. 4–6) al di fuori di zone di protezione
 delle acque sotterranee per:
 
-75
-
-72
-
-RS 814.201
-
-814.81
-
-Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
-
 a.
 
 l’utilizzazione di compost, di digestato solido e di concimi minerali:
@@ -4854,6 +4750,16 @@ Analisi effettuate dalle autorità
 1 L’UFAM esamina a intervalli dettati dalle conoscenze scientifiche il tenore di PAH,
 
 di diossine e di furani nel compost e nel digestato. Pubblica un riassunto dei risultati
+75
+
+RS 814.201
+
+71
+
+814.81
+
+Protezione dell'equilibrio ecologico
+
 analizzati dopo averli comunicati all’autorità cantonale, all’UFAG e ai detentori degli
 impianti esaminati.
 2 Le autorità cantonali accertano le cause del superamento dei valori indicativi di cui
@@ -4873,8 +4779,6 @@ Fornitura
 
 sempre che:
 a.
-
-b.
 
 il loro tenore di inquinanti non superi i seguenti valori limite:
 Inquinante
@@ -4905,13 +4809,11 @@ Composti organici alogenati adsorbibili
 2000
 500 (valore indicativo)
 
+b.
+
 non vengano aggiunti prodotti fitosanitari o prodotti che influiscono sui processi biologici del suolo; e
-73
 
-814.81
 c.
-
-Protezione dell'equilibrio ecologico
 
 gli acquirenti provino che possono impiegare i fanghi di depurazione conformemente alle prescrizioni.
 
@@ -4922,7 +4824,13 @@ indicato il tenore di azoto ammoniacale.
 3 I detentori di impianti centrali di depurazione delle acque di scarico devono, conformemente alle istruzioni dell’UFAG, eseguire analisi per garantire che i requisiti di
 cui al capoverso 1 lettere a e b siano adempiuti. Essi devono trasmettere immediatamente i risultati delle analisi all’UFAG e all’autorità cantonale.
 
+72
+
+Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
+
 5.2
+
+814.81
 
 Impiego
 
@@ -4955,8 +4863,6 @@ Compiti e competenze dell’UFAG
 1 L’UFAG può autorizzare per un periodo limitato la fornitura di fanghi di depurazione i cui valori limite superano al massimo del 100 per cento i valori limite di cui al
 numero 5.1 capoverso 1 lettera a se:
 
-74
-
 a.
 
 i valori limite vengono superati in via eccezionale o per un periodo massimo
@@ -4966,10 +4872,6 @@ b.
 
 l’autorità cantonale presenta un’apposita domanda e provvede alle necessarie
 misure di risanamento nel comprensorio dell’impianto in questione.
-
-Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
-
-814.81
 
 2 Se l’UFAG accorda un’autorizzazione secondo il capoverso 1, riduce la quantità che
 
@@ -4986,16 +4888,22 @@ se ciò può arrecare pregiudizio al suolo o alle colture.
 lettera c OCon possono in ogni momento prelevare campioni presso gli impianti
 centrali di depurazione delle acque di scarico e sul luogo d’impiego dei fanghi di
 depurazione.
-5 Per il rimanente, i compiti e le competenze dell’UFAG sono retti dall’articolo 30a
 
-OCon.
-
-75
+73
 
 814.81
 
 Protezione dell'equilibrio ecologico
 
+5 Per il rimanente, i compiti e le competenze dell’UFAG sono retti dall’articolo 30a
+
+OCon.
+
+74
+
+Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
+
+814.81
 Allegato 2.7
 (art. 3)
 
@@ -5057,13 +4965,13 @@ L’UFAM può autorizzare singoli utilizzatori a impiegare sostanze attive diver
 quelle elencate al numero 2 per verificarne l’idoneità. La validità dell’autorizzazione
 deve essere limitata ad un massimo di tre mesi, con possibilità di proroga.
 
-76
+75
 
-Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
+814.81
 
 3.3
 
-814.81
+Protezione dell'equilibrio ecologico
 
 Impiego per la manutenzione invernale delle strade ad
 opera dei servizi pubblici
@@ -5089,12 +4997,11 @@ luoghi esposti.
 stabiliti i periodi, i luoghi e le modalità di impiego dei prodotti disgelanti oppure di
 altre procedure contro superfici ghiacciate e neve gelata.
 
-77
+76
+
+Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
 
 814.81
-
-Protezione dell'equilibrio ecologico
-
 Allegato 2.876
 (art. 3)
 
@@ -5146,8 +5053,6 @@ oggetti trattati con pitture o lacche secondo la lettera a.
 
 76
 
-78
-
 a.
 
 l’importazione di pitture e lacche per il trattamento di oggetti esportati nella
@@ -5163,9 +5068,11 @@ l’immissione sul mercato di pitture e lacche per il trattamento degli oggetti
 menzionati al capoverso 3.
 Aggiornato dal n. I 3 dell’O del 15 dic. 2006, in vigore dal 1° mar. 2007 (RU 2007 111).
 
-Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
+77
 
 814.81
+
+Protezione dell'equilibrio ecologico
 
 3 Fatto salvo l’allegato 2.16 numeri 5, 6 e 7 capoversi 2–5, il divieto non si applica
 neppure per l’immissione sul mercato di veicoli, di apparecchi elettrici ed elettronici
@@ -5180,12 +5087,11 @@ Disposizioni transitorie
 possono essere immessi sul mercato dal fabbricante ancora fino al 31 luglio 2006.
 2 e 3 ...
 
-79
+78
+
+Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
 
 814.81
-
-Protezione dell'equilibrio ecologico
-
 Allegato 2.977
 (art. 3)
 
@@ -5244,13 +5150,13 @@ capoverso 1 lettere d ed e si fondano sulla direttiva 76/769/CEE del Consiglio c
 
 77
 
-80
-
 Aggiornato dal n. I 3 dell’O del 15 dic. 2006, in vigore dal 1° mar. 2007 (RU 2007 111).
 
-Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
+79
 
 814.81
+
+Protezione dell'equilibrio ecologico
 
 strative degli Stati membri relative alle restrizioni in materia di immissione sul
 mercato e di uso di talune sostanze e preparati pericolosi78.
@@ -5315,14 +5221,14 @@ un’altra indicazione scritta equivalente.
 
 78
 
+80
+
 GU L 262 del 27/9/1976, p. 201, modificata da ultimo dalla direttiva 2005/90/CE
 (GU L 33 del 4/2/2006, p. 28).
 
-81
+Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
 
 814.81
-
-Protezione dell'equilibrio ecologico
 
 2 L’etichetta deve essere scritta in almeno due lingue ufficiali, ben leggibile e dura-
 
@@ -5381,11 +5287,12 @@ di pneumatici a partire dal 1° gennaio 2010.
 mercato di pneumatici e battistrada per la rigenerazione fabbricati prima del
 1° gennaio 2010.
 
-82
-
-Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
+81
 
 814.81
+
+Protezione dell'equilibrio ecologico
+
 Allegato 2.1079
 (art. 3)
 
@@ -5437,6 +5344,8 @@ stabili nell’aria:
 
 79
 
+82
+
 a.
 
 apparecchi frigoriferi e congelatori per uso domestico;
@@ -5455,13 +5364,11 @@ impianti di climatizzazione impiegati nei veicoli a motore.
 
 Aggiornato dal n. I 3 dell’O del 15 dic. 2006, in vigore dal 1° mar. 2007 (RU 2007 111).
 
-83
-
-814.81
+Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
 
 2.2
 
-Protezione dell'equilibrio ecologico
+814.81
 
 Deroghe
 
@@ -5519,14 +5426,14 @@ prodotti refrigeranti.
 
 strato di ozono o stabili nell’aria possono essere fornite soltanto in contenitori riutilizzabili.
 
-84
+83
 
-Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
+814.81
 
 3
 3.1
 
-814.81
+Protezione dell'equilibrio ecologico
 
 Impiego
 Obbligo di diligenza
@@ -5583,6 +5490,8 @@ evitare emissioni.
 
 3 L’autorità che concede l’autorizzazione è:
 
+84
+
 a.
 
 l’autorità competente del Cantone; oppure
@@ -5594,13 +5503,11 @@ per la gestione di edifici o impianti la cui autorizzazione è di competenza del
 Confederazione; la partecipazione dell’UFAM e dei Cantoni è disciplinata
 dall’articolo 41 capoversi 2 e 4 della LPAmb.
 
-85
-
-814.81
-
-Protezione dell'equilibrio ecologico
+Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
 
 3.4
+
+814.81
 
 Controllo della tenuta stagna
 
@@ -5677,11 +5584,11 @@ Obbligo di notifica
 
 refrigeranti che impoveriscono lo strato di ozono o sono stabili nell’aria deve notificarlo all’autorità cantonale o federale competente secondo il numero 3.3 capoverso 3.
 
-86
-
-Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
+85
 
 814.81
+
+Protezione dell'equilibrio ecologico
 
 2 Nella notifica devono figurare le seguenti indicazioni:
 
@@ -5751,12 +5658,11 @@ domestico, deumidificatori e climatizzatori fabbricati prima del 1° gennaio 200
 nentemente chiuso negli edifici abitativi, l’obbligo di autorizzazione secondo il
 numero 3.3 entra in vigore il 1° gennaio 2009.
 
-87
+86
+
+Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
 
 814.81
-
-Protezione dell'equilibrio ecologico
-
 Allegato 2.11
 (art. 3)
 
@@ -5791,9 +5697,6 @@ impianti contenenti tali prodotti estinguenti sono vietate.
 Deroghe
 
 I divieti di cui al numero 2.1 non si applicano:
-
-88
-
 a.
 
 alla fornitura a scopo di riciclaggio;
@@ -5817,11 +5720,13 @@ senza l’impiego di prodotti estinguenti che impoveriscono lo strato di ozono o
 che sono stabili nell’aria; in altri casi analoghi l’UFAM può concedere
 deroghe temporanee ai detentori di singoli oggetti.
 
-Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
+87
+
+814.81
 
 3
 
-814.81
+Protezione dell'equilibrio ecologico
 
 Esportazione
 
@@ -5863,6 +5768,9 @@ Informazione dell’UFAM
 I detentori di apparecchi che contengono più di 8 kg di prodotti estinguenti che
 impoveriscono lo strato di ozono o sono stabili nell’aria o di impianti stazionari che
 contengono tali prodotti devono comunicare all’UFAM:
+
+88
+
 a.
 
 il tipo e l’ubicazione degli apparecchi e degli impianti;
@@ -5884,13 +5792,11 @@ e.
 in caso di messa fuori esercizio degli apparecchi o degli impianti: la data della
 messa fuori esercizio e il destinatario del prodotto estinguente.
 
-89
-
-814.81
+Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
 
 6.2
 
-Protezione dell'equilibrio ecologico
+814.81
 
 Manutenzione
 
@@ -5956,11 +5862,12 @@ tipo di trattamento.
 impoveriscono lo strato di ozono deve comunicare all’UFAM la quantità esportata e
 fornirgli la conferma di cui al numero 3 capoverso 1.
 
-90
-
-Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
+89
 
 814.81
+
+Protezione dell'equilibrio ecologico
+
 Allegato 2.12
 (art. 3)
 
@@ -6031,20 +5938,20 @@ seguenti frasi R:
 
 80
 
+90
+
 R 23,
 
 RS 813.11
 
-91
-
-814.81
-
-Protezione dell'equilibrio ecologico
+Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
 
 2.
 3.
 4.
 5.
+
+814.81
 
 R 26,
 R 34,
@@ -6102,8 +6009,6 @@ quelli menzionati nei capoversi 1 e 2 se:
 
 81
 
-92
-
 a.
 
 secondo lo stato della tecnica non esiste un prodotto alternativo;
@@ -6124,11 +6029,13 @@ all. possono essere ordinati contro pagamento presso l’Organo di notifica per 
 prodotti chimici, 3003 Berna, possono essere visionati gratuitamente oppure consultati al
 seguente sito Internet:www. cheminfo.ch
 
-Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
+91
+
+814.81
 
 4
 
-814.81
+Protezione dell'equilibrio ecologico
 
 Etichettatura particolare
 
@@ -6160,6 +6067,9 @@ Raccomandazioni
 
 L’UFAM emana raccomandazioni sullo stato della tecnica all’attenzione delle
 autorità esecutive:
+
+92
+
 a.
 
 per farmaci e dispositivi medici secondo il numero 3 capoverso 1: d’intesa
@@ -6171,12 +6081,9 @@ b.
 per confezioni spray secondo il numero 3 capoverso 2: dopo aver consultato le
 cerchie interessate.
 
-93
+Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
 
 814.81
-
-Protezione dell'equilibrio ecologico
-
 Allegato 2.13
 (art. 3)
 
@@ -6219,13 +6126,13 @@ dell’ordinanza del 16 dicembre 198582 contro l’inquinamento atmosferico.
 
 82
 
-94
-
 RS 814.318.142.1
+
+93
 
 814.81
 
-Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
+Protezione dell'equilibrio ecologico
 
 Allegato 2.14
 (art. 3)
@@ -6261,6 +6168,8 @@ Divieti
 sul mercato né importati per scopi privati.
 2 È inoltre vietato l’impiego di:
 
+94
+
 a.
 
 condensatori contenenti inquinanti con un peso complessivo superiore a 1 kg;
@@ -6269,11 +6178,9 @@ b.
 
 trasformatori contenenti inquinanti.
 
-95
-
 814.81
 
-Protezione dell'equilibrio ecologico
+Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
 
 Allegato 2.1583
 (art. 3)
@@ -6331,16 +6238,16 @@ con un contenuto in massa di mercurio superiore al 2 per cento.
 
 83
 
-96
-
 Aggiornato dal n. II 8 dell’all. 3 all’O del 22 giu. 2005 sul traffico dei rifiuti (RS 814.610) e
 dal n. I 3 dell’O del 15 dic. 2006, in vigore dal 1° mar. 2007 (RU 2007 111).
 
-Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
+95
+
+814.81
 
 2.2
 
-814.81
+Protezione dell'equilibrio ecologico
 
 Accumulatori al nichel-cadmio per veicoli elettrici
 
@@ -6380,6 +6287,8 @@ se:
 85
 86
 
+96
+
 a.
 
 è usuale o prevista una sostituzione da parte del commercio specializzato;
@@ -6399,14 +6308,12 @@ GU L 42 del 23/2/1970, pag. 1, nella versione della direttiva 2001/56/CE (GU L 2
 9/11/2001, pag. 21).
 GU L 78 del 26/3/1991, pag. 38.
 
-97
-
-814.81
+Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
 
 4
 4.1
 
-Protezione dell'equilibrio ecologico
+814.81
 
 Informazione
 Etichettatura particolare e istruzioni per l’uso
@@ -6463,18 +6370,18 @@ del loro smaltimento.
 88
 89
 
-98
-
 RS 232.11
 RS 0.232.112.3
 GU L 264 del 23 ott. 1993, pag. 51.
 
-Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
+97
+
+814.81
 
 5
 5.1
 
-814.81
+Protezione dell'equilibrio ecologico
 
 Obbligo di riconsegna e di ripresa
 Obbligo di riconsegna
@@ -6533,11 +6440,11 @@ deposito
 capoverso 1, il DATEC può ordinare ai fabbricanti e ai commercianti di riscuotere un
 deposito al momento della fornitura di piccoli accumulatori al nichel-cadmio.
 
-99
+98
+
+Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
 
 814.81
-
-Protezione dell'equilibrio ecologico
 
 2 Se ordina la riscossione di un deposito, il DATEC prescrive quanto segue:
 
@@ -6607,13 +6514,13 @@ un’organizzazione privata (organizzazione) incaricata dall’UFAM.
 
 Sono esentati dalla tassa le pile e gli accumulatori con un peso superiore a 5 kg.
 
-100
+99
 
-Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
+814.81
 
 7.2
 
-814.81
+Protezione dell'equilibrio ecologico
 
 Ammontare della tassa
 
@@ -6677,11 +6584,11 @@ numero 7.4 deve inoltrare a quest’ultima, al più tardi entro il 31 marzo dell
 seguente, una domanda motivata. L’organizzazione può stabilire le indicazioni che
 devono figurare nella domanda.
 
-101
+100
+
+Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
 
 814.81
-
-Protezione dell'equilibrio ecologico
 
 2 L’organizzazione elargisce finanziamenti a terzi soltanto se essi svolgono le attività
 
@@ -6746,14 +6653,12 @@ la quantità delle pile e degli accumulatori soggetti a tassa forniti nell’ann
 precedente, elencati secondo i criteri determinanti per stabilire l’ammontare
 della tassa, nonché il tasso di ripresa delle pile e degli accumulatori soggetti
 alla tassa.
-
-102
-
-Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
-
-d.
+101
 
 814.81
+d.
+
+Protezione dell'equilibrio ecologico
 
 un elenco dei tipi di impiego dei proventi della tassa con ammontare, scopo e
 beneficiari.
@@ -6819,13 +6724,13 @@ agli accumulatori al nichel-cadmio che vengono immessi sul mercato come pezzi di
 ricambio per veicoli elettrici secondo il capoverso 3.
 90
 
+102
+
 RS 814.610
 
-103
+Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
 
 814.81
-
-Protezione dell'equilibrio ecologico
 
 3 Il divieto di cui al numero 2.2 capoverso 2 non si applica per i veicoli elettrici che
 
@@ -6843,11 +6748,12 @@ b.
 essere esentati dalla tassa di smaltimento anticipata di cui al numero 7.1
 capoverso 1.
 
-104
-
-Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
+103
 
 814.81
+
+Protezione dell'equilibrio ecologico
+
 Allegato 2.1691
 (art. 3)
 
@@ -6888,9 +6794,6 @@ con la frase R 43 conformemente alle disposizioni dell’allegato 1 numero 2.1 O
 3 Per i cementi o i preparati contenenti cemento che contengono agenti riducenti è
 necessario indicare sull’imballaggio:
 
-91
-92
-
 a.
 
 la data d’imballaggio;
@@ -6901,14 +6804,17 @@ in quali condizioni e per quanto tempo possono essere stoccati senza che il
 tenore di cromo(VI) solubile superi lo 0,0002 per cento della massa anidra del
 cemento stesso.
 
+91
+92
+
+104
+
 Aggiornato dal n. I 3 dell’O del 15 dic. 2006, in vigore dal 1° mar. 2007 (RU 2007 111).
 RS 813.11
 
-105
+Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
 
 814.81
-
-Protezione dell'equilibrio ecologico
 
 4 Il numero 3 non si applica all’immissione sul mercato per impieghi secondo il
 
@@ -6984,14 +6890,13 @@ b.
 
 non viene applicato più cadmio di quello necessario per l’impiego al quale
 l’oggetto è destinato.
+105
 
-106
-
-Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
+814.81
 
 3
 
-814.81
+Protezione dell'equilibrio ecologico
 
 Cadmio in oggetti zincati
 
@@ -7054,12 +6959,13 @@ c.
 
 alle capsule su bottiglie che contengono vino di un’annata anteriore al 1996;
 
-107
+106
 
-814.81
+Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
+
 d.
 
-Protezione dell'equilibrio ecologico
+814.81
 
 agli imballaggi in materie plastiche contenenti cadmio che soddisfano le
 condizioni di cui all’allegato 2.9 numero 3 capoverso 1 lettera b.
@@ -7107,8 +7013,6 @@ cui all’allegato 2.15.
 94
 95
 
-108
-
 GU L 365 del 31/12/1994, pag. 10. I testi degli atti giuridici dell’UE citati nel presente all.
 possono essere ordinati contro pagamento o visionati gratuitamente presso l’Organo di
 notifica per i prodotti chimici, 3003 Berna, oppure consultati al sito Internet
@@ -7118,11 +7022,13 @@ Consiglio, del 20 set. 2005 (GU L 254 del 30/9/2005, p. 69).
 GU L 42 del 23/2/1970, pag. 1, nella versione della direttiva 2001/56/CE (GU L 292 del
 9/11/2001, pag. 21).
 
-Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
+107
+
+814.81
 
 5.3
 
-814.81
+Protezione dell'equilibrio ecologico
 
 Deroghe
 
@@ -7190,15 +7096,15 @@ componenti hanno un contenuto in massa di piombo o cromo(VI) superiore allo
 96
 97
 
+108
+
 GU L 37 del 13/2/2003, p. 19, modificata da ultimo dalla decisione 2006/310/CE della
 Commissione del 21 apr. 2006 (GU L 115 del 28.4.2006, p. 38).
 GU L 37 del 13/2/2003, pag. 24.
 
-109
+Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
 
 814.81
-
-Protezione dell'equilibrio ecologico
 
 0,1 per cento, oppure un contenuto in massa di cadmio superiore allo 0,01 per cento
 per ogni materiale omogeneo.
@@ -7265,11 +7171,11 @@ b.
 
 adempiono ai requisiti citati in questo allegato.
 
-110
-
-Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
+109
 
 814.81
+
+Protezione dell'equilibrio ecologico
 
 4 Il divieto di cui al numero 5.2 capoverso 2 non si applica per veicoli che contengono
 
@@ -7280,13 +7186,13 @@ ed elettronici e i loro pezzi di ricambio che sono stati immessi sul mercato per
 volta in Svizzera o in uno Stato dell’Unione europea (UE) o dell’Associazione
 europea di libero scambio (AELS) prima del 1° luglio 2006.
 
-111
+110
 
 814.81
 
-Protezione dell'equilibrio ecologico
+Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
 
-Allegato 2.17
+Allegato 2.1798
 (art. 3)
 
 Materiali legnosi
@@ -7319,14 +7225,12 @@ Cadmio (Cd)
 Mercurio (Hg)
 Benzo(a)pirene (n. CAS 50-32-8)
 Pentaclorofenolo (PCP, n. CAS 87-86-5)
-Bifenili policlorurati
 
-2
+25
 90
-2
-0,4
+50
+25
 0,5
-3
 5
 
 3
@@ -7340,6 +7244,9 @@ riesportati nella loro totalità.
 2 Su domanda motivata, l’UFAM può accordare, d’intesa con l’UFSP, una deroga ai
 
 divieti di cui al numero 2 se:
+
+98
+
 a.
 
 i superamenti dei valori limite non sono riconducibili alla materia prima
@@ -7351,22 +7258,18 @@ i materiali legnosi non contengono le sostanze elencate in quantità maggiori
 rispetto a quelle che, per ragioni tecniche, sono necessarie per la fabbricazione
 o servono per l’impiego previsto.
 
-112
+Aggiornato dal n. I dell'O del 13 feb. 2008 (RU 2008 561).
 
-Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
+111
+
+814.81
 
 4
 
-814.81
+Protezione dell'equilibrio ecologico
 
 Disposizione transitoria
 
 I divieti di cui al numero 2 entrano in vigore il 1° agosto 2006.
 
-113
-
-814.81
-
-114
-
-Protezione dell'equilibrio ecologico
+112
