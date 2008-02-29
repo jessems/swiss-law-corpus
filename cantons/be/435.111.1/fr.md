@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.111.1"
 title: "Direktionsverordnung über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "fr"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/114866/fr"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/114882/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21090"
 format: "pdf"
 ---
@@ -256,7 +256,8 @@ Evaluation des prestations
 2 Les notes semestrielles sont calculées à partir des différentes notes individuelles obtenues à l’écrit et à l’oral. La note 1 est attri
 
 et sans motif valable, ne sont pas exécutés ou rendus dans les délais impartis.
-3 Dans les branches n’ayant qu’une leçon deux notes doivent être attribuées et dans leçon hebdomadaire, au moins trois notes.
+
+3 Dans les branches n’ayant qu’une leçon hebdomadaire, au moins deux notes doivent être attribuées et dans celles ayant plus d
 
 4 En cas d’organisation particulière de l’enseignement, telle que l’enseignement sous forme de blocs, les dispositions s’appliquen
 
