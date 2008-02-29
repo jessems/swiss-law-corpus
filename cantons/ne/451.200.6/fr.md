@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "451.200.6"
 title: "Règlement transitoire des études et des examens du Conservatoire de musique neuchâtelois (classes professionnelles)"
 lang: "fr"
-version: "2007-09-18"
-source: "https://www.lexfind.ch/tolv/63413/fr"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/63414/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12083"
 format: "pdf"
 ---
@@ -17,6 +17,9 @@ décembre
 Règlement transitoire
 des études et des examens du Conservatoire de musique
 neuchâtelois (classes professionnelles)
+
+Etat au
+1er mars 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le Conservatoire de musique neuchâtelois, du 27 juin 20061);
@@ -265,17 +268,13 @@ CHAPITRE 4
 Dispositions finales
 Voies de recours
 
-Art. 19 1Les décisions prises par la direction ou par un jury d'examen en vertu
-du présent règlement peuvent faire l'objet d'un recours en deux exemplaires,
-dans les 20 jours, auprès du Département de l'éducation, de la culture et des
-sports (ci-après: le département).
-2
+Art. 194) Les décisions prises par la direction ou par un jury d'examen en
+vertu du présent règlement peuvent faire l'objet d'un recours au Département
+de l'éducation, de la culture et des sports. puis auprès du Tribunal
+administratif, conformément à la loi sur la procédure et la juridiction
+administratives (LPJA) du 27 juin 19795).
 
-Les décisions du département peuvent faire l'objet d'un recours en deux
-exemplaires, dans les 20 jours, auprès du Tribunal administratif, conformément
-à la loi sur la procédure et la juridiction administratives (LPJA) du 27 juin
-19794).
-Désincription
+Désinscription
 
 Art. 20
 
@@ -306,12 +305,14 @@ législation neuchâteloise.
 3
 
 Il abroge le règlement des études et des examens du Conservatoire
-neuchâtelois, du 26 juin 20035).
+neuchâtelois, du 26 juin 20036).
 
 4)
 5)
+6)
 
 4
 
+Teneur selon A du 18 février 2008 (FO 2008 N° 14)
 RSN 152.130
 FO 2003 N° 50
