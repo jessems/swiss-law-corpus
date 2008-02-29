@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "400.100.1"
 title: "Règlement concernant la formation d'auxiliaire en espace de vie enfantine aboutissant à l'obtention d'une attestation cantonale"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/188497/fr"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/188498/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32617"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ enfantine aboutissant à l'obtention d'une attestation
 cantonale
 
 Etat au
-24 mai 2006
+1er mars 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi cantonale sur la formation professionnelle, du 23 juin 19811);
@@ -169,21 +169,14 @@ TITRE IV
 Dispositions finales
 Recours
 
-Art. 13 1Les décisions prises en application du présent règlement peuvent
-faire l'objet d'un recours auprès de la commission d'école du Centre PierreCoullery qui les transmettra à sa commission de recours.
-2
-
-Le recours doit être signé et indiquer la décision attaquée, les motifs, les
-conclusions et les moyens de preuve éventuels. Il doit être adressé par écrit
-dans les vingt jours dès notification de la décision au président de la
-commission d'école.
-3
-
-Au surplus, la procédure de recours est régie par la législation cantonale.
+Art. 134) Les décisions prises en application du présent règlement peuvent
+faire l'objet d'un recours au Département de la santé et des affaires sociales,
+puis auprès du Tribunal administratif, conformément à la loi sur la procédure et
+la juridiction administratives (LPJA), du 27 juin 19795).
 
 Entrée en vigueur
 
-Art. 144) 1Le Département de la santé et des affaires sociales est chargé de
+Art. 146) 1Le Département de la santé et des affaires sociales est chargé de
 l'application du présent règlement qui entre en vigueur avec effet immédiat.
 2
 
@@ -191,7 +184,11 @@ Il fera l'objet d'un avis dans la Feuille officielle et sera inséré au Recueil
 législation neuchâteloise.
 
 4)
+5)
+6)
 
+Teneur selon A du 18 février 2008 (FO 2008 N° 14)
+RSN 152.130
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 3
