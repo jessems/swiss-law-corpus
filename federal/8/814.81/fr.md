@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordonnance du 18 mai 2005 sur la réduction des risques liés à l'utilisation de substances, de préparations et d'objets particulièrement dangereux (Ordonnance sur la réduction des risques liés aux produits chimiques, ORRChim)"
 short: "ORRChim"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20080101-fr-pdf-a.pdf"
+version: "2008-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20080301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20080301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ particulièrement dangereux
 
 (Ordonnance sur la réduction des risques liés aux produits chimiques,
 ORRChim)
-du 18 mai 2005 (Etat le 1er janvier 2008)
+du 18 mai 2005 (Etat le 1er mars 2008)
 
 Le Conseil fédéral suisse,
 vu les art. 2, al. 4, 19, 22, al. 2, 24, 38, 39, al. 2, 44, al. 2, 45, al. 2 et 5, et 46, al. 1,
@@ -2949,8 +2949,8 @@ a.
 
 des composés organiques halogénés liquides tels que le dichlorométhane
 (CAS no 75-09-2), le trichloréthylène (CAS no 79-01-6) et le tétrachloréthylène (CAS no 127-18-4);
-Mise à jour selon le ch. I 3 de l’O du 15 déc. 2006, en vigueur depuis le 1er mars 2007
-(RO 2007 111).
+Mise à jour selon le ch. I 3 de l’O du 15 déc. 2006 (RO 2007 111) et le ch. I de l'O
+du 13 fév. 2008 (RO 2008 561).
 
 814.81
 
@@ -3153,7 +3153,7 @@ Réduction des risques liés aux produits chimiques
 
 814.81
 
-7 Cette inscription doit être rédigée en deux langues officielles au moins, être bien
+7 Cette inscription doit être rédigée en une langue officielle au moins et être bien
 
 lisible et indélébile.
 
@@ -3394,8 +3394,8 @@ produits de nettoyage qui contiennent:
 
 52
 
-Mise à jour selon le ch. I 3 de l’O du 15 déc. 2006, en vigueur depuis le 1er mars 2007
-(RO 2007 111).
+Mise à jour selon le ch. I 3 de l’O du 15 déc. 2006 (RO 2007 111) et le ch. I de l'O
+du 13 fév. 2008 (RO 2008 561).
 
 814.81
 
@@ -3601,7 +3601,7 @@ ch. 5 peut être commandée.
 
 pour un usage professionnel ou commercial, les indications peuvent être transmises
 sous une autre forme appropriée (p. ex. fiches techniques, fiches techniques de sécurité).
-7 Cette inscription doit être rédigée en deux langues officielles au moins, être bien
+7 Cette inscription doit être rédigée en une langue officielle au moins et être bien
 
 lisible et indélébile.
 
@@ -3651,7 +3651,6 @@ RS 813.11
 55
 
 814.81
-
 d.
 
 Protection de l’équilibre écologique
@@ -4433,9 +4432,11 @@ fourrage. Ce terme ne s’applique pas aux terres assolées dont la récolte se 
 grains ou aux épis.
 
 2
-2.1
 
 Prescriptions spéciales concernant la remise
+
+2.1
+
 Remise d’engrais
 
 1 La remise d’engrais n’est autorisée que si les exigences de l’OEng et les exigences
@@ -4444,9 +4445,11 @@ détaillées au ch. 2.2 sont satisfaites.
 2 Il est interdit de remettre des boues d’épuration; le ch. 5 est réservé.
 
 2.2
-2.2.1
 
 Exigences concernant la qualité
+
+2.2.1
+
 Engrais organiques, engrais de recyclage et engrais
 de ferme
 
@@ -4469,10 +4472,18 @@ Cuivre (Cu)
 
 100*
 
+Nickel (Ni)
+
+30
+
+Mercure (Hg)
+
+1
+
 72
 73
 
-Mise à jour selon l'annexe de l'O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+Mise à jour selon l’annexe de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6295).
 RS 916.171
 
@@ -4486,16 +4497,11 @@ Polluant
 
 Valeur limite en grammes par tonne de matière sèche
 
-Nickel (Ni)
-
-30
-
-Mercure (Hg)
 Zinc (Zn)
-*
 
-1
 400**
+
+*
 
 à partir d’une teneur supérieure à 50 % de déjections de porcs,
 par rapport à la matière sèche 150 g/t MS
@@ -4552,9 +4558,14 @@ et benzo(g,h,i)pérylène.
 I-TEQ = Equivalents de toxicité internationaux
 
 4 Les dispositions de l’al. 1 ne s’appliquent pas aux engrais de ferme destinés à être
-
 utilisés dans l’exploitation de production, ni aux engrais provenant d’une exploitation pratiquant l’élevage d’animaux et qui sont remis directement aux utilisateurs
 finals. Les dispositions de l’art. 30a, al. 2, OEng, sont aussi réservées.
+
+2.2.2
+
+Engrais minéraux et produits tirés de matières animales
+
+La teneur en polluants des engrais minéraux et des produits tirés de matières animales ne doit pas dépasser les valeurs limites suivantes:
 
 70
 
@@ -4562,11 +4573,6 @@ finals. Les dispositions de l’art. 30a, al. 2, OEng, sont aussi réservées.
 
 Réduction des risques liés aux produits chimiques
 
-2.2.2
-
-Engrais minéraux et produits tirés de matières animales
-
-La teneur en polluants des engrais minéraux et des produits tirés de matières animales ne doit pas dépasser les valeurs limites suivantes:
 Polluant
 
 Valeur limite en grammes par tonne
@@ -4596,9 +4602,11 @@ limites fixées au ch. 2.2.1; cependant, avec une part en phosphore de plus de 5
 valeur limite du cadmium fixée au ch. 2.2.2 doit être appliquée.
 
 3
-3.1
 
 Emploi
+
+3.1
+
 Principes
 
 1 Toute personne qui épand des engrais doit prendre en considération:
@@ -4629,16 +4637,12 @@ pas ou ne conviennent pas pour couvrir les besoins des plantes en éléments nut
 
 3 L’apport en polluants dans les terres agricoles doit être évité autant que possible.
 
-71
-
-814.81
-
 3.2
-3.2.1
-
-Protection de l’équilibre écologique
 
 Restrictions
+
+3.2.1
+
 Engrais contenant de l’azote et engrais liquides
 
 1 L’épandage d’engrais contenant de l’azote n’est autorisé que pendant les périodes
@@ -4649,6 +4653,12 @@ engrais n’est autorisé que s’ils ne risquent pas de porter atteinte à la q
 
 ne doivent surtout pas être épandus lorsque le sol est saturé d’eau, gelé, couvert de
 neige ou desséché.
+
+71
+
+814.81
+
+Protection de l’équilibre écologique
 
 3.2.2
 
@@ -4679,14 +4689,14 @@ dont les voies d’accès sont difficilement carrossables, avec l’autorisation
 des fosses à purin; les prescriptions détaillées au ch. 3.3 sont réservées.
 
 3.3
-3.3.1
 
 Interdictions et exceptions
+
+3.3.1
+
 Interdictions
 
 1 Il est interdit d’épandre des engrais:
-
-72
 
 a.
 
@@ -4695,10 +4705,6 @@ dans des régions classées réserves naturelles en vertu de la législation fé
 b.
 
 dans les roselières et les marais auxquels ne s’appliquent pas déjà les réglementations au sens de la let. a;
-
-Réduction des risques liés aux produits chimiques
-
-814.81
 
 c.
 
@@ -4717,8 +4723,18 @@ l’ordonnance du 28 oct. 1998 sur la protection des eaux, OEaux74, à l’excep
 2 Il est interdit d’épandre des engrais de ferme liquides ou des engrais de recyclage
 
 liquides dans la zone S2 de protection des eaux souterraines (art. 29, al. 2, OEaux).
-3 Pour l’épandage d’engrais de ferme dans les aires d’alimentation Zu et Zo (art. 29,
 
+74
+
+72
+
+RS 814.21
+
+Réduction des risques liés aux produits chimiques
+
+814.81
+
+3 Pour l’épandage d’engrais de ferme dans les aires d’alimentation Zu et Zo (art. 29,
 al. 1, let. c et d, OEaux), les autorités cantonales fixent des restrictions allant au-delà
 de celles détaillées aux al. 1 et 2 si la protection des eaux l’exige.
 4 Il est interdit d’épandre des boues d’épuration; le ch. 5 est réservé.
@@ -4743,7 +4759,7 @@ ch. 3.3.1, al. 1 à 4, l’usage d’engrais en forêt et sur une bande de 3 m d
 de la zone boisée peut être autorisé en dehors des zones de protection des eaux
 souterraines (art. 4 à 6), pour:
 
-74
+4
 
 a.
 
@@ -4759,16 +4775,6 @@ b.
 l’épandage, sur les pâturages boisés, d’engrais de ferme, de compost et de
 digestats solides ainsi que d’engrais minéraux exempts d’azote.
 
-RS 814.21
-
-73
-
-814.81
-
-Protection de l’équilibre écologique
-
-4
-
 Analyses effectuées par les autorités
 
 1 L’OFEV effectue, à des intervalles appropriés, des analyses de compost et de
@@ -4781,10 +4787,18 @@ l’OFAG et aux détenteurs des installations examinées.
 ves au sens du ch. 2.2.1, al. 3, et veillent à ce que le compost et les digestats ne
 soient pas remis si leur épandage peut présenter un danger pour la fertilité du sol.
 
+73
+
+814.81
+
+Protection de l’équilibre écologique
+
 5
-5.1
 
 Dispositions transitoires concernant les boues d’épuration
+
+5.1
+
 Remise
 
 1 Il est encore autorisé jusqu’au 30 septembre 2006 de remettre des boues d’épura-
@@ -4841,13 +4855,7 @@ doit indiquer en outre la teneur en azote ammoniacal.
 aux instructions de l’OFAG, faire effectuer des analyses pour assurer que les exigences de l’al. 1, let. a et b, sont satisfaites. Ils doivent mettre sans délai les résultats
 de ces analyses à la disposition de l’OFAG et des autorités cantonales.
 
-74
-
-Réduction des risques liés aux produits chimiques
-
 5.2
-
-814.81
 
 Emploi
 
@@ -4861,7 +4869,13 @@ entreposer dans des fosses à purin.
 plantes en azote et en phosphore et ne doit en aucun cas dépasser 5 t par hectare en
 trois ans (matière sèche, sans tenir compte des ajouts).
 
+74
+
+Réduction des risques liés aux produits chimiques
+
 5.3
+
+814.81
 
 Prolongation du délai de transition
 
@@ -7204,7 +7218,7 @@ fois avant le 1er juillet 2006.
 
 Réduction des risques liés aux produits chimiques
 
-Annexe 2.17
+Annexe 2.1797
 (art. 3)
 
 Matériaux en bois
@@ -7228,35 +7242,36 @@ Il est interdit au fabricant de mettre sur le marché des matériaux en bois qui
 valeurs limites suivantes:
 Substance
 
-Valeur limite en milligrammes par kilogramme de matière sèche
+Valeur limite en milligrammes
+par kilogramme de matière sèche
 
 Arsenic (As)
 
-2
+25
 
 Benzo[a]pyrène (CAS no 50-32-8)
 
 0,5
 
-Biphényles polychlorés
-
-5
-
 Cadmium (Cd)
 
-2
+50
 
 Mercure (Hg)
 
-0,4
+25
 
 Pentachlorophénol (PCP, CAS no 87-86-5)
 
-3
+5
 
 Plomb (Pb)
 
 90
+
+97
+
+Mise à jour selon le ch. I de l'O du 13 fév. 2008 (RO 2008 561).
 
 113
 
