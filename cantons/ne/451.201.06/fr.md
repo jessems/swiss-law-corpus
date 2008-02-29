@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "451.201.06"
 title: "Règlement transitoire des études Bachelor du Conservatoire de musique neuchâtelois"
 lang: "fr"
-version: "2006-09-18"
-source: "https://www.lexfind.ch/tolv/63096/fr"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/63097/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12004"
 format: "pdf"
 ---
@@ -17,6 +17,9 @@ novembre
 Règlement transitoire
 des études Bachelor
 du Conservatoire de musique neuchâtelois
+
+Etat au
+1er mars 2008
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur le Conservatoire de musique neuchâtelois, du 27 juin 20061);
@@ -143,6 +146,8 @@ académique
 
 Art. 6
 
+1
+
 Le début de l’année académique est fixé au début de la semaine 38.
 
 2
@@ -152,12 +157,12 @@ commence au début de la semaine 38 et un semestre d’été qui commence au
 début de la semaine 8.
 
 3)
+
 4)
+
 5)
 
 2
-
-1
 
 Cette annexe n'est pas publiée. Il est possible de l'obtenir auprès du Conservatoire de
 musique neuchâtelois
@@ -510,22 +515,14 @@ La décision est communiquée à l’étudiant par écrit.
 
 CHAPITRE 6
 Dispositions finales
-Recours auprès du Art. 30 Les décisions prises par le directeur ou par un jury d'examen en vertu
-Département de
-du présent règlement peuvent faire l'objet d'un recours en deux exemplaires,
-l'éducation, de la
-dans les 20 jours, auprès du Département de l'éducation, de la culture et des
-culture et des
-sports.
-sports
-Recours au
-Tribunal
-administratif
+Recours
 
-Art. 31 Les décisions du Département de l'éducation, de la culture et des
-sports peuvent faire l'objet d'un recours en deux exemplaires, dans les 20
-jours, auprès du Tribunal administratif conformément à la loi sur la procédure
-et la juridiction administratives (LPJA), du 27 juin 19798).
+Art. 308) Les décisions prises par le directeur ou par un jury d'examen en
+vertu du présent règlement peuvent faire l'objet d'un recours au Département
+de l'éducation, de la culture et des sports, puis auprès du Tribunal
+administratif, conformément à la loi sur la procédure et la juridiction
+administratives (LPJA), du 27 juin 19799).
+Art. 3110)
 
 Désinscription
 
@@ -557,6 +554,10 @@ neuchâteloise.
 
 8)
 
+Teneur selon A du 18 février 2008 (FO 2008 N° 14)
 RSN 152.130
+10)
+Abrogé par A du 18 février 2008 (FO 2008 N° 14)
+9)
 
 7
