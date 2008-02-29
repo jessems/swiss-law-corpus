@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704"
 title: "Verordnung vom 25. Juni 1997 über die Aus-, Ein- und Durchfuhr zivil und militärisch verwendbarer Güter sowie besonderer militärischer Güter (Güterkontrollverordnung, GKV)"
 short: "GKV"
 lang: "de"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20070501-de-pdf-a.pdf"
+version: "2008-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20080301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20080301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die Aus-, Ein- und Durchfuhr zivil und militärisch
 verwendbarer Güter sowie besonderer militärischer Güter
 (Güterkontrollverordnung, GKV)
-vom 25. Juni 1997 (Stand am 1. Mai 2007)
+vom 25. Juni 1997 (Stand am 1. März 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 2, 11 und 22 Absatz 1 des Güterkontrollgesetzes
@@ -827,8 +827,8 @@ Anhänge 1–354
 
 Der Text der Anhänge 1–3 wird in der AS nicht veröffentlicht. Die Anhänge sind im
 Internet (www.seco.admin.ch [Aussenwirtschaft/Exportkontrollen/Industrieprodukte])
-abrufbar. Ein Separatdruck der Anhänge ist beim SECO, Ressort Exportkontrollen/Industrieprodukte erhältlich. Verbindlich ist die Fassung im Internet
-(siehe auch AS 2006 2747).
+abrufbar. Ein Separatdruck der Anhänge ist beim SECO, Ressort Exportkontrollen/
+Industrieprodukte erhältlich. Verbindlich ist die Fassung im Internet. Siehe AS 2008 569.
 
 Güterkontrollverordnung
 
