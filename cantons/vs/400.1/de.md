@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.1"
 title: "Gesetz über das öffentliche Unterrichtswesen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/97284/de"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/97286/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19129"
 format: "pdf"
 ---
@@ -657,12 +657,10 @@ den Klassen des Kindergartens und der Primarschule übertragen wird.
 Art. 74c7 Pädagogische Betreuung
 Die pädagogische Betreuung der Lehrpersonen, besonders der Junglehrpersonen, wird durch die Schuldirektion, die Inspektoren und besonders durch dafür
 ausgebildete Lehrpersonen in Zusammenarbeit mit der HPL sichergestellt.
-Art. 74d7 Ausbildung und Statut der Ausbildner
-Ausbildung und Statut der Lehrpersonen für die HPL werden durch die Sp ezialgesetzgebung geregelt.
 
 400.1
-- 17 -
-
+- 17 Art. 74d7 Ausbildung und Statut der Ausbildner
+Ausbildung und Statut der Lehrpersonen für die HPL werden durch die Sp ezialgesetzgebung geregelt.
 Art. 74e7,8 Verordnung
 Der Staatsrat erlässt Bestimmungen über besondere Massnahmen zur Aufnahme der Kandidaten an die HPL zur Betreuung der Lehrpersonen, besonders
 der Junglehrer, zur Schaffung von neuen Abteilungen oder spezieller Kurse.
@@ -701,54 +699,58 @@ genehmigten Bewilligung zu sein, verliert das Recht zur Ausübung seines Berufes
 
 400.1
 - 18 Art. 81
-
 Anstände
-
 Alle die Schule betreffenden Schwierigkeiten zwischen den Schülern, Eltern,
 Vormünden oder Drittpersonen und dem Lehrpersonal werden unter Vorbehalt
 des Einspruchs beim Schulinspektor von der Schulkommission entschieden.
 Schwierigkeiten zwischen dem Lehrpersonal oder den Eltern und der Ortsbehörde fallen in die Zuständigkeit des Schulinspektors. Der Einspruch beim
 Departement bleibt vorbehalten.
 Art. 82
-
 Reglement
-
 Das Reglement legt die übrigen Verpflichtungen und Befugnisse des Lehrpersonals der Primarschulen fest. Es ordnet die Frage der Unvereinbarkeiten.
 
 2. Abschnitt: Lehrpersonen für die Orientierungsund Mittelschulen
 A. Ausbildung
-Art. 837
-
-Orientierungsschulunterricht
-
-Anwärter für den Unterricht an Orientierungsschulen müssen Inhaber eines
-zum Unterricht berechtigten universitären Titels sein.
+Art. 837,11 Orientierungsschulunterricht
+1
+Die Lehrpersonen der Orientierungsschulen müssen im Besitz eines zum
+Unterricht berechtigten Titels sein, entsprechend den interkantonalen Normen
+(EDK-Normen).
+2
+Als solche werden Titel anerkannt, die folgendes einschliessen:
+a) ein zertifizierter universitärer Bachelor oder eine polytechnische Ausbildung in wenigstens einem Fach, das auf dieser Schulstufe unterrichtet wird
+und
+b) eine zertifizierte Berufsausbildung « Master in secondary education », erteilt von einer anerkannten Fachhochschule, welche die Unterrichtsfähigkeit
+in den Schulen der Sekundarstufe I bestätigt.
+3
 Das Departement kann andere Titel als gleichwertig anerkennen.
-Art. 847
-
-Mittelschulunterricht
-
-Anwärter für den Unterricht an Mittelschulen müssen Inhaber eines zum Unterricht berechtigten universitären Titels für die entsprechenden Fächer sein.
+4
+Die ernennende Behörde wacht darüber, dass der Titel der Lehrperson für
+Hauptfächer dem Fach / den Fächern entspricht, die sie unterrichtet.
+Art. 847,11 Mittelschulunterricht
+1
+Die Lehrpersonen der Mittelschulen müssen im Besitz eines zum Unterricht
+berechtigten Titels sein, entsprechend den interkantonalen Normen (EDKNormen) für diese Stufe.
+2
+Als solche werden Titel anerkannt, die folgendes einschliessen:
+a) ein « Master », der eine universitäre / polytechnische Ausbildung in dem zu
+unterrichtenden Fach attestiert und
+b) eine Berufsausbildung zum Unterrichten in den Mittelschulen, zertifiziert
+durch eine anerkannte tertiäre Schule.
+3
 Das Departement kann andere Titel als gleichwertig anerkennen.
-Art. 84a7
-
-Zusatzausbildung
-
+Art. 84a7 Zusatzausbildung
 Die Inhaber anderer universitärer Titel, die den Bestimmungen der Artikel 83
 und 84 im Bereich der psychopädagogischen, didaktischen und praktischen
 Ausbildung nicht entsprechen, müssen sich diese Zusatzausbildung nach den
 vom Departement festgelegten Bestimmungen und Anforderungen aneignen.
-Art. 84b7
 
-Pädagogische Betreuung
-
+400.1
+- 19 Art. 84b7 Pädagogische Betreuung
 Die pädagogische Betreuung der Lehrpersonen insbesondere Junglehrpersonen,
 wird durch die Schuldirektoren, Rektoren und Inspektoren sichergestellt.
 Art. 857
 Aufgehoben.
-
-400.1
-- 19 -
 
 B. Wahl der Lehrkräfte
 Art. 862
@@ -781,6 +783,9 @@ anzulegen.
 Das Departement organisiert das Amt und umschreibt seine verschiedenen
 Befugnisse.
 
+400.1
+- 20 -
+
 B. Besondere Ausbildungsgänge
 Art. 89a7 Hauswirtschaft, Werken, textiles und nichttextiles Werken
 Die Lehrpersonen für Hauswirtschaft, Werken, textiles und nichttextiles Werken und andere ähnliche Fächer müssen sich über eine gute Allgemeinbildung,
@@ -788,9 +793,7 @@ Die Lehrpersonen für Hauswirtschaft, Werken, textiles und nichttextiles Werken 
 Das Departement legt die verlangten Anforderungen fest.
 Diese Ausbildungsgänge können auch auf interkantonaler Basis organisiert
 werden.
-
-400.1
-- 20 Art. 89b7 Kunsterziehung
+Art. 89b7 Kunsterziehung
 Die Lehrpersonen für den Unterricht der kunstorientierten Fächer müssen sich
 über eine gute Allgemeinbildung, über eine psychopädagogische und berufsspezifische Ausbildung ausweisen, die sie an offiziellen Institutionen mit Unterrichtsermächtigung absolviert haben.
 Art. 89c7 Sporterziehung
@@ -800,9 +803,11 @@ Art. 89d7 Hilfs- und Sonderschulunterricht
 Die Lehrpersonen für den Hilfs- und Sonderschulunterricht müssen Inhaber
 der im Artikel 74 vorgesehenen Grundausbildung sein, deren Natur und Inhalt
 vom Departement festgelegt werden.
-Art. 89e7 Besondere Fälle
-Das Departement befindet über die im Gesetz nicht geregelten Fälle; der
-Staatsrat erlässt gegebenenfalls Ausführungsbestimmungen.
+Art. 89e7,11 Titel für besondere Ausbildungsgänge
+Die Verordnung des Staatsrates präzisiert pro Unterrichtseinheit, pro Schule
+und pro Fach die erforderlichen Titel, um besondere Fächer, wie sie in den
+Artikeln 89a bis 89c dieses Gesetzes vorgesehen sind, sowie visuelle Kunst,
+Informatik und Musik unterrichten zu können.
 
 C. Fort- und Weiterbildung der Lehrpersonen
 Art. 907 Definition
@@ -816,66 +821,50 @@ Art. 90b7 Formen
 Die Fortbildung muss in erster Linie eine persönliche Aufgabe sein.
 Sie ist zudem institutionalisiert und dementsprechend organisiert und strukturiert. Das Erziehungsdepartement kann zum Zweck der Fortbildung Kurse,
 Konferenzen und Seminarien organisieren. Es legt die Bedingungen fest, regelt
-den Kursbesuch und kann bestimmte Tätigkeiten für obligatorisch erklären.
+
+400.1
+- 21 den Kursbesuch und kann bestimmte Tätigkeiten für obligatorisch erklären.
 Inner- und ausserhalb des Kantons organisierte Fortbildungstätigkeiten können
 unterstützt werden.
 Der Staatsrat legt die Bestimmungen über Bildungsurlaube fest.
 Art. 90c7 Verantwortung
 Der Staatsrat überträgt der HPL die Verantwortung für die Fort- und Weiterbildung.
 
-400.1
-- 21 -
-
 D. Besoldung
 Art. 915
-
 1. Personal der Primar- und der Sekundarschulen
-
 Die Höhe der Besoldung und der Bezahlungsmodus für die Lehrpersonen der
 Primar- und Sekundarschulen werden durch das Gesetz festgesetzt. Artikel 54
 bleibt vorbehalten.
 Art. 92
-
 Reglementarische Bestimmungen
-
 Das Reglement bestimmt, wie die Gehälter ausbezahlt werden sollen. Es regelt
 die Verteilung der Kosten regionaler Schulen zwischen den daran interessierten
 Gemeinden.
 Art. 935
-
 Personal der kantonalen Bildungsanstalten
-
 Die Gehälter des Lehrpersonals der Kollegien und der andern kantonalen Bildungsanstalten werden durch das Gesetz festgesetzt. Die mit der geistlichen
 Obrigkeit oder Ordensgesellschaften abgeschlossenen Verträge bleiben vorbehalten.
 Das Departement ist mit dem Vollzug des vorliegenden Gesetzes beauftragt.
 Art. 94
-
 Beitrag der Gemeinden
-
 Die Gemeinden, die Sitz eines Kollegiums oder einer andern kantonalen Bildungsanstalt sind, können zur Leistung eines Beitrages an die Betriebskosten
 herangezogen werden.
 Dieser Beitrag wird vom Grossen Rate festgesetzt.
 
 E. Ruhegehaltskasse
-Art. 9510
-
-Lehrpersonal der Primar- und der Sekundarschulen
-
+Art. 9510 Lehrpersonal der Primar- und der Sekundarschulen
 Unter Vorbehalt der gesetzlichen Spezialbestimmungen ist das Lehrpersonal
 der Primar- und Orientierungsschulen gegen die wirtschaftlichen Folgen von
 Alter, Invalidität und Tod bei der Ruhegehalts- und Vorsorgekasse des Lehrpersonals des Kantons Wallis versichert.
 Absatz 2: aufgehoben
-Art. 9610
-
-Lehrpersonal der kantonalen Bildungsanstalten
-
+Art. 9610 Lehrpersonal der kantonalen Bildungsanstalten
 Das Lehrpersonal der Kollegien und anderen kantonalen Bildungsanstalten ist
 der Vorsorgekasse für das Personal des Staates Wallis angeschlossen.
-Art. 9710
-Aufgehoben
 
 400.1
-- 22 -
+- 22 Art. 9710
+Aufgehoben
 
 F. Disziplinarstrafen
 Art. 98
@@ -910,11 +899,11 @@ Die Ausführungsbestimmungen betreffend die Zusammensetzung der kommunalen oder 
 Grossen Rat genehmigten Reglement des Staatsrates festgelegt.
 Art. 1002 Aufgaben der Schulkommission
 Die Schulkommission wacht über die Anwendung der gesetzlichen Bestimmungen und der Weisungen des Departements und der Schulinspektoren sowie
-der zuständigen Gemeinde- und Regionalbehörden.
-Sie hat namentlich folgende Aufgaben und Befugnisse:
 
 400.1
-- 23 a) sie gibt für die Anstellung und Entlassung des Lehrpersonals, für die Verhängung von Disziplinarmassnahmen und für die Erstellung des Schul- und
+- 23 der zuständigen Gemeinde- und Regionalbehörden.
+Sie hat namentlich folgende Aufgaben und Befugnisse:
+a) sie gibt für die Anstellung und Entlassung des Lehrpersonals, für die Verhängung von Disziplinarmassnahmen und für die Erstellung des Schul- und
 Ferienplans ihre Vormeinung ab;
 b) sie überwacht namentlich durch Besuche die Tätigkeiten in der Schule und
 die Schulführung; sie unterstützt den Lehrer in der Erfüllung seiner Aufgaben;
@@ -947,30 +936,20 @@ Art. 1052 Organisation der Schulinspektion
 Der Staatsrat ernennt nach öffentlicher Ausschreibung die Schulinspektoren
 und die Fachinspektoren der Orientierungsschule, die mit der Kontrolle eines
 oder mehrerer Fächer beauftragt sind. Er legt den Inspektionskreis bzw. den
-Tätigkeitsbereich der Inspektoren fest.
-Das Reglement bestimmt namentlich die erforderliche Ausbildung, die Koordi-
 
 400.1
-- 24 nation der Funktionen und die verschiedenen Zuständigkeiten und Aufgaben.
+- 24 Tätigkeitsbereich der Inspektoren fest.
+Das Reglement bestimmt namentlich die erforderliche Ausbildung, die Koordination der Funktionen und die verschiedenen Zuständigkeiten und Aufgaben.
 Der Schulinspektor behält in der Regel einen Teil seiner Unterrichtsstunden.
-Art. 106
-
-Anstände
-
+Art. 106 Anstände
 Anstände, die den Schulinspektor betreffen, werden vom Departement entschieden. Der Einspruch beim Staatsrat bleibt vorbehalten.
 
 C. Kantonale Kommissionen für das Unterrichtswesen
-Art. 107
-
-Zusammensetzung - Wahl
-
+Art. 107 Zusammensetzung - Wahl
 Es besteht eine kantonale Kommission für den Primar- und eine solche für den
 Sekundar- und Mittelschulunterricht.
 Diese Kommissionen werden vom Staatsrat ernannt.
-Art. 108
-
-Pflichten und Organisation
-
+Art. 108 Pflichten und Organisation
 Die kantonalen Kommissionen beraten das Departement bei der Ausarbeitung
 der Programme und der Auswahl der Lehrbücher für die Primar-, Sekundarund Mittelschulen.
 Die Mitglieder der Kommission gehören den Prüfungsausschüssen an.
@@ -1272,7 +1251,11 @@ GS/VS 1997, 45
 10
 Änderung vom 12. Oktober 2006: a.: Art
 97; n.W.: Art. 95, 97, 130
-Abl. Nr. 43/2006
+GS/VS 2007, 54
+11
+Änderung vom 14. Februar 2008: n.W.: Art.
+83, 84, 89e
+Abl. Nr. 10/2008
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
 In Kraft
@@ -1292,3 +1275,4 @@ In Kraft
 1.7.1997
 1.7.1997
 1.1.2007
+1.3.2008
