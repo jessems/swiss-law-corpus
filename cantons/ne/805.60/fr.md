@@ -1,0 +1,159 @@
+---
+jurisdiction: "NE"
+number: "805.60"
+title: "Règlement d'exécution de la législation fédérale sur la protection contre les substances et les préparations dangereuses"
+lang: "fr"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/63505/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/12106"
+format: "pdf"
+---
+
+805.60
+18
+février
+2008
+
+Règlement d'exécution
+de la législation fédérale sur la protection contre
+les substances et les préparations dangereuses (RChim)
+
+Le Conseil d'Etat de la République et Canton de Neuchâtel,
+vu la loi fédérale sur la protection contre les substances et les préparations
+dangereuses (loi sur les produits chimiques, LChim), du 15 décembre 20001),
+et ses ordonnances d’application, notamment l’ordonnance sur les produites
+chimiques (OChim), du 18 mai 20052), et l’ordonnance concernant la mise sur
+le marché et l’utilisation des produits biocides (OPBio), du 18 mai 20053);
+vu la loi fédérale sur la protection de l’environnement (LPE), du 7 octobre
+19834), et ses ordonnances d’application, notamment l’ordonnance sur la
+réduction des risques liés à l’utilisation de substances, de préparations et
+d’objets particulièrement dangereux (ORRChim), du 18 mai 20055);
+vu la loi fédérale sur l’agriculture (LAgr), du 29 avril 19986), et ses ordonnances
+d’application, notamment l’ordonnance sur la mise en circulation des produits
+phytosanitaires (OPPh), du 18 mai 20057);
+vu l’article 8, alinéa 3, de la loi sur l’organisation du Conseil d’Etat et de
+l’administration cantonale (LCE), du 22 mars 19838);
+sur la proposition des conseillers d'Etat, chefs, respectivement, du
+Département de la gestion du territoire et du Département de l’économie,
+arrête:
+
+But
+
+Article premier Le présent règlement a pour but de désigner les autorités
+cantonales compétentes pour l’exécution de la législation fédérale sur la
+protection contre les substances et les préparations dangereuses (ci-après:
+législation fédérale sur les produits chimiques).
+
+Autorités
+compétentes:
+1. DGT
+
+Art. 2 1Sauf disposition contraire, le Département de la gestion du territoire
+(DGT) est le département chargé de l’exécution de la législation fédérale sur
+les produits chimiques.
+2
+
+Il agit par son service de la protection de l’environnement (SCPE).
+
+3
+
+Pour le contrôle des dispositions relatives à l’application des produits
+phytosanitaires et d’engrais en forêt, ainsi que des produits pour la
+conservation du bois, il agit par son service de la faune, des forêts et de la
+nature (SFFN), section des forêts.
+
+FO 2008 No 14
+1)
+RS 813.1
+2)
+RS 813.11
+3)
+RS 813.12
+4)
+RS 814.01
+5)
+RS 814.81
+6)
+RS 910.1
+7)
+RS 916.161
+8)
+RSN 152.100
+
+1
+
+805.60
+4
+
+Le DGT fixe, par voie de directives, pour les routes, les chemins et les places
+du domaine public, cantonal ou communal, les conditions et les modalités de
+l’emploi de produits à dégeler ou du recours à d’autres procédés pour lutter
+contre le verglas et la neige glissante.
+2. DEC
+
+Art. 3 Le Département de l’économie (DEC) est compétent:
+a) par l’office phytosanitaire (OPHY) de son service de l’agriculture (SAGR),
+pour le contrôle des dispositions relatives à l’application des produits
+phytosanitaires en agriculture et horticulture productive;
+b) par son service de l’inspection et de la santé au travail (SIST), pour le
+contrôle des dispositions relatives à la sécurité et à la santé des travailleurs
+découlant de la législation fédérale sur le travail dans l’industrie, l’artisanat
+et le commerce, d’une part, sur l’assurance-accident, d’autre part, dans les
+entreprises et les établissements d’enseignement lors de l’utilisation de
+substances ou préparations.
+
+Coordination
+
+Art. 4 1Le SCPE est l’organe cantonal de coordination, y compris dans les
+rapports entre le canton et la Confédération.
+2
+
+Les autorités d’exécution échangent toute information nécessaire à
+l’accomplissement de leurs tâches et collaborent afin de garantir une exécution
+optimale du présent règlement.
+3
+
+Le DGT et le DEC peuvent émettre des directives.
+
+Emoluments
+
+Art. 5 1Les autorisations, les mesures de contrôle et les prestations spéciales
+découlant de la législation fédérale sur les produits chimiques et du présent
+règlement donnent lieu à la perception d’émoluments d’un montant compris
+entre 10 et 500 francs.
+2
+
+Le montant de l’émolument est calculé en fonction du temps consacré et de
+l’importance du dossier.
+3
+
+Le montant de l’émolument peut être augmenté jusqu’au double lorsque
+l’intervention de l’autorité se heurte à des difficultés considérables ou nécessite
+un travail particulièrement important.
+Recours
+
+Art. 6 Les décisions des services et offices peuvent faire l’objet d’un recours
+hiérarchique au département et les décisions de ce dernier au Tribunal
+administratif conformément à la loi sur l’organisation du Conseil d’Etat et de
+l’administration cantonale (LCE), du 22 mars 1983, et à la loi sur la procédure
+et la juridiction administratives (LPJA), du 27 juin 19799).
+
+Entrée en vigueur
+et publication
+
+Art. 7
+
+1
+
+Le présent règlement entre en vigueur le 1er mars 2008.
+
+2
+
+Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la
+législation neuchâteloise.
+
+9)
+
+2
+
+RSN 152.130
