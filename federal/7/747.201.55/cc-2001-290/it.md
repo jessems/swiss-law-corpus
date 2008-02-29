@@ -5,303 +5,154 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/290"
 title: "Ordinanza del DATEC del 2 luglio 2001 concernente gli emolumenti del Servizio d'omologazione di natanti (OEmSON)"
 short: "OEmSON"
 lang: "it"
-version: "2001-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/290/20010716/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-290-20010716-it-pdf-a.pdf"
-format: "pdf"
+version: "2008-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/290/20080301/it/xml/fedlex-data-admin-ch-eli-cc-2001-290-20080301-it-xml-2.xml"
+format: "akn"
 ---
 
 747.201.55
-Ordinanza
-concernente gli emolumenti del Servizio d’omologazione
-di natanti
-del 2 luglio 2001 (Stato 14 agosto 2001)
 
-Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia
-e delle comunicazioni,
-visto l’articolo 11 capoverso 1 dell’ordinanza del 23 gennaio 19851 sull’esame del
-tipo dei natanti,
+Ordinanza del DATEC<br>concernente gli emolumenti del Servizio <br>d’omologazione di natanti
+
+(OEmSON)**[^1]**
+
+del 2 luglio 2001 (Stato 1° marzo 2008)
+
+Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia<br>e delle comunicazioni,
+
+visto l’articolo 11 capoverso 1 dell’ordinanza del 23 gennaio 1985[^2] <br>sull’esame del tipo dei natanti,
+
 ordina:
 
-Art. 1
-
-Oggetto
+###### Art. 1 Oggetto
 
 La presente ordinanza disciplina gli emolumenti riscossi dal Servizio d’omologazione di natanti per le perizie e altri atti ufficiali.
-Art. 2
 
-Obbligo di pagare gli emolumenti
+###### Art. 2 Obbligo di pagare gli emolumenti
 
-1 Per le prestazioni del Servizio d’omologazione è percepito un emolumento.
-2 Se l’emolumento chiesto per una prestazione è dovuto da più persone, queste ne
+<sup>1</sup> Per le prestazioni del Servizio d’omologazione è percepito un emolumento.
 
-rispondono solidalmente.
-3 La persona che ha inoltrato una richiesta d’esame e non presenta il natante all’ora e
+<sup>2</sup> Se l’emolumento chiesto per una prestazione è dovuto da più persone, queste ne rispondono solidalmente.
 
-al giorno stabiliti per l’esame stesso deve pagare l’emolumento di base, a meno che
-non abbia revocato l’iscrizione del natante presso il Servizio d’omologazione almeno due giorni lavorativi prima della data d’esame o non abbia rinunciato
-all’esame.
-Art. 3
+<sup>3</sup> La persona che ha inoltrato una richiesta d’esame e non presenta il natante all’ora e al giorno stabiliti per l’esame stesso deve pagare l’emolumento di base, a meno che non abbia revocato l’iscrizione del natante presso il Servizio d’omologazione almeno due giorni lavorativi prima della data d’esame o non abbia rinunciato all’esame.
 
-Spese
+###### Art. 3 Spese
 
-1 Le spese possono essere calcolate separatamente e secondo i costi effettivi. Sono
+<sup>1</sup> Le spese possono essere calcolate separatamente e secondo i costi effettivi. Sono fatturate assieme agli emolumenti.
 
-fatturate assieme agli emolumenti.
-2 Sono considerati spese i costi non coperti dalle tariffe degli emolumenti, in parti-
+<sup>2</sup> Sono considerati spese i costi non coperti dalle tariffe degli emolumenti, in particolare le tasse postali e di telecomunicazione, i supplementi per gli invii espresso, l’esecuzione di duplicati e di traduzioni.
 
-colare le tasse postali e di telecomunicazione, i supplementi per gli invii espresso,
-l’esecuzione di duplicati e di traduzioni.
-Art. 4
+###### Art. 4[^3] Emolumenti per prestazioni amministrative
 
-Emolumenti per prestazioni amministrative
+Gli emolumenti per le seguenti prestazioni amministrative ammontano a:
 
-Gli emolumenti per le seguenti prestazioni ammontano a:
-franchi
+|  |  | franchi |
+|---|---|---|
+| [tab]a. | verbale dell’esame tecnico | 30.– |
+| [tab]b. | certificato tipo | 50.– |
+| [tab]c. | registrazione nel certificato tipo | 30.– |
 
-a.
+###### Art. 5[^4] Emolumenti per l’esame tecnico
 
-verbale dell’esame tecnico di un’imbarcazione sportiva
+<sup>1</sup> L’emolumento di base per l’esame tecnico delle imbarcazioni sportive e delle imbarcazioni da diporto ammonta a:
 
-20.–
+|  |  | franchi |
+|---|---|---|
+| [tab]a. | fino a 10 m di lunghezza | 120.– |
+| [tab]b. | oltre 10 m di lunghezza | 150.– |
 
-b.
+<sup>2</sup> Per le imbarcazioni sportive e le imbarcazioni da diporto sono riscossi i seguenti supplementi:
 
-certificato rilasciato a un’imbarcazione priva di certificato CE
+|  |  | franchi |  |
+|---|---|---|---|
+| [tab]a. | per le imbarcazioni con motore entrobordo | 30.– |  |
+| [tab]b. | per il controllo: |  |  |
+|  | 1. | dell’illuminazione | 30.– |
+|  | 2. | della protezione delle acque | 30.– |
+|  | 3. | degli impianti sanitari | 30.– |
+|  | 4. | degli impianti fissi per il carburante | 30.– |
+|  | 5. | delle cisterne fisse delle acque nere | 30.– |
+| [tab]c. | per la misurazione del rumore in esercizio | 200.– |  |
+| [tab]d. | per la misurazione delle vele: |  |  |
+|  | 1. | fino a 15 m<sup>2</sup> di superficie velica | 100.– |
+|  | 2. | oltre 15 m<sup>2</sup> di superficie velica | 150.– |
 
-20.–
+<sup>3</sup> Per le imbarcazioni da diporto sono inoltre riscossi i seguenti supplementi per il calcolo:
 
-RU 2001 1900
-1
-RS 747.201.5
+|  |  | franchi |
+|---|---|---|
+| [tab]a. | del numero delle persone | 30.– |
+| [tab]b. | della potenza propulsiva | 30.– |
+| [tab]c. | del bordo libero | 30.– |
+| [tab]d. | della stabilità | 30.– |
 
-1
+<sup>4</sup> Per i controlli successivi sono riscossi solamente gli emolumenti di cui ai capoversi 2 e 3.
 
-747.201.55
+<sup>5</sup> Per gli altri natanti l’emolumento è calcolato conformemente all’articolo 7.
 
-Navigazione interna
+###### Art. 6[^5]
 
-franchi
+###### Art. 7 Emolumenti per gli altri atti ufficiali
 
-c.
+<sup>1</sup> Gli emolumenti per gli altri atti sono calcolati in ragione del dispendio di tempo.
 
-primo certificato tipo
+<sup>2</sup> Essi variano tra 100 e 150 franchi per ora di lavoro. Gli emolumenti dipendono dal volume e dalla difficoltà del lavoro e si applicano alle prestazioni che non corrispondono al volume ordinario dell’esame.
 
-d.
+###### Art. 8 Riduzione o esenzione
 
-ogni certificato tipo successivo
+Il Servizio d’omologazione può ridurre l’importo degli emolumenti o esentare dalla loro corresponsione, in particolare se:
 
-20.–
+- a. l’atto ufficiale è nel suo interesse;
+- b. il controllo successivo è effettuato senza colpa del titolare del certificato tipo.
 
-e.
+###### Art. 9 Decisione sugli emolumenti[^6]
 
-la trascrizione del certificato tipo
+<sup>1</sup> Gli emolumenti sono oggetto di una decisione formale, se la persona tenuta a versarli lo chiede.
 
-100.–
+<sup>2</sup> ...[^7]
 
-f.
+###### Art. 10 Scadenza e termine di pagamento
 
-la registrazione nel certificato tipo
+<sup>1</sup>
 
-50.–
+L’emolumento è esigibile:
 
-Art. 5
+- a. al momento della comunicazione scritta all’assoggettato;
+- b. in caso d’impugnazione, al momento in cui la decisione su ricorso passa in giudicato.
 
-50.–
+<sup>2</sup> Il termine di pagamento è di 30 giorni a partire dalla data di esigibilità.
 
-Emolumenti per l’esame tecnico di imbarcazioni sportive
+###### Art. 11 Riscossione
 
-1 L’emolumento di base per l’esame dei documenti CE di imbarcazioni sportive, ai
+<sup>1</sup> Il Servizio d’omologazione stabilisce le modalità di pagamento.
 
-sensi dell’articolo 2 lettera lbis dell’ordinanza dell’8 novembre 19782 sulla navigazione interna, ammonta a 100 franchi per ogni imbarcazione sportiva.
-2 Sono richiesti i seguenti supplementi per:
+<sup>2</sup> La consegna del verbale dell’esame tecnico e del certificato tipo può essere rifiutata fino al saldo degli emolumenti.
 
-a.
+###### Art. 12 Prescrizione
 
-il controllo dei punti seguenti contenuti nel verbale
-dell’esame tecnico:
-– illuminazione (punto A)
-– protezione delle acque (punto B)
-– impianti sanitari (punto C)
+<sup>1</sup> Il credito per emolumenti si prescrive in cinque anni dalla data di scadenza.
 
-franchi
+<sup>2</sup> La prescrizione è interrotta da qualsiasi atto amministrativo con il quale il credito è fatto valere presso l’assoggettato.
 
-b.
+###### Art. 13 Diritto previgente: abrogazione
 
-la misurazione del rumore
+L’ordinanza del 5 agosto 1997[^8] concernente gli emolumenti della Commissione per l’esame federale del tipo dei natanti è abrogata.
 
-200.–
+###### Art. 14 Disposizioni transitorie
 
-c.
+<sup>1</sup> Per gli esami non ancora conclusi all’entrata in vigore della presente ordinanza si applicano le disposizioni previgenti.
 
-la misurazione delle vele
+<sup>2</sup> Agli esami di imbarcazioni sportive per le quali la richiesta d’esame del tipo è stata presentata a partire dal 1° maggio 2001 sono applicabili gli emolumenti di cui alla presente ordinanza.
 
-150.–
-
-50.–
-50.–
-50.–
-
-3 Per i controlli successivi sono riscossi solamente gli emolumenti previsti al capo-
-
-verso 2.
-Art. 6
-
-Emolumenti per l’esame tecnico degli altri natanti
-
-1 L’emolumento di base per l’esame tecnico ammonta a 200 franchi per ogni na-
-
-tante.
-2 Sono richiesti i seguenti supplementi:
-
-a.
-
-per l’esame di natanti con motore fuoribordo
-– di una potenza propulsiva massima di 30 kW
-– di una potenza propulsiva superiore a 30 kW
-
-150.–
-250.–
-
-per l’esame di natanti con motore entrobordo
-– di una potenza propulsiva massima di 30 kW
-– di una potenza propulsiva superiore a 30 kW
-
-250.–
-300.–
-
-c.
-
-per l’esame di natanti con doppio motore entrobordo
-
-400.–
-
-d.
-
-per la misurazione delle vele
-
-150.–
-
-e.
-
-per l’esame di impianti fissi
-
-100.–
-
-b.
-
-2
-
-2
-
-RS 747.201.1
-
-franchi
-
-Emolumenti del Servizio d’omologazione di natanti
-
-747.201.55
-
-3 L’emolumento per la misurazione del rumore ammonta a 200 franchi per natante.
-
-4 Per i controlli successivi sono riscossi solamente gli emolumenti previsti al capoverso 2.
-5 Per natanti di costruzione particolare l’emolumento per l’esame tecnico è calcolato
-
-come disposto dall’articolo 7.
-Art. 7
-
-Emolumenti per gli altri atti ufficiali
-
-1 Gli emolumenti per gli altri atti sono calcolati in ragione del dispendio di tempo.
-2 Essi variano tra 100 e 150 franchi per ora di lavoro. Gli emolumenti dipendono dal
-
-volume e dalla difficoltà del lavoro e si applicano alle prestazioni che non corrispondono al volume ordinario dell’esame.
-Art. 8
-
-Riduzione o esenzione
-
-Il Servizio d’omologazione può ridurre l’importo degli emolumenti o esentare dalla
-loro corresponsione, in particolare se:
-a.
-
-l’atto ufficiale è nel suo interesse;
-
-b.
-
-il controllo successivo è effettuato senza colpa del titolare del certificato
-tipo.
-
-Art. 9
-
-Decisione sugli emolumenti e protezione giuridica
-
-1 Gli emolumenti sono oggetto di una decisione formale, se la persona tenuta a ver-
-
-sarli lo chiede.
-2 La decisione sugli emolumenti può essere impugnata con ricorso presso il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni entro 30 giorni dalla sua notifica. Sono applicabili le disposizioni della procedura amministrativa federale.
-
-Art. 10
-
-Scadenza e termine di pagamento
-
-1 L’emolumento è esigibile:
-
-a.
-
-al momento della comunicazione scritta all’assoggettato;
-
-b.
-
-in caso d’impugnazione, al momento in cui la decisione su ricorso passa in
-giudicato.
-
-2 Il termine di pagamento è di 30 giorni a partire dalla data di esigibilità.
-
-Art. 11
-
-Riscossione
-
-1 Il Servizio d’omologazione stabilisce le modalità di pagamento.
-2 La consegna del verbale dell’esame tecnico e del certificato tipo può essere rifiutata fino al saldo degli emolumenti.
-
-3
-
-747.201.55
-
-Art. 12
-
-Navigazione interna
-
-Prescrizione
-
-1 Il credito per emolumenti si prescrive in cinque anni dalla data di scadenza.
-2 La prescrizione è interrotta da qualsiasi atto amministrativo con il quale il credito è
-fatto valere presso l’assoggettato.
-
-Art. 13
-
-Diritto previgente: abrogazione
-
-L’ordinanza del 5 agosto 19973 concernente gli emolumenti della Commissione per
-l’esame federale del tipo dei natanti è abrogata.
-Art. 14
-
-Disposizioni transitorie
-
-1 Per gli esami non ancora conclusi all’entrata in vigore della presente ordinanza si
-
-applicano le disposizioni previgenti.
-2 Agli esami di imbarcazioni sportive per le quali la richiesta d’esame del tipo è stata
-
-presentata a partire dal 1° maggio 2001 sono applicabili gli emolumenti di cui alla
-presente ordinanza.
-Art. 15
-
-Entrata in vigore
+###### Art. 15 Entrata in vigore
 
 La presente ordinanza entra in vigore il 16 luglio 2001.
 
-3
-
-4
-
-[RU 1997 2017]
+[^1]: Nuovo testo giusta il n. I dell’O del DATEC dell’8 feb. 2008 (RU 2008 553).
+[^2]: RS 747.201.5
+[^3]: Nuovo testo giusta il n. I dell’O del DATEC dell’8 feb. 2008 (RU 2008 553).
+[^4]: Nuovo testo giusta il n. I dell’O del DATEC dell’8 feb. 2008 (RU 2008 553).
+[^5]: Abrogato dal n. I dell’O del DATEC dell’8 feb. 2008 (RU 2008 553).
+[^6]: Nuovo testo giusta il n. V 6 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° gen. 2008 (RU 2007 4477).
+[^7]: Abrogato dal n. V 6 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^8]: [RU 1997 2017]
