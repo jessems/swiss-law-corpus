@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20080101-de-pdf-a.pdf"
+version: "2008-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20080301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20080301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. Januar 2008)
+vom 4. April 2007 (Stand am 1. März 2008)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -734,12 +734,12 @@ brutto
 —.10
 
 Bereinigt gemäss Ziff. I der V des EFD vom 29. Mai 2007 (AS 2007 2691), Ziff. I der V
-der Oberzolldirektion vom 6. Juni 2007 (AS 2007 2883), Ziff. 1 der V des EFD vom 29.
-Juni 2007 (AS 2007 3413), Ziff. I der V der Oberzolldirektion vom 30. Juni 2007 (AS
-2007 3415), vom 24. Juli 2007 (AS 2007 3721), vom 31. Aug. 2007 (AS 2007 4311), der
-V des EFD vom 27 Sept. 2007 (AS 2007 4643), der V der Oberzolldirektion vom 28.
-Sept. 2007 (AS 2007 4645), vom 31. Okt. 2007 (AS 2007 5257) und der V des EFD vom
-17. Dez. 2007 (AS 2008 3).
+der OZD vom 6. Juni 2007 (AS 2007 2883), Ziff. 1 der V des EFD vom 29. Juni 2007
+(AS 2007 3413), Ziff. I der V der OZD vom 30. Juni 2007 (AS 2007 3415), vom 24. Juli
+2007 (AS 2007 3721), vom 31. Aug. 2007 (AS 2007 4311), der V des EFD vom 27 Sept.
+2007 (AS 2007 4643), der V der OZD vom 28. Sept. 2007 (AS 2007 4645), vom 31. Okt.
+2007 (AS 2007 5257), der V des EFD vom 17. Dez. 2007 (AS 2008 3) und der V der
+OZD vom 27. Febr. 2008 (AS 2008 687).
 SR 632.10 Anhang
 
 631.012
@@ -2442,11 +2442,11 @@ zur Herstellung von
 Mannit, Sorbit, deren
 Ester und Gluconsäure
 
-22.48
+20.13
 
 zur Raffinierung
 
-34.08
+30.99
 
 25
 
@@ -2467,7 +2467,7 @@ Glukose, fest, chemisch rein oder nicht
 zu technischen
 Zwecken
 
-6..31
+6.08
 
 Glukosesirup
 
@@ -2478,7 +2478,7 @@ zur Herstellung von
 Cornflakes und
 dergleichen
 
-––.90
+––.87
 
 1702.
 
@@ -2918,10 +2918,10 @@ Faserzement
 zur Herstellung von
 fotografischen Filmen,
 auch lediglich Auftragen einer Haftschicht
-für die lichtempfindliche Emulsion; Herstellung von antistatisierten oder
-beschichteten Folien
-zum Bedrucken oder
-Beschriften
+für die lichtempfindliche Emulsion; Herstellung von antistatisierten
+oder beschichteten
+Folien zum Bedrucken
+oder Beschriften
 zum Gerben
 
 10.—
@@ -3320,8 +3320,7 @@ Umzwirnen
 zum Umspinnen oder
 Umzwirnen
 zur Herstellung von
-Bürsten- und Pinselwaren, Besen und
-Staubwischern
+Bürsten- und Pinselwaren, Besen und Staubwischern
 zur Herstellung von
 Seilen, Kordeln,
 Bändern und Gurten
