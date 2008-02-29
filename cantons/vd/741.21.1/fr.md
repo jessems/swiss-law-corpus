@@ -3,258 +3,240 @@ jurisdiction: "VD"
 number: "741.21.1"
 title: "RÈGLEMENT désignant et colloquant les communes autorisées à exercer la police de la circulation"
 lang: "fr"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/93264/fr"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/93271/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18556"
 format: "pdf"
 ---
 
-(#  *+*,**-.    /  **,**- 0   **,**- $ / '
+Adopté le 27.02.2008, entrée en vigueur le 01.03.2008 - Etat au 01.03.2008 (en vigueur)
 
- 
-
-       ! "   #    
-$%&%'
-  
-   
-
-    
-
-                    !  " #$ %
- '    (# '))              ! 
-
-#$ 
-
-  )+  ,+) #   + +   '#
-
-
-(  
-
-
-%  )
-
-- )     +( .    #)+  + / '  
-1 &
-1 *
-1 ))
-1 2
-1 2
-1 3
-1 4
-1 52
-1
-
-1
-(#
-
-&
-
-&
-
-  ##  0
-
-*
-
-
-(  
-
-    ! "   #    
-
-%  ))
-
-
-
-- )     +( ..    #)+  + / '  
-1 &$
-1 * (2664
-1 *(26)6
-1 7 6'89
-1 2
-1  
-1 966
-1 9$
-1 
-1 
-1 3
-1 3)(
-1 :#
-1 :9
-1 ;9 64+<2
-1 2
-1  2
-1  4 66
-1 4 66 
-1 8$
-1 8# 6,
-1 8# 6,
-1 5 <
-1 5(
-1 5+(
-1
-#66
-1 = 6(
-1 = 659
-1 = 6=)
-1  =<
-1 $
-
-&
-
-  ##  0
-
-(  1
-
-
-&
-
- ## >+    +( .  ..  ) 9  #)+  )+ )   >  
-(        +   )+  # ' )  )   >  
- ? # @
-( 
-
-
-%  )))
-
-- )     +( ...    #)+  + / '  
-1 &(
-1 *9
-1 6)6 
-1 3$
-1 :
-1 264
-1 8
-1 52
-
-&
-
-  ##  0
-
-
-
-&   
-
-(  2
-
-%  )3
-
-
-
-- )     +( .    #)+  + / '  A
-1 *# 66
-1 *2
-1 
-1 9
-1 662
-1 ;(2
-1 4 9
-1 4(
-1 B2
-1 59
-1 52
-1
-
-1 = 6+(6 +<
-1 =(2
-1  C665<
-1 2
-1 2 9
-1 
-1 D66*
-1 D
-(  
-
-
-
-  ## 0
-
-%  3
-
-- )     +(     #)+  + / '  
-
-( 
-
-&
-
-&
-
- ##  @
-
-4# 5
-
- (#   #
-$(+@
-
-+(  >  ##  + / 9  )     
-
- ,+) #   + +   '#  (+  '9+   )+ (# >    ( 
- 
-@
-
+RÈGLEMENT
 741.21.1
+désignant et colloquant les communes autorisées à exercer la police de la circulation
+(RCPC )
+du 27 février 2008
 
-Historique des modifications (RCPC)
+LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-en vigueur
-Etat au 01.08.2006
-
-lien vers arborescence systématique
-actes liés
-
-Règlement désignant et colloquant les communes autorisées à exercer la police
-de la circulation (RCPC)
-lien vers acte en vigueur
-
-du 09.08.2006
-lien vers version 0
-
-(RA/FAO 15.08.2006)
-
-Entrée en vigueur le 01.08.2006
-
-(RA/FAO 15.08.2006)
-
-Tableau des commentaires (RCPC)
-
-741.21.1
-
-en vigueur
-
-actes liés
-lien vers acte en vigueur
-
-Règlement désignant et colloquant les communes autorisées à exercer la police
-de la circulation (RCPC)
-du 09.08.2006
-Préambule
-Comm. A : Loi du 25.11.1974 sur la circulation routière (RSV 741.01)
-Comm. B : Règlement du 02.11.1977 d'application de la loi vaudoise sur la circulation routière (RSV 741.01.1)
+vu les articles 2, chiffre 7, et 12 de la loi vaudoise sur la circulation routière (LVCR) du 25 novembre 1974
+vu l'article 19 du règlement d'application de la loi vaudoise sur la circulation routière (RLVCR) du 2 novembre 1977
+vu le préavis du Département de la sécurité et de l'environnement
+arrête
 
 Art. 1
+Catégorie I
+1
+Font partie de la catégorie I et ont les compétences définies à l'article 10 RLVCR, les communes de :
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
-lien vers article
-Comm. A : Règlement du 02.11.1977 d'application de la loi vaudoise sur la circulation routière (RSV 741.01.1)
+Avenches
+Bière
+Coppet
+Cossonay
+Cully
+Echallens
+Moudon
+Payerne
+Rolle
+Rougemont
 
 Art. 2
+Catégorie II
+1
+Font partie de la catégorie II et ont les compétences définies à l'article 11 RLVCR, les communes de :
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
-lien vers article
-Comm. A : Règlement du 02.11.1977 d'application de la loi vaudoise sur la circulation routière (RSV 741.01.1)
+Aubonne
+Bretigny-sur-Morrens
+Château-d'Oex
+Chavornay
+Le Chenit
+Cheseaux-sur-Lausanne
+Chexbres
+Cudrefin
+Echandens
+Epalinges
+Gimel
+Grandvaux
+Jouxtens-Mézery
+Leysin
+Lutry
+Le Mont-sur-Lausanne
+Mont-sur-Rolle
+Orbe
+Ormont-Dessous
+Ormont-Dessus
+Penthalaz
+Prangins
+Préverenges
+Romanel-sur-Lausanne
+Saint-Cergue
+Saint-Prex
+La Sarraz
+Vallorbe
 
 Art. 3
+1
 
-lien vers article
-Comm. A : Loi du 25.11.1974 sur la circulation routière (RSV 741.01)
+Les communes colloquées dans les catégories I et II ne peuvent exercer les compétences prévues par la loi que si leurs
+agents ont suivi avec succès le cours donné sur la procédure des amendes d'ordre par la police cantonale, qui tient le
+contrôle nominatif.
+
+741.21.1
+
+R. communes autorisées à exercer la police de la circ.
 
 Art. 4
+Catégorie III
+1
+Font partie de la catégorie III et ont les compétences définies à l'article 12 RLVCR, les communes de :
+–
+–
+–
+–
+–
 
-lien vers article
-Comm. A : Règlement du 02.11.1977 d'application de la loi vaudoise sur la circulation routière (RSV 741.01.1)
+Aigle
+Bex
+Gland
+Lavey-Morcles
+Ollon
 
 Art. 5
+Catégorie IV
+1
+Font partie de la catégorie IV et ont les compétences définies à l'article 13 RLVCR, les communes de :
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
-lien vers article
-Comm. A : Règlement du 02.11.1977 d'application de la loi vaudoise sur la circulation routière (RSV 741.01.1)
+Belmont-sur-Lausanne
+Blonay
+Bussigny-près-Lausanne
+Chardonne
+Chavannes-près-Renens
+Corseaux
+Corsier-sur-Vevey
+Crissier
+Ecublens
+Jongny
+Montreux
+Morges
+Nyon
+Paudex
+Prilly
+Pully
+Renens
+Saint-Légier-La Chiésaz
+Saint-Sulpice
+Savigny
+La Tour-de-Peilz
+Vevey
+Veytaux
+Villars-Sainte-Croix
+Villeneuve
+Yverdon-les-Bains
+Yvonand
 
 Art. 6
+Catégorie V
+1
+Fait partie de la catégorie V et a les compétences définies à l'article 16 RLVCR la commune de Lausanne.
+Art. 7
+Dispositions finales
+1
+Le règlement du 9 août 2006 désignant et colloquant les communes autorisées à exercer la police de la circulation est
+abrogé.
+2
 
-lien vers article
-Comm. A : Règlement du 02.11.1977 d'application de la loi vaudoise sur la circulation routière (RSV 741.01.1)
+Le Département de la sécurité et de l'environnement est chargé de l'exécution du présent règlement qui entre en vigueur
+le 1er mars 2008.
+
+Tableau des modifications ( RCPC )
+
+741.21.1
+
+Règlement désignant et colloquant les communes autorisées à
+exercer la police de la circulation (RCPC )
+du 27.02.2008
+
+(RA/FAO 04.03.2008)
+
+ev le 01.03.2008
+
+en vigueur
+Etat au 01.03.2008
+Actes liés
+
+741.21.1
+
+Tableau des commentaires (RCPC )
+
+en vigueur
+
+lien vers acte en vigueur
+
+Règlement désignant et colloquant les communes autorisées à exercer la police
+de la circulation (RCPC )
+du 27.02.2008
