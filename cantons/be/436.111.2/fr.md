@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.111.2"
 title: "Statut der Universität Bern"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/114077/fr"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/114088/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21025"
 format: "pdf"
 ---
@@ -980,7 +980,7 @@ Tâches
 1. Direction de l'Université
 1 La direction de l'Université remplit les tâches qui lui sont assignées par la législation sur l'Université, en
 
-particulier par l'article 39 LUni [RSB 436.11].
+particulier par l'article 39 LUni [RSB 436.11] .
 2 Elle
 
 a
@@ -1640,3 +1640,5 @@ Les personnes qui détiennent actuellement le titre de professeur ou de professe
 fonction à titre principal et sont au bénéfice d’une habilitation, obtiennent en remplacement de ce titre celui
 de professeur associé ou professeure associée au 1er mars 2008. La direction de l’Université statue sur
 les exceptions pour des motifs importants.
+
+Les autres professeurs et professeures titulaires actuellement en exercice continuent de porter leur titre.
