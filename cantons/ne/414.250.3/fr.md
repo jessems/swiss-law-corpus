@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.250.3"
 title: "Règlement de filière de la formation d'aide soignant et aide soignante en cours d'emploi"
 lang: "fr"
-version: "2006-08-16"
-source: "https://www.lexfind.ch/tolv/62164/fr"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/62166/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11751"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de filière de la formation d'aide soignant et aide soignante
 en cours d'emploi
 
 Etat au
-16 août 2006
+1er mars 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 19 avril 19781);
@@ -594,18 +594,11 @@ TITRE VI
 Dispositions finales
 Recours
 
-Art. 4349) 1Les décisions du service de la formation professionnelle et des
+Art. 4349) Les décisions du service de la formation professionnelle et des
 lycées et celles des directions d'école peuvent faire l'objet d'un recours au
-département, puis au Tribunal administratif, conformément à la loi sur la
-procédure et la juridiction administratives (LPJA), du 27 juin 197950).
-2
-
-Le recours doit être signé et indiquer la décision attaquée, les motifs, les
-conclusions et les moyens de preuves éventuels. Il doit être adressé au
-département dans les 20 jours dès notification de la décision.
-3
-
-Au surplus, la procédure de recours est régie par la législation cantonale.
+Département de l'éducation, de la culture et des sports, puis auprès du
+Tribunal administratif, conformément à la loi sur la procédure et la juridiction
+administratives (LPJA), du 27 juin 197950).
 
 Entrée en vigueur
 
@@ -623,7 +616,7 @@ Teneur selon A du 16 août 2006 (FO 2006 N° 62)
 48)
 Teneur selon A du 16 août 2006 (FO 2006 N° 62)
 49)
-Teneur selon A du 16 août 2006 (FO 2006 N° 62)
+Teneur selon A du 16 août 2006 (FO 2006 N° 62) et A du 18 février 2008 (FO 2008 N° 14)
 50)
 RSN 152.130
 47)
