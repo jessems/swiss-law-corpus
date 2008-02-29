@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.010"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "rm"
-version: "2006-04-01"
-source: "https://www.lexfind.ch/tolv/45816/rm"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/45819/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8558"
 format: "pdf"
 ---
@@ -70,12 +70,92 @@ c)
 
 l'inscripziun da vehichels che appartegnan a la firma cun nums da firma u da products.
 
-II.
+Art.
 
-Permissiuns da manaschi
+3a 3)
+
+Localitads per fimadras e per fimaders
+1 La surfatscha da las localitads per fimadras e per fimaders dastga pia importar maximalmain in terz da la surfatscha da
+
+las localitads serradas ch'èn accessiblas al public. Tar manaschis da restauraziun e d'hotellaria è decisiva la surfatscha
+ch'è destinada a la consumaziun da spaisas u da bavrondas.
+2 Localitads, da las qualas duas u dapli da las varts che las cunfineschan èn avertas cumplettamain, na valan betg sco
+
+localitads serradas.
+3 Las localitads per fimadras e per fimaders ston vegnir marcadas sco talas cun in pictogram.
+4 Las localitads per fimadras e per fimaders ston esser separadas uschia che las nunfimadras e ch'ils nunfimaders na
+
+vegnan betg mulestads dal fim.
+5 L'access a las localitads per nunfimadras e per nunfimaders na dastga betg manar tras las localitads per fimadras e
+
+per fimaders.
+6 Igl è chaussa da las vischnancas da controllar che questas prescripziuns vegnian observadas.
 
 Art.
 
+3b 4)
+
+Cultivaziun da chonv
+1. princip
+1 Tut las spezias da chonv cun ina concentraziun da tetraidrocannabinol (THC) che surpassa probablamain
+
+0,3 pertschient en il stadi madir, èn adattadas da vegnir consumadas sco narcotics.
+
+2 L'uffizi da sanadad ha il dretg da prender emprovas per sclerir, sch'il chonv cultivà è adattà da vegnir consumà sco
+
+narcotic.
+Art.
+
+3c 5)
+
+2. excepziuns
+
+La cultivaziun da spezias da chonv ch'èn adattadas da vegnir consumadas sco narcotics po – sin dumonda – vegnir
+permessa da l'uffizi da sanadad sut la cundiziun ch'i vegnian prendidas mesiras da segirezza suffizientas, sche la
+persuna che fa la dumonda u sche la firma che fa la dumonda dispona d'ina permissiun excepziunala correspundenta da
+l'uffizi federal da sanadad publica e sche l'applicaziun da la substanza che vegn gudagnada dal chonv e ch'è adattada
+da vegnir consumada sco narcotic, vegn fatga sut in accumpagnament medicinal.
+Art.
+
+3d 6)
+
+3. obligaziun d'annunzia
+1 Persunas che cultiveschan 10 u dapli plantas da chonv ston annunziar quai a l'uffizi d'agricultura e da geoinfurmaziun.
+
+Questa annunzia sto vegnir fatga avant che las plantas cultivadas han cuntanschì in'autezza da 10 centimeters, mesirà
+dal cumenzament da la ragisch fin tar il piz da la planta.
+2 L'annunzia sto cuntegnair las suandantas indicaziuns:
+
+a)
+
+la sorta che vegn plantada;
+
+b)
+
+la derivanza da la semenza;
+
+c)
+
+il lieu precis e la grondezza precisa da la surfatscha da la plantaziun;
+
+d)
+
+las producentas ed ils producents responsabels;
+
+e)
+
+l'intent previs da l'utilisaziun;
+
+f)
+
+il contract da cumpra.
+
+3 L'uffizi d'agricultura e da geoinfurmaziun transmetta l'annunzia a l'uffizi da sanadad.
+
+II.
+Art.
+
+Permissiuns da manaschi
 4
 
 Premissas
@@ -123,13 +203,33 @@ champ da lavur che correspunda a la scolaziun ed al perfecziunament ch'èn speci
 professiun, èn ellas obligadas da consultar ina persuna che posseda quellas enconuschientschas e quellas
 qualificaziuns specificas per la professiun.
 
+Art.
+
+7a 7)
+
+Consegna da medicaments tras medias e tras medis
+1 Per mintga diagnosa principala che vegn fatga da nov dastga vegnir consegnada ina giada la stgatla originala la pli
+
+pitschna d'in medicament.
+2 La stgatla originala la pli pitschna sa drizza tenor il cumpendi svizzer dals medicaments.
+
+Art.
+
+7b 8)
+
+Servetsch d'urgenza da las apotecas
+Il servetsch d'urgenza permanent è garantì, sch'ina titulara respectivamain sch'in titular d'in diplom federal renconuschì u d'in diplom renconuschì en tut la
+Svizra sco apotecra respectivamain sco apotecher è cuntanschibla respectivamain cuntanschibel telefonicamain di e notg e sch'ella respectivamain sch'el
+cumpara entaifer 20 minutas en l'apoteca.
+
 2.
 Art.
 
 DISPOSIZIUNS TAR SINGULAS PROFESSIUNS
 8
 
-Igienicra / igienicher da dents; applicaziun da medicaments
+Igienicra / igienicher da dents;
+applicaziun da medicaments
 
 L'igienicra respectivamain l'igienicher da dents è autorisà da retrair, d'applitgar e da recumandar medicaments ch'èn
 usitads per pratitgar la professiun e che na pretendan betg in recept.
@@ -201,6 +301,7 @@ Art.
 1 A la naturopata respectivamain al naturopat èsi permess d'applitgar medicaments admess che na basegnan betg in
 
 recept u medicaments che na basegnan betg in'admissiun, e quai sco suonda:
+
 a)
 
 en il sectur spezial da l'omeopatia per medicaments omeopatics;
@@ -217,7 +318,6 @@ tals dals secturs spezials da l'omeopatia e da la medischina chinaisa tradiziuna
 2 Igl è scumandà ad ella respectivamain ad el da recumandar a pazientas ed a pazients l'applicaziun da medicaments
 
 che basegnan in recept. Ella u el sto segnar recumandaziuns en scrit da medicaments da las categorias da consegna D
-
 fin E sco "recumandaziun per in medicament".
 Art.
 
@@ -315,9 +415,11 @@ professiun vegn concedida fin ad in onn.
 3 Las permissiuns pon vegnir prolungadas.
 
 IV.
-Art.
 
 Disposiziuns finalas
+
+Art.
+
 18
 
 Permissiuns existentas
@@ -342,6 +444,27 @@ Art.
 
 Persunas che pratitgeschan l'acupunctura il mument da l'entrada en vigur da questa lescha ston ademplir las premissas
 da permissiun tenor l'artitgel 11 litera b u tenor l'artitgel 19, e quai fin ils 31 da fanadur 2006.
+20a 9)
+
+Art.
+
+Midada ed aboliziun da relaschs
+Las suandantas ordinaziuns vegnan midadas respectivamain abolidas sco suonda:
+1.
+
+Ordinaziun davart l'incassament da multas disciplinaras sin il lieu (DG 350.100)
+Art. 2 cifra 6
+6.
+
+en cas da surpassaments da la lescha davart ils fatgs da sanadad sco er da l'ordinaziun respectiva;
+
+per surpassaments da la protecziun da nunfimadras e da nunfimaders.
+2.
+
+Ordinaziun davart l'obligaziun d'annunziar la cultivaziun da chonv (cannabis sativa) e sia utilisaziun en il
+chantun Grischun (DG 504.360)
+abolì
+
 Art.
 
 21
@@ -353,15 +476,15 @@ Entrada en vigur, aboliziun dal dretg vertent
 
 a)
 
-las disposiziuns executivas tar l'ordinaziun per pratitgar professiuns da sanadad dals 26 d'avust 1997 3 ;
+las disposiziuns executivas tar l'ordinaziun per pratitgar professiuns da sanadad dals 26 d'avust 1997 10 ;
 
 b)
 
-l'ordinaziun davart l'examen per medis che lavuran cun metodas natiralas dals 17 da december 1996 4 ;
+l'ordinaziun davart l'examen per medis che lavuran cun metodas natiralas dals 17 da december 1996 11 ;
 
 c)
 
-l'ordinaziun davart substituts ed assistents da persunas medicinalas dals 27 d'october 1998 5 .
+l'ordinaziun davart substituts ed assistents da persunas medicinalas dals 27 d'october 1998 12 .
 
 annotaziun finala
 1
@@ -374,12 +497,40 @@ DG 500.000
 
 3
 
-CUL 1997, 3956; CUL 2001, FUC 4209; CUL 2002, FUC 786
+integraziun tenor CR dals 29 da schaner 2008; entrà en vigur il 1. da mars 2008
 
 4
 
-CUL 1996, 3786; CUL 2003, FUC 3010
+integraziun tenor CR dals 29 da schaner 2008; entrà en vigur il 1. da mars 2008
 
 5
+
+integraziun tenor CR dals 29 da schaner 2008; entrà en vigur il 1. da mars 2008
+
+6
+
+integraziun tenor CR dals 29 da schaner 2008; entrà en vigur il 1. da mars 2008
+
+7
+
+integraziun tenor CR dals 29 da schaner 2008; entrà en vigur il 1. da mars 2008
+
+8
+
+integraziun tenor CR dals 29 da schaner 2008; entrà en vigur il 1. da mars 2008
+
+9
+
+integraziun tenor CR dals 29 da schaner 2008; entrà en vigur il 1. da mars 2008
+
+10
+
+CUL 1997, 3956; CUL 2001, FUC 4209; CUL 2002, FUC 786
+
+11
+
+CUL 1996, 3786; CUL 2003, FUC 3010
+
+12
 
 CUL 1998, 4239
