@@ -1,15 +1,15 @@
 ---
 jurisdiction: "GE"
 number: "D 3 30.03"
-title: "Règlement d'application de l'article 8A de la loi sur les droits d'enregistrement"
+title: "Règlement d’application de l'article 8A de la loi sur les droits d'enregistrement"
 lang: "fr"
-version: "2007-03-01"
-source: "https://www.lexfind.ch/tolv/170107/fr"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/170109/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30912"
 format: "pdf"
 ---
 
-Règlement d'application de l'article 8A de la loi
+Règlement d’application de l'article 8A de la loi
 sur les droits d'enregistrement
 (RDE)
 
@@ -19,7 +19,7 @@ Tableau historique
 du 1 er mars 2004
 (Entrée en vigueur : 4 mars 2004)
 
-Le CONSEIL D'ETAT de la République et canton de Genève,
+Le CONSEIL D’ETAT de la République et canton de Genève,
 vu l'article 8A de la loi sur les droits d'enregistrement, du 9 octobre 1969 (ci‑après : loi),
 arrête :
 
@@ -35,12 +35,11 @@ Adaptation périodique et publication
 3 L'adaptation est calculée au mois de janvier de chaque année, la première fois en 2005.
 4 Les montants indexés, arrondis au franc, sont publiés dans le présent règlement; ils sont applicables pour les actes instrumentés et les opérations effectuées dès le 1 er mars de
 chaque année.
-Adaptation au 1er mars 2007
-
-5 Pour l'adaptation en 2007, le niveau de l'indice s'élève à 107,8 points. (3)
-6 Les montants indexés s'élèvent à :
-valeur maximale des opérations : 1 072 637 F;
-réduction du droit de vente : 16 090 F. (3)
+Adaptation au 1er mars 2008
+5 Pour l’adaptation en 2008, le niveau de l’indice s’élève à 112,5 points. (4)
+6 Les montants indexés s’élèvent à :
+a) valeur maximale des opérations : 1 119 403 F;
+b) réduction du droit de vente : 16 791 F. (4)
 
 Chapitre II Réduction des droits
 Art. 2 Actes et opérations visés par la loi
@@ -117,12 +116,15 @@ Entrée en vigueur
 16.02.2005
 15.02.2006
 21.02.2007
+20.02.2008
 
 01.03.2005
 01.03.2006
 01.03.2007
+01.03.2008
 
 Modifications :
 1. n. : 1/5, 1/6
 2. n.t. : 1/5, 1/6
 3. n.t. : 1/5, 1/6
+4. n.t. : 1/5, 1/6
