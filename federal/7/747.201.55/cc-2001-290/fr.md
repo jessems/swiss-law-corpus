@@ -2,304 +2,157 @@
 jurisdiction: "CH"
 sr: "747.201.55"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/290"
-title: "Ordonnance du DETEC du 2 juillet 2001 sur les émoluments de l’organe d’homologation des bateaux (OEmol-OHB)"
-short: "OEmol-OHB"
+title: "Ordonnance du DETEC du 2 juillet 2001 sur la perception d'émoluments de l'organe d'homologation des bateaux (OEOHB)"
+short: "OEOHB"
 lang: "fr"
-version: "2001-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/290/20010716/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-290-20010716-fr-pdf-a.pdf"
-format: "pdf"
+version: "2008-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/290/20080301/fr/xml/fedlex-data-admin-ch-eli-cc-2001-290-20080301-fr-xml-2.xml"
+format: "akn"
 ---
 
-Ordonnance
-sur la perception d’émoluments de l’organe
-d’homologation de bateaux
-
 747.201.55
 
-du 2 juillet 2001 (Etat le 14 août 2001)
+Ordonnance du DETEC<br>sur la perception d’émoluments de l’organe d’homologation des bateaux
 
-Le Département fédéral de l’environnement, des transports, de l’énergie et
-de la communication,
-vu l’art. 11, al. 1, de l’ordonnance du 23 janvier 1985 sur l’expertise des types
-de bateaux1,
+(OEOHB)**[^1]**
+
+du 2 juillet 2001 (Etat le 1<sup>er</sup> mars 2008)
+
+Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication,
+
+vu l’art. 11, al. 1, de l’ordonnance du 23 janvier 1985 sur l’expertise des types de bateaux[^2],
+
 arrête:
 
-Art. 1
+###### Art. 1 But
 
-But
+La présente ordonnance régit la perception des émoluments pour les expertises et les autres actes administratifs de l’organe d’homologation de bateaux.
 
-La présente ordonnance régit la perception des émoluments pour les expertises et les
-autres actes administratifs de l’organe d’homologation de bateaux.
-Art. 2
+###### Art. 2 Assujettissement aux émoluments
 
-Assujettissement aux émoluments
+<sup>1</sup> Quiconque sollicite une prestation de l’organe d’homologation est tenu d’acquitter un émolument.
 
-1 Quiconque sollicite une prestation de l’organe d’homologation est tenu d’acquitter
+<sup>2</sup> Si l’émolument requis pour une prestation est à la charge de plusieurs personnes, celles-ci en répondent solidairement.
 
-un émolument.
-2 Si l’émolument requis pour une prestation est à la charge de plusieurs personnes,
+<sup>3</sup> La personne qui a demandé une expertise et ne présente pas le bateau à la date convenue doit payer l’émolument de base, si elle n’a pas averti au moins deux jours ouvrables à l’avance l’organe d’homologation qu’elle décommandait l’expertise ou y renonçait.
 
-celles-ci en répondent solidairement.
-3 La personne qui a demandé une expertise et ne présente pas le bateau à la date
+###### Art. 3 Débours
 
-convenue doit payer l’émolument de base, si elle n’a pas averti au moins deux jours
-ouvrables à l’avance l’organe d’homologation qu’elle décommandait l’expertise ou
-y renonçait.
-Art. 3
+<sup>1</sup> Les débours peuvent être calculés séparément en fonction des coûts effectifs. Ils sont exigés avec les émoluments.
 
-Débours
+<sup>2</sup> Sont réputés débours les frais non compris dans les émoluments, notamment les taxes postales et de télécommunication, les suppléments pour les travaux demandés dans de très brefs délais, les frais de production de doubles et de traduction.
 
-1 Les débours peuvent être calculés séparément en fonction des coûts effectifs. Ils
+###### Art. 4[^3] Emoluments administratifs
 
-sont exigés avec les émoluments.
-2 Sont réputés débours les frais non compris dans les émoluments, notamment les
-taxes postales et de télécommunication, les suppléments pour les travaux demandés
-dans de très brefs délais, les frais de production de doubles et de traduction.
+L’émolument administratif s’élève aux montants suivants:
 
-RO 2001 1900
-1
-RS 747.201.5
+|  | Francs |
+|---|---|
+| a. pour le procès-verbal d’expertise technique | 30.– |
+| b. pour le certificat de type | 50.– |
+| c. pour l’inscription supplémentaire dans le certificat de type | 30.– |
 
-1
+###### Art. 5[^4] Emoluments pour l’expertise technique
 
-747.201.55
+<sup>1</sup> L’émolument de base perçu pour l’expertise technique d’un bateau de sport ou de plaisance s’élève aux montants suivants:
 
-Art. 4
+|  | Francs |
+|---|---|
+| a. pour les bateaux jusqu’à 10 m de longueur | 120.– |
+| b. pour les bateaux plus de 10 m de longueur | 150.– |
 
-Navigation intérieure
+<sup>2</sup> Les suppléments suivants sont perçus:
 
-Emoluments administratifs
+|  | Francs |
+|---|---|
+| a. pour les bateaux à moteur fixe | 30.– |
+| b. pour le contrôle: |  |
+| 1. des feux | 30.– |
+| 2. de la protection des eaux | 30.– |
+| 3. de l’aménagement sanitaire | 30.– |
+| 4. des installations fixes de carburant | 30.– |
+| 5. du réservoir fixe à matières fécales | 30.– |
+| c. pour la mesure des émissions sonores d’exploitation | 200.– |
+| d. pour le calcul de la surface vélique: |  |
+| 1. jusqu’à 15 m<sup>2</sup> de surface vélique | 100.– |
+| 2. plus de 15 m<sup>2</sup> de surface vélique | 150.– |
 
-L’émolument s’élève pour:
-Francs
+<sup>3</sup> Pour les bateaux de plaisance, les suppléments suivants sont perçus:
 
-a.
+|  | Francs |
+|---|---|
+| a. pour le calcul du nombre de personnes | 30.– |
+| b. pour le calcul de la puissance propulsive | 30.– |
+| c. pour le calcul du franc-bord | 30.– |
+| d. pour le calcul de la stabilité | 30.– |
 
-le procès-verbal d’expertise technique par bateau de sport
+<sup>4</sup> Pour les contrôles ultérieurs, seuls les émoluments mentionnés aux al. 2 et 3 sont perçus.
 
-20.–
+<sup>5</sup> Pour les autres bateaux, l’émolument se calcule selon les règles fixées à l’art. 7.
 
-b.
+###### Art. 6[^5]
 
-l’attestation par bateau non certifié CE
+###### Art. 7 Emoluments pour les autres actes administratifs
 
-20.–
+<sup>1</sup> Les émoluments perçus pour les autres actes administratifs se calculent en fonction du temps consacré.
 
-c.
+<sup>2</sup> Le tarif est compris entre 100 et 150 francs par heure de travail. Il est déterminé par l’ampleur et la difficulté de l’acte administratif et s’applique aux travaux qui dépassent le cadre de l’expertise habituelle.
 
-le premier certificat de type
+###### Art. 8 Réduction ou remise de l’émolument
 
-50.–
+Pour des raisons importantes, l’organe d’homologation peut réduire l’émolument ou le remettre, notamment si:
 
-d.
+- a. l’acte administratif est dans son intérêt;
+- b. un contrôle ultérieur est effectué sans qu’une faute soit imputable au détenteur du certificat de type.
 
-chaque nouveau certificat de type
+###### Art. 9 Décision sur les émoluments[^6]
 
-20.–
+<sup>1</sup> A la demande de la personne assujettie à l’émolument, celui-ci est fixé par une décision en bonne et due forme.
 
-e.
+<sup>2</sup> ...[^7]
 
-la transcription du certificat de type
+###### Art. 10 Echéance et délai de paiement
 
-100.–
+<sup>1</sup>
 
-f.
+L’émolument est exigible:
 
-l’inscription supplémentaire dans le certificat de type
+- a. dès que la personne assujettie à l’émolument en a été informée par écrit;
+- b. en cas de recours, dès l’entrée en force de la décision rendue sur ce dernier.
 
-50.–
+<sup>2</sup> Le délai de paiement est de 30 jours à compter de l’échéance.
 
-Art. 5
+###### Art. 11 Encaissement
 
-Emoluments pour l’expertise technique des bateaux de sport
+<sup>1</sup> L’organe d’homologation fixe les modalités de paiement.
 
-1 L’émolument de base perçu pour l’expertise des documents CE concernant des
+<sup>2</sup> Il peut refuser de délivrer le procès-verbal d’expertise technique ou le certificat de type tant que l’émolument n’a pas été acquitté.
 
-bateaux de sport selon l’art. 2, let. lbis, de l’ordonnance du 8 novembre 1978 sur la
-navigation intérieure2 s’élève à 100 francs par bateau de sport.
-2 Les suppléments suivants sont perçus pour:
-Francs
+###### Art. 12 Prescription
 
-a.
+<sup>1</sup> La créance concernant l’émolument se prescrit cinq ans après l’échéance.
 
-le contrôle des points suivants du procès-verbal d’expertise
-technique:
-– feux (point A)
-50.–
-– protection des eaux (point B)
-50.–
-– aménagements sanitaires (point C)
-50.–
+<sup>2</sup> La prescription est interrompue par tout acte administratif visant à faire honorer la créance par le débiteur.
 
-b.
+###### Art. 13 Abrogation du droit en vigueur
 
-la mesure du bruit
+L’ordonnance du 5 août 1997 sur la perception d’émoluments par la Commission d’expertises fédérales des types de bateaux[^8] est abrogée.
 
-200.–
+###### Art. 14 Disposition transitoire
 
-c.
+<sup>1</sup> Les expertises en cours lors de l’entrée en vigueur de la présente ordonnance sont régies par l’ancien droit.
 
-le calcul de la surface vélique
+<sup>2</sup> Les émoluments prévus par la présente ordonnance s’appliquent aux expertises de bateaux de sport demandées depuis le 1<sup>er</sup> mai 2001.
 
-150.–
-
-3 Seuls les émoluments mentionnés à l’al. 2 sont perçus pour les contrôles ultérieurs.
-
-Art. 6
-
-Emoluments pour l’expertise technique des autres bateaux
-
-1 L’émolument de base pour l’expertise technique s’élève à 200 francs par bateau.
-2 Les suppléments suivants sont perçus pour:
-Francs
-
-a.
-
-les bateaux à moteurs hors-bord:
-– jusqu’à 30 kW de puissance propulsive
-– de plus de 30 kW de puissance propulsive
-
-150.–
-250.–
-
-les bateaux à moteur in-bord
-– jusqu’à 30 kW de puissance propulsive
-– de plus de 30 kW de puissance propulsive
-
-250.–
-300.–
-
-les bateaux à deux moteurs in-bord
-
-400.–
-
-d.
-
-le calcul de la surface vélique
-
-150.–
-
-e.
-
-les installations fixes
-
-100.–
-
-b.
-
-c.
-
-3 L’émolument pour la mesure du bruit s’élève à 200 francs par bateau.
-2
-
-2
-
-RS 747.201.1
-
-Perception d'émoluments de l'organe d'homologation de bateaux
-
-747.201.55
-
-4 Seuls les émoluments mentionnés à l’al. 2 sont perçus pour les contrôles ultérieurs.
-5 Pour les bateaux d’un type de construction particulier, l’émolument perçu pour
-
-l’expertise technique se calcule en fonction de l’art. 7.
-Art. 7
-
-Emoluments pour les autres actes administratifs
-
-1 Les émoluments perçus pour les autres actes administratifs se calculent en fonction
-
-du temps consacré.
-2 Le tarif est compris entre 100 et 150 francs par heure de travail. Il est déterminé
-
-par l’ampleur et la difficulté de l’acte administratif et s’applique aux travaux qui dépassent le cadre de l’expertise habituelle.
-Art. 8
-
-Réduction ou remise de l’émolument
-
-Pour des raisons importantes, l’organe d’homologation peut réduire l’émolument ou
-le remettre, notamment si:
-a.
-
-l’acte administratif est dans son intérêt;
-
-b.
-
-un contrôle ultérieur est effectué sans qu’une faute soit imputable au détenteur du certificat de type.
-
-Art. 9
-
-Décision sur les émoluments et voies de recours
-
-1 A la demande de la personne assujettie à l’émolument, celui-ci est fixé par une dé-
-
-cision en bonne et due forme.
-2 La décision sur les émoluments peut faire l’objet d’un recours devant le Département fédéral de l’environnement, des transports, de l’énergie et de la communication, dans un délai de 30 jours dès sa notification. Les dispositions de la procédure
-administrative fédérale sont applicables.
-
-Art. 10
-
-Echéance et délai de paiement
-
-1 L’émolument est exigible:
-
-a.
-
-dès que la personne assujettie à l’émolument en a été informée par écrit;
-
-b.
-
-en cas de recours, dès l’entrée en force de la décision rendue sur ce dernier.
-
-2 Le délai de paiement est de 30 jours à compter de l’échéance.
-
-Art. 11
-
-Encaissement
-
-1 L’organe d’homologation fixe les modalités de paiement.
-2 Il peut refuser de délivrer le procès-verbal d’expertise technique ou le certificat de
-type tant que l’émolument n’a pas été acquitté.
-
-3
-
-747.201.55
-
-Art. 12
-
-Navigation intérieure
-
-Prescription
-
-1 La créance concernant l’émolument se prescrit cinq ans après l’échéance.
-2 La prescription est interrompue par tout acte administratif visant à faire honorer la
-
-créance par le débiteur.
-Art. 13
-
-Abrogation du droit en vigueur
-
-L’ordonnance du 5 août 1997 sur la perception d’émoluments par la Commission
-d’expertises fédérales des types de bateaux3 est abrogée.
-Art. 14
-
-Disposition transitoire
-
-1 Les expertises en cours lors de l’entrée en vigueur de la présente ordonnance sont
-
-régies par l’ancien droit.
-2 Les émoluments prévus par la présente ordonnance s’appliquent aux expertises de
-
-bateaux de sport demandées depuis le 1er mai 2001.
-Art. 15
-
-Entrée en vigueur
+###### Art. 15 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 16 juillet 2001.
 
-3
-
-4
-
-[RO 1997 2017]
+[^1]: Nouvelle teneur selon le ch. I de l’O du DETEC du 8 fév. 2008, en vigueur depuis le 1er mars 2008 (RO 2008 553).
+[^2]: RS 747.201.5
+[^3]: Nouvelle teneur selon le ch. I de l’O du DETEC du 8 fév. 2008, en vigueur depuis le 1er mars 2008 (RO 2008 553).
+[^4]: Nouvelle teneur selon le ch. I de l’O du DETEC du 8 fév. 2008, en vigueur depuis le 1er mars 2008 (RO 2008 553).
+[^5]: Abrogé par le ch. I de l’O du DETEC du 8 fév. 2008, avec un effet au 1er mars 2008 (RO 2008 553).
+[^6]: Nouvelle teneur selon le ch. V 6 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, en vigueur depuis le 1er janv. 2008 (RO 2007 4477).
+[^7]: Abrogé par le ch. V 6 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+[^8]: [RO 1997 2017]
