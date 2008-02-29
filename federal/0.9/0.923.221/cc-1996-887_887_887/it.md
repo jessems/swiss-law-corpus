@@ -4,8 +4,8 @@ sr: "0.923.221"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/887_887_887"
 title: "Regolamento d'applicazione del 2 giugno 1995 dell'Accordo tra il Consiglio federale svizzero e il Governo della Repubblica francese concernente l'esercizio della pesca e la protezione dell'ambiente acquatico nella parte del Doubs che forma confine fra i due Stati"
 lang: "it"
-version: "2003-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/887_887_887/20030615/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-887_887_887-20030615-it-pdf-a.pdf"
+version: "2008-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/887_887_887/20080301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-887_887_887-20080301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ che forma confine fra i due Stati
 Adottato il 2 giugno 1995
 Entrato in vigore il 1° gennaio 1996
 
-(Stato 11 novembre 2003)
+(Stato 1° marzo 2008)
 
 Art. 1
 
@@ -110,11 +110,9 @@ Art. 3
 
 Attrezzi e metodi di pesca vietati
 
-E vietato pescare con le mani, intorbidendo l’acqua o frugando sotto le radici o
+1 E vietato pescare con le mani, intorbidendo l’acqua o frugando sotto le radici o
+
 altri anfratti frequentati dai pesci, nonché utilizzare per l’esercizio della pesca:
-
-1
-
 a)
 
 reti o bertovelli di qualsiasi tipo;
@@ -148,14 +146,6 @@ per pescatore
 autorizzata con due canne al
 massimo per pescatore
 
-Pesca al traino
-
-vietata
-
-autorizzata dal 16 giugno
-all’ultimo giorno di febbraio con due lenze al
-massimo per imbarcazione
-
 2
 
 Pesca e protezione dell’ambiente acquatico nella parte del Doubs
@@ -168,6 +158,14 @@ Metodi e attrezi di pesca
 Acque di prima categoria
 
 Acque di seconda categoria
+
+Pesca al traino
+
+vietata
+
+autorizzata dal 16 giugno
+all’ultimo giorno di febbraio con due lenze al
+massimo per imbarcazione
 
 Pesca
 da un’imbarcazione
@@ -213,20 +211,19 @@ autorizzata, salvo che con
 artificiali seguenti: larva
 uova di pesce
 della mosca carnaria,
-vermi di terra o di farina, uova di pesce
-– con larve che non vivo- vietata
+vermi di terra o di
+farina, uova di pesce
+– con larve che non
+vietata
 autorizzata, salvo che con
-no nell’acqua, con foruova di pesce
-maggio e con tutti i derivati del latte
+vivono nell’acqua, con
+uova di pesce
+formaggio e con tutti i
+derivati del latte
 Nel Doubs comune, l’uso come esca della tignola e del verme del legno è autorizzato.
-Per esercitare il suo diritto, il pescatore è autorizzato ad entrare nel letto bagnato del
-corso d’acqua soltanto tra il 1° giugno e il 30 settembre, se si tratta di acque di prima
-categoria e tra il 16 giugno e il 14 aprile, se si tratta di acque di seconda categoria.
-Queste limitazioni non si applicano al Doubs comune.
-
 2
 
-Nuovo testo giusta la modificazionr adottata il 16 mag. 2002, in vigore dal 15 giu. 2003
+Nuovo testo giusta la modifica adottata il 16 mag. 2002, in vigore dal 15 giu. 2003
 (RU 2003 3989).
 
 3
@@ -235,6 +232,10 @@ Nuovo testo giusta la modificazionr adottata il 16 mag. 2002, in vigore dal 15 g
 
 Pesca
 
+Per esercitare il suo diritto, il pescatore è autorizzato ad entrare nel letto bagnato del
+corso d’acqua soltanto tra il 1° giugno e il 30 settembre, se si tratta di acque di prima
+categoria e tra il 16 giugno e il 14 aprile, se si tratta di acque di seconda categoria.
+Queste limitazioni non si applicano al Doubs comune.
 Dal 1° marzo al 15 giugno, nelle acque di seconda categoria, sono vietati i seguenti
 tipi di pesca: pesca con esca viva, con pesce morto, col cucchiaino, con devon, con
 qualsiasi tipo di esca artificiale, metallica o non (tranne le mosche).
@@ -278,12 +279,11 @@ gambero (tranne gambero americano)
 
 11 cm.
 
-3 Qualsiasi pesce, morto o vivo, catturato quando non ha ancora raggiunto la lun-
+Qualsiasi pesce, morto o vivo, catturato quando non ha ancora raggiunto la lunghezza minima di cui sopra, deve essere immediatamente rimesso in acqua con la massima cura. Se non è possibile staccare il pesce senza mutilarlo, il pescatore deve
+tagliare il filo della lenza.
+3 Le autorità competenti possono, previa approvazione della Commissione mista,
 
-ghezza minima di cui sopra, deve essere immediatamente rimesso in acqua con la
-massima cura.
-Se non è possibile staccare il pesce senza mutilarlo, il pescatore deve tagliare il filo
-della lenza.
+aumentare le lunghezze minime di cui al capoverso 2.3
 Art. 5
 
 Periodi di protezione del pesce
@@ -291,6 +291,18 @@ Periodi di protezione del pesce
 1 Nelle acque di prima categoria, la pesca di qualsiasi specie di pesce e di gambero è
 
 vietata dal 1° ottobre all’ultimo giorno di febbraio.
+
+3
+
+4
+
+Introdotto dal n. I dell'O del DATEC del 22 feb. 2008 (RU 2008 755).
+
+Pesca e protezione dell’ambiente acquatico nella parte del Doubs
+che forma confine – Regolamento d’applicazione con la Francia
+
+0.923.221
+
 2 La pesca delle diverse specie di pesce è vietata nei periodi seguenti:
 Specie
 
@@ -317,17 +329,15 @@ dal 1° ottobre
 al 15 maggio
 
 Luccio
-Re del Doubs
-4
 
 dal 1° marzo
 al 15 giugno
-tutto l’anno
+
+Re del Doubs
 
 tutto l’anno
 
-Pesca e protezione dell’ambiente acquatico nella parte del Doubs
-che forma confine – Regolamento d’applicazione con la Francia
+tutto l’anno
 
 Specie
 
@@ -345,18 +355,15 @@ al 13 luglio
 dal 16 ottobre
 al 13 luglio
 
-0.923.221
-
 Le date che precedono sono comprese nei periodi di divieto.
 Art. 6
 
 Restrizioni alla cattura dei pesci
 
-1 Ogni pescatore può catturare al massimo sei salmonidi (trote e temoli) al giorno nei
+1 Ogni pescatore può catturare al massimo quattro salmonidi (trote e temoli) al
 
-percorsi di pesca oggetto dell’Accordo, ad eccezione del Doubs francese dove è
-autorizzato a pescarne soltanto quattro (di cui due temoli al massimo). Ogni cattura
-di salmonide deve essere iscritta nel libretto di pesca.
+giorno, di cui due temoli al massimo, nei percorsi di pesca oggetto dell’Accordo.
+Ogni cattura di salmonide deve essere iscritta nel libretto di pesca.4
 2 Nei percorsi di pesca classificati fra le acque di seconda categoria, ogni pescatore
 
 può pescare al massimo cinque lucci al giorno.
@@ -364,7 +371,17 @@ può pescare al massimo cinque lucci al giorno.
 
 non commerciale. Il numero massimo di catture è fissato a 30 vaironi al giorno per
 pescatore.
+
+4
+
+Nuovo testo giusta il n. I dell'O del DATEC del 22 feb. 2008 (RU 2008 755).
+
+5
+
+0.923.221
 Art. 7
+
+Pesca
 
 Orari di pesca
 
@@ -384,9 +401,6 @@ giugno
 luglio
 agosto
 settembre
-ottobre
-novembre
-dicembre
 
 08.00
 07.30
@@ -397,9 +411,6 @@ dicembre
 04.00
 05.00
 06.00
-07.00
-07.30
-08.00
 
 17.00
 18.00
@@ -410,6 +421,15 @@ dicembre
 21.30
 21.00
 20.00
+
+ottobre
+novembre
+dicembre
+
+07.00
+07.30
+08.00
+
 19.00
 17.30
 7.00
@@ -417,13 +437,7 @@ dicembre
 Durante il periodo in cui è in vigore l’ora estiva,
 occorre aggiungere un’ora a ciascuna delle ore che
 figurano nella tabella che precede.
-
-5
-
-0.923.221
 Art. 8
-
-Pesca
 
 Deroghe
 
