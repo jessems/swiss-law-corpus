@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.012.1"
 title: "Verordnung über das Arbeitsverhältnis der Praktikantinnen und Praktikanten"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/125718/de"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/125722/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22514"
 format: "pdf"
 ---
@@ -68,7 +68,7 @@ Betreuungs- und Kinderzulage
 Betreuungs- und Kinderzulagen werden nach den Artikeln 83 bis 86 PG ausgerichtet.
 Art. 7
 Ferien
-1 Der Ferienanspruch beträgt 22 Tage pro Kalenderjahr.
+1 Der Ferienanspruch beträgt 23 Tage [Fassung vom 28. 11. 2007] pro Kalenderjahr.
 2 Bei einer Anstellung von weniger als einem Jahr erfolgt die Berechnung anteilsmässig.
 
 Art. 8
@@ -121,6 +121,8 @@ Der Staatsschreiber: Nuspliger
 Anhang
 22.3.2006 V
 BAG 06–38, in Kraft am 1. 7. 2005 bzw. 1. 1. 2006
-Änderung
+Änderungen
 25.10.2006 V
 BAG 06–122, in Kraft am 1. 1. 2007
+28.11.2007 V
+Personalverordnung, BAG 08–10 (II.), in Kraft am 1. 3. 2008
