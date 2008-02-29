@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.01"
 title: "Règlement général des établissements de la formation professionnelle"
 lang: "fr"
-version: "2007-08-20"
-source: "https://www.lexfind.ch/tolv/63203/fr"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/63204/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12036"
 format: "pdf"
 ---
@@ -16,6 +16,10 @@ juillet
 
 Règlement général
 des établissements de la formation professionnelle
+
+Etat au
+er
+1 mars 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi cantonale sur la formation professionnelle, du 22 février 20051);
@@ -213,6 +217,7 @@ complet ou à un poste partiel (1/3 à 2/3 de poste).
 
 Les formateurs d'adultes regroupent les personnes dont la fonction est
 d'accompagner les apprenants adultes en formation continue.
+
 4)
 5)
 6)
@@ -520,13 +525,14 @@ respectées.
 
 Recours
 
-Art. 35 Les décisions de la direction de l'établissement peuvent faire l'objet
-d'un recours dans un délai de 20 jours au Département, puis dans le même
-délai auprès du Tribunal administratif, conformément à la loi sur la procédure
-et la juridiction administratives (LPJA), du 27 juin 19797).
+Art. 357) Les décisions de la direction de l'établissement peuvent faire l'objet
+d'un recours au DECS, puis auprès du Tribunal administratif, conformément à
+la loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 19798).
 
 7)
+8)
 
+Teneur selon A du 18 février 2008 (FO 2008 N° 14)
 RSN 152.130
 
 7
