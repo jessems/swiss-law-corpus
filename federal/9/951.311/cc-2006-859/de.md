@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/859"
 title: "Verordnung vom 22. November 2006 über die kollektiven Kapitalanlagen (Kollektivanlagenverordnung, KKV)"
 short: "KKV"
 lang: "de"
-version: "2007-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/859/20070901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-859-20070901-de-pdf-a.pdf"
+version: "2008-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/859/20080301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-859-20080301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 951.311
 
 (Kollektivanlagenverordnung, KKV)
-vom 22. November 2006 (Stand am 1. September 2007)
+vom 22. November 2006 (Stand am 1. März 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 23. Juni 20061 über die kollektiven
@@ -567,10 +567,10 @@ Kollektivanlagenverordnung
 
 951.311
 
-3 Die Guthaben der unbeschränkt haftenden Gesellschafter können nur dem Kapital
+3 Die Kapitalkonten und die Guthaben der unbeschränkt haftenden Gesellschafter
 
-zugerechnet werden, sofern aus einer unwiderruflichen schriftlichen Erklärung, die
-bei einer Revisionsstelle hinterlegt ist, hervorgeht, dass:
+können nur dem Kapital zugerechnet werden, sofern aus einer unwiderruflichen
+schriftlichen Erklärung, die bei einer Revisionsstelle hinterlegt ist, hervorgeht, dass:6
 a.
 
 sie im Falle der Liquidation, des Konkurses oder des Nachlassverfahrens den
@@ -628,6 +628,8 @@ Anrechenbare eigene Mittel
 
 1 Juristische Personen können an die eigenen Mittel anrechnen:
 
+6
+
 a.
 
 das einbezahlte Aktien- und Partizipationskapital bei der Aktien- und der
@@ -641,6 +643,7 @@ die gesetzlichen und anderen Reserven;
 c.
 
 den Gewinnvortrag;
+Fassung gemäss Ziff. I der V vom 13. Febr. 2008 (AS 2008 571).
 
 9
 
@@ -817,7 +820,7 @@ Rechnungslegung
 1 Auf
 
 Vermögensverwalterinnen und -verwalter kommen, unabhängig von ihrer
-Rechtsform, die Rechnungslegungsvorschriften des Obligationenrechts (OR)6 für die
+Rechtsform, die Rechnungslegungsvorschriften des Obligationenrechts (OR)7 für die
 Aktiengesellschaft zur Anwendung.
 2 Unterliegen
 
@@ -827,7 +830,7 @@ Art. 29
 Konsolidierung
 (Art. 18 Abs. 3 KAG)
 
-Die Aufsichtsbehörde kann die Vorschriften des Bankengesetzes7 über Finanzgruppen und Finanzkonglomerate für sinngemäss anwendbar erklären.
+Die Aufsichtsbehörde kann die Vorschriften des Bankengesetzes8 über Finanzgruppen und Finanzkonglomerate für sinngemäss anwendbar erklären.
 
 3. Abschnitt: Bewilligungsvoraussetzungen für Vertriebsträger
 Art. 30
@@ -865,8 +868,8 @@ Voraussetzungen nach Absatz 1 erfüllen.
 
 Vertriebsträger entsprechenden Richtlinien einer Branchenorganisation untersteht.
 
-6
 7
+8
 
 12
 
@@ -1185,7 +1188,7 @@ Die Hauptverwaltung der Fondsleitung liegt in der Schweiz, wenn folgende Vorauss
 a.
 
 Die unübertragbaren und unentziehbaren Aufgaben des Verwaltungsrates
-gemäss Artikel 716a des Obligationenrechts8 werden in der Schweiz wahrgenommen.
+gemäss Artikel 716a des Obligationenrechts9 werden in der Schweiz wahrgenommen.
 
 b.
 
@@ -1193,7 +1196,7 @@ Für jeden von ihr verwalteten Anlagefonds werden mindestens folgende
 Aufgaben in der Schweiz wahrgenommen:
 1. Entscheid über die Ausgabe von Anteilen,
 2. Entscheid über die Anlagepolitik und die Bewertung der Anlagen,
-3. Berechnung des Nettoinventarwertes,
+3.10 Bewertung der Anlagen,
 4. Festlegung der Ausgabe- und Rücknahmepreise,
 5. Festsetzung der Gewinnausschüttungen,
 6. Festlegung des Inhaltes des Prospektes, des vereinfachten Prospektes,
@@ -1208,9 +1211,11 @@ Mindestkapital
 
 Die Fondsleitung muss ein bar einbezahltes Aktienkapital von mindestens 1 Million
 Franken aufweisen.
-8
+9
+10
 
 SR 220
+Fassung gemäss Ziff. I der V vom 13. Febr. 2008 (AS 2008 571).
 
 17
 
@@ -1330,7 +1335,7 @@ e.
 
 3 Erbringt die Fondsleitung weitere Dienstleistungen gemäss Artikel 29 des Geset-
 
-zes, so werden die operationellen Risiken aus diesen Geschäften nach dem Basisindikatoransatz gemäss Artikel 80 der Eigenmittelverordnung (ERV) vom 29. September 20069 unterlegt.
+zes, so werden die operationellen Risiken aus diesen Geschäften nach dem Basisindikatoransatz gemäss Artikel 80 der Eigenmittelverordnung (ERV) vom 29. September 200611 unterlegt.
 4 Wird die Fondsleitung mit der Administration des Vermögens einer SICAV im
 
 Sinne von Artikel 51 Absatz 5 des Gesetzes beauftragt, so ist deren Gesamtvermögen für die Berechnung der eigenen Mittel nach Absatz 2 miteinzubeziehen.
@@ -1353,10 +1358,10 @@ nach der Genehmigung durch die Generalversammlung der Aufsichtsbehörde ein.
 schriebenen und die vorhandenen eigenen Mittel bei.
 3 Für die Erstellung und die Gliederung der Jahresrechnung sind die Vorschriften
 
-des Obligationenrechts10 massgebend.
+des Obligationenrechts12 massgebend.
 
-9
-10
+11
+12
 
 SR 952.03
 SR 220
@@ -1557,6 +1562,12 @@ zustimmen.
 
 einer Aktienkategorie anordnen.
 
+22
+
+Kollektivanlagenverordnung
+
+951.311
+
 2. Abschnitt: Organisation
 Art. 63
 
@@ -1566,13 +1577,6 @@ Generalversammlung
 1 Die Statuten können für einzelne Teilvermögen Generalversammlungen vorsehen,
 
 wenn es um Entscheide geht, welche lediglich diese Teilvermögen betreffen.
-
-22
-
-Kollektivanlagenverordnung
-
-951.311
-
 2 Aktionärinnen
 
 und Aktionäre, die zusammen über mindestens 10 Prozent der
@@ -1588,9 +1592,9 @@ a.
 
 nicht von Gesetzes wegen erforderlich ist;
 
-b.
+b.13
 
-die Rechte der Aktionärinnen und Aktionäre berührt; und
+die Rechte der Aktionärinnen und Aktionäre berührt; oder
 
 c.
 
@@ -1609,7 +1613,7 @@ Verwaltungsrat
 
 a.
 
-die Wahrnehmung der Aufgaben nach Artikel 716a des Obligationenrechts11;
+die Wahrnehmung der Aufgaben nach Artikel 716a des Obligationenrechts14;
 
 b.
 
@@ -1640,7 +1644,18 @@ die Compliance, nur an die Geschäftsleitung delegiert werden.
 4 Für die Organisation der selbstverwalteten SICAV gelten die Artikel 44 und 45
 
 sinngemäss.
+13
+14
+
+Fassung gemäss Ziff. I der V vom 13. Febr. 2008 (AS 2008 571).
+SR 220
+
+23
+
+951.311
 Art. 65
+
+Kredit
 
 Delegation der Administration
 (Art. 51 Abs. 5 KAG)
@@ -1649,17 +1664,6 @@ Delegation der Administration
 
 der Verwaltungsrat eine Fondsleitung mit der Administration der
 SICAV, so sind in einem schriftlichen Vertrag die Rechte und Pflichten der Vertragspartner zu umschreiben, namentlich:
-
-11
-
-SR 220
-
-23
-
-951.311
-
-Kredit
-
 a.
 
 die übertragenen Aufgaben;
@@ -1719,17 +1723,16 @@ Tochtergesellschaften und zulässige Anlagen
 talanlagen Tochtergesellschaften einsetzen, deren ausschliesslicher Zweck das
 Halten von Anlagen für die kollektive Kapitalanlage ist. Die Aufsichtsbehörde regelt
 die Einzelheiten.
-2 Die SICAV darf bewegliches und unbewegliches Vermögen erwerben, das für die
-
-unmittelbare Ausübung ihrer betrieblichen Tätigkeit unerlässlich ist. Die Aufsichtsbehörde regelt die Einzelheiten.
-
 24
 
 Kollektivanlagenverordnung
 
-Art. 69
-
 951.311
+
+2 Die SICAV darf bewegliches und unbewegliches Vermögen erwerben, das für die
+
+unmittelbare Ausübung ihrer betrieblichen Tätigkeit unerlässlich ist. Die Aufsichtsbehörde regelt die Einzelheiten.
+Art. 69
 
 Gegenstand von Umbrella-Fonds
 (Art. 92 ff. KAG)
@@ -1801,19 +1804,20 @@ Leerverkäufe von Anlagen nach Absatz 1 Buchstaben a–d.
 3 In anderen als in Absatz 1 genannten Anlagen dürfen höchstens 10 Prozent des
 
 Fondsvermögens angelegt werden.
+
+25
+
+951.311
+
+Kredit
+
 4 Eine
 
 Fondsleitung, die auch die individuelle Vermögensverwaltung nach Artikel 29 Buchstabe a des Gesetzes anbietet, darf das Vermögen der Anlegerin oder des
 Anlegers weder ganz noch teilweise in Anteilen der von ihr verwalteten kollektiven
 Kapitalanlagen anlegen, es sei denn, die Kundin oder der Kunde hat zuvor eine
 allgemeine Zustimmung gegeben.
-
-25
-
-951.311
 Art. 71
-
-Kredit
 
 Effekten
 (Art. 54 KAG)
@@ -1945,16 +1949,14 @@ diese liquide und bewertbar sind sowie an einer Börse oder an einem anderen ger
 
 dem Publikum offen stehenden Markt gehandelt werden, dürfen nur erworben werden, wenn die Emission oder der Emittent Vorschriften über den Gläubiger- und den
 Anlegerschutz unterliegt und wenn die Geldmarktinstrumente begeben oder garantiert sind von:
+a.
 
+der Schweizerischen Nationalbank;
 27
 
 951.311
 
 Kredit
-
-a.
-
-der Schweizerischen Nationalbank;
 
 b.
 
@@ -2024,14 +2026,7 @@ darf das Pensionsgeschäft mit den genannten Instituten abgewickelt werden.
 3 Die Effektenleihe und das Pensionsgeschäft sind in einem standardisierten Rah-
 
 menvertrag zu regeln.
-
-28
-
-Kollektivanlagenverordnung
-
 Art. 77
-
-951.311
 
 Aufnahme und Gewährung von Krediten; Belastung
 des Fondsvermögens
@@ -2041,9 +2036,15 @@ des Fondsvermögens
 
 a.
 
+28
+
 keine Kredite gewährt und keine Bürgschaften abgeschlossen werden;
 
+Kollektivanlagenverordnung
+
 b.
+
+951.311
 
 höchstens 25 Prozent des Nettofondsvermögens verpfändet oder zur Sicherung übereignet werden.
 
@@ -2093,18 +2094,17 @@ OTC-Geschäften bei derselben Gegenpartei anlegen.
 2 Ist die Gegenpartei eine Bank nach Artikel 70 Absatz 1 Buchstabe e, so erhöht sich
 
 diese Limite auf 10 Prozent des Fondsvermögens.
-
-29
-
-951.311
-
-Kredit
-
 3 Die derivativen Finanzinstrumente und die Forderungen gegen Gegenparteien aus
 
 OTC-Geschäften sind in die Risikoverteilungsvorschriften nach den Artikeln 73 und
 78–84 einzubeziehen. Dies gilt nicht für Derivate auf Indizes, welche die Voraussetzungen nach Artikel 82 Absatz 1 Buchstabe b erfüllen.
+
+29
+
+951.311
 Art. 81
+
+Kredit
 
 Gesamtbeschränkungen
 (Art. 57 KAG)
@@ -2155,9 +2155,6 @@ Ausnahmen für öffentlich garantierte oder begebene Anlagen
 
 gens in Effekten oder Geldmarktinstrumenten desselben Emittenten anlegen, sofern
 diese begeben oder garantiert werden von:
-
-30
-
 a.
 
 einem OECD-Staat;
@@ -2171,18 +2168,20 @@ c.
 einer internationalen Organisation öffentlichrechtlichen Charakters, der die
 Schweiz oder ein Mitgliedstaat der Europäischen Union angehört.
 
-Kollektivanlagenverordnung
-
-951.311
-
 2 Mit Bewilligung der Aufsichtsbehörde dürfen sie bis 100 Prozent des Fondsver-
 
 mögens in Effekten oder Geldmarktinstrumenten desselben Emittenten anlegen. In
 diesem Fall sind folgende Regeln zu berücksichtigen:
 a.
 
+30
+
 Die Anlagen sind in Effekten oder Geldmarktinstrumente aus mindestens
 sechs verschiedenen Emissionen aufgeteilt.
+
+Kollektivanlagenverordnung
+
+951.311
 
 b.
 
@@ -2272,7 +2271,14 @@ Zulässige Anlagen
 1 Die Anlagen von Immobilienfonds sind im Fondsreglement ausdrücklich zu nen-
 
 nen.
-2 Als Grundstücke nach Artikel 59 Absatz 1 Buchstabe a des Gesetzes gelten:
+2 Als Grundstücke nach Artikel 59 Absatz 1 Buchstabe a des Gesetzes, die gestützt
+
+auf die Anmeldung der Fondsleitung auf deren Namen unter Anmerkung der Zugehörigkeit zum Immobilienfonds oder auf den Namen der SICAV im Grundbuch
+eingeschrieben werden, gelten:15
+
+15
+
+32
 
 a.
 
@@ -2304,9 +2310,13 @@ f.
 
 Baurechtsgrundstücke.
 
-3 Als weitere Anlagen sind zulässig:
+Fassung gemäss Ziff. I der V vom 13. Febr. 2008 (AS 2008 571).
 
-32
+Kollektivanlagenverordnung
+
+951.311
+
+3 Als weitere Anlagen sind zulässig:
 
 a.
 
@@ -2316,10 +2326,6 @@ b.
 
 Beteiligungen an und Forderungen gegen Immobiliengesellschaften nach
 Artikel 59 Absatz 1 Buchstabe b des Gesetzes;
-
-Kollektivanlagenverordnung
-
-951.311
 
 c.
 
@@ -2382,15 +2388,6 @@ bei gewöhnlichem Miteigentum
 1 Die Fondsleitung und die SICAV üben einen beherrschenden Einfluss aus, wenn
 
 sie über die Mehrheit der Miteigentumsanteile und Stimmen verfügen.
-2 Sie haben sich in einer Nutzungs- und Verwaltungsordnung nach Artikel 647
-
-Absatz 1 des Zivilgesetzbuches (ZGB)12 alle in den Artikeln 647a–651 ZGB vorgesehenen Rechte, Massnahmen und Handlungen vorzubehalten.
-3 Das Vorkaufsrecht nach Artikel 682 ZGB darf vertraglich nicht aufgehoben wer-
-
-den.
-12
-
-SR 210
 
 33
 
@@ -2398,6 +2395,12 @@ SR 210
 
 Kredit
 
+2 Sie haben sich in einer Nutzungs- und Verwaltungsordnung nach Artikel 647
+
+Absatz 1 des Zivilgesetzbuches (ZGB)16 alle in den Artikeln 647a–651 ZGB vorgesehenen Rechte, Massnahmen und Handlungen vorzubehalten.
+3 Das Vorkaufsrecht nach Artikel 682 ZGB darf vertraglich nicht aufgehoben wer-
+
+den.
 4 Miteigentumsanteile
 
 an Gemeinschaftsanlagen im Zusammenhang mit Grundstücken der kollektiven Kapitalanlage, die zu einer Gesamtüberbauung gehören,
@@ -2445,18 +2448,21 @@ wollen, sind von mindestens einem Schätzungsexperten schätzen zu lassen.
 3 Die Aufsichtsbehörde kann bei der Veräusserung von Grundstücken von der Schät-
 
 zungspflicht nach Absatz 1 befreien.
+16
+
+34
+
+SR 210
+
+Kollektivanlagenverordnung
+
+951.311
+
 4 Die
 
 Fondsleitung und die SICAV müssen eine Veräusserung unter oder den
 Erwerb über dem Schätzungswert gegenüber der Revisionsstelle begründen.
-
-34
-
-Kollektivanlagenverordnung
-
 Art. 93
-
-951.311
 
 Bewertung der zur kollektiven Kapitalanlage
 gehörenden Grundstücke
@@ -2505,19 +2511,20 @@ Sonderbefugnisse
 
 rechte nach Artikel 65 Absatz 2 des Gesetzes darf die Belastung aller Grundstücke
 im Durchschnitt nicht mehr als die Hälfte des Verkehrswertes betragen.
+
+35
+
+951.311
+
+Kredit
+
 2 Lassen die Fondsleitung und die SICAV Bauten erstellen oder führen sie Gebäude-
 
 sanierungen durch, so dürfen sie für die Zeit der Vorbereitung, des Baus oder der
 Gebäudesanierung der Ertragsrechnung des Immobilienfonds für Bauland und
 angefangene Bauten einen Bauzins zum marktüblichen Satz gutschreiben, sofern
 dadurch die Kosten den geschätzten Verkehrswert nicht übersteigen.
-
-35
-
-951.311
 Art. 97
-
-Kredit
 
 Ausgabe von Immobilienfondsanteilen
 (Art. 66 KAG)
@@ -2565,6 +2572,8 @@ Zulässige Anlagen
 
 1 Als Anlagen von übrigen Fonds sind namentlich zugelassen:
 
+36
+
 a.
 
 Effekten;
@@ -2590,20 +2599,17 @@ f.
 derivative Finanzinstrumente, denen als Basiswerte Effekten, kollektive
 Kapitalanlagen, Geldmarktinstrumente, derivative Finanzinstrumente, Indizes, Zinssätze, Wechselkurse, Kredite, Währungen, Edelmetalle, Commodities oder ähnliches zu Grunde liegen;
 
+Kollektivanlagenverordnung
+
 g.
+
+951.311
 
 strukturierte Produkte, die sich auf Effekten, kollektive Kapitalanlagen, Geldmarktinstrumente, derivative Finanzinstrumente, Indizes, Zinssätze, Wechselkurse, Währungen, Edelmetalle, Commodities oder ähnliches beziehen.
 
 2 Für übrige Fonds für alternative Anlagen kann die Aufsichtsbehörde weitere Anla-
 
 gen wie Commodities, Waren und Warenpapiere zulassen.
-
-36
-
-Kollektivanlagenverordnung
-
-951.311
-
 3 Anlagen gemäss Artikel 69 Absatz 2 des Gesetzes sind im Fondsreglement aus-
 
 drücklich zu nennen.
@@ -2622,11 +2628,7 @@ a.
 Kredite in der Höhe von höchstens 25 Prozent des Nettofondsvermögens
 aufnehmen;
 
-b.
-
-höchstens 60 Prozent des Fondsvermögens verpfänden oder zur Sicherung
-übereignen;
-
+b.17 höchstens 60 Prozent des Nettofondsvermögens verpfänden oder zur Sicherung übereignen;
 c.
 
 ein Gesamtengagement von höchstens 225 Prozent des Nettofondsvermögens eingehen;
@@ -2642,11 +2644,7 @@ a.
 Kredite in der Höhe von höchstens 50 Prozent des Nettofondsvermögens
 aufnehmen;
 
-b.
-
-höchstens 100 Prozent des Fondsvermögens verpfänden oder zur Sicherung
-übereignen;
-
+b.18 höchstens 100 Prozent des Nettofondsvermögens verpfänden oder zur Sicherung übereignen;
 c.
 
 ein Gesamtengagement von höchstens 600 Prozent des Nettofondsvermögens eingehen;
@@ -2665,6 +2663,10 @@ Abweichungen
 (Art. 69–71 KAG)
 
 Die Aufsichtsbehörde kann im Einzelfall Abweichungen zulassen von den Bestimmungen über:
+
+17
+18
+
 a.
 
 die zulässigen Anlagen;
@@ -2672,6 +2674,15 @@ die zulässigen Anlagen;
 b.
 
 die Anlagetechniken;
+
+Fassung gemäss Ziff. I der V vom 13. Febr. 2008 (AS 2008 571).
+Fassung gemäss Ziff. I der V vom 13. Febr. 2008 (AS 2008 571).
+
+37
+
+951.311
+
+Kredit
 
 c.
 
@@ -2681,12 +2692,7 @@ d.
 
 die Risikoverteilung.
 
-37
-
-951.311
 Art. 102
-
-Kredit
 
 Risikohinweis
 (Art. 71 Abs. 3 KAG)
@@ -2782,19 +2788,19 @@ Art. 108
 Einzahlung; Verurkundung von Anteilen
 (Art. 78 Abs. 1 und 2 KAG)
 
-1 Als Zahlstelle ist eine Bank im Sinne des Bankengesetzes13 oder die Schweizeri-
+1 Als Zahlstelle ist eine Bank im Sinne des Bankengesetzes19 oder die Schweizeri-
 
 sche Post vorzusehen.
 2 Sofern das Fondsreglement die Auslieferung von Anteilscheinen vorsieht, verurkun-
 
 det die Depotbank auf Verlangen der Anlegerin oder des Anlegers deren oder dessen
-Rechte in Wertpapieren (Art. 965 OR14) ohne Nennwert. Diese Wertpapiere können
+Rechte in Wertpapieren (Art. 965 OR20) ohne Nennwert. Diese Wertpapiere können
 auf den Namen oder die Inhaberin oder den Inhaber lauten. Auf den Namen lautende
 Anteilscheine sind als Ordrepapiere (Art. 967 und 1145 OR) auszugestalten.
 3 Anteilscheine dürfen erst nach Bezahlung des Ausgabepreises ausgegeben werden.
 4 Die Ausgabe von Fraktionsanteilen ist nur bei Anlagefonds erlaubt.
-13
-14
+19
+20
 
 SR 952.0
 SR 220
@@ -3161,19 +3167,20 @@ Zulässige Anlagen
 anwendbar.
 2 Die Aufsichtsbehörde kann weitere Anlagen zulassen.
 
-44
-
-Kollektivanlagenverordnung
-
 Art. 124
-
-951.311
 
 Publikationsorgane
 (Art. 112 KAG)
 
 Artikel 39 gilt sinngemäss.
+
+44
+
+Kollektivanlagenverordnung
+
 Art. 125
+
+951.311
 
 Zwangsrückkauf
 (Art. 113 Abs. 3 KAG)
@@ -3192,7 +3199,8 @@ die Änderungen im Wortlaut kostenlos bezogen werden können.
 Art. 127
 
 Bezeichnung der ausländischen kollektiven Kapitalanlage
-(Art. 120 Abs. 2 Bst. c KAG)
+
+(Art. 120 Abs. 2 Bst. c und 122 KAG) 21
 
 Trägt eine ausländische kollektive Kapitalanlage eine Bezeichnung, die zu Täuschung oder Verwechslung Anlass gibt oder geben kann, so kann die Aufsichtsbehörde einen erläuternden Zusatz vorschreiben.
 Art. 128
@@ -3216,6 +3224,10 @@ Die Aufsichtsbehörde kann im Einzelfall für ausländische kollektive Anlagen e
 vereinfachtes und beschleunigtes Genehmigungsverfahren vorsehen, sofern solche
 Anlagen bereits von einer ausländischen Aufsichtsbehörde genehmigt wurden und
 das Gegenrecht gewährleistet ist.
+
+21
+
+Fassung gemäss Ziff. I der V vom 13. Febr. 2008 (AS 2008 571).
 
 45
 
@@ -3283,11 +3295,15 @@ Prospekt, Statuten oder Fondsvertrag sowie der Jahres- und Halbjahresbericht bez
 3 Der
 
 Vertreter reicht die Jahres- und Halbjahresberichte der Aufsichtsbehörde
-unverzüglich ein, meldet ihr Änderungen der massgeblichen Dokumente unverzüglich und veröffentlicht diese anschliessend in den Publikationsorganen. Die Artikel 39 Absatz 1 und 41 Absatz 1 zweiter Satz gelten sinngemäss.
+unverzüglich ein, meldet ihr Änderungen der massgeblichen Dokumente unverzüglich und veröffentlicht diese in den Publikationsorganen.22 Die Artikel 39 Absatz 1
+und 41 Absatz 1 zweiter Satz gelten sinngemäss.
 
 4 Er veröffentlicht die Nettoinventarwerte von Anteilen in regelmässigen Abständen.
+22
 
 46
+
+Fassung gemäss Ziff. I der V vom 13. Febr. 2008 (AS 2008 571).
 
 Kollektivanlagenverordnung
 
@@ -3368,13 +3384,13 @@ noch Vermögen verwaltet.
 
 Kredit
 
-2 Gesellschaften, die aufgrund des Bankengesetzes15 als Revisionsstellen von Ban-
+2 Gesellschaften, die aufgrund des Bankengesetzes23 als Revisionsstellen von Ban-
 
 ken anerkannt sind, bedürfen für die Prüfung der Bewilligungsträger und der kollektiven Kapitalanlagen keiner besonderen Bewilligung.
 3 Für Revisionsstellen kollektiver Kapitalanlagen für alternative Anlagen kann die
 
 Aufsichtsbehörde zusätzliche Anforderungen aufstellen.
-Art. 13616
+Art. 13624
 
 Erleichterte Voraussetzungen der Anerkennung
 (Art. 127 KAG)
@@ -3385,7 +3401,7 @@ die Revision von Vermögensverwalterinnen und Vermögensverwaltern
 (Art. 126 Abs. 1 Bst. e KAG) und Vertretern ausländischer kollektiver Kapitalanlagen (Art. 126 Abs. 1 Bst. f KAG) werden auch Revisionsunternehmen zugelassen, die:
 a.
 
-als Revisionsexperten nach dem Revisionsaufsichtsgesetz vom 16. Dezember 200517 zugelassen sind;
+als Revisionsexperten nach dem Revisionsaufsichtsgesetz vom 16. Dezember 200525 zugelassen sind;
 
 b.
 
@@ -3406,7 +3422,7 @@ als Revisionsexpertinnen oder Revisionsexperten nach dem Revisionsaufsichtsgeset
 b.
 
 über eine Fachpraxis von mindestens fünf Jahren in der Revision von
-Finanzintermediären nach Artikel 2 Absatz 3 des GwG18 im Bereich der
+Finanzintermediären nach Artikel 2 Absatz 3 des GwG26 im Bereich der
 Vermögensverwaltung oder der Anlageberatung verfügen oder sich über
 gleichwertige Kenntnisse ausweisen.
 
@@ -3423,10 +3439,10 @@ Bezeichnung der Revisionsstelle
 anerkannte Revisionsstelle mit der Revision zu beauftragen. Diese Pflicht gilt für
 Fondsleitungen auch in Bezug auf die von ihnen verwalteten kollektiven Kapitalanlagen.
 
-15
-16
-17
-18
+23
+24
+25
+26
 
 48
 
@@ -3660,8 +3676,8 @@ Mindestvermögen (Art. 35 Abs. 2) erfüllen.
 5 Nach Ablauf eines Jahres ab Inkrafttreten dieser Verordnung werden Solidarbürg-
 
 schaften nach Artikel 15 Absatz 1 Buchstabe e der Verordnung vom 19. Oktober
-199419 über die Anlagefonds nicht mehr als eigene Mittel anerkannt.
-19
+199427 über die Anlagefonds nicht mehr als eigene Mittel anerkannt.
+27
 
 [AS 1994 2547, 1997 85 Art. 57 Ziff. 2 2255 2779 II 64, 2000 2713, 2004 2073 3535]
 
@@ -4047,11 +4063,11 @@ Anhang 3
 
 Aufhebung und Änderung bisherigen Rechts
 I
-Die Verordnung über die Anlagefonds vom 19. Oktober 199420 wird aufgehoben.
+Die Verordnung über die Anlagefonds vom 19. Oktober 199428 wird aufgehoben.
 II
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-1. Handelsregisterverordnung vom 7. Juni 193721
+1. Handelsregisterverordnung vom 7. Juni 193729
 Art. 10 Abs. 1 Bst. ibis, iter, iquater
 ...
 Art. 41 zweiter Satz
@@ -4073,8 +4089,8 @@ Art. 104e
 Art. 104f
 ...
 
-20
-21
+28
+29
 
 58
 
@@ -4092,12 +4108,12 @@ Art. 104g
 Art. 104h
 ...
 
-2. Verordnung vom 3. Dezember 195422
+2. Verordnung vom 3. Dezember 195430
 über die Gebühren für das Handelsregister
 Art. 1 Abs. 1 Ziff. 7bis, 7ter, 7quater und Abs. 2 und 3
 ...
 
-22
+30
 
 SR 221.411.1. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 
