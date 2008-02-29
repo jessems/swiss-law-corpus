@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.151"
 title: "Verordnung über die Gebühren in den Bereichen Gesundheit, Soziales und Zivilschutz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/747/de"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/751/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/195"
 format: "pdf"
 ---
@@ -168,6 +168,7 @@ einer Gebühr verzichtet werden.
 1
 
 § 3
+1
 Die Gebühren für die Behandlung von Gesuchen um Erteilung von Andere Berufe
 GesundheitsBerufsausübungsbewilligungen an andere Berufe der Gesundheitspflege der
 pflege
@@ -198,66 +199,38 @@ Fr. 200.–
 
 Gebühren im Gesundheits- und Zivilschutzwesen
 
+Fr. 500.–
 b) 1) Drogisten
 Stellvertreterbewilligung 2)
+Fr. 100.–
 c) Fusspfleger
+Fr. 200.–
 d) Hebammen
+Fr. 200.–
 e) Krankenschwestern und Krankenpfleger
+Fr. 200.–
 f) ... 3)
 g) Physiotherapeuten
+Fr. 200.–
 h) Psychotherapeuten
+Fr. 250.–
 i) 4) Medizinische Masseure
+Fr. 200.–
 k) 5) Dentalhygieniker
+Fr. 200.–
 l) 6) Ergotherapeuten
+Fr. 200.–
 m) 7) Ernährungsberater
+Fr. 200.–
 n) 8) Logopäden
+Fr. 200.–
 o) 9) Mütter- und Väterberaterinnen
+Fr. 200.–
 p) 10)Akupunkteure
-
-Organisationen
-und Betriebe der
-Gesundheitspflege
-
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-
-500.–
-100.–
-200.–
-200.–
-200.–
-
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-
-200.–
-250.–
-200.–
-200.–
-200.–
-200.–
-200.–
-200.–
-200.–
-
-§ 3a 11)
-Die Gebühren für die Behandlung von Gesuchen um Erteilung von
-Bewilligungen an Organisationen und Betriebe der Gesundheitspflege
-betragen:
-a) Organisationen der Krankenpflege und Hilfe zu Hause
-Fr. 500.–
-b) Organisationen der Ergotherapie
-Fr. 500.–
+Fr. 200.–
+2
+Die Gebühr für die Erstellung einer Unbedenklichkeitsbestätigung
+beträgt Fr. 50.–. 11)
 
 1) Fassung gemäss Verordnung vom 24. November 1999, in Kraft seit 1. Januar
 
@@ -289,9 +262,9 @@ Fr. 500.–
 10) Eingefügt durch Verordnung vom 4. Juli 2007, in Kraft seit 1. September 2007
 
 (AGS 2007 S. 129).
-11) Eingefügt durch Verordnung vom 24. November 1999, in Kraft seit 1. Januar
+11) Eingefügt durch Verordnung vom 4. Juli 2007, in Kraft seit 1. September 2007
 
-2000 (AGS 1999 S. 381).
+(AGS 2007 S. 129).
 
 4
 
@@ -299,12 +272,19 @@ Gebühren im Gesundheits- und Zivilschutzwesen
 
 301.151
 
+§ 3a 1)
+Die Gebühren für die Behandlung von Gesuchen um Erteilung von Organisationen
+Betriebe der
+Bewilligungen an Organisationen und Betriebe der Gesundheitspflege und
+Gesundheitsbetragen:
+pflege
+a) Organisationen der Krankenpflege und Hilfe zu Hause
+Fr. 500.–
+b) Organisationen der Ergotherapie
+Fr. 500.–
 c) Laboratorien, welche medizinische Analysen durchführen Fr. 500.–
 d) Abgabestellen für Mittel und Gegenstände
 Fr. 500.–
-2
-Die Gebühr für die Erstellung einer Unbedenklichkeitsbestätigung
-beträgt Fr. 50.–. 1)
 § 4 2)
 1
 Die Gebühren für die Behandlung von Gesuchen um Erteilung von Vollzug der
@@ -346,10 +326,9 @@ Fr. 250.– pro Stunde.
 Die Gebühren für Bewilligungen für die Anwendung von Präparaten
 zu Versuchen am Menschen betragen nach Aufwand Fr. 200.– bis
 Fr. 1'000.–.
+1) Eingefügt durch Verordnung vom 24. November 1999, in Kraft seit 1. Januar
 
-1) Eingefügt durch Verordnung vom 4. Juli 2007, in Kraft seit 1. September 2007
-
-(AGS 2007 S. 129).
+2000 (AGS 1999 S. 381).
 2) Fassung gemäss Verordnung vom 4. Juli 2007, in Kraft seit 1. September 2007
 
 (AGS 2007 S. 129).
@@ -758,7 +737,8 @@ Gebühren im Gesundheits- und Zivilschutzwesen
 Die Gebühr für die Erstellung einer Ausfuhrbescheinigung beträgt Fr.
 80.–.
 3
-Die Gebühren für Dienstleistungen beim Vollzug der Tierseuchenverordnung (TSV) vom 27. Juni 1995 1) betragen:
+Die Gebühren für Dienstleistungen und Massnahmen beim Vollzug der
+Tierseuchenverordnung (TSV) vom 27. Juni 1995 betragen 1):
 a) Bewilligung gemäss Art. 27 Abs. 1 TSV
 Fr. 50.– bis Fr. 100.–
 b) Ausfuhrkontrollen für Märkte,
@@ -785,38 +765,33 @@ Fr. 200.– bis Fr. 500.–
 h) weitere Kontrollen im Vollzugsbereich
 der TSV, die zu Beanstandungen führen
 Fr. 50.– bis Fr. 1'500.–
+2)
+i) Aufwendungen der tierseuchenpolizeilichen Organe
+als Folge der Unterlassung der Mitwirkungspflicht
+gemäss Art. 59 Abs. 2 TSV nach Massgabe
+des verursachten Zeitaufwands
+Fr. 50.– bis Fr. 3'000.–.
 2
 
 Projektgenehmigungen
 Schwimmbäder
 
-Projektgenehmigungen
-Zivilschutz
-
-§ 12 2)
+§ 12 3)
 Die Gebühren für Projektgenehmigungen gemäss den Bestimmungen der
 Verordnung über die öffentlichen Bäder (Bäderverordnung, BäV) vom
-21. März 2001 3) betragen Fr. 200.– bis Fr. 800.–.
-§ 13 4)
-Für die Prüfung und Genehmigung von Schutzraumprojekten durch die
-Abteilung Militär und Bevölkerungsschutz wird eine nach der Grösse des
-Bauprojekts abgestufte Gebühr erhoben.
-2
-Die Gebühren betragen:
-a) bei Projekten mit 1 bis 13 Schutzplätzen
-Fr. 225.–
-b) bei Projekten mit 14 bis 50 Schutzplätzen
-Fr. 335.–
-1
+21. März 2001 4) betragen Fr. 200.– bis Fr. 800.–.
 
-1) SR 916.401
-2) Fassung gemäss Verordnung vom 4. Juli 2007, in Kraft seit 1. September 2007
+1) Fassung
 
+des Einleitungssatzes gemäss Ziff. II. der Verordnung über die
+Bekämpfung der Bovinen Virus-Diarrhoe (Verordnung BVD) vom
+19. Dezember 2007, in Kraft seit 1. März 2008 (AGS 2008 S. 15).
+2) Eingefügt durch Ziff. II. der Verordnung über die Bekämpfung der Bovinen
+Virus-Diarrhoe (Verordnung BVD) vom 19. Dezember 2007, in Kraft seit 1.
+März 2008 (AGS 2008 S. 15).
+3) Fassung gemäss Verordnung vom 4. Juli 2007, in Kraft seit 1. September 2007
 (AGS 2007 S. 129).
-3) SAR 325.211
-4) Fassung gemäss Verordnung vom 4. Juli 2007, in Kraft seit 1. September 2007
-
-(AGS 2007 S. 129).
+4) SAR 325.211
 
 12
 
@@ -824,11 +799,22 @@ Gebühren im Gesundheits- und Zivilschutzwesen
 
 301.151
 
-bei Projekten mit 51 bis 200 Schutzplätzen
+§ 13 1)
+1
+Für die Prüfung und Genehmigung von Schutzraumprojekten durch die ProjektAbteilung Militär und Bevölkerungsschutz wird eine nach der Grösse des genehmigungen
+Zivilschutz
+Bauprojekts abgestufte Gebühr erhoben.
+2
+Die Gebühren betragen:
+a) bei Projekten mit 1 bis 13 Schutzplätzen
+Fr. 225.–
+b) bei Projekten mit 14 bis 50 Schutzplätzen
+Fr. 335.–
+c) bei Projekten mit 51 bis 200 Schutzplätzen
 Fr. 450.–
-bei speziellen Schutzraumprojekten (TWS)
+d) bei speziellen Schutzraumprojekten (TWS)
 Fr. 2'450.–
-bei Sanierungsprojekten bestehender Schutzräume
+e) bei Sanierungsprojekten bestehender Schutzräume
 1. mit 1 bis 50 Schutzplätzen
 Fr. 700.–
 2. mit 51 bis 200 Schutzplätzen
@@ -841,11 +827,7 @@ inklusive Nachkontrolle, richten sich nach Aufwand und betragen
 Fr. 200.– bis Fr. 2'500.–.
 4
 Die Gebühr für den Entscheid der Abteilung Militär und Bevölkerungsschutz über die Befreiung vom Schutzraumbau sowie für die Neubeurteilung aufgrund von Projektänderungen beträgt pro Baugesuch Fr. 225.–.
-c)
-d)
-e)
-
-§ 13a 1)
+§ 13a 2)
 § 14
 Bei Rückzug eines Bewilligungsgesuches kann auf die Erhebung einer Verzicht auf
 Gebühren
@@ -855,11 +837,14 @@ Gebühr verzichtet werden.
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt Inkrafttreten
 am 1. August 1991 in Kraft.
 2
-Die Verordnung über die Gebühren auf dem Gebiete des Gesundheitswesens vom 17. März 1975 2) ist aufgehoben.
+Die Verordnung über die Gebühren auf dem Gebiete des Gesundheitswesens vom 17. März 1975 3) ist aufgehoben.
 
-1) Aufgehoben durch Verordnung vom 4. Juli 2007, in Kraft seit 1. September
+1) Fassung gemäss Verordnung vom 4. Juli 2007, in Kraft seit 1. September 2007
+
+(AGS 2007 S. 129).
+2) Aufgehoben durch Verordnung vom 4. Juli 2007, in Kraft seit 1. September
 
 2007 (AGS 2007 S. 129).
-2) AGS Bd. 9 S. 82; Bd. 13 S. 321
+3) AGS Bd. 9 S. 82; Bd. 13 S. 321
 
 13
