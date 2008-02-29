@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110"
 title: "Règlement d'application de la loi sur la formation professionnelle"
 lang: "fr"
-version: "2006-08-21"
-source: "https://www.lexfind.ch/tolv/53613/fr"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/53615/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10091"
 format: "pdf"
 ---
@@ -16,6 +16,10 @@ août
 
 Règlement
 d’application de la loi sur la formation professionnelle
+
+Etat au
+er
+1 mars 2008
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
@@ -1561,6 +1565,7 @@ Art. 81
 Le service est notamment compétent pour (art. 60 LFP):
 
 a) exercer la surveillance directe de la formation professionnelle;
+
 6)
 
 RSN 414.11
@@ -1947,13 +1952,12 @@ TITRE VIII
 Dispositions transitoires et finales
 Voies de droit
 
-Art. 104 1Les décisions prises en application du présent règlement peuvent
-faire l'objet d'un recours dans les 20 jours au département, puis dans le même
-délai auprès du Tribunal administratif.
+Art. 1047) 1Les décisions prises en application du présent règlement peuvent
+faire l'objet d'un recours au département, puis auprès du Tribunal administratif.
 2
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-19797), s'applique pour le surplus.
+19798), s'applique pour le surplus.
 Dispositions
 transitoires
 
@@ -1966,65 +1970,66 @@ Abrogation
 
 Art. 106 Sont abrogés:
 – le règlement d'application de la loi sur la formation professionnelle, du 14
-juin 19828);
+juin 19829);
 – le règlement organique temporaire d'application de la loi sur la formation
-professionnelle, du 21 septembre 20059).
+professionnelle, du 21 septembre 200510).
 
 Modifications
 
 Art. 107 1L'arrêté instituant l'obligation de fournir une attestation médicale
 avant l'entrée en apprentissage dans les professions de boulanger et de
-boulanger–pâtissier, du 11 avril 198410), est modifié comme suit:
-Art. 3, al. 211)
-Art. 412)
+boulanger–pâtissier, du 11 avril 198411), est modifié comme suit:
+Art. 3, al. 212)
+Art. 413)
 2
 
 L'arrêté instituant l'obligation de fournir une attestation médicale avant l'entrée
 en apprentissage dans les professions de cuisinier, cuisinière ou de
-sommelier, sommelière, du 11 avril 198413), est modifié comme suit:
-Art. 3, al. 214)
-Art. 415)
+sommelier, sommelière, du 11 avril 198414), est modifié comme suit:
+Art. 3, al. 215)
+Art. 416)
 3
 
 L'arrêté instituant l'obligation de fournir une attestation médicale avant l'entrée
 en apprentissage dans la profession de peintre en automobiles, du 28 août
-198416), est modifié comme suit:
-Art. 3, al. 217)
+198417), est modifié comme suit:
+
 7)
 
+Teneur selon A du 18 février 2008 (FO 2008 N° 14)
 RSN 152.130
-RLN VIII 299
 9)
-FO 2005 N° 74
+RLN VIII 299
 10)
-RSN 414.301.1
+FO 2005 N° 74
 11)
-Texte inséré dans ledit A
+RSN 414.301.1
 12)
 Texte inséré dans ledit A
 13)
-RSN 414.301.2
-14)
 Texte inséré dans ledit A
+14)
+RSN 414.301.2
 15)
 Texte inséré dans ledit A
 16)
-RSN 414.301.3
-17)
 Texte inséré dans ledit A
+17)
+RSN 414.301.3
 8)
 
 25
 
 414.110
-Art. 418)
+Art. 3, al. 218)
+Art. 419)
 4
 
 L'arrêté instituant l'obligation de fournir une attestation médicale avant l'entrée
 en apprentissage dans la profession de peintre en bâtiment, du 28 août
-198419), est modifié comme suit:
-Art. 3, al. 220)
-Art. 421)
+198420), est modifié comme suit:
+Art. 3, al. 221)
+Art. 422)
 Entrée en vigueur
 
 Art. 108 1Le présent règlement entre en vigueur le 21 août 2006.
@@ -2036,10 +2041,12 @@ législation neuchâteloise.
 18)
 
 Texte inséré dans ledit A
-RSN 414.310.4
-20)
 Texte inséré dans ledit A
+20)
+RSN 414.310.4
 21)
+Texte inséré dans ledit A
+22)
 Texte inséré dans ledit A
 19)
 
