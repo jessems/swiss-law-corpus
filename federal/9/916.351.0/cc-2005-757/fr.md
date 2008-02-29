@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/757"
 title: "Ordonnance du 23 novembre 2005 sur la qualité du lait (OQL)"
 short: "OQL"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/757/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-757-20080101-fr-pdf-a.pdf"
+version: "2008-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/757/20080301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-757-20080301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la qualité du lait
 916.351.0
 
 (OQL)
-du 23 novembre 2005 (Etat le 1er janvier 2008)
+du 23 novembre 2005 (Etat le 1er mars 2008)
 
 Le Conseil fédéral suisse,
 vu l’art. 37 de la loi du 9 octobre 1992 sur les denrées alimentaires1,
@@ -279,8 +279,7 @@ vembre 2007 sur la coordination des inspections10.11
 
 RS 946.512
 RS 910.15
-Introduit par le ch. 2 de l'annexe à l'O du 14 nov. 2007 sur la coordination des inspections,
-en vigueur depuis le 1er janv. 2008 (RS 910.15).
+Introduit par le ch. 2 de l’annexe à l’O du 14 nov. 2007 sur la coordination des inspections, en vigueur depuis le 1er janv. 2008 (RS 910.15).
 
 916.351.0
 
@@ -316,18 +315,11 @@ Interdiction de livrer du lait, critères
 1 L’autorité d’exécution cantonale compétente décide l’interdiction de livrer le lait
 
 contre un producteur:
-a.
-
-à la cinquième contestation en l’espace de cinq mois en raison d’une teneur
-en germes trop élevée; un échantillon présentant une teneur en germes de
-1 000 000 impulsions/ml ou plus dans du lait de vache équivaut à deux
-contestations;
-
-b.
-
-à la cinquième contestation en l’espace de cinq mois en raison du nombre de
-cellules dans du lait de vache;
-
+a.15 à la cinquième contestation concernant le nombre de germes en l’espace de
+cinq mois d’analyses; un échantillon présentant un nombre de germes de
+300 000 ou plus dans du lait de vache équivaut à deux contestations;
+b. 16 à la cinquième contestation concernant les cellules somatiques dans du lait
+de vache en l’espace de cinq mois d’analyses;
 c.
 
 à chaque détection de substances inhibitrices.
@@ -343,13 +335,16 @@ exploitations fautives.
 
 13
 14
+15
+16
 
 Le texte de cette norme est disponible auprès de l’Association suisse de normalisation,
 Bürglistrasse 29, 8400 Winterthour (www.snv.ch), tél.: 052 224 54 82,
 fax: 052 224 54 74, courriel: verkauf@snv.ch..
 RS 946.512
-Introduit par le ch. 2 de l'annexe à l'O du 14 nov. 2007 sur la coordination des inspections,
-en vigueur depuis le 1er janv. 2008 (RS 910.15).
+Introduit par le ch. 2 de l’annexe à l’O du 14 nov. 2007 sur la coordination des inspections, en vigueur depuis le 1er janv. 2008 (RS 910.15).
+Nouvelle teneur selon le ch. I de l'O du 13 fév. 2008 (RO 2008 565).
+Nouvelle teneur selon le ch. I de l'O du 13 fév. 2008 (RO 2008 565).
 
 5
 
@@ -376,14 +371,14 @@ Art. 17
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 7 décembre 1998 sur la qualité du lait15 est abrogée.
+L’ordonnance du 7 décembre 1998 sur la qualité du lait17 est abrogée.
 Art. 18
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2007.
 
-15
+17
 
 6
 

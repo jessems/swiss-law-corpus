@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/757"
 title: "Ordinanza del 23 novembre 2005 concernente la qualità del latte (OQL)"
 short: "OQL"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/757/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-757-20080101-it-pdf-a.pdf"
+version: "2008-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/757/20080301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-757-20080301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente la qualità del latte
 916.351.0
 
 (OQL)
-del 23 novembre 2005 (Stato 1° gennaio 2008)
+del 23 novembre 2005 (Stato 1° marzo 2008)
 
 Il Consiglio federale svizzero,
 visto l’articolo 37 della legge del 9 ottobre 19921 sulle derrate alimentari;
@@ -276,13 +276,13 @@ vari tipi di organismi che effettuano attività di ispezione» e secondo l’ord
 
 RS 946.512
 RS 910.15
-Introdotto dal n. 2 dell'all. all'O del 14 nov. 2007 sul coordinamento dei controlli, in
+Introdotto dal n. 2 dell’all. all’O del 14 nov. 2007 sul coordinamento dei controlli, in
 vigore dal 1° gen. 2008 (RS 910.15).
 Il testo di questa norma può essere chiesto all’Associazione svizzera di normazione
 (SNV), Bürglistrasse 29, 8400 Winterthur (www.snv.ch), telefono: 052 224 54 82,
 fax: 052 224 54 74, indirizzo di posta elettronica: verkauf@snv.ch.
 RS 946.512
-Introdotto dal n. 2 dell'all. all'O del 14 nov. 2007 sul coordinamento dei controlli, in
+Introdotto dal n. 2 dell’all. all’O del 14 nov. 2007 sul coordinamento dei controlli, in
 vigore dal 1° gen. 2008 (RS 910.15).
 
 916.351.0
@@ -307,15 +307,11 @@ Sospensione della fornitura di latte, criteri
 1 L’autorità d’esecuzione cantonale competente dispone la sospensione della forni-
 
 tura di latte contro un produttore:
-a.
-
-alla quinta contestazione, nell’arco di cinque mesi, relativa al carico di germi; un prelievo con un carico di germi pari a 1 000 000 impulsi/ml o più nel
-latte vaccino conta come due contestazioni;
-
-b.
-
-alla quinta contestazione, nell’arco di cinque mesi, relativa al numero di cellule nel latte vaccino;
-
+a.15 alla quinta contestazione del numero di germi nell’arco di cinque mesi di
+analisi; un campione con un numero di germi di 300 000 o maggiore nel
+latte vaccino equivale a due contestazioni;
+b.16 alla quinta contestazione di cellule somatiche nel latte vaccino nell’arco di
+cinque mesi di analisi;
 c.
 
 ad ogni accertamento della presenza di sostanze inibitrici.
@@ -341,6 +337,12 @@ Esecuzione
 Salvo disposizioni contrarie, l’esecuzione della presente ordinanza spetta all’Ufficio
 federale.
 
+15
+16
+
+Nuovo testo giusta il n. I dell'O del 13 feb. 2008 (RU 2008 565).
+Nuovo testo giusta il n. I dell'O del 13 feb. 2008 (RU 2008 565).
+
 5
 
 916.351.0
@@ -350,14 +352,14 @@ Agricoltura
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 7 dicembre 199815 sulla qualità del latte è abrogata.
+L’ordinanza del 7 dicembre 199817 sulla qualità del latte è abrogata.
 Art. 18
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2007.
 
-15
+17
 
 6
 

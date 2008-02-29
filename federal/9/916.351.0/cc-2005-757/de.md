@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/757"
 title: "Milchqualitätsverordnung vom 23. November 2005 (MQV)"
 short: "MQV"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/757/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-757-20080101-de-pdf-a.pdf"
+version: "2008-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/757/20080301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-757-20080301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Milchqualitätsverordnung
 916.351.0
 
 (MQV)
-vom 23. November 2005 (Stand am 1. Januar 2008)
+vom 23. November 2005 (Stand am 1. März 2008)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 37 des Lebensmittelgesetzes vom 9. Oktober 19921
@@ -309,16 +309,10 @@ Milchliefersperre, Kriterien
 
 zuständige kantonale Vollzugsstelle verfügt die Milchliefersperre gegen
 Milchproduzentinnen oder Milchproduzenten:
-a.
-
-bei der fünften Beanstandung der Keimbelastung innert fünf Monaten; eine
-Probe mit einer Keimbelastung von 1 000 000 Impulsen/ml oder mehr in
-Kuhmilch zählt als zwei Beanstandungen;
-
-b.
-
-bei der fünften Beanstandung der Zellzahl in Kuhmilch innert fünf Monaten;
-
+a.15 bei der fünften Beanstandung der Keimzahl innert fünf Untersuchungsmonaten; eine Probe mit einer Keimzahl von 300 000 oder mehr in Kuhmilch
+zählt als zwei Beanstandungen;
+b.16 bei der fünften Beanstandung der somatischen Zellen in Kuhmilch innert fünf
+Untersuchungsmonaten;
 c.
 
 bei jedem Nachweis von Hemmstoffen.
@@ -336,6 +330,12 @@ Rechtsschutz
 Der Rechtsschutz richtet sich nach den Artikeln 166-168 des Landwirtschaftsgesetzes
 vom 29. April 1998.
 
+15
+16
+
+Fassung gemäss Ziff. I der V vom 13. Febr. 2008 (AS 2008 565).
+Fassung gemäss Ziff. I der V vom 13. Febr. 2008 (AS 2008 565).
+
 5
 
 916.351.0
@@ -352,14 +352,14 @@ Art. 17
 
 Aufhebung bisherigen Rechts
 
-Die Milchqualitätsverordnung vom 7. Dezember 199815 wird aufgehoben.
+Die Milchqualitätsverordnung vom 7. Dezember 199817 wird aufgehoben.
 Art. 18
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
-15
+17
 
 6
 
