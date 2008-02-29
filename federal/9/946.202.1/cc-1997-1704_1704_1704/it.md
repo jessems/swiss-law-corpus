@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704"
 title: "Ordinanza del 25 giugno 1997 sull'esportazione, l'importazione e il transito dei beni utilizzabili a fini civili e militari e dei beni militari speciali (Ordinanza sul controllo dei beni a duplice impiego, OBDI)"
 short: "OBDI"
 lang: "it"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20070501-it-pdf-a.pdf"
+version: "2008-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20080301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20080301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ e dei beni militari speciali
 946.202.1
 
 (Ordinanza sul controllo dei beni a duplice impiego, OBDI)
-del 25 giugno 1997 (Stato 1° maggio 2007)
+del 25 giugno 1997 (Stato 1° marzo 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoverso 2, 11 e 22 capoverso 1 della legge del
@@ -60,7 +60,7 @@ RS 510.10
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 349).
 5
-Nuovo testo giusta il n. 63 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+Nuovo testo giusta il n. 63 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
 1° mag. 2007 (RS 631.01).
 
 1
@@ -112,7 +112,8 @@ materia d’esercizio, formazione, consulenza ecc.;
 
 g.
 
-valore dei beni: prezzo o valore secondo l’articolo 9 dell’ordinanza del 5 dicembre 19886 sulla statistica del commercio esterno.
+valore dei beni: prezzo o valore secondo l’articolo 9 dell’ordinanza del
+5 dicembre 19886 sulla statistica del commercio esterno.
 
 2 Nell’allegato 1 sono elencate altre definizioni.
 
@@ -138,7 +139,7 @@ nato negli allegati 2 e 3, ma che contiene componenti ivi menzionati che fanno p
 
 RS 632.14
 La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell'O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
 modifica è stato tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 349).
@@ -350,7 +351,7 @@ Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 200
 Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 349).
 Introdotto dal n. I dell’O del 21 nov. 2001 (RU 2002 349). Nuovo testo giusta il n. 63
-dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RS 631.01).
+dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RS 631.01).
 Nuovo testo giusta il n. I dell’O del 25 ago. 1999, in vigore dal 1° ott. 1999
 (RU 1999 2471).
 RS 946.202
@@ -495,7 +496,7 @@ Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 349).
 Nuovo testo giusta il n. I dell’O del 25 ago. 1999, in vigore dal 1° ott. 1999
 (RU 1999 2471).
-Nuovo testo giusta il n. 63 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+Nuovo testo giusta il n. 63 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
 1° mag. 2007 (RS 631.01).
 
 7
@@ -613,12 +614,12 @@ b.39 il richiedente è domiciliato o ha sede in Svizzera o nel Liechtenstein.
 38
 39
 
-Nuovo testo giusta il n. 63 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+Nuovo testo giusta il n. 63 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
 1° mag. 2007 (RS 631.01).
-Nuovo testo giusta il n. 63 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+Nuovo testo giusta il n. 63 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
 1° mag. 2007 (RS 631.01).
 RS 632.10, All.
-Nuovo testo giusta il n. 63 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+Nuovo testo giusta il n. 63 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
 1° mag. 2007 (RS 631.01).
 Nuovo testo giusta il n. I dell’O del 25 ago. 1999, in vigore dal 1° ott. 1999
 (RU 1999 2471).
@@ -684,7 +685,7 @@ beni sono destinati a un Paese menzionato nell’allegato 4.43
 
 10
 
-Nuovo testo giusta il n. 63 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+Nuovo testo giusta il n. 63 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
 1° mag. 2007 (RS 631.01).
 Abrogato dal n. I dell’O del 21 nov. 2001 (RU 2002 349).
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
@@ -743,7 +744,7 @@ sul controllo dei beni a duplice impiego.
 46
 47
 
-Nuovo testo giusta il n. 63 dell’all. 4 all'O del 1° nov. 2006 sulle dogane, in vigore dal
+Nuovo testo giusta il n. 63 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
 1° mag. 2007 (RS 631.01).
 Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 349).
@@ -832,11 +833,11 @@ Allegati 1–355
 
 55
 
-I testi degli all. 1–3 non sono pubblicati nella RU. Gli all. sono disponibili su internet al
-seguente indirizzo: (www.seco.admin.ch [Politica economica esterna/Controlli delle
-esportazioni/Beni a duplice impiego]). Pubblicazioni in estratto degli all. altresì possono
-essere chieste alla SECO, settore controlli all’esportazione/beni a duplice impiego.
-Fa fede il testo su internet (vedi RU 2006 2747).
+I testi di questi allegati 1–3 non sono pubblicati nella RU (vedi RU 2008 569).
+Gli allegati sono disponibili su Internet al seguente indirizzo: www.seco.admin.ch
+[Temi/Politica economica esterna/Controlli delle esportazioni/Beni a duplice impiego].
+Pubblicazioni in estratto degli allegati possono essere chieste alla SECO, settore controlli
+all’esportazione/beni a duplice impiego. Fa fede il testo su Internet.
 
 13
 
