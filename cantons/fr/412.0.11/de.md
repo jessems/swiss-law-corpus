@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.0.11"
 title: "Reglement über den Mittelschulunterricht"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/29537/de"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/29539/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6199"
 format: "pdf"
 ---
@@ -138,8 +138,8 @@ Mittelschulunterricht – R
 4. Allgemeine Vorbereitungsausbildung
 (Art. 15 und 17 MSG)
 Art. 13
-Mittelschuldiplom (Art. 15 MSG)
-Das Mittelschuldiplom ist der Nachweis über eine abgeschlossene
+Mittelschulausweis (Art. 15 MSG)
+Der Mittelschulausweis ist der Nachweis über eine abgeschlossene
 Ausbildung, die auf verschiedene weiterführende Bildungsgänge wie für
 Berufe im Gesundheitswesen und einige naturwissenschaftliche und sozialerzieherische Berufe vorbereitet.
 Art. 14
@@ -149,15 +149,15 @@ einem besonderen Reglement der EKSD geregelt, das insbesondere die
 interne Gliederung der Schule, die Beförderungsbedingungen und die
 Verhaltensregeln für die Schüler festlegt.
 2 Die allgemeine Vorbereitungsausbildung wird aufgrund des Programms
-und der Anforderungen gemäss den Weisungen für die Anerkennung der
-Diplome von Diplommittelschulen der Schweizerischen Konferenz der
-kantonalen Erziehungsdirektoren erteilt.
+und der Anforderungen gemäss dem Reglement der Schweizerischen
+Konferenz der kantonalen Erziehungsdirektoren (EDK) vom 12. Juni 2003
+über die Anerkennung der Abschlüsse von Fachmittelschulen erteilt.
 Art. 15
 
-Aufteilung der Diplommittelschul-Klassen (Art. 3 Abs. 2 und
-15 Abs. 3 MSG)
-Die allgemeine Vorbereitungsausbildung wird an der Kantonalen
-Diplommittelschule und am Kollegium des Südens angeboten.
+Aufteilung der Fachmittelschulklassen (Art. 3 Abs. 2 und 15
+Abs. 3 MSG)
+Die Fachmittelschulausbildung wird an der Kantonalen Fachmittelschule
+Freiburg (FMSF) und am Kollegium des Südens angeboten.
 Art. 16
 Dauer (Art. 17 MSG)
 Die allgemeine Vorbereitungsausbildung dauert drei Jahre.
@@ -380,7 +380,7 @@ Reglement mit den Vorschriften und Bedingungen für die Erlangung der
 folgenden Diplome und Ausweise:
 a) gymnasialer Maturitätsausweis;
 b) Lehrdiplome;
-c) Mittelschuldiplom;
+c) Fachmittelschulausweis;
 d) Handelsdiplom;
 e) kaufmännische Berufsmaturität.
 2 Die Bestimmungen für andere Diplome nach den Artikeln 8, 13 und 16
