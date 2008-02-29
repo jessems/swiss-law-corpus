@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/824"
 title: "Verordnung des EDI vom 23. November 2005 über die Hygiene bei der Milchproduktion (VHyMP)"
 short: "VHyMP"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/824/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-824-20060101-de-pdf-a.pdf"
+version: "2008-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/824/20080301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-824-20080301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,12 @@ Verordnung des EVD
 916.351.021.1
 
 (VHyMP)
-vom 23. November 2005 (Stand am 27. Dezember 2005)
+vom 23. November 2005 (Stand am 1. März 2008)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
-gestützt auf Artikel 4 Absatz 2 der Milchqualitätsverordnung vom 7. Dezember 19981
-und
+gestützt auf Artikel 2 der Milchqualitätsverordnung vom 23. November 20051 und
 Artikel 7 Absatz 1 der Verordnung vom 23. November 20052 über die
-Primärproduktion,
+Primärproduktion,3
 verordnet:
 
 1. Abschnitt: Geltungsbereich
@@ -62,6 +61,8 @@ AS 2005 6667
 SR 916.351.0
 2
 SR 916.020
+3
+Fassung gemäss Ziff. I des EVD vom 13. Febr. 2008 (AS 2008 567).
 
 1
 
@@ -88,7 +89,7 @@ Fütterung ohne Silage
 
 1 Wird Milch zur Käseherstellung nach Artikel 3 der Milchpreisstützungsverordnung
 
-vom 7. Dezember 19983 produziert, so darf den laktierenden Tieren keine Silage
+vom 7. Dezember 19984 produziert, so darf den laktierenden Tieren keine Silage
 verfüttert werden. Anhang 2 Ziffer 1 legt die Anforderungen für die Umstellung auf
 Fütterung ohne Silage fest.
 2 Die Futtermittel nach Anhang 2 Ziffer 2 dürfen in den vier Wochen vor sowie
@@ -118,15 +119,17 @@ viertelsweise Leitfähigkeitsmessung als Kontrolle herangezogen werden. Ist die
 Zellzahl der Milch einer Kuh höher als 150 000 oder weicht die Leitfähigkeit der
 Milch eines Viertels um 50 Prozent von der Norm ab, so ist der Schalmtest durchzuführen.
 
-4 Die Ergebnisse der Kontrollen sind schriftlich festzuhalten und fünf Jahre aufzu-
+4 Die Ergebnisse der Kontrollen sind schriftlich festzuhalten und drei Jahre aufzu-
 
-bewahren.
+bewahren.5
 
-3
+4
+5
 
 2
 
 SR 916.350.2
+Fassung gemäss Ziff. I des EVD vom 13. Febr. 2008 (AS 2008 567).
 
 916.351.021.1
 
@@ -138,7 +141,7 @@ Behandlung mit Arzneimitteln
 
 1 Bei der Behandlung mit Arzneimitteln müssen die Anforderungen der Tierarznei-
 
-mittelverordnung vom 18. August 20044 eingehalten werden.
+mittelverordnung vom 18. August 20046 eingehalten werden.
 2 Die Aufzeichnungen richten sich nach den Artikeln 25–29 der Tierarzneimittelverordnung vom 18. August 2004.
 
 4. Abschnitt: Anforderungen an die Milch
@@ -149,60 +152,44 @@ Kennzahlen für die Qualitätskontrolle
 1 Es darf nur einwandfreie Milch mit unverändertem Gehalt abgeliefert werden, die
 
 von Tieren stammt, deren allgemeiner Gesundheitszustand gut ist.
-2 Die Milch muss folgenden Anforderungen genügen, wobei, ausgenommen beim
+2 Die Milch muss folgenden Kriterien genügen, wobei, ausgenommen beim Ge-
 
-Gefrierpunkt, die methodische Streuung in den Anforderungen berücksichtigt ist:
+frierpunkt, die methodische Streuung in den Anforderungen berücksichtigt ist:
 a.
 
 Kuhmilch
 
 b.
 
-Art. 9
-
 Kriterium
-
-Methode
 
 Anforderung
 
-Keimbelastung
-Zellzahl
+Keimzahl bei 30 °C (pro ml)
+Somatische Zellen (pro ml)
 Hemmstoffe
 Gefrierpunkt
 
-fluoreszenzoptische Zählung
-fluoreszenzoptische Zählung
-mikrobiologischer Hemmtest
-Kryoskopie
-
-< 200 000 Impulse/ml
-< 350 000 Zellen/ml
+< 80 000
+< 350 000
 nicht nachweisbar
 ≤ − 0,520 °C
 
 Milch von anderen Tierarten
 Kriterium
 
-Methode
-
 Anforderung
 
-Keimbelastung
+Keimzahl bei 30 °C (pro ml)
 
-fluoreszenzoptische Zählung
+< 1 500 000 bzw. < 500 000, sofern die
+Milch zur Herstellung von Rohmilcherzeugnissen ohne Hitzebehandlung
+bestimmt ist
+nicht nachweisbar.7
 
 Hemmstoffe
 
-mikrobiologischer Hemmtest
-
-< 3 000 000 Impulse/ml
-bzw. < 1 000 000 Impulse/ml, sofern die Milch
-zur Herstellung von
-Rohmilcherzeugnissen
-ohne Hitzebehandlung
-bestimmt ist
-nicht nachweisbar
+Art. 9
 
 Milch, die den Anforderungen nicht entspricht
 
@@ -210,9 +197,11 @@ Wenn die Milch den Anforderungen von Artikel 8 nicht entspricht, informieren die
 Prüflaboratorien die zuständige Behörde. Die Produzentinnen und Produzenten haben
 die erforderlichen Sanierungsmassnahmen zu treffen.
 
-4
+6
+7
 
 SR 812.212.27
+Fassung gemäss Ziff. I des EVD vom 13. Febr. 2008 (AS 2008 567).
 
 3
 
@@ -252,6 +241,24 @@ tragen können, müssen gekennzeichnet werden.
 3 Milch von Tieren mit klinischen Anzeichen einer Euterkrankheit darf nur nach
 
 Anweisung einer Tierärztin oder eines Tierarztes als Lebensmittel verwendet werden.
+4 Kolostrum nach Artikel 66a der Verordnung des EDI vom 23. November 20058
+
+über Lebensmittel tierischer Herkunft, das bis maximal fünf Tage nach der Geburt
+gewonnen wurde, darf vermarktet werden. Kolostrum muss getrennt von der übrigen
+Milch und mit entsprechender Bezeichnung abgegeben werden. Eine Vermischung
+von Kolostrum mit Milch ist verboten. Die Hygieneanforderungen an die Milchproduktion gelten für Kolostrum sinngemäss.9
+
+8
+9
+
+4
+
+SR 817.022.108
+Eingefügt durch Ziff. I des EVD vom 13. Febr. 2008 (AS 2008 567).
+
+Hygiene bei der Milchproduktion
+
+916.351.021.1
 
 5. Abschnitt: Milchgewinnung
 Art. 11
@@ -263,13 +270,6 @@ Personalhygiene
 keit verpflichtet. Am Melkplatz müssen geeignete Waschvorrichtungen vorhanden
 sein, damit sie ihre Arme und Hände regelmässig reinigen können.
 2 Sie müssen saubere, zweckmässige Kleider zu tragen.
-
-4
-
-Hygiene bei der Milchproduktion
-
-916.351.021.1
-
 3 Personen, die akut an einer durch Lebensmittel übertragbaren Krankheit leiden oder
 
 auf Lebensmittel übertragbare Infektionserreger ausscheiden, dürfen weder melken
@@ -314,6 +314,13 @@ Kühlen und Lagern der Milch
 1 Unmittelbar nach dem Melken muss die Milch an einen sauberen Ort verbracht
 
 werden, der so konzipiert und ausgerüstet ist, dass eine Kontamination ausgeschlossen ist.
+
+5
+
+916.351.021.1
+
+Landwirtschaft
+
 2 Wird die Milch täglich zweimal geliefert, so ist sie mit fliessendem, kaltem Wasser
 
 wirkungsvoll vorzukühlen.
@@ -324,23 +331,18 @@ bei dieser Temperatur gelagert werden.
 4 Wird die Milch jeden zweiten Tag geliefert, muss sie weiter auf 6 °C oder tiefer
 
 abgekühlt und bei dieser Temperatur gelagert werden.
-
-5
-
-916.351.021.1
-
-Landwirtschaft
-
 5 Die Produzentin oder der Produzent hat die Kühlzeit und Lagertemperatur regel-
 
 mässig zu überprüfen. Während der Kühlung und Lagerung darf keine qualitätsbeeinträchtigende Fettschädigung auftreten.
 6 Das erste Gemelk darf bis zum Abtransport in den Verarbeitungsbetrieb höchstens
 
 48 Stunden gelagert werden.
-7 Die
+7 Die Milchverarbeiterin oder der Milchverarbeiter kann für die Herstellung von Käse
 
-Milchverarbeiterin oder der Milchverarbeiter können mit Bewilligung der
-zuständigen kantonalen Behörde abweichende Kühltemperaturen festlegen.
+abweichende Kühltemperaturen festlegen. Die Lagertemperatur darf jedoch maximal
+18 °C betragen. Sofern die Lagertemperatur über 8 °C liegt, muss die Verarbeitung
+spätestens 24 Stunden nach der Gewinnung des ältesten Gemelkes erfolgen. Die
+Lebensmittelsicherheit ist jederzeit zu gewährleisten.10
 Art. 15
 
 Milchtransport
@@ -382,6 +384,17 @@ in einwandfreiem Zustand gehalten werden.
 2 Nach Benutzung müssen die Oberflächen gereinigt und erforderlichenfalls desinfi-
 
 ziert werden.
+
+10
+
+6
+
+Fassung gemäss Ziff. I des EVD vom 13. Febr. 2008 (AS 2008 567).
+
+Hygiene bei der Milchproduktion
+
+916.351.021.1
+
 3 Nach jeder Benutzung oder, bei sehr kurzen Zeitspannen zwischen dem Entleeren
 
 und dem Nachfüllen, nach mehreren Benutzungen, auf jeden Fall jedoch einmal pro
@@ -392,9 +405,6 @@ Reinigungsräume
 
 Räume, in denen Behälter, Melkanlagen und Milchgeräte gereinigt werden, müssen
 verfügen über:
-
-6
-
 a.
 
 abwaschbare, säurefeste Wände und Böden;
@@ -402,8 +412,6 @@ abwaschbare, säurefeste Wände und Böden;
 b.
 
 warmes und kaltes Wasser;
-
-Hygiene bei der Milchproduktion
 
 c.
 
@@ -414,8 +422,6 @@ d.
 eine gute Beleuchtung und Belüftung.
 
 Art. 18
-
-916.351.021.1
 
 Reinigungs- und Desinfektionsmittel
 
@@ -440,7 +446,12 @@ Reinigungshilfsmittel
 Hilfsmittel verwendet werden. Die Verwendung von Tüchern und Lappen ist verboten.
 2 Die für die Reinigung der Milchgeräte bestimmten Hilfsmittel dürfen nicht anderweitig verwendet werden.
 
-Art. 21
+7
+
+916.351.021.1
+Art. 2111
+
+Landwirtschaft
 
 Unterhalt
 
@@ -448,7 +459,7 @@ Die Produzentinnen und Produzenten müssen für eine einwandfreie Funktionsweise
 der Melkanlagen sorgen. Die Servicearbeiten an den Melkanlagen müssen mindestens
 einmal pro Jahr und in Sömmerungsbetrieben mindestens einmal in zwei Jahren von
 einer Fachperson nach international anerkannten Normen durchgeführt werden. Die
-Serviceblätter sind fünf Jahre aufzubewahren
+Serviceblätter sind drei Jahre aufzubewahren.
 
 8. Abschnitt: Gebäude, Anlagen und Geräte
 Art. 22
@@ -462,13 +473,7 @@ und sauberes Melken ermöglichen.
 2 Der Warteraum der Tiere und der Melkplatz müssen befestigte Bodenbeläge auf-
 
 weisen.
-
-7
-
-916.351.021.1
 Art. 23
-
-Landwirtschaft
 
 Räume, Behälter und Milchgeräte
 
@@ -488,6 +493,11 @@ Milchlagerräume
 
 Räume, die der Lagerung von Milch dienen, die nicht täglich zweimal abgeliefert
 wird, müssen folgende Anforderungen erfüllen:
+
+11
+
+8
+
 a.
 
 Sie müssen vom Milchviehstall und vom Melkstand räumlich getrennt sein.
@@ -509,6 +519,12 @@ d.
 
 Sie müssen verschliessbar, Haustieren nicht zugänglich und vor Ungeziefer,
 insbesondere Fliegen, geschützt sein.
+
+Fassung gemäss Ziff. I des EVD vom 13. Febr. 2008 (AS 2008 567).
+
+Hygiene bei der Milchproduktion
+
+916.351.021.1
 
 e.
 
@@ -540,18 +556,12 @@ Wird die Milch in einem geschlossenen Lagertank gelagert, so muss dieser an eine
 sauberen und vor Witterungseinflüssen, geruchlicher Beeinträchtigung und Verunreinigung geschützten Standort mit einem befestigten, glatten Boden und mit genügend Gefälle für eine gute Entwässerung aufgestellt werden. Sämtliche Öffnungen
 des Tanks müssen abschliessbar sein.
 
-8
-
-Hygiene bei der Milchproduktion
-
-916.351.021.1
-
 9. Abschnitt: Schlussbestimmungen
 Art. 26
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des EVD vom 13. April 19995 über die Qualitätssicherung bei der
+Die Verordnung des EVD vom 13. April 199912 über die Qualitätssicherung bei der
 Milchproduktion wird aufgehoben.
 Art. 27
 
@@ -559,7 +569,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
-5
+12
 
 [AS 1999 1930, 2000 2707, 2003 343, 2004 4093]
 
@@ -630,7 +640,7 @@ Zwiebelgewächse
 –
 
 Futtermittel, die die Anforderungen der Futtermittelbuch-Verordnung vom
-10. Juni 19996 nicht erfüllen
+10. Juni 199913 nicht erfüllen
 
 –
 
@@ -653,7 +663,7 @@ Lebertran und Lebertranprodukte: max. 50 g pro Tier und Tag
 
 3 Zeitlich begrenzt einsetzbare Futtermittel
 –
-6
+13
 
 10
 
