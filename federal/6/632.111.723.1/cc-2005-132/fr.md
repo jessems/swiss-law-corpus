@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Ordonnance du DFF du 27 janvier 2005 sur les taux des contributions à l'exportation de produits agricoles de base"
 lang: "fr"
-version: "2008-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20080201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20080201-fr-pdf-a.pdf"
+version: "2008-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20080301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20080301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de produits agricoles de base
 
 632.111.723.1
 
-du 27 janvier 2005 (Etat le 1er février 2008)
+du 27 janvier 2005 (Etat le 1er mars 2008)
 
 Le Département fédéral des finances,
 vu l’art. 4, al. 1 et 6, al. 1 et 2, de l’ordonnance du 22 décembre 2004
@@ -189,8 +189,8 @@ BUT
 
 Mise à jour selon le ch. I des O du DFF du 9 mai 2005 (RO 2005 2255), du 28 sept. 2006
 (RO 2006 4131), du 27 mars 2007 (RO 2007 1303), du 14 mai 2007 (RO 2007 2415),
-du 31 juillet 2007 (RO 2007 3779), du 27 sept. 2007 (RO 2007 4647) et du 31 janv. 2008
-(RO 2008 439).
+du 31 juillet 2007 (RO 2007 3779), du 27 sept. 2007 (RO 2007 4647), du 31 janv. 2008
+(RO 2008 439) et du 29 fév. 2008 (RO 2008 689).
 RS 632.10 annexe
 Ch. 1 de l’annexe de l’O du DFE du 7.12.1998 concernant le montant des aides pour les
 produits laitiers et les dispositions relatives à l’importation de poudre de lait entier
@@ -401,8 +401,7 @@ ex
 2919
 ex
 3089
-1701. 1100
-1200
+1701. 1200
 9999
 1702. 1100/1900
 2010
@@ -416,6 +415,7 @@ ex
 4021
 4029
 6010
+6021
 ex
 
 4
@@ -458,21 +458,21 @@ ex
 40.90
 40.90
 28.80
-40.40c
-40.40c
-40.20c
+37.37c
+37.19c
 14.65c, d
 18.89c
 0.00
-13.86c
+13.42c
 61.61c
-17.07c
-38.72c
-10.45c
+16.36c
+37.29c
+10.23c
 61.61c
 53.55c
-38.72c
+37.29c
 18.89c
+53.55c
 
 632.111.723.1
 
@@ -485,7 +485,6 @@ Pour les exportations vers les Pour les exportations
 Etats membres de l’UE
 vers les autres pays
 
-6021
 6028
 9019
 9022
@@ -515,17 +514,15 @@ vers les autres pays
 0
 0
 0
-0
 
-53.55c
 11.00c
-38.38c
-18.99c
-17.07c
+33.84c
+15.15c
+16.36c
 18.89c
 53.55c
-25.85c
-11.39c
+22.55c
+8.69c
 11.00c
 11.00c
 53.55c
