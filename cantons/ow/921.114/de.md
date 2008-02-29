@@ -1,167 +1,106 @@
 ---
 jurisdiction: "OW"
 number: "921.114"
-title: "Ausführungsbestimmungen über Starthilfebeiträge zur Absatzförderung in der Landwirtschaft"
+title: "Ausführungsbestimmungen über Innovationsbeiträge zur Absatzförderung in der Landwirtschaft"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/65372/de"
+version: "2008-03-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/921.114/versions/726/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12654"
-format: "pdf"
+format: "lexwork"
 ---
 
 921.114
-Ausführungsbestimmungen
-über Starthilfebeiträge zur Absatzförderung in der
-Landwirtschaft
-vom 24. September 20011
+
+Ausführungsbestimmungen<br>über Innovationsbeiträge zur Absatzförderung in der Landwirtschaft
+
+vom 04.03.2008 (Stand 01.03.2008)
 
 Der Regierungsrat des Kantons Obwalden,
-gestützt auf Artikel 3 Absatz 1 Buchstabe h des kantonalen Landwirtschaftsgesetzes vom 26. Januar 20012,
+
+gestützt auf Artikel 3 Absatz 1 Buchstabe i des kantonalen Landwirtschaftsgesetzes vom 25. Januar 2008[^1],
+
 beschliesst:
-Art. 1
 
-Grundsatz
+###### Art. 1 Grundsatz
 
-Der Kanton unterstützt innovative Projekte von Landwirten und Bäuerinnen,
-bäuerlichen Organisationen, Verarbeitern und Verarbeiterinnen oder des
-Handels, die den Absatz regionaler Landwirtschaftsprodukte fördern, mit
-einmaligen Starthilfebeiträgen.
-Art. 2
+<sup>1</sup> Der Kanton unterstützt innovative Projekte von Landwirten und Bäuerinnen, bäuerlichen Organisationen, Verarbeitern und Verarbeiterinnen oder des Handels, die den Absatz regionaler Landwirtschaftsprodukte fördern, mit einmaligen Innovationsbeiträgen.
 
-Landwirtschaftsprodukte
+###### Art. 2 Landwirtschaftsprodukte
 
-1
+<sup>1</sup> Als Landwirtschaftsprodukte im Sinne dieser Ausführungsbestimmungen gelten:
 
-Als Landwirtschaftsprodukte im Sinne dieser Ausführungsbestimmungen
-gelten entsprechend Art. 2 der Verordnung über die Unterstützung der
-Absatzförderung für Landwirtschaftsprodukte3:
-a. verwertbare Erzeugnisse aus Pflanzenbau und Nutztierhaltung;
-b. lebende Zucht- und Nutztiere.
-2
-Ausgenommen sind Erzeugnisse des produzierenden Gartenbaus und der
-Tierzucht, der Berufsfischerei, der Fischzucht sowie Betäubungs- und
-Suchtmittel (wie Tabak und Spirituosen).
+- a. Erzeugnisse aus Pflanzenbau und Nutztierhaltung;
+- b. Zucht- und Nutztiere.
 
-Art. 3
+<sup>2</sup> Ausgenommen sind Erzeugnisse des produzierenden Gartenbaus und der Tierzucht, der Berufsfischerei, der Fischzucht sowie Betäubungs- und Suchtmittel (wie Tabak und Spirituosen).
 
-Bedingungen und Auflagen
+###### Art. 3 Bedingungen und Auflagen
 
-1
+<sup>1</sup> Sind an einem Projekt mehrere Personen beteiligt, muss die Mehrheit der Gesuchstellerinnen oder Gesuchsteller Wohnsitz im Kanton haben.
 
-Die Mehrheit der Gesuchstellerinnen oder Gesuchsteller muss Wohnsitz im
-Kanton haben.
-2
+<sup>2</sup> Die Gesuchstellerinnen oder Gesuchsteller haben sich mit wenigstens einem Viertel an den Projektkosten zu beteiligen.
 
-Die Gesuchstellerinnen oder Gesuchsteller haben sich mit wenigstens
-einem Viertel an den Projektkosten zu beteiligen.
-3
+<sup>3</sup> Bedingungen für die Beitragsgewährung sind, dass:
 
-Bedingungen für die Beitragsgewährung sind, dass:
-a. das Projekt den Absatz landwirtschaftlicher Erzeugnisse belebt oder eine
-positive Wirkung auf den Produzentenpreis ausübt;
-b. eindeutig der Bezug zur regionalen Herkunft der Erzeugnisse hergestellt
-wird;
-c. das Projekt der Neuausrichtung der Agrarpolitik und den regionalwirtschaftlichen Interessen nicht zuwiderläuft;
-d. die personellen, organisatorischen und finanziellen Voraussetzungen für
-die Umsetzung des Projekts genügen;
-e. das Projekt auf eine langfristige Ausrichtung ausgelegt ist.
-Art. 4
+- a. das Projekt den Absatz landwirtschaftlicher Erzeugnisse belebt oder eine positive Wirkung auf den Produzentenpreis ausübt;
+- b. eindeutig der Bezug zur regionalen Herkunft der Erzeugnisse hergestellt wird;
+- c. das Projekt der Neuausrichtung der Agrarpolitik und den regionalwirtschaftlichen Interessen nicht zuwiderläuft;
+- d. die personellen, organisatorischen und finanziellen Voraussetzungen für die Umsetzung des Projekts genügen;
+- e. das Projekt auf eine langfristige Ausrichtung ausgelegt ist.
 
-Starthilfebeitrag
+###### Art. 4 Innovationsbeitrag
 
-1
+<sup>1</sup> Innovationsbeiträge werden im Rahmen des jährlichen Voranschlags als Starthilfe ausgerichtet.
 
-Beiträge werden im Rahmen des jährlichen Voranschlags als Starthilfe
-ausgerichtet.
-2
+<sup>2</sup> Der Innovationsbeitrag wird für das gleiche Projekt nur einmal gewährt. Der Kantonsbeitrag darf höchstens zwei Drittel der Projektkosten decken.
 
-Die Starthilfe wird in der Regel jährlich auf höchstens zwei Gesuchsteller
-oder Gesuchstellerinnen aufgeteilt und wird für das gleiche Projekt nur
-einmal gewährt. Der Kantonsbeitrag darf höchstens einen Drittel der
-Projektkosten decken.
+<sup>3</sup> Das Volkswirtschaftsdepartement verfügt jährlich bis spätestens 15. Dezember über die Gewährung von Innovationsbeiträgen aufgrund der Beurteilung der Projekte durch die Landwirtschaftskommission.
 
-Ausführungsbestimmungen über Starthilfebeiträge zur
-Absatzförderung in der Landwirtschaft
+###### Art. 5 Projektkosten
 
-921.114
+<sup>1</sup> Als anrechenbare Projektkosten gelten nur jene Kosten, die einen unmittelbaren Zusammenhang mit dem Projekt haben.
 
-3
+###### Art. 6 Anforderungen an die Gesuchsunterlagen
 
-Das Volkswirtschaftsdepartement verfügt jährlich bis spätestens
-15. Dezember über die Gewährung von Starthilfebeiträgen auf Grund der
-Beurteilung der Projekte durch die Landwirtschaftskommission.
-Art. 5
+<sup>1</sup> Die Gesuchsunterlagen müssen zumindest eine Projektbeschreibung sowie ein Budget und einen Finanzierungsplan enthalten.
 
-Projektkosten
+<sup>2</sup> Das Amt für Landwirtschaft und Umwelt erlässt Weisungen über die Form und den weiteren Inhalt der Gesuche.
 
-Als anrechenbare Projektkosten gelten nur jene Kosten, die einen
-unmittelbaren Zusammenhang mit dem Projekt haben.
-Art. 6
+###### Art. 7 Beurteilung der Gesuchsunterlagen
 
-Anforderungen an die Gesuchsunterlagen
+<sup>1</sup> Die Projekte, die sich in der Planungs- oder Realisierungsphase befinden können, werden nach den Kriterien Innovation, Diversifikation, Marktorientierung, Wertschöpfung, Praxistauglichkeit, Wirtschaftlichkeit, regionalwirtschaftliches Interesse, Ökologie und Nachhaltigkeit beurteilt.
 
-1
+###### Art. 8 Rückerstattung
 
-Die Gesuchsunterlagen müssen zumindest eine Projektbeschreibung
-sowie ein Budget und einen Finanzierungsplan enthalten.
-2
+<sup>1</sup> Werden die Bedingungen und Auflagen nach Art. 3 dieser Ausführungsbestimmungen nach der Ausrichtung des Innovationsbeitrags nicht mindestens 5 Jahre eingehalten, so ist dieser anteilsmässig zurückzuerstatten.
 
-Das Amt für Landwirtschaft und Umwelt4 erlässt Weisungen über die Form
-und den weiteren Inhalt der Gesuche.
-Art. 7
+###### Art. 9 Anmeldeverfahren
 
-Beurteilung der Gesuchsunterlagen
+<sup>1</sup> Die Gesuche sind jeweils bis 30. September beim Amt für Landwirtschaft und Umwelt einzureichen.
 
-Die Projekte, die sich in der Planungs- oder Realisierungsphase befinden
-können, werden nach den Kriterien Innovation, Diversifikation,
-Marktorientierung, Wertschöpfung, Praxistauglichkeit, Wirtschaftlichkeit,
-regionalwirtschaftliches Interesse, Ökologie und Nachhaltigkeit beurteilt.
-Art. 8
+<sup>2</sup> Der Innovationsbeitrag wird bis zum 31. Dezember des Gesuchsjahres ausbezahlt.
 
-Rückerstattung
+###### Art. 10 Aufhebung bisherigen Rechts
 
-Werden die Bedingungen und Auflagen nach Art. 3 dieser
-Ausführungsbestimmungen nach der Ausrichtung der Starthilfe nicht
-eingehalten, so ist diese zurückzuerstatten.5
-Art. 9
+<sup>1</sup> Die Ausführungsbestimmungen über Starthilfebeiträge zur Absatzförderung in der Landwirtschaft vom 24. September 2001[^2] werden aufgehoben.
 
-Anmeldeverfahren
+###### Art. 11 Inkrafttreten
 
-1
+<sup>1</sup> Diese Ausführungsbestimmungen treten rückwirkend auf den 1. März 2008 in Kraft.
 
-Die Gesuche sind jeweils bis 30. September beim Amt für Landwirtschaft
-und Umwelt einzureichen.
-2
+OGS 2008, 25
 
-Der Starthilfebeitrag wird bis zum 31. Dezember des Gesuchsjahres
-ausbezahlt.
-Art. 10
+# Änderungstabelle - Nach Beschluss
 
-Übergangsregelung
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 04.03.2008 | 01.03.2008 | Erlass | Erstfassung | OGS 2008, 25 |
 
-Für das Jahr 2001 können die Gesuche bis spätestens 30. November 2001
-beim Landwirtschaftsamt eingereicht werden.
-Art. 11
+# Änderungstabelle - Nach Artikel
 
-Inkrafttreten
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 04.03.2008 | 01.03.2008 | Erstfassung | OGS 2008, 25 |
 
-Diese Ausführungsbestimmungen treten sofort in Kraft.
-
-1
-
-2
-3
-4
-
-5
-
-ABl 2001, 1206; geändert durch die Ausführungsbestimmungen über die Bereinigung
-des Verordnungsrechts des Regierungsrats vom 1. Mai 2007, in Kraft seit 1. August
-2007 (ABl 2007, 810 und 1003)
-GDB 921.1
-SR 916.010
-Neuer Ausdruck gemäss Ausführungsbestimmungen über die Bereinigung des
-Verordnungsrechts des Regierungsrats (Ziff. II., Ausführungsbestimmungen, 26.);
-diese Änderung ist in Art. 6 und 9 berücksichtigt
-Geändert durch die Ausführungsbestimmungen über die Bereinigung des
-Verordnungsrechts des Regierungsrats (Ziff. II., Ausführungsbestimmungen, 26.)
+[^1]: GDB 921.1
+[^2]: OGS 2001, 61, OGS 2007, 26
