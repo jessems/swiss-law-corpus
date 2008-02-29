@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.250.2"
 title: "Règlement de filière de la formation cantonale d'aide en gériatrie"
 lang: "fr"
-version: "2003-08-01"
-source: "https://www.lexfind.ch/tolv/53713/fr"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/53714/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10101"
 format: "pdf"
 ---
@@ -16,6 +16,10 @@ octobre
 
 Règlement
 de filière de la formation cantonale d'aide en gériatrie
+
+Etat au
+er
+1 mars 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 19 avril 19781);
@@ -65,6 +69,10 @@ d'adaptation et d'évolution.
 
 Les candidats doivent avoir 18 ans révolus lors du début de leur formation.
 
+3
+
+Les candidats doivent avoir une pratique suffisante orale et écrite du français.
+
 FO 2003 No 82.
 1)
 RLN VIII 30; actuellement L du 22 février 2005 (RS 414.10)
@@ -76,10 +84,6 @@ RSN 414.250
 1
 
 414.250.2
-3
-
-Les candidats doivent avoir une pratique suffisante orale et écrite du français.
-
 4
 
 Le candidat est employé depuis un an au moins et à 60% en tout cas dans un
@@ -502,23 +506,17 @@ TITRE VI
 Dispositions finales
 Recours
 
-Art. 39 1Les décisions prises en application du présent règlement peuvent
-faire l'objet d'un recours auprès de la commission d'école du centre qui le
-transmettra à sa commission de recours.
+Art. 394) Les décisions prises en application du présent règlement peuvent
+faire l'objet d'un recours au Département de l'éducation, de la culture et des
+4)
+
+Teneur selon A du 18 février 2008 (FO 2008 N° 14)
 
 7
 
 414.250.2
-2
-
-Le recours doit être signé et indiquer la décision attaquée, les motifs, les
-conclusions et les moyens de preuves éventuels. Il doit être adressé dans les
-vingt jours dès notification de la décision au président de la commission
-d'école.
-3
-
-Au surplus, la procédure de recours est régie par la législation cantonale.
-
+sports, puis auprès du Tribunal administratif, conformément à la loi sur la
+procédure et la juridiction administratives (LPJA), du 27 juin 19795).
 Entrée en vigueur
 
 Art. 40 1Le présent règlement entre en vigueur au début de l'année scolaire
@@ -528,4 +526,8 @@ Art. 40 1Le présent règlement entre en vigueur au début de l'année scolaire
 Il fera l'objet d'un avis dans la Feuille officielle et sera inséré au Recueil de la
 législation neuchâteloise.
 
+5)
+
 8
+
+RSN 152.130
