@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "162.632"
 title: "Arrêté concernant l'indemnisation des suppléants des magistrats du pouvoir judiciaire, des assesseurs et assesseurs suppléants de l'autorité tutélaire et des jurés"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/60763/fr"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/60764/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11500"
 format: "pdf"
 ---
@@ -21,7 +21,8 @@ des assesseurs et assesseurs suppléants
 de l'autorité tutélaire et des jurés
 
 Etat au
-24 mai 2006
+er
+1 mars 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 sur la proposition du conseiller d'Etat, chef du Département de Justice,
@@ -107,8 +108,8 @@ ordonne le paiement.
 Les motifs de chaque remplacement doivent être indiqués, de même que les
 dates et durées des audiences effectuées.
 Art. 87) Le suppléant, en cas de refus de visa, et le département, après visa
-d'un bordereau qu'il juge trop élevé, ont un droit de recours dans les 20 jours
-au Tribunal administratif.
+d'un bordereau qu'il juge trop élevé, ont un droit de recours dans les trente
+jours au Tribunal administratif.
 Art. 9 Le présent arrêté déploiera ses effets dès le 1er avril 1981, il abrogera
 et remplacera l'arrêté concernant l'indemnisation des suppléants des
 présidents de tribunaux, des assesseurs et assesseurs suppléants de l'autorité
@@ -126,5 +127,5 @@ officielle et inséré au Recueil de la législation neuchâteloise.
 Nouvelle teneur selon A du 16 juin 1986 (RLN XI 468) avec effet au 1er janvier 1987
 Nouvelle teneur selon A du 16 juin 1986 (RLN XI 468) avec effet au 1er janvier 1987
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 18 février 2008 (FO 2008 N° 14)
 RLN VII 236
