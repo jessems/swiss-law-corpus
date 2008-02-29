@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121.2"
 title: "Direktionsverordnung über die Delegation von Befugnissen der Gesundheits- und Fürsorgedirektion"
 lang: "de"
-version: "2006-05-01"
-source: "https://www.lexfind.ch/tolv/127365/de"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/127369/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22752"
 format: "pdf"
 ---
@@ -175,7 +175,8 @@ Art. 10 [Fassung vom 3. 5. 2006]
 Generalsekretariat, Ämter
 1 Die Generalsekretärin oder der Generalsekretär sowie die Amtsvorsteherinnen oder Amtsvorsteher
 
-bewilligen in ihrem Zuständigkeitsbereich einjährige Verpflichtungskredite als
+bewilligen, unter Vorbehalt von Absatz 3, in ihrem Zuständigkeitsbereich einjährige Verpflichtungskredite
+als [Einleitungssatz Fassung vom 8. 2. 2008]
 a
 
 neue einmalige Ausgaben bis 100 000 Franken,
@@ -197,6 +198,13 @@ gebundene wiederkehrende Ausgaben bis 100 000 Franken.
 können ihre Ausgabenbefugnisse im Organisationsreglement ihrer Verwaltungseinheit ganz oder teilweise
 an ihre Stellvertreterinnen oder Stellvertreter sowie an die Leiterinnen oder Leiter der ihnen unterstellten
 Abteilungen und Dienste delegieren.
+3 Die Vorsteherinnen oder Vorsteher des Alters- und Behindertenamts und des Sozialamts bewilligen in
+
+ihrem Zuständigkeitsbereich alle Verpflichtungskredite für Betriebsbeiträge an Trägerschaften von
+Leistungsangeboten der institutionellen Sozialhilfe, soweit ihnen die Kompetenz zum Abschluss von
+Leistungsverträgen oder Leistungsaufträgen mit diesen Trägerschaften übertragen worden ist. [Eingefügt
+am 8. 2. 2008]
+
 Art. 11 [Fassung vom 3. 5. 2006]
 Gleichgestellte Organisationseinheiten
 1 Die Vorsteherin oder der Vorsteher der Kantonalen Sprachheilschule Münchenbuchsee und der
@@ -228,10 +236,10 @@ und Dienste delegiert werden.
 Art. 12
 ... [Aufgehoben am 3. 5. 2006]
 Art. 13
+
 ... [Aufgehoben am 14. 2. 2005]
 IV. Unterschriftsregelung
 Art. 14
-
 1 Die Unterschriftsbefugnis richtet sich nach den Befugnissen im Personalbereich und den
 
 Ausgabenbefugnissen.
@@ -261,3 +269,5 @@ BAG 03–67, in Kraft am 1. 9. 2003
 BAG 05–19, in Kraft am 1. 1. 2005
 3.5.2006 DV
 BAG 06–60, in Kraft am 1. 5. 2006
+8.2.2008 DV
+BAG 08–21, in Kraft am 1. 3. 2008
