@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20080101-fr-pdf-a.pdf"
+version: "2008-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20080301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20080301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er janvier 2008)
+du 4 avril 2007 (Etat le 1er mars 2008)
 
 Le Département fédéral des finances,
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -141,7 +141,7 @@ e.
 les possibilités d’acquisition dans des pays avec lesquels la Suisse a conclu
 des accords de libre-échange;
 
-Nouvelle teneur selon le ch. I de l'O du DFF du 17 déc. 2007 (RO 2008 3).
+Nouvelle teneur selon le ch. I de l’O du DFF du 17 déc. 2007 (RO 2008 3).
 RS 916.01
 
 Ordonnance sur les allégements douaniers
@@ -340,7 +340,7 @@ suivant la période de décompte visée à l’al. 1, par écrit et accompagnée
 7
 8
 
-Nouvelle teneur selon le ch. I de l'O du DFF du 17 déc. 2007 (RO 2008 3).
+Nouvelle teneur selon le ch. I de l’O du DFF du 17 déc. 2007 (RO 2008 3).
 RS 916.01
 RS 916.112.231
 
@@ -779,8 +779,8 @@ Mise à jour selon le ch. I des O du DFF du 29 mai 2007 (RO 2007 2691), de la DG
 6 juin 2007 (RO 2007 2883), du DFF du 29 juin 2007 (RO 2007 3413), de la DGD du
 30 juin 2007 (RO 2007 3415), du 24 juillet 2007 (RO 2007 3721), du 31 août 2007
 (RO 2007 4311), du DFF du 27 sept. 2007 (RO 2007 4643), de la DGD du 28 sept. 2007
-(RO 2007 4645), du 31 oct. 2007 (RO 2007 5257) et du DFF du 17 déc. 2007
-(RO 2008 3).
+(RO 2007 4645), du 31 oct. 2007 (RO 2007 5257), du DFF du 17 déc. 2007
+(RO 2008 3) et de la DGD du 27 fév. 2008 (RO 2008 687).
 RS 632.10 annexe
 
 11
@@ -1590,7 +1590,7 @@ pour l’extraction d’huile
 et la fabrication de
 produits du numéro de
 tarif 2103.9000
-pour l'extraction d'huile
+pour l’extraction d’huile
 et la fabrication de
 produits du no de tarif
 2103.9000
@@ -2542,13 +2542,13 @@ leurs esters et d’acide
 gluconique
 pour le raffinage
 
-22.48
+20.13
 
-34.08
+30.99
 
 pour usages techniques
 
-6.31
+6.08
 
 utilisé comme substance
 nutritive pour les bactéries lors de la fabrication
@@ -2557,7 +2557,7 @@ pour la fabrication de
 corn flakes et produits
 similaires
 
-––.90
+––.87
 
 pour la mise en œuvre
 industrielle
@@ -3651,7 +3651,7 @@ Articles de bijouterie ou de joaillerie et
 
 7114.
 
-Articles d'orfèvrerie et leurs parties, en
+Articles d’orfèvrerie et leurs parties, en
 19 90 autres métaux précieux
 
 7115.
