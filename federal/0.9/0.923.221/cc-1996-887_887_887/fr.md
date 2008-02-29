@@ -4,8 +4,8 @@ sr: "0.923.221"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/887_887_887"
 title: "Règlement d'application du 2 juin 1995 de l'Accord entre le Conseil fédéral suisse et le Gouvernement de la République française concernant l'exercice de la pêche et la protection des milieux aquatiques dans la partie du Doubs formant frontière entre les deux Etats"
 lang: "fr"
-version: "2003-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/887_887_887/20030615/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-887_887_887-20030615-fr-pdf-a.pdf"
+version: "2008-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/887_887_887/20080301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-887_887_887-20080301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ les deux Etats
 Adopté le 2 juin 1995
 Entré en vigueur le 1er janvier 1996
 
-(Etat le 11 novembre 2003)
+(Etat le 1er mars 2008)
 
 Art. 1
 
@@ -301,6 +301,9 @@ Ecrevisses (autres que l’écrevisse américaine)
 
 Tout poisson, mort ou vivant, pêché alors qu’il n’a pas atteint la taille minimale indiquée ci-dessus doit être immédiatement et soigneusement remis à l’eau. En cas
 d’impossibilité de détacher le poisson sans le mutiler, le bas de ligne doit être coupé.
+3 Les autorités compétentes peuvent, avec l’approbation de la Commission mixte,
+
+augmenter les tailles minimales prescrites à l’al. 2.2
 Art. 5
 
 Période de protection du poisson
@@ -349,8 +352,11 @@ l’écrevisse américaine)
 du 1er octobre au 13 juillet du 16 octobre au 13 juillet
 
 Les dates indiquées ci-dessus sont incluses dans les périodes d’interdiction.
+2
 
 4
+
+Introduit par le ch. I de l'O du DETEC du 22 fév. 2008 (RO 2008 755).
 
 Pêche et protection des milieux aquatiques dans la partie du Doubs
 formant frontière – R d’application avec la France
@@ -361,12 +367,10 @@ Art. 6
 
 Limitations de capture du poisson
 
-1 Chaque pêcheur ne peut pêcher plus de six salmonidés (truites et ombres) par jour
+1 Chaque pêcheur ne peut pêcher plus de quatre salmonidés (truites et ombres) par
 
-dans les parcours de pêche concernés par l’Accord à l’exception du Doubs français
-dans lequel chaque pêcheur ne peut pêcher plus de quatre salmonidés (dont deux
-ombres au maximum). Toute prise de salmonidés doit être consignée sur un carnet
-de pêche.
+jour, dont deux ombres au maximum, dans les parcours de pêche concernés par
+l’Accord. Toute prise de salmonidés doit être consignée sur un carnet de pêche.3
 2 Dans les parcours classés en deuxième catégorie, chaque pêcheur ne peut pêcher
 
 plus de cinq brochets par jour.
@@ -437,6 +441,14 @@ Doubs mitoyen, à titre exceptionnel, autoriser la pêche de poissons destinés 
 
 durée limitée, déroger ou autoriser des dérogations sous leur contrôle aux art. 2, 3, 4,
 5, 6 et 7 du présent règlement:
+
+3
+
+Nouvelle teneur selon le ch. I de l'O du DETEC du 22 fév. 2008 (RO 2008 755).
+
+5
+
+0.923.221
 a)
 
 pour prendre toute mesure qui s’impose du point de vue biologique ou écologique;
@@ -445,9 +457,6 @@ b)
 
 pour la nécessité d’études scientifiques.
 
-5
-
-0.923.221
 Adopté à Saint-Ursanne le 2 juin 1995.
 
 6

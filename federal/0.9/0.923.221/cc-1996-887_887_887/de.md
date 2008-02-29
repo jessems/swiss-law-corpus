@@ -4,8 +4,8 @@ sr: "0.923.221"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/887_887_887"
 title: "Vollziehungsverordnung vom 2. Juni 1995 zum Abkommen zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen Republik über die Ausübung der Fischerei und den Schutz des aquatischen Lebensraumes im Grenzabschnitt des Doubs"
 lang: "de"
-version: "2003-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/887_887_887/20030615/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-887_887_887-20030615-de-pdf-a.pdf"
+version: "2008-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/887_887_887/20080301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-887_887_887-20080301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ im Grenzabschnitt des Doubs
 Angenommen am 2. Juni 1995
 In Kraft getreten am 1. Januar 1996
 
-(Stand am 11. November 2003)
+(Stand am 1. März 2008)
 
 Art. 1
 
@@ -128,10 +128,10 @@ c)
 
 Elritzen als Köder unter Steine und Pflanzen zu legen.
 
-Im weiteren ist es verboten, Angeln mit mehr als zwei Haken zu verwenden und, im
+Im Weiteren ist es verboten, Angeln mit mehr als zwei Haken zu verwenden und, im
 Falle von Gewässerabschnitten der 1. Kategorie, den Haken oberhalb eines Bleis
 oder einer untergetauchten Beschwerung, zu fixieren.
-2 Im weiteren sind die Fangmethoden und Fanggeräte folgendermassen geregelt:
+2 Im Weiteren sind die Fangmethoden und Fanggeräte folgendermassen geregelt:
 Methoden und Geräte
 
 Gewässer der 1. Kategorie
@@ -208,24 +208,27 @@ erwähnten Arten und unter
 rie
 der Bedingung, dass die
 Köder nur am Maul befestigt werden
-– natürliche oder
 verboten
 erlaubt mit Ausnahme von
-künstliche Köder: Maden,
 Fischeiern
-Güllenwürmer oder Mehlwürmer, Fischeier
+
+– natürliche oder
+künstliche Köder:
+Maden, Güllenwürmer
+oder Mehlwürmer,
+Fischeier
 – Larven, die nicht im
 verboten
+Wasser leben, Käse
+und alle Produkte auf
+Milchbasis
+
 erlaubt mit Ausnahme von
-Wasser leben, Käse und
 Fischeiern
-alle Produkte auf Milchbasis
 
 Im «mittleren Doubs» ist die Verwendung von Motten und Holzwürmern als Köder
 erlaubt.
-Zur Ausübung der Fischerei ist das Waten in der 1. Kategorie nur vom 1. Juni bis
-zum 30. September und in der 2. Kategorie nur vorn 16. Juni bis zum 14. April
-erlaubt. Diese Vorschriften gelten nicht für den «mittleren Doubs».
+
 2
 
 Fassung gemäss Änd. angenommen am 16. Mai 2002, in Kraft seit 15. Juni 2003
@@ -237,6 +240,9 @@ Fassung gemäss Änd. angenommen am 16. Mai 2002, in Kraft seit 15. Juni 2003
 
 Fischerei
 
+Zur Ausübung der Fischerei ist das Waten in der 1. Kategorie nur vom 1. Juni bis
+zum 30. September und in der 2. Kategorie nur vorn 16. Juni bis zum 14. April
+erlaubt. Diese Vorschriften gelten nicht für den «mittleren Doubs».
 Vom 1. März bis zum 15. Juni ist die Fischerei mit Lebendködern, mit toten Köderfischen, mit dem Löffel, mit Devons, mit allen metallischen oder anderen künstlichen Ködern (mit Ausnahme der Fliege) in den Gewässern der 2. Kategorie verboten.
 Die oben angegebenen Beginn- und Enddaten gelten als erlaubte Zeit.
 3 Im «mittleren Doubs» ist die Elritzenfischerei in Gewässern der 2. Kategorie vor
@@ -280,11 +286,12 @@ Krebse (mit Ausnahme des Kamberkrebses)
 
 11 cm
 
-3 Alle Fische, ob lebend oder tot, müssen sofort und sorgfältig ins Wasser zurück-
+Alle Fische, ob lebend oder tot, müssen sofort und sorgfältig ins Wasser zurückversetzt werden, wenn sie nicht das oben angegebene Fangmindestmass erreicht haben.
+Wenn es nicht möglich ist, den Fisch vom Haken zu nehmen, ohne ihn zu verletzen,
+muss das Ende der Angelschnur abgeschnitten werden.
+3 Die zuständigen Behörden können, mit Zustimmung der gemischten Kommission,
 
-versetzt werden, wenn sie nicht das oben angegebene Fangmindestmass erreicht
-haben. Wenn es nicht möglich ist, den Fisch vom Haken zu nehmen, ohne ihn zu
-verletzen, muss das Ende der Angelschnur abgeschnitten werden.
+die nach Absatz 2 vorgeschriebenen Fangmindestmasse der Fische erhöhen.3
 Art. 5
 
 Schonzeiten der Fische
@@ -307,6 +314,23 @@ letzten Tag im Februar
 vom 1. Oktober bis zum
 letzten Tag im Februar
 
+3
+
+4
+
+Eingefügt durch Ziff. I der V des UVEK vom 22. Febr. 2008 (AS 2008 755).
+
+Ausübung der Fischerei und Schutz des aquatischen Lebensraumes
+im Grenzabschnitt des Doubs – Vollzugsverordnung mit Frankreich
+
+0.923.221
+
+Arten
+
+Gewässer der 1. Kategorie
+
+Gewässer der 2. Kategorie
+
 Äsche
 
 vom 1. Oktober bis zum
@@ -317,15 +341,8 @@ vom 1. Oktober bis zum
 
 Hechte
 
-4
-
 vom 1. März bis zum
 15. Juni
-
-Ausübung der Fischerei und Schutz des aquatischen Lebensraumes
-im Grenzabschnitt des Doubs – Vollzugsverordnung mit Frankreich
-
-0.923.221
 
 Rhonestreber oder
 Zingel
@@ -352,7 +369,8 @@ Fangbeschränkungen
 
 1 In den Fischereiabschnitten gemäss Abkommen dürfen pro Fischerin oder Fischer
 
-nur sechs Salmoniden (Forellen und Äschen) pro Tag gefangen werden, mit Ausnahme des «französischen Doubs», wo pro Fischerin oder Fischer nur vier Salmoniden (wovon höchstens zwei Äschen) am Tag gefangen werden dürfen. Alle gefangenen Salmoniden müssen in einem Fangbüchlein eingetragen werden.
+nur vier Salmoniden (Forellen und Äschen) pro Tag gefangen werden, wovon höchstens zwei Äschen. Alle gefangenen Salmoniden müssen in einem Fangbüchlein
+eingetragen werden.4
 2 In den als 2. Kategorie eingestuften Fischereiabschnitten dürfen pro Fischerin oder
 
 Fischer höchstens fünf Hechte pro Tag gefangen werden.
@@ -379,11 +397,6 @@ April
 Mai
 Juni
 Juli
-August
-September
-Oktober
-November
-Dezember
 
 08.00 Uhr
 07.30 Uhr
@@ -392,11 +405,6 @@ Dezember
 05.00 Uhr
 04.00 Uhr
 04.00 Uhr
-05.00 Uhr
-06.00 Uhr
-07.00 Uhr
-07.30 Uhr
-08.00 Uhr
 
 17.00 Uhr
 18.00 Uhr
@@ -405,6 +413,35 @@ Dezember
 21.00 Uhr
 21.30 Uhr
 21.30 Uhr
+
+4
+
+Fassung gemäss Ziff. I der V des UVEK vom 22. Febr. 2008 (AS 2008 755).
+
+5
+
+0.923.221
+
+Fischerei
+
+Monat
+
+Beginn
+
+Ende
+
+August
+September
+Oktober
+November
+Dezember
+
+05.00 Uhr
+06.00 Uhr
+07.00 Uhr
+07.30 Uhr
+08.00 Uhr
+
 21.00 Uhr
 20.00 Uhr
 19.00 Uhr
@@ -413,13 +450,7 @@ Dezember
 
 Während der Sommerzeit kann zu den obigen
 Zeiten eine Stunde hinzugefügt werden.
-
-5
-
-0.923.221
 Art. 8
-
-Fischerei
 
 Abweichungen
 
