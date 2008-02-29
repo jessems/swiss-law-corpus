@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.1"
 title: "Gesetz über das öffentliche Unterrichtswesen"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/97284/fr"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/97286/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19129"
 format: "pdf"
 ---
@@ -91,16 +91,14 @@ b) les établissements d'instruction ayant des sections littéraire, scientifiqu
 commerciale.
 Le Grand Conseil peut créer par décret d'autres divisions de l'enseignement. Il
 peut, en particulier, ouvrir une ou plusieurs sections d'un technicum et de l'enseignement universitaire.
-Le Grand Conseil peut charger le Conseil d'Etat de passer convention avec des
 
 400.1
--3collectivités publiques ou des établissements pour organiser en commun certaines divisions de l'enseignement.
+-3Le Grand Conseil peut charger le Conseil d'Etat de passer convention avec des
+collectivités publiques ou des établissements pour organiser en commun certaines divisions de l'enseignement.
 
 B. Organes chargés de l'enseignement public
 Art. 82
-
 Enseignement primaire et secondaire du premier degré
-
 L'enseignement primaire et l'enseignement secondaire du premier degré incombent aux communes avec l'aide et sous la surveillance de l'Etat.
 Avec l'accord du Département, une commune peut passer convention avec un
 établissement public ou une institution privée pour lui confier cet enseignement.
@@ -118,9 +116,7 @@ ses compétences à une commission scolaire communale ou intercommunale. Le
 règlement du Conseil d'Etat arrête les prescriptions concernant la composition
 du conseil d'administration.
 Art. 9
-
 Enseignement secondaire du deuxième degré
-
 L'enseignement secondaire du deuxième degré est assuré par les établissements
 cantonaux et par les écoles communales, régionales ou privées reconnues par
 l'Etat.
@@ -635,11 +631,12 @@ Titre 1: Le corps enseignant
 Chapitre 1: Personnel de l'école enfantine et de l'enseignement
 primaire, formation
 Art. 747,8 Formation de base et formation professionnelle
-Les candidats à la formation d'enseignant pour les classes de l'école enfantine
+Les candidats à la formation d'enseignant pour les classes de l'école enfantine et
+les classes de l'école primaire doivent être titulaires d'un certificat de maturité
 
 400.1
-- 16 et les classes de l'école primaire doivent être titulaires d'un certificat de maturité reconnu par la Confédération. Le Département peut reconnaître d'autres
-titres qu'il juge équivalents.
+- 16 reconnu par la Confédération. Le Département peut reconnaître d'autres titres
+qu'il juge équivalents.
 Il peut en outre exiger des aptitudes et des dispositions spécifiques à la formation d'enseignant des classes enfantines et des classes primaires.
 L'admission peut être soumise à un concours d'entrée.
 La formation professionnelle s'acquiert dans une institution de niveau tertiaire:
@@ -710,17 +707,36 @@ Le règlement prévoit les autres obligations et attributions du personnel ensei
 
 Chapitre 2: Personnel enseignant du secondaire 1 er et 2 e degrés
 A. Formation
-Art. 837
-Enseignement secondaire du 1er degré
-Les maîtres des écoles secondaires du premier degré doivent être porteurs d'un
-titre universitaire d'enseignement.
-Le Département peut reconnaître d'autres titres qu'il juge équivalents.
+Art. 837,11 Enseignement du degré secondaire I
+1
+Les enseignants des écoles de l’enseignement du degré secondaire I doivent
+être porteurs d’un titre d’enseignement conforme aux normes intercantonales
+(normes CDIP).
+2
+Est considéré comme tel le(s) titre(s) qui inclut(ent):
 
 400.1
-- 18 Art. 847
-Enseignement secondaire du 2e degré
-Les professeurs des écoles secondaires du deuxième degré doivent être porteurs d'un titre universitaire d'enseignement spécifique à la (ou aux) discipline(s) enseignée(s).
-Le Département peut reconnaître d'autres titres qu'il juge équivalents.
+- 18 a) une formation certifiée bachelor universitaire ou polytechnique dans au
+moins une discipline enseignable dans les écoles de ce degré et
+b) une formation professionnelle à l’enseignement certifiée «master in secondary education », délivrée par une haute école reconnue attestant
+l’aptitude à l’enseignement dans les écoles du degré secondaire I.
+3
+Le département peut reconnaître d’autres titres qu’il juge équivalents.
+4
+L’autorité de nomination veille à ce que le titre de l’enseignant de discipline(s)
+principale(s) corresponde à la (aux) discipline(s) à enseigner.
+Art. 847,11 Enseignement des écoles du degré secondaire II
+1
+Les enseignants des écoles du degré secondaire II doivent être porteurs d’un
+titre d’enseignement conforme aux normes intercantonales (normes CDIP)
+pour ce degré.
+2
+Est considéré comme tel le(s) titre(s) qui inclut(ent):
+a) un « master » attestant une formation universitaire/polytechnique dans la
+branche à enseigner et
+b) une formation professionnelle à l’enseignement dans el s écoles du secondaire II certifiée par une école du degré tertiaire reconnue.
+3
+Le département peut reconnaître d’autres titres qu’il juge équivalents.
 Art. 84a7 Formation complémentaire
 Les porteurs d'autres titres universitaires qui ne répondent pas aux dispositions des articles 83 et 84 dans le domaine de la psychopédagogie, de la didactique et de la pratique doivent acquérir ce complément de formation selon les
 exigences et les conditions précisées par le Département.
@@ -744,7 +760,9 @@ Les articles 77 à 81 sont applicables par analogie.
 Art. 877
 Collèges et autres établissements cantonaux
 Les professeurs des collèges et des autres établissements cantonaux sont
-nommés par le Conseil d'Etat.
+
+400.1
+- 19 nommés par le Conseil d'Etat.
 
 C. Statut
 Art. 88
@@ -753,15 +771,10 @@ Le règlement prévoit le statut des maîtres de l'enseignement secondaire. Il f
 notamment leurs droits et leurs obligations, le régime des congés, des dispenses
 et des remplacements.
 
-400.1
-- 19 -
-
 Chapitre 3: Dispositions communes
 A. Office de documentation pédagogique
 Art. 89
-
 Office de documentation pédagogique
-
 Il existe un office cantonal de documentation pédagogique qui est un organe de
 recherche, de documentation et d'information. L'office est chargé notamment de
 tenir le personnel enseignant au courant des méthodes et des techniques de
@@ -773,39 +786,27 @@ Art. 89a7
 
 Economie familiale, travaux manuels, activités créatrices
 manuelles
-
 Les enseignants d'économie familiale, de travaux manuels, d'activités créatrices
 manuelles et autres disciplines de nature analogue doivent justifier d'une bonne
 formation générale, d'une formation psychopédagogique et d'une formation
 spécifique attestée dans la branche enseignée.
 Le Département précise les exigences requises.
 Ces formations peuvent être organisées sur le plan intercantonal.
-Art. 89b7
-
-Education artistique
-
+Art. 89b7 Education artistique
 Les enseignants des disciplines artistiques doivent justifier d'une bonne formation générale, d'une formation psychopédagogique et d'une formation spécifique dispensée par les institutions officielles habilitées à décerner ces titres
 d'enseignement.
-Art. 89c7
-
-Education physique
-
+Art. 89c7 Education physique
 Les maîtres d'éducation physique sont formés selon les dispositions fédérales
 ou universitaires en la matière.
-Art. 89d7
-
-Enseignement spécialisé
-
+Art. 89d7 Enseignement spécialisé
 Les maîtres de l'enseignement spécialisé doivent être au bénéfice de la formation de base prévue à l'article 74 et justifier d'une formation pédagogique spécialisée dont la nature et le contenu sont précisés par le Département.
-Art. 89e7
-
-Cas particuliers
-
-Le Département statue sur les cas non réglés dans la loi; le Conseil d'Etat
-édicte au besoin les dispositions d'application.
 
 400.1
-- 20 -
+- 20 Art. 89e7,11 Titres de formation spéciale
+L’ordonnance du Conseil d’Etat précise, par division de l’enseignement, par
+école et par discipline, les titres requis pour pouvoir enseigner notamment les
+disciplines spéciales prévues aux articles 89a à 89c de la présente loi ainsi que
+les arts visuels, l’informatique et la musique.
 
 C. Formation continue des enseignants
 Art. 907
@@ -843,26 +844,22 @@ Le traitement du personnel enseignant des collèges et des autres établissement
 cantonaux est fixé par la loi. Les conventions avec l'autorité ecclésiastique et
 les congrégations religieuses sont réservées.
 Le Département est chargé de l'exécution de la présente loi.
-Art. 94
-Contribution communale
-Les communes du siège des collèges et établissements cantonaux peuvent être
-appelées à contribuer aux dépenses d'exploitation.
 
 400.1
-- 21 Cette contribution est fixée par le Grand Conseil.
+- 21 Art. 94
+
+Contribution communale
+
+Les communes du siège des collèges et établissements cantonaux peuvent être
+appelées à contribuer aux dépenses d'exploitation.
+Cette contribution est fixée par le Grand Conseil.
 
 E. Caisse de retraite
-Art. 9510
-
-Personnel enseignant primaire et secondaire du premier degré
-
+Art. 9510 Personnel enseignant primaire et secondaire du premier degré
 Le personnel enseignant de l'enseignement primaire et de l'enseignement secondaire du premier degré est assuré contres les conséquences économiques de
 la vieillesse, de l'invalidité et du décès auprès de la caisse de retraite du personnel enseignant du canton du Valais, sous réserve de dispositions légales spéciales.
 Deuxième alinéa: abrogé
-Art. 9610
-
-Personnel des établissements cantonaux
-
+Art. 9610 Personnel des établissements cantonaux
 Le personnel enseignant des collèges et établissements cantonaux est affilié à la
 caisse de prévoyance du personnel de l'Etat du Valais.
 Art. 9710
@@ -992,11 +989,11 @@ Le règlement arrête, en outre, les mesures à prendre par les communes pour
 l'entretien des édifices, des locaux, des places de récréation et de gymnastique
 et du matériel scolaire. Les charges qui en résultent, de même que l'éclairage et
 le chauffage, incombent aux communes.
+Le Département s'assure, par des contrôles réguliers, de l'exécution correcte de
+toutes ces obligations.
 
 400.1
-- 25 Le Département s'assure, par des contrôles réguliers, de l'exécution correcte de
-toutes ces obligations.
-Art. 1144
+- 25 Art. 1144
 Abrogé
 Art. 115 Matériel scolaire
 Les communes font l'acquisition des manuels en usage dans les classes primaires et secondaires du premier degré auprès du Dépôt cantonal du matériel scolaire.
@@ -1029,11 +1026,12 @@ scolaire
 Le personnel enseignant, les commissions scolaires et l'inspecteur signalent au
 service sanitaire toute anomalie physique ou psychique et tout retard manifeste des élèves.
 Le service détermine les mesures à prendre. Il en informe la commission scolaire.
-
-400.1
-- 26 La commission scolaire avise les parents, le tuteur ou la chambre pupillaire, et
+La commission scolaire avise les parents, le tuteur ou la chambre pupillaire, et
 s'assure de l'exécution des mesures proposées. Au besoin, elle s'adresse au
 Département.
+
+400.1
+- 26 -
 
 Chapitre 3: Subventions de l'Etat
 Art. 118 Bâtiments scolaires et places
@@ -1065,13 +1063,13 @@ des activités parascolaires à l'intention de la jeunesse,
 b) les cours de vacances,
 c) les institutions assurant l'éducation d'enfants handicapés qui ne peuvent
 suivre l'école publique régulière;
-
-400.1
-- 27 d) abrogé;
+d) abrogé;
 e) l'acquisition de livres, d'appareils et d'instruments nécessaires à l'enseignement.
 L'Etat peut subventionner les associations poursuivant un but scientifique,
 artistique ou littéraire.
-Il peut subventionner ou créer des foyers d'étudiants dans le canton et hors de
+
+400.1
+- 27 Il peut subventionner ou créer des foyers d'étudiants dans le canton et hors de
 celui-ci.
 Art. 120bis2 Foyers culturels
 L'Etat encourage les initiatives qui, dans un souci de complémentarité, visent à
@@ -1104,12 +1102,12 @@ Art. 122 Répression des absences
 Toute absence non motivée est dénoncée par le personnel enseignant à la
 commission scolaire. Celle-ci prononce les amendes d'ordre prévues par le
 règlement.
-
-400.1
-- 28 La commission scolaire prononce contre l'enfant à qui les absences sont imputables les sanctions disciplinaires prévues par le règlement.
+La commission scolaire prononce contre l'enfant à qui les absences sont imputables les sanctions disciplinaires prévues par le règlement.
 S'il y a négligence des parents ou de la personne chez qui l'enfant est placé, le
 cas est dénoncé à l'inspecteur scolaire qui peut prononcer l'amende. Le règlement fixe les modalités de la peine.
-Art. 123 Congés abusifs
+
+400.1
+- 28 Art. 123 Congés abusifs
 Les demandes de congés ou de permissions accordées sur la base de motifs
 reconnus faux font l'objet de sanctions disciplinaires contre l'enfant coupable.
 Les autres personnes en faute sont passibles d'une amende infligée par la
@@ -1139,13 +1137,13 @@ amendes, dans les limites de la loi.
 Chapitre 5: Dispositions transitoires et finales
 Art. 1282
 Abrogé.
-
-400.1
-- 29 Art. 1292 Recours
+Art. 1292 Recours
 Les décisions administratives des autorités sont susceptibles de recours. Les
 dispositions de la loi sur la procédure et la juridiction administratives sont
 applicables.
-Art. 129bis2 Décret
+
+400.1
+- 29 Art. 129bis2 Décret
 Un décret du Grand Conseil fixe les modalités et/ou critères relatifs:
 a) aux conditions d'admission au cycle d'orientation;
 b) à l'organisation des trois années du cycle d'orientation;
@@ -1244,7 +1242,11 @@ RO/VS 1997, 43
 10
 modification du 12 octobre 2006: a.: art.
 97; n.t.: art. 95, 96, 130
-BO No 43/2006
+RO/VS 2007, 54
+11
+modification du 14 février 2008: n.t.: art.
+83, 84, 89e
+BO No 10/2008
 a.: abrogé; n .: nouveau; n.t.: nouvelle teneur
 
 Entrée
@@ -1265,3 +1267,4 @@ en vigueur
 1.7.1997
 1.7.1997
 1.1.2007
+1.3.2008
