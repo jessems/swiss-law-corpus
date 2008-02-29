@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20080101-it-pdf-a.pdf"
+version: "2008-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20080301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20080301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° gennaio 2008)
+del 4 aprile 2007 (Stato 1° marzo 2008)
 
 Il Dipartimento federale delle finanze,
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -144,7 +144,7 @@ f.
 valore franco confine della merce non tassata, per 100 chilogrammi massa
 netta;
 
-Nuovo testo giusta il n. I dell'O del DFF del 17 dic. 2007 (RU 2008 3).
+Nuovo testo giusta il n. I dell’O del DFF del 17 dic. 2007 (RU 2008 3).
 RS 916.01
 
 Ordinanza sulle agevolazioni doganali
@@ -292,7 +292,7 @@ b.
 
 l’allegato 2 all’ordinanza del DFE del 7 dicembre 19988 concernente le agevolazioni doganali applicabili agli alimenti per animali e ai semi oleosi, se
 
-Nuovo testo giusta il n. I dell'O del DFF del 17 dic. 2007 (RU 2008 3).
+Nuovo testo giusta il n. I dell’O del DFF del 17 dic. 2007 (RU 2008 3).
 RS 916.01
 RS 916.112.231
 
@@ -755,7 +755,6 @@ animali da reddito quelli
 delle specie equina,
 bovina, suina, ovina e
 caprina nonché i conigli
-e il pollame domestico)
 
 —.10
 
@@ -768,14 +767,16 @@ e il pollame domestico)
 Aggiornato dai n. I delle O del DFF del 29 mag. 2007 (RU 2007 2691), della DGD dei
 6 giu. 2007 (RU 2007 2883), 29 giu. 2007 (RU 2007 3413), 30 giu. 2007 (RU 2007
 3415), 24 lug. 2007 (RU 2007 3721), del 31 ago. 2007 (RU 2007 4311), del DFF del
-27 set. 2007 (RU 2007 4643), della DGD del 28 set. 2007 (RU 2007 4645), del 31 ott.
-2007 (RU 2007 5257) e del DFF del 17 dic. 2007 (RU 2008 3).
+27 set. 2007 (RU 2007 4643), della DGD del 28 set. 2007 (RU 2007 4645),
+del 31 ott. 2007 (RU 2007 5257), del DFF del 17 dic. 2007 (RU 2008 3) e della DGD del
+27 feb. 2008 (RU 2008 687).
 RS 632.10, All.
 
 631.012
 
 Ordinanza sulle agevolazioni doganali
 
+e il pollame domestico)
 Voce di tariffa
 
 Designazione della merce
@@ -1402,7 +1403,6 @@ per usi tecnici
 per la fabbricazione di
 derrate alimentari,
 con residui per il
-foraggiamento
 
 1.—
 
@@ -1412,9 +1412,10 @@ foraggiamento
 
 631.012
 
-Voce di tariffa
-
 Ordinamento generale
+
+foraggiamento
+Voce di tariffa
 
 Designazione della merce
 
@@ -1450,7 +1451,6 @@ Malto, anche torrefatto
 20 12
 
 10 12
-20 12
 
 Malto, non torrefatto
 
@@ -1504,7 +1504,6 @@ con residui per il
 foraggiamento
 per la fabbricazione
 di estratti di malto per
-alimenti
 
 Dazio di
 favore
@@ -1536,10 +1535,12 @@ esente
 
 Ordinanza sulle agevolazioni doganali
 
+20 12
 Voce di tariffa
 
 1108.
 
+alimenti
 Designazione della merce
 
 Amidi
@@ -2484,7 +2485,7 @@ di mannite, sorbite,
 dei loro esteri e di acido
 gluconico
 
-22.48
+20.13
 
 25
 
@@ -2566,11 +2567,11 @@ peso lordo
 
 per la raffinazione
 
-34.08
+30.99
 
 per usi tecnici
 
-6.31
+6.08
 
 utilizzato come sostanza
 nutritiva per i batteri
@@ -2580,7 +2581,7 @@ per la fabbricazione di
 corn flakes e prodotti
 simili
 
-––.90
+––.87
 
 per l’ulteriore
 lavorazione industriale
