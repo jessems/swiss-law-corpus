@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.111.0"
 title: "Règlement d'exécution de la loi concernant la création d'un fonds pour la formation et le perfectionnement professionnels"
 lang: "fr"
-version: "2007-08-15"
-source: "https://www.lexfind.ch/tolv/60003/fr"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/60004/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11357"
 format: "pdf"
 ---
@@ -18,8 +18,9 @@ Règlement d'exécution
 de la loi concernant la création d'un fonds
 pour la formation et le perfectionnement professionnels
 
-Etat en
-août 2007
+Etat au
+er
+1 mars 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 19 avril 19781);
@@ -128,8 +129,10 @@ Le conseil édicte des directives d'application de la présente disposition.
 
 Voies de droit
 
-Art. 85) Les décisions des caisses peuvent faire l'objet d'un recours, dans les
-vingt jours, auprès du Département de l'économie.
+Art. 85) Les décisions des caisses peuvent faire l'objet d'un recours au
+Département de l'économie, puis auprès du Tribunal administratif,
+conformément à la loi sur la procédure et la juridiction administratives (LPJA),
+du 27 juin 19796).
 
 lI. Conditions de prise en charge des actions
 Prestations du
@@ -159,12 +162,9 @@ les postes suivants:
 a) salaires et frais liés à l'enseignement;
 b) frais liés à l'occupation de salles;
 c) matériel didactique.
-Cas particulier
 
-Art. 126) 1L'allocation d'une indemnité forfaitaire au sens de l'article 3, lettre a,
-de la loi bénéficie d'une procédure simplifiée. Aucune demande n'est
-nécessaire.
 4)
+
 5)
 6)
 
@@ -172,18 +172,22 @@ nécessaire.
 
 Teneur selon A du 18 décembre 2002 (FO 2002 N° 97) avec effet rétroactif au 1er janvier
 2001 et A du 22 décembre 2004 (FO 2004 N° 101)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon A du 8 juillet 2002 (FO 2002 N° 66) avec effet au 1er janvier 2002 et A du 7
-février 2007 (FO 2007 N° 12) avec effet au début de l'année scolaire 2007/2008
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 18 février 2008 (FO 2008 N° 14)
+RSN 152.130
 
 414.111.0
+Cas particulier
+
+Art. 127) 1L'allocation d'une indemnité forfaitaire au sens de l'article 3, lettre a,
+de la loi bénéficie d'une procédure simplifiée. Aucune demande n'est
+nécessaire.
 2
 
 L'administrateur procède au versement à l'entreprise formatrice sans décision
 du conseil.
 3
 
-L'indemnité forfaitaire est fixée à Fr. 150.- par année de formation et par
+L'indemnité forfaitaire est fixée à 150 francs par année de formation et par
 apprenant.
 4
 
@@ -242,20 +246,26 @@ omettant volontairement de signaler certains faits.
 
 La poursuite pénale est réservée.
 
+7)
+
+Teneur selon A du 8 juillet 2002 (FO 2002 N° 66) avec effet au 1er janvier 2002 et A du 7
+février 2007 (FO 2007 N° 12) avec effet au début de l'année scolaire 2007/2008
+
+3
+
+414.111.0
 V. Collaboration entre direction et caisses
 Art. 19 1Le conseil et les caisses collaborent dans l'application des
 dispositions légales et réglementaires.
 2
 
 Ils peuvent constituer un organe de liaison.
-3
 
-414.111.0
 VI. Conseil de direction
 Nomination et
 composition
 
-Art. 207) 1Le conseil est composé de six membres nommés par le Conseil
+Art. 208) 1Le conseil est composé de six membres nommés par le Conseil
 d'Etat pour une période législative, renouvelable, à savoir:
 a) deux représentants de l'Etat:
 – un représentant du service de la formation professionnelle;
@@ -304,32 +314,32 @@ Tous les membres ont un droit de vote égal.
 2
 
 Le conseil prend ses décisions à l'unanimité des membres présents.
-1
 
 Présidence et
 vice-présidence
 
 Art. 24
 
-Indemnités
-
-Art. 25 Les membres du conseil reçoivent une indemnité.
-
-2
-
-Il désigne pour un an son président et son vice-président choisis
-successivement parmi les représentants des employeurs, des travailleurs et de
-l'Etat.
-
-7)
+8)
 
 4
+
+1
 
 Le conseil se constitue lui-même.
 
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 414.111.0
+2
+
+Il désigne pour un an son président et son vice-président choisis
+successivement parmi les représentants des employeurs, des travailleurs et de
+l'Etat.
+Indemnités
+
+Art. 25 Les membres du conseil reçoivent une indemnité.
+
 Groupe de travail
 et experts
 
@@ -383,6 +393,9 @@ charges
 Art. 30 Le conseil élabore un cahier des charges de l'administrateur
 animateur.
 
+5
+
+414.111.0
 VIII. Dispositions transitoires et finales
 Ressources
 
@@ -396,9 +409,6 @@ Recours
 Art. 32 Les décisions du conseil peuvent faire l'objet d'un recours au Conseil
 d'Etat, dans les trente jours dès leur communication.
 
-5
-
-414.111.0
 Entrée en vigueur
 
 Art. 33 Le présent règlement entre en vigueur immédiatement.
@@ -406,11 +416,11 @@ Art. 33 Le présent règlement entre en vigueur immédiatement.
 Exécution et
 publication
 
-Art. 348) Le Département de l'éducation, de la culture et des sports est
+Art. 349) Le Département de l'éducation, de la culture et des sports est
 chargé de l'exécution du présent règlement qui sera publié dans la Feuille
 officielle et inséré au Recueil de la législation neuchâteloise.
 
-8)
+9)
 
 6
 
