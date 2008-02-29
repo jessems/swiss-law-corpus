@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "414.41"
 title: "Reglement über die Beiträge an Kindergarten-, Primar- und Orientierungsschulbauten"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/29670/de"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/29674/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6216"
 format: "pdf"
 ---
@@ -13,12 +13,13 @@ format: "pdf"
 Reglement
 vom 4. Juli 2006
 
-über die Beiträge an Kindergarten-, Primar- und
-Orientierungsschulbauten
+über Beiträge an Schulbauten für den Kindergarten, die
+Primarschule und die Orientierungsschule
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf das Gesetz vom 11. Oktober 2005 über die Beiträge an
-Kindergarten-, Primar- und Orientierungsschulbauten;
+gestützt auf das Gesetz vom 11. Oktober 2005 über Beiträge an
+Schulbauten für den Kindergarten, die Primarschule und die
+Orientierungsschule;
 auf Antrag der Direktion für Erziehung, Kultur und Sport,
 
 beschliesst:
@@ -60,10 +61,14 @@ Zusammenarbeit mit den Schulbehörden, den Schuldirektionen und den
 Ämtern für Unterricht aus.
 2. Kommission für Schulbauten
 Art. 3
+
 Zusammensetzung
+
 1 Die Kommission für Schulbauten (die Kommission) setzt sich aus neun
+
 Mitgliedern zusammen, die vom Staatsrat ernannt werden.
 2 Ihr gehören an:
+
 a) eine Vertreterin oder ein Vertreter des Amts für Ressourcen; diese
 Person führt den Vorsitz;
 b) eine Vertreterin oder ein Vertreter der Ämter für Unterricht;
@@ -116,10 +121,11 @@ pauschaler Basis Beiträge geleistet werden, muss die Bauherrschaft eine
 Kopie der bezahlten Rechnungen und eine Zusammenstellung vorlegen.
 Art. 9
 Konformität der Arbeiten
-1 Das Amt wacht darüber, dass die Arbeiten den Anforderungen der
+Das Amt wacht darüber, dass die Arbeiten den Anforderungen der
 Gesetzgebung über die Schulbauten entsprechen.
 2 Jede Verzögerung oder jede grössere Schwierigkeit bei der Ausführung
 eines Baus oder Umbaus muss dem Amt gemeldet werden.
+1
 
 3
 
@@ -148,14 +154,19 @@ Der Kommission ist das Wettbewerbsreglement zur Stellungnahme und der
 Jury-Bericht zur Information einzureichen.
 Art. 12
 Baukommission
-1 Die Bauherrschaft setzt für jeden grösseren Bau oder Umbau eine
+Die Bauherrschaft setzt für jeden grösseren Bau oder Umbau eine
 Baukommission ein, in der die verschiedenen betroffenen Behörden so
 weit möglich vertreten sind.
 2 Das Amt kann in den Kommissionen vertreten sein.
+1
+
 2. Beiträge
 Art. 13
+
 Sporthallen für Kindergärten und Primarschulen
+
 1 Für den Bau einer Sporthalle haben die Gemeinden Anspruch auf einen
+
 Beitrag, wenn die Halle mindestens 8 Primarschul- und
 Kindergartenklassen zur Verfügung steht.
 2 Die Gemeinden arbeiten beim Bau von Sporthallen zusammen.
@@ -195,9 +206,11 @@ Didaktikausrüstung der Orientierungsschulen, an die Beiträge geleistet
 werden.
 Art. 16
 Pauschale für die definitiven Schulneubauten
-1 Die Pauschale für ein Schulzimmer sämtlicher Stufen beträgt 2600
+Die Pauschale für ein Schulzimmer sämtlicher Stufen beträgt 2600
 Franken pro m2 (Baupreisindex Espace Mittelland von April 2005).
 2 Für die Spezialzimmer gelten folgende Pauschalen:
+1
+
 Fr./m2
 
 –
@@ -270,6 +283,13 @@ Art. 20
 Pauschale für die Sporthallen
 Für die Sporthallen wird der Beitrag auf den folgenden Pauschalbeträgen
 berechnet:
+
+6
+
+414.41
+
+Schulbauten, Beiträge – R
+
 Betrag in Franken
 
 Für eine Halle von:
@@ -281,12 +301,6 @@ Für eine Halle von:
 1 880 000.–
 
 16 × 28 × 7 Metern
-
-6
-
-414.41
-
-Schulbauten, Beiträge – R
 
 2 100 000.–
 
@@ -322,6 +336,13 @@ Anpassung der Pauschalen
 Die auf der Basis des Baupreisindexes Espace Mittelland für Bürogebäude
 von April 2005 (113,1 Punkte) berechneten Pauschalen können bei einer
 Veränderung dieses Indexes um mindestens 10 Punkte angepasst werden.
+
+7
+
+Schulbauten, Beiträge – R
+
+414.41
+
 3. KAPITEL
 Planung der subventionierten Räumlichkeiten
 Art. 24
@@ -332,12 +353,6 @@ geografische Lage und eine sinnvolle Raumaufteilung in den Gebäuden
 planen.
 2 Die Schulzimmer müssen insbesondere in den Kindergärten und
 Primarschulen so geplant werden, dass sie sich für verschiedene
-7
-
-Schulbauten, Beiträge – R
-
-414.41
-
 Unterrichtsformen und verschiedene individuelle und Gruppentätigkeiten
 eignen.
 Art. 25
@@ -349,8 +364,11 @@ Räumlichkeiten mit den in diesem Reglement vorgesehenen
 Mindestvorschriften halten. Abweichungen können bei Umbauten
 akzeptiert werden.
 Art. 26
+
 b) Beschreibung
+
 1 Bei Kindergärten werden für Klassenzimmer mit einer Fläche von 96 m2
+
 Beiträge gewährt.
 2 Bei Primarschulen werden für Zimmer mit folgender Fläche Beiträge
 gewährt:
@@ -365,6 +383,13 @@ Schulgebäude oder für je 3 Klassen in einem Schulkreis:
 – 2 Räume von je 60 m2 für technisches Gestalten,
 – 1 Materialraum von 21 m2 pro Zimmer.
 c) Stützunterricht
+
+8
+
+Schulbauten, Beiträge – R
+
+414.41
+
 2 Räume von je 21 m2 für pädagogischen Stützunterricht und die
 Schuldienste pro 6 Klassen in einem Schulhaus, aber mindestens ein
 Raum pro Schulhaus.
@@ -374,17 +399,10 @@ e) Economat (Schulmaterial)
 Pro Schulhaus: 12 m2 für 2 Klassen und 3 m2 zusätzlich für jede
 weitere Klasse.
 f) Bibliothek
-
-8
-
-Schulbauten, Beiträge – R
-
-414.41
-
-In einem Schulhaus mit mindestens 6 Klassen kann eine Bibliothek von
-36 m2 für den schulischen Gebrauch vorgesehen werden. Die Fläche
-kann für jede weitere Klasse um 6 m2 vergrössert werden, darf jedoch
-nicht mehr als 120 m2 betragen.
+In einem Schulhaus mit mindestens 6 Klassen kann eine Bibliothek
+von 36 m2 für den schulischen Gebrauch vorgesehen werden. Die
+Fläche kann für jede weitere Klasse um 6 m2 vergrössert werden, darf
+jedoch nicht mehr als 120 m2 betragen.
 g) Gemeinschaftsraum
 Primarschulanlagen können je nach Bedürfnis und unter
 Berücksichtigung der Schülerbestände des Schulkreises, der
@@ -408,14 +426,6 @@ zusätzliche Fläche von 18 m2.
 3. Hauswirtschaft: 150 m2 für je 13 Klassen:
 – 1 Küche;
 – 1 Unterrichtsraum;
-– 1 Economat.
-4. Musik- und Gesangsunterricht für je 30 Klassen:
-– 1 Raum von 90 m2.
-5. Informatik für je 30 Unterrichtseinheiten:
-– 2 Räume von 90 m2.
-6. Technisches Gestalten für je 13 Klassen:
-– 1 Raum von 60 m2 und 1 Materialraum von 21 m2.
-7. Werkstatt technisches Gestalten: 150 m2 für je 13 Klassen:
 9
 
 Schulbauten, Beiträge – R
@@ -431,12 +441,20 @@ g)
 
 414.41
 
+– 1 Economat.
+4. Musik- und Gesangsunterricht für je 30 Klassen:
+– 1 Raum von 90 m2.
+5. Informatik für je 30 Unterrichtseinheiten:
+– 2 Räume von 90 m2.
+6. Technisches Gestalten für je 13 Klassen:
+– 1 Raum von 60 m2 und 1 Materialraum von 21 m2.
+7. Werkstatt technisches Gestalten: 150 m2 für je 13 Klassen:
 – 1 Raum;
 – 1 Materialraum.
 Aula
-Die Schulgebäude können mit einer Aula ausgestattet sein; sie muss die
-Hälfte des Schülerbestandes aufnehmen können; pro Person sind 1,2
-m2 vorzusehen.
+Die Schulgebäude können mit einer Aula ausgestattet sein; sie muss
+die Hälfte des Schülerbestandes aufnehmen können; pro Person sind
+1,2 m2 vorzusehen.
 Bibliothek
 Die Orientierungsschulhäuser verfügen über eine Bibliothek von 90 m2
 für bis zu 500 Schüler. Die Fläche kann um 10 m2 pro 100 weitere
@@ -456,22 +474,28 @@ Betriebsräume aufweisen:
 4. Putzräume;
 5. Krankenzimmer.
 
-Art. 27
-Räume für den Sportunterricht
-1 Die von der Eidgenössischen Sportschule Magglingen erlassenen Normen
-für die Bemessung und die Einrichtung von Sporthallen und anderen
-Sportanlagen sind anwendbar.
-2 Sie werden durch die kantonalen Richtlinien ergänzt.
-3 Erfordert die Grösse der Schulanlage oder einer Mittelschule mehr als
-eine Sporthalle, so empfiehlt sich eine teilbare Doppel- oder
-Dreifachsporthalle.
-
 10
 
 Schulbauten, Beiträge – R
 
 414.41
 
+Art. 26a Anrechenbare Fläche
+Massgebend für die Bestimmung der Beiträge ist die Nettoraumfläche aller
+Zimmer und Lokale, die die Bedürfnisklausel erfüllen und deren
+Bemessung dem vorliegenden Reglement entspricht. Auf diese Nettofläche
+werden 30 % zugeschlagen, um den Sanitärräumen, den Gängen und
+Treppen, den Umkleide- und den technischen Räumen Rechnung zu
+tragen.
+Art. 27
+Räume für den Sportunterricht
+1 Die von der Eidgenössischen Sportschule Magglingen erlassenen
+Normen für die Bemessung und die Einrichtung von Sporthallen und
+anderen Sportanlagen sind anwendbar.
+2 Sie werden durch die kantonalen Richtlinien ergänzt.
+3 Erfordert die Grösse der Schulanlage oder einer Mittelschule mehr als
+eine Sporthalle, so empfiehlt sich eine teilbare Doppel- oder
+Dreifachsporthalle.
 Art. 28
 
 Aussenanlagen
@@ -491,6 +515,13 @@ a) ein Rasenspielfeld, das sich auch für Leichtathletik eignet;
 b) ein Trockenplatz;
 c) eine Laufbahn mit mindestens zwei Bahnen;
 d) eine Weitsprunganlage.
+
+11
+
+Schulbauten, Beiträge – R
+
+414.41
+
 4. KAPITEL
 Schlussbestimmungen
 Art. 30
@@ -513,13 +544,6 @@ Art. 32
 Aufhebung bisherigen Rechts
 Das Reglement vom 10. November 1997 über die Primar- und
 Sekundarschulbauten (SGF 414.11) wird aufgehoben.
-
-11
-
-Schulbauten, Beiträge – R
-
-414.41
-
 Art. 33
 Inkrafttreten
 Dieses Reglement wird rückwirkend auf den 1. Juli 2006 in Kraft gesetzt.
