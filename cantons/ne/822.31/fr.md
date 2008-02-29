@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "822.31"
 title: "Règlement de la Caisse cantonale de compensation pour allocations familiales"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/54456/fr"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/54458/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10236"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ de la Caisse cantonale de compensation
 pour allocations familiales
 
 Etat au
-24 mai 2006
+er
+1 mars 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les allocations familiales, du 25 juin 19861), et son règlement
@@ -156,34 +157,38 @@ Art. 19 L'allocation de naissance est versée directement par la Caisse au
 salarié bénéficiaire.
 
 VII. Dispositions finales
-Art. 20 1Les décisions de la Caisse peuvent faire l'objet d'un recours, dans
-les vingt jours, au Tribunal administratif, conformément à la loi sur la procédure
-et la juridiction administratives.
+Art. 206) 1Les décisions de la caisse peuvent faire l'objet d'un recours auprès
+du Tribunal administratif, conformément à la loi sur la procédure et la juridiction
+administratives (LPJA), du 27 juin 19797).
 2
 
 En l'absence de recours dans le délai prescrit, toute décision de la Caisse est
 assimilée à un jugement exécutoire au sens de l'article 80, alinéa 2, de la loi
-fédérale sur la poursuite pour dettes et la faillite (LP)6).
-Art. 21 Toute infraction au présent règlement et aux décisions de la Caisse
-est susceptible d'entraîner l'application des dispositions pénales fixées par la
-loi.
+fédérale sur la poursuite pour dettes et la faillite (LP)8).
 
 5)
 6)
+7)
+8)
 
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 18 février 2008 (FO 2008 N° 14)
+RSN 152.130
 RS 281.1
 
 3
 
 822.31
-Art. 22 Le présent règlement abroge celui du 11 juin 19717).
-Art. 238) Le département est chargé de l'application du présent règlement qui
+Art. 21 Toute infraction au présent règlement et aux décisions de la Caisse
+est susceptible d'entraîner l'application des dispositions pénales fixées par la
+loi.
+Art. 22 Le présent règlement abroge celui du 11 juin 19719).
+Art. 2310) Le département est chargé de l'application du présent règlement qui
 sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-7)
-8)
+9)
+10)
 
 4
 
