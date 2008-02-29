@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.250.5"
 title: "Règlement de la 1re année en tronc commun de la formation d'aide familiale, d'assistant et assistante en soins et santé communautaire et de gestionnaire en économie familiale"
 lang: "fr"
-version: "2003-08-15"
-source: "https://www.lexfind.ch/tolv/61842/fr"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/61843/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11685"
 format: "pdf"
 ---
@@ -19,6 +19,10 @@ de la 1re année en tronc commun de la formation
 d'aide familiale, d'assistant et assistante en soins
 et santé communautaire et de gestionnaire en économie
 familiale
+
+Etat au
+er
+1 mars 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 19 avril 19781);
@@ -574,28 +578,20 @@ TITRE VI
 Dispositions finales
 Recours
 
-Art. 41 1Les décisions prises en application du présent règlement peuvent
-faire l'objet d'un recours auprès de la commission d'école du centre qui le
-transmettra à sa commission de recours.
-2
-
-Le recours doit être signé et indiquer la décision attaquée, les motifs, les
-conclusions et les moyens de preuves éventuels. Il doit être adressé dans les
-vingt jours dès notification de la décision au président de la commission
-d'école.
-3
-
-Au surplus, la procédure de recours est régie par la législation cantonale.
+Art. 415) Les décisions prises en application du présent règlement peuvent
+faire l'objet d'un recours au Département de l'éducation, de la culture et des
+sports, puis auprès du Tribunal administratif, conformément à la loi sur la
+procédure et la juridiction administratives (LPJA), du 27 juin 19796).
 
 Abrogation
 
 Art. 42 Le présent règlement annule et remplace:
 a) le règlement d'admission à la formation intégrée d'aide familiale, assistante
 en soins et santé communautaire et gestionnaire en économie familiale, du
-7 juillet 20035);
+7 juillet 20037);
 b) le règlement de promotion de la 1re année (tronc commun) de la formation
 intégrée d'aide familiale, assistante en soins et santé communautaire et
-gestionnaire en économie familiale, du 23 avril 20036).
+gestionnaire en économie familiale, du 23 avril 20038).
 
 Entrée en vigueur
 
@@ -608,7 +604,11 @@ législation neuchâteloise.
 
 5)
 6)
+7)
+8)
 
+Teneur selon A du 18 février 2008 (FO 2008 N° 14)
+RSN 152,130
 FO 2003 N° 52
 FO 2003 N° 33
 
