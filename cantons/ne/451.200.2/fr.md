@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "451.200.2"
 title: "Règlement des études et des examens du Conservatoire de musique neuchâtelois (classes non professionnelles)"
 lang: "fr"
-version: "2007-08-27"
-source: "https://www.lexfind.ch/tolv/63379/fr"
+version: "2008-03-01"
+source: "https://www.lexfind.ch/tolv/63381/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12078"
 format: "pdf"
 ---
@@ -17,6 +17,9 @@ décembre
 Règlement
 des études et des examens du Conservatoire de musique
 neuchâtelois (classes non professionnelles)
+
+Etat au
+1er mars 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le Conservatoire de musique neuchâtelois, du 27 juin 20061);
@@ -492,14 +495,13 @@ a enfreint ses obligations.
 Elle peut prononcer son exclusion lors d'infractions grave ou réitérées, et
 après un avertissement écrit; la mesure est communiquée par écrit à
 l'intéressé avec indication des voies de recours.
-Procédure et voies Art. 28
+Procédure et voies Art. 282)
 de recours
 
-Les décisions prises par la direction ou par un jury d'examen en vertu
-du présent règlement peuvent faire l'objet d'un recours, en deux exemplaires,
-dans les 20 jours auprès du département, puis celles du département au
-Tribunal administratif. La loi sur la procédure et la juridiction administratives
-(LPJA), du 27 juin 19792), est applicable.
+Les décisions prises par la direction ou par un jury d'examen en
+vertu du présent règlement peuvent faire l'objet d'un recours au département,
+puis auprès du Tribunal administratif, conformément à la loi sur la procédure et
+la juridiction administratives (LPJA), du 27 juin 19793).
 
 Abrogation et
 entrée en vigueur
@@ -518,11 +520,13 @@ législation neuchâteloise.
 3
 
 Il abroge le règlement des études et des examens du Conservatoire
-neuchâtelois, du 26 juin 20033).
+neuchâtelois, du 26 juin 20034).
 
 2)
 3)
+4)
 
+Teneur selon A du 18 février 2008 (FO 2008 N° 14)
 RSN 152.130
 FO 2003 N° 50
 
