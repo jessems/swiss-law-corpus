@@ -1,35 +1,40 @@
 ---
 jurisdiction: "LU"
 number: "271d"
-title: "Grossratsbeschluss über die Vereinigung der Friedensrichterkreise Ermensee, Hämikon-Müswangen und Hitzkirch-Altwis zu einem Friedensrichterkreis"
+title: "Kantonsratsbeschluss über die Aufteilung der Friedensrichterkreise Aesch und Römerswil und über die Vereinigung der Gemeinden Altwis, Ermensee, Gelfingen, Hämikon, Hitzkirch, Mosen, Müswangen, Retschwil und Sulz zum Friedensrichterkreis Hitzkirch"
 lang: "de"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/55381/de"
+version: "2008-03-04"
+source: "https://www.lexfind.ch/tolv/55383/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10427"
 format: "pdf"
 ---
 
-Grossratsbeschluss
-über die Vereinigung der Friedensrichterkreise Ermensee, Hämikon-Müswangen und Hitzkirch-Altwis zu
-einem Friedensrichterkreis
-vom 22. Juni 2004 *
+Kantonsratsbeschluss
+über die Aufteilung der Friedensrichterkreise Aesch und Römerswil und über die Vereinigung der
+Gemeinden Altwis, Ermensee, Gelfingen, Hämikon, Hitzkirch, Mosen, Müswangen, Retschwil und Sulz zum
+Friedensrichterkreis Hitzkirch
+vom 4. März 2008 *
 
-Der Grosse Rat des Kantons Luzern,
+Der Kantonsrat des Kantons Luzern,
 gestützt auf § 30 Absatz 2 des Gesetzes über die Gerichtsorganisation vom 28. Januar 1913 1 ,
-nach Einsicht in die Botschaft des Regierungsrates vom 6. April 2004 2 ,
+nach Einsicht in die Botschaft des Regierungsrates vom 25. Januar 2008 2 ,
 
 beschliesst:
-1. Die Friedensrichterkreise Ermensee, Hämikon-Müswangen und Hitzkirch-Altwis werden zu einem
-einzigen Friedensrichterkreis Hitzkirch, bestehend aus den Gemeinden Altwis, Ermensee, Hämikon,
-Hitzkirch und Müswangen, vereinigt.
-2. Der Grossratsbeschluss tritt am 1. Juli 2004 in Kraft. Er ist zu veröffentlichen.
+1. Der Friedensrichterkreis Aesch besteht ausschliesslich aus der Gemeinde Aesch und der
+Friedensrichterkreis Römerswil ausschliesslich aus der Gemeinde Römerswil.
+2. Die Gemeinden Altwis, Ermensee, Gelfingen, Hämikon, Hitzkirch, Mosen, Müswangen, Retschwil und
+Sulz werden zum Friedensrichterkreis Hitzkirch vereinigt.
+3. Der Grossratsbeschluss über die Vereinigung der Friedensrichterkreise Ermensee, Hämikon-Müswangen
+und Hitzkirch-Altwis zu einem Friedensrichterkreis vom 22. Juni 2004 3 wird aufgehoben.
+4. Der Kantonsratsbeschluss tritt am 1. Juli 2008 in Kraft. Er ist zu veröffentlichen.
 
-Luzern, 22. Juni 2004
+Luzern, 4. März 2008
 
-Im Namen des Grossen Rates
-Der Präsident: Hans Lustenberger
+Im Namen des Kantonsrates
+Der Präsident: Sepp Furrer
 Der Staatsschreiber: Viktor Baumeler
 
-* K 2004 1741 und G 2004 355
+* K 2008 591 und G 2008 121
 1 SRL Nr. 260
-2 Erscheint in den Verhandlungen des Grossen Rates 2004.
+2 Erscheint in den Verhandlungen des Kantonsrates 2008.
+3 K 2004 1741 und G 2004 355 (SRL Nr. 271d)
