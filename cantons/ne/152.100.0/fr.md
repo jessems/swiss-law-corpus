@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.0"
 title: "Arrêté fixant les attributions et l'organisation des départements et de la chancellerie d'Etat"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/60433/fr"
+version: "2008-03-05"
+source: "https://www.lexfind.ch/tolv/60435/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11437"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ fixant les attributions et l'organisation des départements
 et de la chancellerie d'Etat
 
 Etat au
-1er janvier 2008
+5 mars 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
@@ -238,9 +238,8 @@ Service de la gérance des immeubles
 Service des communes
 6)
 
-Teneur selon A du 6 juin 2005 (FO 2005 N° 43), A du 21 septembre 2005 (FO 2005 N° 74)
-er
-avec effet au 1 janvier 2006 et A du 10 décembre 2007 (FO 2007 N° 94)
+Teneur selon A du 21 septembre 2005 (FO 2005 N° 74) avec effet au 1er janvier 2006, A du
+10 décembre 2007 (FO 2007 N° 94) et A du 5 mars 2008 (FO 2008 N° 16)
 
 3
 
@@ -276,15 +275,14 @@ Bureau des affaires juridiques et des acquisitions de terrains
 Service de la protection de l'environnement
 Service de l'énergie
 Service de l'aménagement du territoire
-Service du cadastre et de la géomatique
+Service de la géomatique et du registre foncier
+Office du registre foncier de l'arrondissement des Montagnes et du Val-de-Ruz
+Office du registre foncier de l'arrondissement du Littoral et du Val-de-Travers
 Service des forêts
 Office de la conservation de la nature
 Service de la faune
 Service des bâtiments
 Service des automobiles et de la navigation
-Service du registre foncier
-Office du registre foncier de l'arrondissement des Montagnes et du Val-de-Ruz
-Office du registre foncier de l'arrondissement du Littoral et du Val-de-Travers
 
 Département de l'économie (DEC)
 Secrétariat général
@@ -296,11 +294,11 @@ Office des vins et des produits du terroir
 Développement économique du canton de Neuchâtel (DEN) Sàrl
 Observatoire cantonal
 Service des poursuites et faillites et du registre du commerce
+Office des poursuites du Littoral et du Val-de-Travers
 
 4
 
 152.100.0
-Office des poursuites du Littoral et du Val-de-Travers
 Office des poursuites des Montagnes et du Val-de-Ruz
 Office des faillites
 Office du registre du commerce
@@ -328,11 +326,9 @@ Office du droit foncier
 Office de l'équipement agricole
 Office des paiements directs
 Office phytosanitaire
-
 Service de la viticulture et station d'essais viticoles
 Service de la consommation
 Office de vérification en métrologie
-
 Service vétérinaire
 Service des étrangers
 Section séjour et établissement
@@ -356,11 +352,11 @@ Service de l'enseignement obligatoire
 Centre de psychomotricité
 Service de la formation professionnelle
 Service de la formation universitaire
+Service des sports
 
 5
 
 152.100.0
-Service des sports
 Service des affaires culturelles
 Service de la protection des monuments et des sites
 Service et musée d'archéologie
