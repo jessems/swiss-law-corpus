@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.03"
 title: "Règlement d'organisation du Département de la gestion du territoire"
 lang: "fr"
-version: "2006-03-08"
-source: "https://www.lexfind.ch/tolv/55550/fr"
+version: "2008-03-05"
+source: "https://www.lexfind.ch/tolv/55551/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10470"
 format: "pdf"
 ---
@@ -16,6 +16,9 @@ mars
 
 Règlement
 d'organisation du Département de la gestion du territoire
+
+Etat au
+5 mars 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l’organisation du Conseil d’Etat et de l'administration cantonale
@@ -37,7 +40,7 @@ foncier, aux automobiles, à la navigation, aux bâtiments et au logement.
 
 Organisation
 
-Art. 2
+Art. 23)
 
 1
 
@@ -48,12 +51,11 @@ b) le service des ponts et chaussées;
 c) le service de la protection de l’environnement;
 d) le service de l’énergie;
 e) le service de l’aménagement du territoire;
-f) le service du cadastre et de la géomatique;
+f) le service de la géomatique et du registre foncier;
 g) le service des forêts;
 h) le service de la faune;
 i) le service des bâtiments;
-j) le service des automobiles et de la navigation;
-k) le service du registre foncier.
+j) le service des automobiles et de la navigation.
 2
 
 Les chefs des services se réunissent régulièrement sous la présidence du
@@ -64,16 +66,6 @@ Ils sont en outre convoqués individuellement et régulièrement par le chef du
 département pour régler les affaires spécifiques à chaque service. Le
 secrétaire général du département assure la liaison entre le chef du
 département et les services; il participe à ces réunions.
-
-FO 2006 No 19
-1)
-RSN 152.100
-2)
-RSN 152.100.0
-
-1
-
-152.100.03
 Etablissement
 cantonal
 d’assurance et de
@@ -81,9 +73,20 @@ prévention
 
 Art. 3 Le département procède à l’examen de la gestion de l’établissement
 cantonal d’assurance et de prévention sur la base du budget, des comptes et
+
+FO 2006 No 19
+1)
+RSN 152.100
+2)
+RSN 152.100.0
+3)
+Teneur selon A du 5 mars 2008 (FO 2008 N° 16)
+
+1
+
+152.100.03
 du rapport de gestion que l’établissement adresse chaque année au Conseil
 d’Etat.
-
 Structures et
 compétences
 
@@ -164,12 +167,11 @@ b) l’office des routes cantonales;
 c) l’office de construction de la route nationale;
 d) l'office de l'entretien avec ses quatre divisions d'entretien et le garage de
 l'Etat;
-
+e) la section électromécanique;
+f) le bureau de l’économie des eaux;
 2
 
 152.100.03
-e) la section électromécanique;
-f) le bureau de l’économie des eaux;
 g) le bureau des affaires juridiques et des acquisitions de terrains.
 Service de la
 protection de
@@ -222,15 +224,15 @@ d) la promotion des énergies renouvelables et de l'efficacité énergétique en
 général;
 e) la gestion des éventuels programmes de subventions;
 f) l’information en matière d’énergie.
-
-3
-
-152.100.03
 3
 
 Il remplit en outre la fonction d'office cantonal de certification, selon le contrat
 de licence pour l'utilisation du label de qualité MINERGIE, conclu avec
 l'association MINERGIE.
+
+3
+
+152.100.03
 4
 
 Il est l’autorité chargée, en cas de litige, de fixer les conditions de
@@ -259,26 +261,43 @@ a) la mise en circulation des dossiers de permis de construire dans les
 services concernés;
 b) la synthèse et la communication de ces préavis dans la procédure d’octroi
 des permis de construire.
-Service du
-cadastre et de la
-géomatique
+Service de la
+géomatique et du
+registre foncier
 
-Art. 12 Le service du cadastre et de la géomatique est chargé de:
+Art. 124) Le service de la géomatique et du registre foncier est chargé de:
 a) gérer et vérifier les éléments de la mensuration officielle et d’en assurer la
 mise à jour;
 b) veiller à leur amélioration et à leur renouvellement, conformément aux
 prescriptions fédérales;
-c) établir un programme de nouvelles mensurations et de renouvellement et
-d’en surveiller l’exécution;
+c) élaborer, sur la base de la stratégie définie par la Confédération, les plans
+de mises en œuvre servant de fondement à la conclusion des conventionsprogrammes et d'en surveiller l'exécution;
 d) définir les options cantonales sur le contenu de la mensuration officielle;
 e) assurer la coordination entre la mensuration officielle et les autres projets
 de mensuration du canton;
 f) conseiller les services de l’administration cantonale ainsi que les communes
 lors de l’acquisition d’informations sur le territoire;
-g) contribuer à la constitution du Système d’Information du territoire
+g) contribuer à la constitution du système d’Information du territoire
 neuchâtelois (SITN) en mettant en œuvre l’infrastructure organisationnelle
-et technique.
+et technique;
+h) veiller à la bonne gestion des droits du registre foncier, la conservation des
+pièces justificatives, conformément aux prescriptions légales;
+i) exercer la surveillance des offices du registre foncier;
+j) diriger l’introduction du registre foncier fédéral;
+k) exécuter, dans les syndicats d’améliorations foncières, les tâches en
+relation avec le registre foncier, à l’exécution de toute autre tâche,
+notamment comptable;
+l) reporter les servitudes et mentions en cas de mutations cadastrales;
+m) assumer le secrétariat de la commission cantonale pour la sanction
+d’acquisitions immobilières par des personnes à l’étranger (COMACQ) et de
+la commission pour la mise en vente d’appartements loués (CVAL).
+4)
 
+4
+
+Teneur selon A du 5 mars 2008 (FO 2008 N° 16)
+
+152.100.03
 Service des forêts
 
 Art.13
@@ -299,14 +318,11 @@ h) les tâches de protection de la nature.
 
 Sont subordonnés au service des forêts, les arrondissements forestiers.
 
-4
-
-152.100.03
 3
 
 Est rattaché au service des forêts, l’office de la conservation de la nature, qui
 est l’organe cantonal d’exécution institué par la loi sur la protection de la
-nature, du 22 juin 19943), et qui a notamment pour champ d’activité:
+nature, du 22 juin 19945), et qui a notamment pour champ d’activité:
 a) l’examen des questions liées à la protection de la nature;
 b) la surveillance et la gestion des milieux naturels d’importance nationale et
 régionale;
@@ -349,6 +365,13 @@ c) la direction des services et du personnel de conciergerie.
 
 Il tient le registre neuchâtelois des architectes et ingénieurs.
 
+5)
+
+RSN 461.10
+
+5
+
+152.100.03
 Service des
 automobiles et de
 la navigation
@@ -356,21 +379,10 @@ la navigation
 Art. 16 Le service des automobiles et de la navigation accomplit les tâches
 qui lui sont attribuées:
 a) par la loi d’introduction des prescriptions fédérales sur la circulation routière,
-du 1er octobre 19684);
+du 1er octobre 19686);
 b) par la loi d’introduction de la législation fédérale en matière de navigation
-intérieure, du 14 octobre 19865).
+intérieure, du 14 octobre 19867).
 
-3)
-4)
-5)
-
-RSN 461.10
-RSN 761.10
-RSN 766.10
-
-5
-
-152.100.03
 Service du registre Art. 17
 foncier
 
@@ -401,7 +413,7 @@ commission pour la mise en vente d’appartements loués (CVAL).
 Abrogation
 
 Art. 18 Le règlement d’organisation du Département de la gestion du
-territoire, du 5 juillet 19936), est abrogé.
+territoire, du 5 juillet 19938), est abrogé.
 
 Dispositions
 finales
@@ -414,7 +426,11 @@ Il sera publié dans la Feuille officielle et inséré au Recueil de la législa
 neuchâteloise.
 
 6)
+7)
+8)
 
 6
 
+RSN 761.10
+RSN 766.10
 FO 1993 N° 53
