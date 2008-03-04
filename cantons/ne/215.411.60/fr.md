@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "215.411.60"
 title: "Arrêté concernant le tarif des émoluments fixes du registre foncier"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/61563/fr"
+version: "2008-03-05"
+source: "https://www.lexfind.ch/tolv/61564/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11632"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant le tarif des émoluments fixes
 du registre foncier
 
 Etat au
-24 mai 2006
+5 mars 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 954 du code civil suisse (CC)1) et 104 de la loi cantonale
@@ -34,9 +34,9 @@ CHAPITRE PREMIER
 Dispositions générales
 Principe
 
-Article premier 1Les offices du registre foncier et le service du registre
-foncier prélèvent les émoluments fixes arrêtés par le présent tarif. Ils y ajoutent
-le montant des débours.
+Article premier4) 1Les offices du registre foncier et le service de la
+géomatique et du registre foncier prélèvent les émoluments fixes arrêtés par le
+présent tarif. Ils y ajoutent le montant des débours.
 2
 
 Les émoluments et les débours sont dus par le requérant.
@@ -52,7 +52,7 @@ qui sera remise au requérant, soit sur l'expédition de l'acte. Une facture est
 Le conservateur délivre les actes, les extraits, les attestations ou tout autre
 document au requérant. Le paiement des émoluments et débours s'effectue
 dans les 30 jours. A défaut, les articles 80, alinéa 2, de la loi fédérale sur la
-poursuite pour dettes et la faillite (LP), du 11 avril 18894), 4 du présent arrêté et
+poursuite pour dettes et la faillite (LP), du 11 avril 18895), 4 du présent arrêté et
 6 de la loi concernant le tarif des émoluments du registre foncier, du 25 janvier
 1988, sont applicables.
 Calcul
@@ -73,6 +73,8 @@ RSN 211.1
 3)
 RSN 215.411.6
 4)
+Teneur selon A du 5 mars 2008 (FO 2008 N°16)
+5)
 RS 281.1
 
 1
@@ -92,12 +94,12 @@ d) lorsque les frais sont à la charge de l'Etat de Neuchâtel.
 
 Contestation
 
-Art. 65) Toute décision prise en application du présent arrêté peut faire l'objet
+Art. 66) Toute décision prise en application du présent arrêté peut faire l'objet
 d'un recours au Département de la gestion du territoire, autorité de surveillance
 du registre foncier, puis au Tribunal administratif, conformément à la loi sur
 l'organisation du Conseil d'Etat et de l'administration cantonale, du 22 mars
-19836), et à la loi sur la procédure et la juridiction administratives, du 27 juin
-19797).
+19837), et à la loi sur la procédure et la juridiction administratives, du 27 juin
+19798).
 
 Champ
 d'application
@@ -152,9 +154,9 @@ Les diverses copies d'écrans de la base de données du registre foncier sont
 destinées à la gestion des droits réels pour les besoins internes et ne peuvent
 pas être utilisées pour les besoins externes.
 
-5)
 6)
 7)
+8)
 
 2
 
@@ -225,7 +227,7 @@ augmentation de capital, novation et duplicata, par immeuble ...
 
 2.–
 
-à cet émolument s'ajoutent ceux prévus aux articles 22, 23 et 24
+à cet émolument s'ajoutent ceux prévus aux articles 22, 23 et 24.
 2
 
 Création d'un
@@ -432,12 +434,11 @@ titre, il est dû ..............................................................
 Attestation
 d'inscription
 
+Radiations
+
 Art. 26 La première attestation d'une inscription faite dans le registre
 foncier est gratuite, chaque attestation supplémentaire est soumise à
 un émolument de .............................................................................
-
-Radiations
-
 Art. 27
 
 20.–
@@ -506,16 +507,19 @@ Cet émolument n'est perçu qu'une seule fois par immeuble.
 Droit d'accès (par
 Internet) en ligne
 
-Art. 30 1Le droit d'accès en ligne à la base de données du registre foncier est
-sujet à la tarification suivante:
+Art. 309) 1Le droit d'accès en ligne à la base de données du registre foncier
+est sujet à la tarification suivante:
 a) par requête relative au nom du propriétaire ................................
 
 1.–
 
 b) par requête relative à un numéro d'immeuble:
 – pour les notaires (accès à tous les droits inscrits) .................
+9)
 
 3.–
+
+Teneur selon A du 5 mars 2008 (FO 2008 N° 16)
 
 5
 
@@ -534,8 +538,8 @@ c) Les services et offices de l'administration cantonale ainsi que les
 communes sont exempts de frais.
 2
 
-Le service du registre foncier effectue la facturation deux fois par année, à fin
-juin et fin décembre.
+Le service de la géomatique et du registre foncier effectue la facturation deux
+fois par année, à fin juin et fin décembre.
 Service et offices
 du registre foncier
 
@@ -547,9 +551,9 @@ service et les offices du registre foncier peuvent percevoir un émolument de
 Pour les prestations que le service fournit dans le cadre des opérations
 géométriques subventionnées ou non par les pouvoirs publics, en application
 des articles 56, 63 à 66 de la loi sur les améliorations structurelles dans
-l'agriculture, du 10 novembre 19998), et 4, 58 à 62 du règlement d'exécution de
-la loi sur les améliorations structurelles dans l'agriculture, du 19 janvier 20009),
-il est perçu:
+l'agriculture, du 10 novembre 199910), et 4, 58 à 62 du règlement d'exécution
+de la loi sur les améliorations structurelles dans l'agriculture, du 19 janvier
+200011), il est perçu:
 a) remaniement et réunion parcellaire, par propriétaire ..................
 
 500.–
@@ -607,8 +611,8 @@ minimum de .....................................................................
 
 10.–
 
-8)
-9)
+10)
+11)
 
 6
 
@@ -635,7 +639,7 @@ Dispositions finales
 Abrogation
 
 Art. 35 L'arrêté concernant le tarif des émoluments fixes du registre foncier,
-du 18 septembre 200210), est abrogé.
+du 18 septembre 200212), est abrogé.
 
 Entrée en vigueur
 et publication
@@ -652,7 +656,7 @@ Le présent arrêté entre en vigueur avec effet rétroactif au 1er février
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-10)
+12)
 
 FO 2002 N° 71
 
