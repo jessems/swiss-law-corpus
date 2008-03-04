@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "215.411"
 title: "Règlement sur le registre foncier"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/57029/fr"
+version: "2008-03-05"
+source: "https://www.lexfind.ch/tolv/57030/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10796"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 sur le registre foncier
 
 Etat au
-24 mai 2006
+5 mars 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 953 du code civil suisse et 52 du titre final1);
@@ -56,9 +56,9 @@ Art. 24)
 Art. 35)
 Art. 46) 1L'autorité de surveillance est le Département de la gestion du
 territoire (ci-après: le département). Il exerce cette surveillance par
-l'intermédiaire du service du registre foncier. Le service veille spécialement à
-ce que les registres et répertoires soient constamment tenus à jour et à la
-bonne conservation des pièces justificatives, conformément aux prescriptions
+l'intermédiaire du service de la géomatique et du registre foncier. Le service
+veille spécialement à ce que les registres et répertoires soient constamment
+tenus à jour et à la bonne conservation des pièces justificatives, conformément
 
 RLN I 240
 1)
@@ -73,14 +73,14 @@ Abrogé par A du 15 août 2001 (FO 2001 N°61)
 5)
 Abrogé par R du 14 juillet 1982 (RLN VIII 345)
 6)
-Teneur selon A du 22 décembre 1993 (FO 1993 No 101) et A du 24 mai 2006 (FO 2006 N°
-39)
+Teneur selon A du 22 décembre 1993 (FO 1993 No 101), A du 24 mai 2006 (FO 2006 N° 39)
+et A du 5 mars 2008 (FO 2008 N° 16)
 
 1
 
 215.411
-légales. Il instruit les recours adressés à l'autorité de surveillance, il accomplit
-les tâches que lui confie le département.
+aux prescriptions légales. Il instruit les recours adressés à l'autorité de
+surveillance, il accomplit les tâches que lui confie le département.
 2
 
 Il exécute, dans les syndicats d'améliorations foncières, les tâches en relation
@@ -388,8 +388,8 @@ répertoire alphabétique des propriétaires des fonds grevés.
 
 CHAPITRE 8
 Dossiers des pièces justificatives
-Art. 5221) 1Le service du registre foncier arrête le mode de classement des
-réquisitions et des pièces justificatives.
+Art. 5221) Le service de la géomatique et du registre foncier arrête le mode de
+classement des réquisitions et des pièces justificatives.
 
 TITRE III
 Etablissement des plans cadastraux et du registre foncier
@@ -405,11 +405,12 @@ Art. 55 à 8523)
 
 21)
 
-Teneur selon A du 22 décembre 1993 (FO 1993 No 101)
+Teneur selon A du 22 décembre 1993 (FO 1993 No 101) et A du 5 mars 2008 (FO 2008
+N° 16)
+22)
 Abrogé par R du 19 février 1974 (RLN V 574)
 23)
 Abrogés par R du 19 février 1974 (RLN V 574)
-22)
 
 7
 
