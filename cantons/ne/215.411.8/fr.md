@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "215.411.8"
 title: "Arrêté concernant la publication des acquisitions immobilières"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/58939/fr"
+version: "2008-03-05"
+source: "https://www.lexfind.ch/tolv/58940/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11156"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant la publication
 des acquisitions immobilières
 
 Etat au
-24 mai 2006
+5 mars 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 970a du code civil suisse1);
@@ -49,8 +49,7 @@ valeur arithmétique des parts;
 notamment lorsque ces parts ne confèrent à leur titulaire que l'utilisation
 d'une place de stationnement, d'un garage, d'une cave ou d'un local
 analogue.
-Art. 5 Le service du registre foncier est compétent pour régler la procédure et
-pour trancher les cas particuliers.
+
 FO 1993 No 96
 1)
 RS 210
@@ -63,7 +62,9 @@ rétroactif au 1er février 2005 (FO 2005 N° 15)
 1
 
 215.411.8
-Art. 64) 1Le Département de la gestion du territoire est chargé de veiller à
+Art. 54) Le service de la géomatique et du registre foncier est compétent pour
+régler la procédure et pour trancher les cas particuliers.
+Art. 65) 1Le Département de la gestion du territoire est chargé de veiller à
 l'application du présent arrêté.
 2
 
@@ -75,7 +76,9 @@ Il sera publié dans la Feuille officielle et sera inséré au Recueil de la
 législation neuchâteloise.
 
 4)
+5)
 
 2
 
+Teneur selon A du 5 mars 2008 (FO 2008 N° 16)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
