@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "913.10"
 title: "Règlement d'exécution de la loi sur les améliorations structurelles dans l'agriculture"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/59540/fr"
+version: "2008-03-05"
+source: "https://www.lexfind.ch/tolv/59541/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11270"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de la loi sur les améliorations structurelles
 dans l'agriculture (RELASA)
 
 Etat au
-24 mai 2006
+5 mars 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les améliorations structurelles dans l'agriculture (LASA), du 10
@@ -60,11 +60,12 @@ b) l'établissement et la mise à jour du cadastre des drainages;
 c) la direction des travaux de remaniements;
 d) l'exécution technique et administrative des travaux des commissions
 d'experts.
-Service du registre Art. 3
-foncier
+Service de la
+géomatique et du
+registre foncier
 
-Les compétences du service du registre foncier sont définies aux
-articles 58 à 78 du présent règlement.
+Art. 34) Les compétences du service de la géomatique et du registre foncier
+sont définies aux articles 58 à 78 du présent règlement.
 
 FO 2000 No 7
 1)
@@ -73,6 +74,8 @@ RSN 913.1
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 3)
 RSN 701.0
+4)
+Teneur selon A du 5 mars 2008 (FO 2008 N° 16)
 
 1
 
@@ -83,10 +86,10 @@ Section 1: Constitution du syndicat
 A. Liste des
 propriétaires
 
-Art. 4 1La liste des propriétaires intéressés est dressée par le service du
-registre foncier, sur la base du plan du périmètre général et d'une liste des
-parcelles ou fractions de parcelles établis à la date déterminée par l'office des
-améliorations foncières.
+Art. 45) 1La liste des propriétaires intéressés est dressée par le service de la
+géomatique et du registre foncier, sur la base du plan du périmètre général et
+d'une liste des parcelles ou fractions de parcelles établis à la date déterminée
+par l'office des améliorations foncières.
 2
 
 La liste contient tous les éléments relatifs à la propriété et aux surfaces. Elle
@@ -145,12 +148,16 @@ procuration écrite et ayant l'exercice des droits civils.
 La procuration est valable si elle est signée:
 
 a) pour les personnes morales par les personnes autorisées;
+5)
+
+2
+
+Teneur selon A du 5 mars 2008 (FO 2008 N° 16)
+
+913.10
 b) pour les copropriétés, par les propriétaires intéressés. Toutefois, s'ils n'ont
 pas tous signé, la procuration est valable si la majorité prévue à l'article
 647b CC est atteinte;
-2
-
-913.10
 c) pour les propriétés communes, par tous les propriétaires (article 653, alinéa
 2, CC);
 d) pour les indivisions de famille, par tous les indivis, à moins qu'elles ne
@@ -215,10 +222,14 @@ absents ou considérés comme tels.
 
 Cette liste, le procès-verbal de la séance et le règlement sont signés par le
 président et le secrétaire de l'assemblée.
+
+3
+
+913.10
 6. Opérations
 subséquentes
 
-Art. 14 1Dans les six semaines qui suivent l'assemblée constitutive, le
+Art. 146) 1Dans les six semaines qui suivent l'assemblée constitutive, le
 Conseil communal qui a convoqué communique à l'office des améliorations
 foncières le procès-verbal, la liste de vote et le règlement.
 2
@@ -226,10 +237,7 @@ foncières le procès-verbal, la liste de vote et le règlement.
 Sur la base de ces documents, le Conseil d'Etat prend l'arrêté prévu à l'article
 18 LASA. Cet arrêté est expédié au syndicat et communiqué à la commune ou
 aux communes intéressées, à l'office des améliorations foncières et au service
-du registre foncier.
-3
-
-913.10
+de la géomatique et du registre foncier.
 3
 
 Il est en outre publié dans la Feuille officielle.
@@ -307,6 +315,13 @@ ravinements, les inondations ........................................
 40
 
 5. Travaux de remise en état du sol cultivable et des
+6)
+
+4
+
+Teneur selon A du 5 mars 2008 (FO 2008 N° 16)
+
+913.10
 ouvrages de génie rural en cas de sinistre grave dû
 aux éléments ................................................................
 
@@ -333,9 +348,6 @@ clôtures, etc. ................................................................
 
 Lorsqu'une entreprise comprend des travaux pour lesquels des taux différents
 sont prévus, le plus élevé d'entre eux est applicable.
-4
-
-913.10
 3
 
 L'application de la loi sur la viticulture du 30 juin 1976 est réservée.
@@ -404,6 +416,10 @@ seul critère de la surface des parcelles.
 Pour les syndicats d'adduction d'eau ou de construction de chemins, les frais
 peuvent être répartis notamment en fonction de la surface des parcelles, de
 leur nature et de l'importance des bâtiments.
+
+5
+
+913.10
 3. Sous-périmètre
 
 Art. 24 Lorsque le périmètre de l'entreprise comprend un ou plusieurs souspérimètres, une clé de répartition peut être établie par sous-périmètre
@@ -418,9 +434,6 @@ bénéficiant néanmoins des travaux entrepris par le syndicat sont informés de
 l'ouverture de l'enquête sur la répartition des frais, au même titre que les
 membres du syndicat.
 
-5
-
-913.10
 Facture finale
 
 Art. 26 1Dès que le tableau de répartition des frais est définitif, le compte de
@@ -489,6 +502,10 @@ loi.
 
 Si nécessaire et après avoir consulté l'office des améliorations foncières, le
 comité ou la commission d'experts peut rendre une décision.
+
+6
+
+913.10
 Approbation du
 projet
 
@@ -505,9 +522,7 @@ même temps qu'il statue sur les recours.
 
 Les travaux ne peuvent commencer qu'une fois l'approbation du département
 entrée en force.
-6
 
-913.10
 Section 5: Dispositions propres aux remaniements et réunions
 parcellaires
 Estimations des
@@ -566,7 +581,11 @@ propriété.
 Lorsque la valeur des terrains excède 2500 francs et leur surface 1000 m², la
 commission d'experts requiert l'autorité tutélaire du for de l'immeuble de
 désigner un curateur. L'immeuble est ensuite vendu conformément aux règles
-de la loi sur le droit foncier rural (LDFR, du 4 octobre 1991)4) et le produit versé
+
+7
+
+913.10
+de la loi sur le droit foncier rural (LDFR, du 4 octobre 1991)7) et le produit versé
 à la commune du lieu de sa situation.
 Renonciation à
 Art. 38 1Lorsque la valeur des terrains ne dépasse pas 2500 francs et leur
@@ -582,13 +601,6 @@ d'un propriétaire Les terrains sont attribués au syndicat, qui en dispose pour
 ouvrages, et la valeur de la prétention est versée au propriétaire à la date de
 l'entrée en jouissance des nouvelles parcelles.
 
-4)
-
-RS 211.412.11
-
-7
-
-913.10
 2. Copropriétés et
 propriétés
 communes
@@ -603,7 +615,7 @@ sont pas propriétaires d'une autre parcelle dans le périmètre.
 Lorsque les copropriétaires ou propriétaires en main commune sont inconnus,
 la procédure prévue à l'article 37 est applicable.
 3. Copropriétés
-Art. 39a5) 1Le sort des copropriétés dépendantes au sens de l'article 32 de
+Art. 39a8) 1Le sort des copropriétés dépendantes au sens de l'article 32 de
 dépendantes au
 l'ordonnance sur le registre foncier (ORF) peut faire l'objet d'une enquête en
 sens de l'article
@@ -641,6 +653,15 @@ n'auraient pas été utilisés pour la réalisation des travaux d'intérêt comm
 vendus à la fin des opérations aux propriétaires voisins à un prix fixé par le
 comité du syndicat.
 
+7)
+8)
+
+8
+
+RS 211.412.11
+Introduit par A du 11 décembre 2002 (FO 2002 N° 95)
+
+913.10
 CHAPITRE 3
 Entreprises réalisées par des collectivités de droit privé ou par des
 particuliers
@@ -662,13 +683,6 @@ accidents.
 Les projets de constructions rurales doivent être établis et réalisés sous la
 responsabilité d'un architecte inscrit au registre neuchâtelois des architectes et
 ingénieurs.
-5)
-
-8
-
-Introduit par A du 11 décembre 2002 (FO 2002 N° 95)
-
-913.10
 3
 
 S'il y a lieu, le département informe l'autorité fédérale du projet et le lui soumet
@@ -720,6 +734,9 @@ Art. 47 Le décompte final est remis au département un an au plus tard après
 la fin des travaux; il est accompagné des factures acquittées et signées. Les
 attestations de la banque valent quittance.
 
+9
+
+913.10
 Versement des
 subventions
 
@@ -745,9 +762,6 @@ d'améliorations foncières prévues à l'article 41 sont les mêmes que celles
 accordées pour les travaux entrepris par les collectivités de droit public (art.
 17).
 
-9
-
-913.10
 B. Constructions rurales
 Elaboration
 
@@ -763,14 +777,16 @@ modifier l'organisation ou l'orientation de l'exploitation. Toutefois, il appart
 au maître de l'ouvrage de choisir la construction et l'équipement qui lui
 conviennent.
 Principe
+Art. 519) 1Les subventions sont accordées selon les termes de l'ordonnance
 a) bénéficiaire des
+fédérale sur les améliorations structurelles dans l'agriculture du 7 décembre
 subventions et
+1998 (ordonnance sur les améliorations structurelles).
 genre de
 constructions
+2
 
-Art. 516) 1Les subventions sont accordées selon les termes de l'ordonnance
-fédérale sur les améliorations structurelles dans l'agriculture du 7 décembre
-1998 (ordonnance sur les améliorations structurelles).
+Elles sont accordées à l'exploitant.
 
 b) montant des
 subventions
@@ -778,31 +794,38 @@ subventions
 Art. 52 1A l'exception de la contribution mentionnée à l'article 56, les
 subventions sont forfaitaires: elles ne sont pas liées au versement de
 contributions fédérales.
-
-2
-
-Elles sont accordées à l'exploitant.
-
 2
 
 Le montant des subventions dépend des tarifs, conditions et limites fixés dans
-l'ordonnance sur les améliorations structurelles7) et dans l'ordonnance de
+l'ordonnance sur les améliorations structurelles10) et dans l'ordonnance de
 l'Office fédéral de l'agriculture sur l'échelonnement des taux forfaitaires de
-l'aide à l'investissement, du 7 décembre 19988).
+l'aide à l'investissement, du 7 décembre 199811).
 3
 
 Le montant des subventions correspond aux taux fixés par la Confédération
 pour subordonner l'octroi d'une contribution fédérale au versement d'une aide
 financière cantonale.
+
+9)
+
+Teneur selon A du 11 décembre 2002 (FO 2002 N° 95)
+RS 913.1
+11)
+RS 913.211
+10)
+
+10
+
+913.10
 Constructions
 rurales
 particulières
 a) dérogation
 
-Art. 539) Les constructions rurales mentionnées aux articles 54, 55 et 56 sont
-soumises à un régime de financement dérogatoire, à moins que le calcul de la
-subvention cantonale qui les concerne soit plus favorable au bénéficiaire selon
-les modalités prévues aux articles 51 et 52.
+Art. 5312) Les constructions rurales mentionnées aux articles 54, 55 et 56
+sont soumises à un régime de financement dérogatoire, à moins que le calcul
+de la subvention cantonale qui les concerne soit plus favorable au bénéficiaire
+selon les modalités prévues aux articles 51 et 52.
 
 b) logement de
 l'exploitant
@@ -832,20 +855,6 @@ pour
 l'aménagement et
 l'assainissement de structures d'accueil destinées au tourisme rural, telles que
 logements de vacances, chambres d'hôtes, dortoirs et campings à la ferme.
-
-6)
-7)
-8)
-9)
-
-10
-
-Teneur selon A du 11 décembre 2002 (FO 2002 N° 95)
-RS 913.1
-RS 913.211
-Teneur selon A du 11 décembre 2002 (FO 2002 N° 95)
-
-913.10
 2
 
 La subvention est unique et s'élève à 15.000 francs, mais ne peut dépasser le
@@ -864,7 +873,7 @@ région de montagne et à 20% maximum en zone de plaine.
 
 Seuls les groupements de producteurs bénéficient de subventions.
 
-Art. 5710)
+Art. 5713)
 
 CHAPITRE 4
 Registre foncier
@@ -872,29 +881,39 @@ Section 1: Tâches
 Tenue à jour des
 états de propriété
 
+Art. 5814) 1Le service de la géomatique et du registre foncier tient à jour les
+états de propriété.
+2
+
+Dès que la mention prévue à l'article 26 LASA est inscrite, le conservateur
+communique au service de la géomatique et du registre foncier toutes les
+opérations foncières ou hypothécaires concernant les immeubles compris dans
+le périmètre.
 Adaptation des
 servitudes et
 autres droits au
 nouvel état
 
-Art. 58
-
-1
-
-Le service du registre foncier tient à jour les états de propriété.
-
-2
-
-Dès que la mention prévue à l'article 26 LASA est inscrite, le conservateur
-communique au service du registre foncier toutes les opérations foncières ou
-hypothécaires concernant les immeubles compris dans le périmètre.
-Art. 59 1Le service du registre foncier établit, en collaboration avec la
-commission d'experts et l'office des améliorations foncières, les documents
-nécessaires à l'enquête sur les servitudes.
+Art. 5915) 1Le service de la géomatique et du registre foncier établit, en
+collaboration avec la commission d'experts et l'office des améliorations
+foncières, les documents nécessaires à l'enquête sur les servitudes.
 2
 
 S'il y a lieu, il modifie celles-ci en fonction du nouvel état de propriété.
 
+12)
+
+Teneur selon A du 11 décembre 2002 (FO 2002 N° 95)
+Abrogé par A du 11 décembre 2002 (FO 2002 N° 95)
+14)
+Teneur selon A du 5 mars 2008 (FO 2008 N° 16)
+15)
+Teneur selon A du 5 mars 2008 (FO 2008 N° 16)
+13)
+
+11
+
+913.10
 3
 
 En cas de besoin, il peut créer de nouvelles servitudes, il décide également,
@@ -913,14 +932,14 @@ dépendance
 Art. 61 Lorsqu'une parcelle jouxtant une limite cantonale ou communale
 dépend d'un immeuble sis dans un autre canton ou une autre commune, le
 conservateur immatricule la parcelle de dépendance conformément à l'article
-32 de l'ordonnance sur le registre foncier (ORF, du 22 février 1910)11).
+32 de l'ordonnance sur le registre foncier (ORF, du 22 février 1910)16).
 
 Etablissement du
 grand livre
 
-Art. 62 Le service du registre foncier établit le grand livre sur la base des
-documents remis par l'office des améliorations foncières, le cas échéant par le
-service des mensurations cadastrales.
+Art. 6217) Le service de la géomatique et du registre foncier établit le grand
+livre sur la base des documents remis par l'office des améliorations foncières,
+le cas échéant par le service des mensurations cadastrales.
 
 Registre foncier
 fédéral
@@ -928,15 +947,6 @@ fédéral
 Art. 63 L'immatriculation des nouveaux immeubles et l'introduction du registre
 foncier fédéral se font en principe simultanément.
 
-10)
-11)
-
-Abrogé par A du 11 décembre 2002 (FO 2002 N° 95)
-RS 211.432.1
-
-11
-
-913.10
 Réquisition
 d'inscription
 
@@ -979,9 +989,21 @@ Les services compétents de l'administration cantonale requièrent l'inscription
 des mentions.
 Mention "A"
 
-Art. 6812) 1Dès la constitution du syndicat tous les immeubles compris dans
+Art. 6818) 1Dès la constitution du syndicat, tous les immeubles compris dans
 un remaniement parcellaire font l'objet d'une mention d'améliorations foncières
 "A".
+
+16)
+
+RS 211.432.1
+Teneur selon A du 5 mars 2008 (FO 2008 N° 16)
+18)
+Teneur selon A du 11 décembre 2002 (FO 2002 N° 95)
+17)
+
+12
+
+913.10
 2
 
 Lorsque le nouvel état de propriété résultant du remaniement parcellaire est
@@ -989,7 +1011,7 @@ immatriculé au registre foncier, le conservateur reporte la mention aux
 nouvelles parcelles.
 Mention "B"
 
-Art. 6913) 1Dès la dissolution du syndicat, le conservateur remplace l'indice
+Art. 6919) 1Dès la dissolution du syndicat, le conservateur remplace l'indice
 "A" par l'indice "B".
 2
 
@@ -1003,7 +1025,7 @@ parcellaires font l'objet d'une mention "C".
 
 Mention "D"
 
-Art. 7114) Les constructions rurales et les améliorations foncières autres que
+Art. 7120) Les constructions rurales et les améliorations foncières autres que
 les remaniements parcellaires, réalisées par des collectivités de droit privé ou
 par des particuliers, font l'objet d'une mention "D".
 
@@ -1011,18 +1033,6 @@ Mention "E"
 
 Art. 72 1Les améliorations foncières viticoles individuelles font l’objet d’une
 mention "E".
-
-12)
-
-Teneur selon A du 11 décembre 2002 (FO 2002 N° 95)
-Teneur selon A du 11 décembre 2002 (FO 2002 N° 95)
-14)
-Teneur selon A du 11 décembre 2002 (FO 2002 N° 95)
-13)
-
-12
-
-913.10
 2
 
 Les mentions concernant l'obligation éventuelle de rembourser le subside de
@@ -1033,7 +1043,7 @@ Art. 73 Dès le début de l'enquête sur les servitudes, les immeubles non
 compris dans le périmètre du syndicat mais concernés par des servitudes
 soumises à l'enquête, font l'objet d'une mention "F".
 
-Date du versement Art. 7415)
+Date du versement Art. 7421)
 des subventions
 
 1
@@ -1069,10 +1079,22 @@ Art. 76 Le conservateur relate à l'office des améliorations foncières les
 transferts et modifications d'immeubles grevés d'une mention "A", "C", "D" et
 "E".
 
+19)
+
+Teneur selon A du 11 décembre 2002 (FO 2002 N° 95)
+Teneur selon A du 11 décembre 2002 (FO 2002 N° 95)
+21)
+Teneur selon A du 11 décembre 2002 (FO 2002 N° 95)
+20)
+
+13
+
+913.10
 Mention de
 recours
 
-Art. 77 Le service du registre foncier inscrit la mention des recours pendants.
+Art. 7722) Le service de la géomatique et du registre foncier inscrit la mention
+des recours pendants.
 
 Radiation d'office
 des mentions
@@ -1108,17 +1130,10 @@ morceler
 Art. 80 1Le département peut accorder pour de justes
 autorisations de désaffectation et de morcellement, notamment:
 
-15)
-
 motifs
 
 des
 
-Teneur selon A du 11 décembre 2002 (FO 2002 N° 95)
-
-13
-
-913.10
 a) dans les cas prévus à l'article 36 de l'Ordonnance fédérale sur les
 améliorations structurelles, du 7 décembre 1998;
 b) dans les cas prévus aux articles 59 et 60 de la loi fédérale sur le droit
@@ -1154,8 +1169,6 @@ Dispositions
 transitoires
 a) généralités
 
-b) subventions
-
 Art. 82 1Les entreprises d'améliorations structurelles en cours lors de l'entrée
 en vigueur du présent règlement sont soumises au nouveau droit.
 2
@@ -1163,6 +1176,15 @@ en vigueur du présent règlement sont soumises au nouveau droit.
 Pour autant qu'ils n'entrent pas en conflit avec le présent règlement, les
 règlements des syndicats constitués avant son entrée en vigueur restent
 applicables.
+22)
+
+14
+
+Teneur selon A du 5 mars 2008 (FO 2008 N° 16)
+
+913.10
+b) subventions
+
 Art. 83 1Les subventions sont allouées conformément à l'ancien droit, si la
 demande en a été faite avant le 31 décembre 1998 et si les documents utiles
 pour l'octroi des subventions sont déposés jusqu'au 30 juin 2000.
@@ -1175,7 +1197,7 @@ pour les
 fumières et
 fosses à purin
 
-Art. 83a16) 1Les subventions sont allouées conformément au droit en vigueur
+Art. 83a23) 1Les subventions sont allouées conformément au droit en vigueur
 jusqu'au 31 décembre 2002, si la demande en a été faite avant cette date et si
 les documents utiles pour l'octroi des subventions sont déposés jusqu'au 31
 décembre 2004.
@@ -1187,7 +1209,7 @@ Dispositions
 abrogées
 
 Art. 84 Le règlement d'application de la loi sur les améliorations foncières, du
-15 juillet 198117), est abrogé.
+15 juillet 198124), est abrogé.
 
 Entrée en vigueur
 
@@ -1201,10 +1223,11 @@ Le présent règlement entre en vigueur le 1er février 2000.
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
-16)
-17)
 
-14
+23)
+24)
 
 Introduit par A du 11 décembre 2002 (FO 2002 N° 95)
 RLN VIII 10
+
+15
