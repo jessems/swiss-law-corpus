@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "215.411.3"
 title: "Règlement sur l'épuration systématique des servitudes au registre foncier"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/57794/fr"
+version: "2008-03-05"
+source: "https://www.lexfind.ch/tolv/57795/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10938"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur l'épuration systématique des servitudes
 au registre foncier
 
 Etat au
-24 mai 2006
+5 mars 2008
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 52 du titre final du code civil suisse1);
@@ -59,13 +59,10 @@ situation des immeubles.
 Surveillance
 
 Art. 44) Le Département de la gestion du territoire (ci-après: le département)
-exerce par le service du registre foncier une surveillance générale sur les
-fonctionnaires chargés de l'épuration systématique des servitudes.
+exerce par le service de la géomatique et du registre foncier une surveillance
+générale sur les fonctionnaires chargés de l'épuration systématique des
+servitudes.
 
-Recours
-
-Art. 55) 1Les actes du substitut extraordinaire du conservateur du registre
-foncier peuvent faire l'objet d'un recours au département dans les conditions
 RLN II 799
 1)
 RS 210
@@ -74,13 +71,15 @@ RSN 211.1
 3)
 Teneur selon A du 22 décembre 1993 (FO 1993 No 101)
 4)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-5)
-Teneur selon A du 22 décembre 1993 (FO 1993 No 101)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 5 mars 2008 (FO 2008 N° 16)
 
 1
 
 215.411.3
+Recours
+
+Art. 55) 1Les actes du substitut extraordinaire du conservateur du registre
+foncier peuvent faire l'objet d'un recours au département dans les conditions
 prévues aux articles 102 à 104 de l'ordonnance fédérale sur le registre foncier,
 du 22 février 19106).
 2
@@ -145,11 +144,13 @@ Art. 11 Lorsque l'ayant droit a donné son consentement écrit, le substitut
 extraordinaire fait radier l'inscription, par le conservateur compétent, au fonds
 dominant, et au fonds servant, et il informe de la radiation le propriétaire grevé.
 
+5)
 6)
 7)
 
 2
 
+Teneur selon A du 22 décembre 1993 (FO 1993 No 101)
 RS 211.452.1
 Teneur selon A du 22 décembre 1993 (FO 1993 No 101)
 
