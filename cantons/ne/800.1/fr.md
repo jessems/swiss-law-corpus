@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "800.1"
 title: "Loi de santé"
 lang: "fr"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/55895/fr"
+version: "2008-03-05"
+source: "https://www.lexfind.ch/tolv/55897/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10527"
 format: "pdf"
 ---
@@ -17,8 +17,7 @@ février
 Loi de santé (LS)
 
 Etat au
-er
-1 septembre 2007
+5 mars 2008
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 21 août 1991, et d'une commission
@@ -143,8 +142,8 @@ systèmes de santé;
 
 2
 
-Teneur selon L du 24 février 2004 (FO 2004 N° 20), L du 30 novembre 2004 (FO 2004 N°
-96) avec effet au 24 août 2005 et L du 6 septembre 2006 (FO 2006 N° 69)
+Teneur selon L du 30 novembre 2004 (FO 2004 N° 96) avec effet au 24 août 2005, L du 6
+septembre 2006 (FO 2006 N° 69) et L du 29 janvier 2008 (RSN 802.310; FO 2008 N° 11)
 
 800.1
 b) du contrôle et de la surveillance des institutions de santé;
@@ -158,8 +157,8 @@ e) de l'élaboration, la mise en place et la surveillance des mesures sanitaires
 d'urgence;
 f) de la mise sur pied de projets législatifs en relation avec le domaine de la
 santé;
-g) de déterminer avec l'EHM les mandats de prestations dans le cadre de la
-planification sanitaire;
+g) de déterminer avec l'EHM et le Centre neuchâtelois de psychiatrie (CNP)
+les mandats de prestations dans le cadre de la planification sanitaire;
 h) de déterminer avec l'établissement de droit public pour le maintien à
 domicile (NOMAD) les mandats de prestation dans le cadre de
 l'organisation sanitaire cantonale.
@@ -468,6 +467,7 @@ En cas de refus ou de retrait du consentement pouvant entraîner de graves
 conséquences pour le patient, le médecin l'informe de façon approfondie. Si le
 patient persiste néanmoins, le médecin est en droit de lui faire signer une
 décharge écrite.
+
 12)
 13)
 
@@ -1256,7 +1256,7 @@ RS 311.0
 Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
 33)
 Introduit par L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005 et modifié par L
-du 20 février 2007 (RSN 561.1) avec effet au 1er septembre 2007
+du 20 février 2007 (RSN 561.1; FO 2007 N° 15) avec effet au 1er septembre 2007
 34)
 Teneur selon L du 24 février 2004 (FO 2004 N° 20)
 31)
@@ -1479,8 +1479,8 @@ Teneur selon L du 24 février 2004 (FO 2004 N° 20), L du 30 novembre 2004 (FO 2
 42)
 Teneur selon L du 24 février 2004 (FO 2004 N° 20)
 43)
-Teneur selon L du 30 novembre 2004 (FO 2004 N° 96) avec effet au 24 août 2005 et L du 6
-septembre 2006 (FO 2006 N° 69)
+Teneur selon L du 30 novembre 2004 (FO 2004 N° 96) avec effet au 24 août 2005, L du 6
+septembre 2006 (FO 2006 N° 69) et L du 29 janvier 2008 (RSN 802.310; FO 2008 N° 11)
 
 18
 
@@ -1495,6 +1495,10 @@ Tous les quatre ans, il adresse au Grand Conseil un rapport d'information sur
 l'état de la planification, sur les options stratégiques prises par l'EHM et sur la
 politique de maintien à domicile suivie par NOMAD, ainsi que sur la réalisation
 des objectifs qui leur ont été confiés.
+4
+
+Ce rapport d'information doit également porter sur la réalisation des objectifs
+confiés au Centre neuchâtelois de psychiatrie (CNP).
 Restrictions en
 matière
 d'équipement
@@ -1556,6 +1560,13 @@ financier
 Art. 86 Les institutions reconnues d'utilité publique peuvent bénéficier du
 soutien financier des pouvoirs publics.
 
+44)
+
+Introduit par L du 2 février 1998 (FO 1998 N° 12)
+
+19
+
+800.1
 Section 2: Services de prévention et de conseil, services d’aide et de
 soins à domicile et autres services extrahospitaliers45)
 But
@@ -1563,17 +1574,6 @@ But
 Art. 8746) 1L'Etat privilégie les structures qui permettent aux personnes
 malades, âgées ou dépendantes de vivre le plus longtemps possible dans un
 environnement qui leur est familier.
-44)
-
-Introduit par L du 2 février 1998 (FO 1998 N° 12)
-Teneur selon L du 6 septembre 2006 (FO 2006 N° 69)
-46)
-Teneur selon L du 6 septembre 2006 (FO 2006 N° 69)
-45)
-
-19
-
-800.1
 2
 
 Il encourage et soutient les services qui ont pour but d'offrir à l'ensemble de la
@@ -1629,15 +1629,13 @@ b) les familles d'accueil;
 c) les appartements protégés;
 d) les homes;
 e) les homes médicalisés.
-2
+45)
 
-Par adultes handicapés ou dépendants, on entend les personnes qui sont
-limitées dans leur autonomie, soit en raison de leur état physique ou mental,
-soit parce qu'elles sont sous la dépendance de l'alcool ou de la drogue.
-
+Teneur selon L du 6 septembre 2006 (FO 2006 N° 69)
+Teneur selon L du 6 septembre 2006 (FO 2006 N° 69)
 47)
-
 Abrogé par L du 6 septembre 2006 (FO 2006 N° 69)
+48)
 Introduit par L du 6 septembre 2006 (FO 2006 N° 69)
 49)
 Introduit par L du 6 septembre 2006 (FO 2006 N° 69)
@@ -1645,11 +1643,16 @@ Introduit par L du 6 septembre 2006 (FO 2006 N° 69)
 RSN 800.101
 51)
 Teneur selon L du 24 février 2004 (FO 2004 N° 20)
-48)
+46)
 
 20
 
 800.1
+2
+
+Par adultes handicapés ou dépendants, on entend les personnes qui sont
+limitées dans leur autonomie, soit en raison de leur état physique ou mental,
+soit parce qu'elles sont sous la dépendance de l'alcool ou de la drogue.
 a) foyers de jour
 ou de nuit
 
@@ -1707,12 +1710,6 @@ nécessite des soins aigus, de réadaptation ou des soins palliatifs. Ces
 institutions ont en outre un rôle de formation et de référence pour l'ensemble
 des professionnels et institutions de la santé du canton. Ils se répartissent
 dans les catégories suivantes:
-a) soins physiques;
-b) soins psychiatriques;
-c) transition dans le domaine des soins psychiatriques.
-2
-
-Les cliniques sont des hôpitaux privés, non reconnus d'utilité publique.
 
 52)
 
@@ -1731,13 +1728,19 @@ Teneur selon L du 24 février 2004 (FO 2004 N° 20)
 59)
 Teneur selon L du 30 novembre 2004 (FO 2004 N° 96) avec effet au 24 août 2005
 60)
-Teneur selon L du 24 février 2004 (FO 2004 N° 20) et L du 30 novembre 2004 (FO 2004 N°
-96) avec effet au 24 août 2005
+Teneur selon L du 24 février 2004 (FO 2004 N° 20), L du 30 novembre 2004 (FO 2004 N°
+96) avec effet au 24 août 2005 et L du 29 janvier 2008 (RSN 802.310; FO 2008 N° 11)
 53)
 
 21
 
 800.1
+a) soins physiques;
+b) soins psychiatriques.
+2
+
+Les cliniques sont des hôpitaux privés, non reconnus d'utilité publique.
+
 Hôpitaux reconnus Art. 9861)
 d'utilité publique
 
@@ -1745,8 +1748,7 @@ Les hôpitaux reconnus d'utilité publique se répartissent en trois
 catégories:
 a) les hôpitaux pour soins physiques;
 b) les hôpitaux psychiatriques;
-c) les hôpitaux de transition psychiatrique, au sens de l'article 97, alinéa 1,
-lettre c.
+c) abrogée.
 
 a) hôpitaux pour
 Art. 9962)
@@ -1802,16 +1804,10 @@ Il s'agit notamment des laboratoires d'analyses médicales, des centres de
 transfusion, y compris les équipes mobiles, des policliniques, lorsqu'elles ne
 sont pas rattachées à un hôpital, et des centres de recherche médicale.
 
-Section 6: Financement
-Renvois à d'autres
-lois
-
-Art. 10567) 1Le financement des institutions reconnues d'utilité publique est
-réglé par la loi sur l'aide aux institutions de santé (LAIS), du 25 mars 199668), et
 61)
 
 Teneur selon L du 24 février 2004 (FO 2004 N° 20) et L du 30 novembre 2004 (FO 2004 N°
-96) avec effet au 24 août 2005
+96) avec effet au 24 août 2005 et L du 29 janvier 2008 (RSN 802.310; FO 2008 N° 11)
 62)
 Teneur selon L du 30 novembre 2004 (FO 2004 N° 96) avec effet au 24 août 2005
 63)
@@ -1822,12 +1818,16 @@ Abrogé par L du 30 novembre 2004 (FO 2004 N° 96) avec effet au 24 août 2005
 Abrogé par L du 30 novembre 2004 (FO 2004 N° 96) avec effet au 24 août 2005
 66)
 Teneur selon L du 24 février 2004 (FO 2004 N° 20)
-67)
-Teneur selon L du 24 février 2004 (FO 2004 N° 20)
 
 22
 
 800.1
+Section 6: Financement
+Renvois à d'autres
+lois
+
+Art. 10567) 1Le financement des institutions reconnues d'utilité publique est
+réglé par la loi sur l'aide aux institutions de santé (LAIS), du 25 mars 199668), et
 par la loi sur les établissements spécialisés pour personnes âgées (LESPA),
 du 21 mars 197269).
 2
@@ -1869,13 +1869,12 @@ h) Formules magistrales: les médicaments préparés sur ordonnance médicale
 avec des principes actifs connus par une pharmacie publique ou une
 pharmacie d'hôpital et qui sont destinés à une personne ou à un cercle de
 personnes déterminé;
-i) Pro-pharmacie: le transfert ou la mise à disposition par un-e médecin ou une médecin-dentiste, rémunéré-e ou non, d'un médicament prêt à l'emploi
-destiné à être utilisé par l'acquéreur-euse sur lui-même-elle-même ou sur
-autrui.
 
-68)
+67)
 
+Teneur selon L du 24 février 2004 (FO 2004 N° 20)
 RSN 802.10
+69)
 RSN 832.30
 70)
 RSN 832.10
@@ -1884,11 +1883,14 @@ RSN 820.22
 72)
 Teneur selon L du 24 février 2004 (FO 2004 N° 20) et L du 25 janvier 2005
 (FO 2005 N° 10) avec effet au 1er juin 2005
-69)
+68)
 
 23
 
 800.1
+i) Pro-pharmacie: le transfert ou la mise à disposition par un-e médecin ou une médecin-dentiste, rémunéré-e ou non, d'un médicament prêt à l'emploi
+destiné à être utilisé par l'acquéreur-euse sur lui-même-elle-même ou sur
+autrui.
 Sang
 
 Art. 10773)
@@ -1953,10 +1955,6 @@ De surcroît, le requérant doit, à l'aide d'un système d'assurance qualité,
 s'assurer que:
 a) le destinataire du médicament est bien le détenteur de l'ordonnance
 médicale;
-b) l'ordonnance médicale a été vérifiée afin de prévenir toute interaction
-indésirable avec d'autres médicaments remis au destinataire;
-c) le conditionnement, le transport et la livraison du médicament sont propres
-à garantir la qualité et l'efficacité;
 73)
 
 Abrogé par L du 24 février 2004 (FO 2004 N° 20)
@@ -1974,6 +1972,10 @@ Introduit par L du 24 février 2004 (FO 2004 N° 20)
 24
 
 800.1
+b) l'ordonnance médicale a été vérifiée afin de prévenir toute interaction
+indésirable avec d'autres médicaments remis au destinataire;
+c) le conditionnement, le transport et la livraison du médicament sont propres
+à garantir la qualité et l'efficacité;
 d) le médicament est délivré dans son emballage d'origine avec la notice
 d'emballage et un mode d'emploi spécifique;
 e) le médicament envoyé n'est livré qu'au détenteur de l'ordonnance médicale
@@ -2034,11 +2036,6 @@ L'autorisation est délivrée:
 
 a) si les conditions relatives aux qualifications professionnelles et à
 l'exploitation sont remplies;
-b) s'il existe un système approprié d'assurance de la qualité.
-Contrôles
-
-Art. 11482) Les autorités de santé effectuent des contrôles réguliers dans les
-lieux où sont fabriqués, entreposés ou remis des produits thérapeutiques
 79)
 
 Teneur selon L du 24 février 2004 (FO 2004 N° 20) et L du 25 janvier 2005
@@ -2051,8 +2048,14 @@ Teneur selon L du 24 février 2004 (FO 2004 N° 20)
 25
 
 800.1
+b) s'il existe un système approprié d'assurance de la qualité.
+Contrôles
+
+Art. 11482) Les autorités de santé effectuent des contrôles réguliers dans les
+lieux où sont fabriqués, entreposés ou remis des produits thérapeutiques
 (médicaments, dispositifs médicaux, sang et produits sanguins) afin de
 s'assurer que les conditions requises sont respectées.
+
 Devoir
 d'information en
 cas d'usage
@@ -2110,11 +2113,6 @@ de leurs moyens;
 b) les personnes exerçant une profession médicale ou une autre profession de
 la santé;
 c) les services et organismes dont la collaboration se révèle nécessaire.
-2
-
-Selon les besoins, il peut être fait appel à d'autres personnes présentant une
-formation ou des qualifications utiles.
-
 82)
 83)
 
@@ -2124,6 +2122,10 @@ Teneur selon L du 24 février 2004 (FO 2004 N° 20)
 Abrogé par L du 24 février 2004 (FO 2004 N° 20)
 
 800.1
+2
+
+Selon les besoins, il peut être fait appel à d'autres personnes présentant une
+formation ou des qualifications utiles.
 Obligations
 
 Art. 120 1Les institutions, personnes, services et organismes intégrés au
@@ -2190,11 +2192,6 @@ b) autorisations
 Art. 126 1Les autorisations délivrées avant l'entrée en vigueur de la présente
 loi restent valables pour autant que leurs titulaires satisfassent aux nouvelles
 exigences.
-2
-
-A défaut, les autorisations pourront être maintenues aux conditions et selon
-les modalités fixées par le Conseil d'Etat, notamment en ce qui concerne la
-formation requise.
 84)
 
 Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
@@ -2206,6 +2203,11 @@ RSN 152.100
 27
 
 800.1
+2
+
+A défaut, les autorisations pourront être maintenues aux conditions et selon
+les modalités fixées par le Conseil d'Etat, notamment en ce qui concerne la
+formation requise.
 c) activités
 nouvellement
 réglementées
@@ -2261,8 +2263,6 @@ a) l'article 31 du code pénal neuchâtelois, du 20 novembre 194094);
 b) l'article 94 du code de procédure pénale neuchâtelois, du 19 avril 194595);
 c) la loi sur la police sanitaire, du 17 novembre 195996);
 d) la loi sur l'exercice des professions médicales, du 21 mai 195297);
-e) la loi sur les vaccinations, du 28 février 196198);
-
 87)
 
 RSN 832.30
@@ -2285,13 +2285,12 @@ RSN 322.0
 RLN II 812
 97)
 RLN II 379
-98)
-RLN III 24
 88)
 
 28
 
 800.1
+e) la loi sur les vaccinations, du 28 février 196198);
 f) la loi sur la protection et la surveillance des personnes atteintes d'affections
 mentales, du 17 novembre 193699);
 g) la loi sur le traitement, la surveillance et l'internement des personnes
@@ -2311,11 +2310,13 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 13 décembre 1995.
 L'entrée en vigueur est fixée avec effet au 1er janvier 1996.
 
-99)
-100)
+98)
 
+RLN III 24
 RLN I 663
+100)
 RLN II 386
+99)
 
 29
 
