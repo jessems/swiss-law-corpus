@@ -4,8 +4,8 @@ sr: "131.225"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/258_fga"
 title: "Verfassung des Kantons St. Gallen, vom 10. Juni 2001"
 lang: "de"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/258_fga/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-258_fga-20030101-de-pdf-a.pdf"
+version: "2008-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/258_fga/20080306/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-258_fga-20080306-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ des Kantons St. Gallen
 
 131.225
 
-vom 10. Juni 2001 (Stand am 9. Juli 2002)
+vom 10. Juni 2001 (Stand am 6. März 2008)
 
 Im Bewusstsein unserer Verantwortung vor Gott für die menschliche Gemeinschaft
 und die gesamte Schöpfung wollen wir Sankt Gallerinnen und Sankt Galler
@@ -48,17 +48,12 @@ Art. 2
 Grundrechte
 a. nach Bundesverfassung
 
-1
-
 Die Grundrechte sind nach Massgabe der Bundesverfassung gewährleistet, namentlich:
 a.
 
+1
+
 Achtung und Schutz der Menschenwürde;
-
-b.
-
-Rechtsgleichheit, Schutz vor jeder Diskriminierung sowie
-Gleichstellung von Frau und Mann;
 
 Angenommen in der Volksabstimmung vom 10. Juni 2001. Gewährleistungsbeschluss
 vom 13. Juni 2002 (BBl 2002 4471 1869).
@@ -68,6 +63,11 @@ vom 13. Juni 2002 (BBl 2002 4471 1869).
 131.225
 
 Kantonsverfassungen
+
+b.
+
+Rechtsgleichheit, Schutz vor jeder Diskriminierung sowie
+Gleichstellung von Frau und Mann;
 
 c.
 
@@ -170,14 +170,14 @@ besuchen;
 b.
 
 den Anspruch von Schulpflichtigen auf Unterstützung, wenn
-sie beim Schulbesuch wegen der Lage ihres Wohnortes,
-wegen Behinderung oder aus sozialen Gründen benachteiligt
-sind;
+sie beim Schulbesuch wegen der Lage ihres Wohnortes, we-
 
 131.225
 
 St. Gallen
 
+gen Behinderung oder aus sozialen Gründen benachteiligt
+sind;
 c.
 
 den Anspruch auf Beihilfen für die Aus- und Weiterbildung
@@ -248,13 +248,14 @@ Dienstleistungen
 
 namentlich zur Leistung von gemeinnütziger Arbeit bei Katastrophen
 und in Notlagen.
-2 Das Gesetz bestimmt die Voraussetzungen.
 
 3
 
 131.225
 
 Kantonsverfassungen
+
+2 Das Gesetz bestimmt die Voraussetzungen.
 
 3. Grundsätze rechtsstaatlichen Handelns
 Art. 8
@@ -298,10 +299,11 @@ c.
 
 d.
 
-durch Weiterbildung die in der Ausbildung erworbenen
-Fähigkeiten und Fertigkeiten weiterentwickelt werden können.
+durch Weiterbildung die in der Ausbildung erworbenen Fähigkeiten und Fertigkeiten weiterentwickelt werden können.
 
-2 Er fördert insbesondere die geistigen, sozialen, schöpferischen, emotionalen und körperlichen Fähigkeiten der Kinder und Jugendlichen sowie
+2 Er fördert insbesondere die geistigen, sozialen, schöpferischen, emoti-
+
+onalen und körperlichen Fähigkeiten der Kinder und Jugendlichen sowie
 die Zusammenarbeit von Schule und Eltern in Erziehung und Bildung.
 3 Er tritt dafür ein, dass in Unterricht, wissenschaftlicher Lehre und
 
@@ -320,13 +322,13 @@ b.
 
 kulturelles Erbe bewahrt und überliefert wird;
 
-c.
-
-zeitgenössisches Kulturschaffen vermittelt wird.
-
 131.225
 
 St. Gallen
+
+c.
+
+zeitgenössisches Kulturschaffen vermittelt wird.
 
 Art. 12
 Soziale
@@ -336,13 +338,13 @@ Der Staat setzt sich in Ergänzung zu persönlicher Verantwortung und
 privater Initiative die soziale Sicherung der Bevölkerung, namentlich
 von Familien, Kindern, Jugendlichen, Alleinstehenden, Betagten und
 Behinderten, zum Ziel.
+Art. 13
 
 Schutz
 der Familie
 
 1 Der Staat setzt sich zum Ziel, die Familie zu schützen und zu för-
 
-Art. 13
 dern.
 2 Er
 
@@ -405,7 +407,6 @@ der Boden zweckmässig und haushälterisch genutzt wird;
 c.
 
 die Landschaft geschützt wird.
-
 5
 
 131.225
@@ -488,15 +489,15 @@ und Ordnung
 Der Staat setzt sich zum Ziel, die öffentliche Sicherheit und Ordnung
 zu wahren.
 
-St. Gallen
-
 131.225
 
+St. Gallen
+
+Art. 23
 Aussenbeziehungen
 
 1 Der Staat setzt sich zum Ziel, in Zusammenarbeit mit dem Bund,
 
-Art. 23
 anderen Kantonen und dem Ausland insbesondere:
 a.
 
@@ -544,6 +545,7 @@ Gesetz regelt die Voraussetzungen für die Übertragung der
 Erfüllung von Staatsaufgaben an Private sowie den Rechtsschutz und
 die Aufsicht.
 Art. 26
+
 Zuteilung
 an Kanton und
 Gemeinden
@@ -569,13 +571,13 @@ Dezentrale Aufgabenerfüllung
 
 Der Kanton erfüllt Staatsaufgaben dezentral, wenn insbesondere die
 Art der Aufgabe, wirtschaftlicher Mitteleinsatz oder wirksame Aufgabenerfüllung es verlangen.
+Art. 28
 
 Monopole
 und Regale
 
 1 Der Staat kann, wenn es das öffentliche Interesse erfordert, durch
 
-Art. 28
 Gesetz Monopole begründen und wahrnehmen.
 2 Bestehende Regalrechte und Privatrechte bleiben vorbehalten.
 
@@ -731,8 +733,7 @@ Zivil- und Strafgerichte
 
 1 Präsidentinnen und Präsidenten sowie die weiteren Mitglieder der
 
-erstinstanzlichen Zivil- und Strafgerichte werden nach Majorz
-gewählt.
+erstinstanzlichen Zivil- und Strafgerichte werden nach Majorz gewählt.
 2 Das Gesetz legt die Wahlkreise fest.
 
 Art. 40
@@ -777,13 +778,14 @@ Gesetzesinitiative
 
 6000 Stimmberechtigte können in Form des ausformulierten Entwurfs
 den Erlass, die Änderung oder die Aufhebung eines Gesetzes verlangen.
+Art. 43
 
 Einheitsinitiative
 
-1 4000 Stimmberechtigte können mit der Einheitsinitiative in Form
+1 4000 Stimmberechtigte können mit der Einheitsinitiative in Form der
 
-Art. 43
-der allgemeinen Anregung dem Kantonsrat einen Rechtsetzungsauftrag erteilen.
+allgemeinen Anregung dem Kantonsrat einen Rechtsetzungsauftrag
+erteilen.
 2 Der Kantonsrat erfüllt den Rechtsetzungsauftrag durch eine Teilrevi-
 
 sion der Kantonsverfassung oder durch Erlass, Änderung oder Aufhebung eines Gesetzes.
@@ -861,8 +863,7 @@ einen Gegenvorschlag gegenüberstellt;
 
 d.
 
-Beschlüsse über neue Ausgaben, die den im Gesetz festgelegten Betrag übersteigen, und Gesetze, die solche Ausgaben
-auslösen.
+Beschlüsse über neue Ausgaben, die den im Gesetz festgelegten Betrag übersteigen, und Gesetze, die solche Ausgaben auslösen.
 
 Art. 49
 Fakultatives
@@ -922,13 +923,13 @@ Vernehmlassung
 Vor Erlass von Verfassungs- und Gesetzesbestimmungen und bei
 anderen kantonalen Vorhaben kann eine öffentliche Vernehmlassung
 oder eine Anhörung durchgeführt werden.
+Art. 54
 
 Politische
 Parteien
 
 1 Die politischen Parteien wirken bei der Meinungs- und Willensbil-
 
-Art. 54
 dung mit.
 2 Kanton und Gemeinden können sie in dieser Aufgabe unterstützen.
 
@@ -995,8 +996,7 @@ d. Gemeindeparlament
 Dem Gemeindeparlament gehören nicht an:
 a.
 
-die oder der Ratsvorsitzende und die Mitglieder des Rates
-sowie die Ratsschreiberin oder der Ratsschreiber;
+die oder der Ratsvorsitzende und die Mitglieder des Rates sowie die Ratsschreiberin oder der Ratsschreiber;
 
 b.
 
@@ -1074,10 +1074,10 @@ St. Gallen
 deln in Fällen vor, in denen es die Billigkeit erfordert.
 
 2. Kantonsrat
-Art. 63
+Art. 632
 Bestand
 
-Der Kantonsrat besteht aus 180 Mitgliedern.
+Der Kantonsrat besteht aus 120 Mitgliedern.
 Art. 64
 
 Zuständigkeit
@@ -1090,8 +1090,7 @@ seine Organe nach Massgabe des Geschäftsreglements;
 
 b.
 
-seine Vertretungen in interkantonalen und internationalen
-parlamentarischen Versammlungen und Kommissionen;
+seine Vertretungen in interkantonalen und internationalen parlamentarischen Versammlungen und Kommissionen;
 
 c.
 
@@ -1111,6 +1110,8 @@ weitere durch Gesetz bezeichnete Behörden und Organe.
 
 Art. 65
 b. Sachgeschäfte
+
+2
 
 Der Kantonsrat:
 a.
@@ -1145,6 +1146,15 @@ g.
 
 beschliesst über neue Ausgaben, die den im Gesetz festgelegten Betrag übersteigen;
 
+Angenommen in der Volksabstimmung vom 11. März 2007. Gewährleistungsbeschluss
+vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 7, 2007 7663).
+
+15
+
+131.225
+
+Kantonsverfassungen
+
 h.
 
 behandelt nach Massgabe des Gesetzes den Aufgaben- und
@@ -1157,11 +1167,6 @@ berät Berichte;
 j.
 
 beaufsichtigt Regierung und Staatsverwaltung;
-15
-
-131.225
-
-Kantonsverfassungen
 
 k.
 
@@ -1191,8 +1196,7 @@ Der Kantonsrat erlässt ein Gesetz mit ausdrücklicher oder stillschweigender Zu
 Form insbesondere:
 a.
 
-Rechte und Pflichten von Privaten sowie von Kanton,
-Gemeinden und anderen öffentlich-rechtlichen Körperschaften
+Rechte und Pflichten von Privaten sowie von Kanton, Gemeinden und anderen öffentlich-rechtlichen Körperschaften
 festgelegt werden;
 
 b.
@@ -1204,8 +1208,8 @@ und Anstalten geordnet werden.
 Art. 68
 Dringlichkeit
 
-Aus Gründen zeitlicher Dringlichkeit kann der Kantonsrat mit
-Zustimmung der Mehrheit seiner Mitglieder Gesetze oder Finanzbeschlüsse sofort in Vollzug setzen. Spätestens nach einem Jahr müssen diese dem Referendum unterstellt werden.
+Aus Gründen zeitlicher Dringlichkeit kann der Kantonsrat mit Zustimmung der Mehrheit seiner Mitglieder Gesetze oder Finanzbeschlüsse sofort in Vollzug setzen. Spätestens nach einem Jahr
+müssen diese dem Referendum unterstellt werden.
 
 3. Regierung
 Art. 69
@@ -1214,10 +1218,14 @@ Kollegium
 1 Die Regierung besteht aus sieben Mitgliedern.
 2 Sie fasst und vertritt ihre Beschlüsse als Kollegium.
 
+16
+
+131.225
+
+St. Gallen
+
 Art. 70
 Vorsitz
-
-16
 
 Die Regierungspräsidentin oder der Regierungspräsident:
 a.
@@ -1228,14 +1236,9 @@ b.
 
 überwacht den Geschäftsgang;
 
-131.225
-
-St. Gallen
-
 c.
 
-vertritt die Regierung, soweit kein anderes Mitglied damit
-betraut wird;
+vertritt die Regierung, soweit kein anderes Mitglied damit betraut wird;
 
 d.
 
@@ -1304,6 +1307,12 @@ i.
 
 entscheidet über Begnadigungsgesuche;
 
+17
+
+131.225
+
+Kantonsverfassungen
+
 j.
 
 erfüllt weitere Aufgaben, die ihr das Gesetz überträgt.
@@ -1314,12 +1323,6 @@ d. Aussenbeziehungen
 1 Die Regierung leitet die staatliche Zusammenarbeit mit dem Bund,
 
 den anderen Kantonen und dem Ausland.
-17
-
-131.225
-
-Kantonsverfassungen
-
 2 Im Rahmen ihrer Zuständigkeiten:
 
 a.
@@ -1340,8 +1343,7 @@ insbesondere über laufende Verhandlungen zu wichtigen zwischenstaatlichen Verei
 
 1.
 
-zur Einreichung von Standesinitiativen, soweit nicht der
-Kantonsrat das Recht ausübt;
+zur Einreichung von Standesinitiativen, soweit nicht der Kantonsrat das Recht ausübt;
 
 2.
 
@@ -1384,6 +1386,12 @@ Grundsätze
 
 durch eine richterliche Behörde. Das Gesetz kann in öffentlich-rechtlichen Streitigkeiten die richterliche Beurteilung in besonderen Fällen
 ausschliessen.
+18
+
+131.225
+
+St. Gallen
+
 2 Das Gesetz regelt unter Vorbehalt des Bundesrechts die Verfahren
 
 der Zivil-, Straf-, Staats- und Verwaltungsrechtspflege sowie die
@@ -1391,12 +1399,6 @@ Gerichtsorganisation.
 3 Rechtspflegeverfahren und Gerichtsorganisation gewährleisten, dass
 
 rasch und verlässlich Recht gesprochen wird.
-18
-
-131.225
-
-St. Gallen
-
 Art. 78
 Rechtspflege
 a. in Zivilsachen
@@ -1422,9 +1424,12 @@ b. in Strafsachen
 
 Strafgerichtsbarkeit wird durch erstinstanzliche Strafgerichte
 und das Kantonsgericht ausgeübt.
+
 2 Das
 
-Gesetz kann Verwaltungsstrafbefugnisse den Verwaltungsbehörden des Kantons und der Gemeinden übertragen. Die richterliche Überprüfung bleibt vorbehalten.
+Gesetz kann Verwaltungsstrafbefugnisse den Verwaltungsbehörden des Kantons und der Gemeinden übertragen. Die richterliche
+Überprüfung bleibt vorbehalten.
+
 3 Das Gesetz sieht vor, dass zwei ordentliche Gerichtsinstanzen Recht
 
 sprechen. Es weicht von diesem Grundsatz ab, wenn Bagatellsachen
@@ -1455,6 +1460,12 @@ Recht sprechende Instanzen überprüfen im konkreten Anwendungsfall
 eine Gesetzes- oder Verordnungsvorschrift auf ihre Übereinstimmung
 mit übergeordnetem Recht.
 
+19
+
+131.225
+
+Kantonsverfassungen
+
 VII. Finanzordnung
 Art. 82
 Haushaltsgrundsätze
@@ -1465,12 +1476,6 @@ Gemeinden ausgeglichen sind.
 2 Kanton
 
 und Gemeinden verwenden die öffentlichen Mittel wirtschaftlich und wirksam.
-
-19
-
-131.225
-
-Kantonsverfassungen
 
 3 Sie berücksichtigen für Voranschlag und Rechnung die Grundsätze
 
@@ -1526,18 +1531,18 @@ sehen, wenn anderen Gemeinden oder dem Kanton aus der Erfüllung
 von Aufgaben besondere Vorteile erwachsen.
 3 Die Mitwirkung aller Beteiligten wird gewahrt.
 
-Art. 87
-Kontrolle der
-Finanzhaushalte
-
 20
-
-Die Finanzhaushalte werden nach Massgabe des Gesetzes durch
-unabhängige und fachkundige Organe kontrolliert.
 
 131.225
 
 St. Gallen
+
+Art. 87
+Kontrolle der
+Finanzhaushalte
+
+Die Finanzhaushalte werden nach Massgabe des Gesetzes durch
+unabhängige und fachkundige Organe kontrolliert.
 
 VIII. Gemeinden
 Art. 88
@@ -1570,8 +1575,9 @@ freiheit nicht einschränkt.
 
 das Gesetz keine abschliessende Regelung trifft oder die Gemeinde
 ausdrücklich zur Rechtsetzung ermächtigt.
-3 Der Kanton beachtet bei seinem Handeln die möglichen Auswirkungen auf die Gemeinden.
+3 Der Kanton beachtet bei seinem Handeln die möglichen Auswirkun-
 
+gen auf die Gemeinden.
 Art. 90
 Aufgaben
 
@@ -1585,6 +1591,7 @@ Gemeinde
 Art. 91
 Gebiet des Kantons St. Gallen ist in politische Gemeinden
 gegliedert.
+
 2 Das Gesetz bestimmt Zahl und Namen.
 3 Die politische Gemeinde erfüllt die Gemeindeaufgaben, soweit diese
 
@@ -1593,20 +1600,20 @@ Art. 92
 Schulgemeinde
 
 Die Schulgemeinde erfüllt die ihr durch das Gesetz übertragenen Aufgaben im Schul- und Bildungsbereich.
-Art. 93
-
-Ortsgemeinde
-
-Die Ortsgemeinde erfüllt mit ihren Mitteln gemeinnützige, kulturelle
-und andere Aufgaben im öffentlichen Interesse. Ihre Leistungen
-kommen der Allgemeinheit zugute.
 21
 
 131.225
 
 Kantonsverfassungen
 
+Art. 93
+Ortsgemeinde
+
+Die Ortsgemeinde erfüllt mit ihren Mitteln gemeinnützige, kulturelle
+und andere Aufgaben im öffentlichen Interesse. Ihre Leistungen
+kommen der Allgemeinheit zugute.
 Art. 94
+
 Organisation
 a. Grundlagen
 
@@ -1618,6 +1625,7 @@ Organisation und Finanzhaushalt der Gemeinde.
 Gemeinde erlässt eine Gemeindeordnung, die insbesondere
 Organisation und Zuständigkeit der Behörden regelt.
 Art. 95
+
 b. Gemeindeorgane
 
 1 Organe der Gemeinde sind:
@@ -1675,18 +1683,18 @@ Verfahren.
 kann nach Massgabe des Gesetzes zur Mitgliedschaft verpflichtet
 werden, wenn ein wirtschaftlicher Mitteleinsatz oder eine wirksame
 Aufgabenerfüllung es verlangen.
-3 Die
-
-Stimmberechtigten der im Gemeindeverband zusammengeschlossenen Gemeinden bilden die Verbandsbürgerschaft. Diese
-entscheidet nach Massgabe der Verbandsvereinbarung.
-
 22
 
 131.225
 
 St. Gallen
 
+3 Die
+
+Stimmberechtigten der im Gemeindeverband zusammengeschlossenen Gemeinden bilden die Verbandsbürgerschaft. Diese
+entscheidet nach Massgabe der Verbandsvereinbarung.
 Art. 98
+
 Änderungen
 im Bestand
 der Gemeinden
@@ -1705,8 +1713,7 @@ anderen Gemeinde oder zur Bildung einer neuen Gemeinde;
 
 c.
 
-die Aufhebung von Gemeinden, die keine Aufgaben im
-öffentlichen Interesse mehr erfüllen.
+die Aufhebung von Gemeinden, die keine Aufgaben im öffentlichen Interesse mehr erfüllen.
 
 2 Es regelt den Übergang von Rechten und Pflichten.
 
@@ -1750,20 +1757,20 @@ Grundsatz
 Das Gemeindebürgerrecht der politischen Gemeinde ist Grundlage des
 Kantonsbürgerrechts.
 
-Erteilung
-des Gemeindebürgerrechts
-
-1 Politische Gemeinde und Ortsgemeinde wirken bei der Erteilung des
-
-Art. 102
-Gemeindebürgerrechts zusammen. Die um das Bürgerrecht nachsuchende Person bezeichnet die zuständige Ortsgemeinde, wenn im
-Gebiet der politischen Gemeinde mehrere Ortsgemeinden bestehen.
 23
 
 131.225
 
 Kantonsverfassungen
 
+Art. 102
+Erteilung
+des Gemeindebürgerrechts
+
+1 Politische Gemeinde und Ortsgemeinde wirken bei der Erteilung des
+
+Gemeindebürgerrechts zusammen. Die um das Bürgerrecht nachsuchende Person bezeichnet die zuständige Ortsgemeinde, wenn im
+Gebiet der politischen Gemeinde mehrere Ortsgemeinden bestehen.
 2 Besteht
 
 keine Ortsgemeinde, ist die politische Gemeinde allein
@@ -1775,11 +1782,10 @@ Einbürgerungsrat 1 Von
 den Räten der politischen Gemeinde und der Ortsgemeinde
 bezeichnete Ratsmitglieder bilden einen paritätisch zusammengesetzten Einbürgerungsrat. Die Präsidentin oder der Präsident des Rates der
 politischen Gemeinde führt den Vorsitz und entscheidet bei Stimmengleichheit.
-2 Besteht
 
-keine Ortsgemeinde, erfüllt der Rat der politischen
-Gemeinde die Aufgaben des Einbürgerungsrates.
+2 Besteht keine Ortsgemeinde, erfüllt der Rat der politischen Gemein-
 
+de die Aufgaben des Einbürgerungsrates.
 3 Trifft das Gesetz keine besondere Regelung, gelten sachgemäss die
 
 Bestimmungen über den Rat der politischen Gemeinde.
@@ -1800,7 +1806,8 @@ rechts, nachdem das Gemeindebürgerrecht erteilt worden ist.
 aufstellen.
 Art. 105
 Besondere Einbürgerung
-a. Schweizerinnen und Schweizer
+a. Schweizerinnen und
+Schweizer
 
 Schweizerinnen und Schweizern wird das Gemeinde- und das Kantonsbürgerrecht auf Ersuchen erteilt, wenn sie wenigstens fünf Jahre
 in der politischen Gemeinde wohnen.
@@ -1812,6 +1819,9 @@ Jugendliche
 1 Ausländischen und staatenlosen Jugendlichen wird das Gemeinde-
 
 Art. 106
+
+24
+
 und Kantonsbürgerrecht selbstständig erteilt, wenn sie:
 a.
 
@@ -1819,25 +1829,20 @@ das Gesuch vor Vollendung des 20. Altersjahres stellen;
 
 b.
 
-insgesamt während zehn Jahren in der Schweiz wohnen,
-davon während wenigstens fünf Jahren in der politischen
-Gemeinde.
+insgesamt während zehn Jahren in der Schweiz wohnen, davon während wenigstens fünf Jahren in der politischen Gemeinde.
+
+131.225
+
+St. Gallen
 
 2 Das Gesetz regelt die weiteren Voraussetzungen.
 
 Art. 107
 c. Zuständigkeit
 
-24
-
 1 Der
 
-Einbürgerungsrat erteilt das Bürgerrecht der politischen
-Gemeinde.
-
-131.225
-
-St. Gallen
+Einbürgerungsrat erteilt das Bürgerrecht der politischen Gemeinde.
 
 2 Mit der Erteilung des Bürgerrechts der politischen Gemeinde erwirbt
 
@@ -1895,24 +1900,23 @@ tion in einem Erlass, der ihren Stimmberechtigten zur Abstimmung
 vorzulegen ist.
 2 Die Regierung genehmigt den Erlass, wenn:
 
+25
+
+131.225
+
+Kantonsverfassungen
+
 a.
 
 Stimmrecht und staatskirchenrechtliche Organisation demokratischen Grundsätzen entsprechen;
 
 b.
 
-der Finanzhaushalt den Grundsätzen von Transparenz und
-Öffentlichkeit entspricht;
+der Finanzhaushalt den Grundsätzen von Transparenz und Öffentlichkeit entspricht;
 
 c.
 
 kein Widerspruch zu Bundes- und kantonalem Recht besteht.
-
-25
-
-131.225
-
-Kantonsverfassungen
 
 XI. Revision der Verfassung
 1. Revisionsverfahren
@@ -1954,7 +1958,14 @@ der Vorschriften über die Wahl des Kantonsrates.
 
 2 Der Verfassungsrat besteht aus 180 Mitgliedern.
 3 Die Bestimmungen dieser Verfassung über die Gewaltenteilung für
+
 den Kantonsrat und über die Amtsdauer werden nicht angewendet.
+
+26
+
+131.225
+
+St. Gallen
 
 Art. 116
 Abstimmung
@@ -1966,13 +1977,6 @@ den Stimmberechtigten vorgelegt.
 2 Teile können gleichzeitig oder zeitlich gestaffelt vorgelegt werden.
 
 Sie werden gemeinsam rechtsgültig.
-
-26
-
-131.225
-
-St. Gallen
-
 3 Wird
 
 ein Teil der neuen Verfassung abgelehnt, ist den Stimmberechtigten eine zweite Vorlage über den abgelehnten Teil oder über
@@ -1997,39 +2001,26 @@ XII. Schlussbestimmungen
 Art. 118
 Aufhebung bisherigen Rechts
 
+3
+
+4
+5
+
 Es werden aufgehoben:
 a.
 
 die Verfassung des Kantons St. Gallen vom 16. November
-18902;
+18903;
 
 b.
 
 der Grossratsbeschluss betreffend teilweise Änderung der
-Kantonsverfassung vom 4. Februar 19123;
+Kantonsverfassung vom 4. Februar 19124;
 
 c.
 
 der Grossratsbeschluss betreffend teilweise Änderung der
-Kantonsverfassung zwecks Ermöglichung des Finanzreferendums vom 20. Januar 19244.
-
-Art. 119
-Anpassung
-bestehender
-Gesetze
-
-1 Der Kantonsrat passt bestehende Gesetze, die mit dieser Verfassung
-
-nicht übereinstimmen, innert dreier Jahre seit Vollzugsbeginn dieser
-Verfassung an.
-2 Der Kantonsrat kann die Frist im Einzelfall verlängern, wenn es sich
-
-aus triftigen Gründen als unmöglich erweist, die Anpassung vorzunehmen.
-
-2
-
-3
-4
+Kantonsverfassung zwecks Ermöglichung des Finanzreferendums vom 20. Januar 19245.
 
 [BBl 1890 V 1, 1911 II 134, 1926 II 800, 1949 II 1148, 1953 I 565, 1960 I 186,
 1961 I 1561, 1962 II 800, 1965 II 769, 1967 I 1053 II 177, 1970 II 1353, 1972 I 1269,
@@ -2043,6 +2034,18 @@ aus triftigen Gründen als unmöglich erweist, die Anpassung vorzunehmen.
 
 Kantonsverfassungen
 
+Art. 119
+Anpassung
+bestehender
+Gesetze
+
+1 Der Kantonsrat passt bestehende Gesetze, die mit dieser Verfassung
+
+nicht übereinstimmen, innert dreier Jahre seit Vollzugsbeginn dieser
+Verfassung an.
+2 Der Kantonsrat kann die Frist im Einzelfall verlängern, wenn es sich
+
+aus triftigen Gründen als unmöglich erweist, die Anpassung vorzunehmen.
 Art. 120
 Übergangsbestimmungen
 a. Amtsdauer
@@ -2054,6 +2057,8 @@ Art. 121
 
 b. Wahl des
 Kantonsrates
+
+28
 
 Bis zum Erlass gesetzlicher Bestimmungen nach Art. 37 Abs. 2 dieser
 Verfassung bestehen:
@@ -2071,9 +2076,8 @@ Rorschacherberg, Rorschach und Thal;
 
 c.
 
-der Wahlkreis Rheintal mit den politischen Gemeinden Rheineck, St. Margrethen, Au, Berneck, Balgach, Diepoldsau,
-Widnau, Rebstein, Marbach, Altstätten, Eichberg, Oberriet
-und Rüthi;
+der Wahlkreis Rheintal mit den politischen Gemeinden Rheineck, St. Margrethen, Au, Berneck, Balgach, Diepoldsau, Widnau, Rebstein, Marbach, Altstätten, Eichberg, Oberriet und
+Rüthi;
 
 d.
 
@@ -2096,8 +2100,11 @@ g.
 
 der Wahlkreis Toggenburg mit den politischen Gemeinden
 Wildhaus, Alt St. Johann, Stein, Nesslau, Krummenau, EbnatKappel, Wattwil, Lichtensteig, Oberhelfenschwil, Brunnadern,
-Hemberg, St. Peterzell, Krinau, Bütschwil, Lütisburg,
-Mosnang, Kirchberg, Mogelsberg und Ganterschwil;
+Hemberg, St. Peterzell, Krinau, Bütschwil, Lütisburg, Mosnang, Kirchberg, Mogelsberg und Ganterschwil;
+
+131.225
+
+St. Gallen
 
 h.
 
@@ -2109,17 +2116,11 @@ Art. 122
 c. Initiative und
 Referendum
 
-28
-
 1 Für
 
 Initiativbegehren, die vor Vollzugsbeginn dieser Verfassung
 zulässig erklärt und angemeldet worden sind, wird für Unterschriftenzahlen und Frist für die Unterschriftensammlung das bisherige Recht
 angewendet.
-
-131.225
-
-St. Gallen
 
 2 Die Behandlung von Einheitsinitiativen richtet sich sachgemäss nach
 
@@ -2201,6 +2202,10 @@ Bericht
 – Kantonsrat 65
 – Regierung 73
 Beschlüsse s. Gesetze
+Bestand
+– der Gemeinden 98, 99
+– der Religionsgemeinschaften 109
+– des Kantonsrats 63
 Bildung
 – Beihilfe zur Ausbildung 3
 – Chancengleichheit 10
@@ -2210,15 +2215,15 @@ Bildung
 – Schulgemeinde 92
 – Spezialgemeinde 88
 – Staatsziel 10
+
+30
+
 Bund
 – Aussenbeziehungen 23, 74
 – Bundesrecht 81
 – Vorschlagsrecht (Standesinitiative) 65,
 74
 – Zusammenarbeit 1
-
-30
-
 Bürger
 – Ausschluss vom Stimmrecht 31
 – Bürgerpflicht
@@ -2262,15 +2267,15 @@ Körperschaften 109
 – Organisation 94, 95
 – Ortsgemeinden
 – Aufgaben 93
+
+St. Gallen
+
 – Einbürgerungsrat 103
 – Gemeindearten 88
 – Gemeindebürgerrecht 102
 – Ortsbürgerrecht 107
 – Übergangsbestimmungen 123
 – Parlament 58, 104
-
-St. Gallen
-
 – politische Gemeinden
 – Arten 86
 – Aufgaben 91
@@ -2319,14 +2324,13 @@ Grundschule s. Bildung
 Haftung der Angestellten u. Behörden 62
 Hauptstadt des Kantons 1
 Immunität der Mitglieder des Kantonsrates und der Regierung 61
+
+131.225
 Informationsfreiheit 2
 Initiative
 – des Kantonsrates
 – Gegenvorschlag 46, 48
 – Gesetzesinitiative 65
-
-131.225
-
 – Standesinitiative 65, 74
 – Verfassungsrevision
 – Gesamtrevision 113
@@ -2377,15 +2381,15 @@ Majorzwahlen
 39
 – Gemeindepräsident u. Gemeinderat 40
 – Regierung u. Ständerat 38
+
+31
+
+131.225
 Niederlassung
 – Niederlassungsfreiheit 2
 – als Voraussetzung zur Stimmberechtigung 32
 Öffentliches Interesse 5, 8, 24, 25, 28,
 60, 90, 93, 98, 123
-
-31
-
-131.225
 Ortsbürgerrecht s. Bürgerrecht
 Ortsgemeinden s. Gemeinden
 Persönliche Freiheit 2
@@ -2424,7 +2428,7 @@ Rechtspflege
 Referendum
 – Dringlichkeit 68
 – fakultatives Referendum 49
-– Standesreferendnum 74
+– Standesreferendum 74
 – Teilnahmerecht 32
 – Übergangsbestimmungen 122
 Regierung
@@ -2434,16 +2438,16 @@ Regierung
 – Immunität 61
 – Wahl 36, 64, 72
 Religion s. Kirchen
-Revision der Verfassung
-– Gesamtrevision 48, 113
-– Teilrevision 48, 117
-– Verfassungsrevision 48, 112–117
-– Volksbegehren 46, 114–118
 
 32
 
 Kantonsverfassungen
 
+Revision der Verfassung
+– Gesamtrevision 48, 113
+– Teilrevision 48, 117
+– Verfassungsrevision 48, 112–117
+– Volksbegehren 46, 114–118
 Richter
 – Allgemeines s. Gerichte
 – Ausschliessungsgründe 56, 57
@@ -2511,7 +2515,6 @@ Wählbarkeit
 – Amt, Behörden, Gerichte 33
 
 131.225
-
 – Ausschliessungsgründe 34
 Wahlen
 – Allgemeines 36–64
