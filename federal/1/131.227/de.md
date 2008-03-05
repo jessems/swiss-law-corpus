@@ -4,8 +4,8 @@ sr: "131.227"
 eli: "https://fedlex.data.admin.ch/eli/cc/1981/2_249_249_253_fga"
 title: "Verfassung des Kantons Aargau, vom 25. Juni 1980"
 lang: "de"
-version: "2006-06-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/2_249_249_253_fga/20060612/de/pdf-a/fedlex-data-admin-ch-eli-cc-1981-2_249_249_253_fga-20060612-de-pdf-a.pdf"
+version: "2008-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/2_249_249_253_fga/20080306/de/pdf-a/fedlex-data-admin-ch-eli-cc-1981-2_249_249_253_fga-20080306-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ des Kantons Aargau
 
 131.227
 
-vom 25. Juni 1980 (Stand am 11. Juli 2006)
+vom 25. Juni 1980 (Stand am 6. März 2008)
 
 Das Aargauer Volk
 in der Absicht
@@ -1074,11 +1074,8 @@ Der Sitz des Grossen Rates, des Regierungsrates und des Obergerichtes ist Aarau.
 
 Öffentlichkeit
 
-1 Die Verhandlungen des Grossen Rates und der Gerichte sind öffentlich.
-2 Jeder Stimmberechtigte ist befugt, Einsicht in die Akten zu nehmen, die sich auf
-
-eine der obligatorischen oder fakultativen Volksabstimmung unterliegende Vorlage
-beziehen.
+1 Jede Person ist befugt, Einsicht in amtliche Akten zu nehmen.16
+2 Die Verhandlungen des Grossen Rates und der Gerichte sind öffentlich.17
 3 Das Gesetz bezeichnet die durch die öffentlichen und privaten Interessen gebote-
 
 nen Ausnahmen.
@@ -1098,6 +1095,8 @@ Die Mitglieder von Behörden und die Beamten werden vor Amtsantritt auf Verfassu
 
 14
 15
+16
+17
 
 16
 
@@ -1105,6 +1104,10 @@ Angenommen in der Volksabstimmung vom 24. Sept. 2000. Gewährleistungsbeschluss
 vom 11. Dez. 2001 (BBl 2001 6542 Art. 1 Ziff. 6 4879).
 Angenommen in der Volksabstimmung vom 24. Sept. 2000. Gewährleistungsbeschluss
 vom 11. Dez. 2001 (BBl 2001 6542 Art. 1 Ziff. 6 4879).
+Angenommen in der Volksabstimmung vom 11. März 2007. Gewährleistungsbeschluss
+vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 9, 2007 7663).
+Angenommen in der Volksabstimmung vom 11. März 2007. Gewährleistungsbeschluss
+vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 9, 2007 7663).
 
 131.227
 
@@ -1138,7 +1141,7 @@ B. Der Grosse Rat
 1 Der Grosse Rat ist die gesetzgebende und die oberste aufsichtsführende Behörde
 
 des Kantons.
-2 Er besteht aus hundertvierzig Mitgliedern.16
+2 Er besteht aus hundertvierzig Mitgliedern.18
 
 § 77
 
@@ -1147,7 +1150,7 @@ des Kantons.
 1 Das Volk bestellt den Grossen Rat nach dem Verhältniswahlverfahren.
 2 Wahlkreise sind die Bezirke. Diese können durch Gesetz zu Wahlkreisverbänden
 
-zusammengefasst werden.17
+zusammengefasst werden.19
 3 Die Sitze werden auf die Wahlkreise nach Massgabe der Wohnbevölkerung ver-
 
 teilt.
@@ -1159,11 +1162,11 @@ a) Rechtssetzung
 1 Der Grosse Rat erlässt in der Form des Gesetzes alle wichtigen Bestimmungen,
 
 insbesondere diejenigen, welche die Rechte und Pflichten der Bürger oder Grundzüge der Organisation des Kantons und der Gemeinden festlegen. Er regelt den Vollzug des Bundesrechts durch Gesetz, soweit das Bundesrecht, diese Verfassung oder
-Gesetze nichts anderes bestimmen.18
+Gesetze nichts anderes bestimmen.20
 
-16
-17
 18
+19
+20
 
 Angenommen in der Volksabstimmung vom 18. Mai 2003. Gewährleistungsbeschluss
 vom 10. März 2004 (BBl 2004 1393 Art. 1 Ziff. 5, 2003 8087).
@@ -1185,11 +1188,11 @@ dazu ausdrücklich ermächtigen. Dekrete unterliegen keiner Volksabstimmung.
 4 Gesetze, deren Inkrafttreten keinen Aufschub erträgt, können sofort in Kraft ge-
 
 setzt werden, wenn die absolute Mehrheit aller Mitglieder des Grossen Rates die
-Dringlichkeit beschliesst. Diese Gesetze unterstehen der nachträglichen Volksabstimmung gemäss § 62 Abs. 1 lit. b oder § 63 Abs. 1 lit. a dieser Verfassung.19
+Dringlichkeit beschliesst. Diese Gesetze unterstehen der nachträglichen Volksabstimmung gemäss § 62 Abs. 1 lit. b oder § 63 Abs. 1 lit. a dieser Verfassung.21
 5 Das Gesetz kann die Anwendbarkeit privater Ausführungsbestimmungen vorsehen.
 
-Es regelt die Voraussetzungen und Grenzen der Anwendbarkeit.20
-§ 7921
+Es regelt die Voraussetzungen und Grenzen der Anwendbarkeit.22
+§ 7923
 
 b) Planung
 
@@ -1208,11 +1211,11 @@ c) Parlamentarische Oberaufsicht
 Der Grosse Rat übt die Oberaufsicht über alle Behörden und Organe aus, die kantonale Aufgaben wahrnehmen.
 § 81
 
-d) Budgetierung und Berichterstattung22
+d) Budgetierung und Berichterstattung24
 
 1 Der Grosse Rat setzt das Budget fest und genehmigt den Jahresbericht mit der
 
-Jahresrechnung.23
+Jahresrechnung.25
 2 Er beschliesst unter Vorbehalt der Zuständigkeiten des Volkes über neue Ausgaben
 
 und die Aufnahme fremder Gelder.
@@ -1224,11 +1227,11 @@ e) Weitere Zuständigkeiten
 
 a.
 
-19
-20
 21
 22
 23
+24
+25
 
 18
 
@@ -1253,7 +1256,7 @@ Aargau
 
 b.
 
-übt die den Kantonen in der Bundesverfassung24 eingeräumten bundesstaatlichen Mitwirkungsrechte aus (Art. 86, 89, 89bis und 9325),
+übt die den Kantonen in der Bundesverfassung26 eingeräumten bundesstaatlichen Mitwirkungsrechte aus (Art. 86, 89, 89bis und 9327),
 
 c.
 
@@ -1288,14 +1291,14 @@ k.
 
 übt das Begnadigungsrecht aus;
 
-l.26 regelt durch Dekret das öffentliche Beschaffungswesen.
+l.28 regelt durch Dekret das öffentliche Beschaffungswesen.
 2 Weitere Zuständigkeiten können dem Grossen Rat durch Gesetz eingeräumt wer-
 
 den, sofern sie nicht rechtsetzender Natur sind.
 3 Erfordern internationale oder interkantonale Verträge Verfassungsänderungen, sind
 
 diese vor der Genehmigung oder dem endgültigen Abschluss vorzunehmen.
-§ 8327
+§ 8329
 
 4. Verfahrensordnung.
 a) Konstituierung
@@ -1316,11 +1319,11 @@ muss jedoch die Möglichkeit gewahrt bleiben, ein einzelnes Geschäft an sich zu
 
 träge ausgerichtet.
 
-24
-25
-
 26
 27
+
+28
+29
 
 SR 101
 [BS 1 3; AS 1949 1511, 1977 807 2228]. Den genannten Bestimmungen entsprechen
@@ -1334,7 +1337,7 @@ Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vo
 19
 
 131.227
-§ 8528
+§ 8530
 
 Kantonsverfassungen
 
@@ -1382,7 +1385,7 @@ ten und des Grossen Rates die hauptsächlichen Ziele und Mittel des staatlichen
 Handelns. Er plant und koordiniert die staatlichen Tätigkeiten.
 2 Dem Regierungsrat obliegt weiter:
 
-28
+30
 
 20
 
@@ -1426,11 +1429,11 @@ dern Träger von öffentlichen Aufgaben.
 stimmt im Rahmen von Verfassung und Gesetz die zweckmässige Organisation.
 3 Im Rahmen des Budgets der grossrätlichen Steuerungsbereiche setzt er die Budgets
 
-der ihm zugewiesenen Steuerungsbereiche fest.29
-4 Er entscheidet nach Massgabe des Gesetzes über Verwaltungsbeschwerden.30
+der ihm zugewiesenen Steuerungsbereiche fest.31
+4 Er entscheidet nach Massgabe des Gesetzes über Verwaltungsbeschwerden.32
 5 Er versagt Erlassen die Anwendung, die Bundesrecht, kantonalem Verfassungs-
 
-oder Gesetzesrecht widersprechen.31
+oder Gesetzesrecht widersprechen.33
 § 91
 
 c) Rechtssetzung
@@ -1451,7 +1454,7 @@ soweit das Bundesrecht den Inhalt des Ausführungsrechts im Sinne von Absatz 2 f
 b.
 
 in den übrigen Fällen, sofern zeitliche Dringlichkeit besteht; die Verordnungsbestimmungen verlieren spätestens zwei Jahre nach ihrem Inkrafttreten
-die Gültigkeit.32
+die Gültigkeit.34
 
 3 Er erlässt zu internationalen und interkantonalen Verträgen die notwendigen Ver-
 
@@ -1461,10 +1464,10 @@ ordnungen, soweit nicht kantonale Gesetze erforderlich sind.
 henden Störungen der öffentlichen Ordnung und Sicherheit sowie sozialen Notständen zu begegnen. Solche Verordnungen fallen spätestens zwei Jahre nach ihrem
 Inkrafttreten dahin.
 
-29
-30
 31
 32
+33
+34
 
 Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
@@ -1537,12 +1540,12 @@ Aargau
 
 § 96
 
-2. Justizverwaltung und Leitung der Gerichte33
+2. Justizverwaltung und Leitung der Gerichte35
 
 1 Die Justizverwaltung ist Sache der Gerichte. Unter Vorbehalt der Zuständigkeit
 
 anderer Behörden plant das Leitungsorgan der Gerichte die Tätigkeiten der Gerichte
-und setzt deren Budgets fest. Es vertritt die Gerichte im Verkehr mit anderen Behörden.34
+und setzt deren Budgets fest. Es vertritt die Gerichte im Verkehr mit anderen Behörden.36
 2 Es dürfen nicht mehr als zwei Mitglieder des Obergerichtes der Bundesversamm-
 
 lung angehören.
@@ -1564,7 +1567,7 @@ Schiedsurteile können nach Massgabe des Gesetzes an staatliche Gerichte weiterg
 5 Das Leitungsorgan der Gerichte kann in der Form des Reglements Bestimmungen
 
 über die betriebliche Organisation der Gerichte erlassen. Der Zweck und die Grundsätze der inhaltlichen Gestaltung des Reglements müssen im Gesetz oder im Dekret
-festgelegt sein.35
+festgelegt sein.37
 § 98
 
 b) Zivilgerichte
@@ -1596,9 +1599,9 @@ c) Strafgerichte
 
 1 Die Strafgerichtsbarkeit wird ausgeübt durch:
 
-33
-34
 35
+36
+37
 
 Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
@@ -1636,7 +1639,7 @@ gen, geringfügige Bussen auszufällen.
 
 strafrechts wegen Verletzung von Verfahrenspflichten und Steuerhinterziehung kann
 durch das Gesetz den Steuerbehörden und den Verwaltungsgerichten zugewiesen
-werden.36
+werden.38
 § 100
 
 d) Verwaltungsgerichte
@@ -1681,7 +1684,7 @@ Bestand
 1 Der Kanton wird in die Bezirke Aarau, Baden, Bremgarten, Brugg, Kulm, Laufen-
 
 burg, Lenzburg, Muri, Rheinfelden, Zofingen und Zurzach eingeteilt.
-36
+38
 
 24
 
@@ -1751,11 +1754,11 @@ einer Gemeindeordnung fest.
 
 Kantonsverfassungen
 
-Zusammenarbeit der Gemeinden; Zusammenschlüsse37
+Zusammenarbeit der Gemeinden; Zusammenschlüsse39
 
 1 Der Kanton fördert und regelt die Zusammenarbeit unter den Gemeinden. Er kann
 
-Gemeindezusammenschlüsse unterstützen.38
+Gemeindezusammenschlüsse unterstützen.40
 2 Mehrere Gemeinden können sich zur Erfüllung bestimmter Aufgaben zu Gemein-
 
 deverbänden zusammenschliessen. Die Organisation wird in Satzungen getroffen,
@@ -1806,8 +1809,8 @@ Zugehörigkeit zu den Landeskirchen
 1 Kantonseinwohner gehören der Landeskirche ihrer Konfession an, wenn sie die im
 
 Organisationsstatut genannten Erfordernisse erfüllen.
-37
-38
+39
+40
 
 26
 
@@ -2026,11 +2029,11 @@ Inkrafttreten
 
 1 Diese Verfassung tritt auf den 1. Januar des der Gewährleistung durch die Bundes-
 
-versammlung39 folgenden Jahres in Kraft.
-2 Auf diesen Zeitpunkt ist die Staatsverfassung vom 23. April 188540 des Kantons
+versammlung41 folgenden Jahres in Kraft.
+2 Auf diesen Zeitpunkt ist die Staatsverfassung vom 23. April 188542 des Kantons
 
 Aargau aufgehoben.
-§ 126a41
+§ 126a43
 
 Personen- und Funktionsbezeichnungen
 
@@ -2064,17 +2067,17 @@ mässigen Grundlage im Sinne von § 26 Absatz 1 dieser Verfassung entbehren, ble
 § 82 Absatz 3 dieser Verfassung Anwendung.
 5 Dem Grossen Rat unterbreitete Anträge auf Erlass gesetzlicher Bestimmungen
 
-oder zur Fassung von Beschlüssen nach § 63 dieser Verfassung werden nach bisherigem Recht behandelt, wenn sie im Zeitpunkt des Inkrafttretens der Verfassungsänderung vom 18. Dezember 2001 beim Grossen Rat hängig waren.42
+oder zur Fassung von Beschlüssen nach § 63 dieser Verfassung werden nach bisherigem Recht behandelt, wenn sie im Zeitpunkt des Inkrafttretens der Verfassungsänderung vom 18. Dezember 2001 beim Grossen Rat hängig waren.44
 § 129
 
 Übergangsfristen für behördliche Ermächtigungen
 
 1 Spätestens fünf Jahre nach Inkrafttreten dieser Verfassung fallen Ermächtigungen
 
-des Grossen Rates und des Regierungsrates zur Ausgabenbewilligung, Anleihens39
-40
-41
+des Grossen Rates und des Regierungsrates zur Ausgabenbewilligung, Anleihens41
 42
+43
+44
 
 30
 
@@ -2115,7 +2118,7 @@ Begehren um fakultative Volksabstimmungen
 
 Bis zum Erlass gesetzlicher Bestimmungen gelten für das Recht, fakultative Volksabstimmungen gemäss § 63 Absatz 1 dieser Verfassung zu begehren, folgende Bestimmungen:
 
-43
+45
 
 a.
 
@@ -2132,7 +2135,7 @@ Jede Unterschriftenliste muss die Bezeichnung des referendumspflichtigen
 Erlasses oder Beschlusses mit dem Datum der Verabschiedung durch den
 Grossen Rat, die Einwohnergemeinde der stimmberechtigten Unterzeichner
 sowie den Hinweis darauf enthalten, dass sich strafbar macht, wer das Ergebnis einer Unterschriftensammlung für ein Referendum fälscht (Art. 282
-StGB43).
+StGB45).
 
 d.
 
@@ -2395,7 +2398,7 @@ Gerichte
 – Leitungsorgan der 961, 975
 – Obergericht 98, 99
 – Mitgliedschaft in der Bundesversammlung 961
-– Öffentlichkeit der Verhandlungen 721
+– Öffentlichkeit der Verhandlungen 722
 – Organisation und Verfahren 97
 – Strafgerichte 99
 – Unabhängigkeit 95
@@ -2538,9 +2541,9 @@ Wahrung
 Öffentliche Sachen 46
 Öffentlicher Verkehr s. Verkehrswesen
 Öffentlichkeit
-– Akteneinsicht vor Volksabstimmungen 722
+– Öffentlichkeitsprinzip 721
 – Information 73
-– Verhandlungen im Grossen Rat 721
+– Verhandlungen im Grossen Rat 722
 Ombudsmann 101
 Ortsbürgergemeinden 1043, 1052
 Parlament s. Grosser Rat
@@ -2649,7 +2652,6 @@ Steuern
 – Kirchgemeinden 1131, 2
 – Mittelbeschaffung 118
 s. auch Finanzausgleich
-Stimmberechtigte Akteneinsicht 722
 Stimmrecht
 – Allgemeines 59
 – Ausübung 60
@@ -2680,10 +2682,10 @@ Unterricht an öffentlichen Schulen
 – Unentgeltlichkeit 341
 Untersuchungsgefangene Rechte und
 Pflichten 40
-
-131.227
 Unvereinbarkeiten
 – Grosser Rat und Beamte 694
+
+131.227
 – Grosser Rat, Regierungsrat und Obergericht 693
 – Höchstzahl in der Bundesversammlung
 – von Oberrichtern 962
@@ -2731,12 +2733,12 @@ den Regierungsrat 904
 – Verwaltungsgericht s. Gerichte
 – Verwaltungstätigkeit, Grundsatz 681
 s. auch Regierungsrat
+Volk Staatsgewalt 1
+Volksabstimmungen
 
 37
 
 131.227
-Volk Staatsgewalt 1
-Volksabstimmungen
 – fakultative 63
 – in den Gemeinden 634
 – Übergangsordnung 131
