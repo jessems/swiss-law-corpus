@@ -4,8 +4,8 @@ sr: "0.748.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/566"
 title: "Übereinkommen vom 28. Mai 1999 zur Vereinheitlichung bestimmter Vorschriften über die Beförderung im internationalen Luftverkehr"
 lang: "de"
-version: "2007-10-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20071002/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20071002-de-pdf-a.pdf"
+version: "2008-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20080306/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20080306-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 17. Dezember 20042
 Schweizerische Ratifikationsurkunde hinterlegt am 7. Juli 2005
 Inkrafttreten für die Schweiz am 5. September 2005
 
-(Stand am 20. November 2007)
+(Stand am 4. April 2008)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in Anerkennung des bedeutenden Beitrags, den das am 12. Oktober 19293 in Warschau unterzeichnete Abkommen zur Vereinheitlichung von Regeln über die Beförderung im internationalen Luftverkehr (im Folgenden als «Warschauer Abkommen»
@@ -1167,7 +1167,7 @@ des Protokolls von Guatemala-Stadt und der Protokolle von Montreal übermittelt.
 
 Luftfahrt
 
-Geltungsbereich am 20. November 20078
+Geltungsbereich am 4. April 20088
 Vertragsstaaten
 
 Ratifikation
@@ -1193,6 +1193,7 @@ Dänemarkb
 Deutschland*
 Dominikanische Republik
 Ecuador
+El Salvador
 Estland
 Europäische Gemeinschaft
 (EG/EU/EWG)*
@@ -1211,10 +1212,9 @@ Kap Verde
 Katar*
 Kenia
 Kolumbien
+Korea (Süd-)
+Kroatien
 Kuba
-Kuwait
-Lettland
-Libanon
 
 24. Februar
 2005 B
@@ -1250,6 +1250,7 @@ Libanon
 21. September 2007
 27. Juni
 2006 B
+7. November 2007 B
 10. April
 2003
 
@@ -1283,6 +1284,8 @@ Libanon
 20. November 2007
 26. August
 2006
+6. Januar
+2008
 4. November 2003
 
 29. April
@@ -1314,13 +1317,12 @@ Libanon
 2002
 28. März
 2003
+30. Oktober
+2007 B
+23. Januar
+2008 B
 14. Oktober
 2005
-11. Juni
-2002
-17. Dezember 2004 B
-15. März
-2005 B
 
 28. Juni
 2004
@@ -1347,19 +1349,17 @@ Libanon
 2005
 4. November 2003
 4. November 2003
+29. Dezember 2007
+23. März
+2008
 13. Dezember 2005
-4. November 2003
-15. Februar
-2005
-14. Mai
-2005
 
 8
 
 22
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+EDA (http://www.eda.admin.ch/vertraege).
 
 0.748.411
 
@@ -1373,10 +1373,15 @@ Beitritt (B)
 
 Inkrafttreten
 
+Kuwait
+Lettland
+Libanon
 Litauen*
 Luxemburg*
 Madagaskar
+Malaysia*
 Malediven
+Mali
 Malta
 Mazedonien
 Mexiko
@@ -1397,7 +1402,6 @@ Peru
 Polen
 Portugal
 Rumänien
-St. Vincent und die Grenadinen
 Saudi-Arabien
 Schweden
 Schweiz
@@ -1405,23 +1409,29 @@ Singapur*
 Slowakei
 Slowenien
 Spanien*
+St. Vincent und die Grenadinen
 Südafrika
 Syrien
 Tansania
 Tonga
 Tschechische Republik*
 Ungarn
-Vanuatu
-Vereinigte Arabische Emirate
-Vereinigte Staaten*
-Vereinigtes Königreich
+Uruguay
 
+11. Juni
+2002
+17. Dezember 2004 B
+15. März
+2005 B
 30. November 2004
 29. April
 2004
 28. Dezember 2006
+31. Dezember 2007 B
 31. Oktober
 2005 B
+16. Januar
+2008 B
 5. Mai
 2004
 15. Mai
@@ -1456,8 +1466,6 @@ Vereinigtes Königreich
 2003
 20. März
 2001
-29. März
-2004 B
 15. Oktober
 2003
 29. April
@@ -1471,6 +1479,8 @@ Vereinigtes Königreich
 2002
 29. April
 2004
+29. März
+2004 B
 22. November 2006
 18. Juli
 2002 B
@@ -1479,20 +1489,25 @@ Vereinigtes Königreich
 20. November 2003 B
 16. November 2000
 8. November 2004 B
-9. November 2005 B
-7. Juli
-2000 B
-5. September 2003
-29. April
-2004
+4. Februar
+2008
 
+4. November 2003
+15. Februar
+2005
+14. Mai
+2005
 29. Januar
 2005
 28. Juni
 2004
 26. Februar
 2007
+29. Februar
+2008
 30. Dezember 2005
+16. März
+2008
 4. Juli
 2004
 4. November 2003
@@ -1521,8 +1536,6 @@ Vereinigtes Königreich
 2006
 4. November 2003
 4. November 2003
-28. Mai
-2004
 14. Dezember 2003
 28. Juni
 2004
@@ -1531,6 +1544,8 @@ Vereinigtes Königreich
 4. November 2003
 4. November 2003
 28. Juni
+2004
+28. Mai
 2004
 21. Januar
 2007
@@ -1541,13 +1556,8 @@ Vereinigtes Königreich
 4. November 2003
 7. Januar
 2005
-8. Januar
-2006
-4. November 2003
-4. November 2003
-28. Juni
-2004
-
+4. April
+2008
 23
 
 0.748.411
@@ -1561,10 +1571,26 @@ Beitritt (B)
 
 Inkrafttreten
 
+Vanuatu
+Vereinigte Arabische Emirate
+Vereinigte Staaten*
+Vereinigtes Königreich
 Zypern
 
+9. November 2005 B
+7. Juli
+2000 B
+5. September 2003
+29. April
+2004
 20. November 2002 B
 
+8. Januar
+2006
+4. November 2003
+4. November 2003
+28. Juni
+2004
 4. November 2003
 
 *
