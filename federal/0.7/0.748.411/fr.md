@@ -4,8 +4,8 @@ sr: "0.748.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/566"
 title: "Convention du 28 mai 1999 pour l'unification de certaines règles relatives au transport aérien international"
 lang: "fr"
-version: "2007-10-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20071002/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20071002-fr-pdf-a.pdf"
+version: "2008-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20080306/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20080306-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 17 décembre 20041
 Instrument de ratification déposé par la Suisse le 7 juillet 2005
 Entrée en vigueur pour la Suisse le 5 septembre 2005
 
-(Etat le 20 novembre 2007)
+(Etat le 4 avril 2008)
 
 Les Etats parties à la présente Convention,
 reconnaissant l’importante contribution de la Convention pour l’unification de
@@ -1193,7 +1193,7 @@ et aux Protocoles de Montréal.
 
 Aviation
 
-Champ d’application le 20 novembre 20077
+Champ d’application le 4 avril 20087
 Etats parties
 
 Ratification
@@ -1222,9 +1222,12 @@ Chypre
 Colombie
 Communauté européenne
 (CE/UE/CEE)*
+Corée (Sud)
+Croatie
 Cuba
 Danemarkb
 Egypte
+El Salvador
 Emirats arabes unis
 Equateur
 Espagne*
@@ -1236,9 +1239,6 @@ Gambie
 Grèce
 Hongrie
 Iles Cook
-Irlande
-Islande
-Italie
 
 22 novembre
 20 octobre
@@ -1329,9 +1329,12 @@ Italie
 2003
 
 29 avril
+30 octobre
+23 janvier
 14 octobre
 29 avril
 24 février
+7 novembre
 7 juillet
 27 juin
 29 avril
@@ -1343,14 +1346,14 @@ Italie
 22 juillet
 8 novembre
 22 mai
-29 avril
-17 juin
-29 avril
 
 2004
+2007 A
+2008 A
 2005
 2004
 2005 A
+2007 A
 2000 A
 2006 A
 2004
@@ -1362,14 +1365,14 @@ Italie
 2002
 2004 A
 2007 A
-2004
-2004
-2004
 
 28 juin
+29 décembre
+23 mars
 13 décembre
 28 juin
 25 avril
+6 janvier
 4 novembre
 26 août
 28 juin
@@ -1381,14 +1384,14 @@ Italie
 4 novembre
 7 janvier
 21 juillet
-28 juin
-16 août
-28 juin
 
 2004
+2007
+2008
 2005
 2004
 2005
+2008
 2003
 2006
 2004
@@ -1400,9 +1403,6 @@ Italie
 2003
 2005
 2007
-2004
-2004
-2004
 
 7
 
@@ -1411,7 +1411,7 @@ Italie
 Entrée en vigueur
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 Unification de certaines règles relatives au transport aérien international - Conv.
 
@@ -1420,6 +1420,9 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Irlande
+Islande
+Italie
 Japon*
 Jordanie
 Kenya
@@ -1430,7 +1433,9 @@ Lituanie*
 Luxembourg*
 Macédoine
 Madagascar
+Malaisie*
 Maldives
+Mali
 Malte
 Mexique
 Monaco
@@ -1461,6 +1466,9 @@ Suède
 Suisse
 Syrie
 
+29 avril
+17 juin
+29 avril
 20 juin
 12 avril
 7 janvier
@@ -1471,7 +1479,9 @@ Syrie
 29 avril
 15 mai
 28 décembre
+31 décembre
 31 octobre
+16 janvier
 5 mai
 20 novembre
 18 août
@@ -1506,6 +1516,9 @@ Syrie
 
 Entrée en vigueur
 
+2004
+2004
+2004
 2000 A
 2002
 2002
@@ -1516,7 +1529,9 @@ Entrée en vigueur
 2004
 2000 A
 2006
+2007 A
 2005 A
+2008 A
 2004
 2000
 2004
@@ -1547,6 +1562,9 @@ Entrée en vigueur
 2005
 2002 A
 
+28 juin
+16 août
+28 juin
 4 novembre
 4 novembre
 4 novembre
@@ -1557,7 +1575,9 @@ Entrée en vigueur
 28 juin
 4 novembre
 26 février
+29 février
 30 décembre
+16 mars
 4 juillet
 4 novembre
 17 octobre
@@ -1588,6 +1608,9 @@ Entrée en vigueur
 5 septembre
 4 novembre
 
+2004
+2004
+2004
 2003
 2003
 2003
@@ -1598,7 +1621,9 @@ Entrée en vigueur
 2004
 2003
 2007
+2008
 2005
+2008
 2004
 2003
 2004
@@ -1628,7 +1653,6 @@ Entrée en vigueur
 2004
 2005
 2003
-
 23
 
 0.748.411
@@ -1642,10 +1666,12 @@ Adhésion (A)
 
 Tanzanie
 Tonga
+Uruguay
 Vanuatu
 
 11 février
 20 novembre
+4 février
 9 novembre
 
 *
@@ -1659,14 +1685,17 @@ Entrée en vigueur
 
 2003 A
 2003 A
+2008
 2005 A
 
 4 novembre
 19 janvier
+4 avril
 8 janvier
 
 2003
 2004
+2008
 2006
 
 Réserves et déclarations.

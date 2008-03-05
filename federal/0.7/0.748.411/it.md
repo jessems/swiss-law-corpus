@@ -4,8 +4,8 @@ sr: "0.748.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/566"
 title: "Convenzione del 28 maggio 1999 per l'unificazione di alcune norme sul trasporto aereo internazionale"
 lang: "it"
-version: "2007-10-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20071002/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20071002-it-pdf-a.pdf"
+version: "2008-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20080306/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20080306-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 17 dicembre 20042
 Ratificata tramite strumenti depositati dalla Svizzera il 7 luglio 2005
 Entrata in vigore per la Svizzera il 5 settembre 2005
 
-(Stato 20 novembre 2007)
+(Stato 4 aprile 2008)
 
 Gli Stati parte alla presente Convenzione,
 riconoscendo il significativo contributo che la Convenzione per l’unificazione di
@@ -1177,7 +1177,7 @@ Unificazione d'alcune norme sul trasporto aereo internazionale – Conv.
 
 0.748.411
 
-Campo d'applicazione il 20 novembre 20078
+Campo d’applicazione il 4 aprile 20088
 Stati partecipanti
 
 Ratifica
@@ -1204,11 +1204,14 @@ Macao
 Cipro
 Colombia
 Comunità europea (CE/UE/CEE)*
+Corea (Sud)
+Croazia
 Cuba
 Danimarcab
 Dominicana, Repubblica
 Ecuador
 Egitto
+El Salvador
 Emirati Arabi Uniti
 Estonia
 Finlandia*
@@ -1218,8 +1221,6 @@ Germania*
 Giappone*
 Giordania
 Grecia
-Irlanda
-Islanda
 
 20 ottobre
 15 ottobre
@@ -1242,11 +1243,14 @@ Islanda
 20 novembre
 28 marzo
 29 aprile
+30 ottobre
+23 gennaio
 14 ottobre
 29 aprile
 21 settembre
 27 giugno
 24 febbraio
+7 novembre
 7 luglio
 10 aprile
 29 aprile
@@ -1256,8 +1260,6 @@ Islanda
 20 giugno
 12 aprile
 22 luglio
-29 aprile
-17 giugno
 
 8
 
@@ -1284,11 +1286,14 @@ Entrata in vigore
 2002 A
 2003
 2004
+2007 A
+2008 A
 2005
 2004
 2007
 2006 A
 2005 A
+2007 A
 2000 A
 2003
 2004
@@ -1298,8 +1303,6 @@ Entrata in vigore
 2000 A
 2002
 2002
-2004
-2004
 
 19 dicembre
 14 dicembre
@@ -1322,11 +1325,14 @@ Entrata in vigore
 4 novembre
 4 novembre
 28 giugno
+29 dicembre
+23 marzo
 13 dicembre
 28 giugno
 20 novembre
 26 agosto
 25 aprile
+6 gennaio
 4 novembre
 4 novembre
 28 giugno
@@ -1336,8 +1342,6 @@ Entrata in vigore
 4 novembre
 4 novembre
 4 novembre
-28 giugno
-16 agosto
 
 2004
 2003
@@ -1360,11 +1364,14 @@ Entrata in vigore
 2003
 2003
 2004
+2007
+2008
 2005
 2004
 2007
 2006
 2005
+2008
 2003
 2003
 2004
@@ -1374,11 +1381,9 @@ Entrata in vigore
 2003
 2003
 2003
-2004
-2004
 
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/trattati).
 
 21
 
@@ -1391,6 +1396,8 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Irlanda
+Islanda
 Isole Cook
 Italia
 Kenya
@@ -1401,7 +1408,9 @@ Lituania*
 Lussemburgo*
 Macedonia
 Madagascar
+Malaysia*
 Maldive
+Mali
 Malta
 Messico
 Monaco
@@ -1430,10 +1439,9 @@ Slovenia
 Spagna*
 Stati Uniti*
 Sudafrica
-Svezia
-Svizzera
-Tanzania
 
+29 aprile
+17 giugno
 22 maggio
 29 aprile
 7 gennaio
@@ -1444,7 +1452,9 @@ Tanzania
 29 aprile
 15 maggio
 28 dicembre
+31 dicembre
 31 ottobre
+16 gennaio
 5 maggio
 20 novembre
 18 agosto
@@ -1473,14 +1483,13 @@ Tanzania
 29 aprile
 5 settembre
 22 novembre
-29 aprile
-7 luglio
-11 febbraio
 
 22
 
 Entrata in vigore
 
+2004
+2004
 2007 A
 2004
 2002
@@ -1491,7 +1500,9 @@ Entrata in vigore
 2004
 2000 A
 2006
+2007 A
 2005 A
+2008 A
 2004
 2000
 2004
@@ -1520,10 +1531,9 @@ Entrata in vigore
 2004
 2003
 2006
-2004
-2005
-2003 A
 
+28 giugno
+16 agosto
 21 luglio
 28 giugno
 4 novembre
@@ -1534,7 +1544,9 @@ Entrata in vigore
 28 giugno
 4 novembre
 26 febbraio
+29 febbraio
 30 dicembre
+16 marzo
 4 luglio
 4 novembre
 17 ottobre
@@ -1563,10 +1575,9 @@ Entrata in vigore
 28 giugno
 4 novembre
 21 gennaio
-28 giugno
-5 settembre
-4 novembre
 
+2004
+2004
 2007
 2004
 2003
@@ -1577,7 +1588,9 @@ Entrata in vigore
 2004
 2003
 2007
+2008
 2005
+2008
 2004
 2003
 2004
@@ -1606,11 +1619,6 @@ Entrata in vigore
 2004
 2003
 2007
-2004
-2005
-2003
-
-0.748.411
 
 Unificazione d'alcune norme sul trasporto aereo internazionale – Conv.
 
@@ -1619,12 +1627,20 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Svezia
+Svizzera
+Tanzania
 Tonga
 Ungheria
+Uruguay
 Vanuatu
 
+29 aprile
+7 luglio
+11 febbraio
 20 novembre
 8 novembre
+4 febbraio
 9 novembre
 
 *
@@ -1632,27 +1648,41 @@ Vanuatu
 a
 b
 
+0.748.411
+
 Entrata in vigore
 
+2004
+2005
+2003 A
 2003 A
 2004 A
+2008
 2005 A
 
+28 giugno
+5 settembre
+4 novembre
 19 gennaio
 7 gennaio
+4 aprile
 8 gennaio
 
 2004
 2005
+2003
+2004
+2005
+2008
 2006
 
 Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo in inglese può essere
+Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo in inglese può essere
 consultato sul sito Internet dell’Organizzazione dell’aviazione civile internazionale:
 http://www.icao.int/icao/fr/leb/treaty_f.htm oppure ottenuto presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
 La Conv. non vale per la Regione amministrativa speciale (RAS) Hong Kong.
-La Conv. non vale per le Isole Féroé.
+La Conv. non vale per le Isole Faeröer.
 
 23
 
