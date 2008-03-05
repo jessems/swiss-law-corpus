@@ -4,8 +4,8 @@ sr: "131.223"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/1135_fga"
 title: "Verfassung des Kantons Schaffhausen, vom 17. Juni 2002"
 lang: "de"
-version: "2005-10-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/1135_fga/20051006/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-1135_fga-20051006-de-pdf-a.pdf"
+version: "2008-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/1135_fga/20080306/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-1135_fga-20080306-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ des Kantons Schaffhausen
 
 131.223
 
-vom 17. Juni 20021 (Stand am 18. Oktober 2005)
+vom 17. Juni 20021 (Stand am 6. März 2008)
 
 In Verantwortung vor Gott für Mensch und Natur gibt sich das Volk des Kantons
 Schaffhausen folgende Verfassung:
@@ -722,12 +722,13 @@ können auch nicht im Kantonsrat Einsitz nehmen.
 3 Das Gesetz kann für einzelne Behörden weitere Unvereinbarkeiten
 
 festlegen.
-Art. 43
+Art. 432
 Persönliche
 Unvereinbarkeit
 
-Der gleichen Behörde dürfen mit Ausnahme des Kantonsrates,
-der Gemeindeparlamente und des Verfassungsrates nicht gleichzeitig angehören: Ehepaare, Konkubinatspaare, Eltern und Kinder, Geschwister.
+Der gleichen Behörde dürfen mit Ausnahme des Kantonsrates, der
+Gemeindeparlamente und des Verfassungsrates nicht gleichzeitig
+angehören: Ehepaare, Paare in eingetragener Partnerschaft, Konkubinatspaare, Eltern und Kinder, Geschwister.
 Art. 44
 
 Verpflichtung
@@ -760,7 +761,12 @@ Dienstverhältnis
 der Arbeitnehmerinnen und Arbeitnehmer des Kantons.
 2 Mitglieder des Regierungsrates und der vom Kantonsrat gewählten
 
-Behörden können bei offenkundiger Amtsunfähigkeit von zwei Dritteln der anwesenden Mitglieder des Kantonsrates ihres Amtes enthoben werden.
+Behörden können bei offenkundiger Amtsunfähigkeit von zwei Drit-
+
+2
+
+Angenommen in der Volksabstimmung vom 24. Sept. 2006. Gewährleistungsbeschluss
+vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 5, 2007 7663).
 
 11
 
@@ -768,6 +774,7 @@ Behörden können bei offenkundiger Amtsunfähigkeit von zwei Dritteln der anwes
 
 Kantonsverfassungen
 
+teln der anwesenden Mitglieder des Kantonsrates ihres Amtes enthoben werden.
 Art. 47
 Öffentlichkeit,
 Information
@@ -880,7 +887,7 @@ Zusammensetzung
 
 1 Der aus 60 Mitgliedern bestehende Kantonsrat übt unter Vorbehalt
 
-der Volksrechte die oberste Gewalt aus.2
+der Volksrechte die oberste Gewalt aus.3
 2 Er ist die gesetzgebende Behörde und übt die Oberaufsicht über die
 
 staatlichen Organe des Kantons aus.
@@ -894,7 +901,7 @@ Rechtsetzung
 
 kantonalen Gesetze.
 
-2
+3
 
 Angenommen in der Volksabstimmung vom 29. Aug. 2004. Gewährleistungsbeschluss
 vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 4 2891).
@@ -1349,14 +1356,16 @@ Gebiet des Zivil- und Strafrechts.
 2 Es entscheidet staats- und verwaltungsrechtliche Streitigkeiten nach
 
 Massgabe von Verfassung und Gesetzgebung sowie Zuständigkeitskonflikte zwischen Verwaltungs- und Rechtspflegebehörden.
-3 Es* ist Aufsichtsbehörde über alle Gerichte des Kantons und die
+3 Es
 
+ist Aufsichtsbehörde über alle Gerichte des Kantons und die
 weiteren Rechtspflegebehörden, welche das Gesetz seiner Aufsicht
-unterstellt.3
+unterstellt.4
+
 4 Soweit gesetzliche Vorschriften fehlen oder eine gesetzliche Ermäch-
 
 tigung besteht, erlässt das Obergericht die notwendigen Verordnungen
-zur Ausübung der richterlichen Tätigkeit.4
+zur Ausübung der richterlichen Tätigkeit.5
 
 5 Öffentliche Aufgaben
 5.1 Allgemeines
@@ -1368,9 +1377,8 @@ Grundsätze
 Bedürfnissen und am Wohlergehen aller.
 2 Der Kanton erfüllt eine Aufgabe nur
 
-*
-3
 4
+5
 
 20
 
@@ -1386,7 +1394,6 @@ c.
 
 wenn die Wahrung eines öffentlichen Interesses dies erfordert.
 
-D.h. das Obergericht
 Angenommen in der Volksabstimmung vom 29. Aug. 2004. Gewährleistungsbeschluss
 vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 4 2891).
 Angenommen in der Volksabstimmung vom 29. Aug. 2004. Gewährleistungsbeschluss
@@ -2189,6 +2196,7 @@ Opferhilfe 16
 31
 
 131.223
+Partnerschaft, eingetragene 43
 persönliche Freiheit 121a
 Petitionen
 – Petitionsrecht 19
@@ -2244,12 +2252,12 @@ Referendum
 – Finanzreferendum 32e, 331d
 Regierungsrat
 – Abberufung 261
-– Allgemeines 60-68
 
 32
 
 Kantonsverfassungen
 
+– Allgemeines 60-68
 – Amtsdauer 41
 – Amtsenthebung 462
 – Aufgabenübertragung 491, 70
@@ -2397,7 +2405,7 @@ Vollziehung
 Voranschlag
 – Beschluss Kantonsrat 56a
 – Verabschiedung Regierungsrat 662
-– Fakultatives Referendumg 331c
+– Fakultatives Referendum 331c
 Wählbarkeit 40
 Wahlen
 – durch den Kantonsrat
