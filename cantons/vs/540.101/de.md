@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "540.101"
 title: "Verordnung betreffend den Unterhalt, die Reinigung und die Kontrolle der Feuerungs- und Rauchabzugsanlagen"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/98386/de"
+version: "2008-03-07"
+source: "https://www.lexfind.ch/tolv/98388/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19280"
 format: "pdf"
 ---
@@ -16,6 +16,7 @@ Verordnung
 betreffend den Unterhalt, die Reinigung und die
 Kontrolle der Feuerungs- und Rauchabzugsanl agen
 vom 12. Dezember 2001
+______________________________________________________________
 
 Der Staatsrat des Kantons Wallis
 eingesehen den Artikel 57 Absatz 2 der Walliser Kantonsverfassung;
@@ -288,12 +289,9 @@ Konzession entziehen.
 2
 Er wird vorgängig vom KAF angehört.
 
-3. Abschnitt:
-
-Obligatorische offizielle Feuerungskontrolle von
+3. Abschnitt: Obligatorische offizielle Feuerungskontrolle von
 Anlagen, die mit Heizöl extra-leicht oder mit Gas
 betrieben werden
-
 Art. 16
 Vollzugsbehörde
 1
@@ -456,31 +454,60 @@ ermächtigte Spezialisten.
 2
 Die Reinigung von Feuerungs- und Rauchabzugsanlagen ist obligatorisch.
 Sie wird unter Kontrolle des Departements durch den offiziellen Kaminfegerdienst auf Kosten des Eigentümers durchgeführt.
-2. Kaminfegertarif
+2. Kaminfegertarif1
 1
 Für die im Rahmen des Kaminfegerdienstes durchgeführten Arbeiten wird
-der Preis pro Arbeitsminute auf 1.18 Franken festgelegt. Dieser Preis basiert
-auf dem Index vom Dezember 2004 mit einem Wert von 153.1 Punkten.
+der Preis pro Arbeitsminute auf 1.23 Franken festgelegt. Dieser Preis basiert
+auf dem Index vom Dezember 2007 mit einem Wert von 158.7 Punkten.
 2
 Folgende Entschädigungen gelten für die verschiedenen Massnahmen:
 Pos. Bezeichnung
 Minuten Franken
 1.1 Grundtaxe (einschliesslich der Überprüfung der
 15
-17.70
+18.45
 nichtbenutzten Kamine)
 2.1 Zuschläge für entlegene Gebäude
 3
-3.55
+3.70
 3.1 Kamine bis zu 3 Stockwerken
 12
-14.15
+14.75
 
 540.101
 - 10 3.2
 3.3
 3.4
 3.5
+4.1
+4.2
+4.3
+4.4
+5.1
+5.2
+5.3
+6.1
+6.2
+7.1
+7.2
+7.3
+7.4
+7.5
+7.6
+7.7
+8.1
+8.2
+8.3
+8.4
+9.1
+9.2
+9.3
+10.1
+10.2
+10.3
+10.4
+11.1
+12.1
 
 Kamine bis zu 5 Stockwerken
 16
@@ -511,70 +538,54 @@ Giltsteinöfen mit Rohren
 In Regie
 Kochherd mit Wärmeplatten 30dm²
 16
-7.1.1 Zuschlag pro 10dm²
+Zuschlag pro 10dm²
 4
-7.1.2 Zuschlag für Warmwasser- und Boilereinbauten
+Zuschlag für Warmwasser- und Boilereinbauten
 4
-7.1.3 Zuschlag für Bratöfen
+Zuschlag für Bratöfen
 4
 Lochherd mit 3 Kochlöchern (Als Kochlöcher gelten
 Bratofen, aushebbare und eingebaute Schiffe und 10
 Kochplatten)
-7.2.1 Zuschlag für jedes zusätzliche Loch
+Zuschlag für jedes zusätzliche Loch
 4
-7.2.2 Zuschlag für Warmwasser- und Boilereinbauten
+Zuschlag für Warmwasser- und Boilereinbauten
 4
 Kochherd mit Zentralheizung bis zu 20 kW bis zu 3 40
 Zügen
 
-18.90
-23.60
+19.70
+24.60
 
 Kochherd mit Zentralheizung ab 20.1 kW bis zu 3
 50
 Zügen
-8.3 Zuschlag für jeden weiteren Zug
+Zuschlag für jeden weiteren Zug
 4
-8.4 Zuschlag für Bratofen
+Zuschlag für Bratofen
 4
-9.1 Heizöfen, Sitzöfen, Tragöfen, Kachelöfen, Backöfen 10
+Heizöfen, Sitzöfen, Tragöfen, Kachelöfen, Backöfen 10
 und dergleichen Anlagen
-9.1.1 Zuschlag für jeden weiteren Zug (2 Züge unter
+Zuschlag für jeden weiteren Zug (2 Züge unter je 50
 4
-je 50 cm gelten als 1 Zug)
-9.1.2 Zuschlag für jeden weiteren Aufsatz
+cm gelten als 1 Zug)
+Zuschlag für jeden weiteren Aufsatz
 6
-10.1 Ölofen bis 10 kW
+Ölofen bis 10 kW
 20
-10.2 Ölofen ab 10.1 kW
+Ölofen ab 10.1 kW
 25
-10.3 Zuschlag für Zündung
+Zuschlag für Zündung
 5
-10.4 Zuschlag für Reinigung der Luftzufuhr
+Zuschlag für Reinigung der Luftzufuhr
 10
-11.1 Industrielle und gewerbliche Einrichtungen
+Industrielle und gewerbliche Einrichtungen
 In Regie
-12.1 Zuschlag für Arbeiten im Innern von
+Zuschlag für Arbeiten im Innern von
 50%
 Heizanlagen, erschwerte Arbeiten, Kontrolle
 
-59.00
-
-4.1
-4.2
-4.3
-4.4
-5.1
-5.2
-5.3
-6.1
-6.2
-7.1
-
-7.2
-
-8.1
-8.2
+61.50
 
 13.1 Gasfeuerungen
 14.1 Entschlackung mechanisch oder mit Brenner
@@ -585,34 +596,35 @@ In Regie
 In Regie
 In Regie
 
-41.30
-46.00
-50.75
-7.10
-11.80
+43.05
+47.95
+52.90
+7.40
+12.30
 
-18.90
-4.70
-4.70
-4.70
-11.80
-4.70
-4.70
-47.20
+19.70
+4.90
+4.90
+4.90
+12.30
+4.90
+4.90
+49.20
 
-4.70
-4.70
-11.80
-4.70
-7.10
-23.60
-29.50
-5.90
-11.80
+4.90
+4.90
+12.30
+4.90
+7.40
+24.60
+30.75
+6.15
+12.30
 
 540.101
 - 11 16.1 Reiseentschädigung (für Reinigungen ausserhalb
 pro km
+1.00
 der Reinigungsrunde)
 17.1 Reisezeit
 In Regie
@@ -621,8 +633,10 @@ In Regie
 befahrbaren Weges
 18.1 Arbeiten in Regie (pro Stunde)
 60
+73.80
 18.2 Arbeiten in Regie (pro Minute)
 1
+1.23
 19.1 Zuschlag für Arbeiten von 18 h – 20 h und 6 h – 7 h
 25%
 19.2 Zuschlag für Samstagsarbeiten und Nachtzuschlag 50%
@@ -632,86 +646,80 @@ befahrbaren Weges
 40.00 Zentralheizungen inklusive Kamin und Verbindungswege bis zu 3m. Nennleistung in kW
 40.01 bis zu 30 kW
 50
+61.50
 40.02 von 30.1-40 kW
 60
+73.80
 40.03 von 40.1-50 kW
 65
+79.95
 40.04 von 50.1-60 kW
 70
+86.10
 40.05 von 60.1-70 kW
 75
+92.25
 40.06 von 70.1-80 kW
 80
+98.40
 40.07 von 80.1-90 kW
 85
+104.55
 40.08 von 90.1-100 kW
 90
+110.70
 40.09 von 100.1-150 kW
 110
+135.30
 40.10 von 150.1-200 kW
 125
+153.75
 50.01 von 200.1-250 kW
 140
+172.20
 50.02 von 250.1-300 kW
 155
+190.65
 50.03 von 300.1-350 kW
 170
+209.10
 50.04 von 350.1-400 kW
 180
+221.40
 50.05 von 400.1-450 kW
 190
+233.70
 50.06 von 450.1-500 kW
 200
+246.00
 50.07 von 500.1-600 kW
 210
+258.30
 50.08 von 600.1-700 kW
 220
+270.60
 50.09 von 700.1-800 kW
 230
+282.90
 50.10 von 800.1-900 kW
 240
+295.20
 60.01 von 900.1-1000 kW
 250
+307.50
 60.02 Für Einrichtungen über 1000 kW
-60.03 Zuschlag für Einbauten und Verbrennungshilfen
-
-1.00
-
-70.80
-1.18
-
-59.00
-70.80
-76.70
-82.60
-88.50
-94.40
-100.30
-106.20
-129.80
-147.50
-165.20
-182.90
-200.60
-212.40
-224.20
-236.00
-247.80
-259.60
-271.40
-283.20
-295.00
-
 In Regie
-10% des Preises für
+60.03 Zuschlag für Einbauten und Verbrennungshilfen 10% des Preises für
 die Heizungsanlage
-
 70.01 Alkalische Reinigung mit Abwasserentsorgung 50% des Preises für
-unter Vorbehalt der Zustimmung des
-die Heizungsanlage
-Kunden, maximal
+unter Vorbehalt der Zustimmung des Kunden, die Heizungsanlage
+maximal
 70.02 Entsorgungsgebühren für den Russ auf eine
-gem. Gemeindegegeordnete Schuttablage
-bühren
+geordnete Schuttablage
 70.03 Kehrichtsackgebühr
+1
+
+Änderung vom 7. März 2008
+
+gem. Gemeindegebühren
 gem. Gemeindegebühren

@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "540.101"
 title: "Verordnung betreffend den Unterhalt, die Reinigung und die Kontrolle der Feuerungs- und Rauchabzugsanlagen"
 lang: "fr"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/98386/fr"
+version: "2008-03-07"
+source: "https://www.lexfind.ch/tolv/98388/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19280"
 format: "pdf"
 ---
@@ -16,6 +16,7 @@ Ordonnance
 concernant l'entretien, le nettoyage et le contrôle
 des installations recevant du feu ou des fumées
 du 12 décembre 2001
+______________________________________________________________
 
 Le Conseil d'Etat du canton du Valais
 vu l’article 57 alinéa 2 de la Constitution cantonale;
@@ -432,93 +433,87 @@ de chauffage, entretien effectué à ses frais par des spécialistes habilités.
 Le nettoyage des installations recevant du feu ou des fumées est obligatoire.
 Il est assuré aux frais du propriétaire par le service de ramonage officiel, sous
 le contrôle du département.
-2. Tarif de ramonage
+2. Tarif de ramonage1
 1
 Pour les travaux effectués dans le cadre du service de ramonage le prix de la
-minute de travail est fixé à 1,18 francs. L'indice de référence est celui de décembre 2004 soit de 153.1 points.
+minute de travail est fixé à 1,23 francs. L'indice de référence est celui de décembre 2007 soit de 158.7 points.
 2
 La rémunération des différentes interventions est la suivante:
 Pos. Libellés
 Minutes Francs
 1.1 Taxe de base (y compris la vérification des cheminées
 15
-17.70
+18.45
 non utilisées)
-2.1 Supplément pour bâtiment hors agglomération
+2.1 Supplément pour chalet de vacances et bâtiment hors
 3
-3.55
+3.70
+agglomération
 3.1 Cheminées jusqu'à 3 niveaux
 12
-14.15
+14.75
 3.2 Cheminées jusqu'à 5 niveaux
 16
-18.90
+19.70
 3.3 Cheminées de plus de 5 niveaux
 20
-23.60
-3.4 Cheminées industrielles ou centrale de chauffage
+24.60
+3.4 Cheminées industrielles ou centrale de chauffe
 En régie
 3.5 Cheminées pénétrables (Gd. Section avec
 En régie
 manteau, borne)
 4.1 Cheminées de salon jusqu'à 3 niveaux avec foyer et
 35
-41.30
+43.05
 hotte simple
 4.2 Cheminées de salon jusqu'à 5 niveaux avec foyer et
 39
-46.00
+47.95
 hotte simple
 4.3 Cheminées de salon de plus de 5 niveaux avec foyer
 43
-50.75
+52.90
 et hotte simple
 4.4 Cheminées de salon avec récupérateur
 En régie
 5.1 Tuyaux de raccordement de 3 à 5m de longueur
 6
-7.10
+7.40
 5.2 Tuyaux de raccordement de 5 à 8m de longueur
 10
-11.80
+12.30
 5.3 Tuyaux de raccordement de 15m et plus
-En régie
-6.1 Fourneaux cheminée à bois avec tuyaux
-En régie
-6.2 Fourneaux pierre-olaire avec tuyaux
 En régie
 
 540.101
-- 10 7.1
-
-Cuisinière à plaque chauffante 30 dm2
-7.1.1 Majoration par tranche de 10 dm2
-7.1.2 Majoration pour chauffe-eau et bouilleur intégré
-7.1.3 Majoration pour four à rôtir
-
-16
-4
-
-18.90
-4.70
-
-4
-
-4.70
-
-4
-
-4.70
-
+- 10 6.1
+6.2
+7.1
 7.2
+7.3
+7.4
+7.5
 
-Cuisinière à trous avec 3 trous de cuisson (Sont
-considérés comme trous de cuisson, le four, le bainmarie amovible ou fixe et les plaques de cuisson)
-10
-7.2.1 Majoration pour chaque trou supplémentaire
+Fourneaux cheminée à bois avec tuyaux
+En régie
+Fourneaux pierre-olaire avec tuyaux
+En régie
+Cuisinière à plaque chauffante 30 dm2
+16
+Majoration par tranche de 10 dm2
 4
-7.2.2 Majoration pour chauffe-eau et bouilleur inté4
-grés
+Majoration pour chauffe-eau et bouilleur intégré
+4
+Majoration pour four à rôtir
+4
+Cuisinière à trous avec 3 trous de cuisson (Sont
+considérés comme trous de cuisson, le four, le bain10
+marie amovible ou fixe et les plaques de cuisson)
+7.6 Majoration pour chaque trou supplémentaire
+4
+7.7 Majoration pour chauffe-eau et bouilleur intégrés
+4
 8.1 Cuisinière à chauffage central jusqu'à 20 kW jusqu'à 3
 40
 carneaux
@@ -531,10 +526,10 @@ carneaux
 4
 9.1 Fourneaux, à banc, portatifs, en faïence, fours et ins10
 tallations similaires
-9.1.1 Majoration par carneaux supplémentaires
+9.2 Majoration par carneaux supplémentaires (2 carneaux
 4
-(2 carneaux de moins de 50 cm chacun représentent 1 carneaux)
-9.1.2 Majoration par chapiteau supplémentaire
+de moins de 50 cm chacun représentent 1 carneaux)
+9.3 Majoration par chapiteau supplémentaire
 6
 10.1 Fourneaux à mazout jusqu'à 10 kW
 20
@@ -554,7 +549,7 @@ En régie
 En régie
 15.1 Contrôle de conformité des installations neuves avant En régie
 leur mise en service
-16.1 Indemnité de déplacement (pour interve ntion
+16.1 Indemnité de déplacement (pour intervention
 le km
 hors tournées)
 17.1 Temps de déplacement
@@ -570,32 +565,37 @@ de route carrossable
 25%
 19.2 Majoration pour travaux le samedi et de nuit
 50%
-20 h 00-6 h 00)
+(20 h 00-6 h 00)
 19.3 Majoration pour travaux le dimanche
 100%
 
-11.80
-4.70
-4.70
-47.20
-59.00
-4.70
-4.70
-11.80
-4.70
-7.10
-23.60
-29.50
-5.90
-11.80
+19.70
+4.90
+4.90
+4.90
+12.30
+4.90
+4.90
+49.20
+61.50
+4.90
+4.90
+12.30
+4.90
+7.40
+24.60
+30.75
+6.15
+12.30
 
 1.00
 
-70.80
-1.18
+73.80
+1.23
 
 540.101
-- 11 40.00 Chauffages centraux avec cheminée et tuyaux jusqu'à 3 m inclus. Puissance nominale en kW
+- 11 40.00 Chauffages centraux avec cheminée et tuyaux jusqu'à
+3 m inclus. Puissance nominale en kW
 40.01 jusqu'à 30 kW
 40.02 de 30.1-40 kW
 40.03 de 40.1-50 kW
@@ -624,51 +624,52 @@ sous réserve de l'accord préalable du client,
 au maximum
 70.02 Taxes d'évacuation des suies en décharges contrôlées
 70.03 Taxes de sacs à poubelles
+1
+
+Modification du 7 mars 2008
 
 50
+61.50
 60
+73.80
 65
+79.95
 70
+86.10
 75
+92.25
 80
+98.40
 85
+104.55
 90
+110.70
 110
+135.30
 125
+153.75
 140
+172.20
 155
+190.65
 170
+209.10
 180
+221.40
 190
+233.70
 200
+246.00
 210
+258.30
 220
+270.60
 230
+282.90
 240
+295.20
 250
-
-59.00
-70.80
-76.70
-82.60
-88.50
-94.40
-100.30
-106.20
-129.80
-147.50
-165.20
-182.90
-200.60
-212.40
-224.20
-236.00
-247.80
-259.60
-271.40
-283.20
-295.00
-
+307.50
 En régie
 10% du prix de
 la chaudière
