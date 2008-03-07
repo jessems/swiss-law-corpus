@@ -3,62 +3,94 @@ jurisdiction: "ZG"
 number: "131.7"
 title: "Richtlinien für die Ausgestaltung der amtlichen Abstimmungserläuterungen"
 lang: "de"
-version: "2000-09-02"
-source: "https://www.lexfind.ch/tolv/112326/de"
+version: "2008-03-08"
+source: "https://bgs.zg.ch/api/de/texts_of_law/131.7/versions/731/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20828"
-format: "pdf"
+format: "lexwork"
 ---
 
 131.7
 
-Richtlinien für die Ausgestaltung
-von amtlichen Abstimmungserläuterungen
-vom 28. August 20001)
+Richtlinien für die Ausgestaltung der amtlichen Abstimmungserläuterungen
+
+Vom 26. Februar 2008 (Stand 8. März 2008)
+
 Der Regierungsrat des Kantons Zug,
-gestützt auf § 47 Abs. 1 Bst. d der Kantonsverfassung2) sowie in Vollziehung
-von § 100 des Gesetzes über die Wahlen und Abstimmungen vom
-23. Januar 19693),
+
+in Vollziehung von §§ 25 und 72 des Gesetzes über die Wahlen und Abstimmungen vom 28. September 2006[^1],
+
 beschliesst:
-1. Kantonsratsvorlagen, die der Volksabstimmung unterliegen, werden mit
-einem kurzen, sachlichen erläuternden Bericht des Regierungsrates versehen.
-2. Die fachlich zuständige Direktion entwirft den erläuternden Bericht und
-unterbreitet ihn dem Regierungsrat zur Beschlussfassung.
-3. Der erläuternde Bericht enthält in der Regel:
-a) einen kurzen Überblick über die Abstimmungsvorlage («Das Wichtigste in Kürze»);
-b) die eigentliche Erläuterung der Abstimmungsvorlage;
-c) das Ergebnis der Verhandlungen im Kantonsrat, darin eingeschlossen
-die Argumente wesentlicher Minderheiten;
-d) das Ergebnis der Schlussabstimmung im Kantonsrat;
-e) die Abstimmungsempfehlungen des Kantonsrates und des Regierungsrates;
-f) die Abstimmungsvorlage, so wie sie vom Kantonsrat verabschiedet
-worden ist;
-g) bei Teilrevisionen von Rechtserlassen, eine synoptische Darstellung
-von geltendem und neuem Recht.
-GS 26, 705
-BGS 111.1
-3)
-BGS 131.1
-1)
-2)
 
-1
-2. A. – 1. 1. 2007 – 0
+###### § 1 Materielle Grundsätze
 
-131.7
-4. Bei Volksabstimmungen über Initiativen und über Referenden werden die
-Argumente der Urheberkomitees kurz dargestellt.
-5. Die fachlich zuständige Direktion lädt die Urheberkomitees rechtzeitig
-zur Stellungnahme ein.
-6. Der Regierungsrat übernimmt die Argumente der Urheberkomitees in der
-Regel unverändert in seinen erläuternden Bericht. Er kann ehrverletzende,
-offensichtlich wahrheitswidrige oder bezüglich Umfang nicht den Vorgaben entsprechende Darstellungen ändern oder zurückweisen.
-7. Betrifft der Abstimmungsgegenstand ein Rechtsgebiet, das in die fachliche Zuständigkeit der Gerichte fällt, können anstelle des Regierungsrates das Obergericht oder das Verwaltungsgericht den erläuternden Bericht
-verfassen.
-8. Betrifft der Abstimmungsgegenstand ein Gebiet, das in die ausschliessliche fachliche Zuständigkeit des Kantonsrates fällt, bleibt die Zuständigkeit kantonsrätlicher Kommissionen vorbehalten.
-9. Diese Richtlinien sind im Amtsblatt zu veröffentlichen und in die Amtliche Gesetzessammlung aufzunehmen. Sie treten am Tag nach der Veröffentlichung im Amtsblatt in Kraft1).
+<sup>1</sup> Kantonsratsvorlagen, die der Volksabstimmung unterliegen, werden mit einer kurzen, sachlichen Abstimmungserläuterung des Regierungsrates versehen.
 
-1)
+<sup>2</sup> Die fachlich zuständige Direktion entwirft den erläuternden Bericht und unterbreitet ihn dem Regierungsrat zur Beschlussfassung.
 
-2
+<sup>3</sup> Der erläuternde Bericht enthält in der Regel:
 
-Inkrafttreten am 2. September 2000
+- a) einen kurzen Überblick über die Abstimmungsvorlage («In Kürze»);
+- b) die eigentliche Erläuterung der Abstimmungsvorlage;
+- c) das Ergebnis der Verhandlungen im Kantonsrat, darin eingeschlossen die Argumente wesentlicher Minderheiten;
+- d) das Ergebnis der Schlussabstimmung im Kantonsrat;
+- e) die Abstimmungsempfehlungen des Kantonsrates und des Regierungsrates;
+- f) die Abstimmungsvorlage, so wie sie vom Kantonsrat verabschiedet worden ist;
+- g) bei Teilrevisionen von Rechtserlassen, eine synoptische Darstellung von geltendem und neuem Recht.
+
+<sup>4</sup> Bei Volksabstimmungen über Initiativen und über Referenden gelten folgende Grundsätze:
+
+- a) Die Argumente der Urheberkomitees werden kurz dargestellt.
+- b) Die fachlich zuständige Direktion lädt die Urheberkomitees rechtzeitig zur Stellungnahme ein.
+- c) Der Regierungsrat übernimmt die Argumente der Urheberkomitees in der Regel unverändert in seinen erläuternden Bericht. Er kann ehrverletzende, offensichtlich wahrheitswidrige oder bezüglich Umfang nicht den Vorgaben entsprechende Darstellungen ändern oder zurückweisen.
+
+<sup>5</sup> Betrifft der Abstimmungsgegenstand ein Rechtsgebiet, das in die fachliche Zuständigkeit der Gerichte fällt, können anstelle des Regierungsrates das Obergericht oder das Verwaltungsgericht die Abstimmungserläuterung verfassen.
+
+<sup>6</sup> Betrifft der Abstimmungsgegenstand ein Gebiet, das in die ausschliessliche fachliche Zuständigkeit des Kantonsrates fällt, bleibt die Zuständigkeit kantonsrätlicher Kommissionen vorbehalten.
+
+###### § 2 Formelle Grundsätze
+
+<sup>1</sup> Die Abstimmungserläuterung ist ein wichtiges Kommunikationsmittel und eine Visitenkarte für den Kanton. Deshalb werden die nötigen Ressourcen eingesetzt.
+
+<sup>2</sup> Sie ist formal, strukturell und visuell als einheitliches Produkt erkennbar.
+
+<sup>3</sup> Sie präsentiert den Inhalt sowohl textlich als auch visuell überzeugend.
+
+<sup>4</sup> Sie ist in der Regel vierfarbig und sieht das Format A5 vor.
+
+<sup>5</sup> Die eigentliche Abstimmungserläuterung umfasst in der Regel – inklusive Umschlagseiten und Fotos – 12 bis 16 Seiten. Je nach Vorlage kommt der Gesetzes- oder Initiativtext hinzu. Die Druckvorlage des Gesetzestextes wird übernommen.
+
+<sup>6</sup> Auf der Frontseite wird visuell und textlich die Kernbotschaft vermittelt (Gegenstand und Haltung/Empfehlung des Kantonsrates und des Regierungsrates). S. 2 enthält das Inhaltsverzeichnis, S. 3 und eventuell S. 4 enthalten die wichtigsten Argumente, somit die wichtigsten Gründe für ein Ja oder für ein Nein des Kantonsrates und des Regierungsrates.
+
+<sup>7</sup> Das Corporate Design des Kantons wird bei der Gestaltung umgesetzt.
+
+<sup>8</sup> Das Verhältnis von Text zu Illustration (Bilder, Tabellen) beträgt maximal 2/3 zu 1/3.
+
+<sup>9</sup> Die Sprache und der Schreibstil sind einfach und verständlich. Für den definitiven Text erfolgt ein professionelles Korrektorat.
+
+<sup>10</sup> Die zuständige Direktion ist verantwortlich für die Realisierung der Abstimmungserläuterung. Die bzw. der Kommunikationsbeauftragte wird von Anfang an einbezogen. Sie bzw. er berät bei Konzeption, Text, Gestaltung und Produktionsprozess.
+
+<sup>11</sup> Sofern der Regierungsrat eine vom Kantonsrat abweichende Auffassung vertritt, heisst die Empfehlung: «Der Kantonsrat empfiehlt …».
+
+###### § 3 Schlussbestimmungen
+
+<sup>1</sup> Die Richtlinien für die Ausgestaltung von amtlichen Abstimmungserläuterungen vom 28. August 2000[^2] werden aufgehoben.
+
+<sup>2</sup> Diese Richtlinien werden im Amtsblatt veröffentlicht und in die Amtliche Gesetzessammlung aufgenommen. Sie treten am Tag nach der Veröffentlichung im Amtsblatt in Kraft[^3].
+
+GS 29, 675
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 26.02.2008 | 08.03.2008 | Erlass | Erstfassung | GS 29, 675 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 26.02.2008 | 08.03.2008 | Erstfassung | GS 29, 675 |
+
+[^1]: BGS 131.1
+[^2]: GS 26, 705
+[^3]: Inkrafttreten am 8. März 2008
