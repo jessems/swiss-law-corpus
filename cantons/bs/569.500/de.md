@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "569.500"
 title: "Plakatverordnung"
 lang: "de"
-version: "1997-02-06"
-source: "https://www.lexfind.ch/tolv/12673/de"
+version: "2008-03-09"
+source: "https://www.lexfind.ch/tolv/12675/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3141"
 format: "pdf"
 ---
@@ -21,9 +21,7 @@ I. Recht zum Anschlag
 § 1.5) Das Recht zum Anschlag oder zum sonstigen Anbringen von
 Anzeigen und Bildern auf öffentlichem Grund und Boden steht ausschliesslich der öffentlichen Verwaltung zu.
 2
-Das Baudepartement oder der Gemeinderat einer Landgemeinde
-kann dieses Recht nach den Vorschriften des Allmendgesetzes über die
-Verleihung von Benutzungsrechten ganz oder teilweise Privaten übertragen.
+Das Baudepartement oder der Gemeinderat der Einwohnergemeinde Bettingen oder Riehen kann dieses Recht nach den Vorschriften des Allmendgesetzes ganz oder teilweise Privaten übertragen.
 3
 Die Unternehmungen des öffentlichen Verkehrs können Plakate an
 ihren Bauten und Anlagen zulassen.
@@ -32,10 +30,10 @@ Alle qualifizierten Unternehmen müssen sich gleichberechtigt um
 die Konzession bewerben können.
 II. Anschlagstellen
 § 2. Die ständigen öffentlichen Anschlagstellen werden von der zur
-Konzessionserteilung zuständigen Behörde in dem für die Verleihung
-von Allmendbenutzungsrechten vorgesehenen Verfahren festgelegt.
-Hiebei ist auf die öffentlichen Interessen und auf die Bedürfnisse der
-Bevölkerung angemessen Rücksicht zu nehmen.6)
+Konzessionserteilung zuständigen Behörde in dem für die fragliche Benutzung von Allmend angewandten Verfahren festgelegt. Hiebei ist auf
+die öffentlichen Interessen, insbesondere auf die Verkehrssicherheit
+und das Stadtbild, und auf die Bedürfnisse der Bevölkerung angemessen Rücksicht zu nehmen. Zur Beurteilung der Eignung eines Ortes als
+Plakatstandort sind die zuständigen kantonalen Fachstellen beizuziehen.6)
 2
 Bestehende ständige öffentliche Anschlagstellen können beseitigt
 oder versetzt werden, sofern es das öffentliche Interesse erfordert. Bei
@@ -43,23 +41,22 @@ Beseitigungen ist womöglich eine Ersatzstelle zu schaffen.
 
 1)
 
-Titel, Ingress, §§ 3, 7, 8 samt Abschnittstitel IV und 9 samt Abschnittstitel V in
-der Fassung des RRB vom 28. 1. 1997 (wirksam seit 6. 2. 1997).
-2)
+Titel, Ingress sowie § 3 in der Fassung des RRB vom 28. 1. 1997 (wirksam seit
+6. 2. 1997).
 SG 724.100.
 3)
 SG 724.900.
 4)
 Ingress: Siehe Fussnote 1.
 5)
-§ 1: Abs. 2 in der Fassung des RRB vom 28. 1. 1997 (wirksam seit 6. 2. 1997);
-Abs. 3 und 4 beigefügt durch denselben RRB.
+§ 1: Abs. 2 in der Fassung des RRB vom 4. 3. 2008 (wirksam seit 9. 3. 2008);
+Abs. 3 und 4 beigefügt durch RRB vom 28. 1. 1997 (wirksam seit 6. 2. 1997).
 6)
-§ 2 Abs. 1 Satz 1 in der Fassung des RRB vom 28. 1. 1997 (wirksam seit 6. 2.
-1997).
+§ 2 Abs. 1 in der Fassung des RRB vom 4. 3. 2008 (wirksam seit 9. 3. 2008).
+2)
 
 1
-1. 10. 2001 59
+1. 5. 2008 79
 
 569.500
 
@@ -71,53 +68,18 @@ Verkehrssicherheit nicht beeinträchtigt wird und die Bauherrschaft zustimmt.
 Für vorübergehende Anlässe und vor Wahlen und Abstimmungen
 kann die zur Konzessionserteilung zuständige Behörde im Einvernehmen mit der Kantonspolizei weitere Plakatwände und Anschlagstellen
 bewilligen.
-III. Pflichten der Konzessionäre und behördliche Kontrolle
-§ 4. Dem Konzessionär (§ 1 Abs. 2) liegt die Pflicht ob, alle Plakataufträge gewissenhaft zu besorgen.
+III. Pflichten der Konzessionärin oder des Konzessionärs8)
+§ 4.9) Der Konzessionärin oder dem Konzessionär liegt die Pflicht ob,
+alle Plakataufträge gewissenhaft zu besorgen.
 2
-Der Konzessionär und seine Angestellten sind zur genauen Beobachtung aller durch das Gesetz, diese Verordnung und polizeiliche Vorschriften festgelegten Bestimmungen über das Anschlagswesen verpflichtet.
+Die Konzessionärin oder der Konzessionär ist zur genauen Beobachtung aller durch das Gesetz, diese Verordnung und polizeiliche Vorschriften festgelegten Bestimmungen über das Anschlagswesen verpflichtet.
 3
-Die Tarifansätze der Konzessionäre unterliegen der Genehmigung
-der zur Konzessionserteilung zuständigen Behörde.8)
-§ 5. Über die Zulässigkeit der Plakate, die im ganzen Kantonsgebiet
-oder nur im Stadtgebiet angeschlagen werden sollen, entscheidet das
-Polizei- und Militärdepartement. Erfolgt der Anschlag ausschliesslich
-in einer Landgemeinde, so ist zum Entscheid der Gemeinderat zuständig.
-2
-Für Plakate, die sich auf Gesundheitspflege beziehen, z. B. Anpreisung von Heilmitteln, Schönheitsmitteln, Kuren und dergleichen enthalten, oder Vorträge über medizinische Fragen (Naturheilmethoden
-und Hypnose inbegriffen) anzeigen, darf die Bewilligung nur mit Zustimmung des Gesundheitsamtes8a) erteilt werden.
-§ 6. Zur Ermöglichung der Kontrolle hat der Konzessionär der nach
-§5 Abs. 1 zum Entscheid zuständigen Behörde zwei Exemplare aller
-ihm von Privatpersonen zum Anschlag zugestellten Anzeigen und Bilder vorzulegen.
-§ 7.9) Unzulässig sind:
-a) Plakate mit rechts- oder sittenwidrigem Inhalt;
-b) Plakate, die die öffentliche Sicherheit und Ordnung gefährden
-können;
-c) die Plakatwerbung für alkoholische Getränke und Tabakwaren.
-
-7)
-
-§ 3: Siehe Fussnote 1.
-§ 4 Abs. 3 in der Fassung des RRB vom 28. 1. 1997 (wirksam seit 6. 2. 1997).
-§ 5: Umbenennung des «Gesundheitsamtes» in «Gesundheitsdienste» gemäss
-RRB vom 28. 11. 2000.
-9)
-§ 7: Siehe Fussnote 1.
-8)
-
-8a)
-
-2
-
-Plakatverordnung
-
-569.500
-
-IV. Konzessionsgebühr10)
-§ 8.10) Die Konzessionsgebühr wird im Rahmen der Gesetzgebung
-über die Allmendgebühren in den Ausschreibungsunterlagen oder
-nach den Angeboten der interessierten Unternehmen festgesetzt.
-V. Weitere Verpflichtungen11)
-§ 9.11) Das Baudepartement kann die Konzession mit der Verpflichtung verbinden, die öffentliche Plakatsammlung des Kantons zu führen
+Die Konzessionärin oder der Konzessionär ist verpflichtet, bei Hinweisen auf gemäss § 7 unzulässige Plakatinhalte die fraglichen Plakate
+der zuständigen Behörde vorab vorzulegen. Die Konzessionärin oder
+der Konzessionär sorgt für Betriebsabläufe, die eine Vorlage insbesondere von möglicherweise rassistischen oder Geschlechter diskriminierenden Plakatinhalten sicherstellen.
+4
+Die Tarifansätze der Konzessionärin oder des Konzessionärs unterliegen der Genehmigung der zur Konzessionserteilung zuständigen Behörde.
+§ 5.10) Das Baudepartement kann die Konzession mit der Verpflichtung verbinden, die öffentliche Plakatsammlung des Kantons zu führen
 und öffentlich zugänglich zu halten oder einen Kostenbeitrag daran zu
 leisten.
 2
@@ -131,11 +93,115 @@ Die Konzession kann weitere Bedingungen und Auflagen enthalten.
 5
 Die Bedingungen und Auflagen sind in den Ausschreibungsunterlagen bekanntzugeben.
 
+7)
+
+§ 3: Siehe Fussnote 1.
+Titel III. in der Fassung des RRB vom 4. 3. 2008 (wirksam seit 9. 3. 2008).
+§ 4 in der Fassung des RRB vom 4. 3. 2008 (wirksam seit 9. 3. 2008).
 10)
+§ 5 (bisher § 9, gemäss RRB vom 4. 3. 2008 nun § 5) in der Fassung des RRB
+vom 28. 1. 1997 (wirksam seit 6. 2. 1997).
+8)
+9)
+
+2
+
+Plakatverordnung
+
+569.500
+
+IV. Bewilligungsverfahren11)
+§ 6.12) Über die Zulässigkeit der Plakate, die im ganzen Kantonsgebiet oder nur im Stadtgebiet angeschlagen werden sollen, entscheidet
+das zuständige Amt im Baudepartement. Erfolgt der Anschlag ausschliesslich in der Einwohnergemeinde Bettingen bzw. Riehen, so ist
+zum Entscheid der Gemeinderat zuständig.
+§ 7.13) Unzulässig sind insbesondere:
+a) Plakate mit rassistischem Inhalt;
+b) Plakate mit Geschlechter diskriminierendem Inhalt;
+c) Plakate, welche die öffentliche Sicherheit und Ordnung, insbesondere die Verkehrssicherheit, gefährden können;
+d) Plakate, die für alkoholische Getränke und Tabakwaren werben;
+e) Plakate mit anderem rechts- oder sittenwidrigem Inhalt.
+2
+Plakatinhalte gelten insbesondere dann als rassistisch, wenn
+a) gezielt rassistische Ideologien verbreitet werden, indem beispielsweise Gruppen aufgrund körperlicher oder kultureller Eigenarten
+oder ethnischer, nationaler oder religiöser Zugehörigkeit hierarchisiert werden;
+b) zu Hass oder Diskriminierung gegenüber Menschen anderer
+Hautfarbe, Ethnie oder Religion aufgerufen wird;
+c) Werbung für rassistische Veranstaltungen oder Produkte mit
+rassistischem Inhalt gemacht wird;
+d) Menschen einer bestimmten Herkunft vom Produkt, für das geworben wird, ausgeschlossen werden.
+3
+Plakatinhalte gelten insbesondere dann als Geschlechter diskriminierend, wenn
+a) Frauen oder Männern stereotype Eigenschaften zugeschrieben
+werden und damit die Gleichwertigkeit der Geschlechter in Frage
+gestellt wird;
+b) Unterwerfung oder Ausbeutung dargestellt werden oder zu verstehen gegeben wird, dass Gewalt oder Dominanzgebaren tolerierbar seien;
+c) das Kindes- und Jugendalter nicht mit erhöhter Zurückhaltung
+respektiert wird;
+d) zwischen der das Geschlecht verkörpernden Person und dem Produkt kein natürlicher Zusammenhang besteht;
+e) die Person in rein dekorativer Funktion als Blickfang dargestellt
+wird;
+f) eine unangemessene Darstellung von Sexualität vorliegt.
+4
+Plakatinhalte gelten insbesondere dann als sittenwidrig, wenn sie
+Ekel erregen oder Gewalt verherrlichen.
+
 11)
 
-§ 8 samt neu eingefügter Abschnittstitel: Siehe Fussnote 1.
-§ 9 samt Abschnittstitel V (bisher IV): Siehe Fussnote 1.
+Titel IV. eingefügt durch RRB vom 4. 3. 2008 (wirksam seit 9. 3. 2008).
+§§ 6, 7, 8 und 9 in der Fassung des RRB vom 4. 3. 2008 (wirksam seit 9. 3. 2008).
+13)
+§ 7: Siehe Fussnote 12.
+12)
 
 3
-1. 10. 2001 59
+1. 5. 2008 79
+
+569.500
+
+Sonstige Gewerbe
+
+§ 8.14) Die für die Kontrolle der Plakatinhalte zuständige Behörde
+nimmt Rücksprache mit anderen Fachstellen. Insbesondere nimmt sie
+Rücksprache mit
+a) der Stelle «Integration Basel» bei Plakaten mit möglicherweise
+rassistischem Inhalt;
+b) dem Gleichstellungsbüro bei Plakaten mit möglicherweise Geschlechter diskriminierendem Inhalt;
+c) der Abteilung Verkehr der Polizei bei Plakaten mit möglicherweise die öffentliche Sicherheit und Ordnung, insbesondere die
+Verkehrssicherheit gefährdendem Inhalt;
+d) dem Bereich Gesundheitsschutz bei Plakaten mit möglicherweise
+der Gesetzgebung über Lebensmittel und Gebrauchsgegenstände
+widersprechendem Inhalt;
+e) dem Bereich Gesundheitsdienste bei Plakaten mit möglicherweise
+der Gesetzgebung über Heilmittel widersprechendem Inhalt.
+§ 9.15) Plakatinhalte, die im Sinne dieser Verordnung unzulässig sind,
+werden nicht bewilligt. Ein negativer Entscheid hat eine kurze Begründung zu enthalten und ist in Form einer anfechtbaren Verfügung zu erlassen. Das zuständige Amt kann in der Verfügung einem allfälligen
+Rekurs die aufschiebende Wirkung entziehen.
+2
+Die zuständige Behörde entscheidet in der Regel innert zweier voller
+Arbeitstage nach Vorlage eines Plakats durch die Konzessionärin oder
+den Konzessionär, bzw. durch die zuständige Privatperson. Ein Plakatinhalt gilt als bewilligt, wenn die zuständige Behörde nicht innerhalb
+von fünf vollen Arbeitstagen vom gleichen Zeitpunkt an gerechnet negativ entschieden hat.
+3
+Die für die Bewilligung zuständige Behörde kann die Entfernung bereits ausgehängter Plakate anordnen, die nicht zur Kontrolle vorgelegt
+worden sind und deren Inhalt gemäss § 7 der vorliegenden Verordnung
+unzulässig ist. Solche Plakate sind von der Konzessionärin oder dem
+Konzessionär, bzw. von der zuständigen Privatperson unverzüglich und
+auf eigene Kosten zu entfernen. Die Form der Verfügung richtet sich
+sinngemäss nach Abs. 1.
+V. Konzessionsgebühr16)
+§ 10.17) Die Konzessionsgebühr wird im Rahmen der Gesetzgebung
+über die Allmendgebühren in den Ausschreibungsunterlagen oder
+nach den Angeboten der interessierten Unternehmen festgesetzt.
+
+14)
+
+§ 8: Siehe Fussnote 12.
+§ 9: Siehe Fussnote 12.
+Titel V. eingefügt durch RRB vom 4. 3. 2008 (wirksam seit 9. 3. 2008).
+17)
+§ 10 (bisher § 8, gemäss RRB vom 4. 3. 2008 nun § 10) in der Fassung des RRB
+vom 28. 1. 1997 (wirksam seit 6. 2. 1997).
+15)
+16)
+
+4
