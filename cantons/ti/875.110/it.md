@@ -1,517 +1,499 @@
 ---
 jurisdiction: "TI"
 number: "875.110"
-title: "Regolamento di applicazione della legge sull’ integrazione sociale e professionale degli invalidi del 14 marzo 1979"
+title: "Regolamento della legge sull’integrazione sociale e professionale degli invalidi del 14 marzo 1979"
 lang: "it"
-version: "2002-03-15"
-source: "https://www.lexfind.ch/tolv/118955/it"
+version: "2008-03-11"
+source: "https://www.lexfind.ch/tolv/118977/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21564"
 format: "pdf"
 ---
 
 6.4.7.1.1
 Regolamento
-di applicazione della legge sull’ integrazione sociale
-e professionale degli invalidi del 14 marzo 1979
-(del 26 febbraio 1980)
+della legge sull’integrazione sociale e professionale degli invalidi
+del 14 marzo 1979
+(del 5 marzo 2008)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-richiamata la legge sull’ integrazione sociale e professionale degli invalidi del 14 marzo 1979;
-segnatamente l’ art. 21, capoverso 2 lett. a),
+viste:
+la legge sull’integrazione sociale e professionale degli invalidi del 14 marzo 1979 (legge),
+in particolare l’art. 21 cpv. 2 lett. a);
+la legge sui sussidi cantonali (Lsuss) del 22 giugno 1994;
+la legge concernente le competenze organizzative del Consiglio di Stato e dei suoi
+Dipartimenti del 25 giugno 1928 e il relativo regolamento;
 d e c r e t a :
-CAPITOLO I
-Norme generali
-Dipartimento competente
-1Il Dipartimento delle Opere Sociali 1) (in seguito: Dipartimento) è competente ad applicare la
+TITOLO I
+Competenze
+Dipartimento della sanità e della socialità
+1Il Dipartimento della sanità e della socialità (in seguito: Dipartimento) applica la
 Art. 1
-“Legge sull’ integrazione sociale e professionale degli invalidi” (in seguito: Legge), questo regolamento ed
-ogni altra disposizione esecutiva.
-2Il Dipartimento si vale, a tale scopo, del Servizio integrazione invalidi.
-Coordinazione
-Art. 2
-Il Dipartimento coordina gli interventi sul piano cantonale.
-Residenza
-Art. 3
-
-Possono beneficiare delle prestazioni della Legge gli invalidi residenti nel Cantone.
-CAPITOLO II
-Riconoscimento delle strutture
-
-Principio generale
-Art. 4
-Le strutture per invalidi devono essere integrate nel contesto sociale, culturale ed economico in
-cui operano ed essere organizzate in funzione dei bisogni degli ospiti che accolgono.
-Tipi di strutture
-Art. 5
-Sono considerate strutture per invalidi i centri d’ integrazione, i laboratori per l’ occupazione
-permanente (laboratori protetti e laboratori d’ occupazione), le case (“homes”) e gli appartamenti protetti
-(“foyers”) per invalidi come pure le relative strutture ad uso sociale e collettivo (detti in seguito: istituti).
-Riconoscimento
-a) condizioni
-1Gli istituti possono essere riconosciuti e sussidiati a condizione che rispondano ai requisiti
-Art. 6
-richiesti dall’ Assicurazione federale per l’ Invalidità (in seguito: AI) e che siano comunque compatibili con il
-programma cantonale degli interventi a favore degli invalidi adulti (in seguito: programma cantonale).
-2Il riconoscimento è conferito dal Dipartimento previo avviso della Commissione consultiva e
-rispettivamente degli organi federali dell’ AI.
-b) procedura
-1Per il riconoscimento degli istituti, deve essere presentata al Dipartimento preventiva domanda
-Art. 7
-con allegati:
-a) lo statuto o regolamento dell’ ente che assume l’ iniziativa;
-b) i bilanci patrimoniali ed il preventivo d’ esercizio;
-c) l’ indicazione dell’ ubicazione dell’ istituto;
-d)
-la relazione sulla funzione, la casistica, il programma di attività, le strutture logistiche ed educative
-previsti;
-e) il numero di posti in internato ed in esternato;
-f) l’ elenco del personale con relative qualifiche e funzioni.
-2Il Dipartimento può richiedere ulteriori informazioni.
-3Rimane riservato l’ art. 52 del presente regolamento.
-
-CAPITOLO III
-Requisiti e organizzazione degli istituti
-A) Personale:
-a) in generale
-Art. 8
-Gli istituti devono disporre di personale direttivo, terapeutico, educativo ed assistenziale in
-numero sufficiente e con requisiti professionali specifici.
-b) direttore
-1Il direttore dell’ istituto riconosciuto deve possedere la formazione speciﬁca stabilita dalla
-Art. 92)
-Sezione degli istituti e dell’ aiuto domiciliare, sentito l’ avviso della commissione consultiva.
-2L’ amministrazione dell’ istituto che intende nominare il direttore deve pubblicare l’ avviso di concorso sul
-Foglio Uﬃciale del Canton Ticino. Essa procede alla scelta fra i candidati ritenuti idonei dalla Sezione degli
-istituti e dell’ aiuto domiciliare.
-3Per la nomina di un religioso alla direzione di istituti retti da Congregazioni religiose, si può prescindere
-dalla pubblicazione dell’ avviso di concorso. L’ idoneità del candidato dovrà tuttavia essere riconosciuta
-preventivamente dalla Sezione degli istituti e dell’ aiuto domiciliare.
-4La nomina deve essere ratificata dal Consiglio di Stato.
-c) altro personale
-Art. 10
-Il personale terapeutico, educativo e assistenziale dell’ istituto deve possedere una formazione
-adeguata.
-Sono considerati idonei:
-a.
-i diplomati nel campo psicopedagogico ed assistenziale (educatore specializzato, maestro socioprofessionale, animatore socio-culturale, ortopedagogista, psicologo, assistente sociale);
-b. i diplomati nel campo rieducativo e sanitario (infermieri, ergoterapisti, fisioterapisti);
-c.
-coloro che, pur non possedendo i titoli di cui alla lett. a), vantano attitudini ed esperienze ritenute
-sufficienti dalla direzione dell’ istituto.
-Assunzione
-1L’ assunzione del personale, escluso quello amministrativo e ausiliario, deve avvenire mediante
-Art. 11
-pubblicazione dell’ avviso di concorso sul Foglio Uﬃciale del Cantone Ticino. Deroghe all’ obbligo del
-concorso sono ammesse per il personale religioso diplomato, in analogia a quanto previsto dall’ art. 9, cpv.
-3.
-2Il personale di cui all’ art. 10 lett. c), può essere assunto solo previo avviso di idoneità espresso dalla
-Sezione degli istituti e dell’ aiuto domiciliare.3)
-Controlli sanitari
-Art. 12
-Il personale deve sottoporsi alle misure proﬁlattiche obbligatorie ed a visita medica, all’ inizio dell’
-attività ed in seguito ogni 2 anni.
-Retribuzione
-Art. 134)
-La Sezione degli istituti e dell’ aiuto domiciliare determina la retribuzione ai ﬁni del
-sussidiamento dei costi di esercizio, ma al massimo nella misura riconosciuta ai dipendenti statali con
-funzione corrispondente.
-Effettivo
-1Qualsiasi modiﬁca dell’ eﬀettivo del personale dev’ essere preventivamente autorizzata dall’
-Art. 145)
-Ufficio d’ attività sociali.
-2Contro la decisione dell’ Uﬃcio d’ attività sociali può essere interposto reclamo ai sensi dell’ art. 4 cpv. 3
-della Legge concernente le competenze organizzative del Consiglio di Stato e dei suoi Dipartimenti del 25
-giugno 1928.
-Formazione e perfezionamento
-Art. 15
-Gli istituti devono consentire al personale di acquisire, completare ed aggiornare la propria
-formazione.
-Schedario
-1Ogni istituto deve disporre di uno schedario del personale con generalità, qualiﬁche
-Art. 16
-professionali, funzione e certificati dei controlli sanitari.
-2Deve essere garantito il segreto professionale e d’ ufficio.
-
-B) Ospiti: ammissione
-1Per l’ ammissione di ospiti l’ istituto deve attenersi ai criteri di cui all’ art. 11 della legge.
-Art. 17
-2L’ ammissione deve avvenire con il consenso dell’ ospite o/e della rispettiva famiglia o autorità tutelare.
-3Le ammissioni devono avvenire sentito l’ avviso dell’ Ufficio d’ attività sociali. 6)
-Cambiamento di istituto o inserimento in
-ambiente non protetto
-1Il passaggio di un ospite da un istituto ad un altro, rispettivamente la sua dimissione per un
-Art. 18
-inserimento in ambiente non protetto, sono da concordare fra l’ invalido stesso, l’ istituto ed i servizi pubblici
-o privati interessati.
-2L’ attuazione di detti provvedimenti spetta agli istituti, in collaborazione con l’ Ufficio d’ attività sociali. 7)
-3Le condizioni dell’ invalido integrato in ambiente di lavoro non protetto devono essere conformi alla
-legislazione sul lavoro ed alle norme contrattuali di categoria, riservate migliori condizioni legali e
-contrattuali.
-Attuazione dei provvedimenti
-Art. 198)
-L’ Uﬃcio d’ attività sociali è particolarmente tenuto ad attuare i provvedimenti di cui agli artt. 8
-e 22 della legge.
-Collaborazione
-Art. 20
-La Direzione e gli operatori dell’ istituto devono curare i rapporti con le famiglie degli invalidi,
-rispettivamente con i loro rappresentanti legali, al fine di renderli partecipi della vita degli ospiti.
-Assicurazioni
-1L’ istituto deve assicurarsi che ogni ospite versi regolarmente all’ AVS/AI e ad una cassa
-Art. 219)
-malati riconosciuta dal Cantone i contributi previsti dalla legge.
-2L’ istituto deve assicurare gli ospiti per i rischi di infortunio e della responsabilità civile, secondo le direttive
-della Sezione degli istituti e dell’ aiuto domiciliare.
-Retta
-Art. 2210)
-La Sezione degli istituti e dell’ aiuto domiciliare ﬁssa l’ ammontare delle spese di vitto e di
-alloggio quale retta giornaliera a carico dell’ ospite o della sua famiglia. La retta giornaliera è dovuta per
-ogni giornata effettiva di presenza.
-Salari
-Art. 2311)
-I criteri di retribuzione degli ospiti dei laboratori per l’ occupazione permanente (laboratori
-protetti e laboratori di occupazione) vengono ﬁssati dalla Sezione degli istituti e dell’ aiuto domiciliare,
-ritenuta la garanzia di un salario minimo. Nello stabilire le retribuzioni si deve tenere conto delle capacità
-produttive dell’ invalido e della necessità di favorire la sua autonomia anche dal profilo finanziario.
-Documentazione
-1Ogni istituto deve allestire e tenere aggiornati:
-Art. 24
-a) lo schedario delle ammissioni;
-b)
-la cartella personale di ogni ospite contenente dati sociali e psicologici oltre alle osservazioni
-riguardanti l’ evoluzione del caso e le indicazioni principali sul programma di interventi adottati.
-2Dev’ essere garantito il segreto professionale e d’ ufficio.
-Assistenza medica
-Art. 25
-L’ istituto è tenuto a:
-a) procurare all’ invalido l’ assistenza medica necessaria;
-b)
-accertare con visita medica lo stato di salute di ogni ospite al momento dell’ ammissione e della
-dimissione;
-c) accertare che le misure profilattiche obbligatorie siano rispettate.
-L’ istituto designa, a tale scopo, con il consenso del Medico cantonale, il responsabile dell’ assistenza
-medica.
-Cure dentarie
-Art. 26
-Consulenza
-Art. 27
-
-Ogni ospite ha diritto ad una visita dentaria annuale a spese dell’ istituto.
-
-I Servizi medico-psico-sociali dello Stato devono garantire agli istituti adeguata consulenza e
-
-collaborazione per le attività psicopedagogiche e psicoterapeutiche. Nell’ impossibilità di oﬀrire direttamente
-simili prestazioni, all’ istituto è permesso designare a tale scopo specialisti non dipendenti dai servizi
-pubblici, previo consenso del Dipartimento.
-Prestazioni particolari
-Art. 28
-Ogni istituto deve disporre di personale, locali e attrezzature in modo da poter far fronte alle
-richieste di:
-a) collocamenti urgenti e temporanei determinati da particolari situazioni sociali e familiari;
-b)
-interventi terapeutici o riabilitativi regolari destinati anche ad invalidi presenti a tempo parziale o
-ambulanti;
-c) ogni altra situazione in cui il ricorso al collocamento in istituto può risultare opportuno anche se di breve
-durata.
-CAPITOLO IV
-Interventi ambulatoriali e domiciliari
-Assistenza sociale
-1L’ assistenza sociale a favore di adulti invalidi è assicurata dai servizi sociali pubblici o privati
-Art. 29
-riconosciuti. Il Dipartimento concorda le modalità di collaborazione tra i servizi privati e l’ Uﬃcio d’ attività
-sociali.12)
-2I servizi sociali sono tenuti a fornire le informazioni relative ai casi assistiti ed alle prestazioni fornite, in
-esecuzione dei compiti di cui all’ art. 22 della legge.
-Aiuto domiciliare
-Art. 3013)
-L’ aiuto domiciliare è assicurato, dai consorzi riconosciuti, al domicilio dell’ invalido oppure in
-ambulatori. Questi interventi devono essere notiﬁcati all’ Uﬃcio d’ attività sociali speciﬁcando il genere di
-prestazioni fornite.
-Attività diverse
-Art. 3114)
-La Sezione degli istituti e dell’ aiuto domiciliare favorisce lo sviluppo di attività culturali,
-sportive, ricreative, quali ad esempio le colonie ed i centri per il tempo libero, nella misura in cui simili
-iniziative contribuiscono all’ integrazione dell’ invalido.
-CAPITOLO V
-Sussidi
-In generale
-1I sussidi previsti dagli artt. 12 e 13 della legge possono essere concessi agli istituti destinati
-Art. 3215)
-per statuto a svolgere uno dei compiti previsti dall’ art. 7 lett. a), b), c), d) della legge e riconosciuti dal
-Dipartimento.
-2I sussidi previsti dall’ art. 12 della legge e l’ assunzione di costi, superiori a fr. 50 000.-- relativi ai
-provvedimenti di cui all’ art. 8 della legge sono decisi dal Dipartimento.16)
-3I sussidi previsti dagli artt. 13 e 14 per le attività di cui all’ art. 7 cpv. 1 lett. d), e), f) della legge e l’
-assunzione di costi, sino ad un massimo di fr. 50 000.--, relativi ai provvedimenti di cui all’ art. 8 della legge,
-sono decisi dalla Sezione degli istituti e dell’ aiuto domiciliare.17)
-4Contro la decisione della Sezione degli istituti e dell’ aiuto domiciliare può essere interposto reclamo ai
-sensi dell’ art. 4 cpv. 3 della Legge concernente le competenze organizzative del Consiglio di Stato e dei
-suoi Dipartimenti del 25 giugno 1928.
-Procedura (norma generale)
-Art. 33
-La richiesta di sussidio deve essere formulata secondo le direttive emanate dall’ Uﬃcio federale
-delle assicurazioni sociali (di seguito: UFAS), rispettivamente dal Dipartimento.
-1. Costruzione, ammodernamento, ampliamento
-Art. 34
-Prima dell’ elaborazione dei relativi progetti dev’ essere trasmessa al Dipartimento una domanda
-preliminare di sussidio con una relazione indicante:
-a) il tipo di istituto che si intende realizzare;
-b) la sua funzione di integrazione a favore degli invalidi;
-c) il numero e il genere di posti previsti;
-d) il programma di edificazione ed una stima approssimativa delle spese;
-e) il programma di attività;
-f) il piano del personale necessario.
-
-Domanda preliminare
-Art. 35
-La domanda preliminare viene esaminata dal Dipartimento sentito l’ avviso della Commissione
-consultiva.
-Documentazione
-Art. 36
-Ottenuta dal Dipartimento l’ autorizzazione preliminare, l’ amministrazione dell’ istituto deve
-presentare, prima del progetto dettagliato, una domanda corredata dai seguenti atti, in quattro copie:
-a) la planimetria del luogo in scala 1:25 000 con l’ indicazione della posizione della costruzione prevista;
-b) il piano di situazione in scala 1:1000 con l’ indicazione della costruzione prevista;
-c) le piante di ogni piano dell’ ediﬁcio in scala 1:200 con indicazione della destinazione e superﬁcie dei
-locali, le sezioni e prospetti delle facciate, il profilo del terreno;
-d) la volumetria secondo le norme della SIA;
-e) la stima dei costi;
-f) la relazione sulla situazione finanziaria dell’ istituto o dell’ ente promotore;
-g) una copia degli statuti.
-Progetto definitivo
-Art. 37
-Ottenuta l’ approvazione del progetto di massima l’ amministrazione dell’ istituto deve inoltrare al
-Dipartimento, in sei copie:
-a) il progetto definitivo, con particolari in scala 1:100;
-b) la relazione tecnica;
-c) il preventivo dettagliato secondo i capitoli principali contemplati nelle disposizioni del centro svizzero di
-studio per la razionalizzazione dell’ edilizia;
-d) il piano di finanziamento;
-e) il programma di realizzazione.
-Inizio dei lavori
-Art. 3818)
-L’ inizio dei lavori è subordinato all’ autorizzazione del Consiglio di Stato previo avviso agli enti
-federali. La richiesta di autorizzazione deve essere presentata al Dipartimento unitamente alla licenza di
-costruzione rilasciata dal Dipartimento del territorio.
-Limiti
-1Il sussidio è limitato alle opere votate dal Gran Consiglio o dal Consiglio di Stato e non può
-Art. 39
-estendersi ad opere aggiuntive realizzate nel corso della costruzione, dell’ ampliamento, dell’
-ammodernamento di istituti.
-2Con il consenso preliminare del Consiglio di Stato può essere fatta eccezione per lavori suppletori di
-provata utilità, riservato il consenso del Gran Consiglio.
-3Aumenti della spesa preventivata dovuti alle variazioni dell’ indice medio dei costi eccedenti l’ importo di
-100 000.- devono essere immediatamente annunciati.
-
-2. Arredamento ed attrezzature
-1L’ istanza per ottenere i sussidi deve essere presentata preventivamente e deve contenere:
-Art. 40
+legge invalidi e il suo regolamento; esso si avvale della Divisione dell’azione sociale e delle
+famiglie (in seguito: Divisione), della Sezione del sostegno a enti e attività sociali (in seguito:
+Sezione) e dell’Ufficio degli invalidi (in seguito: Ufficio).
+2Il Dipartimento è in particolare competente a:
 a)
-una relazione sulla necessità dell’ acquisto previsto, munita, trattandosi di attrezzature di cura, dei
-preavvisi del medico responsabile e del Medico cantonale;
-b) una relazione tecnica delle attrezzature e dell’ arredamento richiesti, corredata del piano 1:50 dei locali
-che si intendono attrezzare;
-c) il preventivo di spesa;
-d) il piano di finanziamento.
-2L’ acquisto è subordinato all’ autorizzazione del Consiglio di Stato.
-3. Esercizio
-1Per l’ attribuzione del sussidio la Sezione degli istituti e dell’ aiuto domiciliare riconosce i costi
-Art. 4119)
-reali d’ esercizio documentati dai dati redatti in base al piano contabile previo computo delle deduzioni
-speciﬁcate all’ art. 13 della Legge. Gli istituti devono essere gestiti razionalmente, secondo criteri di
-economicità.
-2In particolare sono riconosciuti:
-a) gli stipendi del personale nella misura massima corrisposta dallo Stato ai suoi dipendenti con funzione
-analoga;
-b) gli onorari dei medici designati, nei limiti stabiliti dal Dipartimento;
-c) le prestazioni ordinarie versate a enti assicurativi o di previdenza a favore del personale di regola nella
-misura massima del 20% degli stipendi ammessi, nonché gli stipendi e gli oneri assicurativi e
-
-previdenziali degli ospiti previsti dagli articoli 19 e 21 di questo Regolamento;
-gli interessi passivi eﬀettivamente versati a terzi nei limiti dei tassi praticati dalla Banca dello Stato per l’
-ipoteca di I. grado;
-e) ...
-f) le spese comprovate e riconosciute di manutenzione e di riparazione degli stabili.
-3Contro la decisione della Sezione degli istituti e dell’ aiuto domiciliare può essere interposto reclamo ai
-sensi dell’ art. 4 cpv. 3 della Legge concernente le competenze organizzative del Consiglio di Stato e dei
-suoi Dipartimenti del 25 giugno 1928.
+applicare la Legge federale sulle istituzioni che promuovono l’integrazione degli invalidi
+(in seguito: LIPIn);
+b) coordinare a livello strategico le risorse e le prestazioni previste dalla legislazione vigente
+in materia di integrazione di invalidi;
+c)
+emanare e revocare le decisioni di autorizzazione d’esercizio degli istituti per invalidi (in
+seguito: Istituti) ai sensi dell’art. 3c della legge;
+d) emanare e revocare le decisioni di riconoscimento degli Istituti e degli Enti di integrazione
+ai sensi dell’art. 3d della legge.
+3Al Consiglio di Stato resta riservata la competenza di cui all’art. 2a cpv. 2 della legge.
+Divisione dell’azione sociale e delle famiglie
+Art. 2
+La Divisione è competente a:
+a)
+rilevare i bisogni esistenti, prospettare l’oﬀerta e l’ordine di priorità degli interventi ai
+sensi dell’art. 2a della legge;
+b) definire le prestazioni negoziate attraverso i contratti di prestazione.
+Sezione del sostegno agli enti e attività sociali
+Art. 3
+La Sezione è competente a:
+a) emanare le direttive inerenti all’esecuzione dei provvedimenti della legge;
+b) decidere i sussidi per gli investimenti ai sensi dell’art. 12 della legge ﬁno ad un massimo
+di fr. 200’000.--;
+c) stipulare i contratti di prestazione ai sensi dell’art. 13 della legge;
 d)
+decidere il sussidio per le spese di esercizio dei servizi di integrazione ai sensi dell’art.
+14a della legge;
+e) stabilire le tariffe e le rette ai sensi dell’art. 18 della legge;
+f)
+assicurare la consulenza e curare l’informazione sui provvedimenti previsti dalla legge.
+Ufficio degli invalidi
+Art. 4
+L’Ufficio degli invalidi è competente a:
+a)
+esercitare la vigilanza sugli Istituti autorizzati e sull’applicazione dei provvedimenti
+previsti dalla legge;
+b)
+promuovere la realizzazione degli obiettivi della pianiﬁcazione cantonale, l’esecuzione e
+la qualità dei provvedimenti d’integrazione degli invalidi;
+c) decidere il sussidio per i provvedimenti particolari ai sensi dell’art. 8 e 15a della legge.
+TITOLO II
 
-Preventivi e direttive contabili
-1Entro il 31 ottobre di ogni anno gli istituti riconosciuti sottopongono alla Sezione degli istituti e
-Art. 4220)
-dell’ aiuto domiciliare per approvazione il bilancio preventivo per l’ esercizio susseguente.
-2Le spese non approvate dalla Sezione degli istituti e dell’ aiuto domiciliare non sono considerate nel
-quadro delle spese di esercizio sussidiabili.
-3La Sezione degli istituti e dell’ aiuto domiciliare può ordinare le opportune veriﬁche e revisioni ed emanare
-direttive di carattere contabile.
-Versamento di acconti
-Art. 4321)
-L’ Uﬃcio d’ attività sociali può autorizzare il versamento di acconti sul sussidio per l’ esercizio,
-nei limiti del preventivo approvato.
-Consuntivo
-Art. 4422)
-Il consuntivo di esercizio deve essere presentato all’ Uﬃcio d’ attività sociali entro il 31 marzo
-dell’ anno successivo, corredato del rapporto di revisione dei conti. L’ assegnazione dei sussidi per l’
-esercizio degli istituti è subordinata all’ approvazione del consuntivo da parte dell’ UFAS.
-Attività ambulatoriali e domiciliari
-Art. 4523)
-L’ istanza per ottenere i sussidi previsti dalla legge per le attività ambulatoriali e domiciliari
-deve essere presentata ogni anno entro il 31 marzo e deve contenere:
-a. una relazione a giustificazione della domanda di sussidi;
-b. i bilanci ed i costi di esercizio oltre ai prospetti statistici allestiti secondo le istruzioni della Sezione degli
-istituti e dell’ aiuto domiciliare.
-Formazione e aggiornamento del personale
-1Al ﬁne di garantire personale suﬃciente e adeguatamente preparato, il Dipartimento promuove
-Art. 46
-e sovvenziona corsi di formazione e aggiornamento secondo le necessità accertate e tenuto conto delle
-indicazioni del programma cantonale.
-2Per l’ ottenimento dei sussidi previsti dall’ art. 15 della legge il richiedente è tenuto, prima dell’ inizio dei
-corsi, a:
-a. superare gli esami attitudinali di ammissione ai corsi;
-b. ottenere l’ approvazione del piano di studi per cui è richiesto il sussidio.
-3Il Dipartimento può subordinare la concessione di sussidi di studio a ulteriori condizioni particolari.
-CAPITOLO VI
 Commissione consultiva
 Composizione
-1La Commissione consultiva (di seguito: Commissione) è composta di membri scelti fra
-Art. 47
-specialisti e persone attive nel campo dell’ integrazione degli invalidi.
-2Essa può valersi della collaborazione di consulenti esterni previo consenso del Dipartimento.
+1La Commissione è composta da un minimo di cinque ad un massimo di nove
+Art. 5
+membri scelti fra specialisti e persone attive nel settore o con attitudini e competenze
+convenienti alle tematiche dell’integrazione sociale e professionale degli invalidi, e da un
+rappresentante del Dipartimento.
+2Essa può avvalersi della collaborazione di consulenti esterni previo consenso del
+Dipartimento.
 Competenze
+Art. 6
+Essa è in particolare competente a:
+a) esprimere il proprio avviso sulla pianificazione cantonale ai sensi dell’art. 2a della legge;
+b) fornire al Dipartimento pareri e proposte inerenti all’integrazione professionale di invalidi
+da parte di enti pubblici o datori di lavoro privati;
+c) proporre orientamenti di politica sociale in favore di persone invalide e mandati di ricerca;
+d) esprimere il proprio giudizio in merito a modifiche di legge e regolamento.
+Funzionamento
+1La Commissione è convocata dal Presidente o su istanza di almeno 3 membri.
+Art. 7
+2La Commissione resta in carica per un periodo di quattro anni e decade il 30 giugno dell’anno
+successivo alle elezioni cantonali.
+3Essa organizza il proprio funzionamento.
+TITOLO III
+Istituti per invalidi
+Capitolo primo
+Autorizzazione
+A. Obbligo
+1Gli Istituti ai sensi dell’art. 3a della legge che accolgono e assistono regolarmente
+Art. 8
+più di 4 invalidi necessitano dell’autorizzazione d’esercizio.
+2Non soggiacciono all’obbligo di autorizzazione:
+a) le scuole speciali private parificate autorizzate ai sensi della Legge della scuola;
+b) le colonie e i campi di vacanza, i centri di tempo libero, riservate le disposizioni cantonali
+specifiche;
+c)
+le altre strutture ad uso sociale e collettivo, promosse direttamente dagli invalidi che ne
+beneficiano.
+B. Requisiti
+I. In generale
+1Gli Istituti devono operare conformemente ai bisogni degli invalidi accolti e nel
+Art. 9
+rispetto dei principi dell’art. 4 della legge.
+2Essi devono disporre di una solida base economica.
+3L’amministrazione degli Istituti deve gestire, aggiornare ed archiviare in modo appropriato la
+documentazione contabile, le informazioni relative agli ospiti ed al proprio personale.
+II. Concetto quadro
+1Gli Istituti devono disporre di un concetto contenente le informazioni di base
+Art. 10
+relative all’ente gestore, all’attività dell’Istituto, all’organizzazione, alle prestazioni erogate e
+regolamentare i diritti, i doveri e le modalità di interazione e partecipazione delle persone
+interessate.
+2Il concetto quadro deve essere accessibile a tutte le persone interessate all’attività degli
+Istituti.
+III. Prestazioni
+1Gli Istituti devono essere integrati nel contesto sociale, culturale ed economico in
+Art. 11
+cui operano.
+2Essi devono in particolare garantire:
+a) la gestione e l’aggiornamento di un piano individuale degli interventi;
+b) la corrispondenza tra il piano individuale degli interventi e le prestazioni erogate;
+c) la possibilità di integrazione sociale e professionale al di fuori dell’Istituto;
+d) la protezione contro gli abusi e i maltrattamenti;
+e) la possibilità di ottenere un trasporto conforme ai bisogni dei propri invalidi.
+3Gli istituti veriﬁcano che gli ospiti siano adeguatamente assicurati contro i rischi di infortunio
+
+e responsabilità civile.
+IV. Infrastruttura
+Art. 12
+Gli Istituti devono garantire:
+a) il rispetto della sfera privata ed un comfort adeguato;
+b) l’accessibilità ai locali da parte dei propri ospiti;
+c) la conformità alle misure di sicurezza e antincendio vigenti;
+d) il rispetto delle norme igienico-ambientali vigenti;
+e)
+il rispetto delle norme in materia di conservazione e manipolazione delle derrate
+alimentari vigenti.
+V. Personale
+1Gli Istituti devono disporre di personale direttivo, amministrativo, di presa a carico
+Art. 13
+e addetto ai servizi generali in numero suﬃciente. Il personale deve disporre dei requisiti
+professionali, attitudinali e di esperienza, idonei al tipo di funzione svolta.
+2Almeno la metà del personale addetto alla presa a carico degli invalidi deve disporre di un
+titolo di studio in ambito sociale, educativo, pedagogico o sanitario. Esso deve essere
+riconosciuto a livello federale o cantonale.
+3Nel caso di inerenza fra la formazione del personale ed il tipo di integrazione professionale
+oﬀerta dall’Istituto, l’Uﬃcio può eccezionalmente concedere una deroga speciﬁca alla quota di
+cui al cpv. 2.
+4Gli Istituti devono oﬀrire al personale la possibilità di acquisire, completare e aggiornare la
+propria formazione.
+5Essi assicurano al personale una supervisione regolare.
+6Gli istituti designano un medico di riferimento per i bisogni dell’Istituto, dei propri ospiti e del
+personale.
+C. Istanza
+1Gli Istituti devono inoltrare l’istanza per iscritto al Dipartimento, tramite l’Ufficio.
+Art. 14
+2La Sezione determina le modalità di presentazione dell’istanza, la tempistica e la
+documentazione necessaria.
+3L’Ufficio assicura la consulenza ai richiedenti.
+D. Decisione
+1Prima di rilasciare l’autorizzazione, l’Uﬃcio esamina la documentazione ricevuta
+Art. 15
+ai ﬁni di una veriﬁca di conformità dei requisiti. Esso può procedere a sopralluoghi, colloqui,
+richiedere informazioni supplementari agli interessati e a terzi e, se necessario, ricorrere a
+perizie da parte di esperti.
+2L’autorizzazione può essere rilasciata a tempo determinato e essere gravata da oneri e
+condizioni.
+3Gli Istituti devono comunicare immediatamente all’Uﬃcio ogni cambiamento inerente ai
+requisiti di autorizzazione.
+E. Vigilanza
+1L’Uﬃcio veriﬁca almeno una volta ogni due anni che le condizioni per il rilascio
+Art. 16
+dell’autorizzazione siano ancora adempiute.
+2I funzionari dell’Uﬃcio hanno in ogni tempo, durante l’esercizio, accesso agli spazi dove si
+esercita un’attività sottoposta a vigilanza; essi possono inoltre richiedere l’accesso alla
+documentazione inerente a tale attività.
+3Nell’ambito della vigilanza l’Uﬃcio può sottoporre la struttura a vigilanza speciale ed
+emanare provvedimenti.
+Capitolo secondo
+Sussidiamento
+A. Riconoscimento
+I. Istituti
+1Sono considerati Istituti quelli deﬁniti nel catalogo dei servizi e delle prestazioni
+Art. 17
+emanato dalla Divisione ai sensi dell’art. 2 lett. b).
+2In particolare possono essere riconosciuti gli Istituti che cumulativamente:
+a) sono gestiti da un ente pubblico o privato senza scopo di lucro;
+b) hanno sede in Svizzera;
+c) operano secondo i principi di razionalità ed economicità;
+d) accolgono invalidi ai sensi dell’art. 3 della legge.
+
+II. Invalidi
+1Sono considerati invalidi adulti coloro che:
+Art. 18
+a)
+beneﬁciano di una rendita della Legge federale sull’assicurazione per l’invalidità (in
+seguito: LAI);
+b)
+non sono al beneﬁcio di una rendita della LAI ma il cui accoglimento in Istituto è
+preventivamente autorizzato dall’Uﬃcio, in particolare per progetti individuali di
+integrazione sociale e professionale o di prevenzione;
+c) hanno raggiunto l’età AVS e il loro soggiorno in Istituto è autorizzato dall’Ufficio.
+2L’Uﬃcio valuta la conformità fra il bisogno individuale e il provvedimento proposto nei casi di
+cui al cpv. 1 lett. b) e c).
+3Sono considerati minorenni invalidi coloro che necessitano di misure di pedagogia speciale o
+provvedimenti sanitari in esternato e/o in internato.
+III. Requisiti
+1. In generale
+1Per potere essere riconosciuti, oltre alle condizioni poste all’art. 3d cpv. 1 della
+Art. 19
+legge, gli Istituti devono negoziare un contratto di prestazione e soddisfare i requisiti di cui
+agli art. 20-25.
+2Il Dipartimento, in considerazione di esigenze e situazioni particolari, può eccezionalmente
+concedere deroghe a uno o più requisiti.
+2. Numero minimo di posti in case,
+centri diurni e laboratori
+Art. 20
+Le case, i centri diurni e i laboratori devono disporre di un numero minimo di 12
+posti.
+3. Appartamenti protetti ed altre
+strutture ad uso sociale e collettivo
+1La responsabilità giuridica e la gestione degli appartamenti protetti deve
+Art. 21
+dipendere da un ente gestore di una casa, di un laboratorio o di un centro diurno.
+2Le altre strutture ad uso sociale e collettivo possono essere organizzate sotto forma di locali
+decentralizzati. La loro responsabilità giuridica deve dipendere da un ente gestore di una casa.
+4. Struttura e locali
+Art. 22
+Gli Istituti devono disporre di spazi adeguati allo svolgimento della propria attività
+e ai bisogni degli ospiti, in particolare essi devono essere conformi ai requisiti qualitativi e
+quantitativi emanati dalla Sezione.
+5. Garanzia di qualità
+1Gli Istituti dispongono di un’organizzazione che assicuri la qualità delle prestazioni
+Art. 23
+erogate, della gestione degli ospiti e del personale.
+2La conformità del sistema di gestione della qualità deve essere certiﬁcata periodicamente,
+secondo le indicazioni della Sezione.
+3I nuovi Istituti devono certificarsi nei 3 anni successivi alla domanda di riconoscimento.
+6. Personale
+1La qualiﬁca, l’eﬀettivo e la retribuzione del personale devono soddisfare le
+Art. 24
+condizioni minime poste dalla Sezione.
+2Di regola l’assunzione del personale deve avvenire mediante pubblicazione di un concorso sul
+Foglio Ufficiale del Canton Ticino.
+3Ogni Istituto ha un unico direttore che deve possedere la formazione, l’esperienza e le
+attitudini necessarie. La nomina del direttore avviene tramite pubblicazione di un bando di
+concorso che deve essere sottoposto preventivamente alla Sezione per una veriﬁca dei
+requisiti.
+7. Ammissione ospiti
+1Gli Istituti valutano le richieste di ammissione degli ospiti tenendo conto della
+Art. 25
+compatibilità tra la propria offerta ed i bisogni individuali.
+2Ogni ammissione deve attenersi ai criteri di cui all’art. 11 della legge.
+3L’ammissione è possibile unicamente con il consenso dell’ospite o di chi ne detiene l’autorità
+tutelare o parentale.
+4L’istituto segnala ogni ammissione all’Uﬃcio che si riserva la facoltà di veriﬁcarne la
+conformità ai disposti previsti dal regolamento.
+5Per urgenze o situazioni particolari, gli Istituti possono essere chiamati ad accogliere, nel
+limite delle possibilità logistiche e dell’adeguatezza alla propria oﬀerta, gli invalidi proposti
+
+dall’Ufficio.
+6I minorenni con bisogni di misure di pedagogia speciale sono accolti previa veriﬁca
+dell’Uﬃcio dell’educazione speciale. Per i bisogni sanitari e per l’internato il preavviso viene
+rilasciato dall’Ufficio.
+IV. Istanza
+1Gli Istituti devono inoltrare l’istanza per iscritto al Dipartimento, tramite l’Ufficio.
+Art. 26
+2La Sezione determina le modalità di presentazione dell’istanza, la tempistica e la
+documentazione necessaria.
+3L’Ufficio assicura la consulenza ai richiedenti.
+B. Costruzione, ricostruzione, ampliamento,
+ammodernamento, acquisto di
+immobili e di attrezzature di base
+I. Determinazione del sussidio
+1Nella determinazione del sussidio sono riconosciute le seguenti spese finanziabili:
+Art. 27
+a) costi per la costruzione, la ricostruzione, l’ampliamento e l’ammodernamento di Istituti;
+b) costi per l’acquisto di beni immobili e di attrezzature di base ad esclusione dei terreni.
+2Le spese finanziabili sono calcolate in base alle direttive settoriali emanate dalla Sezione.
+II. Domanda preliminare
+Art. 28
+Prima di avviare la procedura di acquisto di immobili o attrezzature di base, la
+costruzione, l’ampliamento o l’ammodernamento deve essere trasmessa al Dipartimento una
+domanda preliminare.
+III. Progetto di massima
+Art. 29
+Ottenuta dal Dipartimento l’approvazione della domanda preliminare,
+l’amministrazione dell’Istituto deve presentare un progetto di massima.
+IV. Progetto definitivo
+Art. 30
+Ottenuta dal Dipartimento l’approvazione del progetto di massima,
+l’amministrazione dell’Istituto deve presentare il progetto definitivo.
+V. Inizio lavori, acquisto di immobili
+e attrezzature di base
+Art. 31
+L’inizio dei lavori, l’acquisto di immobili e di attrezzature di base sono subordinati
+all’autorizzazione dell’istanza competente ad emanare la decisione di concessione del
+sussidio.
+VI. Istanza
+1Le istanze previste agli art. 28, 29 e 30 devono essere trasmesse per iscritto in
+Art. 32
+duplice copia al Dipartimento, tramite l’Ufficio.
+2La documentazione necessaria è stabilita dalla Sezione.
+3L’Uﬃcio può procedere a sopralluoghi, colloqui, richiedere informazioni supplementari agli
+interessati e a terzi e, se necessario, ricorrere a perizie da parte di esperti. Esso assicura
+inoltre la consulenza ai richiedenti.
+C. Esercizio, acquisto di altre
+attrezzature e arredamento
+I. Determinazione del contributo globale
+1. In generale
+1Il contributo globale tiene conto unicamente di entrate ed uscite funzionali al
+Art. 33
+perseguimento degli scopi previsti dalla legge e dal regolamento.
+2Il contributo globale è strutturato in una parte standard e in una individualizzata.
+3La parte standard è calcolata sulla base dei ricavi e dei costi obiettivo delle prestazioni,
+deﬁniti dalla Sezione per il settore. Essa può essere diﬀerenziata per gruppi di Istituti
+paragonabili per dimensione e per livelli qualitativi delle prestazioni erogate.
+4La parte individualizzata considera i costi ed i ricavi non standardizzabili e tiene conto di
+particolari situazioni di singoli Istituti.
+2. Costi
+1I costi del personale sono considerati al massimo nella misura riconosciuta dallo
+Art. 34
+Stato ai suoi dipendenti con funzione analoga.
+2Gli interessi ipotecari non possono essere superiori a quanto applicato dalla Banca dello Stato
+per le ipoteche di 1° grado.
+3
+
+3Il rimborso di prestiti cantonali, federali o di un debito ipotecario, può essere riconosciuto
+
+nella percentuale massima stabilita dalla Sezione.
+II. Adeguamento del contributo globale
+1Al ﬁne di mantenere la correlazione tra sussidio e quantità e qualità delle
+Art. 35
+prestazioni, evitare eﬀetti indesiderati connessi con la gestione dei ricavi e consentire la presa
+in considerazione di eventi esogeni rispetto alla gestione dell’Istituto, il contratto di
+prestazione può prevedere adeguamenti del contributo globale.
+2Gli adeguamenti verranno regolati ﬁnanziariamente nell’esercizio successivo a quello in cui
+avviene la loro definizione.
+III. Garanzie di equilibrio finanziario
+1Gli Istituti adottano le misure necessarie a sostenere l’equilibrio ﬁnanziario di
+Art. 36
+medio e lungo periodo. Essi si dotano di strumenti adeguati quali la costituzione di un fondo di
+riserva per la copertura dei rischi aziendali.
+2Il contratto di prestazione definisce le modalità di costituzione e di utilizzo di tali garanzie.
+IV. Contratto di prestazione
+1. Forma
+Art. 37
+Il contributo globale è stabilito annualmente mediante stipulazione di un contratto
+di prestazione in forma scritta.
+2. Contenuto
+Art. 38
+Il contratto annuale stabilisce le condizioni e gli obiettivi quantitativi e qualitativi
+per il calcolo del contributo globale.
+3. Versamento del sussidio
+Art. 39
+Il contributo globale è versato nell’anno di esercizio in rate definite dal contratto.
+TITOLO IV
+Servizi di integrazione
+A. Riconoscimento
+I. In generale
+1Per principio gli Enti d’integrazione ai sensi dell’art. 3b della legge possono essere
+Art. 40
+riconosciuti a condizione che beneﬁcino del sussidio previsto all’art. 74 della LAI e che
+soddisfino cumulativamente le condizioni esposte agli art. 41 e 42.
+2Il Dipartimento, in considerazione di esigenze e situazioni particolari, può eccezionalmente
+concedere deroghe ai requisiti di cui al cpv. 1.
+II. Requisiti
+1. Garanzia di qualità e concetto quadro
+1Gli Enti d’integrazione devono garantire in modo adeguato la qualità.
+Art. 41
+2Essi devono disporre di un concetto quadro nel quale ﬁgurino il funzionamento e gli obiettivi
+d’integrazione del servizio offerto.
+3Essi sono in particolare chiamati a garantire servizi d’integrazione rispettosi dei principi
+dell’art. 4 della legge, delle norme vigenti in materia igienico-ambientale, di sicurezza,
+antincendio e di accessibilità.
+2. Personale addetto ai servizi d’integrazione
+1Il personale deve disporre dei requisiti professionali, attitudinali e di esperienza,
+Art. 42
+idonei al tipo di funzione svolta.
+2L’ente gestore deve garantire al personale momenti di formazione e perfezionamento.
+III. Istanza
+1Gli Enti di integrazione devono inoltrare l’istanza per iscritto al Dipartimento,
+Art. 43
+tramite l’Ufficio.
+2La Sezione determina le modalità di presentazione dell’istanza, la tempistica e la
+documentazione necessaria.
+3L’Ufficio assicura la consulenza ai richiedenti.
+B. Contributo fisso
+I. Determinazione
+1Possono rientrare nelle spese riconosciute ai ﬁni del calcolo del contributo ﬁsso
+Art. 44
+solo quelle funzionali al perseguimento degli scopi previsti dalla legge e dal regolamento.
+2
+
+2Il contributo ﬁsso è basato su unità di prestazioni moltiplicate per un importo ﬁsso unitario,
+
+preventivamente definiti dalla Sezione in conformità al tipo di attività svolta.
+3I costi del personale sono considerati al massimo nella misura riconosciuta dallo Stato ai suoi
+dipendenti con funzione analoga.
+4Il contributo ﬁsso tiene inoltre conto di tutte le entrate d’esercizio e di eventuali altri
+contributi e sussidi relativi all’attività svolta.
+II. Decisione
+1Il contributo ﬁsso è stabilito annualmente a preventivo mediante decisione della
+Art. 45
+Sezione.
+2La decisione stabilisce le condizioni, gli obiettivi quantitativi e qualitativi inerenti al contributo
+fisso.
+3Esso può essere versato a rate.
+4Il contributo ﬁsso può essere ridotto a consuntivo se le condizioni e gli obiettivi speciﬁcati
+nella decisione non sono rispettati o raggiunti.
+TITOLO V
+Provvedimenti particolari
+A. Assunzione dei costi supplementari
+per i provvedimenti particolari (art. 8 lett. a e b)
+I. Determinazione del contributo fisso
+1Possono rientrare nelle spese riconosciute ai ﬁni del calcolo del contributo ﬁsso
+Art. 46
+solo quelle funzionali al perseguimento degli scopi previsti dalla legge e dal regolamento.
+2Il contributo ﬁsso è stabilito a preventivo in base ad una valutazione del rapporto fra i costi
+eﬀettivi del provvedimento ed i beneﬁci in termini di integrazione sociale o professionale.
+L’Ufficio può ricorrere a pareri o valutazioni esterne.
+3Il contributo ﬁsso tiene inoltre conto di eventuali altri contributi e sussidi relativi al
+provvedimento d’integrazione.
+II. Istanza
+1L’istanza deve essere inviata per iscritto all’Uﬃcio prima dell’attivazione delle
+Art. 47
+misure per le quali si intende richiedere il contributo.
+2L’Uﬃcio assicura la consulenza ai richiedenti, determina la modalità di presentazione
+dell’istanza, la tempistica e la documentazione necessaria.
+III. Decisione
+1Il contributo fisso è stabilito a preventivo mediante decisione dell’Ufficio.
 Art. 48
-Il Dipartimento sottopone all’ avviso della Commissione ogni questione riguardante la
-programmazione, il coordinamento ed il sussidiamento dei provvedimenti a favore degli invalidi e, in
-particolare:
-a) le istanze di costruzione di istituti, di creazione di nuovi servizi o del loro potenziamento;
-b) la nomina dei direttori di istituti;
-c) le questioni relative all’ assunzione di invalidi da parte di enti pubblici o di datori di lavoro privati;
-d) ogni proposta di modifica della legge cantonale e del relativo regolamento di applicazione.
-Convocazione
+2La decisione può stabilire condizioni, obiettivi quantitativi e qualitativi inerenti al contributo
+fisso.
+3Esso può essere versato a rate.
+4Il contributo ﬁsso può essere ridotto a consuntivo se le condizioni e gli obiettivi speciﬁcati
+nella decisione non sono rispettati o raggiunti.
+B. Partecipazione finanziaria per collocamenti
+in Istituti riconosciuti da altri cantoni (art. 8 lett. c)
+1Prima di eﬀettuare il collocamento di un invalido in un Istituto riconosciuto da un
 Art. 49
-La Commissione è convocata dal presidente o su istanza di almeno 3 membri.
-
-Votazioni
-1Le votazioni sono valide in presenza della metà più uno dei membri.
+altro cantone, l’Uﬃcio valuta l’idoneità della richiesta compatibilmente con l’oﬀerta esistente
+sul territorio, e decide l’autorizzazione del provvedimento.
+2In assenza di tale autorizzazione le spese derivanti da tale collocamento non vengono
+assunte.
+3La partecipazione ﬁnanziaria tiene conto unicamente dei costi derivanti da collocamenti
+presso Istituti riconosciuti ai sensi della LIPIn.
+4Le modalità e la procedura sono stabilite dalla Convenzione intercantonale per gli istituti
+sociali.
+TITOLO VI
+Rimedi di diritto, disposizioni transitorie e finali
+A. Rimedi di diritto
+1Contro le decisioni dell’Uﬃcio o della Sezione può essere interposto reclamo ai
 Art. 50
-2Le decisioni vengono prese a maggioranza assoluta dei presenti.
-3Il presidente vota per ultimo.
-4In caso di parità di voti, il presidente decide.
-Indennità
+sensi dell’art. 4 cpv. 3 della Legge concernente le competenze organizzative del Consiglio di
+Stato e dei suoi Dipartimenti del 25 giugno 1928 e del relativo regolamento.
+2Contro le decisioni del Dipartimento è dato ricorso al Consiglio di Stato, le cui decisioni sono
+impugnabili al Tribunale cantonale amministrativo salvo diversa disposizione.
+3
+
+3Fanno stato le disposizioni della Legge di procedura per le cause amministrative del 19 aprile
+
+1966.
+B. Norme transitorie
+1I sussidi per la costruzione, ricostruzione, ampliamento, ammodernamento,
 Art. 51
-I membri della Commissione ricevono le indennità riconosciute alle commissioni nominate dal
-Consiglio di Stato.
-CAPITOLO VII
-Norma transitoria
-Riconoscimento strutture esistenti
-1Il riconoscimento degli istituti esistenti e sussidiati dal Cantone al momento dell’ entrata in vigore
+acquisto di immobili e di attrezzature ai sensi dell’art. 12 della legge, per i quali è pendente
+una richiesta di sussidio ai sensi dell’art. 73 della LAI al momento dell’entrata in vigore del
+presente regolamento, vengono determinati in base alle norme previgenti.
+2Gli istituti per invalidi riconosciuti devono certiﬁcare la qualità delle prestazioni entro 3 anni
+dall’entrata in vigore del regolamento.
+C. Norma abrogativa
 Art. 52
-della legge e di questo regolamento, può essere concesso dietro presentazione di istanza scritta corredata
-dei seguenti dati:
-a) lo statuto e regolamento dell’ ente;
-b) i bilanci patrimoniali e conti di esercizio;
-c) l’ elenco degli ospiti indicante l’ età, il domicilio e il tipo di casistica;
-d)
-l’ elenco del personale con relative qualiﬁche e funzioni, speciﬁcando il nome del responsabile dell’
-istituto.
-2Entro un periodo non superiore a tre anni dall’ entrata in vigore della legge, gli istituti che chiedono il
-riconoscimento sono tenuti ad adeguarsi ai requisiti previsti dal Capitolo III di questo regolamento.
-Entrata in vigore
+Il Regolamento di applicazione del 26 febbraio 1980 della legge sull’integrazione
+sociale e professionale degli invalidi del 14 marzo 1979 è abrogato.
+D. Entrata in vigore
 Art. 53
-Questo regolamento entra in vigore24)con la pubblicazione nel Bollettino delle leggi e degli atti
-esecutivi.
+Il presente regolamento è pubblicato sul Bollettino uﬃciale delle leggi e degli atti
+esecutivi ed entra immediatamente in vigore.[1]
+Pubblicato nel BU 2008, 129.
 
-Pubblicato nel BU 1980, 51.
-
-Note:
-1)
-Denominazione modiﬁcata in “Dipartimento della sanità e della socialità” DE del 12.3.2002 in
-vigore dal 15.3.2002 - BU 2002, 76.
-2)
-
-Art. modificato dal R 24.8.1994; in vigore dal 1.1.1995 - BU 1994, 459.
-
-3)
-
-Cpv. modificato dal R 24.8.1994; in vigore dal 1.1.1995 - BU 1994, 459.
-
-4)
-
-Art. modificato dal R 24.8.1994; in vigore dal 1.1.1995 - BU 1994, 459.
-
-5)
-
-Art. modificato dal R 24.8.1994; in vigore dal 1.1.1995 - BU 1994, 459.
-
-6)
-Cpv. modiﬁcato dal R 24.8.1994; in vigore dal 1.1.1995 - BU 1994, 459; precedente modiﬁca:
-BU 1983, 71.
-7)
-
-Cpv. modificato dal R 24.8.1994; in vigore dal 1.1.1995 - BU 1994, 459.
-
-8)
-
-Art. modificato dal R 24.8.1994; in vigore dal 1.1.1995 - BU 1994, 459.
-
-9)
-
-Art. modificato dal R 24.8.1994; in vigore dal 1.1.1995 - BU 1994, 459.
-
-10)
-
-Art. modificato dal R 24.8.1994; in vigore dal 1.1.1995 - BU 1994, 459.
-
-11)
-
-Art. modificato dal R 24.8.1994; in vigore dal 1.1.1995 - BU 1994, 459.
-
-12)
-
-Cpv. modificato dal R 24.8.1994; in vigore dal 1.1.1995 - BU 1994, 459.
-
-13)
-
-Art. modificato dal R 24.8.1994; in vigore dal 1.1.1995 - BU 1994, 459.
-
-14)
-
-Art. modificato dal R 24.8.1994; in vigore dal 1.1.1995 - BU 1994, 459.
-
-15)
-
-Art. modificato dal R 24.8.1994; in vigore dal 1.1.1995 - BU 1994, 459.
-
-16)
-
-Cpv. modificato dal R 9.12.1997; in vigore dal 12.12.1997 - BU 1997, 549.
-
-17)
-
-Cpv. modificato dal R 9.12.1997; in vigore dal 12.12.1997 - BU 1997, 549.
-
-18)
-
-Art. modificato dal R 24.8.1994; in vigore dal 1.1.1995 - BU 1994, 459.
-
-19)
-Cpv. modiﬁcato dal R 24.8.1994; in vigore dal 1.1.1995 - BU 1994, 459; precedente modiﬁca:
-BU 1983, 71.
-20)
-
-Art. modificato dal R 24.8.1994; in vigore dal 1.1.1995 - BU 1994, 459.
-
-21)
-
-Art. modificato dal R 24.8.1994; in vigore dal 1.1.1995 - BU 1994, 459.
-
-22)
-
-Art. modificato dal R 24.8.1994; in vigore dal 1.1.1995 - BU 1994, 459.
-
-23)
-
-Art. modificato dal R 24.8.1994; in vigore dal 1.1.1995 - BU 1994, 459.
-
-24)
-
-Entrata in vigore: 4 marzo 1980 - BU 1980, 51.
+[1] Entrata in vigore: 11 marzo 2008 - BU 2008, 129.
