@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "160.102"
 title: "Verordnung über die briefliche Stimmabgabe"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/94357/de"
+version: "2008-03-12"
+source: "https://www.lexfind.ch/tolv/94359/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18724"
 format: "pdf"
 ---
@@ -14,40 +14,45 @@ format: "pdf"
 
 Verordnung
 über die briefliche Stimmabgabe
-vom 17. November 2004
+vom 12. März 2008
 ______________________________________________________________
 Der Staatsrat des Kantons Wallis
 eingesehen die Bestimmungen des Bundesgesetzes vom 17. Dezember 1976
-über die politischen Rechte und des kantonalen Ausführungsgesetzes vom
-15. Februar 1995;
-eingesehen die Artikel 25, 26 und 27 des kantonalen Gesetzes über die politischen Rechte vom 13. Mai 2004;
-auf Antrag des Departements für Volkswirtschaft, Institutionen und Sicherheit,
+über die politischen Rechte (BPR), der Bundesverordnung vom 24. Mai 1978
+über die politischen Rechte (VPR) und des kantonalen Ausführungsgesetzes
+vom 15. Februar 1995 (AGBPR);
+eingesehen die Artikel 25 und 26 des kantonalen Gesetzes über die politischen
+Rechte vom 13. Mai 2004 (GPR);
+auf Antrag des Departements für Finanzen, Institutionen und Sicherheit,
 verordnet:
 Art. 1
 Geltungsbereich
 1
-Diese Verordnung regelt die Modalitäten der brieflichen Stimmabgabe in
-eidgenössischen, kantonalen und kommunalen Wahlen und Abstimmungen.
+Diese Verordnung regelt die Modalitäten der brieflichen Stimmabgabe und
+der Stimmabgabe durch Hinterlegung bei der Gemeinde in eidgenössischen,
+kantonalen und kommunalen Wahlen und Abstimmungen.
 2
-Diese Verordnung findet keine Anwendung auf die geheimen Abstimmungen während der Urversammlung oder direkt im Anschluss daran (Art. 16
-Abs. 2 des Gemeindegesetzes).
+Diese Verordnung findet keine Anwendung auf die Abstimmungen, die während einer Urversammlung oder direkt im Anschluss daran organisiert werden
+(Art. 16 Abs. 2 des Gemeindegesetzes).
 Art. 2
 Grundsatz
 1
-Jeder Stimmbürger kann ab Erhalt des Stimmmaterials brieflich stimmen.
+Jeder Stimmbürger kann ab Erhalt des Stimmmaterials brieflich oder durch
+Hinterlegung bei der Gemeinde stimmen.
 2
-Die briefliche Stimmabgabe kann ausgeübt werden:
-a) über die Post von einem beliebigen Ort in der Schweiz oder vom Ausland
-aus;
-b) durch Hinterlegung des Übermittlungsumschlags direkt auf der Gemeindekanzlei.
+Die briefliche Stimmabgabe erfolgt über die Post von einem beliebigen Ort
+in der Schweiz oder vom Ausland aus.
+3
+Die Stimmabgabe durch Hinterlegung bei der Gemeinde wird ausgeübt, indem der Übermittlungsumschlag auf der Gemeindekanzlei direkt in eine versiegelte Urne eingeworfen wird.
 Art. 3
 Stimmmaterial
 1
-Vor jeder Wahl oder Abstimmung sendet die Gemeindeverwaltung allen
+Vor jeder Wahl und Abstimmung sendet die Gemeindeverwaltung allen
 Stimmbürgern an ihre Wohnadresse und persönlich:
 a) einen Stimmzettel, oder bei Wahlen ein Exemplar von jedem gedruckten
 Wahlzettel sowie einen leeren amtlichen Wahlzettel;
-b) die amtlichen Broschüren und Botschaften;
+b) für die eidgenössischen und kantonalen Urnengänge die Abstimmungstexte
+sowie die amtlichen Broschüren oder Botschaften;
 c) einen Übermittlungsumschlag und ein Rücksendungsblatt;
 d) so viele Stimmkuverts, wie es organisierte Urnengänge gibt;
 e) gegebenenfalls eine permanente oder nicht permanente Stimmkarte.
@@ -55,218 +60,251 @@ e) gegebenenfalls eine permanente oder nicht permanente Stimmkarte.
 160.102
 -22
 
-Finden mehrere Urnengänge am gleichen Tag statt, so erhält der Stimmbürger einen einzigen Übermittlungsumschlag und so viele Stimmkuverts, wie es
-organisierte Urnengänge hat. Die am Eingang zu den Stimmkabinen abgegebenen Stimmkuverts wie auch jene, die für die briefliche Stimmabgabe versandt wurden, müssen identisch sein und den Urnengang, für welchen sie bestimmt sind, klar angeben.
+Finden mehrere Urnengänge am gleichen Tag statt, erhält der Stimmbürger
+einen einzigen Übermittlungsumschlag und so viele Stimmkuverts, wie es
+organisierte Urnengänge hat. Die am Eingang zu den Stimmkabinen abgegebenen Stimmkuverts wie auch jene, die für die briefliche Stimmabgabe sowie
+für die Stimmabgabe durch Hinterlegung bei der Gemeinde versandt wurden,
+müssen identisch sein und den Urnengang, für welchen sie bestimmt sind, klar
+angeben.
 Art. 4
 Sonderfälle
 1
-Der schreibunfähige Wähler kann sich, um die Formalitäten der brieflichen
-Stimmabgabe zu erfüllen, von einer Person seiner Wahl ersetzen lassen. Diese
-Person ist berechtigt, an Stelle und für den schreibunfähigen Wähler zu unterzeichnen. Sie gibt ihren Namen und Vornamen auf dem Rücksendungsblatt
+Der schreibunfähige Stimmbürger kann sich von einer Person seiner Wahl
+ersetzen lassen, um die Formalitäten der brieflichen Stimmabgabe oder der
+Stimmabgabe durch Hinterlegung bei der Gemeinde zu erfüllen. Diese Person
+ist berechtigt, an Stelle und für den schreibunfähigen Stimmbürger zu unterzeichnen. Sie gibt ihren Namen und Vornamen auf dem Rücksendungsblatt
 an.
 2
 Dienstleistende in Militär, Zivilschutz und Zivildienst können verlangen,
 dass ihnen das Stimmmaterial an ihren Dienstort zugestellt wird.
-3
-Die im Stimmregister eingetragenen Auslandschweizer können verlangen,
-dass ihnen das Stimmmaterial in einem neutralen Briefumschlag zugestellt
-wird.
 Art. 5
+Versand des Stimmmaterials ins Ausland
+1
+Für die eidgenössischen Urnengänge können die Stimmbürger, die dies ausdrücklich verlangen, das Stimmmaterial direkt an ihre ausländische Wohnadresse zugestellt erhalten.
+2
+Für die kantonalen und kommunalen Urnengänge sind die Gemeinden nicht
+verpflichtet, das Stimmmaterial an die ausländische Wohnadresse zuzustellen.
+Art. 6
 Zustellfristen
-Die Gemeinde lässt jedem Wähler das Stimmmaterial innert folgender Fristen
-zukommen:
+Die Gemeinde richtet es so ein, dass jeder Stimmbürger das Stimmmaterial
+innert den folgenden Fristen erhält:
 a) für die eidgenössischen Abstimmungen frühestens vier Wochen, spätestens
 aber drei Wochen vor dem Abstimmungstag;
 b) für die Nationalratswahlen spätestens zehn Tage vor dem Wahlsonntag;
-c) für die kantonalen und kommunalen Wahlen und Abstimmungen mindestens 15 Tage vor dem Urnengang; bei einer Stichwahl verkürzt sich diese
-Frist auf fünf Tage. Für die Gemeindewahlen, die am dritten Dezembersonntag stattfinden, wird diese Frist auf zehn Tage herabgesetzt.
-Art. 6
-Gleichzeitige Zustellung
-Finden eidgenössische, kantonale oder kommunale Wahlen und Abstimmungen am gleichen Tag statt, richtet es der Kanton so ein, dass das Stimmmaterial den Gemeinden frühzeitig zur Verfügung steht, um eine einzige Zustellung
-zu ermöglichen.
+c) für die kantonalen und kommunalen Wahlen und Abstimmungen mindestens 15 Tage vor dem Urnengang; für die zweiten Wahlgänge und für die
+kommunalen Ergänzungswahlen verkürzt sich diese Frist auf fünf Tage.
 Art. 7
+Gleichzeitige Zustellung
+Finden am gleichen Tag eine eidgenössische und eine kantonale Abstimmung
+statt, erfolgt der Versand des Stimmmaterials an die Stimmbürger gleichzeitig
+und zwar entsprechend den vom Bundesrecht vorgesehenen Fristen.
+Art. 8
 Übermittlungsumschlag
 Der Übermittlungsumschlag hat die Form eines Zustell- und Antwortkuverts.
 Er enthält folgende Angaben:
 a) den Text von Artikel 282bis des Schweizerischen Strafgesetzbuches, wonach «jener, wer planmässig Stimm- oder Wahlzettel einsammelt, ausfüllt
 oder ändert oder wer derartige Wahl- oder Stimmzettel verteilt, mit Haft
 oder mit Busse bestraft wird»;
-b) den Hinweis, wonach nicht oder ungenügend frankierte Übermittlungsumschläge zurückgewiesen werden;
+b) den Hinweis, wonach nicht oder ungenügend frankierte Übermittlungsum-
+
+160.102
+-3schläge von der Gemeinde zurückgewiesen werden müssen;
 c) den Hinweis, wonach der über die Post zugestellte Übermittlungsumschlag
 spätestens am Freitag vor dem Urnengang bei der Gemeinde eintreffen
 muss;
-
-160.102
--3d) den Hinweis, dass die Hinterlegung des Übermittlungsumschlags bei der
+d) den Hinweis, dass die Hinterlegung des Übermittlungsumschlags bei der
 Gemeinde während den von der Gemeinde angegebenen Zeiten erfolgen
 muss, spätestens aber am Freitag vor dem Urnengang um 17 Uhr.
-Art. 8
+Art. 9
 Rücksendungsblatt
 1
 Das Rücksendungsblatt wird vom Kanton vorbereitet und von der Gemeinde
 vervollständigt. Nebst dem Namen und dem Wappen der Gemeinde sowie
 dem Datum und der Art des Urnengangs, muss es alle Angaben enthalten,
-welche die Identifizierung des Wählers ermöglichen (Name, Vorname, Geschlecht, Geburtsjahr und Adresse). Es muss auch erwähnen, dass der Wähler
-seine Unterschrift anbringen muss, andernfalls die Stimmabgabe ungültig ist.
+welche die Identifizierung des Stimmbürgers ermöglichen (Name, Vorname,
+Geschlecht, Geburtsjahr und Adresse). Es muss auch erwähnen, dass der
+Stimmbürger seine Unterschrift anbringen muss, andernfalls die Stimmabgabe
+ungültig ist.
 2
 Jedesmal, wenn das Stimmvolk zu einem Urnengang einberufen wird, ist ein
 neues Rücksendungsblatt auszustellen.
-Art. 9
+Art. 10
 Stimmkarte
 1
 Um seine Kontrollen zu vereinfachen, kann der Gemeinderat die permanente
 oder nicht permanente Stimmkarte einführen.
 2
 Der Gemeinderat kann beschliessen, dass das Rücksendungsblatt als Stimmkarte dient. In diesem Fall kann die Stimmabgabe an der Urne nur durch Vorweisung des Rücksendungsblattes erfolgen.
-Art. 10
+Art. 11
 Verlust der Stimmkarte
 1
-Stimmbürger, die ihre Stimmkarte oder das als Stimmkarte dienende Rücksendungsblatt (Art. 9 Abs. 2) verloren oder nicht erhalten haben, können bei
-der Gemeindeverwaltung ein Doppel verlangen. Das Gesuch muss spätestens
-am Freitag vor dem Urnengang um 17 Uhr gestellt werden.
+Stimmbürger, die ihre Stimmkarte oder das als Stimmkarte dienende Rücksendungsblatt (Art. 10 Abs. 2) verloren oder nicht erhalten haben, können bei
+der Gemeindeverwaltung ein Doppel davon verlangen.
 2
 Die neue Stimmkarte oder das neue Rücksendungsblatt muss den Aufdruck
-«Doppel oder Duplikata» tragen. Diese werden dem Wähler persönlich ausgehändigt, gegebenenfalls unter Vorweisung einer Identitätskarte und gegen
-Empfangsbestätigung. Das Wahlbüro stellt sicher, dass diese Wähler nicht
-zweimal stimmen können.
-Art. 11
-Verlust des Stimmmaterials
-Der Wähler, der das ihm zugestellte Stimmmaterial verloren oder unabsichtlich vernichtet hat, kann dieses erneut bei der Gemeindeverwaltung verlangen.
+«Doppel oder Duplikata» tragen. Diese werden dem Stimmbürger persönlich
+ausgehändigt, gegebenenfalls unter Vorweisung einer Identitätskarte und gegen Empfangsbestätigung. Das Wahlbüro stellt sicher, dass diese Stimmbürger nicht zweimal stimmen können.
 Art. 12
+Verlust des Stimmmaterials
+Der Stimmbürger, der das ihm zugestellte Stimmmaterial verloren hat, kann
+dieses erneut bei der Gemeindeverwaltung verlangen.
+Art. 13
 Modalitäten der Stimmabgabe
-Der Wähler, der brieflich abstimmen will, legt seinen Stimmzettel in das entsprechende Stimmkuvert, auf welchem er keine Angaben machen darf, die auf
-dessen Herkunft schliessen lassen. Er legt sodann das oder die Stimmkuverts,
-gegebenenfalls mit der Stimmkarte, in den Übermittlungsumschlag. Er unterschreibt das Rücksendungsblatt und bringt, sofern die Empfängergemeinde
-nicht vorgedruckt ist, die Adresse der Gemeindeverwaltung an; anschliessend
-schiebt der Wähler das Rücksendungsblatt derart in den Übermittlungsumschlag, dass die Adresse der Empfängergemeinde im Sichtfenster erscheint.
-Sodann verschliesst er den Übermittlungsumschlag.
+1
+Der Stimmbürger, der brieflich oder durch Hinterlegung bei der Gemeinde
+abstimmen will, legt seinen Stimmzettel in das entsprechende Stimmkuvert,
+auf welchem er keine Angaben machen darf, die auf dessen Herkunft schliessen lassen.
+2
+Er legt sodann das oder die Stimmkuverts, gegebenenfalls mit der Stimmkarte, in den Übermittlungsumschlag.
 
 160.102
--4Art. 13
+-43
+
+Er unterschreibt das Rücksendungsblatt und bringt, sofern die Empfängergemeinde nicht vorgedruckt ist, die Adresse der Gemeindeverwaltung an.
+4
+Er schiebt das Rücksendungsblatt derart in den Übermittlungsumschlag, dass
+die Adresse der Empfängergemeinde im Sichtfenster erscheint. Sodann verschliesst er den Übermittlungsumschlag.
+Art. 14
 Zustellung über die Post
 1
-Übt der Wähler seine briefliche Stimmabgabe auf postalischem Weg aus, so
-frankiert er den Übermittlungsumschlag gemäss massgebendem Posttarif und
-übergibt die Sendung einem Postbüro.
+Übt der Stimmbürger seine briefliche Stimmabgabe auf postalischem Weg
+aus, frankiert er den Übermittlungsumschlag gemäss massgebendem Posttarif,
+andernfalls die Stimmabgabe ungültig ist, und übergibt die Sendung einem
+Postbüro.
 2
 Die Sendung muss bei der Gemeindeverwaltung spätestens am Freitag, der
-der Wahl oder Abstimmung vorausgeht, eintreffen. Diese trifft alle geeigneten
-Massnahmen, damit die Sicherheit der erhaltenen Sendungen gewährleistet ist.
+der Wahl oder der Abstimmung vorausgeht, eintreffen. Die zu spät eintreffenden Übermittlungsumschläge werden nicht geöffnet. Die Gemeinde bewahrt
+diese bis zum Ablauf der Beschwerdefrist auf und vernichtet diese sodann
+zusammen mit dem Stimmmaterial (Art. 88 GPR).
 3
-Die Gemeinde verweigert nicht oder ungenügend frankierte Umschläge, die
-ihr auf postalischem Weg zugegangen sind.
-Art. 14
+Die Gemeinde hat die Annahme von nicht oder ungenügend frankierten Übermittlungsumschlägen, die ihr auf postalischem Weg zugegangen sind, zu
+verweigern.
+Art. 15
 Hinterlegung bei der Gemeinde
 1
-Der Wähler kann seine briefliche Stimmabgabe ausüben, indem er den verschlossenen Übermittlungsumschlag direkt bei der Gemeindekanzlei in die
-Urne oder in den hierfür bestimmten speziellen Behälter legt. Diese Hinterlegung kann erfolgen, sobald der Stimmbürger das Stimmmaterial erhalten hat
-und bis Freitag, der dem Urnengang vorausgeht, 17 Uhr.
+Der Stimmbürger kann seine Stimme abgeben, indem er den verschlossenen
+Übermittlungsumschlag direkt auf der Gemeindekanzlei in die dafür vorgesehene versiegelte Urne legt. Diese Hinterlegung kann erfolgen, sobald der
+Stimmbürger das Stimmmaterial erhalten hat und bis Freitag, der dem Urnengang vorausgeht, 17 Uhr.
 2
 Die Gemeinde erwähnt in der Anzeige zur Einberufung der Urversammlung
-die Zeiten, während denen diese Hinterlegung erfolgen kann. Diese Hinterlegung muss mindestens während zwei Stunden jeweils am Donnerstag und
-Freitag, die dem Urnengang vorausgehen, möglich sein.
+die Tage und die Zeiten, während denen diese Hinterlegung erfolgen kann.
+Diese Hinterlegung muss mindestens während zwei Stunden jeweils am Donnerstag und Freitag, die dem Urnengang vorausgehen, möglich sein.
 3
-Der Gemeinderat trifft alle Massnahmen, die für die Sicherstellung des absoluten Stimmgeheimnisses und der Unverletzlichkeit des Stimmmaterials (Urnen, versiegelte Behälter usw.) notwendig sind.
-Art. 15
+Der Gemeinderat trifft alle Massnahmen, die für die Sicherstellung des absoluten Stimmgeheimnisses und der Unverletzlichkeit des Stimmmaterials (versiegelte Urne, usw.) notwendig sind.
+Art. 16
+Sicherheitsmassnahmen
+1
+Die Gemeinden sehen zwei Urnen vor, die eine für die briefliche Stimmabgabe und die andere für die Stimmabgabe durch Hinterlegung.
+2
+Beide Urnen müssen vor dem für den Empfang der Stimmen vorgesehenen
+Datum in Anwesenheit von mindestens drei Mitgliedern des Auszählbüros
+versiegelt werden. Die Siegel dürfen während des Urnengangs nur in Anwesenheit von drei Mitgliedern des Auszählbüros entfernt werden. Diese treffen
+alle notwendigen Vorkehren zur Gewährleistung der Unversehrtheit des
+Stimmmaterials.
+3
+Die Urne, welche für die Stimmabgabe durch Hinterlegung vorgesehen ist,
+muss während den Zeiten, an denen die Stimmabgabe durch Hinterlegung
+möglich ist, unter ständiger Aufsicht einer Person der Gemeindeverwaltung
+bleiben. Ausserhalb dieser Zeiten ist sie an einem sicheren Ort aufzubewah-
+
+160.102
+-5ren.
+4
+Die Übermittlungsumschläge, welche über den Postweg zugesandt wurden,
+sind unter der Verantwortung des Gemeindeschreibers oder des durch den
+Gemeinderat bezeichneten Verantwortlichen unmittelbar nach deren Empfang
+in die versiegelte Urne einzuwerfen.
+5
+Der Gemeinderat beschliesst ebenfalls alle erforderlichen Massnahmen, um
+die Unversehrtheit des Stimmmaterials und das Stimmgeheimnis vor, während
+und nach dem Urnengang zu gewährleisten.
+Art. 17
 Stimmabgabe an der Urne
 1
 Der Stimmbürger, der sich an die Urne begibt, muss seine Stimmkarte oder
-das als Stimmkarte dienende Rücksendungsblatt vorweisen (Art. 9 Abs. 2).
-Liegen diese nicht vor, so wird der Stimmbürger dennoch zur Stimmabgabe
+das als Stimmkarte dienende Rücksendungsblatt vorweisen (Art. 10 Abs. 2).
+Liegt diese nicht vor, so wird der Stimmbürger dennoch zur Stimmabgabe
 zugelassen, wenn er seine Identität ausweisen kann. Das Büro vergewissert
-sich, dass diese Person nicht brieflich oder in einer anderen Sektion gestimmt
-hat (Art. 64 GPR).
+sich, dass diese Person nicht brieflich oder durch Hinterlegung bei der Gemeinde oder in einer anderen Sektion gestimmt hat (Art. 64 GPR).
 2
 Die anlässlich der Stimmabgabe an der Urne eingesammelten Stimmkarten
 sind getrennt von den Stimmkarten aufzubewahren, die von der brieflichen
-Stimmabgabe herkommen.
+Stimmabgabe oder der Stimmabgabe durch Hinterlegung bei der Gemeinde
+herkommen.
 3
 Der Stimmbürger muss grundsätzlich die Stimmzettel und Stimmkuverts
 verwenden, welche ihm vorgängig zugestellt wurden.
-Art. 16
+Art. 18
 Übermittlung der Stimmen
-a) Stimmabgabe über die Post
-Der Gemeindepräsident stellt sicher, dass die Briefkästen und Postfächer
-der Gemeindeverwaltung ein letztes Mal am Freitag, der dem Urnengang
-vorausgeht, nach 17 Uhr geleert werden. Er leitet die auf postalischem
-Weg erhaltenen Sendungen vor Eröffnung des Urnengangs vom Samstag
-in ungeöffnetem Zustand an das Wahlbüro weiter.
-b) Stimmabgabe durch Hinterlegung auf der Gemeinde
-Die Urnen, die der Stimmabgabe durch Hinterlegung auf der Gemeindeverwaltung gedient haben, sind vom Wahlbüro vor Eröffnung des Urnen-
-
-160.102
--5gangs vom Samstag zu leeren. Vor diesem Zeitpunkt dürfen die Urnen nur
-in Gegenwart von mindestens drei Mitgliedern des Wahlbüros geöffnet
-werden. Der Urneninhalt ist sodann zu versiegeln und von den anwesenden
-Personen zu unterzeichnen.
-Art. 17
+1
+Für die briefliche Stimmabgabe stellt der Gemeindepräsident sicher, dass die
+Briefpost von der Gemeindeverwaltung am Freitag, der dem Urnengang vorausgeht, nach 17 Uhr, ein letztes Mal abgeholt wird.
+2
+Die Urnen, die der brieflichen Stimmabgabe und der Stimmabgabe durch
+Hinterlegung bei der Gemeinde gedient haben, sind vom Auszählbüro vor der
+Eröffnung des Urnengangs vom Samstag zu leeren. Vor diesem Zeitpunkt
+dürfen die Urnen nur in Gegenwart von mindestens drei Mitgliedern des Auszählbüros geöffnet werden. Der Urneninhalt ist sodann zu versiegeln und von
+den anwesenden Personen zu unterzeichnen.
+Art. 19
 Teilauszählung
 1
-Das Auszählbüro öffnet die Übermittlungsumschläge, prüft die Stimmberechtigung des Absenders und legt die Stimmkuverts, ohne diese zu öffnen, in
-die entsprechende Urne.
+Vor der Öffnung der Stimmbüros öffnet das Auszählbüro die Übermittlungsumschläge, prüft die Stimmberechtigung des Absenders und legt die Stimmkuverts, ohne diese zu öffnen, in die entsprechende Urne.
 2
-Die Namen der Stimmbürger, die auf postalischem Weg oder durch Hinterlegung gestimmt haben, werden in das Stimmregister unter Angabe der
-Stimmart eingetragen.
+Die Namen der Stimmbürger, die brieflich oder durch Hinterlegung bei der
+Gemeinde gestimmt haben, werden in das Register der Stimmenden unter
+Angabe der Stimmart eingetragen.
 3
-Das Auszählbüro ist frühzeitig einzuberufen, um diese Handlungen (Teilauszählung) vor der Eröffnung des Urnengangs vom Samstag zu ermöglichen.
+Das Auszählbüro ist frühzeitig einzuberufen, um diese Handlungen (Teilauszählung) vor der amtlichen Eröffnung des Urnengangs vom Samstag zu ermöglichen.
 4
 In den Gemeinden, in denen sektionsweise gestimmt wird, werden diese
 Handlungen vom Hauptbüro vorgenommen.
-Art. 18
-Kommunale Wahlen
-1
-Bei kommunalen Wahlen ist das Wahlbüro nicht berechtigt, eine Teilauszählung vorzunehmen. Es prüft die Stimmberechtigung in folgender Reihenfolge:
-1. Stimmabgabe an der Urne; 2. briefliche Stimmabgabe.
-2
-Die brieflichen Stimmabgaben von Personen, die bereits an der Urne abgestimmt haben, werden zur Seite gelegt, und zusammen mit dem Stimmmaterial aufbewahrt.
-3
-Die vorliegende Bestimmung ist nicht anwendbar, wenn diese Wahlen
-gleichzeitig mit einem eidgenössischen oder kantonalen Urnengang stattfinden.
-Art. 19
-Ungültigkeit der brieflichen Stimmabgabe
-1
-Die briefliche Stimmabgabe ist ungültig, wenn:
-a) der Wähler nicht den amtlichen Übermittlungsumschlag und das amtliche
-Stimmkuvert benützt hat;
-b) die Stimmkarte fehlt oder das Rücksendungsblatt nicht die handschriftliche
-Unterschrift des Wählers trägt;
-c) der Übermittlungsumschlag nach der festgesetzten Frist bei der Gemeinde
-eintrifft;
-d) der Übermittlungsumschlag nicht über die Post zugestellt oder nicht in die
-auf der Gemeindeverwaltung bereitgestellte Urne beziehungsweise in den
-zu diesem Zweck vorgesehenen speziellen Behälter gelegt wurde;
-e) die Stimmkuverts Angaben enthalten, die auf deren Herkunft schliessen
-lassen; diese werden nicht geöffnet.
-2
-Die verspätet eingetroffenen Übermittlungsumschläge werden ungeöffnet
-aufbewahrt. Die Gemeinde bewahrt sie bis zum Ablauf der Beschwerdefrist
-auf.
 
 160.102
--63
+-6Art. 20
 
+Ungültigkeit der brieflichen Stimmabgabe und der Stimmabgabe
+durch Hinterlegung bei der Gemeinde
+1
+Die briefliche Stimmabgabe oder die Stimmabgabe durch Hinterlegung bei
+der Gemeinde sind ungültig:
+a) wenn der Stimmbürger nicht den amtlichen Übermittlungsumschlag und
+die amtlichen Stimmkuverts benützt hat;
+b) wenn die Stimmkarte fehlt oder das Rücksendungsblatt nicht die handschriftliche Unterschrift des Stimmbürgers trägt;
+c) wenn der Übermittlungsumschlag nicht über die Post zugestellt oder nicht
+in die auf der Gemeindeverwaltung bereitgestellte versiegelte Urne gelegt
+wurde (z.B. Einwerfen des Übermittlungsumschlags in den Briefkasten der
+Gemeindeverwaltung);
+d) wenn ein Übermittlungsumschlag das Stimmmaterial von mehreren
+Stimmbürgern enthält (gruppierter Versand);
+e) wenn die Stimmkuverts Angaben enthalten, die auf deren Herkunft schliessen lassen; diese werden nicht geöffnet.
+2
 Die in Artikel 77 des Gesetzes über die politischen Rechte aufgelisteten Ungültigkeitsgründe der Stimmzettel bleiben vorbehalten.
-Art. 20 Portokosten
-Die Frankierung der Postsendungen geht zu Lasten des Absenders.
 Art. 21
+Portokosten
+Die Frankierung der Postsendungen geht zu Lasten des Absenders.
+Art. 22
 Bestellung von Stimmmaterial
 1
 Die Gemeinden bestellen beim Staatsökonomat die Übermittlungsumschläge, die Stimmkuverts und die Rücksendungsblätter.
 2
-Der Kanton liefert den Gemeinden unentgeltlich die Übermittlungsumschläge und die Stimmkuverts für die eidgenössischen und kantonalen Urnengänge
-und zum Selbstkostenpreis für die kommunalen Urnengänge.
+Der Kanton liefert den Gemeinden die Übermittlungsumschläge und die
+Stimmkuverts für die eidgenössischen und kantonalen Urnengänge unentgeltlich und für die kommunalen Urnengänge zum Selbstkostenpreis.
 3
-Die Rücksendungsblätter werden vom Kanton vorbereitet und von den Gemeinden vervollständigt. Die Gemeinden dürfen die Rücksendungsblätter,
-wobei diese die Angaben gemäss Artikel 8 Absatz 1 zu enthalten haben, selber erstellen.
+Die Rücksendungsblätter werden vom Kanton vorbereitet und von den Gemeinden vervollständigt. Die Gemeinden dürfen die Rücksendungsblätter
+selber erstellen, wobei diese die Angaben gemäss Artikel 9 Absatz 1 zu enthalten haben.
+Art. 23
+Aufhebung geltenden Rechts
+Die Verordnung über die briefliche Stimmabgabe vom 17. November 2004
+wird aufgehoben.
 Art. 22
 Genehmigung
 1
 Die vorliegende Verordnung unterliegt der Genehmigung des Bundes.1
 2
-Sie tritt am 1. Januar 2005 in Kraft.
-So angenommen im Staatsrat zu Sitten, den 17. November 2004.
-Der Präsident des Staatsrats: Jean-René Fournier
+Sie tritt nach ihrer Veröffentlichung im Amtsblatt in Kraft.
+So beschlossen im Staatsrat zu Sitten, den 12. März 2008.
+Der Präsident des Staatsrats: Jean-Jacques Rey-Bellet
 Der Staatskanzler: Henri v. Roten
 1
 
-Durch die Bundeskanzlei genehmigt am 24. November 2004
+Genehmigt durch die Bundeskanzlei am 20. März 2008
