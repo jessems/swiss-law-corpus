@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1981/1066_1066_1066"
 title: "Verordnung des UVEK vom 4. Mai 1981 über die Verkehrsregeln für Luftfahrzeuge (VVR)"
 short: "VVR"
 lang: "de"
-version: "2006-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1066_1066_1066/20061201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1066_1066_1066-20061201-de-pdf-a.pdf"
+version: "2008-03-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1066_1066_1066/20080313/de/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1066_1066_1066-20080313-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des UVEK
 748.121.11
 
 (VVR)1
-vom 4. Mai 1981 (Stand am 28. November 2006)
+vom 4. Mai 1981 (Stand am 13. März 2008)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation2,
@@ -1191,10 +1191,8 @@ Verkehrsfluss einzufügen;
 b.
 
 unter Vorbehalt anderslautender ATC-Freigaben die Kurven nach dem Start
-und vor der Landung nach links durchzuführen oder die im AIP veröffentlichten oder in anderer geeigneter Weise bekannt gemachten An- und
-Abflugverfahren zu befolgen; sind für Helikopter keine besonderen Verfahren festgelegt worden, so wählen sie ihre Flugwege so, dass der übrige
-Verkehrsfluss nicht gestört wird und lärmempfindliche Gebiete soweit als
-möglich geschont werden.
+und vor der Landung nach links durchzuführen oder die im AIP veröffentlichten oder in anderer geeigneter Weise bekannt gemachten An- und Abflugverfahren zu befolgen; sind für Helikopter keine besonderen Verfahren
+festgelegt worden, so wählen sie ihre Flugwege so, dass der übrige Verkehrsfluss nicht gestört wird und lärmempfindliche Gebiete soweit als möglich geschont werden.
 
 2 Luftfahrzeuge im Flug, die nicht am Flugplatzverkehr teilnehmen wollen, haben
 
@@ -1447,8 +1445,7 @@ Verkehrsregeln
 
 c.
 
-wird festgestellt, dass die gemeldete Überflugzeit des nächsten Meldepunktes oder die gemeldete Ankunftszeit am Zielflugplatz um mehr als drei
-Minuten abweicht, so ist der berichtigte Wert der zuständigen Flugverkehrsleitstelle so bald wie möglich zu melden.
+wird festgestellt, dass die gemeldete Überflugzeit des nächsten Meldepunktes oder die gemeldete Ankunftszeit am Zielflugplatz um mehr als drei Minuten abweicht, so ist der berichtigte Wert der zuständigen Flugverkehrsleitstelle so bald wie möglich zu melden.
 
 Art. 3039
 
@@ -1570,8 +1567,7 @@ der Flug wird nach dem geltenden Flugplan fortgesetzt;
 
 b.
 
-über der Navigationshilfe des Zielflugplatzes wird der Sinkflug zu dem
-zuletzt erhaltenen und bestätigten voraussichtlichen Anflugszeitpunkt eingeleitet; falls kein solcher erhalten oder bestätigt worden ist, wird möglichst
+über der Navigationshilfe des Zielflugplatzes wird der Sinkflug zu dem zuletzt erhaltenen und bestätigten voraussichtlichen Anflugszeitpunkt eingeleitet; falls kein solcher erhalten oder bestätigt worden ist, wird möglichst
 die voraussichtliche Ankunftszeit nach dem geltenden Flugplan eingehalten;
 
 Fassung gemäss Ziff. I der V des UVEK vom 25. Okt. 2006, in Kraft seit 1. Dez. 2006
@@ -2318,7 +2314,7 @@ gemäss Luftfahrtkarte 1:500 000 und AIP69
 
 Anwendung
 
-Fassung gemäss Ziff. II der V des UVEK vom 25. Okt. 2006, in Kraft seit 1. Dez. 2006 (AS 2006 4279 4701).
+Fassung gemäss Ziff. II der V des UVEK vom 28. Febr. 2008 (AS 2008 639).
 Die Publikationen können beim Bundesamt für Zivilluftfahrt, 3003 Bern, eingesehen oder bezogen werden.
 
 In der Schweiz nicht verwendet
@@ -2327,14 +2323,14 @@ In der Schweiz nicht verwendet
 – Nahkontrollbezirke mit starkem IFR-Verkehr
 – Jura-Mittelland FL100 bis FL195
 − Luftstrasse in Alpen
-– Alpen während mil. Flugbetriebszeiten
-FL130 bis FL195
+– Alpen:
+– während mil. Flugbetriebszeiten FL130 bis FL195,
 ausserhalb mil. Flugbetriebszeiten FL150 bis FL195
 – Nahkontrollbezirke mit IFR-Verkehr
 − Kontrollzonen
-– 600 mAGL bis D bzw. C
+– 600 mAGL bis C
 – Nahkontrollbezirke mit wenig IFR-Verkehr
-− Jura-Mittelland unter FL 100
+− Jura-Mittelland über FL 100
 In der Schweiz nicht verwendet
 – Grund bis 600 mAGL
 

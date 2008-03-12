@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1981/1066_1066_1066"
 title: "Ordonnance du DETEC du 4 mai 1981 concernant les règles de l'air applicables aux aéronefs (ORA)"
 short: "ORA"
 lang: "fr"
-version: "2006-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1066_1066_1066/20061201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1066_1066_1066-20061201-fr-pdf-a.pdf"
+version: "2008-03-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1066_1066_1066/20080313/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1066_1066_1066-20080313-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ aux aéronefs
 748.121.11
 
 (ORA)1
-du 4 mai 1981 (Etat le 28 novembre 2006)
+du 4 mai 1981 (Etat le 13 mars 2008)
 
 Département fédéral de l’environnement, des transports, de l’énergie
 et de la communication2,
@@ -1954,8 +1954,8 @@ Hauteurs minimales de vol
 Art. 44
 1 En vol VFR, les hauteurs minimales suivantes doivent être respectées:
 
-a.55 au moins 300 m au-dessus des zones à forte densité des agglomérations et
-au-dessus des lieux où se déroulent de grandes manifestations;
+a.55 au moins 300 m au-dessus des zones à forte densité des localités et au-dessus
+des lieux où se déroulent de grandes manifestations;
 b.
 
 ailleurs, au moins 150 m au-dessus du sol ou de l’eau.
@@ -2001,8 +2001,7 @@ pente.
 
 Nouvelle teneur selon le ch. I de l’O du DETEC du 25 oct. 2006, en vigueur depuis le
 1er déc. 2006 (RO 2006 4279).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 25 oct. 2006, en vigueur depuis le
-1er déc. 2006 (RO 2006 4279).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 28 fév. 2008 (RO 2008 639).
 
 25
 
@@ -2431,24 +2430,21 @@ requise
 
 748.121.11
 
-Principaux domaines d’utilisation
-
-Classes
-
 31
 
 67
 68
 
 F
+G
 
 E
-
-Utilisation complémentaire
 
 conformément à la carte aéronautique 1:500 000
 et à l’AIP
 
+conformément à la carte aéronautique 1:500 000
+et à l’AIP
 conformément à la carte aéronautique 1:500 000
 et à l’AIP
 
@@ -2457,7 +2453,7 @@ et à l’AIP68
 
 Utilisation complémentaire
 
-Nouvelle teneur selon le ch. II de l’O du DETEC du 25 oct. 2006, en vigueur depuis le 1er déc. 2006 (RO 2006 4279 4701).
+Nouvelle teneur selon le ch. II de l’O du DETEC du 28 fév. 2008 (RO 2008 639).
 Ces publications peuvent être consultées ou demandées à l’Office fédéral de l’aviation civile, 3003 Berne.
 
 N’est pas utilisée en Suisse
@@ -2467,16 +2463,17 @@ N’est pas utilisée en Suisse
 – Jura-Plateau FL 100 jusqu’au FL 195
 – Voies aériennes dans les Alpes
 – Alpes:
-durant les heures d’exploitation
+– durant les heures d’exploitation
 MIL FL 130 jusqu’au FL 195
 hors des heures d’exploitation
 MIL FL 150 jusqu’au FL 195
 – Autres régions de contrôle terminales avec trafic IFR
 – Zones de contrôle
-– 600 m AGL jusqu’à D, voire C
+– 600 m AGL jusqu’à C
 – Régions de contrôle terminales avec peu de trafic IFR
-– Jura-Plateau au-dessous du FL 100
+– Jura-Plateau au-dessus du FL 100
 N’est pas utilisée en Suisse
+– Sol jusqu’à 600 m AGL
 
 A
 B
@@ -2500,7 +2497,9 @@ oui
 
 RadioVHF
 
-Equipement
+non
+
+non
 
 VFR oui: au-dessus de VFR
 7000 ft AMSL code
@@ -2511,51 +2510,29 @@ oui, hors CTR
 
 oui
 
-Transpondeur pour
-aéronefs à moteur
+Transpondeur A/C
+pour aéronefs à moteur
 
 Appendice 267
 
 748.121.11
 
-32
-
-G
+748.121.11
 
 Aviation
 
-– Sol jusqu’à 600 m AGL
-
-conformément à la carte aéronautique 1:500 000
-et à l’AIP
-
-non
-
-Transpondeur pour
-aéronefs à moteur
-
-non
-
-RadioVHF
-
-748.121.11
-
-Règles de l’air applicables aux aéronefs
-
-748.121.11
 Appendice 2a69
 
 69
 
+32
+
 Introduit par le ch. I de II 1 de l’O du DETEC du 3 fév. 1992 (RO 1992 548). Abrogé par
 le ch. III de l’O du DETEC du 21 fév. 2001 (RO 2001 511).
 
-33
+Règles de l’air applicables aux aéronefs
 
 748.121.11
-
-Aviation
-
 Appendice 370
 (art. 12)
 
@@ -2601,14 +2578,14 @@ l’espace aérien utilisé.
 
 70
 
-34
-
 Mis à jour selon le ch. II al. 1 de l’O du DETEC du 11 nov. 1985, en vigueur depuis le
 1er janv. 1986 (RO 1985 1908).
 
+33
+
 748.121.11
 
-Règles de l’air applicables aux aéronefs
+Aviation
 
 Appendice 471
 (art. 18 et 23)
@@ -2664,6 +2641,8 @@ Feux réglementaires des hydravions à flot
 71
 72
 
+34
+
 L’office détermine dans chaque cas particulier les feux supplémentaires dont
 les hydravions doivent être équipés lorsqu’ils se trouvent sur l’eau.
 
@@ -2671,11 +2650,9 @@ Mis à jour selon le ch. I de l’O du DETEC du 10 avril 1989 (RO 1989 560) et l
 de l’O du DETEC du 3 fév. 1992, en vigueur depuis le 2 avril 1992 (RO 1992 548).
 RS 0.748.0
 
-35
-
 748.121.11
 
-Aviation
+Règles de l’air applicables aux aéronefs
 
 Appendice 573
 (art. 46 et 51)
@@ -2924,4 +2901,10 @@ Greenwich orienté vers le pôle nord est utilisé comme référence nord.
 Anciennement appendice 7. Les anciens appendices 5 et 6 ont été abrogés par le ch. II 1
 de l’O du DETEC du 3 fév. 1992 (RO 1992 548).
 
+35
+
+748.121.11
+
 36
+
+Aviation
