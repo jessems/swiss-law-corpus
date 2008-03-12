@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1981/1066_1066_1066"
 title: "Ordinanza del DATEC del 4 maggio 1981 concernente le norme di circolazione per aeromobili (ONCA)"
 short: "ONCA"
 lang: "it"
-version: "2006-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1066_1066_1066/20061201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1066_1066_1066-20061201-it-pdf-a.pdf"
+version: "2008-03-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1066_1066_1066/20080313/it/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1066_1066_1066-20080313-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ per aeromobili
 748.121.11
 
 (ONCA)1
-del 4 maggio 1981 (Stato 28 novembre 2006)
+del 4 maggio 1981 (Stato 13 marzo 2008)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e
 delle comunicazioni2;
@@ -1342,7 +1342,7 @@ Art. 2628
 Manovre sull’acqua
 
 Per evitare collisioni, il pilota di un aeromobile che vola sopra l’acqua deve inoltre
-conformarsi alle prescrizioni fissate nell’allegato 2 OACI.29
+conformarsi alle prescrizioni fissate nell’allegato 2 OACI29.
 
 Sezione 3: Piano di volo
 Art. 27
@@ -2362,12 +2362,55 @@ Aviazione
 
 66
 67
-68
 
 F
 G
 
 E
+
+secondo carta aeronautica 1:500 000 e AIP
+
+secondo carta aeronautica 1:500 000 e AIP
+
+secondo carta aeronautica 1:500 000 e AIP
+
+secondo carta aeronautica 1:500 000 e AIP67
+
+Utilizzazione complementare
+
+Nuovo testo giuta il n. II dell’O del DATEC del 28 feb. 2008 (RU 2008 639).
+Le pubblicazioni sono disponibili e ordinabili presso l’Ufficio federale dell’aviazione civile, 3003 Berna.
+
+Non viene applicata in Svizzera
+Non viene applicata in Svizzera
+– Spazio aereo superiore a FL 195
+– Regioni di controllo terminale con forte traffico IFR
+– Giura-Altipiano FL 100 fino a FL 195
+− Aerovia attraverso le Alpi
+– Alpi: durante le ore di esercizio MIL
+FL 130 fino a FL 195
+fuori dalle ore di esercizio MIL FL150 fino a FL 195
+– Regioni di controllo terminale con traffico IFR
+− Zone di controllo
+– 600 m AGL fino a C
+– Regioni di controllo terminale con poco traffico IFR
+− Giura-Altipiano oltre FL 100
+Non viene applicata in Svizzera
+– Dal suolo fino a 600 m AGL
+
+A
+B
+C
+
+D
+
+Principali campi di utilizzazione
+
+Classi
+
+Utilizzazione delle classi di spazio aereo in Svizzera
+
+Norme di circolazione per aeromobili
 
 Equipaggiamento
 
@@ -2376,10 +2419,6 @@ no
 VFR sì: sopra
 7000 ft AMSL
 codice 7000 inserito
-
-secondo carta aeronautica 1:500 000 e AIP68
-
-secondo carta aeronautica 1:500 000 e AIP
 
 sì, fuori dalla CTR
 
@@ -2404,54 +2443,13 @@ Allegato 266
 
 748.121.11
 
-secondo carta aeronautica 1:500 000 e AIP
-
-secondo carta aeronautica 1:500 000 e AIP67
-
-Utilizzazione complementare
-
-Nuovo testo giuta il n. II dell’O del DATEC del 25 ott. 2006, in vigore dal 1° dic. 2006 (RU 2006 4279 4701).
-Le pubblicazioni sono disponibili e ordinabili presso l’Ufficio federale dell’aviazione civile, 3003 Berna.
-Le pubblicazioni sono disponibili e ordinabili presso l’Ufficio federale dell’aviazione civile, 3003 Berna.
-
-Non viene applicata in Svizzera
-Non viene applicata in Svizzera
-– Spazio aereo superiore a FL 195
-– Regioni di controllo terminale con forte traffico IFR
-– Giura-Altipiano FL 100 fino a FL 195
-− Aerovia attraverso le Alpi
-– Alpi: durante le ore di esercizio MIL
-FL 130 fino a FL 195
-fuori dalle ore di esercizio MIL FL150 fino a FL 195
-– Regioni di controllo terminale con traffico IFR
-− Zone di controllo
-– 600 m AGL fino a D o C
-– Regioni di controllo terminale con poco traffico IFR
-− Giura-Altipiano sotto il FL 100
-Non viene applicata in Svizzera
-– Dal suolo fino a 600 m AGL
-
-A
-B
-C
-
-D
-
-Principali campi di utilizzazione
-
-Classi
-
-Utilizzazione delle classi di spazio aereo in Svizzera
-
-Norme di circolazione per aeromobili
-
 748.121.11
 
 Aviazione
 
-Allegato 2a69
+Allegato 2a68
 
-69
+68
 
 32
 
@@ -2461,7 +2459,7 @@ dell’O del DATEC del 21 feb. 2001 (RU 2001 511).
 Norme di circolazione per aeromobili
 
 748.121.11
-Allegato 370
+Allegato 369
 (art. 12)
 
 Lanci con paracadute fuori dagli aerodromi
@@ -2509,7 +2507,7 @@ I lanci non possono avere inizio prima che un osservatore al suolo abbia
 confermato per radio o per mezzo di segnali che nessun aeromobile si trova
 nello spazio aereo utilizzato.
 
-70
+69
 
 Aggiornato giusta il n. II 1 cpv. 1 dell’O del DATEC dell’11 nov. 1985, in vigore dal
 1° gen. 1986 (RU 1985 1908).
@@ -2520,7 +2518,7 @@ Aggiornato giusta il n. II 1 cpv. 1 dell’O del DATEC dell’11 nov. 1985, in v
 
 Aviazione
 
-Allegato 471
+Allegato 470
 (art. 18 e 23)
 
 Luci regolamentari degli aeromobili
@@ -2568,7 +2566,7 @@ Luci regolamentari degli aeromobili sull’acqua
 
 31
 
-71
+70
 
 34
 
@@ -2584,7 +2582,7 @@ dell’O del DATEC del 3 feb. 1992 (RU 1992 548) e l’art. 22 n. 1 dell’O del
 
 Norme di circolazione per aeromobili
 
-Allegato 572
+Allegato 571
 (art. 46 e 51)
 
 Livelli di crociera
@@ -2830,7 +2828,7 @@ da un sistema di linee parallele al meridiano di Greenwich sovrapposte a una car
 proiezione stereografica polare nella quale il meridiano di Greenwich orientato verso il
 polo nord è impiegato come nord reticolato.
 
-72
+71
 
 Originario all. 7. Gli all. 5 e 6 sono stati abrogati dal n. II 1 dell’O del DATEC del
 3 feb. 1992 (RU 1992 548).
