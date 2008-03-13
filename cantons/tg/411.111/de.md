@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.111"
 title: "Verordnung des Regierungsrates über die Volksschule"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/90902/de"
+version: "2008-03-14"
+source: "https://www.lexfind.ch/tolv/90905/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18316"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ berufsbezogenen Fragen;
 5. Vermittlung und Empfehlung pädagogisch-psychologischer, heilpädagogischer oder ärztlicher Massnahmen;
 6. Beratung bei der Umsetzung integrativer Massnahmen;
 
-1/2008
+2/2008
 
 Dienstleistungen
 
@@ -72,6 +72,8 @@ Weiterbildung
 Schulpsychologische Abklärungen und
 Beratung
 
+Bildungsstatistik
+
 § 3
 1
 Der Kanton fördert die Weiterbildung der Lehrpersonen, Schulleitungen,
@@ -90,13 +92,28 @@ die Schulgemeinden geeignete Räume unentgeltlich zur Verfügung.
 Abklärungsberichte und Untersuchungsergebnisse gehen an den Auftraggeber oder die Auftraggeberin, die Erziehungsberechtigten und in der Regel an die Lehrperson und die Schulleitung.
 1
 
-3. Beiträge
+§ 4a 1)
+1
+Das Departement führt eine Bildungsstatistik. Es bestimmt die zu
+erhebenden Daten.
+2
+Für statistische Zwecke wird mit anonymisierten Daten gearbeitet.
+3
+Zu Beratungs- und zu Dokumentationszwecken können personenbezogene Daten erhoben werden, soweit es sich nicht um besonders
+schützenswerte Daten im Sinne der Datenschutzgesetzgebung handelt und
+der Schutz vor Missbrauch gewährleistet ist.
 
-Leistungen bei
-Zusammenschlüssen
+1) Fassung gemäss RRV vom 11. März 2008.
 
 2
 
+2/2008
+
+Volksschule - RRV
+
+411.111
+
+3. Beiträge
 § 5
 Hat der Zusammenschluss von Primarschulgemeinden für eine frühere
 Schulgemeinde eine Steuererhöhung zur Folge, kann der Kanton die auf
@@ -104,11 +121,8 @@ sie entfallende Mehrbelastung bis zu höchstens 20 Steuerprozenten für
 maximal drei Jahre übernehmen. Das Departement legt den Betrag und
 die Zahlungsmodalitäten fest.
 
-1/2008
-
-Volksschule - RRV
-
-411.111
+Leistungen bei
+Zusammenschlüssen
 
 II. Organisationsgrundlagen in den Schulgemeinden
 1. Allgemein
@@ -131,12 +145,15 @@ Stellen und Elternräten.
 Die für die Personalführung zuständige Person
 1. führt jährliche Mitarbeitergespräche durch;
 2. führt hierzu Unterrichtsbesuche durch;
-3. führt mindestens alle zwei Jahre eine Mitarbeiterbeurteilung mit Zielvereinbarung durch, für Teilzeitangestellte mit einem Anstellungsgrad von unter 50 % mindestens alle drei Jahre.
-2
-Wird die Führung durch ein Behördenmitglied wahrgenommen, muss
-sich dieses entsprechend der Aufgabe in Pädagogik, Personal- und Betriebsführung ausbilden und wie eine eingesetzte Schulleitung regelmässig weiterbilden. Das Amt kann einen Ausbildungsnachweis verlangen.
+3. führt mindestens alle zwei Jahre eine Mitarbeiterbeurteilung mit Zielvereinbarung
+durch,
+für
+Teilzeitangestellte
+mit
+einem
+Anstellungsgrad von unter 50 % mindestens alle drei Jahre.
 
-1/2008
+2/2008
 
 Aufgabe der
 Schulgemeinden
@@ -149,6 +166,14 @@ Personalführung
 
 411.111
 
+Volksschule - RRV
+
+Wird die Führung durch ein Behördenmitglied wahrgenommen, muss
+sich dieses entsprechend der Aufgabe in Pädagogik, Personal- und Betriebsführung ausbilden und wie eine eingesetzte Schulleitung
+regelmässig weiterbilden. Das Amt kann einen Ausbildungsnachweis
+verlangen.
+2
+
 Qualität
 
 Rekurse in der
@@ -157,9 +182,8 @@ Schulgemeinde
 Vertretung an
 Behördensitzungen
 
-Volksschule - RRV
-
 § 9
+1
 Die Schulgemeinden
 1. haben eine Planung der Qualitätssicherung und -entwicklung für
 Organisation, Führung und Unterricht, die sich auf die Schulgemeindeebene und die Schuleinheiten bezieht,
@@ -169,8 +193,6 @@ regelmässig intern, lassen sie kantonal evaluieren und
 2
 Das Departement kann Qualitätsvorgaben zu Schulorganisation, Unterricht, Qualitätsentwicklung und Personal- sowie pädagogischer Führung
 im Rahmen einer Richtlinie festlegen.
-1
-
 § 10
 Rekursverfahren in der Schulgemeinde sind unentgeltlich.
 § 11
@@ -187,8 +209,6 @@ festlegen.
 
 Unterricht
 
-Schulbesuche
-
 4
 
 § 12
@@ -200,22 +220,19 @@ regelmässig besucht und beurteilt. Es besteht ein Konzept für die Besuche
 und die Beurteilung mittels anerkannter Methoden.
 3
 Das Departement kann die Durchführung von standardisierten Beurteilungstests obligatorisch erklären.
+
+2/2008
+
+Volksschule - RRV
+
 § 13
 1
 Die Schulen stehen für Unterrichtsbesuche der Erziehungsberechtigten
 bereit. Weitere Personen können den Unterricht in Absprache mit der
 Lehrperson besuchen.
-
-1/2008
-
-Volksschule - RRV
-
-411.111
-
+2
 Die Schulen können Besuchstage durchführen, die auch an Samstagen
 stattfinden können.
-2
-
 § 14
 1
 Pro Abteilung sind folgende Schülerzahlen anzustreben:
@@ -227,7 +244,8 @@ Pro Abteilung sind folgende Schülerzahlen anzustreben:
 6. Werken, Textilarbeit, Hauswirtschaftsunterricht an Sonderklassen 8.
 2
 Liegen die Schülerzahlen pro Abteilung länger als zwei Jahre mehr als
-20 % über oder mehr als 40 % unter dem Richtwert, ist eine Genehmigung der Schulaufsicht einzuholen.
+20 % über oder mehr als 40 % unter dem Richtwert, ist eine
+Genehmigung der Schulaufsicht einzuholen.
 § 15
 Die Schulen führen für alle Schüler und Schülerinnen individuelle Laufbahnblätter.
 § 16
@@ -246,17 +264,13 @@ Das Schuljahr beginnt am 1. August und endet am 31. Juli.
 2
 Die Ferien umfassen 12 Wochen und verteilen sich wie folgt auf das
 Schuljahr:
-1. im Frühling
-2 Wochen
-2. im Sommer
-5 Wochen
-3. im Herbst
-2 Wochen
-4. im Winter
-2 Wochen
 1
 
-1/2008
+2/2008
+
+411.111
+
+Schulbesuche
 
 Klassengrösse
 
@@ -274,11 +288,19 @@ Ferien
 
 Volksschule - RRV
 
+1. im Frühling
+2 Wochen
+2. im Sommer
+5 Wochen
+3. im Herbst
+2 Wochen
+4. im Winter
+2 Wochen
+3
 Die Schulgemeinde kann die 12. Woche an Pfingsten oder im Herbst einräumen.
 4
 Das Departement legt die Ferientermine fest und erlässt ergänzende
 Regelungen.
-3
 
 Vorzeitige
 Entlassung und
@@ -325,14 +347,17 @@ Leitung erfolgt,
 2. einen anerkannten Nachdiplomkurs zur Ausbildung als Schulleiter
 oder Schulleiterin oder eine gleichwertige Ausbildung absolviert hat
 oder sich spätestens bei Anstellungsbeginn zu einer solchen Ausbildung verpflichtet und
-3. mindestens 42 Stunden Vertiefungskurse absolviert hat oder sich verpflichtet, diese nachzuholen.
 
-1/2008
+2/2008
 
 Volksschule - RRV
 
 411.111
 
+3.
+
+mindestens 42 Stunden Vertiefungskurse absolviert hat oder sich verpflichtet, diese nachzuholen.
+2
 Überdies darf als Schulleiter oder Schulleiterin angestellt werden, wer
 1. über eine anerkannte Ausbildung in Betriebs- oder Personalführung
 verfügt,
@@ -350,8 +375,6 @@ Bei Anstellung noch nicht absolvierte Kurse oder Nachqualifikationen
 sind innert dreier Jahre nachzuholen. Andernfalls ist nach erfolgter
 Mahnung und angemessener Nachfrist die Entlassung in die Wege zu
 leiten.
-2
-
 § 21
 1
 Schulleiter und Schulleiterinnen, die in der gleichen Gemeinde an der
@@ -372,7 +395,7 @@ Für einen Unterrichtsteil erfolgt die Besoldung gemäss der Lohnklasse,
 welche dem für die entsprechende Lehrtätigkeit vorbehaltenen Lohnband
 zugrunde liegt.
 
-1/2008
+2/2008
 
 Schulleitungen
 mit Unterrichtspensen
@@ -441,7 +464,7 @@ Wechsel können auf den Beginn jedes Semesters vorgenommen werden.
 Im Einverständnis mit den Erziehungsberechtigten können sie auch zu
 anderen Zeitpunkten erfolgen.
 
-1/2008
+2/2008
 
 Volksschule - RRV
 
@@ -486,7 +509,7 @@ Die Erziehungsberechtigten haben die Kosten der Aufgabenhilfe zu
 Sind bei einem Schüler oder einer Schülerin aus Gründen wie Krankheit,
 Unfall oder Umzug Wissenslücken entstanden, erteilt die Lehrperson unentgeltlichen Nachhilfeunterricht.
 
-1/2008
+2/2008
 
 Förderung
 
@@ -553,7 +576,7 @@ Regelklasse verbunden werden.
 1
 Timeout-Klassen sind spezielle Sonderklassen, welche der vorübergehenden Beschulung sowie der Beobachtung und Persönlichkeitsförderung verhaltensauffälliger Schüler und Schülerinnen dienen.
 
-1/2008
+2/2008
 
 Volksschule - RRV
 
@@ -601,7 +624,7 @@ Kind wohnt oder sich tatsächlich aufhält;
 Das Departement kann auf Ersuchen von Schulgemeinden mit solchen
 Angeboten die Stundentafel anpassen.
 
-1/2008
+2/2008
 
 Arbeitseinsätze
 
@@ -662,7 +685,7 @@ die ordentliche Unterrichtszeit integriert werden.
 Er kann unentgeltlich in Räumlichkeiten der Schulträger abgehalten
 werden. Die übrigen Kosten gehen zu Lasten der Landeskirchen.
 
-1/2008
+2/2008
 
 Volksschule - RRV
 
@@ -709,7 +732,7 @@ Das Departement erlässt eine ergänzende Richtlinie.
 Nicht öffentlicher
 Unterricht
 
-1/2008
+2/2008
 
 13
 
@@ -751,4 +774,4 @@ Das Gesetz über die Volksschule sowie diese Verordnung treten am 1. Januar 2008
 
 14
 
-1/2008
+2/2008
