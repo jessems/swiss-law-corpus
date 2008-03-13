@@ -4,8 +4,8 @@ sr: "0.748.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1377_1378_1381"
 title: "Convenzione del 7 dicembre 1944 relativa all'aviazione civile internazionale"
 lang: "it"
-version: "2005-07-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20050711/it/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20050711-it-pdf-a.pdf"
+version: "2008-03-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20080314/it/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20080314-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -1225,12 +1225,6 @@ esso ha nominato a rappresentarlo nel Consiglio e delle persone ch’esso propon
 come membri o designa come rappresentanti nei comitati o nelle sottocommissioni
 dell’Organizzazione.
 
-Capo XIII: Altri accordi internazionali
-Art. 64
-
-Accordi in materia di sicurezza
-
-Mediante un voto dell’Assemblea, l’Organizzazione può, per le questioni aeronautiche di sua competenza riferentisi direttamente alla sicurezza universale, concludere
 11
 
 20
@@ -1243,6 +1237,12 @@ Aviazione civile internazionale
 
 0.748.0
 
+Capo XIII: Altri accordi internazionali
+Art. 64
+
+Accordi in materia di sicurezza
+
+Mediante un voto dell’Assemblea, l’Organizzazione può, per le questioni aeronautiche di sua competenza riferentisi direttamente alla sicurezza universale, concludere
 accordi appropriati con qualsiasi organizzazione generale costituita dalle nazioni del
 mondo intero per preservare la pace.
 Art. 65
@@ -1280,14 +1280,6 @@ presentino al Consiglio, alle condizioni poste da quest’ultimo, dei rapporti s
 traffico e sui loro prezzi di costo, come pure dei rapporti sulla loro situazione finanziaria, con l’indicazione, segnatamente, dell’importo e dell’origine di tutte le loro
 entrate.
 
-Capo XV: Aeroporti e altri impianti e servizi di navigazione aerea
-Art. 68
-
-Designazione delle rotte e degli aeroporti
-
-Ogni Stato contraente può, con riserva delle disposizioni della presente Convenzione, designare la rotta da seguire sul suo territorio da qualsiasi servizio aereo
-internazionale, come pure gli aeroporti utilizzabili da detto servizio.
-
 12
 
 RS 0.748.111.2
@@ -1298,6 +1290,13 @@ RS 0.748.111.2
 
 Aviazione civile internazionale
 
+Capo XV: Aeroporti e altri impianti e servizi di navigazione aerea
+Art. 68
+
+Designazione delle rotte e degli aeroporti
+
+Ogni Stato contraente può, con riserva delle disposizioni della presente Convenzione, designare la rotta da seguire sul suo territorio da qualsiasi servizio aereo
+internazionale, come pure gli aeroporti utilizzabili da detto servizio.
 Art. 69
 Miglioramento degli impianti e dei servizi di navigazione aerea
 Il Consiglio, se reputa che gli aeroporti o altri impianti e servizi di navigazione aerea
@@ -1332,7 +1331,14 @@ parte delle spese sono sopportate dal Consiglio a domanda di uno Stato contraent
 quest’ultimo deve o fornire esso stesso tali terreni, conservandone, se lo desidera, la
 proprietà, oppure facilitarne l’utilizzazione da parte del Consiglio a condizioni eque
 e ragionevoli e conformemente alle proprie leggi interne.
+
+22
+
+Aviazione civile internazionale
+
 Art. 73
+
+0.748.0
 
 Spese e ripartizione dei fondi
 
@@ -1343,14 +1349,7 @@ necessari alle operazioni previste nel presente Capo nelle proporzioni precedent
 che vi consentono e le cui imprese di trasporti aerei utilizzano gli impianti e i servizi
 in causa. Il Consiglio può inoltre stabilire contributi ai fondi d’esercizio necessari,
 per gli Stati che vi consentono.
-
-22
-
-Aviazione civile internazionale
-
 Art. 74
-
-0.748.0
 
 Assistenza tecnica e utilizzazione delle entrate
 
@@ -1389,6 +1388,12 @@ costituiscano per il trasporto aereo, delle organizzazioni d’esercizio in comu
 degli organismi internazionali d’esercizio, né di cumulare i loro servizi aerei lungo
 qualsiasi rotta o in qualsiasi regione. Tuttavia, tali organizzazioni o organismi e tali
 servizi cumulativi saranno sottoposti a tutte le disposizioni della presente Convenzione, comprese quelle che si riferiscono alla registrazione presso il Consiglio degli
+23
+
+0.748.0
+
+Aviazione civile internazionale
+
 accordi di cui si tratta. Il Consiglio fissa il modo in cui le disposizioni della presente
 Convenzione sulla nazionalità degli aeromobili saranno applicate agli aeromobili
 esercitati da organismi internazionali d’esercizio.
@@ -1398,13 +1403,7 @@ Atteggiamento del Consiglio
 
 Il Consiglio può raccomandare agli Stati contraenti interessati di costituire organizzazioni in comune per l’esercizio dei servizi aerei lungo qualsiasi rotta o in qualsiasi
 regione.
-
-23
-
-0.748.0
 Art. 79
-
-Aviazione civile internazionale
 
 Partecipazione alle organizzazioni d’esercizio
 
@@ -1443,6 +1442,12 @@ intese. Ogni Stato contraente che, prima di diventare membro dell’Organizzazio
 ha assunto verso uno Stato non contraente o un cittadino di uno Stato contraente o
 d’uno Stato non contraente degli obblighi incompatibili con le disposizioni della
 presente Convenzione, deve prendere senza indugio i provvedimenti necessari per
+24
+
+Aviazione civile internazionale
+
+0.748.0
+
 svincolarsene. Qualora un’impresa di trasporti aerei appartenente ad uno Stato contraente abbia assunto tali obblighi incompatibili, lo Stato di cui ha la nazionalità si
 adopererà per ottenere immediatamente la cessazione di questi obblighi e, in ogni
 caso, li farà cessare non appena sarà giuridicamente possibile, dopo l’entrata in
@@ -1453,12 +1458,6 @@ Registrazione dei nuovi accordi
 
 Con riserva delle disposizioni dell’articolo precedente, ogni Stato contraente ha il
 diritto di concludere qualsiasi accordo compatibile con le disposizioni della presente
-24
-
-Aviazione civile internazionale
-
-0.748.0
-
 Convenzione. Tali accordi saranno immediatamente registrati presso il Consiglio,
 che li pubblicherà non appena possibile.
 Art. 83bis13
@@ -1495,26 +1494,23 @@ In caso di dissenso tra due o più Stati contraenti, relativamente all’interpr
 all’applicazione della presente Convenzione e dei suoi Allegati, che non potesse essere regolato mediante trattative, decide il Consiglio, a richiesta di qualsiasi Stato
 implicato. Nessun membro del Consiglio può votare quando il Consiglio esamina
 una controversia di cui esso è parte in causa. Con riserva dell’articolo 85, ogni Stato
+13
+
+Introdotto dal Prot. del 6 ott. 1980, approvato dall’AF il 26 nov. 1984 e in vigore per la
+Svizzera dal 20 giu. 1997 (RU 2004 3999 3995; FF 1984 I 498).
+
+25
+
+0.748.0
+
+Aviazione civile internazionale
+
 contraente può, contro la decisione del Consiglio, appellarsi ad un tribunale arbitrale
 ad hoc istituito d’intesa con le altre parti contendenti, o alla Corte permanente di
 Giustizia internazionale14. Qualsiasi appello dei genere deve essere notificato al
 Consiglio entro sessanta giorni dalla data alla quale è stata ricevuta la notificazione
 della decisione del Consiglio.
-
-13
-14
-
-Introdotto dal Prot. del 6 ott. 1980, approvato dall’AF il 26 nov. 1984 e in vigore per la
-Svizzera dal 20 giu. 1997 (RU 2004 3999 3995; FF 1984 I 498).
-Ora: Corte internazionale di giustizia (art. 37 dello Statuto della Corte internazionale di
-giustizia - RS 0.193.501).
-
-25
-
-0.748.0
 Art. 85
-
-Aviazione civile internazionale
 
 Procedura d’arbitrato
 
@@ -1548,14 +1544,7 @@ alle disposizioni previste
 Ogni Stato contraente s’impegna a vietare, nello spazio aereo sopra al suo territorio,
 l’esercizio di un’impresa di trasporti aerei appartenente ad uno Stato contraente,
 qualora il Consiglio giudichi che l’impresa di cui si tratta non si conformi a una decisione inappellabile presa conformemente alle disposizioni dell’articolo precedente.
-Art. 88
-
-Sanzioni contro uno Stato che non si conforma
-alle disposizioni previste
-
-L’Assemblea sospende dal diritto di voto in seno all’Assemblea stessa o al Consiglio
-qualsiasi Stato contraente che contravviene alle disposizioni del presente Capo.
-
+14
 15
 16
 
@@ -1565,10 +1554,20 @@ Ora: Corte internazionale di giustizia (art. 37 dello Statuto della Corte intern
 giustizia - RS 0.193.501).
 Ora: Corte internazionale di giustizia (art. 37 dello Statuto della Corte internazionale di
 giustizia - RS 0.193.501).
+Ora: Corte internazionale di giustizia (art. 37 dello Statuto della Corte internazionale di
+giustizia - RS 0.193.501).
 
 Aviazione civile internazionale
 
+Art. 88
+
 0.748.0
+
+Sanzioni contro uno Stato che non si conforma
+alle disposizioni previste
+
+L’Assemblea sospende dal diritto di voto in seno all’Assemblea stessa o al Consiglio
+qualsiasi Stato contraente che contravviene alle disposizioni del presente Capo.
 
 Capo XIX: Guerra
 Art. 89
@@ -1600,17 +1599,28 @@ vigore di ogni Allegato o di ogni emendamento.
 
 Capo XXI: Ratificazioni, adesioni, emendamenti e denunce
 Art. 91
+a)
 
 17
 
 Ratificazione della Convenzione
-
-a)
-
 La presente Convenzione è sottoposta alla ratificazione degli Stati firmatari.
 Gli strumenti di ratificazione saranno depositati negli archivi del Governo
 degli Stati Uniti d’America, il quale notificherà la data di tale deposito ad
 ogni Stato firmatario e aderente.
+
+Non pubblicati nella RU. Questi allegati non figurano nella presente Raccolta. Il loro testo
+e quello delle loro modificazioni possono essere consultati presso l’Ufficio federale
+dell’aviazione civile oppure ottenuti presso l’Organizzazione dell’aviazione civile internazionale:
+Organisation de l’aviation civile internationale, Groupe de la vente des documents
+999, rue de l’Université Montréal, Québec, Canada H3C 5H7 (vedi RU 1999 2691 2692,
+2002 2604 2726, 2006 87).
+
+27
+
+0.748.0
+
+Aviazione civile internazionale
 
 b)
 
@@ -1618,24 +1628,13 @@ Non appena la presente Convenzione avrà raccolto le ratificazioni o adesioni di
 ventisei Stati, essa entrerà in vigore tra questi Stati trenta giorni dopo il deposito del ventiseiesimo strumento. Per ogni Stato che la ratificherà successivamente, essa entrerà in vigore trenta giorni dopo il deposito dello strumento di
 ratificazione di detto Stato.
 
-Non pubblicati nella RU. Questi all. non figurano nella presente Raccolta. Il loro testo e
-quello delle loro modificazioni possono essere consultati presso l’Ufficio federale
-dell’aviazione civile oppure ottenuti presso l’Organizzazione dell’aviazione civile
-internazionale: Organisation de l’aviation civile internationale, Groupe de la vente des
-documents 999, rue de l’Université Montréal, Québec, Canada H3C 5H7 (vedi RU 1999
-2691 2692, 2002 2604 2726, 2006 87, 2008 2941).
-
-27
-
-0.748.0
 c)
-
-Art. 92
-
-Aviazione civile internazionale
 
 Spetterà al Governo degli Stati Uniti d’America di comunicare al Governo di
 ciascuno Stato firmatario e aderente la data dell’entrata in vigore della presente Convenzione.
+
+Art. 92
+
 Adesione alla Convenzione
 
 a)
@@ -1659,6 +1658,7 @@ ed alle condizioni che quest’ultima potrà prescrivere, purché per ogni singo
 ogni Stato invaso od aggredito durante la guerra attuale dallo Stato richiedente,
 abbia dato il suo consenso.
 Art. 94
+a)
 
 Ogni proposta d’emendamento alla presente Convenzione deve essere approvata dai due terzi dell’Assemblea ed entra in vigore, per gli Stati che
 hanno ratificato l’emendamento, dopo ratificazione da parte di un numero di
@@ -1674,29 +1674,25 @@ sua entrata in vigore, cesserà di essere membro dell’Organizzazione e parte
 della Convenzione.
 
 Art. 95
+a)
 
 28
 
 Emendamento alla Convenzione
 
-a)
-
 Denuncia della Convenzione
-
-a)
-
 Ogni Stato contraente può denunziare la presente Convenzione tre anni dopo
 la sua entrata in vigore, mediante notificazione al Governo degli Stati Uniti
 d’America, che ne avvertirà immediatamente tutti gli altri Stati contraenti.
 
+Aviazione civile internazionale
+
 b)
+
+0.748.0
 
 Tale denuncia ha effetto un anno dopo il ricevimento della notificazione ed
 ha effetto soltanto per lo Stato che l’ha data.
-
-Aviazione civile internazionale
-
-0.748.0
 
 Capo XXII: Definizioni
 Art. 96

@@ -4,8 +4,8 @@ sr: "0.748.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1377_1378_1381"
 title: "Übereinkommen vom 7. Dezember 1944 über die internationale Zivilluftfahrt"
 lang: "de"
-version: "2005-07-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20050711/de/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20050711-de-pdf-a.pdf"
+version: "2008-03-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20080314/de/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20080314-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -1607,8 +1607,7 @@ Rat ihre Ablehnung mitgeteilt hat.
 Die Anhänge und ihre Änd. sind in der AS nicht veröffentlicht. Die Texte dieser Anhänge
 und der Änd. können beim Bundesamt für Zivilluftfahrt eingesehen oder bei der Internationalen Zivilluftfahrt-Organisation (Organisation de l’aviation civile internationale,
 Groupe de la vente des documents, 999, rue de l’Université Montréal, Québec, Canada
-H3C 5H7) bezogen werden (siehe AS 1999 2691 2692, 2002 2604 2726, 2006 87, 2008
-2941).
+H3C 5H7) bezogen werden (siehe AS 1999 2691 2692, 2002 2604 2726, 2006 87).
 
 Internationale Zivilluftfahrt
 
