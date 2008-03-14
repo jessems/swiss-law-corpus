@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050"
 title: "Ordinanza del 23 novembre 1994 sull'infrastruttura aeronautica (OSIA)"
 short: "OSIA"
 lang: "it"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050/20020601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3050_3050_3050-20020601-it-pdf-a.pdf"
+version: "2008-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050/20080315/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3050_3050_3050-20080315-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’infrastruttura aeronautica
 748.131.1
 
 (OSIA)
-del 23 novembre 1994 (Stato 4 giugno 2002)
+del 23 novembre 1994 (Stato 15 marzo 2008)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3, 6a, 8, 12, 36, 40, 41, 42 e 111 della legge federale del 21 dicembre 19481 sulla navigazione aerea (LNA),
@@ -29,25 +29,47 @@ Oggetto
 
 La presente ordinanza disciplina la costruzione di infrastrutture aeronautiche (aerodromi e impianti della navigazione aerea) e l’esercizio degli aerodromi. Contiene
 inoltre le disposizioni applicabili agli atterraggi esterni e agli ostacoli alla navigazione aerea.
-Art. 2
+Art. 22
 
 Definizioni
 
-Aerodromo: Superficie definita su terra o sull’acqua, comprendente qualsiasi costruzione o installazione, denominate impianti d’aerodromo, destinata ad essere utilizzata per l’atterraggio, il decollo, lo stazionamento e la manutenzione di aeromobili,
-il traffico di passeggeri e il trasbordo di merci;
-Aeroporto: Aerodromo dove vige l’obbligo di ammettere utenti;
-Area d’atterraggio: Terreno utilizzato per effettuare atterraggi esterni;
-Area d’atterraggio in montagna: Area d’atterraggio, designata espressamente, situata ad un’altitudine superiore a 1100 m;
-Atterraggi esterni: Atterraggi e decolli fuori degli aerodromi;
-Campo d’aviazione: Aerodromo dove non vige l’obbligo di ammettere utenti;
-Capo d’aerodromo: Persona designata dall’esercente dell’aerodromo cui l’Ufficio
-federale dell’aviazione civile ha conferito determinati compiti di sorveglianza;
-Catasto di limitazione degli ostacoli: Piano delle superfici di limitazione degli ostacoli per un aerodromo, un impianto della navigazione aerea o una traiettoria di volo;
-Impianti accessori: Costruzioni e impianti che non fanno parte dell’aerodromo;
+Nella presente ordinanza s’intendono per:
+a.
+
+aerodromo: superficie definita su terra o sull’acqua, comprendente qualsiasi
+costruzione o installazione, denominata impianto d’aerodromo, destinata ad
+essere utilizzata per l’atterraggio, il decollo, lo stazionamento e la manutenzione di aeromobili, il traffico di passeggeri e il trasbordo di merci;
+
+b.
+
+aerodromo IFR: aerodromo nel quale è possibile atterrare e decollare secondo le regole del volo strumentale;
+
+c.
+
+aeroporto: aerodromo dove vige l’obbligo di ammettere utenti;
+
+d.
+
+area d’atterraggio: terreno utilizzato per effettuare atterraggi esterni;
+
+e.
+
+area d’atterraggio in montagna: area d’atterraggio, designata espressamente, situata ad un’altitudine superiore a 1100 m;
+
+f.
+
+atterraggi esterni: atterraggi e decolli fuori degli aerodromi;
+
+g.
+
+campo d’aviazione: aerodromo dove non vige l’obbligo di ammettere utenti;
 
 RU 1994 3050
 1
 RS 748.0
+2
+Nuovo testo giusta il n. I dell’O del 13. feb. 2008, in vigore dal 15 mar. 2008
+(RU 2008 595).
 
 1
 
@@ -55,20 +77,65 @@ RS 748.0
 
 Aviazione
 
-Impianti d’aerodromo: Costruzioni e impianti che, dal punto di vista geografico e
-funzionale, fanno parte dell’aerodromo per quanto concerne la sua finalità e servono
-all’esercizio regolamentare e disciplinato;
-Impianti della navigazione aerea: Impianti radioelettrici di navigazione e telecomunicazione per la gestione e la sicurezza del traffico aereo;
-Obbligo di ammettere utenti: Obbligo per l’esercente di mettere l’aeroporto a disposizione di tutti gli aeromobili ammessi al traffico interno o internazionale in vista di
-un uso disciplinato, secondo le prescrizioni generali sulla navigazione aerea e le disposizioni particolari previste dalla concessione;
-Ostacoli alla navigazione aerea: Costruzioni, installazioni, comprese le gru, le funivie, le linee ad alta tensione, antenne, cavi e fili nonché piantagioni che possono
-ostacolare, mettere in pericolo o impedire la circolazione degli aeromobili o l’esercizio degli impianti della navigazione aerea;
-Piano settoriale dell’infrastruttura aeronautica: Secondo l’articolo 13 della legge
-del 22 giugno 19792 sulla pianificazione del territorio (LPT), piano settoriale dell’infrastruttura dell’aviazione civile svizzera che ha degli effetti sulla pianificazione del
-territorio;3
-Superficie di limitazione degli ostacoli: Superficie che delimita, in direzione del
-suolo, lo spazio aereo che deve restare libero da ostacoli affinché la sicurezza del
-traffico aereo sia garantita.
+h.
+
+capo d’aerodromo: persona designata dall’esercente dell’aerodromo cui
+l’Ufficio federale dell’aviazione civile (ufficio) ha conferito determinati
+compiti di sorveglianza;
+
+i.
+
+catasto delle superfici soggette a misurazione: accertamento ufficiale delle
+superfici soggette a misurazione conformemente all’allegato 15 della Convenzione del 7 dicembre 19443 relativa all’aviazione civile internazionale e
+alle relative norme applicative per un aerodromo IFR;
+
+j.
+
+catasto delle superfici di limitazione degli ostacoli: accertamento ufficiale
+delle superfici di limitazione degli ostacoli conformemente all’allegato 14
+della Convenzione del 7 dicembre 1944 relativa all’aviazione civile internazionale e alle relative norme applicative per un aerodromo, un impianto della
+navigazione aerea o una traiettoria di volo;
+
+k.
+
+impianti accessori: costruzioni e impianti che non fanno parte dell’aerodromo;
+
+l.
+
+impianti d’aerodromo: costruzioni e impianti che, dal punto di vista geografico e funzionale, fanno parte dell’aerodromo per quanto concerne la sua
+finalità e servono all’esercizio regolamentare e disciplinato;
+
+m. impianti della navigazione aerea: impianti radioelettrici di navigazione e
+telecomunicazione per la gestione e la sicurezza del traffico aereo;
+n.
+
+obbligo di ammettere utenti: obbligo per l’esercente di mettere l’aeroporto a
+disposizione di tutti gli aeromobili ammessi al traffico interno o internazionale in vista di un uso disciplinato, secondo le prescrizioni generali sulla
+navigazione aerea e le disposizioni particolari previste dalla concessione;
+
+o.
+
+ostacoli alla navigazione aerea: costruzioni, installazioni, comprese le gru,
+le funivie, le linee ad alta tensione, antenne, cavi e fili nonché piantagioni
+che possono ostacolare, mettere in pericolo o impedire la circolazione degli
+aeromobili o l’esercizio degli impianti della navigazione aerea;
+
+p.
+
+piano settoriale dell’infrastruttura aeronautica: secondo l’articolo 13 della
+legge del 22 giugno 19794 sulla pianificazione del territorio, piano settoriale
+dell’infrastruttura dell’aviazione civile svizzera che ha degli effetti sulla
+pianificazione del territorio;
+
+q.
+
+superficie di limitazione degli ostacoli: superficie che delimita, in direzione
+del suolo, lo spazio aereo che deve restare libero da ostacoli affinché la sicurezza del traffico aereo sia garantita;
+
+r.
+
+TMA: regione di controllo terminale (terminal control area).
+
 Art. 3
 
 Esigenze specifiche della navigazione aerea
@@ -76,46 +143,41 @@ Esigenze specifiche della navigazione aerea
 1 Gli aerodromi devono essere configurati, organizzati e diretti in modo che l’eser-
 
 cizio sia disciplinato e che la sicurezza delle persone e delle cose sia sempre garantita durante le operazioni di preparazione degli aeromobili, d’imbarco, di sbarco, di
-carico e di scarico, di circolazione degli aeromobili e dei veicoli a terra, dei decolli e
-degli atterraggi come pure degli arrivi e delle partenze.4
-1bis Le norme e raccomandazioni dell’Organizzazione dell’aviazione civile internazionale (OACI) che figurano negli allegati 10 e 14 della Convenzione del 7 dicembre 19445 relativa all’aviazione civile internazionale, comprese le relative prescrizioni tecniche, sono direttamente applicabili agli aerodromi, agli ostacoli alla navigazione aerea e alla costruzione degli impianti della navigazione aerea. Sono salve le
-deroghe notificate dalla Svizzera in virtù dell’articolo 38 della Convenzione.6
-2 Le norme e raccomandazioni dell’Organizzazione europea per la sicurezza della
-
-navigazione aerea (EUROCONTROL) sono applicabili alla costruzione degli impianti della navigazione aerea.
-2
 3
-
 4
-5
-6
 
 2
 
-RS 700
-Nuova definizione introdotta dal n. II 6 dell’O del 2 feb. 2000 relativa alla legge federale
-sul coordinamento e la semplificazione delle procedure d’approvazione dei piani
-(RU 2000 703).
-Introdotta dal n. II 6 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento
-e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
 RS 0.748.0
-Originario cpv. 1.
+RS 700
 
 Infrastruttura aeronautica
 
 748.131.1
 
-3 L’Ufficio federale dell’aviazione civile (qui di seguito: ufficio) può emanare istru-
+carico e di scarico, di circolazione degli aeromobili e dei veicoli a terra, dei decolli e
+degli atterraggi come pure degli arrivi e delle partenze.5
+1bis Le norme e raccomandazioni dell’Organizzazione dell’aviazione civile internazionale (OACI) che figurano negli allegati 3, 4, 10, 11, 14 e 15 (allegati OACI)
+della Convenzione del 7 dicembre 19446 relativa all’aviazione civile internazionale,
+comprese le relative prescrizioni tecniche, sono direttamente applicabili agli aerodromi, agli ostacoli alla navigazione aerea, alla misurazione del terreno e alla
+costruzione degli impianti della navigazione aerea. Sono fatte salve le deroghe
+notificate dalla Svizzera in virtù dell’articolo 38 della Convenzione.7
+2 Le norme e raccomandazioni dell’Organizzazione europea per la sicurezza della
 
-zioni e direttive complementari se circostanze particolari lo giustificano nonché autorizzare eccezioni nei singoli casi.
+navigazione aerea (EUROCONTROL) sono applicabili alla costruzione degli impianti della navigazione aerea.
+3 Per concretizzare le norme e le raccomandazioni internazionali di cui ai capo-
+
+versi 1bis e 2, l’ufficio può emanare prescrizioni (direttive e istruzioni) per un elevato
+standard di sicurezza. Se queste prescrizioni sono attuate, si presuppone che i requisiti fissati dalle norme e raccomandazioni internazionali siano soddisfatti. Se si
+deroga alle prescrizioni, si deve fornire all’ufficio la prova che i requisiti sono soddisfatti in altro modo.8
 4 Le norme e le raccomandazioni dell’OACI e dell’EUROCONTROL, nonché le re-
 
 lative prescrizioni tecniche non sono pubblicate nella Raccolta ufficiale. Possono
-essere consultate presso l’ufficio in francese ed inglese; non sono tradotte né in italiano né in tedesco7.
+essere consultate presso l’ufficio in francese ed inglese; non sono tradotte né in italiano né in tedesco9.
 5 Le modifiche delle norme, raccomandazioni e prescrizioni tecniche sono segnalate
-nella Pubblicazione di informazioni aeronautiche (AIP)8.
+nella Pubblicazione di informazioni aeronautiche (AIP)10.
 
-Art. 3a9
+Art. 3a11
 
 Piano settoriale dell’infrastruttura aeronautica
 
@@ -128,7 +190,33 @@ civile svizzera.
 di aeromobili, in particolare l’obiettivo, l’area richiesta, le grandi linee di utilizzo, le
 infrastrutture e le condizioni d’esercizio generali. Descrive inoltre i suoi effetti sulla
 pianificazione del territorio e sull’ambiente.
-Art. 3b10
+5
+6
+7
+8
+9
+10
+11
+
+Introdotta dal n. II 6 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento
+e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
+RS 0.748.0
+Originario cpv. 1. Nuovo testo giusta il n. I dell’O del 13. feb. 2008, in vigore dal 15 mar.
+2008 (RU 2008 595).
+Nuovo testo giusta il n. I dell’O del 13. feb. 2008, in vigore dal 15 mar. 2008
+(RU 2008 595).
+Questi documenti si possono ordinare o ottenere tramite abbonamento presso librerie o
+presso l’OACI.
+Questo doc. è edito dall’ufficio (servizio centrale AIS) e può essere ottenuto in abbonamento.
+Introdotto dal n. II 6 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento
+e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
+
+3
+
+748.131.1
+Art. 3b12
+
+Aviazione
 
 Sorveglianza da parte dell’ufficio
 
@@ -139,34 +227,18 @@ della polizia edilizia come pure quelle della protezione dell’ambiente.
 2 Effettua, o fa effettuare da terzi, i controlli richiesti. Prende le misure necessarie a
 
 mantenere o ristabilire la situazione conforme al diritto.
+2bis Per esercitare la loro attività di vigilanza, le persone che lavorano per l’ufficio e
+
+per Skyguide SA hanno il diritto di accedere in qualsiasi momento agli impianti
+dell’infrastruttura aeronautica. I diritti di accesso eventualmente necessari devono
+essere rilasciati gratuitamente a queste persone.13
 3 Per le prestazioni e le decisioni relative alla sorveglianza, l’esercente dell’aero-
 
-dromo paga le tasse fissate nell’ordinanza del 25 settembre 198911 sulle tasse
+dromo paga le tasse fissate nell’ordinanza del 25 settembre 198914 sulle tasse
 dell’Ufficio federale dell’aviazione civile (OTA) .
 
-7
-8
-9
-10
-11
-
-Questi documenti si possono ordinare o ottenere tramite abbonamento presso librerie o
-presso l’OACI.
-Questo doc. è edito dall’ufficio (servizio centrale AIS) e può essere ottenuto in abbonamento.
-Introdotto dal n. II 6 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento
-e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
-Introdotto dal n. II 6 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento
-e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
-RS 748.112.11
-
-3
-
-748.131.1
-
-Aviazione
-
 Titolo secondo: Aerodromi
-Capitolo 1:12 Gestione e costruzione
+Capitolo 1:15 Gestione e costruzione
 Sezione 1: Disposizioni comuni
 Art. 4
 
@@ -184,7 +256,28 @@ Modifiche del progetto
 Se sono apportate modifiche considerevoli al progetto iniziale in seguito ai pareri
 espressi durante una procedura di approvazione dei piani, di concessione o di autorizzazione, il progetto modificato dev’essere sottoposto nuovamente agli interessati
 perché esprimano un parere oppure, se del caso, dev’essere depositato pubblicamente.
+
+12
+13
+14
+
+15
+
+4
+
+Introdotto dal n. II 6 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento
+e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
+Introdotto dal n. I dell’O del 13. feb. 2008, in vigore dal 15 mar. 2008 (RU 2008 595).
+[RU 1989 2216, 1993 2749, 1995 5219, 1997 2779 n. II 53, 2003 1195 e 2005 2695
+n. II 5. RU 2007 5101 art. 52]. Vedi ora l’O del 28 set. 2007 sugli emolumenti
+dell’Ufficio federale dell’aviazione civile (RS 748.112.11).
+Nuovo testo giusta il n. II 6 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
+
+Infrastruttura aeronautica
+
 Art. 6
+
+748.131.1
 
 Termini di trattazione
 
@@ -205,31 +298,28 @@ Conclusione della procedura d’istruzione
 
 L’autorità che prende la decisione comunica alle parti la conclusione della procedura
 d’istruzione.
-Art. 8
+Art. 816
 
-Capo dell’aerodromo
+Stazione per la preparazione del volo
 
-1 L’esercente dell’aerodromo designa un capo dell’aerodromo. Diritti e doveri fon-
+1 In ogni aerodromo, un incaricato dell’ufficio provvede all’installazione, all’eserci-
 
-damentali come pure i compiti affidatigli sono definiti in un mansionario emanato
-dall’ufficio.
-2 L’ufficio approva la nomina del capo dell’aerodromo se la persona prevista di-
+zio e alla manutenzione di una stazione per la preparazione del volo destinata ai
+piloti.
+2 L’esercente dell’aerodromo mette a disposizione la necessaria infrastruttura.
+3 L’esercente
 
-spone delle conoscenze e dei requisiti necessari a soddisfare il mansionario
-nell’aerodromo in questione.
+dell’aerodromo versa all’incaricato dell’ufficio una contropartita a
+copertura dei costi per l’installazione, l’infrastruttura e la manutenzione della stazione per la preparazione del volo.
 
-12
+4 L’incaricato può fissare come contropartita un importo forfettario. Nel farlo, tiene
 
-4
+conto del tipo di utilizzazione e dell’entità della manutenzione per aerodromo.
+L’importo forfettario fissato come contropartita deve essere approvato dall’ufficio.
+5 In caso di perturbazioni dell’esercizio, l’esercente dell’aerodromo è tenuto a darne
 
-Nuovo testo giusta il n. II 6 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani
-(RU 2000 703).
-
-Infrastruttura aeronautica
-
+immediatamente comunicazione all’incaricato dell’ufficio.
 Art. 9
-
-748.131.1
 
 Esame specifico della navigazione aerea
 
@@ -241,6 +331,26 @@ progetto dal profilo specifico della navigazione aerea. Verifica anche progetti 
 ai sensi dell’articolo 3 e se sono garantite procedure d’esercizio razionali. Esso controlla segnatamente le distanze di sicurezza dalle piste, le vie di rullaggio e le aree di
 stazionamento nonché l’assenza di ostacoli, gli effetti relativi alle misure di sicurezza nella navigazione aerea e la necessità di inserire i dati nella Pubblicazione di
 informazioni aeronautiche (AIP).
+
+16
+
+Nuovo testo giusta il n. I dell’O del 13. feb. 2008, in vigore dal 15 mar. 2008
+(RU 2008 595).
+
+5
+
+748.131.1
+Art. 9a17
+
+Aviazione
+
+Obbligo di rilevazione e di fornitura dei dati
+
+1 L’esercente dell’aerodromo rileva e trasmette all’ufficio i dati relativi all’esercizio
+
+necessari per lo svolgimento dell’attività di vigilanza. Fra essi figurano in particolare
+i dati necessari a fini di protezione dell’ambiente e statistici.
+2 L’ufficio disciplina, attraverso direttive, i dettagli, in particolare per quanto riguarda la qualità dei dati da fornire.
 
 Sezione 2: Concessione per l’esercizio
 Art. 10
@@ -288,21 +398,23 @@ includere un progetto del regolamento d’esercizio.
 
 garanzia del finanziamento se sussistono dubbi fondati sulla capacità del richiedente
 di finanziare impianto ed esercizio dell’aeroporto.
-
-5
-
-748.131.1
 Art. 12
-
-Aviazione
 
 Condizioni per il rilascio della concessione
 
 1 La concessione per l’esercizio è rilasciata a condizione che:
 
 a.
+17
+
+6
 
 l’esercizio dell’impianto sia conforme agli obiettivi e alle esigenze del PSIA;
+Introdotto dal n. I dell’O del 13. feb. 2008, in vigore dal 15 mar. 2008 (RU 2008 595).
+
+Infrastruttura aeronautica
+
+748.131.1
 
 b.
 
@@ -359,28 +471,33 @@ b.
 
 il concessionario, quando trasferisce singoli compiti, non si garantisce di poter imporre in ogni momento istruzioni ai terzi.
 
-2 L’ufficio perde il diritto di sollevare obiezioni se non si pronuncia in merito al tra-
+2 Se non si pronuncia in merito al trasferimento entro 30 giorni, l’ufficio perde il
 
-sferimento entro dieci giorni lavorativi.
+diritto di sollevare obiezioni.18
 Art. 16
 
 Revoca
 
 1 Il Dipartimento revoca la concessione senza corrispondere indennità se:
 
-a.
+18
 
-6
+a.
 
 le condizioni di un’utilizzazione sicura non sono più soddisfatte;
 
-Infrastruttura aeronautica
-
 b.
+
+il concessionario non vuole più assumere i suoi obblighi o li ha violati ripetutamente in modo grave.
+
+Nuovo testo giusta il n. I dell’O del 13. feb. 2008, in vigore dal 15 mar. 2008
+(RU 2008 595).
+
+7
 
 748.131.1
 
-il concessionario non vuole più assumere i suoi obblighi o li ha violati ripetutamente in modo grave.
+Aviazione
 
 2 Se la concessione è stata revocata, il dipartimento può ordinare le misure necessa-
 
@@ -448,19 +565,21 @@ c.
 
 il regolamento d’esercizio possa essere approvato.
 
-7
-
-748.131.1
 Art. 20
-
-Aviazione
 
 Obbligo limitato di ammettere utenti
 
 Il rilascio dell’autorizzazione può essere vincolato all’obbligo di ammettere i decolli
 e gli atterraggi di taluni altri aeromobili nella misura in cui sussista un interesse
 pubblico e sia conforme agli obiettivi e alle esigenze del PSIA.
+
+8
+
+Infrastruttura aeronautica
+
 Art. 21
+
+748.131.1
 
 Trasferimento
 
@@ -522,19 +641,41 @@ d.
 l’utilizzazione degli impianti dell’aerodromo da parte dei passeggeri, degli
 aeromobili e dei veicoli terrestri nonché di altri utenti;
 
-e.13 i servizi di assistenza a terra.
+e.19 i servizi di assistenza a terra.
+Art. 23a20
 
-13
+Manuale dell’aerodromo e gestione della sicurezza
 
-8
+1 Gli aeroporti e l’aerodromo di San Gallo-Altenrhein devono presentare all’ufficio,
+
+per approvazione, un manuale dell’aerodromo corrispondente al documento OACI n.
+
+19
+20
 
 Introdotta dal n. I dell’O del 30 gen. 2002, in vigore dal 1° giu. 2002 (RU 2002 1186).
+Introdotto dal n. I dell’O del 13. feb. 2008, in vigore dal 15 mar. 2008 (RU 2008 595).
 
-Infrastruttura aeronautica
-
-Art. 24
+9
 
 748.131.1
+
+Aviazione
+
+9774 «Manual on Certification of Aerodromes»21 e dimostrare di essere in grado di
+gestire l’aerodromo secondo quanto riportato nel manuale stesso.
+2 Essi devono dimostrare all’ufficio di essere in grado di esercitare un sistema di
+
+gestione della sicurezza funzionante, conformemente al documento OACI n. 9859
+«Safety Management Manual»22.
+3 L’esercente dell’aerodromo aggiorna regolarmente il manuale dell’aerodromo e il
+
+sistema di gestione della sicurezza. Negli aerodromi con traffico internazionale di
+linea e charter, deve fornire almeno ogni tre anni all’ufficio la prova che
+l’aerodromo è gestito secondo queste prescrizioni. Negli altri aerodromi, deve fornire questa prova almeno ogni cinque anni.
+4 Per verificare le prove, l’ufficio può effettuare degli audit.
+
+Art. 24
 
 Domanda
 
@@ -551,16 +692,12 @@ la descrizione degli effetti che il regolamento o la sua modifica ha sia
 sull’esercizio che sul territorio e sull’ambiente. In caso di modifiche sottoposte all’esame dell’impatto sull’ambiente, occorre presentare un rapporto
 relativo all’impatto ambientale e, per gli altri progetti, la prova che le prescrizioni sulla protezione dell’ambiente sono rispettate;
 
-c.
-
-nel caso di modifiche del regolamento d’esercizio che producono effetti
-sull’esercizio dell’aerodromo, tutti i dati necessari ad adeguare o determinare
-il catasto di limitazione degli ostacoli e il catasto d’esposizione al rumore;
-
-d.
-
-se del caso, i progetti volti a modificare le zone di sicurezza degli aeroporti.
-
+c.23 se vi sono effetti sull’esercizio dell’aerodromo: la prova che i requisiti della
+sicurezza della navigazione aerea sono soddisfatti e tutti i dati necessari ad
+adeguare o determinare il catasto di limitazione degli ostacoli;
+d.24 se vi sono effetti sull’esposizione al rumore: tutti i dati necessari a definire le
+immissioni foniche consentite, conformemente all’articolo 37a dell’ordinanza del 15 dicembre 198625 contro l’inquinamento fonico;
+e.26 se del caso, i progetti delle zone di sicurezza dell’aeroporto da modificare.
 Art. 25
 
 Condizioni d’approvazione
@@ -568,8 +705,30 @@ Condizioni d’approvazione
 1 Il regolamento d’esercizio e le sue modifiche sono approvati se:
 
 a.
+21
+22
+23
+24
+25
+26
+
+10
 
 il contenuto è conforme agli obiettivi e alle esigenze del PSIA;
+Questo documento può essere consultato in lingua francese o inglese presso l’ufficio.
+Può anche essere ordinato o richiesto in abbonamento nelle librerie o presso l’OACI.
+Questo documento può essere consultato in lingua francese o inglese presso l’ufficio.
+Può anche essere ordinato o richiesto in abbonamento nelle librerie o presso l’OACI.
+Nuovo testo giusta il n. I dell’O del 13. feb. 2008, in vigore dal 15 mar. 2008
+(RU 2008 595).
+Nuovo testo giusta il n. I dell’O del 13. feb. 2008, in vigore dal 15 mar. 2008
+(RU 2008 595).
+RS 814.41
+Introdotta dal n. I dell’O del 13. feb. 2008, in vigore dal 15 mar. 2008 (RU 2008 595).
+
+Infrastruttura aeronautica
+
+748.131.1
 
 b.
 
@@ -584,13 +743,19 @@ d.
 
 il catasto d’esposizione al rumore può essere stabilito;
 
-e.
+e.27
 
-nel caso degli aeroporti, i piani delle zone di sicurezza sono esposti al pubblico o, nel caso dei campi d’aviazione, il catasto di limitazione degli ostacoli è stato allestito.
+nel caso degli aeroporti, i piani delle zone di sicurezza sono esposti al pubblico o, nel caso dei campi d’aviazione, il catasto delle superfici di limitazione degli ostacoli è stato allestito;
 
-2 Una volta approvato, il regolamento d’esercizio diventa vincolante. Le prescrizioni
+f.28 sono soddisfatti i presupposti per garantire la sicurezza di cui all’articolo 23a.
+2 Una volta approvato, il regolamento d’esercizio diventa vincolante.29
 
-essenziali sull’utilizzazione sono pubblicate nell’AIP.
+Art. 25a30
+
+Pubblicazione
+
+Le principali prescrizioni concernenti l’uso dell’aerodromo sono pubblicate nell’AIP. Fra esse figurano, in particolare, le prescrizioni di cui all’articolo 23 lettere b,
+c, d, nella misura in cui riguardano gli aeromobili.
 Art. 26
 
 Adattamento da parte dell’ufficio
@@ -604,16 +769,26 @@ Art. 27
 Deroghe temporanee al regolamento d’esercizio
 
 Il servizio del controllo della circolazione aerea o il capo dell’aerodromo possono
-prescrivere deroghe temporanee alle procedure operative pubblicate qualora circo-
+prescrivere deroghe temporanee alle procedure operative pubblicate qualora circostanze particolari lo esigano, segnatamente la situazione del traffico o la sicurezza
+dell’aviazione.
 
-9
+27
+28
+29
+30
+
+Nuovo testo giusta il n. I dell’O del 13. feb. 2008, in vigore dal 15 mar. 2008
+(RU 2008 595).
+Introdotta dal n. I dell’O del 13. feb. 2008, in vigore dal 15 mar. 2008 (RU 2008 595).
+Nuovo testo giusta il n. I dell’O del 13. feb. 2008, in vigore dal 15 mar. 2008
+(RU 2008 595).
+Introdotto dal n. I dell’O del 13. feb. 2008, in vigore dal 15 mar. 2008 (RU 2008 595).
+
+11
 
 748.131.1
 
 Aviazione
-
-stanze particolari lo esigano, segnatamente la situazione del traffico o la sicurezza
-dell’aviazione.
 
 Sezione 5: Procedura d’approvazione dei piani
 Art. 27a
@@ -666,9 +841,6 @@ se del caso, i motivi per i quali è possibile rinunciare a una modinatura.
 
 gno di fondi e di diritti reali, al modo in cui ottenerli e se è necessario procedere a
 espropriazioni. Devono essere allegati alla domanda:
-
-10
-
 a.
 
 una lista dei fondi da acquistare con indicazione della loro ubicazione, superficie e caratteristiche, delle condizioni, dei loro proprietari e di altri aventi
@@ -685,19 +857,26 @@ c.
 
 eventuali richieste relative a procedure di raggruppamento di terreni previste;
 
-Infrastruttura aeronautica
-
 d.
 
-748.131.1
-
-un piano d’espropriazione secondo l’articolo 27 capoverso 2 della legge federale del 20 giugno 193014 sull’espropriazione.
+un piano d’espropriazione secondo l’articolo 27 capoverso 2 della legge federale del 20 giugno 193031 sull’espropriazione.
 
 3 Le
 
 domande d’approvazione dei piani devono essere depositate dall’esercente
 dell’aerodromo o del relativo impianto della navigazione aerea.
+
+31
+
+12
+
+RS 711
+
+Infrastruttura aeronautica
+
 Art 27b
+
+748.131.1
 
 Modinatura
 
@@ -740,9 +919,6 @@ Approvazione dei piani
 
 L’autorità incaricata di approvare i piani valuta i pareri di Cantoni e servizi specializzati e decide in merito alle opposizioni. La decisione d’approvazione dei piani
 contiene inoltre:
-
-14
-
 a.
 
 il permesso di eseguire un progetto di costruzione conformemente ai piani
@@ -762,14 +938,6 @@ d.
 
 gli oneri fondati sul diritto cantonale;
 
-RS 711
-
-11
-
-748.131.1
-
-Aviazione
-
 e.
 
 gli oneri legati all’esercizio;
@@ -778,7 +946,12 @@ f.
 
 gli oneri relativi all’inizio dei lavori, al controllo dell’esecuzione e alla messa in servizio degli impianti.
 
+13
+
+748.131.1
 Art. 27f
+
+Aviazione
 
 Inizio dei lavori e prolungamento della validità
 
@@ -828,12 +1001,6 @@ esigenze della pianificazione del territorio.
 se l’interesse di lasciar libero un fondo per installarvi un aerodromo prevale su tutti
 gli altri interessi.
 
-12
-
-Infrastruttura aeronautica
-
-748.131.1
-
 Sezione 6:
 Progetti di costruzione e impianti accessori non soggetti
 ad approvazione
@@ -842,6 +1009,8 @@ Art. 28
 Progetti di costruzione
 
 1 Non necessitano di un’approvazione dei piani:
+
+14
 
 a.
 
@@ -852,6 +1021,10 @@ b.
 adattamenti edili di poca importanza per installazioni quali impianti elettrici,
 condotte, impianti di riscaldamento e di raffreddamento che non hanno alcun
 rapporto con costruzioni soggette ad approvazione;
+
+Infrastruttura aeronautica
+
+748.131.1
 
 c.
 
@@ -883,33 +1056,72 @@ deroghe di minore importanza ai piani adottati a condizione che sia sicuro
 che non tocchino interessi di terzi e che non esistano conflitti con la pianificazione del territorio e con le esigenze legate alla protezione dell’ambiente,
 della natura e del paesaggio.
 
-2 Tutti i progetti devono essere portati a conoscenza dell’ufficio prima dell’inizio dei
+2 Il capoverso 1 non si applica ai progetti di costruzione che, secondo le disposizioni
 
-lavori. Se l’ufficio non si pronuncia in merito entro dieci giorni lavorativi, il progetto
-può essere eseguito.
-Art. 29
+del rimanente diritto federale, richiedono un’autorizzazione o un’approvazione.32
+3 Tutti
+
+i progetti di costruzione devono essere portati a conoscenza dell’ufficio
+almeno dieci giorni lavorativi prima dell’inizio dei relativi lavori.33
+
+4 L’ufficio comunica all’esercente dell’aerodromo, entro dieci giorni lavorativi, se
+
+intende sottoporre il progetto a un esame specifico della navigazione aerea. In questo
+caso, il progetto può essere eseguito solo dopo la conclusione di tale esame.34
+5 Per il resto l’esercente dell’aerodromo è responsabile del rispetto delle disposizioni
+del diritto federale.35
+6 Non sono necessarie autorizzazioni e piani cantonali. L’esercente dell’aerodromo
+
+tiene conto del diritto cantonale nella misura in cui esso non limita in maniera sproporzionata la costruzione e l’esercizio dell’aerodromo.36
+Art. 2937
 
 Impianti accessori
 
-Agli impianti accessori si applica la procedura cantonale di autorizzazione di costruzione. Il servizio cantonale competente porta la domanda di costruzione a conoscenza dell’ufficio. Questo controlla se si tratta di un impianto d’aerodromo o di un
-impianto accessorio, sottopone il progetto a un esame specifico della navigazione
-aerea e ne comunica il risultato all’autorità cantonale entro dieci giorni lavorativi
-dopo aver ricevuto la documentazione.
+1 Agli
 
-13
+impianti accessori si applica la procedura cantonale di autorizzazione di
+costruzione.
+
+2 Il servizio cantonale competente porta la domanda di costruzione a conoscenza
+
+dell’ufficio.
+3 L’ufficio controlla se si tratta di un impianto d’aerodromo o di un impianto acces-
+
+sorio, e comunica all’autorità cantonale, entro dieci giorni lavorativi dopo aver
+32
+33
+34
+35
+36
+37
+
+Nuovo testo giusta il n. I dell’O del 13. feb. 2008, in vigore dal 15 mar. 2008
+(RU 2008 595).
+Introdotto dal n. I dell’O del 13. feb. 2008, in vigore dal 15 mar. 2008 (RU 2008 595).
+Introdotto dal n. I dell’O del 13. feb. 2008, in vigore dal 15 mar. 2008 (RU 2008 595).
+Introdotto dal n. I dell’O del 13. feb. 2008, in vigore dal 15 mar. 2008 (RU 2008 595).
+Introdotto dal n. I dell’O del 13. feb. 2008, in vigore dal 15 mar. 2008 (RU 2008 595).
+Nuovo testo giusta il n. I dell’O del 13. feb. 2008, in vigore dal 15 mar. 2008
+(RU 2008 595).
+
+15
 
 748.131.1
 
 Aviazione
 
-Sezione 7:15 Servizi di assistenza a terra
+ricevuto la documentazione completa, se intende sottoporre il progetto a un esame
+specifico della navigazione aerea. In questo caso, la licenza edilizia può essere
+rilasciata solo dopo la conclusione di tale esame da parte dell’ufficio.
+
+Sezione 7:38 Servizi di assistenza a terra
 Art. 29a
 
 Disposizioni applicabili
 
 Per l’organizzazione e l’esercizio dei servizi di assistenza a terra sono validi la
-Direttiva 96/67/CE del Consiglio del 15 ottobre 199616 relativa all’accesso al mercato dei servizi di assistenza a terra negli aeroporti della Comunità e le relative modifiche stabilite dal comitato misto secondo l’articolo 23 dell’Accordo del 21 giugno
-199917 tra la Comunità europea e la Confederazione svizzera sul trasporto aereo.
+Direttiva 96/67/CE del Consiglio del 15 ottobre 199639 relativa all’accesso al mercato dei servizi di assistenza a terra negli aeroporti della Comunità e le relative modifiche stabilite dal comitato misto secondo l’articolo 23 dell’Accordo del 21 giugno
+199940 tra la Comunità europea e la Confederazione svizzera sul trasporto aereo.
 Art. 29b
 
 Regolamentazione dell’accesso al mercato
@@ -929,7 +1141,133 @@ inoltre essere comunicate eventuali modifiche dei rapporti.
 che pratica l’autoassistenza all’obbligo di autorizzazione ai sensi dell’articolo 14
 della Direttiva 96/67/CE del Consiglio del 15 ottobre 1996.
 
-Capitolo 2:18 Uso civile di aerodromi militari
+Sezione 8:41 Capo d’aerodromo
+Art. 29c
+
+Nomina, autorizzazione e revoca
+
+1 L’esercente
+
+dell’aerodromo nomina un capo d’aerodromo. Successivamente,
+comunica la persona nominata all’ufficio.
+
+2 L’ufficio rilascia l’autorizzazione se la persona in questione dispone delle capacità
+
+necessarie allo svolgimento dei suoi compiti.
+3 L’ufficio può revocare l’autorizzazione se la persona in questione viola ripetuta-
+
+mente i suoi obblighi.
+4 Il Dipartimento può disciplinare i dettagli.
+
+38
+39
+40
+41
+
+16
+
+Introdotta dal n. I dell’O del 30 gen. 2002, in vigore dal 1° giu. 2002 (RU 2002 1186).
+JO L 272 del 25 ottobre 1996, p. 36; la Direttiva può essere richiesta presso l’Ufficio
+federale dell’aviazione civile, Maulbeerstrasse 9, 3003 Berna.
+RS 0.748.127.192.68
+Introdotta dal n. I dell’O del 13. feb. 2008, in vigore dal 15 mar. 2008 (RU 2008 595).
+
+Infrastruttura aeronautica
+
+Art. 29d
+
+748.131.1
+
+Responsabilità
+
+1 Il capo d’aerodromo è responsabile dello svolgimento dei compiti indicati nella
+
+presente sezione, e del rispetto delle prescrizioni concernenti le misure di sicurezza
+(safety) e le misure di protezione (security), nonché di quanto disposto dall’ufficio al
+riguardo.
+2 Il capo d’aerodromo è l’interlocutore dell’ufficio presso l’aerodromo per questo
+
+ambito di responsabilità.
+3 Il Dipartimento può disciplinare i dettagli. Esso può stabilire ulteriori compiti al
+
+fine di consentire un allineamento alle norme internazionali.
+Art. 29e
+
+Organizzazione dell’aerodromo
+
+1 Il capo d’aerodromo disciplina l’organizzazione tecnica e d’esercizio dell’aero-
+
+dromo.
+2 Egli dà il via libera all’esercizio oppure lo limita, e dispone la comunicazione a tale
+
+riguardo.
+3 Egli si adopera affinché le notizie aeronautiche relative all’aerodromo siano cor-
+
+rette, e dispone eventualmente le relative pubblicazioni.
+Art. 29f
+
+Obbligo di comunicazione
+
+1 Il capo d’aerodromo comunica senza indugio per iscritto all’ufficio le modifiche
+
+durature o temporanee delle condizioni di operatività dell’aerodromo.
+2 Egli comunica senza indugio all’ufficio gli eventi straordinari e le situazioni aventi
+
+rilievo per la sicurezza che si verificano presso l’aerodromo e che comportano
+l’interruzione o la limitazione dell’esercizio.
+Art. 29g
+
+Comando
+
+1 Tutte
+
+le persone nell’aerodromo sono tenute a seguire le istruzioni del capo
+d’aerodromo.
+
+2 Il capo d’aerodromo sorveglia il rispetto delle disposizioni contenute negli atti
+
+normativi generali del diritto aeronautico, nella concessione o nell’autorizzazione
+d’esercizio e nel regolamento d’esercizio, nonché il rispetto delle disposizioni particolari dell’ufficio.
+3 Egli si adopera affinché le violazioni delle norme del diritto aeronautico siano
+
+comunicate immediatamente per iscritto all’ufficio.
+4 In caso di gravi violazioni delle norme del diritto aeronautico, il capo d’aerodromo
+
+è autorizzato a ritirare le licenze di volo ai colpevoli. Entro due giorni, egli le trasmette all’ufficio insieme ad un rapporto scritto.
+5 Se un membro dell’equipaggio dà segni di ebrietà o di essere sotto l’effetto di
+
+stupefacenti o di sostanze psicotrope, il capo d’aerodromo ordina l’adozione di
+misure adeguate e chiede immediatamente l’intervento della polizia. La polizia può
+disporre l’effettuazione di un esame del sangue.
+17
+
+748.131.1
+
+Aviazione
+
+Art. 29h
+Verifiche a campione e controlli
+1 Il capo d’aerodromo è autorizzato ad effettuare verifiche a campione sulle licenze
+degli equipaggi e sui documenti di volo degli aeromobili nazionali ed esteri nonché,
+se si sospettano irregolarità o carenze tecniche, a svolgere controlli secondo le
+disposizioni dell’ufficio.
+2 Il capo d’aerodromo nega il permesso di decollo se un equipaggio o un aeromobile
+non dispone delle licenze o dei documenti di volo necessari e validi, oppure se un
+aeromobile presenta una carenza tecnica.
+3 Il capo d’aerodromo segnala senza indugio all’ufficio i casi di cui al capoverso 2.
+Art. 29i
+
+Licenze e tasse
+
+1 Il capo d’aerodromo esamina le domande di rinnovo delle licenze per il personale
+
+di volo e di terra e ne attesta la correttezza sulla base delle direttive dell’ufficio.
+2 Riscuote
+
+le tasse conformemente all’ordinanza del 28 settembre 200742 sugli
+emolumenti dell’Ufficio federale dell’aviazione civile.
+
+Capitolo 2:43 Uso civile di aerodromi militari
 Art. 30
 
 Coutenza di un aerodromo militare a fini civili
@@ -946,26 +1284,7 @@ aerodromi civili si applicano per analogia all’esercizio civile.
 3 Le disposizioni relative agli aerodromi civili si applicano per analogia alle costruzioni erette esclusivamente ad uso civile di un aerodromo militare. È necessario
 inoltre l’accordo dell’UFEFA.
 
-15
-16
-17
-18
-
-14
-
-Introdotta dal n. I dell’O del 30 gen. 2002, in vigore dal 1° giu. 2002 (RU 2002 1186).
-JO L 272 del 25 ottobre 1996, p. 36; la Direttiva può essere richiesta presso l’Ufficio
-federale dell’aviazione civile, Maulbeerstrasse 9, 3003 Berna.
-RS 0.748.127.192.68
-Originariamente avanti l’art. 29. Nuovo testo giusta il n. II 6 dell’O del 2 feb. 2000
-relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione
-dei piani (RU 2000 703).
-
-Infrastruttura aeronautica
-
 Art. 31
-
-748.131.1
 
 Cambiamento d’uso di aerodromi militari in aerodromi civili
 
@@ -976,6 +1295,20 @@ edili o cambiamenti d’uso di costruzioni, inoltre, sono soggetti alla procedur
 2 Il rilascio di un’autorizzazione o di una concessione d’esercizio presuppone che il
 
 Dipartimento federale della difesa, della protezione della popolazione e dello sport
+42
+43
+
+18
+
+RS 748.112.11
+Originariamente avanti l’art. 29. Nuovo testo giusta il n. II 6 dell’O del 2 feb. 2000
+relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione
+dei piani (RU 2000 703).
+
+Infrastruttura aeronautica
+
+748.131.1
+
 (DDPS) confermi che non vi sono conflitti d’interesse tra la difesa nazionale e
 l’esercizio dell’aerodromo a fini civili.
 
@@ -991,13 +1324,16 @@ prestazioni aeroportuali. Le tasse per la sicurezza dell’aviazione non sono co
 2 Nella determinazione delle tasse, gli aeromobili a basso livello di emissioni benefi-
 
 ciano di un trattamento di favore.
+3 Il Dipartimento può disciplinare i dettagli. In particolare, può stabilire le modalità
+
+di calcolo delle tasse e delle emissioni.44
 Art. 33
 
 Vigilanza
 
 1 L’ufficio sorveglia la determinazione e l’applicazione delle tasse aeroportuali. Ap-
 
-plica per analogia le disposizioni della legge federale del 20 dicembre 198519 sulla
+plica per analogia le disposizioni della legge federale del 20 dicembre 198545 sulla
 sorveglianza dei prezzi.
 2 L’esercente dell’aeroporto assiste l’ufficio e gli accorda in ogni momento il diritto
 di consultare la contabilità d’esercizio.
@@ -1007,7 +1343,7 @@ Art. 34
 Pubblicazione
 
 L’esercente dell’aeroporto fa pubblicare nell’AIP le tariffe e le tasse che le compongono.
-Art. 3520
+Art. 3546
 
 Modifica
 
@@ -1016,24 +1352,26 @@ Modifica
 essere pubblicati nella circolare d’informazione aeronautica (AIC) con l’indicazione
 che gli utenti dell’aeroporto possono prender visione della documentazione relativa
 presso l’esercente ed esprimere il loro parere entro il termine di due mesi.
-
-19
-20
-
-RS 942.20
-Nuovo testo giusta il n. II 6 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani
-(RU 2000 703).
-
-15
-
-748.131.1
-
-Aviazione
-
 2 Se alla scadenza del termine di consultazione l’esercente dell’aeroporto decide la
 
 modifica, questa dev’essere comunicata agli utenti dell’aeroporto e all’ufficio. La
 modifica entra in vigore al più presto due mesi dopo la sua notificazione.
+
+44
+45
+46
+
+Introdotto dal n. I dell’O del 13. feb. 2008, in vigore dal 15 mar. 2008 (RU 2008 595).
+RS 942.20
+Nuovo testo giusta il n. II 6 dell’O del 2 feb. 2000 relativa alla legge federale sul
+coordinamento e la semplificazione delle procedure d’approvazione dei piani
+(RU 2000 703).
+
+19
+
+748.131.1
+
+Aviazione
 
 Capitolo 4: Lotta contro il rumore
 Sezione 1: Disposizioni generali
@@ -1061,7 +1399,7 @@ Voli di diporto
 dell’aerodromo. Esse vanno utilizzate alternativamente.
 
 Sezione 2: Regolamentazione applicabile ai voli notturni
-Art. 3921
+Art. 3947
 
 Principi
 
@@ -1069,28 +1407,13 @@ Principi
 2 I decolli e gli atterraggi di voli commerciali sono limitati fra le ore 22 e le ore 6
 
 conformemente alle prescrizioni degli articoli 39a e 39b.
-3 L’esercente dell’aerodromo può, in circostanze impreviste e straordinarie, accor-
+3 Le imprese di trasporti aerei esercitano la massima moderazione nella pianifica-
 
-dare deroghe alle prescrizioni giusta i capoversi 1 e 2. Egli notifica tali deroghe
-all’Ufficio federale.
-4 Non sottostanno a limitazioni gli atterraggi d’emergenza nonché i decolli o gli atterraggi per voli di ricerca e di salvataggio, voli delle aeroambulanze e degli aeromobili adibiti a compiti di polizia, voli per l’aiuto in caso di catastrofe, voli di aeromobili militari svizzeri e voli di aeromobili di Stato autorizzati dall’Ufficio federale.
-5 Il numero di decolli e atterraggi fra le ore 22 e le ore 6, nonché i tipi di aeromobili
+zione dei voli fra le ore 22 e le ore 6.
+4 Il numero dei decolli e degli atterraggi fra le ore 22 e le ore 6, nonché i tipi di
 
-impiegati, devono figurare nella statistica degli aerodromi.
-21
-
-16
-
-Nuovo testo giusta il n. 2 dell’annesso dell’O del 12 apr. 2000 (RU 2000 1388).
-
-Infrastruttura aeronautica
-
-748.131.1
-
-6 L’impresa di trasporti aerei adotta la massima cautela nella pianificazione dei voli
-
-fra le ore 22 e le ore 6.
-Art. 39a22
+aeromobili impiegati, devono figurare nella statistica degli aerodromi.
+Art. 39a48
 
 Limitazioni relative ai voli commerciali sugli aeroporti nazionali
 di Ginevra e Zurigo
@@ -1099,13 +1422,26 @@ di Ginevra e Zurigo
 
 a.
 
+47
+48
+
+20
+
 consentiti fra le ore 22 e le ore 24:
-1.23 per voli commerciali con una distanza di volo non stop di oltre 5000 km
+
+Nuovo testo giusta il n. I dell’O del 13. feb. 2008, in vigore dal 15 mar. 2008
+(RU 2008 595).
+Introdotto dal n. 2 dell’annesso dell’O del 12 apr. 2000 (RU 2000 1388).
+
+Infrastruttura aeronautica
+
+748.131.1
+
+1.49 per voli commerciali con una distanza di volo non stop di oltre 5000 km
 con aeromobili le cui emissioni foniche non superano l’indice di rumore
 98;
 2. per gli altri voli commerciali con aeromobili le cui emissioni foniche
 non superano l’indice di rumore 96;
-
 b.
 
 vietati fra le ore 24 e le ore 6.
@@ -1124,7 +1460,7 @@ vietati fra le ore 24 e le ore 5.
 3 I decolli o gli atterraggi in ritardo rispetto al piano di volo sono consentiti al mas-
 
 simo sino alle ore 00.30.
-Art. 39b24
+Art. 39b50
 
 Limitazioni relative ai voli commerciali sugli altri aerodromi
 
@@ -1142,37 +1478,69 @@ vietati fra le ore 23 e le ore 6.
 2 I decolli e gli atterraggi di voli commerciali sui campi d’aviazione sono vietati fra
 
 le ore 22 e le ore 6.
-Art. 39c25
+Art. 39c51
 
 Emissione fonica determinante
 
 L’indice di rumore determinante è la media aritmetica dei due valori d’ammissione
 misurati lateralmente e flyover di un tipo di aeromobile, calcolata secondo la norma
 dell’Organizzazione dell’aviazione civile internazionale ICAO, allegato 16, volume
-1, capitolo 326.
+1, capitolo 352.
+Art. 39d53
 
-22
-23
-24
-25
-26
+Eccezioni
 
-Introdotto dal n. 2 dell’annesso dell’O del 12 apr. 2000 (RU 2000 1388).
+1 Non sottostanno a limitazioni:
+
+49
+50
+51
+52
+53
+
+a.
+
+gli atterraggi d’emergenza;
+
+b.
+
+i decolli o gli atterraggi per voli di ricerca e di salvataggio, voli delle aeroambulanze e degli aeromobili adibiti a compiti di polizia, voli per l’aiuto in
+caso di catastrofe;
+
+c.
+
+i decolli o gli atterraggi di aeromobili militari svizzeri;
+
 Vedi anche la disp. fin. della modificazione del 12 apr. 2000 alla fine del presente testo.
 Introdotto dal n. 2 dell’annesso dell’O del 12 apr. 2000 (RU 2000 1388).
 Introdotto dal n. 2 dell’annesso dell’O del 12 apr. 2000 (RU 2000 1388).
 Ottenibile presso l’Ufficio federale dell’aviazione civile, 3003 Berna.
+Introdotto dal n. I dell’O del 13. feb. 2008, in vigore dal 15 mar. 2008 (RU 2008 595).
 
-17
+21
 
 748.131.1
+d.
 
 Aviazione
 
-Sezione 3:27 ...
+i decolli o gli atterraggi di aeromobili di Stato autorizzati dall’Ufficio federale.
+
+2 In caso di eventi straordinari non previsti, l’esercente dell’aerodromo può concede-
+
+re deroghe alle disposizioni di cui all’articolo 39 capoversi 1 e 2. Egli comunica
+queste deroghe all’ufficio.
+3 In occasione di importanti eventi di carattere internazionale l’ufficio può concedere
+
+deroghe alle disposizioni dell’articolo 39 capoversi 1 e 2, nonché degli articoli 39a e
+39b, nella misura in cui ciò risulti necessario per ragioni di sicurezza, in particolare
+per evitare manifestazioni violente. L’ufficio decide dietro proposta degli organi o
+delle autorità responsabili della sicurezza, dopo aver sentito i Cantoni e gli aerodromi interessati.
+
+Sezione 3:54 ...
 Art. 40 a 47
 
-Titolo terzo: 28...
+Titolo terzo: 55...
 Art. 48 e 49
 
 Titolo quarto: Atterraggi esterni
@@ -1194,7 +1562,20 @@ utilizzabile. È riservata l’autorizzazione per manifestazioni aeronautiche pu
 al di fuori degli aerodromi.
 4 L’ufficio può emanare direttive sull’utilizzazione delle aree d’atterraggio esterno.
 
+54
+55
+
+22
+
+Abrogata dal n. 2 dell’annesso dell’O del 12 apr. 2000 (RU 2000 1388).
+Abrogato dal n. II 6 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento
+e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
+
+Infrastruttura aeronautica
+
 Art. 51
+
+748.131.1
 
 Casi particolari
 
@@ -1210,32 +1591,18 @@ Protezione delle zone residenziali
 L’autorizzazione contempla le istruzioni necessarie a garantire la sicurezza
 dell’aviazione e a proteggere le zone residenziali. Le traiettorie e le quote di volo
 vanno fissate in modo tale da non creare inconvenienti troppo gravi per le zone residenziali, gli ospedali, le scuole e gli stabilimenti analoghi.
-
-27
-28
-
-18
-
-Abrogata dal n. 2 dell’annesso dell’O del 12 apr. 2000 (RU 2000 1388).
-Abrogato dal n. II 6 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e
-la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
-
-Infrastruttura aeronautica
-
 Art. 53
-
-748.131.1
 
 Protezione della natura
 
 1 In
 
-collaborazione con l’Uufficio federale dell'ambiente29, l’ufficio partecipa
+collaborazione con l’Ufficio federale dell’ambiente56, l’ufficio partecipa
 all’elaborazione di norme d’esercizio facoltative, intese a proteggere la natura ed
 applicabili a determinate categorie di aeromobili.
 2 Allo scopo di proteggere la natura, il dipartimento può prescrivere, per determinate
 
-categorie di aeromobili, restrizioni d’atterraggio, di decollo e di sorvolo in zone definite con precisione.30
+categorie di aeromobili, restrizioni d’atterraggio, di decollo e di sorvolo in zone definite con precisione.57
 
 Capitolo 2: Aree d’atterraggio in montagna
 Art. 54
@@ -1245,14 +1612,36 @@ Designazione
 1 Le aree d’atterraggio situate a un’altitudine superiore a 1100 metri, impiegate a
 
 scopo d’istruzione, d’esercizio o di sport o per il trasporto di persone a scopi turistici, sono designate come tali dal dipartimento, d’intesa con il DDPS e le autorità
-cantonali competenti.31
+cantonali competenti.58
 2 Prima di designare tali aree, occorre consultare la Commissione federale per la
 
 protezione della natura e del paesaggio, il Club alpino svizzero e gli enti turistici
 interessati.
 3 Il numero massimo delle aree di atterraggio in montagna è fissato a 48. Gli aero-
 
-dromi situati ad un’altitudine superiore a 1100 m e autorizzati dopo l’entrata in vigore della presente ordinanza sono compresi in questo numero, a meno che non servano esclusivamente al servizio di rifornimento o ritiro di merci.
+dromi situati ad un’altitudine superiore a 1100 m e autorizzati dopo l’entrata in vigo-
+
+56
+57
+
+58
+
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
+Nuovo testo giusta il n. II 6 dell’O del 2 feb. 2000 relativa alla legge federale sul
+coordinamento e la semplificazione delle procedure d’approvazione dei piani
+(RU 2000 703).
+Nuovo testo giusta il n. II 6 dell’O del 2 feb. 2000 relativa alla legge federale sul
+coordinamento e la semplificazione delle procedure d’approvazione dei piani
+(RU 2000 703).
+
+23
+
+748.131.1
+
+Aviazione
+
+re della presente ordinanza sono compresi in questo numero, a meno che non servano esclusivamente al servizio di rifornimento o ritiro di merci.
 Art. 55
 
 Atterraggi fuori delle aeree di atterraggio in montagna
@@ -1271,28 +1660,7 @@ nelle aree che sono state designate dal dipartimento.
 
 2 Tali atterraggi possono essere eseguiti unicamente da allievi piloti che adempiono
 
-le condizioni fissate dal dipartimento nel regolamento del 25 marzo 197532 concernente le licenze del personale aeronavigante (RPA). Non è permesso trasportare passeggeri a pagamento.
-29
-30
-
-31
-
-32
-
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
-Nuovo testo giusta il n. II 6 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani
-(RU 2000 703).
-Nuovo testo giusta il n. II 6 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani
-(RU 2000 703).
-RS 748.222.1
-
-19
-
-748.131.1
-
-Aviazione
-
+le condizioni fissate dal dipartimento nel regolamento del 25 marzo 197559 concernente le licenze del personale aeronavigante (RPA). Non è permesso trasportare passeggeri a pagamento.
 3 Per perfezionare l’istruzione di persone al servizio di organizzazioni di salvataggio,
 
 l’ufficio può autorizzare atterraggi al di fuori delle suddette aree per un periodo determinato. A questi voli sono ammesse solo persone istruite per partecipare a operazioni di soccorso.
@@ -1332,72 +1700,151 @@ Diritto privato
 
 È fatto salvo in tutti i casi il diritto dei possessori di fondi di difendersi dalle turbative del possesso e di chiedere il risarcimento dei danni.
 
-Titolo quinto: Ostacoli alla navigazione aerea
-Capitolo 1: Disposizioni generali
+59
+
+24
+
+RS 748.222.1
+
+Infrastruttura aeronautica
+
+748.131.1
+
+Titolo quinto:
+Dati relativi agli ostacoli alla navigazione aerea e dati
+del terreno60
+Capitolo 1:61 Disposizioni generali
+Art. 58a
+
+Priorità della legislazione sulla geoinformazione
+
+Le disposizioni del presente titolo si applicano nella misura in cui la legislazione
+sulla geoinformazione non dispone diversamente.
+Art. 58b
+
+Competenze
+
+1 L’ufficio tiene un elenco degli ostacoli alla navigazione aerea notificati o rilevati.
+2 L’ufficio può affidare a terzi l’aggiornamento e la gestione dei dati relativi agli
+
+ostacoli alla navigazione aerea. Esso sorveglia lo svolgimento di queste attività.
+3 I dati del terreno sono rilevati, aggiornati e amministrati dall’Ufficio federale di
+
+topografia.
+4 L’ufficio può prendere accordi con autorità estere in merito al rilevamento e alla
+
+misurazione del terreno e degli ostacoli alla navigazione aerea, nonché all’aggiornamento e all’amministrazione dei relativi dati in corrispondenza delle TMA transfrontaliere o in un raggio di 45 km intorno agli aerodromi IFR (Area 2 secondo
+l’allegato 15 OACI62). L’Ufficio federale di topografia viene coinvolto nelle trattative nella misura in cui esse riguardano il terreno.
 Art. 59
 
 Servizio cantonale
 
 I Cantoni designano i servizi cantonali incaricati di ricevere le notifiche concernenti
-gli ostacoli alla navigazione aerea e di trasmetterli all’ufficio.
+gli ostacoli alla navigazione aerea, di esaminarle dal punto di vista formale e di
+trasmetterle all’ufficio.
 Art. 60
 
-Lista
+Obbligo di collaborazione
 
-1 L’ufficio tiene una lista degli ostacoli notificati o costatati.
-2 Le autorità cantonali e comunali nonché i proprietari di ostacoli assistono l’ufficio
-mettendo a sua disposizione tutti i documenti e le informazioni necessari.
-
-20
-
-Infrastruttura aeronautica
-
+Le autorità cantonali e comunali nonché i proprietari di ostacoli e gli esercenti degli
+aerodromi assistono l’ufficio o i terzi da esso incaricati mettendo a disposizione tutti
+i documenti e le informazioni necessari.
 Art. 61
-
-748.131.1
 
 Pubblicazione
 
-L’ufficio pubblica periodicamente, in collaborazione con l’UFAEM:
-a.
+1 L’ufficio può pubblicare dati, informazioni e comunicazioni concernenti gli ostaco-
 
-una carta aeronautica OACI 1:500 000, con l’indicazione di tutti gli ostacoli
-conosciuti di altezza di 100 m dal suolo o più, nonché gli ostacoli marcati o
-segnalati;
+li alla navigazione aerea.
 
-b.
+60
+61
+62
 
-una carta degli ostacoli alla navigazione aerea 1:100 000, con tutti gli ostacoli che figurano nella lista;
+Originario avanti l’art. 59. Nuovo testo giusta il n. I dell’O del 13. feb. 2008, in vigore
+dal 15 mar. 2008 (RU 2008 595).
+Nuovo testo giusta il n. I dell’O del 13. feb. 2008, in vigore dal 15 mar. 2008
+(RU 2008 595).
+RS 0.748.0
 
-c.
+25
 
-comunicazioni relative a nuovi ostacoli o a quelli rimossi.
+748.131.1
+
+Aviazione
+
+2 Esso può incaricare terzi della pubblicazione; in tal caso sorveglia lo svolgimento
+di queste attività.
 
 Art. 62
 
-Catasto di limitazione degli ostacoli
+Catasto delle superfici di limitazione degli ostacoli
 
-1 Per tutti gli aerodromi e, se necessario, per gli impianti della navigazione aerea e le
+1 L’esercente dell’aerodromo allestisce un progetto del catasto delle superfici di
 
-traiettorie di volo, l’ufficio fissa nei catasti le superfici di limitazione degli ostacoli
-conformi alle prescrizioni internazionali.
-2 Oltre alle superfici, i catasti contengono le quote intese a definire e valutare gli
+limitazione degli ostacoli e richiede all’ufficio di porlo in vigore.
+2 L’ufficio trasmette il catasto delle superfici di limitazione degli ostacoli ai Cantoni
 
-ostacoli alla navigazione aerea.
-3 L’ufficio trasmette i catasti ai Cantoni e ai Comuni. Questi ultimi ne tengono conto
+e ai Comuni. Questi tengono conto del catasto nel loro ordinamento pianificatorio,
+determinano gli oggetti sottoposti all’obbligo di notifica ai sensi dell’articolo 63 e
+informano i relativi proprietari e il servizio cantonale.
+3 L’esercente dell’aerodromo verifica periodicamente il catasto delle superfici di
+limitazione degli ostacoli, trasmette i risultati dell’esame all’ufficio e richiede a
+quest’ultimo le necessarie modifiche. Negli aerodromi IFR la verifica si svolge
+almeno ogni cinque anni, negli altri aerodromi almeno ogni dieci anni.
+4 Il Dipartimento può disciplinare i dettagli.
 
-nel loro regolamento di utilizzazione e designano gli impianti che soggiacciono
-all’obbligo di notifica.
+Art. 62a
 
-Capitolo 2: Obbligo di notifica
-Art. 63
+Catasto delle superfici soggette a misurazione
 
-Costruzione e modifica di ostacoli
+1 L’ufficio allestisce il catasto delle superfici soggette a misurazione e lo trasmette ai
 
-1 La
+Cantoni e ai Comuni interessati.
+2 I Cantoni e i Comuni tengono conto del catasto nel loro ordinamento pianificatorio,
 
-costruzione o la modifica di edifici, impianti e piantagioni va notificata se
-l’opera:
+determinano gli oggetti sottoposti all’obbligo di notifica ai sensi dell’articolo 63 e
+informano i relativi proprietari e il servizio cantonale.
+
+Capitolo 2: Obbligo di notifica63
+Art. 62b64
+
+Modifica del terreno negli aerodromi IFR
+
+1 L’esercente di un aerodromo IFR comunica senza indugio all’Ufficio federale di
+
+topografia ogni modifica di rilievo del terreno nell’aerodromo trasmettendo i relativi
+dati di misurazione (Area 3 e Area 4 secondo l’allegato 15 OACI65).
+2 L’esercente
+
+dell’aerodromo effettua la misurazione della modifica del terreno
+conformemente all’allegato 15 OACI e a proprie spese.
+
+Art. 6366
+
+Costruzione e modifica di ostacoli da parte del proprietario
+
+1 Il proprietario deve notificare la costruzione o la modifica di edifici, impianti e
+
+piantagioni se l’opera:
+
+63
+64
+65
+66
+
+26
+
+Originario avanti l’art. 63.
+Introdotto dal n. I dell’O del 13. feb. 2008, in vigore dal 15 mar. 2008 (RU 2008 595).
+RS 0.748.0
+Nuovo testo giusta il n. I dell’O del 13. feb. 2008, in vigore dal 15 mar. 2008
+(RU 2008 595).
+
+Infrastruttura aeronautica
+
+748.131.1
+
 a.
 
 raggiunge un’altezza o una distanza dal suolo, misurata perpendicolarmente,
@@ -1410,22 +1857,21 @@ di 25 m e oltre in un’altra regione;
 
 c.
 
-attraversa una superficie determinante del catasto di limitazione degli ostacoli.
+attraversa una superficie determinante del catasto di limitazione degli ostacoli;
 
-2 Il progetto, unitamente ai piani e ai documenti, va notificato al servizio cantonale.
+d.
 
-Art. 64
+attraversa una superficie determinante del catasto delle superfici soggette a
+misurazione.
 
-Costruzione e modifica di linee ad alta tensione
+2 Il proprietario invia la sua notifica al servizio cantonale, a destinazione dell’ufficio.
+Con la notifica deve presentare la documentazione relativa al progetto comprensiva
+dei piani.
+3 Il Dipartimento può disciplinare i dettagli del processo di notifica. Può segnata-
 
-La costruzione e i progetti di modifica relativi a linee ad alta tensione vanno notificati all’UFAEM tramite l’Ispettorato federale degli impianti a corrente forte, all’indirizzo dell’ufficio.
-
-21
-
-748.131.1
+mente precisare i requisiti dei documenti da presentare.
+Art. 6467
 Art. 65
-
-Aviazione
 
 Alienazione o soppressione di ostacoli
 
@@ -1437,27 +1883,69 @@ l’ufficio dell’alienazione o della soppressione di tale ostacolo.
 scritto e la rimozione annunciata all’ufficio.
 
 Capitolo 3: Procedura
-Art. 66
+Art. 6668
 
 Esame e decisione
 
-1 L’ufficio esamina il progetto. Entro 30 giorni dalla ricezione della notifica, comu-
+1 L’ufficio esamina il progetto. Entro 30 giorni dalla ricezione della notifica, d’intesa
 
-nica all’autorità cantonale competente, d’intesa con l’UFAEM:
+con le Forze aeree, comunica al proprietario, mediante decisione:
+
+67
+68
+
 a.
 
-se l’edificio, l’impianto o la piantagione costituiscono un ostacolo e se possono essere costruiti;
+se l’edificio, l’impianto o la piantagione costituiscono un ostacolo;
 
 b.
 
-se occorre adottare misure di sicurezza e, se del caso quali, per agevolare la
-navigazione aerea (modifica del progetto, pubblicazione, marcatura, segnalazione luminosa).
+se l’edificio, l’impianto o la piantagione possono essere costruiti o modificati;
 
-2 L’ufficio trasmette una copia della decisione di cui al capoverso 1 all’autorità can-
+c.
 
-tonale competente, all’indirizzo del proprietario.
-3 I lavori non devono iniziare prima che l’ufficio abbia preso la sua decisione.
+se deve essere effettuata una misurazione e quali requisiti essa deve soddisfare;
 
+d.
+
+se occorre adottare misure di sicurezza per agevolare la navigazione aerea
+(modifica del progetto, pubblicazione, marcatura, segnalazione luminosa) e,
+se del caso, quali.
+
+Abrogato dal n. I dell’O del 13. feb. 2008, con effetto dal 15 mar. 2008 (RU 2008 595).
+Nuovo testo giusta il n. I dell’O del 13. feb. 2008, in vigore dal 15 mar. 2008
+(RU 2008 595).
+
+27
+
+748.131.1
+
+Aviazione
+
+2 L’ufficio trasmette una copia della decisione al servizio cantonale competente.
+3 Prima
+
+del passaggio in giudicato della decisione dell’ufficio non è consentito
+iniziare i lavori di costruzione o di modifica di un ostacolo alla navigazione aerea. In
+caso di urgenza temporale, l’ufficio può accordare una deroga, a condizione che si
+tratti di una costruzione, un impianto o una piantagione temporanei.
+
+4 Per le procedure di approvazione dei piani sottoposte al diritto federale, i capover-
+
+si 1 e 3 si applicano per analogia.
+Art. 66a69
+
+Processo di misurazione
+
+Il Dipartimento può disciplinare i dettagli del processo di misurazione. In particolare, può stabilire i parametri di qualità della misurazione effettuata ad opera dei
+proprietari e degli esercenti degli aerodromi IFR.
+Art. 66b70
+
+Misurazione degli ostacoli alla navigazione aerea presso gli
+aerodromi IFR
+
+L’esercente di un aerodromo IFR misura a proprie spese tutti gli ostacoli alla navigazione aerea nelle vicinanze delle piste di decollo/atterraggio e di rullaggio (Area 3
+secondo l’allegato 15 OACI71).
 Art. 67
 
 Adeguamento degli impianti
@@ -1481,18 +1969,29 @@ Manutenzione
 
 Il proprietario di un ostacolo è responsabile dello stato impeccabile della marcatura
 prescritta e del buon funzionamento dei segnali luminosi.
-Art. 70
 
-Spese
+69
+70
+71
 
-Le spese di marcatura, segnalazione e manutenzione di ostacoli nonché le spese di
-rimozione degli impianti fuori servizio sono assunte dal proprietario.
+28
 
-22
+Introdotto dal n. I dell’O del 13. feb. 2008, in vigore dal 15 mar. 2008 (RU 2008 595).
+Introdotto dal n. I dell’O del 13. feb. 2008, in vigore dal 15 mar. 2008 (RU 2008 595).
+RS 0.748.0
 
 Infrastruttura aeronautica
 
+Art. 7072
+
 748.131.1
+
+Spese
+
+1 Le spese di misurazione, marcatura, segnalazione e manutenzione nonché le spese
+
+per la rimozione degli impianti fuori servizio sono a carico del proprietario.
+2 Sono fatte salve le disposizioni particolari riguardanti gli aerodromi IFR (art. 66b).
 
 Capitolo 4: Zone di sicurezza
 Art. 71
@@ -1513,8 +2012,9 @@ b.
 per aeroporti situati all’estero, gli impianti della navigazione aerea o le
 traiettorie di volo, dall’ufficio.
 
-3 I catasti di limitazione degli ostacoli sono determinanti per stabilire le zone di sicurezza.
+3 I catasti delle superfici di limitazione degli ostacoli sono determinanti per stabilire
 
+le zone di sicurezza.73
 Art. 72
 
 Piano delle zone di sicurezza
@@ -1545,26 +2045,35 @@ bile un’intesa, la decisione spetta al dipartimento.
 4 Il dipartimento approva il piano della zona di sicurezza che gli è stato trasmesso
 
 dall’esercente dell’aeroporto o dall’ufficio.
-5 I piani delle zone di sicurezza approvati entrano in vigore non appena pubblicati
 
-negli organi ufficiali cantonali.
+72
+73
 
-23
+Nuovo testo giusta il n. I dell’O del 13. feb. 2008, in vigore dal 15 mar. 2008
+(RU 2008 595).
+Nuovo testo giusta il n. I dell’O del 13. feb. 2008, in vigore dal 15 mar. 2008
+(RU 2008 595).
+
+29
 
 748.131.1
 
 Aviazione
+
+5 I piani delle zone di sicurezza approvati entrano in vigore non appena pubblicati
+
+negli organi ufficiali cantonali.
 
 Titolo sesto: Disposizioni finali
 Art. 74
 
 Diritto vigente: modificazione
 
-L’ordinanza del 19 ottobre 198833 concernente l’esame dell’impatto sull’ambiente
+L’ordinanza del 19 ottobre 198874 concernente l’esame dell’impatto sull’ambiente
 (OEIA) è modificata come segue:
 Allegato n. 14.1, 14.2 e 14.3
 ...
-Art. 74a34
+Art. 74a75
 
 Disposizioni transitorie
 
@@ -1575,31 +2084,67 @@ dell’entrata in vigore della modifica sono rette dal nuovo diritto.
 
 zionali (Ginevra e Zurigo) nel 2001 devono essere riesaminati tutti i disciplinamenti
 del regolamento d’esercizio. Dev’essere effettuato uno studio d’impatto sull’ambiente.
+Art. 74b76
+
+Disposizioni transitorie della modifica del 13 febbraio 2008
+
+1 Gli aerodromi di Zurigo, Ginevra, Berna, San Gallo-Altenrhein, Sion e Lugano
+
+devono soddisfare le condizioni di cui al punto 1.4 dell’allegato 14 OACI77 al più
+tardi entro il 31 dicembre 2009. Gli altri aeroporti devono soddisfare tali condizioni
+al più tardi entro il 31 dicembre 2012.
+2 L’obbligo di notifica e di misurazione cui sono soggetti gli esercenti di aerodromi
+
+IFR conformemente all’articolo 62b vale per l’Area 4 secondo l’allegato 15 OACI
+dal 1° novembre 2008 e, per l’Area 3, dal 1° novembre 2010.
+3 Dal 1° novembre 2008, i proprietari di ostacoli alla navigazione aerea situati su
+
+tutto il territorio della Confederazione Svizzera (Area 1 secondo l’allegato 15 OACI)
+possono essere obbligati ad effettuarne la misurazione. In corrispondenza delle TMA
+o in un raggio di 45 km intorno agli aerodromi IFR (Area 2 secondo l’allegato 15
+OACI), la misurazione può essere disposta dal 1° novembre 2010.
+
+74
+75
+76
+77
+
+30
+
+RS 814.011. Le modifiche qui appresso sono inserite nell’O menzionata.
+Introdotto dal n. II 6 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento
+e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
+Introdotto dal n. I dell’O del 13. feb. 2008, in vigore dal 15 mar. 2008 (RU 2008 595).
+RS 0.748.0
+
+Infrastruttura aeronautica
+
+748.131.1
+
+4 L’obbligo di misurazione di cui all’articolo 66b, a cui è soggetto l’esercente dell’aerodromo per la costruzione e la modifica di ostacoli alla navigazione aerea nelle
+vicinanze delle piste di decollo/atterraggio e di rullaggio (Area 3 secondo l’allegato 15 OACI), vale dal 1° novembre 2010. Gli ostacoli eretti prima di tale data devono essere misurati secondo le nuove esigenze entro la data medesima.
+
 Art. 75
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1995.
 
-Disposizione finale della modificazione del 12 aprile 200035
+Disposizione finale della modifica del 12 aprile 200078
 I decolli di voli commerciali giusta l’articolo 39a capoverso 1 lettera a numero 1
 sono autorizzati sino al 31 marzo 2002 anche con aeromobili le cui emissioni foniche superano l’indice di rumore 98.
 
-33
-34
-35
+78
 
-24
-
-RS 814.011. Le modifiche qui appresso sono inserite nell’O menzionata.
-Introdotto dal n. II 6 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento
-e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
 RU 2000 1388
 
-Infrastruttura aeronautica
+31
 
 748.131.1
-Allegato36
+
+Aviazione
+
+Allegato79
 (art. 29b)
 
 Servizi di assistenza a terra
@@ -1653,14 +2198,8 @@ Su proposta dell’esercente dell’aeroporto, l’Ufficio può vietare ad un pr
 dell’aeroporto possono essere inoltrate all’Ufficio ai sensi dell’articolo 21, il
 quale emana una decisione.
 
-36
+79
+
+32
 
 Introdotto dal n. II dell’O del 30 gen. 2002, in vigore dal 1° giu. 2002 (RU 2002 1186).
-
-25
-
-748.131.1
-
-26
-
-Aviazione
