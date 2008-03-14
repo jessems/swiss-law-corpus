@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050"
 title: "Verordnung vom 23. November 1994 über die Infrastruktur der Luftfahrt (VIL)"
 short: "VIL"
 lang: "de"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050/20020601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3050_3050_3050-20020601-de-pdf-a.pdf"
+version: "2008-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050/20080315/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3050_3050_3050-20080315-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ Verordnung
 748.131.1
 
 (VIL)
-vom 23. November 1994 (Stand am 4. Juni 2002)
+vom 23. November 1994 (Stand am 15. März 2008)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 3, 6a, 8, 12, 36, 40, 41, 42 und 111 des Luftfahrtgesetzes
-vom 21. Dezember 19481 (LFG),
+gestützt auf die Artikel 3, 6a, 8, 12, 36, 40, 41, 42 und 111 des Luftfahrtgesetzes vom
+21. Dezember 19481 (LFG),
 verordnet:
 
 1. Titel: Allgemeine Bestimmungen
@@ -31,45 +31,108 @@ Gegenstand
 Diese Verordnung regelt den Bau von Infrastrukturanlagen der Luftfahrt (Flugplätze
 und Flugsicherungsanlagen) und den Betrieb von Flugplätzen. Sie enthält zudem die
 Bestimmungen über die Aussenlandungen und die Luftfahrthindernisse.
-Art. 2
+Art. 22
 
 Begriffe
 
 In dieser Verordnung bedeuten:
+a.
+
 Aussenlandung: Landung und Start ausserhalb von Flugplätzen;
+
+b.
+
 Flugfeld: Flugplatz ohne Zulassungszwang;
+
+c.
+
 Flughafen: Flugplatz mit Zulassungszwang;
-Flugplatz: festgelegtes Gebiet auf dem Lande oder Wasser einschliesslich der als
-Flugplatzanlagen bezeichneten Bauten und Anlagen für die Ankunft und den Abflug
-von Luftfahrzeugen, für deren Stationierung und Wartung, für den Verkehr der Passagiere und für den Umschlag von Gütern;
-Flugplatzanlagen: Bauten und Anlagen, die aufgrund seiner Zweckbestimmung örtlich und funktionell zum Flugplatz gehören und seinem ordnungsgemässen und reibungslosen Betrieb dienen;
-Flugplatzleiter, Flugplatzleiterin: vom Flugplatzhalter ernannte und vom Bundesamt für Zivilluftfahrt mit bestimmten Aufsichtsaufgaben beauftragte Person;
-Flugsicherungsanlagen: radioelektrische Navigations- und Übermittlungsanlagen
-für die Leitung und sichere Durchführung des Luftverkehrs;
-Gebirgslandeplatz: speziell bezeichnete Landestelle über 1100 m über Meer;
+
+d.
+
+Flugplatz: festgelegtes Gebiet auf dem Lande oder Wasser, einschliesslich
+der als Flugplatzanlagen bezeichneten Bauten und Anlagen für die Ankunft
+und den Abflug von Luftfahrzeugen, für deren Stationierung und Wartung, für
+den Verkehr der Passagiere und für den Umschlag von Gütern;
+
+e.
+
+Flugplatzanlagen: Bauten und Anlagen, die aufgrund der Zweckbestimmung
+des Flugplatzes im Sachplan Infrastruktur der Luftfahrt örtlich und funktionell zu diesem gehören und seinem ordnungsgemässen und reibungslosen
+Betrieb dienen;
+
+f.
+
+Flugplatzleiter, Flugplatzleiterin: vom Flugplatzhalter ernannte und vom
+Bundesamt für Zivilluftfahrt (Bundesamt) mit bestimmten Aufsichtsaufgaben
+beauftragte Person;
 
 AS 1994 3050
 1
 SR 748.0
+2
+Fassung gemäss Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
+(AS 2008 595).
 
 1
 
 748.131.1
+g.
 
 Luftfahrt
 
-Hindernisbegrenzungsflächen: Flächen, welche den für die Flugsicherheit in der
-Regel erforderlichen hindernisfreien Luftraum nach unten abgrenzen;
-Hindernisbegrenzungskataster: Plan der Hindernisbegrenzungsflächen für einen
-Flugplatz, eine Flugsicherungsanlage oder einen Flugweg;
+Flugsicherungsanlagen: radioelektrische Navigations- und Übermittlungsanlagen für die Leitung und sichere Durchführung des Luftverkehrs;
+
+h.
+
+Gebirgslandeplatz: speziell bezeichnete Landestelle über 1100 m über Meer;
+
+i.
+
+Hindernisbegrenzungsflächen: Flächen, welche den für die Flugsicherheit in
+der Regel erforderlichen hindernisfreien Luftraum nach unten abgrenzen;
+
+j.
+
+Hindernisbegrenzungsflächen-Kataster: amtliche Feststellung der Hindernisbegrenzungsflächen nach Anhang 14 des Übereinkommens vom 7. Dezember 19443 über die internationale Zivilluftfahrt und den dazugehörigen
+Ausführungsvorschriften für einen Flugplatz, eine Flugsicherungsanlage oder
+einen Flugweg;
+
+k.
+
+IFR-Flugplatz: Flugplatz, auf dem nach Instrumentenflugregeln gestartet und
+gelandet werden kann;
+
+l.
+
 Landestelle: für Aussenlandungen benutztes Gelände;
-Luftfahrthindernisse: Bauten und Anlagen einschliesslich Krane, Seilbahnen, Hochspannungsleitungen, Antennen, Kabel und Drähte sowie Bepflanzungen, die den
-Betrieb von Luftfahrzeugen oder von Flugsicherungsanlagen erschweren, gefährden
-oder verunmöglichen könnten;
+
+m. Luftfahrthindernisse: Bauten und Anlagen einschliesslich Krane, Seilbahnen,
+Hochspannungsleitungen, Antennen, Kabel und Drähte sowie Bepflanzungen, die den Betrieb von Luftfahrzeugen oder von Flugsicherungsanlagen
+erschweren, gefährden oder verunmöglichen könnten;
+n.
+
 Nebenanlagen: Bauten und Anlagen auf Flugplätzen, die nicht zu den Flugplatzanlagen gehören;
-Sachplan Infrastruktur der Luftfahrt: Sachplan nach Artikel 13 des Raumplanungsgesetzes vom 22. Juni 19792 über die raumwirksame Infrastruktur der schweizerischen Zivilluftfahrt;3
-Zulassungszwang: Verpflichtung, einen Flughafen im Rahmen der allgemeinen Vorschriften über die Luftfahrt und der speziellen Konzessionsbestimmungen allen im
-internen und internationalen Luftverkehr zugelassenen Luftfahrzeugen für die ordentliche Benützung zur Verfügung zu stellen.
+
+o.
+
+Sachplan Infrastruktur der Luftfahrt: Sachplan im Sinne von Artikel 13 des
+Raumplanungsgesetzes vom 22. Juni 19794 über die raumwirksame Infrastruktur der schweizerischen Zivilluftfahrt;
+
+p.
+
+TMA: Nahkontrollbezirk (terminal control area);
+
+q.
+
+Vermessungsflächen-Kataster: amtliche Feststellung der Vermessungsfläche
+nach Anhang 15 des Übereinkommens vom 7. Dezember 1944 über die internationale Zivilluftfahrt und den dazugehörigen Ausführungsvorschriften
+für einen IFR-Flugplatz;
+
+r.
+
+Zulassungszwang: Verpflichtung, einen Flughafen im Rahmen der allgemeinen Vorschriften über die Luftfahrt und der speziellen Konzessionsbestimmungen allen im internen und im internationalen Luftverkehr zugelassenen Luftfahrzeugen für die ordentliche Benützung zur Verfügung zu stellen.
+
 Art. 3
 
 Luftfahrtspezifische Anforderungen
@@ -77,44 +140,49 @@ Luftfahrtspezifische Anforderungen
 1 Flugplätze müssen so ausgestaltet, organisiert und geführt sein, dass der Betrieb
 
 geordnet ist und die Sicherheit für Personen und Sachen bei der Bereitstellung von
-Luftfahrzeugen, beim Ein- und Aussteigen, beim Beladen und Entladen, beim Rollen mit Flugzeugen oder Bodenfahrzeugen, bei Starts und Landungen sowie bei Anund Abflügen stets gewährleistet ist.4
-1bis Für Flugplätze, Luftfahrthindernisse und für den Bau von Flugsicherungsanlagen
-sind die Normen und Empfehlungen der Internationalen Zivilluftfahrt-Organisation
-(ICAO) in den Anhängen 10 und 14 zum Übereinkommen vom 7. Dezember
-19445 über die Internationale Zivilluftfahrt sowie die zugehörigen technischen Vorschriften unmittelbar anwendbar. Vorbehalten sind die nach Artikel 38 des Übereinkommens von der Schweiz gemeldeten Abweichungen.6
-2 Für den Bau von Flugsicherungsanlagen gelten die entsprechenden Normen und
-
-Empfehlungen der Europäischen Organisation für Flugsicherung (Eurocontrol).
-3 Das Bundesamt für Zivilluftfahrt (Bundesamt) kann ergänzende Weisungen und
-
-Richtlinien erlassen und, wenn besondere Umstände vorliegen, im Einzelfall Ausnahmen bewilligen.
-2
+Luftfahrzeugen, beim Ein- und Aussteigen, beim Beladen und Entladen, beim Rollen
+mit Flugzeugen oder Bodenfahrzeugen, bei Starts und Landungen sowie bei An- und
+Abflügen stets gewährleistet ist.5
 3
 4
 5
-6
 
 2
 
-SR 700
-Definition eingefügt durch Ziff. II 6 der V vom 2. Febr. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
-Eingefügt durch Ziff. II 6 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
 SR 0.748.0
-Ursprünglich Absatz 1.
+SR 700
+Eingefügt durch Ziff. II 6 der V vom 2. Febr. 2000 zum Bundesgesetz über die
+Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
 
 748.131.1
 
 Infrastruktur
 
+1bis Für Flugplätze, Luftfahrthindernisse, das Vermessen des Geländes und den Bau
+von Flugsicherungsanlagen sind die Normen und Empfehlungen der Internationalen
+Zivilluftfahrt-Organisation (ICAO) in den Anhängen 3, 4, 10, 11, 14 und 15 zum
+Übereinkommen vom 7. Dezember 1944 6 über die Internationale Zivilluftfahrt
+(ICAO-Anhänge) sowie die dazugehörigen technischen Vorschriften unmittelbar
+anwendbar. Vorbehalten bleiben die nach Artikel 38 des Übereinkommens von der
+Schweiz gemeldeten Abweichungen.7
+2 Für den Bau von Flugsicherungsanlagen gelten die entsprechenden Normen und
+
+Empfehlungen der Europäischen Organisation für Flugsicherung (Eurocontrol).
+3 Das Bundesamt kann zur Konkretisierung der internationalen Normen und Emp-
+
+fehlungen nach den Absätzen 1bis und 2 Vorgaben (Richtlinien und Weisungen) für
+einen hochstehenden Sicherheitsstandard erlassen. Werden diese umgesetzt, so wird
+vermutet, dass die Anforderungen nach den internationalen Normen und Empfehlungen erfüllt sind. Wird von den Vorgaben abgewichen, so muss dem Bundesamt
+nachgewiesen werden, dass die Anforderungen auf andere Weise erfüllt werden.8
 4 Die Normen und Empfehlungen der ICAO und Eurocontrol sowie die zugehörigen
 
 technischen Vorschriften werden in der amtlichen Sammlung nicht publiziert. Sie
-können beim Bundesamt in französischer und englischer Sprache eingesehen werden; sie werden nicht ins Deutsche und Italienische übersetzt7.
-5 Änderungen der Normen, Empfehlungen und zugehörigen technischen Vorschrif-
+können beim Bundesamt in französischer und englischer Sprache eingesehen werden;
+sie werden nicht ins Deutsche und Italienische übersetzt9.
+5 Änderungen der Normen, Empfehlungen und zugehörigen technischen Vorschriften
 
-ten werden im Luftfahrthandbuch (AIP)8 angezeigt.
-Art. 3a9
+werden im Luftfahrthandbuch (AIP)10 angezeigt.
+Art. 3a11
 
 Sachplan Infrastruktur der Luftfahrt
 
@@ -123,44 +191,52 @@ Sachplan Infrastruktur der Luftfahrt
 Infrastruktur der Zivilluftfahrt der Schweiz für die Behörden verbindlich fest.
 2 Er bestimmt für die einzelnen dem zivilen Betrieb von Luftfahrzeugen dienenden
 
-Infrastrukturanlagen insbesondere den Zweck, das beanspruchte Areal, die Grundzüge der Nutzung, die Erschliessung sowie die Rahmenbedingungen zum Betrieb.
-Er stellt zudem die Auswirkungen auf Raum und Umwelt dar.
-Art. 3b10
+Infrastrukturanlagen insbesondere den Zweck, das beanspruchte Areal, die Grundzüge der Nutzung, die Erschliessung sowie die Rahmenbedingungen zum Betrieb. Er
+stellt zudem die Auswirkungen auf Raum und Umwelt dar.
 
-Aufsicht des Bundesamtes
-
-1 Das Bundesamt überwacht bei den Infrastrukturanlagen der Luftfahrt die Einhal-
-
-tung der luftfahrtspezifischen, der betrieblichen und der baupolizeilichen Anforderungen sowie der Anforderungen des Umweltschutzes oder lässt sie durch Dritte
-überwachen.
-2 Es führt die erforderlichen Kontrollen durch oder lässt sie durch Dritte durchfüh-
-
-ren. Es trifft die notwendigen Massnahmen zur Aufrechterhaltung oder Wiederherstellung des rechtmässigen Zustandes.
-3 Für Dienstleistungen und Verfügungen im Zusammenhang mit der Aufsicht sind
-
-die in der Verordnung vom 25. September 198911 über die Gebühren des Bundesamtes für Zivilluftfahrt festgesetzten Gebühren vom Flugplatzhalter zu entrichten.
-
+6
 7
 8
 9
 10
 11
 
+SR 0.748.0
+Ursprünglich Abs. 1. Fassung gemäss Ziff. I der V vom 13. Febr. 2008, in Kraft seit
+15. März 2008 (AS 2008 595).
+Fassung gemäss Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
+(AS 2008 595).
 Diese Dokumente können im Buchhandel oder bei der ICAO bestellt oder abonniert
 werden.
 Wird vom Bundesamt (Zentraler AIS) herausgegeben und kann dort abonniert werden.
-Eingefügt durch Ziff. II 6 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
-Eingefügt durch Ziff. II 6 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
-SR 748.112.11
+Eingefügt durch Ziff. II 6 der V vom 2. Febr. 2000 zum Bundesgesetz über die
+Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
 
 3
 
 748.131.1
+Art. 3b12
 
 Luftfahrt
 
+Aufsicht des Bundesamtes
+
+1 Das Bundesamt überwacht bei den Infrastrukturanlagen der Luftfahrt die Einhaltung
+
+der luftfahrtspezifischen, der betrieblichen und der baupolizeilichen Anforderungen
+sowie der Anforderungen des Umweltschutzes oder lässt sie durch Dritte überwachen.
+2 Es führt die erforderlichen Kontrollen durch oder lässt sie durch Dritte durchführen.
+Es trifft die notwendigen Massnahmen zur Aufrechterhaltung oder Wiederherstellung
+des rechtmässigen Zustandes.
+2bis Die für das Bundesamt und für die Skyguide AG tätigen Personen sind zur Ausübung ihrer Aufsichtstätigkeiten befugt, die Infrastrukturanlagen der Luftfahrt jederzeit zu betreten. Allenfalls notwendige Zutrittsberechtigungen sind diesen Personen
+unentgeltlich auszustellen.13
+3 Für Dienstleistungen und Verfügungen im Zusammenhang mit der Aufsicht sind die
+
+in der Verordnung vom 25. September 198914 über die Gebühren des Bundesamtes
+für Zivilluftfahrt festgesetzten Gebühren vom Flugplatzhalter zu entrichten.
+
 2. Titel: Flugplätze
-1. Kapitel:12 Betrieb und Bau
+1. Kapitel:15 Betrieb und Bau
 1. Abschnitt: Gemeinsame Bestimmungen
 Art. 4
 
@@ -175,9 +251,31 @@ Art. 5
 
 Projektänderungen
 
-Ergeben sich aufgrund der Eingaben in einem Plangenehmigungs-, Konzessionsoder Bewilligungsverfahren wesentliche Änderungen gegenüber dem ursprünglichen
+Ergeben sich aufgrund der Eingaben in einem Plangenehmigungs-, Konzessions- oder
+Bewilligungsverfahren wesentliche Änderungen gegenüber dem ursprünglichen
 Projekt, so muss das geänderte Projekt den Betroffenen erneut zur Stellungnahme
 vorgelegt oder gegebenenfalls öffentlich aufgelegt werden.
+
+12
+13
+14
+15
+
+4
+
+Eingefügt durch Ziff. II 6 der V vom 2. Febr. 2000 zum Bundesgesetz über die
+Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+Eingefügt durch Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
+(AS 2008 595).
+[AS 1989 2216, 1993 2749, 1995 5219, 1997 2779 Ziff. II 53, 2003 1195, 2005 2695
+Ziff. II 5. AS 2007 5101 Art. 52]. Siehe heute: die V vom 28. Sept. 2007 (SR 748.112.11).
+Fassung gemäss Ziff. II 6 der V vom 2. Febr. 2000 zum Bundesgesetz über die
+Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+
+748.131.1
+
+Infrastruktur
+
 Art. 6
 
 Behandlungsfristen
@@ -198,39 +296,58 @@ Abschluss des Instruktionsverfahrens
 
 Die Entscheidbehörde teilt den Parteien den Abschluss des Instruktionsverfahrens
 mit.
-Art. 8
+Art. 816
 
-Flugplatzleiter oder Flugplatzleiterin
+Station zur Flugvorbereitung
 
-1 Der Flugplatzhalter ernennt einen Flugplatzleiter oder eine Flugplatzleiterin. Die
+1 Ein Beauftragter des Bundesamtes installiert, betreibt und unterhält auf jedem
 
-grundlegenden Rechte und Pflichten sowie die übertragenen Aufgaben sind in einem
-vom Bundesamt erlassenen Pflichtenheft festgehalten.
-2 Das Bundesamt genehmigt die Ernennung des Flugplatzleiters oder der Flugplatzleiterin, wenn die betreffende Person über die zur Einhaltung des Pflichtenhefts auf
-dem entsprechenden Flugplatz erforderlichen Voraussetzungen und Kenntnisse
-verfügt.
+Flugplatz für die Luftfahrzeugführenden eine Station zur Flugvorbereitung.
+2 Der Flugplatzhalter muss die dafür notwendige Infrastruktur zur Verfügung stellen.
+3 Der Flugplatzhalter schuldet dem Beauftragten des Bundesamtes für die Installation,
 
-12
+die Infrastruktur und den Unterhalt der Station zur Flugvorbereitung ein kostendeckendes Entgelt.
+4 Der Beauftragte kann das Entgelt pauschal festlegen. Er berücksichtigt dabei die
 
-4
+Benutzungsart und den Umfang des Unterhalts pro Flugplatz. Das pauschal festgelegte Entgelt bedarf der Genehmigung des Bundesamtes.
+5 Bei Betriebsstörungen ist der Flugplatzhalter verpflichtet, diese dem Beauftragten
 
-Fassung gemäss Ziff. II 6 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
-
-748.131.1
-
-Infrastruktur
-
+des Bundesamtes sofort zu melden.
 Art. 9
 
 Luftfahrtspezifische Prüfung
 
-1 Das Bundesamt nimmt bezüglich aller baulichen und betrieblichen Änderungen
+1 Das Bundesamt nimmt bezüglich aller baulichen und betrieblichen Änderungen auf
 
-auf dem Flugplatz eine luftfahrtspezifische Projektprüfung vor. Es prüft auch genehmigungsfreie Vorhaben und Nebenanlagen.
-2 Untersucht wird, ob die luftfahrtspezifischen Anforderungen im Sinne von Arti-
+dem Flugplatz eine luftfahrtspezifische Projektprüfung vor. Es prüft auch genehmigungsfreie Vorhaben und Nebenanlagen.
+2 Untersucht wird, ob die luftfahrtspezifischen Anforderungen im Sinne von Artikel 3
 
-kel 3 erfüllt werden und geordnete Betriebsabläufe sichergestellt sind. Es werden
-namentlich die geltenden Sicherheitsabstände zu Pisten, Rollwegen und Abstellflächen sowie die Hindernisfreiheit, die Auswirkungen bezüglich Sicherheitsmassnahmen im Luftverkehr und die Notwendigkeit zur Veröffentlichung im Luftfahrthandbuch (AIP) geprüft.
+erfüllt werden und geordnete Betriebsabläufe sichergestellt sind. Es werden namentlich die geltenden Sicherheitsabstände zu Pisten, Rollwegen und Abstellflächen sowie
+die Hindernisfreiheit, die Auswirkungen bezüglich Sicherheitsmassnahmen im
+Luftverkehr und die Notwendigkeit zur Veröffentlichung im Luftfahrthandbuch (AIP)
+geprüft.
+
+16
+
+Fassung gemäss Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
+(AS 2008 595).
+
+5
+
+748.131.1
+Art. 9a17
+
+Luftfahrt
+
+Datenerhebungs- und -lieferungspflicht
+
+1 Der Flugplatzhalter erhebt und übermittelt dem Bundesamt die für die Durchführung
+
+der Aufsicht erforderlichen Daten zum Flugplatzbetrieb. Darunter fallen namentlich
+die für Umweltschutz- und Statistikzwecke benötigten Daten.
+2 Das Bundesamt regelt die Einzelheiten, insbesondere bezüglich der Qualität der zu
+
+liefernden Daten, in Richtlinien.
 
 2. Abschnitt: Betriebskonzession
 Art. 10
@@ -279,13 +396,18 @@ einen Entwurf des Betriebsreglements.
 Flughafens finanzierbar sind, kann die Konzessionsbehörde detaillierte Angaben
 betreffend Sicherstellung der Finanzierung verlangen.
 
-5
+17
+
+6
+
+Eingefügt durch Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
+(AS 2008 595).
 
 748.131.1
 
-Art. 12
+Infrastruktur
 
-Luftfahrt
+Art. 12
 
 Voraussetzungen für die Konzessionserteilung
 
@@ -304,10 +426,10 @@ c.
 
 das Betriebsreglement genehmigt werden kann.
 
-2
+2 Die Erteilung einer Betriebskonzession kann insbesondere verweigert werden, wenn
 
-Die Erteilung einer Betriebskonzession kann insbesondere verweigert werden,
-wenn die Finanzierung von Anlage und Betrieb des Flughafens offensichtlich gefährdet erscheint.
+die Finanzierung von Anlage und Betrieb des Flughafens offensichtlich gefährdet
+erscheint.
 Art. 13
 
 Geltungsdauer
@@ -350,10 +472,21 @@ b.
 der Konzessionär bei der Übertragung einzelner Aufgaben nicht dafür sorgt,
 dass er gegenüber dem Dritten jederzeit Anweisungen durchsetzen kann.
 
-2 Wenn das Bundesamt sich nicht innert zehn Arbeitstagen zur Übertragung äussert,
+2 Äussert sich das Bundesamt nicht innert 30 Tagen zur Übertragung, so gilt dies als
 
-gilt dies als Verzicht auf die Erhebung von Einwänden.
+Verzicht auf die Erhebung von Einwänden.18
+
+18
+
+Fassung gemäss Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
+(AS 2008 595).
+
+7
+
+748.131.1
 Art. 16
+
+Luftfahrt
 
 Entzug
 
@@ -361,13 +494,7 @@ Entzug
 
 a.
 
-6
-
 die Voraussetzungen für eine sichere Benützung nicht mehr vorliegen;
-
-748.131.1
-
-Infrastruktur
 
 b.
 
@@ -399,8 +526,8 @@ Art. 18
 
 Gesuch
 
-Wer eine Betriebsbewilligung oder deren Änderung erlangen will, muss beim Bundesamt ein Gesuch in der von diesem verlangten Anzahl einreichen. Das Gesuch
-muss enthalten:
+Wer eine Betriebsbewilligung oder deren Änderung erlangen will, muss beim Bundesamt ein Gesuch in der von diesem verlangten Anzahl einreichen. Das Gesuch muss
+enthalten:
 a.
 
 die Angabe, wer für die Anlage und den Betrieb des Flugfelds die Verantwortung trägt;
@@ -421,11 +548,17 @@ Art. 19
 
 Voraussetzung der Bewilligungserteilung
 
-Die Betriebsbewilligung wird erteilt bzw. die Änderung der Betriebsbewilligung
-wird genehmigt, wenn:
+Die Betriebsbewilligung wird erteilt bzw. die Änderung der Betriebsbewilligung wird
+genehmigt, wenn:
 a.
 
+8
+
 das Projekt den Zielen und Vorgaben des SIL entspricht;
+
+748.131.1
+
+Infrastruktur
 
 b.
 
@@ -436,13 +569,7 @@ c.
 
 das Betriebsreglement genehmigt werden kann.
 
-7
-
-748.131.1
-
 Art. 20
-
-Luftfahrt
 
 Beschränkter Zulassungszwang
 
@@ -452,9 +579,9 @@ Art. 21
 
 Übertragung
 
-1 Eine Betriebsbewilligung kann mit Zustimmung des Bundesamtes auf einen Drit-
+1 Eine Betriebsbewilligung kann mit Zustimmung des Bundesamtes auf einen Dritten
 
-ten übertragen werden. Artikel 18 und 19 gelten sinngemäss.
+übertragen werden. Artikel 18 und 19 gelten sinngemäss.
 2 Das Betriebsreglement ist bei der Übertragung insoweit zu überprüfen und nöti-
 
 genfalls zu ändern, als wesentliche Änderungen des Betriebs vorgesehen oder zu erwarten sind. Vorbehalten bleiben Anpassungen des Betriebsreglements nach Artikel
@@ -476,7 +603,8 @@ der Flugfeldhalter seine Pflichten wiederholt in schwerer Weise verletzt hat;
 
 c.
 
-der Betrieb mit den Anforderungen des Umweltschutzes nicht mehr vereinbar ist;
+der Betrieb mit den Anforderungen des Umweltschutzes nicht mehr vereinbar
+ist;
 
 d.
 
@@ -490,12 +618,9 @@ Art. 23
 
 Inhalt
 
-Das Betriebsreglement regelt den Flugplatzbetrieb in allen Belangen. Es enthält
-Vorschriften über:13
+Das Betriebsreglement regelt den Flugplatzbetrieb in allen Belangen. Es enthält Vorschriften über:19
 
-13
-
-8
+19
 
 a.
 
@@ -508,19 +633,39 @@ die Betriebszeiten;
 c.
 
 die An- und Abflugverfahren;
+Fassung gemäss Ziff. I der V vom 30. Jan. 2002, in Kraft seit 1. Juni 2002 (AS 2002 1186).
 
+9
+
+748.131.1
 d.
+
+Luftfahrt
 
 die Benützung von Flugplatzanlagen durch Passagiere, Luft- und Bodenfahrzeuge sowie sonstige Benützer;
 
-Fassung gemäss Ziff. I der V vom 30. Jan. 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1186).
+e.20 die Bodenabfertigungsdienste.
+Art. 23a21
 
-748.131.1
+Flugplatzhandbuch und Sicherheitsmanagement
 
-Infrastruktur
+1 Flughäfen und der Flugplatz St. Gallen-Altenrhein müssen dem Bundesamt ein dem
 
-e.14 die Bodenabfertigungsdienste.
+ICAO-Dokument 9774 «Manual on Certification of Aerodromes»22 entsprechendes
+Flugplatzhandbuch zur Genehmigung vorlegen und nachweisen, dass sie in der Lage
+sind, den Flugplatz gemäss diesem Flugplatzhandbuch zu betreiben.
+2 Sie müssen dem Bundesamt nachweisen, dass sie in der Lage sind, ein funktio-
+
+nierendes Sicherheitsmanagement-System gemäss ICAO-Dokument 9859 «Safety
+Management Manual»23 zu betreiben.
+3 Der Flugplatzhalter aktualisiert das Flugplatzhandbuch und das Sicherheitsmana-
+
+gement-System regelmässig. Auf Flugplätzen mit internationalem Linien- und
+Charterverkehr muss er dem Bundesamt mindestens alle drei Jahre den Nachweis
+erbringen, dass er den Flugplatz gemäss diesen Vorgaben betreibt. Auf den übrigen
+Flugplätzen muss er den Nachweis mindestens alle fünf Jahre erbringen.
+4 Zur Überprüfung der Nachweise kann das Bundesamt Audits durchführen.
+
 Art. 24
 
 Gesuch
@@ -537,14 +682,37 @@ der Umweltverträglichkeitsprüfung unterliegen, ist ein entsprechender Umweltve
 Nachweis zu erbringen, dass die Vorschriften über den Schutz der Umwelt
 eingehalten sind;
 
-c.
+c.24 bei Auswirkungen auf den Flugbetrieb: den Nachweis, dass die Anforderungen der Flugsicherheit eingehalten sind, sowie alle Angaben, die für die
 
-bei Änderungen des Betriebsreglements mit Auswirkungen auf den Flugbetrieb alle Angaben, die für die Festsetzung oder Anpassung der Hindernisbegrenzungs- und Lärmbelastungskataster erforderlich sind;
+20
+21
+22
 
-d.
+23
 
-gegebenenfalls Entwürfe der zu ändernden Sicherheitszonen von Flughäfen.
+24
 
+10
+
+Eingefügt durch Ziff. I der V vom 30. Jan. 2002, in Kraft seit 1. Juni 2002 (AS 2002 1186).
+Eingefügt durch Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
+(AS 2008 595).
+Dieses Dokument kann beim Bundesamt in französischer und englischer Sprache
+eingesehen werden. Es kann auch im Buchhandel oder bei der ICAO bestellt oder
+abonniert werden.
+Dieses Dokument kann beim Bundesamt in französischer und englischer Sprache
+eingesehen werden. Es kann auch im Buchhandel oder bei der ICAO bestellt oder
+abonniert werden.
+Fassung gemäss Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
+(AS 2008 595).
+
+748.131.1
+
+Infrastruktur
+
+Festsetzung oder Anpassung des Hindernisbegrenzungsflächen-Katasters erforderlich sind;
+d.25 bei Auswirkungen auf die Lärmbelastung: alle Angaben, die für die Festlegung der zulässigen Lärmimmissionen gemäss Artikel 37a der Lärmschutz-Verordnung vom 15. Dezember 198626 erforderlich sind;
+e.27 gegebenenfalls Entwürfe der zu ändernden Sicherheitszonen von Flughäfen.
 Art. 25
 
 Voraussetzungen der Genehmigung
@@ -562,20 +730,23 @@ Plangenehmigung umgesetzt sind;
 
 c.
 
-die luftfahrtspezifischen Anforderungen sowie die Anforderungen der
-Raumplanung und des Umwelt-, Natur- und Heimatschutzes erfüllt sind;
+die luftfahrtspezifischen Anforderungen sowie die Anforderungen der Raumplanung und des Umwelt-, Natur- und Heimatschutzes erfüllt sind;
 
 d.
 
 der Lärmbelastungskataster festgesetzt werden kann;
 
-e.
+e.28 bei Flughäfen die Sicherheitszonenpläne öffentlich aufliegen bzw. bei Flugfeldern der Hindernisbegrenzungsflächen-Kataster festgesetzt werden kann;
+f.29 die Voraussetzungen für die Gewährleistung der Sicherheit gemäss Artikel 23a erfüllt sind.
+2 Das Betriebsreglement wird nach seiner Genehmigung verbindlich.30
 
-bei Flughäfen die Sicherheitszonenpläne öffentlich aufliegen bzw. bei Flugfeldern der Hindernisbegrenzungskataster festgesetzt werden kann.
+Art. 25a31
 
-2 Das Betriebsreglement wird nach seiner Genehmigung verbindlich. Die wesentli-
+Veröffentlichung
 
-chen Vorschriften über die Benützung werden im Luftfahrthandbuch (AIP) veröffentlicht.
+Die wesentlichen Vorschriften über die Benutzung des Flugplatzes werden im AIP
+veröffentlicht. Dazu gehören namentlich die Vorschriften nach Artikel 23 Buchstaben
+b, c und d, soweit diese die Luftfahrzeuge betreffen.
 Art. 26
 
 Anpassung durch das Bundesamt
@@ -583,24 +754,38 @@ Anpassung durch das Bundesamt
 Das Bundesamt verfügt zur Anpassung an den rechtmässigen Zustand Änderungen
 des Betriebsreglements, wenn veränderte rechtliche oder tatsächliche Verhältnisse
 dies erfordern.
+25
+26
+27
+28
+29
+30
+31
 
-14
+Fassung gemäss Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
+(AS 2008 595).
+SR 814.41
+Eingefügt durch Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
+(AS 2008 595).
+Fassung gemäss Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
+(AS 2008 595).
+Eingefügt durch Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
+(AS 2008 595).
+Fassung gemäss Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
+(AS 2008 595).
+Eingefügt durch Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
+(AS 2008 595).
 
-Eingefügt durch Ziff. I der V vom 30. Jan. 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1186).
-
-9
+11
 
 748.131.1
-
 Art. 27
 
 Luftfahrt
 
 Vorübergehende Abweichungen vom Betriebsreglement
 
-Der Flugverkehrsleitdienst, der Flugplatzleiter oder die Flugplatzleiterin können
-vorübergehend Abweichungen von den veröffentlichten Betriebsverfahren anordnen,
+Der Flugverkehrsleitdienst, der Flugplatzleiter oder die Flugplatzleiterin können vorübergehend Abweichungen von den veröffentlichten Betriebsverfahren anordnen,
 wenn es besondere Umstände, namentlich die Verkehrslage oder die Flugsicherheit,
 erfordern.
 
@@ -616,8 +801,8 @@ namentlich enthalten:
 a.
 
 das Bauprojekt mit allen ortsüblichen Unterlagen, die für die Beurteilung
-nötig sind; kantonale Vorschriften betreffend Ausgestaltung von Baueingaben können berücksichtigt werden, soweit es mit den Besonderheiten der
-Flugplatzanlage vereinbar ist;
+nötig sind; kantonale Vorschriften betreffend Ausgestaltung von Baueingaben
+können berücksichtigt werden, soweit es mit den Besonderheiten der Flugplatzanlage vereinbar ist;
 
 b.
 
@@ -657,11 +842,13 @@ ist.
 
 Grundstücken und an dinglichen Rechten, sowie mit Angaben darüber, wie sie erworben werden und ob Enteignungen notwendig sind. Es sind beizulegen:
 
-10
+12
 
 a.
 
-eine Liste der zu erwerbenden Grundstücke mit Angabe von Standort, Fläche, Beschaffenheit, Eigentümern und weiteren Berechtigten; Situationspläne im Massstab 1:1000 sowie Auszüge aus den entsprechenden Grundbuchblättern;
+eine Liste der zu erwerbenden Grundstücke mit Angabe von Standort, Fläche,
+Beschaffenheit, Eigentümern und weiteren Berechtigten; Situationspläne im
+Massstab 1:1000 sowie Auszüge aus den entsprechenden Grundbuchblättern;
 
 b.
 
@@ -680,7 +867,7 @@ allfällige Anträge über vorgesehene Landumlegungsverfahren;
 d.
 
 ein Enteignungsplan nach Artikel 27 Absatz 2 des Enteignungsgesetzes vom
-20. Juni 193015.
+20. Juni 193032.
 
 3 Plangenehmigungsgesuche sind vom Flugplatzhalter oder vom Betreiber der ent-
 
@@ -689,8 +876,8 @@ Art. 27b
 
 Aussteckung
 
-Von der Aussteckung von Bauvorhaben auf dem Flugplatz ist abzusehen, wenn
-durch die Profile der Betrieb beeinträchtigt werden könnte.
+Von der Aussteckung von Bauvorhaben auf dem Flugplatz ist abzusehen, wenn durch
+die Profile der Betrieb beeinträchtigt werden könnte.
 Art. 27c
 
 Koordination von Bau und Betrieb
@@ -715,16 +902,18 @@ b.
 
 die Anforderungen nach Bundesrecht erfüllt, namentlich die luftfahrtspezifischen und technischen Anforderungen sowie die Anforderungen der Raumplanung, des Umwelt-, Natur- und Heimatschutzes.
 
-2 Auf kantonales Recht gestützte Anträge sind zu berücksichtigen, soweit dadurch
+2 Auf kantonales Recht gestützte Anträge sind zu berücksichtigen, soweit dadurch der
+Betrieb oder der Bau des Flugplatzes nicht übermässig behindert wird.
 
-der Betrieb oder der Bau des Flugplatzes nicht übermässig behindert wird.
 Art. 27e
 
 Plangenehmigung
 
-Die Genehmigungsbehörde wertet die Stellungnahmen von Kantonen und Fachstellen und entscheidet über die Einsprachen. Der Plangenehmigungsentscheid beinhaltet ausserdem:
+Die Genehmigungsbehörde wertet die Stellungnahmen von Kantonen und Fachstellen
+und entscheidet über die Einsprachen. Der Plangenehmigungsentscheid beinhaltet
+ausserdem:
 
-15
+32
 
 a.
 
@@ -742,7 +931,7 @@ weitere Auflagen nach Bundesrecht;
 
 SR 711
 
-11
+13
 
 748.131.1
 
@@ -805,8 +994,10 @@ c.
 Erläuterungen, ob und welche Interessen die Projektierungszone berührt und
 wie sie mit den Anforderungen der Raumplanung abgestimmt ist.
 
-2 Projektierungszonen werden festgesetzt, wenn sie den Zielen und Vorgaben des
-SIL entsprechen und das Interesse, ein Grundstück für eine Flughafenanlage freizuhalten, allfällige andere Interessen überwiegt.
+2 Projektierungszonen werden festgesetzt, wenn sie den Zielen und Vorgaben des SIL
+
+entsprechen und das Interesse, ein Grundstück für eine Flughafenanlage freizuhalten,
+allfällige andere Interessen überwiegt.
 
 6. Abschnitt: Genehmigungsfreie Bauvorhaben und Nebenanlagen
 Art. 28
@@ -817,14 +1008,14 @@ Genehmigungsfreie Bauvorhaben
 
 a.
 
-12
+14
 
 Baubaracken sowie Werk- und Lagerplätze, die einer Baustelle dienen und
 nach Beendigung der Bauarbeiten beseitigt werden;
 
-748.131.1
-
 Infrastruktur
+
+748.131.1
 
 b.
 
@@ -842,7 +1033,8 @@ Mauern und Hecken bis zu einer Höhe von 2 m sowie Zäune;
 
 e.
 
-nach aussen nicht in Erscheinung tretende Ausrüstungen von untergeordneter Bedeutung wie Lichtanlagen, Bade-, Wasch- und Toilettenanlagen, Wasser- und Elektrizitätsanschlüsse sowie Schnee- und Windfänge;
+nach aussen nicht in Erscheinung tretende Ausrüstungen von untergeordneter
+Bedeutung wie Lichtanlagen, Bade-, Wasch- und Toilettenanlagen, Wasser- und Elektrizitätsanschlüsse sowie Schnee- und Windfänge;
 
 f.
 
@@ -858,54 +1050,229 @@ untergeordnete Abweichungen von genehmigten Plänen, sofern sicher ist,
 dass keine Interessen Dritter berührt sind und dass keine Konflikte mit der
 Raumplanung sowie den Anforderungen von Umwelt-, Natur- und Heimatschutz bestehen.
 
-2 Alle Bauvorhaben sind vor Baubeginn dem Bundesamt zur Kenntnis zu bringen.
+2 Absatz 1 findet keine Anwendung auf Bauvorhaben, die nach den Bestimmungen
+des übrigen Bundesrechts eine Bewilligung oder Genehmigung erfordern.33
+3 Alle Bauvorhaben sind mindestens zehn Arbeitstage vor Baubeginn dem Bundesamt
 
-Äussert sich das Bundesamt zu einem solchen Vorhaben nicht innert zehn Arbeitstagen, so kann das Vorhaben ausgeführt werden.
-Art. 29
+zur Kenntnis zu bringen.34
+4 Das Bundesamt gibt dem Flugplatzhalter innert zehn Arbeitstagen bekannt, ob es
+
+das Vorhaben einer luftfahrtspezifischen Prüfung unterziehen will. Das Vorhaben
+darf erst ausgeführt werden, nachdem das Bundesamt diese abgeschlossen hat.35
+5 Im Übrigen ist der Flugplatzhalter dafür verantwortlich, dass die Bestimmungen des
+
+Bundesrechts eingehalten werden.36
+6 Kantonale Bewilligungen und Pläne sind nicht erforderlich. Der Flugplatzhalter hat
+
+das kantonale Recht zu berücksichtigen, soweit es den Bau und den Betrieb des
+Flugplatzes nicht unverhältnismässig einschränkt.37
+
+33
+34
+35
+36
+37
+
+Fassung gemäss Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
+(AS 2008 595).
+Eingefügt durch Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
+(AS 2008 595).
+Eingefügt durch Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
+(AS 2008 595).
+Eingefügt durch Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
+(AS 2008 595).
+Eingefügt durch Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
+(AS 2008 595).
+
+15
+
+748.131.1
+Art. 2938
+
+Luftfahrt
 
 Nebenanlagen
 
-Für den Bau von Nebenanlagen findet das kantonale Baubewilligungsverfahren Anwendung. Baugesuche werden von der zuständigen kantonalen Stelle dem Bundesamt zur Kenntnis gebracht. Dieses überprüft, ob es sich um eine Flugplatzanlage
-oder um eine Nebenanlage handelt, unterzieht das Projekt einer luftfahrtspezifischen
-Prüfung und teilt der kantonalen Behörde zehn Arbeitstage nach Erhalt der Unterlagen das Ergebnis der Prüfung mit.
+1 Für den Bau von Nebenanlagen findet das kantonale Baubewilligungsverfahren
 
-7. Abschnitt:16 Bodenabfertigungsdienste
+Anwendung.
+2 Die zuständige kantonale Stelle bringt dem Bundesamt Baugesuche zur Kenntnis.
+3 Das Bundesamt überprüft, ob es sich um eine Flugplatzanlage oder eine Nebenan-
+
+lage handelt, und teilt der kantonalen Behörde innert zehn Arbeitstagen nach Erhalt
+der vollständigen Unterlagen mit, ob es das Projekt einer luftfahrtspezifischen Prüfung unterziehen will. Eine Baubewilligung darf erst erteilt werden, nachdem das
+Bundesamt diese abgeschlossen hat.
+
+7. Abschnitt:39 Bodenabfertigungsdienste
 Art. 29a
 
 Anwendbare Bestimmungen
 
-Für die Organisation und den Betrieb der Bodenabfertigungsdienste auf den Flughäfen gelten die Richtlinie 96/67/EG des Rates vom 15. Oktober 199617 über den
+Für die Organisation und den Betrieb der Bodenabfertigungsdienste auf den Flughäfen gelten die Richtlinie 96/67/EG des Rates vom 15. Oktober 199640 über den
 Zugang zum Markt der Bodenabfertigungsdienste auf den Flughäfen der Gemeinschaft und deren Änderungen, welche nach Artikel 23 des Abkommens vom 21. Juni
-
-16
-17
-
-Eingefügt durch Ziff. I der V vom 30. Jan. 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1186).
-JO L 272 vom 25. Oktober 1996, S. 36; die Richtlinie kann beim Bundesamt
-für Zivilluftfahrt, Maulbeerstrasse 9, 3003 Bern bezogen werden.
-
-13
-
-748.131.1
-
-Luftfahrt
-
-199918 zwischen der Europäischen Gemeinschaft und der Schweizerischen Eidgenossenschaft über den Luftverkehr durch den gemischten Ausschuss vereinbart wurden.
+199941 zwischen der Europäischen Gemeinschaft und der Schweizerischen Eidgenossenschaft über den Luftverkehr durch den gemischten Ausschuss vereinbart
+wurden.
 Art. 29b
 
 Regelung des Marktzugangs
 
 1 Der Flugplatzhalter regelt im Betriebsreglement den Marktzugang zu den Boden-
 
-abfertigungsdiensten nach den Anforderungen der Richtlinie 96/67/EG des Rates
-vom 15. Oktober 1996 und des Anhangs dieser Verordnung betreffend die Bodenabfertigungsdienste.
-2 Er gibt dem Bundesamt alle Dienstleister und Selbstabfertiger bekannt und beschreibt dabei deren Tätigkeit auf dem Flughafen. Er meldet auch jede Änderung der
-Verhältnisse.
-3 Das Departement kann die Tätigkeit eines Dienstleisters oder eines Selbstabfertigers von einer Zulassung im Sinn von Artikel 14 der Richtlinie 96/67/EG des Rates
-vom 15. Oktober 1996 abhängig machen.
+abfertigungsdiensten nach den Anforderungen der Richtlinie 96/67/EG des Rates vom
+15. Oktober 1996 und des Anhangs dieser Verordnung betreffend die Bodenabfertigungsdienste.
+2 Er gibt dem Bundesamt alle Dienstleister und Selbstabfertiger bekannt und be-
 
-2. Kapitel:19 Zivile Nutzung von Militärflugplätzen
+schreibt dabei deren Tätigkeit auf dem Flughafen. Er meldet auch jede Änderung der
+Verhältnisse.
+3 Das Departement kann die Tätigkeit eines Dienstleisters oder eines Selbstabfertigers
+
+von einer Zulassung im Sinn von Artikel 14 der Richtlinie 96/67/EG des Rates vom
+15. Oktober 1996 abhängig machen.
+
+38
+39
+40
+41
+
+16
+
+Fassung gemäss Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
+(AS 2008 595).
+Eingefügt durch Ziff. I der V vom 30. Jan. 2002, in Kraft seit 1. Juni 2002 (AS 2002 1186).
+ABl. L 272 vom 25. Oktober 1996, S. 36; die Richtlinie kann beim Bundesamt
+für Zivilluftfahrt, Maulbeerstrasse 9, 3003 Bern bezogen werden.
+SR 0.748.127.192.68 (BBl 1999 6128)
+
+748.131.1
+
+Infrastruktur
+
+8. Abschnitt:42 Flugplatzleiter oder Flugplatzleiterin
+Art. 29c
+
+Ernennung, Zulassung und Widerruf
+
+1 Der Flugplatzhalter ernennt einen Flugplatzleiter oder eine Flugplatzleiterin. Er
+
+meldet die ernannte Person dem Bundesamt.
+2 Das Bundesamt erteilt die Zulassung, wenn die betreffende Person über die zur
+
+Wahrnehmung ihrer Aufgaben erforderlichen Fähigkeiten verfügt.
+3 Es kann die Zulassung widerrufen, wenn die betreffende Person ihre Pflichten
+
+wiederholt verletzt.
+4 Das Departement kann die Einzelheiten regeln.
+
+Art. 29d
+
+Umfang der Verantwortung
+
+1 Der Flugplatzleiter oder die Flugplatzleiterin ist verantwortlich für die Erfüllung der
+
+in diesem Abschnitt genannten Aufgaben und für die Einhaltung der Vorschriften
+betreffend Sicherheitsmassnahmen (Safety) und Schutzmassnahmen (Security) sowie
+der damit zusammenhängenden Anordnungen des Bundesamtes.
+2 Er oder sie ist auf dem Flugplatz die Ansprechperson des Bundesamtes für diesen
+
+Verantwortungsbereich.
+3 Das Departement kann die Einzelheiten regeln. Es kann zur Angleichung an inter-
+
+nationale Normen zusätzliche Aufgaben festlegen.
+Art. 29e
+
+Organisation des Flugplatzes
+
+1 Der Flugplatzleiter oder die Flugplatzleiterin regelt die technische und die betrieb-
+
+liche Organisation des Flugplatzes.
+2 Er oder sie gibt den Betrieb frei oder schränkt ihn ein und veranlasst die entspre-
+
+chende Bekanntmachung.
+3 Er oder sie sorgt dafür, dass die Luftfahrtinformationen über den Flugplatz korrekt
+
+sind, und veranlasst gegebenenfalls die erforderlichen Publikationen.
+Art. 29f
+
+Meldepflicht
+
+1 Der Flugplatzleiter oder die Flugplatzleiterin teilt dem Bundesamt dauernde oder
+
+vorübergehende Änderungen der Betriebsbereitschaft des Flugplatzes unverzüglich
+schriftlich mit.
+2 Er oder sie meldet dem Bundesamt ohne Verzug ausserordentliche Vorkommnisse
+
+sowie sicherheitsrelevante Vorfälle auf dem Flugplatz, welche einen Unterbruch oder
+eine Einschränkung des Betriebes zur Folge haben.
+
+42
+
+Eingefügt durch Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
+(AS 2008 595).
+
+17
+
+748.131.1
+Art. 29g
+
+Luftfahrt
+
+Befehlsgewalt
+
+1 Alle Personen auf dem Flugplatz haben die Anweisungen des Flugplatzleiters oder
+
+der Flugplatzleiterin zu befolgen.
+2 Er oder sie überwacht die Einhaltung der Bestimmungen in den allgemeinen luft-
+
+rechtlichen Erlassen, in der Betriebskonzession oder Betriebsbewilligung und im
+Betriebsreglement sowie die Einhaltung der besonderen Anordnungen des Bundesamts.
+3 Er oder sie sorgt dafür, dass dem Bundesamt Verstösse gegen die luftrechtlichen
+
+Vorschriften sofort schriftlich gemeldet werden.
+4 Bei schwerwiegenden Verstössen gegen die luftrechtlichen Vorschriften ist der
+
+Flugplatzleiter oder die Flugplatzleiterin ermächtigt, Fehlbaren die fliegerischen
+Ausweise abzunehmen. Er oder sie stellt diese innerhalb von zwei Tagen zusammen
+mit einem schriftlichen Bericht dem Bundesamt zu.
+5 Liegen bei Flugbesatzungsmitgliedern Anzeichen der Angetrunkenheit oder des
+
+Einflusses von Betäubungsmitteln oder psychotropen Substanzen vor, so ordnet der
+Flugplatzleiter oder die Flugplatzleiterin geeignete Massnahmen an. Er oder sie zieht
+unverzüglich die Polizei bei. Die Polizei kann eine Blutprobe anordnen.
+Art. 29h
+Stichproben und Kontrollen
+Flugplatzleiter oder die Flugplatzleiterin ist ermächtigt, die Ausweise der
+Besatzungen und die Bordpapiere in- und ausländischer Luftfahrzeuge stichprobenweise sowie bei Verdacht auf Unregelmässigkeiten oder auf technische Mängel
+gemäss den Anordnungen des Bundesamtes zu überprüfen.
+2 Er oder sie verweigert den Abflug, wenn eine Besatzung oder ein Luftfahrzeug nicht
+über die erforderlichen gültigen Ausweise oder Bordpapiere verfügt oder wenn bei
+einem Luftfahrzeug ein technischer Mangel besteht.
+3 Vorfälle nach Absatz 2 meldet der Flugplatzleiter oder die Flugplatzleiterin dem
+Bundesamt ohne Verzug.
+1 Der
+
+Art. 29i
+
+Ausweise und Gebühren
+
+1 Der Flugplatzleiter oder die Flugplatzleiterin überprüft Erneuerungsgesuche für
+
+Ausweise für Flug- und Bodenpersonal und bestätigt deren Korrektheit nach den
+Richtlinien des Bundesamtes.
+2 Er oder sie erhebt dabei die Gebühren gemäss der Verordnung vom 28. September
+
+200743 über die Gebühren des Bundesamtes für Zivilluftfahrt.
+
+43
+
+18
+
+SR 748.112.11
+
+748.131.1
+
+Infrastruktur
+
+2. Kapitel:44 Zivile Nutzung von Militärflugplätzen
 Art. 30
 
 Zivile Mitbenützung eines Militärflugplatzes
@@ -913,37 +1280,28 @@ Zivile Mitbenützung eines Militärflugplatzes
 1 Für die häufige zivile Benützung eines Militärflugplatzes ist eine Benützungsver-
 
 einbarung zwischen der Eidgenossenschaft, vertreten durch das Bundesamt für Betriebe der Luftwaffe (BABLW), und dem zivilen Flugplatzhalter abzuschliessen.
-2 Der zivile Flugplatzhalter ist verpflichtet, für die zivile Benützung nach Absatz 1
+2 Der zivile Flugplatzhalter ist verpflichtet, für die zivile Benützung nach Absatz 1 ein
+Flugplatzbetriebsreglement zu erstellen. Das Flugplatzbetriebsreglement und dessen
+nachträgliche Änderung muss durch das Bundesamt und das BABLW genehmigt
+werden. Die Bestimmungen über die Betriebsreglemente für zivile Flugplätze finden
+betreffend den zivilen Betrieb sinngemäss Anwendung.
+3 Für Bauten, welche ausschliesslich für die zivile Benützung eines Militärflugplatzes
 
-ein Flugplatzbetriebsreglement zu erstellen. Das Flugplatzbetriebsreglement und
-dessen nachträgliche Änderung muss durch das Bundesamt und das BABLW genehmigt werden. Die Bestimmungen über die Betriebsreglemente für zivile Flugplätze finden betreffend den zivilen Betrieb sinngemäss Anwendung.
-3 Für Bauten, welche ausschliesslich für die zivile Benützung eines Militärflugplat-
-
-zes erstellt werden, gelten sinngemäss die Bestimmungen über die zivilen Flugplätze. Zusätzlich ist die Zustimmung des BABLW erforderlich.
+erstellt werden, gelten sinngemäss die Bestimmungen über die zivilen Flugplätze.
+Zusätzlich ist die Zustimmung des BABLW erforderlich.
 Art. 31
 
 Umnutzung von Militärflugplätzen in zivile Flugplätze
 
 1 Für die Nutzung der Anlagen eines ehemaligen Militärflugplatzes oder eines Teils
 
-davon als ziviler Flugplatz ist eine Betriebsbewilligung oder eine Betriebskonzession erforderlich. Für allfällige bauliche Änderungen oder Umnutzungen von Bauten
-sind ausserdem Plangenehmigungsverfahren durchzuführen.
-2 Für die Erteilung einer Betriebsbewilligung oder einer Betriebskonzession muss
-die Bestätigung des Eidgenössischen Departementes für Verteidigung, Bevölke18
-19
+davon als ziviler Flugplatz ist eine Betriebsbewilligung oder eine Betriebskonzession
+erforderlich. Für allfällige bauliche Änderungen oder Umnutzungen von Bauten sind
+ausserdem Plangenehmigungsverfahren durchzuführen.
+2 Für die Erteilung einer Betriebsbewilligung oder einer Betriebskonzession muss die
 
-14
-
-SR 0.748.127.192.68 (BBl 1999 6128)
-Fassung gemäss Ziff. II 6 der V zum Bundesgesetz über die Koordination und
-Vereinfachung von Entscheidverfahren vom 2. Febr. 2000 (AS 2000 703). Ursprünglich
-vor Art. 29.
-
-748.131.1
-
-Infrastruktur
-
-rungsschutz und Sport (VBS) vorliegen, dass keine Konflikte zwischen den Interessen der Landesverteidigung und dem zivilen Flugplatzbetrieb bestehen.
+Bestätigung des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport (VBS) vorliegen, dass keine Konflikte zwischen den Interessen der
+Landesverteidigung und dem zivilen Flugplatzbetrieb bestehen.
 
 3. Kapitel: Flughafengebühren
 Art. 32
@@ -957,14 +1315,33 @@ Flugsicherungsgebühren gelten nicht als Flughafengebühren.
 2 Bei der Festlegung der Gebühren sind emissionsarme Luftfahrzeuge bevorzugt zu
 
 behandeln.
+3 Das Departement kann die Einzelheiten regeln. Es kann insbesondere die Gebühren-
+
+und die Emissionsberechnungen festlegen.45
+
+44
+
+45
+
+Fassung gemäss Ziff. II 6 der V zum Bundesgesetz über die Koordination und
+Vereinfachung von Entscheidverfahren vom 2. Febr. 2000 (AS 2000 703). Ursprünglich
+vor Art. 29.
+Eingefügt durch Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
+(AS 2008 595).
+
+19
+
+748.131.1
 Art. 33
+
+Luftfahrt
 
 Aufsicht
 
 1 Das Bundesamt überwacht die Festlegung und die Anwendung der Flughafenge-
 
 bühren. Es wendet dabei die Bestimmungen des Preisüberwachungsgesetzes vom
-20. Dezember 198520 sinngemäss an.
+20. Dezember 198546 sinngemäss an.
 2 Der Flughafenhalter unterstützt das Bundesamt und gewährt ihm jederzeit Einsicht
 
 in die Betriebsrechnungen.
@@ -974,7 +1351,7 @@ Veröffentlichung
 
 Der Flughafenhalter lässt die Flughafengebühren und die Taxen, aus denen sie sich
 zusammensetzen, im Luftfahrthandbuch (AIP) veröffentlichen.
-Art. 3521
+Art. 3547
 
 Änderung
 
@@ -987,18 +1364,6 @@ einsehen und Stellung nehmen können.
 
 beschlossen, ist sie den Flughafenbenützern und dem Bundesamt mitzuteilen. Sie
 kann frühestens zwei Monate nach Mitteilung in Kraft gesetzt werden.
-
-20
-21
-
-SR 942.20
-Fassung gemäss Ziff. II 6 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
-
-15
-
-748.131.1
-
-Luftfahrt
 
 4. Kapitel: Lärmbekämpfung
 1. Abschnitt: Allgemeine Bestimmungen
@@ -1013,7 +1378,8 @@ Art. 37
 
 Sonn- und Feiertage
 
-Im Betriebsreglement können Platz-, Schlepp-, Kontroll- und Rundflüge sowie Flüge zum Absetzen von Fallschirmspringern an Sonn- und Feiertagen eingeschränkt
+Im Betriebsreglement können Platz-, Schlepp-, Kontroll- und Rundflüge sowie Flüge
+zum Absetzen von Fallschirmspringern an Sonn- und Feiertagen eingeschränkt
 werden.
 Art. 38
 
@@ -1022,12 +1388,26 @@ Rundflüge
 1 Im Betriebsreglement kann für Rundflüge eine Mindestdauer vorgeschrieben wer-
 
 den.
+
+46
+47
+
+20
+
+SR 942.20
+Fassung gemäss Ziff. II 6 der V vom 2. Febr. 2000 zum Bundesgesetz über die
+Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+
+748.131.1
+
+Infrastruktur
+
 2 In der näheren Umgebung der Flugplätze sind nach Möglichkeit mehrere Flugwege
 
 festzulegen. Diese sollen abwechslungsweise benützt werden.
 
 2. Abschnitt: Nachtflugordnung
-Art. 3922
+Art. 3948
 
 Grundsätze
 
@@ -1037,29 +1417,13 @@ untersagt.
 2 Starts und Landungen gewerbsmässiger Flüge zwischen 22 und 06 Uhr sind nach
 
 den Vorschriften der Artikel 39a und 39b eingeschränkt.
-3 Der Flugplatzhalter kann bei unvorhergesehenen ausserordentlichen Ereignissen
-Ausnahmen von den Vorschriften der Absätze 1 und 2 gewähren. Er meldet diese
-Ausnahmen dem Bundesamt.
-4 Keiner Beschränkung unterliegen Notlandungen sowie Starts und Landungen zu
+3 Die Flugbetriebsunternehmen üben bei der Planung von Flügen zwischen 22 und 06
 
-Such- und Rettungsflügen, Ambulanzflügen, Polizeiflügen, zur Katastrophenhilfe,
-zu Flügen mit schweizerischen Militärflugzeugen und zu vom Bundesamt bewilligten Flügen von Staatsluftfahrzeugen.
-5 Die Anzahl der Starts und Landungen zwischen 22 und 06 Uhr sowie die eingesetzten Flugzeugtypen sind in der Flugplatzstatistik auszuweisen.
-6 Die Flugbetriebsunternehmen üben bei der Planung von Flügen zwischen 22 und
+Uhr grösste Zurückhaltung.
+4 Die Anzahl der Starts und der Landungen zwischen 22 und 06 Uhr sowie die ein-
 
-06 Uhr grösste Zurückhaltung.
-
-22
-
-16
-
-Fassung gemäss Beilage Ziff. 2 der V vom 12. April 2000 (AS 2000 1388).
-
-748.131.1
-
-Infrastruktur
-
-Art. 39a23
+gesetzten Flugzeugtypen sind in der Flugplatzstatistik auszuweisen.
+Art. 39a49
 
 Einschränkungen für gewerbsmässige Flüge bei den
 Landesflughäfen Genf und Zürich
@@ -1069,7 +1433,7 @@ Landesflughäfen Genf und Zürich
 a.
 
 erlaubt zwischen 22 und 24 Uhr:
-1.24 zu gewerbsmässigen Flügen mit einer Nonstop-Flugdistanz von über
+1.50 zu gewerbsmässigen Flügen mit einer Nonstop-Flugdistanz von über
 5000 km mit Flugzeugen, deren Emissionen den Lärmindex 98 nicht
 übersteigen,
 2. zu den übrigen gewerbsmässigen Flügen mit Flugzeugen, deren Emissionen den Lärmindex 96 nicht übersteigen;
@@ -1091,7 +1455,22 @@ verboten zwischen 24 und 05 Uhr.
 3 Gegenüber dem Flugplan verspätete Starts oder Landungen sind bis spätestens um
 
 00.30 Uhr erlaubt.
-Art. 39b25
+
+48
+49
+50
+
+Fassung gemäss Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
+(AS 2008 595).
+Eingefügt durch Beilage Ziff. 2 der V vom 12. April 2000 (AS 2000 1388).
+Siehe auch die SchlB Änd. 12. 4. 2000 am Ende dieses Textes.
+
+21
+
+748.131.1
+Art. 39b51
+
+Luftfahrt
 
 Einschränkungen für gewerbsmässige Flüge bei den übrigen
 Flugplätzen
@@ -1107,38 +1486,71 @@ b.
 
 verboten zwischen 23 und 06 Uhr.
 
-2 Starts und Landungen gewerbsmässiger Flüge bei Flugfeldern sind zwischen 22
+2 Starts und Landungen gewerbsmässiger Flüge bei Flugfeldern sind zwischen 22 und
 
-und 06 Uhr verboten.
-Art. 39c26
+06 Uhr verboten.
+Art. 39c52
 
 Massgebender Lärmindex
 
 Als massgebender Lärmindex gilt der arithmetische Mittelwert der beiden Zulassungswerte lateral und flyover eines Flugzeugmusters, ermittelt nach der Norm der
-internationalen Zivilluftfahrtorganisation Anhang 16, Volumen 1, Kapitel 327.
+internationalen Zivilluftfahrtorganisation Anhang 16, Volumen 1, Kapitel 353.
+Art. 39d54
 
-23
-24
-25
-26
-27
+Ausnahmen
 
-Eingefügt durch Beilage Ziff. 2 der V vom 12. April 2000 (AS 2000 1388).
-Siehe auch die SchlB Änd. 12. 4. 2000 am Ende dieses Textes.
+1 Keiner Beschränkung unterliegen:
+
+a.
+
+Notlandungen;
+
+b.
+
+Starts und Landungen von Such- und Rettungsflügen, Ambulanzflügen, Polizeiflügen und von Flügen zur Katastrophenhilfe;
+
+c.
+
+Starts und Landungen von schweizerischen Militärluftfahrzeugen;
+
+d.
+
+Starts und Landungen von Staatsluftfahrzeugen, die vom Bundesamt bewilligt
+wurden.
+
+2 Der Flugplatzhalter kann bei unvorhergesehenen ausserordentlichen Ereignissen
+
+Ausnahmen von den Vorschriften nach Artikel 39 Absätze 1 und 2 gewähren. Er
+meldet diese Ausnahmen dem Bundesamt.
+3 Soweit es aus Sicherheitsgründen, insbesondere zur Verhinderung von gewalttäti-
+
+gen Ausschreitungen, nötig ist, kann das Bundesamt für bedeutende Anlässe mit
+internationaler Beteiligung Ausnahmen von Artikel 39 Absätze 1 und 2 sowie von den
+Artikeln 39a und 39b gewähren. Das Bundesamt entscheidet auf Antrag der für die
+Sicherheit zuständigen Organe oder Behörden nach Anhörung der betroffenen
+Kantone und Flugplätze.
+
+51
+52
+53
+54
+
+22
+
 Eingefügt durch Beilage Ziff. 2 der V vom 12. April 2000 (AS 2000 1388).
 Eingefügt durch Beilage Ziff. 2 der V vom 12. April 2000 (AS 2000 1388).
 Bezugsquelle: Bundesamt für Zivilluftfahrt, 3003 Bern.
-
-17
+Eingefügt durch Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
+(AS 2008 595).
 
 748.131.1
 
-Luftfahrt
+Infrastruktur
 
-3. Abschnitt: 28 ...
+3. Abschnitt: 55 ...
 Art. 40–47
 
-3. Titel: 29...
+3. Titel: 56...
 Art. 48–49
 
 4. Titel: Aussenlandungen
@@ -1150,7 +1562,9 @@ Aussenlandebewilligung
 1 Für Aussenlandungen von Luftfahrzeugen ist, unter Vorbehalt der Artikel 54–57,
 
 eine im Einzelfall oder auf eine bestimmte Zeit erteilte Bewilligung erforderlich. Zuständig für die Erteilung der Bewilligung ist das Bundesamt.
-2 Aussenlandungen zu Ausbildungszwecken werden nur im Einzelfall bewilligt. Zuständig für die Erteilung der Bewilligung ist der Fluglehrer oder die Fluglehrerin.
+2 Aussenlandungen zu Ausbildungszwecken werden nur im Einzelfall bewilligt. Zu-
+
+ständig für die Erteilung der Bewilligung ist der Fluglehrer oder die Fluglehrerin.
 3 Das Bundesamt muss nicht überprüfen, ob die für Aussenlandungen vorgesehenen
 
 Stellen benützt werden können. Die Bewilligung öffentlicher Flugveranstaltungen
@@ -1165,8 +1579,9 @@ Besondere Fälle
 1 Aussenlandungen auf öffentlichen Gewässern dürfen nur bewilligt werden, wenn
 
 der Gesuchsteller nachweist, dass die zuständige kantonale Behörde keine Einwendungen erhebt.
-2 Aussenlandungen in Zollausschlussgebieten dürfen nur nach Anhörung der Oberzolldirektion bewilligt werden.
+2 Aussenlandungen in Zollausschlussgebieten dürfen nur nach Anhörung der Ober-
 
+zolldirektion bewilligt werden.
 Art. 52
 
 Berücksichtigung der Wohngebiete
@@ -1174,28 +1589,29 @@ Berücksichtigung der Wohngebiete
 Mit der Bewilligung sind unter Wahrung der Flugsicherheit die nötigen Weisungen
 zum Schutz der Wohngebiete zu erteilen. Flugwege und Flughöhen sind so festzulegen, dass eine übermässige Störung von Wohngebieten, Spitälern, Schulen und ähnlichen Anstalten vermieden wird.
 
-28
-29
-
-18
+55
+56
 
 Aufgehoben durch Beilage Ziff. 2 der V vom 12. April 2000 (AS 2000 1388).
-Aufgehoben durch Ziff. II 6 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+Aufgehoben durch Ziff. II 6 der V vom 2. Febr. 2000 zum Bundesgesetz über die
+Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+
+23
 
 748.131.1
-
-Infrastruktur
-
 Art. 53
+
+Luftfahrt
 
 Berücksichtigung des Naturschutzes
 
-1 Das Bundesamt beteiligt sich unter Beizug des BUWAL an der Erarbeitung von
+1 Das Bundesamt beteiligt sich unter Beizug des Bundesamts für Umwelt57 an der
 
-freiwilligen Betriebsregeln zum Schutze der Natur für bestimmte Kategorien von
-Luftfahrzeugen.
+Erarbeitung von freiwilligen Betriebsregeln zum Schutze der Natur für bestimmte
+Kategorien von Luftfahrzeugen.
 2 Das Departement kann zum Schutz der Natur in genau bezeichneten Gebieten für
-bestimmte Kategorien von Luftfahrzeugen Start-, Lande- oder Überflugbeschränkungen erlassen.30
+
+bestimmte Kategorien von Luftfahrzeugen Start-, Lande- oder Überflugbeschränkungen erlassen.58
 
 2. Kapitel: Gebirgslandeplätze
 Art. 54
@@ -1206,7 +1622,7 @@ Bezeichnung
 
 Zwecken oder der Personenbeförderung zu touristischen Zwecken dienen, sind vom
 Departement im Einvernehmen mit dem VBS sowie den zuständigen kantonalen
-Behörden als Gebirgslandeplätze zu bezeichnen.31
+Behörden als Gebirgslandeplätze zu bezeichnen.59
 2 Vor der Bezeichnung sind die Eidgenössische Natur- und Heimatschutzkommis-
 
 sion, der Schweizerische Alpenclub und die interessierten Kurvereine anzuhören.
@@ -1228,30 +1644,38 @@ in Höhenlagen bis zu 2000 m über Meer;
 b.
 
 zur Ausbildung von Helikopterpiloten und Helikopterpilotinnen darüber
-hinaus in Gebieten über 2000 m über Meer, die vom Departement bezeichnet worden sind.
+hinaus in Gebieten über 2000 m über Meer, die vom Departement bezeichnet
+worden sind.
 
 2 Solche Aussenlandungen dürfen nur von Flugschülern ausgeführt werden, welche
 
-die vom Departement im Reglement vom 25. März 197532 über die Ausweise für
+die vom Departement im Reglement vom 25. März 197560 über die Ausweise für
 Flugpersonal (RFP) festgesetzten Voraussetzungen erfüllen. Das Mitführen von
 Fluggästen gegen Entgelt ist nicht zulässig.
+
+57
+58
+59
+60
+
+24
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Fassung gemäss Ziff. II 6 der V vom 2. Febr. 2000 zum Bundesgesetz über die
+Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+Fassung gemäss Ziff. II 6 der V vom 2. Febr. 2000 zum Bundesgesetz über die
+Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+SR 748.222.1
+
+748.131.1
+
+Infrastruktur
+
 3 Für die Weiterbildung von Personen, die im Dienste von Rettungsorganisationen
 
 stehen, kann das Bundesamt ausserhalb von Gebirgslandeplätzen während einer bestimmten Zeit Aussenlandungen bewilligen. Bei diesen Flügen dürfen nur Personen
 mitgeführt werden, die zur Mitwirkung bei Hilfeleistungen ausgebildet werden.
-30
-31
-32
-
-Fassung gemäss Ziff. II 6 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
-Fassung gemäss Ziff. II 6 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
-SR 748.222.1
-
-19
-
-748.131.1
-
-Luftfahrt
 
 3. Kapitel: Ausnahmen und vorbehaltene Rechte
 Art. 56
@@ -1261,10 +1685,11 @@ Hilfeleistungen
 1 Aussenlandungen für Hilfeleistungen, namentlich für Rettungen und Bergungen,
 
 können ohne Bewilligung des Bundesamtes ausgeführt werden.
-2 Landestellen bei Spitälern gelten als Aussenlandestellen für Flüge zur Hilfeleis-
+2 Landestellen bei Spitälern gelten als Aussenlandestellen für Flüge zur Hilfeleistung.
 
-tung. Sie können ohne Bewilligung des Bundesamtes angelegt und benützt werden.
-Das Bundesamt kann Richtlinien für den Bau und die Benützung solcher Landestellen erlassen.
+Sie können ohne Bewilligung des Bundesamtes angelegt und benützt werden. Das
+Bundesamt kann Richtlinien für den Bau und die Benützung solcher Landestellen
+erlassen.
 Art. 57
 
 Ausnahmen für bestimmte Luftfahrzeuge
@@ -1287,77 +1712,133 @@ Art. 58
 
 Vorbehaltenes Privatrecht
 
-Die Rechte der an einem Grundstück Berechtigten auf Abwehr von Besitzesstörungen und Ersatz ihres Schadens bleiben vorbehalten.
+Die Rechte der an einem Grundstück Berechtigten auf Abwehr von Besitzesstörungen
+und Ersatz ihres Schadens bleiben vorbehalten.
 
-5. Titel: Luftfahrthindernisse
-1. Kapitel: Allgemeine Bestimmungen
+5. Titel: Luftfahrthindernis- und Geländedaten61
+1. Kapitel:62 Allgemeine Bestimmungen
+Art. 58a
+
+Vorrang des Geoinformationsrechts
+
+Die Bestimmungen dieses Titels finden Anwendung, soweit die Geoinformationsgesetzgebung nichts anderes vorschreibt.
+
+61
+62
+
+Ursprünglich vor Art. 59. Fassung gemäss Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15.
+März 2008 (AS 2008 595).
+Fassung gemäss Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
+(AS 2008 595).
+
+25
+
+748.131.1
+Art. 58b
+
+Luftfahrt
+
+Zuständigkeiten
+
+1 Das Bundesamt führt ein Verzeichnis der gemeldeten oder festgestellten Luftfahrt-
+
+hindernisse.
+2 Es kann Dritte mit dem Nachführen und Verwalten der Luftfahrthindernisdaten
+
+beauftragen. Es überwacht die Ausführung dieser Tätigkeiten.
+3 Die Geländedaten werden vom Bundesamt für Landestopografie erhoben, nachge-
+
+führt und verwaltet.
+4 Das Bundesamt kann mit ausländischen Behörden Vereinbarungen treffen über
+
+das Erfassen und Vermessen von Gelände und Luftfahrthindernissen sowie über
+das Nachführen und Verwalten von deren Daten unter grenzüberschreitenden TMA
+oder in einem Umkreis von 45 km um IFR-Flugplätze (Area 2 gemäss ICAO-Anhang
+1563). Das Bundesamt für Landestopografie wird zu den Verhandlungen beigezogen,
+soweit das Gelände betroffen ist.
 Art. 59
 
 Kantonale Meldestelle
 
-Die Kantone bezeichnen kantonale Stellen zur Entgegennahme und zur Weiterleitung von Meldungen über Luftfahrthindernisse an das Bundesamt.
+Die Kantone bezeichnen kantonale Stellen zur Entgegennahme, formellen Prüfung
+und Weiterleitung von Meldungen über Luftfahrthindernisse an das Bundesamt.
 Art. 60
 
-Verzeichnis
+Kooperationspflicht
 
-1 Das Bundesamt führt ein Verzeichnis der
-
-gemeldeten oder festgestellten Luft-
-
-fahrthindernisse.
-2 Die kantonalen und kommunalen Behörden und die Eigentümer von Luftfahrthin-
-
-dernissen unterstützen das Bundesamt und stellen die für die Bearbeitung verlangten
-Informationen und Unterlagen zur Verfügung.
+Die kantonalen und die kommunalen Behörden sowie die Eigentümer von Luftfahrthindernissen und die Flugplatzhalter unterstützen das Bundesamt oder die von ihm
+beauftragten Dritten und stellen die für die Bearbeitung verlangten Informationen und
+Unterlagen zur Verfügung.
 Art. 61
 
-Publikation
+Veröffentlichung
 
-Das Bundesamt veröffentlicht zusammen mit dem BAMF regelmässig:
+1 Das Bundesamt kann Luftfahrthindernisdaten, -informationen und -publikationen
 
-20
+veröffentlichen.
+2 Es kann Dritte mit der Veröffentlichung beauftragen; in diesem Fall überwacht es
+
+die Ausführung dieser Tätigkeiten.
+Art. 62
+
+Hindernisbegrenzungsflächen-Kataster
+
+1 Der Flugplatzhalter erstellt einen Entwurf des Hindernisbegrenzungsflächen-Katasters
+
+und beantragt dem Bundesamt, ihn in Kraft zu setzen.
+2 Das Bundesamt stellt den Hindernisbegrenzungsflächen-Kataster den Kantonen und
+
+Gemeinden zu. Diese tragen dem Kataster in ihrer Nutzungsordnung Rechnung, bestimmen die nach Artikel 63 meldepflichtigen Objekte und orientieren deren Eigentümer sowie die kantonale Meldestelle.
+3 Der Flugplatzhalter überprüft den Kataster periodisch, übermittelt die Prüfungsergebnisse dem Bundesamt und beantragt diesem die nötigen Änderungen. Auf
+
+63
+
+26
+
+SR 0.748.0
 
 748.131.1
 
 Infrastruktur
 
-a.
+IFR-Flugplätzen erfolgt die Überprüfung mindestens alle fünf Jahre, auf den übrigen
+Flugplätzen mindestens alle zehn Jahre.
+4 Das Departement kann die Einzelheiten regeln.
 
-eine ICAO-Luftfahrtkarte 1:500 000 mit den bekannten Luftfahrthindernissen mit einer Höhe von über 100 m über Grund sowie den markierten oder
-befeuerten Hindernissen;
+Art. 62a
 
-b.
+Vermessungsflächen-Kataster
 
-eine Luftfahrthinderniskarte 1:100 000 mit den im Verzeichnis enthaltenen
-Hindernissen;
+1 Das
 
-c.
+Bundesamt erlässt den Vermessungsflächen-Kataster. Es stellt diesen den
+betroffenen Kantonen und Gemeinden zu.
 
-Mitteilungen über neue und über beseitigte Hindernisse.
+2 Die Kantone und Gemeinden tragen dem Kataster in ihrer Nutzungsordnung Rech-
 
-Art. 62
+nung, bestimmen die nach Artikel 63 meldepflichtigen Objekte und orientieren deren
+Eigentümer sowie die kantonale Meldestelle.
 
-Hindernisbegrenzungskataster
+2. Kapitel: Meldepflicht64
+Art. 62b65
 
-1 Das Bundesamt legt für jeden Flugplatz und, soweit notwendig, für Flugsiche-
+Geländeänderung auf IFR-Flugplätzen
 
-rungsanlagen und Flugwege die den internationalen Vorschriften entsprechenden
-Hindernisbegrenzungsflächen in Katastern fest.
-2 Die Kataster enthalten nebst den Hindernisbegrenzungsflächen die für die Be-
+1 Der Flugplatzhalter eines IFR-Flugplatzes meldet dem Bundesamt für Landes-
 
-zeichnung und Beurteilung von Luftfahrthindernissen notwendigen Höhen.
-3 Das Bundesamt stellt die Hindernisbegrenzungskataster den Kantonen und Ge-
+topografie ohne Verzug jede relevante Geländeänderung auf dem Flugplatz durch
+Übermittlung der entsprechenden Vermessungsdaten (Area 3 und Area 4 gemäss
+ICAO-Anhang 1566).
+2 Er vermisst die Geländeänderung gemäss ICAO-Anhang 15 und auf eigene Kosten.
 
-meinden zu. Diese tragen dem Kataster in ihrer Nutzungsordnung Rechnung und bestimmen die meldepflichtigen Anlagen.
+Art. 6367
 
-2. Kapitel: Meldepflicht
-Art. 63
+Erstellung und Änderung von Luftfahrthindernissen durch
+den Eigentümer
 
-Erstellung und Änderung von Luftfahrthindernissen
+1 Der Eigentümer muss die Erstellung oder Änderung von Bauten, Anlagen und
 
-1 Die Erstellung oder Änderung von Bauten, Anlagen und Bepflanzungen ist melde-
-
-pflichtig, wenn das Objekt:
+Bepflanzungen melden, wenn das Objekt:
 a.
 
 in einer überbauten Zone eine Höhe oder einen lotrecht gemessenen Bodenabstand von 60 m und mehr erreicht;
@@ -1368,15 +1849,39 @@ in einem anderen Gebiet eine Höhe oder einen lotrecht gemessenen Bodenabstand v
 
 c.
 
-eine massgebende Fläche eines Hindernisbegrenzungskatasters durchstösst.
+eine massgebliche Fläche eines Hindernisbegrenzungsflächen-Katasters
+durchstösst;
 
-2 Die Projektunterlagen sind mit Plänen der kantonalen Meldestelle anzumelden.
+d.
 
-Art. 64
+eine massgebliche Fläche des Vermessungsflächen-Katasters durchstösst.
 
-Bau und Änderung von Hochspannungsleitungen
+2 Er richtet seine Meldung an die kantonale Meldestelle zuhanden des Bundesamts.
 
-Bau- und Änderungsprojekte für Hochspannungsleitungen sind vom Eidgenössischen Starkstrominspektorat dem BAMF zuhanden des Bundesamtes zu melden.
+Mit der Meldung muss er die Projektunterlagen mit Plänen einreichen.
+
+64
+65
+66
+67
+
+Ursprünglich vor Art. 63.
+Eingefügt durch Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
+(AS 2008 595).
+SR 0.748.0
+Fassung gemäss Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
+(AS 2008 595).
+
+27
+
+748.131.1
+
+Luftfahrt
+
+3 Das Departement kann die Einzelheiten des Meldeprozesses regeln. Es kann na-
+
+mentlich die Anforderungen an die einzureichenden Unterlagen präzisieren.
+Art. 6468
 Art. 65
 
 Veräusserung oder Beseitigung von Luftfahrthindernissen
@@ -1388,33 +1893,72 @@ sserung oder Beseitigung direkt zu unterrichten.
 
 meldeten Zeitpunkt hin abzubrechen und abzumelden.
 
-21
-
-748.131.1
-
-Luftfahrt
-
 3. Kapitel: Bearbeitung
-Art. 66
+Art. 6669
 
 Prüfung und Entscheid
 
-1 Das Bundesamt prüft die Projekte. Innert 30 Tagen seit dem Eingang der Meldung
+1 Das
 
-gibt es im Einvernehmen mit dem BAMF der kantonalen Meldestelle bekannt:
+Bundesamt prüft die Projekte. Es gibt dem Eigentümer innert 30 Tagen seit
+dem Eingang der Meldung, im Einvernehmen mit der Luftwaffe, mit Verfügung
+bekannt:
 a.
 
-ob der Bau, die Anlage oder die Bepflanzung ein Hindernis darstellt und errichtet werden darf;
+ob der Bau, die Anlage oder die Bepflanzung ein Hindernis darstellt;
 
 b.
 
-ob und gegebenenfalls welche Sicherheitsmassnahmen (z. B. Projektänderung, Publikation, Markierung, Befeuerung) zugunsten der Luftfahrt zu
-treffen sind.
+ob der Bau, die Anlage oder die Bepflanzung errichtet oder geändert werden
+darf;
 
-2 Das Bundesamt stellt der kantonalen Meldestelle zuhanden des Eigentümers eine
-Kopie der Verfügung nach Absatz 1 zu.
-3 Vor dem Entscheid des Bundesamtes darf mit der Errichtung eines Luftfahrthindernisses nicht begonnen werden.
+c.
 
+ob eine Vermessung durchgeführt werden muss und welchen Anforderungen
+sie zu genügen hat;
+
+d.
+
+ob und gegebenenfalls welche Sicherheitsmassnahmen (z.B. Projektänderung, Publikation, Markierung, Befeuerung) zugunsten der Luftfahrt zu treffen sind.
+
+2 Das Bundesamt stellt der kantonalen Meldestelle eine Kopie der Verfügung zu.
+3 Vor Eintritt der Rechtskraft der Verfügung des Bundesamtes darf mit der Errichtung
+
+oder Änderung eines Luftfahrthindernisses nicht begonnen werden. Bei zeitlicher
+Dringlichkeit kann das Bundesamt eine Ausnahme gewähren, wenn es sich um eine
+temporäre Baute, Anlage oder Bepflanzung handelt.
+4 Für
+
+bundesrechtliche Plangenehmigungsverfahren gelten die Absätze 1 und 3
+sinngemäss.
+
+68
+69
+
+28
+
+Aufgehoben durch Ziff. I der V vom 13. Febr. 2008, mit Wirkung seit 15. März 2008
+(AS 2008 595).
+Fassung gemäss Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
+(AS 2008 595).
+
+748.131.1
+
+Infrastruktur
+
+Art. 66a70
+
+Vermessungsprozess
+
+Das Departement kann die Einzelheiten des Vermessungsprozesses regeln. Es kann
+insbesondere die erforderliche Qualität der Vermessung durch die Eigentümer und
+Flugplatzhalter von IFR-Flugplätzen festlegen.
+Art. 66b71
+
+Vermessung von Luftfahrthindernissen auf IFR-Flugplätzen
+
+Der Flugplatzhalter eines IFR-Flugplatzes vermisst sämtliche Luftfahrthindernisse in
+Pisten- und Rollwegnähe (Area 3 gemäss ICAO-Anhang 1572) auf eigene Kosten.
 Art. 67
 
 Anpassung bestehender Anlagen
@@ -1423,8 +1967,8 @@ Anpassung bestehender Anlagen
 
 gen ein Luftfahrthindernis darstellen, ordnet das Bundesamt die notwendigen Sicherheitsmassnahmen an.
 2 Muss eine Anlage ganz oder teilweise beseitigt werden, so kann das Departement
-das Enteignungsrecht ausüben oder dieses auf Dritte übertragen.
 
+das Enteignungsrecht ausüben oder dieses auf Dritte übertragen.
 Art. 68
 
 Stillgelegte Luftfahrthindernisse
@@ -1437,18 +1981,33 @@ Unterhalt
 
 Der Eigentümer eines Luftfahrthindernisses ist für den einwandfreien Zustand der
 angeordneten Markierungen und das richtige Funktionieren der installierten Befeuerungen verantwortlich.
-Art. 70
+Art. 7073
 
 Kosten
 
-Markierungs-, Befeuerungs- und Unterhaltskosten sowie Kosten für den Abbruch
-stillgelegter Anlagen gehen zu Lasten des Eigentümers.
+1 Vermessungs-, Markierungs-, Befeuerungs- und Unterhaltskosten sowie Kosten für
 
-22
+den Abbruch stillgelegter Anlagen gehen zu Lasten des Eigentümers.
+2 Vorbehalten bleibt die besondere Regelung betreffend IFR-Flugplätze (Art. 66b).
+
+70
+71
+72
+73
+
+Eingefügt durch Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
+(AS 2008 595).
+Eingefügt durch Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
+(AS 2008 595).
+SR 0.748.0
+Fassung gemäss Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
+(AS 2008 595).
+
+29
 
 748.131.1
 
-Infrastruktur
+Luftfahrt
 
 4. Kapitel: Sicherheitszonen
 Art. 71
@@ -1469,9 +2028,9 @@ b.
 vom Bundesamt für einen Flugplatz im Ausland, eine Flugsicherungsanlage
 oder einen Flugweg.
 
-3 Für die Festsetzung der Sicherheitszonen sind die Hindernisbegrenzungskataster
+3 Für die Festsetzung der Sicherheitszonen sind die Hindernisbegrenzungsflächen-
 
-massgebend.
+Kataster massgebend.74
 Art. 72
 
 Sicherheitszonenplan
@@ -1481,10 +2040,9 @@ Art. 73
 
 Verfahren
 
-1 Die
+1 Die Sicherheitszonenpläne sind unter Ansetzung einer Einsprachefrist von 30 Tagen
 
-Sicherheitszonenpläne sind unter Ansetzung einer Einsprachefrist von
-30 Tagen in den Gemeinden öffentlich aufzulegen:
+in den Gemeinden öffentlich aufzulegen:
 a.
 
 zugunsten eines Flughafens vom Flughafenhalter;
@@ -1507,23 +2065,28 @@ legten Sicherheitszonenpläne.
 
 kantonalen Publikationsorganen verbindlich.
 
-23
+74
+
+30
+
+Fassung gemäss Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
+(AS 2008 595).
 
 748.131.1
 
-Luftfahrt
+Infrastruktur
 
 6. Titel: Schlussbestimmungen
 Art. 74
 
 Änderung bisherigen Rechts
 
-Die Verordnung vom 19. Oktober 198833 über die Umweltverträglichkeitsprüfung
+Die Verordnung vom 19. Oktober 198875 über die Umweltverträglichkeitsprüfung
 (UVPV) wird wie folgt geändert:
 Anhang
 Nr. 14.1, 14.2 und 14.3
 ...
-Art. 74a34
+Art. 74a76
 
 Übergangsbestimmung
 
@@ -1534,32 +2097,69 @@ dieser Änderung hängig sind, werden nach neuem Recht weitergeführt.
 
 und Zürich) im Jahr 2001 sind sämtliche Regelungen des Betriebsreglements zu
 überprüfen. Es ist eine Umweltverträglichkeitsprüfung durchzuführen.
+Art. 74b77
+
+Übergangsbestimmungen zur Änderung vom 13. Februar 2008
+
+1 Die Flugplätze Zürich, Genf, Bern, St. Gallen-Altenrhein, Sion und Lugano müssen
+
+die Voraussetzungen nach Ziffer 1.4 von ICAO-Anhang 1478 bis spätestens zum 31.
+Dezember 2009 erfüllen. Die übrigen Flughäfen müssen diese Voraussetzungen bis
+spätestens zum 31. Dezember 2012 erfüllen.
+2 Die Melde- und Vermessungspflicht der Flugplatzhalter von IFR-Flugplätzen nach
+
+Artikel 62b gilt für Area 4 gemäss ICAO-Anhang 15 ab 1. November 2008 und für
+Area 3 ab 1. November 2010.
+3 Die Eigentümer von Luftfahrthindernissen im ganzen Gebiet der Schweizerischen
+
+Eidgenossenschaft (Area 1 gemäss ICAO-Anhang 15) können ab 1. November 2008
+zu deren Vermessung verpflichtet werden. Unter TMA oder in einem Umkreis von 45
+km um IFR-Flugplätze (Area 2 gemäss ICAO-Anhang 15) kann die Vermessung ab 1.
+November 2010 angeordnet werden.
+4 Die Vermessungspflicht der Flugplatzhalter nach Artikel 66b für die Errichtung und
+
+die Änderung von Luftfahrthindernissen in Pisten- und Rollwegnähe (Area 3 gemäss
+ICAO-Anhang 15) gilt ab 1. November 2010. Hindernisse, welche vor diesem Datum
+errichtet wurden, müssen bis zu diesem Zeitpunkt ebenfalls nach den neuen Anforderungen vermessen werden.
+
+75
+76
+77
+78
+
+SR 814.011. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+Eingefügt durch Ziff. II 6 der V vom 2. Febr. 2000 zum Bundesgesetz über die
+Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+Eingefügt durch Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
+(AS 2008 595).
+SR 0.748.0
+
+31
+
+748.131.1
 Art. 75
+
+Luftfahrt
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1995 in Kraft.
 
-Schlussbestimmung der Änderung vom 12. April 200035
+Schlussbestimmung der Änderung vom 12. April 200079
 Starts zu gewerbsmässigen Flügen nach Artikel 39a Absatz 1 Buchstabe a Ziffer 1
 sind bis am 31. März 2002 auch mit Flugzeugen zulässig, deren Emissionen den
 Lärmindex 98 übersteigen.
 
-33
-34
-35
+79
 
-24
+32
 
-SR 814.011. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-Eingefügt durch Ziff. II 6 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
 AS 2000 1388
 
 Infrastruktur
 
 748.131.1
-
-Anhang36
+Anhang80
 (Art. 29b)
 
 Bodenabfertigungsdienste
@@ -1571,12 +2171,13 @@ Leitungsorgan nach Artikel 2 Buchstabe c ist der Flugplatzhalter.
 
 2.
 
-Die Flugplatzhalter schlagen dem Bundesamt eine Kontrollstelle nach Artikel 4 Absatz 2 vor. Das Amt entscheidet über deren Einsetzung.
+Die Flugplatzhalter schlagen dem Bundesamt eine Kontrollstelle nach Artikel
+4 Absatz 2 vor. Das Amt entscheidet über deren Einsetzung.
 
 3.
 
-Jeder Flugplatzhalter, auf welchen die Richtlinie Anwendung findet, sorgt
-für die Bildung eines Nutzerausschusses nach Artikel 5.
+Jeder Flugplatzhalter, auf welchen die Richtlinie Anwendung findet, sorgt für
+die Bildung eines Nutzerausschusses nach Artikel 5.
 
 4.
 
@@ -1612,18 +2213,18 @@ Artikel 15 untersagen oder gewisse Leistungsverpflichtungen verlangen.
 
 10. Der Zugang zu den Flughafeneinrichtungen im Sinn von Artikel 16 ist vom
 Flugplatzhalter sicherzustellen.
-11. Entscheidungen des Flugplatzhalters können nach den Artikeln 7 Absatz 2,
-11 und 16 im Sinne von Artikel 21 dem Bundesamt vorgelegt werden, welches eine Verfügung erlässt.
+11. Entscheidungen des Flugplatzhalters können nach den Artikeln 7 Absatz 2, 11
+und 16 im Sinne von Artikel 21 dem Bundesamt vorgelegt werden, welches
+eine Verfügung erlässt.
 
-36
+80
 
-Eingefügt durch Ziff. II der V vom 30. Jan. 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1186).
+Eingefügt durch Ziff. II der V vom 30. Jan. 2002, in Kraft seit 1. Juni 2002 (AS 2002 1186).
 
-25
+33
 
 748.131.1
 
-26
+34
 
 Luftfahrt
