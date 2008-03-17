@@ -4,8 +4,8 @@ sr: "0.814.287.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/327"
 title: "Protocole de 1996 du 7 novembre 1996 à la Convention de 1972 sur la prévention de la pollution des mers résultant de l'immersion de déchets et d'autres matières (avec annexes)"
 lang: "fr"
-version: "2007-02-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/327/20070210/fr/xml/fedlex-data-admin-ch-eli-cc-2006-327-20070210-fr-xml-2.xml"
+version: "2008-03-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/327/20080318/fr/xml/fedlex-data-admin-ch-eli-cc-2006-327-20080318-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protocole de 1996<br>à la Convention de 1972 sur la prévention de <br>la pollu
 
 Conclu à Londres le 7 novembre 1996<br>Approuvé par l’Assemblée fédérale le 7 juin 2000[^1]<br>Instrument de ratification déposé par la Suisse le 8 septembre 2000<br>Entré en vigueur pour la Suisse le 24 mars 2006
 
-(État le 10 février 2007)
+(État le 18 mars 2008)
 
 Les Parties contractantes au présent Protocole,
 
@@ -572,7 +572,7 @@ Les parties au différend facilitent les travaux du tribunal; à cette fin, conf
 
 Le tribunal rend sa sentence dans un délai de cinq mois à dater de sa constitution, sauf s’il juge nécessaire de proroger ce délai, le nouveau délai étant de cinq mois au maximum. La sentence du tribunal est motivée. Elle est définitive et sans appel et elle est communiquée au Secrétaire général de l’Organisation qui en informe les Parties contractantes. Les parties au différend doivent s’y conformer sans délai.
 
-Champ d’application le 24 mars 2006
+Champ d’application le 18 mars 2008
 
 | États parties | Ratification Adhésion (A)<br>Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -581,10 +581,12 @@ Champ d’application le 24 mars 2006
 | Angola | 4 octobre | 2001 A | 24 mars | 2006 |
 | Arabie Saoudite | 2 février | 2006 A | 24 mars | 2006 |
 | Australie | 4 décembre | 2000 | 24 mars | 2006 |
+| Barbade | 25 juillet | 2006 A | 24 août | 2006 |
 | Belgique | 13 février | 2006 | 24 mars | 2006 |
 | Bulgarie | 25 janvier | 2006 A | 24 mars | 2006 |
 | Canada | 15 mai | 2000 A | 24 mars | 2006 |
-| Danemark <sup>a</sup> | 17 avril | 1997 Si | 24 mars | 2006 |
+| Chine* <sup>a</sup> | 29 septembre | 2006 A | 29 octobre | 2006 |
+| Danemark <sup>b</sup> | 17 avril | 1997 Si | 24 mars | 2006 |
 | Groenland | 29 octobre | 1997 | 24 mars | 2006 |
 | Égypte | 26 mai | 2004 A | 24 mars | 2006 |
 | Espagne | 24 mars | 1999 | 24 mars | 2006 |
@@ -592,10 +594,13 @@ Champ d’application le 24 mars 2006
 | Géorgie | 18 avril | 2000 A | 24 mars | 2006 |
 | Irlande | 26 avril | 2001 A | 24 mars | 2006 |
 | Islande | 21 mai | 2003 | 24 mars | 2006 |
+| Italie | 13 octobre | 2006 A | 12 novembre | 2006 |
+| Japon | 2 octobre | 2007 A | 1<sup>er</sup> novembre | 2007 |
+| Kenya | 14 janvier | 2008 A | 13 février | 2008 |
 | Luxembourg | 21 novembre | 2005 A | 24 mars | 2006 |
 | Mexique | 22 février | 2006 A | 24 mars | 2006 |
 | Norvège* | 16 décembre | 1999 | 24 mars | 2006 |
-| Nouvelle-Zélande <sup>b</sup> | 30 juillet | 2001 | 24 mars | 2006 |
+| Nouvelle-Zélande* | 30 juillet | 2001 | 24 mars | 2006 |
 | Royaume-Uni* | 15 décembre | 1998 | 24 mars | 2006 |
 | Bermudes | 15 décembre | 1998 | 24 mars | 2006 |
 | Guernesey | 19 octobre | 2001 | 24 mars | 2006 |
@@ -609,10 +614,11 @@ Champ d’application le 24 mars 2006
 | Saint-Kitts-et-Nevis | 7 octobre | 2004 A | 24 mars | 2006 |
 | Suède* | 16 octobre | 2000 | 24 mars | 2006 |
 | Suisse | 8 septembre | 2000 | 24 mars | 2006 |
+| Suriname | 11 février | 2007 A | 13 mars | 2007 |
 | Tonga | 18 septembre | 2003 A | 24 mars | 2006 |
 | Trinité-et-Tobago | 6 mars | 2000 A | 24 mars | 2006 |
 | Vanuatu | 18 février | 1999 A | 24 mars | 2006 |
-| * Réserves et déclarations<br>Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être obtenus à l’adresse du site Internet l’Organisation maritime internationale (OMI): www.imo.org > Publications > Catalogue & Code Listings, ou auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Le protocole ne s’applique pas aux Îles Féroé.<sup>b</sup> Le protocole ne s’applique pas au Tokélao. |  |  |  |  |
+| * Réserves et déclarations<br>Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être obtenus à l’adresse du site Internet l’Organisation maritime internationale (OMI): www.imo.org > Publications > Catalogue & Code Listings, ou auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Le protocole ne s’applique pas à la Région administrative spéciale (RAS) Macao.<sup>b</sup> Le protocole ne s’applique pas aux Îles Féroé. |  |  |  |  |
 
 [^1]: RO 2006 2047
 [^2]: RS 0.814.287; publié sous le titre: Convention sur la prévention de la pollution des mers résultant de l’immersion de déchets.
